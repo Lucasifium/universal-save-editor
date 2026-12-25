@@ -20,6 +20,16 @@ const TROPHY: usize = 56;
 const PLACES: usize = 24;
 const MOST_POINTS: i64 = 1_000_000;
 
+/// The rank the game gives a score, which it writes next to the points every time it saves.
+fn rank(points: u32) -> u32 {
+    u32::from(points >= 100) + u32::from(points >= 300)
+}
+
+fn set_rank(d: &mut Vec<u8>) {
+    let rank = rank(le32(d, POINTS));
+    d[RANK..RANK + 4].copy_from_slice(&rank.to_le_bytes());
+}
+
 fn float(d: &[u8], at: usize) -> f32 {
     f32::from_bits(le32(d, at))
 }
@@ -63,7 +73,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     b.info(&["Hunter", "Hits"], le32(d, ALL_HUNTS + 4));
     let trophies = d[TROPHIES..TROPHIES + TROPHY * PLACES].chunks_exact(TROPHY).filter(|t| t.iter().any(|&b| b != 0));
     b.info(&["Hunter", "Trophies"], trophies.count());
-    Ok(b.finish(KIND, Checksum::None))
+    // A rank that does not follow from the points is left as it is.
+    let follows = le32(d, RANK) == rank(le32(d, POINTS));
+    Ok(b.finish(KIND, if follows { Checksum::Custom(set_rank) } else { Checksum::None }))
 }
 
 #[cfg(test)]
@@ -101,6 +113,8 @@ mod tests {
         assert_eq!(le32(&out, POINTS), 5000);
         assert_eq!(out[..POINTS], raw[..POINTS]);
         assert_eq!(out[POINTS + 4..], raw[POINTS + 4..]);
+        doc.set("/Hunter/Points", json!(50)).unwrap();
+        assert_eq!(le32(&doc.to_bytes().unwrap(), RANK), 0);
     }
 
     #[test]

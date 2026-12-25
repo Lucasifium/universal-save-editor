@@ -9,11 +9,7 @@ pub const G1_PLAY: &[F] = &[
 ];
 
 pub const G1_FLG1: &[F] = &[
-    F { path: &["General", "Game cleared"], at: 0x7a, kind: Kind::U8, shift: 7, width: 1, be: false, max: -1, opts: &[("No", 0), ("Yes", 1)] },
-];
-
-pub const G1_VLE1: &[F] = &[
-    F { path: &["General", "Death count"], at: 0x52, kind: Kind::U16, shift: 0, width: 16, be: true, max: 9999, opts: &[] },
+    F { path: &["General", "120-star ending seen"], at: 0x7a, kind: Kind::U8, shift: 7, width: 1, be: false, max: -1, opts: &[("No", 0), ("Yes", 1)] },
 ];
 
 pub const G1_PCE1: &[F] = &[
@@ -281,9 +277,8 @@ pub const G2_PLAY: &[F] = &[
 ];
 
 pub const G2_FLG1: &[F] = &[
-    F { path: &["General", "World map unlocked"], at: 0x2c, kind: Kind::U8, shift: 7, width: 1, be: false, max: -1, opts: &[("No", 0), ("Yes", 1)] },
-    F { path: &["General", "Luigi"], at: 0x6a, kind: Kind::U8, shift: 7, width: 1, be: false, max: -1, opts: &[("No", 0), ("Yes", 1)] },
-    F { path: &["General", "Green Comets"], at: 0x6e, kind: Kind::U8, shift: 7, width: 1, be: false, max: -1, opts: &[("No", 0), ("Yes", 1)] },
+    F { path: &["General", "First ending seen (Luigi)"], at: 0x6a, kind: Kind::U8, shift: 7, width: 1, be: false, max: -1, opts: &[("No", 0), ("Yes", 1)] },
+    F { path: &["General", "120-star ending seen (Green Comets)"], at: 0x6e, kind: Kind::U8, shift: 7, width: 1, be: false, max: -1, opts: &[("No", 0), ("Yes", 1)] },
     F { path: &["General", "Grandmaster Galaxy unlocked"], at: 0x72, kind: Kind::U8, shift: 7, width: 1, be: false, max: -1, opts: &[("No", 0), ("Yes", 1)] },
 ];
 

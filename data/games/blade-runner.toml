@@ -3,7 +3,7 @@ tab = "McCoy"
 accent = [214, 120, 60]
 kind = "Blade Runner save"
 markers = ["/McCoy/Chinyen"]
-subtitle = '''A .SAV file from the SAVE folder in the game folder. Saves made by ScummVM can't be opened. Chinyen, difficulty and special ammo. Close the game first.'''
+subtitle = '''A .SAV file from the SAVE folder in the game folder. Saves made by ScummVM can't be opened. Chinyen, difficulty and special ammo. On Easy the game shows no amount of chinyen and takes none when you buy. Close the game first.'''
 tiles = [
     ["Chinyen", "/McCoy/Chinyen"],
 ]

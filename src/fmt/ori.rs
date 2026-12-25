@@ -2,9 +2,9 @@
 //!
 //! A .NET `BinaryWriter` file: "OriSave", version, a header the load menu shows (area name,
 //! completion, health, max health, energy, max energy, hours, minutes, seconds, world
-//! progression, completed, scene id, debug, order, difficulty, was killed, completed with
-//! everything, lowest difficulty, trial), then "SaveGameData", a data version and every
-//! scene: a 16-byte id and its objects, each a 16-byte id and a length-prefixed blob. Ori's
+//! progression, completed, scene id, debug, order, and in the Definitive Edition also
+//! difficulty, was killed, completed with everything, lowest difficulty, trial), then
+//! "SaveGameData", a data version and every scene: a 16-byte id and its objects, each a 16-byte id and a length-prefixed blob. Ori's
 //! own state lives in the master scene (all-zero id). Object ids and blob layouts as used by
 //! LiveSplit.OriDE's save manager (credited in THIRD_PARTY_NOTICES.md). Nothing is
 //! checksummed; the header's health and energy are written again from the edited values.
@@ -32,6 +32,10 @@ const ABILITY_NAMES: [&str; 43] = [
     "Soul Link Efficiency", "Split Flame", "Spark Flame", "Cinder Flame", "Ultra Split Flame", "Dash", "Light Burst",
     "Ultra Light Burst", "Charge Dash", "Air Dash", "Light Burst Efficiency",
 ];
+
+/// The original release writes header version 7 and keeps one byte for each ability before Dash.
+const ORIGINAL_VERSION: i32 = 7;
+const ORIGINAL_ABILITIES: usize = 37;
 
 /// Skills found in the world (the rest come from the ability tree).
 const SKILLS: [usize; 11] = [10, 2, 1, 4, 0, 3, 9, 8, 5, 37, 38];
@@ -84,8 +88,13 @@ struct Layout {
 
 impl Layout {
     fn obj(&self, hex: &str, min: usize) -> Option<usize> {
+        self.sized(hex, min).map(|o| o.0)
+    }
+
+    /// An object's offset and length.
+    fn sized(&self, hex: &str, min: usize) -> Option<(usize, usize)> {
         let g = guid(hex);
-        self.objects.iter().find(|(id, _, len)| *id == g && *len >= min).map(|o| o.1)
+        self.objects.iter().find(|(id, _, len)| *id == g && *len >= min).map(|o| (o.1, o.2))
     }
 }
 
@@ -95,13 +104,18 @@ fn layout(d: &[u8]) -> Option<Layout> {
         return None;
     }
     let version = c.i32()?;
-    if !(10..=20).contains(&version) {
+    let original = version == ORIGINAL_VERSION;
+    if !original && !(10..=20).contains(&version) {
         return None;
     }
     let area = String::from_utf8_lossy(c.str()?).into_owned();
     let head = c.p;
-    // 9 ints, completed, scene id, debug, order, difficulty, was killed, everything, lowest, trial.
-    c.take(36 + 1 + 16 + 1 + 4 + 4 + 1 + 1 + 4 + 1)?;
+    // 9 ints, completed, scene id, debug, order; then difficulty, was killed, everything,
+    // lowest, trial.
+    c.take(36 + 1 + 16 + 1 + 4)?;
+    if !original {
+        c.take(4 + 1 + 1 + 4 + 1)?;
+    }
     if c.str()? != b"SaveGameData" {
         return None;
     }
@@ -178,11 +192,12 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if let Some(o) = l.obj(DEATHS, 4) {
         b.ranged(&["Ori", "Deaths"], o, Kind::I32, 0, 999_999);
     }
-    if let Some(o) = l.obj(ABILITIES, ABILITY_NAMES.len()) {
-        for &i in &SKILLS {
+    if let Some((o, len)) = l.sized(ABILITIES, ORIGINAL_ABILITIES) {
+        let known = if len < ABILITY_NAMES.len() { ORIGINAL_ABILITIES } else { ABILITY_NAMES.len() };
+        for &i in SKILLS.iter().filter(|&&i| i < known) {
             b.field(&["Skills", ABILITY_NAMES[i]], o + i, Kind::B8);
         }
-        for (i, n) in ABILITY_NAMES.iter().enumerate() {
+        for (i, n) in ABILITY_NAMES[..known].iter().enumerate() {
             if !SKILLS.contains(&i) && i != 17 && i != 42 {
                 b.field(&["Ability tree", n], o + i, Kind::B8);
             }
@@ -250,6 +265,26 @@ mod tests {
         assert_eq!((hd(1), hd(2), hd(4)), (10, 10, 7));
         assert_eq!(out[l.obj(ABILITIES, 43).unwrap()], 1);
         assert!(!looks(&d[..d.len() - 1]));
+    }
+
+    #[test]
+    fn original_release_has_a_shorter_header_and_fewer_abilities() {
+        let de = sample();
+        let at = de.windows(12).position(|w| w == b"SaveGameData").unwrap() - 1;
+        let extra = 4 + 1 + 1 + 4 + 1;
+        let mut d = [&de[..at - extra], &de[at..]].concat();
+        d[8..12].copy_from_slice(&ORIGINAL_VERSION.to_le_bytes());
+        let blob = d.len() - ORIGINAL_ABILITIES - 6;
+        d.truncate(d.len() - 6);
+        d[blob - 4..blob].copy_from_slice(&(ORIGINAL_ABILITIES as i32).to_le_bytes());
+        assert!(looks(&d));
+        let mut doc = parse(&d).unwrap();
+        assert_eq!(doc.view.pointer("/Skills/Bash"), Some(&Value::Bool(false)));
+        assert_eq!(doc.view.pointer("/Skills/Dash"), None);
+        doc.set("/Ori/Max energy", Value::from(7)).unwrap();
+        let out = doc.to_bytes().unwrap();
+        let l = layout(&out).unwrap();
+        assert_eq!(i32::from_le_bytes(out[l.head + 16..l.head + 20].try_into().unwrap()), 7);
     }
 
     /// Runs of edits, those that add or remove something included, save and read back.

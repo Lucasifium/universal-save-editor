@@ -20,12 +20,11 @@ const CONSUMABLES: &[(i32, &str)] = &[
     (2, "Bandage"),
     (3, "First Aid Kit"),
     (4, "Ramune"),
-    // The game has one drink and one sweet more than the saves tell apart.
-    (5, "Divine Water or Kudzu Tea (1)"),
-    (6, "Divine Water or Kudzu Tea (2)"),
-    (7, "Higashi or Chocolate (1)"),
+    (5, "Divine Water"),
+    (6, "Kudzu Tea"),
+    (7, "Higashi"),
     (8, "Inari Sushi"),
-    (9, "Higashi or Chocolate (2)"),
+    (9, "Chocolate"),
     (10, "Yokan"),
     (11, "Arare"),
     (12, "Shriveled Abura-age"),
@@ -36,6 +35,7 @@ const CONSUMABLES: &[(i32, &str)] = &[
 const WEAPONS: &[(i32, &str)] = &[
     (0, "Steel Pipe"),
     (1, "Kitchen Knife"),
+    (2, "Sickle"),
     (3, "Lantern"),
     (4, "Fox Arm"),
     (5, "Naginata"),
@@ -123,6 +123,13 @@ mod tests {
         let inner = [&[0][..], &inner.concat(), &s("None"), &[0; 4]].concat();
         let data = [&(inner.len() as u32).to_le_bytes()[..], &inner].concat();
         [class.to_vec(), property("Data", "ArrayProperty", &["ByteProperty"], &data), s("None")].concat()
+    }
+
+    #[test]
+    fn drinks_and_sweets_have_their_own_names() {
+        let named: Vec<String> = [5, 6, 7, 9].into_iter().map(|id| called(CONSUMABLES, "Item", id)).collect();
+        assert_eq!(named, ["Divine Water", "Kudzu Tea", "Higashi", "Chocolate"]);
+        assert_eq!(called(WEAPONS, "Weapon", 2), "Sickle");
     }
 
     #[test]

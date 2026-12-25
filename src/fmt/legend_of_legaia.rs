@@ -70,16 +70,22 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let at = CHARACTERS + i * STRIDE;
         b.ranged(&["Characters", who, "Level"], at + LEVEL, Kind::U8, 1, 99);
         b.ranged(&["Characters", who, "Experience"], at, Kind::U32, 0, 9_999_999);
-        for (name, off) in [("Max HP", 0x104), ("HP", 0x106)] {
-            b.ranged(&["Characters", who, name], at + off, Kind::U16, 0, 9999);
-        }
-        for (name, off) in [("Max MP", 0x108), ("MP", 0x10A)] {
-            b.ranged(&["Characters", who, name], at + off, Kind::U16, 0, 999);
+        // The game works the maxima from +0x104 out again from the base values and the equipment, so
+        // they are only shown.
+        let word = |off: usize| u16::from_le_bytes([d[at + off], d[at + off + 1]]);
+        for (max, max_off, name, off, most) in [("Max HP", 0x104, "HP", 0x106, 9999), ("Max MP", 0x108, "MP", 0x10A, 999)] {
+            b.info(&["Characters", who, max], word(max_off));
+            b.ranged(&["Characters", who, name], at + off, Kind::U16, 0, most);
         }
         b.ranged(&["Characters", who, "AP"], at + 0x10E, Kind::U16, 0, 100);
         // The stats without equipment, which the game builds the shown ones from.
-        b.ranged(&["Stats", who, "Base maximum HP"], at + 0x11C, Kind::U16, 1, 9999);
-        b.ranged(&["Stats", who, "Base maximum MP"], at + 0x11E, Kind::U16, 0, 999);
+        for (name, base, shown, least, most) in [("Base maximum HP", 0x11C, 0x104, 1, 9999), ("Base maximum MP", 0x11E, 0x108, 0, 999)] {
+            b.ranged(&["Stats", who, name], at + base, Kind::U16, least, most);
+            // A maximum no accessory raises is a plain copy, written along.
+            if word(base) == word(shown) {
+                b.mirror(&["Stats", who, name], at + shown);
+            }
+        }
         for (k, name) in ["Agility", "Attack", "Upper defense", "Lower defense", "Speed", "Intelligence"].iter().enumerate() {
             b.ranged(&["Stats", who, name], at + 0x122 + k * 2, Kind::U16, 0, 999);
             // The shown stats from +0x110 are saved too. One that no accessory raises is a plain copy.
@@ -129,6 +135,9 @@ mod tests {
         doc.set("/General/Gold", 5000.into()).unwrap();
         doc.set("/Stats/Gala/Attack", 300.into()).unwrap();
         doc.set("/Characters/Noa/Level", 99.into()).unwrap();
+        // The maximum is shown; the base value takes its copy along.
+        assert!(!doc.editable.contains_key("/Characters/Gala/Max HP") && !doc.editable.contains_key("/Characters/Gala/Max MP"));
+        doc.set("/Stats/Gala/Base maximum HP", 500.into()).unwrap();
         doc.set("/Equipment/Vahn/Weapon", "Hero Boots".into()).unwrap_err();
         doc.set("/Equipment/Vahn/Weapon", "Chaos Breaker".into()).unwrap();
         let out = doc.to_bytes().unwrap();
@@ -136,6 +145,8 @@ mod tests {
         // Gala's record starts at 0xDF0: the attack without equipment and the shown one.
         assert_eq!((&out[0xF14..0xF16], &out[0xF02..0xF04]), (&[0x2C, 1][..], &[0x2C, 1][..]));
         assert_eq!((out[GOLD], out[0xB0C], out[0x760]), (0x88, 99, 0x27));
+        // Gala's maximum HP and its base, both 0 at open.
+        assert_eq!((&out[0xEF4..0xEF6], &out[0xF0C..0xF0E]), (&[0xF4, 1][..], &[0xF4, 1][..]));
         d[SUM] ^= 1;
         assert!(!looks_like(&d));
     }

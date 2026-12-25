@@ -105,6 +105,8 @@ const TRAITS: &[(u64, &str)] = &[
     (33, "Clumsy"),
     (34, "EHS"),
     (35, "Glaucoma"),
+    (36, "Clonus"),
+    (37, "Prosopagnosia"),
     (100, "Adopted"),
 ];
 
@@ -317,7 +319,7 @@ pub fn parse_player(d: &[u8]) -> Result<TreeDoc, String> {
         b.pick(&["Archmage spells", name], spells + i, Kind::U8, &opts);
     }
     debug_assert_eq!(spells + 3, p.len_front);
-    let note = crate::i18n::tx("Close the game first. If the profile folder holds AutoSave_ copies of these files the game loads those: edit them too, or remove them. Gold shows in the castle (the toll takes it when a run begins).");
+    let note = crate::i18n::tx("Close the game first. If the profile folder holds AutoSave_ copies of these files the game loads those: edit them too, or remove them. Gold shows in the castle (the toll takes it when a run begins). Health and mana count only when a run goes on inside the castle: the manor fills both up, and neither goes above the heir's maximum.");
     Ok(b.finish(PLAYER_KIND, Checksum::None).with_note(note))
 }
 
@@ -371,6 +373,15 @@ mod tests {
         d.extend_from_slice(&[1, 2, 3]);
         d.extend_from_slice(&[9, 9, 9, 9, 9, 9]); // newer data after the front
         d
+    }
+
+    #[test]
+    fn every_trait_of_the_game_is_known() {
+        let mut d = character();
+        (d[17], d[18]) = (36, 37);
+        let doc = parse_player(&d).unwrap();
+        assert_eq!(doc.view.pointer("/Character/Trait 1").unwrap(), "Clonus");
+        assert_eq!(doc.view.pointer("/Character/Trait 2").unwrap(), "Prosopagnosia");
     }
 
     #[test]

@@ -12,7 +12,7 @@
 //!   (Windows byte order), then records; `0000` in them is the u32 count.
 //!
 //! Groschen are items of kind `5ef63059-322e-4e1b-abe8-926e100c770e` (the id the first game's
-//! console commands use for money). Every other stack is listed by its kind's name
+//! console commands use for money), counted in tenths of a groschen. Every other stack is listed by its kind's name
 //! (`kcd2_items`) under its group; counts of ammunition, herbs, food and potions and crafting
 //! materials can be changed. Counts are changed in place, so nothing moves. Skills and stats
 //! are stored as experience whose scale isn't known, so they aren't shown.
@@ -227,7 +227,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             None => b.info(&path, 1u64),
         }
     }
-    Ok(b.finish(KIND, Checksum::None))
+    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("The game counts groschen in tenths: 1234 here is 123.4 groschen in the game.")))
 }
 
 #[cfg(test)]

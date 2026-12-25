@@ -13,6 +13,8 @@ const ZENNY: usize = 0x5B4;
 const BAGS: usize = 0x5CC;
 /// Pairs of an item number and how many there are.
 const PLACES: usize = 128;
+/// From one bag to the next: items, weapons, armor, accessories.
+const BAG: usize = 0x200;
 
 #[rustfmt::skip]
 const ITEMS: [&str; 119] = [
@@ -174,7 +176,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for (n, (bag, names)) in bags.into_iter().enumerate() {
         let mut seen: Vec<u8> = vec![];
         for p in 0..PLACES {
-            let at = BAGS + 2 * (n * PLACES + p);
+            let at = BAGS + n * BAG + 2 * p;
             let Some(name) = names.get(usize::from(d[at])).filter(|_| le16(d, at) > 0xFF && d[at] != 0) else { continue };
             // Two stacks of one item are told apart by a number.
             let stacks = seen.iter().filter(|&&s| s == d[at]).count();
@@ -204,10 +206,15 @@ mod tests {
         }
         d[BAGS + 2] = 1;
         d[BAGS + 3] = 4;
+        // One of the first weapon, one of the second accessory.
+        d[0x7CC..0x7CE].copy_from_slice(&[1, 2]);
+        d[0xBCC..0xBCE].copy_from_slice(&[2, 1]);
         fix(&mut d);
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
         assert_eq!(doc.view.pointer(&format!("/Bag/Items/{}", ITEMS[1])).unwrap(), 4);
+        assert_eq!(doc.view.pointer(&format!("/Bag/Weapons/{}", WEAPONS[1])).unwrap(), 2);
+        assert_eq!(doc.view.pointer(&format!("/Bag/Accessories/{}", ACCESSORIES[2])).unwrap(), 1);
         doc.set("/Characters/C/Max HP", 900.into()).unwrap();
         doc.set("/Party/Zenny", 5000.into()).unwrap();
         let out = doc.to_bytes().unwrap();

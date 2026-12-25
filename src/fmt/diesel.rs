@@ -201,9 +201,10 @@ fn payday(d: &[u8], root: &Node) -> Option<TreeDoc> {
     // The other files of the folder (settings) hold no experience.
     let earned = root.get(&["ExperienceManager", "total"])?;
     let mut b = Builder::new(d);
-    // Four trees of 48, 48, 49 and 48 levels make the game's highest reputation of 193.
-    for (key, name, most) in [("1", tx("Assault"), 48), ("2", tx("Sharpshooter"), 48), ("3", tx("Support"), 49), ("4", tx("Technician"), 48)] {
-        count(&mut b, &["Levels", name], root.get(&["UpgradesManager", "progress", key]), most);
+    // Four trees of 48 levels each. The 193rd and last level of reputation goes to whichever tree
+    // is being levelled then, so any one of them can hold 49.
+    for (key, name) in [("1", tx("Assault")), ("2", tx("Sharpshooter")), ("3", tx("Support")), ("4", tx("Technician"))] {
+        count(&mut b, &["Levels", name], root.get(&["UpgradesManager", "progress", key]), 49);
     }
     count(&mut b, &["Crew", tx("Total earned")], Some(earned), 16_000_000);
     let next = root.get(&["ExperienceManager", "next_level_data"]);
@@ -392,7 +393,7 @@ mod tests {
         assert_eq!(doc.kind_name, PAYDAY);
         assert_eq!(doc.to_bytes().unwrap(), d);
         doc.set("/Levels/Support", 49.into()).unwrap();
-        assert!(doc.set("/Levels/Assault", 49.into()).is_err());
+        assert!(doc.set("/Levels/Assault", 50.into()).is_err());
         doc.set("/Crew/Total earned", 1_000_000.into()).unwrap();
         doc.set("/Weapons/AMCAR-4/Kills", 8.into()).unwrap();
         let out = doc.to_bytes().unwrap();

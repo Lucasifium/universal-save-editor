@@ -36,7 +36,7 @@ cols = [
     ["Level", "/level"],
     ["Experience", "/xp"],
     ["Health", "/hp"],
-    ["Max health", "/max-hp"],
+    ["Base max health", "/max-hp"],
     ["Bravery", "/bravery"],
     ["Armor", "/armor/currentArmor"],
 ]

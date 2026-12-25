@@ -12,7 +12,7 @@ pub const SLOT: &[F] = &[
     F { path: &["General", "General", "Rupees"], at: 0x204c, kind: Kind::U16, shift: 0, width: 16, be: true, max: 5000, opts: &[] },
     F { path: &["General", "General", "Magic Level"], at: 0x205b, kind: Kind::U8, shift: 0, width: 8, be: false, max: -1, opts: &[("-", 0), ("Normal", 16), ("Double", 32)] },
     F { path: &["General", "General", "Hurricane Spin"], at: 0x266b, kind: Kind::U8, shift: 5, width: 1, be: false, max: -1, opts: &[("-", 0), ("Mastered", 1)] },
-    F { path: &["General", "General", "Moon Phase"], at: 0x2070, kind: Kind::U16, shift: 0, width: 16, be: true, max: -1, opts: &[] },
+    F { path: &["General", "General", "Days passed"], at: 0x2070, kind: Kind::U16, shift: 0, width: 16, be: true, max: -1, opts: &[] },
     F { path: &["General", "General", "Wind Direction"], at: 0x2074, kind: Kind::U8, shift: 0, width: 8, be: false, max: -1, opts: &[("East", 0), ("South-East", 32), ("South", 64), ("South-West", 96), ("West", 128), ("North-West", 160), ("North", 192), ("North-East", 224)] },
     F { path: &["Inventory", "Equipment", "Sword"], at: 0x2056, kind: Kind::U8, shift: 0, width: 8, be: false, max: -1, opts: &[("Hero's Sword", 56), ("Master Sword", 57), ("Master Sword (Half)", 58), ("Master Sword (Restored)", 62), ("-", 255)] },
     F { path: &["Inventory", "Equipment", "Shield"], at: 0x2057, kind: Kind::U8, shift: 0, width: 8, be: false, max: -1, opts: &[("Hero's Shield", 59), ("Mirror Shield", 60), ("-", 255)] },

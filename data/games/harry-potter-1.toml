@@ -7,7 +7,7 @@ subtitle = '''A .usa file from the Save folder. Beans and house points. Close th
 tiles = [
     ["Map", "/Save/Level"],
     ["Bertie Bott's Beans", "/Player/Bertie Bott's Beans"],
-    ["Points Harry earned", "/Player/Points Harry earned"],
+    ["Gryffindor", "/Player/Gryffindor"],
 ]
 
 [[sections]]

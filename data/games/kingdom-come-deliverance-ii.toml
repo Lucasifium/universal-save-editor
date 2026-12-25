@@ -5,13 +5,13 @@ kind = "Kingdom Come: Deliverance II save"
 markers = ["/Henry/Items carried"]
 subtitle = '''<name>.whs from Saved Games\kingdomcome2\saves\playline<n>. Henry's groschen and everything he carries, by name and in groups; the counts of ammunition, herbs, food and potions and crafting materials can be changed. The save is unpacked, changed and packed again, and its MD5 check is made again. Close the game first.'''
 tiles = [
-    ["Groschen", "/Henry/Groschen"],
+    ["Groschen (in tenths)", "/Henry/Groschen"],
 ]
 
 [[sections]]
 title = "Henry"
 rows = [
-    ["Groschen", "/Henry/Groschen"],
+    ["Groschen (in tenths)", "/Henry/Groschen"],
     ["Items carried", "/Henry/Items carried"],
     ["Place", "/Save/Place"],
 ]

@@ -47,9 +47,10 @@ const OVERDOSE_WEAPONS: [(&str, &str); 8] = [
     ("Ectoplasmer", "Ectoplasmer"),
     ("Egg Bomb", "EggBomb"),
 ];
-const NECRO_AMMO: [(&str, &str, i64); 24] = [
-    ("Colt", "Colt", 280),
-    ("Luger", "Luger", 280),
+/// Both pistols draw on `Ammo.Colt`, as each weapon's `AmmoType1` says; no weapon draws on
+/// `Ammo.Luger`.
+const NECRO_AMMO: [(&str, &str, i64); 23] = [
+    (tx("Colt and Luger pistols"), "Colt", 280),
     ("MP 18", "Mp18", 320),
     ("BAR 1918", "Bar1918", 200),
     ("MG 08-15", "MiniGun", 300),
@@ -313,12 +314,12 @@ mod tests {
         assert!(looks(&d));
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
-        doc.set("/Ammunition/Colt", 280.into()).unwrap();
-        assert!(doc.set("/Ammunition/Colt", 281.into()).is_err());
+        doc.set("/Ammunition/Colt and Luger pistols", 280.into()).unwrap();
+        assert!(doc.set("/Ammunition/Colt and Luger pistols", 281.into()).is_err());
         doc.set("/Player/Health", 100.into()).unwrap();
         let out = doc.to_bytes().unwrap();
         assert!(out.ends_with(NECRO_END));
         let back = parse(&out).unwrap();
-        assert_eq!((&back.view["Ammunition"]["Colt"], &back.view["Player"]["Health"]), (&280.into(), &100.0.into()));
+        assert_eq!((&back.view["Ammunition"]["Colt and Luger pistols"], &back.view["Player"]["Health"]), (&280.into(), &100.0.into()));
     }
 }

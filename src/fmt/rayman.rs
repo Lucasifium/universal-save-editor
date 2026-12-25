@@ -46,7 +46,8 @@ fn fix(d: &mut Vec<u8>) {
     for (_, unlock, list) in LEVELS.iter().filter(|l| !l.2.is_empty()) {
         let n = list.iter().filter(|(at, bit)| d[*at] >> bit & 1 == 1).count() as u32;
         cages += n;
-        d[*unlock] = (d[*unlock] & 1) | (n as u8 * 4);
+        // The count is bits 2 to 4; the others say whether the level is unlocked or unlocking.
+        d[*unlock] = (d[*unlock] & !0x1C) | (n as u8 * 4);
     }
     let pct = format!("{:03}", cages * 100 / 102);
     d[0xf..0x12].copy_from_slice(pct.as_bytes());

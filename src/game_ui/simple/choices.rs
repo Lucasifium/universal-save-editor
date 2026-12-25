@@ -64,6 +64,8 @@ pub const SUMS: &[(&str, &str, &str, &str)] = &[("Alaskan Road Truckers", "/Curr
 /// is set to the same number, so the two never disagree. A copy that is a yes or no ("owned" beside
 /// a count) is set to whether the number is above 0, and a copy kept as text stays text.
 pub const MIRRORS: &[(&str, &str, &str)] = &[
+    // Some saves write the colony's name element twice.
+    ("Planetbase", "/save-game/colony/name/0/@value", "/save-game/colony/name/1/@value"),
     // The load menu's own copies.
     ("Parisian Brasserie Simulator", "/BrasserieManager/fMoney", "/SaveInfo/fMoney"),
     ("Parisian Brasserie Simulator", "/BrasserieManager/fSatisfaction", "/SaveInfo/fCustomerSatisfaction"),
@@ -186,7 +188,8 @@ pub const MIRRORS: &[(&str, &str, &str)] = &[
     ("Ultimate Fishing Simulator", "/BAIT_YOUNG_FISH_S_01_amount", "/BAIT_YOUNG_FISH_S_01_isBought"),
     ("Ultimate Fishing Simulator", "/BAIT_YOUNG_FISH_M_01_amount", "/BAIT_YOUNG_FISH_M_01_isBought"),
     ("Ultimate Fishing Simulator", "/BAIT_YOUNG_FISH_L_01_amount", "/BAIT_YOUNG_FISH_L_01_isBought"),
-    // Info.cfg is what the save list reads; it repeats the two scales of the adventure.
+    // Info.cfg is what the save list reads; it repeats the turn and the two scales of the adventure.
+    ("King Arthur: Knight's Tale", "/Adventure.cfg/Turn", "/Info.cfg/AdventureRound"),
     ("King Arthur: Knight's Tale", "/Adventure.cfg/Morality", "/Info.cfg/Morality"),
     ("King Arthur: Knight's Tale", "/Adventure.cfg/Religin", "/Info.cfg/Religion"),
 ];
@@ -305,6 +308,7 @@ mod lookup_tests {
         let root = serde_json::json!({});
         assert_eq!(super::super::copies(i, &root, "/Adventure.cfg/Morality"), ["/Info.cfg/Morality"]);
         assert_eq!(super::super::copies(i, &root, "/Adventure.cfg/Religin"), ["/Info.cfg/Religion"]);
+        assert_eq!(super::super::copies(i, &root, "/Adventure.cfg/Turn"), ["/Info.cfg/AdventureRound"]);
     }
 
     #[test]
@@ -360,19 +364,56 @@ mod lookup_tests {
         let at = |name: &str| super::super::all().iter().position(|s| s.name == name).unwrap() as u16;
         let rad = at("Rad Rodgers");
         let root = serde_json::json!({"Progress": {"TotalGems": 30, "LevelProgress": [{"PickedUpGems": 15}, {"PickedUpGems": 20}]}});
-        let got = super::super::worked_out(rad, &root, "/Progress/LevelProgress/0/PickedUpGems", &10.into());
+        let got = super::super::worked_out(rad, &root, &root, "/Progress/LevelProgress/0/PickedUpGems", &10.into());
         assert_eq!(got, [("/Progress/TotalGems".to_string(), serde_json::json!(35))]);
 
         let rank = at("Schedule I: rank");
         let root = serde_json::json!({"Rank": 4, "Tier": 2, "XP": 400, "TotalXP": 11650});
-        let got = super::super::worked_out(rank, &root, "/XP", &375.into());
+        let got = super::super::worked_out(rank, &root, &root, "/XP", &375.into());
         assert_eq!(got, [("/TotalXP".to_string(), serde_json::json!(11675))]);
         let root = serde_json::json!({"Rank": 4, "Tier": 2, "XP": 375, "TotalXP": 16386});
-        let got = super::super::worked_out(rank, &root, "/TotalXP", &11650.into());
+        let got = super::super::worked_out(rank, &root, &root, "/TotalXP", &11650.into());
         assert_eq!(got, [("/Rank".to_string(), 5.into()), ("/Tier".to_string(), 1.into()), ("/XP".to_string(), 1011.into())]);
+        let root = serde_json::json!({"Rank": 9, "Tier": 5, "XP": 589, "TotalXP": 54669});
+        let got = super::super::worked_out(rank, &root, &root, "/Tier", &4.into());
+        assert!(got.is_empty());
+        let root = serde_json::json!({"Rank": 9, "Tier": 5, "XP": 589, "TotalXP": 55514});
+        let got = super::super::worked_out(rank, &root, &root, "/XP", &0.into());
+        assert!(got.is_empty());
+        let root = serde_json::json!({"Rank": 9, "Tier": 4, "XP": 1819, "TotalXP": 55514});
+        let got = super::super::worked_out(rank, &root, &root, "/TotalXP", &54669.into());
+        assert_eq!(got, [("/Tier".to_string(), 5.into()), ("/XP".to_string(), 589.into())]);
         // A total that never fitted the rank stays as it is.
         let root = serde_json::json!({"Rank": 4, "Tier": 2, "XP": 400, "TotalXP": 7});
-        assert!(super::super::worked_out(rank, &root, "/XP", &375.into()).is_empty());
+        assert!(super::super::worked_out(rank, &root, &root, "/XP", &375.into()).is_empty());
+    }
+
+    #[test]
+    fn banner_saga_people_totals_go_along() {
+        let at = super::super::all().iter().position(|s| s.name == "The Banner Saga").unwrap() as u16;
+        let people = |fighters: &str, combatants: &str| serde_json::json!({"vars": {"num_fighters": fighters, "num_varl": "56", "num_peasants": "410", "num_combatants": combatants, "num_population": "621"}});
+        let ptr = "/vars/num_fighters";
+        // "200" typed digit by digit.
+        for (typed, before, total) in [("2", "155", "58"), ("20", "2", "76"), ("200", "20", "256")] {
+            let got = super::super::worked_out(at, &people("155", "211"), &people(typed, "0"), ptr, &before.into());
+            assert_eq!(got[0], ("/vars/num_combatants".to_string(), serde_json::json!(total)));
+        }
+        // A total that didn't fit its parts in the file stays as it is.
+        let got = super::super::worked_out(at, &people("155", "58"), &people("200", "58"), ptr, &"2".into());
+        assert_eq!(got, [("/vars/num_population".to_string(), serde_json::json!("666"))]);
+    }
+
+    #[test]
+    fn rogue_trader_profit_factor_in_force_goes_along() {
+        let at = super::super::all().iter().position(|s| s.name == "Warhammer 40,000: Rogue Trader").unwrap() as u16;
+        let ptr = "/player/ProfitFactor/InitialValue";
+        let factor = |base: i64, current: i64| serde_json::json!({"player": {"ProfitFactor": {"InitialValue": base, "Current": current, "ModifiersTotal": [{"Value": 53.0}, {"Value": -2.0}]}}});
+        let got = |file: i64, now: i64| super::super::worked_out(at, &factor(10, file), &factor(now, 0), ptr, &2.into());
+        assert_eq!(got(61, 20), [("/player/ProfitFactor/Current".to_string(), serde_json::json!(71.0))]);
+        // The file's own figure comes back with its base.
+        assert_eq!(got(61, 10), [("/player/ProfitFactor/Current".to_string(), serde_json::json!(61))]);
+        // A figure that didn't add up in the file stays as it is.
+        assert!(got(53, 20).is_empty());
     }
 
     #[test]

@@ -18,7 +18,8 @@ const LONGEST_TIMER: usize = 6000;
 const RECORD_VERSION: u8 = 6;
 const LZW: u8 = 1;
 
-/// Counts are one byte each. Room is left for what is picked up later.
+/// Counts are one byte each. Room is left for what is picked up later. Ammunition is counted in
+/// full clips; the rounds left in an opened clip are kept apart and are not shown.
 const MOST: i64 = 250;
 const AMMO: [&str; 15] = [
     "Standard rounds (ML-41)", "Teflon rounds (ML-41)", "Needle darts (SV-23)", "Tranq darts (SV-23)", "Hollow-tip rounds (2100)", "Heavy slugs (2100)", "Rubber slugs (DC-05)", "Magnesium-tip shells (Mark III)",
@@ -155,7 +156,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.ranged(&["Difficulty", kind], 0x15 + i, Kind::U8, 0, if i == 1 { 2 } else { 3 });
         }
     }
-    for (group, names, at) in [("Ammo", &AMMO[..], 0x32B), ("Patches", &PATCHES[..], 0x349), ("Explosives", &EXPLOSIVES[..], 0x350)] {
+    for (group, names, at) in [("Ammo clips", &AMMO[..], 0x32B), ("Patches", &PATCHES[..], 0x349), ("Explosives", &EXPLOSIVES[..], 0x350)] {
         let at = at - less;
         for (i, name) in names.iter().enumerate() {
             if i64::from(old[at + i]) <= MOST {
@@ -232,11 +233,11 @@ mod tests {
             let mut doc = parse(&d).unwrap();
             assert_eq!(doc.to_bytes().unwrap(), d);
             assert_eq!(doc.view["Hacker"]["Health"], 159);
-            assert_eq!(doc.view["Ammo"]["Standard rounds (ML-41)"], 12);
+            assert_eq!(doc.view["Ammo clips"]["Standard rounds (ML-41)"], 12);
             assert_eq!(doc.view["Patches"]["Medipatch"], 3);
             assert!(doc.set("/Difficulty/Mission", 3.into()).is_err());
-            assert!(doc.set("/Ammo/Rail clips (MM-76)", 251.into()).is_err());
-            for (path, n) in [("/Hacker/Health", 255), ("/Difficulty/Combat", 0), ("/Ammo/Rail clips (MM-76)", 40), ("/Explosives/Earth Shakers", 1)] {
+            assert!(doc.set("/Ammo clips/Rail clips (MM-76)", 251.into()).is_err());
+            for (path, n) in [("/Hacker/Health", 255), ("/Difficulty/Combat", 0), ("/Ammo clips/Rail clips (MM-76)", 40), ("/Explosives/Earth Shakers", 1)] {
                 doc.set(path, n.into()).unwrap();
             }
             let new = doc.to_bytes().unwrap();

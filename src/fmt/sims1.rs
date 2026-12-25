@@ -178,7 +178,15 @@ fn person(b: &mut Builder, path: &[&str], d: &[u8], data: usize) {
     let age = i16::from_le_bytes([d[at(AGE)], d[at(AGE) + 1]]);
     let gender = i16::from_le_bytes([d[at(GENDER)], d[at(GENDER) + 1]]);
     p.push("About");
-    b.info(&p, format!("{} {}", if age == 0 { "Child," } else { "Adult," }, if gender == 0 { "male" } else { "female" }));
+    // The age is in years (a child has 9, an adult 27). The gender's lowest bit says female; pets
+    // add 2 for a dog or 4 for a cat.
+    let kind = match gender {
+        2 | 3 => "Dog,",
+        4 | 5 => "Cat,",
+        _ if age < 18 => "Child,",
+        _ => "Adult,",
+    };
+    b.info(&p, format!("{kind} {}", if gender & 1 == 0 { "male" } else { "female" }));
     p.pop();
     for (group, list) in [("Personality", &PERSONALITY[..]), ("Skills", &SKILLS[..])] {
         for (name, i) in list {
@@ -257,11 +265,11 @@ pub(crate) mod tests {
         nbrs.extend(0x49i32.to_le_bytes());
         nbrs.extend(b"SRBN");
         nbrs.extend(4i32.to_le_bytes());
-        nbrs.extend(sim("user00001", 0xA, 0x1111, &[(7, 300), (10, 450), (56, 4), (58, 1), (63, 20), (65, 1)]));
+        nbrs.extend(sim("user00001", 0xA, 0x1111, &[(7, 300), (10, 450), (56, 4), (58, 27), (63, 20), (65, 1)]));
         // A removed entry is a lone zero.
         nbrs.extend(0i32.to_le_bytes());
-        nbrs.extend(sim("user02", 4, 0x2222, &[(18, 1000), (58, 0)]));
-        nbrs.extend(sim("npc_maid", 0xA, 0x9999, &[(2, 500)]));
+        nbrs.extend(sim("user02", 4, 0x2222, &[(18, 1000), (58, 9)]));
+        nbrs.extend(sim("npc_maid", 0xA, 0x9999, &[(2, 500), (58, 27), (65, 5)]));
         d.extend(chunk(b"NBRS", 1, &nbrs));
         d
     }
@@ -282,6 +290,7 @@ pub(crate) mod tests {
         assert_eq!(v(&doc, "/Families/Goth/Sims/user02/Skills/Logic"), Some(Value::from(1000)));
         assert_eq!(v(&doc, "/Families/Goth/Sims/user02/About"), Some(Value::from("Child, male")));
         assert_eq!(v(&doc, "/Families/Goth/Sims/user02/Job performance"), None);
+        assert_eq!(v(&doc, "/Other Sims/npc_maid (00009999)/About"), Some(Value::from("Cat, female")));
         assert_eq!(v(&doc, "/Other Sims/npc_maid (00009999)/Personality/Nice"), Some(Value::from(500)));
         assert_eq!(doc.to_bytes().unwrap(), d);
         doc.set("/Families/Goth/Funds", Value::from(9_999_999)).unwrap();

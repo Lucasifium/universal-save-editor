@@ -114,7 +114,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         return Err("no Ocarina of Time file has been started".into());
     }
     let mut doc = b.finish(KIND, Checksum::Touched(fix));
-    doc.rule(std::sync::Arc::new(MagicMeter));
+    MagicMeter::link(&mut doc);
     Ok(doc.with_note(crate::i18n::tx("Close the emulator first. Health is in sixteenths of a heart. Each edited file's sum is made again and its backup copy is updated.")))
 }
 
@@ -124,6 +124,11 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 pub(super) struct MagicMeter;
 
 impl MagicMeter {
+    /// Links each file's meter to its level.
+    pub(super) fn link(doc: &mut TreeDoc) {
+        doc.rule(std::sync::Arc::new(MagicMeter));
+    }
+
     fn most(ptr: &str, view: &Value) -> Option<i64> {
         view.pointer(&format!("{ptr} Level")).and_then(Value::as_str).map(|l| match l {
             "Double" => 96,
@@ -170,8 +175,9 @@ fn fix(d: &mut Vec<u8>, touched: &[usize]) {
             d[b + 0x5c] = u8::from(level == 2);
             d[b + 0x53] = d[b + 0x53].min(match level { 0 => 0, 1 => 48, _ => 96 });
         }
-        if has(0x4e) || has(0x5d) {
-            d[b + 0xef] = if d[b + 0x5d] != 0 { (u16::from_be_bytes([d[b + 0x4e], d[b + 0x4f]]) / 16) as u8 } else { 0 };
+        // How many hearts have the white border: all twenty once Double Defense is had.
+        if has(0x5d) {
+            d[b + 0xef] = if d[b + 0x5d] != 0 { 20 } else { 0 };
         }
         if has(0x91) {
             d[b + 0x88] = match d[b + 0x91] & 0xf {
@@ -239,6 +245,33 @@ mod tests {
         let out = doc.to_bytes().unwrap();
         assert_eq!(from_gci(&out, 0x6044).unwrap()[0x54..0x56], 99u16.to_be_bytes());
         assert_eq!(out.len(), g.len());
+    }
+
+    /// Double Defense borders all twenty hearts, and a dungeon without keys holds -1.
+    #[test]
+    fn double_defense_and_missing_keys() {
+        let mut d = sample();
+        d[0xdf] = 0xff;
+        fix(&mut d, &[0x50]);
+        let mut doc = parse(&d).unwrap();
+        assert_eq!(doc.view.pointer("/File 1/Dungeons/Forest Temple/Keys").unwrap(), -1);
+        doc.set("/File 1/General/Double Defense", "Acquired".into()).unwrap();
+        assert_eq!(doc.to_bytes().unwrap()[0xef], 20);
+    }
+
+    /// The meter takes what its level holds: nothing, 48 or 96.
+    #[test]
+    fn magic_goes_as_far_as_its_level() {
+        for (level, most) in [(0, 0), (1, 48), (2, 96)] {
+            let mut d = sample();
+            d[0x52] = level;
+            fix(&mut d, &[0x52]);
+            let mut doc = parse(&d).unwrap();
+            doc.set("/File 1/General/Magic", most.into()).unwrap();
+            assert!(doc.set("/File 1/General/Magic", (most + 1).into()).is_err());
+            doc.set("/File 1/General/Magic Level", "-".into()).unwrap();
+            assert_eq!(doc.view.pointer("/File 1/General/Magic").unwrap(), 0);
+        }
     }
 
     /// An item put on a C button comes with the inventory slot it lies in.

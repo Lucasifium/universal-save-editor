@@ -4,7 +4,7 @@ use super::F;
 use crate::fmt::fields::Kind;
 
 pub const SAVE: &[F] = &[
-    F { path: &["General", "Coins (stored as tenths: 10 per coin)"], at: 0x200, kind: Kind::U32, shift: 0, width: 32, be: true, max: 99990, opts: &[] },
+    F { path: &["General", "Coins (stored as tenths: 10 per coin)"], at: 0x200, kind: Kind::U32, shift: 0, width: 32, be: true, max: 9999, opts: &[] },
     F { path: &["Unlocked challengers", "Luigi"], at: 0x21, kind: Kind::U8, shift: 1, width: 1, be: false, max: -1, opts: &[("Locked", 0), ("Unlocked", 1)] },
     F { path: &["Unlocked challengers", "Jigglypuff"], at: 0x21, kind: Kind::U8, shift: 4, width: 1, be: false, max: -1, opts: &[("Locked", 0), ("Unlocked", 1)] },
     F { path: &["Unlocked challengers", "Mewtwo"], at: 0x21, kind: Kind::U8, shift: 3, width: 1, be: false, max: -1, opts: &[("Locked", 0), ("Unlocked", 1)] },

@@ -286,7 +286,7 @@ fn roster(ui: &mut Ui, cx: &mut GameCtx) {
             });
         });
         widgets::sticky_headers(ui, "dd_roster", out.inner_rect);
-        ui.weak(tr("Stress 0\u{2013}200 (100 brings an affliction or virtue). Weapon and armour ranks count from 0 (a recruit's gear) to 4 (fully upgraded). HP is the value stored for the hero now. The level follows resolve XP."));
+        ui.weak(tr("Stress 0\u{2013}200 (100 brings an affliction or virtue). Weapon and armour ranks count from 0 (a recruit's gear) to 4 (fully upgraded). The game also keeps each rank as purchases in persist.upgrades.json, which are not changed here, so it can set a rank back from them. HP counts for a hero on an expedition; for one in town it is a leftover, often 1. The level follows resolve XP."));
     });
     panel(ui, "Hero details", |ui| {
         let id = egui::Id::new("dd_hero_pick");

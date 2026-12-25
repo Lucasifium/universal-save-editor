@@ -33,8 +33,10 @@ fn money_at(d: &[u8]) -> Option<usize> {
     (1..=200).contains(&u32_at(d, 0x14)?).then_some(p)
 }
 
-/// cap: the most of one thing a public save with everything collected holds.
+/// cap: the most of one thing, unless the save already holds more of it.
 const MOST: u64 = 99;
+/// cap: the most for a stack already above 99, as the Definitive Edition allows.
+const BIG: u64 = 999;
 /// cap: a workbench upgrades a weapon three times.
 const UPGRADES: u64 = 3;
 /// The bytes between two items are at most the headings of a new list.
@@ -193,6 +195,8 @@ pub fn pack(original: &[u8], json: &[u8]) -> Result<Vec<u8>, String> {
                 if one[key] == old[key] {
                     continue;
                 }
+                let held = old[key].as_u64().unwrap_or(0);
+                let most = if key == "Amount" && held > most { held.max(BIG) } else { most };
                 let n = one[key].as_u64().filter(|n| *n <= most).ok_or(format!("{key} must be between 0 and {most}"))?;
                 out[at..at + 4].copy_from_slice(&(n as u32).to_le_bytes());
             }
@@ -238,6 +242,19 @@ mod tests {
         }
         d.extend([0u8; 40]);
         d
+    }
+
+    #[test]
+    fn a_stack_above_99_can_still_be_raised() {
+        let mut d = sample();
+        let nails = items(&d, money_at(&d).unwrap()).into_iter().find(|i| i.list() == Some(PARTS)).unwrap().count();
+        d[nails..nails + 4].copy_from_slice(&658u32.to_le_bytes());
+        let mut v: Value = serde_json::from_slice(&open(&d).unwrap()).unwrap();
+        v[PARTS][0]["Amount"] = json!(999);
+        let out = pack(&d, &serde_json::to_vec(&v).unwrap()).unwrap();
+        assert_eq!(u32_at(&out, nails), Some(999));
+        v[PARTS][0]["Amount"] = json!(1000);
+        assert!(pack(&d, &serde_json::to_vec(&v).unwrap()).is_err());
     }
 
     #[test]

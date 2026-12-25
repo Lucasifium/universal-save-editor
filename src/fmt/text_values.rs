@@ -36,6 +36,8 @@ struct Leaf {
 struct Text {
     raw: Vec<u8>,
     leaves: Vec<Leaf>,
+    /// Second places of a value: the leaf, and where the same number is written again.
+    copies: Vec<(usize, Range<usize>)>,
     /// The file the text was taken from, and what puts it back in there.
     outer: Option<(Vec<u8>, Wrap)>,
 }
@@ -63,6 +65,9 @@ impl Backend for Text {
                     continue;
                 }
             };
+            for (_, at) in self.copies.iter().filter(|c| c.0 == *id) {
+                p.add(at.start, at.end, text.clone().into_bytes());
+            }
             let text = match &leaf.around {
                 Some((before, after)) => format!("{before}{text}{after}"),
                 None => text,
@@ -119,6 +124,7 @@ pub struct TextValues<'a> {
     raw: &'a [u8],
     view: Map<String, Value>,
     leaves: Vec<Leaf>,
+    copies: Vec<(usize, Range<usize>)>,
     editable: HashMap<String, usize>,
     outer: Option<(Vec<u8>, Wrap)>,
 }
@@ -144,7 +150,7 @@ pub fn quoted(d: &[u8], tag: &Range<usize>, name: &str) -> Option<Range<usize>> 
 
 impl<'a> TextValues<'a> {
     pub fn new(raw: &'a [u8]) -> Self {
-        Self { raw, view: Map::new(), leaves: vec![], editable: HashMap::new(), outer: None }
+        Self { raw, view: Map::new(), leaves: vec![], copies: vec![], editable: HashMap::new(), outer: None }
     }
 
     fn put(&mut self, path: &[&str], v: Value) -> String {
@@ -230,6 +236,14 @@ impl<'a> TextValues<'a> {
         }
     }
 
+    /// The number at `path` is kept at `at` as well, and both are written. Not for bits.
+    pub fn also(&mut self, path: &[&str], at: Range<usize>) {
+        let ptr = path.iter().fold(String::new(), |p, k| child(&p, k));
+        if let Some(&leaf) = self.editable.get(&ptr) {
+            self.copies.push((leaf, at));
+        }
+    }
+
     /// Like `tick`, for a value written as `false` or `true`.
     pub fn flag(&mut self, path: &[&str], at: Option<Range<usize>>) {
         let Some((at, on)) = at.and_then(|at| Some((at.clone(), number::<bool>(self.raw, &at)?))) else { return };
@@ -242,7 +256,7 @@ impl<'a> TextValues<'a> {
     }
 
     pub fn finish(self, kind: &'static str) -> TreeDoc {
-        TreeDoc::new(self.view.into(), self.editable, kind, Box::new(Text { raw: self.raw.to_vec(), leaves: self.leaves, outer: self.outer }))
+        TreeDoc::new(self.view.into(), self.editable, kind, Box::new(Text { raw: self.raw.to_vec(), leaves: self.leaves, copies: self.copies, outer: self.outer }))
     }
 }
 

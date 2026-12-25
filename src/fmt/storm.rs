@@ -305,6 +305,19 @@ struct Storm {
     vars: Arc<Vec<u8>>,
     /// Every copy of a value with the length in front, and what may go there.
     places: Vec<(Vec<Range<usize>>, Kind)>,
+    /// The sails with holes, if there are any.
+    torn: Option<Torn>,
+}
+
+/// The engine works the state of the sails out again from the holes of each sail, so on a ship
+/// with holes the value alone does not last: it can only go to 100, with the holes taken out.
+#[derive(Clone, Debug)]
+struct Torn {
+    /// Which value the sails are, and what it was.
+    leaf: usize,
+    was: f64,
+    /// The holes of each torn sail and their count.
+    holes: Vec<Range<usize>>,
 }
 
 impl Backend for Storm {
@@ -331,6 +344,9 @@ impl Backend for Storm {
                 };
                 todo.push((at.clone(), new));
             }
+            if let Some(torn) = self.torn.as_ref().filter(|t| t.leaf == *i && v.as_f64() == Some(100.0)) {
+                todo.extend(torn.holes.iter().map(|at| (at.clone(), "0".to_string())));
+            }
         }
         // From the back, so the places in front stay where they are.
         todo.sort_by_key(|(at, _)| std::cmp::Reverse(at.start));
@@ -353,6 +369,9 @@ impl Backend for Storm {
 
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
         let k = self.places[leaf].1;
+        if self.torn.as_ref().is_some_and(|t| t.leaf == leaf && v.as_f64().is_some_and(|n| n != 100.0 && n != t.was)) {
+            return Err("the sails have holes, so this can only be set to 100, which mends them".into());
+        }
         match v.as_f64() {
             Some(n) if (k.least..=k.most).contains(&n) && (!k.whole || v.as_i64().is_some()) => Ok(()),
             _ => Err(format!("must be a number between {} and {}", k.least, k.most)),
@@ -369,6 +388,19 @@ struct Shown {
     view: Map<String, Value>,
     editable: HashMap<String, usize>,
     places: Vec<(Vec<Range<usize>>, Kind)>,
+}
+
+/// Where the holes of the torn sails are written, under `ship/sails/<mast>/<sail>`.
+fn holes(d: &[u8], you: &Node) -> Vec<Range<usize>> {
+    let Some(sails) = find(you, "ship/sails") else { return vec![] };
+    sails
+        .below
+        .values()
+        .flat_map(|mast| mast.below.values())
+        .filter(|sail| sail.below.get("hd").and_then(|n| read(d, n)).is_some_and(|v| v.as_i64() != Some(0)))
+        .flat_map(|sail| ["hd", "hc"].iter().filter_map(|name| sail.below.get(*name)))
+        .map(|n| n.at.clone())
+        .collect()
 }
 
 fn find<'a>(root: &'a Node, path: &str) -> Option<&'a Node> {
@@ -428,8 +460,14 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         () => TALES,
     };
     let late = kind == ABANDONED || kind == EACH || kind == LEGEND;
+    // The first game's scripts keep reputation at 89 and crew morale at 99 or less.
+    let top = |path: &str, k: Kind| match path {
+        "reputation" if kind == PIRATES => real(1, 89),
+        "ship/crew/morale" if kind == PIRATES => real(0, 99),
+        _ => k,
+    };
     let mut shown = Shown::default();
-    for (label, path, kind) in CAPTAIN {
+    for (label, path, limits) in CAPTAIN {
         // The later games count the way to the next level in `rank_exp` and leave `experience` at 0.
         let path = if path == "experience" && find(&you, "rank_exp").is_some() { "rank_exp" } else { path };
         let Some(node) = find(&you, path) else { continue };
@@ -441,7 +479,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let also = (path == "dublon").then(|| find(&you, "items/gold_dublon")).flatten();
         let split = path == "perks/freepoints" && find(&you, "perks/freepoints_self").is_some();
         if !split {
-            shown.put(&vars, "Captain", label, &[Some(node), also].into_iter().flatten().collect::<Vec<_>>(), kind);
+            shown.put(&vars, "Captain", label, &[Some(node), also].into_iter().flatten().collect::<Vec<_>>(), top(path, limits));
         }
     }
     for (label, name) in SKILLS {
@@ -457,9 +495,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             shown.put(&vars, "Attributes", label, &[node], whole(1, 10));
         }
     }
-    for (label, path, kind) in SHIP {
+    for (label, path, limits) in SHIP {
         if let Some(node) = find(&you, path) {
-            shown.put(&vars, "Ship", label, &[node], kind);
+            shown.put(&vars, "Ship", label, &[node], top(path, limits));
         }
     }
     for (group, folder, all) in [("Cargo", "ship/cargo/goods", &CARGO[..]), ("Items", "items", &ITEMS[..])] {
@@ -472,7 +510,12 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if shown.places.is_empty() {
         return Err("nothing in this save can be changed".into());
     }
-    let backend = Storm { file: Arc::new(d.to_vec()), vars: Arc::new(vars), places: shown.places };
+    let torn = shown.editable.get("/Ship/Sails").and_then(|&leaf| {
+        let holes = holes(&vars, &you);
+        let was = shown.view.get("Ship")?.get("Sails")?.as_f64()?;
+        (!holes.is_empty()).then_some(Torn { leaf, was, holes })
+    });
+    let backend = Storm { file: Arc::new(d.to_vec()), vars: Arc::new(vars), places: shown.places, torn };
     Ok(TreeDoc::new(shown.view.into(), shown.editable, kind, Box::new(backend)).with_note(crate::i18n::tx("Close the game first.")))
 }
 
@@ -567,6 +610,61 @@ mod tests {
     }
 
     #[test]
+    fn the_first_game_stops_reputation_at_89() {
+        const ALL: [&str; 2] = ["reputation", "x"];
+        let one = |name: &str, text: &str, below: &[Vec<u8>]| {
+            let mut out = vec![];
+            put_node(&mut out, &ALL, name, text, below);
+            out
+        };
+        let mut d = PROGRAM.to_vec();
+        d.push(ALL.len() as u8);
+        ALL.iter().for_each(|n| put_text(&mut d, n));
+        d.push(0);
+        d.push(2);
+        put_text(&mut d, "Characters");
+        d.extend([9u32.to_le_bytes(), 1u32.to_le_bytes()].concat());
+        d.extend([&[0; THING][..], &one("x", "", &[one("reputation", "73", &[])])].concat());
+        put_text(&mut d, "nMainCharacterIndex");
+        d.extend([6u32.to_le_bytes(), 1u32.to_le_bytes(), 0u32.to_le_bytes()].concat());
+        let file = [&(8 + d.len() as u32).to_le_bytes()[..], &7u32.to_le_bytes(), &d, b"picture"].concat();
+        let mut doc = parse(&file).unwrap();
+        assert!(doc.set("/Captain/Reputation", 90.into()).is_err());
+        doc.set("/Captain/Reputation", 89.into()).unwrap();
+    }
+
+    #[test]
+    fn torn_sails_can_only_be_mended_whole() {
+        const ALL: [&str; 7] = ["ship", "sp", "sails", "mast", "0", "hc", "hd"];
+        let one = |name: &str, text: &str, below: &[Vec<u8>]| {
+            let mut out = vec![];
+            put_node(&mut out, &ALL, name, text, below);
+            out
+        };
+        let mut d = PROGRAM.to_vec();
+        d.push(ALL.len() as u8);
+        ALL.iter().for_each(|n| put_text(&mut d, n));
+        d.push(0);
+        let sail = one("0", "", &[one("hc", "3", &[]), one("hd", "296", &[])]);
+        let ship = one("ship", "", &[one("sp", "48.0000000", &[]), one("sails", "24", &[one("mast", "", &[sail])])]);
+        d.push(2);
+        put_text(&mut d, "Characters");
+        d.extend([9u32.to_le_bytes(), 1u32.to_le_bytes()].concat());
+        d.extend([&[0; THING][..], &one("ship", "", &[ship])].concat());
+        put_text(&mut d, "nMainCharacterIndex");
+        d.extend([6u32.to_le_bytes(), 1u32.to_le_bytes(), 0u32.to_le_bytes()].concat());
+        let file = [&(8 + d.len() as u32).to_le_bytes()[..], &7u32.to_le_bytes(), &d, b"picture"].concat();
+        let mut doc = parse(&file).unwrap();
+        assert!(doc.set("/Ship/Sails", 80.into()).is_err());
+        doc.set("/Ship/Sails", 100.into()).unwrap();
+        let new = unpack(&doc.to_bytes().unwrap()).unwrap();
+        let you = player(&new, THING).unwrap();
+        for (path, want) in [("ship/sp", 100), ("ship/sails/mast/0/hd", 0), ("ship/sails/mast/0/hc", 0)] {
+            assert_eq!(read(&new, find(&you, path).unwrap()), Some(want.into()), "{path}");
+        }
+    }
+
+    #[test]
     fn caribbean_legend_has_shorter_numbers_of_things() {
         let vars = vars(THING_LATER);
         let small = zlib(&vars, 9);
@@ -598,7 +696,7 @@ mod tests {
 
     #[test]
     fn fractions_are_shown_as_they_are_written() {
-        let storm = Storm { file: Default::default(), vars: Default::default(), places: vec![] };
+        let storm = Storm { file: Default::default(), vars: Default::default(), places: vec![], torn: None };
         assert_eq!(storm.normalize(0, json!(19.27947615)), json!(19.2794762));
         assert_eq!(storm.normalize(0, json!(60.00000001)), json!(60));
         assert_eq!(storm.normalize(0, json!(7)), json!(7));

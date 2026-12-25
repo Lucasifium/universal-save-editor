@@ -159,8 +159,9 @@ pub const WARIO4: Spec = Spec {
     subtitle: "An emulator's save file. Every slot in use has its own panel, and its own column in the lists.",
     tiles: &[],
     sections: &[
-        Section { title: "Slot 1", rows: &[("Money", "/Status/Money/Slot 1"), ("Difficulty", "/Status/Difficulty/Slot 1"), ("Medals", "/Status/Medals/Slot 1"), ("Wario's Homerun Derby", "/Status/Wario's Homerun Derby/Slot 1"), ("The Wario Hop", "/Status/The Wario Hop/Slot 1"), ("Wario's Roulette", "/Status/Wario's Roulette/Slot 1"), ("Super Hard Mode", "/Status/Super Hard Mode/Slot 1")] },
-        Section { title: "Slot 2", rows: &[("Money", "/Status/Money/Slot 2"), ("Difficulty", "/Status/Difficulty/Slot 2"), ("Medals", "/Status/Medals/Slot 2"), ("Wario's Homerun Derby", "/Status/Wario's Homerun Derby/Slot 2"), ("The Wario Hop", "/Status/The Wario Hop/Slot 2"), ("Wario's Roulette", "/Status/Wario's Roulette/Slot 2"), ("Super Hard Mode", "/Status/Super Hard Mode/Slot 2")] },
+        Section { title: "Slot 1", rows: &[("Money", "/Status/Money/Slot 1"), ("Difficulty", "/Status/Difficulty/Slot 1"), ("Medals", "/Status/Medals/Slot 1"), ("Wario's Homerun Derby", "/Status/Wario's Homerun Derby/Slot 1"), ("The Wario Hop", "/Status/The Wario Hop/Slot 1"), ("Wario's Roulette", "/Status/Wario's Roulette/Slot 1")] },
+        Section { title: "Slot 2", rows: &[("Money", "/Status/Money/Slot 2"), ("Difficulty", "/Status/Difficulty/Slot 2"), ("Medals", "/Status/Medals/Slot 2"), ("Wario's Homerun Derby", "/Status/Wario's Homerun Derby/Slot 2"), ("The Wario Hop", "/Status/The Wario Hop/Slot 2"), ("Wario's Roulette", "/Status/Wario's Roulette/Slot 2")] },
+        Section { title: "Status", rows: &[("Super Hard Mode", "/Status/Super Hard Mode/Value")] },
     ],
     lists: &[],
     tables: &[
@@ -369,7 +370,7 @@ pub const PTCG: Spec = Spec {
     accent: (210, 170, 40),
     kind: Some(crate::fmt::classics::PTCG),
     markers: &[],
-    subtitle: "The save of the Game Boy Color game. Choose Continue from Diary to load the changes.",
+    subtitle: "The save of the Game Boy Color game. Choose Continue from Diary to load the changes. Card numbers are spare copies: cards in your decks are not counted. Ticking Challenge Machine tells the game you have the Legendary cards, so the Hall of Honor no longer gives all four at once.",
     tiles: &[],
     sections: &[
     ],
@@ -377,7 +378,7 @@ pub const PTCG: Spec = Spec {
     tables: &[
         Table { title: "Medals", path: "/Medals", name: &[], only: &[], names: &[], cols: &[("Won", "/Value")] },
         Table { title: "Unlocks", path: "/Unlocks", name: &[], only: &[], names: &[], cols: &[("Unlocked", "/Value")] },
-        Table { title: "Cards", path: "/Cards", name: &[], only: &[], names: &[], cols: &[("Owned", "/Value")] },
+        Table { title: "Cards", path: "/Cards", name: &[], only: &[], names: &[], cols: &[("Spare copies", "/Value")] },
     ],
 };
 
@@ -448,7 +449,7 @@ pub const PHANTASY: Spec = Spec {
     accent: (190, 70, 120),
     kind: Some(crate::fmt::classics::more::PHANTASY),
     markers: &[],
-    subtitle: "An emulator's save file. Every slot in use has its own panel, and its own column in the lists. The whole party shares one bag with room for 24 items.",
+    subtitle: "An emulator's save file. Every slot in use has its own panel, and its own column in the lists. The whole party shares one bag with room for 24 items. The game works highest HP, highest MP, attack and defense out again from the level and the equipment, so those are only shown.",
     tiles: &[],
     sections: &[],
     lists: &[],

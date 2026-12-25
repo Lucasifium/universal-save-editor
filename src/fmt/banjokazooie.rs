@@ -91,4 +91,16 @@ mod tests {
         assert_eq!(out[s + 0x74..s + 0x78], stored(&out, s, s + 0x74));
         assert!(looks(&out));
     }
+
+    #[test]
+    fn neighbouring_tokens_in_spring_have_their_own_bits() {
+        let mut d = vec![0u8; 2048];
+        d[1] = 1;
+        d[0] = 0x11;
+        fix(&mut d, &[0, SWOP]);
+        let mut doc = parse(&d).unwrap();
+        let tokens = "/Slot 1/Levels/Click Clock Wood/General/Mumbo Tokens";
+        doc.set(&format!("{tokens}/Spring: Near Eyrie's nest"), "Yes".into()).unwrap();
+        assert_eq!(doc.to_bytes().unwrap()[0x1d], 1 << 5);
+    }
 }

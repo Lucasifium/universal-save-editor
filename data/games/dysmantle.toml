@@ -13,7 +13,8 @@ tiles = [
 [[sections]]
 title = "Totals"
 rows = [
-    ["Hit points", "/root/array/=?@id=PLAYER_STATE/node/=?@id=hit_points/@value"],
+    ["Hit points", "/root/array/=?@id=PLAYER_0_STATE/node/=?@id=hit_points/@value"],
+    ["Hit points (second player)", "/root/array/=?@id=PLAYER_1_STATE/node/=?@id=hit_points/@value"],
     ["Enemies killed", "/root/array/=?@id=PLAYER_STATE/node/=?@id=num_enemies_killed/@value"],
     ["Deaths", "/root/array/=?@id=PLAYER_STATE/node/=?@id=num_times_died/@value"],
 ]

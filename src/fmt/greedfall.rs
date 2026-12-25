@@ -244,7 +244,7 @@ fn pretty_item(id: &str) -> String {
 const ATTRIBUTES: [(&str, &str); 6] = [("UsedStrength", "Strength"), ("UsedEndurance", "Endurance"), ("UsedAgility", "Agility"), ("UsedMind", "Mental power"), ("UsedIntellect", "Accuracy"), ("UsedWillpower", "Willpower")];
 
 /// One character's experience, attribute levels and skill points.
-fn character(p: &Pssg, b: &mut Builder, base: &[&str], actor: Node) -> bool {
+fn character(p: &Pssg, b: &mut Builder, base: &[&str], actor: Node, spent: bool) -> bool {
     for comp in p.kids(actor) {
         if p.name(comp) != "GAMECOMPONENT" || !p.text(comp, "id").is_some_and(|i| i.starts_with("ExperienceController") || i.starts_with("CharacterState")) {
             continue;
@@ -278,7 +278,7 @@ fn character(p: &Pssg, b: &mut Builder, base: &[&str], actor: Node) -> bool {
             // `ExtraSkillPoints`: points on top of those the levels give, not the number left to spend.
             put(b, "Extra skill points", at, kind, 0, 999);
         }
-        if let Some((at, kind)) = find("UsedSkillPoints") {
+        if let Some((at, kind)) = find("UsedSkillPoints").filter(|_| spent) {
             if let Some(v) = super::fields::read(p.d, at, kind, true) {
                 let pp = path("Skill points spent");
                 let pp: Vec<&str> = pp.iter().map(String::as_str).collect();
@@ -427,7 +427,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.ranged(&["Party", name], *at, Kind::I32, 0, i32::MAX as i64);
     }
 
-    if !character(&p, &mut b, &["Player"], player) {
+    // The Technomancer leaves `UsedSkillPoints` at zero and counts the points by skill tree.
+    let spent = older != Some(OLDER[2].1);
+    if !character(&p, &mut b, &["Player"], player, spent) {
         return Err("no experience record for the player".into());
     }
     let mut used: Vec<String> = vec![];
@@ -443,7 +445,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             key = format!("{base} ({k})");
             k += 1;
         }
-        if character(&p, &mut b, &["Companions", &key], *a) {
+        if character(&p, &mut b, &["Companions", &key], *a, spent) {
             used.push(key);
         }
     }
@@ -543,6 +545,11 @@ pub(crate) mod tests {
 
     /// A synthetic world: the player, one companion and the shared state with gold and a resin stack.
     pub fn sample() -> Vec<u8> {
+        sample_of(None)
+    }
+
+    /// The same world, as an older game writes it when a `GameStateClassVersion` is given.
+    fn sample_of(version: Option<u32>) -> Vec<u8> {
         let mut d = b"PSSG".to_vec();
         w(&mut d, 0);
         w(&mut d, 4);
@@ -577,13 +584,23 @@ pub(crate) mod tests {
         let comp = vec![component("ExperienceController_(hum_comp_constantin(CompanionGameState))", &experience(1000.0, 2))];
         let mut sinv = item("item_gold", 500);
         sinv.extend(item("ing_resin_red", 12));
-        let state = vec![node(GACTOR, &[], &[], &[leaf(FLT, "PlayTimeInSeconds", 7260f32.to_be_bytes()), node(STR, &[(NAME, s("LevelName")), (VALUE, s("lvl_02_south_city.sle"))], &[], &[])]), component("Inventory_(GameState(GameState))", &sinv)];
+        let mut about = vec![leaf(FLT, "PlayTimeInSeconds", 7260f32.to_be_bytes()), node(STR, &[(NAME, s("LevelName")), (VALUE, s("lvl_02_south_city.sle"))], &[], &[])];
+        about.extend(version.map(|v| leaf(UINT, "GameStateClassVersion", v.to_be_bytes())));
+        let state = vec![node(GACTOR, &[], &[], &about), component("Inventory_(GameState(GameState))", &sinv)];
         let actors = vec![node(ACTOR, &[(ID, s("pla_hero_m"))], &[], &player), node(ACTOR, &[(ID, s("hum_comp_constantin"))], &[], &comp), node(ACTOR, &[(ID, s("GameState"))], &[], &state)];
         let lib = node(LIB, &[(TYPE, s("ACTOR"))], &[], &actors);
         d.extend(node(DB, &[], &[], &[lib]));
         // Padding so the file passes the size check of `looks`.
         d.extend(vec![0u8; 4096]);
         d
+    }
+
+    #[test]
+    fn the_technomancer_shows_no_spent_points() {
+        let t = parse(&sample_of(Some(32))).unwrap();
+        assert!(t.view.pointer("/Player/Skill points spent").is_none());
+        assert!(t.view.pointer("/Companions/Constantin/Skill points spent").is_none());
+        assert_eq!(parse(&sample_of(Some(25))).unwrap().view.pointer("/Player/Skill points spent"), Some(&9.into()));
     }
 
     #[test]

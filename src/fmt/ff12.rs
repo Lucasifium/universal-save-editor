@@ -716,9 +716,12 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.add(&mut m, &path, "Level", Value::from(d[level_at(d, c)]), Leaf::Level(c));
         b.num(&mut m, &path, "Experience", r + 0x184, Kind::U32, 0, 99_999_999);
         b.num(&mut m, &path, "License points", r + 0x188, Kind::U32, 0, 99_999);
-        b.num(&mut m, &path, "HP", r + 0x40, Kind::U32, 0, 9999);
+        // The maximums are saved without boosts. On the PlayStation 2, Bubble doubles HP and
+        // each quickening past the first adds the maximum MP again.
+        let (hp_top, mp_top) = if is_ps2(d) { (2 * 9999, 3 * 999) } else { (9999, 999) };
+        b.num(&mut m, &path, "HP", r + 0x40, Kind::U32, 0, hp_top);
         b.num(&mut m, &path, "Max HP", r + 0x1C, Kind::U32, 1, 9999);
-        b.num(&mut m, &path, "MP", r + 0x44, Kind::U16, 0, 999);
+        b.num(&mut m, &path, "MP", r + 0x44, Kind::U16, 0, mp_top);
         b.num(&mut m, &path, "Max MP", r + 0x20, Kind::U16, 0, 999);
         for (i, k) in ["Strength", "Magick power", "Vitality", "Speed"].iter().enumerate() {
             b.num(&mut m, &path, k, r + 8 + 4 * i, Kind::F32, 0, 99);
@@ -810,9 +813,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     Ok(if locked {
         doc.with_note(tx("This is the game's autosave, which is shown only. Save in the game and open that save to change it."))
     } else if is_ps2(d) {
-        doc.with_note(tx("Close the emulator first."))
+        doc.with_note(tx("Close the emulator first. Max HP and Max MP are saved without boosts: Bubble doubles HP, and quickenings let MP reach two or three times its maximum."))
     } else {
-        doc.with_note(tx("Close the game first (and turn off Steam cloud saves)."))
+        doc.with_note(tx("Close the game first (and turn off Steam cloud saves). Max HP is saved without boosts, so HP can be higher than it."))
     })
 }
 
@@ -875,6 +878,15 @@ mod tests {
         put32(&mut d, 0, sum);
         put32(&mut d, CRC_END, sum);
         d
+    }
+
+    #[test]
+    fn boosted_health_and_magic_fit_on_the_ps2() {
+        let mut doc = parse(&blank_ps2(false)).unwrap();
+        doc.set("/Characters/Vaan/HP", Value::from(19_998)).unwrap();
+        doc.set("/Characters/Vaan/MP", Value::from(2_997)).unwrap();
+        let mut doc = parse(&blank()).unwrap();
+        assert!(doc.set("/Characters/Vaan/HP", Value::from(10_000)).is_err());
     }
 
     /// The same save as the PlayStation 2 keeps it.

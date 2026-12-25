@@ -149,7 +149,7 @@ const EVENTS: &[(&str, &str, &[(usize, u32, &str)])] = &[
     ("Citadel City", "Boss Key", &[(0x110, 1, "Pinstripe")]),
     ("Gem Stone Valley", "Slide Coliseum", &[(0x108, 6, "Sapphire Relic"), (0x10b, 0, "Gold Relic"), (0x10d, 2, "Platinum Relic")]),
     ("Gem Stone Valley", "Turbo Track", &[(0x108, 7, "Sapphire Relic"), (0x10b, 1, "Gold Relic"), (0x10d, 3, "Platinum Relic")]),
-    ("Gem Stone Valley", "Gems", &[(0x111, 2, "Red Gem"), (0x111, 3, "Green Gem"), (0x111, 4, "Cyan Gem"), (0x111, 5, "Yellow Gem"), (0x111, 6, "Magenta Gem")]),
+    ("Gem Stone Valley", "Gems", &[(0x111, 2, "Red Gem"), (0x111, 3, "Green Gem"), (0x111, 4, "Blue Gem"), (0x111, 5, "Yellow Gem"), (0x111, 6, "Purple Gem")]),
     ("Gem Stone Valley", "Boss Challenges", &[(0x110, 2, "N. Oxide's Challenge"), (0x110, 3, "N. Oxide's Final Challenge")]),
 ];
 

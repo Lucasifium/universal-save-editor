@@ -49,7 +49,9 @@ pub fn add(b: &mut Builder, prefix: &[&str], base: usize, fields: &[F]) {
                 b.pick_bits(&path, at, f.kind, f.shift, f.width, &opts);
             }
         } else if full {
-            b.ranged(&path, at, f.kind, 0, if f.max >= 0 { f.max } else { i64::MAX });
+            // A dungeon's keys are -1 until the first one is found.
+            let lo = if f.kind == Kind::I8 { -1 } else { 0 };
+            b.ranged(&path, at, f.kind, lo, if f.max >= 0 { f.max } else { i64::MAX });
         } else {
             b.bits(&path, at, f.kind, f.shift, f.width, 0, 0, if f.max >= 0 { f.max } else { (1 << f.width) - 1 });
         }
@@ -103,7 +105,7 @@ mod tests {
     #[test]
     fn every_value_has_its_own_name() {
         let tables = [
-            bk::SLOT, bk::SWOP, bt::SLOT, dk::SLOT, dk::GLOBAL, galaxy::G1_PLAY, galaxy::G1_FLG1, galaxy::G1_VLE1, galaxy::G1_PCE1, galaxy::G1_GALA_MARIO,
+            bk::SLOT, bk::SWOP, bt::SLOT, dk::SLOT, dk::GLOBAL, galaxy::G1_PLAY, galaxy::G1_FLG1, galaxy::G1_PCE1, galaxy::G1_GALA_MARIO,
             galaxy::G1_GALA_LUIGI, galaxy::G2_PLAY, galaxy::G2_FLG1, galaxy::G2_VLE1, galaxy::G2_STF1, galaxy::G2_SSWM, galaxy::G2_GALA, lm::SLOT, lm::GLOBAL,
             melee::SAVE, mm::SLOT, mm::SLOT_JP, oot::SLOT, pm::SAVE, smash64::SLOT, sms::SLOT, tmc::SLOT, tp::SLOT, ww::SLOT,
         ];

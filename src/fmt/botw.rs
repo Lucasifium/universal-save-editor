@@ -200,7 +200,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.ranged(&["Player", "Rupees"], p, Kind::U32, 0, 999_999);
     }
     if let Some(&p) = ent.get(&0xce7afed3) {
-        b.ranged(&["Player", "Monster parts (Mons)"], p, Kind::U32, 0, 999_999);
+        b.ranged(&["Player", "Mon (Kilton's currency)"], p, Kind::U32, 0, 999_999);
     }
     if let Some(&p) = ent.get(&0x2906f327) {
         b.ranged(&["Player", "Max hearts (4 per heart)"], p, Kind::U32, 4, 120);
@@ -256,9 +256,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             }
         }
     }
-    for (name, hash) in [("Gerudo", 0x97f925c3u32), ("Goron", 0xf1cf4807), ("Rito", 0xfda0cde4)] {
+    // The charges of the three champion abilities that have more than one.
+    for (name, hash) in [("Urbosa's Fury", 0x97f925c3u32), ("Daruk's Protection", 0xf1cf4807), ("Revali's Gale", 0xfda0cde4)] {
         if let Some(&p) = ent.get(&hash) {
-            b.ranged(&["Relics", name, "Handed in"], p, Kind::U32, 0, 99);
+            b.ranged(&["Champion abilities", name, "Uses left"], p, Kind::U32, 0, 99);
         }
     }
     if let (Some(&names), Some(&bond)) = (ent.get(&0x7b74e117), ent.get(&0xe1a0ca54)) {
@@ -318,7 +319,7 @@ mod tests {
                     "Upgrade" => 3.into(),
                     "Dye colour" => "Navy".into(),
                     "Bond (%)" => 50.0.into(),
-                    "Handed in" => 9.into(),
+                    "Uses left" => 9.into(),
                     _ => continue,
                 };
                 doc.set(&ptr, new.clone()).unwrap();
@@ -331,7 +332,7 @@ mod tests {
                 assert_eq!(again.view.pointer(ptr), Some(v), "{ptr}");
             }
             println!("{p:?}: {} set, {} bytes differ", want.len(), out.iter().zip(&d).filter(|(a, b)| a != b).count());
-            for k in ["Weapons", "Bows", "Shields", "Armour", "Horses", "Relics"] {
+            for k in ["Weapons", "Bows", "Shields", "Armour", "Horses", "Champion abilities"] {
                 println!("  {k}: {}", parse(&d).unwrap().view.get(k).map(|v| v.to_string()).unwrap_or_default().chars().take(700).collect::<String>());
             }
         }

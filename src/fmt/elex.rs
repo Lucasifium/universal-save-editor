@@ -1,6 +1,7 @@
 //! Risen 3, ELEX and ELEX II saves (`*.save`): the sections of Risen 2, newer and nested, with
 //! every name kept as its hash. The hero has a section of talents, which a body taken over for a
-//! while has as well; the bag is the last one in front of it.
+//! while has as well. The bag is the last one in front of it, in ELEX II the first one behind it.
+//! A stack in a bag is `GEC2` and its name, without the name in front that other sections have.
 
 use super::bytes::{u16_at, u32_at};
 use super::fields::{Builder, Checksum, Kind};
@@ -56,12 +57,12 @@ pub fn looks(d: &[u8]) -> bool {
 /// Where the hero's coins are counted, if there is exactly one stack of them.
 fn gold(d: &[u8], from: usize, end: usize) -> Option<usize> {
     let mut found = None;
-    let head = heading(STACK);
-    for at in memchr::memmem::find_iter(&d[from..end], &head[..]).map(|at| from + at) {
+    let head = [&b"GEC2"[..], &STACK.to_le_bytes()].concat();
+    for at in memchr::memmem::find_iter(&d[from..end], &head).map(|at| from + at) {
         // The amount comes first in the stack's own section, the item last.
-        let size = u32_at(d, at + 28)? as usize;
-        (u32_at(d, at + 22)? == STACK && size <= 64).then_some(())?;
-        let (amount, item) = (at + 32, at + 32 + size);
+        let size = u32_at(d, at + 24)? as usize;
+        (u32_at(d, at + 18)? == STACK && size <= 64).then_some(())?;
+        let (amount, item) = (at + 28, at + 28 + size);
         (u32_at(d, item)? == TEMPLATE).then_some(())?;
         if d.get(item + 10..item + 26)? == GOLD && found.replace(amount).is_some() {
             return None;
@@ -112,8 +113,13 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             ("XP", "Experience", MOST), ("AttributePoints", "Attribute points", MOST), ("LearnPoints", "Learning points", MOST), ("Soul", "Cold", 100),
         ],
     };
+    // ELEX II writes the hero's bag behind the talents; the one in front is another body's.
+    let carried = match kind {
+        ELEX2 => memchr::memmem::find(&d[end..(end + 1024).min(d.len())], &heading(BAG)).and_then(|at| Some((end + at, section(d, end + at, BAG)?.1))),
+        _ => Some((bag, bag_end)),
+    };
     let mut b = Builder::new(d);
-    if let Some(at) = gold(d, bag + HEAD, bag_end) {
+    if let Some(at) = carried.and_then(|(bag, bag_end)| gold(d, bag + HEAD, bag_end)) {
         b.ranged(&["Hero", if kind == RISEN3 { "Gold" } else { "Elexit" }], at, Kind::I32, 1, MOST);
     }
     for &(name, label, most) in values {
@@ -138,13 +144,15 @@ pub(crate) mod tests {
         let own = [&amount.to_le_bytes()[..], &[0xFF; 4], &[0; 24]].concat();
         let template = [&TEMPLATE.to_le_bytes()[..], &[3, 0], &20u32.to_le_bytes(), item, &[0; 4]].concat();
         let body = [&STACK.to_le_bytes()[..], &[5, 0], &(own.len() as u32).to_le_bytes(), &own, &template].concat();
-        [&heading(STACK)[..], &[5, 0], &(body.len() as u32).to_le_bytes(), &2u32.to_le_bytes(), &body].concat()
+        [&[0; 4][..], b"GEC2", &STACK.to_le_bytes(), &[5, 0], &(body.len() as u32).to_le_bytes(), &2u32.to_le_bytes(), &body].concat()
     }
 
     pub fn sample(version: u16) -> Vec<u8> {
         let mut d = b"GAR5\0\0\0\0GSG3GEC2".to_vec();
         d.resize(300, 0);
-        d.extend(nested(BAG, version, &[&[0; 24][..], &2u32.to_le_bytes(), &stack(1, &[7; 16]), &stack(500, &GOLD)].concat()));
+        let bag = nested(BAG, version, &[&[0; 24][..], &2u32.to_le_bytes(), &stack(1, &[7; 16]), &stack(500, &GOLD)].concat());
+        // ELEX II has the hero's bag behind the talents and an empty one in front of them.
+        d.extend(if version == 6 { nested(BAG, version, &[0; 28]) } else { bag.clone() });
         let names = |before, list: &[&str]| list.iter().map(|n| hash(before, n)).collect::<Vec<_>>();
         let ids = [
             vec![1],
@@ -154,6 +162,9 @@ pub(crate) mod tests {
         .concat();
         let rows: Vec<u8> = ids.iter().enumerate().flat_map(|(i, id)| [id.to_le_bytes(), (i as i32 * 3).to_le_bytes(), [0; 4]].concat()).collect();
         d.extend(nested(TALENTS, 10, &[&(ids.len() as u32).to_le_bytes(), &rows[..], &[0; 40]].concat()));
+        if version == 6 {
+            d.extend(bag);
+        }
         d.extend([0; 60]);
         d
     }
@@ -166,7 +177,8 @@ pub(crate) mod tests {
         let t = parse(&sample(5)).unwrap();
         assert_eq!((t.kind_name.as_str(), &t.view["Hero"]["Elexit"], &t.view["Hero"]["Cold"]), (ELEX, &500.into(), &39.into()));
         assert_eq!(t.view["Attributes"]["Constitution"], 12);
-        assert_eq!(parse(&sample(6)).unwrap().kind_name, ELEX2);
+        let t = parse(&sample(6)).unwrap();
+        assert_eq!((t.kind_name.as_str(), &t.view["Hero"]["Elexit"]), (ELEX2, &500.into()));
         assert!(parse(&sample(7)).is_err());
         // A second body with talents of its own: the hero is the one with the name.
         let (one, head) = (sample(4), heading(TALENTS));

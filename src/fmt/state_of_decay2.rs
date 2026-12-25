@@ -160,8 +160,9 @@ fn read(d: &[u8], at: usize, file: Option<&[u8]>) -> Option<TreeDoc> {
         rows(d, &inner(d, &home, "Enclave")?, "SurvivorSaves")?
     } else {
         let pool = inner(d, &top, "LegacySave")?;
-        if let Some((at, _)) = inner(d, &top, "AccountResources").and_then(|r| float(d, &r, "Prestige")) {
-            b.ranged(&["Resources", "Prestige"], at, Kind::F32Int, 0, MOST_PRESTIGE);
+        if let Some((at, now)) = inner(d, &top, "AccountResources").and_then(|r| float(d, &r, "Prestige")) {
+            // A profile can hold more than the usual most; its own number stays in range.
+            b.ranged(&["Resources", "Prestige"], at, Kind::F32Int, 0, MOST_PRESTIGE.max(now as i64));
         }
         rows(d, &pool, "LegacySurvivors")?
     };
@@ -405,6 +406,15 @@ mod tests {
         let mut t = parse(&d).unwrap();
         t.set("/Resources/Prestige", Value::from(9999)).unwrap();
         assert_eq!(parse(&t.to_bytes().unwrap()).unwrap().view["Resources"]["Prestige"], 9999);
+    }
+
+    #[test]
+    fn prestige_over_the_usual_most_stays_in_range() {
+        let pool = group("LegacySave", &[groups("LegacySurvivors", &[vec![name("FirstName", "Bo")]])]);
+        let d = [head("DaytonSaveUser"), list(&[pool, group("AccountResources", &[real("Prestige", 10014.0)])])].concat();
+        let mut t = parse(&d).unwrap();
+        t.set("/Resources/Prestige", Value::from(10010)).unwrap();
+        assert!(t.set("/Resources/Prestige", Value::from(10015)).is_err());
     }
 
     #[test]

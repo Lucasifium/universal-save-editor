@@ -504,6 +504,21 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
                 b.info(&["Save", "Difficulty"], s.to_string());
             }
         }
+        // GoldSrc keeps a difficulty with every map it has stored and takes it from there when
+        // you walk back into that map, so the other maps' copies are written too.
+        if engine == Engine::GoldSrc {
+            for &(ref name, start, len) in &c.files {
+                if name.eq_ignore_ascii_case(&want) || !name.to_ascii_lowercase().ends_with(".hl1") {
+                    continue;
+                }
+                let Some(other) = level(d, engine, start, len) else { continue };
+                if let Some(o) = records(d, other.data.0, other.data.1).iter().take(64).find(|o| other.names.of(o) == "skillLevel" && o.len == 4) {
+                    if i32_at(d, o.at) == i32_at(d, r.at) {
+                        b.mirror(&["Save", "Difficulty"], o.at);
+                    }
+                }
+            }
+        }
     }
 
     // Health and suit.
@@ -996,6 +1011,27 @@ pub(crate) mod tests {
         assert_eq!(back.pointer("/Ammo/9mm"), Some(&250.into()));
         assert_eq!(back.pointer("/Weapons/MP5/Magazine"), Some(&50.into()));
         assert_eq!(back.pointer("/Ammo/Buckshot"), Some(&12.into()));
+    }
+
+    #[test]
+    fn goldsrc_difficulty_is_written_to_every_stored_map() {
+        let mut d = goldsrc();
+        // A second stored map with the same state as the current one.
+        let c = container(&d).unwrap();
+        let (_, start, len) = c.files[0].clone();
+        let mut entry = d[start - 264..start + len].to_vec();
+        entry[..260].fill(0);
+        entry[..7].copy_from_slice(b"of0.hl1");
+        d.extend(entry);
+        let mut doc = parse(&d).unwrap();
+        doc.set("/Save/Difficulty", "Hard".into()).unwrap();
+        let out = doc.to_bytes().unwrap();
+        let c = container(&out).unwrap();
+        for (name, start, len) in c.files.iter().filter(|f| f.0.ends_with(".hl1")) {
+            let lv = level(&out, Engine::GoldSrc, *start, *len).unwrap();
+            let r = records(&out, lv.data.0, lv.data.1).into_iter().find(|r| lv.names.of(r) == "skillLevel").unwrap();
+            assert_eq!(i32_at(&out, r.at), Some(3), "{name}");
+        }
     }
 
     #[test]

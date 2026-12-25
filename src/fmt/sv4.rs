@@ -8,8 +8,12 @@
 //! byte of a 32-bit sum, which is then rotated left by 3, and a number that depends on the game
 //! version is added (OpenRCT2 tells the versions apart by it). After an edit the sum is taken
 //! again and the same number added.
+//!
+//! The park record also checks its own money: the cash a second time, scrambled, a number worked
+//! out from the cash and both loans, and the cash less the loan and everything the monthly
+//! income and spending table adds up to.
 
-use super::bytes::i32_at;
+use super::bytes::{i32_at, u32_at};
 use super::fields::{Builder, Checksum, Kind};
 use super::sv6::{rle_decode, rle_encode};
 use crate::tree::TreeDoc;
@@ -21,6 +25,24 @@ const CASH: usize = 0x19_8834;
 const LOAN: usize = 0x19_8838;
 const FEE: usize = 0x19_8840;
 const MAX_LOAN: usize = 0x19_9548;
+const LOAN_CHECK: usize = 0x19_9C1C;
+const BOOKS_CHECK: usize = 0x19_9C28;
+const CASH_AGAIN: usize = 0x19_9C50;
+/// Fourteen kinds of income and spending for each of sixteen months.
+const BOOKS: usize = 0x19_8CA0;
+const BOOKS_LEN: usize = 14 * 16;
+
+/// What the three checks of the park's money should hold, each with its place.
+fn checks(d: &[u8]) -> Option<[(usize, u32); 3]> {
+    let (cash, loan, most) = (u32_at(d, CASH)?, u32_at(d, LOAN)?, u32_at(d, MAX_LOAN)?);
+    let v = 0x0070_093A_u32.wrapping_sub(cash).rotate_right(5);
+    let loans = v.wrapping_sub(loan).rotate_right(7).wrapping_add(most).rotate_right(3);
+    let mut books = cash.wrapping_sub(loan);
+    for i in 0..BOOKS_LEN {
+        books = books.wrapping_sub(u32_at(d, BOOKS + 4 * i)?);
+    }
+    Some([(LOAN_CHECK, loans), (BOOKS_CHECK, books), (CASH_AGAIN, cash.rotate_right(13) ^ 0xF4EC_9621)])
+}
 
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub struct Packed {
@@ -70,7 +92,16 @@ pub fn close(p: &Packed, data: &[u8]) -> Result<Vec<u8>, String> {
     if data == p.original.as_slice() {
         return Ok((*p.file).clone());
     }
-    let mut out = rle_encode(data);
+    // A check that held when the park was opened is made to hold again.
+    let mut data = data.to_vec();
+    if let (Some(before), Some(now)) = (checks(&p.original), checks(&data)) {
+        for ((at, was), (_, new)) in before.into_iter().zip(now) {
+            if u32_at(&p.original, at) == Some(was) {
+                data[at..at + 4].copy_from_slice(&new.to_le_bytes());
+            }
+        }
+    }
+    let mut out = rle_encode(&data);
     let check = sum(&out).wrapping_add(p.version);
     out.extend_from_slice(&check.to_le_bytes());
     Ok(out)
@@ -129,6 +160,31 @@ mod tests {
         let (_, again) = open(&out).unwrap();
         assert_eq!(i32_at(&again, CASH), Some(999_995));
         assert_eq!(i32_at(&again, LOAN), Some(150_000));
+    }
+
+    #[test]
+    fn the_checks_of_the_money_follow_it() {
+        let mut d = park();
+        d[BOOKS..BOOKS + 4].copy_from_slice(&(-500i32).to_le_bytes());
+        for (at, n) in checks(&d).unwrap() {
+            d[at..at + 4].copy_from_slice(&n.to_le_bytes());
+        }
+        assert_eq!(i32_at(&d, BOOKS_CHECK), Some(176_226 - 150_000 + 500));
+        let (p, inner) = open(&file(&d)).unwrap();
+        let mut doc = parse(&inner).unwrap();
+        doc.set("/Park/Cash", serde_json::json!(5000.0)).unwrap();
+        doc.set("/Park/Bank loan", serde_json::json!(100.0)).unwrap();
+        let (_, again) = open(&close(&p, &doc.to_bytes().unwrap()).unwrap()).unwrap();
+        for (at, n) in checks(&again).unwrap() {
+            assert_eq!(u32_at(&again, at), Some(n), "{at:#x}");
+        }
+        assert_eq!(u32_at(&again, CASH_AGAIN), Some(50_000u32.rotate_right(13) ^ 0xF4EC_9621));
+        // A park whose checks did not hold keeps them as they were.
+        let (p, inner) = open(&file(&park())).unwrap();
+        let mut doc = parse(&inner).unwrap();
+        doc.set("/Park/Cash", serde_json::json!(5000.0)).unwrap();
+        let (_, again) = open(&close(&p, &doc.to_bytes().unwrap()).unwrap()).unwrap();
+        assert_eq!(u32_at(&again, CASH_AGAIN), Some(0));
     }
 
     #[test]

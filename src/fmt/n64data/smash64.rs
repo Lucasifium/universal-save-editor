@@ -288,5 +288,4 @@ pub const SLOT: &[F] = &[
     F { path: &["2P Records", "Ness", "KOs", "Jigglypuff"], at: 0x408, kind: Kind::U16, shift: 0, width: 16, be: true, max: 9999, opts: &[] },
     F { path: &["2P Records", "Ness", "KOs", "Ness"], at: 0x40a, kind: Kind::U16, shift: 0, width: 16, be: true, max: 9999, opts: &[] },
     F { path: &["Options", "Sound"], at: 0x451, kind: Kind::U8, shift: 0, width: 8, be: false, max: -1, opts: &[("Mono", 0), ("Stereo", 1)] },
-    F { path: &["Options", "Language"], at: 0x5e2, kind: Kind::U8, shift: 0, width: 8, be: false, max: -1, opts: &[] },
 ];

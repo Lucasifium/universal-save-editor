@@ -117,9 +117,10 @@ const PEOPLE: [&str; 44] = [
     "Owen", "Grace", "Cooper", "Mabel", "Elsie", "Trudy", "Qi", "Justice", "Heidi", "Hugo", "Logan", "Haru", "Andy", "Arvio", "Amirah", "Fang", "Mi-an", "Matilda", "Miguel", "Pen", "Burgess", "Pablo",
     "Jensen", "Catori", "", "Unsuur", "Mason", "", "Rhok", "Bram", "Peck", "Fei", "Zeke", "Bronco the Kid", "Raven", "Pembe", "Bamna", "Venti", "Vivi", "Jasmine", "Mort", "X", "Yan", "Rocky",
 ];
-/// Relationships of the plain kind, with the fewest and most points each one spans. The game gives
-/// the next one, with its scenes, when the points pass the last number.
-const BONDS: [(&[u8], &str, u32, u32); 3] = [(b"NormalStranger", "Stranger", 0, 99), (b"NormalAssociate", "Associate", 100, 199), (b"Friend", "Friend", 200, 399)];
+/// Relationships of the plain kind: the name in the file, the name the game shows, and the fewest
+/// and most points each one spans. The game gives the next one, with its scenes, when the points
+/// pass the last number.
+const BONDS: [(&[u8], &str, u32, u32); 3] = [(b"NormalStranger", "Acquaintance", 0, 99), (b"NormalAssociate", "Associate", 100, 199), (b"Friend", "Buddy", 200, 399)];
 
 /// Name, relationship, and the place, fewest and most of the points of everyone in town.
 fn friends(d: &[u8]) -> Option<Vec<(&'static str, &'static str, usize, (u32, u32))>> {
@@ -334,7 +335,7 @@ mod tests {
     #[test]
     fn friendship_stays_inside_the_relationship() {
         let mut doc = parse(&sample()).unwrap();
-        assert_eq!(doc.view["Friendships"], serde_json::json!({"Owen": {"Relationship": "Stranger", "Points": 95}, "Qi": {"Relationship": "Friend", "Points": 283}}));
+        assert_eq!(doc.view["Friendships"], serde_json::json!({"Owen": {"Relationship": "Acquaintance", "Points": 95}, "Qi": {"Relationship": "Buddy", "Points": 283}}));
         assert!(doc.set("/Friendships/Owen/Points", 100.into()).is_err());
         assert!(doc.set("/Friendships/Qi/Points", 199.into()).is_err());
         doc.set("/Friendships/Qi/Points", 399.into()).unwrap();

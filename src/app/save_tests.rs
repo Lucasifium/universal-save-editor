@@ -1704,6 +1704,9 @@ fn a_paired_value_follows_only_while_the_file_has_them_equal() {
     let panic = (0..simple::all().len() as u16).find(|i| simple::all()[*i as usize].name == "Startup Panic").map(Game::Simple);
     let stardew = |deep: u32, mine: u32| json!({"SaveGame": {"player": {"deepestMineLevel": deep}, "mine_lowestLevelReached": mine}});
     let salary = |now: u32, next: u32| json!({"0": {"_companyProperties": {"_employees": [{"_salary": now, "_nextsalary": next}]}}});
+    let terratech = (0..simple::all().len() as u16).find(|i| simple::all()[*i as usize].name == "TerraTech").map(Game::Simple);
+    let license = |head: i64| json!([{"m_CorpLicenceLevels": [-1, head]}, {"m_SaveDataJSON": {"ManLicenses": {"m_FactionLicenseProgress": {"GSO": {"m_CurrentLevel": 2}}}}}]);
+    let grade = ("/1/m_SaveDataJSON/ManLicenses/m_FactionLicenseProgress/GSO/m_CurrentLevel", "/0/m_CorpLicenceLevels/1");
     let level = ("/SaveGame/player/deepestMineLevel", "/SaveGame/mine_lowestLevelReached");
     let pay = ("/0/_companyProperties/_employees/0/_salary", "/0/_companyProperties/_employees/0/_nextsalary");
     for (game, json, (from, to), copy) in [
@@ -1711,6 +1714,8 @@ fn a_paired_value_follows_only_while_the_file_has_them_equal() {
         (Some(Game::Stardew), stardew(5, 40), level, 40),
         (panic, salary(100, 100), pay, 90),
         (panic, salary(100, 120), pay, 120),
+        (terratech, license(2), grade, 90),
+        (terratech, license(-1), grade, -1),
     ] {
         std::fs::write(&path, json.to_string()).unwrap();
         let mut app = opened(&ctx, &path);

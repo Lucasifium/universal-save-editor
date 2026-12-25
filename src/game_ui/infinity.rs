@@ -59,7 +59,7 @@ fn character(ui: &mut Ui, cx: &mut GameCtx, base: &str, accent: Color32) {
                     cx.grid_row(ui, "Max hit points", &join(base, "Max hit points"), 70.0);
                     cx.grid_row(ui, "Alignment", &join(base, "Alignment"), 150.0);
                 });
-                ui.weak(tr("Levels don't follow experience by themselves: set both. Hit points above the maximum are the game's own temporary bonus."));
+                ui.weak(tr("Levels don't follow experience by themselves: set both. The maximum is stored without the game's bonuses for Constitution and items, so hit points can be above it."));
             });
         } else {
             panel(ui, "Abilities", |ui| {

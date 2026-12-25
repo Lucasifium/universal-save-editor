@@ -2,8 +2,9 @@
 //! one pass finds the numbers the game screen shows (credits, faction standing, the pilot's
 //! inventory, the crew's skills), and an edit rewrites just those in the file's text.
 //!
-//! Credits are kept in three places: the save's info line, the player faction's account and the
-//! `money_player` statistic. Standing is a `relation` from -1 to 1 in each faction's own record;
+//! Credits are kept in the save's info line, the player faction's account and the `money_player`
+//! statistic, and the ship being flown can carry the same account (same id) again; such a line
+//! is written too when its amount is the same. Standing is a `relation` from -1 to 1 in each faction's own record;
 //! the game shows it as -30 to 30: ten times the logarithm of a thousand times the number, and in
 //! a straight line below 5 (Egosoft's wiki, "Reputation Effects"). A faction without a line is
 //! neutral. Crew skills go up to 15 (five stars); an old save writes each as its own element, a
@@ -161,8 +162,9 @@ fn relation(shown: i64) -> String {
 /// Where a number goes in the text.
 #[derive(Clone, Debug)]
 enum Place {
-    /// The three places, and where an account at 0 gets its amount (the save leaves it out).
-    Credits(Vec<Span>, Option<usize>),
+    /// Every place the number stands, and where an account at 0 gets its amount (the save
+    /// leaves it out).
+    Credits(Vec<Span>, Vec<usize>),
     /// The faction's own line about the player, or where one goes; the player's line about the
     /// faction if there is one; and the passing bonuses on top, which an edit clears.
     Standing { line: Result<Span, usize>, back: Option<Span>, boosts: Vec<Span> },
@@ -199,7 +201,7 @@ impl Backend for Text {
             match &self.places[*leaf] {
                 Place::Credits(spans, amount) => {
                     spans.iter().for_each(|&(s, e)| p.add(s, e, text.clone().into_bytes()));
-                    if let Some(at) = amount {
+                    for at in amount {
                         new.entry(*at).or_default().push_str(&format!(" amount=\"{text}\""));
                     }
                 }
@@ -483,14 +485,26 @@ pub fn parse(text: &str) -> Result<TreeDoc, String> {
     let me = factions.and_then(|f| find(b, b"<faction id=\"player\"", f, b.len())).and_then(|t| inside(b, t, b"</faction>", b.len()));
     let tag = me.and_then(|(s, e)| find(b, b"<account ", s, e));
     let account = tag.and_then(|t| attr(b, t, "amount"));
-    let no_amount = if account.is_none() { tag.map(|t| t + "<account".len()) } else { None };
+    let mut no_amount: Vec<usize> = tag.filter(|_| account.is_none()).map(|t| t + "<account".len()).into_iter().collect();
     let stat = find(b, b"<stat id=\"money_player\" ", info_end, b.len()).and_then(|t| attr(b, t, "value"));
     // An account the save writes in a way we don't know must not be left behind.
     for at in [account, stat].into_iter().flatten() {
         r.num(at).ok_or_else(bad)?;
         credits.push(at);
     }
-    root.insert("Credits".into(), r.num(account.unwrap_or(line)).ok_or_else(bad)?.into());
+    let shown = r.num(account.unwrap_or(line)).ok_or_else(bad)?;
+    // The same account written again elsewhere (on the ship being flown).
+    if let Some((t, (s, e))) = tag.and_then(|t| Some((t, attr(b, t, "id")?))) {
+        let again = [&b"<account id=\""[..], &b[s..e], b"\""].concat();
+        for other in memchr::memmem::find_iter(b, &again).filter(|&o| o != t) {
+            match attr(b, other, "amount") {
+                Some(at) if r.num(at) == Some(shown) => credits.push(at),
+                None if shown == 0 => no_amount.push(other + "<account".len()),
+                _ => {}
+            }
+        }
+    }
+    root.insert("Credits".into(), shown.into());
     r.add("/Credits".into(), Place::Credits(credits, no_amount));
 
     if let Some(at) = factions {
@@ -604,6 +618,13 @@ mod tests {
         for n in 0..save.len() {
             let _ = parse(&save[..n]);
         }
+    }
+
+    #[test]
+    fn the_account_on_the_ship_follows_when_it_agrees() {
+        let ship = |amount: &str| save().replace("<people>\n<person macro=\"m\" role=\"marine\">", &format!("<account id=\"[0x256]\"{amount}/>\n<people>\n<person macro=\"m\" role=\"marine\">"));
+        assert!(edited(&ship(" amount=\"1000\""), &[("/Credits", 77)]).contains("<account id=\"[0x256]\" amount=\"77\"/>\n<people>"));
+        assert!(edited(&ship(" amount=\"40\""), &[("/Credits", 77)]).contains("<account id=\"[0x256]\" amount=\"40\"/>"));
     }
 
     /// Runs of edits, those that add or remove something included, save and read back.

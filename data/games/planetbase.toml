@@ -13,6 +13,8 @@ tiles = [
 title = "Colony"
 rows = [
     ["Colony name", "/save-game/colony/name/@value"],
+    # Some saves write the name element twice.
+    ["Colony name", "/save-game/colony/name/0/@value"],
     ["Coins", "/save-game/resources/inmaterial-resources/amount/amount/@value"],
     ["Extra prestige", "/save-game/colony/extra-prestige/@value"],
 ]

@@ -309,9 +309,9 @@ pub fn parse_undertale(text: &str) -> Result<TreeDoc, String> {
         ("Monsters spared", 54),
         ("Fled from battle", 55),
         ("Dialogue skipped", 56),
-        ("Gold spent: Snowdin shop", 90),
-        ("Gold spent: Hotland shop", 91),
-        ("Gold spent: Core shop", 409),
+        ("Gold spent: Spider Bake Sale", 90),
+        ("Gold spent: Nice Cream", 91),
+        ("Gold spent: Hot Dogs", 409),
         ("Flowey stalking", 40),
     ] {
         if numeric(d.get(l)) {
@@ -440,6 +440,9 @@ mod tests {
         assert_eq!(doc.to_bytes().unwrap(), text.as_bytes());
         assert_eq!(doc.view.pointer("/Character/Name").unwrap(), "Chara");
         assert_eq!(doc.view.pointer("/Character/Gold").unwrap(), 123);
+        for k in ["Spider Bake Sale", "Nice Cream", "Hot Dogs"] {
+            assert!(doc.view.pointer(&format!("/Route and counters/Gold spent: {k}")).is_some(), "{k}");
+        }
         doc.set("/Route and counters/Killed Flowey", 1.into()).unwrap();
         assert_eq!(parse(&String::from_utf8(doc.to_bytes().unwrap()).unwrap()).unwrap().view.pointer("/Route and counters/Killed Flowey").unwrap(), 1);
         let mut doc = parse(&text).expect("parses");

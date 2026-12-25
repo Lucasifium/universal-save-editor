@@ -16,14 +16,12 @@ rows = [
     ["Party passes used", "/InventorySaveData/UsedPartyPassCount"],
     ["Flash charges", "/InventorySaveData/NumFlashCharges"],
     ["Fazwatch power", "/FazwatchPowerSaveData/PowerLevel"],
-    ["Most Fazwatch power", "/FazwatchPowerSaveData/MaxPowerLevel"],
 ]
 
 [[sections]]
 title = "Freddy"
 rows = [
     ["Power", "/FreddyPowerSaveData/PowerLevel"],
-    ["Most power", "/FreddyPowerSaveData/MaxPowerLevel"],
     ["Power upgrade", "/FreddyUpgrades/HasPowerUpgrade"],
     ["Chica's beak", "/FreddyUpgrades/HasChicaBeak"],
     ["Monty's claws", "/FreddyUpgrades/HasMontyClaws"],

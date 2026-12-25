@@ -154,8 +154,15 @@ impl<'a> Valv<'a> {
     }
 
     /// Offsets (in the whole file) of every four-byte value in the player's run of records.
+    ///
+    /// The run is found by the generation, which only the player has. Experience to spend is the
+    /// fallback: like every value that is zero, it is left out of the file.
     fn player(&self) -> Option<Vec<(usize, usize)>> {
-        let xp = self.token("m_iVAttributesCurrent[ v_attribute_experience ]")?;
+        ["generation", "experience"].iter().find_map(|a| self.run_holding(&format!("m_iVAttributesCurrent[ v_attribute_{a} ]")))
+    }
+
+    fn run_holding(&self, anchor: &str) -> Option<Vec<(usize, usize)>> {
+        let xp = self.token(anchor)?;
         let tail = &self.d[self.base..];
         let mut found = None;
         let pat = [4u8, 0, (xp & 0xff) as u8, (xp >> 8) as u8];
@@ -262,7 +269,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let (Some(x), y) = (at(base), at(cur)) else { return };
         if b.ranged(&path, x, Kind::I32, lo, hi).is_some() {
             if let Some(y) = y {
-                b.mirror(&path, y);
+                // The current copy holds what items add on top of the base: keep that on it.
+                let get = |at: usize| u32_at(&inner, at).map_or(0, |v| i64::from(v as i32));
+                let (was, now) = (get(x), get(y));
+                b.mirror_less(&path, y, if was >= 0 { was - now } else { 0 });
             }
         }
     };
@@ -379,6 +389,20 @@ mod tests {
         let old = entries(&out).unwrap().into_iter().find(|e| e.name == "sm_apartment_1.HL1").unwrap();
         let (o_in, d_in) = (inflate(&out, &old).unwrap(), inflate(&d, &entries(&d).unwrap().into_iter().find(|e| e.name == "sm_apartment_1.HL1").unwrap()).unwrap());
         assert_eq!(o_in, d_in);
+    }
+
+    #[test]
+    fn a_bonus_stays_on_the_current_copy_and_no_experience_is_needed() {
+        let inner = valv(&[(NAMES[0], 2), (NAMES[1], 3), ("m_iVAttributesCurrent[ v_attribute_generation ]", 10)]);
+        let mut doc = parse(&save(&inner, &inner)).unwrap();
+        assert_eq!(doc.view.pointer("/Attributes/Strength"), Some(&Value::from(2)));
+        doc.set("/Attributes/Strength", Value::from(4)).unwrap();
+        let out = doc.to_bytes().unwrap();
+        let inner = inflate(&out, &map_entry(&out).unwrap()).unwrap();
+        let v = Valv::new(&inner).unwrap();
+        let run = v.player().unwrap();
+        let s = |n: &str| run.iter().find(|(t, _)| Some(*t) == v.token(n)).map(|(_, o)| i32::from_le_bytes(inner[*o..*o + 4].try_into().unwrap()));
+        assert_eq!((s(NAMES[0]), s(NAMES[1])), (Some(4), Some(5)));
     }
 
     #[test]

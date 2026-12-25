@@ -18,7 +18,7 @@ cols = [
     ["Level", "/Level"],
     ["Experience", "/Experience"],
     ["HP", "/HP"],
-    ["Max HP", "/Max HP"],
+    ["Max HP without equipment", "/Max HP"],
 ]
 
 [[tables]]

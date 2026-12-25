@@ -193,11 +193,13 @@ fn shown(f: f64) -> Value {
     }
 }
 
+/// The maxima are kept without what the attributes add: 5 health for each point of vitality and 5
+/// energy for each point of willpower, so the current values go well above them.
 const STATS: [(&str, &str, f64); 8] = [
     ("health", "Health", 999_999.0),
-    ("max_health", "Maximum health", 999_999.0),
+    ("max_health", "Base maximum health", 999_999.0),
     ("energy", "Energy", 999_999.0),
-    ("max_energy", "Maximum energy", 999_999.0),
+    ("max_energy", "Base maximum energy", 999_999.0),
     ("strength", "Strength", 99_999.0),
     ("dexterity", "Dexterity", 99_999.0),
     ("vitality", "Vitality", 99_999.0),
@@ -295,7 +297,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     let view = serde_json::json!({ "Party": rows });
     let backend = Grim2 { data: Arc::new(d.to_vec()), leaves: party.leaves };
-    Ok(TreeDoc::new(view, party.editable, KIND, Box::new(backend)).with_note(crate::i18n::tx("Close the game first.")))
+    Ok(TreeDoc::new(view, party.editable, KIND, Box::new(backend)).with_note(crate::i18n::tx(
+        "Close the game first. The base maxima leave out what vitality and willpower add (5 health or energy a point).",
+    )))
 }
 
 #[cfg(test)]

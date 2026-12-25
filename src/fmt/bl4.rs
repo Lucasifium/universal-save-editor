@@ -144,6 +144,61 @@ struct YamlBackend {
     rows: Vec<GearRow>,
     by_serial: HashMap<usize, usize>,
     by_level: HashMap<usize, usize>,
+    /// The level and experience pairs, which follow each other.
+    curves: Vec<Curve>,
+}
+
+/// A level and its experience points: level L starts at `per * L^2.8` points, rounded down, and
+/// level 1 at none. The figures are those of the game's own progression tables, as the bl4
+/// project (BSD) extracted them.
+#[derive(Clone, Debug)]
+struct Curve {
+    level: (usize, String),
+    points: (usize, String),
+    per: f64,
+    top: u64,
+}
+
+impl Curve {
+    fn starts(&self, level: u64) -> u64 {
+        if level <= 1 { 0 } else { (self.per * (level as f64).powf(2.8)) as u64 }
+    }
+
+    fn level_at(&self, points: u64) -> u64 {
+        (2..=self.top).rev().find(|&l| points >= self.starts(l)).unwrap_or(1)
+    }
+
+    /// What follows an edit of one of the two, when they no longer agree.
+    fn follows(&self, leaf: usize, view: &Value) -> Option<(String, Value)> {
+        let n = |p: &str| view.pointer(p).and_then(Value::as_u64);
+        let (level, points) = (n(&self.level.1)?, n(&self.points.1)?);
+        let has = self.level_at(points);
+        if has == level {
+            None
+        } else if leaf == self.level.0 {
+            Some((self.points.1.clone(), self.starts(level).into()))
+        } else {
+            (leaf == self.points.0).then(|| (self.level.1.clone(), has.into()))
+        }
+    }
+}
+
+/// The character's level and the specialization level, where the save has them.
+fn curves(root: &Value, editable: &HashMap<String, usize>) -> Vec<Curve> {
+    let kinds = [("Character", 60.0, crate::fmt::bl4_serial::MAX_LEVEL as u64), ("Specialization", 80.0, 701)];
+    let list = root.pointer("/state/experience").and_then(Value::as_array).map(Vec::as_slice).unwrap_or_default();
+    list.iter()
+        .enumerate()
+        .filter_map(|(i, row)| {
+            let kind = row.get("type").and_then(Value::as_str)?;
+            let &(_, per, top) = kinds.iter().find(|k| k.0 == kind)?;
+            let at = |key: &str| {
+                let ptr = format!("/state/experience/{i}/{key}");
+                Some((*editable.get(&ptr)?, ptr))
+            };
+            Some(Curve { level: at("level")?, points: at("points")?, per, top })
+        })
+        .collect()
 }
 
 /// One piece of gear: its serial leaf, the other leaves holding the same item (its equipped
@@ -216,6 +271,9 @@ impl Backend for YamlBackend {
             let Some(new) = self.row_code(view, r).and_then(|c| c.with_level(lv)) else { return vec![] };
             let code = Value::String(new.serial());
             return std::iter::once(format!("{}/Code", r.row)).chain(r.serial_ptrs.iter().cloned()).map(|p| (p, code.clone())).collect();
+        }
+        if let Some(c) = self.curves.iter().find(|c| leaf == c.level.0 || leaf == c.points.0) {
+            return c.follows(leaf, view).into_iter().collect();
         }
         // A new code: the row's kind and level follow it.
         let Some(&r) = self.by_serial.get(&leaf) else { return vec![] };
@@ -387,8 +445,9 @@ pub fn parse(text: &str) -> Result<TreeDoc, String> {
         return Err("not a Borderlands 4 save".into());
     }
     let mut root = root;
-    let mut backend = YamlBackend { raw: text.as_bytes().to_vec(), leaves: p.leaves, rows: vec![], by_serial: HashMap::new(), by_level: HashMap::new() };
+    let mut backend = YamlBackend { raw: text.as_bytes().to_vec(), leaves: p.leaves, rows: vec![], by_serial: HashMap::new(), by_level: HashMap::new(), curves: vec![] };
     let mut editable = p.editable;
+    backend.curves = curves(&root, &editable);
     let gear = gear_rows(&root, &mut editable, &mut backend);
     if !gear.is_empty() {
         if let Some(m) = root.as_object_mut() {
@@ -476,6 +535,21 @@ mod tests {
             assert_eq!(back.view.pointer("/state/tag"), Some(&Value::from(shown)), "{new:?}");
             assert_eq!(back.view, doc.view, "{new:?}");
         }
+    }
+
+    #[test]
+    fn level_and_experience_follow_each_other() {
+        let y = "state: \n  experience: \n  - type: Character\n    level: 5\n    points: 6018\n  - type: Specialization\n    level: 1\n    points: 0\n";
+        let mut doc = parse(y).unwrap();
+        let n = |doc: &TreeDoc, p: &str| doc.view.pointer(p).and_then(Value::as_u64).unwrap();
+        doc.set("/state/experience/0/level", Value::from(50)).unwrap();
+        assert_eq!(n(&doc, "/state/experience/0/points"), 3_429_787);
+        doc.set("/state/experience/0/points", Value::from(6018)).unwrap();
+        assert_eq!(n(&doc, "/state/experience/0/level"), 5);
+        doc.set("/state/experience/1/level", Value::from(2)).unwrap();
+        assert_eq!(n(&doc, "/state/experience/1/points"), 557);
+        let back = parse(&String::from_utf8(doc.to_bytes().unwrap()).unwrap()).unwrap();
+        assert_eq!(back.view, doc.view);
     }
 
     #[test]

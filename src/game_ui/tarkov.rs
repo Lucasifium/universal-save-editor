@@ -10,7 +10,7 @@ const AREAS: &str = "/characters/pmc/Hideout/Areas";
 const SKILL_MOST: f64 = 5100.0;
 
 /// The stations by the number the profile gives them, and their highest level. The stash is left
-/// out: its size is a bonus kept elsewhere in the profile.
+/// out, as are the wall, the gym, the gun stands, the equipment stand and the cultist circle.
 static STATIONS: [(i64, &str, i64); 20] = [
     (0, tx("Vents"), 3),
     (1, tx("Security"), 3),
@@ -64,7 +64,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     if rows.is_empty() {
         return;
     }
-    if quick_action(ui, tr("Build the whole hideout"), tr("Sets every station except the stash to its highest level."), rows.iter().any(|r| r.2 < r.3), tr("There is nothing left to change.")) {
+    if quick_action(ui, tr("Build the whole hideout"), tr("Sets every station listed below to its highest level."), rows.iter().any(|r| r.2 < r.3), tr("There is nothing left to change.")) {
         for (p, _, _, most) in rows.iter().filter(|r| r.2 < r.3) {
             cx.set(p, (*most).into());
         }

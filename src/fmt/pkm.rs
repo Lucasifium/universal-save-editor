@@ -205,9 +205,6 @@ pub fn sv_number(species: usize) -> usize {
 pub fn base_for(g: Gen, species: usize, form: usize) -> Option<Base> {
     let t = personal(g);
     let b = *t.get(species)?;
-    if b.stats.iter().all(|&s| s == 0) {
-        return None;
-    }
     if form > 0 && b.fcount as usize > form && b.fidx > 0 {
         if let Some(f) = t.get(b.fidx as usize + form - 1) {
             if f.stats.iter().any(|&s| s != 0) {
@@ -215,7 +212,9 @@ pub fn base_for(g: Gen, species: usize, form: usize) -> Option<Base> {
             }
         }
     }
-    Some(b)
+    // A species can be in a game in another form only, such as Voltorb in Legends: Arceus, so
+    // an empty first form says nothing about the others.
+    b.stats.iter().any(|&s| s != 0).then_some(b)
 }
 
 pub fn abilities_of(g: Gen, species: usize, form: usize) -> Vec<String> {
@@ -2048,6 +2047,10 @@ mod tests {
         let b = base_for(Gen::G4, 1, 0).unwrap();
         assert_eq!(b.stats, [45, 49, 49, 45, 65, 65]);
         assert_eq!(base_for(Gen::G9, 25, 0).unwrap().stats[..3], [35, 55, 40]);
+        // Hisuian Voltorb: Legends: Arceus has no plain Voltorb, but the form has its own row.
+        assert!(base_for(Gen::G8a, 100, 0).is_none());
+        let v = base_for(Gen::G8a, 100, 1).unwrap();
+        assert_eq!(level_for(v.growth as u16, 68_921), 41);
     }
 
     #[test]

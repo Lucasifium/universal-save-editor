@@ -398,7 +398,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         *count += 1;
         let key = if *count > 1 { format!("{name} [{owner}] #{count}") } else { format!("{name} [{owner}]") };
         let key = key.as_str();
-        bl.ranged(&["Heroes", key, "Level"], s + 49, Kind::U8, 1, 75);
+        // Horn of the Abyss stops a level earlier.
+        bl.ranged(&["Heroes", key, "Level"], s + 49, Kind::U8, 1, if hota { 74 } else { 75 });
         bl.ranged(&["Heroes", key, "Experience"], s + 39, Kind::U32, 0, 4_000_000_000);
         bl.ranged(&["Heroes", key, "Attack"], s + 238, Kind::U8, 0, 99);
         bl.ranged(&["Heroes", key, "Defense"], s + 239, Kind::U8, 0, 99);
@@ -570,6 +571,7 @@ mod tests {
             assert_eq!(t.view.pointer("/Skills/Orrin [Red]/Wisdom").unwrap(), "Advanced skill");
             t.set("/Players/Red/Gold", 777_777.into()).unwrap();
             t.set("/Heroes/Orrin [Red]/Attack", 50.into()).unwrap();
+            assert_eq!(t.set("/Heroes/Orrin [Red]/Level", 75.into()).is_err(), hota);
             t.set("/Army/Orrin [Red] ~1 slot 1/Count", 500.into()).unwrap();
             let out = t.to_bytes().unwrap();
             assert_eq!(out.len(), d.len());

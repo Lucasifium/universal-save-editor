@@ -181,7 +181,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if let Some(at) = will(d, me).filter(|_| game.kind == ALICE) {
         ranged(&mut b, d, &["Player", "Willpower"], at, 4, 0);
     }
-    let kept = objects(d, me.clone(), "Ammo", &[]);
+    // The length leaves out the object's number, which stands in front of the values.
+    let kept: Vec<_> = objects(d, me.clone(), "Ammo", &[]).into_iter().map(|r| r.start..(r.end + 4).min(d.len())).collect();
     // Its number, how much there is, the most of it, and its name.
     ammo(&mut b, d, game.ammo, &kept, 4, 8, 12);
     Ok(b.finish(game.kind, Checksum::None))
@@ -246,7 +247,11 @@ mod tests {
     }
 
     fn sample(game: usize) -> Vec<u8> {
-        let ammo = |name: &str, now, most| object(15, "Ammo", &[numbers(&[587, now, most]), text(name)].concat());
+        // The object's number is not counted in the length.
+        let ammo = |name: &str, now: u32, most: u32| {
+            let values = [numbers(&[now, most]), text(name)].concat();
+            [numbers(&[15, values.len() as u32]), text("Ammo"), numbers(&[587]), values].concat()
+        };
         let mut me = [vec![0; 40], text("player"), vec![0; 4]].concat();
         me.extend([74.5f32, 100.0].into_iter().flat_map(f32::to_le_bytes));
         me.extend([0; 21]);

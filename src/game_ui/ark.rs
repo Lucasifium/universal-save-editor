@@ -187,7 +187,7 @@ fn character(ui: &mut Ui, cx: &mut GameCtx) {
         if let Some(xp) = cx.num("/Character/Experience") {
             fact(ui, "Experience", &fmt_num(xp), ACCENT);
         }
-        cx.tile(ui, "Engram points", "/Engram points", ACCENT);
+        cx.tile(ui, "Total engram points", "/Engram points", ACCENT);
     });
     panel(ui, "Survivors", |ui| {
         points(ui, cx, "/Points");
@@ -209,7 +209,7 @@ fn character(ui: &mut Ui, cx: &mut GameCtx) {
             ui.weak(tr("Every engram is learned."));
             return;
         }
-        ui.weak(tr("Tick the ones to learn. They cost no points."));
+        ui.weak(tr("Tick the ones to learn. The total above is every point earned; what learned engrams cost is not taken off it."));
         let q = filter_box(ui, "ark_engrams", &tr("engram name"));
         let mut group = "";
         let mut lists: Vec<(&str, Vec<&(usize, String)>)> = vec![];

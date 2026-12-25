@@ -34,16 +34,11 @@ const SECRETS: [(&str, usize); 8] = [
     ("Wing Mario Over the Rainbow", 0x22), ("The Secret Aquarium", 0x23),
 ];
 
-/// The stars a file (starting at `s`) has collected.
+/// The stars a file (starting at `s`) has collected, counted as the game does: bits 0-6 of the 25
+/// course bytes, and of the flags' top byte for the Toads' and Mips' castle stars.
 pub(crate) fn stars(d: &[u8], s: usize) -> u32 {
-    let mut stars = 0;
-    for (c, _) in COURSES.iter().enumerate() {
-        stars += (d[s + 0xc + c] & 0x7f).count_ones();
-    }
-    for (_, off) in SECRETS {
-        stars += (d[s + off] & 1) as u32;
-    }
-    stars + ((d[s + 0x1e] >> 1) & 1) as u32
+    let courses: u32 = d[s + 0xc..s + 0x25].iter().map(|b| (b & 0x7f).count_ones()).sum();
+    courses + (d[s + 8] & 0x7f).count_ones()
 }
 
 /// Whether file `n` has been started.
@@ -151,6 +146,15 @@ mod tests {
         assert_eq!(u16::from_be_bytes([out[0x36], out[0x37]]), sum);
         assert_eq!(u16::from_be_bytes([out[COPY + 0x36], out[COPY + 0x37]]), sum);
         assert!(parse(&out).is_ok());
+    }
+
+    #[test]
+    fn castle_stars_count() {
+        let mut d = sample();
+        // The slide's two stars, a Toad's and one of Mips'.
+        d[0x1e] = 3;
+        d[8] = 0b0_1001;
+        assert_eq!(stars(&d, 0), 1 + 2 + 2);
     }
 
     /// Runs of edits, those that add or remove something included, save and read back.

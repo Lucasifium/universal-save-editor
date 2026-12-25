@@ -64,7 +64,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         &["Status", "Subweapon"],
         s + 0x3d0,
         Kind::U8,
-        &opts(&[("-", 0), ("Knife", 1), ("Axe", 2), ("Holy Water", 3), ("Cross", 4), ("Book", 5), ("Clock", 6), ("Diamond", 7), ("Fist", 8), ("Gun", 9)]),
+        &opts(&[("-", 0), ("Knife", 1), ("Axe", 2), ("Holy Water", 3), ("Cross", 4), ("Book", 5), ("Clock", 6), ("Diamond", 7), ("Vibhuti", 8), ("Agunea", 9)]),
     );
     let hands = |first: bool| {
         let mut v = opts(&[("-", 0)]);

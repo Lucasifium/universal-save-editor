@@ -2,8 +2,8 @@ name = "Divinity II: Developer's Cut"
 tab = "Hero"
 accent = [170, 70, 50]
 kind = "Divinity II save"
-markers = ["/Hero/Gold", "/Attributes"]
-subtitle = '''savegame<NN>.dxg from the Savegames folder. Gold, experience, unspent points and attributes. Close the game first.'''
+markers = ["/Hero/Gold", "/Hero/Experience debt"]
+subtitle = '''savegame<NN>.dxg from the Savegames folder. Gold, experience, unspent points and attributes (no attributes in a save made in dragon form). Close the game first.'''
 tiles = [
     ["Level", "/Hero/Level"],
     ["Gold", "/Hero/Gold"],

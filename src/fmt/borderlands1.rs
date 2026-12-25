@@ -5,7 +5,8 @@
 //!
 //! Gear is a list of items (nine part names) and one of weapons (fourteen), each followed by a
 //! count, its quality and level (two bytes each) and the slot it is equipped in. Saves with the
-//! add-ons keep both lists in a second place, the backpack section of the add-on block.
+//! add-ons keep both lists in a second place, the backpack section of the add-on block. The
+//! stored level is two above the one the game shows.
 //!
 //! Layout follows Gibbed.Borderlands (Rick, zlib licence).
 
@@ -39,8 +40,8 @@ fn string(d: &[u8], at: usize) -> Option<(String, usize)> {
     }
 }
 
-/// The highest item level: gear made for level 69, the highest character level.
-const GEAR_LEVEL: i64 = 71;
+/// The stored level of a piece of gear is this much above the one the game shows.
+const GEAR_OFFSET: i64 = 2;
 /// The words that start the add-on block's first section and its backpack section.
 const ADDON: u32 = 0x4321_1234;
 const BACKPACK: u32 = 0x234B_A901;
@@ -139,7 +140,11 @@ fn add_gear(b: &mut Builder, gear: &[Gear]) {
         let level = b.d.get(g.at + 6..g.at + 8).map_or(0, |v| i64::from(u16::from_le_bytes([v[0], v[1]])));
         b.info(&["Gear", &label, "Type"], spaced(kind));
         b.info(&["Gear", &label, "Maker"], spaced(&last(maker)));
-        b.ranged(&["Gear", &label, "Item level"], g.at + 6, Kind::U16, level.min(1), GEAR_LEVEL.max(level));
+        // Gear stored below the offset has no level to show.
+        if level >= GEAR_OFFSET {
+            let shown = level - GEAR_OFFSET;
+            b.bits(&["Gear", &label, "Item level"], g.at + 6, Kind::U16, 0, 16, -GEAR_OFFSET, shown.min(1), TOP_LEVEL.max(shown));
+        }
     }
 }
 
@@ -311,13 +316,15 @@ mod tests {
         t.set("/Character/Money", serde_json::Value::from(999_999)).unwrap();
         t.set("/Character/Level", 30.into()).unwrap();
         assert_eq!(t.view["Character"]["Experience"], level_xp(30));
-        assert_eq!(t.view["Gear"]["Hardened Shield"], serde_json::json!({"Type": "Shield", "Maker": "Tediore", "Item level": 20}));
-        assert_eq!(t.view["Gear"]["Stinger"], serde_json::json!({"Type": "SMG", "Maker": "S&S Munitions", "Item level": 33}));
-        assert!(t.set("/Gear/Stinger/Item level", 72.into()).is_err());
-        t.set("/Gear/Stinger/Item level", 71.into()).unwrap();
+        assert_eq!(t.view["Gear"]["Hardened Shield"], serde_json::json!({"Type": "Shield", "Maker": "Tediore", "Item level": 18}));
+        assert_eq!(t.view["Gear"]["Stinger"], serde_json::json!({"Type": "SMG", "Maker": "S&S Munitions", "Item level": 31}));
+        assert!(t.set("/Gear/Stinger/Item level", 70.into()).is_err());
+        t.set("/Gear/Stinger/Item level", 69.into()).unwrap();
         let out = t.to_bytes().unwrap();
         assert_eq!(out.len(), d.len());
         let again = parse(&out).unwrap();
         assert_eq!(again.view, t.view);
+        // The file holds two more than the level shown.
+        assert!(out.windows(4).any(|w| w == [5, 0, 71, 0]));
     }
 }

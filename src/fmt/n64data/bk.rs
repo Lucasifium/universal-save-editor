@@ -319,7 +319,7 @@ pub const SLOT: &[F] = &[
     F { path: &["Levels", "Click Clock Wood", "General", "Mumbo Tokens", "Spring: In the treehouse"], at: 0x1d, kind: Kind::U8, shift: 3, width: 1, be: false, max: -1, opts: &[("No", 0), ("Yes", 1)] },
     F { path: &["Levels", "Click Clock Wood", "General", "Mumbo Tokens", "Spring: On a branch of the tree"], at: 0x1d, kind: Kind::U8, shift: 4, width: 1, be: false, max: -1, opts: &[("No", 0), ("Yes", 1)] },
     F { path: &["Levels", "Click Clock Wood", "General", "Mumbo Tokens", "Spring: In the brambles near Mumbo's Skull"], at: 0x1d, kind: Kind::U8, shift: 6, width: 1, be: false, max: -1, opts: &[("No", 0), ("Yes", 1)] },
-    F { path: &["Levels", "Click Clock Wood", "General", "Mumbo Tokens", "Spring: Near Eyrie's nest"], at: 0x1d, kind: Kind::U8, shift: 6, width: 1, be: false, max: -1, opts: &[("No", 0), ("Yes", 1)] },
+    F { path: &["Levels", "Click Clock Wood", "General", "Mumbo Tokens", "Spring: Near Eyrie's nest"], at: 0x1d, kind: Kind::U8, shift: 5, width: 1, be: false, max: -1, opts: &[("No", 0), ("Yes", 1)] },
     F { path: &["Levels", "Click Clock Wood", "General", "Mumbo Tokens", "Spring: Near the wooden arch to the tree above a Snarebear"], at: 0x1d, kind: Kind::U8, shift: 7, width: 1, be: false, max: -1, opts: &[("No", 0), ("Yes", 1)] },
     F { path: &["Levels", "Click Clock Wood", "General", "Mumbo Tokens", "Spring: Near the edge of the beehive"], at: 0x1e, kind: Kind::U8, shift: 1, width: 1, be: false, max: -1, opts: &[("No", 0), ("Yes", 1)] },
     F { path: &["Levels", "Click Clock Wood", "General", "Mumbo Tokens", "Spring: In Nabnut's house"], at: 0x1e, kind: Kind::U8, shift: 2, width: 1, be: false, max: -1, opts: &[("No", 0), ("Yes", 1)] },

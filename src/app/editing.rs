@@ -194,9 +194,10 @@ impl App {
                 }
             }
         }
-        let follow = self.doc.as_ref().and_then(|d| root(&d.content)).map_or_else(Vec::new, |r| match game {
-            Game::Simple(i) => simple::worked_out(i, r, ptr, before),
-            Game::Silksong => self.doc.as_ref().and_then(|d| root(&d.baseline)).map_or_else(Vec::new, |b| simple::silksong_masks(b, r, ptr)),
+        let roots = self.doc.as_ref().and_then(|d| Some((root(&d.baseline)?, root(&d.content)?)));
+        let follow = roots.map_or_else(Vec::new, |(file, r)| match game {
+            Game::Simple(i) => simple::worked_out(i, file, r, ptr, before),
+            Game::Silksong => simple::silksong_masks(file, r, ptr),
             _ => vec![],
         });
         for (to, new) in follow {

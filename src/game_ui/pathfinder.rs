@@ -189,7 +189,7 @@ cx.open_attributes(ui, &rows);
                         .collect();
                     ui.label(names.join("  \u{00B7}  ")); // i18n-ok: class names and their levels
                 }
-                ui.weak(tr("Experience is shared by the party; raising it gives level-ups to pick in the game."));
+                ui.weak(tr("Each character has their own experience; raising it gives level-ups to pick in the game."));
             });
         }
     });

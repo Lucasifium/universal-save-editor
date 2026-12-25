@@ -14,7 +14,7 @@ pub const GALAXY1: Spec = Spec {
     sections: &[
     Section {
         title: tx("Slot 1: Mario: General"),
-        rows: &[(tx("Star Bits"), "/Slot 1/Mario/General/Star Bits"), (tx("Death count"), "/Slot 1/Mario/General/Death count"), (tx("Game cleared"), "/Slot 1/Mario/General/Game cleared")],
+        rows: &[(tx("Star Bits"), "/Slot 1/Mario/General/Star Bits"), (tx("Death count"), "/Slot 1/Mario/General/Death count"), (tx("120-star ending seen"), "/Slot 1/Mario/General/120-star ending seen")],
     },
     Section {
         title: tx("Slot 1: Mario: Hungry Lumas"),
@@ -194,7 +194,7 @@ pub const GALAXY1: Spec = Spec {
     },
     Section {
         title: tx("Slot 1: Luigi: General"),
-        rows: &[(tx("Star Bits"), "/Slot 1/Luigi/General/Star Bits"), (tx("Death count"), "/Slot 1/Luigi/General/Death count"), (tx("Game cleared"), "/Slot 1/Luigi/General/Game cleared")],
+        rows: &[(tx("Star Bits"), "/Slot 1/Luigi/General/Star Bits"), (tx("Death count"), "/Slot 1/Luigi/General/Death count"), (tx("120-star ending seen"), "/Slot 1/Luigi/General/120-star ending seen")],
     },
     Section {
         title: tx("Slot 1: Luigi: Hungry Lumas"),
@@ -374,7 +374,7 @@ pub const GALAXY1: Spec = Spec {
     },
     Section {
         title: tx("Slot 2: Mario: General"),
-        rows: &[(tx("Star Bits"), "/Slot 2/Mario/General/Star Bits"), (tx("Death count"), "/Slot 2/Mario/General/Death count"), (tx("Game cleared"), "/Slot 2/Mario/General/Game cleared")],
+        rows: &[(tx("Star Bits"), "/Slot 2/Mario/General/Star Bits"), (tx("Death count"), "/Slot 2/Mario/General/Death count"), (tx("120-star ending seen"), "/Slot 2/Mario/General/120-star ending seen")],
     },
     Section {
         title: tx("Slot 2: Mario: Hungry Lumas"),
@@ -554,7 +554,7 @@ pub const GALAXY1: Spec = Spec {
     },
     Section {
         title: tx("Slot 2: Luigi: General"),
-        rows: &[(tx("Star Bits"), "/Slot 2/Luigi/General/Star Bits"), (tx("Death count"), "/Slot 2/Luigi/General/Death count"), (tx("Game cleared"), "/Slot 2/Luigi/General/Game cleared")],
+        rows: &[(tx("Star Bits"), "/Slot 2/Luigi/General/Star Bits"), (tx("Death count"), "/Slot 2/Luigi/General/Death count"), (tx("120-star ending seen"), "/Slot 2/Luigi/General/120-star ending seen")],
     },
     Section {
         title: tx("Slot 2: Luigi: Hungry Lumas"),
@@ -734,7 +734,7 @@ pub const GALAXY1: Spec = Spec {
     },
     Section {
         title: tx("Slot 3: Mario: General"),
-        rows: &[(tx("Star Bits"), "/Slot 3/Mario/General/Star Bits"), (tx("Death count"), "/Slot 3/Mario/General/Death count"), (tx("Game cleared"), "/Slot 3/Mario/General/Game cleared")],
+        rows: &[(tx("Star Bits"), "/Slot 3/Mario/General/Star Bits"), (tx("Death count"), "/Slot 3/Mario/General/Death count"), (tx("120-star ending seen"), "/Slot 3/Mario/General/120-star ending seen")],
     },
     Section {
         title: tx("Slot 3: Mario: Hungry Lumas"),
@@ -914,7 +914,7 @@ pub const GALAXY1: Spec = Spec {
     },
     Section {
         title: tx("Slot 3: Luigi: General"),
-        rows: &[(tx("Star Bits"), "/Slot 3/Luigi/General/Star Bits"), (tx("Death count"), "/Slot 3/Luigi/General/Death count"), (tx("Game cleared"), "/Slot 3/Luigi/General/Game cleared")],
+        rows: &[(tx("Star Bits"), "/Slot 3/Luigi/General/Star Bits"), (tx("Death count"), "/Slot 3/Luigi/General/Death count"), (tx("120-star ending seen"), "/Slot 3/Luigi/General/120-star ending seen")],
     },
     Section {
         title: tx("Slot 3: Luigi: Hungry Lumas"),
@@ -1094,7 +1094,7 @@ pub const GALAXY1: Spec = Spec {
     },
     Section {
         title: tx("Slot 4: Mario: General"),
-        rows: &[(tx("Star Bits"), "/Slot 4/Mario/General/Star Bits"), (tx("Death count"), "/Slot 4/Mario/General/Death count"), (tx("Game cleared"), "/Slot 4/Mario/General/Game cleared")],
+        rows: &[(tx("Star Bits"), "/Slot 4/Mario/General/Star Bits"), (tx("Death count"), "/Slot 4/Mario/General/Death count"), (tx("120-star ending seen"), "/Slot 4/Mario/General/120-star ending seen")],
     },
     Section {
         title: tx("Slot 4: Mario: Hungry Lumas"),
@@ -1274,7 +1274,7 @@ pub const GALAXY1: Spec = Spec {
     },
     Section {
         title: tx("Slot 4: Luigi: General"),
-        rows: &[(tx("Star Bits"), "/Slot 4/Luigi/General/Star Bits"), (tx("Death count"), "/Slot 4/Luigi/General/Death count"), (tx("Game cleared"), "/Slot 4/Luigi/General/Game cleared")],
+        rows: &[(tx("Star Bits"), "/Slot 4/Luigi/General/Star Bits"), (tx("Death count"), "/Slot 4/Luigi/General/Death count"), (tx("120-star ending seen"), "/Slot 4/Luigi/General/120-star ending seen")],
     },
     Section {
         title: tx("Slot 4: Luigi: Hungry Lumas"),
@@ -1454,7 +1454,7 @@ pub const GALAXY1: Spec = Spec {
     },
     Section {
         title: tx("Slot 5: Mario: General"),
-        rows: &[(tx("Star Bits"), "/Slot 5/Mario/General/Star Bits"), (tx("Death count"), "/Slot 5/Mario/General/Death count"), (tx("Game cleared"), "/Slot 5/Mario/General/Game cleared")],
+        rows: &[(tx("Star Bits"), "/Slot 5/Mario/General/Star Bits"), (tx("Death count"), "/Slot 5/Mario/General/Death count"), (tx("120-star ending seen"), "/Slot 5/Mario/General/120-star ending seen")],
     },
     Section {
         title: tx("Slot 5: Mario: Hungry Lumas"),
@@ -1634,7 +1634,7 @@ pub const GALAXY1: Spec = Spec {
     },
     Section {
         title: tx("Slot 5: Luigi: General"),
-        rows: &[(tx("Star Bits"), "/Slot 5/Luigi/General/Star Bits"), (tx("Death count"), "/Slot 5/Luigi/General/Death count"), (tx("Game cleared"), "/Slot 5/Luigi/General/Game cleared")],
+        rows: &[(tx("Star Bits"), "/Slot 5/Luigi/General/Star Bits"), (tx("Death count"), "/Slot 5/Luigi/General/Death count"), (tx("120-star ending seen"), "/Slot 5/Luigi/General/120-star ending seen")],
     },
     Section {
         title: tx("Slot 5: Luigi: Hungry Lumas"),
@@ -1814,7 +1814,7 @@ pub const GALAXY1: Spec = Spec {
     },
     Section {
         title: tx("Slot 6: Mario: General"),
-        rows: &[(tx("Star Bits"), "/Slot 6/Mario/General/Star Bits"), (tx("Death count"), "/Slot 6/Mario/General/Death count"), (tx("Game cleared"), "/Slot 6/Mario/General/Game cleared")],
+        rows: &[(tx("Star Bits"), "/Slot 6/Mario/General/Star Bits"), (tx("Death count"), "/Slot 6/Mario/General/Death count"), (tx("120-star ending seen"), "/Slot 6/Mario/General/120-star ending seen")],
     },
     Section {
         title: tx("Slot 6: Mario: Hungry Lumas"),
@@ -1994,7 +1994,7 @@ pub const GALAXY1: Spec = Spec {
     },
     Section {
         title: tx("Slot 6: Luigi: General"),
-        rows: &[(tx("Star Bits"), "/Slot 6/Luigi/General/Star Bits"), (tx("Death count"), "/Slot 6/Luigi/General/Death count"), (tx("Game cleared"), "/Slot 6/Luigi/General/Game cleared")],
+        rows: &[(tx("Star Bits"), "/Slot 6/Luigi/General/Star Bits"), (tx("Death count"), "/Slot 6/Luigi/General/Death count"), (tx("120-star ending seen"), "/Slot 6/Luigi/General/120-star ending seen")],
     },
     Section {
         title: tx("Slot 6: Luigi: Hungry Lumas"),

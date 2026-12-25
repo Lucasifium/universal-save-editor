@@ -13,6 +13,6 @@ tiles = [
 title = "Hop"
 rows = [
     ["Health", "/itemStates/=?uniqueName=Player/propertyStates/=?type=PlayerHealth/fields/=?name=health/value"],
-    ["Trinket slots", "/itemStates/=?uniqueName=Player/propertyStates/=?type=PlayerTrinkets/fields/=?name=unlockedTrinketSlots/value"],
+    ["Extra trinket slots", "/itemStates/=?uniqueName=Player/propertyStates/=?type=PlayerTrinkets/fields/=?name=unlockedTrinketSlots/value"],
     ["Trinkets to collect", "/itemStates/=?uniqueName=Player/propertyStates/=?type=PlayerCollection/fields/=?name=trinketsOwed/value"],
 ]

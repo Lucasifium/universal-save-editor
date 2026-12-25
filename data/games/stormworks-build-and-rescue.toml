@@ -23,7 +23,7 @@ rows = [
 title = "Date and time"
 rows = [
     ["Year", "/scene/game_data/@year"],
-    ["Month", "/scene/game_data/@month"],
+    ["Month (0 is the first)", "/scene/game_data/@month"],
     ["Day", "/scene/game_data/@day"],
     ["Hour", "/scene/game_data/@hour"],
     ["Minute", "/scene/game_data/@minute"],

@@ -128,7 +128,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
                 ("Defense", 0xD, Kind::U8, 0, 99),
                 ("Agility", 0xE, Kind::U8, 0, 99),
                 ("Move", 0xF, Kind::U8, 0, 9),
-                ("Critical", 0x10, Kind::U8, 0, 100),
+                ("Critical", 0x10, Kind::U8, 0, 99),
             ] {
                 b.ranged(&[slot, "Characters", name, field], c + off, kind, lo, hi);
             }
@@ -215,6 +215,8 @@ mod tests {
             ] {
                 doc.set(p, v).unwrap();
             }
+            // The game raises a critical chance to 99 at most.
+            assert!(doc.set("/Slot 2/Characters/Max/Critical", json!(100)).is_err());
             let out = doc.to_bytes().unwrap();
             assert_eq!(out.len(), d.len());
             let m = memory(&out).unwrap();

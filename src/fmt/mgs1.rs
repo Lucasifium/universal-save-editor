@@ -14,8 +14,8 @@ const COPY: usize = 0xA40;
 const COPIES: [usize; 3] = [0x100, 0x100 + COPY, 0x100 + 2 * COPY];
 const HEALTH: usize = 0x156;
 const HEALTH_MAX: usize = 0x158;
-/// The life bar at its longest is 768; cheat devices go up to this.
-const MAX_LIFE: i64 = 1024;
+/// The life bar starts at 256 and grows during the story. The field takes more than the game ever gives.
+const MAX_LIFE: i64 = 1536;
 const AMMO: usize = 0x162;
 const AMMO_MAX: usize = 0x176;
 const WEAPONS: [&str; 10] = ["SOCOM", "FA-MAS", "Grenade", "Nikita", "Stinger", "Claymore", "C4", "Stun Grenade", "Chaff Grenade", "PSG1"];

@@ -9,7 +9,7 @@ subtitle = '''0000.bin and the other numbered saves, from the PC version (the en
 title = "Stories"
 path = "/Stories"
 name = []
-cols = [["Yen", "/Yen"], ["Party memory", "/Party memory"], ["Hacker rank", "/Hacker rank"]]
+cols = [["Yen", "/Yen"], ["Party memory", "/Party memory"], ["Rank", "/Rank"]]
 
 [[tables]]
 title = "Party"

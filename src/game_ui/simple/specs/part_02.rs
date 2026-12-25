@@ -32,7 +32,7 @@ pub(super) const MWC: Spec = Spec {
     accent: (120, 170, 210),
     kind: Some(crate::fmt::es2::KIND),
     markers: &["/PlayerMoney", "/PlayerMoneyBank", "/HomeElecUnpaidBills"],
-    subtitle: r"Open savefile.txt in %USERPROFILE%\AppData\LocalLow\Amistech\My Winter Car. Money is in marks. The needs run from 0 (fine) to 100 (passing out). Close the game first.",
+    subtitle: r"Open savefile.txt in %USERPROFILE%\AppData\LocalLow\Amistech\My Winter Car. Money is in marks. For the needs, lower is better. Close the game first.",
     tiles: &[("Money (mk)", "/PlayerMoney"), ("Bank (mk)", "/PlayerMoneyBank"), ("Hunger", "/PlayerHunger"), ("Fatigue", "/PlayerFatigue")],
     sections: &[
         Section {
@@ -67,7 +67,7 @@ pub(super) const MSC: Spec = Spec {
     accent: (214, 168, 46),
     kind: Some(crate::fmt::es2::KIND),
     markers: &["/PlayerMoney", "/PlayerHunger"],
-    subtitle: "Open defaultES2File.txt. Money is in marks. The needs run from 0 (fine) to 100 (passing out).",
+    subtitle: "Open defaultES2File.txt. Money is in marks. For the needs, lower is better.",
     tiles: &[("Money (mk)", "/PlayerMoney"), ("Hunger", "/PlayerHunger"), ("Thirst", "/PlayerThirst"), ("Fatigue", "/PlayerFatigue")],
     sections: &[Section {
         title: "Player",
@@ -779,6 +779,7 @@ pub(super) const MORTAL_SHELL: Spec = Spec {
             ("Tar gained in total", "/SaveGameFile/NamedInts_82_CB032F6F45A54ED7B3582AB3AF6AC3F2/BoneShardsEverGained"),
             ("Tar lost on death", "/SaveGameFile/NamedInts_82_CB032F6F45A54ED7B3582AB3AF6AC3F2/BoneShardsLost"),
             ("Balanced shell points", "/SaveGameFile/NamedInts_82_CB032F6F45A54ED7B3582AB3AF6AC3F2/BalancedShellPoints"),
+            ("Fluted shell points", "/SaveGameFile/NamedInts_82_CB032F6F45A54ED7B3582AB3AF6AC3F2/FlutedShellPoints"),
             ("Heavy shell points", "/SaveGameFile/NamedInts_82_CB032F6F45A54ED7B3582AB3AF6AC3F2/HeavyShellPoints"),
             ("Ninja shell points", "/SaveGameFile/NamedInts_82_CB032F6F45A54ED7B3582AB3AF6AC3F2/NinjaShellPoints"),
             ("Hadern shell points", "/SaveGameFile/NamedInts_82_CB032F6F45A54ED7B3582AB3AF6AC3F2/HadernShellPoints"),
@@ -1005,7 +1006,7 @@ pub(super) const BEAMNG: Spec = Spec {
     accent: (240, 120, 30),
     kind: None,
     markers: &["/money/value", "/beamXP/value"],
-    subtitle: "career/playerAttributes.json inside a career save slot's newest autosave folder (the game loads the newest of its rotating autosaves, so edit that one).",
+    subtitle: "career/playerAttributes.json inside a career save slot's newest autosave folder (the game loads the newest of its rotating autosaves, so edit that one). With the RLS Career Overhaul mod, money above what career/attributeLog.json adds up to is cut back when the game loads.",
     tiles: &[("Money", "/money/value"), ("BeamXP", "/beamXP/value")],
     sections: &[],
     lists: &[],
@@ -1079,26 +1080,25 @@ pub(super) const YAKUZA4: Spec = Spec {
     accent: (200, 150, 40),
     kind: Some(crate::fmt::yakuza_old::KIND_Y4),
     markers: &["/Kiryu/Money"],
-    subtitle: "savegameN.sav in the Steam remote folder. Each of the four playable characters keeps their own money, experience and skill orbs. The save has no checksum; close the game first.",
+    subtitle: "savegameN.sav in the Steam remote folder. Each of the four playable characters keeps their own money, experience, skill orbs and eco points. The save has no checksum; close the game first.",
     tiles: &[("Akiyama's money", "/Akiyama/Money"), ("Saejima's money", "/Saejima/Money"), ("Tanimura's money", "/Tanimura/Money"), ("Kiryu's money", "/Kiryu/Money")],
     sections: &[
         Section {
             title: "Akiyama",
-            rows: &[("Money", "/Akiyama/Money"), ("Experience", "/Akiyama/Experience"), ("Experience to next level", "/Akiyama/Experience to next level"), ("Skill orbs", "/Akiyama/Skill orbs")],
+            rows: &[("Money", "/Akiyama/Money"), ("Experience", "/Akiyama/Experience"), ("Experience to next level", "/Akiyama/Experience to next level"), ("Skill orbs", "/Akiyama/Skill orbs"), ("Eco points", "/Akiyama/Eco points")],
         },
         Section {
             title: "Saejima",
-            rows: &[("Money", "/Saejima/Money"), ("Experience", "/Saejima/Experience"), ("Experience to next level", "/Saejima/Experience to next level"), ("Skill orbs", "/Saejima/Skill orbs")],
+            rows: &[("Money", "/Saejima/Money"), ("Experience", "/Saejima/Experience"), ("Experience to next level", "/Saejima/Experience to next level"), ("Skill orbs", "/Saejima/Skill orbs"), ("Eco points", "/Saejima/Eco points")],
         },
         Section {
             title: "Tanimura",
-            rows: &[("Money", "/Tanimura/Money"), ("Experience", "/Tanimura/Experience"), ("Experience to next level", "/Tanimura/Experience to next level"), ("Skill orbs", "/Tanimura/Skill orbs")],
+            rows: &[("Money", "/Tanimura/Money"), ("Experience", "/Tanimura/Experience"), ("Experience to next level", "/Tanimura/Experience to next level"), ("Skill orbs", "/Tanimura/Skill orbs"), ("Eco points", "/Tanimura/Eco points")],
         },
         Section {
             title: "Kiryu",
-            rows: &[("Money", "/Kiryu/Money"), ("Experience", "/Kiryu/Experience"), ("Experience to next level", "/Kiryu/Experience to next level"), ("Skill orbs", "/Kiryu/Skill orbs")],
+            rows: &[("Money", "/Kiryu/Money"), ("Experience", "/Kiryu/Experience"), ("Experience to next level", "/Kiryu/Experience to next level"), ("Skill orbs", "/Kiryu/Skill orbs"), ("Eco points", "/Kiryu/Eco points")],
         },
-        Section { title: "Shared", rows: &[("Eco points", "/Shared/Eco points")] },
     ],
     lists: &[],
     tables: &[],
@@ -1284,8 +1284,10 @@ pub(super) const ALPHA: Spec = Spec {
     }],
     lists: &[
         List { title: "Skills", path: "/Skills", shape: Shape::Map, names: &[], max: None },
-        List { title: "Ammunition", path: "/Ammunition", shape: Shape::Map, names: &[], max: None },
-        List { title: "Gadgets (count)", path: "/Gadgets", shape: Shape::Map, names: &[], max: None },
+        List { title: "Ammunition carried", path: "/Ammunition", shape: Shape::Map, names: &[], max: None },
+        List { title: "Ammunition in the safehouse locker", path: "/Locker", shape: Shape::Map, names: &[], max: None },
+        List { title: "Gadgets carried", path: "/Gadget slots", shape: Shape::Map, names: &[], max: None },
+        List { title: "Gadgets in stock", path: "/Gadgets", shape: Shape::Map, names: &[], max: None },
     ],
     tables: &[],
 };
@@ -1683,7 +1685,7 @@ pub(super) const SLIME_RANCHER_2: Spec = Spec {
     accent: (240, 130, 150),
     kind: Some(crate::fmt::slime2::KIND),
     markers: &["/Player/Newbucks"],
-    subtitle: "A .sav in %USERPROFILE%\\AppData\\LocalLow\\MonomiPark\\SlimeRancher2; the one ending in _0 is the newest of its slot. The load screen's newbucks are changed with yours. Pick an item for a slot by name, then set its count. Pick Empty slot to empty one. In early access saves, extra tanks and the water tank can be added but not taken away.",
+    subtitle: "A .sav in %USERPROFILE%\\AppData\\LocalLow\\MonomiPark\\SlimeRancher2; each slot keeps several, so pick the newest by date. The load screen's newbucks are changed with yours. Pick an item for a slot by name, then set its count. Pick Empty slot to empty one. In early access saves, extra tanks and the water tank can be added but not taken away.",
     tiles: &[("Newbucks", "/Player/Newbucks"), ("Rainbow Coins", "/Player/Rainbow Coins"), ("Sprinkles", "/Player/Sprinkles")],
     sections: &[
         Section {

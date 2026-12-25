@@ -20,7 +20,7 @@ pub(super) const WINDWAKER: Spec = Spec {
         ("Rupees", "/Slot 1/General/General/Rupees"),
         ("Magic Level", "/Slot 1/General/General/Magic Level"),
         ("Hurricane Spin", "/Slot 1/General/General/Hurricane Spin"),
-        ("Moon Phase", "/Slot 1/General/General/Moon Phase"),
+        ("Days passed", "/Slot 1/General/General/Days passed"),
     ] },
     Section { title: "Slot 1: Inventory: Equipment", rows: &[
         ("Sword", "/Slot 1/Inventory/Equipment/Sword"),
@@ -493,7 +493,7 @@ pub(super) const WINDWAKER: Spec = Spec {
         ("Rupees", "/Slot 2/General/General/Rupees"),
         ("Magic Level", "/Slot 2/General/General/Magic Level"),
         ("Hurricane Spin", "/Slot 2/General/General/Hurricane Spin"),
-        ("Moon Phase", "/Slot 2/General/General/Moon Phase"),
+        ("Days passed", "/Slot 2/General/General/Days passed"),
     ] },
     Section { title: "Slot 2: Inventory: Equipment", rows: &[
         ("Sword", "/Slot 2/Inventory/Equipment/Sword"),
@@ -966,7 +966,7 @@ pub(super) const WINDWAKER: Spec = Spec {
         ("Rupees", "/Slot 3/General/General/Rupees"),
         ("Magic Level", "/Slot 3/General/General/Magic Level"),
         ("Hurricane Spin", "/Slot 3/General/General/Hurricane Spin"),
-        ("Moon Phase", "/Slot 3/General/General/Moon Phase"),
+        ("Days passed", "/Slot 3/General/General/Days passed"),
     ] },
     Section { title: "Slot 3: Inventory: Equipment", rows: &[
         ("Sword", "/Slot 3/Inventory/Equipment/Sword"),

@@ -181,7 +181,7 @@ pub const LAYOUTS: &[Layout] = &[
     Layout { kind: KRAZY_RACERS, text: include_str!("layouts/krazy_racers.txt"), open: krazy_open, put: None, used: |s| le16(s, 0x45C) != 0, checksum: Checksum::Touched(krazy_fix), note: "" },
     Layout { kind: MVC2, text: include_str!("layouts/mvc2.txt"), open: mvc2_open, put: None, used: always, checksum: Checksum::Custom(mvc2_fix), note: "" },
     Layout { kind: MVC2, text: include_str!("layouts/mvc2_ps2.txt"), open: mvc2_ps2_open, put: None, used: always, checksum: Checksum::Custom(mvc2_ps2_fix), note: "" },
-    Layout { kind: TOMB_RAIDER_2, text: include_str!("layouts/tomb_raider_2.txt"), open: tr2_open, put: None, used: always, checksum: Checksum::Custom(tr2_fix), note: "" },
+    Layout { kind: TOMB_RAIDER_2, text: include_str!("layouts/tomb_raider_2.txt"), open: tr2_open, put: Some(tr2_put), used: always, checksum: Checksum::Custom(tr2_fix), note: "" },
     Layout { kind: RAYMAN_2, text: include_str!("layouts/rayman_2.txt"), open: rayman_open, put: Some(rayman_put), used: rayman_used, checksum: Checksum::Touched(rayman_fix), note: "" },
     Layout { kind: SOULCALIBUR_2, text: include_str!("layouts/soulcalibur_2.txt"), open: sc2_open, put: Some(sc2_put), used: always, checksum: Checksum::None, note: "" },
     Layout { kind: AGENT_UNDER_FIRE, text: include_str!("layouts/agent_under_fire.txt"), open: bond_open, put: None, used: |s| s[0x10] != 0x5B && s[0x11] != 0x6D, checksum: Checksum::Custom(bond_fix), note: "" },
@@ -255,6 +255,45 @@ fn tr2_open(d: &[u8]) -> Option<Open<'_>> {
 fn tr2_fix(d: &mut Vec<u8>) {
     d[TR2_SUM] = 0;
     d[TR2_SUM] = (sum8(&d[0x200..0x1ED0]) as u8).wrapping_neg();
+}
+
+/// Each level's block of 0x2C bytes starts here with Lara's Home; the number of the level being
+/// played is at `TR2_LEVEL`.
+const TR2_BLOCKS: usize = 0x200;
+const TR2_LEVEL: usize = 0x634;
+/// The guns in the order of the ammunition in hand, after the pistols: where the level's block
+/// keeps each one's ammunition and which bit of its weapons byte says Lara has it.
+const TR2_LIVE: [(usize, u8); 6] = [(2, 2), (4, 3), (6, 4), (12, 7), (10, 6), (8, 5)];
+
+/// What the ammunition in hand has to be for the level being played.
+fn tr2_held(d: &[u8]) -> Option<[u32; 6]> {
+    let level = usize::from(le16(d, TR2_LEVEL));
+    if !(1..=18).contains(&level) {
+        return None;
+    }
+    let block = TR2_BLOCKS + 0x2C * level;
+    Some(TR2_LIVE.map(|(at, bit)| if d[block + 0x14] >> bit & 1 == 1 { u32::from(le16(d, block + at)) } else { 0 }))
+}
+
+/// A save made during a level also holds the ammunition in hand: the pistols' (which never runs
+/// out), six numbers, a zero and -1. The game loads this one, so it follows the level's block when
+/// both agree in the file as opened.
+fn tr2_put(outer: &[u8], inner: &[u8]) -> Vec<u8> {
+    let mut out = inner.to_vec();
+    let (Some(old), Some(new)) = (tr2_held(outer), tr2_held(inner)) else { return out };
+    if old == new {
+        return out;
+    }
+    let mut found = (0x664..0x1ED0 - 36).filter(|&at| matches!(le32(outer, at), 999 | 1000) && (1..=6).all(|i| le32(outer, at + 4 * i) <= 0xFFFF) && le32(outer, at + 28) == 0 && le32(outer, at + 32) == u32::MAX);
+    let (Some(at), None) = (found.next(), found.next()) else { return out };
+    if (0..6).any(|i| le32(outer, at + 4 + 4 * i) != old[i]) {
+        return out;
+    }
+    for (i, n) in new.iter().enumerate() {
+        out[at + 4 + 4 * i..at + 8 + 4 * i].copy_from_slice(&n.to_le_bytes());
+    }
+    tr2_fix(&mut out);
+    out
 }
 
 pub const RAYMAN_2: &str = "Rayman 2 (Nintendo 64) save";
@@ -508,6 +547,24 @@ mod tests {
         doc.set("/Supplies/The Great Wall/Flare", 9.into()).unwrap();
         let out = doc.to_bytes().unwrap();
         assert_eq!((out[0x232], out[0x23D]), (60, 9));
+    }
+
+    #[test]
+    fn tomb_raider_2_ammunition_in_hand_follows_the_level() {
+        let l = LAYOUTS.iter().find(|l| l.kind == TOMB_RAIDER_2).unwrap();
+        let mut d = blank(l);
+        d[TR2_LEVEL] = 1;
+        d[0x232] = 12;
+        d[0x240] = 0x13; // available, pistols, shotgun
+        for (i, n) in [1000, 0, 0, 12, 0, 0, 0, 0, u32::MAX].into_iter().enumerate() {
+            d[0x11F3 + 4 * i..0x11F7 + 4 * i].copy_from_slice(&n.to_le_bytes());
+        }
+        tr2_fix(&mut d);
+        let mut doc = l.parse(&d).unwrap();
+        doc.set("/Ammo/The Great Wall/Shotgun", 10.into()).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert_eq!((out[0x232], le32(&out, 0x11FF)), (60, 60));
+        assert!(l.looks(&out));
     }
 
     #[test]

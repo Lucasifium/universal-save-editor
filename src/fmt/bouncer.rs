@@ -36,7 +36,7 @@ pub fn looks(d: &[u8]) -> bool {
 const CHARACTERS: [&str; 3] = ["Sion Barzahd", "Volt Krueger", "Kou Leifoh"];
 const SKILLS: [[&str; 8]; 3] = [
     ["Buster Throw", "Torpedo Kick", "Ground Sweep", "Floating Mine", "Tornado Uppercut", "Double Knuckle", "Hurricane Blitz", ""],
-    ["Soulder Uppercut", "Hammer Typhoon", "Lift Up Slam", "Power Bridge", "Cannonball Strike", "Earthshaker", "Giant Swing", ""],
+    ["Shoulder Uppercut", "Hammer Typhoon", "Lift Up Slam", "Power Bridge", "Cannonball Strike", "Earthshaker", "Giant Swing", ""],
     ["Heel Smash", "Circular Uppercut", "Double Spin Kick", "Mountain Storm", "Lightning Smash", "Tiger Spin Kick", "Tiger Frenzy", "Raging Tiger"],
 ];
 const STAGES: [(&str, usize, u32); 11] = [

@@ -14,6 +14,7 @@ enum Node<'a> {
     Text(&'a str),
     /// Where the 32-bit number is.
     Int(usize),
+    Flag(bool),
     Other,
 }
 
@@ -80,10 +81,7 @@ fn node<'a>(d: &'a [u8], at: &mut usize, depth: u32) -> Option<Node<'a>> {
             take(d, at, 4)?;
             Node::Int(place)
         }
-        6 => {
-            take(d, at, 1)?;
-            Node::Other
-        }
+        6 => Node::Flag(take(d, at, 1)?[0] != 0),
         7 => {
             take(d, at, 4)?;
             Node::Other
@@ -102,10 +100,17 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let Node::Group(top) = &tree else { return Err("the save is not a list of slots".into()) };
     let mut b = Builder::new(d);
     let mut bags = Map::new();
+    let mut played = false;
     for (slot, data) in top.iter().filter(|(n, _)| n.starts_with("SaveSlot")) {
+        // A slot without a game still holds the first level's start, which a new game writes over.
+        if matches!(data.get("isEmpty"), Some(Node::Flag(true))) {
+            b.info(&[slot, "Saved level"], crate::i18n::tx("Empty slot"));
+            continue;
+        }
         let Some(level) = data.get("CurrentLevel").and_then(|c| c.text("stageID")) else { continue };
         let Some(player) = data.get("Levels").and_then(|l| l.get(level)).and_then(|l| l.get("PlayerData0")) else { continue };
         b.info(&[slot, "Saved level"], level);
+        played = true;
         if let Some(stats) = player.get("Characteristics") {
             for (label, name) in [("Level", "level"), ("Experience", "exp"), ("Points to spend", "availPoints"), ("Strength", "strength"), ("Dexterity", "dexterity"), ("Vitality", "vitality")] {
                 if let Some(at) = stats.int(name) {
@@ -123,7 +128,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
         bags.insert(slot.to_string(), names.into());
     }
-    if b.is_empty() {
+    if !played {
         return Err("no game has been started in this save".into());
     }
     let mut doc = b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the game first."));
@@ -156,6 +161,31 @@ mod tests {
         name(d, title);
         d.push(4);
         d.extend(v.to_le_bytes());
+    }
+
+    #[test]
+    fn a_slot_marked_empty_offers_nothing() {
+        let mut d = b"\x02\x04\0\0\0".to_vec();
+        group(&mut d, "Header", 1);
+        int(&mut d, "version", 2);
+        for (slot, empty) in [("SaveSlot0", 1u8), ("SaveSlot1", 0), ("SaveSlot2", 1)] {
+            group(&mut d, slot, 3);
+            name(&mut d, "isEmpty");
+            d.extend([6, empty]);
+            group(&mut d, "CurrentLevel", 1);
+            name(&mut d, "stageID");
+            d.push(3);
+            name(&mut d, "Landing_S01");
+            group(&mut d, "Levels", 1);
+            group(&mut d, "Landing_S01", 1);
+            group(&mut d, "PlayerData0", 1);
+            group(&mut d, "Characteristics", 1);
+            int(&mut d, "vitality", 2);
+        }
+        let doc = parse(&d).unwrap();
+        assert_eq!(doc.view["SaveSlot0"], serde_json::json!({"Saved level": "Empty slot"}));
+        assert_eq!(doc.view["SaveSlot1"]["Vitality"], 2);
+        assert!(doc.view["SaveSlot2"].get("Vitality").is_none());
     }
 
     #[test]

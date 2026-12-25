@@ -15,9 +15,6 @@ rows = [
     ["Name", "/Pilot/Name"],
     ["Credits", "/Pilot/Credits"],
     ["Level", "/Pilot/Level"],
-    ["Ships destroyed", "/Pilot/Ships destroyed"],
-    ["Missions completed", "/Pilot/Missions completed"],
-    ["Missions failed", "/Pilot/Missions failed"],
 ]
 
 [[lists]]

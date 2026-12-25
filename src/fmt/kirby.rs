@@ -204,7 +204,7 @@ fn allies(d: &[u8], files: &[(usize, Item)]) -> TreeDoc {
     b.big_endian = true;
     for (i, root) in files {
         let file = format!("File {}", i + 1);
-        number(&mut b, &["Files", &file, "Lives"], root.number_at("story/hero/restPlayer"), 99);
+        number(&mut b, &["Files", &file, "Lives"], root.number_at("story/hero/restPlayer"), 999);
         number(&mut b, &["Files", &file, "Point Stars"], root.number_at("story/hero/pointStarNum"), 99);
         for (n, s) in rows("A").enumerate() {
             let row = format!("{}-{:02}", i + 1, n + 1);

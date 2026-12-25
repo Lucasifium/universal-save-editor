@@ -82,7 +82,10 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
                     // cap: body-part health tops out at 100
                     cx.capped_attribute(ui, &k, &join("/Health", &k), 100.0, HEALTH);
                 }
-                if keys(cx, "/Health").iter().any(|k| !cx.can_edit(&join("/Health", k))) && live {
+                if live {
+                    ui.weak(tr("Overall health is worked out by the game from the body parts, so it is only shown."));
+                }
+                if keys(cx, "/Health").iter().any(|k| k != "Overall" && !cx.can_edit(&join("/Health", k))) && live {
                     ui.weak(tr("Body parts at full health (100) aren't written in the save, so they can't be changed here."));
                 }
             });

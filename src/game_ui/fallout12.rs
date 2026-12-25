@@ -82,7 +82,7 @@ fn sheet(ui: &mut Ui, cx: &mut GameCtx) {
                     cx.capped_attribute(ui, &label, &p, 10.0, GREEN);
                 }
                 ui.add_space(4.0);
-                ui.label(RichText::new(tr("Base values, 1\u{2013}10. The bonus in brackets comes from traits, perks, drugs and armour and is kept separately.")).size(crate::theme::size::CAPTION).color(DIM));
+                ui.label(RichText::new(tr("Base values, 1\u{2013}10. The bonus in brackets (drugs, armour) is stored apart. What traits give is in neither number: the game adds it itself.")).size(crate::theme::size::CAPTION).color(DIM));
             });
             panel(ui, "Status", |ui| {
                 super::row_grid(ui, "fo_status", [14.0, 4.0], 70.0).show(ui, |ui| {
@@ -152,7 +152,7 @@ fn sheet(ui: &mut Ui, cx: &mut GameCtx) {
         }
     });
     ui.label(
-        RichText::new(tr("Rank 0 means not taken; most perks have one rank, a few two or three. A perk that gives a one-off gain when picked (Gain Strength, Lifegiver, the skill-point perks) doesn't give it when set here, so raise that number yourself."))
+        RichText::new(tr("Rank 0 means not taken; most perks have one rank, a few two or three. The game adds the gain of some perks to a stat when they are picked (Action Boy, Toughness and others like them): setting a rank here doesn't add it."))
         .size(crate::theme::size::CAPTION)
         .color(DIM),
     );

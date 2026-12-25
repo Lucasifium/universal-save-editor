@@ -1,6 +1,7 @@
 //! Persona 4 Golden (PC) `dataNNNN.bin`. Field positions from the MIT-licensed P4G Save
 //! Tool (Fennec-kun): yen at 88, the protagonist's level at 3290, total experience at
-//! 3348 and the five social stats from 3336. The game also keeps an MD5 of each save in
+//! 3348 and the five social stats from 3336 (in the game's order: Courage, Knowledge,
+//! Diligence, Understanding, Expression). The game also keeps an MD5 of each save in
 //! the matching `.binslot` (bytes 0x18–0x27), which is updated when the save is written
 //! (see `formats::companion_files`). The same tool gives the item counts (one byte per item id
 //! from 136), the twelve Persona slots of 48 bytes from 2700 (the record of `persona`), the
@@ -141,7 +142,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     b.ranged(&["Protagonist", "Level"], 3290, Kind::U8, 1, 99);
     b.ranged(&["Protagonist", "Experience"], 3348, Kind::U32, 0, MAX_EXP);
     health(&mut b, d, &["Protagonist"], 0);
-    for (i, s) in ["Knowledge", "Courage", "Diligence", "Understanding", "Expression"].iter().enumerate() {
+    for (i, s) in ["Courage", "Knowledge", "Diligence", "Understanding", "Expression"].iter().enumerate() {
         b.ranged(&["Social stats", s], 3336 + 2 * i, Kind::U16, 0, 999);
     }
     for (i, who) in PARTY.into_iter().enumerate() {
@@ -230,6 +231,16 @@ mod tests {
         d[SLOTS + 28..SLOTS + 33].copy_from_slice(&[5, 6, 7, 8, 9]);
         d[INVENTORY + 769] = 4;
         d
+    }
+
+    #[test]
+    fn social_stats_start_with_courage() {
+        let mut d = sample();
+        d[3336] = 7;
+        d[3338] = 9;
+        let t = parse(&d).unwrap();
+        assert_eq!(t.view["Social stats"]["Courage"], 7);
+        assert_eq!(t.view["Social stats"]["Knowledge"], 9);
     }
 
     #[test]

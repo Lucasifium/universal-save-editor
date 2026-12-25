@@ -18,8 +18,8 @@ const GOLD: [u8; 2] = [0x05, 0x03];
 const AMOUNT: usize = 24;
 /// More than the hero carries in any save seen; the inventories after it are other people's.
 const HERO_ITEMS: usize = 150;
-/// The amount is two bytes; the game may read the first bit as a sign.
-const MOST_GOLD: i64 = 32_767;
+/// The amount is two bytes without a sign: saves carry piles above 32,767.
+const MOST_GOLD: i64 = 65_535;
 
 fn int(d: &[u8], at: usize) -> Option<i64> {
     Some(i32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?).into())
@@ -134,6 +134,9 @@ mod tests {
         let out = doc.to_bytes().unwrap();
         assert_eq!(out.iter().zip(&d).filter(|(a, b)| a != b).count(), 2);
         assert_eq!(parse_inventory(&out).unwrap().view, doc.view);
+        doc.set("/Inventory/Gold", 65_535.into()).unwrap();
+        assert_eq!(parse_inventory(&doc.to_bytes().unwrap()).unwrap().view["Inventory"]["Gold"], 65_535);
+        assert!(doc.set("/Inventory/Gold", 65_536.into()).is_err());
         // With a second such pile there is no telling whose it is.
         let mut two = d.clone();
         two.copy_within(60 * ITEM..61 * ITEM, 70 * ITEM);

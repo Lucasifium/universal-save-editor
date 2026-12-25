@@ -287,11 +287,23 @@ fn character(ui: &mut Ui, cx: &mut GameCtx) {
                     ui.weak(tr("This save has no ship upgrades."));
                     return;
                 }
+                // The mod's ship quest writes these three from the crew and the ship's machines.
+                let reworked = cx.get("/quests/quests/fu_shipupgrades").is_some();
                 egui::Grid::new("sb_ship").num_columns(2).spacing([14.0, 4.0]).show(ui, |ui| {
                     for (k, l) in [("shipLevel", "Ship level"), ("crewSize", "Crew size"), ("maxFuel", "Fuel tank"), ("fuelEfficiency", "Fuel efficiency"), ("shipSpeed", "Ship speed")] {
-                        cx.grid_row(ui, l, &join(base, k), 100.0);
+                        let p = join(base, k);
+                        if !(reworked && matches!(k, "maxFuel" | "fuelEfficiency" | "shipSpeed")) {
+                            cx.grid_row(ui, l, &p, 100.0);
+                        } else if let Some(v) = cx.text(&p) {
+                            cx.label(ui, l, &p);
+                            ui.label(v); // i18n-ok: a number from the save
+                            ui.end_row();
+                        }
                     }
                 });
+                if reworked {
+                    ui.weak(tr("Frackin' Universe works the fuel tank, fuel efficiency and ship speed out again aboard the ship, so they are only shown."));
+                }
                 if let Some(Value::Array(c)) = cx.get("/shipUpgrades/capabilities") {
                     let c: Vec<String> = c.iter().filter_map(Value::as_str).map(words).collect();
                     if !c.is_empty() {

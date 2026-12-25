@@ -116,7 +116,8 @@ fn story(b: &mut Builder, p: &[u8], s: &Story, less: usize) {
     }
     let money = s.money - less;
     b.ranged(&["Stories", s.name, "Yen"], money, Kind::U32, 0, 9_999_999);
-    b.info(&["Stories", s.name, "Hacker rank"], le32(p, money + 8));
+    // The sleuth rank in the first story, the hacker rank in the second.
+    b.info(&["Stories", s.name, "Rank"], le32(p, money + 8));
     b.ranged(&["Stories", s.name, "Party memory"], money + 12, Kind::U32, 0, 255);
     let personalities: Vec<(String, u64)> = PERSONALITIES.iter().map(|(n, v)| (n.to_string(), *v)).collect();
     for (i, at) in members.into_iter().enumerate() {
@@ -205,7 +206,7 @@ mod tests {
             let d = sample(size);
             let mut doc = parse(&d).unwrap();
             assert!(doc.to_bytes().unwrap() == d);
-            assert_eq!(doc.view["Stories"]["Cyber Sleuth"], json!({"Yen": 59, "Hacker rank": 0, "Party memory": 20}));
+            assert_eq!(doc.view["Stories"]["Cyber Sleuth"], json!({"Yen": 59, "Rank": 0, "Party memory": 20}));
             assert_eq!(doc.view["Party"]["Hacker's Memory, 1"], json!({"Digimon": "Agumon", "Level": 12, "ABI": 40, "CAM (%)": 100, "Personality": "Fighter (ATK)"}));
             assert_eq!(doc.view["Items"]["Cyber Sleuth"], json!({"HP Capsule C": 5, "HP Generator": 2}));
             doc.set("/Items/Hacker's Memory/HP Capsule C", 99.into()).unwrap();

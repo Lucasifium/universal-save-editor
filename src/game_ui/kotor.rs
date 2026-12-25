@@ -208,7 +208,7 @@ fn sheet(ui: &mut Ui, cx: &mut GameCtx, base: &str, id: usize) {
                             ui.end_row();
                         }
                     });
-                    ui.weak(tr("Hit points and Force points; max includes bonuses, base is before them."));
+                    ui.weak(tr("Hit points and Force points. Max includes bonuses; current and base leave them out, so a current value equal to base is full."));
                 });
             }
         });

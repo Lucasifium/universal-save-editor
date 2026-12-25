@@ -22,7 +22,8 @@ const MK7_SIZE: usize = 20_692;
 const SKC_SIZE: usize = 54_344;
 
 /// The fighters to unlock by their place in the save's list (from 0x53ff40, 8 bytes each: unlocked, and which
-/// challenger it was). The eight fighters every save starts with are left out, as are the added ones (72 on).
+/// challenger it was). The place is the game's own number for the fighter. The eight fighters every save starts
+/// with are left out, as are the Mii Fighters (71 to 73) and the added ones (74 on).
 const FIGHTERS: &[(usize, &str)] = &[
     (4, "Dark Samus"), (9, "Luigi"), (10, "Ness"), (11, "Captain Falcon"), (12, "Jigglypuff"), (13, "Peach"), (14, "Daisy"), (15, "Bowser"),
     (16, "Ice Climbers"), (17, "Sheik"), (18, "Zelda"), (19, "Dr. Mario"), (20, "Pichu"), (21, "Falco"), (22, "Marth"), (23, "Lucina"),
@@ -31,7 +32,7 @@ const FIGHTERS: &[(usize, &str)] = &[
     (40, "Sonic"), (41, "King Dedede"), (42, "Olimar"), (43, "Lucario"), (44, "R.O.B."), (45, "Toon Link"), (46, "Wolf"), (47, "Villager"),
     (48, "Mega Man"), (49, "Wii Fit Trainer"), (50, "Rosalina & Luma"), (51, "Little Mac"), (52, "Greninja"), (53, "Palutena"), (54, "PAC-MAN"),
     (55, "Robin"), (56, "Shulk"), (57, "Bowser Jr."), (58, "Duck Hunt"), (59, "Ryu"), (60, "Ken"), (61, "Cloud"), (62, "Corrin"), (63, "Bayonetta"),
-    (65, "Inkling"), (66, "Ridley"), (67, "Simon"), (68, "Richter"), (69, "King K. Rool"), (70, "Isabelle"), (71, "Incineroar"),
+    (64, "Richter"), (65, "Inkling"), (66, "Ridley"), (67, "King K. Rool"), (68, "Simon"), (69, "Isabelle"), (70, "Incineroar"),
 ];
 
 pub fn smash_looks(d: &[u8]) -> bool {
@@ -111,8 +112,8 @@ pub fn parse_skc(d: &[u8]) -> Result<TreeDoc, String> {
 
 const KI_STATS: [(usize, &str, bool); 20] = [
     (0, "Times played", false),
-    (1, "Total play time (in seconds)", false),
-    (2, "Total Solo play time (in seconds)", false),
+    (1, "Total play time", false),
+    (2, "Total Solo play time", false),
     (3, "Hearts acquired", false),
     (4, "Weapons acquired", false),
     (5, "Powers acquired", false),
@@ -246,8 +247,8 @@ mod tests {
         doc.set("/Main/Hammers", 9.into()).unwrap();
         let out = doc.to_bytes().unwrap();
         assert_eq!(u32::from_le_bytes([out[0x5506dc], out[0x5506dd], out[0x5506de], out[0x5506df]]), 999_999);
-        // Ness is the first challenger; the place after Bayonetta belongs to nobody.
-        for (name, at) in [("Ness", 0x53_ff90), ("Bayonetta", 0x54_0138), ("Inkling", 0x54_0148), ("Incineroar", 0x54_0178)] {
+        // The places are the game's own fighter numbers: Richter 64, King K. Rool 67, Incineroar 70.
+        for (name, at) in [("Ness", 0x53_ff90), ("Bayonetta", 0x54_0138), ("Richter", 0x54_0140), ("King K. Rool", 0x54_0158), ("Incineroar", 0x54_0170)] {
             let mut doc = parse_smash(&d).unwrap();
             assert_eq!(doc.view["Fighters"][name]["Unlocked"], false);
             doc.set(&format!("/Fighters/{name}/Unlocked"), true.into()).unwrap();
@@ -282,12 +283,12 @@ mod tests {
         assert_eq!(doc.view.pointer("/Hearts/Hearts"), Some(&serde_json::Value::from(9_852_023)));
         assert_eq!(doc.to_bytes().unwrap(), d);
         let mut doc = parse_ki(&d).unwrap();
-        let solo = "/Statistics/Total Solo play time (in seconds)";
+        let solo = "/Statistics/Total Solo play time";
         assert!(doc.set(solo, u32::MAX.into()).is_err(), "past the total play time");
-        doc.set("/Statistics/Total play time (in seconds)", 5.into()).unwrap();
+        doc.set("/Statistics/Total play time", 5.into()).unwrap();
         assert_eq!(doc.view.pointer(solo), Some(&5.into()), "the solo time comes down with it");
         assert!(ki_looks(&doc.to_bytes().unwrap()));
-        doc.set("/Statistics/Total play time (in seconds)", u32::MAX.into()).unwrap();
+        doc.set("/Statistics/Total play time", u32::MAX.into()).unwrap();
         assert!(ki_looks(&doc.to_bytes().unwrap()));
         // Over the hearts cap, solo time above the total, or a weapon class the game lacks.
         let mut bad = d.clone();

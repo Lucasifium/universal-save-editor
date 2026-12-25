@@ -3,7 +3,7 @@ tab = "Pilot"
 accent = [200, 140, 70]
 kind = "Star Wars Episode I: Racer profile"
 markers = ["/Truguts"]
-subtitle = '''*.sav (one file per profile, named after it) from <game folder>\data\player. Truguts, pit droids, podracer parts and unlocked podracers. Close the game first.'''
+subtitle = '''*.sav (one file per profile, named after it) from <game folder>\data\player. Truguts, pit droids, podracer parts and unlocked podracers. Close the game first. The game starts with its own copy of the last racer (tgfd.dat): pick the racer from the player list again, or the changes are lost.'''
 tiles = [
     ["Truguts", "/Truguts"],
     ["Pit droids", "/Pit droids"],

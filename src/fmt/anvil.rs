@@ -493,6 +493,13 @@ const T_ENUM: u16 = 0x19;
 const T_ID: u16 = 0x12;
 const K_CATEGORY: u32 = 0xFF3A_7B97;
 const K_LIST: u32 = 0x303E_B186;
+/// An object's id; the one just before an inventory list is the list's own.
+const K_OBJECT_ID: u32 = 0x6266_BD5F;
+/// Syndicate: the two references to the inventory in use.
+const K_IN_USE: [u32; 2] = [0xD855_C0EA, 0xDD30_FDB3];
+/// Syndicate: the id of the inventory of the Jack the Ripper add-on. Its saves also hold the
+/// main game's lists, which are longer but never change there.
+const RIPPER_INVENTORY: u64 = 0x0000_004C_7E62_A5F1;
 /// The enum before an inventory list in Brotherhood and Revelations naming whose it is.
 const K_OWNER: u32 = 0xB159_0889;
 const OWNER_PLAYER: u32 = 0x4424_9429;
@@ -751,22 +758,35 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
         let data = &main.data;
         let counts = leaves(data, K_COUNT, T_U32);
         let owners = leaves(data, K_OWNER, T_ENUM);
-        // (start, end, entries, owner hash)
-        let lists: Vec<(usize, usize, u32, u32)> = leaves(data, K_LIST, T_LIST)
+        let id_at = |o: usize| data.get(o..o + 8).map(|b| u64::from_le_bytes(b.try_into().unwrap()));
+        let ids = leaves(data, K_OBJECT_ID, T_ID);
+        // (start, end, entries, owner hash, list id)
+        let lists: Vec<(usize, usize, u32, u32, Option<u64>)> = leaves(data, K_LIST, T_LIST)
             .into_iter()
             .filter_map(|at| {
                 let len = u32_at(data, at.checked_sub(17)?)? as usize;
                 let owner = owners.iter().rev().find(|&&o| o < at && at - o < 240).and_then(|&o| u32_at(data, o + 4)).unwrap_or(0);
-                Some((at, (at - 13 + len).min(data.len()), u32_at(data, at + 1)?, owner))
+                let id = ids.iter().rev().find(|&&o| o < at && at - o < 120).and_then(|&o| id_at(o));
+                Some((at, (at - 13 + len).min(data.len()), u32_at(data, at + 1)?, owner, id))
             })
             .collect();
+        let in_use: Vec<u64> = K_IN_USE.iter().flat_map(|&k| leaves(data, k, T_ID)).filter_map(id_at).collect();
+        let ripper = game == Ac::Syndicate
+            && !in_use.is_empty()
+            && in_use.iter().all(|&i| i == RIPPER_INVENTORY)
+            && lists.iter().any(|l| l.4 == Some(RIPPER_INVENTORY));
         let chosen: Vec<(usize, usize)> = if lists.iter().any(|l| l.3 == OWNER_PLAYER) {
             // Brotherhood and Revelations name the player's inventory.
             lists.iter().filter(|l| l.3 == OWNER_PLAYER).map(|l| (l.0, l.1)).collect()
+        } else if ripper {
+            // Jack's inventory and its checkpoint copy; the biggest one is shown.
+            let mut v: Vec<(usize, usize)> = lists.iter().filter(|l| l.4 == Some(RIPPER_INVENTORY)).map(|l| (l.0, l.1)).collect();
+            v.sort_by_key(|&(a, e)| (std::cmp::Reverse(e - a), a));
+            v
         } else {
             // The player's list has the most entries (the biggest of those); its checkpoint
             // copies have the same entries and about the same size.
-            let &(a, e, n, _) = lists.iter().max_by_key(|l| (l.2, l.1 - l.0, std::cmp::Reverse(l.0)))?;
+            let &(a, e, n, _, _) = lists.iter().max_by_key(|l| (l.2, l.1 - l.0, std::cmp::Reverse(l.0)))?;
             let mut v = vec![(a, e)];
             v.extend(lists.iter().filter(|l| l.0 != a && l.2 == n && (l.1 - l.0) * 4 >= (e - a) * 3).map(|l| (l.0, l.1)));
             v
@@ -1008,6 +1028,57 @@ mod tests {
             assert!(unpack(ctype, &z, u32::MAX as usize).is_none());
         }
         assert_eq!(unpack(1, &z, 1000).as_deref(), Some(&[7u8; 1000][..]));
+    }
+
+    #[test]
+    fn a_jack_the_ripper_save_edits_the_add_ons_inventory() {
+        let id = |key: u32, v: u64| leaf(key, T_ID, &v.to_le_bytes());
+        let list = |d: &mut Vec<u8>, object: u64, money: u32, extra: u32| {
+            d.extend(id(K_OBJECT_ID, object));
+            let mut l = vec![1u8];
+            l.extend((1 + extra).to_le_bytes());
+            l.extend(entry(0x12F6_B6F1, money));
+            for i in 0..extra {
+                l.extend(entry(0xDEAD_0000 + i, 0));
+            }
+            d.extend(leaf(K_LIST, T_LIST, &l));
+        };
+        let save = |in_use: u64| {
+            let mut main = vec![0u8; 14];
+            for k in K_IN_USE {
+                main.extend(id(k, in_use));
+            }
+            list(&mut main, 1, 2_000, 3);
+            list(&mut main, RIPPER_INVENTORY, 9_000, 1);
+            main.extend(vec![0u8; 5000]);
+            let head = vec![0x42u8; 230];
+            let h = container(0, &head, 0x8000);
+            let m = container(0, &main, 0x8000);
+            let mut body = 0x2Au32.to_le_bytes().to_vec();
+            body.extend(MAGIC);
+            body.extend([0u8; 4]);
+            body.extend(((h.len() + 4) as u32).to_le_bytes());
+            body.extend((head.len() as u32).to_le_bytes());
+            body.extend(h);
+            body.extend(((m.len() + 12) as u32).to_le_bytes());
+            body.extend(3u32.to_le_bytes());
+            body.extend([0, 0xFE, 0xCA, 0]);
+            body.extend((main.len() as u32).to_le_bytes());
+            body.extend(m);
+            // Syndicate's containers are version 2.
+            let sigs: Vec<usize> = (0..body.len() - 8).filter(|&i| body[i..i + 8] == SIG).collect();
+            for i in sigs {
+                body[i + 8] = 2;
+            }
+            let mut d = vec![0u8; 0x208];
+            d.extend(body);
+            d
+        };
+        let ripper = parse(&save(RIPPER_INVENTORY)).expect("parsed");
+        assert_eq!(ripper.kind_name, KIND_SYNDICATE);
+        assert_eq!(ripper.view.pointer("/Money/Money").unwrap(), 9_000);
+        let main_game = parse(&save(1)).expect("parsed");
+        assert_eq!(main_game.view.pointer("/Money/Money").unwrap(), 2_000);
     }
 
     #[test]

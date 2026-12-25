@@ -67,7 +67,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         list(&mut b, "Sword", 0x359, &["None", "Fighter's sword", "Master sword", "Tempered sword", "Golden sword"]);
         list(&mut b, "Shield", 0x35a, &["None", "Fighter's shield", "Red shield", "Mirror shield"]);
         list(&mut b, "Tunic", 0x35b, &["Green", "Blue", "Red"]);
-        list(&mut b, "Bow", 0x340, &["None", "Bow", "Bow and arrows", "?", "Bow and silver arrows"]);
+        list(&mut b, "Bow", 0x340, &["None", "Bow", "Bow and arrows", "Silver bow (no arrows)", "Bow and silver arrows"]);
         list(&mut b, "Boomerang", 0x341, &["None", "Boomerang", "Magical boomerang"]);
         list(&mut b, "Mushroom / magic powder", 0x344, &["None", "Mushroom", "Magic powder"]);
         list(&mut b, "Shovel / flute", 0x34c, &["None", "Shovel", "Flute", "Flute with bird"]);

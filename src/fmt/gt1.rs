@@ -1,6 +1,8 @@
 //! Gran Turismo (PlayStation 1, the 1997 game) saves: five 8 KiB blocks. Offsets and names
 //! follow the MIT-licensed save editor in RyudoSynbios/game-tools-collection (see
 //! THIRD_PARTY_NOTICES.md). A 32-bit checksum sits at 0x6da4 and covers 0x200..0x6da4.
+//! The licence medals are 24 bytes in a row from 0x2d54, eight for each class. Japanese saves
+//! keep the credits in hundreds of yen.
 
 use super::fields::{Builder, Checksum, Kind};
 use super::ps1::{is_save, title};
@@ -47,7 +49,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let lic = opts(&[("-", 0), ("Bronze", 1), ("Silver", 2), ("Gold", 3)]);
     for (i, (class, tests)) in LICENSES.iter().enumerate() {
         for (j, t) in tests.iter().enumerate() {
-            b.pick(&["Licenses", &format!("{class}-Class License"), t], 0x2d54 + 0x700 * i + 0xe0 * j, Kind::U8, &lic);
+            b.pick(&["Licenses", &format!("{class}-Class License"), t], 0x2d54 + 8 * i + j, Kind::U8, &lic);
         }
     }
     let place = opts(&[("-", 0), ("Gold", 1), ("Silver", 2), ("Bronze", 3), ("4th Place", 4), ("5th Place", 5), ("6th Place", 6)]);
@@ -140,6 +142,21 @@ mod tests {
         fix(&mut d);
         let doc = parse(&d).unwrap();
         assert!(doc.view.pointer("/Garage").is_none());
+    }
+
+    #[test]
+    fn the_licence_medals_lie_side_by_side() {
+        let mut d = save();
+        d[0x2d55] = 2;
+        d[0x2d5c] = 1;
+        d[0x2d6b] = 3;
+        fix(&mut d);
+        let mut doc = parse(&d).unwrap();
+        assert_eq!(doc.view.pointer("/Licenses/B-Class License/Starting and stopping 2").unwrap(), "Silver");
+        assert_eq!(doc.view.pointer("/Licenses/A-Class License/Practical Cornering 1").unwrap(), "Bronze");
+        assert_eq!(doc.view.pointer("/Licenses/IA-Class License/IA-Class License final test").unwrap(), "Gold");
+        doc.set("/Licenses/A-Class License/Practical Cornering 2", "Gold".into()).unwrap();
+        assert_eq!(doc.to_bytes().unwrap()[0x2d5d], 3);
     }
 
     /// Runs of edits, those that add or remove something included, save and read back.

@@ -3,7 +3,7 @@ tab = "Homestead"
 accent = [200, 120, 70]
 kind = "BALL x PIT save"
 markers = ["/NumResources/0", "/Chars/0/Lvl", "/CurDay"]
-subtitle = '''meta1.yankai from AppData\LocalLow\Kenny Sun\BALL x PIT (meta1_backup.yankai is the game's second copy; edit both the same way if the game loads it instead). Your homestead's resources, the day, and each character's level and experience. The format changes between updates, so a file the editor can't read is left alone. Close the game first.'''
+subtitle = '''meta1.yankai from AppData\LocalLow\Kenny Sun\BALL x PIT (meta1_backup.yankai is the game's second copy; edit both the same way if the game loads it instead). Your homestead's resources, the day, and each character's level and experience. The save counts character levels from 0, so a level here is one lower than the game shows. The format changes between updates, so a file the editor can't read is left alone. Close the game first.'''
 tiles = [
     ["Money", "/NumResources/0"],
     ["Day", "/CurDay"],

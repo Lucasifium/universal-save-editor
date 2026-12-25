@@ -21,7 +21,7 @@ pub static GAME: Gc = Gc {
     label: "Mario {0}",
     fields: sms::SLOT,
     global: &[],
-    note: "Close the emulator first. The count of shine sprites is kept in step with the ones you tick. Each edited section's sum is made again.",
+    note: "Close the emulator first. The count of shine sprites is kept in step with the ones you tick. The game gives at least 3 lives when it loads a file. Each edited section's sum is made again.",
     after,
 };
 

@@ -1,5 +1,6 @@
 //! Final Fantasy Mystic Quest (SNES, "Mystic Quest Legend") battery saves (`.srm` / `.sav`,
-//! 8 KiB): three slots of 0x38c bytes. A used slot has a non-zero first byte and a 16-bit
+//! 8 KiB): three slots of 0x38c bytes, and the three of them twice more behind, so that block
+//! n + 3 and block n + 6 are copies of slot n. A used slot has a non-zero first byte and a 16-bit
 //! little-endian sum (mod 0xffff) of the words from +6 to the end, stored at +4. Money is at
 //! 0xa6 (24 bits); the hero's and the partner's records are 0x50 apart (level +0x16, experience
 //! +0x17, HP +0x1a, max HP +0x1c, spell counts +0x1e..0x20 and their maxima +0x21..0x23).
@@ -62,7 +63,24 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     b.info(&["Info", "Slots in use"], found);
-    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the emulator first. Attack, defense and the other derived stats are tied to equipment in this game, so they're not shown. Each slot's sum is rewritten on save.")))
+    Ok(b.finish(KIND, Checksum::Against(save)).with_note(crate::i18n::tx("Close the emulator first. Attack, defense and the other derived stats are tied to equipment in this game, so they're not shown. Each slot's sum is rewritten on save.")))
+}
+
+/// Makes the sums again, and writes each slot to those of its two copies that matched it when
+/// the file was opened.
+fn save(d: &mut Vec<u8>, was: &[u8]) {
+    fix(d);
+    for n in 0..3 {
+        let s = n * SLOT;
+        if d[s] == 0 {
+            continue;
+        }
+        for c in [(n + 3) * SLOT, (n + 6) * SLOT] {
+            if was[c..c + SLOT] == was[s..s + SLOT] {
+                d.copy_within(s..s + SLOT, c);
+            }
+        }
+    }
 }
 
 fn fix(d: &mut Vec<u8>) {
@@ -97,5 +115,24 @@ mod tests {
         assert_eq!(&out[SLOT + 0xa6..SLOT + 0xa9], &[0x88, 0x13, 0]);
         assert_eq!(out[SLOT + 0x16], 30);
         assert!(valid(&out, 1));
+    }
+
+    #[test]
+    fn the_copies_of_a_slot_follow_it() {
+        let mut d = vec![0u8; 0x2000];
+        d[0] = 1;
+        d[0x16] = 1;
+        d[0x66] = 0xff;
+        fix(&mut d);
+        d.copy_within(..SLOT, 3 * SLOT);
+        d.copy_within(..SLOT, 6 * SLOT);
+        // One copy that already differs is left alone.
+        d[6 * SLOT + 0x200] = 7;
+        let mut doc = parse(&d).unwrap();
+        assert_eq!(doc.to_bytes().unwrap(), d);
+        doc.set("/Slot 1/Game/Money", 5000.into()).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert_eq!(out[3 * SLOT..4 * SLOT], out[..SLOT]);
+        assert_eq!(out[6 * SLOT..7 * SLOT], d[6 * SLOT..7 * SLOT]);
     }
 }

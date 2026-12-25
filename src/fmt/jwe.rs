@@ -18,8 +18,8 @@ use super::bytes::{size16_at, size_at};
 use super::zlib::deflate;
 
 pub const KIND: &str = "Jurassic World Evolution career";
-/// The most any island held in the public career checked (the file's 28 bits would hold more).
-const MAX_MONEY: i128 = 100_000_000;
+/// All the 28 bits hold: a career's own money history runs past 100,000,000.
+const MAX_MONEY: i128 = 0x0FFF_FFFF;
 
 #[derive(Clone, Debug)]
 struct Entry {
@@ -343,12 +343,12 @@ mod tests {
         assert_eq!(doc.view.pointer("/Money/Pena"), Some(&Value::from(9_787_454)));
         assert_eq!(doc.view.pointer("/Career/Hours played"), Some(&Value::from(42)));
         assert_eq!(doc.to_bytes().unwrap(), d);
-        doc.set("/Money/Matanceros", Value::from(100_000_000)).unwrap();
+        doc.set("/Money/Matanceros", Value::from(109_192_612)).unwrap();
         assert!(doc.set("/Money/Tacano", Value::from(0x1000_0000)).is_err());
         let out = doc.to_bytes().unwrap();
         assert!(looks(&out));
         let re = parse(&out).unwrap();
-        assert_eq!(re.view.pointer("/Money/Matanceros"), Some(&Value::from(100_000_000)));
+        assert_eq!(re.view.pointer("/Money/Matanceros"), Some(&Value::from(109_192_612)));
         assert_eq!(re.view.pointer("/Money/Tacano"), Some(&Value::from(69_958_640)));
         // The other entries are untouched, byte for byte.
         let (a, _) = entries(&d).unwrap();

@@ -325,8 +325,9 @@ pub fn parse_ffx(d: &[u8]) -> Result<TreeDoc, String> {
         for (i, s) in ["Strength", "Defense", "Magic", "Magic defense", "Agility", "Luck", "Evasion", "Accuracy"].into_iter().enumerate() {
             f(s, 0x2B + i, Kind::U8, 0, 255);
         }
-        // What the character has without equipment: the game rebuilds the totals above from these.
-        f("Base max HP", 0x0, Kind::U32, 1, 99_999);
+        // A character's starting values, which the Sphere Grid adds to; an aeon's bonuses on top of
+        // its own growth, 0 until it has been given any. The totals above are made from them.
+        f("Base max HP", 0x0, Kind::U32, i64::from(c < 8), 99_999);
         f("Base max MP", 0x4, Kind::U32, 0, 9_999);
         for (i, s) in ["Strength", "Defense", "Magic", "Magic defense", "Agility", "Luck", "Evasion", "Accuracy"].into_iter().enumerate() {
             f(&format!("Base {}", s.to_lowercase()), 0x8 + i, Kind::U8, 0, 255);

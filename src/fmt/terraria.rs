@@ -182,7 +182,8 @@ impl Builder {
     }
 
     /// An item slot: id (i32), [stack (i32)], prefix (u8), [favorite (bool)].
-    /// `extra`: one more (unknown) byte after the prefix, as equipment slots have since 1.4.5.
+    /// `extra`: one more byte after the prefix (the favorite mark), as armor and dye slots
+    /// have since 1.4.5.
     fn slot(&mut self, r: &mut Reader, parent: &mut Map<String, Value>, base: &str, key: &str, stack: bool, fav: bool, extra: bool) -> Result<(), String> {
         let ptr = format!("{base}/{}", esc(key));
         let mut m = Map::new();
@@ -430,11 +431,11 @@ fn parse_layout(d: &[u8], new: bool) -> Result<TreeDoc, String> {
         b.add(ch, cp, key, Value::from(n), Field::Int { at, min, max });
         Ok(())
     };
-    // The game caps max life at 500 and max mana at 200 when it loads a player
-    // (current life can be higher thanks to buffs).
+    // The game caps max life at 500, max mana at 200 and current mana at 400 when it loads a
+    // player (current life can be higher thanks to buffs).
     int(&mut b, &mut r, &mut ch, "Life", 0, 2000)?;
     int(&mut b, &mut r, &mut ch, "Max life", 100, 500)?;
-    int(&mut b, &mut r, &mut ch, "Mana", 0, 2000)?;
+    int(&mut b, &mut r, &mut ch, "Mana", 0, 400)?;
     int(&mut b, &mut r, &mut ch, "Max mana", 20, 200)?;
     let mut upgrades = Map::new();
     let up = "/Permanent upgrades";
@@ -451,15 +452,18 @@ fn parse_layout(d: &[u8], new: bool) -> Result<TreeDoc, String> {
     if v >= 256 {
         flag(&mut b, &mut r, &mut upgrades, Some(tx("Artisan Loaf eaten")))?;
     }
+    if new && v >= 324 {
+        r.take(1)?; // reserved, the game writes it as off
+    }
     if v >= 260 {
         for k in [tx("Vital Crystal used"), tx("Aegis Fruit used"), tx("Arcane Crystal used"), tx("Galaxy Pearl used"), tx("Gummy Worm used"), tx("Ambrosia used")] {
             flag(&mut b, &mut r, &mut upgrades, Some(k))?;
         }
     }
     flag(&mut b, &mut r, &mut upgrades, Some(tx("Old One's Army defeated")))?;
-    // Terraria 1.4.5 (file version 319+) adds a byte around here; which side of the
-    // tax field it's on isn't known, so tax is only editable in older files.
-    if new {
+    // Files with the longer equipment slots from before version 322 have an extra byte
+    // somewhere around the tax field, so tax isn't editable in those.
+    if new && v < 322 {
         r.take(5)?;
     } else {
         int(&mut b, &mut r, &mut ch, "Tax money collected (copper)", 0, i32::MAX)?;
@@ -623,6 +627,27 @@ mod tests {
         assert_eq!(doc.view.pointer("/Character/File version").unwrap(), 319);
         assert!(doc.view.pointer("/Character/Tax money collected (copper)").is_some());
         assert_eq!(doc.to_bytes().unwrap(), d);
+    }
+
+    #[test]
+    fn version_324_has_a_reserved_byte_before_the_used_items() {
+        // What a new character carries: Copper Shortsword, Copper Pickaxe and Copper Axe.
+        let mut d = synthetic(279, &[(0, 3507, 1), (1, 3509, 1), (2, 3506, 1)], &[]);
+        d.insert(45, 0); // team
+        d.insert(70, 0); // reserved, after the Artisan Loaf flag
+        // The favorite byte of each of the 30 armor, vanity and dye slots.
+        for slot in (0..30).rev() {
+            d.insert(111 + slot * 5 + 5, 0);
+        }
+        d[0..4].copy_from_slice(&326i32.to_le_bytes());
+        let mut doc = parse(&d).unwrap();
+        assert_eq!(doc.view.pointer("/Inventory/Slot 1/Item").unwrap(), "Copper Shortsword");
+        doc.set("/Permanent upgrades/Vital Crystal used", Value::Bool(true)).unwrap();
+        doc.set("/Character/Tax money collected (copper)", Value::from(5)).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert_eq!(out[71], 1);
+        assert_eq!(out[78..82], 5i32.to_le_bytes());
+        assert_eq!(out.iter().zip(&d).filter(|(a, b)| a != b).count(), 2);
     }
 
     #[test]

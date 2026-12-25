@@ -45,7 +45,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let o = i * SLOT;
         b.ranged(&[&name, "Red orbs"], o + 1588, Kind::U32, 0, 999_999_999);
         b.ranged(&[&name, "Yellow orbs"], o + 1568, Kind::U16, 0, 999);
-        b.ranged(&[&name, "Blue orbs"], o + 0x626, Kind::U8, 0, 7);
+        // Only the blue orbs bought with red orbs are counted here; the health they and the ones
+        // found give is a number of its own.
+        b.ranged(&[&name, "Purchased blue orbs"], o + 0x626, Kind::U8, 0, 7);
         b.ranged(&[&name, "Blue orb fragments"], o + 0x638, Kind::U32, 0, 3);
         b.ranged(&[&name, "Play time (frames, 60 per second)"], o + 44, Kind::U32, 0, 4_000_000_000);
     }
@@ -74,7 +76,7 @@ mod tests {
         d[0] = 1;
         d[0x626] = 2;
         let mut doc = parse(&d).unwrap();
-        doc.set("/Slot 1/Blue orbs", 7.into()).unwrap();
+        doc.set("/Slot 1/Purchased blue orbs", 7.into()).unwrap();
         doc.set("/Slot 1/Blue orb fragments", 3.into()).unwrap();
         let out = doc.to_bytes().unwrap();
         assert_eq!((out[0x626], out[0x638]), (7, 3));

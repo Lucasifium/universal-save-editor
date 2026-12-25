@@ -97,6 +97,11 @@ pub fn parse(text: &str) -> Result<TreeDoc, String> {
 
     let mut stats = Map::new();
     for (shown, name, most) in [("Health", "mfHealth", FULL), ("Flashlight battery", "mfPower", FULL), ("Flare time left", "mfFlareTime", FLARE)] {
+        // The game takes the saved flare time only when a flare was lit at saving; lighting one
+        // starts it afresh.
+        if name == "mfFlareTime" && var(text, player, "mbFlareActive").is_none_or(|(v, _)| v != "true") {
+            continue;
+        }
         let Some(found) = var(text, player, name) else { continue };
         let Ok(n) = found.0.parse::<f64>() else { continue };
         stats.insert(shown.into(), num(n));
@@ -171,6 +176,15 @@ mod tests {
         assert_eq!(parse(SAVE).unwrap().kind_name, KIND);
         assert_eq!(parse(&on("level14_cave")).unwrap().kind_name, BLACK_PLAGUE);
         assert_eq!(parse(&on("level07")).unwrap().kind_name, REQUIEM);
+    }
+
+    #[test]
+    fn flare_time_only_while_a_flare_is_lit() {
+        assert!(!parse(SAVE).unwrap().editable.contains_key("/Philip/Flare time left"));
+        let lit = SAVE.replace("<var type=\"3\" name=\"mfFlareTime\"", "<var type=\"1\" name=\"mbFlareActive\" val=\"true\" />\n<var type=\"3\" name=\"mfFlareTime\"");
+        let mut doc = parse(&lit).unwrap();
+        doc.set("/Philip/Flare time left", 120.into()).unwrap();
+        assert!(String::from_utf8(doc.to_bytes().unwrap()).unwrap().contains("name=\"mfFlareTime\" val=\"120.000000\""));
     }
 
     #[test]

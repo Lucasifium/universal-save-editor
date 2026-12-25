@@ -797,7 +797,13 @@ pub fn parse_dst_session(text: &str) -> Result<TreeDoc, String> {
         }
     }
     let backend = LuaBackend { raw: text.to_string(), spans: p.spans, globals: false };
-    Ok(TreeDoc::new(Value::Object(root), p.editable, "Don't Starve Together session", Box::new(backend)))
+    let mut doc = TreeDoc::new(Value::Object(root), p.editable, "Don't Starve Together session", Box::new(backend));
+    // The game cuts the days left down to the season's length when it loads the world.
+    let [left, length] = ["remainingdaysinseason", "totaldaysinseason"].map(|k| format!("/world_network/persistdata/seasons/{k}"));
+    if doc.view.pointer(&left).is_some() && doc.view.pointer(&length).is_some() {
+        doc.rule(std::sync::Arc::new(crate::tree::Within(vec![(left, length)])));
+    }
+    Ok(doc)
 }
 
 /// The kind name of a Don't Starve Together player file.
@@ -892,6 +898,14 @@ pub fn parse_dst_player(d: &[u8]) -> Result<TreeDoc, String> {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn days_left_stay_within_the_season() {
+        let t = "local savedata = {}\nsavedata[\"world_network\"] = {persistdata={seasons={remainingdaysinseason=12,totaldaysinseason=15}}}\nreturn savedata\n\0";
+        let mut doc = parse_dst_session(t).unwrap();
+        assert!(doc.set("/world_network/persistdata/seasons/remainingdaysinseason", Value::from(16)).is_err());
+        doc.set("/world_network/persistdata/seasons/remainingdaysinseason", Value::from(15)).unwrap();
+    }
 
     #[test]
     fn several_tables_with_calls() {

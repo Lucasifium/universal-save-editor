@@ -1,6 +1,8 @@
 //! Ninja Gaiden Sigma and Sigma 2 saves from the Master Collection on PC: the lines of the load
 //! menu as wide text, then the running game as it was in memory. The menu line repeats the karma,
-//! which proves the file is read right. There is no checksum.
+//! which proves the file is read right. The second game also keeps a CRC-32 of the twelve bytes
+//! at 0xA10, among them a second stored number at 0xA14 whose own reach is not known. No edit
+//! here touches those bytes, and neither number is worked out again.
 
 use super::fields::{Builder, Checksum, Kind};
 use crate::i18n::tx;

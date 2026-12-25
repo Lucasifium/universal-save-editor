@@ -21,7 +21,7 @@ pub fn ffx(ui: &mut Ui, cx: &mut GameCtx) {
                 if who.is_empty() {
                     continue;
                 }
-                for (title, cols) in [(group.to_string(), &COLS[..]), (trf("{0}: without equipment", &[&crate::i18n::tr_any(group)]), &BASE[..]), (trf("{0}: growth", &[&crate::i18n::tr_any(group)]), &GROW[..])] {
+                for (title, cols) in [(group.to_string(), &COLS[..]), (if group == "Aeons" { trf("{0}: bonuses", &[&crate::i18n::tr_any(group)]) } else { trf("{0}: starting values", &[&crate::i18n::tr_any(group)]) }, &BASE[..]), (trf("{0}: growth", &[&crate::i18n::tr_any(group)]), &GROW[..])] {
                     panel(ui, &title, |ui| {
                         egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt(("ffx_s", &title)).show_wide(ui, |ui| {
                             egui::Grid::new(("ffx_g", &title)).striped(true).spacing([10.0, 4.0]).show(ui, |ui| {
@@ -48,7 +48,7 @@ pub fn ffx(ui: &mut Ui, cx: &mut GameCtx) {
                     });
                 }
             }
-            ui.weak(tr("Stats are as the Sphere Grid has raised them (255 is the most). HP above 9999 needs Break HP Limit. The game works the totals out again from the \"without equipment\" numbers, so change both. Sphere levels are the moves left to spend on the Sphere Grid."));
+            ui.weak(tr("Stats are as the Sphere Grid has raised them (255 is the most). HP above 9999 needs Break HP Limit. The game works the totals out again from a character's starting values or an aeon's bonuses, so raise both by the same amount. Sphere levels are the moves left to spend on the Sphere Grid."));
         }
         1 => ffx_flags(ui, cx, "/Abilities", tr("ability"), accent, true),
         2 => {

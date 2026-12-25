@@ -5,6 +5,10 @@
 //! `AdvancementPoints`, `ExperiencePoints`, `SKILL_<name>_Level`, `AMMO_<name>_Reserve`,
 //! `GADGET_nn_Num`). Values are edited in place; the length of the file never changes and no
 //! checksum has been found.
+//!
+//! `AMMO_<name>_Reserve` is what the agent carries and `AMMO_<name>_Locker` what waits in the
+//! safehouse: going on a mission moves rounds from the locker to the reserve. A gadget slot is
+//! `SLOT_GADGET_n_Value` (which gadget, 0 for none) with its count in `SLOT_GADGET_n_Num`.
 
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
@@ -65,6 +69,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             ("Skills", s, 99)
         } else if let Some(s) = name.strip_prefix("AMMO_").and_then(|s| s.strip_suffix("_Reserve")) {
             ("Ammunition", s, 9999)
+        } else if let Some(s) = name.strip_prefix("AMMO_").and_then(|s| s.strip_suffix("_Locker")) {
+            ("Locker", s, 99_999)
         } else if let Some(s) = name.strip_prefix("GADGET_").and_then(|s| s.strip_suffix("_Num")).filter(|s| s.len() == 2 && s.bytes().all(|c| c.is_ascii_digit())) {
             ("Gadgets", s, 99)
         } else {
@@ -72,10 +78,18 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         };
         b.ranged(&[group, short], at, Kind::I32, 0, hi);
     }
+    let value = |name: String| vars.get(&name).and_then(|&at| Some((at, i32::from_be_bytes(d.get(at..at + 4)?.try_into().ok()?))));
+    for slot in 1..=8 {
+        let (Some((_, gadget)), Some((at, count))) = (value(format!("SLOT_GADGET_{slot}_Value")), value(format!("SLOT_GADGET_{slot}_Num"))) else { continue };
+        // An empty slot has no gadget to count, and a count of 0 would leave the gadget behind.
+        if (1..=99).contains(&gadget) && (1..=99).contains(&count) {
+            b.ranged(&["Gadget slots", &format!("Slot {slot}, gadget {gadget:02}")], at, Kind::I32, 1, 99);
+        }
+    }
     if found < 3 {
         return Err("the agent's values aren't in this file".into());
     }
-    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the game first. Edit one checkpoint at a time; the game reads Checkpoints\\*.sav and safehouse.sav.")))
+    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the game first. Edit one checkpoint at a time; the game reads Checkpoints\\*.sav and safehouse.sav. Going on a mission moves ammunition from the safehouse locker to what you carry.")))
 }
 
 #[cfg(test)]
@@ -93,7 +107,7 @@ mod tests {
     #[test]
     fn reads_and_edits_money() {
         let mut d = vec![0, 0, 5, 0x93, 0, 0, 0, 4];
-        for (n, v) in [("AdvancementPoints", 2), ("PlayerLevel", 18), ("ExperiencePoints", 40946), ("Money", 177_534), ("SKILL_PRIMARY_STEALTH_Level", 3), ("AMMO_SMG_Reserve", 360)] {
+        for (n, v) in [("AdvancementPoints", 2), ("PlayerLevel", 18), ("ExperiencePoints", 40946), ("Money", 177_534), ("SKILL_PRIMARY_STEALTH_Level", 3), ("AMMO_SMG_Reserve", 360), ("AMMO_SMG_Locker", 8748), ("SLOT_GADGET_1_Value", 9), ("SLOT_GADGET_1_Num", 5), ("SLOT_GADGET_2_Value", 0), ("SLOT_GADGET_2_Num", 0)] {
             d.extend(var(n, v));
         }
         d.resize(5000, 0);
@@ -101,7 +115,10 @@ mod tests {
         assert_eq!(doc.view.pointer("/Agent/Money").unwrap(), 177_534);
         assert_eq!(doc.view.pointer("/Skills/PRIMARY_STEALTH").unwrap(), 3);
         assert_eq!(doc.view.pointer("/Ammunition/SMG").unwrap(), 360);
+        assert_eq!(doc.view.pointer("/Locker/SMG").unwrap(), 8748);
+        assert_eq!(doc.view.pointer("/Gadget slots").unwrap(), &serde_json::json!({"Slot 1, gadget 09": 5}));
         assert_eq!(doc.to_bytes().unwrap(), d);
+        doc.set("/Gadget slots/Slot 1, gadget 09", 10.into()).unwrap();
         doc.set("/Agent/Money", 5_000_000.into()).unwrap();
         let out = doc.to_bytes().unwrap();
         assert_eq!(out.len(), d.len());

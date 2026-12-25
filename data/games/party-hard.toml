@@ -8,7 +8,7 @@ subtitle = 'savedGames.gd from AppData\LocalLow\PinoklGames\PartyHardGame. The s
 [[sections]]
 title = "Progress"
 rows = [
-    ["Levels played", "/playedLevelNum"],
+    ["Last level entered", "/playedLevelNum"],
     ["Current level", "/currentLevelNum"],
 ]
 

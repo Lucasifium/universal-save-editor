@@ -6,8 +6,9 @@
 //!
 //! In a slot, the four characters are at 0x68, 0x2F8 bytes each: in the party (u8), name, level (+0x1B, u8),
 //! experience (+0x1C, u32), HP and highest HP (+0x24 and +0x28, u32), the uses left and the highest number of uses
-//! for eight levels of magic (+0x2C, u8 each), the job (+0x10C, u32) and 23 job records of 20 bytes from +0x110
-//! that start with the job's level (u32). The bag has 384 entries of item id and count (u16 each) from 0xC50, with
+//! for eight levels of magic (+0x2C, u8 each), the job (+0x108, u32), the job before it (+0x10C, u32) and 23 job
+//! records of 20 bytes from +0x110 that start with the job's level, the experience towards the next one and other
+//! figures, a byte each. The bag has 384 entries from 0xC50: item id (u16), count (u8) and an unused byte, with
 //! id 0xFFFF in a free one; the key items follow it. Gil is at 0x1950 (u32), then come the numbers for the records.
 
 use super::bytes::{le16, le32};
@@ -118,14 +119,14 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             names.push(name.clone());
             let who = name.as_str();
             let r = start + r;
-            let job = le32(d, r + 0x10C) as usize;
+            let job = le32(d, r + 0x108) as usize;
             b.info(&["Saves", slot, "Party", who, "Job"], JOBS.get(job).copied().unwrap_or("Unknown"));
             b.info(&["Saves", slot, "Party", who, "Level"], d[r + 0x1B]);
             b.ranged(&["Saves", slot, "Party", who, "Experience"], r + 0x1C, Kind::U32, 0, 9_999_999);
             b.ranged(&["Saves", slot, "Party", who, "HP"], r + 0x24, Kind::U32, 0, 9999);
             b.ranged(&["Saves", slot, "Party", who, "Max HP"], r + 0x28, Kind::U32, 1, 9999);
             for (j, job) in JOBS.iter().enumerate() {
-                b.ranged(&["Saves", slot, "Jobs", who, job], r + 0x110 + j * 20, Kind::U32, 1, 99);
+                b.ranged(&["Saves", slot, "Jobs", who, job], r + 0x110 + j * 20, Kind::U8, 1, 99);
             }
         }
         for (kind, items) in ITEMS {
@@ -133,7 +134,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
                 let mut found = (0..BAG_LEN).map(|i| BAG + i * 4).filter(|&at| le16(s, at) == *id);
                 match found.next() {
                     Some(at) => {
-                        b.ranged(&["Saves", slot, kind, name], start + at + 2, Kind::U16, 1, 99);
+                        b.ranged(&["Saves", slot, kind, name], start + at + 2, Kind::U8, 1, 99);
                     }
                     None => b.count(&["Saves", slot, kind, name], 0, 0, 99, format!("{n}:{id}")),
                 }
@@ -160,8 +161,13 @@ mod tests {
             s[PARTY..PARTY + 7].copy_from_slice(b"\x01Luneth");
             s[PARTY + 0x1B] = 1;
             s[PARTY + 0x28] = 32;
+            // A Monk who was a Red Mage before.
+            s[PARTY + 0x108] = 3;
+            s[PARTY + 0x10C] = 6;
             for j in 0..23 {
                 s[PARTY + 0x110 + j * 20] = 1;
+                // Experience towards the next job level.
+                s[PARTY + 0x110 + j * 20 + 1] = 40;
             }
             s[BAG..BAG + BAG_LEN * 4].chunks_exact_mut(4).for_each(|e| e.copy_from_slice(&[0xFF, 0xFF, 0, 0]));
             s[BAG + 4..BAG + 8].copy_from_slice(&[0x89, 0x13, 7, 0]);
@@ -177,6 +183,8 @@ mod tests {
             let d = sample(more);
             let mut doc = parse(&d).unwrap();
             assert_eq!(doc.to_bytes().unwrap(), d);
+            assert_eq!(doc.view.pointer("/Saves/Save 2/Party/Luneth/Job").unwrap(), "Monk");
+            assert_eq!(doc.view.pointer("/Saves/Save 2/Jobs/Luneth/Ninja").unwrap(), 1);
             for (p, v) in [("Gil", 9_999_999), ("Party/Luneth/Max HP", 9999), ("Jobs/Luneth/Ninja", 99), ("Items/Potion", 99), ("Items/Elixir", 5), ("Magic/Meteor", 1)] {
                 doc.set(&format!("/Saves/Save 2/{p}"), Value::from(v)).unwrap();
             }
@@ -184,7 +192,7 @@ mod tests {
             assert!(looks(&out));
             let s = &out[SLOTS[1].1..];
             assert_eq!(s[BAG..BAG + 12], [0x93, 0x13, 5, 0, 0x89, 0x13, 99, 0, 0x1C, 0x10, 1, 0]);
-            assert_eq!(le32(s, PARTY + 0x110 + 22 * 20), 99);
+            assert_eq!(s[PARTY + 0x110 + 22 * 20..PARTY + 0x110 + 22 * 20 + 2], [99, 40]);
             assert_eq!(extra(slot(&out, SLOTS[1].1).unwrap()), more);
             assert_eq!(out[SLOTS[3].1..], d[SLOTS[3].1..], "the quicksave stays as it was");
         }

@@ -49,14 +49,15 @@ const Y3_CLUB: usize = 0x7cbc;
 const Y3_EXP: usize = 0x58c8;
 
 // Yakuza 4: (name, money, experience). To the experience's right: experience to the next
-// level, and the skill orbs (a byte) 0x10 after it.
+// level, and the skill orbs (a byte) 0x10 after it. Eco points are four words in the same
+// order as the money, one per character, this far after it.
 const Y4_CHARS: [(&str, usize, usize); 4] = [
     ("Akiyama", 0x82d4, 0x588c),
     ("Saejima", 0x82d8, 0x593c),
     ("Tanimura", 0x82dc, 0x59ec),
     ("Kiryu", 0x82d0, 0x57dc),
 ];
-const Y4_ECO: usize = 0x8338;
+const Y4_ECO_AFTER_MONEY: usize = 0x60;
 
 // Yakuza 5: (name, money, experience); the experience's next-level word follows it, and
 // the orbs (a byte) sit 8 after it.
@@ -87,16 +88,17 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
                 b.ranged(&[name, "Experience"], exp, Kind::U32, 0, 999_999);
                 b.ranged(&[name, "Experience to next level"], exp + 4, Kind::U32, 0, 999_999);
                 b.ranged(&[name, "Skill orbs"], exp + 0x10, Kind::U8, 0, 99);
+                b.ranged(&[name, "Eco points"], money + Y4_ECO_AFTER_MONEY, Kind::U32, 0, 999_999);
             }
-            b.ranged(&["Shared", "Eco points"], Y4_ECO, Kind::U32, 0, 999_999);
             Ok(b.finish(KIND_Y4, Checksum::None).with_note(
-                crate::i18n::tx("Each of the four playable characters' money (it is kept apart), experience, skill orbs, and the eco points. The save has no checksum; close the game first."),
+                crate::i18n::tx("Each of the four playable characters' money, experience, skill orbs and eco points (each is kept apart). The save has no checksum; close the game first."),
             ))
         }
         Which::Y5 => {
             for (name, money, exp) in Y5_CHARS {
                 b.ranged(&[name, "Money"], money, Kind::U32, 0, 999_999_999);
-                b.ranged(&[name, "Experience"], exp, Kind::U32, 0, 99_999);
+                // A character with nothing left to the next level holds 162,600.
+                b.ranged(&[name, "Experience"], exp, Kind::U32, 0, 999_999);
                 b.ranged(&[name, "Experience to next level"], exp + 4, Kind::U32, 0, 99_999);
                 b.ranged(&[name, "Skill orbs"], exp + 8, Kind::U8, 0, 99);
             }
@@ -153,6 +155,22 @@ mod tests {
     }
 
     #[test]
+    fn yakuza4_eco_points_are_per_character() {
+        let mut d = blank(Y4_LEN, 3);
+        put(&mut d, 0x8330, 10);
+        put(&mut d, 0x8338, 30);
+        let mut doc = parse(&d).unwrap();
+        assert_eq!(doc.view.pointer("/Kiryu/Eco points").unwrap(), 10);
+        assert_eq!(doc.view.pointer("/Saejima/Eco points").unwrap(), 30);
+        doc.set("/Akiyama/Eco points", serde_json::Value::from(20)).unwrap();
+        doc.set("/Tanimura/Eco points", serde_json::Value::from(40)).unwrap();
+        let out = doc.to_bytes().unwrap();
+        for (i, v) in [10, 20, 30, 40].into_iter().enumerate() {
+            assert_eq!(le32(&out, 0x8330 + 4 * i), v);
+        }
+    }
+
+    #[test]
     fn yakuza5_five_characters() {
         let mut d = blank(Y5_LEN, 1);
         for (_, money, _) in Y5_CHARS {
@@ -162,6 +180,15 @@ mod tests {
         for (name, _, _) in Y5_CHARS {
             assert_eq!(doc.view.pointer(&format!("/{name}/Money")).unwrap(), 77);
         }
+    }
+
+    #[test]
+    fn yakuza5_experience_goes_past_five_digits() {
+        let mut d = blank(Y5_LEN, 1);
+        put(&mut d, Y5_CHARS[0].2, 162_600);
+        let mut doc = parse(&d).unwrap();
+        doc.set("/Kiryu/Experience", serde_json::Value::from(200_000)).unwrap();
+        assert_eq!(le32(&doc.to_bytes().unwrap(), Y5_CHARS[0].2), 200_000);
     }
 
     #[test]

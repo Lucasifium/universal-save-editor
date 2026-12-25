@@ -58,7 +58,10 @@ fn level(skill: usize, xp: i64) -> i64 {
     if xp >= s.1 {
         return 100;
     }
-    ((1.0 + xp.max(0) as f64 * (by - 1.0) / first).ln() / by.ln()).min(99.0) as i64
+    // The game works this out in single precision, which matters right at a level's first point.
+    let by = *by as f32;
+    let inner = 1.0 - xp.max(0) as f32 * (1.0 - by) / *first as f32;
+    (f64::from(inner).ln() as f32 / f64::from(by).ln() as f32).min(100.0) as i64
 }
 
 /// Talent points a skill has given by a level.
@@ -499,6 +502,7 @@ pub mod tests {
             assert_eq!((level(id, 0), level(id, s.1), level(id, s.1 - 10)), (0, 100, 99), "{}", s.0);
         }
         assert_eq!((level(1, 200), talent_points(99), talent_points(100)), (1, 19, 25));
+        assert_eq!((level(1, 69_025), level(1, 69_026), level(3, 507_220)), (59, 60, 54));
         let all = every_skill_done(sample().get("skills"));
         assert_eq!((all.as_array().unwrap().len(), &all[0]["value"]), (12, &json!(498_768)));
     }

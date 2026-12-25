@@ -34,6 +34,8 @@ const JEDI_AMMO: [(usize, &str, i64); 7] = [
     (8, "Trip mines", 5),
     (9, "Detonation packs", 5),
 ];
+/// The cheats of the Jedi games and the big dispensers of Elite Force fill past the usual limits.
+const MOST_AMMO: i64 = 999;
 const STAR_TREK_AMMO: [(usize, &str, i64); 2] = [(1, "Starfleet ammunition", 300), (2, "Alien ammunition", 300)];
 const JEDI_WEAPONS: [&str; 11] = [
     "Blaster pistol",
@@ -365,7 +367,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         && read(&all, body) == Some(row[HEALTH])
         && within(ARMOR, 200)
         && row[WEAPONS] >= 0
-        && ammo.iter().all(|(i, _, most)| within(AMMO + i, *most))
+        && ammo.iter().all(|(i, _, _)| within(AMMO + i, MOST_AMMO))
         && (game == Game::EliteForce || JEDI_ITEMS.iter().all(|(i, _)| within(ITEMS + i, 5)))
         && row[FORCE..].iter().all(|n| (-1..=3).contains(n));
     if !sound {
@@ -381,7 +383,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     b.ranged(&["Player", "Health"], 4 * HEALTH, Kind::I32, 1, i64::from(row[HEALTH]).max(100));
     b.ranged(&["Player", "Armor"], 4 * ARMOR, Kind::I32, 0, i64::from(row[ARMOR]).max(100));
     for (i, name, most) in ammo {
-        b.ranged(&["Ammo", name], 4 * (AMMO + i), Kind::I32, 0, *most);
+        b.ranged(&["Ammo", name], 4 * (AMMO + i), Kind::I32, 0, i64::from(row[AMMO + i]).max(*most));
     }
     if game != Game::EliteForce {
         for (i, name) in JEDI_ITEMS {
@@ -473,6 +475,15 @@ mod tests {
             assert_eq!(read(&all, Place::Word(*b"TNEG", body)), Some(100));
             assert!(all.iter().any(|c| c.data.starts_with(b"100 31 3327 0 1 6 2500 0.000000 -90.000000 0.000000 34655\0")));
         }
+    }
+
+    #[test]
+    fn filled_past_the_usual_limit_still_opens() {
+        let player = numbers(1571, &[(47, 48), (49, 15), (50, 82), (53, 100), (96, 999)]);
+        let d = save(Game::EliteForce, vec![chunk(b"TNEG", false, numbers(300, &[(135, 48)]), 1200), chunk(b"ILCG", false, player, 6284)]);
+        let mut doc = parse(&d).unwrap();
+        doc.set("/Ammo/Starfleet ammunition", 500.into()).unwrap();
+        assert!(doc.set("/Ammo/Alien ammunition", 301.into()).is_err());
     }
 
     #[test]

@@ -8,7 +8,7 @@
 //! Layout after RyudoSynbios/game-tools-collection (MIT; see THIRD_PARTY_NOTICES.md).
 
 use super::bytes::size_be_at;
-use super::fields::{Builder, Checksum};
+use super::fields::{Builder, Checksum, Kind};
 use super::n64data::{add, galaxy as g, F};
 use crate::tree::TreeDoc;
 
@@ -19,6 +19,14 @@ const SIZE2: usize = 0x30a0;
 /// Galaxy 2: "Grandmaster Galaxy unlocked" in FLG1 (bit 7), and the galaxy's own bit in GALA (bit 1).
 const GRANDMASTER_FLAG: usize = 0x72;
 const GRANDMASTER_OPEN: usize = 0x19a;
+/// Galaxy 2: "World 1 first play" in FLG1. The game can't open a file with Power Stars and this off.
+const WORLD_MAP: usize = 0x2c;
+/// Galaxy: the name of the value in VLE1 that counts deaths (`MissNum`), as the game hashes it.
+const DEATHS: u16 = 0xb4ca;
+/// Galaxy: where the first galaxy record of GALA has its Power Star bits, and how long a record is.
+/// The byte after the stars marks the missions that have been played.
+const G1_STARS: usize = 0x24;
+const G1_RECORD: usize = 20;
 
 type Blocks = Vec<(String, Vec<([u8; 4], usize)>)>;
 
@@ -70,6 +78,13 @@ fn which(d: &[u8]) -> Option<(bool, usize, usize)> {
     }
 }
 
+/// Where VLE1 keeps the value of `name`. It is a list of pairs of name and value, and the Korean
+/// game has one more of them than the others, so the place isn't the same in every save.
+fn value(d: &[u8], at: usize, name: u16) -> Option<usize> {
+    let end = at.checked_add(size_be_at(d, at + 8)?)?.min(d.len());
+    (at + 0xc..end.saturating_sub(3)).step_by(4).find(|&o| d[o..o + 2] == name.to_be_bytes()).map(|o| o + 2)
+}
+
 fn used(d: &[u8], t: &Blocks, k: usize) -> bool {
     find(t, &format!("config{k}"), b"CONF").and_then(|o| d.get(o + 0xc)).is_some_and(|&b| b != 0)
 }
@@ -99,7 +114,13 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             let at = |tag: &[u8; 4]| find(&t, &format!("user{k}"), tag);
             let p = [slot.as_str()];
             put(&mut b, &p, at(b"PLAY"), g::G2_PLAY);
-            put(&mut b, &p, at(b"FLG1"), g::G2_FLG1);
+            if let Some(base) = at(b"FLG1") {
+                // Once set it can only stay set; see `WORLD_MAP`.
+                let set = d.get(base + WORLD_MAP).is_some_and(|&x| x & 0x80 != 0);
+                let opts: Vec<(String, u64)> = [("No", 0), ("Yes", 1)].iter().skip(usize::from(set)).map(|&(n, v)| (n.to_string(), v)).collect();
+                b.pick_bits(&[&slot, "General", "World map unlocked"], base + WORLD_MAP, Kind::U8, 7, 1, &opts);
+                add(&mut b, &p, base, g::G2_FLG1);
+            }
             b.follows(&[&slot, "General", "World map unlocked"]);
             put(&mut b, &p, at(b"VLE1"), g::G2_VLE1);
             put(&mut b, &p, at(b"STF1"), g::G2_STF1);
@@ -111,30 +132,41 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
                 let p = [slot.as_str(), name];
                 put(&mut b, &p, at(b"PLAY"), g::G1_PLAY);
                 put(&mut b, &p, at(b"FLG1"), g::G1_FLG1);
-                put(&mut b, &p, at(b"VLE1"), g::G1_VLE1);
-                put(&mut b, &p, at(b"PCE1"), g::G1_PCE1);
-                if let Some(base) = at(b"GALA") {
-                    add(&mut b, &p, base, stars);
-                    // The game keeps a second copy of every star byte right after it.
-                    for f in stars {
-                        let mut path: Vec<&str> = p.to_vec();
-                        path.extend_from_slice(f.path);
-                        b.mirror(&path, base + f.at + 1);
-                    }
+                if let Some(o) = at(b"VLE1").and_then(|o| value(d, o, DEATHS)) {
+                    let was = b.big_endian;
+                    b.big_endian = true;
+                    b.ranged(&[&slot, name, "General", "Death count"], o, Kind::U16, 0, 9999);
+                    b.big_endian = was;
                 }
+                put(&mut b, &p, at(b"PCE1"), g::G1_PCE1);
+                put(&mut b, &p, at(b"GALA"), stars);
             }
         }
     }
     let note = if two {
         crate::i18n::tx("Close the emulator first. Only a decrypted GameData.bin works. Changing a Power Star also marks the world map as unlocked, and the file's check is made again.")
     } else {
-        crate::i18n::tx("Close the emulator first. Only a decrypted GameData.bin works. Each Power Star is also kept in a second copy that is written too, and the file's check is made again.")
+        crate::i18n::tx("Close the emulator first. Only a decrypted GameData.bin works. Ticking a Power Star also marks its mission as played, and the file's check is made again.")
     };
     Ok(b.finish(if two { KIND2 } else { KIND }, Checksum::Touched(fix)).with_note(note))
 }
 
 fn fix(d: &mut Vec<u8>, touched: &[usize]) {
     let Some((two, count, slots)) = which(d) else { return };
+    if !two {
+        // A mission whose Power Star was ticked counts as played. Unticking leaves that alone.
+        if let Some(t) = table(d, count) {
+            for (_, secs) in &t {
+                let Some(&(_, gala)) = secs.iter().find(|(s, _)| s == b"GALA") else { continue };
+                let end = gala + size_be_at(d, gala + 8).unwrap_or(0);
+                for &x in touched {
+                    if x >= gala + G1_STARS && x + 1 < end.min(d.len()) && (x - gala - G1_STARS) % G1_RECORD == 0 {
+                        d[x + 1] |= d[x];
+                    }
+                }
+            }
+        }
+    }
     if two {
         if let Some(t) = table(d, count) {
             for k in 1..=slots {
@@ -219,6 +251,50 @@ mod tests {
         let out = doc.to_bytes().unwrap();
         assert_eq!(out[0x123a + GRANDMASTER_OPEN], 0);
         assert!(looks(&out));
+    }
+
+    /// A Galaxy save with slot 1 in use: a death count behind one other value, and one galaxy.
+    fn blank1() -> Vec<u8> {
+        let mut d = vec![0u8; SIZE];
+        for i in 0..0x13 {
+            let e = 0x10 + i * 0x10;
+            let (name, off) = match i {
+                0 => ("mario1".to_string(), 0x200),
+                1 => ("config1".to_string(), 0x1000),
+                _ => (format!("other{i}"), 0x1100 + i * 4),
+            };
+            d[e..e + name.len()].copy_from_slice(name.as_bytes());
+            d[e + 12..e + 16].copy_from_slice(&(off as u32).to_be_bytes());
+        }
+        for (off, secs) in [(0x200, &[(b"VLE1", 20usize), (b"GALA", 0x24 + 20)][..]), (0x1000, &[(b"CONF", 0xd)][..])] {
+            d[off + 1] = secs.len() as u8;
+            let mut o = off + 4;
+            for (tag, size) in secs {
+                d[o..o + 4].copy_from_slice(*tag);
+                d[o + 8..o + 12].copy_from_slice(&(*size as u32).to_be_bytes());
+                o += size;
+            }
+        }
+        d[0x1004 + 0xc] = 1;
+        d[0x204 + 0x10..0x204 + 0x14].copy_from_slice(&[0xb4, 0xca, 0, 7]);
+        let s = sum(&d);
+        d[..4].copy_from_slice(&s.to_be_bytes());
+        d
+    }
+
+    #[test]
+    fn deaths_are_found_by_name_and_a_star_marks_its_mission() {
+        let mut doc = parse(&blank1()).unwrap();
+        assert_eq!(doc.view["Slot 1"]["Mario"]["General"]["Death count"], 7);
+        let star = "/Slot 1/Mario/Gate/Power Star: Gateway Galaxy - Grand Star Rescue";
+        doc.set(star, "Yes".into()).unwrap();
+        let out = doc.to_bytes().unwrap();
+        let gala = 0x204 + 20;
+        assert_eq!(out[gala + G1_STARS..gala + G1_STARS + 2], [1, 1]);
+        let mut doc = parse(&out).unwrap();
+        doc.set(star, "No".into()).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert_eq!(out[gala + G1_STARS..gala + G1_STARS + 2], [0, 1]);
     }
 
     #[test]

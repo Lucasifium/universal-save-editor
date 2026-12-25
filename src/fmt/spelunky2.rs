@@ -1,5 +1,6 @@
 //! Spelunky 2 `savegame.sav`: a version number and one record of fixed size with the journal, the
-//! camp, the characters and the totals. Nothing in it is a checksum.
+//! camp, the characters and the totals. The last four bytes are a CRC-32, without its final
+//! inversion, of everything between the version and itself.
 //! Layout and names from Overlunky (MIT, see THIRD_PARTY_NOTICES.md).
 
 use super::fields::{Builder, Checksum, Kind};
@@ -78,6 +79,19 @@ fn count(d: &[u8], at: usize) -> i64 {
     d.get(at..at + 4).map_or(0, |b| i64::from(i32::from_le_bytes([b[0], b[1], b[2], b[3]])))
 }
 
+/// Writes the checksum at the end of the file again.
+fn seal(d: &mut Vec<u8>) {
+    let n = d.len() - 4;
+    let crc = checksum(&d[VERSION.len()..n]);
+    d[n..].copy_from_slice(&crc.to_le_bytes());
+}
+
+fn checksum(d: &[u8]) -> u32 {
+    let mut c = flate2::Crc::new();
+    c.update(d);
+    !c.sum()
+}
+
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
         return Err("not a Spelunky 2 save".into());
@@ -117,7 +131,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
         at += names.len();
     }
-    Ok(b.finish(KIND, Checksum::None))
+    Ok(b.finish(KIND, Checksum::Custom(seal)))
 }
 
 #[cfg(test)]
@@ -134,6 +148,7 @@ mod tests {
         d[TERRA] = 1;
         d[CREATURES_KILLED..CREATURES_KILLED + 4].copy_from_slice(&454u32.to_le_bytes());
         d[PLAYS..PLAYS + 4].copy_from_slice(&523u32.to_le_bytes());
+        seal(&mut d);
         d
     }
 
@@ -155,7 +170,8 @@ mod tests {
         assert_eq!(out[CHARACTERS..CHARACTERS + 4], (0b1111u32 | 1 << 19).to_le_bytes());
         assert_eq!(out[TERRA], 10);
         assert_eq!(out[JOURNAL + 209], 1);
-        assert_eq!(out.iter().zip(&d).filter(|(a, b)| a != b).count(), 3);
+        assert_eq!(out[..SIZE - 4].iter().zip(&d).filter(|(a, b)| a != b).count(), 3);
+        assert_eq!(out[SIZE - 4..], checksum(&out[2..SIZE - 4]).to_le_bytes());
     }
 
     #[test]

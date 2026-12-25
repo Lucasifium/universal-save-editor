@@ -18,7 +18,7 @@ pub(super) fn show(ui: &mut Ui, cx: &mut GameCtx) {
             let (label, key, most) = [("Health", "health", ["maxhealth", "maxHealth"]), ("Mana", "mana", ["maxmana", "maxMana"])][i];
             cx.row_fixed(ui, label, &format!("{base}/{key}"), 90.0, 90.0);
             if let Some(n) = most.iter().find_map(|m| cx.int(&format!("{base}/{m}"))) {
-                ui.weak(trf("The most is {0}, before what the gear adds.", &[&n]));
+                ui.weak(trf("The base is {0}, before what upgrades and gear add.", &[&n]));
             }
         });
     });

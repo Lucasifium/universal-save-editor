@@ -10,11 +10,13 @@
 //! An item slot is id, slot number, type (u32), a number counting up with each new item, amount
 //! and flags; an empty one is all zeros. Class points count from rank 1 on, so rank 10 always
 //! holds the sum of the first nine steps.
+//!
+//! A character's experience is the total, and the level is the one that total reaches.
 
 use super::bytes::{le16, le32};
-use super::xc3_tables::{ACCESSORIES, CHARACTERS, CLASSES, COLLECTIBLES, GEMS};
+use super::xc3_tables::{ACCESSORIES, CHARACTERS, CLASSES, COLLECTIBLES, GEMS, LEVEL_EXPERIENCE};
 use crate::i18n::tx;
-use crate::tree::{esc, int_in, insert_unique, Backend, TreeDoc};
+use crate::tree::{esc, int_in, insert_unique, Backend, Rules, TreeDoc};
 use serde_json::{Map, Value};
 use std::collections::HashMap;
 use std::sync::Arc;
@@ -163,6 +165,41 @@ impl Backend for Save {
     }
 }
 
+/// The level this much experience reaches.
+fn level_of(xp: i64) -> i64 {
+    LEVEL_EXPERIENCE.iter().filter(|&&t| i64::from(t) <= xp).count() as i64
+}
+
+/// Keeps a character's level and total experience in step. It holds the characters whose two
+/// numbers agree in the file, with what they were.
+#[derive(Debug)]
+struct Levels(HashMap<String, (i64, i64)>);
+
+impl Rules for Levels {
+    fn derived(&self, ptr: &str, view: &Value) -> Vec<(String, Value)> {
+        let Some((at, key)) = ptr.rsplit_once('/') else { return vec![] };
+        let Some(&(had_level, had_xp)) = self.0.get(at) else { return vec![] };
+        let of = |k: &str| view.pointer(&format!("{at}/{k}")).and_then(Value::as_i64);
+        let (Some(level), Some(xp)) = (of("Level"), of("Experience")) else { return vec![] };
+        if level_of(xp) == level {
+            return vec![];
+        }
+        match key {
+            "Level" => {
+                let first = usize::try_from(level - 1).ok().and_then(|i| LEVEL_EXPERIENCE.get(i));
+                let xp = if level == had_level { Some(had_xp) } else { first.map(|&t| t.into()) };
+                xp.map(|xp| vec![(format!("{at}/Experience"), xp.into())]).unwrap_or_default()
+            }
+            "Experience" => vec![(format!("{at}/Level"), level_of(xp).into())],
+            _ => vec![],
+        }
+    }
+
+    fn check(&self, _ptr: &str, _v: &Value, _view: &Value) -> Result<(), String> {
+        Ok(())
+    }
+}
+
 fn gem_id(kind: usize, level: i64) -> u16 {
     (12000 + 10 * kind as i64 + level) as u16
 }
@@ -226,6 +263,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     root.insert("Party".into(), Value::Object(party));
 
     let mut chars = Map::new();
+    let mut levels = HashMap::new();
     for c in 0..CHAR_MAX {
         let at = CHARS + c * CHAR_SIZE;
         let (level, xp) = (le32(d, at), le32(d, at + 4));
@@ -238,6 +276,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let name = known.map_or_else(|| format!("Character {}", c + 1), |n| n.to_string());
         let group = format!("Characters/{}", esc(&name));
         let mut m = Map::new();
+        if whole && known.is_some() && level_of(xp.into()) == i64::from(level) {
+            levels.insert(format!("/{group}"), (level.into(), xp.into()));
+        }
         b.add(&mut m, &group, "Level", level.into(), Leaf::Num(at, if known.is_none() && level > 1 { 2 } else { 1 }, 99));
         b.add(&mut m, &group, "Experience", xp.into(), Leaf::Num(at + 4, (known.is_none() && level == 1).into(), 99_999_999));
         b.add(&mut m, &group, "Bonus experience", le32(d, at + 8).into(), Leaf::Num(at + 8, 0, 99_999_999));
@@ -263,7 +304,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     root.insert("Accessories".into(), accessories);
 
     let back = Save { data: Arc::new(d.to_vec()), leaves: Arc::new(b.leaves) };
-    Ok(TreeDoc::new(Value::Object(root), b.editable, KIND, Box::new(back)).with_note(tx("Close the game first.")))
+    let mut doc = TreeDoc::new(Value::Object(root), b.editable, KIND, Box::new(back)).with_note(tx("Close the game first."));
+    doc.rule(Arc::new(Levels(levels)));
+    Ok(doc)
 }
 
 /// Where the record of a class is: (character from 0, class id).
@@ -407,6 +450,23 @@ mod tests {
         assert!(doc.set("/Characters/Character 41/Experience", 0.into()).is_err());
         doc.set("/Characters/Character 1/Level", 2.into()).unwrap();
         saved(&doc);
+    }
+
+    #[test]
+    fn level_and_experience_stay_in_step() {
+        let mut d = sample();
+        put32(&mut d, CHARS + 4, 22_000);
+        let mut doc = parse(&d).unwrap();
+        let xp = |doc: &TreeDoc| doc.view.pointer("/Characters/Noah/Experience").unwrap().as_i64().unwrap();
+        doc.set("/Characters/Noah/Level", 65.into()).unwrap();
+        assert_eq!(xp(&doc), 586_580);
+        doc.set("/Characters/Noah/Level", 20.into()).unwrap();
+        assert_eq!(xp(&doc), 22_000);
+        doc.set("/Characters/Noah/Experience", 611_414.into()).unwrap();
+        assert_eq!(doc.view["Characters"]["Noah"]["Level"], 65);
+        let out = saved(&doc);
+        assert_eq!((le32(&out, CHARS), le32(&out, CHARS + 4)), (65, 611_414));
+        assert_eq!((level_of(0), level_of(2440), level_of(2_571_920)), (1, 10, 99));
     }
 
     /// Research aid: SAVE_EDITOR_XC3 = a save file, XC3_OUT = where to write the edited copy.

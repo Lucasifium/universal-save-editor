@@ -11,8 +11,10 @@ const SIZE: usize = 420_314;
 const STATEMENT: usize = 398_619;
 const ENTRIES: usize = 50;
 const BALANCE: usize = 400_021;
-const LOAN_LIMIT: usize = 400_381;
-const LOAN: usize = 400_397;
+/// In the first player's record: the loan, then the most that can be borrowed (a third of the
+/// hospital's value plus 10,000).
+const LOAN: usize = 400_029;
+const LOAN_LIMIT: usize = 400_033;
 
 const MONEY_MOST: i64 = 999_999;
 
@@ -29,7 +31,8 @@ pub fn looks(d: &[u8]) -> bool {
             d[entry + 5] <= 31 && d[entry + 6] <= 12
         })
         && le(d, BALANCE).abs() < 100_000_000
-        && (0..=le(d, LOAN_LIMIT)).contains(&le(d, LOAN))
+        && (0..100_000_000).contains(&le(d, LOAN))
+        && (0..100_000_000).contains(&le(d, LOAN_LIMIT))
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {

@@ -175,9 +175,12 @@ fn addable(id: u16) -> bool {
     within(&CONSUMABLES, id) || weapon(id) || within(&EQUIPMENT, id)
 }
 
+/// The size field of saves from before version 1.09, whose values sit at other places.
+const OLD_SIZE: usize = 0x94_E8E0;
+
 /// A plain (decrypted) save, which the game screen reads.
 pub fn looks(d: &[u8]) -> bool {
-    d.len() >= CHAR_BASE + 16 * CHAR_SIZE && &d[..4] == MAGIC && crc_ok(d)
+    d.len() >= CHAR_BASE + 16 * CHAR_SIZE && &d[..4] == MAGIC && size(d) != OLD_SIZE && crc_ok(d)
 }
 
 /// The game screen's values. Munny is kept equal to earned minus spent, as the game checks.
@@ -382,6 +385,15 @@ mod tests {
         assert_eq!((a.as_str(), &plain), (acc, &p0));
         assert_eq!(close(&a, &plain).unwrap(), blob);
         assert!(open(&blob, &candidates("slot0.sav", &[])).is_none());
+    }
+
+    #[test]
+    fn the_older_layout_is_not_read() {
+        let mut p = vec![0u8; OLD_SIZE + 16];
+        p[..4].copy_from_slice(MAGIC);
+        p[4..8].copy_from_slice(&(OLD_SIZE as u32).to_le_bytes());
+        reseal(&mut p).unwrap();
+        assert!(!looks(&p));
     }
 
     #[test]

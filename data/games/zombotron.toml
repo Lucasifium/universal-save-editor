@@ -2,7 +2,7 @@ name = "Zombotron"
 tab = "Player"
 accent = [200, 150, 60]
 kind = "Zombotron save"
-markers = ["/SaveSlot0/Vitality"]
+markers = ["/SaveSlot0/Saved level"]
 subtitle = '''SaveData.zsav from AppData\LocalLow\AntKarlovGames\Zombotron\Saves. Level, experience, stats, coins and ammo for each save slot. Close the game first.'''
 
 [[sections]]

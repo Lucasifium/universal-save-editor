@@ -12,6 +12,8 @@
 //! game's own release has at one place is 4 bytes earlier there for the party and 0x1008 later for the rest. The
 //! positions follow the notes of Trails Save Editor (Kolendi, MIT).
 //!
+//! The detective points are followed, 8 bytes on, by the rank they give, which is written with them.
+//!
 //! The bag is one list of item numbers and counts in the order they were found, ended by a 0. What a character
 //! wears is not in it.
 
@@ -25,8 +27,8 @@ use std::sync::Arc;
 
 pub const KIND: &str = "Trails to Azure save";
 pub const ZERO: &str = "Trails from Zero save";
-/// The highest level and the largest stack in public saves.
-const MAX_LEVEL: i64 = 124;
+/// The highest level of Trails to Azure, and the largest stack of one item.
+const MAX_LEVEL: i64 = 150;
 pub const STACK: i64 = 99;
 const BAG: Range<usize> = 0xE2C..0x194C;
 
@@ -42,6 +44,13 @@ const ACTORS: (usize, usize) = (0x4C04, 0x4C10);
 const ACTOR_SIZE: (usize, usize) = (0x2A0, 0x2C0);
 const THREAD_SIZE: (usize, usize) = (0xA0, 0xA8);
 const TAIL: (usize, usize) = (0x19C04, 0x1AC10);
+/// Where the detective points are (Zero no Kiseki KAI has them later than the NISA release).
+const POINTS: usize = 0x19C1C;
+const ZERO_POINTS: usize = 0x19BA8;
+const ZERO_LATER: usize = 0x1008;
+/// The points each detective rank starts at, from the 15th class to the 1st.
+const RANKS: [u32; 15] = [0, 15, 35, 55, 75, 95, 120, 145, 170, 200, 230, 260, 290, 330, 380];
+const ZERO_RANKS: [u32; 15] = [0, 16, 41, 56, 70, 89, 110, 130, 150, 197, 224, 269, 294, 324, 376];
 
 fn sums(d: &[u8]) -> (u32, u32) {
     let n = (d.len() - 8) / 4;
@@ -178,11 +187,38 @@ fn bag(d: &[u8]) -> Vec<(u16, u16)> {
     d[BAG].chunks_exact(4).map(|e| (two(e), two(&e[2..]))).take_while(|e| e.0 != 0).collect()
 }
 
-/// Writes the changed counts: an item set to 0 leaves the list and a new one goes to its end.
+fn rank(ranks: &[u32], points: u32) -> u32 {
+    ranks.iter().rposition(|&from| points >= from).unwrap_or(0) as u32
+}
+
+/// Writes the detective points, and the rank with them when it was the one the old points give.
+fn put_points(d: &mut [u8], n: &str) -> Result<(), String> {
+    let (at, ranks) = match d.len() {
+        SIZE => (POINTS, &RANKS),
+        ZERO_KAI => (ZERO_POINTS + ZERO_LATER, &ZERO_RANKS),
+        _ => (ZERO_POINTS, &ZERO_RANKS),
+    };
+    let n: u32 = n.parse().map_err(|_| "This value is out of range")?;
+    let word = |d: &[u8], at: usize| u32::from_le_bytes([d[at], d[at + 1], d[at + 2], d[at + 3]]);
+    if word(d, at + 8) == rank(ranks, word(d, at)) {
+        d[at + 8..at + 12].copy_from_slice(&rank(ranks, n).to_le_bytes());
+    }
+    d[at..at + 4].copy_from_slice(&n.to_le_bytes());
+    Ok(())
+}
+
+/// Writes the detective points and the changed counts: an item set to 0 leaves the list and a new one goes to its end.
 fn put(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
+    for (_, n) in chosen.iter().filter(|c| &*c.0 == "points") {
+        put_points(d, n)?;
+    }
+    let chosen: Vec<_> = chosen.iter().filter(|c| &*c.0 != "points").collect();
+    if chosen.is_empty() {
+        return Ok(());
+    }
     let mut held = bag(d);
     let was = held.len();
-    for (id, n) in chosen {
+    for (id, n) in chosen.iter().map(|c| (&c.0, &c.1)) {
         let (Ok(id), Ok(n)) = (id.parse::<u16>(), n.parse::<u16>()) else { return Err("This value is out of range".into()) };
         match held.iter_mut().find(|e| e.0 == id) {
             Some(e) => e.1 = n,
@@ -218,9 +254,10 @@ pub fn group(kind: u8) -> &'static str {
 }
 
 /// Party money, difficulty, play time and sepith; `at` is where the detective points are.
-fn party(b: &mut Builder, at: usize, difficulty: usize, most_points: i64) {
+fn party(b: &mut Builder, d: &[u8], at: usize, difficulty: usize, most_points: i64) {
     b.ranged(&["Party", "Mira"], at + 0x10, Kind::U32, 0, 9_999_999);
-    b.ranged(&["Party", "Detective points (DP)"], at, Kind::U32, 0, most_points);
+    let points = u32::from_le_bytes([d[at], d[at + 1], d[at + 2], d[at + 3]]);
+    b.count(&["Party", "Detective points (DP)"], points.into(), 0, most_points.max(points.into()), "points".into());
     b.ranged(&["Party", "Medals"], at + 0x18, Kind::U32, 0, 9_999_999);
     b.named(&["Party", "Difficulty"], difficulty, Kind::U8, &["Normal", "Hard", "Nightmare", "Easy"]);
     b.ranged(&["Party", "Play time (seconds)"], at + 0x68, Kind::U32, 0, u32::MAX as i64);
@@ -243,10 +280,10 @@ fn character(b: &mut Builder, name: &str, at: usize, level: i64, experience: i64
 }
 
 fn parse_zero(d: &[u8]) -> TreeDoc {
-    let (first, later) = if d.len() == ZERO_KAI { (0x94, 0x1008) } else { (0x98, 0) };
+    let (first, later) = if d.len() == ZERO_KAI { (0x94, ZERO_LATER) } else { (0x98, 0) };
     let mut b = Builder::new(d);
     // 384 is what a game with every request done has.
-    party(&mut b, 0x19BA8 + later, 0x1EF91 + later, 384);
+    party(&mut b, d, ZERO_POINTS + later, 0x1EF91 + later, 384);
     for (i, name) in ["Lloyd", "Elie", "Tio", "Randy"].into_iter().enumerate() {
         character(&mut b, name, first + i * 52, ZERO_LEVEL, ZERO_EXPERIENCE);
     }
@@ -255,7 +292,7 @@ fn parse_zero(d: &[u8]) -> TreeDoc {
         let at = 0x1AF59 + later + i;
         b.ranged(&["Bonding", name], at, Kind::U8, 0, i64::from(d[at]).max(65));
     }
-    b.finish(ZERO, Checksum::Custom(fix_sums))
+    b.finish_with(ZERO, Checksum::Custom(fix_sums), Some(put))
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
@@ -266,7 +303,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         return Ok(parse_zero(d));
     }
     let mut b = Builder::new(d);
-    party(&mut b, 0x19C1C, 0x1F36D, 9_999_999);
+    party(&mut b, d, POINTS, 0x1F36D, 9_999_999);
     for (name, at) in CHARACTERS {
         character(&mut b, name, at, MAX_LEVEL, 99_999_999);
     }
@@ -407,6 +444,25 @@ mod tests {
         if let Ok(to) = std::env::var("ZERO_OUT") {
             std::fs::write(to, encode(&opened.layers, &opened.content).unwrap()).unwrap();
         }
+    }
+
+    #[test]
+    fn the_detective_rank_follows_the_points() {
+        let mut d = nisa();
+        d[POINTS..POINTS + 4].copy_from_slice(&355u32.to_le_bytes());
+        d[POINTS + 8] = 13;
+        fix_sums(&mut d);
+        let mut t = parse(&d).unwrap();
+        t.set("/Party/Detective points (DP)", 405.into()).unwrap();
+        let out = t.to_bytes().unwrap();
+        assert_eq!((out[POINTS], out[POINTS + 1], out[POINTS + 8]), (149, 1, 14));
+        assert!(looks(&out));
+        // A rank that doesn't go with the points is left alone.
+        d[POINTS + 8] = 2;
+        fix_sums(&mut d);
+        let mut t = parse(&d).unwrap();
+        t.set("/Party/Detective points (DP)", 405.into()).unwrap();
+        assert_eq!(t.to_bytes().unwrap()[POINTS + 8], 2);
     }
 
     #[test]

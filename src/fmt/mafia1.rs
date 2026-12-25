@@ -20,6 +20,8 @@ const HEADER: usize = 0x158;
 const MORE: usize = 0x70;
 const BLOCKS: usize = 0x140;
 const LABEL: usize = 140;
+/// In the header: the player's health as a whole percent of the most of it.
+const PERCENT: usize = 0x40;
 /// The kind of the one character that is played.
 const PLAYER: u32 = 2;
 
@@ -101,8 +103,27 @@ fn work(d: &[u8], to_plain: bool) -> Option<(Vec<u8>, Vec<Range<usize>>)> {
     Some((out, players))
 }
 
-fn put(_: &[u8], open: &[u8]) -> Vec<u8> {
-    work(open, false).map_or_else(|| open.to_vec(), |(d, _)| d)
+/// The player's health and the header's percent for it, from plain bytes.
+fn health(open: &[u8], him: &Range<usize>) -> Option<(f32, u32)> {
+    let float = |at| u32_at(open, him.start + at).map(f32::from_bits);
+    let (now, most) = (float(HEALTH)?, float(MOST_HEALTH)?);
+    Some((now, (f64::from(now) * 100.0 / f64::from(most)) as u32))
+}
+
+/// Scrambles the edited bytes again. A new health is written to the header's percent too, if that
+/// matched the health when the file was opened.
+fn put(d: &[u8], open: &[u8]) -> Vec<u8> {
+    let mut new = open.to_vec();
+    if let Some((was, players)) = work(d, true) {
+        if let [him] = &players[..] {
+            if let (Some((before, percent)), Some((after, now))) = (health(&was, him), health(open, him)) {
+                if before != after && u32_at(&was, PERCENT) == Some(percent) {
+                    new[PERCENT..PERCENT + 4].copy_from_slice(&now.to_le_bytes());
+                }
+            }
+        }
+    }
+    work(&new, false).map_or(new, |(d, _)| d)
 }
 
 pub fn looks(d: &[u8]) -> bool {
@@ -194,6 +215,7 @@ mod tests {
             assert_eq!(doc.view["Weapons"]["Revolver 2"]["Loaded"], 5);
             assert_eq!(doc.view["Weapons"].as_object().unwrap().len(), 5);
             doc.set("/Player/Health", 350.0.into()).unwrap();
+            assert_eq!(work(&doc.to_bytes().unwrap(), true).unwrap().0[PERCENT], 100);
             doc.set("/Weapons/Colt 1911/Spare ammo", 100.into()).unwrap();
             let again = crate::fmt::parse_binary(&doc.to_bytes().unwrap()).unwrap();
             assert_eq!((again.view["Player"]["Health"].as_f64(), &again.view["Weapons"]["Colt 1911"]["Spare ammo"]), (Some(350.0), &100.into()));

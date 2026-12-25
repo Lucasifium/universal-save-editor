@@ -155,9 +155,11 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         for (&(bag, from, _), items) in BAGS.iter().zip(&bags) {
             for i in 0..9 {
                 let (row, at) = (format!("{who} {}", i + 1), at + from + 4 * i);
-                b.pick_from(&[bag, &row, "Item"], at + 1, Kind::U8, items);
+                // A device keeps what it is in the first byte and what it does in the second;
+                // the other things keep what they are in the second.
+                b.pick_from(&[bag, &row, "Item"], at + usize::from(bag != "Devices"), Kind::U8, items);
                 if bag == "Devices" {
-                    b.pick_from(&[bag, &row, "Power"], at, Kind::U8, &powers);
+                    b.pick_from(&[bag, &row, "Power"], at + 1, Kind::U8, &powers);
                     b.bits(&[bag, &row, "Charges"], at + 2, Kind::U8, 0, 6, 0, 0, 63);
                 } else {
                     b.pick_from(&[bag, &row, "Quality"], at, Kind::U8, &qualities);
@@ -203,6 +205,8 @@ mod tests {
         d[hero + 35] = 5;
         d[hero + 166..hero + 170].copy_from_slice(&[58, 6, 0x40, 1]);
         d[hero + 342] = 40;
+        // A Gem of Fireballs: what it is, then what it does.
+        d[hero + 278..hero + 281].copy_from_slice(&[3, 35, 5]);
         d[PARTY_AT..PARTY_AT + 4].copy_from_slice(&[1, 1, 3, 0xFF]);
         d[PARTY_AT + MONEY] = 200;
         d
@@ -217,6 +221,8 @@ mod tests {
         assert_eq!(doc.view.pointer("/Weapons/Player 1/Item").unwrap(), "Sabre");
         assert_eq!(doc.view.pointer("/Weapons/Player 1/Quality").unwrap(), "Obsidian");
         assert_eq!(doc.view.pointer("/Weapons/Player 1/Cursed").unwrap(), true);
+        assert_eq!(doc.view.pointer("/Devices/Player 2/Item").unwrap(), "Gem");
+        assert_eq!(doc.view.pointer("/Devices/Player 2/Power").unwrap(), "Fireballs");
         doc.set("/Party/Gold", 50_000.into()).unwrap();
         doc.set("/Attributes/Player/Might", 99.into()).unwrap();
         doc.set("/Weapons/Player 1/Cursed", false.into()).unwrap();
@@ -228,7 +234,7 @@ mod tests {
         d[hero + 20] = 99;
         d[hero + 168] = 0;
         d[hero + 203] = 7;
-        d[hero + 274] = 73;
+        d[hero + 275] = 73;
         d[hero + 276] = 20;
         assert_eq!(doc.to_bytes().unwrap(), d);
         d[5] ^= 0xFF;

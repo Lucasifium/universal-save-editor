@@ -15,6 +15,8 @@ const HEALTH: usize = PLAYER + 52;
 /// 33 places, each an item's number and how many there are.
 const INVENTORY: usize = PLAYER + 72;
 const PLACES: usize = 33;
+/// How many artifacts are carried altogether, the sum of the counts in the places.
+const CARRIED: usize = INVENTORY + 8 * PLACES + 4;
 const PIECES: usize = PLAYER + 388;
 const OWNED: usize = PLAYER + 432;
 const MANA: usize = PLAYER + 448;
@@ -49,6 +51,19 @@ fn le(d: &[u8], at: usize) -> i64 {
     i32::from_le_bytes(d[at..at + 4].try_into().expect("four bytes")).into()
 }
 
+fn carried(d: &[u8]) -> i64 {
+    (0..PLACES).map(|i| le(d, INVENTORY + 8 * i + 4)).sum()
+}
+
+/// Keeps the total in step with the counts, in a file where it matched them.
+fn total(out: &mut Vec<u8>, before: &[u8]) {
+    if le(before, CARRIED) == carried(before) {
+        if let Ok(n) = i32::try_from(carried(out)) {
+            out[CARRIED..CARRIED + 4].copy_from_slice(&n.to_le_bytes());
+        }
+    }
+}
+
 pub fn looks(d: &[u8]) -> bool {
     d.len() == SIZE
         && d[24..].starts_with(VERSION)
@@ -80,7 +95,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     let map = d[..24].split(|b| *b == 0).next().unwrap_or_default();
     b.info(&["Save", "Title"], String::from_utf8_lossy(map).trim());
-    Ok(b.finish(KIND, Checksum::None))
+    Ok(b.finish(KIND, Checksum::Against(total)))
 }
 
 #[cfg(test)]
@@ -91,7 +106,7 @@ mod tests {
     fn mana_items_and_weapons_change() {
         let mut d = vec![0; SIZE];
         d[24..24 + VERSION.len()].copy_from_slice(VERSION);
-        for (at, v) in [(CLASS, 1), (HEALTH, 84), (OWNED, 1), (MANA, 50), (INVENTORY, 2), (INVENTORY + 4, 7), (INVENTORY + 8, 28), (INVENTORY + 12, 1)] {
+        for (at, v) in [(CLASS, 1), (HEALTH, 84), (OWNED, 1), (MANA, 50), (INVENTORY, 2), (INVENTORY + 4, 7), (INVENTORY + 8, 28), (INVENTORY + 12, 1), (CARRIED, 8)] {
             d[at] = v;
         }
         assert!(looks(&d));
@@ -105,6 +120,6 @@ mod tests {
         doc.set("/Weapons/Wraithverge/Owned", true.into()).unwrap();
         let out = doc.to_bytes().unwrap();
         let changed: Vec<_> = (0..SIZE).filter(|&i| out[i] != d[i]).map(|i| (i, out[i])).collect();
-        assert_eq!(changed, [(INVENTORY + 4, 25), (OWNED + 12, 1), (MANA + 4, 200)]);
+        assert_eq!(changed, [(INVENTORY + 4, 25), (CARRIED, 26), (OWNED + 12, 1), (MANA + 4, 200)]);
     }
 }

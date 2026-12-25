@@ -38,12 +38,13 @@ const FACTIONS: Factions = &[
 ];
 
 /// (key in `[Player]`, name, most).
-const NUMBERS: [(&str, &str, i64); 5] = [
+///
+/// `num_kills`, `num_misn_successes` and `num_misn_failures` are left out: `num_kills` is the
+/// server's count of players killed, and all three stay 0 in a single-player game, which counts
+/// ships destroyed and missions by type in its `[mPlayer]` section.
+const NUMBERS: [(&str, &str, i64); 2] = [
     ("money", "Credits", 999_999_999),
     ("rank", "Level", 38),
-    ("num_kills", "Ships destroyed", 999_999),
-    ("num_misn_successes", "Missions completed", 999_999),
-    ("num_misn_failures", "Missions failed", 999_999),
 ];
 
 fn mix(d: &mut [u8]) {
@@ -218,6 +219,7 @@ mod tests {
             assert_eq!(doc.to_bytes().unwrap(), d);
             assert_eq!(doc.view.pointer("/Pilot/Name"), Some(&Value::from("Tret")));
             assert_eq!(doc.view.pointer("/Pilot/Credits"), Some(&Value::from(350_000)));
+            assert!(doc.view.pointer("/Pilot/Ships destroyed").is_none());
             assert_eq!(doc.view.pointer("/Standing/Outlaws/LWB"), Some(&Value::from(-0.555359)));
             assert!(doc.set("/Pilot/Level", Value::from(39)).is_err());
             assert!(doc.set("/Standing/Outlaws/LWB", Value::from(1)).is_err());

@@ -7,7 +7,8 @@
 //!
 //! The places come from the published cheat list (almarsguides.com) and were worked out from
 //! public saves. The game has no Stone element and no Magic stat: the third element is Ice and
-//! the sixth stat Charisma.
+//! the sixth stat Charisma. The six stats are stored as the status screen lists them: Strength,
+//! Defense, Spirit, Wisdom, Speed, Charisma.
 
 use super::fields::{Builder, Checksum, Kind};
 use super::ps1::{is_save, title};
@@ -52,7 +53,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     let mut b = Builder::new(d);
     b.info(&["Info", "Save title"], title(d));
-    b.ranged(&["General", "Bits"], BITS, Kind::U32, 0, 99_999_999);
+    // The game never holds more than this.
+    b.ranged(&["General", "Bits"], BITS, Kind::U32, 0, 9_999_999);
     for (i, who) in NAMES.iter().enumerate() {
         let at = PARTNERS + i * STRIDE;
         b.ranged(&["Partners", who, "Level"], at + 0x24, Kind::U16, 1, 99);
@@ -60,7 +62,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         for (k, name) in ["HP", "Max HP", "MP", "Max MP"].iter().enumerate() {
             b.ranged(&["Partners", who, name], at + 0x28 + k * 2, Kind::U16, 0, 9999);
         }
-        for (k, name) in ["Attack", "Defense", "Agility", "Wisdom", "Spirit", "Charisma"].iter().enumerate() {
+        for (k, name) in ["Strength", "Defense", "Spirit", "Wisdom", "Speed", "Charisma"].iter().enumerate() {
             b.ranged(&["Stats", who, name], at + 0x30 + k * 2, Kind::U16, 0, 999);
         }
         for (k, name) in ["Fire", "Water", "Ice", "Wind", "Lightning", "Machine", "Dark"].iter().enumerate() {
@@ -112,9 +114,12 @@ mod tests {
         doc.set("/General/Bits", 70_000.into()).unwrap();
         doc.set("/Partners/Patamon/Level", 60.into()).unwrap();
         doc.set("/Resistances/Agumon/Dark", 300.into()).unwrap();
+        doc.set("/Stats/Kotemon/Speed", 500.into()).unwrap();
         let out = doc.to_bytes().unwrap();
         assert!(doc.agrees_with(&parse(&out).unwrap()));
         assert_eq!(out[PARTNERS + 7 * STRIDE + 0x24], 60);
+        // Speed is the fifth of the six stats.
+        assert_eq!(out[PARTNERS + 0x38..PARTNERS + 0x3A], 500u16.to_le_bytes());
         assert_eq!(super::super::bytes::le32(&out, SUMMARY_BITS), 70_000);
         assert_eq!(out[SUMMARY_LEVELS..SUMMARY_LEVELS + 6], [60, 0, 5, 0, 0, 0]);
         assert_eq!(out[SUMMARY], check(&out[SUMMARY..GAME]));

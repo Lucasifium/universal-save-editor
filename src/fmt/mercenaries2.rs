@@ -19,7 +19,9 @@ pub const SIZE: usize = 13_404;
 const SIZES: usize = 1120;
 const PACKED: usize = SIZES + 8;
 /// Where the two values shown in the menu are, and where the table has them.
-const MENU: [(usize, &str); 2] = [(24, "/tPmcInteriorData/tStockpileQty/money"), (28, "/tPmcData/nFuel")];
+const MENU: [(usize, &str); 2] = [(24, "/tPmcData/nCash"), (28, "/tPmcData/nFuel")];
+/// The stockpile's money, shown only for a save without `nCash`.
+const STOCK_MONEY: &str = "/tPmcInteriorData/tStockpileQty/money";
 /// More airstrikes of a kind than anyone could use.
 const MOST_STRIKES: f64 = 9999.0;
 /// Above this the money no longer fits the menu's number.
@@ -44,7 +46,10 @@ pub fn pack(old: &[u8], text: &[u8]) -> Result<Vec<u8>, String> {
     out[SIZES + 4..PACKED].copy_from_slice(&(text.len() as u32).to_be_bytes());
     if let (Some(was), Some(now)) = (open(old).and_then(|t| parse(&t)), parse(text)) {
         for (at, path) in MENU {
-            let value = |t: &TreeDoc| t.view.pointer(path).and_then(Value::as_f64);
+            let value = |t: &TreeDoc| {
+                let shown = t.view.pointer(path).or_else(|| if path == MENU[0].1 { t.view.pointer(STOCK_MONEY) } else { None });
+                shown.and_then(Value::as_f64)
+            };
             if let Some(n) = value(&now).filter(|n| value(&was) != Some(*n)) {
                 out[at..at + 4].copy_from_slice(&(n as u32).to_le_bytes());
             }
@@ -64,9 +69,10 @@ fn name(s: &str) -> Option<String> {
     }
 }
 
-/// The number of each airstrike is in two tables, and the money is the stockpile's and, as
-/// `nCash`, the company's beside the fuel. Where both agree they are shown once and changed
-/// together.
+/// The number of each airstrike is in two tables. Where both agree they are shown once and
+/// changed together. The money is the company's `nCash` beside the fuel, which the menu's number
+/// follows; the stockpile keeps a figure of its own, changed with it where the two agree and left
+/// alone where they differ.
 fn join(all: &mut Map<String, Value>, found: &mut Vec<(String, Span)>) {
     let places: HashMap<&str, usize> = found.iter().enumerate().map(|(i, (p, _))| (p.as_str(), i)).collect();
     let mut pairs = vec![];
@@ -81,17 +87,10 @@ fn join(all: &mut Map<String, Value>, found: &mut Vec<(String, Span)>) {
             }
         }
     }
-    let cash = places.get("/tPmcData/nCash").copied().filter(|_| strikes.get("money").is_some_and(|m| all["tPmcData"]["nCash"] == *m));
-    let money = places.get("/tPmcInteriorData/tStockpileQty/money").copied();
+    let cash = places.get(MENU[0].1).copied();
+    let money = places.get(STOCK_MONEY).copied();
+    let same = strikes.get("money") == all.get("tPmcData").and_then(|p| p.get("nCash"));
     let mut gone = HashSet::new();
-    if let (Some(first), Some(second)) = (money, cash) {
-        if let Some(pmc) = all["tPmcData"].as_object_mut() {
-            pmc.shift_remove("nCash");
-        }
-        let copy = found[second].1.at.clone();
-        found[first].1.at.extend(copy);
-        gone.insert(second);
-    }
     for (first, second, name) in pairs {
         // Left in the view, the copy would still show the old number after an edit.
         if let Some(stock) = all["tPmcData"]["tStockpile"][&name].as_object_mut() {
@@ -100,6 +99,16 @@ fn join(all: &mut Map<String, Value>, found: &mut Vec<(String, Span)>) {
         let copy = found[second].1.at.clone();
         found[first].1.at.extend(copy);
         gone.insert(second);
+    }
+    if let (Some(cash), Some(money)) = (cash, money) {
+        if same {
+            let copy = found[money].1.at.clone();
+            found[cash].1.at.extend(copy);
+        }
+        if let Some(stock) = all["tPmcInteriorData"]["tStockpileQty"].as_object_mut() {
+            stock.shift_remove("money");
+        }
+        gone.insert(money);
     }
     let mut i = 0;
     found.retain(|_| {
@@ -159,7 +168,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
             Some(v) => {
                 // Neither goes below nothing, and the menu's copy could not hold it.
                 let kind = match key.as_str() {
-                    "money" | "nFuel" => Kind::Six(0.0, MOST),
+                    "money" | "nCash" | "nFuel" => Kind::Six(0.0, MOST),
                     _ if strike => Kind::Six(0.0, v.as_f64().map_or(MOST_STRIKES, |n| n.max(MOST_STRIKES))),
                     _ => kind,
                 };
@@ -201,7 +210,7 @@ mod tests {
         assert_eq!(t.view["list"], json!({"1": "Sys.StringToGuid( '0x0013E2B5' )", "2": 12.5}));
         assert_eq!(t.view["tPmcData"]["tStockpile"]["oc"]["nAmt"], json!(9));
         t.set(MENU[1].1, json!(500)).unwrap();
-        assert!(t.set(MENU[0].1, json!(2_000_000_000u32)).is_err());
+        assert!(t.set(STOCK_MONEY, json!(2_000_000_000u32)).is_err());
         let text = t.to_bytes().unwrap();
         assert_eq!(text, String::from_utf8(TEXT.to_vec()).unwrap().replace("6100.0", "500.0").into_bytes());
         let new = pack(&d, &text).unwrap();
@@ -224,17 +233,23 @@ mod tests {
     }
 
     #[test]
-    fn money_is_changed_in_the_cash_too() {
+    fn money_is_the_cash_and_the_stockpile_follows_where_they_agree() {
         let text = String::from_utf8(TEXT.to_vec()).unwrap().replace("[\"nFuel\"]", "[\"nCash\"] = 979196800.000000,\n[\"nFuel\"]");
         let mut t = parse(text.as_bytes()).unwrap();
-        assert!(t.view_and_editable().1.get("/tPmcData/nCash").is_none());
+        assert!(t.view_and_editable().1.get(STOCK_MONEY).is_none());
         t.set(MENU[0].1, json!(5000)).unwrap();
         let out = String::from_utf8(t.to_bytes().unwrap()).unwrap();
         assert!(out.contains("[\"money\"] = 5000.000000,") && out.contains("[\"nCash\"] = 5000.000000,"));
         assert_eq!(parse(out.as_bytes()).unwrap().view, t.view);
-        // A cash of its own stays apart.
-        let apart = parse(text.replace("[\"nCash\"] = 979196800", "[\"nCash\"] = 12").as_bytes()).unwrap();
-        assert_eq!(apart.view["tPmcData"]["nCash"], json!(12));
+        assert_eq!(u32_at(&pack(&pack(&save(), text.as_bytes()).unwrap(), out.as_bytes()).unwrap(), 24), Some(5000));
+        // A stockpile figure of its own is left as it is.
+        let apart = text.replace("[\"nCash\"] = 979196800", "[\"nCash\"] = 12");
+        let mut t = parse(apart.as_bytes()).unwrap();
+        assert_eq!(t.view["tPmcData"]["nCash"], json!(12));
+        assert!(t.view_and_editable().1.get(STOCK_MONEY).is_none());
+        t.set(MENU[0].1, json!(700)).unwrap();
+        let out = String::from_utf8(t.to_bytes().unwrap()).unwrap();
+        assert_eq!(out, apart.replace("[\"nCash\"] = 12.000000", "[\"nCash\"] = 700.000000"));
     }
 
     #[test]

@@ -7,7 +7,8 @@ use crate::tree::TreeDoc;
 pub const KIND: &str = "Darklands save";
 const DATE: usize = 0x68;
 const PURSE: usize = 0x70;
-const REPUTATION: usize = 0x7A;
+/// The party's fame, which the game counts apart from its standing in each town.
+const FAME: usize = 0x7A;
 const NOTES: usize = 0x8C;
 const STONE: usize = 0x92;
 const PARTY: usize = 0xEF;
@@ -55,7 +56,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.ranged(&[group, "Groschen"], start + 2, Kind::U16, 0, 19);
         b.ranged(&[group, "Pfennigs"], start + 4, Kind::U16, 0, 11);
     }
-    b.ranged(&["Party", "Reputation"], REPUTATION, Kind::I16, -99, 99);
+    // Standing in a town stops at 99 either way; fame goes on into the hundreds.
+    b.ranged(&["Party", "Fame"], FAME, Kind::I16, -99, i64::from(i16::MAX));
     b.ranged(&["Party", "Philosopher's stone"], STONE, Kind::U16, 0, 99);
 
     // Only the characters in the party, in its order: the others wait at inns.
@@ -116,8 +118,10 @@ mod tests {
         assert!(doc.set("/Purse/Groschen", 20.into()).is_err());
         doc.set("/Purse/Florins", 500.into()).unwrap();
         doc.set("/Skills/Anna/Woodwise", 99.into()).unwrap();
+        doc.set("/Party/Fame", 600.into()).unwrap();
         d[PURSE..PURSE + 2].copy_from_slice(&500u16.to_le_bytes());
         d[CHARACTERS + 2 * RECORD + 0x7D] = 99;
+        d[FAME..FAME + 2].copy_from_slice(&600i16.to_le_bytes());
         assert_eq!(doc.to_bytes().unwrap(), d);
     }
 

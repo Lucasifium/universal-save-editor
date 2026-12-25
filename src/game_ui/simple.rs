@@ -1022,9 +1022,22 @@ fn pathway_members(root: &Value, ptr: &str) -> Vec<String> {
 /// A second place for the value at `ptr` on screen `i` that is written only while the file holds
 /// the same number in both.
 pub fn paired(i: u16, ptr: &str) -> Option<String> {
+    if all()[i as usize].name == "TerraTech" {
+        return terratech_header(ptr).map(str::to_string);
+    }
     // Startup Panic keeps each employee's salary again as the next one.
     let employee = ptr.strip_suffix("/_salary")?;
     (all()[i as usize].name == "Startup Panic" && employee.starts_with("/0/_companyProperties/_employees/")).then(|| format!("{employee}/_nextsalary"))
+}
+
+/// TerraTech repeats the money and the license levels on the first line of the save, which the
+/// load menu reads. Its levels are listed by the corporation's number; GSO is 1.
+fn terratech_header(ptr: &str) -> Option<&'static str> {
+    match ptr {
+        "/1/m_SaveDataJSON/ManPlayer/m_Money" => Some("/0/m_Money"),
+        "/1/m_SaveDataJSON/ManLicenses/m_FactionLicenseProgress/GSO/m_CurrentLevel" => Some("/0/m_CorpLicenceLevels/1"),
+        _ => None,
+    }
 }
 
 /// Ferocious keeps each weapon in hand twice: in its inventory slot, and as the player's own
@@ -1094,13 +1107,54 @@ fn xrebirth_accounts(root: &Value) -> Vec<String> {
 }
 
 /// Values the game on screen `i` keeps that follow from others: what to set after the value at
-/// `ptr` went from `before` to what `root` holds now.
-pub fn worked_out(i: u16, root: &Value, ptr: &str, before: &Value) -> Vec<(String, Value)> {
+/// `ptr` went from `before` to what `root` holds now. `file` is the save as it was opened.
+pub fn worked_out(i: u16, file: &Value, root: &Value, ptr: &str, before: &Value) -> Vec<(String, Value)> {
     match all()[i as usize].name {
         "Rad Rodgers" => rad_gems(root, ptr, before),
         "Schedule I: rank" => schedule1_rank(root, ptr, before),
+        "The Banner Saga" => banner_saga_people(file, root, ptr),
+        "Warhammer 40,000: Rogue Trader" => rogue_trader_profit(file, root, ptr),
         _ => vec![],
     }
+}
+
+/// Rogue Trader keeps the Profit Factor in force beside its base: the base and every modifier
+/// added up. A figure that didn't add up in the file stays as it is.
+fn rogue_trader_profit(file: &Value, root: &Value, ptr: &str) -> Vec<(String, Value)> {
+    const FACTOR: &str = "/player/ProfitFactor";
+    if ptr.strip_prefix(FACTOR) != Some("/InitialValue") {
+        return vec![];
+    }
+    let to = format!("{FACTOR}/Current");
+    let n = |v: &Value, p: &str| v.pointer(p).and_then(Value::as_f64);
+    let modifiers = file.pointer(&format!("{FACTOR}/ModifiersTotal")).and_then(Value::as_array);
+    let (Some(was), Some(now), Some(kept), Some(modifiers)) = (n(file, ptr), n(root, ptr), file.pointer(&to), modifiers) else { return vec![] };
+    let added: f64 = modifiers.iter().filter_map(|m| m.get("Value").and_then(Value::as_f64)).sum();
+    if kept.as_f64().is_none_or(|k| (k - was - added).abs() > 1e-3) {
+        return vec![];
+    }
+    vec![(to, if now == was { kept.clone() } else { Value::from(now + added) })]
+}
+
+/// The Banner Saga keeps each caravan's fighters and varl added up as `num_combatants`, and those
+/// two with the clansmen as `num_population`. The counts are kept as text. A total that didn't
+/// match its parts in the file stays as it is.
+fn banner_saga_people(file: &Value, root: &Value, ptr: &str) -> Vec<(String, Value)> {
+    let Some((vars, part)) = ptr.rsplit_once('/') else { return vec![] };
+    let int = |v: &Value| v.as_i64().or_else(|| v.as_str()?.parse().ok());
+    let totals: [(&str, &[&str]); 2] = [("num_combatants", &["num_fighters", "num_varl"]), ("num_population", &["num_fighters", "num_varl", "num_peasants"])];
+    let follow = |(total, parts): (&str, &[&str])| {
+        if !parts.contains(&part) {
+            return None;
+        }
+        let to = format!("{vars}/{total}");
+        let kept = file.pointer(&to)?;
+        // A caravan without clansmen has no count of them at all.
+        let sum = |v: &Value| parts.iter().filter_map(|p| v.pointer(&format!("{vars}/{p}")).and_then(int)).fold(0, i64::saturating_add);
+        let now = sum(root);
+        (int(kept) == Some(sum(file))).then(|| (to, if kept.is_string() { Value::from(now.to_string()) } else { Value::from(now) }))
+    };
+    totals.into_iter().filter_map(follow).collect()
 }
 
 /// Rad Rodgers keeps the gems of all levels added up too.
@@ -1114,9 +1168,9 @@ fn rad_gems(root: &Value, ptr: &str, before: &Value) -> Vec<(String, Value)> {
     }
 }
 
-/// The experience one tier of each rank takes in Schedule I, from Street Rat to Underlord. Every
-/// rank has five tiers.
-const SCHEDULE1_TIERS: [i64; 9] = [200, 400, 625, 825, 1025, 1250, 1450, 1675, 1875];
+/// The experience one tier of each rank takes in Schedule I, from Street Rat to Baron. Each of
+/// these ranks has five tiers.
+const SCHEDULE1_TIERS: [i64; 10] = [200, 400, 625, 825, 1025, 1250, 1450, 1675, 1875, 2075];
 
 /// What all the tiers before this one took.
 fn schedule1_before(rank: i64, tier: i64) -> Option<i64> {

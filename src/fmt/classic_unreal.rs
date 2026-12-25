@@ -20,8 +20,10 @@ enum Most {
     Is(i64),
     /// The number stands for the property when the save leaves it out.
     In(&'static str, i64),
+    /// The number, or what the save holds when that is higher.
+    OrHeld(i64),
 }
-use Most::{In, Is};
+use Most::{In, Is, OrHeld};
 
 struct Game {
     kind: &'static str,
@@ -183,8 +185,8 @@ const GAMES: [Game; 15] = [
             ("Ammo", "Rocket launcher", "LauncherAmmoInv", AMMO, In("MaxAmmo", 300)),
             ("Ammo", tx("Napalm launcher"), "NapalmAmmoInv", AMMO, In("MaxAmmo", 6)),
             ("Ammo", "Grenades", "GrenadeAmmoInv", AMMO, In("MaxAmmo", 50)),
-            ("Ammo", tx("Molotov cocktails"), "MolotovAmmoInv", AMMO, In("MaxAmmo", 14)),
-            ("Ammo", tx("Scissors"), "ScissorsAmmoInv", AMMO, In("MaxAmmo", 83)),
+            ("Ammo", tx("Molotov cocktails"), "MolotovAmmoInv", AMMO, In("MaxAmmo", 20)),
+            ("Ammo", tx("Scissors"), "ScissorsAmmoInv", AMMO, In("MaxAmmo", 144)),
             ("Ammo", tx("Gasoline"), "GasCanBulletAmmoInv", AMMO, In("MaxAmmo", 100)),
         ],
         owned: true,
@@ -219,10 +221,10 @@ const GAMES: [Game; 15] = [
             ("Ammo", tx("DC-17m anti-armor"), "DC17mAntiArmorAmmo", AMMO, Is(4)),
             ("Ammo", tx("Trandoshan shotgun"), "ShotgunAmmo", AMMO, Is(24)),
             ("Ammo", tx("Trandoshan submachine gun"), "SMGAmmo", AMMO, Is(160)),
-            ("Ammo", tx("Thermal detonators"), "ThermalDetonatorAmmo", AMMO, Is(4)),
-            ("Ammo", tx("Sonic detonators"), "SonicDetonatorAmmo", AMMO, Is(4)),
-            ("Ammo", tx("EC detonators"), "EMPGrenadeAmmo", AMMO, Is(4)),
-            ("Ammo", tx("Flash bangs"), "FlashBangAmmo", AMMO, Is(4)),
+            ("Ammo", tx("Thermal detonators"), "ThermalDetonatorAmmo", AMMO, Is(5)),
+            ("Ammo", tx("Sonic detonators"), "SonicDetonatorAmmo", AMMO, Is(5)),
+            ("Ammo", tx("EC detonators"), "EMPGrenadeAmmo", AMMO, Is(5)),
+            ("Ammo", tx("Flash bangs"), "FlashBangAmmo", AMMO, Is(5)),
         ],
         owned: true,
     },
@@ -266,9 +268,9 @@ const GAMES: [Game; 15] = [
         player: &["harry"],
         values: &[],
         carried: &[
-            ("Player", "Bertie Bott's Beans", "JellybeanCollection", "iNumItems", Is(3000)),
-            ("Player", "Pumpkin Pasties", "PumpkinPastyCollection", "iNumItems", Is(300)),
-            ("Player", "Cauldron Cakes", "CauldronCakeCollection", "iNumItems", Is(100)),
+            ("Player", "Bertie Bott's Beans", "JellybeanCollection", "iNumItems", OrHeld(3000)),
+            ("Player", "Pumpkin Pasties", "PumpkinPastyCollection", "iNumItems", OrHeld(300)),
+            ("Player", "Cauldron Cakes", "CauldronCakeCollection", "iNumItems", OrHeld(100)),
         ],
         owned: false,
     },
@@ -390,9 +392,11 @@ fn status_save(pkg: &Pkg, player: &[Prop], item: &str) -> Option<usize> {
 
 fn show(b: &mut Builder, d: &[u8], path: &[&str], props: &[Prop], name: &str, low: i64, most: Most) {
     let Some((p, kind)) = number(props, name) else { return };
+    let held = |name: &str| number(props, name).and_then(|(p, kind)| super::fields::read(d, p.at, kind, false)?.as_f64()).map(|v| v as i64);
     let most = match most {
         Is(most) => most,
-        In(name, or) => number(props, name).and_then(|(p, kind)| super::fields::read(d, p.at, kind, false)?.as_f64()).map_or(or, |v| v as i64),
+        In(name, or) => held(name).unwrap_or(or),
+        OrHeld(most) => held(name).map_or(most, |v| v.max(most)),
     };
     if !(1..=999_999).contains(&most) {
         return;
@@ -423,8 +427,18 @@ pub fn parse(file: &[u8]) -> Result<TreeDoc, String> {
     let title = all.clone().find(|i| class(*i) == "LevelInfo").and_then(|i| pkg.props(i)).and_then(|p| pkg.string(get(&p, "Title")?));
     b.info(&["Save", "Level"], title.filter(|t| !t.is_empty()).map_or_else(|| "-".into(), |t| if t.contains(' ') { t } else { crate::fmt::uprops::spaced(&t) }));
     let own = pkg.props(player).ok_or("The player in this save can't be read.")?;
+    // The Philosopher's Stone sets Gryffindor's points to Harry's at every award, so while the
+    // two agree they are one value.
+    let points = |name| number(&own, name).and_then(|(p, kind)| Some((p.at, super::fields::read(d, p.at, kind, false)?)));
+    let harry = points("numHousePointsHarry").filter(|h| points("numHousePointsGryffindor").is_some_and(|g| g.1 == h.1));
     for (label, name, low, most) in game.values {
+        if harry.is_some() && *name == "numHousePointsHarry" {
+            continue;
+        }
         show(&mut b, d, &["Player", label], &own, name, *low, *most);
+        if let Some((at, _)) = harry.as_ref().filter(|_| *name == "numHousePointsGryffindor") {
+            b.mirror(&["Player", label], *at);
+        }
     }
     let mut found = vec![None; game.carried.len()];
     for i in all {
@@ -496,6 +510,31 @@ mod tests {
         assert!(parse(&d[..d.len() - 5]).is_err());
     }
 
+    /// The game's own maximum stands in when the save leaves `MaxAmmo` out.
+    #[test]
+    fn postal_2_ammo_goes_up_to_the_games_maximum() {
+        for (item, label, most) in [("ScissorsAmmoInv", "/Ammo/Scissors", 144), ("MolotovAmmoInv", "/Ammo/Molotov cocktails", 20)] {
+            let mut doc = parse(&save(118, "PostalDude", item, AMMO)).unwrap();
+            assert!(doc.set(label, (most + 1).into()).is_err());
+            doc.set(label, most.into()).unwrap();
+        }
+    }
+
+    #[test]
+    fn azkaban_counts_go_up_to_the_limit_or_what_the_save_holds() {
+        let count = "/Player/Pumpkin Pasties";
+        let mut doc = parse(&save(120, "harry", "PumpkinPastyCollection", "iNumItems")).unwrap();
+        assert!(doc.set(count, 301.into()).is_err());
+        doc.set(count, 300.into()).unwrap();
+        let mut d = doc.to_bytes().unwrap();
+        let at = d.windows(4).rposition(|w| w == 300i32.to_le_bytes()).unwrap();
+        d[at..at + 4].copy_from_slice(&387i32.to_le_bytes());
+        let mut doc = parse(&d).unwrap();
+        assert!(doc.set(count, 388.into()).is_err());
+        doc.set(count, 300.into()).unwrap();
+        doc.set(count, 387.into()).unwrap();
+    }
+
     #[test]
     fn the_status_list_takes_the_count_too() {
         // The player holds one entry of its own list: the two classes, then limit, count, most.
@@ -531,6 +570,33 @@ mod tests {
         let mut doc = parse(&d).unwrap();
         doc.set("/Player/Bertie Bott's Beans", 99.into()).unwrap();
         assert_eq!(doc.to_bytes().unwrap()[copy..copy + 4], 99i32.to_le_bytes());
+    }
+
+    #[test]
+    fn gryffindor_takes_harrys_points_along() {
+        let names = ["None", "Harry", "numHousePointsHarry", "numHousePointsGryffindor"];
+        let mut d = MAGIC.to_le_bytes().to_vec();
+        d.extend(79u16.to_le_bytes());
+        d.resize(HEADER, 0);
+        for n in names {
+            d.push(n.len() as u8 + 1);
+            d.extend(n.bytes().chain([0, 0, 0, 0, 0]));
+        }
+        let imports = d.len();
+        d.extend([0, 0, 0, 0, 0, 0, 1]);
+        let object = d.len();
+        d.extend([2, 0x22, 50, 0, 0, 0, 3, 0x22, 50, 0, 0, 0, 0]);
+        let exports = d.len();
+        d.extend([0x81, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 13]);
+        d.extend([0x40 | (object & 0x3f) as u8, (object >> 6) as u8]);
+        for (i, v) in [names.len(), HEADER, 1, exports, 1, imports].into_iter().enumerate() {
+            d[12 + 4 * i..16 + 4 * i].copy_from_slice(&(v as u32).to_le_bytes());
+        }
+        let mut doc = parse(&d).unwrap();
+        assert!(doc.view.pointer("/Player/Points Harry earned").is_none());
+        doc.set("/Player/Gryffindor", 120.into()).unwrap();
+        let new = doc.to_bytes().unwrap();
+        assert_eq!((&new[object + 2..object + 6], &new[object + 8..object + 12]), (&120i32.to_le_bytes()[..], &120i32.to_le_bytes()[..]));
     }
 
     #[test]

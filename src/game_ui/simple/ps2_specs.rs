@@ -52,7 +52,7 @@ pub const BOUNCER: Spec = Spec {
                 ("Power Up", "/Power Up"),
                 ("Defence Up", "/Defence Up"),
                 ("Rank", "/Rank"),
-                ("Soulder Uppercut", "/Soulder Uppercut"),
+                ("Shoulder Uppercut", "/Shoulder Uppercut"),
                 ("Hammer Typhoon", "/Hammer Typhoon"),
                 ("Lift Up Slam", "/Lift Up Slam"),
                 ("Power Bridge", "/Power Bridge"),

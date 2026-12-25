@@ -116,7 +116,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     b.ranged(&["Protagonist", "Level"], me + 6, Kind::U8, 1, 99);
     b.ranged(&["Protagonist", "Experience"], me + 60, Kind::U32, 0, MAX_EXP);
     health(&mut b, &["Protagonist"], me);
-    for (i, s) in ["Knowledge", "Courage", "Diligence", "Understanding", "Expression"].iter().enumerate() {
+    for (i, s) in ["Courage", "Knowledge", "Diligence", "Understanding", "Expression"].iter().enumerate() {
         b.ranged(&["Social stats", s], me + 48 + 2 * i, Kind::U16, 0, 999);
     }
     for (n, who) in (1..).zip(PARTY) {

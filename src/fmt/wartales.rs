@@ -659,7 +659,7 @@ fn view(original: &[u8], d: &[u8]) -> Option<TreeDoc> {
         whole(&mut b, &["Party", &who, "Level"], progress.get("level"), 1, MAX_LEVEL);
         whole(&mut b, &["Party", &who, "Experience"], progress.get("xp"), 0, MOST);
         whole(&mut b, &["Party", &who, "Attribute points"], unit.get("aptitudePoints"), 0, MOST);
-        whole(&mut b, &["Party", &who, "Wage"], unit.get("baseSalary"), 0, MOST);
+        whole(&mut b, &["Party", &who, "Base wage"], unit.get("baseSalary"), 0, MOST);
         for (id, name) in STATS {
             // Points put in by hand; what the class brings is marked "base".
             let mut own = unit.get("upgrades").list().iter().filter(|u| u.get("a").text() == Some(id));

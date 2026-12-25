@@ -75,7 +75,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let text = String::from_utf8_lossy(raw);
     t.show(&["Hayden", "Weapon upgrades to fit"], lines(&text, "WeaponUpgrades"));
     t.show(&["Hayden", "Weapon upgrades found"], lines(&text, "FoundUpgrades"));
-    let carried = text.split("\n}\n").next().unwrap_or_default();
+    // A fitted weapon's upgrades close with a `}` at the start of a line, so the list
+    // of weapons ends only where the ammo starts.
+    let carried = text.split("\nAmmo={").next().unwrap_or_default();
     let names: Vec<String> = carried
         .lines()
         .filter_map(|l| l.trim().strip_prefix("Name=/Weapons/"))
@@ -113,6 +115,9 @@ mod tests {
         t.set("/Ammunition/Rifle rounds", 800.into()).unwrap();
         assert!(t.set("/Ammunition/Grenades", 5.into()).is_err());
         assert_eq!(t.to_bytes().unwrap(), save(&with.replace("8400", "100000").replace(" 80,", " 800,")));
+
+        let fitted = with.replace("RazorDiscWeapon\n", "RazorDiscWeapon\n        Properties=\"Upgrades={\n    WU_DOUBLER\n}\n\"\n    },\n    {\n        Name=/Weapons/TrooperAssaultRifle/BMTar\n");
+        assert_eq!(parse(&save(&fitted)).unwrap().view["Hayden"]["Weapons"], "Glaive, Assault rifle");
 
         let without = &with[11..];
         let mut t = parse(&save(without)).unwrap();

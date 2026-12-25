@@ -147,7 +147,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             k += 1;
         }
         b.ranged(&["Inventory", &key, "Amount"], off, Kind::I32, 0, i64::from(i32::MAX)).ok_or("the inventory is cut short")?;
-        b.info(&["Inventory", &key, "Max amount"], if max == i32::MAX { -1 } else { max as i64 });
+        // Bags and pouches found later add to the item's own limit (field 04).
+        let bonus = i32_at(&l.inner, off + 16).unwrap_or(0);
+        b.info(&["Inventory", &key, "Max amount"], if max == i32::MAX { -1 } else { i64::from(max) + i64::from(bonus) });
         b.info(&["Inventory", &key, "Item id"], id);
     }
     if bag(&l.inner).is_some() && outer_length(&l).is_some() {
@@ -421,6 +423,15 @@ pub mod tests {
         body.extend_from_slice(b64.as_bytes());
         body.extend_from_slice(b"\xC3\xC4\xFF\xFF\x0EForestMain_v08");
         STANDARD.encode(stream(&["LevelSerializer+SaveEntry"], &["When"], &body)).into_bytes()
+    }
+
+    #[test]
+    fn the_limit_counts_the_bonus() {
+        let mut inner = split(&sample()).unwrap().inner;
+        let (_, off, ..) = records(&inner)[1];
+        inner[off + 16] = 10;
+        let doc = parse(&put_back(&sample(), &inner)).unwrap();
+        assert_eq!(doc.view["Inventory"]["Stick"]["Max amount"], 20);
     }
 
     #[test]

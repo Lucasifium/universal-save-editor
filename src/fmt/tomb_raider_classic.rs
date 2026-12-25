@@ -172,7 +172,8 @@ const LATE: [Late; 2] = [
             (tx("HK ammo"), 0x1a4),
             (tx("Grappling gun ammo"), 0x1a6),
         ],
-        secrets: (0x1c3, 36),
+        // The game's total, which the statistics show; the level's own count is at 0x1c3.
+        secrets: (0x1d7, 36),
     },
 ];
 
@@ -482,6 +483,9 @@ mod tests {
         assert_eq!(doc.view["Ammo"]["Shotgun wideshot ammo"], 6);
         doc.set("/Ammo/Shotgun normal ammo", 10.into()).unwrap();
         assert_eq!(le16(&doc.to_bytes().unwrap(), 0x1a0), 60);
+        doc.set("/Lara/Secrets found", 12.into()).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert_eq!((out[0x1c3], out[0x1d7]), (0, 12));
     }
 
     #[test]

@@ -24,8 +24,9 @@ const AMMO: [(&str, &str, i64); 4] = [("Shells", "ammo_shells", 100), ("Nails", 
 
 const CLASSES: [&str; 5] = ["Paladin", "Crusader", "Necromancer", "Assassin", "Demoness"];
 const CRUSADER: usize = 2;
-/// How many of one artifact anybody carries. A Crusader takes more flasks and glyphs.
-const ARTIFACTS_MOST: i64 = 15;
+/// How many of one artifact anybody carries: one found lying about stops at 15, but a dropped
+/// bag fills up to 25. A Crusader takes more flasks and glyphs.
+const ARTIFACTS_MOST: i64 = 25;
 const ARTIFACTS: [(&str, &str); 11] = [
     ("Torch", "cnt_torch"),
     ("Krater of Might", "cnt_mana_boost"),
@@ -85,7 +86,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             t.show(&["Hero", shown], number(name).unwrap_or_default() as i64);
         }
         let more = |n| if class == CRUSADER { n } else { ARTIFACTS_MOST };
-        for (shown, name, most) in [("Quartz Flask", "cnt_h_boost", more(30)), ("Mystic Urn", "cnt_sh_boost", 5), ("Glyph of the Ancients", "cnt_glyph", more(50))] {
+        for (shown, name, most) in [("Quartz Flask", "cnt_h_boost", more(30)), ("Mystic Urn", "cnt_sh_boost", ARTIFACTS_MOST), ("Glyph of the Ancients", "cnt_glyph", more(50))] {
             set(&mut t, &["Artifacts", shown], name, most);
         }
         for (shown, name) in ARTIFACTS {
@@ -100,6 +101,19 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     for (shown, name, most) in AMMO {
         set(&mut t, &["Ammo", shown], name, most);
+    }
+    // The status bar's big number is a copy of the ammunition of the weapon in hand.
+    let in_hand = match number("weapon").map(|n| n as u32) {
+        Some(1 | 2) => Some(AMMO[0]),
+        Some(4 | 8) => Some(AMMO[1]),
+        Some(16 | 32) => Some(AMMO[2]),
+        Some(64) => Some(AMMO[3]),
+        _ => None,
+    };
+    if let (Some((shown, name, _)), Some(at)) = (in_hand, get("currentammo")) {
+        if number("currentammo") == Some(number(name).unwrap_or_default()) {
+            t.also(&["Ammo", shown], at);
+        }
     }
     for (shown, bit) in WEAPONS {
         t.bit(&["Weapons", shown, "Owned"], get("items"), bit, PLACES);
@@ -135,6 +149,19 @@ mod tests {
     }
 
     #[test]
+    fn ammo_of_the_weapon_in_hand_is_written_twice() {
+        let d = format!("{HEAD}\"health\" \"100.000000\"\r\n\"weapon\" \"4.000000\"\r\n\"currentammo\" \"30.000000\"\r\n\"ammo_shells\" \"30.000000\"\r\n\"ammo_nails\" \"30.000000\"\r\n}}\r\n");
+        let mut doc = parse(d.as_bytes()).unwrap();
+        doc.set("/Ammo/Shells", 40.into()).unwrap();
+        doc.set("/Ammo/Nails", 90.into()).unwrap();
+        let want = d
+            .replace("\"currentammo\" \"30.", "\"currentammo\" \"90.")
+            .replace("\"ammo_shells\" \"30.", "\"ammo_shells\" \"40.")
+            .replace("\"ammo_nails\" \"30.", "\"ammo_nails\" \"90.");
+        assert_eq!(String::from_utf8(doc.to_bytes().unwrap()).unwrap(), want);
+    }
+
+    #[test]
     fn hexen_mana_stays_under_its_own_limit() {
         let d = format!("{HEAD}\"playerclass\" \"3.000000\"\r\n\"level\" \"4.000000\"\r\n\"health\" \"51.250000\"\r\n\"max_health\" \"80.000000\"\r\n\"max_mana\" \"120.000000\"\r\n\"bluemana\" \"9.000000\"\r\n}}\r\n");
         let mut doc = parse(d.as_bytes()).unwrap();
@@ -142,6 +169,7 @@ mod tests {
         assert_eq!(doc.to_bytes().unwrap(), d.as_bytes());
         assert_eq!(doc.view.pointer("/Hero/Class").unwrap(), "Necromancer");
         assert!(doc.set("/Hero/Blue mana", 121.into()).is_err());
+        assert!(doc.set("/Artifacts/Tome of Power", 26.into()).is_err());
         doc.set("/Hero/Blue mana", 120.into()).unwrap();
         doc.set("/Artifacts/Tome of Power", 15.into()).unwrap();
         doc.set("/Artifacts/Torch", 3.into()).unwrap();

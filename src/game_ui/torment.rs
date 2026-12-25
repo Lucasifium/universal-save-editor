@@ -43,6 +43,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
                 rows.extend(more.map(|(k, w)| (k.to_string(), join(&base, k), w)));
                 cx.value_grid(ui, "pst_char", &rows);
                 ui.weak(tr("Levels don't follow experience by themselves: set both."));
+                ui.weak(tr("The game adds a Constitution bonus on top of the stored hit points, so the current number can be below 0."));
                 if t == 0 {
                     ui.weak(tr("The Nameless One's alignment follows the game's hidden Good and Law ratings: the game sets it again the next time a deed moves one of them."));
                 }

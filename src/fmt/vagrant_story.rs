@@ -34,7 +34,8 @@ const GRIMOIRES: std::ops::Range<usize> = 0x182..0x1C9;
 
 const ENEMY_TYPES: [&str; 6] = ["Human", "Beast", "Undead", "Phantom", "Dragon", "Evil"];
 const AFFINITIES: [&str; 7] = ["Physical", "Air", "Fire", "Earth", "Water", "Light", "Dark"];
-const WEAPON_KINDS: [&str; 10] = ["Daggers", "Swords", "Great swords", "Axes and maces", "Great axes", "Staves", "Heavy maces", "Polearms", "Crossbows", "Bare hands"];
+/// In the order of the save: a weapon's category (1 for daggers to 10 for bare hands) modulo 10.
+const WEAPON_KINDS: [&str; 10] = ["Bare hands", "Daggers", "Swords", "Great swords", "Axes and maces", "Great axes", "Staves", "Heavy maces", "Polearms", "Crossbows"];
 const MATERIALS: [&str; 8] = ["", "Wood", "Leather", "Bronze", "Iron", "Hagane", "Silver", "Damascus"];
 
 /// Every blade, grip, shield, piece of armor, accessory, gem and item by its number.
@@ -282,6 +283,16 @@ mod tests {
         assert_eq!((u16_at(&p, 0x198), u16_at(&p, PERSON + 4)), (300, 300));
         assert_eq!(p[BLADES + 0x2C + 0x26], 0x9C);
         assert_eq!(u16_at(&p, ITEMS), 0x14E);
+    }
+
+    #[test]
+    fn kills_start_with_bare_hands() {
+        let mut doc = parse(&synthetic()).unwrap();
+        doc.set("/Kills/Bare hands", 7.into()).unwrap();
+        doc.set("/Kills/Daggers", 8.into()).unwrap();
+        doc.set("/Kills/Crossbows", 9.into()).unwrap();
+        let p = plain(&doc.to_bytes().unwrap()).unwrap();
+        assert_eq!((u16_at(&p, KILLS), u16_at(&p, KILLS + 2), u16_at(&p, KILLS + 18)), (7, 8, 9));
     }
 
     #[test]

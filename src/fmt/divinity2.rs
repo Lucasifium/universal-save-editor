@@ -53,6 +53,7 @@ fn find(d: &[u8], from: usize, within: usize, what: &[u8]) -> Option<usize> {
 }
 
 struct Hero {
+    dragon: bool,
     points: usize,
     stats: usize,
 }
@@ -60,7 +61,7 @@ struct Hero {
 /// The hero's points, and the table of stats: number, value, most and least.
 fn hero(d: &[u8]) -> Option<Hero> {
     // The record names what it is and, right after, whose template it uses.
-    let start = [PLAYER, DRAGON].iter().find_map(|n| memchr::memmem::find(d, &[n, PLAYER].concat()))?;
+    let (start, dragon) = [(PLAYER, false), (DRAGON, true)].iter().find_map(|(n, dragon)| Some((memchr::memmem::find(d, &[n, PLAYER].concat())?, *dragon)))?;
     let mut at = start;
     // The skills follow the hero's name: 0, 70, their count, then 20 bytes each.
     let skills = loop {
@@ -73,7 +74,7 @@ fn hero(d: &[u8]) -> Option<Hero> {
     };
     let points = skills + 8 + size_at(d, skills + 4).filter(|n| *n < 10_000)? * 4;
     let stats = find(d, points, 0x2000, &[PLAYER, &(STATS as u32).to_le_bytes()].concat())? + PLAYER.len() + 4;
-    ((0..STATS).all(|i| size_at(d, stats + 16 * i) == Some(i)) && size_at(d, stats + 16 * STATS)? <= 200).then_some(Hero { points, stats })
+    ((0..STATS).all(|i| size_at(d, stats + 16 * i) == Some(i)) && size_at(d, stats + 16 * STATS)? <= 200).then_some(Hero { dragon, points, stats })
 }
 
 pub fn looks(d: &[u8]) -> bool {
@@ -98,8 +99,11 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     ] {
         b.ranged(&["Hero", name], h.points + at, Kind::U32, 0, most);
     }
-    for (i, name) in ATTRIBUTES.iter().enumerate() {
-        b.ranged(&["Attributes", name], h.stats + 16 * (i + 1) + 4, Kind::F32Int, 1, 100);
+    // In dragon form the table is the dragon's, not the hero's.
+    if !h.dragon {
+        for (i, name) in ATTRIBUTES.iter().enumerate() {
+            b.ranged(&["Attributes", name], h.stats + 16 * (i + 1) + 4, Kind::F32Int, 1, 100);
+        }
     }
     Ok(b.finish("Divinity II save", Checksum::None))
 }
@@ -150,10 +154,14 @@ mod tests {
             assert_eq!(doc.view["Hero"]["Experience"], 1500);
             assert_eq!(doc.view["Hero"]["Experience debt"], 33);
             assert_eq!(doc.view["Hero"]["Unspent dragon skill points"], 1);
-            assert_eq!(doc.view["Attributes"]["Vitality"], 11);
             doc.set("/Hero/Gold", 50_000.into()).unwrap();
-            doc.set("/Attributes/Intelligence", 90.into()).unwrap();
-            assert!(doc.set("/Attributes/Spirit", 101.into()).is_err());
+            if name == PLAYER {
+                assert_eq!(doc.view["Attributes"]["Vitality"], 11);
+                doc.set("/Attributes/Intelligence", 90.into()).unwrap();
+                assert!(doc.set("/Attributes/Spirit", 101.into()).is_err());
+            } else {
+                assert!(doc.view.get("Attributes").is_none());
+            }
             let out = doc.to_bytes().unwrap();
             assert!(looks(&out));
             assert_eq!(size_at(&out, 4), Some(checksum(&out[12..]) as usize));

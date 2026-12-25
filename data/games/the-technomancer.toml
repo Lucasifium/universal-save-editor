@@ -14,7 +14,6 @@ title = "Hero"
 rows = [
     ["Serum", "/Party/Serum"],
     ["Experience", "/Player/Experience"],
-    ["Skill points spent", "/Player/Skill points spent"],
     ["Area", "/Party/Area"],
     ["Play time", "/Party/Play time"],
 ]
@@ -22,7 +21,7 @@ rows = [
 [[tables]]
 title = "Companions"
 path = "/Companions"
-cols = [["Experience", "/Experience"], ["Skill points spent", "/Skill points spent"]]
+cols = [["Experience", "/Experience"]]
 
 [[lists]]
 title = "Supplies"

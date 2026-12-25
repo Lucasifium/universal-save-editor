@@ -1,6 +1,6 @@
 //! Gran Turismo 2 for the PlayStation: four 8 KiB blocks. The sixty licence tests are records
 //! of 0xA4 bytes from 0x1618 on, ten for each class, with the medal in the second byte. The
-//! credits are at 0x7E88, and the word at 0x7E9C is the CRC-32 of everything before it.
+//! classes come in the order S, IA, IB, IC, A, B. The credits are at 0x7E88, and the word at 0x7E9C is the CRC-32 of everything before it.
 //!
 //! The places come from the published cheat list (almarsguides.com) and were worked out from
 //! public saves.
@@ -16,6 +16,7 @@ const TESTS: usize = 0x1618;
 const TEST: usize = 0xA4;
 const CREDITS: usize = 0x7E88;
 const CRC: usize = 0x7E9C;
+/// In the order shown; the save keeps them the other way round.
 const CLASSES: [&str; 6] = ["B", "A", "IC", "IB", "IA", "S"];
 
 fn sum(d: &[u8]) -> [u8; 4] {
@@ -36,7 +37,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let medals = opts(&[("-", 0), (crate::i18n::tx("Below bronze"), 1), ("Bronze", 2), ("Silver", 3), ("Gold", 4)]);
     for test in 0..10 {
         for (i, class) in CLASSES.iter().enumerate() {
-            b.pick(&["Licenses", &format!("Test {}", test + 1), class], TESTS + (i * 10 + test) * TEST + 1, Kind::U8, &medals);
+            b.pick(&["Licenses", &format!("Test {}", test + 1), class], TESTS + ((CLASSES.len() - 1 - i) * 10 + test) * TEST + 1, Kind::U8, &medals);
         }
     }
     Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the emulator first.")))
@@ -62,12 +63,13 @@ mod tests {
         fix(&mut d);
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
-        assert_eq!(doc.view.pointer("/Licenses/Test 1/B").unwrap(), "Gold");
+        assert_eq!(doc.view.pointer("/Licenses/Test 1/S").unwrap(), "Gold");
         doc.set("/General/Credits", 5_000_000.into()).unwrap();
         doc.set("/Licenses/Test 10/S", "Silver".into()).unwrap();
         let out = doc.to_bytes().unwrap();
         assert!(doc.agrees_with(&parse(&out).unwrap()));
-        assert_eq!(out[TESTS + 59 * TEST + 1], 3);
+        // The S class comes first in the save, so its tenth test is the tenth record.
+        assert_eq!(out[TESTS + 9 * TEST + 1], 3);
         let mut bad = out;
         bad[0x700] ^= 1;
         assert!(!looks_like(&bad));

@@ -45,7 +45,7 @@ fn p4g_party(ui: &mut Ui, cx: &mut GameCtx) {
 
 fn p4g_bonds(ui: &mut Ui, cx: &mut GameCtx) {
     panel(ui, "Social stats", |ui| {
-        let rows: Vec<(String, String)> = ["Knowledge", "Courage", "Diligence", "Understanding", "Expression"].iter().map(|s| (s.to_string(), join("/Social stats", s))).collect();
+        let rows: Vec<(String, String)> = ["Courage", "Knowledge", "Diligence", "Understanding", "Expression"].iter().map(|s| (s.to_string(), join("/Social stats", s))).collect();
         value_rows(ui, cx, "p4g_soc", &rows);
         ui.weak(tr("Points in each social stat; the game works out the rank from them (0 to 999)."));
     });

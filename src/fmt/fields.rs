@@ -430,9 +430,13 @@ fn writes(l: &Leaf, v: &Value) -> Result<Vec<(usize, Vec<u8>)>, String> {
             out.push((at, if l.big_endian { n.to_be_bytes() } else { n.to_le_bytes() }.to_vec()));
             continue;
         }
-        let n = v.as_i64().ok_or("This value must be a whole number")?.checked_sub(less).ok_or("This value is out of range")?;
         let copy = Leaf { at, range: None, also: vec![], also_as: vec![], also_less: vec![], bits: None, ..l.clone() };
-        out.push((at, encode(&copy, &Value::from(n))?));
+        let n = if l.kind == Kind::F32 {
+            Value::from(v.as_f64().ok_or("This value must be a number")? - less as f64)
+        } else {
+            Value::from(v.as_i64().ok_or("This value must be a whole number")?.checked_sub(less).ok_or("This value is out of range")?)
+        };
+        out.push((at, encode(&copy, &n)?));
     }
     Ok(out)
 }

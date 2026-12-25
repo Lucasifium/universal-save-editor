@@ -20,6 +20,8 @@ const STRIDE: usize = 0x120;
 const MONEY: usize = 0x12EC;
 const NAMES: [&str; 6] = ["Hero", "Kiefer", "Maribel", "Gabo", "Aira", "Melvin"];
 const MOST: i64 = 9_999_999;
+/// A character at level 99 can have more than `MOST` experience.
+const MOST_EXPERIENCE: i64 = 99_999_999;
 
 /// Where byte `o` of the save lies in the file.
 const fn place(o: usize) -> usize {
@@ -59,7 +61,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             continue;
         }
         b.ranged(&["Characters", who, "Level"], at(0x1C), Kind::U32, 1, 99);
-        b.ranged(&["Characters", who, "Experience"], at(0x20), Kind::U32, 0, MOST);
+        b.ranged(&["Characters", who, "Experience"], at(0x20), Kind::U32, 0, MOST_EXPERIENCE);
         // Three values of ten bits share each word. The maximums and the stats are kept without
         // what the class adds, so the HP of a character at full health can be above the maximum here.
         for (table, name, word, n) in [
@@ -114,6 +116,7 @@ mod tests {
         doc.set("/Characters/Hero/Max HP", 999.into()).unwrap();
         doc.set("/Stats/Maribel/Style", 50.into()).unwrap();
         doc.set("/General/Casino coins", 5000.into()).unwrap();
+        doc.set("/Characters/Hero/Experience", 11_405_859.into()).unwrap();
         let out = doc.to_bytes().unwrap();
         assert!(doc.agrees_with(&parse(&out).unwrap()));
         assert_eq!(out[place(MONEY + 8)..place(MONEY + 8) + 2], 5000u16.to_le_bytes());

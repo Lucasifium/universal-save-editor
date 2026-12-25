@@ -334,7 +334,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.info(&[f, "Save count"], s.count);
         let secs = le32(d, base + 0x244) / 60;
         b.info(&[f, "Play time"], format!("{}:{:02}:{:02}", secs / 3600, secs / 60 % 60, secs % 60));
-        b.ranged(&[f, "Coins"], base + 0x250, Kind::U32, 0, 99_999_999);
+        // The game holds the purse to 999,999 whenever money changes.
+        b.ranged(&[f, "Coins"], base + 0x250, Kind::U32, 0, 999_999);
         // The file-select screen shows copies from the start of the block.
         b.mirror(&[f, "Coins"], base + 0x14);
         if g == Game::GoldenSun {
@@ -541,6 +542,7 @@ mod tests {
         assert!(!doc.editable.contains_key("/File 1/Party/Isaac/Items/Slot 01/Item"));
         assert!(doc.set("/File 1/Party/Isaac/Items/Slot 02/Item", Value::from("Long Sword")).is_err());
         assert!(doc.set("/File 1/Party/Isaac/HP", Value::from(151)).is_err());
+        assert!(doc.set("/File 1/Coins", Value::from(1_000_000)).is_err());
         doc.set("/File 1/Coins", Value::from(1235)).unwrap();
         doc.set("/File 1/Party/Isaac/Base stats/Attack", Value::from(60)).unwrap();
         doc.set("/File 1/Party/Isaac/Items/Slot 02/Quantity", Value::from(30)).unwrap();
@@ -638,7 +640,7 @@ mod tests {
             let s = slots[0];
             let f = format!("/File {}", s.file + 1);
             let coins = doc.view.pointer(&format!("{f}/Coins")).and_then(Value::as_u64).unwrap();
-            let new_coins = if coins >= 99_999_999 { coins - 1 } else { coins + 1 };
+            let new_coins = if coins >= 999_999 { coins - 1 } else { coins + 1 };
             doc.set(&format!("{f}/Coins"), Value::from(new_coins)).unwrap();
             let party: Vec<String> = doc.view.pointer(&format!("{f}/Party")).and_then(Value::as_object).map(|m| m.keys().cloned().collect()).unwrap_or_default();
             let who = &party[0];

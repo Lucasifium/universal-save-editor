@@ -86,7 +86,7 @@ const SKILLS: [(usize, &str); 24] = [
 ];
 /// Native's sixteen companions, troops 194 to 209 (named only when those troops look like them).
 const COMPANIONS: [&str; 16] = [
-    "Borcha", "Marnid", "Ymira", "Rolf", "Baheshtur", "Firentis", "Deshavi", "Matheld", "Alayen", "Bunduk", "Katrina", "Lezalit", "Artimenner", "Jeremus", "Nizar", "Klethi",
+    "Borcha", "Marnid", "Ymira", "Rolf", "Baheshtur", "Firentis", "Deshavi", "Matheld", "Alayen", "Bunduk", "Katrin", "Jeremus", "Nizar", "Lezalit", "Artimenner", "Klethi",
 ];
 const FIRST_COMPANION: usize = 194;
 /// Where the same sixteen are in the first game.
@@ -925,6 +925,11 @@ pub(crate) mod tests {
             other.set("/Player/Skills/Trade", json!(9)).unwrap();
             assert!(!crate::formats::verified(&tree(other), &tree(doc)), "{n}");
         }
+    }
+
+    #[test]
+    fn companions_follow_the_troop_list() {
+        assert_eq!(COMPANIONS[..], TROOPS[FIRST_COMPANION..FIRST_COMPANION + 16]);
     }
 
     #[test]

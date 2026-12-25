@@ -19,7 +19,7 @@ pub const HOSPITAL: &str = "Two Point Hospital level";
 pub const CAMPUS: &str = "Two Point Campus save";
 /// Where Hospital's heads keep the value a file is about: a level's balance, a career's Kudosh.
 const LEVEL_BALANCE: usize = 5;
-const CAREER_KUDOSH: usize = 3;
+const CAREER_KUDOSH: usize = 4;
 /// The game counts money in whole numbers of 32 bits. This leaves room to earn more.
 const MOST_MONEY: i64 = 2_000_000_000;
 const MOST_SALARY: i64 = 1_000_000;
@@ -178,8 +178,9 @@ impl Open<'_> {
 }
 
 /// The names a level's screen needs. Everything else is passed over.
-const KEPT: [&str; 10] = [
+const KEPT: [&str; 11] = [
     "$ref",
+    "Active",
     "Rank",
     "_balance",
     "_loanAmount",
@@ -335,6 +336,10 @@ fn read(d: &[u8]) -> Option<TreeDoc> {
             add("Happiness", o.inner("Happiness", "_value"), number(o.inner("Happiness", "_max")));
             staff.push(Value::from(row));
         } else if let (Some(left), Some(amount)) = (o.get("_outstandingBalance"), number(o.get("_loanAmount"))) {
+            // A loan that isn't running keeps its old balance, which is no longer collected.
+            if o.get("Active").is_some_and(|r| &text[r] == "false") {
+                return;
+            }
             let at = format!("/Loans/{}", loans.len());
             if let Some(v) = put(format!("{at}/Left to pay"), left, amount as i64) {
                 loans.push(json!({"Loan": format!("Loan of {amount}"), "Left to pay": v}));
@@ -379,7 +384,7 @@ mod tests {
             )
         };
         let mut s = format!(
-            r#"{{"Level":{{"_financeManager":{{"_balance":530588,"$type":"TH20.X"}},"_offers":[{{"_loanAmount":50000,"_outstandingBalance":5}}],"_staff":[{},{}],"Deep":"#,
+            r#"{{"Level":{{"_financeManager":{{"_balance":530588,"$type":"TH20.X"}},"_offers":[{{"Active":false,"_loanAmount":100000,"_outstandingBalance":29773}},{{"Active":true,"_loanAmount":50000,"_outstandingBalance":5}}],"_staff":[{},{}],"Deep":"#,
             person("-1220828955", "null"),
             person("-410667657", "\"Joy\"")
         );
@@ -396,6 +401,7 @@ mod tests {
         let mut t = parse(&body).unwrap();
         assert_eq!(t.view["Staff"][1]["Name"], "Nurse 1 (Joy)");
         assert_eq!(t.view["Loans"][0]["Loan"], "Loan of 50000");
+        assert_eq!(t.view["Loans"].as_array().unwrap().len(), 1);
         t.set("/Balance", json!(1_000_000)).unwrap();
         t.set("/Staff/0/XP", json!(600.0)).unwrap();
         t.set("/Staff/1/Rank", json!(4)).unwrap();
@@ -437,6 +443,12 @@ mod tests {
         let new = pack(&old, &String::from_utf8(body).unwrap().replace("530588", "77").into_bytes()).unwrap();
         assert_eq!(head_of(&new)[5], M::from(77));
         assert!(open(&new).unwrap().windows(13).any(|w| w == br#""_balance":77"#));
+
+        // A career's head has the stars before the Kudosh.
+        let head = M::Array(vec![1.into(), "1".into(), "Uni".into(), 21.into(), 3465.into(), M::Nil, M::Nil, false.into()]);
+        let old = file(b"tphm", &head, br#"{"Metagame":{"_totalSilver":3465}}"#, 0);
+        let new = pack(&old, br#"{"Metagame":{"_totalSilver":99}}"#).unwrap();
+        assert_eq!((&head_of(&new)[3], &head_of(&new)[4]), (&M::from(21), &M::from(99)));
 
         let map = |n: i64| M::Map(vec![("Balance".into(), n.into()), ("Name".into(), "Uni".into())]);
         let bytes = |v: &M| {

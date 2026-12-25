@@ -19,17 +19,18 @@ rows = [
     ["Age", "/Character/Age"],
     ["Child age", "/Character/Child age"],
     ["Class", "/Character/Class"],
+    ["Spell", "/Character/Spell"],
     ["Special item", "/Character/Special item"],
     ["Trait 1", "/Character/Trait 1"],
     ["Trait 2", "/Character/Trait 2"],
 ]
 
 [[sections]]
-title = "Spells"
+title = "Archmage spells"
 rows = [
-    ["Spell 1", "/Spells/Spell 1"],
-    ["Spell 2", "/Spells/Spell 2"],
-    ["Spell 3", "/Spells/Spell 3"],
+    ["Spell 1", "/Archmage spells/Spell 1"],
+    ["Spell 2", "/Archmage spells/Spell 2"],
+    ["Spell 3", "/Archmage spells/Spell 3"],
 ]
 
 [[sections]]

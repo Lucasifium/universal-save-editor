@@ -84,10 +84,10 @@ ll	Key items	Secret Seashells	414	385	c8	0	26
 ll	Key items	Golden Leaves or Slime Key	41a	385	u8	0	255	ll.goldenLeavesSlimeKey
 ll	Key items	Flippers	411	385	b0	0	0	
 ll	Key items	Secret Medicine	412	385	b0	0	0	
-ll	Key items	Tail Key	415	385	b0	0	0	
-ll	Key items	Angler Key	416	385	b0	0	0	
-ll	Key items	Face Key	417	385	b0	0	0	
-ll	Key items	Bird Key	418	385	b0	0	0	
+ll	Key items	Tail Key	416	385	b0	0	0	
+ll	Key items	Angler Key	417	385	b0	0	0	
+ll	Key items	Face Key	418	385	b0	0	0	
+ll	Key items	Bird Key	419	385	b0	0	0	
 ll	Key items	Full Moon Cello	46a	385	u8	0	255	ll.instruments
 ll	Key items	Conch Horn	46b	385	u8	0	255	ll.instruments
 ll	Key items	Sea Lily's Belly	46c	385	u8	0	255	ll.instruments
@@ -501,7 +501,7 @@ wl4	Levels	Golden Passage: Jewel Piece 2	19c	400	b1	0	0
 wl4	Levels	Golden Passage: Jewel Piece 3	19c	400	b2	0	0	
 wl4	Levels	Golden Passage: Jewel Piece 4	19c	400	b3	0	0	
 wl4	Levels	Golden Passage: Keyzer	19c	400	b5	0	0	
-wl4	Levels	Golden Diva: Defeated	1ac	400	b5	0	0	
+wl4	Levels	Golden Diva: Defeated	1ac	400	b4	0	0	
 dkc3	Status	DK Coins	81	142	u16	0	41	
 dkc3	Status	Bear Coins	7b	142	u16	0	99	
 dkc3	Status	Bonus Coins	7d	142	u16	0	85	
@@ -3866,8 +3866,8 @@ ptcg	Cards	Fire: Charmander Lv10	4130	0	n0.7	0	99
 ptcg	Cards	Fire: Charmeleon Lv32	4131	0	n0.7	0	99	
 ptcg	Cards	Fire: Charizard Lv76	4132	0	n0.7	0	99	
 ptcg	Cards	Fire: Vulpix Lv11	4133	0	n0.7	0	99	
-ptcg	Cards	Fire: Ninetails Lv32	4134	0	n0.7	0	99	
-ptcg	Cards	Fire: Ninetails Lv35	4135	0	n0.7	0	99	
+ptcg	Cards	Fire: Ninetales Lv32	4134	0	n0.7	0	99	
+ptcg	Cards	Fire: Ninetales Lv35	4135	0	n0.7	0	99	
 ptcg	Cards	Fire: Growlithe Lv18	4136	0	n0.7	0	99	
 ptcg	Cards	Fire: Arcanine Lv34	4137	0	n0.7	0	99	
 ptcg	Cards	Fire: Arcanine Lv45	4138	0	n0.7	0	99	
@@ -4474,11 +4474,11 @@ smk	Drivers	Donut Plains 1: best lap	7EF	0	driver	0	0	smk.drivers
 ps	Party	Level	505	0	u8	1	30	
 ps	Party	Experience	503	0	info16	0	0	
 ps	Party	HP	501	0	u8	0	255	
-ps	Party	Highest HP	506	0	u8	1	255	
+ps	Party	Highest HP	506	0	info8	0	0	
 ps	Party	MP	502	0	u8	0	255	
-ps	Party	Highest MP	507	0	u8	0	255	
-ps	Party	Attack	508	0	u8	0	255	
-ps	Party	Defense	509	0	u8	0	255	
+ps	Party	Highest MP	507	0	info8	0	0	
+ps	Party	Attack	508	0	info8	0	0	
+ps	Party	Defense	509	0	info8	0	0	
 ps	Status	Meseta	5E0	0	u16	0	65535	
 ps	Spells	Alis: in battle	50E	0	u8	0	0	ps.Alis.battle
 ps	Spells	Alis: from the menu	50F	0	u8	0	0	ps.Alis.menu

@@ -284,7 +284,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             (true, None) => {}
         }
         b.ranged(&p("Experience"), cre + 0x18, Kind::U32, 0, 99_999_999);
-        b.ranged(&p("Hit points"), cre + 0x24, Kind::U16, 0, 32767);
+        // Signed: Planescape: Torment keeps the current number without the Constitution bonus, so a
+        // hurt character's can be below 0.
+        b.ranged(&p("Hit points"), cre + 0x24, Kind::I16, -32768, 32767);
         b.ranged(&p("Max hit points"), cre + 0x26, Kind::U16, 1, 32767);
         // One level per class of a multi-class (first class first); a single class has one. The
         // Nameless One changes class and keeps a level for each of the three he can take.
@@ -444,6 +446,17 @@ pub(crate) mod tests {
         check_party(&sample_of(b"GAMEV2.1", NPC_SIZE, b"CRE V1.0", 0), KIND_V21);
         check_party(&sample_of(b"GAMEV1.1", NPC_SIZE, b"CRE V1.0", 0), KIND_V11);
         check_party(&sample_of(b"GAMEV1.1", NPC_SIZE_IWD, b"CRE V9.0", CRE_V9_SHIFT), KIND_IWD);
+    }
+
+    #[test]
+    fn current_hit_points_can_be_below_zero() {
+        let mut d = sample();
+        let npc_off = u32_at(&d, 0x20).unwrap() as usize;
+        let cre = u32_at(&d, npc_off + 4).unwrap() as usize;
+        d[cre + 0x24..cre + 0x26].copy_from_slice(&(-32i16).to_le_bytes());
+        let doc = parse(&d).unwrap();
+        assert!(doc.view["Party members"].as_object().unwrap().values().any(|m| m["Hit points"] == -32));
+        assert_eq!(doc.to_bytes().unwrap(), d);
     }
 
     #[test]

@@ -19,8 +19,7 @@ rows = [
 [[sections]]
 title = "Ammunition"
 rows = [
-    ["Colt", "/Ammunition/Colt"],
-    ["Luger", "/Ammunition/Luger"],
+    ["Colt and Luger pistols", "/Ammunition/Colt and Luger pistols"],
     ["MP 18", "/Ammunition/MP 18"],
     ["BAR 1918", "/Ammunition/BAR 1918"],
     ["MG 08-15", "/Ammunition/MG 08-15"],

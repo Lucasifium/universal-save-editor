@@ -12,9 +12,9 @@ name = ["/Name"]
 cols = [
     ["Class", "/Class"],
     ["Health", "/Health"],
-    ["Maximum health", "/Maximum health"],
+    ["Base maximum health", "/Base maximum health"],
     ["Energy", "/Energy"],
-    ["Maximum energy", "/Maximum energy"],
+    ["Base maximum energy", "/Base maximum energy"],
     ["Strength", "/Strength"],
     ["Dexterity", "/Dexterity"],
     ["Vitality", "/Vitality"],

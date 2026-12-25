@@ -84,7 +84,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             let at = state + CHARACTERS + i * STRIDE;
             b.ranged(&[characters, who, "Level"], at + 1, Kind::U8, 1, 99);
             b.ranged(&[characters, who, "Experience"], at + 4, Kind::U32, 0, MONEY);
-            b.ranged(&[characters, who, "Experience to next level"], at + 8, Kind::U32, 0, MONEY);
+            // The total at which the next level is reached, not what is still missing.
+            b.ranged(&[characters, who, "Experience for next level"], at + 8, Kind::U32, 0, MONEY);
             for (k, name) in ["HP", "Max HP", "MP", "Max MP"].iter().enumerate() {
                 b.ranged(&[characters, who, name], at + 0x0C + k * 2, Kind::U16, 0, 999);
             }
@@ -126,10 +127,12 @@ mod tests {
         let hiro = STATES + CHARACTERS;
         d[hiro + 1] = 12;
         d[hiro + GEAR] = 89;
+        d[hiro + 8..hiro + 12].copy_from_slice(&856u32.to_le_bytes());
         fix(&mut d);
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
         assert_eq!(doc.view.pointer("/Equipment/Hiro/Weapon").unwrap(), "Althena's Sword");
+        assert_eq!(doc.view.pointer("/Characters/Hiro/Experience for next level").unwrap(), 856);
         doc.set("/Characters/Hiro/Level", 50.into()).unwrap();
         doc.set("/Equipment/Lucia/Crest 2", "Healing Crest".into()).unwrap();
         doc.set("/Items/Herb/Count", 20.into()).unwrap();

@@ -284,7 +284,7 @@ pub(super) const BOTW: Spec = Spec {
         title: tx("Player"),
         rows: &[
             (tx("Rupees"), "/Player/Rupees"),
-            (tx("Monster parts (Mons)"), "/Player/Monster parts (Mons)"),
+            (tx("Mon (Kilton's currency)"), "/Player/Mon (Kilton's currency)"),
             (tx("Max hearts (4 per heart)"), "/Player/Max hearts (4 per heart)"),
             (tx("Max stamina (1000 per wheel)"), "/Player/Max stamina (1000 per wheel)"),
             (tx("Korok seeds found"), "/Player/Korok seeds found"),
@@ -747,7 +747,7 @@ pub(super) const BOTW: Spec = Spec {
         },
         Table { title: tx("Armour"), path: "/Armour", name: &["/Item"], cols: &[(tx("Upgrade"), "/Upgrade"), (tx("Dye colour"), "/Dye colour")], only: &[], names: &[] },
         Table { title: tx("Horses"), path: "/Horses", name: &["/Name"], cols: &[(tx("Bond (%)"), "/Bond (%)")], only: &[], names: &[] },
-        Table { title: tx("Relics"), path: "/Relics", name: &[], cols: &[(tx("Handed in"), "/Handed in")], only: &[], names: &[] },
+        Table { title: tx("Champion abilities"), path: "/Champion abilities", name: &[], cols: &[(tx("Uses left"), "/Uses left")], only: &[], names: &[] },
     ],
 };
 
@@ -804,7 +804,7 @@ pub(super) const FS_CAREER: Spec = Spec {
     kind: Some("XML"),
     markers: &["/careerSavegame/settings/mapId", "/careerSavegame/statistics/playTime"],
     subtitle: "careerSavegame.xml from a savegame folder: difficulty, game rules and play time. The farm's money is in farms.xml. Close the game first.",
-    tiles: &[("Play time", "/careerSavegame/statistics/playTime")],
+    tiles: &[("Play time (minutes)", "/careerSavegame/statistics/playTime")],
     sections: &[
         Section {
             title: "Game rules",
@@ -828,7 +828,7 @@ pub(super) const FS17: Spec = Spec {
     kind: Some("XML"),
     markers: &["/careerSavegame/statistics/money", "/careerSavegame/statistics/loan"],
     subtitle: "careerSavegame.xml from Documents\\My Games\\FarmingSimulator2017\\savegame1 …: money, loan, difficulty and game rules. Close the game first.",
-    tiles: &[("Money", "/careerSavegame/statistics/money"), ("Loan", "/careerSavegame/statistics/loan"), ("Play time", "/careerSavegame/statistics/playTime")],
+    tiles: &[("Money", "/careerSavegame/statistics/money"), ("Loan", "/careerSavegame/statistics/loan"), ("Play time (minutes)", "/careerSavegame/statistics/playTime")],
     sections: &[
         Section {
             title: "Farm",
@@ -854,7 +854,7 @@ pub(super) const FS15: Spec = Spec {
     kind: Some("XML"),
     markers: &["/careerSavegame/@money", "/careerSavegame/@loan", "/careerSavegame/@isPlantWitheringEnabled"],
     subtitle: "careerSavegame.xml from Documents\\My Games\\FarmingSimulator2015\\savegame1 …: money, loan, difficulty and the farm's totals. Close the game first.",
-    tiles: &[("Money", "/careerSavegame/@money"), ("Loan", "/careerSavegame/@loan"), ("Play time", "/careerSavegame/@playTime")],
+    tiles: &[("Money", "/careerSavegame/@money"), ("Loan", "/careerSavegame/@loan"), ("Play time (minutes)", "/careerSavegame/@playTime")],
     sections: &[
         Section {
             title: "Farm",
@@ -1007,10 +1007,10 @@ pub(super) const TAVERN_MASTER: Spec = Spec {
     kind: None,
     markers: &["/TavernModelBase/money", "/StaffModelBase"],
     subtitle: "A save .json from AppData\\LocalLow\\Untitled Studio\\Tavern Master. Gold, quest points, the tavern's name, your staff and guards, and the barrels and crates. The winter and beach taverns keep their own name, gold, staff and guards. Close the game first.",
-    tiles: &[("Money", "/TavernModelBase/money"), ("Quest points", "/QuestsModelBase/QuestPoints"), ("Customers served", "/TavernModelBase/customersServed")],
-    sections: &[Section { title: "Tavern", rows: &[("Name", "/TavernModelBase/TavernName"), ("Money", "/TavernModelBase/money"), ("Quest points", "/QuestsModelBase/QuestPoints"), ("Customers served", "/TavernModelBase/customersServed"), ("Staff hired so far", "/StaffModelBase/PeopleHiredEver")] },
-        Section { title: "Winter tavern", rows: &[("Name", "/TavernModelWinter/TavernName"), ("Money", "/TavernModelWinter/money"), ("Customers served", "/TavernModelWinter/customersServed"), ("Staff hired so far", "/StaffModelWinter/PeopleHiredEver")] },
-        Section { title: "Beach tavern", rows: &[("Name", "/TavernModelBeach/TavernName"), ("Money", "/TavernModelBeach/money"), ("Customers served", "/TavernModelBeach/customersServed"), ("Staff hired so far", "/StaffModelBeach/PeopleHiredEver")] },
+    tiles: &[("Money", "/TavernModelBase/money"), ("Quest points", "/QuestsModelBase/QuestPoints")],
+    sections: &[Section { title: "Tavern", rows: &[("Name", "/TavernModelBase/TavernName"), ("Money", "/TavernModelBase/money"), ("Quest points", "/QuestsModelBase/QuestPoints"), ("Staff hired so far", "/StaffModelBase/PeopleHiredEver")] },
+        Section { title: "Winter tavern", rows: &[("Name", "/TavernModelWinter/TavernName"), ("Money", "/TavernModelWinter/money"), ("Staff hired so far", "/StaffModelWinter/PeopleHiredEver")] },
+        Section { title: "Beach tavern", rows: &[("Name", "/TavernModelBeach/TavernName"), ("Money", "/TavernModelBeach/money"), ("Staff hired so far", "/StaffModelBeach/PeopleHiredEver")] },
     ],
     lists: &[],
     tables: &[

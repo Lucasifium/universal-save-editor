@@ -32,7 +32,7 @@ pub fn xcom2(ui: &mut Ui, cx: &mut GameCtx) {
             let q = filter_box(ui, "xcom2_sold", tr("name or class"));
             let area = egui::ScrollArea::both().show_list(ui, "xcom2_s", 460.0, |ui| {
                 egui::Grid::new("xcom2_grid").num_columns(6 + shown.len()).striped(true).spacing([10.0, 4.0]).show(ui, |ui| {
-                    crate::widgets::header_row(ui, "xcom2_s", [if chimera { "Agent" } else { "Soldier" }, "Class", "Rank", "Kills", "Missions", "Ability points"].into_iter().chain(shown.iter().map(|s| if *s == "Will" { "Willpower" } else { s })).map(crate::i18n::tr_any));
+                    crate::widgets::header_row(ui, "xcom2_s", [if chimera { "Agent" } else { "Soldier" }, "Class", "Rank", "Kills toward promotion", "Missions", "Ability points"].into_iter().chain(shown.iter().map(|s| if *s == "Will" { "Willpower" } else { s })).map(crate::i18n::tr_any));
                     for b in &soldiers {
                         let first = cx.text(&format!("{b}/First name")).unwrap_or_default();
                         let last = cx.text(&format!("{b}/Last name")).unwrap_or_default();
@@ -51,7 +51,7 @@ pub fn xcom2(ui: &mut Ui, cx: &mut GameCtx) {
                                 ui.weak(crate::i18n::tr_any(r));
                             }
                         });
-                        for f in ["Kills", "Missions", "Ability points"] {
+                        for f in ["Kills toward promotion", "Missions", "Ability points"] {
                             let p = format!("{b}/{f}");
                             if cx.get(&p).is_some() {
                                 cx.compact(ui, &p, 44.0);
@@ -72,7 +72,7 @@ pub fn xcom2(ui: &mut Ui, cx: &mut GameCtx) {
                 });
             });
             crate::widgets::sticky_headers(ui, "xcom2_s", area.inner_rect);
-            ui.weak(tr("Rank 0 is Rookie \u{2026} 7 is Colonel (8 Brigadier with some classes). A stat sets the soldier's current, maximum and base value together, so a wounded soldier is healed to it. A blank cell is a value the game left at its default."));
+            ui.weak(tr("Rank 0 is Rookie \u{2026} 7 is Colonel (8 Brigadier with some classes). A stat sets the soldier's current and maximum value, so a wounded soldier is healed to it; a bonus from gear or training stays counted inside it. A blank cell is a value the game left at its default."));
         });
         xcom2_details(ui, cx, &soldiers, chimera);
     }

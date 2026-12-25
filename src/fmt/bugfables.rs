@@ -17,6 +17,7 @@ const PARTY: usize = 1;
 const GLOBAL: usize = 2;
 const ITEMS: usize = 6;
 const MEDALS: usize = 7;
+const BONUSES: usize = 9;
 const LIBRARY: usize = 10;
 
 /// Values of the global line: (panel, name, index, highest). Index 6 and 7 are the map and area, 15 the icon.
@@ -39,6 +40,22 @@ const GLOBALS: [(&str, &str, usize, i64); 13] = [
 /// One `@` entry per member on the party line. Index 0 is the member's id.
 const MEMBER: [&str; 7] = ["HP", "Max HP", "Base HP", "Attack", "Base attack", "Defense", "Base defense"];
 const NAMES: [&str; 3] = ["Vi", "Kabbu", "Leif"];
+
+/// The entries of the stat bonus line, each `type,amount,who`.
+fn bonuses(line: &str) -> Vec<[i64; 3]> {
+    line.split('@').filter_map(|e| e.split(',').map(int).collect::<Option<Vec<_>>>()?.try_into().ok()).collect()
+}
+
+/// The bonus type of a base value and what it starts from. The game sets every base value to the
+/// start plus the bonuses of the member and of the whole party (-1) again before each battle.
+fn base_of(name: &str, who: i64) -> Option<(i64, i64)> {
+    match name {
+        "Base HP" => Some((0, if who == 1 { 9 } else { 7 })),
+        "Base attack" => Some((1, 2)),
+        "Base defense" => Some((2, 0)),
+        _ => None,
+    }
+}
 
 /// The two bags: (panel, which list of the items line, index of its size on the global line).
 const BAGS: [(&str, usize, usize); 2] = [("Carried", 0, 10), ("Stored", 2, 11)];
@@ -136,7 +153,17 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
                 b.info(&["Party", &who, name], f[i + 1]);
                 continue;
             }
-            b.count(&["Party", &who, name], f[i + 1], f[i + 1].min(0), 999.max(f[i + 1]), format!("{PARTY} {m} {}", i + 1));
+            let mut tag = format!("{PARTY} {m} {}", i + 1);
+            if let Some((kind, start)) = base_of(name, f[0]) {
+                let sum: i64 = bonuses(lines[BONUSES]).iter().filter(|e| e[0] == kind && (e[2] == f[0] || e[2] == -1)).map(|e| e[1]).sum();
+                // A base value the bonuses don't add up to would be replaced by their sum.
+                if f[i + 1] != start + sum {
+                    b.info(&["Party", &who, name], f[i + 1]);
+                    continue;
+                }
+                tag = format!("base {m} {} {kind} {} {}", i + 1, f[0], f[i + 1]);
+            }
+            b.count(&["Party", &who, name], f[i + 1], f[i + 1].min(0), 999.max(f[i + 1]), tag);
         }
     }
 
@@ -211,6 +238,24 @@ fn write(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
                 }
                 lines[MEDALS] = all.join("@");
             }
+            ["base", part, i, kind, who, was] => {
+                let num = |t: &str| int(t).ok_or(bad);
+                let (kind, who, more) = (num(kind)?, num(who)?, num(new)? - num(was)?);
+                let mut parts: Vec<String> = lines[PARTY].split('@').map(str::to_string).collect();
+                let part = parts.get_mut(usize::try_from(num(part)?).map_err(|_| bad)?).ok_or(bad)?;
+                let mut f: Vec<&str> = part.split(',').collect();
+                *f.get_mut(usize::try_from(num(i)?).map_err(|_| bad)?).ok_or(bad)? = new.as_str();
+                *part = f.join(",");
+                lines[PARTY] = parts.join("@");
+                // The difference goes into the member's own bonus, which is what the game keeps.
+                let mut all: Vec<String> = lines[BONUSES].split('@').filter(|e| !e.is_empty()).map(str::to_string).collect();
+                let mine = all.iter().rposition(|e| matches!(bonuses(e)[..], [[k, _, w]] if k == kind && w == who));
+                match mine {
+                    Some(n) => all[n] = format!("{kind},{},{who}", bonuses(&all[n])[0][1] + more),
+                    None => all.push(format!("{kind},{more},{who}")),
+                }
+                lines[BONUSES] = all.join("@");
+            }
             [line, part, i] => {
                 let at = |t: &str| t.parse::<usize>().map_err(|_| bad.to_string());
                 let line = lines.get_mut(at(line)?).ok_or(bad)?;
@@ -242,7 +287,7 @@ mod tests {
 
     fn sample() -> Vec<u8> {
         let book = ["True", "False", "False"].join(",");
-        let plain = format!("-7,0,3.17,False,True,False,False,False,False,Test\n0,17,17,17,9,4,0,2@1,22,22,22,2,2,0,0@2,22,22,22,2,2,0,0\n27,140,140,39,39,367,0,1,2,32,5,4,99,2,46,6\n@\n@\n0@61\n0,1,27@27,41@\n0,-2@0,-2@2,-1\n@\n@\n{book}@{book}@{book}@{book}@{book}\n0\n\n0\n0\n0\n0\n0,0@0,0");
+        let plain = format!("-7,0,3.17,False,True,False,False,False,False,Test\n0,17,17,17,9,4,0,2@1,22,22,22,2,2,0,0@2,22,22,22,2,2,0,0\n27,140,140,39,39,367,0,1,2,32,5,4,99,2,46,6\n@\n@\n0@61\n0,1,27@27,41@\n0,-2@0,-2@2,-1\n@\n0,10,-1@0,3,1@0,5,2@1,2,0@2,2,0\n{book}@{book}@{book}@{book}@{book}\n0\n\n0\n0\n0\n0\n0,0@0,0");
         xor(&plain).unwrap().into_bytes()
     }
 
@@ -271,8 +316,21 @@ mod tests {
         let back = parse(&out).unwrap();
         assert_eq!(*back.view, *t.view);
         assert_eq!(line(&out, PARTY), "0,17,17,17,9,4,0,2@1,22,22,60,2,2,0,0@2,22,22,22,2,2,0,0");
+        // Kabbu's own HP bonus takes the 38 more, so the game arrives at 60 again.
+        assert_eq!(line(&out, BONUSES), "0,10,-1@0,41,1@0,5,2@1,2,0@2,2,0");
         assert_eq!(line(&out, LIBRARY), "False,False,False@True,False,False@True,True,False@True,False,False@True,False,False");
         assert!(!looks(b"{\"a\": 1}"));
+    }
+
+    #[test]
+    fn a_base_value_without_a_bonus_of_its_own_gets_one() {
+        let mut t = parse(&sample()).unwrap();
+        t.set("/Party/Leif/Base attack", json!(5)).unwrap();
+        t.set("/Party/Vi/Base HP", json!(20)).unwrap();
+        let out = t.to_bytes().unwrap();
+        // The new entries come in the order of the party: Vi's HP, then Leif's attack.
+        assert_eq!(line(&out, BONUSES), "0,10,-1@0,3,1@0,5,2@1,2,0@2,2,0@0,3,0@1,3,2");
+        assert_eq!(*parse(&out).unwrap().view, *t.view);
     }
 
     #[test]

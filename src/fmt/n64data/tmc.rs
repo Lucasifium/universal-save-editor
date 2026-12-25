@@ -10,7 +10,7 @@ pub const SLOT: &[F] = &[
     F { path: &["General", "Max health (8 per heart)"], at: 0x12b, kind: Kind::U8, shift: 0, width: 8, be: false, max: 160, opts: &[] },
     F { path: &["General", "Heart pieces"], at: 0x129, kind: Kind::U8, shift: 0, width: 8, be: false, max: 3, opts: &[] },
     F { path: &["General", "Rupees"], at: 0x140, kind: Kind::U16, shift: 0, width: 16, be: false, max: 999, opts: &[] },
-    F { path: &["General", "Wallet"], at: 0x128, kind: Kind::U8, shift: 0, width: 8, be: false, max: -1, opts: &[("99 rupees", 0), ("300 rupees", 1), ("500 rupees", 2), ("999 rupees", 3)] },
+    F { path: &["General", "Wallet"], at: 0x128, kind: Kind::U8, shift: 0, width: 8, be: false, max: -1, opts: &[("100 rupees", 0), ("300 rupees", 1), ("500 rupees", 2), ("999 rupees", 3)] },
     F { path: &["General", "Mysterious shells"], at: 0x142, kind: Kind::U16, shift: 0, width: 16, be: false, max: 999, opts: &[] },
     F { path: &["Items", "Bomb count"], at: 0x12c, kind: Kind::U8, shift: 0, width: 8, be: false, max: 99, opts: &[] },
     F { path: &["Items", "Bomb bag"], at: 0x12e, kind: Kind::U8, shift: 0, width: 8, be: false, max: -1, opts: &[("10 bombs", 0), ("30 bombs", 1), ("50 bombs", 2), ("99 bombs", 3)] },

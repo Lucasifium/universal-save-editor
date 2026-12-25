@@ -3,14 +3,13 @@ tab = "Fighters"
 accent = [140, 105, 70]
 kind = "Dungeon Rats save"
 markers = ["/Fighters", "/Skills"]
-subtitle = '''Saves (.sav) from Documents\My Games\Dungeon Rats. Level, health, skill points, stats and skills of yourself, your companions and the other living fighters. Close the game first.'''
+subtitle = '''Saves (.sav) from Documents\My Games\Dungeon Rats. Health, skill points, stats and skills of yourself, your companions and the other living fighters. Close the game first.'''
 
 [[tables]]
 title = "Fighters"
 path = "/Fighters"
 name = []
 cols = [
-    ["Level", "/Level"],
     ["Health", "/Health"],
     ["Skill points", "/Skill points"],
 ]

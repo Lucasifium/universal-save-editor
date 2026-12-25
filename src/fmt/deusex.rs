@@ -196,8 +196,11 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.info(&["JC Denton", "Bioelectric energy"], "not stored (at the game's default)");
     }
     ranged_f(&mut b, &["JC Denton", "Bioelectric energy max"], get(&player, "EnergyMax"), 0, 1000);
+    // The game works this one out from the body parts whenever JC is hurt or healed (the limbs'
+    // average, averaged with that of head and torso), so it is only shown.
+    let overall = int(get(&player, "Health")).and_then(|p| u32_at(d, p.at)).map_or(100, |v| v as i32);
+    b.info(&["Health", "Overall"], overall);
     for (label, prop) in [
-        ("Overall", "Health"),
         ("Head", "HealthHead"),
         ("Torso", "HealthTorso"),
         (crate::i18n::tx("Left arm"), "HealthArmLeft"),
@@ -323,7 +326,7 @@ pub(crate) mod tests {
         let names = [
             "None", "JCDentonMale", "Credits", "SkillPointsAvail", "Energy", "HealthHead", "Inventory", "SkillSystem", "AugmentationSystem", "AmmoAmount", "NumCopies",
             "Ammo10mm", "MedKit", "SkillManager", "FirstSkill", "Next", "SkillComputer", "CurrentLevel", "AugmentationManager", "FirstAug", "AugSpeed", "bHasIt",
-            "JCDentonMale1", "Ammo10mm0", "MedKit0", "SkillManager0", "SkillComputer0", "AugmentationManager0", "AugSpeed0", "SkillTech", "SkillTech0", "Core", "Class",
+            "JCDentonMale1", "Ammo10mm0", "MedKit0", "SkillManager0", "SkillComputer0", "AugmentationManager0", "AugSpeed0", "SkillTech", "SkillTech0", "Core", "Class", "Health",
         ];
         let n = |s: &str| names.iter().position(|x| *x == s).unwrap() as i32;
         // Imports: the classes (export class = -(import index + 1)).
@@ -350,6 +353,7 @@ pub(crate) mod tests {
         int_p(&mut jc, "SkillPointsAvail", 1033);
         tag(&mut jc, "Energy", 0x24);
         jc.extend(73.5f32.to_le_bytes());
+        int_p(&mut jc, "Health", 77);
         int_p(&mut jc, "HealthHead", 54);
         obj_p(&mut jc, "Inventory", 2);
         if live {
@@ -453,6 +457,9 @@ pub(crate) mod tests {
         assert_eq!(v(&doc, "/Health/Head"), Some(54.into()));
         assert_eq!(v(&doc, "/Health/Torso"), Some(100.into()));
         assert!(!doc.editable.contains_key("/Health/Torso"));
+        // Recalculated by the game from the body parts.
+        assert_eq!(v(&doc, "/Health/Overall"), Some(77.into()));
+        assert!(!doc.editable.contains_key("/Health/Overall"));
         assert_eq!(v(&doc, "/Ammo/10mm Ammo"), Some(148.into()));
         assert_eq!(v(&doc, "/Items/Medkits"), Some(10.into()));
         assert_eq!(words("EMPGrenade"), "EMP Grenade");

@@ -459,10 +459,10 @@ pub(super) const POTION_CRAFT: Spec = Spec {
     kind: None,
     markers: &["/1/gold", "/1/playerInventory"],
     subtitle: "A .pcsave from AppData\\LocalLow\\niceplay games\\Potion Craft\\SavesSteam (shown as two parts: the save's name and day, then the game state). Close the game before editing.",
-    tiles: &[("Gold", "/1/gold"), ("Popularity", "/1/popularity"), ("Karma", "/1/karma"), ("Level", "/1/experience/currentLvl")],
+    tiles: &[("Gold", "/1/gold"), ("Popularity", "/1/popularity"), ("Reputation", "/1/karma"), ("Level", "/1/experience/currentLvl")],
     sections: &[Section {
         title: "Alchemist",
-        rows: &[("Gold", "/1/gold"), ("Popularity", "/1/popularity"), ("Karma", "/1/karma"), ("Experience", "/1/experience/currentExp"), ("Level", "/1/experience/currentLvl"), ("Talent points", "/1/talents/currentPoints"), ("Day", "/1/day")],
+        rows: &[("Gold", "/1/gold"), ("Popularity", "/1/popularity"), ("Reputation", "/1/karma"), ("Experience", "/1/experience/currentExp"), ("Level", "/1/experience/currentLvl"), ("Talent points", "/1/talents/currentPoints"), ("Day", "/1/day")],
     }],
     lists: &[List {
         title: "Inventory",
@@ -1067,7 +1067,7 @@ pub(super) const DMC1: Spec = Spec {
         path: "",
         name: &[],
         only: &["Slot 1", "Slot 2", "Slot 3", "Slot 4", "Slot 5", "Slot 6", "Slot 7", "Slot 8", "Slot 9", "Slot 10"],
-        cols: &[("Red orbs", "/Red orbs"), ("Yellow orbs", "/Yellow orbs"), ("Blue orbs", "/Blue orbs"), ("Blue orb fragments", "/Blue orb fragments"), ("Play time (frames)", "/Play time (frames, 60 per second)")],
+        cols: &[("Red orbs", "/Red orbs"), ("Yellow orbs", "/Yellow orbs"), ("Purchased blue orbs", "/Purchased blue orbs"), ("Blue orb fragments", "/Blue orb fragments"), ("Play time (frames)", "/Play time (frames, 60 per second)")],
         names: &[],
     }],
 };
@@ -1852,7 +1852,7 @@ pub(super) const BLASPHEMOUS: Spec = Spec {
     accent: (150, 20, 30),
     kind: None,
     markers: &["/commonElements/ID_STATS/currentValues/Purge", "/commonElements/ID_PERSISTENT_MANAGER"],
-    subtitle: "Tears of Atonement, current health and fervour, the upgrade levels of each stat and the flask count. Rosary beads, prayers, relics and sword hearts can be added or taken out. Bones and quest items are shown only, because owning them early can break the story.",
+    subtitle: "Tears of Atonement, current health and fervour, the permanent bonus to each stat and the flask count. Rosary beads, prayers, relics and sword hearts can be added or taken out. Bones and quest items are shown only, because owning them early can break the story.",
     tiles: &[
         ("Tears of Atonement", "/commonElements/ID_STATS/currentValues/Purge"),
         ("Health", "/commonElements/ID_STATS/currentValues/Life"),

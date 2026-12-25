@@ -164,7 +164,9 @@ fn read(d: &[u8]) -> Option<TreeDoc> {
         }
         for row in inner(d, &company, "FactionStandingList").and_then(|l| rows(d, &l, "Standings")).unwrap_or_default() {
             if let (Some(id), Some(at)) = (asset(d, &row, "Faction"), int_at(&row, "Standing")) {
-                b.ranged(&["Standing", &title(&id)], at, Kind::I32, -200, 300);
+                // A long campaign can be past these, so the range takes in what is there.
+                let now = i64::from(u32_at(d, at)? as u32 as i32);
+                b.ranged(&["Standing", &title(&id)], at, Kind::I32, now.min(-200), now.max(300));
             }
         }
     }
@@ -239,7 +241,7 @@ mod tests {
                 strukt("WeaponInventory", &[array("Items", &[item("WeaponId", "MediumLaser_Lvl2", "Healthy", 3), item("WeaponId", "MediumLaser_Lvl2", "Damaged", 1)])]),
                 strukt("EquipmentInventory", &[array("Items", &[item("EquipmentId", "AC10_Standard_Half_AmmoEquipment", "Healthy", 2)])]),
             ]),
-            object("MercCompanyModel", &[number("Reputation", 890), strukt("FactionStandingList", &[array("Standings", &[list(&[asset("Faction", "OutworldsAlliance"), number("Standing", -10)])])])]),
+            object("MercCompanyModel", &[number("Reputation", 890), strukt("FactionStandingList", &[array("Standings", &[list(&[asset("Faction", "OutworldsAlliance"), number("Standing", -10)]), list(&[asset("Faction", "Davion"), number("Standing", 315)])])])]),
             object("RosterModel", &[array("PilotRoster", &[pilot("Commander", true), pilot("Bones", false)])]),
         ]
         .concat();
@@ -256,6 +258,8 @@ mod tests {
         assert_eq!(t.view["Weapons"], serde_json::json!({ "Medium Laser (level 2)": 3, "Medium Laser (level 2) (damaged)": 1 }));
         assert_eq!(t.view["Equipment"], serde_json::json!({ "AC 10 half ammo": 2 }));
         assert_eq!(t.view["Standing"]["Outworlds Alliance"], -10);
+        assert_eq!(t.view["Standing"]["Davion"], 315);
+        assert!(t.set("/Standing/Davion", Value::from(316)).is_err());
         assert_eq!(t.view["Pilot experience"]["Commander"]["Ballistics"], 3700);
         assert_eq!(t.view["Pilot skill limits"]["Bones"]["Heat management"], 4);
         assert!(!t.editable.contains_key("/Company/Reputation"));

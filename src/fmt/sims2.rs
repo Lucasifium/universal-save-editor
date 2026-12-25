@@ -5,8 +5,10 @@
 //! The package is a DBPF 1.x file (see `dbpf`); the editor unpacks the `FAMI` (family), `SDSC`
 //! (Sim description) and the `STR#` that names each family into a flat form, and the layer in
 //! `formats` writes the package again. `FAMI` has its version at body offset 4, the lot at 12,
-//! then the funds at 20 (version 0x4E, the base game) or 28 (0x55), and the member count 12
-//! bytes after the funds. `SDSC` has u16 values: personality at 0x10 (Nice), 0x12 (Active),
+//! then the funds at 20 (versions 0x4E to 0x50: the base game and University), 24 (from 0x51, Open
+//! for Business, which adds the lot last played) or 28 (0x55, which adds the holiday lot), and the
+//! member count 12 bytes after the funds. From 0x51 the family ends with the funds a second time,
+//! as business money. `SDSC` has u16 values: personality at 0x10 (Nice), 0x12 (Active),
 //! 0x16 (Playful), 0x18 (Outgoing), 0x1A (Neat); skills at 0x1E (Cleaning), 0x20 (Cooking),
 //! 0x22 (Charisma), 0x24 (Mechanical), 0x2A (Creativity), 0x2E (Body), 0x30 (Logic); age at
 //! 0x80, family number at 0x86 (the `FAMI` instance), job performance at 0x8A, gender at 0x8E,
@@ -67,13 +69,21 @@ fn family_name(b: &[u8]) -> Option<String> {
 /// count behind the funds has to fit the resource, so an unknown layout gives nothing.
 fn funds_at(b: &[u8]) -> Option<usize> {
     let at = match u16_at(b, 4)? {
-        0x4E => 20,
-        0x4F..=0x54 => 24,
+        0x4E..=0x50 => 20,
+        0x51..=0x54 => 24,
         0x55 => 28,
         _ => return None,
     };
     let members = usize::try_from(i32_at(b, at + 12)?).ok()?;
     (at + 16 + members.checked_mul(4)? <= b.len()).then_some(at)
+}
+
+/// Where a `FAMI` of Open for Business or later keeps the funds again: its last value, after the
+/// members and two more. Only when both say the same.
+fn business_money_at(b: &[u8], funds: usize) -> Option<usize> {
+    let members = usize::try_from(i32_at(b, funds + 12)?).ok()?;
+    let at = funds + 16 + 4 * members + 8;
+    (u16_at(b, 4)? >= 0x51 && at + 4 == b.len() && i32_at(b, at) == i32_at(b, funds)).then_some(at)
 }
 
 const PERSONALITY: [(&str, usize); 5] = [("Neat", 0x1A), ("Outgoing", 0x18), ("Active", 0x12), (crate::i18n::tx("Playful"), 0x16), (crate::i18n::tx("Nice"), 0x10)];
@@ -113,6 +123,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let lot = i32_at(f.body, 12).unwrap_or(0);
         if let Some(at) = funds_at(f.body) {
             b.ranged(&["Families", &name, "Funds"], f.at + at, Kind::I32, 0, 99_999_999);
+            if let Some(copy) = business_money_at(f.body, at) {
+                b.mirror(&["Families", &name, "Funds"], f.at + copy);
+            }
         }
         b.info(&["Families", &name, "Lot"], if lot > 0 { format!("{lot}") } else { "None (not moved in)".to_string() });
         for s in sims.remove(&f.key[2]).unwrap_or_default() {
@@ -136,7 +149,7 @@ fn person(b: &mut Builder, path: &[&str], f: &dbpf::Flat) {
     let mut p: Vec<&str> = path.to_vec();
     let gender = u16_at(d, 0x8E).unwrap_or(0);
     p.push("About");
-    b.info(&p, format!("{}, {}", age(u16_at(d, 0x80).unwrap_or(0)), if gender == 1 { "male" } else { "female" }));
+    b.info(&p, format!("{}, {}", age(u16_at(d, 0x80).unwrap_or(0)), if gender == 0 { "male" } else { "female" }));
     p.pop();
     for (group, list) in [("Personality", &PERSONALITY[..]), ("Skills", &SKILLS[..])] {
         for (name, o) in list {
@@ -199,7 +212,7 @@ pub(crate) mod tests {
         let v = |doc: &TreeDoc, p: &str| doc.view.pointer(p).cloned();
         assert_eq!(v(&doc, "/Families/Goth/Funds"), Some(Value::from(20_000)));
         assert_eq!(v(&doc, "/Families/Goth/Sims/Sim 5/Skills/Cooking"), Some(Value::from(450)));
-        assert_eq!(v(&doc, "/Families/Goth/Sims/Sim 5/About"), Some(Value::from("Adult, male")));
+        assert_eq!(v(&doc, "/Families/Goth/Sims/Sim 5/About"), Some(Value::from("Adult, female")));
         assert_eq!(v(&doc, "/Families/Goth/Sims/Sim 5/Aspiration score"), Some(Value::from(-39)));
         assert_eq!(doc.to_bytes().unwrap(), d);
         doc.set("/Families/Goth/Funds", Value::from(99_999_999)).unwrap();
@@ -207,6 +220,31 @@ pub(crate) mod tests {
         let out = doc.to_bytes().unwrap();
         assert_eq!(out.len(), d.len());
         assert_eq!(v(&parse(&out).unwrap(), "/Families/Goth/Funds"), Some(Value::from(99_999_999)));
+    }
+
+    /// Funds sit earlier in University families than in Open for Business ones, which also keep
+    /// them a second time at the end.
+    #[test]
+    fn funds_of_the_expansions() {
+        let fami = |version: u8, at: usize, len: usize, copy: Option<i32>| {
+            let mut f = vec![0u8; len];
+            f[4] = version;
+            f[at..at + 4].copy_from_slice(&500i32.to_le_bytes());
+            f[at + 12] = 1;
+            if let Some(copy) = copy {
+                f[len - 4..].copy_from_slice(&copy.to_le_bytes());
+            }
+            flat(&[([FAMI, 0, 1, 0], f)])
+        };
+        for (version, at, len, copy) in [(0x4F, 20, 44, None), (0x54, 24, 56, Some(500)), (0x55, 28, 60, Some(500)), (0x55, 28, 60, Some(7))] {
+            let d = fami(version, at, len, copy);
+            let mut doc = parse(&d).unwrap();
+            assert_eq!(doc.view.pointer("/Families/Family 1/Funds"), Some(&Value::from(500)), "{version:#x}");
+            doc.set("/Families/Family 1/Funds", Value::from(900)).unwrap();
+            let out = doc.to_bytes().unwrap();
+            let changed = out.iter().zip(&d).filter(|(a, b)| a != b).count();
+            assert_eq!(changed, if copy == Some(500) { 4 } else { 2 }, "{version:#x}");
+        }
     }
 
     /// The base game's packages have a shorter index and its families keep the funds earlier.

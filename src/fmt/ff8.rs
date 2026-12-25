@@ -36,8 +36,18 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let chars = opts(CHARACTERS);
     b.info(&["Info", "Save title"], title(d));
     b.ranged(&["General", "Gil (Squall)"], 0xc8c, Kind::U32, 0, 99_999_999);
-    b.mirror(&["General", "Gil (Squall)"], 0x18c);
     b.ranged(&["General", "Gil (Laguna)"], 0xc90, Kind::U32, 0, 99_999_999);
+    // The game keeps both purses a second time, and the load menu shows the one in use.
+    let same = |a: usize, c: usize, n: usize| d[a..a + n] == d[c..c + n];
+    let dream = d[0xea2] & 1 != 0;
+    for (name, at, copy, shown) in [("Gil (Squall)", 0xc8c, 0xf28, !dream), ("Gil (Laguna)", 0xc90, 0xf2c, dream)] {
+        if same(at, copy, 4) {
+            b.mirror(&["General", name], copy);
+        }
+        if shown && same(at, 0x18c, 4) {
+            b.mirror(&["General", name], 0x18c);
+        }
+    }
     b.ranged(&["General", "Story progression"], 0xfe0, Kind::U16, 0, 4050);
     b.ranged(&["General", "Triple Triad wins"], 0x14d4, Kind::U16, 0, 65535);
     b.ranged(&["General", "Triple Triad losses"], 0x14d6, Kind::U16, 0, 65535);
@@ -45,13 +55,23 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for i in 0..3 {
         let n = format!("Character {}", i + 1);
         b.pick(&["Formation", &n], 0xc74 + i, Kind::U8, &chars);
+        // The load menu's portraits.
+        if same(0xc74 + i, 0x195 + i, 1) {
+            b.mirror(&["Formation", &n], 0x195 + i);
+        }
     }
+    // The load menu shows the health of the first of the party, after the two bytes of the place
+    // (0x184) and before their highest health (0x188).
+    let leader = d[0xc74..0xc77].iter().map(|&c| c as usize).find(|&c| c < 8);
     for p in 0..8 {
         let s = 0x98 * p;
         let slot = format!("Slot {}", p + 1);
         b.pick(&["Party", &slot, "Model"], s + 0x618, Kind::U8, &chars);
         b.ranged(&["Party", &slot, "Experience"], s + 0x614, Kind::U32, 0, 99_000);
         b.ranged(&["Party", &slot, "HP"], s + 0x610, Kind::U16, 0, 9999);
+        if leader == Some(p) && same(s + 0x610, 0x186, 2) {
+            b.mirror(&["Party", &slot, "HP"], 0x186);
+        }
         b.ranged(&["Party", &slot, "Bonus HP"], s + 0x612, Kind::U16, 0, 9999);
         for (n, at) in [("Bonus Strength", 0x61a), ("Bonus Vitality", 0x61b), ("Bonus Magic", 0x61c), ("Bonus Spirit", 0x61d), ("Bonus Speed", 0x61e), ("Bonus Luck", 0x61f)] {
             b.ranged(&["Party", &slot, n], s + at, Kind::U8, 0, 255);
@@ -65,7 +85,13 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for (g, name) in GFS.iter().enumerate() {
         let s = 0x44 * g;
         b.pick(&["Guardian Forces", name, "Obtained"], s + 0x1e1, Kind::U8, &opts(&[("No", 0), ("Yes", 1)]));
-        b.ranged(&["Guardian Forces", name, "Experience"], s + 0x1dc, Kind::U32, 0, 49_500);
+        // Level 100 of this force: 99 levels of 400, 500 or (Eden) 1000 experience.
+        let top = match *name {
+            "Siren" | "Carbuncle" | "Cerberus" => 39_600,
+            "Eden" => 99_000,
+            _ => 49_500,
+        };
+        b.ranged(&["Guardian Forces", name, "Experience"], s + 0x1dc, Kind::U32, 0, top);
         b.ranged(&["Guardian Forces", name, "HP"], s + 0x1e2, Kind::U16, 0, 9999);
     }
     for i in 0..198 {
@@ -76,7 +102,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for (i, n) in COMMON_CARDS.iter().enumerate() {
         b.bits(&["Cards", n], 0x1460 + i, Kind::U8, 0, 7, 0, 0, 100);
     }
-    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the emulator first. Levels follow experience (1000 per level for the party, 500 for guardian forces). The save's CRC-16 is written again; the story progression is left to you, since a wrong value can break the story.")))
+    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the emulator first. Levels follow experience: 1000 per level for the party; for guardian forces 500, 400 for Siren, Carbuncle and Cerberus, 1000 for Eden. The save's CRC-16 is written again; the story progression is left to you, since a wrong value can break the story.")))
 }
 
 /// Does the stored CRC-16 match the data (both copies)?
@@ -100,6 +126,43 @@ fn fix(d: &mut Vec<u8>) {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn gil_is_written_to_every_copy() {
+        let mut d = vec![0u8; 0x2000];
+        d[..2].copy_from_slice(b"SC");
+        d[4..10].copy_from_slice(b"\x82e\x82e\x82W");
+        for at in [0x18c, 0xc8c, 0xf28] {
+            d[at] = 100;
+        }
+        let mut doc = parse(&d).unwrap();
+        doc.set("/General/Gil (Squall)", 5.into()).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert_eq!((out[0x18c], out[0xc8c], out[0xf28], out[0xc90]), (5, 5, 5, 0));
+    }
+
+    /// The load menu's part: the place, then the leader's health and highest health.
+    #[test]
+    fn the_leaders_hp_is_written_to_the_load_menu() {
+        let mut d = vec![0u8; 0x2000];
+        d[..2].copy_from_slice(b"SC");
+        d[4..10].copy_from_slice(b"\x82e\x82e\x82W");
+        // Squall leads, in the second place, and the place has the same number as his health.
+        d[0xc74..0xc77].copy_from_slice(&[255, 0, 255]);
+        for at in [0x184, 0x186, 0x188, 0x610] {
+            d[at..at + 2].copy_from_slice(&486u16.to_le_bytes());
+        }
+        let edited = |d: &[u8]| {
+            let mut doc = parse(d).unwrap();
+            doc.set("/Party/Slot 1/HP", 999.into()).unwrap();
+            let out = doc.to_bytes().unwrap();
+            [0x184, 0x186, 0x188, 0x610].map(|at| u16::from_le_bytes([out[at], out[at + 1]]))
+        };
+        assert_eq!(edited(&d), [486, 999, 486, 999]);
+        // A copy that wasn't the same is left alone.
+        d[0x186] = 1;
+        assert_eq!(edited(&d), [486, 257, 486, 999]);
+    }
 
     #[test]
     fn a_card_with_a_count_is_marked_obtained() {

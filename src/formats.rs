@@ -531,6 +531,12 @@ pub enum Layer {
 }
 
 impl Layer {
+    /// Is this a memory card, a console's own save file or an emulator's copy of one?
+    pub fn holds_console_save(&self) -> bool {
+        use Layer::*;
+        matches!(self, Ps1Card { .. } | Ps2Card { .. } | PsSave { .. } | Saturn { .. } | SaturnImage { .. } | Cart { .. } | Pak { .. } | Vms { .. } | Dci { .. })
+    }
+
     pub fn name(&self) -> String {
         match self {
             Layer::RenpyZip { .. } => "Ren'Py save archive".into(),

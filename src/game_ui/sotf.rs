@@ -17,8 +17,17 @@ pub(super) const ITEMS: &str = "/Data/PlayerInventory/ItemInstanceManagerData/It
 const COMPANIONS: &[(i64, &str)] = &[(9, "Kelvin"), (10, "Virginia")];
 const ALIVE: i64 = 2;
 const DEAD: i64 = 6;
-/// The stats of a companion, each 0 to 100.
+/// The stats of a companion, each 0 to 100 but for Virginia's health.
 const STATS: &[(&str, &str)] = &[("Health", "Health"), ("Energy", "Energy"), ("Hydration", "Hydration"), ("Affection", "Affection"), ("Fear", "Fear"), ("Anger", "Anger")];
+
+/// Virginia's health goes further than the other stats.
+fn full_health(kind: i64) -> f64 {
+    if kind == 10 {
+        120.0
+    } else {
+        100.0
+    }
+}
 
 /// Items that can be added: things kept as a plain count.
 /// Key cards, blueprints, notes, story items and weapons are left out.
@@ -58,7 +67,7 @@ fn set_stats(cx: &mut GameCtx, at: &str, stats: Value) {
 
 /// Alive again with full health, as if never killed.
 fn bring_back(cx: &mut GameCtx, kind: i64, at: &str) {
-    let stats = stats_with(cx.get(&format!("{at}/Stats")), &[("Health", 100.0), ("Energy", 100.0), ("Hydration", 100.0)], &["Fear", "Anger"]);
+    let stats = stats_with(cx.get(&format!("{at}/Stats")), &[("Health", full_health(kind)), ("Energy", 100.0), ("Hydration", 100.0)], &["Fear", "Anger"]);
     set_stats(cx, at, stats);
     cx.set(&format!("{at}/State"), Value::from(ALIVE));
     let killed = cx.get(KILLS).and_then(Value::as_array).and_then(|l| l.iter().position(|k| k["TypeId"].as_i64() == Some(kind)));
@@ -105,11 +114,13 @@ pub fn companions(ui: &mut Ui, cx: &mut GameCtx) {
             }
             let stats = format!("{at}/Stats");
             let of = |cx: &GameCtx, k: &str| cx.num(&format!("{stats}/{k}")).unwrap_or(0.0);
-            let fit = ["Health", "Energy", "Hydration"].iter().all(|k| of(cx, k) >= 100.0);
+            let full = full_health(*kind);
+            let fit = of(cx, "Health") >= full && ["Energy", "Hydration"].iter().all(|k| of(cx, k) >= 100.0);
             let friend = of(cx, "Affection") >= 100.0 && of(cx, "Fear") <= 0.0 && of(cx, "Anger") <= 0.0;
             ui.horizontal_wrapped(|ui| {
-                if quick_action(ui, &trf("Heal {0}", &[&tr(name)]), tr("Health, energy and hydration to 100."), !fit, tr("Already full.")) {
-                    let v = stats_with(cx.get(&stats), &[("Health", 100.0), ("Energy", 100.0), ("Hydration", 100.0)], &[]);
+                if quick_action(ui, &trf("Heal {0}", &[&tr(name)]), tr("Health, energy and hydration filled up."), !fit, tr("Already full.")) {
+                    let health = of(cx, "Health").max(full);
+                    let v = stats_with(cx.get(&stats), &[("Health", health), ("Energy", 100.0), ("Hydration", 100.0)], &[]);
                     set_stats(cx, at, v);
                 }
                 if quick_action(ui, &trf("Befriend {0}", &[&tr(name)]), tr("Affection to 100, with no fear or anger left."), !friend, tr("Already full.")) {
@@ -118,7 +129,7 @@ pub fn companions(ui: &mut Ui, cx: &mut GameCtx) {
             });
             let rows: Vec<(&str, String, f32)> = STATS.iter().map(|(k, n)| (tr(n), format!("{stats}/{k}"), 110.0)).filter(|(_, p, _)| cx.get(p).is_some()).collect();
             cx.value_grid(ui, ("sotf_companion", *kind), &rows);
-            ui.weak(tr("Each goes from 0 to 100. The save leaves out the ones that are 0."));
+            ui.weak(tr("Each goes from 0 to 100, and Virginia's health to 120. The save leaves out the ones that are 0."));
         });
     });
 }
@@ -183,6 +194,12 @@ mod tests {
         sim["Actors"][1]["Stats"] = json!({"Energy": 100.0, "Health": 100.0, "Hydration": 100.0});
         sim["KillStatsList"][0] = json!({"TypeId": 9});
         assert_eq!(after(&w, |cx| bring_back(cx, 9, &format!("{ACTORS}/1"))), want);
+    }
+
+    #[test]
+    fn virginia_comes_back_with_more_health() {
+        let back = after(&world(), |cx| bring_back(cx, 10, &format!("{ACTORS}/2")));
+        assert_eq!(back.pointer(&format!("{ACTORS}/2/Stats/Health")), Some(&json!(120.0)));
     }
 
     #[test]

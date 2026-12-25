@@ -1,7 +1,8 @@
 //! Wild Arms and Wild Arms 2 for the PlayStation: one 8 KiB block per save, a straight copy of
 //! the game's memory without a check value.
 //!
-//! In the first game three records of 0x34 bytes start at 0x16C2 and the gella is at 0x1AB0. In the
+//! In the first game three records of 0x34 bytes start at 0x16C2 and the gella is at 0x1AB0; a
+//! level is kept one lower than shown, as the level in the save's title tells. In the
 //! second eight records of 0x7C bytes start at 0x774, 384 bag places of 16 bits (nine for the item,
 //! seven for how many) are at 0xC30, and the gella is at 0xF34.
 //!
@@ -87,10 +88,13 @@ fn first(b: &mut Builder) {
         if u16_at(b.d, at + 4) == 0 {
             continue;
         }
-        b.ranged(&["Characters", who, "Level"], at, Kind::U16, 0, 99);
+        b.bits(&["Characters", who, "Level"], at, Kind::U16, 0, 16, 1, 1, 99);
         b.ranged(&["Characters", who, "Experience"], at + 0x1E, Kind::U32, 0, EXP_MAX);
         for (k, (name, hi)) in [("HP", 9999), ("Max HP", 9999), ("MP", 999), ("Max MP", 999), ("Strength", 999), ("Vitality", 999), ("Sorcery", 999), ("Response", 999)].iter().enumerate() {
-            b.ranged(&["Characters", who, name], at + 2 + k * 2, Kind::U16, i64::from(k == 1), *hi);
+            // Saves hold statistics above 999; such a number can be put back.
+            let at = at + 2 + k * 2;
+            let hi = if k < 4 { *hi } else { (*hi).max(u16_at(b.d, at).into()) };
+            b.ranged(&["Characters", who, name], at, Kind::U16, i64::from(k == 1), hi);
         }
     }
 }
@@ -129,7 +133,8 @@ fn second(b: &mut Builder) {
         b.mirror(&["Characters", who, "Max HP"], at + 8);
         // Each is followed by its value with equipment, which the game works out itself.
         for (k, name) in ["Strength", "Vitality", "Sorcery", "Response"].iter().enumerate() {
-            b.ranged(&["Characters", who, name], at + 0x12 + k * 8, Kind::U16, 0, 999);
+            let at = at + 0x12 + k * 8;
+            b.ranged(&["Characters", who, name], at, Kind::U16, 0, i64::from(u16_at(d, at)).max(999));
         }
         b.ranged(&["Characters", who, "Personal skill points"], at + 0x69, Kind::U8, 0, 255);
         if let Some(own) = own.get(i) {
@@ -181,12 +186,27 @@ mod tests {
         assert_eq!(doc.kind_name, KIND);
         assert_eq!(doc.to_bytes().unwrap(), d);
         assert!(doc.view.pointer("/Characters/Jack").is_none());
+        // Kept one lower than shown.
+        assert_eq!(doc.view.pointer("/Characters/Rudy/Level"), Some(&1.into()));
+        doc.set("/Characters/Rudy/Level", 12.into()).unwrap();
+        assert_eq!(u16_at(&doc.to_bytes().unwrap(), CHARACTERS), 11);
         doc.set("/Characters/Rudy/Experience", 70000.into()).unwrap();
         doc.set("/General/Gella", 5000.into()).unwrap();
         let out = doc.to_bytes().unwrap();
         assert_eq!((u16_at(&out, CHARACTERS + 0x1E), u16_at(&out, GELLA)), (4464, 5000));
         doc.set("/Characters/Rudy/Sorcery", 75.into()).unwrap();
         assert_eq!(u16_at(&doc.to_bytes().unwrap(), CHARACTERS + 0x16), 37);
+    }
+
+    #[test]
+    fn a_statistic_above_999_can_be_put_back() {
+        let mut d = block("Wild Arms FILE01");
+        d[CHARACTERS + 4] = 75;
+        d[CHARACTERS + 0x10..CHARACTERS + 0x12].copy_from_slice(&1005u16.to_le_bytes());
+        let mut doc = parse(&d).unwrap();
+        doc.set("/Characters/Rudy/Response", 500.into()).unwrap();
+        doc.set("/Characters/Rudy/Response", 1005.into()).unwrap();
+        doc.set("/Characters/Rudy/Response", 1006.into()).unwrap_err();
     }
 
     #[test]

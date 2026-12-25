@@ -10,7 +10,7 @@ pub(super) const COTL: Spec = Spec {
     kind: None,
     markers: &["/SaveUniqueID", "/items", "/Followers"],
     subtitle: "",
-    tiles: &[("Level", "/Level"), ("Faith", "/CultFaith"), ("Doctrine stones", "/DoctrineStoneTotalCount"), ("Deaths", "/playerDeaths")],
+    tiles: &[("Level", "/Level"), ("Faith", "/CultFaith"), ("Stone fragments collected", "/DoctrineStoneTotalCount"), ("Deaths", "/playerDeaths")],
     sections: &[
         Section {
             title: "The Lamb",
@@ -25,7 +25,7 @@ pub(super) const COTL: Spec = Spec {
             title: "The cult",
             rows: &[
                 ("Cult name", "/CultName"), ("Faith", "/CultFaith"), ("Static faith", "/StaticFaith"), ("Cult level", "/CurrentCultLevel"),
-                ("Shrine level", "/ShrineLevel"), ("Doctrine stones", "/DoctrineStoneTotalCount"),
+                ("Shrine level", "/ShrineLevel"), ("Stone fragments collected", "/DoctrineStoneTotalCount"),
                 ("Doctrine stones now", "/DoctrineCurrentCount"), ("Hunger", "/HungerBarCount"),
                 ("Illness", "/IllnessBarCount"), ("Murders", "/STATS_Murders"), ("Sacrifices", "/STATS_Sacrifices"),
             ],
@@ -135,10 +135,11 @@ pub(super) const S1_MONEY: Spec = Spec {
     kind: None,
     markers: &["/OnlineBalance", "/Networth", "/LifetimeEarnings"],
     subtitle: "Money.json. The cash you carry is in Inventory.json, in the player's own folder.",
-    tiles: &[("Bank balance", "/OnlineBalance"), ("Net worth", "/Networth")],
+    tiles: &[("Bank balance", "/OnlineBalance"), ("Lifetime earnings", "/LifetimeEarnings")],
     sections: &[Section {
         title: "Money",
-        rows: &[("Bank balance", "/OnlineBalance"), ("Net worth", "/Networth"), ("Lifetime earnings", "/LifetimeEarnings"), ("Weekly deposits", "/WeeklyDepositSum")],
+        // No net worth: the game adds it up again from what you own.
+        rows: &[("Bank balance", "/OnlineBalance"), ("Lifetime earnings", "/LifetimeEarnings"), ("Weekly deposits", "/WeeklyDepositSum")],
     }],
     lists: &[],
     tables: &[],
@@ -653,9 +654,9 @@ pub(super) const SOTF_WEATHER: Spec = Spec {
     accent: (90, 150, 70),
     kind: None,
     markers: &["/Data/WeatherSystem/_currentSeason"],
-    subtitle: "WeatherSystemSaveData.json. Season is 0 spring, 1 summer, 2 autumn, 3 winter.",
+    subtitle: "WeatherSystemSaveData.json. The game works the season out again from the days played and the season length, so only the starting day offset is offered.",
     tiles: &[],
-    sections: &[Section { title: "Season", rows: &[("Current season", "/Data/WeatherSystem/_currentSeason"), ("Starting day offset", "/Data/WeatherSystem/_startingDayOffset")] }],
+    sections: &[Section { title: "Season", rows: &[("Starting day offset", "/Data/WeatherSystem/_startingDayOffset")] }],
     lists: &[],
     tables: &[],
 };
@@ -1433,9 +1434,10 @@ pub(super) const BIOSHOCK_INFINITE: Spec = Spec {
 
 // ------------------------------------------------------------------ Space Haven
 
+// The save also has `v` numbers for food and comfort, but every crew member's is the same fixed
+// one (100 and 50) and the game works them out again, so they are left to the Tree.
 pub(super) const SH_CREW_COLS: &[(&str, &str)] = &[
-    ("Health", "/props/Health/@v"), ("Food", "/props/Food/@v"), ("Rest", "/props/Rest/@v"), ("Comfort", "/props/Comfort/@v"),
-    ("Mood", "/props/Mood/@v"),
+    ("Health", "/props/Health/@v"), ("Rest", "/props/Rest/@v"), ("Mood", "/props/Mood/@v"),
     ("Bravery", "/pers/attr/a/0/@points"), ("Zest", "/pers/attr/a/1/@points"), ("Intelligence", "/pers/attr/a/2/@points"),
     ("Perception", "/pers/attr/a/3/@points"),
     ("Mining", "/pers/skills/s/0/@level"), ("Botany", "/pers/skills/s/1/@level"), ("Construct", "/pers/skills/s/2/@level"),
@@ -2136,14 +2138,14 @@ pub(super) const TXR: Spec = Spec {
     accent: (230, 70, 60),
     kind: Some("Unreal Engine save (BP_SaveData_C)"),
     markers: &["/user_info/Cp", "/user_info/PP"],
-    subtitle: "UserData_00.sav. CP is money and cannot go above the CP limit next to it; PP buys perks.",
-    tiles: &[("CP", "/user_info/Cp"), ("PP", "/user_info/PP"), ("Garage size", "/user_info/MaxGarageMyCarNum")],
+    subtitle: "UserData_00.sav. CP is money and cannot go above the CP limit next to it; BP buys perks.",
+    tiles: &[("CP", "/user_info/Cp"), ("BP", "/user_info/PP"), ("Garage size", "/user_info/MaxGarageMyCarNum")],
     sections: &[
         Section {
             title: "Money and points",
             rows: &[
                 ("CP", "/user_info/Cp"), ("CP limit", "/user_info/UpperLimitCP"), ("CP earned", "/user_info/CumulativeAcquisitionCP"),
-                ("PP", "/user_info/PP"), ("PP limit", "/user_info/UpperLimitPP"), ("PP earned", "/user_info/CumulativeAcquisitionPP"),
+                ("BP", "/user_info/PP"), ("BP limit", "/user_info/UpperLimitPP"), ("BP earned", "/user_info/CumulativeAcquisitionPP"),
                 ("Garage size", "/user_info/MaxGarageMyCarNum"), ("Day", "/user_info/Day"),
             ],
         },

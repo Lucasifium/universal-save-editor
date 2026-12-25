@@ -3,10 +3,10 @@ tab = "Party"
 accent = [120, 80, 50]
 kind = "Darklands save"
 markers = ["/Purse/Florins", "/Skills"]
-subtitle = '''A DKSAVE0.SAV to DKSAVE99.SAV file from the game's SAVES folder. Money, bank notes, reputation, attributes and skills of your party. Close the game first.'''
+subtitle = '''A DKSAVE0.SAV to DKSAVE99.SAV file from the game's SAVES folder. Money, bank notes, fame, attributes and skills of your party. Close the game first.'''
 tiles = [
     ["Florins", "/Purse/Florins"],
-    ["Reputation", "/Party/Reputation"],
+    ["Fame", "/Party/Fame"],
     ["Year", "/Party/Year"],
 ]
 
@@ -14,7 +14,7 @@ tiles = [
 title = "Party"
 rows = [
     ["Place", "/Party/Place"],
-    ["Reputation", "/Party/Reputation"],
+    ["Fame", "/Party/Fame"],
     ["Philosopher's stone", "/Party/Philosopher's stone"],
 ]
 

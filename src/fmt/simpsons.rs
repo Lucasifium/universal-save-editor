@@ -26,6 +26,8 @@ const BOUGHT: usize = 608;
 const PROGRESS: usize = LEVELS + 7 * LEVEL;
 const COINS: usize = PROGRESS + 20;
 const MOST_COINS: i64 = 999_999;
+/// The card gallery, the last seven bytes: one per level, one bit per card.
+const GALLERY: usize = SIZE - 7;
 
 struct Level {
     name: &'static str,
@@ -105,7 +107,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     Ok(b.finish(KIND, Checksum::None))
 }
 
-/// The save with what follows from the flags that changed: a card's name, a level's outfit count.
+/// The save with what follows from the flags that changed: a card's name and its bit in the card
+/// gallery, a level's outfit count.
 fn put(old: &[u8], new: &[u8]) -> Vec<u8> {
     let mut out = new.to_vec();
     for l in 0..7 {
@@ -115,6 +118,11 @@ fn put(old: &[u8], new: &[u8]) -> Vec<u8> {
                 let name: &[u8] = if new[at + 16] == 1 { b"Cardx" } else { b"NULL" };
                 out[at..at + 16].fill(0);
                 out[at..at + name.len()].copy_from_slice(name);
+                // The gallery's bit, where it said the same as the level when the file was opened.
+                let (byte, bit) = (GALLERY + l, 1 << i);
+                if (old[byte] & bit != 0) == (old[at + 16] == 1) {
+                    out[byte] = out[byte] & !bit | if new[at + 16] == 1 { bit } else { 0 };
+                }
             }
         }
         let base = LEVELS + l * LEVEL;
@@ -162,6 +170,7 @@ mod tests {
         let out = doc.to_bytes().unwrap();
         assert_eq!(out.len(), SIZE);
         assert_eq!(&out[card(1, 1)..card(1, 1) + 17], b"Cardx\0\0\0\0\0\0\0\0\0\0\0\x01");
+        assert_eq!(&out[GALLERY..], [0, 2, 0, 0, 0, 0, 0]);
         assert_eq!(int(&out, LEVELS + 6 * LEVEL + OUTFITS_BOUGHT), 1);
         assert_eq!(int(&out, COINS), 5000);
         // Turning them off again gives the file it started as.

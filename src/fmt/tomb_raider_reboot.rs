@@ -102,7 +102,7 @@ const GAMES: [Game; 3] = [
             (0xAA96_C1D1, "Poison grenades", 5),
         ],
         materials: &[
-            (0xD367_830F, "Gold pieces", 99_999),
+            (0xD367_830F, "Gold pieces", 64_000),
             (0x1EC9_9446, "Hardwood", 60),
             (0x90F8_019C, "Feathers", 60),
             (0x4D82_6A39, "Cloth", 60),
@@ -204,6 +204,13 @@ mod tests {
             let out = doc.to_bytes().unwrap();
             assert_eq!(parse(&out).unwrap().view, doc.view);
         }
+    }
+
+    #[test]
+    fn gold_stops_at_what_lara_can_carry() {
+        let mut doc = parse(&save(&GAMES[2])).unwrap();
+        assert!(doc.set("/Materials/Gold pieces", 64_001.into()).is_err());
+        doc.set("/Materials/Gold pieces", 64_000.into()).unwrap();
     }
 
     #[test]

@@ -29,7 +29,7 @@ rows = [
 [[tables]]
 title = "Party"
 path = "/Party"
-cols = [["Level", "/Level"], ["Experience", "/Experience"], ["Attribute points", "/Attribute points"], ["Wage", "/Wage"]]
+cols = [["Level", "/Level"], ["Experience", "/Experience"], ["Attribute points", "/Attribute points"], ["Base wage", "/Base wage"]]
 
 [[tables]]
 title = "Attribute bonuses"

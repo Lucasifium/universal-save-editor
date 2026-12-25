@@ -143,8 +143,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     b.ranged(&["Majima", "CP"], 0xF3E8, Kind::U32, 0, 9_999);
     b.ranged(&["Majima", "Cabaret takings (Sotenbori)"], 0x11150, Kind::U64, 0, MAX_YEN);
     b.named(&["Game", "Difficulty"], 0x445, Kind::U8, &["Easy", "Normal", "Hard", "Legend"]);
-    let t: Vec<u16> = (0..6).map(|i| u16::from_le_bytes([d[0x28 + 2 * i], d[0x29 + 2 * i]])).collect();
-    b.info(&["Game", "Saved"], format!("{:04}-{:02}-{:02} {:02}:{:02}:{:02}", t[0], t[1], t[2], t[3], t[4], t[5]));
+    // A Windows SYSTEMTIME: year, month, day of the week, day, hour, minute, second.
+    let t = |i: usize| le16(d, 0x28 + 2 * i);
+    b.info(&["Game", "Saved"], format!("{:04}-{:02}-{:02} {:02}:{:02}:{:02}", t(0), t(1), t(3), t(4), t(5), t(6)));
     b.info(&["Game", "Playing as"], if d[0x4CC] == 2 { "Majima" } else { "Kiryu" });
     if d.len() >= HOSTESS.0 + HOSTESS.1 * HOSTESSES.len() {
         for bags in &BAGS {
@@ -228,6 +229,15 @@ mod tests {
         assert_eq!(entry(BAGS[1].valuables + 16 * 15), [171, 0, 0, 1]);
         assert_eq!(entry(PARTS_AT + 16), [1126, 1, 0, 1]);
         assert_eq!(entry(MATERIALS_AT), [454, 1, 0, 999]);
+    }
+
+    #[test]
+    fn saved_time_skips_the_day_of_the_week() {
+        let mut d = sample();
+        for (i, v) in [2021u16, 6, 3, 16, 0, 38, 13].iter().enumerate() {
+            d[0x28 + 2 * i..0x2A + 2 * i].copy_from_slice(&v.to_le_bytes());
+        }
+        assert_eq!(parse(&d).unwrap().view["Game"]["Saved"], json!("2021-06-16 00:38:13"));
     }
 
     /// Research aid: SAVE_EDITOR_Y0 = a folder of saves; fills each one. Copies go to USE_Y0_OUT.

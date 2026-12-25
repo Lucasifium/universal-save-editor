@@ -2,7 +2,7 @@ name = "Content Warning"
 tab = "Crew"
 accent = [230, 190, 60]
 markers = ["/Parts/0/Data/Money", "/Parts/0/Data/CurrentQuotaDay", "/Parts/0/Data/SurfaceItems"]
-subtitle = '''Save0.bin, Save1.bin or Save2.bin from AppData\LocalLow\Landfall Games\Content Warning\Saves. The crew's money, the day and the views counted towards the quota. Close the game first.'''
+subtitle = '''Save0.bin, Save1.bin or Save2.bin from AppData\LocalLow\Landfall Games\Content Warning\Saves. The crew's money, the day and the quota score. The game shows that score as views, multiplied by a number that grows with the days. Close the game first.'''
 tiles = [
     ["Money", "/Parts/0/Data/Money"],
     ["Day", "/Parts/0/Data/CurrentDay"],
@@ -14,5 +14,5 @@ rows = [
     ["Money", "/Parts/0/Data/Money"],
     ["Day", "/Parts/0/Data/CurrentDay"],
     ["Day of the current quota", "/Parts/0/Data/CurrentQuotaDay"],
-    ["Views towards the quota", "/Parts/0/Data/CurrentQuota"],
+    ["Score towards the quota", "/Parts/0/Data/CurrentQuota"],
 ]

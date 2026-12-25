@@ -7,7 +7,7 @@
 
 use super::nrbf::{self, New};
 use crate::i18n::tx;
-use crate::tree::{child, Additions, TreeDoc};
+use crate::tree::{child, Additions, Rules, TreeDoc};
 use serde_json::{json, Map, Value};
 use std::sync::Arc;
 
@@ -92,11 +92,47 @@ fn is_set(view: &Value, name: &str) -> bool {
     view.pointer("/boolKeys").and_then(Value::as_array).is_some_and(|a| a.iter().any(|v| v == name))
 }
 
+const STATS: [&str; 4] = ["stat_melee", "stat_dexterity", "stat_haste", "stat_magic"];
+/// The save keeps the sum of the four stats under these names as well.
+const TOTALS: [&str; 2] = ["total_player_level", "stat_spend"];
+
+/// The totals that were the sum of the stats when the file was opened move with them.
+#[derive(Debug)]
+struct Totals {
+    stats: Vec<String>,
+    totals: Vec<String>,
+}
+
+impl Rules for Totals {
+    fn derived(&self, ptr: &str, view: &Value) -> Vec<(String, Value)> {
+        if !self.stats.iter().any(|s| s == ptr) {
+            return vec![];
+        }
+        let sum: i64 = self.stats.iter().filter_map(|p| view.pointer(p).and_then(Value::as_i64)).sum();
+        self.totals.iter().filter(|p| view.pointer(p).and_then(Value::as_i64) != Some(sum)).map(|p| (p.clone(), Value::from(sum))).collect()
+    }
+
+    fn check(&self, _ptr: &str, _v: &Value, _view: &Value) -> Result<(), String> {
+        Ok(())
+    }
+}
+
+fn totals(view: &Value) -> Option<Totals> {
+    let at = |name: &str| number(view, name).map(|(i, v)| (format!("/intKeys/{i}/value"), v.as_i64()));
+    let stats: Vec<_> = STATS.iter().filter_map(|n| at(n)).collect();
+    let sum: i64 = stats.iter().filter_map(|s| s.1).sum();
+    let totals: Vec<String> = TOTALS.iter().filter_map(|n| at(n)).filter(|t| t.1 == Some(sum)).map(|t| t.0).collect();
+    (!totals.is_empty()).then(|| Totals { stats: stats.into_iter().map(|s| s.0).collect(), totals })
+}
+
 /// The document, with what can be added to it.
 pub fn offer(mut t: TreeDoc) -> TreeDoc {
     let lists = ["/boolKeys", "/intKeys"].iter().all(|p| t.view.pointer(p).and_then(Value::as_array).is_some_and(|a| !a.is_empty()));
     if t.kind_name != KIND || !lists {
         return t;
+    }
+    if let Some(rule) = totals(&t.view) {
+        t.rule(Arc::new(rule));
     }
     let (mut groups, mut pointers, mut adds) = (Map::new(), vec![], vec![]);
     for &(group, count, things) in GROUPS {
@@ -316,6 +352,20 @@ mod tests {
         let adds = Adds(vec![("weapon_count", "hammer")]);
         let counts = adds.plan(&[(0, json!(true))], &view).2;
         assert_eq!(counts, [("weapon_count", 1), ("stat_weapons", 1)]);
+    }
+
+    #[test]
+    fn the_stat_totals_follow_the_stats() {
+        let mut view = json!({"intKeys": [
+            {"id": "stat_melee", "value": 1}, {"id": "stat_dexterity", "value": 1},
+            {"id": "stat_haste", "value": 0}, {"id": "stat_magic", "value": 0},
+            {"id": "total_player_level", "value": 2}, {"id": "stat_spend", "value": 9},
+        ]});
+        let rule = totals(&view).unwrap();
+        view["intKeys"][3]["value"] = json!(3);
+        // The total that was not the sum is left alone.
+        assert_eq!(rule.derived("/intKeys/3/value", &view), [("/intKeys/4/value".to_string(), json!(5))]);
+        assert!(rule.derived("/intKeys/5/value", &view).is_empty());
     }
 
     #[test]

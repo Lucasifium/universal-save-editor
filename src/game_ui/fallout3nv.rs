@@ -1,5 +1,5 @@
 //! Fallout 3 and Fallout: New Vegas (`.fos`): the character's bottle caps, experience,
-//! karma, S.P.E.C.I.A.L., the points added to each skill and the carried items. Values the save doesn't have (some saves lack a readable
+//! karma, S.P.E.C.I.A.L., the lasting bonus of each skill and the carried items. Values the save doesn't have (some saves lack a readable
 //! inventory or base form) are left out.
 
 use crate::fmt::fallout12::SPECIAL;
@@ -43,7 +43,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
                 ui.weak(tr("The perk and trait bonuses on top come from the game."));
             });
         } else {
-            panel(ui, "Skills: points added", |ui| {
+            panel(ui, "Skills: lasting bonuses", |ui| {
                 let names: Vec<String> = match cx.get("/Skills") {
                     Some(serde_json::Value::Object(m)) => m.keys().cloned().collect(),
                     _ => vec![],

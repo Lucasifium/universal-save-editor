@@ -12,7 +12,9 @@ use crate::tree::TreeDoc;
 pub const KIND: &str = "Agents of Mayhem save";
 const HEADER: usize = 12;
 const SECTION: u32 = 0xE4C7_BBD7;
+/// A record's mark. The bits in the middle differ from save to save.
 const RECORD: u32 = 0x0100_0000;
+const RECORD_MASK: u32 = 0xFF00_0FFF;
 const USED: u32 = 0x0800_0000;
 const HAVE: u32 = 0x0800_1000;
 
@@ -31,12 +33,13 @@ const THINGS: [(&str, &str, &str, i64); 8] = [
 /// Where a record of this name has its count.
 fn owned(d: &[u8], name: &str) -> Option<usize> {
     let mut head = Vec::with_capacity(48);
-    for v in [RECORD, super::crc32_raw(0, name.as_bytes()), 0, 0, 0, name.len() as u32 + 1] {
+    for v in [super::crc32_raw(0, name.as_bytes()), 0, 0, 0, name.len() as u32 + 1] {
         head.extend(v.to_le_bytes());
     }
     head.extend(name.as_bytes());
     head.push(0);
-    let mut places = memchr::memmem::find_iter(d, &head);
+    let marked = |at: &usize| at.checked_sub(4).and_then(|at| u32_at(d, at)).is_some_and(|mark| mark & RECORD_MASK == RECORD);
+    let mut places = memchr::memmem::find_iter(d, &head).filter(marked);
     let end = places.next()? + head.len();
     if places.next().is_some() {
         return None;
@@ -54,12 +57,15 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         return Err("Not an Agents of Mayhem save.".into());
     }
     let mut b = Builder::new(d);
+    // Saints Row has the same layout and its cash too, but none of the rest.
+    let mut found = false;
     for (name, group, shown, most) in THINGS {
         if let Some(at) = owned(d, name) {
-            b.ranged(&[group, shown], at, Kind::U32, 0, most);
+            found |= name != "cash";
+            b.ranged(&[group, shown], at, Kind::U32, 0, most.max(i64::from(u32_at(d, at).unwrap_or(0))));
         }
     }
-    if b.is_empty() {
+    if !found {
         return Err("This Agents of Mayhem save has no inventory.".into());
     }
     Ok(b.finish(KIND, Checksum::None))
@@ -110,6 +116,25 @@ mod tests {
         let out = doc.to_bytes().unwrap();
         assert_eq!(out.iter().zip(&raw).filter(|(a, b)| a != b).count(), 3);
         assert_eq!(crate::fmt::parse_binary(&out).unwrap().view["Agency"]["Cash"], json!(900_000));
+    }
+
+    #[test]
+    fn a_record_opens_whatever_the_middle_of_its_mark_says() {
+        let mut raw = sample();
+        // Past the headers, where the records are.
+        let marks: Vec<usize> = memchr::memmem::find_iter(&raw[32..], &RECORD.to_le_bytes()).map(|at| at + 32).collect();
+        for at in marks {
+            raw[at..at + 4].copy_from_slice(&0x0100_2000u32.to_le_bytes());
+        }
+        let doc = parse(&raw).unwrap();
+        assert_eq!(doc.view["Agency"], json!({"Cash": 418_040, "Dark matter cores": 60}));
+    }
+
+    #[test]
+    fn cash_alone_is_not_enough() {
+        let mut d = sample()[..32].to_vec();
+        put(&mut d, "cash", 1, 2);
+        assert!(parse(&d).is_err());
     }
 
     #[test]

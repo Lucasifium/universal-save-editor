@@ -65,7 +65,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let kinds = ["Ceiling", "Wall", "Floor"];
     for (idx, ty, name) in TRAPS {
         flag(&mut b, &["Unlocked traps", kinds[*ty], name], o + 0xb6d + *idx, 6);
-        b.ranged(&["Trap uses", kinds[*ty], name], o + 0xbac + idx * 2, Kind::U16, 0, 9999);
+        // The count is the low 14 bits; the game keeps two marks of its own above it.
+        b.bits(&["Trap uses", kinds[*ty], name], o + 0xbac + idx * 2, Kind::U16, 0, 14, 0, 0, 9999);
     }
     b.pick(&["Options", "Sound mode"], o + 0x63, Kind::U8, &opts(&[("Stereo", 0), ("Monaural", 1)]));
     b.pick(&["Options", "Vibration"], o + 0x66, Kind::U8, &opts(&[("Off", 0), ("On", 1)]));
@@ -130,3 +131,24 @@ const TRAPS: &[(usize, usize, &str)] = &[
     (0x21, 2, "Magic Sac"),
     (0x36, 2, "Evil Upper"),
 ];
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn a_trap_count_keeps_the_marks_above_it() {
+        let mut a = vec![0; 0x2000];
+        a[..2].copy_from_slice(b"SC");
+        a[4..14].copy_from_slice(&[0x81, 0x40, 0x81, 0x79, 0x82, 0x6a, 0x82, 0x60, 0x82, 0x66]);
+        a[BASE + 0xbac + 0x22 * 2..][..2].copy_from_slice(&0xc003u16.to_le_bytes());
+        split(&mut a);
+        let mut doc = parse(&a).unwrap();
+        assert_eq!(doc.view.pointer("/Trap uses/Ceiling/Mega Rock"), Some(&3.into()));
+        assert!(doc.set("/Trap uses/Ceiling/Mega Rock", 10_000.into()).is_err());
+        doc.set("/Trap uses/Ceiling/Mega Rock", 200.into()).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert!(looks(&out));
+        assert_eq!(join(&out)[BASE + 0xbac + 0x22 * 2..][..2], 0xc0c8u16.to_le_bytes());
+    }
+}

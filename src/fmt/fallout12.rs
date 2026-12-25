@@ -802,9 +802,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 
     // Player object: hit points in its critter data.
     let crit = l.player + 84;
-    // Saves changed by other tools can be past the last level.
+    // The last level is 21 in Fallout and 99 in Fallout 2. Saves changed by other tools can be past it.
     let level = i32_be_at(d, l.pc + 4).unwrap_or(1);
-    b.ranged(&["Character", "Level"], l.pc + 4, Kind::I32, 1, level.max(99).into());
+    b.ranged(&["Character", "Level"], l.pc + 4, Kind::I32, 1, level.max(if f2 { 99 } else { 21 }).into());
     b.ranged(&["Character", "Experience"], l.pc + 8, Kind::I32, 0, i32::MAX as i64);
     b.ranged(&["Character", "Skill points"], l.pc, Kind::I32, 0, 9999);
     b.ranged(&["Character", "Hit points"], crit + 32, Kind::I32, 1, 999);
@@ -1099,6 +1099,7 @@ pub(crate) mod tests {
             assert_eq!(v(&doc, "/Inventory/01 Bottle Caps/Count"), Some(251.into()));
             doc.set("/S.P.E.C.I.A.L./Luck", 10.into()).unwrap();
             assert!(doc.set("/S.P.E.C.I.A.L./Luck", 11.into()).is_err());
+            assert_eq!(parse(&d).unwrap().set("/Character/Level", 22.into()).is_ok(), f2);
             let out = doc.to_bytes().unwrap();
             assert_eq!(out.len(), d.len());
             let back = parse(&out).unwrap();

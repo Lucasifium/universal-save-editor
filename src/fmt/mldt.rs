@@ -12,6 +12,7 @@ pub const KIND: &str = "Mario & Luigi: Dream Team save";
 const SIZE: usize = 96_688;
 const MARIO: usize = 0x74e;
 const LUIGI: usize = 0x836;
+const MAX_LEVEL: u8 = 100;
 
 const ITEMS: [(&str, usize); 19] = [
     ("Mushroom", 0x920), ("Super Mushroom", 0x921), ("Ultra Mushroom", 0x922), ("Max Mushroom", 0x923),
@@ -28,7 +29,7 @@ const BEANS: [(&str, usize); 12] = [
 ];
 
 pub fn looks(d: &[u8]) -> bool {
-    d.len() == SIZE && (1..=99).contains(&d[MARIO + 0x2d]) && (1..=99).contains(&d[LUIGI + 0x2d])
+    d.len() == SIZE && (1..=MAX_LEVEL).contains(&d[MARIO + 0x2d]) && (1..=MAX_LEVEL).contains(&d[LUIGI + 0x2d])
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
@@ -38,7 +39,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut b = Builder::new(d);
     b.ranged(&["Coins"], 0x91c, Kind::U32, 0, 999_999);
     for (name, at) in [("Mario", MARIO), ("Luigi", LUIGI)] {
-        b.ranged(&[name, "Level"], at + 0x2d, Kind::U8, 1, 99);
+        b.ranged(&[name, "Level"], at + 0x2d, Kind::U8, 1, MAX_LEVEL.into());
         b.bits(&[name, "Experience"], at + 0x2a, Kind::U32, 0, 24, 0, 0, 16_777_215);
         b.ranged(&[name, "HP"], at, Kind::U16, 0, 999);
         b.ranged(&[name, "Max HP"], at + 4, Kind::U16, 1, 999);
@@ -87,6 +88,15 @@ mod tests {
         assert_eq!(out.len(), SIZE);
         assert_eq!(out[LUIGI + 0x2d], 20);
         assert!(doc.set("/Recovery items/Mushroom", 100.into()).is_err());
+    }
+
+    #[test]
+    fn level_goes_to_100() {
+        let mut d = sample();
+        d[MARIO + 0x2d] = 100;
+        let mut doc = parse(&d).unwrap();
+        assert!(doc.set("/Luigi/Level", 100.into()).is_ok());
+        assert!(doc.set("/Mario/Level", 101.into()).is_err());
     }
 
     /// Runs of edits, those that add or remove something included, save and read back.

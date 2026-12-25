@@ -3,7 +3,7 @@ tab = "Survivor"
 accent = [190, 140, 70]
 kind = "Don't Starve Together player"
 markers = ["/prefab", "/data/inventory/items"]
-subtitle = '''The newest numbered file in a player's folder inside Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> (Caves when the player is in the caves). Health, hunger, sanity, the inventory and backpack, and the recipes learned. Stop the server or the game first.'''
+subtitle = '''The newest numbered file in a player's folder inside Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> (Caves when the player is in the caves). Health, hunger, sanity, the inventory and backpack, and the recipes learned. The game takes a changed temperature only as far as the air around you is warm or cold. Stop the server or the game first.'''
 tiles = [
     ["Health", "/data/health/health"],
     ["Hunger", "/data/hunger/hunger"],

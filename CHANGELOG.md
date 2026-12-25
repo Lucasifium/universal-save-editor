@@ -13,6 +13,11 @@
 - Edits the game throws away on load are no longer offered, or are shown without a box to type in: PAYDAY 2 skill points, Bitburner skill levels, Bug Fables stats with medals, Caesar III culture, Heroes III full movement, MechCommander 2 rank and a few more.
 - Wrong names and places are corrected: Hollow Knight's Dash Slash and Great Slash, ULTRAKILL's Marksman and Sharpshooter, Untitled Goose Game tasks, KOTOR story flags, Bayonetta halos and items on PC, Darksiders II Boatman coins, and Deaths in the Zelda Oracle games.
 - New rows: Disgaea 6 worn equipment, Kingdom Hearts learned magic, NieR Replicant levels for Kaine and Emil, Tavern Master's winter and beach taverns, Fable renown, and No Man's Sky expedition saves edit the expedition.
+- Labels that named the wrong value are corrected in about 40 more games: Persona 4's Courage and Knowledge, Vagrant Story weapon kills, Geometry Dash shards, Mercenaries 2 money, Mon Bazou's needs, Wild Arms levels, Parasite Eve HP, XCOM 2 kills toward promotion and others.
+- More second copies are written with an edit: Quake's ammo counter, Half-Life difficulty on every visited map, Hexen artifacts, The Simpsons: Hit & Run cards, RollerCoaster Tycoon money, Mystic Quest's three save copies, Final Fantasy VIII gil and TerraTech's load menu.
+- Spelunky 2 and The Alters saves are written with the check values the games expect.
+- Limits follow the games: Golden Sun coins, Melee coins, Jurassic World Evolution money, Dragon Warrior VII experience, Hexen II artifacts and Postal 2 ammo.
+- ELEX, ELEX II and Risen 3 show their Elexit and gold, Wobbly Life's newer save files are found, and Ori and the Blind Forest saves from the original edition open.
 
 ## 1.0.0
 

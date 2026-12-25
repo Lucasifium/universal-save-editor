@@ -16,7 +16,9 @@ pub const KIND: &str = "Parasite Eve save";
 
 const CRC: usize = 0x1C8C;
 const EXPERIENCE: usize = 0x120;
-const HP: usize = 0x126;
+/// The game works the most HP out again from the stat points, so it is only shown.
+const MAX_HP: usize = 0x126;
+const HP: usize = 0x128;
 /// Kept one lower than shown.
 const LEVEL: usize = 0x12A;
 const BP: usize = 0x130;
@@ -56,9 +58,11 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     b.info(&["Info", "Save title"], title(d));
     b.bits(&["Aya", "Level"], LEVEL, Kind::U8, 0, 8, 1, 1, 99);
     b.ranged(&["Aya", "Experience"], EXPERIENCE, Kind::U32, 0, 9_999_999);
-    b.ranged(&["Aya", "HP"], HP, Kind::U16, 0, 999);
-    b.ranged(&["Aya", "Max HP"], HP + 2, Kind::U16, 1, 999);
-    b.ranged(&["Aya", "Bonus points"], BP, Kind::U32, 0, 9_999_999);
+    let word = |at: usize| i64::from(u16::from_le_bytes([d[at], d[at + 1]]));
+    b.ranged(&["Aya", "HP"], HP, Kind::U16, 0, word(MAX_HP).max(word(HP)));
+    b.info(&["Aya", "Max HP"], word(MAX_HP));
+    // The most the game lets them come to.
+    b.ranged(&["Aya", "Bonus points"], BP, Kind::U32, 0, 99_999);
     for (k, name) in ["Offense", "Defense", "Parasite energy", "Recovery", "Active time", "Item capacity"].iter().enumerate() {
         // Ten for every level gained, and the bonus points put in on top.
         b.ranged(&["Stat points", name], BONUSES + k * 2, Kind::U16, 0, 9999);
@@ -93,7 +97,7 @@ mod tests {
         // "PE-" in wide letters.
         d[4..10].copy_from_slice(&[0x82, 0x6F, 0x82, 0x64, 0x81, 0x7C]);
         d[HP] = 45;
-        d[HP + 2] = 45;
+        d[MAX_HP] = 45;
         d[ENERGIES] = 0x81;
         d[CARRIED] = 6;
         d[CARRIED + 2..CARRIED + 4].copy_from_slice(&[0, 1]);
@@ -103,12 +107,16 @@ mod tests {
         assert_eq!(doc.view.pointer("/Aya/Level").unwrap(), 1);
         assert_eq!(doc.view.pointer("/Parasite energies/Scan/Learned").unwrap(), true);
         assert!(doc.view.pointer("/Items/Item slot 2").is_none());
+        assert!(!doc.editable.contains_key("/Aya/Max HP"));
+        assert!(doc.set("/Aya/HP", 46.into()).is_err());
+        doc.set("/Aya/HP", 30.into()).unwrap();
         doc.set("/Aya/Level", 99.into()).unwrap();
         doc.set("/Parasite energies/Haste/Learned", true.into()).unwrap();
         doc.set("/Items/Item slot 1/Item", "Revive".into()).unwrap();
         doc.set("/Storage/Item slot 100/Item", "Tool".into()).unwrap();
         let out = doc.to_bytes().unwrap();
         assert!(looks_like(&out));
+        assert_eq!((out[HP], out[MAX_HP]), (30, 45));
         assert_eq!((out[LEVEL], out[ENERGIES + 1], out[CARRIED], out[STORAGE + 198]), (98, 2, 0x12, 0x16));
         d[0x1000] ^= 1;
         assert!(!looks_like(&d));

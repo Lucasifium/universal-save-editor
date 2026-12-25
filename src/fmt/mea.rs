@@ -501,7 +501,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
                 n = format!("{n} ({})", k + 1);
             }
             seen.push((g.to_string(), n.clone()));
-            int_field(&mut b, &["Resources", g, &n], it.qty, 0, 0, 999_999);
+            int_field(&mut b, &["Resources", g, &n], it.qty, 0, 0, 999_999_999);
         }
     }
     Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(
@@ -744,6 +744,8 @@ pub(crate) mod tests {
 
         doc.set("/Ryder/Credits", Value::from(999_999)).unwrap();
         doc.set("/Squad/Cora/Level", Value::from(50)).unwrap();
+        // Amounts in the millions are offered too.
+        doc.set("/Resources/Minerals/Element Zero", Value::from(99_945_659)).unwrap();
         doc.set("/Resources/Minerals/Element Zero", Value::from(5000)).unwrap();
         assert!(doc.set("/Ryder/Level", Value::from(0)).is_err());
         let out = doc.to_bytes().unwrap();

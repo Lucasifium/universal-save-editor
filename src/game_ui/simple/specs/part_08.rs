@@ -73,11 +73,11 @@ pub(super) const MON_BAZOU: Spec = Spec {
     accent: (200, 90, 50),
     kind: Some(".NET BinaryFormatter (PlayerData)"),
     markers: &["/intCash", "/Poutine"],
-    subtitle: "Open marguerite.txt from a save's folder for the player, and braaaap.txt beside it for the vehicles. Close the game first.",
-    tiles: &[("Cash", "/intCash"), ("Energy", "/Energy"), ("Anxiety", "/Anxiety")],
+    subtitle: "Open marguerite.txt from a save's folder for the player, and braaaap.txt beside it for the vehicles. Hunger (poutine), thirst (maple syrup), tiredness (the energy bar) and anxiety fill up as they get worse, so lower is better. Close the game first.",
+    tiles: &[("Cash", "/intCash"), ("Tiredness", "/Energy"), ("Anxiety", "/Anxiety")],
     sections: &[
         Section { title: "Money", rows: &[("Cash", "/intCash"), ("Spent at the traveling van", "/CashSpentAtTravelingVan")] },
-        Section { title: "Meters", rows: &[("Maple syrup", "/MappleSyrup"), ("Poutine", "/Poutine"), ("Energy", "/Energy"), ("Anxiety", "/Anxiety")] },
+        Section { title: "Meters", rows: &[("Thirst", "/MappleSyrup"), ("Hunger", "/Poutine"), ("Tiredness", "/Energy"), ("Anxiety", "/Anxiety")] },
         Section { title: "Game", rows: &[("Hard mode", "/gameSaveData/isHardMode"), ("Permadeath", "/gameSaveData/isPermadeath"), ("Cheats activated", "/isCheatsActivated")] },
         Section { title: "Day and time", rows: &[("Day", "/NumberOfDays"), ("Hour", "/Hour"), ("Minute", "/Minute")] },
         Section {
@@ -164,8 +164,8 @@ pub(super) const KIDICARUS: Spec = Spec {
             title: tx("Statistics"),
             rows: &[
                 (tx("Times played"), "/Statistics/Times played"),
-                (tx("Total play time (in seconds)"), "/Statistics/Total play time (in seconds)"),
-                (tx("Total Solo play time (in seconds)"), "/Statistics/Total Solo play time (in seconds)"),
+                (tx("Total play time"), "/Statistics/Total play time"),
+                (tx("Total Solo play time"), "/Statistics/Total Solo play time"),
                 (tx("Hearts acquired"), "/Statistics/Hearts acquired"),
                 (tx("Weapons acquired"), "/Statistics/Weapons acquired"),
                 (tx("Powers acquired"), "/Statistics/Powers acquired"),

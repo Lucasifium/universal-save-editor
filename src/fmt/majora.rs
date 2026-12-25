@@ -156,7 +156,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     let fix = if at == SUM_JAPAN { fix_japan } else { fix_west };
     let mut doc = b.finish(KIND, Checksum::Touched(fix));
-    doc.rule(std::sync::Arc::new(super::zelda64::MagicMeter));
+    super::zelda64::MagicMeter::link(&mut doc);
     doc.rule(std::sync::Arc::new(Holders));
     Ok(doc.with_note(crate::i18n::tr("Close the emulator first. Health is in sixteenths of a heart. When a slot has an owl-statue save, that is the save the game loads, so it is the one shown and edited. Each edited save's sum is made again and its backup copy is updated.")))
 }
@@ -207,13 +207,13 @@ fn fix(d: &mut Vec<u8>, touched: &[usize], at: usize) {
             continue;
         }
         let has = |o: usize| touched.contains(&(base + o));
-        let u16_at = |d: &[u8], o: usize| u16::from_be_bytes([d[base + o], d[base + o + 1]]);
         if has(0x38) || has(0x39) {
             let cap = match d[base + 0x38] { 0 => 0, 1 => 48, _ => 96 };
             d[base + 0x39] = d[base + 0x39].min(cap);
         }
-        if has(0x34) || has(0x42) {
-            d[base + 0xd3] = if d[base + 0x42] != 0 { (u16_at(d, 0x34) / 16) as u8 } else { 0 };
+        // How many hearts have the white border: all twenty once Double Defense is had.
+        if has(0x42) {
+            d[base + 0xd3] = if d[base + 0x42] != 0 { 20 } else { 0 };
         }
         // The sword in Link's hand is the item on the B button, kept beside the sword he owns.
         // The Japanese game keeps another byte there, which is left alone.
@@ -277,6 +277,17 @@ mod tests {
         let out = doc.to_bytes().unwrap();
         assert_eq!(from_gci(&out).unwrap()[0x8d], 0x32);
         assert_eq!(out.len(), g.len());
+    }
+
+    /// Double Defense borders all twenty hearts, and the owl save's clock is shown in hours.
+    #[test]
+    fn double_defense_and_the_hour() {
+        let mut doc = parse(&sample()).unwrap();
+        doc.set("/Slot 1/General/Double Defense", "Acquired".into()).unwrap();
+        doc.set("/Slot 1/General/Owl File/Hour", 12.into()).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert_eq!(out[0xd3], 20);
+        assert_eq!(out[0x0c..0x0e], (12u16 * 2731).to_be_bytes());
     }
 
     /// A new sword is also put on the B button.

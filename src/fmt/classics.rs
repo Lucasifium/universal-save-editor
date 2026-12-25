@@ -230,6 +230,20 @@ fn wario2_copies(d: &mut Vec<u8>, was: &[u8]) {
     }
 }
 
+/// Sonic Rush writes each state twice, one copy after the other: a twin that matched the copy
+/// being edited keeps matching it.
+fn rush_copies(d: &mut Vec<u8>, was: &[u8]) {
+    let changed: Vec<usize> = (0..d.len()).filter(|&i| d[i] != was[i]).collect();
+    let (Some(&first), Some(Checksum::Touched(seal_copy))) = (changed.first(), more::seal_of("sr")) else { return };
+    seal_copy(d, &changed);
+    // The first bytes of a copy are the file's name in the first one only.
+    let copy = first / 0x320;
+    let (from, to) = (copy * 0x320 + 0xC, (copy ^ 1) * 0x320 + 0xC);
+    if was.get(to..to + 0x314) == was.get(from..from + 0x314) {
+        d.copy_within(from..from + 0x314, to);
+    }
+}
+
 /// Wario Land 3 keeps its block of values a second time 0x800 bytes on.
 fn wario3_copy(d: &mut Vec<u8>, was: &[u8]) {
     seal_all(d);
@@ -256,8 +270,10 @@ fn newest(d: &[u8], magic: &[u8], copies: usize) -> Option<usize> {
     }
     let all = (0..copies).map(|i| i * 0x1000).filter(|&at| has(d, at, magic));
     if magic == b"PIRO" {
-        // The first game fills them in order and starts over: the last one of the first run counts.
-        return (0..copies).map(|i| i * 0x1000).take_while(|&at| has(d, at, magic)).last();
+        // The first game fills them in order and starts over, erasing the one after the newest: the
+        // last one of the first run counts, which starts at the second copy while the first is erased.
+        let from = usize::from(!has(d, 0, magic));
+        return (from..copies).map(|i| i * 0x1000).take_while(|&at| has(d, at, magic)).last();
     }
     all.max_by_key(|&at| (le32_or_0(d, at + 4), usize::MAX - at))
 }
@@ -402,7 +418,12 @@ fn read_save(d: &[u8], outer: Option<(&[u8], super::fields::Wrap)>) -> Option<Tr
             // The options were never written.
             continue;
         }
-        for (column, base) in &columns(key, r.group, d, &slots) {
+        let mut shown = columns(key, r.group, d, &slots);
+        if key == "wl4" && r.name == "Super Hard Mode" {
+            // It is in the header of the file, one for both slots.
+            shown = vec![("Value".to_string(), 0)];
+        }
+        for (column, base) in &shown {
             // Resident Evil Zero's items and their amounts share a list.
             let path = match (key, r.group) {
                 ("re0", "Items") => [r.group, r.name, "Item"],
@@ -496,6 +517,7 @@ fn read_save(d: &[u8], outer: Option<(&[u8], super::fields::Wrap)>) -> Option<Tr
         "wl2" => Checksum::Against(wario2_copies),
         "wl3" => Checksum::Against(wario3_copy),
         "wl4" => Checksum::Against(wario4_copy),
+        "sr" => Checksum::Against(rush_copies),
         "re0" => Checksum::Touched(|d, at| {
             // Someone whose item in hand was swapped holds nothing.
             let first = self::slots("re0", d).first().map_or(0, |s| s.1.wrapping_add(0x114B8));
@@ -792,6 +814,22 @@ fn dkc2_done(d: &[u8], at: usize) -> u32 {
 mod tests {
     use super::*;
 
+    #[test]
+    fn the_twin_of_a_sonic_rush_copy_changes_with_it() {
+        let mut d = vec![0; 0x2000];
+        put(&mut d, 0, b"sonic_rush_");
+        for copy in [0, 0x320] {
+            d[copy + 0x10] = 1;
+            let sum = crate::fmt::crc32(&d[copy + 0x10..copy + 0x320]);
+            put(&mut d, copy + 0xC, &sum.to_le_bytes());
+        }
+        let mut doc = parse(&d).unwrap();
+        doc.set("/Characters/Lives: Sonic/Value", 9.into()).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert_eq!((out[0x1A], out[0x33A]), (9, 9));
+        assert_eq!(out[0xC..0x320], out[0x32C..0x640]);
+    }
+
     /// A small save of a game with one slot in use, sealed.
     fn sample(key: &str) -> Vec<u8> {
         if more::seal_of(key).is_some() {
@@ -907,8 +945,8 @@ mod tests {
         for (i, (p, v)) in paths.iter().enumerate() {
             // A career with nobody beaten has no wins to change.
             skipped += usize::from(doc.kind_name == more::PUNCH && p.contains("/Wins/") && doc.range(p).is_none());
-            // Everything worn is only shown.
-            let shown = [more::quests::FORCE, more::quests::ARK, more::quests::ACTRAISER, more::voyages::SONIC, more::voyages::PHANTASIA].contains(&doc.kind_name.as_str()) && !doc.editable.contains_key(p);
+            // Everything worn, and what the game works out again, is only shown.
+            let shown = [more::quests::FORCE, more::quests::ARK, more::quests::ACTRAISER, more::voyages::SONIC, more::voyages::PHANTASIA, more::PHANTASY].contains(&doc.kind_name.as_str()) && !doc.editable.contains_key(p);
             skipped += usize::from(shown);
             let Some(new) = other(p, v) else { continue };
             // The items of Phantasy Star share the room of one bag, a career starts over with nobody beaten, and a Chao with a color is no jewel.
@@ -960,6 +998,18 @@ mod tests {
         let out = changed(&d, "/Status/Money/Slot 1");
         assert_ne!(&out[0x100..0x2E0], &d[0x100..0x2E0]);
         assert_eq!(&out[0x300..0x4E0], &out[0x100..0x2E0]);
+
+        // Super Hard Mode is in the header, once for both slots.
+        d[0x500] = 1;
+        let mut doc = parse(&d).unwrap();
+        assert!(doc.view.pointer("/Status/Super Hard Mode/Slot 2").is_none());
+        doc.set("/Status/Super Hard Mode/Value", true.into()).unwrap();
+        assert_eq!(doc.to_bytes().unwrap()[0xA], d[0xA] | 1);
+
+        // Beating Golden Diva sets bit 4 of her stage's flags.
+        let mut doc = parse(&d).unwrap();
+        doc.set("/Levels/Golden Diva: Defeated/Slot 1", true.into()).unwrap();
+        assert_eq!(doc.to_bytes().unwrap()[0x1AC], d[0x1AC] | 0x10);
     }
 
     /// The save with one amount raised.
@@ -968,6 +1018,17 @@ mod tests {
         let now = doc.view.pointer(path).and_then(serde_json::Value::as_i64).unwrap();
         doc.set(path, (now + 10).into()).unwrap();
         doc.to_bytes().unwrap()
+    }
+
+    #[test]
+    fn sonic_advance_opens_with_its_first_copy_erased() {
+        let mut d = vec![0; 0x10000];
+        for copy in 1..10 {
+            put(&mut d, copy * 0x1000, b"PIRO");
+        }
+        assert_eq!(newest(&d, b"PIRO", 10), Some(0x9000));
+        d[0x2000] = 0;
+        assert_eq!(newest(&d, b"PIRO", 10), Some(0x1000));
     }
 
     #[test]
@@ -1083,6 +1144,12 @@ mod tests {
         assert!(doc.editable.contains_key("/Items/Button A/Slot 1"));
         assert!(!doc.editable.contains_key("/Items/Tunic/Slot 1"));
         assert!(!doc.editable.contains_key("/Photos/Photo 1/Slot 1"));
+        // The four dungeon keys follow the byte after the seashells' neighbour, one each.
+        let mut doc = doc;
+        doc.set("/Key items/Tail Key/Slot 1", true.into()).unwrap();
+        doc.set("/Key items/Bird Key/Slot 1", true.into()).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert_eq!(out[0x415..0x41A], [0, 1, 0, 0, 1]);
     }
 
     /// A file that ends right after the marks of a game's slots.

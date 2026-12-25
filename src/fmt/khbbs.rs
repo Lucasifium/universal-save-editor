@@ -75,7 +75,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     b.ranged(&["Character", "Level"], STATS + 0x0C, Kind::U16, 1, 99);
     b.ranged(&["Character", "Experience"], STATS, Kind::U32, 0, 2_304_666);
     b.ranged(&["Character", "Munny"], STATS + 4, Kind::U32, 0, 999_999);
-    for (n, at) in [("Strength", 0x2E), ("Magic", 0x18), ("Defense", 0x1A), ("Max HP", 0x10)] {
+    // 0x10 of the stats is the max HP before HP Boost; 0x0E is the figure with it.
+    for (n, at) in [("Strength", 0x2E), ("Magic", 0x18), ("Defense", 0x1A), ("Max HP", 0x0E)] {
         b.info(&["Character", n], le16(d, STATS + at));
     }
     b.info(&["Character", "Arena medals"], le32(d, STATS + 8));
@@ -178,6 +179,9 @@ mod tests {
         d[WHO] = 2;
         d[DIFFICULTY] = 1;
         d[STATS + 0x0C] = 10;
+        // Max HP with HP Boost, and without it.
+        d[STATS + 0x0E] = 111;
+        d[STATS + 0x10] = 86;
         // Fire at level 2, and Blizzard with a crystal's ability on it.
         d[record(0)..record(0) + 6].copy_from_slice(&[0x83, 0, 2, 0, 90, 0]);
         d[record(1)..record(1) + 8].copy_from_slice(&[0x8A, 0, 1, 0, 0, 0, 0xCB, 1]);
@@ -191,6 +195,7 @@ mod tests {
         let d = save();
         let mut t = parse(&d).unwrap();
         assert!(t.to_bytes().unwrap() == d);
+        assert_eq!(t.view.pointer("/Character/Max HP").unwrap(), 111);
         assert!(!t.editable.contains_key("/Commands/Magic commands/Blizzard"));
         assert!(!t.view["Commands"]["Attack commands"].as_object().unwrap().contains_key("Chaos Blade"), "Terra's own");
         t.set("/Commands/Magic commands/Fire", "Level 3".into()).unwrap();

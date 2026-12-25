@@ -39,10 +39,10 @@ rows = [
 [[sections]]
 title = "Shards"
 rows = [
-    ["Fire shards", "/GS_value/16"],
-    ["Ice shards", "/GS_value/17"],
-    ["Poison shards", "/GS_value/18"],
-    ["Shadow shards", "/GS_value/19"],
+    ["Fire shards", "/GS_value/18"],
+    ["Ice shards", "/GS_value/19"],
+    ["Poison shards", "/GS_value/17"],
+    ["Shadow shards", "/GS_value/16"],
     ["Lava shards", "/GS_value/20"],
     ["Earth shards", "/GS_value/23"],
     ["Blood shards", "/GS_value/24"],

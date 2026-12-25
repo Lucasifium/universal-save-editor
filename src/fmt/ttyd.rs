@@ -60,7 +60,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             ("Star Power", 0x1349a, 800),
             ("Star Power (max)", 0x1349c, 800),
         ] {
-            b.ranged(&[slot, "Mario", key], s + at, Kind::U16, 0, hi);
+            // Free BP is a signed count: it goes below zero when badges cost more than Max BP.
+            let kind = if key == "BP" { Kind::I16 } else { Kind::U16 };
+            b.ranged(&[slot, "Mario", key], s + at, kind, 0, hi);
         }
         // The game adds the badges' bonus to a base figure kept further on, so the base moves
         // with the maximum and the bonus stays as it is.
@@ -130,6 +132,14 @@ mod tests {
         let out = doc.to_bytes().unwrap();
         assert_eq!((out[0x13493 + 2 * SLOT], out[0x134af + 2 * SLOT]), (50, 45));
         assert_eq!(&out[..2 * SLOT], &d[..2 * SLOT]);
+    }
+
+    #[test]
+    fn free_bp_below_zero_reads_as_such() {
+        let mut d = sample();
+        d[0x134b2..0x134b4].copy_from_slice(&(-101i16).to_be_bytes());
+        fix(&mut d, &[FROM]);
+        assert_eq!(parse(&d).unwrap().view.pointer("/Slot 1/Mario/BP").unwrap(), -101);
     }
 
     /// Runs of edits, those that add or remove something included, save and read back.

@@ -10,7 +10,7 @@ tiles = []
 title = "Missions"
 path = "/StatTrackingMapSave"
 name = []
-cols = [["Best time (seconds)", "/CompletionTime"], ["All enemies killed", "/bWereAllEnemiesKilled"], ["No enemy killed", "/bWasNoEnemyKilled"], ["Alarm raised", "/bWasGlobalAlarmSetOff"], ["Every trap used", "/bWasEveryEnvKillUsed"]]
+cols = [["Best time (seconds)", "/CompletionTime"], ["All enemies killed", "/bWereAllEnemiesKilled"], ["No enemy killed", "/bWasNoEnemyKilled"], ["Alarm raised", "/bWasGlobalAlarmSetOff"], ["Every environmental kill used", "/bWasEveryEnvKillUsed"]]
 names = [
     ["BritishCompound", "British Compound"],
     ["Weatherstation", "Weather Station"],

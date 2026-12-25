@@ -182,9 +182,9 @@ pub(super) const ROR2: Spec = Spec {
     tab: "Survivor",
     accent: (110, 160, 230),
     kind: Some("XML"),
-    markers: &["/UserProfile/coins", "/UserProfile/totalRunCount"],
+    markers: &["/UserProfile/coins", "/UserProfile/totalRunSeconds"],
     subtitle: "A profile XML from Steam\\userdata\\<account>\\632360\\remote\\UserProfiles. Lunar coins and the profile's totals. Unlocked achievements, discovered items and the logbook are space-separated lists in the Tree; the per-stat table is under UserProfile > stats.",
-    tiles: &[("Lunar coins", "/UserProfile/coins"), ("Runs", "/UserProfile/totalRunCount"), ("Coins collected", "/UserProfile/totalCollectedCoins")],
+    tiles: &[("Lunar coins", "/UserProfile/coins"), ("Coins collected", "/UserProfile/totalCollectedCoins")],
     sections: &[
         Section {
             title: "Profile",
@@ -192,7 +192,6 @@ pub(super) const ROR2: Spec = Spec {
                 ("Name", "/UserProfile/name"),
                 ("Lunar coins", "/UserProfile/coins"),
                 ("Lunar coins collected (total)", "/UserProfile/totalCollectedCoins"),
-                ("Runs played", "/UserProfile/totalRunCount"),
                 ("Run time (seconds)", "/UserProfile/totalRunSeconds"),
                 ("Time alive (seconds)", "/UserProfile/totalAliveSeconds"),
                 ("Time logged in (seconds)", "/UserProfile/totalLoginSeconds"),

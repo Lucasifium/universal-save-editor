@@ -165,6 +165,7 @@ mod tests {
         assert!(looks(&d));
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
+        assert!(doc.set("/General/Coins (stored as tenths: 10 per coin)", 10_000.into()).is_err());
         doc.set("/General/Coins (stored as tenths: 10 per coin)", 5000.into()).unwrap();
         doc.set("/Unlocked challengers/Roy", "Unlocked".into()).unwrap();
         let out = doc.to_bytes().unwrap();

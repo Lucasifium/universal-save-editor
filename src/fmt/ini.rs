@@ -22,7 +22,12 @@ struct IniBackend {
     raw: Vec<u8>,
     leaves: Vec<Leaf>,
     dumps: Vec<Dump>,
+    /// Whether this is a Pizza Tower `saveData.ini`.
+    pizza_tower: bool,
 }
+
+/// Pizza Tower works this out from the rest of the file and writes it anew with every save.
+const COMPLETION: &str = "/Game/percent";
 
 impl Backend for IniBackend {
     fn normalize(&self, leaf: usize, v: Value) -> Value {
@@ -58,6 +63,10 @@ impl Backend for IniBackend {
             return Err("INI values can't contain line breaks".into());
         }
         Ok(())
+    }
+
+    fn read_only_reason(&self, _view: &Value, ptr: &str) -> Option<String> {
+        (self.pizza_tower && ptr == COMPLETION).then(|| crate::i18n::tr("The game works Completion % out again from the levels, toppins, treasures, secrets and ranks every time it saves.").to_string())
     }
 
     fn clone_box(&self) -> Box<dyn Backend> {
@@ -149,7 +158,11 @@ pub fn parse(text: &str, ext: &str) -> Result<TreeDoc, String> {
     if kv == 0 || !(by_ext || looks_ini) {
         return Err("not an INI file".into());
     }
-    let backend = IniBackend { raw: text.as_bytes().to_vec(), leaves, dumps };
+    let pizza_tower = ["Highscore", "Ranks", "Secret", "Treasure"].iter().all(|s| root.get(*s).is_some_and(Value::is_object)) && root.get("Game").is_some_and(|g| g.get("percent").is_some());
+    if pizza_tower {
+        editable.remove(COMPLETION);
+    }
+    let backend = IniBackend { raw: text.as_bytes().to_vec(), leaves, dumps, pizza_tower };
     Ok(TreeDoc::new(Value::Object(root), editable, "INI / config", Box::new(backend)))
 }
 
@@ -187,6 +200,17 @@ mod tests {
         assert!(doc.set("/Save/Inv/n", Value::from(1i64 << 40)).is_err());
         let again = parse(std::str::from_utf8(&doc.to_bytes().unwrap()).unwrap(), "ini").unwrap();
         assert_eq!(again.view, doc.view);
+    }
+
+    #[test]
+    fn pizza_tower_completion_is_shown_only() {
+        let text = "[Game]\npercent=\"86.000000\"\nenemies=\"10.000000\"\n[Highscore]\n[Ranks]\n[Secret]\n[Treasure]\n";
+        let mut doc = parse(text, "ini").unwrap();
+        assert_eq!(doc.view.pointer(COMPLETION), Some(&Value::from("86.000000")));
+        assert!(!doc.editable.contains_key(COMPLETION));
+        assert!(!doc.read_only_reason(COMPLETION).is_empty());
+        doc.set("/Game/enemies", Value::from("11.000000")).unwrap();
+        assert_eq!(doc.to_bytes().unwrap(), text.replace("10.000000", "11.000000").as_bytes());
     }
 
     #[test]

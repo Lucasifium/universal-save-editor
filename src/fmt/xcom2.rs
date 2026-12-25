@@ -498,7 +498,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         for (tag, label, kind) in [
             ("m_SoldierRank", "Rank", Kind::I32),
             ("iNumMissions", "Missions", Kind::I32),
-            ("KillCount", "Kills", Kind::F32),
+            // The weighed tally promotions go by. The number on the soldier's page is the length
+            // of the KilledUnits list.
+            ("KillCount", "Kills toward promotion", Kind::F32),
             ("SpentAbilityPoints", "Spent ability points", Kind::I32),
             ("AbilityPoints", "Ability points", Kind::I32),
         ] {
@@ -602,8 +604,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             let r: Vec<&str> = pp.iter().map(String::as_str).collect();
             b.info(&r, Value::Array(rows));
         }
-        // CharacterStats[i]: { Type, CurrentValue, MaxValue, BaseMaxValue }. The editor shows
-        // MaxValue; Current and BaseMax follow it.
+        // CharacterStats[i]: { Type, CurrentValue, MaxValue, BaseMaxValue, mods }. MaxValue is
+        // BaseMaxValue plus what gear and training add (StatModAmounts). The editor shows
+        // MaxValue; CurrentValue follows it, and BaseMaxValue follows it less the bonus.
         for st in p.iter().filter(|x| x.name == "CharacterStats" && x.ty == "StructProperty") {
             let Some(s) = st.sub.first() else { continue };
             let Some(ty) = get(s, "Type").and_then(|t| t.name_value(d)) else { continue };
@@ -612,9 +615,15 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             let pp = vec!["Soldiers".to_string(), key.clone(), "Stats".to_string(), stat_label(&ty)];
             let r: Vec<&str> = pp.iter().map(String::as_str).collect();
             b.field(&r, max, Kind::F32);
-            for k in ["CurrentValue", "BaseMaxValue"] {
-                if let Some(at) = floats(k) {
-                    b.mirror(&r, at);
+            if let Some(at) = floats("CurrentValue") {
+                b.mirror(&r, at);
+            }
+            if let Some(at) = floats("BaseMaxValue") {
+                let read = |at: usize| d.get(at..at + 4).map(|x| f32::from_le_bytes([x[0], x[1], x[2], x[3]]));
+                match read(max).zip(read(at)).map(|(m, base)| m - base) {
+                    Some(bonus) if bonus == 0.0 => b.mirror(&r, at),
+                    Some(bonus) if bonus.fract() == 0.0 => b.mirror_less(&r, at, bonus as i64),
+                    _ => {}
                 }
             }
         }
@@ -625,12 +634,12 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     if chimera {
         return Ok(b.finish("XCOM 2 game data", Checksum::None).with_note(
-            crate::i18n::tx("Agents (rank, kills, missions, stats) can be changed. A stat sets its current, maximum and base value together. Values the game left at their default aren't written in the save, so they can't be changed here. Credits and intel aren't found yet."),
+            crate::i18n::tx("Agents (rank, kills, missions, stats) can be changed. A stat sets its current and maximum value; a bonus already counted in it stays a bonus. Values the game left at their default aren't written in the save, so they can't be changed here. Credits and intel aren't found yet."),
         ));
     }
     Ok(b.finish_with("XCOM 2 game data", Checksum::None, Some(post)).with_note(
-        crate::i18n::tx("HQ resources and soldiers (rank, kills, missions, stats) can be changed. A stat sets its current, maximum and base \
-         value together. Values the game left at their default aren't written in the save, so they can't be changed here."),
+        crate::i18n::tx("HQ resources and soldiers (rank, kills, missions, stats) can be changed. A stat sets its current and maximum value; a bonus \
+         already counted in it stays a bonus. Values the game left at their default aren't written in the save, so they can't be changed here."),
     ))
 }
 
@@ -793,6 +802,21 @@ pub(crate) mod tests {
         let mut back = back;
         back.set(&format!("/Soldiers/{}/Forget ability/Rank 1.2: PistolStandardShot", crate::tree::esc(&key)), json!("Forget")).unwrap();
         assert_eq!(back.to_bytes().unwrap(), d);
+    }
+
+    #[test]
+    fn a_stat_bonus_is_kept_above_the_base() {
+        let mut d = sample();
+        // The HP base under its maximum of 6: a bonus of 2.
+        let key = b"BaseMaxValue\0";
+        let tag = d.windows(key.len()).position(|w| w == key).unwrap();
+        let at = tag + d[tag..].windows(4).position(|w| w == 6f32.to_le_bytes()).unwrap();
+        d[at..at + 4].copy_from_slice(&4f32.to_le_bytes());
+        let mut doc = parse(&d).unwrap();
+        let key = doc.view["Soldiers"].as_object().unwrap().keys().find(|k| k.contains("Ana")).unwrap().clone();
+        doc.set(&format!("/Soldiers/{}/Stats/HP", crate::tree::esc(&key)), json!(20.0)).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert_eq!(out[at..at + 4], 18f32.to_le_bytes());
     }
 
     #[test]
@@ -960,13 +984,13 @@ mod chimera_tests {
         let (name, a) = agents.iter().next().unwrap();
         println!("{name}: {a}");
         let esc = crate::tree::esc(name);
-        doc.set(&format!("/Soldiers/{esc}/Kills"), serde_json::json!(77)).unwrap();
+        doc.set(&format!("/Soldiers/{esc}/Kills toward promotion"), serde_json::json!(77)).unwrap();
         let content = Content::Tree(doc);
         let bytes = encode(&d.layers, &content).unwrap();
         let back = decode_with(&bytes, &opts).content;
         assert!(verified(&back, &content));
         let Content::Tree(t) = back else { panic!() };
-        assert_eq!(t.view["Soldiers"][name]["Kills"].as_f64(), Some(77.0));
+        assert_eq!(t.view["Soldiers"][name]["Kills toward promotion"].as_f64(), Some(77.0));
     }
 }
 

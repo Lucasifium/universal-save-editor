@@ -69,7 +69,10 @@ pub(super) fn prepare(path: &Path, decoded: formats::Decoded) -> Prepared {
         }
     }
     if let Some(h) = &decoded.hint {
-        note = format!(" {h}");
+        // A card or cartridge file's hint is about the file around the save, so the note about
+        // the save itself comes before it.
+        let around = decoded.layers.iter().any(formats::Layer::holds_console_save);
+        note = if around { format!("{note} {}", crate::i18n::tr_any(h)) } else { format!(" {h}") };
     }
     let screens = match &decoded.content {
         Content::Tree(t) => crate::game_ui::fitting(&t.kind_name, &t.view, path),
@@ -502,5 +505,25 @@ pub(super) fn io_reason(e: &std::io::Error) -> String {
         ErrorKind::NotFound => crate::i18n::tr("there is no file there (it may have been moved, renamed or deleted)").to_string(),
         ErrorKind::PermissionDenied => crate::i18n::tr("this program isn't allowed to read it (check the file's permissions, or close the game or program using it)").to_string(),
         _ => e.to_string(),
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    /// A save on a memory card shows its own note and the card's; elsewhere the hint stands alone.
+    #[test]
+    fn a_card_keeps_the_note_about_the_save() {
+        let (save, file) = ("About the save.", "About the file.");
+        let note = |layers| {
+            let mut b = crate::fmt::fields::Builder::new(&[0; 4]);
+            b.info(&["Info", "Title"], "x");
+            let doc = b.finish("Test save", crate::fmt::fields::Checksum::None).with_note(save);
+            let decoded = formats::Decoded { layers, content: Content::Tree(Box::new(doc)), zip_entries: vec![], hint: Some(file.into()) };
+            prepare(Path::new("test.sav"), decoded).note.trim().to_string()
+        };
+        assert_eq!(note(vec![formats::Layer::Vms { off: 0 }]), "About the save. About the file.");
+        assert_eq!(note(vec![formats::Layer::Gzip]), "About the file.");
     }
 }

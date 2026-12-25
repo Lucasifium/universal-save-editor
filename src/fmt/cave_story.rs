@@ -24,6 +24,8 @@ const WEAPONS: [&str; 14] = [
     "Super Missile Launcher", "(unused 11)", "Nemesis", "Spur",
 ];
 
+const SPUR: u32 = 13;
+
 const ITEMS: [&str; 40] = [
     "", "Arthur's Key", "Map System", "Santa's Key", "Silver Locket", "Beast Fang", "Life Capsule", "ID Card", "Jellyfish Juice",
     "Rusty Key", "Gum Key", "Gum Base", "Charcoal", "Explosive", "Puppy", "Life Pot", "Cure-All", "Clinic Key", "Booster 0.8",
@@ -80,8 +82,14 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             let key = format!("Weapon {}", w + 1);
             let p = |f: &'static str| [s, "Weapons", key.as_str(), f];
             b.named(&p("Type"), at, Kind::U32, &WEAPONS);
-            b.ranged(&p("Level"), at + 4, Kind::U32, 0, 3);
-            b.ranged(&p("Energy"), at + 8, Kind::U32, 0, 100);
+            // The game puts the Spur back to level 1 with no energy whenever it is not charging.
+            if le32(d, at) == SPUR {
+                b.info(&p("Level"), le32(d, at + 4));
+                b.info(&p("Energy"), le32(d, at + 8));
+            } else {
+                b.ranged(&p("Level"), at + 4, Kind::U32, 0, 3);
+                b.ranged(&p("Energy"), at + 8, Kind::U32, 0, 100);
+            }
             b.ranged(&p("Max ammo (0 = unlimited)"), at + 12, Kind::U32, 0, 999);
             b.ranged(&p("Ammo"), at + 16, Kind::U32, 0, 999);
         }
@@ -139,5 +147,15 @@ mod tests {
         let doc = parse(&f).unwrap();
         assert_eq!(doc.view.pointer("/Profile/Health"), Some(&Value::from(3)));
         assert!(doc.view.pointer("/Profile/Difficulty").is_none());
+
+        let mut spur = f.clone();
+        spur[0x38] = 13;
+        let doc = parse(&spur).unwrap();
+        assert_eq!(doc.view.pointer("/Profile/Weapons/Weapon 1/Level"), Some(&Value::from(1)));
+        assert_eq!(doc.view.pointer("/Profile/Weapons/Weapon 1/Energy"), Some(&Value::from(0)));
+        assert!(!doc.editable.contains_key("/Profile/Weapons/Weapon 1/Level"));
+        assert!(!doc.editable.contains_key("/Profile/Weapons/Weapon 1/Energy"));
+        assert!(doc.editable.contains_key("/Profile/Weapons/Weapon 1/Type"));
+        assert!(doc.editable.contains_key("/Profile/Weapons/Weapon 2/Level"));
     }
 }

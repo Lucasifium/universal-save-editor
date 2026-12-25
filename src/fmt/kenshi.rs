@@ -295,7 +295,8 @@ pub fn parse_platoon(d: &[u8]) -> Result<TreeDoc, String> {
             }
             for (k, label) in ATTRIBUTES {
                 if let Some(at) = stats.float(k) {
-                    b.ranged(&["Members", m, "Attributes", label], at, Kind::F32, 0, 100);
+                    // Like skills, one a character never used can sit below zero.
+                    b.ranged(&["Members", m, "Attributes", label], at, Kind::F32, -100, 100);
                 }
             }
             // Skills a character never trained sit a little below zero in the game's own saves.
