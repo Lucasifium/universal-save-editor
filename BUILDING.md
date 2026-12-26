@@ -1,6 +1,8 @@
 # Building from source
 
-You need a recent stable Rust toolchain.
+You need Rust through `rustup`. It installs the version named in `rust-toolchain.toml` by itself.
+
+The version is fixed because Rust 1.99 to 1.100.1 produce wrong code for some save formats in optimised builds.
 
     cargo run --release -- path/to/savefile    # run (path is optional)
     cargo build --release                      # build

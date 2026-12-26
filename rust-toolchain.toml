@@ -1,0 +1,5 @@
+# Rust 1.99 to 1.100.1 (LLVM 23.1.1 to 23.1.5) can compile a loop that looks up a table by the
+# previous byte into wrong code at opt-level 2 and 3. 1.98 and LLVM 23.1.8 are not affected.
+# Before moving on, run the tests with the plain release profile (opt-level 3).
+[toolchain]
+channel = "1.98.0"
