@@ -16,6 +16,8 @@ const FIRST: usize = 0x2040;
 const BLOCK: usize = 0x2000;
 const KEY: [u8; 13] = [0x26, 0xff, 0xe8, 0xef, 0x42, 0xd6, 0x01, 0x54, 0x14, 0xa3, 0x80, 0xfd, 0x6e];
 
+// Not inlined: with optimisations on, the compiler produced wrong output when these were folded into the loops.
+#[inline(never)]
 fn unshuffle(e: u8, mode: u8) -> u8 {
     let e = u32::from(e);
     let d = match mode {
@@ -30,6 +32,7 @@ fn unshuffle(e: u8, mode: u8) -> u8 {
     (d & 0xff) as u8
 }
 
+#[inline(never)]
 fn shuffle(e: u8, mode: u8) -> u8 {
     let e = u32::from(e);
     let d = match mode {
