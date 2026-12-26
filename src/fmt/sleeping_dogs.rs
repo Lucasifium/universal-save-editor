@@ -27,11 +27,13 @@ const KEY: [u8; 32] = [
 const INTS: usize = 3;
 
 /// (label, value name, largest value)
-const FIELDS: [(&str, &str, i64); 4] = [
+const FIELDS: [(&str, &str, i64); 6] = [
     ("Money", "Money", 99_999_999),
     ("Face XP", "Standing", 50_000),
     ("Cop XP", "CopXP", 50_000),
     ("Triad XP", "TriadXP", 50_000),
+    ("Cop upgrade points", "CopUpgradePoint", 999),
+    ("Triad upgrade points", "TriadUpgradePoint", 999),
 ];
 
 fn crc(d: &[u8]) -> u32 {
@@ -183,7 +185,7 @@ mod tests {
             rec[0x20..0x28].copy_from_slice(&((data + 4 * i) as i64 - (r + 0x20) as i64).to_le_bytes());
             body.extend(rec);
         }
-        for v in [2_379_842i32, 50_000, 12_000, 300] {
+        for v in [2_379_842i32, 50_000, 12_000, 300, 10, 9] {
             body.extend(v.to_le_bytes());
         }
         p.extend(&body);
@@ -209,11 +211,14 @@ mod tests {
         doc.set("/Wei/Money", Value::from(50_000_000)).unwrap();
         doc.set("/Wei/Triad XP", Value::from(50_000)).unwrap();
         assert!(doc.set("/Wei/Cop XP", Value::from(60_000)).is_err());
+        assert_eq!(doc.view.pointer("/Wei/Cop upgrade points").unwrap(), 10);
+        doc.set("/Wei/Triad upgrade points", Value::from(40)).unwrap();
         let out = doc.to_bytes().unwrap();
         let back = parse(&out).unwrap();
         assert_eq!(back.view.pointer("/Wei/Money").unwrap(), 50_000_000);
         assert_eq!(back.view.pointer("/Wei/Triad XP").unwrap(), 50_000);
         assert_eq!(back.view.pointer("/Wei/Face XP").unwrap(), 50_000);
+        assert_eq!(back.view.pointer("/Wei/Triad upgrade points").unwrap(), 40);
     }
 
     /// Runs of edits, those that add or remove something included, save and read back.

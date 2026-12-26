@@ -23635,6 +23635,12 @@ Tree of Wisdom height (feet)
 Triad XP
 = XP Triple Triad
 
+Cop upgrade points
+= Punti potenziamento polizia
+
+Triad upgrade points
+= Punti potenziamento Triade
+
 Triple Jump
 = Salto triplo
 
@@ -39294,7 +39300,7 @@ e.g. grape
 Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, equipment, support skills, learned job skills, and item counts by name, changed in place
 = Schermata di gioco: denaro (foglie), livello, EXP, JP e PS/PA attuali degli otto viaggiatori, equipaggiamento, abilità di supporto, abilità del mestiere imparate e quantità di oggetti per nome, modificati sul posto.
 
-Game screen: money and face, cop and triad XP. The save is unscrambled and scrambled again, with its checksum, on save
+Game screen: money and face, cop and triad XP and upgrade points. The save is unscrambled and scrambled again, with its checksum, on save
 = Schermata di gioco: denaro e XP faccia, polizia e triade. Il salvataggio viene decifrato e rimescolato di nuovo, con il suo checksum, al salvataggio
 
 Game screen: money, Adventure level and completions, Crazy Dave's shop, supplies, Survival progress, the Zen Garden's plants, and the mini-game and puzzle trophies (with Win all buttons)
