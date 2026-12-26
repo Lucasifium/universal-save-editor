@@ -283,6 +283,12 @@ impl App {
         // Android: bring up the on-screen keyboard while a text field has focus.
         #[cfg(target_os = "android")]
         {
+            // Enter on the keyboard finishes the entry: let go of the field so the keyboard closes.
+            if self.keyboard_shown && ctx.input(|i| i.key_pressed(egui::Key::Enter)) {
+                if let Some(id) = ctx.memory(|m| m.focused()) {
+                    ctx.memory_mut(|m| m.surrender_focus(id));
+                }
+            }
             let wants = ctx.wants_keyboard_input();
             if wants != self.keyboard_shown {
                 self.keyboard_shown = wants;

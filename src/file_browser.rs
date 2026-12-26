@@ -145,8 +145,11 @@ impl FileBrowser {
                 }
                 ui.horizontal_wrapped(|ui| {
                     let mut target = None;
+                    // Only the most specific place is marked, so a tap on another one is clearly a move.
+                    let here = self.places.iter().filter(|(_, p)| self.dir.starts_with(p)).map(|(_, p)| p.components().count()).max();
                     for (label, p) in &self.places {
-                        if ui.selectable_label(self.dir.starts_with(p), label).clicked() {
+                        let marked = self.dir.starts_with(p) && Some(p.components().count()) == here;
+                        if ui.selectable_label(marked, label).clicked() {
                             target = Some(p.clone());
                         }
                     }
@@ -160,7 +163,8 @@ impl FileBrowser {
                             self.go(p);
                         }
                     }
-                    ui.label(RichText::new(self.dir.display().to_string()).monospace());
+                    let path = self.dir.display().to_string();
+                    ui.add(egui::Label::new(RichText::new(&path).monospace()).truncate()).on_hover_text(path);
                 });
                 ui.separator();
 
