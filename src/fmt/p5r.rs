@@ -209,8 +209,9 @@ const SOCIAL_NAMES: [&str; 5] = ["Knowledge", "Charm", "Proficiency", "Guts", "K
 /// Confidants: 23 slots of 16 bytes, the Confidant's number at +6, rank +8, points +10.
 const CONFIDANTS: usize = 0x136A0;
 /// Confidant numbers, their arcana and who they are; `false` = the story raises the rank
-/// (shown, not changed).
-const CONFIDANT_NAMES: [(u16, &str, bool); 24] = [
+/// (shown, not changed). Confidants who stay friends (no romance) switch to a second number, and
+/// Kasumi/Sumire have a second pair, so those are listed too.
+const CONFIDANT_NAMES: [(u16, &str, bool); 37] = [
     (1, "Fool (Igor)", false),
     (2, "Magician (Morgana)", false),
     (3, "Priestess (Makoto)", true),
@@ -235,6 +236,19 @@ const CONFIDANT_NAMES: [(u16, &str, bool); 24] = [
     (33, "Faith (Kasumi)", true),
     (35, "Councillor (Maruki)", true),
     (36, "Faith (Sumire)", true),
+    (23, "Priestess (Makoto)", true),
+    (24, "Empress (Haru)", true),
+    (25, "Lovers (Ann)", true),
+    (26, "Hermit (Futaba)", true),
+    (27, "Fortune (Chihaya)", true),
+    (28, "Death (Takemi)", true),
+    (29, "Temperance (Kawakami)", true),
+    (30, "Devil (Ohya)", true),
+    (31, "Star (Hifumi)", true),
+    (32, "Judgement (Sae)", false),
+    (22, "The World", false),
+    (34, "Faith (Kasumi)", true),
+    (37, "Faith (Sumire)", true),
 ];
 
 fn item_name(id: u16) -> Option<&'static str> {
@@ -659,6 +673,9 @@ pub mod tests {
         put(&mut d, CONFIDANTS + 10, 55);
         put(&mut d, CONFIDANTS + 16 + 6, 1);
         put(&mut d, CONFIDANTS + 16 + 8, 5);
+        // Takemi after staying friends: second number 28, maxed.
+        put(&mut d, CONFIDANTS + 32 + 6, 28);
+        put(&mut d, CONFIDANTS + 32 + 8, 10);
         // Consumable 0x2001 (named), 3 held, both copies; an unnamed key item held.
         let medicine = 0x2530 + 1;
         d[medicine] = 3;
@@ -673,6 +690,8 @@ pub mod tests {
         assert_eq!(doc.view.pointer("/Confidants/Chariot (Ryuji)/Rank").unwrap(), 4);
         assert!(doc.editable.contains_key("/Confidants/Chariot (Ryuji)/Rank"));
         assert!(!doc.editable.contains_key("/Confidants/Fool (Igor)/Rank"), "the story sets this one");
+        assert_eq!(doc.view.pointer("/Confidants/Death (Takemi)/Rank").unwrap(), 10);
+        assert!(doc.editable.contains_key("/Confidants/Death (Takemi)/Rank"));
         assert_eq!(doc.view.pointer("/Items/Key items/Item 90C8").unwrap(), 1);
         assert!(!doc.editable.contains_key("/Items/Key items/Item 90C8"));
         assert!(doc.view.pointer("/Items/Key items").unwrap().as_object().unwrap().len() == 1, "only held key items");
