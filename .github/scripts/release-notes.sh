@@ -10,6 +10,9 @@ changes=$(printf '%s\n' "$section" | grep -v '^> ' | sed '/./,$!d')
 # On the release page the games list is a link.
 changes=${changes//GAMES.md lists/[GAMES.md]($repo/blob/main/GAMES.md) lists}
 dl="$repo/releases/download/v$v/UniversalSaveEditor-$v"
+# The Android row appears only when this release has an APK.
+android=''
+if [ -f "dist/UniversalSaveEditor-$v-android.apk" ]; then android="| Android 8+ (64-bit phones and tablets) | [UniversalSaveEditor-$v-android.apk]($dl-android.apk) |"; fi
 if [ -n "$headline" ]; then printf '%s\n\n' "$headline"; fi
 printf "## What's new\n\n%s\n\n" "$changes"
 cat <<EOF
@@ -22,6 +25,7 @@ cat <<EOF
 | Linux (64-bit) | [UniversalSaveEditor-$v-linux-x64.tar.gz]($dl-linux-x64.tar.gz) |
 | Linux on ARM | [UniversalSaveEditor-$v-linux-arm64.tar.gz]($dl-linux-arm64.tar.gz) |
 | macOS 11+ (Apple Silicon and Intel) | [UniversalSaveEditor-$v-macos.zip]($dl-macos.zip) |
+${android}
 
 No install needed: the [browser version](https://universalsaveeditor.com/app/) runs the same editor in your browser, and your save is never uploaded.
 

@@ -17,11 +17,12 @@ APK=target/apk
 rm -rf "$APK"; mkdir -p "$APK"
 
 libs=()
+US=$'\x1f'
 for pair in arm64-v8a:aarch64-linux-android x86_64:x86_64-linux-android; do
   abi=${pair%%:*}; t=${pair##*:}; u=${t//-/_}; up=${u^^}
   export "CC_$u=$BIN/${t}26-clang" "AR_$u=$BIN/llvm-ar" "CARGO_TARGET_${up}_LINKER=$BIN/${t}26-clang"
   # 16 KB pages: required for Android 15+ devices that use them.
-  CARGO_ENCODED_RUSTFLAGS="${CARGO_ENCODED_RUSTFLAGS}"$'\x1f-C\x1flink-arg=-Wl,-z,max-page-size=16384' \
+  CARGO_ENCODED_RUSTFLAGS="${CARGO_ENCODED_RUSTFLAGS:+$CARGO_ENCODED_RUSTFLAGS$US}-C${US}link-arg=-Wl,-z,max-page-size=16384" \
     cargo rustc --release --lib --crate-type cdylib --target "$t"
   mkdir -p "$APK/lib-$abi"
   "$BIN/llvm-strip" --strip-unneeded "target/$t/release/libuniversal_save_editor.so" -o "$APK/lib-$abi/libuniversal_save_editor.so"
@@ -52,6 +53,7 @@ if [ -z "${ANDROID_KEYSTORE:-}" ]; then
       -storepass "$ANDROID_KEYSTORE_PASSWORD" -keypass "$ANDROID_KEYSTORE_PASSWORD" -dname 'CN=UniversalSaveEditor'
   fi
   ANDROID_KEYSTORE_PASSWORD=${ANDROID_KEYSTORE_PASSWORD:-$(cat packaging/android/keystore-password.txt)}
+export ANDROID_KEYSTORE_PASSWORD
 fi
 "$BT/apksigner" sign --ks "$ANDROID_KEYSTORE" --ks-pass env:ANDROID_KEYSTORE_PASSWORD --out "$OUT" "$APK/aligned.apk"
 "$BT/apksigner" verify "$OUT"

@@ -4,8 +4,8 @@
 #     Fill in "tag" to publish that release from the chosen branch as well.
 # macOS is built on GitHub's hosted Mac runner (free for public repositories) for every release,
 # and on manual build-only runs when "Include macOS" is ticked.
-# There is no Android download: the app's source stays in the repo (see BUILDING.md) for anyone who
-# wants to build the APK themselves.
+# The Android APK is built when the ANDROID_KEYSTORE_B64 and ANDROID_KEYSTORE_PASSWORD secrets are set
+# (the same signing key every release, so phones accept it as an update); otherwise it is left out.
 # Every file goes through packaging/check_clean.py before it is published.
 name: Release
 
@@ -136,9 +136,33 @@ jobs:
       - uses: actions/upload-artifact@v4
         with: { name: macos, path: dist/UniversalSaveEditor-*-macos.zip, if-no-files-found: error, retention-days: 1 }
 
+  android:
+    runs-on: ubuntu-latest
+    env:
+      KS_B64: ${{ secrets.ANDROID_KEYSTORE_B64 }}
+      ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build
+        if: ${{ env.KS_B64 != '' }}
+        run: |
+          set -euo pipefail
+          python3 packaging/rustflags.py
+          rustup target add aarch64-linux-android x86_64-linux-android
+          echo "$KS_B64" | base64 -d > "$RUNNER_TEMP/release.keystore"
+          export ANDROID_KEYSTORE="$RUNNER_TEMP/release.keystore"
+          export ANDROID_NDK_HOME="${ANDROID_NDK_HOME:-$ANDROID_NDK_LATEST_HOME}"
+          export ANDROID_HOME="${ANDROID_HOME:-$ANDROID_SDK_ROOT}"
+          VERSION=$(sed -n 's/^version = "\(.*\)"/\1/p' Cargo.toml | head -1)
+          mkdir dist
+          bash packaging/build_android.sh "dist/UniversalSaveEditor-${VERSION}-android.apk"
+      - uses: actions/upload-artifact@v4
+        if: ${{ env.KS_B64 != '' }}
+        with: { name: android, path: dist/*, if-no-files-found: error, retention-days: 1 }
+
   verify:
-    needs: [windows, linux, macos]
-    if: ${{ !cancelled() && needs.windows.result == 'success' && needs.linux.result == 'success' && (needs.macos.result == 'success' || needs.macos.result == 'skipped') }}
+    needs: [windows, linux, macos, android]
+    if: ${{ !cancelled() && needs.windows.result == 'success' && needs.linux.result == 'success' && needs.android.result == 'success' && (needs.macos.result == 'success' || needs.macos.result == 'skipped') }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
