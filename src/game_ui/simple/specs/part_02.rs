@@ -1870,7 +1870,7 @@ pub(super) const SLEEPING_DOGS: Spec = Spec {
     tiles: &[("Money", "/Wei/Money"), ("Face XP", "/Wei/Face XP")],
     sections: &[Section {
         title: "Wei Shen",
-        rows: &[("Money", "/Wei/Money"), ("Face XP", "/Wei/Face XP"), ("Cop XP", "/Wei/Cop XP"), ("Triad XP", "/Wei/Triad XP")],
+        rows: &[("Money", "/Wei/Money"), ("Face XP", "/Wei/Face XP"), ("Cop XP", "/Wei/Cop XP"), ("Triad XP", "/Wei/Triad XP"), ("Cop upgrade points", "/Wei/Cop upgrade points"), ("Triad upgrade points", "/Wei/Triad upgrade points")],
     }],
     lists: &[],
     tables: &[],

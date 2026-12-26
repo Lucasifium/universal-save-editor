@@ -23635,6 +23635,12 @@ Tree of Wisdom height (feet)
 Triad XP
 = Triad TP
 
+Cop upgrade points
+= Polis yükseltme puanları
+
+Triad upgrade points
+= Triad yükseltme puanları
+
 Triple Jump
 = Üçlü zıplama
 
@@ -39294,7 +39300,7 @@ e.g. grape
 Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, equipment, support skills, learned job skills, and item counts by name, changed in place
 = Oyun ekranı: para (yaprak), sekiz gezginin seviyesi, EXP, JP ve mevcut HP/SP değerleri, ekipman, destek yetenekleri, öğrenilmiş meslek yetenekleri ve ada göre eşya sayıları, yerinde değiştirilir.
 
-Game screen: money and face, cop and triad XP. The save is unscrambled and scrambled again, with its checksum, on save
+Game screen: money and face, cop and triad XP and upgrade points. The save is unscrambled and scrambled again, with its checksum, on save
 = Oyun ekranı: para ve yüz, polis ve triad XP'si. Kaydın karıştırması geri alınır ve kaydederken sağlama toplamıyla yeniden karıştırılır
 
 Game screen: money, Adventure level and completions, Crazy Dave's shop, supplies, Survival progress, the Zen Garden's plants, and the mini-game and puzzle trophies (with Win all buttons)
