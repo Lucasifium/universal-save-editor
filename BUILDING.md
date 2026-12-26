@@ -13,10 +13,11 @@ You need a recent stable Rust toolchain.
 the Rust targets for each platform, Visual Studio Build Tools (Windows ARM64), `cargo-zigbuild`
 (Linux).
 
-**Android** is not released as a download. To build the APK yourself, run `.\build_all.ps1 -Only android`
+**Android**: to build the APK, run `.\build_all.ps1 -Only android`
 (Windows) or `packaging/build_android.sh out.apk` (Linux), with the Android SDK/NDK and a JDK installed. The
 first build makes a signing key of your own (kept in `packaging/android/`, never committed); Android only
-installs updates signed with the same key, so keep it.
+installs updates signed with the same key, so keep it. The release workflow uses the `ANDROID_KEYSTORE_B64` and
+`ANDROID_KEYSTORE_PASSWORD` secrets for the same purpose.
 
 The browser version is built with `web/build.sh` (needs the `wasm32-unknown-unknown` target and a
 matching `wasm-bindgen-cli`) into `docs/app/`. Its last step, `web/finish.py`, copies the page and

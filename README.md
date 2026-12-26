@@ -11,7 +11,7 @@ A free save editor and save manager for 1770+ PC and console games, with no ads 
 
 ## Download
 
-Get the latest build from the [Releases](../../releases/latest) page. Builds are there for Windows (x64 and ARM64), Linux (x64 and ARM64) and macOS (Apple Silicon and Intel). The download works offline.
+Get the latest build from the [Releases](../../releases/latest) page. Builds are there for Windows (x64 and ARM64), Linux (x64 and ARM64), macOS (Apple Silicon and Intel) and Android (8 or newer, 64-bit). The download works offline.
 
 There is also a [browser version](https://universalsaveeditor.com/app/) with nothing to install. It runs on your own computer and never uploads the save. A few things need the download; see [the notes on the browser version](help/browser-version.md).
 

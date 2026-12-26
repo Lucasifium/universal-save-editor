@@ -22,6 +22,7 @@ cat <<EOF
 | Linux (64-bit) | [UniversalSaveEditor-$v-linux-x64.tar.gz]($dl-linux-x64.tar.gz) |
 | Linux on ARM | [UniversalSaveEditor-$v-linux-arm64.tar.gz]($dl-linux-arm64.tar.gz) |
 | macOS 11+ (Apple Silicon and Intel) | [UniversalSaveEditor-$v-macos.zip]($dl-macos.zip) |
+| Android 8+ (64-bit phones and tablets) | [UniversalSaveEditor-$v-android.apk]($dl-android.apk) |
 
 No install needed: the [browser version](https://universalsaveeditor.com/app/) runs the same editor in your browser, and your save is never uploaded.
 
