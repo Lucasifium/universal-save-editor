@@ -23635,6 +23635,12 @@ Tree of Wisdom height (feet)
 Triad XP
 = Triad XP
 
+Cop upgrade points
+= 경찰 업그레이드 포인트
+
+Triad upgrade points
+= 삼합회 업그레이드 포인트
+
 Triple Jump
 = Triple Jump
 
@@ -39294,7 +39300,7 @@ e.g. grape
 Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, equipment, support skills, learned job skills, and item counts by name, changed in place
 = 게임 화면: 돈(리프), 여덟 여행자의 레벨, EXP, JP, 현재 HP/SP, 장비, 서포트 어빌리티, 배운 잡 어빌리티, 이름별 아이템 개수를 그 자리에서 바꿉니다.
 
-Game screen: money and face, cop and triad XP. The save is unscrambled and scrambled again, with its checksum, on save
+Game screen: money and face, cop and triad XP and upgrade points. The save is unscrambled and scrambled again, with its checksum, on save
 = 게임 화면: 돈과 얼굴, 경찰, 삼합회 XP. 세이브는 스크램블을 해제했다가 저장할 때 체크섬과 함께 다시 스크램블합니다
 
 Game screen: money, Adventure level and completions, Crazy Dave's shop, supplies, Survival progress, the Zen Garden's plants, and the mini-game and puzzle trophies (with Win all buttons)
