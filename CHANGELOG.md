@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.2
+
+- Super Smash Bros. Melee saves open with their screen again in the downloaded program. In 1.0.0 and 1.0.1 they opened as an unknown file.
+- Persona 5 Royal names the Confidants you stayed friends with. Before, they were listed as a number, such as Confidant 25.
+- Sleeping Dogs: Definitive Edition: Cop and Triad upgrade points can be edited.
+
 ## 1.0.1
 
 - Some values saved without error but changed the wrong thing. They now change what their label says in about 60 games, among them Dishonored 2 (sleep darts and stinging bolts are named, and more items are listed), Morrowind (gold and carried items), Like a Dragon: Ishin!, Sonic Adventure 2 on PC, Tales of Symphonia, Torchlight II, Dying Light, Planet Crafter, Terraria modifiers and Dragon's Dogma vocations.
