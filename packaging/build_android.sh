@@ -9,7 +9,8 @@ OUT=${1:?output apk}
 NAME=UniversalSaveEditor
 SDK=${ANDROID_HOME:?}
 NDK=${ANDROID_NDK_HOME:?}
-BIN=$NDK/toolchains/llvm/prebuilt/linux-x86_64/bin
+case "$(uname -s)" in Darwin) HOST=darwin-x86_64 ;; *) HOST=linux-x86_64 ;; esac
+BIN=$NDK/toolchains/llvm/prebuilt/$HOST/bin
 BT=$(ls -d "$SDK"/build-tools/* | sort -V | tail -1)
 PLATFORM=$(ls -d "$SDK"/platforms/android-* | sort -V | tail -1)
 VERSION=$(sed -n 's/^version = "\(.*\)"/\1/p' Cargo.toml | head -1)
@@ -19,7 +20,7 @@ rm -rf "$APK"; mkdir -p "$APK"
 libs=()
 US=$'\x1f'
 for pair in arm64-v8a:aarch64-linux-android x86_64:x86_64-linux-android; do
-  abi=${pair%%:*}; t=${pair##*:}; u=${t//-/_}; up=${u^^}
+  abi=${pair%%:*}; t=${pair##*:}; u=${t//-/_}; up=$(echo "$u" | tr a-z A-Z)
   export "CC_$u=$BIN/${t}26-clang" "AR_$u=$BIN/llvm-ar" "CARGO_TARGET_${up}_LINKER=$BIN/${t}26-clang"
   # 16 KB pages: required for Android 15+ devices that use them.
   CARGO_ENCODED_RUSTFLAGS="${CARGO_ENCODED_RUSTFLAGS:+$CARGO_ENCODED_RUSTFLAGS$US}-C${US}link-arg=-Wl,-z,max-page-size=16384" \
