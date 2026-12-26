@@ -491,7 +491,6 @@ const DOWNLOADS: &[(&str, &str, &str)] = &[
     ("linux-x64", "Linux (64-bit)", "linux-x64.tar.gz"),
     ("linux-arm64", "Linux on ARM", "linux-arm64.tar.gz"),
     ("macos", "macOS", "macos.zip"),
-    ("android", "Android", "android.apk"),
 ];
 
 fn download_url(end: &str) -> String {
