@@ -117,7 +117,12 @@ impl FileBrowser {
         let mut screen = ctx.screen_rect().shrink(8.0);
         // Android: stay clear of the gesture bar along the bottom edge.
         if cfg!(target_os = "android") {
-            screen.max.y -= 32.0;
+            screen.max.y -= 56.0;
+            // The on-screen keyboard covers the lower part of the window: keep the dialog, with its
+            // file name box and buttons, in the part above it.
+            if self.mode == Mode::SaveFile && ctx.wants_keyboard_input() {
+                screen.max.y = screen.min.y + screen.height() * 0.5;
+            }
         }
         egui::Window::new(self.title.clone())
             .collapsible(false)
