@@ -114,7 +114,11 @@ impl FileBrowser {
 
     pub fn show(&mut self, ctx: &egui::Context) -> Option<Outcome> {
         let mut out = None;
-        let screen = ctx.screen_rect().shrink(8.0);
+        let mut screen = ctx.screen_rect().shrink(8.0);
+        // Android: stay clear of the gesture bar along the bottom edge.
+        if cfg!(target_os = "android") {
+            screen.max.y -= 32.0;
+        }
         egui::Window::new(self.title.clone())
             .collapsible(false)
             .resizable(false)
@@ -163,8 +167,15 @@ impl FileBrowser {
                             self.go(p);
                         }
                     }
+                    // A long path keeps its last two folders, which are the ones that matter.
                     let path = self.dir.display().to_string();
-                    ui.add(egui::Label::new(RichText::new(&path).monospace()).truncate()).on_hover_text(path);
+                    let parts: Vec<_> = self.dir.components().collect();
+                    let shown = if parts.len() > 3 {
+                        format!("\u{2026}/{}", parts[parts.len() - 2..].iter().map(|c| c.as_os_str().to_string_lossy()).collect::<Vec<_>>().join("/"))
+                    } else {
+                        path.clone()
+                    };
+                    ui.add(egui::Label::new(RichText::new(shown).monospace()).truncate()).on_hover_text(path);
                 });
                 ui.separator();
 

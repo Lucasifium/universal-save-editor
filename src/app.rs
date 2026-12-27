@@ -409,6 +409,8 @@ pub struct App {
     loads: u64,
     #[cfg(target_os = "android")]
     keyboard_shown: bool,
+    /// A text field took part in the last frame (focus on a button or a dialog alone does not count).
+    text_field_active: bool,
     /// Browser version: what the file being picked is for, and the context to wake when it's in.
     #[cfg(target_arch = "wasm32")]
     web_asked: Option<Ask>,
@@ -563,6 +565,7 @@ impl App {
             loads: 0,
             #[cfg(target_os = "android")]
             keyboard_shown: false,
+            text_field_active: false,
             #[cfg(target_arch = "wasm32")]
             web_asked: None,
             #[cfg(target_arch = "wasm32")]

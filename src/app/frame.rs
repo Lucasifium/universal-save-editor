@@ -289,7 +289,8 @@ impl App {
                     ctx.memory_mut(|m| m.surrender_focus(id));
                 }
             }
-            let wants = ctx.wants_keyboard_input();
+            // Only a text field brings the keyboard up, not a focused button or a dialog opening.
+            let wants = ctx.wants_keyboard_input() && self.text_field_active;
             if wants != self.keyboard_shown {
                 self.keyboard_shown = wants;
                 platform::android::set_keyboard(wants);
@@ -320,6 +321,7 @@ impl App {
             ctx.send_viewport_cmd(egui::ViewportCommand::Close);
         }
         theme::focus_ring(ctx);
+        self.text_field_active = ctx.output(|o| o.ime.is_some());
         // A save started late in this frame (from a dialog): its box and outcome need frames.
         if self.saving.is_some() {
             ctx.request_repaint_after(std::time::Duration::from_millis(30));
