@@ -6,6 +6,7 @@ import android.graphics.Rect;
 import android.os.Bundle;
 import android.os.Handler;
 import android.os.Looper;
+import android.os.Process;
 import android.text.InputType;
 import android.view.KeyEvent;
 import android.view.View;
@@ -62,6 +63,16 @@ public class MainActivity extends NativeActivity {
                 return v.onApplyWindowInsets(insets);
             }
         });
+    }
+
+    /**
+     * The native event loop runs once per process and doesn't stop when the activity goes, so
+     * NativeActivity would wait for it until Android reports the app as not responding. End the
+     * process instead; the next start gets a fresh one.
+     */
+    @Override
+    protected void onDestroy() {
+        Process.killProcess(Process.myPid());
     }
 
     @Override
