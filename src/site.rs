@@ -491,6 +491,7 @@ const DOWNLOADS: &[(&str, &str, &str)] = &[
     ("linux-x64", "Linux (64-bit)", "linux-x64.tar.gz"),
     ("linux-arm64", "Linux on ARM", "linux-arm64.tar.gz"),
     ("macos", "macOS", "macos.zip"),
+    ("android", "Android", "android.apk"),
 ];
 
 fn download_url(end: &str) -> String {
@@ -520,7 +521,7 @@ fn with_downloads(body: &str, c: &Chrome) -> String {
     format!("{}{main}{}{more}{}", &body[..at], &body[after..close], &body[close..])
 }
 
-const DOWNLOAD_SCRIPT: &str = r#"<script>(function(){var m=document.querySelectorAll('[data-dl-main]');if(!m.length)return;var ua=navigator.userAgent,d=navigator.userAgentData,p=((d&&d.platform)||navigator.platform||'')+' '+ua;var os=/Android|iPhone|iPad/i.test(ua)?null:/Win/i.test(p)?'win':/Mac/i.test(p)?'mac':/Linux|X11|CrOS/i.test(p)?'linux':null;var arch=/arm|aarch64/i.test(p)?'arm64':'x64';function pick(){if(!os)return;var a=document.querySelector('[data-dl="'+(os==='mac'?'macos':os+'-'+arch)+'"]');if(!a)return;m.forEach(function(b){b.href=a.href;b.textContent='Download for '+a.textContent})}if(d&&d.getHighEntropyValues){d.getHighEntropyValues(['architecture']).then(function(v){if(v.architecture)arch=v.architecture==='arm'?'arm64':'x64';pick()},pick)}else pick();if(window.fetch)fetch('https://api.github.com/repos/Lucasifium/universal-save-editor/releases/latest').then(function(r){return r.ok?r.json():null}).then(function(j){if(!j||!j.assets)return;document.querySelectorAll('[data-dl]').forEach(function(a){j.assets.forEach(function(x){if(x.name.slice(-a.dataset.end.length)===a.dataset.end)a.href=x.browser_download_url})});var s=document.querySelector('.dl-more span');if(s&&j.tag_name)s.textContent='Version '+j.tag_name.replace(/^v/,'')+':';pick()}).catch(function(){})})()</script>"#;
+const DOWNLOAD_SCRIPT: &str = r#"<script>(function(){var m=document.querySelectorAll('[data-dl-main]');if(!m.length)return;var ua=navigator.userAgent,d=navigator.userAgentData,p=((d&&d.platform)||navigator.platform||'')+' '+ua;var os=/iPhone|iPad/i.test(ua)?null:/Android/i.test(ua)?'android':/Win/i.test(p)?'win':/Mac/i.test(p)?'mac':/Linux|X11|CrOS/i.test(p)?'linux':null;var arch=/arm|aarch64/i.test(p)?'arm64':'x64';function pick(){if(!os)return;var a=document.querySelector('[data-dl="'+(os==='mac'?'macos':os==='android'?os:os+'-'+arch)+'"]');if(!a)return;m.forEach(function(b){b.href=a.href;b.textContent='Download for '+a.textContent})}if(d&&d.getHighEntropyValues){d.getHighEntropyValues(['architecture']).then(function(v){if(v.architecture)arch=v.architecture==='arm'?'arm64':'x64';pick()},pick)}else pick();if(window.fetch)fetch('https://api.github.com/repos/Lucasifium/universal-save-editor/releases/latest').then(function(r){return r.ok?r.json():null}).then(function(j){if(!j||!j.assets)return;document.querySelectorAll('[data-dl]').forEach(function(a){j.assets.forEach(function(x){if(x.name.slice(-a.dataset.end.length)===a.dataset.end)a.href=x.browser_download_url})});var s=document.querySelector('.dl-more span');if(s&&j.tag_name)s.textContent='Version '+j.tag_name.replace(/^v/,'')+':';pick()}).catch(function(){})})()</script>"#;
 
 fn page(title: &str, desc: &str, path: &str, body: &str, schema: &str) -> String {
     page_in(&Chrome::english(path), title, desc, path, body, schema, &[])
@@ -687,7 +688,7 @@ fn schema(name: &str, desc: &str, url: &str) -> String {
         "description": desc,
         "url": url,
         "applicationCategory": "UtilitiesApplication",
-        "operatingSystem": "Windows, Linux, macOS, web browser",
+        "operatingSystem": "Windows, Linux, macOS, Android, web browser",
         "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
         "isAccessibleForFree": true,
         "image": format!("{SITE}/social-preview.png"),
@@ -1040,7 +1041,7 @@ fn home_schema(desc: &str) -> String {
         "Automatic and named backups with one-click restore",
         "Finds the saves of installed games",
         "Value search for games that aren't listed",
-        "Runs on Windows, Linux, macOS and in the browser",
+        "Runs on Windows, Linux, macOS, Android and in the browser",
     ]);
     let mut all: serde_json::Value = serde_json::from_str(&website_schema(&app.to_string(), None)).unwrap();
     all["@graph"].as_array_mut().unwrap().push(faq_schema(&format!("{SITE}/"), &home_questions()));
@@ -1055,6 +1056,7 @@ pub(super) const FAQ: &[(&str, &str)] = &[
     ("Do I have to upload my save?", "No. The download is a program that runs on your own computer, offline. <a href=\"{0}\">The browser version</a> runs inside the page, also on your computer, and never sends the save anywhere."),
     ("Will the game still load an edited save?", "The editor writes the save back in the game's own format and reads the new file back to check it before anything is replaced. The download also backs up the old file first, so if the game doesn't like a change, restore it from <em>Backups</em>. A game can still trip over a value it never expects, like an item you can't have yet, so change a little at a time."),
     ("Does it work on Steam Deck, Linux and Mac?", "Yes. There are downloads for Windows, Linux and macOS. On Linux and the Steam Deck, <em>Find my game's saves</em> also looks in the Proton and Wine folders where Steam Play keeps the saves of Windows games."),
+    ("Is there an Android app?", "Yes, for 64-bit phones and tablets with Android 8 or later. Download the APK, open it on the device and allow the install when Android asks. The app then asks for access to all files, so that it can open saves from emulators and shared folders. Android keeps the private folders of other apps closed, so saves that a phone game keeps there can't be opened."),
     ("What can't the browser version do?", "<a href=\"{0}\">The browser version</a> can't search your folders for saves or back them up, so open the save yourself and keep a copy. Saving downloads the edited file. In Chrome and Edge it can write to the same file instead. After the first visit it works without a connection. Database saves, Flash saves, some compressed saves (Palworld and Hogwarts Legacy among them) and files over 512 MB need the download."),
     ("Can I use edited saves online?", "Keep them to single-player. In online or multiplayer modes an edited save can break the game's rules or get your account flagged."),
     ("My game isn't listed. Can I still edit it?", "Often, yes. Saves in common formats open as a list of named values. For the rest, value search finds a number you know, like your gold, so you can change it. You can also <a href=\"{1}\">ask for the game</a>."),
@@ -1952,7 +1954,7 @@ fn build_site() {
     let body = format!(
         r#"<section class="hero"><div><h1>Free save editor for {many}+ games, online or offline</h1>
 <p class="lead">{lead}</p>
-<div class="badges"><span class="badge free">Free</span><span class="badge">Offline</span><span class="badge">Open source</span><span class="badge">Windows · Linux · macOS · Browser</span></div>
+<div class="badges"><span class="badge free">Free</span><span class="badge">Offline</span><span class="badge">Open source</span><span class="badge">Windows · Linux · macOS · Android · Browser</span></div>
 <a class="btn" href="{DOWNLOAD}">Download for free</a><a class="btn alt" href="{WEB_APP}">Use it in your browser</a></div>{hero_shots}</section>
 <section class="feature"><div><h2>Save manager built in</h2><p>Every time you save, the editor backs up the file first, automatically. Make a named backup before a boss or a big choice, restore any backup with one click, compare two of them, or put a save aside to start a new game and come back to it later. Backups stay next to your saves, on your computer.</p><a class="btn alt" href="save-manager/">How the save manager works</a></div></section>
 <h2>Save editor online</h2>

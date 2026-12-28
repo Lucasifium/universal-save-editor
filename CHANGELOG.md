@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.1.0
+
+> The Android app is back
+
+- An Android app, for 64-bit phones and tablets with Android 8 or later. Download the APK, open it on the device and allow the install. The app asks for access to all files, so that it can open saves from emulators and shared folders.
+- It has the same game screens as the desktop program, and backs up a save before changing it.
+
 ## 1.0.2
 
 - Super Smash Bros. Melee saves open with their screen again in the downloaded program. In 1.0.0 and 1.0.1 they opened as an unknown file.

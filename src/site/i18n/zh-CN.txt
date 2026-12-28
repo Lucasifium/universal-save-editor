@@ -228,6 +228,12 @@ The editor writes the save back in the game's own format and reads the new file 
 Yes. There are downloads for Windows, Linux and macOS. On Linux and the Steam Deck, <em>Find my game's saves</em> also looks in the Proton and Wine folders where Steam Play keeps the saves of Windows games.
 = 可以。有 Windows、Linux 和 macOS 的下载版。在 Linux 和 Steam Deck 上，<em>查找我的游戏存档</em>还会查找 Steam Play 存放 Windows 游戏存档的 Proton 和 Wine 文件夹。
 
+Is there an Android app?
+= 有 Android 应用吗？
+
+Yes, for 64-bit phones and tablets with Android 8 or later. Download the APK, open it on the device and allow the install when Android asks. The app then asks for access to all files, so that it can open saves from emulators and shared folders. Android keeps the private folders of other apps closed, so saves that a phone game keeps there can't be opened.
+= 有，适用于 Android 8 或更高版本的 64 位手机和平板。下载 APK，在设备上打开它，并在 Android 询问时允许安装。随后应用会请求访问所有文件的权限，以便打开模拟器和共享文件夹中的存档。Android 不允许访问其他应用的私有文件夹，所以手机游戏放在那里的存档无法打开。
+
 It lists the games whose saves are on your computer, newest first. It also looks in Steam libraries on other drives, and in the Proton and Wine folders used by Linux and the Steam Deck.
 = 它会列出你电脑上有存档的游戏，最新的排在前面。它也会查找其他硬盘上的 Steam 库，以及 Linux 和 Steam Deck 使用的 Proton 和 Wine 文件夹。
 

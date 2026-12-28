@@ -228,6 +228,12 @@ The editor writes the save back in the game's own format and reads the new file 
 Yes. There are downloads for Windows, Linux and macOS. On Linux and the Steam Deck, <em>Find my game's saves</em> also looks in the Proton and Wine folders where Steam Play keeps the saves of Windows games.
 = Sí. Hay descargas para Windows, Linux y macOS. En Linux y en Steam Deck, <em>Buscar las partidas de mi juego</em> también mira en las carpetas de Proton y Wine donde Steam Play guarda las partidas de los juegos de Windows.
 
+Is there an Android app?
+= ¿Hay una aplicación para Android?
+
+Yes, for 64-bit phones and tablets with Android 8 or later. Download the APK, open it on the device and allow the install when Android asks. The app then asks for access to all files, so that it can open saves from emulators and shared folders. Android keeps the private folders of other apps closed, so saves that a phone game keeps there can't be opened.
+= Sí, para teléfonos y tabletas de 64 bits con Android 8 o posterior. Descarga el APK, ábrelo en el dispositivo y permite la instalación cuando Android lo pida. Después la aplicación pide acceso a todos los archivos, para poder abrir partidas de emuladores y carpetas compartidas. Android mantiene cerradas las carpetas privadas de otras aplicaciones, así que las partidas que un juego de móvil guarda ahí no se pueden abrir.
+
 It lists the games whose saves are on your computer, newest first. It also looks in Steam libraries on other drives, and in the Proton and Wine folders used by Linux and the Steam Deck.
 = Muestra los juegos cuyas partidas están en tu ordenador, primero las más recientes. También busca en bibliotecas de Steam de otras unidades y en las carpetas de Proton y Wine de Linux y Steam Deck.
 

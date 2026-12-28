@@ -212,9 +212,9 @@ fn chrome(l: &SiteLang, depth: usize) -> Chrome {
     }
 }
 
-/// "Windows · Linux · macOS · Browser" with the last word in the language.
+/// "Windows · Linux · macOS · Android · Browser" with the last word in the language.
 fn platforms(l: &SiteLang) -> String {
-    format!("Windows · Linux · macOS · {}", tl(l, "Browser"))
+    format!("Windows · Linux · macOS · Android · {}", tl(l, "Browser"))
 }
 
 fn many() -> usize {

@@ -228,6 +228,12 @@ The editor writes the save back in the game's own format and reads the new file 
 Yes. There are downloads for Windows, Linux and macOS. On Linux and the Steam Deck, <em>Find my game's saves</em> also looks in the Proton and Wine folders where Steam Play keeps the saves of Windows games.
 = はい。Windows、Linux、macOS向けのダウンロードがあります。LinuxとSteam Deckでは、<em>自分のゲームのセーブデータを探す</em>がSteam PlayでWindowsゲームのセーブデータが置かれるProtonとWineのフォルダーも探します。
 
+Is there an Android app?
+= Androidアプリはありますか？
+
+Yes, for 64-bit phones and tablets with Android 8 or later. Download the APK, open it on the device and allow the install when Android asks. The app then asks for access to all files, so that it can open saves from emulators and shared folders. Android keeps the private folders of other apps closed, so saves that a phone game keeps there can't be opened.
+= はい。Android 8以降の64ビットのスマートフォンとタブレットで使えます。APKをダウンロードして端末で開き、確認が出たらインストールを許可してください。そのあとアプリが、エミュレーターや共有フォルダーのセーブデータを開けるように、すべてのファイルへのアクセスを求めます。Androidではほかのアプリの専用フォルダーは開けないため、スマートフォン用ゲームがそこに置いたセーブデータは開けません。
+
 It lists the games whose saves are on your computer, newest first. It also looks in Steam libraries on other drives, and in the Proton and Wine folders used by Linux and the Steam Deck.
 = パソコンにセーブデータがあるゲームを、新しい順に一覧にします。ほかのドライブにあるSteamライブラリや、LinuxとSteam DeckのProtonとWineのフォルダーも探します。
 
