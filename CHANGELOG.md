@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.1.1
+
+- Android: the app no longer freezes and closes when the system restarts it, for example after a change of font size or language. Edits that weren't saved were lost when that happened.
+- Android: starting the app again while it is running keeps the open save and its edits.
+
+The Windows, Linux and macOS programs are the same as in 1.1.0.
+
 ## 1.1.0
 
 > The Android app is back
