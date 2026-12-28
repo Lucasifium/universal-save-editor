@@ -144,6 +144,7 @@ pub fn reveal(path: &Path) {
 pub mod android {
     use jni::objects::{JObject, JValue};
     use jni::JavaVM;
+    use std::sync::atomic::{AtomicI32, Ordering};
     use std::sync::OnceLock;
 
     pub static APP: OnceLock<winit::platform::android::activity::AndroidApp> = OnceLock::new();
@@ -219,14 +220,19 @@ pub mod android {
         .flatten()
     }
 
+    /// Bottom edge of the visible area (window pixels), as last reported by MainActivity (-1 before the first report).
+    static CONTENT_BOTTOM: AtomicI32 = AtomicI32::new(-1);
+
     /// Height in pixels of what covers the bottom of the window (a tablet's taskbar, the
     /// navigation buttons): the window minus the content area Android reports.
     pub fn bottom_inset_px() -> f32 {
         let Some(app) = APP.get() else { return 0.0 };
         let Some(win) = app.native_window() else { return 0.0 };
-        let (r, h) = (app.content_rect(), win.height());
-        if r.bottom > 0 && r.bottom < h {
-            (h - r.bottom) as f32
+        let (bottom, h) = (CONTENT_BOTTOM.load(Ordering::Relaxed), win.height());
+        // Until MainActivity reports the visible area, use what Android sent with the window.
+        let bottom = if bottom >= 0 { bottom } else { app.content_rect().bottom };
+        if bottom > 0 && bottom < h {
+            (h - bottom) as f32
         } else {
             0.0
         }
@@ -275,6 +281,15 @@ pub mod android {
     extern "system" fn Java_com_universalsaveeditor_app_MainActivity_nativeText(mut env: jni::JNIEnv, _: jni::objects::JClass, text: jni::objects::JString) {
         if let Ok(s) = env.get_string(&text) {
             push(Typed::Text(s.into()));
+        }
+    }
+
+    #[no_mangle]
+    extern "system" fn Java_com_universalsaveeditor_app_MainActivity_nativeInset(_: jni::JNIEnv, _: jni::objects::JClass, bottom: jni::sys::jint) {
+        if CONTENT_BOTTOM.swap(bottom, Ordering::Relaxed) != bottom {
+            if let Some(c) = CTX.get() {
+                c.request_repaint();
+            }
         }
     }
 

@@ -2,11 +2,15 @@ package com.universalsaveeditor.app;
 
 import android.app.NativeActivity;
 import android.content.Context;
+import android.graphics.Rect;
 import android.os.Bundle;
+import android.os.Handler;
+import android.os.Looper;
 import android.text.InputType;
 import android.view.KeyEvent;
 import android.view.View;
 import android.view.ViewGroup;
+import android.view.WindowInsets;
 import android.view.inputmethod.BaseInputConnection;
 import android.view.inputmethod.EditorInfo;
 import android.view.inputmethod.InputConnection;
@@ -28,13 +32,67 @@ public class MainActivity extends NativeActivity {
     /** A key without text (Android key code): backspace, enter, arrows. */
     static native void nativeKey(int keyCode);
 
+    /** Bottom edge of the area not covered by the keyboard or system bars (window pixels). */
+    static native void nativeInset(int bottom);
+
     private KeyboardView keyboardView;
+    private final Handler handler = new Handler(Looper.getMainLooper());
+    private int lastBottom = -1;
+    private int settleTicks = 0;
+
+    private final Runnable settle = new Runnable() {
+        @Override
+        public void run() {
+            pushInset();
+            if (--settleTicks > 0) {
+                handler.postDelayed(this, 100);
+            }
+        }
+    };
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         keyboardView = new KeyboardView(this);
         addContentView(keyboardView, new ViewGroup.LayoutParams(1, 1));
+        getWindow().getDecorView().setOnApplyWindowInsetsListener(new View.OnApplyWindowInsetsListener() {
+            @Override
+            public WindowInsets onApplyWindowInsets(View v, WindowInsets insets) {
+                trackInset();
+                return v.onApplyWindowInsets(insets);
+            }
+        });
+    }
+
+    @Override
+    public void onGlobalLayout() {
+        super.onGlobalLayout();
+        trackInset();
+    }
+
+    /**
+     * Sends the visible area to Rust (which repaints when it changes) and keeps checking for a
+     * second, in case the last layout callback after the keyboard moves is missed.
+     */
+    private void trackInset() {
+        pushInset();
+        settleTicks = 10;
+        handler.removeCallbacks(settle);
+        handler.postDelayed(settle, 100);
+    }
+
+    private void pushInset() {
+        View decor = getWindow().getDecorView();
+        Rect r = new Rect();
+        decor.getWindowVisibleDisplayFrame(r);
+        int[] top = new int[2];
+        decor.getLocationOnScreen(top);
+        // In window coordinates, like the content rect NativeActivity reports.
+        int bottom = r.bottom - top[1];
+        if (bottom != lastBottom) {
+            lastBottom = bottom;
+            nativeInset(bottom);
+        }
     }
 
     /** Called from Rust when a text field gains or loses focus. */
@@ -50,6 +108,7 @@ public class MainActivity extends NativeActivity {
                 } else {
                     imm.hideSoftInputFromWindow(keyboardView.getWindowToken(), 0);
                 }
+                trackInset();
             }
         });
     }
