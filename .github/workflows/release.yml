@@ -143,11 +143,12 @@ jobs:
       ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
     steps:
       - uses: actions/checkout@v4
+      # A step of its own: the flags it sets reach only the steps after it.
+      - run: python3 packaging/rustflags.py
       - name: Build
         if: ${{ env.KS_B64 != '' }}
         run: |
           set -euo pipefail
-          python3 packaging/rustflags.py
           rustup target add aarch64-linux-android x86_64-linux-android
           echo "$KS_B64" | base64 -d > "$RUNNER_TEMP/release.keystore"
           export ANDROID_KEYSTORE="$RUNNER_TEMP/release.keystore"
@@ -156,6 +157,7 @@ jobs:
           VERSION=$(sed -n 's/^version = "\(.*\)"/\1/p' Cargo.toml | head -1)
           mkdir dist
           bash packaging/build_android.sh "dist/UniversalSaveEditor-${VERSION}-android.apk"
+          python3 -I packaging/check_clean.py dist
       - uses: actions/upload-artifact@v4
         if: ${{ env.KS_B64 != '' }}
         with: { name: android, path: dist/*, if-no-files-found: error, retention-days: 1 }
