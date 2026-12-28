@@ -11,11 +11,13 @@ A free save editor and save manager for 1770+ PC and console games, with no ads 
 
 ## Download
 
-Get the latest build from the [Releases](../../releases/latest) page. Builds are there for Windows (x64 and ARM64), Linux (x64 and ARM64) and macOS (Apple Silicon and Intel). The download works offline.
+Get the latest build from the [Releases](../../releases/latest) page. Builds are there for Windows (x64 and ARM64), Linux (x64 and ARM64), macOS (Apple Silicon and Intel) and Android 8 or later (64-bit). The download works offline.
 
 There is also a [browser version](https://universalsaveeditor.com/app/) with nothing to install. It runs on your own computer and never uploads the save. A few things need the download; see [the notes on the browser version](help/browser-version.md).
 
 On Windows you can also install it with Scoop: `scoop install https://raw.githubusercontent.com/Lucasifium/universal-save-editor/main/packaging/scoop/universal-save-editor.json`. On Linux and the Steam Deck there is a Flatpak manifest in `packaging/flatpak/`.
+
+On Android, open the APK on the device and allow the install. The app asks for access to all files, so that it can open saves from emulators and shared folders. Android keeps the private folders of other apps closed.
 
 ### Verify your download
 
