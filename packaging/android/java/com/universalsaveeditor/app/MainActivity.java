@@ -36,6 +36,11 @@ public class MainActivity extends NativeActivity {
     /** Bottom edge of the area not covered by the keyboard or system bars (window pixels). */
     static native void nativeInset(int bottom);
 
+    /** The activity that owns the native side; there is one per process. */
+    private static MainActivity live;
+    /** Android started a second copy, which the native side closes at once. */
+    private boolean duplicate;
+
     private KeyboardView keyboardView;
     private final Handler handler = new Handler(Looper.getMainLooper());
     private int lastBottom = -1;
@@ -53,6 +58,10 @@ public class MainActivity extends NativeActivity {
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
+        duplicate = live != null;
+        if (!duplicate) {
+            live = this;
+        }
         super.onCreate(savedInstanceState);
         keyboardView = new KeyboardView(this);
         addContentView(keyboardView, new ViewGroup.LayoutParams(1, 1));
@@ -72,6 +81,11 @@ public class MainActivity extends NativeActivity {
      */
     @Override
     protected void onDestroy() {
+        if (duplicate) {
+            super.onDestroy();
+            return;
+        }
+        live = null;
         Process.killProcess(Process.myPid());
     }
 
