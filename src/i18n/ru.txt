@@ -29226,9 +29226,6 @@ yes
 (actuated)
 = (приведено в действие)
 
-#
-= Nr.
-
 (open)
 = (открыто)
 
@@ -70597,6 +70594,120 @@ Game screen: health, health drinks, syringes, ammunition and what is loaded
 Game screen: level, skill points, passive skills, health and needs
 = Экран игры: уровень, очки навыков, пассивные навыки, здоровье и потребности
 
+SaveGame files from %LOCALAPPDATA%\Breathedge\Saved\SaveGames. Close the game first.
+= SaveGame из %LOCALAPPDATA%\Breathedge\Saved\SaveGames. Сначала закройте игру.
+
+latest-save.dat from the game's save folder. Close the game first.
+= latest-save.dat из папки сохранений игры. Сначала закройте игру.
+
+The DefaultData save from the PlayStation or Switch version.
+= Сохранение DefaultData из версии для PlayStation или Switch.
+
+Kimetsu Points
+= Очки Кимэцу
+
+ProjectBakery_EA_SaveWorld1.sav from %LOCALAPPDATA%\ProjectBakery\Saved\SaveGames. Close the game first.
+= ProjectBakery_EA_SaveWorld1.sav из %LOCALAPPDATA%\ProjectBakery\Saved\SaveGames. Сначала закройте игру.
+
+Slot0.sav from the game's SaveGames folder. Close the game first.
+= Slot0.sav из папки SaveGames игры. Сначала закройте игру.
+
+GameData.es3 from the game's save folder. Close the game first.
+= GameData.es3 из папки сохранений игры. Сначала закройте игру.
+
+Yuanbao
+= Юаньбао
+
+nsSGv1.sol from the game's Flash save folder. Close the game first.
+= nsSGv1.sol из папки сохранений Flash игры. Сначала закройте игру.
+
+The OKAMI file from Steam's userdata folder, with all 30 slots. Close the game first.
+= Файл OKAMI из папки userdata Steam со всеми 30 слотами. Сначала закройте игру.
+
+Praise
+= Хвала
+
+Total praise
+= Всего хвалы
+
+PlayerInventorySaveSlot.sav from %LOCALAPPDATA%\SessionGame\Saved\SaveGames. Close the game first.
+= PlayerInventorySaveSlot.sav из %LOCALAPPDATA%\SessionGame\Saved\SaveGames. Сначала закройте игру.
+
+Skater
+= Скейтер
+
+Sponsors
+= Спонсоры
+
+Rockets.txt from the world's Persistent folder. A tank holds from 0 (empty) to 1 (full). Close the game first.
+= Rockets.txt из папки Persistent мира. Уровень бака от 0 (пустой) до 1 (полный). Сначала закройте игру.
+
+The .hot save files. Close the game first.
+= Файлы сохранений .hot. Сначала закройте игру.
+
+Save files from the game's SaveData folder. Close the game first.
+= Файлы сохранений из папки SaveData игры. Сначала закройте игру.
+
+Save0.xml from %USERPROFILE%\AppData\LocalLow\OneMoreTime\Tavern Manager Simulator. Close the game first.
+= Save0.xml из %USERPROFILE%\AppData\LocalLow\OneMoreTime\Tavern Manager Simulator. Сначала закройте игру.
+
+SAVEDATA.BIN from Documents\KoeiTecmo\WoLong\Savedata. Close the game first.
+= SAVEDATA.BIN из Documents\KoeiTecmo\WoLong\Savedata. Сначала закройте игру.
+
+Genuine Qi
+= Истинная ци
+
+Accolades
+= Почести
+
+Game screen: health, oxygen, hunger, thirst, battery and temperature
+= Экран игры: здоровье, кислород, голод, жажда, заряд и температура
+
+Game screen: coins and your high score
+= Экран игры: монеты и ваш рекорд
+
+the game's save folder
+= папка сохранений игры
+
+Game screen: Kimetsu Points and item counts, from the PlayStation and Switch versions
+= Экран игры: очки Кимэцу и количество предметов из версий для PlayStation и Switch
+
+a save exported from the console
+= сохранение, экспортированное с консоли
+
+Game screen: money, level, experience and the day
+= Экран игры: деньги, уровень, опыт и день
+
+Game screen: money, yuanbao, food, vegetables and meat
+= Экран игры: деньги, юаньбао, еда, овощи и мясо
+
+the game's Flash save folder
+= папка сохранений Flash игры
+
+Game screen: money, praise, items and treasures of every save slot
+= Экран игры: деньги, хвала, предметы и сокровища каждого слота
+
+Game screen: money, sponsor standing and park objects
+= Экран игры: деньги, статус у спонсоров и объекты парка
+
+Game screen: the fuel in every tank of your rockets
+= Экран игры: топливо в каждом баке ваших ракет
+
+Game screen: the finished story and unlock-everything switches
+= Экран игры: переключатели пройденного сюжета и открытия всего
+
+Game screen: money, attack, defence, stamina, mood, bag counts and friendship
+= Экран игры: деньги, атака, защита, выносливость, настроение, количество в сумке и дружба
+
+Game screen: money, attribute points and item counts
+= Экран игры: деньги, очки характеристик и количество предметов
+
+Game screen: gold, debt, prestige, stock and staff experience
+= Экран игры: золото, долг, престиж, запасы и опыт персонала
+
+Game screen: Copper, Genuine Qi and Accolades
+= Экран игры: медь, истинная ци и почести
+
 Talent stars
 = Звёзды таланта
 
@@ -72061,6 +72172,54 @@ Game screen: levels completed, last level and plush toys
 Game screen: cookies, fish and the cats' health
 = Экран игры: печенье, рыба и здоровье котов
 
+The .cha character files in %APPDATA%\Secrets of Grindea\Characters. Close the game first.
+= Файлы персонажей .cha в %APPDATA%\Secrets of Grindea\Characters. Сначала закройте игру.
+
+Silver skill points
+= Серебряные очки навыков
+
+Gold skill points
+= Золотые очки навыков
+
+Game screen: money, level, skill points and item counts
+= Экран игры: деньги, уровень, очки навыков и количество предметов
+
+Cultivator
+= Культиватор
+
+The Avatar files from the game's save folder. Close the game first.
+= Файлы Avatar из папки сохранений игры. Сначала закройте игру.
+
+Spirit stones
+= Духовные камни
+
+Aptitude
+= Задатки
+
+Comprehension
+= Постижение
+
+Divine sense
+= Духовное чутьё
+
+State of mind
+= Состояние духа
+
+Dao points
+= Очки Дао
+
+Lifespan
+= Срок жизни
+
+Game screen: spirit stones, experience, HP, aptitude, comprehension and age
+= Экран игры: духовные камни, опыт, ОЗ, задатки, постижение и возраст
+
+GameProgress0.brp, one for each save slot. Close the game first.
+= GameProgress0.brp, по одному на каждый слот. Сначала закройте игру.
+
+Game screen: reputation in each area, unlocked characters and locked abilities
+= Экран игры: репутация в каждом районе, открытые персонажи и заблокированные способности
+
 <name>.save from Documents\Barotrauma\Saves\Multiplayer. The campaign's money, levels passed, reputation with each faction, and your hired crew's experience, salary, talent points and skills. The file holds the submarine as well; it is kept as it is. The players of a multiplayer campaign are in the <name>_CharacterData.xml beside it, which has its own screen. Close the game first.
 = <name>.save из Documents\Barotrauma\Saves\Multiplayer. Деньги кампании, пройденные уровни, репутация у каждой фракции, а также опыт, жалованье, очки талантов и навыки нанятого экипажа. Файл содержит и подводную лодку; она остаётся как есть. Игроки сетевой кампании находятся рядом, в <name>_CharacterData.xml, у которого свой экран. Сначала закройте игру.
 
@@ -72985,9 +73144,6 @@ Unrefined explosive
 Phoenix drivers
 = Драйверы «Феникс»
 
-Kimetsu Points
-= Очки Кимэцу
-
 Amber
 = Янтарь
 
@@ -73882,14 +74038,8 @@ Squad 2
 Squad 3
 = Отряд 3
 
-Spirit stones
-= Духовные камни
-
 Max mood
 = Макс. настроение
-
-Comprehension
-= Понимание
 
 The .cache files of a save, in %USERPROFILE%\AppData\LocalLow\guigugame\guigubahuang\Steam\CacheData. Open them one at a time: the screen shows on the one that holds the characters. Your cultivator is the first of them. Close the game first.
 = Файлы .cache сохранения лежат в %USERPROFILE%\AppData\LocalLow\guigugame\guigubahuang\Steam\CacheData. Открывайте их по одному: экран появится на том, где хранятся персонажи. Ваш культиватор — первый из них. Сначала закройте игру.

@@ -1,0 +1,32 @@
+name = "Tale of Wuxia"
+tab = "Hero"
+accent = [190, 120, 70]
+markers = ["/m_iMoney", "/m_iPhysical", "/m_iMood", "/m_iPlotRound"]
+subtitle = '''Save files from the game's SaveData folder. Close the game first.'''
+tiles = [
+    ["Money", "/m_iMoney"],
+    ["Attack", "/m_iAttack"],
+    ["Defense", "/m_iDefense"],
+]
+
+[[sections]]
+title = "Hero"
+rows = [
+    ["Money", "/m_iMoney"],
+    ["Attack", "/m_iAttack"],
+    ["Defense", "/m_iDefense"],
+    ["Stamina", "/m_iPhysical"],
+    ["Mood", "/m_iMood"],
+]
+
+[[tables]]
+title = "Items"
+path = "/m_BackpackList"
+name = ["/_ItemDataNode/m_strItemName"]
+cols = [["Count", "/m_iAmount"]]
+
+[[tables]]
+title = "Friendship"
+path = "/m_NpcFriendlyNodeList"
+name = ["/m_iNpcID"]
+cols = [["Friendship", "/m_iFriendly"]]
