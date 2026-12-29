@@ -81004,7 +81004,7 @@ autosave0.sav and its neighbours from Documents\\BloodKnights\\save. Your gold. 
 # src/fmt/onimusha2.rs
 
 data001Slot.bin in Steam\\userdata\\<account>\\3046600\\remote\\win64_save, which holds all save slots. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Money, souls and the counts of items, ammunition and gifts in every used slot. Close the game and turn Steam Cloud off for it first.
-= data001Slot.bin dans Steam\userdata\<account>\3046600\remote\win64_save, qui contient tous les emplacements. La clé propre à la sauvegarde l'ouvre et sa somme de contrôle est refaite à l'enregistrement ; elle reste liée au compte qui l'a créée. Argent, âmes et quantités d'objets, de munitions et de cadeaux de chaque emplacement utilisé. Fermez d'abord le jeu et désactivez Steam Cloud pour lui.
+= data001Slot.bin dans Steam\userdata\<account>\3046600\remote\win64_save, qui contient tous les emplacements. La clé propre à la sauvegarde l'ouvre et sa somme de contrôle est refaite à l'enregistrement ; elle reste liée au compte qui l'a créée. Argent, âmes et quantités d'objets, de munitions et de cadeaux de chaque emplacement utilisé. Fermez d'abord le jeu et désactivez Steam Cloud pour lui.
 
 Slot 17
 = Emplacement 17
