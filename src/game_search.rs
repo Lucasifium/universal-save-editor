@@ -91,6 +91,7 @@ const OTHER_NAMES: &[(&str, &[&str])] = &[
     ("Pokémon", &["pocket monsters", "ポケモン", "포켓몬", "宝可梦"]),
     ("Project Zomboid", &["pz", "僵尸毁灭工程"]),
     ("Red Dead Redemption", &["荒野大镖客", "레드 데드 리뎀션"]),
+    ("Onimusha 2: Samurai's Destiny (2025)", &["onimusha 2 remaster"]),
     ("Resident Evil 2 (2019)", &["re2r", "resident evil 2 remake"]),
     ("Resident Evil 3 (2020)", &["re3r", "resident evil 3 remake"]),
     ("Resident Evil 4 (2023)", &["re4r", "resident evil 4 remake"]),

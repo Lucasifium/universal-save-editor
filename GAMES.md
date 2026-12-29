@@ -2404,7 +2404,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | NFL Street | *Team*: the team's development points and each player's ratings, jersey number, height and weight. |
 | Ninja Assault | *Missions*: completed chapters and missions and unlocked weapons. |
 | Okami (PlayStation 2) | *Amaterasu*: money, health and items. |
-| Onimusha 2: Samurai's Destiny | *Items*: gold, items, ammunition, and gifts. |
+| Onimusha 2: Samurai's Destiny (PlayStation 2) | *Items*: gold, items, ammunition, and gifts. |
 | Onimusha: Dawn of Dreams | *Party*: money, weapons and items. |
 | Onimusha: Warlords | *Samanosuke*: enhancement points and items. |
 | Pac-Man World 2 | *Pac-Man*: tokens and lives. |
