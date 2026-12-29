@@ -1,0 +1,10 @@
+!kind|James Bond 007: From Russia with Love save
+!size|c040
+!big
+!text|0|GLZ
+!text|2090|MC02
+!is|2098|0000001000009000
+!mc02|20ac|20bc|20a0
+!mc02|20bc|b0bc|20a4
+!mc02|2090|20a8|20a8
+Bond>Skill Points|2c10|u32|0..99999

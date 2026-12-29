@@ -1,0 +1,33 @@
+name = "The SpongeBob SquarePants Movie (GameCube)"
+tab = "Upgrades"
+accent = [230, 190, 40]
+kind = "The SpongeBob SquarePants Movie (GameCube) save"
+markers = ["/General/Manliness points"]
+subtitle = "A GameCube save (.gci). You can change Manliness points and SpongeBob's and Patrick's upgrades."
+tiles = [
+    ["Manliness points", "/General/Manliness points"],
+]
+
+[[sections]]
+title = "General"
+rows = [
+    ["Manliness points", "/General/Manliness points"],
+]
+
+[[sections]]
+title = "SpongeBob"
+rows = [
+    ["Upgrade 1", "/SpongeBob/Upgrade 1"],
+    ["Upgrade 2", "/SpongeBob/Upgrade 2"],
+    ["Upgrade 3", "/SpongeBob/Upgrade 3"],
+    ["Upgrade 4", "/SpongeBob/Upgrade 4"],
+]
+
+[[sections]]
+title = "Patrick"
+rows = [
+    ["Upgrade 1", "/Patrick/Upgrade 1"],
+    ["Upgrade 2", "/Patrick/Upgrade 2"],
+    ["Upgrade 3", "/Patrick/Upgrade 3"],
+    ["Upgrade 4", "/Patrick/Upgrade 4"],
+]

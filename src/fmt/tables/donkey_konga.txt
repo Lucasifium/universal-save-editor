@@ -1,0 +1,7 @@
+!kind|Donkey Konga save
+!size|6040
+!big
+!text|0|GKG
+!is|2080|03103100
+!xor|u32|u32|2040|603c|603c
+Coins|2084|u32|0..99999999

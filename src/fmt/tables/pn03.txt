@@ -1,0 +1,25 @@
+!kind|P.N.03 save
+!size|a040
+!big
+!slots|1000|5|5040
+!any|0|1000
+!whole
+!text|0|GPN
+!xor|u32|u32|5040|6040|2680
+!xor|u32|u32|6040|7040|2684
+!xor|u32|u32|7040|8040|2688
+!xor|u32|u32|8040|9040|268c
+!xor|u32|u32|9040|a040|2690
+Points|1c|u32|0..99999999
+Continues|d|u8|0..99
+Suits>Suit 1|8c|b0|
+Suits>Suit 2|9c|b0|
+Suits>Suit 3|ac|b0|
+Suits>Suit 4|bc|b0|
+Suits>Suit 5|cc|b0|
+Suits>Suit 6|dc|b0|
+Suits>Suit 7|ec|b0|
+Suits>Suit 8|fc|b0|
+Suits>Suit 9|10c|b0|
+Suits>Suit 10|11c|b0|
+Suits>Suit 11|12c|b0|
