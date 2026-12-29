@@ -710,6 +710,7 @@ pub mod lttp_gba;
 pub mod minishcap;
 pub mod mldt;
 pub mod nintendo;
+pub mod nintendo_saves;
 pub mod xc1;
 pub mod xc1_tables;
 pub mod xc2;
@@ -1568,7 +1569,7 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
-    if let Some(l) = layouts::LAYOUTS.iter().chain(classic_pc::LAYOUTS).chain(dos_games::LAYOUTS).chain(disc_games::LAYOUTS).chain(small_dos::LAYOUTS).chain(console_layouts::LAYOUTS).chain(console_saves::LAYOUTS).find(|l| l.looks(d)) {
+    if let Some(l) = layouts::LAYOUTS.iter().chain(classic_pc::LAYOUTS).chain(dos_games::LAYOUTS).chain(disc_games::LAYOUTS).chain(small_dos::LAYOUTS).chain(console_layouts::LAYOUTS).chain(console_saves::LAYOUTS).chain(nintendo_saves::LAYOUTS).find(|l| l.looks(d)) {
         if let Ok(t) = l.parse(d) {
             return Some(t);
         }

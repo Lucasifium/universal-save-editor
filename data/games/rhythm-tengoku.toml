@@ -1,0 +1,35 @@
+name = "Rhythm Tengoku"
+tab = "Games"
+accent = [240, 180, 40]
+kind = "Rhythm Tengoku save"
+markers = []
+subtitle = '''Close the emulator first.'''
+
+[[tables]]
+title = "Games"
+path = "/Games"
+cols = [["Status", "/State"], ["High score", "/High score"], ["Times played", "/Times played"]]
+
+[[tables]]
+title = "Perfects"
+path = "/Perfects"
+cols = [["Achieved", ""]]
+
+[[tables]]
+title = "Reading material"
+path = "/Reading"
+cols = [["Unlocked", ""]]
+
+[[tables]]
+title = "Drum kits"
+path = "/Drum kits"
+cols = [["Unlocked", ""]]
+
+[[sections]]
+title = "Endless games"
+rows = [
+    ["Mr. Upbeat", "/Endless games/Mr. Upbeat"],
+    ["Mannequin Factory", "/Endless games/Mannequin Factory"],
+    ["Sick Beats SP", "/Endless games/Sick Beats SP"],
+    ["Quiz Show EX", "/Endless games/Quiz Show EX"],
+]

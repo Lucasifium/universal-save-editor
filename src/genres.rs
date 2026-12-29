@@ -2,6 +2,10 @@
 
 /// (game name as in `games::GAMES`, genre key from `site::GENRES`).
 pub const GAME_GENRES: &[(&str, &str)] = &[
+    ("Mario Party 5 (GameCube)", "action"),
+    ("Mario Party 4 (GameCube)", "action"),
+    ("Rhythm Tengoku (GBA, emulator saves)", "action"),
+    ("Pokémon Pinball: Ruby & Sapphire (GBA, emulator saves)", "action"),
     ("Pokémon Conquest (DS, emulator saves)", "strategy"),
     ("Scooby-Doo! Night of 100 Frights (PlayStation 2)", "action"),
     ("Mike Tyson Heavyweight Boxing (PlayStation 2)", "simulation"),

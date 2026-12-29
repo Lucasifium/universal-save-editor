@@ -25,6 +25,8 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [cp2077-save-editor (Cyberpunk 2077 object package reader, ported; where V's level, street cred, attributes and points are kept)](https://github.com/niposch/cp2077-save-editor) | niposch | MIT |
 | [PKHeX (Pokémon Generation IV–IX, Colosseum and XD save layouts, Pokémon encryption, checksums, stat tables and name lists, ported)](https://github.com/kwsch/PKHeX) | Kurt (kwsch) and contributors | GPL-3.0 |
 | [RanseiLink (Pokémon Conquest species and warrior order, and how link experience makes a link)](https://github.com/Deijin27/RanseiLink) | Deijin27 and contributors | GPL-3.0 |
+| [RhythmHeavenAdvance (Rhythm Tengoku save layout, checksum and names of games)](https://github.com/ShaffySwitcher/RhythmHeavenAdvance) | ShaffySwitcher and contributors | GPL-3.0 |
+| [Mario Party 4 and 5 decompilations (save layouts, limits and checksums)](https://github.com/mariopartyrd) | mariopartyrd contributors | CC0-1.0 |
 | [ACNL Editor (Animal Crossing: New Leaf save layout, item and villager names)](https://github.com/marcrobledo/acnl-editor) | Marc Robledo | MIT |
 | [NLTK (Animal Crossing: New Leaf Welcome amiibo offsets and checksums)](https://github.com/Slattz/NLTK) | Slattz, Cuyler | MIT |
 | [NHSE (Animal Crossing: New Horizons save encryption, hashes, offsets, item stack sizes and English names, ported)](https://github.com/kwsch/NHSE) | Kurt (kwsch) and contributors | GPL-3.0 |

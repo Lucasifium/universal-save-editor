@@ -2900,7 +2900,7 @@ pub fn texts() -> Vec<&'static str> {
             let whole = out.split_off(from);
             out.extend(whole.iter().flat_map(|t| t.split(": ")).filter(|t| !t.contains(" of ") || t.contains('.')));
         }
-        if s.name == "MediEvil II" || s.kind.is_some_and(|k| crate::fmt::layouts::LAYOUTS.iter().chain(crate::fmt::disc_games::LAYOUTS).chain(crate::fmt::console_layouts::LAYOUTS).chain(crate::fmt::console_saves::LAYOUTS).any(|l| l.kind == k)) {
+        if s.name == "MediEvil II" || s.kind.is_some_and(|k| crate::fmt::layouts::LAYOUTS.iter().chain(crate::fmt::disc_games::LAYOUTS).chain(crate::fmt::console_layouts::LAYOUTS).chain(crate::fmt::console_saves::LAYOUTS).chain(crate::fmt::nintendo_saves::LAYOUTS).any(|l| l.kind == k)) {
             let whole = out.split_off(from);
             out.extend(whole.iter().map(|t| if t.starts_with("Slot ") { t.split_once(": ").map_or(*t, |(_, rest)| rest) } else { t }));
         }
