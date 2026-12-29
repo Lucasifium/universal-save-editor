@@ -80340,3 +80340,84 @@ systemData (title id 01007AD00013E000)
 
 wiiking2.sav (title id 01002DA013484000)
 = wiiking2.sav (title id 01002DA013484000)
+
+A Game Boy save from an emulator or a cartridge. You can change the money and each character's HP and stats.
+= Сохранение Game Boy из эмулятора или с картриджа. Можно изменить: деньги, HP и характеристики каждого персонажа.
+
+A Game Boy save from an emulator or a cartridge. You can change the money and each character's level, HP and MP.
+= Сохранение Game Boy из эмулятора или с картриджа. Можно изменить: деньги, уровень, HP и MP каждого персонажа.
+
+An NES save from an emulator or a cartridge. You can change the money and each character's level, experience and HP.
+= Сохранение NES из эмулятора или с картриджа. Можно изменить: деньги, уровень, опыт и HP каждого персонажа.
+
+A saved game (.pir) from the game's save disk. You can change the gold.
+= Сохранение (.pir) с дискеты сохранений игры. Можно изменить золото.
+
+A saved game (CIVIL0.SVE) from the game's save disk. You can change your gold, government and advances, your rivals' gold, and the size, food, shields and buildings of your cities.
+= Сохранение (CIVIL0.SVE) с дискеты сохранений игры. Можно изменить своё золото, форму правления и открытия, золото соперников, а также размер, пищу, щиты и постройки своих городов.
+
+A saved game (save01.mm3) from the game's save disk. You can change the party's gold, gems and food, and each character's level, experience, points and attributes.
+= Сохранение (save01.mm3) с дискеты сохранений игры. Можно изменить золото, самоцветы и еду отряда, а также уровень, опыт, очки и характеристики каждого персонажа.
+
+One character to a file. Copy it off the game's save disk or drawer, and put it back afterwards. You can change the experience, Hit Points, abilities and money.
+= Один персонаж в файле. Скопируйте его с дискеты или из папки сохранений игры, а потом верните на место. Можно изменить опыт, очки здоровья, характеристики и деньги.
+
+The game's save disk or drawer: an Amiga emulator keeps a save disk as an .adf image, and a game installed on a hard disk keeps its saves in its own drawer
+= Дискета или папка сохранений игры: эмулятор Amiga хранит дискету сохранений как образ .adf, а игра, установленная на жёсткий диск, хранит сохранения в своей папке
+
+Game screen: experience, Hit Points, abilities and money of a character
+= Экран игры: опыт, очки здоровья, характеристики и деньги персонажа
+
+Game screen: GP, and each character's HP and stats
+= Экран игры: GP, HP и характеристики каждого персонажа
+
+Game screen: GP, and each character's level, HP, MP and stats
+= Экран игры: GP, уровень, HP, MP и характеристики каждого персонажа
+
+Game screen: gold, and each character's level, experience, HP and MP
+= Экран игры: золото, уровень, опыт, HP и MP каждого персонажа
+
+Game screen: gold, gems and food, and each character's level, experience, points and attributes
+= Экран игры: золото, самоцветы и еда, а также уровень, опыт, очки и характеристики каждого персонажа
+
+Game screen: gold, government, advances, the rivals' gold, and the size, food, shields and buildings of your cities
+= Экран игры: золото, форма правления, открытия, золото соперников, а также размер, пища, щиты и постройки ваших городов
+
+Game screen: money, and each party member's level, HP and MP
+= Экран игры: деньги, уровень, HP и MP каждого члена отряда
+
+Game screen: money, the bank, and each character's level, experience, HP, PP and stats
+= Экран игры: деньги, банк, уровень, опыт, HP, PP и характеристики каждого персонажа
+
+Abilities now
+= Характеристики сейчас
+
+Advances
+= Открытия
+
+Cleric
+= Жрец
+
+Fight
+= Бой
+
+Government
+= Форма правления
+
+Magic-User
+= Маг
+
+Mfg. Plant
+= Завод
+
+Palace
+= Дворец
+
+Paladin
+= Паладин
+
+Research so far
+= Накоплено исследований
+
+Strength %
+= Сила %

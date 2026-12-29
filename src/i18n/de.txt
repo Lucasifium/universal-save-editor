@@ -80344,3 +80344,84 @@ systemData (title id 01007AD00013E000)
 
 wiiking2.sav (title id 01002DA013484000)
 = wiiking2.sav (Title-ID 01002DA013484000)
+
+A Game Boy save from an emulator or a cartridge. You can change the money and each character's HP and stats.
+= Ein Game-Boy-Spielstand aus einem Emulator oder von einem Modul. Änderbar sind: Geld, TP und Werte jeder Figur.
+
+A Game Boy save from an emulator or a cartridge. You can change the money and each character's level, HP and MP.
+= Ein Game-Boy-Spielstand aus einem Emulator oder von einem Modul. Änderbar sind: Geld sowie Stufe, TP und MP jeder Figur.
+
+An NES save from an emulator or a cartridge. You can change the money and each character's level, experience and HP.
+= Ein NES-Spielstand aus einem Emulator oder von einem Modul. Änderbar sind: Geld sowie Stufe, Erfahrung und TP jeder Figur.
+
+A saved game (.pir) from the game's save disk. You can change the gold.
+= Ein Spielstand (.pir) von der Speicherdiskette des Spiels. Änderbar ist das Gold.
+
+A saved game (CIVIL0.SVE) from the game's save disk. You can change your gold, government and advances, your rivals' gold, and the size, food, shields and buildings of your cities.
+= Ein Spielstand (CIVIL0.SVE) von der Speicherdiskette des Spiels. Änderbar sind dein Gold, deine Regierungsform und Fortschritte, das Gold der Rivalen sowie Größe, Nahrung, Schilde und Gebäude deiner Städte.
+
+A saved game (save01.mm3) from the game's save disk. You can change the party's gold, gems and food, and each character's level, experience, points and attributes.
+= Ein Spielstand (save01.mm3) von der Speicherdiskette des Spiels. Änderbar sind Gold, Edelsteine und Nahrung der Gruppe sowie Stufe, Erfahrung, Punkte und Attribute jeder Figur.
+
+One character to a file. Copy it off the game's save disk or drawer, and put it back afterwards. You can change the experience, Hit Points, abilities and money.
+= Eine Figur pro Datei. Kopiere sie von der Speicherdiskette oder aus dem Ordner des Spiels und lege sie danach wieder zurück. Änderbar sind Erfahrung, Trefferpunkte, Fähigkeiten und Geld.
+
+The game's save disk or drawer: an Amiga emulator keeps a save disk as an .adf image, and a game installed on a hard disk keeps its saves in its own drawer
+= Die Speicherdiskette oder der Ordner des Spiels: Ein Amiga-Emulator hält eine Speicherdiskette als .adf-Abbild, ein auf Festplatte installiertes Spiel legt seine Spielstände in seinem eigenen Ordner ab
+
+Game screen: experience, Hit Points, abilities and money of a character
+= Spielansicht: Erfahrung, Trefferpunkte, Fähigkeiten und Geld einer Figur
+
+Game screen: GP, and each character's HP and stats
+= Spielansicht: GP sowie TP und Werte jeder Figur
+
+Game screen: GP, and each character's level, HP, MP and stats
+= Spielansicht: GP sowie Stufe, TP, MP und Werte jeder Figur
+
+Game screen: gold, and each character's level, experience, HP and MP
+= Spielansicht: Gold sowie Stufe, Erfahrung, TP und MP jeder Figur
+
+Game screen: gold, gems and food, and each character's level, experience, points and attributes
+= Spielansicht: Gold, Edelsteine und Nahrung sowie Stufe, Erfahrung, Punkte und Attribute jeder Figur
+
+Game screen: gold, government, advances, the rivals' gold, and the size, food, shields and buildings of your cities
+= Spielansicht: Gold, Regierungsform, Fortschritte, das Gold der Rivalen sowie Größe, Nahrung, Schilde und Gebäude deiner Städte
+
+Game screen: money, and each party member's level, HP and MP
+= Spielansicht: Geld sowie Stufe, TP und MP jedes Gruppenmitglieds
+
+Game screen: money, the bank, and each character's level, experience, HP, PP and stats
+= Spielansicht: Geld, Bank sowie Stufe, Erfahrung, TP, PP und Werte jeder Figur
+
+Abilities now
+= Fähigkeiten jetzt
+
+Advances
+= Fortschritte
+
+Cleric
+= Kleriker
+
+Fight
+= Kampf
+
+Government
+= Regierungsform
+
+Magic-User
+= Magier
+
+Mfg. Plant
+= Fertigungswerk
+
+Palace
+= Palast
+
+Paladin
+= Paladin
+
+Research so far
+= Bisherige Forschung
+
+Strength %
+= Stärke %

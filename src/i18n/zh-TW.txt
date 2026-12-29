@@ -80341,3 +80341,84 @@ systemData (title id 01007AD00013E000)
 
 wiiking2.sav (title id 01002DA013484000)
 = wiiking2.sav（title id 01002DA013484000）
+
+A Game Boy save from an emulator or a cartridge. You can change the money and each character's HP and stats.
+= Game Boy 存檔，來自模擬器或卡帶。可以修改：金錢，以及每位角色的 HP 和屬性。
+
+A Game Boy save from an emulator or a cartridge. You can change the money and each character's level, HP and MP.
+= Game Boy 存檔，來自模擬器或卡帶。可以修改：金錢，以及每位角色的等級、HP 和 MP。
+
+An NES save from an emulator or a cartridge. You can change the money and each character's level, experience and HP.
+= NES 存檔，來自模擬器或卡帶。可以修改：金錢，以及每位角色的等級、經驗值和 HP。
+
+A saved game (.pir) from the game's save disk. You can change the gold.
+= 遊戲存檔磁片中的存檔（.pir）。可以修改金幣。
+
+A saved game (CIVIL0.SVE) from the game's save disk. You can change your gold, government and advances, your rivals' gold, and the size, food, shields and buildings of your cities.
+= 遊戲存檔磁片中的存檔（CIVIL0.SVE）。可以修改你的金幣、政體和科技、對手的金幣，以及你的城市的規模、食物、盾牌和建築。
+
+A saved game (save01.mm3) from the game's save disk. You can change the party's gold, gems and food, and each character's level, experience, points and attributes.
+= 遊戲存檔磁片中的存檔（save01.mm3）。可以修改隊伍的金幣、寶石和食物，以及每位角色的等級、經驗值、點數和屬性。
+
+One character to a file. Copy it off the game's save disk or drawer, and put it back afterwards. You can change the experience, Hit Points, abilities and money.
+= 每個檔案一位角色。從遊戲的存檔磁片或資料夾中複製出來，修改後再放回去。可以修改經驗值、生命值、能力值和金錢。
+
+The game's save disk or drawer: an Amiga emulator keeps a save disk as an .adf image, and a game installed on a hard disk keeps its saves in its own drawer
+= 遊戲的存檔磁片或資料夾：Amiga 模擬器把存檔磁片保存為 .adf 映像，安裝在硬碟上的遊戲把存檔放在自己的資料夾裡
+
+Game screen: experience, Hit Points, abilities and money of a character
+= 遊戲頁面：一位角色的經驗值、生命值、能力值和金錢
+
+Game screen: GP, and each character's HP and stats
+= 遊戲頁面：GP，以及每位角色的 HP 和屬性
+
+Game screen: GP, and each character's level, HP, MP and stats
+= 遊戲頁面：GP，以及每位角色的等級、HP、MP 和屬性
+
+Game screen: gold, and each character's level, experience, HP and MP
+= 遊戲頁面：金幣，以及每位角色的等級、經驗值、HP 和 MP
+
+Game screen: gold, gems and food, and each character's level, experience, points and attributes
+= 遊戲頁面：金幣、寶石和食物，以及每位角色的等級、經驗值、點數和屬性
+
+Game screen: gold, government, advances, the rivals' gold, and the size, food, shields and buildings of your cities
+= 遊戲頁面：金幣、政體、科技、對手的金幣，以及你的城市的規模、食物、盾牌和建築
+
+Game screen: money, and each party member's level, HP and MP
+= 遊戲頁面：金錢，以及每位隊員的等級、HP 和 MP
+
+Game screen: money, the bank, and each character's level, experience, HP, PP and stats
+= 遊戲頁面：金錢、銀行存款，以及每位角色的等級、經驗值、HP、PP 和屬性
+
+Abilities now
+= 目前能力值
+
+Advances
+= 科技
+
+Cleric
+= 牧師
+
+Fight
+= 戰鬥
+
+Government
+= 政體
+
+Magic-User
+= 魔法師
+
+Mfg. Plant
+= 製造廠
+
+Palace
+= 宮殿
+
+Paladin
+= 聖騎士
+
+Research so far
+= 已累積的研究
+
+Strength %
+= 力量 %

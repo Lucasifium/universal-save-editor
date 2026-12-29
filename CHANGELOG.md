@@ -2,6 +2,25 @@
 
 ## Unreleased
 
+- Need for Speed: Underground 2 (career money), Sonic Adventure DX and Worms 3D saves from the GameCube now open too.
+- New game: Fire Emblem: The Binding Blade for the Game Boy Advance (money, every unit's level and stats, weapon ranks, equipment and the convoy).
+- New game: Megami Tensei Gaiden: Last Bible II for the Game Boy (money, and each party member's level, HP and MP).
+- New game: Megami Tensei Gaiden: Last Bible for the Game Boy (money, and each party member's level, HP and MP).
+- New game: Final Fantasy Legend III for the Game Boy (GP, and each character's level, HP, MP and stats).
+- New game: Final Fantasy Legend II for the Game Boy (GP, and each character's HP and stats).
+- New game: The Final Fantasy Legend for the Game Boy (GP, and each character's HP and stats).
+- New game: EarthBound Beginnings for the NES (money, the bank, and each character's level, experience, HP, PP and stats).
+- New game: Dragon Quest IV for the NES (gold, and each character's level, experience, HP and MP).
+- New game: Sid Meier's Pirates! for the Amiga (gold).
+- New game: Sid Meier's Civilization for the Amiga (gold, government, advances, and the size, food, shields and buildings of your cities).
+- New game: Might and Magic III: Isles of Terra for the Amiga (gold, gems, food, and each character's level, experience, points and attributes).
+- New game: Secret of the Silver Blades for the Amiga (experience, Hit Points, abilities and money).
+- New game: Pools of Darkness for the Amiga (experience, Hit Points, abilities and money).
+- New game: Pool of Radiance for the Amiga (experience, Hit Points, abilities and money).
+- New game: Gateway to the Savage Frontier and Treasures of the Savage Frontier for the Amiga (experience, Hit Points, abilities and money).
+- New game: The Dark Queen of Krynn for the Amiga (experience, Hit Points, abilities, gems and jewelry).
+- New game: Curse of the Azure Bonds for the Amiga (experience, Hit Points, abilities and money).
+- New game: Champions of Krynn for the Amiga (experience, Hit Points, abilities and money).
 - New screen: Super Paper Mario for the Wii (level, coins, items, Catch Cards, recipes and treasure maps).
 - New screen: Guitar Hero III: Legends of Rock for the PlayStation 2 (bonus songs).
 - New screen: Metal Gear Solid 2 and Metal Gear Solid 3 for the PlayStation 2 (ammunition, items and statistics).

@@ -80310,3 +80310,84 @@ systemData (title id 01007AD00013E000)
 
 wiiking2.sav (title id 01002DA013484000)
 = wiiking2.sav (title id 01002DA013484000)
+
+A Game Boy save from an emulator or a cartridge. You can change the money and each character's HP and stats.
+= 게임보이 세이브(에뮬레이터 또는 카트리지에서 꺼낸 파일). 바꿀 수 있는 값: 돈, 각 캐릭터의 HP와 능력치.
+
+A Game Boy save from an emulator or a cartridge. You can change the money and each character's level, HP and MP.
+= 게임보이 세이브(에뮬레이터 또는 카트리지에서 꺼낸 파일). 바꿀 수 있는 값: 돈, 각 캐릭터의 레벨, HP, MP.
+
+An NES save from an emulator or a cartridge. You can change the money and each character's level, experience and HP.
+= NES 세이브(에뮬레이터 또는 카트리지에서 꺼낸 파일). 바꿀 수 있는 값: 돈, 각 캐릭터의 레벨, 경험치, HP.
+
+A saved game (.pir) from the game's save disk. You can change the gold.
+= 게임의 세이브 디스크에 있는 세이브(.pir). 골드를 바꿀 수 있습니다.
+
+A saved game (CIVIL0.SVE) from the game's save disk. You can change your gold, government and advances, your rivals' gold, and the size, food, shields and buildings of your cities.
+= 게임의 세이브 디스크에 있는 세이브(CIVIL0.SVE). 바꿀 수 있는 값: 내 골드, 정부, 기술, 경쟁국의 골드, 도시의 크기, 식량, 방패, 건물.
+
+A saved game (save01.mm3) from the game's save disk. You can change the party's gold, gems and food, and each character's level, experience, points and attributes.
+= 게임의 세이브 디스크에 있는 세이브(save01.mm3). 바꿀 수 있는 값: 파티의 골드, 보석, 식량과 각 캐릭터의 레벨, 경험치, 포인트, 능력치.
+
+One character to a file. Copy it off the game's save disk or drawer, and put it back afterwards. You can change the experience, Hit Points, abilities and money.
+= 파일 하나에 캐릭터 하나. 게임의 세이브 디스크나 폴더에서 복사한 뒤 편집하고 다시 넣어 두세요. 바꿀 수 있는 값: 경험치, 히트 포인트, 능력치, 돈.
+
+The game's save disk or drawer: an Amiga emulator keeps a save disk as an .adf image, and a game installed on a hard disk keeps its saves in its own drawer
+= 게임의 세이브 디스크 또는 폴더: Amiga 에뮬레이터는 세이브 디스크를 .adf 이미지로 보관하고, 하드 디스크에 설치한 게임은 자기 폴더에 세이브를 둡니다
+
+Game screen: experience, Hit Points, abilities and money of a character
+= 게임 화면: 캐릭터 한 명의 경험치, 히트 포인트, 능력치, 돈
+
+Game screen: GP, and each character's HP and stats
+= 게임 화면: GP, 각 캐릭터의 HP와 능력치
+
+Game screen: GP, and each character's level, HP, MP and stats
+= 게임 화면: GP, 각 캐릭터의 레벨, HP, MP, 능력치
+
+Game screen: gold, and each character's level, experience, HP and MP
+= 게임 화면: 골드, 각 캐릭터의 레벨, 경험치, HP, MP
+
+Game screen: gold, gems and food, and each character's level, experience, points and attributes
+= 게임 화면: 골드, 보석, 식량, 각 캐릭터의 레벨, 경험치, 포인트, 능력치
+
+Game screen: gold, government, advances, the rivals' gold, and the size, food, shields and buildings of your cities
+= 게임 화면: 골드, 정부, 기술, 경쟁국의 골드, 도시의 크기, 식량, 방패, 건물
+
+Game screen: money, and each party member's level, HP and MP
+= 게임 화면: 돈, 각 파티원의 레벨, HP, MP
+
+Game screen: money, the bank, and each character's level, experience, HP, PP and stats
+= 게임 화면: 돈, 예금, 각 캐릭터의 레벨, 경험치, HP, PP, 능력치
+
+Abilities now
+= 현재 능력치
+
+Advances
+= 기술
+
+Cleric
+= 클레릭
+
+Fight
+= 파이트
+
+Government
+= 정부
+
+Magic-User
+= 매직 유저
+
+Mfg. Plant
+= 제조 공장
+
+Palace
+= 궁전
+
+Paladin
+= 팔라딘
+
+Research so far
+= 지금까지의 연구
+
+Strength %
+= 근력 %

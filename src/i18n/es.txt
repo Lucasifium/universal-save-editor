@@ -80342,3 +80342,84 @@ systemData (title id 01007AD00013E000)
 
 wiiking2.sav (title id 01002DA013484000)
 = wiiking2.sav (id de título 01002DA013484000)
+
+A Game Boy save from an emulator or a cartridge. You can change the money and each character's HP and stats.
+= Una partida de Game Boy de un emulador o de un cartucho. Se puede cambiar: el dinero y los PV y atributos de cada personaje.
+
+A Game Boy save from an emulator or a cartridge. You can change the money and each character's level, HP and MP.
+= Una partida de Game Boy de un emulador o de un cartucho. Se puede cambiar: el dinero y el nivel, los PV y los PM de cada personaje.
+
+An NES save from an emulator or a cartridge. You can change the money and each character's level, experience and HP.
+= Una partida de NES de un emulador o de un cartucho. Se puede cambiar: el dinero y el nivel, la experiencia y los PV de cada personaje.
+
+A saved game (.pir) from the game's save disk. You can change the gold.
+= Una partida guardada (.pir) del disco de partidas del juego. Se puede cambiar el oro.
+
+A saved game (CIVIL0.SVE) from the game's save disk. You can change your gold, government and advances, your rivals' gold, and the size, food, shields and buildings of your cities.
+= Una partida guardada (CIVIL0.SVE) del disco de partidas del juego. Se puede cambiar tu oro, gobierno y avances, el oro de tus rivales y el tamaño, los alimentos, los escudos y los edificios de tus ciudades.
+
+A saved game (save01.mm3) from the game's save disk. You can change the party's gold, gems and food, and each character's level, experience, points and attributes.
+= Una partida guardada (save01.mm3) del disco de partidas del juego. Se puede cambiar el oro, las gemas y la comida del grupo, y el nivel, la experiencia, los puntos y los atributos de cada personaje.
+
+One character to a file. Copy it off the game's save disk or drawer, and put it back afterwards. You can change the experience, Hit Points, abilities and money.
+= Un personaje por archivo. Cópialo del disco o la carpeta de partidas del juego y vuelve a dejarlo allí después. Se puede cambiar la experiencia, los puntos de vida, las características y el dinero.
+
+The game's save disk or drawer: an Amiga emulator keeps a save disk as an .adf image, and a game installed on a hard disk keeps its saves in its own drawer
+= El disco o la carpeta de partidas del juego: un emulador de Amiga guarda un disco de partidas como imagen .adf, y un juego instalado en disco duro guarda sus partidas en su propia carpeta
+
+Game screen: experience, Hit Points, abilities and money of a character
+= Pantalla del juego: experiencia, puntos de vida, características y dinero de un personaje
+
+Game screen: GP, and each character's HP and stats
+= Pantalla del juego: GP y los PV y atributos de cada personaje
+
+Game screen: GP, and each character's level, HP, MP and stats
+= Pantalla del juego: GP y el nivel, los PV, los PM y los atributos de cada personaje
+
+Game screen: gold, and each character's level, experience, HP and MP
+= Pantalla del juego: oro y el nivel, la experiencia, los PV y los PM de cada personaje
+
+Game screen: gold, gems and food, and each character's level, experience, points and attributes
+= Pantalla del juego: oro, gemas y comida, y el nivel, la experiencia, los puntos y los atributos de cada personaje
+
+Game screen: gold, government, advances, the rivals' gold, and the size, food, shields and buildings of your cities
+= Pantalla del juego: oro, gobierno, avances, el oro de los rivales y el tamaño, los alimentos, los escudos y los edificios de tus ciudades
+
+Game screen: money, and each party member's level, HP and MP
+= Pantalla del juego: dinero y el nivel, los PV y los PM de cada miembro del grupo
+
+Game screen: money, the bank, and each character's level, experience, HP, PP and stats
+= Pantalla del juego: dinero, banco y el nivel, la experiencia, los PV, los PP y los atributos de cada personaje
+
+Abilities now
+= Características actuales
+
+Advances
+= Avances
+
+Cleric
+= Clérigo
+
+Fight
+= Lucha
+
+Government
+= Gobierno
+
+Magic-User
+= Mago
+
+Mfg. Plant
+= Planta industrial
+
+Palace
+= Palacio
+
+Paladin
+= Paladín
+
+Research so far
+= Investigación acumulada
+
+Strength %
+= Fuerza %

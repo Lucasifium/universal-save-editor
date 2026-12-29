@@ -159,7 +159,8 @@ mod tests {
     #[test]
     fn saga_bytes_are_doubled() {
         let mut plain: Vec<u8> = (0..0x100u32).map(|i| (i * 7) as u8).chain([0; 0x100]).collect();
-        plain[0xfe..0x100].copy_from_slice(&saga_sum(&plain).to_le_bytes());
+        let sum = saga_sum(&plain);
+        plain[0xfe..0x100].copy_from_slice(&sum.to_le_bytes());
         let d = Cipher::Saga.close(&plain);
         assert_eq!(d[2..4], [7, 0x70]);
         assert_eq!(Cipher::Saga.open(&d).unwrap(), plain);

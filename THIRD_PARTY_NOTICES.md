@@ -339,6 +339,10 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [bfbb (what the player block of a Battle for Bikini Bottom save holds, level names and sock counts)](https://github.com/bfbbdecomp/bfbb) | bfbbdecomp | CC0-1.0 |
 | [TJ-Ritzs-GT3-Save-Editor (Gran Turismo 3: A-Spec save layout, car codes and names)](https://github.com/TJRitz/TJ-Ritzs-GT3-Save-Editor) | TJ Ritz | Zlib |
 | [fireemblem8u (Fire Emblem: The Sacred Stones order of fields, item, class and chapter numbers)](https://github.com/FireEmblemUniverse/fireemblem8u) | FireEmblemUniverse | facts only (offsets and numbers), credited |
+| [fireemblem6j (Fire Emblem: The Binding Blade order of fields, item, class and chapter numbers)](https://github.com/FireEmblemUniverse/fireemblem6j) | FireEmblemUniverse | facts only (offsets and numbers), credited |
+| [CivOne (Sid Meier's Civilization save layout)](https://github.com/SWY1985/CivOne) | SWY1985 | CC0 1.0 |
+| [coab (Curse of the Azure Bonds order of the fields of a character)](https://github.com/simeonpilgrim/coab) | Simeon Pilgrim | facts only (offsets), credited |
+| [libretro-database (cheat addresses of NES and Game Boy role-playing games)](https://github.com/libretro/libretro-database) | libretro | MIT |
 | [PSX-Star-Ocean-2nd-Story-Save-Format (Star Ocean: The Second Story order of fields)](https://github.com/JNiezgoski/PSX-Star-Ocean-2nd-Story-Save-Format) | JNiezgoski | facts only (offsets and numbers), credited |
 | [XBDE Save Editor (Xenoblade Chronicles: Definitive Edition layout, limits, ids and names)](https://github.com/jinghaihan/xbde-save-editor) | Jing Haihan | MIT |
 | [XC2SaveNETThingy (Xenoblade Chronicles 2 save layout: gold, drivers, item box)](https://github.com/damysteryman/XC2SaveNETThingy) | damysteryman | facts only (offsets), credited |

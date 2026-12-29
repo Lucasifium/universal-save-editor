@@ -2527,6 +2527,8 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 
 | Game | Screen |
 |---|---|
+| EarthBound Beginnings | *Party*: money, the bank, and each character's level, experience, HP, PP and stats. |
+| Dragon Quest IV | *Party*: gold, and each character's level, experience, HP and MP. |
 | Final Fantasy | Gil, orbs, ship and airship, items and key items, and every hero's class, level, HP, stats, weapons, armor, spells and spell charges. |
 | Kirby's Adventure | Every door, switch and cleared level, for all three slots. The completion rate follows. |
 | Zelda II: The Adventure of Link | *Link*: levels, containers, spells, items, and sword techniques. |
@@ -2784,6 +2786,11 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 
 | Game | Screen |
 |---|---|
+| Megami Tensei Gaiden: Last Bible II | *Party*: money, and each party member's level, HP and MP. |
+| Megami Tensei Gaiden: Last Bible | *Party*: money, and each party member's level, HP and MP. |
+| Final Fantasy Legend III | *Party*: GP, and each character's level, HP, MP and stats. |
+| Final Fantasy Legend II | *Party*: GP, and each character's HP and stats. |
+| The Final Fantasy Legend | *Party*: GP, and each character's HP and stats. |
 | Donkey Kong Land | *Levels*: the open levels, the level you are on, the boulders cleared and the play time of every slot. |
 | Looney Tunes Collector: Martian Alert! | *Items*: gold and items. |
 | Looney Tunes Collector: Martian Revenge! | *Items*: gold, Martian Ammo and Life Atoms. |
@@ -2805,6 +2812,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 
 | Game | Screen |
 |---|---|
+| Fire Emblem: The Binding Blade | *Army*: money, every unit's level and stats, weapon ranks, equipment, the convoy. |
 | Advance Wars | *Save* (an emulator's `.sav` file): coins, points, unlocked COs and maps, the Advance Campaign, campaign ranks for each CO and War Room records of the newest save. |
 | Castlevania: Aria of Sorrow | *Slots* (GBA emulator `.sav` saves): level, experience, gold, HP, MP, the four stats and what is equipped. *Souls* (up to 9 each), *Inventory* by name, abilities, warp rooms and the extra modes. |
 | Castlevania: Circle of the Moon | *Slots* (GBA emulator `.sav` saves): mode, level, experience, HP, MP, hearts and what is equipped. All twenty DSS cards, the magic items, warp rooms, the *Inventory* by name and the unlocked modes. |
@@ -2982,5 +2990,22 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Albert Odyssey: Legend of Eldean | *Party*: the HP, MP and experience of the party. |
 | Shining Force III | All three scenarios: gold, battle difficulty, every hero's level, HP, MP, stats, kills, items and spells, and how many of each weapon, accessory and item the headquarters holds. |
 | Shining the Holy Ark | Gold, every hero's level, experience, HP, MP, stats, items and spells, and the pixies found. |
+
+</details>
+<details>
+<summary><strong>Amiga</strong> (0)</summary>
+
+| Game | Screen |
+|---|---|
+| Sid Meier's Pirates! | *Pirate*: gold. |
+| Sid Meier's Civilization | *Civilization*: gold, government, advances, the rivals' gold, and the size, food, shields and buildings of your cities. |
+| Might and Magic III: Isles of Terra | *Party*: gold, gems and food, and each character's level, experience, points and attributes. |
+| Secret of the Silver Blades | *Character*: experience, Hit Points, abilities and money of a character. |
+| Pools of Darkness | *Character*: experience, Hit Points, abilities and money of a character. |
+| Pool of Radiance | *Character*: experience, Hit Points, abilities and money of a character. |
+| Gateway to the Savage Frontier and Treasures of the Savage Frontier | *Character*: experience, Hit Points, abilities and money of a character. |
+| The Dark Queen of Krynn | *Character*: experience, Hit Points, abilities and money of a character. |
+| Curse of the Azure Bonds | *Character*: experience, Hit Points, abilities and money of a character. |
+| Champions of Krynn | *Character*: experience, Hit Points, abilities and money of a character. |
 
 </details>
