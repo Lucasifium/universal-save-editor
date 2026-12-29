@@ -1,0 +1,14 @@
+name = "Prince of Persia (1989)"
+tab = "Game"
+accent = [190, 150, 80]
+kind = "Prince of Persia save"
+markers = ["/Game/Minutes left"]
+subtitle = '''Close the game first.'''
+
+[[sections]]
+title = "Game"
+rows = [
+    ["Minutes left", "/Game/Minutes left"],
+    ["Hit points", "/Game/Hit points"],
+    ["Level", "/Game/Level"],
+]
