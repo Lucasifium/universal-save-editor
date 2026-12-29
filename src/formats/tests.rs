@@ -694,6 +694,7 @@ fn new_wrappers_round_trip() {
         vec![Layer::Lz4],
         vec![Layer::Snappy],
         vec![Layer::Xz],
+        vec![Layer::Lzma { dict: 1 << 22 }],
         vec![Layer::Bzip2],
         vec![Layer::Utf16 { big_endian: false, bom: true }],
         vec![Layer::Utf16 { big_endian: true, bom: true }],

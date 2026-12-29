@@ -1,0 +1,12 @@
+name = "Tyrian"
+tab = "Saves"
+accent = [230, 120, 40]
+kind = "Tyrian saves"
+markers = ["/Saves"]
+subtitle = '''Close the game first.'''
+
+[[tables]]
+title = "Saves"
+path = "/Saves"
+name = ["/Name"]
+cols = [["Cash", "/Cash"], ["Front weapon power", "/Front weapon power"], ["Rear weapon power", "/Rear weapon power"], ["Difficulty", "/Difficulty"], ["Level", "/Level"], ["Episode", "/Episode"]]

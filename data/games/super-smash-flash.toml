@@ -1,0 +1,41 @@
+name = "Super Smash Flash"
+tab = "Fighters"
+accent = [230, 90, 50]
+markers = ["/records/misc", "/records/captainfalcon", "/records/gameandwatch"]
+subtitle = '''Close the browser first.'''
+
+[[tables]]
+title = "Fighters"
+path = "/records"
+cols = [["Unlocked", "/0"]]
+names = [
+    ["blade", "Blade"],
+    ["blue", "Blue"],
+    ["captainfalcon", "Captain Falcon"],
+    ["cloud", "Cloud"],
+    ["crono", "Crono"],
+    ["fox", "Fox"],
+    ["gameandwatch", "Mr. Game & Watch"],
+    ["inuyasha", "Inuyasha"],
+    ["jigglypuff", "Jigglypuff"],
+    ["kirby", "Kirby"],
+    ["knuckles", "Knuckles"],
+    ["link", "Link"],
+    ["lloyd", "Lloyd"],
+    ["luigi", "Luigi"],
+    ["mario", "Mario"],
+    ["megaman", "Mega Man X"],
+    ["mewtwo", "Mewtwo"],
+    ["incredible", "Mr. Incredible"],
+    ["naruto", "Naruto"],
+    ["pikachu", "Pikachu"],
+    ["samus", "Samus"],
+    ["shadowa", "Shadow"],
+    ["sonic", "Sonic"],
+    ["supersonic", "Super Sonic"],
+    ["tails", "Tails"],
+    ["younglink", "Young Link"],
+    ["zelda", "Zelda"],
+    ["zero", "Zero"],
+]
+only = ["Blade", "Blue", "Captain Falcon", "Cloud", "Crono", "Fox", "Mr. Game & Watch", "Inuyasha", "Jigglypuff", "Kirby", "Knuckles", "Link", "Lloyd", "Luigi", "Mario", "Mega Man X", "Mewtwo", "Mr. Incredible", "Naruto", "Pikachu", "Samus", "Shadow", "Sonic", "Super Sonic", "Tails", "Young Link", "Zelda", "Zero"]
