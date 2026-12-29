@@ -71014,9 +71014,6 @@ profile.sav from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, in the folder named af
 save_0.sav, save_1.sav and so on from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, in the folder named after your account: one file for each character. Shows the places, bosses and items that the campaign and the adventure rolled, and the area each is in. A new difficulty counts for the world as it is, without a new roll. Close the game first.
 = save_0.sav, save_1.sav e così via da %LOCALAPPDATA%\Remnant2\Saved\SaveGames, nella cartella con il nome del tuo account: un file per personaggio. Mostra i luoghi, i boss e gli oggetti usciti nella campagna e nell'avventura, e l'area in cui si trovano. Una nuova difficoltà vale per il mondo così com'è, senza una nuova estrazione. Chiudi prima il gioco.
 
-Total MRP
-= MRP totali
-
 Drinks
 = Bevande
 

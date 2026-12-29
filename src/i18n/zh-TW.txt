@@ -71006,9 +71006,6 @@ profile.sav from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, in the folder named af
 save_0.sav, save_1.sav and so on from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, in the folder named after your account: one file for each character. Shows the places, bosses and items that the campaign and the adventure rolled, and the area each is in. A new difficulty counts for the world as it is, without a new roll. Close the game first.
 = %LOCALAPPDATA%\Remnant2\Saved\SaveGames 下以你的賬號命名的資料夾中的 save_0.sav、save_1.sav 等，每個角色一個檔案。顯示戰役和冒險模式隨機到的地點、首領和物品，以及它們所在的區域。新的難度直接用於當前的世界，不會重新隨機。請先關閉遊戲。
 
-Total MRP
-= 累計 MRP
-
 Drinks
 = 飲品
 

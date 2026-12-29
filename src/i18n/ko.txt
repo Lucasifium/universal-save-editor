@@ -70978,9 +70978,6 @@ profile.sav from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, in the folder named af
 save_0.sav, save_1.sav and so on from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, in the folder named after your account: one file for each character. Shows the places, bosses and items that the campaign and the adventure rolled, and the area each is in. A new difficulty counts for the world as it is, without a new roll. Close the game first.
 = %LOCALAPPDATA%\Remnant2\Saved\SaveGames에서 계정 이름 폴더에 있는 save_0.sav, save_1.sav 등으로, 캐릭터마다 파일이 하나입니다. 캠페인과 모험에서 정해진 장소, 보스, 아이템과 각각이 있는 지역을 보여 줍니다. 난이도를 바꾸면 다시 추첨하지 않고 지금 세계에 그대로 적용됩니다. 먼저 게임을 종료하십시오.
 
-Total MRP
-= 누적 MRP
-
 Drinks
 = 음료
 
