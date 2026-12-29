@@ -79384,6 +79384,78 @@ Zero energy
 amiibo statues
 = amiibo 雕像
 
+Snake
+= Snake
+
+Raiden
+= 雷电
+
+Alerts
+= 警报次数
+
+Serious injuries
+= 重伤次数
+
+Meals eaten
+= 进食次数
+
+Life medicine used
+= 生命药使用次数
+
+Bonus songs
+= 奖励歌曲
+
+Catch Cards
+= 捕捉卡片
+
+Album
+= 卡片图鉴
+
+Treasure maps
+= 藏宝图
+
+Arcade tokens
+= 街机代币
+
+Longest jump combo
+= 最长跳跃连击
+
+Longest stylish combo
+= 最长花式连击
+
+Race certificates
+= 竞速证书
+
+inventory.rage in the folder of a save. Close the game first.
+= 存档文件夹中的 inventory.rage。请先关闭游戏。
+
+savegame_00<number>.dat. Close the game first.
+= savegame_00<number>.dat。请先关闭游戏。
+
+Game screen: the bonus songs you own, with the cash of every band shown
+= 游戏界面：已拥有的奖励歌曲；各乐队的现金仅供查看
+
+Game screen: ammunition, items and equipment of Snake and Raiden, up to what each can carry, and the statistics
+= 游戏界面：Snake 和雷电的弹药、道具和装备（以各自携带上限为准），以及统计数据
+
+Game screen: ammunition for every weapon you own, up to what Snake can carry, and the statistics
+= 游戏界面：每件已拥有武器的弹药（以 Snake 的携带上限为准），以及统计数据
+
+Game screen: level, attack, HP, score and coins, arcade tokens, carried and stored items, Catch Cards, recipes and treasure maps
+= 游戏界面：等级、攻击、HP、分数和金币、街机代币、携带和寄存的道具、捕捉卡片、食谱和藏宝图
+
+R8PE\\data\\wiimario00 to wiimario03 (R8PP and R8PJ for the European and Japanese disc)
+= R8PE\\data\\wiimario00 至 wiimario03（欧版为 R8PP，日版为 R8PJ）
+
+Game screen: dollars and the ammunition for every weapon, with ingredients and race certificates shown
+= 游戏界面：美元和每件武器的弹药；材料和竞速证书仅供查看
+
+inventory.rage in the folder of a save (GAMES-AUTOSAVE, GAMES-RAGE_<number>)
+= 存档文件夹（GAMES-AUTOSAVE、GAMES-RAGE_<number>）中的 inventory.rage
+
+Game screen: the artifacts you have found, with money and upgrade levels shown
+= 游戏界面：已找到的神器；金钱和升级等级仅供查看
+
 Big Renewal Bean
 = Big Renewal Bean
 

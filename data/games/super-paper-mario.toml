@@ -1,0 +1,61 @@
+name = "Super Paper Mario"
+tab = "Party"
+accent = [90, 170, 210]
+kind = "Super Paper Mario save"
+markers = []
+subtitle = '''Close the emulator first.'''
+tiles = [
+    ["Level", "/Party/Level"],
+    ["Coins", "/Party/Coins"],
+]
+
+[[sections]]
+title = "Party"
+rows = [
+    ["Level", "/Party/Level"],
+    ["Attack", "/Party/Attack"],
+    ["HP", "/Party/HP"],
+    ["Max HP", "/Party/Max HP"],
+    ["Score", "/Party/Score"],
+    ["Coins", "/Party/Coins"],
+    ["Coins collected", "/Party/Coins collected"],
+]
+
+[[sections]]
+title = "Records"
+rows = [
+    ["Arcade tokens", "/Records/Arcade tokens"],
+    ["Enemies defeated", "/Records/Enemies defeated"],
+    ["Longest jump combo", "/Records/Longest jump combo"],
+    ["Longest stylish combo", "/Records/Longest stylish combo"],
+]
+
+[[tables]]
+title = "Items"
+path = "/Items"
+name = []
+cols = [["Item", "/Item"]]
+
+[[tables]]
+title = "Stored items"
+path = "/Stored items"
+name = []
+cols = [["Item", "/Item"]]
+
+[[tables]]
+title = "Catch Cards"
+path = "/Catch Cards"
+name = []
+cols = [["Cards", "/Cards"], ["Album", "/Album"]]
+
+[[tables]]
+title = "Recipes"
+path = "/Recipes"
+name = []
+cols = [["Found", "/Found"]]
+
+[[tables]]
+title = "Treasure maps"
+path = "/Treasure maps"
+name = []
+cols = [["Owned", "/Owned"]]
