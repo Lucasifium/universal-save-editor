@@ -296,6 +296,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [mario-odyssey-save-editor (Super Mario Odyssey Power Moon and outfit names)](https://github.com/anorum/mario_odyssey_save_editor) | anorum | MIT |
 | [SuperMarioOdysseyArchipelago (Super Mario Odyssey Power Moon ids)](https://github.com/CraftyBoss/SuperMarioOdysseyArchipelago) | CraftyBoss | MIT |
 | [Dark Cloud Enhanced (Dark Cloud item and weapon numbers and where things are kept)](https://github.com/Gundorada-Workshop/DarkCloud-Enhanced) | Gundorada Workshop | BSD-2-Clause |
+| [wrench (the parts and checks of a Ratchet & Clank 2, 3 and Deadlocked save, ported)](https://github.com/chaoticgd/wrench) | chaoticgd | GPL-3.0 |
 | [MDSaveEditor (Metroid Dread save layout and ability names)](https://github.com/KhaosVoid/MDSaveEditor) | KhaosVoid | BSD-3-Clause |
 | [Kirby Forgotten Land Save Editor (Kirby and the Forgotten Land value names)](https://github.com/Yeet2121/kirby-forgotten-land-sw1-2-save-editor) | Yeet2121 | free for any use |
 | [game-tools-collection (Fire Emblem: The Blazing Blade save layout and names)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
@@ -646,6 +647,7 @@ Copyright notices of the projects above whose code or tables were used:
 - mario-odyssey-save-editor (Super Mario Odyssey Power Moon and outfit names): Copyright (c) 2026 Alex Norum. Licensed under MIT.
 - SuperMarioOdysseyArchipelago (Super Mario Odyssey Power Moon ids): Copyright (c) 2022 CraftyBoss. Licensed under MIT.
 - Dark Cloud Enhanced (Dark Cloud item and weapon numbers and where things are kept): Copyright (c) 2023, Gundorada Workshop. Licensed under BSD-2-Clause.
+- wrench (the parts and checks of a Ratchet & Clank 2, 3 and Deadlocked save): Copyright (c) 2019-2022 chaoticgd. Licensed under GPL-3.0.
 - MDSaveEditor (Metroid Dread save layout and ability names): Copyright (c) 2021, Zach "KhaosVoid" Tommey. Licensed under BSD-3-Clause.
 - Kirby Forgotten Land Save Editor (Kirby and the Forgotten Land value names): Copyright (c) Yeet2121. Free for any use.
 - game-tools-collection (Fire Emblem: The Blazing Blade save layout and names): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.

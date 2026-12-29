@@ -216,9 +216,9 @@ fn seal_reels(d: &mut Vec<u8>, old: &[u8]) {
     }
 }
 
-/// Mega Man Zero 1 to 4: blocks that start with INTI and the sum of their bytes, then a copy of
-/// each. The save of the fourth game is on a chip that most emulators store with every 8 bytes
-/// turned round.
+/// Mega Man Zero 1 to 4: blocks that start with INTI and the sum of their bytes, then, from the
+/// second game on, a copy of each. The save of the fourth game is on a chip that most emulators
+/// store with every 8 bytes turned round.
 struct Cartridge {
     slots: usize,
     /// From one block to the next, and how many bytes of it count for the sum.
@@ -287,9 +287,10 @@ fn seal_missions(d: &mut Vec<u8>, old: &[u8], game: usize) {
         for (to, byte) in halves(4, turned).into_iter().zip(sum.to_le_bytes()) {
             d[at + to] = byte;
         }
-        // Some saves have no copy yet; the game makes it.
+        // The first game keeps no copy.
         let copy = at + c.slots * c.size;
-        if old[copy..copy + 8] != [0; 8] {
+        let magic = if turned { 4..8 } else { 0..4 };
+        if old[copy..copy + c.size][magic.clone()] == was[magic] {
             d.copy_within(at..at + c.size, copy);
         }
     }
@@ -470,7 +471,9 @@ pub(super) fn sample(key: &str) -> Vec<u8> {
         put(&mut d, 8, &c.used.to_le_bytes());
         put(&mut d, c.crystals, &[0x2C, 1]);
         put(&mut d, 4, &[0x2D]);
-        d.copy_within(..c.size, c.slots * c.size);
+        if game > 1 {
+            d.copy_within(..c.size, c.slots * c.size);
+        }
         if game == 4 {
             d.chunks_exact_mut(8).for_each(<[u8]>::reverse);
         }
@@ -531,6 +534,15 @@ mod tests {
         let out = doc.to_bytes().unwrap();
         assert_eq!(reels(&out).len(), 1);
         assert_eq!(out[HEADER + REELS..][..REEL], out[HEADER + REELS + COPY..][..REEL]);
+    }
+
+    #[test]
+    fn mega_man_zero_1_has_no_copy_to_change() {
+        let mut doc = parse(&sample("mmz1")).unwrap();
+        doc.set("/Slots/Slot 1/Energy Crystals", 9999.into()).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert_eq!(out[0x12A..0x12C], 9999u16.to_le_bytes());
+        assert!(out[0xAAA..].iter().all(|b| *b == 0));
     }
 
     #[test]

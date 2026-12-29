@@ -782,6 +782,9 @@ pub mod cloudpunk;
 pub mod tc_savepoint;
 pub mod chernobylite;
 pub mod depth_hunter2;
+pub mod gravity_rush;
+pub mod metroid_prime;
+pub mod underground;
 pub mod super_luckys_tale;
 pub mod named_values;
 pub mod nine_years_of_shadows;
@@ -2546,6 +2549,21 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if depth_hunter2::looks(d) {
         if let Ok(t) = depth_hunter2::parse(d) {
+            return Some(t);
+        }
+    }
+    if gravity_rush::looks(d) {
+        if let Ok(t) = gravity_rush::parse(d) {
+            return Some(t);
+        }
+    }
+    if metroid_prime::looks(d) {
+        if let Ok(t) = metroid_prime::parse(d) {
+            return Some(t);
+        }
+    }
+    if underground::looks(d) {
+        if let Ok(t) = underground::parse(d) {
             return Some(t);
         }
     }

@@ -1,0 +1,26 @@
+name = "Mario Kart Wii"
+tab = "Licenses"
+accent = [60, 130, 210]
+kind = "Mario Kart Wii save"
+markers = []
+subtitle = "rksys.dat, as an emulator keeps it."
+
+[[tables]]
+title = "Records"
+path = "/Records"
+cols = [["Slot 1", "/Slot 1"], ["Slot 2", "/Slot 2"], ["Slot 3", "/Slot 3"], ["Slot 4", "/Slot 4"]]
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+cols = [["Slot 1", "/Slot 1"], ["Slot 2", "/Slot 2"], ["Slot 3", "/Slot 3"], ["Slot 4", "/Slot 4"]]
+
+[[tables]]
+title = "Vehicles"
+path = "/Vehicles"
+cols = [["Slot 1", "/Slot 1"], ["Slot 2", "/Slot 2"], ["Slot 3", "/Slot 3"], ["Slot 4", "/Slot 4"]]
+
+[[tables]]
+title = "Cups"
+path = "/Cups"
+cols = [["Slot 1", "/Slot 1"], ["Slot 2", "/Slot 2"], ["Slot 3", "/Slot 3"], ["Slot 4", "/Slot 4"]]

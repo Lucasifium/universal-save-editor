@@ -1,0 +1,21 @@
+name = "New Super Mario Bros. U Deluxe"
+tab = "Mario"
+accent = [70, 170, 90]
+kind = "New Super Mario Bros. U Deluxe save"
+markers = []
+subtitle = "rp_savedata.dat. Slots 4 to 6 belong to New Super Luigi U."
+
+[[tables]]
+title = "Lives"
+path = "/Lives"
+cols = [["Slot 1", "/Slot 1"], ["Slot 2", "/Slot 2"], ["Slot 3", "/Slot 3"], ["Slot 4", "/Slot 4"], ["Slot 5", "/Slot 5"], ["Slot 6", "/Slot 6"]]
+
+[[tables]]
+title = "Items"
+path = "/Items"
+cols = [["Slot 1", "/Slot 1"], ["Slot 2", "/Slot 2"], ["Slot 3", "/Slot 3"], ["Slot 4", "/Slot 4"], ["Slot 5", "/Slot 5"], ["Slot 6", "/Slot 6"]]
+
+[[tables]]
+title = "Star Coins"
+path = "/Star Coins"
+cols = [["Slot 1", "/Slot 1"], ["Slot 2", "/Slot 2"], ["Slot 3", "/Slot 3"], ["Slot 4", "/Slot 4"], ["Slot 5", "/Slot 5"], ["Slot 6", "/Slot 6"]]
