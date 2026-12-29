@@ -1,0 +1,575 @@
+#hand 1
+Tiger Knuckle
+Elbow Slam
+Twist Knuckle
+Elbow Assault
+Upper Knuckle
+Sleeve Strike
+Rain Thrust
+Big Wheel
+Twin Hand Waves
+Backfist Willow
+Avalanche Lance
+Katana Mist Slash
+Mistral Flash
+Pit Blow
+Double Blow
+Swallow Flip
+Rising Flash
+Twin Blades
+Stab Armor
+#leg 1
+Crescent Kick
+Trample Kick
+Side Reaper Kick
+Against Cascade
+Surplice Slash
+Thunder Kick
+Hold Against Leg
+Brutal Tiger
+Dark Moon
+Cyclone Kick
+Windmill
+Swallow Dive
+Tornado Kick
+
+Crawl Cyclone
+Mud Spider
+Twin Swallow Leap
+Shadow Reaper
+#throw 1
+Overthrow
+Sweep Throw
+Vortex Throw
+Mist Reaper
+Demon Drop
+Shoulder Buster
+Tengu Drop
+Darkside Hazuki
+Backtwist Drop
+Shadow Step
+Arm Break Fire
+Tiger Storm
+Shadow Blade
+Cross Charge
+#toys 1
+Akira 1
+Akira 2
+Jacky 1
+Jacky 2
+Sarah 1
+Sarah 2
+Lau 1
+Lau 2
+Pai 1
+Pai 2
+Wolf 1
+Wolf 2
+Jeffry 1
+Jeffry 2
+Kage 1
+Kage 2
+Dural Silver
+Dural Gold
+Wooden man
+Rent-A-Hero
+Try-Z
+Solo Wing
+Mr.Yukawa Happi
+Mr.Yukawa Suit
+Kids Akira 1
+Kids Akira 2
+Kids Jacky 1
+Kids Jacky 2
+Kids Sarah 1
+Kids Sarah 2
+Kids Lau 1
+Kids Lau 2
+Kids Pai 1
+Kids Pai 2
+Kids Wolf 1
+Kids Wolf 2
+Kids Jeffry 1
+Kids Jeffry 2
+Kids Kage 1
+Kids Kage 2
+Kids Shun Di 1
+Kids Shun Di 2
+Kids Lion 1
+Kids Lion 2
+Kids Dural S
+Kids Dural G
+NiGHTS 1
+NiGHTS 2
+Sonic 1
+Sonic 2
+Super Sonic
+Tails
+Knuckles
+Bark
+Bean
+Fang
+Amy
+Espio
+Metal Sonic
+Eggman
+Hang On 1
+Hang On 2
+Hang On 3
+Hang On 4
+Hang On 5
+Hang On G
+Space Harrier
+Ruber
+Binsbein 1
+Binsbein 2
+Binsbein 3
+B.B.Ultra
+Pochi
+John
+Kelly
+Kuro
+Tora
+Big Robin
+Little Robin
+Robins
+Big Philip
+Little Philip
+Philips
+Chip
+Rap
+Pop
+Pip
+Mary
+Pyonta
+Myau
+Chicken Leg
+Chao & Pian
+Ristar
+Alex Kidd
+Opa-opa
+Jet Opa-opa
+Poppors
+Coba Beach
+Aida II
+Shop
+Heavy Bomb 1
+Heavy Bomb 2
+Heavy Bomb 3
+Mobo
+Robo
+Bonanza Brothers
+Motor Scooter
+Delivery Moped
+Coupé 1
+Coupé 2
+Coupé 3
+Coupé 4
+Coupé 5
+Hornet
+Wagon 1
+Wagon 2
+Wagon 3
+Wagon 4
+Truck 1
+Truck 2
+Truck 3
+Truck 4
+Hot Dog Truck
+Bus
+Forklift
+Forklift No.1
+Forklift No.2
+Forklift No.3
+Forklift No.4
+Forklift No.5
+Forklift Red
+Forklift Blue
+Crane
+Shenmue Container
+Container
+Wooden Crate
+Anchor
+Ferry
+Steering Wheel
+Float
+X Button
+Y Button
+A Button
+B Button
+Cherry
+Mini Jukebox
+Mini Slot Game
+Mini QTE Title
+Mini Harrier
+Mini Hang On
+R-360
+Mini Darts
+Mini QTE
+Mini Pool
+Matsuyama Prize
+Mitsuzuka Prize
+Mega Drive
+Game Gear
+Sega Saturn
+Dreamcast
+Space Harrier Token
+Hang On Token
+Ball 1
+Ball 2
+Ball 3
+Dice 1
+Dice 2
+Dice 3
+#hand 2
+Tiger Knuckle
+Elbow Slam
+Rain Thrust
+Twist Knuckle
+Upper Knuckle
+Elbow Assault
+Katana Mist Slash
+Sleeve Strike
+Big Wheel
+Twin Hand Waves
+Backfist Willow
+Avalanche Lance
+Mistral Flash
+Rising Flash
+Twin Blades
+Pit Blow
+Stab Armor
+Double Blow
+Swallow Flip
+Stepping Strike
+Brawling Uppercut
+Iron Palm
+Lunging Strike
+Twin Palm Thrust
+Counter Elbow Assault
+Mantis Combo
+Oblique Slam
+Diagonal Wipe
+#leg 2
+Crescent Kick
+Trample Kick
+Hold Against Leg
+Side Reaper Kick
+Double Storm Kick
+Thunder Kick
+Surplice Slash
+Against Cascade
+Brutal Tiger
+Dark Moon
+Cyclone Kick
+Windmill
+Swallow Dive
+Tornado Kick
+Mud Spider
+Crawl Cyclone
+Hook Kick
+Twin Swallow Leap
+Shadow Reaper
+Horseshoe Kick
+Heel Sweep
+Oblique Air Kick
+Dragon Spin
+#throw 2
+Overthrow
+Sweep Throw
+Vortex Throw
+Mist Reaper
+Demon Drop
+Shoulder Buster
+Tengu Drop
+Darkside Hazuki
+Back Twist Drop
+Shadow Step
+Arm Break Fire
+Tiger Storm
+Shadow Blade
+Cross Charge
+Hind Blow
+Wild Throw
+Rear Foot Sweep
+Machinegun Fist
+Serpent Coil
+Monkey Roll Drop
+Demon's Triangle
+Predictive Explosion
+#toys 2
+Akira 1
+Akira 2
+Jacky 1
+Jacky 2
+Sarah 1
+Sarah 2
+Lau 1
+Lau 2
+Pai 1
+Pai 2
+Wolf 1
+Wolf 2
+Jeffry 1
+Jeffry 2
+Kage 1
+Kage 2
+Dural Silver
+Dural Gold
+Wooden man
+Rent-A-Hero
+Try-Z
+Solo Wing
+Kids Akira 1
+Kids Akira 2
+Kids Jacky 1
+Kids Jacky 2
+Kids Sarah 1
+Kids Sarah 2
+Kids Lau 1
+Kids Lau 2
+Kids Pai 1
+Kids Pai 2
+Kids Wolf 1
+Kids Wolf 2
+Kids Jeffry 1
+Kids Jeffry 2
+Kids Kage 1
+Kids Kage 2
+Kids Shun Di 1
+Kids Shun Di 2
+Kids Lion 1
+Kids Lion 2
+Kids Dural S
+Kids Dural G
+NiGHTS 1
+NiGHTS 2
+Sonic 1
+Sonic 2
+Super Sonic
+Tails
+Knuckles
+Berk
+Bean
+Fang
+Amy
+Espio
+Metal Sonic
+Eggman
+Hang On 1
+Hang On 2
+Hang On 3
+Hang On 4
+Hang On 5
+Hang On G
+Space Harrier
+Ruber
+Binsbein 1
+Binsbein 2
+Binsbein 3
+B.B. Ultra
+Pochi
+John
+Kelly
+Kuro
+Tora
+Big Robin
+Little Robin
+Robins
+Big Philip
+Little Philip
+Philips
+Chip
+Rap
+Pop
+Pip
+Mary
+Pyonta
+Myau
+Chicken Leg
+Chao & Pian
+Ristar
+Alex Kidd
+Opa-opa
+Jet Opa-opa
+Poppors
+Coba Beach
+Aida II
+Shop
+Heavy Bomb 1
+Heavy Bomb 2
+Heavy Bomb 3
+Mobo
+Robo
+Bonanza Brothers
+Motor Scooter
+Delivery Moped
+Coupe 1
+Coupe 2
+Coupe 3
+Coupe 4
+Coupe 5
+Hornet
+Wagon 1
+Wagon 2
+Wagon 3
+Wagon 4
+Truck 1
+Truck 2
+Truck 3
+Truck 4
+Hot Dog Truck
+Bus
+Forklift
+Forklift No.1
+Forklift No.2
+Forklift No.3
+Forklift No.4
+Forklift No.5
+Forklift Red
+Forklift Blue
+Crane
+Shenmue Container
+Container
+Wooden Crate
+Anchor
+Ferry
+Steering Wheel
+Float
+X Button
+Y Button
+A Button
+B Button
+Cherry
+Mini Jukebox
+Mini Slot Game
+Mini QTE Title
+Mini Harrier
+Mini Hang-On
+R-360
+Mini Darts
+Mini QTE
+Mini Pool
+Matsuyama Prize
+Mitsuzuka Prize
+Harrier Token
+Hang-On Token
+Ball 1
+Ball 2
+Ball 3
+Dice 1
+Dice 2
+Dice 3
+A Size Battery
+AAA Size Battery
+Box of Matches
+Light Bulb
+Hang-On
+Space Harrier
+VF2 Akira 1
+VF2 Akira 2
+VF2 Pai 1
+VF2 Pai 2
+VF2 Lau 1
+VF2 Lau 2
+VF2 Wolf 1
+VF2 Wolf 2
+VF2 Jeffry 1
+VF2 Jeffry 2
+VF2 Kage 1
+VF2 Kage 2
+VF2 Sarah 1
+VF2 Sarah 2
+VF2 Jacky 1
+VF2 Jacky 2
+VF2 Shun Di 1
+VF2 Shun Di 2
+VF2 Lion 1
+VF2 Lion 2
+VF2 Dural C
+Outrun Toy
+F14-XX
+Asphalt Cowboy
+Highway Cat
+Long Horn
+Stream Line
+Nihonmaru
+Texas Hawk
+Wild Rose
+Mad Bull
+Moon Light
+Jay
+Alain
+Lina
+Talon
+Tereshkova
+Kate
+Mat
+Max
+Ryan
+Spike
+Yuki
+Temjin
+Temjin Prototype
+29495
+Grys-vok
+Stein-vok
+Bal-Bados
+Bal-Keros
+Bal-Baros
+Fei-Yen DNA
+Angelan
+Apharmd S
+Apharmd B
+Apharmd C
+Cypher
+Dordray
+Specianeff
+Raiden
+Fei-Yen Rna
+Fei-Yen Hyper
+Ajim
+Bradtos
+Tangram
+Flame Tree
+Lighthouse
+Boat
+Chinese Violin
+Koto
+Long Range Jet
+Chainsaw
+Chinese Broadsword
+Snake Tortoise
+White Tiger
+Phoenix
+Blue Dragon
+After Burner II Token
+OutRun Token
+Space Harrier Token
+Hang-On Token
+3,000 Prize
+10,000 Prize
+50,000 Prize
+200,000 Prize
+500,000 Prize
+1,000,000 Prize
+Mini After Burner
+Mini OutRun
+Green Stone
+Red Stone
+Yellow Stone
+Purple Stone
+Blue Stone
+Transparent Stone
+Moon Wolf
+Vampire
+Wing
+Jackal
+Muecas
+Scorpion
+King
+Dragon
+Helm
+Rose
+Heart
+No Smoking

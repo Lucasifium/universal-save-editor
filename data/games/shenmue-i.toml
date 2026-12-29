@@ -1,0 +1,34 @@
+name = "Shenmue I"
+tab = "Ryo"
+accent = [180, 60, 50]
+kind = "Shenmue I save"
+markers = ["/Ryo/Money"]
+subtitle = '''Close the game first.'''
+tiles = [["Money", "/Ryo/Money"], ["Tokens", "/Ryo/Tokens"]]
+
+[[sections]]
+title = "Ryo"
+rows = [
+    ["Money", "/Ryo/Money"],
+    ["Tokens", "/Ryo/Tokens"],
+]
+
+[[tables]]
+title = "Hand moves"
+path = "/Hand moves"
+cols = [["Training", ""]]
+
+[[tables]]
+title = "Leg moves"
+path = "/Leg moves"
+cols = [["Training", ""]]
+
+[[tables]]
+title = "Throws"
+path = "/Throws"
+cols = [["Training", ""]]
+
+[[tables]]
+title = "Capsule toys"
+path = "/Capsule toys"
+cols = [["Quantity", ""]]

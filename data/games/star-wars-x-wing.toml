@@ -1,0 +1,43 @@
+name = "Star Wars: X-Wing"
+tab = "Pilot"
+accent = [220, 60, 50]
+kind = "Star Wars: X-Wing pilot"
+markers = ["/Pilot/Rank"]
+subtitle = '''Close the game first.'''
+tiles = [["Rank", "/Pilot/Rank"]]
+
+[[sections]]
+title = "Pilot"
+rows = [
+    ["Status", "/Pilot/Status"],
+    ["Rank", "/Pilot/Rank"],
+    ["Tour of duty score", "/Pilot/Tour of duty score"],
+]
+
+[[sections]]
+title = "Medals"
+rows = [
+    ["Corellian Cross", "/Medals/Corellian Cross"],
+    ["Mantooine Medallion", "/Medals/Mantooine Medallion"],
+    ["Star of Alderaan", "/Medals/Star of Alderaan"],
+]
+
+[[tables]]
+title = "Pilot Proving Ground"
+path = "/Pilot Proving Ground"
+cols = [["Level", "/Level"], ["Score", "/Score"]]
+
+[[tables]]
+title = "Tours of duty"
+path = "/Tours"
+cols = [["Missions done", "/Missions done"]]
+
+[[tables]]
+title = "Historical missions"
+path = "/Historical missions"
+cols = [["Done", "/Done"], ["Score", "/Score"]]
+
+[[tables]]
+title = "Tour missions"
+path = "/Tour missions"
+cols = [["Score", "/Score"]]
