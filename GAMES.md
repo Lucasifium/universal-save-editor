@@ -1191,7 +1191,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>N</strong> (55)</summary>
+<summary><strong>N</strong> (57)</summary>
 
 | Game | Screen |
 |---|---|
