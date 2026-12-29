@@ -1,0 +1,20 @@
+name = "Grand Theft Auto"
+tab = "Players"
+accent = [210, 160, 50]
+kind = "Grand Theft Auto (1997) players"
+markers = ["/Players"]
+subtitle = '''PLAYER_A.DAT from <install folder>. The scores and open episodes of every player. -1 means that the episode isn't open yet. Close the game first.'''
+
+[[tables]]
+title = "Players"
+path = "/Players"
+name = []
+cols = [
+    ["Name", "/Name"],
+    ["Gangsta Bang", "/Gangsta Bang"],
+    ["Heist Almighty", "/Heist Almighty"],
+    ["Mandarin Mayhem", "/Mandarin Mayhem"],
+    ["Tequila Slammer", "/Tequila Slammer"],
+    ["Bent Cop Blues", "/Bent Cop Blues"],
+    ["Rasta Blasta", "/Rasta Blasta"],
+]
