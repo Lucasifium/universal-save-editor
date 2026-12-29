@@ -73832,14 +73832,8 @@ Squad 2
 Squad 3
 = Manga 3
 
-Spirit stones
-= Ruh taşları
-
 Max mood
 = Azami ruh hali
-
-Comprehension
-= Kavrayış
 
 The .cache files of a save, in %USERPROFILE%\AppData\LocalLow\guigugame\guigubahuang\Steam\CacheData. Open them one at a time: the screen shows on the one that holds the characters. Your cultivator is the first of them. Close the game first.
 = Bir kaydın .cache dosyaları, %USERPROFILE%\AppData\LocalLow\guigugame\guigubahuang\Steam\CacheData içinde. Tek tek açın: ekran karakterleri tutan dosyada görünür. Yetiştiriciniz bunların ilkidir. Önce oyunu kapatın.
@@ -74611,6 +74605,288 @@ Challenge 29
 
 Challenge 30
 = Meydan okuma 30
+
+save0000.sav from the game's save folder. Halos, lollipops and what is equipped. Close the emulator first.
+= Oyunun kayıt klasöründeki save0000.sav. Haleler, lolipoplar ve takılı ekipman. Önce emülatörü kapatın.
+
+GameData.bin from the game's save folder. Lives, unlocked episodes, and the Super Gems, challenge and Pixel Toad of every course. Close the emulator first.
+= Oyunun kayıt klasöründeki GameData.bin. Canlar, açılan bölümler ve her parkurun Süper Mücevherleri, görevi ve Piksel Toad'u. Önce emülatörü kapatın.
+
+ProfileData from the save folder on a PlayStation 2 card. Your cash. Close the emulator first.
+= PlayStation 2 kartındaki kayıt klasöründen ProfileData. Paranız. Önce emülatörü kapatın.
+
+The cartridge save of the American or European game, from an emulator or a cartridge reader. Gil, every clan member's level, stats and abilities, and every item. Close the emulator first.
+= Amerikan veya Avrupa sürümünün kartuş kaydı, bir emülatörden ya da kartuş okuyucudan. Gil, her klan üyesinin seviyesi, özellikleri ve yetenekleri ile tüm eşyalar. Önce emülatörü kapatın.
+
+One save slot of the save folder on a PlayStation 2 card. Gold, casino chips and health. Close the emulator first.
+= PlayStation 2 kartındaki kayıt klasöründen bir kayıt yuvası. Altın, kumarhane fişleri ve sağlık. Önce emülatörü kapatın.
+
+One save slot of the save folder on a PlayStation 2 card. Your money. Close the emulator first.
+= PlayStation 2 kartındaki kayıt klasöründen bir kayıt yuvası. Paranız. Önce emülatörü kapatın.
+
+The cartridge save of the DS game. The drivers, karts and cups you have unlocked, every cup's trophy and rank, and the rank of every mission. Close the emulator first.
+= DS oyununun kartuş kaydı. Açtığınız sürücüler, kartlar ve kupalar, her kupanın ödülü ve derecesi ile her görevin derecesi. Önce emülatörü kapatın.
+
+A .gci file of a GameCube memory card, from an emulator or a memory card manager. Pokos, sprays, the Pikmin in the Onions and the ship, and equipment of every slot in use. Close the emulator first.
+= Bir emülatörden veya hafıza kartı yöneticisinden GameCube hafıza kartının .gci dosyası. Kullanılan her yuvadaki Poko'lar, spreyler, Soğanlardaki ve gemideki Pikminler ile ekipman. Önce emülatörü kapatın.
+
+A day's save from the game's save folder. How much juice is left and how many Pikmin of each color are in the Onion. Close the emulator first.
+= Oyunun kayıt klasöründen bir günün kaydı. Ne kadar meyve suyu kaldığı ve Soğan'da her renkten kaç Pikmin olduğu. Önce emülatörü kapatın.
+
+A .gci file of a GameCube memory card, from an emulator or a memory card manager. Fox's scarabs, health, magic and BafomDads, and Tricky's energy, of every slot in use. Close the emulator first.
+= Bir emülatörden veya hafıza kartı yöneticisinden GameCube hafıza kartının .gci dosyası. Kullanılan her yuvada Fox'un bokböcekleri, sağlığı, büyüsü ve BafomDad'leri ile Tricky'nin enerjisi. Önce emülatörü kapatın.
+
+The cartridge save of the Super Nintendo game, from an emulator or a cartridge reader. The exits found and switch palaces of every slot in use. Close the emulator first.
+= Super Nintendo oyununun kartuş kaydı, bir emülatörden ya da kartuş okuyucudan. Kullanılan her yuvada bulunan çıkışlar ve düğme sarayları. Önce emülatörü kapatın.
+
+A .gci file of a GameCube memory card, or the save folder on a PlayStation 2 card. Viewtiful Points, life and VFX Power of every slot in use. Close the emulator first.
+= GameCube hafıza kartının .gci dosyası ya da PlayStation 2 kartındaki kayıt klasörü. Kullanılan her yuvanın Viewtiful Puanları, canı ve VFX Gücü. Önce emülatörü kapatın.
+
+Slot00 (one file for each slot) from the game's save folder. Your coins. Close the emulator first.
+= Oyunun kayıt klasöründeki Slot00 (her yuva için bir dosya). Altınlarınız. Önce emülatörü kapatın.
+
+Unlocked episodes
+= Açılan bölümler
+
+Episode 1
+= Bölüm 1
+
+Episode 2
+= Bölüm 2
+
+Episode 3
+= Bölüm 3
+
+Bonus episode
+= Bonus bölüm
+
+Special episode
+= Özel bölüm
+
+Helmets
+= Miğferler
+
+Karts
+= Kartlar
+
+Grand Prix
+= Grand Prix
+
+Switch Palaces
+= Düğme sarayları
+
+savedata.dat from the game's save folder. Beads, and the stamp patches, flowers and wool of every level. Close the emulator first.
+= Oyunun kayıt klasöründeki savedata.dat. Boncuklar ile her bölümün damga yamaları, çiçekleri ve yünü. Önce emülatörü kapatın.
+
+A .vms or .dci file of a Dreamcast memory card. Your hero's stats, health and gold. Close the emulator first.
+= Dreamcast hafıza kartının .vms veya .dci dosyası. Kahramanınızın özellikleri, sağlığı ve altını. Önce emülatörü kapatın.
+
+A .vms or .dci file of a Dreamcast memory card. The money for the Item Shop. Close the emulator first.
+= Dreamcast hafıza kartının .vms veya .dci dosyası. Eşya dükkânı için para. Önce emülatörü kapatın.
+
+The cartridge save of the Nintendo 64 game, from an emulator or a cartridge reader. Red Gems. Close the emulator first.
+= Nintendo 64 oyununun kartuş kaydı, bir emülatörden ya da kartuş okuyucudan. Kırmızı mücevherler. Önce emülatörü kapatın.
+
+VR
+= VR
+
+Midas's Testament
+= Midas's Testament
+
+<save>.vms or .dci
+= <kayıt>.vms veya .dci
+
+BASLUS-21503GODHD000 and up inside the save folder
+= Kayıt klasöründeki BASLUS-21503GODHD000 ve sonrası
+
+BISLPS-25505S00 and up inside the save folder
+= Kayıt klasöründeki BISLPS-25505S00 ve sonrası
+
+ProfileData inside the save folder
+= Kayıt klasöründeki ProfileData
+
+save0000.sav and up
+= save0000.sav ve sonrası
+
+single0.sav and up
+= single0.sav ve sonrası
+
+All abilities
+= Tüm yetenekler
+
+All flowers and wool
+= Tüm çiçekler ve yün
+
+All stamp patches
+= Tüm damga yamaları
+
+Beads
+= Boncuklar
+
+Bloody Rose Lollipop
+= Kanlı gül lolipopu
+
+Mega Bloody Rose Lollipop
+= Mega kanlı gül lolipopu
+
+Green Herb Lollipop
+= Yeşil ot lolipopu
+
+Mega Green Herb Lollipop
+= Mega yeşil ot lolipopu
+
+Purple Magic Lollipop
+= Mor büyü lolipopu
+
+Mega Purple Magic Lollipop
+= Mega mor büyü lolipopu
+
+Yellow Moon Lollipop
+= Sarı ay lolipopu
+
+Mega Yellow Moon Lollipop
+= Mega sarı ay lolipopu
+
+Red Hot Shot
+= Red Hot Shot
+
+Blue, bud
+= Mavi, tomurcuk
+
+Blue, flower
+= Mavi, çiçek
+
+Blue, leaf
+= Mavi, yaprak
+
+Red, bud
+= Kırmızı, tomurcuk
+
+Red, flower
+= Kırmızı, çiçek
+
+Red, leaf
+= Kırmızı, yaprak
+
+Rock, bud
+= Kaya, tomurcuk
+
+Rock, flower
+= Kaya, çiçek
+
+Rock, leaf
+= Kaya, yaprak
+
+Winged, bud
+= Kanatlı, tomurcuk
+
+Winged, flower
+= Kanatlı, çiçek
+
+Winged, leaf
+= Kanatlı, yaprak
+
+Yellow, bud
+= Sarı, tomurcuk
+
+Yellow, flower
+= Sarı, çiçek
+
+Yellow, leaf
+= Sarı, yaprak
+
+Pikmin
+= Pikmin
+
+Pixel Toad
+= Piksel Toad
+
+Super Gem 1
+= Süper Mücevher 1
+
+Super Gem 2
+= Süper Mücevher 2
+
+Super Gem 3
+= Süper Mücevher 3
+
+Casino chips
+= Kumarhane fişleri
+
+Costume
+= Kostüm
+
+Energy Crystals
+= Enerji Kristalleri
+
+Red Gems
+= Kırmızı mücevherler
+
+VFX Power
+= VFX Gücü
+
+Viewtiful Points
+= Viewtiful Puanları
+
+Weapon Attack
+= Silah saldırısı
+
+Weapon Defense
+= Silah savunması
+
+The cartridge save of the Game Boy Advance game, from an emulator or a cartridge reader. The Energy Crystals of every slot in use. Close the emulator first.
+= Game Boy Advance oyununun kartuş kaydı, bir emülatörden ya da kartuş okuyucudan. Kullanılan her yuvanın Enerji Kristalleri. Önce emülatörü kapatın.
+
+The emulator's memory card folder: Flycast keeps its cards in its data folder, and the cards' own managers save one file for each game
+= Emülatörün hafıza kartı klasörü: Flycast kartlarını veri klasöründe tutar, kart yöneticileri de her oyun için bir dosya kaydeder
+
+Game screen: Energy Crystals of every slot
+= Oyun ekranı: her yuvanın Enerji Kristalleri
+
+Game screen: Red Gems
+= Oyun ekranı: kırmızı mücevherler
+
+Game screen: beads, stamp patches, flowers and wool
+= Oyun ekranı: boncuklar, damga yamaları, çiçekler ve yün
+
+Game screen: exits found and switch palaces of all three slots
+= Oyun ekranı: üç yuvanın tamamında bulunan çıkışlar ve düğme sarayları
+
+Game screen: for every slot in use the Pokos, sprays, how many Pikmin of each color you have, and equipment
+= Oyun ekranı: kullanılan her yuva için Poko'lar, spreyler, her renkten Pikmin sayısı ve ekipman
+
+Game screen: for every slot in use the Viewtiful Points, life and VFX Power
+= Oyun ekranı: kullanılan her yuva için Viewtiful Puanları, can ve VFX Gücü
+
+Game screen: for every slot in use the scarabs, heart containers, health, magic, BafomDads and Tricky's energy
+= Oyun ekranı: kullanılan her yuva için bokböcekleri, kalp kapları, sağlık, büyü, BafomDad'ler ve Tricky'nin enerjisi
+
+Game screen: gil, every clan member's level, stats and abilities, and every item
+= Oyun ekranı: gil, her klan üyesinin seviyesi, özellikleri ve yetenekleri ile tüm eşyalar
+
+Game screen: gold, casino chips and health
+= Oyun ekranı: altın, kumarhane fişleri ve sağlık
+
+Game screen: halos, lollipops, weapons, accessories and costume
+= Oyun ekranı: haleler, lolipoplar, silahlar, aksesuarlar ve kostüm
+
+Game screen: how many Pikmin of each color you have, and juice
+= Oyun ekranı: her renkten kaç Pikmin olduğu ve meyve suyu
+
+Game screen: lives, episodes, and the Super Gems and challenge of every course
+= Oyun ekranı: canlar, bölümler ve her parkurun Süper Mücevherleri ile görevi
+
+Game screen: money for the Item Shop
+= Oyun ekranı: eşya dükkânı için para
+
+Game screen: unlocked drivers, karts and cups, trophies, ranks and missions
+= Oyun ekranı: açılan sürücüler, kartlar ve kupalar, ödüller, dereceler ve görevler
+
+Game screen: your cash
+= Oyun ekranı: paranız
+
+Game screen: your hero's stats, health and gold
+= Oyun ekranı: kahramanınızın özellikleri, sağlığı ve altını
 
 1.save (one file per slot) from Ubisoft Game Launcher\\savegames\\<account>\\4. Florins, and the smoke bombs, throwing knives, poison and bullets Ezio carries. Close the game first.
 = 1.save (her yuva için bir dosya), Ubisoft Game Launcher\\savegames\\<account>\\4 klasöründen. Florinler ile Ezio'nun taşıdığı duman bombaları, fırlatma bıçakları, zehir ve mermiler. Önce oyunu kapat.

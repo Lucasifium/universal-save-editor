@@ -1,0 +1,20 @@
+name = "Gauntlet Legends (Dreamcast)"
+tab = "Hero"
+accent = [170, 110, 50]
+kind = "Gauntlet Legends save"
+markers = []
+subtitle = "A .vms or .dci file of a Dreamcast memory card. Your hero's stats, health and gold. Close the emulator first."
+tiles = [
+    ["Gold", "/Status/Gold"],
+    ["Health", "/Status/Health"],
+]
+
+[[sections]]
+title = "Status"
+rows = [
+    ["Hero", "/Status/Hero"],
+    ["Strength", "/Status/Strength"],
+    ["Speed", "/Status/Speed"],
+    ["Armor", "/Status/Armor"],
+    ["Magic", "/Status/Magic"],
+]
