@@ -1093,7 +1093,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>M</strong> (125)</summary>
+<summary><strong>M</strong> (127)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1186,6 +1186,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Mon Bazou | *Driver* (`marguerite.txt`): cash, the player's meters, the day and time, the sugar shack, bills, fuel and compost, race records, hard mode and permadeath. *Vehicles* (`braaaap.txt`): the fuel, distance and plate of each vehicle. |
 | Monster Bash | *Game*: lives, score and level, from `SAVE<n>.MB1` and the files of the other episodes. |
 | Monster Energy Supercross - The Official Videogame 2 | *Rider*: credits and prestige. *Career*: reputation and experience. |
+| Monster Hunter | *Hunter*: zenny, the pouch and the item box. |
 | Monster Hunter Rise | *Hunter*: zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, the item box by name (add items, max crafting materials), counts in the item and ammo pouches, armour upgrade levels, layered armour for the hunter and the buddies (add any piece the smithy makes), item sets, the decoration box (counts by name, add decorations), and the charms in the equipment box (skills, levels and slots, add charms), from `data001Slot.bin` to `data003Slot.bin`. Needs the Steam account the save belongs to. Saves from before the 2023 update open too. |
 | Monster Hunter Stories 3: Twisted Reflection | *Rider*: experience, Bronze, Silver and Gold Points, and the counts of battle items, materials, growth items and trade goods by name, with a **Max crafting materials** button. *Monsties*: experience and friendship of every one in the stable. Needs the Steam account the save belongs to. |
 | Monster Hunter Wilds | *Hunter*: each hunter's zenny, Guild Points and Hunter Rank points, the item box by name (add items), counts in the item and ammo pouches, and decorations (counts by name, add decorations), from `data001Slot.bin`. Needs the Steam account the save belongs to. |
@@ -1202,6 +1203,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | MOTHERGUNSHIP | *Joe*: coins, experience, stash boxes bought, and how many of each enemy you killed. |
 | Moto Racer 4 | *Riders*: the locked riders, the speed, acceleration, weight and turbo upgrades of every bike, the stars of every challenge, and which skills, tricks and tracks are locked. |
 | MotoGP 20 | *Career*: credits, reputation, chassis and engine development points and race totals. *Rider*: historic mode money and races won. |
+| MotoGP 3 | *Challenges*: the 100 challenges. |
 | Motor Rock | *Driver*: money and points. |
 | MotorM4X | *Driver*: money, stars, and the fuel and damage of your cars. |
 | Mount & Blade | *Character*: gold, experience, unspent attribute, skill and weapon points, the four attributes, the weapon proficiencies and the 24 skills of your character, and the same for the companions in your party. *Troops* and *Prisoners*: the count and wounded of each stack |
@@ -1545,7 +1547,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>S</strong> (221)</summary>
+<summary><strong>S</strong> (222)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1652,6 +1654,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Sonic Adventure DX | *Save*: rings for the black market, every character's lives and whether their story is open, and the upgrades they found |
 | Sonic Mania | *Slots*: all eight Mania Mode and three Encore Mode slots (state, character, zone, lives, score, each Chaos Emerald, continues, next special stage), Debug Mode and the other Mania Mode options, and the 32 Blue Spheres medallions. |
 | Sonic Robo Blast 2 | *Save*: lives, score and continues. |
+| Sonic the Hedgehog (2006) | *Stories*: the lives and rings of each story, every upgrade, and the stories and extras unlocked. Marathon Recompiled keeps the same save. |
 | Sonic the Hedgehog: Project '06 | *Lives*: the lives of each story, from `GameData.bin` or a slot file. |
 | Sonic Triple Trouble 16-Bit | *Player*: lives and score of each save slot, from `save.sav`. |
 | Sons of the Forest | *Companions* (`SaveData.json`): Kelvin's and Virginia's health, energy, hydration and affection, and a **Bring back** button if one of them died. *Game* (`GameStateSaveData.json`): the day and time, and whether a companion is dead. *Weather* (`WeatherSystemSaveData.json`): the season's starting day offset. *Player* (`PlayerStateSaveData.json`): health, stamina, hydration, rest, strength and its level. *Inventory* (`PlayerInventorySaveData.json`): the items carried, by name, and more than 80 others to add. Its **Max crafting materials** button fills logs, sticks, rocks, bones, cloth, circuit boards, wire, duct tape, rope, feathers, leaves, small rocks, tech mesh, Solafite ore and printer resin to the game's own carrying limit for each, and leaves weapons, ammo, food, blueprints and story items alone. |
@@ -1774,7 +1777,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>T</strong> (224)</summary>
+<summary><strong>T</strong> (225)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1796,6 +1799,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | TechnoMage: Return of Eternity | *Hero*: attributes, gold, arrows, potions, herbs and magic cubes |
 | Teenage Mutant Ninja Turtles: Mutants Unleashed | *Turtles*: wisdom, tokens, combat shards, the day and the level of every ally. |
 | Teeto | *Progress*: points, the open acts, costumes, and what was found in every level. |
+| Tekken 4 | *Unlocks*: the unlocked characters and the theater. |
 | Tempest Rising | *Campaign*: which missions are open and finished, and how many resets of doctrines and equipment each has used. |
 | Terminator 2D: NO FATE | *Story*: the modes you have opened, and the score and continues of your story run. |
 | Terminator Salvation | *Checkpoints*: the ammo of every weapon you carry at each checkpoint |
@@ -2307,7 +2311,6 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 
 <details>
 <summary><strong>PlayStation 2</strong> (85)</summary>
-<summary><strong>PlayStation 2</strong> (110)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2355,9 +2358,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Kingdom Hearts II (PlayStation 2) | *Sora*: munny, difficulty, magic levels, drive gauge, summon level, each party member's level, experience, HP, MP and bonuses, and the stock of every item, weapon, armor, accessory, key item and synthesis material. A **Max crafting materials** button sets the synthesis materials to 99, the most the stock holds. USA, Europe, Japan and Final Mix. |
 | Marvel vs. Capcom 2 | *Shop*: level, experience, points, and every character, color and stage from the shop. Dreamcast saves (`.vms`, `.dci`) open too. |
 | Mega Man X: Command Mission | *Zenny*: Zenny and Force Metal energy. |
-| Monster Hunter | *Hunter*: zenny, the pouch and the item box. |
 | Mortal Kombat: Deadly Alliance | *Koins*: koins, Konquest missions done, wins and losses. |
-| MotoGP 3 | *Challenges*: the 100 challenges. |
 | Namco x Capcom | *Party* (one save slot): money. |
 | Naruto Shippuden: Ultimate Ninja 5 | *General*: money, the level, HP and chakra of the Master Mode team. |
 | Okami (PlayStation 2) | *Amaterasu*: money, health and items. |
@@ -2382,7 +2383,6 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Suikoden V | *Party*: potch, party SP, level and experience of every character, HP, and skill ranks. |
 | Tales of Legendia | *Party*: money, every character's level and stats. |
 | Tales of the Abyss | *Party*: Gald, level and experience of every character, HP and TP, and items. |
-| Tekken 4 | *Unlocks*: the unlocked characters and the theater. |
 | Tekken 5 | *General*: fight money. |
 | The Bouncer (PlayStation 2) | *Sion Barzahd*: each slot's clear count, the Bouncer Points of Sion, Volt and Kou, their stat levels, ranks and skills, the unlocked stages, characters and costumes, and the survival mode records. The save file holds 16 slots. USA, Europe and Japan. |
 | The Incredible Hulk: Ultimate Destruction | *Status*: the smash points left to spend on moves. |
@@ -2779,16 +2779,6 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 
 <details>
 <summary><strong>Dreamcast</strong> (10)</summary>
-<summary><strong>Xbox 360</strong> (1)</summary>
-
-| Game | Screen |
-|---|---|
-| Sonic the Hedgehog (2006) | *Stories*: the lives and rings of each story, every upgrade, and the stories and extras unlocked. Marathon Recompiled keeps the same save. |
-
-</details>
-
-<details>
-<summary><strong>Dreamcast</strong> (8)</summary>
 
 | Game | Screen |
 |---|---|
