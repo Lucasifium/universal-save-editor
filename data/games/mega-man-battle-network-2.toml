@@ -1,0 +1,25 @@
+name = "Mega Man Battle Network 2"
+tab = "Status"
+accent = [60, 120, 220]
+kind = "Mega Man Battle Network 2 save"
+markers = []
+subtitle = '''Close the emulator first.'''
+
+[[sections]]
+title = "Status"
+rows = [
+    ["HP", "/Status/HP"],
+    ["Max HP", "/Status/Max HP"],
+    ["Zenny", "/Status/Zenny"],
+    ["Regular Memory", "/Status/Regular Memory"],
+]
+
+[[tables]]
+title = "Subchips"
+path = "/Subchips"
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Battle Chips"
+path = "/Battle Chips"
+cols = [["Quantity", ""]]

@@ -1,0 +1,1034 @@
+Party>Gold|d0|u32|0..99999999
+%Characters|1174|108|chaos,KOS-MOS,Shion,Jin,Ziggy,MOMO,Jr.,-,-,-,E.S. Dinah,E.S. Zebulun,E.S. Asher|1e
+Level|13|u8|1..99
+HP|5c|u16|0..65535
+Max HP|2|u16|1..65535
+EP|6|u16|0..99
+Strength|8|u16|0..999
+Vitality|a|u16|0..999
+Ether attack|c|u16|0..999
+Ether defense|e|u16|0..999
+Dexterity|10|u8|0..99
+Evasion|11|u8|0..99
+Agility|12|u8|0..99
+%Growth|2274|40|chaos,KOS-MOS,Shion,Jin,Ziggy,MOMO,Jr.
+Experience|0|u32|0..9999999
+Experience to next level|4|u32|0..9999999
+Skill points|8|u32|0..999999
+Class points|c|u32|0..999999
+%
+Ethers>Medica>chaos|2294|b0
+Ethers>Medica 2>chaos|2294|b1
+Ethers>Medica All>chaos|2294|b2
+Ethers>Refresh L>chaos|2294|b3
+Ethers>Refresh H>chaos|2294|b4
+Ethers>Cleanse>chaos|2294|b5
+Ethers>Revert>chaos|2294|b6
+Ethers>Vaccine>chaos|2294|b7
+Ethers>Down Dex>chaos|2295|b0
+Ethers>Down Force>chaos|2295|b1
+Ethers>Down P Def>chaos|2295|b2
+Ethers>Down Ether>chaos|2295|b3
+Ethers>Down E Def>chaos|2295|b4
+Ethers>Break Sensors>chaos|2295|b5
+Ethers>Break Arms>chaos|2295|b6
+Ethers>Break Armor>chaos|2295|b7
+Ethers>Break Beam>chaos|2296|b0
+Ethers>Break Shield>chaos|2296|b1
+Ethers>Junk Beam>chaos|2296|b2
+Ethers>Infection>chaos|2296|b3
+Ethers>Misty>chaos|2296|b4
+Ethers>Thunder Veil>chaos|2296|b5
+Ethers>Flame Veil>chaos|2296|b6
+Ethers>Ice Veil>chaos|2296|b7
+Ethers>Aura Veil>chaos|2297|b0
+Ethers>Burst Veil>chaos|2297|b1
+Ethers>Flame Sword>chaos|2297|b2
+Ethers>Thunder Sword>chaos|2297|b3
+Ethers>Ice Sword>chaos|2297|b4
+Ethers>Aura Sword>chaos|2297|b5
+Ethers>Flame Blast>chaos|2297|b6
+Ethers>Ice Blast>chaos|2297|b7
+Ethers>Thunder Blast>chaos|2298|b0
+Ethers>Aura Blast>chaos|2298|b1
+Ethers>Miracle Star>chaos|2298|b2
+Ethers>Heaven's Rain>chaos|2298|b3
+Ethers>Annihilation>chaos|2298|b4
+Ethers>Prayer>chaos|2298|b5
+Ethers>Stock 1>chaos|2298|b6
+Ethers>Boost 1>chaos|2298|b7
+Ethers>Quick>chaos|2299|b0
+Ethers>Analyze>chaos|2299|b1
+Ethers>Psycho Pocket>chaos|2299|b2
+Ethers>Charge Time>chaos|2299|b3
+Ethers>Curse>chaos|2299|b4
+Ethers>Safety Level>chaos|2299|b5
+Ethers>Best Ally>chaos|2299|b6
+Ethers>Attacker>chaos|2299|b7
+Ethers>Defender>chaos|229a|b0
+Ethers>Ether Spear>chaos|229a|b1
+Ethers>Ether Shield>chaos|229a|b2
+Ethers>Erde Storm>chaos|229a|b3
+Ethers>Erde Beam>chaos|229a|b4
+Ethers>Erde Quake>chaos|229a|b5
+Ethers>Erde Kaiser Fury>chaos|229a|b6
+Ethers>Erde Kaiser Fury>chaos|229a|b7
+Ethers>Erde Kaiser Fury>chaos|229b|b0
+Ethers>Medica>KOS-MOS|22d4|b0
+Ethers>Medica 2>KOS-MOS|22d4|b1
+Ethers>Medica All>KOS-MOS|22d4|b2
+Ethers>Refresh L>KOS-MOS|22d4|b3
+Ethers>Refresh H>KOS-MOS|22d4|b4
+Ethers>Cleanse>KOS-MOS|22d4|b5
+Ethers>Revert>KOS-MOS|22d4|b6
+Ethers>Vaccine>KOS-MOS|22d4|b7
+Ethers>Down Dex>KOS-MOS|22d5|b0
+Ethers>Down Force>KOS-MOS|22d5|b1
+Ethers>Down P Def>KOS-MOS|22d5|b2
+Ethers>Down Ether>KOS-MOS|22d5|b3
+Ethers>Down E Def>KOS-MOS|22d5|b4
+Ethers>Break Sensors>KOS-MOS|22d5|b5
+Ethers>Break Arms>KOS-MOS|22d5|b6
+Ethers>Break Armor>KOS-MOS|22d5|b7
+Ethers>Break Beam>KOS-MOS|22d6|b0
+Ethers>Break Shield>KOS-MOS|22d6|b1
+Ethers>Junk Beam>KOS-MOS|22d6|b2
+Ethers>Infection>KOS-MOS|22d6|b3
+Ethers>Misty>KOS-MOS|22d6|b4
+Ethers>Thunder Veil>KOS-MOS|22d6|b5
+Ethers>Flame Veil>KOS-MOS|22d6|b6
+Ethers>Ice Veil>KOS-MOS|22d6|b7
+Ethers>Aura Veil>KOS-MOS|22d7|b0
+Ethers>Burst Veil>KOS-MOS|22d7|b1
+Ethers>Flame Sword>KOS-MOS|22d7|b2
+Ethers>Thunder Sword>KOS-MOS|22d7|b3
+Ethers>Ice Sword>KOS-MOS|22d7|b4
+Ethers>Aura Sword>KOS-MOS|22d7|b5
+Ethers>Flame Blast>KOS-MOS|22d7|b6
+Ethers>Ice Blast>KOS-MOS|22d7|b7
+Ethers>Thunder Blast>KOS-MOS|22d8|b0
+Ethers>Aura Blast>KOS-MOS|22d8|b1
+Ethers>Miracle Star>KOS-MOS|22d8|b2
+Ethers>Heaven's Rain>KOS-MOS|22d8|b3
+Ethers>Annihilation>KOS-MOS|22d8|b4
+Ethers>Prayer>KOS-MOS|22d8|b5
+Ethers>Stock 1>KOS-MOS|22d8|b6
+Ethers>Boost 1>KOS-MOS|22d8|b7
+Ethers>Quick>KOS-MOS|22d9|b0
+Ethers>Analyze>KOS-MOS|22d9|b1
+Ethers>Psycho Pocket>KOS-MOS|22d9|b2
+Ethers>Charge Time>KOS-MOS|22d9|b3
+Ethers>Curse>KOS-MOS|22d9|b4
+Ethers>Safety Level>KOS-MOS|22d9|b5
+Ethers>Best Ally>KOS-MOS|22d9|b6
+Ethers>Attacker>KOS-MOS|22d9|b7
+Ethers>Defender>KOS-MOS|22da|b0
+Ethers>Ether Spear>KOS-MOS|22da|b1
+Ethers>Ether Shield>KOS-MOS|22da|b2
+Ethers>Erde Storm>KOS-MOS|22da|b3
+Ethers>Erde Beam>KOS-MOS|22da|b4
+Ethers>Erde Quake>KOS-MOS|22da|b5
+Ethers>Erde Kaiser Fury>KOS-MOS|22da|b6
+Ethers>Erde Kaiser Fury>KOS-MOS|22da|b7
+Ethers>Erde Kaiser Fury>KOS-MOS|22db|b0
+Ethers>Medica>Shion|2314|b0
+Ethers>Medica 2>Shion|2314|b1
+Ethers>Medica All>Shion|2314|b2
+Ethers>Refresh L>Shion|2314|b3
+Ethers>Refresh H>Shion|2314|b4
+Ethers>Cleanse>Shion|2314|b5
+Ethers>Revert>Shion|2314|b6
+Ethers>Vaccine>Shion|2314|b7
+Ethers>Down Dex>Shion|2315|b0
+Ethers>Down Force>Shion|2315|b1
+Ethers>Down P Def>Shion|2315|b2
+Ethers>Down Ether>Shion|2315|b3
+Ethers>Down E Def>Shion|2315|b4
+Ethers>Break Sensors>Shion|2315|b5
+Ethers>Break Arms>Shion|2315|b6
+Ethers>Break Armor>Shion|2315|b7
+Ethers>Break Beam>Shion|2316|b0
+Ethers>Break Shield>Shion|2316|b1
+Ethers>Junk Beam>Shion|2316|b2
+Ethers>Infection>Shion|2316|b3
+Ethers>Misty>Shion|2316|b4
+Ethers>Thunder Veil>Shion|2316|b5
+Ethers>Flame Veil>Shion|2316|b6
+Ethers>Ice Veil>Shion|2316|b7
+Ethers>Aura Veil>Shion|2317|b0
+Ethers>Burst Veil>Shion|2317|b1
+Ethers>Flame Sword>Shion|2317|b2
+Ethers>Thunder Sword>Shion|2317|b3
+Ethers>Ice Sword>Shion|2317|b4
+Ethers>Aura Sword>Shion|2317|b5
+Ethers>Flame Blast>Shion|2317|b6
+Ethers>Ice Blast>Shion|2317|b7
+Ethers>Thunder Blast>Shion|2318|b0
+Ethers>Aura Blast>Shion|2318|b1
+Ethers>Miracle Star>Shion|2318|b2
+Ethers>Heaven's Rain>Shion|2318|b3
+Ethers>Annihilation>Shion|2318|b4
+Ethers>Prayer>Shion|2318|b5
+Ethers>Stock 1>Shion|2318|b6
+Ethers>Boost 1>Shion|2318|b7
+Ethers>Quick>Shion|2319|b0
+Ethers>Analyze>Shion|2319|b1
+Ethers>Psycho Pocket>Shion|2319|b2
+Ethers>Charge Time>Shion|2319|b3
+Ethers>Curse>Shion|2319|b4
+Ethers>Safety Level>Shion|2319|b5
+Ethers>Best Ally>Shion|2319|b6
+Ethers>Attacker>Shion|2319|b7
+Ethers>Defender>Shion|231a|b0
+Ethers>Ether Spear>Shion|231a|b1
+Ethers>Ether Shield>Shion|231a|b2
+Ethers>Erde Storm>Shion|231a|b3
+Ethers>Erde Beam>Shion|231a|b4
+Ethers>Erde Quake>Shion|231a|b5
+Ethers>Erde Kaiser Fury>Shion|231a|b6
+Ethers>Erde Kaiser Fury>Shion|231a|b7
+Ethers>Erde Kaiser Fury>Shion|231b|b0
+Ethers>Medica>Jin|2354|b0
+Ethers>Medica 2>Jin|2354|b1
+Ethers>Medica All>Jin|2354|b2
+Ethers>Refresh L>Jin|2354|b3
+Ethers>Refresh H>Jin|2354|b4
+Ethers>Cleanse>Jin|2354|b5
+Ethers>Revert>Jin|2354|b6
+Ethers>Vaccine>Jin|2354|b7
+Ethers>Down Dex>Jin|2355|b0
+Ethers>Down Force>Jin|2355|b1
+Ethers>Down P Def>Jin|2355|b2
+Ethers>Down Ether>Jin|2355|b3
+Ethers>Down E Def>Jin|2355|b4
+Ethers>Break Sensors>Jin|2355|b5
+Ethers>Break Arms>Jin|2355|b6
+Ethers>Break Armor>Jin|2355|b7
+Ethers>Break Beam>Jin|2356|b0
+Ethers>Break Shield>Jin|2356|b1
+Ethers>Junk Beam>Jin|2356|b2
+Ethers>Infection>Jin|2356|b3
+Ethers>Misty>Jin|2356|b4
+Ethers>Thunder Veil>Jin|2356|b5
+Ethers>Flame Veil>Jin|2356|b6
+Ethers>Ice Veil>Jin|2356|b7
+Ethers>Aura Veil>Jin|2357|b0
+Ethers>Burst Veil>Jin|2357|b1
+Ethers>Flame Sword>Jin|2357|b2
+Ethers>Thunder Sword>Jin|2357|b3
+Ethers>Ice Sword>Jin|2357|b4
+Ethers>Aura Sword>Jin|2357|b5
+Ethers>Flame Blast>Jin|2357|b6
+Ethers>Ice Blast>Jin|2357|b7
+Ethers>Thunder Blast>Jin|2358|b0
+Ethers>Aura Blast>Jin|2358|b1
+Ethers>Miracle Star>Jin|2358|b2
+Ethers>Heaven's Rain>Jin|2358|b3
+Ethers>Annihilation>Jin|2358|b4
+Ethers>Prayer>Jin|2358|b5
+Ethers>Stock 1>Jin|2358|b6
+Ethers>Boost 1>Jin|2358|b7
+Ethers>Quick>Jin|2359|b0
+Ethers>Analyze>Jin|2359|b1
+Ethers>Psycho Pocket>Jin|2359|b2
+Ethers>Charge Time>Jin|2359|b3
+Ethers>Curse>Jin|2359|b4
+Ethers>Safety Level>Jin|2359|b5
+Ethers>Best Ally>Jin|2359|b6
+Ethers>Attacker>Jin|2359|b7
+Ethers>Defender>Jin|235a|b0
+Ethers>Ether Spear>Jin|235a|b1
+Ethers>Ether Shield>Jin|235a|b2
+Ethers>Erde Storm>Jin|235a|b3
+Ethers>Erde Beam>Jin|235a|b4
+Ethers>Erde Quake>Jin|235a|b5
+Ethers>Erde Kaiser Fury>Jin|235a|b6
+Ethers>Erde Kaiser Fury>Jin|235a|b7
+Ethers>Erde Kaiser Fury>Jin|235b|b0
+Ethers>Medica>Ziggy|2394|b0
+Ethers>Medica 2>Ziggy|2394|b1
+Ethers>Medica All>Ziggy|2394|b2
+Ethers>Refresh L>Ziggy|2394|b3
+Ethers>Refresh H>Ziggy|2394|b4
+Ethers>Cleanse>Ziggy|2394|b5
+Ethers>Revert>Ziggy|2394|b6
+Ethers>Vaccine>Ziggy|2394|b7
+Ethers>Down Dex>Ziggy|2395|b0
+Ethers>Down Force>Ziggy|2395|b1
+Ethers>Down P Def>Ziggy|2395|b2
+Ethers>Down Ether>Ziggy|2395|b3
+Ethers>Down E Def>Ziggy|2395|b4
+Ethers>Break Sensors>Ziggy|2395|b5
+Ethers>Break Arms>Ziggy|2395|b6
+Ethers>Break Armor>Ziggy|2395|b7
+Ethers>Break Beam>Ziggy|2396|b0
+Ethers>Break Shield>Ziggy|2396|b1
+Ethers>Junk Beam>Ziggy|2396|b2
+Ethers>Infection>Ziggy|2396|b3
+Ethers>Misty>Ziggy|2396|b4
+Ethers>Thunder Veil>Ziggy|2396|b5
+Ethers>Flame Veil>Ziggy|2396|b6
+Ethers>Ice Veil>Ziggy|2396|b7
+Ethers>Aura Veil>Ziggy|2397|b0
+Ethers>Burst Veil>Ziggy|2397|b1
+Ethers>Flame Sword>Ziggy|2397|b2
+Ethers>Thunder Sword>Ziggy|2397|b3
+Ethers>Ice Sword>Ziggy|2397|b4
+Ethers>Aura Sword>Ziggy|2397|b5
+Ethers>Flame Blast>Ziggy|2397|b6
+Ethers>Ice Blast>Ziggy|2397|b7
+Ethers>Thunder Blast>Ziggy|2398|b0
+Ethers>Aura Blast>Ziggy|2398|b1
+Ethers>Miracle Star>Ziggy|2398|b2
+Ethers>Heaven's Rain>Ziggy|2398|b3
+Ethers>Annihilation>Ziggy|2398|b4
+Ethers>Prayer>Ziggy|2398|b5
+Ethers>Stock 1>Ziggy|2398|b6
+Ethers>Boost 1>Ziggy|2398|b7
+Ethers>Quick>Ziggy|2399|b0
+Ethers>Analyze>Ziggy|2399|b1
+Ethers>Psycho Pocket>Ziggy|2399|b2
+Ethers>Charge Time>Ziggy|2399|b3
+Ethers>Curse>Ziggy|2399|b4
+Ethers>Safety Level>Ziggy|2399|b5
+Ethers>Best Ally>Ziggy|2399|b6
+Ethers>Attacker>Ziggy|2399|b7
+Ethers>Defender>Ziggy|239a|b0
+Ethers>Ether Spear>Ziggy|239a|b1
+Ethers>Ether Shield>Ziggy|239a|b2
+Ethers>Erde Storm>Ziggy|239a|b3
+Ethers>Erde Beam>Ziggy|239a|b4
+Ethers>Erde Quake>Ziggy|239a|b5
+Ethers>Erde Kaiser Fury>Ziggy|239a|b6
+Ethers>Erde Kaiser Fury>Ziggy|239a|b7
+Ethers>Erde Kaiser Fury>Ziggy|239b|b0
+Ethers>Medica>MOMO|23d4|b0
+Ethers>Medica 2>MOMO|23d4|b1
+Ethers>Medica All>MOMO|23d4|b2
+Ethers>Refresh L>MOMO|23d4|b3
+Ethers>Refresh H>MOMO|23d4|b4
+Ethers>Cleanse>MOMO|23d4|b5
+Ethers>Revert>MOMO|23d4|b6
+Ethers>Vaccine>MOMO|23d4|b7
+Ethers>Down Dex>MOMO|23d5|b0
+Ethers>Down Force>MOMO|23d5|b1
+Ethers>Down P Def>MOMO|23d5|b2
+Ethers>Down Ether>MOMO|23d5|b3
+Ethers>Down E Def>MOMO|23d5|b4
+Ethers>Break Sensors>MOMO|23d5|b5
+Ethers>Break Arms>MOMO|23d5|b6
+Ethers>Break Armor>MOMO|23d5|b7
+Ethers>Break Beam>MOMO|23d6|b0
+Ethers>Break Shield>MOMO|23d6|b1
+Ethers>Junk Beam>MOMO|23d6|b2
+Ethers>Infection>MOMO|23d6|b3
+Ethers>Misty>MOMO|23d6|b4
+Ethers>Thunder Veil>MOMO|23d6|b5
+Ethers>Flame Veil>MOMO|23d6|b6
+Ethers>Ice Veil>MOMO|23d6|b7
+Ethers>Aura Veil>MOMO|23d7|b0
+Ethers>Burst Veil>MOMO|23d7|b1
+Ethers>Flame Sword>MOMO|23d7|b2
+Ethers>Thunder Sword>MOMO|23d7|b3
+Ethers>Ice Sword>MOMO|23d7|b4
+Ethers>Aura Sword>MOMO|23d7|b5
+Ethers>Flame Blast>MOMO|23d7|b6
+Ethers>Ice Blast>MOMO|23d7|b7
+Ethers>Thunder Blast>MOMO|23d8|b0
+Ethers>Aura Blast>MOMO|23d8|b1
+Ethers>Miracle Star>MOMO|23d8|b2
+Ethers>Heaven's Rain>MOMO|23d8|b3
+Ethers>Annihilation>MOMO|23d8|b4
+Ethers>Prayer>MOMO|23d8|b5
+Ethers>Stock 1>MOMO|23d8|b6
+Ethers>Boost 1>MOMO|23d8|b7
+Ethers>Quick>MOMO|23d9|b0
+Ethers>Analyze>MOMO|23d9|b1
+Ethers>Psycho Pocket>MOMO|23d9|b2
+Ethers>Charge Time>MOMO|23d9|b3
+Ethers>Curse>MOMO|23d9|b4
+Ethers>Safety Level>MOMO|23d9|b5
+Ethers>Best Ally>MOMO|23d9|b6
+Ethers>Attacker>MOMO|23d9|b7
+Ethers>Defender>MOMO|23da|b0
+Ethers>Ether Spear>MOMO|23da|b1
+Ethers>Ether Shield>MOMO|23da|b2
+Ethers>Erde Storm>MOMO|23da|b3
+Ethers>Erde Beam>MOMO|23da|b4
+Ethers>Erde Quake>MOMO|23da|b5
+Ethers>Erde Kaiser Fury>MOMO|23da|b6
+Ethers>Erde Kaiser Fury>MOMO|23da|b7
+Ethers>Erde Kaiser Fury>MOMO|23db|b0
+Ethers>Medica>Jr.|2414|b0
+Ethers>Medica 2>Jr.|2414|b1
+Ethers>Medica All>Jr.|2414|b2
+Ethers>Refresh L>Jr.|2414|b3
+Ethers>Refresh H>Jr.|2414|b4
+Ethers>Cleanse>Jr.|2414|b5
+Ethers>Revert>Jr.|2414|b6
+Ethers>Vaccine>Jr.|2414|b7
+Ethers>Down Dex>Jr.|2415|b0
+Ethers>Down Force>Jr.|2415|b1
+Ethers>Down P Def>Jr.|2415|b2
+Ethers>Down Ether>Jr.|2415|b3
+Ethers>Down E Def>Jr.|2415|b4
+Ethers>Break Sensors>Jr.|2415|b5
+Ethers>Break Arms>Jr.|2415|b6
+Ethers>Break Armor>Jr.|2415|b7
+Ethers>Break Beam>Jr.|2416|b0
+Ethers>Break Shield>Jr.|2416|b1
+Ethers>Junk Beam>Jr.|2416|b2
+Ethers>Infection>Jr.|2416|b3
+Ethers>Misty>Jr.|2416|b4
+Ethers>Thunder Veil>Jr.|2416|b5
+Ethers>Flame Veil>Jr.|2416|b6
+Ethers>Ice Veil>Jr.|2416|b7
+Ethers>Aura Veil>Jr.|2417|b0
+Ethers>Burst Veil>Jr.|2417|b1
+Ethers>Flame Sword>Jr.|2417|b2
+Ethers>Thunder Sword>Jr.|2417|b3
+Ethers>Ice Sword>Jr.|2417|b4
+Ethers>Aura Sword>Jr.|2417|b5
+Ethers>Flame Blast>Jr.|2417|b6
+Ethers>Ice Blast>Jr.|2417|b7
+Ethers>Thunder Blast>Jr.|2418|b0
+Ethers>Aura Blast>Jr.|2418|b1
+Ethers>Miracle Star>Jr.|2418|b2
+Ethers>Heaven's Rain>Jr.|2418|b3
+Ethers>Annihilation>Jr.|2418|b4
+Ethers>Prayer>Jr.|2418|b5
+Ethers>Stock 1>Jr.|2418|b6
+Ethers>Boost 1>Jr.|2418|b7
+Ethers>Quick>Jr.|2419|b0
+Ethers>Analyze>Jr.|2419|b1
+Ethers>Psycho Pocket>Jr.|2419|b2
+Ethers>Charge Time>Jr.|2419|b3
+Ethers>Curse>Jr.|2419|b4
+Ethers>Safety Level>Jr.|2419|b5
+Ethers>Best Ally>Jr.|2419|b6
+Ethers>Attacker>Jr.|2419|b7
+Ethers>Defender>Jr.|241a|b0
+Ethers>Ether Spear>Jr.|241a|b1
+Ethers>Ether Shield>Jr.|241a|b2
+Ethers>Erde Storm>Jr.|241a|b3
+Ethers>Erde Beam>Jr.|241a|b4
+Ethers>Erde Quake>Jr.|241a|b5
+Ethers>Erde Kaiser Fury>Jr.|241a|b6
+Ethers>Erde Kaiser Fury>Jr.|241a|b7
+Ethers>Erde Kaiser Fury>Jr.|241b|b0
+Skills>HP Mind 10>chaos|22a0|b0
+Skills>HP Mind 15>chaos|22a0|b1
+Skills>ST Mind 10>chaos|22a0|b2
+Skills>ST Mind 15>chaos|22a0|b3
+Skills>Poison Guard>chaos|22a0|b4
+Skills>Lost Guard>chaos|22a0|b5
+Skills>Blind Guard>chaos|22a0|b6
+Skills>Heavy Guard>chaos|22a0|b7
+Skills>Weak Guard>chaos|22a1|b0
+Skills>Slow Guard>chaos|22a1|b1
+Skills>Stun Guard>chaos|22a1|b2
+Skills>Ether PD Guard>chaos|22a1|b3
+Skills>Ether DD Guard>chaos|22a1|b4
+Skills>Poison EP Guard>chaos|22a1|b5
+Skills>Expansion Pack>chaos|22a1|b6
+Skills>Memory>chaos|22a1|b7
+Skills>Break B10>chaos|22a2|b0
+Skills>Break B15>chaos|22a2|b1
+Skills>Lost AGL>chaos|22a2|b2
+Skills>Rapid Refresh>chaos|22a2|b3
+Skills>Experience Up 10>chaos|22a2|b4
+Skills>Experience Up 15>chaos|22a2|b5
+Skills>Skill Up 10>chaos|22a2|b6
+Skills>Skill Up 15>chaos|22a2|b7
+Skills>Guard>chaos|22a3|b0
+Skills>Focus 1>chaos|22a3|b1
+Skills>Focus 2>chaos|22a3|b2
+Skills>Inner Peace>chaos|22a3|b3
+Skills>STR+2>chaos|22a3|b4
+Skills>VIT+2>chaos|22a3|b5
+Skills>DEX+2>chaos|22a3|b6
+Skills>EVA+2>chaos|22a3|b7
+Skills>EATK+2>chaos|22a4|b0
+Skills>EDEF+2>chaos|22a4|b1
+Skills>Limiter Up>chaos|22a4|b2
+Skills>Double Power>chaos|22a4|b3
+Skills>CRTC+5>chaos|22a4|b4
+Skills>Rare+10>chaos|22a4|b5
+Skills>Rare+30>chaos|22a4|b6
+Skills>Damage-10>chaos|22a4|b7
+Skills>EP Half>chaos|22a5|b0
+Skills>ST Double>chaos|22a5|b1
+Skills>Revenge Power>chaos|22a5|b2
+Skills>Combo Boost>chaos|22a5|b3
+Skills>EP Regen>chaos|22a5|b4
+Skills>Samurai Soul>chaos|22a5|b5
+Skills>Knight Soul>chaos|22a5|b6
+Skills>Last Revenge>chaos|22a5|b7
+Skills>Ether Burst>chaos|22a6|b0
+Skills>First Combo>chaos|22a6|b1
+Skills>Rebound>chaos|22a6|b2
+Skills>Overload>chaos|22a6|b3
+Skills>ST Resist 20>chaos|22a6|b4
+Skills>ST Resist 30>chaos|22a6|b5
+Skills>Flame Coat>chaos|22a6|b6
+Skills>Ice Coat>chaos|22a6|b7
+Skills>Thunder Coat>chaos|22a7|b0
+Skills>Aura Coat>chaos|22a7|b1
+Skills>Blade Coat>chaos|22a7|b2
+Skills>Spear Coat>chaos|22a7|b3
+Skills>Hammer Coat>chaos|22a7|b4
+Skills>Beam Coat>chaos|22a7|b5
+Skills>Swimsuit>chaos|22a7|b6
+Skills>HP Mind 10>KOS-MOS|22e0|b0
+Skills>HP Mind 15>KOS-MOS|22e0|b1
+Skills>ST Mind 10>KOS-MOS|22e0|b2
+Skills>ST Mind 15>KOS-MOS|22e0|b3
+Skills>Poison Guard>KOS-MOS|22e0|b4
+Skills>Lost Guard>KOS-MOS|22e0|b5
+Skills>Blind Guard>KOS-MOS|22e0|b6
+Skills>Heavy Guard>KOS-MOS|22e0|b7
+Skills>Weak Guard>KOS-MOS|22e1|b0
+Skills>Slow Guard>KOS-MOS|22e1|b1
+Skills>Stun Guard>KOS-MOS|22e1|b2
+Skills>Ether PD Guard>KOS-MOS|22e1|b3
+Skills>Ether DD Guard>KOS-MOS|22e1|b4
+Skills>Poison EP Guard>KOS-MOS|22e1|b5
+Skills>Expansion Pack>KOS-MOS|22e1|b6
+Skills>Memory>KOS-MOS|22e1|b7
+Skills>Break B10>KOS-MOS|22e2|b0
+Skills>Break B15>KOS-MOS|22e2|b1
+Skills>Lost AGL>KOS-MOS|22e2|b2
+Skills>Rapid Refresh>KOS-MOS|22e2|b3
+Skills>Experience Up 10>KOS-MOS|22e2|b4
+Skills>Experience Up 15>KOS-MOS|22e2|b5
+Skills>Skill Up 10>KOS-MOS|22e2|b6
+Skills>Skill Up 15>KOS-MOS|22e2|b7
+Skills>Guard>KOS-MOS|22e3|b0
+Skills>Focus 1>KOS-MOS|22e3|b1
+Skills>Focus 2>KOS-MOS|22e3|b2
+Skills>Inner Peace>KOS-MOS|22e3|b3
+Skills>STR+2>KOS-MOS|22e3|b4
+Skills>VIT+2>KOS-MOS|22e3|b5
+Skills>DEX+2>KOS-MOS|22e3|b6
+Skills>EVA+2>KOS-MOS|22e3|b7
+Skills>EATK+2>KOS-MOS|22e4|b0
+Skills>EDEF+2>KOS-MOS|22e4|b1
+Skills>Limiter Up>KOS-MOS|22e4|b2
+Skills>Double Power>KOS-MOS|22e4|b3
+Skills>CRTC+5>KOS-MOS|22e4|b4
+Skills>Rare+10>KOS-MOS|22e4|b5
+Skills>Rare+30>KOS-MOS|22e4|b6
+Skills>Damage-10>KOS-MOS|22e4|b7
+Skills>EP Half>KOS-MOS|22e5|b0
+Skills>ST Double>KOS-MOS|22e5|b1
+Skills>Revenge Power>KOS-MOS|22e5|b2
+Skills>Combo Boost>KOS-MOS|22e5|b3
+Skills>EP Regen>KOS-MOS|22e5|b4
+Skills>Samurai Soul>KOS-MOS|22e5|b5
+Skills>Knight Soul>KOS-MOS|22e5|b6
+Skills>Last Revenge>KOS-MOS|22e5|b7
+Skills>Ether Burst>KOS-MOS|22e6|b0
+Skills>First Combo>KOS-MOS|22e6|b1
+Skills>Rebound>KOS-MOS|22e6|b2
+Skills>Overload>KOS-MOS|22e6|b3
+Skills>ST Resist 20>KOS-MOS|22e6|b4
+Skills>ST Resist 30>KOS-MOS|22e6|b5
+Skills>Flame Coat>KOS-MOS|22e6|b6
+Skills>Ice Coat>KOS-MOS|22e6|b7
+Skills>Thunder Coat>KOS-MOS|22e7|b0
+Skills>Aura Coat>KOS-MOS|22e7|b1
+Skills>Blade Coat>KOS-MOS|22e7|b2
+Skills>Spear Coat>KOS-MOS|22e7|b3
+Skills>Hammer Coat>KOS-MOS|22e7|b4
+Skills>Beam Coat>KOS-MOS|22e7|b5
+Skills>Swimsuit>KOS-MOS|22e7|b6
+Skills>HP Mind 10>Shion|2320|b0
+Skills>HP Mind 15>Shion|2320|b1
+Skills>ST Mind 10>Shion|2320|b2
+Skills>ST Mind 15>Shion|2320|b3
+Skills>Poison Guard>Shion|2320|b4
+Skills>Lost Guard>Shion|2320|b5
+Skills>Blind Guard>Shion|2320|b6
+Skills>Heavy Guard>Shion|2320|b7
+Skills>Weak Guard>Shion|2321|b0
+Skills>Slow Guard>Shion|2321|b1
+Skills>Stun Guard>Shion|2321|b2
+Skills>Ether PD Guard>Shion|2321|b3
+Skills>Ether DD Guard>Shion|2321|b4
+Skills>Poison EP Guard>Shion|2321|b5
+Skills>Expansion Pack>Shion|2321|b6
+Skills>Memory>Shion|2321|b7
+Skills>Break B10>Shion|2322|b0
+Skills>Break B15>Shion|2322|b1
+Skills>Lost AGL>Shion|2322|b2
+Skills>Rapid Refresh>Shion|2322|b3
+Skills>Experience Up 10>Shion|2322|b4
+Skills>Experience Up 15>Shion|2322|b5
+Skills>Skill Up 10>Shion|2322|b6
+Skills>Skill Up 15>Shion|2322|b7
+Skills>Guard>Shion|2323|b0
+Skills>Focus 1>Shion|2323|b1
+Skills>Focus 2>Shion|2323|b2
+Skills>Inner Peace>Shion|2323|b3
+Skills>STR+2>Shion|2323|b4
+Skills>VIT+2>Shion|2323|b5
+Skills>DEX+2>Shion|2323|b6
+Skills>EVA+2>Shion|2323|b7
+Skills>EATK+2>Shion|2324|b0
+Skills>EDEF+2>Shion|2324|b1
+Skills>Limiter Up>Shion|2324|b2
+Skills>Double Power>Shion|2324|b3
+Skills>CRTC+5>Shion|2324|b4
+Skills>Rare+10>Shion|2324|b5
+Skills>Rare+30>Shion|2324|b6
+Skills>Damage-10>Shion|2324|b7
+Skills>EP Half>Shion|2325|b0
+Skills>ST Double>Shion|2325|b1
+Skills>Revenge Power>Shion|2325|b2
+Skills>Combo Boost>Shion|2325|b3
+Skills>EP Regen>Shion|2325|b4
+Skills>Samurai Soul>Shion|2325|b5
+Skills>Knight Soul>Shion|2325|b6
+Skills>Last Revenge>Shion|2325|b7
+Skills>Ether Burst>Shion|2326|b0
+Skills>First Combo>Shion|2326|b1
+Skills>Rebound>Shion|2326|b2
+Skills>Overload>Shion|2326|b3
+Skills>ST Resist 20>Shion|2326|b4
+Skills>ST Resist 30>Shion|2326|b5
+Skills>Flame Coat>Shion|2326|b6
+Skills>Ice Coat>Shion|2326|b7
+Skills>Thunder Coat>Shion|2327|b0
+Skills>Aura Coat>Shion|2327|b1
+Skills>Blade Coat>Shion|2327|b2
+Skills>Spear Coat>Shion|2327|b3
+Skills>Hammer Coat>Shion|2327|b4
+Skills>Beam Coat>Shion|2327|b5
+Skills>Swimsuit>Shion|2327|b6
+Skills>HP Mind 10>Jin|2360|b0
+Skills>HP Mind 15>Jin|2360|b1
+Skills>ST Mind 10>Jin|2360|b2
+Skills>ST Mind 15>Jin|2360|b3
+Skills>Poison Guard>Jin|2360|b4
+Skills>Lost Guard>Jin|2360|b5
+Skills>Blind Guard>Jin|2360|b6
+Skills>Heavy Guard>Jin|2360|b7
+Skills>Weak Guard>Jin|2361|b0
+Skills>Slow Guard>Jin|2361|b1
+Skills>Stun Guard>Jin|2361|b2
+Skills>Ether PD Guard>Jin|2361|b3
+Skills>Ether DD Guard>Jin|2361|b4
+Skills>Poison EP Guard>Jin|2361|b5
+Skills>Expansion Pack>Jin|2361|b6
+Skills>Memory>Jin|2361|b7
+Skills>Break B10>Jin|2362|b0
+Skills>Break B15>Jin|2362|b1
+Skills>Lost AGL>Jin|2362|b2
+Skills>Rapid Refresh>Jin|2362|b3
+Skills>Experience Up 10>Jin|2362|b4
+Skills>Experience Up 15>Jin|2362|b5
+Skills>Skill Up 10>Jin|2362|b6
+Skills>Skill Up 15>Jin|2362|b7
+Skills>Guard>Jin|2363|b0
+Skills>Focus 1>Jin|2363|b1
+Skills>Focus 2>Jin|2363|b2
+Skills>Inner Peace>Jin|2363|b3
+Skills>STR+2>Jin|2363|b4
+Skills>VIT+2>Jin|2363|b5
+Skills>DEX+2>Jin|2363|b6
+Skills>EVA+2>Jin|2363|b7
+Skills>EATK+2>Jin|2364|b0
+Skills>EDEF+2>Jin|2364|b1
+Skills>Limiter Up>Jin|2364|b2
+Skills>Double Power>Jin|2364|b3
+Skills>CRTC+5>Jin|2364|b4
+Skills>Rare+10>Jin|2364|b5
+Skills>Rare+30>Jin|2364|b6
+Skills>Damage-10>Jin|2364|b7
+Skills>EP Half>Jin|2365|b0
+Skills>ST Double>Jin|2365|b1
+Skills>Revenge Power>Jin|2365|b2
+Skills>Combo Boost>Jin|2365|b3
+Skills>EP Regen>Jin|2365|b4
+Skills>Samurai Soul>Jin|2365|b5
+Skills>Knight Soul>Jin|2365|b6
+Skills>Last Revenge>Jin|2365|b7
+Skills>Ether Burst>Jin|2366|b0
+Skills>First Combo>Jin|2366|b1
+Skills>Rebound>Jin|2366|b2
+Skills>Overload>Jin|2366|b3
+Skills>ST Resist 20>Jin|2366|b4
+Skills>ST Resist 30>Jin|2366|b5
+Skills>Flame Coat>Jin|2366|b6
+Skills>Ice Coat>Jin|2366|b7
+Skills>Thunder Coat>Jin|2367|b0
+Skills>Aura Coat>Jin|2367|b1
+Skills>Blade Coat>Jin|2367|b2
+Skills>Spear Coat>Jin|2367|b3
+Skills>Hammer Coat>Jin|2367|b4
+Skills>Beam Coat>Jin|2367|b5
+Skills>Swimsuit>Jin|2367|b6
+Skills>HP Mind 10>Ziggy|23a0|b0
+Skills>HP Mind 15>Ziggy|23a0|b1
+Skills>ST Mind 10>Ziggy|23a0|b2
+Skills>ST Mind 15>Ziggy|23a0|b3
+Skills>Poison Guard>Ziggy|23a0|b4
+Skills>Lost Guard>Ziggy|23a0|b5
+Skills>Blind Guard>Ziggy|23a0|b6
+Skills>Heavy Guard>Ziggy|23a0|b7
+Skills>Weak Guard>Ziggy|23a1|b0
+Skills>Slow Guard>Ziggy|23a1|b1
+Skills>Stun Guard>Ziggy|23a1|b2
+Skills>Ether PD Guard>Ziggy|23a1|b3
+Skills>Ether DD Guard>Ziggy|23a1|b4
+Skills>Poison EP Guard>Ziggy|23a1|b5
+Skills>Expansion Pack>Ziggy|23a1|b6
+Skills>Memory>Ziggy|23a1|b7
+Skills>Break B10>Ziggy|23a2|b0
+Skills>Break B15>Ziggy|23a2|b1
+Skills>Lost AGL>Ziggy|23a2|b2
+Skills>Rapid Refresh>Ziggy|23a2|b3
+Skills>Experience Up 10>Ziggy|23a2|b4
+Skills>Experience Up 15>Ziggy|23a2|b5
+Skills>Skill Up 10>Ziggy|23a2|b6
+Skills>Skill Up 15>Ziggy|23a2|b7
+Skills>Guard>Ziggy|23a3|b0
+Skills>Focus 1>Ziggy|23a3|b1
+Skills>Focus 2>Ziggy|23a3|b2
+Skills>Inner Peace>Ziggy|23a3|b3
+Skills>STR+2>Ziggy|23a3|b4
+Skills>VIT+2>Ziggy|23a3|b5
+Skills>DEX+2>Ziggy|23a3|b6
+Skills>EVA+2>Ziggy|23a3|b7
+Skills>EATK+2>Ziggy|23a4|b0
+Skills>EDEF+2>Ziggy|23a4|b1
+Skills>Limiter Up>Ziggy|23a4|b2
+Skills>Double Power>Ziggy|23a4|b3
+Skills>CRTC+5>Ziggy|23a4|b4
+Skills>Rare+10>Ziggy|23a4|b5
+Skills>Rare+30>Ziggy|23a4|b6
+Skills>Damage-10>Ziggy|23a4|b7
+Skills>EP Half>Ziggy|23a5|b0
+Skills>ST Double>Ziggy|23a5|b1
+Skills>Revenge Power>Ziggy|23a5|b2
+Skills>Combo Boost>Ziggy|23a5|b3
+Skills>EP Regen>Ziggy|23a5|b4
+Skills>Samurai Soul>Ziggy|23a5|b5
+Skills>Knight Soul>Ziggy|23a5|b6
+Skills>Last Revenge>Ziggy|23a5|b7
+Skills>Ether Burst>Ziggy|23a6|b0
+Skills>First Combo>Ziggy|23a6|b1
+Skills>Rebound>Ziggy|23a6|b2
+Skills>Overload>Ziggy|23a6|b3
+Skills>ST Resist 20>Ziggy|23a6|b4
+Skills>ST Resist 30>Ziggy|23a6|b5
+Skills>Flame Coat>Ziggy|23a6|b6
+Skills>Ice Coat>Ziggy|23a6|b7
+Skills>Thunder Coat>Ziggy|23a7|b0
+Skills>Aura Coat>Ziggy|23a7|b1
+Skills>Blade Coat>Ziggy|23a7|b2
+Skills>Spear Coat>Ziggy|23a7|b3
+Skills>Hammer Coat>Ziggy|23a7|b4
+Skills>Beam Coat>Ziggy|23a7|b5
+Skills>Swimsuit>Ziggy|23a7|b6
+Skills>HP Mind 10>MOMO|23e0|b0
+Skills>HP Mind 15>MOMO|23e0|b1
+Skills>ST Mind 10>MOMO|23e0|b2
+Skills>ST Mind 15>MOMO|23e0|b3
+Skills>Poison Guard>MOMO|23e0|b4
+Skills>Lost Guard>MOMO|23e0|b5
+Skills>Blind Guard>MOMO|23e0|b6
+Skills>Heavy Guard>MOMO|23e0|b7
+Skills>Weak Guard>MOMO|23e1|b0
+Skills>Slow Guard>MOMO|23e1|b1
+Skills>Stun Guard>MOMO|23e1|b2
+Skills>Ether PD Guard>MOMO|23e1|b3
+Skills>Ether DD Guard>MOMO|23e1|b4
+Skills>Poison EP Guard>MOMO|23e1|b5
+Skills>Expansion Pack>MOMO|23e1|b6
+Skills>Memory>MOMO|23e1|b7
+Skills>Break B10>MOMO|23e2|b0
+Skills>Break B15>MOMO|23e2|b1
+Skills>Lost AGL>MOMO|23e2|b2
+Skills>Rapid Refresh>MOMO|23e2|b3
+Skills>Experience Up 10>MOMO|23e2|b4
+Skills>Experience Up 15>MOMO|23e2|b5
+Skills>Skill Up 10>MOMO|23e2|b6
+Skills>Skill Up 15>MOMO|23e2|b7
+Skills>Guard>MOMO|23e3|b0
+Skills>Focus 1>MOMO|23e3|b1
+Skills>Focus 2>MOMO|23e3|b2
+Skills>Inner Peace>MOMO|23e3|b3
+Skills>STR+2>MOMO|23e3|b4
+Skills>VIT+2>MOMO|23e3|b5
+Skills>DEX+2>MOMO|23e3|b6
+Skills>EVA+2>MOMO|23e3|b7
+Skills>EATK+2>MOMO|23e4|b0
+Skills>EDEF+2>MOMO|23e4|b1
+Skills>Limiter Up>MOMO|23e4|b2
+Skills>Double Power>MOMO|23e4|b3
+Skills>CRTC+5>MOMO|23e4|b4
+Skills>Rare+10>MOMO|23e4|b5
+Skills>Rare+30>MOMO|23e4|b6
+Skills>Damage-10>MOMO|23e4|b7
+Skills>EP Half>MOMO|23e5|b0
+Skills>ST Double>MOMO|23e5|b1
+Skills>Revenge Power>MOMO|23e5|b2
+Skills>Combo Boost>MOMO|23e5|b3
+Skills>EP Regen>MOMO|23e5|b4
+Skills>Samurai Soul>MOMO|23e5|b5
+Skills>Knight Soul>MOMO|23e5|b6
+Skills>Last Revenge>MOMO|23e5|b7
+Skills>Ether Burst>MOMO|23e6|b0
+Skills>First Combo>MOMO|23e6|b1
+Skills>Rebound>MOMO|23e6|b2
+Skills>Overload>MOMO|23e6|b3
+Skills>ST Resist 20>MOMO|23e6|b4
+Skills>ST Resist 30>MOMO|23e6|b5
+Skills>Flame Coat>MOMO|23e6|b6
+Skills>Ice Coat>MOMO|23e6|b7
+Skills>Thunder Coat>MOMO|23e7|b0
+Skills>Aura Coat>MOMO|23e7|b1
+Skills>Blade Coat>MOMO|23e7|b2
+Skills>Spear Coat>MOMO|23e7|b3
+Skills>Hammer Coat>MOMO|23e7|b4
+Skills>Beam Coat>MOMO|23e7|b5
+Skills>Swimsuit>MOMO|23e7|b6
+Skills>HP Mind 10>Jr.|2420|b0
+Skills>HP Mind 15>Jr.|2420|b1
+Skills>ST Mind 10>Jr.|2420|b2
+Skills>ST Mind 15>Jr.|2420|b3
+Skills>Poison Guard>Jr.|2420|b4
+Skills>Lost Guard>Jr.|2420|b5
+Skills>Blind Guard>Jr.|2420|b6
+Skills>Heavy Guard>Jr.|2420|b7
+Skills>Weak Guard>Jr.|2421|b0
+Skills>Slow Guard>Jr.|2421|b1
+Skills>Stun Guard>Jr.|2421|b2
+Skills>Ether PD Guard>Jr.|2421|b3
+Skills>Ether DD Guard>Jr.|2421|b4
+Skills>Poison EP Guard>Jr.|2421|b5
+Skills>Expansion Pack>Jr.|2421|b6
+Skills>Memory>Jr.|2421|b7
+Skills>Break B10>Jr.|2422|b0
+Skills>Break B15>Jr.|2422|b1
+Skills>Lost AGL>Jr.|2422|b2
+Skills>Rapid Refresh>Jr.|2422|b3
+Skills>Experience Up 10>Jr.|2422|b4
+Skills>Experience Up 15>Jr.|2422|b5
+Skills>Skill Up 10>Jr.|2422|b6
+Skills>Skill Up 15>Jr.|2422|b7
+Skills>Guard>Jr.|2423|b0
+Skills>Focus 1>Jr.|2423|b1
+Skills>Focus 2>Jr.|2423|b2
+Skills>Inner Peace>Jr.|2423|b3
+Skills>STR+2>Jr.|2423|b4
+Skills>VIT+2>Jr.|2423|b5
+Skills>DEX+2>Jr.|2423|b6
+Skills>EVA+2>Jr.|2423|b7
+Skills>EATK+2>Jr.|2424|b0
+Skills>EDEF+2>Jr.|2424|b1
+Skills>Limiter Up>Jr.|2424|b2
+Skills>Double Power>Jr.|2424|b3
+Skills>CRTC+5>Jr.|2424|b4
+Skills>Rare+10>Jr.|2424|b5
+Skills>Rare+30>Jr.|2424|b6
+Skills>Damage-10>Jr.|2424|b7
+Skills>EP Half>Jr.|2425|b0
+Skills>ST Double>Jr.|2425|b1
+Skills>Revenge Power>Jr.|2425|b2
+Skills>Combo Boost>Jr.|2425|b3
+Skills>EP Regen>Jr.|2425|b4
+Skills>Samurai Soul>Jr.|2425|b5
+Skills>Knight Soul>Jr.|2425|b6
+Skills>Last Revenge>Jr.|2425|b7
+Skills>Ether Burst>Jr.|2426|b0
+Skills>First Combo>Jr.|2426|b1
+Skills>Rebound>Jr.|2426|b2
+Skills>Overload>Jr.|2426|b3
+Skills>ST Resist 20>Jr.|2426|b4
+Skills>ST Resist 30>Jr.|2426|b5
+Skills>Flame Coat>Jr.|2426|b6
+Skills>Ice Coat>Jr.|2426|b7
+Skills>Thunder Coat>Jr.|2427|b0
+Skills>Aura Coat>Jr.|2427|b1
+Skills>Blade Coat>Jr.|2427|b2
+Skills>Spear Coat>Jr.|2427|b3
+Skills>Hammer Coat>Jr.|2427|b4
+Skills>Beam Coat>Jr.|2427|b5
+Skills>Swimsuit>Jr.|2427|b6
+%
+Items>Med Kit S|2674|u16|0..99
+Items>Med Kit M|2676|u16|0..99
+Items>Med Kit L|2678|u16|0..99
+Items>Med Kit DX|267a|u16|0..99
+Items>Ether Pack S|267c|u16|0..99
+Items>Ether Pack M|267e|u16|0..99
+Items>Ether Pack DX|2680|u16|0..99
+Items>Rejuvenator M|2682|u16|0..99
+Items>Rejuvenator DX|2684|u16|0..99
+Items>Rejuvenator E|2686|u16|0..99
+Items>Antidote L|2688|u16|0..99
+Items>Antidote H|268a|u16|0..99
+Items>Revive S|268c|u16|0..99
+Items>Revive DX|268e|u16|0..99
+Items>Boost Max|2690|u16|0..99
+Items>CF Bomb|2692|u16|0..99
+Items>Hemlock|2694|u16|0..99
+Items>Bio Sphere|269c|u16|0..99
+Items>Skill Upgrade A|269e|u16|0..99
+Items>Skill Upgrade B|26a0|u16|0..99
+Items>Skill Upgrade C|26a2|u16|0..99
+Items>Skill Upgrade D|26a4|u16|0..99
+Items>Skill Upgrade E|26a6|u16|0..99
+Items>Class Upgrade A|26a8|u16|0..99
+Items>Class Upgrade B|26aa|u16|0..99
+Items>Class Upgrade C|26ac|u16|0..99
+Items>Nano Repair A|26ae|u16|0..99
+Items>Nano Repair Z|26b0|u16|0..99
+Items>Nano Sphere|26b2|u16|0..99
+Items>Scrap Iron|26b4|u16|0..99
+Items>Junked Circuit|26b6|u16|0..99
+Items>Ether Core|26b8|u16|0..99
+Items>Awakening I|26bc|u16|0..99
+Items>Awakening II|26be|u16|0..99
+Items>Awakening III|26c0|u16|0..99
+Items>Awakening IV|26c2|u16|0..99
+E.S. accessories>Auxiliary Armor A|2872|u16|0..99
+E.S. accessories>Auxiliary Armor B|2874|u16|0..99
+E.S. accessories>EF Circuit A|287c|u16|0..99
+E.S. accessories>EF Circuit B|287e|u16|0..99
+E.S. accessories>Anti-Fire Armor|2886|u16|0..99
+E.S. accessories>Anti-Ice Armor|2888|u16|0..99
+E.S. accessories>Anti-Thunder Armor|288a|u16|0..99
+E.S. accessories>Anti-Beam Armor|288c|u16|0..99
+E.S. accessories>Tuned Circuit|288e|u16|0..99
+E.S. accessories>Charge Boost|2890|u16|0..99
+E.S. accessories>Charge Clean|2892|u16|0..99
+E.S. accessories>Charge Recover|2894|u16|0..99
+E.S. accessories>Power Shield|2896|u16|0..99
+E.S. accessories>G Slow Guard|2898|u16|0..99
+E.S. accessories>G Poison Guard|289a|u16|0..99
+E.S. accessories>G Blind Guard|289c|u16|0..99
+E.S. accessories>G Heavy Guard|289e|u16|0..99
+E.S. accessories>G Weak Guard|28a0|u16|0..99
+E.S. accessories>G Stun Guard|28a2|u16|0..99
+E.S. accessories>G Ether PD Guard|28a4|u16|0..99
+E.S. accessories>G Ether DD Guard|28a6|u16|0..99
+E.S. accessories>G Bind Guard|28a8|u16|0..99
+E.S. accessories>G Lost Guard|28aa|u16|0..99
+E.S. accessories>G Boost Guard|28ac|u16|0..99
+E.S. accessories>G Poison EP Guard|28ae|u16|0..99
+E.S. accessories>G Energy Guard|28b0|u16|0..99
+E.S. accessories>G Power Charge|28b2|u16|0..99
+E.S. accessories>G ST Double|28b4|u16|0..99
+E.S. accessories>Quick Charge|28b6|u16|0..99
+E.S. accessories>EMAX300|28b8|u16|0..99
+E.S. accessories>Auto Recover|28ba|u16|0..99
+Key items>Decoder 01|2a70|u16|0..1
+Key items>Decoder 02|2a72|u16|0..1
+Key items>Decoder 03|2a74|u16|0..1
+Key items>Decoder 04|2a76|u16|0..1
+Key items>Decoder 05|2a78|u16|0..1
+Key items>Decoder 06|2a7a|u16|0..1
+Key items>Decoder 07|2a7c|u16|0..1
+Key items>Decoder 08|2a7e|u16|0..1
+Key items>Decoder 09|2a80|u16|0..1
+Key items>Decoder 10|2a82|u16|0..1
+Key items>Decoder 11|2a84|u16|0..1
+Key items>Decoder 12|2a86|u16|0..1
+Key items>Decoder 13|2a88|u16|0..1
+Key items>Decoder 14|2a8a|u16|0..1
+Key items>Decoder 15|2a8c|u16|0..1
+Key items>Decoder 16|2a8e|u16|0..1
+Key items>Decoder 17|2a90|u16|0..1
+Key items>Decoder 18|2a92|u16|0..1
+Key items>Love Letter|2a94|u16|0..1
+Key items>ZAZA's Clue 1|2a96|u16|0..1
+Key items>ZAZA's Clue 2|2a98|u16|0..1
+Key items>ZAZA's Clue 3|2a9a|u16|0..1
+Key items>ZAZA's Clue 4|2a9c|u16|0..1
+Key items>ZAZA's Clue 5|2a9e|u16|0..1
+Key items>ZAZA's Clue 6|2aa0|u16|0..1
+Key items>ZAZA's Clue 7|2aa2|u16|0..1
+Key items>Spode Letter|2aa4|u16|0..1
+Key items>Heart Letter|2aa6|u16|0..1
+Key items>Club Letter|2aa8|u16|0..1
+Key items>Diamond Letter|2aaa|u16|0..1
+Key items>Facility Key|2aac|u16|0..1
+Key items>Stella's Shoes|2aae|u16|0..1
+Key items>Stella's Hairpin|2ab0|u16|0..1
+Key items>Stella's Scorset|2ab2|u16|0..1
+Key items>Water Tank A Key|2ab4|u16|0..1
+Key items>Water Tank B Key|2ab6|u16|0..1
+Key items>Spring Seed|2ab8|u16|0..1
+Key items>Summer Seed|2aba|u16|0..1
+Key items>Autumn Seed|2abc|u16|0..1
+Key items>Winter Seed|2abe|u16|0..1
+Key items>Power Battery|2ac0|u16|0..1
+Key items>Sequencer A|2ac2|u16|0..1
+Key items>Sequencer B|2ac4|u16|0..1
+Key items>Sequencer C|2ac6|u16|0..1
+Key items>Sequencer D|2ac8|u16|0..1
+Key items>Wedding Ring|2aca|u16|0..1
+Key items>Engagement Ring|2acc|u16|0..1
+Key items>Hyper Fertilizer|2ace|u16|0..1
+Key items>Vault Key|2ad0|u16|0..1
+Key items>Secret Box|2ad2|u16|0..1
+Key items>Curry Recipe|2ad4|u16|0..1
+Key items>Teddy Bear|2ad6|u16|0..1
+Key items>Memory Locket|2ad8|u16|0..1
+Key items>Music Box|2ada|u16|0..1
+Key items>Entertainment Guide|2adc|u16|0..1
+Key items>Rules Of High Society|2ade|u16|0..1
+Key items>Blue Maid Uniform|2ae0|u16|0..1
+Key items>Pink Maid Uniform|2ae2|u16|0..1
+Key items>Black Maid Uniform|2ae4|u16|0..1
+Key items>Aqua Maid Uniform|2ae6|u16|0..1
+Key items>Statue Blueprint|2ae8|u16|0..1
+Key items>Pink Book|2aea|u16|0..1
+Key items>Free Play Token|2aec|u16|0..1
+Key items>Toy Store Key|2aee|u16|0..1
+Key items>Red Eye Fish Print|2af0|u16|0..1
+Key items>Iron 4 Sheet Music|2af2|u16|0..1
+Key items>Unlock COde|2af4|u16|0..1
+Key items>King's Key|2af6|u16|0..1
+Key items>Geriatric Swimsuit|2af8|u16|0..1
+Key items>Sidney's Letter|2afa|u16|0..1
+Key items>Robot Part Right Arm|2afc|u16|0..1
+Key items>Robot Part Left Arm|2afe|u16|0..1
+Key items>Robot Part Right Leg|2b00|u16|0..1
+Key items>Robot Part Left Leg|2b02|u16|0..1
+Key items>Robot Part Head|2b04|u16|0..1
+Key items>Robot Part Body|2b06|u16|0..1
+Key items>Secret Key 1|2b08|u16|0..1
+Key items>Secret Key 2|2b0a|u16|0..1
+Key items>Secret Key 3|2b0c|u16|0..1
+Key items>Secret Key 4|2b0e|u16|0..1
+Key items>Secret Key 5|2b10|u16|0..1
+Key items>Secret Key 6|2b12|u16|0..1
+Key items>Secret Key 7|2b14|u16|0..1
+Key items>Secret Key 8|2b16|u16|0..1
+Key items>Secret Key 9|2b18|u16|0..1
+Key items>Secret Key 10|2b1a|u16|0..1
+Key items>Secret Key 11|2b1c|u16|0..1
+Key items>Secret Key 12|2b1e|u16|0..1
+Key items>Secret Key 13|2b20|u16|0..1
+Key items>Secret Key 14|2b22|u16|0..1
+Key items>Secret Key 15|2b24|u16|0..1
+Key items>Secret Key 16|2b26|u16|0..1
+Key items>Secret Key 17|2b28|u16|0..1
+Key items>Secret Key 18|2b2a|u16|0..1
+Key items>Secret Key 19|2b2c|u16|0..1
+Key items>Secret Key 20|2b2e|u16|0..1
+Key items>Secret Key 21|2b30|u16|0..1
+Key items>Secret Key 22|2b32|u16|0..1
+Key items>Secret Key 23|2b34|u16|0..1
+Key items>Secret Key 24|2b36|u16|0..1
+Key items>Secret Key 25|2b38|u16|0..1
+Key items>Secret Key 26|2b3a|u16|0..1
+Key items>Secret Key 27|2b3c|u16|0..1
+Key items>Secret Key 28|2b3e|u16|0..1
+Key items>Secret Key 29|2b40|u16|0..1
+Key items>Secret Key 30|2b42|u16|0..1
+Key items>Secret Key 31|2b44|u16|0..1

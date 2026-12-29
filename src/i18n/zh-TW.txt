@@ -76325,3 +76325,318 @@ Game screen: lifetime totals
 
 stats.dat (title id 010010200D09A000)
 = stats.dat (title id 010010200D09A000)
+
+ach.sav in the game's Local Store folder. The achievements you have, as ticks. Close the game first.
+= 遊戲 Local Store 資料夾中的 ach.sav。以勾選框顯示你已獲得的成就。請先關閉遊戲。
+
+Bios
+= 人物簡介
+
+bios.sav in the game's Local Store folder. The bios you have, as ticks. Close the game first.
+= 遊戲 Local Store 資料夾中的 bios.sav。以勾選框顯示你已解鎖的人物簡介。請先關閉遊戲。
+
+save<number>.pak.gz of the 2023 release. Health, ammo and everything carried. Close the game first.
+= 2023 年版的 save<number>.pak.gz。生命值、彈藥和攜帶的所有物品。請先關閉遊戲。
+
+Save.ini of the first Risk of Rain. The records kept across runs. Close the game first.
+= 初代 Risk of Rain 的 Save.ini。跨局保留的紀錄。請先關閉遊戲。
+
+Longest run
+= 最長一局
+
+slot<n>.data of the older Steam version. Stars, upgrades and the stars on each level. Close the game first.
+= 舊版 Steam 版本的 slot<n>.data。星星、升級和每個關卡的星星。請先關閉遊戲。
+
+Stars spent
+= 已花費的星星
+
+Rain of fire
+= 火雨
+
+Game screen: the party's levels and stats, items and equipment, and the game's variables and switches
+= 遊戲畫面：隊伍的等級和屬性、物品和裝備，以及遊戲的變數和開關
+
+Game screen: health, ammo, weapons and everything carried
+= 遊戲畫面：生命值、彈藥、武器和攜帶的所有物品
+
+Game screen: the records kept across runs
+= 遊戲畫面：跨局保留的紀錄
+
+Game screen: the achievements and bios you have, as ticks
+= 遊戲畫面：以勾選框顯示你的成就和人物簡介
+
+Gilded falcons
+= 鍍金獵鷹
+
+Max magic
+= 最大魔力
+
+Lens
+= 晶石
+
+Bullets fired
+= 發射子彈數
+
+Black Ops
+= Black Ops
+
+Burnout points
+= Burnout 點數
+
+Crash damage
+= 撞車損失
+
+Race events
+= 競速賽事
+
+Crash events
+= 撞車賽事
+
+Playing time (seconds)
+= 遊戲時間（秒）
+
+World Tour
+= World Tour
+
+Dominator points
+= Dominator 點數
+
+Highest combo
+= 最高連擊
+
+Intelligence bonus
+= 智力加成
+
+Accuracy bonus
+= 命中加成
+
+Evasion bonus
+= 閃避加成
+
+GC points
+= GC 點數
+
+Ether attack
+= 以太攻擊
+
+Ether points
+= 以太點數
+
+A.G.W.S. weapons
+= A.G.W.S. 武器
+
+A.G.W.S. ammo
+= A.G.W.S. 彈藥
+
+A.G.W.S. accessories
+= A.G.W.S. 飾品
+
+E.S. accessories
+= E.S. 飾品
+
+Class points
+= 職業點數
+
+Ethers
+= 以太技能
+
+chaos
+= chaos
+
+KOS-MOS
+= KOS-MOS
+
+Shion
+= Shion
+
+Ziggy
+= Ziggy
+
+MOMO
+= MOMO
+
+Jr.
+= Jr.
+
+Break limit
+= Break 上限
+
+Max ink
+= 最大墨量
+
+In the shop
+= 商店有售
+
+Level 1 max
+= 1 級上限
+
+Level 2 max
+= 2 級上限
+
+Level 3 max
+= 3 級上限
+
+Level 4 max
+= 4 級上限
+
+Fol
+= Fol
+
+I-B
+= I-B
+
+I-A
+= I-A
+
+R
+= R
+
+Mixes
+= 混合關卡
+
+Two-player games
+= 雙人遊戲
+
+Minigames
+= 小遊戲
+
+Microgames
+= 微遊戲
+
+Prize money won
+= 獲得的獎金
+
+Bonus cars
+= 獎勵車輛
+
+Score 1
+= 得分 1
+
+Score 2
+= 得分 2
+
+Score 3
+= 得分 3
+
+Game screen: money, every character's level and stats, spells, weapon levels
+= 遊戲畫面：金錢、每個角色的等級和屬性、法術、武器等級
+
+Game screen: money, life and magic, gear
+= 遊戲畫面：金錢、生命和魔力、裝備
+
+Game screen: money, every character's level and stats
+= 遊戲畫面：金錢、每個角色的等級和屬性
+
+Game screen: unlocked missions, kills and headshots
+= 遊戲畫面：已解鎖的任務、擊殺數和爆頭數
+
+Game screen: points, medals and races with each car
+= 遊戲畫面：點數、獎牌和每輛車的比賽次數
+
+Game screen: points and medals
+= 遊戲畫面：點數和獎牌
+
+Game screen: money, every character's level and stats, gear, items
+= 遊戲畫面：金錢、每個角色的等級和屬性、裝備、物品
+
+Game screen: money, every character's level and stats, skills, items
+= 遊戲畫面：金錢、每個角色的等級和屬性、技能、物品
+
+Game screen: money, health and items
+= 遊戲畫面：金錢、生命值和物品
+
+Game screen: every officer's stats and weapon experience
+= 遊戲畫面：每名武將的屬性和武器經驗
+
+Game screen: money, aircraft and special weapons
+= 遊戲畫面：金錢、飛機和特殊武器
+
+Game screen: money, weapons and items
+= 遊戲畫面：金錢、武器和物品
+
+Game screen: characters and arenas
+= 遊戲畫面：角色和競技場
+
+Game screen: money, every character's level and stats, skills
+= 遊戲畫面：金錢、每個角色的等級和屬性、技能
+
+Game screen: unlocked stages, microgames and minigames, high scores
+= 遊戲畫面：已解鎖的關卡、微遊戲和小遊戲、最高分
+
+Game screen: credits, the medal of every license test and the cars in the garage
+= 遊戲畫面：金錢、每項駕照測試的獎牌和車庫裡的汽車
+
+Game screen: money, every unit's level and stats, weapon ranks, equipment, the convoy
+= 遊戲畫面：金錢、每個單位的等級和屬性、武器熟練度、裝備、運輸隊
+
+Game screen: HP, Zenny, subchips and how many of each Battle Chip you have
+= 遊戲畫面：HP、金幣、副晶片和每種戰鬥晶片的數量
+
+Game screen: HP, Zenny, Bug Frags, subchips and how many of each Battle Chip you have
+= 遊戲畫面：HP、金幣、漏洞碎片、副晶片和每種戰鬥晶片的數量
+
+Subchips
+= 副晶片
+
+Battle Chips
+= 戰鬥晶片
+
+Regular Memory
+= 常規容量
+
+Fight money
+= 格鬥獎金
+
+Master Mode
+= 大師模式
+
+Playing time: hours
+= 遊戲時間：小時
+
+Playing time: minutes
+= 遊戲時間：分鐘
+
+Playing time: seconds
+= 遊戲時間：秒
+
+Game screen: money, the level, HP and chakra of the Master Mode team
+= 遊戲畫面：金錢、大師模式隊伍的等級、HP 和查克拉
+
+Game screen: points, films, healing items and which files you have found
+= 遊戲畫面：點數、底片、恢復道具和找到的文件
+
+Game screen: fight money
+= 遊戲畫面：格鬥獎金
+
+Game screen: healing items and ammo
+= 遊戲畫面：恢復道具和彈藥
+
+Socks to trade in
+= 可交換的襪子
+
+Socks found
+= 找到的襪子
+
+Game screen: shiny objects, golden spatulas, socks and maximum health
+= 遊戲畫面：閃亮物品、金鍋鏟、襪子和最大生命值
+
+Game screen: lives, coins and items
+= 遊戲畫面：生命數、金幣和物品
+
+Game screen: money, every unit's level and stats
+= 遊戲畫面：金錢、每個單位的等級和屬性
+
+Koins
+= Koins
+
+Konquest
+= Konquest
+
+Game screen: koins, Konquest missions done, wins and losses
+= 遊戲畫面：Koins、已完成的 Konquest 任務、勝負場次
+
+Chakra
+= 查克拉
+
+Max chakra
+= 最大查克拉

@@ -1,0 +1,389 @@
+General>Fol|18|u32|0..999999999
+General>Battles won|1c|u32|0..999999
+%Party|1a0|60|1,2,3,4,5,6,7,8|0
+Level|26|u16&2|1..255
+Experience|10|u32|0..999999999
+HP|1c|u32|0..9999
+Max HP|14|u32&4|1..9999
+MP|24|u16|0..9999
+Max MP|20|u16&2|0..9999
+Strength|2a|u16&2|0..9999
+Constitution|30|u16&2|0..9999
+Agility|36|u16&2|0..9999
+Dexterity|3c|u16&2|0..9999
+Intelligence|42|u16&2|0..9999
+Guts|48|u16&2|0..9999
+%Party|4a0|d0|1,2,3,4,5,6,7,8|24
+Name|24|t16|-
+Luck|0|u16&2|0..9999
+Stamina|6|u16&2|0..9999
+Skill points|1a|u16|0..999
+%
+Skills>Sketching>1|4fd|u8|0..10
+Skills>Sketching>2|5cd|u8|0..10
+Skills>Sketching>3|69d|u8|0..10
+Skills>Sketching>4|76d|u8|0..10
+Skills>Sketching>5|83d|u8|0..10
+Skills>Sketching>6|90d|u8|0..10
+Skills>Sketching>7|9dd|u8|0..10
+Skills>Sketching>8|aad|u8|0..10
+Skills>Musical Notation>1|4fe|u8|0..10
+Skills>Musical Notation>2|5ce|u8|0..10
+Skills>Musical Notation>3|69e|u8|0..10
+Skills>Musical Notation>4|76e|u8|0..10
+Skills>Musical Notation>5|83e|u8|0..10
+Skills>Musical Notation>6|90e|u8|0..10
+Skills>Musical Notation>7|9de|u8|0..10
+Skills>Musical Notation>8|aae|u8|0..10
+Skills>Music Instrument>1|4ff|u8|0..10
+Skills>Music Instrument>2|5cf|u8|0..10
+Skills>Music Instrument>3|69f|u8|0..10
+Skills>Music Instrument>4|76f|u8|0..10
+Skills>Music Instrument>5|83f|u8|0..10
+Skills>Music Instrument>6|90f|u8|0..10
+Skills>Music Instrument>7|9df|u8|0..10
+Skills>Music Instrument>8|aaf|u8|0..10
+Skills>Tool Knowledge>1|500|u8|0..10
+Skills>Tool Knowledge>2|5d0|u8|0..10
+Skills>Tool Knowledge>3|6a0|u8|0..10
+Skills>Tool Knowledge>4|770|u8|0..10
+Skills>Tool Knowledge>5|840|u8|0..10
+Skills>Tool Knowledge>6|910|u8|0..10
+Skills>Tool Knowledge>7|9e0|u8|0..10
+Skills>Tool Knowledge>8|ab0|u8|0..10
+Skills>Mineralogy>1|501|u8|0..10
+Skills>Mineralogy>2|5d1|u8|0..10
+Skills>Mineralogy>3|6a1|u8|0..10
+Skills>Mineralogy>4|771|u8|0..10
+Skills>Mineralogy>5|841|u8|0..10
+Skills>Mineralogy>6|911|u8|0..10
+Skills>Mineralogy>7|9e1|u8|0..10
+Skills>Mineralogy>8|ab1|u8|0..10
+Skills>Herbal Medicine>1|502|u8|0..10
+Skills>Herbal Medicine>2|5d2|u8|0..10
+Skills>Herbal Medicine>3|6a2|u8|0..10
+Skills>Herbal Medicine>4|772|u8|0..10
+Skills>Herbal Medicine>5|842|u8|0..10
+Skills>Herbal Medicine>6|912|u8|0..10
+Skills>Herbal Medicine>7|9e2|u8|0..10
+Skills>Herbal Medicine>8|ab2|u8|0..10
+Skills>Craft>1|503|u8|0..10
+Skills>Craft>2|5d3|u8|0..10
+Skills>Craft>3|6a3|u8|0..10
+Skills>Craft>4|773|u8|0..10
+Skills>Craft>5|843|u8|0..10
+Skills>Craft>6|913|u8|0..10
+Skills>Craft>7|9e3|u8|0..10
+Skills>Craft>8|ab3|u8|0..10
+Skills>Esthetic Sense>1|504|u8|0..10
+Skills>Esthetic Sense>2|5d4|u8|0..10
+Skills>Esthetic Sense>3|6a4|u8|0..10
+Skills>Esthetic Sense>4|774|u8|0..10
+Skills>Esthetic Sense>5|844|u8|0..10
+Skills>Esthetic Sense>6|914|u8|0..10
+Skills>Esthetic Sense>7|9e4|u8|0..10
+Skills>Esthetic Sense>8|ab4|u8|0..10
+Skills>Writing>1|505|u8|0..10
+Skills>Writing>2|5d5|u8|0..10
+Skills>Writing>3|6a5|u8|0..10
+Skills>Writing>4|775|u8|0..10
+Skills>Writing>5|845|u8|0..10
+Skills>Writing>6|915|u8|0..10
+Skills>Writing>7|9e5|u8|0..10
+Skills>Writing>8|ab5|u8|0..10
+Skills>Effort>1|506|u8|0..10
+Skills>Effort>2|5d6|u8|0..10
+Skills>Effort>3|6a6|u8|0..10
+Skills>Effort>4|776|u8|0..10
+Skills>Effort>5|846|u8|0..10
+Skills>Effort>6|916|u8|0..10
+Skills>Effort>7|9e6|u8|0..10
+Skills>Effort>8|ab6|u8|0..10
+Skills>Perseverance>1|507|u8|0..10
+Skills>Perseverance>2|5d7|u8|0..10
+Skills>Perseverance>3|6a7|u8|0..10
+Skills>Perseverance>4|777|u8|0..10
+Skills>Perseverance>5|847|u8|0..10
+Skills>Perseverance>6|917|u8|0..10
+Skills>Perseverance>7|9e7|u8|0..10
+Skills>Perseverance>8|ab7|u8|0..10
+Skills>Patience>1|508|u8|0..10
+Skills>Patience>2|5d8|u8|0..10
+Skills>Patience>3|6a8|u8|0..10
+Skills>Patience>4|778|u8|0..10
+Skills>Patience>5|848|u8|0..10
+Skills>Patience>6|918|u8|0..10
+Skills>Patience>7|9e8|u8|0..10
+Skills>Patience>8|ab8|u8|0..10
+Skills>Danger Sense>1|509|u8|0..10
+Skills>Danger Sense>2|5d9|u8|0..10
+Skills>Danger Sense>3|6a9|u8|0..10
+Skills>Danger Sense>4|779|u8|0..10
+Skills>Danger Sense>5|849|u8|0..10
+Skills>Danger Sense>6|919|u8|0..10
+Skills>Danger Sense>7|9e9|u8|0..10
+Skills>Danger Sense>8|ab9|u8|0..10
+Skills>Biology>1|50a|u8|0..10
+Skills>Biology>2|5da|u8|0..10
+Skills>Biology>3|6aa|u8|0..10
+Skills>Biology>4|77a|u8|0..10
+Skills>Biology>5|84a|u8|0..10
+Skills>Biology>6|91a|u8|0..10
+Skills>Biology>7|9ea|u8|0..10
+Skills>Biology>8|aba|u8|0..10
+Skills>Mental Science>1|50b|u8|0..10
+Skills>Mental Science>2|5db|u8|0..10
+Skills>Mental Science>3|6ab|u8|0..10
+Skills>Mental Science>4|77b|u8|0..10
+Skills>Mental Science>5|84b|u8|0..10
+Skills>Mental Science>6|91b|u8|0..10
+Skills>Mental Science>7|9eb|u8|0..10
+Skills>Mental Science>8|abb|u8|0..10
+Skills>Kitchen Knife>1|50c|u8|0..10
+Skills>Kitchen Knife>2|5dc|u8|0..10
+Skills>Kitchen Knife>3|6ac|u8|0..10
+Skills>Kitchen Knife>4|77c|u8|0..10
+Skills>Kitchen Knife>5|84c|u8|0..10
+Skills>Kitchen Knife>6|91c|u8|0..10
+Skills>Kitchen Knife>7|9ec|u8|0..10
+Skills>Kitchen Knife>8|abc|u8|0..10
+Skills>Recipe>1|50d|u8|0..10
+Skills>Recipe>2|5dd|u8|0..10
+Skills>Recipe>3|6ad|u8|0..10
+Skills>Recipe>4|77d|u8|0..10
+Skills>Recipe>5|84d|u8|0..10
+Skills>Recipe>6|91d|u8|0..10
+Skills>Recipe>7|9ed|u8|0..10
+Skills>Recipe>8|abd|u8|0..10
+Skills>Good Eye>1|50e|u8|0..10
+Skills>Good Eye>2|5de|u8|0..10
+Skills>Good Eye>3|6ae|u8|0..10
+Skills>Good Eye>4|77e|u8|0..10
+Skills>Good Eye>5|84e|u8|0..10
+Skills>Good Eye>6|91e|u8|0..10
+Skills>Good Eye>7|9ee|u8|0..10
+Skills>Good Eye>8|abe|u8|0..10
+Skills>Whistling>1|50f|u8|0..10
+Skills>Whistling>2|5df|u8|0..10
+Skills>Whistling>3|6af|u8|0..10
+Skills>Whistling>4|77f|u8|0..10
+Skills>Whistling>5|84f|u8|0..10
+Skills>Whistling>6|91f|u8|0..10
+Skills>Whistling>7|9ef|u8|0..10
+Skills>Whistling>8|abf|u8|0..10
+Skills>Animal Trainer>1|510|u8|0..10
+Skills>Animal Trainer>2|5e0|u8|0..10
+Skills>Animal Trainer>3|6b0|u8|0..10
+Skills>Animal Trainer>4|780|u8|0..10
+Skills>Animal Trainer>5|850|u8|0..10
+Skills>Animal Trainer>6|920|u8|0..10
+Skills>Animal Trainer>7|9f0|u8|0..10
+Skills>Animal Trainer>8|ac0|u8|0..10
+Skills>Metal Casing>1|511|u8|0..10
+Skills>Metal Casing>2|5e1|u8|0..10
+Skills>Metal Casing>3|6b1|u8|0..10
+Skills>Metal Casing>4|781|u8|0..10
+Skills>Metal Casing>5|851|u8|0..10
+Skills>Metal Casing>6|921|u8|0..10
+Skills>Metal Casing>7|9f1|u8|0..10
+Skills>Metal Casing>8|ac1|u8|0..10
+Skills>Scientific Ability>1|512|u8|0..10
+Skills>Scientific Ability>2|5e2|u8|0..10
+Skills>Scientific Ability>3|6b2|u8|0..10
+Skills>Scientific Ability>4|782|u8|0..10
+Skills>Scientific Ability>5|852|u8|0..10
+Skills>Scientific Ability>6|922|u8|0..10
+Skills>Scientific Ability>7|9f2|u8|0..10
+Skills>Scientific Ability>8|ac2|u8|0..10
+Skills>Fairyology>1|513|u8|0..10
+Skills>Fairyology>2|5e3|u8|0..10
+Skills>Fairyology>3|6b3|u8|0..10
+Skills>Fairyology>4|783|u8|0..10
+Skills>Fairyology>5|853|u8|0..10
+Skills>Fairyology>6|923|u8|0..10
+Skills>Fairyology>7|9f3|u8|0..10
+Skills>Fairyology>8|ac3|u8|0..10
+Skills>Radar>1|514|u8|0..10
+Skills>Radar>2|5e4|u8|0..10
+Skills>Radar>3|6b4|u8|0..10
+Skills>Radar>4|784|u8|0..10
+Skills>Radar>5|854|u8|0..10
+Skills>Radar>6|924|u8|0..10
+Skills>Radar>7|9f4|u8|0..10
+Skills>Radar>8|ac4|u8|0..10
+Skills>Piety>1|515|u8|0..10
+Skills>Piety>2|5e5|u8|0..10
+Skills>Piety>3|6b5|u8|0..10
+Skills>Piety>4|785|u8|0..10
+Skills>Piety>5|855|u8|0..10
+Skills>Piety>6|925|u8|0..10
+Skills>Piety>7|9f5|u8|0..10
+Skills>Piety>8|ac5|u8|0..10
+Skills>Playfulness>1|516|u8|0..10
+Skills>Playfulness>2|5e6|u8|0..10
+Skills>Playfulness>3|6b6|u8|0..10
+Skills>Playfulness>4|786|u8|0..10
+Skills>Playfulness>5|856|u8|0..10
+Skills>Playfulness>6|926|u8|0..10
+Skills>Playfulness>7|9f6|u8|0..10
+Skills>Playfulness>8|ac6|u8|0..10
+Skills>Functionality>1|517|u8|0..10
+Skills>Functionality>2|5e7|u8|0..10
+Skills>Functionality>3|6b7|u8|0..10
+Skills>Functionality>4|787|u8|0..10
+Skills>Functionality>5|857|u8|0..10
+Skills>Functionality>6|927|u8|0..10
+Skills>Functionality>7|9f7|u8|0..10
+Skills>Functionality>8|ac7|u8|0..10
+Skills>Courage>1|518|u8|0..10
+Skills>Courage>2|5e8|u8|0..10
+Skills>Courage>3|6b8|u8|0..10
+Skills>Courage>4|788|u8|0..10
+Skills>Courage>5|858|u8|0..10
+Skills>Courage>6|928|u8|0..10
+Skills>Courage>7|9f8|u8|0..10
+Skills>Courage>8|ac8|u8|0..10
+Skills>Poker Face>1|519|u8|0..10
+Skills>Poker Face>2|5e9|u8|0..10
+Skills>Poker Face>3|6b9|u8|0..10
+Skills>Poker Face>4|789|u8|0..10
+Skills>Poker Face>5|859|u8|0..10
+Skills>Poker Face>6|929|u8|0..10
+Skills>Poker Face>7|9f9|u8|0..10
+Skills>Poker Face>8|ac9|u8|0..10
+Skills>Copying>1|51a|u8|0..10
+Skills>Copying>2|5ea|u8|0..10
+Skills>Copying>3|6ba|u8|0..10
+Skills>Copying>4|78a|u8|0..10
+Skills>Copying>5|85a|u8|0..10
+Skills>Copying>6|92a|u8|0..10
+Skills>Copying>7|9fa|u8|0..10
+Skills>Copying>8|aca|u8|0..10
+Skills>Mech Knowledge>1|51b|u8|0..10
+Skills>Mech Knowledge>2|5eb|u8|0..10
+Skills>Mech Knowledge>3|6bb|u8|0..10
+Skills>Mech Knowledge>4|78b|u8|0..10
+Skills>Mech Knowledge>5|85b|u8|0..10
+Skills>Mech Knowledge>6|92b|u8|0..10
+Skills>Mech Knowledge>7|9fb|u8|0..10
+Skills>Mech Knowledge>8|acb|u8|0..10
+Skills>Mech Operation>1|51c|u8|0..10
+Skills>Mech Operation>2|5ec|u8|0..10
+Skills>Mech Operation>3|6bc|u8|0..10
+Skills>Mech Operation>4|78c|u8|0..10
+Skills>Mech Operation>5|85c|u8|0..10
+Skills>Mech Operation>6|92c|u8|0..10
+Skills>Mech Operation>7|9fc|u8|0..10
+Skills>Mech Operation>8|acc|u8|0..10
+Skills>Below the Belt>1|51d|u8|0..10
+Skills>Below the Belt>2|5ed|u8|0..10
+Skills>Below the Belt>3|6bd|u8|0..10
+Skills>Below the Belt>4|78d|u8|0..10
+Skills>Below the Belt>5|85d|u8|0..10
+Skills>Below the Belt>6|92d|u8|0..10
+Skills>Below the Belt>7|9fd|u8|0..10
+Skills>Below the Belt>8|acd|u8|0..10
+Skills>Strong Blow>1|51e|u8|0..10
+Skills>Strong Blow>2|5ee|u8|0..10
+Skills>Strong Blow>3|6be|u8|0..10
+Skills>Strong Blow>4|78e|u8|0..10
+Skills>Strong Blow>5|85e|u8|0..10
+Skills>Strong Blow>6|92e|u8|0..10
+Skills>Strong Blow>7|9fe|u8|0..10
+Skills>Strong Blow>8|ace|u8|0..10
+Skills>Flip>1|51f|u8|0..10
+Skills>Flip>2|5ef|u8|0..10
+Skills>Flip>3|6bf|u8|0..10
+Skills>Flip>4|78f|u8|0..10
+Skills>Flip>5|85f|u8|0..10
+Skills>Flip>6|92f|u8|0..10
+Skills>Flip>7|9ff|u8|0..10
+Skills>Flip>8|acf|u8|0..10
+Skills>Counterattack>1|520|u8|0..10
+Skills>Counterattack>2|5f0|u8|0..10
+Skills>Counterattack>3|6c0|u8|0..10
+Skills>Counterattack>4|790|u8|0..10
+Skills>Counterattack>5|860|u8|0..10
+Skills>Counterattack>6|930|u8|0..10
+Skills>Counterattack>7|a00|u8|0..10
+Skills>Counterattack>8|ad0|u8|0..10
+Skills>Feint>1|521|u8|0..10
+Skills>Feint>2|5f1|u8|0..10
+Skills>Feint>3|6c1|u8|0..10
+Skills>Feint>4|791|u8|0..10
+Skills>Feint>5|861|u8|0..10
+Skills>Feint>6|931|u8|0..10
+Skills>Feint>7|a01|u8|0..10
+Skills>Feint>8|ad1|u8|0..10
+Skills>Mental Training>1|522|u8|0..10
+Skills>Mental Training>2|5f2|u8|0..10
+Skills>Mental Training>3|6c2|u8|0..10
+Skills>Mental Training>4|792|u8|0..10
+Skills>Mental Training>5|862|u8|0..10
+Skills>Mental Training>6|932|u8|0..10
+Skills>Mental Training>7|a02|u8|0..10
+Skills>Mental Training>8|ad2|u8|0..10
+Skills>Motormouth>1|523|u8|0..10
+Skills>Motormouth>2|5f3|u8|0..10
+Skills>Motormouth>3|6c3|u8|0..10
+Skills>Motormouth>4|793|u8|0..10
+Skills>Motormouth>5|863|u8|0..10
+Skills>Motormouth>6|933|u8|0..10
+Skills>Motormouth>7|a03|u8|0..10
+Skills>Motormouth>8|ad3|u8|0..10
+Skills>Body Control>1|524|u8|0..10
+Skills>Body Control>2|5f4|u8|0..10
+Skills>Body Control>3|6c4|u8|0..10
+Skills>Body Control>4|794|u8|0..10
+Skills>Body Control>5|864|u8|0..10
+Skills>Body Control>6|934|u8|0..10
+Skills>Body Control>7|a04|u8|0..10
+Skills>Body Control>8|ad4|u8|0..10
+Skills>Spirit Force>1|525|u8|0..10
+Skills>Spirit Force>2|5f5|u8|0..10
+Skills>Spirit Force>3|6c5|u8|0..10
+Skills>Spirit Force>4|795|u8|0..10
+Skills>Spirit Force>5|865|u8|0..10
+Skills>Spirit Force>6|935|u8|0..10
+Skills>Spirit Force>7|a05|u8|0..10
+Skills>Spirit Force>8|ad5|u8|0..10
+Skills>Parry>1|526|u8|0..10
+Skills>Parry>2|5f6|u8|0..10
+Skills>Parry>3|6c6|u8|0..10
+Skills>Parry>4|796|u8|0..10
+Skills>Parry>5|866|u8|0..10
+Skills>Parry>6|936|u8|0..10
+Skills>Parry>7|a06|u8|0..10
+Skills>Parry>8|ad6|u8|0..10
+Skills>Cancel>1|527|u8|0..10
+Skills>Cancel>2|5f7|u8|0..10
+Skills>Cancel>3|6c7|u8|0..10
+Skills>Cancel>4|797|u8|0..10
+Skills>Cancel>5|867|u8|0..10
+Skills>Cancel>6|937|u8|0..10
+Skills>Cancel>7|a07|u8|0..10
+Skills>Cancel>8|ad7|u8|0..10
+Skills>Gale>1|528|u8|0..10
+Skills>Gale>2|5f8|u8|0..10
+Skills>Gale>3|6c8|u8|0..10
+Skills>Gale>4|798|u8|0..10
+Skills>Gale>5|868|u8|0..10
+Skills>Gale>6|938|u8|0..10
+Skills>Gale>7|a08|u8|0..10
+Skills>Gale>8|ad8|u8|0..10
+Skills>Provocation>1|529|u8|0..10
+Skills>Provocation>2|5f9|u8|0..10
+Skills>Provocation>3|6c9|u8|0..10
+Skills>Provocation>4|799|u8|0..10
+Skills>Provocation>5|869|u8|0..10
+Skills>Provocation>6|939|u8|0..10
+Skills>Provocation>7|a09|u8|0..10
+Skills>Provocation>8|ad9|u8|0..10
+Skills>Float>1|52a|u8|0..10
+Skills>Float>2|5fa|u8|0..10
+Skills>Float>3|6ca|u8|0..10
+Skills>Float>4|79a|u8|0..10
+Skills>Float>5|86a|u8|0..10
+Skills>Float>6|93a|u8|0..10
+Skills>Float>7|a0a|u8|0..10
+Skills>Float>8|ada|u8|0..10

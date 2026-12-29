@@ -1,0 +1,29 @@
+name = "Okami (PlayStation 2)"
+tab = "Amaterasu"
+accent = [200, 60, 60]
+kind = "Okami (PlayStation 2) save"
+markers = ["/General/Yen"]
+subtitle = '''Close the emulator first.'''
+
+[[sections]]
+title = "General"
+rows = [
+    ["Yen", "/General/Yen"],
+    ["Praise", "/General/Praise"],
+    ["Health", "/General/Health"],
+    ["Max health", "/General/Max health"],
+    ["Food", "/General/Food"],
+    ["Max food", "/General/Max food"],
+    ["Ink", "/General/Ink"],
+    ["Max ink", "/General/Max ink"],
+]
+
+[[tables]]
+title = "Supplies"
+path = "/Supplies"
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Treasures"
+path = "/Treasures"
+cols = [["Quantity", ""]]

@@ -1,0 +1,47 @@
+name = "Wild Arms 4"
+tab = "Party"
+accent = [200, 140, 70]
+kind = "Wild Arms 4 save"
+markers = ["/Party/Gella"]
+subtitle = '''Close the emulator first.'''
+
+[[sections]]
+title = "Party"
+rows = [
+    ["Gella", "/Party/Gella"],
+]
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+cols = [["Level", "/Level"], ["Experience", "/Experience"], ["HP", "/HP"], ["Max HP", "/Max HP"], ["MP", "/MP"], ["Max MP", "/Max MP"], ["GC points", "/GC points"]]
+
+[[tables]]
+title = "Battle items"
+path = "/Battle items"
+cols = [["Item", "/Item"], ["Quantity", "/Quantity"]]
+
+[[tables]]
+title = "Weapons"
+path = "/Weapons"
+cols = [["Item", "/Item"], ["Quantity", "/Quantity"]]
+
+[[tables]]
+title = "Armor"
+path = "/Armor"
+cols = [["Item", "/Item"], ["Quantity", "/Quantity"]]
+
+[[tables]]
+title = "Badges"
+path = "/Badges"
+cols = [["Item", "/Item"], ["Quantity", "/Quantity"]]
+
+[[tables]]
+title = "Tools"
+path = "/Tools"
+cols = [["Item", "/Item"], ["Quantity", "/Quantity"]]
+
+[[tables]]
+title = "Books"
+path = "/Books"
+cols = [["Item", "/Item"], ["Quantity", "/Quantity"]]

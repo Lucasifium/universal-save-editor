@@ -76325,3 +76325,318 @@ Game screen: lifetime totals
 
 stats.dat (title id 010010200D09A000)
 = stats.dat (title id 010010200D09A000)
+
+ach.sav in the game's Local Store folder. The achievements you have, as ticks. Close the game first.
+= Oyunun Local Store klasöründeki ach.sav. Sahip olduğunuz başarımlar, işaret kutuları olarak. Önce oyunu kapatın.
+
+Bios
+= Biyografiler
+
+bios.sav in the game's Local Store folder. The bios you have, as ticks. Close the game first.
+= Oyunun Local Store klasöründeki bios.sav. Sahip olduğunuz biyografiler, işaret kutuları olarak. Önce oyunu kapatın.
+
+save<number>.pak.gz of the 2023 release. Health, ammo and everything carried. Close the game first.
+= 2023 sürümünün save<number>.pak.gz dosyası. Can, cephane ve taşınan her şey. Önce oyunu kapatın.
+
+Save.ini of the first Risk of Rain. The records kept across runs. Close the game first.
+= İlk Risk of Rain'in Save.ini dosyası. Oyunlar arasında saklanan rekorlar. Önce oyunu kapatın.
+
+Longest run
+= En uzun oyun
+
+slot<n>.data of the older Steam version. Stars, upgrades and the stars on each level. Close the game first.
+= Eski Steam sürümünün slot<n>.data dosyası. Yıldızlar, geliştirmeler ve her bölümdeki yıldızlar. Önce oyunu kapatın.
+
+Stars spent
+= Harcanan yıldız
+
+Rain of fire
+= Ateş yağmuru
+
+Game screen: the party's levels and stats, items and equipment, and the game's variables and switches
+= Oyun ekranı: ekibin seviyeleri ve istatistikleri, eşyalar ve ekipman, oyunun değişkenleri ve anahtarları
+
+Game screen: health, ammo, weapons and everything carried
+= Oyun ekranı: can, cephane, silahlar ve taşınan her şey
+
+Game screen: the records kept across runs
+= Oyun ekranı: oyunlar arasında saklanan rekorlar
+
+Game screen: the achievements and bios you have, as ticks
+= Oyun ekranı: sahip olduğunuz başarımlar ve biyografiler, işaret kutuları olarak
+
+Gilded falcons
+= Yaldızlı şahinler
+
+Max magic
+= Maks. büyü
+
+Lens
+= Mercekler
+
+Bullets fired
+= Atılan mermiler
+
+Black Ops
+= Black Ops
+
+Burnout points
+= Burnout puanları
+
+Crash damage
+= Kaza hasarı
+
+Race events
+= Yarış etkinlikleri
+
+Crash events
+= Kaza etkinlikleri
+
+Playing time (seconds)
+= Oyun süresi (saniye)
+
+World Tour
+= World Tour
+
+Dominator points
+= Dominator puanları
+
+Highest combo
+= En yüksek kombo
+
+Intelligence bonus
+= Zekâ bonusu
+
+Accuracy bonus
+= İsabet bonusu
+
+Evasion bonus
+= Kaçınma bonusu
+
+GC points
+= GC puanları
+
+Ether attack
+= Eter saldırısı
+
+Ether points
+= Eter puanları
+
+A.G.W.S. weapons
+= A.G.W.S. silahları
+
+A.G.W.S. ammo
+= A.G.W.S. mühimmatı
+
+A.G.W.S. accessories
+= A.G.W.S. aksesuarları
+
+E.S. accessories
+= E.S. aksesuarları
+
+Class points
+= Sınıf puanları
+
+Ethers
+= Eterler
+
+chaos
+= chaos
+
+KOS-MOS
+= KOS-MOS
+
+Shion
+= Shion
+
+Ziggy
+= Ziggy
+
+MOMO
+= MOMO
+
+Jr.
+= Jr.
+
+Break limit
+= Break sınırı
+
+Max ink
+= Maks. mürekkep
+
+In the shop
+= Mağazada
+
+Level 1 max
+= Seviye 1 maks.
+
+Level 2 max
+= Seviye 2 maks.
+
+Level 3 max
+= Seviye 3 maks.
+
+Level 4 max
+= Seviye 4 maks.
+
+Fol
+= Fol
+
+I-B
+= I-B
+
+I-A
+= I-A
+
+R
+= R
+
+Mixes
+= Karışımlar
+
+Two-player games
+= İki kişilik oyunlar
+
+Minigames
+= Mini oyunlar
+
+Microgames
+= Mikro oyunlar
+
+Prize money won
+= Kazanılan para ödülü
+
+Bonus cars
+= Bonus arabalar
+
+Score 1
+= Skor 1
+
+Score 2
+= Skor 2
+
+Score 3
+= Skor 3
+
+Game screen: money, every character's level and stats, spells, weapon levels
+= Oyun ekranı: para, her karakterin seviyesi ve özellikleri, büyüler, silah seviyeleri
+
+Game screen: money, life and magic, gear
+= Oyun ekranı: para, can ve büyü, ekipman
+
+Game screen: money, every character's level and stats
+= Oyun ekranı: para, her karakterin seviyesi ve özellikleri
+
+Game screen: unlocked missions, kills and headshots
+= Oyun ekranı: açılmış görevler, öldürmeler ve kafa vuruşları
+
+Game screen: points, medals and races with each car
+= Oyun ekranı: puanlar, madalyalar ve her arabayla yapılan yarışlar
+
+Game screen: points and medals
+= Oyun ekranı: puanlar ve madalyalar
+
+Game screen: money, every character's level and stats, gear, items
+= Oyun ekranı: para, her karakterin seviyesi ve özellikleri, ekipman, eşyalar
+
+Game screen: money, every character's level and stats, skills, items
+= Oyun ekranı: para, her karakterin seviyesi ve özellikleri, yetenekler, eşyalar
+
+Game screen: money, health and items
+= Oyun ekranı: para, sağlık ve eşyalar
+
+Game screen: every officer's stats and weapon experience
+= Oyun ekranı: her subayın özellikleri ve silah deneyimi
+
+Game screen: money, aircraft and special weapons
+= Oyun ekranı: para, uçaklar ve özel silahlar
+
+Game screen: money, weapons and items
+= Oyun ekranı: para, silahlar ve eşyalar
+
+Game screen: characters and arenas
+= Oyun ekranı: karakterler ve arenalar
+
+Game screen: money, every character's level and stats, skills
+= Oyun ekranı: para, her karakterin seviyesi ve özellikleri, yetenekler
+
+Game screen: unlocked stages, microgames and minigames, high scores
+= Oyun ekranı: açılmış bölümler, mikro oyunlar ve mini oyunlar, en yüksek skorlar
+
+Game screen: credits, the medal of every license test and the cars in the garage
+= Oyun ekranı: krediler, her lisans testinin madalyası ve garajdaki arabalar
+
+Game screen: money, every unit's level and stats, weapon ranks, equipment, the convoy
+= Oyun ekranı: para, her birimin seviyesi ve özellikleri, silah rütbeleri, ekipman, konvoy
+
+Game screen: HP, Zenny, subchips and how many of each Battle Chip you have
+= Oyun ekranı: HP, zenny, alt çipler ve her Battle Chip’in sayısı
+
+Game screen: HP, Zenny, Bug Frags, subchips and how many of each Battle Chip you have
+= Oyun ekranı: HP, zenny, bug parçaları, alt çipler ve her Battle Chip’in sayısı
+
+Subchips
+= Alt çipler
+
+Battle Chips
+= Battle Chip’ler
+
+Regular Memory
+= Düzenli bellek
+
+Fight money
+= Dövüş parası
+
+Master Mode
+= Usta modu
+
+Playing time: hours
+= Oynama süresi: saat
+
+Playing time: minutes
+= Oynama süresi: dakika
+
+Playing time: seconds
+= Oynama süresi: saniye
+
+Game screen: money, the level, HP and chakra of the Master Mode team
+= Oyun ekranı: para, Usta modu ekibinin seviyesi, HP ve çakrası
+
+Game screen: points, films, healing items and which files you have found
+= Oyun ekranı: puanlar, filmler, iyileştirme eşyaları ve bulduğun dosyalar
+
+Game screen: fight money
+= Oyun ekranı: dövüş parası
+
+Game screen: healing items and ammo
+= Oyun ekranı: iyileştirme eşyaları ve mühimmat
+
+Socks to trade in
+= Takas edilecek çoraplar
+
+Socks found
+= Bulunan çoraplar
+
+Game screen: shiny objects, golden spatulas, socks and maximum health
+= Oyun ekranı: parlak nesneler, altın spatulalar, çoraplar ve azami can
+
+Game screen: lives, coins and items
+= Oyun ekranı: canlar, jetonlar ve eşyalar
+
+Game screen: money, every unit's level and stats
+= Oyun ekranı: para, her birimin seviyesi ve özellikleri
+
+Koins
+= Koins
+
+Konquest
+= Konquest
+
+Game screen: koins, Konquest missions done, wins and losses
+= Oyun ekranı: Koins, tamamlanan Konquest görevleri, galibiyetler ve mağlubiyetler
+
+Chakra
+= Çakra
+
+Max chakra
+= Maks. çakra

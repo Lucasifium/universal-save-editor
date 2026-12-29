@@ -1,0 +1,40 @@
+Party>Gella|7ac|u32|0..99999999
+%Characters|824|ec|Jude,Yulie,Arnaud,Raquel,Kresnik
+Level|16|u16|1..100
+Experience|0|u32|0..99999999
+HP|4|u32|0..9999
+Max HP|8|u32|1..9999
+MP|c|u32|0..999
+Max MP|10|u32|0..999
+GC points|1a|u16|0..999
+%
+@battle|0=Heal Berry|1=Potion Berry|2=Mega Berry|3=Holy Berry|4=Revive Fruit|5=Full Revive|6=Antidote|7=Medicine|8=Toy Hammer|9=Peppy Acorn|10=Breath Mint|11=Pinwheel|12=Pygmalion|13=Panax Ginseng|14=Cordycepts|15=Vibhuti|16=Great Apple|17=Ambrosia|18=Lucky Card|19=Gella Card|20=Break|21=Hi-Break|22=Mega-Break|23=Vortex|24=Hi-Vortex|25=Mega-Vortex|26=Fire|27=Hi-Fire|28=Mega-Fire|29=Freeze|30=Hi-Freeze|31=Mega-Freeze|32=Devastate|33=Hi-Devastate|34=Mega-Devastate|35=Smart Bomb 25|36=Smart Bomb 50|37=Smart Bomb 75|38=Unholy Berry|39=Potent Myoga|40=Bad Virus|41=Trasque Tusk|42=Classic Lit|43=Cat's Sigh|44=Panic Drum|45=Basilisk Eye|46=Rainbow Egg|47=Hope Diamond|48=Straw Doll|50=Exploder|51=Imprisoner|52=Raid Canceller|53=Teleporter|54=Money Pit|55=Randomizer|56=Phantasm Heart
+%Battle items>Slot|ebc|4|128|2
+Item|0|u16|@battle
+Quantity|2|u16|0..99
+%
+@weapon|0=Empty|120=Normal Feather|121=Iron Stinger|122=Steel Stinger|123=Assault Stinger|124=Savage Stinger|125=Stagger Stinger|126=Lilian|127=Steel Edge|128=Fine Edge|129=Silver Edge|130=Titanium Edge|131=Mithral Edge|132=Aphelion Edge|133=Light Knife|134=Acute Knife|135=Knifetooth|136=Burst Knife|137=Atomos Knife|138=Shooting Star|139=Sorcery Dirk|140=Grimoire Dirk|141=Paracelsus Dirk|142=Deadly Stinger|143=Monster Basher|144=Ge Ramtos|145=Euphrosyne|146=Thaleia|147=Aglaia|148=Gullwing|157=XERD_003SS|158=XERD_001HS|159=Wide Sword|160=Basic Circle|161=Antler Circle|162=Battle Circle|163=Power Circle|164=Duel Circle|165=War Circle|166=Titan Circle|167=Horned Disc|168=Elven Disc|169=Elder Disc|170=Amber Disc|171=Sorceress Disc|172=Rosetta Disc|173=Black Hoop|174=Wing Hoop|175=Sky Hoop|176=Storm Hoop|177=Tornado Hoop|178=Templest Hoop|179=Magic Circle|180=Seraphic Circle|181=Angel's Halo|182=Punishing Round|183=Big Band Round|184=Dark Nebula|185=Meteor Hoop|186=Moon Hoop|187=Gaia Hoop|188=Paladienne's Heart|201=Smasher|202=Power Bringer|203=Fine Slayer|204=Slayheim Sword|205=Heavy Crusher|206=Great Sword|207=Durandal|208=Doom Bringer|209=Broad Sword|210=Knight Fencer|211=Soul Taker|212=Buster Strike|213=Carnage Sword|214=Des Gral|215=Juggernaut|216=Nothung|217=Rapier|218=Crescent Blade|219=Shamshir|220=Downbridge|221=Verdun|222=Talwarl|223=Gunnlaud|224=Dragvandil|225=Megaton Scepter|226=Judgment Scepter|227=Yggdrasil|228=Chrome Blade|229=Black Fenrir|230=Princess Saber|231=Nightmare|232=Fang Nail|233=Avenger|234=Nemain Brand|235=Macha Brand|236=Morrigan Brand|237=Lombardia|238=Fafnir|239=Equites
+%Weapons>Slot|10bc|4|128|2
+Item|0|u16|@weapon
+Quantity|2|u16|0..99
+%
+@guard|0=Empty|240=Normal Guard|241=Adventure Guard|242=Hard Guard|243=Titanium Guard|244=Chain Guard|245=Metal Guard|246=Cross Guard|247=Bounty Guard|248=Red Guard|249=Traveler's Guard|250=Brass Guard|251=Silver Guard|252=Fine Guard|253=Elder Guard|254=Mithral Guard|255=Spirit Guard|256=Virtuous Guard|257=Chtonia Guard|258=Aeria Guard|259=Ignia Guard|260=Nine Lives|280=Mesh Garb|281=Leather Garb|282=Scale Garb|283=Fine Garb|284=Desert Garb|285=Safety Garb|286=Phantom Garb|287=Master Garb|288=Dominion Garb|289=Cotton Garb|290=Silk Garb|291=Shell Garb|292=Star Garb|293=Bishop Garb|294=Wizard Garb|295=Shadow Garb|296=Merlin's Garb|297=Baron Garb|298=Marcus Garb|299=Duke Garb|300=Labyrinthos|320=Breeze Ring|321=Bronze Ring|322=Feather Ring|323=Silver Ring|324=Blessed Ring|325=Gold Ring|326=Protect Ring|327=Platinum Ring|328=Saint Ring|329=Lovely Ring|330=Witch Ring|331=Moon Ring|332=Mist Ring|333=Prism Ring|334=Mirage Ring|335=Princess Ring|336=Queen Ring|337=Amethyst Ring|338=Emerald Ring|339=Sapphire Ring|340=Haute Couture|360=First Wall|361=Tourist Wall|362=Army Wall|363=Plate Wall|364=Wild Wall|365=Steel Wall|366=Power Wall|367=Brave Wall|368=Ferdinand|369=Jewel Wall|370=Star Wall|371=Moon Wall|372=Silver Wall|373=Rune Wall|374=Sun Wall|375=Ancient Wall|376=Solomon's Wall|377=Einsamer Wolf|378=Seriy Volk|379=Lone Wolf|380=Cromwell|398=Ankh Cross|399=Alpha Omega
+%Armor>Slot|12bc|4|128|2
+Item|0|u16|@guard
+Quantity|2|u16|0..99
+%
+@badge|0=Empty|400=Sheriff Star|401=Frog Badge|402=Memo Pen|403=Hazel Sprig|404=Moonstone|405=Heart Leaf|406=Fish Badge|407=Alarm Clock|408=Clear Chime|409=Holy Ankh|410=Holy Grail|411=Chick Badge|412=Geo Amulet|413=Muse Amulet|414=Frey Amulet|415=Wing Amulet|416=Refrigerator|417=Gold Sun|418=Silver Sun|419=Bronze Sun|420=Gold Moon|421=Silver Moon|422=Bronze Moon|423=Gunstar Sign|424=Punching Glove|425=Arctic Blade|426=Comet Mark|427=Berserker Badge|428=Cat's Paw|429=Tiny Flower|430=Full Carrot|431=Speed Skates|432=Laurel Crown|433=Red Pepper|434=Hourglass|435=Magic Pot|436=Elder Record|437=Ryan's Shield|438=Ebony Shadow|439=Prism Staff|440=King's Crown|441=Castle Wall|442=Goat Doll|443=Item Scope|444=Lucky Bird|445=Pocketbook|446=Growth Egg|447=Hen Badge|448=Monopoly Gourd|449=Fast Gunman|450=Bad Omen|451=Dog Leash|452=Fighter Badge|453=Knight Badge|454=Witch Badge|455=Priest Badge|456=Ninja Badge|457=Thief Badge|458=Rabbit Badge|459=Convert Badge
+%Badges>Slot|14bc|4|128|2
+Item|0|u16|@badge
+Quantity|2|u16|0..99
+%
+@field|0=Empty|470=Exodus Orb|471=Nectar|473=LVL Apple|474=ATK Apple|475=DEF Apple|476=MAG Apple|477=RES Apple|478=HIT Apple|479=EVA Apple|480=RFX Apple|491=Alter Parts|492=Dragon Fossil|493=Duplicator|494=Extra Challenge|495=Dectector|496=Black Pass|497=Key Ring|498=ID Card|499=Holy Root|500=Sapphire Scale|501=Sacred Shroud|502=Obsidian Spear|503=Crystal Tear|504=Holly Crown|511=Familiar Tale 1|512=Familiar Tale 2|513=Familiar Tale 3|514=Kindred Souls
+%Tools>Slot|cbc|4|128|2
+Item|0|u16|@field
+Quantity|2|u16|0..99
+%
+@book|0=Empty|70=Travel Guide 1|71=Travel Guide 2|72=Travel Guide 3|73=Travel Guide 4|74=Travel Guide 5|75=Travel Guide 6|76=Travel Guide 7|77=Travel Guide 8|78=Travel Guide 9|79=Travel Guide 10|80=Travel Guide 11|81=Travel Guide 12|82=Travel Guide 13|83=Travel Guide 14|84=Travel Guide 15|85=Travel Guide 16|86=Travel Guide 17|87=Travel Guide 18|88=Travel Guide 19|89=Travel Guide 20|90=Travel Guide 21|91=Travel Guide 22|92=Travel Guide 23
+%Books>Slot|16bc|4|128|2
+Item|0|u16|@book
+Quantity|2|u16|0..99
+%

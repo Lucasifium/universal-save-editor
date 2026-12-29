@@ -1,0 +1,16 @@
+name = "Dynasty Warriors 4"
+tab = "Officers"
+accent = [170, 60, 50]
+kind = "Dynasty Warriors 4 save"
+markers = []
+subtitle = '''Close the emulator first.'''
+
+[[tables]]
+title = "Officers"
+path = "/Officers"
+cols = [["Life", "/Life"], ["Musou", "/Musou"], ["Attack", "/Attack"], ["Defense", "/Defense"], ["Points", "/Points"]]
+
+[[tables]]
+title = "Weapons"
+path = "/Weapons"
+cols = [["Experience", "/Experience"]]

@@ -1,0 +1,366 @@
+I	1	Iron sword
+I	2	Slim sword
+I	3	Steel sword
+I	4	Silver sword
+I	5	Iron blade
+I	6	Steel blade
+I	7	Silver blade
+I	8	Poison sword
+I	9	Rapier
+I	11	Brave sword
+I	12	Shamshir
+I	13	Killing Edge
+I	14	Armorslayer
+I	15	Wyrmslayer
+I	16	Light Brand
+I	17	Runesword
+I	18	Lancereaver
+I	19	Zanbato
+I	20	Iron lance
+I	21	Slim lance
+I	22	Steel lance
+I	23	Silver lance
+I	24	Toxin lance
+I	25	Brave lance
+I	26	Killer lance
+I	27	Horseslayer
+I	28	Javelin
+I	29	Spear
+I	30	Axereaver
+I	31	Iron axe
+I	32	Steel axe
+I	33	Silver axe
+I	34	Poison axe
+I	35	Brave axe
+I	36	Killer axe
+I	37	Halberd
+I	38	Hammer
+I	39	Devil axe
+I	40	Hand axe
+I	41	Tomahawk
+I	42	Swordreaver
+I	43	Swordslayer
+I	44	Hatchet
+I	45	Iron bow
+I	46	Steel bow
+I	47	Silver bow
+I	48	Poison bow
+I	49	Killer bow
+I	50	Brave bow
+I	51	Short bow
+I	52	Longbow
+I	56	Fire
+I	57	Thunder
+I	58	Elfire
+I	59	Bolting
+I	60	Fimbulvetr
+I	62	Excalibur
+I	63	Lightning
+I	64	Shine
+I	65	Divine
+I	66	Purge
+I	67	Aura
+I	69	Flux
+I	70	Luna
+I	71	Nosferatu
+I	72	Eclipse
+I	73	Fenrir
+I	74	Gleipnir
+I	75	Heal
+I	76	Mend
+I	77	Recover
+I	78	Physic
+I	79	Fortify
+I	80	Restore
+I	81	Silence
+I	82	Sleep
+I	83	Berserk
+I	84	Warp
+I	85	Rescue
+I	86	Torch (staff)
+I	87	Hammerne
+I	88	Unlock
+I	89	Barrier
+I	90	Dragon axe
+I	91	Angelic robe
+I	92	Energy ring
+I	93	Secret book
+I	94	Speedwings
+I	95	Goddess icon
+I	96	Dragonshield
+I	97	Talisman
+I	98	Swiftsole
+I	99	Body ring
+I	100	Hero crest
+I	101	Knight crest
+I	102	Orion's bolt
+I	103	Elysian whip
+I	104	Guiding ring
+I	105	Chest key
+I	106	Door key
+I	107	Lockpick
+I	108	Vulnerary
+I	109	Elixir
+I	110	Pure water
+I	111	Antitoxin
+I	112	Torch
+I	113	Fili shield
+X	114	Member card
+X	115	Silver card
+I	116	White gem
+I	117	Blue gem
+I	118	Red gem
+X	119	Gold
+I	120	Reginleif
+I	121	Chest key (5 uses)
+I	124	Hoplon guard
+I	129	Shadowkiller
+I	130	Bright lance
+I	131	Fiendcleaver
+I	132	Beacon bow
+I	133	Sieglinde
+I	134	Battle axe
+I	135	Ivaldi
+I	136	Master seal
+I	137	Metis's tome
+I	140	Latona
+I	141	Dragonspear
+I	142	Vidofnir
+I	143	Naglfar
+I	145	Audhulma
+I	146	Siegmund
+I	147	Garm
+I	148	Nidhogg
+I	149	Heavy spear
+I	150	Short spear
+I	151	Ocean seal
+I	152	Moon bracelet
+I	153	Sun bracelet
+I	161	Wind sword
+X	165	Dance
+I	170	Dragonstone
+I	183	Juna fruit
+I	186	Black gem
+I	187	Gold gem
+K	1	Lord (Ephraim)
+K	2	Lord (Eirika)
+K	3	Great Lord (Ephraim)
+K	4	Great Lord (Eirika)
+K	5	Cavalier
+K	6	Cavalier (Female)
+K	7	Paladin
+K	8	Paladin (Female)
+K	9	Armor Knight
+K	10	Armor Knight (Female)
+K	11	General
+K	12	General (Female)
+K	13	Thief
+K	14	Manakete
+K	15	Mercenary
+K	16	Mercenary (Female)
+K	17	Hero
+K	18	Hero (Female)
+K	19	Myrmidon
+K	20	Myrmidon (Female)
+K	21	Swordmaster
+K	22	Swordmaster (Female)
+K	23	Assassin
+K	24	Assassin (Female)
+K	25	Archer
+K	26	Archer (Female)
+K	27	Sniper
+K	28	Sniper (Female)
+K	29	Ranger
+K	30	Ranger (Female)
+K	31	Wyvern Rider
+K	32	Wyvern Rider (Female)
+K	33	Wyvern Lord
+K	34	Wyvern Lord (Female)
+K	35	Wyvern Knight
+K	36	Wyvern Knight (Female)
+K	37	Mage
+K	38	Mage (Female)
+K	39	Sage
+K	40	Sage (Female)
+K	41	Mage Knight
+K	42	Mage Knight (Female)
+K	43	Bishop
+K	44	Bishop (Female)
+K	45	Shaman
+K	46	Shaman (Female)
+K	47	Druid
+K	48	Druid (Female)
+K	49	Summoner
+K	50	Summoner (Female)
+K	51	Rogue
+K	53	Great Knight
+K	54	Great Knight (Female)
+K	55	Recruit (2)
+K	56	Journeyman (3)
+K	57	Pupil (3)
+K	58	Recruit (3)
+K	59	Manakete
+K	60	Manakete
+K	61	Journeyman
+K	62	Pupil
+K	63	Fighter
+K	64	Warrior
+K	65	Brigand
+K	66	Pirate
+K	67	Berserker
+K	68	Monk
+K	69	Priest
+K	70	Bard
+K	71	Recruit
+K	72	Pegasus Knight
+K	73	Falcon Knight
+K	74	Cleric
+K	75	Troubadour
+K	76	Valkyrie
+K	77	Dancer
+K	78	Soldier
+K	79	Necromancer
+K	80	Fleet
+K	81	Phantom
+K	82	Revenant
+K	83	Entoumbed
+K	84	Bonewalker
+K	85	Bonewalker Bow
+K	86	Wight
+K	87	Wight Bow
+K	88	Bael
+K	89	Elder Bael
+K	90	Cyclops
+K	91	Mauthedoog
+K	92	Gwyllgi
+K	93	Tarvos
+K	94	Maelduin
+K	95	Mogall
+K	96	Arch Mogall
+K	97	Gorgon
+K	99	Gargoyle
+K	100	Deathgoyle
+K	101	Draco Zombie
+K	102	Demon King
+K	109	Civilian
+K	110	Civilian
+K	111	Civilian
+K	112	Civilian
+K	113	Civilian
+K	114	Civilian
+K	115	Peer
+K	116	Queen
+K	117	Prince
+K	118	Queen
+K	120	Necromancer
+K	121	Tent
+K	122	Pontifex
+K	123	Peer
+K	124	Cyclops
+K	125	Elder Bael
+K	126	Journeyman (2)
+K	127	Pupil (2)
+H	0	Prologue	Prologue
+H	1	Chapter 1	Chapter 1
+H	2	Chapter 2	Chapter 2
+H	3	Chapter 3	Chapter 3
+H	4	Chapter 4	Chapter 4
+H	5	Chapter 5x	Chapter 5x
+H	6	Chapter 5	Chapter 5
+H	7	Chapter 6	Chapter 6
+H	8	Chapter 7	Chapter 7
+H	9	Chapter 8	Chapter 8
+H	10	Chapter 9 (Eirika)	Chapter 9 (Eirika)
+H	11	Chapter 10 (Eirika)	Chapter 10 (Eirika)
+H	12	Chapter 12 (Eirika)	Chapter 12 (Eirika)
+H	13	Chapter 13 (Eirika)	Chapter 13 (Eirika)
+H	14	Chapter 14 (Eirika)	Chapter 14 (Eirika)
+H	15	Chapter 15 (Eirika)	Chapter 15 (Eirika)
+H	16	Chapter 16 (Eirika)	Chapter 16 (Eirika)
+H	17	Chapter 17 (Eirika)	Chapter 17 (Eirika)
+H	18	Chapter 18 (Eirika)	Chapter 18 (Eirika)
+H	19	Chapter 19 (Eirika)	Chapter 19 (Eirika)
+H	20	Chapter 20 (Eirika)	Chapter 20 (Eirika)
+H	21	Chapter 21 (Eirika)	Chapter 21 (Eirika)
+H	22	Chapter 21x (Eirika)	Chapter 21x (Eirika)
+H	23	Chapter 9 (Ephraim)	Chapter 9 (Ephraim)
+H	24	Chapter 10 (Ephraim)	Chapter 10 (Ephraim)
+H	25	Chapter 12 (Ephraim)	Chapter 12 (Ephraim)
+H	26	Chapter 13 (Ephraim)	Chapter 13 (Ephraim)
+H	27	Chapter 14 (Ephraim)	Chapter 14 (Ephraim)
+H	28	Chapter 15 (Ephraim)	Chapter 15 (Ephraim)
+H	29	Chapter 16 (Ephraim)	Chapter 16 (Ephraim)
+H	30	Chapter 17 (Ephraim)	Chapter 17 (Ephraim)
+H	31	Chapter 18 (Ephraim)	Chapter 18 (Ephraim)
+H	32	Chapter 19 (Ephraim)	Chapter 19 (Ephraim)
+H	33	Chapter 20 (Ephraim)	Chapter 20 (Ephraim)
+H	34	Chapter 21 (Ephraim)	Chapter 21 (Ephraim)
+H	35	Chapter 21x (Ephraim)	Chapter 21x (Ephraim)
+H	36	Tower of Valni 1	Tower of Valni 1
+H	37	Tower of Valni 2	Tower of Valni 2
+H	38	Tower of Valni 3	Tower of Valni 3
+H	39	Tower of Valni 4	Tower of Valni 4
+H	40	Tower of Valni 5	Tower of Valni 5
+H	41	Tower of Valni 6	Tower of Valni 6
+H	42	Tower of Valni 7	Tower of Valni 7
+H	43	Tower of Valni 8	Tower of Valni 8
+H	46	Lagdou Ruins 1	Lagdou Ruins 1
+H	47	Lagdou Ruins 2	Lagdou Ruins 2
+H	48	Lagdou Ruins 3	Lagdou Ruins 3
+H	49	Lagdou Ruins 4	Lagdou Ruins 4
+H	50	Lagdou Ruins 5	Lagdou Ruins 5
+H	51	Lagdou Ruins 6	Lagdou Ruins 6
+H	52	Lagdou Ruins 7	Lagdou Ruins 7
+H	53	Lagdou Ruins 8	Lagdou Ruins 8
+H	54	Lagdou Ruins 9	Lagdou Ruins 9
+H	55	Lagdou Ruins 10	Lagdou Ruins 10
+H	56	Castle Frelia	Castle Frelia
+H	57	Malkaen Coast	Malkaen Coast
+H	61	Chapter 11 (Eirika)	Chapter 11 (Eirika)
+H	62	Chapter 11 (Ephraim)	Chapter 11 (Ephraim)
+N	1	Eirika
+N	2	Seth
+N	3	Gilliam
+N	4	Franz
+N	5	Moulder
+N	6	Vanessa
+N	7	Ross
+N	8	Neimi
+N	9	Colm
+N	10	Garcia
+N	11	Innes
+N	12	Lute
+N	13	Natasha
+N	14	Cormag
+N	15	Ephraim
+N	16	Forde
+N	17	Kyle
+N	18	Amelia
+N	19	Artur
+N	20	Gerik
+N	21	Tethys
+N	22	Marisa
+N	23	Saleh
+N	24	Ewan
+N	25	L'Arachel
+N	26	Dozla
+N	28	Rennac
+N	29	Duessel
+N	30	Myrrh
+N	31	Knoll
+N	32	Joshua
+N	33	Syrene
+N	34	Tana
+N	35	Lyon
+N	36	Orson
+N	37	Glen
+N	38	Selena
+N	39	Valter
+N	40	Riev
+N	41	Caellach
+N	42	Fado
+N	43	Ismaire
+N	44	Hayden
+N	59	Phantom (Lyon)
+N	62	Phantom (Knoll)
+N	63	Phantom (Ewan)

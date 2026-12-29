@@ -76324,3 +76324,318 @@ Game screen: lifetime totals
 
 stats.dat (title id 010010200D09A000)
 = stats.dat (title id 010010200D09A000)
+
+ach.sav in the game's Local Store folder. The achievements you have, as ticks. Close the game first.
+= 游戏 Local Store 文件夹中的 ach.sav。以勾选框显示你已获得的成就。请先关闭游戏。
+
+Bios
+= 人物简介
+
+bios.sav in the game's Local Store folder. The bios you have, as ticks. Close the game first.
+= 游戏 Local Store 文件夹中的 bios.sav。以勾选框显示你已解锁的人物简介。请先关闭游戏。
+
+save<number>.pak.gz of the 2023 release. Health, ammo and everything carried. Close the game first.
+= 2023 年版的 save<number>.pak.gz。生命值、弹药和携带的所有物品。请先关闭游戏。
+
+Save.ini of the first Risk of Rain. The records kept across runs. Close the game first.
+= 初代 Risk of Rain 的 Save.ini。跨局保留的记录。请先关闭游戏。
+
+Longest run
+= 最长一局
+
+slot<n>.data of the older Steam version. Stars, upgrades and the stars on each level. Close the game first.
+= 旧版 Steam 版本的 slot<n>.data。星星、升级和每个关卡的星星。请先关闭游戏。
+
+Stars spent
+= 已花费的星星
+
+Rain of fire
+= 火雨
+
+Game screen: the party's levels and stats, items and equipment, and the game's variables and switches
+= 游戏界面：队伍的等级和属性、物品和装备，以及游戏的变量和开关
+
+Game screen: health, ammo, weapons and everything carried
+= 游戏界面：生命值、弹药、武器和携带的所有物品
+
+Game screen: the records kept across runs
+= 游戏界面：跨局保留的记录
+
+Game screen: the achievements and bios you have, as ticks
+= 游戏界面：以勾选框显示你的成就和人物简介
+
+Gilded falcons
+= 镀金猎鹰
+
+Max magic
+= 最大魔力
+
+Lens
+= 晶石
+
+Bullets fired
+= 发射子弹数
+
+Black Ops
+= Black Ops
+
+Burnout points
+= Burnout 点数
+
+Crash damage
+= 撞车损失
+
+Race events
+= 竞速赛事
+
+Crash events
+= 撞车赛事
+
+Playing time (seconds)
+= 游戏时间（秒）
+
+World Tour
+= World Tour
+
+Dominator points
+= Dominator 点数
+
+Highest combo
+= 最高连击
+
+Intelligence bonus
+= 智力加成
+
+Accuracy bonus
+= 命中加成
+
+Evasion bonus
+= 闪避加成
+
+GC points
+= GC 点数
+
+Ether attack
+= 以太攻击
+
+Ether points
+= 以太点数
+
+A.G.W.S. weapons
+= A.G.W.S. 武器
+
+A.G.W.S. ammo
+= A.G.W.S. 弹药
+
+A.G.W.S. accessories
+= A.G.W.S. 饰品
+
+E.S. accessories
+= E.S. 饰品
+
+Class points
+= 职业点数
+
+Ethers
+= 以太技能
+
+chaos
+= chaos
+
+KOS-MOS
+= KOS-MOS
+
+Shion
+= Shion
+
+Ziggy
+= Ziggy
+
+MOMO
+= MOMO
+
+Jr.
+= Jr.
+
+Break limit
+= Break 上限
+
+Max ink
+= 最大墨量
+
+In the shop
+= 商店有售
+
+Level 1 max
+= 1 级上限
+
+Level 2 max
+= 2 级上限
+
+Level 3 max
+= 3 级上限
+
+Level 4 max
+= 4 级上限
+
+Fol
+= Fol
+
+I-B
+= I-B
+
+I-A
+= I-A
+
+R
+= R
+
+Mixes
+= 混合关卡
+
+Two-player games
+= 双人游戏
+
+Minigames
+= 小游戏
+
+Microgames
+= 微游戏
+
+Prize money won
+= 获得的奖金
+
+Bonus cars
+= 奖励车辆
+
+Score 1
+= 得分 1
+
+Score 2
+= 得分 2
+
+Score 3
+= 得分 3
+
+Game screen: money, every character's level and stats, spells, weapon levels
+= 游戏界面：金钱、每个角色的等级和属性、法术、武器等级
+
+Game screen: money, life and magic, gear
+= 游戏界面：金钱、生命和魔力、装备
+
+Game screen: money, every character's level and stats
+= 游戏界面：金钱、每个角色的等级和属性
+
+Game screen: unlocked missions, kills and headshots
+= 游戏界面：已解锁的任务、击杀数和爆头数
+
+Game screen: points, medals and races with each car
+= 游戏界面：点数、奖牌和每辆车的比赛次数
+
+Game screen: points and medals
+= 游戏界面：点数和奖牌
+
+Game screen: money, every character's level and stats, gear, items
+= 游戏界面：金钱、每个角色的等级和属性、装备、物品
+
+Game screen: money, every character's level and stats, skills, items
+= 游戏界面：金钱、每个角色的等级和属性、技能、物品
+
+Game screen: money, health and items
+= 游戏界面：金钱、生命值和物品
+
+Game screen: every officer's stats and weapon experience
+= 游戏界面：每名武将的属性和武器经验
+
+Game screen: money, aircraft and special weapons
+= 游戏界面：金钱、飞机和特殊武器
+
+Game screen: money, weapons and items
+= 游戏界面：金钱、武器和物品
+
+Game screen: characters and arenas
+= 游戏界面：角色和竞技场
+
+Game screen: money, every character's level and stats, skills
+= 游戏界面：金钱、每个角色的等级和属性、技能
+
+Game screen: unlocked stages, microgames and minigames, high scores
+= 游戏界面：已解锁的关卡、微游戏和小游戏、最高分
+
+Game screen: credits, the medal of every license test and the cars in the garage
+= 游戏界面：金钱、每项驾照测试的奖牌和车库里的汽车
+
+Game screen: money, every unit's level and stats, weapon ranks, equipment, the convoy
+= 游戏界面：金钱、每个单位的等级和属性、武器熟练度、装备、运输队
+
+Game screen: HP, Zenny, subchips and how many of each Battle Chip you have
+= 游戏界面：HP、金币、副芯片和每种战斗芯片的数量
+
+Game screen: HP, Zenny, Bug Frags, subchips and how many of each Battle Chip you have
+= 游戏界面：HP、金币、漏洞碎片、副芯片和每种战斗芯片的数量
+
+Subchips
+= 副芯片
+
+Battle Chips
+= 战斗芯片
+
+Regular Memory
+= 常规容量
+
+Fight money
+= 格斗奖金
+
+Master Mode
+= 大师模式
+
+Playing time: hours
+= 游戏时间：小时
+
+Playing time: minutes
+= 游戏时间：分钟
+
+Playing time: seconds
+= 游戏时间：秒
+
+Game screen: money, the level, HP and chakra of the Master Mode team
+= 游戏界面：金钱、大师模式队伍的等级、HP 和查克拉
+
+Game screen: points, films, healing items and which files you have found
+= 游戏界面：点数、胶卷、恢复道具和找到的文件
+
+Game screen: fight money
+= 游戏界面：格斗奖金
+
+Game screen: healing items and ammo
+= 游戏界面：恢复道具和弹药
+
+Socks to trade in
+= 可交换的袜子
+
+Socks found
+= 找到的袜子
+
+Game screen: shiny objects, golden spatulas, socks and maximum health
+= 游戏界面：闪亮物品、金锅铲、袜子和最大生命值
+
+Game screen: lives, coins and items
+= 游戏界面：生命数、金币和物品
+
+Game screen: money, every unit's level and stats
+= 游戏界面：金钱、每个单位的等级和属性
+
+Koins
+= Koins
+
+Konquest
+= Konquest
+
+Game screen: koins, Konquest missions done, wins and losses
+= 游戏界面：Koins、已完成的 Konquest 任务、胜负场次
+
+Chakra
+= 查克拉
+
+Max chakra
+= 最大查克拉

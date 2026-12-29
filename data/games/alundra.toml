@@ -1,0 +1,23 @@
+name = "Alundra"
+tab = "Adventure"
+accent = [180, 120, 60]
+kind = "Alundra save"
+markers = ["/General/Gilder"]
+subtitle = '''Close the emulator first.'''
+
+[[sections]]
+title = "General"
+rows = [
+    ["Gilder", "/General/Gilder"],
+    ["Gilded falcons", "/General/Gilded falcons"],
+    ["Life", "/General/Life"],
+    ["Max life", "/General/Max life"],
+    ["Magic", "/General/Magic"],
+    ["Max magic", "/General/Max magic"],
+    ["Herbs", "/General/Herbs"],
+]
+
+[[tables]]
+title = "Gear"
+path = "/Gear"
+cols = [["Owned", ""]]

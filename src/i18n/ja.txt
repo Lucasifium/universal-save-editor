@@ -76329,3 +76329,318 @@ Game screen: lifetime totals
 
 stats.dat (title id 010010200D09A000)
 = stats.dat (title id 010010200D09A000)
+
+ach.sav in the game's Local Store folder. The achievements you have, as ticks. Close the game first.
+= ゲームの Local Store フォルダーにある ach.sav。獲得した実績をチェックで表示します。先にゲームを終了してください。
+
+Bios
+= 人物紹介
+
+bios.sav in the game's Local Store folder. The bios you have, as ticks. Close the game first.
+= ゲームの Local Store フォルダーにある bios.sav。解放した人物紹介をチェックで表示します。先にゲームを終了してください。
+
+save<number>.pak.gz of the 2023 release. Health, ammo and everything carried. Close the game first.
+= 2023年版の save<number>.pak.gz。体力、弾薬、所持品すべて。先にゲームを終了してください。
+
+Save.ini of the first Risk of Rain. The records kept across runs. Close the game first.
+= 初代 Risk of Rain の Save.ini。プレイをまたいで残る記録です。先にゲームを終了してください。
+
+Longest run
+= 最長プレイ時間
+
+slot<n>.data of the older Steam version. Stars, upgrades and the stars on each level. Close the game first.
+= 旧 Steam 版の slot<n>.data。星、アップグレード、各ステージの星。先にゲームを終了してください。
+
+Stars spent
+= 使用した星
+
+Rain of fire
+= 炎の雨
+
+Game screen: the party's levels and stats, items and equipment, and the game's variables and switches
+= ゲーム画面：パーティーのレベルと能力値、アイテムと装備、ゲームの変数とスイッチ
+
+Game screen: health, ammo, weapons and everything carried
+= ゲーム画面：体力、弾薬、武器、所持品すべて
+
+Game screen: the records kept across runs
+= ゲーム画面：プレイをまたいで残る記録
+
+Game screen: the achievements and bios you have, as ticks
+= ゲーム画面：獲得した実績と人物紹介をチェックで表示
+
+Gilded falcons
+= 金のハヤブサ
+
+Max magic
+= 最大魔力
+
+Lens
+= レンズ
+
+Bullets fired
+= 発射した弾数
+
+Black Ops
+= Black Ops
+
+Burnout points
+= バーンアウトポイント
+
+Crash damage
+= クラッシュ被害額
+
+Race events
+= レースイベント
+
+Crash events
+= クラッシュイベント
+
+Playing time (seconds)
+= プレイ時間（秒）
+
+World Tour
+= World Tour
+
+Dominator points
+= ドミネーターポイント
+
+Highest combo
+= 最大コンボ
+
+Intelligence bonus
+= 知性ボーナス
+
+Accuracy bonus
+= 命中ボーナス
+
+Evasion bonus
+= 回避ボーナス
+
+GC points
+= GCポイント
+
+Ether attack
+= エーテル攻撃
+
+Ether points
+= エーテルポイント
+
+A.G.W.S. weapons
+= A.G.W.S.の武器
+
+A.G.W.S. ammo
+= A.G.W.S.の弾薬
+
+A.G.W.S. accessories
+= A.G.W.S.のアクセサリ
+
+E.S. accessories
+= E.S.のアクセサリ
+
+Class points
+= クラスポイント
+
+Ethers
+= エーテル
+
+chaos
+= chaos
+
+KOS-MOS
+= KOS-MOS
+
+Shion
+= Shion
+
+Ziggy
+= Ziggy
+
+MOMO
+= MOMO
+
+Jr.
+= Jr.
+
+Break limit
+= ブレイク限界
+
+Max ink
+= 最大墨量
+
+In the shop
+= ショップに登場
+
+Level 1 max
+= レベル1最大
+
+Level 2 max
+= レベル2最大
+
+Level 3 max
+= レベル3最大
+
+Level 4 max
+= レベル4最大
+
+Fol
+= Fol
+
+I-B
+= I-B
+
+I-A
+= I-A
+
+R
+= R
+
+Mixes
+= ミックス
+
+Two-player games
+= 2人用ゲーム
+
+Minigames
+= ミニゲーム
+
+Microgames
+= プチゲーム
+
+Prize money won
+= 獲得賞金
+
+Bonus cars
+= プレゼントカー
+
+Score 1
+= スコア1
+
+Score 2
+= スコア2
+
+Score 3
+= スコア3
+
+Game screen: money, every character's level and stats, spells, weapon levels
+= ゲーム画面：お金、全キャラクターのレベルと能力値、呪文、武器レベル
+
+Game screen: money, life and magic, gear
+= ゲーム画面：お金、ライフと魔力、装備
+
+Game screen: money, every character's level and stats
+= ゲーム画面：お金、全キャラクターのレベルと能力値
+
+Game screen: unlocked missions, kills and headshots
+= ゲーム画面：解放済みのミッション、キル数とヘッドショット数
+
+Game screen: points, medals and races with each car
+= ゲーム画面：ポイント、メダル、車ごとのレース数
+
+Game screen: points and medals
+= ゲーム画面：ポイント、メダル
+
+Game screen: money, every character's level and stats, gear, items
+= ゲーム画面：お金、全キャラクターのレベルと能力値、装備、アイテム
+
+Game screen: money, every character's level and stats, skills, items
+= ゲーム画面：お金、全キャラクターのレベルと能力値、スキル、アイテム
+
+Game screen: money, health and items
+= ゲーム画面：お金、体力、アイテム
+
+Game screen: every officer's stats and weapon experience
+= ゲーム画面：全武将の能力値、武器の経験値
+
+Game screen: money, aircraft and special weapons
+= ゲーム画面：お金、機体、特殊兵装
+
+Game screen: money, weapons and items
+= ゲーム画面：お金、武器、アイテム
+
+Game screen: characters and arenas
+= ゲーム画面：キャラクターとアリーナ
+
+Game screen: money, every character's level and stats, skills
+= ゲーム画面：お金、全キャラクターのレベルと能力値、スキル
+
+Game screen: unlocked stages, microgames and minigames, high scores
+= ゲーム画面：解放済みのステージ、プチゲームとミニゲーム、ハイスコア
+
+Game screen: credits, the medal of every license test and the cars in the garage
+= ゲーム画面：クレジット、全ライセンス試験のメダル、ガレージの車
+
+Game screen: money, every unit's level and stats, weapon ranks, equipment, the convoy
+= ゲーム画面：お金、全ユニットのレベルと能力値、武器レベル、装備、輸送隊
+
+Game screen: HP, Zenny, subchips and how many of each Battle Chip you have
+= ゲーム画面：HP、ゼニー、サブチップ、バトルチップごとの所持数
+
+Game screen: HP, Zenny, Bug Frags, subchips and how many of each Battle Chip you have
+= ゲーム画面：HP、ゼニー、バグのかけら、サブチップ、バトルチップごとの所持数
+
+Subchips
+= サブチップ
+
+Battle Chips
+= バトルチップ
+
+Regular Memory
+= レギュラーメモリ
+
+Fight money
+= ファイトマネー
+
+Master Mode
+= マスターモード
+
+Playing time: hours
+= プレイ時間：時
+
+Playing time: minutes
+= プレイ時間：分
+
+Playing time: seconds
+= プレイ時間：秒
+
+Game screen: money, the level, HP and chakra of the Master Mode team
+= ゲーム画面：お金、マスターモードの仲間のレベル、HP、チャクラ
+
+Game screen: points, films, healing items and which files you have found
+= ゲーム画面：ポイント、フィルム、回復アイテム、入手したファイル
+
+Game screen: fight money
+= ゲーム画面：ファイトマネー
+
+Game screen: healing items and ammo
+= ゲーム画面：回復アイテム、弾薬
+
+Socks to trade in
+= 交換できるくつ下
+
+Socks found
+= 見つけたくつ下
+
+Game screen: shiny objects, golden spatulas, socks and maximum health
+= ゲーム画面：ピカピカ、金のフライ返し、くつ下、最大体力
+
+Game screen: lives, coins and items
+= ゲーム画面：残機、コイン、アイテム
+
+Game screen: money, every unit's level and stats
+= ゲーム画面：お金、全ユニットのレベルと能力値
+
+Koins
+= Koins
+
+Konquest
+= Konquest
+
+Game screen: koins, Konquest missions done, wins and losses
+= ゲーム画面：Koins、クリアしたKonquestミッション、勝敗数
+
+Chakra
+= チャクラ
+
+Max chakra
+= 最大チャクラ

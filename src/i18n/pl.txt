@@ -76328,3 +76328,318 @@ Game screen: lifetime totals
 
 stats.dat (title id 010010200D09A000)
 = stats.dat (title id 010010200D09A000)
+
+ach.sav in the game's Local Store folder. The achievements you have, as ticks. Close the game first.
+= ach.sav w folderze Local Store gry. Zdobyte osiągnięcia jako pola wyboru. Najpierw zamknij grę.
+
+Bios
+= Biografie
+
+bios.sav in the game's Local Store folder. The bios you have, as ticks. Close the game first.
+= bios.sav w folderze Local Store gry. Posiadane biografie jako pola wyboru. Najpierw zamknij grę.
+
+save<number>.pak.gz of the 2023 release. Health, ammo and everything carried. Close the game first.
+= save<number>.pak.gz z wydania z 2023 roku. Zdrowie, amunicja i wszystko, co niesiesz. Najpierw zamknij grę.
+
+Save.ini of the first Risk of Rain. The records kept across runs. Close the game first.
+= Save.ini z pierwszego Risk of Rain. Rekordy zachowywane między rozgrywkami. Najpierw zamknij grę.
+
+Longest run
+= Najdłuższa rozgrywka
+
+slot<n>.data of the older Steam version. Stars, upgrades and the stars on each level. Close the game first.
+= slot<n>.data ze starszej wersji Steam. Gwiazdki, ulepszenia i gwiazdki na każdym poziomie. Najpierw zamknij grę.
+
+Stars spent
+= Wydane gwiazdki
+
+Rain of fire
+= Deszcz ognia
+
+Game screen: the party's levels and stats, items and equipment, and the game's variables and switches
+= Ekran gry: poziomy i statystyki drużyny, przedmioty i wyposażenie oraz zmienne i przełączniki gry
+
+Game screen: health, ammo, weapons and everything carried
+= Ekran gry: zdrowie, amunicja, broń i wszystko, co niesiesz
+
+Game screen: the records kept across runs
+= Ekran gry: rekordy zachowywane między rozgrywkami
+
+Game screen: the achievements and bios you have, as ticks
+= Ekran gry: posiadane osiągnięcia i biografie jako pola wyboru
+
+Gilded falcons
+= Złote sokoły
+
+Max magic
+= Maks. magia
+
+Lens
+= Soczewki
+
+Bullets fired
+= Wystrzelone pociski
+
+Black Ops
+= Black Ops
+
+Burnout points
+= Punkty Burnout
+
+Crash damage
+= Szkody z kraks
+
+Race events
+= Wyścigi
+
+Crash events
+= Kraksy
+
+Playing time (seconds)
+= Czas gry (sekundy)
+
+World Tour
+= World Tour
+
+Dominator points
+= Punkty Dominator
+
+Highest combo
+= Najlepsze combo
+
+Intelligence bonus
+= Premia do inteligencji
+
+Accuracy bonus
+= Premia do celności
+
+Evasion bonus
+= Premia do uniku
+
+GC points
+= Punkty GC
+
+Ether attack
+= Atak eterem
+
+Ether points
+= Punkty eteru
+
+A.G.W.S. weapons
+= Broń A.G.W.S.
+
+A.G.W.S. ammo
+= Amunicja A.G.W.S.
+
+A.G.W.S. accessories
+= Akcesoria A.G.W.S.
+
+E.S. accessories
+= Akcesoria E.S.
+
+Class points
+= Punkty klasy
+
+Ethers
+= Etery
+
+chaos
+= chaos
+
+KOS-MOS
+= KOS-MOS
+
+Shion
+= Shion
+
+Ziggy
+= Ziggy
+
+MOMO
+= MOMO
+
+Jr.
+= Jr.
+
+Break limit
+= Limit przełamania
+
+Max ink
+= Maks. tusz
+
+In the shop
+= W sklepie
+
+Level 1 max
+= Maks. poziom 1
+
+Level 2 max
+= Maks. poziom 2
+
+Level 3 max
+= Maks. poziom 3
+
+Level 4 max
+= Maks. poziom 4
+
+Fol
+= Fol
+
+I-B
+= I-B
+
+I-A
+= I-A
+
+R
+= R
+
+Mixes
+= Miksy
+
+Two-player games
+= Gry dla dwóch osób
+
+Minigames
+= Minigry
+
+Microgames
+= Mikrogry
+
+Prize money won
+= Wygrane nagrody pieniężne
+
+Bonus cars
+= Samochody bonusowe
+
+Score 1
+= Wynik 1
+
+Score 2
+= Wynik 2
+
+Score 3
+= Wynik 3
+
+Game screen: money, every character's level and stats, spells, weapon levels
+= Ekran gry: pieniądze, poziom i statystyki każdej postaci, zaklęcia, poziomy broni
+
+Game screen: money, life and magic, gear
+= Ekran gry: pieniądze, życie i magia, ekwipunek
+
+Game screen: money, every character's level and stats
+= Ekran gry: pieniądze, poziom i statystyki każdej postaci
+
+Game screen: unlocked missions, kills and headshots
+= Ekran gry: odblokowane misje, zabici wrogowie i strzały w głowę
+
+Game screen: points, medals and races with each car
+= Ekran gry: punkty, medale i wyścigi każdym autem
+
+Game screen: points and medals
+= Ekran gry: punkty i medale
+
+Game screen: money, every character's level and stats, gear, items
+= Ekran gry: pieniądze, poziom i statystyki każdej postaci, ekwipunek, przedmioty
+
+Game screen: money, every character's level and stats, skills, items
+= Ekran gry: pieniądze, poziom i statystyki każdej postaci, umiejętności, przedmioty
+
+Game screen: money, health and items
+= Ekran gry: pieniądze, zdrowie i przedmioty
+
+Game screen: every officer's stats and weapon experience
+= Ekran gry: statystyki każdego oficera i doświadczenie broni
+
+Game screen: money, aircraft and special weapons
+= Ekran gry: pieniądze, samoloty i broń specjalna
+
+Game screen: money, weapons and items
+= Ekran gry: pieniądze, broń i przedmioty
+
+Game screen: characters and arenas
+= Ekran gry: postacie i areny
+
+Game screen: money, every character's level and stats, skills
+= Ekran gry: pieniądze, poziom i statystyki każdej postaci, umiejętności
+
+Game screen: unlocked stages, microgames and minigames, high scores
+= Ekran gry: odblokowane etapy, mikrogry i minigry, rekordy
+
+Game screen: credits, the medal of every license test and the cars in the garage
+= Ekran gry: kredyty, medal za każdy test licencyjny i samochody w garażu
+
+Game screen: money, every unit's level and stats, weapon ranks, equipment, the convoy
+= Ekran gry: pieniądze, poziom i statystyki każdej jednostki, rangi broni, ekwipunek, konwój
+
+Game screen: HP, Zenny, subchips and how many of each Battle Chip you have
+= Ekran gry: HP, zenny, subchipy i liczba każdego Battle Chipa
+
+Game screen: HP, Zenny, Bug Frags, subchips and how many of each Battle Chip you have
+= Ekran gry: HP, zenny, fragmenty błędów, subchipy i liczba każdego Battle Chipa
+
+Subchips
+= Subchipy
+
+Battle Chips
+= Battle Chipy
+
+Regular Memory
+= Pamięć regularna
+
+Fight money
+= Pieniądze za walki
+
+Master Mode
+= Tryb mistrza
+
+Playing time: hours
+= Czas gry: godziny
+
+Playing time: minutes
+= Czas gry: minuty
+
+Playing time: seconds
+= Czas gry: sekundy
+
+Game screen: money, the level, HP and chakra of the Master Mode team
+= Ekran gry: pieniądze, poziom, HP i czakra drużyny w Trybie mistrza
+
+Game screen: points, films, healing items and which files you have found
+= Ekran gry: punkty, klisze, przedmioty leczące i znalezione dokumenty
+
+Game screen: fight money
+= Ekran gry: pieniądze za walki
+
+Game screen: healing items and ammo
+= Ekran gry: przedmioty leczące i amunicja
+
+Socks to trade in
+= Skarpetki na wymianę
+
+Socks found
+= Znalezione skarpetki
+
+Game screen: shiny objects, golden spatulas, socks and maximum health
+= Ekran gry: błyskotki, złote łopatki, skarpetki i maksymalne zdrowie
+
+Game screen: lives, coins and items
+= Ekran gry: życia, monety i przedmioty
+
+Game screen: money, every unit's level and stats
+= Ekran gry: pieniądze, poziom i statystyki każdej jednostki
+
+Koins
+= Koins
+
+Konquest
+= Konquest
+
+Game screen: koins, Konquest missions done, wins and losses
+= Ekran gry: Koins, ukończone misje Konquest, wygrane i przegrane
+
+Chakra
+= Czakra
+
+Max chakra
+= Maks. czakra

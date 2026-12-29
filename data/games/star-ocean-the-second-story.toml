@@ -1,0 +1,23 @@
+name = "Star Ocean: The Second Story"
+tab = "Party"
+accent = [70, 100, 190]
+kind = "Star Ocean: The Second Story save"
+markers = ["/General/Fol"]
+subtitle = '''Close the emulator first.'''
+
+[[sections]]
+title = "General"
+rows = [
+    ["Fol", "/General/Fol"],
+    ["Battles won", "/General/Battles won"],
+]
+
+[[tables]]
+title = "Party"
+path = "/Party"
+cols = [["Level", "/Level"], ["Experience", "/Experience"], ["HP", "/HP"], ["Max HP", "/Max HP"], ["MP", "/MP"], ["Max MP", "/Max MP"], ["Strength", "/Strength"], ["Constitution", "/Constitution"], ["Agility", "/Agility"], ["Dexterity", "/Dexterity"], ["Intelligence", "/Intelligence"], ["Guts", "/Guts"], ["Name", "/Name"], ["Luck", "/Luck"], ["Stamina", "/Stamina"], ["Skill points", "/Skill points"]]
+
+[[tables]]
+title = "Skills"
+path = "/Skills"
+cols = [["1", "/1"], ["2", "/2"], ["3", "/3"], ["4", "/4"], ["5", "/5"], ["6", "/6"], ["7", "/7"], ["8", "/8"]]

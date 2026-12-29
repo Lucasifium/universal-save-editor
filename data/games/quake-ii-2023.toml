@@ -1,0 +1,65 @@
+name = "Quake II (2023)"
+tab = "Marine"
+accent = [170, 110, 60]
+markers = ["/clients/0/pers/inventory", "/game/level_entries"]
+subtitle = '''save<number>.pak.gz of the 2023 release. Health, ammo and everything carried. Close the game first.'''
+tiles = [
+    ["Health", "/clients/0/pers/health"],
+    ["Maximum health", "/clients/0/pers/max_health"],
+]
+
+[[sections]]
+title = "Marine"
+rows = [
+    ["Health", "/clients/0/pers/health"],
+    ["Maximum health", "/clients/0/pers/max_health"],
+]
+
+[[lists]]
+title = "Inventory"
+path = "/clients/0/pers/inventory"
+shape = "map"
+names = [
+    ["ammo_shells", "Shells"],
+    ["ammo_bullets", "Bullets"],
+    ["ammo_grenades", "Grenades"],
+    ["ammo_rockets", "Rockets"],
+    ["ammo_cells", "Cells"],
+    ["ammo_slugs", "Slugs"],
+    ["ammo_magslug", "Mag Slugs"],
+    ["ammo_flechettes", "Flechettes"],
+    ["ammo_disruptor", "Rounds"],
+    ["ammo_prox", "Prox Mines"],
+    ["ammo_tesla", "Tesla Mines"],
+    ["ammo_trap", "Traps"],
+    ["weapon_blaster", "Blaster"],
+    ["weapon_chainfist", "Chainfist"],
+    ["weapon_shotgun", "Shotgun"],
+    ["weapon_supershotgun", "Super Shotgun"],
+    ["weapon_machinegun", "Machinegun"],
+    ["weapon_chaingun", "Chaingun"],
+    ["weapon_etf_rifle", "ETF Rifle"],
+    ["weapon_grenadelauncher", "Grenade Launcher"],
+    ["weapon_proxlauncher", "Prox Launcher"],
+    ["weapon_rocketlauncher", "Rocket Launcher"],
+    ["weapon_hyperblaster", "HyperBlaster"],
+    ["weapon_boomer", "Ionripper"],
+    ["weapon_railgun", "Railgun"],
+    ["weapon_phalanx", "Phalanx"],
+    ["weapon_plasmabeam", "Plasma Beam"],
+    ["weapon_disintegrator", "Disruptor"],
+    ["weapon_bfg", "BFG10K"],
+    ["item_armor_jacket", "Jacket Armor"],
+    ["item_armor_combat", "Combat Armor"],
+    ["item_armor_body", "Body Armor"],
+    ["item_power_screen", "Power Screen"],
+    ["item_power_shield", "Power Shield"],
+    ["item_quad", "Quad Damage"],
+    ["item_quadfire", "DualFire Damage"],
+    ["item_invulnerability", "Invulnerability"],
+    ["item_silencer", "Silencer"],
+    ["item_breather", "Rebreather"],
+    ["item_enviro", "Environment Suit"],
+    ["item_adrenaline", "Adrenaline"],
+    ["item_compass", "Compass"],
+]
