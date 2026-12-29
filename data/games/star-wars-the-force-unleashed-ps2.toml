@@ -1,0 +1,14 @@
+name = "Star Wars: The Force Unleashed"
+tab = "Status"
+accent = [60, 110, 190]
+kind = "Star Wars: The Force Unleashed save"
+markers = []
+subtitle = "The PlayStation 2 save."
+tiles = [
+    ["Force points", "/Status/Force points/Value"],
+]
+
+[[tables]]
+title = "Status"
+path = "/Status"
+cols = [["Value", "/Value"]]

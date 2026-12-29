@@ -1,0 +1,36 @@
+name = "Resident Evil Code: Veronica X"
+tab = "Health"
+accent = [150, 40, 50]
+kind = "Resident Evil Code: Veronica X save"
+markers = []
+subtitle = "The PlayStation 2 save. A gun's amount is what it is loaded with."
+
+[[tables]]
+title = "Health"
+path = "/Health"
+cols = [["Value", "/Value"]]
+
+[[tables]]
+title = "Claire"
+path = "/Claire"
+cols = [["Item", "/Item"], ["Amount", "/Amount"]]
+
+[[tables]]
+title = "Chris"
+path = "/Chris"
+cols = [["Item", "/Item"], ["Amount", "/Amount"]]
+
+[[tables]]
+title = "Steve"
+path = "/Steve"
+cols = [["Item", "/Item"], ["Amount", "/Amount"]]
+
+[[tables]]
+title = "Wesker"
+path = "/Wesker"
+cols = [["Item", "/Item"], ["Amount", "/Amount"]]
+
+[[tables]]
+title = "Item box"
+path = "/Item box"
+cols = [["Item", "/Item"], ["Amount", "/Amount"]]
