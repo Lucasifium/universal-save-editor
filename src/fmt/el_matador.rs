@@ -15,8 +15,9 @@ const KIND: &str = "El Matador save";
 /// Unpacked saves are 5 to 12 megabytes.
 const LARGEST: usize = 64 << 20;
 const FULL: usize = 4095;
+/// Slots read for weapons and for ammunition. The game has about twenty of each.
+const MOST_SLOTS: usize = 100;
 
-const HEALTH: i32 = -824_564_973;
 const AMMO_MOST: i32 = 918_570_345;
 const AMMO: i32 = -2_049_358_750;
 const AMMO_NAME: i32 = -1_625_240_544;
@@ -161,7 +162,6 @@ fn token(u: &[u8], at: usize) -> Option<(Token<'_>, usize)> {
 
 #[derive(Default)]
 struct Player<'a> {
-    health: Option<usize>,
     /// Name, where the count is, and the most that fits.
     ammo: Vec<(&'a str, usize, i32)>,
     weapons: Vec<(&'a str, i32)>,
@@ -182,19 +182,18 @@ fn player(u: &[u8]) -> Option<Player<'_>> {
         match t {
             Token::Open => depth += 1,
             Token::Close => depth -= 1,
-            Token::Number(field) if [HEALTH, AMMO_MOST, AMMO, AMMO_NAME, LOADED, WEAPON_NAME].contains(&field) => {
+            Token::Number(field) if [AMMO_MOST, AMMO, AMMO_NAME, LOADED, WEAPON_NAME].contains(&field) => {
                 let (Token::Number(_), value) = token(u, at)? else { continue };
                 let (v, end) = token(u, value)?;
                 match (field, v) {
-                    (HEALTH, Token::Other) => out.health = Some(value + 1),
-                    (AMMO_MOST, Token::Number(n)) => most = Some(n),
+                    (AMMO_MOST, Token::Number(n)) => most = Some(n).filter(|_| out.ammo.len() < MOST_SLOTS),
                     (AMMO, Token::Number(_)) => count = Some(value + 1),
                     (AMMO_NAME, Token::Text(name)) => {
                         if let (Some(most), Some(count)) = (most.take(), count.take()) {
                             out.ammo.push((name, count, most));
                         }
                     }
-                    (LOADED, Token::Number(n)) => loaded = Some(n),
+                    (LOADED, Token::Number(n)) => loaded = Some(n).filter(|_| out.weapons.len() < MOST_SLOTS),
                     (WEAPON_NAME, Token::Text(name)) => out.weapons.extend(loaded.take().map(|n| (name, n))),
                     _ => continue,
                 }
@@ -208,7 +207,7 @@ fn player(u: &[u8]) -> Option<Player<'_>> {
 
 /// `STR_WEAPON_DUAL_INGRAM` as `Dual Ingram`.
 fn weapon(name: &str) -> Option<String> {
-    let words = name.strip_prefix("STR_WEAPON_")?.split('_').map(|w| {
+    let words = name.strip_prefix("STR_WEAPON_").filter(|n| n.is_ascii())?.split('_').map(|w| {
         let short = w.len() < 3 || w.bytes().any(|c| c.is_ascii_digit());
         if short { w.to_string() } else { w[..1].to_string() + &w[1..].to_ascii_lowercase() }
     });
@@ -226,10 +225,6 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let player = player(&u).ok_or("The player is missing from this save.")?;
     let mut b = Builder::new(&u);
     b.info(&["Save", "Level"], level(&u).unwrap_or(""));
-    if let Some(at) = player.health {
-        let now = super::bytes::f32_at(&u, at).unwrap_or(0.0);
-        b.ranged(&["Player", "Health"], at, Kind::F32, 1, (now.ceil() as i64).max(100));
-    }
     for (name, at, most) in player.ammo {
         let Some((_, label)) = AMMO_NAMES.iter().find(|n| n.0 == name) else { continue };
         let now = i32_at(&u, at).unwrap_or(0);
@@ -277,7 +272,6 @@ mod tests {
         text(&mut d, "player");
         d.push(8);
         text(&mut d, "CMatadorPlayer");
-        field(&mut d, HEALTH, |d| d.extend([&[2][..], &45.5f32.to_le_bytes()].concat()));
         for (name, most, now) in [("STR_AMMO_AK47", 120, 30), ("STR_AMMO_BERETTA", 45, 75), ("na", 0, 0)] {
             d.push(8);
             field(&mut d, AMMO_MOST, |d| number(d, most));
@@ -305,18 +299,24 @@ mod tests {
     }
 
     #[test]
-    fn health_and_ammo_change() {
+    fn ammo_changes() {
         let raw = pack(&plain());
         let mut doc = crate::fmt::parse_binary(&raw).unwrap();
         assert_eq!((doc.kind_name.as_str(), doc.to_bytes().unwrap()), (KIND, raw));
         assert_eq!(doc.view["Save"]["Level"], "ship04");
         assert_eq!(doc.view["Ammo"], json!({"AK-47": 30, "Beretta": 75}));
         assert_eq!(doc.view["Weapons"], json!({"Dual Ingram": 64, "MP5K": 30}));
-        doc.set("/Player/Health", json!(100)).unwrap();
         doc.set("/Ammo/AK-47", json!(120)).unwrap();
         assert!(doc.set("/Ammo/AK-47", json!(121)).is_err());
         let out = doc.to_bytes().unwrap();
         assert_eq!(parse(&out).unwrap().view, doc.view);
+    }
+
+    #[test]
+    fn weapons_read_as_words() {
+        assert_eq!(weapon("STR_WEAPON_FN_MINIMI").as_deref(), Some("FN Minimi"));
+        assert_eq!(weapon("STR_WEAPON__X").as_deref(), Some(" X"));
+        assert!(weapon("STR_WEAPON_\u{c9}toile").is_none() && weapon("STR_FIST").is_none());
     }
 
     #[test]

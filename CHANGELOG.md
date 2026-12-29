@@ -8,7 +8,7 @@
 - New game: Samurai Western for the PlayStation 2 (weapons and accessories).
 - New game: Collapse (health and ammo).
 - New game: Collapse: The Rage (health and ammo).
-- New game: El Matador (health and ammo).
+- New game: El Matador (ammo).
 - New game: Devastation (ammo).
 - New game: Devil Kings for the PlayStation 2 (levels, experience and weapons of the characters, items and unlocks; Sengoku Basara saves too).
 - New game: Genji: Dawn of the Samurai for the PlayStation 2 (money, essence, experience and item counts).

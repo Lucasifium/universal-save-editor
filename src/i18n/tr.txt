@@ -81077,5 +81077,5 @@ Small health kits
 Thunder ammo
 = Thunder cephanesi
 
-save_<date>.save from TYPHOON\\USERS\\<name>\\SAVES in the game's folder. Health and ammo. Close the game first.
-= Oyun klasöründeki TYPHOON\\USERS\\<name>\\SAVES içinden save_<date>.save. Sağlık ve cephane. Önce oyunu kapatın.
+save_<date>.save from TYPHOON\\USERS\\<name>\\SAVES in the game's folder. The ammo you carry. Close the game first.
+= Oyun klasöründeki TYPHOON\\USERS\\<name>\\SAVES içinden save_<date>.save. Taşıdığınız cephane. Önce oyunu kapatın.

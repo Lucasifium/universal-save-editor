@@ -81046,5 +81046,5 @@ Small health kits
 Thunder ammo
 = Thunder 탄약
 
-save_<date>.save from TYPHOON\\USERS\\<name>\\SAVES in the game's folder. Health and ammo. Close the game first.
-= 게임 폴더의 TYPHOON\\USERS\\<name>\\SAVES에 있는 save_<date>.save. 체력과 탄약. 먼저 게임을 종료하세요.
+save_<date>.save from TYPHOON\\USERS\\<name>\\SAVES in the game's folder. The ammo you carry. Close the game first.
+= 게임 폴더의 TYPHOON\\USERS\\<name>\\SAVES에 있는 save_<date>.save. 가지고 있는 탄약. 먼저 게임을 종료하세요.

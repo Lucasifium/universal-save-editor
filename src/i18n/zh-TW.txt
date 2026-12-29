@@ -81077,5 +81077,5 @@ Small health kits
 Thunder ammo
 = Thunder彈藥
 
-save_<date>.save from TYPHOON\\USERS\\<name>\\SAVES in the game's folder. Health and ammo. Close the game first.
-= 遊戲資料夾內 TYPHOON\\USERS\\<name>\\SAVES 中的 save_<date>.save。生命值和彈藥。請先關閉遊戲。
+save_<date>.save from TYPHOON\\USERS\\<name>\\SAVES in the game's folder. The ammo you carry. Close the game first.
+= 遊戲資料夾內 TYPHOON\\USERS\\<name>\\SAVES 中的 save_<date>.save。你攜帶的彈藥。請先關閉遊戲。

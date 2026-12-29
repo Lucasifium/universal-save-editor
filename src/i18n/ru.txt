@@ -81076,5 +81076,5 @@ Small health kits
 Thunder ammo
 = Патроны для Thunder
 
-save_<date>.save from TYPHOON\\USERS\\<name>\\SAVES in the game's folder. Health and ammo. Close the game first.
-= save_<date>.save из TYPHOON\\USERS\\<name>\\SAVES в папке игры. Здоровье и боеприпасы. Сначала закройте игру.
+save_<date>.save from TYPHOON\\USERS\\<name>\\SAVES in the game's folder. The ammo you carry. Close the game first.
+= save_<date>.save из TYPHOON\\USERS\\<name>\\SAVES в папке игры. Боеприпасы, которые у вас с собой. Сначала закройте игру.
