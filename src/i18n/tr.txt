@@ -70574,3 +70574,114 @@ profile.sav from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, in the folder named af
 
 save_0.sav, save_1.sav and so on from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, in the folder named after your account: one file for each character. Shows the places, bosses and items that the campaign and the adventure rolled, and the area each is in. A new difficulty counts for the world as it is, without a new roll. Close the game first.
 = %LOCALAPPDATA%\Remnant2\Saved\SaveGames içinde, hesabınızın adını taşıyan klasördeki save_0.sav, save_1.sav ve devamı: her karakter için bir dosya. Kampanyada ve macerada çıkan yerleri, patronları ve eşyaları ve her birinin bulunduğu bölgeyi gösterir. Yeni zorluk, dünya yeniden kurulmadan olduğu haliyle geçerli olur. Önce oyunu kapatın.
+
+<Steam id>.sav from %LOCALAPPDATA%\\Hatred\\Saved\\SaveGames. The survival score and perks. Close the game first.
+= %LOCALAPPDATA%\Hatred\Saved\SaveGames içindeki <Steam id>.sav. Hayatta kalma puanı ve yetenekler. Önce oyunu kapatın.
+
+A .json file from %APPDATA%\\Promotion Software GmbH\\EMERGENCY 5\\local\\campaign, also used by Emergency 2016, 2017 and 20. The score of the saved mission. Close the game first.
+= %APPDATA%\Promotion Software GmbH\EMERGENCY 5\local\campaign içindeki bir .json dosyası; Emergency 2016, 2017 ve 20 de bunu kullanır. Kayıtlı görevin puanı. Önce oyunu kapatın.
+
+Autocracy
+= Otokrasi
+
+Brawler slots
+= Dövüşçü yuvaları
+
+Bureaucracy
+= Bürokrasi
+
+Game screen for Emergency 5, 2016, 2017 and 20: the score of a saved mission
+= Emergency 5, 2016, 2017 ve 20 için oyun ekranı: kayıtlı bir görevin puanı
+
+Game screen: bureaucracy, autocracy, independence and humanism
+= Oyun ekranı: bürokrasi, otokrasi, bağımsızlık ve hümanizm
+
+Game screen: experience, orbs, depth, deaths and time played of each profile
+= Oyun ekranı: her profilin deneyimi, küreleri, derinliği, ölümleri ve oynama süresi
+
+Game screen: kills, deaths, best combo and play time
+= Oyun ekranı: öldürmeler, ölümler, en iyi kombo ve oynama süresi
+
+Game screen: player level, games played, MVP awards and brawler slots
+= Oyun ekranı: oyuncu seviyesi, oynanan maçlar, MVP ödülleri ve dövüşçü yuvaları
+
+Game screen: seeds
+= Oyun ekranı: tohumlar
+
+Game screen: souls and the times the game was finished
+= Oyun ekranı: ruhlar ve oyunun kaç kez bitirildiği
+
+Game screen: the difficulty of each slot and the best score, grade and time of every level
+= Oyun ekranı: her yuvanın zorluğu ile her bölümün en iyi puanı, notu ve süresi
+
+Game screen: the score of every finished mission of Emergency 3 and Emergency 4
+= Oyun ekranı: Emergency 3 ve Emergency 4'te biten her görevin puanı
+
+Game screen: the survival score and the two survival perks
+= Oyun ekranı: hayatta kalma puanı ve iki hayatta kalma yeteneği
+
+Game screen: the veterancy of the squads kept between campaign missions
+= Oyun ekranı: sefer görevleri arasında korunan mangaların kıdemi
+
+Humanism
+= Hümanizm
+
+Independence
+= Bağımsızlık
+
+Knight
+= Şövalye
+
+MVP awards
+= MVP ödülleri
+
+Max depth
+= En büyük derinlik
+
+Perk 1
+= Yetenek 1
+
+Perk 2
+= Yetenek 2
+
+RuinerSaveSlot.sav from %LOCALAPPDATA%\\Ruiner\\Saved\\SaveGames. Kills, deaths and combos. Close the game first.
+= %LOCALAPPDATA%\Ruiner\Saved\SaveGames içindeki RuinerSaveSlot.sav. Öldürmeler, ölümler ve kombolar. Önce oyunu kapatın.
+
+SaveSlot_<n>.sav from %LOCALAPPDATA%\\Gigantosaurus\\Saved\\SaveGames. Seeds. Close the game first.
+= %LOCALAPPDATA%\Gigantosaurus\Saved\SaveGames içindeki SaveSlot_<n>.sav. Tohumlar. Önce oyunu kapatın.
+
+The SaveData file of the game. Player level, games played and MVP awards. Close the game first.
+= Oyunun SaveData dosyası. Oyuncu seviyesi, oynanan maçlar ve MVP ödülleri. Önce oyunu kapatın.
+
+The game's save folder
+= Oyunun kayıt klasörü
+
+The savegames file from %USERPROFILE%\\AppData\\LocalLow\\SixthVowel\\ElementSpace. Your standing in the four values. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\SixthVowel\ElementSpace içindeki savegames dosyası. Dört değerdeki konumunuz. Önce oyunu kapatın.
+
+campaignprogress.xml from the Data\\Save folder of the game. The score of every finished mission in Emergency 3 and Emergency 4. Close the game first.
+= Oyunun Data\Save klasöründeki campaignprogress.xml. Emergency 3 ve Emergency 4'te biten her görevin puanı. Önce oyunu kapatın.
+
+darkstar_<n>.sav from %LOCALAPPDATA%\\blackstar_uproject\\Saved\\SaveGames. Souls and the times the game was finished. Close the game first.
+= %LOCALAPPDATA%\blackstar_uproject\Saved\SaveGames içindeki darkstar_<n>.sav. Ruhlar ve oyunun kaç kez bitirildiği. Önce oyunu kapatın.
+
+gamesave from Steam\\userdata\\<your id>\\1244950\\remote. The difficulty of each slot and the best score, grade and time of every level. Close the game first.
+= Steam\userdata\<your id>\1244950\remote içindeki gamesave. Her yuvanın zorluğu ile her bölümün en iyi puanı, notu ve süresi. Önce oyunu kapatın.
+
+persistent_squads.lua from Documents\\My Games\\Company of Heroes\\Savegames. The veterancy of the squads you keep between campaign missions. Close the game first.
+= Documents\My Games\Company of Heroes\Savegames içindeki persistent_squads.lua. Sefer görevleri arasında korunan mangaların kıdemi. Önce oyunu kapatın.
+
+session.xml from Documents\\My Games\\SteamWorld Dig. Experience, orbs, depth, deaths and time played of each profile. Close the game first.
+= Documents\My Games\SteamWorld Dig içindeki session.xml. Her profilin deneyimi, küreleri, derinliği, ölümleri ve oynama süresi. Önce oyunu kapatın.
+
+Veterancy
+= Kıdem
+
+Squad 1
+= Manga 1
+
+Squad 2
+= Manga 2
+
+Squad 3
+= Manga 3
