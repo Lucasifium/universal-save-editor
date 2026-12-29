@@ -2266,13 +2266,14 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>PlayStation 2</strong> (113)</summary>
+<summary><strong>PlayStation 2</strong> (114)</summary>
 
 | Game | Screen |
 |---|---|
 | .hack (PlayStation 2) | *Party*: play time, unlocked servers, each party member's class, level, experience, money, affection and stats, and the items in Elf's Haven. Works with .hack//Infection, Mutation, Outbreak and Quarantine, where each `dhdata` file is one slot. Saves can be `.psu`, `.psv` or memory card files. |
 | .hack//G.U. (PlayStation 2) | *Party*: level, experience, GP, HP, SP, attack, defense and elements for Haseo and everyone who joins the party. Works with Rebirth, Reminisce and Redemption, where each `data` file is one slot. |
 | Ace Combat Zero | *Pilot*: money, aircraft and special weapons. |
+| Aeon Flux | *Slots*: each slot's health and which data capsules you have collected. |
 | Battlestar Galactica | *Extras*: extras, cheats, and unlockables. |
 | Black | *Missions*: unlocked missions, kills and headshots. |
 | Burnout 3: Takedown | *Driver*: points, medals and races with each car. |
@@ -2399,10 +2400,13 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>PlayStation 4</strong> (7)</summary>
+<summary><strong>PlayStation 4</strong> (10)</summary>
 
 | Game | Screen |
 |---|---|
+| Atelier Meruru | *Cole*: Cole, and each character's experience, stats and friendship. |
+| Atelier Rorona | *Cole*: Cole, and each character's experience and stats. |
+| Atelier Totori | *Cole*: Cole, and each character's experience, stats and friendship. |
 | Bloodborne | *Hunter*: blood echoes, insight, level, the six attributes and the level of each weapon, which opens its gem slots at +1, +3 and +6. Consumables, hunter tools and materials can be added to your inventory and storage or changed. Health and stamina are shown only. Opens a decrypted PS4 save or a shadPS4 save. A save with an attribute above 99, or without its appearance block, doesn't open. Changing a save on a PlayStation Network profile you play online with can get the account banned. |
 | CRYSTAR | *Fighters*: essence, the level, experience and stats of all four fighters, materials and food. |
 | Diablo III | *Currencies*: gold, Blood Shards, crafting materials and Greater Rift Keystones, apart for normal, Hardcore and seasonal heroes. |
@@ -2414,10 +2418,16 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>PS Vita</strong> (4)</summary>
+<summary><strong>PS Vita</strong> (10)</summary>
 
 | Game | Screen |
 |---|---|
+| A.O.T.: Wings of Freedom | *Resources*: funds and the quantity of every item you own. |
+| Atelier Ayesha Plus | *Cole*: Cole, and each character's experience, stats and friendship. |
+| Atelier Escha & Logy Plus | *Cole*: Cole. |
+| Atelier Meruru | *Cole*: Cole, and each character's experience, stats and friendship. |
+| Atelier Rorona | *Cole*: Cole, and each character's experience and stats. |
+| Atelier Totori | *Cole*: Cole, and each character's experience, stats and friendship. |
 | Digimon Story: Cyber Sleuth | *Sleuth*: yen, party memory, the ABI, CAM and personality of the party's Digimon, and the items you own. |
 | Gravity Rush | *Kat* (`data0000.bin`): Precious Gems and the volumes. |
 | Hotline Miami 2: Wrong Number | *Scenes* (`vfs.bin`): which scenes are unlocked, on hard as well, and the high score of each. |
@@ -2556,12 +2566,15 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>Switch</strong> (84)</summary>
+<summary><strong>Switch</strong> (87)</summary>
 
 | Game | Screen |
 |---|---|
+| 30-in-1 Game Collection: Vol. 2 | *Minigames*: the stars and the favorite mark of every minigame. |
+| 99Vidas | *Progress*: XP, every character's unlock and attack upgrades, the unlocked stages, and the lives and continues of the run in progress. |
 | Advance Wars 1+2: Re-Boot Camp | *Shop* (`gameState`): the officers and extras bought in Hachi's shop. |
 | Animal Crossing: New Horizons | *Resident* (`personal.dat` in a Villager folder): Bells, Nook Miles, hotel tickets, every item in the pockets and storage, recipes and reactions, with a Max crafting materials button that fills stacks to 30. *Island* (`main.dat`): hemisphere, airport colour, native fruit and flower, turnip prices, villagers and their friendship with each resident, house levels and loans. Keep the header file beside each save. |
+| Battle Chasers: Nightwar | *Party*: gold. |
 | Bayonetta 2 | *Bayonetta* (`save0000.sav` and up): halos, lollipops, and the weapons, accessories and costume in use. |
 | Blazing Chrome | *Missions* (`save.bin`): lives, finished difficulties and the best score of every mission. |
 | Cadence of Hyrule | *Hero* (`savedata.xml`): rupees, diamonds, hearts, magic seeds, bombs and the items you carry. |
@@ -2741,12 +2754,13 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>3DS</strong> (18)</summary>
+<summary><strong>3DS</strong> (19)</summary>
 
 | Game | Screen |
 |---|---|
 | Animal Crossing: New Leaf | *Town* (`garden.dat`, or `garden_plus.dat` after the Welcome amiibo update): each resident's Bells, medals, MEOW Coupons and every item in their pockets, island box, dressers and secret storage, turnip prices, native fruit and the villagers. From a decrypted 3DS save. |
 | Captain Toad: Treasure Tracker | *Courses* (`GameData.bin`): lives, unlocked episodes, and the Super Gems, challenge and Pixel Toad of every course. |
+| Cave Story 3D | *Player*: health, max health and Whimsical Stars, and each weapon's type, level, energy and ammo. Equipment and items are listed. |
 | Donkey Kong Country Returns 3D | *Items*: bananas, Banana Coins and red balloons. |
 | Dragon Quest VII | *Characters*: gold, the bank, casino tokens, mini medals, and the level, experience and stats of all six characters. |
 | Final Fantasy Explorers | *Explorer* (`game0` and up): gil, crystal points, items, atmaliths and every material. A **Max crafting materials** button sets them to 99. |
@@ -2776,17 +2790,21 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>Dreamcast</strong> (8)</summary>
+<summary><strong>Dreamcast</strong> (12)</summary>
 
 | Game | Screen |
 |---|---|
+| AirForce Delta | *Pilot*: money. |
+| Blue Stinger | *Player*: money. |
 | Ducati World | *Career*: credits. |
 | Gauntlet Legends | *Hero* (`.vms`, `.dci`): strength, speed, armor, magic, health and gold, up to each hero's own limits. |
 | Grand Theft Auto 2 (Dreamcast) | *Player* (`.vms`, `.dci`): cash, lives, health and the ammo of every weapon, for each saved game. |
 | Hoyle Casino | *Casino* (`.vms`, `.dci`): the player's bankroll. |
 | Marvel vs. Capcom 2 | *Shop*: level, experience, points, and every character, color and stage from the shop. Dreamcast saves (`.vms`, `.dci`) open too. |
 | Power Stone 2 | *Shop* (`.vms`, `.dci`): the money for the Item Shop. |
+| Resident Evil Code: Veronica X | *Health*: the health of Claire, Chris, Steve and Wesker, what each of them carries and what is in the item box. |
 | Shenmue | *Ryo*: money, tokens, moves and capsule toys. |
+| Skies of Arcadia | *Party*: gold, every character's level, stats, magic and equipment, items, crew, the ship's cannons and accessories, and super moves. |
 | Time Stalkers | *Party*: gold. |
 
 </details>

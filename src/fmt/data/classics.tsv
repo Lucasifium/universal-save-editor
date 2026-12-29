@@ -1572,6 +1572,598 @@ soa	Ship accessories	Expensive Wheel	1f3c	28	inv	476	99
 soa	Ship accessories	Chandelier	1f3c	28	inv	477	99	
 soa	Ship accessories	Wooden Doll	1f3c	28	inv	478	99	
 soa	Ship accessories	Indoor Plant	1f3c	28	inv	479	99	
+soad	Status	Gold	35c	0	u32	0	99999999	
+soad	Characters	Level	1b	0	u8	1	99	
+soad	Characters	Experience	34	0	u32	0	99999999	
+soad	Characters	KOs	1c	0	u8	0	255	
+soad	Characters	HP	28	0	u16	0	9999	
+soad	Characters	Max HP	2a	0	u16	1	9999	
+soad	Characters	MP	1d	0	u8	0	99	
+soad	Characters	Max MP	1e	0	u8	0	99	
+soad	Characters	Spirit	2c	0	u16	0	99	
+soad	Characters	Max spirit	2e	0	u16	0	99	
+soad	Characters	Power	4a	0	u16	0	999	
+soad	Characters	Will	4c	0	u16	0	999	
+soad	Characters	Vigor	4e	0	u16	0	999	
+soad	Characters	Agile	50	0	u16	0	999	
+soad	Characters	Quick	52	0	u16	0	999	
+soad	Super moves	Vyse: Cutlass Fury	40	0	b4	0	0	
+soad	Super moves	Vyse: Counterstrike	42	0	b2	0	0	
+soad	Super moves	Vyse: Rain of Swords	40	0	b5	0	0	
+soad	Super moves	Vyse: Skull Shield	42	0	b3	0	0	
+soad	Super moves	Vyse: Pirates' Wrath	40	0	b6	0	0	
+soad	Magic	Green rank	44	0	u8	0	6	
+soad	Magic	Green experience	54	0	u32	0	9999	
+soad	Magic	Sacri	3c	0	b6	0	0	
+soad	Magic	Sacres	3c	0	b7	0	0	
+soad	Magic	Sacrum	3d	0	b0	0	0	
+soad	Magic	Sacrulen	3d	0	b1	0	0	
+soad	Magic	Noxi	3d	0	b2	0	0	
+soad	Magic	Noxus	3d	0	b3	0	0	
+soad	Magic	Red rank	45	0	u8	0	6	
+soad	Magic	Red experience	58	0	u32	0	9999	
+soad	Magic	Pyri	3e	0	b7	0	0	
+soad	Magic	Pyres	3f	0	b0	0	0	
+soad	Magic	Pyrum	3f	0	b1	0	0	
+soad	Magic	Pyrulen	3f	0	b6	0	0	
+soad	Magic	Increm	3c	0	b0	0	0	
+soad	Magic	Incremus	3c	0	b1	0	0	
+soad	Magic	Purple rank	46	0	u8	0	6	
+soad	Magic	Purple experience	5c	0	u32	0	9999	
+soad	Magic	Crystali	3f	0	b2	0	0	
+soad	Magic	Crystales	3f	0	b3	0	0	
+soad	Magic	Crystalum	3f	0	b4	0	0	
+soad	Magic	Crystalen	3f	0	b5	0	0	
+soad	Magic	Sylenis	3c	0	b2	0	0	
+soad	Magic	Panika	3c	0	b3	0	0	
+soad	Magic	Blue rank	47	0	u8	0	6	
+soad	Magic	Blue experience	60	0	u32	0	9999	
+soad	Magic	Wevli	3e	0	b4	0	0	
+soad	Magic	Wevles	3e	0	b5	0	0	
+soad	Magic	Wevlum	3f	0	b7	0	0	
+soad	Magic	Wevlen	3e	0	b6	0	0	
+soad	Magic	Quika	3d	0	b5	0	0	
+soad	Magic	Slipara	3d	0	b4	0	0	
+soad	Magic	Yellow rank	48	0	u8	0	6	
+soad	Magic	Yellow experience	64	0	u32	0	9999	
+soad	Magic	Electri	40	0	b0	0	0	
+soad	Magic	Electres	40	0	b1	0	0	
+soad	Magic	Electrum	40	0	b2	0	0	
+soad	Magic	Electrulen	40	0	b3	0	0	
+soad	Magic	Driln	3c	0	b4	0	0	
+soad	Magic	Drilnos	3c	0	b5	0	0	
+soad	Magic	Silver rank	49	0	u8	0	6	
+soad	Magic	Silver experience	68	0	u32	0	9999	
+soad	Magic	Curia	3d	0	b6	0	0	
+soad	Magic	Risan	3d	0	b7	0	0	
+soad	Magic	Riselem	3e	0	b0	0	0	
+soad	Magic	Eterni	3e	0	b1	0	0	
+soad	Magic	Eternes	3e	0	b2	0	0	
+soad	Magic	Eternum	3e	0	b3	0	0	
+soad	Equipment	Weapon	20	0	u16	0	65535	soa.weapons
+soad	Equipment	Armor	22	0	u16	0	65535	soa.armors
+soad	Equipment	Accessory	24	0	u16	0	65535	soa.accessories
+soad	Equipment	Moon stone	1f	0	u8	0	255	soa.moonStones
+soad	Super moves	Aika: Alpha Storm	9d	0	b0	0	0	
+soad	Super moves	Aika: Delta Shield	9e	0	b4	0	0	
+soad	Super moves	Aika: Lambda Burst	9d	0	b1	0	0	
+soad	Super moves	Aika: Epsilon Mirror	9e	0	b5	0	0	
+soad	Super moves	Aika: Omega Psyclone	9c	0	b7	0	0	
+soad	Super moves	Fina: Lunar Blessing	fa	0	b6	0	0	
+soad	Super moves	Fina: Lunar Glyph	f9	0	b2	0	0	
+soad	Super moves	Fina: Lunar Cleansing	fa	0	b7	0	0	
+soad	Super moves	Fina: Lunar Winds	f9	0	b3	0	0	
+soad	Super moves	Fina: Lunar Light	fb	0	b0	0	0	
+soad	Super moves	Drachma: Tackle	155	0	b4	0	0	
+soad	Super moves	Drachma: Spirit Charge	157	0	b1	0	0	
+soad	Super moves	Drachma: Hand of Fate	155	0	b5	0	0	
+soad	Super moves	Enrique: Royal Blade	1b1	0	b6	0	0	
+soad	Super moves	Enrique: Justice Shield	1b3	0	b2	0	0	
+soad	Super moves	Enrique: The Judgement	1b1	0	b7	0	0	
+soad	Super moves	Gilder: Gunslinger	20e	0	b0	0	0	
+soad	Super moves	Gilder: Aura of Denial	20f	0	b3	0	0	
+soad	Super moves	Gilder: The Claudia	20e	0	b1	0	0	
+soad	Ship	Cannon 1	1590	0	u16	0	65535	soa.shipWeapons
+soad	Ship	Cannon 2	1592	0	u16	0	65535	soa.shipWeapons
+soad	Ship	Cannon 3	1594	0	u16	0	65535	soa.shipWeapons
+soad	Ship	Cannon 4	1596	0	u16	0	65535	soa.shipWeapons
+soad	Ship	Cannon 5	1598	0	u16	0	65535	soa.shipWeapons
+soad	Ship	Accessory 1	159a	0	u16	0	65535	soa.shipAccessories
+soad	Ship	Accessory 2	159c	0	u16	0	65535	soa.shipAccessories
+soad	Ship	Accessory 3	159e	0	u16	0	65535	soa.shipAccessories
+soad	Crew	Helmsman: Lawrence	23f1	0	b7	0	0	
+soad	Crew	Helmsman: Don	23f2	0	b0	0	0	
+soad	Crew	Engineer: Brabham	23f2	0	b1	0	0	
+soad	Crew	Engineer: Hans	23f2	0	b2	0	0	
+soad	Crew	Gunner: Belle	23f2	0	b3	0	0	
+soad	Crew	Gunner: Khazim	23f2	0	b4	0	0	
+soad	Crew	Lookout: Tikatika	23f2	0	b5	0	0	
+soad	Crew	Lookout: Domingo	23f2	0	b6	0	0	
+soad	Crew	Merchant: Osman	23f2	0	b7	0	0	
+soad	Crew	Merchant: Kalifa	23f3	0	b0	0	0	
+soad	Crew	Builder: Izmael	23f3	0	b1	0	0	
+soad	Crew	Builder: Kirala	23f3	0	b2	0	0	
+soad	Crew	Cook: Polly	23f3	0	b3	0	0	
+soad	Crew	Cook: Urala	23f3	0	b4	0	0	
+soad	Crew	Artisan: Ryu-kan	23f3	0	b5	0	0	
+soad	Crew	Artisan: Ilchymis	23f3	0	b6	0	0	
+soad	Crew	Sailor: Marco	23f3	0	b7	0	0	
+soad	Crew	Sailor: Robinson	23f4	0	b0	0	0	
+soad	Crew	Jester: Pow	23f4	0	b1	0	0	
+soad	Crew	Jester: Merida	23f4	0	b2	0	0	
+soad	Crew	Delegate: Moegi	23f4	0	b3	0	0	
+soad	Crew	Delegate: Pinta	23f4	0	b4	0	0	
+soad	Status	Cupil's form	33e	0	u8	0	255	soa.cupilTypes
+soad	Status	Chams given	340	0	u8	0	30	
+soad	Status	Abirik Chams given	33f	0	u8	0	3	
+soad	Status	Battles won	354	0	i16	0	30000	
+soad	Status	Times fled	356	0	i16	0	30000	
+soad	Status	Enemies defeated	360	0	i32	0	32767	
+soad	Status	Fish caught	3114	0	i32	0	99999999	
+soad	Status	Value of fish caught	3118	0	i32	0	99999999	
+soad	Weapons	Cutlass	364	50	invl	0	99	
+soad	Weapons	Pirate Cutlass	364	50	invl	1	99	
+soad	Weapons	Sky Cutlass	364	50	invl	2	99	
+soad	Weapons	Admiral Cutlass	364	50	invl	3	99	
+soad	Weapons	Assassin Blade	364	50	invl	4	99	
+soad	Weapons	Thunder Cutlass	364	50	invl	5	99	
+soad	Weapons	Iron-cutter	364	50	invl	6	99	
+soad	Weapons	Nasr Cutlass	364	50	invl	7	99	
+soad	Weapons	Sword of Daccat	364	50	invl	8	99	
+soad	Weapons	Hunter's Sword	364	50	invl	9	99	
+soad	Weapons	Stonecutter	364	50	invl	10	99	
+soad	Weapons	Dream Cutlass	364	50	invl	11	99	
+soad	Weapons	Windslicer	364	50	invl	12	99	
+soad	Weapons	Vorlik Blade	364	50	invl	13	99	
+soad	Weapons	Suiran Blade	364	50	invl	14	99	
+soad	Weapons	Soul Sword	364	50	invl	15	99	
+soad	Weapons	Boomerang	364	50	invl	16	99	
+soad	Weapons	Skywing	364	50	invl	17	99	
+soad	Weapons	Scout Wing	364	50	invl	18	99	
+soad	Weapons	Ice Splitter	364	50	invl	19	99	
+soad	Weapons	Leather Crescent	364	50	invl	20	99	
+soad	Weapons	Throwing Blade	364	50	invl	21	99	
+soad	Weapons	Hunting Arc	364	50	invl	22	99	
+soad	Weapons	Valuarang	364	50	invl	23	99	
+soad	Weapons	Yin Wing	364	50	invl	24	99	
+soad	Weapons	Dancing Arc	364	50	invl	25	99	
+soad	Weapons	Wing of Hope	364	50	invl	26	99	
+soad	Weapons	Storm Wing	364	50	invl	27	99	
+soad	Weapons	Moon Wing	364	50	invl	28	99	
+soad	Weapons	Hydra Wing	364	50	invl	29	99	
+soad	Weapons	Grendel Wing	364	50	invl	30	99	
+soad	Weapons	Flutter Blade	364	50	invl	31	99	
+soad	Weapons	Cupil	364	50	invl	32	99	
+soad	Weapons	Cupil Lance	364	50	invl	33	99	
+soad	Weapons	Cupil Star	364	50	invl	34	99	
+soad	Weapons	Cupicone	364	50	invl	35	99	
+soad	Weapons	Cupil Spear	364	50	invl	36	99	
+soad	Weapons	Cupil Blade	364	50	invl	37	99	
+soad	Weapons	Cupil Sword	364	50	invl	38	99	
+soad	Weapons	Cupil Cutlass	364	50	invl	39	99	
+soad	Weapons	Cupil Claymore	364	50	invl	40	99	
+soad	Weapons	Cupil Cannon	364	50	invl	41	99	
+soad	Weapons	Cupil Spike	364	50	invl	42	99	
+soad	Weapons	Cupil Weight	364	50	invl	43	99	
+soad	Weapons	Cupil Pan	364	50	invl	44	99	
+soad	Weapons	Cupil Club	364	50	invl	45	99	
+soad	Weapons	Cupil Hammer	364	50	invl	46	99	
+soad	Weapons	Final Cupil	364	50	invl	47	99	
+soad	Weapons	Artificial Arm	364	50	invl	48	99	
+soad	Weapons	Hook Hand	364	50	invl	49	99	
+soad	Weapons	Mace Hand	364	50	invl	50	99	
+soad	Weapons	Mining Arm	364	50	invl	51	99	
+soad	Weapons	Dragon Arm	364	50	invl	52	99	
+soad	Weapons	Beak Hand	364	50	invl	53	99	
+soad	Weapons	De Loco Drill	364	50	invl	54	99	
+soad	Weapons	Excavation Arm	364	50	invl	55	99	
+soad	Weapons	Ruin Arm	364	50	invl	56	99	
+soad	Weapons	Silver Arm	364	50	invl	57	99	
+soad	Weapons	Rapier	364	50	invl	58	99	
+soad	Weapons	Stoneblade	364	50	invl	59	99	
+soad	Weapons	Imperial Blade	364	50	invl	60	99	
+soad	Weapons	Serpent Strike	364	50	invl	61	99	
+soad	Weapons	Frostblade	364	50	invl	62	99	
+soad	Weapons	Blade of Slumber	364	50	invl	63	99	
+soad	Weapons	Gilder's Own	364	50	invl	64	99	
+soad	Weapons	Nasr Pistol	364	50	invl	65	99	
+soad	Weapons	Warrior's Pistol	364	50	invl	66	99	
+soad	Weapons	Valuan Pistol	364	50	invl	67	99	
+soad	Weapons	Marksman Gun	364	50	invl	68	99	
+soad	Weapons	Daccat Custom	364	50	invl	69	99	
+soad	Weapons	Gilder Special	364	50	invl	70	99	
+soad	Weapons	Tuna Cutlass	364	50	invl	71	99	
+soad	Weapons	Swirlmerang	364	50	invl	72	99	
+soad	Weapons	Sky Fang	364	50	invl	73	99	
+soad	Weapons	DUMMYBUKI [74]	364	50	invl	74	99	
+soad	Weapons	DUMMYBUKI [75]	364	50	invl	75	99	
+soad	Weapons	DUMMYBUKI [76]	364	50	invl	76	99	
+soad	Weapons	DUMMYBUKI [77]	364	50	invl	77	99	
+soad	Weapons	DUMMYBUKI [78]	364	50	invl	78	99	
+soad	Weapons	DUMMYBUKI [79]	364	50	invl	79	99	
+soad	Armor	Vyse's Uniform	4a4	50	invl	80	99	
+soad	Armor	Aika's Shorts	4a4	50	invl	81	99	
+soad	Armor	Fina's Robe	4a4	50	invl	82	99	
+soad	Armor	Drachma's Shirt	4a4	50	invl	83	99	
+soad	Armor	Enrique's Coat	4a4	50	invl	84	99	
+soad	Armor	Gilder's Mail	4a4	50	invl	85	99	
+soad	Armor	Light Robe	4a4	50	invl	86	99	
+soad	Armor	Valuan Uniform	4a4	50	invl	87	99	
+soad	Armor	Sailor Uniform	4a4	50	invl	88	99	
+soad	Armor	Mystic Dress	4a4	50	invl	89	99	
+soad	Armor	Valuan Armor	4a4	50	invl	90	99	
+soad	Armor	Elastamor	4a4	50	invl	91	99	
+soad	Armor	Raincoat	4a4	50	invl	92	99	
+soad	Armor	Nasrean Mail	4a4	50	invl	93	99	
+soad	Armor	Ceramic Armor	4a4	50	invl	94	99	
+soad	Armor	Agile Robe	4a4	50	invl	95	99	
+soad	Armor	Miner's Overalls	4a4	50	invl	96	99	
+soad	Armor	Fiber Robe	4a4	50	invl	97	99	
+soad	Armor	Golden Armor	4a4	50	invl	98	99	
+soad	Armor	Ixa'takan Armor	4a4	50	invl	99	99	
+soad	Armor	Naval Uniform	4a4	50	invl	100	99	
+soad	Armor	Nasr Uniform	4a4	50	invl	101	99	
+soad	Armor	Caravan Armor	4a4	50	invl	102	99	
+soad	Armor	Holy Robe	4a4	50	invl	103	99	
+soad	Armor	Daccat's Tunic	4a4	50	invl	104	99	
+soad	Armor	Battleworn Armor	4a4	50	invl	105	99	
+soad	Armor	Miracle Robe	4a4	50	invl	106	99	
+soad	Armor	Scale Mail	4a4	50	invl	107	99	
+soad	Armor	Soranchu Robe	4a4	50	invl	108	99	
+soad	Armor	Long Robe	4a4	50	invl	109	99	
+soad	Armor	Captain's Cloak	4a4	50	invl	110	99	
+soad	Armor	Blessed Robe	4a4	50	invl	111	99	
+soad	Armor	Insulated Mail	4a4	50	invl	112	99	
+soad	Armor	Vengeance Armor	4a4	50	invl	113	99	
+soad	Armor	Swift Dress	4a4	50	invl	114	99	
+soad	Armor	Gaia Cape	4a4	50	invl	115	99	
+soad	Armor	Robe of Faith	4a4	50	invl	116	99	
+soad	Armor	Plated Armor	4a4	50	invl	117	99	
+soad	Armor	Robe of Truth	4a4	50	invl	118	99	
+soad	Armor	Berzerker Mail	4a4	50	invl	119	99	
+soad	Armor	Light Dress	4a4	50	invl	120	99	
+soad	Armor	Focus Robe	4a4	50	invl	121	99	
+soad	Armor	Nasr Combat Mail	4a4	50	invl	122	99	
+soad	Armor	De Loco Armor	4a4	50	invl	123	99	
+soad	Armor	Maiden's Armor	4a4	50	invl	124	99	
+soad	Armor	Heavy Armor	4a4	50	invl	125	99	
+soad	Armor	Ancient Robe	4a4	50	invl	126	99	
+soad	Armor	De Loco Mail	4a4	50	invl	127	99	
+soad	Armor	Daccat's Armor	4a4	50	invl	128	99	
+soad	Armor	Moss Armor	4a4	50	invl	129	99	
+soad	Armor	Moonlight Robe	4a4	50	invl	130	99	
+soad	Armor	Silver Armor	4a4	50	invl	131	99	
+soad	Armor	Victory Mail	4a4	50	invl	132	99	
+soad	Armor	Flame Mantle	4a4	50	invl	133	99	
+soad	Armor	Female Armor	4a4	50	invl	134	99	
+soad	Armor	Ghost Mail	4a4	50	invl	135	99	
+soad	Armor	Light Coat	4a4	50	invl	136	99	
+soad	Armor	Fiber Mail	4a4	50	invl	137	99	
+soad	Armor	Moon Robe	4a4	50	invl	138	99	
+soad	Armor	DUMMYBOUGU [139]	4a4	50	invl	139	99	
+soad	Armor	DUMMYBOUGU [140]	4a4	50	invl	140	99	
+soad	Armor	DUMMYBOUGU [141]	4a4	50	invl	141	99	
+soad	Armor	DUMMYBOUGU [142]	4a4	50	invl	142	99	
+soad	Armor	DUMMYBOUGU [143]	4a4	50	invl	143	99	
+soad	Armor	DUMMYBOUGU [144]	4a4	50	invl	144	99	
+soad	Armor	DUMMYBOUGU [145]	4a4	50	invl	145	99	
+soad	Armor	DUMMYBOUGU [146]	4a4	50	invl	146	99	
+soad	Armor	DUMMYBOUGU [147]	4a4	50	invl	147	99	
+soad	Armor	DUMMYBOUGU [148]	4a4	50	invl	148	99	
+soad	Armor	DUMMYBOUGU [149]	4a4	50	invl	149	99	
+soad	Armor	DUMMYBOUGU [150]	4a4	50	invl	150	99	
+soad	Armor	DUMMYBOUGU [151]	4a4	50	invl	151	99	
+soad	Armor	DUMMYBOUGU [152]	4a4	50	invl	152	99	
+soad	Armor	DUMMYBOUGU [153]	4a4	50	invl	153	99	
+soad	Armor	DUMMYBOUGU [154]	4a4	50	invl	154	99	
+soad	Armor	DUMMYBOUGU [155]	4a4	50	invl	155	99	
+soad	Armor	DUMMYBOUGU [156]	4a4	50	invl	156	99	
+soad	Armor	DUMMYBOUGU [157]	4a4	50	invl	157	99	
+soad	Armor	DUMMYBOUGU [158]	4a4	50	invl	158	99	
+soad	Armor	DUMMYBOUGU [159]	4a4	50	invl	159	99	
+soad	Accessories	Gemstone Ring	5e4	50	invl	160	99	
+soad	Accessories	Prophet's Sand	5e4	50	invl	161	99	
+soad	Accessories	Meditation Ring	5e4	50	invl	162	99	
+soad	Accessories	Moondust Ring	5e4	50	invl	163	99	
+soad	Accessories	Lover's Ring	5e4	50	invl	164	99	
+soad	Accessories	Jade Swirl Ring	5e4	50	invl	165	99	
+soad	Accessories	Cupil Ring	5e4	50	invl	166	99	
+soad	Accessories	Warrior's Heart	5e4	50	invl	167	99	
+soad	Accessories	Throkryn's Scale	5e4	50	invl	168	99	
+soad	Accessories	Thryllak's Scale	5e4	50	invl	169	99	
+soad	Accessories	Marocca's Shell	5e4	50	invl	170	99	
+soad	Accessories	Burocca's Shell	5e4	50	invl	171	99	
+soad	Accessories	Crylhound's Claw	5e4	50	invl	172	99	
+soad	Accessories	Hunter's Hand	5e4	50	invl	173	99	
+soad	Accessories	Thief's Aura	5e4	50	invl	174	99	
+soad	Accessories	Quetya Feather	5e4	50	invl	175	99	
+soad	Accessories	Vigoro's Chain	5e4	50	invl	176	99	
+soad	Accessories	Sailor's Buckler	5e4	50	invl	177	99	
+soad	Accessories	Warrior's Rune	5e4	50	invl	178	99	
+soad	Accessories	Ancient Bracer	5e4	50	invl	179	99	
+soad	Accessories	Counter Bracer	5e4	50	invl	180	99	
+soad	Accessories	Defensive Aura	5e4	50	invl	181	99	
+soad	Accessories	Ivy Band	5e4	50	invl	182	99	
+soad	Accessories	Silvite Ring	5e4	50	invl	183	99	
+soad	Accessories	Gem of Fluidity	5e4	50	invl	184	99	
+soad	Accessories	Wind Gem Ring	5e4	50	invl	185	99	
+soad	Accessories	Eye of Truth	5e4	50	invl	186	99	
+soad	Accessories	Revered Voice	5e4	50	invl	187	99	
+soad	Accessories	Everlasting Gem	5e4	50	invl	188	99	
+soad	Accessories	Behemoth's Ring	5e4	50	invl	189	99	
+soad	Accessories	Constitution Gem	5e4	50	invl	190	99	
+soad	Accessories	Nomadic Veil	5e4	50	invl	191	99	
+soad	Accessories	Radiant Fur	5e4	50	invl	192	99	
+soad	Accessories	Sand Storm Ring	5e4	50	invl	193	99	
+soad	Accessories	Skull Cap	5e4	50	invl	194	99	
+soad	Accessories	Mage's Bane	5e4	50	invl	195	99	
+soad	Accessories	Blue Rogue Patch	5e4	50	invl	196	99	
+soad	Accessories	Assassin Ring	5e4	50	invl	197	99	
+soad	Accessories	Stealth Ring	5e4	50	invl	198	99	
+soad	Accessories	Dhabu Hide	5e4	50	invl	199	99	
+soad	Accessories	Ominous Mask	5e4	50	invl	200	99	
+soad	Accessories	Flash Ribbon	5e4	50	invl	201	99	
+soad	Accessories	The Unseen Hand	5e4	50	invl	202	99	
+soad	Accessories	Crescent Amulet	5e4	50	invl	203	99	
+soad	Accessories	Skyseer Goggles	5e4	50	invl	204	99	
+soad	Accessories	Nocturnal Sight	5e4	50	invl	205	99	
+soad	Accessories	Critical Vision	5e4	50	invl	206	99	
+soad	Accessories	Gem of Purity	5e4	50	invl	207	99	
+soad	Accessories	Shard of Purity	5e4	50	invl	208	99	
+soad	Accessories	Fortune Ring	5e4	50	invl	209	99	
+soad	Accessories	Black Map	5e4	50	invl	210	99	
+soad	Accessories	White Map	5e4	50	invl	211	99	
+soad	Accessories	Captain's Hat	5e4	50	invl	212	99	
+soad	Accessories	Mesh Tights	5e4	50	invl	213	99	
+soad	Accessories	Black Eyepatch	5e4	50	invl	214	99	
+soad	Accessories	Silver Veil	5e4	50	invl	215	99	
+soad	Accessories	Imperial Crest	5e4	50	invl	216	99	
+soad	Accessories	Gilder's Amulet	5e4	50	invl	217	99	
+soad	Accessories	Valuan Medallion	5e4	50	invl	218	99	
+soad	Accessories	Immunity Ring	5e4	50	invl	219	99	
+soad	Accessories	Thermo Ring	5e4	50	invl	220	99	
+soad	Accessories	Slayer Ring	5e4	50	invl	221	99	
+soad	Accessories	Chance Ring	5e4	50	invl	222	99	
+soad	Accessories	DUMMYACCESARRY [223]	5e4	50	invl	223	99	
+soad	Accessories	DUMMYACCESARRY [224]	5e4	50	invl	224	99	
+soad	Accessories	DUMMYACCESARRY [225]	5e4	50	invl	225	99	
+soad	Accessories	DUMMYACCESARRY [226]	5e4	50	invl	226	99	
+soad	Accessories	DUMMYACCESARRY [227]	5e4	50	invl	227	99	
+soad	Accessories	DUMMYACCESARRY [228]	5e4	50	invl	228	99	
+soad	Accessories	DUMMYACCESARRY [229]	5e4	50	invl	229	99	
+soad	Accessories	DUMMYACCESARRY [230]	5e4	50	invl	230	99	
+soad	Accessories	DUMMYACCESARRY [231]	5e4	50	invl	231	99	
+soad	Accessories	DUMMYACCESARRY [232]	5e4	50	invl	232	99	
+soad	Accessories	DUMMYACCESARRY [233]	5e4	50	invl	233	99	
+soad	Accessories	DUMMYACCESARRY [234]	5e4	50	invl	234	99	
+soad	Accessories	DUMMYACCESARRY [235]	5e4	50	invl	235	99	
+soad	Accessories	DUMMYACCESARRY [236]	5e4	50	invl	236	99	
+soad	Accessories	DUMMYACCESARRY [237]	5e4	50	invl	237	99	
+soad	Accessories	DUMMYACCESARRY [238]	5e4	50	invl	238	99	
+soad	Accessories	DUMMYACCESARRY [239]	5e4	50	invl	239	99	
+soad	Items	Sacri Crystal	724	50	invl	240	99	
+soad	Items	Sacres Crystal	724	50	invl	241	99	
+soad	Items	Sacrum Crystal	724	50	invl	242	99	
+soad	Items	Sacrulen Crystal	724	50	invl	243	99	
+soad	Items	Magic Droplet	724	50	invl	244	99	
+soad	Items	Magic Dew	724	50	invl	245	99	
+soad	Items	Aura of Valor	724	50	invl	246	99	
+soad	Items	Soul Crystal	724	50	invl	247	99	
+soad	Items	Unholy Dagger	724	50	invl	248	99	
+soad	Items	Curia Crystal	724	50	invl	249	99	
+soad	Items	Risan Crystal	724	50	invl	250	99	
+soad	Items	Riselem Crystal	724	50	invl	251	99	
+soad	Items	Glyph of Might	724	50	invl	252	99	
+soad	Items	Glyph of Speed	724	50	invl	253	99	
+soad	Items	Healing Salve	724	50	invl	254	99	
+soad	Items	Chalice of Blood	724	50	invl	255	99	
+soad	Items	Windsong Orb	724	50	invl	256	99	
+soad	Items	Winter Orb	724	50	invl	257	99	
+soad	Items	Moonberry	724	50	invl	258	99	
+soad	Items	Cham	724	50	invl	259	99	
+soad	Items	Paranta Seed	724	50	invl	260	99	
+soad	Items	Icyl Seed	724	50	invl	261	99	
+soad	Items	Zaal Seed	724	50	invl	262	99	
+soad	Items	Dexus Seed	724	50	invl	263	99	
+soad	Items	Sylph Seed	724	50	invl	264	99	
+soad	Items	Vidal Seed	724	50	invl	265	99	
+soad	Items	Magus Seed	724	50	invl	266	99	
+soad	Items	Pyri Box	724	50	invl	267	99	
+soad	Items	Pyrum Box	724	50	invl	268	99	
+soad	Items	Crystales Box	724	50	invl	269	99	
+soad	Items	Crystalen Box	724	50	invl	270	99	
+soad	Items	Wevles Box	724	50	invl	271	99	
+soad	Items	Wevlen Box	724	50	invl	272	99	
+soad	Items	Electri Box	724	50	invl	273	99	
+soad	Items	Electrum Box	724	50	invl	274	99	
+soad	Items	Sacri Box	724	50	invl	275	99	
+soad	Items	Sacrum Box	724	50	invl	276	99	
+soad	Items	Riselem Box	724	50	invl	277	99	
+soad	Items	Sylenis Box	724	50	invl	278	99	
+soad	Items	Panika Box	724	50	invl	279	99	
+soad	Items	Driln Box	724	50	invl	280	99	
+soad	Items	Slipara Box	724	50	invl	281	99	
+soad	Items	Eternum Box	724	50	invl	282	99	
+soad	Items	Rune of Ill Omen	724	50	invl	283	99	
+soad	Items	Golden Mask	724	50	invl	284	99	
+soad	Items	Sky Sardis	724	50	invl	285	99	
+soad	Items	Red Sardis	724	50	invl	286	99	
+soad	Items	Flying Fish	724	50	invl	287	99	
+soad	Items	Spiked Sunfish	724	50	invl	288	99	
+soad	Items	Abirik Cham	724	50	invl	289	99	
+soad	Items	Chom	724	50	invl	290	99	
+soad	Items	Gold Pollen	724	50	invl	291	99	
+soad	Items	Ilchymix	724	50	invl	292	99	
+soad	Items	Orb of Serenity	724	50	invl	293	99	
+soad	Items	Kabal Skewer	724	50	invl	294	99	
+soad	Items	Mom's Skewer	724	50	invl	295	99	
+soad	Items	Tropica	724	50	invl	296	99	
+soad	Items	Urala's Lunch	724	50	invl	297	99	
+soad	Items	Polly Special	724	50	invl	298	99	
+soad	Items	Magillex Idol	724	50	invl	299	99	
+soad	Items	Pharax Idol	724	50	invl	300	99	
+soad	Items	Euconyx Idol	724	50	invl	301	99	
+soad	Items	DUMMY [302]	724	50	invl	302	99	
+soad	Items	DUMMY [303]	724	50	invl	303	99	
+soad	Items	DUMMY [304]	724	50	invl	304	99	
+soad	Items	Drajik Fish	724	50	invl	305	99	
+soad	Items	Kite Ray	724	50	invl	306	99	
+soad	Items	Stealth Ray	724	50	invl	307	99	
+soad	Items	Spear Squid	724	50	invl	308	99	
+soad	Items	Drill Squid	724	50	invl	309	99	
+soad	Items	Grule	724	50	invl	310	99	
+soad	Items	Rainbow Grule	724	50	invl	311	99	
+soad	Items	Sky Jellyfish	724	50	invl	312	99	
+soad	Items	Silverfish	724	50	invl	313	99	
+soad	Items	Romuhai Fish	724	50	invl	314	99	
+soad	Items	Hamahai Fish	724	50	invl	315	99	
+soad	Items	Nerath Eel	724	50	invl	316	99	
+soad	Items	Great Nerath Eel	724	50	invl	317	99	
+soad	Items	Red Dragon	724	50	invl	318	99	
+soad	Items	Gold Dragon	724	50	invl	319	99	
+soad	Key items	Green Crystal	864	50	invl	320	99	
+soad	Key items	Red Crystal	864	50	invl	321	99	
+soad	Key items	Purple Crystal	864	50	invl	322	99	
+soad	Key items	Blue Crystal	864	50	invl	323	99	
+soad	Key items	Yellow Crystal	864	50	invl	324	99	
+soad	Key items	Green Moon Stone	864	50	invl	326	99	
+soad	Key items	Red Moon Stone	864	50	invl	327	99	
+soad	Key items	Purple Moon Stone	864	50	invl	328	99	
+soad	Key items	Blue Moon Stone	864	50	invl	329	99	
+soad	Key items	Yellow Moon Stone	864	50	invl	330	99	
+soad	Key items	Silver Moon Stone	864	50	invl	331	99	
+soad	Key items	Underwater Suit	864	50	invl	332	99	
+soad	Key items	Note in a Bottle	864	50	invl	333	99	
+soad	Key items	Cannon Room Key	864	50	invl	334	99	
+soad	Key items	Ship Schematics	864	50	invl	335	99	
+soad	Key items	Gonzales' Map	864	50	invl	336	99	
+soad	Key items	Pedro's Map	864	50	invl	337	99	
+soad	Key items	Alfonso's Key	864	50	invl	338	99	
+soad	Key items	Golden Man's Eye	864	50	invl	339	99	
+soad	Key items	Great Bird's Eye	864	50	invl	340	99	
+soad	Key items	Raw Moon Stone	864	50	invl	341	99	
+soad	Key items	Daccat's Coin	864	50	invl	342	99	
+soad	Key items	Kabal	864	50	invl	344	99	
+soad	Key items	Gentum	864	50	invl	345	99	
+soad	Key items	Khale	864	50	invl	346	99	
+soad	Key items	Valuan Passport	864	50	invl	348	99	
+soad	Key items	Moon Stone Fuel	864	50	invl	349	99	
+soad	Key items	Clara's Purse	864	50	invl	350	99	
+soad	Key items	Book of Polarity	864	50	invl	351	99	
+soad	Key items	Velorium [352]	864	50	invl	352	99	
+soad	Key items	Velorium [353]	864	50	invl	353	99	
+soad	Key items	Harbor Key	864	50	invl	355	99	
+soad	Key items	Magic Cannon	864	50	invl	356	99	
+soad	Key items	Wages	864	50	invl	357	99	
+soad	Key items	Grapor Meat	864	50	invl	358	99	
+soad	Key items	Domingo's Title	864	50	invl	359	99	
+soad	Key items	Moonfish	864	50	invl	360	99	
+soad	Key items	Black Spot [361]	864	50	invl	361	99	
+soad	Key items	Black Spot [362]	864	50	invl	362	99	
+soad	Key items	Black Spot [363]	864	50	invl	363	99	
+soad	Key items	Black Spot [364]	864	50	invl	364	99	
+soad	Ship items	Bomb	9a4	1e	invl	480	99	
+soad	Ship items	Big Bomb	9a4	1e	invl	481	99	
+soad	Ship items	Concussion Bomb	9a4	1e	invl	482	99	
+soad	Ship items	Shredder Bomb	9a4	1e	invl	483	99	
+soad	Ship items	Pyro Bomb	9a4	1e	invl	484	99	
+soad	Ship items	Frost Bomb	9a4	1e	invl	485	99	
+soad	Ship items	Silencer Bomb	9a4	1e	invl	486	99	
+soad	Ship items	Thunder Bomb	9a4	1e	invl	487	99	
+soad	Ship items	Electro Bomb	9a4	1e	invl	488	99	
+soad	Ship items	Wave Bomb	9a4	1e	invl	489	99	
+soad	Ship items	Repair Kit	9a4	1e	invl	490	99	
+soad	Ship items	Deluxe Kit	9a4	1e	invl	491	99	
+soad	Ship items	Magic Kit	9a4	1e	invl	492	99	
+soad	Ship items	Complete Kit	9a4	1e	invl	493	99	
+soad	Ship items	Gear Grease	9a4	1e	invl	494	99	
+soad	Ship items	Thermal Grease	9a4	1e	invl	495	99	
+soad	Ship items	Captain's Stripe	9a4	1e	invl	496	99	
+soad	Ship items	Apa Wax	9a4	1e	invl	497	99	
+soad	Ship items	Apo Wax	9a4	1e	invl	498	99	
+soad	Ship items	Speed Wax	9a4	1e	invl	499	99	
+soad	Ship items	Hybrid Wax	9a4	1e	invl	500	99	
+soad	Ship items	Heat Sensor	9a4	1e	invl	501	99	
+soad	Ship items	Rudder Grease	9a4	1e	invl	502	99	
+soad	Ship items	Machine Oil	9a4	1e	invl	503	99	
+soad	Ship items	Light Alloy	9a4	1e	invl	504	99	
+soad	Ship items	Hex Shell	9a4	1e	invl	505	99	
+soad	Ship items	Magic Shell	9a4	1e	invl	506	99	
+soad	Ship items	Gold Bullion	9a4	1e	invl	507	99	
+soad	Ship items	Crystal Ball	9a4	1e	invl	508	99	
+soad	Ship items	Magic Cannon	9a4	1e	invl	509	99	
+soad	Ship weapons	Main Cannon	a1c	28	invl	400	99	
+soad	Ship weapons	Standard Cannon	a1c	28	invl	401	99	
+soad	Ship weapons	Heavy Cannon	a1c	28	invl	402	99	
+soad	Ship weapons	G-Type Cannon	a1c	28	invl	403	99	
+soad	Ship weapons	B-Type Cannon	a1c	28	invl	404	99	
+soad	Ship weapons	Prototype Cannon	a1c	28	invl	405	99	
+soad	Ship weapons	Advanced Cannon	a1c	28	invl	406	99	
+soad	Ship weapons	Yamato Spirit	a1c	28	invl	407	99	
+soad	Ship weapons	Ancient Cannon	a1c	28	invl	408	99	
+soad	Ship weapons	X Cannon	a1c	28	invl	409	99	
+soad	Ship weapons	3'Cannon	a1c	28	invl	418	99	
+soad	Ship weapons	5'Cannon	a1c	28	invl	419	99	
+soad	Ship weapons	Light Torpedo	a1c	28	invl	420	99	
+soad	Ship weapons	Guided Torpedo	a1c	28	invl	421	99	
+soad	Ship weapons	Shock Torpedo	a1c	28	invl	422	99	
+soad	Ship weapons	Hunter Torpedo	a1c	28	invl	423	99	
+soad	Ship weapons	Valuan Torpedo	a1c	28	invl	424	99	
+soad	Ship weapons	Heavy Torpedo	a1c	28	invl	425	99	
+soad	Ship weapons	Serpent Torpedo	a1c	28	invl	426	99	
+soad	Ship weapons	Flash Torpedo	a1c	28	invl	427	99	
+soad	Ship weapons	Arcwhale Torpedo	a1c	28	invl	428	99	
+soad	Ship weapons	Dragon Torpedo	a1c	28	invl	429	99	
+soad	Ship weapons	Harpoon Cannon	a1c	28	invl	430	99	
+soad	Ship weapons	MoonStone Cannon	a1c	28	invl	431	99	
+soad	Ship weapons	Moon Cannon	a1c	28	invl	432	99	
+soad	Ship weapons	Moon Gun	a1c	28	invl	433	99	
+soad	Ship weapons	Moon Torpedo	a1c	28	invl	434	99	
+soad	Ship weapons	Pyril Cannon	a1c	28	invl	435	99	
+soad	Ship weapons	Wevl Cannon	a1c	28	invl	436	99	
+soad	Ship weapons	Electril Torpedo	a1c	28	invl	437	99	
+soad	Ship weapons	Crystil Cannon	a1c	28	invl	438	99	
+soad	Ship weapons	Kazai Gun	a1c	28	invl	439	99	
+soad	Ship accessories	Rogue Figure	abc	28	invl	440	99	
+soad	Ship accessories	Pryn Figure	abc	28	invl	441	99	
+soad	Ship accessories	Pyrynn Figure	abc	28	invl	442	99	
+soad	Ship accessories	Arcwhale Figure	abc	28	invl	443	99	
+soad	Ship accessories	Quetya Figure	abc	28	invl	444	99	
+soad	Ship accessories	Giant Figure	abc	28	invl	445	99	
+soad	Ship accessories	Bluheim Figure	abc	28	invl	446	99	
+soad	Ship accessories	Goddess Figure	abc	28	invl	447	99	
+soad	Ship accessories	Vyse Figure	abc	28	invl	448	99	
+soad	Ship accessories	Spherical Figure	abc	28	invl	449	99	
+soad	Ship accessories	Engine Cover	abc	28	invl	450	99	
+soad	Ship accessories	Turbo Kit	abc	28	invl	451	99	
+soad	Ship accessories	Bore-up Kit	abc	28	invl	452	99	
+soad	Ship accessories	Twin Propellers	abc	28	invl	453	99	
+soad	Ship accessories	Air Intake	abc	28	invl	454	99	
+soad	Ship accessories	Twin Turbo	abc	28	invl	455	99	
+soad	Ship accessories	Timing Valve	abc	28	invl	456	99	
+soad	Ship accessories	Triple Turbo	abc	28	invl	457	99	
+soad	Ship accessories	High Torque Kit	abc	28	invl	458	99	
+soad	Ship accessories	Double Shaft	abc	28	invl	459	99	
+soad	Ship accessories	Armored Deck	abc	28	invl	460	99	
+soad	Ship accessories	Steel Deck	abc	28	invl	461	99	
+soad	Ship accessories	Slanted Deck	abc	28	invl	462	99	
+soad	Ship accessories	Compound Deck	abc	28	invl	463	99	
+soad	Ship accessories	Heavy Armor Deck	abc	28	invl	464	99	
+soad	Ship accessories	Alloy Deck	abc	28	invl	465	99	
+soad	Ship accessories	Dragon Deck	abc	28	invl	466	99	
+soad	Ship accessories	Ancient Deck	abc	28	invl	467	99	
+soad	Ship accessories	Silver Deck	abc	28	invl	468	99	
+soad	Ship accessories	Sparkling Deck	abc	28	invl	469	99	
+soad	Ship accessories	Intercom	abc	28	invl	470	99	
+soad	Ship accessories	Enhanced Kitchen	abc	28	invl	471	99	
+soad	Ship accessories	Floor Heater	abc	28	invl	472	99	
+soad	Ship accessories	Air Purifier	abc	28	invl	473	99	
+soad	Ship accessories	Yafutoman Alcove	abc	28	invl	474	99	
+soad	Ship accessories	Soundproofing	abc	28	invl	475	99	
+soad	Ship accessories	Expensive Wheel	abc	28	invl	476	99	
+soad	Ship accessories	Chandelier	abc	28	invl	477	99	
+soad	Ship accessories	Wooden Doll	abc	28	invl	478	99	
+soad	Ship accessories	Indoor Plant	abc	28	invl	479	99	
 re0	Status	Difficulty	16af	0	u8	0	255	re0.difficulties
 re0	Rewards	Leech Hunter	16ab	0	b0	0	0	
 re0	Rewards	Closet Key	16ab	0	b1	0	0	

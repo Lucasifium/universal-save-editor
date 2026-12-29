@@ -2,13 +2,15 @@
 //! 32-byte header (01 33 79 C9 for Sophie, 01 33 A1 3D for Firis), then root blocks that each
 //! start with a little-endian size and a zero-terminated name; inside them, tagged nodes keep
 //! big-endian values. There is no checksum. Layout follows the Universal Koei Tecmo Save Editor
-//! by Sanrenan (MIT).
+//! by Sanrenan (MIT). Atelier Escha & Logy Plus on the PS Vita (`USR-DATA0000`..., 68 2A 33 01) has the
+//! same root blocks, with the Cole straight behind the name of its own block, in little-endian order.
 
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
 pub const SOPHIE: &str = "Atelier Sophie save";
 pub const FIRIS: &str = "Atelier Firis save";
+pub const ESCHA: &str = "Atelier Escha & Logy save";
 
 fn le32(d: &[u8], at: usize) -> usize {
     d.get(at..at + 4).map_or(usize::MAX, |b| u32::from_le_bytes([b[0], b[1], b[2], b[3]]) as usize)
@@ -69,11 +71,24 @@ fn locate(d: &[u8]) -> Option<(&'static str, usize, Option<usize>)> {
     Some((name, cole, tickets))
 }
 
+/// Where the Cole of an Escha & Logy save is.
+fn escha(d: &[u8]) -> Option<usize> {
+    if d.len() != 409_600 || !d.starts_with(&[0x68, 0x2A, 0x33, 0x01]) {
+        return None;
+    }
+    roots(d)?.into_iter().find(|r| r.0 == "money" && r.2 - r.1 == 14).map(|r| r.1 + 10)
+}
+
 pub fn looks(d: &[u8]) -> bool {
-    locate(d).is_some()
+    escha(d).is_some() || locate(d).is_some()
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
+    if let Some(cole) = escha(d) {
+        let mut b = Builder::new(d);
+        b.ranged(&["Resources", "Cole"], cole, Kind::U32, 0, 999_999);
+        return Ok(b.finish(ESCHA, Checksum::None).with_note(crate::i18n::tx("Close the game first.")));
+    }
     let (name, cole, tickets) = locate(d).ok_or("not an Atelier Sophie or Firis save")?;
     let mut b = Builder::new(d);
     b.big_endian = true;
@@ -83,4 +98,29 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.ranged(&["Resources", "Tess exchange tickets"], t, Kind::U32, 0, 9_999);
     }
     Ok(b.finish(name, Checksum::None).with_note(crate::i18n::tx("Close the game first. The saves have no checksum; item qualities and recipes are not touched.")))
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn escha_and_logy_cole() {
+        let mut d = vec![0u8; 409_600];
+        d[..4].copy_from_slice(&[0x68, 0x2A, 0x33, 0x01]);
+        d[32..46].copy_from_slice(b"\x0E\0\0\0event\0\x01\x02\x03\x04");
+        // The real saves have 28 blocks.
+        for at in (60..60 + 26 * 14).step_by(14) {
+            d[at..at + 14].copy_from_slice(b"\x0E\0\0\0other\0\0\0\0\0");
+        }
+        d[46..60].copy_from_slice(b"\x0E\0\0\0money\0\x11\x9B\0\0");
+        let mut doc = parse(&d).unwrap();
+        assert_eq!((doc.kind_name.as_str(), &doc.view["Resources"]["Cole"]), (ESCHA, &serde_json::json!(39_697)));
+        assert_eq!(doc.to_bytes().unwrap(), d);
+        doc.set("/Resources/Cole", 999_999.into()).unwrap();
+        assert!(doc.set("/Resources/Cole", 1_000_000.into()).is_err());
+        assert_eq!(parse(&doc.to_bytes().unwrap()).unwrap().view["Resources"]["Cole"], 999_999);
+        d[50] = b'M';
+        assert!(!looks(&d));
+    }
 }

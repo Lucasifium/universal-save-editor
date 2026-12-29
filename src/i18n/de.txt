@@ -76902,6 +76902,72 @@ Game screen: money and items
 Game screen: toilet paper and premium coins
 = Spielansicht: Toilettenpapier und Premiummünzen
 
+A save from an emulator or a dump of your own console.
+= Ein Spielstand aus einem Emulator oder von deiner eigenen Konsole.
+
+Extra stage 1 unlocked
+= Zusatzlevel 1 freigeschaltet
+
+Extra stage 2 unlocked
+= Zusatzlevel 2 freigeschaltet
+
+99Vidas mode unlocked
+= 99Vidas-Modus freigeschaltet
+
+Punch combo
+= Schlagkombo
+
+Kick combo
+= Trittkombo
+
+Punch blitz
+= Schlag-Blitz
+
+Kick blitz
+= Tritt-Blitz
+
+A Dreamcast memory card save (.vms or .dci). You can change the money.
+= Ein Spielstand von einer Dreamcast-Speicherkarte (.vms oder .dci). Das Geld lässt sich ändern.
+
+A save taken off the console unlocked. Items are shown by their number, and only those you own are listed.
+= Ein unverschlüsselt von der Konsole kopierter Spielstand. Gegenstände erscheinen mit ihrer Nummer, und nur die in deinem Besitz sind aufgeführt.
+
+A save taken off the console unlocked. The level follows the experience and is only shown.
+= Ein unverschlüsselt von der Konsole kopierter Spielstand. Die Stufe richtet sich nach der Erfahrung und wird nur angezeigt.
+
+A save taken off the console unlocked. You can change the Cole.
+= Ein unverschlüsselt von der Konsole kopierter Spielstand. Die Cole lassen sich ändern.
+
+A decrypted profile1.dat. Weapons fill the slots from Weapon 1 with no gaps.
+= Eine entschlüsselte profile1.dat. Waffen belegen die Plätze ab Waffe 1 ohne Lücken.
+
+A Dreamcast memory card save (.vms or .dci). An item set to 0 leaves the bag, and any other item can be added.
+= Ein Spielstand von einer Dreamcast-Speicherkarte (.vms oder .dci). Ein Gegenstand mit 0 verschwindet aus der Tasche, und jeder andere lässt sich hinzufügen.
+
+Game screen: the stars and the favorite mark of every minigame
+= Spielansicht: die Sterne und die Favoritenmarkierung jedes Minispiels
+
+Game screen: XP, every character's unlock and attack upgrades, the unlocked stages, and the lives and continues of the run in progress
+= Spielansicht: EP, Freischaltung und Angriffsverbesserungen jeder Figur, die freigeschalteten Level sowie Leben und Continues des laufenden Durchgangs
+
+Game screen: funds and the quantity of every item you own
+= Spielansicht: Geldmittel und die Menge jedes Gegenstands in deinem Besitz
+
+Game screen: Cole, and each character's experience, stats and friendship
+= Spielansicht: Cole sowie Erfahrung, Werte und Freundschaft jeder Figur
+
+Game screen: Cole
+= Spielansicht: Cole
+
+Game screen: Cole, and each character's experience and stats
+= Spielansicht: Cole sowie Erfahrung und Werte jeder Figur
+
+Game screen: health, max health and Whimsical Stars, and each weapon's type, level, energy and ammo
+= Spielansicht: Gesundheit, maximale Gesundheit und Whimsical Stars sowie Typ, Stufe, Energie und Munition jeder Waffe
+
+Game screen: gold, every character's level, stats, magic and equipment, items, crew, the ship's cannons and accessories, and super moves
+= Spielansicht: Gold, Stufe, Werte, Magie und Ausrüstung jeder Figur, Gegenstände, Crew, Kanonen und Zubehör des Schiffs und Spezialattacken
+
 Medals, sound and ranking. Close the emulator first.
 = Medaillen, Ton und Rangliste. Schließe zuerst den Emulator.
 
@@ -77297,6 +77363,12 @@ Game screen: the money and loan of every company
 
 Game screen: the resources of every player, and the experience, skills and armies of every hero
 = Spielansicht: die Ressourcen jedes Spielers sowie Erfahrung, Fertigkeiten und Armeen jedes Helden
+
+The capsules have the names that the save gives them.
+= Die Kapseln tragen die Namen, die der Spielstand ihnen gibt.
+
+Game screen: each slot's health and which data capsules you have collected
+= Spielansicht: die Gesundheit jedes Platzes und die gesammelten Datenkapseln
 
 Game screen: health and energy
 = Spielansicht: Gesundheit und Energie
