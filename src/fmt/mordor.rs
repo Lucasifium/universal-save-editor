@@ -20,7 +20,7 @@ const LEVEL: usize = 0x1c4b;
 const XP: usize = 0x1c50;
 const POINTS: usize = 0x1c5f;
 /// Two numbers behind them that every save has.
-const FIXED: (usize, [u8; 9]) = (0x1c64, [0x04, 0x5f, 0x01, 0, 0, 0, 0x98, 0x55, 0]);
+const FIXED: (usize, [u8; 9]) = (0x1c64, [0x04, 0x5f, 0x01, 0, 0, 0, 0, 0x98, 0x55]);
 
 /// The data of the chunks from `at` on, and where they end.
 fn chunks(d: &[u8], mut at: usize, end: usize) -> (Vec<([u8; 4], Range<usize>)>, usize) {
@@ -55,11 +55,9 @@ fn games(d: &[u8]) -> Option<Vec<Vec<([u8; 4], Range<usize>)>>> {
         if start < from {
             continue;
         }
-        let (head, after) = chunks(d, start, end);
-        if head.len() != 1 {
-            continue;
-        }
-        let (rest, to) = chunks(d, after + 4, end);
+        let (head, _) = chunks(d, start, end);
+        let Some((_, first)) = head.first() else { continue };
+        let (rest, to) = chunks(d, first.end + 4, end);
         if rest.len() > 5 {
             from = to;
             out.push(rest);

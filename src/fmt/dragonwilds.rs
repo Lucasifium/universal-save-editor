@@ -70,7 +70,7 @@ fn info(d: &[u8]) -> Option<Vec<(&str, usize)>> {
         return None;
     }
     let values = at + 4 + 4 * n + 4;
-    names.into_iter().enumerate().map(|(i, name)| Some((name, (values + u32_at(d, at + 4 + 4 * i)? as usize)))).collect()
+    names.into_iter().enumerate().map(|(i, name)| Some((name, values.checked_add(u32_at(d, at + 4 + 4 * i)? as usize)?))).collect()
 }
 
 /// The difficulty settings and every place each one is kept in.
@@ -82,7 +82,7 @@ fn settings(d: &[u8]) -> Option<Vec<(String, Vec<usize>)>> {
         let mut places = vec![at];
         let key = [name.as_bytes(), b"\0\x05\0\0\0None\0"].concat();
         places.extend(memchr::memmem::find_iter(&d[glob.clone()], &key).map(|i| glob.start + i + key.len()));
-        if places.iter().all(|&p| p + 4 <= d.len()) {
+        if places.iter().all(|&p| u32_at(d, p).is_some()) {
             out.push((short.to_string(), places));
         }
     }

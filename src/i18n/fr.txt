@@ -70250,3 +70250,210 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 
 {0}: bonuses
 = {0} : bonus
+
+AC60000.sl2 from %APPDATA%\\ArmoredCore6\\<SteamID>. COAM, loghunt points and the best rank of each replay mission. Close the game first and let Steam Cloud finish.
+= AC60000.sl2 dans %APPDATA%\ArmoredCore6\<SteamID>. COAM, points de chasse aux données et meilleur rang de chaque mission rejouable. Fermez d'abord le jeu et laissez Steam Cloud terminer.
+
+SpSave_v2_<n>.sgd from Steam\\userdata\\<id>\\209000\\remote. Experience, level and difficulty. Close the game first and let Steam Cloud finish.
+= SpSave_v2_<n>.sgd dans Steam\userdata\<id>\209000\remote. Expérience, niveau et difficulté. Fermez d'abord le jeu et laissez Steam Cloud terminer.
+
+Saves from Saved Games\\Quantic Dream\\Detroit Become Human. A checkpoint has how the characters get along, from -100 to 100, and what has happened so far. Options.qdsav has the Extras menu and the magazines you have read. Close the game first.
+= Sauvegardes de Saved Games\Quantic Dream\Detroit Become Human. Un point de contrôle contient l'entente entre les personnages, de -100 à 100, et ce qui s'est passé jusque-là. Options.qdsav contient le menu Extras et les magazines lus. Fermez d'abord le jeu.
+
+Save files from Documents\\Marvel's Spider-Man 2. Skill points and tech parts. Close the game first.
+= Sauvegardes de Documents\Marvel's Spider-Man 2. Points de compétence et pièces technologiques. Fermez d'abord le jeu.
+
+Save files from Documents\\Marvel's Spider-Man Miles Morales. Experience, skill points, activity tokens and tech parts. Close the game first.
+= Sauvegardes de Documents\Marvel's Spider-Man Miles Morales. Expérience, points de compétence, jetons d'activité et pièces technologiques. Fermez d'abord le jeu.
+
+Save files from Documents\\Marvel's Spider-Man Remastered. Experience, skill points and tokens. Close the game first.
+= Sauvegardes de Documents\Marvel's Spider-Man Remastered. Expérience, points de compétence et jetons. Fermez d'abord le jeu.
+
+save_<id>.sav from %APPDATA%\\Games By Malcs\\Melvor Idle 2. Gold and other currencies, skill experience and the items in your bank. The total level follows. Close the game first.
+= save_<id>.sav dans %APPDATA%\Games By Malcs\Melvor Idle 2. Or et autres monnaies, expérience des compétences et objets de votre banque. Le niveau total suit. Fermez d'abord le jeu.
+
+gamedata.sav from Steam\\userdata\\<id>\\241930\\remote. Level, experience, ability points and Mirian for both games in the file. Close the game first and let Steam Cloud finish.
+= gamedata.sav dans Steam\userdata\<id>\241930\remote. Niveau, expérience, points de capacité et Mirian des deux parties du fichier. Fermez d'abord le jeu et laissez Steam Cloud terminer.
+
+World saves from %LOCALAPPDATA%\\RSDragonwilds\\Saved\\SaveGames. What lies in chests and the custom difficulty settings. Close the game first.
+= Sauvegardes de monde de %LOCALAPPDATA%\RSDragonwilds\Saved\SaveGames. Le contenu des coffres et les réglages de difficulté personnalisée. Fermez d'abord le jeu.
+
+World files (.db) from %APPDATA%\\Axolot Games\\Scrap Mechanic\\User\\User_<id>\\Save. How many of each item you carry and keep in chests. Tools are left alone. Close the game first.
+= Fichiers de monde (.db) de %APPDATA%\Axolot Games\Scrap Mechanic\User\User_<id>\Save. Le nombre de chaque objet porté ou rangé dans les coffres. Les outils ne sont pas modifiés. Fermez d'abord le jeu.
+
+SaveGameData files from %LOCALAPPDATA%\\SilentHill2\\Saved\\SaveGames. Health, drinks, syringes and ammunition. You can change an amount once you have picked up at least one. Close the game first.
+= Fichiers SaveGameData de %LOCALAPPDATA%\SilentHill2\Saved\SaveGames. Santé, boissons, seringues et munitions. Une quantité peut être changée une fois que vous en avez ramassé au moins une. Fermez d'abord le jeu.
+
+Player.sav from %LOCALAPPDATA%\\SurrounDead\\Saved\\SaveGames\\<slot>. Level, skill points, passive skills and needs. Close the game first.
+= Player.sav dans %LOCALAPPDATA%\SurrounDead\Saved\SaveGames\<slot>. Niveau, points de compétence, compétences passives et besoins. Fermez d'abord le jeu.
+
+COAM
+= COAM
+
+Loghunt points
+= Points de chasse aux données
+
+Connor and Hank
+= Connor et Hank
+
+Kara and Alice
+= Kara et Alice
+
+Connor: software instability
+= Connor : instabilité logicielle
+
+Connor and Amanda
+= Connor et Amanda
+
+Kara and Luther
+= Kara et Luther
+
+Markus and North
+= Markus et North
+
+Markus and Josh
+= Markus et Josh
+
+Markus and Simon
+= Markus et Simon
+
+Markus: standing in Jericho
+= Markus : réputation à Jéricho
+
+Public opinion
+= Opinion publique
+
+Bonus points spent
+= Points bonus dépensés
+
+Picture {0}
+= Image {0}
+
+Artwork
+= Illustrations
+
+Artwork {0}
+= Illustration {0}
+
+Making of
+= Making of
+
+Video {0}
+= Vidéo {0}
+
+Soundtrack
+= Bande-son
+
+Track {0}
+= Piste {0}
+
+Read
+= Lu
+
+Magazine {0}
+= Magazine {0}
+
+Tech parts
+= Pièces technologiques
+
+Activity tokens
+= Jetons d'activité
+
+Crime tokens
+= Jetons de crime
+
+Base tokens
+= Jetons de base
+
+Backpack tokens
+= Jetons de sac à dos
+
+Landmark tokens
+= Jetons de monument
+
+Research tokens
+= Jetons de recherche
+
+Mirian
+= Mirian
+
+Game 1
+= Partie 1
+
+Game 2
+= Partie 2
+
+No building stability
+= Pas de stabilité des constructions
+
+All building pieces unlocked
+= Tous les éléments de construction débloqués
+
+All crafting recipes unlocked
+= Toutes les recettes d'artisanat débloquées
+
+Building cost (times)
+= Coût de construction (multiplicateur)
+
+Crafting cost (times)
+= Coût d'artisanat (multiplicateur)
+
+Processing speed (times)
+= Vitesse de traitement (multiplicateur)
+
+Peaceful enemies
+= Ennemis pacifiques
+
+Containers
+= Conteneurs
+
+James
+= James
+
+Heavy bleeding
+= Hémorragie grave
+
+Broken bone
+= Os cassé
+
+Passive skill levels
+= Niveaux des compétences passives
+
+Passive skill experience
+= Expérience des compétences passives
+
+Game screen: COAM, loghunt points and the best rank of each replay mission
+= Écran de jeu : COAM, points de chasse aux données et meilleur rang de chaque mission rejouable
+
+Game screen: experience, level and difficulty
+= Écran de jeu : expérience, niveau et difficulté
+
+Game screen: how the characters get along, what has happened in the story, the bonus points, everything in the Extras menu and the magazines you have read
+= Écran de jeu : entente entre les personnages, événements de l'histoire, points bonus, tout le menu Extras et magazines lus
+
+Game screen: skill points and tech parts
+= Écran de jeu : points de compétence et pièces technologiques
+
+Game screen: experience, skill points and tokens
+= Écran de jeu : expérience, points de compétence et jetons
+
+Game screen: experience, skill points, activity tokens and tech parts
+= Écran de jeu : expérience, points de compétence, jetons d'activité et pièces technologiques
+
+Game screen: gold and the other currencies, skill experience and the items in the bank
+= Écran de jeu : or et autres monnaies, expérience des compétences et objets de la banque
+
+Game screen: level, experience, ability points and Mirian
+= Écran de jeu : niveau, expérience, points de capacité et Mirian
+
+Game screen: what lies in the chests, and the custom difficulty settings
+= Écran de jeu : contenu des coffres et réglages de difficulté personnalisée
+
+Game screen: how many of each item you carry and keep in chests
+= Écran de jeu : nombre de chaque objet porté ou rangé dans les coffres
+
+Game screen: health, health drinks, syringes, ammunition and what is loaded
+= Écran de jeu : santé, boissons, seringues, munitions et armes chargées
+
+Game screen: level, skill points, passive skills, health and needs
+= Écran de jeu : niveau, points de compétence, compétences passives, santé et besoins

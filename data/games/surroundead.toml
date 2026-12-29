@@ -24,7 +24,6 @@ rows = [
     ["Stamina", "/Body/StaminaComponent/CurrentStamina"],
     ["Hunger", "/Body/HungerThirstComponent/CurrentHunger"],
     ["Thirst", "/Body/HungerThirstComponent/CurrentThirst"],
-    ["Radiation", "/Body/RadiationComponent/CurrentRadiation"],
     ["Bleeding", "/Body/MedicalComponent/Bleed?"],
     ["Heavy bleeding", "/Body/MedicalComponent/HeavyBleed?"],
     ["Broken bone", "/Body/MedicalComponent/BrokenBone?"],

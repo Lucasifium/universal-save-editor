@@ -124,7 +124,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     }
     b.info(&["File"], "Checkpoint");
     for v in vars.iter().filter(|v| v.ty == Type::Bool) {
-        if let Some(name) = v.name.strip_prefix("GM ").filter(|n| n.as_bytes()[0].is_ascii_digit()) {
+        if let Some(name) = v.name.strip_prefix("GM ").filter(|n| n.starts_with(|c: char| c.is_ascii_digit())) {
             b.field(&["Story", name], v.at, Kind::B8);
         }
     }

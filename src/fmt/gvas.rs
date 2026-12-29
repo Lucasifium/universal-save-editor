@@ -1883,8 +1883,8 @@ pub fn parse_multi_save(d: &[u8]) -> Result<TreeDoc, String> {
         let end = usize::try_from(p.i32()?).ok().and_then(|n| p.pos.checked_add(n)).filter(|&e| e <= p.d.len());
         let end = end.ok_or("a part runs past the end")?;
         let props = p.props(ptr, &[0, at], Some(end))?;
-        // Four zeros can follow the list.
-        if end < p.pos || end - p.pos > 4 || p.d[p.pos..end].iter().any(|&b| b != 0) {
+        // Four or eight zeros can follow the list.
+        if end < p.pos || end - p.pos > 8 || p.d[p.pos..end].iter().any(|&b| b != 0) {
             return Err("unexpected data after properties".into());
         }
         p.pos = end;

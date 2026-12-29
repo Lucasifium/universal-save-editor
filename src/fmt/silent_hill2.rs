@@ -24,17 +24,18 @@ const GUNS: [(&str, i64); 3] = [("Pistol", 10), ("Shotgun", 6), ("Rifle", 4)];
 
 /// Where the packed sizes are.
 fn packed_at(d: &[u8]) -> Option<usize> {
-    let at = (u32_at(d, 4)? as usize).checked_add(12)?;
-    (d.starts_with(b"VASb") && d.get(at - 4..at)? == b"YDBx" && d.len() - at > 8).then_some(at)
+    let at = (u32_at(d, 4)? as usize).checked_add(16)?;
+    (d.starts_with(b"VASb") && d.get(at - 4..at)? == b"YDBx").then_some(at)
 }
 
 fn unpack(d: &[u8]) -> Option<Vec<u8>> {
     let at = packed_at(d)?;
     let (packed, size) = (u32_at(d, at)? as usize, u32_at(d, at + 4)? as usize);
-    if packed != d.len() - at - 8 || size > MAX {
+    let stream = d.get(at + 8..)?;
+    if packed != stream.len() || size > MAX {
         return None;
     }
-    unzlib_up_to(&d[at + 8..], MAX).filter(|raw| raw.len() == size && raw.starts_with(b"GVAS"))
+    unzlib_up_to(stream, MAX).filter(|raw| raw.len() == size && raw.starts_with(b"GVAS"))
 }
 
 fn put(outer: &[u8], inner: &[u8]) -> Vec<u8> {
@@ -130,7 +131,7 @@ mod tests {
         .concat();
         let mut head = b"VASb".to_vec();
         head.extend(20u32.to_le_bytes());
-        head.extend([7; 20]);
+        head.extend([7; 24]);
         head.extend(b"YDBx");
         put(&head, &raw)
     }

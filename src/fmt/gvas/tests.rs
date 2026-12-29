@@ -50,7 +50,7 @@ fn easy_multi_save_player_and_body() {
     let part = |name: &str, v: Vec<u8>| [sized(name.as_bytes().to_vec()), vec![9; 80], sized(v)].concat();
     let one = 1u32.to_le_bytes().to_vec();
     let body = [
-        vec![5; 24], sized(ints(&[("Money", 7)])), one.clone(), part("Kdudk", ints(&[("Current", 3)])),
+        vec![5; 24], sized([ints(&[("Money", 7)]), vec![0; 8]].concat()), one.clone(), part("Kdudk", ints(&[("Current", 3)])),
         vec![6; 48], sized(ints(&[("Look", 1)])), one, part("Gd`ksg", ints(&[("Now", 80)])),
         vec![0; 8], fs("/Game/Levels/World"),
     ]
@@ -63,7 +63,7 @@ fn easy_multi_save_player_and_body() {
     let back = parse_multi_save(&t.to_bytes().unwrap()).unwrap();
     assert_eq!((&back.view["Body"]["Health"]["Now"], &back.view["Money"]), (&json!(100), &json!(7)));
     // The other files are one list behind its own size.
-    let list = sized(sized(ints(&[("Slots", 4), ("Days", 12)])));
+    let list = sized(sized(ints(&[("Slots", 4), ("Days", 12), ("Hours", 5), ("Minutes", 30)])));
     let t = parse_multi_save(&list).unwrap();
     assert_eq!((t.to_bytes().unwrap(), &t.view["Days"]), (list, &json!(12)));
 }

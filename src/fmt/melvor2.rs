@@ -94,13 +94,14 @@ fn read(d: &[u8]) -> Option<Found<'_>> {
             match (entity, part) {
                 (_, "Experience") if size == 8 => f.skills.push((entity, r.at)),
                 ("MelvorBase:Bank", "Wallet") => {
+                    let mut r = Reader { d: &d[..next], at: r.at };
                     for _ in 0..r.count()? {
                         let at = r.at;
                         r.take(8)?;
                         f.wallet.push((r.text()?, at));
                     }
                 }
-                ("MelvorBase:Bank", "Inventory") => bank(&mut r, &mut f)?,
+                ("MelvorBase:Bank", "Inventory") => bank(&mut Reader { d: &d[..next], at: r.at }, &mut f)?,
                 _ => {}
             }
             r.at = next;

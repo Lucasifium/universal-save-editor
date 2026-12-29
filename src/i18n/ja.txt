@@ -70251,3 +70251,210 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 
 {0}: bonuses
 = {0}: ボーナス
+
+AC60000.sl2 from %APPDATA%\\ArmoredCore6\\<SteamID>. COAM, loghunt points and the best rank of each replay mission. Close the game first and let Steam Cloud finish.
+= %APPDATA%\ArmoredCore6\<SteamID> の AC60000.sl2。COAM、ログハントポイント、リプレイミッションごとの最高ランク。先にゲームを終了し、Steam クラウドの同期が終わるのを待ってください。
+
+SpSave_v2_<n>.sgd from Steam\\userdata\\<id>\\209000\\remote. Experience, level and difficulty. Close the game first and let Steam Cloud finish.
+= Steam\userdata\<id>\209000\remote の SpSave_v2_<n>.sgd。経験値、レベル、難易度。先にゲームを終了し、Steam クラウドの同期が終わるのを待ってください。
+
+Saves from Saved Games\\Quantic Dream\\Detroit Become Human. A checkpoint has how the characters get along, from -100 to 100, and what has happened so far. Options.qdsav has the Extras menu and the magazines you have read. Close the game first.
+= Saved Games\Quantic Dream\Detroit Become Human のセーブ。チェックポイントには登場人物どうしの関係（-100～100）とこれまでの出来事が入っています。Options.qdsav にはエクストラメニューと読んだ雑誌が入っています。先にゲームを終了してください。
+
+Save files from Documents\\Marvel's Spider-Man 2. Skill points and tech parts. Close the game first.
+= Documents\Marvel's Spider-Man 2 のセーブ。スキルポイントとテックパーツ。先にゲームを終了してください。
+
+Save files from Documents\\Marvel's Spider-Man Miles Morales. Experience, skill points, activity tokens and tech parts. Close the game first.
+= Documents\Marvel's Spider-Man Miles Morales のセーブ。経験値、スキルポイント、アクティビティトークン、テックパーツ。先にゲームを終了してください。
+
+Save files from Documents\\Marvel's Spider-Man Remastered. Experience, skill points and tokens. Close the game first.
+= Documents\Marvel's Spider-Man Remastered のセーブ。経験値、スキルポイント、トークン。先にゲームを終了してください。
+
+save_<id>.sav from %APPDATA%\\Games By Malcs\\Melvor Idle 2. Gold and other currencies, skill experience and the items in your bank. The total level follows. Close the game first.
+= %APPDATA%\Games By Malcs\Melvor Idle 2 の save_<id>.sav。ゴールドなどの通貨、スキル経験値、バンクのアイテム。合計レベルは自動で合わせられます。先にゲームを終了してください。
+
+gamedata.sav from Steam\\userdata\\<id>\\241930\\remote. Level, experience, ability points and Mirian for both games in the file. Close the game first and let Steam Cloud finish.
+= Steam\userdata\<id>\241930\remote の gamedata.sav。ファイル内の2つのゲームそれぞれのレベル、経験値、アビリティポイント、ミリアン。先にゲームを終了し、Steam クラウドの同期が終わるのを待ってください。
+
+World saves from %LOCALAPPDATA%\\RSDragonwilds\\Saved\\SaveGames. What lies in chests and the custom difficulty settings. Close the game first.
+= %LOCALAPPDATA%\RSDragonwilds\Saved\SaveGames のワールドセーブ。チェストの中身とカスタム難易度の設定。先にゲームを終了してください。
+
+World files (.db) from %APPDATA%\\Axolot Games\\Scrap Mechanic\\User\\User_<id>\\Save. How many of each item you carry and keep in chests. Tools are left alone. Close the game first.
+= %APPDATA%\Axolot Games\Scrap Mechanic\User\User_<id>\Save のワールドファイル（.db）。持ち物とチェストにある各アイテムの数。ツールは変更しません。先にゲームを終了してください。
+
+SaveGameData files from %LOCALAPPDATA%\\SilentHill2\\Saved\\SaveGames. Health, drinks, syringes and ammunition. You can change an amount once you have picked up at least one. Close the game first.
+= %LOCALAPPDATA%\SilentHill2\Saved\SaveGames の SaveGameData ファイル。体力、ドリンク、注射器、弾薬。一度でも拾ったものだけ数を変えられます。先にゲームを終了してください。
+
+Player.sav from %LOCALAPPDATA%\\SurrounDead\\Saved\\SaveGames\\<slot>. Level, skill points, passive skills and needs. Close the game first.
+= %LOCALAPPDATA%\SurrounDead\Saved\SaveGames\<slot> の Player.sav。レベル、スキルポイント、パッシブスキル、空腹や渇きなどの状態。先にゲームを終了してください。
+
+COAM
+= COAM
+
+Loghunt points
+= ログハントポイント
+
+Connor and Hank
+= コナーとハンク
+
+Kara and Alice
+= カーラとアリス
+
+Connor: software instability
+= コナー：ソフトウェアの不安定度
+
+Connor and Amanda
+= コナーとアマンダ
+
+Kara and Luther
+= カーラとルーサー
+
+Markus and North
+= マーカスとノース
+
+Markus and Josh
+= マーカスとジョッシュ
+
+Markus and Simon
+= マーカスとサイモン
+
+Markus: standing in Jericho
+= マーカス：ジェリコでの評価
+
+Public opinion
+= 世論
+
+Bonus points spent
+= 使ったボーナスポイント
+
+Picture {0}
+= 画像 {0}
+
+Artwork
+= アートワーク
+
+Artwork {0}
+= アートワーク {0}
+
+Making of
+= メイキング
+
+Video {0}
+= ビデオ {0}
+
+Soundtrack
+= サウンドトラック
+
+Track {0}
+= トラック {0}
+
+Read
+= 既読
+
+Magazine {0}
+= 雑誌 {0}
+
+Tech parts
+= テックパーツ
+
+Activity tokens
+= アクティビティトークン
+
+Crime tokens
+= クライムトークン
+
+Base tokens
+= ベーストークン
+
+Backpack tokens
+= バックパックトークン
+
+Landmark tokens
+= ランドマークトークン
+
+Research tokens
+= リサーチトークン
+
+Mirian
+= ミリアン
+
+Game 1
+= ゲーム 1
+
+Game 2
+= ゲーム 2
+
+No building stability
+= 建築の安定度なし
+
+All building pieces unlocked
+= すべての建築パーツを解放
+
+All crafting recipes unlocked
+= すべてのクラフトレシピを解放
+
+Building cost (times)
+= 建築コスト（倍率）
+
+Crafting cost (times)
+= クラフトコスト（倍率）
+
+Processing speed (times)
+= 加工速度（倍率）
+
+Peaceful enemies
+= 敵が襲わない
+
+Containers
+= コンテナ
+
+James
+= ジェイムス
+
+Heavy bleeding
+= 大量出血
+
+Broken bone
+= 骨折
+
+Passive skill levels
+= パッシブスキルのレベル
+
+Passive skill experience
+= パッシブスキルの経験値
+
+Game screen: COAM, loghunt points and the best rank of each replay mission
+= ゲーム画面: COAM、ログハントポイント、リプレイミッションごとの最高ランク
+
+Game screen: experience, level and difficulty
+= ゲーム画面: 経験値、レベル、難易度
+
+Game screen: how the characters get along, what has happened in the story, the bonus points, everything in the Extras menu and the magazines you have read
+= ゲーム画面: 登場人物どうしの関係、物語の出来事、ボーナスポイント、エクストラメニューのすべて、読んだ雑誌
+
+Game screen: skill points and tech parts
+= ゲーム画面: スキルポイントとテックパーツ
+
+Game screen: experience, skill points and tokens
+= ゲーム画面: 経験値、スキルポイント、トークン
+
+Game screen: experience, skill points, activity tokens and tech parts
+= ゲーム画面: 経験値、スキルポイント、アクティビティトークン、テックパーツ
+
+Game screen: gold and the other currencies, skill experience and the items in the bank
+= ゲーム画面: ゴールドなどの通貨、スキル経験値、バンクのアイテム
+
+Game screen: level, experience, ability points and Mirian
+= ゲーム画面: レベル、経験値、アビリティポイント、ミリアン
+
+Game screen: what lies in the chests, and the custom difficulty settings
+= ゲーム画面: チェストの中身とカスタム難易度の設定
+
+Game screen: how many of each item you carry and keep in chests
+= ゲーム画面: 持ち物とチェストにある各アイテムの数
+
+Game screen: health, health drinks, syringes, ammunition and what is loaded
+= ゲーム画面: 体力、ドリンク、注射器、弾薬、装填数
+
+Game screen: level, skill points, passive skills, health and needs
+= ゲーム画面: レベル、スキルポイント、パッシブスキル、体力、空腹や渇き

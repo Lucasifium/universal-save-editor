@@ -11,7 +11,7 @@ use super::sqlite::Temp;
 use crate::tree::{int_in, Backend, TreeDoc};
 use rusqlite::{Connection, OpenFlags};
 use serde_json::{json, Map, Value};
-use std::collections::HashMap;
+use std::collections::{HashMap, HashSet};
 use std::sync::OnceLock;
 
 pub const KIND: &str = "Scrap Mechanic world";
@@ -113,13 +113,15 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     conn.query_row("SELECT count(*) FROM ChildShape", [], |_| Ok(())).ok()?;
     let mut st = conn.prepare("SELECT id, data FROM Container ORDER BY id").ok()?;
     let rows: Vec<(i64, Vec<u8>)> = st.query_map([], |r| Ok((r.get(0)?, r.get(1)?))).ok()?.collect::<Result<_, _>>().ok()?;
-    let players: Vec<(i64, i64)> = conn
+    let mut players: Vec<(i64, i64)> = conn
         .prepare("SELECT data FROM GenericData ORDER BY rowid")
         .and_then(|mut st| st.query_map([], |r| r.get::<_, Vec<u8>>(0))?.collect::<Result<Vec<_>, _>>())
         .unwrap_or_default()
         .iter()
         .filter_map(|b| player(b))
         .collect();
+    let mut seen = HashSet::new();
+    players.retain(|p| seen.insert(p.0));
 
     let (mut items, mut leaves, mut editable) = (vec![], vec![], HashMap::new());
     let mut place = |id: i64, what: String, data: &[u8]| {

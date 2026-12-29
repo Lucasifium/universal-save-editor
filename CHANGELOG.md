@@ -19,6 +19,18 @@
 - Mount & Blade: With Fire & Sword: saves with companions in the party open.
 - Pokémon Diamond, Pearl, Platinum, HeartGold and SoulSilver: a save file that was written only once opens.
 - Hyperdimension Neptunia Re;Birth2: credits go up to 99,999,999.
+- New game: ARMORED CORE VI FIRES OF RUBICON (COAM, loghunt points and mission ranks).
+- New game: Batman: Arkham Origins (experience, level and difficulty).
+- New game: Detroit: Become Human (relationships, story events, bonus points and the Extras menu).
+- New game: Marvel's Spider-Man 2 (skill points and tech parts).
+- New game: Marvel's Spider-Man Remastered (experience, skill points and tokens).
+- New game: Marvel's Spider-Man: Miles Morales (experience, skill points, activity tokens and tech parts).
+- New game: Melvor Idle 2 (currencies, skill experience and the bank).
+- New game: Middle-earth: Shadow of Mordor (level, experience, ability points and Mirian).
+- New game: RuneScape: Dragonwilds (chests and the custom difficulty settings).
+- New game: Scrap Mechanic (the items you carry and keep in chests).
+- New game: Silent Hill 2 (2024) (health, healing items and ammo).
+- New game: SurrounDead (level, skill points, passive skills and needs).
 
 ## 1.1.1
 
