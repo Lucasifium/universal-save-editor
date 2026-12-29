@@ -109,7 +109,7 @@ fn inquisition(d: &[u8]) -> Option<Opened> {
     inner.extend((d.len() as u32).to_le_bytes());
     inner.extend(head);
     inner.extend_from_slice(d);
-    dai::looks(&inner).then_some(Opened { wrap: Wrap::InquisitionBody, inner, entries: vec![] })
+    dai::parse(&inner).is_ok().then_some(Opened { wrap: Wrap::InquisitionBody, inner, entries: vec![] })
 }
 
 pub fn open(d: &[u8], pick: Option<&str>) -> Option<Opened> {

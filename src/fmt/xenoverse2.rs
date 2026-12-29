@@ -58,7 +58,7 @@ fn playstation(d: &[u8]) -> Option<Vec<u8>> {
     let es = u32::from_le_bytes(d.get(8..12)?.try_into().ok()?) as usize;
     let ours = d.len() == PS4_SIZE
         && d.get(..4)? == SIG.to_le_bytes()
-        && es > 0x80
+        && es == PS4_SIZE - 0x20
         && d.get(0x20..0x24)? == b"#SAV"
         && d.get(0xA0..0xA4)? == b"#SAV";
     if !ours {
@@ -192,7 +192,7 @@ fn names(letter: &'static str) -> impl Iterator<Item = (u32, &'static str)> {
 
 fn item_id(d: &[u8], at: usize) -> Option<u32> {
     let id = u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?);
-    (id != u32::MAX && d[at + 4] != 255).then_some(id)
+    (id != u32::MAX && *d.get(at + 4)? != 255).then_some(id)
 }
 
 fn bag(b: &mut Builder, d: &[u8]) {

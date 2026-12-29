@@ -285,7 +285,7 @@ mod tests {
     #[test]
     fn playstation_saves_are_plain_and_later() {
         let mut d = vec![0u8; PS4_LEN];
-        d[0x10] = 8;
+        d[8] = 8;
         d[0x20..0x24].copy_from_slice(&((PS4_LEN - 0x28) as u32).to_le_bytes());
         d[PS4_DATE..PS4_DATE + 4].copy_from_slice(&2026u32.to_le_bytes());
         d[MONEY + PS4_SHIFT..MONEY + PS4_SHIFT + 4].copy_from_slice(&700u32.to_le_bytes());
