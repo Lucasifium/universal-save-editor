@@ -104,6 +104,7 @@
 - LEGO Brawls: a screen for player level and stats.
 - RUINER: a screen for kills, deaths, combos and play time.
 - Sinner: Sacrifice for Redemption: a screen for souls and times finished.
+- New games: America's 10 Most Wanted, Assassin's Creed II, FlatOut, Little Big Adventure, Mad Trax, Neon Inferno, Prison Simulator, The Journeyman Project and Wizardry: Crusaders of the Dark Savant (with Wizardry Gold).
 - New game: Between the Stars (credits).
 - New game: Sheltered (supplies and family stats).
 - New game: Spider-Man 2 (2004) (health and hero points).

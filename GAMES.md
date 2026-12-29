@@ -26,7 +26,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>A</strong> (102)</summary>
+<summary><strong>A</strong> (104)</summary>
 
 | Game | Screen |
 |---|---|
@@ -69,6 +69,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Alpha Prime | *Player*: health, oxygen, bullet time and spare ammo, from the save at the start of a level |
 | Alpha Protocol | *Agent*: money, level, experience, skill points, skill ranks, ammunition and gadget counts from a checkpoint `.sav`. |
 | Alwa's Awakening | *Zoe*: health, keys, orbs and magic. |
+| America's 10 Most Wanted | *Agent*: score |
 | American Conquest | *Campaigns*: which campaign missions are open, from `<player>.txt`. |
 | American Conquest: Fight Back | *Campaigns*: which campaign missions are open, from `<player>.txt`. |
 | American Fugitive | *Fugitive*: cash, upgrade points, health, ammunition for every kind of gun, and the level of each upgrade. |
@@ -102,6 +103,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Arx Fatalis | *Hero*: experience, gold, life, mana, food, attribute and skill points. *Attributes* and *Skills* up to what the game can give you, the *Runes* you know, and the count and condition of what you wear and carry. Reads the saves of the original game and of Arx Libertatis |
 | Ash of Gods: Redemption | *Journey*: gold, strix and team morale of both caravans, and each companion's loyalty and injuries. |
 | Assassin's Creed Brotherhood | *Ezio*: florins, smoke bombs, throwing knives, poison and bullets. Close the game and turn cloud saves off in Ubisoft Connect first. |
+| Assassin's Creed II | *Ezio*: florins, smoke bombs, throwing knives, poison and bullets |
 | Assassin's Creed III Remastered | *Connor*: money, smoke bombs, poison, rope darts, arrows, bullets and snares. Close the game and turn cloud saves off in Ubisoft Connect first. |
 | Assassin's Creed IV Black Flag | *Edward*: reales, the Jackdaw's wood, metal, cloth, rum and sugar, smoke bombs, rope darts, bullets, mortar shots, heavy shot and harpoons. **Max crafting materials** fills the hold to 2,000, its fully upgraded size. Close the game and turn cloud saves off in Ubisoft Connect first. |
 | Assassin's Creed Liberation HD | *Aveline*: money, smoke bombs, throwing knives, rope darts and bullets. Close the game and turn cloud saves off in Ubisoft Connect first. |
@@ -575,7 +577,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>F</strong> (74)</summary>
+<summary><strong>F</strong> (75)</summary>
 
 | Game | Screen |
 |---|---|
@@ -633,6 +635,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Five Nights at Freddy's: Help Wanted 2 | Coins |
 | Five Nights at Freddy's: Security Breach | *Gregory*: security level, flash charges, Fazwatch and Freddy power, Freddy's upgrades and arcade high scores. |
 | Five Nights at Freddy's: Sister Location | *Night*: night, lives and the keycard. |
+| FlatOut | *Driver*: money |
 | FlatOut 2 | *Driver*: money |
 | FNaF World | *Party*: Faz Tokens and the level of every character, by name. |
 | Fobia - St. Dinfna Hotel | *Player*: health, upgrade points, loaded rounds, and how many of each item Roberto and Christopher carry or keep in the storage box. |
@@ -922,7 +925,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>L</strong> (60)</summary>
+<summary><strong>L</strong> (61)</summary>
 
 | Game | Screen |
 |---|---|
@@ -968,6 +971,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Like a Dragon: Ishin! | Food, seafood and crafting materials (to 999, with a Max crafting materials button), virtue, tokens and tickets, ammunition, style experience and training orbs. Ryo isn't editable yet. |
 | Like a Dragon: Pirate Yakuza in Hawaii | Money, the upgrades of the *Goromaru* and the *Best scores* of the minigames. |
 | Lionheart: Legacy of the Crusader | *Character*: experience, skill points, the seven attributes and the skills of all five branches, within the limits the character file states |
+| Little Big Adventure | *Twinsen*: kashes, health, magic points, clovers and clover boxes (also sold as Relentless: Twinsen's Adventure) |
 | Little Big Adventure 2 | *Twinsen*: kashes, zlitos, health, magic, clovers and clover boxes |
 | Little Big Workshop | *Factory*: money and development points. |
 | Little Kitty, Big City | *Kitty*: shinies, stamina, the map and the fast travel portals. |
@@ -990,12 +994,13 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>M</strong> (113)</summary>
+<summary><strong>M</strong> (114)</summary>
 
 | Game | Screen |
 |---|---|
 | Mad Max | *Road warrior*: scrap, from `GameSave01.sav` to `GameSave10.sav`. Switch Steam Cloud off for the game. |
 | Mad Riders | *Rider*: experience, and how many achievements are done |
+| Mad Trax | *League*: the points of each driver |
 | Madballs in Babo: Invasion | *Babo*: lives, campaign score, and every statistic by name. |
 | Madden NFL 25 and 26 | *Roster*: every player's ratings (throwing, running, catching, blocking, pass rush, coverage, kicking and the physical ones), age, years pro, jersey number, height and weight, from a `CAREER-<name>` franchise file, in tables by position group. Overall is shown only. Contracts, teams and money aren't read, and other Madden years are refused. |
 | Mafia III: Definitive Edition | *Money*: the money in your wallet and in your stash, from `save0.sav` to `save2.sav`. Works with the original release and the Definitive Edition. Switch Steam Cloud off for the game. |
@@ -1111,7 +1116,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>N</strong> (50)</summary>
+<summary><strong>N</strong> (51)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1139,6 +1144,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Neighbours back From Hell | *Woody*: best coins, best score, and times played, solved and perfected for every episode. |
 | Neighbours From Hell | *Episodes*: the state and rating of every episode. |
 | NEO Scavenger | Your money |
+| Neon Inferno | *Save slots*: the money of each saved game |
 | Neon White | *Heaven*: insight with every character, the gifts you can give them, the medal, gift and best time of every level and side quest, and which missions and level rushes are open. |
 | Neoverse | *Agent*: NEO coins, and the gold and skill points of the current run. |
 | Neverend | *Hero*: money, experience, health, attributes and weapon skills. |
@@ -1208,7 +1214,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>P</strong> (72)</summary>
+<summary><strong>P</strong> (73)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1274,6 +1280,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Prince of Persia 2: The Shadow and the Flame | *Saves*: the minutes left in every save. |
 | Prince of Persia: The Lost Crown | *Sargon*: Time Crystals, Xerxes Coins, Azure Damascus Ingots, arrows, healing potions, amulet slots and every upgrade. |
 | Prison Architect | *Prison*: the bank balance, play time, the main prison settings and the progress of every bureaucracy research item, with a **Finish all research** button. |
+| Prison Simulator | *Guard*: money, the prison's funds, skill points and what you carry |
 | Pro Fishing Simulator | *Career*: name, money and stars. |
 | Project I.G.I. | *Campaign*: the mission reached, from `config.qvm`. |
 | Project Warlock | *Warlock*: score, lives, level, health, mana, the four stats, points to spend and every weapon's ammunition. |
@@ -1609,7 +1616,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>T</strong> (200)</summary>
+<summary><strong>T</strong> (201)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1674,6 +1681,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | The Godfather: The Game | *Your mobster*: money, with the year and what was earned and spent shown |
 | The Hong Kong Massacre | *Progress*: points, unlocked levels and the upgrades of all four weapons. |
 | The House Always Wins | *Casino*: the money of your casino, from `L_Design_NewMainWorld.sav`. |
+| The Journeyman Project | *Agent*: energy |
 | The Journeyman Project 2: Buried in Time | *Agent 5*: inventory, oxygen, and the deeds that count for the score, from `<name>.sav`. |
 | The King of Fighters XIII | *Records*: hidden characters, best scores, and the hit and cancel records. |
 | The Last Hero of Nostalgaia | *Hero*: Memory, stats, and the count of each item you carry. |
@@ -1877,7 +1885,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>W</strong> (66)</summary>
+<summary><strong>W</strong> (67)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1922,6 +1930,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Wizard of Legend | *Wizard*: chaos gems, play time, outfits, and every arcana, signature arcana and relic to unlock, from `GameData.gd`. |
 | Wizardry 8 | *Party*: gold. *Characters*: experience, health, stamina and the seven attributes. *Skills* and *Spells* of every character, and the party's items |
 | Wizardry: Bane of the Cosmic Forge | *Party*: experience, gold, hit points, stamina, attributes and spell points of all six |
+| Wizardry: Crusaders of the Dark Savant | *Party*: experience, gold, hit points, stamina, attributes and spell points of each member, in Wizardry Gold too |
 | Wo Long: Fallen Dynasty | Copper, Genuine Qi and Accolades |
 | Wobbly Life | *Player*: money, from `PlayerData_1.sav` (or a split-screen player's file). Older versions of the game use `SystemPlayer.sav`. |
 | Wolcen: Lords of Mayhem | *Character*: gold, level, experience, primordial affinity, the four attributes, attribute and passive skill points to spend, the level and experience of each skill, difficulty mode and league, from a character `.json`. Items are in the Tree. |
