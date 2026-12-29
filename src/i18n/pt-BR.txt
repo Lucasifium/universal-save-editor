@@ -71964,3 +71964,153 @@ Game screen: Originite and runs played
 
 Game screen: crystals and deaths, in total and by zone
 = Tela do jogo: cristais e mortes, no total e por zona
+
+Game screen: the experience of each god
+= Tela do jogo: a experiência de cada deus
+
+profile from <install folder>\\Thea_Data\\Saves\\<number>. The experience of each god. Close the game first.
+= profile de <install folder>\Thea_Data\Saves\<number>. A experiência de cada deus. Feche o jogo primeiro.
+
+Game screen: skill levels and how many of each item the backpack holds
+= Tela do jogo: os níveis de habilidade e a quantidade de cada item na mochila
+
+Player.byte from Documents\\TheWildEight. Skill levels and how many of each item the backpack holds. Close the game first.
+= Player.byte de Documents\TheWildEight. Os níveis de habilidade e a quantidade de cada item na mochila. Feche o jogo primeiro.
+
+Game screen: which Magicks each player has learned
+= Tela do jogo: quais magias cada jogador aprendeu
+
+campaign.sav from <install folder>\\SaveData. Which Magicks each player has learned. Close the game first.
+= campaign.sav de <install folder>\SaveData. Quais magias cada jogador aprendeu. Feche o jogo primeiro.
+
+PROFILE<number>.sav. Points. Close the game first.
+= PROFILE<number>.sav. Os pontos. Feche o jogo primeiro.
+
+A .sdb file. Points. Close the game first.
+= Um arquivo .sdb. Os pontos. Feche o jogo primeiro.
+
+Game screen: experience
+= Tela do jogo: a experiência
+
+pc.pro from MadRiders\\out\\profiles. Experience. Close the game first.
+= pc.pro de MadRiders\out\profiles. A experiência. Feche o jogo primeiro.
+
+Game screen: berries
+= Tela do jogo: os berries
+
+user<slot>_save_data.bin from %LOCALAPPDATA%\\BANDAI NAMCO Entertainment\\OP Unlimited World Red\\<account>. Berries. Close the game first.
+= user<slot>_save_data.bin de %LOCALAPPDATA%\BANDAI NAMCO Entertainment\OP Unlimited World Red\<account>. Os berries. Feche o jogo primeiro.
+
+Game screen: the mementos found, and whether the story is finished
+= Tela do jogo: as lembranças encontradas e se a história foi concluída
+
+Persistent.gs from AppData\\LocalLow\\nomada studio\\GRIS\\<account>. The mementos found, and whether the story is finished. Close the game first.
+= Persistent.gs de AppData\LocalLow\nomada studio\GRIS\<account>. As lembranças encontradas e se a história foi concluída. Feche o jogo primeiro.
+
+Game screen: attributes, shards and talent points
+= Tela do jogo: atributos, fragmentos e pontos de talento
+
+player.sav, inventory.sav. Attributes, shards and talent points. Close the game first.
+= player.sav, inventory.sav. Atributos, fragmentos e pontos de talento. Feche o jogo primeiro.
+
+Game screen: requisition, unopened packs, and the level and experience of each marine
+= Tela do jogo: requisição, pacotes fechados e o nível e a experiência de cada marine
+
+dw_metagame.save from %LOCALAPPDATA%\\DeathwatchGame\\Saved\\SaveGames. Requisition, unopened packs, and the level and experience of each marine. Close the game first.
+= dw_metagame.save de %LOCALAPPDATA%\DeathwatchGame\Saved\SaveGames. Requisição, pacotes fechados e o nível e a experiência de cada marine. Feche o jogo primeiro.
+
+Game screen: skill points and experience
+= Tela do jogo: pontos de habilidade e experiência
+
+PlayerSave.sav from %LOCALAPPDATA%\\TheAdmin\\Saved\\SaveGames. Skill points and experience. Close the game first.
+= PlayerSave.sav de %LOCALAPPDATA%\TheAdmin\Saved\SaveGames. Pontos de habilidade e experiência. Feche o jogo primeiro.
+
+Game screen: the money of each city
+= Tela do jogo: o dinheiro de cada cidade
+
+ProfileInfo_0.nut from %APPDATA%\\Virtual City. The money of each city. Close the game first.
+= ProfileInfo_0.nut de %APPDATA%\Virtual City. O dinheiro de cada cidade. Feche o jogo primeiro.
+
+Gods
+= Deuses
+
+Kill team
+= Esquadrão
+
+Straw Hats
+= Chapéus de Palha
+
+Requisition
+= Requisição
+
+Unopened packs
+= Pacotes fechados
+
+Heroic bosses killed
+= Chefes heroicos derrotados
+
+Phoenix Plumes
+= Plumas de fênix
+
+Talent points spent
+= Pontos de talento gastos
+
+Income
+= Renda
+
+Mementos
+= Lembranças
+
+Game screen: the stars of each mission
+= Tela do jogo: as estrelas de cada missão
+
+profile.savegame from AppData\\LocalLow\\Kite Games\\Sudden Strike 4\\Profile. The stars of each mission. Close the game first.
+= profile.savegame de AppData\LocalLow\Kite Games\Sudden Strike 4\Profile. As estrelas de cada missão. Feche o jogo primeiro.
+
+Game screen: money, and the experience of each character
+= Tela do jogo: o dinheiro e a experiência de cada personagem
+
+savegame<slot>.sav from <install folder>\\Saves. Money, and the experience of each character. Close the game first.
+= savegame<slot>.sav de <install folder>\Saves. O dinheiro e a experiência de cada personagem. Feche o jogo primeiro.
+
+Game screen: how many of each item and how much ammunition is carried
+= Tela do jogo: a quantidade de cada item e a munição carregada
+
+CAREER from <install folder>\\SavedData. How many of each item and how much ammunition is carried. Close the game first.
+= CAREER de <install folder>\SavedData. A quantidade de cada item e a munição carregada. Feche o jogo primeiro.
+
+Game screen: NinjaCoin, weapon EXP and items
+= Tela do jogo: NinjaCoin, EXP de armas e itens
+
+SlotData_<slot>.dat from %LOCALAPPDATA%\\NINJAGAIDEN4. NinjaCoin, weapon EXP and items. Close the game first.
+= SlotData_<slot>.dat de %LOCALAPPDATA%\NINJAGAIDEN4. NinjaCoin, EXP de armas e itens. Feche o jogo primeiro.
+
+Game screen: money, experience and items
+= Tela do jogo: dinheiro, experiência e itens
+
+fs<slot>.sav. Money, experience and items. Close the game first.
+= fs<slot>.sav. Dinheiro, experiência e itens. Feche o jogo primeiro.
+
+Game screen: the metals of each save slot
+= Tela do jogo: os metais de cada espaço
+
+gamedata.wss. The metals of each save slot. Close the game first.
+= gamedata.wss. Os metais de cada espaço. Feche o jogo primeiro.
+
+Game screen: money, and the party's HP and MP
+= Tela do jogo: dinheiro, e HP e MP do grupo
+
+tks<slot>.sav. Money, and the party's HP and MP. Close the game first.
+= tks<slot>.sav. Dinheiro, e HP e MP do grupo. Feche o jogo primeiro.
+
+Gris
+= Gris
+
+NinjaCoin
+= NinjaCoin
+
+Sorun
+= Sorun
+
+Admin
+= Administrador

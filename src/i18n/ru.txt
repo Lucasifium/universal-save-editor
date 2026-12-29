@@ -71961,3 +71961,153 @@ Game screen: Originite and runs played
 
 Game screen: crystals and deaths, in total and by zone
 = Экран игры: кристаллы и смерти, всего и по зонам
+
+Game screen: the experience of each god
+= Экран игры: опыт каждого бога
+
+profile from <install folder>\\Thea_Data\\Saves\\<number>. The experience of each god. Close the game first.
+= profile из <install folder>\Thea_Data\Saves\<number>. Опыт каждого бога. Сначала закройте игру.
+
+Game screen: skill levels and how many of each item the backpack holds
+= Экран игры: уровни навыков и количество каждого предмета в рюкзаке
+
+Player.byte from Documents\\TheWildEight. Skill levels and how many of each item the backpack holds. Close the game first.
+= Player.byte из Documents\TheWildEight. Уровни навыков и количество каждого предмета в рюкзаке. Сначала закройте игру.
+
+Game screen: which Magicks each player has learned
+= Экран игры: какие заклинания выучил каждый игрок
+
+campaign.sav from <install folder>\\SaveData. Which Magicks each player has learned. Close the game first.
+= campaign.sav из <install folder>\SaveData. Какие заклинания выучил каждый игрок. Сначала закройте игру.
+
+PROFILE<number>.sav. Points. Close the game first.
+= PROFILE<number>.sav. Очки. Сначала закройте игру.
+
+A .sdb file. Points. Close the game first.
+= Файл .sdb. Очки. Сначала закройте игру.
+
+Game screen: experience
+= Экран игры: опыт
+
+pc.pro from MadRiders\\out\\profiles. Experience. Close the game first.
+= pc.pro из MadRiders\out\profiles. Опыт. Сначала закройте игру.
+
+Game screen: berries
+= Экран игры: белли
+
+user<slot>_save_data.bin from %LOCALAPPDATA%\\BANDAI NAMCO Entertainment\\OP Unlimited World Red\\<account>. Berries. Close the game first.
+= user<slot>_save_data.bin из %LOCALAPPDATA%\BANDAI NAMCO Entertainment\OP Unlimited World Red\<account>. Белли. Сначала закройте игру.
+
+Game screen: the mementos found, and whether the story is finished
+= Экран игры: найденные воспоминания и пройдена ли история
+
+Persistent.gs from AppData\\LocalLow\\nomada studio\\GRIS\\<account>. The mementos found, and whether the story is finished. Close the game first.
+= Persistent.gs из AppData\LocalLow\nomada studio\GRIS\<account>. Найденные воспоминания и пройдена ли история. Сначала закройте игру.
+
+Game screen: attributes, shards and talent points
+= Экран игры: характеристики, осколки и очки талантов
+
+player.sav, inventory.sav. Attributes, shards and talent points. Close the game first.
+= player.sav, inventory.sav. Характеристики, осколки и очки талантов. Сначала закройте игру.
+
+Game screen: requisition, unopened packs, and the level and experience of each marine
+= Экран игры: снабжение, неоткрытые наборы, а также уровень и опыт каждого десантника
+
+dw_metagame.save from %LOCALAPPDATA%\\DeathwatchGame\\Saved\\SaveGames. Requisition, unopened packs, and the level and experience of each marine. Close the game first.
+= dw_metagame.save из %LOCALAPPDATA%\DeathwatchGame\Saved\SaveGames. Снабжение, неоткрытые наборы, а также уровень и опыт каждого десантника. Сначала закройте игру.
+
+Game screen: skill points and experience
+= Экран игры: очки навыков и опыт
+
+PlayerSave.sav from %LOCALAPPDATA%\\TheAdmin\\Saved\\SaveGames. Skill points and experience. Close the game first.
+= PlayerSave.sav из %LOCALAPPDATA%\TheAdmin\Saved\SaveGames. Очки навыков и опыт. Сначала закройте игру.
+
+Game screen: the money of each city
+= Экран игры: деньги каждого города
+
+ProfileInfo_0.nut from %APPDATA%\\Virtual City. The money of each city. Close the game first.
+= ProfileInfo_0.nut из %APPDATA%\Virtual City. Деньги каждого города. Сначала закройте игру.
+
+Gods
+= Боги
+
+Kill team
+= Истребительная команда
+
+Straw Hats
+= Соломенные шляпы
+
+Requisition
+= Снабжение
+
+Unopened packs
+= Неоткрытые наборы
+
+Heroic bosses killed
+= Убито героических боссов
+
+Phoenix Plumes
+= Перья феникса
+
+Talent points spent
+= Потрачено очков талантов
+
+Income
+= Доход
+
+Mementos
+= Воспоминания
+
+Game screen: the stars of each mission
+= Экран игры: звёзды каждой миссии
+
+profile.savegame from AppData\\LocalLow\\Kite Games\\Sudden Strike 4\\Profile. The stars of each mission. Close the game first.
+= profile.savegame из AppData\LocalLow\Kite Games\Sudden Strike 4\Profile. Звёзды каждой миссии. Сначала закройте игру.
+
+Game screen: money, and the experience of each character
+= Экран игры: деньги и опыт каждого персонажа
+
+savegame<slot>.sav from <install folder>\\Saves. Money, and the experience of each character. Close the game first.
+= savegame<slot>.sav из <install folder>\Saves. Деньги и опыт каждого персонажа. Сначала закройте игру.
+
+Game screen: how many of each item and how much ammunition is carried
+= Экран игры: количество каждого предмета и носимых патронов
+
+CAREER from <install folder>\\SavedData. How many of each item and how much ammunition is carried. Close the game first.
+= CAREER из <install folder>\SavedData. Количество каждого предмета и носимых патронов. Сначала закройте игру.
+
+Game screen: NinjaCoin, weapon EXP and items
+= Экран игры: NinjaCoin, опыт оружия и предметы
+
+SlotData_<slot>.dat from %LOCALAPPDATA%\\NINJAGAIDEN4. NinjaCoin, weapon EXP and items. Close the game first.
+= SlotData_<slot>.dat из %LOCALAPPDATA%\NINJAGAIDEN4. NinjaCoin, опыт оружия и предметы. Сначала закройте игру.
+
+Game screen: money, experience and items
+= Экран игры: деньги, опыт и предметы
+
+fs<slot>.sav. Money, experience and items. Close the game first.
+= fs<slot>.sav. Деньги, опыт и предметы. Сначала закройте игру.
+
+Game screen: the metals of each save slot
+= Экран игры: металл в каждом слоте
+
+gamedata.wss. The metals of each save slot. Close the game first.
+= gamedata.wss. Металл в каждом слоте. Сначала закройте игру.
+
+Game screen: money, and the party's HP and MP
+= Экран игры: деньги, HP и MP отряда
+
+tks<slot>.sav. Money, and the party's HP and MP. Close the game first.
+= tks<slot>.sav. Деньги, HP и MP отряда. Сначала закройте игру.
+
+Gris
+= Gris
+
+NinjaCoin
+= NinjaCoin
+
+Sorun
+= Sorun
+
+Admin
+= Администратор
