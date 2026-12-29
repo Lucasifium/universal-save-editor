@@ -72925,6 +72925,48 @@ Game screen: chapters started and finished, and skins to unlock
 Game screen: every assignment, with its cycles, symbols and reactors
 = Экран игры: каждое задание с его циклами, символами и реакторами
 
+Vehicles unlocked
+= Открытые машины
+
+Leagues unlocked
+= Открытые лиги
+
+Jukebox
+= Музыкальный автомат
+
+Online points
+= Сетевые очки
+
+Shadows created
+= Созданные тени
+
+Shadow leaps
+= Прыжки в тень
+
+Scrolls found
+= Найденные свитки
+
+Easy levels
+= Лёгкие уровни
+
+Normal levels
+= Обычные уровни
+
+Hard levels
+= Трудные уровни
+
+saveData.dat. The result of every level on each difficulty, the skills learned, the scrolls and the statistics. Close the game first.
+= saveData.dat. Результат каждого уровня на каждой сложности, изученные навыки, свитки и статистика. Сначала закройте игру.
+
+save<n>.bin from Cemu or a save dump of the console. How many vehicles and leagues are open, the jukebox and the online points. Close the game first.
+= save<n>.bin из Cemu или копии сохранений консоли. Сколько машин и лиг открыто, музыкальный автомат и сетевые очки. Сначала закройте игру.
+
+Game screen: the results of every level, skills, scrolls and statistics
+= Экран игры: результаты каждого уровня, навыки, свитки и статистика
+
+Game screen: vehicles, leagues, the jukebox and online points
+= Экран игры: машины, лиги, музыкальный автомат и сетевые очки
+
 Game screen: the gold on each tile of your dungeon
 = Экран игры: золото на каждой клетке вашего подземелья
 

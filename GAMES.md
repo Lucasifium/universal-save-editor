@@ -89,6 +89,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Antonball Deluxe | *Coins*: the coins you have to spend, from `antonball_save_data.sav`. |
 | ANTONBLAST | *Anton*: points to spend, extra health, accessories, and the stages you have cleared. |
 | Aquaria | *Naija*: maximum health and how many of each cooking ingredient you carry |
+| Aragami | *Shadow*: the result of every level on each difficulty, the skills, the scrolls and the statistics. |
 | Aragami 2 | *Shadow*: money and experience of each save slot. |
 | Arcanum: Of Steamworks and Magick Obscura | *Character*: gold, experience, unspent points, fate points, alignment and the eight attributes. *Skills*: points and training in all 16 skills. *Magick*: every college and technological discipline |
 | ARK: Survival Evolved | *Survivors*: open a world (`TheIsland.ark` and the other maps) to set every survivor's stat levels, add materials and ammo by name, change the stacks you carry or keep in storage, and set tamed creatures' wild and tamed levels and imprint. **Max crafting materials** fills the stacks of plain materials. Open `LocalPlayer.arkprofile` to set stat levels and engram points and learn engrams, one by one or all at once. |
@@ -2199,10 +2200,11 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>Wii U</strong> (3)</summary>
+<summary><strong>Wii U</strong> (4)</summary>
 
 | Game | Screen |
 |---|---|
+| FAST Racing NEO | *Garage* (`save<n>.bin`): vehicles, leagues, the jukebox and online points. |
 | New Super Mario Bros. U | *Mario* (`rp_savedata.dat`): lives, the stored items and the Star Coins of each slot, those of New Super Luigi U included. |
 | Splatoon | *Inkling* (`save.dat`): money, level, rank, Super Sea Snails, Octo Valley upgrades and the abilities of every piece of gear you own. |
 | Super Mario 3D World | *Levels* (`GameData.bin`): the Green Stars and stamp of every level. Wii U saves open too, with lives and coins. |

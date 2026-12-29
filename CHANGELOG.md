@@ -10,6 +10,8 @@
 - New game: Ultimate Chicken Horse (characters, levels and statistics).
 - New game: CONSCRIPT (health, cigarettes, scrap, ink and the bag).
 - New game: Dungeons 2 (the gold on each tile of the dungeon).
+- New game: Aragami (the results of every level, skills, scrolls and statistics).
+- New console game: FAST Racing NEO on Wii U (vehicles, leagues and the jukebox).
 - New game: Hell Pie (horns, levels, challenges and teleporters to unlock).
 - New game: The Baby in Yellow (chapters and skins to unlock).
 - New game: SpaceChem (every assignment and its results).

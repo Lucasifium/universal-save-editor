@@ -72928,6 +72928,48 @@ Game screen: chapters started and finished, and skins to unlock
 Game screen: every assignment, with its cycles, symbols and reactors
 = Tela do jogo: cada tarefa, com seus ciclos, símbolos e reatores
 
+Vehicles unlocked
+= Veículos desbloqueados
+
+Leagues unlocked
+= Ligas desbloqueadas
+
+Jukebox
+= Jukebox
+
+Online points
+= Pontos online
+
+Shadows created
+= Sombras criadas
+
+Shadow leaps
+= Saltos de sombra
+
+Scrolls found
+= Pergaminhos encontrados
+
+Easy levels
+= Níveis no fácil
+
+Normal levels
+= Níveis no normal
+
+Hard levels
+= Níveis no difícil
+
+saveData.dat. The result of every level on each difficulty, the skills learned, the scrolls and the statistics. Close the game first.
+= saveData.dat. O resultado de cada nível em cada dificuldade, as habilidades aprendidas, os pergaminhos e as estatísticas. Feche o jogo primeiro.
+
+save<n>.bin from Cemu or a save dump of the console. How many vehicles and leagues are open, the jukebox and the online points. Close the game first.
+= save<n>.bin do Cemu ou de uma cópia do console. Quantos veículos e ligas estão abertos, a jukebox e os pontos online. Feche o jogo primeiro.
+
+Game screen: the results of every level, skills, scrolls and statistics
+= Tela do jogo: os resultados de cada nível, habilidades, pergaminhos e estatísticas
+
+Game screen: vehicles, leagues, the jukebox and online points
+= Tela do jogo: veículos, ligas, a jukebox e os pontos online
+
 Game screen: the gold on each tile of your dungeon
 = Tela do jogo: o ouro em cada bloco da sua masmorra
 

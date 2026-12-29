@@ -9,6 +9,8 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("CONSCRIPT", "action"),
     ("Dungeons 2", "strategy"),
     ("Hell Pie", "action"),
+    ("Aragami", "action"),
+    ("FAST Racing NEO (Wii U)", "racing"),
     ("The Baby in Yellow", "action"),
     ("SpaceChem", "simulation"),
     ("Xenonauts 2", "strategy"),

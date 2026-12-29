@@ -72927,6 +72927,48 @@ Game screen: chapters started and finished, and skins to unlock
 Game screen: every assignment, with its cycles, symbols and reactors
 = ゲーム画面：すべての課題とそのサイクル、シンボル、リアクター
 
+Vehicles unlocked
+= 解除済みの車両
+
+Leagues unlocked
+= 解除済みのリーグ
+
+Jukebox
+= ジュークボックス
+
+Online points
+= オンラインポイント
+
+Shadows created
+= 作った影
+
+Shadow leaps
+= 影の跳躍
+
+Scrolls found
+= 見つけた巻物
+
+Easy levels
+= イージーのレベル
+
+Normal levels
+= ノーマルのレベル
+
+Hard levels
+= ハードのレベル
+
+saveData.dat. The result of every level on each difficulty, the skills learned, the scrolls and the statistics. Close the game first.
+= saveData.dat。難易度ごとの各レベルの結果、覚えたスキル、巻物、統計。先にゲームを終了してください。
+
+save<n>.bin from Cemu or a save dump of the console. How many vehicles and leagues are open, the jukebox and the online points. Close the game first.
+= Cemu または本体のセーブダンプの save<n>.bin。解除済みの車両とリーグの数、ジュークボックス、オンラインポイント。先にゲームを終了してください。
+
+Game screen: the results of every level, skills, scrolls and statistics
+= ゲーム画面：各レベルの結果、スキル、巻物、統計
+
+Game screen: vehicles, leagues, the jukebox and online points
+= ゲーム画面：車両、リーグ、ジュークボックス、オンラインポイント
+
 Game screen: the gold on each tile of your dungeon
 = ゲーム画面：ダンジョンの各マスにあるゴールド
 

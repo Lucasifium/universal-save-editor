@@ -72923,6 +72923,48 @@ Game screen: chapters started and finished, and skins to unlock
 Game screen: every assignment, with its cycles, symbols and reactors
 = 遊戲畫面：每個課題及其循環數、符號數和反應器數
 
+Vehicles unlocked
+= 已解鎖的賽車
+
+Leagues unlocked
+= 已解鎖的聯賽
+
+Jukebox
+= 點唱機
+
+Online points
+= 線上積分
+
+Shadows created
+= 製造的影子
+
+Shadow leaps
+= 影躍次數
+
+Scrolls found
+= 找到的卷軸
+
+Easy levels
+= 簡單關卡
+
+Normal levels
+= 普通關卡
+
+Hard levels
+= 困難關卡
+
+saveData.dat. The result of every level on each difficulty, the skills learned, the scrolls and the statistics. Close the game first.
+= saveData.dat。每個關卡在各難度下的結果、學會的技能、卷軸和統計。請先關閉遊戲。
+
+save<n>.bin from Cemu or a save dump of the console. How many vehicles and leagues are open, the jukebox and the online points. Close the game first.
+= 來自 Cemu 或主機存檔備份的 save<n>.bin。已開放的賽車和聯賽數量、點唱機和線上積分。請先關閉遊戲。
+
+Game screen: the results of every level, skills, scrolls and statistics
+= 遊戲畫面：每個關卡的結果、技能、卷軸和統計
+
+Game screen: vehicles, leagues, the jukebox and online points
+= 遊戲畫面：賽車、聯賽、點唱機和線上積分
+
 Game screen: the gold on each tile of your dungeon
 = 遊戲畫面：地下城每個格子上的金幣
 

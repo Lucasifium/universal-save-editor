@@ -473,7 +473,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         return Err("no soldiers in this save".into());
     }
     view.insert(SOLDIERS.into(), Value::Object(soldiers));
-    let editable = leaves.iter().enumerate().map(|(i, (p, _))| (p.clone(), i)).collect();
+    let editable: HashMap<String, usize> = leaves.iter().enumerate().map(|(i, (p, _))| (p.clone(), i)).collect();
     world.leaves = leaves.into_iter().map(|l| l.1).collect();
     Ok(TreeDoc::new(Value::Object(view), editable, KIND, Box::new(world)).with_note(tx("Close the game first.")))
 }

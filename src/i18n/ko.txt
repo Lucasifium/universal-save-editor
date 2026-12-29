@@ -72895,6 +72895,48 @@ Game screen: chapters started and finished, and skins to unlock
 Game screen: every assignment, with its cycles, symbols and reactors
 = 게임 화면: 모든 과제와 그 사이클, 기호, 반응기
 
+Vehicles unlocked
+= 해제한 차량
+
+Leagues unlocked
+= 해제한 리그
+
+Jukebox
+= 주크박스
+
+Online points
+= 온라인 점수
+
+Shadows created
+= 만든 그림자
+
+Shadow leaps
+= 그림자 도약
+
+Scrolls found
+= 찾은 두루마리
+
+Easy levels
+= 쉬움 레벨
+
+Normal levels
+= 보통 레벨
+
+Hard levels
+= 어려움 레벨
+
+saveData.dat. The result of every level on each difficulty, the skills learned, the scrolls and the statistics. Close the game first.
+= saveData.dat입니다. 난이도별 레벨 결과, 배운 기술, 두루마리, 통계가 있습니다. 먼저 게임을 종료하세요.
+
+save<n>.bin from Cemu or a save dump of the console. How many vehicles and leagues are open, the jukebox and the online points. Close the game first.
+= Cemu나 콘솔 세이브 덤프의 save<n>.bin입니다. 해제한 차량과 리그의 수, 주크박스, 온라인 점수가 있습니다. 먼저 게임을 종료하세요.
+
+Game screen: the results of every level, skills, scrolls and statistics
+= 게임 화면: 레벨별 결과, 기술, 두루마리, 통계
+
+Game screen: vehicles, leagues, the jukebox and online points
+= 게임 화면: 차량, 리그, 주크박스, 온라인 점수
+
 Game screen: the gold on each tile of your dungeon
 = 게임 화면: 던전의 각 칸에 있는 금화
 
