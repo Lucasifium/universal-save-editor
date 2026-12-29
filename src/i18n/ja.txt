@@ -73491,6 +73491,135 @@ Game screen: the Force points earned so far
 Game screen: the rank and how much of the game is finished
 = ゲーム画面： ランクとゲームの達成率
 
+<Steam id>.sav from %LOCALAPPDATA%\\Hatred\\Saved\\SaveGames. The survival score and perks. Close the game first.
+= %LOCALAPPDATA%\Hatred\Saved\SaveGames の <Steam id>.sav。サバイバルのスコアとパーク。先にゲームを終了してください。
+
+A .json file from %APPDATA%\\Promotion Software GmbH\\EMERGENCY 5\\local\\campaign, also used by Emergency 2016, 2017 and 20. The score of the saved mission. Close the game first.
+= %APPDATA%\Promotion Software GmbH\EMERGENCY 5\local\campaign の .json ファイル。Emergency 2016、2017、20も使います。保存されたミッションのスコア。先にゲームを終了してください。
+
+Autocracy
+= 独裁
+
+Brawler slots
+= ファイター枠
+
+Bureaucracy
+= 官僚主義
+
+Game screen for Emergency 5, 2016, 2017 and 20: the score of a saved mission
+= Emergency 5、2016、2017、20用のゲーム画面：保存されたミッションのスコア
+
+Game screen: bureaucracy, autocracy, independence and humanism
+= ゲーム画面：官僚主義、独裁、独立、人道主義
+
+Game screen: experience, orbs, depth, deaths and time played of each profile
+= ゲーム画面：各プロフィールの経験値、オーブ、深度、死亡数、プレイ時間
+
+Game screen: kills, deaths, best combo and play time
+= ゲーム画面：撃破数、死亡数、最大コンボ、プレイ時間
+
+Game screen: player level, games played, MVP awards and brawler slots
+= ゲーム画面：プレイヤーレベル、プレイ回数、MVP受賞数、ファイター枠
+
+Game screen: seeds
+= ゲーム画面：種
+
+Game screen: souls and the times the game was finished
+= ゲーム画面：ソウルとゲームをクリアした回数
+
+Game screen: the difficulty of each slot and the best score, grade and time of every level
+= ゲーム画面：各スロットの難易度と、各レベルの最高スコア、評価、タイム
+
+Game screen: the score of every finished mission of Emergency 3 and Emergency 4
+= ゲーム画面：Emergency 3とEmergency 4でクリアした各ミッションのスコア
+
+Game screen: the survival score and the two survival perks
+= ゲーム画面：サバイバルのスコアと2つのサバイバルパーク
+
+Game screen: the veterancy of the squads kept between campaign missions
+= ゲーム画面：キャンペーンのミッションをまたいで残る分隊の熟練度
+
+Humanism
+= 人道主義
+
+Independence
+= 独立
+
+Knight
+= 騎士
+
+MVP awards
+= MVP受賞数
+
+Max depth
+= 最大深度
+
+Perk 1
+= パーク1
+
+Perk 2
+= パーク2
+
+RuinerSaveSlot.sav from %LOCALAPPDATA%\\Ruiner\\Saved\\SaveGames. Kills, deaths and combos. Close the game first.
+= %LOCALAPPDATA%\Ruiner\Saved\SaveGames の RuinerSaveSlot.sav。撃破数、死亡数、コンボ。先にゲームを終了してください。
+
+SaveSlot_<n>.sav from %LOCALAPPDATA%\\Gigantosaurus\\Saved\\SaveGames. Seeds. Close the game first.
+= %LOCALAPPDATA%\Gigantosaurus\Saved\SaveGames の SaveSlot_<n>.sav。種。先にゲームを終了してください。
+
+The SaveData file of the game. Player level, games played and MVP awards. Close the game first.
+= ゲームの SaveData ファイル。プレイヤーレベル、プレイ回数、MVP受賞数。先にゲームを終了してください。
+
+The game's save folder
+= ゲームのセーブフォルダー
+
+The savegames file from %USERPROFILE%\\AppData\\LocalLow\\SixthVowel\\ElementSpace. Your standing in the four values. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\SixthVowel\ElementSpace の savegames ファイル。4つの値の現在値。先にゲームを終了してください。
+
+campaignprogress.xml from the Data\\Save folder of the game. The score of every finished mission in Emergency 3 and Emergency 4. Close the game first.
+= ゲームの Data\Save フォルダーにある campaignprogress.xml。Emergency 3とEmergency 4でクリアした各ミッションのスコア。先にゲームを終了してください。
+
+darkstar_<n>.sav from %LOCALAPPDATA%\\blackstar_uproject\\Saved\\SaveGames. Souls and the times the game was finished. Close the game first.
+= %LOCALAPPDATA%\blackstar_uproject\Saved\SaveGames の darkstar_<n>.sav。ソウルとゲームをクリアした回数。先にゲームを終了してください。
+
+gamesave from Steam\\userdata\\<your id>\\1244950\\remote. The difficulty of each slot and the best score, grade and time of every level. Close the game first.
+= Steam\userdata\<your id>\1244950\remote の gamesave。各スロットの難易度と、各レベルの最高スコア、評価、タイム。先にゲームを終了してください。
+
+persistent_squads.lua from Documents\\My Games\\Company of Heroes\\Savegames. The veterancy of the squads you keep between campaign missions. Close the game first.
+= Documents\My Games\Company of Heroes\Savegames の persistent_squads.lua。キャンペーンのミッションをまたいで残る分隊の熟練度。先にゲームを終了してください。
+
+session.xml from Documents\\My Games\\SteamWorld Dig. Experience, orbs, depth, deaths and time played of each profile. Close the game first.
+= Documents\My Games\SteamWorld Dig の session.xml。各プロフィールの経験値、オーブ、深度、死亡数、プレイ時間。先にゲームを終了してください。
+
+Veterancy
+= 熟練度
+
+Squad 1
+= 部隊1
+
+Squad 2
+= 部隊2
+
+Squad 3
+= 部隊3
+
+Spirit stones
+= 霊石
+
+Max mood
+= 最大機嫌
+
+Comprehension
+= 悟性
+
+The .cache files of a save, in %USERPROFILE%\AppData\LocalLow\guigugame\guigubahuang\Steam\CacheData. Open them one at a time: the screen shows on the one that holds the characters. Your cultivator is the first of them. Close the game first.
+= セーブの .cache ファイルは %USERPROFILE%\AppData\LocalLow\guigugame\guigubahuang\Steam\CacheData にあります。1つずつ開いてください。キャラクターを含むファイルでこの画面が表示されます。あなたの修行者はその最初の1人です。先にゲームを閉じてください。
+
+<name>.cache (several per save; the one with the characters)
+= <名前>.cache (セーブごとに複数、キャラクターを含むもの)
+
+Game screen: spirit stones, health, energy and mood with their maximums, attack, defence, luck, comprehension, charm and reputation of your cultivator
+= ゲーム画面: 霊石、体力・エネルギー・機嫌とその最大値、攻撃、防御、幸運、悟性、魅力、名声 (あなたの修行者)
+
 Gilded falcons
 = 金のハヤブサ
 

@@ -1,0 +1,17 @@
+name = "LEGO Brawls"
+tab = "Player"
+accent = [220, 180, 30]
+markers = ["/JSONData/Stats/MVPsAwarded", "/JSONData/BrawlerSlots"]
+subtitle = '''The SaveData file of the game. Player level, games played and MVP awards. Close the game first.'''
+tiles = [
+    ["Level", "/JSONData/Stats/Level"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Level", "/JSONData/Stats/Level"],
+    ["Games played", "/JSONData/Stats/GamesPlayed"],
+    ["MVP awards", "/JSONData/Stats/MVPsAwarded"],
+    ["Brawler slots", "/JSONData/BrawlerSlots"],
+]

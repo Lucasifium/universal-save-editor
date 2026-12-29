@@ -1,0 +1,17 @@
+name = "SteamWorld Dig"
+tab = "Profiles"
+accent = [190, 130, 50]
+kind = "XML"
+markers = ["/Session/CurrentProfile", "/Session/Profiles/Profile/0/TotalOrbs"]
+subtitle = '''session.xml from Documents\My Games\SteamWorld Dig. Experience, orbs, depth, deaths and time played of each profile. Close the game first.'''
+
+[[tables]]
+title = "Profiles"
+path = "/Session/Profiles/Profile"
+cols = [
+    ["Experience", "/TotalExperience"],
+    ["Orbs", "/TotalOrbs"],
+    ["Max depth", "/MaxDepth"],
+    ["Deaths", "/NrDeaths"],
+    ["Play time (seconds)", "/TimePlayed"],
+]

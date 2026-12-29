@@ -29,6 +29,17 @@
 - New screen: Tales of Destiny for the PlayStation (money, every character's level and stats).
 - New screen: Alundra for the PlayStation (money, life and magic, gear).
 - New screen: Suikoden II for the PlayStation (money, every character's level and stats, spells, weapon levels).
+- Company of Heroes: a screen for squad veterancy.
+- SteamWorld Dig: a screen for experience, orbs, depth and deaths.
+- Battletoads: a screen for difficulty and the score, grade and time of each level.
+- Element Space: a screen for the four faction values.
+- Emergency 3 and 4: a screen for mission scores.
+- Emergency 5: a screen for the score of a saved mission, also for Emergency 2016, 2017 and 20.
+- Gigantosaurus: The Game: a screen for seeds.
+- Hatred: a screen for the survival score and perks.
+- LEGO Brawls: a screen for player level and stats.
+- RUINER: a screen for kills, deaths, combos and play time.
+- Sinner: Sacrifice for Redemption: a screen for souls and times finished.
 - New game: Between the Stars (credits).
 - New game: Sheltered (supplies and family stats).
 - New game: Spider-Man 2 (2004) (health and hero points).
@@ -151,6 +162,7 @@
 - Kingdom Rush 6: Genesis TD: a new screen for gems, difficulty, items, the stars on each level and each hero's experience.
 - Risk of Rain Returns: a new screen for totals and records across your runs.
 - New games: Death's Gambit, GRIS, Hunting Unlimited 2011, Jaws Unleashed, Mad Riders, Magicka, Mega Man X8, Ninja Gaiden 4, One Piece: Unlimited World Red, River City Ransom: Underground, Sanguo Lizhi Zhuan 2, Sudden Strike 4, The Admin, The Walking Dead: Survival Instinct, The Wild Eight, Thea: The Awakening, Virtual City, Warhammer 40,000: Deathwatch and Xin Shenqi Chuanshuo 3.
+- Tale of Immortal: a new screen for spirit stones and your cultivator's health, energy, mood and attributes.
 - New game: Revenge of the Savage Planet (stash, bag and cash). Its saves opened on the screen of Journey to the Savage Planet before.
 - New game: Metal Gear Solid V: Ground Zeroes (best scores and times of the missions).
 - Remnant 2 has its own screens: traits, materials, consumables and gear levels of every character, and what your campaign and adventure rolled.
