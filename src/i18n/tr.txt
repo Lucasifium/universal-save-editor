@@ -72791,9 +72791,6 @@ Leaflets
 switchini.txt (title id 0100B4D012490000)
 = switchini.txt (başlık kimliği 0100B4D012490000)
 
-Attack bonus
-= Saldırı bonusu
-
 Defense bonus
 = Savunma bonusu
 
@@ -73037,12 +73034,6 @@ Splat Bomb
 Burst Bomb
 = Burst Bomb
 
-Ability 1
-= Yetenek 1
-
-Ability 2
-= Yetenek 2
-
 Ability 3
 = Yetenek 3
 
@@ -73216,6 +73207,90 @@ Save 9
 
 Save 10
 = Kayıt 10
+
+*.sav from %APPDATA%\Sword of the Stars - The Pit. Attributes, skills, health, psi points, food and points to spend. Close the game first.
+= %APPDATA%\Sword of the Stars - The Pit içindeki *.sav. Özellikler, yetenekler, sağlık, psi puanı, yiyecek ve harcanacak puanlar. Önce oyunu kapat.
+
+Game screen: attributes, skills, health, psi points, food and points to spend
+= Oyun ekranı: özellikler, yetenekler, sağlık, psi puanı, yiyecek ve harcanacak puanlar
+
+Lex
+= Lex
+
+Book
+= Kitap
+
+Arena
+= Arena
+
+Times defeated
+= Yenilgiler
+
+Words spelled
+= Yazılan kelimeler
+
+Letters used
+= Kullanılan harfler
+
+*.bwa from C:\ProgramData\PopCap Games. Health, unlocked extras and play statistics. Close the game first.
+= C:\ProgramData\PopCap Games içindeki *.bwa. Sağlık, açılan ekstralar ve oyun istatistikleri. Önce oyunu kapat.
+
+Game screen: health, unlocked extras and play statistics
+= Oyun ekranı: sağlık, açılan ekstralar ve oyun istatistikleri
+
+*.sgaA from Documents\AlephOne. Health, oxygen, weapons and ammunition. -1 means you don't have it. Close the game first.
+= Documents\AlephOne içindeki *.sgaA. Sağlık, oksijen, silahlar ve cephane. -1, sende olmadığı anlamına gelir. Önce oyunu kapat.
+
+Game screen: health, oxygen, weapons and ammunition
+= Oyun ekranı: sağlık, oksijen, silahlar ve cephane
+
+Physical regeneration
+= Fiziksel yenilenme
+
+Mental regeneration
+= Zihinsel yenilenme
+
+hero<number>.pax from <install folder>\save. Health, attributes and skills. Close the game first.
+= <oyun klasörü>\save içindeki hero<number>.pax. Sağlık, özellikler ve yetenekler. Önce oyunu kapat.
+
+Game screen: health, attributes and skills
+= Oyun ekranı: sağlık, özellikler ve yetenekler
+
+Garcia
+= Garcia
+
+White gems
+= Beyaz mücevherler
+
+Red gems
+= Kırmızı mücevherler
+
+AUTOSAVE0.sav from %USERPROFILE%\Saved Games\Shadows Of The Damned. Health, white and red gems and ammunition. Close the game first.
+= %USERPROFILE%\Saved Games\Shadows Of The Damned içindeki AUTOSAVE0.sav. Sağlık, beyaz ve kırmızı mücevherler ve cephane. Önce oyunu kapat.
+
+Game screen: health, white and red gems and ammunition
+= Oyun ekranı: sağlık, beyaz ve kırmızı mücevherler ve cephane
+
+*.PetroglyphEaWSave, *.PetroglyphFoCSave from %USERPROFILE%\Saved Games\Petroglyph. The money of every faction. Close the game first.
+= %USERPROFILE%\Saved Games\Petroglyph içindeki *.PetroglyphEaWSave, *.PetroglyphFoCSave. Her hizbin parası. Önce oyunu kapat.
+
+Game screen: the money of every faction
+= Oyun ekranı: her hizbin parası
+
+*.sav from Documents\Command and Conquer Generals Data\Save. The general's experience and the difficulty. Close the game first.
+= Documents\Command and Conquer Generals Data\Save içindeki *.sav. Generalin deneyimi ve zorluk. Önce oyunu kapat.
+
+Game screen: the general's experience and the difficulty
+= Oyun ekranı: generalin deneyimi ve zorluk
+
+Dinars
+= Dinar
+
+Parchment
+= Parşömen
+
+Chalices
+= Kadehler
 
 Chapter 6
 = Bölüm 6
@@ -73619,6 +73694,339 @@ The .cache files of a save, in %USERPROFILE%\AppData\LocalLow\guigugame\guigubah
 Game screen: spirit stones, health, energy and mood with their maximums, attack, defence, luck, comprehension, charm and reputation of your cultivator
 = Oyun ekranı: ruh taşları, sağlık, enerji ve ruh hali ile azami değerleri, yetiştiricinizin saldırı, savunma, şans, kavrayış, çekicilik ve ün değerleri
 
+Extra 1
+= Ekstra 1
+
+Extra 2
+= Ekstra 2
+
+Extra 3
+= Ekstra 3
+
+Extra 4
+= Ekstra 4
+
+Extra 5
+= Ekstra 5
+
+Extra 6
+= Ekstra 6
+
+Extra 7
+= Ekstra 7
+
+Extra 8
+= Ekstra 8
+
+Extra 9
+= Ekstra 9
+
+Extra 10
+= Ekstra 10
+
+Extra 11
+= Ekstra 11
+
+Extra 12
+= Ekstra 12
+
+Extra 13
+= Ekstra 13
+
+Extra 14
+= Ekstra 14
+
+Extra 15
+= Ekstra 15
+
+Extra 16
+= Ekstra 16
+
+Extra 17
+= Ekstra 17
+
+Extra 18
+= Ekstra 18
+
+Extra 19
+= Ekstra 19
+
+Extra 20
+= Ekstra 20
+
+Extra 21
+= Ekstra 21
+
+Extra 22
+= Ekstra 22
+
+Extra 23
+= Ekstra 23
+
+Extra 24
+= Ekstra 24
+
+Extra 25
+= Ekstra 25
+
+SHReK the THiRD.s3b from Activision\SHReK the THiRD. Dinars, parchment, chalices, costumes and unlocked extras. Close the game first.
+= Activision\SHReK the THiRD içindeki SHReK the THiRD.s3b. Dinar, parşömen, kadehler, kostümler ve açılan ekstralar. Önce oyunu kapat.
+
+Game screen: dinars, parchment, chalices, costumes and unlocked extras
+= Oyun ekranı: dinar, parşömen, kadehler, kostümler ve açılan ekstralar
+
+*.sav from <install folder>. Score and continues. Close the game first.
+= <oyun klasörü> içindeki *.sav. Skor ve devam hakları. Önce oyunu kapat.
+
+Game screen: score and continues
+= Oyun ekranı: skor ve devam hakları
+
+Minutes left
+= Kalan dakikalar
+
+PRINCE.SAV from <install folder>. The minutes left in every save. Close the game first.
+= <oyun klasörü> içindeki PRINCE.SAV. Her kayıtta kalan dakikalar. Önce oyunu kapat.
+
+Game screen: the minutes left in every save
+= Oyun ekranı: her kayıtta kalan dakikalar
+
+Gangsta Bang
+= Gangsta Bang
+
+Heist Almighty
+= Heist Almighty
+
+Mandarin Mayhem
+= Mandarin Mayhem
+
+Tequila Slammer
+= Tequila Slammer
+
+Bent Cop Blues
+= Bent Cop Blues
+
+Rasta Blasta
+= Rasta Blasta
+
+PLAYER_A.DAT from <install folder>. The scores and open episodes of every player. -1 means that the episode isn't open yet. Close the game first.
+= <oyun klasörü> içindeki PLAYER_A.DAT. Her oyuncunun skorları ve açık bölümleri. -1, bölümün henüz açık olmadığı anlamına gelir. Önce oyunu kapat.
+
+Game screen: the scores and open episodes of every player
+= Oyun ekranı: her oyuncunun skorları ve açık bölümleri
+
+Trails
+= Yollar
+
+First Edition trail
+= İlk sürüm yolu
+
+Warchest trail
+= Warchest yolu
+
+crusader.cfg from Documents\Stronghold Crusader. The missions won in both trails. Close the game first.
+= Documents\Stronghold Crusader içindeki crusader.cfg. Iki yoldaki kazanılmış görevler. Önce oyunu kapat.
+
+SAVEVARS.DAT from <install folder>\SAVE<n>. Attributes. Close the game first.
+= <oyun klasörü>\SAVE<n> içindeki SAVEVARS.DAT. Özellikler. Önce oyunu kapat.
+
+Game screen: attributes
+= Oyun ekranı: özellikler
+
+Level 18
+= Seviye 18
+
+Level 19
+= Seviye 19
+
+Level 20
+= Seviye 20
+
+Won levels
+= Kazanılmış bölümler
+
+saveinfo-0 from the game's save folder. Open levels and won levels. Close the game first.
+= Oyunun kayıt klasöründeki saveinfo-0. Açık bölümler ve kazanılmış bölümler. Önce oyunu kapat.
+
+Game screen: open levels and won levels
+= Oyun ekranı: açık bölümler ve kazanılmış bölümler
+
+The Shattered Kingdom
+= The Shattered Kingdom
+
+The Peasants Rebellion
+= The Peasants Rebellion
+
+Other campaigns
+= Diğer kampanyalar
+
+Campaigns.dat from <install folder>\Saves. The open missions of both campaigns. Close the game first.
+= <oyun klasörü>\Saves içindeki Campaigns.dat. Iki kampanyanın açık görevleri. Önce oyunu kapat.
+
+Game screen: the open missions of both campaigns
+= Oyun ekranı: iki kampanyanın açık görevleri
+
+Last open mission
+= Açık olan son görev
+
+*.uvx from <install folder>\SAVES. The last open mission. Close the game first.
+= <oyun klasörü>\SAVES içindeki *.uvx. Açık olan son görev. Önce oyunu kapat.
+
+Game screen: the last open mission
+= Oyun ekranı: açık olan son görev
+
+Database.tdb from <install folder>. Open levels. Close the game first.
+= <oyun klasörü> içindeki Database.tdb. Açık bölümler. Önce oyunu kapat.
+
+Game screen: open levels
+= Oyun ekranı: açık bölümler
+
+userdata.ngh from <install folder>. The state and rating of every episode. Close the game first.
+= <oyun klasörü> içindeki userdata.ngh. Her bölümün durumu ve puanı. Önce oyunu kapat.
+
+Game screen: the state and rating of every episode
+= Oyun ekranı: her bölümün durumu ve puanı
+
+persistentdata.bin from %APPDATA%\Sonic3AIR. Lives, continues and emeralds. Close the game first.
+= %APPDATA%\Sonic3AIR içindeki persistentdata.bin. Canlar, devam hakları ve zümrütler. Önce oyunu kapat.
+
+Game screen: lives, continues and emeralds
+= Oyun ekranı: canlar, devam hakları ve zümrütler
+
+srb2sav<n>.ssg from %USERPROFILE%\SRB2. Lives, score and continues. Close the game first.
+= %USERPROFILE%\SRB2 içindeki srb2sav<n>.ssg. Canlar, skor ve devam hakları. Önce oyunu kapat.
+
+Game screen: lives, score and continues
+= Oyun ekranı: canlar, skor ve devam hakları
+
+Challenges won
+= Kazanılan meydan okumalar
+
+PlayerData.ttd from AppData\LocalLow\Tiny Forge Gaming\Tiny Tactics. The points, lives and challenges of every level. Close the game first.
+= AppData\LocalLow\Tiny Forge Gaming\Tiny Tactics içindeki PlayerData.ttd. Her bölümün puanları, canları ve meydan okumaları. Önce oyunu kapat.
+
+Game screen: the points, lives and challenges of every level
+= Oyun ekranı: her bölümün puanları, canları ve meydan okumaları
+
+Purple essence
+= Mor öz
+
+Shadow silk
+= Gölge ipeği
+
+Blood orbs
+= Kan küreleri
+
+Blood stones
+= Kan taşları
+
+Echoes of Grandeur
+= İhtişamın yankıları
+
+Runs completed
+= Tamamlanan turlar
+
+Quest level
+= Görev seviyesi
+
+Common runes
+= Sıradan rünler
+
+Cooldown reduction
+= Bekleme süresi azaltma
+
+Projectile size
+= Mermi boyutu
+
+Projectile speed
+= Mermi hızı
+
+Life regeneration
+= Can yenilenmesi
+
+Resource income
+= Kaynak geliri
+
+Experience gain
+= Deneyim kazancı
+
+Uncommon runes
+= Sıra dışı rünler
+
+Rare runes
+= Nadir rünler
+
+Legendary runes
+= Efsanevi rünler
+
+prefs.dat from AppData\LocalLow. Currencies and rune levels. Close the game first.
+= AppData\LocalLow içindeki prefs.dat. Para birimleri ve rün seviyeleri. Önce oyunu kapat.
+
+Game screen: currencies and rune levels
+= Oyun ekranı: para birimleri ve rün seviyeleri
+
+Hoplite
+= Hoplit
+
+Ichor
+= Ikor
+
+Battle spirits
+= Savaş ruhları
+
+gamedataFinal from AppData\LocalLow. Coins, ichor, battle spirits, points to spend and attributes. Close the game first.
+= AppData\LocalLow içindeki gamedataFinal. Altınlar, ikor, savaş ruhları, harcanacak puanlar ve özellikler. Önce oyunu kapat.
+
+Game screen: coins, ichor, battle spirits, points to spend and attributes
+= Oyun ekranı: altınlar, ikor, savaş ruhları, harcanacak puanlar ve özellikler
+
+The backup memory of a Saturn emulator (*.bkr, *.srm). The HP, MP and experience of the party. Close the game first.
+= Bir Saturn emülatörünün yedek belleği (*.bkr, *.srm). Grubun HP, MP ve deneyimi. Önce oyunu kapat.
+
+Game screen: the HP, MP and experience of the party
+= Oyun ekranı: grubun HP, MP ve deneyimi
+
+Weapons and ammunition
+= Silahlar ve cephane
+
+The decrypted save from Checkpoint, JKSM or GodMode9, or Citra's sdmc folder. Weapons, ammunition, items and medical supplies. -1 means you don't have it. Close the game first.
+= Checkpoint, JKSM veya GodMode9'dan alınan şifresi çözülmüş kayıt ya da Citra'nın sdmc klasörü. Silahlar, cephane, eşyalar ve tıbbi malzemeler. -1, sende olmadığı anlamına gelir. Önce oyunu kapat.
+
+Game screen: weapons, ammunition, items and medical supplies
+= Oyun ekranı: silahlar, cephane, eşyalar ve tıbbi malzemeler
+
+Supply 1
+= Malzeme 1
+
+Supply 2
+= Malzeme 2
+
+Supply 3
+= Malzeme 3
+
+Supply 4
+= Malzeme 4
+
+Supply 5
+= Malzeme 5
+
+Supply 6
+= Malzeme 6
+
+Supply 7
+= Malzeme 7
+
+Supply 8
+= Malzeme 8
+
+Supply 9
+= Malzeme 9
+
+Supply 10
+= Malzeme 10
+
+%APPDATA%\\Sword of the Stars - The Pit
+= %APPDATA%\Sword of the Stars - The Pit
+
 Game screen: the levels you can play
 = Oyun ekranı: oynanabilen bölümler
 
@@ -73837,6 +74245,3 @@ Challenge 29
 
 Challenge 30
 = Meydan okuma 30
-
-Arena
-= Arena

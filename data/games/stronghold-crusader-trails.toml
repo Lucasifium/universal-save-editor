@@ -1,0 +1,13 @@
+name = "Stronghold Crusader: trails"
+tab = "Trails"
+accent = [180, 140, 80]
+kind = "Stronghold Crusader progress"
+markers = ["/Trails"]
+subtitle = '''crusader.cfg from Documents\Stronghold Crusader. The missions won in both trails. Close the game first.'''
+
+[[sections]]
+title = "Trails"
+rows = [
+    ["First Edition trail", "/Trails/First Edition trail"],
+    ["Warchest trail", "/Trails/Warchest trail"],
+]
