@@ -2,6 +2,20 @@
 
 ## Unreleased
 
+- New game: Between the Stars (credits).
+- New game: Sheltered (supplies and family stats).
+- New game: Spider-Man 2 (2004) (health and hero points).
+- New game: The Darkest Tales (experience, skills and unlocks).
+- New screen: King's Quest III: To Heir Is Human (score and everything Gwydion carries).
+- New screen: The Black Cauldron (score and everything Taran carries).
+- New screen: Bloodhound (health, armor, demon energy and ammo).
+- New screen: Two Torn Towers (money, crystals and skill levels).
+- New screen: Train Sim World 3 (driver level and experience, and the experience of every route and train).
+- New screen: Colony Ship (your character's level and experience).
+- New screen: Bionic Bay (unlocked levels, checkpoints and deaths).
+- New screen: Perimeter (campaign progress and difficulty).
+- New screen: SWAT 4 (unlocked career missions).
+- New screen: Claire de Lune (chapter progress).
 - New game: Antioma (health and coins).
 - New game: Bus World (driver level and experience).
 - New game: Cralon (gold, health, courage, level and experience).
@@ -28,6 +42,13 @@
 - New games: 10 Million Pixels, A Juggler's Tale, BIOS, Bright Memory, Cloud Cutter, DC's Justice League: Cosmic Chaos, Deer Hunter: Reloaded, Doors: Paradox, Frontline Zed, Gemini: Heroes Reborn, Hoa, Lego Builder's Journey, Metal Garden, REZ PLZ, Serial Cleaner, Slotbound and The Long Return.
 - New game screens for Antonball Deluxe, Astrea, Clickpocalypse II, Dressmaker, Dustland Delivery, EverSiege, Godzilla: Destroy All Monsters Melee Remastered, Hoop Land, Ikenfell, Invokyr, Pokémon Gamma Emerald, Sonic Project '06, theHunter: Primal, Tidy Up Together and Tunnet, and Bounty of One's gold nuggets.
 - SpongeBob: Battle for Bikini Bottom Rehydrated: a save with no socks yet opens on the game's screen.
+- New game: Overcooked! 2 (scores, stars and level states; the save is decrypted with your Steam ID).
+- New game: Animal Well (health, equipment, eggs, bunnies and figurines).
+- New Switch games: Fire Emblem: Three Houses, Hyrule Warriors: Age of Calamity, The Legend of Zelda: Echoes of Wisdom, Super Mario RPG, Super Mario 3D World (Wii U saves too), Super Mario Party, Mario + Rabbids Kingdom Battle and Sparks of Hope, Pikmin 4, Unicorn Overlord, and Mario Kart World on the Switch 2.
+- New 3DS games: A Link Between Worlds, Tri Force Heroes, Metroid: Samus Returns and Mario & Luigi: Superstar Saga + Bowser's Minions.
+- New Game Boy Advance and DS games: Metroid Fusion, Metroid: Zero Mission, Animal Crossing: Wild World and Dragon Quest IX.
+- New Wii U game: Splatoon.
+- New PlayStation 2 games: Jak and Daxter: The Precursor Legacy, Jak II and Jak 3.
 - Grand Theft Auto V: story saves made after the August 2024 update, and those of the Enhanced version, open.
 - The Witcher 3: saves of a new character, with no skill point spent yet, open.
 - Kingdom Come: Deliverance II: saves from recent patches show Henry's money and items.
@@ -111,6 +132,28 @@
 - Torchlight: saves with named town portals or shrines open.
 - Trails in the Sky, SC and the 3rd: saves from the Chinese releases open, as do early SC saves.
 - Xenonauts: Community Edition saves open.
+- New game: Abyssus (soul fragments and difficulty points).
+- New game: Astro Looter: Survivor (gold and experience).
+- New game: Grind Survivors (every currency you own).
+- New game: Greedland (money and crystals).
+- New game: R.I.P. - Reincarnation Insurance Program (gold coins, crystals and hero levels).
+- New game: Let Them Come Onslaught (credits for the armory).
+- New game: Slyders (gold and crystals).
+- New game: The House Always Wins (the money of your casino).
+- New game: Storage Hunter Simulator (the credits of each player).
+- New game: Tetris Effect (your player level and its points).
+- New game: Wild West Supermarket Simulator (the money of your store).
+- New game: Wanted: Dead (skill points of the first save slot).
+- New game: Hordes of Hunger (the currency you spend between runs).
+- New game: Twisted Tower (coins, snacks, grenades, health and ammo).
+- New game: Phantom Fury (health, armor, upgrade materials and ammo).
+- New game: Dungeons of Hinterberg (your Hinterbucks).
+- New game: Sonic Triple Trouble 16-Bit (lives and score of each save slot).
+- New game: Albacete Warrior (health, shields, healing items and score).
+- New game: Toy Shire (your T-Coins).
+- New game: Alien Hallway 2 (your money).
+- New game: Demon Slayer: The Hinokami Chronicles 2 (your Kimetsu Points).
+- New game: Garden Story (Switch) (amber and leaflets).
 - New game: XEL (circuit boards, ammo and crafting materials).
 - New game: Sunblaze (open chapters, deaths and finishes).
 - New game: Super Magbot (finished levels, bonus collectibles, best times and open worlds).

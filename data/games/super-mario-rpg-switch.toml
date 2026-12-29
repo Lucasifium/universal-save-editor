@@ -1,0 +1,33 @@
+name = "Super Mario RPG (Switch)"
+tab = "Party"
+accent = [210, 70, 60]
+markers = ["/_frog_coin", "/_current_flower_point", "/_player_work"]
+subtitle = "A SMR_Save file from the game's save folder. Coins, Frog Coins, flower points and the party. Close the emulator first."
+tiles = [
+    ["Coins", "/_coin"],
+    ["Frog Coins", "/_frog_coin"],
+    ["Flower points", "/_current_flower_point"],
+    ["Most flower points", "/_max_flower_point"],
+]
+
+[[tables]]
+title = "Party"
+path = "/_player_work"
+name = ["/_name"]
+cols = [
+    ["Level", "/_level"],
+    ["Experience", "/_experience"],
+    ["HP", "/_hp"],
+    ["Max HP", "/_hp_max"],
+    ["HP bonus", "/_hp_max_bonus"],
+    ["Speed", "/_speed"],
+    ["Attack", "/_attack"],
+    ["Attack bonus", "/_attack_bonus"],
+    ["Defense", "/_defence"],
+    ["Defense bonus", "/_defence_bonus"],
+    ["Magic attack", "/_magic_attack"],
+    ["Magic attack bonus", "/_magic_attack_bonus"],
+    ["Magic defense", "/_magic_defence"],
+    ["Magic defense bonus", "/_magic_defence_bonus"],
+]
+only = ["Mario", "Mallow", "Geno", "Bowser", "Peach"]

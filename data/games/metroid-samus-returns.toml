@@ -1,0 +1,31 @@
+name = "Metroid: Samus Returns (3DS, decrypted saves)"
+tab = "Samus"
+accent = [90, 150, 110]
+kind = "Metroid: Samus Returns save"
+markers = ["/Samus/Maximum energy"]
+subtitle = "common.bmssv in a profile folder. Energy, Aeion, missiles, Power Bombs, suits, beams and abilities. Close the emulator first."
+tiles = [
+    ["Energy", "/Samus/Energy"],
+    ["Missiles", "/Samus/Missiles"],
+    ["Power Bombs", "/Samus/Power Bombs"],
+]
+
+[[sections]]
+title = "Samus"
+rows = [
+    ["Maximum energy", "/Samus/Maximum energy"],
+    ["Maximum missiles", "/Samus/Maximum missiles"],
+    ["Maximum Power Bombs", "/Samus/Maximum Power Bombs"],
+    ["Super Missiles", "/Samus/Super Missiles"],
+    ["Maximum Super Missiles", "/Samus/Maximum Super Missiles"],
+    ["Aeion", "/Samus/Aeion"],
+    ["Maximum Aeion", "/Samus/Maximum Aeion"],
+]
+
+[[tables]]
+title = "Abilities"
+path = "/Abilities"
+name = []
+cols = [
+    ["Owned", "/Owned"],
+]

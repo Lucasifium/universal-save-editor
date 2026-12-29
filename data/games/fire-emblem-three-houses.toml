@@ -1,0 +1,55 @@
+name = "Fire Emblem: Three Houses (Switch)"
+tab = "Units"
+accent = [70, 80, 150]
+kind = "Fire Emblem: Three Houses save"
+markers = []
+subtitle = "slot00 to slot24. Gold, every unit's level, stats and skill levels, and the convoy. Each stat stops at that character's own limit. Close the emulator first."
+tiles = [
+    ["Gold", "/Status/Gold"],
+]
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+name = []
+cols = [
+    ["Level", "/Level"],
+    ["HP", "/HP"],
+    ["Strength", "/Strength"],
+    ["Magic", "/Magic"],
+    ["Dexterity", "/Dexterity"],
+    ["Speed", "/Speed"],
+    ["Luck", "/Luck"],
+    ["Defense", "/Defense"],
+    ["Resistance", "/Resistance"],
+    ["Movement", "/Movement"],
+    ["Charm", "/Charm"],
+    ["Motivation", "/Motivation"],
+]
+
+[[tables]]
+title = "Skill levels"
+path = "/Skill levels"
+name = []
+cols = [
+    ["Sword", "/Sword"],
+    ["Lance", "/Lance"],
+    ["Axe", "/Axe"],
+    ["Bow", "/Bow"],
+    ["Brawling", "/Brawling"],
+    ["Reason", "/Reason"],
+    ["Faith", "/Faith"],
+    ["Authority", "/Authority"],
+    ["Heavy Armor", "/Heavy Armor"],
+    ["Riding", "/Riding"],
+    ["Flying", "/Flying"],
+]
+
+[[tables]]
+title = "Convoy"
+path = "/Convoy"
+name = []
+cols = [
+    ["Amount", "/Amount"],
+    ["Uses left", "/Uses left"],
+]
