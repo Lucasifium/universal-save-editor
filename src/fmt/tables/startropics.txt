@@ -1,0 +1,11 @@
+!kind|StarTropics save
+!size|2000
+!size|400
+!slots|50|3|1200,200
+!text|0|OK
+!is|4|01
+!big
+!sum|u16|u8|4|50|2
+!copy|100|50
+Heart containers|c|u8|3..22
+Lives|12|u8|-

@@ -79049,8 +79049,8 @@ Game screen: the speed, jumping, strength and stamina of every rider
 Quick race
 = クイックレース
 
-Game screen: the lives of each slot
-= ゲーム画面：各スロットの残機
+Game screen: the lives, crystals and gems of each slot
+= ゲーム画面：各スロットの残機、クリスタル、ジェム
 
 Game screen: the notebooks, old books, photos and maps found
 = ゲーム画面：見つけた手帳、古書、写真、地図
@@ -82893,3 +82893,84 @@ Stat 6
 
 Red jewels
 = 赤い宝石
+
+Game screen: silver, and the HP, MP and stats of every hero in each save slot
+= ゲーム画面：各スロットの銀貨と、全主人公のHP、MP、能力値
+
+<ROM name>.mpk, .n64 or .srm (the Controller Pak)
+= <ROM name>.mpk、.n64 または .srm（コントローラパック）
+
+Game screen: guilders and herbs, with the number of each item
+= ゲーム画面：ギルダーと薬草、各アイテムの数
+
+Game screen: heart containers and lives in each save slot
+= ゲーム画面：各スロットのハートの器と残機
+
+Guilders (tens)
+= ギルダー（10単位）
+
+Spheres
+= 宝珠
+
+Nuts
+= 木の実
+
+A Master System save from an emulator.
+= エミュレータのマスターシステム用セーブ。
+
+Game screen: money, items, and the stats and fame of the monsters on your ranch and in the freezer
+= ゲーム画面：お金、アイテム、牧場と冷凍庫にいるモンスターの能力値と名声
+
+Breeder
+= ブリーダー
+
+Game screen: the gems and orbs of every level, open levels and learned moves in each save slot
+= ゲーム画面：各スロットの全レベルのジェムとオーブ、開放済みレベル、習得した動き
+
+Slot 1: gems
+= スロット 1: ジェム
+
+Slot 1: orbs
+= スロット 1: オーブ
+
+Slot 1: open levels
+= スロット 1: 開放済みレベル
+
+Slot 2: gems
+= スロット 2: ジェム
+
+Slot 2: orbs
+= スロット 2: オーブ
+
+Slot 2: open levels
+= スロット 2: 開放済みレベル
+
+Slot 3: gems
+= スロット 3: ジェム
+
+Slot 3: orbs
+= スロット 3: オーブ
+
+Slot 3: open levels
+= スロット 3: 開放済みレベル
+
+All orbs
+= 全オーブ
+
+Headbash
+= 頭突き
+
+Game screen: the gems and dragon eggs of every level and open levels in each save slot
+= ゲーム画面：各スロットの全レベルのジェムとドラゴンの卵、開放済みレベル
+
+Slot 1: eggs
+= スロット 1: 卵
+
+Slot 2: eggs
+= スロット 2: 卵
+
+Slot 3: eggs
+= スロット 3: 卵
+
+All eggs
+= 全ての卵

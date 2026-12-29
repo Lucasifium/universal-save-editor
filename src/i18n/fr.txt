@@ -79045,8 +79045,8 @@ Game screen: the speed, jumping, strength and stamina of every rider
 Quick race
 = Course rapide
 
-Game screen: the lives of each slot
-= Écran de jeu : vies de chaque emplacement
+Game screen: the lives, crystals and gems of each slot
+= Écran de jeu : les vies, les cristaux et les gemmes de chaque emplacement
 
 Game screen: the notebooks, old books, photos and maps found
 = Écran de jeu : carnets, vieux livres, photos et cartes trouvés
@@ -82774,22 +82774,22 @@ Star 7
 = Étoile 7
 
 Slot 1: courses
-= Emplacement 1 : niveaux
+= Emplacement 1 : niveaux
 
 Slot 2: courses
-= Emplacement 2 : niveaux
+= Emplacement 2 : niveaux
 
 Slot 3: courses
-= Emplacement 3 : niveaux
+= Emplacement 3 : niveaux
 
 Slot 1: cannons
-= Emplacement 1 : canons
+= Emplacement 1 : canons
 
 Slot 2: cannons
-= Emplacement 2 : canons
+= Emplacement 2 : canons
 
 Slot 3: cannons
-= Emplacement 3 : canons
+= Emplacement 3 : canons
 
 Created wrestlers on a Controller Pak (.mpk or a DexDrive .n64), or in an emulator's combined file (.srm).
 = Catcheurs créés sur un Controller Pak (.mpk ou .n64 de DexDrive), ou dans le fichier combiné d'un émulateur (.srm).
@@ -82804,46 +82804,46 @@ Free Duel
 = Duel libre
 
 Game screen: lives, gold triangles and the state of every level
-= Écran de jeu : vies, triangles dorés et l'état de chaque niveau
+= Écran de jeu : vies, triangles dorés et l'état de chaque niveau
 
 Game screen: Jade, fruit, scales and the items you have found
-= Écran de jeu : jade, fruits, écailles et les objets trouvés
+= Écran de jeu : jade, fruits, écailles et les objets trouvés
 
 Game screen: Lufia, level, HP, SP, stats, and the items you carry and store
-= Écran de jeu : Lufia, niveau, PV, SP, caractéristiques et les objets portés et stockés
+= Écran de jeu : Lufia, niveau, PV, SP, caractéristiques et les objets portés et stockés
 
 Game screen: HP, strength, defense, dark gems and red jewels in each save slot
-= Écran de jeu : PV, force, défense, gemmes sombres et joyaux rouges de chaque emplacement
+= Écran de jeu : PV, force, défense, gemmes sombres et joyaux rouges de chaque emplacement
 
 Game screen: Mon, and every character's experience, HP, EP and stats
-= Écran de jeu : mon, et l'expérience, les PV, EP et caractéristiques de chaque personnage
+= Écran de jeu : mon, et l'expérience, les PV, EP et caractéristiques de chaque personnage
 
 Game screen: HP and stats of every hero in each save slot
-= Écran de jeu : PV et caractéristiques de chaque héros dans chaque emplacement
+= Écran de jeu : PV et caractéristiques de chaque héros dans chaque emplacement
 
 Game screen: gold, your monster's stats and wins, and every item
-= Écran de jeu : or, caractéristiques et victoires de votre monstre, et tous les objets
+= Écran de jeu : or, caractéristiques et victoires de votre monstre, et tous les objets
 
 Game screen: gold and your monster's stats and fame
-= Écran de jeu : or, caractéristiques et renommée de votre monstre
+= Écran de jeu : or, caractéristiques et renommée de votre monstre
 
 Game screen: Ryo, and the health, chakra and stats of your ninja
-= Écran de jeu : ryo, et la santé, le chakra et les caractéristiques de vos ninjas
+= Écran de jeu : ryo, et la santé, le chakra et les caractéristiques de vos ninjas
 
 Game screen: the unlocked endings and the top record of every stage
-= Écran de jeu : les fins débloquées et le meilleur score de chaque mission
+= Écran de jeu : les fins débloquées et le meilleur score de chaque mission
 
 Game screen: HP and MP of every character
-= Écran de jeu : PV et PM de chaque personnage
+= Écran de jeu : PV et PM de chaque personnage
 
 Game screen: for each of the three files the characters, every course's stars and coin record, and the open cannons
-= Écran de jeu : pour chacun des trois fichiers, les personnages, les étoiles et le record de pièces de chaque niveau, et les canons ouverts
+= Écran de jeu : pour chacun des trois fichiers, les personnages, les étoiles et le record de pièces de chaque niveau, et les canons ouverts
 
 Game screen: the names and ring names of the created wrestlers on a Controller Pak, for each of their four outfits
-= Écran de jeu : les noms et noms de ring des catcheurs créés sur un Controller Pak, pour chacune de leurs quatre tenues
+= Écran de jeu : les noms et noms de ring des catcheurs créés sur un Controller Pak, pour chacune de leurs quatre tenues
 
 Game screen: starchips, the deck, every card in the chest, and Free Duel wins and losses
-= Écran de jeu : jetons étoile, le deck, toutes les cartes du coffre, et les victoires et défaites en duel libre
+= Écran de jeu : jetons étoile, le deck, toutes les cartes du coffre, et les victoires et défaites en duel libre
 
 PW
 = PW
@@ -82889,3 +82889,84 @@ Stat 6
 
 Red jewels
 = Joyaux rouges
+
+Game screen: silver, and the HP, MP and stats of every hero in each save slot
+= Écran de jeu : argent, et les PV, PM et caractéristiques de chaque héros dans chaque emplacement
+
+<ROM name>.mpk, .n64 or .srm (the Controller Pak)
+= <ROM name>.mpk, .n64 ou .srm (le Controller Pak)
+
+Game screen: guilders and herbs, with the number of each item
+= Écran de jeu : guildes et herbes, avec la quantité de chaque objet
+
+Game screen: heart containers and lives in each save slot
+= Écran de jeu : réceptacles de cœur et vies de chaque emplacement
+
+Guilders (tens)
+= Guildes (dizaines)
+
+Spheres
+= Sphères
+
+Nuts
+= Noix
+
+A Master System save from an emulator.
+= Une sauvegarde Master System d'un émulateur.
+
+Game screen: money, items, and the stats and fame of the monsters on your ranch and in the freezer
+= Écran de jeu : argent, objets, et les caractéristiques et la renommée des monstres du ranch et du congélateur
+
+Breeder
+= Éleveur
+
+Game screen: the gems and orbs of every level, open levels and learned moves in each save slot
+= Écran de jeu : les gemmes et les orbes de chaque niveau, les niveaux ouverts et les mouvements appris de chaque emplacement
+
+Slot 1: gems
+= Emplacement 1 : gemmes
+
+Slot 1: orbs
+= Emplacement 1 : orbes
+
+Slot 1: open levels
+= Emplacement 1 : niveaux ouverts
+
+Slot 2: gems
+= Emplacement 2 : gemmes
+
+Slot 2: orbs
+= Emplacement 2 : orbes
+
+Slot 2: open levels
+= Emplacement 2 : niveaux ouverts
+
+Slot 3: gems
+= Emplacement 3 : gemmes
+
+Slot 3: orbs
+= Emplacement 3 : orbes
+
+Slot 3: open levels
+= Emplacement 3 : niveaux ouverts
+
+All orbs
+= Tous les orbes
+
+Headbash
+= Coup de tête
+
+Game screen: the gems and dragon eggs of every level and open levels in each save slot
+= Écran de jeu : les gemmes et les œufs de dragon de chaque niveau et les niveaux ouverts de chaque emplacement
+
+Slot 1: eggs
+= Emplacement 1 : œufs
+
+Slot 2: eggs
+= Emplacement 2 : œufs
+
+Slot 3: eggs
+= Emplacement 3 : œufs
+
+All eggs
+= Tous les œufs

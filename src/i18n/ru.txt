@@ -79044,8 +79044,8 @@ Game screen: the speed, jumping, strength and stamina of every rider
 Quick race
 = Быстрая гонка
 
-Game screen: the lives of each slot
-= Экран игры: жизни в каждом слоте
+Game screen: the lives, crystals and gems of each slot
+= Экран игры: жизни, кристаллы и самоцветы в каждом слоте
 
 Game screen: the notebooks, old books, photos and maps found
 = Экран игры: найденные записные книжки, старые книги, фотографии и карты
@@ -82888,3 +82888,84 @@ Stat 6
 
 Red jewels
 = Красные самоцветы
+
+Game screen: silver, and the HP, MP and stats of every hero in each save slot
+= Экран игры: серебро, а также HP, MP и характеристики каждого героя в каждом слоте
+
+<ROM name>.mpk, .n64 or .srm (the Controller Pak)
+= <ROM name>.mpk, .n64 или .srm (Controller Pak)
+
+Game screen: guilders and herbs, with the number of each item
+= Экран игры: гульдены и травы, а также количество каждого предмета
+
+Game screen: heart containers and lives in each save slot
+= Экран игры: контейнеры сердец и жизни в каждом слоте
+
+Guilders (tens)
+= Гульдены (десятки)
+
+Spheres
+= Сферы
+
+Nuts
+= Орехи
+
+A Master System save from an emulator.
+= Сохранение Master System из эмулятора.
+
+Game screen: money, items, and the stats and fame of the monsters on your ranch and in the freezer
+= Экран игры: деньги, предметы, а также характеристики и слава монстров на ранчо и в морозильнике
+
+Breeder
+= Заводчик
+
+Game screen: the gems and orbs of every level, open levels and learned moves in each save slot
+= Экран игры: самоцветы и сферы каждого уровня, открытые уровни и изученные движения в каждом слоте
+
+Slot 1: gems
+= Слот 1: самоцветы
+
+Slot 1: orbs
+= Слот 1: сферы
+
+Slot 1: open levels
+= Слот 1: открытые уровни
+
+Slot 2: gems
+= Слот 2: самоцветы
+
+Slot 2: orbs
+= Слот 2: сферы
+
+Slot 2: open levels
+= Слот 2: открытые уровни
+
+Slot 3: gems
+= Слот 3: самоцветы
+
+Slot 3: orbs
+= Слот 3: сферы
+
+Slot 3: open levels
+= Слот 3: открытые уровни
+
+All orbs
+= Все сферы
+
+Headbash
+= Удар головой
+
+Game screen: the gems and dragon eggs of every level and open levels in each save slot
+= Экран игры: самоцветы и драконьи яйца каждого уровня и открытые уровни в каждом слоте
+
+Slot 1: eggs
+= Слот 1: яйца
+
+Slot 2: eggs
+= Слот 2: яйца
+
+Slot 3: eggs
+= Слот 3: яйца
+
+All eggs
+= Все яйца

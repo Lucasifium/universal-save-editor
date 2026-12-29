@@ -1,0 +1,27 @@
+name = "StarTropics (NES, emulator saves)"
+tab = "Hero"
+accent = [60, 140, 190]
+kind = "StarTropics save"
+markers = ["/Info/Slots in use"]
+subtitle = "An NES save from an emulator or a cartridge."
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Heart containers", "/Slot 1/Heart containers"],
+    ["Lives", "/Slot 1/Lives"],
+]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Heart containers", "/Slot 2/Heart containers"],
+    ["Lives", "/Slot 2/Lives"],
+]
+
+[[sections]]
+title = "Slot 3"
+rows = [
+    ["Heart containers", "/Slot 3/Heart containers"],
+    ["Lives", "/Slot 3/Lives"],
+]

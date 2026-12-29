@@ -79050,8 +79050,8 @@ Game screen: the speed, jumping, strength and stamina of every rider
 Quick race
 = Gara veloce
 
-Game screen: the lives of each slot
-= Schermata di gioco: vite di ogni slot
+Game screen: the lives, crystals and gems of each slot
+= Schermata di gioco: le vite, i cristalli e le gemme di ogni slot
 
 Game screen: the notebooks, old books, photos and maps found
 = Schermata di gioco: taccuini, vecchi libri, foto e mappe trovati
@@ -82894,3 +82894,84 @@ Stat 6
 
 Red jewels
 = Gioielli rossi
+
+Game screen: silver, and the HP, MP and stats of every hero in each save slot
+= Schermata di gioco: argento, e PV, PM e statistiche di ogni eroe in ogni slot
+
+<ROM name>.mpk, .n64 or .srm (the Controller Pak)
+= <ROM name>.mpk, .n64 o .srm (il Controller Pak)
+
+Game screen: guilders and herbs, with the number of each item
+= Schermata di gioco: fiorini ed erbe, con la quantità di ogni oggetto
+
+Game screen: heart containers and lives in each save slot
+= Schermata di gioco: portacuori e vite di ogni slot
+
+Guilders (tens)
+= Fiorini (decine)
+
+Spheres
+= Sfere
+
+Nuts
+= Noci
+
+A Master System save from an emulator.
+= Un salvataggio per Master System da un emulatore.
+
+Game screen: money, items, and the stats and fame of the monsters on your ranch and in the freezer
+= Schermata di gioco: denaro, oggetti, e statistiche e fama dei mostri del ranch e del congelatore
+
+Breeder
+= Allevatore
+
+Game screen: the gems and orbs of every level, open levels and learned moves in each save slot
+= Schermata di gioco: le gemme e le sfere di ogni livello, i livelli aperti e le mosse imparate di ogni slot
+
+Slot 1: gems
+= Slot 1: gemme
+
+Slot 1: orbs
+= Slot 1: sfere
+
+Slot 1: open levels
+= Slot 1: livelli aperti
+
+Slot 2: gems
+= Slot 2: gemme
+
+Slot 2: orbs
+= Slot 2: sfere
+
+Slot 2: open levels
+= Slot 2: livelli aperti
+
+Slot 3: gems
+= Slot 3: gemme
+
+Slot 3: orbs
+= Slot 3: sfere
+
+Slot 3: open levels
+= Slot 3: livelli aperti
+
+All orbs
+= Tutte le sfere
+
+Headbash
+= Testata
+
+Game screen: the gems and dragon eggs of every level and open levels in each save slot
+= Schermata di gioco: le gemme e le uova di drago di ogni livello e i livelli aperti di ogni slot
+
+Slot 1: eggs
+= Slot 1: uova
+
+Slot 2: eggs
+= Slot 2: uova
+
+Slot 3: eggs
+= Slot 3: uova
+
+All eggs
+= Tutte le uova

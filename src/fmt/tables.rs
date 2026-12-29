@@ -46,6 +46,8 @@
 //!   combines it (XOR) with the byte.
 //! - `!xorplace|0|1c4|10`: for each byte, combines a u32 (XOR) with it and then adds the byte's place.
 //!   Its own four bytes count as zero.
+//! - `!xorshift|10|a4c|a4c`: every byte, moved up by its place from 0 to 23 bits (then from 0 again),
+//!   combined (XOR) into a u32.
 //! - `!mc02|20b4|67c9|20a4`: the sum in EA's MC02 files, a u32.
 //! - `!crc32?|…`: with a `?` after its name, a checksum that some saves go without. It is made again only
 //!   where it was right.
@@ -194,6 +196,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/lufia_1.txt"),
     include_str!("tables/luigis_mansion_2.txt"),
     include_str!("tables/luigis_mansion_2_hd.txt"),
+    include_str!("tables/lunar_dragon_song.txt"),
     include_str!("tables/mad_maestro.txt"),
     include_str!("tables/majoras_mask_3d.txt"),
     include_str!("tables/mario_and_luigi_paper_jam.txt"),
@@ -217,7 +220,9 @@ const TEXTS: &[&str] = &[
     include_str!("tables/metroid_2.txt"),
     include_str!("tables/metropolis_street_racer.txt"),
     include_str!("tables/mike_tyson_boxing.txt"),
+    include_str!("tables/miracle_warriors.txt"),
     include_str!("tables/monster_hunter_ps2.txt"),
+    include_str!("tables/monster_rancher_2.txt"),
     include_str!("tables/monster_rancher_4.txt"),
     include_str!("tables/monster_rancher_advance.txt"),
     include_str!("tables/monster_rancher_advance_2.txt"),
@@ -228,19 +233,19 @@ const TEXTS: &[&str] = &[
     include_str!("tables/nba_street_vol_2.txt"),
     include_str!("tables/ocarina_of_time_3d.txt"),
     include_str!("tables/onimusha_2.txt"),
-    include_str!("tables/picross_3d_round_2.txt"),
-    include_str!("tables/pokemon_shuffle.txt"),
-    include_str!("tables/ratchet_clank_vita.txt"),
-    include_str!("tables/ready_2_rumble_boxing.txt"),
     include_str!("tables/onimusha_warlords.txt"),
     include_str!("tables/pac_man_world_2.txt"),
     include_str!("tables/partners_in_time.txt"),
+    include_str!("tables/picross_3d_round_2.txt"),
     include_str!("tables/pn03.txt"),
+    include_str!("tables/pokemon_shuffle.txt"),
     include_str!("tables/polar_express.txt"),
     include_str!("tables/pride_fc.txt"),
     include_str!("tables/raidou_soulless_army.txt"),
     include_str!("tables/raidou_soulless_army_japan.txt"),
+    include_str!("tables/ratchet_clank_vita.txt"),
     include_str!("tables/re_coded.txt"),
+    include_str!("tables/ready_2_rumble_boxing.txt"),
     include_str!("tables/resident_evil_survivor.txt"),
     include_str!("tables/rhapsody_of_zephyr.txt"),
     include_str!("tables/robot_wars.txt"),
@@ -256,11 +261,11 @@ const TEXTS: &[&str] = &[
     include_str!("tables/scott_pilgrim.txt"),
     include_str!("tables/secret_of_evermore.txt"),
     include_str!("tables/secret_of_the_stars.txt"),
-    include_str!("tables/shining_force_neo.txt"),
     include_str!("tables/seventh_cross.txt"),
     include_str!("tables/shadow_hearts.txt"),
     include_str!("tables/shantae_seven_sirens.txt"),
     include_str!("tables/shaun_palmer.txt"),
+    include_str!("tables/shining_force_neo.txt"),
     include_str!("tables/shox.txt"),
     include_str!("tables/shrek_2.txt"),
     include_str!("tables/skyward_sword_hd.txt"),
@@ -276,9 +281,12 @@ const TEXTS: &[&str] = &[
     include_str!("tables/speed_devils.txt"),
     include_str!("tables/speed_kings.txt"),
     include_str!("tables/spyhunter.txt"),
+    include_str!("tables/spyro_2.txt"),
     include_str!("tables/spyro_heros_tail.txt"),
+    include_str!("tables/spyro_year_of_the_dragon.txt"),
     include_str!("tables/star_fox_command.txt"),
     include_str!("tables/star_ocean.txt"),
+    include_str!("tables/startropics.txt"),
     include_str!("tables/state_of_emergency.txt"),
     include_str!("tables/sticker_star.txt"),
     include_str!("tables/stuntman.txt"),
@@ -397,6 +405,7 @@ enum How {
     TurnXor { start: u16 },
     /// Combined with each byte before that byte's place is added.
     XorPlace,
+    XorShift,
 }
 
 /// Further copies of a part of the save, each `on` bytes after the one before it.
@@ -486,6 +495,7 @@ impl Sum {
                 let part = part.iter().zip(self.from..).map(|(b, i)| if own.contains(&i) { 0 } else { u32::from(*b) });
                 part.zip(0..).fold(0, |sum: u32, (x, place)| (sum ^ x).wrapping_add(place))
             }
+            How::XorShift => part.iter().zip((0..24).cycle()).fold(0, |sum, (x, by)| sum ^ (u32::from(*x) << by)),
             How::Crc16Back => {
                 let start = (part.len() as u16 - 1) & 0xFF;
                 let back: Vec<u8> = part.iter().rev().copied().collect();
@@ -624,6 +634,7 @@ impl Table {
                         "crc16r" => Sum { optional, how: How::Crc16Low { start: h(1)? as u16 }, size: 2, from: h(2)?, to: h(3)?, at: h(4)? },
                         "adler" => Sum { optional, how: How::Adler, size: 4, from: h(1)?, to: h(2)?, at: h(3)? },
                         "turnxor" => Sum { optional, how: How::TurnXor { start: h(4)? as u16 }, size: 2, from: h(1)?, to: h(2)?, at: h(3)? },
+                        "xorshift" => Sum { optional, how: How::XorShift, size: 4, from: h(1)?, to: h(2)?, at: h(3)? },
                         "xorplace" => Sum { optional, how: How::XorPlace, size: 4, from: h(1)?, to: h(2)?, at: h(3)? },
                         "crc16b" => Sum { optional, how: How::Crc16Back, size: 2, from: h(1)?, to: h(2)?, at: h(3)? },
                         "evermore" => Sum { optional, how: How::Evermore, size: 2, from: h(1)?, to: h(2)?, at: h(3)? },
@@ -820,7 +831,12 @@ type Found = Vec<(&'static Table, Vec<(usize, usize)>)>;
 
 fn all() -> &'static [Vec<Table>] {
     static ALL: std::sync::OnceLock<Vec<Vec<Table>>> = std::sync::OnceLock::new();
-    ALL.get_or_init(|| TEXTS.iter().filter_map(|t| Table::read(t)).collect())
+    ALL.get_or_init(|| {
+        let mut all: Vec<Vec<Table>> = TEXTS.iter().filter_map(|t| Table::read(t)).collect();
+        // A save with a name written in it is that game's before one that only fits by its numbers.
+        all.sort_by_key(|parts| !parts[0].text.contains("\n!text|"));
+        all
+    })
 }
 
 /// The parts of a game's save that are in use, with where their slots start.
@@ -1014,7 +1030,7 @@ mod tests {
     /// A Japanese Final Fantasy save starts four bytes earlier, and either game can be the only one.
     #[test]
     fn slots_are_found_at_either_start_and_in_either_part() {
-        let t = all().iter().find(|t| t.len() > 1).unwrap();
+        let t = all().iter().find(|t| t.len() > 1 && t[0].slots.as_ref().is_some_and(|s| s.2.len() > 1)).unwrap();
         let d = blank(t);
         let doc = open(&d).unwrap();
         assert!(doc.view.pointer("/Slot 1").is_some() && doc.view.pointer("/Slot 4").is_some());

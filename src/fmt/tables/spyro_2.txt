@@ -1,0 +1,92 @@
+!kind|Spyro 2: Ripto's Rage! save
+!size|2000
+!slots|600|3|200
+!is|b8|c800
+!is|c4|6400
+!is|c8|f401
+!is|d0|e803
+!sum|u32|u8|0|5a8|5a8
+!whole
+!text|0|SC
+Lives|1|u8|-
+Swim|ca|u8?1
+Climb|ce|u8?1
+Headbash|d2|u8?1
+Open levels>Summer Forest|10|u8?1
+Open levels>Glimmer|11|u8?1
+Open levels>Idol Springs|12|u8?1
+Open levels>Colossus|13|u8?1
+Open levels>Hurricos|14|u8?1
+Open levels>Aquaria Towers|15|u8?1
+Open levels>Sunny Beach|16|u8?1
+Open levels>Ocean Speedway|17|u8?1
+Open levels>Crush's Dungeon|18|u8?1
+Open levels>Autumn Plains|19|u8?1
+Open levels>Skelos Badlands|1a|u8?1
+Open levels>Crystal Glacier|1b|u8?1
+Open levels>Breeze Harbor|1c|u8?1
+Open levels>Zephyr|1d|u8?1
+Open levels>Metro Speedway|1e|u8?1
+Open levels>Scorch|1f|u8?1
+Open levels>Shady Oasis|20|u8?1
+Open levels>Magma Cone|21|u8?1
+Open levels>Fracture Hills|22|u8?1
+Open levels>Icy Speedway|23|u8?1
+Open levels>Gulp's Overlook|24|u8?1
+Open levels>Winter Tundra|25|u8?1
+Open levels>Mystic Marsh|26|u8?1
+Open levels>Cloud Temples|27|u8?1
+Open levels>Canyon Speedway|28|u8?1
+Open levels>Robotica Farms|29|u8?1
+Open levels>Metropolis|2a|u8?1
+Open levels>Ripto's Arena|2c|u8?1
+Gems>Summer Forest|168|u16|0..400
+Gems>Glimmer|16a|u16|0..400
+Gems>Idol Springs|16c|u16|0..400
+Gems>Colossus|16e|u16|0..400
+Gems>Hurricos|170|u16|0..400
+Gems>Aquaria Towers|172|u16|0..400
+Gems>Sunny Beach|174|u16|0..400
+Gems>Ocean Speedway|176|u16|0..400
+Gems>Autumn Plains|17a|u16|0..400
+Gems>Skelos Badlands|17c|u16|0..400
+Gems>Crystal Glacier|17e|u16|0..400
+Gems>Breeze Harbor|180|u16|0..400
+Gems>Zephyr|182|u16|0..400
+Gems>Metro Speedway|184|u16|0..400
+Gems>Scorch|186|u16|0..400
+Gems>Shady Oasis|188|u16|0..400
+Gems>Magma Cone|18a|u16|0..400
+Gems>Fracture Hills|18c|u16|0..400
+Gems>Icy Speedway|18e|u16|0..400
+Gems>Winter Tundra|192|u16|0..400
+Gems>Mystic Marsh|194|u16|0..400
+Gems>Cloud Temples|196|u16|0..400
+Gems>Canyon Speedway|198|u16|0..400
+Gems>Robotica Farms|19a|u16|0..400
+Gems>Metropolis|19c|u16|0..400
+Orbs>Summer Forest|70|u8*f|
+Orbs>Glimmer|71|u8*7|
+Orbs>Idol Springs|72|u8*3|
+Orbs>Colossus|73|u8*7|
+Orbs>Hurricos|74|u8*7|
+Orbs>Aquaria Towers|75|u8*7|
+Orbs>Sunny Beach|76|u8*7|
+Orbs>Ocean Speedway|77|u8*1|
+Orbs>Autumn Plains|79|u8*3|
+Orbs>Skelos Badlands|7a|u8*7|
+Orbs>Crystal Glacier|7b|u8*3|
+Orbs>Breeze Harbor|7c|u8*3|
+Orbs>Zephyr|7d|u8*f|
+Orbs>Metro Speedway|7e|u8*1|
+Orbs>Scorch|7f|u8*3|
+Orbs>Shady Oasis|80|u8*3|
+Orbs>Magma Cone|81|u8*7|
+Orbs>Fracture Hills|82|u8*7|
+Orbs>Icy Speedway|83|u8*1|
+Orbs>Winter Tundra|85|u8*7|
+Orbs>Mystic Marsh|86|u8*7|
+Orbs>Cloud Temples|87|u8*7|
+Orbs>Canyon Speedway|88|u8*1|
+Orbs>Robotica Farms|89|u8*7|
+Orbs>Metropolis|8a|u8*f|

@@ -1,6 +1,6 @@
 !kind|Monster Rancher Advance save
 !size|10000
-!text|0|Monster Farm Advance  Save Data.
+!text|0|Monster Farm Advance  Save Data
 !sum|u32|u8|0|5b34|5b34
 Gold|38|u32|0..99999999
 Monster>Power|15cc|u16|0..999

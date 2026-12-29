@@ -79047,8 +79047,8 @@ Game screen: the speed, jumping, strength and stamina of every rider
 Quick race
 = Corrida rápida
 
-Game screen: the lives of each slot
-= Tela do jogo: as vidas de cada slot
+Game screen: the lives, crystals and gems of each slot
+= Tela do jogo: as vidas, os cristais e as gemas de cada slot
 
 Game screen: the notebooks, old books, photos and maps found
 = Tela do jogo: cadernos, livros antigos, fotos e mapas encontrados
@@ -82891,3 +82891,84 @@ Stat 6
 
 Red jewels
 = Joias vermelhas
+
+Game screen: silver, and the HP, MP and stats of every hero in each save slot
+= Tela do jogo: prata, e HP, MP e atributos de cada herói em cada slot
+
+<ROM name>.mpk, .n64 or .srm (the Controller Pak)
+= <ROM name>.mpk, .n64 ou .srm (o Controller Pak)
+
+Game screen: guilders and herbs, with the number of each item
+= Tela do jogo: guilders e ervas, com a quantidade de cada item
+
+Game screen: heart containers and lives in each save slot
+= Tela do jogo: recipientes de coração e vidas de cada slot
+
+Guilders (tens)
+= Guilders (dezenas)
+
+Spheres
+= Esferas
+
+Nuts
+= Nozes
+
+A Master System save from an emulator.
+= Um save de Master System de um emulador.
+
+Game screen: money, items, and the stats and fame of the monsters on your ranch and in the freezer
+= Tela do jogo: dinheiro, itens, e os atributos e a fama dos monstros do rancho e do congelador
+
+Breeder
+= Criador
+
+Game screen: the gems and orbs of every level, open levels and learned moves in each save slot
+= Tela do jogo: as gemas e os orbes de cada fase, as fases abertas e os movimentos aprendidos de cada slot
+
+Slot 1: gems
+= Slot 1: gemas
+
+Slot 1: orbs
+= Slot 1: orbes
+
+Slot 1: open levels
+= Slot 1: fases abertas
+
+Slot 2: gems
+= Slot 2: gemas
+
+Slot 2: orbs
+= Slot 2: orbes
+
+Slot 2: open levels
+= Slot 2: fases abertas
+
+Slot 3: gems
+= Slot 3: gemas
+
+Slot 3: orbs
+= Slot 3: orbes
+
+Slot 3: open levels
+= Slot 3: fases abertas
+
+All orbs
+= Todos os orbes
+
+Headbash
+= Cabeçada
+
+Game screen: the gems and dragon eggs of every level and open levels in each save slot
+= Tela do jogo: as gemas e os ovos de dragão de cada fase e as fases abertas de cada slot
+
+Slot 1: eggs
+= Slot 1: ovos
+
+Slot 2: eggs
+= Slot 2: ovos
+
+Slot 3: eggs
+= Slot 3: ovos
+
+All eggs
+= Todos os ovos

@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+- New game: Spyro: Year of the Dragon for the PlayStation (gems, dragon eggs and open levels).
+- New game: Spyro 2: Ripto's Rage! for the PlayStation (gems, orbs, open levels and moves).
+- New game: Monster Rancher 2 for the PlayStation (money, items and your monsters' stats).
+- New game: Miracle Warriors for the Master System (guilders and herbs).
+- New game: StarTropics for the NES (heart containers).
+- New game: Lunar: Dragon Song for the Nintendo DS (silver, and the HP, MP and stats of every hero).
 - New game: Live A Live for the Super Nintendo (HP and stats of every hero).
 - New game: Illusion of Gaia for the Super Nintendo (HP, strength, defense, dark gems and red jewels).
 - New game: From the Abyss for the Nintendo DS (Lufia, level, stats and items).
@@ -188,7 +194,7 @@
 - New game: Breath of Fire: Dragon Quarter (PlayStation 2) (zenny, party experience, the D-Counter, and the level and stats of every character).
 - New game: Bujingai: The Forsaken City (PlayStation 2) (the level of Lau Wong's swords, health, spells and defense).
 - New game: Cool Boarders 2001 (PlayStation 2) (the speed, jumping, strength and stamina of every rider).
-- New game: Crash Bandicoot 2: Cortex Strikes Back (PlayStation) (the lives of each slot).
+- New game: Crash Bandicoot 2: Cortex Strikes Back (PlayStation) (the lives, crystals and gems of each slot).
 - New game: Dance Dance Revolution SuperNOVA (PlayStation 2) (the shop points).
 - New game: Doraemon: The Revenge of Giga Zombie (NES) (gold and every character's level and HP).
 - New game: Dragon Quest IV: Chapters of the Chosen (DS) (every character's level, HP and MP).

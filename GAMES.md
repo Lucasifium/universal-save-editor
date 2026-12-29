@@ -2271,7 +2271,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 **Console games**, grouped by console (emulator, memory card and decrypted console saves):
 
 <details>
-<summary><strong>PlayStation</strong> (75)</summary>
+<summary><strong>PlayStation</strong> (78)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2286,7 +2286,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Chrono Cross (PlayStation) | *Party*: gold, each character's HP, stats and equipment, and every inventory and element slot. USA or Japanese memory card saves. |
 | Chrono Trigger (PlayStation) | *Party*: Gold and silver points, the experience, tech points, HP, MP, stats and equipment of all seven heroes, and the inventory's items. |
 | Crash Bandicoot (PlayStation) | *Bandicoot*: the level reached, every gem, both keys and the volumes. The gem and key counts and the completion rate follow your edits. For the 1996 game. |
-| Crash Bandicoot 2: Cortex Strikes Back | *Crash*: the lives of each slot. |
+| Crash Bandicoot 2: Cortex Strikes Back | *Crash*: the lives, the 25 crystals and the 42 gems of each slot. |
 | Crash Bandicoot: Warped | *Crash*: lives, the super powers and the 25 crystals of each slot. |
 | Crash Team Racing (PlayStation) | *Racer*: the unlocked characters, tracks and menus, and for each adventure slot in use the world doors and every trophy, relic, CTR token, boss key, gem and N. Oxide challenge. |
 | Digimon World (PlayStation) | *Partner*: bits and merit points, the partner's HP, MP, stats, mood, weight and age, and the items in the bag and in storage. |
@@ -2319,6 +2319,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Mega Man X5 (PlayStation) | *X*: max health and weapon energy of X and Zero, and tanks. |
 | Mega Man X6 (PlayStation) | *X*: max health, weapon energy and Nightmare Souls of X and Zero. |
 | Metal Gear Solid (PlayStation) | *Snake*: health, ammo and the most you can carry for every weapon, rations, medicine and the gear Snake owns. |
+| Monster Rancher 2 | *Ranch*: money, items, and the stats and fame of the monsters on your ranch and in the freezer. |
 | Parasite Eve (PlayStation) | *Aya*: Aya's level, experience, HP and bonus points, her parasite energies, and the items she carries and keeps in storage. |
 | Persona 2: Eternal Punishment (PlayStation) | *Persona*: Your money, casino tokens, the level, HP, SP, stats and equipment of the party, and the count of every tarot card and item. |
 | Rayman (PlayStation) | *Rayman*: continues, lives, health, the powers, and every level's unlock and Electoon cages. The level totals and completion rate follow your edits. |
@@ -2329,7 +2330,9 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | SaGa Frontier (PlayStation) | *SaGa*: Your credits, the HP, LP, WP, JP, stats and equipment of every character, and the items in the bag. |
 | SaGa Frontier 2 (PlayStation) | *SaGa*: Your chips, the HP, LP, WP, SP, crowns, skill levels, equipment and arts of every character, and all 64 item places. |
 | Silent Hill (PlayStation) | *Slots*: the options and unlocked endings, and for every save slot in the file the difficulty, health, save and continue counts, shooting statistics and the whole inventory with item and quantity. |
+| Spyro 2: Ripto's Rage! | *Levels*: the gems and orbs of every level, open levels, and the moves Spyro has learned, in each save slot. |
 | Spyro the Dragon | *Spyro*: the gems, freed dragons and dragon eggs of every level. |
+| Spyro: Year of the Dragon | *Levels*: the gems and dragon eggs of every level, and open levels, in each save slot. |
 | Star Ocean: The Second Story (PlayStation) | *Party*: money, every character's level and stats, skills. |
 | Suikoden II (PlayStation) | *Characters*: money, every character's level and stats, spells, weapon levels. |
 | Syphon Filter 2 | *Missions*: the health, armor, weapons and ammunition kept for every level. |
@@ -2609,7 +2612,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>NES</strong> (10)</summary>
+<summary><strong>NES</strong> (11)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2621,6 +2624,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Final Fantasy | Gil, orbs, ship and airship, items and key items, and every hero's class, level, HP, stats, weapons, armor, spells and spell charges. |
 | Kirby's Adventure | Every door, switch and cleared level, for all three slots. The completion rate follows. |
 | Lagrange Point | *Party*: each character's HP and BP. |
+| StarTropics | *Hero*: heart containers and lives in each save slot. |
 | The Legend of Zelda | *Link*: rupees, keys, bombs, heart containers, equipment, and the map, compass and Triforce piece of every level. |
 | Zelda II: The Adventure of Link | *Link*: levels, containers, spells, items, and sword techniques. |
 
@@ -3013,7 +3017,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>Nintendo DS</strong> (37)</summary>
+<summary><strong>Nintendo DS</strong> (38)</summary>
 
 | Game | Screen |
 |---|---|
@@ -3035,6 +3039,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Kingdom Hearts Re:coded | *Status*: munny and Bug:Removers. |
 | Lost in Blue | *Survivors*: both survivors' health, stamina, water and food. |
 | LostMagic | *Monsters*: the monsters' levels and experience and the items they carry. |
+| Lunar: Dragon Song | *Party*: silver, and the HP, MP and stats of every hero in each save slot. |
 | Mario & Luigi: Bowser's Inside Story | *Stats*: coins, items, gear, and the level, experience and stats of Mario, Luigi and Bowser. |
 | Mario & Luigi: Partners in Time | *Status*: coins, stats, items, Bros. Items, clothing and badges, for each slot. |
 | Mario Kart DS | *Records* (`.sav`): unlocked drivers, karts and cups, the trophy and rank of every cup, and the rank of every mission. |
@@ -3141,11 +3146,12 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>Master System</strong> (2)</summary>
+<summary><strong>Master System</strong> (3)</summary>
 
 | Game | Screen |
 |---|---|
 | Golden Axe Warrior | For all three slots: horns, keys, life and magic, the sword, axe, armor and shield, the four magic scrolls, every item and the nine crystals. |
+| Miracle Warriors | *Party*: guilders and herbs, with the number of each item. |
 | Phantasy Star | Meseta, the levels, HP, MP, stats and spells of Alis, Myau, Odin and Noah, and every item and key item, for all five slots. Highest HP and MP, attack and defense are only shown. Experience follows the level. |
 
 </details>

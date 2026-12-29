@@ -79014,8 +79014,8 @@ Game screen: the speed, jumping, strength and stamina of every rider
 Quick race
 = 퀵 레이스
 
-Game screen: the lives of each slot
-= 게임 화면: 각 슬롯의 목숨
+Game screen: the lives, crystals and gems of each slot
+= 게임 화면: 각 슬롯의 목숨, 크리스털, 보석
 
 Game screen: the notebooks, old books, photos and maps found
 = 게임 화면: 찾은 수첩, 고서, 사진, 지도
@@ -82858,3 +82858,84 @@ Stat 6
 
 Red jewels
 = 붉은 보석
+
+Game screen: silver, and the HP, MP and stats of every hero in each save slot
+= 게임 화면: 각 슬롯의 은화와 모든 주인공의 HP, MP, 능력치
+
+<ROM name>.mpk, .n64 or .srm (the Controller Pak)
+= <ROM name>.mpk, .n64 또는 .srm (컨트롤러 팩)
+
+Game screen: guilders and herbs, with the number of each item
+= 게임 화면: 길더와 약초, 각 아이템의 수
+
+Game screen: heart containers and lives in each save slot
+= 게임 화면: 각 슬롯의 하트 그릇과 목숨
+
+Guilders (tens)
+= 길더 (10 단위)
+
+Spheres
+= 구슬
+
+Nuts
+= 열매
+
+A Master System save from an emulator.
+= 에뮬레이터의 마스터 시스템 저장 파일입니다.
+
+Game screen: money, items, and the stats and fame of the monsters on your ranch and in the freezer
+= 게임 화면: 돈, 아이템, 목장과 냉동고에 있는 몬스터의 능력치와 명성
+
+Breeder
+= 브리더
+
+Game screen: the gems and orbs of every level, open levels and learned moves in each save slot
+= 게임 화면: 각 슬롯의 모든 레벨의 보석과 오브, 열린 레벨, 배운 동작
+
+Slot 1: gems
+= 슬롯 1: 보석
+
+Slot 1: orbs
+= 슬롯 1: 오브
+
+Slot 1: open levels
+= 슬롯 1: 열린 레벨
+
+Slot 2: gems
+= 슬롯 2: 보석
+
+Slot 2: orbs
+= 슬롯 2: 오브
+
+Slot 2: open levels
+= 슬롯 2: 열린 레벨
+
+Slot 3: gems
+= 슬롯 3: 보석
+
+Slot 3: orbs
+= 슬롯 3: 오브
+
+Slot 3: open levels
+= 슬롯 3: 열린 레벨
+
+All orbs
+= 모든 오브
+
+Headbash
+= 박치기
+
+Game screen: the gems and dragon eggs of every level and open levels in each save slot
+= 게임 화면: 각 슬롯의 모든 레벨의 보석과 드래곤 알, 열린 레벨
+
+Slot 1: eggs
+= 슬롯 1: 알
+
+Slot 2: eggs
+= 슬롯 2: 알
+
+Slot 3: eggs
+= 슬롯 3: 알
+
+All eggs
+= 모든 알

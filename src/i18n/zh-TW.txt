@@ -79045,8 +79045,8 @@ Game screen: the speed, jumping, strength and stamina of every rider
 Quick race
 = 快速比賽
 
-Game screen: the lives of each slot
-= 遊戲畫面：每個存檔位的命數
+Game screen: the lives, crystals and gems of each slot
+= 遊戲畫面：每個存檔位的生命數、水晶和寶石
 
 Game screen: the notebooks, old books, photos and maps found
 = 遊戲畫面：已找到的筆記、古書、照片和地圖
@@ -82889,3 +82889,84 @@ Stat 6
 
 Red jewels
 = 紅寶石
+
+Game screen: silver, and the HP, MP and stats of every hero in each save slot
+= 遊戲介面：每個存檔位的銀幣，以及每位主角的 HP、MP 和屬性
+
+<ROM name>.mpk, .n64 or .srm (the Controller Pak)
+= <ROM name>.mpk、.n64 或 .srm（控制器記憶卡）
+
+Game screen: guilders and herbs, with the number of each item
+= 遊戲介面：金幣和藥草，以及每種物品的數量
+
+Game screen: heart containers and lives in each save slot
+= 遊戲介面：每個存檔位的心之容器和生命數
+
+Guilders (tens)
+= 金幣（以十為單位）
+
+Spheres
+= 寶珠
+
+Nuts
+= 堅果
+
+A Master System save from an emulator.
+= 來自模擬器的 Master System 存檔。
+
+Game screen: money, items, and the stats and fame of the monsters on your ranch and in the freezer
+= 遊戲介面：金錢、物品，以及牧場和冷凍庫中怪獸的屬性與名聲
+
+Breeder
+= 培育師
+
+Game screen: the gems and orbs of every level, open levels and learned moves in each save slot
+= 遊戲介面：每個存檔位中各關卡的寶石和魔球、已開放的關卡以及學會的動作
+
+Slot 1: gems
+= 存檔位 1: 寶石
+
+Slot 1: orbs
+= 存檔位 1: 魔球
+
+Slot 1: open levels
+= 存檔位 1: 已開放關卡
+
+Slot 2: gems
+= 存檔位 2: 寶石
+
+Slot 2: orbs
+= 存檔位 2: 魔球
+
+Slot 2: open levels
+= 存檔位 2: 已開放關卡
+
+Slot 3: gems
+= 存檔位 3: 寶石
+
+Slot 3: orbs
+= 存檔位 3: 魔球
+
+Slot 3: open levels
+= 存檔位 3: 已開放關卡
+
+All orbs
+= 全部魔球
+
+Headbash
+= 頭槌
+
+Game screen: the gems and dragon eggs of every level and open levels in each save slot
+= 遊戲介面：每個存檔位中各關卡的寶石和龍蛋，以及已開放的關卡
+
+Slot 1: eggs
+= 存檔位 1: 龍蛋
+
+Slot 2: eggs
+= 存檔位 2: 龍蛋
+
+Slot 3: eggs
+= 存檔位 3: 龍蛋
+
+All eggs
+= 全部龍蛋

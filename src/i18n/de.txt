@@ -79048,8 +79048,8 @@ Game screen: the speed, jumping, strength and stamina of every rider
 Quick race
 = Schnelles Rennen
 
-Game screen: the lives of each slot
-= Spielansicht: Leben jedes Speicherplatzes
+Game screen: the lives, crystals and gems of each slot
+= Spielansicht: Leben, Kristalle und Edelsteine jedes Speicherplatzes
 
 Game screen: the notebooks, old books, photos and maps found
 = Spielansicht: gefundene Notizbücher, alte Bücher, Fotos und Karten
@@ -82892,3 +82892,84 @@ Stat 6
 
 Red jewels
 = Rote Juwelen
+
+Game screen: silver, and the HP, MP and stats of every hero in each save slot
+= Spielansicht: Silber sowie HP, MP und Werte jedes Helden in jedem Speicherplatz
+
+<ROM name>.mpk, .n64 or .srm (the Controller Pak)
+= <ROM name>.mpk, .n64 oder .srm (das Controller Pak)
+
+Game screen: guilders and herbs, with the number of each item
+= Spielansicht: Gulden und Kräuter, mit der Anzahl jedes Gegenstands
+
+Game screen: heart containers and lives in each save slot
+= Spielansicht: Herzcontainer und Leben in jedem Speicherplatz
+
+Guilders (tens)
+= Gulden (Zehner)
+
+Spheres
+= Sphären
+
+Nuts
+= Nüsse
+
+A Master System save from an emulator.
+= Ein Master-System-Spielstand aus einem Emulator.
+
+Game screen: money, items, and the stats and fame of the monsters on your ranch and in the freezer
+= Spielansicht: Geld, Gegenstände sowie Werte und Ruhm der Monster auf deiner Ranch und im Gefrierschrank
+
+Breeder
+= Züchter
+
+Game screen: the gems and orbs of every level, open levels and learned moves in each save slot
+= Spielansicht: die Edelsteine und Kugeln jedes Levels, offene Level und gelernte Fähigkeiten in jedem Speicherplatz
+
+Slot 1: gems
+= Speicherplatz 1: Edelsteine
+
+Slot 1: orbs
+= Speicherplatz 1: Kugeln
+
+Slot 1: open levels
+= Speicherplatz 1: offene Level
+
+Slot 2: gems
+= Speicherplatz 2: Edelsteine
+
+Slot 2: orbs
+= Speicherplatz 2: Kugeln
+
+Slot 2: open levels
+= Speicherplatz 2: offene Level
+
+Slot 3: gems
+= Speicherplatz 3: Edelsteine
+
+Slot 3: orbs
+= Speicherplatz 3: Kugeln
+
+Slot 3: open levels
+= Speicherplatz 3: offene Level
+
+All orbs
+= Alle Kugeln
+
+Headbash
+= Kopfstoß
+
+Game screen: the gems and dragon eggs of every level and open levels in each save slot
+= Spielansicht: die Edelsteine und Dracheneier jedes Levels und offene Level in jedem Speicherplatz
+
+Slot 1: eggs
+= Speicherplatz 1: Eier
+
+Slot 2: eggs
+= Speicherplatz 2: Eier
+
+Slot 3: eggs
+= Speicherplatz 3: Eier
+
+All eggs
+= Alle Eier

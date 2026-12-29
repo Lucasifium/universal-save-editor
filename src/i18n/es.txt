@@ -79046,8 +79046,8 @@ Game screen: the speed, jumping, strength and stamina of every rider
 Quick race
 = Carrera rápida
 
-Game screen: the lives of each slot
-= Pantalla del juego: las vidas de cada ranura
+Game screen: the lives, crystals and gems of each slot
+= Pantalla del juego: las vidas, los cristales y las gemas de cada ranura
 
 Game screen: the notebooks, old books, photos and maps found
 = Pantalla del juego: cuadernos, libros antiguos, fotos y mapas encontrados
@@ -82890,3 +82890,84 @@ Stat 6
 
 Red jewels
 = Joyas rojas
+
+Game screen: silver, and the HP, MP and stats of every hero in each save slot
+= Pantalla del juego: plata, y los PV, PM y atributos de cada héroe en cada ranura
+
+<ROM name>.mpk, .n64 or .srm (the Controller Pak)
+= <ROM name>.mpk, .n64 o .srm (el Controller Pak)
+
+Game screen: guilders and herbs, with the number of each item
+= Pantalla del juego: florines y hierbas, con la cantidad de cada objeto
+
+Game screen: heart containers and lives in each save slot
+= Pantalla del juego: contenedores de corazón y vidas de cada ranura
+
+Guilders (tens)
+= Florines (decenas)
+
+Spheres
+= Esferas
+
+Nuts
+= Nueces
+
+A Master System save from an emulator.
+= Una partida de Master System de un emulador.
+
+Game screen: money, items, and the stats and fame of the monsters on your ranch and in the freezer
+= Pantalla del juego: dinero, objetos, y los atributos y la fama de los monstruos del rancho y del congelador
+
+Breeder
+= Criador
+
+Game screen: the gems and orbs of every level, open levels and learned moves in each save slot
+= Pantalla del juego: las gemas y los orbes de cada nivel, los niveles abiertos y los movimientos aprendidos de cada ranura
+
+Slot 1: gems
+= Ranura 1: gemas
+
+Slot 1: orbs
+= Ranura 1: orbes
+
+Slot 1: open levels
+= Ranura 1: niveles abiertos
+
+Slot 2: gems
+= Ranura 2: gemas
+
+Slot 2: orbs
+= Ranura 2: orbes
+
+Slot 2: open levels
+= Ranura 2: niveles abiertos
+
+Slot 3: gems
+= Ranura 3: gemas
+
+Slot 3: orbs
+= Ranura 3: orbes
+
+Slot 3: open levels
+= Ranura 3: niveles abiertos
+
+All orbs
+= Todos los orbes
+
+Headbash
+= Cabezazo
+
+Game screen: the gems and dragon eggs of every level and open levels in each save slot
+= Pantalla del juego: las gemas y los huevos de dragón de cada nivel y los niveles abiertos de cada ranura
+
+Slot 1: eggs
+= Ranura 1: huevos
+
+Slot 2: eggs
+= Ranura 2: huevos
+
+Slot 3: eggs
+= Ranura 3: huevos
+
+All eggs
+= Todos los huevos

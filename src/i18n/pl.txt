@@ -79048,8 +79048,8 @@ Game screen: the speed, jumping, strength and stamina of every rider
 Quick race
 = Szybki wyścig
 
-Game screen: the lives of each slot
-= Ekran gry: życia w każdym slocie
+Game screen: the lives, crystals and gems of each slot
+= Ekran gry: życia, kryształy i klejnoty w każdym slocie
 
 Game screen: the notebooks, old books, photos and maps found
 = Ekran gry: znalezione notatniki, stare księgi, zdjęcia i mapy
@@ -82892,3 +82892,84 @@ Stat 6
 
 Red jewels
 = Czerwone klejnoty
+
+Game screen: silver, and the HP, MP and stats of every hero in each save slot
+= Ekran gry: srebro oraz HP, MP i statystyki każdego bohatera w każdym slocie
+
+<ROM name>.mpk, .n64 or .srm (the Controller Pak)
+= <ROM name>.mpk, .n64 lub .srm (Controller Pak)
+
+Game screen: guilders and herbs, with the number of each item
+= Ekran gry: guldeny i zioła oraz liczba każdego przedmiotu
+
+Game screen: heart containers and lives in each save slot
+= Ekran gry: pojemniki serc i życia w każdym slocie
+
+Guilders (tens)
+= Guldeny (dziesiątki)
+
+Spheres
+= Kule
+
+Nuts
+= Orzechy
+
+A Master System save from an emulator.
+= Zapis z Master System z emulatora.
+
+Game screen: money, items, and the stats and fame of the monsters on your ranch and in the freezer
+= Ekran gry: pieniądze, przedmioty oraz statystyki i sława potworów na ranczu i w zamrażarce
+
+Breeder
+= Hodowca
+
+Game screen: the gems and orbs of every level, open levels and learned moves in each save slot
+= Ekran gry: klejnoty i kule każdego poziomu, otwarte poziomy i poznane ruchy w każdym slocie
+
+Slot 1: gems
+= Slot 1: klejnoty
+
+Slot 1: orbs
+= Slot 1: kule
+
+Slot 1: open levels
+= Slot 1: otwarte poziomy
+
+Slot 2: gems
+= Slot 2: klejnoty
+
+Slot 2: orbs
+= Slot 2: kule
+
+Slot 2: open levels
+= Slot 2: otwarte poziomy
+
+Slot 3: gems
+= Slot 3: klejnoty
+
+Slot 3: orbs
+= Slot 3: kule
+
+Slot 3: open levels
+= Slot 3: otwarte poziomy
+
+All orbs
+= Wszystkie kule
+
+Headbash
+= Uderzenie głową
+
+Game screen: the gems and dragon eggs of every level and open levels in each save slot
+= Ekran gry: klejnoty i smocze jaja każdego poziomu oraz otwarte poziomy w każdym slocie
+
+Slot 1: eggs
+= Slot 1: jaja
+
+Slot 2: eggs
+= Slot 2: jaja
+
+Slot 3: eggs
+= Slot 3: jaja
+
+All eggs
+= Wszystkie jaja

@@ -1,0 +1,14 @@
+!kind|Miracle Warriors save
+!size|600
+!size|2000
+!is|20|4f4bffffffffffffffffffffffffffff
+!is|182|000020200014c9a8c90100005051
+!is|160|000000000b01090ea8
+Guilders|130|u16|0..60000
+Herbs|132|u8|0..24
+Items>Feathers|103|u8|-
+Items>Staves|107|u8|-
+Items>Spheres|108|u8|-
+Items>Stones|109|u8|-
+Items>Scrolls|10a|u8|-
+Items>Nuts|10b|u8|-
