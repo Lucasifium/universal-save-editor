@@ -1,0 +1,8 @@
+!kind|Pac-Man World 2 save
+!size|92e8
+!is|4|0000000001000000
+!is|1654|000080bf
+!sum|u8|u8|0|92e4|92e4
+General>Tokens|15f8|u32|0..200
+General>Lives|15c8|u32|0..99
+General>Score|15cc|u32|-

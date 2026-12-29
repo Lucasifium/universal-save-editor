@@ -1,0 +1,30 @@
+name = "Spyro: A Hero's Tail (PlayStation 2)"
+tab = "Spyro"
+accent = [120, 70, 170]
+kind = "Spyro A Hero's Tail save"
+markers = ["/General/Gems", "/Ammo/Fire bombs"]
+subtitle = "The memory card file of an emulator, or one save taken from it."
+tiles = [
+    ["Gems", "/General/Gems"],
+]
+
+[[sections]]
+title = "General"
+rows = [
+    ["Gems", "/General/Gems"],
+    ["Gems collected in total", "/General/Gems collected in total"],
+    ["Health", "/General/Health"],
+    ["Lock picks", "/General/Lock picks"],
+    ["Light gems", "/General/Light gems"],
+    ["Dark gems", "/General/Dark gems"],
+    ["Dragon eggs", "/General/Dragon eggs"],
+]
+
+[[sections]]
+title = "Ammo"
+rows = [
+    ["Fire bombs", "/Ammo/Fire bombs"],
+    ["Ice missiles", "/Ammo/Ice missiles"],
+    ["Aqua bombs", "/Ammo/Aqua bombs"],
+    ["Ball lightning", "/Ammo/Ball lightning"],
+]

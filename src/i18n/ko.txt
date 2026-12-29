@@ -78229,6 +78229,711 @@ Gold rings
 13
 = 13
 
+Game screen: credits and sorties
+= 게임 화면: 크레딧과 출격 횟수
+
+System info
+= 시스템 정보
+
+Sorties
+= 출격 횟수
+
+Successful sorties
+= 성공한 출격
+
+Game screen: credits, arena rank, and sorties and arena victories
+= 게임 화면: 크레딧, 아레나 순위, 출격 횟수와 아레나 승리
+
+Overweight cores allowed
+= 중량 초과 기체 허용
+
+Arena rank
+= 아레나 순위
+
+Arena challenges
+= 아레나 도전
+
+Arena victories
+= 아레나 승리
+
+Game screen: zenny, party experience, the D-Counter, and the level and stats of every character
+= 게임 화면: 제니, 파티 경험치, D 카운터, 모든 캐릭터의 레벨과 능력치
+
+D-Counter (hundredths of a percent)
+= D 카운터 (0.01% 단위)
+
+Game screen: the level of Lau Wong's swords, health, spells and defense
+= 게임 화면: 라우 웡의 검, 체력, 주문, 방어 레벨
+
+Lau Wong
+= 라우 웡
+
+Ryuugatou level
+= 용아도 레벨
+
+Tenreiken level
+= 천령검 레벨
+
+Defense level
+= 방어 레벨
+
+Game screen: the speed, jumping, strength and stamina of every rider
+= 게임 화면: 모든 라이더의 속도, 점프, 힘, 체력
+
+Quick race
+= 퀵 레이스
+
+Game screen: the lives of each slot
+= 게임 화면: 각 슬롯의 목숨
+
+Game screen: the notebooks, old books, photos and maps found
+= 게임 화면: 찾은 수첩, 고서, 사진, 지도
+
+Notebooks
+= 수첩
+
+Old books
+= 고서
+
+Game screen: the Phantomile stones and dolls of every vision
+= 게임 화면: 각 비전의 꿈의 조각과 인형
+
+Slot 1: Phantomile stones
+= 슬롯 1: 꿈의 조각
+
+Slot 1: Momett dolls
+= 슬롯 1: 모멧 인형
+
+Slot 2: Phantomile stones
+= 슬롯 2: 꿈의 조각
+
+Slot 2: Momett dolls
+= 슬롯 2: 모멧 인형
+
+Slot 3: Phantomile stones
+= 슬롯 3: 꿈의 조각
+
+Slot 3: Momett dolls
+= 슬롯 3: 모멧 인형
+
+Slot 4: Phantomile stones
+= 슬롯 4: 꿈의 조각
+
+Slot 4: Momett dolls
+= 슬롯 4: 모멧 인형
+
+Slot 5: Phantomile stones
+= 슬롯 5: 꿈의 조각
+
+Slot 5: Momett dolls
+= 슬롯 5: 모멧 인형
+
+Slot 6: Phantomile stones
+= 슬롯 6: 꿈의 조각
+
+Slot 6: Momett dolls
+= 슬롯 6: 모멧 인형
+
+Slot 7: Phantomile stones
+= 슬롯 7: 꿈의 조각
+
+Slot 7: Momett dolls
+= 슬롯 7: 모멧 인형
+
+Slot 8: Phantomile stones
+= 슬롯 8: 꿈의 조각
+
+Slot 8: Momett dolls
+= 슬롯 8: 모멧 인형
+
+Slot 9: Phantomile stones
+= 슬롯 9: 꿈의 조각
+
+Slot 9: Momett dolls
+= 슬롯 9: 모멧 인형
+
+Slot 10: Phantomile stones
+= 슬롯 10: 꿈의 조각
+
+Slot 10: Momett dolls
+= 슬롯 10: 모멧 인형
+
+Slot 11: Phantomile stones
+= 슬롯 11: 꿈의 조각
+
+Slot 11: Momett dolls
+= 슬롯 11: 모멧 인형
+
+Slot 12: Phantomile stones
+= 슬롯 12: 꿈의 조각
+
+Slot 12: Momett dolls
+= 슬롯 12: 모멧 인형
+
+Slot 13: Phantomile stones
+= 슬롯 13: 꿈의 조각
+
+Slot 13: Momett dolls
+= 슬롯 13: 모멧 인형
+
+Slot 14: Phantomile stones
+= 슬롯 14: 꿈의 조각
+
+Slot 14: Momett dolls
+= 슬롯 14: 모멧 인형
+
+Slot 15: Phantomile stones
+= 슬롯 15: 꿈의 조각
+
+Slot 15: Momett dolls
+= 슬롯 15: 모멧 인형
+
+Slot 16: Phantomile stones
+= 슬롯 16: 꿈의 조각
+
+Slot 16: Momett dolls
+= 슬롯 16: 모멧 인형
+
+Game screen: gold, items, and the level and experience of every character
+= 게임 화면: 골드, 아이템, 모든 캐릭터의 레벨과 경험치
+
+Game screen: metals, retry chips, and the chips of X, Zero and Axl
+= 게임 화면: 메탈, 재도전 칩, 엑스, 제로, 액셀의 칩
+
+Metals earned in total
+= 총 획득 메탈
+
+Retry chips
+= 재도전 칩
+
+Slot 1: Axl's chips
+= 슬롯 1: 액셀의 칩
+
+Slot 1: X's chips
+= 슬롯 1: 엑스의 칩
+
+Slot 1: Zero's chips
+= 슬롯 1: 제로의 칩
+
+Slot 2: Axl's chips
+= 슬롯 2: 액셀의 칩
+
+Slot 2: X's chips
+= 슬롯 2: 엑스의 칩
+
+Slot 2: Zero's chips
+= 슬롯 2: 제로의 칩
+
+Slot 3: Axl's chips
+= 슬롯 3: 액셀의 칩
+
+Slot 3: X's chips
+= 슬롯 3: 엑스의 칩
+
+Slot 3: Zero's chips
+= 슬롯 3: 제로의 칩
+
+Slot 4: Axl's chips
+= 슬롯 4: 액셀의 칩
+
+Slot 4: X's chips
+= 슬롯 4: 엑스의 칩
+
+Slot 4: Zero's chips
+= 슬롯 4: 제로의 칩
+
+Slot 5: Axl's chips
+= 슬롯 5: 액셀의 칩
+
+Slot 5: X's chips
+= 슬롯 5: 엑스의 칩
+
+Slot 5: Zero's chips
+= 슬롯 5: 제로의 칩
+
+Game screen: reward points
+= 게임 화면: 보상 포인트
+
+Reward points
+= 보상 포인트
+
+Game screen: enhancement points and items
+= 게임 화면: 강화 포인트와 아이템
+
+Enhancement points
+= 강화 포인트
+
+Souls collected in total
+= 총 수집한 영혼
+
+Slot 5: items
+= 슬롯 5: 아이템
+
+Slot 6: items
+= 슬롯 6: 아이템
+
+Slot 7: items
+= 슬롯 7: 아이템
+
+Slot 8: items
+= 슬롯 8: 아이템
+
+Game screen: the six skills of a created fighter
+= 게임 화면: 만든 선수의 여섯 가지 기술
+
+Stand punch
+= 스탠드 펀치
+
+Stand kick
+= 스탠드 킥
+
+Mount pounding
+= 마운트 파운딩
+
+Takedown
+= 테이크다운
+
+Submission
+= 서브미션
+
+Game screen: the herbs, loaded rounds and ammunition of Bruce and Fong Ling
+= 게임 화면: 브루스와 퐁링의 허브, 장전된 탄, 탄약
+
+Slot 1: Bruce McGivern
+= 슬롯 1: 브루스 맥기번
+
+Slot 1: Fong Ling
+= 슬롯 1: 퐁링
+
+Slot 2: Bruce McGivern
+= 슬롯 2: 브루스 맥기번
+
+Slot 2: Fong Ling
+= 슬롯 2: 퐁링
+
+Slot 3: Bruce McGivern
+= 슬롯 3: 브루스 맥기번
+
+Slot 3: Fong Ling
+= 슬롯 3: 퐁링
+
+Slot 4: Bruce McGivern
+= 슬롯 4: 브루스 맥기번
+
+Slot 4: Fong Ling
+= 슬롯 4: 퐁링
+
+Slot 5: Bruce McGivern
+= 슬롯 5: 브루스 맥기번
+
+Slot 5: Fong Ling
+= 슬롯 5: 퐁링
+
+Slot 6: Bruce McGivern
+= 슬롯 6: 브루스 맥기번
+
+Slot 6: Fong Ling
+= 슬롯 6: 퐁링
+
+Slot 7: Bruce McGivern
+= 슬롯 7: 브루스 맥기번
+
+Slot 7: Fong Ling
+= 슬롯 7: 퐁링
+
+Game screen: cash, items and the souls Yuri can fuse with
+= 게임 화면: 돈, 아이템, 우르가 융합할 수 있는 영혼
+
+Game screen: gems, health, lock picks, light and dark gems, dragon eggs and ammo
+= 게임 화면: 보석, 체력, 자물쇠 따개, 빛의 보석과 어둠의 보석, 드래곤 알, 탄약
+
+Gems collected in total
+= 총 수집한 보석
+
+Lock picks
+= 자물쇠 따개
+
+Light gems
+= 빛의 보석
+
+Dark gems
+= 어둠의 보석
+
+Ice missiles
+= 얼음 미사일
+
+Aqua bombs
+= 물 폭탄
+
+Ball lightning
+= 구체 번개
+
+Game screen: the items, abilities and missions of Rikimaru, Ayame and Tesshu
+= 게임 화면: 리키마루, 아야메, 텟슈의 아이템, 능력, 임무
+
+Rikimaru's items
+= 리키마루의 아이템
+
+Ayame's items
+= 아야메의 아이템
+
+Tesshu's items
+= 텟슈의 아이템
+
+Rikimaru's abilities
+= 리키마루의 능력
+
+Ayame's abilities
+= 아야메의 능력
+
+Rikimaru's missions
+= 리키마루의 임무
+
+Ayame's missions
+= 아야메의 임무
+
+Tesshu's missions
+= 텟슈의 임무
+
+Game screen: money and days
+= 게임 화면: 돈과 일수
+
+Game screen: the hearts found in every world
+= 게임 화면: 각 세계에서 찾은 하트
+
+Game screen: money, items, and the experience of every character
+= 게임 화면: 돈, 아이템, 모든 캐릭터의 경험치
+
+Game screen: the rank, difficulty, extra levels, and the shape and paint of the Helirin
+= 게임 화면: 등급, 난이도, 추가 레벨, 헤리린의 모양과 색
+
+A Game Boy Advance save from an emulator or a cartridge.
+= 에뮬레이터나 카트리지의 게임보이 어드밴스 세이브입니다.
+
+Adventure difficulty
+= 어드벤처 난이도
+
+The Last Land unlocked
+= The Last Land 해금
+
+Challenge level 11 unlocked
+= 챌린지 레벨 11 해금
+
+Helirin shape
+= 헤리린의 모양
+
+Helirin paint
+= 헤리린의 색
+
+Game screen: coins, items, gear, and the level, experience and stats of Mario, Luigi and Bowser
+= 게임 화면: 코인, 아이템, 장비, 마리오와 루이지, 쿠파의 레벨, 경험치, 능력치
+
+A Nintendo DS save from an emulator or a cartridge.
+= 에뮬레이터나 카트리지의 닌텐도 DS 세이브입니다.
+
+POW
+= POW
+
+STACHE
+= STACHE
+
+Slot 1: gear
+= 슬롯 1: 장비
+
+Slot 2: gear
+= 슬롯 2: 장비
+
+Game screen: tokens and lives
+= 게임 화면: 토큰과 목숨
+
+Game screen: the health, armor, weapons and ammunition kept for every level
+= 게임 화면: 각 레벨에 저장된 체력, 방어구, 무기, 탄약
+
+Health and armor
+= 체력과 방어구
+
+Level 21
+= 레벨 21
+
+Level 22
+= 레벨 22
+
+Level 23
+= 레벨 23
+
+Game screen: lives, cookies, coins, and the comics, tracks, movies, pictures and photos that are unlocked
+= 게임 화면: 목숨, 쿠키, 코인과 잠금 해제된 만화, 음악, 영상, 그림, 사진
+
+Comics
+= 만화
+
+Soundtracks
+= 사운드트랙
+
+Secret photos
+= 비밀 사진
+
+Enemy photos
+= 적 사진
+
+Stage photos
+= 스테이지 사진
+
+Game screen: every player's ratings, jersey number, height and weight in a roster file
+= 게임 화면: 로스터 파일에 있는 모든 선수의 능력치, 등번호, 키, 몸무게
+
+A roster file from an emulator's memory card. The save keeps ratings as 0 to 63.
+= 에뮬레이터 메모리 카드의 로스터 파일입니다. 능력치는 0에서 63까지로 저장됩니다.
+
+Game screen: the team's development points and each player's ratings, jersey number, height and weight
+= 게임 화면: 팀의 육성 포인트와 각 선수의 능력치, 등번호, 키, 몸무게
+
+The memory card file of an emulator, or one save taken from it. GameCube saves (.gci) open too.
+= 에뮬레이터의 메모리 카드 파일 또는 거기서 꺼낸 세이브 하나입니다. 게임큐브 세이브(.gci)도 열립니다.
+
+Coverage
+= 커버리지
+
+Game screen: health, healing items, ammunition and the numbers behind the results, for every slot
+= 게임 화면: 모든 슬롯의 체력, 회복 아이템, 탄약, 결과에 쓰이는 수치
+
+Beef jerky
+= 육포
+
+Handgun bullets
+= 권총 탄약
+
+Submachine gun bullets
+= 기관단총 탄약
+
+Stun gun batteries
+= 전기 충격기 배터리
+
+Health and weapons
+= 체력과 무기
+
+Handgun bullets loaded
+= 장전된 권총 탄약
+
+Shotgun shells loaded
+= 장전된 산탄총 탄약
+
+Submachine gun bullets loaded
+= 장전된 기관단총 탄약
+
+Stun gun battery loaded
+= 장착된 전기 충격기 배터리
+
+Times continued
+= 이어하기 횟수
+
+Enemies defeated by shooting
+= 사격으로 처치한 적
+
+Enemies defeated by fighting
+= 근접전으로 처치한 적
+
+Total damage
+= 총 피해
+
+Game screen: each agent's objective points
+= 게임 화면: 각 요원의 목표 점수
+
+Objective points
+= 목표 점수
+
+Game screen: each agent's best times, co-operative missions, challenges, weapons found and firing range medals, and the records of Combat Simulator players
+= 게임 화면: 각 요원의 최고 기록, 협동 임무, 도전 과제, 찾은 무기, 사격장 메달과 컴뱃 시뮬레이터 플레이어의 전적
+
+The cartridge save (.eep) of an emulator, or its Controller Pak file (.mpk or .n64).
+= 에뮬레이터의 카트리지 세이브(.eep) 또는 컨트롤러 팩 파일(.mpk, .n64)입니다.
+
+Sound volume
+= 효과음 음량
+
+Slot 1: best times in seconds
+= 슬롯 1: 최고 기록(초)
+
+Special Agent
+= 특수 요원
+
+Perfect Agent
+= 완벽한 요원
+
+Slot 1: co-operative missions finished
+= 슬롯 1: 완료한 협동 임무
+
+Slot 1: challenges
+= 슬롯 1: 도전 과제
+
+1 player
+= 1명
+
+2 players
+= 2명
+
+3 players
+= 3명
+
+4 players
+= 4명
+
+Slot 2: best times in seconds
+= 슬롯 2: 최고 기록(초)
+
+Slot 2: co-operative missions finished
+= 슬롯 2: 완료한 협동 임무
+
+Slot 2: challenges
+= 슬롯 2: 도전 과제
+
+Slot 3: best times in seconds
+= 슬롯 3: 최고 기록(초)
+
+Slot 3: co-operative missions finished
+= 슬롯 3: 완료한 협동 임무
+
+Slot 3: challenges
+= 슬롯 3: 도전 과제
+
+Slot 4: best times in seconds
+= 슬롯 4: 최고 기록(초)
+
+Slot 4: co-operative missions finished
+= 슬롯 4: 완료한 협동 임무
+
+Slot 4: challenges
+= 슬롯 4: 도전 과제
+
+Slot 4: weapons
+= 슬롯 4: 무기
+
+Combat Simulator players
+= 컴뱃 시뮬레이터 플레이어
+
+Games won
+= 이긴 게임
+
+Games lost
+= 진 게임
+
+Ammo used
+= 사용한 탄약
+
+Accuracy medals
+= 명중률 메달
+
+Headshot medals
+= 헤드샷 메달
+
+KillMaster medals
+= 킬마스터 메달
+
+Survivor medals
+= 생존자 메달
+
+Game screen: the band's cash and the best score of every song on each difficulty
+= 게임 화면: 밴드의 돈과 모든 곡의 난이도별 최고 점수
+
+Band
+= 밴드
+
+Game screen: the cash of each difficulty, and the best score and stars of every song
+= 게임 화면: 난이도별 돈과 모든 곡의 최고 점수, 별
+
+<ROM name>.eep or .mpk
+= <ROM 이름>.eep 또는 .mpk
+
+Game screen: the shop points
+= 게임 화면: 상점 포인트
+
+Shop points
+= 상점 포인트
+
+Game screen: the bolts to spend in the lab, for each of the three slots
+= 게임 화면: 세 슬롯 각각의 연구소에서 쓰는 볼트
+
+Game screen: the day and how many leaf, bud and flower Pikmin of each color are in the Onions, for every slot in use
+= 게임 화면: 사용 중인 각 슬롯의 날짜와 어니언에 있는 색깔별 잎, 꽃봉오리, 꽃 피크민 수
+
+A .gci file of a GameCube memory card, from an emulator or a memory card manager. The day and the Pikmin in the Onions of every slot in use. Close the emulator first.
+= 게임큐브 메모리 카드의 .gci 파일(에뮬레이터나 카드 관리 프로그램에서 가져온 것). 사용 중인 각 슬롯의 날짜와 어니언의 피크민을 편집합니다. 먼저 에뮬레이터를 종료하십시오.
+
+Game screen: munny, heart points and the crown and Nobody symbols
+= 게임 화면: 머니, 하트 포인트, 왕관과 노바디 심볼
+
+Crown symbols
+= 왕관 심볼
+
+Nobody symbols
+= 노바디 심볼
+
+Game screen: munny and Bug:Removers
+= 게임 화면: 머니와 버그 리무버
+
+Bug:Remover (red blocks)
+= 버그 리무버(빨간 블록)
+
+Bug:Remover (yellow blocks)
+= 버그 리무버(노란 블록)
+
+Game screen: coins, stats, items, Bros. Items, clothing and badges, for each slot
+= 게임 화면: 각 슬롯의 코인, 능력치, 아이템, 브라더스 아이템, 옷, 배지
+
+Slot 1: Bros. Items
+= 슬롯 1: 브라더스 아이템
+
+Green Shell
+= 초록 등껍질
+
+Red Shell
+= 빨간 등껍질
+
+Bro. Flower
+= 브라더스 플라워
+
+Ice Flower
+= 아이스 플라워
+
+Cannonballer
+= 캐논볼
+
+Copy Flower
+= 카피 플라워
+
+Mix Flower
+= 믹스 플라워
+
+Slot 2: Bros. Items
+= 슬롯 2: 브라더스 아이템
+
+Slot 1: Clothing
+= 슬롯 1: 옷
+
+Slot 1: Badges
+= 슬롯 1: 배지
+
+Slot 2: Clothing
+= 슬롯 2: 옷
+
+Slot 2: Badges
+= 슬롯 2: 배지
+
+Game screen: lives and E-Crystals, for each slot
+= 게임 화면: 각 슬롯의 목숨과 E-크리스털
+
+Game screen: captures, Poké Assists, conversations, high scores and the other records
+= 게임 화면: 캡처, 포켓어시스트, 대화, 최고 점수 등의 기록
+
+Game screen: the money to spend in World Circuit
+= 게임 화면: 월드 서킷에서 쓸 돈
+
+A Dreamcast memory card file (.vms or .dci), from an emulator or a memory card manager.
+= 에뮬레이터나 카드 관리 프로그램에서 가져온 드림캐스트 메모리 카드 파일(.vms 또는 .dci).
+
+World Circuit money
+= 월드 서킷 소지금
+
 Forms
 = 형태
 

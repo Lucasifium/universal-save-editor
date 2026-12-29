@@ -1,0 +1,91 @@
+name = "Kurukuru Kururin (GBA, emulator saves)"
+tab = "Helirin"
+accent = [70, 170, 90]
+kind = "Kurukuru Kururin save"
+markers = ["/Info/Slots in use"]
+subtitle = "A Game Boy Advance save from an emulator or a cartridge."
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Rank", "/Slot 1/General/Rank"],
+    ["Adventure difficulty", "/Slot 1/General/Adventure difficulty"],
+    ["The Last Land unlocked", "/Slot 1/General/The Last Land unlocked"],
+    ["Challenge level 11 unlocked", "/Slot 1/General/Challenge level 11 unlocked"],
+    ["Helirin shape", "/Slot 1/General/Helirin shape"],
+    ["Helirin paint", "/Slot 1/General/Helirin paint"],
+    ["Rank", "/Slot 1/General/Rank"],
+    ["Adventure difficulty", "/Slot 1/General/Adventure difficulty"],
+    ["The Last Land unlocked", "/Slot 1/General/The Last Land unlocked"],
+    ["Challenge level 11 unlocked", "/Slot 1/General/Challenge level 11 unlocked"],
+    ["Helirin shape", "/Slot 1/General/Helirin shape"],
+    ["Helirin paint", "/Slot 1/General/Helirin paint"],
+]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Rank", "/Slot 2/General/Rank"],
+    ["Adventure difficulty", "/Slot 2/General/Adventure difficulty"],
+    ["The Last Land unlocked", "/Slot 2/General/The Last Land unlocked"],
+    ["Challenge level 11 unlocked", "/Slot 2/General/Challenge level 11 unlocked"],
+    ["Helirin shape", "/Slot 2/General/Helirin shape"],
+    ["Helirin paint", "/Slot 2/General/Helirin paint"],
+    ["Rank", "/Slot 2/General/Rank"],
+    ["Adventure difficulty", "/Slot 2/General/Adventure difficulty"],
+    ["The Last Land unlocked", "/Slot 2/General/The Last Land unlocked"],
+    ["Challenge level 11 unlocked", "/Slot 2/General/Challenge level 11 unlocked"],
+    ["Helirin shape", "/Slot 2/General/Helirin shape"],
+    ["Helirin paint", "/Slot 2/General/Helirin paint"],
+]
+
+[[sections]]
+title = "Slot 3"
+rows = [
+    ["Rank", "/Slot 3/General/Rank"],
+    ["Adventure difficulty", "/Slot 3/General/Adventure difficulty"],
+    ["The Last Land unlocked", "/Slot 3/General/The Last Land unlocked"],
+    ["Challenge level 11 unlocked", "/Slot 3/General/Challenge level 11 unlocked"],
+    ["Helirin shape", "/Slot 3/General/Helirin shape"],
+    ["Helirin paint", "/Slot 3/General/Helirin paint"],
+    ["Rank", "/Slot 3/General/Rank"],
+    ["Adventure difficulty", "/Slot 3/General/Adventure difficulty"],
+    ["The Last Land unlocked", "/Slot 3/General/The Last Land unlocked"],
+    ["Challenge level 11 unlocked", "/Slot 3/General/Challenge level 11 unlocked"],
+    ["Helirin shape", "/Slot 3/General/Helirin shape"],
+    ["Helirin paint", "/Slot 3/General/Helirin paint"],
+]
+
+[[sections]]
+title = "Slot 4"
+rows = [
+    ["Rank", "/Slot 4/General/Rank"],
+    ["Adventure difficulty", "/Slot 4/General/Adventure difficulty"],
+    ["The Last Land unlocked", "/Slot 4/General/The Last Land unlocked"],
+    ["Challenge level 11 unlocked", "/Slot 4/General/Challenge level 11 unlocked"],
+    ["Helirin shape", "/Slot 4/General/Helirin shape"],
+    ["Helirin paint", "/Slot 4/General/Helirin paint"],
+    ["Rank", "/Slot 4/General/Rank"],
+    ["Adventure difficulty", "/Slot 4/General/Adventure difficulty"],
+    ["The Last Land unlocked", "/Slot 4/General/The Last Land unlocked"],
+    ["Challenge level 11 unlocked", "/Slot 4/General/Challenge level 11 unlocked"],
+    ["Helirin shape", "/Slot 4/General/Helirin shape"],
+    ["Helirin paint", "/Slot 4/General/Helirin paint"],
+]
+
+[[sections]]
+title = "Slot 5"
+rows = [
+    ["Rank", "/Slot 5/General/Rank"],
+    ["Adventure difficulty", "/Slot 5/General/Adventure difficulty"],
+    ["The Last Land unlocked", "/Slot 5/General/The Last Land unlocked"],
+    ["Challenge level 11 unlocked", "/Slot 5/General/Challenge level 11 unlocked"],
+    ["Helirin shape", "/Slot 5/General/Helirin shape"],
+    ["Helirin paint", "/Slot 5/General/Helirin paint"],
+    ["Rank", "/Slot 5/General/Rank"],
+    ["Adventure difficulty", "/Slot 5/General/Adventure difficulty"],
+    ["The Last Land unlocked", "/Slot 5/General/The Last Land unlocked"],
+    ["Challenge level 11 unlocked", "/Slot 5/General/Challenge level 11 unlocked"],
+    ["Helirin shape", "/Slot 5/General/Helirin shape"],
+    ["Helirin paint", "/Slot 5/General/Helirin paint"],
+]

@@ -1,0 +1,136 @@
+name = "Mega Man X8 (PlayStation 2)"
+tab = "Chips"
+accent = [50, 110, 190]
+kind = "Mega Man X8 PS2 save"
+markers = ["/Info/Slots in use"]
+subtitle = "The memory card file of an emulator, or one save taken from it."
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Metals", "/Slot 1/General/Metals"],
+    ["Metals earned in total", "/Slot 1/General/Metals earned in total"],
+    ["Retry chips", "/Slot 1/General/Retry chips"],
+]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Metals", "/Slot 2/General/Metals"],
+    ["Metals earned in total", "/Slot 2/General/Metals earned in total"],
+    ["Retry chips", "/Slot 2/General/Retry chips"],
+]
+
+[[sections]]
+title = "Slot 3"
+rows = [
+    ["Metals", "/Slot 3/General/Metals"],
+    ["Metals earned in total", "/Slot 3/General/Metals earned in total"],
+    ["Retry chips", "/Slot 3/General/Retry chips"],
+]
+
+[[sections]]
+title = "Slot 4"
+rows = [
+    ["Metals", "/Slot 4/General/Metals"],
+    ["Metals earned in total", "/Slot 4/General/Metals earned in total"],
+    ["Retry chips", "/Slot 4/General/Retry chips"],
+]
+
+[[sections]]
+title = "Slot 5"
+rows = [
+    ["Metals", "/Slot 5/General/Metals"],
+    ["Metals earned in total", "/Slot 5/General/Metals earned in total"],
+    ["Retry chips", "/Slot 5/General/Retry chips"],
+]
+
+[[tables]]
+title = "Slot 1: Axl's chips"
+path = "/Slot 1/Axl's chips"
+name = []
+cols = [["Unlocked", ""]]
+
+[[tables]]
+title = "Slot 1: X's chips"
+path = "/Slot 1/X's chips"
+name = []
+cols = [["Unlocked", ""]]
+
+[[tables]]
+title = "Slot 1: Zero's chips"
+path = "/Slot 1/Zero's chips"
+name = []
+cols = [["Unlocked", ""]]
+
+[[tables]]
+title = "Slot 2: Axl's chips"
+path = "/Slot 2/Axl's chips"
+name = []
+cols = [["Unlocked", ""]]
+
+[[tables]]
+title = "Slot 2: X's chips"
+path = "/Slot 2/X's chips"
+name = []
+cols = [["Unlocked", ""]]
+
+[[tables]]
+title = "Slot 2: Zero's chips"
+path = "/Slot 2/Zero's chips"
+name = []
+cols = [["Unlocked", ""]]
+
+[[tables]]
+title = "Slot 3: Axl's chips"
+path = "/Slot 3/Axl's chips"
+name = []
+cols = [["Unlocked", ""]]
+
+[[tables]]
+title = "Slot 3: X's chips"
+path = "/Slot 3/X's chips"
+name = []
+cols = [["Unlocked", ""]]
+
+[[tables]]
+title = "Slot 3: Zero's chips"
+path = "/Slot 3/Zero's chips"
+name = []
+cols = [["Unlocked", ""]]
+
+[[tables]]
+title = "Slot 4: Axl's chips"
+path = "/Slot 4/Axl's chips"
+name = []
+cols = [["Unlocked", ""]]
+
+[[tables]]
+title = "Slot 4: X's chips"
+path = "/Slot 4/X's chips"
+name = []
+cols = [["Unlocked", ""]]
+
+[[tables]]
+title = "Slot 4: Zero's chips"
+path = "/Slot 4/Zero's chips"
+name = []
+cols = [["Unlocked", ""]]
+
+[[tables]]
+title = "Slot 5: Axl's chips"
+path = "/Slot 5/Axl's chips"
+name = []
+cols = [["Unlocked", ""]]
+
+[[tables]]
+title = "Slot 5: X's chips"
+path = "/Slot 5/X's chips"
+name = []
+cols = [["Unlocked", ""]]
+
+[[tables]]
+title = "Slot 5: Zero's chips"
+path = "/Slot 5/Zero's chips"
+name = []
+cols = [["Unlocked", ""]]
