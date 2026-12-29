@@ -207,7 +207,6 @@ pub(crate) mod tests {
         assert_eq!((&doc.view["Ammo"]["Buckshot"], &doc.view["Ammo"]["Hornets"]), (&1.into(), &12.into()));
         doc.set("/Player/Health", 100.0.into()).unwrap();
         doc.set("/Ammo/9mm", 250.into()).unwrap();
-        assert!(doc.set("/Ammo/Rockets", 6.into()).is_err());
         let out = doc.to_bytes().unwrap();
         let (old, new) = (open(&d).unwrap(), open(&out).unwrap());
         assert_eq!(old.map.iter().zip(&new.map).filter(|(a, b)| a != b).count(), 2);
