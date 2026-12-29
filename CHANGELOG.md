@@ -10,6 +10,33 @@
 - New game: Collapse: The Rage (health and ammo).
 - New game: El Matador (ammo).
 - New game: Devastation (ammo).
+- New game: The Sword of Hope II for the Game Boy (gold, items, and each character's HP, MP and stats).
+- New game: Great Greed for the Game Boy (gold, HP and MP).
+- New game: Lagrange Point for the NES (each character's HP and BP).
+- New game: Donkey Konga 3 for the GameCube (coins).
+- New game: Donkey Konga 2 for the GameCube (coins).
+- New game: Terminator 3: The Redemption for the GameCube (terabytes).
+- New game: Breath of Fire II for the SNES (money, and each character's experience, HP, AP and stats).
+- New game: Lufia & The Fortress of Doom for the SNES (gold and items).
+- Need for Speed: Underground 2 (career money), Sonic Adventure DX and Worms 3D saves from the GameCube now open too.
+- New game: Fire Emblem: The Binding Blade for the Game Boy Advance (money, every unit's level and stats, weapon ranks, equipment and the convoy).
+- New game: Megami Tensei Gaiden: Last Bible II for the Game Boy (money, and each party member's level, HP and MP).
+- New game: Megami Tensei Gaiden: Last Bible for the Game Boy (money, and each party member's level, HP and MP).
+- New game: Final Fantasy Legend III for the Game Boy (GP, and each character's level, HP, MP and stats).
+- New game: Final Fantasy Legend II for the Game Boy (GP, and each character's HP and stats).
+- New game: The Final Fantasy Legend for the Game Boy (GP, and each character's HP and stats).
+- New game: EarthBound Beginnings for the NES (money, the bank, and each character's level, experience, HP, PP and stats).
+- New game: Dragon Quest IV for the NES (gold, and each character's level, experience, HP and MP).
+- New game: Sid Meier's Pirates! for the Amiga (gold).
+- New game: Sid Meier's Civilization for the Amiga (gold, government, advances, and the size, food, shields and buildings of your cities).
+- New game: Might and Magic III: Isles of Terra for the Amiga (gold, gems, food, and each character's level, experience, points and attributes).
+- New game: Secret of the Silver Blades for the Amiga (experience, Hit Points, abilities and money).
+- New game: Pools of Darkness for the Amiga (experience, Hit Points, abilities and money).
+- New game: Pool of Radiance for the Amiga (experience, Hit Points, abilities and money).
+- New game: Gateway to the Savage Frontier and Treasures of the Savage Frontier for the Amiga (experience, Hit Points, abilities and money).
+- New game: The Dark Queen of Krynn for the Amiga (experience, Hit Points, abilities, gems and jewelry).
+- New game: Curse of the Azure Bonds for the Amiga (experience, Hit Points, abilities and money).
+- New game: Champions of Krynn for the Amiga (experience, Hit Points, abilities and money).
 - New game: Sega Superstars Tennis (PlayStation 2) (the scores in all ten high score tables).
 - New game: WWF WrestleMania 2000 (N64, emulator saves) (every wrestler's name and ring name, for each of the four outfits).
 - New game: WCW/nWo Revenge (N64, emulator saves) (every wrestler's name and ring name, for each of the four outfits).

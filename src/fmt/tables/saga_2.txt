@@ -1,0 +1,16 @@
+!kind|Final Fantasy Legend II save
+!size|2000
+!size|8000
+!slots|180|3
+!is|17c|1be4
+!sum|u16|u8|0|17e|17e
+General>GP|a2|u24|0..999999
+%Characters|0|20|Character 1=0|Character 2=1|Character 3=2|Character 4=3|Guest=4
+?9|u16|9999
+HP|7|u16|0..999
+Max HP|9|u16|1..999
+Strength|b|u8|0..99
+Agility|c|u8|0..99
+Mana|d|u8|0..99
+Defense|e|u8|0..99
+%

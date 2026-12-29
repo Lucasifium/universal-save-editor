@@ -47380,8 +47380,8 @@ Saves from patch 2.0 and older keep the level, street cred and attributes in a w
 Game screen: money and driver name of a career profile file (the PC game); the file's three checksums are made again on save, and the career stage is shown
 = 게임 화면: 커리어 프로필 파일(PC 게임)의 돈과 드라이버 이름. 파일의 체크섬 세 개는 저장할 때 다시 계산되고 커리어 단계가 표시됩니다
 
-A career profile of the PC game (54,966 bytes, no extension); the file's three checksums are made again on save. The career stage is shown only (0 is the intro, 1 to 5 the career, 6 after it).
-= PC 게임의 커리어 프로필(54,966바이트, 확장자 없음). 파일의 체크섬 세 개는 저장할 때 다시 계산됩니다. 커리어 단계는 표시만 됩니다(0은 인트로, 1~5는 커리어, 6은 그 이후).
+A career profile of the PC game (54,966 bytes, no extension) or a GameCube save (.gci); the file's three checksums are made again on save. The career stage is shown only (0 is the intro, 1 to 5 the career, 6 after it).
+= PC 게임의 커리어 프로필(54,966바이트, 확장자 없음) 또는 GameCube 세이브(.gci). 파일의 체크섬 세 개는 저장할 때 다시 계산됩니다. 커리어 단계는 표시만 됩니다(0은 인트로, 1~5는 커리어, 6은 그 이후).
 
 Driver name
 = 드라이버 이름
@@ -80692,6 +80692,108 @@ systemData (title id 01007AD00013E000)
 wiiking2.sav (title id 01002DA013484000)
 = wiiking2.sav (title id 01002DA013484000)
 
+A Game Boy save from an emulator or a cartridge. You can change the money and each character's HP and stats.
+= 게임보이 세이브(에뮬레이터 또는 카트리지에서 꺼낸 파일). 바꿀 수 있는 값: 돈, 각 캐릭터의 HP와 능력치.
+
+A Game Boy save from an emulator or a cartridge. You can change the money and each character's level, HP and MP.
+= 게임보이 세이브(에뮬레이터 또는 카트리지에서 꺼낸 파일). 바꿀 수 있는 값: 돈, 각 캐릭터의 레벨, HP, MP.
+
+An NES save from an emulator or a cartridge. You can change the money and each character's level, experience and HP.
+= NES 세이브(에뮬레이터 또는 카트리지에서 꺼낸 파일). 바꿀 수 있는 값: 돈, 각 캐릭터의 레벨, 경험치, HP.
+
+A saved game (.pir) from the game's save disk. You can change the gold.
+= 게임의 세이브 디스크에 있는 세이브(.pir). 골드를 바꿀 수 있습니다.
+
+A saved game (CIVIL0.SVE) from the game's save disk. You can change your gold, government and advances, your rivals' gold, and the size, food, shields and buildings of your cities.
+= 게임의 세이브 디스크에 있는 세이브(CIVIL0.SVE). 바꿀 수 있는 값: 내 골드, 정부, 기술, 경쟁국의 골드, 도시의 크기, 식량, 방패, 건물.
+
+A saved game (save01.mm3) from the game's save disk. You can change the party's gold, gems and food, and each character's level, experience, points and attributes.
+= 게임의 세이브 디스크에 있는 세이브(save01.mm3). 바꿀 수 있는 값: 파티의 골드, 보석, 식량과 각 캐릭터의 레벨, 경험치, 포인트, 능력치.
+
+One character to a file. Copy it off the game's save disk or drawer, and put it back afterwards. You can change the experience, Hit Points, abilities and money.
+= 파일 하나에 캐릭터 하나. 게임의 세이브 디스크나 폴더에서 복사한 뒤 편집하고 다시 넣어 두세요. 바꿀 수 있는 값: 경험치, 히트 포인트, 능력치, 돈.
+
+The game's save disk or drawer: an Amiga emulator keeps a save disk as an .adf image, and a game installed on a hard disk keeps its saves in its own drawer
+= 게임의 세이브 디스크 또는 폴더: Amiga 에뮬레이터는 세이브 디스크를 .adf 이미지로 보관하고, 하드 디스크에 설치한 게임은 자기 폴더에 세이브를 둡니다
+
+Game screen: experience, Hit Points, abilities and money of a character
+= 게임 화면: 캐릭터 한 명의 경험치, 히트 포인트, 능력치, 돈
+
+Game screen: GP, and each character's HP and stats
+= 게임 화면: GP, 각 캐릭터의 HP와 능력치
+
+Game screen: GP, and each character's level, HP, MP and stats
+= 게임 화면: GP, 각 캐릭터의 레벨, HP, MP, 능력치
+
+Game screen: gold, and each character's level, experience, HP and MP
+= 게임 화면: 골드, 각 캐릭터의 레벨, 경험치, HP, MP
+
+Game screen: gold, gems and food, and each character's level, experience, points and attributes
+= 게임 화면: 골드, 보석, 식량, 각 캐릭터의 레벨, 경험치, 포인트, 능력치
+
+Game screen: gold, government, advances, the rivals' gold, and the size, food, shields and buildings of your cities
+= 게임 화면: 골드, 정부, 기술, 경쟁국의 골드, 도시의 크기, 식량, 방패, 건물
+
+Game screen: money, and each party member's level, HP and MP
+= 게임 화면: 돈, 각 파티원의 레벨, HP, MP
+
+Game screen: money, the bank, and each character's level, experience, HP, PP and stats
+= 게임 화면: 돈, 예금, 각 캐릭터의 레벨, 경험치, HP, PP, 능력치
+
+Abilities now
+= 현재 능력치
+
+Advances
+= 기술
+
+Cleric
+= 클레릭
+
+Fight
+= 파이트
+
+Government
+= 정부
+
+Magic-User
+= 매직 유저
+
+Mfg. Plant
+= 제조 공장
+
+Palace
+= 궁전
+
+Paladin
+= 팔라딘
+
+Research so far
+= 지금까지의 연구
+
+Strength %
+= 근력 %
+
+A GameCube save (.gci). You can change the terabytes that pay for upgrades. The game keeps them in two counts.
+= GameCube 세이브(.gci)입니다. 업그레이드에 쓰는 테라바이트를 바꿀 수 있습니다. 게임은 이 값을 두 곳에 저장합니다.
+
+An SNES save from an emulator or a cartridge. You can change the gold and how many of each item you carry.
+= 에뮬레이터나 카트리지의 SNES 세이브입니다. 골드와 가지고 있는 아이템의 수량을 바꿀 수 있습니다.
+
+An SNES save from an emulator or a cartridge. You can change the money and each character's experience, HP, AP and stats.
+= 에뮬레이터나 카트리지의 SNES 세이브입니다. 돈과 각 캐릭터의 경험치, HP, AP, 능력치를 바꿀 수 있습니다.
+
+Game screen: money, and each character's experience, HP, AP and stats
+= 게임 화면: 돈과 각 캐릭터의 경험치, HP, AP, 능력치
+
+Game screen: terabytes
+= 게임 화면: 테라바이트
+
+Terabytes, first count
+= 테라바이트(첫 번째)
+
+Terabytes, second count
+= 테라바이트(두 번째)
+
 Tasks
 = 할 일
 
@@ -81004,9 +81106,6 @@ Thrust
 Club
 = 곤봉
 
-Fight
-= 격투
-
 Shoot
 = 사격
 
@@ -81021,6 +81120,12 @@ Anti-magic
 
 Anti-fire
 = 화염 저항
+
+Game screen: each character's HP and BP
+= 게임 화면: 각 캐릭터의 HP와 BP
+
+An NES save from an emulator or a cartridge. You can change each character's HP and BP.
+= NES 세이브(에뮬레이터 또는 카트리지에서 꺼낸 파일). 바꿀 수 있는 값: 각 캐릭터의 HP와 BP.
 
 Game screen: gold and every character's level, HP and AP
 = 게임 화면: 골드, 모든 캐릭터의 레벨, HP, AP
@@ -81141,6 +81246,18 @@ Jewels
 
 Raises every alchemy ingredient to 99, the most the game lets you carry.
 = 모든 연금술 재료를 게임에서 가질 수 있는 최대치인 99로 올립니다.
+
+Game screen: gold, HP and MP
+= 게임 화면: 골드, HP, MP
+
+A Game Boy save from an emulator or a cartridge. You can change the gold, HP and MP.
+= 게임보이 세이브(에뮬레이터 또는 카트리지에서 꺼낸 파일). 바꿀 수 있는 값: 골드, HP, MP.
+
+Game screen: gold, items, and each character's HP, MP and stats
+= 게임 화면: 골드, 아이템, 각 캐릭터의 HP, MP와 능력치
+
+A Game Boy save of the Japanese version (Selection II) from an emulator or a cartridge. You can change the gold, the items, and each character's HP, MP and stats.
+= 일본판(Selection II) 게임보이 세이브(에뮬레이터 또는 카트리지에서 꺼낸 파일). 바꿀 수 있는 값: 골드, 아이템, 각 캐릭터의 HP, MP와 능력치.
 
 Save 1: materials
 = 저장 1: 재료
@@ -81381,9 +81498,6 @@ Outing Tickets
 
 Miis
 = Mii
-
-Cleric
-= 성직자
 
 Pop Star
 = 아이돌
