@@ -3,7 +3,7 @@
 
 use serde_json::{json, Value};
 
-const LISTS: [(&str, &str); 2] = [("Achievements", "a_"), ("Bios", "b_")];
+const LISTS: [(&str, &str); 2] = [("StickminAchievements", "a_"), ("StickminBios", "b_")];
 
 fn texts(mut d: &[u8]) -> Option<Vec<&str>> {
     let mut out = Vec::new();

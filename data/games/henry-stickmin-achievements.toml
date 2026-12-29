@@ -1,12 +1,12 @@
 name = "The Henry Stickmin Collection"
 tab = "Achievements"
 accent = [200, 60, 60]
-markers = ["/Achievements"]
+markers = ["/StickminAchievements"]
 subtitle = '''ach.sav in the game's Local Store folder. The achievements you have, as ticks. Close the game first.'''
 
 [[lists]]
 title = "Achievements"
-path = "/Achievements"
+path = "/StickminAchievements"
 shape = "ids"
 free = ["a_btb_bios", "a_btb_car", "a_btb_fails", "a_btb_win", "a_ctm_bios", "a_ctm_bragh", "a_ctm_butterfingers", "a_ctm_crewmates", "a_ctm_aending", "a_ctm_bending", "a_ctm_cending", "a_ctm_dending", "a_ctm_eending", "a_ctm_fending", "a_ctm_gending", "a_ctm_hending", "a_ctm_jending", "a_ctm_kending", "a_ctm_lending", "a_ctm_nending", "a_ctm_pending", "a_ctm_qending", "a_ctm_fails", "a_ctm_lockpick", "a_ctm_mending1", "a_ctm_mending2", "a_ctm_multiverse", "a_ctm_potg", "a_ctm_pressf", "a_ctm_swap", "a_ctm_walkthrough", "a_etp_badass", "a_etp_bios", "a_etp_bragh", "a_etp_brawl", "a_etp_donuts", "a_etp_fails", "a_etp_joke", "a_etp_legal", "a_etp_sneaky", "a_ftc_aeiou", "a_ftc_bios", "a_ftc_bragh", "a_ftc_ca", "a_ftc_easy", "a_ftc_fails", "a_ftc_fnaf", "a_ftc_gi", "a_ftc_gman", "a_ftc_iro", "a_ftc_mlg", "a_ftc_nailed", "a_ftc_pd", "a_ftc_tb", "a_ftc_waldo", "a_ita_banana", "a_ita_barn", "a_ita_bee", "a_ita_bigoron", "a_ita_bios", "a_ita_bragh", "a_ita_buttery", "a_ita_eb", "a_ita_fails", "a_ita_ff", "a_ita_gspi", "a_ita_lmao", "a_ita_mulan", "a_ita_pbt", "a_ita_rbh", "a_ita_rpe", "a_ita_youwin", "a_std_aggressive", "a_std_bios", "a_std_bunp", "a_std_d6", "a_std_epic", "a_std_error", "a_std_fails", "a_std_paintings", "a_std_tldr", "a_std_undetected"]
 names = [
