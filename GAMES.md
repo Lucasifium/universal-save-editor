@@ -2525,6 +2525,8 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 <summary><strong>PS Vita</strong> (13)</summary>
 
 | Game | Screen |
+| Ratchet & Clank Collection | *Ratchet & Clank* (`RC1_SAVEDATA_1.bin`): bolts, weapons with their ammo, gadgets and gold bolts. Going Commando and Up Your Arsenal saves open on their own screens. |
+| Rayman Legends | *Levels* (`RaymanSave_0.bin`): which levels are done and which Teensies are freed, with lums and cups shown. |
 |---|---|
 | A.O.T.: Wings of Freedom | *Resources*: funds and the quantity of every item you own. |
 | Atelier Ayesha Plus | *Cole*: Cole, and each character's experience, stats and friendship. |
@@ -2591,6 +2593,8 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 <summary><strong>N64</strong> (30)</summary>
 
 | Game | Screen |
+| Pokémon Stadium 2 | *Boxes* (`.fla`): the Pokémon in the game's boxes, with level, moves, EVs, IVs and friendship. |
+| Pokémon Stadium | *Boxes* (`.fla`): the Pokémon in the game's boxes, with level, moves, EVs, IVs and friendship. |
 |---|---|
 | 1080° Snowboarding | *Progress*: match race progress, courses, tricks, and the best times, scores and contest results. |
 | Aidyn Chronicles: The First Mage | *Party*: gold, materials, potions and scrolls, and every character's attributes, skills and experience to spend. |
@@ -2720,6 +2724,12 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 <summary><strong>Switch</strong> (108)</summary>
 
 | Game | Screen |
+| Ni no Kuni: Wrath of the White Witch | *Party* (`ninokuni.sav`): each character's level, HP, MP and six stats, with the play time and place shown. |
+| One Piece: Pirate Warriors 4 (Switch) | *Pirates* (`SlotData0`): Beli and the quantity of every coin you own. |
+| Overcooked: Special Edition | *Kitchens* (`CampaignSave0`): whether each level is done and its stars, with the best score shown. |
+| PictoQuest | *Puzzles* (`saveData`): which puzzles are solved, with gold, extra hearts and mistakes shown. |
+| Pokémon Quest | *Expedition* (`user`): each Pokémon's level, with PM Tickets, battery charges and ingredients shown. Decrypted and encrypted again on save. |
+| Rayman Legends: Definitive Edition | *Levels* (`slot-000.sav`): which levels are done and which Teensies are freed, with lums and cups shown. |
 |---|---|
 | 30-in-1 Game Collection: Vol. 2 | *Minigames*: the stars and the favorite mark of every minigame. |
 | 99Vidas | *Progress*: XP, every character's unlock and attack upgrades, the unlocked stages, and the lives and continues of the run in progress. |
@@ -2845,6 +2855,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 <summary><strong>Game Boy</strong> (13)</summary>
 
 | Game | Screen |
+| Rayman 2 Forever | *Saves* (`.sav`): lives and the level reached in each save slot, with lums and cages shown. |
 |---|---|
 | Donkey Kong Land | *Levels*: the open levels, the level you are on, the boulders cleared and the play time of every slot. |
 | Looney Tunes Collector: Martian Alert! | *Items*: gold and items. |
@@ -2956,6 +2967,8 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 <summary><strong>3DS</strong> (27)</summary>
 
 | Game | Screen |
+| Picross 3D: Round 2 | *Puzzles* (`SAVEDATA`): the state, points, errors and time of every puzzle, and each slot's difficulty, background and music. |
+| Pokémon Shuffle | *Stages* (`savedata.bin`): coins, jewels, hearts, items and enhancements. |
 |---|---|
 | Animal Crossing: New Leaf | *Town* (`garden.dat`, or `garden_plus.dat` after the Welcome amiibo update): each resident's Bells, medals, MEOW Coupons and every item in their pockets, island box, dressers and secret storage, turnip prices, native fruit and the villagers. From a decrypted 3DS save. |
 | Captain Toad: Treasure Tracker | *Courses* (`GameData.bin`): lives, unlocked episodes, and the Super Gems, challenge and Pixel Toad of every course. |
@@ -3000,6 +3013,8 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 <summary><strong>Dreamcast</strong> (23)</summary>
 
 | Game | Screen |
+| Omikron: The Nomad Soul (Dreamcast) | *Saves* (`.vms`, `.dci`): seteks, magic rings and character attributes of every save on the card. |
+| Ready 2 Rumble Boxing | *Boxers* (`.vms`, `.dci`): strength, stamina, dexterity and experience of every boxer, with the prize money shown. |
 |---|---|
 | AirForce Delta | *Pilot*: money. |
 | Blue Stinger | *Player*: money. |
