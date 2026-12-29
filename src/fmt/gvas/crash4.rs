@@ -75,7 +75,7 @@ fn skin(id: &str) -> Option<String> {
     Some(format!("{who}: {}{rest}", first.to_uppercase()))
 }
 
-/// Puts the levels, the player's counters and the skins at the top.
+/// Puts the levels, the player's counters and the skins at the top. Deaths are only shown.
 pub(super) fn lift(p: &mut P, props: &mut Map<String, Value>) {
     let mut to = HashMap::new();
     let (mut levels, mut player, mut skins) = (Map::new(), Map::new(), Map::new());
@@ -130,6 +130,7 @@ pub(super) fn lift(p: &mut P, props: &mut Map<String, Value>) {
         Some(to)
     });
     p.moved(&to);
+    p.fixed(&to.into_values().filter(|t| t.ends_with("/DeathCount") || t.ends_with("/DeathCountBZMode")).collect());
     for (name, m) in [("Levels", levels), ("Player", player), ("Skins", skins)] {
         if !m.is_empty() {
             props.insert(name.into(), Value::Object(m));
@@ -176,9 +177,8 @@ pub(super) fn finish(doc: &mut TreeDoc) {
         let levels = doc.view.get("Levels").and_then(Value::as_object);
         levels.into_iter().flat_map(|m| m.keys()).flat_map(|l| keys.iter().map(move |k| child(&child(LEVELS, l), k))).collect()
     };
-    let (deaths, relics) = (at(&["DeathCount", "DeathCountBZMode"]), at(&["TimeTrialRelic"]));
+    let relics = at(&["TimeTrialRelic"]);
     doc.limit(&[WUMPA.into()], 0, MOST);
-    doc.limit(&deaths, 0, 9_999);
     doc.limit(&relics, 0, 3);
     doc.rule(Arc::new(Counted));
 }

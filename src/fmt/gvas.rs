@@ -1162,6 +1162,10 @@ impl<'a> P<'a> {
             }
         }
     }
+    /// Takes values off the list of what can be changed; they are still shown.
+    fn fixed(&mut self, at: &std::collections::HashSet<String>) {
+        self.editable.retain(|(ptr, _)| !at.contains(ptr));
+    }
     fn array(&mut self, inner: &str, end: usize, ptr: &str, sizes: &[usize]) -> Result<Value, String> {
         let count_at = self.pos;
         let n = self.i32()?;

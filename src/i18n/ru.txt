@@ -31976,9 +31976,6 @@ Salvage Corp.
 Salvatore
 = Salvatore
 
-Sam
-= Sam
-
 Sea Flower
 = Sea Flower
 
@@ -41535,9 +41532,6 @@ Lance
 
 Limit
 = Лимит
-
-Matt
-= Matt
 
 Money before this stop
 = Деньги до этой остановки
@@ -66041,9 +66035,6 @@ A PlayStation save (memory card, .mcs, .psx or .psv). Silver, the level, HP, MP,
 Game screen: silver, the level, HP, MP, stats, equipment and carried items of every character, and the shared bag
 = Экран игры: серебро, уровень, HP, MP, характеристики, снаряжение и носимые предметы каждого персонажа, а также общая сумка
 
-Ashley
-= Эшли
-
 DP
 = DP
 
@@ -73465,41 +73456,14 @@ Statements
 Potions and grenades
 = Зелья и гранаты
 
-Honest
-= Честность
-
-Charitable
-= Доброта
-
-Funny
-= Юмор
-
-Curious
-= Любопытство
-
 PlayerSaveSlot files from %LOCALAPPDATA%\CrashBandicoot4\Saved\SaveGames. Lives and Wumpa Fruit, the skins, and the gems and relics of every level played. Close the game first.
 = Файлы PlayerSaveSlot из %LOCALAPPDATA%\CrashBandicoot4\Saved\SaveGames. Жизни и фрукты вумпа, облики, а также кристаллы и реликвии каждого пройденного уровня. Сначала закройте игру.
-
-The .sav files in %LOCALAPPDATA%\O2\Saved\SaveGames. Zorkins and helidium, plants and finds, the level of weapon modules, and skills. Close the game first.
-= Файлы .sav из %LOCALAPPDATA%\O2\Saved\SaveGames. Зоркины и гелидий, растения и находки, уровень модулей оружия и навыки. Сначала закройте игру.
 
 game.sav from steamapps\common\Troubleshooter\Release\bin\saves. The company's money, statements, crafting materials and combat supplies. Close the game first.
 = game.sav из steamapps\common\Troubleshooter\Release\bin\saves. Деньги, заявления, материалы для создания и боевые припасы компании. Сначала закройте игру.
 
-SaveGame files from Documents\My Games\Bates\Saved\SaveGames. The traits of the eight friends and how they feel about each other. Close the game first.
-= Файлы SaveGame из Documents\My Games\Bates\Saved\SaveGames. Черты восьми друзей и их отношение друг к другу. Сначала закройте игру.
-
-Game screen: lives, Wumpa Fruit, the skins, and the gems, relics, tapes and deaths of every level
-= Экран игры: жизни, фрукты вумпа, облики, а также кристаллы, реликвии, кассеты и смерти на каждом уровне
-
-Game screen: zorkins, helidium, plants and finds, weapon module upgrades, skills and health
-= Экран игры: зоркины, гелидий, растения и находки, улучшения модулей оружия, навыки и здоровье
-
 Game screen: money, statements, crafting materials, potions and grenades
 = Экран игры: деньги, заявления, материалы для создания, зелья и гранаты
-
-Game screen: the traits of the eight friends and how they feel about each other
-= Экран игры: черты восьми друзей и их отношение друг к другу
 
 40% of the Wumpa Fruit
 = 40% фруктов вумпа
@@ -73510,17 +73474,56 @@ Game screen: the traits of the eight friends and how they feel about each other
 80% of the Wumpa Fruit
 = 80% фруктов вумпа
 
-Mike
-= Mike
+SaveGame files from Documents\My Games\Bates\Saved\SaveGames. The traits of each character, and their relationships to look at. The save numbers the characters and traits instead of naming them. Close the game first.
+= Файлы SaveGame из Documents\My Games\Bates\Saved\SaveGames. Черты каждого персонажа, а также их отношения для просмотра. В сохранении персонажи и черты пронумерованы, а не названы. Сначала закройте игру.
 
-Jessica
-= Jessica
+The .sav files in %LOCALAPPDATA%\O2\Saved\SaveGames. Green and red helidium, the level of weapon modules, skills and health. The other things you carry are shown. Close the game first.
+= Файлы .sav из %LOCALAPPDATA%\O2\Saved\SaveGames. Зелёный и красный гелидий, уровень модулей оружия, навыки и здоровье. Остальные вещи при себе только показаны. Сначала закройте игру.
 
-Emily
-= Emily
+Game screen: lives, Wumpa Fruit, the skins, and the gems, relics and tapes of every level
+= Экран игры: жизни, фрукты вумпа, облики, а также кристаллы, реликвии и кассеты каждого уровня
 
-Josh
-= Josh
+Game screen: green and red helidium, weapon module upgrades, skills and health
+= Экран игры: зелёный и красный гелидий, улучшения модулей оружия, навыки и здоровье
+
+Game screen: the traits of each character, and their relationships to look at
+= Экран игры: черты каждого персонажа, а также их отношения для просмотра
+
+Character 7
+= Персонаж 7
+
+Character 8
+= Персонаж 8
+
+Character 9
+= Персонаж 9
+
+Character 10
+= Персонаж 10
+
+Trait 3
+= Черта 3
+
+Trait 4
+= Черта 4
+
+Trait 5
+= Черта 5
+
+Trait 6
+= Черта 6
+
+Ashley
+= Эшли
+
+Chris
+= Крис
+
+Matt
+= Matt
+
+Sam
+= Sam
 
 Game screen: the gold on each tile of your dungeon
 = Экран игры: золото на каждой клетке вашего подземелья
@@ -74300,9 +74303,6 @@ Omega Mods
 
 The PlayStation 2 save. A gun's amount is what it is loaded with.
 = Сохранение для PlayStation 2. Количество у оружия означает заряженные патроны.
-
-Chris
-= Крис
 
 Steve
 = Стив

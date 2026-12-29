@@ -1238,7 +1238,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Orcs Must Die! Deathtrap | *Profile*: skulls, gold skulls and rift points kept for the next mission. |
 | Ori and the Blind Forest | *Ori*: level, experience, ability points, life and energy cells, keystones, mapstones and deaths, and every skill and ability-tree upgrade to tick on or off, in Definitive Edition and original saves (`saveFile0.sav` and the others). The load menu's copy of life and energy follows. |
 | Ori and the Will of the Wisps | *Ori*: Spirit Light, Gorlek Ore, Keystones, health, energy, shard slots and the difficulty, plus every ability and spirit shard by name. |
-| Outcast: A New Beginning | *Cutter*: health, zorkins, helidium, plants and finds, the upgrades of each weapon module, and the skills you have learned. |
+| Outcast: A New Beginning | *Cutter*: health, green and red helidium, the upgrades of each weapon module, and the skills you have learned. The other things you carry are shown. |
 | Outer Wilds | *Time loop*: the ship log by place, the signals of the signalscope, the loop counters, marshmallows eaten, the launch codes and the Eye of the Universe warp, from `data.owsave`. |
 | Outlast | *Camera*: camera batteries and how full the one in it is, from `OL_<date>.sav`. |
 | Outward | *Adventurer*: silver, health, stamina, mana, food, drink, sleep and the burnt (reduced maximum) health, stamina and mana, from `CharN.charc`. |
@@ -1925,7 +1925,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Unreal Tournament 2003 | *Profile*: kills, deaths, goals, wins and matches of your single-player career |
 | Unreal Tournament 2004 | *Profile*: the credits of your single-player career, with kills, goals, wins and matches |
 | Unruly Heroes | *Heroes*: coins, the air dash and your rank on every level. |
-| Until Dawn (2024) | *Friends*: the six traits of each of the eight friends, and how they feel about each other. |
+| Until Dawn (2024) | *Characters*: the six traits of each character. Relationships are shown. The save numbers characters and traits instead of naming them. |
 | Until We Die | *Metro*: wagon level, victories and the notes found. |
 | Untitled Goose Game | *To-do list*: every task on the to-do list and the gates that are open. |
 
