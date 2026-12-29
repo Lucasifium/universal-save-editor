@@ -1,0 +1,33 @@
+!kind|Gitaroo Man save
+!size|10e0
+!is|20|0100000001000000010000000000000001000000
+!le|40|u32|1
+!is|4c|00000000
+!le|50|u32|1
+!is|5c|00000000
+!le|60|u32|1
+!is|6c|00000000
+!le|70|u32|1
+!is|7c|00000000
+!le|80|u32|1
+!is|8c|00000000
+!le|90|u32|1
+!is|9c|00000000
+!le|a0|u32|1
+!is|ac|00000000
+!le|b0|u32|1
+!is|bc|00000000
+!le|c0|u32|1
+!is|cc|00000000
+!le|d0|u32|1
+!is|dc|00000000
+Movies>Movie 3|40|w0|
+Movies>Movie 4|50|w0|
+Movies>Movie 5|60|w0|
+Movies>Movie 6|70|w0|
+Movies>Movie 7|80|w0|
+Movies>Movie 8|90|w0|
+Movies>Movie 9|a0|w0|
+Movies>Movie 10|b0|w0|
+Movies>Movie 11|c0|w0|
+Movies>Movie 12|d0|w0|

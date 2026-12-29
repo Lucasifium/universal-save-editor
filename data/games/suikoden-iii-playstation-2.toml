@@ -1,0 +1,27 @@
+name = "Suikoden III (PlayStation 2)"
+tab = "Party"
+accent = [170, 70, 60]
+kind = "Suikoden III save"
+markers = ["/Party/Potch", "/Stats"]
+subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change potch, level and experience of every character, skill points, and stats."
+tiles = [
+    ["Potch", "/Party/Potch"],
+]
+
+[[sections]]
+title = "General"
+rows = [
+    ["Potch", "/Party/Potch"],
+]
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+name = []
+cols = [["Level", "/Level"], ["Experience", "/Experience"], ["Skill points", "/Skill points"], ["HP", "/HP"], ["Max HP", "/Max HP"]]
+
+[[tables]]
+title = "Stats"
+path = "/Stats"
+name = []
+cols = [["Power", "/Power"], ["Skill", "/Skill"], ["Magic", "/Magic"], ["Repel", "/Repel"], ["Speed", "/Speed"], ["Luck", "/Luck"]]

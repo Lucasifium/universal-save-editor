@@ -1,0 +1,635 @@
+!kind|Tales of the Abyss save
+!size|bfc8
+!is|0|9a99993e295c0f3e
+!sum|u32|u32|20|1b0|10
+!sum|u32|u32|1b0|bfc8|14
+Party>Gald|228c|u32|0..99999999
+%Characters|7e8|350|Luke=0|Tear=1|Jade=2|Anise=3|Guy=4|Natalia=5|Asch=6
+Level|0|u8|1..200
+Experience|8|u32|0..99999999
+HP|c|u32|0..9999
+TP|10|u32|0..999
+%
+Items>Apple Gel|547|u8|0..99
+Items>Lemon Gel|548|u8|0..99
+Items>Orange Gel|549|u8|0..99
+Items>Pineapple Gel|54a|u8|0..99
+Items>Melange Gel|54b|u8|0..99
+Items>Miracle Gel|54c|u8|0..99
+Items>Specific|54d|u8|0..99
+Items>Treat|54e|u8|0..99
+Items>Special Gel|54f|u8|0..99
+Items>Lottery Gel|550|u8|0..99
+Items>Poison Bottle|551|u8|0..99
+Items>Paralysis Bottle|552|u8|0..99
+Items>Stone Bottle|553|u8|0..99
+Items>Seal Bottle|554|u8|0..99
+Items>Weak Bottle|555|u8|0..99
+Items>Virus Bottle|556|u8|0..99
+Items>Life Bottle|557|u8|0..99
+Items>Cure Bottle|558|u8|0..99
+Items>Dinei Bottle|559|u8|0..99
+Items>Panacea Bottle|55a|u8|0..99
+Items>Holy Bottle|55b|u8|0..99
+Items>Dark Bottle|55c|u8|0..99
+Items>Syrup Bottle|55d|u8|0..99
+Items>Nectar Bottle|55e|u8|0..99
+Items>Wing Bottle|55f|u8|0..99
+Items>Sage|560|u8|0..99
+Items>Red Sage|561|u8|0..99
+Items>Savory|562|u8|0..99
+Items>Red Savory|563|u8|0..99
+Items>Lavender|564|u8|0..99
+Items>Red Lavender|565|u8|0..99
+Items>Verbena|566|u8|0..99
+Items>Red Verbena|567|u8|0..99
+Items>Chamomile|568|u8|0..99
+Items>Red Chamomile|569|u8|0..99
+Items>Basil|56a|u8|0..99
+Items>Red Basil|56b|u8|0..99
+Items>Saffron|56c|u8|0..99
+Items>Red Saffron|56d|u8|0..99
+Items>Magic Lens|56e|u8|0..99
+Items>All-Divide|56f|u8|0..99
+Items>Hourglass|570|u8|0..99
+Items>Yellow Fonic Shard|571|u8|0..99
+Items>Blue Fonic Shard|572|u8|0..99
+Items>Red Fonic Shard|573|u8|0..99
+Items>Green Fonic Shard|574|u8|0..99
+Items>White Fonic Shard|575|u8|0..99
+Items>Black Fonic Shard|576|u8|0..99
+Items>ATTACK ITEM 1|577|u8|0..99
+Items>ATTACK ITEM 2|578|u8|0..99
+Items>ATTACK ITEM 3|579|u8|0..99
+Items>Beef|57a|u8|0..99
+Items>Chicken|57b|u8|0..99
+Items>Pork|57c|u8|0..99
+Items>Sketchy Beef|57d|u8|0..99
+Items>Sketchy Chicken|57e|u8|0..99
+Items>Rappig Meat|57f|u8|0..99
+Items>Tuna|580|u8|0..99
+Items>Snapper|581|u8|0..99
+Items>Cod|582|u8|0..99
+Items>Salmon|583|u8|0..99
+Items>Octopus|584|u8|0..99
+Items>Squid|585|u8|0..99
+Items>Shrimp|586|u8|0..99
+Items>Fishy Fish|587|u8|0..99
+Items>Lettuce|588|u8|0..99
+Items>Cucumber|589|u8|0..99
+Items>Carrot|58a|u8|0..99
+Items>Onion|58b|u8|0..99
+Items>Radish|58c|u8|0..99
+Items>Mushroom|58d|u8|0..99
+Items>Tomato|58e|u8|0..99
+Items>Potato|58f|u8|0..99
+Items>Kirima|590|u8|0..99
+Items>Amango|591|u8|0..99
+Items>Apple|592|u8|0..99
+Items>Lemon|593|u8|0..99
+Items>Strawberry|594|u8|0..99
+Items>Banana|595|u8|0..99
+Items>Engeve Rice|596|u8|0..99
+Items>Engeve Bread|597|u8|0..99
+Items>Engeve Noodles|598|u8|0..99
+Items>Rice|599|u8|0..99
+Items>Bread|59a|u8|0..99
+Items>Noodles|59b|u8|0..99
+Items>Egg|59c|u8|0..99
+Items>Milk|59d|u8|0..99
+Items>Tofu|59e|u8|0..99
+Items>Kombu|59f|u8|0..99
+Items>Cheese|5a0|u8|0..99
+Items>Miso|5a1|u8|0..99
+Items>Stre|5a2|u8|0..99
+Items>Nocer|5a3|u8|0..99
+Items>Alca|5a4|u8|0..99
+Items>Nocere|5a5|u8|0..99
+Items>Scild|5a6|u8|0..99
+Items>Esprit|5a7|u8|0..99
+Items>Styl|5a8|u8|0..99
+Items>Nobile|5a9|u8|0..99
+Items>Stre Forte|5aa|u8|0..99
+Items>Nocer Forte|5ab|u8|0..99
+Items>Scild Forte|5ac|u8|0..99
+Items>Esprit Forte|5ad|u8|0..99
+Items>Balla Forte|5ae|u8|0..99
+Items>Alca Forte|5af|u8|0..99
+Items>Stre Maggiore|5b0|u8|0..99
+Items>Nocer Maggiore|5b1|u8|0..99
+Items>Scild Maggiore|5b2|u8|0..99
+Items>Alca Maggiore|5b3|u8|0..99
+Items>Balla Maggiore|5b4|u8|0..99
+Items>Marcato|5b5|u8|0..99
+Items>Strecido|5b6|u8|0..99
+Items>Nocercido|5b7|u8|0..99
+Items>Ballacido|5b8|u8|0..99
+Items>Lebhaft|5b9|u8|0..99
+Items>Scildecido|5ba|u8|0..99
+Items>Parlanto|5bb|u8|0..99
+Items>Largamente|5bc|u8|0..99
+Items>Lunatito|5bd|u8|0..99
+Items>Grandioz|5be|u8|0..99
+Items>Tutti|5bf|u8|0..99
+Items>Carmine Chamber|5c0|u8|0..99
+Items>Cobalt Chamber|5c1|u8|0..99
+Items>Grass Chamber|5c2|u8|0..99
+Items>Sunlight Chamber|5c3|u8|0..99
+Items>Shell|5c4|u8|0..99
+Items>Coral|5c5|u8|0..99
+Items>Bearskin|5c6|u8|0..99
+Items>Giant Shell|5c7|u8|0..99
+Items>Charcoal|5c8|u8|0..99
+Items>Gel Base|5c9|u8|0..99
+Items>Phantom Fish|5ca|u8|0..99
+Items>Meltwater|5cb|u8|0..99
+Items>Holy Water|5cc|u8|0..99
+Items>Giant Fish Bone|5cd|u8|0..99
+Items>Ramie|5ce|u8|0..99
+Items>Clothing Material|5cf|u8|0..99
+Items>Silk Thread|5d0|u8|0..99
+Items>Red Pigment|5d1|u8|0..99
+Items>Yellow Pigment|5d2|u8|0..99
+Items>Blue Pigment|5d3|u8|0..99
+Items>Weeds|5d4|u8|0..99
+Items>Cotton|5d5|u8|0..99
+Items>Compost|5d6|u8|0..99
+Items>Tataroo Grass|5d7|u8|0..99
+Items>Glowing Moss|5d8|u8|0..99
+Items>Roneal Mushroom|5d9|u8|0..99
+Items>Chokmah Bark|5da|u8|0..99
+Items>Winter Tomato|5db|u8|0..99
+Items>Plant Worm|5dc|u8|0..99
+Items>Chesedonian Cactus|5dd|u8|0..99
+Items>Sacred Tree|5de|u8|0..99
+Items>Phantom Vegetable|5df|u8|0..99
+Items>Linkite Nut|5e0|u8|0..99
+Items>Iron Sand|5e1|u8|0..99
+Items>Gold Dust|5e2|u8|0..99
+Items>Rock|5e3|u8|0..99
+Items>Iron Ore|5e4|u8|0..99
+Items>Copper Ore|5e5|u8|0..99
+Items>Silver Ore|5e6|u8|0..99
+Items>Gold Ore|5e7|u8|0..99
+Items>Meggioran Fish|5e8|u8|0..99
+Items>Scorpion Stinger|5e9|u8|0..99
+Items>Insect Wing|5ea|u8|0..99
+Items>Firewood Bug|5eb|u8|0..99
+Items>Penguin Quill|5ec|u8|0..99
+Items>Basilisk Scale|5ed|u8|0..99
+Items>Dragon Fang|5ee|u8|0..99
+Items>Pearl|5ef|u8|0..99
+Items>Black Pearl|5f0|u8|0..99
+Items>Meadow Crystal|5f1|u8|0..99
+Items>Highland Ruby|5f2|u8|0..99
+Items>Ice Diamond|5f3|u8|0..99
+Items>Aqua Sapphire|5f4|u8|0..99
+Items>Forest Emerald|5f5|u8|0..99
+Items>Lizard Fossil|5f6|u8|0..99
+Items>Fonstone Fragment|5f7|u8|0..99
+Items>Meteorite Fragment|5f8|u8|0..99
+Items>Naevimetal|5f9|u8|0..99
+Items>Mana Fragment|5fa|u8|0..99
+Items>Libavius Ore|5fb|u8|0..99
+Items>Arm of Fire|5fc|u8|0..99
+Items>Song of Water|5fd|u8|0..99
+Items>Feather of Wind|5fe|u8|0..99
+Items>Tail of Earth|5ff|u8|0..99
+Items>Eye of Thunder|600|u8|0..99
+Items>Tear of Ice|601|u8|0..99
+Items>Wing of Light|602|u8|0..99
+Items>Claw of Shadow|603|u8|0..99
+Items>Cutlass|604|u8|0..99
+Items>Long Sword|605|u8|0..99
+Items>Rapier|606|u8|0..99
+Items>Broad Sword|607|u8|0..99
+Items>Scimitar|608|u8|0..99
+Items>Steel Sword|609|u8|0..99
+Items>Nimble Rapier|60a|u8|0..99
+Items>Great Sword|60b|u8|0..99
+Items>Falx|60c|u8|0..99
+Items>Silver Sword|60d|u8|0..99
+Items>Wasier Rapier|60e|u8|0..99
+Items>Bastard Sword|60f|u8|0..99
+Items>Talwar|610|u8|0..99
+Items>Knight Fencer|611|u8|0..99
+Items>Epee|612|u8|0..99
+Items>Killer Sword|613|u8|0..99
+Items>Katana|614|u8|0..99
+Items>Mythril Sword|615|u8|0..99
+Items>Imperial Guard|616|u8|0..99
+Items>Mighty Saber|617|u8|0..99
+Items>Hauteclere|618|u8|0..99
+Items>Schwarzloewe|619|u8|0..99
+Items>Holy Judgment|61a|u8|0..99
+Items>Dragon Killer|61b|u8|0..99
+Items>Shakunage|61c|u8|0..99
+Items>Soul Crush|61d|u8|0..99
+Items>Full Metal Edge|61e|u8|0..99
+Items>Celcius Calibur|61f|u8|0..99
+Items>Maestro Sword|620|u8|0..99
+Items>Flamberge|621|u8|0..99
+Items>Vorpal Sword|622|u8|0..99
+Items>Last Fencer|623|u8|0..99
+Items>Swordian Dymlos|624|u8|0..99
+Items>Ultimatus|625|u8|0..99
+Items>Table Knife|626|u8|0..99
+Items>Wooden Sword|627|u8|0..99
+Items>Fonic Sword|628|u8|0..99
+Items>Fonic Blade|629|u8|0..99
+Items>Nebilim|62a|u8|0..99
+Items>Lost Celesti|62b|u8|0..99
+Items>Blade|62c|u8|0..99
+Items>Key of Lorelei|62d|u8|0..99
+Items>Jewel of Gardios|62e|u8|0..99
+Items>Wand|62f|u8|0..99
+Items>Rod|630|u8|0..99
+Items>Mace|631|u8|0..99
+Items>Magic Wand|632|u8|0..99
+Items>Cane|633|u8|0..99
+Items>Gothic Mace|634|u8|0..99
+Items>Ruby Wand|635|u8|0..99
+Items>Silver Rod|636|u8|0..99
+Items>Sword Mace|637|u8|0..99
+Items>Knight Mace|638|u8|0..99
+Items>Mystic Rod|639|u8|0..99
+Items>Killer Mace|63a|u8|0..99
+Items>Arc Wand|63b|u8|0..99
+Items>Mythril Rod|63c|u8|0..99
+Items>Arc Scepter|63d|u8|0..99
+Items>Schwarzvogel|63e|u8|0..99
+Items>Kreuzzeichen|63f|u8|0..99
+Items>Holy Cross|640|u8|0..99
+Items>Lollipop|641|u8|0..99
+Items>Shakujo|642|u8|0..99
+Items>Wizard Cane|643|u8|0..99
+Items>Grand Cross|644|u8|0..99
+Items>Genius Wand|645|u8|0..99
+Items>Star Rod|646|u8|0..99
+Items>Hanuman's Staff|647|u8|0..99
+Items>Blue Crystal Rod|648|u8|0..99
+Items>Spoon|649|u8|0..99
+Items>Broom|64a|u8|0..99
+Items>Fonic Rod|64b|u8|0..99
+Items>Fonic Mace|64c|u8|0..99
+Items>Heart of Chaos|64d|u8|0..99
+Items>Unicorn Horn|64e|u8|0..99
+Items>Spear|64f|u8|0..99
+Items>Glaive|650|u8|0..99
+Items>Guisarme|651|u8|0..99
+Items>Corsesca|652|u8|0..99
+Items>Scythe|653|u8|0..99
+Items>Halberd|654|u8|0..99
+Items>Partisan|655|u8|0..99
+Items>Bardiche|656|u8|0..99
+Items>Heavy Halberd|657|u8|0..99
+Items>Trident|658|u8|0..99
+Items>Crescent|659|u8|0..99
+Items>Battle Axe|65a|u8|0..99
+Items>Mythril Lance|65b|u8|0..99
+Items>Papillon|65c|u8|0..99
+Items>War Hammer|65d|u8|0..99
+Items>Do Sanga|65e|u8|0..99
+Items>Penetrator|65f|u8|0..99
+Items>Bahamut's Tear|660|u8|0..99
+Items>Efreet|661|u8|0..99
+Items>Undine|662|u8|0..99
+Items>Sylph|663|u8|0..99
+Items>Gnome|664|u8|0..99
+Items>Deck Brush|665|u8|0..99
+Items>Dunamis|666|u8|0..99
+Items>Diabolic Fang|667|u8|0..99
+Items>Gae Bolg|668|u8|0..99
+Items>Longinus|669|u8|0..99
+Items>Gungnir|66a|u8|0..99
+Items>Fork|66b|u8|0..99
+Items>Pointer|66c|u8|0..99
+Items>Fonic Lance|66d|u8|0..99
+Items>Blood Pain|66e|u8|0..99
+Items>Bow|66f|u8|0..99
+Items>Custom Bow|670|u8|0..99
+Items>Self Bow|671|u8|0..99
+Items>Slash Arrow|672|u8|0..99
+Items>Composite Bow|673|u8|0..99
+Items>Rapid Bow|674|u8|0..99
+Items>Shincarrow|675|u8|0..99
+Items>Killer Bow|676|u8|0..99
+Items>Hamayumi|677|u8|0..99
+Items>Hunting Bow|678|u8|0..99
+Items>Battle Bow|679|u8|0..99
+Items>Merciless Bow|67a|u8|0..99
+Items>Clay Arrow|67b|u8|0..99
+Items>Cators Bow|67c|u8|0..99
+Items>Steel Bow|67d|u8|0..99
+Items>Full Metal Fang|67e|u8|0..99
+Items>Anclent Bow|67f|u8|0..99
+Items>Ether Slash|680|u8|0..99
+Items>Strike Eagle|681|u8|0..99
+Items>Great Bow|682|u8|0..99
+Items>Yutis|683|u8|0..99
+Items>Soul Steal|684|u8|0..99
+Items>Celestial Star|685|u8|0..99
+Items>Elven Bow|686|u8|0..99
+Items>Shooting Star|687|u8|0..99
+Items>Angel Arrow|688|u8|0..99
+Items>Fonic Arrow|689|u8|0..99
+Items>Holy Quelquatl|68a|u8|0..99
+Items>Wonder Doll|68b|u8|0..99
+Items>Heihachi|68c|u8|0..99
+Items>Artificial Life Form|68d|u8|0..99
+Items>Warrior Maiden|68e|u8|0..99
+Items>Time Traveling Hero|68f|u8|0..99
+Items>Priestess|690|u8|0..99
+Items>Great Pirate|691|u8|0..99
+Items>Time Traveling Girl|692|u8|0..99
+Items>Empty Girl|693|u8|0..99
+Items>Rare Genius|694|u8|0..99
+Items>The Prince|695|u8|0..99
+Items>Ant Lion Man|696|u8|0..99
+Items>Haute Couture|697|u8|0..99
+Items>Leather Mail|698|u8|0..99
+Items>Iron Mail|699|u8|0..99
+Items>Chain Mail|69a|u8|0..99
+Items>Splint Mail|69b|u8|0..99
+Items>Breastplate|69c|u8|0..99
+Items>Silver Mail|69d|u8|0..99
+Items>Silver Plate|69e|u8|0..99
+Items>Battlesuit|69f|u8|0..99
+Items>Light Plate|6a0|u8|0..99
+Items>Knight Armor|6a1|u8|0..99
+Items>Full Plate|6a2|u8|0..99
+Items>Mythril Mail|6a3|u8|0..99
+Items>Mythril Plate|6a4|u8|0..99
+Items>Rare Mail|6a5|u8|0..99
+Items>Rare Plate|6a6|u8|0..99
+Items>Brigandine|6a7|u8|0..99
+Items>Fonic Mail|6a8|u8|0..99
+Items>Golden Armor|6a9|u8|0..99
+Items>Reflex|6aa|u8|0..99
+Items>Mumbane|6ab|u8|0..99
+Items>Leather Guard|6ac|u8|0..99
+Items>Iron Guard|6ad|u8|0..99
+Items>Chain Guard|6ae|u8|0..99
+Items>Scale Guard|6af|u8|0..99
+Items>Breast Guard|6b0|u8|0..99
+Items>Silver Guard|6b1|u8|0..99
+Items>Half Guard|6b2|u8|0..99
+Items>Battle Guard|6b3|u8|0..99
+Items>Light Guard|6b4|u8|0..99
+Items>Knight Guard|6b5|u8|0..99
+Items>Royal Guard|6b6|u8|0..99
+Items>Mythril Guard|6b7|u8|0..99
+Items>Mighty Guard|6b8|u8|0..99
+Items>Rare Guard|6b9|u8|0..99
+Items>Rare Protector|6ba|u8|0..99
+Items>Princess Guard|6bb|u8|0..99
+Items>Fonic Guard|6bc|u8|0..99
+Items>Lunar Guard|6bd|u8|0..99
+Items>Solar Guard|6be|u8|0..99
+Items>Prism Protector|6bf|u8|0..99
+Items>Cloak|6c0|u8|0..99
+Items>White Cloak|6c1|u8|0..99
+Items>Silk Cloak|6c2|u8|0..99
+Items>Feather Cloak|6c3|u8|0..99
+Items>Magic Cloak|6c4|u8|0..99
+Items>Silver Cloak|6c5|u8|0..99
+Items>Mystic Cloak|6c6|u8|0..99
+Items>Mage Cloak|6c7|u8|0..99
+Items>Mirage Cloak|6c8|u8|0..99
+Items>Knight Cloak|6c9|u8|0..99
+Items>Druid Cloak|6ca|u8|0..99
+Items>Mythril Cloak|6cb|u8|0..99
+Items>Elder Cloak|6cc|u8|0..99
+Items>Reflection Cloak|6cd|u8|0..99
+Items>Fonic Cloak|6ce|u8|0..99
+Items>Queen Cloak|6cf|u8|0..99
+Items>Robe|6d0|u8|0..99
+Items>White Robe|6d1|u8|0..99
+Items>Silk Robe|6d2|u8|0..99
+Items>Feather Robe|6d3|u8|0..99
+Items>Carnelian Robe|6d4|u8|0..99
+Items>Silver Robe|6d5|u8|0..99
+Items>Misty Robe|6d6|u8|0..99
+Items>Cerulean Robe|6d7|u8|0..99
+Items>Mirage Robe|6d8|u8|0..99
+Items>Knight Robe|6d9|u8|0..99
+Items>Amber Robe|6da|u8|0..99
+Items>Mythril Robe|6db|u8|0..99
+Items>Elder Robe|6dc|u8|0..99
+Items>Viridian Robe|6dd|u8|0..99
+Items>Fonic Robe|6de|u8|0..99
+Items>Maestro Robe|6df|u8|0..99
+Items>Bracelet|6e0|u8|0..99
+Items>Bronze Bracelet|6e1|u8|0..99
+Items>Iron Bracelet|6e2|u8|0..99
+Items>Lapis Bracelet|6e3|u8|0..99
+Items>Steel Bracelet|6e4|u8|0..99
+Items>Silver Bracelet|6e5|u8|0..99
+Items>Gold Bracelet|6e6|u8|0..99
+Items>Platinum Bracelet|6e7|u8|0..99
+Items>Diamond Bracelet|6e8|u8|0..99
+Items>Knight Bracelet|6e9|u8|0..99
+Items>Mythril Bracelet|6ea|u8|0..99
+Items>Rare Bracelet|6eb|u8|0..99
+Items>Angel Bracelet|6ec|u8|0..99
+Items>Draupnir|6ed|u8|0..99
+Items>Fonic Bracelet|6ee|u8|0..99
+Items>Kaiser Bracelet|6ef|u8|0..99
+Items>Gloves|6f0|u8|0..99
+Items>White Gloves|6f1|u8|0..99
+Items>Silk Gloves|6f2|u8|0..99
+Items>Feather Gloves|6f3|u8|0..99
+Items>Archery Gloves|6f4|u8|0..99
+Items>Silver Gloves|6f5|u8|0..99
+Items>Mystic Gloves|6f6|u8|0..99
+Items>Iron Gauntlets|6f7|u8|0..99
+Items>Mirage Gloves|6f8|u8|0..99
+Items>Knight Gloves|6f9|u8|0..99
+Items>Snow Mittens|6fa|u8|0..99
+Items>Mythril Gauntlets|6fb|u8|0..99
+Items>Elder Gloves|6fc|u8|0..99
+Items>Queen Gloves|6fd|u8|0..99
+Items>Fonic Gloves|6fe|u8|0..99
+Items>Kitchen Mittens|6ff|u8|0..99
+Items>Leather Helm|700|u8|0..99
+Items>Iron Helm|701|u8|0..99
+Items>Armet Helm|702|u8|0..99
+Items>Steel Helm|703|u8|0..99
+Items>Silver Helm|704|u8|0..99
+Items>Cross Helm|705|u8|0..99
+Items>Knight Helm|706|u8|0..99
+Items>Duel Helm|707|u8|0..99
+Items>Mythril Helm|708|u8|0..99
+Items>Rare Helm|709|u8|0..99
+Items>Fonic Helm|70a|u8|0..99
+Items>Golden Helm|70b|u8|0..99
+Items>Alice Band|70c|u8|0..99
+Items>Bronze Circlet|70d|u8|0..99
+Items>Iron Circlet|70e|u8|0..99
+Items>Steel Circlet|70f|u8|0..99
+Items>Silver Circlet|710|u8|0..99
+Items>Gold Circlet|711|u8|0..99
+Items>Platinum Circlet|712|u8|0..99
+Items>Knight Circlet|713|u8|0..99
+Items>Mythril Circlet|714|u8|0..99
+Items>Rare Circlet|715|u8|0..99
+Items>Fonic Crest|716|u8|0..99
+Items>Elemental Circlet|717|u8|0..99
+Items>Beret|718|u8|0..99
+Items>Straw Hat|719|u8|0..99
+Items>Pointed Hat|71a|u8|0..99
+Items>Green Beret|71b|u8|0..99
+Items>Silver Hat|71c|u8|0..99
+Items>Hunting Cap|71d|u8|0..99
+Items>Knight Hat|71e|u8|0..99
+Items>Silk Hat|71f|u8|0..99
+Items>Cowboy Hat|720|u8|0..99
+Items>Wizard Hat|721|u8|0..99
+Items>Fonic Hat|722|u8|0..99
+Items>Aifread's Hat|723|u8|0..99
+Items>Ribbon|724|u8|0..99
+Items>Orange Ribbon|725|u8|0..99
+Items>Yellow Ribbon|726|u8|0..99
+Items>Green Ribbon|727|u8|0..99
+Items>Blue Ribbon|728|u8|0..99
+Items>Purple Ribbon|729|u8|0..99
+Items>Pretty Ribbon|72a|u8|0..99
+Items>Tartan Ribbon|72b|u8|0..99
+Items>Striped Ribbon|72c|u8|0..99
+Items>Ancient Ribbon|72d|u8|0..99
+Items>Magical Ribbon|72e|u8|0..99
+Items>Elemental Ribbon|72f|u8|0..99
+Items>Poison Ward|730|u8|0..99
+Items>Poison Charm|731|u8|0..99
+Items>Paralysis Ward|732|u8|0..99
+Items>Paralysis Charm|733|u8|0..99
+Items>Stone Ward|734|u8|0..99
+Items>Stone Charm|735|u8|0..99
+Items>Drain Ward|736|u8|0..99
+Items>Drain Charm|737|u8|0..99
+Items>Amulet|738|u8|0..99
+Items>Laurel|739|u8|0..99
+Items>Heal Bracelet|73a|u8|0..99
+Items>Spirit Bangle|73b|u8|0..99
+Items>Stun Bracelet|73c|u8|0..99
+Items>Stun Talisman|73d|u8|0..99
+Items>Tear's Pendant|73e|u8|0..99
+Items>World Charm|73f|u8|0..99
+Items>Sapphire Ring|740|u8|0..99
+Items>Emerald Ring|741|u8|0..99
+Items>Faerie Ring|742|u8|0..99
+Items>Attack Ring|743|u8|0..99
+Items>Defense Ring|744|u8|0..99
+Items>Holy Ring|745|u8|0..99
+Items>Spirit Ring|746|u8|0..99
+Items>Protect Ring|747|u8|0..99
+Items>Force Ring|748|u8|0..99
+Items>Resist Ring|749|u8|0..99
+Items>Reflect Ring|74a|u8|0..99
+Items>Effecti Ring|74b|u8|0..99
+Items>Fonic Mark|74c|u8|0..99
+Items>Fonic Symbol|74d|u8|0..99
+Items>Holy Symbol|74e|u8|0..99
+Items>Spirit Symbol|74f|u8|0..99
+Items>Mystic Mark|750|u8|0..99
+Items>Mystic Symbol|751|u8|0..99
+Items>Strange Mark|752|u8|0..99
+Items>Wonder Symbol|753|u8|0..99
+Items>Dark Seal|754|u8|0..99
+Items>Demon's Seal|755|u8|0..99
+Items>Krona Symbol|756|u8|0..99
+Items>Knight Symbol|757|u8|0..99
+Items>Maestro Stone|758|u8|0..99
+Items>Jewel of Lorelei|759|u8|0..99
+Items>Cape|75a|u8|0..99
+Items>Leather Cape|75b|u8|0..99
+Items>Thief's Cape|75c|u8|0..99
+Items>Elven Cape|75d|u8|0..99
+Items>Flare Cape|75e|u8|0..99
+Items>Aqua Cape|75f|u8|0..99
+Items>Wind Cape|760|u8|0..99
+Items>Earth Cape|761|u8|0..99
+Items>Leather Boots|762|u8|0..99
+Items>Fine Boots|763|u8|0..99
+Items>Iron Boots|764|u8|0..99
+Items>Heavy Boots|765|u8|0..99
+Items>Silver Boots|766|u8|0..99
+Items>Mythril Boots|767|u8|0..99
+Items>Rare Boots|768|u8|0..99
+Items>Persian Boots|769|u8|0..99
+Items>Garnet|76a|u8|0..99
+Items>Aquamarine|76b|u8|0..99
+Items>Opal|76c|u8|0..99
+Items>Ruby|76d|u8|0..99
+Items>Black Onyx|76e|u8|0..99
+Items>Moonstone|76f|u8|0..99
+Items>Magic Mist|770|u8|0..99
+Items>Alexandrite|771|u8|0..99
+Items>Sephira|772|u8|0..99
+Items>Blue Sephira|773|u8|0..99
+Items>Dice|774|u8|0..99
+Items>Blue Dice|775|u8|0..99
+Items>Rebirth Doll|776|u8|0..99
+Items>World Map|77a|u8|0..99
+Items>Collector's Book|77b|u8|0..99
+Items>Character Disc|77d|u8|0..99
+Items>Sorcerer's Ring|77e|u8|0..99
+Items>Moon Selector|780|u8|0..99
+Items>Technical Ring|781|u8|0..99
+Items>Winged Boots|782|u8|0..99
+Items>Magical Pouch|783|u8|0..99
+Items>S Flag|784|u8|0..99
+Items>All-Purpose Knife|785|u8|0..99
+Items>Incomplete Key of Lorelei|786|u8|0..99
+Items>Passport|787|u8|0..99
+Items>Fonic Disc|788|u8|0..99
+Items>Principles of Fonology|789|u8|0..99
+Items>Permit|78a|u8|0..99
+Items>Launcher|78b|u8|0..99
+Items>Hover Drive|78c|u8|0..99
+Items>Genesis of the World|78d|u8|0..99
+Items>Dark Wings Badge|78e|u8|0..99
+Items>Frequency Counter|78f|u8|0..99
+Items>Flightstone|790|u8|0..99
+Items>A Letter from Friends|791|u8|0..99
+Items>Ion's Fonstone|792|u8|0..99
+Items>Locket|793|u8|0..99
+Items>Drive Chamber|794|u8|0..99
+Items>Greater Flightstone|795|u8|0..99
+Items>Refined Flightstone|796|u8|0..99
+Items>Mors Draconis|797|u8|0..99
+Items>Gourmet Apple|798|u8|0..99
+Items>Rose's Charm|799|u8|0..99
+Items>Bronze Medal|79a|u8|0..99
+Items>Gold Medal|79b|u8|0..99
+Items>Bronze Trophy|79c|u8|0..99
+Items>Gold Trophy|79d|u8|0..99
+Items>Sorcerer's Ring - A|79e|u8|0..99
+Items>Sorcerer's Ring - W|79f|u8|0..99
+Items>Sorcerer's Ring - F2|7a0|u8|0..99
+Items>Key of Darkness|7a1|u8|0..99
+Items>Robot's Generator|7a2|u8|0..99
+Items>Rem Capacitor|7a3|u8|0..99
+Items>Light Fonstone|7a4|u8|0..99
+Items>King's Portrait|7a5|u8|0..99
+Items>Spa Membership|7a6|u8|0..99
+Items>Shadow Fonstone|7a7|u8|0..99
+Items>Prelude|7a8|u8|0..99
+Items>Purity|7a9|u8|0..99
+Items>Requiem|7aa|u8|0..99
+Items>Noble Thief|7ab|u8|0..99
+Items>Silver and White|7ac|u8|0..99
+Items>Comedy|7ad|u8|0..99
+Items>Finale|7ae|u8|0..99
+Items>Secret Box|7b0|u8|0..99
+Items>Fanzine|7b1|u8|0..99
+Items>Cecille's Sword|7b2|u8|0..99
+Items>Frings' Letter|7b3|u8|0..99
+Items>Memento Ring|7b4|u8|0..99
+Items>Rugnican Death Cap|7b5|u8|0..99
+Items>Ancient Scroll|7b6|u8|0..99
+Items>Hod Citizen Registry|7b8|u8|0..99
+Items>Arcana Albertis|7b9|u8|0..99
+Items>Holy Seal|7ba|u8|0..99
+Items>Dark Seal (2)|7bb|u8|0..99
+Items>Gald Detector|7bc|u8|0..99

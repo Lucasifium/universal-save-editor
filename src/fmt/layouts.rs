@@ -29,6 +29,9 @@ use super::mpk;
 use super::sums::bytes_sum;
 use crate::tree::TreeDoc;
 
+/// The named values a file's `@` lines give, by list.
+pub(super) type Lists<'a> = HashMap<&'a str, Vec<(String, u64)>>;
+
 pub struct Layout {
     pub kind: &'static str,
     pub(super) text: &'static str,
@@ -69,7 +72,7 @@ impl Layout {
             b.inside(file, put);
         }
         b.big_endian = big_endian;
-        let mut lists: HashMap<&str, Vec<(String, u64)>> = HashMap::new();
+        let mut lists: Lists = HashMap::new();
         let mut group: Option<(&str, usize, usize)> = None;
         let mut in_use: Vec<usize> = vec![];
         let mut any_group = false;
@@ -177,11 +180,11 @@ fn spot(base: isize, at: usize) -> Result<usize, String> {
     base.checked_add_unsigned(at).and_then(|x| usize::try_from(x).ok()).ok_or_else(|| "bad layout offset".to_string())
 }
 
-fn hex(s: Option<&str>) -> Option<usize> {
+pub(super) fn hex(s: Option<&str>) -> Option<usize> {
     usize::from_str_radix(s?, 16).ok()
 }
 
-fn value(b: &mut Builder, slot: Option<&str>, path: &str, at: usize, ty: &str, limits: &str, lists: &HashMap<&str, Vec<(String, u64)>>) -> Result<(), String> {
+pub(super) fn value(b: &mut Builder, slot: Option<&str>, path: &str, at: usize, ty: &str, limits: &str, lists: &Lists) -> Result<(), String> {
     let mut p: Vec<&str> = slot.iter().flat_map(|s| s.split('>')).collect();
     p.extend(path.split('>'));
     let bad = || format!("bad layout type: {path} {ty} {limits}");
