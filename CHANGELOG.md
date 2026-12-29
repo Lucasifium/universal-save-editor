@@ -13,6 +13,10 @@
 - LEGO Brawls: a screen for player level and stats.
 - RUINER: a screen for kills, deaths, combos and play time.
 - Sinner: Sacrifice for Redemption: a screen for souls and times finished.
+- New game: Between the Stars (credits).
+- New game: Sheltered (supplies and family stats).
+- New game: Spider-Man 2 (2004) (health and hero points).
+- New game: The Darkest Tales (experience, skills and unlocks).
 - New screen: King's Quest III: To Heir Is Human (score and everything Gwydion carries).
 - New screen: The Black Cauldron (score and everything Taran carries).
 - New screen: Bloodhound (health, armor, demon energy and ammo).

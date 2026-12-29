@@ -73210,6 +73210,78 @@ Game screen: money, crystals and skill levels
 data (in your profile folder)
 = data (nella cartella del profilo)
 
+SaveFile.es3. The credits held in each of the game's stored saves. Close the game first.
+= SaveFile.es3. I crediti di ogni salvataggio del gioco. Chiudi prima il gioco.
+
+Save 8
+= Salvataggio 8
+
+Save 9
+= Salvataggio 9
+
+Save 10
+= Salvataggio 10
+
+Chapter 6
+= Capitolo 6
+
+Chapter 7
+= Capitolo 7
+
+Chapter 8
+= Capitolo 8
+
+Chapter 9
+= Capitolo 9
+
+Chapter 10
+= Capitolo 10
+
+Chapter 11
+= Capitolo 11
+
+savedata_01.dat and the other save slots. Food, water, oxygen and each family member's health and stats. Close the game first.
+= savedata_01.dat e gli altri slot. Cibo, acqua, ossigeno, salute e statistiche di ogni familiare. Chiudi prima il gioco.
+
+Desperate meat
+= Carne di emergenza
+
+Spider-Man
+= Spider-Man
+
+The game0.ini style save files of the 2004 PC game. Health, hero points for each chapter and collection points. Close the game first.
+= I salvataggi come game0.ini del gioco per PC del 2004. Salute, punti eroe di ogni capitolo e punti collezione. Chiudi prima il gioco.
+
+Collection points
+= Punti collezione
+
+GAMESTATE save files. Level, experience, skill points, the skill trees, and which weapons and skins are unlocked. Close the game first.
+= File di salvataggio GAMESTATE. Livello, esperienza, punti abilità, alberi delle abilità e le armi e i costumi sbloccati. Chiudi prima il gioco.
+
+Light attacks
+= Attacchi leggeri
+
+Heavy attacks
+= Attacchi pesanti
+
+Standard weapons
+= Armi standard
+
+Skins
+= Costumi
+
+Game screen: the credits in each stored save
+= Schermata di gioco: i crediti di ogni salvataggio
+
+Game screen: food, water, oxygen and each family member's health and stats
+= Schermata di gioco: cibo, acqua, ossigeno, salute e statistiche di ogni familiare
+
+Game screen: health, collection points and the hero points of each chapter
+= Schermata di gioco: salute, punti collezione e punti eroe di ogni capitolo
+
+Game screen: level, experience, skill points, skill trees, weapons and skins
+= Schermata di gioco: livello, esperienza, punti abilità, alberi delle abilità, armi e costumi
+
 <Steam id>.sav from %LOCALAPPDATA%\\Hatred\\Saved\\SaveGames. The survival score and perks. Close the game first.
 = <Steam id>.sav in %LOCALAPPDATA%\Hatred\Saved\SaveGames. Il punteggio di sopravvivenza e i vantaggi. Chiudi prima il gioco.
 

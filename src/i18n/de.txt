@@ -73208,6 +73208,78 @@ Game screen: money, crystals and skill levels
 data (in your profile folder)
 = data (im Profilordner)
 
+SaveFile.es3. The credits held in each of the game's stored saves. Close the game first.
+= SaveFile.es3. Die Credits in jedem Spielstand des Spiels. Schließe zuerst das Spiel.
+
+Save 8
+= Spielstand 8
+
+Save 9
+= Spielstand 9
+
+Save 10
+= Spielstand 10
+
+Chapter 6
+= Kapitel 6
+
+Chapter 7
+= Kapitel 7
+
+Chapter 8
+= Kapitel 8
+
+Chapter 9
+= Kapitel 9
+
+Chapter 10
+= Kapitel 10
+
+Chapter 11
+= Kapitel 11
+
+savedata_01.dat and the other save slots. Food, water, oxygen and each family member's health and stats. Close the game first.
+= savedata_01.dat und die anderen Speicherplätze. Essen, Wasser, Sauerstoff sowie Gesundheit und Werte jedes Familienmitglieds. Schließe zuerst das Spiel.
+
+Desperate meat
+= Notfallfleisch
+
+Spider-Man
+= Spider-Man
+
+The game0.ini style save files of the 2004 PC game. Health, hero points for each chapter and collection points. Close the game first.
+= Spielstände wie game0.ini aus dem PC-Spiel von 2004. Gesundheit, Heldenpunkte jedes Kapitels und Sammelpunkte. Schließe zuerst das Spiel.
+
+Collection points
+= Sammelpunkte
+
+GAMESTATE save files. Level, experience, skill points, the skill trees, and which weapons and skins are unlocked. Close the game first.
+= GAMESTATE-Speicherdateien. Stufe, Erfahrung, Fertigkeitspunkte, Fertigkeitsbäume sowie freigeschaltete Waffen und Skins. Schließe zuerst das Spiel.
+
+Light attacks
+= Leichte Angriffe
+
+Heavy attacks
+= Schwere Angriffe
+
+Standard weapons
+= Standardwaffen
+
+Skins
+= Skins
+
+Game screen: the credits in each stored save
+= Spielansicht: die Credits in jedem Spielstand
+
+Game screen: food, water, oxygen and each family member's health and stats
+= Spielansicht: Essen, Wasser, Sauerstoff sowie Gesundheit und Werte jedes Familienmitglieds
+
+Game screen: health, collection points and the hero points of each chapter
+= Spielansicht: Gesundheit, Sammelpunkte und die Heldenpunkte jedes Kapitels
+
+Game screen: level, experience, skill points, skill trees, weapons and skins
+= Spielansicht: Stufe, Erfahrung, Fertigkeitspunkte, Fertigkeitsbäume, Waffen und Skins
+
 <Steam id>.sav from %LOCALAPPDATA%\\Hatred\\Saved\\SaveGames. The survival score and perks. Close the game first.
 = <Steam id>.sav aus %LOCALAPPDATA%\Hatred\Saved\SaveGames. Punkte im Überlebensmodus und Perks. Schließe zuerst das Spiel.
 
