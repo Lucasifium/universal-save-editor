@@ -70382,3 +70382,45 @@ Game screen: amber and leaflets
 
 The switchini.txt file of the game. Amber and leaflets. Close the game first.
 = Plik switchini.txt gry. Bursztyny i listki. Najpierw zamknij grę.
+
+Soul fragments
+= Odłamki dusz
+
+Difficulty points
+= Punkty trudności
+
+Snacks
+= Przekąski
+
+Ammo in magazine
+= Amunicja w magazynku
+
+Nanite cores
+= Rdzenie nanitów
+
+Rare earth
+= Metale ziem rzadkich
+
+Accelerant
+= Przyspieszacz
+
+Unrefined explosive
+= Nierafinowany materiał wybuchowy
+
+Phoenix drivers
+= Sterowniki Feniksa
+
+Healing items
+= Przedmioty leczące
+
+Kimetsu Points
+= Punkty Kimetsu
+
+Amber
+= Bursztyny
+
+Leaflets
+= Listki
+
+switchini.txt (title id 0100B4D012490000)
+= switchini.txt (ID tytułu 0100B4D012490000)

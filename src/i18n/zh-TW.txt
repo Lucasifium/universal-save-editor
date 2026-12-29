@@ -70376,3 +70376,45 @@ Game screen: amber and leaflets
 
 The switchini.txt file of the game. Amber and leaflets. Close the game first.
 = 遊戲的 switchini.txt 檔案。琥珀和葉片。請先關閉遊戲。
+
+Soul fragments
+= 靈魂碎片
+
+Difficulty points
+= 難度點數
+
+Snacks
+= 零食
+
+Ammo in magazine
+= 彈匣內彈藥
+
+Nanite cores
+= 奈米核心
+
+Rare earth
+= 稀土
+
+Accelerant
+= 助燃劑
+
+Unrefined explosive
+= 未精煉炸藥
+
+Phoenix drivers
+= 鳳凰驅動器
+
+Healing items
+= 治療道具
+
+Kimetsu Points
+= 鬼滅點數
+
+Amber
+= 琥珀
+
+Leaflets
+= 葉片
+
+switchini.txt (title id 0100B4D012490000)
+= switchini.txt（遊戲 ID 0100B4D012490000）

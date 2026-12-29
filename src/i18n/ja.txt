@@ -70380,3 +70380,45 @@ Game screen: amber and leaflets
 
 The switchini.txt file of the game. Amber and leaflets. Close the game first.
 = ゲームの switchini.txt ファイル。アンバーとリーフレット。先にゲームを終了してください。
+
+Soul fragments
+= ソウルの欠片
+
+Difficulty points
+= 難易度ポイント
+
+Snacks
+= スナック
+
+Ammo in magazine
+= マガジン内の弾薬
+
+Nanite cores
+= ナナイトコア
+
+Rare earth
+= レアアース
+
+Accelerant
+= 促進剤
+
+Unrefined explosive
+= 未精製爆薬
+
+Phoenix drivers
+= フェニックスドライバー
+
+Healing items
+= 回復アイテム
+
+Kimetsu Points
+= 鬼滅ポイント
+
+Amber
+= アンバー
+
+Leaflets
+= リーフレット
+
+switchini.txt (title id 0100B4D012490000)
+= switchini.txt（タイトルID 0100B4D012490000）

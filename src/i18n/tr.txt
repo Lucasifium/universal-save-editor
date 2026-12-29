@@ -70379,3 +70379,45 @@ Game screen: amber and leaflets
 
 The switchini.txt file of the game. Amber and leaflets. Close the game first.
 = Oyunun switchini.txt dosyası. Kehribar ve yaprakçıklar. Önce oyunu kapatın.
+
+Soul fragments
+= Ruh parçaları
+
+Difficulty points
+= Zorluk puanları
+
+Snacks
+= Atıştırmalıklar
+
+Ammo in magazine
+= Şarjördeki mermi
+
+Nanite cores
+= Nanit çekirdekleri
+
+Rare earth
+= Nadir toprak
+
+Accelerant
+= Hızlandırıcı
+
+Unrefined explosive
+= Ham patlayıcı
+
+Phoenix drivers
+= Anka sürücüleri
+
+Healing items
+= İyileştirme eşyaları
+
+Kimetsu Points
+= Kimetsu puanları
+
+Amber
+= Kehribar
+
+Leaflets
+= Yaprakçıklar
+
+switchini.txt (title id 0100B4D012490000)
+= switchini.txt (başlık kimliği 0100B4D012490000)

@@ -70348,3 +70348,45 @@ Game screen: amber and leaflets
 
 The switchini.txt file of the game. Amber and leaflets. Close the game first.
 = 게임의 switchini.txt 파일. 호박석과 리플렛. 먼저 게임을 종료하세요.
+
+Soul fragments
+= 영혼 파편
+
+Difficulty points
+= 난이도 포인트
+
+Snacks
+= 간식
+
+Ammo in magazine
+= 탄창의 탄약
+
+Nanite cores
+= 나나이트 코어
+
+Rare earth
+= 희토류
+
+Accelerant
+= 촉진제
+
+Unrefined explosive
+= 미정제 폭약
+
+Phoenix drivers
+= 피닉스 드라이버
+
+Healing items
+= 회복 아이템
+
+Kimetsu Points
+= 귀멸 포인트
+
+Amber
+= 호박석
+
+Leaflets
+= 리플렛
+
+switchini.txt (title id 0100B4D012490000)
+= switchini.txt (타이틀 ID 0100B4D012490000)

@@ -70256,127 +70256,169 @@ Game screen: soul fragments and difficulty points
 = Pantalla del juego: fragmentos de alma y puntos de dificultad
 
 The Profile1.sav file from the SaveGames folder. Soul fragments and difficulty points. Close the game first.
-= El archivo Profile1.sav de la carpeta SaveGames. Fragmentos de alma y puntos de dificultad. Cierra antes el juego.
+= El archivo Profile1.sav de la carpeta SaveGames. Fragmentos de alma y puntos de dificultad. Cierra primero el juego.
 
 Game screen: gold and experience
 = Pantalla del juego: oro y experiencia
 
 The 0.sav file from the SaveGames folder. Gold and experience. Close the game first.
-= El archivo 0.sav de la carpeta SaveGames. Oro y experiencia. Cierra antes el juego.
+= El archivo 0.sav de la carpeta SaveGames. Oro y experiencia. Cierra primero el juego.
 
 Game screen: every currency you own
 = Pantalla del juego: todas las monedas que tienes
 
 The SaveGame.sav file from the SaveGames folder. Every currency you own. Close the game first.
-= El archivo SaveGame.sav de la carpeta SaveGames. Todas las monedas que tienes. Cierra antes el juego.
+= El archivo SaveGame.sav de la carpeta SaveGames. Todas las monedas que tienes. Cierra primero el juego.
 
 Game screen: money and crystals
 = Pantalla del juego: dinero y cristales
 
 The GL-0.sav file from the SaveGames folder. Money and crystals. Close the game first.
-= El archivo GL-0.sav de la carpeta SaveGames. Dinero y cristales. Cierra antes el juego.
+= El archivo GL-0.sav de la carpeta SaveGames. Dinero y cristales. Cierra primero el juego.
 
 Game screen: gold coins, crystals and hero levels
 = Pantalla del juego: monedas de oro, cristales y niveles de los héroes
 
 The BTDataSaveGame.sav file from the SaveGames folder. Gold coins, crystals and hero levels. Close the game first.
-= El archivo BTDataSaveGame.sav de la carpeta SaveGames. Monedas de oro, cristales y niveles de los héroes. Cierra antes el juego.
+= El archivo BTDataSaveGame.sav de la carpeta SaveGames. Monedas de oro, cristales y niveles de los héroes. Cierra primero el juego.
 
 Game screen: credits for the armory
 = Pantalla del juego: créditos para la armería
 
 The Profile_v0_5_Release.sav file from the SaveGames folder. Credits for the armory. Close the game first.
-= El archivo Profile_v0_5_Release.sav de la carpeta SaveGames. Créditos para la armería. Cierra antes el juego.
+= El archivo Profile_v0_5_Release.sav de la carpeta SaveGames. Créditos para la armería. Cierra primero el juego.
 
 Game screen: gold and crystals
 = Pantalla del juego: oro y cristales
 
 The data.game file from the save folder. Gold and crystals. Close the game first.
-= El archivo data.game de la carpeta de guardado. Oro y cristales. Cierra antes el juego.
+= El archivo data.game de la carpeta de guardado. Oro y cristales. Cierra primero el juego.
 
 Game screen: the money of your casino
 = Pantalla del juego: el dinero de tu casino
 
 The L_Design_NewMainWorld.sav file from the SaveGames folder. The money of your casino. Close the game first.
-= El archivo L_Design_NewMainWorld.sav de la carpeta SaveGames. El dinero de tu casino. Cierra antes el juego.
+= El archivo L_Design_NewMainWorld.sav de la carpeta SaveGames. El dinero de tu casino. Cierra primero el juego.
 
 Game screen: the credits of each player
 = Pantalla del juego: los créditos de cada jugador
 
 The Slot_AutoSave.sav file from the SaveGames folder. The credits of each player. Close the game first.
-= El archivo Slot_AutoSave.sav de la carpeta SaveGames. Los créditos de cada jugador. Cierra antes el juego.
+= El archivo Slot_AutoSave.sav de la carpeta SaveGames. Los créditos de cada jugador. Cierra primero el juego.
 
 Game screen: your player level and its points
 = Pantalla del juego: tu nivel de jugador y sus puntos
 
 The GAME.sav file from the SaveGames folder. Your player level and its points. Close the game first.
-= El archivo GAME.sav de la carpeta SaveGames. Tu nivel de jugador y sus puntos. Cierra antes el juego.
+= El archivo GAME.sav de la carpeta SaveGames. Tu nivel de jugador y sus puntos. Cierra primero el juego.
 
 Game screen: the money of your store
 = Pantalla del juego: el dinero de la tienda
 
 The save_1.dat file from the save folder. The money of your store. Close the game first.
-= El archivo save_1.dat de la carpeta de guardado. El dinero de la tienda. Cierra antes el juego.
+= El archivo save_1.dat de la carpeta de guardado. El dinero de la tienda. Cierra primero el juego.
 
 Game screen: skill points of the first save slot
 = Pantalla del juego: los puntos de habilidad de la primera partida
 
 The SaveData.sav file from the SaveGames folder. Skill points of the first save slot. Close the game first.
-= El archivo SaveData.sav de la carpeta SaveGames. Los puntos de habilidad de la primera partida. Cierra antes el juego.
+= El archivo SaveData.sav de la carpeta SaveGames. Los puntos de habilidad de la primera partida. Cierra primero el juego.
 
 Game screen: the currency you spend between runs
 = Pantalla del juego: la moneda que gastas entre partidas
 
 The SAVE_….sav file from the SaveGames folder. The currency you spend between runs. Close the game first.
-= El archivo SAVE_….sav de la carpeta SaveGames. La moneda que gastas entre partidas. Cierra antes el juego.
+= El archivo SAVE_….sav de la carpeta SaveGames. La moneda que gastas entre partidas. Cierra primero el juego.
 
 Game screen: coins, snacks, grenades, health and ammo
 = Pantalla del juego: monedas, tentempiés, granadas, salud y munición
 
 The Slot1.Bundle.save file from the save folder. Coins, snacks, grenades, health and ammo. Close the game first.
-= El archivo Slot1.Bundle.save de la carpeta de guardado. Monedas, tentempiés, granadas, salud y munición. Cierra antes el juego.
+= El archivo Slot1.Bundle.save de la carpeta de guardado. Monedas, tentempiés, granadas, salud y munición. Cierra primero el juego.
 
 Game screen: health, armor, upgrade materials and ammo
 = Pantalla del juego: salud, armadura, materiales de mejora y munición
 
 The <name>.sav file from the save folder. Health, armor, upgrade materials and ammo. Close the game first.
-= El archivo <name>.sav de la carpeta de guardado. Salud, armadura, materiales de mejora y munición. Cierra antes el juego.
+= El archivo <name>.sav de la carpeta de guardado. Salud, armadura, materiales de mejora y munición. Cierra primero el juego.
 
 Game screen: your Hinterbucks
 = Pantalla del juego: tus Hinterbucks
 
 The Inventory.hb file from the save folder. Your Hinterbucks. Close the game first.
-= El archivo Inventory.hb de la carpeta de guardado. Tus Hinterbucks. Cierra antes el juego.
+= El archivo Inventory.hb de la carpeta de guardado. Tus Hinterbucks. Cierra primero el juego.
 
 Game screen: lives and score of each save slot
 = Pantalla del juego: vidas y puntuación de cada partida
 
 The save.sav file of the game. Lives and score of each save slot. Close the game first.
-= El archivo save.sav del juego. Vidas y puntuación de cada partida. Cierra antes el juego.
+= El archivo save.sav del juego. Vidas y puntuación de cada partida. Cierra primero el juego.
 
 Game screen: health, shields, healing items and score
 = Pantalla del juego: salud, escudos, objetos curativos y puntuación
 
 The Save.dat file of the game. Health, shields, healing items and score. Close the game first.
-= El archivo Save.dat del juego. Salud, escudos, objetos curativos y puntuación. Cierra antes el juego.
+= El archivo Save.dat del juego. Salud, escudos, objetos curativos y puntuación. Cierra primero el juego.
 
 Game screen: your T-Coins
 = Pantalla del juego: tus T-Coins
 
 The SaveData.txt file of the game. Your T-Coins. Close the game first.
-= El archivo SaveData.txt del juego. Tus T-Coins. Cierra antes el juego.
+= El archivo SaveData.txt del juego. Tus T-Coins. Cierra primero el juego.
 
 The save.ini file of the game. Your money. Close the game first.
-= El archivo save.ini del juego. Tu dinero. Cierra antes el juego.
+= El archivo save.ini del juego. Tu dinero. Cierra primero el juego.
 
 Game screen: your Kimetsu Points
 = Pantalla del juego: tus puntos Kimetsu
 
 The DefaultData file from the SaveGames folder. Your Kimetsu Points. Close the game first.
-= El archivo DefaultData de la carpeta SaveGames. Tus puntos Kimetsu. Cierra antes el juego.
+= El archivo DefaultData de la carpeta SaveGames. Tus puntos Kimetsu. Cierra primero el juego.
 
 Game screen: amber and leaflets
 = Pantalla del juego: ámbar y hojuelas
 
 The switchini.txt file of the game. Amber and leaflets. Close the game first.
-= El archivo switchini.txt del juego. Ámbar y hojuelas. Cierra antes el juego.
+= El archivo switchini.txt del juego. Ámbar y hojuelas. Cierra primero el juego.
+
+Soul fragments
+= Fragmentos de alma
+
+Difficulty points
+= Puntos de dificultad
+
+Snacks
+= Tentempiés
+
+Ammo in magazine
+= Munición en el cargador
+
+Nanite cores
+= Núcleos de nanitos
+
+Rare earth
+= Tierras raras
+
+Accelerant
+= Acelerante
+
+Unrefined explosive
+= Explosivo sin refinar
+
+Phoenix drivers
+= Drivers Fénix
+
+Healing items
+= Objetos curativos
+
+Kimetsu Points
+= Puntos Kimetsu
+
+Amber
+= Ámbar
+
+Leaflets
+= Hojuelas
+
+switchini.txt (title id 0100B4D012490000)
+= switchini.txt (ID de título 0100B4D012490000)

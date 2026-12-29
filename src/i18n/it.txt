@@ -70384,3 +70384,45 @@ Game screen: amber and leaflets
 
 The switchini.txt file of the game. Amber and leaflets. Close the game first.
 = Il file switchini.txt del gioco. Ambra e foglioline. Chiudi prima il gioco.
+
+Soul fragments
+= Frammenti d'anima
+
+Difficulty points
+= Punti difficoltà
+
+Snacks
+= Snack
+
+Ammo in magazine
+= Munizioni nel caricatore
+
+Nanite cores
+= Nuclei di naniti
+
+Rare earth
+= Terre rare
+
+Accelerant
+= Accelerante
+
+Unrefined explosive
+= Esplosivo grezzo
+
+Phoenix drivers
+= Driver Fenice
+
+Healing items
+= Oggetti curativi
+
+Kimetsu Points
+= Punti Kimetsu
+
+Amber
+= Ambra
+
+Leaflets
+= Foglioline
+
+switchini.txt (title id 0100B4D012490000)
+= switchini.txt (ID titolo 0100B4D012490000)

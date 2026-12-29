@@ -70378,3 +70378,45 @@ Game screen: amber and leaflets
 
 The switchini.txt file of the game. Amber and leaflets. Close the game first.
 = Файл switchini.txt из игры. Янтарь и листочки. Сначала закройте игру.
+
+Soul fragments
+= Осколки душ
+
+Difficulty points
+= Очки сложности
+
+Snacks
+= Закуски
+
+Ammo in magazine
+= Патроны в магазине
+
+Nanite cores
+= Ядра нанитов
+
+Rare earth
+= Редкоземельные металлы
+
+Accelerant
+= Ускоритель
+
+Unrefined explosive
+= Неочищенная взрывчатка
+
+Phoenix drivers
+= Драйверы «Феникс»
+
+Healing items
+= Лечебные предметы
+
+Kimetsu Points
+= Очки Кимэцу
+
+Amber
+= Янтарь
+
+Leaflets
+= Листочки
+
+switchini.txt (title id 0100B4D012490000)
+= switchini.txt (ID игры 0100B4D012490000)

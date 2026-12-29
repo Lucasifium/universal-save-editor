@@ -70382,3 +70382,45 @@ Game screen: amber and leaflets
 
 The switchini.txt file of the game. Amber and leaflets. Close the game first.
 = Die Datei switchini.txt des Spiels. Bernstein und Blättchen. Schließe zuerst das Spiel.
+
+Soul fragments
+= Seelenfragmente
+
+Difficulty points
+= Schwierigkeitspunkte
+
+Snacks
+= Snacks
+
+Ammo in magazine
+= Munition im Magazin
+
+Nanite cores
+= Nanitenkerne
+
+Rare earth
+= Seltene Erden
+
+Accelerant
+= Beschleuniger
+
+Unrefined explosive
+= Roher Sprengstoff
+
+Phoenix drivers
+= Phoenix-Treiber
+
+Healing items
+= Heilgegenstände
+
+Kimetsu Points
+= Kimetsu-Punkte
+
+Amber
+= Bernstein
+
+Leaflets
+= Blättchen
+
+switchini.txt (title id 0100B4D012490000)
+= switchini.txt (Titel-ID 0100B4D012490000)
