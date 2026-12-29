@@ -1,0 +1,14 @@
+name = "Murder on the Orient Express"
+tab = "Story"
+accent = [120, 50, 60]
+kind = "Murder on the Orient Express save"
+markers = ["/Entries"]
+subtitle = '''The state of the story under the names the game itself uses. Close the game first.'''
+tiles = [
+    ["Entries", "/Entries"],
+]
+
+[[tables]]
+title = "Story"
+path = "/Story"
+cols = [["Value", "/Value"]]

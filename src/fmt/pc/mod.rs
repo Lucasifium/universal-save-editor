@@ -3,8 +3,15 @@
 
 use super::Format;
 
+mod auryn_quest;
+mod awe_adventures;
+mod behind_the_frame;
+mod blood_omen_2;
+mod carmageddon_2;
 mod deaths_gambit;
 mod deathwatch;
+mod doom_legacy;
+mod ghost_recon;
 mod gris;
 mod hunting_unlimited;
 mod jaws_unleashed;
@@ -13,18 +20,29 @@ mod magicka;
 mod mega_man_x8;
 mod ninja_gaiden_4;
 mod one_piece_uwr;
+mod raven_shield;
 mod river_city_ransom;
 mod sanguo_lizhi_zhuan_2;
+mod story_flags;
 mod sudden_strike_4;
 mod thea;
 mod virtual_city;
+mod virus_the_game;
 mod walking_dead_si;
 mod wild_eight;
+mod world_racing;
 mod xin_shenqi_3;
 
 pub const READERS: &[Format] = &[
+    (auryn_quest::looks, auryn_quest::parse),
+    (awe_adventures::looks, awe_adventures::parse),
+    (behind_the_frame::looks, behind_the_frame::parse),
+    (blood_omen_2::looks, blood_omen_2::parse),
+    (carmageddon_2::looks, carmageddon_2::parse),
     (deaths_gambit::looks, deaths_gambit::parse),
     (deathwatch::looks, deathwatch::parse),
+    (doom_legacy::looks, doom_legacy::parse),
+    (ghost_recon::looks, ghost_recon::parse),
     (gris::looks, gris::parse),
     (hunting_unlimited::looks, hunting_unlimited::parse),
     (jaws_unleashed::looks, jaws_unleashed::parse),
@@ -33,13 +51,17 @@ pub const READERS: &[Format] = &[
     (mega_man_x8::looks, mega_man_x8::parse),
     (ninja_gaiden_4::looks, ninja_gaiden_4::parse),
     (one_piece_uwr::looks, one_piece_uwr::parse),
+    (raven_shield::looks, raven_shield::parse),
     (river_city_ransom::looks, river_city_ransom::parse),
     (sanguo_lizhi_zhuan_2::looks, sanguo_lizhi_zhuan_2::parse),
+    (story_flags::looks, story_flags::parse),
     (sudden_strike_4::looks, sudden_strike_4::parse),
     (thea::looks, thea::parse),
     (virtual_city::looks, virtual_city::parse),
+    (virus_the_game::looks, virus_the_game::parse),
     (walking_dead_si::looks, walking_dead_si::parse),
     (wild_eight::looks, wild_eight::parse),
+    (world_racing::looks, world_racing::parse),
     (xin_shenqi_3::looks, xin_shenqi_3::parse),
 ];
 

@@ -9,6 +9,7 @@ use crate::i18n::tx;
 use crate::tree::TreeDoc;
 
 pub const TR1: &str = "Tomb Raider save";
+pub const UNFINISHED: &str = "Tomb Raider: Unfinished Business save";
 pub const TR2: &str = "Tomb Raider II save";
 pub const TR3: &str = "Tomb Raider III save";
 pub const TR4: &str = "Tomb Raider: The Last Revelation save";
@@ -47,6 +48,7 @@ struct Early {
     kind: &'static str,
     size: usize,
     level: usize,
+    first: u8,
     levels: u8,
     /// Block of level 0 and distance to the next.
     ammo: usize,
@@ -59,11 +61,12 @@ struct Early {
     stride: usize,
 }
 
-const EARLY: [Early; 3] = [
+const EARLY: [Early; 4] = [
     Early {
         kind: TR1,
         size: 10675,
         level: 0x1a3,
+        first: 1,
         levels: 15,
         ammo: 0x18c,
         step: 0,
@@ -78,9 +81,28 @@ const EARLY: [Early; 3] = [
         stride: 12,
     },
     Early {
+        kind: UNFINISHED,
+        size: 10435,
+        level: 0xb3,
+        first: 0,
+        levels: 3,
+        ammo: 0x9c,
+        step: 0,
+        small: 0xa2,
+        flares: None,
+        weapons: 0xa7,
+        guns: &[
+            gun(tx("Magnums"), tx("Magnum ammo"), Bit(2), 0),
+            gun(tx("Uzis"), tx("Uzi ammo"), Bit(3), 1),
+            gun(tx("Shotgun"), tx("Shotgun ammo"), Bit(4), 2),
+        ],
+        stride: 12,
+    },
+    Early {
         kind: TR2,
         size: 7442,
         level: 0x483,
+        first: 1,
         levels: 18,
         ammo: 0x51,
         step: 0x2c,
@@ -101,6 +123,7 @@ const EARLY: [Early; 3] = [
         kind: TR3,
         size: 13913,
         level: 0x5c6,
+        first: 1,
         levels: 20,
         ammo: 0xa5,
         step: 0x33,
@@ -228,7 +251,7 @@ impl Early {
     }
 
     fn fits(&self, d: &[u8]) -> bool {
-        d.len() == self.size && level_name(d).is_some() && (1..=self.levels).contains(&d[self.level]) && d[self.weapons + self.shift(d)] & 1 == 1
+        d.len() == self.size && level_name(d).is_some() && (self.first..=self.levels).contains(&d[self.level]) && d[self.weapons + self.shift(d)] & 1 == 1
     }
 
     /// The live copy, by its shape alone: pistols, then a small number for every gun, then a value

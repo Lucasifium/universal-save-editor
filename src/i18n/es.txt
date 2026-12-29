@@ -74184,6 +74184,216 @@ Supply 10
 %APPDATA%\\Sword of the Stars - The Pit
 = %APPDATA%\Sword of the Stars - The Pit
 
+Corvus
+= Corvus
+
+Kain
+= Kain
+
+Gauntlets of the Necromancer
+= Gauntlets of the Necromancer
+
+Ethereal Crossbow
+= Ethereal Crossbow
+
+Dragon Claw
+= Dragon Claw
+
+Phoenix Rod
+= Phoenix Rod
+
+Firemace
+= Firemace
+
+Ring of Invincibility
+= Ring of Invincibility
+
+Shadowsphere
+= Shadowsphere
+
+Quartz Flask
+= Quartz Flask
+
+Mystic Urn
+= Mystic Urn
+
+Time Bomb of the Ancients
+= Time Bomb of the Ancients
+
+Wings of Wrath
+= Wings of Wrath
+
+Chaos Device
+= Chaos Device
+
+Silver Shield
+= Silver Shield
+
+Enchanted Shield
+= Enchanted Shield
+
+Game screen: health, armor, ammo, weapons and artifacts
+= Pantalla del juego: salud, armadura, munición, armas y artefactos
+
+A .dsg file from the game folder. Health, armor, ammo, weapons and artifacts. Close the game first.
+= Un archivo .dsg de la carpeta del juego. Salud, armadura, munición, armas y artefactos. Cierra primero el juego.
+
+Game screen: skills of every operative
+= Pantalla del juego: habilidades de cada agente
+
+Operatives
+= Agentes
+
+A .cmp file from the Campaigns folder. The skills of every operative. Close the game first.
+= Un archivo .cmp de la carpeta Campaigns. Las habilidades de cada agente. Cierra primero el juego.
+
+Demolitions
+= Demoliciones
+
+Self Control
+= Autocontrol
+
+Observation
+= Observación
+
+Game screen: health and weapon
+= Pantalla del juego: salud y arma
+
+game.bo2 from the folder of a save. Health and the weapon in hand. Close the game first.
+= game.bo2 de la carpeta de una partida. La salud y el arma en la mano. Cierra primero el juego.
+
+Game screen: credits and upgrades of every saved game
+= Pantalla del juego: créditos y mejoras de cada partida guardada
+
+The saved games file from the game folder. Credits and the upgrades of every saved game. Close the game first.
+= El archivo de partidas de la carpeta del juego. Los créditos y las mejoras de cada partida guardada. Cierra primero el juego.
+
+Race group
+= Grupo de carreras
+
+Game completed
+= Juego completado
+
+Game screen: colors found and chapters finished
+= Pantalla del juego: colores encontrados y capítulos terminados
+
+saveData.txt. The colors found and the chapters finished. Close the game first.
+= saveData.txt. Los colores encontrados y los capítulos terminados. Cierra primero el juego.
+
+Step
+= Paso
+
+Chapters finished
+= Capítulos terminados
+
+Colors
+= Colores
+
+Colors, The Jack Chapter
+= Colores, The Jack Chapter
+
+Game screen: points and unlocked levels
+= Pantalla del juego: puntos y niveles desbloqueados
+
+The points of every level and which levels are open. Close the game first.
+= Los puntos de cada nivel y qué niveles están abiertos. Cierra primero el juego.
+
+Game screen: score, cars, tracks and missions
+= Pantalla del juego: puntuación, coches, circuitos y misiones
+
+The career file from the game folder. Score, cars, tracks and missions. Close the game first.
+= El archivo de la carrera de la carpeta del juego. Puntuación, coches, circuitos y misiones. Cierra primero el juego.
+
+Championships
+= Campeonatos
+
+Game screen: skills of every soldier
+= Pantalla del juego: habilidades de cada soldado
+
+A campaign file from the game folder. The skills of every soldier. Close the game first.
+= Un archivo de campaña de la carpeta del juego. Las habilidades de cada soldado. Cierra primero el juego.
+
+Missions begun
+= Misiones empezadas
+
+Combat points
+= Puntos de combate
+
+Game screen: state of the story
+= Pantalla del juego: estado de la historia
+
+The state of the story under the names the game itself uses. Close the game first.
+= El estado de la historia con los nombres que usa el propio juego. Cierra primero el juego.
+
+Entries
+= Entradas
+
+Jep's health
+= Salud de Jep
+
+Game screen: money, state of puzzles and items
+= Pantalla del juego: dinero, estado de los puzles y los objetos
+
+Days counted
+= Días contados
+
+Game screen: episodes finished
+= Pantalla del juego: episodios terminados
+
+How many episodes you have finished, and the subtitles. Close the game first.
+= Cuántos episodios has terminado, y los subtítulos. Cierra primero el juego.
+
+Episodes finished
+= Episodios terminados
+
+Subtitles
+= Subtítulos
+
+Game screen: level you play
+= Pantalla del juego: nivel en el que juegas
+
+A game<number>.sav file from the game folder. The level you play. Close the game first.
+= Un archivo game<número>.sav de la carpeta del juego. El nivel en el que juegas. Cierra primero el juego.
+
+Wand crystals
+= Cristales de vara
+
+Ethereal arrows
+= Flechas etéreas
+
+Claw orbs
+= Orbes de garra
+
+Hellstaff runes
+= Runas del bastón infernal
+
+Flame orbs
+= Orbes de llama
+
+Mace spheres
+= Esferas de maza
+
+Long sword
+= Espada larga
+
+Long sword 2
+= Espada larga 2
+
+Scepter
+= Cetro
+
+Heavy sword
+= Espada pesada
+
+Hand axe
+= Hacha de mano
+
+Heavy axe
+= Hacha pesada
+
+game.bo2 in the folder of each save
+= game.bo2 en la carpeta de cada partida
+
 Gilded falcons
 = Halcones dorados
 
@@ -74279,9 +74489,6 @@ Jr.
 
 Break limit
 = Límite de Break
-
-Praise
-= Alabanzas
 
 Max ink
 = Tinta máx.
