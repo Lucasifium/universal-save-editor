@@ -1,7 +1,9 @@
 //! Quake II saves, also of The Reckoning, Ground Zero and Zaero: `game.ssv` holds the player
 //! between levels, exactly as the game keeps it in memory. The level files next to it hold the
-//! rest, health among it.
+//! rest, health among it. Quake II RTX writes the same values one after the other, behind texts
+//! of changing length.
 
+use super::bytes::size_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
@@ -145,6 +147,8 @@ const GAMES: [Game; 4] = [
         carried: &[],
     },
 ];
+/// The mark and the version of Quake II RTX.
+const RTX: &[u8] = b"SSV1\x02\0\0\0";
 /// Body, combat and jacket armour, with the most each protects.
 const ARMOR: [(&str, usize, i64); 3] = [("Jacket Armor", 3, 50), ("Combat Armor", 2, 100), ("Body Armor", 1, 200)];
 
@@ -152,11 +156,28 @@ fn le(d: &[u8], at: usize) -> i64 {
     i32::from_le_bytes(d[at..at + 4].try_into().expect("four bytes")).into()
 }
 
-fn game(d: &[u8]) -> Option<&'static Game> {
-    GAMES.iter().find(|g| {
-        let limit = |i: usize| le(d, g.limits + 4 * i);
-        d.len() == g.size && d.starts_with(g.build) && g.ammo.iter().all(|&(_, item, i)| limit(i) <= 300 && (0..=limit(i)).contains(&le(d, g.items + 4 * item)))
-    })
+/// Where the items of Quake II RTX start: behind the player's settings (`\name\Player\...`), the
+/// name and six numbers. Both texts have their length in front.
+fn rtx_items(d: &[u8]) -> Option<usize> {
+    let text = |at: usize, most: usize| {
+        let end = size_at(d, at).filter(|n| (1..=most).contains(n))? + at + 4;
+        d.get(at + 4..end)?.iter().all(|b| (0x20..0x7F).contains(b)).then_some(end)
+    };
+    let settings = memchr::memchr_iter(b'\\', d).filter(|at| *at >= 4).find_map(|at| text(at - 4, 512))?;
+    Some(text(settings, 16)? + 24)
+}
+
+/// The game, and where its items start.
+fn game(d: &[u8]) -> Option<(&'static Game, usize)> {
+    let fits = |g: &Game, items: usize| {
+        let limit = |i: usize| le(d, items + g.limits - g.items + 4 * i);
+        g.ammo.iter().all(|&(_, item, i)| limit(i) <= 300 && (0..=limit(i)).contains(&le(d, items + 4 * item)))
+    };
+    if d.starts_with(RTX) {
+        let (g, items) = (&GAMES[0], rtx_items(d)?);
+        return (d.len() >= items + g.limits - g.items + 24 && fits(g, items)).then_some((g, items));
+    }
+    GAMES.iter().find(|g| d.len() == g.size && d.starts_with(g.build) && fits(g, g.items)).map(|g| (g, g.items))
 }
 
 pub fn looks(d: &[u8]) -> bool {
@@ -164,10 +185,10 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let g = game(d).ok_or("This Quake II save is laid out in a way this editor does not know.")?;
+    let (g, items) = game(d).ok_or("This Quake II save is laid out in a way this editor does not know.")?;
     let mut b = Builder::new(d);
-    let item = |i: usize| g.items + 4 * i;
-    b.info(&["Player", "Maximum health"], le(d, g.health));
+    let item = |i: usize| items + 4 * i;
+    b.info(&["Player", "Maximum health"], le(d, items - (g.items - g.health)));
     for (name, i, most) in ARMOR {
         // Only one kind is worn at a time. Shards can take it over what a full suit gives.
         if le(d, item(i)) > 0 {
@@ -175,7 +196,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     for &(name, i, limit) in g.ammo {
-        b.ranged(&["Ammo", name], item(i), Kind::U32, 0, le(d, g.limits + 4 * limit));
+        b.ranged(&["Ammo", name], item(i), Kind::U32, 0, le(d, items + g.limits - g.items + 4 * limit));
     }
     for &(name, i) in g.weapons {
         // Picking up the same weapon again counts up, so an owned one keeps its number.
@@ -250,5 +271,27 @@ mod tests {
         for g in &GAMES {
             crate::edit_fuzz::edits_hold("game.ssv", &blank(g), 10);
         }
+    }
+
+    #[test]
+    fn the_rtx_save_has_texts_of_any_length() {
+        let mut d = [RTX, b"\x04\0\0\0Goal\x0C\0\0\0\\name\\Player\x06\0\0\0Player"].concat();
+        let start = d.len() + 24;
+        d.resize(start + 1_424, 0);
+        d[start - 12] = 100;
+        for (i, v) in [200, 100, 50, 50, 200, 50].into_iter().enumerate() {
+            d[start + 1_024 + 4 * i] = v;
+        }
+        d[start + 4 * 12] = 5;
+        let mut doc = parse(&d).unwrap();
+        assert_eq!(doc.to_bytes().unwrap(), d);
+        assert_eq!((&doc.view["Player"]["Maximum health"], &doc.view["Ammo"]["Grenades"]), (&100.into(), &5.into()));
+        doc.set("/Ammo/Grenades", 50.into()).unwrap();
+        d[start + 4 * 12] = 50;
+        assert_eq!(doc.to_bytes().unwrap(), d);
+        for end in (0..d.len()).step_by(7) {
+            let _ = parse(&d[..end]);
+        }
+        crate::edit_fuzz::edits_hold("game.ssv", &d, 10);
     }
 }

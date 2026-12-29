@@ -76940,3 +76940,261 @@ Steam\\userdata\\<id>\\35150\\remote (older installs: 35130)
 
 save0.dat to save2.dat (one file per slot)
 = save0.dat 到 save2.dat（每個存檔位一個檔案）
+
+Ankhs
+= 安卡
+
+Death ray
+= 死光
+
+Fighter level
+= 戰士等級
+
+Fire bombs
+= 燃燒彈
+
+Light saber
+= 光劍
+
+Mage experience
+= 法師經驗
+
+Mage level
+= 法師等級
+
+Money (hundreds)
+= 金錢（百）
+
+Next extra life at
+= 下次獎勵生命所需得分
+
+Nukes
+= 核彈
+
+Plasma rifle
+= 電漿步槍
+
+Rogue experience
+= 盜賊經驗
+
+Rogue level
+= 盜賊等級
+
+Troop 1
+= 部隊 1
+
+Troop 2
+= 部隊 2
+
+Troop 3
+= 部隊 3
+
+Troop 4
+= 部隊 4
+
+Troop 5
+= 部隊 5
+
+Game screen: gold, experience, hit points, mana and attributes
+= 遊戲畫面：金幣、經驗、生命值、法力和屬性
+
+Game screen: health, bolts, nukes, potions and keys
+= 遊戲畫面：生命值、閃電、核彈、藥水和鑰匙
+
+Game screen: hit points, attributes, levels and experience of the party
+= 遊戲畫面：隊伍的生命值、屬性、等級和經驗
+
+Game screen: hit points, magic, skill levels and experience of the party
+= 遊戲畫面：隊伍的生命值、魔法、技能等級和經驗
+
+Game screen: lives, gems and score
+= 遊戲畫面：生命數、寶石和得分
+
+Game screen: lives, health, ankhs, score and difficulty
+= 遊戲畫面：生命數、生命值、安卡、得分和難度
+
+Game screen: minutes left and hit points
+= 遊戲畫面：剩餘分鐘和生命值
+
+Game screen: the experience of every unit
+= 遊戲畫面：每支部隊的經驗
+
+Game screen: the money and loan of every company
+= 遊戲畫面：每家公司的資金和貸款
+
+Game screen: the resources of every player, and the experience, skills and armies of every hero
+= 遊戲畫面：每位玩家的資源，以及每位英雄的經驗、技能和軍隊
+
+Game screen: health and energy
+= 遊戲畫面：生命值和能量
+
+Health and ammo of a saved game. The save numbers its kinds of ammo and does not name them. Close the game first.
+= 存檔中的生命值和彈藥。存檔只給彈藥種類編號，沒有名稱。請先關閉遊戲。
+
+Health, armor and ammo of a saved game. The save numbers its kinds of ammo and does not name them. Close the game first.
+= 存檔中的生命值、護甲和彈藥。存檔只給彈藥種類編號，沒有名稱。請先關閉遊戲。
+
+Health and ammo of a saved game. Close the game first.
+= 存檔中的生命值和彈藥。請先關閉遊戲。
+
+Health, armor and ammo of a saved game. Close the game first.
+= 存檔中的生命值、護甲和彈藥。請先關閉遊戲。
+
+Health and energy of a saved game. Close the game first.
+= 存檔中的生命值和能量。請先關閉遊戲。
+
+Ammo type 1
+= 彈藥類型 1
+
+Ammo type 7
+= 彈藥類型 7
+
+Ammo type 8
+= 彈藥類型 8
+
+Ammo type 9
+= 彈藥類型 9
+
+Ammo type 10
+= 彈藥類型 10
+
+Ammo type 11
+= 彈藥類型 11
+
+Ammo type 12
+= 彈藥類型 12
+
+Ammo type 13
+= 彈藥類型 13
+
+Ammo type 14
+= 彈藥類型 14
+
+Ammo type 15
+= 彈藥類型 15
+
+Ammo type 16
+= 彈藥類型 16
+
+Ammo type 17
+= 彈藥類型 17
+
+Ammo type 18
+= 彈藥類型 18
+
+Ammo type 19
+= 彈藥類型 19
+
+Ammo type 20
+= 彈藥類型 20
+
+Laser cannon
+= 雷射砲
+
+Bullgut
+= Bullgut
+
+Juggernaut
+= 主宰砲
+
+Shredder
+= 撕裂者
+
+Energy grenades
+= 能量手榴彈
+
+Kato grenades
+= 加藤手榴彈
+
+MAC-10
+= MAC-10
+
+TOW launcher
+= 拖式飛彈發射器
+
+HK MP5SD with silencer
+= 附滅音器的 HK MP5SD
+
+Karabiner 98k with scope
+= 附瞄準鏡的 Karabiner 98k
+
+M4 with scope
+= 附瞄準鏡的 M4
+
+Shotgun shells (8-round gun)
+= 霰彈（8 發槍）
+
+Shotgun shells (10-round gun)
+= 霰彈（10 發槍）
+
+Shotgun shells (20-round gun)
+= 霰彈（20 發槍）
+
+KQ6SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= 遊戲自身資料夾中的 KQ6SG.000 及之後。分數和攜帶的物品。請先關閉遊戲。
+
+LB2SG.000 and up in the game's folder. Items carried. Close the game first.
+= 遊戲自身資料夾中的 LB2SG.000 及之後。攜帶的物品。請先關閉遊戲。
+
+LSL5SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= 遊戲自身資料夾中的 LSL5SG.000 及之後。分數和攜帶的物品。請先關閉遊戲。
+
+LSL6SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= 遊戲自身資料夾中的 LSL6SG.000 及之後。分數和攜帶的物品。請先關閉遊戲。
+
+SQ4SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= 遊戲自身資料夾中的 SQ4SG.000 及之後。分數和攜帶的物品。請先關閉遊戲。
+
+SQ5SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= 遊戲自身資料夾中的 SQ5SG.000 及之後。分數和攜帶的物品。請先關閉遊戲。
+
+_saveslot<n>_autosave.bundle from Documents\\Telltale Games\\<the game>. What happened in each episode, yes or no. Close the game first.
+= Documents\Telltale Games\<遊戲名> 中的 _saveslot<n>_autosave.bundle。每一章中發生的事，是或否。請先關閉遊戲。
+
+_saveslot<n>_autosave.bundle from Documents\\Telltale Games\\<the game>. What happened in each episode, yes or no, and the items carried. Close the game first.
+= Documents\Telltale Games\<遊戲名> 中的 _saveslot<n>_autosave.bundle。每一章中發生的事（是或否）和攜帶的物品。請先關閉遊戲。
+
+_saveslot<n>_autosave.bundle from Documents\\Telltale Games\\<the game>. Fiona's money, the items she carries, and what happened in each episode. Close the game first.
+= Documents\Telltale Games\<遊戲名> 中的 _saveslot<n>_autosave.bundle。菲歐娜的金錢、攜帶的物品，以及每一章中發生的事。請先關閉遊戲。
+
+Game screen: what happened in each episode
+= 遊戲畫面：每一章中發生的事
+
+Game screen: what happened in each episode, and the items carried
+= 遊戲畫面：每一章中發生的事和攜帶的物品
+
+Game screen: Fiona's money and items, and what happened in each episode
+= 遊戲畫面：菲歐娜的金錢和物品，以及每一章中發生的事
+
+Game screen: timber, clay, metal and knowledge points of every player
+= 遊戲畫面：每位玩家的木材、黏土、金屬和知識點
+
+<name>.txt from AppData\\LocalLow\\Wield Interactive\\The Fertile Crescent\\Saves. Timber, clay, metal and knowledge points of every player. Close the game first.
+= AppData\LocalLow\Wield Interactive\The Fertile Crescent\Saves 中的 <name>.txt。每位玩家的木材、黏土、金屬和知識點。請先關閉遊戲。
+
+Episode 4
+= 第 4 章
+
+Episode 5
+= 第 5 章
+
+Episode 7
+= 第 7 章
+
+Season One
+= 第一季
+
+400 Days
+= 400 Days
+
+Happened
+= 已發生
+
+Timber
+= 木材
+
+Knowledge points
+= 知識點
+
+Fiona
+= 菲歐娜

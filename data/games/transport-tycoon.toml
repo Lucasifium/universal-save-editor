@@ -1,0 +1,14 @@
+name = "Transport Tycoon"
+tab = "Companies"
+accent = [80, 130, 80]
+kind = "Transport Tycoon save"
+markers = ["/Companies"]
+subtitle = '''Close the game first.'''
+
+[[tables]]
+title = "Companies"
+path = "/Companies"
+cols = [
+    ["Money", "/Money"],
+    ["Loan", "/Loan"],
+]
