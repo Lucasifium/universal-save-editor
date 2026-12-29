@@ -2,6 +2,23 @@
 
 /// (game name as in `games::GAMES`, genre key from `site::GENRES`).
 pub const GAME_GENRES: &[(&str, &str)] = &[
+    ("10 Million Pixels", "action"),
+    ("A Juggler's Tale", "action"),
+    ("BIOS", "shooter"),
+    ("Bright Memory", "shooter"),
+    ("Cloud Cutter", "shooter"),
+    ("DC's Justice League: Cosmic Chaos", "action"),
+    ("Deer Hunter: Reloaded", "simulation"),
+    ("Doors: Paradox", "strategy"),
+    ("Frontline Zed", "action"),
+    ("Gemini: Heroes Reborn", "shooter"),
+    ("Hoa", "action"),
+    ("Lego Builder's Journey", "strategy"),
+    ("Metal Garden", "shooter"),
+    ("REZ PLZ", "action"),
+    ("Serial Cleaner", "action"),
+    ("Slotbound", "roguelike"),
+    ("The Long Return", "action"),
     ("Wonderland Adventures", "action"),
     ("Journey", "action"),
     ("Command & Conquer: Tiberian Sun", "strategy"),
