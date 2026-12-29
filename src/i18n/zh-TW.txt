@@ -81594,7 +81594,7 @@ Darkness guns
 = 黑暗之槍
 
 Game screen: essence to spend and relics. Talents and ammo are shown
-= 遊戲畫面：可用精華和聖物。天賦和彈藥僅供檢視
+= 遊戲畫面：可用精華和遺物。天賦和彈藥僅供檢視
 
 # src/fmt/pc/blood_knights.rs
 

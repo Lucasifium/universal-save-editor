@@ -81594,7 +81594,7 @@ Darkness guns
 = Karanlık silahları
 
 Game screen: essence to spend and relics. Talents and ammo are shown
-= Oyun ekranı: harcanabilir öz ve yadigârlar. Yetenekler ve cephane gösterilir
+= Oyun ekranı: harcanabilir öz ve kalıntılar. Yetenekler ve cephane gösterilir
 
 # src/fmt/pc/blood_knights.rs
 

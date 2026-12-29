@@ -81597,7 +81597,7 @@ Darkness guns
 = Broń Ciemności
 
 Game screen: essence to spend and relics. Talents and ammo are shown
-= Ekran gry: esencja do wydania i relikty. Talenty i amunicja są pokazane
+= Ekran gry: esencja do wydania i relikwie. Talenty i amunicja są pokazane
 
 # src/fmt/pc/blood_knights.rs
 

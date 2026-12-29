@@ -81593,7 +81593,7 @@ Darkness guns
 = 黑暗之枪
 
 Game screen: essence to spend and relics. Talents and ammo are shown
-= 游戏界面：可用精华和圣物。天赋和弹药仅供查看
+= 游戏界面：可用精华和遗物。天赋和弹药仅供查看
 
 # src/fmt/pc/blood_knights.rs
 
