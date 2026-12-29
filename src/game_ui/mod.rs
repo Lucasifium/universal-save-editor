@@ -224,6 +224,7 @@ pub mod rpgmaker;
 mod woh;
 mod workshop;
 mod xc3;
+mod infinite_wealth;
 mod yakuza7;
 #[cfg(not(target_arch = "wasm32"))]
 mod zomboid;

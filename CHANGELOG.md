@@ -3,6 +3,14 @@
 ## Unreleased
 
 - New game: Revenge of the Savage Planet (stash, bag and cash). Its saves opened on the screen of Journey to the Savage Planet before.
+- New game: Metal Gear Solid V: Ground Zeroes (best scores and times of the missions).
+- Remnant 2 has its own screens: traits, materials, consumables and gear levels of every character, and what your campaign and adventure rolled.
+- Jurassic World Evolution 2: the money of every park and the genomes can be edited.
+- Like a Dragon: Infinite Wealth and Pirate Yakuza in Hawaii have their own screen: money, party levels and bonds, Sujimon, the ship and the minigame records.
+- Ready or Not: a screen for the officers of commander mode.
+- Barotrauma: a screen for the players of a multiplayer campaign and what they carry.
+- Don't Starve Together: the world file opens with its season and every chest.
+- Medieval Dynasty (co-op versions): season, year and technology points.
 - Saves of some games opened on another game's screen: Middle-earth: Shadow of Mordor on Sekiro's, Dragon Ball Z: Budokai Tenkaichi 3 on Budokai Tenkaichi 2's, Call of Duty: Black Ops Cold War on FTL's, and long lists in JSON files on Touhou Luna Nights'. They no longer do.
 - DOOM: saves of versions 1.1 and 1.2 open with their screen.
 - Mount & Blade: With Fire & Sword: saves with companions in the party open.

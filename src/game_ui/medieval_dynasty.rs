@@ -323,8 +323,64 @@ fn players(ui: &mut Ui, cx: &mut GameCtx) {
     goods(ui, cx, tr("Bag"), "md_bag", bag);
 }
 
+/// The four technologies, in the order the line of text keeps them.
+static TECHNOLOGY: [&str; 4] = [tx("Building"), tx("Survival"), tx("Farming"), tx("Crafting")];
+
+/// The numbers of a line like "141656 79896 24221 10469".
+fn numbers(line: &str) -> Option<Vec<i64>> {
+    line.split(' ').map(|n| n.parse().ok()).collect::<Option<Vec<i64>>>().filter(|n| n.len() == TECHNOLOGY.len())
+}
+
+/// The season and year, and the technology points where they are one line of text.
+fn world(ui: &mut Ui, cx: &mut GameCtx) {
+    const SEASONS: [&str; 4] = [tx("Spring"), tx("Summer"), tx("Autumn"), tx("Winter")];
+    let time = |cx: &GameCtx, k: &str| field(cx.root, "", &["Time", k]).map(|f| f.0).unwrap_or_default();
+    let (season, year) = (time(cx, "Season"), time(cx, "Year"));
+    let points = field(cx.root, "", &["Technology", "Points"]).and_then(|(p, v)| Some((p, numbers(v.as_str()?)?)));
+    if season.is_empty() && year.is_empty() && points.is_none() {
+        return;
+    }
+    panel(ui, tr("Season and technology"), |ui| {
+        egui::Grid::new("md_world").num_columns(2).spacing([14.0, 5.0]).show(ui, |ui| {
+            // The first season is left out of the file like every other zero.
+            if let Some(now) = cx.int(&season).filter(|n| (0..4).contains(n) && !season.is_empty()) {
+                cx.label(ui, tr("Season"), &season);
+                let mut to = now;
+                egui::ComboBox::from_id_salt("md_season").selected_text(tr(SEASONS[now as usize])).show_ui(ui, |ui| {
+                    for (i, s) in SEASONS.iter().enumerate() {
+                        ui.selectable_value(&mut to, i as i64, tr(s));
+                    }
+                });
+                if to != now {
+                    cx.set(&season, to.into());
+                }
+                ui.end_row();
+            }
+            if !year.is_empty() {
+                cx.label(ui, tr("Year"), &year);
+                number(ui, cx, &year, tr("Year"), 1.0..=999.0);
+                ui.end_row();
+            }
+            let Some((p, now)) = points else { return };
+            for (i, name) in TECHNOLOGY.iter().enumerate() {
+                cx.label(ui, tr(name), &p);
+                let mut n = now[i];
+                let r = drag_box(ui, cx.can_edit(&p), &format!("{p}/{i}"), egui::DragValue::new(&mut n).range(0..=999_999).clamp_existing_to_range(false).speed(10.0));
+                r.widget_info(|| egui::WidgetInfo::labeled(egui::WidgetType::DragValue, true, tr(name)));
+                if n != now[i] {
+                    let mut all = now.clone();
+                    all[i] = n;
+                    cx.set(&p, all.iter().map(i64::to_string).collect::<Vec<_>>().join(" ").into());
+                }
+                ui.end_row();
+            }
+        });
+    });
+}
+
 pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     recipes(ui, cx);
+    world(ui, cx);
     players(ui, cx);
     let bag = field(cx.root, "", &["PlayerData", "EQ"]).map(|(p, v)| stacks(v, &p)).unwrap_or_default();
     goods(ui, cx, tr("Bag"), "md_bag", bag);
@@ -363,6 +419,13 @@ mod tests {
         assert_eq!(s.iter().map(|s| (s.name.as_str(), s.count)).collect::<Vec<_>>(), [("Coin", 689), ("Log", 12)]);
         assert_eq!(with_count(&new[0], 1000), json!("Coin 10000 0 1 0 0 0 0 0 1000 0"));
         assert_eq!(with_count(&new[1], 0), json!("Log 0 0 1 0 0 1000 0"));
+    }
+
+    #[test]
+    fn technology_points_are_four_numbers() {
+        assert_eq!(numbers("141656 79896 24221 10469"), Some(vec![141_656, 79_896, 24_221, 10_469]));
+        assert_eq!(numbers("1 2 3"), None);
+        assert_eq!(numbers("a b c d"), None);
     }
 
     #[test]

@@ -798,6 +798,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Master of Orion II", "strategy"),
     ("Medieval Dynasty", "survival"),
     ("Megabonk", "roguelike"),
+    ("Metal Gear Solid V: Ground Zeroes", "action"),
     ("Metal Gear Solid V: The Phantom Pain", "action"),
     ("Metro 2033 Redux", "shooter"),
     ("Metro Exodus", "shooter"),

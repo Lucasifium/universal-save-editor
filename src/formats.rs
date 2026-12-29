@@ -2332,7 +2332,7 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     let known_ext = ["sav", "save", "aesave"].iter().any(|e| ctx.opts.ext.eq_ignore_ascii_case(e));
     if data.len() > 400 && (known_ext || data.starts_with(&fmt::uepack::SAT_TAG)) && !fmt::midnight_suns::looks(data) && !fmt::forgive_me_father::looks(data) {
         if let Some((info, body)) = fmt::uepack::sat_open(data).filter(|(_, body)| known_ext || fmt::avowed::looks(body)) {
-            ctx.hint = if fmt::amid_evil::looks(&body) || fmt::avowed::looks(&body) {
+            ctx.hint = if fmt::amid_evil::looks(&body) || fmt::avowed::looks(&body) || fmt::gunfire_games::remnant2::looks(&body) {
                 None
             } else if info.r2 {
                 Some(tx("Remnant 2 save: unpacked for you; its CRC-32 is worked out again and it is packed again on save. Use Value search to find a number you know (for example your Scrap), then change it.").into())
