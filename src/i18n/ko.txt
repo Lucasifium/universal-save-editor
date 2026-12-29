@@ -73245,3 +73245,57 @@ Game screen: health, collection points and the hero points of each chapter
 
 Game screen: level, experience, skill points, skill trees, weapons and skins
 = 게임 화면: 레벨, 경험치, 스킬 포인트, 스킬 트리, 무기와 스킨
+
+1.save (one file per slot) from Ubisoft Game Launcher\\savegames\\<account>\\4. Florins, and the smoke bombs, throwing knives, poison and bullets Ezio carries. Close the game first.
+= Ubisoft Game Launcher\\savegames\\<account>\\4의 1.save(슬롯마다 파일 하나). 플로린과 에지오가 가진 연막탄, 투척용 칼, 독, 총알. 먼저 게임을 종료하세요.
+
+<letters and numbers>.dat (one file per save) from %USERPROFILE%\\AppData\\LocalLow\\Baked Games\\Prison Simulator\\Data. Money, skill points and what you carry. Close the game first.
+= %USERPROFILE%\\AppData\\LocalLow\\Baked Games\\Prison Simulator\\Data의 <영문과 숫자>.dat(세이브마다 파일 하나). 돈, 스킬 포인트, 소지품. 먼저 게임을 종료하세요.
+
+<name>.lea from the League folder. The points of each driver. Close the game first.
+= League 폴더의 <name>.lea. 각 드라이버의 포인트. 먼저 게임을 종료하세요.
+
+A .JSG file from the game's own folder. The energy left, up to 1,000,000. Close the game first.
+= 게임 폴더의 .JSG 파일. 남은 에너지, 최대 1,000,000. 먼저 게임을 종료하세요.
+
+A .LBA file from the SAVE folder (the game is also called Relentless: Twinsen's Adventure). Kashes, health, magic points and clovers. Close the game first.
+= SAVE 폴더의 .LBA 파일(Relentless: Twinsen's Adventure라는 이름으로도 나온 게임). 캐시, 체력, 마법 포인트, 클로버. 먼저 게임을 종료하세요.
+
+Game screen: Ezio's florins, smoke bombs, throwing knives, poison and bullets
+= 게임 화면: 에지오의 플로린, 연막탄, 투척용 칼, 독, 총알
+
+Game screen: energy
+= 게임 화면: 에너지
+
+Game screen: kashes, health, magic points and clovers
+= 게임 화면: 캐시, 체력, 마법 포인트, 클로버
+
+Game screen: money, the prison's funds, skill points and what you carry
+= 게임 화면: 돈, 교도소 자금, 스킬 포인트, 소지품
+
+Game screen: score
+= 게임 화면: 점수
+
+Game screen: the money of each saved game
+= 게임 화면: 저장된 게임마다의 돈
+
+Game screen: the points of each driver in a league
+= 게임 화면: 리그에 속한 각 드라이버의 포인트
+
+Guard
+= 교도관
+
+Prison funds
+= 교도소 자금
+
+SAVEGAME.DBS from the game folder, or a .SGM file of Wizardry Gold. Gold, experience, attributes and spell points. Close the game first.
+= 게임 폴더의 SAVEGAME.DBS 또는 Wizardry Gold의 .SGM 파일. 골드, 경험치, 능력치, 주문 포인트. 먼저 게임을 종료하세요.
+
+Save<number>.aww from the game's own folder. The score. Close the game first.
+= 게임 폴더의 Save<number>.aww. 점수. 먼저 게임을 종료하세요.
+
+SavefileSet_0.dat from the save_steam folder. The money of each saved game. Close the game first.
+= save_steam 폴더의 SavefileSet_0.dat. 저장된 게임마다의 돈. 먼저 게임을 종료하세요.
+
+Score when the level began
+= 레벨 시작 시 점수

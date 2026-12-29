@@ -73281,3 +73281,57 @@ Game screen: health, collection points and the hero points of each chapter
 
 Game screen: level, experience, skill points, skill trees, weapons and skins
 = Schermata di gioco: livello, esperienza, punti abilità, alberi delle abilità, armi e costumi
+
+1.save (one file per slot) from Ubisoft Game Launcher\\savegames\\<account>\\4. Florins, and the smoke bombs, throwing knives, poison and bullets Ezio carries. Close the game first.
+= 1.save (un file per slot) da Ubisoft Game Launcher\\savegames\\<account>\\4. Fiorini e le bombe fumogene, i coltelli da lancio, il veleno e i proiettili che Ezio porta con sé. Chiudi prima il gioco.
+
+<letters and numbers>.dat (one file per save) from %USERPROFILE%\\AppData\\LocalLow\\Baked Games\\Prison Simulator\\Data. Money, skill points and what you carry. Close the game first.
+= <lettere e numeri>.dat (un file per salvataggio) da %USERPROFILE%\\AppData\\LocalLow\\Baked Games\\Prison Simulator\\Data. Denaro, punti abilità e ciò che porti con te. Chiudi prima il gioco.
+
+<name>.lea from the League folder. The points of each driver. Close the game first.
+= <name>.lea dalla cartella League. I punti di ogni pilota. Chiudi prima il gioco.
+
+A .JSG file from the game's own folder. The energy left, up to 1,000,000. Close the game first.
+= Un file .JSG dalla cartella del gioco. L'energia rimasta, fino a 1.000.000. Chiudi prima il gioco.
+
+A .LBA file from the SAVE folder (the game is also called Relentless: Twinsen's Adventure). Kashes, health, magic points and clovers. Close the game first.
+= Un file .LBA dalla cartella SAVE (il gioco si chiama anche Relentless: Twinsen's Adventure). Kashes, salute, punti magia e quadrifogli. Chiudi prima il gioco.
+
+Game screen: Ezio's florins, smoke bombs, throwing knives, poison and bullets
+= Schermata di gioco: fiorini, bombe fumogene, coltelli da lancio, veleno e proiettili di Ezio
+
+Game screen: energy
+= Schermata di gioco: energia
+
+Game screen: kashes, health, magic points and clovers
+= Schermata di gioco: kashes, salute, punti magia e quadrifogli
+
+Game screen: money, the prison's funds, skill points and what you carry
+= Schermata di gioco: denaro, fondi della prigione, punti abilità e ciò che porti con te
+
+Game screen: score
+= Schermata di gioco: punteggio
+
+Game screen: the money of each saved game
+= Schermata di gioco: il denaro di ogni partita salvata
+
+Game screen: the points of each driver in a league
+= Schermata di gioco: i punti di ogni pilota di una lega
+
+Guard
+= Guardia
+
+Prison funds
+= Fondi della prigione
+
+SAVEGAME.DBS from the game folder, or a .SGM file of Wizardry Gold. Gold, experience, attributes and spell points. Close the game first.
+= SAVEGAME.DBS dalla cartella del gioco, o un file .SGM di Wizardry Gold. Oro, esperienza, attributi e punti incantesimo. Chiudi prima il gioco.
+
+Save<number>.aww from the game's own folder. The score. Close the game first.
+= Save<number>.aww dalla cartella del gioco. Il punteggio. Chiudi prima il gioco.
+
+SavefileSet_0.dat from the save_steam folder. The money of each saved game. Close the game first.
+= SavefileSet_0.dat dalla cartella save_steam. Il denaro di ogni partita salvata. Chiudi prima il gioco.
+
+Score when the level began
+= Punteggio all'inizio del livello
