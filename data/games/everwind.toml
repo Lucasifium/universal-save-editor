@@ -1,0 +1,30 @@
+name = "Everwind"
+tab = "Character"
+accent = [90, 170, 210]
+kind = "Everwind save"
+markers = ["/Character/Level", "/Character/Slots in use"]
+subtitle = '''Player_Local.sav from %LOCALAPPDATA%\Everwind\Saved\SaveGames\<slot>. The character's level, the number of items in every bag slot, and the level of tools, weapons and armour. Close the game first.'''
+tiles = [
+    ["Level", "/Character/Level"],
+    ["Experience", "/Character/Experience"],
+    ["Slots in use", "/Character/Slots in use"],
+]
+
+[[sections]]
+title = "Character"
+rows = [
+    ["Level", "/Character/Level"],
+    ["Experience", "/Character/Experience"],
+]
+
+[[tables]]
+title = "Bag"
+path = "/Bag"
+name = ["/Item"]
+cols = [["Count", "/Count"], ["Level", "/Level"]]
+
+[[tables]]
+title = "Equipment"
+path = "/Equipment"
+name = ["/Item"]
+cols = [["Count", "/Count"], ["Level", "/Level"]]
