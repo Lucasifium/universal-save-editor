@@ -22,15 +22,29 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | 9 Monkeys of Shaolin | *Upgrades*: the upgrade points of both players. |
 | 9 Years of Shadows | *Europa*: money, health and magic upgrades, notes, armor and moves. |
 | Abyssus | *Profile*: soul fragments and difficulty points, from `Profile1.sav`. |
+| Airline Tycoon First Class | *Airlines*: money of all four airlines |
 | Albacete Warrior | *Player*: health, shields, healing items and score, from `Save.dat`. |
 | Alien Hallway 2 | *Profile*: your money, from `save.ini`. |
 | Astro Looter: Survivor | *Profile*: gold and experience, from `0.sav`. |
+| Call of Cthulhu: The Wasted Land | *Investigators*: health of each investigator |
+| City Car Driving 2.0 | *Economy*: money, and unlimited money on or off |
+| Conspiracy: Weapons of Mass Destruction | *Weapons*: ammo of the weapons carried |
+| Constantine | *Health*: health and the ammo of each weapon |
+| Creepy Tale | *Levels*: which of the eight levels are unlocked |
 | Demon Slayer: The Hinokami Chronicles 2 | *Profile*: your Kimetsu Points, from `DefaultData`. |
+| Dinner With an Owl | *Story*: day, restarts and the events of the day |
 | Dungeons of Hinterberg | *Inventory*: your Hinterbucks, from `Inventory.hb`. |
+| Grand Theft Auto: London 1969 | *Players*: best score of each player in every chapter |
 | Greedland | *Items*: money and crystals, from `GL-0.sav`. |
 | Grind Survivors | *Profile*: every currency you own, from `SaveGame.sav`. |
+| Heretic | *Player*: health, armor, ammo, weapons, keys and artifacts |
+| Hidden & Dangerous 2 | *Soldiers*: skills of each soldier, also in Sabre Squadron |
+| Hidden Paws | *Levels*: levels open and finished |
 | Hordes of Hunger | *Profile*: the currency you spend between runs, from `SAVE_….sav`. |
 | Let Them Come Onslaught | *Profile*: credits for the armory, from `Profile_v0_5_Release.sav`. |
+| Mayhem Brawler | *Progress*: arcade mode, Christina and the highest difficulty of each finished level |
+| NASCAR Heat 3 | *Career*: career money, fans, cars and team, and the wins and races |
+| Outlast | *Camera*: camera batteries and how full the one in it is |
 | Phantom Fury | *Player*: health, armor, upgrade materials and ammo, from `<name>.sav`. |
 | R.I.P. - Reincarnation Insurance Program | *Profile*: gold coins, crystals and hero levels, from `BTDataSaveGame.sav`. |
 | Slyders | *Profile*: gold and crystals, from `data.game`. |
@@ -38,8 +52,10 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Storage Hunter Simulator | *Profile*: the credits of each player, from `Slot_AutoSave.sav`. |
 | Tetris Effect | *Player*: your player level and its points, from `GAME.sav`. |
 | The House Always Wins | *Casino*: the money of your casino, from `L_Design_NewMainWorld.sav`. |
+| Theos: Cities of Myth | *City*: drachmas in the treasury |
 | Toy Shire | *Player*: your T-Coins, from `SaveData.txt`. |
 | Twisted Tower | *Player*: coins, snacks, grenades, health and ammo, from `Slot1.Bundle.save`. |
+| V.I.P. | *Score*: score |
 | Wanted: Dead | *Skills*: skill points of the first save slot, from `SaveData.sav`. |
 | Wild West Supermarket Simulator | *Store*: the money of your store, from `save_1.dat`. |
 | Garden Story (Switch) | *Player*: amber and leaflets, from `switchini.txt`. |
@@ -2002,11 +2018,12 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>PlayStation 3</strong> (1)</summary>
+<summary><strong>PlayStation 3</strong> (2)</summary>
 
 | Game | Screen |
 |---|---|
 | 3D Dot Game Heroes | Gold, hearts and magic, the shield, bomb bag and quiver, bombs, arrows, potions and other items, your tools, every sword with its length, width, strength and other traits, the inns and villages to warp to, and the bestiary. |
+| Army of Two | *Weapons*: ammo of every weapon carried, with the checkpoint shown |
 
 </details>
 
@@ -2210,13 +2227,14 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>Nintendo DS</strong> (8)</summary>
+<summary><strong>Nintendo DS</strong> (9)</summary>
 
 | Game | Screen |
 |---|---|
 | Castlevania: Dawn of Sorrow | *Slots* (`.sav`, DeSmuME `.dsv` or Action Replay `.duc`): difficulty, level, experience, gold, HP, MP, and the souls and gear of both equipment sets. *Souls* (up to 9 each), *Inventory* by name, abilities, warp rooms and the extra modes. |
 | Castlevania: Order of Ecclesia | *Slots* (`.sav`, DeSmuME `.dsv` or Action Replay `.duc`): level with its experience, gold, HP, MP, hearts, the glyphs of all four sets and what is worn. Every glyph and relic, the *Inventory* by name and the extra modes. |
 | Castlevania: Portrait of Ruin | *Slots* (`.sav`, DeSmuME `.dsv` or Action Replay `.duc`): level with its experience, gold, HP, MP and the gear of Jonathan and Charlotte. *Inventory* by name, every skill and relic, the points toward mastering a skill and the extra modes. |
+| Dragon Quest VI: Realms of Revelation | *Party* (`.sav` or DeSmuME `.dsv`): gold, the bank, and the experience, HP and MP of each character in every slot |
 | Pokémon Mystery Dungeon: Explorers of Sky | Money, rank points, the level, IQ, HP, stats, experience and moves of every Pokémon that joined, the bag, and every item in the storage. |
 | Pokémon Mystery Dungeon: Explorers of Time and Darkness | Money, rank points, the level, IQ, HP, stats, experience and moves of every Pokémon that joined, the bag, and every item in the storage. |
 | Pokémon Mystery Dungeon: Red Rescue Team and Blue Rescue Team | Money, rank points, the level, IQ, HP, stats, experience and moves of every Pokémon in your friend areas, the bag, and how many of each item the storage holds. |

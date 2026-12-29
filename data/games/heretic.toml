@@ -1,0 +1,48 @@
+name = "Heretic"
+tab = "Player"
+accent = [120, 60, 150]
+kind = "Heretic save"
+markers = ["/Hero/Health"]
+subtitle = '''HTICSAV<number>.HSG. Health, armor, ammo, weapons, keys and the artifacts carried. Close the game first.'''
+tiles = [
+    ["Health", "/Hero/Health"],
+    ["Armor", "/Hero/Armor"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Health", "/Hero/Health"],
+    ["Armor", "/Hero/Armor"],
+    ["Armor type", "/Hero/Armor type"],
+]
+
+[[sections]]
+title = "Save"
+rows = [
+    ["Episode", "/Save/Episode"],
+    ["Map", "/Save/Map"],
+    ["Kills", "/Save/Kills"],
+    ["Items", "/Save/Items"],
+    ["Secrets", "/Save/Secrets"],
+]
+
+[[lists]]
+title = "Ammo"
+path = "/Ammo"
+shape = "map"
+
+[[lists]]
+title = "Weapons"
+path = "/Weapons"
+shape = "map"
+
+[[lists]]
+title = "Artifacts"
+path = "/Artifacts"
+shape = "map"
+
+[[lists]]
+title = "Keys"
+path = "/Keys"
+shape = "map"

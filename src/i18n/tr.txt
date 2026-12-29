@@ -72790,3 +72790,252 @@ Leaflets
 
 switchini.txt (title id 0100B4D012490000)
 = switchini.txt (başlık kimliği 0100B4D012490000)
+
+Airlines
+= Havayolları
+
+Game<number>.dat from the savegame folder. The money of all four airlines. Close the game first.
+= savegame klasöründeki Game<number>.dat. Dört havayolunun parası. Önce oyunu kapatın.
+
+SAVEGAME from the folder of the PlayStation 3 save. The ammo of each weapon. Close the game first.
+= PlayStation 3 kaydının klasöründeki SAVEGAME. Her silahın cephanesi. Önce oyunu kapatın.
+
+Investigators
+= Araştırmacılar
+
+lastTurn.data and levelStart.data. The health of each investigator. Close the game first.
+= lastTurn.data ve levelStart.data. Her araştırmacının sağlığı. Önce oyunu kapatın.
+
+CWMD.sav. The ammo of the weapons carried. Close the game first.
+= CWMD.sav. Taşınan silahların cephanesi. Önce oyunu kapatın.
+
+Profile_<name>_PlayerState.dpt and Profile_<name>_GroupState.dat. Health and the ammo of each weapon. Change both files the same way. Close the game first.
+= Profile_<name>_PlayerState.dpt ve Profile_<name>_GroupState.dat. Sağlık ve her silahın cephanesi. İki dosyayı da aynı şekilde değiştirin. Önce oyunu kapatın.
+
+save.<number> from the saves folder. The day, the restarts and what has happened today. Close the game first.
+= saves klasöründeki save.<number>. Gün, yeniden başlatmalar ve bugün olanlar. Önce oyunu kapatın.
+
+A .sav or .dsv file of the Nintendo DS game. Gold, the bank, and the experience, HP and MP of each character in every slot. Close the emulator first.
+= Nintendo DS oyununun .sav veya .dsv dosyası. Her slottaki altın, banka ve her karakterin deneyimi, HP'si ve MP'si. Önce emülatörü kapatın.
+
+Gold coins in the bank
+= Bankadaki altın paralar
+
+player_a.dat from GTADATA. The best score of each player in every chapter. A chapter with -1 is still closed. Close the game first.
+= GTADATA içindeki player_a.dat. Her oyuncunun her bölümdeki en iyi puanı. -1 olan bölüm hâlâ kapalıdır. Önce oyunu kapatın.
+
+HTICSAV<number>.HSG. Health, armor, ammo, weapons, keys and the artifacts carried. Close the game first.
+= HTICSAV<number>.HSG. Sağlık, zırh, cephane, silahlar, anahtarlar ve taşınan artefaktlar. Önce oyunu kapatın.
+
+CAM_, CAR_ and LOW_ saves from PlayersProfiles, also those of Sabre Squadron. The seven skills of each soldier, from 0 to 100, in the order the save keeps them. Close the game first.
+= PlayersProfiles içindeki CAM_, CAR_ ve LOW_ kayıtları, Sabre Squadron kayıtları da dahil. Her askerin 0 ile 100 arasındaki yedi yeteneği, kayıttaki sırayla. Önce oyunu kapatın.
+
+userState.hcsf. Arcade mode, Christina and the highest difficulty of each finished level. Close the game first.
+= userState.hcsf. Arcade modu, Christina ve biten her seviyenin en yüksek zorluğu. Önce oyunu kapatın.
+
+savedata0_y0.dat holds the career: money, fans, cars and team. savedata0_ag.dat holds the wins and races. Close the game first.
+= savedata0_y0.dat kariyeri tutar: para, hayranlar, arabalar ve ekip. savedata0_ag.dat galibiyetleri ve yarışları tutar. Önce oyunu kapatın.
+
+Money earned in all
+= Toplam kazanılan para
+
+Built for
+= Yapım amacı
+
+Aerodynamics
+= Aerodinamik
+
+OL_<date>.sav. The batteries for the camera and how full the one in it is. Close the game first.
+= OL_<date>.sav. Kameranın pilleri ve takılı pilin doluluğu. Önce oyunu kapatın.
+
+Battery charge (%)
+= Pil doluluğu (%)
+
+Last checkpoint
+= Son kontrol noktası
+
+Save - <date>.bytes. The drachmas in the treasury. Close the game first.
+= Save - <date>.bytes. Hazinedeki drahmiler. Önce oyunu kapatın.
+
+Drachmas
+= Drahmiler
+
+vip<number>.sav. The score. Close the game first.
+= vip<number>.sav. Puan. Önce oyunu kapatın.
+
+Computer
+= Bilgisayar
+
+First meeting held
+= İlk karşılaşma oldu
+
+Worked today
+= Bugün çalışıldı
+
+Weapon ordered
+= Silah sipariş edildi
+
+Knife received
+= Bıçak alındı
+
+Owl dead
+= Baykuş öldü
+
+No armor
+= Zırh yok
+
+Silver Shield
+= Gümüş Kalkan
+
+Enchanted Shield
+= Büyülü Kalkan
+
+Ring of Invincibility
+= Yenilmezlik Yüzüğü
+
+Shadowsphere
+= Gölge Küresi
+
+Quartz Flask
+= Kuvars Şişe
+
+Mystic Urn
+= Mistik Kavanoz
+
+Time Bomb of the Ancients
+= Kadimlerin Saatli Bombası
+
+Wings of Wrath
+= Gazap Kanatları
+
+Chaos Device
+= Kaos Aygıtı
+
+Ethereal Crossbow
+= Ruhani Arbalet
+
+Dragon Claw
+= Ejder Pençesi
+
+Phoenix Rod
+= Anka Asası
+
+Firemace
+= Ateş Gürzü
+
+Gauntlets of the Necromancer
+= Ölü Çağıranın Eldivenleri
+
+Elven Wand
+= Elf Asası
+
+Wand crystals
+= Asa kristalleri
+
+Ethereal arrows
+= Ruhani oklar
+
+Claw orbs
+= Pençe küreleri
+
+Hellstaff runes
+= Cehennem asası rünleri
+
+Phoenix orbs
+= Anka küreleri
+
+Mace spheres
+= Gürz küreleri
+
+Yellow key
+= Sarı anahtar
+
+Green key
+= Yeşil anahtar
+
+Blue key
+= Mavi anahtar
+
+Arcade mode
+= Arcade modu
+
+Christina
+= Christina
+
+Game screen: money of all four airlines
+= Oyun ekranı: dört havayolunun parası
+
+Game screen: ammo of every weapon carried
+= Oyun ekranı: taşınan her silahın cephanesi
+
+Game screen: health of each investigator
+= Oyun ekranı: her araştırmacının sağlığı
+
+Game screen: ammo of the weapons carried
+= Oyun ekranı: taşınan silahların cephanesi
+
+Game screen: health and the ammo of each weapon
+= Oyun ekranı: sağlık ve her silahın cephanesi
+
+Game screen: day, restarts and the events of the day
+= Oyun ekranı: gün, yeniden başlatmalar ve günün olayları
+
+Game screen: gold, bank, and the experience, HP and MP of each character in every slot
+= Oyun ekranı: her slottaki altın, banka ve her karakterin deneyimi, HP'si ve MP'si
+
+Game screen: best score of each player in every chapter
+= Oyun ekranı: her oyuncunun her bölümdeki en iyi puanı
+
+<game folder>\\GTADATA\\uk
+= <oyun klasörü>\GTADATA\uk
+
+Game screen: health, armor, ammo, weapons, keys and artifacts
+= Oyun ekranı: sağlık, zırh, cephane, silahlar, anahtarlar ve artefaktlar
+
+Game screen: skills of each soldier, also in Sabre Squadron
+= Oyun ekranı: her askerin yetenekleri, Sabre Squadron dahil
+
+<game folder>\\PlayersProfiles\\<name>
+= <oyun klasörü>\PlayersProfiles\<ad>
+
+Game screen: arcade mode, Christina and the highest difficulty of each finished level
+= Oyun ekranı: arcade modu, Christina ve biten her seviyenin en yüksek zorluğu
+
+Game screen: career money, fans, cars and team, and the wins and races
+= Oyun ekranı: kariyer parası, hayranlar, arabalar ve ekip ile galibiyetler ve yarışlar
+
+Game screen: camera batteries and how full the one in it is
+= Oyun ekranı: kameranın pilleri ve takılı pilin doluluğu
+
+Game screen: drachmas in the treasury
+= Oyun ekranı: hazinedeki drahmiler
+
+Game screen: score
+= Oyun ekranı: puan
+
+save_<number>.sav. Money, and unlimited money on or off. Close the game first.
+= save_<number>.sav. Para ve sınırsız para açık ya da kapalı. Önce oyunu kapatın.
+
+playerData.deq. Which of the eight levels are unlocked. Close the game first.
+= playerData.deq. Sekiz seviyeden hangilerinin açık olduğu. Önce oyunu kapatın.
+
+savegame<number>.dat. Which levels are open and finished. Close the game first.
+= savegame<number>.dat. Hangi seviyelerin açık ve bitmiş olduğu. Önce oyunu kapatın.
+
+Last open level
+= Son açık seviye
+
+Next level open
+= Sonraki seviye açık
+
+All cats found
+= Tüm kediler bulundu
+
+All collectibles found
+= Tüm koleksiyon parçaları bulundu
+
+Game screen: which of the eight levels are unlocked
+= Oyun ekranı: sekiz seviyeden hangilerinin açık olduğu
+
+Game screen: levels open and finished
+= Oyun ekranı: açık ve bitmiş seviyeler

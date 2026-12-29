@@ -2,41 +2,71 @@
 //! short file each.
 
 use super::Format;
+use serde_json::Value;
+use std::sync::Arc;
 
+mod airline_tycoon;
+mod city_car_driving2;
+mod conspiracy_wmd;
+mod constantine;
+mod cthulhu_wasted_land;
 mod deaths_gambit;
 mod deathwatch;
+mod dinner_with_an_owl;
 mod gris;
+mod gta_london;
+mod heretic;
+mod hidden_dangerous2;
 mod hunting_unlimited;
 mod jaws_unleashed;
 mod mad_riders;
 mod magicka;
+mod mayhem_brawler;
 mod mega_man_x8;
+mod nascar_heat3;
 mod ninja_gaiden_4;
 mod one_piece_uwr;
+mod outlast;
 mod river_city_ransom;
 mod sanguo_lizhi_zhuan_2;
 mod sudden_strike_4;
 mod thea;
+mod theos;
+mod vip;
 mod virtual_city;
 mod walking_dead_si;
 mod wild_eight;
 mod xin_shenqi_3;
 
 pub const READERS: &[Format] = &[
+    (airline_tycoon::looks, airline_tycoon::parse),
+    (city_car_driving2::looks, city_car_driving2::parse),
+    (conspiracy_wmd::looks, conspiracy_wmd::parse),
+    (constantine::looks, constantine::parse),
+    (cthulhu_wasted_land::looks, cthulhu_wasted_land::parse),
     (deaths_gambit::looks, deaths_gambit::parse),
     (deathwatch::looks, deathwatch::parse),
+    (dinner_with_an_owl::looks, dinner_with_an_owl::parse),
     (gris::looks, gris::parse),
+    (gta_london::looks, gta_london::parse),
+    (heretic::looks, heretic::parse),
+    (hidden_dangerous2::looks, hidden_dangerous2::parse),
     (hunting_unlimited::looks, hunting_unlimited::parse),
     (jaws_unleashed::looks, jaws_unleashed::parse),
     (mad_riders::looks, mad_riders::parse),
     (magicka::looks, magicka::parse),
+    (mayhem_brawler::looks, mayhem_brawler::parse),
     (mega_man_x8::looks, mega_man_x8::parse),
+    (nascar_heat3::looks, nascar_heat3::parse),
     (ninja_gaiden_4::looks, ninja_gaiden_4::parse),
     (one_piece_uwr::looks, one_piece_uwr::parse),
+    (outlast::looks, outlast::parse),
     (river_city_ransom::looks, river_city_ransom::parse),
     (sanguo_lizhi_zhuan_2::looks, sanguo_lizhi_zhuan_2::parse),
     (sudden_strike_4::looks, sudden_strike_4::parse),
     (thea::looks, thea::parse),
+    (theos::looks, theos::parse),
+    (vip::looks, vip::parse),
     (virtual_city::looks, virtual_city::parse),
     (walking_dead_si::looks, walking_dead_si::parse),
     (wild_eight::looks, wild_eight::parse),
@@ -98,4 +128,16 @@ impl<'a> Walk<'a> {
         let n = self.u32()?;
         self.utf8(n as usize)
     }
+}
+
+/// The last step for a save whose content is a JSON text: every tag is the pointer to a value.
+/// All other values keep the text the game wrote.
+fn set_json(d: &mut Vec<u8>, changes: &[(Arc<str>, String)]) -> Result<(), String> {
+    let text = std::str::from_utf8(d).map_err(|_| ODD)?;
+    let mut v: Value = serde_json::from_str(text).map_err(|_| ODD)?;
+    for (at, now) in changes {
+        *v.pointer_mut(at).ok_or(ODD)? = serde_json::from_str(now).map_err(|_| ODD)?;
+    }
+    *d = crate::json_text::rewrite(text, &v).ok_or(ODD)?.into_bytes();
+    Ok(())
 }

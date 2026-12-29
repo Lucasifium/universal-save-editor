@@ -25,6 +25,7 @@
 - Red Dead Redemption 2: PlayStation 4 saves open and edit.
 - Resident Evil 0 and Resident Evil HD Remaster: Switch saves open and edit.
 - Resident Evil 5 and 6: PlayStation 4 saves open and edit.
+- New games: Airline Tycoon First Class, Army of Two (PlayStation 3), Call of Cthulhu: The Wasted Land, City Car Driving 2.0, Conspiracy: Weapons of Mass Destruction, Constantine, Creepy Tale, Dinner With an Owl, Dragon Quest VI (Nintendo DS), Grand Theft Auto: London 1969, Heretic, Hidden & Dangerous 2 (with Sabre Squadron), Hidden Paws, Mayhem Brawler, NASCAR Heat 3, Outlast, Theos: Cities of Myth and V.I.P.
 - New games: 10 Million Pixels, A Juggler's Tale, BIOS, Bright Memory, Cloud Cutter, DC's Justice League: Cosmic Chaos, Deer Hunter: Reloaded, Doors: Paradox, Frontline Zed, Gemini: Heroes Reborn, Hoa, Lego Builder's Journey, Metal Garden, REZ PLZ, Serial Cleaner, Slotbound and The Long Return.
 - New game screens for Antonball Deluxe, Astrea, Clickpocalypse II, Dressmaker, Dustland Delivery, EverSiege, Godzilla: Destroy All Monsters Melee Remastered, Hoop Land, Ikenfell, Invokyr, Pokémon Gamma Emerald, Sonic Project '06, theHunter: Primal, Tidy Up Together and Tunnet, and Bounty of One's gold nuggets.
 - SpongeBob: Battle for Bikini Bottom Rehydrated: a save with no socks yet opens on the game's screen.

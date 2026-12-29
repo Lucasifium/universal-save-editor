@@ -72791,3 +72791,252 @@ Leaflets
 
 switchini.txt (title id 0100B4D012490000)
 = switchini.txt (ID de título 0100B4D012490000)
+
+Airlines
+= Aerolíneas
+
+Game<number>.dat from the savegame folder. The money of all four airlines. Close the game first.
+= Game<number>.dat de la carpeta savegame. El dinero de las cuatro aerolíneas. Cierra primero el juego.
+
+SAVEGAME from the folder of the PlayStation 3 save. The ammo of each weapon. Close the game first.
+= SAVEGAME de la carpeta de la partida de PlayStation 3. La munición de cada arma. Cierra primero el juego.
+
+Investigators
+= Investigadores
+
+lastTurn.data and levelStart.data. The health of each investigator. Close the game first.
+= lastTurn.data y levelStart.data. La salud de cada investigador. Cierra primero el juego.
+
+CWMD.sav. The ammo of the weapons carried. Close the game first.
+= CWMD.sav. La munición de las armas que llevas. Cierra primero el juego.
+
+Profile_<name>_PlayerState.dpt and Profile_<name>_GroupState.dat. Health and the ammo of each weapon. Change both files the same way. Close the game first.
+= Profile_<name>_PlayerState.dpt y Profile_<name>_GroupState.dat. La salud y la munición de cada arma. Cambia los dos archivos de la misma forma. Cierra primero el juego.
+
+save.<number> from the saves folder. The day, the restarts and what has happened today. Close the game first.
+= save.<number> de la carpeta saves. El día, los reinicios y lo que ha pasado hoy. Cierra primero el juego.
+
+A .sav or .dsv file of the Nintendo DS game. Gold, the bank, and the experience, HP and MP of each character in every slot. Close the emulator first.
+= Un archivo .sav o .dsv del juego de Nintendo DS. El oro, el banco y la experiencia, los PV y los PM de cada personaje en cada ranura. Cierra primero el emulador.
+
+Gold coins in the bank
+= Monedas de oro en el banco
+
+player_a.dat from GTADATA. The best score of each player in every chapter. A chapter with -1 is still closed. Close the game first.
+= player_a.dat de GTADATA. La mejor puntuación de cada jugador en cada capítulo. Un capítulo con -1 sigue cerrado. Cierra primero el juego.
+
+HTICSAV<number>.HSG. Health, armor, ammo, weapons, keys and the artifacts carried. Close the game first.
+= HTICSAV<number>.HSG. Salud, armadura, munición, armas, llaves y los artefactos que llevas. Cierra primero el juego.
+
+CAM_, CAR_ and LOW_ saves from PlayersProfiles, also those of Sabre Squadron. The seven skills of each soldier, from 0 to 100, in the order the save keeps them. Close the game first.
+= Partidas CAM_, CAR_ y LOW_ de PlayersProfiles, también las de Sabre Squadron. Las siete habilidades de cada soldado, de 0 a 100, en el orden en que las guarda la partida. Cierra primero el juego.
+
+userState.hcsf. Arcade mode, Christina and the highest difficulty of each finished level. Close the game first.
+= userState.hcsf. El modo arcade, Christina y la dificultad más alta de cada nivel terminado. Cierra primero el juego.
+
+savedata0_y0.dat holds the career: money, fans, cars and team. savedata0_ag.dat holds the wins and races. Close the game first.
+= savedata0_y0.dat guarda la carrera: dinero, aficionados, coches y equipo. savedata0_ag.dat guarda las victorias y las carreras. Cierra primero el juego.
+
+Money earned in all
+= Dinero ganado en total
+
+Built for
+= Hecho para
+
+Aerodynamics
+= Aerodinámica
+
+OL_<date>.sav. The batteries for the camera and how full the one in it is. Close the game first.
+= OL_<date>.sav. Las baterías de la cámara y la carga de la que está puesta. Cierra primero el juego.
+
+Battery charge (%)
+= Carga de la batería (%)
+
+Last checkpoint
+= Último punto de control
+
+Save - <date>.bytes. The drachmas in the treasury. Close the game first.
+= Save - <date>.bytes. Los dracmas del tesoro. Cierra primero el juego.
+
+Drachmas
+= Dracmas
+
+vip<number>.sav. The score. Close the game first.
+= vip<number>.sav. La puntuación. Cierra primero el juego.
+
+Computer
+= Ordenador
+
+First meeting held
+= Primer encuentro ocurrido
+
+Worked today
+= Ha trabajado hoy
+
+Weapon ordered
+= Arma pedida
+
+Knife received
+= Cuchillo recibido
+
+Owl dead
+= Búho muerto
+
+No armor
+= Sin armadura
+
+Silver Shield
+= Escudo de plata
+
+Enchanted Shield
+= Escudo encantado
+
+Ring of Invincibility
+= Anillo de invencibilidad
+
+Shadowsphere
+= Esfera de sombra
+
+Quartz Flask
+= Frasco de cuarzo
+
+Mystic Urn
+= Urna mística
+
+Time Bomb of the Ancients
+= Bomba de tiempo de los antiguos
+
+Wings of Wrath
+= Alas de la ira
+
+Chaos Device
+= Dispositivo del caos
+
+Ethereal Crossbow
+= Ballesta etérea
+
+Dragon Claw
+= Garra de dragón
+
+Phoenix Rod
+= Vara del fénix
+
+Firemace
+= Maza de fuego
+
+Gauntlets of the Necromancer
+= Guanteletes del nigromante
+
+Elven Wand
+= Varita élfica
+
+Wand crystals
+= Cristales de varita
+
+Ethereal arrows
+= Flechas etéreas
+
+Claw orbs
+= Orbes de garra
+
+Hellstaff runes
+= Runas del báculo infernal
+
+Phoenix orbs
+= Orbes del fénix
+
+Mace spheres
+= Esferas de maza
+
+Yellow key
+= Llave amarilla
+
+Green key
+= Llave verde
+
+Blue key
+= Llave azul
+
+Arcade mode
+= Modo arcade
+
+Christina
+= Christina
+
+Game screen: money of all four airlines
+= Pantalla del juego: el dinero de las cuatro aerolíneas
+
+Game screen: ammo of every weapon carried
+= Pantalla del juego: la munición de cada arma que llevas
+
+Game screen: health of each investigator
+= Pantalla del juego: la salud de cada investigador
+
+Game screen: ammo of the weapons carried
+= Pantalla del juego: la munición de las armas que llevas
+
+Game screen: health and the ammo of each weapon
+= Pantalla del juego: la salud y la munición de cada arma
+
+Game screen: day, restarts and the events of the day
+= Pantalla del juego: el día, los reinicios y los sucesos del día
+
+Game screen: gold, bank, and the experience, HP and MP of each character in every slot
+= Pantalla del juego: el oro, el banco y la experiencia, los PV y los PM de cada personaje en cada ranura
+
+Game screen: best score of each player in every chapter
+= Pantalla del juego: la mejor puntuación de cada jugador en cada capítulo
+
+<game folder>\\GTADATA\\uk
+= <carpeta del juego>\GTADATA\uk
+
+Game screen: health, armor, ammo, weapons, keys and artifacts
+= Pantalla del juego: salud, armadura, munición, armas, llaves y artefactos
+
+Game screen: skills of each soldier, also in Sabre Squadron
+= Pantalla del juego: las habilidades de cada soldado, también en Sabre Squadron
+
+<game folder>\\PlayersProfiles\\<name>
+= <carpeta del juego>\PlayersProfiles\<nombre>
+
+Game screen: arcade mode, Christina and the highest difficulty of each finished level
+= Pantalla del juego: el modo arcade, Christina y la dificultad más alta de cada nivel terminado
+
+Game screen: career money, fans, cars and team, and the wins and races
+= Pantalla del juego: el dinero, los aficionados, los coches y el equipo de la carrera, y las victorias y las carreras
+
+Game screen: camera batteries and how full the one in it is
+= Pantalla del juego: las baterías de la cámara y la carga de la que está puesta
+
+Game screen: drachmas in the treasury
+= Pantalla del juego: los dracmas del tesoro
+
+Game screen: score
+= Pantalla del juego: la puntuación
+
+save_<number>.sav. Money, and unlimited money on or off. Close the game first.
+= save_<number>.sav. El dinero, y el dinero ilimitado activado o no. Cierra primero el juego.
+
+playerData.deq. Which of the eight levels are unlocked. Close the game first.
+= playerData.deq. Cuáles de los ocho niveles están desbloqueados. Cierra primero el juego.
+
+savegame<number>.dat. Which levels are open and finished. Close the game first.
+= savegame<number>.dat. Qué niveles están abiertos y terminados. Cierra primero el juego.
+
+Last open level
+= Último nivel abierto
+
+Next level open
+= Siguiente nivel abierto
+
+All cats found
+= Todos los gatos encontrados
+
+All collectibles found
+= Todos los coleccionables encontrados
+
+Game screen: which of the eight levels are unlocked
+= Pantalla del juego: cuáles de los ocho niveles están desbloqueados
+
+Game screen: levels open and finished
+= Pantalla del juego: niveles abiertos y terminados

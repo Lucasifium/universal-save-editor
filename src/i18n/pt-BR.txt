@@ -72792,3 +72792,252 @@ Leaflets
 
 switchini.txt (title id 0100B4D012490000)
 = switchini.txt (ID do título 0100B4D012490000)
+
+Airlines
+= Companhias aéreas
+
+Game<number>.dat from the savegame folder. The money of all four airlines. Close the game first.
+= Game<number>.dat da pasta savegame. O dinheiro das quatro companhias aéreas. Feche o jogo primeiro.
+
+SAVEGAME from the folder of the PlayStation 3 save. The ammo of each weapon. Close the game first.
+= SAVEGAME da pasta do save de PlayStation 3. A munição de cada arma. Feche o jogo primeiro.
+
+Investigators
+= Investigadores
+
+lastTurn.data and levelStart.data. The health of each investigator. Close the game first.
+= lastTurn.data e levelStart.data. A saúde de cada investigador. Feche o jogo primeiro.
+
+CWMD.sav. The ammo of the weapons carried. Close the game first.
+= CWMD.sav. A munição das armas carregadas. Feche o jogo primeiro.
+
+Profile_<name>_PlayerState.dpt and Profile_<name>_GroupState.dat. Health and the ammo of each weapon. Change both files the same way. Close the game first.
+= Profile_<name>_PlayerState.dpt e Profile_<name>_GroupState.dat. A saúde e a munição de cada arma. Altere os dois arquivos da mesma forma. Feche o jogo primeiro.
+
+save.<number> from the saves folder. The day, the restarts and what has happened today. Close the game first.
+= save.<number> da pasta saves. O dia, os reinícios e o que aconteceu hoje. Feche o jogo primeiro.
+
+A .sav or .dsv file of the Nintendo DS game. Gold, the bank, and the experience, HP and MP of each character in every slot. Close the emulator first.
+= Um arquivo .sav ou .dsv do jogo de Nintendo DS. O ouro, o banco e a experiência, o HP e o MP de cada personagem em cada slot. Feche o emulador primeiro.
+
+Gold coins in the bank
+= Moedas de ouro no banco
+
+player_a.dat from GTADATA. The best score of each player in every chapter. A chapter with -1 is still closed. Close the game first.
+= player_a.dat de GTADATA. A melhor pontuação de cada jogador em cada capítulo. Um capítulo com -1 ainda está fechado. Feche o jogo primeiro.
+
+HTICSAV<number>.HSG. Health, armor, ammo, weapons, keys and the artifacts carried. Close the game first.
+= HTICSAV<number>.HSG. Saúde, armadura, munição, armas, chaves e os artefatos carregados. Feche o jogo primeiro.
+
+CAM_, CAR_ and LOW_ saves from PlayersProfiles, also those of Sabre Squadron. The seven skills of each soldier, from 0 to 100, in the order the save keeps them. Close the game first.
+= Saves CAM_, CAR_ e LOW_ de PlayersProfiles, também os de Sabre Squadron. As sete habilidades de cada soldado, de 0 a 100, na ordem em que o save as guarda. Feche o jogo primeiro.
+
+userState.hcsf. Arcade mode, Christina and the highest difficulty of each finished level. Close the game first.
+= userState.hcsf. O modo arcade, Christina e a maior dificuldade de cada fase concluída. Feche o jogo primeiro.
+
+savedata0_y0.dat holds the career: money, fans, cars and team. savedata0_ag.dat holds the wins and races. Close the game first.
+= savedata0_y0.dat guarda a carreira: dinheiro, fãs, carros e equipe. savedata0_ag.dat guarda as vitórias e as corridas. Feche o jogo primeiro.
+
+Money earned in all
+= Dinheiro ganho no total
+
+Built for
+= Feito para
+
+Aerodynamics
+= Aerodinâmica
+
+OL_<date>.sav. The batteries for the camera and how full the one in it is. Close the game first.
+= OL_<date>.sav. As baterias da câmera e a carga da que está nela. Feche o jogo primeiro.
+
+Battery charge (%)
+= Carga da bateria (%)
+
+Last checkpoint
+= Último ponto de controle
+
+Save - <date>.bytes. The drachmas in the treasury. Close the game first.
+= Save - <date>.bytes. Os dracmas do tesouro. Feche o jogo primeiro.
+
+Drachmas
+= Dracmas
+
+vip<number>.sav. The score. Close the game first.
+= vip<number>.sav. A pontuação. Feche o jogo primeiro.
+
+Computer
+= Computador
+
+First meeting held
+= Primeiro encontro ocorrido
+
+Worked today
+= Trabalhou hoje
+
+Weapon ordered
+= Arma encomendada
+
+Knife received
+= Faca recebida
+
+Owl dead
+= Coruja morta
+
+No armor
+= Sem armadura
+
+Silver Shield
+= Escudo de prata
+
+Enchanted Shield
+= Escudo encantado
+
+Ring of Invincibility
+= Anel da invencibilidade
+
+Shadowsphere
+= Esfera das sombras
+
+Quartz Flask
+= Frasco de quartzo
+
+Mystic Urn
+= Urna mística
+
+Time Bomb of the Ancients
+= Bomba-relógio dos antigos
+
+Wings of Wrath
+= Asas da ira
+
+Chaos Device
+= Dispositivo do caos
+
+Ethereal Crossbow
+= Besta etérea
+
+Dragon Claw
+= Garra do dragão
+
+Phoenix Rod
+= Vara da fênix
+
+Firemace
+= Maça de fogo
+
+Gauntlets of the Necromancer
+= Manoplas do necromante
+
+Elven Wand
+= Varinha élfica
+
+Wand crystals
+= Cristais da varinha
+
+Ethereal arrows
+= Flechas etéreas
+
+Claw orbs
+= Orbes da garra
+
+Hellstaff runes
+= Runas do cajado infernal
+
+Phoenix orbs
+= Orbes da fênix
+
+Mace spheres
+= Esferas da maça
+
+Yellow key
+= Chave amarela
+
+Green key
+= Chave verde
+
+Blue key
+= Chave azul
+
+Arcade mode
+= Modo arcade
+
+Christina
+= Christina
+
+Game screen: money of all four airlines
+= Tela do jogo: o dinheiro das quatro companhias aéreas
+
+Game screen: ammo of every weapon carried
+= Tela do jogo: a munição de cada arma carregada
+
+Game screen: health of each investigator
+= Tela do jogo: a saúde de cada investigador
+
+Game screen: ammo of the weapons carried
+= Tela do jogo: a munição das armas carregadas
+
+Game screen: health and the ammo of each weapon
+= Tela do jogo: a saúde e a munição de cada arma
+
+Game screen: day, restarts and the events of the day
+= Tela do jogo: o dia, os reinícios e os acontecimentos do dia
+
+Game screen: gold, bank, and the experience, HP and MP of each character in every slot
+= Tela do jogo: o ouro, o banco e a experiência, o HP e o MP de cada personagem em cada slot
+
+Game screen: best score of each player in every chapter
+= Tela do jogo: a melhor pontuação de cada jogador em cada capítulo
+
+<game folder>\\GTADATA\\uk
+= <pasta do jogo>\GTADATA\uk
+
+Game screen: health, armor, ammo, weapons, keys and artifacts
+= Tela do jogo: saúde, armadura, munição, armas, chaves e artefatos
+
+Game screen: skills of each soldier, also in Sabre Squadron
+= Tela do jogo: as habilidades de cada soldado, também em Sabre Squadron
+
+<game folder>\\PlayersProfiles\\<name>
+= <pasta do jogo>\PlayersProfiles\<nome>
+
+Game screen: arcade mode, Christina and the highest difficulty of each finished level
+= Tela do jogo: o modo arcade, Christina e a maior dificuldade de cada fase concluída
+
+Game screen: career money, fans, cars and team, and the wins and races
+= Tela do jogo: o dinheiro, os fãs, os carros e a equipe da carreira, e as vitórias e as corridas
+
+Game screen: camera batteries and how full the one in it is
+= Tela do jogo: as baterias da câmera e a carga da que está nela
+
+Game screen: drachmas in the treasury
+= Tela do jogo: os dracmas do tesouro
+
+Game screen: score
+= Tela do jogo: a pontuação
+
+save_<number>.sav. Money, and unlimited money on or off. Close the game first.
+= save_<number>.sav. O dinheiro, e o dinheiro ilimitado ligado ou não. Feche o jogo primeiro.
+
+playerData.deq. Which of the eight levels are unlocked. Close the game first.
+= playerData.deq. Quais das oito fases estão desbloqueadas. Feche o jogo primeiro.
+
+savegame<number>.dat. Which levels are open and finished. Close the game first.
+= savegame<number>.dat. Quais fases estão abertas e concluídas. Feche o jogo primeiro.
+
+Last open level
+= Última fase aberta
+
+Next level open
+= Próxima fase aberta
+
+All cats found
+= Todos os gatos encontrados
+
+All collectibles found
+= Todos os colecionáveis encontrados
+
+Game screen: which of the eight levels are unlocked
+= Tela do jogo: quais das oito fases estão desbloqueadas
+
+Game screen: levels open and finished
+= Tela do jogo: fases abertas e concluídas

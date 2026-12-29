@@ -1,0 +1,19 @@
+name = "Grand Theft Auto: London 1969"
+tab = "Players"
+accent = [200, 40, 50]
+kind = "Grand Theft Auto: London 1969 players"
+markers = ["/Players", "/Save/Player"]
+subtitle = '''player_a.dat from GTADATA. The best score of each player in every chapter. A chapter with -1 is still closed. Close the game first.'''
+tiles = [
+    ["Player", "/Save/Player"],
+]
+
+[[tables]]
+title = "Players"
+path = "/Players"
+cols = [
+    ["Chapter 1", "/Chapter 1"],
+    ["Chapter 2", "/Chapter 2"],
+    ["Chapter 3", "/Chapter 3"],
+    ["Chapter 4", "/Chapter 4"],
+]
