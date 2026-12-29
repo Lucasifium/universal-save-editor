@@ -514,6 +514,11 @@ fn nested_rows(root: &Value, path: &str) -> Option<(String, Vec<String>)> {
     Some((base.to_string(), rows))
 }
 
+#[cfg(test)]
+pub(crate) fn table_rows(root: &Value, path: &str) -> usize {
+    nested_rows(root, path).map_or(0, |(_, rows)| rows.len())
+}
+
 /// The objects in an array or an object, each with its pointer step.
 fn children(v: &Value) -> Vec<(String, &Value)> {
     match v {

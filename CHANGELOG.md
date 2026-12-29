@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- New game: Lara Croft and the Guardian of Light (levels, weapons, artifacts and relics).
+- New screen: Star Fox 64 for the Nintendo 64 (planets, medals and sound options).
+- New screen: Disney Epic Mickey for the Wii (e-tickets, health, paint, thinner and sketches).
 - New console game: Hyrule Warriors (rupees, characters, materials and adventure map items).
 - New console game: Hyrule Warriors: Definitive Edition (rupees, characters and materials).
 - New console game: Hyrule Warriors Legends (rupees, characters and materials).
