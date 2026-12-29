@@ -470,7 +470,8 @@ impl Table {
 
     fn values(&self, b: &mut Builder, slot: Option<&str>, start: usize) -> Result<(), String> {
         let mut lists: Lists = HashMap::new();
-        let mut block: Vec<(String, usize)> = vec![];
+        // The records of the block that the lines are in.
+        let mut block: Option<Vec<(String, usize)>> = None;
         for line in self.text.lines().filter(|l| !l.is_empty() && !l.starts_with('!')) {
             let bad = || format!("bad line: {line}");
             if let Some(l) = line.strip_prefix('@') {
@@ -488,13 +489,13 @@ impl Table {
                 let name = name.split('|').next().unwrap_or("");
                 f.next();
                 let (Some(at), Some(stride)) = (hex(f.next()), hex(f.next())) else {
-                    block.clear();
+                    block = None;
                     continue;
                 };
                 let at_of = |x: &str| -> Option<(usize, usize)> { x.split_once(':').and_then(|(o, ty)| Some((hex(Some(o))?, width(ty)?))) };
                 let (mut used, mut names) = (None, None);
                 let mut seen = vec![];
-                block.clear();
+                let mut records = vec![];
                 for part in f {
                     if let Some(x) = part.strip_prefix('?') {
                         used = Some(at_of(x).ok_or_else(bad)?);
@@ -509,16 +510,17 @@ impl Table {
                         }
                         let named = names.and_then(|(l, u)| read(u).and_then(|id| l.iter().find(|x| x.1 == id)));
                         let who = super::fields::unique(&mut seen, named.map_or(who, |x| &x.0));
-                        block.push((format!("{name}>{who}>"), from));
+                        records.push((format!("{name}>{who}>"), from));
                     }
                 }
+                block = Some(records);
                 continue;
             }
             let (Some(path), Some(at), Some(ty)) = (f.next(), hex(f.next()), f.next()) else { return Err(bad()) };
             let limits = f.next().unwrap_or("");
             let copies = f.next().map(|c| c.split(',').map(|x| hex(Some(x))).collect::<Option<Vec<_>>>().ok_or_else(bad)).transpose()?.unwrap_or_default();
             let one = [(String::new(), 0)];
-            for (who, base) in if block.is_empty() { &one[..] } else { &block[..] } {
+            for (who, base) in block.as_deref().unwrap_or(&one) {
                 let path = format!("{who}{path}");
                 value(b, slot, &path, start + base + at, ty, limits, &lists)?;
                 for c in &copies {
@@ -666,6 +668,12 @@ mod tests {
             }
             for s in d[first[0]..].chunks_mut(len).take(count) {
                 fill(&t.checks, s);
+                // Someone in the first record of a block that leaves out the empty ones.
+                for line in t.text.lines().filter(|l| l.starts_with('%') && l.contains("|?")) {
+                    let f: Vec<&str> = line.split('|').collect();
+                    let used = f[3].trim_start_matches('?').split(':').next();
+                    s[hex(Some(f[1])).unwrap() + hex(used).unwrap()] = 1;
+                }
                 t.sums.iter().for_each(|x| x.write(s, t.big, &t.skip));
             }
             fill(&t.file_checks, &mut d);
@@ -684,7 +692,10 @@ mod tests {
             let doc = open(&d).unwrap_or_else(|| panic!("{kind}"));
             assert_eq!((doc.kind_name.as_str(), doc.to_bytes().unwrap()), (kind, d.clone()));
             // An empty file of the same length is nobody's save, though its sum is right.
-            assert!(open(&vec![0; d.len()]).is_none(), "{kind}");
+            // Nor is a cartridge that was only ever filled with one byte.
+            for x in [0, 0x5F, 0x60, 0x80, 0xFF] {
+                assert!(open(&vec![x; d.len()]).is_none(), "{kind} filled with {x}");
+            }
             assert!(open(&d[1..]).is_none(), "{kind}");
             crate::edit_fuzz::edits_hold(kind, &d, 30);
         }

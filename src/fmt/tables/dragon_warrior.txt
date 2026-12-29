@@ -2,6 +2,7 @@
 !size|2000
 !slots|140|3|68
 !is|1a|c8c8c8c8
+!not|17|u8
 !copy|20|20|9
 !crc16b|0|1e|1e
 @item|0=Empty|1=Torch|2=Fairy Water|3=Wings|4=Dragon's Scale|5=Fairy Flute|6=Fighter's Ring|7=Erdrick's Token|8=Gwaelin's Love|9=Cursed Belt|10=Silver Harp|11=Death Necklace|12=Stones of Sunlight|13=Staff of Rain|14=Rainbow Drop
