@@ -1,4 +1,4 @@
-//! Spyro the Dragon and Crash Bandicoot: Warped on the first PlayStation, and The Lord of the
+//! Spyro the Dragon, Crash Bandicoot 2 and Crash Bandicoot: Warped on the first PlayStation, and The Lord of the
 //! Rings: The Return of the King, Star Wars: The Force Unleashed and Burnout Revenge on the
 //! second, for the same table (see the parent modules).
 
@@ -8,6 +8,7 @@ use crate::fmt::ps1::{extra_frames, is_save};
 use crate::fmt::crc32;
 
 pub const SPYRO: &str = "Spyro the Dragon save";
+pub const CORTEX: &str = "Crash Bandicoot 2 save";
 pub const WARPED: &str = "Crash Bandicoot: Warped save";
 pub const RETURN: &str = "The Lord of the Rings: The Return of the King save";
 pub const UNLEASHED: &str = "Star Wars: The Force Unleashed save";
@@ -44,17 +45,21 @@ fn dragon_sum(d: &[u8]) -> u32 {
     d[DRAGON].iter().map(|b| u32::from(*b)).sum()
 }
 
-/// Where the sum of a Warped save is.
-const WARPED_SUM: usize = 0x24;
+/// Where the sum of a Crash Bandicoot 2 or Warped save is.
+const CRASH_SUM: usize = 0x24;
 
-/// Where the four slots of a Warped save start and how long each is. The first number in them
-/// tells the American game from the others.
-fn warped(d: &[u8]) -> Option<(usize, usize)> {
+/// How long a slot of Crash Bandicoot 2 is.
+const CORTEX_SLOT: usize = 0x2A4;
+
+/// Where the four slots of a save start and how long each is. The first number in them tells
+/// Crash Bandicoot 2 and the two editions of Warped, the American one first, apart.
+fn crash(d: &[u8]) -> Option<(usize, usize)> {
     if d.len() != 0x2000 || !is_save(d, 1) {
         return None;
     }
     let start = 0x100 + extra_frames(d) * 0x80;
     let size = match le32_or_0(d, start) {
+        8 => CORTEX_SLOT,
         6 => 0x58C,
         7 => 0x590,
         _ => return None,
@@ -62,8 +67,8 @@ fn warped(d: &[u8]) -> Option<(usize, usize)> {
     (start + 4 * size <= d.len()).then_some((start, size))
 }
 
-fn warped_sum(d: &[u8], (start, size): (usize, usize)) -> u32 {
-    let words = d[start..start + 4 * size].chunks_exact(4).enumerate().filter(|(i, _)| i * 4 != WARPED_SUM);
+fn crash_sum(d: &[u8], (start, size): (usize, usize)) -> u32 {
+    let words = d[start..start + 4 * size].chunks_exact(4).enumerate().filter(|(i, _)| i * 4 != CRASH_SUM);
     words.fold(0x1234_5678, |n, (_, w)| n.wrapping_add(u32::from_le_bytes([w[0], w[1], w[2], w[3]])))
 }
 
@@ -71,8 +76,9 @@ pub fn slots(key: &str, d: &[u8]) -> Vec<(String, usize)> {
     match key {
         // The first level of all has 100 gems to find and four dragons.
         "spyro" if d.len() == 0x2000 && is_save(d, 1) && dragon_sum(d) != 0 && le32_or_0(d, DRAGON.end) == dragon_sum(d) && d[0x288] <= 4 && d[0x2AC] <= 100 => vec![("Value".to_string(), 0)],
-        "crash3" => {
-            let Some((start, size)) = warped(d).filter(|s| le32_or_0(d, s.0 + WARPED_SUM) == warped_sum(d, *s)) else { return vec![] };
+        "crash2" | "crash3" => {
+            let ours = |s: &(usize, usize)| (key == "crash2") == (s.1 == CORTEX_SLOT) && le32_or_0(d, s.0 + CRASH_SUM) == crash_sum(d, *s);
+            let Some((start, size)) = crash(d).filter(ours) else { return vec![] };
             // The time played is still nothing in a slot nobody has used.
             (0..4).map(|i| start + i * size).enumerate().filter(|(_, at)| le32_or_0(d, at + 0x28) != 0).map(|(i, at)| (format!("Slot {}", i + 1), at)).collect()
         }
@@ -106,10 +112,10 @@ pub fn seal_of(key: &str) -> Option<Checksum> {
             let sum = dragon_sum(d);
             put(d, DRAGON.end, &sum.to_le_bytes());
         }),
-        "crash3" => Checksum::Touched(|d, _| {
-            if let Some(s) = warped(d) {
-                let sum = warped_sum(d, s);
-                put(d, s.0 + WARPED_SUM, &sum.to_le_bytes());
+        "crash2" | "crash3" => Checksum::Touched(|d, _| {
+            if let Some(s) = crash(d) {
+                let sum = crash_sum(d, s);
+                put(d, s.0 + CRASH_SUM, &sum.to_le_bytes());
             }
         }),
         "tfu" => Checksum::Touched(|d, _| {
@@ -168,12 +174,12 @@ pub fn sample(key: &str) -> Vec<u8> {
         let sum = dragon_sum(&d);
         put(&mut d, DRAGON.end, &sum.to_le_bytes());
     } else {
-        for i in 0..4 {
-            put(&mut d, 0x200 + i * 0x590, &[7, 0, 0, 0, 0, 0, 0, 0, 4]);
-        }
+        let (first, size) = if key == "crash2" { (8, CORTEX_SLOT) } else { (7, 0x590) };
+        put(&mut d, 0x200, &[first]);
+        put(&mut d, 0x208 + if key == "crash2" { 0x19 } else { 0 }, &[4]);
         put(&mut d, 0x228, &[0, 1]);
-        let sum = warped_sum(&d, (0x200, 0x590));
-        put(&mut d, 0x200 + WARPED_SUM, &sum.to_le_bytes());
+        let sum = crash_sum(&d, (0x200, size));
+        put(&mut d, 0x200 + CRASH_SUM, &sum.to_le_bytes());
     }
     d
 }

@@ -1,0 +1,11 @@
+!kind|Bujingai save
+!size|5420
+!is|0|e0290000
+!not|62a|u16
+!le|62a|u16|3000|2|5
+!le|3036|u16|3000|2|5
+Lau Wong>Ryuugatou level|62a|u16|1..3000|3036
+Lau Wong>Tenreiken level|62c|u16|0..3000|3038
+Lau Wong>Health level|62e|u16|0..3000|303a
+Lau Wong>Spell level|630|u16|0..3000|303c
+Lau Wong>Defense level|632|u16|0..3000|303e

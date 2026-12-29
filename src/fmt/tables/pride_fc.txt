@@ -1,0 +1,11 @@
+!kind|Pride FC fighter save
+!size|1284
+!is|8|32547698
+!crc32m|8|b4|4|9d0bc86a
+!crc32m|4|1284|0|f0c00d89
+Skills>Stand punch|b4|u8|0..10
+Skills>Stand kick|b5|u8|0..10
+Skills>Mount pounding|b6|u8|0..10
+Skills>Takedown|b7|u8|0..10
+Skills>Submission|b8|u8|0..10
+Skills>Endurance|b9|u8|0..10

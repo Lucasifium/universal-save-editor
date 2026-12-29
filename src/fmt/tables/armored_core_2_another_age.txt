@@ -1,0 +1,7 @@
+!kind|Armored Core 2: Another Age save
+!size|8d80
+!is|0|408d0000
+!is|2b6|04000500060007000c000d
+General>Credits|4|u32|0..99999999
+System info>Sorties|e|u16|0..999
+System info>Successful sorties|10|u16|0..999

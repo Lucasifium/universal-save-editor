@@ -1,0 +1,21 @@
+!kind|Breath of Fire: Dragon Quarter save
+!size|7f20
+!text|168|Nina
+!text|280|Lin
+!text|398|Bosch
+!le|4b8|u32|99999999
+General>Zenny|4b8|u32|0..9999999|38
+General>Party XP|4c0|u32|0..9999999
+General>D-Counter (hundredths of a percent)|4bc|u32|0..9999
+%Characters|68|118|Ryu=0|Nina=1|Lin=2|Bosch=3
+Level|6|u16|1..99
+HP|0|u32|0..999
+Max HP|4c|u32|0..999
+AP|4|u16|0..999
+Max AP|52|u16|0..999
+Attack|9c|u16|0..999
+Defense|9e|u16|0..999
+Speed|a0|u16|0..999
+Magic|a2|u16|0..999
+Movement|a4|u16|0..999
+%

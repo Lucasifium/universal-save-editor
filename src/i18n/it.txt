@@ -76987,3 +76987,645 @@ Game screen: the money and loan of every company
 
 Game screen: the resources of every player, and the experience, skills and armies of every hero
 = Schermata di gioco: le risorse di ogni giocatore, e l'esperienza, le abilità e gli eserciti di ogni eroe
+
+Game screen: credits and sorties
+= Schermata di gioco: crediti e sortite
+
+System info
+= Informazioni di sistema
+
+Sorties
+= Sortite
+
+Successful sorties
+= Sortite riuscite
+
+Game screen: credits, arena rank, and sorties and arena victories
+= Schermata di gioco: crediti, grado nell'arena, sortite e vittorie nell'arena
+
+Overweight cores allowed
+= Core in sovrappeso consentiti
+
+Arena rank
+= Grado nell'arena
+
+Arena challenges
+= Sfide nell'arena
+
+Arena victories
+= Vittorie nell'arena
+
+Game screen: zenny, party experience, the D-Counter, and the level and stats of every character
+= Schermata di gioco: zenny, esperienza del gruppo, contatore D, livello e statistiche di ogni personaggio
+
+D-Counter (hundredths of a percent)
+= Contatore D (centesimi di punto percentuale)
+
+Game screen: the level of Lau Wong's swords, health, spells and defense
+= Schermata di gioco: livello di spade, salute, incantesimi e difesa di Lau Wong
+
+Lau Wong
+= Lau Wong
+
+Ryuugatou level
+= Livello Ryuugatou
+
+Tenreiken level
+= Livello Tenreiken
+
+Defense level
+= Livello difesa
+
+Game screen: the speed, jumping, strength and stamina of every rider
+= Schermata di gioco: velocità, salto, forza e resistenza di ogni rider
+
+Quick race
+= Gara veloce
+
+Game screen: the lives of each slot
+= Schermata di gioco: vite di ogni slot
+
+Game screen: the notebooks, old books, photos and maps found
+= Schermata di gioco: taccuini, vecchi libri, foto e mappe trovati
+
+Notebooks
+= Taccuini
+
+Old books
+= Vecchi libri
+
+Game screen: the Phantomile stones and dolls of every vision
+= Schermata di gioco: pietre di Phantomile e bambole di ogni visione
+
+Slot 1: Phantomile stones
+= Slot 1: pietre di Phantomile
+
+Slot 1: Momett dolls
+= Slot 1: bambole di Momett
+
+Slot 2: Phantomile stones
+= Slot 2: pietre di Phantomile
+
+Slot 2: Momett dolls
+= Slot 2: bambole di Momett
+
+Slot 3: Phantomile stones
+= Slot 3: pietre di Phantomile
+
+Slot 3: Momett dolls
+= Slot 3: bambole di Momett
+
+Slot 4: Phantomile stones
+= Slot 4: pietre di Phantomile
+
+Slot 4: Momett dolls
+= Slot 4: bambole di Momett
+
+Slot 5: Phantomile stones
+= Slot 5: pietre di Phantomile
+
+Slot 5: Momett dolls
+= Slot 5: bambole di Momett
+
+Slot 6: Phantomile stones
+= Slot 6: pietre di Phantomile
+
+Slot 6: Momett dolls
+= Slot 6: bambole di Momett
+
+Slot 7: Phantomile stones
+= Slot 7: pietre di Phantomile
+
+Slot 7: Momett dolls
+= Slot 7: bambole di Momett
+
+Slot 8: Phantomile stones
+= Slot 8: pietre di Phantomile
+
+Slot 8: Momett dolls
+= Slot 8: bambole di Momett
+
+Slot 9: Phantomile stones
+= Slot 9: pietre di Phantomile
+
+Slot 9: Momett dolls
+= Slot 9: bambole di Momett
+
+Slot 10: Phantomile stones
+= Slot 10: pietre di Phantomile
+
+Slot 10: Momett dolls
+= Slot 10: bambole di Momett
+
+Slot 11: Phantomile stones
+= Slot 11: pietre di Phantomile
+
+Slot 11: Momett dolls
+= Slot 11: bambole di Momett
+
+Slot 12: Phantomile stones
+= Slot 12: pietre di Phantomile
+
+Slot 12: Momett dolls
+= Slot 12: bambole di Momett
+
+Slot 13: Phantomile stones
+= Slot 13: pietre di Phantomile
+
+Slot 13: Momett dolls
+= Slot 13: bambole di Momett
+
+Slot 14: Phantomile stones
+= Slot 14: pietre di Phantomile
+
+Slot 14: Momett dolls
+= Slot 14: bambole di Momett
+
+Slot 15: Phantomile stones
+= Slot 15: pietre di Phantomile
+
+Slot 15: Momett dolls
+= Slot 15: bambole di Momett
+
+Slot 16: Phantomile stones
+= Slot 16: pietre di Phantomile
+
+Slot 16: Momett dolls
+= Slot 16: bambole di Momett
+
+Game screen: gold, items, and the level and experience of every character
+= Schermata di gioco: oro, oggetti, livello ed esperienza di ogni personaggio
+
+Game screen: metals, retry chips, and the chips of X, Zero and Axl
+= Schermata di gioco: metalli, chip di ripetizione e i chip di X, Zero e Axl
+
+Metals earned in total
+= Metalli ottenuti in totale
+
+Retry chips
+= Chip di ripetizione
+
+Slot 1: Axl's chips
+= Slot 1: chip di Axl
+
+Slot 1: X's chips
+= Slot 1: chip di X
+
+Slot 1: Zero's chips
+= Slot 1: chip di Zero
+
+Slot 2: Axl's chips
+= Slot 2: chip di Axl
+
+Slot 2: X's chips
+= Slot 2: chip di X
+
+Slot 2: Zero's chips
+= Slot 2: chip di Zero
+
+Slot 3: Axl's chips
+= Slot 3: chip di Axl
+
+Slot 3: X's chips
+= Slot 3: chip di X
+
+Slot 3: Zero's chips
+= Slot 3: chip di Zero
+
+Slot 4: Axl's chips
+= Slot 4: chip di Axl
+
+Slot 4: X's chips
+= Slot 4: chip di X
+
+Slot 4: Zero's chips
+= Slot 4: chip di Zero
+
+Slot 5: Axl's chips
+= Slot 5: chip di Axl
+
+Slot 5: X's chips
+= Slot 5: chip di X
+
+Slot 5: Zero's chips
+= Slot 5: chip di Zero
+
+Game screen: Ryo
+= Schermata di gioco: ryo
+
+Game screen: reward points
+= Schermata di gioco: punti premio
+
+Reward points
+= Punti premio
+
+Game screen: enhancement points and items
+= Schermata di gioco: punti di potenziamento e oggetti
+
+Enhancement points
+= Punti di potenziamento
+
+Souls collected in total
+= Anime raccolte in totale
+
+Slot 5: items
+= Slot 5: oggetti
+
+Slot 6: items
+= Slot 6: oggetti
+
+Slot 7: items
+= Slot 7: oggetti
+
+Slot 8: items
+= Slot 8: oggetti
+
+Game screen: the six skills of a created fighter
+= Schermata di gioco: le sei abilità di un lottatore creato
+
+Stand punch
+= Pugno in piedi
+
+Stand kick
+= Calcio in piedi
+
+Mount pounding
+= Colpi dalla monta
+
+Takedown
+= Atterramento
+
+Submission
+= Sottomissione
+
+Game screen: the herbs, loaded rounds and ammunition of Bruce and Fong Ling
+= Schermata di gioco: erbe, colpi caricati e munizioni di Bruce e Fong Ling
+
+Slot 1: Bruce McGivern
+= Slot 1: Bruce McGivern
+
+Slot 1: Fong Ling
+= Slot 1: Fong Ling
+
+Slot 2: Bruce McGivern
+= Slot 2: Bruce McGivern
+
+Slot 2: Fong Ling
+= Slot 2: Fong Ling
+
+Slot 3: Bruce McGivern
+= Slot 3: Bruce McGivern
+
+Slot 3: Fong Ling
+= Slot 3: Fong Ling
+
+Slot 4: Bruce McGivern
+= Slot 4: Bruce McGivern
+
+Slot 4: Fong Ling
+= Slot 4: Fong Ling
+
+Slot 5: Bruce McGivern
+= Slot 5: Bruce McGivern
+
+Slot 5: Fong Ling
+= Slot 5: Fong Ling
+
+Slot 6: Bruce McGivern
+= Slot 6: Bruce McGivern
+
+Slot 6: Fong Ling
+= Slot 6: Fong Ling
+
+Slot 7: Bruce McGivern
+= Slot 7: Bruce McGivern
+
+Slot 7: Fong Ling
+= Slot 7: Fong Ling
+
+Game screen: cash, items and the souls Yuri can fuse with
+= Schermata di gioco: denaro, oggetti e le anime con cui Yuri può fondersi
+
+Game screen: gems, health, lock picks, light and dark gems, dragon eggs and ammo
+= Schermata di gioco: gemme, salute, grimaldelli, gemme chiare e scure, uova di drago e munizioni
+
+Gems collected in total
+= Gemme raccolte in totale
+
+Lock picks
+= Grimaldelli
+
+Light gems
+= Gemme chiare
+
+Dark gems
+= Gemme scure
+
+Ice missiles
+= Missili di ghiaccio
+
+Aqua bombs
+= Bombe d'acqua
+
+Ball lightning
+= Fulmini globulari
+
+Game screen: the items, abilities and missions of Rikimaru, Ayame and Tesshu
+= Schermata di gioco: oggetti, abilità e missioni di Rikimaru, Ayame e Tesshu
+
+Rikimaru's items
+= Oggetti di Rikimaru
+
+Ayame's items
+= Oggetti di Ayame
+
+Tesshu's items
+= Oggetti di Tesshu
+
+Rikimaru's abilities
+= Abilità di Rikimaru
+
+Ayame's abilities
+= Abilità di Ayame
+
+Rikimaru's missions
+= Missioni di Rikimaru
+
+Ayame's missions
+= Missioni di Ayame
+
+Tesshu's missions
+= Missioni di Tesshu
+
+Game screen: money and days
+= Schermata di gioco: denaro e giorni
+
+Game screen: the hearts found in every world
+= Schermata di gioco: cuori trovati in ogni mondo
+
+Game screen: money, items, and the experience of every character
+= Schermata di gioco: denaro, oggetti, esperienza di ogni personaggio
+
+Game screen: the rank, difficulty, extra levels, and the shape and paint of the Helirin
+= Schermata di gioco: grado, difficoltà, livelli extra, forma e vernice dell'Helirin
+
+A Game Boy Advance save from an emulator or a cartridge.
+= Un salvataggio Game Boy Advance da un emulatore o da una cartuccia.
+
+Adventure difficulty
+= Difficoltà dell'avventura
+
+The Last Land unlocked
+= The Last Land sbloccato
+
+Challenge level 11 unlocked
+= Livello sfida 11 sbloccato
+
+Helirin shape
+= Forma dell'Helirin
+
+Helirin paint
+= Vernice dell'Helirin
+
+Game screen: coins, items, gear, and the level, experience and stats of Mario, Luigi and Bowser
+= Schermata di gioco: monete, oggetti, equipaggiamento, livello, esperienza e statistiche di Mario, Luigi e Bowser
+
+A Nintendo DS save from an emulator or a cartridge.
+= Un salvataggio Nintendo DS da un emulatore o da una cartuccia.
+
+POW
+= POW
+
+STACHE
+= STACHE
+
+Slot 1: gear
+= Slot 1: equipaggiamento
+
+Slot 2: gear
+= Slot 2: equipaggiamento
+
+Game screen: tokens and lives
+= Schermata di gioco: gettoni e vite
+
+Game screen: the health, armor, weapons and ammunition kept for every level
+= Schermata di gioco: salute, corazza, armi e munizioni conservate per ogni livello
+
+Health and armor
+= Salute e corazza
+
+Level 21
+= Livello 21
+
+Level 22
+= Livello 22
+
+Level 23
+= Livello 23
+
+Game screen: lives, cookies, coins, and the comics, tracks, movies, pictures and photos that are unlocked
+= Schermata di gioco: vite, biscotti, monete e i fumetti, brani, filmati, immagini e foto sbloccati
+
+Comics
+= Fumetti
+
+Soundtracks
+= Colonne sonore
+
+Concept art
+= Bozzetti
+
+Secret photos
+= Foto segrete
+
+Enemy photos
+= Foto dei nemici
+
+Stage photos
+= Foto dei livelli
+
+Game screen: every player's ratings, jersey number, height and weight in a roster file
+= Schermata di gioco: valori, numero di maglia, altezza e peso di ogni giocatore in un file delle rose
+
+A roster file from an emulator's memory card. The save keeps ratings as 0 to 63.
+= Un file delle rose dalla memory card di un emulatore. Il salvataggio conserva i valori da 0 a 63.
+
+Throw accuracy
+= Precisione di lancio
+
+Jersey number
+= Numero di maglia
+
+Weight (lb)
+= Peso (lb)
+
+Kickers and punters
+= Kicker e punter
+
+Game screen: the team's development points and each player's ratings, jersey number, height and weight
+= Schermata di gioco: i punti sviluppo della squadra e i valori, il numero di maglia, l'altezza e il peso di ogni giocatore
+
+The memory card file of an emulator, or one save taken from it. GameCube saves (.gci) open too.
+= Il file della memory card di un emulatore, o un singolo salvataggio estratto da esso. Si aprono anche i salvataggi GameCube (.gci).
+
+Coverage
+= Copertura
+
+Game screen: health, healing items, ammunition and the numbers behind the results, for every slot
+= Schermata di gioco: salute, oggetti curativi, munizioni e i numeri dei risultati, per ogni slot
+
+Beef jerky
+= Carne secca
+
+Handgun bullets
+= Proiettili per pistola
+
+Submachine gun bullets
+= Proiettili per mitra
+
+Stun gun batteries
+= Batterie per storditore
+
+Health and weapons
+= Salute e armi
+
+Handgun bullets loaded
+= Proiettili caricati nella pistola
+
+Shotgun shells loaded
+= Cartucce caricate nel fucile
+
+Submachine gun bullets loaded
+= Proiettili caricati nel mitra
+
+Stun gun battery loaded
+= Batteria caricata nello storditore
+
+Times continued
+= Continue usati
+
+Enemies defeated by shooting
+= Nemici sconfitti sparando
+
+Enemies defeated by fighting
+= Nemici sconfitti in corpo a corpo
+
+Total damage
+= Danno totale
+
+Game screen: each agent's objective points
+= Schermata di gioco: i punti obiettivo di ogni agente
+
+Objective points
+= Punti obiettivo
+
+Game screen: each agent's best times, co-operative missions, challenges, weapons found and firing range medals, and the records of Combat Simulator players
+= Schermata di gioco: tempi migliori, missioni cooperative, sfide, armi trovate e medaglie del poligono di ogni agente, e i record dei giocatori del Combat Simulator
+
+The cartridge save (.eep) of an emulator, or its Controller Pak file (.mpk or .n64).
+= Il salvataggio della cartuccia (.eep) di un emulatore o il suo file del Controller Pak (.mpk o .n64).
+
+Sound volume
+= Volume degli effetti
+
+Slot 1: best times in seconds
+= Slot 1: tempi migliori in secondi
+
+Special Agent
+= Agente speciale
+
+Perfect Agent
+= Agente perfetto
+
+Slot 1: co-operative missions finished
+= Slot 1: missioni cooperative completate
+
+Slot 1: challenges
+= Slot 1: sfide
+
+1 player
+= 1 giocatore
+
+2 players
+= 2 giocatori
+
+3 players
+= 3 giocatori
+
+4 players
+= 4 giocatori
+
+Slot 2: best times in seconds
+= Slot 2: tempi migliori in secondi
+
+Slot 2: co-operative missions finished
+= Slot 2: missioni cooperative completate
+
+Slot 2: challenges
+= Slot 2: sfide
+
+Slot 3: best times in seconds
+= Slot 3: tempi migliori in secondi
+
+Slot 3: co-operative missions finished
+= Slot 3: missioni cooperative completate
+
+Slot 3: challenges
+= Slot 3: sfide
+
+Slot 4: best times in seconds
+= Slot 4: tempi migliori in secondi
+
+Slot 4: co-operative missions finished
+= Slot 4: missioni cooperative completate
+
+Slot 4: challenges
+= Slot 4: sfide
+
+Slot 4: weapons
+= Slot 4: armi
+
+Combat Simulator players
+= Giocatori del Combat Simulator
+
+Games won
+= Partite vinte
+
+Games lost
+= Partite perse
+
+Ammo used
+= Munizioni usate
+
+Accuracy medals
+= Medaglie precisione
+
+Headshot medals
+= Medaglie colpi alla testa
+
+KillMaster medals
+= Medaglie KillMaster
+
+Survivor medals
+= Medaglie sopravvissuto
+
+Game screen: the band's cash and the best score of every song on each difficulty
+= Schermata di gioco: i soldi della band e il punteggio migliore di ogni brano a ogni difficoltà
+
+Band
+= Band
+
+Game screen: the cash of each difficulty, and the best score and stars of every song
+= Schermata di gioco: i soldi di ogni difficoltà, e il punteggio migliore e le stelle di ogni brano
+
+<ROM name>.eep or .mpk
+= <nome della ROM>.eep o .mpk
+
+Game screen: the shop points
+= Schermata di gioco: i punti del negozio
+
+Shop points
+= Punti del negozio
+
+Game screen: the bolts to spend in the lab, for each of the three slots
+= Schermata di gioco: i bulloni da spendere in laboratorio, per ognuno dei tre slot

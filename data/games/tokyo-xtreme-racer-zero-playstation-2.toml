@@ -1,0 +1,17 @@
+name = "Tokyo Xtreme Racer: Zero (PlayStation 2)"
+tab = "Garage"
+accent = [60, 70, 140]
+kind = "Tokyo Xtreme Racer Zero save"
+markers = ["/General/Money"]
+subtitle = "The memory card file of an emulator, or one save taken from it."
+tiles = [
+    ["Money", "/General/Money"],
+]
+
+[[sections]]
+title = "General"
+rows = [
+    ["Money", "/General/Money"],
+    ["Days", "/General/Days"],
+    ["Total distance", "/General/Total distance"],
+]

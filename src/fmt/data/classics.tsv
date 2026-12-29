@@ -9132,6 +9132,7 @@ spyro	Dragon eggs	Magic Crafters Home	300	0	u8	0	2
 spyro	Dragon eggs	Alpine Ridge	301	0	u8	0	1	
 spyro	Dragon eggs	High Caves	302	0	u8	0	2	
 spyro	Dragon eggs	Wizard Peak	303	0	u8	0	2	
+crash2	Status	Lives	21	0	u8	0	99	
 crash3	Status	Lives	8	0	u8	0	99	
 crash3	Super Powers	Super Charged Body Slam	38	0	b0	0	1	
 crash3	Super Powers	Double Jump	38	0	b1	0	1	

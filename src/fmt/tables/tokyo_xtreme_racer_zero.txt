@@ -1,0 +1,9 @@
+!kind|Tokyo Xtreme Racer Zero save
+!size|21f4
+!not|ea|u16
+!le|ec|u32|999999
+!le|ea|u16|9999
+!sum|u32|u8|4|21f4|0
+General>Money|ec|u32|0..999999
+General>Days|ea|u16|1..9999
+General>Total distance|11c|u32|-

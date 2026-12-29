@@ -18,10 +18,46 @@
 - New screen: Lands of Lore: The Throne of Chaos (hit points, magic, skill levels and experience of the party).
 - New screen: Eye of the Beholder II: The Legend of Darkmoon (hit points, food, level, experience, attributes and alignment of every character).
 - New screen: Moria (gold, experience, hit points, mana and attributes).
+- New game: Ape Escape 2 (PlayStation 2) (lives, cookies, coins, and the comics, tracks, movies, pictures and photos that are unlocked).
 - New game: Aporia: Beyond the Valley (the energy of the vial).
+- New game: Armored Core (PlayStation) (credits).
+- New game: Armored Core 2 (PlayStation 2) (credits, arena rank, and sorties and arena victories).
+- New game: Armored Core 2: Another Age (PlayStation 2) (credits and sorties).
+- New game: Armored Core: Master of Arena (PlayStation) (credits).
+- New game: Breath of Fire: Dragon Quarter (PlayStation 2) (zenny, party experience, the D-Counter, and the level and stats of every character).
+- New game: Bujingai: The Forsaken City (PlayStation 2) (the level of Lau Wong's swords, health, spells and defense).
 - New game: Codename: Iceman (score and carried items).
 - New game: Commander Keen: Invasion of the Vorticons (lives, ammo, score, ship parts and finished levels).
 - New game: Commander Keen 4: Secret of the Oracle (lives, ammo, score, wet suit and finished levels).
+- New game: Cool Boarders 2001 (PlayStation 2) (the speed, jumping, strength and stamina of every rider).
+- New game: Crash Bandicoot 2: Cortex Strikes Back (PlayStation) (the lives of each slot).
+- New game: Dance Dance Revolution SuperNOVA (PlayStation 2) (the shop points).
+- New game: Fatal Frame II: Crimson Butterfly (PlayStation 2) (the notebooks, old books, photos and maps found).
+- New game: Guitar Hero (PlayStation 2) (the cash of each difficulty, and the best score and stars of every song).
+- New game: Guitar Hero II (PlayStation 2) (the band's cash and the best score of every song on each difficulty).
+- New game: Klonoa 2: Lunatea's Veil (PlayStation 2) (the Phantomile stones and dolls of every vision).
+- New game: Kurukuru Kururin (GBA, emulator saves) (the rank, difficulty, extra levels, and the shape and paint of the Helirin).
+- New game: Legaia 2: Duel Saga (PlayStation 2) (gold, items, and the level and experience of every character).
+- New game: Mario & Luigi: Bowser's Inside Story (DS, emulator saves) (coins, items, gear, and the level, experience and stats of Mario, Luigi and Bowser).
+- New game: Mega Man 8 (PlayStation) (the bolts to spend in the lab, for each of the three slots).
+- New game: Mega Man X8 (PlayStation 2) (metals, retry chips, and the chips of X, Zero and Axl).
+- New game: Naruto: Ultimate Ninja 2 (PlayStation 2) (Ryo).
+- New game: NBA Street Vol. 2 (PlayStation 2) (reward points).
+- New game: NCAA Football 2003 (PlayStation 2) (every player's ratings, jersey number, height and weight in a roster file).
+- New game: NFL Street (PlayStation 2) (the team's development points and each player's ratings, jersey number, height and weight).
+- New game: Onimusha: Warlords (PlayStation 2) (enhancement points and items).
+- New game: Pac-Man World 2 (PlayStation 2) (tokens and lives).
+- New game: Perfect Dark (N64, emulator saves) (each agent's best times, co-operative missions, challenges, weapons found and firing range medals, and the records of Combat Simulator players).
+- New game: Pride FC: Fighting Championships (PlayStation 2) (the six skills of a created fighter).
+- New game: Resident Evil: Dead Aim (PlayStation 2) (the herbs, loaded rounds and ammunition of Bruce and Fong Ling).
+- New game: Shadow Hearts (PlayStation 2) (cash, items and the souls Yuri can fuse with).
+- New game: Silent Hill 3 (PlayStation 2) (health, healing items, ammunition and the numbers behind the results, for every slot).
+- New game: SpyHunter (PlayStation 2) (each agent's objective points).
+- New game: Spyro: A Hero's Tail (PlayStation 2) (gems, health, lock picks, light and dark gems, dragon eggs and ammo).
+- New game: Syphon Filter 2 (PlayStation) (the health, armor, weapons and ammunition kept for every level).
+- New game: Syphon Filter 3 (PlayStation) (the health, armor, weapons and ammunition kept for every level).
+- New game: Tenchu: Wrath of Heaven (PlayStation 2) (the items, abilities and missions of Rikimaru, Ayame and Tesshu).
+- New game: Tokyo Xtreme Racer: Zero (PlayStation 2) (money and days).
 - New game: Ultima Underworld: The Stygian Abyss (attributes, skills, vitality, mana and skill points).
 - New game: Duke Nukem (1991) (health, firepower and items).
 - New game: Street Rod 2: The Next Generation (cash).
@@ -32,6 +68,8 @@
 - New game: BloodNet (money).
 - New game: Silent Service II (torpedoes and loaded tubes).
 - New game: The Legacy: Realm of Terror (attributes, health and magic).
+- New game: Vexx (PlayStation 2) (the hearts found in every world).
+- New game: Wild Arms 5 (PlayStation 2) (money, items, and the experience of every character).
 - New game: Witchhaven (health, armor, weapons, ammunition, scrolls and potions).
 - New game: Descent (energy, shields, lives, weapons and missiles).
 - New game: Descent II (energy, shields, lives, weapons and missiles).

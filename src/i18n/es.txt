@@ -76983,3 +76983,645 @@ Game screen: the money and loan of every company
 
 Game screen: the resources of every player, and the experience, skills and armies of every hero
 = Pantalla del juego: los recursos de cada jugador, y la experiencia, las habilidades y los ejércitos de cada héroe
+
+Game screen: credits and sorties
+= Pantalla del juego: créditos y misiones
+
+System info
+= Información del sistema
+
+Sorties
+= Misiones realizadas
+
+Successful sorties
+= Misiones completadas
+
+Game screen: credits, arena rank, and sorties and arena victories
+= Pantalla del juego: créditos, rango de la arena, misiones y victorias en la arena
+
+Overweight cores allowed
+= Núcleos con sobrepeso permitidos
+
+Arena rank
+= Rango de la arena
+
+Arena challenges
+= Combates en la arena
+
+Arena victories
+= Victorias en la arena
+
+Game screen: zenny, party experience, the D-Counter, and the level and stats of every character
+= Pantalla del juego: zenny, experiencia del grupo, el contador D y el nivel y las estadísticas de cada personaje
+
+D-Counter (hundredths of a percent)
+= Contador D (centésimas de punto porcentual)
+
+Game screen: the level of Lau Wong's swords, health, spells and defense
+= Pantalla del juego: el nivel de las espadas, la salud, los hechizos y la defensa de Lau Wong
+
+Lau Wong
+= Lau Wong
+
+Ryuugatou level
+= Nivel de Ryuugatou
+
+Tenreiken level
+= Nivel de Tenreiken
+
+Defense level
+= Nivel de defensa
+
+Game screen: the speed, jumping, strength and stamina of every rider
+= Pantalla del juego: la velocidad, el salto, la fuerza y la resistencia de cada corredor
+
+Quick race
+= Carrera rápida
+
+Game screen: the lives of each slot
+= Pantalla del juego: las vidas de cada ranura
+
+Game screen: the notebooks, old books, photos and maps found
+= Pantalla del juego: cuadernos, libros antiguos, fotos y mapas encontrados
+
+Notebooks
+= Cuadernos
+
+Old books
+= Libros antiguos
+
+Game screen: the Phantomile stones and dolls of every vision
+= Pantalla del juego: las piedras de Phantomile y los muñecos de cada visión
+
+Slot 1: Phantomile stones
+= Ranura 1: piedras de Phantomile
+
+Slot 1: Momett dolls
+= Ranura 1: muñecos de Momett
+
+Slot 2: Phantomile stones
+= Ranura 2: piedras de Phantomile
+
+Slot 2: Momett dolls
+= Ranura 2: muñecos de Momett
+
+Slot 3: Phantomile stones
+= Ranura 3: piedras de Phantomile
+
+Slot 3: Momett dolls
+= Ranura 3: muñecos de Momett
+
+Slot 4: Phantomile stones
+= Ranura 4: piedras de Phantomile
+
+Slot 4: Momett dolls
+= Ranura 4: muñecos de Momett
+
+Slot 5: Phantomile stones
+= Ranura 5: piedras de Phantomile
+
+Slot 5: Momett dolls
+= Ranura 5: muñecos de Momett
+
+Slot 6: Phantomile stones
+= Ranura 6: piedras de Phantomile
+
+Slot 6: Momett dolls
+= Ranura 6: muñecos de Momett
+
+Slot 7: Phantomile stones
+= Ranura 7: piedras de Phantomile
+
+Slot 7: Momett dolls
+= Ranura 7: muñecos de Momett
+
+Slot 8: Phantomile stones
+= Ranura 8: piedras de Phantomile
+
+Slot 8: Momett dolls
+= Ranura 8: muñecos de Momett
+
+Slot 9: Phantomile stones
+= Ranura 9: piedras de Phantomile
+
+Slot 9: Momett dolls
+= Ranura 9: muñecos de Momett
+
+Slot 10: Phantomile stones
+= Ranura 10: piedras de Phantomile
+
+Slot 10: Momett dolls
+= Ranura 10: muñecos de Momett
+
+Slot 11: Phantomile stones
+= Ranura 11: piedras de Phantomile
+
+Slot 11: Momett dolls
+= Ranura 11: muñecos de Momett
+
+Slot 12: Phantomile stones
+= Ranura 12: piedras de Phantomile
+
+Slot 12: Momett dolls
+= Ranura 12: muñecos de Momett
+
+Slot 13: Phantomile stones
+= Ranura 13: piedras de Phantomile
+
+Slot 13: Momett dolls
+= Ranura 13: muñecos de Momett
+
+Slot 14: Phantomile stones
+= Ranura 14: piedras de Phantomile
+
+Slot 14: Momett dolls
+= Ranura 14: muñecos de Momett
+
+Slot 15: Phantomile stones
+= Ranura 15: piedras de Phantomile
+
+Slot 15: Momett dolls
+= Ranura 15: muñecos de Momett
+
+Slot 16: Phantomile stones
+= Ranura 16: piedras de Phantomile
+
+Slot 16: Momett dolls
+= Ranura 16: muñecos de Momett
+
+Game screen: gold, items, and the level and experience of every character
+= Pantalla del juego: oro, objetos y el nivel y la experiencia de cada personaje
+
+Game screen: metals, retry chips, and the chips of X, Zero and Axl
+= Pantalla del juego: metales, chips de reintento y los chips de X, Zero y Axl
+
+Metals earned in total
+= Metales ganados en total
+
+Retry chips
+= Chips de reintento
+
+Slot 1: Axl's chips
+= Ranura 1: chips de Axl
+
+Slot 1: X's chips
+= Ranura 1: chips de X
+
+Slot 1: Zero's chips
+= Ranura 1: chips de Zero
+
+Slot 2: Axl's chips
+= Ranura 2: chips de Axl
+
+Slot 2: X's chips
+= Ranura 2: chips de X
+
+Slot 2: Zero's chips
+= Ranura 2: chips de Zero
+
+Slot 3: Axl's chips
+= Ranura 3: chips de Axl
+
+Slot 3: X's chips
+= Ranura 3: chips de X
+
+Slot 3: Zero's chips
+= Ranura 3: chips de Zero
+
+Slot 4: Axl's chips
+= Ranura 4: chips de Axl
+
+Slot 4: X's chips
+= Ranura 4: chips de X
+
+Slot 4: Zero's chips
+= Ranura 4: chips de Zero
+
+Slot 5: Axl's chips
+= Ranura 5: chips de Axl
+
+Slot 5: X's chips
+= Ranura 5: chips de X
+
+Slot 5: Zero's chips
+= Ranura 5: chips de Zero
+
+Game screen: Ryo
+= Pantalla del juego: ryo
+
+Game screen: reward points
+= Pantalla del juego: puntos de recompensa
+
+Reward points
+= Puntos de recompensa
+
+Game screen: enhancement points and items
+= Pantalla del juego: puntos de mejora y objetos
+
+Enhancement points
+= Puntos de mejora
+
+Souls collected in total
+= Almas recogidas en total
+
+Slot 5: items
+= Ranura 5: objetos
+
+Slot 6: items
+= Ranura 6: objetos
+
+Slot 7: items
+= Ranura 7: objetos
+
+Slot 8: items
+= Ranura 8: objetos
+
+Game screen: the six skills of a created fighter
+= Pantalla del juego: las seis habilidades de un luchador creado
+
+Stand punch
+= Puñetazo de pie
+
+Stand kick
+= Patada de pie
+
+Mount pounding
+= Golpes desde la montada
+
+Takedown
+= Derribo
+
+Submission
+= Sumisión
+
+Game screen: the herbs, loaded rounds and ammunition of Bruce and Fong Ling
+= Pantalla del juego: las hierbas, las balas cargadas y la munición de Bruce y Fong Ling
+
+Slot 1: Bruce McGivern
+= Ranura 1: Bruce McGivern
+
+Slot 1: Fong Ling
+= Ranura 1: Fong Ling
+
+Slot 2: Bruce McGivern
+= Ranura 2: Bruce McGivern
+
+Slot 2: Fong Ling
+= Ranura 2: Fong Ling
+
+Slot 3: Bruce McGivern
+= Ranura 3: Bruce McGivern
+
+Slot 3: Fong Ling
+= Ranura 3: Fong Ling
+
+Slot 4: Bruce McGivern
+= Ranura 4: Bruce McGivern
+
+Slot 4: Fong Ling
+= Ranura 4: Fong Ling
+
+Slot 5: Bruce McGivern
+= Ranura 5: Bruce McGivern
+
+Slot 5: Fong Ling
+= Ranura 5: Fong Ling
+
+Slot 6: Bruce McGivern
+= Ranura 6: Bruce McGivern
+
+Slot 6: Fong Ling
+= Ranura 6: Fong Ling
+
+Slot 7: Bruce McGivern
+= Ranura 7: Bruce McGivern
+
+Slot 7: Fong Ling
+= Ranura 7: Fong Ling
+
+Game screen: cash, items and the souls Yuri can fuse with
+= Pantalla del juego: dinero, objetos y las almas con las que Yuri puede fusionarse
+
+Game screen: gems, health, lock picks, light and dark gems, dragon eggs and ammo
+= Pantalla del juego: gemas, salud, ganzúas, gemas de luz y oscuras, huevos de dragón y munición
+
+Gems collected in total
+= Gemas recogidas en total
+
+Lock picks
+= Ganzúas
+
+Light gems
+= Gemas de luz
+
+Dark gems
+= Gemas oscuras
+
+Ice missiles
+= Misiles de hielo
+
+Aqua bombs
+= Bombas de agua
+
+Ball lightning
+= Rayos globulares
+
+Game screen: the items, abilities and missions of Rikimaru, Ayame and Tesshu
+= Pantalla del juego: los objetos, las habilidades y las misiones de Rikimaru, Ayame y Tesshu
+
+Rikimaru's items
+= Objetos de Rikimaru
+
+Ayame's items
+= Objetos de Ayame
+
+Tesshu's items
+= Objetos de Tesshu
+
+Rikimaru's abilities
+= Habilidades de Rikimaru
+
+Ayame's abilities
+= Habilidades de Ayame
+
+Rikimaru's missions
+= Misiones de Rikimaru
+
+Ayame's missions
+= Misiones de Ayame
+
+Tesshu's missions
+= Misiones de Tesshu
+
+Game screen: money and days
+= Pantalla del juego: dinero y días
+
+Game screen: the hearts found in every world
+= Pantalla del juego: los corazones encontrados en cada mundo
+
+Game screen: money, items, and the experience of every character
+= Pantalla del juego: dinero, objetos y la experiencia de cada personaje
+
+Game screen: the rank, difficulty, extra levels, and the shape and paint of the Helirin
+= Pantalla del juego: el rango, la dificultad, los niveles adicionales y la forma y pintura del Helirin
+
+A Game Boy Advance save from an emulator or a cartridge.
+= Una partida de Game Boy Advance de un emulador o un cartucho.
+
+Adventure difficulty
+= Dificultad de la aventura
+
+The Last Land unlocked
+= The Last Land desbloqueado
+
+Challenge level 11 unlocked
+= Nivel 11 de desafío desbloqueado
+
+Helirin shape
+= Forma del Helirin
+
+Helirin paint
+= Pintura del Helirin
+
+Game screen: coins, items, gear, and the level, experience and stats of Mario, Luigi and Bowser
+= Pantalla del juego: monedas, objetos, equipo y el nivel, la experiencia y las estadísticas de Mario, Luigi y Bowser
+
+A Nintendo DS save from an emulator or a cartridge.
+= Una partida de Nintendo DS de un emulador o un cartucho.
+
+POW
+= POW
+
+STACHE
+= STACHE
+
+Slot 1: gear
+= Ranura 1: equipo
+
+Slot 2: gear
+= Ranura 2: equipo
+
+Game screen: tokens and lives
+= Pantalla del juego: fichas y vidas
+
+Game screen: the health, armor, weapons and ammunition kept for every level
+= Pantalla del juego: la salud, la armadura, las armas y la munición guardadas para cada nivel
+
+Health and armor
+= Salud y armadura
+
+Level 21
+= Nivel 21
+
+Level 22
+= Nivel 22
+
+Level 23
+= Nivel 23
+
+Game screen: lives, cookies, coins, and the comics, tracks, movies, pictures and photos that are unlocked
+= Pantalla del juego: vidas, galletas, monedas y los cómics, temas, vídeos, imágenes y fotos desbloqueados
+
+Comics
+= Cómics
+
+Soundtracks
+= Bandas sonoras
+
+Concept art
+= Arte conceptual
+
+Secret photos
+= Fotos secretas
+
+Enemy photos
+= Fotos de enemigos
+
+Stage photos
+= Fotos de niveles
+
+Game screen: every player's ratings, jersey number, height and weight in a roster file
+= Pantalla del juego: valoraciones, dorsal, altura y peso de cada jugador de un archivo de plantillas
+
+A roster file from an emulator's memory card. The save keeps ratings as 0 to 63.
+= Un archivo de plantillas de la tarjeta de memoria de un emulador. La partida guarda las valoraciones de 0 a 63.
+
+Throw accuracy
+= Precisión de pase
+
+Jersey number
+= Dorsal
+
+Weight (lb)
+= Peso (lb)
+
+Kickers and punters
+= Pateadores
+
+Game screen: the team's development points and each player's ratings, jersey number, height and weight
+= Pantalla del juego: los puntos de desarrollo del equipo y las valoraciones, el dorsal, la altura y el peso de cada jugador
+
+The memory card file of an emulator, or one save taken from it. GameCube saves (.gci) open too.
+= El archivo de la tarjeta de memoria de un emulador, o una partida sacada de él. También se abren las partidas de GameCube (.gci).
+
+Coverage
+= Cobertura
+
+Game screen: health, healing items, ammunition and the numbers behind the results, for every slot
+= Pantalla del juego: salud, objetos curativos, munición y las cifras de los resultados de cada ranura
+
+Beef jerky
+= Cecina
+
+Handgun bullets
+= Balas de pistola
+
+Submachine gun bullets
+= Balas de subfusil
+
+Stun gun batteries
+= Baterías de la pistola eléctrica
+
+Health and weapons
+= Salud y armas
+
+Handgun bullets loaded
+= Balas cargadas en la pistola
+
+Shotgun shells loaded
+= Cartuchos cargados en la escopeta
+
+Submachine gun bullets loaded
+= Balas cargadas en el subfusil
+
+Stun gun battery loaded
+= Batería cargada en la pistola eléctrica
+
+Times continued
+= Veces que se continuó
+
+Enemies defeated by shooting
+= Enemigos derrotados con disparos
+
+Enemies defeated by fighting
+= Enemigos derrotados cuerpo a cuerpo
+
+Total damage
+= Daño total
+
+Game screen: each agent's objective points
+= Pantalla del juego: los puntos de objetivos de cada agente
+
+Objective points
+= Puntos de objetivos
+
+Game screen: each agent's best times, co-operative missions, challenges, weapons found and firing range medals, and the records of Combat Simulator players
+= Pantalla del juego: mejores tiempos, misiones cooperativas, desafíos, armas encontradas y medallas del campo de tiro de cada agente, y los récords de los jugadores del Combat Simulator
+
+The cartridge save (.eep) of an emulator, or its Controller Pak file (.mpk or .n64).
+= La partida del cartucho (.eep) de un emulador o su archivo de Controller Pak (.mpk o .n64).
+
+Sound volume
+= Volumen de efectos
+
+Slot 1: best times in seconds
+= Ranura 1: mejores tiempos en segundos
+
+Special Agent
+= Agente especial
+
+Perfect Agent
+= Agente perfecto
+
+Slot 1: co-operative missions finished
+= Ranura 1: misiones cooperativas completadas
+
+Slot 1: challenges
+= Ranura 1: desafíos
+
+1 player
+= 1 jugador
+
+2 players
+= 2 jugadores
+
+3 players
+= 3 jugadores
+
+4 players
+= 4 jugadores
+
+Slot 2: best times in seconds
+= Ranura 2: mejores tiempos en segundos
+
+Slot 2: co-operative missions finished
+= Ranura 2: misiones cooperativas completadas
+
+Slot 2: challenges
+= Ranura 2: desafíos
+
+Slot 3: best times in seconds
+= Ranura 3: mejores tiempos en segundos
+
+Slot 3: co-operative missions finished
+= Ranura 3: misiones cooperativas completadas
+
+Slot 3: challenges
+= Ranura 3: desafíos
+
+Slot 4: best times in seconds
+= Ranura 4: mejores tiempos en segundos
+
+Slot 4: co-operative missions finished
+= Ranura 4: misiones cooperativas completadas
+
+Slot 4: challenges
+= Ranura 4: desafíos
+
+Slot 4: weapons
+= Ranura 4: armas
+
+Combat Simulator players
+= Jugadores del Combat Simulator
+
+Games won
+= Partidas ganadas
+
+Games lost
+= Partidas perdidas
+
+Ammo used
+= Munición usada
+
+Accuracy medals
+= Medallas de precisión
+
+Headshot medals
+= Medallas de tiros a la cabeza
+
+KillMaster medals
+= Medallas KillMaster
+
+Survivor medals
+= Medallas de superviviente
+
+Game screen: the band's cash and the best score of every song on each difficulty
+= Pantalla del juego: el dinero de la banda y la mejor puntuación de cada canción en cada dificultad
+
+Band
+= Banda
+
+Game screen: the cash of each difficulty, and the best score and stars of every song
+= Pantalla del juego: el dinero de cada dificultad, y la mejor puntuación y las estrellas de cada canción
+
+<ROM name>.eep or .mpk
+= <nombre de la ROM>.eep o .mpk
+
+Game screen: the shop points
+= Pantalla del juego: los puntos de la tienda
+
+Shop points
+= Puntos de la tienda
+
+Game screen: the bolts to spend in the lab, for each of the three slots
+= Pantalla del juego: los tornillos para gastar en el laboratorio, en cada una de las tres ranuras

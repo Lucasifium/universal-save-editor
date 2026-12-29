@@ -1,0 +1,17 @@
+name = "Pride FC: Fighting Championships (PlayStation 2)"
+tab = "Fighter"
+accent = [140, 60, 40]
+kind = "Pride FC fighter save"
+markers = ["/Skills/Stand punch"]
+subtitle = "The memory card file of an emulator, or one save taken from it."
+
+[[sections]]
+title = "Skills"
+rows = [
+    ["Stand punch", "/Skills/Stand punch"],
+    ["Stand kick", "/Skills/Stand kick"],
+    ["Mount pounding", "/Skills/Mount pounding"],
+    ["Takedown", "/Skills/Takedown"],
+    ["Submission", "/Skills/Submission"],
+    ["Endurance", "/Skills/Endurance"],
+]
