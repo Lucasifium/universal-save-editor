@@ -1467,3 +1467,31 @@ fn saves_with_a_head_of_their_own() {
         }
     }
 }
+
+#[test]
+fn a_size_ahead_of_the_properties_follows_edits() {
+    for named in [false, true] {
+        let mut head = b"GVAS".to_vec();
+        head.extend(2i32.to_le_bytes());
+        head.extend(522i32.to_le_bytes());
+        head.extend([4, 0, 27, 0, 2, 0, 0, 0, 0, 0]);
+        head.extend(fs("++UE4+Release-4.27"));
+        head.extend(3i32.to_le_bytes());
+        head.extend(0i32.to_le_bytes());
+        head.extend(fs("/Game/Blueprints/Saves/Abiotic_WorldSave.Abiotic_WorldSave_C"));
+        if named {
+            head.extend(fs("ABF_SAVE_VERSION"));
+            head.extend(3i32.to_le_bytes());
+        }
+        let body = [prop("Day", "IntProperty", &[], &4i32.to_le_bytes(), false), prop("Name", "StrProperty", &[], &fs("Red"), false), fs("None"), vec![0; 4]].concat();
+        let d = [head.clone(), 1i32.to_le_bytes().to_vec(), (body.len() as i32).to_le_bytes().to_vec(), body.clone()].concat();
+        let mut t = super::parse(&d).unwrap();
+        assert_eq!(t.to_bytes().unwrap(), d);
+        t.set("/Name", json!("Redder")).unwrap();
+        let out = t.to_bytes().unwrap();
+        let size = i32::from_le_bytes(out[head.len() + 4..head.len() + 8].try_into().unwrap());
+        assert_eq!(size as usize, body.len() + 3);
+        assert_eq!(out.len() - head.len() - 8, body.len() + 3);
+        assert_eq!(*super::parse(&out).unwrap().view, *t.view);
+    }
+}
