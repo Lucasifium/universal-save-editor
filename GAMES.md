@@ -9,7 +9,7 @@ The games below open on a screen of their own (the first tab: *Character*, *Trai
 undo and checksums as everywhere else, and the *Values* and *Tree* tabs still show everything.
 
 <details>
-<summary><strong>#</strong> (8)</summary>
+<summary><strong>#</strong> (30)</summary>
 
 | Game | Screen |
 |---|---|
@@ -145,11 +145,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<<<<<<< HEAD
-<summary><strong>B</strong> (81)</summary>
-=======
 <summary><strong>B</strong> (85)</summary>
->>>>>>> origin/main
 
 | Game | Screen |
 |---|---|
@@ -360,11 +356,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<<<<<<< HEAD
-<summary><strong>D</strong> (140)</summary>
-=======
 <summary><strong>D</strong> (144)</summary>
->>>>>>> origin/main
 
 | Game | Screen |
 |---|---|
@@ -644,11 +636,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<<<<<<< HEAD
-<summary><strong>G</strong> (65)</summary>
-=======
 <summary><strong>G</strong> (66)</summary>
->>>>>>> origin/main
 
 | Game | Screen |
 |---|---|
@@ -722,11 +710,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<<<<<<< HEAD
-<summary><strong>H</strong> (65)</summary>
-=======
 <summary><strong>H</strong> (67)</summary>
->>>>>>> origin/main
 
 | Game | Screen |
 |---|---|
@@ -1356,11 +1340,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<<<<<<< HEAD
-<summary><strong>S</strong> (170)</summary>
-=======
 <summary><strong>S</strong> (173)</summary>
->>>>>>> origin/main
 
 | Game | Screen |
 |---|---|
@@ -1541,11 +1521,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<<<<<<< HEAD
-<summary><strong>T</strong> (177)</summary>
-=======
 <summary><strong>T</strong> (178)</summary>
->>>>>>> origin/main
 
 | Game | Screen |
 |---|---|
@@ -2037,8 +2013,8 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | TimeSplitters 2 | *Medals*: every profile's medals in the arcade league and the challenges. |
 | TimeSplitters: Future Perfect | *Medals*: every profile's medals in the challenges and the arcade league. |
 | Tony Hawk's Pro Skater 3 | *Skaters*: the nine stats and stat points of every skater, hidden ones included. |
-| Tony Hawk's Underground | *Skaters*: the ten stats of every skater, hidden and made ones included. |
 | Tony Hawk's Underground 2 | *Skaters*: the ten stats of every skater, hidden and made ones included. |
+| Tony Hawk's Underground | *Skaters*: the ten stats of every skater, hidden and made ones included. |
 
 </details>
 
@@ -2057,15 +2033,6 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Game | Screen |
 |---|---|
 | Bloodborne | *Hunter*: blood echoes, insight, level, the six attributes and the level of each weapon, which opens its gem slots at +1, +3 and +6. Consumables, hunter tools and materials can be added to your inventory and storage or changed. Health and stamina are shown only. Opens a decrypted PS4 save or a shadPS4 save. A save with an attribute above 99, or without its appearance block, doesn't open. Changing a save on a PlayStation Network profile you play online with can get the account banned. |
-
-</details>
-
-<details>
-<summary><strong>PS Vita</strong> (1)</summary>
-
-| Game | Screen |
-|---|---|
-| Gravity Rush | *Kat* (`data0000.bin`): Precious Gems and the volumes. |
 
 </details>
 
@@ -2175,7 +2142,16 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 
 | Game | Screen |
 |---|---|
-| New Super Mario Bros. U | *Mario* (`rp_savedata.dat`): lives, the stored items and the Star Coins of each slot, those of New Super Luigi U included. |</details>
+| New Super Mario Bros. U | *Mario* (`rp_savedata.dat`): lives, the stored items and the Star Coins of each slot, those of New Super Luigi U included. |
+
+</details>
+
+<details>
+<summary><strong>PS Vita</strong> (1)</summary>
+
+| Game | Screen |
+|---|---|
+| Gravity Rush | *Kat* (`data0000.bin`): Precious Gems and the volumes. |
 
 </details>
 
