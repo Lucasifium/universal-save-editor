@@ -4,6 +4,11 @@
 //! The key, the sum's two ranges, where the money and exchange points are kept and the
 //! Bonus Features bit sets are as published by RE5-Save-Editor (shinneider, MIT). The old Games for Windows Live save is a
 //! different, signed file and isn't read here.
+//!
+//! The PlayStation 4 save (as decrypted by the console tools) is not scrambled: 0x28 bytes of
+//! its own, the sum at 0x30 of the words from 0x38 to 0x52D8 (the place is the one
+//! save-decrypters uses, GPL-3.0), the date at 0x38, and the money and Bonus Features 0x30
+//! bytes later than on PC.
 
 use crate::tree::{Backend, TreeDoc};
 use serde_json::{Map, Value};
@@ -16,6 +21,12 @@ const SUM_AT: usize = 0x08;
 const MONEY: usize = 0x194;
 const POINTS: usize = 0x198;
 const MIN_LEN: usize = 0x3BB0 + 0x5C0 * 4;
+const PS4_LEN: usize = 0x6408;
+const PS4_SUM_AT: usize = 0x30;
+const PS4_DATE: usize = 0x38;
+const PS4_SUM_END: usize = 0x52D8;
+/// Where the PC's money and Bonus Features are in the PlayStation 4 file: this much later.
+const PS4_SHIFT: usize = 0x30;
 
 /// Bonus Features bought with exchange points: `(group, offset, names from bit 0 up)`.
 /// Each set fills exactly its bits in a save with everything bought. The figures (a 64-bit
@@ -103,18 +114,35 @@ fn open(d: &[u8]) -> Option<Vec<u8>> {
     (le32(&p, SUM_AT) == sum(&p) && (2009..2100).contains(&le32(&p, 0x10))).then_some(p)
 }
 
+fn sum_ps4(d: &[u8]) -> u32 {
+    (PS4_DATE..PS4_SUM_END).step_by(4).fold(0, |a, at| a.wrapping_add(le32(d, at)))
+}
+
+fn ps4(d: &[u8]) -> bool {
+    d.len() == PS4_LEN
+        && le32(d, 8) == 8
+        && le32(d, 0x20) as usize == PS4_LEN - 0x28
+        && (2009..2100).contains(&le32(d, PS4_DATE))
+        && le32(d, PS4_SUM_AT) == sum_ps4(d)
+}
+
 pub fn looks(d: &[u8]) -> bool {
-    open(d).is_some()
+    ps4(d) || open(d).is_some()
 }
 
 #[derive(Clone, Debug)]
-struct B(Vec<u8>);
+struct B {
+    plain: Vec<u8>,
+    ps4: bool,
+}
 
 impl Backend for B {
     fn write(&self, _view: &Value, changes: &[(usize, Value)]) -> Result<Vec<u8>, String> {
-        let mut plain = self.0.clone();
+        let mut plain = self.plain.clone();
+        let shift = if self.ps4 { PS4_SHIFT } else { 0 };
         for (id, v) in changes {
             let (at, bit) = leaf(*id);
+            let at = at + shift;
             let n = match bit {
                 None => v.as_u64().filter(|n| *n <= u32::MAX as u64).ok_or("Must be a whole number")? as u32,
                 Some(b) => {
@@ -124,6 +152,11 @@ impl Backend for B {
                 }
             };
             plain[at..at + 4].copy_from_slice(&n.to_le_bytes());
+        }
+        if self.ps4 {
+            let s = sum_ps4(&plain);
+            plain[PS4_SUM_AT..PS4_SUM_AT + 4].copy_from_slice(&s.to_le_bytes());
+            return Ok(plain);
         }
         let s = sum(&plain);
         plain[SUM_AT..SUM_AT + 4].copy_from_slice(&s.to_le_bytes());
@@ -144,18 +177,21 @@ impl Backend for B {
 }
 
 pub fn parse(d: &[u8]) -> Option<TreeDoc> {
-    let p = open(d)?;
-    let t: Vec<u32> = (0..6).map(|i| le32(&p, 0x10 + i * 4)).collect();
+    let console = ps4(d);
+    let p = if console { d.to_vec() } else { open(d)? };
+    let shift = if console { PS4_SHIFT } else { 0 };
+    let date = if console { PS4_DATE } else { 0x10 };
+    let t: Vec<u32> = (0..6).map(|i| le32(&p, date + i * 4)).collect();
     let mut m = Map::new();
-    m.insert("Money".into(), Value::from(le32(&p, MONEY)));
-    m.insert("Exchange points".into(), Value::from(le32(&p, POINTS)));
+    m.insert("Money".into(), Value::from(le32(&p, MONEY + shift)));
+    m.insert("Exchange points".into(), Value::from(le32(&p, POINTS + shift)));
     m.insert("Saved".into(), Value::String(format!("{}-{:02}-{:02} {:02}:{:02}:{:02}", t[0], t[1], t[2], t[3], t[4], t[5])));
     let mut root = Map::new();
     root.insert("Save".into(), Value::Object(m));
     let mut edit = HashMap::from([("/Save/Money".to_string(), 0usize), ("/Save/Exchange points".to_string(), 1)]);
     let mut id = 2;
     for (group, at, names) in BONUS {
-        let bits = le32(&p, at);
+        let bits = le32(&p, at + shift);
         let mut g = Map::new();
         for (i, name) in names.iter().enumerate() {
             g.insert((*name).into(), Value::Bool(bits & (1 << i) != 0));
@@ -164,8 +200,9 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
         }
         root.insert(group.into(), Value::Object(g));
     }
-    let mut doc = TreeDoc::new(Value::Object(root), edit, KIND, Box::new(B(p)));
-    doc.note = Some(crate::i18n::tx("Resident Evil 5 save: decrypted for you, with its checksum made again when you save.").into());
+    let mut doc = TreeDoc::new(Value::Object(root), edit, KIND, Box::new(B { plain: p, ps4: console }));
+    let note = if console { crate::i18n::tx("Close the game first.") } else { crate::i18n::tx("Resident Evil 5 save: decrypted for you, with its checksum made again when you save.") };
+    doc.note = Some(note.into());
     Some(doc)
 }
 
@@ -244,4 +281,22 @@ mod tests {
     fn runs_of_edits_hold() {
         crate::edit_fuzz::edits_hold("sample", &sample(), 30);
     }
+
+    #[test]
+    fn playstation_saves_are_plain_and_later() {
+        let mut d = vec![0u8; PS4_LEN];
+        d[0x10] = 8;
+        d[0x20..0x24].copy_from_slice(&((PS4_LEN - 0x28) as u32).to_le_bytes());
+        d[PS4_DATE..PS4_DATE + 4].copy_from_slice(&2026u32.to_le_bytes());
+        d[MONEY + PS4_SHIFT..MONEY + PS4_SHIFT + 4].copy_from_slice(&700u32.to_le_bytes());
+        let s = sum_ps4(&d);
+        d[PS4_SUM_AT..PS4_SUM_AT + 4].copy_from_slice(&s.to_le_bytes());
+        let mut doc = parse(&d).unwrap();
+        assert_eq!(doc.to_bytes().unwrap(), d);
+        assert_eq!(doc.view["Save"]["Money"], 700);
+        doc.set("/Save/Money", Value::from(900)).unwrap();
+        assert_eq!(parse(&doc.to_bytes().unwrap()).unwrap().view["Save"]["Money"], 900);
+        crate::edit_fuzz::edits_hold("playstation", &d, 30);
+    }
+
 }

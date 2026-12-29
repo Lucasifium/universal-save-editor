@@ -1,5 +1,15 @@
 # Changelog
 
+## Unreleased
+
+- Borderlands 3 and Tiny Tina's Wonderlands: PlayStation 4 saves open and edit.
+- Bug Fables: Switch and Xbox saves open and edit.
+- Dragon Age: Inquisition: PlayStation 4 saves open and edit.
+- Dragon Ball Xenoverse 2: decrypted PlayStation 4 saves open and edit.
+- Red Dead Redemption 2: PlayStation 4 saves open and edit.
+- Resident Evil 0 and Resident Evil HD Remaster: Switch saves open and edit.
+- Resident Evil 5 and 6: PlayStation 4 saves open and edit.
+
 ## 1.1.1
 
 - Android: the app no longer freezes and closes when the system restarts it, for example after a change of font size or language. Edits that weren't saved were lost when that happened.

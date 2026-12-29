@@ -8,6 +8,10 @@
 //! bytes apart from offset 124,976. The bag has 512 places of 8 bytes for each kind of item (id,
 //! kind, count, how many are worn), filled from the front; every item ever owned has a bit from
 //! offset 848. A skill is 8 bytes too: owned, id, kind, id within the kind.
+//!
+//! The PlayStation 4 save as decrypted by the console tools has the same header, then the data in
+//! the clear. Everything in it sits 8 bytes earlier than on PC, so 8 zero bytes are put near the
+//! start while it is open. Its sums and MD5 are redone when the tools encrypt it again.
 
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
@@ -42,6 +46,39 @@ fn ctr(buf: &mut [u8], key: &[u8; 32], iv: &[u8; 16]) {
             }
         }
     }
+}
+
+/// The size of a decrypted PlayStation 4 save.
+const PS4_SIZE: usize = 0x12A200;
+/// Where the missing 8 bytes go: after the `#SAV` mark and version, before any value.
+const PS4_GAP: std::ops::Range<usize> = 8..16;
+
+/// The data of a decrypted PlayStation 4 save, laid out like the PC's.
+fn playstation(d: &[u8]) -> Option<Vec<u8>> {
+    let es = u32::from_le_bytes(d.get(8..12)?.try_into().ok()?) as usize;
+    let ours = d.len() == PS4_SIZE
+        && d.get(..4)? == SIG.to_le_bytes()
+        && es > 0x80
+        && d.get(0x20..0x24)? == b"#SAV"
+        && d.get(0xA0..0xA4)? == b"#SAV";
+    if !ours {
+        return None;
+    }
+    let mut data = d.get(0xA0..0x20 + es)?.to_vec();
+    data.splice(PS4_GAP.start..PS4_GAP.start, [0; 8]);
+    Some(data)
+}
+
+fn put_playstation(outer: &[u8], inner: &[u8]) -> Vec<u8> {
+    let Some(old) = playstation(outer) else { return vec![] };
+    if inner.len() != old.len() || inner[PS4_GAP] != old[PS4_GAP] {
+        return vec![];
+    }
+    let mut data = inner.to_vec();
+    data.drain(PS4_GAP);
+    let mut out = outer.to_vec();
+    out[0xA0..0xA0 + data.len()].copy_from_slice(&data);
+    out
 }
 
 struct Opened {
@@ -79,7 +116,7 @@ fn open(d: &[u8]) -> Option<Opened> {
 }
 
 pub fn looks(d: &[u8]) -> bool {
-    open(d).is_some()
+    playstation(d).is_some() || open(d).is_some()
 }
 
 fn sum_every_32(b: &[u8]) -> u8 {
@@ -211,13 +248,18 @@ fn add_items(d: &mut Vec<u8>, chosen: &[(std::sync::Arc<str>, String)]) -> Resul
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let o = open(d).ok_or("not a Dragon Ball Xenoverse 2 save")?;
-    let mut b = Builder::new(&o.data);
+    let console = playstation(d);
+    let ps4 = console.is_some();
+    let data = match console {
+        Some(data) => data,
+        None => open(d).ok_or("not a Dragon Ball Xenoverse 2 save")?.data,
+    };
+    let mut b = Builder::new(&data);
     b.ranged(&["Account", "Zeni"], 44, Kind::U32, 0, 999_999_999);
     b.ranged(&["Account", "TP medals"], 48, Kind::U32, 0, 999_999_999);
     for i in 0..8 {
         let at = CAC + i * CAC_SIZE;
-        let Some(raw) = o.data.get(at + NAME..at + NAME + 64) else { break };
+        let Some(raw) = data.get(at + NAME..at + NAME + 64) else { break };
         let end = raw.iter().position(|c| *c == 0).unwrap_or(raw.len());
         if end == 0 || !raw[..end].iter().all(|c| (32..127).contains(c)) {
             continue;
@@ -230,10 +272,11 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.ranged(&["Characters", &slot, s], at + LEVEL + 12 + 4 * k, Kind::I32, 0, 125);
         }
     }
-    bag(&mut b, &o.data);
-    skills(&mut b, &o.data);
-    b.inside(d, put);
-    Ok(b.finish_with(KIND, Checksum::None, Some(add_items)).with_note(crate::i18n::tx("Close the game first and edit offline only: the online modes check your account. The encryption and the header sums are redone for you.")))
+    bag(&mut b, &data);
+    skills(&mut b, &data);
+    b.inside(d, if ps4 { put_playstation } else { put });
+    let note = if ps4 { crate::i18n::tx("Close the game first.") } else { crate::i18n::tx("Close the game first and edit offline only: the online modes check your account. The encryption and the header sums are redone for you.") };
+    Ok(b.finish_with(KIND, Checksum::None, Some(add_items)).with_note(note))
 }
 
 #[cfg(test)]
@@ -341,4 +384,26 @@ mod tests {
     fn runs_of_edits_hold() {
         crate::edit_fuzz::edits_hold("made", &made(100), 30);
     }
+
+    #[test]
+    fn a_decrypted_playstation_save_reads_like_the_pc_one() {
+        let pc = open(&made(321)).unwrap().data;
+        let mut data = pc;
+        data.drain(PS4_GAP);
+        data.resize(1_220_960, 0);
+        let mut f = vec![0u8; PS4_SIZE];
+        f[..4].copy_from_slice(&SIG.to_le_bytes());
+        f[8..12].copy_from_slice(&(data.len() as u32 + 0x80).to_le_bytes());
+        f[0x20..0x24].copy_from_slice(b"#SAV");
+        f[0xA0..0xA0 + data.len()].copy_from_slice(&data);
+        let mut doc = parse(&f).unwrap();
+        assert_eq!(doc.view.pointer("/Account/Zeni").unwrap(), 321);
+        assert_eq!(doc.to_bytes().unwrap(), f);
+        doc.set("/Account/Zeni", serde_json::Value::from(500)).unwrap();
+        doc.set("/Mix items/Regen Shard", serde_json::Value::from(9)).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert_eq!(out.len(), f.len());
+        assert_eq!(parse(&out).unwrap().view, doc.view);
+    }
+
 }

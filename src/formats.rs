@@ -240,7 +240,7 @@ pub enum Layer {
     Pbz(Arc<fmt::pbz::Layout>),
     /// Red Dead Redemption (PC, PS4, Switch): AES records with a CRC-32.
     Rdr1,
-    /// Red Dead Redemption 2 (PC): AES `RSAV` data with a checksum per frame.
+    /// Red Dead Redemption 2 (PC and PS4): AES `RSAV` data with a checksum per frame.
     Rdr2,
     /// Grand Theft Auto V story save (AES, checksum).
     Gta5,
@@ -466,6 +466,8 @@ pub enum Layer {
     SaturnImage { kind: fmt::saturn::Image, image: Arc<Vec<u8>>, save: fmt::saturn::Save },
     /// FANTASIAN Neo Dimension `root.json`: one encrypted record of it.
     Fantasian { original: Arc<Vec<u8>>, record: fmt::fantasian::Record },
+    /// What a console puts around a save the editor knows from the PC (see `fmt::console_wrap`).
+    Console(fmt::console_wrap::Wrap),
     /// Kingdom Hearts III (PC): AES under the owner's account id, a CRC and an MD5.
     Kh3 { account: String },
     /// DeSmuME `.dsv`: the footer after the raw DS save, kept as it is.
@@ -730,6 +732,7 @@ impl Layer {
             Layer::Saturn { kind, name, .. } => format!("{} ({name})", kind.label()),
             Layer::SaturnImage { kind, save, .. } => format!("{} ({})", kind.label(), save.name),
             Layer::Fantasian { record, .. } => format!("FANTASIAN Neo Dimension save ({})", record.name),
+            Layer::Console(w) => w.name(),
             Layer::Kh3 { .. } => "Kingdom Hearts III save encryption".into(),
             Layer::Dsv { .. } => "DeSmuME save (.dsv footer)".into(),
             Layer::Duc { .. } => "Action Replay save (.duc header)".into(),
@@ -1867,6 +1870,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         }
         Layer::Dsv { footer } => [&data[..], footer].concat(),
         Layer::Duc { header } => [header, &data[..]].concat(),
+        Layer::Console(w) => w.close(&data)?,
         Layer::Kh3 { account } => fmt::kh3::close(account, &data)?,
         Layer::Fantasian { original, record } => fmt::fantasian::close(original, record, &data)?,
         Layer::Saturn { kind, original, .. } => fmt::saturn::save(*kind, original, &data)?,
@@ -2112,6 +2116,12 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     // The reader unpacks the file and packs it again on its own.
     if fmt::dark_envoy::looks(data) {
         return None;
+    }
+    if let Some(o) = fmt::console_wrap::open(data, ctx.opts.zip_entry.as_deref()) {
+        if !o.entries.is_empty() {
+            ctx.zip_entries = o.entries;
+        }
+        return Some((Layer::Console(o.wrap), o.inner));
     }
     if let Some((s, p)) = fmt::cotl::unseal(data) {
         return Some((Layer::CotlSeal(s), p));
