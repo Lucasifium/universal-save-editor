@@ -1,0 +1,53 @@
+name = "Wind Fantasy 2 aLIVE"
+tab = "Party"
+accent = [110, 150, 90]
+kind = "Wind Fantasy 2 save file"
+markers = ["/Characters"]
+subtitle = '''saveNN.pak in the game's save folder. The money and items of the party you are playing, and everyone's health and magic. Close the game first.'''
+tiles = [
+    ["Money", "/Money"],
+]
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+cols = [
+    ["Level", "/Level"],
+    ["Experience", "/Experience"],
+    ["Skill points", "/Skill points"],
+    ["HP", "/HP"],
+    ["Max HP", "/Max HP"],
+    ["MP", "/MP"],
+    ["Max MP", "/Max MP"],
+]
+
+[[tables]]
+title = "Attributes"
+path = "/Characters"
+cols = [
+    ["Strength", "/Strength"],
+    ["Constitution", "/Constitution"],
+    ["Agility", "/Agility"],
+    ["Judgment", "/Judgment"],
+    ["Spirit", "/Spirit"],
+    ["Luck", "/Luck"],
+    ["Defense", "/Defense"],
+    ["Magic attack", "/Magic attack"],
+    ["Magic defense", "/Magic defense"],
+]
+
+[[tables]]
+title = "Other parties"
+path = "/Other parties"
+cols = [
+    ["Level", "/Level"],
+    ["HP", "/HP"],
+    ["Max HP", "/Max HP"],
+    ["MP", "/MP"],
+    ["Max MP", "/Max MP"],
+]
+
+[[lists]]
+title = "Items"
+path = "/Items"
+shape = "map"

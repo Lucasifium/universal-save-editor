@@ -1,0 +1,27 @@
+name = "Clutch"
+tab = "Profile"
+accent = [190, 70, 50]
+kind = "Lua table"
+markers = ["/money", "/diary", "/currentVeh", "/gadget"]
+subtitle = '''0000000N.prfl in Documents\My Games\Clutch\profiles. Close the game first.'''
+tiles = [
+    ["Money", "/money"],
+]
+
+[[sections]]
+title = "Profile"
+rows = [
+    ["Name", "/Name"],
+    ["Best score", "/stats/BestScore"],
+    ["Zombies killed", "/stats/ZombieKill"],
+    ["Cars destroyed", "/stats/CarKill"],
+    ["Distance (km)", "/stats/Km"],
+]
+
+[[tables]]
+title = "Events"
+path = "/level"
+cols = [
+    ["Best score", "/stats/BestScore"],
+    ["Zombies killed", "/stats/ZombieKill"],
+]
