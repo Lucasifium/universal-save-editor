@@ -6,6 +6,9 @@ use crate::fmt::n64data::swap32;
 use serde_json::Value;
 
 pub mod discs;
+pub mod library;
+pub mod nintendo;
+pub mod playstation;
 pub mod quests;
 pub mod voyages;
 
