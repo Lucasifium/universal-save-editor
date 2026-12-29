@@ -72822,6 +72822,63 @@ Mark all levels as solved
 Game screen: health, cigarettes, scrap, ink, medical supplies and how many of each thing is in the bag
 = Pantalla del juego: salud, cigarrillos, chatarra, tinta, suministros médicos y cuánto hay de cada objeto en la bolsa
 
+Operation points
+= Puntos de operación
+
+Bandolier
+= Bandolera
+
+Evilness
+= Maldad
+
+Hunger of the cubs
+= Hambre de los cachorros
+
+Scents followed
+= Rastros seguidos
+
+Skills learned by the cubs
+= Habilidades aprendidas por los cachorros
+
+Shelters reached
+= Refugios alcanzados
+
+Fights
+= Peleas
+
+Traps set off
+= Trampas activadas
+
+A user_*.json file from Documents\My Games\Xenonauts 2\Saves. The funds, the operation points, what each region thinks of you and the six stats of every soldier. Close the game first.
+= Un archivo user_*.json de Documents\My Games\Xenonauts 2\Saves. Los fondos, los puntos de operación, lo que cada región piensa de ti y las seis características de cada soldado. Cierra primero el juego.
+
+A .blood_west_save file from %USERPROFILE%\AppData\LocalLow\Hyperstrange\Blood West. Health, stamina, and how many rounds, potions and bandages are in each stack of the bag, up to a full one. Close the game first.
+= Un archivo .blood_west_save de %USERPROFILE%\AppData\LocalLow\Hyperstrange\Blood West. La salud, la resistencia y cuántas balas, pociones y vendas hay en cada montón de la bolsa, hasta llenarlo. Cierra primero el juego.
+
+SaveGame_<n>.save from %USERPROFILE%\AppData\LocalLow\BoundingBoxSoftware\Prodeus\SaveGames. Health, armor, the ore to spend in the shop, and the moves it sells. Close the game first.
+= SaveGame_<n>.save de %USERPROFILE%\AppData\LocalLow\BoundingBoxSoftware\Prodeus\SaveGames. La salud, la armadura, el mineral para gastar en la tienda y los movimientos que vende. Cierra primero el juego.
+
+A .d4 file. The gold, evilness and mana in store, up to what there is room for. Close the game first.
+= Un archivo .d4. El oro, la maldad y el maná almacenados, hasta donde haya sitio. Cierra primero el juego.
+
+ProgressionData.sav from %LOCALAPPDATA%\Endling\Saved\SaveGames. How hungry the cubs are, and the results shown at the end. Close the game first.
+= ProgressionData.sav de %LOCALAPPDATA%\Endling\Saved\SaveGames. El hambre que tienen los cachorros y los resultados que se muestran al final. Cierra primero el juego.
+
+Game screen: the funds, operation points, regions and each soldier's six stats
+= Pantalla del juego: los fondos, los puntos de operación, las regiones y las seis características de cada soldado
+
+Game screen: health, stamina and the stacks in the bag
+= Pantalla del juego: la salud, la resistencia y los montones de la bolsa
+
+Game screen: health, armor, ore and the moves from the shop
+= Pantalla del juego: la salud, la armadura, el mineral y los movimientos de la tienda
+
+Game screen: the gold, evilness and mana in store
+= Pantalla del juego: el oro, la maldad y el maná almacenados
+
+Game screen: how hungry the cubs are, and the results shown at the end
+= Pantalla del juego: el hambre de los cachorros y los resultados del final
+
 Game screen: the gold on each tile of your dungeon
 = Pantalla del juego: el oro de cada casilla de tu mazmorra
 

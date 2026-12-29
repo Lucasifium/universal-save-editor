@@ -10,6 +10,11 @@
 - New game: Ultimate Chicken Horse (characters, levels and statistics).
 - New game: CONSCRIPT (health, cigarettes, scrap, ink and the bag).
 - New game: Dungeons 2 (the gold on each tile of the dungeon).
+- New game: Xenonauts 2 (funds, operation points, regions and every soldier's stats).
+- New game: Blood West (health, stamina and the stacks in the bag).
+- New game: Prodeus (health, armor, ore and the moves from the shop).
+- New game: Dungeons 4 (the gold, evilness and mana in store).
+- New game: Endling: Extinction is Forever (how hungry the cubs are, and the results).
 - New game: InfraSpace (resources, research and the rules of the world).
 - New game: Kill It With Fire (equipment, upgrades and batteries to add, and challenge results).
 - New game: SuperTux (lives, coins, the bonus and the levels solved).

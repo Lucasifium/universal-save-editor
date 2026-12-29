@@ -1,6 +1,9 @@
 //! Dungeons 2 saves (`.d2z`): gzip around a text of nested blocks, `Name`, `{`, `Key = value`,
 //! `}`. The player's gold isn't kept as one number: `TreasureManager` lists every tile with gold
 //! on it and how much lies there.
+//!
+//! Dungeons 4 saves (`.d4`) are the same kind of text. The gold, evilness and mana beyond what
+//! lies on the tiles are one number each, with how much there is room for.
 
 use super::spans::{finish, read, Kind, Span};
 use crate::i18n::tx;
@@ -61,6 +64,35 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     Ok(finish(d, Value::Object(view), spans, KIND))
 }
 
+pub const KIND_4: &str = "Dungeons 4 save";
+const STORES: [(&str, &[u8]); 3] = [(tx("Gold"), b"\n  GoldManager\n  {\n"), (tx("Evilness"), b"\n  EvilnessManager\n  {\n"), (tx("Mana"), b"\n  ManaManager\n  {\n")];
+
+pub fn looks_4(d: &[u8]) -> bool {
+    d.starts_with(b"Header\n{\n  SceneName = ") && find(d, STORES[1].1).is_some() && find(d, b"\n    GlobalCapacity = ").is_some()
+}
+
+pub fn parse_4(d: &[u8]) -> Result<TreeDoc, String> {
+    let (mut stores, mut spans) = (Map::new(), vec![]);
+    for (label, block) in STORES {
+        let Some(from) = find(d, block).map(|p| p + block.len()) else { continue };
+        let end = from + find(&d[from..], b"\n  }").ok_or("a store has no end")?;
+        let place = |name: &str| {
+            let at = from + find(&d[from..end], format!("    {name} = ").as_bytes())? + name.len() + 7;
+            Some(at..at + d[at..=end].iter().position(|b| *b == b'\n')?)
+        };
+        // One the player hasn't got yet has no numbers.
+        let Some((now, most)) = place("GlobalCurrent").zip(place("GlobalCapacity")) else { continue };
+        let number = |r: &std::ops::Range<usize>| read(&d[r.clone()], Kind::Number(0, 0)).and_then(|v| v.as_i64()).filter(|n| *n >= 0);
+        let (Some(v), Some(most)) = (number(&now), number(&most)) else { continue };
+        spans.push((child(&child("", "Stores"), label), Span { at: vec![now], lengths: vec![], kind: Kind::Number(0, most.max(v)) }));
+        stores.insert(label.into(), v.into());
+    }
+    if spans.is_empty() {
+        return Err("no stores in this save".into());
+    }
+    Ok(finish(d, serde_json::json!({ "Stores": stores }), spans, KIND_4))
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -81,8 +113,22 @@ mod tests {
         assert_eq!(String::from_utf8(t.to_bytes().unwrap()).unwrap(), want);
     }
 
+    const FOUR: &str = "Header\n{\n  SceneName = tales04sheep\n  SaveName = quicksave\n}\n~100002~\n{\n  EvilnessManager\n  {\n    TotalEvilness = 930\n    Tile2currency = \"12058805=46\"\n    GlobalCurrent = 7492\n    GlobalCapacity = 50000\n  }\n  GoldManager\n  {\n    GlobalCurrent = 204\n    GlobalCapacity = 1000\n  }\n  ManaManager\n  {\n    DefaultTransferVisuals = ~100664~\n  }\n}\n";
+
+    #[test]
+    fn a_store_fills_up_to_its_room() {
+        assert!(looks_4(FOUR.as_bytes()) && !looks_4(SAVE.as_bytes()) && !looks(FOUR.as_bytes()));
+        let mut t = parse_4(FOUR.as_bytes()).unwrap();
+        assert_eq!(t.view, json!({"Stores": {"Gold": 204, "Evilness": 7492}}));
+        assert!(t.set("/Stores/Gold", 1001.into()).is_err());
+        t.set("/Stores/Gold", 1000.into()).unwrap();
+        let want = FOUR.replace("GlobalCurrent = 204\n", "GlobalCurrent = 1000\n");
+        assert_eq!(String::from_utf8(t.to_bytes().unwrap()).unwrap(), want);
+    }
+
     #[test]
     fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("autosave.d4", &super::super::zlib::gzip(FOUR.as_bytes(), 6), 100);
         crate::edit_fuzz::edits_hold("A_New_Hope.d2z", &super::super::zlib::gzip(SAVE.as_bytes(), 6), 200);
     }
 }

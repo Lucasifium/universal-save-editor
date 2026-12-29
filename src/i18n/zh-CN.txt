@@ -72817,6 +72817,63 @@ Mark all levels as solved
 Game screen: health, cigarettes, scrap, ink, medical supplies and how many of each thing is in the bag
 = 游戏画面：生命值、香烟、废料、墨水、医疗用品，以及背包中每件物品的数量
 
+Operation points
+= 行动点数
+
+Bandolier
+= 弹药带
+
+Evilness
+= 邪恶值
+
+Hunger of the cubs
+= 幼崽的饥饿度
+
+Scents followed
+= 追踪的气味
+
+Skills learned by the cubs
+= 幼崽学会的技能
+
+Shelters reached
+= 到达的巢穴
+
+Fights
+= 战斗
+
+Traps set off
+= 触发的陷阱
+
+A user_*.json file from Documents\My Games\Xenonauts 2\Saves. The funds, the operation points, what each region thinks of you and the six stats of every soldier. Close the game first.
+= Documents\My Games\Xenonauts 2\Saves 中的 user_*.json 文件。资金、行动点数、各地区对你的看法，以及每名士兵的六项属性。请先关闭游戏。
+
+A .blood_west_save file from %USERPROFILE%\AppData\LocalLow\Hyperstrange\Blood West. Health, stamina, and how many rounds, potions and bandages are in each stack of the bag, up to a full one. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Hyperstrange\Blood West 中的 .blood_west_save 文件。生命、耐力，以及背包里每一堆弹药、药水和绷带的数量，最多到堆满为止。请先关闭游戏。
+
+SaveGame_<n>.save from %USERPROFILE%\AppData\LocalLow\BoundingBoxSoftware\Prodeus\SaveGames. Health, armor, the ore to spend in the shop, and the moves it sells. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\BoundingBoxSoftware\Prodeus\SaveGames 中的 SaveGame_<n>.save。生命、护甲、可在商店花费的矿石，以及商店出售的动作。请先关闭游戏。
+
+A .d4 file. The gold, evilness and mana in store, up to what there is room for. Close the game first.
+= .d4 文件。库存的金币、邪恶值和法力，最多到容量上限。请先关闭游戏。
+
+ProgressionData.sav from %LOCALAPPDATA%\Endling\Saved\SaveGames. How hungry the cubs are, and the results shown at the end. Close the game first.
+= %LOCALAPPDATA%\Endling\Saved\SaveGames 中的 ProgressionData.sav。幼崽的饥饿度，以及结尾显示的结果。请先关闭游戏。
+
+Game screen: the funds, operation points, regions and each soldier's six stats
+= 游戏画面：资金、行动点数、地区和每名士兵的六项属性
+
+Game screen: health, stamina and the stacks in the bag
+= 游戏画面：生命、耐力和背包里的每一堆物品
+
+Game screen: health, armor, ore and the moves from the shop
+= 游戏画面：生命、护甲、矿石和商店里的动作
+
+Game screen: the gold, evilness and mana in store
+= 游戏画面：库存的金币、邪恶值和法力
+
+Game screen: how hungry the cubs are, and the results shown at the end
+= 游戏画面：幼崽的饥饿度和结尾的结果
+
 Game screen: the gold on each tile of your dungeon
 = 游戏画面：地下城每个格子上的金币
 
