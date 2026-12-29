@@ -26,7 +26,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>A</strong> (104)</summary>
+<summary><strong>A</strong> (105)</summary>
 
 | Game | Screen |
 |---|---|
@@ -139,8 +139,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>B</strong> (97)</summary>
-<summary><strong>B</strong> (98)</summary>
+<summary><strong>B</strong> (99)</summary>
 
 | Game | Screen |
 |---|---|
@@ -373,8 +372,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>D</strong> (149)</summary>
-<summary><strong>D</strong> (150)</summary>
+<summary><strong>D</strong> (151)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1227,7 +1225,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>P</strong> (73)</summary>
+<summary><strong>P</strong> (74)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1424,8 +1422,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>S</strong> (198)</summary>
-<summary><strong>S</strong> (199)</summary>
+<summary><strong>S</strong> (202)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1486,8 +1483,8 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Sid Meier's Civilization VII | *Civilizations*: every civilization's gold and influence, with its leader and who plays it. The turn, age, speed, map size and difficulty are shown. |
 | Sid Meier's Colonization | *Nation*: gold, tax rate, crosses and difficulty, the size of the king's army, boycotts, and the goods and buildings of every colony |
 | Sid Meier's Pirates! | *Captain*: gold, months at sea and difficulty, your rank with each nation, specialists, hull and sail damage, ship upgrades, and the cities with their nation, soldiers and wealth |
-| Silent Hill 2 (2024) | *Inventory*: health, health drinks, syringes, ammunition and what is loaded in each gun |
 | SIGNALIS | *Elster*: health. *Supplies*: healing items and ammunition in the bag and in storage, and the rounds in every weapon. |
+| Silent Hill 2 (2024) | *Inventory*: health, health drinks, syringes, ammunition and what is loaded in each gun |
 | Silent Hill 4: The Room | *Saves*: Henry's and Eileen's health in every slot, and the ammo and supplies in the chest |
 | SILENT HILL f | *Hinako*: Faith, health, stamina and sanity upgrades, weapon durability, healing items and offerings. |
 | Silent Hill: Homecoming | *Saves*: health, health drinks, first aid kits, serums and spare ammo in every slot |
@@ -1635,8 +1632,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>T</strong> (201)</summary>
-<summary><strong>T</strong> (204)</summary>
+<summary><strong>T</strong> (205)</summary>
 
 | Game | Screen |
 |---|---|
