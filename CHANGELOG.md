@@ -8,6 +8,14 @@
 - New game: Unpacking (stickers).
 - New game: Metal Gear Solid 3: Snake Eater in the Master Collection (ammunition and statistics).
 - New game: S.T.A.L.K.E.R.: Lost Alpha (money, supplies, ammo, and the condition of weapons and suits).
+- New game: Blake Stone: Aliens of Gold (lives, health, ammo and weapons).
+- New game: Castles II: Siege and Conquest (food, timber, iron, gold, relations and difficulty).
+- New game: MechCommander (resource points, pilot skills, and the armor of 'Mechs and vehicles).
+- New game: Raptor: Call of the Shadows (money, mega bombs, shields and ship energy).
+- New game: Sid Meier's Civilization (1991) (gold, government, advances, and the food, shields and buildings of your cities).
+- New game: Star Control II (the fuel and crew of your flagship).
+- New game: Shining Force Neo (PlayStation 2) (coins and energy).
+- Shin Megami Tensei: Lucifer's Call also opens saves of the Japanese Nocturne Maniax.
 - New game: Digital Devil Saga for the PlayStation 2 (Macca, the party's HP, MP and stats, items, and ammo).
 - New game: Digital Devil Saga 2 for the PlayStation 2 (Macca, the party's HP, MP and stats, items, and ammo).
 - New game: Devil Summoner: Raidou Kuzunoha vs. the Soulless Army for the PlayStation 2 (Raidou's HP and MAG, and the HP and MP of his demons).

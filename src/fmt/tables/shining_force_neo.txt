@@ -1,0 +1,8 @@
+!kind|Shining Force Neo save
+!size|17db4
+!is|4|ac7d0100
+!crc32|8|17db4|0
+General>Coins|8d64|u32|0..9999999
+General>Energy|8d60|u32|0..9999999
+General>Level|f9e8|u32|-
+General>Experience|9924|u32|-

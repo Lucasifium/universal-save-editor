@@ -35480,8 +35480,8 @@ Story progress
 A PlayStation 2 save: the game's save file of the save folder (.psu, .psv or a memory card), Budokai Tenkaichi 2 or Sparking! NEO. Your zeni, every character and form you can unlock, and the count of every Z-item and Dragon Ball.
 = Ein PlayStation-2-Spielstand: die Spieldatei des Speicherordners (.psu, .psv oder eine Memory Card), Budokai Tenkaichi 2 oder Sparking! NEO. Deine Zeni, jeder freischaltbare Charakter und jede Form sowie die Anzahl jedes Z-Items und jeder Dragon Ball.
 
-A PlayStation 2 save: the game's save file of the save folder (.psu, .psv or a memory card), USA or Europe release. Macca and the playthrough cycle, the protagonist's and each demon's level, experience, HP, MP, stats and skills, the stock of every item and gem, and the special items.
-= Ein PlayStation-2-Spielstand: die Spieldatei des Speicherordners (.psu, .psv oder eine Memory Card), USA- oder Europa-Version. Macca und der Durchgang, Stufe, Erfahrung, HP, MP, Werte und Fertigkeiten des Helden und jedes Dämons, der Bestand jedes Gegenstands und Edelsteins sowie die speziellen Gegenstände.
+A PlayStation 2 save: the game's save file of the save folder (.psu, .psv or a memory card), USA, Europe or Japanese Maniax release. Macca and the playthrough cycle, the protagonist's and each demon's level, experience, HP, MP, stats and skills, the stock of every item and gem, and the special items.
+= Ein PlayStation-2-Spielstand: die Spieldatei des Speicherordners (.psu, .psv oder eine Memory Card), USA-, Europa- oder japanische Maniax-Version. Macca und der Durchgang, Stufe, Erfahrung, HP, MP, Werte und Fertigkeiten des Helden und jedes Dämons, der Bestand jedes Gegenstands und Edelsteins sowie die speziellen Gegenstände.
 
 A PlayStation 2 save: the game's save file of the save folder (.psu, .psv or a memory card), with up to 16 slots. Each slot's clear count, the Bouncer Points of Sion, Volt and Kou, their stat levels and skills, the unlocked stages, characters and costumes, and the survival mode records.
 = Ein PlayStation-2-Spielstand: die Spieldatei des Speicherordners (.psu, .psv oder eine Memory Card) mit bis zu 16 Slots. Pro Slot die Anzahl der Durchspielungen, die Bouncer-Punkte von Sion, Volt und Kou, ihre Statuswerte und Fertigkeiten, die freigeschalteten Stages, Charaktere und Kostüme sowie die Rekorde des Survival-Modus.
@@ -35594,8 +35594,8 @@ Close the emulator first. The game keeps no checksum. A skill is learned by each
 Close the emulator first. The save file holds 16 slots; only the used ones are listed. The game ranks each fighter from the Bouncer Points spent on stats and skills, so the rank and the points spent are written again when you change a stat or a skill; each changed slot's checksum is written again too.
 = Schließe zuerst den Emulator. Die Spieldatei enthält 16 Slots; nur die benutzten werden aufgelistet. Das Spiel bewertet jeden Kämpfer nach den für Werte und Fertigkeiten ausgegebenen Bouncer-Punkten; daher werden Rang und ausgegebene Punkte neu geschrieben, wenn du einen Wert oder eine Fertigkeit änderst, ebenso die Prüfsumme jedes geänderten Slots.
 
-Close the emulator first. This reads the USA and European saves; the game keeps no checksum. A demon's own identity, its resistances and the magatama are not edited here; item stocks are capped at 99.
-= Schließe zuerst den Emulator. Gelesen werden die USA- und Europa-Spielstände; das Spiel führt keine Prüfsumme. Die Identität eines Dämons, seine Resistenzen und die Magatama werden hier nicht bearbeitet; Gegenstandsbestände sind auf 99 begrenzt.
+Close the emulator first. This reads the USA and European saves and the Japanese Maniax edition; the game keeps no checksum. A demon's own identity, its resistances and the magatama are not edited here; item stocks are capped at 99.
+= Schließe zuerst den Emulator. Gelesen werden Spielstände aus den USA, Europa und der japanischen Maniax-Ausgabe; das Spiel führt keine Prüfsumme. Die Identität eines Dämons, seine Resistenzen und die Magatama werden hier nicht bearbeitet; Gegenstandsbestände sind auf 99 begrenzt.
 
 Collection menu
 = Sammlungsmenü
@@ -38931,8 +38931,8 @@ Game screen: Kiryu's money, the hostess club's money and his experience. The sav
 Game screen: Lunar coins, coins collected and play time of a profile XML. Unlocks and logbook lists are in the Tree
 = Spielansicht: Mondmünzen, gesammelte Münzen und Spielzeit eines Profil-XML. Freischaltungen und Logbuchlisten stehen im Baum
 
-Game screen: Macca and the playthrough cycle, the protagonist's and each demon's level, experience, HP, MP, stats and skills, the stock of every item and gem, and the special items. USA and Europe saves
-= Spielansicht: Macca und der Durchlaufzyklus, Level, Erfahrung, HP, MP, Werte und Fertigkeiten des Protagonisten und jedes Dämons, der Vorrat jedes Gegenstands und Edelsteins sowie die besonderen Gegenstände. US- und Europa-Spielstände
+Game screen: Macca and the playthrough cycle, the protagonist's and each demon's level, experience, HP, MP, stats and skills, the stock of every item and gem, and the special items. USA, Europe and Japanese Maniax saves
+= Spielansicht: Macca und der Durchlaufzyklus, Level, Erfahrung, HP, MP, Werte und Fertigkeiten des Protagonisten und jedes Dämons, der Vorrat jedes Gegenstands und Edelsteins sowie die besonderen Gegenstände. Spielstände aus den USA, Europa und der japanischen Maniax-Ausgabe
 
 Game screen: Raw Whalebone, runes, and bolts, bullets, grenades, spring razors and stun mines (each up to what the player can carry), plus the map and how many bonecharm traits are learned, for Dishonored 2. checkpoint.dat is unpacked and packed again with its check value on save; game.details opens as values (chapter, chaos level…)
 = Spielansicht: Raw Whalebone, Runen sowie Bolzen, Kugeln, Granaten, Federklingen und Betäubungsminen (je bis zu dem, was der Spieler tragen kann), dazu die Karte und wie viele Bonecharm-Eigenschaften gelernt sind, für Dishonored 2. checkpoint.dat wird beim Speichern entpackt und mit seinem Prüfwert wieder gepackt; game.details öffnet sich als Werte (Kapitel, Chaos-Stufe …)
@@ -81659,6 +81659,123 @@ Talons
 
 Raises every alchemy ingredient to 99, the most the game lets you carry.
 = Setzt jede Alchemiezutat auf 99, mehr lässt das Spiel nicht zu.
+
+Call sign
+= Rufname
+
+Waves flown
+= Geflogene Wellen
+
+Flagship
+= Flaggschiff
+
+Close the game first. Fuel and crew go up to what the ship has room for.
+= Schließe zuerst das Spiel. Treibstoff und Besatzung gehen so weit, wie das Schiff Platz hat.
+
+Ship name
+= Schiffsname
+
+Crew pods
+= Besatzungsmodule
+
+Fuel tanks
+= Treibstofftanks
+
+High-efficiency fuel systems
+= Hocheffiziente Treibstoffsysteme
+
+Your house
+= Dein Haus
+
+Plots
+= Intrigen
+
+In the church
+= In der Kirche
+
+Infantry
+= Infanterie
+
+Knights
+= Ritter
+
+Ballistae
+= Ballisten
+
+Catapults
+= Katapulte
+
+Siege towers
+= Belagerungstürme
+
+Territories
+= Gebiete
+
+Castle built (%)
+= Burg gebaut (%)
+
+Close the game first. Armor goes up to what each 'Mech or vehicle was built with.
+= Schließe zuerst das Spiel. Die Panzerung geht bis zu dem Wert, mit dem jeder Mech und jedes Fahrzeug gebaut wurde.
+
+Resource points
+= Ressourcenpunkte
+
+Armor of the 'Mechs
+= Panzerung der Mechs
+
+Center torso
+= Torso Mitte
+
+Left torso
+= Torso links
+
+Right torso
+= Torso rechts
+
+Rear center torso
+= Torso Mitte hinten
+
+Rear left torso
+= Torso links hinten
+
+Rear right torso
+= Torso rechts hinten
+
+Armor of the vehicles
+= Panzerung der Fahrzeuge
+
+Front
+= Vorn
+
+Left side
+= Linke Seite
+
+Right side
+= Rechte Seite
+
+Rear
+= Hinten
+
+The memory card file of an emulator, or one save taken from it. You can change coins and energy.
+= Die Speicherkartendatei eines Emulators oder ein einzelner Spielstand daraus. Du kannst Münzen und Energie ändern.
+
+Game screen: lives, health, ammo and weapons
+= Spielansicht: Leben, Gesundheit, Munition und Waffen
+
+Game screen: food, timber, iron and gold, the difficulty, and your relations with the other houses
+= Spielansicht: Nahrung, Holz, Eisen und Gold, der Schwierigkeitsgrad und deine Beziehungen zu den anderen Häusern
+
+Game screen: resource points, the skills of your pilots, and the armor of every 'Mech and vehicle
+= Spielansicht: Ressourcenpunkte, die Fertigkeiten deiner Piloten und die Panzerung jedes Mechs und Fahrzeugs
+
+Game screen: money, mega bombs, shields and ship energy
+= Spielansicht: Geld, Megabomben, Schilde und Schiffsenergie
+
+Game screen: the fuel and crew of your flagship
+= Spielansicht: Treibstoff und Besatzung deines Flaggschiffs
+
+Game screen: coins and energy
+= Spielansicht: Münzen und Energie
 
 Game screen: gold, HP and MP
 = Spielansicht: Gold, TP und MP
