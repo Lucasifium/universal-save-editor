@@ -39906,8 +39906,8 @@ Common places emulators and games keep save files:
 Common places games keep save files on this PC:
 = 這臺電腦上游戲常用的存檔位置：
 
-{0} games, {1} of them with a screen of their own: Elden Ring, Baldur's Gate, Mass Effect, Final Fantasy, Stardew Valley, Terraria, Cyberpunk 2077 and many more · Pokémon Gen I–III (emulator saves) · {2}
-= {0} 款遊戲，其中 {1} 款有專屬介面：Elden Ring、Baldur's Gate、Mass Effect、Final Fantasy、Stardew Valley、Terraria、Cyberpunk 2077 等等 · 寶可夢第一至三世代（模擬器存檔） · {2}
+Supports {0}+ PC games and {1}+ console games, {2} of them with a screen of their own: Elden Ring, Baldur's Gate, Mass Effect, Final Fantasy, Stardew Valley, Terraria, Cyberpunk 2077 and many more · Pokémon Gen I–III (emulator saves) · {3}
+= 支援 {0}+ 款 PC 遊戲和 {1}+ 款主機遊戲，其中 {2} 款有專屬畫面：Elden Ring、Baldur's Gate、Mass Effect、Final Fantasy、Stardew Valley、Terraria、Cyberpunk 2077 等等 · 寶可夢第一至三世代（模擬器存檔） · {3}
 
 the full list is on the website
 = 完整清單見網站
@@ -70390,6 +70390,609 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 
 {0}: bonuses
 = {0}：加成
+
+Sprint stamina
+= 衝刺耐力
+
+Breath-holding stamina
+= 屏息耐力
+
+Primary weapon durability
+= 主武器耐久度
+
+Contact grenades
+= 觸發手榴彈
+
+Handguns
+= 手槍類
+
+Last zone open
+= 已開放的最後區域
+
+Last scene open
+= 已開放的最後場景
+
+Drones destroyed
+= 擊毀的無人機
+
+Anar-Chi
+= Anar-Chi
+
+Luminaries
+= 光球
+
+Held
+= 持有數
+
+Smash dash
+= 衝撞衝刺
+
+Ghost dash
+= 幽靈衝刺
+
+Spice (tens of kg)
+= 香料（10公斤）
+
+Spice skill
+= 香料技能
+
+Military skill
+= 軍事技能
+
+Ecology skill
+= 生態技能
+
+People (tens)
+= 人數（十人）
+
+Troop equipment
+= 部隊裝備
+
+Harvesters
+= 採集機
+
+Ornithopters
+= 撲翼機
+
+Krys knives
+= 晶牙匕
+
+Laser guns
+= 雷射槍
+
+Weirding modules
+= 音波模組
+
+Atomics
+= 原子武器
+
+Bulbs
+= 球莖
+
+Spice field
+= 香料田
+
+Spice density
+= 香料密度
+
+A save of the Amiga or Atari ST version, or of GLFrontier. Close the game first.
+= Amiga 或 Atari ST 版、或 GLFrontier 的存檔。請先關閉遊戲。
+
+Federal points
+= 聯邦點數
+
+Imperial points
+= 帝國點數
+
+Registration
+= 註冊號
+
+Drive
+= 引擎
+
+Free cargo space
+= 剩餘貨艙空間
+
+Laser Cooling Booster
+= 雷射冷卻增強器
+
+Auto Refueller
+= 自動加油器
+
+Military Cameras
+= 軍用攝影機
+
+ECM System
+= ECM 系統
+
+Fuel Scoop
+= 燃料收集器
+
+Autopilot
+= 自動駕駛
+
+Radar Mapper
+= 雷達測繪儀
+
+Naval ECM System
+= 海軍 ECM 系統
+
+Hyperspace Cloud Analyser
+= 超空間雲分析儀
+
+Fighter Launch Device
+= 戰鬥機發射裝置
+
+Energy Bomb
+= 能量炸彈
+
+Escape Capsule
+= 逃生艙
+
+Energy Booster Unit
+= 能量增強器
+
+Cargo Scoop Conversion
+= 貨物收集器改裝
+
+Atmospheric Shielding
+= 大氣護盾
+
+Animal empathy
+= 動物共感
+
+Bluff
+= 唬騙
+
+Disable device
+= 解除裝置
+
+Knowledge (arcana)
+= 知識（奧秘）
+
+Move silently
+= 潛行
+
+Open lock
+= 開鎖
+
+Use magic device
+= 使用魔法裝置
+
+Wilderness lore
+= 野外知識
+
+Cogs collected
+= 收集的齒輪
+
+Blocks collected
+= 收集的方塊
+
+Blocks built
+= 建造的方塊
+
+Blue crates smashed
+= 打碎的藍色箱子
+
+Cogs
+= 齒輪
+
+Time trial unlocked
+= 計時賽已解鎖
+
+Pickups
+= 拾取次數
+
+Extra sectors
+= 額外扇區
+
+Neighborhood skill points
+= 街區技能點
+
+Rewire kits
+= 重接線工具包
+
+Remnants and relics
+= 殘骸與遺物
+
+Hand moves
+= 手技
+
+Leg moves
+= 腿技
+
+Throws
+= 投技
+
+Capsule toys
+= 扭蛋玩具
+
+Tour of duty score
+= 服役得分
+
+Corellian Cross
+= Corellian Cross
+
+Mantooine Medallion
+= Mantooine Medallion
+
+Star of Alderaan
+= Star of Alderaan
+
+Pilot Proving Ground
+= 飛行員試煉場
+
+Tours of duty
+= 服役期
+
+Historical missions
+= 歷史任務
+
+Tour missions
+= 服役任務
+
+Hiryu
+= Hiryu
+
+Close the browser first.
+= 請先關閉瀏覽器。
+
+The save you export in the options, as a text file. Close the game first.
+= 在選項中匯出的存檔文字檔。請先關閉遊戲。
+
+Infinity gems
+= 無限寶石
+
+Active infinity tokens
+= 生效的無限代幣
+
+Inactive infinity tokens
+= 未生效的無限代幣
+
+Highest cleared level
+= 通過的最高關卡
+
+Valor points
+= 英勇點數
+
+Stars found
+= 找到的星星
+
+Story objects found
+= 找到的故事物品
+
+Jump force
+= 跳躍力
+
+Turok
+= Turok
+
+Life force
+= 生命之力
+
+Tek arrows
+= 爆破箭
+
+Explosive shells
+= 爆炸霰彈
+
+Tek bow
+= 爆破弓
+
+Front weapon power
+= 前部武器威力
+
+Rear weapon power
+= 後部武器威力
+
+Game screen: health, ammo, grenades, skills and unlocked weapons
+= 遊戲畫面：生命值、彈藥、手榴彈、技能和已解鎖的武器
+
+Game screen: the scene you go on from and the chapters that are open
+= 遊戲畫面：繼續遊戲的場景和已開放的章節
+
+Game screen: credits, weapon upgrades, mission stars and scores
+= 遊戲畫面：點數、武器升級、任務星級和得分
+
+Game screen: cash, followers, skill points and stats of each fighter, and the bag
+= 遊戲畫面：每位鬥士的現金、粉絲、技能點和屬性，以及背包
+
+Game screen: luminaries and Dawn's abilities
+= 遊戲畫面：光球和 Dawn 的能力
+
+Game screen: spice, Fremen troops and the equipment in every place
+= 遊戲畫面：香料、弗雷曼部隊和各地的裝備
+
+Game screen: money, kills, the ship, its fuel and equipment
+= 遊戲畫面：金錢、擊墜數、飛船及其燃料和裝備
+
+The savs folder of GLFrontier
+= GLFrontier 的 savs 資料夾
+
+Game screen: party gold, reputation, and each character's experience, hit points, abilities and skills
+= 遊戲畫面：隊伍的金幣和聲望，以及每個角色的經驗、生命值、屬性和技能
+
+Game screen: cogs, deaths and time trials of each level
+= 遊戲畫面：每個關卡的齒輪、死亡次數和計時賽
+
+Game screen: lives and score
+= 遊戲畫面：生命數和得分
+
+Game screen: the extra sectors that are open, with best times
+= 遊戲畫面：已開放的額外扇區和最佳時間
+
+Game screen: experience, support, medkits, lockpicks, rewire kits, weapons and gear
+= 遊戲畫面：經驗、支援、醫療包、撬鎖工具、重接線工具包、武器和裝備
+
+Game screen: money, tokens, moves and capsule toys
+= 遊戲畫面：金錢、代幣、招式和扭蛋玩具
+
+Game screen: rank, medals, training levels and scores, and tour of duty missions
+= 遊戲畫面：軍階、勳章、訓練等級和得分，以及服役任務
+
+Game screen: health, difficulty and Hiryu's moves
+= 遊戲畫面：生命值、難度和飛龍的招式
+
+Game screen: unlocked fighters
+= 遊戲畫面：已解鎖的鬥士
+
+Game screen: gold, tokens, gems, heroes, guardians and spells
+= 遊戲畫面：金幣、代幣、寶石、英雄、守護者和法術
+
+The save the game exports in its options
+= 遊戲在選項中匯出的存檔
+
+Game screen: stars and jump height
+= 遊戲畫面：星星和跳躍高度
+
+Game screen: lives, life force, ammunition and weapons
+= 遊戲畫面：生命數、生命之力、彈藥和武器
+
+Game screen: cash, weapon power and difficulty of every save
+= 遊戲畫面：每個存檔的現金、武器威力和難度
+
+Game screen: gold and lumber
+= 遊戲畫面：黃金和木材
+
+Club and mace
+= 棍棒與釘錘
+
+Shield battle
+= 盾牌戰鬥
+
+Attack magic
+= 攻擊魔法
+
+Defense magic
+= 防禦魔法
+
+Charm magic
+= 魅惑魔法
+
+Money (hellers)
+= 金錢（赫勒）
+
+Max life points
+= 最大生命點數
+
+Astral points
+= 星界點數
+
+Max astral points
+= 最大星界點數
+
+Negative attributes
+= 負面屬性
+
+Superstition
+= 迷信
+
+Acrophobia
+= 懼高
+
+Claustrophobia
+= 幽閉恐懼
+
+Avarice
+= 貪婪
+
+Necrophobia
+= 懼屍
+
+Curiosity
+= 好奇心
+
+Violent temper
+= 暴躁
+
+Cutting weapons
+= 砍擊武器
+
+Pointed weapons
+= 刺擊武器
+
+Pole arms
+= 長柄武器
+
+Thrown weapons
+= 投擲武器
+
+Physical control
+= 身體控制
+
+Self control
+= 自制力
+
+Hiding
+= 躲藏
+
+Carousing
+= 豪飲
+
+Converting
+= 勸化
+
+Seduction
+= 魅惑
+
+Lying
+= 說謊
+
+Appraising
+= 估價
+
+Binding
+= 綑綁
+
+Orientation
+= 辨向
+
+Herb lore
+= 草藥知識
+
+Ancient tongues
+= 古代語言
+
+Geography
+= 地理
+
+History
+= 歷史
+
+Rituals
+= 儀式
+
+Read and write
+= 讀寫
+
+Tongues
+= 語言
+
+Craft
+= 手藝
+
+Train animals
+= 馴獸
+
+Cheating
+= 出千
+
+Treat disease
+= 治療疾病
+
+Locks
+= 鎖具
+
+Danger sense
+= 危險感知
+
+Game screen: each character's money, life points, attributes and skills
+= 遊戲畫面：每個角色的金錢、生命點數、屬性和技能
+
+Game screen: gold, fame, attributes, skills and unspent points
+= 遊戲畫面：金幣、名望、屬性、技能和未用點數
+
+Game screen: money, the characters and the bag
+= 遊戲畫面：金錢、角色和背包
+
+Game screen: Drake's attributes, hit points and skills
+= 遊戲畫面：德雷克的屬性、生命值和技能
+
+Weapon use
+= 武器使用
+
+Detect magic
+= 偵測魔法
+
+Trigger
+= 觸發
+
+Dazzle
+= 炫目
+
+Zap
+= Zap
+
+Calm
+= 安撫
+
+Flame dart
+= 火焰飛鏢
+
+Fetch
+= 取物
+
+Food rations
+= 口糧
+
+Magic mushrooms
+= 魔法蘑菇
+
+Mana potions
+= 法力藥水
+
+Vigor potions
+= 活力藥水
+
+Times
+= 次數
+
+Blessings
+= 祝福
+
+Callings
+= 天命
+
+Boss kills while blessed
+= 受祝福時擊敗的首領
+
+Game screen: the hero's attributes, skills, spells, money and items
+= 遊戲畫面：主角的屬性、技能、法術、金錢和物品
+
+Game screen: runs, aspects, weapons, seeds, blessings, relics and boss kills
+= 遊戲畫面：輪次、化身、武器、種子、祝福、聖物和擊敗的首領
+
+Robe
+= 長袍
+
+Scarf length
+= 圍巾長度
+
+Journeys
+= 旅程
+
+Symbol
+= 符號
+
+Journeys completed
+= 已完成的旅程
+
+Symbols found
+= 找到的符號
+
+Symbol 1
+= 符號 1
+
+Symbol 2
+= 符號 2
+
+Symbol 3
+= 符號 3
+
+Symbol 4
+= 符號 4
+
+Game screen: robe, scarf length, symbols found and journeys completed
+= 遊戲畫面：長袍、圍巾長度、找到的符號和已完成的旅程
+
+Close the game first. The values before this adventure come back when you leave it unfinished.
+= 請先關閉遊戲。如果中途離開冒險，數值會恢復到這次冒險之前。
+
+Before this adventure
+= 這次冒險之前
+
+Game screen: coins, stars, score and the size of the bag
+= 遊戲畫面：硬幣、星星、分數和背包大小
 
 Opens with every value of the progress file by name: stars, scores and challenges of each level, unlocked parts and sandboxes
 = 依名稱列出進度檔中的每個值：每關的星級、分數和挑戰，已解鎖的零件和沙盒
