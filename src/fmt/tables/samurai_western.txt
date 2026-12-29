@@ -1,0 +1,97 @@
+!kind|Samurai Western save
+!size|1388
+!is|4|07000000
+!is|9|ff0100
+!signed|u32|u8|4|1388|0
+Weapons>Torakaton|650|u8?1
+Weapons>Makiwoari|651|u8?1
+Weapons>Hyokki Yoko|652|u8?1
+Weapons>Metsu Ryuoto|653|u8?1
+Weapons>Nodachi|654|u8?1
+Weapons>Gekokujo|655|u8?1
+Weapons>Trident|656|u8?1
+Weapons>Amatsuyu|657|u8?1
+Weapons>Hadarayuki|658|u8?1
+Weapons>Oni Dankon|659|u8?1
+Weapons>Daihan'nya|65a|u8?1
+Weapons>Akitsu|65b|u8?1
+Weapons>Scissor 61|65c|u8?1
+Weapons>Shibuki|65d|u8?1
+Weapons>Hyokka Ryoran|65e|u8?1
+Weapons>Sobusho|65f|u8?1
+Weapons>Shinbutsu-goshiue|660|u8?1
+Weapons>Scythe|661|u8?1
+Weapons>Murasame|662|u8?1
+Weapons>Un'en|663|u8?1
+Weapons>Tokefuji|664|u8?1
+Weapons>Jumangoku|665|u8?1
+Accessories>Demon Horns|3fd|u8?1
+Accessories>Samurai Helm|3fe|u8?1
+Accessories>Chimney|3ff|u8?1
+Accessories>Cat Ears|400|u8?1
+Accessories>Cowboy Hat|401|u8?1
+Accessories>Badguy Hat|402|u8?1
+Accessories>Goodguy Hat|403|u8?1
+Accessories>Mr. Hopsy|404|u8?1
+Accessories>Bandana|405|u8?1
+Accessories>Demon Wings|406|u8?1
+Accessories>Demon Tail|407|u8?1
+Accessories>Cat Tail|408|u8?1
+Accessories>Locomotive|409|u8?1
+Accessories>Sheriff Badge|40a|u8?1
+Accessories>Samurai Armor|40b|u8?1
+Accessories>Knight Armor|40c|u8?1
+Accessories>Lasso|40d|u8?1
+Accessories>Boxing Belt|40e|u8?1
+Accessories>Steam Engine|40f|u8?1
+Accessories>Guitar|410|u8?1
+Accessories>Samurai Leg R|411|u8?1
+Accessories>Samurai Leg L|412|u8?1
+Accessories>Knight Leg R|413|u8?1
+Accessories>Knight Leg L|414|u8?1
+Accessories>Boxing Glove R|415|u8?1
+Accessories>Boxing Glove L|416|u8?1
+Accessories>Hopsy Paw R|417|u8?1
+Accessories>Hopsy Paw L|418|u8?1
+Accessories>Cat Paw R|419|u8?1
+Accessories>Cat Paw L|41a|u8?1
+Accessories>Samurai Shoulder R|41b|u8?1
+Accessories>Samurai Shoulder L|41c|u8?1
+Accessories>Knight Shoulder R|41d|u8?1
+Accessories>Knight Shoulder L|41e|u8?1
+Accessories>Cowboy Boot R|41f|u8?1
+Accessories>Cowboy Boot L|420|u8?1
+Accessories>Showy Boot R|421|u8?1
+Accessories>Showy Boot L|422|u8?1
+Accessories>Badguy Boot R|423|u8?1
+Accessories>Badguy Boot L|424|u8?1
+Accessories>Goodguy Boot R|425|u8?1
+Accessories>Goodguy Boot L|426|u8?1
+Accessories>Afro|427|u8?1
+Accessories>Carnival Mask|428|u8?1
+Accessories>Spectacles|429|u8?1
+Accessories>Fox Mask|42a|u8?1
+Accessories>Tengu Mask|42b|u8?1
+Accessories>Lute|42c|u8?1
+Accessories>Demon Mask|42d|u8?1
+Accessories>Umbrella|42e|u8?1
+Accessories>Parrot|42f|u8?1
+Accessories>Throwing Star|430|u8?1
+Accessories>Coffin|431|u8?1
+Accessories>Monkey|432|u8?1
+Accessories>Hawk|433|u8?1
+Accessories>Headband|434|u8?1
+Accessories>Eyepatch|435|u8?1
+Accessories>Pirate Hat|436|u8?1
+Accessories>Pirate Cape|437|u8?1
+Accessories>Modern Weapon|438|u8?1
+Accessories>Shades|439|u8?1
+Accessories>Noh Mask|43a|u8?1
+Accessories>Flower|43b|u8?1
+Accessories>Hockey Mask|43c|u8?1
+Accessories>Chainsaw|43d|u8?1
+Accessories>Angel Wings|43e|u8?1
+Accessories>Gas Mask|43f|u8?1
+Accessories>Halo|440|u8?1
+Accessories>Straw Basket|441|u8?1
+Accessories>NV Goggles|442|u8?1

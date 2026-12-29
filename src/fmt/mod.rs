@@ -1268,6 +1268,9 @@ pub mod pal3;
 pub mod dungeon_defenders;
 pub mod ys_celceta;
 pub mod ys_seven;
+pub mod collapse;
+pub mod devastation;
+pub mod el_matador;
 pub mod dw6;
 pub mod orochiz;
 pub mod dmc2_hd;
@@ -1370,6 +1373,9 @@ const PLAIN_PC: &[Format] = &[
     (dragon_quest6::looks, dragon_quest6::parse),
     (ys_celceta::looks, ys_celceta::parse),
     (ys_seven::looks, ys_seven::parse),
+    (collapse::looks, collapse::parse),
+    (devastation::looks, devastation::parse),
+    (el_matador::looks, el_matador::parse),
     (dw6::looks, dw6::parse),
     (orochiz::looks, orochiz::parse),
     (dmc2_hd::looks, dmc2_hd::parse),
