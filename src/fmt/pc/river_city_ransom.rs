@@ -71,8 +71,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     let mut seen = vec![];
     for p in all.iter().filter(|p| p.xp.1 > 0) {
+        // Without experience a character has not been played, so it stays at one or more.
         let name = unique(&mut seen, p.name);
-        b.ranged(&["Characters", &name, tx("Experience")], p.xp.0, Kind::U32, 0, MOST_XP.max(p.xp.1.into()));
+        b.ranged(&["Characters", &name, tx("Experience")], p.xp.0, Kind::U32, 1, MOST_XP.max(p.xp.1.into()));
         b.info(&["Characters", &name, tx("Max health")], p.health);
     }
     Ok(b.finish(KIND, Checksum::None))

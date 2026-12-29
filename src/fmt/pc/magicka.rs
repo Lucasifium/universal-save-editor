@@ -36,14 +36,8 @@ const MAGICKS: [&str; 23] = [
     "Crash to Desktop",
 ];
 
-/// Every player's name, weapons and where their magicks are.
+/// Every player's name, weapons and where their magicks are (64 bits of them).
 fn players(d: &[u8]) -> Option<Vec<(&str, &str, &str, usize)>> {
-    // Three bytes of marks stand after the magicks; how many of them belong to each player only
-    // shows when the hints after them fill the rest of the file.
-    (0..=3).find_map(|own| players_with(d, own))
-}
-
-fn players_with(d: &[u8], own: usize) -> Option<Vec<(&str, &str, &str, usize)>> {
     let mut w = Walk::new(d);
     (w.take(4)?.iter().all(|b| *b < 32) && w.u32()? == w.u32()?).then_some(())?;
     let n = w.u32()?;
@@ -52,13 +46,13 @@ fn players_with(d: &[u8], own: usize) -> Option<Vec<(&str, &str, &str, usize)>> 
         let (name, staff, weapon) = (w.net_text()?, w.net_text()?, w.net_text()?);
         (staff.starts_with("staff_") && weapon.starts_with("weapon_")).then_some(())?;
         out.push((name, staff, weapon, w.at));
-        w.take(4 + own)?;
+        w.take(8)?;
     }
-    w.take(3 - own)?;
     for _ in 0..w.u32()? {
         w.net_text()?.starts_with('#').then_some(())?;
         w.take(4)?;
     }
+    w.u8()?;
     (w.at == d.len()).then_some(out)
 }
 
@@ -84,7 +78,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 mod tests {
     use super::*;
 
-    const SAMPLE: &[u8] = b"\0\x01\x01\x01\x79\xc7\0\0\x79\xc7\0\0\x01\0\0\0\x03Abc\x09staff_bug\x0aweapon_m60\x06\0\0\0\0\0\0\x01\0\0\0\x06#tip09\x01\0\0\0";
+    const SAMPLE: &[u8] = b"\0\x01\x01\x01\x79\xc7\0\0\x79\xc7\0\0\x01\0\0\0\x03Abc\x09staff_bug\x0aweapon_m60\x06\0\0\0\0\0\0\0\x01\0\0\0\x06#tip09\x01\0\0\0\0";
 
     #[test]
     fn magicks_are_bits() {

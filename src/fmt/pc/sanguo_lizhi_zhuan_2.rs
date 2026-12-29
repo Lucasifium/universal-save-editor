@@ -25,11 +25,13 @@ const MOST_MP: usize = 0x28;
 const LEVEL: usize = 0x2C;
 /// The named officers the smallest save holds.
 const NAMED: usize = 100;
-/// Liu Bei leads the list in every save.
-const FIRST: &[u8] = b"\xBC\x42    \xB3\xC6\0";
+/// A name fills eight bytes, and the game never writes the rest of its room.
+const AFTER_NAME: &[u8] = b"\0\xCD\xCD\xCD\xCD\xCD\xCD\xCD";
 
 pub fn looks(d: &[u8]) -> bool {
-    d.len() >= OFFICERS + NAMED * LONG && d[OFFICERS + NAME.start..].starts_with(FIRST) && d[OFFICERS + 2..OFFICERS + 4] == [0xCD; 2] && le32(d, PARTY.start) == 0
+    d.len() >= OFFICERS + NAMED * LONG
+        && le32(d, PARTY.start) == 0
+        && d[OFFICERS..][..NAMED * LONG].chunks(LONG).all(|o| o[2..4] == [0xCD; 2] && o[NAME.start + 8..NAME.end] == *AFTER_NAME)
 }
 
 /// A number the game keeps below zero.
@@ -82,9 +84,11 @@ mod tests {
         }
         put32(&mut d, PARTY.start + 4, 1);
         put32(&mut d, MONEY, -24_951i32 as u32);
-        for (i, name) in [FIRST, b"\xC3\xF6    \xA6\xD0\0"].iter().enumerate() {
+        for i in 0..NAMED {
             let at = OFFICERS + i * LONG;
             d[at + 2..at + 4].fill(0xCD);
+            d[at + NAME.start + 8..at + NAME.end].copy_from_slice(AFTER_NAME);
+            let name = if i == 0 { b"\xBC\x42    \xB3\xC6" } else { b"\xC3\xF6    \xA6\xD0" };
             d[at + NAME.start..][..name.len()].copy_from_slice(name);
             for (place, n) in [(HP, -100i32), (MOST_HP, -250), (MP, -30), (MOST_MP, -40), (LEVEL, 12)] {
                 put32(&mut d, at + place, n as u32);

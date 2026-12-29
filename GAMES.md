@@ -11,7 +11,6 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 <details>
 <summary><strong>#</strong> (7)</summary>
 
-| Death's Gambit | *Sorun*: the six attributes and talent points (player.sav) and shards (inventory.sav), with level, deaths and bosses killed |
 | Game | Screen |
 |---|---|
 | 18 Wheels of Steel: Convoy | *Driver*: money, points and totals. |
@@ -302,7 +301,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>D</strong> (129)</summary>
+<summary><strong>D</strong> (130)</summary>
 
 | Game | Screen |
 |---|---|
@@ -349,6 +348,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Death Stranding (Director's Cut) | *Facilities*: the material stocks (chiral crystals, resins, metals, ceramics, chemicals, special alloys) at every facility you've found, with its connection level, and likes received. Needs a compression library from any game already on your computer. |
 | Death Stranding 2: On the Beach | *Facilities*: the material stocks (chiral crystals, resins, metals, ceramics, chemicals, special alloys) at every facility you've found, with its connection level. **Max crafting materials** fills them to the most each kind of facility stores at five stars (preppers, labs and observatories, distribution centers, knot cities). Also likes from NPCs and other porters, likes given, day, time of day and play time. |
 | Death's Door | *Crow*: soul energy, strength, dexterity, haste and magic, life seeds, and the vitality and magic shards you have not used yet. *Add items*: weapons, spells, shiny things and doors. |
+| Death's Gambit | *Sorun*: the six attributes and talent points (player.sav) and shards (inventory.sav), with level, deaths and bosses killed |
 | Deathloop | *Colt*: Residuum, stress level and stress XP, the day, location and progress flags of the loop (first loop, Golden Loop, Julianna, void essence ability). Close the game and turn Steam Cloud off for it first, or Steam may bring the old save back. |
 | Deep Rock Galactic | *Dwarves*: credits, perk points, vanity mastery and forge XP, each dwarf's XP and retirements, and the minerals and brewing ingredients. |
 | Deep Rock Galactic: Survivor | *Profile*: credits, the minerals and Power Cores, player rank, each class's XP and rank, and the stat upgrade levels. Open the newest `drg_save_slot<n>_<m>.dat` (`drgs.dat` in older versions). |
@@ -560,7 +560,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>G</strong> (62)</summary>
+<summary><strong>G</strong> (63)</summary>
 
 | Game | Screen |
 |---|---|
@@ -631,7 +631,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>H</strong> (60)</summary>
+<summary><strong>H</strong> (61)</summary>
 
 | Game | Screen |
 |---|---|
@@ -731,7 +731,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>J</strong> (17)</summary>
+<summary><strong>J</strong> (18)</summary>
 
 | Game | Screen |
 |---|---|
@@ -856,7 +856,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>M</strong> (96)</summary>
+<summary><strong>M</strong> (99)</summary>
 
 | Game | Screen |
 |---|---|
@@ -963,7 +963,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>N</strong> (38)</summary>
+<summary><strong>N</strong> (39)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1010,7 +1010,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>O</strong> (27)</summary>
+<summary><strong>O</strong> (28)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1131,7 +1131,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>R</strong> (75)</summary>
+<summary><strong>R</strong> (76)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1215,7 +1215,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>S</strong> (153)</summary>
+<summary><strong>S</strong> (155)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1378,7 +1378,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>T</strong> (157)</summary>
+<summary><strong>T</strong> (161)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1576,7 +1576,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>V</strong> (17)</summary>
+<summary><strong>V</strong> (18)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1602,7 +1602,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>W</strong> (55)</summary>
+<summary><strong>W</strong> (56)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1666,7 +1666,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>X</strong> (16)</summary>
+<summary><strong>X</strong> (17)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1686,6 +1686,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Xenonauts | *Organisation*: the funds (both places the save keeps them) and each soldier's time units, health, strength, accuracy, reflexes and bravery, in the `.sav` of the 2014 game. |
 | XIII | *Saves*: health, armor, medkits and ammunition in each of the profile's saves, from `<profile>.pro`. |
 | XIII (2020) | *Progress*: the level you have reached and the difficulty of each save, from `XIII_Save.bin`. |
+| Xin Shenqi Chuanshuo 3 | *Party*: money, the party's experience, and how many of each item is carried (the game's Chinese title is 新神奇传说3) |
 
 </details>
 
@@ -1694,7 +1695,6 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 
 | Game | Screen |
 |---|---|
-| Xin Shenqi Chuanshuo 3 | *Party*: money, the party's experience, and how many of each item is carried (the game's Chinese title is 新神奇传说3) |
 | Yaga | *Ivan*: kopeks, body parts, bad luck, experience, body, mind and fate bonus, reputation, and the count of every ore, enhancement and magic item. |
 | Yakuza 0 | *Kiryu & Majima*: both characters' money (up to ¥10 trillion) and CP, the uncollected real estate and cabaret takings, and the difficulty. Add items, weapons, gear, fishing rods, darts and pocket circuit parts for either of them, fill up the workshop's crafting materials, and raise your hostesses' experience. |
 | Yakuza 3 Remastered | *Kiryu*: money, the hostess club's money and his experience. |
