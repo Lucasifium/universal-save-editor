@@ -81023,3 +81023,48 @@ Jewels
 
 Raises every alchemy ingredient to 99, the most the game lets you carry.
 = すべての錬金術の材料を、ゲームで持てる上限の99にします。
+
+Game screen: the ghosts you have met and the key items you hold
+= ゲーム画面: 出会ったオバケと手持ちの大事なもの
+
+save_slot_NN.do from the Cloud folder inside the game's folder. The ghosts you have met and the key items you hold. Close the game first.
+= ゲームのフォルダー内の Cloud フォルダーにある save_slot_NN.do。出会ったオバケと手持ちの大事なもの。先にゲームを終了してください。
+
+Pocong
+= Pocong
+
+Karasukan
+= Karasukan
+
+Dark Shade
+= Dark Shade
+
+Gore Surgeon
+= Gore Surgeon
+
+Kuntilanak
+= Kuntilanak
+
+Macan
+= Macan
+
+Tuyul
+= Tuyul
+
+Dark Linda
+= Dark Linda
+
+Buto Ijo
+= Buto Ijo
+
+Palasik
+= Palasik
+
+Pocong Pacul
+= Pocong Pacul
+
+Genderuwo
+= Genderuwo
+
+Blorong
+= Blorong

@@ -81020,3 +81020,48 @@ Jewels
 
 Raises every alchemy ingredient to 99, the most the game lets you carry.
 = Sube cada ingrediente de alquimia a 99, el máximo que permite llevar el juego.
+
+Game screen: the ghosts you have met and the key items you hold
+= Pantalla del juego: los fantasmas que has encontrado y los objetos clave que llevas
+
+save_slot_NN.do from the Cloud folder inside the game's folder. The ghosts you have met and the key items you hold. Close the game first.
+= save_slot_NN.do de la carpeta Cloud dentro de la carpeta del juego. Los fantasmas que has encontrado y los objetos clave que llevas. Cierra primero el juego.
+
+Pocong
+= Pocong
+
+Karasukan
+= Karasukan
+
+Dark Shade
+= Dark Shade
+
+Gore Surgeon
+= Gore Surgeon
+
+Kuntilanak
+= Kuntilanak
+
+Macan
+= Macan
+
+Tuyul
+= Tuyul
+
+Dark Linda
+= Dark Linda
+
+Buto Ijo
+= Buto Ijo
+
+Palasik
+= Palasik
+
+Pocong Pacul
+= Pocong Pacul
+
+Genderuwo
+= Genderuwo
+
+Blorong
+= Blorong

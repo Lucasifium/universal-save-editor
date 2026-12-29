@@ -80988,3 +80988,48 @@ Jewels
 
 Raises every alchemy ingredient to 99, the most the game lets you carry.
 = 모든 연금술 재료를 게임에서 가질 수 있는 최대치인 99로 올립니다.
+
+Game screen: the ghosts you have met and the key items you hold
+= 게임 화면: 만난 유령과 가진 핵심 아이템
+
+save_slot_NN.do from the Cloud folder inside the game's folder. The ghosts you have met and the key items you hold. Close the game first.
+= 게임 폴더 안 Cloud 폴더의 save_slot_NN.do입니다. 만난 유령과 가진 핵심 아이템. 먼저 게임을 종료하십시오.
+
+Pocong
+= Pocong
+
+Karasukan
+= Karasukan
+
+Dark Shade
+= Dark Shade
+
+Gore Surgeon
+= Gore Surgeon
+
+Kuntilanak
+= Kuntilanak
+
+Macan
+= Macan
+
+Tuyul
+= Tuyul
+
+Dark Linda
+= Dark Linda
+
+Buto Ijo
+= Buto Ijo
+
+Palasik
+= Palasik
+
+Pocong Pacul
+= Pocong Pacul
+
+Genderuwo
+= Genderuwo
+
+Blorong
+= Blorong
