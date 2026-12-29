@@ -1,0 +1,27 @@
+name = "Legaia 2: Duel Saga (PlayStation 2)"
+tab = "Party"
+accent = [60, 110, 90]
+kind = "Legaia 2 save"
+markers = ["/General/Gold", "/Characters"]
+subtitle = "The memory card file of an emulator, or one save taken from it."
+tiles = [
+    ["Gold", "/General/Gold"],
+]
+
+[[sections]]
+title = "General"
+rows = [
+    ["Gold", "/General/Gold"],
+]
+
+[[tables]]
+title = "Items"
+path = "/Items"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+name = []
+cols = [["Level", "/Level"], ["Experience", "/Experience"]]

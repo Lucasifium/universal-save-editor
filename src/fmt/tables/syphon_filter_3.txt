@@ -1,0 +1,1111 @@
+!kind|Syphon Filter 3 save
+!size|4000
+!text|0|SC
+!is|4|8272829982908288828f828e
+!is|20|8252
+!is|200|03000000
+!is|210|0700000000000000
+!le|21c|u16|150|b0|19
+!le|21e|u16|600|b0|19
+Health and armor>Level 1>Health|21c|u16|0..150
+Health and armor>Level 2>Health|2cc|u16|0..150
+Health and armor>Level 3>Health|37c|u16|0..150
+Health and armor>Level 4>Health|42c|u16|0..150
+Health and armor>Level 5>Health|4dc|u16|0..150
+Health and armor>Level 6>Health|58c|u16|0..150
+Health and armor>Level 7>Health|63c|u16|0..150
+Health and armor>Level 8>Health|6ec|u16|0..150
+Health and armor>Level 9>Health|79c|u16|0..150
+Health and armor>Level 10>Health|84c|u16|0..150
+Health and armor>Level 11>Health|8fc|u16|0..150
+Health and armor>Level 12>Health|9ac|u16|0..150
+Health and armor>Level 13>Health|a5c|u16|0..150
+Health and armor>Level 14>Health|b0c|u16|0..150
+Health and armor>Level 15>Health|bbc|u16|0..150
+Health and armor>Level 16>Health|c6c|u16|0..150
+Health and armor>Level 17>Health|d1c|u16|0..150
+Health and armor>Level 18>Health|dcc|u16|0..150
+Health and armor>Level 19>Health|e7c|u16|0..150
+Health and armor>Level 1>Armor|21e|u16|0..600
+Health and armor>Level 2>Armor|2ce|u16|0..600
+Health and armor>Level 3>Armor|37e|u16|0..600
+Health and armor>Level 4>Armor|42e|u16|0..600
+Health and armor>Level 5>Armor|4de|u16|0..600
+Health and armor>Level 6>Armor|58e|u16|0..600
+Health and armor>Level 7>Armor|63e|u16|0..600
+Health and armor>Level 8>Armor|6ee|u16|0..600
+Health and armor>Level 9>Armor|79e|u16|0..600
+Health and armor>Level 10>Armor|84e|u16|0..600
+Health and armor>Level 11>Armor|8fe|u16|0..600
+Health and armor>Level 12>Armor|9ae|u16|0..600
+Health and armor>Level 13>Armor|a5e|u16|0..600
+Health and armor>Level 14>Armor|b0e|u16|0..600
+Health and armor>Level 15>Armor|bbe|u16|0..600
+Health and armor>Level 16>Armor|c6e|u16|0..600
+Health and armor>Level 17>Armor|d1e|u16|0..600
+Health and armor>Level 18>Armor|dce|u16|0..600
+Health and armor>Level 19>Armor|e7e|u16|0..600
+Weapons>9mm>Level 1|224|b1
+Weapons>9mm>Level 2|2d4|b1
+Weapons>9mm>Level 3|384|b1
+Weapons>9mm>Level 4|434|b1
+Weapons>9mm>Level 5|4e4|b1
+Weapons>9mm>Level 6|594|b1
+Weapons>9mm>Level 7|644|b1
+Weapons>9mm>Level 8|6f4|b1
+Weapons>9mm>Level 9|7a4|b1
+Weapons>9mm>Level 10|854|b1
+Weapons>9mm>Level 11|904|b1
+Weapons>9mm>Level 12|9b4|b1
+Weapons>9mm>Level 13|a64|b1
+Weapons>9mm>Level 14|b14|b1
+Weapons>9mm>Level 15|bc4|b1
+Weapons>9mm>Level 16|c74|b1
+Weapons>9mm>Level 17|d24|b1
+Weapons>9mm>Level 18|dd4|b1
+Weapons>9mm>Level 19|e84|b1
+Weapons>Silenced 9mm>Level 1|224|b2
+Weapons>Silenced 9mm>Level 2|2d4|b2
+Weapons>Silenced 9mm>Level 3|384|b2
+Weapons>Silenced 9mm>Level 4|434|b2
+Weapons>Silenced 9mm>Level 5|4e4|b2
+Weapons>Silenced 9mm>Level 6|594|b2
+Weapons>Silenced 9mm>Level 7|644|b2
+Weapons>Silenced 9mm>Level 8|6f4|b2
+Weapons>Silenced 9mm>Level 9|7a4|b2
+Weapons>Silenced 9mm>Level 10|854|b2
+Weapons>Silenced 9mm>Level 11|904|b2
+Weapons>Silenced 9mm>Level 12|9b4|b2
+Weapons>Silenced 9mm>Level 13|a64|b2
+Weapons>Silenced 9mm>Level 14|b14|b2
+Weapons>Silenced 9mm>Level 15|bc4|b2
+Weapons>Silenced 9mm>Level 16|c74|b2
+Weapons>Silenced 9mm>Level 17|d24|b2
+Weapons>Silenced 9mm>Level 18|dd4|b2
+Weapons>Silenced 9mm>Level 19|e84|b2
+Weapons>.45>Level 1|224|b3
+Weapons>.45>Level 2|2d4|b3
+Weapons>.45>Level 3|384|b3
+Weapons>.45>Level 4|434|b3
+Weapons>.45>Level 5|4e4|b3
+Weapons>.45>Level 6|594|b3
+Weapons>.45>Level 7|644|b3
+Weapons>.45>Level 8|6f4|b3
+Weapons>.45>Level 9|7a4|b3
+Weapons>.45>Level 10|854|b3
+Weapons>.45>Level 11|904|b3
+Weapons>.45>Level 12|9b4|b3
+Weapons>.45>Level 13|a64|b3
+Weapons>.45>Level 14|b14|b3
+Weapons>.45>Level 15|bc4|b3
+Weapons>.45>Level 16|c74|b3
+Weapons>.45>Level 17|d24|b3
+Weapons>.45>Level 18|dd4|b3
+Weapons>.45>Level 19|e84|b3
+Weapons>Falcon>Level 1|224|b4
+Weapons>Falcon>Level 2|2d4|b4
+Weapons>Falcon>Level 3|384|b4
+Weapons>Falcon>Level 4|434|b4
+Weapons>Falcon>Level 5|4e4|b4
+Weapons>Falcon>Level 6|594|b4
+Weapons>Falcon>Level 7|644|b4
+Weapons>Falcon>Level 8|6f4|b4
+Weapons>Falcon>Level 9|7a4|b4
+Weapons>Falcon>Level 10|854|b4
+Weapons>Falcon>Level 11|904|b4
+Weapons>Falcon>Level 12|9b4|b4
+Weapons>Falcon>Level 13|a64|b4
+Weapons>Falcon>Level 14|b14|b4
+Weapons>Falcon>Level 15|bc4|b4
+Weapons>Falcon>Level 16|c74|b4
+Weapons>Falcon>Level 17|d24|b4
+Weapons>Falcon>Level 18|dd4|b4
+Weapons>Falcon>Level 19|e84|b4
+Weapons>G-18>Level 1|224|b5
+Weapons>G-18>Level 2|2d4|b5
+Weapons>G-18>Level 3|384|b5
+Weapons>G-18>Level 4|434|b5
+Weapons>G-18>Level 5|4e4|b5
+Weapons>G-18>Level 6|594|b5
+Weapons>G-18>Level 7|644|b5
+Weapons>G-18>Level 8|6f4|b5
+Weapons>G-18>Level 9|7a4|b5
+Weapons>G-18>Level 10|854|b5
+Weapons>G-18>Level 11|904|b5
+Weapons>G-18>Level 12|9b4|b5
+Weapons>G-18>Level 13|a64|b5
+Weapons>G-18>Level 14|b14|b5
+Weapons>G-18>Level 15|bc4|b5
+Weapons>G-18>Level 16|c74|b5
+Weapons>G-18>Level 17|d24|b5
+Weapons>G-18>Level 18|dd4|b5
+Weapons>G-18>Level 19|e84|b5
+Weapons>HK-5>Level 1|224|b6
+Weapons>HK-5>Level 2|2d4|b6
+Weapons>HK-5>Level 3|384|b6
+Weapons>HK-5>Level 4|434|b6
+Weapons>HK-5>Level 5|4e4|b6
+Weapons>HK-5>Level 6|594|b6
+Weapons>HK-5>Level 7|644|b6
+Weapons>HK-5>Level 8|6f4|b6
+Weapons>HK-5>Level 9|7a4|b6
+Weapons>HK-5>Level 10|854|b6
+Weapons>HK-5>Level 11|904|b6
+Weapons>HK-5>Level 12|9b4|b6
+Weapons>HK-5>Level 13|a64|b6
+Weapons>HK-5>Level 14|b14|b6
+Weapons>HK-5>Level 15|bc4|b6
+Weapons>HK-5>Level 16|c74|b6
+Weapons>HK-5>Level 17|d24|b6
+Weapons>HK-5>Level 18|dd4|b6
+Weapons>HK-5>Level 19|e84|b6
+Weapons>Silenced HK-5>Level 1|224|b7
+Weapons>Silenced HK-5>Level 2|2d4|b7
+Weapons>Silenced HK-5>Level 3|384|b7
+Weapons>Silenced HK-5>Level 4|434|b7
+Weapons>Silenced HK-5>Level 5|4e4|b7
+Weapons>Silenced HK-5>Level 6|594|b7
+Weapons>Silenced HK-5>Level 7|644|b7
+Weapons>Silenced HK-5>Level 8|6f4|b7
+Weapons>Silenced HK-5>Level 9|7a4|b7
+Weapons>Silenced HK-5>Level 10|854|b7
+Weapons>Silenced HK-5>Level 11|904|b7
+Weapons>Silenced HK-5>Level 12|9b4|b7
+Weapons>Silenced HK-5>Level 13|a64|b7
+Weapons>Silenced HK-5>Level 14|b14|b7
+Weapons>Silenced HK-5>Level 15|bc4|b7
+Weapons>Silenced HK-5>Level 16|c74|b7
+Weapons>Silenced HK-5>Level 17|d24|b7
+Weapons>Silenced HK-5>Level 18|dd4|b7
+Weapons>Silenced HK-5>Level 19|e84|b7
+Weapons>PK-102>Level 1|225|b0
+Weapons>PK-102>Level 2|2d5|b0
+Weapons>PK-102>Level 3|385|b0
+Weapons>PK-102>Level 4|435|b0
+Weapons>PK-102>Level 5|4e5|b0
+Weapons>PK-102>Level 6|595|b0
+Weapons>PK-102>Level 7|645|b0
+Weapons>PK-102>Level 8|6f5|b0
+Weapons>PK-102>Level 9|7a5|b0
+Weapons>PK-102>Level 10|855|b0
+Weapons>PK-102>Level 11|905|b0
+Weapons>PK-102>Level 12|9b5|b0
+Weapons>PK-102>Level 13|a65|b0
+Weapons>PK-102>Level 14|b15|b0
+Weapons>PK-102>Level 15|bc5|b0
+Weapons>PK-102>Level 16|c75|b0
+Weapons>PK-102>Level 17|d25|b0
+Weapons>PK-102>Level 18|dd5|b0
+Weapons>PK-102>Level 19|e85|b0
+Weapons>M-16>Level 1|225|b1
+Weapons>M-16>Level 2|2d5|b1
+Weapons>M-16>Level 3|385|b1
+Weapons>M-16>Level 4|435|b1
+Weapons>M-16>Level 5|4e5|b1
+Weapons>M-16>Level 6|595|b1
+Weapons>M-16>Level 7|645|b1
+Weapons>M-16>Level 8|6f5|b1
+Weapons>M-16>Level 9|7a5|b1
+Weapons>M-16>Level 10|855|b1
+Weapons>M-16>Level 11|905|b1
+Weapons>M-16>Level 12|9b5|b1
+Weapons>M-16>Level 13|a65|b1
+Weapons>M-16>Level 14|b15|b1
+Weapons>M-16>Level 15|bc5|b1
+Weapons>M-16>Level 16|c75|b1
+Weapons>M-16>Level 17|d25|b1
+Weapons>M-16>Level 18|dd5|b1
+Weapons>M-16>Level 19|e85|b1
+Weapons>BIZ-2>Level 1|225|b2
+Weapons>BIZ-2>Level 2|2d5|b2
+Weapons>BIZ-2>Level 3|385|b2
+Weapons>BIZ-2>Level 4|435|b2
+Weapons>BIZ-2>Level 5|4e5|b2
+Weapons>BIZ-2>Level 6|595|b2
+Weapons>BIZ-2>Level 7|645|b2
+Weapons>BIZ-2>Level 8|6f5|b2
+Weapons>BIZ-2>Level 9|7a5|b2
+Weapons>BIZ-2>Level 10|855|b2
+Weapons>BIZ-2>Level 11|905|b2
+Weapons>BIZ-2>Level 12|9b5|b2
+Weapons>BIZ-2>Level 13|a65|b2
+Weapons>BIZ-2>Level 14|b15|b2
+Weapons>BIZ-2>Level 15|bc5|b2
+Weapons>BIZ-2>Level 16|c75|b2
+Weapons>BIZ-2>Level 17|d25|b2
+Weapons>BIZ-2>Level 18|dd5|b2
+Weapons>BIZ-2>Level 19|e85|b2
+Weapons>H11>Level 1|225|b3
+Weapons>H11>Level 2|2d5|b3
+Weapons>H11>Level 3|385|b3
+Weapons>H11>Level 4|435|b3
+Weapons>H11>Level 5|4e5|b3
+Weapons>H11>Level 6|595|b3
+Weapons>H11>Level 7|645|b3
+Weapons>H11>Level 8|6f5|b3
+Weapons>H11>Level 9|7a5|b3
+Weapons>H11>Level 10|855|b3
+Weapons>H11>Level 11|905|b3
+Weapons>H11>Level 12|9b5|b3
+Weapons>H11>Level 13|a65|b3
+Weapons>H11>Level 14|b15|b3
+Weapons>H11>Level 15|bc5|b3
+Weapons>H11>Level 16|c75|b3
+Weapons>H11>Level 17|d25|b3
+Weapons>H11>Level 18|dd5|b3
+Weapons>H11>Level 19|e85|b3
+Weapons>AU-300>Level 1|225|b4
+Weapons>AU-300>Level 2|2d5|b4
+Weapons>AU-300>Level 3|385|b4
+Weapons>AU-300>Level 4|435|b4
+Weapons>AU-300>Level 5|4e5|b4
+Weapons>AU-300>Level 6|595|b4
+Weapons>AU-300>Level 7|645|b4
+Weapons>AU-300>Level 8|6f5|b4
+Weapons>AU-300>Level 9|7a5|b4
+Weapons>AU-300>Level 10|855|b4
+Weapons>AU-300>Level 11|905|b4
+Weapons>AU-300>Level 12|9b5|b4
+Weapons>AU-300>Level 13|a65|b4
+Weapons>AU-300>Level 14|b15|b4
+Weapons>AU-300>Level 15|bc5|b4
+Weapons>AU-300>Level 16|c75|b4
+Weapons>AU-300>Level 17|d25|b4
+Weapons>AU-300>Level 18|dd5|b4
+Weapons>AU-300>Level 19|e85|b4
+Weapons>MARS>Level 1|225|b5
+Weapons>MARS>Level 2|2d5|b5
+Weapons>MARS>Level 3|385|b5
+Weapons>MARS>Level 4|435|b5
+Weapons>MARS>Level 5|4e5|b5
+Weapons>MARS>Level 6|595|b5
+Weapons>MARS>Level 7|645|b5
+Weapons>MARS>Level 8|6f5|b5
+Weapons>MARS>Level 9|7a5|b5
+Weapons>MARS>Level 10|855|b5
+Weapons>MARS>Level 11|905|b5
+Weapons>MARS>Level 12|9b5|b5
+Weapons>MARS>Level 13|a65|b5
+Weapons>MARS>Level 14|b15|b5
+Weapons>MARS>Level 15|bc5|b5
+Weapons>MARS>Level 16|c75|b5
+Weapons>MARS>Level 17|d25|b5
+Weapons>MARS>Level 18|dd5|b5
+Weapons>MARS>Level 19|e85|b5
+Weapons>Spyder Skorpion>Level 1|225|b6
+Weapons>Spyder Skorpion>Level 2|2d5|b6
+Weapons>Spyder Skorpion>Level 3|385|b6
+Weapons>Spyder Skorpion>Level 4|435|b6
+Weapons>Spyder Skorpion>Level 5|4e5|b6
+Weapons>Spyder Skorpion>Level 6|595|b6
+Weapons>Spyder Skorpion>Level 7|645|b6
+Weapons>Spyder Skorpion>Level 8|6f5|b6
+Weapons>Spyder Skorpion>Level 9|7a5|b6
+Weapons>Spyder Skorpion>Level 10|855|b6
+Weapons>Spyder Skorpion>Level 11|905|b6
+Weapons>Spyder Skorpion>Level 12|9b5|b6
+Weapons>Spyder Skorpion>Level 13|a65|b6
+Weapons>Spyder Skorpion>Level 14|b15|b6
+Weapons>Spyder Skorpion>Level 15|bc5|b6
+Weapons>Spyder Skorpion>Level 16|c75|b6
+Weapons>Spyder Skorpion>Level 17|d25|b6
+Weapons>Spyder Skorpion>Level 18|dd5|b6
+Weapons>Spyder Skorpion>Level 19|e85|b6
+Weapons>K3G4>Level 1|225|b7
+Weapons>K3G4>Level 2|2d5|b7
+Weapons>K3G4>Level 3|385|b7
+Weapons>K3G4>Level 4|435|b7
+Weapons>K3G4>Level 5|4e5|b7
+Weapons>K3G4>Level 6|595|b7
+Weapons>K3G4>Level 7|645|b7
+Weapons>K3G4>Level 8|6f5|b7
+Weapons>K3G4>Level 9|7a5|b7
+Weapons>K3G4>Level 10|855|b7
+Weapons>K3G4>Level 11|905|b7
+Weapons>K3G4>Level 12|9b5|b7
+Weapons>K3G4>Level 13|a65|b7
+Weapons>K3G4>Level 14|b15|b7
+Weapons>K3G4>Level 15|bc5|b7
+Weapons>K3G4>Level 16|c75|b7
+Weapons>K3G4>Level 17|d25|b7
+Weapons>K3G4>Level 18|dd5|b7
+Weapons>K3G4>Level 19|e85|b7
+Weapons>Shotgun>Level 1|226|b0
+Weapons>Shotgun>Level 2|2d6|b0
+Weapons>Shotgun>Level 3|386|b0
+Weapons>Shotgun>Level 4|436|b0
+Weapons>Shotgun>Level 5|4e6|b0
+Weapons>Shotgun>Level 6|596|b0
+Weapons>Shotgun>Level 7|646|b0
+Weapons>Shotgun>Level 8|6f6|b0
+Weapons>Shotgun>Level 9|7a6|b0
+Weapons>Shotgun>Level 10|856|b0
+Weapons>Shotgun>Level 11|906|b0
+Weapons>Shotgun>Level 12|9b6|b0
+Weapons>Shotgun>Level 13|a66|b0
+Weapons>Shotgun>Level 14|b16|b0
+Weapons>Shotgun>Level 15|bc6|b0
+Weapons>Shotgun>Level 16|c76|b0
+Weapons>Shotgun>Level 17|d26|b0
+Weapons>Shotgun>Level 18|dd6|b0
+Weapons>Shotgun>Level 19|e86|b0
+Weapons>UAS-12>Level 1|226|b1
+Weapons>UAS-12>Level 2|2d6|b1
+Weapons>UAS-12>Level 3|386|b1
+Weapons>UAS-12>Level 4|436|b1
+Weapons>UAS-12>Level 5|4e6|b1
+Weapons>UAS-12>Level 6|596|b1
+Weapons>UAS-12>Level 7|646|b1
+Weapons>UAS-12>Level 8|6f6|b1
+Weapons>UAS-12>Level 9|7a6|b1
+Weapons>UAS-12>Level 10|856|b1
+Weapons>UAS-12>Level 11|906|b1
+Weapons>UAS-12>Level 12|9b6|b1
+Weapons>UAS-12>Level 13|a66|b1
+Weapons>UAS-12>Level 14|b16|b1
+Weapons>UAS-12>Level 15|bc6|b1
+Weapons>UAS-12>Level 16|c76|b1
+Weapons>UAS-12>Level 17|d26|b1
+Weapons>UAS-12>Level 18|dd6|b1
+Weapons>UAS-12>Level 19|e86|b1
+Weapons>MIL-15 shotgun>Level 1|226|b2
+Weapons>MIL-15 shotgun>Level 2|2d6|b2
+Weapons>MIL-15 shotgun>Level 3|386|b2
+Weapons>MIL-15 shotgun>Level 4|436|b2
+Weapons>MIL-15 shotgun>Level 5|4e6|b2
+Weapons>MIL-15 shotgun>Level 6|596|b2
+Weapons>MIL-15 shotgun>Level 7|646|b2
+Weapons>MIL-15 shotgun>Level 8|6f6|b2
+Weapons>MIL-15 shotgun>Level 9|7a6|b2
+Weapons>MIL-15 shotgun>Level 10|856|b2
+Weapons>MIL-15 shotgun>Level 11|906|b2
+Weapons>MIL-15 shotgun>Level 12|9b6|b2
+Weapons>MIL-15 shotgun>Level 13|a66|b2
+Weapons>MIL-15 shotgun>Level 14|b16|b2
+Weapons>MIL-15 shotgun>Level 15|bc6|b2
+Weapons>MIL-15 shotgun>Level 16|c76|b2
+Weapons>MIL-15 shotgun>Level 17|d26|b2
+Weapons>MIL-15 shotgun>Level 18|dd6|b2
+Weapons>MIL-15 shotgun>Level 19|e86|b2
+Weapons>MAKS>Level 1|226|b3
+Weapons>MAKS>Level 2|2d6|b3
+Weapons>MAKS>Level 3|386|b3
+Weapons>MAKS>Level 4|436|b3
+Weapons>MAKS>Level 5|4e6|b3
+Weapons>MAKS>Level 6|596|b3
+Weapons>MAKS>Level 7|646|b3
+Weapons>MAKS>Level 8|6f6|b3
+Weapons>MAKS>Level 9|7a6|b3
+Weapons>MAKS>Level 10|856|b3
+Weapons>MAKS>Level 11|906|b3
+Weapons>MAKS>Level 12|9b6|b3
+Weapons>MAKS>Level 13|a66|b3
+Weapons>MAKS>Level 14|b16|b3
+Weapons>MAKS>Level 15|bc6|b3
+Weapons>MAKS>Level 16|c76|b3
+Weapons>MAKS>Level 17|d26|b3
+Weapons>MAKS>Level 18|dd6|b3
+Weapons>MAKS>Level 19|e86|b3
+Weapons>Sniper rifle>Level 1|226|b4
+Weapons>Sniper rifle>Level 2|2d6|b4
+Weapons>Sniper rifle>Level 3|386|b4
+Weapons>Sniper rifle>Level 4|436|b4
+Weapons>Sniper rifle>Level 5|4e6|b4
+Weapons>Sniper rifle>Level 6|596|b4
+Weapons>Sniper rifle>Level 7|646|b4
+Weapons>Sniper rifle>Level 8|6f6|b4
+Weapons>Sniper rifle>Level 9|7a6|b4
+Weapons>Sniper rifle>Level 10|856|b4
+Weapons>Sniper rifle>Level 11|906|b4
+Weapons>Sniper rifle>Level 12|9b6|b4
+Weapons>Sniper rifle>Level 13|a66|b4
+Weapons>Sniper rifle>Level 14|b16|b4
+Weapons>Sniper rifle>Level 15|bc6|b4
+Weapons>Sniper rifle>Level 16|c76|b4
+Weapons>Sniper rifle>Level 17|d26|b4
+Weapons>Sniper rifle>Level 18|dd6|b4
+Weapons>Sniper rifle>Level 19|e86|b4
+Weapons>Silenced sniper rifle>Level 1|226|b5
+Weapons>Silenced sniper rifle>Level 2|2d6|b5
+Weapons>Silenced sniper rifle>Level 3|386|b5
+Weapons>Silenced sniper rifle>Level 4|436|b5
+Weapons>Silenced sniper rifle>Level 5|4e6|b5
+Weapons>Silenced sniper rifle>Level 6|596|b5
+Weapons>Silenced sniper rifle>Level 7|646|b5
+Weapons>Silenced sniper rifle>Level 8|6f6|b5
+Weapons>Silenced sniper rifle>Level 9|7a6|b5
+Weapons>Silenced sniper rifle>Level 10|856|b5
+Weapons>Silenced sniper rifle>Level 11|906|b5
+Weapons>Silenced sniper rifle>Level 12|9b6|b5
+Weapons>Silenced sniper rifle>Level 13|a66|b5
+Weapons>Silenced sniper rifle>Level 14|b16|b5
+Weapons>Silenced sniper rifle>Level 15|bc6|b5
+Weapons>Silenced sniper rifle>Level 16|c76|b5
+Weapons>Silenced sniper rifle>Level 17|d26|b5
+Weapons>Silenced sniper rifle>Level 18|dd6|b5
+Weapons>Silenced sniper rifle>Level 19|e86|b5
+Weapons>Night vision rifle>Level 1|226|b6
+Weapons>Night vision rifle>Level 2|2d6|b6
+Weapons>Night vision rifle>Level 3|386|b6
+Weapons>Night vision rifle>Level 4|436|b6
+Weapons>Night vision rifle>Level 5|4e6|b6
+Weapons>Night vision rifle>Level 6|596|b6
+Weapons>Night vision rifle>Level 7|646|b6
+Weapons>Night vision rifle>Level 8|6f6|b6
+Weapons>Night vision rifle>Level 9|7a6|b6
+Weapons>Night vision rifle>Level 10|856|b6
+Weapons>Night vision rifle>Level 11|906|b6
+Weapons>Night vision rifle>Level 12|9b6|b6
+Weapons>Night vision rifle>Level 13|a66|b6
+Weapons>Night vision rifle>Level 14|b16|b6
+Weapons>Night vision rifle>Level 15|bc6|b6
+Weapons>Night vision rifle>Level 16|c76|b6
+Weapons>Night vision rifle>Level 17|d26|b6
+Weapons>Night vision rifle>Level 18|dd6|b6
+Weapons>Night vision rifle>Level 19|e86|b6
+Weapons>M-79>Level 1|227|b0
+Weapons>M-79>Level 2|2d7|b0
+Weapons>M-79>Level 3|387|b0
+Weapons>M-79>Level 4|437|b0
+Weapons>M-79>Level 5|4e7|b0
+Weapons>M-79>Level 6|597|b0
+Weapons>M-79>Level 7|647|b0
+Weapons>M-79>Level 8|6f7|b0
+Weapons>M-79>Level 9|7a7|b0
+Weapons>M-79>Level 10|857|b0
+Weapons>M-79>Level 11|907|b0
+Weapons>M-79>Level 12|9b7|b0
+Weapons>M-79>Level 13|a67|b0
+Weapons>M-79>Level 14|b17|b0
+Weapons>M-79>Level 15|bc7|b0
+Weapons>M-79>Level 16|c77|b0
+Weapons>M-79>Level 17|d27|b0
+Weapons>M-79>Level 18|dd7|b0
+Weapons>M-79>Level 19|e87|b0
+Weapons>Tear gas launcher>Level 1|227|b3
+Weapons>Tear gas launcher>Level 2|2d7|b3
+Weapons>Tear gas launcher>Level 3|387|b3
+Weapons>Tear gas launcher>Level 4|437|b3
+Weapons>Tear gas launcher>Level 5|4e7|b3
+Weapons>Tear gas launcher>Level 6|597|b3
+Weapons>Tear gas launcher>Level 7|647|b3
+Weapons>Tear gas launcher>Level 8|6f7|b3
+Weapons>Tear gas launcher>Level 9|7a7|b3
+Weapons>Tear gas launcher>Level 10|857|b3
+Weapons>Tear gas launcher>Level 11|907|b3
+Weapons>Tear gas launcher>Level 12|9b7|b3
+Weapons>Tear gas launcher>Level 13|a67|b3
+Weapons>Tear gas launcher>Level 14|b17|b3
+Weapons>Tear gas launcher>Level 15|bc7|b3
+Weapons>Tear gas launcher>Level 16|c77|b3
+Weapons>Tear gas launcher>Level 17|d27|b3
+Weapons>Tear gas launcher>Level 18|dd7|b3
+Weapons>Tear gas launcher>Level 19|e87|b3
+Weapons>Crossbow>Level 1|227|b4
+Weapons>Crossbow>Level 2|2d7|b4
+Weapons>Crossbow>Level 3|387|b4
+Weapons>Crossbow>Level 4|437|b4
+Weapons>Crossbow>Level 5|4e7|b4
+Weapons>Crossbow>Level 6|597|b4
+Weapons>Crossbow>Level 7|647|b4
+Weapons>Crossbow>Level 8|6f7|b4
+Weapons>Crossbow>Level 9|7a7|b4
+Weapons>Crossbow>Level 10|857|b4
+Weapons>Crossbow>Level 11|907|b4
+Weapons>Crossbow>Level 12|9b7|b4
+Weapons>Crossbow>Level 13|a67|b4
+Weapons>Crossbow>Level 14|b17|b4
+Weapons>Crossbow>Level 15|bc7|b4
+Weapons>Crossbow>Level 16|c77|b4
+Weapons>Crossbow>Level 17|d27|b4
+Weapons>Crossbow>Level 18|dd7|b4
+Weapons>Crossbow>Level 19|e87|b4
+Weapons>Grenade>Level 1|227|b7
+Weapons>Grenade>Level 2|2d7|b7
+Weapons>Grenade>Level 3|387|b7
+Weapons>Grenade>Level 4|437|b7
+Weapons>Grenade>Level 5|4e7|b7
+Weapons>Grenade>Level 6|597|b7
+Weapons>Grenade>Level 7|647|b7
+Weapons>Grenade>Level 8|6f7|b7
+Weapons>Grenade>Level 9|7a7|b7
+Weapons>Grenade>Level 10|857|b7
+Weapons>Grenade>Level 11|907|b7
+Weapons>Grenade>Level 12|9b7|b7
+Weapons>Grenade>Level 13|a67|b7
+Weapons>Grenade>Level 14|b17|b7
+Weapons>Grenade>Level 15|bc7|b7
+Weapons>Grenade>Level 16|c77|b7
+Weapons>Grenade>Level 17|d27|b7
+Weapons>Grenade>Level 18|dd7|b7
+Weapons>Grenade>Level 19|e87|b7
+Weapons>Gas grenade>Level 1|228|b0
+Weapons>Gas grenade>Level 2|2d8|b0
+Weapons>Gas grenade>Level 3|388|b0
+Weapons>Gas grenade>Level 4|438|b0
+Weapons>Gas grenade>Level 5|4e8|b0
+Weapons>Gas grenade>Level 6|598|b0
+Weapons>Gas grenade>Level 7|648|b0
+Weapons>Gas grenade>Level 8|6f8|b0
+Weapons>Gas grenade>Level 9|7a8|b0
+Weapons>Gas grenade>Level 10|858|b0
+Weapons>Gas grenade>Level 11|908|b0
+Weapons>Gas grenade>Level 12|9b8|b0
+Weapons>Gas grenade>Level 13|a68|b0
+Weapons>Gas grenade>Level 14|b18|b0
+Weapons>Gas grenade>Level 15|bc8|b0
+Weapons>Gas grenade>Level 16|c78|b0
+Weapons>Gas grenade>Level 17|d28|b0
+Weapons>Gas grenade>Level 18|dd8|b0
+Weapons>Gas grenade>Level 19|e88|b0
+Weapons>C-4>Level 1|228|b1
+Weapons>C-4>Level 2|2d8|b1
+Weapons>C-4>Level 3|388|b1
+Weapons>C-4>Level 4|438|b1
+Weapons>C-4>Level 5|4e8|b1
+Weapons>C-4>Level 6|598|b1
+Weapons>C-4>Level 7|648|b1
+Weapons>C-4>Level 8|6f8|b1
+Weapons>C-4>Level 9|7a8|b1
+Weapons>C-4>Level 10|858|b1
+Weapons>C-4>Level 11|908|b1
+Weapons>C-4>Level 12|9b8|b1
+Weapons>C-4>Level 13|a68|b1
+Weapons>C-4>Level 14|b18|b1
+Weapons>C-4>Level 15|bc8|b1
+Weapons>C-4>Level 16|c78|b1
+Weapons>C-4>Level 17|d28|b1
+Weapons>C-4>Level 18|dd8|b1
+Weapons>C-4>Level 19|e88|b1
+Ammunition>9mm>Level 1|230|u16|0..99
+Ammunition>9mm>Level 2|2e0|u16|0..99
+Ammunition>9mm>Level 3|390|u16|0..99
+Ammunition>9mm>Level 4|440|u16|0..99
+Ammunition>9mm>Level 5|4f0|u16|0..99
+Ammunition>9mm>Level 6|5a0|u16|0..99
+Ammunition>9mm>Level 7|650|u16|0..99
+Ammunition>9mm>Level 8|700|u16|0..99
+Ammunition>9mm>Level 9|7b0|u16|0..99
+Ammunition>9mm>Level 10|860|u16|0..99
+Ammunition>9mm>Level 11|910|u16|0..99
+Ammunition>9mm>Level 12|9c0|u16|0..99
+Ammunition>9mm>Level 13|a70|u16|0..99
+Ammunition>9mm>Level 14|b20|u16|0..99
+Ammunition>9mm>Level 15|bd0|u16|0..99
+Ammunition>9mm>Level 16|c80|u16|0..99
+Ammunition>9mm>Level 17|d30|u16|0..99
+Ammunition>9mm>Level 18|de0|u16|0..99
+Ammunition>9mm>Level 19|e90|u16|0..99
+Ammunition>Silenced 9mm>Level 1|234|u16|0..99
+Ammunition>Silenced 9mm>Level 2|2e4|u16|0..99
+Ammunition>Silenced 9mm>Level 3|394|u16|0..99
+Ammunition>Silenced 9mm>Level 4|444|u16|0..99
+Ammunition>Silenced 9mm>Level 5|4f4|u16|0..99
+Ammunition>Silenced 9mm>Level 6|5a4|u16|0..99
+Ammunition>Silenced 9mm>Level 7|654|u16|0..99
+Ammunition>Silenced 9mm>Level 8|704|u16|0..99
+Ammunition>Silenced 9mm>Level 9|7b4|u16|0..99
+Ammunition>Silenced 9mm>Level 10|864|u16|0..99
+Ammunition>Silenced 9mm>Level 11|914|u16|0..99
+Ammunition>Silenced 9mm>Level 12|9c4|u16|0..99
+Ammunition>Silenced 9mm>Level 13|a74|u16|0..99
+Ammunition>Silenced 9mm>Level 14|b24|u16|0..99
+Ammunition>Silenced 9mm>Level 15|bd4|u16|0..99
+Ammunition>Silenced 9mm>Level 16|c84|u16|0..99
+Ammunition>Silenced 9mm>Level 17|d34|u16|0..99
+Ammunition>Silenced 9mm>Level 18|de4|u16|0..99
+Ammunition>Silenced 9mm>Level 19|e94|u16|0..99
+Ammunition>.45>Level 1|238|u16|0..99
+Ammunition>.45>Level 2|2e8|u16|0..99
+Ammunition>.45>Level 3|398|u16|0..99
+Ammunition>.45>Level 4|448|u16|0..99
+Ammunition>.45>Level 5|4f8|u16|0..99
+Ammunition>.45>Level 6|5a8|u16|0..99
+Ammunition>.45>Level 7|658|u16|0..99
+Ammunition>.45>Level 8|708|u16|0..99
+Ammunition>.45>Level 9|7b8|u16|0..99
+Ammunition>.45>Level 10|868|u16|0..99
+Ammunition>.45>Level 11|918|u16|0..99
+Ammunition>.45>Level 12|9c8|u16|0..99
+Ammunition>.45>Level 13|a78|u16|0..99
+Ammunition>.45>Level 14|b28|u16|0..99
+Ammunition>.45>Level 15|bd8|u16|0..99
+Ammunition>.45>Level 16|c88|u16|0..99
+Ammunition>.45>Level 17|d38|u16|0..99
+Ammunition>.45>Level 18|de8|u16|0..99
+Ammunition>.45>Level 19|e98|u16|0..99
+Ammunition>Falcon>Level 1|23c|u16|0..99
+Ammunition>Falcon>Level 2|2ec|u16|0..99
+Ammunition>Falcon>Level 3|39c|u16|0..99
+Ammunition>Falcon>Level 4|44c|u16|0..99
+Ammunition>Falcon>Level 5|4fc|u16|0..99
+Ammunition>Falcon>Level 6|5ac|u16|0..99
+Ammunition>Falcon>Level 7|65c|u16|0..99
+Ammunition>Falcon>Level 8|70c|u16|0..99
+Ammunition>Falcon>Level 9|7bc|u16|0..99
+Ammunition>Falcon>Level 10|86c|u16|0..99
+Ammunition>Falcon>Level 11|91c|u16|0..99
+Ammunition>Falcon>Level 12|9cc|u16|0..99
+Ammunition>Falcon>Level 13|a7c|u16|0..99
+Ammunition>Falcon>Level 14|b2c|u16|0..99
+Ammunition>Falcon>Level 15|bdc|u16|0..99
+Ammunition>Falcon>Level 16|c8c|u16|0..99
+Ammunition>Falcon>Level 17|d3c|u16|0..99
+Ammunition>Falcon>Level 18|dec|u16|0..99
+Ammunition>Falcon>Level 19|e9c|u16|0..99
+Ammunition>G-18>Level 1|240|u16|0..99
+Ammunition>G-18>Level 2|2f0|u16|0..99
+Ammunition>G-18>Level 3|3a0|u16|0..99
+Ammunition>G-18>Level 4|450|u16|0..99
+Ammunition>G-18>Level 5|500|u16|0..99
+Ammunition>G-18>Level 6|5b0|u16|0..99
+Ammunition>G-18>Level 7|660|u16|0..99
+Ammunition>G-18>Level 8|710|u16|0..99
+Ammunition>G-18>Level 9|7c0|u16|0..99
+Ammunition>G-18>Level 10|870|u16|0..99
+Ammunition>G-18>Level 11|920|u16|0..99
+Ammunition>G-18>Level 12|9d0|u16|0..99
+Ammunition>G-18>Level 13|a80|u16|0..99
+Ammunition>G-18>Level 14|b30|u16|0..99
+Ammunition>G-18>Level 15|be0|u16|0..99
+Ammunition>G-18>Level 16|c90|u16|0..99
+Ammunition>G-18>Level 17|d40|u16|0..99
+Ammunition>G-18>Level 18|df0|u16|0..99
+Ammunition>G-18>Level 19|ea0|u16|0..99
+Ammunition>HK-5>Level 1|244|u16|0..99
+Ammunition>HK-5>Level 2|2f4|u16|0..99
+Ammunition>HK-5>Level 3|3a4|u16|0..99
+Ammunition>HK-5>Level 4|454|u16|0..99
+Ammunition>HK-5>Level 5|504|u16|0..99
+Ammunition>HK-5>Level 6|5b4|u16|0..99
+Ammunition>HK-5>Level 7|664|u16|0..99
+Ammunition>HK-5>Level 8|714|u16|0..99
+Ammunition>HK-5>Level 9|7c4|u16|0..99
+Ammunition>HK-5>Level 10|874|u16|0..99
+Ammunition>HK-5>Level 11|924|u16|0..99
+Ammunition>HK-5>Level 12|9d4|u16|0..99
+Ammunition>HK-5>Level 13|a84|u16|0..99
+Ammunition>HK-5>Level 14|b34|u16|0..99
+Ammunition>HK-5>Level 15|be4|u16|0..99
+Ammunition>HK-5>Level 16|c94|u16|0..99
+Ammunition>HK-5>Level 17|d44|u16|0..99
+Ammunition>HK-5>Level 18|df4|u16|0..99
+Ammunition>HK-5>Level 19|ea4|u16|0..99
+Ammunition>Silenced HK-5>Level 1|248|u16|0..99
+Ammunition>Silenced HK-5>Level 2|2f8|u16|0..99
+Ammunition>Silenced HK-5>Level 3|3a8|u16|0..99
+Ammunition>Silenced HK-5>Level 4|458|u16|0..99
+Ammunition>Silenced HK-5>Level 5|508|u16|0..99
+Ammunition>Silenced HK-5>Level 6|5b8|u16|0..99
+Ammunition>Silenced HK-5>Level 7|668|u16|0..99
+Ammunition>Silenced HK-5>Level 8|718|u16|0..99
+Ammunition>Silenced HK-5>Level 9|7c8|u16|0..99
+Ammunition>Silenced HK-5>Level 10|878|u16|0..99
+Ammunition>Silenced HK-5>Level 11|928|u16|0..99
+Ammunition>Silenced HK-5>Level 12|9d8|u16|0..99
+Ammunition>Silenced HK-5>Level 13|a88|u16|0..99
+Ammunition>Silenced HK-5>Level 14|b38|u16|0..99
+Ammunition>Silenced HK-5>Level 15|be8|u16|0..99
+Ammunition>Silenced HK-5>Level 16|c98|u16|0..99
+Ammunition>Silenced HK-5>Level 17|d48|u16|0..99
+Ammunition>Silenced HK-5>Level 18|df8|u16|0..99
+Ammunition>Silenced HK-5>Level 19|ea8|u16|0..99
+Ammunition>PK-102>Level 1|24c|u16|0..99
+Ammunition>PK-102>Level 2|2fc|u16|0..99
+Ammunition>PK-102>Level 3|3ac|u16|0..99
+Ammunition>PK-102>Level 4|45c|u16|0..99
+Ammunition>PK-102>Level 5|50c|u16|0..99
+Ammunition>PK-102>Level 6|5bc|u16|0..99
+Ammunition>PK-102>Level 7|66c|u16|0..99
+Ammunition>PK-102>Level 8|71c|u16|0..99
+Ammunition>PK-102>Level 9|7cc|u16|0..99
+Ammunition>PK-102>Level 10|87c|u16|0..99
+Ammunition>PK-102>Level 11|92c|u16|0..99
+Ammunition>PK-102>Level 12|9dc|u16|0..99
+Ammunition>PK-102>Level 13|a8c|u16|0..99
+Ammunition>PK-102>Level 14|b3c|u16|0..99
+Ammunition>PK-102>Level 15|bec|u16|0..99
+Ammunition>PK-102>Level 16|c9c|u16|0..99
+Ammunition>PK-102>Level 17|d4c|u16|0..99
+Ammunition>PK-102>Level 18|dfc|u16|0..99
+Ammunition>PK-102>Level 19|eac|u16|0..99
+Ammunition>M-16>Level 1|250|u16|0..99
+Ammunition>M-16>Level 2|300|u16|0..99
+Ammunition>M-16>Level 3|3b0|u16|0..99
+Ammunition>M-16>Level 4|460|u16|0..99
+Ammunition>M-16>Level 5|510|u16|0..99
+Ammunition>M-16>Level 6|5c0|u16|0..99
+Ammunition>M-16>Level 7|670|u16|0..99
+Ammunition>M-16>Level 8|720|u16|0..99
+Ammunition>M-16>Level 9|7d0|u16|0..99
+Ammunition>M-16>Level 10|880|u16|0..99
+Ammunition>M-16>Level 11|930|u16|0..99
+Ammunition>M-16>Level 12|9e0|u16|0..99
+Ammunition>M-16>Level 13|a90|u16|0..99
+Ammunition>M-16>Level 14|b40|u16|0..99
+Ammunition>M-16>Level 15|bf0|u16|0..99
+Ammunition>M-16>Level 16|ca0|u16|0..99
+Ammunition>M-16>Level 17|d50|u16|0..99
+Ammunition>M-16>Level 18|e00|u16|0..99
+Ammunition>M-16>Level 19|eb0|u16|0..99
+Ammunition>BIZ-2>Level 1|254|u16|0..99
+Ammunition>BIZ-2>Level 2|304|u16|0..99
+Ammunition>BIZ-2>Level 3|3b4|u16|0..99
+Ammunition>BIZ-2>Level 4|464|u16|0..99
+Ammunition>BIZ-2>Level 5|514|u16|0..99
+Ammunition>BIZ-2>Level 6|5c4|u16|0..99
+Ammunition>BIZ-2>Level 7|674|u16|0..99
+Ammunition>BIZ-2>Level 8|724|u16|0..99
+Ammunition>BIZ-2>Level 9|7d4|u16|0..99
+Ammunition>BIZ-2>Level 10|884|u16|0..99
+Ammunition>BIZ-2>Level 11|934|u16|0..99
+Ammunition>BIZ-2>Level 12|9e4|u16|0..99
+Ammunition>BIZ-2>Level 13|a94|u16|0..99
+Ammunition>BIZ-2>Level 14|b44|u16|0..99
+Ammunition>BIZ-2>Level 15|bf4|u16|0..99
+Ammunition>BIZ-2>Level 16|ca4|u16|0..99
+Ammunition>BIZ-2>Level 17|d54|u16|0..99
+Ammunition>BIZ-2>Level 18|e04|u16|0..99
+Ammunition>BIZ-2>Level 19|eb4|u16|0..99
+Ammunition>H11>Level 1|258|u16|0..99
+Ammunition>H11>Level 2|308|u16|0..99
+Ammunition>H11>Level 3|3b8|u16|0..99
+Ammunition>H11>Level 4|468|u16|0..99
+Ammunition>H11>Level 5|518|u16|0..99
+Ammunition>H11>Level 6|5c8|u16|0..99
+Ammunition>H11>Level 7|678|u16|0..99
+Ammunition>H11>Level 8|728|u16|0..99
+Ammunition>H11>Level 9|7d8|u16|0..99
+Ammunition>H11>Level 10|888|u16|0..99
+Ammunition>H11>Level 11|938|u16|0..99
+Ammunition>H11>Level 12|9e8|u16|0..99
+Ammunition>H11>Level 13|a98|u16|0..99
+Ammunition>H11>Level 14|b48|u16|0..99
+Ammunition>H11>Level 15|bf8|u16|0..99
+Ammunition>H11>Level 16|ca8|u16|0..99
+Ammunition>H11>Level 17|d58|u16|0..99
+Ammunition>H11>Level 18|e08|u16|0..99
+Ammunition>H11>Level 19|eb8|u16|0..99
+Ammunition>AU-300>Level 1|25c|u16|0..99
+Ammunition>AU-300>Level 2|30c|u16|0..99
+Ammunition>AU-300>Level 3|3bc|u16|0..99
+Ammunition>AU-300>Level 4|46c|u16|0..99
+Ammunition>AU-300>Level 5|51c|u16|0..99
+Ammunition>AU-300>Level 6|5cc|u16|0..99
+Ammunition>AU-300>Level 7|67c|u16|0..99
+Ammunition>AU-300>Level 8|72c|u16|0..99
+Ammunition>AU-300>Level 9|7dc|u16|0..99
+Ammunition>AU-300>Level 10|88c|u16|0..99
+Ammunition>AU-300>Level 11|93c|u16|0..99
+Ammunition>AU-300>Level 12|9ec|u16|0..99
+Ammunition>AU-300>Level 13|a9c|u16|0..99
+Ammunition>AU-300>Level 14|b4c|u16|0..99
+Ammunition>AU-300>Level 15|bfc|u16|0..99
+Ammunition>AU-300>Level 16|cac|u16|0..99
+Ammunition>AU-300>Level 17|d5c|u16|0..99
+Ammunition>AU-300>Level 18|e0c|u16|0..99
+Ammunition>AU-300>Level 19|ebc|u16|0..99
+Ammunition>MARS>Level 1|260|u16|0..99
+Ammunition>MARS>Level 2|310|u16|0..99
+Ammunition>MARS>Level 3|3c0|u16|0..99
+Ammunition>MARS>Level 4|470|u16|0..99
+Ammunition>MARS>Level 5|520|u16|0..99
+Ammunition>MARS>Level 6|5d0|u16|0..99
+Ammunition>MARS>Level 7|680|u16|0..99
+Ammunition>MARS>Level 8|730|u16|0..99
+Ammunition>MARS>Level 9|7e0|u16|0..99
+Ammunition>MARS>Level 10|890|u16|0..99
+Ammunition>MARS>Level 11|940|u16|0..99
+Ammunition>MARS>Level 12|9f0|u16|0..99
+Ammunition>MARS>Level 13|aa0|u16|0..99
+Ammunition>MARS>Level 14|b50|u16|0..99
+Ammunition>MARS>Level 15|c00|u16|0..99
+Ammunition>MARS>Level 16|cb0|u16|0..99
+Ammunition>MARS>Level 17|d60|u16|0..99
+Ammunition>MARS>Level 18|e10|u16|0..99
+Ammunition>MARS>Level 19|ec0|u16|0..99
+Ammunition>Spyder Skorpion>Level 1|264|u16|0..99
+Ammunition>Spyder Skorpion>Level 2|314|u16|0..99
+Ammunition>Spyder Skorpion>Level 3|3c4|u16|0..99
+Ammunition>Spyder Skorpion>Level 4|474|u16|0..99
+Ammunition>Spyder Skorpion>Level 5|524|u16|0..99
+Ammunition>Spyder Skorpion>Level 6|5d4|u16|0..99
+Ammunition>Spyder Skorpion>Level 7|684|u16|0..99
+Ammunition>Spyder Skorpion>Level 8|734|u16|0..99
+Ammunition>Spyder Skorpion>Level 9|7e4|u16|0..99
+Ammunition>Spyder Skorpion>Level 10|894|u16|0..99
+Ammunition>Spyder Skorpion>Level 11|944|u16|0..99
+Ammunition>Spyder Skorpion>Level 12|9f4|u16|0..99
+Ammunition>Spyder Skorpion>Level 13|aa4|u16|0..99
+Ammunition>Spyder Skorpion>Level 14|b54|u16|0..99
+Ammunition>Spyder Skorpion>Level 15|c04|u16|0..99
+Ammunition>Spyder Skorpion>Level 16|cb4|u16|0..99
+Ammunition>Spyder Skorpion>Level 17|d64|u16|0..99
+Ammunition>Spyder Skorpion>Level 18|e14|u16|0..99
+Ammunition>Spyder Skorpion>Level 19|ec4|u16|0..99
+Ammunition>K3G4>Level 1|268|u16|0..99
+Ammunition>K3G4>Level 2|318|u16|0..99
+Ammunition>K3G4>Level 3|3c8|u16|0..99
+Ammunition>K3G4>Level 4|478|u16|0..99
+Ammunition>K3G4>Level 5|528|u16|0..99
+Ammunition>K3G4>Level 6|5d8|u16|0..99
+Ammunition>K3G4>Level 7|688|u16|0..99
+Ammunition>K3G4>Level 8|738|u16|0..99
+Ammunition>K3G4>Level 9|7e8|u16|0..99
+Ammunition>K3G4>Level 10|898|u16|0..99
+Ammunition>K3G4>Level 11|948|u16|0..99
+Ammunition>K3G4>Level 12|9f8|u16|0..99
+Ammunition>K3G4>Level 13|aa8|u16|0..99
+Ammunition>K3G4>Level 14|b58|u16|0..99
+Ammunition>K3G4>Level 15|c08|u16|0..99
+Ammunition>K3G4>Level 16|cb8|u16|0..99
+Ammunition>K3G4>Level 17|d68|u16|0..99
+Ammunition>K3G4>Level 18|e18|u16|0..99
+Ammunition>K3G4>Level 19|ec8|u16|0..99
+Ammunition>Shotgun>Level 1|26e|u16|0..99
+Ammunition>Shotgun>Level 2|31e|u16|0..99
+Ammunition>Shotgun>Level 3|3ce|u16|0..99
+Ammunition>Shotgun>Level 4|47e|u16|0..99
+Ammunition>Shotgun>Level 5|52e|u16|0..99
+Ammunition>Shotgun>Level 6|5de|u16|0..99
+Ammunition>Shotgun>Level 7|68e|u16|0..99
+Ammunition>Shotgun>Level 8|73e|u16|0..99
+Ammunition>Shotgun>Level 9|7ee|u16|0..99
+Ammunition>Shotgun>Level 10|89e|u16|0..99
+Ammunition>Shotgun>Level 11|94e|u16|0..99
+Ammunition>Shotgun>Level 12|9fe|u16|0..99
+Ammunition>Shotgun>Level 13|aae|u16|0..99
+Ammunition>Shotgun>Level 14|b5e|u16|0..99
+Ammunition>Shotgun>Level 15|c0e|u16|0..99
+Ammunition>Shotgun>Level 16|cbe|u16|0..99
+Ammunition>Shotgun>Level 17|d6e|u16|0..99
+Ammunition>Shotgun>Level 18|e1e|u16|0..99
+Ammunition>Shotgun>Level 19|ece|u16|0..99
+Ammunition>UAS-12>Level 1|272|u16|0..99
+Ammunition>UAS-12>Level 2|322|u16|0..99
+Ammunition>UAS-12>Level 3|3d2|u16|0..99
+Ammunition>UAS-12>Level 4|482|u16|0..99
+Ammunition>UAS-12>Level 5|532|u16|0..99
+Ammunition>UAS-12>Level 6|5e2|u16|0..99
+Ammunition>UAS-12>Level 7|692|u16|0..99
+Ammunition>UAS-12>Level 8|742|u16|0..99
+Ammunition>UAS-12>Level 9|7f2|u16|0..99
+Ammunition>UAS-12>Level 10|8a2|u16|0..99
+Ammunition>UAS-12>Level 11|952|u16|0..99
+Ammunition>UAS-12>Level 12|a02|u16|0..99
+Ammunition>UAS-12>Level 13|ab2|u16|0..99
+Ammunition>UAS-12>Level 14|b62|u16|0..99
+Ammunition>UAS-12>Level 15|c12|u16|0..99
+Ammunition>UAS-12>Level 16|cc2|u16|0..99
+Ammunition>UAS-12>Level 17|d72|u16|0..99
+Ammunition>UAS-12>Level 18|e22|u16|0..99
+Ammunition>UAS-12>Level 19|ed2|u16|0..99
+Ammunition>MIL-15 shotgun>Level 1|276|u16|0..99
+Ammunition>MIL-15 shotgun>Level 2|326|u16|0..99
+Ammunition>MIL-15 shotgun>Level 3|3d6|u16|0..99
+Ammunition>MIL-15 shotgun>Level 4|486|u16|0..99
+Ammunition>MIL-15 shotgun>Level 5|536|u16|0..99
+Ammunition>MIL-15 shotgun>Level 6|5e6|u16|0..99
+Ammunition>MIL-15 shotgun>Level 7|696|u16|0..99
+Ammunition>MIL-15 shotgun>Level 8|746|u16|0..99
+Ammunition>MIL-15 shotgun>Level 9|7f6|u16|0..99
+Ammunition>MIL-15 shotgun>Level 10|8a6|u16|0..99
+Ammunition>MIL-15 shotgun>Level 11|956|u16|0..99
+Ammunition>MIL-15 shotgun>Level 12|a06|u16|0..99
+Ammunition>MIL-15 shotgun>Level 13|ab6|u16|0..99
+Ammunition>MIL-15 shotgun>Level 14|b66|u16|0..99
+Ammunition>MIL-15 shotgun>Level 15|c16|u16|0..99
+Ammunition>MIL-15 shotgun>Level 16|cc6|u16|0..99
+Ammunition>MIL-15 shotgun>Level 17|d76|u16|0..99
+Ammunition>MIL-15 shotgun>Level 18|e26|u16|0..99
+Ammunition>MIL-15 shotgun>Level 19|ed6|u16|0..99
+Ammunition>MAKS>Level 1|27a|u16|0..99
+Ammunition>MAKS>Level 2|32a|u16|0..99
+Ammunition>MAKS>Level 3|3da|u16|0..99
+Ammunition>MAKS>Level 4|48a|u16|0..99
+Ammunition>MAKS>Level 5|53a|u16|0..99
+Ammunition>MAKS>Level 6|5ea|u16|0..99
+Ammunition>MAKS>Level 7|69a|u16|0..99
+Ammunition>MAKS>Level 8|74a|u16|0..99
+Ammunition>MAKS>Level 9|7fa|u16|0..99
+Ammunition>MAKS>Level 10|8aa|u16|0..99
+Ammunition>MAKS>Level 11|95a|u16|0..99
+Ammunition>MAKS>Level 12|a0a|u16|0..99
+Ammunition>MAKS>Level 13|aba|u16|0..99
+Ammunition>MAKS>Level 14|b6a|u16|0..99
+Ammunition>MAKS>Level 15|c1a|u16|0..99
+Ammunition>MAKS>Level 16|cca|u16|0..99
+Ammunition>MAKS>Level 17|d7a|u16|0..99
+Ammunition>MAKS>Level 18|e2a|u16|0..99
+Ammunition>MAKS>Level 19|eda|u16|0..99
+Ammunition>Sniper rifle>Level 1|27e|u16|0..99
+Ammunition>Sniper rifle>Level 2|32e|u16|0..99
+Ammunition>Sniper rifle>Level 3|3de|u16|0..99
+Ammunition>Sniper rifle>Level 4|48e|u16|0..99
+Ammunition>Sniper rifle>Level 5|53e|u16|0..99
+Ammunition>Sniper rifle>Level 6|5ee|u16|0..99
+Ammunition>Sniper rifle>Level 7|69e|u16|0..99
+Ammunition>Sniper rifle>Level 8|74e|u16|0..99
+Ammunition>Sniper rifle>Level 9|7fe|u16|0..99
+Ammunition>Sniper rifle>Level 10|8ae|u16|0..99
+Ammunition>Sniper rifle>Level 11|95e|u16|0..99
+Ammunition>Sniper rifle>Level 12|a0e|u16|0..99
+Ammunition>Sniper rifle>Level 13|abe|u16|0..99
+Ammunition>Sniper rifle>Level 14|b6e|u16|0..99
+Ammunition>Sniper rifle>Level 15|c1e|u16|0..99
+Ammunition>Sniper rifle>Level 16|cce|u16|0..99
+Ammunition>Sniper rifle>Level 17|d7e|u16|0..99
+Ammunition>Sniper rifle>Level 18|e2e|u16|0..99
+Ammunition>Sniper rifle>Level 19|ede|u16|0..99
+Ammunition>Silenced sniper rifle>Level 1|280|u16|0..99
+Ammunition>Silenced sniper rifle>Level 2|330|u16|0..99
+Ammunition>Silenced sniper rifle>Level 3|3e0|u16|0..99
+Ammunition>Silenced sniper rifle>Level 4|490|u16|0..99
+Ammunition>Silenced sniper rifle>Level 5|540|u16|0..99
+Ammunition>Silenced sniper rifle>Level 6|5f0|u16|0..99
+Ammunition>Silenced sniper rifle>Level 7|6a0|u16|0..99
+Ammunition>Silenced sniper rifle>Level 8|750|u16|0..99
+Ammunition>Silenced sniper rifle>Level 9|800|u16|0..99
+Ammunition>Silenced sniper rifle>Level 10|8b0|u16|0..99
+Ammunition>Silenced sniper rifle>Level 11|960|u16|0..99
+Ammunition>Silenced sniper rifle>Level 12|a10|u16|0..99
+Ammunition>Silenced sniper rifle>Level 13|ac0|u16|0..99
+Ammunition>Silenced sniper rifle>Level 14|b70|u16|0..99
+Ammunition>Silenced sniper rifle>Level 15|c20|u16|0..99
+Ammunition>Silenced sniper rifle>Level 16|cd0|u16|0..99
+Ammunition>Silenced sniper rifle>Level 17|d80|u16|0..99
+Ammunition>Silenced sniper rifle>Level 18|e30|u16|0..99
+Ammunition>Silenced sniper rifle>Level 19|ee0|u16|0..99
+Ammunition>Night vision rifle>Level 1|284|u16|0..99
+Ammunition>Night vision rifle>Level 2|334|u16|0..99
+Ammunition>Night vision rifle>Level 3|3e4|u16|0..99
+Ammunition>Night vision rifle>Level 4|494|u16|0..99
+Ammunition>Night vision rifle>Level 5|544|u16|0..99
+Ammunition>Night vision rifle>Level 6|5f4|u16|0..99
+Ammunition>Night vision rifle>Level 7|6a4|u16|0..99
+Ammunition>Night vision rifle>Level 8|754|u16|0..99
+Ammunition>Night vision rifle>Level 9|804|u16|0..99
+Ammunition>Night vision rifle>Level 10|8b4|u16|0..99
+Ammunition>Night vision rifle>Level 11|964|u16|0..99
+Ammunition>Night vision rifle>Level 12|a14|u16|0..99
+Ammunition>Night vision rifle>Level 13|ac4|u16|0..99
+Ammunition>Night vision rifle>Level 14|b74|u16|0..99
+Ammunition>Night vision rifle>Level 15|c24|u16|0..99
+Ammunition>Night vision rifle>Level 16|cd4|u16|0..99
+Ammunition>Night vision rifle>Level 17|d84|u16|0..99
+Ammunition>Night vision rifle>Level 18|e34|u16|0..99
+Ammunition>Night vision rifle>Level 19|ee4|u16|0..99
+Ammunition>M-79>Level 1|28e|u16|0..99
+Ammunition>M-79>Level 2|33e|u16|0..99
+Ammunition>M-79>Level 3|3ee|u16|0..99
+Ammunition>M-79>Level 4|49e|u16|0..99
+Ammunition>M-79>Level 5|54e|u16|0..99
+Ammunition>M-79>Level 6|5fe|u16|0..99
+Ammunition>M-79>Level 7|6ae|u16|0..99
+Ammunition>M-79>Level 8|75e|u16|0..99
+Ammunition>M-79>Level 9|80e|u16|0..99
+Ammunition>M-79>Level 10|8be|u16|0..99
+Ammunition>M-79>Level 11|96e|u16|0..99
+Ammunition>M-79>Level 12|a1e|u16|0..99
+Ammunition>M-79>Level 13|ace|u16|0..99
+Ammunition>M-79>Level 14|b7e|u16|0..99
+Ammunition>M-79>Level 15|c2e|u16|0..99
+Ammunition>M-79>Level 16|cde|u16|0..99
+Ammunition>M-79>Level 17|d8e|u16|0..99
+Ammunition>M-79>Level 18|e3e|u16|0..99
+Ammunition>M-79>Level 19|eee|u16|0..99
+Ammunition>Tear gas launcher>Level 1|29a|u16|0..99
+Ammunition>Tear gas launcher>Level 2|34a|u16|0..99
+Ammunition>Tear gas launcher>Level 3|3fa|u16|0..99
+Ammunition>Tear gas launcher>Level 4|4aa|u16|0..99
+Ammunition>Tear gas launcher>Level 5|55a|u16|0..99
+Ammunition>Tear gas launcher>Level 6|60a|u16|0..99
+Ammunition>Tear gas launcher>Level 7|6ba|u16|0..99
+Ammunition>Tear gas launcher>Level 8|76a|u16|0..99
+Ammunition>Tear gas launcher>Level 9|81a|u16|0..99
+Ammunition>Tear gas launcher>Level 10|8ca|u16|0..99
+Ammunition>Tear gas launcher>Level 11|97a|u16|0..99
+Ammunition>Tear gas launcher>Level 12|a2a|u16|0..99
+Ammunition>Tear gas launcher>Level 13|ada|u16|0..99
+Ammunition>Tear gas launcher>Level 14|b8a|u16|0..99
+Ammunition>Tear gas launcher>Level 15|c3a|u16|0..99
+Ammunition>Tear gas launcher>Level 16|cea|u16|0..99
+Ammunition>Tear gas launcher>Level 17|d9a|u16|0..99
+Ammunition>Tear gas launcher>Level 18|e4a|u16|0..99
+Ammunition>Tear gas launcher>Level 19|efa|u16|0..99
+Ammunition>Crossbow>Level 1|29e|u16|0..99
+Ammunition>Crossbow>Level 2|34e|u16|0..99
+Ammunition>Crossbow>Level 3|3fe|u16|0..99
+Ammunition>Crossbow>Level 4|4ae|u16|0..99
+Ammunition>Crossbow>Level 5|55e|u16|0..99
+Ammunition>Crossbow>Level 6|60e|u16|0..99
+Ammunition>Crossbow>Level 7|6be|u16|0..99
+Ammunition>Crossbow>Level 8|76e|u16|0..99
+Ammunition>Crossbow>Level 9|81e|u16|0..99
+Ammunition>Crossbow>Level 10|8ce|u16|0..99
+Ammunition>Crossbow>Level 11|97e|u16|0..99
+Ammunition>Crossbow>Level 12|a2e|u16|0..99
+Ammunition>Crossbow>Level 13|ade|u16|0..99
+Ammunition>Crossbow>Level 14|b8e|u16|0..99
+Ammunition>Crossbow>Level 15|c3e|u16|0..99
+Ammunition>Crossbow>Level 16|cee|u16|0..99
+Ammunition>Crossbow>Level 17|d9e|u16|0..99
+Ammunition>Crossbow>Level 18|e4e|u16|0..99
+Ammunition>Crossbow>Level 19|efe|u16|0..99
+Ammunition>Grenade>Level 1|2aa|u16|0..99
+Ammunition>Grenade>Level 2|35a|u16|0..99
+Ammunition>Grenade>Level 3|40a|u16|0..99
+Ammunition>Grenade>Level 4|4ba|u16|0..99
+Ammunition>Grenade>Level 5|56a|u16|0..99
+Ammunition>Grenade>Level 6|61a|u16|0..99
+Ammunition>Grenade>Level 7|6ca|u16|0..99
+Ammunition>Grenade>Level 8|77a|u16|0..99
+Ammunition>Grenade>Level 9|82a|u16|0..99
+Ammunition>Grenade>Level 10|8da|u16|0..99
+Ammunition>Grenade>Level 11|98a|u16|0..99
+Ammunition>Grenade>Level 12|a3a|u16|0..99
+Ammunition>Grenade>Level 13|aea|u16|0..99
+Ammunition>Grenade>Level 14|b9a|u16|0..99
+Ammunition>Grenade>Level 15|c4a|u16|0..99
+Ammunition>Grenade>Level 16|cfa|u16|0..99
+Ammunition>Grenade>Level 17|daa|u16|0..99
+Ammunition>Grenade>Level 18|e5a|u16|0..99
+Ammunition>Grenade>Level 19|f0a|u16|0..99
+Ammunition>Gas grenade>Level 1|2ae|u16|0..99
+Ammunition>Gas grenade>Level 2|35e|u16|0..99
+Ammunition>Gas grenade>Level 3|40e|u16|0..99
+Ammunition>Gas grenade>Level 4|4be|u16|0..99
+Ammunition>Gas grenade>Level 5|56e|u16|0..99
+Ammunition>Gas grenade>Level 6|61e|u16|0..99
+Ammunition>Gas grenade>Level 7|6ce|u16|0..99
+Ammunition>Gas grenade>Level 8|77e|u16|0..99
+Ammunition>Gas grenade>Level 9|82e|u16|0..99
+Ammunition>Gas grenade>Level 10|8de|u16|0..99
+Ammunition>Gas grenade>Level 11|98e|u16|0..99
+Ammunition>Gas grenade>Level 12|a3e|u16|0..99
+Ammunition>Gas grenade>Level 13|aee|u16|0..99
+Ammunition>Gas grenade>Level 14|b9e|u16|0..99
+Ammunition>Gas grenade>Level 15|c4e|u16|0..99
+Ammunition>Gas grenade>Level 16|cfe|u16|0..99
+Ammunition>Gas grenade>Level 17|dae|u16|0..99
+Ammunition>Gas grenade>Level 18|e5e|u16|0..99
+Ammunition>Gas grenade>Level 19|f0e|u16|0..99
+Ammunition>C-4>Level 1|2b2|u16|0..99
+Ammunition>C-4>Level 2|362|u16|0..99
+Ammunition>C-4>Level 3|412|u16|0..99
+Ammunition>C-4>Level 4|4c2|u16|0..99
+Ammunition>C-4>Level 5|572|u16|0..99
+Ammunition>C-4>Level 6|622|u16|0..99
+Ammunition>C-4>Level 7|6d2|u16|0..99
+Ammunition>C-4>Level 8|782|u16|0..99
+Ammunition>C-4>Level 9|832|u16|0..99
+Ammunition>C-4>Level 10|8e2|u16|0..99
+Ammunition>C-4>Level 11|992|u16|0..99
+Ammunition>C-4>Level 12|a42|u16|0..99
+Ammunition>C-4>Level 13|af2|u16|0..99
+Ammunition>C-4>Level 14|ba2|u16|0..99
+Ammunition>C-4>Level 15|c52|u16|0..99
+Ammunition>C-4>Level 16|d02|u16|0..99
+Ammunition>C-4>Level 17|db2|u16|0..99
+Ammunition>C-4>Level 18|e62|u16|0..99
+Ammunition>C-4>Level 19|f12|u16|0..99

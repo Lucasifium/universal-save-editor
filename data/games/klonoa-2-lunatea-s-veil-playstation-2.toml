@@ -1,0 +1,198 @@
+name = "Klonoa 2: Lunatea's Veil (PlayStation 2)"
+tab = "Klonoa"
+accent = [70, 120, 200]
+kind = "Klonoa 2 save"
+markers = ["/Info/Slots in use"]
+subtitle = "The memory card file of an emulator, or one save taken from it."
+
+[[tables]]
+title = "Slot 1: Phantomile stones"
+path = "/Slot 1/Phantomile stones"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 1: Momett dolls"
+path = "/Slot 1/Momett dolls"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 2: Phantomile stones"
+path = "/Slot 2/Phantomile stones"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 2: Momett dolls"
+path = "/Slot 2/Momett dolls"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 3: Phantomile stones"
+path = "/Slot 3/Phantomile stones"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 3: Momett dolls"
+path = "/Slot 3/Momett dolls"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 4: Phantomile stones"
+path = "/Slot 4/Phantomile stones"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 4: Momett dolls"
+path = "/Slot 4/Momett dolls"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 5: Phantomile stones"
+path = "/Slot 5/Phantomile stones"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 5: Momett dolls"
+path = "/Slot 5/Momett dolls"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 6: Phantomile stones"
+path = "/Slot 6/Phantomile stones"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 6: Momett dolls"
+path = "/Slot 6/Momett dolls"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 7: Phantomile stones"
+path = "/Slot 7/Phantomile stones"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 7: Momett dolls"
+path = "/Slot 7/Momett dolls"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 8: Phantomile stones"
+path = "/Slot 8/Phantomile stones"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 8: Momett dolls"
+path = "/Slot 8/Momett dolls"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 9: Phantomile stones"
+path = "/Slot 9/Phantomile stones"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 9: Momett dolls"
+path = "/Slot 9/Momett dolls"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 10: Phantomile stones"
+path = "/Slot 10/Phantomile stones"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 10: Momett dolls"
+path = "/Slot 10/Momett dolls"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 11: Phantomile stones"
+path = "/Slot 11/Phantomile stones"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 11: Momett dolls"
+path = "/Slot 11/Momett dolls"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 12: Phantomile stones"
+path = "/Slot 12/Phantomile stones"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 12: Momett dolls"
+path = "/Slot 12/Momett dolls"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 13: Phantomile stones"
+path = "/Slot 13/Phantomile stones"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 13: Momett dolls"
+path = "/Slot 13/Momett dolls"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 14: Phantomile stones"
+path = "/Slot 14/Phantomile stones"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 14: Momett dolls"
+path = "/Slot 14/Momett dolls"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 15: Phantomile stones"
+path = "/Slot 15/Phantomile stones"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 15: Momett dolls"
+path = "/Slot 15/Momett dolls"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 16: Phantomile stones"
+path = "/Slot 16/Phantomile stones"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 16: Momett dolls"
+path = "/Slot 16/Momett dolls"
+name = []
+cols = [["Quantity", ""]]

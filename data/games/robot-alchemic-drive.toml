@@ -1,0 +1,19 @@
+name = "Robot Alchemic Drive"
+tab = "Upgrades"
+accent = [70, 110, 160]
+kind = "Robot Alchemic Drive save"
+markers = ["/Saves", "/Upgrades"]
+subtitle = "The save folder on a PlayStation 2 card. Upgrades of the pilot and the three robots in every slot, and the controls. Close the emulator first."
+tiles = []
+
+[[tables]]
+title = "Saves"
+path = "/Saves"
+name = []
+cols = [["Episode", "/Episode"], ["Pilot", "/Pilot"], ["First robot", "/First robot"], ["Money", "/Money"], ["Controls", "/Controls"]]
+
+[[tables]]
+title = "Upgrades"
+path = "/Upgrades"
+name = []
+cols = [["Slot 1", "/Slot 1"], ["Slot 2", "/Slot 2"], ["Slot 3", "/Slot 3"], ["Slot 4", "/Slot 4"], ["Slot 5", "/Slot 5"], ["Slot 6", "/Slot 6"]]

@@ -1,0 +1,15 @@
+name = "Armored Core (PlayStation)"
+tab = "Raven"
+accent = [120, 100, 60]
+kind = "Armored Core save"
+markers = ["/General/Credits"]
+subtitle = "The memory card file of an emulator, or one save taken from it."
+tiles = [
+    ["Credits", "/General/Credits"],
+]
+
+[[sections]]
+title = "General"
+rows = [
+    ["Credits", "/General/Credits"],
+]

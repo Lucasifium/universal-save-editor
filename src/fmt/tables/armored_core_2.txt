@@ -1,0 +1,12 @@
+!kind|Armored Core 2 save
+!size|7460
+!is|0|30740000
+!is|218|01000200030008000900
+General>Credits|4|u32|0..99999999
+@yn|0=No|1=Yes
+General>Overweight cores allowed|8|u16|@yn
+General>Arena rank|18|u16|-
+System info>Sorties|10|u16|0..999
+System info>Successful sorties|12|u16|0..999
+System info>Arena challenges|14|u16|0..999
+System info>Arena victories|16|u16|0..999

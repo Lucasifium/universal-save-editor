@@ -1,0 +1,24 @@
+name = "Mega Man 8 (PlayStation)"
+tab = "Bolts"
+accent = [60, 130, 220]
+kind = "Mega Man 8 save"
+markers = ["/Info/Slots in use"]
+subtitle = "The memory card file of an emulator, or one save taken from it."
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Bolts", "/Slot 1/General/Bolts"],
+]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Bolts", "/Slot 2/General/Bolts"],
+]
+
+[[sections]]
+title = "Slot 3"
+rows = [
+    ["Bolts", "/Slot 3/General/Bolts"],
+]

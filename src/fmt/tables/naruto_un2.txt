@@ -1,0 +1,5 @@
+!kind|Naruto Ultimate Ninja 2 save
+!size|4aa0
+!is|8|10002000400080000400080001000200
+!le|1b8|u32|9999999
+General>Ryo|1b8|u32|0..9999999

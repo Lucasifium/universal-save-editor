@@ -1,0 +1,91 @@
+!kind|Fatal Frame II save
+!size|8d33
+!size|8d3b
+!not|c4|u32
+!le|d74|u8|2|1|153
+!le|c4|u32|65535|4|2
+@found|0=Not found|2=Found
+Notebooks>Bound Diary 1|d75|u8|@found
+Notebooks>Bound Diary 2|d76|u8|@found
+Notebooks>Bound Diary 3|d77|u8|@found
+Notebooks>Bound Diary 4|d78|u8|@found
+Notebooks>Bound Diary 5|d79|u8|@found
+Notebooks>Butterfly Diary 1|d7a|u8|@found
+Notebooks>Butterfly Diary 2|d7b|u8|@found
+Notebooks>Butterfly Diary 3|d7c|u8|@found
+Notebooks>Butterfly Diary 4|d7d|u8|@found
+Notebooks>Butterfly Diary 5|d7e|u8|@found
+Notebooks>Butterfly Diary 6|d7f|u8|@found
+Notebooks>Crimson Diary 1|d80|u8|@found
+Notebooks>Crimson Diary 2|d81|u8|@found
+Notebooks>Crimson Diary 3|d82|u8|@found
+Notebooks>Crimson Diary 4|d83|u8|@found
+Notebooks>Green Diary 1|d84|u8|@found
+Notebooks>Green Diary 2|d85|u8|@found
+Notebooks>Green Diary 3|d86|u8|@found
+Notebooks>Green Diary 4|d87|u8|@found
+Notebooks>Green Diary 5|d88|u8|@found
+Notebooks>Violet Diary 1|d89|u8|@found
+Notebooks>Violet Diary 2|d8a|u8|@found
+Notebooks>Violet Diary 3|d8b|u8|@found
+Notebooks>Village Report 1|d8d|u8|@found
+Notebooks>Village Report 2|d8f|u8|@found
+Notebooks>Village Report 3|d91|u8|@found
+Notebooks>Village Report 4|d93|u8|@found
+Notebooks>Village Report 5|d95|u8|@found
+Notebooks>Bloody Memo|d96|u8|@found
+Scraps>Final Letter|d9f|u8|@found
+Scraps>Charred Notes|da3|u8|@found
+Scraps>Design Plans|da4|u8|@found
+Scraps>News Clipping|db1|u8|@found
+Scraps>Small News Clipping|db2|u8|@found
+Scraps>Spirit Orb|db3|u8|@found
+Scraps>Basic Camera Operation|dc7|u8|@found
+Scraps>Spirit Capture|dc8|u8|@found
+Old books>Crimson Wing Tome|dc9|u8|@found
+Old books>Taboo Tome|dca|u8|@found
+Old books>Twin Tome|dcb|u8|@found
+Old books>Disaster Tome|dcc|u8|@found
+Old books>Ritual Tome|dcd|u8|@found
+Old books>Doll Maker Note 1|dd3|u8|@found
+Old books>Doll Maker Note 2|dd4|u8|@found
+Old books>Doll Maker Note 3|dd5|u8|@found
+Old books>Doll Maker Note 4|dd6|u8|@found
+Old books>Doll Maker Note 5|dd7|u8|@found
+Old books>Camera Obscura Pointers|dd8|u8|@found
+Old books>Spirit Stone Radio Pointers|dd9|u8|@found
+Old books>Folklorist 1|dda|u8|@found
+Old books>Folklorist 2|ddb|u8|@found
+Old books>Folklorist 3|ddc|u8|@found
+Old books>Folklorist 4|ddd|u8|@found
+Old books>Folklorist 5|dde|u8|@found
+Old books>Folklorist 6|ddf|u8|@found
+Old books>Folklorist 7|de0|u8|@found
+Old books>Folklorist 8|de1|u8|@found
+Old books>Folklorist 9|de2|u8|@found
+Old books>Folklorist 10|de3|u8|@found
+Old books>Folklorist 11|de5|u8|@found
+Old books>Folklorist 12|de6|u8|@found
+Photos>Girl Goes into Wall|df1|u8|@found
+Photos>Grave Shadow|df2|u8|@found
+Photos>Gravestone|df3|u8|@found
+Photos>Storehouse Woman|df4|u8|@found
+Photos>Escaping Twins|df5|u8|@found
+Photos>Altar|df6|u8|@found
+Photos>Twins & Girl|df7|u8|@found
+Photos>Facing Twins|df8|u8|@found
+Photos>Family Altar|df9|u8|@found
+Photos>Face in the Well|dfa|u8|@found
+Photos>Well|dfb|u8|@found
+Photos>White-Haired Boy|dfc|u8|@found
+Photos>Warped Twins|dfd|u8|@found
+Photos>Doll Stand|dfe|u8|@found
+Photos>Bloody Wall|dff|u8|@found
+Photos>Statue Butterfly|e00|u8|@found
+Photos>Gate Butterfly|e01|u8|@found
+Photos>Slashed Man|e02|u8|@found
+Photos>Coal Brazier|e03|u8|@found
+Photos>Warped Face Lady|e04|u8|@found
+Photos>Couple|e05|u8|@found
+Maps>Osaka House Map|e0c|u8|@found
+Maps>Kurosawa House Map|e0d|u8|@found

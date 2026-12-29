@@ -1,0 +1,23 @@
+name = "Breath of Fire: Dragon Quarter (PlayStation 2)"
+tab = "Party"
+accent = [150, 60, 40]
+kind = "Breath of Fire: Dragon Quarter save"
+markers = ["/General/Zenny", "/Characters"]
+subtitle = "The memory card file of an emulator, or one save taken from it."
+tiles = [
+    ["Zenny", "/General/Zenny"],
+]
+
+[[sections]]
+title = "General"
+rows = [
+    ["Zenny", "/General/Zenny"],
+    ["Party XP", "/General/Party XP"],
+    ["D-Counter (hundredths of a percent)", "/General/D-Counter (hundredths of a percent)"],
+]
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+name = []
+cols = [["Level", "/Level"], ["HP", "/HP"], ["Max HP", "/Max HP"], ["AP", "/AP"], ["Max AP", "/Max AP"], ["Attack", "/Attack"], ["Defense", "/Defense"], ["Speed", "/Speed"], ["Magic", "/Magic"], ["Movement", "/Movement"]]
