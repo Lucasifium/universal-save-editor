@@ -1,0 +1,49 @@
+name = "Heroes of Jin Yong: Jinshu Hongyan Lu"
+tab = "Party"
+accent = [170, 120, 50]
+kind = "Heroes of Jin Yong: Jinshu Hongyan Lu save"
+markers = ["/Party"]
+subtitle = '''R1.grp, R2.grp or R3.grp from the save folder of version 2.20. Silver, the bag and the party. Close the game first.'''
+tiles = [
+    ["Silver", "/Bag/Silver"],
+]
+
+[[lists]]
+title = "Bag"
+path = "/Bag"
+shape = "map"
+
+[[lists]]
+title = "Items"
+path = "/Items"
+shape = "map"
+
+[[tables]]
+title = "Party"
+path = "/Party"
+cols = [
+    ["Level", "/Level"],
+    ["Experience", "/Experience"],
+    ["HP", "/HP"],
+    ["Max HP", "/Max HP"],
+    ["Inner force", "/Inner force"],
+    ["Max inner force", "/Max inner force"],
+    ["Stamina", "/Stamina"],
+    ["Attack", "/Attack"],
+    ["Speed", "/Speed"],
+    ["Defense", "/Defense"],
+]
+
+[[tables]]
+title = "Skills"
+path = "/Party"
+cols = [
+    ["Medicine", "/Medicine"],
+    ["Poison", "/Poison"],
+    ["Curing poison", "/Curing poison"],
+    ["Fists", "/Fists"],
+    ["Swords", "/Swords"],
+    ["Blades", "/Blades"],
+    ["Rare weapons", "/Rare weapons"],
+    ["Hidden weapons", "/Hidden weapons"],
+]

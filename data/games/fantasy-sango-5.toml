@@ -1,0 +1,35 @@
+name = "Fantasy Sango 5"
+tab = "Party"
+accent = [190, 90, 60]
+kind = "Fantasy Sango 5 save"
+markers = ["/Party/Money"]
+subtitle = '''A saved game from the game's save folder. Money and the party's levels, experience and health. Close the game first.'''
+tiles = [
+    ["Money", "/Party/Money"],
+]
+
+[[lists]]
+title = "Party"
+path = "/Party"
+shape = "map"
+
+[[lists]]
+title = "Items"
+path = "/Items"
+shape = "map"
+
+[[tables]]
+title = "Heroes"
+path = "/Heroes"
+cols = [
+    ["Experience", "/Experience"],
+    ["HP", "/HP"],
+    ["Max HP", "/Max HP"],
+    ["MP", "/MP"],
+    ["Max MP", "/Max MP"],
+    ["Attack", "/Attack"],
+    ["Inner force", "/Inner force"],
+    ["Strength", "/Strength"],
+    ["Defense", "/Defense"],
+    ["Speed", "/Speed"],
+]

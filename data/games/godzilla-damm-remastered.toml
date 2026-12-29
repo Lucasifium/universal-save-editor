@@ -1,0 +1,12 @@
+name = "Godzilla: Destroy All Monsters Melee Remastered"
+tab = "Monsters"
+accent = [90, 170, 90]
+kind = "Unreal Engine save (GZProSaveGame)"
+markers = ["/CharacterStatsByIdentifier", "/AchievementStatValues", "/Rumors"]
+subtitle = '''GZProSave.sav from %LOCALAPPDATA%\GZPro\Saved\SaveGames. Each monster's level, experience, wins, losses and survival score. Close the game first.'''
+
+[[tables]]
+title = "Monsters"
+path = "/CharacterStatsByIdentifier"
+name = []
+cols = [["Level", "/Level"], ["Experience", "/Experience"], ["Wins", "/Wins"], ["Losses", "/Losses"], ["Best survival score", "/BestSurvivalScore"]]
