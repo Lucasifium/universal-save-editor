@@ -1,0 +1,87 @@
+name = "EarthBound Beginnings (NES, emulator saves)"
+tab = "Party"
+accent = [200, 60, 60]
+kind = "EarthBound Beginnings save"
+markers = ["/Info/Slots in use"]
+subtitle = "An NES save from an emulator or a cartridge. You can change the money and each character's level, experience and HP."
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Money", "/Slot 1/General/Money"],
+    ["Bank", "/Slot 1/General/Bank"],
+]
+
+[[tables]]
+title = "Slot 1: characters"
+path = "/Slot 1/Characters"
+name = []
+cols = [
+    ["Level", "/Level"],
+    ["Experience", "/Experience"],
+    ["HP", "/HP"],
+    ["Max HP", "/Max HP"],
+    ["PP", "/PP"],
+    ["Max PP", "/Max PP"],
+    ["Offense", "/Offense"],
+    ["Defense", "/Defense"],
+    ["Fight", "/Fight"],
+    ["Speed", "/Speed"],
+    ["Wisdom", "/Wisdom"],
+    ["Strength", "/Strength"],
+    ["Force", "/Force"],
+]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Money", "/Slot 2/General/Money"],
+    ["Bank", "/Slot 2/General/Bank"],
+]
+
+[[tables]]
+title = "Slot 2: characters"
+path = "/Slot 2/Characters"
+name = []
+cols = [
+    ["Level", "/Level"],
+    ["Experience", "/Experience"],
+    ["HP", "/HP"],
+    ["Max HP", "/Max HP"],
+    ["PP", "/PP"],
+    ["Max PP", "/Max PP"],
+    ["Offense", "/Offense"],
+    ["Defense", "/Defense"],
+    ["Fight", "/Fight"],
+    ["Speed", "/Speed"],
+    ["Wisdom", "/Wisdom"],
+    ["Strength", "/Strength"],
+    ["Force", "/Force"],
+]
+
+[[sections]]
+title = "Slot 3"
+rows = [
+    ["Money", "/Slot 3/General/Money"],
+    ["Bank", "/Slot 3/General/Bank"],
+]
+
+[[tables]]
+title = "Slot 3: characters"
+path = "/Slot 3/Characters"
+name = []
+cols = [
+    ["Level", "/Level"],
+    ["Experience", "/Experience"],
+    ["HP", "/HP"],
+    ["Max HP", "/Max HP"],
+    ["PP", "/PP"],
+    ["Max PP", "/Max PP"],
+    ["Offense", "/Offense"],
+    ["Defense", "/Defense"],
+    ["Fight", "/Fight"],
+    ["Speed", "/Speed"],
+    ["Wisdom", "/Wisdom"],
+    ["Strength", "/Strength"],
+    ["Force", "/Force"],
+]

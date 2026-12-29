@@ -1,0 +1,78 @@
+name = "Breath of Fire II (SNES, emulator saves)"
+tab = "Party"
+accent = [180, 80, 50]
+kind = "Breath of Fire II save"
+markers = ["/Info/Slots in use"]
+subtitle = "An SNES save from an emulator or a cartridge. You can change the money and each character's experience, HP, AP and stats."
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Money", "/Slot 1/General/Money"],
+]
+
+[[tables]]
+title = "Slot 1: characters"
+path = "/Slot 1/Characters"
+name = []
+cols = [
+    ["Level", "/Level"],
+    ["Experience", "/Experience"],
+    ["HP", "/HP"],
+    ["Max HP", "/Max HP"],
+    ["AP", "/AP"],
+    ["Max AP", "/Max AP"],
+    ["Strength", "/Strength"],
+    ["Stamina", "/Stamina"],
+    ["Agility", "/Agility"],
+    ["Wisdom", "/Wisdom"],
+    ["Luck", "/Luck"],
+]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Money", "/Slot 2/General/Money"],
+]
+
+[[tables]]
+title = "Slot 2: characters"
+path = "/Slot 2/Characters"
+name = []
+cols = [
+    ["Level", "/Level"],
+    ["Experience", "/Experience"],
+    ["HP", "/HP"],
+    ["Max HP", "/Max HP"],
+    ["AP", "/AP"],
+    ["Max AP", "/Max AP"],
+    ["Strength", "/Strength"],
+    ["Stamina", "/Stamina"],
+    ["Agility", "/Agility"],
+    ["Wisdom", "/Wisdom"],
+    ["Luck", "/Luck"],
+]
+
+[[sections]]
+title = "Slot 3"
+rows = [
+    ["Money", "/Slot 3/General/Money"],
+]
+
+[[tables]]
+title = "Slot 3: characters"
+path = "/Slot 3/Characters"
+name = []
+cols = [
+    ["Level", "/Level"],
+    ["Experience", "/Experience"],
+    ["HP", "/HP"],
+    ["Max HP", "/Max HP"],
+    ["AP", "/AP"],
+    ["Max AP", "/Max AP"],
+    ["Strength", "/Strength"],
+    ["Stamina", "/Stamina"],
+    ["Agility", "/Agility"],
+    ["Wisdom", "/Wisdom"],
+    ["Luck", "/Luck"],
+]

@@ -2,20 +2,75 @@
 
 ## Unreleased
 
-- New game: Dragon Ball Z: Budokai Tenkaichi 3 (PlayStation 2) (zeni, characters and stages).
-- New game: Danganronpa V3: Killing Harmony (Monocoins, casino coins and level).
-- New game: Danganronpa: Trigger Happy Havoc (the Monocoins of each slot).
-- New game: One Piece: Burning Blood (Beli).
-- New game: Serious Sam 2 (health, armor, lives, ammo and score).
-- New game: Call of Cthulhu (2018) (the seven skills).
-- New game: REPLACED (healing charges, overdrive, cats and arcade records).
-- New game: Code Vein (Haze, level and items).
-- New game: Infinity Strash: Dragon Quest The Adventure of Dai (Switch) (gold, amber and experience).
-- New game: Beltion: Beyond Ritual (gold, experience, health and stamina).
-- New game: Golden Trails: The New Western Rush (score, stars and hints).
 - New game: Painkiller (2025) (gold and Ancient Souls).
 - New game: Saints Row: Gat Out of Hell (cash).
 - New game: Sandustry (gold, fluxite, artifacts, energy, tickets and creatures).
+- New game: Beltion: Beyond Ritual (gold, experience, health and stamina).
+- New game: Golden Trails: The New Western Rush (score, stars and hints).
+- New game: Code Vein (Haze, level and items).
+- New game: Infinity Strash: Dragon Quest The Adventure of Dai (Switch) (gold, amber and experience).
+- New game: Serious Sam 2 (health, armor, lives, ammo and score).
+- New game: Call of Cthulhu (2018) (the seven skills).
+- New game: REPLACED (healing charges, overdrive, cats and arcade records).
+- New game: One Piece: Burning Blood (Beli).
+- New game: Danganronpa V3: Killing Harmony (Monocoins, casino coins and level).
+- New game: Danganronpa: Trigger Happy Havoc (the Monocoins of each slot).
+- New game: Dragon Ball Z: Budokai Tenkaichi 3 (PlayStation 2) (zeni, characters and stages).
+- New game: Digital Devil Saga for the PlayStation 2 (Macca, the party's HP, MP and stats, items, and ammo).
+- New game: Digital Devil Saga 2 for the PlayStation 2 (Macca, the party's HP, MP and stats, items, and ammo).
+- New game: Devil Summoner: Raidou Kuzunoha vs. the Soulless Army for the PlayStation 2 (Raidou's HP and MAG, and the HP and MP of his demons).
+- New game: Samurai Western for the PlayStation 2 (weapons and accessories).
+- New game: Collapse (health and ammo).
+- New game: Collapse: The Rage (health and ammo).
+- New game: El Matador (ammo).
+- New game: Devastation (ammo).
+- New game: Amber's Blood: A Carol Reed Mystery (items and the state of the story).
+- New game: Art of Murder: FBI Confidential (items and the state of the story).
+- New game: Black Circle: A Carol Reed Mystery (items and the state of the story).
+- New game: Blue Madonna: A Carol Reed Mystery (items and the state of the story).
+- New game: East Side Story: A Carol Reed Mystery (items and the state of the story).
+- New game: Gabriel Knight 3: Blood of the Sacred, Blood of the Damned (score, who has each item, and the events that gave points).
+- New game: Return to Monkey Island (the difficulty, and every story flag by name).
+- New game: Aliens versus Predator (health, armor, weapons with their ammo, and the saves left in the level).
+- New game: Army of Ruin (the money of every save slot).
+- New game: Doom 3: BFG Edition (armor, ammo and weapons).
+- New game: Forgive Me Father 2 (ammo, the flashlight, and the abilities and perks of the Dark Tome).
+- New game: Mega Man X DiVE Offline (experience and the count of every item).
+- New game: Mouse: P.I. For Hire (health, armor, cash, weapon upgrades and ammo).
+- Duke Nukem 3D: saves of version 1.3 open, those of Life's a Beach and Duke It Out in D.C. included.
+- Redneck Rampage: Rides Again saves open.
+- New game: Age of Empires and The Rise of Rome (food, wood, stone and gold of every player).
+- New game: Age of Mythology and The Titans (food, wood, gold and favor of every player).
+- New game: Papa's restaurant games (tips, tickets, rank and day in the exported save file).
+- New game: Jacksmith (money, score, rank and day in the exported save file).
+- New game: Moon Sweepers (dollars).
+- New game: The Sword of Hope II for the Game Boy (gold, items, and each character's HP, MP and stats).
+- New game: Great Greed for the Game Boy (gold, HP and MP).
+- New game: Lagrange Point for the NES (each character's HP and BP).
+- New game: Donkey Konga 3 for the GameCube (coins).
+- New game: Donkey Konga 2 for the GameCube (coins).
+- New game: Terminator 3: The Redemption for the GameCube (terabytes).
+- New game: Breath of Fire II for the SNES (money, and each character's experience, HP, AP and stats).
+- New game: Lufia & The Fortress of Doom for the SNES (gold and items).
+- Need for Speed: Underground 2 (career money), Sonic Adventure DX and Worms 3D saves from the GameCube now open too.
+- New game: Fire Emblem: The Binding Blade for the Game Boy Advance (money, every unit's level and stats, weapon ranks, equipment and the convoy).
+- New game: Megami Tensei Gaiden: Last Bible II for the Game Boy (money, and each party member's level, HP and MP).
+- New game: Megami Tensei Gaiden: Last Bible for the Game Boy (money, and each party member's level, HP and MP).
+- New game: Final Fantasy Legend III for the Game Boy (GP, and each character's level, HP, MP and stats).
+- New game: Final Fantasy Legend II for the Game Boy (GP, and each character's HP and stats).
+- New game: The Final Fantasy Legend for the Game Boy (GP, and each character's HP and stats).
+- New game: EarthBound Beginnings for the NES (money, the bank, and each character's level, experience, HP, PP and stats).
+- New game: Dragon Quest IV for the NES (gold, and each character's level, experience, HP and MP).
+- New game: Sid Meier's Pirates! for the Amiga (gold).
+- New game: Sid Meier's Civilization for the Amiga (gold, government, advances, and the size, food, shields and buildings of your cities).
+- New game: Might and Magic III: Isles of Terra for the Amiga (gold, gems, food, and each character's level, experience, points and attributes).
+- New game: Secret of the Silver Blades for the Amiga (experience, Hit Points, abilities and money).
+- New game: Pools of Darkness for the Amiga (experience, Hit Points, abilities and money).
+- New game: Pool of Radiance for the Amiga (experience, Hit Points, abilities and money).
+- New game: Gateway to the Savage Frontier and Treasures of the Savage Frontier for the Amiga (experience, Hit Points, abilities and money).
+- New game: The Dark Queen of Krynn for the Amiga (experience, Hit Points, abilities, gems and jewelry).
+- New game: Curse of the Azure Bonds for the Amiga (experience, Hit Points, abilities and money).
+- New game: Champions of Krynn for the Amiga (experience, Hit Points, abilities and money).
 - New game: Sega Superstars Tennis (PlayStation 2) (the scores in all ten high score tables).
 - New game: WWF WrestleMania 2000 (N64, emulator saves) (every wrestler's name and ring name, for each of the four outfits).
 - New game: WCW/nWo Revenge (N64, emulator saves) (every wrestler's name and ring name, for each of the four outfits).
@@ -30,7 +85,7 @@
 - New game: The Surge 2 (tech scrap).
 - New game: Onimusha 2: Samurai's Destiny (2025) (money, souls, items, ammunition and gifts in every slot).
 - New game: Plants vs. Zombies: Replanted (money, the Adventure level, game modes and Crazy Dave's shop).
-- New game: The Darkness II (essence).
+- New game: The Darkness II (essence and relics).
 - New game: Blood Knights (gold).
 - New game: Dark Souls II, the original release (DARKSII0000.sl2) (the same screen as Scholar of the First Sin).
 - New game: Super Mario Galaxy 2 (Switch) (for each slot the lives, Star Bits, coins, deaths, the Hungry Lumas, the Power Star gates, and every Power Star and Comet Medal by world).
@@ -434,6 +489,19 @@
 - New game: Dungeons 2 (the gold on each tile of the dungeon).
 - New game: Aragami (the results of every level, skills, scrolls and statistics).
 - New console game: FAST Racing NEO on Wii U (vehicles, leagues and the jukebox).
+- New console game: Omikron: The Nomad Soul on the Dreamcast (seteks, magic rings and attributes of every save).
+- New console game: Ready 2 Rumble Boxing on the Dreamcast (every boxer's strength, stamina, dexterity and experience).
+- New console game: One Piece: Pirate Warriors 4 on the Switch (Beli and coins).
+- New console game: Ni no Kuni: Wrath of the White Witch on the Switch (level, HP, MP and stats of the party).
+- New console game: Overcooked: Special Edition on the Switch (levels, best scores and stars).
+- New console game: Pokémon Quest on the Switch (Pokémon levels).
+- New console game: PictoQuest on the Switch (solved puzzles).
+- New console game: Rayman Legends: Definitive Edition on the Switch and Rayman Legends on the PS Vita (levels and Teensies).
+- New console game: Ratchet & Clank Collection on the PS Vita (bolts, weapons, gadgets, gold bolts; Going Commando and Up Your Arsenal saves open on their screens).
+- New console game: Pokémon Stadium and Pokémon Stadium 2 on the N64 (the Pokémon in the boxes: level, moves, EVs, IVs, friendship).
+- New console game: Rayman 2 Forever on the Game Boy Color (lives and level of each slot).
+- New console game: Pokémon Shuffle on the 3DS (coins, jewels, hearts, items, enhancements).
+- New console game: Picross 3D: Round 2 on the 3DS (puzzle states, points, errors and times).
 - New game: Hell Pie (horns, levels, challenges and teleporters to unlock).
 - New game: The Baby in Yellow (chapters and skins to unlock).
 - New game: SpaceChem (every assignment and its results).

@@ -47376,8 +47376,8 @@ Saves from patch 2.0 and older keep the level, street cred and attributes in a w
 Game screen: money and driver name of a career profile file (the PC game); the file's three checksums are made again on save, and the career stage is shown
 = Pantalla del juego: dinero y nombre del piloto de un archivo de perfil de carrera (juego de PC); las tres sumas de comprobación del archivo se recalculan al guardar y se muestra la etapa de la carrera
 
-A career profile of the PC game (54,966 bytes, no extension); the file's three checksums are made again on save. The career stage is shown only (0 is the intro, 1 to 5 the career, 6 after it).
-= Un perfil de carrera del juego de PC (54 966 bytes, sin extensión); las tres sumas de comprobación del archivo se recalculan al guardar. La etapa de la carrera solo se muestra (0 es la intro, de 1 a 5 la carrera, 6 después).
+A career profile of the PC game (54,966 bytes, no extension) or a GameCube save (.gci); the file's three checksums are made again on save. The career stage is shown only (0 is the intro, 1 to 5 the career, 6 after it).
+= Un perfil de carrera del juego de PC (54 966 bytes, sin extensión) o una partida de GameCube (.gci); las tres sumas de comprobación del archivo se recalculan al guardar. La etapa de la carrera solo se muestra (0 es la intro, de 1 a 5 la carrera, 6 después).
 
 Driver name
 = Nombre del piloto
@@ -58388,9 +58388,6 @@ A saveg file from the savegame folder. Shields, energy, weapons and ammo. Close 
 = Un archivo saveg de la carpeta savegame. Escudos, energía, armas y munición. Cierra primero el juego.
 
 # Duke Nukem 3D
-
-A GAME file of the Atomic Edition. Health, armor, ammo, weapons and items. Close the game first.
-= Un archivo GAME de la Atomic Edition. Salud, armadura, munición, armas y objetos. Cierra primero el juego.
 
 # Redneck Rampage
 
@@ -78774,6 +78771,233 @@ Gold rings
 13
 = 13
 
+A .vms or .dci file from a Dreamcast memory card. Seteks, magic rings and character attributes of every save on it.
+= Un archivo .vms o .dci de una tarjeta de memoria de Dreamcast. Seteks, anillos mágicos y atributos del personaje de cada partida que contiene.
+
+A .vms or .dci file of a championship save from a Dreamcast memory card. Strength, stamina, dexterity and experience of every boxer (1,000 at most), with the prize money shown.
+= Un archivo .vms o .dci de una partida de campeonato de una tarjeta de memoria de Dreamcast. Fuerza, aguante, destreza y experiencia de cada boxeador (1000 como máximo), con el dinero de premios a la vista.
+
+A decrypted SAVEDATA from Checkpoint or JKSM. Each puzzle's state with its points, errors and time, and the difficulty, background and music of every save slot.
+= Un SAVEDATA descifrado de Checkpoint o JKSM. El estado de cada puzle con sus puntos, errores y tiempo, y la dificultad, el fondo y la música de cada ranura.
+
+A decrypted savedata.bin from Checkpoint or JKSM. Coins, jewels, hearts, items and enhancements.
+= Un savedata.bin descifrado de Checkpoint o JKSM. Monedas, joyas, corazones, objetos y mejoras.
+
+Awesomeness level
+= Nivel de genialidad
+
+Background
+= Fondo
+
+Boxers
+= Boxeadores
+
+Bronze cups
+= Copas de bronce
+
+CampaignSave0 (or a DLC campaign save) from the game's save folder. Whether each level is done and its stars, with the best score shown. Close the emulator first.
+= CampaignSave0 (o una partida de campaña de un DLC) de la carpeta de guardado del juego. Si cada nivel está superado y sus estrellas, con la mejor puntuación a la vista. Cierra primero el emulador.
+
+CampaignSave0 (title id 01009B900401E000)
+= CampaignSave0 (ID de título 01009B900401E000)
+
+Championship
+= Campeonato
+
+Diamond cups
+= Copas de diamante
+
+EV Attack
+= EV Ataque
+
+EV Defense
+= EV Defensa
+
+EV HP
+= EV PS
+
+EV Special
+= EV Especial
+
+EV Speed
+= EV Velocidad
+
+Errors
+= Errores
+
+Escalation Battle level
+= Nivel de Batalla escalonada
+
+Game screen: Beli and the quantity of every coin you own
+= Pantalla del juego: los berries y la cantidad de cada moneda que tienes
+
+Game screen: bolts, weapons with their ammo, gadgets and gold bolts of Ratchet & Clank. Going Commando and Up Your Arsenal saves open on their own screens
+= Pantalla del juego: tornillos, armas con su munición, artilugios y tornillos de oro de Ratchet & Clank. Las partidas de Going Commando y Up Your Arsenal se abren en sus propias pantallas
+
+Game screen: coins, jewels, hearts, items and enhancements
+= Pantalla del juego: monedas, joyas, corazones, objetos y mejoras
+
+Game screen: each Pokémon's level, with PM Tickets, battery charges and ingredients shown. Decrypted and encrypted again on save
+= Pantalla del juego: el nivel de cada Pokémon, con los tickets PM, las cargas de batería y los ingredientes a la vista. Se descifra y se vuelve a cifrar al guardar
+
+Game screen: each character's level, HP, MP and six stats, with the play time and place shown
+= Pantalla del juego: el nivel, PS, PM y seis atributos de cada personaje, con el tiempo de juego y el lugar a la vista
+
+Game screen: lives and the level reached in each save slot, with lums and cages shown
+= Pantalla del juego: las vidas y el nivel alcanzado en cada ranura, con los lums y las jaulas a la vista
+
+Game screen: seteks, magic rings and character attributes of every save on the card
+= Pantalla del juego: seteks, anillos mágicos y atributos del personaje de cada partida de la tarjeta
+
+Game screen: strength, stamina, dexterity and experience of every boxer, with the prize money shown
+= Pantalla del juego: fuerza, aguante, destreza y experiencia de cada boxeador, con el dinero de premios a la vista
+
+Game screen: the Pokémon in the game's boxes, with level, moves, EVs, IVs and friendship
+= Pantalla del juego: los Pokémon de las cajas del juego, con nivel, movimientos, EV, IV y amistad
+
+Game screen: the state, points, errors and time of every puzzle, and each slot's difficulty, background and music
+= Pantalla del juego: el estado, puntos, errores y tiempo de cada puzle, y la dificultad, el fondo y la música de cada ranura
+
+Game screen: whether each level is done and its stars, with the best score shown
+= Pantalla del juego: si cada nivel está superado y sus estrellas, con la mejor puntuación a la vista
+
+Game screen: which levels are done and which Teensies are freed, with lums and cups shown
+= Pantalla del juego: qué niveles están superados y qué diminutos están liberados, con los lums y las copas a la vista
+
+Game screen: which puzzles are solved, with gold, extra hearts and mistakes shown
+= Pantalla del juego: qué puzles están resueltos, con el oro, los corazones extra y los fallos a la vista
+
+Gold Bolts
+= Tornillos de oro
+
+IV Attack
+= IV Ataque
+
+IV Defense
+= IV Defensa
+
+IV Special
+= IV Especial
+
+IV Speed
+= IV Velocidad
+
+Jewels
+= Joyas
+
+Lums
+= Lums
+
+Mistakes
+= Fallos
+
+Nanotech
+= Nanotecnología
+
+PM Tickets
+= Tickets PM
+
+RC1_SAVEDATA_1.bin and the like, taken off the console with VitaShell or from Vita3K. Bolts, weapons with their ammo, gadgets and gold bolts. Going Commando and Up Your Arsenal saves of the collection open on their own screens.
+= RC1_SAVEDATA_1.bin y similares, sacados de la consola con VitaShell o de Vita3K. Tornillos, armas con su munición, artilugios y tornillos de oro. Las partidas de Going Commando y Up Your Arsenal de la colección se abren en sus propias pantallas.
+
+RC1_SAVEDATA_1.bin and up
+= RC1_SAVEDATA_1.bin y siguientes
+
+RaymanSave_0.bin, taken off the console with VitaShell or from Vita3K. Which levels are done and which Teensies are freed in each, with the lums and cups shown. Close the emulator first.
+= RaymanSave_0.bin, sacado de la consola con VitaShell o de Vita3K. Qué niveles están superados y qué diminutos están liberados en cada uno, con los lums y las copas a la vista. Cierra primero el emulador.
+
+Room for Pokémon
+= Espacio para Pokémon
+
+Room for Power Stones
+= Espacio para piedras de poder
+
+Slot 1: puzzles
+= Ranura 1: puzles
+
+Slot 1: skill puzzles
+= Ranura 1: puzles de habilidad
+
+Slot 2: puzzles
+= Ranura 2: puzles
+
+Slot 2: skill puzzles
+= Ranura 2: puzles de habilidad
+
+Slot 3: puzzles
+= Ranura 3: puzles
+
+Slot 3: skill puzzles
+= Ranura 3: puzles de habilidad
+
+SlotData0 (title id 010089C00DA6A000)
+= SlotData0 (ID de título 010089C00DA6A000)
+
+SlotData0 from the game's save folder. Beli and every coin you already own. Close the emulator first.
+= SlotData0 de la carpeta de guardado del juego. Los berries y cada moneda que ya tienes. Cierra primero el emulador.
+
+Teensies freed
+= Diminutos liberados
+
+Teensy 1
+= Diminuto 1
+
+Teensy 10
+= Diminuto 10
+
+Teensy 2
+= Diminuto 2
+
+Teensy 3
+= Diminuto 3
+
+Teensy 4
+= Diminuto 4
+
+Teensy 5
+= Diminuto 5
+
+Teensy 6
+= Diminuto 6
+
+Teensy 7
+= Diminuto 7
+
+Teensy 8
+= Diminuto 8
+
+Teensy 9
+= Diminuto 9
+
+The .fla or .srm file of the game from the emulator's save folder. The Pokémon kept in the game's boxes: level, moves, EVs, IVs and friendship. Close the emulator first.
+= El archivo .fla o .srm del juego de la carpeta de guardado del emulador. Los Pokémon guardados en las cajas del juego: nivel, movimientos, EV, IV y amistad. Cierra primero el emulador.
+
+The .sav or .srm file of the game from the emulator's save folder. Lives and the level reached in each save slot, with the lums and cages found. Close the emulator first.
+= El archivo .sav o .srm del juego de la carpeta de guardado del emulador. Las vidas y el nivel alcanzado en cada ranura, con los lums y las jaulas encontrados. Cierra primero el emulador.
+
+The user file from the game's save folder. Each Pokémon's level (100 at most), with PM Tickets, battery charges and ingredients shown. Decrypted and encrypted again on save. Close the emulator first.
+= El archivo user de la carpeta de guardado del juego. El nivel de cada Pokémon (100 como máximo), con los tickets PM, las cargas de batería y los ingredientes a la vista. Se descifra y se vuelve a cifrar al guardar. Cierra primero el emulador.
+
+ninokuni.sav or ninokuni01.sav from the game's save folder. Each character's level, HP, MP and six stats. Close the emulator first.
+= ninokuni.sav o ninokuni01.sav de la carpeta de guardado del juego. El nivel, PS, PM y seis atributos de cada personaje. Cierra primero el emulador.
+
+ninokuni.sav, ninokuni01.sav, … (title id 0100E5600D446000)
+= ninokuni.sav, ninokuni01.sav, … (ID de título 0100E5600D446000)
+
+saveData (title id 010043B00E1CE000)
+= saveData (ID de título 010043B00E1CE000)
+
+saveData from the game's save folder. Which puzzles are solved, with your gold, extra hearts and mistakes shown. Close the emulator first.
+= saveData de la carpeta de guardado del juego. Qué puzles están resueltos, con tu oro, los corazones extra y los fallos a la vista. Cierra primero el emulador.
+
+slot-000.sav (title id 01005FF002E2A000)
+= slot-000.sav (ID de título 01005FF002E2A000)
+
+slot-000.sav from the game's save folder. Which levels are done and which Teensies are freed in each, with the lums and cups shown. Close the emulator first.
+= slot-000.sav de la carpeta de guardado del juego. Qué niveles están superados y qué diminutos están liberados en cada uno, con los lums y las copas a la vista. Cierra primero el emulador.
+
+user (title id 01005D100807A000)
+= user (ID de título 01005D100807A000)
 Game screen: credits and sorties
 = Pantalla del juego: créditos y misiones
 
@@ -80724,6 +80948,140 @@ systemData (title id 01007AD00013E000)
 wiiking2.sav (title id 01002DA013484000)
 = wiiking2.sav (id de título 01002DA013484000)
 
+Game screen: food, wood, stone and gold of every player, in Age of Empires and The Rise of Rome
+= Pantalla del juego: comida, madera, piedra y oro de cada jugador, en Age of Empires y The Rise of Rome
+
+<save name>.gam, .gmx from <install folder>\savegame. Food, wood, stone and gold of every player, in Age of Empires and The Rise of Rome. Close the game first.
+= <save name>.gam, .gmx de <carpeta del juego>\savegame. Comida, madera, piedra y oro de cada jugador, en Age of Empires y The Rise of Rome. Cierra primero el juego.
+
+Game screen: food, wood, gold and favor of every player, in Age of Mythology and The Titans
+= Pantalla del juego: comida, madera, oro y favor de cada jugador, en Age of Mythology y The Titans
+
+<save name>.sav, .svx from <install folder>\savegame. Food, wood, gold and favor of every player, in Age of Mythology and The Titans. Favor stops at the player's own limit. Close the game first.
+= <save name>.sav, .svx de <carpeta del juego>\savegame. Comida, madera, oro y favor de cada jugador, en Age of Mythology y The Titans. El favor llega hasta el límite propio de cada jugador. Cierra primero el juego.
+
+Tips
+= Propinas
+
+Game screen: tips, tickets, points, rank and day
+= Pantalla del juego: propinas, entradas, puntos, rango y día
+
+<name>_rank<N>.papa, the save file the game exports. Tips, tickets, rank and day in Papa's Bakeria, Cupcakeria, Donuteria, Hot Doggeria, Pancakeria, Taco Mia! and Wingeria.
+= <name>_rank<N>.papa, el archivo de guardado que exporta el juego. Propinas, entradas, rango y día en Papa's Bakeria, Cupcakeria, Donuteria, Hot Doggeria, Pancakeria, Taco Mia! y Wingeria.
+
+Game screen: money, score, rank and day
+= Pantalla del juego: dinero, puntuación, rango y día
+
+Jacksmith Save Data <N>.papa, the save file the game exports. Money, score, rank and day.
+= Jacksmith Save Data <N>.papa, el archivo de guardado que exporta el juego. Dinero, puntuación, rango y día.
+
+Game screen: the dollars of each slot
+= Pantalla del juego: los dólares de cada ranura
+
+slot-<N>\slot.json from %USERPROFILE%\AppData\LocalLow\DragDropGames\MoonSweepers\MoonSessions. The slot's dollars. Close the game first.
+= slot-<N>\slot.json de %USERPROFILE%\AppData\LocalLow\DragDropGames\MoonSweepers\MoonSessions. Los dólares de la ranura. Cierra primero el juego.
+A Game Boy save from an emulator or a cartridge. You can change the money and each character's HP and stats.
+= Una partida de Game Boy de un emulador o de un cartucho. Se puede cambiar: el dinero y los PV y atributos de cada personaje.
+
+A Game Boy save from an emulator or a cartridge. You can change the money and each character's level, HP and MP.
+= Una partida de Game Boy de un emulador o de un cartucho. Se puede cambiar: el dinero y el nivel, los PV y los PM de cada personaje.
+
+An NES save from an emulator or a cartridge. You can change the money and each character's level, experience and HP.
+= Una partida de NES de un emulador o de un cartucho. Se puede cambiar: el dinero y el nivel, la experiencia y los PV de cada personaje.
+
+A saved game (.pir) from the game's save disk. You can change the gold.
+= Una partida guardada (.pir) del disco de partidas del juego. Se puede cambiar el oro.
+
+A saved game (CIVIL0.SVE) from the game's save disk. You can change your gold, government and advances, your rivals' gold, and the size, food, shields and buildings of your cities.
+= Una partida guardada (CIVIL0.SVE) del disco de partidas del juego. Se puede cambiar tu oro, gobierno y avances, el oro de tus rivales y el tamaño, los alimentos, los escudos y los edificios de tus ciudades.
+
+A saved game (save01.mm3) from the game's save disk. You can change the party's gold, gems and food, and each character's level, experience, points and attributes.
+= Una partida guardada (save01.mm3) del disco de partidas del juego. Se puede cambiar el oro, las gemas y la comida del grupo, y el nivel, la experiencia, los puntos y los atributos de cada personaje.
+
+One character to a file. Copy it off the game's save disk or drawer, and put it back afterwards. You can change the experience, Hit Points, abilities and money.
+= Un personaje por archivo. Cópialo del disco o la carpeta de partidas del juego y vuelve a dejarlo allí después. Se puede cambiar la experiencia, los puntos de vida, las características y el dinero.
+
+The game's save disk or drawer: an Amiga emulator keeps a save disk as an .adf image, and a game installed on a hard disk keeps its saves in its own drawer
+= El disco o la carpeta de partidas del juego: un emulador de Amiga guarda un disco de partidas como imagen .adf, y un juego instalado en disco duro guarda sus partidas en su propia carpeta
+
+Game screen: experience, Hit Points, abilities and money of a character
+= Pantalla del juego: experiencia, puntos de vida, características y dinero de un personaje
+
+Game screen: GP, and each character's HP and stats
+= Pantalla del juego: GP y los PV y atributos de cada personaje
+
+Game screen: GP, and each character's level, HP, MP and stats
+= Pantalla del juego: GP y el nivel, los PV, los PM y los atributos de cada personaje
+
+Game screen: gold, and each character's level, experience, HP and MP
+= Pantalla del juego: oro y el nivel, la experiencia, los PV y los PM de cada personaje
+
+Game screen: gold, gems and food, and each character's level, experience, points and attributes
+= Pantalla del juego: oro, gemas y comida, y el nivel, la experiencia, los puntos y los atributos de cada personaje
+
+Game screen: gold, government, advances, the rivals' gold, and the size, food, shields and buildings of your cities
+= Pantalla del juego: oro, gobierno, avances, el oro de los rivales y el tamaño, los alimentos, los escudos y los edificios de tus ciudades
+
+Game screen: money, and each party member's level, HP and MP
+= Pantalla del juego: dinero y el nivel, los PV y los PM de cada miembro del grupo
+
+Game screen: money, the bank, and each character's level, experience, HP, PP and stats
+= Pantalla del juego: dinero, banco y el nivel, la experiencia, los PV, los PP y los atributos de cada personaje
+
+Abilities now
+= Características actuales
+
+Advances
+= Avances
+
+Cleric
+= Clérigo
+
+Fight
+= Lucha
+
+Government
+= Gobierno
+
+Magic-User
+= Mago
+
+Mfg. Plant
+= Planta industrial
+
+Palace
+= Palacio
+
+Paladin
+= Paladín
+
+Research so far
+= Investigación acumulada
+
+Strength %
+= Fuerza %
+
+A GameCube save (.gci). You can change the terabytes that pay for upgrades. The game keeps them in two counts.
+= Una partida de GameCube (.gci). Se pueden cambiar los terabytes con los que pagas las mejoras. El juego los guarda en dos contadores.
+
+An SNES save from an emulator or a cartridge. You can change the gold and how many of each item you carry.
+= Una partida de SNES de un emulador o de un cartucho. Se pueden cambiar el oro y la cantidad de cada objeto que llevas.
+
+An SNES save from an emulator or a cartridge. You can change the money and each character's experience, HP, AP and stats.
+= Una partida de SNES de un emulador o de un cartucho. Se pueden cambiar el dinero y la experiencia, los PV, los PA y los atributos de cada personaje.
+
+Game screen: money, and each character's experience, HP, AP and stats
+= Pantalla del juego: dinero y la experiencia, los PV, los PA y los atributos de cada personaje
+
+Game screen: terabytes
+= Pantalla del juego: terabytes
+
+Terabytes, first count
+= Terabytes, primer contador
+
+Terabytes, second count
+= Terabytes, segundo contador
+
 Tasks
 = Tareas
 
@@ -81036,9 +81394,6 @@ Thrust
 Club
 = Garrote
 
-Fight
-= Luchar
-
 Shoot
 = Disparar
 
@@ -81053,6 +81408,12 @@ Anti-magic
 
 Anti-fire
 = Antifuego
+
+Game screen: each character's HP and BP
+= Pantalla del juego: PV y BP de cada personaje
+
+An NES save from an emulator or a cartridge. You can change each character's HP and BP.
+= Una partida de NES de un emulador o de un cartucho. Se puede cambiar: los PV y los BP de cada personaje.
 
 Game screen: gold and every character's level, HP and AP
 = Pantalla del juego: oro y nivel, HP y AP de cada personaje
@@ -81173,6 +81534,18 @@ Jewels
 
 Raises every alchemy ingredient to 99, the most the game lets you carry.
 = Sube cada ingrediente de alquimia a 99, el máximo que permite llevar el juego.
+
+Game screen: gold, HP and MP
+= Pantalla del juego: oro, PV y PM
+
+A Game Boy save from an emulator or a cartridge. You can change the gold, HP and MP.
+= Una partida de Game Boy de un emulador o de un cartucho. Se puede cambiar: el oro, los PV y los PM.
+
+Game screen: gold, items, and each character's HP, MP and stats
+= Pantalla del juego: oro, objetos y los PV, PM y atributos de cada personaje
+
+A Game Boy save of the Japanese version (Selection II) from an emulator or a cartridge. You can change the gold, the items, and each character's HP, MP and stats.
+= Una partida de Game Boy de la versión japonesa (Selection II), de un emulador o de un cartucho. Se puede cambiar: el oro, los objetos y los PV, PM y atributos de cada personaje.
 
 Save 1: materials
 = Partida 1: materiales
@@ -81413,9 +81786,6 @@ Outing Tickets
 
 Miis
 = Miis
-
-Cleric
-= Clérigo
 
 Pop Star
 = Estrella del pop
@@ -81750,9 +82120,6 @@ Talents bought
 Darkness guns
 = Armas de la Oscuridad
 
-Game screen: essence to spend. Talents and ammo are shown
-= Pantalla del juego: esencia para gastar. Se muestran los talentos y la munición
-
 # src/fmt/pc/blood_knights.rs
 
 autosave0.sav and its neighbours from Documents\\BloodKnights\\save. Your gold. Close the game first.
@@ -81852,6 +82219,231 @@ High scores 10
 
 Game screen: the scores in all ten high score tables
 = Pantalla del juego: las puntuaciones de las diez tablas de récords
+
+Matchsticks
+= Cerillas
+
+Gold hearts
+= Corazones de oro
+
+Bubbles popped
+= Burbujas reventadas
+
+Firecrackers collected
+= Petardos recogidos
+
+Comic {0}
+= Cómic {0}
+
+Movie {0}
+= Película {0}
+
+Photo {0}
+= Foto {0}
+
+A saved game from the game's save folder. Money, items, and the experience, health and stats of your heroes. Close the game first.
+= Una partida guardada de la carpeta de guardado del juego. El dinero, los objetos y la experiencia, la salud y los atributos de tus héroes. Cierra primero el juego.
+
+Prince
+= Príncipe
+
+Champion {0}
+= Campeón {0}
+
+Troop {0}
+= Tropa {0}
+
+Horse {0}
+= Caballo {0}
+
+Officer {0}
+= Oficial {0}
+
+Game screen: essence to spend and relics. Talents and ammo are shown
+= Pantalla del juego: esencia para gastar y reliquias. Se muestran los talentos y la munición
+
+campaign.mlk. The money of every save slot. Close the game first.
+= campaign.mlk. El dinero de cada ranura de guardado. Cierra primero el juego.
+
+The files named with 32 letters and digits. Experience and the count of every item, listed by the game's own item numbers. Close the game first.
+= Los archivos cuyo nombre tiene 32 letras y cifras. Experiencia y la cantidad de cada objeto, con los números que usa el juego. Cierra primero el juego.
+
+save0.rsf to save9.rsf and the checkpoint files. Health, armor, cash, weapon upgrades and ammo. Weapons are listed by the game's own numbers. Restarting a level goes back to what you had when it began. Close the game first.
+= De save0.rsf a save9.rsf y los archivos de punto de control. Salud, armadura, dinero, mejoras de armas y munición. Las armas aparecen con los números del juego. Al reiniciar un nivel se recupera lo que tenías al empezarlo. Cierra primero el juego.
+
+FMF2_Save.sav in the folder of a save slot. Ammo, the flashlight, and the abilities and perks of the Dark Tome that are unlocked. Close the game first.
+= FMF2_Save.sav en la carpeta de una ranura de guardado. Munición, la linterna y qué habilidades y ventajas del Dark Tome están desbloqueadas. Cierra primero el juego.
+
+gamedata.save in the folder of a saved game (Doom 3, Resurrection of Evil or The Lost Mission). Armor, ammo and weapons. Close the game first.
+= gamedata.save en la carpeta de una partida guardada (Doom 3, Resurrection of Evil o The Lost Mission). Armadura, munición y armas. Cierra primero el juego.
+
+A .sav file of the 1999 game, its Gold Edition or Classic 2000. Health, armor, weapons with their ammo, and the saves you have left in the level. Close the game first.
+= Un archivo .sav del juego de 1999, su Gold Edition o Classic 2000. Salud, armadura, armas con su munición y las veces que aún puedes guardar en el nivel. Cierra primero el juego.
+
+Prize tokens
+= Fichas de premio
+
+Upgrade schematics
+= Esquemas de mejora
+
+In reserve
+= En reserva
+
+Dark Tome tokens
+= Fichas del Dark Tome
+
+Weapon tokens
+= Fichas de armas
+
+Dark Tome abilities
+= Habilidades del Dark Tome
+
+Dark Tome perks
+= Ventajas del Dark Tome
+
+Field charge
+= Carga de campo
+
+Predator
+= Predator
+
+Alien
+= Alien
+
+Smartgun
+= Smartgun
+
+Energy pistol
+= Pistola de energía
+
+Speargun
+= Lanzaarpones
+
+Shoulder cannon
+= Cañón de hombro
+
+Disc
+= Disco
+
+Medicomp
+= Medicomp
+
+Double-barreled shotgun
+= Escopeta de dos cañones
+
+Chaingun
+= Ametralladora de cadena
+
+Exotic ammo
+= Munición exótica
+
+Game screen: health, armor, weapons with their ammo, and the saves left in the level
+= Pantalla del juego: salud, armadura, armas con su munición y los guardados que quedan en el nivel
+
+Game screen: the money of every save slot
+= Pantalla del juego: el dinero de cada ranura de guardado
+
+Game screen: ammo, the flashlight, and the abilities and perks of the Dark Tome
+= Pantalla del juego: munición, la linterna y las habilidades y ventajas del Dark Tome
+
+Game screen: experience and the count of every item
+= Pantalla del juego: experiencia y la cantidad de cada objeto
+
+Game screen: health, armor, cash, weapon upgrades and ammo
+= Pantalla del juego: salud, armadura, dinero, mejoras de armas y munición
+
+the game's own save folder
+= la carpeta de guardado del juego
+
+files named with 32 letters and digits
+= archivos con nombres de 32 letras y cifras
+
+BFG 9000
+= BFG 9000
+
+Savegame1.save to Savegame9.save. The difficulty. Story flags, characters, rooms and objects are in the Tree under the game's own names. Close the game first.
+= De Savegame1.save a Savegame9.save. La dificultad. Las marcas de la historia, personajes, salas y objetos están en el Árbol con los nombres del juego. Cierra primero el juego.
+
+Difficulty (0 Hard, 1 Casual)
+= Dificultad (0 difícil, 1 casual)
+
+Game screen: the difficulty. Every story flag, character, room and object opens by name in the Tree
+= Pantalla del juego: la dificultad. Cada marca de la historia, personaje, sala y objeto aparece por su nombre en el Árbol
+
+<name>.gk3 from the game folder. The score, who has each item, and the events that have given their points. Close the game first.
+= <name>.gk3 de la carpeta del juego. La puntuación, quién tiene cada objeto y los sucesos que ya han dado sus puntos. Cierra primero el juego.
+
+Who has it
+= Quién lo tiene
+
+Not found
+= No encontrado
+
+Game screen: score, who has each item, and the events that gave points
+= Pantalla del juego: puntuación, quién tiene cada objeto y sucesos que dieron puntos
+
+save<NNN>.dsv from the game's own save folder. Items, and the state of the story under the names the game uses. Close the game first.
+= save<NNN>.dsv de la carpeta de partidas del juego. Los objetos y el estado de la historia con los nombres que usa el juego. Cierra primero el juego.
+
+.300 rifle rounds
+= Balas de rifle .300
+
+A .dsc file from the game's Save folder. The ammo you carry. Close the game first.
+= Un archivo .dsc de la carpeta Save del juego. La munición que llevas. Cierra primero el juego.
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change Macca, the party's HP, MP and stats, items, and ammo.
+= Una partida de PlayStation 2, en una tarjeta de memoria o exportada como un solo archivo. Se puede cambiar: macca, PV, PM y atributos del grupo, objetos, munición.
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change Raidou's HP and MAG, and the HP and MP of his demons.
+= Una partida de PlayStation 2, en una tarjeta de memoria o exportada como un solo archivo. Se puede cambiar: PV y MAG de Raidou, PV y PM de sus demonios.
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change weapons and accessories.
+= Una partida de PlayStation 2, en una tarjeta de memoria o exportada como un solo archivo. Se puede cambiar: armas, accesorios.
+
+A picture (.jpg) from saveGame\\profile.<name> in the game's folder, with the save inside. Health and ammo. Close the game first.
+= Una imagen (.jpg) de saveGame\\profile.<name>, en la carpeta del juego, que contiene la partida. Salud y munición. Cierra primero el juego.
+
+AK ammo
+= Munición de AK
+
+Game screen: Macca, the party's HP, MP and stats, items, and ammo
+= Pantalla del juego: macca, PV, PM y atributos del grupo, objetos, munición
+
+Game screen: Raidou's HP and MAG, and the HP and MP of his demons
+= Pantalla del juego: PV y MAG de Raidou, PV y PM de sus demonios
+
+Game screen: weapons and accessories
+= Pantalla del juego: armas, accesorios
+
+Large health kits
+= Botiquines grandes
+
+Laser cartridges
+= Cartuchos láser
+
+Max MAG
+= MAG máx.
+
+Medium health kits
+= Botiquines medianos
+
+Raidou
+= Raidou
+
+Rat drones
+= Drones rata
+
+Small health kits
+= Botiquines pequeños
+
+Thunder ammo
+= Munición de Thunder
+
+save_<date>.save from TYPHOON\\USERS\\<name>\\SAVES in the game's folder. The ammo you carry. Close the game first.
+= save_<date>.save de TYPHOON\\USERS\\<name>\\SAVES, en la carpeta del juego. La munición que llevas. Cierra primero el juego.
+
+Demon {0}
+= Demonio {0}
 
 This save has a checksum from the game that the editor can't work out again, so it opens for viewing only.
 = Esta partida tiene una suma de comprobación del juego que el editor no puede volver a calcular, así que solo se puede ver.

@@ -31,7 +31,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [CyberCAT-SimpleGUI (Cyberpunk 2077 item names and item classes) and CyberCAT (inventory layout)](https://github.com/Deweh/CyberCAT-SimpleGUI) | DeweySalt, Mathies Föls | MIT |
 | [WolvenKit (Cyberpunk 2077 save item layout, read for facts)](https://github.com/WolvenKit/WolvenKit) | WolvenKit contributors | GPL-3.0 |
 | [cp2077-save-editor (Cyberpunk 2077 object package reader, ported; where V's level, street cred, attributes and points are kept)](https://github.com/niposch/cp2077-save-editor) | niposch | MIT |
-| [PKHeX (Pokémon Generation IV–IX, Colosseum and XD save layouts, Pokémon encryption, checksums, stat tables and name lists, ported)](https://github.com/kwsch/PKHeX) | Kurt (kwsch) and contributors | GPL-3.0 |
+| [PKHeX (Pokémon Generation IV–IX, Colosseum, XD, Stadium and Stadium 2 save layouts, Pokémon encryption, checksums, stat tables and name lists, ported)](https://github.com/kwsch/PKHeX) | Kurt (kwsch) and contributors | GPL-3.0 |
 | [RanseiLink (Pokémon Conquest species and warrior order, and how link experience makes a link)](https://github.com/Deijin27/RanseiLink) | Deijin27 and contributors | GPL-3.0 |
 | [RhythmHeavenAdvance (Rhythm Tengoku save layout, checksum and names of games)](https://github.com/ShaffySwitcher/RhythmHeavenAdvance) | ShaffySwitcher and contributors | GPL-3.0 |
 | [BT3-Decompiled (Dragon Ball Z: Budokai Tenkaichi 3 save layout, checksum and most zeni)](https://github.com/z3xox/BT3-Decompiled) | z3xox and contributors | CC0-1.0 |
@@ -363,6 +363,13 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [bfbb (what the player block of a Battle for Bikini Bottom save holds, level names and sock counts)](https://github.com/bfbbdecomp/bfbb) | bfbbdecomp | CC0-1.0 |
 | [TJ-Ritzs-GT3-Save-Editor (Gran Turismo 3: A-Spec save layout, car codes and names)](https://github.com/TJRitz/TJ-Ritzs-GT3-Save-Editor) | TJ Ritz | Zlib |
 | [fireemblem8u (Fire Emblem: The Sacred Stones order of fields, item, class and chapter numbers)](https://github.com/FireEmblemUniverse/fireemblem8u) | FireEmblemUniverse | facts only (offsets and numbers), credited |
+| [fireemblem6j (Fire Emblem: The Binding Blade order of fields, item, class and chapter numbers)](https://github.com/FireEmblemUniverse/fireemblem6j) | FireEmblemUniverse | facts only (offsets and numbers), credited |
+| [CivOne (Sid Meier's Civilization save layout)](https://github.com/SWY1985/CivOne) | SWY1985 | CC0 1.0 |
+| [Super Famicom Development Wiki (Lufia & The Fortress of Doom save layout, checksum and item numbers)](https://wiki.superfamicom.org/lufia-and-the-fortress-of-doom) | Vegetaman | facts only (offsets and numbers), credited |
+| [Dolphin (addresses in its list of Action Replay codes)](https://github.com/dolphin-emu/dolphin) | Dolphin Emulator Project | facts only (offsets), credited |
+| [Almar's Guides (addresses in its Breath of Fire II and Lagrange Point Action Replay codes)](https://almarsguides.com/) | Almar | facts only (offsets), credited |
+| [coab (Curse of the Azure Bonds order of the fields of a character)](https://github.com/simeonpilgrim/coab) | Simeon Pilgrim | facts only (offsets), credited |
+| [libretro-database (cheat addresses of NES and Game Boy role-playing games)](https://github.com/libretro/libretro-database) | libretro | MIT |
 | [PSX-Star-Ocean-2nd-Story-Save-Format (Star Ocean: The Second Story order of fields)](https://github.com/JNiezgoski/PSX-Star-Ocean-2nd-Story-Save-Format) | JNiezgoski | facts only (offsets and numbers), credited |
 | [XBDE Save Editor (Xenoblade Chronicles: Definitive Edition layout, limits, ids and names)](https://github.com/jinghaihan/xbde-save-editor) | Jing Haihan | MIT |
 | [XC2SaveNETThingy (Xenoblade Chronicles 2 save layout: gold, drivers, item box)](https://github.com/damysteryman/XC2SaveNETThingy) | damysteryman | facts only (offsets), credited |
@@ -370,7 +377,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [Xenoblade Data (Xenoblade Chronicles 3 item, gem, class and character names, class points)](https://xenobladedata.github.io/) | xenobladedata contributors | facts only (names and numbers), credited |
 | [recordkeeper (Xenoblade Chronicles 3 save layout: play time, gold, characters, classes, gem levels and item slots)](https://github.com/roccodev/recordkeeper) | RoccoDev | LGPL-3.0 (library); combined here under GPL-3.0 |
 | [MLDT_SE (Mario & Luigi: Dream Team save offsets and item names)](https://github.com/Cefo14/MLDT_SE) | Cefo14 | MIT |
-| [savegame-editors (Super Smash Bros. Ultimate, Mario Kart 7, Super Kirby Clash, Age of Calamity, Hyrule Warriors, Final Fantasy Explorers, Sushi Striker, Echoes of Wisdom and Super Mario 3D World save offsets; Hyrule Warriors and Final Fantasy Explorers item names; Mario Kart 7 checksum; Breath of the Wild value hashes, item ids, English names (datamined by MrCheeze) and stack limits; Tears of the Kingdom value hashes, item ids, English names (compiled by Echocolat, Exincracci, HylianLZ, Karlos007 and tingod) and stack limits)](https://github.com/marcrobledo/savegame-editors) | Marc Robledo | MIT |
+| [savegame-editors (Super Smash Bros. Ultimate, Mario Kart 7, Super Kirby Clash, Age of Calamity, Hyrule Warriors, Final Fantasy Explorers, Sushi Striker, Echoes of Wisdom, Super Mario 3D World, Pokémon Shuffle and Picross 3D: Round 2 save offsets; Picross 3D: Round 2 puzzle names; Hyrule Warriors and Final Fantasy Explorers item names; Mario Kart 7 checksum; Breath of the Wild value hashes, item ids, English names (datamined by MrCheeze) and stack limits; Tears of the Kingdom value hashes, item ids, English names (compiled by Echocolat, Exincracci, HylianLZ, Karlos007 and tingod) and stack limits)](https://github.com/marcrobledo/savegame-editors) | Marc Robledo | MIT |
 | [game-tools-collection (PlayStation save layouts, ids and names: Castlevania: Symphony of the Night, Final Fantasy VIII, Final Fantasy Tactics, Chrono Cross, Resident Evil, Crash Bandicoot, Crash Team Racing, Gran Turismo (including garage car and colour names), Kingdom Hearts, Kingdom Hearts II, .hack / Infection, Mutation, Outbreak and Quarantine, Devil May Cry, Dragon Quest VIII, Grandia II, The Bouncer, Dead or Alive 2, Dragon Ball Z: Budokai Tenkaichi 2, Shin Megami Tensei: Lucifer's Call, Grandia, Kagero: Deception II, Rayman, Silent Hill, Tekken, Tekken 2, Tekken 3, Tony Hawk's Skateboarding)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
 | [octopath-save-editor (Octopath Traveler save paths and property names)](https://github.com/AppleBoiy/octopath-save-editor) | AppleBoiy | facts only (file layouts, ids and names), credited |
 | [Darkest Dungeon 2 save editor (save files and value names)](https://github.com/Hyena68/Darkest-Dungeon-SAVE-EDITOR) | Hyena68 | facts only (file layouts, ids and names), credited |
@@ -584,7 +591,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [umoria (meaning of the values in a Moria save)](https://github.com/dungeons-of-moria/umoria) | Robert A. Koeneke, James E. Wilson and contributors | GPL-3.0-or-later |
 | [ModdingWiki (save layouts of Bio Menace and Kiloblaster, read for facts)](https://moddingwiki.shikadi.net) | ModdingWiki contributors | facts only |
 | [ScummVM Blade Runner engine (Blade Runner save layout)](https://github.com/scummvm/scummvm) | ScummVM team | GPL-3.0 |
-| [ScummVM Wintermute, SAGA, Sky and SCI engines (order of the saved values, script variables and objects of Barrow Hill: The Dark Path, I Have No Mouth, and I Must Scream, Inherit the Earth, Beneath a Steel Sky and Gabriel Knight 1 and 2)](https://github.com/scummvm/scummvm) | ScummVM team | GPL-3.0 |
+| [ScummVM Wintermute, SAGA, Sky and SCI engines (order of the saved values, script variables and objects of Barrow Hill: The Dark Path, Art of Murder: FBI Confidential and the Carol Reed games, I Have No Mouth, and I Must Scream, Inherit the Earth, Beneath a Steel Sky and Gabriel Knight 1 and 2)](https://github.com/scummvm/scummvm) | ScummVM team | GPL-3.0 |
 | [ScummVM adventure engines (save layouts and item names of King's Quest, The Legend of Kyrandia, Myst, Myst III, Buried in Time, Lure of the Temptress, Nancy Drew, Lost Eden and Phantasmagoria: A Puzzle of Flesh)](https://github.com/scummvm/scummvm) | ScummVM team | GPL-3.0 |
 | [sci-scripts (Phantasmagoria save layout and order of the items, read for facts)](https://github.com/sluicebox/sci-scripts) | sluicebox | no licence, facts only |
 | [Medieval-Dynasty-Save-Editor (Medieval Dynasty item names and save layout)](https://github.com/sopleb/Medieval-Dynasty-Save-Editor) | sopleb | MIT |
@@ -648,6 +655,12 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [pal-save-editor (Sword and Fairy save layout and item names)](https://github.com/chehsunliu/pal-save-editor) | CH Liu | MIT |
 | [TS++ (where a side of Tiberian Sun keeps its credits)](https://github.com/Vinifera-Developers/TSpp) | Vinifera contributors | GPL-3.0-or-later |
 | [Serpent's Eyes (Serpent's Gaze save layout and names)](https://github.com/nooikko/serpents-eyes) | Quinn Penney | MIT |
+| [Rayman Control Panel (Rayman 2 Forever and Rayman Legends save layouts, read for facts)](https://github.com/RayCarrot/RayCarrot.RCP.Metro) | RayCarrot | MIT |
+| [BinarySerializer.UbiArt (Rayman Legends save record order)](https://github.com/BinarySerializer/BinarySerializer.UbiArt) | BinarySerializer contributors | MIT |
+| [PQSE (Pokémon Quest save keys and field order)](https://github.com/realTobby/PQSE) | realTobby | GPL-3.0 |
+| [Ratchet-Clank-Save-Editor (Ratchet & Clank PS Vita and PS3 save offsets, weapons and gold bolts)](https://github.com/primetime43/Ratchet-Clank-Save-Editor) | primetime43 | MIT |
+| [NiNoKuni (Ni no Kuni Switch save character records)](https://github.com/turtle-insect/NiNoKuni) | turtle-insect | GPL-3.0 |
+| [Almar's Guides Codebreaker pages (Ready 2 Rumble Boxing: boxer order, stat order and the 1,000 stat limit; facts only)](https://almarsguides.com/retro/walkthroughs/Dreamcast/Games/Ready2RumbleBoxing/Codebreaker/) | Almar's Guides | facts only, credited |
 
 Copyright notices of the projects above whose code or tables were used:
 
@@ -854,6 +867,11 @@ Copyright notices of the projects above whose code or tables were used:
 - spm-headers (Super Paper Mario save layout): Copyright (c) 2022 Seeky. Licensed under MIT.
 - spm-decomp (Super Paper Mario names and limits): by SeekyCt and contributors. Licensed under CC0.
 - SMSurvivalCustom (Scrap Mechanic item ids and names): Copyright (c) 2026 Namelessys. Licensed under MIT.
+- Rayman Control Panel (Rayman 2 Forever and Rayman Legends save layouts): Copyright (c) 2019 RayCarrot. Licensed under MIT.
+- BinarySerializer.UbiArt (Rayman Legends save record order): Copyright (c) 2021 BinarySerializer. Licensed under MIT.
+- PQSE (Pokémon Quest save keys and field order): Copyright (c) realTobby. Licensed under GPL-3.0.
+- Ratchet-Clank-Save-Editor (Ratchet & Clank save offsets): Copyright (c) 2023 Mike (primetime43). Licensed under MIT.
+- NiNoKuni (Ni no Kuni Switch save character records): Copyright (c) turtle-insect. Licensed under GPL-3.0.
 
 The MIT, Apache-2.0 and zlib licence texts are included below with the crates that use them.
 

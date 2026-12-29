@@ -62,7 +62,7 @@ path = "/Magazines"
 cols = [["Read", "/Read"]]
 names = [["#", "Magazine {0}"]]
 
-[[lists]]
+[[tables]]
 title = "Story"
 path = "/Story"
-shape = "map"
+cols = [["Happened", ""]]

@@ -593,6 +593,7 @@ fn kind_name(root_type: &str, view: &Value) -> &'static str {
     let head = root_type.split(',').map(str::trim).collect::<Vec<_>>();
     match (head.first().copied(), head.get(1).copied()) {
         (Some("GameInstance"), Some("BigAmbitions")) => "Big Ambitions save",
+        (Some("SaveSystem.GameState"), Some("Mouse")) if view.pointer("/Player/inventory/ownedCash").is_some() => "Mouse: P.I. For Hire save",
         (Some("SaveGame"), Some("Assembly-CSharp")) if view.get("_currency").is_some() => "Spiritfarer save",
         (Some("MetaSaveData"), Some("Assembly-CSharp")) if view.get("NumResources").is_some() => "BALL x PIT save",
         (Some("DataCentral"), Some("Assembly-CSharp")) if view.pointer("/Player/UnspentSkillPoints").is_some() => super::disciples_liberation::KIND,

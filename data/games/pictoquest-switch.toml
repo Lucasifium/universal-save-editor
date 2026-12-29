@@ -1,0 +1,23 @@
+name = "PictoQuest (Switch)"
+tab = "Puzzles"
+accent = [200, 90, 60]
+kind = "PictoQuest save"
+markers = ["/Player/Gold"]
+subtitle = "saveData from the game's save folder. Which puzzles are solved, with your gold, extra hearts and mistakes shown. Close the emulator first."
+tiles = [
+    ["Gold", "/Player/Gold"],
+    ["Extra hearts", "/Player/Extra hearts"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Gold", "/Player/Gold"],
+    ["Extra hearts", "/Player/Extra hearts"],
+    ["Mistakes", "/Player/Mistakes"],
+]
+
+[[tables]]
+title = "Puzzles"
+path = "/Puzzles"
+cols = [["Solved", "/Solved"]]

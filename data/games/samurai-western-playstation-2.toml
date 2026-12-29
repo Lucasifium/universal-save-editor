@@ -1,0 +1,18 @@
+name = "Samurai Western (PlayStation 2)"
+tab = "Collection"
+accent = [170, 110, 50]
+kind = "Samurai Western save"
+markers = ["/Weapons/Murasame"]
+subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change weapons and accessories."
+
+[[tables]]
+title = "Weapons"
+path = "/Weapons"
+name = []
+cols = [["Owned", ""]]
+
+[[tables]]
+title = "Accessories"
+path = "/Accessories"
+name = []
+cols = [["Owned", ""]]

@@ -1,0 +1,63 @@
+name = "Gateway to the Savage Frontier and Treasures of the Savage Frontier (Amiga)"
+tab = "Character"
+accent = [60, 130, 90]
+kind = "Savage Frontier character"
+markers = []
+subtitle = "One character to a file. Copy it off the game's save disk or drawer, and put it back afterwards. You can change the experience, Hit Points, abilities and money."
+
+[[sections]]
+title = "Character"
+rows = [
+    ["Name", "/Character/Name"],
+    ["Race", "/Character/Race"],
+    ["Class", "/Character/Class"],
+    ["Age", "/Character/Age"],
+    ["Experience", "/Character/Experience"],
+    ["HP", "/Character/HP"],
+    ["Max HP", "/Character/Max HP"],
+]
+
+[[sections]]
+title = "Levels"
+rows = [
+    ["Paladin", "/Levels/Paladin"],
+    ["Fighter", "/Levels/Fighter"],
+    ["Magic-User", "/Levels/Magic-User"],
+    ["Cleric", "/Levels/Cleric"],
+]
+
+[[sections]]
+title = "Abilities"
+rows = [
+    ["Strength", "/Abilities/Strength"],
+    ["Intelligence", "/Abilities/Intelligence"],
+    ["Wisdom", "/Abilities/Wisdom"],
+    ["Dexterity", "/Abilities/Dexterity"],
+    ["Constitution", "/Abilities/Constitution"],
+    ["Charisma", "/Abilities/Charisma"],
+    ["Strength %", "/Abilities/Strength %"],
+]
+
+[[sections]]
+title = "Abilities now"
+rows = [
+    ["Strength", "/Abilities now/Strength"],
+    ["Intelligence", "/Abilities now/Intelligence"],
+    ["Wisdom", "/Abilities now/Wisdom"],
+    ["Dexterity", "/Abilities now/Dexterity"],
+    ["Constitution", "/Abilities now/Constitution"],
+    ["Charisma", "/Abilities now/Charisma"],
+    ["Strength %", "/Abilities now/Strength %"],
+]
+
+[[sections]]
+title = "Money"
+rows = [
+    ["Copper", "/Money/Copper"],
+    ["Silver", "/Money/Silver"],
+    ["Electrum", "/Money/Electrum"],
+    ["Gold", "/Money/Gold"],
+    ["Platinum", "/Money/Platinum"],
+    ["Gems", "/Money/Gems"],
+    ["Jewelry", "/Money/Jewelry"],
+]

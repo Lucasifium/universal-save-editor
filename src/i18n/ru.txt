@@ -47377,8 +47377,8 @@ Saves from patch 2.0 and older keep the level, street cred and attributes in a w
 Game screen: money and driver name of a career profile file (the PC game); the file's three checksums are made again on save, and the career stage is shown
 = Экран игры: деньги и имя гонщика из файла профиля карьеры (игра для ПК); три контрольные суммы файла пересчитываются при сохранении, этап карьеры показывается
 
-A career profile of the PC game (54,966 bytes, no extension); the file's three checksums are made again on save. The career stage is shown only (0 is the intro, 1 to 5 the career, 6 after it).
-= Профиль карьеры из игры для ПК (54 966 байт, без расширения); три контрольные суммы файла пересчитываются при сохранении. Этап карьеры только показывается (0 — вступление, от 1 до 5 — карьера, 6 — после неё).
+A career profile of the PC game (54,966 bytes, no extension) or a GameCube save (.gci); the file's three checksums are made again on save. The career stage is shown only (0 is the intro, 1 to 5 the career, 6 after it).
+= Профиль карьеры из игры для ПК (54 966 байт, без расширения) или сохранение GameCube (.gci); три контрольные суммы файла пересчитываются при сохранении. Этап карьеры только показывается (0 — вступление, от 1 до 5 — карьера, 6 — после неё).
 
 Driver name
 = Имя гонщика
@@ -58351,9 +58351,6 @@ A saveg file from the savegame folder. Shields, energy, weapons and ammo. Close 
 = Файл saveg из папки savegame. Щиты, энергия, оружие и боеприпасы. Сначала закройте игру.
 
 # Duke Nukem 3D
-
-A GAME file of the Atomic Edition. Health, armor, ammo, weapons and items. Close the game first.
-= Файл GAME из Atomic Edition. Здоровье, броня, боеприпасы, оружие и предметы. Сначала закройте игру.
 
 # Redneck Rampage
 
@@ -78772,6 +78769,233 @@ Gold rings
 13
 = 13
 
+A .vms or .dci file from a Dreamcast memory card. Seteks, magic rings and character attributes of every save on it.
+= Файл .vms или .dci с карты памяти Dreamcast. Сетеки, магические кольца и характеристики персонажа каждого сохранения на ней.
+
+A .vms or .dci file of a championship save from a Dreamcast memory card. Strength, stamina, dexterity and experience of every boxer (1,000 at most), with the prize money shown.
+= Файл .vms или .dci сохранения чемпионата с карты памяти Dreamcast. Сила, выносливость, ловкость и опыт каждого боксёра (не больше 1000); призовые деньги показаны.
+
+A decrypted SAVEDATA from Checkpoint or JKSM. Each puzzle's state with its points, errors and time, and the difficulty, background and music of every save slot.
+= Расшифрованный SAVEDATA из Checkpoint или JKSM. Состояние каждой головоломки с очками, ошибками и временем, а также сложность, фон и музыка каждого слота.
+
+A decrypted savedata.bin from Checkpoint or JKSM. Coins, jewels, hearts, items and enhancements.
+= Расшифрованный savedata.bin из Checkpoint или JKSM. Монеты, самоцветы, сердца, предметы и улучшения.
+
+Awesomeness level
+= Уровень крутости
+
+Background
+= Фон
+
+Boxers
+= Боксёры
+
+Bronze cups
+= Бронзовые кубки
+
+CampaignSave0 (or a DLC campaign save) from the game's save folder. Whether each level is done and its stars, with the best score shown. Close the emulator first.
+= CampaignSave0 (или сохранение кампании из DLC) из папки сохранений игры. Пройден ли каждый уровень и его звёзды; лучший счёт показан. Сначала закройте эмулятор.
+
+CampaignSave0 (title id 01009B900401E000)
+= CampaignSave0 (ID игры 01009B900401E000)
+
+Championship
+= Чемпионат
+
+Diamond cups
+= Алмазные кубки
+
+EV Attack
+= EV Атака
+
+EV Defense
+= EV Защита
+
+EV HP
+= EV ОЗ
+
+EV Special
+= EV Спец.
+
+EV Speed
+= EV Скорость
+
+Errors
+= Ошибки
+
+Escalation Battle level
+= Уровень эскалационной битвы
+
+Game screen: Beli and the quantity of every coin you own
+= Экран игры: белли и количество каждой имеющейся монеты
+
+Game screen: bolts, weapons with their ammo, gadgets and gold bolts of Ratchet & Clank. Going Commando and Up Your Arsenal saves open on their own screens
+= Экран игры: болты, оружие с боеприпасами, гаджеты и золотые болты Ratchet & Clank. Сохранения Going Commando и Up Your Arsenal открываются на своих экранах
+
+Game screen: coins, jewels, hearts, items and enhancements
+= Экран игры: монеты, самоцветы, сердца, предметы и улучшения
+
+Game screen: each Pokémon's level, with PM Tickets, battery charges and ingredients shown. Decrypted and encrypted again on save
+= Экран игры: уровень каждого покемона; билеты PM, заряды батареи и ингредиенты показаны. Расшифровывается и снова шифруется при сохранении
+
+Game screen: each character's level, HP, MP and six stats, with the play time and place shown
+= Экран игры: уровень, ОЗ, ОМ и шесть характеристик каждого персонажа; время игры и место показаны
+
+Game screen: lives and the level reached in each save slot, with lums and cages shown
+= Экран игры: жизни и достигнутый уровень в каждом слоте; лумы и клетки показаны
+
+Game screen: seteks, magic rings and character attributes of every save on the card
+= Экран игры: сетеки, магические кольца и характеристики персонажа каждого сохранения на карте
+
+Game screen: strength, stamina, dexterity and experience of every boxer, with the prize money shown
+= Экран игры: сила, выносливость, ловкость и опыт каждого боксёра; призовые деньги показаны
+
+Game screen: the Pokémon in the game's boxes, with level, moves, EVs, IVs and friendship
+= Экран игры: покемоны в боксах игры: уровень, приёмы, EV, IV и дружба
+
+Game screen: the state, points, errors and time of every puzzle, and each slot's difficulty, background and music
+= Экран игры: состояние, очки, ошибки и время каждой головоломки, а также сложность, фон и музыка каждого слота
+
+Game screen: whether each level is done and its stars, with the best score shown
+= Экран игры: пройден ли каждый уровень и его звёзды; лучший счёт показан
+
+Game screen: which levels are done and which Teensies are freed, with lums and cups shown
+= Экран игры: какие уровни пройдены и какие Teensy освобождены; лумы и кубки показаны
+
+Game screen: which puzzles are solved, with gold, extra hearts and mistakes shown
+= Экран игры: какие головоломки решены; золото, дополнительные сердца и промахи показаны
+
+Gold Bolts
+= Золотые болты
+
+IV Attack
+= IV Атака
+
+IV Defense
+= IV Защита
+
+IV Special
+= IV Спец.
+
+IV Speed
+= IV Скорость
+
+Jewels
+= Самоцветы
+
+Lums
+= Лумы
+
+Mistakes
+= Промахи
+
+Nanotech
+= Нанотехнологии
+
+PM Tickets
+= Билеты PM
+
+RC1_SAVEDATA_1.bin and the like, taken off the console with VitaShell or from Vita3K. Bolts, weapons with their ammo, gadgets and gold bolts. Going Commando and Up Your Arsenal saves of the collection open on their own screens.
+= RC1_SAVEDATA_1.bin и подобные, снятые с консоли через VitaShell или из Vita3K. Болты, оружие с боеприпасами, гаджеты и золотые болты. Сохранения Going Commando и Up Your Arsenal из сборника открываются на своих экранах.
+
+RC1_SAVEDATA_1.bin and up
+= RC1_SAVEDATA_1.bin и далее
+
+RaymanSave_0.bin, taken off the console with VitaShell or from Vita3K. Which levels are done and which Teensies are freed in each, with the lums and cups shown. Close the emulator first.
+= RaymanSave_0.bin, снятый с консоли через VitaShell или из Vita3K. Какие уровни пройдены и какие Teensy освобождены в каждом; лумы и кубки показаны. Сначала закройте эмулятор.
+
+Room for Pokémon
+= Место для покемонов
+
+Room for Power Stones
+= Место для камней силы
+
+Slot 1: puzzles
+= Слот 1: головоломки
+
+Slot 1: skill puzzles
+= Слот 1: головоломки на навык
+
+Slot 2: puzzles
+= Слот 2: головоломки
+
+Slot 2: skill puzzles
+= Слот 2: головоломки на навык
+
+Slot 3: puzzles
+= Слот 3: головоломки
+
+Slot 3: skill puzzles
+= Слот 3: головоломки на навык
+
+SlotData0 (title id 010089C00DA6A000)
+= SlotData0 (ID игры 010089C00DA6A000)
+
+SlotData0 from the game's save folder. Beli and every coin you already own. Close the emulator first.
+= SlotData0 из папки сохранений игры. Белли и каждая уже имеющаяся монета. Сначала закройте эмулятор.
+
+Teensies freed
+= Освобождённые Teensy
+
+Teensy 1
+= Teensy 1
+
+Teensy 10
+= Teensy 10
+
+Teensy 2
+= Teensy 2
+
+Teensy 3
+= Teensy 3
+
+Teensy 4
+= Teensy 4
+
+Teensy 5
+= Teensy 5
+
+Teensy 6
+= Teensy 6
+
+Teensy 7
+= Teensy 7
+
+Teensy 8
+= Teensy 8
+
+Teensy 9
+= Teensy 9
+
+The .fla or .srm file of the game from the emulator's save folder. The Pokémon kept in the game's boxes: level, moves, EVs, IVs and friendship. Close the emulator first.
+= Файл .fla или .srm игры из папки сохранений эмулятора. Покемоны в боксах игры: уровень, приёмы, EV, IV и дружба. Сначала закройте эмулятор.
+
+The .sav or .srm file of the game from the emulator's save folder. Lives and the level reached in each save slot, with the lums and cages found. Close the emulator first.
+= Файл .sav или .srm игры из папки сохранений эмулятора. Жизни и достигнутый уровень в каждом слоте, найденные лумы и клетки. Сначала закройте эмулятор.
+
+The user file from the game's save folder. Each Pokémon's level (100 at most), with PM Tickets, battery charges and ingredients shown. Decrypted and encrypted again on save. Close the emulator first.
+= Файл user из папки сохранений игры. Уровень каждого покемона (не больше 100); билеты PM, заряды батареи и ингредиенты показаны. Расшифровывается и снова шифруется при сохранении. Сначала закройте эмулятор.
+
+ninokuni.sav or ninokuni01.sav from the game's save folder. Each character's level, HP, MP and six stats. Close the emulator first.
+= ninokuni.sav или ninokuni01.sav из папки сохранений игры. Уровень, ОЗ, ОМ и шесть характеристик каждого персонажа. Сначала закройте эмулятор.
+
+ninokuni.sav, ninokuni01.sav, … (title id 0100E5600D446000)
+= ninokuni.sav, ninokuni01.sav, … (ID игры 0100E5600D446000)
+
+saveData (title id 010043B00E1CE000)
+= saveData (ID игры 010043B00E1CE000)
+
+saveData from the game's save folder. Which puzzles are solved, with your gold, extra hearts and mistakes shown. Close the emulator first.
+= saveData из папки сохранений игры. Какие головоломки решены; ваше золото, дополнительные сердца и промахи показаны. Сначала закройте эмулятор.
+
+slot-000.sav (title id 01005FF002E2A000)
+= slot-000.sav (ID игры 01005FF002E2A000)
+
+slot-000.sav from the game's save folder. Which levels are done and which Teensies are freed in each, with the lums and cups shown. Close the emulator first.
+= slot-000.sav из папки сохранений игры. Какие уровни пройдены и какие Teensy освобождены в каждом; лумы и кубки показаны. Сначала закройте эмулятор.
+
+user (title id 01005D100807A000)
+= user (ID игры 01005D100807A000)
 Game screen: credits and sorties
 = Экран игры: кредиты и вылеты
 
@@ -80722,6 +80946,140 @@ systemData (title id 01007AD00013E000)
 wiiking2.sav (title id 01002DA013484000)
 = wiiking2.sav (title id 01002DA013484000)
 
+Game screen: food, wood, stone and gold of every player, in Age of Empires and The Rise of Rome
+= Экран игры: пища, дерево, камень и золото каждого игрока в Age of Empires и The Rise of Rome
+
+<save name>.gam, .gmx from <install folder>\savegame. Food, wood, stone and gold of every player, in Age of Empires and The Rise of Rome. Close the game first.
+= <save name>.gam, .gmx из <папка игры>\savegame. Пища, дерево, камень и золото каждого игрока в Age of Empires и The Rise of Rome. Сначала закройте игру.
+
+Game screen: food, wood, gold and favor of every player, in Age of Mythology and The Titans
+= Экран игры: пища, дерево, золото и благосклонность каждого игрока в Age of Mythology и The Titans
+
+<save name>.sav, .svx from <install folder>\savegame. Food, wood, gold and favor of every player, in Age of Mythology and The Titans. Favor stops at the player's own limit. Close the game first.
+= <save name>.sav, .svx из <папка игры>\savegame. Пища, дерево, золото и благосклонность каждого игрока в Age of Mythology и The Titans. Благосклонность ограничена пределом самого игрока. Сначала закройте игру.
+
+Tips
+= Чаевые
+
+Game screen: tips, tickets, points, rank and day
+= Экран игры: чаевые, билеты, очки, ранг и день
+
+<name>_rank<N>.papa, the save file the game exports. Tips, tickets, rank and day in Papa's Bakeria, Cupcakeria, Donuteria, Hot Doggeria, Pancakeria, Taco Mia! and Wingeria.
+= <name>_rank<N>.papa — файл сохранения, который экспортирует игра. Чаевые, билеты, ранг и день в Papa's Bakeria, Cupcakeria, Donuteria, Hot Doggeria, Pancakeria, Taco Mia! и Wingeria.
+
+Game screen: money, score, rank and day
+= Экран игры: деньги, счёт, ранг и день
+
+Jacksmith Save Data <N>.papa, the save file the game exports. Money, score, rank and day.
+= Jacksmith Save Data <N>.papa — файл сохранения, который экспортирует игра. Деньги, счёт, ранг и день.
+
+Game screen: the dollars of each slot
+= Экран игры: доллары каждого слота
+
+slot-<N>\slot.json from %USERPROFILE%\AppData\LocalLow\DragDropGames\MoonSweepers\MoonSessions. The slot's dollars. Close the game first.
+= slot-<N>\slot.json из %USERPROFILE%\AppData\LocalLow\DragDropGames\MoonSweepers\MoonSessions. Доллары слота. Сначала закройте игру.
+A Game Boy save from an emulator or a cartridge. You can change the money and each character's HP and stats.
+= Сохранение Game Boy из эмулятора или с картриджа. Можно изменить: деньги, HP и характеристики каждого персонажа.
+
+A Game Boy save from an emulator or a cartridge. You can change the money and each character's level, HP and MP.
+= Сохранение Game Boy из эмулятора или с картриджа. Можно изменить: деньги, уровень, HP и MP каждого персонажа.
+
+An NES save from an emulator or a cartridge. You can change the money and each character's level, experience and HP.
+= Сохранение NES из эмулятора или с картриджа. Можно изменить: деньги, уровень, опыт и HP каждого персонажа.
+
+A saved game (.pir) from the game's save disk. You can change the gold.
+= Сохранение (.pir) с дискеты сохранений игры. Можно изменить золото.
+
+A saved game (CIVIL0.SVE) from the game's save disk. You can change your gold, government and advances, your rivals' gold, and the size, food, shields and buildings of your cities.
+= Сохранение (CIVIL0.SVE) с дискеты сохранений игры. Можно изменить своё золото, форму правления и открытия, золото соперников, а также размер, пищу, щиты и постройки своих городов.
+
+A saved game (save01.mm3) from the game's save disk. You can change the party's gold, gems and food, and each character's level, experience, points and attributes.
+= Сохранение (save01.mm3) с дискеты сохранений игры. Можно изменить золото, самоцветы и еду отряда, а также уровень, опыт, очки и характеристики каждого персонажа.
+
+One character to a file. Copy it off the game's save disk or drawer, and put it back afterwards. You can change the experience, Hit Points, abilities and money.
+= Один персонаж в файле. Скопируйте его с дискеты или из папки сохранений игры, а потом верните на место. Можно изменить опыт, очки здоровья, характеристики и деньги.
+
+The game's save disk or drawer: an Amiga emulator keeps a save disk as an .adf image, and a game installed on a hard disk keeps its saves in its own drawer
+= Дискета или папка сохранений игры: эмулятор Amiga хранит дискету сохранений как образ .adf, а игра, установленная на жёсткий диск, хранит сохранения в своей папке
+
+Game screen: experience, Hit Points, abilities and money of a character
+= Экран игры: опыт, очки здоровья, характеристики и деньги персонажа
+
+Game screen: GP, and each character's HP and stats
+= Экран игры: GP, HP и характеристики каждого персонажа
+
+Game screen: GP, and each character's level, HP, MP and stats
+= Экран игры: GP, уровень, HP, MP и характеристики каждого персонажа
+
+Game screen: gold, and each character's level, experience, HP and MP
+= Экран игры: золото, уровень, опыт, HP и MP каждого персонажа
+
+Game screen: gold, gems and food, and each character's level, experience, points and attributes
+= Экран игры: золото, самоцветы и еда, а также уровень, опыт, очки и характеристики каждого персонажа
+
+Game screen: gold, government, advances, the rivals' gold, and the size, food, shields and buildings of your cities
+= Экран игры: золото, форма правления, открытия, золото соперников, а также размер, пища, щиты и постройки ваших городов
+
+Game screen: money, and each party member's level, HP and MP
+= Экран игры: деньги, уровень, HP и MP каждого члена отряда
+
+Game screen: money, the bank, and each character's level, experience, HP, PP and stats
+= Экран игры: деньги, банк, уровень, опыт, HP, PP и характеристики каждого персонажа
+
+Abilities now
+= Характеристики сейчас
+
+Advances
+= Открытия
+
+Cleric
+= Жрец
+
+Fight
+= Бой
+
+Government
+= Форма правления
+
+Magic-User
+= Маг
+
+Mfg. Plant
+= Завод
+
+Palace
+= Дворец
+
+Paladin
+= Паладин
+
+Research so far
+= Накоплено исследований
+
+Strength %
+= Сила %
+
+A GameCube save (.gci). You can change the terabytes that pay for upgrades. The game keeps them in two counts.
+= Сохранение GameCube (.gci). Можно изменить терабайты, которыми оплачиваются улучшения. Игра хранит их в двух счётчиках.
+
+An SNES save from an emulator or a cartridge. You can change the gold and how many of each item you carry.
+= Сохранение SNES из эмулятора или с картриджа. Можно изменить золото и количество каждого предмета, который вы несёте.
+
+An SNES save from an emulator or a cartridge. You can change the money and each character's experience, HP, AP and stats.
+= Сохранение SNES из эмулятора или с картриджа. Можно изменить деньги, а также опыт, HP, AP и характеристики каждого персонажа.
+
+Game screen: money, and each character's experience, HP, AP and stats
+= Экран игры: деньги, а также опыт, HP, AP и характеристики каждого персонажа
+
+Game screen: terabytes
+= Экран игры: терабайты
+
+Terabytes, first count
+= Терабайты, первый счётчик
+
+Terabytes, second count
+= Терабайты, второй счётчик
+
 Tasks
 = Задания
 
@@ -81034,9 +81392,6 @@ Thrust
 Club
 = Дубина
 
-Fight
-= Бой
-
 Shoot
 = Стрельба
 
@@ -81051,6 +81406,12 @@ Anti-magic
 
 Anti-fire
 = Защита от огня
+
+Game screen: each character's HP and BP
+= Экран игры: HP и BP каждого персонажа
+
+An NES save from an emulator or a cartridge. You can change each character's HP and BP.
+= Сохранение NES из эмулятора или с картриджа. Можно изменить: HP и BP каждого персонажа.
 
 Game screen: gold and every character's level, HP and AP
 = Экран игры: золото и уровень, HP и AP каждого персонажа
@@ -81171,6 +81532,18 @@ Jewels
 
 Raises every alchemy ingredient to 99, the most the game lets you carry.
 = Доводит каждый алхимический ингредиент до 99, больше игра носить не даёт.
+
+Game screen: gold, HP and MP
+= Экран игры: золото, HP и MP
+
+A Game Boy save from an emulator or a cartridge. You can change the gold, HP and MP.
+= Сохранение Game Boy из эмулятора или с картриджа. Можно изменить: золото, HP и MP.
+
+Game screen: gold, items, and each character's HP, MP and stats
+= Экран игры: золото, предметы, а также HP, MP и характеристики каждого персонажа
+
+A Game Boy save of the Japanese version (Selection II) from an emulator or a cartridge. You can change the gold, the items, and each character's HP, MP and stats.
+= Сохранение Game Boy японской версии (Selection II) из эмулятора или с картриджа. Можно изменить: золото, предметы, а также HP, MP и характеристики каждого персонажа.
 
 Save 1: materials
 = Сохранение 1: материалы
@@ -81411,9 +81784,6 @@ Outing Tickets
 
 Miis
 = Mii
-
-Cleric
-= Жрец
 
 Pop Star
 = Поп-звезда
@@ -81748,9 +82118,6 @@ Talents bought
 Darkness guns
 = Оружие Тьмы
 
-Game screen: essence to spend. Talents and ammo are shown
-= Экран игры: доступная эссенция. Таланты и патроны показаны
-
 # src/fmt/pc/blood_knights.rs
 
 autosave0.sav and its neighbours from Documents\\BloodKnights\\save. Your gold. Close the game first.
@@ -81850,6 +82217,231 @@ High scores 10
 
 Game screen: the scores in all ten high score tables
 = Экран игры: очки во всех десяти таблицах рекордов
+
+Matchsticks
+= Спички
+
+Gold hearts
+= Золотые сердца
+
+Bubbles popped
+= Лопнутые пузыри
+
+Firecrackers collected
+= Собранные петарды
+
+Comic {0}
+= Комикс {0}
+
+Movie {0}
+= Ролик {0}
+
+Photo {0}
+= Фото {0}
+
+A saved game from the game's save folder. Money, items, and the experience, health and stats of your heroes. Close the game first.
+= Сохранение из папки сохранений игры. Деньги, предметы, а также опыт, здоровье и характеристики героев. Сначала закройте игру.
+
+Prince
+= Принц
+
+Champion {0}
+= Чемпион {0}
+
+Troop {0}
+= Отряд {0}
+
+Horse {0}
+= Лошадь {0}
+
+Officer {0}
+= Офицер {0}
+
+Game screen: essence to spend and relics. Talents and ammo are shown
+= Экран игры: доступная эссенция и реликвии. Таланты и патроны показаны
+
+campaign.mlk. The money of every save slot. Close the game first.
+= campaign.mlk. Деньги каждой ячейки сохранения. Сначала закройте игру.
+
+The files named with 32 letters and digits. Experience and the count of every item, listed by the game's own item numbers. Close the game first.
+= Файлы с именами из 32 букв и цифр. Опыт и количество каждого предмета по номерам, принятым в игре. Сначала закройте игру.
+
+save0.rsf to save9.rsf and the checkpoint files. Health, armor, cash, weapon upgrades and ammo. Weapons are listed by the game's own numbers. Restarting a level goes back to what you had when it began. Close the game first.
+= От save0.rsf до save9.rsf и файлы контрольных точек. Здоровье, броня, деньги, улучшения оружия и боеприпасы. Оружие указано под номерами из игры. Перезапуск уровня возвращает то, что было в его начале. Сначала закройте игру.
+
+FMF2_Save.sav in the folder of a save slot. Ammo, the flashlight, and the abilities and perks of the Dark Tome that are unlocked. Close the game first.
+= FMF2_Save.sav в папке ячейки сохранения. Боеприпасы, фонарик и открытые способности и перки Dark Tome. Сначала закройте игру.
+
+gamedata.save in the folder of a saved game (Doom 3, Resurrection of Evil or The Lost Mission). Armor, ammo and weapons. Close the game first.
+= gamedata.save в папке сохранённой игры (Doom 3, Resurrection of Evil или The Lost Mission). Броня, боеприпасы и оружие. Сначала закройте игру.
+
+A .sav file of the 1999 game, its Gold Edition or Classic 2000. Health, armor, weapons with their ammo, and the saves you have left in the level. Close the game first.
+= Файл .sav игры 1999 года, её Gold Edition или Classic 2000. Здоровье, броня, оружие с боеприпасами и оставшиеся на уровне сохранения. Сначала закройте игру.
+
+Prize tokens
+= Призовые жетоны
+
+Upgrade schematics
+= Схемы улучшений
+
+In reserve
+= В запасе
+
+Dark Tome tokens
+= Жетоны Dark Tome
+
+Weapon tokens
+= Оружейные жетоны
+
+Dark Tome abilities
+= Способности Dark Tome
+
+Dark Tome perks
+= Перки Dark Tome
+
+Field charge
+= Заряд поля
+
+Predator
+= Хищник
+
+Alien
+= Чужой
+
+Smartgun
+= Смартган
+
+Energy pistol
+= Энергетический пистолет
+
+Speargun
+= Гарпунное ружьё
+
+Shoulder cannon
+= Наплечная пушка
+
+Disc
+= Диск
+
+Medicomp
+= Медикомп
+
+Double-barreled shotgun
+= Двустволка
+
+Chaingun
+= Пулемёт
+
+Exotic ammo
+= Экзотические боеприпасы
+
+Game screen: health, armor, weapons with their ammo, and the saves left in the level
+= Экран игры: здоровье, броня, оружие с боеприпасами и оставшиеся на уровне сохранения
+
+Game screen: the money of every save slot
+= Экран игры: деньги каждой ячейки сохранения
+
+Game screen: ammo, the flashlight, and the abilities and perks of the Dark Tome
+= Экран игры: боеприпасы, фонарик, способности и перки Dark Tome
+
+Game screen: experience and the count of every item
+= Экран игры: опыт и количество каждого предмета
+
+Game screen: health, armor, cash, weapon upgrades and ammo
+= Экран игры: здоровье, броня, деньги, улучшения оружия и боеприпасы
+
+the game's own save folder
+= папка сохранений игры
+
+files named with 32 letters and digits
+= файлы с именами из 32 букв и цифр
+
+BFG 9000
+= BFG 9000
+
+Savegame1.save to Savegame9.save. The difficulty. Story flags, characters, rooms and objects are in the Tree under the game's own names. Close the game first.
+= От Savegame1.save до Savegame9.save. Сложность. Сюжетные флаги, персонажи, комнаты и объекты находятся в дереве под именами из игры. Сначала закройте игру.
+
+Difficulty (0 Hard, 1 Casual)
+= Сложность (0 сложная, 1 лёгкая)
+
+Game screen: the difficulty. Every story flag, character, room and object opens by name in the Tree
+= Экран игры: сложность. Все сюжетные флаги, персонажи, комнаты и объекты открываются по именам в дереве
+
+<name>.gk3 from the game folder. The score, who has each item, and the events that have given their points. Close the game first.
+= <name>.gk3 из папки игры. Счёт, у кого какой предмет и какие события уже принесли очки. Сначала закройте игру.
+
+Who has it
+= У кого
+
+Not found
+= Не найдено
+
+Game screen: score, who has each item, and the events that gave points
+= Экран игры: счёт, у кого какой предмет и события, принёсшие очки
+
+save<NNN>.dsv from the game's own save folder. Items, and the state of the story under the names the game uses. Close the game first.
+= save<NNN>.dsv из папки сохранений игры. Предметы и состояние сюжета под именами, которые использует игра. Сначала закройте игру.
+
+.300 rifle rounds
+= Винтовочные патроны .300
+
+A .dsc file from the game's Save folder. The ammo you carry. Close the game first.
+= Файл .dsc из папки Save игры. Боеприпасы, которые у вас с собой. Сначала закройте игру.
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change Macca, the party's HP, MP and stats, items, and ammo.
+= Сохранение PlayStation 2 на карте памяти или в отдельном файле. Можно изменить: макка, HP, MP и характеристики отряда, предметы, боеприпасы.
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change Raidou's HP and MAG, and the HP and MP of his demons.
+= Сохранение PlayStation 2 на карте памяти или в отдельном файле. Можно изменить: HP и MAG Райдо, HP и MP его демонов.
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change weapons and accessories.
+= Сохранение PlayStation 2 на карте памяти или в отдельном файле. Можно изменить: оружие, аксессуары.
+
+A picture (.jpg) from saveGame\\profile.<name> in the game's folder, with the save inside. Health and ammo. Close the game first.
+= Картинка (.jpg) из saveGame\\profile.<name> в папке игры, внутри которой лежит сохранение. Здоровье и боеприпасы. Сначала закройте игру.
+
+AK ammo
+= Патроны для АК
+
+Game screen: Macca, the party's HP, MP and stats, items, and ammo
+= Экран игры: макка, HP, MP и характеристики отряда, предметы, боеприпасы
+
+Game screen: Raidou's HP and MAG, and the HP and MP of his demons
+= Экран игры: HP и MAG Райдо, HP и MP его демонов
+
+Game screen: weapons and accessories
+= Экран игры: оружие, аксессуары
+
+Large health kits
+= Большие аптечки
+
+Laser cartridges
+= Лазерные картриджи
+
+Max MAG
+= Макс. MAG
+
+Medium health kits
+= Средние аптечки
+
+Raidou
+= Райдо
+
+Rat drones
+= Дроны-крысы
+
+Small health kits
+= Малые аптечки
+
+Thunder ammo
+= Патроны для Thunder
+
+save_<date>.save from TYPHOON\\USERS\\<name>\\SAVES in the game's folder. The ammo you carry. Close the game first.
+= save_<date>.save из TYPHOON\\USERS\\<name>\\SAVES в папке игры. Боеприпасы, которые у вас с собой. Сначала закройте игру.
+
+Demon {0}
+= Демон {0}
 
 This save has a checksum from the game that the editor can't work out again, so it opens for viewing only.
 = В этом сохранении есть контрольная сумма игры, которую редактор не может пересчитать, поэтому его можно только просматривать.

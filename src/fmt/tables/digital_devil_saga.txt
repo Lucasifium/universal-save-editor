@@ -1,0 +1,107 @@
+!kind|Digital Devil Saga save
+!size|33600
+!is|0|56455203
+Party>Macca|3c|u32|0..9999999
+%Party members|a60|1a4|Member 1=0|Member 2=1|Member 3=2|Member 4=3|Member 5=4
+?4|u16|9
+Level|14|u16|-
+Experience|10|u32|-
+HP|6|u16|0..999
+Max HP|8|u16|1..999
+MP|a|u16|0..999
+Max MP|c|u16|1..999
+Strength|16|u8|1..99
+Vitality|17|u8|1..99
+Magic|18|u8|1..99
+Agility|19|u8|1..99
+Luck|1a|u8|1..99
+%
+Items>Ration|12a1|u8|0..99
+Items>Brave Ration|12a2|u8|0..99
+Items>Hero Ration|12a3|u8|0..99
+Items>Graven Shard|12a4|u8|0..99
+Items>Graven Image|12a5|u8|0..99
+Items>Medical Kit|12a6|u8|0..99
+Items>Chakra Drop|12a7|u8|0..99
+Items>Chakra Elixir|12a8|u8|0..99
+Items>Chakra Pot|12a9|u8|0..99
+Items>Great Chakra|12aa|u8|0..99
+Items>Soma Drop|12ab|u8|0..99
+Items>Soma|12ac|u8|0..99
+Items>Muscle Drink|12ad|u8|0..99
+Items>Revival Bead|12ae|u8|0..99
+Items>Revival Gem|12af|u8|0..99
+Items>Revival Orb|12b0|u8|0..99
+Items>Dis-Poison|12b1|u8|0..99
+Items>Dis-Ache|12b2|u8|0..99
+Items>Dis-Mute|12b3|u8|0..99
+Items>Dis-Stun|12b4|u8|0..99
+Items>Dis-Stone|12b5|u8|0..99
+Items>Dis-Curse|12b6|u8|0..99
+Items>Panacea|12b7|u8|0..99
+Items>Odd Morsel|12b8|u8|0..99
+Items>Moldy Roll|12b9|u8|0..99
+Items>Rancid Gravy|12ba|u8|0..99
+Items>Magic Mirror|12c0|u8|0..99
+Items>Attack Mirror|12c1|u8|0..99
+Items>Dekaja Rock|12c2|u8|0..99
+Items>Molotov|12c4|u8|0..99
+Items>Fire Bomb|12c5|u8|0..99
+Items>Ice Blast|12c6|u8|0..99
+Items>Frost Bomb|12c7|u8|0..99
+Items>Thunder Rod|12c8|u8|0..99
+Items>Shock Bomb|12c9|u8|0..99
+Items>Sonic Stone|12ca|u8|0..99
+Items>Blast|12cb|u8|0..99
+Items>Land Mine|12cc|u8|0..99
+Items>Magni Bomb|12cd|u8|0..99
+Items>Holy Arrow|12ce|u8|0..99
+Items>Dark Veil|12cf|u8|0..99
+Items>Al Azif|12d0|u8|0..99
+Items>Murder Rock|12d1|u8|0..99
+Items>Wild Card|12d4|u8|0..99
+Items>Megido Fire|12d5|u8|0..99
+Items>Wild Bomb|12d6|u8|0..99
+Items>Spyglass|12d8|u8|0..99
+Items>Estoma Spray|12d9|u8|0..99
+Items>Magic Reed|12da|u8|0..99
+Items>Core Shield|12db|u8|0..99
+Items>Fire Wall|12e0|u8|0..99
+Items>Ice Wall|12e1|u8|0..99
+Items>Bolt Wall|12e2|u8|0..99
+Items>Wind Wall|12e3|u8|0..99
+Items>Earth Wall|12e4|u8|0..99
+Items>Power Noise|12f0|u8|0..99
+Items>Vital Noise|12f1|u8|0..99
+Items>Magic Noise|12f2|u8|0..99
+Items>Quick Noise|12f3|u8|0..99
+Items>Luck Noise|12f4|u8|0..99
+Items>HP Noise|12f5|u8|0..99
+Items>MP Noise|12f6|u8|0..99
+Items>Devil Cell|1301|u8|0..99
+Items>Active Cell|1302|u8|0..99
+Items>Error Cell|1303|u8|0..99
+Items>Code Cell|1304|u8|0..99
+Items>Quantum Cell|1305|u8|0..99
+Items>Organic Cell|1306|u8|0..99
+Items>Theory Cell|1307|u8|0..99
+Items>Logic Cell|1308|u8|0..99
+Items>Fusion Cell|1309|u8|0..99
+Items>Layer Cell|130a|u8|0..99
+Items>Entity Cell|130b|u8|0..99
+Items>Jack Cell|130c|u8|0..99
+Ammo>Bullet|1341|u8|0..99
+Ammo>Charge Shot|1342|u8|0..99
+Ammo>Tranq Shot|1343|u8|0..99
+Ammo>Shot Shell|1344|u8|0..99
+Ammo>Nerve Shot|1345|u8|0..99
+Ammo>Frigid Shot|1346|u8|0..99
+Ammo>Metal Jacket|1347|u8|0..99
+Ammo>Hollow Point|1348|u8|0..99
+Ammo>Charm Shot|1349|u8|0..99
+Ammo>Iron Shot|134a|u8|0..99
+Ammo>Neutron Shot|134b|u8|0..99
+Ammo>Silver Shot|134d|u8|0..99
+Ammo>Forged Shot|134e|u8|0..99
+Ammo>Dead End|134f|u8|0..99
+Ammo>Magatama|1351|u8|0..99

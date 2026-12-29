@@ -592,8 +592,8 @@ pub const NFSU2: Spec = Spec {
     tab: "Driver",
     accent: (60, 140, 230),
     kind: Some(crate::fmt::nfsu2::KIND),
-    markers: &["/Profile/Career stage"],
-    subtitle: tx("A career profile of the PC game (54,966 bytes, no extension); the file's three checksums are made again on save. The career stage is shown only (0 is the intro, 1 to 5 the career, 6 after it)."),
+    markers: &["/Profile/Money"],
+    subtitle: tx("A career profile of the PC game (54,966 bytes, no extension) or a GameCube save (.gci); the file's three checksums are made again on save. The career stage is shown only (0 is the intro, 1 to 5 the career, 6 after it)."),
     tiles: &[(tx("Money"), "/Profile/Money"), (tx("Career stage"), "/Profile/Career stage")],
     sections: &[
     Section { title: tx("Driver"), rows: &[(tx("Driver name"), "/Profile/Driver name"), (tx("Money"), "/Profile/Money"), (tx("Career stage"), "/Profile/Career stage")] },

@@ -1,0 +1,10 @@
+!kind|Terminator 3: The Redemption save
+!size|8040
+!big
+!slots|49c|6|6044
+!used|646c|49c
+!whole
+!text|0|GT6
+!crc32m|6044|7dd4|7dd4
+General>Terabytes, first count|428|u32|1..999999
+General>Terabytes, second count|42c|u32|0..999999

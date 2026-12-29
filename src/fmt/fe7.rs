@@ -9,6 +9,11 @@
 //! bits for the uses of each). Its
 //! order of fields and its numbers follow the fireemblem8u project (facts only).
 //!
+//! Fire Emblem: The Binding Blade (`AGB-FE6`, 64 KiB) has its header entries from 0x20 and records
+//! of 0xdf0 bytes from 0x3be8, with 0x28 bytes for each unit: the character's number comes first,
+//! so everything up to the experience sits a few bits further on. Its order of fields and its
+//! numbers follow the fireemblem6j project (facts only).
+//!
 //! Offsets follow the MIT-licensed save editor in RyudoSynbios/game-tools-collection (see
 //! THIRD_PARTY_NOTICES.md).
 
@@ -20,6 +25,7 @@ use std::collections::HashMap;
 use std::sync::{Arc, OnceLock};
 
 pub const KIND: &str = "Fire Emblem: The Blazing Blade save";
+pub const KIND_6: &str = "Fire Emblem: The Binding Blade save";
 pub const KIND_8: &str = "Fire Emblem: The Sacred Stones save";
 const EMPTY: &str = "Empty";
 /// The Sacred Stones' mark of a slot in use.
@@ -32,15 +38,33 @@ const USES_BITS: usize = 6;
 /// Where an item and its uses are: a byte and the bits to skip.
 type Spot = [(usize, u32); 2];
 
+/// How a unit's record is laid out where the games differ. Places are counted in bits.
+struct Unit {
+    len: usize,
+    who: (usize, u32),
+    class: usize,
+    level: usize,
+    exp: usize,
+    dead: usize,
+    /// The byte the weapon experience starts at.
+    weapons: usize,
+}
+
+static UNIT: Unit = Unit { len: 0x24, who: (0x14 * 8, 8), class: 0, level: 7, exp: 12, dead: 31, weapons: 0x15 };
+static UNIT_6: Unit = Unit { len: 0x28, who: (0, 7), class: 7, level: 14, exp: 25, dead: 19, weapons: 0x16 };
+
 struct Game {
     kind: &'static str,
     tag: &'static [u8],
     sizes: &'static [usize],
     /// The records of the three slots.
+    /// Where the header entries of the slots start, 0x10 bytes each, with the check at the end.
+    entries: usize,
     base: usize,
     len: usize,
     /// Where the units start in a record.
     units: usize,
+    unit: &'static Unit,
     unit_count: usize,
     /// The items left with Merlinus or the convoy: an item and its uses in two bytes, or all the
     /// items and then all the uses, packed.
@@ -53,14 +77,36 @@ struct Game {
     tables: fn() -> &'static Tables,
 }
 
-static GAMES: [Game; 2] = [
+static GAMES: [Game; 3] = [
+    Game {
+        kind: KIND_6,
+        tag: b"AGB-FE6",
+        sizes: &[0x8000, 0x10000],
+        entries: 0x20,
+        base: 0x3be8,
+        len: 0xdf0,
+        units: 0x20,
+        unit: &UNIT_6,
+        unit_count: 52,
+        stock: 0x840,
+        packed_stock: false,
+        stock_name: "Convoy",
+        heroes: [""; 3],
+        suspended: |d| [0x56, 0x66].iter().any(|at| d[*at] != 0xff),
+        tables: || {
+            static T: OnceLock<Tables> = OnceLock::new();
+            T.get_or_init(|| Tables::read(crate::packed_text!("fmt/data/fe6.tsv")))
+        },
+    },
     Game {
         kind: KIND,
         tag: b"AGB-FE7",
         sizes: &[0x8000],
+        entries: 0x64,
         base: 0x3f2c,
         len: 0xd8c,
         units: 0x48,
+        unit: &UNIT,
         unit_count: 52,
         stock: 0x798,
         packed_stock: false,
@@ -76,9 +122,11 @@ static GAMES: [Game; 2] = [
         kind: KIND_8,
         tag: b"AGB-FE9",
         sizes: &[0x8000, 0x10000],
+        entries: 0x64,
         base: 0x3fc4,
         len: 0xdc8,
         units: 0x4c,
+        unit: &UNIT,
         unit_count: 51,
         stock: 0x79c,
         packed_stock: true,
@@ -150,7 +198,7 @@ fn slot_sum(g: &Game, d: &[u8], n: usize) -> u32 {
 }
 
 fn used(g: &Game, d: &[u8], n: usize) -> bool {
-    let entry = 0x64 + n * 0x10;
+    let entry = g.entries + n * 0x10;
     le32(d, entry) == g.magic() && le32(d, entry + 0xc) == slot_sum(g, d, n)
 }
 
@@ -229,11 +277,11 @@ fn post(d: &mut Vec<u8>, changes: &[(Arc<str>, String)]) -> Result<(), String> {
             // There is no experience to gain at the last level.
             _ => {
                 put(d, at, shift, 5, number(v)?);
-                let exp = bits(d, at + 1, 4, 7);
+                let exp = bits(d, left_at, left_shift, 7);
                 if number(v)? == LAST_LEVEL {
-                    put(d, at + 1, 4, 7, NO_MORE);
+                    put(d, left_at, left_shift, 7, NO_MORE);
                 } else if exp == NO_MORE {
-                    put(d, at + 1, 4, 7, 0);
+                    put(d, left_at, left_shift, 7, 0);
                 }
             }
         }
@@ -258,18 +306,20 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let s = g.base + n * g.len;
         let slot = format!("Slot {}", n + 1);
         let hero = usize::from(d[s + 0x1b]);
-        b.info(&["Slots", &slot, "Main character"], g.heroes.get(hero.wrapping_sub(1)).copied().unwrap_or("Unknown"));
+        if g.kind != KIND_6 {
+            b.info(&["Slots", &slot, "Main character"], g.heroes.get(hero.wrapping_sub(1)).copied().unwrap_or("Unknown"));
+        }
         b.info(&["Slots", &slot, "Chapter"], t.chapters.get(&usize::from(d[s + 0xe])).map_or("Unknown", |c| c[usize::from(hero == 3)]));
         b.info(&["Slots", &slot, "Difficulty"], if d[s + 0x14] >> 6 & 1 == 1 { "Hard" } else { "Normal" });
         b.ranged(&["Slots", &slot, "Funds"], s + 8, Kind::U32, 0, 999_999);
         let mut seen: Vec<&str> = vec![];
         for u in 0..g.unit_count {
-            let o = s + g.units + u * 0x24;
-            let Some(&who) = t.names.get(&usize::from(d[o + 0x14])) else { continue };
+            let o = s + g.units + u * g.unit.len;
+            let Some(&who) = t.names.get(&g.unit.who(d, o)) else { continue };
             seen.push(who);
             let dup = seen.iter().filter(|&&x| x == who).count();
             let row = if dup > 1 { format!("{slot}: {who} ({dup})") } else { format!("{slot}: {who}") };
-            unit(&mut b, t, &row, o);
+            unit(&mut b, g.unit, t, &row, o);
         }
         let place = |i: usize| -> Spot {
             let at = s + g.stock;
@@ -290,20 +340,34 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     Ok(doc)
 }
 
-fn unit(b: &mut Builder, t: &'static Tables, row: &str, o: usize) {
+impl Unit {
+    /// The number of the character in the record at `o`.
+    fn who(&self, d: &[u8], o: usize) -> usize {
+        let (at, shift) = packed(o, self.who.0);
+        bits(d, at, shift, self.who.1) as usize
+    }
+}
+
+fn unit(b: &mut Builder, u: &Unit, t: &'static Tables, row: &str, o: usize) {
     let d = b.d;
-    b.info(&["Characters", row, "Class"], t.classes.get(&usize::from(d[o] & 0x7f)).copied().unwrap_or("Unknown"));
-    b.info(&["Characters", row, "Status"], if d[o + 3] >> 7 == 1 { "Defeated" } else { "Available" });
-    let (level, exp) = (bits(d, o, 7, 5), bits(d, o + 1, 4, 7));
-    b.count(&["Characters", row, "Level"], level, 1, LAST_LEVEL.max(level), format!("l:{o}:7"));
+    let get = |bit: usize, width: u32| {
+        let (at, shift) = packed(o, bit);
+        bits(d, at, shift, width)
+    };
+    b.info(&["Characters", row, "Class"], t.classes.get(&(get(u.class, 7) as usize)).copied().unwrap_or("Unknown"));
+    b.info(&["Characters", row, "Status"], if get(u.dead, 1) == 1 { "Defeated" } else { "Available" });
+    let (level, exp) = (get(u.level, 5), get(u.exp, 7));
+    let ((at, shift), (exp_at, exp_shift)) = (packed(o, u.level), packed(o, u.exp));
+    b.count(&["Characters", row, "Level"], level, 1, LAST_LEVEL.max(level), format!("l:{at}:{shift}:{exp_at}:{exp_shift}"));
     if exp != NO_MORE {
-        b.bits(&["Characters", row, "Experience"], o + 1, Kind::U16, 4, 7, 0, 0, 99);
+        b.bits(&["Characters", row, "Experience"], exp_at, Kind::U16, exp_shift, 7, 0, 0, 99);
     }
     for (name, at, kind, shift, width, lo, hi) in STATS {
         b.bits(&["Characters", row, name], o + at, kind, shift, width, 0, lo, hi);
     }
-    for (i, weapon) in WEAPONS.iter().enumerate().filter(|(i, _)| d[o + 0x15 + i] != 0) {
-        b.ranged(&["Weapon experience", row, weapon], o + 0x15 + i, Kind::U8, 1, RANK_S.max(d[o + 0x15 + i].into()));
+    for (i, weapon) in WEAPONS.iter().enumerate().filter(|(i, _)| d[o + u.weapons + i] != 0) {
+        let at = o + u.weapons + i;
+        b.ranged(&["Weapon experience", row, weapon], at, Kind::U8, 1, RANK_S.max(d[at].into()));
     }
     for i in 0..5 {
         item(b, t, &["Equipment", row, &format!("Item {}", i + 1)], &format!("Item {} uses", i + 1), carried(o, i));
@@ -315,7 +379,8 @@ fn fix(d: &mut Vec<u8>, touched: &[usize]) {
     for n in 0..3 {
         if touched.iter().any(|at| (g.base + n * g.len..g.base + (n + 1) * g.len).contains(at)) {
             let c = slot_sum(g, d, n);
-            d[0x70 + n * 0x10..0x74 + n * 0x10].copy_from_slice(&c.to_le_bytes());
+            let at = g.entries + n * 0x10 + 0xc;
+            d[at..at + 4].copy_from_slice(&c.to_le_bytes());
         }
     }
 }
@@ -324,10 +389,10 @@ fn fix(d: &mut Vec<u8>, touched: &[usize]) {
 mod tests {
     use super::*;
 
-    static G: &Game = &GAMES[0];
+    static G: &Game = &GAMES[1];
 
     fn sample_8() -> Vec<u8> {
-        let g = &GAMES[1];
+        let g = &GAMES[2];
         let mut d = vec![0u8; 0x10000];
         d[..8].copy_from_slice(b"AGB-FE9\0");
         d[0x64..0x68].copy_from_slice(&USED.to_le_bytes());
@@ -353,6 +418,36 @@ mod tests {
         assert_eq!(again.view["Convoy"]["Slot 1: 3"]["Uses"], 20);
         assert_eq!(again.view["Characters"]["Slot 1: L'Arachel"]["Level"], 12);
         crate::edit_fuzz::edits_hold("sacred stones", &d, 30);
+    }
+
+    #[test]
+    fn the_binding_blade() {
+        let g = &GAMES[0];
+        let mut d = vec![0u8; 0x8000];
+        d[..8].copy_from_slice(b"AGB-FE6\0");
+        d[0x30..0x34].copy_from_slice(&0x11217u32.to_le_bytes());
+        (d[0x56], d[0x66]) = (0xff, 0xff);
+        // Roy as a level 7 Lord in slot 2, with 30 experience.
+        let o = g.base + g.len + g.units;
+        d[o..o + 4].copy_from_slice(&(1u32 | 1 << 7 | 7 << 14 | 30 << 25).to_le_bytes());
+        let c = slot_sum(g, &d, 1);
+        d[0x3c..0x40].copy_from_slice(&c.to_le_bytes());
+        let mut doc = parse(&d).unwrap();
+        assert_eq!(doc.kind_name, KIND_6);
+        assert_eq!(doc.to_bytes().unwrap(), d);
+        let roy = "/Characters/Slot 2: Roy";
+        assert_eq!(doc.view.pointer(&format!("{roy}/Class")).unwrap(), "Lord");
+        assert_eq!(doc.view.pointer(&format!("{roy}/Experience")).unwrap(), 30);
+        doc.set(&format!("{roy}/Level"), 20.into()).unwrap();
+        doc.set("/Equipment/Slot 2: Roy/Item 1", "Rapier".into()).unwrap();
+        doc.set("/Convoy/Slot 2: 1/Item", "Vulnerary".into()).unwrap();
+        let out = doc.to_bytes().unwrap();
+        let word = le32(&out, o);
+        assert_eq!((word & 0x3fff, word >> 14 & 31, word >> 25), (0x81, 20, NO_MORE as u32));
+        let again = parse(&out).unwrap();
+        assert_eq!(again.view["Equipment"]["Slot 2: Roy"]["Item 1"], "Rapier");
+        assert_eq!(again.view["Convoy"]["Slot 2: 1"]["Uses"], 1);
+        crate::edit_fuzz::edits_hold("binding blade", &d, 30);
     }
 
     fn sample() -> Vec<u8> {

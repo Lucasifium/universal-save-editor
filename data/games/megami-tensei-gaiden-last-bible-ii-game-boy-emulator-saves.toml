@@ -1,0 +1,78 @@
+name = "Megami Tensei Gaiden: Last Bible II (Game Boy, emulator saves)"
+tab = "Party"
+accent = [90, 60, 150]
+kind = "Megami Tensei Gaiden: Last Bible II save"
+markers = ["/Info/Slots in use"]
+subtitle = "A Game Boy save from an emulator or a cartridge. You can change the money and each character's level, HP and MP."
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Money", "/Slot 1/General/Money"],
+]
+
+[[tables]]
+title = "Slot 1: characters"
+path = "/Slot 1/Party"
+name = []
+cols = [
+    ["Level", "/Level"],
+    ["HP", "/HP"],
+    ["Max HP", "/Max HP"],
+    ["MP", "/MP"],
+    ["Max MP", "/Max MP"],
+]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Money", "/Slot 2/General/Money"],
+]
+
+[[tables]]
+title = "Slot 2: characters"
+path = "/Slot 2/Party"
+name = []
+cols = [
+    ["Level", "/Level"],
+    ["HP", "/HP"],
+    ["Max HP", "/Max HP"],
+    ["MP", "/MP"],
+    ["Max MP", "/Max MP"],
+]
+
+[[sections]]
+title = "Slot 3"
+rows = [
+    ["Money", "/Slot 3/General/Money"],
+]
+
+[[tables]]
+title = "Slot 3: characters"
+path = "/Slot 3/Party"
+name = []
+cols = [
+    ["Level", "/Level"],
+    ["HP", "/HP"],
+    ["Max HP", "/Max HP"],
+    ["MP", "/MP"],
+    ["Max MP", "/Max MP"],
+]
+
+[[sections]]
+title = "Slot 4"
+rows = [
+    ["Money", "/Slot 4/General/Money"],
+]
+
+[[tables]]
+title = "Slot 4: characters"
+path = "/Slot 4/Party"
+name = []
+cols = [
+    ["Level", "/Level"],
+    ["HP", "/HP"],
+    ["Max HP", "/Max HP"],
+    ["MP", "/MP"],
+    ["Max MP", "/Max MP"],
+]

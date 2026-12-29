@@ -281,7 +281,7 @@ eow	Status|Health (4 per heart)	174	u8	1	80	-
 aw	Status|Health	1B4	u8	1	12	-
 aw	Status|Gold hearts	1B5	u8	0	4	-
 aw	Status|Keys	1B1	u8	0	9	-
-aw	Status|Matches	1B2	u8	0	9	-
+aw	Status|Matchsticks	1B2	u8	0	9	-
 aw	Status|Firecrackers	1B3	u8	0	6	-
 aw	Status|Steps	108	u32	0	999999999	-
 aw	Status|Bubbles popped	1A4	u16	0	65535	-
