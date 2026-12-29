@@ -165,6 +165,7 @@ mod tests {
         assert!(looks(&d));
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
+        crate::edit_fuzz::edits_hold(KIND, &d, 30);
         let oichi = &doc.view["Pokémon"]["2"];
         assert_eq!((&oichi["Warrior"], &oichi["Species"], &oichi["Link"], &oichi["Speed"]), (&json!("Oichi"), &json!("Jigglypuff"), &json!(795), &json!(15)));
         for (key, v) in [("Species", json!("Rayquaza")), ("Link", json!(FULL_LINK)), ("Defense", json!(31)), ("Speed", json!(0))] {
