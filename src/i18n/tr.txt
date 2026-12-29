@@ -24211,8 +24211,8 @@ savegameN.sav in the Steam remote folder. The save has no checksum; close the ga
 sr3save_NN.sr3s_pc. Cash is kept in cents.
 = sr3save_NN.sr3s_pc. Nakit kuruş cinsinden tutulur.
 
-sr4save_N.sr4s_pc. Cash is kept in cents.
-= sr4save_N.sr4s_pc. Nakit kuruş cinsinden tutulur.
+sr4save_N.sr4s_pc / sr3save_NN.sr3s_pc. Cash is kept in cents.
+= sr4save_N.sr4s_pc / sr3save_NN.sr3s_pc. Nakit kuruş cinsinden tutulur.
 
 thp_player_profile_adf in your Saves folder (each slot folder keeps its own copy). Close the game first; skill points already spent are stored per skill tree and are not shown.
 = Saves klasörünüzdeki thp_player_profile_adf (her slot klasörü kendi kopyasını tutar). Önce oyunu kapatın; harcanmış yetenek puanları yetenek ağacı başına saklanır ve gösterilmez.
@@ -34415,6 +34415,9 @@ Stash
 PlayerSave_N.sav from %LOCALAPPDATA%\\Towers\\Saved\\SaveGames\\<id>. The resources in the stash and the items in the bag. Close the game first.
 = %LOCALAPPDATA%\Towers\Saved\SaveGames\<id> içindeki PlayerSave_N.sav. Depodaki kaynaklar ve çantadaki eşyalar. Önce oyunu kapatın.
 
+PlayerSave_N.sav from %LOCALAPPDATA%\\RevengeOfTheSavagePlanet\\Saved\\SaveGames. The resources in the stash and the items in the bag. Close the game first.
+= %LOCALAPPDATA%\RevengeOfTheSavagePlanet\Saved\SaveGames içindeki PlayerSave_N.sav. Depodaki kaynaklar ve çantadaki eşyalar. Önce oyunu kapatın.
+
 systemdata.sav from %LOCALAPPDATA%\\BANDAI NAMCO Entertainment\\My Hero Ones Justice\\Saved\\SaveGames\\<id>. Cash. Close the game first.
 = %LOCALAPPDATA%\BANDAI NAMCO Entertainment\My Hero Ones Justice\Saved\SaveGames\<id> içindeki systemdata.sav. Nakit. Önce oyunu kapatın.
 
@@ -38748,8 +38751,8 @@ the file is being saved
 <slot>.dat (and .hh)
 = <slot>.dat (ve .hh)
 
-<world>.wld (Terraria 1.4 or later)
-= <dünya>.wld (Terraria 1.4 veya sonrası)
+<world>.wld (Terraria 1.3.5 or later)
+= <dünya>.wld (Terraria 1.3.5 veya sonrası)
 
 <world>_0x….nhd (one per saved town)
 = <dünya>_0x….nhd (kaydedilen her kasaba için bir tane)
@@ -39497,6 +39500,9 @@ Game screen: the squad's experience, each trooper's experience, kills, injuries 
 
 Game screen: the stash resources (carbon, silicon, aluminium, alien alloy), the bag's items and the completion percentage
 = Oyun ekranı: depo kaynakları (karbon, silikon, alüminyum, uzaylı alaşımı), çantadaki eşyalar ve tamamlanma yüzdesi
+
+Game screen: the stash resources (cash, carbon, silicon, aluminium), the bag's items and the completion percentage
+= Oyun ekranı: depo kaynakları (para, karbon, silikon, alüminyum), çantadaki eşyalar ve tamamlanma yüzdesi
 
 Game screen: the stud counter (the save's checksum is rewritten)
 = Oyun ekranı: stud sayacı (kaydın sağlama toplamı yeniden yazılır)

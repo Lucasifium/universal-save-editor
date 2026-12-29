@@ -35,7 +35,7 @@ struct Layout {
 
 const LAYOUTS: [Layout; 4] = [
     Layout { kind: KIND, len: 794_136, chars: 0xF38, stride: 0x508, count: 12, credits: Some((0xF92C, 99_999_999)), experience: 0x20, level: 0x26, hp: 0x38, sp: 0x40, top_level: 999, top_hp: 999_999, one_hp: true, base_sp: false },
-    Layout { kind: "Hyperdimension Neptunia Re;Birth2 save", len: 831_696, chars: 0xF38, stride: 0x508, count: 32, credits: Some((0xF930, 9_999_999)), experience: 0x20, level: 0x26, hp: 0x38, sp: 0x40, top_level: 999, top_hp: 99_999, one_hp: false, base_sp: true },
+    Layout { kind: "Hyperdimension Neptunia Re;Birth2 save", len: 831_696, chars: 0xF38, stride: 0x508, count: 32, credits: Some((0xF930, 99_999_999)), experience: 0x20, level: 0x26, hp: 0x38, sp: 0x40, top_level: 999, top_hp: 99_999, one_hp: false, base_sp: true },
     Layout { kind: "Hyperdimension Neptunia Re;Birth3 save", len: 1_012_776, chars: 0xF3C, stride: 0x51C, count: 32, credits: Some((0xF6B0, 99_999_999)), experience: 0x20, level: 0x26, hp: 0x38, sp: 0x40, top_level: 999, top_hp: 99_999, one_hp: false, base_sp: true },
     Layout { kind: "Superdimension Neptune VS Sega Hard Girls save", len: 878_576, chars: 0xFBE, stride: 0x5F8, count: 16, credits: None, experience: 0x22, level: 0x28, hp: 0x3E, sp: 0x46, top_level: 99, top_hp: 99_999, one_hp: false, base_sp: false },
 ];
@@ -158,6 +158,17 @@ mod tests {
         }
         assert_eq!(u32::from_le_bytes(out[CREDITS..CREDITS + 4].try_into().unwrap()), 99_999_999);
         assert_eq!(out.len(), d.len());
+    }
+
+    #[test]
+    fn re_birth_2_holds_more_than_ten_million_credits() {
+        let mut d = vec![0u8; LAYOUTS[1].len];
+        let made = made();
+        d[CHARS..CHARS + 2 * STRIDE].copy_from_slice(&made[CHARS..CHARS + 2 * STRIDE]);
+        d[0xF930..0xF934].copy_from_slice(&24_000_000u32.to_le_bytes());
+        let mut doc = parse(&d).unwrap();
+        doc.set("/Party/Credits", serde_json::Value::from(25_000_000)).unwrap();
+        assert_eq!(doc.to_bytes().unwrap()[0xF930..0xF934], 25_000_000u32.to_le_bytes());
     }
 
     #[test]

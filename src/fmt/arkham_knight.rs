@@ -17,10 +17,10 @@ use std::sync::LazyLock;
 pub const KIND: &str = "Batman: Arkham Knight save";
 /// Steam's size; the GOG and Epic versions put four bytes in front.
 const SIZE: usize = 2_428_928;
-const HEAD: usize = 57;
-/// Where the head keeps the sections' lengths.
+/// Where the head keeps the sections' lengths. The first section follows the last length.
 const LENGTHS: [usize; 11] = [0x0C, 0x10, 0x18, 0x1C, 0x20, 0x24, 0x28, 0x2C, 0x30, 0x34, 0x38];
-const PLAYED: usize = 0x69;
+/// Where the time played is in the first section.
+const PLAYED: usize = 45;
 const PICKED: &str = "PickedUp_";
 const ALL_TROPHIES: &str = "All_Trophies_Collected";
 /// The areas in the order of the counts.
@@ -144,10 +144,21 @@ struct Places<'a> {
     riddles: usize,
 }
 
+/// The places of the lengths, by the save's version: the game as released (4) had room for two
+/// fewer add-on sections than it has now (6).
+fn lengths(d: &[u8]) -> Option<&'static [usize]> {
+    match size_at(d, 0)? {
+        4 => Some(&LENGTHS[..9]),
+        6 => Some(&LENGTHS),
+        _ => None,
+    }
+}
+
 fn sections(d: &[u8]) -> Option<Vec<Range<usize>>> {
-    let mut at = HEAD;
+    let lengths = lengths(d)?;
+    let mut at = lengths.last()? + 4;
     let mut out = vec![];
-    for l in LENGTHS {
+    for &l in lengths {
         let end = at.checked_add(size_at(d, l)?)?;
         out.push(at..end);
         at = end;
@@ -171,8 +182,8 @@ fn store(d: &[u8], s: &Range<usize>) -> Option<Store> {
 /// version whose copies can't all be found.
 fn places(d: &[u8]) -> Option<Places<'_>> {
     let s = sections(d)?;
-    let flags_at = s[1].start + 11;
-    if d.get(s[1].start..flags_at)? != [0, 0, 0, 0x1C, 0, 0, 0, 0, 0, 0, 0] {
+    let flags_at = s[1].start + 8;
+    if !matches!(d.get(s[1].start..flags_at)?, [0x1B | 0x1C, 0, 0, 0, 0, 0, 0, 0]) {
         return None;
     }
     let (flags, flags_end) = texts(d, flags_at + 4, size_at(d, flags_at)?)?;
@@ -284,7 +295,7 @@ fn picked_up(d: &[u8], p: &Places, ticks: &[u8]) -> Option<Vec<u8>> {
     }
     // Each section grows by what was put into it; the zeros at the end give way.
     let mut out = d.to_vec();
-    for (s, l) in sections(d)?.iter().zip(LENGTHS) {
+    for (s, l) in sections(d)?.iter().zip(lengths(d)?.iter().copied()) {
         let grown: isize = edits.iter().filter(|(r, _)| s.start < r.end && r.end <= s.end).map(|(r, b)| b.len() as isize - r.len() as isize).sum();
         out[l..l + 4].copy_from_slice(&(s.len().checked_add_signed(grown)? as u32).to_le_bytes());
     }
@@ -305,10 +316,12 @@ pub fn parse(outer: &[u8]) -> Option<TreeDoc> {
         return None;
     }
     let d = &outer[outer.len() - SIZE..];
-    if size_at(d, 0)? != 6 || d[sections(d)?.last()?.end..].iter().any(|b| *b != 0) {
+    let parts = sections(d)?;
+    if d[parts.last()?.end..].iter().any(|b| *b != 0) {
         return None;
     }
-    let played = f32::from_le_bytes(d[PLAYED..PLAYED + 4].try_into().unwrap());
+    let at = parts[0].start + PLAYED;
+    let played = f32::from_le_bytes(d[at..at + 4].try_into().unwrap());
     if !(0.0..3.6e6).contains(&played) {
         return None;
     }
@@ -391,11 +404,15 @@ mod tests {
 
     /// A save with one trophy, all areas visited.
     fn sample(front: usize) -> Vec<u8> {
+        sample_of(6, front)
+    }
+
+    fn sample_of(version: u8, front: usize) -> Vec<u8> {
         let flags = ["Met_Alfred", "PickedUp_CityZ_Pickup_1"];
         let mut one = vec![0; 200];
         one.extend(list(&["1/12", "1/243", "0/3", "0/9"]));
         one.extend([0; 40]);
-        let mut two = vec![0, 0, 0, 0x1C, 0, 0, 0, 0, 0, 0, 0];
+        let mut two = vec![if version == 4 { 0x1B } else { 0x1C }, 0, 0, 0, 0, 0, 0, 0];
         two.extend(list(&flags));
         two.extend([0; 16]);
         two.extend(6u32.to_le_bytes());
@@ -428,21 +445,21 @@ mod tests {
         three.extend(list(&["Door_3", "PickedUp_CityZ_Pickup_1"]));
         three.extend([2, 0, 0, 0, 7, 0, 0, 0, 1, 0, 0, 0]);
         three.extend([0xFF; 9]);
-        let mut d = vec![0; HEAD];
-        d[0] = 6;
+        one[PLAYED..PLAYED + 4].copy_from_slice(&7200f32.to_le_bytes());
+        let mut d = vec![0; if version == 4 { 0x34 } else { 0x3C }];
+        d[0] = version;
         for (at, part) in [(0x0C, &one), (0x10, &two), (0x18, &three), (0x20, &three)] {
             d[at..at + 4].copy_from_slice(&(part.len() as u32).to_le_bytes());
             d.extend(part);
         }
-        d[PLAYED..PLAYED + 4].copy_from_slice(&7200f32.to_le_bytes());
         d.resize(SIZE, 0);
         [vec![0xAA; front], d].concat()
     }
 
     #[test]
     fn a_pickup_goes_everywhere() {
-        for front in [0, 4] {
-            let d = sample(front);
+        for (version, front) in [(6, 0), (6, 4), (4, 0)] {
+            let d = sample_of(version, front);
             let mut doc = parse(&d).unwrap();
             assert_eq!(doc.to_bytes().unwrap(), d);
             assert_eq!(doc.view["Game"]["Hours played"], json!(2.0));
@@ -468,6 +485,15 @@ mod tests {
                 assert_eq!(size_at(d, s.count), Some(9));
                 assert_eq!(d[s.values.clone()], [&[7u8, 0, 0, 0][..], &[1, 0, 0, 0].repeat(8)].concat());
             }
+        }
+    }
+
+    #[test]
+    fn unknown_versions_are_refused() {
+        for v in [0, 3, 5, 7] {
+            let mut d = sample(0);
+            d[0] = v;
+            assert!(parse(&d).is_none(), "{v}");
         }
     }
 

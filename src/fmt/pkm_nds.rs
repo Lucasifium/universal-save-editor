@@ -56,6 +56,9 @@ fn g4(game: Game) -> G4 {
 /// The partition (0 or 1) holding the newest copy of a block, by its footer counters.
 fn active(d: &[u8], begin: usize, len: usize) -> usize {
     let o = begin + len - 0x14;
+    if le32(d, o + 8 + PART) == u32::MAX {
+        return 0; // never written: there is no size in its footer
+    }
     let cmp = |a: u32, b: u32| -> Option<usize> {
         if a == u32::MAX && b != u32::MAX - 1 {
             return Some(1);
@@ -72,16 +75,24 @@ fn active(d: &[u8], begin: usize, len: usize) -> usize {
     cmp(le32(d, o), le32(d, o + PART)).unwrap_or_else(|| usize::from(cmp(le32(d, o + 4), le32(d, o + 4 + PART)) == Some(1)))
 }
 
-fn valid_general(d: &[u8], len: usize) -> bool {
-    let g = &d[PART..PART + len];
+fn valid_general(d: &[u8], part: usize, len: usize) -> bool {
+    let g = &d[part..part + len];
     le32(g, len - 0xC) as usize == len && matches!(le32(g, len - 8), 0x2006_0623 | 0x2007_0903)
 }
 
 fn detect4(d: &[u8]) -> Option<Game> {
-    [Game::DiamondPearl, Game::Platinum, Game::HeartGoldSoulSilver].into_iter().find(|&g| valid_general(d, g4(g).general))
+    let games = [Game::DiamondPearl, Game::Platinum, Game::HeartGoldSoulSilver];
+    games.into_iter().find(|&g| valid_general(d, PART, g4(g).general)).or_else(|| {
+        // A game saved only once, or a copy from a tool that writes one half: the other half was never written.
+        let blank = |at: usize, len: usize| d[at + PART..at + PART + len].iter().all(|b| *b == 0xFF);
+        games.into_iter().find(|&g| {
+            let c = g4(g);
+            let whole = |at: usize, len: usize| blank(at, len) && crc_ok(d, at, len, c.footer);
+            valid_general(d, 0, c.general) && whole(0, c.general) && whole(c.s_start, c.storage)
+        })
+    })
 }
 
-#[allow(dead_code)]
 fn crc_ok(d: &[u8], off: usize, len: usize, footer: usize) -> bool {
     crc16_ccitt(&d[off..off + len - footer]) == u16::from_le_bytes([d[off + len - 2], d[off + len - 1]])
 }
@@ -342,6 +353,35 @@ fn parse5(file: &[u8], game: Game) -> Result<TreeDoc, String> {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    /// A Diamond or Pearl file whose second half was never written.
+    #[test]
+    fn a_file_with_only_its_first_half_opens() {
+        let c = g4(Game::DiamondPearl);
+        let mut d = vec![0xFF; SIZE];
+        for (at, len, magic) in [(0, c.general, 0u8), (c.s_start, c.storage, 1)] {
+            d[at..at + len].fill(0);
+            let foot = at + len - c.footer;
+            d[foot] = 9;
+            d[foot + 8..foot + 12].copy_from_slice(&(len as u32).to_le_bytes());
+            d[foot + 12..foot + 16].copy_from_slice(&0x2006_0623u32.to_le_bytes());
+            d[foot + 16] = magic;
+            let sum = crc16_ccitt(&d[at..foot]).to_le_bytes();
+            d[foot + 18..foot + 20].copy_from_slice(&sum);
+        }
+        let mut doc = parse(&d).unwrap();
+        assert_eq!(doc.to_bytes().unwrap(), d);
+        doc.set("/Trainer/Money", 5000.into()).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert_eq!(out[PART..], d[PART..], "the blank half stays blank");
+        assert_eq!(parse(&out).unwrap().view.pointer("/Trainer/Money").unwrap(), 5000);
+        // Damaged, or with something else in the other half, it isn't taken for a save.
+        d[c.trainer] ^= 1;
+        assert!(!looks(&d));
+        d[c.trainer] ^= 1;
+        d[PART + 5] = 0;
+        assert!(!looks(&d));
+    }
 
     /// Real saves: every one must parse, write back identically unchanged, and survive an edit.
     /// `PKM_SAMPLES=<dir> cargo test --release --lib pkm_nds::tests::real_saves -- --ignored --nocapture`

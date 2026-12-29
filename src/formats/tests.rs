@@ -45,7 +45,7 @@ fn witcher3_chunks_follow_the_data_size() {
     prefix.extend([0; 8 + 12 * 8]);
     prefix[8..12].copy_from_slice(&3u32.to_le_bytes());
     prefix[12..16].copy_from_slice(&(start as u32).to_le_bytes());
-    let layer = |tagged| Layer::Cdpr { prefix: Arc::new(prefix.clone()), fzlc: 4, sizes: vec![1000, 1000, 10], footer: Arc::new(vec![]), tagged };
+    let layer = |tagged| Layer::Cdpr { prefix: Arc::new(prefix.clone()), fzlc: 4, sizes: vec![1000, 1000, 10], footer: Arc::new(vec![]), tagged, stored: false };
     let peel = |raw: &[u8]| cdpr_plain(raw).unwrap().1;
     for n in [2010usize, 1500, 3000, 7999] {
         let data: Vec<u8> = (0..n).map(|k| (k * k % 251) as u8).collect();
@@ -965,10 +965,10 @@ fn old_terraria_files_say_how_to_update_them() {
         d
     };
     let opts = Options::for_path(std::path::Path::new("Builder.wld"));
-    let world = decode_with(&file(192, 2), &opts);
+    let world = decode_with(&file(184, 2), &opts);
     assert!(matches!(world.content, Content::Binary(_)));
-    assert!(world.hint.is_some_and(|h| h.contains("world") && h.contains("192")));
-    assert!(fmt::terraria::old_version_hint(&file(194, 3)).is_some_and(|h| h.contains("player") && h.contains("194")));
+    assert!(world.hint.is_some_and(|h| h.contains("world") && h.contains("184")));
+    assert!(fmt::terraria::old_version_hint(&file(184, 3)).is_some_and(|h| h.contains("player") && h.contains("184")));
     assert!(fmt::terraria::old_version_hint(&file(279, 3)).is_none(), "1.4 files open on the screen");
     assert!(fmt::terraria::old_version_hint(&file(230, 2)).is_none());
     assert!(fmt::terraria::old_version_hint(&file(192, 7)).is_none());

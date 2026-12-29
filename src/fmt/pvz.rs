@@ -19,7 +19,7 @@ const RECORD: usize = 0x58;
 
 pub fn looks(d: &[u8]) -> bool {
     let (Some(v), Some(n)) = (u32_at(d, 0), u32_at(d, PLANTS)) else { return false };
-    (10..=12).contains(&v) && n <= 200 && d.len() >= RECORDS + n as usize * RECORD && d.len() < RECORDS + n as usize * RECORD + 4096 && u32_at(d, 4).is_some_and(|l| l < 1000)
+    (10..=12).contains(&v) && n <= 200 && d.len() >= RECORDS + n as usize * RECORD && d.len() < RECORDS + n as usize * RECORD + 4096 && u32_at(d, 4).is_some_and(|l| (1..1000).contains(&l))
         && SURVIVAL.iter().all(|&(_, at, most)| u32_at(d, at).is_some_and(|n| i64::from(n) <= most))
 }
 
@@ -153,6 +153,10 @@ mod tests {
         let d = sample();
         assert!(looks(&d));
         assert!(!looks(&d[..100]));
+        // A PlayStation 2 game's file of 1,024 bytes: an 11, then nothing.
+        let mut other = vec![0; 1024];
+        other[0] = 11;
+        assert!(!looks(&other));
         let mut doc = parse(&d).unwrap();
         let v = |doc: &TreeDoc, p: &str| doc.view.pointer(p).cloned();
         assert_eq!(v(&doc, "/Adventure/Current level (1–50)"), Some(Value::from(13)));
