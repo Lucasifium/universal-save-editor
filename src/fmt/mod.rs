@@ -456,7 +456,7 @@ pub mod xenonauts;
 pub mod khcom;
 pub mod fe7;
 pub mod mmbn;
-pub mod tactics_ogre;
+pub mod tactics_ogre_ps1;
 pub mod gt3;
 pub mod fe9;
 pub mod advancewars;
@@ -1470,8 +1470,8 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
-    if tactics_ogre::looks(d) {
-        if let Ok(t) = tactics_ogre::parse(d) {
+    if tactics_ogre_ps1::looks(d) {
+        if let Ok(t) = tactics_ogre_ps1::parse(d) {
             return Some(t);
         }
     }
