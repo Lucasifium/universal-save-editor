@@ -26,7 +26,7 @@ struct Game {
     materials: &'static [(u32, &'static str, i64)],
 }
 
-const GAMES: [Game; 3] = [
+const GAMES: [Game; 4] = [
     Game {
         kind: "Tomb Raider 2013 save",
         size: 0x14_0028,
@@ -125,6 +125,19 @@ const GAMES: [Game; 3] = [
             (0x6F63_8224, "Venom", 30),
             (0x1309_20A0, "Dart poison", 21),
         ],
+    },
+    // Tomb Raider (2013) on macOS keeps the pairs earlier and experience one word further.
+    Game {
+        kind: "Tomb Raider 2013 save",
+        size: 0x14_0024,
+        items: 0x2268,
+        state: 0x1FC,
+        experience: 0x204,
+        most_experience: 60_000,
+        most_skill_points: 24,
+        percent: false,
+        ammo: &[(0x8863_BA99, "Arrows", 40), (0xB62B_6E6C, "Pistol ammo", 100), (0x5C52_2579, "Rifle ammo", 150), (0xA230_E397, "Shotgun shells", 30), (0xAA96_C1D1, "Grenades", 7)],
+        materials: &[(0x8720_EBCE, "Salvage", 9_999)],
     },
 ];
 

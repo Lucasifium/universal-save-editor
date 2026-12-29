@@ -335,6 +335,7 @@ impl App {
                                 Layer::ZipEntry { name, .. } | Layer::Copeck { name, .. } | Layer::Bnd4 { name, .. } => Some(name.clone()),
                                 Layer::Packed(p) => p.entry().map(str::to_string),
                                 Layer::Ps2Card { file, .. } => Some(file.name.clone()),
+                                Layer::Console(crate::fmt::console_wrap::Wrap::BugFablesXbox { slot, .. }) => Some(format!("Slot {slot}")),
                                 _ => None,
                             })
                         });

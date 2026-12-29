@@ -1,0 +1,12 @@
+name = "Door Kickers 2"
+tab = "Troopers"
+accent = [80, 120, 90]
+kind = "XML"
+markers = ["/Roster/Squad"]
+subtitle = "roster.xml from the game's save folder. The experience of every trooper. Close the game first."
+
+[[tables]]
+title = "Troopers"
+path = "/Roster/Squad/*/Trooper"
+name = ["/@class"]
+cols = [["Experience", "/Statistics/@xp"], ["Missions won", "/Statistics/@totalMissionsWon"]]

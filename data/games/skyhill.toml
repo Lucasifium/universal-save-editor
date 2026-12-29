@@ -1,0 +1,30 @@
+name = "Skyhill"
+tab = "Survivor"
+accent = [90, 110, 150]
+kind = "XML"
+markers = ["/root/character_specs/record/@free_skill_points", "/root/character/record/@max_food"]
+subtitle = "Db.xml from the Daedalic Entertainment GmbH\\Skyhill\\Savegames folder. Health, food, level and skill points. Close the game first."
+tiles = [
+    ["Health", "/root/character/record/@health"],
+    ["Level", "/root/character_specs/record/@level_num"],
+]
+
+[[sections]]
+title = "Character"
+rows = [
+    ["Health", "/root/character/record/@health"],
+    ["Max health", "/root/character/record/@max_health"],
+    ["Food", "/root/character/record/@food"],
+    ["Max food", "/root/character/record/@max_food"],
+]
+
+[[sections]]
+title = "Skills"
+rows = [
+    ["Level", "/root/character_specs/record/@level_num"],
+    ["Experience", "/root/character_specs/record/@experience_points"],
+    ["Unspent skill points", "/root/character_specs/record/@free_skill_points"],
+    ["Strength", "/root/character_specs/record/@strength"],
+    ["Dexterity", "/root/character_specs/record/@dexterity"],
+    ["Speed", "/root/character_specs/record/@speed"],
+]

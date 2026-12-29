@@ -22,7 +22,8 @@
 //! `PSIG`), each followed by a `CHKS` record with Jenkins one-at-a-time (signed bytes, seed
 //! 0x3FAC7125) of the frame and the record with its size and checksum words zeroed. Every value
 //! is found through the frame's own schema (structure and member name hashes, types, offsets),
-//! never by searching for numbers. Format facts and the structure, member and script-global
+//! never by searching for numbers. The PlayStation 4 save has a 0x120-byte header and another
+//! key (bucanero/save-decrypters, GPL-3.0). Format facts and the structure, member and script-global
 //! locations follow Universal Save Editor by DanCarrillo11 (GPL-3.0), and Dxian998's RDR Save
 //! Crypto (MIT).
 
@@ -307,14 +308,38 @@ const KEY_2: [u8; 32] = [
     0x86, 0xFF, 0x41, 0xDF, 0x41, 0x0F,
 ];
 const HEAD_2: usize = 0x110;
+/// The PlayStation 4 header is 16 bytes longer, and its data uses another key.
+const HEAD_PS4: usize = 0x120;
+const KEY_PS4: [u8; 32] = [
+    0x16, 0x85, 0xFF, 0xA3, 0x8D, 0x01, 0x0F, 0x0D, 0xFE, 0x66, 0x1C, 0xF9, 0xB5, 0x57, 0x2C, 0x50, 0x0D, 0x80, 0x26, 0x48, 0xDB, 0x37, 0xB9, 0xED, 0x0F, 0x48,
+    0xC5, 0x73, 0x42, 0xC0, 0x22, 0xF5,
+];
 pub(super) const CHKS_SEED: u32 = 0x3FAC_7125;
 
 pub fn looks_2(d: &[u8]) -> bool {
     d.len() > HEAD_2 + 64 && (d.len() - HEAD_2) % 16 == 0 && be32(d, 0) == Some(4)
 }
 
+/// Where the data starts in a decrypted save.
+fn head_2(p: &[u8]) -> usize {
+    if p.get(HEAD_PS4..HEAD_PS4 + 4) == Some(b"RSAV") {
+        HEAD_PS4
+    } else {
+        HEAD_2
+    }
+}
+
+fn plain_2(p: &[u8]) -> bool {
+    let head = head_2(p);
+    p.get(head..head + 4) == Some(b"RSAV")
+}
+
 pub(super) fn ecb_2(body: &mut [u8], encrypt: bool) {
-    let c = aes::Aes256::new(GenericArray::from_slice(&KEY_2));
+    ecb_with(&KEY_2, body, encrypt);
+}
+
+fn ecb_with(key: &[u8; 32], body: &mut [u8], encrypt: bool) {
+    let c = aes::Aes256::new(GenericArray::from_slice(key));
     for b in body.chunks_exact_mut(16) {
         let b = GenericArray::from_mut_slice(b);
         if encrypt {
@@ -328,8 +353,8 @@ pub(super) fn ecb_2(body: &mut [u8], encrypt: bool) {
 /// (start of the checked region, offset of its CHKS record) for each frame.
 fn regions(p: &[u8]) -> Option<Vec<(usize, usize)>> {
     let mut out = Vec::new();
-    let mut at = HEAD_2;
-    let mut last = HEAD_2;
+    let mut at = head_2(p);
+    let mut last = at;
     while let Some(i) = crate::fmt::find_bytes(&p[at..], b"CHKS\0\0\0\x14") {
         let c = at + i;
         let len = be32(p, c + 8)? as usize;
@@ -356,12 +381,20 @@ fn checks_ok(p: &[u8]) -> bool {
 
 /// Decrypts an RDR2 PC save whose checksums all hold (None otherwise).
 pub fn unpack_2(d: &[u8]) -> Option<Vec<u8>> {
-    if !looks_2(d) || &d[HEAD_2..HEAD_2 + 4] == b"RSAV" {
+    if !looks_2(d) || plain_2(d) {
         return None;
     }
-    let mut p = d.to_vec();
-    ecb_2(&mut p[HEAD_2..], false);
-    (&p[HEAD_2..HEAD_2 + 4] == b"RSAV" && checks_ok(&p)).then_some(p)
+    [(HEAD_2, &KEY_2), (HEAD_PS4, &KEY_PS4)].into_iter().find_map(|(head, key)| {
+        let first = d.get(head..head + 16)?;
+        let mut start = first.to_vec();
+        ecb_with(key, &mut start, false);
+        if &start[..4] != b"RSAV" {
+            return None;
+        }
+        let mut p = d.to_vec();
+        ecb_with(key, &mut p[head..], false);
+        (head_2(&p) == head && checks_ok(&p)).then_some(p)
+    })
 }
 
 /// Writes every frame's checksum again and encrypts.
@@ -372,7 +405,8 @@ pub fn pack_2(plain: &[u8]) -> Result<Vec<u8>, String> {
         let v = chks(&p, b, c);
         p[c + 12..c + 16].copy_from_slice(&v.to_be_bytes());
     }
-    ecb_2(&mut p[HEAD_2..], true);
+    let head = head_2(&p);
+    ecb_with(if head == HEAD_PS4 { &KEY_PS4 } else { &KEY_2 }, &mut p[head..], true);
     Ok(p)
 }
 
@@ -754,7 +788,7 @@ impl Save2<'_> {
 /// The RSAV directory: the start of each chunk's payload and the end of its data, with the
 /// directory slot that records each later chunk's offset.
 fn directory(p: &[u8], frames: &[(usize, usize)]) -> Option<Vec<(Option<usize>, usize, usize)>> {
-    let s = HEAD_2;
+    let s = head_2(p);
     if p.get(s..s + 4)? != b"RSAV" {
         return None;
     }
@@ -836,8 +870,9 @@ fn replace_blocks(p: &[u8], new: &[(usize, Vec<u8>)]) -> Option<Vec<u8>> {
     out.extend_from_slice(&body);
     out.extend_from_slice(&check);
     out.extend_from_slice(&p[fc + 20..]);
-    let code_len = u32_at(p, HEAD_2 + 12)? as usize;
-    out[HEAD_2 + 12..HEAD_2 + 16].copy_from_slice(&((code_len + delta) as u32).to_le_bytes());
+    let head = head_2(p);
+    let code_len = u32_at(p, head + 12)? as usize;
+    out[head + 12..head + 16].copy_from_slice(&((code_len + delta) as u32).to_le_bytes());
     for (slot, _, _) in &dir[1..] {
         let slot = (*slot)?;
         let v = u32_at(p, slot)? as usize + delta;
@@ -971,7 +1006,7 @@ pub const RDR2_BONDING_MAX: i64 = 9_999;
 pub const RDR2_AMMO_MAX: i64 = 999;
 
 pub fn parse_2(p: &[u8]) -> Option<TreeDoc> {
-    if !looks_2(p) || &p[HEAD_2..HEAD_2 + 4] != b"RSAV" || !checks_ok(p) {
+    if !looks_2(p) || !plain_2(p) || !checks_ok(p) {
         return None;
     }
     let frames: Vec<Frame> = regions(p)?.into_iter().map(|(b, c)| frame(p, b, c)).collect::<Option<_>>()?;
@@ -1375,13 +1410,17 @@ mod tests {
 
     /// A save of two chunks, each one frame with a single block of 16 bytes.
     fn rdr2_two_chunks() -> Vec<u8> {
+        rdr2_chunks_after(HEAD_2)
+    }
+
+    fn rdr2_chunks_after(head: usize) -> Vec<u8> {
         fn part(tag: &[u8], body: &[u8]) -> Vec<u8> {
             let mut v = tag.to_vec();
             v.extend_from_slice(&(body.len() as u32 + 8).to_be_bytes());
             v.extend_from_slice(body);
             v
         }
-        let mut d = vec![0u8; HEAD_2];
+        let mut d = vec![0u8; head];
         d[..4].copy_from_slice(&4u32.to_be_bytes());
         d.extend_from_slice(b"RSAV");
         for v in [3u32, 48, 96, 1, 0, 0, 176, 96, 0, 0, 0] {
@@ -1402,6 +1441,18 @@ mod tests {
             d.extend_from_slice(&[0; 12]);
         }
         unpack_2(&pack_2(&d).unwrap()).unwrap()
+    }
+
+    #[test]
+    fn rdr2_playstation_header_and_key() {
+        let p = rdr2_chunks_after(HEAD_PS4);
+        let enc = pack_2(&p).unwrap();
+        let mut pc_key = enc.clone();
+        ecb_2(&mut pc_key[HEAD_PS4..], false);
+        assert_ne!(pc_key, p);
+        assert_eq!(unpack_2(&enc).unwrap(), p);
+        let grown = replace_blocks(&p, &[(1, vec![9; 32])]).unwrap();
+        assert!(checks_ok(&grown) && head_2(&grown) == HEAD_PS4);
     }
 
     /// A value edited in another chunk doesn't stop the first one from growing.
