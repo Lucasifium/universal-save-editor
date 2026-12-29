@@ -20,7 +20,6 @@ use super::uprops::spaced;
 use crate::tree::{int_in, unique_key, Backend, TreeDoc};
 use serde_json::{Map, Value};
 use std::collections::HashMap;
-use std::io::Read;
 use super::bytes::{size16_at, size_at};
 use super::zlib::deflate;
 
@@ -84,15 +83,14 @@ fn entries(d: &[u8]) -> Option<(Vec<Entry>, usize)> {
     (c == e).then_some((out, e))
 }
 
+/// The largest entry of a public save is a few megabytes.
+const MOST_BYTES: usize = 256 << 20;
+
 fn read(d: &[u8], e: &Entry) -> Option<Vec<u8>> {
     let data = &d[e.start + e.header_len..e.end];
     match e.method {
         0 => Some(data.to_vec()),
-        _ => {
-            let mut v = Vec::new();
-            flate2::read::DeflateDecoder::new(data).read_to_end(&mut v).ok()?;
-            Some(v)
-        }
+        _ => super::zlib::inflate_up_to(data, MOST_BYTES),
     }
 }
 

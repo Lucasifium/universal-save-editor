@@ -191,7 +191,7 @@ fn sujimon(ui: &mut Ui, cx: &mut GameCtx) {
 }
 
 fn ship(ui: &mut Ui, cx: &mut GameCtx) {
-    let rows = [("Hull", "/pirates/m_ship_status/hp_"), ("Boosts left", "/pirates/m_ship_status/recoverd_boost_stock_")];
+    let rows = [(tx("Hull"), "/pirates/m_ship_status/hp_"), (tx("Boosts left"), "/pirates/m_ship_status/recoverd_boost_stock_")];
     let rows: Vec<_> = rows.iter().filter(|(_, p)| cx.get(p).is_some()).map(|(n, p)| (tr(n).to_string(), p.to_string())).collect();
     if !rows.is_empty() {
         panel(ui, "Goromaru", |ui| fit_rows(ui, cx, "py_ship", &rows, 130.0, 90.0));

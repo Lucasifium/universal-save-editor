@@ -420,14 +420,20 @@ fn lua_key(k: &str) -> String {
 }
 
 /// Patches that turn the table at `ptr` from `old` into `new`, touching only what differs.
-fn table_patches(places: &HashMap<String, Place>, ptr: &str, old: &Map<String, Value>, new: &Map<String, Value>, p: &mut Patches) -> Result<(), String> {
+fn table_patches(d: &str, places: &HashMap<String, Place>, ptr: &str, old: &Map<String, Value>, new: &Map<String, Value>, p: &mut Patches) -> Result<(), String> {
     let place = places.get(ptr).ok_or("a table moved")?;
     // A plain list that grew or shrank is written out as one again.
     let numbered = (1..=new.len()).all(|n| new.contains_key(&n.to_string()));
     if place.list && numbered && old.len() != new.len() {
         let mut text = String::new();
         for n in 1..=new.len() {
-            text.push_str(&lua_text(&new[&n.to_string()])?);
+            let (key, moved) = (n.to_string(), (n + old.len()).saturating_sub(new.len()).to_string());
+            // What was there already is copied as it stands, with the functions packed into it.
+            let same = [&key, &moved].into_iter().chain(old.keys()).find(|k| old.get(*k) == new.get(&key));
+            match same.and_then(|k| place.entries.get(k)).and_then(|e| d.get(e.value.0..e.value.1)) {
+                Some(kept) => text.push_str(kept),
+                None => text.push_str(&lua_text(&new[&key])?),
+            }
             text.push_str(", ");
         }
         p.add(place.open, place.close, text.into_bytes());
@@ -439,7 +445,7 @@ fn table_patches(places: &HashMap<String, Place>, ptr: &str, old: &Map<String, V
             Some(o) if o == v => {}
             Some(o) => {
                 if let (Value::Object(o), Value::Object(v)) = (o, v) {
-                    table_patches(places, &child(ptr, k), o, v, p)?;
+                    table_patches(d, places, &child(ptr, k), o, v, p)?;
                 } else {
                     let (from, to) = place.entries.get(k).ok_or("a value moved")?.value;
                     p.add(from, to, lua_text(v)?.into_bytes());
@@ -510,7 +516,7 @@ impl Backend for LuaBackend {
                 Form::World => Value::Object(r.world()?),
             };
             let (Value::Object(old), Value::Object(new)) = (old, view) else { return Err("not a Lua table".into()) };
-            table_patches(&r.places.unwrap_or_default(), "", &old, new, &mut p)?;
+            table_patches(&self.raw, &r.places.unwrap_or_default(), "", &old, new, &mut p)?;
             return p.apply(self.raw.as_bytes());
         }
         for (leaf, v) in changes {
@@ -985,6 +991,20 @@ mod tests {
         assert_eq!(out, t.replace("Miner\", ", "Miner\", \"Pilot_Rock\", "));
         doc.set("/pilots", serde_json::json!({ "1": "Pilot_Original" })).unwrap();
         assert!(String::from_utf8(doc.to_bytes().unwrap()).unwrap().contains("= {\"Pilot_Original\", },"));
+    }
+
+    #[test]
+    fn a_list_that_grows_keeps_packed_functions() {
+        let t = "return {items={{data={act=loadstring(\"x\")},prefab=\"axe\"},{prefab=\"log\"}},prefab=\"wilson\"}";
+        let mut doc = parse(t).unwrap();
+        let mut items = doc.view["items"].clone();
+        items["3"] = serde_json::json!({ "prefab": "rope" });
+        doc.set("/items", items).unwrap();
+        let out = String::from_utf8(doc.to_bytes().unwrap()).unwrap();
+        assert!(out.contains("{data={act=loadstring(\"x\")},prefab=\"axe\"}, {prefab=\"log\"}, {[\"prefab\"]=\"rope\",}"), "{out}");
+        let axe = doc.view["items"]["1"].clone();
+        doc.set("/items", serde_json::json!({ "1": axe })).unwrap();
+        assert!(String::from_utf8(doc.to_bytes().unwrap()).unwrap().contains("items={{data={act=loadstring(\"x\")},prefab=\"axe\"}, }"));
     }
 
     #[test]
