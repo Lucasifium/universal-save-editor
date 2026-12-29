@@ -95,6 +95,8 @@ impl Game {
 pub const ER_SLOT: usize = 0x28_0000;
 const DS3_SLOT: usize = 0xC_0010;
 const SEKIRO_SLOT: usize = 0x10_0000;
+/// A Sekiro slot starts with -1 and 1000.
+const SEKIRO_HEAD: &[u8] = &[0xFF, 0xFF, 0xFF, 0xFF, 0xE8, 0x03, 0, 0];
 /// Sekiro: the New Game+ cycle lies this far before the health values.
 const SEKIRO_NG_BEFORE_HP: usize = 0x538;
 /// Dark Souls Remastered, decrypted (a length, the data, padding).
@@ -240,6 +242,12 @@ fn find_sekiro(d: &[u8]) -> Option<usize> {
     if d.len() != SEKIRO_SLOT {
         return None;
     }
+    let bars = sekiro_bars(d)?;
+    // Other games keep 1 MB files too, and numbers like the bars turn up in them by chance.
+    (d.starts_with(SEKIRO_HEAD) || sekiro_inv::find(d).is_some()).then_some(bars)
+}
+
+fn sekiro_bars(d: &[u8]) -> Option<usize> {
     (0..d.len() - 0x200).step_by(4).find(|&o| {
         let hp = [le32_or_0(d, o), le32_or_0(d, o + 4), le32_or_0(d, o + 8)];
         let posture = [le32_or_0(d, o + 0x1C), le32_or_0(d, o + 0x20), le32_or_0(d, o + 0x24)];
@@ -250,7 +258,7 @@ fn find_sekiro(d: &[u8]) -> Option<usize> {
             && posture[0] <= posture[1]
             && (50..=posture[1]).contains(&posture[2])
             && (1..=99).contains(&le32_or_0(d, o + 0x30))
-            // Sen within the game's limit: other 1 MB blocks (map chunks of other games) can match the bars by chance
+            // Sen within the game's limit
             && i128::from(le32_or_0(d, o + 0x64)) <= CURRENCY.1
             && le32_or_0(d, o + 0x13C) <= 9_999
     })
@@ -1826,6 +1834,7 @@ mod tests {
     fn sekiro_needs_sen_within_the_limit() {
         // a 1 MB block from another game whose numbers happen to look like the bars
         let mut d = vec![0u8; SEKIRO_SLOT];
+        d[..8].copy_from_slice(SEKIRO_HEAD);
         let o = 0x40000;
         for (k, v) in [100, 1024, 126].into_iter().enumerate() {
             put32(&mut d, o + k * 4, v);
@@ -1843,8 +1852,26 @@ mod tests {
     }
 
     #[test]
+    fn another_games_save_is_not_sekiro() {
+        // Shadow of Mordor: 1 MB, and somewhere in it numbers that pass for the bars.
+        let mut d = vec![0u8; SEKIRO_SLOT];
+        d[..4].copy_from_slice(b"SAVE");
+        d[4] = 1;
+        for (k, v) in [960u32, 960, 960].into_iter().enumerate() {
+            put32(&mut d, 0x3446C + k * 4, v);
+            put32(&mut d, 0x3446C + 0x1C + k * 4, 360);
+        }
+        put32(&mut d, 0x3446C + 0x30, 27);
+        assert!(sekiro_bars(&d).is_some());
+        assert_eq!(detect(&d), None);
+        assert!(summary(&d).is_none());
+        assert!(parse(&d).is_err());
+    }
+
+    #[test]
     fn sekiro_bars_change_together() {
         let mut d = vec![0u8; SEKIRO_SLOT];
+        d[..8].copy_from_slice(SEKIRO_HEAD);
         let o = 0x3446C;
         for k in 0..3 {
             put32(&mut d, o + k * 4, 960);

@@ -22,8 +22,9 @@ const DEFENSES: Id = *b"\x85\xc8\x6c\x61\x24\x00\x44\x4a\xab\x72\x55\x4f\x76\x0e
 /// Two parts at a fixed distance after the player's money.
 const AFTER_MONEY: Id = *b"\xc3\x3d\x21\x97\xad\x7d\x59\x45\x86\x6c\x0d\xa6\xba\x0c\x0a\x1a";
 const LATER: Id = *b"\x70\xfc\x30\x69\x9a\xf0\x62\x4e\xb1\x72\x7b\xbf\x8b\xf8\x0e\xf3";
-/// The versions these places were worked out from.
-const VERSIONS: [(Id, u32); 4] = [(STATS, 5), (DEFENSES, 2), (AFTER_MONEY, 2), (LATER, 1)];
+const IDS: [Id; 4] = [STATS, DEFENSES, AFTER_MONEY, LATER];
+/// The versions these places were worked out from: the last patch and an early one.
+const VERSIONS: [[u32; 4]; 2] = [[5, 2, 2, 1], [4, 1, 2, 1]];
 
 const PREFAB: &[u8] = b"Assets/Prefabs/Characters/";
 const PLAYER: &str = "Player_New_Game";
@@ -37,13 +38,13 @@ fn finds<'a>(d: &'a [u8], id: &'a [u8]) -> impl Iterator<Item = usize> + 'a {
     memchr::memmem::find_iter(d, id)
 }
 
-/// Where the objects start, when the file is one of these.
-fn objects(d: &[u8]) -> Option<usize> {
+/// Where the objects start and the version of the defenses, when the file is one of these.
+fn objects(d: &[u8]) -> Option<(usize, u32)> {
     let count = u32_at(d, 4).filter(|n| u32_at(d, 0) == Some(1) && (1..=4096).contains(n))? as usize;
     let end = 8 + count * 20;
     let parts = d.get(8..end)?;
     let version = |id: &Id| parts.chunks_exact(20).find(|p| p[..16] == *id).map(|p| u32::from_le_bytes([p[16], p[17], p[18], p[19]]));
-    VERSIONS.iter().all(|(id, v)| version(id) == Some(*v)).then_some(end)
+    VERSIONS.iter().find(|v| IDS.iter().zip(*v).all(|(id, v)| version(id) == Some(*v))).map(|v| (end, v[1]))
 }
 
 fn companion(prefab: &str) -> String {
@@ -54,7 +55,7 @@ fn companion(prefab: &str) -> String {
 }
 
 pub fn parse(d: &[u8]) -> Option<TreeDoc> {
-    let start = objects(d)?;
+    let (start, defenses) = objects(d)?;
     // The characters, and where the next prefab of any kind begins.
     let any: Vec<usize> = finds(&d[start..], b"Assets/Prefabs/").map(|at| start + at).collect();
     let mut b = Builder::new(d);
@@ -81,7 +82,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
         b.info(&field("Level"), level);
         b.ranged(&field("Experience"), stats + 21, Kind::I32, 0, MOST_EXPERIENCE);
         let attributes = finds(part, &DEFENSES).filter_map(|p| p.checked_sub(32)).find(|&p| {
-            (0..6).all(|n| u32_at(part, p + n * 4).is_some_and(|v| (1..=50).contains(&v))) && u32_at(part, p + 24) == Some(12) && u32_at(part, p + 28) == Some(2)
+            (0..6).all(|n| u32_at(part, p + n * 4).is_some_and(|v| (1..=50).contains(&v))) && u32_at(part, p + 24) == Some(12) && u32_at(part, p + 28) == Some(defenses)
         });
         if let Some(p) = attributes {
             for (n, name) in ATTRIBUTES.iter().enumerate() {
@@ -103,7 +104,7 @@ mod tests {
     use super::*;
     use serde_json::json;
 
-    fn character(prefab: &str, xp: i32) -> Vec<u8> {
+    fn character(prefab: &str, xp: i32, defenses: u32) -> Vec<u8> {
         let mut d = format!("xAssets/Prefabs/Characters/{prefab}.prefab").into_bytes();
         d.extend([0; 30]);
         d.extend(STATS);
@@ -111,7 +112,7 @@ mod tests {
         d.extend(xp.to_le_bytes());
         d.extend(3u32.to_le_bytes());
         d.extend([0; 40]);
-        for v in [10u32, 14, 13, 11, 15, 12, 12, 2] {
+        for v in [10u32, 14, 13, 11, 15, 12, 12, defenses] {
             d.extend(v.to_le_bytes());
         }
         d.extend(DEFENSES);
@@ -119,20 +120,24 @@ mod tests {
     }
 
     fn sample() -> Vec<u8> {
+        sample_of(VERSIONS[0])
+    }
+
+    fn sample_of(versions: [u32; 4]) -> Vec<u8> {
         let mut d = 1u32.to_le_bytes().to_vec();
         d.extend(4u32.to_le_bytes());
-        for (id, v) in VERSIONS {
+        for (id, v) in IDS.into_iter().zip(versions) {
             d.extend(id);
             d.extend(v.to_le_bytes());
         }
-        d.extend(character("Prototype/Player_New_Game", 5000));
+        d.extend(character("Prototype/Player_New_Game", 5000, versions[1]));
         d.extend(750u32.to_le_bytes());
         d.extend([0, 0]);
         d.extend(AFTER_MONEY);
         d.extend([0; 62]);
         d.extend(LATER);
-        d.extend(character("Companion/Companion_Eder", 4000));
-        d.extend(character("Companion/Companion_Eder", 100));
+        d.extend(character("Companion/Companion_Eder", 4000, versions[1]));
+        d.extend(character("Companion/Companion_Eder", 100, versions[1]));
         d
     }
 
@@ -157,6 +162,15 @@ mod tests {
     }
 
     #[test]
+    fn an_early_patch_reads_the_same() {
+        let d = sample_of(VERSIONS[1]);
+        let doc = parse(&d).unwrap();
+        assert_eq!(doc.view, parse(&sample()).unwrap().view);
+        assert_eq!(doc.to_bytes().unwrap(), d);
+        assert!(parse(&sample_of([5, 1, 2, 1])).is_none());
+    }
+
+    #[test]
     fn another_version_is_not_read() {
         let mut d = sample();
         d[24] = 9;
@@ -167,5 +181,6 @@ mod tests {
     #[test]
     fn runs_of_edits_hold() {
         crate::edit_fuzz::edits_hold("sample", &sample(), 30);
+        crate::edit_fuzz::edits_hold("early patch", &sample_of(VERSIONS[1]), 30);
     }
 }

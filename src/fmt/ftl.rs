@@ -1,4 +1,5 @@
-//! FTL: Faster Than Light saved game (`continue.sav`, file format 11, the current Steam version):
+//! FTL: Faster Than Light saved game (`continue.sav`, file format 11, the current Steam version, and 9,
+//! which lacks one flag at the start):
 //! plain little-endian 32-bit values and length-prefixed strings, no checksum.
 //!
 //! The layout follows the public descriptions of the file by Vhati's FTL Profile Editor and
@@ -12,6 +13,7 @@ use crate::tree::TreeDoc;
 
 pub const KIND: &str = "FTL saved game";
 const FORMAT: i32 = 11;
+const OLD_FORMAT: i32 = 9;
 /// The most reactor power the game's upgrade screen sells.
 const REACTOR: i64 = 25;
 
@@ -110,19 +112,20 @@ fn power(r: &mut R) -> Option<Power> {
 }
 
 pub fn looks(d: &[u8]) -> bool {
-    d.len() > 200 && d[..4] == FORMAT.to_le_bytes() && parse(d).is_ok()
+    d.len() > 200 && [FORMAT, OLD_FORMAT].iter().any(|f| d[..4] == f.to_le_bytes()) && parse(d).is_ok()
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    parse_inner(d).ok_or_else(|| "not an FTL saved game (format 11)".to_string())
+    parse_inner(d).ok_or_else(|| "not an FTL saved game (format 9 or 11)".to_string())
 }
 
 fn parse_inner(d: &[u8]) -> Option<TreeDoc> {
     let mut r = R { d, at: 0 };
-    if r.i32()? != FORMAT {
-        return None;
+    match r.i32()? {
+        FORMAT => _ = r.flag()?, // random native
+        OLD_FORMAT => {}
+        _ => return None,
     }
-    r.flag()?; // random native
     r.flag()?; // advanced edition content
     let diff_at = r.at;
     let difficulty = r.i32()?;
@@ -320,6 +323,24 @@ pub(crate) mod tests {
         assert_eq!(back.view.pointer("/Crew/1 - Ann (human)/Health").unwrap(), 150);
     }
 
+    /// The same save as the older format has it.
+    fn older() -> Vec<u8> {
+        let d = synthetic();
+        [&OLD_FORMAT.to_le_bytes()[..], &d[8..]].concat()
+    }
+
+    #[test]
+    fn the_older_format_reads_the_same() {
+        let d = older();
+        assert!(looks(&d));
+        let mut t = parse(&d).unwrap();
+        assert_eq!(t.view, parse(&synthetic()).unwrap().view);
+        assert_eq!(t.to_bytes().unwrap(), d);
+        t.set("/Ship/Scrap", serde_json::json!(9999)).unwrap();
+        assert_eq!(parse(&t.to_bytes().unwrap()).unwrap().view, t.view);
+        assert!(parse(&[&10i32.to_le_bytes()[..], &d[4..]].concat()).is_err());
+    }
+
     #[test]
     fn levels_stay_between_the_bars_in_use_and_the_most_sold() {
         let mut t = parse(&synthetic()).unwrap();
@@ -355,5 +376,6 @@ pub(crate) mod tests {
     #[test]
     fn runs_of_edits_hold() {
         crate::edit_fuzz::edits_hold("synthetic", &synthetic(), 30);
+        crate::edit_fuzz::edits_hold("older format", &older(), 30);
     }
 }

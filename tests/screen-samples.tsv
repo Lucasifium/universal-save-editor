@@ -71,7 +71,7 @@ Assassin's Creed Origins	sample	public saves from a save-sharing site
 Assassin's Creed Revelations	sample	public saves from a save-sharing site
 Assassin's Creed Rogue	sample	public saves from a save-sharing site
 Assassin's Creed Syndicate	sample	public saves from a save-sharing site
-Assassin's Creed Unity	none	public saves exist, but they are encrypted
+Assassin's Creed Unity	sample	public save from a save-sharing site
 Atelier Firis: The Alchemist and the Mysterious Journey	sample	public saves from a save-sharing site
 Atelier Sophie: The Alchemist of the Mysterious Book	sample	public saves from a save-sharing site
 Atomic Heart	sample	public early-2023 saves (zlib blocks) from a save-sharing site; saves from newer builds (Oodle blocks) not checked
@@ -535,7 +535,7 @@ Tekken	sample	public fixture from the game-tools-collection repository
 Tekken 2	sample	public fixture from the game-tools-collection repository
 Tekken 3	sample	public fixture from the game-tools-collection repository
 Terra Invicta	sample	public practice/speedrun save pack
-Terraria	sample	public player file (file version 319, Terraria 1.4.5) from an open-source repository; older 1.3 player files are not read
+Terraria	sample	public player file (file version 319, Terraria 1.4.5) from an open-source repository; 1.3 player files from a public tModLoader character repository
 TerrariaWorld	sample	public world from a player repository
 The Ascent	sample	public save from a save-sharing site
 The Banner Saga 3	sample	public fixture from the Game-Saves repository
@@ -1516,6 +1516,7 @@ Hellblade: Senua's Sacrifice	sample	public save from a save-sharing site
 Marsupilami 2: Salsa Palombia	sample	public save from a save-sharing site
 Ratchet & Clank: Rift Apart	sample	public save from a save-sharing site
 Reigns	sample	public save from a save-sharing site
+Revenge of the Savage Planet	sample	public save from a save-sharing site
 Untitled Goose Game	sample	public save from a save-sharing site
 A Tale of Paper: Refolded	sample	public save from a save-sharing site
 Doki Doki Literature Club Plus!	sample	public save from a save-sharing site

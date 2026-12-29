@@ -2,7 +2,9 @@
 //! Tina's Assault on Dragon Keep, Borderlands 2 as a game of its own, with "PSG" for "WSG".
 //!
 //! The file is a SHA-1 of the rest, the unpacked size (big-endian) and one LZO1X block;
-//! that outer part is a `Layer` in `formats.rs` (`unpack` / `pack` here). Inside is the
+//! that outer part is a `Layer` in `formats.rs` (`unpack` / `pack` here). On PlayStation Vita
+//! the block is zlib, the SHA-1 ends with it, and what was in the 64 KB file stays behind it.
+//! Inside is the
 //! "WSG" blob read here: its own size, "WSG", version 2, the CRC-32 and size of the
 //! character data, then that data Huffman-coded (the tree first, pre-order: 1 + byte for
 //! a leaf, 0 for a branch; bits most significant first). The character data is a
@@ -207,12 +209,49 @@ pub fn unpack(d: &[u8]) -> Option<Vec<u8>> {
         return None;
     }
     let size = u32::from_be_bytes(d[20..24].try_into().ok()?) as usize;
-    if size < 20 || size > BLOCK || sha1(&d[20..])[..] != d[..20] {
+    if size < 20 || size > BLOCK {
+        return None;
+    }
+    if d.len() == VITA_FILE {
+        if let Some((inner, end)) = vita_block(d, size) {
+            return (sha1(&d[20..end])[..] == d[..20] && looks(&inner)).then_some(inner);
+        }
+    }
+    if sha1(&d[20..])[..] != d[..20] {
         return None;
     }
     let body = &d[24..];
     let inner = super::lzo1x::decompress(body, size)?;
     looks(&inner).then_some(inner)
+}
+
+const VITA_FILE: usize = 0x10000;
+
+/// The unpacked zlib block of a Vita save, and where it ends in the file.
+fn vita_block(d: &[u8], size: usize) -> Option<(Vec<u8>, usize)> {
+    let mut inner = Vec::with_capacity(size);
+    let mut z = flate2::Decompress::new(true);
+    let done = z.decompress_vec(&d[24..], &mut inner, flate2::FlushDecompress::Finish).ok()?;
+    (done == flate2::Status::StreamEnd && inner.len() == size).then(|| (inner, 24 + z.total_in() as usize))
+}
+
+/// The file for an edited WSG blob, packed the way `original` is.
+pub fn pack_like(original: &[u8], inner: &[u8]) -> Result<Vec<u8>, String> {
+    let size = original.get(20..24).map_or(0, |b| u32::from_be_bytes([b[0], b[1], b[2], b[3]]) as usize);
+    if original.len() != VITA_FILE || size > BLOCK || vita_block(original, size).is_none() {
+        return pack(inner);
+    }
+    let packed = super::zlib::zlib(inner, 6);
+    let end = 24 + packed.len();
+    if end > VITA_FILE || inner.len() > BLOCK {
+        return Err("this character's data is too big for a PlayStation Vita save".into());
+    }
+    let mut out = original.to_vec();
+    out[20..24].copy_from_slice(&(inner.len() as u32).to_be_bytes());
+    out[24..end].copy_from_slice(&packed);
+    let h = sha1(&out[20..end]);
+    out[..20].copy_from_slice(&h);
+    Ok(out)
 }
 
 /// The file for a WSG blob: LZO1X, size, SHA-1.
@@ -1112,6 +1151,27 @@ pub(crate) mod tests {
         *bad.last_mut().unwrap() ^= 1;
         assert!(unpack(&bad).is_none(), "SHA-1 is checked");
         assert!(unpack(&vec![0u8; 45_000]).is_none(), "an all-zero file isn't a save");
+    }
+
+    #[test]
+    fn vita_saves_keep_their_size() {
+        let blob = sample_blob(false);
+        let packed = crate::fmt::zlib::zlib(&blob, 6);
+        let mut file = [&[0; 20][..], &(blob.len() as u32).to_be_bytes(), &packed, b"left over"].concat();
+        let h = sha1(&file[20..24 + packed.len()]);
+        file[..20].copy_from_slice(&h);
+        file.resize(VITA_FILE, 0);
+        assert_eq!(unpack(&file).unwrap(), blob);
+        assert_eq!(pack_like(&file, &blob).unwrap(), file);
+        let mut doc = parse(&blob).unwrap();
+        doc.set("/Character/Level", 35.into()).unwrap();
+        let out = pack_like(&file, &doc.to_bytes().unwrap()).unwrap();
+        assert_eq!(out.len(), VITA_FILE);
+        assert_eq!(parse(&unpack(&out).unwrap()).unwrap().view, doc.view);
+        file[30] ^= 1;
+        assert!(unpack(&file).is_none());
+        let pc = pack(&blob).unwrap();
+        assert_eq!(pack_like(&pc, &blob).unwrap(), pc);
     }
 
     #[test]

@@ -156,8 +156,10 @@ fn settle(d: &mut Vec<u8>, touched: &[usize]) {
     }
 }
 
+/// Other games of the same studio write sections with an `m_Permanent` of their own, so the bag
+/// with its places for consumables must be there too.
 pub fn looks(d: &[u8]) -> bool {
-    d.starts_with(&[0xEE, 0xFF, 0x01, 0x10]) && u32_at(d, 8) == Some(crc("m_Permanent")) && section(d, 1).is_some()
+    slots(d).is_some() && d.starts_with(&[0xEE, 0xFF, 0x01, 0x10]) && u32_at(d, 8) == Some(crc("m_Permanent")) && section(d, 1).is_some()
 }
 
 /// The playable characters, by the code the save names them with.
@@ -315,6 +317,16 @@ mod tests {
             rec(&mut bag, "invCosume", 4, 30, &[]);
         }
         [sect(1, &play), sect(4, &bag)].concat()
+    }
+
+    #[test]
+    fn a_file_without_the_bag_is_refused() {
+        let mut other = vec![];
+        rec(&mut other, "m_Permanent", 1, 0, &[]);
+        rec(&mut other, "money", 0, 4, &1234u32.to_le_bytes());
+        rec(&mut other, "m_Permanent", 2, 0, &[]);
+        assert!(!looks(&sect(1, &other)));
+        assert!(!looks(&[sect(1, &other), sect(4, &other)].concat()));
     }
 
     #[test]

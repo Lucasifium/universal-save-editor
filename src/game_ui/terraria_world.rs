@@ -385,9 +385,9 @@ fn paintable_blocks(map: &WorldMap) -> (Vec<String>, Vec<u16>) {
     v.into_iter().unzip()
 }
 
-fn paintable_walls() -> (Vec<String>, Vec<u16>) {
+fn paintable_walls(map: &WorldMap) -> (Vec<String>, Vec<u16>) {
     let p = tw::palette();
-    let v: Vec<(String, u16)> = (1..p.walls.len().min(0x400)).filter_map(|w| p.walls[w].as_ref().map(|k| (format!("#{w} {}", k.name), w as u16))).collect();
+    let v: Vec<(String, u16)> = (1..p.walls.len().min(map.wall_limit())).filter_map(|w| p.walls[w].as_ref().map(|k| (format!("#{w} {}", k.name), w as u16))).collect();
     v.into_iter().unzip()
 }
 
@@ -426,7 +426,7 @@ fn map_tab(ui: &mut Ui, cx: &mut GameCtx) {
                 }
             }
             Tool::Wall => {
-                let (names, ids) = paintable_walls();
+                let (names, ids) = paintable_walls(&map);
                 let cur = ids.iter().position(|&i| i == v.wall).map_or_else(String::new, |i| names[i].clone());
                 ui.label(tr("Wall:"));
                 if let Some(Value::String(s)) = crate::widgets::choice_editor(ui, "tw_wall", &cur, &names, 240.0) {
