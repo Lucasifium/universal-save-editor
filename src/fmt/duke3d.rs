@@ -1,7 +1,8 @@
-//! Duke Nukem 3D: Atomic Edition and Redneck Rampage saves (`GAME0.SAV`): the state of the
-//! engine written as one packed block after another, each with its length before it. The sprites,
+//! Duke Nukem 3D (1.3D and the Atomic Edition), Redneck Rampage and Redneck Rampage Rides Again
+//! saves (`GAME0.SAV`): the state of the engine written as one packed block after another, each with its length before it. The sprites,
 //! which hold the player's health, are written as the difference from the sprite before, and
 //! Redneck Rampage writes the players as the difference from the byte before.
+//! 1.3D has no block for the number of players, so that every other one comes a place earlier.
 //! A block may also be stored as it is, which is how the edited ones are written back.
 
 use super::fields::{Builder, Checksum, Kind};
@@ -26,6 +27,8 @@ struct Game {
     kind: &'static str,
     /// The first block: the version of the save, stored as it is.
     start: &'static [u8],
+    /// Whether the blocks are those of 1.3D: one fewer at the start, and codes of a plain size.
+    first: bool,
     /// The size of one player.
     #[cfg_attr(not(test), allow(dead_code))]
     player: usize,
@@ -47,10 +50,46 @@ struct Game {
     items: &'static [Amount],
 }
 
-const GAMES: [Game; 2] = [
+impl Game {
+    /// Where a block stands in the file; the numbers above are those of the Atomic Edition.
+    fn block(&self, i: usize) -> usize {
+        i - usize::from(self.first)
+    }
+
+    fn open(&self, d: &[u8], blocks: &[(usize, usize)], i: usize) -> Option<Vec<u8>> {
+        let &(at, len) = blocks.get(self.block(i))?;
+        unpack_codes(&d[at..at + len], self.first)
+    }
+}
+
+const DUKE: [Amount; 10] = [
+    (tx("Pistol"), 1, 200),
+    (tx("Shotgun"), 2, 50),
+    (tx("Chaingun Cannon"), 3, 200),
+    (tx("RPG"), 4, 50),
+    (tx("Pipebombs"), 5, 50),
+    (tx("Shrinker"), 6, 50),
+    (tx("Devastator"), 7, 99),
+    (tx("Laser Tripbombs"), 8, 10),
+    (tx("Freezethrower"), 9, 99),
+    (tx("Expander"), 11, 50),
+];
+
+const LEONARD: [Amount; 7] = [
+    (tx("Revolver"), 1, 200),
+    (tx("Shotgun"), 2, 50),
+    (tx("Hunting rifle"), 3, 200),
+    (tx("Crossbow"), 4, 30),
+    (tx("Dynamite"), 5, 30),
+    (tx("Alien Arm Gun"), 7, 99),
+    (tx("Powder Keg"), 8, 1),
+];
+
+const GAMES: [Game; 4] = [
     Game {
         kind: "Duke Nukem 3D save",
         start: &[8, 0, 4, 0, 0, 0, 0x75, 0, 0, 0],
+        first: false,
         player: 911,
         cut: &[14_576],
         steps: false,
@@ -59,18 +98,7 @@ const GAMES: [Game; 2] = [
         armor: Some(810),
         ammo: 658,
         owned: 881,
-        weapons: &[
-            (tx("Pistol"), 1, 200),
-            (tx("Shotgun"), 2, 50),
-            (tx("Chaingun Cannon"), 3, 200),
-            (tx("RPG"), 4, 50),
-            (tx("Pipebombs"), 5, 50),
-            (tx("Shrinker"), 6, 50),
-            (tx("Devastator"), 7, 99),
-            (tx("Laser Tripbombs"), 8, 10),
-            (tx("Freezethrower"), 9, 99),
-            (tx("Expander"), 11, 50),
-        ],
+        weapons: &DUKE,
         shared: None,
         items: &[
             (tx("Portable Medkit"), 728, 100),
@@ -85,6 +113,7 @@ const GAMES: [Game; 2] = [
     Game {
         kind: "Redneck Rampage save",
         start: &[8, 0, 4, 0, 0, 0, 0x6c, 0, 0, 0],
+        first: false,
         player: 1_439,
         cut: &[16_384, 6_640],
         steps: true,
@@ -93,15 +122,7 @@ const GAMES: [Game; 2] = [
         armor: None,
         ammo: 672,
         owned: 1_361,
-        weapons: &[
-            (tx("Revolver"), 1, 200),
-            (tx("Shotgun"), 2, 50),
-            (tx("Hunting rifle"), 3, 200),
-            (tx("Crossbow"), 4, 30),
-            (tx("Dynamite"), 5, 30),
-            (tx("Alien Arm Gun"), 7, 99),
-            (tx("Powder Keg"), 8, 1),
-        ],
+        weapons: &LEONARD,
         shared: Some((4, 5)),
         items: &[
             (tx("Whiskey"), 744, 100),
@@ -112,19 +133,73 @@ const GAMES: [Game; 2] = [
             (tx("Hip Waders"), 1_310, 2_000),
         ],
     },
+    Game {
+        kind: "Duke Nukem 3D save",
+        start: &[8, 0, 4, 0, 0, 0, 0x67, 0, 0, 0],
+        first: true,
+        player: 1_362,
+        cut: &[16_344, 5_448],
+        steps: false,
+        last_health: 650,
+        sprite: 724,
+        armor: Some(1_280),
+        ammo: 652,
+        owned: 1_333,
+        // The Expander came with the Atomic Edition.
+        weapons: DUKE.split_at(9).0,
+        shared: None,
+        items: &[
+            (tx("Portable Medkit"), 718, 100),
+            (tx("Steroids"), 1_278, 400),
+            (tx("Holoduke"), 688, 2_400),
+            (tx("Jetpack"), 1_276, 1_600),
+            (tx("Night Vision Goggles"), 744, 1_200),
+            (tx("Scuba Gear"), 1_274, 6_400),
+            (tx("Protective Boots"), 1_296, 200),
+        ],
+    },
+    // Rides Again: room for four or five more weapons.
+    Game {
+        kind: "Redneck Rampage save",
+        start: &[8, 0, 4, 0, 0, 0, 0x6c, 0, 0, 0],
+        first: false,
+        player: 1_551,
+        cut: &[16_384, 8_432],
+        steps: true,
+        last_health: 670,
+        sprite: 760,
+        armor: None,
+        ammo: 672,
+        owned: 1_371,
+        weapons: &LEONARD,
+        shared: Some((4, 5)),
+        items: &[
+            (tx("Whiskey"), 754, 100),
+            (tx("Moonshine"), 1_314, 400),
+            (tx("Beer"), 1_312, 600),
+            (tx("Cow Pies"), 722, 2_400),
+            (tx("Snorkel"), 1_310, 6_400),
+            (tx("Hip Waders"), 1_320, 2_000),
+        ],
+    },
 ];
 
 pub(super) use super::bytes::size16_at as u16_at;
 
 /// Unpacks one block: LZW codes that grow from eight bits, after the size and the last code.
 pub(super) fn unpack(b: &[u8]) -> Option<Vec<u8>> {
+    unpack_codes(b, false)
+}
+
+/// `first`: as 1.3D packs, with codes as long as the count of words needs and never shorter.
+fn unpack_codes(b: &[u8], first: bool) -> Option<Vec<u8>> {
     let (size, last) = (u16_at(b, 0)?, u16_at(b, 2)?);
     if last == 0 {
         return Some(b.get(4..4 + size)?.to_vec());
     }
     let mut letter: Vec<u8> = (0..=255).collect();
     let mut before: Vec<usize> = (0..256).collect();
-    let (mut bit, mut width, mut out) = (32, 8, Vec::with_capacity(size));
+    let (mut bit, mut width, mut out) = (32, if first { 9 } else { 8 }, Vec::with_capacity(size));
     for code in 256..last.max(257) {
         let mut word = [0; 4];
         let from = b.get(bit >> 3..)?;
@@ -137,7 +212,7 @@ pub(super) fn unpack(b: &[u8]) -> Option<Vec<u8>> {
         bit += width;
         // The codes that can't come yet are written with one bit less.
         let half = (1 << (width - 1)) - 1;
-        if now & half > (code - 1) & half {
+        if !first && now & half > (code - 1) & half {
             now &= half;
             bit -= 1;
         }
@@ -160,7 +235,7 @@ pub(super) fn unpack(b: &[u8]) -> Option<Vec<u8>> {
         if out.len() >= size {
             break;
         }
-        if code + 1 > 1 << width {
+        if code + 1 + usize::from(first) > 1 << width {
             width += 1;
         }
     }
@@ -194,9 +269,12 @@ struct Save {
 }
 
 fn read(d: &[u8]) -> Option<Save> {
-    let game = GAMES.iter().find(|g| d.starts_with(g.start))?;
     let blocks = blocks(d)?;
-    let open = |i: usize| blocks.get(i).and_then(|&(at, len)| unpack(&d[at..at + len]));
+    GAMES.iter().filter(|g| d.starts_with(g.start)).find_map(|g| read_as(d, g, &blocks))
+}
+
+fn read_as(d: &[u8], game: &'static Game, blocks: &[(usize, usize)]) -> Option<Save> {
+    let open = |i: usize| game.open(d, blocks, i);
     let mut players = Vec::new();
     for (i, size) in game.cut.iter().enumerate() {
         players.extend(open(PLAYERS + i).filter(|p| p.len() == *size)?);
@@ -212,7 +290,7 @@ fn read(d: &[u8]) -> Option<Save> {
     let full = sprites.iter().take(SPRITES.len() - 1).all(|s| s.len() == PER_BLOCK * SPRITE);
     let sprite = u16_at(&players, game.sprite)?;
     let whole = sprites.last()?.len() == 4 * SPRITE;
-    (full && whole && sprite < 4_096).then_some(Save { game, blocks, sprites, players, sprite })
+    (full && whole && sprite < 4_096).then(|| Save { game, blocks: blocks.to_vec(), sprites, players, sprite })
 }
 
 /// The blocks of the players, as the game writes them.
@@ -258,7 +336,7 @@ fn put(file: &[u8], new: &[u8]) -> Vec<u8> {
     let mut changed: Vec<(usize, Vec<u8>)> = Vec::new();
     for (i, (was, now)) in cut(s.game, &old[..end]).into_iter().zip(cut(s.game, &new[..end])).enumerate() {
         if was != now {
-            changed.push((PLAYERS + i, now));
+            changed.push((s.game.block(PLAYERS + i), now));
         }
     }
     if old[end..] != new[end..] {
@@ -273,9 +351,9 @@ fn put(file: &[u8], new: &[u8]) -> Vec<u8> {
                 *step = step.wrapping_sub(by);
             }
         }
-        changed.push((SPRITES.start + this.0, s.sprites[this.0].clone()));
+        changed.push((s.game.block(SPRITES.start + this.0), s.sprites[this.0].clone()));
         if s.sprite + 1 < 4_096 && next.0 != this.0 {
-            changed.push((SPRITES.start + next.0, s.sprites[next.0].clone()));
+            changed.push((s.game.block(SPRITES.start + next.0), s.sprites[next.0].clone()));
         }
     }
     store(file, &s.blocks, &changed)
@@ -308,7 +386,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     let s = read(d).ok_or("This save has a layout from another version of the game.")?;
     let (g, inner) = (s.game, inner(&s));
-    let open = |i: usize| s.blocks.get(i).and_then(|&(at, len)| unpack(&d[at..at + len])).unwrap_or_default();
+    let open = |i: usize| g.open(d, &s.blocks, i).unwrap_or_default();
     let mut b = Builder::new(&inner);
     let name: String = open(NAME).iter().take_while(|c| **c != 0).map(|c| char::from(*c)).collect();
     b.info(&["Save", "Name"], name);
@@ -368,7 +446,7 @@ mod tests {
         players[g.last_health] = 150;
         let mut players = cut(g, &players).into_iter();
         let mut d = g.start.to_vec();
-        for i in 1..PLAYERS + 4 {
+        for i in 1 + usize::from(g.first)..PLAYERS + 4 {
             let mut data = match i {
                 NAME => b"E1L2\0".to_vec(),
                 28..39 => vec![0; PER_BLOCK * SPRITE],
@@ -428,6 +506,35 @@ mod tests {
         assert!(doc.view.pointer("/Ammo/Dynamite").is_none());
     }
 
+    #[test]
+    fn the_first_release_and_rides_again() {
+        let mut doc = parse(&sample(&GAMES[2])).unwrap();
+        doc.set("/Player/Armor", 100.into()).unwrap();
+        doc.set("/Weapons/Freezethrower/Owned", true.into()).unwrap();
+        assert!(doc.view.pointer("/Weapons/Expander").is_none());
+        let s = read(&doc.to_bytes().unwrap()).unwrap();
+        assert_eq!((s.players[654], s.players[1_280], s.players[1_342]), (93, 100, 1));
+        let mut doc = parse(&sample(&GAMES[3])).unwrap();
+        doc.set("/Items/Hip Waders", 255.into()).unwrap();
+        let s = read(&doc.to_bytes().unwrap()).unwrap();
+        assert_eq!((s.players[674], s.players[1_320], s.players.len()), (93, 255, 16 * 1_551));
+    }
+
+    /// 1.3D gives nine bits even to the first letter, and ten from the 257th word on.
+    #[test]
+    fn a_block_of_the_first_release_reads() {
+        let mut bits: Vec<bool> = Vec::new();
+        for code in 256..514usize {
+            let width = if code < 512 { 9 } else { 10 };
+            let value = if code == 256 { 7 } else { code - 1 };
+            bits.extend((0..width).map(|i| value >> i & 1 == 1));
+        }
+        let size = 258 * 259 / 2u16;
+        let mut b = [size.to_le_bytes(), 514u16.to_le_bytes()].concat();
+        b.extend(bits.chunks(8).map(|c| c.iter().rev().fold(0u8, |n, bit| n << 1 | u8::from(*bit))));
+        assert_eq!(unpack_codes(&b, true).unwrap(), vec![7; size.into()]);
+    }
+
     /// `abababab` as eight-bit letters, then the codes of the pairs seen before.
     #[test]
     fn a_packed_block_reads() {
@@ -450,7 +557,8 @@ mod tests {
     /// Runs of edits, those that add or remove something included, save and read back.
     #[test]
     fn runs_of_edits_hold() {
-        crate::edit_fuzz::edits_hold("GAME0.SAV", &sample(&GAMES[0]), 3);
-        crate::edit_fuzz::edits_hold("GAME0.SAV", &sample(&GAMES[1]), 3);
+        for g in &GAMES {
+            crate::edit_fuzz::edits_hold("GAME0.SAV", &sample(g), 3);
+        }
     }
 }

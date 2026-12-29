@@ -1,0 +1,19 @@
+name = "Mega Man X DiVE Offline"
+tab = "Player"
+accent = [40, 120, 220]
+markers = ["/Item/0/$ib", "/Player/$i", "/ExtraSaveInfo/$zza", "/WeaponExpert"]
+subtitle = '''The files named with 32 letters and digits. Experience and the count of every item, listed by the game's own item numbers. Close the game first.'''
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Experience", "/Player/$i"],
+]
+
+[[lists]]
+title = "Items"
+path = "/Item"
+shape = "array"
+id_key = "$ia"
+qty_keys = ["$ib"]
+names = []

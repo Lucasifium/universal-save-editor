@@ -350,6 +350,12 @@ pub enum Layer {
     Wreckfest,
     /// Tale of Immortal `.cache`: gzip with a key added to every byte.
     TaleOfImmortal,
+    /// Army of Ruin `campaign.mlk`: gzip with every byte taken from 0x1E.
+    ArmyOfRuin,
+    /// Mega Man X DiVE Offline: named texts, most of them JSON, in base64.
+    MmxDive(Arc<fmt::mmx_dive::Texts>),
+    /// Mouse: P.I. For Hire `.rsf`: two states of the game in deflate streams.
+    MousePi(fmt::mouse_pi::Packed),
     /// Clutch: Lua text in a zlib stream with two scrambled bytes.
     Clutch(fmt::clutch::Packed),
     /// Battlestations: Pacific: Lua text in pieces of zlib data.
@@ -698,6 +704,9 @@ impl Layer {
             Layer::PotionCraft => "Potion Craft save encryption".into(),
             Layer::Wreckfest => "Wreckfest block compression".into(),
             Layer::TaleOfImmortal => "Tale of Immortal key".into(),
+            Layer::ArmyOfRuin => "Army of Ruin save (gzip)".into(),
+            Layer::MmxDive(_) => "Mega Man X DiVE Offline save (base64)".into(),
+            Layer::MousePi(_) => "Mouse: P.I. For Hire save (deflate)".into(),
             Layer::Clutch(_) => "Clutch profile (zlib)".into(),
             Layer::BattlestationsPacific(_) => "Battlestations: Pacific save (zlib)".into(),
             Layer::SwordCoast => "Sword Coast Legends key".into(),
@@ -1856,6 +1865,9 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::PotionCraft => fmt::potion::pack(&data)?,
         Layer::Wreckfest => fmt::wreckfest::pack(&data)?,
         Layer::TaleOfImmortal => fmt::tale_of_immortal::pack(&data),
+        Layer::ArmyOfRuin => fmt::army_of_ruin::pack(&data),
+        Layer::MmxDive(texts) => fmt::mmx_dive::pack(texts, &data)?,
+        Layer::MousePi(p) => fmt::mouse_pi::close(p, &data),
         Layer::Clutch(p) => fmt::clutch::close(p, &data),
         Layer::BattlestationsPacific(p) => fmt::battlestations_pacific::close(p, &data),
         Layer::SwordCoast => fmt::sword_coast::pack(&data),
@@ -3202,6 +3214,15 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     }
     if let Some(gzip) = fmt::tale_of_immortal::open(data) {
         return Some((Layer::TaleOfImmortal, gzip));
+    }
+    if let Some(gzip) = fmt::army_of_ruin::open(data) {
+        return Some((Layer::ArmyOfRuin, gzip));
+    }
+    if let Some((texts, json)) = fmt::mmx_dive::open(data) {
+        return Some((Layer::MmxDive(Arc::new(texts)), json));
+    }
+    if let Some((p, plain)) = fmt::mouse_pi::open(data) {
+        return Some((Layer::MousePi(p), plain));
     }
     if let Some((p, text)) = fmt::clutch::open(data) {
         return Some((Layer::Clutch(p), text));

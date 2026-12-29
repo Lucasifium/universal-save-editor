@@ -41,6 +41,9 @@ mod mad_riders;
 mod mad_trax;
 mod magicka;
 mod mayhem_brawler;
+mod doom3_bfg;
+mod aliens_vs_predator;
+mod forgive_me_father2;
 mod mega_man_x8;
 mod moria;
 mod most_wanted_ten;
@@ -115,6 +118,9 @@ pub const READERS: &[Format] = &[
     (mad_trax::looks, mad_trax::parse),
     (magicka::looks, magicka::parse),
     (mayhem_brawler::looks, mayhem_brawler::parse),
+    (doom3_bfg::looks, doom3_bfg::parse),
+    (aliens_vs_predator::looks, aliens_vs_predator::parse),
+    (forgive_me_father2::looks, forgive_me_father2::parse),
     (mega_man_x8::looks, mega_man_x8::parse),
     (moria::looks, moria::parse),
     (most_wanted_ten::looks, most_wanted_ten::parse),
