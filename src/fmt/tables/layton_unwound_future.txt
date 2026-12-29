@@ -1,7 +1,7 @@
 !kind|Professor Layton and the Unwound Future save
 !size|8000
 !size|10000
-!head|4|4c4159544f4e4a494b414e52594f4b4f
+!is|4|4c4159544f4e4a494b414e52594f4b4f
 !crc32|404|5800|400
 General>Name|410|t10|-
 General>Picarats|700|u16|0..9999
