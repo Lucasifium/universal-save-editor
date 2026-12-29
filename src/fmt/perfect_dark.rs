@@ -6,7 +6,7 @@
 //! as few bits as it can, and then the start of the body once more until the file is full. The
 //! layout and the check are the ones of PDSaveEditor (MIT, see THIRD_PARTY_NOTICES).
 
-use super::bytes::le32;
+use super::bytes::{bits_at, le32, put_bits_at};
 use super::fields::{Builder, Checksum, Kind};
 use super::mpk;
 use crate::tree::TreeDoc;
@@ -214,20 +214,9 @@ fn shown(what: What) -> Vec<Bits> {
     }
 }
 
-fn get(body: &[u8], b: &Bits) -> u32 {
-    (b.at..b.at + b.width).fold(0, |n, i| n << 1 | u32::from(body[i / 8] >> (7 - i % 8) & 1))
-}
-
-fn set(body: &mut [u8], b: &Bits, n: u32) {
-    for (k, i) in (b.at..b.at + b.width).enumerate() {
-        let on = n >> (b.width - 1 - k) & 1;
-        body[i / 8] = body[i / 8] & !(0x80 >> (i % 8)) | (on as u8) << (7 - i % 8);
-    }
-}
-
 /// Every value shown, four bytes each.
 fn numbers(d: &[u8], files: &[File]) -> Vec<u8> {
-    let of = |f: &File| shown(f.what).iter().flat_map(|b| get(&d[f.body..f.body + f.len], b).to_le_bytes()).collect::<Vec<_>>();
+    let of = |f: &File| shown(f.what).iter().flat_map(|b| bits_at(&d[f.body..f.body + f.len], b.at, b.width).to_le_bytes()).collect::<Vec<_>>();
     files.iter().flat_map(of).collect()
 }
 
@@ -237,7 +226,7 @@ fn put(file: &[u8], new: &[u8]) -> Vec<u8> {
     for f in files(file) {
         let mut body = file[f.body..f.body + f.len].to_vec();
         for b in shown(f.what) {
-            set(&mut body, &b, new.next().unwrap_or_default());
+            put_bits_at(&mut body, b.at, b.width, new.next().unwrap_or_default());
         }
         if body == file[f.body..f.body + f.len] {
             continue;

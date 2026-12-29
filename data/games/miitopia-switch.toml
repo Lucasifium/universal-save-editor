@@ -1,0 +1,70 @@
+name = "Miitopia (Switch)"
+tab = "Party"
+accent = [230, 150, 50]
+kind = "Miitopia save"
+markers = ["/General/HP Bananas", "/Miis"]
+subtitle = "The main.sav of a Switch save dump."
+tiles = [
+    ["Gold", "/General/Gold"],
+    ["HP Bananas", "/General/HP Bananas"],
+    ["MP Candies", "/General/MP Candies"],
+    ["Game Tickets", "/General/Game Tickets"],
+]
+
+[[sections]]
+title = "General"
+rows = [
+    ["Gold", "/General/Gold"],
+    ["HP Bananas", "/General/HP Bananas"],
+    ["MP Candies", "/General/MP Candies"],
+    ["Game Tickets", "/General/Game Tickets"],
+    ["Miis rescued", "/General/Miis rescued"],
+]
+
+[[lists]]
+title = "Outing Tickets"
+path = "/Outing Tickets"
+shape = "map"
+
+[[tables]]
+title = "Miis"
+path = "/Miis"
+name = []
+cols = [
+    ["Job", "/Job"],
+    ["Personality", "/Personality"],
+]
+
+[[tables]]
+title = "Boosts"
+path = "/Boosts"
+name = []
+cols = [
+    ["HP", "/HP"],
+    ["MP", "/MP"],
+    ["Attack", "/Attack"],
+    ["Defense", "/Defense"],
+    ["Magic", "/Magic"],
+    ["Speed", "/Speed"],
+]
+
+[[tables]]
+title = "Job experience"
+path = "/Job experience"
+name = []
+cols = [
+    ["Warrior", "/Warrior"],
+    ["Mage", "/Mage"],
+    ["Cleric", "/Cleric"],
+    ["Thief", "/Thief"],
+    ["Pop Star", "/Pop Star"],
+    ["Vampire", "/Vampire"],
+    ["Chef", "/Chef"],
+    ["Tank", "/Tank"],
+    ["Imp", "/Imp"],
+    ["Princess", "/Princess"],
+    ["Flower", "/Flower"],
+    ["Scientist", "/Scientist"],
+    ["Cat", "/Cat"],
+    ["Elf", "/Elf"],
+]
