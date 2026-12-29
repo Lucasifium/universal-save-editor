@@ -39906,8 +39906,8 @@ Common places emulators and games keep save files:
 Common places games keep save files on this PC:
 = Typowe miejsca, w których gry przechowują pliki zapisu na tym komputerze:
 
-{0} games, {1} of them with a screen of their own: Elden Ring, Baldur's Gate, Mass Effect, Final Fantasy, Stardew Valley, Terraria, Cyberpunk 2077 and many more · Pokémon Gen I–III (emulator saves) · {2}
-= {0} gier, {1} z nich z własnym ekranem: Elden Ring, Baldur's Gate, Mass Effect, Final Fantasy, Stardew Valley, Terraria, Cyberpunk 2077 i wiele innych · Pokémon Gen I–III (zapisy z emulatora) · {2}
+Supports {0}+ PC games and {1}+ console games, {2} of them with a screen of their own: Elden Ring, Baldur's Gate, Mass Effect, Final Fantasy, Stardew Valley, Terraria, Cyberpunk 2077 and many more · Pokémon Gen I–III (emulator saves) · {3}
+= Obsługuje {0}+ gier na PC i {1}+ gier konsolowych, {2} z nich ma własny ekran: Elden Ring, Baldur's Gate, Mass Effect, Final Fantasy, Stardew Valley, Terraria, Cyberpunk 2077 i wiele innych · Pokémon Gen I–III (zapisy z emulatora) · {3}
 
 the full list is on the website
 = pełna lista jest na stronie internetowej
@@ -70868,8 +70868,8 @@ Careers and sandboxes from %USERPROFILE%\Saved Games\Frontier Developments\Juras
 Chitose
 = Chitose
 
-CommanderSlot000.sav from %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames. The officers of your station: their trait, missions, years of service and stress. Stress runs from 0 to 1 and is only in the file for officers who have some. Close the game first.
-= CommanderSlot000.sav z %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames. Funkcjonariusze twojego posterunku: cecha, misje, lata służby i stres. Stres wynosi od 0 do 1 i jest w pliku tylko u tych, którzy go mają. Najpierw zamknij grę.
+CommanderSlot000.sav from %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames. The officers of your station: their trait, missions, years of service and stress. Stress runs from 0 to 1 and is only in the file for officers who have some. A file with the game's checksum in it opens for viewing only. Close the game first.
+= CommanderSlot000.sav z %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames. Funkcjonariusze twojego posterunku: cecha, misje, lata służby i stres. Stres wynosi od 0 do 1 i jest w pliku tylko u tych, którzy go mają. Plik z sumą kontrolną gry można tylko przeglądać. Najpierw zamknij grę.
 
 Crazy Delivery, course {0}
 = Crazy Delivery, trasa {0}
@@ -70889,8 +70889,8 @@ Game screen: every character's traits and trait points, archetype levels, materi
 Game screen: money, the upgrades of the Goromaru and the best scores of the minigames. The save is decrypted, with its checksum kept right
 = Ekran gry: pieniądze, ulepszenia statku Goromaru i najlepsze wyniki minigier. Zapis jest odszyfrowywany, a suma kontrolna pozostaje poprawna
 
-Game screen: the best rating, best time and times completed of every mission (LevelStats.sav), and the missions and grades that open rewards (MetaGameProfile.sav). Commander mode (CommanderSlot000.sav): every officer's trait, missions, years of service and stress
-= Ekran gry: najlepszy wynik, najlepszy czas i liczba ukończeń każdej misji (LevelStats.sav) oraz misje i oceny otwierające nagrody (MetaGameProfile.sav). Tryb dowódcy (CommanderSlot000.sav): cecha, misje, lata służby i stres każdego funkcjonariusza
+Game screen: the best rating, best time and times completed of every mission (LevelStats.sav), and the missions and grades that open rewards (MetaGameProfile.sav). Commander mode (CommanderSlot000.sav): every officer's trait, missions, years of service and stress (a file with the game's checksum in it can only be viewed)
+= Ekran gry: najlepszy wynik, najlepszy czas i liczba ukończeń każdej misji (LevelStats.sav) oraz misje i oceny otwierające nagrody (MetaGameProfile.sav). Tryb dowódcy (CommanderSlot000.sav): cecha, misje, lata służby i stres każdego funkcjonariusza (plik z sumą kontrolną gry można tylko przeglądać)
 
 Game screen: the best score and best time of every mission, on normal and on hard. The save's encryption and checksum are redone on write
 = Ekran gry: najlepszy wynik i najlepszy czas każdej misji, na normalnym i trudnym poziomie. Szyfrowanie i suma kontrolna zapisu są wykonywane ponownie przy zapisie
@@ -71011,6 +71011,9 @@ profile.sav from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, in the folder named af
 
 save_0.sav, save_1.sav and so on from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, in the folder named after your account: one file for each character. Shows the places, bosses and items that the campaign and the adventure rolled, and the area each is in. A new difficulty counts for the world as it is, without a new roll. Close the game first.
 = save_0.sav, save_1.sav i kolejne z %LOCALAPPDATA%\Remnant2\Saved\SaveGames, w folderze o nazwie twojego konta: po jednym pliku na postać. Pokazuje miejsca, bossów i przedmioty wylosowane w kampanii i przygodzie oraz obszar, w którym się znajdują. Nowy poziom trudności dotyczy świata takiego, jaki jest, bez ponownego losowania. Najpierw zamknij grę.
+
+This commander file has a checksum from the game that the editor can't work out again, so it opens for viewing only.
+= Ten plik dowódcy zawiera sumę kontrolną gry, której edytor nie potrafi obliczyć na nowo, więc można go tylko przeglądać.
 
 Game screen: the experience of each god
 = Ekran gry: doświadczenie każdego boga

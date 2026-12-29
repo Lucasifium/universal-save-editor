@@ -61,7 +61,7 @@
 - Remnant 2 has its own screens: traits, materials, consumables and gear levels of every character, and what your campaign and adventure rolled.
 - Jurassic World Evolution 2: the money of every park and the genomes can be edited.
 - Like a Dragon: Infinite Wealth and Pirate Yakuza in Hawaii have their own screen: money, party levels and bonds, Sujimon, the ship and the minigame records.
-- Ready or Not: a screen for the officers of commander mode.
+- Ready or Not: a screen for the officers of commander mode. A file with the game's checksum in it can only be viewed.
 - Barotrauma: a screen for the players of a multiplayer campaign and what they carry.
 - Don't Starve Together: the world file opens with its season and every chest.
 - Medieval Dynasty (co-op versions): season, year and technology points.
