@@ -467,7 +467,7 @@ fn containers(b: &[u8], first: usize) -> Option<Vec<Container>> {
 // ------------------------------------------------------------------ property stream
 
 /// Offsets of the values of leaves with this name hash and type.
-fn leaves(d: &[u8], key: u32, ty: u16) -> Vec<usize> {
+pub(super) fn leaves(d: &[u8], key: u32, ty: u16) -> Vec<usize> {
     let k = key.to_le_bytes();
     let mut out = vec![];
     let mut p = 4;
@@ -487,11 +487,11 @@ fn arrays(d: &[u8], key: u32) -> Vec<usize> {
     [0x0A1D, 0x0A9D, 0x0B1D].into_iter().flat_map(|t| leaves(d, key, t)).collect()
 }
 
-const T_U32: u16 = 7;
-const T_ENUM: u16 = 0x19;
+pub(super) const T_U32: u16 = 7;
+pub(super) const T_ENUM: u16 = 0x19;
 const T_ID: u16 = 0x12;
-const K_CATEGORY: u32 = 0xFF3A_7B97;
-const K_LIST: u32 = 0x303E_B186;
+pub(super) const K_CATEGORY: u32 = 0xFF3A_7B97;
+pub(super) const K_LIST: u32 = 0x303E_B186;
 /// An object's id; the one just before an inventory list is the list's own.
 const K_OBJECT_ID: u32 = 0x6266_BD5F;
 /// Syndicate: the two references to the inventory in use.
@@ -500,10 +500,10 @@ const K_IN_USE: [u32; 2] = [0xD855_C0EA, 0xDD30_FDB3];
 /// main game's lists, which are longer but never change there.
 const RIPPER_INVENTORY: u64 = 0x0000_004C_7E62_A5F1;
 /// The enum before an inventory list in Brotherhood and Revelations naming whose it is.
-const K_OWNER: u32 = 0xB159_0889;
+pub(super) const K_OWNER: u32 = 0xB159_0889;
 const OWNER_PLAYER: u32 = 0x4424_9429;
-const T_LIST: u16 = 0x0A1D;
-const K_COUNT: u32 = 0xF77B_9912;
+pub(super) const T_LIST: u16 = 0x0A1D;
+pub(super) const K_COUNT: u32 = 0xF77B_9912;
 const K_QUANTITY: u32 = 0x6685_7460;
 const K_ITEM_ID: u32 = 0xBF29_8A20;
 /// An inventory's item list (Odyssey).
@@ -516,7 +516,7 @@ type Spot = (usize, usize);
 
 /// Where a section of the screen puts an inventory category.
 #[derive(Clone, Copy, PartialEq)]
-enum Group {
+pub(super) enum Group {
     Money,
     Materials,
     Trade,
@@ -524,7 +524,7 @@ enum Group {
 }
 
 /// `InvItem_*` category names (CRC-32 of the name) the screens show.
-const CATEGORIES: &[(u32, &str, Group)] = &[
+pub(super) const CATEGORIES: &[(u32, &str, Group)] = &[
     (0x12F6_B6F1, "Money", Group::Money),
     (0xD98A_C0FF, "Creed Points", Group::Money),
     (0x1F8D_672A, "Wood", Group::Materials),

@@ -3,6 +3,7 @@
 
 use super::Format;
 
+mod assassins_creed_2;
 mod auryn_quest;
 mod avatar;
 mod awe_adventures;
@@ -13,14 +14,19 @@ mod cybermage;
 mod deaths_gambit;
 mod deathwatch;
 mod doom_legacy;
+mod flatout;
 mod ghost_recon;
 mod gris;
 mod hunting_unlimited;
 mod jaws_unleashed;
+mod journeyman_project;
 mod king_of_fighters_13;
+mod little_big_adventure;
 mod mad_riders;
+mod mad_trax;
 mod magicka;
 mod mega_man_x8;
+mod most_wanted_ten;
 mod ninja_gaiden_4;
 mod one_piece_uwr;
 mod operation_matriarchy;
@@ -39,11 +45,13 @@ mod virtual_city;
 mod virus_the_game;
 mod walking_dead_si;
 mod wild_eight;
+mod wizardry7;
 mod world_racing;
 mod xin_shenqi_3;
 mod zorro;
 
 pub const READERS: &[Format] = &[
+    (assassins_creed_2::looks, assassins_creed_2::parse),
     (auryn_quest::looks, auryn_quest::parse),
     (avatar::looks, avatar::parse),
     (awe_adventures::looks, awe_adventures::parse),
@@ -54,14 +62,19 @@ pub const READERS: &[Format] = &[
     (deaths_gambit::looks, deaths_gambit::parse),
     (deathwatch::looks, deathwatch::parse),
     (doom_legacy::looks, doom_legacy::parse),
+    (flatout::looks, flatout::parse),
     (ghost_recon::looks, ghost_recon::parse),
     (gris::looks, gris::parse),
     (hunting_unlimited::looks, hunting_unlimited::parse),
     (jaws_unleashed::looks, jaws_unleashed::parse),
+    (journeyman_project::looks, journeyman_project::parse),
     (king_of_fighters_13::looks, king_of_fighters_13::parse),
+    (little_big_adventure::looks, little_big_adventure::parse),
     (mad_riders::looks, mad_riders::parse),
+    (mad_trax::looks, mad_trax::parse),
     (magicka::looks, magicka::parse),
     (mega_man_x8::looks, mega_man_x8::parse),
+    (most_wanted_ten::looks, most_wanted_ten::parse),
     (ninja_gaiden_4::looks, ninja_gaiden_4::parse),
     (one_piece_uwr::looks, one_piece_uwr::parse),
     (operation_matriarchy::looks, operation_matriarchy::parse),
@@ -80,6 +93,7 @@ pub const READERS: &[Format] = &[
     (virus_the_game::looks, virus_the_game::parse),
     (walking_dead_si::looks, walking_dead_si::parse),
     (wild_eight::looks, wild_eight::parse),
+    (wizardry7::looks, wizardry7::parse),
     (world_racing::looks, world_racing::parse),
     (xin_shenqi_3::looks, xin_shenqi_3::parse),
     (zorro::looks, zorro::parse),

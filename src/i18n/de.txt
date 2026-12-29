@@ -75098,6 +75098,60 @@ Game screen: your cash
 Game screen: your hero's stats, health and gold
 = Spielansicht: Werte, Gesundheit und Gold deines Helden
 
+1.save (one file per slot) from Ubisoft Game Launcher\\savegames\\<account>\\4. Florins, and the smoke bombs, throwing knives, poison and bullets Ezio carries. Close the game first.
+= 1.save (eine Datei pro Speicherplatz) aus Ubisoft Game Launcher\\savegames\\<account>\\4. Florin sowie die Rauchbomben, Wurfmesser, Gifte und Kugeln, die Ezio bei sich trägt. Schließe zuerst das Spiel.
+
+<letters and numbers>.dat (one file per save) from %USERPROFILE%\\AppData\\LocalLow\\Baked Games\\Prison Simulator\\Data. Money, skill points and what you carry. Close the game first.
+= <Buchstaben und Ziffern>.dat (eine Datei pro Spielstand) aus %USERPROFILE%\\AppData\\LocalLow\\Baked Games\\Prison Simulator\\Data. Geld, Fertigkeitspunkte und was du bei dir trägst. Schließe zuerst das Spiel.
+
+<name>.lea from the League folder. The points of each driver. Close the game first.
+= <name>.lea aus dem Ordner League. Die Punkte jedes Fahrers. Schließe zuerst das Spiel.
+
+A .JSG file from the game's own folder. The energy left, up to 1,000,000. Close the game first.
+= Eine .JSG-Datei aus dem Ordner des Spiels. Die übrige Energie, bis 1.000.000. Schließe zuerst das Spiel.
+
+A .LBA file from the SAVE folder (the game is also called Relentless: Twinsen's Adventure). Kashes, health, magic points and clovers. Close the game first.
+= Eine .LBA-Datei aus dem Ordner SAVE (das Spiel heißt auch Relentless: Twinsen's Adventure). Kashes, Gesundheit, Magiepunkte und Kleeblätter. Schließe zuerst das Spiel.
+
+Game screen: Ezio's florins, smoke bombs, throwing knives, poison and bullets
+= Spielansicht: Ezios Florin, Rauchbomben, Wurfmesser, Gift und Kugeln
+
+Game screen: energy
+= Spielansicht: Energie
+
+Game screen: kashes, health, magic points and clovers
+= Spielansicht: Kashes, Gesundheit, Magiepunkte und Kleeblätter
+
+Game screen: money, the prison's funds, skill points and what you carry
+= Spielansicht: Geld, die Gefängniskasse, Fertigkeitspunkte und was du bei dir trägst
+
+Game screen: score
+= Spielansicht: Punkte
+
+Game screen: the money of each saved game
+= Spielansicht: das Geld jedes Spielstands
+
+Game screen: the points of each driver in a league
+= Spielansicht: die Punkte jedes Fahrers einer Liga
+
+Guard
+= Wärter
+
+Prison funds
+= Gefängniskasse
+
+SAVEGAME.DBS from the game folder, or a .SGM file of Wizardry Gold. Gold, experience, attributes and spell points. Close the game first.
+= SAVEGAME.DBS aus dem Spielordner oder eine .SGM-Datei von Wizardry Gold. Gold, Erfahrung, Attribute und Zauberpunkte. Schließe zuerst das Spiel.
+
+Save<number>.aww from the game's own folder. The score. Close the game first.
+= Save<number>.aww aus dem Ordner des Spiels. Die Punkte. Schließe zuerst das Spiel.
+
+SavefileSet_0.dat from the save_steam folder. The money of each saved game. Close the game first.
+= SavefileSet_0.dat aus dem Ordner save_steam. Das Geld jedes Spielstands. Schließe zuerst das Spiel.
+
+Score when the level began
+= Punkte zu Beginn des Levels
+
 Keen
 = Keen
 

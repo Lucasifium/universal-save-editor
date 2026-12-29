@@ -75094,6 +75094,60 @@ Game screen: your cash
 Game screen: your hero's stats, health and gold
 = Экран игры: характеристики, здоровье и золото вашего героя
 
+1.save (one file per slot) from Ubisoft Game Launcher\\savegames\\<account>\\4. Florins, and the smoke bombs, throwing knives, poison and bullets Ezio carries. Close the game first.
+= 1.save (по файлу на слот) из Ubisoft Game Launcher\\savegames\\<account>\\4. Флорины, а также дымовые бомбы, метательные ножи, яд и пули, которые есть у Эцио. Сначала закройте игру.
+
+<letters and numbers>.dat (one file per save) from %USERPROFILE%\\AppData\\LocalLow\\Baked Games\\Prison Simulator\\Data. Money, skill points and what you carry. Close the game first.
+= <буквы и цифры>.dat (по файлу на сохранение) из %USERPROFILE%\\AppData\\LocalLow\\Baked Games\\Prison Simulator\\Data. Деньги, очки навыков и вещи, которые у вас с собой. Сначала закройте игру.
+
+<name>.lea from the League folder. The points of each driver. Close the game first.
+= <name>.lea из папки League. Очки каждого гонщика. Сначала закройте игру.
+
+A .JSG file from the game's own folder. The energy left, up to 1,000,000. Close the game first.
+= Файл .JSG из папки игры. Оставшаяся энергия, до 1 000 000. Сначала закройте игру.
+
+A .LBA file from the SAVE folder (the game is also called Relentless: Twinsen's Adventure). Kashes, health, magic points and clovers. Close the game first.
+= Файл .LBA из папки SAVE (игра также выходила под названием Relentless: Twinsen's Adventure). Каши, здоровье, очки магии и клеверы. Сначала закройте игру.
+
+Game screen: Ezio's florins, smoke bombs, throwing knives, poison and bullets
+= Экран игры: флорины, дымовые бомбы, метательные ножи, яд и пули Эцио
+
+Game screen: energy
+= Экран игры: энергия
+
+Game screen: kashes, health, magic points and clovers
+= Экран игры: каши, здоровье, очки магии и клеверы
+
+Game screen: money, the prison's funds, skill points and what you carry
+= Экран игры: деньги, средства тюрьмы, очки навыков и вещи, которые у вас с собой
+
+Game screen: score
+= Экран игры: счёт
+
+Game screen: the money of each saved game
+= Экран игры: деньги в каждом сохранении
+
+Game screen: the points of each driver in a league
+= Экран игры: очки каждого гонщика лиги
+
+Guard
+= Охранник
+
+Prison funds
+= Средства тюрьмы
+
+SAVEGAME.DBS from the game folder, or a .SGM file of Wizardry Gold. Gold, experience, attributes and spell points. Close the game first.
+= SAVEGAME.DBS из папки игры или файл .SGM из Wizardry Gold. Золото, опыт, характеристики и очки заклинаний. Сначала закройте игру.
+
+Save<number>.aww from the game's own folder. The score. Close the game first.
+= Save<number>.aww из папки игры. Счёт. Сначала закройте игру.
+
+SavefileSet_0.dat from the save_steam folder. The money of each saved game. Close the game first.
+= SavefileSet_0.dat из папки save_steam. Деньги в каждом сохранении. Сначала закройте игру.
+
+Score when the level began
+= Счёт в начале уровня
+
 Keen
 = Keen
 
