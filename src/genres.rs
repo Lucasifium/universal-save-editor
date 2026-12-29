@@ -2600,6 +2600,11 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Wolfschanze 2", "shooter"),
     ("World War II Sniper: Call to Victory", "shooter"),
     ("Xin Jianxia Chuanqi", "rpg"),
+    ("Age of Empires", "strategy"),
+    ("Age of Mythology", "strategy"),
+    ("Jacksmith", "simulation"),
+    ("Moon Sweepers", "simulation"),
+    ("Papa's restaurant games", "simulation"),
 ];
 
 #[cfg(test)]

@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- New game: Age of Empires and The Rise of Rome (food, wood, stone and gold of every player).
+- New game: Age of Mythology and The Titans (food, wood, gold and favor of every player).
+- New game: Papa's restaurant games (tips, tickets, rank and day in the exported save file).
+- New game: Jacksmith (money, score, rank and day in the exported save file).
+- New game: Moon Sweepers (dollars).
 - New screen: Super Paper Mario for the Wii (level, coins, items, Catch Cards, recipes and treasure maps).
 - New screen: Guitar Hero III: Legends of Rock for the PlayStation 2 (bonus songs).
 - New screen: Metal Gear Solid 2 and Metal Gear Solid 3 for the PlayStation 2 (ammunition, items and statistics).

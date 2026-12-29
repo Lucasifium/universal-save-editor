@@ -80310,3 +80310,36 @@ systemData (title id 01007AD00013E000)
 
 wiiking2.sav (title id 01002DA013484000)
 = wiiking2.sav (title id 01002DA013484000)
+
+Game screen: food, wood, stone and gold of every player, in Age of Empires and The Rise of Rome
+= 게임 화면: 모든 플레이어의 식량, 나무, 돌, 금 (Age of Empires와 The Rise of Rome)
+
+<save name>.gam, .gmx from <install folder>\savegame. Food, wood, stone and gold of every player, in Age of Empires and The Rise of Rome. Close the game first.
+= <게임 설치 폴더>\savegame의 <save name>.gam, .gmx. 모든 플레이어의 식량, 나무, 돌, 금 (Age of Empires와 The Rise of Rome). 먼저 게임을 종료하세요.
+
+Game screen: food, wood, gold and favor of every player, in Age of Mythology and The Titans
+= 게임 화면: 모든 플레이어의 식량, 나무, 금, 총애 (Age of Mythology와 The Titans)
+
+<save name>.sav, .svx from <install folder>\savegame. Food, wood, gold and favor of every player, in Age of Mythology and The Titans. Favor stops at the player's own limit. Close the game first.
+= <게임 설치 폴더>\savegame의 <save name>.sav, .svx. 모든 플레이어의 식량, 나무, 금, 총애 (Age of Mythology와 The Titans). 총애는 플레이어마다 정해진 한도까지입니다. 먼저 게임을 종료하세요.
+
+Tips
+= 팁
+
+Game screen: tips, tickets, points, rank and day
+= 게임 화면: 팁, 티켓, 포인트, 랭크, 일차
+
+<name>_rank<N>.papa, the save file the game exports. Tips, tickets, rank and day in Papa's Bakeria, Cupcakeria, Donuteria, Hot Doggeria, Pancakeria, Taco Mia! and Wingeria.
+= <name>_rank<N>.papa, 게임이 내보내는 저장 파일. Papa's Bakeria, Cupcakeria, Donuteria, Hot Doggeria, Pancakeria, Taco Mia!, Wingeria의 팁, 티켓, 랭크, 일차.
+
+Game screen: money, score, rank and day
+= 게임 화면: 돈, 점수, 랭크, 일차
+
+Jacksmith Save Data <N>.papa, the save file the game exports. Money, score, rank and day.
+= Jacksmith Save Data <N>.papa, 게임이 내보내는 저장 파일. 돈, 점수, 랭크, 일차.
+
+Game screen: the dollars of each slot
+= 게임 화면: 각 슬롯의 달러
+
+slot-<N>\slot.json from %USERPROFILE%\AppData\LocalLow\DragDropGames\MoonSweepers\MoonSessions. The slot's dollars. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\DragDropGames\MoonSweepers\MoonSessions의 slot-<N>\slot.json. 슬롯의 달러. 먼저 게임을 종료하세요.

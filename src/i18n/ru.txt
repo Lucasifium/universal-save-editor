@@ -80340,3 +80340,36 @@ systemData (title id 01007AD00013E000)
 
 wiiking2.sav (title id 01002DA013484000)
 = wiiking2.sav (title id 01002DA013484000)
+
+Game screen: food, wood, stone and gold of every player, in Age of Empires and The Rise of Rome
+= Экран игры: пища, дерево, камень и золото каждого игрока в Age of Empires и The Rise of Rome
+
+<save name>.gam, .gmx from <install folder>\savegame. Food, wood, stone and gold of every player, in Age of Empires and The Rise of Rome. Close the game first.
+= <save name>.gam, .gmx из <папка игры>\savegame. Пища, дерево, камень и золото каждого игрока в Age of Empires и The Rise of Rome. Сначала закройте игру.
+
+Game screen: food, wood, gold and favor of every player, in Age of Mythology and The Titans
+= Экран игры: пища, дерево, золото и благосклонность каждого игрока в Age of Mythology и The Titans
+
+<save name>.sav, .svx from <install folder>\savegame. Food, wood, gold and favor of every player, in Age of Mythology and The Titans. Favor stops at the player's own limit. Close the game first.
+= <save name>.sav, .svx из <папка игры>\savegame. Пища, дерево, золото и благосклонность каждого игрока в Age of Mythology и The Titans. Благосклонность ограничена пределом самого игрока. Сначала закройте игру.
+
+Tips
+= Чаевые
+
+Game screen: tips, tickets, points, rank and day
+= Экран игры: чаевые, билеты, очки, ранг и день
+
+<name>_rank<N>.papa, the save file the game exports. Tips, tickets, rank and day in Papa's Bakeria, Cupcakeria, Donuteria, Hot Doggeria, Pancakeria, Taco Mia! and Wingeria.
+= <name>_rank<N>.papa — файл сохранения, который экспортирует игра. Чаевые, билеты, ранг и день в Papa's Bakeria, Cupcakeria, Donuteria, Hot Doggeria, Pancakeria, Taco Mia! и Wingeria.
+
+Game screen: money, score, rank and day
+= Экран игры: деньги, счёт, ранг и день
+
+Jacksmith Save Data <N>.papa, the save file the game exports. Money, score, rank and day.
+= Jacksmith Save Data <N>.papa — файл сохранения, который экспортирует игра. Деньги, счёт, ранг и день.
+
+Game screen: the dollars of each slot
+= Экран игры: доллары каждого слота
+
+slot-<N>\slot.json from %USERPROFILE%\AppData\LocalLow\DragDropGames\MoonSweepers\MoonSessions. The slot's dollars. Close the game first.
+= slot-<N>\slot.json из %USERPROFILE%\AppData\LocalLow\DragDropGames\MoonSweepers\MoonSessions. Доллары слота. Сначала закройте игру.

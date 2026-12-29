@@ -1,0 +1,19 @@
+name = "Jacksmith"
+tab = "Shop"
+accent = [150, 100, 60]
+kind = "AMF3 object"
+markers = ["/=?gameSKU=jacksmith_/money"]
+subtitle = '''Jacksmith Save Data <N>.papa, the save file the game exports. Money, score, rank and day.'''
+tiles = [
+    ["Money", "/money"],
+    ["Rank", "/rank"],
+]
+
+[[sections]]
+title = "Shop"
+rows = [
+    ["Money", "/money"],
+    ["Score", "/score"],
+    ["Rank", "/rank"],
+    ["Day", "/day"],
+]
