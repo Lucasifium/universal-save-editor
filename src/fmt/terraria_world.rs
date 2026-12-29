@@ -1,4 +1,4 @@
-//! Terraria worlds (`.wld`), Terraria 1.4+: the world's settings, bosses and events, the
+//! Terraria worlds (`.wld`), Terraria 1.4+ and 1.3.5: the world's settings, bosses and events, the
 //! chests and signs, the town NPCs, and the map itself (blocks, walls and liquids), which
 //! the World screen can paint.
 //!
@@ -12,7 +12,7 @@
 //! Map edits are kept as one text value ("/Map edits": brush strokes), so each stroke is
 //! one undo step; they're applied to the tile columns they touch when saving.
 
-use super::terraria::{item_id, item_name, prefix_id, prefix_name, tables, EMPTY, NO_PREFIX};
+use super::terraria::{is_1_3, item_choices, item_name, known_item, known_prefix, prefix_choices, prefix_name, stack_cap, EMPTY, NO_PREFIX};
 use crate::tree::{esc, int_in, Backend, TreeDoc};
 use serde_json::{Map, Value};
 use std::collections::{BTreeMap, HashMap};
@@ -393,6 +393,11 @@ impl WorldMap {
     pub fn shimmer_ok(&self) -> bool {
         self.version >= 269
     }
+
+    /// The walls the world's version of the game has are below this.
+    pub fn wall_limit(&self) -> usize {
+        if is_1_3(self.version) { 231 } else { 0x400 }
+    }
 }
 
 // ------------------------------------------------------------------ points of interest
@@ -650,7 +655,7 @@ pub fn op_ok(op: &Op, map: &WorldMap) -> Result<(), String> {
         }
         PAINT_WALL => {
             let w = op.value as usize;
-            if w == 0 || w > 0x3FF || pal.walls.get(w).is_none_or(Option::is_none) {
+            if w == 0 || w >= map.wall_limit() || pal.walls.get(w).is_none_or(Option::is_none) {
                 return Err(format!("wall #{w} can't be painted"));
             }
         }
@@ -748,6 +753,8 @@ enum Field {
     Bool { at: usize },
     Ticks { at: usize },
     Mode { at: usize },
+    /// 1.3.5: a tick for Expert instead of the four modes.
+    Expert { at: usize },
     Evil { at: usize },
     ChestName(usize),
     Item(usize, usize),
@@ -799,7 +806,7 @@ struct Header {
 /// Reads the world info section. `newer`: the Terraria 1.4.5 layout (a ninth seed flag and
 /// a second timestamp before the creation time, and a second banner table after the kill
 /// counts). Checked by sanity limits, since the section ends with data we don't read.
-fn read_header(d: &[u8], start: usize, v: i32, newer: bool, b: &mut Builder) -> Result<Header, String> {
+fn read_header(d: &[u8], (start, end): (usize, usize), v: i32, newer: bool, b: &mut Builder) -> Result<Header, String> {
     let mut r = Reader { d, pos: start };
     let mut world = Map::new();
     let wp = "/World";
@@ -821,10 +828,11 @@ fn read_header(d: &[u8], start: usize, v: i32, newer: bool, b: &mut Builder) -> 
     world.insert("Size".into(), Value::from(format!("{size} ({max_x} \u{00D7} {max_y} tiles)")));
     world.insert("World ID".into(), Value::from(id));
     world.insert("File version".into(), Value::from(v));
-    let at = r.take(4)?;
-    let mode = i32::from_le_bytes(d[at..at + 4].try_into().unwrap());
-    let mode_name = MODES.get(mode as usize).ok_or("unexpected world info")?;
-    b.add(&mut world, wp, "Difficulty", Value::from(*mode_name), Field::Mode { at });
+    let old = is_1_3(v);
+    let at = r.take(if old { 1 } else { 4 })?;
+    let mode = if old { d[at].into() } else { i32::from_le_bytes(d[at..at + 4].try_into().unwrap()) };
+    let mode_name = MODES[..if old { 2 } else { 4 }].get(mode as usize).ok_or("unexpected world info")?;
+    b.add(&mut world, wp, "Difficulty", Value::from(*mode_name), if old { Field::Expert { at } } else { Field::Mode { at } });
 
     let mut bools: Vec<(usize, u8)> = vec![]; // for the sanity check
     fn flag_in(d: &[u8], bools: &mut Vec<(usize, u8)>, b: &mut Builder, r: &mut Reader, m: &mut Map<String, Value>, base: &str, key: Option<&str>) -> Result<(), String> {
@@ -927,7 +935,9 @@ fn read_header(d: &[u8], start: usize, v: i32, newer: bool, b: &mut Builder) -> 
     int(b, &mut r, &mut world, wp, "Angler quest", 0, 100)?;
     flag!(b, &mut r, &mut town, tp, Some("Stylist rescued"))?;
     flag!(b, &mut r, &mut town, tp, Some("Tax Collector rescued"))?;
-    flag!(b, &mut r, &mut town, tp, Some("Golfer rescued"))?;
+    if !old {
+        flag!(b, &mut r, &mut town, tp, Some("Golfer rescued"))?;
+    }
     r.take(4 + 4)?; // invasion start size, cultist delay
     let kills = r.i16()?;
     if !(0..=5000).contains(&kills) {
@@ -966,6 +976,11 @@ fn read_header(d: &[u8], start: usize, v: i32, newer: bool, b: &mut Builder) -> 
     for k in ["Old One's Army (tier 1)", "Old One's Army (tier 2)", "Old One's Army (tier 3)"] {
         flag!(b, &mut r, &mut events, ep, Some(k))?;
     }
+    if old && r.pos != end {
+        return Err("unexpected world info".into());
+    }
+    // 1.3.5 ends here.
+    if !old {
     r.take(1 + 4)?; // background styles
     flag!(b, &mut r, &mut town, tp, Some("Advanced Combat Techniques used"))?;
     r.take(4 + 3)?; // lantern night
@@ -983,6 +998,7 @@ fn read_header(d: &[u8], start: usize, v: i32, newer: bool, b: &mut Builder) -> 
     boss(d, &mut r, &mut bools, &mut boss_at, "Queen Slime")?;
     if v >= 240 {
         boss(d, &mut r, &mut bools, &mut boss_at, "Deerclops")?;
+    }
     }
     for k in [
         "King Slime",
@@ -1167,7 +1183,7 @@ fn read_npcs(d: &[u8], start: usize, end: usize, v: i32, extra: bool) -> Result<
         let homeless = r.u8()? != 0;
         let hx = r.i32()?;
         let hy = r.i32()?;
-        if r.u8()? & 1 != 0 {
+        if !is_1_3(v) && r.u8()? & 1 != 0 {
             r.i32()?;
         }
         if extra {
@@ -1213,6 +1229,10 @@ impl std::fmt::Debug for WldBackend {
 impl WldBackend {
     fn section(&self, i: usize) -> std::ops::Range<usize> {
         self.sections[i]..self.sections.get(i + 1).copied().unwrap_or(self.raw.len())
+    }
+
+    fn stack_max(&self, chest: usize, slot: usize) -> i64 {
+        stack_cap(self.map.version, self.chests[chest].slots[slot].0.into())
     }
 
     fn tiles_with(&self, ops: &[Op]) -> Vec<u8> {
@@ -1272,18 +1292,19 @@ impl Backend for WldBackend {
                 Field::Bool { at } => put(*at, &[u8::from(v.as_bool().ok_or("expected on/off")?)]),
                 Field::Ticks { at } => put(*at, &(int_in(v, 0, 54_000, "Time")? as f64).to_le_bytes()),
                 Field::Mode { at } => put(*at, &(MODES.iter().position(|m| Some(*m) == v.as_str()).ok_or("unknown difficulty")? as i32).to_le_bytes()),
+                Field::Expert { at } => put(*at, &[u8::from(v.as_str() == Some(MODES[1]))]),
                 Field::Evil { at } => put(*at, &[u8::from(v.as_str() == Some(EVIL[1]))]),
                 Field::ChestName(c) => chests.get_or_insert_with(|| self.chests.to_vec())[*c].name = s()?.to_string(),
                 Field::Item(c, k) => {
-                    let id = item_id(s()?).ok_or("unknown item")?;
+                    let id = known_item(self.map.version, s()?).ok_or("unknown item")?;
                     chests.get_or_insert_with(|| self.chests.to_vec())[*c].slots[*k].1 = id;
                 }
                 Field::Stack(c, k) => {
-                    let n = int_in(v, 0, 9999, "Stack")? as i16;
+                    let n = int_in(v, 0, self.stack_max(*c, *k).into(), "Stack")? as i16;
                     chests.get_or_insert_with(|| self.chests.to_vec())[*c].slots[*k].0 = n;
                 }
                 Field::Prefix(c, k) => {
-                    let p = prefix_id(s()?).ok_or("unknown prefix")?;
+                    let p = known_prefix(self.map.version, s()?).ok_or("unknown prefix")?;
                     chests.get_or_insert_with(|| self.chests.to_vec())[*c].slots[*k].2 = p;
                 }
                 Field::Sign(i) => signs.get_or_insert_with(|| self.signs.to_vec())[*i].text = s()?.to_string(),
@@ -1332,11 +1353,12 @@ impl Backend for WldBackend {
             Field::Ticks { .. } => int_in(v, 0, 54_000, "Time").map(|_| ()),
             Field::Bool { .. } => v.as_bool().map(|_| ()).ok_or_else(|| "expected on/off".into()),
             Field::Mode { .. } => MODES.contains(&s()?).then_some(()).ok_or_else(|| "unknown difficulty".into()),
+            Field::Expert { .. } => MODES[..2].contains(&s()?).then_some(()).ok_or_else(|| "unknown difficulty".into()),
             Field::Evil { .. } => EVIL.contains(&s()?).then_some(()).ok_or_else(|| "expected Corruption or Crimson".into()),
             Field::ChestName(_) => (s()?.chars().count() <= 20).then_some(()).ok_or_else(|| "chest names can be at most 20 characters".into()),
-            Field::Item(..) => item_id(s()?).map(|_| ()).ok_or_else(|| format!("there's no item called \u{201C}{}\u{201D}", s().unwrap_or_default())),
-            Field::Stack(..) => int_in(v, 0, 9999, "Stack").map(|_| ()),
-            Field::Prefix(..) => prefix_id(s()?).map(|_| ()).ok_or_else(|| "unknown prefix".into()),
+            Field::Item(..) => known_item(self.map.version, s()?).map(|_| ()).ok_or_else(|| format!("there's no item called \u{201C}{}\u{201D}", s().unwrap_or_default())),
+            Field::Stack(c, k) => int_in(v, 0, self.stack_max(*c, *k).into(), "Stack").map(|_| ()),
+            Field::Prefix(..) => known_prefix(self.map.version, s()?).map(|_| ()).ok_or_else(|| "unknown prefix".into()),
             Field::Sign(_) => s().map(|_| ()),
             Field::Edits => parse_ops(s()?)?.iter().try_for_each(|op| op_ok(op, &self.map)),
         }
@@ -1359,9 +1381,10 @@ impl Backend for WldBackend {
 
     fn choices(&self, leaf: usize, _view: &Value) -> Option<Arc<Vec<String>>> {
         match &self.fields[leaf] {
-            Field::Item(..) => Some(tables().item_list_by_id.clone()),
-            Field::Prefix(..) => Some(tables().prefix_list.clone()),
+            Field::Item(..) => Some(item_choices(self.map.version, true)),
+            Field::Prefix(..) => Some(prefix_choices(self.map.version)),
             Field::Mode { .. } => Some(Arc::new(MODES.iter().map(|s| s.to_string()).collect())),
+            Field::Expert { .. } => Some(Arc::new(MODES[..2].iter().map(|s| s.to_string()).collect())),
             Field::Evil { .. } => Some(Arc::new(EVIL.iter().map(|s| s.to_string()).collect())),
             _ => None,
         }
@@ -1392,7 +1415,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     let mut r = Reader { d, pos: 0 };
     let v = r.i32()?;
-    if v < MIN_VERSION {
+    if v < MIN_VERSION && !is_1_3(v) {
         return Err(format!("world file version {v} is older than Terraria 1.4"));
     }
     r.take(7 + 1 + 4 + 8)?; // signature, file type, revision, favourite flags
@@ -1404,6 +1427,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for _ in 0..n {
         sections.push(r.i32()? as usize);
     }
+    // 1.3.5 leaves the last of its ten places unused.
+    if is_1_3(v) && sections.last() == Some(&0) {
+        sections.pop();
+    }
     let nt = r.i16()?.max(0) as usize;
     let at = r.take(nt.div_ceil(8))?;
     let important: Vec<bool> = (0..nt).map(|i| d[at + i / 8] >> (i % 8) & 1 != 0).collect();
@@ -1413,12 +1440,13 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 
     let mut b = Builder::default();
     let (w, h) = world_size(d, sections[0])?;
-    let header = read_header(d, sections[0], v, v >= 300, &mut b).or_else(|_| {
+    let header = read_header(d, (sections[0], sections[1]), v, v >= 300, &mut b).or_else(|_| {
         b = Builder::default();
-        read_header(d, sections[0], v, v < 300, &mut b)
+        read_header(d, (sections[0], sections[1]), v, v < 300, &mut b)
     });
     let header = match header {
         Ok(hd) => hd,
+        Err(e) if is_1_3(v) => return Err(e),
         Err(_) => {
             b = Builder::default();
             read_header_basic(d, sections[0], v, &mut b)?.0
@@ -1642,7 +1670,7 @@ mod tests {
                 doc.set("/World/Hardmode", Value::Bool(true)).unwrap();
                 doc.set("/Bosses defeated/Moon Lord", Value::Bool(true)).unwrap();
             }
-            doc.set("/Chests/Chest 1/Slot 1/Item", Value::from("Zenith")).unwrap();
+            doc.set("/Chests/Chest 1/Slot 1/Item", Value::from("Terra Blade")).unwrap();
             doc.set("/Chests/Chest 1/Name", Value::from("Loot")).unwrap();
             if doc.view.pointer("/Signs/Sign 1").is_some() {
                 doc.set("/Signs/Sign 1/Text", Value::from("Hello")).unwrap();
@@ -1660,7 +1688,7 @@ mod tests {
             let again = parse(&out).unwrap();
             assert!(doc.agrees_with(&again));
             assert_eq!(again.view["World"]["Name"], "Edited World Name");
-            assert_eq!(again.view["Chests"]["Chest 1"]["Slot 1"]["Item"], "Zenith");
+            assert_eq!(again.view["Chests"]["Chest 1"]["Slot 1"]["Item"], "Terra Blade");
             assert!(again.view["Chests"]["Chest 1"]["Slot 1"]["Stack"].as_i64().unwrap() >= 1);
             let m2 = again.attachment().unwrap().downcast::<WorldMap>().unwrap();
             let mut expect = map.cells.clone();

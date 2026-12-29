@@ -98,7 +98,7 @@ struct Stack {
 /// node id, TweakDB id, seed, structure (bit 2: has a quantity; 0 with seed 2: a plain
 /// stack), unique counter, id flags, item flags (bit 1: quest item), creation time, then the
 /// quantity (WolvenKit's InventoryHelper, GPL-3.0; CyberCAT, MIT).
-fn stacks(data: &[u8], head: usize, secs: &[Section], inv: usize) -> Option<Vec<(u64, Vec<Stack>)>> {
+fn stacks(data: &[u8], head: usize, secs: &[Section], inv: usize, version: Option<u32>) -> Option<Vec<(u64, Vec<Stack>)>> {
     let mut p = secs[inv].offset.checked_sub(head)? + 4;
     let count = u32_at(data, p)?;
     p += 4;
@@ -112,6 +112,9 @@ fn stacks(data: &[u8], head: usize, secs: &[Section], inv: usize) -> Option<Vec<
     let end = start.checked_add(secs[inv].size)?;
     let mut places: Vec<&Section> = secs[inv + 1..].iter().filter(|s| s.name == "itemData" && s.offset >= start && s.offset < end).collect();
     places.sort_by_key(|s| s.offset);
+    // From patch 1.6 on every stack has the newer layout.
+    let old = version.is_none_or(|v| v < NEW_ITEMS) && old_items(&places);
+    let least = if old { OLD_STACK } else { OLD_STACK + 1 };
     let mut next = 0;
     let mut out = vec![];
     for _ in 0..count {
@@ -130,14 +133,15 @@ fn stacks(data: &[u8], head: usize, secs: &[Section], inv: usize) -> Option<Vec<
             next += 1;
             let o = s.offset.checked_sub(head)?;
             p = o.checked_add(s.size)?;
-            if s.size < 29 || p > data.len() {
+            if s.size < least || p > data.len() {
                 continue;
             }
             let structure = data[o + 16];
             let seed = u32_at(data, o + 12)?;
             if structure & 2 != 0 || (structure == 0 && seed == 2) {
                 let tdb = u64::from(u32_at(data, o + 4)?) | (u64::from(u32_at(data, o + 8)?) << 32);
-                list.push(Stack { id: tdb, count_at: o + 25, quest: data[o + 20] & 1 != 0 });
+                let flags = if old { o + 19 } else { o + 20 };
+                list.push(Stack { id: tdb, count_at: o + least - 4, quest: data[flags] & 1 != 0 });
             }
         }
         out.push((id, list));
@@ -145,10 +149,18 @@ fn stacks(data: &[u8], head: usize, secs: &[Section], inv: usize) -> Option<Vec<
     Some(out)
 }
 
-/// The oldest save version whose items have the layout read here (patch 1.6 writes 224, 2.x
-/// 254). Saves of patch 1.0x (version 193) lay an item out without the item-flags byte, so the
-/// quantity sits one byte earlier: their inventory is not read rather than misread.
-const MIN_VERSION: u32 = 224;
+/// The size of a plain stack in saves up to patch 1.5 (version 220). They have one byte less
+/// before the item flags, so everything after it, the quantity included, sits a byte earlier.
+const OLD_STACK: usize = 28;
+
+/// Whether the items have the older layout. V always carries plain stacks (money among them),
+/// and only the older layout has any this short.
+fn old_items(places: &[&Section]) -> bool {
+    places.iter().any(|s| s.size == OLD_STACK)
+}
+
+/// The oldest save version with the newer item layout (patch 1.6 writes 224, 2.x 254).
+const NEW_ITEMS: u32 = 224;
 
 /// The save version in the file's header (`VASC`, then the version), if it has one.
 pub fn save_version(prefix: &[u8]) -> Option<u32> {
@@ -338,12 +350,9 @@ fn character(b: &mut Builder, data: &[u8], head: usize, secs: &[Section]) {
 /// `head` is the file before the compressed data (section offsets count from its start);
 /// `version` the save version from its header.
 pub fn parse(data: &[u8], head: usize, tail: &[u8], version: Option<u32>) -> Option<TreeDoc> {
-    if version.is_some_and(|v| v < MIN_VERSION) {
-        return None;
-    }
     let secs = sections(tail)?;
     let inv = secs.iter().position(|s| s.name == "inventory")?;
-    let subs = stacks(data, head, &secs, inv)?;
+    let subs = stacks(data, head, &secs, inv, version)?;
     if subs.first()?.0 != PLAYER {
         return None;
     }
@@ -401,16 +410,18 @@ pub mod tests {
     /// A small made-up `sav.dat`: V carries eddies, components, ammo, a consumable and a quest
     /// item; the stash holds more components.
     pub fn synthetic() -> Vec<u8> {
-        synthetic_with(b"CSAV")
+        synthetic_with(b"CSAV", false, false)
     }
 
-    /// The made-up save with `magic` (the file's header up to its chunk table) in front.
-    fn synthetic_with(magic: &[u8]) -> Vec<u8> {
+    /// The made-up save with `magic` (the file's header up to its chunk table) in front, with the
+    /// older item layout and with its data stored unpacked, as on PlayStation 4.
+    fn synthetic_with(magic: &[u8], old: bool, stored: bool) -> Vec<u8> {
         let item = |id: u64, qty: u32, quest: bool| {
             let mut n = 7u32.to_le_bytes().to_vec();
             n.extend(id.to_le_bytes());
             n.extend(2u32.to_le_bytes()); // seed 2 with structure 0: a plain stack
-            n.extend([0, 0, 0, 0, u8::from(quest)]);
+            n.extend(&[0, 0, 0, 0][usize::from(old)..]);
+            n.push(u8::from(quest));
             n.extend(1000u32.to_le_bytes());
             n.extend(qty.to_le_bytes());
             n
@@ -436,7 +447,7 @@ pub mod tests {
             plain.extend((items.len() as u32).to_le_bytes());
             for &(tdb, q, quest) in items {
                 plain.extend([0u8; 15]); // the next item's header
-                nodes.push(("itemData".into(), plain.len(), 29));
+                nodes.push(("itemData".into(), plain.len(), if old { 28 } else { 29 }));
                 plain.extend(item(tdb, q, quest));
             }
         }
@@ -449,6 +460,9 @@ pub mod tests {
         let mut chunk = b"4ZLX".to_vec();
         chunk.extend((plain.len() as u32).to_le_bytes());
         chunk.extend(packed);
+        if stored {
+            chunk = plain.clone();
+        }
         out.extend((chunk.len() as u32).to_le_bytes());
         out.extend((plain.len() as u32).to_le_bytes());
         out.extend(0u32.to_le_bytes());
@@ -513,18 +527,33 @@ pub mod tests {
         assert_eq!(t2.view["Stash"][super::COMPONENTS]["Tier 3 Item Components"], 20);
     }
 
-    /// Patch 1.0x saves (version 193) lay items out differently: their inventory is not read.
-    /// Patch 1.6 (224) and later are.
+    /// Saves up to patch 1.5 have shorter items, and PlayStation 4 keeps the data unpacked.
+    /// The older layout is read only where the items are that short, never in newer saves.
     #[test]
-    fn old_save_versions_are_not_read() {
-        use crate::formats::{decode_with, Content, Options};
+    fn old_save_versions_are_read() {
+        use crate::formats::{decode_with, encode, Content, Options};
         let header = |v: u32| [b"VASC".as_slice(), &v.to_le_bytes(), &7u32.to_le_bytes()].concat();
         assert_eq!(super::save_version(&header(193)), Some(193));
-        let old = decode_with(&synthetic_with(&header(193)), &Options::default());
-        assert!(!matches!(old.content, Content::Tree(_)), "a version 193 save must not show its items");
-        let new = decode_with(&synthetic_with(&header(224)), &Options::default());
-        let Content::Tree(t) = &new.content else { panic!("a version 224 save must open") };
-        assert_eq!(t.view["V"]["Eurodollars"], 12345);
+        let opts = Options::default();
+        let view = |v: u32, old: bool| match decode_with(&synthetic_with(&header(v), old, false), &opts).content {
+            Content::Tree(t) => t.view.clone(),
+            _ => serde_json::Value::Null,
+        };
+        let want = view(224, false);
+        assert_eq!(want["V"]["Eurodollars"], view(193, false)["V"]["Eurodollars"]);
+        assert!(want["V"]["Eurodollars"].is_number() && view(224, true)["V"]["Eurodollars"].is_null());
+        for (v, stored) in [(193, false), (193, true), (220, false)] {
+            let raw = synthetic_with(&header(v), true, stored);
+            let d = decode_with(&raw, &opts);
+            let Content::Tree(t) = &d.content else { panic!("a version {v} save must open") };
+            assert_eq!(t.view, want, "{v}");
+            let mut t = (**t).clone();
+            t.set("/V/Eurodollars", 999.into()).unwrap();
+            let out = encode(&d.layers, &Content::Tree(Box::new(t.clone()))).unwrap();
+            assert_eq!(out.len() == raw.len() && out.iter().zip(&raw).filter(|(a, b)| a != b).count() <= 4, stored, "{v}");
+            let Content::Tree(back) = decode_with(&out, &opts).content else { panic!("not read back") };
+            assert_eq!(back.view, t.view);
+        }
     }
 
     #[test]

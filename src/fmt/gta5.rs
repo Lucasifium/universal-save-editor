@@ -29,6 +29,9 @@ const WHO: [&str; 3] = ["Michael", "Franklin", "Trevor"];
 /// A business nobody owns.
 const NOBODY: u64 = 145;
 
+/// What the script's saved data is called since the August 2024 update and in the Enhanced version.
+const GLOBALS_SINCE_2024: u32 = 0xB08F_5BE3;
+
 /// An encrypted story save: version 1 and a title that matches its hash.
 pub fn looks_packed(d: &[u8]) -> bool {
     d.len() > HEAD + 64 && (d.len() - HEAD) % 16 == 0 && be32(d, 0) == Some(1) && be32(d, 0x104) == Some(jenkins_oaat(&d[4..0x104], TITLE_SEED))
@@ -105,7 +108,8 @@ impl<'a> Save<'a> {
         let map = HEAD + be32(p, HEAD + 4)? as usize;
         let &(st, at, _) = f.blocks.get((be32(p, map + 8)? as usize).checked_sub(1)?)?;
         let mut s = Self { p, f, ints: HashMap::new(), floats: HashMap::new(), longs: HashMap::new(), root: (st, at), script: (0, 0) };
-        let reg = s.sub(s.sub(s.root, 0x4B04_1FD7)?, ph("standard_global_reg"))?;
+        let globals = s.sub(s.root, 0x4B04_1FD7)?;
+        let reg = s.sub(globals, ph("standard_global_reg")).or_else(|| s.sub(globals, GLOBALS_SINCE_2024))?;
         s.script = s.sub(reg, 0x412D_DFE6)?;
         let stats = s.sub(s.root, ph("Stats"))?;
         s.ints = s.stats(stats, 0x085E_E24C, 8)?;

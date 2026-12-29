@@ -1,5 +1,19 @@
 # Changelog
 
+## Unreleased
+
+- Grand Theft Auto V: story saves made after the August 2024 update, and those of the Enhanced version, open.
+- The Witcher 3: saves of a new character, with no skill point spent yet, open.
+- Kingdom Come: Deliverance II: saves from recent patches show Henry's money and items.
+- Cyberpunk 2077: saves from before patch 1.6 open, and those from PlayStation 4.
+- Batman: Arkham Knight: saves from the game's first versions open.
+- Assassin's Creed Rogue, Unity, Syndicate and Liberation HD: saves without the Ubisoft Connect wrapper open.
+- Terraria: characters and worlds from 1.3.5 open, tModLoader's included, with the items, walls and stack sizes of that version.
+- Saints Row IV: saves of the original 2013 release open.
+- Pillars of Eternity II: Deadfire: saves from early patches open.
+- FTL: Faster Than Light: runs saved by the older format open.
+- Borderlands Game of the Year Enhanced: saves open, from PC and PlayStation 4. Borderlands 2: saves from PlayStation Vita open.
+
 ## 1.1.1
 
 - Android: the app no longer freezes and closes when the system restarts it, for example after a change of font size or language. Edits that weren't saved were lost when that happened.

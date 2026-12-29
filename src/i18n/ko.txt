@@ -24211,8 +24211,8 @@ savegameN.sav in the Steam remote folder. The save has no checksum; close the ga
 sr3save_NN.sr3s_pc. Cash is kept in cents.
 = sr3save_NN.sr3s_pc입니다.
 
-sr4save_N.sr4s_pc. Cash is kept in cents.
-= sr4save_N.sr4s_pc입니다.
+sr4save_N.sr4s_pc / sr3save_NN.sr3s_pc. Cash is kept in cents.
+= sr4save_N.sr4s_pc / sr3save_NN.sr3s_pc. 현금은 센트 단위로 저장됩니다.
 
 thp_player_profile_adf in your Saves folder (each slot folder keeps its own copy). Close the game first; skill points already spent are stored per skill tree and are not shown.
 = Saves 폴더의 thp_player_profile_adf입니다(각 슬롯 폴더에 자체 사본이 있습니다). 먼저 게임을 종료하세요. 이미 사용한 스킬 포인트는 스킬 트리별로 저장되며 표시되지 않습니다.
@@ -38748,8 +38748,8 @@ the file is being saved
 <slot>.dat (and .hh)
 = <slot>.dat (및 .hh)
 
-<world>.wld (Terraria 1.4 or later)
-= <world>.wld (Terraria 1.4 이상)
+<world>.wld (Terraria 1.3.5 or later)
+= <world>.wld (Terraria 1.3.5 이상)
 
 <world>_0x….nhd (one per saved town)
 = <world>_0x….nhd (저장된 마을당 하나)

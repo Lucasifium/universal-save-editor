@@ -24211,8 +24211,8 @@ savegameN.sav in the Steam remote folder. The save has no checksum; close the ga
 sr3save_NN.sr3s_pc. Cash is kept in cents.
 = sr3save_NN.sr3s_pc。現金以美分儲存。
 
-sr4save_N.sr4s_pc. Cash is kept in cents.
-= sr4save_N.sr4s_pc。現金以美分儲存。
+sr4save_N.sr4s_pc / sr3save_NN.sr3s_pc. Cash is kept in cents.
+= sr4save_N.sr4s_pc / sr3save_NN.sr3s_pc。現金以美分儲存。
 
 thp_player_profile_adf in your Saves folder (each slot folder keeps its own copy). Close the game first; skill points already spent are stored per skill tree and are not shown.
 = 您的 Saves 資料夾中的 thp_player_profile_adf（每個存檔位資料夾各有一份副本）。請先關閉遊戲；已花費的技能點按技能樹儲存，不會顯示。
@@ -38748,8 +38748,8 @@ the file is being saved
 <slot>.dat (and .hh)
 = <slot>.dat（以及 .hh）
 
-<world>.wld (Terraria 1.4 or later)
-= <world>.wld（Terraria 1.4 或更高版本）
+<world>.wld (Terraria 1.3.5 or later)
+= <world>.wld（Terraria 1.3.5 或更高版本）
 
 <world>_0x….nhd (one per saved town)
 = <world>_0x….nhd（每個已存檔的城鎮一個）
