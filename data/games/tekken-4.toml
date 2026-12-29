@@ -5,12 +5,20 @@ kind = "Tekken 4 save"
 markers = ["/Extras/Theater"]
 subtitle = "Close the emulator first."
 
-[[lists]]
+[[sections]]
 title = "Characters"
-path = "/Characters"
-shape = "map"
+rows = [
+    ["Bryan", "/Characters/Bryan"],
+    ["Combot", "/Characters/Combot"],
+    ["Heihachi", "/Characters/Heihachi"],
+    ["Jin", "/Characters/Jin"],
+    ["Julia", "/Characters/Julia"],
+    ["Kuma", "/Characters/Kuma"],
+    ["Lei", "/Characters/Lei"],
+]
 
-[[lists]]
+[[sections]]
 title = "Extras"
-path = "/Extras"
-shape = "map"
+rows = [
+    ["Theater", "/Extras/Theater"],
+]

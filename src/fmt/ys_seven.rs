@@ -12,7 +12,8 @@ pub const KIND: &str = "Ys Seven save";
 const SIZE: usize = 163_840;
 const MARK: u32 = 0x1500;
 const SUMS: usize = SIZE - 8;
-/// Adol and the six who join him.
+/// Adol and the six who join him, in the order the game keeps them.
+const NAMES: [&str; MEMBERS] = ["Adol", tx("Member 2"), tx("Member 3"), tx("Member 4"), tx("Member 5"), tx("Member 6"), tx("Member 7")];
 const MEMBERS: usize = 7;
 /// A member's level, two health values, strength, defense, dexterity, agility and experience.
 const PARTY: usize = 4;
@@ -47,17 +48,16 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut b = Builder::new(d);
     b.ranged(&["Party", "Gold"], GOLD, Kind::U32, 0, 99_999_999);
     b.ranged(&["Party", "SP"], SP, Kind::U32, 0, 10_000);
-    for m in 0..MEMBERS {
+    for (m, name) in NAMES.into_iter().enumerate() {
         let at = PARTY + m * RECORD;
-        let name = if m == 0 { "Adol".to_string() } else { format!("Member {}", m + 1) };
-        b.info(&["Members", &name, "Level"], le32(d, at));
+        b.info(&["Members", name, "Level"], le32(d, at));
         for (label, off) in [(tx("Strength"), 12), (tx("Defense"), 16), (tx("Dexterity"), 20), (tx("Agility"), 24)] {
-            b.ranged(&["Members", &name, label], at + off, Kind::F32, 0, 999);
+            b.ranged(&["Members", name, label], at + off, Kind::F32, 0, 999);
         }
         for n in 0..SKILL_COUNT {
             // A skill that hasn't been learned has no level to change.
             if le32(d, skill(m, n) + 4) > 0 {
-                b.ranged(&["Skills", &name, &format!("Skill {}", n + 1)], skill(m, n) + 4, Kind::U32, 1, 10); // i18n-ok
+                b.ranged(&["Skills", name, &format!("Skill {}", n + 1)], skill(m, n) + 4, Kind::U32, 1, 10); // i18n-ok
             }
         }
     }
@@ -101,7 +101,7 @@ mod tests {
         doc.set("/Party/Gold", json!(99_999_999)).unwrap();
         doc.set("/Skills/Member 3/Skill 2", json!(10)).unwrap();
         assert!(doc.set("/Party/SP", json!(10_001)).is_err());
-        assert!(doc.set("/Members/Adol/Level", json!(11)).is_err());
+        assert!(!doc.editable.contains_key("/Members/Adol/Level"));
         let out = doc.to_bytes().unwrap();
         assert!(looks(&out));
         assert_eq!(le32(&out, skill(2, 1) + 4), 10);

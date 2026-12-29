@@ -75,6 +75,10 @@ const TEXTS: &[&str] = &[
     include_str!("tables/tekken_4.txt"),
 ];
 
+/// Choices in the tables that no screen has a word for.
+#[cfg(test)]
+const CHOICES: [&str; 2] = [crate::i18n::tx("Unlocked (15)"), crate::i18n::tx("Unlocked (255)")];
+
 struct Table {
     kind: &'static str,
     text: &'static str,
@@ -432,7 +436,7 @@ mod tests {
                 for c in &t.checks {
                     match c {
                         Check::Is(at, b) => s[*at..at + b.len()].copy_from_slice(b),
-                        Check::Any(from, _) => s[*from] = 1,
+                        Check::Any(_, to) => s[*to - 1] = 1,
                         Check::Le { .. } => {}
                     }
                 }
@@ -448,9 +452,10 @@ mod tests {
     #[test]
     fn every_table_opens_edits_and_saves() {
         assert_eq!(all().len(), TEXTS.len());
+        assert!(CHOICES.iter().all(|c| TEXTS.iter().any(|t| t.contains(c))));
         for t in all() {
             let (d, kind) = (blank(t), t[0].kind);
-            parse(&d, &found(t, &d).unwrap()).unwrap();
+            parse(&d, &found(t, &d).unwrap_or_else(|| panic!("{kind}"))).unwrap();
             let doc = open(&d).unwrap_or_else(|| panic!("{kind}"));
             assert_eq!((doc.kind_name.as_str(), doc.to_bytes().unwrap()), (kind, d.clone()));
             // An empty file of the same length is nobody's save, though its sum is right.

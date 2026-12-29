@@ -77069,19 +77069,19 @@ Combot
 = Combot
 
 Game screen: zenny, the pouch and the item box
-= Pantalla de juego: zenny, la bolsa y el baúl de objetos
+= Pantalla del juego: zenny, la bolsa y el baúl de objetos
 
 Game screen: the 100 challenges
-= Pantalla de juego: los 100 desafíos
+= Pantalla del juego: los 100 desafíos
 
 Game screen: the lives and rings of each story, every upgrade, and the stories and extras unlocked
-= Pantalla de juego: las vidas y los anillos de cada historia, todas las mejoras y las historias y extras desbloqueados
+= Pantalla del juego: las vidas y los anillos de cada historia, todas las mejoras y las historias y extras desbloqueados
 
 Game screen: the unlocked characters and the theater
-= Pantalla de juego: los personajes desbloqueados y el teatro
+= Pantalla del juego: los personajes desbloqueados y el teatro
 
 Game screen: gold, SP, the stats of Adol and everyone who joins him, and the level of every skill they know
-= Pantalla de juego: oro, SP, las estadísticas de Adol y de todos los que se le unen, y el nivel de cada habilidad que conocen
+= Pantalla del juego: oro, SP, las estadísticas de Adol y de todos los que se le unen, y el nivel de cada habilidad que conocen
 
 %APPDATA%\MarathonRecomp\save, where Marathon Recompiled keeps it; a save taken off the console opens too
 = %APPDATA%\MarathonRecomp\save, donde lo guarda Marathon Recompiled; también se abre una partida sacada de la consola
@@ -77103,3 +77103,12 @@ Member 6
 
 Member 7
 = Miembro 7
+
+11
+= 11
+
+12
+= 12
+
+13
+= 13
