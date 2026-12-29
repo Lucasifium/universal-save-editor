@@ -1,0 +1,16 @@
+name = "Pokémon Pinball: Ruby & Sapphire"
+tab = "Pokédex"
+accent = [200, 60, 60]
+kind = "Pokémon Pinball: Ruby & Sapphire save"
+markers = []
+subtitle = '''Close the emulator first.'''
+
+[[tables]]
+title = "Pokédex"
+path = "/Pokédex"
+cols = [["Status", ""]]
+
+[[tables]]
+title = "High scores"
+path = "/High scores"
+cols = [["Hundreds of millions", "/Hundreds of millions"], ["Points", "/Points"]]

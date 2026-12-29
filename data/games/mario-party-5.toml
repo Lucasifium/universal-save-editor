@@ -1,0 +1,69 @@
+name = "Mario Party 5"
+tab = "Statistics"
+accent = [70, 120, 200]
+kind = "Mario Party 5 save"
+markers = []
+subtitle = '''Close the emulator first.'''
+
+[[sections]]
+title = "Slot 1: Statistics"
+rows = [
+    ["Name", "/Slot 1/Statistics/Name"],
+    ["Total stars", "/Slot 1/Statistics/Total stars"],
+    ["4-Player points", "/Slot 1/Statistics/4-Player points"],
+    ["1-vs-3 points", "/Slot 1/Statistics/1-vs-3 points"],
+    ["2-vs-2 points", "/Slot 1/Statistics/2-vs-2 points"],
+    ["Battle points", "/Slot 1/Statistics/Battle points"],
+]
+
+[[tables]]
+title = "Slot 1: Boards"
+path = "/Slot 1/Boards"
+cols = [["Times played", ""]]
+
+[[tables]]
+title = "Slot 1: Board records"
+path = "/Slot 1/Board records"
+cols = [["Times played", "/Times played"], ["Most stars", "/Most stars"], ["Most coins", "/Most coins"]]
+
+[[sections]]
+title = "Slot 2: Statistics"
+rows = [
+    ["Name", "/Slot 2/Statistics/Name"],
+    ["Total stars", "/Slot 2/Statistics/Total stars"],
+    ["4-Player points", "/Slot 2/Statistics/4-Player points"],
+    ["1-vs-3 points", "/Slot 2/Statistics/1-vs-3 points"],
+    ["2-vs-2 points", "/Slot 2/Statistics/2-vs-2 points"],
+    ["Battle points", "/Slot 2/Statistics/Battle points"],
+]
+
+[[tables]]
+title = "Slot 2: Boards"
+path = "/Slot 2/Boards"
+cols = [["Times played", ""]]
+
+[[tables]]
+title = "Slot 2: Board records"
+path = "/Slot 2/Board records"
+cols = [["Times played", "/Times played"], ["Most stars", "/Most stars"], ["Most coins", "/Most coins"]]
+
+[[sections]]
+title = "Slot 3: Statistics"
+rows = [
+    ["Name", "/Slot 3/Statistics/Name"],
+    ["Total stars", "/Slot 3/Statistics/Total stars"],
+    ["4-Player points", "/Slot 3/Statistics/4-Player points"],
+    ["1-vs-3 points", "/Slot 3/Statistics/1-vs-3 points"],
+    ["2-vs-2 points", "/Slot 3/Statistics/2-vs-2 points"],
+    ["Battle points", "/Slot 3/Statistics/Battle points"],
+]
+
+[[tables]]
+title = "Slot 3: Boards"
+path = "/Slot 3/Boards"
+cols = [["Times played", ""]]
+
+[[tables]]
+title = "Slot 3: Board records"
+path = "/Slot 3/Board records"
+cols = [["Times played", "/Times played"], ["Most stars", "/Most stars"], ["Most coins", "/Most coins"]]

@@ -77634,6 +77634,249 @@ Game screen: the money and loan of every company
 Game screen: the resources of every player, and the experience, skills and armies of every hero
 = Spielansicht: die Ressourcen jedes Spielers sowie Erfahrung, Fertigkeiten und Armeen jedes Helden
 
+Dennis
+= Dennis
+
+Game screen: health, ammunition, weapon parts, items and documents
+= Spielansicht: Gesundheit, Munition, Waffenteile, Gegenstände und Dokumente
+
+Dog tags
+= Erkennungsmarken
+
+Dennis' memos
+= Dennis' Notizen
+
+Operation manuals
+= Bedienungsanleitungen
+
+Staff logs
+= Personalprotokolle
+
+Classified files
+= Geheimakten
+
+Top secret files
+= Streng geheime Akten
+
+Ranch
+= Ranch
+
+Game screen: gold, fame, items and the monsters raised to each rank
+= Spielansicht: Gold, Ruhm, Gegenstände und die Monster jedes Rangs
+
+Monsters raised
+= Aufgezogene Monster
+
+Game screen: completed chapters and missions and unlocked weapons
+= Spielansicht: abgeschlossene Kapitel und Missionen und freigeschaltete Waffen
+
+Game screen: unlocked cars, tracks and cups
+= Spielansicht: freigeschaltete Autos, Strecken und Cups
+
+Game screen: unlocked levels, upgrades and snapshots
+= Spielansicht: freigeschaltete Level, Verbesserungen und Schnappschüsse
+
+Shrek's Swamp
+= Shreks Sumpf
+
+Spooky Forest
+= Gruselwald
+
+Far Far Away
+= Weit Weit Weg
+
+Ogre Killer
+= Oger-Killer
+
+Walking the Path
+= Auf dem Pfad
+
+Jack and Jill's Farm
+= Der Hof von Jack und Jill
+
+Fairy Godmother's
+= Bei der guten Fee
+
+Prison Break
+= Gefängnisausbruch
+
+The Mines
+= Die Minen
+
+Final Fight
+= Letzter Kampf
+
+Game screen: characters, caddies, courses, clubs, balls and shop items
+= Spielansicht: Figuren, Caddies, Plätze, Schläger, Bälle und Ladenartikel
+
+Pinch Hit Coupons
+= Pinch-Hit-Gutscheine
+
+0 to 3 (0 is locked)
+= 0 bis 3 (0 ist gesperrt)
+
+Caddies
+= Caddies
+
+Game screen: abilities and unlocked levels
+= Spielansicht: Fähigkeiten und freigeschaltete Level
+
+Maximo
+= Maximo
+
+Game screen: lives, koins, spirits, keys, armor, shield and sword
+= Spielansicht: Leben, Koins, Seelen, Schlüssel, Rüstung, Schild und Schwert
+
+Red keys
+= Rote Schlüssel
+
+Death coins
+= Todesmünzen
+
+Boxers
+= Boxershorts
+
+Shield energy
+= Schildenergie
+
+Sword power
+= Schwertkraft
+
+Sword energy
+= Schwertenergie
+
+Game screen: lives, health, ammunition and the gallery
+= Spielansicht: Leben, Gesundheit, Munition und die Galerie
+
+Game screen: unlocked levels, movies and mobile suits
+= Spielansicht: freigeschaltete Level, Filme und Mobile Suits
+
+Mobile suits
+= Mobile Suits
+
+Presents
+= Geschenke
+
+Game screen: presents found
+= Spielansicht: gefundene Geschenke
+
+Game screen: health, gold, weapons, ammunition and shields
+= Spielansicht: Gesundheit, Gold, Waffen, Munition und Schilde
+
+Antidote
+= Gegenmittel
+
+Quantity (-1 is none)
+= Anzahl (-1 heißt keine)
+
+Game screen: machines, classes, cleared circuits and options
+= Spielansicht: Maschinen, Klassen, geschaffte Strecken und Optionen
+
+Extra machines
+= Zusätzliche Maschinen
+
+Jet Vermilion
+= Jet Vermilion
+
+Queen class
+= Queen-Klasse
+
+Championship
+= Meisterschaft
+
+Spare machines
+= Ersatzmaschinen
+
+Controller
+= Controller
+
+Cleared circuits
+= Geschaffte Strecken
+
+Pawn
+= Pawn
+
+Bishop
+= Bishop
+
+Queen
+= Queen
+
+Game screen: gold and three characters
+= Spielansicht: Gold und drei Figuren
+
+Ammunition and shields
+= Munition und Schilde
+
+Game screen: high scores and MINIMARIO cards
+= Spielansicht: Bestwerte und MINIMARIO-Karten
+
+MINIMARIO cards
+= MINIMARIO-Karten
+
+Game screen: the monsters' levels and experience and the items they carry
+= Spielansicht: Stufen und Erfahrung der Monster und ihre Gegenstände
+
+Game screen: gil, gems and each hero's HP, experience, AP and stats
+= Spielansicht: Gil, Edelsteine und HP, Erfahrung, AP und Werte jedes Helden
+
+Multiplayer points
+= Mehrspielerpunkte
+
+AP (100 each)
+= AP (je 100)
+
+Max AP (100 each)
+= Max. AP (je 100)
+
+Game screen: gold and who is in the party
+= Spielansicht: Gold und wer zur Gruppe gehört
+
+Game screen: the earnings and bank account of the four custom boxers
+= Spielansicht: Einnahmen und Bankkonto der vier eigenen Boxer
+
+Earnings
+= Einnahmen
+
+Game screen: Scooby Snacks, bubble gum, soap and monster tokens
+= Spielansicht: Scooby Snacks, Kaugummi, Seife und Monstermarken
+
+Scooby Snacks
+= Scooby Snacks
+
+Bubble gum
+= Kaugummi
+
+Bubble gum limit
+= Kaugummi-Höchstmenge
+
+Soap
+= Seife
+
+Soap limit
+= Seifen-Höchstmenge
+
+Monster tokens
+= Monstermarken
+
+Game screen: every warrior's Pokémon: species, link experience and IVs
+= Spielansicht: die Pokémon jedes Kriegers: Spezies, Link-Erfahrung und IV
+
+Link experience
+= Link-Erfahrung
+
+HP IV
+= IV KP
+
+Attack IV
+= IV Angriff
+
+Defense IV
+= IV Verteidigung
+
+Speed IV
+= IV Initiative
+
 The capsules have the names that the save gives them.
 = Die Kapseln tragen die Namen, die der Spielstand ihnen gibt.
 
@@ -79343,9 +79586,6 @@ Ring count
 Ring level
 = Ringstufe
 
-Attack level
-= Angriffsstufe
-
 Red Seeds of Power
 = Rote Samen der Kraft
 
@@ -79450,6 +79690,60 @@ Slot 4: condition
 
 Slot 4: podracers
 = Speicherplatz 4: Podrenner
+
+Game screen: the Pokédex and the high scores of both tables
+= Spielansicht: Pokédex und Bestpunkte beider Tische
+
+Hundreds of millions
+= Hunderte Millionen
+
+Game screen: medals and high scores of every game, perfects, reading material and drum kits
+= Spielansicht: Medaillen und Bestpunkte jedes Spiels, Perfekte, Lesestoff und Schlagzeuge
+
+Perfects
+= Perfekte
+
+Achieved
+= Geschafft
+
+Reading material
+= Lesestoff
+
+Drum kits
+= Schlagzeuge
+
+Endless games
+= Endlosspiele
+
+Game screen: total stars, board records, wins of every character and presents
+= Spielansicht: Sterne insgesamt, Rekorde der Spielbretter, Siege jeder Figur und Geschenke
+
+Total stars
+= Sterne insgesamt
+
+Most stars
+= Meiste Sterne
+
+Most coins
+= Meiste Münzen
+
+Game screen: total stars, Super Duel points and the board records of every character in all three files
+= Spielansicht: Sterne insgesamt, Punkte für Super Duel und Brettrekorde jeder Figur in allen drei Spielständen
+
+4-Player points
+= 4-Spieler-Punkte
+
+1-vs-3 points
+= 1-gegen-3-Punkte
+
+2-vs-2 points
+= 2-gegen-2-Punkte
+
+Battle points
+= Kampfpunkte
+
+Board records
+= Brettrekorde
 
 Game screen: money, level and experience, items
 = Spielansicht: Geld, Level und Erfahrung, Gegenstände

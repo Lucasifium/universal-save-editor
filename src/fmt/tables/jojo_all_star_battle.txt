@@ -1,0 +1,10 @@
+!kind|JoJo's Bizarre Adventure: All Star Battle save
+!size|2038f8
+!big
+!is|0|000003e80000000100000002
+!crc32?|0|2038f4|2038f4
+@open|32=No|64=Yes
+Shop>Gold|1cb0|u32|0..99999999
+Characters>Jean Pierre Polnareff|32df|u8|@open|32e3,32e7
+Characters>Dio Brando|7557|u8|@open|755b,755f
+Characters>Wamuu|8b7f|u8|@open|8b83,8b87

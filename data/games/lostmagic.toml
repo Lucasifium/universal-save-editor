@@ -1,0 +1,36 @@
+name = "LostMagic"
+tab = "Monsters"
+accent = [90, 110, 200]
+kind = "LostMagic save"
+markers = []
+subtitle = '''Close the emulator first.'''
+
+[[tables]]
+title = "Slot 1: Monsters"
+path = "/Slot 1/Monsters"
+cols = [["Level", "/Level"], ["Experience", "/Experience"]]
+
+[[tables]]
+title = "Slot 1: Items"
+path = "/Slot 1/Items"
+cols = [["Kind", "/Kind"], ["Level", "/Level"]]
+
+[[tables]]
+title = "Slot 2: Monsters"
+path = "/Slot 2/Monsters"
+cols = [["Level", "/Level"], ["Experience", "/Experience"]]
+
+[[tables]]
+title = "Slot 2: Items"
+path = "/Slot 2/Items"
+cols = [["Kind", "/Kind"], ["Level", "/Level"]]
+
+[[tables]]
+title = "Slot 3: Monsters"
+path = "/Slot 3/Monsters"
+cols = [["Level", "/Level"], ["Experience", "/Experience"]]
+
+[[tables]]
+title = "Slot 3: Items"
+path = "/Slot 3/Items"
+cols = [["Kind", "/Kind"], ["Level", "/Level"]]

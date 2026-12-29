@@ -1,0 +1,152 @@
+High scores>1-1|11c|u32&160|0..999999
+High scores>1-2|120|u32&160|0..999999
+High scores>1-3|124|u32&160|0..999999
+High scores>1-4|128|u32&160|0..999999
+High scores>1-5|12c|u32&160|0..999999
+High scores>1-6|130|u32&160|0..999999
+High scores>1-7|134|u32&160|0..999999
+High scores>1-8|138|u32&160|0..999999
+High scores>1-9|13c|u32&160|0..999999
+High scores>1-10|140|u32&160|0..999999
+High scores>2-1|148|u32&160|0..999999
+High scores>2-2|14c|u32&160|0..999999
+High scores>2-3|150|u32&160|0..999999
+High scores>2-4|154|u32&160|0..999999
+High scores>2-5|158|u32&160|0..999999
+High scores>2-6|15c|u32&160|0..999999
+High scores>2-7|160|u32&160|0..999999
+High scores>2-8|164|u32&160|0..999999
+High scores>2-9|168|u32&160|0..999999
+High scores>2-10|16c|u32&160|0..999999
+High scores>3-1|174|u32&160|0..999999
+High scores>3-2|178|u32&160|0..999999
+High scores>3-3|17c|u32&160|0..999999
+High scores>3-4|180|u32&160|0..999999
+High scores>3-5|184|u32&160|0..999999
+High scores>3-6|188|u32&160|0..999999
+High scores>3-7|18c|u32&160|0..999999
+High scores>3-8|190|u32&160|0..999999
+High scores>3-9|194|u32&160|0..999999
+High scores>3-10|198|u32&160|0..999999
+High scores>4-1|1a0|u32&160|0..999999
+High scores>4-2|1a4|u32&160|0..999999
+High scores>4-3|1a8|u32&160|0..999999
+High scores>4-4|1ac|u32&160|0..999999
+High scores>4-5|1b0|u32&160|0..999999
+High scores>4-6|1b4|u32&160|0..999999
+High scores>4-7|1b8|u32&160|0..999999
+High scores>4-8|1bc|u32&160|0..999999
+High scores>4-9|1c0|u32&160|0..999999
+High scores>4-10|1c4|u32&160|0..999999
+High scores>5-1|1cc|u32&160|0..999999
+High scores>5-2|1d0|u32&160|0..999999
+High scores>5-3|1d4|u32&160|0..999999
+High scores>5-4|1d8|u32&160|0..999999
+High scores>5-5|1dc|u32&160|0..999999
+High scores>5-6|1e0|u32&160|0..999999
+High scores>5-7|1e4|u32&160|0..999999
+High scores>5-8|1e8|u32&160|0..999999
+High scores>5-9|1ec|u32&160|0..999999
+High scores>5-10|1f0|u32&160|0..999999
+High scores>6-1|1f8|u32&160|0..999999
+High scores>6-2|1fc|u32&160|0..999999
+High scores>6-3|200|u32&160|0..999999
+High scores>6-4|204|u32&160|0..999999
+High scores>6-5|208|u32&160|0..999999
+High scores>6-6|20c|u32&160|0..999999
+High scores>6-7|210|u32&160|0..999999
+High scores>6-8|214|u32&160|0..999999
+High scores>6-9|218|u32&160|0..999999
+High scores>6-10|21c|u32&160|0..999999
+High scores>7-1|224|u32&160|0..999999
+High scores>7-2|228|u32&160|0..999999
+High scores>7-3|22c|u32&160|0..999999
+High scores>7-4|230|u32&160|0..999999
+High scores>7-5|234|u32&160|0..999999
+High scores>7-6|238|u32&160|0..999999
+High scores>7-7|23c|u32&160|0..999999
+High scores>7-8|240|u32&160|0..999999
+High scores>7-9|244|u32&160|0..999999
+High scores>7-10|248|u32&160|0..999999
+High scores>8-1|250|u32&160|0..999999
+High scores>8-2|254|u32&160|0..999999
+High scores>8-3|258|u32&160|0..999999
+High scores>8-4|25c|u32&160|0..999999
+High scores>8-5|260|u32&160|0..999999
+High scores>8-6|264|u32&160|0..999999
+High scores>8-7|268|u32&160|0..999999
+High scores>8-8|26c|u32&160|0..999999
+High scores>8-9|270|u32&160|0..999999
+High scores>8-10|274|u32&160|0..999999
+MINIMARIO cards>World 1: card 1 (M)|10a|b0
+MINIMARIO cards>World 1: card 2 (I)|10a|b1
+MINIMARIO cards>World 1: card 3 (N)|10a|b2
+MINIMARIO cards>World 1: card 4 (I)|10a|b3
+MINIMARIO cards>World 1: card 5 (M)|10a|b4
+MINIMARIO cards>World 1: card 6 (A)|10a|b5
+MINIMARIO cards>World 1: card 7 (R)|10a|b6
+MINIMARIO cards>World 1: card 8 (I)|10a|b7
+MINIMARIO cards>World 1: card 9 (O)|10b|b0
+MINIMARIO cards>World 2: card 1 (M)|10c|b0
+MINIMARIO cards>World 2: card 2 (I)|10c|b1
+MINIMARIO cards>World 2: card 3 (N)|10c|b2
+MINIMARIO cards>World 2: card 4 (I)|10c|b3
+MINIMARIO cards>World 2: card 5 (M)|10c|b4
+MINIMARIO cards>World 2: card 6 (A)|10c|b5
+MINIMARIO cards>World 2: card 7 (R)|10c|b6
+MINIMARIO cards>World 2: card 8 (I)|10c|b7
+MINIMARIO cards>World 2: card 9 (O)|10d|b0
+MINIMARIO cards>World 3: card 1 (M)|10e|b0
+MINIMARIO cards>World 3: card 2 (I)|10e|b1
+MINIMARIO cards>World 3: card 3 (N)|10e|b2
+MINIMARIO cards>World 3: card 4 (I)|10e|b3
+MINIMARIO cards>World 3: card 5 (M)|10e|b4
+MINIMARIO cards>World 3: card 6 (A)|10e|b5
+MINIMARIO cards>World 3: card 7 (R)|10e|b6
+MINIMARIO cards>World 3: card 8 (I)|10e|b7
+MINIMARIO cards>World 3: card 9 (O)|10f|b0
+MINIMARIO cards>World 4: card 1 (M)|110|b0
+MINIMARIO cards>World 4: card 2 (I)|110|b1
+MINIMARIO cards>World 4: card 3 (N)|110|b2
+MINIMARIO cards>World 4: card 4 (I)|110|b3
+MINIMARIO cards>World 4: card 5 (M)|110|b4
+MINIMARIO cards>World 4: card 6 (A)|110|b5
+MINIMARIO cards>World 4: card 7 (R)|110|b6
+MINIMARIO cards>World 4: card 8 (I)|110|b7
+MINIMARIO cards>World 4: card 9 (O)|111|b0
+MINIMARIO cards>World 5: card 1 (M)|112|b0
+MINIMARIO cards>World 5: card 2 (I)|112|b1
+MINIMARIO cards>World 5: card 3 (N)|112|b2
+MINIMARIO cards>World 5: card 4 (I)|112|b3
+MINIMARIO cards>World 5: card 5 (M)|112|b4
+MINIMARIO cards>World 5: card 6 (A)|112|b5
+MINIMARIO cards>World 5: card 7 (R)|112|b6
+MINIMARIO cards>World 5: card 8 (I)|112|b7
+MINIMARIO cards>World 5: card 9 (O)|113|b0
+MINIMARIO cards>World 6: card 1 (M)|114|b0
+MINIMARIO cards>World 6: card 2 (I)|114|b1
+MINIMARIO cards>World 6: card 3 (N)|114|b2
+MINIMARIO cards>World 6: card 4 (I)|114|b3
+MINIMARIO cards>World 6: card 5 (M)|114|b4
+MINIMARIO cards>World 6: card 6 (A)|114|b5
+MINIMARIO cards>World 6: card 7 (R)|114|b6
+MINIMARIO cards>World 6: card 8 (I)|114|b7
+MINIMARIO cards>World 6: card 9 (O)|115|b0
+MINIMARIO cards>World 7: card 1 (M)|116|b0
+MINIMARIO cards>World 7: card 2 (I)|116|b1
+MINIMARIO cards>World 7: card 3 (N)|116|b2
+MINIMARIO cards>World 7: card 4 (I)|116|b3
+MINIMARIO cards>World 7: card 5 (M)|116|b4
+MINIMARIO cards>World 7: card 6 (A)|116|b5
+MINIMARIO cards>World 7: card 7 (R)|116|b6
+MINIMARIO cards>World 7: card 8 (I)|116|b7
+MINIMARIO cards>World 7: card 9 (O)|117|b0
+MINIMARIO cards>World 8: card 1 (M)|118|b0
+MINIMARIO cards>World 8: card 2 (I)|118|b1
+MINIMARIO cards>World 8: card 3 (N)|118|b2
+MINIMARIO cards>World 8: card 4 (I)|118|b3
+MINIMARIO cards>World 8: card 5 (M)|118|b4
+MINIMARIO cards>World 8: card 6 (A)|118|b5
+MINIMARIO cards>World 8: card 7 (R)|118|b6
+MINIMARIO cards>World 8: card 8 (I)|118|b7
+MINIMARIO cards>World 8: card 9 (O)|119|b0

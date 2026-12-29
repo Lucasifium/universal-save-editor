@@ -1,0 +1,23 @@
+name = "Final Fantasy: The 4 Heroes of Light"
+tab = "Party"
+accent = [200, 150, 70]
+kind = "Final Fantasy: The 4 Heroes of Light save"
+markers = []
+subtitle = '''Close the emulator first.'''
+
+[[sections]]
+title = "Party"
+rows = [
+    ["Gil", "/Party/Gil"],
+    ["Multiplayer points", "/Party/Multiplayer points"],
+]
+
+[[tables]]
+title = "Gems"
+path = "/Gems"
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Heroes"
+path = "/Heroes"
+cols = [["HP", "/HP"], ["Max HP", "/Max HP"], ["Experience", "/Experience"], ["AP (100 each)", "/AP (100 each)"], ["Max AP (100 each)", "/Max AP (100 each)"], ["Strength", "/Strength"], ["Intellect", "/Intellect"], ["Spirit", "/Spirit"]]

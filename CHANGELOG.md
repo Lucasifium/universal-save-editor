@@ -75,6 +75,10 @@
 - New game: Time Stalkers for the Dreamcast (gold).
 - New game: Viewtiful Joe 2 for the PlayStation 2 (health and VFX gauge, V-Boomerangs and bombs).
 - New game: Champions of Norrath for the PlayStation 2 (gold, attribute points, strength, intelligence, dexterity and stamina, health and mana).
+- New screen: Pokémon Pinball: Ruby & Sapphire for the Game Boy Advance (the Pokédex and the high scores of both tables).
+- New screen: Rhythm Tengoku for the Game Boy Advance (medals and high scores of every game, perfects, reading material and drum kits).
+- New screen: Mario Party 4 for the GameCube (total stars, board records, wins of every character and presents).
+- New screen: Mario Party 5 for the GameCube (total stars, Super Duel points and the board records of every character in all three files).
 - New game: Beat Down: Fists of Vengeance for the PlayStation 2 (money, level and experience, items).
 - New game: Gungrave for the PlayStation 2 (options and extras).
 - New game: Tomb Raider: The Angel of Darkness for the PlayStation 2 (money).
@@ -175,6 +179,27 @@
 - New game: World War II Sniper: Call to Victory (health and ammo).
 - Quake II RTX saves open in the Quake II screen.
 - Eye of the Beholder saves open after the party has been put in another order.
+- New screen: Pokémon Conquest for the Nintendo DS (every warrior's Pokémon: species, link experience and IVs).
+- New screen: Mario vs. Donkey Kong 2: March of the Minis for the Nintendo DS (high scores and MINIMARIO cards).
+- New screen: LostMagic for the Nintendo DS (the monsters' levels and experience and the items they carry).
+- New screen: Final Fantasy: The 4 Heroes of Light for the Nintendo DS (gil, gems and each hero's HP, experience, AP and stats).
+- New screen: Vandal Hearts II for the PlayStation (gold and who is in the party).
+- New screen: Mike Tyson Heavyweight Boxing for the PlayStation 2 (the earnings and bank account of the four custom boxers).
+- New screen: Scooby-Doo! Night of 100 Frights for the PlayStation 2 (Scooby Snacks, bubble gum, soap and monster tokens).
+- New screen: Extermination for the PlayStation 2 (health, ammunition, weapon parts, items and documents).
+- New screen: Monster Rancher 4 for the PlayStation 2 (gold, fame, items and the monsters raised to each rank).
+- New screen: Ninja Assault for the PlayStation 2 (completed chapters and missions and unlocked weapons).
+- New screen: Rumble Racing for the PlayStation 2 (unlocked cars, tracks and cups).
+- New screen: Shrek 2 for the PlayStation 2 (unlocked levels, upgrades and snapshots).
+- New screen: Hot Shots Golf 3 for the PlayStation 2 (characters, caddies, courses, clubs, balls and shop items).
+- New screen: Herdy Gerdy for the PlayStation 2 (abilities and unlocked levels).
+- New screen: Maximo: Ghosts to Glory for the PlayStation 2 (lives, koins, spirits, keys, armor, shield and sword).
+- New screen: Futurama for the PlayStation 2 (lives, health, ammunition and the gallery).
+- New screen: Mobile Suit Gundam: Journey to Jaburo for the PlayStation 2 (unlocked levels, movies and mobile suits).
+- New screen: Katamari Damacy for the PlayStation 2 (presents found).
+- New screen: MediEvil II for the PlayStation (health, gold, weapons, ammunition and shields).
+- New screen: F-Zero: Maximum Velocity for the Game Boy Advance (machines, classes, cleared circuits and options).
+- New screen: JoJo's Bizarre Adventure: All Star Battle for the PlayStation 3 (gold and three characters).
 - New screen: Bio Menace (lives, gems and score).
 - New screen: Curse of the Catacombs (health, bolts, nukes, potions and keys).
 - New screen: Kiloblaster (score).

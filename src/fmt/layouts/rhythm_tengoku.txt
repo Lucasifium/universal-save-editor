@@ -1,0 +1,233 @@
+@state|0=Hidden|1=Appearing|2=Closed|3=Open|4=Cleared|5=Medal
+@on|0=No|1=Yes
+Games>Karate Man>State|16|u8|@state
+Games>Karate Man>High score|50|u16|0..1000
+Games>Karate Man>Times played|1a0|u8|-
+Games>Karate Man 2>State|17|u8|@state
+Games>Karate Man 2>High score|52|u16|0..1000
+Games>Karate Man 2>Times played|1a1|u8|-
+Games>Clappy Trio>State|18|u8|@state
+Games>Clappy Trio>High score|54|u16|0..1000
+Games>Clappy Trio>Times played|1a2|u8|-
+Games>Snappy Trio>State|19|u8|@state
+Games>Snappy Trio>High score|56|u16|0..1000
+Games>Snappy Trio>Times played|1a3|u8|-
+Games>Polyrhythm>State|1a|u8|@state
+Games>Polyrhythm>High score|58|u16|0..1000
+Games>Polyrhythm>Times played|1a4|u8|-
+Games>Polyrhythm 2>State|1b|u8|@state
+Games>Polyrhythm 2>High score|5a|u16|0..1000
+Games>Polyrhythm 2>Times played|1a5|u8|-
+Games>Night Walk>State|1c|u8|@state
+Games>Night Walk>High score|5c|u16|0..1000
+Games>Night Walk>Times played|1a6|u8|-
+Games>Night Walk 2>State|1d|u8|@state
+Games>Night Walk 2>High score|5e|u16|0..1000
+Games>Night Walk 2>Times played|1a7|u8|-
+Games>Rhythm Tweezers>State|1e|u8|@state
+Games>Rhythm Tweezers>High score|60|u16|0..1000
+Games>Rhythm Tweezers>Times played|1a8|u8|-
+Games>Rhythm Tweezers 2>State|1f|u8|@state
+Games>Rhythm Tweezers 2>High score|62|u16|0..1000
+Games>Rhythm Tweezers 2>Times played|1a9|u8|-
+Games>Sick Beats>State|20|u8|@state
+Games>Sick Beats>High score|64|u16|0..1000
+Games>Sick Beats>Times played|1aa|u8|-
+Games>Bouncy Road>State|21|u8|@state
+Games>Bouncy Road>High score|66|u16|0..1000
+Games>Bouncy Road>Times played|1ab|u8|-
+Games>Bouncy Road 2>State|22|u8|@state
+Games>Bouncy Road 2>High score|68|u16|0..1000
+Games>Bouncy Road 2>Times played|1ac|u8|-
+Games>Ninja Bodyguard>State|23|u8|@state
+Games>Ninja Bodyguard>High score|6a|u16|0..1000
+Games>Ninja Bodyguard>Times played|1ad|u8|-
+Games>Ninja Reincarnate>State|24|u8|@state
+Games>Ninja Reincarnate>High score|6c|u16|0..1000
+Games>Ninja Reincarnate>Times played|1ae|u8|-
+Games>Sneaky Spirits>State|25|u8|@state
+Games>Sneaky Spirits>High score|6e|u16|0..1000
+Games>Sneaky Spirits>Times played|1af|u8|-
+Games>Sneaky Spirits 2>State|26|u8|@state
+Games>Sneaky Spirits 2>High score|70|u16|0..1000
+Games>Sneaky Spirits 2>Times played|1b0|u8|-
+Games>Samurai Slice>State|27|u8|@state
+Games>Samurai Slice>High score|72|u16|0..1000
+Games>Samurai Slice>Times played|1b1|u8|-
+Games>Spaceball>State|28|u8|@state
+Games>Spaceball>High score|74|u16|0..1000
+Games>Spaceball>Times played|1b2|u8|-
+Games>Spaceball 2>State|29|u8|@state
+Games>Spaceball 2>High score|76|u16|0..1000
+Games>Spaceball 2>Times played|1b3|u8|-
+Games>Tap Trial>State|2a|u8|@state
+Games>Tap Trial>High score|78|u16|0..1000
+Games>Tap Trial>Times played|1b4|u8|-
+Games>Tap Trial 2>State|2b|u8|@state
+Games>Tap Trial 2>High score|7a|u16|0..1000
+Games>Tap Trial 2>Times played|1b5|u8|-
+Games>Marching Orders>State|2c|u8|@state
+Games>Marching Orders>High score|7c|u16|0..1000
+Games>Marching Orders>Times played|1b6|u8|-
+Games>Marching Orders 2>State|2d|u8|@state
+Games>Marching Orders 2>High score|7e|u16|0..1000
+Games>Marching Orders 2>Times played|1b7|u8|-
+Games>Wizard's Waltz>State|2e|u8|@state
+Games>Wizard's Waltz>High score|80|u16|0..1000
+Games>Wizard's Waltz>Times played|1b8|u8|-
+Games>Bunny Hop>State|2f|u8|@state
+Games>Bunny Hop>High score|82|u16|0..1000
+Games>Bunny Hop>Times played|1b9|u8|-
+Games>Fireworks>State|30|u8|@state
+Games>Fireworks>High score|84|u16|0..1000
+Games>Fireworks>Times played|1ba|u8|-
+Games>Power Calligraphy>State|31|u8|@state
+Games>Power Calligraphy>High score|86|u16|0..1000
+Games>Power Calligraphy>Times played|1bb|u8|-
+Games>Toss Boys>State|33|u8|@state
+Games>Toss Boys>High score|8a|u16|0..1000
+Games>Toss Boys>Times played|1bd|u8|-
+Games>Toss Boys 2>State|34|u8|@state
+Games>Toss Boys 2>High score|8c|u16|0..1000
+Games>Toss Boys 2>Times played|1be|u8|-
+Games>Rat Race>State|35|u8|@state
+Games>Rat Race>High score|8e|u16|0..1000
+Games>Rat Race>Times played|1bf|u8|-
+Games>Tram Pauline>State|36|u8|@state
+Games>Tram Pauline>High score|90|u16|0..1000
+Games>Tram Pauline>Times played|1c0|u8|-
+Games>Showtime>State|37|u8|@state
+Games>Showtime>High score|92|u16|0..1000
+Games>Showtime>Times played|1c1|u8|-
+Games>Space Dance>State|38|u8|@state
+Games>Space Dance>High score|94|u16|0..1000
+Games>Space Dance>Times played|1c2|u8|-
+Games>Cosmic Dance>State|39|u8|@state
+Games>Cosmic Dance>High score|96|u16|0..1000
+Games>Cosmic Dance>Times played|1c3|u8|-
+Games>Rap Men>State|3a|u8|@state
+Games>Rap Men>High score|98|u16|0..1000
+Games>Rap Men>Times played|1c4|u8|-
+Games>Rap Women>State|3b|u8|@state
+Games>Rap Women>High score|9a|u16|0..1000
+Games>Rap Women>Times played|1c5|u8|-
+Games>Quiz Show>State|3c|u8|@state
+Games>Quiz Show>High score|9c|u16|0..1000
+Games>Quiz Show>Times played|1c6|u8|-
+Games>Bon Odori>State|3d|u8|@state
+Games>Bon Odori>High score|9e|u16|0..1000
+Games>Bon Odori>Times played|1c7|u8|-
+Games>Bon Dance>State|3e|u8|@state
+Games>Bon Dance>High score|a0|u16|0..1000
+Games>Bon Dance>Times played|1c8|u8|-
+Games>Remix 1>State|3f|u8|@state
+Games>Remix 1>High score|a2|u16|0..1000
+Games>Remix 1>Times played|1c9|u8|-
+Games>Remix 2>State|40|u8|@state
+Games>Remix 2>High score|a4|u16|0..1000
+Games>Remix 2>Times played|1ca|u8|-
+Games>Remix 3>State|41|u8|@state
+Games>Remix 3>High score|a6|u16|0..1000
+Games>Remix 3>Times played|1cb|u8|-
+Games>Remix 4>State|42|u8|@state
+Games>Remix 4>High score|a8|u16|0..1000
+Games>Remix 4>Times played|1cc|u8|-
+Games>Remix 5>State|43|u8|@state
+Games>Remix 5>High score|aa|u16|0..1000
+Games>Remix 5>Times played|1cd|u8|-
+Games>Remix 6>State|44|u8|@state
+Games>Remix 6>High score|ac|u16|0..1000
+Games>Remix 6>Times played|1ce|u8|-
+Games>Remix 7>State|45|u8|@state
+Games>Remix 7>High score|ae|u16|0..1000
+Games>Remix 7>Times played|1cf|u8|-
+Games>Remix 8>State|46|u8|@state
+Games>Remix 8>High score|b0|u16|0..1000
+Games>Remix 8>Times played|1d0|u8|-
+Endless games>Mr. Upbeat|2a4|u32|-
+Endless games>Mannequin Factory|2a8|u32|-
+Endless games>Sick Beats SP|2ac|u32|-
+Endless games>Quiz Show EX|2b0|u32|-
+Perfects>State Inactive|246|u8|@on
+Perfects>State Available|247|u8|@on
+Perfects>Gift Song|248|u8|@on
+Perfects>Gift Drum Kit|249|u8|@on
+Perfects>Gift Reading Material|24a|u8|@on
+Perfects>Remix1|24b|u8|@on
+Perfects>Remix2|24c|u8|@on
+Perfects>Remix 3|24d|u8|@on
+Perfects>Remix4|24e|u8|@on
+Perfects>Remix 5|24f|u8|@on
+Perfects>Remix6|250|u8|@on
+Perfects>Remix7|251|u8|@on
+Perfects>Remix 8|252|u8|@on
+Perfects>Clappy Trio|253|u8|@on
+Perfects>Bon Odori|254|u8|@on
+Perfects>Space Dance|255|u8|@on
+Perfects>Rap Men|256|u8|@on
+Perfects>Tap Trial|257|u8|@on
+Perfects>Tap Trial 2|258|u8|@on
+Perfects>Marching Orders 2|259|u8|@on
+Perfects>Sneaky Spirits 2|25a|u8|@on
+Perfects>Spaceball|25b|u8|@on
+Perfects>Sick Beats|25c|u8|@on
+Perfects>Tram Pauline|25d|u8|@on
+Perfects>Polyrhythm|25e|u8|@on
+Perfects>Fireworks|25f|u8|@on
+Perfects>Rap Women|260|u8|@on
+Perfects>Night Walk 2|261|u8|@on
+Perfects>Spaceball 2|262|u8|@on
+Perfects>Marching Orders|263|u8|@on
+Perfects>Rat Race|264|u8|@on
+Perfects>Bunny Hop|265|u8|@on
+Perfects>Power Calligraphy|266|u8|@on
+Perfects>Toss Boys|267|u8|@on
+Perfects>Cosmic Dance|268|u8|@on
+Perfects>Ninja Reincarnate|269|u8|@on
+Perfects>Polyrhythm 2|26a|u8|@on
+Perfects>Rhythm Tweezers|26b|u8|@on
+Perfects>Samurai Slice|26c|u8|@on
+Perfects>Showtime|26d|u8|@on
+Perfects>Night Walk|26e|u8|@on
+Perfects>Ninja Bodyguard|26f|u8|@on
+Perfects>Bon Dance|270|u8|@on
+Perfects>Rhythm Tweezers 2|271|u8|@on
+Perfects>Toss Boys 2|272|u8|@on
+Perfects>Karate Man|273|u8|@on
+Perfects>Sneaky Spirits|274|u8|@on
+Perfects>Wizard's Waltz|275|u8|@on
+Reading>Welcome|27b|u8|@on
+Reading>Manual|27c|u8|@on
+Reading>Cafe|27d|u8|@on
+Reading>Rhythm Tweezers|27e|u8|@on
+Reading>Night Walk|27f|u8|@on
+Reading>Spaceball|280|u8|@on
+Reading>Mechanical Horse|281|u8|@on
+Reading>Marching Orders|282|u8|@on
+Reading>Rap Men|283|u8|@on
+Reading>Bon Odori|284|u8|@on
+Reading>Remix 3|285|u8|@on
+Reading>Remix 5|286|u8|@on
+Reading>Remix 8|287|u8|@on
+Reading>Ninja Bodyguard|288|u8|@on
+Reading>Toss Boys|289|u8|@on
+Reading>Fan Mail|28a|u8|@on
+Reading>Rhythm Formula|28b|u8|@on
+Reading>Rhythm Diagnosis|28c|u8|@on
+Reading>Rhythm Poem|28d|u8|@on
+Reading>Rhythm Haiku|28e|u8|@on
+Drum kits>Drum kit 1|28f|u8|@on
+Drum kits>Drum kit 2|290|u8|@on
+Drum kits>Drum kit 3|291|u8|@on
+Drum kits>Drum kit 4|292|u8|@on
+Drum kits>Drum kit 5|293|u8|@on
+Drum kits>Drum kit 6|294|u8|@on
+Drum kits>Drum kit 7|295|u8|@on
+Drum kits>Drum kit 8|296|u8|@on
+Drum kits>Drum kit 9|297|u8|@on
+Drum kits>Drum kit 10|298|u8|@on
+Drum kits>Drum kit 11|299|u8|@on
+Drum kits>Drum kit 12|29a|u8|@on
+Drum kits>Drum kit 13|29b|u8|@on
+Drum kits>Drum kit 14|29c|u8|@on
+Drum kits>Drum kit 15|29d|u8|@on
