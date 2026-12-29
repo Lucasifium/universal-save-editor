@@ -252,6 +252,7 @@ pub mod genzero_names;
 pub mod nier_replicant;
 pub mod potion;
 pub mod wolf;
+pub mod tale_of_immortal;
 pub mod wreckfest;
 pub mod deadisland;
 pub mod dontstarve;
@@ -628,6 +629,9 @@ pub mod wild_arms;
 pub mod vagrant_story;
 pub mod lunar_sss;
 pub mod bof3;
+pub mod okami;
+pub mod brc;
+pub mod grindea;
 pub mod legend_of_legaia;
 pub mod legend_of_dragoon;
 pub mod gow_ps2;
@@ -852,7 +856,17 @@ pub mod republique;
 pub mod dragon_commander;
 pub mod locomotion;
 pub mod lords_of_shadow2;
+pub mod ballance;
+pub mod bookworm;
+pub mod empire_at_war;
+pub mod marathon;
+pub mod neighbours;
 pub mod podracer;
+pub mod sacred1;
+pub mod shadows_damned;
+pub mod small_pc;
+pub mod sonic_fan;
+pub mod sots_pit;
 pub mod grimrock2;
 pub mod bloons;
 pub mod wo4;
@@ -1531,6 +1545,21 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if legend_of_legaia::looks_like(d) {
         if let Ok(t) = legend_of_legaia::parse(d) {
+            return Some(t);
+        }
+    }
+    if okami::looks_like(d) {
+        if let Ok(t) = okami::parse(d) {
+            return Some(t);
+        }
+    }
+    if brc::looks_like(d) {
+        if let Ok(t) = brc::parse(d) {
+            return Some(t);
+        }
+    }
+    if grindea::looks_like(d) {
+        if let Ok(t) = grindea::parse(d) {
             return Some(t);
         }
     }
@@ -2671,6 +2700,14 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if let Some(t) = podracer::parse(d) {
         return Some(t);
+    }
+    if let Some(t) = small_pc::parse(d) {
+        return Some(t);
+    }
+    for read in [ballance::parse, bookworm::parse, empire_at_war::parse, marathon::parse, neighbours::parse, sacred1::parse, shadows_damned::parse, sonic_fan::parse, sots_pit::parse] {
+        if let Some(t) = read(d) {
+            return Some(t);
+        }
     }
     if let Some(t) = apf::parse(d) {
         return Some(t);

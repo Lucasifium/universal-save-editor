@@ -344,6 +344,8 @@ pub enum Layer {
     /// Potion Craft `.pcsave`: base64 lines of XORed JSON, one JSON array.
     PotionCraft,
     Wreckfest,
+    /// Tale of Immortal `.cache`: gzip with a key added to every byte.
+    TaleOfImmortal,
     /// JSON with bare `Infinity` / `NaN` numbers (Unity and .NET writers).
     NonFinite,
     /// Bloodstained: Ritual of the Night: GVAS XORed with a counter key stream.
@@ -681,6 +683,7 @@ impl Layer {
             Layer::SplitFiction(_) => "Split Fiction save (flags and counters as text)".into(),
             Layer::PotionCraft => "Potion Craft save encryption".into(),
             Layer::Wreckfest => "Wreckfest block compression".into(),
+            Layer::TaleOfImmortal => "Tale of Immortal key".into(),
             Layer::NonFinite => "JSON with Infinity / NaN numbers".into(),
             Layer::Bloodstained { .. } => "Bloodstained save obfuscation".into(),
             Layer::Wwz { .. } => "World War Z save encryption".into(),
@@ -1825,6 +1828,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::SplitFiction(layout) => fmt::splitfiction::pack(&data, layout)?,
         Layer::PotionCraft => fmt::potion::pack(&data)?,
         Layer::Wreckfest => fmt::wreckfest::pack(&data)?,
+        Layer::TaleOfImmortal => fmt::tale_of_immortal::pack(&data),
         Layer::NonFinite => fmt::nonfinite::pack(&data)?,
         Layer::Bloodstained { tail } => fmt::bloodstained::pack(&data, tail),
         Layer::Wwz { seed } => fmt::wwz::pack(*seed, &data)?,
@@ -3155,6 +3159,9 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     }
     if let Some(plain) = fmt::wreckfest::open(data) {
         return Some((Layer::Wreckfest, plain));
+    }
+    if let Some(gzip) = fmt::tale_of_immortal::open(data) {
+        return Some((Layer::TaleOfImmortal, gzip));
     }
     if let Some(plain) = fmt::crypto::fallout_shelter_decrypt(data) {
         return Some((Layer::FalloutShelter, plain));
