@@ -1,0 +1,16 @@
+name = "Slyders"
+tab = "Profile"
+accent = [80, 170, 190]
+markers = ["/GoldAmount", "/CrystalsAmount", "/OwnedRunesSaveDatas"]
+subtitle = "The data.game file from the save folder. Gold and crystals. Close the game first."
+tiles = [
+    ["Gold", "/GoldAmount"],
+    ["Crystals", "/CrystalsAmount"],
+]
+
+[[sections]]
+title = "Currencies"
+rows = [
+    ["Gold", "/GoldAmount"],
+    ["Crystals", "/CrystalsAmount"],
+]
