@@ -75088,6 +75088,60 @@ Game screen: your cash
 Game screen: your hero's stats, health and gold
 = 游戏界面：英雄的属性、生命值和金币
 
+1.save (one file per slot) from Ubisoft Game Launcher\\savegames\\<account>\\4. Florins, and the smoke bombs, throwing knives, poison and bullets Ezio carries. Close the game first.
+= Ubisoft Game Launcher\\savegames\\<account>\\4 中的 1.save（每个存档位一个文件）。弗罗林金币，以及 Ezio 携带的烟雾弹、飞刀、毒药和子弹。请先关闭游戏。
+
+<letters and numbers>.dat (one file per save) from %USERPROFILE%\\AppData\\LocalLow\\Baked Games\\Prison Simulator\\Data. Money, skill points and what you carry. Close the game first.
+= %USERPROFILE%\\AppData\\LocalLow\\Baked Games\\Prison Simulator\\Data 中的 <字母和数字>.dat（每个存档一个文件）。金钱、技能点和随身物品。请先关闭游戏。
+
+<name>.lea from the League folder. The points of each driver. Close the game first.
+= League 文件夹中的 <name>.lea。每位车手的积分。请先关闭游戏。
+
+A .JSG file from the game's own folder. The energy left, up to 1,000,000. Close the game first.
+= 游戏文件夹中的 .JSG 文件。剩余能量，最多 1,000,000。请先关闭游戏。
+
+A .LBA file from the SAVE folder (the game is also called Relentless: Twinsen's Adventure). Kashes, health, magic points and clovers. Close the game first.
+= SAVE 文件夹中的 .LBA 文件（游戏又名 Relentless: Twinsen's Adventure）。卡什币、生命值、魔法点数和四叶草。请先关闭游戏。
+
+Game screen: Ezio's florins, smoke bombs, throwing knives, poison and bullets
+= 游戏界面：Ezio 的弗罗林金币、烟雾弹、飞刀、毒药和子弹
+
+Game screen: energy
+= 游戏界面：能量
+
+Game screen: kashes, health, magic points and clovers
+= 游戏界面：卡什币、生命值、魔法点数和四叶草
+
+Game screen: money, the prison's funds, skill points and what you carry
+= 游戏界面：金钱、监狱资金、技能点和随身物品
+
+Game screen: score
+= 游戏界面：得分
+
+Game screen: the money of each saved game
+= 游戏界面：每个存档的金钱
+
+Game screen: the points of each driver in a league
+= 游戏界面：联赛中每位车手的积分
+
+Guard
+= 狱警
+
+Prison funds
+= 监狱资金
+
+SAVEGAME.DBS from the game folder, or a .SGM file of Wizardry Gold. Gold, experience, attributes and spell points. Close the game first.
+= 游戏文件夹中的 SAVEGAME.DBS，或 Wizardry Gold 的 .SGM 文件。金币、经验、属性和法术点数。请先关闭游戏。
+
+Save<number>.aww from the game's own folder. The score. Close the game first.
+= 游戏文件夹中的 Save<number>.aww。得分。请先关闭游戏。
+
+SavefileSet_0.dat from the save_steam folder. The money of each saved game. Close the game first.
+= save_steam 文件夹中的 SavefileSet_0.dat。每个存档的金钱。请先关闭游戏。
+
+Score when the level began
+= 关卡开始时的得分
+
 Airlines
 = 航空公司
 
@@ -75240,9 +75294,6 @@ Game screen: camera batteries and how full the one in it is
 
 Game screen: drachmas in the treasury
 = 游戏界面：国库中的德拉克马
-
-Game screen: score
-= 游戏界面：分数
 
 save_<number>.sav. Money, and unlimited money on or off. Close the game first.
 = save_<number>.sav。金钱，以及无限金钱的开关。请先关闭游戏。

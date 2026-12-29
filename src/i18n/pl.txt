@@ -75092,6 +75092,60 @@ Game screen: your cash
 Game screen: your hero's stats, health and gold
 = Ekran gry: statystyki, zdrowie i złoto twojego bohatera
 
+1.save (one file per slot) from Ubisoft Game Launcher\\savegames\\<account>\\4. Florins, and the smoke bombs, throwing knives, poison and bullets Ezio carries. Close the game first.
+= 1.save (jeden plik na slot) z Ubisoft Game Launcher\\savegames\\<account>\\4. Floreny oraz bomby dymne, noże do rzucania, trucizna i kule, które nosi Ezio. Najpierw zamknij grę.
+
+<letters and numbers>.dat (one file per save) from %USERPROFILE%\\AppData\\LocalLow\\Baked Games\\Prison Simulator\\Data. Money, skill points and what you carry. Close the game first.
+= <litery i cyfry>.dat (jeden plik na zapis) z %USERPROFILE%\\AppData\\LocalLow\\Baked Games\\Prison Simulator\\Data. Pieniądze, punkty umiejętności i to, co nosisz przy sobie. Najpierw zamknij grę.
+
+<name>.lea from the League folder. The points of each driver. Close the game first.
+= <name>.lea z folderu League. Punkty każdego kierowcy. Najpierw zamknij grę.
+
+A .JSG file from the game's own folder. The energy left, up to 1,000,000. Close the game first.
+= Plik .JSG z folderu gry. Pozostała energia, do 1 000 000. Najpierw zamknij grę.
+
+A .LBA file from the SAVE folder (the game is also called Relentless: Twinsen's Adventure). Kashes, health, magic points and clovers. Close the game first.
+= Plik .LBA z folderu SAVE (gra nosi też tytuł Relentless: Twinsen's Adventure). Kashes, zdrowie, punkty magii i koniczyny. Najpierw zamknij grę.
+
+Game screen: Ezio's florins, smoke bombs, throwing knives, poison and bullets
+= Ekran gry: floreny, bomby dymne, noże do rzucania, trucizna i kule Ezia
+
+Game screen: energy
+= Ekran gry: energia
+
+Game screen: kashes, health, magic points and clovers
+= Ekran gry: kashes, zdrowie, punkty magii i koniczyny
+
+Game screen: money, the prison's funds, skill points and what you carry
+= Ekran gry: pieniądze, fundusze więzienia, punkty umiejętności i to, co nosisz przy sobie
+
+Game screen: score
+= Ekran gry: wynik
+
+Game screen: the money of each saved game
+= Ekran gry: pieniądze z każdego zapisu gry
+
+Game screen: the points of each driver in a league
+= Ekran gry: punkty każdego kierowcy w lidze
+
+Guard
+= Strażnik
+
+Prison funds
+= Fundusze więzienia
+
+SAVEGAME.DBS from the game folder, or a .SGM file of Wizardry Gold. Gold, experience, attributes and spell points. Close the game first.
+= SAVEGAME.DBS z folderu gry lub plik .SGM z Wizardry Gold. Złoto, doświadczenie, atrybuty i punkty czarów. Najpierw zamknij grę.
+
+Save<number>.aww from the game's own folder. The score. Close the game first.
+= Save<number>.aww z folderu gry. Wynik. Najpierw zamknij grę.
+
+SavefileSet_0.dat from the save_steam folder. The money of each saved game. Close the game first.
+= SavefileSet_0.dat z folderu save_steam. Pieniądze z każdego zapisu gry. Najpierw zamknij grę.
+
+Score when the level began
+= Wynik na początku poziomu
+
 Airlines
 = Linie lotnicze
 
@@ -75244,9 +75298,6 @@ Game screen: camera batteries and how full the one in it is
 
 Game screen: drachmas in the treasury
 = Ekran gry: drachmy w skarbcu
-
-Game screen: score
-= Ekran gry: wynik
 
 save_<number>.sav. Money, and unlimited money on or off. Close the game first.
 = save_<number>.sav. Pieniądze oraz nieograniczone pieniądze włączone lub nie. Najpierw zamknij grę.
