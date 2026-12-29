@@ -1,0 +1,141 @@
+name = "Aragami"
+tab = "Shadow"
+accent = [170, 30, 50]
+markers = ["/gameStats/levelStats", "/gameSkillTreeData"]
+subtitle = '''saveData.dat. The result of every level on each difficulty, the skills learned, the scrolls and the statistics. Close the game first.'''
+
+[[sections]]
+title = "Statistics"
+rows = [
+    ["Deaths", "/gameStats/globalStats/playerDeaths"],
+    ["Kills", "/gameStats/globalStats/total_kills"],
+    ["Shadows created", "/gameStats/globalStats/playerShadows"],
+    ["Shadow leaps", "/gameStats/globalStats/playerLeaps"],
+]
+
+[[lists]]
+title = "Skills"
+path = "/gameSkillTreeData"
+shape = "ids"
+free = ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20"]
+names = [
+    ["0", "Skill 1"],
+    ["1", "Skill 2"],
+    ["2", "Skill 3"],
+    ["3", "Skill 4"],
+    ["4", "Skill 5"],
+    ["5", "Skill 6"],
+    ["6", "Skill 7"],
+    ["7", "Skill 8"],
+    ["8", "Skill 9"],
+    ["9", "Skill 10"],
+    ["10", "Skill 11"],
+    ["11", "Skill 12"],
+    ["12", "Skill 13"],
+    ["13", "Skill 14"],
+    ["14", "Skill 15"],
+    ["15", "Skill 16"],
+    ["16", "Skill 17"],
+    ["17", "Skill 18"],
+    ["18", "Skill 19"],
+    ["19", "Skill 20"],
+    ["20", "Skill 21"],
+]
+
+[[lists]]
+title = "Scrolls"
+path = "/scrollsObtained"
+shape = "ids"
+free = ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30", "31", "32", "33", "34", "35", "36", "37", "38", "39", "40", "41", "42", "43", "44", "45", "46", "47", "48", "49", "50", "51", "52", "53", "54"]
+names = [
+    ["1", "Scroll 1"],
+    ["2", "Scroll 2"],
+    ["3", "Scroll 3"],
+    ["4", "Scroll 4"],
+    ["5", "Scroll 5"],
+    ["6", "Scroll 6"],
+    ["7", "Scroll 7"],
+    ["8", "Scroll 8"],
+    ["9", "Scroll 9"],
+    ["10", "Scroll 10"],
+    ["11", "Scroll 11"],
+    ["12", "Scroll 12"],
+    ["13", "Scroll 13"],
+    ["14", "Scroll 14"],
+    ["15", "Scroll 15"],
+    ["16", "Scroll 16"],
+    ["17", "Scroll 17"],
+    ["18", "Scroll 18"],
+    ["19", "Scroll 19"],
+    ["20", "Scroll 20"],
+    ["21", "Scroll 21"],
+    ["22", "Scroll 22"],
+    ["23", "Scroll 23"],
+    ["24", "Scroll 24"],
+    ["25", "Scroll 25"],
+    ["26", "Scroll 26"],
+    ["27", "Scroll 27"],
+    ["28", "Scroll 28"],
+    ["29", "Scroll 29"],
+    ["30", "Scroll 30"],
+    ["31", "Scroll 31"],
+    ["32", "Scroll 32"],
+    ["33", "Scroll 33"],
+    ["34", "Scroll 34"],
+    ["35", "Scroll 35"],
+    ["36", "Scroll 36"],
+    ["37", "Scroll 37"],
+    ["38", "Scroll 38"],
+    ["39", "Scroll 39"],
+    ["40", "Scroll 40"],
+    ["41", "Scroll 41"],
+    ["42", "Scroll 42"],
+    ["43", "Scroll 43"],
+    ["44", "Scroll 44"],
+    ["45", "Scroll 45"],
+    ["46", "Scroll 46"],
+    ["47", "Scroll 47"],
+    ["48", "Scroll 48"],
+    ["49", "Scroll 49"],
+    ["50", "Scroll 50"],
+    ["51", "Scroll 51"],
+    ["52", "Scroll 52"],
+    ["53", "Scroll 53"],
+    ["54", "Scroll 54"],
+]
+
+[[tables]]
+title = "Easy levels"
+path = "/gameStats/levelStats"
+name = ["/levelName"]
+cols = [
+    ["Completed", "/easy/completed"],
+    ["Rank", "/easy/rank"],
+    ["Score", "/easy/levelScore"],
+    ["Scrolls found", "/easy/scrollsFound"],
+    ["Kills", "/easy/hostilesKilled"],
+]
+
+[[tables]]
+title = "Normal levels"
+path = "/gameStats/levelStats"
+name = ["/levelName"]
+cols = [
+    ["Completed", "/normal/completed"],
+    ["Rank", "/normal/rank"],
+    ["Score", "/normal/levelScore"],
+    ["Scrolls found", "/normal/scrollsFound"],
+    ["Kills", "/normal/hostilesKilled"],
+]
+
+[[tables]]
+title = "Hard levels"
+path = "/gameStats/levelStats"
+name = ["/levelName"]
+cols = [
+    ["Completed", "/hard/completed"],
+    ["Rank", "/hard/rank"],
+    ["Score", "/hard/levelScore"],
+    ["Scrolls found", "/hard/scrollsFound"],
+    ["Kills", "/hard/hostilesKilled"],
+]

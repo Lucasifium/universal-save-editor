@@ -1,0 +1,89 @@
+name = "Hell Pie"
+tab = "Unlocks"
+accent = [220, 70, 60]
+kind = "Unreal Engine save (SG_GameState_C)"
+markers = ["/UnlockedHorns", "/UnlockedHubLevels"]
+subtitle = '''SG_GameState_<n>.sav from HellPie\Saved\SaveGames in the game's folder. The horns, levels, challenges and teleporters you have. You can add missing ones, not take any away. Close the game first.'''
+
+[[lists]]
+title = "Horns"
+path = "/UnlockedHorns"
+shape = "ids"
+free = ["EHornsType::DefaultHorns", "EHornsType::SprintHorns", "EHornsType::RamHorns", "EHornsType::LightHorns", "EHornsType::ArmHorns", "EHornsType::GlideHorns"]
+names = [
+    ["EHornsType::DefaultHorns", "Default"],
+    ["EHornsType::SprintHorns", "Sprint"],
+    ["EHornsType::RamHorns", "Ram"],
+    ["EHornsType::LightHorns", "Light"],
+    ["EHornsType::ArmHorns", "Arm"],
+    ["EHornsType::GlideHorns", "Glide"],
+]
+
+[[lists]]
+title = "Levels"
+path = "/UnlockedHubLevels"
+shape = "ids"
+free = ["EHubLevel::Hell", "EHubLevel::Office", "EHubLevel::BeachIsland", "EHubLevel::Restaurant", "EHubLevel::Jungle", "EHubLevel::Monastery"]
+names = [
+    ["EHubLevel::Hell", "Hell"],
+    ["EHubLevel::Office", "Office"],
+    ["EHubLevel::BeachIsland", "Beach island"],
+    ["EHubLevel::Restaurant", "Restaurant"],
+    ["EHubLevel::Jungle", "Jungle"],
+    ["EHubLevel::Monastery", "Monastery"],
+]
+
+[[lists]]
+title = "Challenges"
+path = "/UnlockedChallengeLevel"
+shape = "ids"
+free = ["00_Challenge", "01_Challenge", "02_Challenge", "03_Challenge", "04_Challenge", "05_Challenge", "06_Challenge"]
+names = [
+    ["00_Challenge", "Challenge 1"],
+    ["01_Challenge", "Challenge 2"],
+    ["02_Challenge", "Challenge 3"],
+    ["03_Challenge", "Challenge 4"],
+    ["04_Challenge", "Challenge 5"],
+    ["05_Challenge", "Challenge 6"],
+    ["06_Challenge", "Challenge 7"],
+]
+
+[[lists]]
+title = "Teleporters"
+path = "/UnlockedTeleporter"
+shape = "ids"
+free = ["Office_0", "Office_1", "Office_2", "Office_3", "BeachIsland_0", "BeachIsland_1", "BeachIsland_2", "BeachIsland_3", "BeachIsland_4", "BeachIsland_5", "BeachIsland_6", "BeachIsland_7", "Restaurant_0", "Restaurant_1", "Restaurant_2", "Restaurant_3", "Restaurant_4", "Restaurant_5", "Restaurant_6", "Restaurant_7", "Jungle_0", "Jungle_1", "Jungle_3", "Jungle_4", "Jungle_5", "Jungle_6", "Monastery_0", "Monastery_1", "Monastery_2", "Monastery_3", "Monastery_4", "Monastery_5"]
+names = [
+    ["Office_0", "Office 1"],
+    ["Office_1", "Office 2"],
+    ["Office_2", "Office 3"],
+    ["Office_3", "Office 4"],
+    ["BeachIsland_0", "Beach island 1"],
+    ["BeachIsland_1", "Beach island 2"],
+    ["BeachIsland_2", "Beach island 3"],
+    ["BeachIsland_3", "Beach island 4"],
+    ["BeachIsland_4", "Beach island 5"],
+    ["BeachIsland_5", "Beach island 6"],
+    ["BeachIsland_6", "Beach island 7"],
+    ["BeachIsland_7", "Beach island 8"],
+    ["Restaurant_0", "Restaurant 1"],
+    ["Restaurant_1", "Restaurant 2"],
+    ["Restaurant_2", "Restaurant 3"],
+    ["Restaurant_3", "Restaurant 4"],
+    ["Restaurant_4", "Restaurant 5"],
+    ["Restaurant_5", "Restaurant 6"],
+    ["Restaurant_6", "Restaurant 7"],
+    ["Restaurant_7", "Restaurant 8"],
+    ["Jungle_0", "Jungle 1"],
+    ["Jungle_1", "Jungle 2"],
+    ["Jungle_3", "Jungle 4"],
+    ["Jungle_4", "Jungle 5"],
+    ["Jungle_5", "Jungle 6"],
+    ["Jungle_6", "Jungle 7"],
+    ["Monastery_0", "Monastery 1"],
+    ["Monastery_1", "Monastery 2"],
+    ["Monastery_2", "Monastery 3"],
+    ["Monastery_3", "Monastery 4"],
+    ["Monastery_4", "Monastery 5"],
+    ["Monastery_5", "Monastery 6"],
+]
