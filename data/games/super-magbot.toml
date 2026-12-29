@@ -19,10 +19,10 @@ names = [
     ["ESMWorldIdEnum::SM_World3", "World 3"],
     ["ESMWorldIdEnum::SM_World4", "World 4"],
     ["ESMWorldIdEnum::SM_World5", "World 5"],
-    ["ESMWorldIdEnum::SM_World1Broken", "World 1Broken"],
-    ["ESMWorldIdEnum::SM_World2Broken", "World 2Broken"],
-    ["ESMWorldIdEnum::SM_World3Broken", "World 3Broken"],
-    ["ESMWorldIdEnum::SM_World4Broken", "World 4Broken"],
+    ["ESMWorldIdEnum::SM_World1Broken", "Broken World 1"],
+    ["ESMWorldIdEnum::SM_World2Broken", "Broken World 2"],
+    ["ESMWorldIdEnum::SM_World3Broken", "Broken World 3"],
+    ["ESMWorldIdEnum::SM_World4Broken", "Broken World 4"],
 ]
 
 [[tables]]
