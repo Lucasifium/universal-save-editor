@@ -122,6 +122,28 @@
 - Torchlight: saves with named town portals or shrines open.
 - Trails in the Sky, SC and the 3rd: saves from the Chinese releases open, as do early SC saves.
 - Xenonauts: Community Edition saves open.
+- New game: Abyssus (soul fragments and difficulty points).
+- New game: Astro Looter: Survivor (gold and experience).
+- New game: Grind Survivors (every currency you own).
+- New game: Greedland (money and crystals).
+- New game: R.I.P. - Reincarnation Insurance Program (gold coins, crystals and hero levels).
+- New game: Let Them Come Onslaught (credits for the armory).
+- New game: Slyders (gold and crystals).
+- New game: The House Always Wins (the money of your casino).
+- New game: Storage Hunter Simulator (the credits of each player).
+- New game: Tetris Effect (your player level and its points).
+- New game: Wild West Supermarket Simulator (the money of your store).
+- New game: Wanted: Dead (skill points of the first save slot).
+- New game: Hordes of Hunger (the currency you spend between runs).
+- New game: Twisted Tower (coins, snacks, grenades, health and ammo).
+- New game: Phantom Fury (health, armor, upgrade materials and ammo).
+- New game: Dungeons of Hinterberg (your Hinterbucks).
+- New game: Sonic Triple Trouble 16-Bit (lives and score of each save slot).
+- New game: Albacete Warrior (health, shields, healing items and score).
+- New game: Toy Shire (your T-Coins).
+- New game: Alien Hallway 2 (your money).
+- New game: Demon Slayer: The Hinokami Chronicles 2 (your Kimetsu Points).
+- New game: Garden Story (Switch) (amber and leaflets).
 
 ## 1.1.1
 

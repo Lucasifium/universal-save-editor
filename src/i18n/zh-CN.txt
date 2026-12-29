@@ -72619,6 +72619,174 @@ Ima
 Gold nuggets collected
 = 已收集金块
 
+Game screen: soul fragments and difficulty points
+= 游戏界面：灵魂碎片和难度点数
+
+The Profile1.sav file from the SaveGames folder. Soul fragments and difficulty points. Close the game first.
+= SaveGames 文件夹中的 Profile1.sav 文件。灵魂碎片和难度点数。请先关闭游戏。
+
+Game screen: gold and experience
+= 游戏界面：金币和经验
+
+The 0.sav file from the SaveGames folder. Gold and experience. Close the game first.
+= SaveGames 文件夹中的 0.sav 文件。金币和经验。请先关闭游戏。
+
+Game screen: every currency you own
+= 游戏界面：你拥有的所有货币
+
+The SaveGame.sav file from the SaveGames folder. Every currency you own. Close the game first.
+= SaveGames 文件夹中的 SaveGame.sav 文件。你拥有的所有货币。请先关闭游戏。
+
+Game screen: money and crystals
+= 游戏界面：金钱和水晶
+
+The GL-0.sav file from the SaveGames folder. Money and crystals. Close the game first.
+= SaveGames 文件夹中的 GL-0.sav 文件。金钱和水晶。请先关闭游戏。
+
+Game screen: gold coins, crystals and hero levels
+= 游戏界面：金币、水晶和英雄等级
+
+The BTDataSaveGame.sav file from the SaveGames folder. Gold coins, crystals and hero levels. Close the game first.
+= SaveGames 文件夹中的 BTDataSaveGame.sav 文件。金币、水晶和英雄等级。请先关闭游戏。
+
+Game screen: credits for the armory
+= 游戏界面：军械库点数
+
+The Profile_v0_5_Release.sav file from the SaveGames folder. Credits for the armory. Close the game first.
+= SaveGames 文件夹中的 Profile_v0_5_Release.sav 文件。军械库点数。请先关闭游戏。
+
+Game screen: gold and crystals
+= 游戏界面：金币和水晶
+
+The data.game file from the save folder. Gold and crystals. Close the game first.
+= 存档文件夹中的 data.game 文件。金币和水晶。请先关闭游戏。
+
+Game screen: the money of your casino
+= 游戏界面：赌场的资金
+
+The L_Design_NewMainWorld.sav file from the SaveGames folder. The money of your casino. Close the game first.
+= SaveGames 文件夹中的 L_Design_NewMainWorld.sav 文件。赌场的资金。请先关闭游戏。
+
+Game screen: the credits of each player
+= 游戏界面：每位玩家的点数
+
+The Slot_AutoSave.sav file from the SaveGames folder. The credits of each player. Close the game first.
+= SaveGames 文件夹中的 Slot_AutoSave.sav 文件。每位玩家的点数。请先关闭游戏。
+
+Game screen: your player level and its points
+= 游戏界面：玩家等级及其点数
+
+The GAME.sav file from the SaveGames folder. Your player level and its points. Close the game first.
+= SaveGames 文件夹中的 GAME.sav 文件。玩家等级及其点数。请先关闭游戏。
+
+Game screen: the money of your store
+= 游戏界面：商店的资金
+
+The save_1.dat file from the save folder. The money of your store. Close the game first.
+= 存档文件夹中的 save_1.dat 文件。商店的资金。请先关闭游戏。
+
+Game screen: skill points of the first save slot
+= 游戏界面：第一个存档槽的技能点
+
+The SaveData.sav file from the SaveGames folder. Skill points of the first save slot. Close the game first.
+= SaveGames 文件夹中的 SaveData.sav 文件。第一个存档槽的技能点。请先关闭游戏。
+
+Game screen: the currency you spend between runs
+= 游戏界面：两局之间花费的货币
+
+The SAVE_….sav file from the SaveGames folder. The currency you spend between runs. Close the game first.
+= SaveGames 文件夹中的 SAVE_….sav 文件。两局之间花费的货币。请先关闭游戏。
+
+Game screen: coins, snacks, grenades, health and ammo
+= 游戏界面：硬币、零食、手雷、生命值和弹药
+
+The Slot1.Bundle.save file from the save folder. Coins, snacks, grenades, health and ammo. Close the game first.
+= 存档文件夹中的 Slot1.Bundle.save 文件。硬币、零食、手雷、生命值和弹药。请先关闭游戏。
+
+Game screen: health, armor, upgrade materials and ammo
+= 游戏界面：生命值、护甲、升级材料和弹药
+
+The <name>.sav file from the save folder. Health, armor, upgrade materials and ammo. Close the game first.
+= 存档文件夹中的 <name>.sav 文件。生命值、护甲、升级材料和弹药。请先关闭游戏。
+
+Game screen: your Hinterbucks
+= 游戏界面：你的 Hinterbucks
+
+The Inventory.hb file from the save folder. Your Hinterbucks. Close the game first.
+= 存档文件夹中的 Inventory.hb 文件。你的 Hinterbucks。请先关闭游戏。
+
+Game screen: lives and score of each save slot
+= 游戏界面：每个存档槽的生命数和分数
+
+The save.sav file of the game. Lives and score of each save slot. Close the game first.
+= 游戏的 save.sav 文件。每个存档槽的生命数和分数。请先关闭游戏。
+
+Game screen: health, shields, healing items and score
+= 游戏界面：生命值、护盾、治疗道具和分数
+
+The Save.dat file of the game. Health, shields, healing items and score. Close the game first.
+= 游戏的 Save.dat 文件。生命值、护盾、治疗道具和分数。请先关闭游戏。
+
+Game screen: your T-Coins
+= 游戏界面：你的 T-Coin
+
+The SaveData.txt file of the game. Your T-Coins. Close the game first.
+= 游戏的 SaveData.txt 文件。你的 T-Coin。请先关闭游戏。
+
+The save.ini file of the game. Your money. Close the game first.
+= 游戏的 save.ini 文件。你的金钱。请先关闭游戏。
+
+Game screen: your Kimetsu Points
+= 游戏界面：你的鬼灭点数
+
+The DefaultData file from the SaveGames folder. Your Kimetsu Points. Close the game first.
+= SaveGames 文件夹中的 DefaultData 文件。你的鬼灭点数。请先关闭游戏。
+
+Game screen: amber and leaflets
+= 游戏界面：琥珀和叶片
+
+The switchini.txt file of the game. Amber and leaflets. Close the game first.
+= 游戏的 switchini.txt 文件。琥珀和叶片。请先关闭游戏。
+
+Soul fragments
+= 灵魂碎片
+
+Difficulty points
+= 难度点数
+
+Snacks
+= 零食
+
+Ammo in magazine
+= 弹匣内弹药
+
+Nanite cores
+= 纳米核心
+
+Rare earth
+= 稀土
+
+Accelerant
+= 促燃剂
+
+Unrefined explosive
+= 未精炼炸药
+
+Phoenix drivers
+= 凤凰驱动器
+
+Kimetsu Points
+= 鬼灭点数
+
+Amber
+= 琥珀
+
+Leaflets
+= 叶片
+
+switchini.txt (title id 0100B4D012490000)
+= switchini.txt（游戏 ID 0100B4D012490000）
+
 <Steam id>.sav from %LOCALAPPDATA%\\Hatred\\Saved\\SaveGames. The survival score and perks. Close the game first.
 = %LOCALAPPDATA%\Hatred\Saved\SaveGames 中的 <Steam id>.sav。生存分数和特长。请先关闭游戏。
 

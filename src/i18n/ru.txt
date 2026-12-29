@@ -72622,6 +72622,174 @@ Ima
 Gold nuggets collected
 = Собрано самородков
 
+Game screen: soul fragments and difficulty points
+= Экран игры: осколки душ и очки сложности
+
+The Profile1.sav file from the SaveGames folder. Soul fragments and difficulty points. Close the game first.
+= Файл Profile1.sav из папки SaveGames. Осколки душ и очки сложности. Сначала закройте игру.
+
+Game screen: gold and experience
+= Экран игры: золото и опыт
+
+The 0.sav file from the SaveGames folder. Gold and experience. Close the game first.
+= Файл 0.sav из папки SaveGames. Золото и опыт. Сначала закройте игру.
+
+Game screen: every currency you own
+= Экран игры: все имеющиеся валюты
+
+The SaveGame.sav file from the SaveGames folder. Every currency you own. Close the game first.
+= Файл SaveGame.sav из папки SaveGames. Все имеющиеся валюты. Сначала закройте игру.
+
+Game screen: money and crystals
+= Экран игры: деньги и кристаллы
+
+The GL-0.sav file from the SaveGames folder. Money and crystals. Close the game first.
+= Файл GL-0.sav из папки SaveGames. Деньги и кристаллы. Сначала закройте игру.
+
+Game screen: gold coins, crystals and hero levels
+= Экран игры: золотые монеты, кристаллы и уровни героев
+
+The BTDataSaveGame.sav file from the SaveGames folder. Gold coins, crystals and hero levels. Close the game first.
+= Файл BTDataSaveGame.sav из папки SaveGames. Золотые монеты, кристаллы и уровни героев. Сначала закройте игру.
+
+Game screen: credits for the armory
+= Экран игры: кредиты для арсенала
+
+The Profile_v0_5_Release.sav file from the SaveGames folder. Credits for the armory. Close the game first.
+= Файл Profile_v0_5_Release.sav из папки SaveGames. Кредиты для арсенала. Сначала закройте игру.
+
+Game screen: gold and crystals
+= Экран игры: золото и кристаллы
+
+The data.game file from the save folder. Gold and crystals. Close the game first.
+= Файл data.game из папки сохранений. Золото и кристаллы. Сначала закройте игру.
+
+Game screen: the money of your casino
+= Экран игры: деньги вашего казино
+
+The L_Design_NewMainWorld.sav file from the SaveGames folder. The money of your casino. Close the game first.
+= Файл L_Design_NewMainWorld.sav из папки SaveGames. Деньги вашего казино. Сначала закройте игру.
+
+Game screen: the credits of each player
+= Экран игры: кредиты каждого игрока
+
+The Slot_AutoSave.sav file from the SaveGames folder. The credits of each player. Close the game first.
+= Файл Slot_AutoSave.sav из папки SaveGames. Кредиты каждого игрока. Сначала закройте игру.
+
+Game screen: your player level and its points
+= Экран игры: уровень игрока и его очки
+
+The GAME.sav file from the SaveGames folder. Your player level and its points. Close the game first.
+= Файл GAME.sav из папки SaveGames. Уровень игрока и его очки. Сначала закройте игру.
+
+Game screen: the money of your store
+= Экран игры: деньги магазина
+
+The save_1.dat file from the save folder. The money of your store. Close the game first.
+= Файл save_1.dat из папки сохранений. Деньги магазина. Сначала закройте игру.
+
+Game screen: skill points of the first save slot
+= Экран игры: очки навыков из первого слота
+
+The SaveData.sav file from the SaveGames folder. Skill points of the first save slot. Close the game first.
+= Файл SaveData.sav из папки SaveGames. Очки навыков из первого слота. Сначала закройте игру.
+
+Game screen: the currency you spend between runs
+= Экран игры: валюта, которую тратят между забегами
+
+The SAVE_….sav file from the SaveGames folder. The currency you spend between runs. Close the game first.
+= Файл SAVE_….sav из папки SaveGames. Валюта, которую тратят между забегами. Сначала закройте игру.
+
+Game screen: coins, snacks, grenades, health and ammo
+= Экран игры: монеты, закуски, гранаты, здоровье и патроны
+
+The Slot1.Bundle.save file from the save folder. Coins, snacks, grenades, health and ammo. Close the game first.
+= Файл Slot1.Bundle.save из папки сохранений. Монеты, закуски, гранаты, здоровье и патроны. Сначала закройте игру.
+
+Game screen: health, armor, upgrade materials and ammo
+= Экран игры: здоровье, броня, материалы для улучшений и патроны
+
+The <name>.sav file from the save folder. Health, armor, upgrade materials and ammo. Close the game first.
+= Файл <name>.sav из папки сохранений. Здоровье, броня, материалы для улучшений и патроны. Сначала закройте игру.
+
+Game screen: your Hinterbucks
+= Экран игры: ваши Hinterbucks
+
+The Inventory.hb file from the save folder. Your Hinterbucks. Close the game first.
+= Файл Inventory.hb из папки сохранений. Ваши Hinterbucks. Сначала закройте игру.
+
+Game screen: lives and score of each save slot
+= Экран игры: жизни и счёт в каждом слоте
+
+The save.sav file of the game. Lives and score of each save slot. Close the game first.
+= Файл save.sav из игры. Жизни и счёт в каждом слоте. Сначала закройте игру.
+
+Game screen: health, shields, healing items and score
+= Экран игры: здоровье, щиты, лечебные предметы и счёт
+
+The Save.dat file of the game. Health, shields, healing items and score. Close the game first.
+= Файл Save.dat из игры. Здоровье, щиты, лечебные предметы и счёт. Сначала закройте игру.
+
+Game screen: your T-Coins
+= Экран игры: ваши T-Coin
+
+The SaveData.txt file of the game. Your T-Coins. Close the game first.
+= Файл SaveData.txt из игры. Ваши T-Coin. Сначала закройте игру.
+
+The save.ini file of the game. Your money. Close the game first.
+= Файл save.ini из игры. Ваши деньги. Сначала закройте игру.
+
+Game screen: your Kimetsu Points
+= Экран игры: ваши очки Кимэцу
+
+The DefaultData file from the SaveGames folder. Your Kimetsu Points. Close the game first.
+= Файл DefaultData из папки SaveGames. Ваши очки Кимэцу. Сначала закройте игру.
+
+Game screen: amber and leaflets
+= Экран игры: янтарь и листочки
+
+The switchini.txt file of the game. Amber and leaflets. Close the game first.
+= Файл switchini.txt из игры. Янтарь и листочки. Сначала закройте игру.
+
+Soul fragments
+= Осколки душ
+
+Difficulty points
+= Очки сложности
+
+Snacks
+= Закуски
+
+Ammo in magazine
+= Патроны в магазине
+
+Nanite cores
+= Ядра нанитов
+
+Rare earth
+= Редкоземельные металлы
+
+Accelerant
+= Ускоритель
+
+Unrefined explosive
+= Неочищенная взрывчатка
+
+Phoenix drivers
+= Драйверы «Феникс»
+
+Kimetsu Points
+= Очки Кимэцу
+
+Amber
+= Янтарь
+
+Leaflets
+= Листочки
+
+switchini.txt (title id 0100B4D012490000)
+= switchini.txt (ID игры 0100B4D012490000)
+
 <Steam id>.sav from %LOCALAPPDATA%\\Hatred\\Saved\\SaveGames. The survival score and perks. Close the game first.
 = <Steam id>.sav из %LOCALAPPDATA%\Hatred\Saved\SaveGames. Счёт выживания и перки. Сначала закройте игру.
 
