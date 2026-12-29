@@ -73426,6 +73426,108 @@ Game screen: the results of every level, skills, scrolls and statistics
 Game screen: vehicles, leagues, the jukebox and online points
 = Schermata di gioco: veicoli, leghe, il jukebox e i punti online
 
+Zorkins
+= Zorkin
+
+Wumpa Fruit
+= Frutti Wumpa
+
+N. Verted completed
+= N. Verted completato
+
+Flashback tape
+= Cassetta flashback
+
+N. Sanely Perfect Relic
+= Reliquia N. Sanely Perfect
+
+Time trial relic
+= Reliquia prova a tempo
+
+All crates
+= Tutte le casse
+
+Three deaths or fewer
+= Tre morti o meno
+
+Hidden gem
+= Gemma nascosta
+
+N. Verted gems
+= Gemme N. Verted
+
+Blue helidium
+= Elidio blu
+
+Weapon modules
+= Moduli delle armi
+
+Upgrades (0 to 2)
+= Potenziamenti (da 0 a 2)
+
+Statements
+= Dichiarazioni
+
+Potions and grenades
+= Pozioni e granate
+
+Honest
+= Onestà
+
+Charitable
+= Generosità
+
+Funny
+= Umorismo
+
+Curious
+= Curiosità
+
+PlayerSaveSlot files from %LOCALAPPDATA%\CrashBandicoot4\Saved\SaveGames. Lives and Wumpa Fruit, the skins, and the gems and relics of every level played. Close the game first.
+= File PlayerSaveSlot da %LOCALAPPDATA%\CrashBandicoot4\Saved\SaveGames. Vite e frutti Wumpa, i costumi, le gemme e le reliquie di ogni livello giocato. Chiudi prima il gioco.
+
+The .sav files in %LOCALAPPDATA%\O2\Saved\SaveGames. Zorkins and helidium, plants and finds, the level of weapon modules, and skills. Close the game first.
+= I file .sav in %LOCALAPPDATA%\O2\Saved\SaveGames. Zorkin ed elidio, piante e ritrovamenti, il livello dei moduli delle armi e le abilità. Chiudi prima il gioco.
+
+game.sav from steamapps\common\Troubleshooter\Release\bin\saves. The company's money, statements, crafting materials and combat supplies. Close the game first.
+= game.sav da steamapps\common\Troubleshooter\Release\bin\saves. Il denaro, le dichiarazioni, i materiali da creazione e le scorte da combattimento della compagnia. Chiudi prima il gioco.
+
+SaveGame files from Documents\My Games\Bates\Saved\SaveGames. The traits of the eight friends and how they feel about each other. Close the game first.
+= File SaveGame da Documents\My Games\Bates\Saved\SaveGames. I tratti degli otto amici e quello che provano l'uno per l'altro. Chiudi prima il gioco.
+
+Game screen: lives, Wumpa Fruit, the skins, and the gems, relics, tapes and deaths of every level
+= Schermata di gioco: vite, frutti Wumpa, i costumi, e gemme, reliquie, cassette e morti di ogni livello
+
+Game screen: zorkins, helidium, plants and finds, weapon module upgrades, skills and health
+= Schermata di gioco: zorkin, elidio, piante e ritrovamenti, potenziamenti dei moduli delle armi, abilità e salute
+
+Game screen: money, statements, crafting materials, potions and grenades
+= Schermata di gioco: denaro, dichiarazioni, materiali da creazione, pozioni e granate
+
+Game screen: the traits of the eight friends and how they feel about each other
+= Schermata di gioco: i tratti degli otto amici e quello che provano l'uno per l'altro
+
+40% of the Wumpa Fruit
+= 40% dei frutti Wumpa
+
+60% of the Wumpa Fruit
+= 60% dei frutti Wumpa
+
+80% of the Wumpa Fruit
+= 80% dei frutti Wumpa
+
+Mike
+= Mike
+
+Jessica
+= Jessica
+
+Emily
+= Emily
+
+Josh
+= Josh
+
 Game screen: the gold on each tile of your dungeon
 = Schermata di gioco: l'oro su ogni casella del tuo dungeon
 
@@ -76037,6 +76139,321 @@ Game screen: lifetime totals
 
 stats.dat (title id 010010200D09A000)
 = stats.dat (title id 010010200D09A000)
+
+ach.sav in the game's Local Store folder. The achievements you have, as ticks. Close the game first.
+= ach.sav nella cartella Local Store del gioco. Gli obiettivi che hai, come caselle. Chiudi prima il gioco.
+
+Bios
+= Biografie
+
+bios.sav in the game's Local Store folder. The bios you have, as ticks. Close the game first.
+= bios.sav nella cartella Local Store del gioco. Le biografie che hai, come caselle. Chiudi prima il gioco.
+
+save<number>.pak.gz of the 2023 release. Health, ammo and everything carried. Close the game first.
+= save<number>.pak.gz dell'edizione 2023. Salute, munizioni e tutto ciò che porti. Chiudi prima il gioco.
+
+Save.ini of the first Risk of Rain. The records kept across runs. Close the game first.
+= Save.ini del primo Risk of Rain. I record conservati tra le partite. Chiudi prima il gioco.
+
+Longest run
+= Partita più lunga
+
+slot<n>.data of the older Steam version. Stars, upgrades and the stars on each level. Close the game first.
+= slot<n>.data della vecchia versione Steam. Stelle, potenziamenti e le stelle di ogni livello. Chiudi prima il gioco.
+
+Stars spent
+= Stelle spese
+
+Rain of fire
+= Pioggia di fuoco
+
+Game screen: the party's levels and stats, items and equipment, and the game's variables and switches
+= Schermata di gioco: livelli e statistiche del gruppo, oggetti ed equipaggiamento, variabili e interruttori del gioco
+
+Game screen: health, ammo, weapons and everything carried
+= Schermata di gioco: salute, munizioni, armi e tutto ciò che porti
+
+Game screen: the records kept across runs
+= Schermata di gioco: i record conservati tra le partite
+
+Game screen: the achievements and bios you have, as ticks
+= Schermata di gioco: obiettivi e biografie che hai, come caselle
+
+Gilded falcons
+= Falchi dorati
+
+Max magic
+= Magia max
+
+Lens
+= Lenti
+
+Bullets fired
+= Proiettili sparati
+
+Black Ops
+= Black Ops
+
+Burnout points
+= Punti Burnout
+
+Crash damage
+= Danni da incidenti
+
+Race events
+= Eventi di gara
+
+Crash events
+= Eventi di incidenti
+
+Playing time (seconds)
+= Tempo di gioco (secondi)
+
+World Tour
+= World Tour
+
+Dominator points
+= Punti Dominator
+
+Highest combo
+= Combo più alta
+
+Intelligence bonus
+= Bonus intelligenza
+
+Accuracy bonus
+= Bonus precisione
+
+Evasion bonus
+= Bonus elusione
+
+GC points
+= Punti GC
+
+Ether attack
+= Attacco etere
+
+Ether points
+= Punti etere
+
+A.G.W.S. weapons
+= Armi A.G.W.S.
+
+A.G.W.S. ammo
+= Munizioni A.G.W.S.
+
+A.G.W.S. accessories
+= Accessori A.G.W.S.
+
+E.S. accessories
+= Accessori E.S.
+
+Class points
+= Punti classe
+
+Ethers
+= Eteri
+
+chaos
+= chaos
+
+KOS-MOS
+= KOS-MOS
+
+Shion
+= Shion
+
+Ziggy
+= Ziggy
+
+MOMO
+= MOMO
+
+Jr.
+= Jr.
+
+Break limit
+= Limite di Break
+
+Max ink
+= Inchiostro max
+
+In the shop
+= Nel negozio
+
+Level 1 max
+= Livello 1 max
+
+Level 2 max
+= Livello 2 max
+
+Level 3 max
+= Livello 3 max
+
+Level 4 max
+= Livello 4 max
+
+Fol
+= Fol
+
+I-B
+= I-B
+
+I-A
+= I-A
+
+R
+= R
+
+Mixes
+= Mix
+
+Two-player games
+= Giochi per due
+
+Minigames
+= Minigiochi
+
+Microgames
+= Microgiochi
+
+Prize money won
+= Montepremi vinto
+
+Bonus cars
+= Auto bonus
+
+Score 1
+= Punteggio 1
+
+Score 2
+= Punteggio 2
+
+Score 3
+= Punteggio 3
+
+Game screen: money, every character's level and stats, spells, weapon levels
+= Schermata di gioco: denaro, livello e statistiche di ogni personaggio, incantesimi, livelli delle armi
+
+Game screen: money, life and magic, gear
+= Schermata di gioco: denaro, vita e magia, equipaggiamento
+
+Game screen: money, every character's level and stats
+= Schermata di gioco: denaro, livello e statistiche di ogni personaggio
+
+Game screen: unlocked missions, kills and headshots
+= Schermata di gioco: missioni sbloccate, uccisioni e colpi alla testa
+
+Game screen: points, medals and races with each car
+= Schermata di gioco: punti, medaglie e gare con ogni auto
+
+Game screen: points and medals
+= Schermata di gioco: punti e medaglie
+
+Game screen: money, every character's level and stats, gear, items
+= Schermata di gioco: denaro, livello e statistiche di ogni personaggio, equipaggiamento, oggetti
+
+Game screen: money, every character's level and stats, skills, items
+= Schermata di gioco: denaro, livello e statistiche di ogni personaggio, abilità, oggetti
+
+Game screen: money, health and items
+= Schermata di gioco: denaro, salute e oggetti
+
+Game screen: every officer's stats and weapon experience
+= Schermata di gioco: statistiche di ogni ufficiale e esperienza delle armi
+
+Game screen: money, aircraft and special weapons
+= Schermata di gioco: denaro, aerei e armi speciali
+
+Game screen: money, weapons and items
+= Schermata di gioco: denaro, armi e oggetti
+
+Game screen: characters and arenas
+= Schermata di gioco: personaggi e arene
+
+Game screen: money, every character's level and stats, skills
+= Schermata di gioco: denaro, livello e statistiche di ogni personaggio, abilità
+
+Game screen: unlocked stages, microgames and minigames, high scores
+= Schermata di gioco: livelli sbloccati, microgiochi e minigiochi, punteggi migliori
+
+Game screen: credits, the medal of every license test and the cars in the garage
+= Schermata di gioco: crediti, la medaglia di ogni prova di patente e le auto in garage
+
+Game screen: money, every unit's level and stats, weapon ranks, equipment, the convoy
+= Schermata di gioco: denaro, livello e statistiche di ogni unità, gradi delle armi, equipaggiamento, il convoglio
+
+Game screen: HP, Zenny, subchips and how many of each Battle Chip you have
+= Schermata di gioco: PV, zenny, subchip e la quantità di ogni Battle Chip
+
+Game screen: HP, Zenny, Bug Frags, subchips and how many of each Battle Chip you have
+= Schermata di gioco: PV, zenny, frammenti bug, subchip e la quantità di ogni Battle Chip
+
+Subchips
+= Subchip
+
+Battle Chips
+= Battle Chip
+
+Regular Memory
+= Memoria regolare
+
+Fight money
+= Denaro dei combattimenti
+
+Master Mode
+= Modalità Maestro
+
+Playing time: hours
+= Tempo di gioco: ore
+
+Playing time: minutes
+= Tempo di gioco: minuti
+
+Playing time: seconds
+= Tempo di gioco: secondi
+
+Game screen: money, the level, HP and chakra of the Master Mode team
+= Schermata di gioco: denaro, livello, PV e chakra della squadra in Modalità Maestro
+
+Game screen: points, films, healing items and which files you have found
+= Schermata di gioco: punti, pellicole, oggetti curativi e quali documenti hai trovato
+
+Game screen: fight money
+= Schermata di gioco: denaro dei combattimenti
+
+Game screen: healing items and ammo
+= Schermata di gioco: oggetti curativi e munizioni
+
+Socks to trade in
+= Calzini da scambiare
+
+Socks found
+= Calzini trovati
+
+Game screen: shiny objects, golden spatulas, socks and maximum health
+= Schermata di gioco: oggetti luccicanti, spatole d'oro, calzini e salute massima
+
+Game screen: lives, coins and items
+= Schermata di gioco: vite, monete e oggetti
+
+Game screen: money, every unit's level and stats
+= Schermata di gioco: denaro, livello e statistiche di ogni unità
+
+Koins
+= Koins
+
+Konquest
+= Konquest
+
+Game screen: koins, Konquest missions done, wins and losses
+= Schermata di gioco: Koins, missioni Konquest completate, vittorie e sconfitte
+
+Chakra
+= Chakra
+
+Max chakra
+= Chakra max
 
 Green loot
 = Bottino verde

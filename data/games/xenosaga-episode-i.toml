@@ -1,0 +1,52 @@
+name = "Xenosaga Episode I"
+tab = "Party"
+accent = [80, 110, 180]
+kind = "Xenosaga Episode I save"
+markers = ["/Party/Money"]
+subtitle = '''Close the emulator first.'''
+
+[[sections]]
+title = "Party"
+rows = [
+    ["Money", "/Party/Money"],
+]
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+cols = [["Level", "/Level"], ["HP", "/HP"], ["Max HP", "/Max HP"], ["EP", "/EP"], ["Max EP", "/Max EP"], ["Strength", "/Strength"], ["Vitality", "/Vitality"], ["Ether attack", "/Ether attack"], ["Ether defense", "/Ether defense"], ["Dexterity", "/Dexterity"], ["Evasion", "/Evasion"], ["Agility", "/Agility"], ["Experience", "/Experience"], ["Tech points", "/Tech points"], ["Ether points", "/Ether points"], ["Skill points", "/Skill points"]]
+
+[[tables]]
+title = "Items"
+path = "/Items"
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Weapons"
+path = "/Weapons"
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Ammo"
+path = "/Ammo"
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Accessories"
+path = "/Accessories"
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "A.G.W.S. weapons"
+path = "/A.G.W.S. weapons"
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "A.G.W.S. ammo"
+path = "/A.G.W.S. ammo"
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "A.G.W.S. accessories"
+path = "/A.G.W.S. accessories"
+cols = [["Quantity", ""]]

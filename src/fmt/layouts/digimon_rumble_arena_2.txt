@@ -1,0 +1,18 @@
+@yn|0=No|1=Yes
+Unlocks>Duskmon|14|u32|@yn
+Unlocks>Diaboromon|18|u32|@yn
+Unlocks>Omnimon|1c|u32|@yn
+Unlocks>MaloMyotismon|20|u32|@yn
+Unlocks>BlackAgumon|24|u32|@yn
+Unlocks>BlackGabumon|28|u32|@yn
+Unlocks>BlackGuilmon|2c|u32|@yn
+Unlocks>Neemon|30|u32|@yn
+Unlocks>Ice Palace|34|u32|@yn
+Unlocks>Chaos Wasteland|38|u32|@yn
+Unlocks>Digi Race|3c|u32|@yn
+Unlocks>Collection|40|u32|@yn
+Unlocks>Keep Away|44|u32|@yn
+Unlocks>Poison|48|u32|@yn
+Unlocks>King of the Hill|4c|u32|@yn
+Unlocks>Crazy Chase|50|u32|@yn
+Unlocks>Little vs. Big|54|u32|@yn

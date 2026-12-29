@@ -74,12 +74,13 @@ fn search_name(name: &str) -> String {
         "Secret of Mana" if name.ends_with("(2018)") => "Secret of Mana 2018".into(),
         "System Shock" if name.ends_with("(2023)") => "System Shock 2023".into(),
         "XIII" if name.ends_with("(2020)") => "XIII 2020".into(),
+        "Quake II" if name.ends_with("(2023)") => "Quake II Remastered".into(),
         // The original game, told apart from the Unity remake.
         "The Elder Scrolls II: Daggerfall" if n == name => "The Elder Scrolls II: Daggerfall DOS".into(),
         "Devil May Cry HD Collection" if name.ends_with("2)") => "Devil May Cry 2".into(),
         "Final Fantasy III" => "Final Fantasy III 3D Remake".into(),
         "Final Fantasy" | "Final Fantasy VI" | "Final Fantasy VII" | "Final Fantasy IX" | "Chrono Trigger" | "Legend of Mana" if name.contains("PlayStation") => format!("{n} PlayStation"),
-        "Devil May Cry 3" | "God of War" | "Resident Evil 2" | "Resident Evil 4" | "Tomb Raider II" | "Grand Theft Auto III" | "Grand Theft Auto: Vice City" if name.contains("PlayStation") => format!("{n} PlayStation"),
+        "Devil May Cry 3" | "God of War" | "Resident Evil 2" | "Resident Evil 4" | "Tomb Raider II" | "Silent Hill 2" | "Grand Theft Auto III" | "Grand Theft Auto: Vice City" if name.contains("PlayStation") => format!("{n} PlayStation"),
         "Tales of Symphonia" if name.contains("GameCube") => format!("{n} GameCube"),
         // A second entry for the same game's other save folder, or a game with the name of another, gets a page name of its own.
         _ if [" (account)", " (skills)", " (2006)", " (1996)", " (2007)"].iter().any(|end| name.ends_with(end)) => format!("{n} {}", name.rsplit('(').next().unwrap_or("").trim_end_matches(')')),

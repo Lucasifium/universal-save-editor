@@ -73420,6 +73420,108 @@ Game screen: the results of every level, skills, scrolls and statistics
 Game screen: vehicles, leagues, the jukebox and online points
 = Экран игры: машины, лиги, музыкальный автомат и сетевые очки
 
+Zorkins
+= Зоркины
+
+Wumpa Fruit
+= Фрукты вумпа
+
+N. Verted completed
+= N. Verted пройден
+
+Flashback tape
+= Кассета с воспоминанием
+
+N. Sanely Perfect Relic
+= Реликвия N. Sanely Perfect
+
+Time trial relic
+= Реликвия за время
+
+All crates
+= Все ящики
+
+Three deaths or fewer
+= Не больше трёх смертей
+
+Hidden gem
+= Спрятанный кристалл
+
+N. Verted gems
+= Кристаллы N. Verted
+
+Blue helidium
+= Синий гелидий
+
+Weapon modules
+= Модули оружия
+
+Upgrades (0 to 2)
+= Улучшения (от 0 до 2)
+
+Statements
+= Заявления
+
+Potions and grenades
+= Зелья и гранаты
+
+Honest
+= Честность
+
+Charitable
+= Доброта
+
+Funny
+= Юмор
+
+Curious
+= Любопытство
+
+PlayerSaveSlot files from %LOCALAPPDATA%\CrashBandicoot4\Saved\SaveGames. Lives and Wumpa Fruit, the skins, and the gems and relics of every level played. Close the game first.
+= Файлы PlayerSaveSlot из %LOCALAPPDATA%\CrashBandicoot4\Saved\SaveGames. Жизни и фрукты вумпа, облики, а также кристаллы и реликвии каждого пройденного уровня. Сначала закройте игру.
+
+The .sav files in %LOCALAPPDATA%\O2\Saved\SaveGames. Zorkins and helidium, plants and finds, the level of weapon modules, and skills. Close the game first.
+= Файлы .sav из %LOCALAPPDATA%\O2\Saved\SaveGames. Зоркины и гелидий, растения и находки, уровень модулей оружия и навыки. Сначала закройте игру.
+
+game.sav from steamapps\common\Troubleshooter\Release\bin\saves. The company's money, statements, crafting materials and combat supplies. Close the game first.
+= game.sav из steamapps\common\Troubleshooter\Release\bin\saves. Деньги, заявления, материалы для создания и боевые припасы компании. Сначала закройте игру.
+
+SaveGame files from Documents\My Games\Bates\Saved\SaveGames. The traits of the eight friends and how they feel about each other. Close the game first.
+= Файлы SaveGame из Documents\My Games\Bates\Saved\SaveGames. Черты восьми друзей и их отношение друг к другу. Сначала закройте игру.
+
+Game screen: lives, Wumpa Fruit, the skins, and the gems, relics, tapes and deaths of every level
+= Экран игры: жизни, фрукты вумпа, облики, а также кристаллы, реликвии, кассеты и смерти на каждом уровне
+
+Game screen: zorkins, helidium, plants and finds, weapon module upgrades, skills and health
+= Экран игры: зоркины, гелидий, растения и находки, улучшения модулей оружия, навыки и здоровье
+
+Game screen: money, statements, crafting materials, potions and grenades
+= Экран игры: деньги, заявления, материалы для создания, зелья и гранаты
+
+Game screen: the traits of the eight friends and how they feel about each other
+= Экран игры: черты восьми друзей и их отношение друг к другу
+
+40% of the Wumpa Fruit
+= 40% фруктов вумпа
+
+60% of the Wumpa Fruit
+= 60% фруктов вумпа
+
+80% of the Wumpa Fruit
+= 80% фруктов вумпа
+
+Mike
+= Mike
+
+Jessica
+= Jessica
+
+Emily
+= Emily
+
+Josh
+= Josh
+
 Game screen: the gold on each tile of your dungeon
 = Экран игры: золото на каждой клетке вашего подземелья
 
@@ -76031,6 +76133,321 @@ Game screen: lifetime totals
 
 stats.dat (title id 010010200D09A000)
 = stats.dat (title id 010010200D09A000)
+
+ach.sav in the game's Local Store folder. The achievements you have, as ticks. Close the game first.
+= ach.sav в папке Local Store игры. Полученные достижения в виде галочек. Сначала закройте игру.
+
+Bios
+= Досье
+
+bios.sav in the game's Local Store folder. The bios you have, as ticks. Close the game first.
+= bios.sav в папке Local Store игры. Открытые досье в виде галочек. Сначала закройте игру.
+
+save<number>.pak.gz of the 2023 release. Health, ammo and everything carried. Close the game first.
+= save<number>.pak.gz из издания 2023 года. Здоровье, патроны и всё, что при вас. Сначала закройте игру.
+
+Save.ini of the first Risk of Rain. The records kept across runs. Close the game first.
+= Save.ini первой Risk of Rain. Рекорды, сохраняющиеся между забегами. Сначала закройте игру.
+
+Longest run
+= Самый долгий забег
+
+slot<n>.data of the older Steam version. Stars, upgrades and the stars on each level. Close the game first.
+= slot<n>.data старой версии из Steam. Звёзды, улучшения и звёзды на каждом уровне. Сначала закройте игру.
+
+Stars spent
+= Потраченные звёзды
+
+Rain of fire
+= Огненный дождь
+
+Game screen: the party's levels and stats, items and equipment, and the game's variables and switches
+= Экран игры: уровни и характеристики отряда, предметы и снаряжение, переменные и переключатели игры
+
+Game screen: health, ammo, weapons and everything carried
+= Экран игры: здоровье, патроны, оружие и всё, что при вас
+
+Game screen: the records kept across runs
+= Экран игры: рекорды, сохраняющиеся между забегами
+
+Game screen: the achievements and bios you have, as ticks
+= Экран игры: ваши достижения и досье в виде галочек
+
+Gilded falcons
+= Золочёные соколы
+
+Max magic
+= Макс. магия
+
+Lens
+= Линзы
+
+Bullets fired
+= Выпущено пуль
+
+Black Ops
+= Black Ops
+
+Burnout points
+= Очки Burnout
+
+Crash damage
+= Ущерб от аварий
+
+Race events
+= Гоночные события
+
+Crash events
+= События с авариями
+
+Playing time (seconds)
+= Время в игре (секунды)
+
+World Tour
+= World Tour
+
+Dominator points
+= Очки Dominator
+
+Highest combo
+= Лучшее комбо
+
+Intelligence bonus
+= Бонус интеллекта
+
+Accuracy bonus
+= Бонус точности
+
+Evasion bonus
+= Бонус уклонения
+
+GC points
+= Очки GC
+
+Ether attack
+= Атака эфиром
+
+Ether points
+= Очки эфира
+
+A.G.W.S. weapons
+= Оружие A.G.W.S.
+
+A.G.W.S. ammo
+= Боеприпасы A.G.W.S.
+
+A.G.W.S. accessories
+= Аксессуары A.G.W.S.
+
+E.S. accessories
+= Аксессуары E.S.
+
+Class points
+= Очки класса
+
+Ethers
+= Эфиры
+
+chaos
+= chaos
+
+KOS-MOS
+= KOS-MOS
+
+Shion
+= Shion
+
+Ziggy
+= Ziggy
+
+MOMO
+= MOMO
+
+Jr.
+= Jr.
+
+Break limit
+= Предел Break
+
+Max ink
+= Макс. чернила
+
+In the shop
+= В магазине
+
+Level 1 max
+= Макс. уровень 1
+
+Level 2 max
+= Макс. уровень 2
+
+Level 3 max
+= Макс. уровень 3
+
+Level 4 max
+= Макс. уровень 4
+
+Fol
+= Fol
+
+I-B
+= I-B
+
+I-A
+= I-A
+
+R
+= R
+
+Mixes
+= Миксы
+
+Two-player games
+= Игры на двоих
+
+Minigames
+= Мини-игры
+
+Microgames
+= Микроигры
+
+Prize money won
+= Выигранные призовые
+
+Bonus cars
+= Бонусные машины
+
+Score 1
+= Счёт 1
+
+Score 2
+= Счёт 2
+
+Score 3
+= Счёт 3
+
+Game screen: money, every character's level and stats, spells, weapon levels
+= Экран игры: деньги, уровень и характеристики каждого персонажа, заклинания, уровни оружия
+
+Game screen: money, life and magic, gear
+= Экран игры: деньги, жизнь и магия, снаряжение
+
+Game screen: money, every character's level and stats
+= Экран игры: деньги, уровень и характеристики каждого персонажа
+
+Game screen: unlocked missions, kills and headshots
+= Экран игры: открытые миссии, убийства и выстрелы в голову
+
+Game screen: points, medals and races with each car
+= Экран игры: очки, медали и гонки на каждой машине
+
+Game screen: points and medals
+= Экран игры: очки и медали
+
+Game screen: money, every character's level and stats, gear, items
+= Экран игры: деньги, уровень и характеристики каждого персонажа, снаряжение, предметы
+
+Game screen: money, every character's level and stats, skills, items
+= Экран игры: деньги, уровень и характеристики каждого персонажа, навыки, предметы
+
+Game screen: money, health and items
+= Экран игры: деньги, здоровье и предметы
+
+Game screen: every officer's stats and weapon experience
+= Экран игры: характеристики каждого офицера и опыт оружия
+
+Game screen: money, aircraft and special weapons
+= Экран игры: деньги, самолёты и спецоружие
+
+Game screen: money, weapons and items
+= Экран игры: деньги, оружие и предметы
+
+Game screen: characters and arenas
+= Экран игры: персонажи и арены
+
+Game screen: money, every character's level and stats, skills
+= Экран игры: деньги, уровень и характеристики каждого персонажа, навыки
+
+Game screen: unlocked stages, microgames and minigames, high scores
+= Экран игры: открытые уровни, микроигры и мини-игры, рекорды
+
+Game screen: credits, the medal of every license test and the cars in the garage
+= Экран игры: кредиты, медаль за каждый лицензионный тест и машины в гараже
+
+Game screen: money, every unit's level and stats, weapon ranks, equipment, the convoy
+= Экран игры: деньги, уровень и характеристики каждого юнита, ранги оружия, снаряжение, обоз
+
+Game screen: HP, Zenny, subchips and how many of each Battle Chip you have
+= Экран игры: HP, зенни, сабчипы и количество каждого боевого чипа
+
+Game screen: HP, Zenny, Bug Frags, subchips and how many of each Battle Chip you have
+= Экран игры: HP, зенни, фрагменты багов, сабчипы и количество каждого боевого чипа
+
+Subchips
+= Сабчипы
+
+Battle Chips
+= Боевые чипы
+
+Regular Memory
+= Регулярная память
+
+Fight money
+= Деньги за бои
+
+Master Mode
+= Режим мастера
+
+Playing time: hours
+= Время игры: часы
+
+Playing time: minutes
+= Время игры: минуты
+
+Playing time: seconds
+= Время игры: секунды
+
+Game screen: money, the level, HP and chakra of the Master Mode team
+= Экран игры: деньги, уровень, HP и чакра команды в Режиме мастера
+
+Game screen: points, films, healing items and which files you have found
+= Экран игры: очки, плёнки, лечебные предметы и найденные документы
+
+Game screen: fight money
+= Экран игры: деньги за бои
+
+Game screen: healing items and ammo
+= Экран игры: лечебные предметы и боеприпасы
+
+Socks to trade in
+= Носки для обмена
+
+Socks found
+= Найденные носки
+
+Game screen: shiny objects, golden spatulas, socks and maximum health
+= Экран игры: блестяшки, золотые лопатки, носки и максимальное здоровье
+
+Game screen: lives, coins and items
+= Экран игры: жизни, монеты и предметы
+
+Game screen: money, every unit's level and stats
+= Экран игры: деньги, уровень и характеристики каждого юнита
+
+Koins
+= Koins
+
+Konquest
+= Konquest
+
+Game screen: koins, Konquest missions done, wins and losses
+= Экран игры: Koins, пройденные миссии Konquest, победы и поражения
+
+Chakra
+= Чакра
+
+Max chakra
+= Макс. чакра
 
 Green loot
 = Зелёная добыча
