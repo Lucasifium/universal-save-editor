@@ -1,0 +1,24 @@
+!kind|Front Mission 4 save
+!size|34c0
+!is|0|01000001
+!text|790|Elsa
+!text|8a4|Zead
+!text|9b8|Hermes
+!text|acc|Latona
+!text|be0|Bosch
+!text|cf4|Beck
+!text|17b4|Darril
+!text|18c8|Renges
+!text|19dc|Chaeffer
+!text|1af0|Luis
+!text|1c04|Ines
+!text|1d18|Thammond
+!crc32n|0|34bc|34bc
+Funds>Durandal|100|u32|0..9999999
+Funds>Darril|1124|u32|0..9999999
+%Pilots|790|114|Elsa=0|Zead=1|Hermes=2|Latona=3|Bosch=4|Beck=5
+EP|54|u16|0..9999
+%
+%Pilots|17b4|114|Darril=0|Renges=1|Chaeffer=2|Luis=3|Ines=4|Thammond=5
+EP|54|u16|0..9999
+%

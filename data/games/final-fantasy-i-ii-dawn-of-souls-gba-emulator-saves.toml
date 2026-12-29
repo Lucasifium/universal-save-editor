@@ -1,0 +1,78 @@
+name = "Final Fantasy I & II: Dawn of Souls (GBA, emulator saves)"
+tab = "Characters"
+accent = [120, 60, 160]
+kind = "Final Fantasy I & II save"
+markers = ["/Info/Slots in use"]
+subtitle = "A Game Boy Advance save from an emulator or a cartridge. You can change gil and stats."
+
+[[sections]]
+title = "Final Fantasy: Slot 1"
+rows = [
+    ["Gil", "/Slot 1/Gil"],
+]
+
+[[sections]]
+title = "Final Fantasy: Slot 2"
+rows = [
+    ["Gil", "/Slot 2/Gil"],
+]
+
+[[sections]]
+title = "Final Fantasy: Slot 3"
+rows = [
+    ["Gil", "/Slot 3/Gil"],
+]
+
+[[sections]]
+title = "Final Fantasy II: Slot 1"
+rows = [
+    ["Gil", "/Slot 4/Gil"],
+]
+
+[[sections]]
+title = "Final Fantasy II: Slot 2"
+rows = [
+    ["Gil", "/Slot 5/Gil"],
+]
+
+[[sections]]
+title = "Final Fantasy II: Slot 3"
+rows = [
+    ["Gil", "/Slot 6/Gil"],
+]
+
+[[tables]]
+title = "Final Fantasy: Slot 1: characters"
+path = "/Slot 1/Characters"
+name = []
+cols = [["Level", "/Level"], ["HP", "/HP"], ["Max HP", "/Max HP"], ["MP", "/MP"], ["Max MP", "/Max MP"], ["Strength", "/Strength"], ["Agility", "/Agility"], ["Intellect", "/Intellect"], ["Stamina", "/Stamina"], ["Luck", "/Luck"]]
+
+[[tables]]
+title = "Final Fantasy: Slot 2: characters"
+path = "/Slot 2/Characters"
+name = []
+cols = [["Level", "/Level"], ["HP", "/HP"], ["Max HP", "/Max HP"], ["MP", "/MP"], ["Max MP", "/Max MP"], ["Strength", "/Strength"], ["Agility", "/Agility"], ["Intellect", "/Intellect"], ["Stamina", "/Stamina"], ["Luck", "/Luck"]]
+
+[[tables]]
+title = "Final Fantasy: Slot 3: characters"
+path = "/Slot 3/Characters"
+name = []
+cols = [["Level", "/Level"], ["HP", "/HP"], ["Max HP", "/Max HP"], ["MP", "/MP"], ["Max MP", "/Max MP"], ["Strength", "/Strength"], ["Agility", "/Agility"], ["Intellect", "/Intellect"], ["Stamina", "/Stamina"], ["Luck", "/Luck"]]
+
+[[tables]]
+title = "Final Fantasy II: Slot 1: characters"
+path = "/Slot 4/Characters"
+name = []
+cols = [["HP", "/HP"], ["Max HP", "/Max HP"], ["MP", "/MP"], ["Max MP", "/Max MP"]]
+
+[[tables]]
+title = "Final Fantasy II: Slot 2: characters"
+path = "/Slot 5/Characters"
+name = []
+cols = [["HP", "/HP"], ["Max HP", "/Max HP"], ["MP", "/MP"], ["Max MP", "/Max MP"]]
+
+[[tables]]
+title = "Final Fantasy II: Slot 3: characters"
+path = "/Slot 6/Characters"
+name = []
+cols = [["HP", "/HP"], ["Max HP", "/Max HP"], ["MP", "/MP"], ["Max MP", "/Max MP"]]

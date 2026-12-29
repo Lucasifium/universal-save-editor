@@ -1,0 +1,22 @@
+name = "Harvest Moon: Friends of Mineral Town (GBA, emulator saves)"
+tab = "Farm"
+accent = [120, 160, 60]
+kind = "Harvest Moon: Friends of Mineral Town save"
+markers = ["/Info/Slots in use"]
+subtitle = "A Game Boy Advance save from an emulator or a cartridge. You can change gold, lumber, and rucksack size."
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Gold", "/Slot 1/Gold"],
+    ["Lumber", "/Slot 1/Lumber"],
+    ["Rucksack slots", "/Slot 1/Rucksack slots"],
+]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Gold", "/Slot 2/Gold"],
+    ["Lumber", "/Slot 2/Lumber"],
+    ["Rucksack slots", "/Slot 2/Rucksack slots"],
+]

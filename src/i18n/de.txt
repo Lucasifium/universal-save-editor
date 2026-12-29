@@ -71617,3 +71617,198 @@ save_0.sav, save_1.sav and so on from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, i
 
 This commander file has a checksum from the game that the editor can't work out again, so it opens for viewing only.
 = Diese Kommandantendatei enthält eine Prüfsumme des Spiels, die der Editor nicht neu berechnen kann. Sie lässt sich daher nur ansehen.
+
+Game screen: potch, party SP, level and experience of every character, HP, and skill ranks
+= Spielansicht: Potch, Gruppen-SP, Level und Erfahrung jeder Figur, HP, Fertigkeitsränge
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change potch, party SP, level and experience of every character, HP, and skill ranks.
+= Ein PlayStation-2-Spielstand, auf einer Speicherkarte oder als einzelne Datei exportiert. Änderbar sind: Potch, Gruppen-SP, Level und Erfahrung jeder Figur, HP, Fertigkeitsränge.
+
+MP 1
+= MP 1
+
+MP 2
+= MP 2
+
+MP 3
+= MP 3
+
+MP 4
+= MP 4
+
+Max MP 1
+= Max. MP 1
+
+Max MP 2
+= Max. MP 2
+
+Max MP 3
+= Max. MP 3
+
+Max MP 4
+= Max. MP 4
+
+Party SP
+= Gruppen-SP
+
+Skill ranks
+= Fertigkeitsränge
+
+Game screen: potch, skill points, experience of every character, stats, rune levels, and items in the bag
+= Spielansicht: Potch, Fertigkeitspunkte, Erfahrung jeder Figur, Werte, Runenstufen, Gegenstände in der Tasche
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change potch, skill points, experience of every character, stats, rune levels, and items in the bag.
+= Ein PlayStation-2-Spielstand, auf einer Speicherkarte oder als einzelne Datei exportiert. Änderbar sind: Potch, Fertigkeitspunkte, Erfahrung jeder Figur, Werte, Runenstufen, Gegenstände in der Tasche.
+
+Game screen: Gald, level and experience of every character, HP and TP, and items
+= Spielansicht: Gald, Level und Erfahrung jeder Figur, HP und TP, Gegenstände
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change Gald, level and experience of every character, HP and TP, and items.
+= Ein PlayStation-2-Spielstand, auf einer Speicherkarte oder als einzelne Datei exportiert. Änderbar sind: Gald, Level und Erfahrung jeder Figur, HP und TP, Gegenstände.
+
+Game screen: gold, items, ammunition, and gifts
+= Spielansicht: Gold, Gegenstände, Munition, Geschenke
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change gold, items, ammunition, and gifts.
+= Ein PlayStation-2-Spielstand, auf einer Speicherkarte oder als einzelne Datei exportiert. Änderbar sind: Gold, Gegenstände, Munition, Geschenke.
+
+Game screen: funds and experience points of every pilot
+= Spielansicht: Geldmittel, Erfahrungspunkte jedes Piloten
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change funds and experience points of every pilot.
+= Ein PlayStation-2-Spielstand, auf einer Speicherkarte oder als einzelne Datei exportiert. Änderbar sind: Geldmittel, Erfahrungspunkte jedes Piloten.
+
+Darril's funds
+= Darrils Geldmittel
+
+Durandal's funds
+= Durandals Geldmittel
+
+Game screen: chapters, movies, and minigames
+= Spielansicht: Kapitel, Filme, Minispiele
+
+A PlayStation 2 save, on a memory card or exported as a single file, or a GameCube save (.gci). You can change chapters, movies, and minigames.
+= Ein PlayStation-2-Spielstand, auf einer Speicherkarte oder als einzelne Datei exportiert, oder ein GameCube-Spielstand (.gci). Änderbar sind: Kapitel, Filme, Minispiele.
+
+Minigames
+= Minispiele
+
+Game screen: duel locations and wins and losses
+= Spielansicht: Duellorte, Siege und Niederlagen
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change duel locations and wins and losses.
+= Ein PlayStation-2-Spielstand, auf einer Speicherkarte oder als einzelne Datei exportiert. Änderbar sind: Duellorte, Siege und Niederlagen.
+
+Locations
+= Orte
+
+Game screen: money, unlocked fighters, and stages
+= Spielansicht: Geld, freigeschaltete Kämpfer, Arenen
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change money, unlocked fighters, and stages.
+= Ein PlayStation-2-Spielstand, auf einer Speicherkarte oder als einzelne Datei exportiert. Änderbar sind: Geld, freigeschaltete Kämpfer, Arenen.
+
+Game screen: Zenny, HP, and buster upgrades
+= Spielansicht: Zenny, HP, Buster-Verbesserungen
+
+A Game Boy Advance save from an emulator or a cartridge. You can change Zenny, HP, and buster upgrades.
+= Ein Game-Boy-Advance-Spielstand aus einem Emulator oder von einem Modul. Änderbar sind: Zenny, HP, Buster-Verbesserungen.
+
+Buster attack
+= Buster-Angriff
+
+Buster charge
+= Buster-Aufladung
+
+Buster speed
+= Buster-Tempo
+
+Game screen: movies
+= Spielansicht: Filme
+
+A GameCube save (.gci). You can change movies.
+= Ein GameCube-Spielstand (.gci). Änderbar sind: Filme.
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change movies.
+= Ein PlayStation-2-Spielstand, auf einer Speicherkarte oder als einzelne Datei exportiert. Änderbar sind: Filme.
+
+Game screen: gilda and level and stats of the equipped weapons
+= Spielansicht: Gilda, Stufe und Werte der ausgerüsteten Waffen
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change gilda and level and stats of the equipped weapons.
+= Ein PlayStation-2-Spielstand, auf einer Speicherkarte oder als einzelne Datei exportiert. Änderbar sind: Gilda, Stufe und Werte der ausgerüsteten Waffen.
+
+Chill
+= Kälte
+
+Cyclone
+= Zyklon
+
+Durable
+= Haltbarkeit
+
+Exorcism
+= Exorzismus
+
+Smash
+= Zertrümmern
+
+Synthesis points
+= Synthesepunkte
+
+Game screen: lives and E-Crystals
+= Spielansicht: Leben, E-Kristalle
+
+A Game Boy Advance save from an emulator or a cartridge. You can change lives and E-Crystals.
+= Ein Game-Boy-Advance-Spielstand aus einem Emulator oder von einem Modul. Änderbar sind: Leben, E-Kristalle.
+
+E-Crystals
+= E-Kristalle
+
+A Nintendo DS save from an emulator or a cartridge. You can change lives and E-Crystals.
+= Ein Nintendo-DS-Spielstand aus einem Emulator oder von einem Modul. Änderbar sind: Leben, E-Kristalle.
+
+Game screen: gold, casino tokens, stats, and items in the bag
+= Spielansicht: Gold, Casino-Chips, Werte, Gegenstände in der Tasche
+
+A Nintendo DS save from an emulator or a cartridge. You can change gold, casino tokens, stats, and items in the bag.
+= Ein Nintendo-DS-Spielstand aus einem Emulator oder von einem Modul. Änderbar sind: Gold, Casino-Chips, Werte, Gegenstände in der Tasche.
+
+Game screen: gil and stats
+= Spielansicht: Gil, Werte
+
+A Game Boy Advance save from an emulator or a cartridge. You can change gil and stats.
+= Ein Game-Boy-Advance-Spielstand aus einem Emulator oder von einem Modul. Änderbar sind: Gil, Werte.
+
+Game screen: gil and HP and MP
+= Spielansicht: Gil, HP und MP
+
+A Game Boy Advance save from an emulator or a cartridge. You can change gil and HP and MP.
+= Ein Game-Boy-Advance-Spielstand aus einem Emulator oder von einem Modul. Änderbar sind: Gil, HP und MP.
+
+Game screen: rupees, hearts, and bombs and arrows
+= Spielansicht: Rubine, Herzen, Bomben und Pfeile
+
+A Nintendo DS save from an emulator or a cartridge. You can change rupees, hearts, and bombs and arrows.
+= Ein Nintendo-DS-Spielstand aus einem Emulator oder von einem Modul. Änderbar sind: Rubine, Herzen, Bomben und Pfeile.
+
+Bombchu bag
+= Krabbelminentasche
+
+Game screen: gold, lumber, and rucksack size
+= Spielansicht: Gold, Holz, Größe des Rucksacks
+
+A Game Boy Advance save from an emulator or a cartridge. You can change gold, lumber, and rucksack size.
+= Ein Game-Boy-Advance-Spielstand aus einem Emulator oder von einem Modul. Änderbar sind: Gold, Holz, Größe des Rucksacks.
+
+Rucksack slots
+= Rucksackplätze
+
+Game screen: Zenny and Force Metal energy
+= Spielansicht: Zenny, Force-Metal-Energie
+
+A PlayStation 2 save, on a memory card or exported as a single file, or a GameCube save (.gci). You can change Zenny and Force Metal energy.
+= Ein PlayStation-2-Spielstand, auf einer Speicherkarte oder als einzelne Datei exportiert, oder ein GameCube-Spielstand (.gci). Änderbar sind: Zenny, Force-Metal-Energie.
+
+Force Metal energy
+= Force-Metal-Energie

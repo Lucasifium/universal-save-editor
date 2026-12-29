@@ -1,0 +1,12 @@
+name = "Gitaroo Man (PlayStation 2)"
+tab = "Movies"
+accent = [230, 140, 40]
+kind = "Gitaroo Man save"
+markers = ["/Movies/Movie 12"]
+subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change movies."
+
+[[tables]]
+title = "Movies"
+path = "/Movies"
+name = []
+cols = [["Unlocked", ""]]

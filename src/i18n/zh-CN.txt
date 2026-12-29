@@ -71610,3 +71610,198 @@ save_0.sav, save_1.sav and so on from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, i
 
 This commander file has a checksum from the game that the editor can't work out again, so it opens for viewing only.
 = 此指挥官文件带有游戏的校验和，编辑器无法重新计算，因此只能查看。
+
+Game screen: potch, party SP, level and experience of every character, HP, and skill ranks
+= 游戏界面：波奇、队伍技能点、每名角色的等级和经验、生命、技能等级
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change potch, party SP, level and experience of every character, HP, and skill ranks.
+= PlayStation 2 存档，可以在记忆卡中，也可以是单独导出的文件。可以修改：波奇、队伍技能点、每名角色的等级和经验、生命、技能等级。
+
+MP 1
+= MP 1
+
+MP 2
+= MP 2
+
+MP 3
+= MP 3
+
+MP 4
+= MP 4
+
+Max MP 1
+= 最大MP 1
+
+Max MP 2
+= 最大MP 2
+
+Max MP 3
+= 最大MP 3
+
+Max MP 4
+= 最大MP 4
+
+Party SP
+= 队伍技能点
+
+Skill ranks
+= 技能等级
+
+Game screen: potch, skill points, experience of every character, stats, rune levels, and items in the bag
+= 游戏界面：波奇、技能点、每名角色的经验、属性、纹章等级、背包里的物品
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change potch, skill points, experience of every character, stats, rune levels, and items in the bag.
+= PlayStation 2 存档，可以在记忆卡中，也可以是单独导出的文件。可以修改：波奇、技能点、每名角色的经验、属性、纹章等级、背包里的物品。
+
+Game screen: Gald, level and experience of every character, HP and TP, and items
+= 游戏界面：加尔德、每名角色的等级和经验、生命和TP、物品
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change Gald, level and experience of every character, HP and TP, and items.
+= PlayStation 2 存档，可以在记忆卡中，也可以是单独导出的文件。可以修改：加尔德、每名角色的等级和经验、生命和TP、物品。
+
+Game screen: gold, items, ammunition, and gifts
+= 游戏界面：金币、物品、弹药、礼物
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change gold, items, ammunition, and gifts.
+= PlayStation 2 存档，可以在记忆卡中，也可以是单独导出的文件。可以修改：金币、物品、弹药、礼物。
+
+Game screen: funds and experience points of every pilot
+= 游戏界面：资金、每位驾驶员的经验值
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change funds and experience points of every pilot.
+= PlayStation 2 存档，可以在记忆卡中，也可以是单独导出的文件。可以修改：资金、每位驾驶员的经验值。
+
+Darril's funds
+= 达里尔的资金
+
+Durandal's funds
+= 迪朗达尔的资金
+
+Game screen: chapters, movies, and minigames
+= 游戏界面：章节、影片、小游戏
+
+A PlayStation 2 save, on a memory card or exported as a single file, or a GameCube save (.gci). You can change chapters, movies, and minigames.
+= PlayStation 2 存档，可以在记忆卡中，也可以是单独导出的文件；或 GameCube 存档（.gci）。可以修改：章节、影片、小游戏。
+
+Minigames
+= 小游戏
+
+Game screen: duel locations and wins and losses
+= 游戏界面：决斗地点、胜负场数
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change duel locations and wins and losses.
+= PlayStation 2 存档，可以在记忆卡中，也可以是单独导出的文件。可以修改：决斗地点、胜负场数。
+
+Locations
+= 地点
+
+Game screen: money, unlocked fighters, and stages
+= 游戏界面：金钱、已解锁的选手、场地
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change money, unlocked fighters, and stages.
+= PlayStation 2 存档，可以在记忆卡中，也可以是单独导出的文件。可以修改：金钱、已解锁的选手、场地。
+
+Game screen: Zenny, HP, and buster upgrades
+= 游戏界面：Zenny、生命、爆能炮升级
+
+A Game Boy Advance save from an emulator or a cartridge. You can change Zenny, HP, and buster upgrades.
+= Game Boy Advance 存档，来自模拟器或卡带。可以修改：Zenny、生命、爆能炮升级。
+
+Buster attack
+= 爆能炮攻击
+
+Buster charge
+= 爆能炮蓄力
+
+Buster speed
+= 爆能炮连射
+
+Game screen: movies
+= 游戏界面：影片
+
+A GameCube save (.gci). You can change movies.
+= GameCube 存档（.gci）。可以修改：影片。
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change movies.
+= PlayStation 2 存档，可以在记忆卡中，也可以是单独导出的文件。可以修改：影片。
+
+Game screen: gilda and level and stats of the equipped weapons
+= 游戏界面：吉尔达、已装备武器的等级和属性
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change gilda and level and stats of the equipped weapons.
+= PlayStation 2 存档，可以在记忆卡中，也可以是单独导出的文件。可以修改：吉尔达、已装备武器的等级和属性。
+
+Chill
+= 寒气
+
+Cyclone
+= 旋风
+
+Durable
+= 耐久
+
+Exorcism
+= 驱魔
+
+Smash
+= 粉碎
+
+Synthesis points
+= 合成点数
+
+Game screen: lives and E-Crystals
+= 游戏界面：生命数、E水晶
+
+A Game Boy Advance save from an emulator or a cartridge. You can change lives and E-Crystals.
+= Game Boy Advance 存档，来自模拟器或卡带。可以修改：生命数、E水晶。
+
+E-Crystals
+= E水晶
+
+A Nintendo DS save from an emulator or a cartridge. You can change lives and E-Crystals.
+= Nintendo DS 存档，来自模拟器或卡带。可以修改：生命数、E水晶。
+
+Game screen: gold, casino tokens, stats, and items in the bag
+= 游戏界面：金币、赌场代币、属性、背包里的物品
+
+A Nintendo DS save from an emulator or a cartridge. You can change gold, casino tokens, stats, and items in the bag.
+= Nintendo DS 存档，来自模拟器或卡带。可以修改：金币、赌场代币、属性、背包里的物品。
+
+Game screen: gil and stats
+= 游戏界面：金币、属性
+
+A Game Boy Advance save from an emulator or a cartridge. You can change gil and stats.
+= Game Boy Advance 存档，来自模拟器或卡带。可以修改：金币、属性。
+
+Game screen: gil and HP and MP
+= 游戏界面：金币、生命和MP
+
+A Game Boy Advance save from an emulator or a cartridge. You can change gil and HP and MP.
+= Game Boy Advance 存档，来自模拟器或卡带。可以修改：金币、生命和MP。
+
+Game screen: rupees, hearts, and bombs and arrows
+= 游戏界面：卢比、心心、炸弹和箭
+
+A Nintendo DS save from an emulator or a cartridge. You can change rupees, hearts, and bombs and arrows.
+= Nintendo DS 存档，来自模拟器或卡带。可以修改：卢比、心心、炸弹和箭。
+
+Bombchu bag
+= 炸弹鼠袋
+
+Game screen: gold, lumber, and rucksack size
+= 游戏界面：金币、木材、背包大小
+
+A Game Boy Advance save from an emulator or a cartridge. You can change gold, lumber, and rucksack size.
+= Game Boy Advance 存档，来自模拟器或卡带。可以修改：金币、木材、背包大小。
+
+Rucksack slots
+= 背包格数
+
+Game screen: Zenny and Force Metal energy
+= 游戏界面：Zenny、原力金属能量
+
+A PlayStation 2 save, on a memory card or exported as a single file, or a GameCube save (.gci). You can change Zenny and Force Metal energy.
+= PlayStation 2 存档，可以在记忆卡中，也可以是单独导出的文件；或 GameCube 存档（.gci）。可以修改：Zenny、原力金属能量。
+
+Force Metal energy
+= 原力金属能量

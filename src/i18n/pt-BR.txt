@@ -71616,3 +71616,198 @@ save_0.sav, save_1.sav and so on from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, i
 
 This commander file has a checksum from the game that the editor can't work out again, so it opens for viewing only.
 = Este arquivo de comandante tem um checksum do jogo que o editor não consegue recalcular, então só pode ser visualizado.
+
+Game screen: potch, party SP, level and experience of every character, HP, and skill ranks
+= Tela do jogo: potch, PH do grupo, nível e experiência de cada personagem, HP, graus de habilidade
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change potch, party SP, level and experience of every character, HP, and skill ranks.
+= Um save de PlayStation 2, em um cartão de memória ou exportado como um único arquivo. Dá para alterar: potch, PH do grupo, nível e experiência de cada personagem, HP, graus de habilidade.
+
+MP 1
+= MP 1
+
+MP 2
+= MP 2
+
+MP 3
+= MP 3
+
+MP 4
+= MP 4
+
+Max MP 1
+= MP máx. 1
+
+Max MP 2
+= MP máx. 2
+
+Max MP 3
+= MP máx. 3
+
+Max MP 4
+= MP máx. 4
+
+Party SP
+= PH do grupo
+
+Skill ranks
+= Graus de habilidade
+
+Game screen: potch, skill points, experience of every character, stats, rune levels, and items in the bag
+= Tela do jogo: potch, pontos de habilidade, experiência de cada personagem, atributos, níveis de runa, itens da bolsa
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change potch, skill points, experience of every character, stats, rune levels, and items in the bag.
+= Um save de PlayStation 2, em um cartão de memória ou exportado como um único arquivo. Dá para alterar: potch, pontos de habilidade, experiência de cada personagem, atributos, níveis de runa, itens da bolsa.
+
+Game screen: Gald, level and experience of every character, HP and TP, and items
+= Tela do jogo: Gald, nível e experiência de cada personagem, HP e TP, itens
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change Gald, level and experience of every character, HP and TP, and items.
+= Um save de PlayStation 2, em um cartão de memória ou exportado como um único arquivo. Dá para alterar: Gald, nível e experiência de cada personagem, HP e TP, itens.
+
+Game screen: gold, items, ammunition, and gifts
+= Tela do jogo: ouro, itens, munição, presentes
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change gold, items, ammunition, and gifts.
+= Um save de PlayStation 2, em um cartão de memória ou exportado como um único arquivo. Dá para alterar: ouro, itens, munição, presentes.
+
+Game screen: funds and experience points of every pilot
+= Tela do jogo: fundos, pontos de experiência de cada piloto
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change funds and experience points of every pilot.
+= Um save de PlayStation 2, em um cartão de memória ou exportado como um único arquivo. Dá para alterar: fundos, pontos de experiência de cada piloto.
+
+Darril's funds
+= Fundos de Darril
+
+Durandal's funds
+= Fundos da Durandal
+
+Game screen: chapters, movies, and minigames
+= Tela do jogo: capítulos, vídeos, minijogos
+
+A PlayStation 2 save, on a memory card or exported as a single file, or a GameCube save (.gci). You can change chapters, movies, and minigames.
+= Um save de PlayStation 2, em um cartão de memória ou exportado como um único arquivo, ou um save de GameCube (.gci). Dá para alterar: capítulos, vídeos, minijogos.
+
+Minigames
+= Minijogos
+
+Game screen: duel locations and wins and losses
+= Tela do jogo: locais de duelo, vitórias e derrotas
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change duel locations and wins and losses.
+= Um save de PlayStation 2, em um cartão de memória ou exportado como um único arquivo. Dá para alterar: locais de duelo, vitórias e derrotas.
+
+Locations
+= Locais
+
+Game screen: money, unlocked fighters, and stages
+= Tela do jogo: dinheiro, lutadores desbloqueados, arenas
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change money, unlocked fighters, and stages.
+= Um save de PlayStation 2, em um cartão de memória ou exportado como um único arquivo. Dá para alterar: dinheiro, lutadores desbloqueados, arenas.
+
+Game screen: Zenny, HP, and buster upgrades
+= Tela do jogo: Zenny, HP, melhorias do buster
+
+A Game Boy Advance save from an emulator or a cartridge. You can change Zenny, HP, and buster upgrades.
+= Um save de Game Boy Advance de um emulador ou cartucho. Dá para alterar: Zenny, HP, melhorias do buster.
+
+Buster attack
+= Ataque do buster
+
+Buster charge
+= Carga do buster
+
+Buster speed
+= Velocidade do buster
+
+Game screen: movies
+= Tela do jogo: vídeos
+
+A GameCube save (.gci). You can change movies.
+= Um save de GameCube (.gci). Dá para alterar: vídeos.
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change movies.
+= Um save de PlayStation 2, em um cartão de memória ou exportado como um único arquivo. Dá para alterar: vídeos.
+
+Game screen: gilda and level and stats of the equipped weapons
+= Tela do jogo: gilda, nível e atributos das armas equipadas
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change gilda and level and stats of the equipped weapons.
+= Um save de PlayStation 2, em um cartão de memória ou exportado como um único arquivo. Dá para alterar: gilda, nível e atributos das armas equipadas.
+
+Chill
+= Frio
+
+Cyclone
+= Ciclone
+
+Durable
+= Durabilidade
+
+Exorcism
+= Exorcismo
+
+Smash
+= Esmagar
+
+Synthesis points
+= Pontos de síntese
+
+Game screen: lives and E-Crystals
+= Tela do jogo: vidas, E-Crystals
+
+A Game Boy Advance save from an emulator or a cartridge. You can change lives and E-Crystals.
+= Um save de Game Boy Advance de um emulador ou cartucho. Dá para alterar: vidas, E-Crystals.
+
+E-Crystals
+= E-Crystals
+
+A Nintendo DS save from an emulator or a cartridge. You can change lives and E-Crystals.
+= Um save de Nintendo DS de um emulador ou cartucho. Dá para alterar: vidas, E-Crystals.
+
+Game screen: gold, casino tokens, stats, and items in the bag
+= Tela do jogo: ouro, fichas de cassino, atributos, itens da bolsa
+
+A Nintendo DS save from an emulator or a cartridge. You can change gold, casino tokens, stats, and items in the bag.
+= Um save de Nintendo DS de um emulador ou cartucho. Dá para alterar: ouro, fichas de cassino, atributos, itens da bolsa.
+
+Game screen: gil and stats
+= Tela do jogo: Gil, atributos
+
+A Game Boy Advance save from an emulator or a cartridge. You can change gil and stats.
+= Um save de Game Boy Advance de um emulador ou cartucho. Dá para alterar: Gil, atributos.
+
+Game screen: gil and HP and MP
+= Tela do jogo: Gil, HP e MP
+
+A Game Boy Advance save from an emulator or a cartridge. You can change gil and HP and MP.
+= Um save de Game Boy Advance de um emulador ou cartucho. Dá para alterar: Gil, HP e MP.
+
+Game screen: rupees, hearts, and bombs and arrows
+= Tela do jogo: rupees, corações, bombas e flechas
+
+A Nintendo DS save from an emulator or a cartridge. You can change rupees, hearts, and bombs and arrows.
+= Um save de Nintendo DS de um emulador ou cartucho. Dá para alterar: rupees, corações, bombas e flechas.
+
+Bombchu bag
+= Bolsa de bombchus
+
+Game screen: gold, lumber, and rucksack size
+= Tela do jogo: ouro, madeira, tamanho da mochila
+
+A Game Boy Advance save from an emulator or a cartridge. You can change gold, lumber, and rucksack size.
+= Um save de Game Boy Advance de um emulador ou cartucho. Dá para alterar: ouro, madeira, tamanho da mochila.
+
+Rucksack slots
+= Espaços da mochila
+
+Game screen: Zenny and Force Metal energy
+= Tela do jogo: Zenny, energia Force Metal
+
+A PlayStation 2 save, on a memory card or exported as a single file, or a GameCube save (.gci). You can change Zenny and Force Metal energy.
+= Um save de PlayStation 2, em um cartão de memória ou exportado como um único arquivo, ou um save de GameCube (.gci). Dá para alterar: Zenny, energia Force Metal.
+
+Force Metal energy
+= Energia Force Metal

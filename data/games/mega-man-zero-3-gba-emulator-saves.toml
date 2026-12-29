@@ -1,0 +1,41 @@
+name = "Mega Man Zero 3 (GBA, emulator saves)"
+tab = "Stats"
+accent = [200, 40, 50]
+kind = "Mega Man Zero 3 save"
+markers = ["/Info/Slots in use"]
+subtitle = "A Game Boy Advance save from an emulator or a cartridge. You can change lives and E-Crystals."
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Lives", "/Slot 1/Lives"],
+    ["E-Crystals", "/Slot 1/E-Crystals"],
+]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Lives", "/Slot 2/Lives"],
+    ["E-Crystals", "/Slot 2/E-Crystals"],
+]
+
+[[sections]]
+title = "Slot 3"
+rows = [
+    ["Lives", "/Slot 3/Lives"],
+    ["E-Crystals", "/Slot 3/E-Crystals"],
+]
+
+[[sections]]
+title = "Slot 4"
+rows = [
+    ["Lives", "/Slot 4/Lives"],
+    ["E-Crystals", "/Slot 4/E-Crystals"],
+]
+
+[[sections]]
+title = "Slot 5"
+rows = [
+    ["Lives", "/Slot 5/Lives"],
+    ["E-Crystals", "/Slot 5/E-Crystals"],
+]

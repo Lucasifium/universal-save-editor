@@ -1,0 +1,32 @@
+name = "The Legend of Zelda: Phantom Hourglass (DS, emulator saves)"
+tab = "Items"
+accent = [60, 150, 170]
+kind = "Phantom Hourglass save"
+markers = ["/Info/Slots in use"]
+subtitle = "A Nintendo DS save from an emulator or a cartridge. You can change rupees, hearts, and bombs and arrows."
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Rupees", "/Slot 1/Rupees"],
+    ["Heart containers", "/Slot 1/Heart containers"],
+    ["Bombs", "/Slot 1/Bombs"],
+    ["Bombchus", "/Slot 1/Bombchus"],
+    ["Arrows", "/Slot 1/Arrows"],
+    ["Bomb bag", "/Slot 1/Bomb bag"],
+    ["Bombchu bag", "/Slot 1/Bombchu bag"],
+    ["Quiver", "/Slot 1/Quiver"],
+]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Rupees", "/Slot 2/Rupees"],
+    ["Heart containers", "/Slot 2/Heart containers"],
+    ["Bombs", "/Slot 2/Bombs"],
+    ["Bombchus", "/Slot 2/Bombchus"],
+    ["Arrows", "/Slot 2/Arrows"],
+    ["Bomb bag", "/Slot 2/Bomb bag"],
+    ["Bombchu bag", "/Slot 2/Bombchu bag"],
+    ["Quiver", "/Slot 2/Quiver"],
+]

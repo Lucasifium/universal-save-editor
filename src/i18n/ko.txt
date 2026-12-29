@@ -71583,3 +71583,198 @@ save_0.sav, save_1.sav and so on from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, i
 
 This commander file has a checksum from the game that the editor can't work out again, so it opens for viewing only.
 = 이 지휘관 파일에는 편집기가 다시 계산할 수 없는 게임의 체크섬이 들어 있어 보기만 할 수 있습니다.
+
+Game screen: potch, party SP, level and experience of every character, HP, and skill ranks
+= 게임 화면: 포치, 파티 SP, 모든 캐릭터의 레벨과 경험치, HP, 스킬 랭크
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change potch, party SP, level and experience of every character, HP, and skill ranks.
+= PlayStation 2 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: 포치, 파티 SP, 모든 캐릭터의 레벨과 경험치, HP, 스킬 랭크.
+
+MP 1
+= MP 1
+
+MP 2
+= MP 2
+
+MP 3
+= MP 3
+
+MP 4
+= MP 4
+
+Max MP 1
+= 최대 MP 1
+
+Max MP 2
+= 최대 MP 2
+
+Max MP 3
+= 최대 MP 3
+
+Max MP 4
+= 최대 MP 4
+
+Party SP
+= 파티 SP
+
+Skill ranks
+= 스킬 랭크
+
+Game screen: potch, skill points, experience of every character, stats, rune levels, and items in the bag
+= 게임 화면: 포치, 스킬 포인트, 모든 캐릭터의 경험치, 능력치, 문장 레벨, 가방의 아이템
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change potch, skill points, experience of every character, stats, rune levels, and items in the bag.
+= PlayStation 2 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: 포치, 스킬 포인트, 모든 캐릭터의 경험치, 능력치, 문장 레벨, 가방의 아이템.
+
+Game screen: Gald, level and experience of every character, HP and TP, and items
+= 게임 화면: 갈드, 모든 캐릭터의 레벨과 경험치, HP와 TP, 아이템
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change Gald, level and experience of every character, HP and TP, and items.
+= PlayStation 2 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: 갈드, 모든 캐릭터의 레벨과 경험치, HP와 TP, 아이템.
+
+Game screen: gold, items, ammunition, and gifts
+= 게임 화면: 골드, 아이템, 탄약, 선물
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change gold, items, ammunition, and gifts.
+= PlayStation 2 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: 골드, 아이템, 탄약, 선물.
+
+Game screen: funds and experience points of every pilot
+= 게임 화면: 자금, 모든 파일럿의 경험치
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change funds and experience points of every pilot.
+= PlayStation 2 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: 자금, 모든 파일럿의 경험치.
+
+Darril's funds
+= 대릴의 자금
+
+Durandal's funds
+= 뒤랑달의 자금
+
+Game screen: chapters, movies, and minigames
+= 게임 화면: 챕터, 동영상, 미니게임
+
+A PlayStation 2 save, on a memory card or exported as a single file, or a GameCube save (.gci). You can change chapters, movies, and minigames.
+= PlayStation 2 세이브(메모리 카드 또는 따로 내보낸 파일)나 게임큐브 세이브(.gci). 바꿀 수 있는 값: 챕터, 동영상, 미니게임.
+
+Minigames
+= 미니게임
+
+Game screen: duel locations and wins and losses
+= 게임 화면: 결투 장소, 승패 수
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change duel locations and wins and losses.
+= PlayStation 2 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: 결투 장소, 승패 수.
+
+Locations
+= 장소
+
+Game screen: money, unlocked fighters, and stages
+= 게임 화면: 돈, 해금한 선수, 스테이지
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change money, unlocked fighters, and stages.
+= PlayStation 2 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: 돈, 해금한 선수, 스테이지.
+
+Game screen: Zenny, HP, and buster upgrades
+= 게임 화면: 제니, HP, 버스터 강화
+
+A Game Boy Advance save from an emulator or a cartridge. You can change Zenny, HP, and buster upgrades.
+= 게임보이 어드밴스 세이브(에뮬레이터 또는 카트리지에서 꺼낸 파일). 바꿀 수 있는 값: 제니, HP, 버스터 강화.
+
+Buster attack
+= 버스터 공격
+
+Buster charge
+= 버스터 차지
+
+Buster speed
+= 버스터 연사
+
+Game screen: movies
+= 게임 화면: 동영상
+
+A GameCube save (.gci). You can change movies.
+= 게임큐브 세이브(.gci). 바꿀 수 있는 값: 동영상.
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change movies.
+= PlayStation 2 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: 동영상.
+
+Game screen: gilda and level and stats of the equipped weapons
+= 게임 화면: 길더, 장착한 무기의 레벨과 능력치
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change gilda and level and stats of the equipped weapons.
+= PlayStation 2 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: 길더, 장착한 무기의 레벨과 능력치.
+
+Chill
+= 냉기
+
+Cyclone
+= 사이클론
+
+Durable
+= 내구
+
+Exorcism
+= 퇴마
+
+Smash
+= 파괴
+
+Synthesis points
+= 합성 포인트
+
+Game screen: lives and E-Crystals
+= 게임 화면: 생명, E크리스탈
+
+A Game Boy Advance save from an emulator or a cartridge. You can change lives and E-Crystals.
+= 게임보이 어드밴스 세이브(에뮬레이터 또는 카트리지에서 꺼낸 파일). 바꿀 수 있는 값: 생명, E크리스탈.
+
+E-Crystals
+= E크리스탈
+
+A Nintendo DS save from an emulator or a cartridge. You can change lives and E-Crystals.
+= 닌텐도 DS 세이브(에뮬레이터 또는 카트리지에서 꺼낸 파일). 바꿀 수 있는 값: 생명, E크리스탈.
+
+Game screen: gold, casino tokens, stats, and items in the bag
+= 게임 화면: 골드, 카지노 토큰, 능력치, 가방의 아이템
+
+A Nintendo DS save from an emulator or a cartridge. You can change gold, casino tokens, stats, and items in the bag.
+= 닌텐도 DS 세이브(에뮬레이터 또는 카트리지에서 꺼낸 파일). 바꿀 수 있는 값: 골드, 카지노 토큰, 능력치, 가방의 아이템.
+
+Game screen: gil and stats
+= 게임 화면: Gil, 능력치
+
+A Game Boy Advance save from an emulator or a cartridge. You can change gil and stats.
+= 게임보이 어드밴스 세이브(에뮬레이터 또는 카트리지에서 꺼낸 파일). 바꿀 수 있는 값: Gil, 능력치.
+
+Game screen: gil and HP and MP
+= 게임 화면: Gil, HP와 MP
+
+A Game Boy Advance save from an emulator or a cartridge. You can change gil and HP and MP.
+= 게임보이 어드밴스 세이브(에뮬레이터 또는 카트리지에서 꺼낸 파일). 바꿀 수 있는 값: Gil, HP와 MP.
+
+Game screen: rupees, hearts, and bombs and arrows
+= 게임 화면: 루피, 하트, 폭탄과 화살
+
+A Nintendo DS save from an emulator or a cartridge. You can change rupees, hearts, and bombs and arrows.
+= 닌텐도 DS 세이브(에뮬레이터 또는 카트리지에서 꺼낸 파일). 바꿀 수 있는 값: 루피, 하트, 폭탄과 화살.
+
+Bombchu bag
+= 봄츄 주머니
+
+Game screen: gold, lumber, and rucksack size
+= 게임 화면: 골드, 목재, 배낭 크기
+
+A Game Boy Advance save from an emulator or a cartridge. You can change gold, lumber, and rucksack size.
+= 게임보이 어드밴스 세이브(에뮬레이터 또는 카트리지에서 꺼낸 파일). 바꿀 수 있는 값: 골드, 목재, 배낭 크기.
+
+Rucksack slots
+= 배낭 칸
+
+Game screen: Zenny and Force Metal energy
+= 게임 화면: 제니, 포스메탈 에너지
+
+A PlayStation 2 save, on a memory card or exported as a single file, or a GameCube save (.gci). You can change Zenny and Force Metal energy.
+= PlayStation 2 세이브(메모리 카드 또는 따로 내보낸 파일)나 게임큐브 세이브(.gci). 바꿀 수 있는 값: 제니, 포스메탈 에너지.
+
+Force Metal energy
+= 포스메탈 에너지

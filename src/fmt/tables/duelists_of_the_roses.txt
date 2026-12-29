@@ -1,0 +1,19 @@
+!kind|Duelists of the Roses save
+!size|100f0
+!is|0|0100
+!le|ffa8|u8|5|1|11
+!xor|u16|u16|4|10070|2|4c6a
+@loc|0=Locked|3=Unlocked
+Duels>Wins|ffe2|u16|0..9999
+Duels>Losses|ffe4|u16|0..9999
+Locations>Milford Haven|ffa8|u8|@loc
+Locations>Chester|ffa9|u8|@loc
+Locations>Lancashire|ffaa|u8|@loc
+Locations>Newcastle|ffab|u8|@loc
+Locations>Towton|ffac|u8|@loc
+Locations>St. Albans|ffad|u8|@loc
+Locations>Bosworth|ffae|u8|@loc
+Locations>Tewkesbury|ffaf|u8|@loc
+Locations>Exeter|ffb0|u8|@loc
+Locations>Isle Of Man|ffb1|u8|@loc
+Locations>Stonehenge|ffb2|u8|@loc

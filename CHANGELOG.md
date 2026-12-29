@@ -6,15 +6,34 @@
 - New game: Bus World (driver level and experience).
 - New game: Cralon (gold, health, courage, level and experience).
 - New game: Daemon X Machina: Titanic Scion (money, element release points, mercenary rank points and the counts of materials, attachments, healing, camp and trap items).
+- New game: Dark Cloud 2 (PlayStation 2) (gilda and level and stats of the equipped weapons).
 - New game: Davyria: Heroes of Eternity (Ungraved) (your gold).
+- New game: Dead to Rights (PlayStation 2 and GameCube) (chapters, movies, and minigames).
+- New game: Def Jam Vendetta (PlayStation 2) (money, unlocked fighters, and stages).
 - New game: Door Kickers 2 (the experience and missions won of every trooper).
+- New game: Dragon Quest V (DS, emulator saves) (gold, casino tokens, stats, and items in the bag).
+- New game: Final Fantasy I & II: Dawn of Souls (GBA, emulator saves) (gil and stats).
+- New game: Final Fantasy IV Advance (GBA, emulator saves) (gil and HP and MP).
+- New game: Front Mission 4 (PlayStation 2) (funds and experience points of every pilot).
+- New game: Gitaroo Man (PlayStation 2) (movies).
+- New game: Harvest Moon: Friends of Mineral Town (GBA, emulator saves) (gold, lumber, and rucksack size).
 - New game: Killing Time: Resurrected (health and the ammunition of each type).
+- New game: Medal of Honor Frontline (GameCube) (movies).
+- New game: Mega Man Battle Network (GBA, emulator saves) (Zenny, HP, and buster upgrades).
+- New game: Mega Man X: Command Mission (PlayStation 2 and GameCube) (Zenny and Force Metal energy).
+- New game: Mega Man Zero 3 (GBA, emulator saves) (lives and E-Crystals).
+- New game: Mega Man ZX (DS, emulator saves) (lives and E-Crystals).
 - New game: Nickelodeon Kart Racers 3: Slime Speedway (currency earned and spent, and slime tokens).
+- New game: Onimusha 2: Samurai's Destiny (PlayStation 2) (gold, items, ammunition, and gifts).
 - New game: Paper Sorcerer (money and the level and class level of each active character).
 - New game: Rudolph The Red Nosed Reindeer (your money).
 - New game: Skyhill (health, food, level, experience, skill points and the three stats).
+- New game: Suikoden Tactics (PlayStation 2) (potch, skill points, experience of every character, stats, rune levels, and items in the bag).
+- New game: Suikoden V (PlayStation 2) (potch, party SP, level and experience of every character, HP, and skill ranks).
 - New game: Super Meat Boy 3D (each level's light and dark completion, bandage and deaths).
+- New game: Tales of the Abyss (PlayStation 2) (Gald, level and experience of every character, HP and TP, and items).
 - New game: The Adventures of Sir Kicksalot (every skill's rank).
+- New game: The Legend of Zelda: Phantom Hourglass (DS, emulator saves) (rupees, hearts, and bombs and arrows).
 - New game: Tormented Souls (item counts, loaded ammo, saves made and enemies killed).
 - New game: Unbox the Room (levels completed, last level and plush toys).
 - New game: Yarn Guardians (cookies, fish and the health of the cats).
@@ -89,6 +108,7 @@
 - Torchlight: saves with named town portals or shrines open.
 - Trails in the Sky, SC and the 3rd: saves from the Chinese releases open, as do early SC saves.
 - Xenonauts: Community Edition saves open.
+- New game: Yu-Gi-Oh! The Duelists of the Roses (PlayStation 2) (duel locations and wins and losses).
 
 ## 1.1.1
 

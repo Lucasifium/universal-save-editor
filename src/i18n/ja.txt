@@ -71615,3 +71615,198 @@ save_0.sav, save_1.sav and so on from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, i
 
 This commander file has a checksum from the game that the editor can't work out again, so it opens for viewing only.
 = この指揮官ファイルにはエディターで計算し直せないゲームのチェックサムが入っているため、表示のみできます。
+
+Game screen: potch, party SP, level and experience of every character, HP, and skill ranks
+= ゲーム画面：ポッチ、パーティーSP、全キャラクターのレベルと経験値、HP、スキルランク
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change potch, party SP, level and experience of every character, HP, and skill ranks.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：ポッチ、パーティーSP、全キャラクターのレベルと経験値、HP、スキルランク。
+
+MP 1
+= MP 1
+
+MP 2
+= MP 2
+
+MP 3
+= MP 3
+
+MP 4
+= MP 4
+
+Max MP 1
+= 最大MP 1
+
+Max MP 2
+= 最大MP 2
+
+Max MP 3
+= 最大MP 3
+
+Max MP 4
+= 最大MP 4
+
+Party SP
+= パーティーSP
+
+Skill ranks
+= スキルランク
+
+Game screen: potch, skill points, experience of every character, stats, rune levels, and items in the bag
+= ゲーム画面：ポッチ、スキルポイント、全キャラクターの経験値、能力値、紋章レベル、持ち物の数
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change potch, skill points, experience of every character, stats, rune levels, and items in the bag.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：ポッチ、スキルポイント、全キャラクターの経験値、能力値、紋章レベル、持ち物の数。
+
+Game screen: Gald, level and experience of every character, HP and TP, and items
+= ゲーム画面：ガルド、全キャラクターのレベルと経験値、HPとTP、アイテム
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change Gald, level and experience of every character, HP and TP, and items.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：ガルド、全キャラクターのレベルと経験値、HPとTP、アイテム。
+
+Game screen: gold, items, ammunition, and gifts
+= ゲーム画面：ゴールド、アイテム、弾薬と矢、贈り物
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change gold, items, ammunition, and gifts.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：ゴールド、アイテム、弾薬と矢、贈り物。
+
+Game screen: funds and experience points of every pilot
+= ゲーム画面：資金、全パイロットの経験値
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change funds and experience points of every pilot.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：資金、全パイロットの経験値。
+
+Darril's funds
+= ダリルの資金
+
+Durandal's funds
+= デュランダルの資金
+
+Game screen: chapters, movies, and minigames
+= ゲーム画面：チャプター、ムービー、ミニゲーム
+
+A PlayStation 2 save, on a memory card or exported as a single file, or a GameCube save (.gci). You can change chapters, movies, and minigames.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）、またはゲームキューブのセーブデータ（.gci）。変更できる項目：チャプター、ムービー、ミニゲーム。
+
+Minigames
+= ミニゲーム
+
+Game screen: duel locations and wins and losses
+= ゲーム画面：決闘の場所、勝敗数
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change duel locations and wins and losses.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：決闘の場所、勝敗数。
+
+Locations
+= 場所
+
+Game screen: money, unlocked fighters, and stages
+= ゲーム画面：お金、使用できるファイター、ステージ
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change money, unlocked fighters, and stages.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：お金、使用できるファイター、ステージ。
+
+Game screen: Zenny, HP, and buster upgrades
+= ゲーム画面：ゼニー、HP、バスターの強化
+
+A Game Boy Advance save from an emulator or a cartridge. You can change Zenny, HP, and buster upgrades.
+= ゲームボーイアドバンスのセーブデータ（エミュレーター、またはカートリッジから取り出したもの）。変更できる項目：ゼニー、HP、バスターの強化。
+
+Buster attack
+= バスターアタック
+
+Buster charge
+= バスターチャージ
+
+Buster speed
+= バスターラピッド
+
+Game screen: movies
+= ゲーム画面：ムービー
+
+A GameCube save (.gci). You can change movies.
+= ゲームキューブのセーブデータ（.gci）。変更できる項目：ムービー。
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change movies.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：ムービー。
+
+Game screen: gilda and level and stats of the equipped weapons
+= ゲーム画面：ギルダ、装備中の武器のレベルと性能
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change gilda and level and stats of the equipped weapons.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：ギルダ、装備中の武器のレベルと性能。
+
+Chill
+= 冷気
+
+Cyclone
+= サイクロン
+
+Durable
+= 耐久
+
+Exorcism
+= 退魔
+
+Smash
+= 破壊
+
+Synthesis points
+= 合成ポイント
+
+Game screen: lives and E-Crystals
+= ゲーム画面：残機、Eクリスタル
+
+A Game Boy Advance save from an emulator or a cartridge. You can change lives and E-Crystals.
+= ゲームボーイアドバンスのセーブデータ（エミュレーター、またはカートリッジから取り出したもの）。変更できる項目：残機、Eクリスタル。
+
+E-Crystals
+= Eクリスタル
+
+A Nintendo DS save from an emulator or a cartridge. You can change lives and E-Crystals.
+= ニンテンドーDSのセーブデータ（エミュレーター、またはカートリッジから取り出したもの）。変更できる項目：残機、Eクリスタル。
+
+Game screen: gold, casino tokens, stats, and items in the bag
+= ゲーム画面：ゴールド、カジノコイン、能力値、持ち物の数
+
+A Nintendo DS save from an emulator or a cartridge. You can change gold, casino tokens, stats, and items in the bag.
+= ニンテンドーDSのセーブデータ（エミュレーター、またはカートリッジから取り出したもの）。変更できる項目：ゴールド、カジノコイン、能力値、持ち物の数。
+
+Game screen: gil and stats
+= ゲーム画面：ギル、能力値
+
+A Game Boy Advance save from an emulator or a cartridge. You can change gil and stats.
+= ゲームボーイアドバンスのセーブデータ（エミュレーター、またはカートリッジから取り出したもの）。変更できる項目：ギル、能力値。
+
+Game screen: gil and HP and MP
+= ゲーム画面：ギル、HPとMP
+
+A Game Boy Advance save from an emulator or a cartridge. You can change gil and HP and MP.
+= ゲームボーイアドバンスのセーブデータ（エミュレーター、またはカートリッジから取り出したもの）。変更できる項目：ギル、HPとMP。
+
+Game screen: rupees, hearts, and bombs and arrows
+= ゲーム画面：ルピー、ハート、バクダンと矢
+
+A Nintendo DS save from an emulator or a cartridge. You can change rupees, hearts, and bombs and arrows.
+= ニンテンドーDSのセーブデータ（エミュレーター、またはカートリッジから取り出したもの）。変更できる項目：ルピー、ハート、バクダンと矢。
+
+Bombchu bag
+= ボムチュウ袋
+
+Game screen: gold, lumber, and rucksack size
+= ゲーム画面：ゴールド、木材、リュックの大きさ
+
+A Game Boy Advance save from an emulator or a cartridge. You can change gold, lumber, and rucksack size.
+= ゲームボーイアドバンスのセーブデータ（エミュレーター、またはカートリッジから取り出したもの）。変更できる項目：ゴールド、木材、リュックの大きさ。
+
+Rucksack slots
+= リュックの枠
+
+Game screen: Zenny and Force Metal energy
+= ゲーム画面：ゼニー、フォースメタルエナジー
+
+A PlayStation 2 save, on a memory card or exported as a single file, or a GameCube save (.gci). You can change Zenny and Force Metal energy.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）、またはゲームキューブのセーブデータ（.gci）。変更できる項目：ゼニー、フォースメタルエナジー。
+
+Force Metal energy
+= フォースメタルエナジー
