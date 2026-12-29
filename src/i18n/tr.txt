@@ -13716,8 +13716,8 @@ Close the game first. Salt and gold are what you carry.
 datN.slv in the game's savedata folder (one file per character). Salt and gold are what the character carries. Devotion runs from 0 to 7, and -1 means you left that creed.
 = Oyunun savedata klasöründeki datN.slv (karakter başına bir dosya). Tuz ve altın karakterin taşıdıklarıdır. Bağlılık 0 ile 7 arasındadır, -1 o inancı terk ettiğin anlamına gelir.
 
-<name>.sav (Shadow of Chernobyl, Clear Sky) or <name>.scop (Call of Pripyat) from the game's savedgames folder. Money, rank and reputation, how many supplies and ammo boxes you carry, and how worn your weapons and suits are. Close the game first.
-= Oyunun savedgames klasöründeki <name>.sav (Shadow of Chernobyl, Clear Sky) ya da <name>.scop (Call of Pripyat). Para, rütbe ve itibar, taşıdığın malzeme ve cephane kutusu sayısı, silahların ve giysilerin yıpranması. Önce oyunu kapat.
+<name>.sav (Shadow of Chernobyl, Lost Alpha, Clear Sky) or <name>.scop (Call of Pripyat) from the game's savedgames folder. Money, rank and reputation, how many supplies and ammo boxes you carry, and how worn your weapons and suits are. Close the game first.
+= Oyunun savedgames klasöründeki <name>.sav (Shadow of Chernobyl, Lost Alpha, Clear Sky) ya da <name>.scop (Call of Pripyat). Para, rütbe ve itibar, taşıdığın malzeme ve cephane kutusu sayısı, silahların ve giysilerin yıpranması. Önce oyunu kapat.
 
 Close the game first. New supplies and ammo boxes go into the backpack, and what you wear or have in a slot stays.
 = Önce oyunu kapat. Yeni malzemeler ve cephane kutuları sırt çantasına gider, giydiklerin ve yuvadaki eşyalar yerinde kalır.
@@ -35474,8 +35474,8 @@ Story progress
 A PlayStation 2 save: the game's save file of the save folder (.psu, .psv or a memory card), Budokai Tenkaichi 2 or Sparking! NEO. Your zeni, every character and form you can unlock, and the count of every Z-item and Dragon Ball.
 = Bir PlayStation 2 kaydı: oyunun kayıt klasöründeki kayıt dosyası (.psu, .psv veya bir hafıza kartı), Budokai Tenkaichi 2 veya Sparking! NEO. Zeni'niz, açabileceğiniz her karakter ve form ile her Z-item ve Dragon Ball'un sayısı.
 
-A PlayStation 2 save: the game's save file of the save folder (.psu, .psv or a memory card), USA or Europe release. Macca and the playthrough cycle, the protagonist's and each demon's level, experience, HP, MP, stats and skills, the stock of every item and gem, and the special items.
-= Bir PlayStation 2 kaydı: oyunun kayıt klasöründeki kayıt dosyası (.psu, .psv veya bir hafıza kartı), ABD veya Avrupa sürümü. Macca ve oyun döngüsü, kahramanın ve her iblisin seviyesi, deneyimi, HP, MP, istatistikleri ve yetenekleri, her eşya ve mücevherin stoku ve özel eşyalar.
+A PlayStation 2 save: the game's save file of the save folder (.psu, .psv or a memory card), USA, Europe or Japanese Maniax release. Macca and the playthrough cycle, the protagonist's and each demon's level, experience, HP, MP, stats and skills, the stock of every item and gem, and the special items.
+= Bir PlayStation 2 kaydı: oyunun kayıt klasöründeki kayıt dosyası (.psu, .psv veya bir hafıza kartı), ABD, Avrupa veya Japonya Maniax sürümü. Macca ve oyun döngüsü, kahramanın ve her iblisin seviyesi, deneyimi, HP, MP, istatistikleri ve yetenekleri, her eşya ve mücevherin stoku ve özel eşyalar.
 
 A PlayStation 2 save: the game's save file of the save folder (.psu, .psv or a memory card), with up to 16 slots. Each slot's clear count, the Bouncer Points of Sion, Volt and Kou, their stat levels and skills, the unlocked stages, characters and costumes, and the survival mode records.
 = Bir PlayStation 2 kaydı: kayıt klasöründeki oyun kayıt dosyası (.psu, .psv veya bir hafıza kartı); en fazla 16 slot içerir. Her slotun bitirme sayısı, Sion, Volt ve Kou'nun Bouncer Points'i, istatistik seviyeleri ve yetenekleri, açılan aşamalar, karakterler ve kostümler ile hayatta kalma modu rekorları.
@@ -35588,8 +35588,8 @@ Close the emulator first. The game keeps no checksum. A skill is learned by each
 Close the emulator first. The save file holds 16 slots; only the used ones are listed. The game ranks each fighter from the Bouncer Points spent on stats and skills, so the rank and the points spent are written again when you change a stat or a skill; each changed slot's checksum is written again too.
 = Önce emülatörü kapatın. Kayıt dosyası 16 slot içerir; yalnızca kullanılanlar listelenir. Oyun her dövüşçüyü istatistiklere ve yeteneklere harcanan Bouncer Points'e göre sıralar, bu yüzden bir istatistiği veya yeteneği değiştirdiğinizde rütbe ve harcanan puanlar yeniden yazılır; değiştirilen her slotun sağlama toplamı da yeniden yazılır.
 
-Close the emulator first. This reads the USA and European saves; the game keeps no checksum. A demon's own identity, its resistances and the magatama are not edited here; item stocks are capped at 99.
-= Önce emülatörü kapatın. Bu, ABD ve Avrupa kayıtlarını okur; oyun sağlama toplamı tutmaz. Bir iblisin kendi kimliği, dirençleri ve magatama burada düzenlenmez; eşya stokları 99 ile sınırlıdır.
+Close the emulator first. This reads the USA and European saves and the Japanese Maniax edition; the game keeps no checksum. A demon's own identity, its resistances and the magatama are not edited here; item stocks are capped at 99.
+= Önce emülatörü kapatın. Bu, ABD, Avrupa ve Japonya Maniax kayıtlarını okur; oyun sağlama toplamı tutmaz. Bir iblisin kendi kimliği, dirençleri ve magatama burada düzenlenmez; eşya stokları 99 ile sınırlıdır.
 
 Collection menu
 = Koleksiyon menüsü
@@ -38925,8 +38925,8 @@ Game screen: Kiryu's money, the hostess club's money and his experience. The sav
 Game screen: Lunar coins, coins collected and play time of a profile XML. Unlocks and logbook lists are in the Tree
 = Oyun ekranı: bir profil XML'inin ay jetonları, toplanan jetonlar ve oynama süresi. Kilit açmalar ve günlük listeleri Ağaç'ta
 
-Game screen: Macca and the playthrough cycle, the protagonist's and each demon's level, experience, HP, MP, stats and skills, the stock of every item and gem, and the special items. USA and Europe saves
-= Oyun ekranı: Macca ve oyun turu döngüsü, kahramanın ve her iblisin seviyesi, deneyimi, HP'si, MP'si, istatistikleri ve yetenekleri, her eşya ve mücevherin stoku ile özel eşyalar. ABD ve Avrupa kayıtları
+Game screen: Macca and the playthrough cycle, the protagonist's and each demon's level, experience, HP, MP, stats and skills, the stock of every item and gem, and the special items. USA, Europe and Japanese Maniax saves
+= Oyun ekranı: Macca ve oyun turu döngüsü, kahramanın ve her iblisin seviyesi, deneyimi, HP'si, MP'si, istatistikleri ve yetenekleri, her eşya ve mücevherin stoku ile özel eşyalar. ABD, Avrupa ve Japonya Maniax kayıtları
 
 Game screen: Raw Whalebone, runes, and bolts, bullets, grenades, spring razors and stun mines (each up to what the player can carry), plus the map and how many bonecharm traits are learned, for Dishonored 2. checkpoint.dat is unpacked and packed again with its check value on save; game.details opens as values (chapter, chaos level…)
 = Oyun ekranı: Dishonored 2 için Raw Whalebone, rünler ve oklar, mermiler, el bombaları, spring razor'lar ve sersemletme mayınları (her biri oyuncunun taşıyabileceği kadar), ayrıca harita ve öğrenilen bonecharm özelliklerinin sayısı. checkpoint.dat açılır ve kaydederken kontrol değeriyle yeniden paketlenir; game.details değerler olarak açılır (bölüm, kaos seviyesi…)
@@ -78788,9 +78788,6 @@ Awesomeness level
 Background
 = Arka plan
 
-Boxers
-= Boksörler
-
 Bronze cups
 = Bronz kupalar
 
@@ -78799,9 +78796,6 @@ CampaignSave0 (or a DLC campaign save) from the game's save folder. Whether each
 
 CampaignSave0 (title id 01009B900401E000)
 = CampaignSave0 (başlık kimliği 01009B900401E000)
-
-Championship
-= Şampiyona
 
 Diamond cups
 = Elmas kupalar
@@ -80947,6 +80941,138 @@ systemData (title id 01007AD00013E000)
 wiiking2.sav (title id 01002DA013484000)
 = wiiking2.sav (title id 01002DA013484000)
 
+Vanger
+= Vanger
+
+saveNN.dat in the game's savegame folder. Close the game first.
+= Oyunun savegame klasöründeki saveNN.dat. Önce oyunu kapatın.
+
+Beebs
+= Beebs
+
+Dominance
+= Hakimiyet
+
+Vangers destroyed
+= Yok edilen Vangerlar
+
+The SaveData file in the game's save folder. Close the game first.
+= Oyunun kayıt klasöründeki SaveData dosyası. Önce oyunu kapatın.
+
+Coins given to Cindy
+= Cindy'ye verilen paralar
+
+saveN.bin or autosave.bin in the game's saves folder. Close the game first.
+= Oyunun saves klasöründeki saveN.bin veya autosave.bin. Önce oyunu kapatın.
+
+Mauser pistol
+= Mauser tabanca
+
+MP40
+= MP40
+
+Blunderbuss
+= Alaybozan
+
+Small grenade
+= Küçük el bombası
+
+Panzerfaust
+= Panzerfaust
+
+Mine detector
+= Mayın dedektörü
+
+Dorje
+= Dorje
+
+main.sav in AppData\LocalLow\Witch Beam\Unpacking. Close the game first.
+= AppData\LocalLow\Witch Beam\Unpacking içindeki main.sav. Önce oyunu kapatın.
+
+The file starting with _ in one of the STE folders the game keeps, a folder for each save. Close the game first.
+= Oyunun STE klasörlerinden birindeki, _ ile başlayan dosya; her kaydın kendi klasörü vardır. Önce oyunu kapatın.
+
+Game screen: health, weapon skills and items of every hero in the party
+= Oyun ekranı: gruptaki her kahramanın sağlığı, silah becerileri ve eşyaları
+
+Game screen: coins given to Cindy in every slot, and the stars of every level
+= Oyun ekranı: her yuvada Cindy'ye verilen paralar ve her bölümün yıldızları
+
+Game screen: the stickers you have earned
+= Oyun ekranı: kazandığın çıkartmalar
+
+Game screen: beebs, luck and dominance
+= Oyun ekranı: beebs, şans ve hakimiyet
+
+Sticker 1
+= Çıkartma 1
+
+Sticker 2
+= Çıkartma 2
+
+Sticker 3
+= Çıkartma 3
+
+Sticker 4
+= Çıkartma 4
+
+Sticker 5
+= Çıkartma 5
+
+Sticker 6
+= Çıkartma 6
+
+Sticker 7
+= Çıkartma 7
+
+Sticker 8
+= Çıkartma 8
+
+Sticker 9
+= Çıkartma 9
+
+Sticker 10
+= Çıkartma 10
+
+Sticker 11
+= Çıkartma 11
+
+Sticker 12
+= Çıkartma 12
+
+Sticker 13
+= Çıkartma 13
+
+Sticker 14
+= Çıkartma 14
+
+Sticker 15
+= Çıkartma 15
+
+Sticker 16
+= Çıkartma 16
+
+Sticker 17
+= Çıkartma 17
+
+Sticker 18
+= Çıkartma 18
+
+Sticker 19
+= Çıkartma 19
+
+Sticker 20
+= Çıkartma 20
+
+Sticker 21
+= Çıkartma 21
+
+Sticker 22
+= Çıkartma 22
+
+Sticker 23
+= Çıkartma 23
+
 Game screen: food, wood, stone and gold of every player, in Age of Empires and The Rise of Rome
 = Oyun ekranı: Age of Empires ve The Rise of Rome'da her oyuncunun yiyeceği, odunu, taşı ve altını
 
@@ -81528,11 +81654,125 @@ Magic keys
 Talons
 = Pençeler
 
-Jewels
-= Mücevherler
-
 Raises every alchemy ingredient to 99, the most the game lets you carry.
 = Her simya malzemesini oyunun taşımanıza izin verdiği en yüksek sayı olan 99'a çıkarır.
+
+Call sign
+= Çağrı adı
+
+Waves flown
+= Uçulan dalgalar
+
+Flagship
+= Amiral gemisi
+
+Close the game first. Fuel and crew go up to what the ship has room for.
+= Önce oyunu kapatın. Yakıt ve mürettebat, geminin alabileceği kadar artar.
+
+Ship name
+= Gemi adı
+
+Crew pods
+= Mürettebat modülleri
+
+Fuel tanks
+= Yakıt tankları
+
+High-efficiency fuel systems
+= Yüksek verimli yakıt sistemleri
+
+Your house
+= Haneniz
+
+Plots
+= Entrikalar
+
+In the church
+= Kiliseye bağlı
+
+Infantry
+= Piyade
+
+Knights
+= Şövalyeler
+
+Ballistae
+= Balistalar
+
+Catapults
+= Mancınıklar
+
+Siege towers
+= Kuşatma kuleleri
+
+Territories
+= Topraklar
+
+Castle built (%)
+= Kale tamamlanma (%)
+
+Close the game first. Armor goes up to what each 'Mech or vehicle was built with.
+= Önce oyunu kapatın. Zırh, her Mech veya aracın üretildiği değere kadar çıkar.
+
+Resource points
+= Kaynak puanı
+
+Armor of the 'Mechs
+= Mech zırhları
+
+Center torso
+= Orta gövde
+
+Left torso
+= Sol gövde
+
+Right torso
+= Sağ gövde
+
+Rear center torso
+= Orta gövde arkası
+
+Rear left torso
+= Sol gövde arkası
+
+Rear right torso
+= Sağ gövde arkası
+
+Armor of the vehicles
+= Araç zırhları
+
+Front
+= Ön
+
+Left side
+= Sol yan
+
+Right side
+= Sağ yan
+
+Rear
+= Arka
+
+The memory card file of an emulator, or one save taken from it. You can change coins and energy.
+= Bir emülatörün hafıza kartı dosyası ya da ondan alınmış tek bir kayıt. Jetonları ve enerjiyi değiştirebilirsiniz.
+
+Game screen: lives, health, ammo and weapons
+= Oyun ekranı: canlar, sağlık, cephane ve silahlar
+
+Game screen: food, timber, iron and gold, the difficulty, and your relations with the other houses
+= Oyun ekranı: yiyecek, kereste, demir ve altın, zorluk ve diğer hanelerle ilişkileriniz
+
+Game screen: resource points, the skills of your pilots, and the armor of every 'Mech and vehicle
+= Oyun ekranı: kaynak puanı, pilotlarınızın becerileri ve her Mech ile aracın zırhı
+
+Game screen: money, mega bombs, shields and ship energy
+= Oyun ekranı: para, mega bombalar, kalkanlar ve gemi enerjisi
+
+Game screen: the fuel and crew of your flagship
+= Oyun ekranı: amiral geminizin yakıtı ve mürettebatı
+
+Game screen: coins and energy
+= Oyun ekranı: jetonlar ve enerji
 
 Game screen: gold, HP and MP
 = Oyun ekranı: altın, HP ve MP

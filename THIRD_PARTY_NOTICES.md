@@ -585,7 +585,11 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [Catacomb 3-D source (Curse of the Catacombs save layout)](https://github.com/FlatRockSoft/Catacomb3D) | Flat Rock Software | GPL-2.0-or-later |
 | [Abuse source (save layout and weapon order)](https://github.com/Xenoveritas/abuse) | Crack dot Com, Anthony Cruise and contributors | public domain, later changes GPL-2.0-or-later |
 | [umoria (meaning of the values in a Moria save)](https://github.com/dungeons-of-moria/umoria) | Robert A. Koeneke, James E. Wilson and contributors | GPL-3.0-or-later |
-| [ModdingWiki (save layouts of Bio Menace and Kiloblaster, read for facts)](https://moddingwiki.shikadi.net) | ModdingWiki contributors | facts only |
+| [ModdingWiki (save layouts of Bio Menace, Kiloblaster and Castles II, read for facts)](https://moddingwiki.shikadi.net) | ModdingWiki contributors | facts only |
+| [Blake Stone: Aliens of Gold source (save layout, limits and LZHUF packing)](https://github.com/johndrinkwater/blake-stone) | JAM Productions, Apogee Software | GPL-2.0-or-later |
+| [The Ur-Quan Masters MegaMod (module numbers and hold sizes of Star Control II, read for facts)](https://github.com/JHGuitarFreak/UQM-MegaMod) | the Ur-Quan Masters contributors | GPL-2.0 |
+| [Raptor: Call of the Shadows source (meaning of the values in a pilot file, read for facts)](https://github.com/skynettx/dosraptor) | Scott Host, Mking Software and contributors | GPL-2.0 |
+| [mc2 (how MechCommander packet files are built, read for facts)](https://github.com/alariq/mc2) | alariq and contributors, Microsoft | GPL-3.0 |
 | [ScummVM Blade Runner engine (Blade Runner save layout)](https://github.com/scummvm/scummvm) | ScummVM team | GPL-3.0 |
 | [ScummVM Wintermute, SAGA, Sky and SCI engines (order of the saved values, script variables and objects of Barrow Hill: The Dark Path, Art of Murder: FBI Confidential and the Carol Reed games, I Have No Mouth, and I Must Scream, Inherit the Earth, Beneath a Steel Sky and Gabriel Knight 1 and 2)](https://github.com/scummvm/scummvm) | ScummVM team | GPL-3.0 |
 | [ScummVM adventure engines (save layouts and item names of King's Quest, The Legend of Kyrandia, Myst, Myst III, Buried in Time, Lure of the Temptress, Nancy Drew, Lost Eden and Phantasmagoria: A Puzzle of Flesh)](https://github.com/scummvm/scummvm) | ScummVM team | GPL-3.0 |
@@ -860,6 +864,7 @@ Copyright notices of the projects above whose code or tables were used:
 - melvor (Melvor Idle 2 save layout): Copyright (c) 2026 Matt Thompson (aevv). Licensed under MIT.
 - scrapmechanicSavEdit (Scrap Mechanic container layout): Copyright (c) 2026 adamvirtualspace-lab. Licensed under MIT.
 - MGS-Master-Collection-Save-Decrypter (how Metal Gear Solid 2 and 3 saves are scrambled, and places of values in them): Copyright (c) 2023 mwoerner77. Licensed under MIT.
+- Vangers (Vangers save layout): by K-D LAB and the KranX/Vangers contributors. Licensed under GPL-3.0.
 - spm-headers (Super Paper Mario save layout): Copyright (c) 2022 Seeky. Licensed under MIT.
 - spm-decomp (Super Paper Mario names and limits): by SeekyCt and contributors. Licensed under CC0.
 - SMSurvivalCustom (Scrap Mechanic item ids and names): Copyright (c) 2026 Namelessys. Licensed under MIT.

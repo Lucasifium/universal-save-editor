@@ -1,0 +1,34 @@
+name = "Unpacking"
+tab = "Stickers"
+accent = [230, 140, 120]
+kind = ".NET BinaryFormatter (saveData+saveDataMain)"
+markers = ["/stickers", "/unlocks"]
+subtitle = '''main.sav in AppData\LocalLow\Witch Beam\Unpacking. Close the game first.'''
+
+[[sections]]
+title = "Stickers"
+rows = [
+    ["Sticker 1", "/stickers/0"],
+    ["Sticker 2", "/stickers/1"],
+    ["Sticker 3", "/stickers/2"],
+    ["Sticker 4", "/stickers/3"],
+    ["Sticker 5", "/stickers/4"],
+    ["Sticker 6", "/stickers/5"],
+    ["Sticker 7", "/stickers/6"],
+    ["Sticker 8", "/stickers/7"],
+    ["Sticker 9", "/stickers/8"],
+    ["Sticker 10", "/stickers/9"],
+    ["Sticker 11", "/stickers/10"],
+    ["Sticker 12", "/stickers/11"],
+    ["Sticker 13", "/stickers/12"],
+    ["Sticker 14", "/stickers/13"],
+    ["Sticker 15", "/stickers/14"],
+    ["Sticker 16", "/stickers/15"],
+    ["Sticker 17", "/stickers/16"],
+    ["Sticker 18", "/stickers/17"],
+    ["Sticker 19", "/stickers/18"],
+    ["Sticker 20", "/stickers/19"],
+    ["Sticker 21", "/stickers/20"],
+    ["Sticker 22", "/stickers/21"],
+    ["Sticker 23", "/stickers/22"],
+]

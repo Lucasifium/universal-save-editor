@@ -13716,8 +13716,8 @@ Close the game first. Salt and gold are what you carry.
 datN.slv in the game's savedata folder (one file per character). Salt and gold are what the character carries. Devotion runs from 0 to 7, and -1 means you left that creed.
 = datN.slv en la carpeta savedata del juego (un archivo por personaje). La sal y el oro son lo que lleva el personaje. La devoción va de 0 a 7, y -1 significa que abandonaste ese credo.
 
-<name>.sav (Shadow of Chernobyl, Clear Sky) or <name>.scop (Call of Pripyat) from the game's savedgames folder. Money, rank and reputation, how many supplies and ammo boxes you carry, and how worn your weapons and suits are. Close the game first.
-= <name>.sav (Shadow of Chernobyl, Clear Sky) o <name>.scop (Call of Pripyat) de la carpeta savedgames del juego. Dinero, rango y reputación, cuántos suministros y cajas de munición llevas y el desgaste de tus armas y trajes. Cierra primero el juego.
+<name>.sav (Shadow of Chernobyl, Lost Alpha, Clear Sky) or <name>.scop (Call of Pripyat) from the game's savedgames folder. Money, rank and reputation, how many supplies and ammo boxes you carry, and how worn your weapons and suits are. Close the game first.
+= <name>.sav (Shadow of Chernobyl, Lost Alpha, Clear Sky) o <name>.scop (Call of Pripyat) de la carpeta savedgames del juego. Dinero, rango y reputación, cuántos suministros y cajas de munición llevas y el desgaste de tus armas y trajes. Cierra primero el juego.
 
 Close the game first. New supplies and ammo boxes go into the backpack, and what you wear or have in a slot stays.
 = Cierra primero el juego. Los suministros y cajas de munición nuevos van a la mochila, y lo que llevas puesto o en una ranura se queda.
@@ -35480,8 +35480,8 @@ Story progress
 A PlayStation 2 save: the game's save file of the save folder (.psu, .psv or a memory card), Budokai Tenkaichi 2 or Sparking! NEO. Your zeni, every character and form you can unlock, and the count of every Z-item and Dragon Ball.
 = Una partida de PlayStation 2: el archivo de partida de la carpeta de guardado (.psu, .psv o una tarjeta de memoria), de Budokai Tenkaichi 2 o Sparking! NEO. Tus zeni, cada personaje y forma que puedes desbloquear y la cantidad de cada objeto Z y de cada Bola de Dragón.
 
-A PlayStation 2 save: the game's save file of the save folder (.psu, .psv or a memory card), USA or Europe release. Macca and the playthrough cycle, the protagonist's and each demon's level, experience, HP, MP, stats and skills, the stock of every item and gem, and the special items.
-= Una partida de PlayStation 2: el archivo de partida de la carpeta de guardado (.psu, .psv o una tarjeta de memoria), versión de EE. UU. o Europa. Los Macca y el ciclo de juego, el nivel, la experiencia, los PV, los PM, las estadísticas y las habilidades del protagonista y de cada demonio, la cantidad de cada objeto y gema, y los objetos especiales.
+A PlayStation 2 save: the game's save file of the save folder (.psu, .psv or a memory card), USA, Europe or Japanese Maniax release. Macca and the playthrough cycle, the protagonist's and each demon's level, experience, HP, MP, stats and skills, the stock of every item and gem, and the special items.
+= Una partida de PlayStation 2: el archivo de partida de la carpeta de guardado (.psu, .psv o una tarjeta de memoria), versión de EE. UU., Europa o la japonesa Maniax. Los Macca y el ciclo de juego, el nivel, la experiencia, los PV, los PM, las estadísticas y las habilidades del protagonista y de cada demonio, la cantidad de cada objeto y gema, y los objetos especiales.
 
 A PlayStation 2 save: the game's save file of the save folder (.psu, .psv or a memory card), with up to 16 slots. Each slot's clear count, the Bouncer Points of Sion, Volt and Kou, their stat levels and skills, the unlocked stages, characters and costumes, and the survival mode records.
 = Una partida de PlayStation 2: el archivo de partida de la carpeta de guardado (.psu, .psv o una tarjeta de memoria), con hasta 16 ranuras. De cada ranura: las veces que se ha completado el juego, los puntos de Bouncer de Sion, Volt y Kou, sus niveles de estadísticas y habilidades, los escenarios, personajes y trajes desbloqueados y los récords del modo supervivencia.
@@ -35594,8 +35594,8 @@ Close the emulator first. The game keeps no checksum. A skill is learned by each
 Close the emulator first. The save file holds 16 slots; only the used ones are listed. The game ranks each fighter from the Bouncer Points spent on stats and skills, so the rank and the points spent are written again when you change a stat or a skill; each changed slot's checksum is written again too.
 = Cierra primero el emulador. El archivo de partida contiene 16 ranuras; solo se listan las usadas. El juego clasifica a cada luchador según los puntos de Bouncer gastados en estadísticas y habilidades, así que el rango y los puntos gastados se vuelven a escribir al cambiar una estadística o una habilidad; también la suma de comprobación de cada ranura modificada.
 
-Close the emulator first. This reads the USA and European saves; the game keeps no checksum. A demon's own identity, its resistances and the magatama are not edited here; item stocks are capped at 99.
-= Cierra primero el emulador. Se leen las partidas de EE. UU. y de Europa; el juego no guarda suma de comprobación. La identidad de un demonio, sus resistencias y los magatama no se editan aquí; las cantidades de objetos están limitadas a 99.
+Close the emulator first. This reads the USA and European saves and the Japanese Maniax edition; the game keeps no checksum. A demon's own identity, its resistances and the magatama are not edited here; item stocks are capped at 99.
+= Cierra primero el emulador. Se leen las partidas de EE. UU., Europa y la edición japonesa Maniax; el juego no guarda suma de comprobación. La identidad de un demonio, sus resistencias y los magatama no se editan aquí; las cantidades de objetos están limitadas a 99.
 
 Collection menu
 = Menú de colección
@@ -38934,8 +38934,8 @@ Game screen: Kiryu's money, the hostess club's money and his experience. The sav
 Game screen: Lunar coins, coins collected and play time of a profile XML. Unlocks and logbook lists are in the Tree
 = Pantalla del juego: monedas lunares, monedas recogidas y tiempo de juego de un XML de perfil. Los desbloqueos y las listas del diario están en el Árbol
 
-Game screen: Macca and the playthrough cycle, the protagonist's and each demon's level, experience, HP, MP, stats and skills, the stock of every item and gem, and the special items. USA and Europe saves
-= Pantalla del juego: Macca y el ciclo de partida, el nivel, experiencia, PV, PM, estadísticas y habilidades del protagonista y de cada demonio, las existencias de cada objeto y gema, y los objetos especiales. Partidas de EE. UU. y Europa
+Game screen: Macca and the playthrough cycle, the protagonist's and each demon's level, experience, HP, MP, stats and skills, the stock of every item and gem, and the special items. USA, Europe and Japanese Maniax saves
+= Pantalla del juego: Macca y el ciclo de partida, el nivel, experiencia, PV, PM, estadísticas y habilidades del protagonista y de cada demonio, las existencias de cada objeto y gema, y los objetos especiales. Partidas de EE. UU., Europa y la edición japonesa Maniax
 
 Game screen: Raw Whalebone, runes, and bolts, bullets, grenades, spring razors and stun mines (each up to what the player can carry), plus the map and how many bonecharm traits are learned, for Dishonored 2. checkpoint.dat is unpacked and packed again with its check value on save; game.details opens as values (chapter, chaos level…)
 = Pantalla del juego: Raw Whalebone, runas, y virotes, balas, granadas, spring razors y minas aturdidoras (cada uno hasta lo que el jugador puede llevar), además del mapa y cuántos rasgos de bonecharm se han aprendido, para Dishonored 2. checkpoint.dat se desempaqueta y se vuelve a empaquetar con su valor de comprobación al guardar; game.details se abre como valores (capítulo, nivel de caos…)
@@ -78789,9 +78789,6 @@ Awesomeness level
 Background
 = Fondo
 
-Boxers
-= Boxeadores
-
 Bronze cups
 = Copas de bronce
 
@@ -78800,9 +78797,6 @@ CampaignSave0 (or a DLC campaign save) from the game's save folder. Whether each
 
 CampaignSave0 (title id 01009B900401E000)
 = CampaignSave0 (ID de título 01009B900401E000)
-
-Championship
-= Campeonato
 
 Diamond cups
 = Copas de diamante
@@ -80948,6 +80942,138 @@ systemData (title id 01007AD00013E000)
 wiiking2.sav (title id 01002DA013484000)
 = wiiking2.sav (id de título 01002DA013484000)
 
+Vanger
+= Vanger
+
+saveNN.dat in the game's savegame folder. Close the game first.
+= saveNN.dat en la carpeta savegame del juego. Cierra primero el juego.
+
+Beebs
+= Beebs
+
+Dominance
+= Dominancia
+
+Vangers destroyed
+= Vangers destruidos
+
+The SaveData file in the game's save folder. Close the game first.
+= El archivo SaveData en la carpeta de guardado del juego. Cierra primero el juego.
+
+Coins given to Cindy
+= Monedas dadas a Cindy
+
+saveN.bin or autosave.bin in the game's saves folder. Close the game first.
+= saveN.bin o autosave.bin en la carpeta saves del juego. Cierra primero el juego.
+
+Mauser pistol
+= Pistola Mauser
+
+MP40
+= MP40
+
+Blunderbuss
+= Trabuco
+
+Small grenade
+= Granada pequeña
+
+Panzerfaust
+= Panzerfaust
+
+Mine detector
+= Detector de minas
+
+Dorje
+= Dorje
+
+main.sav in AppData\LocalLow\Witch Beam\Unpacking. Close the game first.
+= main.sav en AppData\LocalLow\Witch Beam\Unpacking. Cierra primero el juego.
+
+The file starting with _ in one of the STE folders the game keeps, a folder for each save. Close the game first.
+= El archivo que empieza por _ en una de las carpetas STE del juego, una por partida. Cierra primero el juego.
+
+Game screen: health, weapon skills and items of every hero in the party
+= Pantalla del juego: salud, habilidades con armas y objetos de cada héroe del grupo
+
+Game screen: coins given to Cindy in every slot, and the stars of every level
+= Pantalla del juego: monedas dadas a Cindy en cada ranura y las estrellas de cada nivel
+
+Game screen: the stickers you have earned
+= Pantalla del juego: las pegatinas que has conseguido
+
+Game screen: beebs, luck and dominance
+= Pantalla del juego: beebs, suerte y dominancia
+
+Sticker 1
+= Pegatina 1
+
+Sticker 2
+= Pegatina 2
+
+Sticker 3
+= Pegatina 3
+
+Sticker 4
+= Pegatina 4
+
+Sticker 5
+= Pegatina 5
+
+Sticker 6
+= Pegatina 6
+
+Sticker 7
+= Pegatina 7
+
+Sticker 8
+= Pegatina 8
+
+Sticker 9
+= Pegatina 9
+
+Sticker 10
+= Pegatina 10
+
+Sticker 11
+= Pegatina 11
+
+Sticker 12
+= Pegatina 12
+
+Sticker 13
+= Pegatina 13
+
+Sticker 14
+= Pegatina 14
+
+Sticker 15
+= Pegatina 15
+
+Sticker 16
+= Pegatina 16
+
+Sticker 17
+= Pegatina 17
+
+Sticker 18
+= Pegatina 18
+
+Sticker 19
+= Pegatina 19
+
+Sticker 20
+= Pegatina 20
+
+Sticker 21
+= Pegatina 21
+
+Sticker 22
+= Pegatina 22
+
+Sticker 23
+= Pegatina 23
+
 Game screen: food, wood, stone and gold of every player, in Age of Empires and The Rise of Rome
 = Pantalla del juego: comida, madera, piedra y oro de cada jugador, en Age of Empires y The Rise of Rome
 
@@ -81529,11 +81655,125 @@ Magic keys
 Talons
 = Garras
 
-Jewels
-= Joyas
-
 Raises every alchemy ingredient to 99, the most the game lets you carry.
 = Sube cada ingrediente de alquimia a 99, el máximo que permite llevar el juego.
+
+Call sign
+= Nombre en clave
+
+Waves flown
+= Oleadas voladas
+
+Flagship
+= Nave insignia
+
+Close the game first. Fuel and crew go up to what the ship has room for.
+= Cierra primero el juego. El combustible y la tripulación llegan hasta donde alcanza el espacio de la nave.
+
+Ship name
+= Nombre de la nave
+
+Crew pods
+= Módulos de tripulación
+
+Fuel tanks
+= Tanques de combustible
+
+High-efficiency fuel systems
+= Sistemas de combustible de alta eficiencia
+
+Your house
+= Tu casa
+
+Plots
+= Intrigas
+
+In the church
+= En la Iglesia
+
+Infantry
+= Infantería
+
+Knights
+= Caballeros
+
+Ballistae
+= Balistas
+
+Catapults
+= Catapultas
+
+Siege towers
+= Torres de asedio
+
+Territories
+= Territorios
+
+Castle built (%)
+= Castillo construido (%)
+
+Close the game first. Armor goes up to what each 'Mech or vehicle was built with.
+= Cierra primero el juego. El blindaje llega hasta el valor con el que se construyó cada Mech o vehículo.
+
+Resource points
+= Puntos de recursos
+
+Armor of the 'Mechs
+= Blindaje de los Mechs
+
+Center torso
+= Torso central
+
+Left torso
+= Torso izquierdo
+
+Right torso
+= Torso derecho
+
+Rear center torso
+= Torso central trasero
+
+Rear left torso
+= Torso izquierdo trasero
+
+Rear right torso
+= Torso derecho trasero
+
+Armor of the vehicles
+= Blindaje de los vehículos
+
+Front
+= Frente
+
+Left side
+= Lado izquierdo
+
+Right side
+= Lado derecho
+
+Rear
+= Parte trasera
+
+The memory card file of an emulator, or one save taken from it. You can change coins and energy.
+= El archivo de tarjeta de memoria de un emulador, o una partida sacada de ella. Puedes cambiar las monedas y la energía.
+
+Game screen: lives, health, ammo and weapons
+= Pantalla del juego: vidas, salud, munición y armas
+
+Game screen: food, timber, iron and gold, the difficulty, and your relations with the other houses
+= Pantalla del juego: comida, madera, hierro y oro, la dificultad y tus relaciones con las demás casas
+
+Game screen: resource points, the skills of your pilots, and the armor of every 'Mech and vehicle
+= Pantalla del juego: puntos de recursos, las habilidades de tus pilotos y el blindaje de cada Mech y vehículo
+
+Game screen: money, mega bombs, shields and ship energy
+= Pantalla del juego: dinero, megabombas, escudos y energía de la nave
+
+Game screen: the fuel and crew of your flagship
+= Pantalla del juego: el combustible y la tripulación de tu nave insignia
+
+Game screen: coins and energy
+= Pantalla del juego: monedas y energía
 
 Game screen: gold, HP and MP
 = Pantalla del juego: oro, PV y PM

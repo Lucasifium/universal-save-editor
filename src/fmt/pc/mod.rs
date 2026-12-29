@@ -12,8 +12,10 @@ mod auryn_quest;
 mod avatar;
 mod awe_adventures;
 mod behind_the_frame;
+mod blake_stone;
 mod blood_omen_2;
 mod carmageddon_2;
+mod castles2;
 mod city_car_driving2;
 mod conspiracy_wmd;
 mod constantine;
@@ -38,10 +40,12 @@ mod journeyman_project;
 mod king_of_fighters_13;
 mod lands_of_lore;
 mod little_big_adventure;
+mod lzhuf;
 mod mad_riders;
 mod mad_trax;
 mod magicka;
 mod mayhem_brawler;
+mod mechcommander;
 mod doom3_bfg;
 mod aliens_vs_predator;
 mod forgive_me_father2;
@@ -62,12 +66,14 @@ mod outlast;
 mod panzer_general;
 mod privateer;
 mod rage;
+mod raptor;
 mod raven_shield;
 mod rise_of_the_triad;
 mod river_city_ransom;
 mod sanguo_lizhi_zhuan_2;
 mod serpent_isle;
 mod skulls_of_the_shogun;
+mod star_control2;
 mod steamworld_dig2;
 mod story_flags;
 mod strahds_possession;
@@ -167,6 +173,11 @@ pub const READERS: &[Format] = &[
     (world_racing::looks, world_racing::parse),
     (xin_shenqi_3::looks, xin_shenqi_3::parse),
     (zorro::looks, zorro::parse),
+    (blake_stone::looks, blake_stone::parse),
+    (castles2::looks, castles2::parse),
+    (mechcommander::looks, mechcommander::parse),
+    (raptor::looks, raptor::parse),
+    (star_control2::looks, star_control2::parse),
 ];
 
 const ODD: &str = "This save has a layout that is not known yet.";

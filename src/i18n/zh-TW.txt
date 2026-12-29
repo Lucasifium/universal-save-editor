@@ -13716,8 +13716,8 @@ Close the game first. Salt and gold are what you carry.
 datN.slv in the game's savedata folder (one file per character). Salt and gold are what the character carries. Devotion runs from 0 to 7, and -1 means you left that creed.
 = 遊戲 savedata 資料夾中的 datN.slv（每個角色一個檔案）。鹽和金幣為角色隨身攜帶的數量。虔誠度為 0 到 7，-1 表示你已背離該信條。
 
-<name>.sav (Shadow of Chernobyl, Clear Sky) or <name>.scop (Call of Pripyat) from the game's savedgames folder. Money, rank and reputation, how many supplies and ammo boxes you carry, and how worn your weapons and suits are. Close the game first.
-= 遊戲 savedgames 資料夾中的 <name>.sav（Shadow of Chernobyl、Clear Sky）或 <name>.scop（Call of Pripyat）。金錢、等級和聲望，攜帶的補給品和彈藥盒數量，以及武器和防護服的磨損程度。請先關閉遊戲。
+<name>.sav (Shadow of Chernobyl, Lost Alpha, Clear Sky) or <name>.scop (Call of Pripyat) from the game's savedgames folder. Money, rank and reputation, how many supplies and ammo boxes you carry, and how worn your weapons and suits are. Close the game first.
+= 遊戲 savedgames 資料夾中的 <name>.sav（Shadow of Chernobyl、Lost Alpha、Clear Sky）或 <name>.scop（Call of Pripyat）。金錢、等級和聲望，攜帶的補給品和彈藥盒數量，以及武器和防護服的磨損程度。請先關閉遊戲。
 
 Close the game first. New supplies and ammo boxes go into the backpack, and what you wear or have in a slot stays.
 = 請先關閉遊戲。新增的補給品和彈藥盒會放進背包，穿戴中或裝在欄位裡的物品保持不變。
@@ -35474,8 +35474,8 @@ Story progress
 A PlayStation 2 save: the game's save file of the save folder (.psu, .psv or a memory card), Budokai Tenkaichi 2 or Sparking! NEO. Your zeni, every character and form you can unlock, and the count of every Z-item and Dragon Ball.
 = PlayStation 2存檔：存檔資料夾中的遊戲存檔檔案（.psu、.psv或記憶卡），適用於龍珠Z Budokai Tenkaichi 2或Sparking! NEO。可編輯澤尼、所有可解鎖的角色和形態，以及每個Z物品和龍珠的數量。
 
-A PlayStation 2 save: the game's save file of the save folder (.psu, .psv or a memory card), USA or Europe release. Macca and the playthrough cycle, the protagonist's and each demon's level, experience, HP, MP, stats and skills, the stock of every item and gem, and the special items.
-= PlayStation 2存檔：存檔資料夾中的遊戲存檔檔案（.psu、.psv或記憶卡），適用於美版和歐版。可編輯瑪卡和周目數、主角和每隻惡魔的等級、經驗、HP、MP、屬性和技能、每個道具和寶石的數量，以及特殊物品。
+A PlayStation 2 save: the game's save file of the save folder (.psu, .psv or a memory card), USA, Europe or Japanese Maniax release. Macca and the playthrough cycle, the protagonist's and each demon's level, experience, HP, MP, stats and skills, the stock of every item and gem, and the special items.
+= PlayStation 2存檔：存檔資料夾中的遊戲存檔檔案（.psu、.psv或記憶卡），適用於美版、歐版和日版Maniax。可編輯瑪卡和周目數、主角和每隻惡魔的等級、經驗、HP、MP、屬性和技能、每個道具和寶石的數量，以及特殊物品。
 
 A PlayStation 2 save: the game's save file of the save folder (.psu, .psv or a memory card), with up to 16 slots. Each slot's clear count, the Bouncer Points of Sion, Volt and Kou, their stat levels and skills, the unlocked stages, characters and costumes, and the survival mode records.
 = PlayStation 2存檔：存檔資料夾中的遊戲存檔檔案（.psu、.psv或記憶卡），最多16個存檔位。每個存檔位的通關次數、Sion、Volt和Kou的保鏢點數、屬性等級和技能、已解鎖的關卡、角色和服裝，以及生存模式的記錄。
@@ -35588,8 +35588,8 @@ Close the emulator first. The game keeps no checksum. A skill is learned by each
 Close the emulator first. The save file holds 16 slots; only the used ones are listed. The game ranks each fighter from the Bouncer Points spent on stats and skills, so the rank and the points spent are written again when you change a stat or a skill; each changed slot's checksum is written again too.
 = 請先關閉模擬器。存檔檔案包含16個存檔位，只列出已使用的。遊戲根據花在屬性和技能上的保鏢點數給每位角色評級，因此修改屬性或技能時，評級和已花費點數會重新寫入；每個被修改存檔位的總和檢查碼也會重新寫入。
 
-Close the emulator first. This reads the USA and European saves; the game keeps no checksum. A demon's own identity, its resistances and the magatama are not edited here; item stocks are capped at 99.
-= 請先關閉模擬器。支援美版和歐版存檔，遊戲沒有總和檢查碼。惡魔本身的種類、抗性和勾玉在此不可編輯；道具庫存上限為99。
+Close the emulator first. This reads the USA and European saves and the Japanese Maniax edition; the game keeps no checksum. A demon's own identity, its resistances and the magatama are not edited here; item stocks are capped at 99.
+= 請先關閉模擬器。支援美版、歐版和日版Maniax存檔，遊戲沒有總和檢查碼。惡魔本身的種類、抗性和勾玉在此不可編輯；道具庫存上限為99。
 
 Collection menu
 = 收藏選單
@@ -38928,8 +38928,8 @@ Game screen: Kiryu's money, the hostess club's money and his experience. The sav
 Game screen: Lunar coins, coins collected and play time of a profile XML. Unlocks and logbook lists are in the Tree
 = 遊戲畫面：個人資料 XML 中的 Lunar coins、已收集的硬幣和遊戲時間。解鎖項和日誌清單在樹狀檢視中
 
-Game screen: Macca and the playthrough cycle, the protagonist's and each demon's level, experience, HP, MP, stats and skills, the stock of every item and gem, and the special items. USA and Europe saves
-= 遊戲畫面：Macca 和周目數，主角及每隻惡魔的等級、經驗、HP、MP、屬性和技能，每種物品和寶石的庫存，以及特殊物品。適用於美版和歐版存檔
+Game screen: Macca and the playthrough cycle, the protagonist's and each demon's level, experience, HP, MP, stats and skills, the stock of every item and gem, and the special items. USA, Europe and Japanese Maniax saves
+= 遊戲畫面：Macca 和周目數，主角及每隻惡魔的等級、經驗、HP、MP、屬性和技能，每種物品和寶石的庫存，以及特殊物品。適用於美版、歐版和日版Maniax存檔
 
 Game screen: Raw Whalebone, runes, and bolts, bullets, grenades, spring razors and stun mines (each up to what the player can carry), plus the map and how many bonecharm traits are learned, for Dishonored 2. checkpoint.dat is unpacked and packed again with its check value on save; game.details opens as values (chapter, chaos level…)
 = 遊戲畫面（Dishonored 2）：Raw Whalebone、符文，以及弩箭、子彈、手雷、彈簧剃刀和眩暈地雷（均可補至玩家的攜帶上限），另有地圖和已學會的骨符特性數量。checkpoint.dat 會解包，並在儲存時連同校驗值重新打包；game.details 以數值形式開啟（章節、混亂等級…）
@@ -78788,9 +78788,6 @@ Awesomeness level
 Background
 = 背景
 
-Boxers
-= 拳擊手
-
 Bronze cups
 = 銅杯
 
@@ -78799,9 +78796,6 @@ CampaignSave0 (or a DLC campaign save) from the game's save folder. Whether each
 
 CampaignSave0 (title id 01009B900401E000)
 = CampaignSave0（遊戲 ID 01009B900401E000）
-
-Championship
-= 錦標賽
 
 Diamond cups
 = 鑽石杯
@@ -80947,6 +80941,138 @@ systemData (title id 01007AD00013E000)
 wiiking2.sav (title id 01002DA013484000)
 = wiiking2.sav（title id 01002DA013484000）
 
+Vanger
+= Vanger
+
+saveNN.dat in the game's savegame folder. Close the game first.
+= 遊戲 savegame 資料夾中的 saveNN.dat。請先關閉遊戲。
+
+Beebs
+= Beebs
+
+Dominance
+= 支配力
+
+Vangers destroyed
+= 擊毀的 Vanger
+
+The SaveData file in the game's save folder. Close the game first.
+= 遊戲存檔資料夾中的 SaveData 檔案。請先關閉遊戲。
+
+Coins given to Cindy
+= 送給辛蒂的硬幣
+
+saveN.bin or autosave.bin in the game's saves folder. Close the game first.
+= 遊戲 saves 資料夾中的 saveN.bin 或 autosave.bin。請先關閉遊戲。
+
+Mauser pistol
+= 毛瑟手槍
+
+MP40
+= MP40
+
+Blunderbuss
+= 喇叭槍
+
+Small grenade
+= 小型手榴彈
+
+Panzerfaust
+= 鐵拳
+
+Mine detector
+= 探雷器
+
+Dorje
+= 金剛杵
+
+main.sav in AppData\LocalLow\Witch Beam\Unpacking. Close the game first.
+= AppData\LocalLow\Witch Beam\Unpacking 中的 main.sav。請先關閉遊戲。
+
+The file starting with _ in one of the STE folders the game keeps, a folder for each save. Close the game first.
+= 遊戲 STE 資料夾(每個存檔一個)中以 _ 開頭的檔案。請先關閉遊戲。
+
+Game screen: health, weapon skills and items of every hero in the party
+= 遊戲畫面：隊伍中每位英雄的生命值、武器技能和物品
+
+Game screen: coins given to Cindy in every slot, and the stars of every level
+= 遊戲畫面：每個欄位送給辛蒂的硬幣，以及每一關的星星
+
+Game screen: the stickers you have earned
+= 遊戲畫面：已獲得的貼紙
+
+Game screen: beebs, luck and dominance
+= 遊戲畫面：beebs、幸運和支配力
+
+Sticker 1
+= 貼紙 1
+
+Sticker 2
+= 貼紙 2
+
+Sticker 3
+= 貼紙 3
+
+Sticker 4
+= 貼紙 4
+
+Sticker 5
+= 貼紙 5
+
+Sticker 6
+= 貼紙 6
+
+Sticker 7
+= 貼紙 7
+
+Sticker 8
+= 貼紙 8
+
+Sticker 9
+= 貼紙 9
+
+Sticker 10
+= 貼紙 10
+
+Sticker 11
+= 貼紙 11
+
+Sticker 12
+= 貼紙 12
+
+Sticker 13
+= 貼紙 13
+
+Sticker 14
+= 貼紙 14
+
+Sticker 15
+= 貼紙 15
+
+Sticker 16
+= 貼紙 16
+
+Sticker 17
+= 貼紙 17
+
+Sticker 18
+= 貼紙 18
+
+Sticker 19
+= 貼紙 19
+
+Sticker 20
+= 貼紙 20
+
+Sticker 21
+= 貼紙 21
+
+Sticker 22
+= 貼紙 22
+
+Sticker 23
+= 貼紙 23
+
 Game screen: food, wood, stone and gold of every player, in Age of Empires and The Rise of Rome
 = 遊戲畫面：Age of Empires 和 The Rise of Rome 中每個玩家的食物、木材、石頭和黃金
 
@@ -81528,11 +81654,125 @@ Magic keys
 Talons
 = 爪幣
 
-Jewels
-= 珠寶
-
 Raises every alchemy ingredient to 99, the most the game lets you carry.
 = 將每種鍊金材料提升到 99，即遊戲允許攜帶的上限。
+
+Call sign
+= 呼號
+
+Waves flown
+= 已飛波次
+
+Flagship
+= 旗艦
+
+Close the game first. Fuel and crew go up to what the ship has room for.
+= 請先關閉遊戲。燃料和船員的上限取決於飛船的容量。
+
+Ship name
+= 飛船名稱
+
+Crew pods
+= 船員艙
+
+Fuel tanks
+= 燃料箱
+
+High-efficiency fuel systems
+= 高效燃料系統
+
+Your house
+= 你的家族
+
+Plots
+= 陰謀
+
+In the church
+= 屬於教會
+
+Infantry
+= 步兵
+
+Knights
+= 騎士
+
+Ballistae
+= 弩砲
+
+Catapults
+= 投石機
+
+Siege towers
+= 攻城塔
+
+Territories
+= 領地
+
+Castle built (%)
+= 城堡完成度 (%)
+
+Close the game first. Armor goes up to what each 'Mech or vehicle was built with.
+= 請先關閉遊戲。裝甲最高為各機甲或車輛出廠時的數值。
+
+Resource points
+= 資源點數
+
+Armor of the 'Mechs
+= 機甲裝甲
+
+Center torso
+= 中央軀幹
+
+Left torso
+= 左側軀幹
+
+Right torso
+= 右側軀幹
+
+Rear center torso
+= 中央軀幹背部
+
+Rear left torso
+= 左側軀幹背部
+
+Rear right torso
+= 右側軀幹背部
+
+Armor of the vehicles
+= 車輛裝甲
+
+Front
+= 正面
+
+Left side
+= 左側
+
+Right side
+= 右側
+
+Rear
+= 背面
+
+The memory card file of an emulator, or one save taken from it. You can change coins and energy.
+= 模擬器的記憶卡檔案，或從中取出的單一存檔。可以修改金幣和能量。
+
+Game screen: lives, health, ammo and weapons
+= 遊戲畫面：生命數、生命值、彈藥和武器
+
+Game screen: food, timber, iron and gold, the difficulty, and your relations with the other houses
+= 遊戲畫面：食物、木材、鐵和黃金、難度，以及與其他家族的關係
+
+Game screen: resource points, the skills of your pilots, and the armor of every 'Mech and vehicle
+= 遊戲畫面：資源點數、駕駛員技能，以及每台機甲和車輛的裝甲
+
+Game screen: money, mega bombs, shields and ship energy
+= 遊戲畫面：金錢、超級炸彈、護盾和飛船能量
+
+Game screen: the fuel and crew of your flagship
+= 遊戲畫面：旗艦的燃料和船員
+
+Game screen: coins and energy
+= 遊戲畫面：金幣和能量
 
 Game screen: gold, HP and MP
 = 遊戲畫面：金幣、HP 和 MP
