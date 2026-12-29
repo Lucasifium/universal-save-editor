@@ -1,0 +1,30 @@
+name = "Tale of Immortal"
+tab = "Cultivator"
+accent = [120, 170, 140]
+markers = ["/allUnit", "/curUnitIndexNum"]
+subtitle = 'The .cache files of a save, in %USERPROFILE%\AppData\LocalLow\guigugame\guigubahuang\Steam\CacheData. Open them one at a time: the screen shows on the one that holds the characters. Your cultivator is the first of them. Close the game first.'
+tiles = [
+    ["Spirit stones", "/allUnit/**/?q/z/allProps/=?w~11=10001/w/2"],
+]
+
+[[sections]]
+title = "Condition"
+rows = [
+    ["Health", "/allUnit/**/q/l"],
+    ["Max health", "/allUnit/**/q/z"],
+    ["Energy", "/allUnit/**/q/5"],
+    ["Max energy", "/allUnit/**/q/6"],
+    ["Mood", "/allUnit/**/q/qx"],
+    ["Max mood", "/allUnit/**/q/qc"],
+]
+
+[[sections]]
+title = "Attributes"
+rows = [
+    ["Attack", "/allUnit/**/q/1"],
+    ["Defence", "/allUnit/**/q/2"],
+    ["Luck", "/allUnit/**/q/4"],
+    ["Comprehension", "/allUnit/**/q/k"],
+    ["Charm", "/allUnit/**/q/i"],
+    ["Reputation", "/allUnit/**/q/a"],
+]
