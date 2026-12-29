@@ -70388,6 +70388,213 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 {0}: bonuses
 = {0}: bonuslar
 
+AC60000.sl2 from %APPDATA%\\ArmoredCore6\\<SteamID>. COAM, loghunt points and the best rank of each replay mission. Close the game first and let Steam Cloud finish.
+= %APPDATA%\ArmoredCore6\<SteamID> içindeki AC60000.sl2. COAM, kayıt avı puanları ve tekrar oynanabilen her görevin en iyi derecesi. Önce oyunu kapat ve Steam Cloud'un bitmesini bekle.
+
+SpSave_v2_<n>.sgd from Steam\\userdata\\<id>\\209000\\remote. Experience, level and difficulty. Close the game first and let Steam Cloud finish.
+= Steam\userdata\<id>\209000\remote içindeki SpSave_v2_<n>.sgd. Deneyim, seviye ve zorluk. Önce oyunu kapat ve Steam Cloud'un bitmesini bekle.
+
+Saves from Saved Games\\Quantic Dream\\Detroit Become Human. A checkpoint has how the characters get along, from -100 to 100, and what has happened so far. Options.qdsav has the Extras menu and the magazines you have read. Close the game first.
+= Saved Games\Quantic Dream\Detroit Become Human içindeki kayıtlar. Bir kontrol noktasında karakterlerin arasının nasıl olduğu (-100 ile 100 arası) ve şimdiye kadar olanlar bulunur. Options.qdsav dosyasında Ekstralar menüsü ve okunan dergiler bulunur. Önce oyunu kapat.
+
+Save files from Documents\\Marvel's Spider-Man 2. Skill points and tech parts. Close the game first.
+= Documents\Marvel's Spider-Man 2 içindeki kayıtlar. Beceri puanları ve teknoloji parçaları. Önce oyunu kapat.
+
+Save files from Documents\\Marvel's Spider-Man Miles Morales. Experience, skill points, activity tokens and tech parts. Close the game first.
+= Documents\Marvel's Spider-Man Miles Morales içindeki kayıtlar. Deneyim, beceri puanları, etkinlik jetonları ve teknoloji parçaları. Önce oyunu kapat.
+
+Save files from Documents\\Marvel's Spider-Man Remastered. Experience, skill points and tokens. Close the game first.
+= Documents\Marvel's Spider-Man Remastered içindeki kayıtlar. Deneyim, beceri puanları ve jetonlar. Önce oyunu kapat.
+
+save_<id>.sav from %APPDATA%\\Games By Malcs\\Melvor Idle 2. Gold and other currencies, skill experience and the items in your bank. The total level follows. Close the game first.
+= %APPDATA%\Games By Malcs\Melvor Idle 2 içindeki save_<id>.sav. Altın ve diğer para birimleri, beceri deneyimi ve bankandaki eşyalar. Toplam seviye buna uyar. Önce oyunu kapat.
+
+gamedata.sav from Steam\\userdata\\<id>\\241930\\remote. Level, experience, ability points and Mirian for both games in the file. Close the game first and let Steam Cloud finish.
+= Steam\userdata\<id>\241930\remote içindeki gamedata.sav. Dosyadaki iki oyunun seviyesi, deneyimi, yetenek puanları ve Mirian miktarı. Önce oyunu kapat ve Steam Cloud'un bitmesini bekle.
+
+World saves from %LOCALAPPDATA%\\RSDragonwilds\\Saved\\SaveGames. What lies in chests and the custom difficulty settings. Close the game first.
+= %LOCALAPPDATA%\RSDragonwilds\Saved\SaveGames içindeki dünya kayıtları. Sandıkların içindekiler ve özel zorluk ayarları. Önce oyunu kapat.
+
+World files (.db) from %APPDATA%\\Axolot Games\\Scrap Mechanic\\User\\User_<id>\\Save. How many of each item you carry and keep in chests. Tools are left alone. Close the game first.
+= %APPDATA%\Axolot Games\Scrap Mechanic\User\User_<id>\Save içindeki dünya dosyaları (.db). Taşıdığın ve sandıklarda tuttuğun her eşyanın sayısı. Aletlere dokunulmaz. Önce oyunu kapat.
+
+SaveGameData files from %LOCALAPPDATA%\\SilentHill2\\Saved\\SaveGames. Health, drinks, syringes and ammunition. You can change an amount once you have picked up at least one. Close the game first.
+= %LOCALAPPDATA%\SilentHill2\Saved\SaveGames içindeki SaveGameData dosyaları. Sağlık, içecekler, şırıngalar ve mühimmat. Bir miktarı, en az bir tane topladıktan sonra değiştirebilirsin. Önce oyunu kapat.
+
+Player.sav from %LOCALAPPDATA%\\SurrounDead\\Saved\\SaveGames\\<slot>. Level, skill points, passive skills and needs. Close the game first.
+= %LOCALAPPDATA%\SurrounDead\Saved\SaveGames\<slot> içindeki Player.sav. Seviye, beceri puanları, pasif beceriler ve ihtiyaçlar. Önce oyunu kapat.
+
+COAM
+= COAM
+
+Loghunt points
+= Kayıt avı puanları
+
+Connor and Hank
+= Connor ve Hank
+
+Kara and Alice
+= Kara ve Alice
+
+Connor: software instability
+= Connor: yazılım kararsızlığı
+
+Connor and Amanda
+= Connor ve Amanda
+
+Kara and Luther
+= Kara ve Luther
+
+Markus and North
+= Markus ve North
+
+Markus and Josh
+= Markus ve Josh
+
+Markus and Simon
+= Markus ve Simon
+
+Markus: standing in Jericho
+= Markus: Jericho'daki itibar
+
+Public opinion
+= Kamuoyu
+
+Bonus points spent
+= Harcanan bonus puanları
+
+Picture {0}
+= Resim {0}
+
+Artwork
+= Çizimler
+
+Artwork {0}
+= Çizim {0}
+
+Making of
+= Yapım aşaması
+
+Video {0}
+= Video {0}
+
+Soundtrack
+= Film müziği
+
+Track {0}
+= Parça {0}
+
+Read
+= Okundu
+
+Magazine {0}
+= Dergi {0}
+
+Tech parts
+= Teknoloji parçaları
+
+Activity tokens
+= Etkinlik jetonları
+
+Crime tokens
+= Suç jetonları
+
+Base tokens
+= Üs jetonları
+
+Backpack tokens
+= Sırt çantası jetonları
+
+Landmark tokens
+= Simge yapı jetonları
+
+Research tokens
+= Araştırma jetonları
+
+Mirian
+= Mirian
+
+Game 1
+= Oyun 1
+
+Game 2
+= Oyun 2
+
+No building stability
+= Yapı dengesi yok
+
+All building pieces unlocked
+= Tüm yapı parçaları açık
+
+All crafting recipes unlocked
+= Tüm üretim tarifleri açık
+
+Building cost (times)
+= İnşa maliyeti (çarpan)
+
+Crafting cost (times)
+= Üretim maliyeti (çarpan)
+
+Processing speed (times)
+= İşleme hızı (çarpan)
+
+Peaceful enemies
+= Barışçıl düşmanlar
+
+Containers
+= Kaplar
+
+James
+= James
+
+Heavy bleeding
+= Ağır kanama
+
+Broken bone
+= Kırık kemik
+
+Passive skill levels
+= Pasif beceri seviyeleri
+
+Passive skill experience
+= Pasif beceri deneyimi
+
+Game screen: COAM, loghunt points and the best rank of each replay mission
+= Oyun ekranı: COAM, kayıt avı puanları ve tekrar oynanabilen her görevin en iyi derecesi
+
+Game screen: experience, level and difficulty
+= Oyun ekranı: deneyim, seviye ve zorluk
+
+Game screen: how the characters get along, what has happened in the story, the bonus points, everything in the Extras menu and the magazines you have read
+= Oyun ekranı: karakterlerin arası, hikâyede olanlar, bonus puanları, Ekstralar menüsünün tamamı ve okunan dergiler
+
+Game screen: skill points and tech parts
+= Oyun ekranı: beceri puanları ve teknoloji parçaları
+
+Game screen: experience, skill points and tokens
+= Oyun ekranı: deneyim, beceri puanları ve jetonlar
+
+Game screen: experience, skill points, activity tokens and tech parts
+= Oyun ekranı: deneyim, beceri puanları, etkinlik jetonları ve teknoloji parçaları
+
+Game screen: gold and the other currencies, skill experience and the items in the bank
+= Oyun ekranı: altın ve diğer para birimleri, beceri deneyimi ve bankadaki eşyalar
+
+Game screen: level, experience, ability points and Mirian
+= Oyun ekranı: seviye, deneyim, yetenek puanları ve Mirian
+
+Game screen: what lies in the chests, and the custom difficulty settings
+= Oyun ekranı: sandıkların içindekiler ve özel zorluk ayarları
+
+Game screen: how many of each item you carry and keep in chests
+= Oyun ekranı: taşıdığın ve sandıklarda tuttuğun her eşyanın sayısı
+
+Game screen: health, health drinks, syringes, ammunition and what is loaded
+= Oyun ekranı: sağlık, içecekler, şırıngalar, mühimmat ve şarjördekiler
+
+Game screen: level, skill points, passive skills, health and needs
+= Oyun ekranı: seviye, beceri puanları, pasif beceriler, sağlık ve ihtiyaçlar
+
 SaveGame files from %LOCALAPPDATA%\Breathedge\Saved\SaveGames. Close the game first.
 = %LOCALAPPDATA%\Breathedge\Saved\SaveGames klasöründeki SaveGame. Önce oyunu kapatın.
 
