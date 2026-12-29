@@ -35,7 +35,6 @@
 - New game: Super Meat Boy 3D (each level's light and dark completion, bandage and deaths).
 - New game: Tales of the Abyss (PlayStation 2) (Gald, level and experience of every character, HP and TP, and items).
 - New game: The Adventures of Sir Kicksalot (every skill's rank).
-- New game: The Legend of Zelda: Phantom Hourglass (DS, emulator saves) (rupees, hearts, and bombs and arrows).
 - New game: Tormented Souls (item counts, loaded ammo, saves made and enemies killed).
 - New game: Unbox the Room (levels completed, last level and plush toys).
 - New game: Yarn Guardians (cookies, fish and the health of the cats).

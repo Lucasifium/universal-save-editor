@@ -38,7 +38,6 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Suikoden Tactics (PlayStation 2)", "rpg"),
     ("Suikoden V (PlayStation 2)", "rpg"),
     ("Tales of the Abyss (PlayStation 2)", "rpg"),
-    ("The Legend of Zelda: Phantom Hourglass (DS, emulator saves)", "action"),
     ("The Long Return", "action"),
     ("Wonderland Adventures", "action"),
     ("Journey", "action"),

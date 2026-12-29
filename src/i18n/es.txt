@@ -72627,15 +72627,6 @@ Game screen: gil and HP and MP
 A Game Boy Advance save from an emulator or a cartridge. You can change gil and HP and MP.
 = Una partida de Game Boy Advance de un emulador o de un cartucho. Se puede cambiar: Gil, PV y PM.
 
-Game screen: rupees, hearts, and bombs and arrows
-= Pantalla del juego: rupias, corazones, bombas y flechas
-
-A Nintendo DS save from an emulator or a cartridge. You can change rupees, hearts, and bombs and arrows.
-= Una partida de Nintendo DS de un emulador o de un cartucho. Se puede cambiar: rupias, corazones, bombas y flechas.
-
-Bombchu bag
-= Bolsa de bombchus
-
 Game screen: gold, lumber, and rucksack size
 = Pantalla del juego: oro, madera, tamaño de la mochila
 
@@ -72833,3 +72824,99 @@ Ima
 
 Gold nuggets collected
 = Pepitas de oro recogidas
+
+<save>.vms or .dci
+= <save>.vms o .dci
+
+Final Fantasy: Slot 1
+= Final Fantasy: Ranura 1
+
+Final Fantasy: Slot 1: characters
+= Final Fantasy: Ranura 1: personajes
+
+Final Fantasy: Slot 2
+= Final Fantasy: Ranura 2
+
+Final Fantasy: Slot 2: characters
+= Final Fantasy: Ranura 2: personajes
+
+Final Fantasy: Slot 3
+= Final Fantasy: Ranura 3
+
+Final Fantasy: Slot 3: characters
+= Final Fantasy: Ranura 3: personajes
+
+Final Fantasy II: Slot 1
+= Final Fantasy II: Ranura 1
+
+Final Fantasy II: Slot 1: characters
+= Final Fantasy II: Ranura 1: personajes
+
+Final Fantasy II: Slot 2
+= Final Fantasy II: Ranura 2
+
+Final Fantasy II: Slot 2: characters
+= Final Fantasy II: Ranura 2: personajes
+
+Final Fantasy II: Slot 3
+= Final Fantasy II: Ranura 3
+
+Final Fantasy II: Slot 3: characters
+= Final Fantasy II: Ranura 3: personajes
+
+Slot 1: Hand moves
+= Ranura 1: Técnicas de mano
+
+Slot 1: Leg moves
+= Ranura 1: Técnicas de pierna
+
+Slot 1: Throws
+= Ranura 1: Técnicas de lanzamiento
+
+Slot 1: Capsule toys
+= Ranura 1: Juguetes de cápsula
+
+Slot 2: Hand moves
+= Ranura 2: Técnicas de mano
+
+Slot 2: Leg moves
+= Ranura 2: Técnicas de pierna
+
+Slot 2: Throws
+= Ranura 2: Técnicas de lanzamiento
+
+Slot 2: Capsule toys
+= Ranura 2: Juguetes de cápsula
+
+Slot 3: Hand moves
+= Ranura 3: Técnicas de mano
+
+Slot 3: Leg moves
+= Ranura 3: Técnicas de pierna
+
+Slot 3: Throws
+= Ranura 3: Técnicas de lanzamiento
+
+Slot 3: Capsule toys
+= Ranura 3: Juguetes de cápsula
+
+Slot 4: Hand moves
+= Ranura 4: Técnicas de mano
+
+Slot 4: Leg moves
+= Ranura 4: Técnicas de pierna
+
+Slot 4: Throws
+= Ranura 4: Técnicas de lanzamiento
+
+Slot 4: Capsule toys
+= Ranura 4: Juguetes de cápsula
+
+Slot 4: characters
+= Ranura 4: personajes
+
+Slot 4: items
+= Ranura 4: objetos
+
+the save folder on a PlayStation 2 card, or <game>.gci
+= la carpeta de la partida en una tarjeta de PlayStation 2 o <game>.gci

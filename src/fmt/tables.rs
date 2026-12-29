@@ -60,7 +60,6 @@ const TEXTS: &[&str] = &[
     include_str!("tables/mega_man_zero_3.txt"),
     include_str!("tables/mega_man_zx.txt"),
     include_str!("tables/onimusha_2.txt"),
-    include_str!("tables/phantom_hourglass.txt"),
     include_str!("tables/suikoden_3.txt"),
     include_str!("tables/suikoden_5.txt"),
     include_str!("tables/suikoden_tactics.txt"),

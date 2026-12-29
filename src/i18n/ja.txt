@@ -72627,15 +72627,6 @@ Game screen: gil and HP and MP
 A Game Boy Advance save from an emulator or a cartridge. You can change gil and HP and MP.
 = ゲームボーイアドバンスのセーブデータ（エミュレーター、またはカートリッジから取り出したもの）。変更できる項目：ギル、HPとMP。
 
-Game screen: rupees, hearts, and bombs and arrows
-= ゲーム画面：ルピー、ハート、バクダンと矢
-
-A Nintendo DS save from an emulator or a cartridge. You can change rupees, hearts, and bombs and arrows.
-= ニンテンドーDSのセーブデータ（エミュレーター、またはカートリッジから取り出したもの）。変更できる項目：ルピー、ハート、バクダンと矢。
-
-Bombchu bag
-= ボムチュウ袋
-
 Game screen: gold, lumber, and rucksack size
 = ゲーム画面：ゴールド、木材、リュックの大きさ
 
@@ -72833,3 +72824,99 @@ Ima
 
 Gold nuggets collected
 = 集めた金塊
+
+<save>.vms or .dci
+= <save>.vms または .dci
+
+Final Fantasy: Slot 1
+= Final Fantasy: スロット 1
+
+Final Fantasy: Slot 1: characters
+= Final Fantasy: スロット 1: キャラクター
+
+Final Fantasy: Slot 2
+= Final Fantasy: スロット 2
+
+Final Fantasy: Slot 2: characters
+= Final Fantasy: スロット 2: キャラクター
+
+Final Fantasy: Slot 3
+= Final Fantasy: スロット 3
+
+Final Fantasy: Slot 3: characters
+= Final Fantasy: スロット 3: キャラクター
+
+Final Fantasy II: Slot 1
+= Final Fantasy II: スロット 1
+
+Final Fantasy II: Slot 1: characters
+= Final Fantasy II: スロット 1: キャラクター
+
+Final Fantasy II: Slot 2
+= Final Fantasy II: スロット 2
+
+Final Fantasy II: Slot 2: characters
+= Final Fantasy II: スロット 2: キャラクター
+
+Final Fantasy II: Slot 3
+= Final Fantasy II: スロット 3
+
+Final Fantasy II: Slot 3: characters
+= Final Fantasy II: スロット 3: キャラクター
+
+Slot 1: Hand moves
+= スロット 1: 手技
+
+Slot 1: Leg moves
+= スロット 1: 足技
+
+Slot 1: Throws
+= スロット 1: 投げ技
+
+Slot 1: Capsule toys
+= スロット 1: ガチャガチャ
+
+Slot 2: Hand moves
+= スロット 2: 手技
+
+Slot 2: Leg moves
+= スロット 2: 足技
+
+Slot 2: Throws
+= スロット 2: 投げ技
+
+Slot 2: Capsule toys
+= スロット 2: ガチャガチャ
+
+Slot 3: Hand moves
+= スロット 3: 手技
+
+Slot 3: Leg moves
+= スロット 3: 足技
+
+Slot 3: Throws
+= スロット 3: 投げ技
+
+Slot 3: Capsule toys
+= スロット 3: ガチャガチャ
+
+Slot 4: Hand moves
+= スロット 4: 手技
+
+Slot 4: Leg moves
+= スロット 4: 足技
+
+Slot 4: Throws
+= スロット 4: 投げ技
+
+Slot 4: Capsule toys
+= スロット 4: ガチャガチャ
+
+Slot 4: characters
+= スロット 4: キャラクター
+
+Slot 4: items
+= スロット 4: アイテム
+
+the save folder on a PlayStation 2 card, or <game>.gci
+= PlayStation 2メモリーカード内のセーブフォルダー、または<game>.gci

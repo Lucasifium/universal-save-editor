@@ -1948,8 +1948,8 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 |---|---|
 | .hack (PlayStation 2) | *Party*: play time, unlocked servers, each party member's class, level, experience, money, affection and stats, and the items in Elf's Haven. Works with .hack//Infection, Mutation, Outbreak and Quarantine, where each `dhdata` file is one slot. Saves can be `.psu`, `.psv` or memory card files. |
 | .hack//G.U. (PlayStation 2) | *Party*: level, experience, GP, HP, SP, attack, defense and elements for Haseo and everyone who joins the party. Works with Rebirth, Reminisce and Redemption, where each `data` file is one slot. |
-| Dark Cloud 2 | *Weapons*: gilda and level and stats of the equipped weapons. |
 | Dark Cloud | *Adventure*: gilda, HP and defense of the six characters, the bag, the storage and the stats of every weapon. |
+| Dark Cloud 2 | *Weapons*: gilda and level and stats of the equipped weapons. |
 | Dead or Alive 2 (PlayStation 2) | *General*: points, games played, play time and play counts, the unlocked characters and menus, each fighter's unlocked costumes and story completions, and the count of every collection item. USA, Europe and Japan. |
 | Dead to Rights | *Movies*: chapters, movies, and minigames. |
 | Def Jam Vendetta | *Fighters*: money, unlocked fighters, and stages. |
@@ -2071,14 +2071,16 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>GameCube</strong> (18)</summary>
+<summary><strong>GameCube</strong> (20)</summary>
 
 | Game | Screen |
 |---|---|
+| Dead to Rights | *Movies*: chapters, movies, and minigames. |
 | Fire Emblem: Path of Radiance | *Army* (GameCube `.gci` saves): each slot's funds, bonus experience and fixed level-ups, every character's level, experience, battle record, stat gains, weapon experience and equipment, and the convoy. |
 | James Bond 007: Agent Under Fire | *Agent*: for each used slot the current mission, every mission's high score and medal, and the gold and platinum rewards. PlayStation 2 saves open too. |
 | Luigi's Mansion | *Luigi* (GameCube `.gci` saves): per slot the treasures, medals, Mario's items, gallery, boos, portrait ghosts and every mansion room's flags, plus the options. |
 | Medal of Honor Frontline | *Movies*: movies. |
+| Mega Man X: Command Mission | *Zenny*: Zenny and Force Metal energy. |
 | Paper Mario: The Thousand-Year Door | *Slots* (GameCube `.gci` saves of the NTSC and PAL discs): coins, Shine Sprites, Star Pieces, Mario's level, Star Points, HP, FP, BP and Star Power. |
 | Pokémon Colosseum | *Trainer* (GameCube `.gci` saves): money, Poké Coupons, the bag, and every Pokémon in the party and the PC: level, moves, held item, friendship, IVs, EVs and a Shadow Pokémon's heart gauge. |
 | Pokémon XD: Gale of Darkness | *Trainer* (GameCube `.gci` saves): money, Poké Coupons, the bag, Battle CDs, and every Pokémon in the party and the PC: level, moves, held item, friendship, IVs, EVs and a Shadow Pokémon's heart gauge. |
@@ -2206,7 +2208,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>Nintendo DS</strong> (11)</summary>
+<summary><strong>Nintendo DS</strong> (10)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2220,7 +2222,6 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Pokémon Mystery Dungeon: Red Rescue Team and Blue Rescue Team | Money, rank points, the level, IQ, HP, stats, experience and moves of every Pokémon in your friend areas, the bag, and how many of each item the storage holds. |
 | Solatorobo: Red the Hunter | Level, rings, P Crystals, Hunter Rank and quest points, every robot part, fuselage and racing craft, all quests, songs and theater scenes, and the library's counters. |
 | Sonic Rush | How far Sonic and Blaze have come, their lives, the Chaos Emeralds, Time Attack, the sound test and the best score of every act. |
-| The Legend of Zelda: Phantom Hourglass | *Items*: rupees, hearts, and bombs and arrows. |
 
 </details>
 

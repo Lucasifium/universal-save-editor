@@ -72625,15 +72625,6 @@ Game screen: gil and HP and MP
 A Game Boy Advance save from an emulator or a cartridge. You can change gil and HP and MP.
 = Сохранение Game Boy Advance из эмулятора или с картриджа. Можно изменить: Gil, HP и MP.
 
-Game screen: rupees, hearts, and bombs and arrows
-= Экран игры: рупии, сердца, бомбы и стрелы
-
-A Nintendo DS save from an emulator or a cartridge. You can change rupees, hearts, and bombs and arrows.
-= Сохранение Nintendo DS из эмулятора или с картриджа. Можно изменить: рупии, сердца, бомбы и стрелы.
-
-Bombchu bag
-= Сумка для бомбчу
-
 Game screen: gold, lumber, and rucksack size
 = Экран игры: золото, древесина, размер рюкзака
 
@@ -72831,3 +72822,99 @@ Ima
 
 Gold nuggets collected
 = Собрано самородков
+
+<save>.vms or .dci
+= <save>.vms или .dci
+
+Final Fantasy: Slot 1
+= Final Fantasy: Слот 1
+
+Final Fantasy: Slot 1: characters
+= Final Fantasy: Слот 1: персонажи
+
+Final Fantasy: Slot 2
+= Final Fantasy: Слот 2
+
+Final Fantasy: Slot 2: characters
+= Final Fantasy: Слот 2: персонажи
+
+Final Fantasy: Slot 3
+= Final Fantasy: Слот 3
+
+Final Fantasy: Slot 3: characters
+= Final Fantasy: Слот 3: персонажи
+
+Final Fantasy II: Slot 1
+= Final Fantasy II: Слот 1
+
+Final Fantasy II: Slot 1: characters
+= Final Fantasy II: Слот 1: персонажи
+
+Final Fantasy II: Slot 2
+= Final Fantasy II: Слот 2
+
+Final Fantasy II: Slot 2: characters
+= Final Fantasy II: Слот 2: персонажи
+
+Final Fantasy II: Slot 3
+= Final Fantasy II: Слот 3
+
+Final Fantasy II: Slot 3: characters
+= Final Fantasy II: Слот 3: персонажи
+
+Slot 1: Hand moves
+= Слот 1: Удары руками
+
+Slot 1: Leg moves
+= Слот 1: Удары ногами
+
+Slot 1: Throws
+= Слот 1: Броски
+
+Slot 1: Capsule toys
+= Слот 1: Игрушки из капсул
+
+Slot 2: Hand moves
+= Слот 2: Удары руками
+
+Slot 2: Leg moves
+= Слот 2: Удары ногами
+
+Slot 2: Throws
+= Слот 2: Броски
+
+Slot 2: Capsule toys
+= Слот 2: Игрушки из капсул
+
+Slot 3: Hand moves
+= Слот 3: Удары руками
+
+Slot 3: Leg moves
+= Слот 3: Удары ногами
+
+Slot 3: Throws
+= Слот 3: Броски
+
+Slot 3: Capsule toys
+= Слот 3: Игрушки из капсул
+
+Slot 4: Hand moves
+= Слот 4: Удары руками
+
+Slot 4: Leg moves
+= Слот 4: Удары ногами
+
+Slot 4: Throws
+= Слот 4: Броски
+
+Slot 4: Capsule toys
+= Слот 4: Игрушки из капсул
+
+Slot 4: characters
+= Слот 4: персонажи
+
+Slot 4: items
+= Слот 4: предметы
+
+the save folder on a PlayStation 2 card, or <game>.gci
+= папка сохранения на карте памяти PlayStation 2 или <game>.gci

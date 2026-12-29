@@ -72595,15 +72595,6 @@ Game screen: gil and HP and MP
 A Game Boy Advance save from an emulator or a cartridge. You can change gil and HP and MP.
 = 게임보이 어드밴스 세이브(에뮬레이터 또는 카트리지에서 꺼낸 파일). 바꿀 수 있는 값: Gil, HP와 MP.
 
-Game screen: rupees, hearts, and bombs and arrows
-= 게임 화면: 루피, 하트, 폭탄과 화살
-
-A Nintendo DS save from an emulator or a cartridge. You can change rupees, hearts, and bombs and arrows.
-= 닌텐도 DS 세이브(에뮬레이터 또는 카트리지에서 꺼낸 파일). 바꿀 수 있는 값: 루피, 하트, 폭탄과 화살.
-
-Bombchu bag
-= 봄츄 주머니
-
 Game screen: gold, lumber, and rucksack size
 = 게임 화면: 골드, 목재, 배낭 크기
 
@@ -72801,3 +72792,99 @@ Ima
 
 Gold nuggets collected
 = 모은 금덩이
+
+<save>.vms or .dci
+= <save>.vms 또는 .dci
+
+Final Fantasy: Slot 1
+= Final Fantasy: 슬롯 1
+
+Final Fantasy: Slot 1: characters
+= Final Fantasy: 슬롯 1: 캐릭터
+
+Final Fantasy: Slot 2
+= Final Fantasy: 슬롯 2
+
+Final Fantasy: Slot 2: characters
+= Final Fantasy: 슬롯 2: 캐릭터
+
+Final Fantasy: Slot 3
+= Final Fantasy: 슬롯 3
+
+Final Fantasy: Slot 3: characters
+= Final Fantasy: 슬롯 3: 캐릭터
+
+Final Fantasy II: Slot 1
+= Final Fantasy II: 슬롯 1
+
+Final Fantasy II: Slot 1: characters
+= Final Fantasy II: 슬롯 1: 캐릭터
+
+Final Fantasy II: Slot 2
+= Final Fantasy II: 슬롯 2
+
+Final Fantasy II: Slot 2: characters
+= Final Fantasy II: 슬롯 2: 캐릭터
+
+Final Fantasy II: Slot 3
+= Final Fantasy II: 슬롯 3
+
+Final Fantasy II: Slot 3: characters
+= Final Fantasy II: 슬롯 3: 캐릭터
+
+Slot 1: Hand moves
+= 슬롯 1: 손 기술
+
+Slot 1: Leg moves
+= 슬롯 1: 발 기술
+
+Slot 1: Throws
+= 슬롯 1: 던지기 기술
+
+Slot 1: Capsule toys
+= 슬롯 1: 캡슐 장난감
+
+Slot 2: Hand moves
+= 슬롯 2: 손 기술
+
+Slot 2: Leg moves
+= 슬롯 2: 발 기술
+
+Slot 2: Throws
+= 슬롯 2: 던지기 기술
+
+Slot 2: Capsule toys
+= 슬롯 2: 캡슐 장난감
+
+Slot 3: Hand moves
+= 슬롯 3: 손 기술
+
+Slot 3: Leg moves
+= 슬롯 3: 발 기술
+
+Slot 3: Throws
+= 슬롯 3: 던지기 기술
+
+Slot 3: Capsule toys
+= 슬롯 3: 캡슐 장난감
+
+Slot 4: Hand moves
+= 슬롯 4: 손 기술
+
+Slot 4: Leg moves
+= 슬롯 4: 발 기술
+
+Slot 4: Throws
+= 슬롯 4: 던지기 기술
+
+Slot 4: Capsule toys
+= 슬롯 4: 캡슐 장난감
+
+Slot 4: characters
+= 슬롯 4: 캐릭터
+
+Slot 4: items
+= 슬롯 4: 아이템
+
+the save folder on a PlayStation 2 card, or <game>.gci
+= PlayStation 2 메모리 카드 안의 세이브 폴더, 또는 <game>.gci

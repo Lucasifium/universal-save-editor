@@ -72629,15 +72629,6 @@ Game screen: gil and HP and MP
 A Game Boy Advance save from an emulator or a cartridge. You can change gil and HP and MP.
 = Ein Game-Boy-Advance-Spielstand aus einem Emulator oder von einem Modul. Änderbar sind: Gil, HP und MP.
 
-Game screen: rupees, hearts, and bombs and arrows
-= Spielansicht: Rubine, Herzen, Bomben und Pfeile
-
-A Nintendo DS save from an emulator or a cartridge. You can change rupees, hearts, and bombs and arrows.
-= Ein Nintendo-DS-Spielstand aus einem Emulator oder von einem Modul. Änderbar sind: Rubine, Herzen, Bomben und Pfeile.
-
-Bombchu bag
-= Krabbelminentasche
-
 Game screen: gold, lumber, and rucksack size
 = Spielansicht: Gold, Holz, Größe des Rucksacks
 
@@ -72835,3 +72826,99 @@ Ima
 
 Gold nuggets collected
 = Gesammelte Goldnuggets
+
+<save>.vms or .dci
+= <save>.vms oder .dci
+
+Final Fantasy: Slot 1
+= Final Fantasy: Speicherplatz 1
+
+Final Fantasy: Slot 1: characters
+= Final Fantasy: Speicherplatz 1: Figuren
+
+Final Fantasy: Slot 2
+= Final Fantasy: Speicherplatz 2
+
+Final Fantasy: Slot 2: characters
+= Final Fantasy: Speicherplatz 2: Figuren
+
+Final Fantasy: Slot 3
+= Final Fantasy: Speicherplatz 3
+
+Final Fantasy: Slot 3: characters
+= Final Fantasy: Speicherplatz 3: Figuren
+
+Final Fantasy II: Slot 1
+= Final Fantasy II: Speicherplatz 1
+
+Final Fantasy II: Slot 1: characters
+= Final Fantasy II: Speicherplatz 1: Figuren
+
+Final Fantasy II: Slot 2
+= Final Fantasy II: Speicherplatz 2
+
+Final Fantasy II: Slot 2: characters
+= Final Fantasy II: Speicherplatz 2: Figuren
+
+Final Fantasy II: Slot 3
+= Final Fantasy II: Speicherplatz 3
+
+Final Fantasy II: Slot 3: characters
+= Final Fantasy II: Speicherplatz 3: Figuren
+
+Slot 1: Hand moves
+= Speicherplatz 1: Handtechniken
+
+Slot 1: Leg moves
+= Speicherplatz 1: Beintechniken
+
+Slot 1: Throws
+= Speicherplatz 1: Wurftechniken
+
+Slot 1: Capsule toys
+= Speicherplatz 1: Kapselspielzeug
+
+Slot 2: Hand moves
+= Speicherplatz 2: Handtechniken
+
+Slot 2: Leg moves
+= Speicherplatz 2: Beintechniken
+
+Slot 2: Throws
+= Speicherplatz 2: Wurftechniken
+
+Slot 2: Capsule toys
+= Speicherplatz 2: Kapselspielzeug
+
+Slot 3: Hand moves
+= Speicherplatz 3: Handtechniken
+
+Slot 3: Leg moves
+= Speicherplatz 3: Beintechniken
+
+Slot 3: Throws
+= Speicherplatz 3: Wurftechniken
+
+Slot 3: Capsule toys
+= Speicherplatz 3: Kapselspielzeug
+
+Slot 4: Hand moves
+= Speicherplatz 4: Handtechniken
+
+Slot 4: Leg moves
+= Speicherplatz 4: Beintechniken
+
+Slot 4: Throws
+= Speicherplatz 4: Wurftechniken
+
+Slot 4: Capsule toys
+= Speicherplatz 4: Kapselspielzeug
+
+Slot 4: characters
+= Speicherplatz 4: Figuren
+
+Slot 4: items
+= Speicherplatz 4: Gegenstände
+
+the save folder on a PlayStation 2 card, or <game>.gci
+= der Speicherordner auf einer PlayStation-2-Karte oder <game>.gci

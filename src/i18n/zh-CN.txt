@@ -72622,15 +72622,6 @@ Game screen: gil and HP and MP
 A Game Boy Advance save from an emulator or a cartridge. You can change gil and HP and MP.
 = Game Boy Advance 存档，来自模拟器或卡带。可以修改：金币、生命和MP。
 
-Game screen: rupees, hearts, and bombs and arrows
-= 游戏界面：卢比、心心、炸弹和箭
-
-A Nintendo DS save from an emulator or a cartridge. You can change rupees, hearts, and bombs and arrows.
-= Nintendo DS 存档，来自模拟器或卡带。可以修改：卢比、心心、炸弹和箭。
-
-Bombchu bag
-= 炸弹鼠袋
-
 Game screen: gold, lumber, and rucksack size
 = 游戏界面：金币、木材、背包大小
 
@@ -72828,3 +72819,99 @@ Ima
 
 Gold nuggets collected
 = 已收集金块
+
+<save>.vms or .dci
+= <save>.vms 或 .dci
+
+Final Fantasy: Slot 1
+= Final Fantasy: 存档位 1
+
+Final Fantasy: Slot 1: characters
+= Final Fantasy: 存档位 1: 角色
+
+Final Fantasy: Slot 2
+= Final Fantasy: 存档位 2
+
+Final Fantasy: Slot 2: characters
+= Final Fantasy: 存档位 2: 角色
+
+Final Fantasy: Slot 3
+= Final Fantasy: 存档位 3
+
+Final Fantasy: Slot 3: characters
+= Final Fantasy: 存档位 3: 角色
+
+Final Fantasy II: Slot 1
+= Final Fantasy II: 存档位 1
+
+Final Fantasy II: Slot 1: characters
+= Final Fantasy II: 存档位 1: 角色
+
+Final Fantasy II: Slot 2
+= Final Fantasy II: 存档位 2
+
+Final Fantasy II: Slot 2: characters
+= Final Fantasy II: 存档位 2: 角色
+
+Final Fantasy II: Slot 3
+= Final Fantasy II: 存档位 3
+
+Final Fantasy II: Slot 3: characters
+= Final Fantasy II: 存档位 3: 角色
+
+Slot 1: Hand moves
+= 存档位 1: 手技
+
+Slot 1: Leg moves
+= 存档位 1: 腿技
+
+Slot 1: Throws
+= 存档位 1: 投技
+
+Slot 1: Capsule toys
+= 存档位 1: 扭蛋玩具
+
+Slot 2: Hand moves
+= 存档位 2: 手技
+
+Slot 2: Leg moves
+= 存档位 2: 腿技
+
+Slot 2: Throws
+= 存档位 2: 投技
+
+Slot 2: Capsule toys
+= 存档位 2: 扭蛋玩具
+
+Slot 3: Hand moves
+= 存档位 3: 手技
+
+Slot 3: Leg moves
+= 存档位 3: 腿技
+
+Slot 3: Throws
+= 存档位 3: 投技
+
+Slot 3: Capsule toys
+= 存档位 3: 扭蛋玩具
+
+Slot 4: Hand moves
+= 存档位 4: 手技
+
+Slot 4: Leg moves
+= 存档位 4: 腿技
+
+Slot 4: Throws
+= 存档位 4: 投技
+
+Slot 4: Capsule toys
+= 存档位 4: 扭蛋玩具
+
+Slot 4: characters
+= 存档位 4: 角色
+
+Slot 4: items
+= 存档位 4: 物品
+
+the save folder on a PlayStation 2 card, or <game>.gci
+= PlayStation 2 记忆卡中的存档文件夹，或 <game>.gci

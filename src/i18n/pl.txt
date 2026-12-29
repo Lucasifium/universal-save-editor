@@ -72629,15 +72629,6 @@ Game screen: gil and HP and MP
 A Game Boy Advance save from an emulator or a cartridge. You can change gil and HP and MP.
 = Zapis z Game Boy Advance, z emulatora lub kartridża. Można zmienić: Gil, HP i MP.
 
-Game screen: rupees, hearts, and bombs and arrows
-= Ekran gry: rupie, serca, bomby i strzały
-
-A Nintendo DS save from an emulator or a cartridge. You can change rupees, hearts, and bombs and arrows.
-= Zapis z Nintendo DS, z emulatora lub kartridża. Można zmienić: rupie, serca, bomby i strzały.
-
-Bombchu bag
-= Torba na bombchu
-
 Game screen: gold, lumber, and rucksack size
 = Ekran gry: złoto, drewno, rozmiar plecaka
 
@@ -72835,3 +72826,99 @@ Ima
 
 Gold nuggets collected
 = Zebrane samorodki
+
+<save>.vms or .dci
+= <save>.vms lub .dci
+
+Final Fantasy: Slot 1
+= Final Fantasy: Slot 1
+
+Final Fantasy: Slot 1: characters
+= Final Fantasy: Slot 1: postacie
+
+Final Fantasy: Slot 2
+= Final Fantasy: Slot 2
+
+Final Fantasy: Slot 2: characters
+= Final Fantasy: Slot 2: postacie
+
+Final Fantasy: Slot 3
+= Final Fantasy: Slot 3
+
+Final Fantasy: Slot 3: characters
+= Final Fantasy: Slot 3: postacie
+
+Final Fantasy II: Slot 1
+= Final Fantasy II: Slot 1
+
+Final Fantasy II: Slot 1: characters
+= Final Fantasy II: Slot 1: postacie
+
+Final Fantasy II: Slot 2
+= Final Fantasy II: Slot 2
+
+Final Fantasy II: Slot 2: characters
+= Final Fantasy II: Slot 2: postacie
+
+Final Fantasy II: Slot 3
+= Final Fantasy II: Slot 3
+
+Final Fantasy II: Slot 3: characters
+= Final Fantasy II: Slot 3: postacie
+
+Slot 1: Hand moves
+= Slot 1: Techniki rąk
+
+Slot 1: Leg moves
+= Slot 1: Techniki nóg
+
+Slot 1: Throws
+= Slot 1: Rzuty
+
+Slot 1: Capsule toys
+= Slot 1: Zabawki z kapsułek
+
+Slot 2: Hand moves
+= Slot 2: Techniki rąk
+
+Slot 2: Leg moves
+= Slot 2: Techniki nóg
+
+Slot 2: Throws
+= Slot 2: Rzuty
+
+Slot 2: Capsule toys
+= Slot 2: Zabawki z kapsułek
+
+Slot 3: Hand moves
+= Slot 3: Techniki rąk
+
+Slot 3: Leg moves
+= Slot 3: Techniki nóg
+
+Slot 3: Throws
+= Slot 3: Rzuty
+
+Slot 3: Capsule toys
+= Slot 3: Zabawki z kapsułek
+
+Slot 4: Hand moves
+= Slot 4: Techniki rąk
+
+Slot 4: Leg moves
+= Slot 4: Techniki nóg
+
+Slot 4: Throws
+= Slot 4: Rzuty
+
+Slot 4: Capsule toys
+= Slot 4: Zabawki z kapsułek
+
+Slot 4: characters
+= Slot 4: postacie
+
+Slot 4: items
+= Slot 4: przedmioty
+
+the save folder on a PlayStation 2 card, or <game>.gci
+= folder zapisu na karcie PlayStation 2 lub <game>.gci

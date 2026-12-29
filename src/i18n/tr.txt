@@ -72626,15 +72626,6 @@ Game screen: gil and HP and MP
 A Game Boy Advance save from an emulator or a cartridge. You can change gil and HP and MP.
 = Bir emülatörden ya da kartuştan alınmış Game Boy Advance kaydı. Değiştirilebilenler: Gil, HP ve MP.
 
-Game screen: rupees, hearts, and bombs and arrows
-= Oyun ekranı: rupiler, kalpler, bombalar ve oklar
-
-A Nintendo DS save from an emulator or a cartridge. You can change rupees, hearts, and bombs and arrows.
-= Bir emülatörden ya da kartuştan alınmış Nintendo DS kaydı. Değiştirilebilenler: rupiler, kalpler, bombalar ve oklar.
-
-Bombchu bag
-= Bombchu çantası
-
 Game screen: gold, lumber, and rucksack size
 = Oyun ekranı: altın, kereste, sırt çantasının boyutu
 
@@ -72832,3 +72823,99 @@ Ima
 
 Gold nuggets collected
 = Toplanan altın külçeleri
+
+<save>.vms or .dci
+= <save>.vms veya .dci
+
+Final Fantasy: Slot 1
+= Final Fantasy: Slot 1
+
+Final Fantasy: Slot 1: characters
+= Final Fantasy: Slot 1: karakterler
+
+Final Fantasy: Slot 2
+= Final Fantasy: Slot 2
+
+Final Fantasy: Slot 2: characters
+= Final Fantasy: Slot 2: karakterler
+
+Final Fantasy: Slot 3
+= Final Fantasy: Slot 3
+
+Final Fantasy: Slot 3: characters
+= Final Fantasy: Slot 3: karakterler
+
+Final Fantasy II: Slot 1
+= Final Fantasy II: Slot 1
+
+Final Fantasy II: Slot 1: characters
+= Final Fantasy II: Slot 1: karakterler
+
+Final Fantasy II: Slot 2
+= Final Fantasy II: Slot 2
+
+Final Fantasy II: Slot 2: characters
+= Final Fantasy II: Slot 2: karakterler
+
+Final Fantasy II: Slot 3
+= Final Fantasy II: Slot 3
+
+Final Fantasy II: Slot 3: characters
+= Final Fantasy II: Slot 3: karakterler
+
+Slot 1: Hand moves
+= Slot 1: El teknikleri
+
+Slot 1: Leg moves
+= Slot 1: Ayak teknikleri
+
+Slot 1: Throws
+= Slot 1: Fırlatma teknikleri
+
+Slot 1: Capsule toys
+= Slot 1: Kapsül oyuncakları
+
+Slot 2: Hand moves
+= Slot 2: El teknikleri
+
+Slot 2: Leg moves
+= Slot 2: Ayak teknikleri
+
+Slot 2: Throws
+= Slot 2: Fırlatma teknikleri
+
+Slot 2: Capsule toys
+= Slot 2: Kapsül oyuncakları
+
+Slot 3: Hand moves
+= Slot 3: El teknikleri
+
+Slot 3: Leg moves
+= Slot 3: Ayak teknikleri
+
+Slot 3: Throws
+= Slot 3: Fırlatma teknikleri
+
+Slot 3: Capsule toys
+= Slot 3: Kapsül oyuncakları
+
+Slot 4: Hand moves
+= Slot 4: El teknikleri
+
+Slot 4: Leg moves
+= Slot 4: Ayak teknikleri
+
+Slot 4: Throws
+= Slot 4: Fırlatma teknikleri
+
+Slot 4: Capsule toys
+= Slot 4: Kapsül oyuncakları
+
+Slot 4: characters
+= Slot 4: karakterler
+
+Slot 4: items
+= Slot 4: eşyalar
+
+the save folder on a PlayStation 2 card, or <game>.gci
+= PlayStation 2 kartındaki kayıt klasörü veya <game>.gci

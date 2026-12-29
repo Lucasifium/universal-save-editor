@@ -72459,10 +72459,10 @@ Admin
 = Administrateur
 
 Game screen: potch, party SP, level and experience of every character, HP, and skill ranks
-= Écran de jeu : potch, PC du groupe, niveau et expérience de chaque personnage, PV, rangs de compétence
+= Écran de jeu : potch, PC du groupe, niveau et expérience de chaque personnage, PV, rangs de compétence
 
 A PlayStation 2 save, on a memory card or exported as a single file. You can change potch, party SP, level and experience of every character, HP, and skill ranks.
-= Une sauvegarde PlayStation 2, sur une carte mémoire ou exportée dans un seul fichier. Modifiable : potch, PC du groupe, niveau et expérience de chaque personnage, PV, rangs de compétence.
+= Une sauvegarde PlayStation 2, sur une carte mémoire ou exportée dans un seul fichier. Modifiable : potch, PC du groupe, niveau et expérience de chaque personnage, PV, rangs de compétence.
 
 MP 1
 = PM 1
@@ -72495,28 +72495,28 @@ Skill ranks
 = Rangs de compétence
 
 Game screen: potch, skill points, experience of every character, stats, rune levels, and items in the bag
-= Écran de jeu : potch, points de compétence, expérience de chaque personnage, caractéristiques, niveaux de rune, objets du sac
+= Écran de jeu : potch, points de compétence, expérience de chaque personnage, caractéristiques, niveaux de rune, objets du sac
 
 A PlayStation 2 save, on a memory card or exported as a single file. You can change potch, skill points, experience of every character, stats, rune levels, and items in the bag.
-= Une sauvegarde PlayStation 2, sur une carte mémoire ou exportée dans un seul fichier. Modifiable : potch, points de compétence, expérience de chaque personnage, caractéristiques, niveaux de rune, objets du sac.
+= Une sauvegarde PlayStation 2, sur une carte mémoire ou exportée dans un seul fichier. Modifiable : potch, points de compétence, expérience de chaque personnage, caractéristiques, niveaux de rune, objets du sac.
 
 Game screen: Gald, level and experience of every character, HP and TP, and items
-= Écran de jeu : Gald, niveau et expérience de chaque personnage, PV et TP, objets
+= Écran de jeu : Gald, niveau et expérience de chaque personnage, PV et TP, objets
 
 A PlayStation 2 save, on a memory card or exported as a single file. You can change Gald, level and experience of every character, HP and TP, and items.
-= Une sauvegarde PlayStation 2, sur une carte mémoire ou exportée dans un seul fichier. Modifiable : Gald, niveau et expérience de chaque personnage, PV et TP, objets.
+= Une sauvegarde PlayStation 2, sur une carte mémoire ou exportée dans un seul fichier. Modifiable : Gald, niveau et expérience de chaque personnage, PV et TP, objets.
 
 Game screen: gold, items, ammunition, and gifts
-= Écran de jeu : or, objets, munitions, cadeaux
+= Écran de jeu : or, objets, munitions, cadeaux
 
 A PlayStation 2 save, on a memory card or exported as a single file. You can change gold, items, ammunition, and gifts.
-= Une sauvegarde PlayStation 2, sur une carte mémoire ou exportée dans un seul fichier. Modifiable : or, objets, munitions, cadeaux.
+= Une sauvegarde PlayStation 2, sur une carte mémoire ou exportée dans un seul fichier. Modifiable : or, objets, munitions, cadeaux.
 
 Game screen: funds and experience points of every pilot
-= Écran de jeu : fonds, points d'expérience de chaque pilote
+= Écran de jeu : fonds, points d'expérience de chaque pilote
 
 A PlayStation 2 save, on a memory card or exported as a single file. You can change funds and experience points of every pilot.
-= Une sauvegarde PlayStation 2, sur une carte mémoire ou exportée dans un seul fichier. Modifiable : fonds, points d'expérience de chaque pilote.
+= Une sauvegarde PlayStation 2, sur une carte mémoire ou exportée dans un seul fichier. Modifiable : fonds, points d'expérience de chaque pilote.
 
 Darril's funds
 = Fonds de Darril
@@ -72525,34 +72525,34 @@ Durandal's funds
 = Fonds de Durandal
 
 Game screen: chapters, movies, and minigames
-= Écran de jeu : chapitres, vidéos, mini-jeux
+= Écran de jeu : chapitres, vidéos, mini-jeux
 
 A PlayStation 2 save, on a memory card or exported as a single file, or a GameCube save (.gci). You can change chapters, movies, and minigames.
-= Une sauvegarde PlayStation 2, sur une carte mémoire ou exportée dans un seul fichier, ou une sauvegarde GameCube (.gci). Modifiable : chapitres, vidéos, mini-jeux.
+= Une sauvegarde PlayStation 2, sur une carte mémoire ou exportée dans un seul fichier, ou une sauvegarde GameCube (.gci). Modifiable : chapitres, vidéos, mini-jeux.
 
 Minigames
 = Mini-jeux
 
 Game screen: duel locations and wins and losses
-= Écran de jeu : lieux de duel, victoires et défaites
+= Écran de jeu : lieux de duel, victoires et défaites
 
 A PlayStation 2 save, on a memory card or exported as a single file. You can change duel locations and wins and losses.
-= Une sauvegarde PlayStation 2, sur une carte mémoire ou exportée dans un seul fichier. Modifiable : lieux de duel, victoires et défaites.
+= Une sauvegarde PlayStation 2, sur une carte mémoire ou exportée dans un seul fichier. Modifiable : lieux de duel, victoires et défaites.
 
 Locations
 = Lieux
 
 Game screen: money, unlocked fighters, and stages
-= Écran de jeu : argent, combattants débloqués, arènes
+= Écran de jeu : argent, combattants débloqués, arènes
 
 A PlayStation 2 save, on a memory card or exported as a single file. You can change money, unlocked fighters, and stages.
-= Une sauvegarde PlayStation 2, sur une carte mémoire ou exportée dans un seul fichier. Modifiable : argent, combattants débloqués, arènes.
+= Une sauvegarde PlayStation 2, sur une carte mémoire ou exportée dans un seul fichier. Modifiable : argent, combattants débloqués, arènes.
 
 Game screen: Zenny, HP, and buster upgrades
-= Écran de jeu : Zenny, PV, améliorations du buster
+= Écran de jeu : Zenny, PV, améliorations du buster
 
 A Game Boy Advance save from an emulator or a cartridge. You can change Zenny, HP, and buster upgrades.
-= Une sauvegarde Game Boy Advance venant d'un émulateur ou d'une cartouche. Modifiable : Zenny, PV, améliorations du buster.
+= Une sauvegarde Game Boy Advance venant d'un émulateur ou d'une cartouche. Modifiable : Zenny, PV, améliorations du buster.
 
 Buster attack
 = Attaque du buster
@@ -72564,19 +72564,19 @@ Buster speed
 = Vitesse du buster
 
 Game screen: movies
-= Écran de jeu : vidéos
+= Écran de jeu : vidéos
 
 A GameCube save (.gci). You can change movies.
-= Une sauvegarde GameCube (.gci). Modifiable : vidéos.
+= Une sauvegarde GameCube (.gci). Modifiable : vidéos.
 
 A PlayStation 2 save, on a memory card or exported as a single file. You can change movies.
-= Une sauvegarde PlayStation 2, sur une carte mémoire ou exportée dans un seul fichier. Modifiable : vidéos.
+= Une sauvegarde PlayStation 2, sur une carte mémoire ou exportée dans un seul fichier. Modifiable : vidéos.
 
 Game screen: gilda and level and stats of the equipped weapons
-= Écran de jeu : gilda, niveau et caractéristiques des armes équipées
+= Écran de jeu : gilda, niveau et caractéristiques des armes équipées
 
 A PlayStation 2 save, on a memory card or exported as a single file. You can change gilda and level and stats of the equipped weapons.
-= Une sauvegarde PlayStation 2, sur une carte mémoire ou exportée dans un seul fichier. Modifiable : gilda, niveau et caractéristiques des armes équipées.
+= Une sauvegarde PlayStation 2, sur une carte mémoire ou exportée dans un seul fichier. Modifiable : gilda, niveau et caractéristiques des armes équipées.
 
 Chill
 = Froid
@@ -72597,58 +72597,49 @@ Synthesis points
 = Points de synthèse
 
 Game screen: lives and E-Crystals
-= Écran de jeu : vies, E-Crystals
+= Écran de jeu : vies, E-Crystals
 
 A Game Boy Advance save from an emulator or a cartridge. You can change lives and E-Crystals.
-= Une sauvegarde Game Boy Advance venant d'un émulateur ou d'une cartouche. Modifiable : vies, E-Crystals.
+= Une sauvegarde Game Boy Advance venant d'un émulateur ou d'une cartouche. Modifiable : vies, E-Crystals.
 
 E-Crystals
 = E-Crystals
 
 A Nintendo DS save from an emulator or a cartridge. You can change lives and E-Crystals.
-= Une sauvegarde Nintendo DS venant d'un émulateur ou d'une cartouche. Modifiable : vies, E-Crystals.
+= Une sauvegarde Nintendo DS venant d'un émulateur ou d'une cartouche. Modifiable : vies, E-Crystals.
 
 Game screen: gold, casino tokens, stats, and items in the bag
-= Écran de jeu : or, jetons de casino, caractéristiques, objets du sac
+= Écran de jeu : or, jetons de casino, caractéristiques, objets du sac
 
 A Nintendo DS save from an emulator or a cartridge. You can change gold, casino tokens, stats, and items in the bag.
-= Une sauvegarde Nintendo DS venant d'un émulateur ou d'une cartouche. Modifiable : or, jetons de casino, caractéristiques, objets du sac.
+= Une sauvegarde Nintendo DS venant d'un émulateur ou d'une cartouche. Modifiable : or, jetons de casino, caractéristiques, objets du sac.
 
 Game screen: gil and stats
-= Écran de jeu : Gils, caractéristiques
+= Écran de jeu : Gils, caractéristiques
 
 A Game Boy Advance save from an emulator or a cartridge. You can change gil and stats.
-= Une sauvegarde Game Boy Advance venant d'un émulateur ou d'une cartouche. Modifiable : Gils, caractéristiques.
+= Une sauvegarde Game Boy Advance venant d'un émulateur ou d'une cartouche. Modifiable : Gils, caractéristiques.
 
 Game screen: gil and HP and MP
-= Écran de jeu : Gils, PV et PM
+= Écran de jeu : Gils, PV et PM
 
 A Game Boy Advance save from an emulator or a cartridge. You can change gil and HP and MP.
-= Une sauvegarde Game Boy Advance venant d'un émulateur ou d'une cartouche. Modifiable : Gils, PV et PM.
-
-Game screen: rupees, hearts, and bombs and arrows
-= Écran de jeu : rubis, cœurs, bombes et flèches
-
-A Nintendo DS save from an emulator or a cartridge. You can change rupees, hearts, and bombs and arrows.
-= Une sauvegarde Nintendo DS venant d'un émulateur ou d'une cartouche. Modifiable : rubis, cœurs, bombes et flèches.
-
-Bombchu bag
-= Sac de Missiles Teigneux
+= Une sauvegarde Game Boy Advance venant d'un émulateur ou d'une cartouche. Modifiable : Gils, PV et PM.
 
 Game screen: gold, lumber, and rucksack size
-= Écran de jeu : or, bois, taille du sac à dos
+= Écran de jeu : or, bois, taille du sac à dos
 
 A Game Boy Advance save from an emulator or a cartridge. You can change gold, lumber, and rucksack size.
-= Une sauvegarde Game Boy Advance venant d'un émulateur ou d'une cartouche. Modifiable : or, bois, taille du sac à dos.
+= Une sauvegarde Game Boy Advance venant d'un émulateur ou d'une cartouche. Modifiable : or, bois, taille du sac à dos.
 
 Rucksack slots
 = Places du sac à dos
 
 Game screen: Zenny and Force Metal energy
-= Écran de jeu : Zenny, énergie Force Metal
+= Écran de jeu : Zenny, énergie Force Metal
 
 A PlayStation 2 save, on a memory card or exported as a single file, or a GameCube save (.gci). You can change Zenny and Force Metal energy.
-= Une sauvegarde PlayStation 2, sur une carte mémoire ou exportée dans un seul fichier, ou une sauvegarde GameCube (.gci). Modifiable : Zenny, énergie Force Metal.
+= Une sauvegarde PlayStation 2, sur une carte mémoire ou exportée dans un seul fichier, ou une sauvegarde GameCube (.gci). Modifiable : Zenny, énergie Force Metal.
 
 Force Metal energy
 = Énergie Force Metal
@@ -72657,16 +72648,16 @@ Repel
 = Riposte
 
 Game screen: potch, level and experience of every character, skill points, and stats
-= Écran de jeu : potch, niveau et expérience de chaque personnage, points de compétence, caractéristiques
+= Écran de jeu : potch, niveau et expérience de chaque personnage, points de compétence, caractéristiques
 
 A PlayStation 2 save, on a memory card or exported as a single file. You can change potch, level and experience of every character, skill points, and stats.
-= Une sauvegarde PlayStation 2, sur une carte mémoire ou exportée dans un seul fichier. Modifiable : potch, niveau et expérience de chaque personnage, points de compétence, caractéristiques.
+= Une sauvegarde PlayStation 2, sur une carte mémoire ou exportée dans un seul fichier. Modifiable : potch, niveau et expérience de chaque personnage, points de compétence, caractéristiques.
 
 A Dreamcast save, exported from a memory card as a .vms or .dci file. You can change money, tokens, moves and capsule toys.
-= Une sauvegarde Dreamcast, exportée d'une carte mémoire dans un fichier .vms ou .dci. Modifiable : argent, jetons, techniques et jouets en capsule.
+= Une sauvegarde Dreamcast, exportée d'une carte mémoire dans un fichier .vms ou .dci. Modifiable : argent, jetons, techniques et jouets en capsule.
 
 A save copied off a Dreamcast memory card (VMU): VMU tools and save sites keep each one as a .vms or a .dci file
-= Une sauvegarde copiée depuis une carte mémoire Dreamcast (VMU) : les outils VMU et les sites de sauvegardes en font un fichier .vms ou .dci
+= Une sauvegarde copiée depuis une carte mémoire Dreamcast (VMU) : les outils VMU et les sites de sauvegardes en font un fichier .vms ou .dci
 
 antonball_save_data.sav from %LOCALAPPDATA%\Antonball_Deluxe. The coins you have to spend. Close the game first.
 = antonball_save_data.sav dans %LOCALAPPDATA%\Antonball_Deluxe. Les pièces à dépenser. Fermez d'abord le jeu.
@@ -72832,3 +72823,99 @@ Ima
 
 Gold nuggets collected
 = Pépites d'or ramassées
+
+<save>.vms or .dci
+= <save>.vms ou .dci
+
+Final Fantasy: Slot 1
+= Final Fantasy : Emplacement 1
+
+Final Fantasy: Slot 1: characters
+= Final Fantasy : Emplacement 1 : personnages
+
+Final Fantasy: Slot 2
+= Final Fantasy : Emplacement 2
+
+Final Fantasy: Slot 2: characters
+= Final Fantasy : Emplacement 2 : personnages
+
+Final Fantasy: Slot 3
+= Final Fantasy : Emplacement 3
+
+Final Fantasy: Slot 3: characters
+= Final Fantasy : Emplacement 3 : personnages
+
+Final Fantasy II: Slot 1
+= Final Fantasy II : Emplacement 1
+
+Final Fantasy II: Slot 1: characters
+= Final Fantasy II : Emplacement 1 : personnages
+
+Final Fantasy II: Slot 2
+= Final Fantasy II : Emplacement 2
+
+Final Fantasy II: Slot 2: characters
+= Final Fantasy II : Emplacement 2 : personnages
+
+Final Fantasy II: Slot 3
+= Final Fantasy II : Emplacement 3
+
+Final Fantasy II: Slot 3: characters
+= Final Fantasy II : Emplacement 3 : personnages
+
+Slot 1: Hand moves
+= Emplacement 1 : Techniques de main
+
+Slot 1: Leg moves
+= Emplacement 1 : Techniques de jambe
+
+Slot 1: Throws
+= Emplacement 1 : Projections
+
+Slot 1: Capsule toys
+= Emplacement 1 : Jouets en capsule
+
+Slot 2: Hand moves
+= Emplacement 2 : Techniques de main
+
+Slot 2: Leg moves
+= Emplacement 2 : Techniques de jambe
+
+Slot 2: Throws
+= Emplacement 2 : Projections
+
+Slot 2: Capsule toys
+= Emplacement 2 : Jouets en capsule
+
+Slot 3: Hand moves
+= Emplacement 3 : Techniques de main
+
+Slot 3: Leg moves
+= Emplacement 3 : Techniques de jambe
+
+Slot 3: Throws
+= Emplacement 3 : Projections
+
+Slot 3: Capsule toys
+= Emplacement 3 : Jouets en capsule
+
+Slot 4: Hand moves
+= Emplacement 4 : Techniques de main
+
+Slot 4: Leg moves
+= Emplacement 4 : Techniques de jambe
+
+Slot 4: Throws
+= Emplacement 4 : Projections
+
+Slot 4: Capsule toys
+= Emplacement 4 : Jouets en capsule
+
+Slot 4: characters
+= Emplacement 4 : personnages
+
+Slot 4: items
+= Emplacement 4 : objets
+
+the save folder on a PlayStation 2 card, or <game>.gci
+= le dossier de sauvegarde sur une carte PlayStation 2 ou <game>.gci
