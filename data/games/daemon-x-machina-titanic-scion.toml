@@ -1,0 +1,52 @@
+name = "Daemon X Machina: Titanic Scion"
+tab = "Mercenary"
+accent = [200, 90, 60]
+kind = "Unreal Engine save (RexSaveGame)"
+markers = ["/Wallet/ElementReleasePoint", "/ItemInventory/ResourceList"]
+subtitle = "Auto04.sav and the other slots from the DXMTS\\Saved\\SaveGames folder. Money, points and item counts. Close the game first."
+tiles = [
+    ["Money", "/Wallet/Money"],
+]
+
+[[sections]]
+title = "Wallet"
+rows = [
+    ["Money", "/Wallet/Money"],
+    ["Element release points", "/Wallet/ElementReleasePoint"],
+    ["Mercenary rank points", "/PlayLogInfo/MercenaryRankPoint"],
+]
+
+[[lists]]
+title = "Materials"
+path = "/ItemInventory/ResourceList"
+shape = "array"
+id_key = "ItemId"
+qty_keys = ["Number"]
+
+[[lists]]
+title = "Attachments"
+path = "/ItemInventory/AttachmentList"
+shape = "array"
+id_key = "ItemId"
+qty_keys = ["Number"]
+
+[[lists]]
+title = "Healing items"
+path = "/ItemInventory/RecoveryItemList"
+shape = "array"
+id_key = "ItemId"
+qty_keys = ["Number"]
+
+[[lists]]
+title = "Camp items"
+path = "/ItemInventory/CampItemList"
+shape = "array"
+id_key = "ItemId"
+qty_keys = ["Number"]
+
+[[lists]]
+title = "Traps"
+path = "/ItemInventory/TrapItemList"
+shape = "array"
+id_key = "ItemId"
+qty_keys = ["Number"]

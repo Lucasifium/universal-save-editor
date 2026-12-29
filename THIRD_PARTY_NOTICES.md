@@ -341,7 +341,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [Minecraft-Dungeons-Apworld (Minecraft Dungeons item kinds and enchantment names)](https://github.com/BarbeucTheCat/Minecraft-Dungeons-Apworld) | BarbeucTheCat | MIT |
 | [mcd2-save-editor (Minecraft Dungeons II item, effect and enchantment ids, names and strengths, talisman levels, caps and save layout)](https://github.com/IshiakiZ/mcd2-save-editor) | Ishiaki | MIT |
 | [stoneshard-save-editor (Stoneshard save layout, MD5 salt and character fields; facts only)](https://github.com/denbkh/stoneshard-save-editor) | denbkh | Apache-2.0 |
-| [lib.remnant2.saves (Remnant 2 save header, chunks and CRC-32; facts, no code)](https://github.com/AndrewSav/lib.remnant2.saves) | Andrew Savinykh | MIT |
+| [lib.remnant2.saves (Remnant 2 save header, chunks, CRC-32 and save layout; facts, no code)](https://github.com/AndrewSav/lib.remnant2.saves) | Andrew Savinykh | MIT |
 | [Graveyard-Keeper-Savefile-Editor (Graveyard Keeper `.dat` layout, value types and the list of field-name hashes, ported)](https://github.com/NetroScript/Graveyard-Keeper-Savefile-Editor) | NetroScript | MIT |
 | [nfsmw-save-editor (Need for Speed: Most Wanted profile offsets and MD5 range; facts, no code)](https://github.com/x07x08/nfsmw-save-editor) | x07x08 | Unlicense |
 | [NFSU2-Savegame-Editor (Need for Speed: Underground 2 `20CM` container, checksums, money, career stage and name offsets; facts, no code)](https://github.com/hackch/NFSU2-Savegame-Editor) | Christopher Hack | MIT |
@@ -427,6 +427,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [total-war-save-parser, EsfLib and RPFM (Total War ESF layout)](https://github.com/Frodo45127/rpfm) | Frodo45127 | MIT |
 | [ysf-save-tools and ysnacci (Ys: The Oath in Felghana, Ys VI and Ys Origin cipher, and the Felghana field layout, ported)](https://github.com/geq991/ysf-save-tools) | geq991 and Luigi Auriemma | GPL-2.0-or-later |
 | [save-decrypters (Goat Simulator 3 and Resident Evil HD Remaster / 0 save encryption and keys)](https://github.com/bucanero/save-decrypters) | Damian Parrino (bucanero) and contributors | GPL-3.0-or-later |
+| [save-decrypters (Borderlands 3 and Red Dead Redemption 2 PlayStation 4 save keys; Resident Evil 5 and 6 PlayStation 4 checksum places)](https://github.com/bucanero/save-decrypters) | Damian Parrino (bucanero) and contributors | GPL-3.0-or-later |
 | [BhdTool (Resident Evil HD Remaster item numbers and slots)](https://github.com/eleval/BhdTool) | eleval | GPL-3.0 |
 | [game-tools-collection (Resident Evil 0 items and the order of the save's values)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
 | [DSCSTools and MVGLTools (Digimon Story Cyber Sleuth save cipher, ported)](https://github.com/SydMontague/MVGLTools) | SydMontague | BSD-3-Clause |

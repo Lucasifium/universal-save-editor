@@ -36,6 +36,8 @@ const ABILITY_NAMES: [&str; 43] = [
 /// The original release writes header version 7 and keeps one byte for each ability before Dash.
 const ORIGINAL_VERSION: i32 = 7;
 const ORIGINAL_ABILITIES: usize = 37;
+/// The first release writes version 6, the same header without the order number.
+const FIRST_VERSION: i32 = 6;
 
 /// Skills found in the world (the rest come from the ability tree).
 const SKILLS: [usize; 11] = [10, 2, 1, 4, 0, 3, 9, 8, 5, 37, 38];
@@ -104,7 +106,7 @@ fn layout(d: &[u8]) -> Option<Layout> {
         return None;
     }
     let version = c.i32()?;
-    let original = version == ORIGINAL_VERSION;
+    let original = version == ORIGINAL_VERSION || version == FIRST_VERSION;
     if !original && !(10..=20).contains(&version) {
         return None;
     }
@@ -112,7 +114,10 @@ fn layout(d: &[u8]) -> Option<Layout> {
     let head = c.p;
     // 9 ints, completed, scene id, debug, order; then difficulty, was killed, everything,
     // lowest, trial.
-    c.take(36 + 1 + 16 + 1 + 4)?;
+    c.take(36 + 1 + 16 + 1)?;
+    if version != FIRST_VERSION {
+        c.take(4)?;
+    }
     if !original {
         c.take(4 + 1 + 1 + 4 + 1)?;
     }
@@ -265,6 +270,17 @@ mod tests {
         assert_eq!((hd(1), hd(2), hd(4)), (10, 10, 7));
         assert_eq!(out[l.obj(ABILITIES, 43).unwrap()], 1);
         assert!(!looks(&d[..d.len() - 1]));
+    }
+
+    #[test]
+    fn first_release_has_no_order_number() {
+        let de = sample();
+        let at = de.windows(12).position(|w| w == b"SaveGameData").unwrap() - 1;
+        let extra = 4 + 1 + 1 + 4 + 1 + 4;
+        let mut d = [&de[..at - extra], &de[at..]].concat();
+        d[8..12].copy_from_slice(&FIRST_VERSION.to_le_bytes());
+        assert!(looks(&d));
+        assert_eq!(parse(&d).unwrap().to_bytes().unwrap(), d);
     }
 
     #[test]
