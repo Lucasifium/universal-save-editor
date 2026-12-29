@@ -389,7 +389,13 @@ pub fn open(d: &[u8], wanted: Option<&str>) -> Option<(Packed, Vec<u8>)> {
     }
     let (chosen, plain) = best?;
     // Most of the file has to be these parts: otherwise they are details of something bigger.
-    if parts.iter().map(|p| p.packed).sum::<usize>() * 2 < d.len() {
+    // A fixed-size slot (one byte, then gzip, then zeros) counts by what it uses: an early
+    // save fills little of it.
+    let used = match &parts[..] {
+        [p] if p.at == 1 && d[0] == 2 && p.codec == Codec::Gzip && d[p.at + p.packed..].iter().all(|b| *b == 0) => p.at + p.packed,
+        _ => d.len(),
+    };
+    if parts.iter().map(|p| p.packed).sum::<usize>() * 2 < used {
         return None;
     }
     let mut out = Packed { original: Arc::new(d.to_vec()), parts, chosen, locked: None, doubt: false, sums: sumfind::auto(d) };
