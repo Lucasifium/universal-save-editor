@@ -1,0 +1,11 @@
+name = "TimeSplitters 2"
+tab = "Medals"
+accent = [80, 150, 200]
+kind = "TimeSplitters 2 save"
+markers = []
+subtitle = "The PlayStation 2 save. Medals unlock characters and modes."
+
+[[tables]]
+title = "Medals"
+path = "/Medals"
+cols = [["Slot 1", "/Slot 1"], ["Slot 2", "/Slot 2"], ["Slot 3", "/Slot 3"], ["Slot 4", "/Slot 4"]]

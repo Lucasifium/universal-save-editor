@@ -1,0 +1,11 @@
+name = "New Super Mario Bros."
+tab = "Status"
+accent = [210, 50, 40]
+kind = "New Super Mario Bros. save"
+markers = []
+subtitle = "The .sav file of an emulator or flash cart."
+
+[[tables]]
+title = "Status"
+path = "/Status"
+cols = [["Slot 1", "/Slot 1"], ["Slot 2", "/Slot 2"], ["Slot 3", "/Slot 3"]]

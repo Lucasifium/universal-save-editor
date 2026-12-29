@@ -1,0 +1,40 @@
+name = "Ratchet: Deadlocked"
+tab = "Status"
+accent = [150, 60, 170]
+kind = "Ratchet: Deadlocked save"
+markers = []
+subtitle = "Also sold as Ratchet: Gladiator."
+tiles = [
+    ["Bolts", "/Status/Bolts/Value"],
+    ["Dread Points", "/Status/Dread Points/Value"],
+]
+
+[[tables]]
+title = "Status"
+path = "/Status"
+cols = [["Value", "/Value"]]
+
+[[tables]]
+title = "Medals"
+path = "/Medals"
+cols = [["Value", "/Value"]]
+
+[[tables]]
+title = "Weapon levels"
+path = "/Weapon levels"
+cols = [["Level", "/Value"]]
+
+[[tables]]
+title = "Alpha Mods"
+path = "/Alpha Mods"
+cols = [["Amount", "/Value"]]
+
+[[tables]]
+title = "Omega Mods"
+path = "/Omega Mods"
+cols = [["Owned", "/Value"]]
+
+[[tables]]
+title = "Skill points"
+path = "/Skill points"
+cols = [["Owned", "/Value"]]
