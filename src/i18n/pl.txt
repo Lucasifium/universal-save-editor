@@ -73207,3 +73207,75 @@ Game screen: money, crystals and skill levels
 
 data (in your profile folder)
 = data (w folderze profilu)
+
+SaveFile.es3. The credits held in each of the game's stored saves. Close the game first.
+= SaveFile.es3. Kredyty w każdym zapisie gry. Najpierw zamknij grę.
+
+Save 8
+= Zapis 8
+
+Save 9
+= Zapis 9
+
+Save 10
+= Zapis 10
+
+Chapter 6
+= Rozdział 6
+
+Chapter 7
+= Rozdział 7
+
+Chapter 8
+= Rozdział 8
+
+Chapter 9
+= Rozdział 9
+
+Chapter 10
+= Rozdział 10
+
+Chapter 11
+= Rozdział 11
+
+savedata_01.dat and the other save slots. Food, water, oxygen and each family member's health and stats. Close the game first.
+= savedata_01.dat i pozostałe sloty. Jedzenie, woda, tlen oraz zdrowie i statystyki każdego członka rodziny. Najpierw zamknij grę.
+
+Desperate meat
+= Mięso z desperacji
+
+Spider-Man
+= Spider-Man
+
+The game0.ini style save files of the 2004 PC game. Health, hero points for each chapter and collection points. Close the game first.
+= Zapisy typu game0.ini z gry na PC z 2004 roku. Zdrowie, punkty bohatera w każdym rozdziale i punkty kolekcji. Najpierw zamknij grę.
+
+Collection points
+= Punkty kolekcji
+
+GAMESTATE save files. Level, experience, skill points, the skill trees, and which weapons and skins are unlocked. Close the game first.
+= Pliki zapisu GAMESTATE. Poziom, doświadczenie, punkty umiejętności, drzewka umiejętności oraz odblokowane bronie i skórki. Najpierw zamknij grę.
+
+Light attacks
+= Lekkie ataki
+
+Heavy attacks
+= Ciężkie ataki
+
+Standard weapons
+= Broń standardowa
+
+Skins
+= Skórki
+
+Game screen: the credits in each stored save
+= Ekran gry: kredyty w każdym zapisie
+
+Game screen: food, water, oxygen and each family member's health and stats
+= Ekran gry: jedzenie, woda, tlen oraz zdrowie i statystyki każdego członka rodziny
+
+Game screen: health, collection points and the hero points of each chapter
+= Ekran gry: zdrowie, punkty kolekcji i punkty bohatera w każdym rozdziale
+
+Game screen: level, experience, skill points, skill trees, weapons and skins
+= Ekran gry: poziom, doświadczenie, punkty i drzewka umiejętności, broń i skórki

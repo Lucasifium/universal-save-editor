@@ -73204,3 +73204,75 @@ Game screen: money, crystals and skill levels
 
 data (in your profile folder)
 = data (profil klasörünüzde)
+
+SaveFile.es3. The credits held in each of the game's stored saves. Close the game first.
+= SaveFile.es3. Oyunun her kaydındaki krediler. Önce oyunu kapatın.
+
+Save 8
+= Kayıt 8
+
+Save 9
+= Kayıt 9
+
+Save 10
+= Kayıt 10
+
+Chapter 6
+= Bölüm 6
+
+Chapter 7
+= Bölüm 7
+
+Chapter 8
+= Bölüm 8
+
+Chapter 9
+= Bölüm 9
+
+Chapter 10
+= Bölüm 10
+
+Chapter 11
+= Bölüm 11
+
+savedata_01.dat and the other save slots. Food, water, oxygen and each family member's health and stats. Close the game first.
+= savedata_01.dat ve diğer kayıt yuvaları. Yiyecek, su, oksijen ve her aile üyesinin sağlığı ile nitelikleri. Önce oyunu kapatın.
+
+Desperate meat
+= Çaresizlik eti
+
+Spider-Man
+= Spider-Man
+
+The game0.ini style save files of the 2004 PC game. Health, hero points for each chapter and collection points. Close the game first.
+= 2004 PC oyununun game0.ini türü kayıtları. Sağlık, her bölümün kahraman puanları ve koleksiyon puanları. Önce oyunu kapatın.
+
+Collection points
+= Koleksiyon puanı
+
+GAMESTATE save files. Level, experience, skill points, the skill trees, and which weapons and skins are unlocked. Close the game first.
+= GAMESTATE kayıt dosyaları. Seviye, deneyim, beceri puanları, beceri ağaçları ve açılmış silahlarla görünümler. Önce oyunu kapatın.
+
+Light attacks
+= Hafif saldırılar
+
+Heavy attacks
+= Ağır saldırılar
+
+Standard weapons
+= Standart silahlar
+
+Skins
+= Görünümler
+
+Game screen: the credits in each stored save
+= Oyun ekranı: her kayıttaki krediler
+
+Game screen: food, water, oxygen and each family member's health and stats
+= Oyun ekranı: yiyecek, su, oksijen ve her aile üyesinin sağlığı ile nitelikleri
+
+Game screen: health, collection points and the hero points of each chapter
+= Oyun ekranı: sağlık, koleksiyon puanı ve her bölümün kahraman puanları
+
+Game screen: level, experience, skill points, skill trees, weapons and skins
+= Oyun ekranı: seviye, deneyim, beceri puanları, beceri ağaçları, silahlar ve görünümler

@@ -73206,3 +73206,75 @@ Game screen: money, crystals and skill levels
 
 data (in your profile folder)
 = data (na pasta do perfil)
+
+SaveFile.es3. The credits held in each of the game's stored saves. Close the game first.
+= SaveFile.es3. Os créditos de cada jogo salvo. Feche o jogo primeiro.
+
+Save 8
+= Jogo salvo 8
+
+Save 9
+= Jogo salvo 9
+
+Save 10
+= Jogo salvo 10
+
+Chapter 6
+= Capítulo 6
+
+Chapter 7
+= Capítulo 7
+
+Chapter 8
+= Capítulo 8
+
+Chapter 9
+= Capítulo 9
+
+Chapter 10
+= Capítulo 10
+
+Chapter 11
+= Capítulo 11
+
+savedata_01.dat and the other save slots. Food, water, oxygen and each family member's health and stats. Close the game first.
+= savedata_01.dat e os outros espaços. Comida, água, oxigênio e a saúde e os atributos de cada familiar. Feche o jogo primeiro.
+
+Desperate meat
+= Carne de emergência
+
+Spider-Man
+= Homem-Aranha
+
+The game0.ini style save files of the 2004 PC game. Health, hero points for each chapter and collection points. Close the game first.
+= Os jogos salvos como game0.ini do jogo de PC de 2004. Vida, pontos de herói de cada capítulo e pontos de coleção. Feche o jogo primeiro.
+
+Collection points
+= Pontos de coleção
+
+GAMESTATE save files. Level, experience, skill points, the skill trees, and which weapons and skins are unlocked. Close the game first.
+= Arquivos salvos GAMESTATE. Nível, experiência, pontos de habilidade, árvores de habilidades e as armas e visuais liberados. Feche o jogo primeiro.
+
+Light attacks
+= Ataques leves
+
+Heavy attacks
+= Ataques pesados
+
+Standard weapons
+= Armas padrão
+
+Skins
+= Visuais
+
+Game screen: the credits in each stored save
+= Tela do jogo: os créditos de cada jogo salvo
+
+Game screen: food, water, oxygen and each family member's health and stats
+= Tela do jogo: comida, água, oxigênio e a saúde e os atributos de cada familiar
+
+Game screen: health, collection points and the hero points of each chapter
+= Tela do jogo: vida, pontos de coleção e os pontos de herói de cada capítulo
+
+Game screen: level, experience, skill points, skill trees, weapons and skins
+= Tela do jogo: nível, experiência, pontos e árvores de habilidades, armas e visuais
