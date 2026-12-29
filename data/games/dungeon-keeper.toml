@@ -1,0 +1,38 @@
+name = "Dungeon Keeper"
+tab = "Dungeon"
+accent = [130, 60, 40]
+kind = "Dungeon Keeper save"
+markers = []
+subtitle = "A .SAV file from the game's SAVE folder, or from Deeper Dungeons. Your gold, and the rooms, spells, traps and doors you can use in this level. Close the game first."
+tiles = [
+    ["Gold", "/Game/Gold"],
+    ["Gold in treasure rooms", "/Game/Gold in treasure rooms"],
+]
+
+[[tables]]
+title = "Rooms"
+path = "/Rooms"
+cols = [
+    ["Available", "/Available"],
+]
+
+[[tables]]
+title = "Spells"
+path = "/Spells"
+cols = [
+    ["Available", "/Available"],
+]
+
+[[tables]]
+title = "Traps"
+path = "/Traps"
+cols = [
+    ["Available", "/Available"],
+]
+
+[[tables]]
+title = "Doors"
+path = "/Doors"
+cols = [
+    ["Available", "/Available"],
+]

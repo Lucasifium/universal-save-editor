@@ -1,0 +1,21 @@
+name = "Baten Kaitos I & II HD Remaster"
+tab = "Party"
+accent = [70, 120, 190]
+kind = "Baten Kaitos HD save"
+markers = ["/Party/Money", "/Characters/Kalas"]
+subtitle = 'data1, data2 and so on in Batenkaitos1\Batenkaitos_Data\sd\py. You can change money and the level, HP and stats of all six characters of the first game.'
+tiles = [
+    ["Money", "/Party/Money"],
+]
+
+[[sections]]
+title = "General"
+rows = [
+    ["Money", "/Party/Money"],
+]
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+name = []
+cols = [["Level", "/Level"], ["HP", "/HP"], ["Max HP", "/Max HP"], ["Deck class", "/Deck Class"], ["Attack", "/Attack"], ["Defense", "/Defense"], ["Agility", "/Agility"], ["Vitality", "/Vitality"]]

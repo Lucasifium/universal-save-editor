@@ -1,0 +1,11 @@
+name = "Nancy Drew: Shadow at the Water's Edge"
+tab = "Puzzles"
+accent = [60, 110, 160]
+kind = "Nancy Drew save"
+markers = ["/Game/=?Title=Shadow at the Water's Edge"]
+subtitle = '''The saves in the game's own folder in Documents. Which puzzles are solved. Close the game first.'''
+
+[[tables]]
+title = "Puzzles"
+path = "/Puzzles"
+cols = [["Solved", "/Solved"]]

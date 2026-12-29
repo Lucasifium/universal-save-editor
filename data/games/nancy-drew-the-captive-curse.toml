@@ -1,0 +1,15 @@
+name = "Nancy Drew: The Captive Curse"
+tab = "Progress"
+accent = [150, 80, 70]
+kind = "Nancy Drew save"
+markers = ["/Game/=?Title=The Captive Curse"]
+subtitle = '''The saves in the game's own folder in Documents. Your money and which puzzles are solved. Close the game first.'''
+
+[[sections]]
+title = "Money"
+rows = [["Money", "/Money/Money"]]
+
+[[tables]]
+title = "Puzzles"
+path = "/Puzzles"
+cols = [["Solved", "/Solved"]]
