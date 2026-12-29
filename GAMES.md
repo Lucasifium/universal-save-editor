@@ -1909,8 +1909,8 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Wizard of Legend | *Wizard*: chaos gems, play time, outfits, and every arcana, signature arcana and relic to unlock, from `GameData.gd`. |
 | Wizardry 8 | *Party*: gold. *Characters*: experience, health, stamina and the seven attributes. *Skills* and *Spells* of every character, and the party's items |
 | Wizardry: Bane of the Cosmic Forge | *Party*: experience, gold, hit points, stamina, attributes and spell points of all six |
-| Wo Long: Fallen Dynasty | Copper, Genuine Qi and Accolades |
 | Wizardry: Crusaders of the Dark Savant | *Party*: experience, gold, hit points, stamina, attributes and spell points of each member, in Wizardry Gold too |
+| Wo Long: Fallen Dynasty | Copper, Genuine Qi and Accolades |
 | Wobbly Life | *Player*: money, from `PlayerData_1.sav` (or a split-screen player's file). Older versions of the game use `SystemPlayer.sav`. |
 | Wolcen: Lords of Mayhem | *Character*: gold, level, experience, primordial affinity, the four attributes, attribute and passive skill points to spend, the level and experience of each skill, difficulty mode and league, from a character `.json`. Items are in the Tree. |
 | Wolfenstein (2009) | *Player*: gold and ammunition, from `FULL<NN>.SAV` and `PART<NN>.SAV`. |
