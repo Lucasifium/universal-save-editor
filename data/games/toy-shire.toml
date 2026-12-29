@@ -1,7 +1,7 @@
 name = "Toy Shire"
 tab = "Player"
 accent = [200, 130, 70]
-markers = ["/IntData", "/StringData", "/BoolData"]
+markers = ["/IntData/=?Key=T-Coin", "/StringData", "/BoolData"]
 subtitle = "The SaveData.txt file of the game. Your T-Coins. Close the game first."
 
 [[tables]]
