@@ -74690,3 +74690,222 @@ Heavy axe
 
 game.bo2 in the folder of each save
 = game.bo2 na pasta de cada save
+
+Game screen: the levels you can play
+= Tela do jogo: as fases que você pode jogar
+
+AVAutoSave from Steam\userdata\<account>\400360\remote. The levels you can play. Close the game first.
+= AVAutoSave de Steam\userdata\<account>\400360\remote. As fases que você pode jogar. Feche o jogo primeiro.
+
+Game screen: skill levels, and the stars, high score and progress of each area
+= Tela do jogo: níveis de habilidade, e as estrelas, a maior pontuação e o progresso de cada área
+
+BBSaveData from %USERPROFILE%\AppData\LocalLow\co_jp_taito\BUBBLE_BOBBLE_4_FRIENDS\BBSave. Skill levels, and the stars, high score and progress of each area. Skills and stars go up to 3. Close the game first.
+= BBSaveData de %USERPROFILE%\AppData\LocalLow\co_jp_taito\BUBBLE_BOBBLE_4_FRIENDS\BBSave. Níveis de habilidade, e as estrelas, a maior pontuação e o progresso de cada área. Habilidades e estrelas vão até 3. Feche o jogo primeiro.
+
+Game screen: points earned and the points of both sides in the conquest game
+= Tela do jogo: pontos ganhos e os pontos dos dois lados no jogo de conquista
+
+<date and time>.sav from Documents\My Games\Avatar\Saved Games. Points earned and the points of both sides in the conquest game. Close the game first.
+= <date and time>.sav de Documents\My Games\Avatar\Saved Games. Pontos ganhos e os pontos dos dois lados no jogo de conquista. Feche o jogo primeiro.
+
+Game screen: health and the ammunition of each weapon
+= Tela do jogo: vida e a munição de cada arma
+
+save<NN>.sav, autosave<NN>.sav, quicksave<NN>.sav from <install folder>\Saves. Health and the ammunition of each weapon. Close the game first.
+= save<NN>.sav, autosave<NN>.sav, quicksave<NN>.sav de <install folder>\Saves. Vida e a munição de cada arma. Feche o jogo primeiro.
+
+Game screen: coins and finished challenges
+= Tela do jogo: moedas e desafios concluídos
+
+save.sav from Steam\userdata\<account>\307590\remote. Coins and finished challenges. Close the game first.
+= save.sav de Steam\userdata\<account>\307590\remote. Moedas e desafios concluídos. Feche o jogo primeiro.
+
+Game screen: experience, and the unlocked levels and gold skulls of the campaign
+= Tela do jogo: experiência, e as fases desbloqueadas e as caveiras de ouro da campanha
+
+campaign.opt from %USERPROFILE%\Saved Games\SkullsOfTheShogun. Experience, and the unlocked levels and gold skulls of the campaign. Close the game first.
+= campaign.opt de %USERPROFILE%\Saved Games\SkullsOfTheShogun. Experiência, e as fases desbloqueadas e as caveiras de ouro da campanha. Feche o jogo primeiro.
+
+Game screen: hidden characters, best scores, and the hit and cancel records
+= Tela do jogo: personagens ocultos, melhores pontuações e os recordes de golpes e cancelamentos
+
+PROGRESS.BIN from Steam\userdata\<account>\222940\remote\KOFXIII. Hidden characters, best scores, and the hit and cancel records. Close the game first.
+= PROGRESS.BIN de Steam\userdata\<account>\222940\remote\KOFXIII. Personagens ocultos, melhores pontuações e os recordes de golpes e cancelamentos. Feche o jogo primeiro.
+
+Game screen: the gods and trait cards you can pick for a new game
+= Tela do jogo: os deuses e as cartas de traço que você pode escolher em um novo jogo
+
+PlayerProfile.ppsav from <install folder>\Thea2_Data\Profiles\<number>. The gods and trait cards you can pick for a new game. Close the game first.
+= PlayerProfile.ppsav de <install folder>\Thea2_Data\Profiles\<number>. Os deuses e as cartas de traço que você pode escolher em um novo jogo. Feche o jogo primeiro.
+
+Game screen: Zorro Points
+= Tela do jogo: pontos Zorro
+
+Slot<number>ZpSave.dat from %USERPROFILE%\AppData\LocalLow\BKOM Studios\Zorro The Chronicles. Zorro Points. Close the game first.
+= Slot<number>ZpSave.dat de %USERPROFILE%\AppData\LocalLow\BKOM Studios\Zorro The Chronicles. Pontos Zorro. Feche o jogo primeiro.
+
+Hidden characters
+= Personagens ocultos
+
+Straight wins
+= Vitórias sem perder rounds
+
+Special move hits
+= Acertos com golpes especiais
+
+Desperation move hits
+= Acertos com golpes desesperados
+
+Desperation move finishes
+= Finalizações com golpes desesperados
+
+EX special move hits
+= Acertos com golpes especiais EX
+
+EX desperation move hits
+= Acertos com golpes desesperados EX
+
+NEOMAX hits
+= Acertos NEOMAX
+
+NEOMAX finishes
+= Finalizações NEOMAX
+
+Drive cancels
+= Drive Cancels
+
+Super cancels
+= Super Cancels
+
+HD cancels
+= HD Cancels
+
+MAX cancels
+= MAX Cancels
+
+Target actions done
+= Ações-alvo cumpridas
+
+Trait cards
+= Cartas de traço
+
+New points
+= Novos pontos
+
+Gold skull 1
+= Caveira de ouro 1
+
+Gold skull 2
+= Caveira de ouro 2
+
+Gold skull 3
+= Caveira de ouro 3
+
+Challenge mode unlocked
+= Modo desafio desbloqueado
+
+Zorro Points
+= Pontos Zorro
+
+No. {0}
+= Nº {0}
+
+Side {0}
+= Lado {0}
+
+Weapon {0}
+= Arma {0}
+
+Area {0}
+= Área {0}
+
+Challenge 1
+= Desafio 1
+
+Challenge 2
+= Desafio 2
+
+Challenge 3
+= Desafio 3
+
+Challenge 4
+= Desafio 4
+
+Challenge 5
+= Desafio 5
+
+Challenge 6
+= Desafio 6
+
+Challenge 7
+= Desafio 7
+
+Challenge 8
+= Desafio 8
+
+Challenge 9
+= Desafio 9
+
+Challenge 10
+= Desafio 10
+
+Challenge 11
+= Desafio 11
+
+Challenge 12
+= Desafio 12
+
+Challenge 13
+= Desafio 13
+
+Challenge 14
+= Desafio 14
+
+Challenge 15
+= Desafio 15
+
+Challenge 16
+= Desafio 16
+
+Challenge 17
+= Desafio 17
+
+Challenge 18
+= Desafio 18
+
+Challenge 19
+= Desafio 19
+
+Challenge 20
+= Desafio 20
+
+Challenge 21
+= Desafio 21
+
+Challenge 22
+= Desafio 22
+
+Challenge 23
+= Desafio 23
+
+Challenge 24
+= Desafio 24
+
+Challenge 25
+= Desafio 25
+
+Challenge 26
+= Desafio 26
+
+Challenge 27
+= Desafio 27
+
+Challenge 28
+= Desafio 28
+
+Challenge 29
+= Desafio 29
+
+Challenge 30
+= Desafio 30
