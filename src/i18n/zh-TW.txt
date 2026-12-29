@@ -70388,6 +70388,120 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 {0}: bonuses
 = {0}：加成
 
+SaveGame files from %LOCALAPPDATA%\Breathedge\Saved\SaveGames. Close the game first.
+= 位於 %LOCALAPPDATA%\Breathedge\Saved\SaveGames 的 SaveGame。請先關閉遊戲。
+
+latest-save.dat from the game's save folder. Close the game first.
+= 遊戲存檔資料夾中的 latest-save.dat。請先關閉遊戲。
+
+The DefaultData save from the PlayStation or Switch version.
+= PlayStation 或 Switch 版的 DefaultData 存檔。
+
+Kimetsu Points
+= 鬼滅點數
+
+ProjectBakery_EA_SaveWorld1.sav from %LOCALAPPDATA%\ProjectBakery\Saved\SaveGames. Close the game first.
+= 位於 %LOCALAPPDATA%\ProjectBakery\Saved\SaveGames 的 ProjectBakery_EA_SaveWorld1.sav。請先關閉遊戲。
+
+Slot0.sav from the game's SaveGames folder. Close the game first.
+= 遊戲SaveGames 資料夾中的 Slot0.sav。請先關閉遊戲。
+
+GameData.es3 from the game's save folder. Close the game first.
+= 遊戲存檔資料夾中的 GameData.es3。請先關閉遊戲。
+
+Yuanbao
+= 元寶
+
+nsSGv1.sol from the game's Flash save folder. Close the game first.
+= 遊戲Flash 存檔資料夾中的 nsSGv1.sol。請先關閉遊戲。
+
+The OKAMI file from Steam's userdata folder, with all 30 slots. Close the game first.
+= Steam userdata 資料夾中的 OKAMI 檔案，包含全部 30 個存檔欄位。請先關閉遊戲。
+
+Praise
+= 幸玉
+
+Total praise
+= 幸玉總數
+
+PlayerInventorySaveSlot.sav from %LOCALAPPDATA%\SessionGame\Saved\SaveGames. Close the game first.
+= 位於 %LOCALAPPDATA%\SessionGame\Saved\SaveGames 的 PlayerInventorySaveSlot.sav。請先關閉遊戲。
+
+Skater
+= 滑手
+
+Sponsors
+= 贊助商
+
+Rockets.txt from the world's Persistent folder. A tank holds from 0 (empty) to 1 (full). Close the game first.
+= 世界 Persistent 資料夾中的 Rockets.txt。燃料槽數值為 0（空）到 1（滿）。請先關閉遊戲。
+
+The .hot save files. Close the game first.
+= .hot 存檔檔案。請先關閉遊戲。
+
+Save files from the game's SaveData folder. Close the game first.
+= 遊戲 SaveData 資料夾中的存檔檔案。請先關閉遊戲。
+
+Save0.xml from %USERPROFILE%\AppData\LocalLow\OneMoreTime\Tavern Manager Simulator. Close the game first.
+= 位於 %USERPROFILE%\AppData\LocalLow\OneMoreTime\Tavern Manager Simulator 的 Save0.xml。請先關閉遊戲。
+
+SAVEDATA.BIN from Documents\KoeiTecmo\WoLong\Savedata. Close the game first.
+= 位於 Documents\KoeiTecmo\WoLong\Savedata 的 SAVEDATA.BIN。請先關閉遊戲。
+
+Genuine Qi
+= 真氣
+
+Accolades
+= 功績
+
+Game screen: health, oxygen, hunger, thirst, battery and temperature
+= 遊戲介面：生命、氧氣、飢餓、口渴、電量和體溫
+
+Game screen: coins and your high score
+= 遊戲介面：金幣和最高分
+
+the game's save folder
+= 遊戲的存檔資料夾
+
+Game screen: Kimetsu Points and item counts, from the PlayStation and Switch versions
+= 遊戲介面：鬼滅點數和道具數量（PlayStation 和 Switch 版）
+
+a save exported from the console
+= 從主機匯出的存檔
+
+Game screen: money, level, experience and the day
+= 遊戲介面：金錢、等級、經驗和天數
+
+Game screen: money, yuanbao, food, vegetables and meat
+= 遊戲介面：金錢、元寶、糧食、蔬菜和肉
+
+the game's Flash save folder
+= 遊戲的 Flash 存檔資料夾
+
+Game screen: money, praise, items and treasures of every save slot
+= 遊戲介面：每個存檔欄位的金錢、幸玉、道具和寶物
+
+Game screen: money, sponsor standing and park objects
+= 遊戲介面：金錢、贊助商評級和場地道具
+
+Game screen: the fuel in every tank of your rockets
+= 遊戲介面：火箭各燃料槽中的燃料
+
+Game screen: the finished story and unlock-everything switches
+= 遊戲介面：劇情完成和全部解鎖開關
+
+Game screen: money, attack, defence, stamina, mood, bag counts and friendship
+= 遊戲介面：金錢、攻擊、防禦、體力、心情、背包數量和好感
+
+Game screen: money, attribute points and item counts
+= 遊戲介面：金錢、屬性點和道具數量
+
+Game screen: gold, debt, prestige, stock and staff experience
+= 遊戲介面：金幣、債務、聲望、庫存和員工經驗
+
+Game screen: Copper, Genuine Qi and Accolades
+= 遊戲介面：銅錢、真氣和功績
+
 Talent stars
 = 天賦星級
 
@@ -71852,6 +71966,54 @@ Game screen: levels completed, last level and plush toys
 Game screen: cookies, fish and the cats' health
 = 遊戲畫面：餅乾、魚和貓咪的生命值
 
+The .cha character files in %APPDATA%\Secrets of Grindea\Characters. Close the game first.
+= 位於 %APPDATA%\Secrets of Grindea\Characters 的 .cha 角色檔案。請先關閉遊戲。
+
+Silver skill points
+= 銀技能點
+
+Gold skill points
+= 金技能點
+
+Game screen: money, level, skill points and item counts
+= 遊戲介面：金錢、等級、技能點和道具數量
+
+Cultivator
+= 修士
+
+The Avatar files from the game's save folder. Close the game first.
+= 遊戲存檔資料夾中的 Avatar 檔案。請先關閉遊戲。
+
+Spirit stones
+= 靈石
+
+Aptitude
+= 資質
+
+Comprehension
+= 悟性
+
+Divine sense
+= 神識
+
+State of mind
+= 心境
+
+Dao points
+= 悟道點
+
+Lifespan
+= 壽元
+
+Game screen: spirit stones, experience, HP, aptitude, comprehension and age
+= 遊戲介面：靈石、經驗、生命、資質、悟性和年齡
+
+GameProgress0.brp, one for each save slot. Close the game first.
+= GameProgress0.brp，每個存檔欄位一個。請先關閉遊戲。
+
+Game screen: reputation in each area, unlocked characters and locked abilities
+= 遊戲介面：各區域的聲望、已解鎖角色和未解鎖能力
+
 <name>.save from Documents\Barotrauma\Saves\Multiplayer. The campaign's money, levels passed, reputation with each faction, and your hired crew's experience, salary, talent points and skills. The file holds the submarine as well; it is kept as it is. The players of a multiplayer campaign are in the <name>_CharacterData.xml beside it, which has its own screen. Close the game first.
 = Documents\Barotrauma\Saves\Multiplayer 中的 <name>.save。可編輯戰役的資金、已透過的關卡數、與各陣營的聲望，以及你僱用的船員的經驗、薪水、天賦點和技能。檔案中也包含潛艇，會原樣保留。多人戰役的玩家在旁邊的 <name>_CharacterData.xml 中，該檔案有自己的介面。請先關閉遊戲。
 
@@ -73071,9 +73233,6 @@ Unrefined explosive
 
 Phoenix drivers
 = 鳳凰驅動器
-
-Kimetsu Points
-= 鬼滅點數
 
 Amber
 = 琥珀
