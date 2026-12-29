@@ -1,0 +1,19 @@
+name = "SuperTux"
+tab = "Tux"
+accent = [70, 130, 210]
+kind = "SuperTux save"
+markers = ["/Tux"]
+subtitle = '''slot1.stsg to slot5.stsg from the save folder, or the world files of a profile in the newer versions. Lives, coins and the bonus Tux wears, and the levels solved. Close the game first.'''
+
+[[sections]]
+title = "Tux"
+rows = [
+    ["Lives", "/Tux/Lives"],
+    ["Coins", "/Tux/Coins"],
+    ["Score", "/Tux/Score"],
+    ["Bonus", "/Tux/Bonus"],
+]
+
+[[picks]]
+at = ["/Tux/Bonus"]
+names = [["none", "None"], ["growup", "Egg"], ["iceflower", "Ice flower"], ["fireflower", "Fire flower"], ["airflower", "Air flower"], ["earthflower", "Earth flower"]]

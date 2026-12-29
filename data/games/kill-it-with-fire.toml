@@ -1,0 +1,154 @@
+name = "Kill It With Fire"
+tab = "Equipment"
+accent = [214, 92, 40]
+kind = "Unreal Engine save (Kani_SaveGame)"
+markers = ["/DiscoveredEquipment", "/CollectedBatteries"]
+subtitle = '''DefaultSlot_KIWF_01.sav from %LOCALAPPDATA%\Kani\Saved\SaveGames. The equipment, upgrades and batteries found; missing ones can be added. Close the game first.'''
+
+[[tables]]
+title = "Challenges"
+path = "/ChallengeRecords"
+name = ["/ChallengeID"]
+cols = [["Best time (seconds)", "/BestTimeSeconds"], ["Most kills", "/BestNumKills"], ["Completed", "/bCompleted"]]
+names = [
+    ["Suburban_01_Challenge_01", "Suburban 1"],
+    ["Suburban_02_Challenge_01", "Suburban 2"],
+    ["Suburban_03_Challenge_01", "Suburban 3"],
+    ["Town_01_Challenge_01", "Town 1"],
+    ["Town_02_Challenge_01", "Town 2"],
+    ["Town_03_Challenge_01", "Town 3"],
+    ["Office_01_Challenge_01", "Office 1"],
+    ["Office_02_Challenge_01", "Office 2"],
+    ["Apocalypse_01_Challenge_01", "Apocalypse 1"],
+]
+
+[[lists]]
+title = "Equipment"
+path = "/DiscoveredEquipment"
+shape = "ids"
+free = ["/Game/Equipment/RangedWeapons/AssaultRifle/BP_Equipment_AssaultRifle.BP_Equipment_AssaultRifle_C", "/Game/Equipment/Bait/BP_Equipment_Bait.BP_Equipment_Bait_C", "/Game/Equipment/Balloon/BP_Equipment_Balloon.BP_Equipment_Balloon_C", "/Game/Equipment/C4/BP_Equipment_C4.BP_Equipment_C4_C", "/Game/Equipment/RangedWeapons/DBS/BP_Equipment_DBS.BP_Equipment_DBS_C", "/Game/Equipment/EnergyDrink/BP_Equipment_EnergyDrink.BP_Equipment_EnergyDrink_C", "/Game/Equipment/FireExtinguisher/BP_Equipment_FireExtinguisher.BP_Equipment_FireExtinguisher_C", "/Game/Equipment/Flamethrower/BP_Equipment_Flamethrower.BP_Equipment_Flamethrower_C", "/Game/Equipment/RangedWeapons/FlareGun/BP_Equipment_FlareGun.BP_Equipment_FlareGun_C", "/Game/Equipment/Flashbang/BP_Equipment_Flashbang.BP_Equipment_Flashbang_C", "/Game/Equipment/MeleeWeapons/BP_Equipment_FryingPan.BP_Equipment_FryingPan_C", "/Game/Equipment/Gasoline/BP_Equipment_Gasoline.BP_Equipment_Gasoline_C", "/Game/Equipment/Hairspray/BP_Equipment_Hairspray.BP_Equipment_Hairspray_C", "/Game/Equipment/Molotov/BP_Equipment_Molotov.BP_Equipment_Molotov_C", "/Game/Equipment/RangedWeapons/RPG/BP_Equipment_RPG.BP_Equipment_RPG_C", "/Game/Equipment/RangedWeapons/Magnum/BP_Equipment_Magnum.BP_Equipment_Magnum_C", "/Game/Equipment/RangedWeapons/SawLauncher/BP_Equipment_SawLauncher.BP_Equipment_SawLauncher_C", "/Game/Equipment/RangedWeapons/SilencedPistol/BP_Equipment_SilencedPistol.BP_Equipment_SilencedPistol_C", "/Game/Equipment/Tracker/BP_Equipment_Tracker.BP_Equipment_Tracker_C", "/Game/Equipment/Trimmer/BP_Equipment_Trimmer.BP_Equipment_Trimmer_C", "/Game/Equipment/ThrowingStars/BP_Equipment_ThrowingStars.BP_Equipment_ThrowingStars_C"]
+names = [
+    ["/Game/Equipment/RangedWeapons/AssaultRifle/BP_Equipment_AssaultRifle.BP_Equipment_AssaultRifle_C", "Assault rifle"],
+    ["/Game/Equipment/Bait/BP_Equipment_Bait.BP_Equipment_Bait_C", "Bait"],
+    ["/Game/Equipment/Balloon/BP_Equipment_Balloon.BP_Equipment_Balloon_C", "Balloon"],
+    ["/Game/Equipment/C4/BP_Equipment_C4.BP_Equipment_C4_C", "C4"],
+    ["/Game/Equipment/RangedWeapons/DBS/BP_Equipment_DBS.BP_Equipment_DBS_C", "Double Barrel Shotgun"],
+    ["/Game/Equipment/EnergyDrink/BP_Equipment_EnergyDrink.BP_Equipment_EnergyDrink_C", "Energy drink"],
+    ["/Game/Equipment/FireExtinguisher/BP_Equipment_FireExtinguisher.BP_Equipment_FireExtinguisher_C", "Fire extinguisher"],
+    ["/Game/Equipment/Flamethrower/BP_Equipment_Flamethrower.BP_Equipment_Flamethrower_C", "Flamethrower"],
+    ["/Game/Equipment/RangedWeapons/FlareGun/BP_Equipment_FlareGun.BP_Equipment_FlareGun_C", "Flare gun"],
+    ["/Game/Equipment/Flashbang/BP_Equipment_Flashbang.BP_Equipment_Flashbang_C", "Flashbang"],
+    ["/Game/Equipment/MeleeWeapons/BP_Equipment_FryingPan.BP_Equipment_FryingPan_C", "Frying pan"],
+    ["/Game/Equipment/Gasoline/BP_Equipment_Gasoline.BP_Equipment_Gasoline_C", "Gasoline"],
+    ["/Game/Equipment/Hairspray/BP_Equipment_Hairspray.BP_Equipment_Hairspray_C", "Hairspray"],
+    ["/Game/Equipment/Molotov/BP_Equipment_Molotov.BP_Equipment_Molotov_C", "Molotov Cocktail"],
+    ["/Game/Equipment/RangedWeapons/RPG/BP_Equipment_RPG.BP_Equipment_RPG_C", "RPG"],
+    ["/Game/Equipment/RangedWeapons/Magnum/BP_Equipment_Magnum.BP_Equipment_Magnum_C", "Revolver"],
+    ["/Game/Equipment/RangedWeapons/SawLauncher/BP_Equipment_SawLauncher.BP_Equipment_SawLauncher_C", "Saw launcher"],
+    ["/Game/Equipment/RangedWeapons/SilencedPistol/BP_Equipment_SilencedPistol.BP_Equipment_SilencedPistol_C", "Silenced pistol"],
+    ["/Game/Equipment/Tracker/BP_Equipment_Tracker.BP_Equipment_Tracker_C", "Spider Tracker"],
+    ["/Game/Equipment/Trimmer/BP_Equipment_Trimmer.BP_Equipment_Trimmer_C", "String Trimmer"],
+    ["/Game/Equipment/ThrowingStars/BP_Equipment_ThrowingStars.BP_Equipment_ThrowingStars_C", "Throwing stars"],
+]
+
+[[lists]]
+title = "Upgrades"
+path = "/DiscoveredUpgrades"
+shape = "ids"
+free = ["/Game/Core/Upgrades/NormalUpgrades/Upgrade_Town_01_01_FireBullets.Upgrade_Town_01_01_FireBullets", "/Game/Core/Upgrades/NormalUpgrades/Upgrade_Office_01_01_Flashlight.Upgrade_Office_01_01_Flashlight", "/Game/Core/Upgrades/NormalUpgrades/Upgrade_Town_02_01_Magnet.Upgrade_Town_02_01_Magnet", "/Game/Core/Upgrades/NormalUpgrades/Upgrade_Suburban_02_01_QuickSwapSlots.Upgrade_Suburban_02_01_QuickSwapSlots", "/Game/Core/Upgrades/NormalUpgrades/Upgrade_Town_03_01_ReflexSight.Upgrade_Town_03_01_ReflexSight", "/Game/Core/Upgrades/NormalUpgrades/Upgrade_Suburban_03_01_Sprint.Upgrade_Suburban_03_01_Sprint", "/Game/Core/Upgrades/NormalUpgrades/Upgrade_Suburban_01_01_Throw.Upgrade_Suburban_01_01_Throw", "/Game/Core/Upgrades/NormalUpgrades/Upgrade_Apocalypse_01_01_TinyMode.Upgrade_Apocalypse_01_01_TinyMode", "/Game/Core/Upgrades/TrackerUpgrades/Upgrade_Tracker_Apocalypse_01_02_XRay.Upgrade_Tracker_Apocalypse_01_02_XRay", "/Game/Core/Upgrades/TrackerUpgrades/Upgrade_Tracker_Town_01_01_Battery.Upgrade_Tracker_Town_01_01_Battery", "/Game/Core/Upgrades/TrackerUpgrades/Upgrade_Tracker_Town_02_01_Identifier.Upgrade_Tracker_Town_02_01_Identifier", "/Game/Core/Upgrades/TrackerUpgrades/Upgrade_Tracker_Office_01_01_Laser.Upgrade_Tracker_Office_01_01_Laser", "/Game/Core/Upgrades/TrackerUpgrades/Upgrade_Tracker_Town_03_01_QuickSwap.Upgrade_Tracker_Town_03_01_QuickSwap", "/Game/Core/Upgrades/TrackerUpgrades/Upgrade_Tracker_Suburban_02_01_Radar.Upgrade_Tracker_Suburban_02_01_Radar", "/Game/Core/Upgrades/TrackerUpgrades/Upgrade_Tracker_Apocalypse_01_01_Secrets.Upgrade_Tracker_Apocalypse_01_01_Secrets", "/Game/Core/Upgrades/TrackerUpgrades/Upgrade_Tracker_Suburban_03_01_Count.Upgrade_Tracker_Suburban_03_01_Count", "/Game/Core/Upgrades/TrackerUpgrades/Upgrade_Tracker_Apocalypse_01_03_UnlimitedPower.Upgrade_Tracker_Apocalypse_01_03_UnlimitedPower", "/Game/Core/Upgrades/NormalUpgrades/Upgrade_Apocalypse_01_03_UnlimitedAmmo.Upgrade_Apocalypse_01_03_UnlimitedAmmo", "/Game/Core/Upgrades/NormalUpgrades/Upgrade_Apocalypse_01_02_UnlitMode.Upgrade_Apocalypse_01_02_UnlitMode"]
+names = [
+    ["/Game/Core/Upgrades/NormalUpgrades/Upgrade_Town_01_01_FireBullets.Upgrade_Town_01_01_FireBullets", "Fire bullets"],
+    ["/Game/Core/Upgrades/NormalUpgrades/Upgrade_Office_01_01_Flashlight.Upgrade_Office_01_01_Flashlight", "Flashlight"],
+    ["/Game/Core/Upgrades/NormalUpgrades/Upgrade_Town_02_01_Magnet.Upgrade_Town_02_01_Magnet", "Magnet"],
+    ["/Game/Core/Upgrades/NormalUpgrades/Upgrade_Suburban_02_01_QuickSwapSlots.Upgrade_Suburban_02_01_QuickSwapSlots", "Quick swap slots"],
+    ["/Game/Core/Upgrades/NormalUpgrades/Upgrade_Town_03_01_ReflexSight.Upgrade_Town_03_01_ReflexSight", "Reflex sight"],
+    ["/Game/Core/Upgrades/NormalUpgrades/Upgrade_Suburban_03_01_Sprint.Upgrade_Suburban_03_01_Sprint", "Sprint"],
+    ["/Game/Core/Upgrades/NormalUpgrades/Upgrade_Suburban_01_01_Throw.Upgrade_Suburban_01_01_Throw", "Throw"],
+    ["/Game/Core/Upgrades/NormalUpgrades/Upgrade_Apocalypse_01_01_TinyMode.Upgrade_Apocalypse_01_01_TinyMode", "Tiny mode"],
+    ["/Game/Core/Upgrades/TrackerUpgrades/Upgrade_Tracker_Apocalypse_01_02_XRay.Upgrade_Tracker_Apocalypse_01_02_XRay", "Tracker: X-ray"],
+    ["/Game/Core/Upgrades/TrackerUpgrades/Upgrade_Tracker_Town_01_01_Battery.Upgrade_Tracker_Town_01_01_Battery", "Tracker: battery"],
+    ["/Game/Core/Upgrades/TrackerUpgrades/Upgrade_Tracker_Town_02_01_Identifier.Upgrade_Tracker_Town_02_01_Identifier", "Tracker: identifier"],
+    ["/Game/Core/Upgrades/TrackerUpgrades/Upgrade_Tracker_Office_01_01_Laser.Upgrade_Tracker_Office_01_01_Laser", "Tracker: laser"],
+    ["/Game/Core/Upgrades/TrackerUpgrades/Upgrade_Tracker_Town_03_01_QuickSwap.Upgrade_Tracker_Town_03_01_QuickSwap", "Tracker: quick swap"],
+    ["/Game/Core/Upgrades/TrackerUpgrades/Upgrade_Tracker_Suburban_02_01_Radar.Upgrade_Tracker_Suburban_02_01_Radar", "Tracker: radar"],
+    ["/Game/Core/Upgrades/TrackerUpgrades/Upgrade_Tracker_Apocalypse_01_01_Secrets.Upgrade_Tracker_Apocalypse_01_01_Secrets", "Tracker: secrets"],
+    ["/Game/Core/Upgrades/TrackerUpgrades/Upgrade_Tracker_Suburban_03_01_Count.Upgrade_Tracker_Suburban_03_01_Count", "Tracker: spider count"],
+    ["/Game/Core/Upgrades/TrackerUpgrades/Upgrade_Tracker_Apocalypse_01_03_UnlimitedPower.Upgrade_Tracker_Apocalypse_01_03_UnlimitedPower", "Tracker: unlimited power"],
+    ["/Game/Core/Upgrades/NormalUpgrades/Upgrade_Apocalypse_01_03_UnlimitedAmmo.Upgrade_Apocalypse_01_03_UnlimitedAmmo", "Unlimited ammo"],
+    ["/Game/Core/Upgrades/NormalUpgrades/Upgrade_Apocalypse_01_02_UnlitMode.Upgrade_Apocalypse_01_02_UnlitMode", "Unlit mode"],
+]
+
+[[lists]]
+title = "Batteries"
+path = "/CollectedBatteries"
+shape = "ids"
+free = ["Suburban_02_Battery_04", "Suburban_02_Battery_05", "Suburban_02_Battery_06", "Suburban_02_Battery_07", "Suburban_02_Battery_08", "Suburban_02_Battery_09", "Suburban_02_Battery_10", "Suburban_03_Battery_1", "Suburban_03_Battery_2", "Suburban_03_Battery_3", "Suburban_03_Battery_4", "Suburban_03_Battery_5", "Suburban_03_Battery_6", "Suburban_03_Battery_7", "Suburban_03_Battery_8", "Town_01_Battery_1", "Town_01_Battery_2", "Town_01_Battery_3", "Town_01_Battery_4", "Town_01_Battery_5", "Town_01_Battery_6", "Town_01_Battery_7", "Town_01_Battery_8", "Town_01_Battery_9", "Town_02_Battery_1", "Town_02_Battery_2", "Town_02_Battery_3", "Town_02_Battery_4", "Town_02_Battery_5", "Town_02_Battery_6", "Town_02_Battery_7", "Town_02_Battery_8", "Town_03_Battery_1", "Town_03_Battery_2", "Town_03_Battery_3", "Town_03_Battery_4", "Town_03_Battery_5", "Town_03_Battery_6", "Town_03_Battery_7", "Town_03_Battery_8", "Town_03_Battery_9", "Office_01_Battery_1", "Office_01_Battery_2", "Office_01_Battery_3", "Office_01_Battery_4", "Office_01_Battery_5", "Office_01_Battery_6", "Office_01_Battery_7", "Office_01_Battery_8", "Office_02_Battery_1_01", "Office_02_Battery_2_01", "Office_02_Battery_3_01", "Office_02_Battery_4_01", "Office_02_Battery_5_01", "Office_02_Battery_6_01", "Office_02_Battery_7_01", "Office_02_Battery_8_01", "Office_02_Battery_9_01", "Apocalypse_01_Battery_1", "Apocalypse_01_Battery_2", "Apocalypse_01_Battery_3", "Apocalypse_01_Battery_4", "Apocalypse_01_Battery_5", "Apocalypse_01_Battery_6", "Apocalypse_01_Battery_7", "Apocalypse_01_Battery_8", "Apocalypse_01_Battery_9"]
+names = [
+    ["Suburban_02_Battery_04", "Suburban 2: battery 4"],
+    ["Suburban_02_Battery_05", "Suburban 2: battery 5"],
+    ["Suburban_02_Battery_06", "Suburban 2: battery 6"],
+    ["Suburban_02_Battery_07", "Suburban 2: battery 7"],
+    ["Suburban_02_Battery_08", "Suburban 2: battery 8"],
+    ["Suburban_02_Battery_09", "Suburban 2: battery 9"],
+    ["Suburban_02_Battery_10", "Suburban 2: battery 10"],
+    ["Suburban_03_Battery_1", "Suburban 3: battery 1"],
+    ["Suburban_03_Battery_2", "Suburban 3: battery 2"],
+    ["Suburban_03_Battery_3", "Suburban 3: battery 3"],
+    ["Suburban_03_Battery_4", "Suburban 3: battery 4"],
+    ["Suburban_03_Battery_5", "Suburban 3: battery 5"],
+    ["Suburban_03_Battery_6", "Suburban 3: battery 6"],
+    ["Suburban_03_Battery_7", "Suburban 3: battery 7"],
+    ["Suburban_03_Battery_8", "Suburban 3: battery 8"],
+    ["Town_01_Battery_1", "Town 1: battery 1"],
+    ["Town_01_Battery_2", "Town 1: battery 2"],
+    ["Town_01_Battery_3", "Town 1: battery 3"],
+    ["Town_01_Battery_4", "Town 1: battery 4"],
+    ["Town_01_Battery_5", "Town 1: battery 5"],
+    ["Town_01_Battery_6", "Town 1: battery 6"],
+    ["Town_01_Battery_7", "Town 1: battery 7"],
+    ["Town_01_Battery_8", "Town 1: battery 8"],
+    ["Town_01_Battery_9", "Town 1: battery 9"],
+    ["Town_02_Battery_1", "Town 2: battery 1"],
+    ["Town_02_Battery_2", "Town 2: battery 2"],
+    ["Town_02_Battery_3", "Town 2: battery 3"],
+    ["Town_02_Battery_4", "Town 2: battery 4"],
+    ["Town_02_Battery_5", "Town 2: battery 5"],
+    ["Town_02_Battery_6", "Town 2: battery 6"],
+    ["Town_02_Battery_7", "Town 2: battery 7"],
+    ["Town_02_Battery_8", "Town 2: battery 8"],
+    ["Town_03_Battery_1", "Town 3: battery 1"],
+    ["Town_03_Battery_2", "Town 3: battery 2"],
+    ["Town_03_Battery_3", "Town 3: battery 3"],
+    ["Town_03_Battery_4", "Town 3: battery 4"],
+    ["Town_03_Battery_5", "Town 3: battery 5"],
+    ["Town_03_Battery_6", "Town 3: battery 6"],
+    ["Town_03_Battery_7", "Town 3: battery 7"],
+    ["Town_03_Battery_8", "Town 3: battery 8"],
+    ["Town_03_Battery_9", "Town 3: battery 9"],
+    ["Office_01_Battery_1", "Office 1: battery 1"],
+    ["Office_01_Battery_2", "Office 1: battery 2"],
+    ["Office_01_Battery_3", "Office 1: battery 3"],
+    ["Office_01_Battery_4", "Office 1: battery 4"],
+    ["Office_01_Battery_5", "Office 1: battery 5"],
+    ["Office_01_Battery_6", "Office 1: battery 6"],
+    ["Office_01_Battery_7", "Office 1: battery 7"],
+    ["Office_01_Battery_8", "Office 1: battery 8"],
+    ["Office_02_Battery_1_01", "Office 2: battery 1"],
+    ["Office_02_Battery_2_01", "Office 2: battery 2"],
+    ["Office_02_Battery_3_01", "Office 2: battery 3"],
+    ["Office_02_Battery_4_01", "Office 2: battery 4"],
+    ["Office_02_Battery_5_01", "Office 2: battery 5"],
+    ["Office_02_Battery_6_01", "Office 2: battery 6"],
+    ["Office_02_Battery_7_01", "Office 2: battery 7"],
+    ["Office_02_Battery_8_01", "Office 2: battery 8"],
+    ["Office_02_Battery_9_01", "Office 2: battery 9"],
+    ["Apocalypse_01_Battery_1", "Apocalypse 1: battery 1"],
+    ["Apocalypse_01_Battery_2", "Apocalypse 1: battery 2"],
+    ["Apocalypse_01_Battery_3", "Apocalypse 1: battery 3"],
+    ["Apocalypse_01_Battery_4", "Apocalypse 1: battery 4"],
+    ["Apocalypse_01_Battery_5", "Apocalypse 1: battery 5"],
+    ["Apocalypse_01_Battery_6", "Apocalypse 1: battery 6"],
+    ["Apocalypse_01_Battery_7", "Apocalypse 1: battery 7"],
+    ["Apocalypse_01_Battery_8", "Apocalypse 1: battery 8"],
+    ["Apocalypse_01_Battery_9", "Apocalypse 1: battery 9"],
+]

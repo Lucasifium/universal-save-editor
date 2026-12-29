@@ -1,0 +1,20 @@
+name = "Constantine"
+tab = "Health"
+accent = [190, 120, 50]
+kind = "Constantine save"
+markers = ["/Constantine/Health"]
+subtitle = '''Profile_<name>_PlayerState.dpt and Profile_<name>_GroupState.dat. Health and the ammo of each weapon. Change both files the same way. Close the game first.'''
+tiles = [
+    ["Health", "/Constantine/Health"],
+]
+
+[[sections]]
+title = "Health"
+rows = [
+    ["Health", "/Constantine/Health"],
+]
+
+[[lists]]
+title = "Ammo"
+path = "/Ammo"
+shape = "map"
