@@ -6146,9 +6146,6 @@ user_firearms.dat, beside user_progression.dat in %LOCALAPPDATA%\\Saber\\WWZ\\cl
 A Quicksave or Autosave file: your needs, skills, bag, village storage, villagers, recipes and the world rules. Money is the Coin item in the bag. Health, stamina, food and water are kept as fractions, where 1 is 100%. Close the game first.
 = Quicksave または Autosave ファイル: 体の状態、スキル、バッグ、村の倉庫、村人、レシピ、ワールドのルール。お金はバッグの中の Coin です。体力、スタミナ、食料、水は割合で保存され、1が100%です。先にゲームを終了してください。
 
-A save from %LOCALAPPDATA%\\Medieval_Dynasty\\Saved\\SaveGames, from version 2 of the game on. Every player's needs, skills and bag, the village storage, your villagers and the world rules. Coins are in the bag. Close the game first.
-= %LOCALAPPDATA%\Medieval_Dynasty\Saved\SaveGames のセーブ (ゲームのバージョン 2 以降)。各プレイヤーの体の状態、スキル、バッグ、村の倉庫、村人、ワールドのルール。コインはバッグの中です。先にゲームを終了してください。
-
 Add missions and grades
 = ミッションと評価を追加
 
@@ -6226,9 +6223,6 @@ Game screen: credits, experience and tournament fame from career.cres, and the p
 
 Game screen: health, stamina, food and water, reputation, tax, the technology points, the skill levels, the bag and the village storage by name (money is the Coin item), your villagers, recipes and the world rules
 = ゲーム画面: 体力、スタミナ、食料と水、評判、税、技術ポイント、スキルレベル、名前で表示するバッグと村の倉庫 (お金は Coin)、村人、レシピ、ワールドのルール
-
-Game screen: the best rating, best time and times completed of every mission (LevelStats.sav), and the missions and grades that open rewards (MetaGameProfile.sav). The roster opens for Tree editing
-= ゲーム画面: 各ミッションの最高評価、最短時間、クリア回数 (LevelStats.sav) と、報酬を開放するミッションと評価 (MetaGameProfile.sav)。隊員名簿はツリーで編集できます
 
 Game screen: the player's and the station's money, popularity, fuel, the station's levels, stock and decorations
 = ゲーム画面: プレイヤーとスタンドの所持金、人気、燃料、スタンドのレベル、在庫、装飾
@@ -8713,9 +8707,6 @@ survival_1 (2, 3) from Documents\\Klei\\DoNotStarve\\save. Health, hunger, sanit
 
 Health, hunger, sanity and temperature, the inventory, worn backpack and every chest (add, swap or remove items, repair gear, freshen food, full stacks of crafting materials), the recipes learned, the season and the day count
 = 体力、空腹度、正気度、体温、持ち物、装備中のバックパック、すべてのチェスト（アイテムの追加・入れ替え・削除、装備の修理、食べ物の鮮度回復、素材を最大数に）、習得したレシピ、季節、日数
-
-A player's own file: health, hunger, sanity, temperature and wetness, the inventory and worn backpack (add, swap or remove items, repair gear, freshen food, full stacks of crafting materials) and the recipes learned. The world file: days passed and the days into and left in the season
-= プレイヤーのファイル：体力、空腹度、正気度、体温、濡れ具合、持ち物と装備中のバックパック（アイテムの追加・入れ替え・削除、装備の修理、食べ物の鮮度回復、素材を最大数に）、習得したレシピ。ワールドのファイル：経過日数、季節の経過日数と残り日数
 
 # src/game_ui/raft.rs
 
@@ -38928,9 +38919,6 @@ Game screen: Frank's level, PP, maximum health and skills (with buttons to learn
 Game screen: Frank's level, PP, money and the attack, speed, health, item-slot and throwing upgrades (with a button to max them), with the load screen's copy kept in step; all the file's CRC-32s are rewritten
 = ゲーム画面: Frank のレベル、PP、所持金、攻撃、スピード、体力、アイテムスロット、投擲の強化 (すべて最大にするボタン付き)。ロード画面側のコピーも連動して更新され、ファイル内のすべての CRC-32 は書き直されます
 
-Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Base staff member (rank, skill, section, morale, proficiency, stat bonus; buttons to promote everyone to S++ and max morale), resource stockpiles with a Max crafting materials button, a button to open every Mother Base section, and the Mother Base and lifetime-statistics counters; every other variable in the save is in the Tree under the game's own variable names. The save's encryption and checksum are redone on write. Ground Zeroes saves (mgsv_gz_save_data_gl_en0/1 in Steam\userdata\<account>\311340\remote) are decrypted for the hex view, with the checksum redone on write
-= ゲーム画面: GMP (および FOB ウォレット)、英雄ポイントと悪魔ポイント、Mother Base のすべてのスタッフ (ランク、スキル、セクション、士気、熟練度、ステータスボーナス。全員を S++ に昇格するボタンと士気を最大にするボタン付き)、資源の備蓄 (クラフト素材を最大に ボタン付き)、Mother Base のすべてのセクションを開放するボタン、Mother Base と通算統計のカウンター。セーブ内のその他すべての変数は、ゲーム固有の変数名でツリーに表示されます。セーブの暗号化とチェックサムは書き込み時にやり直されます。 Ground Zeroes のセーブ（Steam\userdata\<account>\311340\remote の mgsv_gz_save_data_gl_en0/1）は16進表示用に復号され、書き込み時にチェックサムが再計算されます。
-
 Game screen: Gil and play time; each character's level (shown from the experience), experience, HP, MP, enemies defeated and bonus stats; each Vision's awakening and mastery points; item quantities with a Max consumables button (99 each, key items left alone); the artifacts you hold, switched on or off. Decrypted and encrypted again with the checksum rewritten.
 = ゲーム画面: Gil とプレイ時間、各キャラクターのレベル (経験値から算出して表示)、経験値、HP、MP、撃破した敵の数、ボーナスステータス、各 Vision の覚醒ポイントと熟練ポイント、アイテム数量 (消耗品を最大にするボタン付き。各 99、キーアイテムは変更しません)、所持しているアーティファクトのオン/オフ。復号して開き、チェックサムを書き直して再び暗号化します
 
@@ -40716,9 +40704,6 @@ GAMEDATA slot files from Documents\\KoeiTecmo\\A18\\SAVEDATA (the original 2017 
 GAMEDATA00 to GAMEDATA30 from Documents\\KoeiTecmo\\A17\\SAVEDATA (the original 2017 release). Cole and Tess exchange tickets; item qualities and recipes are left alone.
 = Documents\KoeiTecmo\A17\SAVEDATA の GAMEDATA00～GAMEDATA30（2017年発売の初期版）。Cole と Tess はチケットを交換します。アイテムの品質とレシピはそのままです。
 
-Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Base staff member (rank, skill, section, morale, proficiency, stat bonus; buttons to promote everyone to S++ and max morale), resource stockpiles with a Max crafting materials button, a button to open every Mother Base section, and the Mother Base and lifetime-statistics counters; every other variable in the save is in the Tree under the game's own variable names. The save's encryption and checksum are redone on write. Ground Zeroes saves (mgsv_gz_save_data_gl_en0/1 in Steam\\userdata\\<account>\\311340\\remote) are decrypted for the hex view, with the checksum redone on write
-= ゲーム画面：GMP（と FOB ウォレット）、英雄ポイントと悪魔ポイント、マザーベースの全スタッフ（ランク、スキル、部門、士気、熟練度、ステータスボーナス。全員を S++ に昇進・士気を最大にするボタン付き）、「クラフト素材を最大に」ボタン付きのリソース備蓄、マザーベースの全部門を開くボタン、マザーベースと通算統計のカウンター。セーブ内のその他の変数はすべて、ゲーム自身の変数名でツリーにあります。セーブの暗号化とチェックサムは書き込み時にやり直されます。Ground Zeroes のセーブ (Steam\userdata\<account>\311340\remote 内の mgsv_gz_save_data_gl_en0/1) は16進ビュー用に復号され、チェックサムは書き込み時にやり直されます
-
 Only what you already have is listed, up to 99 of each.
 = すでに持っているものだけを表示します。各 99 まで。
 
@@ -41055,9 +41040,6 @@ Muerta
 
 Nublar
 = Nublar
-
-Opens as a career file: the save's zip is opened whole and its career, island and play time are shown; where the save has a career money table it is edited the same way as in the first game
-= キャリアファイルとして開きます。セーブの zip を丸ごと開き、キャリア、島、プレイ時間を表示します。セーブにキャリア資金のテーブルがあれば、最初の作品と同じ方法で編集します
 
 Pena
 = Pena
@@ -41423,9 +41405,6 @@ sav.dat from AppData\\LocalLow\\Acid Wizard Studio\\Darkwood\\prof1 (one prof fo
 Workbench level
 = 作業台のレベル
 
-<name>.save from Documents\\Barotrauma\\Saves\\Multiplayer. The campaign's money, levels passed, reputation with each faction, and your hired crew's experience, salary, talent points and skills. The file holds the submarine as well; it is kept as it is. Your own character is in the <name>_CharacterData.xml beside it. Close the game first.
-= Documents\Barotrauma\Saves\Multiplayer の <name>.save。キャンペーンの所持金、クリアしたレベル数、各勢力との評判、雇った乗組員の経験値・給料・タレントポイント・スキルを編集できます。ファイルには潜水艦も含まれますが、そのまま保持されます。自分のキャラクターは隣の <name>_CharacterData.xml にあります。先にゲームを閉じてください。
-
 Levels passed
 = クリアしたレベル
 
@@ -41453,14 +41432,8 @@ Helm
 sav.dat (one prof folder per profile; the _bak copies are backups)
 = sav.dat（プロフィールごとに prof フォルダが1つ。_bak のコピーはバックアップです）
 
-<name>.save (<name>_CharacterData.xml beside it holds your own character)
-= <name>.save（隣の <name>_CharacterData.xml に自分のキャラクターがあります）
-
 Game screen: level, experience, health, stamina and lives, karma, the day and workbench level, and every item in the backpack and hotbar by name and amount. Plain JSON, read and written in place
 = ゲーム画面：レベル、経験値、体力、スタミナ、残機、カルマ、日数と作業台のレベル、バックパックとホットバーのすべてのアイテム（名前と数量）。素のJSONをその場で読み書きします
-
-Game screen: the campaign's money, levels passed, reputation with each faction, and the hired crew's experience, talent points, salary and skills. The .save file (a gzip bundle of the submarine and the game session) is opened and packed again with the submarine kept as it was
-= ゲーム画面：キャンペーンの所持金、クリアしたレベル数、各勢力との評判、雇った乗組員の経験値、タレントポイント、給料、スキル。.save ファイル（潜水艦とゲームセッションをまとめた gzip）を開き、潜水艦をそのままにして再び梱包します
 
 Boredom
 = 退屈
@@ -43823,9 +43796,6 @@ Days into the season
 
 Days left in the season
 = 季節の残り日数
-
-The newest numbered file in Documents\\Klei\\DoNotStarveTogether\\<id>\\Cluster_N\\Master\\save\\session\\<session id>. The days passed and the days into and left in the season of the world. The caves follow the day and the season of the Master world, so edit the Master file. A player's own file (health, inventory) opens on its own screen, and the .meta file beside the save keeps the old day for the server list until the game saves again. Stop the server (or the game) first.
-= Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> 内の番号が最も新しいファイル。ワールドの経過日数と、季節の経過日数・残り日数。プレイヤー自身のファイル(体力、インベントリ)は専用の画面で開きます。洞窟は Master ワールドの日数と季節に従うため、Master のファイルを編集してください。セーブ横の .meta ファイルは、ゲームが再び保存するまでサーバー一覧用に古い日数を保持します。先にサーバー(またはゲーム)を止めてください。
 
 # Resident Evil 2 (2019)
 Counterattacks
@@ -62587,7 +62557,7 @@ Air jump
 = 空中ジャンプ
 
 Bond
-= ボンド
+= 絆
 
 Campus
 = キャンパス
@@ -70252,6 +70222,360 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 {0}: bonuses
 = {0}: ボーナス
 
+Save1.sav to Save3.sav and AutoSave.sav from the game's SaveGames folder. Gold, health, courage, level and experience. Close the game first.
+= ゲームの SaveGames フォルダー内 Save1.sav～Save3.sav と AutoSave.sav。ゴールド、体力、勇気、レベル、経験値。先にゲームを終了してください。
+
+Max courage
+= 最大勇気
+
+Auto04.sav and the other slots from the DXMTS\Saved\SaveGames folder. Money, points and item counts. Close the game first.
+= DXMTS\Saved\SaveGames フォルダー内 Auto04.sav とほかのスロット。所持金、ポイント、アイテム数。先にゲームを終了してください。
+
+Element release points
+= エレメント解放ポイント
+
+Mercenary rank points
+= 傭兵ランクポイント
+
+Healing items
+= 回復アイテム
+
+Camp items
+= キャンプアイテム
+
+NorGame.sav from the game's SaveGames folder. Currency and slime tokens. Close the game first.
+= ゲームの SaveGames フォルダー内 NorGame.sav。通貨とスライムトークン。先にゲームを終了してください。
+
+Currency earned
+= 獲得した通貨
+
+Currency spent
+= 使った通貨
+
+Slime tokens
+= スライムトークン
+
+savefileA, savefileB and savefileC from the game's Saves folder. Items carried and run statistics. Close the game first.
+= ゲームの Saves フォルダー内 savefileA、savefileB、savefileC。所持アイテムとプレイ統計。先にゲームを終了してください。
+
+The .json.gz files in the ktsav folders of the game's saves folder. Health and ammunition. Close the game first.
+= ゲームの saves フォルダー内の ktsav フォルダーにある .json.gz ファイル。体力と弾薬。先にゲームを終了してください。
+
+Ammo type 2
+= 弾薬タイプ2
+
+Ammo type 3
+= 弾薬タイプ3
+
+Ammo type 4
+= 弾薬タイプ4
+
+Ammo type 5
+= 弾薬タイプ5
+
+Ammo type 6
+= 弾薬タイプ6
+
+The .tres save named after your character. Skill ranks. Close the game first.
+= キャラクター名の付いた .tres セーブ。スキルランク。先にゲームを終了してください。
+
+Db.xml from the Daedalic Entertainment GmbH\Skyhill\Savegames folder. Health, food, level and skill points. Close the game first.
+= Daedalic Entertainment GmbH\Skyhill\Savegames フォルダー内 Db.xml。体力、食料、レベル、スキルポイント。先にゲームを終了してください。
+
+Max food
+= 最大食料
+
+savegame1.save and the other slots from the game's save folder. Money and the levels of the active party. Close the game first.
+= ゲームのセーブフォルダー内 savegame1.save とほかのスロット。所持金とアクティブパーティーのレベル。先にゲームを終了してください。
+
+Active party
+= アクティブパーティー
+
+Class level
+= クラスレベル
+
+Slot1_m0.sav and its neighbours from the slot folders in the game's SaveGames folder. Gold. Close the game first.
+= ゲームの SaveGames フォルダー内の各スロットフォルダーにある Slot1_m0.sav と関連ファイル。ゴールド。先にゲームを終了してください。
+
+release_state.txt and the other state files from the game's dialogic saves folder. Health and coins. Close the game first.
+= ゲームの dialogic saves フォルダー内 release_state.txt とほかのスロット。体力とコイン。先にゲームを終了してください。
+
+Coins (chapter 2)
+= コイン（第2章）
+
+progressdata.json from the game's save folder. Levels finished, stars and plush toys. Close the game first.
+= ゲームのセーブフォルダー内 progressdata.json。クリアしたレベル、星、ぬいぐるみ。先にゲームを終了してください。
+
+Plush toys
+= ぬいぐるみ
+
+Slot1.es3 from the game's save folder. Money. Close the game first.
+= ゲームのセーブフォルダー内 Slot1.es3。所持金。先にゲームを終了してください。
+
+yg0.save and the other slots from the game's save folder. Cookies, fish and the cats' health. Close the game first.
+= ゲームのセーブフォルダー内 yg0.save とほかのスロット。クッキー、魚、ネコの体力。先にゲームを終了してください。
+
+Health (cat 1)
+= 体力（ネコ1）
+
+Health (cat 2)
+= 体力（ネコ2）
+
+saveData.sav from the game's save folder. Driver level and experience. Close the game first.
+= ゲームのセーブフォルダー内 saveData.sav。運転手のレベルと経験値。先にゲームを終了してください。
+
+roster.xml from the game's save folder. The experience of every trooper. Close the game first.
+= ゲームのセーブフォルダー内 roster.xml。各隊員の経験値。先にゲームを終了してください。
+
+SG_SaveSlotData_Slot1.sav and the other slots from the game's SaveGames folder. Each level's progress and deaths. Close the game first.
+= ゲームの SaveGames フォルダー内 SG_SaveSlotData_Slot1.sav とほかのスロット。各レベルの進行状況と死亡回数。先にゲームを終了してください。
+
+Bandage
+= 包帯
+
+Game screen: health and coins
+= ゲーム画面：体力とコイン
+
+Game screen: driver level and experience
+= ゲーム画面：運転手のレベルと経験値
+
+Game screen: gold, health, courage, level and experience
+= ゲーム画面：ゴールド、体力、勇気、レベル、経験値
+
+Game screen: money, element release points, mercenary rank points and item counts
+= ゲーム画面：所持金、エレメント解放ポイント、傭兵ランクポイント、アイテム数
+
+Game screen: gold
+= ゲーム画面：ゴールド
+
+Game screen: the experience and missions won of every trooper
+= ゲーム画面：各隊員の経験値と成功ミッション数
+
+Game screen: health and ammunition
+= ゲーム画面：体力と弾薬
+
+Game screen: currency earned and spent, and slime tokens
+= ゲーム画面：獲得した通貨と使った通貨、スライムトークン
+
+Game screen: money and the levels of the active party
+= ゲーム画面：所持金とアクティブパーティーのレベル
+
+Game screen: money
+= ゲーム画面：所持金
+
+Game screen: health, food, level, experience and skill points
+= ゲーム画面：体力、食料、レベル、経験値、スキルポイント
+
+Game screen: each level's completion, bandage and deaths
+= ゲーム画面：各レベルのクリア状況、包帯、死亡回数
+
+Game screen: skill ranks
+= ゲーム画面：スキルランク
+
+Game screen: the items you carry, loaded ammo and run statistics
+= ゲーム画面：所持アイテム、装填弾数、プレイ統計
+
+Game screen: levels completed, last level and plush toys
+= ゲーム画面：クリアしたレベル、最後のレベル、ぬいぐるみ
+
+Game screen: cookies, fish and the cats' health
+= ゲーム画面：クッキー、魚、ネコの体力
+
+<name>.save from Documents\Barotrauma\Saves\Multiplayer. The campaign's money, levels passed, reputation with each faction, and your hired crew's experience, salary, talent points and skills. The file holds the submarine as well; it is kept as it is. The players of a multiplayer campaign are in the <name>_CharacterData.xml beside it, which has its own screen. Close the game first.
+= Documents\Barotrauma\Saves\Multiplayer の <name>.save。キャンペーンの所持金、クリアしたレベル数、各勢力との評判、雇った乗組員の経験値・給料・タレントポイント・スキルを編集できます。ファイルには潜水艦も含まれますが、そのまま保持されます。マルチプレイのキャンペーンのプレイヤーは隣の <name>_CharacterData.xml にあり、専用の画面で開きます。先にゲームを閉じてください。
+
+<name>.save, <name>_CharacterData.xml (the players of a multiplayer campaign)
+= <name>.save、<name>_CharacterData.xml（マルチプレイのキャンペーンのプレイヤー）
+
+<name>_CharacterData.xml from Documents\Barotrauma\Saves\Multiplayer, beside the campaign's .save file. Every player's money, experience, talent points and skills, and what they carry. A skill goes up to 100, quality from 0 to 3. Close the game first.
+= Documents\Barotrauma\Saves\Multiplayer の <name>_CharacterData.xml（キャンペーンの .save ファイルの隣）。各プレイヤーの所持金、経験値、タレントポイント、スキル、持ち物。スキルは 100 まで、品質は 0 から 3 までです。先にゲームを閉じてください。
+
+A player's own file: health, hunger, sanity, temperature and wetness, the inventory and worn backpack (add, swap or remove items, repair gear, freshen food, full stacks of crafting materials) and the recipes learned. The world file: the season, the days passed and left in it, and every chest
+= プレイヤーのファイル：体力、空腹度、正気度、体温、濡れ具合、持ち物と装備中のバックパック（アイテムの追加・入れ替え・削除、装備の修理、食べ物の鮮度回復、素材を最大数に）、習得したレシピ。ワールドのファイル：季節、その経過日数と残り日数、すべてのチェスト
+
+A save from %LOCALAPPDATA%\Medieval_Dynasty\Saved\SaveGames, from version 2 of the game on. Every player's needs, skills and bag, the village storage, your villagers, the season, the technology points and the world rules. Coins are in the bag. Close the game first.
+= %LOCALAPPDATA%\Medieval_Dynasty\Saved\SaveGames のセーブ (ゲームのバージョン 2 以降)。各プレイヤーの体の状態、スキル、バッグ、村の倉庫、村人、季節、テクノロジーポイント、ワールドのルール。コインはバッグの中です。先にゲームを終了してください。
+
+A season you pick starts on its first day.
+= 選んだ季節は初日から始まります。
+
+Adachi
+= 足立
+
+Adventure items
+= アドベンチャーのアイテム
+
+Adventure places and bosses
+= アドベンチャーの場所とボス
+
+Archetype levels
+= アーキタイプのレベル
+
+Best time (ms)
+= ベストタイム (ms)
+
+Boosts left
+= 残りブースト
+
+Campaign items
+= キャンペーンのアイテム
+
+Campaign places and bosses
+= キャンペーンの場所とボス
+
+Can Quest, stage {0}
+= 缶クエスト、ステージ {0}
+
+Careers and sandboxes from %USERPROFILE%\Saved Games\Frontier Developments\Jurassic World Evolution 2. The money of every park you have opened and how much of each species' genome is known: 100 lets you make the species as if every fossil had been found. Close the game first.
+= %USERPROFILE%\Saved Games\Frontier Developments\Jurassic World Evolution 2 のキャリアとサンドボックス。開いたことのある各パークの資金と、各種のゲノムの解析率。100 にすると、化石をすべて見つけたときと同じようにその種を作れます。先にゲームを閉じてください。
+
+Chitose
+= 千歳
+
+CommanderSlot000.sav from %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames. The officers of your station: their trait, missions, years of service and stress. Stress runs from 0 to 1 and is only in the file for officers who have some. Close the game first.
+= %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames の CommanderSlot000.sav。署の隊員の特性、任務数、勤続年数、ストレス。ストレスは 0 から 1 で、たまっている隊員の分だけがファイルにあります。先にゲームを閉じてください。
+
+Crazy Delivery, course {0}
+= クレイジーデリバリー、コース {0}
+
+Fills Ichiban's bond with every party member as far as it goes now. The drink links and party talks stay to be seen.
+= 春日と仲間全員の絆を、今上げられるところまで上げます。絆ドラマやパーティーチャットはまだ見られます。
+
+Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Base staff member (rank, skill, section, morale, proficiency, stat bonus; buttons to promote everyone to S++ and max morale), resource stockpiles with a Max crafting materials button, a button to open every Mother Base section, and the Mother Base and lifetime-statistics counters; every other variable in the save is in the Tree under the game's own variable names. The save's encryption and checksum are redone on write
+= ゲーム画面: GMP (および FOB ウォレット)、英雄ポイントと悪魔ポイント、Mother Base のすべてのスタッフ (ランク、スキル、セクション、士気、熟練度、ステータスボーナス。全員を S++ に昇格するボタンと士気を最大にするボタン付き)、資源の備蓄 (クラフト素材を最大に ボタン付き)、Mother Base のすべてのセクションを開放するボタン、Mother Base と通算統計のカウンター。セーブ内のその他すべての変数は、ゲーム固有の変数名でツリーに表示されます。セーブの暗号化とチェックサムは書き込み時にやり直されます
+
+Game screen: Ichiban's and Kiryu's money, everyone's level, bond and job levels, your Sujimon and the best scores of the minigames. The save is decrypted, with its checksum kept right
+= ゲーム画面: 春日と桐生の所持金、全員のレベル・絆・ジョブレベル、スジモン、ミニゲームのベストスコア。セーブは復号して開き、チェックサムも正しく保たれます
+
+Game screen: every character's traits and trait points, archetype levels, materials, consumables, and the levels of weapons, mutators and relic fragments. World files: the difficulty of the campaign and the adventure, and what each area rolled
+= ゲーム画面: 各キャラクターの特性と特性ポイント、アーキタイプのレベル、素材、消耗品、武器・ミューテーター・レリックの欠片のレベル。ワールドのファイル: キャンペーンとアドベンチャーの難易度と、各エリアで抽選された内容
+
+Game screen: money, the upgrades of the Goromaru and the best scores of the minigames. The save is decrypted, with its checksum kept right
+= ゲーム画面: 所持金、ゴロー丸の強化、ミニゲームのベストスコア。セーブは復号して開き、チェックサムも正しく保たれます
+
+Game screen: the best rating, best time and times completed of every mission (LevelStats.sav), and the missions and grades that open rewards (MetaGameProfile.sav). Commander mode (CommanderSlot000.sav): every officer's trait, missions, years of service and stress
+= ゲーム画面: 各ミッションの最高評価、最短時間、クリア回数 (LevelStats.sav) と、報酬を開放するミッションと評価 (MetaGameProfile.sav)。指揮官モード (CommanderSlot000.sav): 各隊員の特性、任務数、勤続年数、ストレス
+
+Game screen: the best score and best time of every mission, on normal and on hard. The save's encryption and checksum are redone on write
+= ゲーム画面: 各ミッションのベストスコアとベストタイム（ノーマルとハード）。セーブの暗号化とチェックサムは書き込み時にやり直されます
+
+Game screen: the campaign's money, levels passed, reputation with each faction, and the hired crew's experience, talent points, salary and skills. The players of a multiplayer campaign: money, experience, talent points, skills and what they carry. The .save file (a gzip bundle of the submarine and the game session) is opened and packed again with the submarine kept as it was
+= ゲーム画面：キャンペーンの所持金、クリアしたレベル数、各勢力との評判、雇った乗組員の経験値、タレントポイント、給料、スキル。マルチプレイのプレイヤー：所持金、経験値、タレントポイント、スキル、持ち物。.save ファイル（潜水艦とゲームセッションをまとめた gzip）を開き、潜水艦をそのままにして再び梱包します
+
+Game screen: the money of every park you have opened and how much of each species' genome is known; rating, guests, appeal and profit are shown. The file's checksum is written again
+= ゲーム画面: 開いたことのある各パークの資金と、各種のゲノムの解析率。評価、来園者、魅力、利益は表示のみです。ファイルのチェックサムは書き直されます
+
+Genomes (%)
+= ゲノム (%)
+
+Golf, bingo
+= ゴルフ、ビンゴ
+
+Golf, closest to the pin (easy)
+= ゴルフ、ニアピン（易しい）
+
+Golf, closest to the pin (hard)
+= ゴルフ、ニアピン（難しい）
+
+Golf, closest to the pin (normal)
+= ゴルフ、ニアピン（普通）
+
+Goromaru
+= ゴロー丸
+
+Guests
+= 来園者
+
+Ichiban
+= 春日
+
+Ichiban's money (¥)
+= 春日の所持金 (¥)
+
+Job is the level of the job a character joined with, Hero for Ichiban.
+= 「ジョブ」は、仲間になったときのジョブ（春日なら勇者）のレベルです。
+
+Joongi Han
+= ハン・ジュンギ
+
+MGSV_GZ_Save_Data_GL_EN0 and MGSV_GZ_Save_Data_GL_EN1 from Steam\userdata\<your id>\311340\remote. The best score and best time of every mission you have cleared, on normal and on hard. A time is in milliseconds: 90000 is a minute and a half. Close the game first.
+= Steam\userdata\<your id>\311340\remote の MGSV_GZ_Save_Data_GL_EN0 と MGSV_GZ_Save_Data_GL_EN1。クリアした各ミッションのベストスコアとベストタイム（ノーマルとハード）。タイムはミリ秒単位で、90000 が 1 分半です。先にゲームを閉じてください。
+
+Mad Batting, course {0}
+= マッドバッティング、コース {0}
+
+Max every bond
+= すべての絆を最大に
+
+Mutators
+= ミューテーター
+
+Nanba
+= ナンバ
+
+Parks
+= パーク
+
+Profit
+= 利益
+
+Raise every Sujimon to level 50
+= すべてのスジモンをレベル 50 に
+
+Raise to 50
+= 50 にする
+
+Rating (%)
+= 評価 (%)
+
+Relic fragments
+= レリックの欠片
+
+Reward share (%)
+= 報酬の取り分 (%)
+
+Saeko
+= 紗栄子
+
+Season and technology
+= 季節とテクノロジー
+
+Seonhee
+= ソンヒ
+
+Sets the level of every Sujimon you have caught to 50, with the experience that goes with it.
+= 捕まえたすべてのスジモンをレベル 50 にし、経験値もそれに合わせます。
+
+Sicko Snap, course {0}
+= シコスナップ、コース {0}
+
+Sujimon
+= スジモン
+
+The newest numbered file in Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id>. The season of the world, the days passed and left in it, and what every chest holds. The caves follow the day and the season of the Master world, so edit the Master file. A player's own file (health, inventory) opens on its own screen, and the .meta file beside the save keeps the old day for the server list until the game saves again. Stop the server (or the game) first.
+= Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> 内の番号が最も新しいファイル。ワールドの季節、その経過日数と残り日数、すべてのチェストの中身。プレイヤー自身のファイル(体力、インベントリ)は専用の画面で開きます。洞窟は Master ワールドの日数と季節に従うため、Master のファイルを編集してください。セーブ横の .meta ファイルは、ゲームが再び保存するまでサーバー一覧用に古い日数を保持します。先にサーバー(またはゲーム)を止めてください。
+
+The traits of a character take {0} points at most. Lower another one first.
+= 1 人のキャラクターの特性に使えるポイントは最大 {0} です。先に別の特性を下げてください。
+
+Tomizawa
+= トミザワ
+
+Trait unlocked
+= 特性の解放
+
+Years in SWAT
+= SWAT 勤続年数
+
+Zhao
+= 趙
+
+profile.sav from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, in the folder named after your account. With more than one character, each entry starts with the character's number. Close the game first.
+= %LOCALAPPDATA%\Remnant2\Saved\SaveGames のアカウント名のフォルダーにある profile.sav。キャラクターが複数いるときは、各項目の先頭にキャラクターの番号が付きます。先にゲームを閉じてください。
+
+save_0.sav, save_1.sav and so on from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, in the folder named after your account: one file for each character. Shows the places, bosses and items that the campaign and the adventure rolled, and the area each is in. A new difficulty counts for the world as it is, without a new roll. Close the game first.
+= %LOCALAPPDATA%\Remnant2\Saved\SaveGames のアカウント名のフォルダーにある save_0.sav、save_1.sav など。キャラクターごとに 1 ファイルです。キャンペーンとアドベンチャーで抽選された場所、ボス、アイテムと、それぞれのエリアを表示します。難易度を変えると、抽選し直さずに今の世界にそのまま適用されます。先にゲームを閉じてください。
+
 Game screen: soul fragments and difficulty points
 = ゲーム画面: ソウルの欠片と難易度ポイント
 
@@ -70407,9 +70731,6 @@ Unrefined explosive
 
 Phoenix drivers
 = フェニックスドライバー
-
-Healing items
-= 回復アイテム
 
 Kimetsu Points
 = 鬼滅ポイント

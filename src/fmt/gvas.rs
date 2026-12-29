@@ -160,8 +160,9 @@ struct P<'a> {
     nested: bool,
 }
 
-/// The save classes that keep whole objects as byte arrays: Alaskan Road Truckers and Dispatch.
-const NESTED: &[&str] = &["ATSSaveGame", "AdHocSaveGameV2"];
+/// The save classes that keep whole objects as byte arrays: Alaskan Road Truckers, Dispatch and
+/// Ready or Not.
+const NESTED: &[&str] = &["ATSSaveGame", "AdHocSaveGameV2", "CommanderProfile"];
 
 #[derive(Clone, Copy, PartialEq, Eq, Debug)]
 enum Stop {
@@ -1954,6 +1955,22 @@ fn parse_body(d: &[u8], sections: bool, stamp: usize, magic: &[u8], tail_ok: boo
     if let Some(r) = names {
         p.spots.extend(r.lists.iter().map(|l| (l.0, None)));
     }
+    // Abiotic Factor puts its own version and the size of the rest first; its world saves
+    // name that version.
+    let mut outer = vec![];
+    if class.starts_with("/Game/Blueprints/Saves/Abiotic_") {
+        const NAMED: &[u8] = b"\x11\0\0\0ABF_SAVE_VERSION\0";
+        if p.d[p.pos..].starts_with(NAMED) {
+            p.take(NAMED.len() + 4)?;
+        }
+        if p.d[p.pos..].starts_with(&[1, 0, 0, 0]) {
+            p.take(4)?;
+            outer.push(p.pos);
+            if p.count()? != d.len() - p.pos {
+                return Err("unexpected data after properties".into());
+            }
+        }
+    }
     if p.full_types {
         p.u8()?; // flags byte after the class name (0)
     }
@@ -1969,7 +1986,7 @@ fn parse_body(d: &[u8], sections: bool, stamp: usize, magic: &[u8], tail_ok: boo
         }
         out
     } else {
-        p.props("", &[], None)?
+        p.props("", &outer, None)?
     };
     let mut props = props;
     if p.full_types && d.len() - p.pos > 16 && d[p.pos..].iter().any(|&b| b != 0) {

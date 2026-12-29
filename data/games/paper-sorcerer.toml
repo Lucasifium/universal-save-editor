@@ -1,0 +1,21 @@
+name = "Paper Sorcerer"
+tab = "Party"
+accent = [110, 90, 160]
+kind = "XML"
+markers = ["/savegames/savegame/@money", "/savegames/savegame/party/activeparty"]
+subtitle = "savegame1.save and the other slots from the game's save folder. Money and the levels of the active party. Close the game first."
+tiles = [
+    ["Money", "/savegames/savegame/@money"],
+]
+
+[[sections]]
+title = "Party"
+rows = [
+    ["Money", "/savegames/savegame/@money"],
+]
+
+[[tables]]
+title = "Active party"
+path = "/savegames/savegame/party/activeparty/character"
+name = ["/@name"]
+cols = [["Level", "/@level"], ["Class level", "/@classlevel"]]
