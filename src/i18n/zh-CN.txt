@@ -73918,14 +73918,8 @@ Squad 2
 Squad 3
 = 小队 3
 
-Spirit stones
-= 灵石
-
 Max mood
 = 心情上限
-
-Comprehension
-= 悟性
 
 The .cache files of a save, in %USERPROFILE%\AppData\LocalLow\guigugame\guigubahuang\Steam\CacheData. Open them one at a time: the screen shows on the one that holds the characters. Your cultivator is the first of them. Close the game first.
 = 存档的 .cache 文件位于 %USERPROFILE%\AppData\LocalLow\guigugame\guigubahuang\Steam\CacheData。请逐个打开：在保存角色的那个文件上会显示此界面。你的修士是其中第一个。请先关闭游戏。
@@ -74478,3 +74472,504 @@ Heavy axe
 
 game.bo2 in the folder of each save
 = 每个存档文件夹中的 game.bo2
+
+Game screen: the levels you can play
+= 游戏界面：可以游玩的关卡
+
+AVAutoSave from Steam\userdata\<account>\400360\remote. The levels you can play. Close the game first.
+= Steam\userdata\<account>\400360\remote 中的 AVAutoSave。可以游玩的关卡。请先关闭游戏。
+
+Game screen: skill levels, and the stars, high score and progress of each area
+= 游戏界面：技能等级，以及每个区域的星星、最高分和进度
+
+BBSaveData from %USERPROFILE%\AppData\LocalLow\co_jp_taito\BUBBLE_BOBBLE_4_FRIENDS\BBSave. Skill levels, and the stars, high score and progress of each area. Skills and stars go up to 3. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\co_jp_taito\BUBBLE_BOBBLE_4_FRIENDS\BBSave 中的 BBSaveData。技能等级，以及每个区域的星星、最高分和进度。技能和星星最高为 3。请先关闭游戏。
+
+Game screen: points earned and the points of both sides in the conquest game
+= 游戏界面：获得的点数以及征服游戏中双方的点数
+
+<date and time>.sav from Documents\My Games\Avatar\Saved Games. Points earned and the points of both sides in the conquest game. Close the game first.
+= Documents\My Games\Avatar\Saved Games 中的 <date and time>.sav。获得的点数以及征服游戏中双方的点数。请先关闭游戏。
+
+Game screen: health and the ammunition of each weapon
+= 游戏界面：生命值和每件武器的弹药
+
+save<NN>.sav, autosave<NN>.sav, quicksave<NN>.sav from <install folder>\Saves. Health and the ammunition of each weapon. Close the game first.
+= <install folder>\Saves 中的 save<NN>.sav, autosave<NN>.sav, quicksave<NN>.sav。生命值和每件武器的弹药。请先关闭游戏。
+
+Game screen: coins and finished challenges
+= 游戏界面：硬币和已完成的挑战
+
+save.sav from Steam\userdata\<account>\307590\remote. Coins and finished challenges. Close the game first.
+= Steam\userdata\<account>\307590\remote 中的 save.sav。硬币和已完成的挑战。请先关闭游戏。
+
+Game screen: experience, and the unlocked levels and gold skulls of the campaign
+= 游戏界面：经验值，以及战役中已解锁的关卡和金骷髅
+
+campaign.opt from %USERPROFILE%\Saved Games\SkullsOfTheShogun. Experience, and the unlocked levels and gold skulls of the campaign. Close the game first.
+= %USERPROFILE%\Saved Games\SkullsOfTheShogun 中的 campaign.opt。经验值，以及战役中已解锁的关卡和金骷髅。请先关闭游戏。
+
+Game screen: hidden characters, best scores, and the hit and cancel records
+= 游戏界面：隐藏角色、最佳得分，以及命中和取消记录
+
+PROGRESS.BIN from Steam\userdata\<account>\222940\remote\KOFXIII. Hidden characters, best scores, and the hit and cancel records. Close the game first.
+= Steam\userdata\<account>\222940\remote\KOFXIII 中的 PROGRESS.BIN。隐藏角色、最佳得分，以及命中和取消记录。请先关闭游戏。
+
+Game screen: the gods and trait cards you can pick for a new game
+= 游戏界面：新游戏可选的神祇和特质卡
+
+PlayerProfile.ppsav from <install folder>\Thea2_Data\Profiles\<number>. The gods and trait cards you can pick for a new game. Close the game first.
+= <install folder>\Thea2_Data\Profiles\<number> 中的 PlayerProfile.ppsav。新游戏可选的神祇和特质卡。请先关闭游戏。
+
+Game screen: Zorro Points
+= 游戏界面：佐罗点数
+
+Slot<number>ZpSave.dat from %USERPROFILE%\AppData\LocalLow\BKOM Studios\Zorro The Chronicles. Zorro Points. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\BKOM Studios\Zorro The Chronicles 中的 Slot<number>ZpSave.dat。佐罗点数。请先关闭游戏。
+
+Hidden characters
+= 隐藏角色
+
+Straight wins
+= 直落获胜次数
+
+Special move hits
+= 必杀技命中次数
+
+Desperation move hits
+= 超必杀技命中次数
+
+Desperation move finishes
+= 超必杀技终结次数
+
+EX special move hits
+= EX 必杀技命中次数
+
+EX desperation move hits
+= EX 超必杀技命中次数
+
+NEOMAX hits
+= NEOMAX 命中次数
+
+NEOMAX finishes
+= NEOMAX 终结次数
+
+Drive cancels
+= Drive 取消次数
+
+Super cancels
+= 超级取消次数
+
+HD cancels
+= HD 取消次数
+
+MAX cancels
+= MAX 取消次数
+
+Target actions done
+= 完成的目标动作
+
+Trait cards
+= 特质卡
+
+New points
+= 新点数
+
+Gold skull 1
+= 金骷髅 1
+
+Gold skull 2
+= 金骷髅 2
+
+Gold skull 3
+= 金骷髅 3
+
+Challenge mode unlocked
+= 挑战模式已解锁
+
+Zorro Points
+= 佐罗点数
+
+No. {0}
+= 第 {0} 名
+
+Side {0}
+= 阵营 {0}
+
+Weapon {0}
+= 武器 {0}
+
+Area {0}
+= 区域 {0}
+
+Challenge 1
+= 挑战 1
+
+Challenge 2
+= 挑战 2
+
+Challenge 3
+= 挑战 3
+
+Challenge 4
+= 挑战 4
+
+Challenge 5
+= 挑战 5
+
+Challenge 6
+= 挑战 6
+
+Challenge 7
+= 挑战 7
+
+Challenge 8
+= 挑战 8
+
+Challenge 9
+= 挑战 9
+
+Challenge 10
+= 挑战 10
+
+Challenge 11
+= 挑战 11
+
+Challenge 12
+= 挑战 12
+
+Challenge 13
+= 挑战 13
+
+Challenge 14
+= 挑战 14
+
+Challenge 15
+= 挑战 15
+
+Challenge 16
+= 挑战 16
+
+Challenge 17
+= 挑战 17
+
+Challenge 18
+= 挑战 18
+
+Challenge 19
+= 挑战 19
+
+Challenge 20
+= 挑战 20
+
+Challenge 21
+= 挑战 21
+
+Challenge 22
+= 挑战 22
+
+Challenge 23
+= 挑战 23
+
+Challenge 24
+= 挑战 24
+
+Challenge 25
+= 挑战 25
+
+Challenge 26
+= 挑战 26
+
+Challenge 27
+= 挑战 27
+
+Challenge 28
+= 挑战 28
+
+Challenge 29
+= 挑战 29
+
+Challenge 30
+= 挑战 30
+
+save0000.sav from the game's save folder. Halos, lollipops and what is equipped. Close the emulator first.
+= 游戏存档文件夹中的 save0000.sav。可编辑光环、棒棒糖和已装备的物品。请先关闭模拟器。
+
+GameData.bin from the game's save folder. Lives, unlocked episodes, and the Super Gems, challenge and Pixel Toad of every course. Close the emulator first.
+= 游戏存档文件夹中的 GameData.bin。可编辑生命数、已解锁的章节，以及每个关卡的超级宝石、挑战和像素奇诺比奥。请先关闭模拟器。
+
+ProfileData from the save folder on a PlayStation 2 card. Your cash. Close the emulator first.
+= PlayStation 2 记忆卡存档文件夹中的 ProfileData。可编辑现金。请先关闭模拟器。
+
+The cartridge save of the American or European game, from an emulator or a cartridge reader. Gil, every clan member's level, stats and abilities, and every item. Close the emulator first.
+= 美版或欧版游戏的卡带存档，来自模拟器或卡带读取器。可编辑吉尔、每位团员的等级、属性和能力，以及所有道具。请先关闭模拟器。
+
+One save slot of the save folder on a PlayStation 2 card. Gold, casino chips and health. Close the emulator first.
+= PlayStation 2 记忆卡存档文件夹中的一个存档位。可编辑金币、赌场筹码和生命值。请先关闭模拟器。
+
+One save slot of the save folder on a PlayStation 2 card. Your money. Close the emulator first.
+= PlayStation 2 记忆卡存档文件夹中的一个存档位。可编辑金钱。请先关闭模拟器。
+
+The cartridge save of the DS game. The drivers, karts and cups you have unlocked, every cup's trophy and rank, and the rank of every mission. Close the emulator first.
+= DS 游戏的卡带存档。可编辑已解锁的车手、赛车和杯赛，每个杯赛的奖杯和评级，以及每个任务的评级。请先关闭模拟器。
+
+A .gci file of a GameCube memory card, from an emulator or a memory card manager. Pokos, sprays, the Pikmin in the Onions and the ship, and equipment of every slot in use. Close the emulator first.
+= GameCube 记忆卡的 .gci 文件，来自模拟器或记忆卡管理工具。可编辑每个已用存档位的 Poko、喷雾、洋葱和飞船中的皮克敏，以及装备。请先关闭模拟器。
+
+A day's save from the game's save folder. How much juice is left and how many Pikmin of each color are in the Onion. Close the emulator first.
+= 游戏存档文件夹中某一天的存档。可编辑剩余果汁量和洋葱中各颜色皮克敏的数量。请先关闭模拟器。
+
+A .gci file of a GameCube memory card, from an emulator or a memory card manager. Fox's scarabs, health, magic and BafomDads, and Tricky's energy, of every slot in use. Close the emulator first.
+= GameCube 记忆卡的 .gci 文件，来自模拟器或记忆卡管理工具。可编辑每个已用存档位中 Fox 的圣甲虫、生命值、魔力和 BafomDad，以及 Tricky 的能量。请先关闭模拟器。
+
+The cartridge save of the Super Nintendo game, from an emulator or a cartridge reader. The exits found and switch palaces of every slot in use. Close the emulator first.
+= 超级任天堂游戏的卡带存档，来自模拟器或卡带读取器。可编辑每个已用存档位的已找到出口数和开关宫殿。请先关闭模拟器。
+
+A .gci file of a GameCube memory card, or the save folder on a PlayStation 2 card. Viewtiful Points, life and VFX Power of every slot in use. Close the emulator first.
+= GameCube 记忆卡的 .gci 文件，或 PlayStation 2 记忆卡上的存档文件夹。可编辑每个已用存档位的 Viewtiful 点数、生命和 VFX 能量。请先关闭模拟器。
+
+Slot00 (one file for each slot) from the game's save folder. Your coins. Close the emulator first.
+= 游戏存档文件夹中的 Slot00（每个存档位一个文件）。可编辑金币。请先关闭模拟器。
+
+Unlocked episodes
+= 已解锁的章节
+
+Episode 1
+= 第 1 章
+
+Episode 2
+= 第 2 章
+
+Episode 3
+= 第 3 章
+
+Bonus episode
+= 奖励章节
+
+Special episode
+= 特别章节
+
+Helmets
+= 头盔
+
+Karts
+= 赛车
+
+Grand Prix
+= 大奖赛
+
+Switch Palaces
+= 开关宫殿
+
+savedata.dat from the game's save folder. Beads, and the stamp patches, flowers and wool of every level. Close the emulator first.
+= 游戏存档文件夹中的 savedata.dat。可编辑珠子，以及每个关卡的印章布贴、花朵和毛线。请先关闭模拟器。
+
+A .vms or .dci file of a Dreamcast memory card. Your hero's stats, health and gold. Close the emulator first.
+= Dreamcast 记忆卡的 .vms 或 .dci 文件。可编辑英雄的属性、生命值和金币。请先关闭模拟器。
+
+A .vms or .dci file of a Dreamcast memory card. The money for the Item Shop. Close the emulator first.
+= Dreamcast 记忆卡的 .vms 或 .dci 文件。可编辑道具商店用的钱。请先关闭模拟器。
+
+The cartridge save of the Nintendo 64 game, from an emulator or a cartridge reader. Red Gems. Close the emulator first.
+= 任天堂 64 游戏的卡带存档，来自模拟器或卡带读取器。可编辑红宝石。请先关闭模拟器。
+
+VR
+= VR
+
+Midas's Testament
+= Midas's Testament
+
+<save>.vms or .dci
+= <存档>.vms 或 .dci
+
+BASLUS-21503GODHD000 and up inside the save folder
+= 存档文件夹中的 BASLUS-21503GODHD000 及之后的文件
+
+BISLPS-25505S00 and up inside the save folder
+= 存档文件夹中的 BISLPS-25505S00 及之后的文件
+
+ProfileData inside the save folder
+= 存档文件夹中的 ProfileData
+
+save0000.sav and up
+= save0000.sav 及之后
+
+single0.sav and up
+= single0.sav 及之后
+
+All abilities
+= 所有能力
+
+All flowers and wool
+= 所有花朵和毛线
+
+All stamp patches
+= 所有印章布贴
+
+Beads
+= 珠子
+
+Bloody Rose Lollipop
+= 血玫瑰棒棒糖
+
+Mega Bloody Rose Lollipop
+= 超级血玫瑰棒棒糖
+
+Green Herb Lollipop
+= 绿草药棒棒糖
+
+Mega Green Herb Lollipop
+= 超级绿草药棒棒糖
+
+Purple Magic Lollipop
+= 紫魔法棒棒糖
+
+Mega Purple Magic Lollipop
+= 超级紫魔法棒棒糖
+
+Yellow Moon Lollipop
+= 黄月棒棒糖
+
+Mega Yellow Moon Lollipop
+= 超级黄月棒棒糖
+
+Red Hot Shot
+= Red Hot Shot
+
+Blue, bud
+= 蓝，花苞
+
+Blue, flower
+= 蓝，花
+
+Blue, leaf
+= 蓝，叶
+
+Red, bud
+= 红，花苞
+
+Red, flower
+= 红，花
+
+Red, leaf
+= 红，叶
+
+Rock, bud
+= 岩石，花苞
+
+Rock, flower
+= 岩石，花
+
+Rock, leaf
+= 岩石，叶
+
+Winged, bud
+= 羽翅，花苞
+
+Winged, flower
+= 羽翅，花
+
+Winged, leaf
+= 羽翅，叶
+
+Yellow, bud
+= 黄，花苞
+
+Yellow, flower
+= 黄，花
+
+Yellow, leaf
+= 黄，叶
+
+Pikmin
+= 皮克敏
+
+Pixel Toad
+= 像素奇诺比奥
+
+Super Gem 1
+= 超级宝石 1
+
+Super Gem 2
+= 超级宝石 2
+
+Super Gem 3
+= 超级宝石 3
+
+Casino chips
+= 赌场筹码
+
+Costume
+= 服装
+
+Energy Crystals
+= 能量水晶
+
+Red Gems
+= 红宝石
+
+VFX Power
+= VFX 能量
+
+Viewtiful Points
+= Viewtiful 点数
+
+Weapon Attack
+= 武器攻击力
+
+Weapon Defense
+= 武器防御力
+
+The cartridge save of the Game Boy Advance game, from an emulator or a cartridge reader. The Energy Crystals of every slot in use. Close the emulator first.
+= Game Boy Advance 游戏的卡带存档，来自模拟器或卡带读取器。可编辑每个已用存档位的能量水晶。请先关闭模拟器。
+
+The emulator's memory card folder: Flycast keeps its cards in its data folder, and the cards' own managers save one file for each game
+= 模拟器的记忆卡文件夹：Flycast 把记忆卡放在它的数据文件夹中，记忆卡管理工具则为每个游戏保存一个文件
+
+Game screen: Energy Crystals of every slot
+= 游戏界面：每个存档位的能量水晶
+
+Game screen: Red Gems
+= 游戏界面：红宝石
+
+Game screen: beads, stamp patches, flowers and wool
+= 游戏界面：珠子、印章布贴、花朵和毛线
+
+Game screen: exits found and switch palaces of all three slots
+= 游戏界面：三个存档位的已找到出口数和开关宫殿
+
+Game screen: for every slot in use the Pokos, sprays, how many Pikmin of each color you have, and equipment
+= 游戏界面：每个已用存档位的 Poko、喷雾、各颜色皮克敏的数量和装备
+
+Game screen: for every slot in use the Viewtiful Points, life and VFX Power
+= 游戏界面：每个已用存档位的 Viewtiful 点数、生命和 VFX 能量
+
+Game screen: for every slot in use the scarabs, heart containers, health, magic, BafomDads and Tricky's energy
+= 游戏界面：每个已用存档位的圣甲虫、心之容器、生命值、魔力、BafomDad 和 Tricky 的能量
+
+Game screen: gil, every clan member's level, stats and abilities, and every item
+= 游戏界面：吉尔、每位团员的等级、属性和能力，以及所有道具
+
+Game screen: gold, casino chips and health
+= 游戏界面：金币、赌场筹码和生命值
+
+Game screen: halos, lollipops, weapons, accessories and costume
+= 游戏界面：光环、棒棒糖、武器、饰品和服装
+
+Game screen: how many Pikmin of each color you have, and juice
+= 游戏界面：各颜色皮克敏的数量和果汁
+
+Game screen: lives, episodes, and the Super Gems and challenge of every course
+= 游戏界面：生命数、章节，以及每个关卡的超级宝石和挑战
+
+Game screen: money for the Item Shop
+= 游戏界面：道具商店用的钱
+
+Game screen: unlocked drivers, karts and cups, trophies, ranks and missions
+= 游戏界面：已解锁的车手、赛车和杯赛，奖杯、评级和任务
+
+Game screen: your cash
+= 游戏界面：你的现金
+
+Game screen: your hero's stats, health and gold
+= 游戏界面：英雄的属性、生命值和金币

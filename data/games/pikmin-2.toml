@@ -1,0 +1,36 @@
+name = "Pikmin 2 (GameCube saves)"
+tab = "Pikmin"
+accent = [90, 150, 70]
+kind = "Pikmin 2 save"
+markers = []
+subtitle = "A .gci file of a GameCube memory card, from an emulator or a memory card manager. Pokos, sprays, the Pikmin in the Onions and the ship, and equipment of every slot in use. Close the emulator first."
+
+[[tables]]
+title = "Status"
+path = "/Status"
+name = []
+cols = [
+    ["Slot 1", "/Slot 1"],
+    ["Slot 2", "/Slot 2"],
+    ["Slot 3", "/Slot 3"],
+]
+
+[[tables]]
+title = "Pikmin"
+path = "/Pikmin"
+name = []
+cols = [
+    ["Slot 1", "/Slot 1"],
+    ["Slot 2", "/Slot 2"],
+    ["Slot 3", "/Slot 3"],
+]
+
+[[tables]]
+title = "Equipment"
+path = "/Equipment"
+name = []
+cols = [
+    ["Slot 1", "/Slot 1"],
+    ["Slot 2", "/Slot 2"],
+    ["Slot 3", "/Slot 3"],
+]

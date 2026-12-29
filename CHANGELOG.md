@@ -11,6 +11,16 @@
 - Strike Force Heroes 2: new game screen for money, experience and level of the first four classes.
 - Super Mario Bros. Remastered: new game screen for the world and level you continue from, lives, coins and score.
 - Tomb Raider: The Dagger of Xian: new game screen for health, medipacks, flares and shotgun shells.
+- Adam's Venture: Origins: a screen for the levels you can play.
+- Bubble Bobble 4 Friends: a screen for skill levels and the progress of each area.
+- James Cameron's Avatar: The Game: a screen for points earned and conquest points.
+- Operation Matriarchy: a screen for health and ammunition.
+- Penariums: a screen for coins and challenges.
+- Skulls of the Shogun: a screen for experience, levels and gold skulls.
+- The King of Fighters XIII: a screen for hidden characters, best scores and records.
+- Thea 2: The Shattering: a screen for the gods and trait cards open for a new game.
+- UK Truck Simulator: a screen for money, reputation, trucks, garages and cities.
+- Zorro The Chronicles: a screen for Zorro Points.
 - New game: AGON: The Lost Sword of Toledo (the state of the story).
 - New game: AGON: The Mysterious Codex (the state of the story).
 - New game: And Then There Were None (the state of the story).
@@ -145,6 +155,10 @@
 - New Switch games: Fire Emblem: Three Houses, Hyrule Warriors: Age of Calamity, The Legend of Zelda: Echoes of Wisdom, Super Mario RPG, Super Mario 3D World (Wii U saves too), Super Mario Party, Mario + Rabbids Kingdom Battle and Sparks of Hope, Pikmin 4, Unicorn Overlord, and Mario Kart World on the Switch 2.
 - New 3DS games: A Link Between Worlds, Tri Force Heroes, Metroid: Samus Returns and Mario & Luigi: Superstar Saga + Bowser's Minions.
 - New Game Boy Advance and DS games: Metroid Fusion, Metroid: Zero Mission, Animal Crossing: Wild World and Dragon Quest IX.
+- New Switch and Wii U games: Bayonetta 2, Captain Toad: Treasure Tracker (also 3DS), Pikmin 3, Yoshi's Crafted World and Yoshi's Woolly World (also 3DS).
+- New GameCube and PlayStation 2 games: Pikmin 2, Star Fox Adventures, Viewtiful Joe, God Hand, Namco x Capcom and Driver: Parallel Lines.
+- New Dreamcast games: Gauntlet Legends and Power Stone 2.
+- New games for older Nintendo consoles: Super Mario World, Mischief Makers, Final Fantasy Tactics Advance, Mega Man Zero 1 to 4 and Mario Kart DS.
 - New Wii U game: Splatoon.
 - New PlayStation 2 games: Jak and Daxter: The Precursor Legacy, Jak II and Jak 3.
 - Grand Theft Auto V: story saves made after the August 2024 update, and those of the Enhanced version, open.

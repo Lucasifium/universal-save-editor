@@ -73920,14 +73920,8 @@ Squad 2
 Squad 3
 = Escuadrón 3
 
-Spirit stones
-= Piedras espirituales
-
 Max mood
 = Ánimo máx.
-
-Comprehension
-= Comprensión
 
 The .cache files of a save, in %USERPROFILE%\AppData\LocalLow\guigugame\guigubahuang\Steam\CacheData. Open them one at a time: the screen shows on the one that holds the characters. Your cultivator is the first of them. Close the game first.
 = Los archivos .cache de una partida, en %USERPROFILE%\AppData\LocalLow\guigugame\guigubahuang\Steam\CacheData. Ábrelos de uno en uno: la pantalla aparece con el que guarda los personajes. Tu cultivador es el primero. Cierra primero el juego.
@@ -74480,3 +74474,504 @@ Heavy axe
 
 game.bo2 in the folder of each save
 = game.bo2 en la carpeta de cada partida
+
+Game screen: the levels you can play
+= Pantalla del juego: los niveles que puedes jugar
+
+AVAutoSave from Steam\userdata\<account>\400360\remote. The levels you can play. Close the game first.
+= AVAutoSave de Steam\userdata\<account>\400360\remote. Los niveles que puedes jugar. Cierra primero el juego.
+
+Game screen: skill levels, and the stars, high score and progress of each area
+= Pantalla del juego: niveles de habilidad, y las estrellas, la puntuación máxima y el progreso de cada zona
+
+BBSaveData from %USERPROFILE%\AppData\LocalLow\co_jp_taito\BUBBLE_BOBBLE_4_FRIENDS\BBSave. Skill levels, and the stars, high score and progress of each area. Skills and stars go up to 3. Close the game first.
+= BBSaveData de %USERPROFILE%\AppData\LocalLow\co_jp_taito\BUBBLE_BOBBLE_4_FRIENDS\BBSave. Niveles de habilidad, y las estrellas, la puntuación máxima y el progreso de cada zona. Las habilidades y las estrellas llegan hasta 3. Cierra primero el juego.
+
+Game screen: points earned and the points of both sides in the conquest game
+= Pantalla del juego: puntos ganados y los puntos de ambos bandos en el juego de conquista
+
+<date and time>.sav from Documents\My Games\Avatar\Saved Games. Points earned and the points of both sides in the conquest game. Close the game first.
+= <date and time>.sav de Documents\My Games\Avatar\Saved Games. Puntos ganados y los puntos de ambos bandos en el juego de conquista. Cierra primero el juego.
+
+Game screen: health and the ammunition of each weapon
+= Pantalla del juego: salud y la munición de cada arma
+
+save<NN>.sav, autosave<NN>.sav, quicksave<NN>.sav from <install folder>\Saves. Health and the ammunition of each weapon. Close the game first.
+= save<NN>.sav, autosave<NN>.sav, quicksave<NN>.sav de <install folder>\Saves. Salud y la munición de cada arma. Cierra primero el juego.
+
+Game screen: coins and finished challenges
+= Pantalla del juego: monedas y desafíos completados
+
+save.sav from Steam\userdata\<account>\307590\remote. Coins and finished challenges. Close the game first.
+= save.sav de Steam\userdata\<account>\307590\remote. Monedas y desafíos completados. Cierra primero el juego.
+
+Game screen: experience, and the unlocked levels and gold skulls of the campaign
+= Pantalla del juego: experiencia, y los niveles desbloqueados y las calaveras de oro de la campaña
+
+campaign.opt from %USERPROFILE%\Saved Games\SkullsOfTheShogun. Experience, and the unlocked levels and gold skulls of the campaign. Close the game first.
+= campaign.opt de %USERPROFILE%\Saved Games\SkullsOfTheShogun. Experiencia, y los niveles desbloqueados y las calaveras de oro de la campaña. Cierra primero el juego.
+
+Game screen: hidden characters, best scores, and the hit and cancel records
+= Pantalla del juego: personajes ocultos, mejores puntuaciones y los récords de golpes y cancelaciones
+
+PROGRESS.BIN from Steam\userdata\<account>\222940\remote\KOFXIII. Hidden characters, best scores, and the hit and cancel records. Close the game first.
+= PROGRESS.BIN de Steam\userdata\<account>\222940\remote\KOFXIII. Personajes ocultos, mejores puntuaciones y los récords de golpes y cancelaciones. Cierra primero el juego.
+
+Game screen: the gods and trait cards you can pick for a new game
+= Pantalla del juego: los dioses y las cartas de rasgo que puedes elegir para una partida nueva
+
+PlayerProfile.ppsav from <install folder>\Thea2_Data\Profiles\<number>. The gods and trait cards you can pick for a new game. Close the game first.
+= PlayerProfile.ppsav de <install folder>\Thea2_Data\Profiles\<number>. Los dioses y las cartas de rasgo que puedes elegir para una partida nueva. Cierra primero el juego.
+
+Game screen: Zorro Points
+= Pantalla del juego: puntos Zorro
+
+Slot<number>ZpSave.dat from %USERPROFILE%\AppData\LocalLow\BKOM Studios\Zorro The Chronicles. Zorro Points. Close the game first.
+= Slot<number>ZpSave.dat de %USERPROFILE%\AppData\LocalLow\BKOM Studios\Zorro The Chronicles. Puntos Zorro. Cierra primero el juego.
+
+Hidden characters
+= Personajes ocultos
+
+Straight wins
+= Victorias sin perder asaltos
+
+Special move hits
+= Golpes con movimientos especiales
+
+Desperation move hits
+= Golpes con movimientos de desesperación
+
+Desperation move finishes
+= Remates con movimientos de desesperación
+
+EX special move hits
+= Golpes con movimientos especiales EX
+
+EX desperation move hits
+= Golpes con movimientos de desesperación EX
+
+NEOMAX hits
+= Golpes NEOMAX
+
+NEOMAX finishes
+= Remates NEOMAX
+
+Drive cancels
+= Drive Cancels
+
+Super cancels
+= Super Cancels
+
+HD cancels
+= HD Cancels
+
+MAX cancels
+= MAX Cancels
+
+Target actions done
+= Acciones objetivo cumplidas
+
+Trait cards
+= Cartas de rasgo
+
+New points
+= Puntos nuevos
+
+Gold skull 1
+= Calavera de oro 1
+
+Gold skull 2
+= Calavera de oro 2
+
+Gold skull 3
+= Calavera de oro 3
+
+Challenge mode unlocked
+= Modo desafío desbloqueado
+
+Zorro Points
+= Puntos Zorro
+
+No. {0}
+= N.º {0}
+
+Side {0}
+= Bando {0}
+
+Weapon {0}
+= Arma {0}
+
+Area {0}
+= Zona {0}
+
+Challenge 1
+= Desafío 1
+
+Challenge 2
+= Desafío 2
+
+Challenge 3
+= Desafío 3
+
+Challenge 4
+= Desafío 4
+
+Challenge 5
+= Desafío 5
+
+Challenge 6
+= Desafío 6
+
+Challenge 7
+= Desafío 7
+
+Challenge 8
+= Desafío 8
+
+Challenge 9
+= Desafío 9
+
+Challenge 10
+= Desafío 10
+
+Challenge 11
+= Desafío 11
+
+Challenge 12
+= Desafío 12
+
+Challenge 13
+= Desafío 13
+
+Challenge 14
+= Desafío 14
+
+Challenge 15
+= Desafío 15
+
+Challenge 16
+= Desafío 16
+
+Challenge 17
+= Desafío 17
+
+Challenge 18
+= Desafío 18
+
+Challenge 19
+= Desafío 19
+
+Challenge 20
+= Desafío 20
+
+Challenge 21
+= Desafío 21
+
+Challenge 22
+= Desafío 22
+
+Challenge 23
+= Desafío 23
+
+Challenge 24
+= Desafío 24
+
+Challenge 25
+= Desafío 25
+
+Challenge 26
+= Desafío 26
+
+Challenge 27
+= Desafío 27
+
+Challenge 28
+= Desafío 28
+
+Challenge 29
+= Desafío 29
+
+Challenge 30
+= Desafío 30
+
+save0000.sav from the game's save folder. Halos, lollipops and what is equipped. Close the emulator first.
+= save0000.sav de la carpeta de partidas del juego. Halos, piruletas y lo que llevas equipado. Cierra primero el emulador.
+
+GameData.bin from the game's save folder. Lives, unlocked episodes, and the Super Gems, challenge and Pixel Toad of every course. Close the emulator first.
+= GameData.bin de la carpeta de partidas del juego. Vidas, episodios desbloqueados y las supergemas, el desafío y el Toad pixelado de cada nivel. Cierra primero el emulador.
+
+ProfileData from the save folder on a PlayStation 2 card. Your cash. Close the emulator first.
+= ProfileData de la carpeta de la partida en una tarjeta de PlayStation 2. Tu dinero. Cierra primero el emulador.
+
+The cartridge save of the American or European game, from an emulator or a cartridge reader. Gil, every clan member's level, stats and abilities, and every item. Close the emulator first.
+= La partida del cartucho de la versión americana o europea, de un emulador o un lector de cartuchos. Guiles, el nivel, los atributos y las habilidades de cada miembro del clan, y todos los objetos. Cierra primero el emulador.
+
+One save slot of the save folder on a PlayStation 2 card. Gold, casino chips and health. Close the emulator first.
+= Una ranura de la carpeta de la partida en una tarjeta de PlayStation 2. Oro, fichas del casino y salud. Cierra primero el emulador.
+
+One save slot of the save folder on a PlayStation 2 card. Your money. Close the emulator first.
+= Una ranura de la carpeta de la partida en una tarjeta de PlayStation 2. Tu dinero. Cierra primero el emulador.
+
+The cartridge save of the DS game. The drivers, karts and cups you have unlocked, every cup's trophy and rank, and the rank of every mission. Close the emulator first.
+= La partida del cartucho del juego de DS. Los pilotos, karts y copas que has desbloqueado, el trofeo y el rango de cada copa, y el rango de cada misión. Cierra primero el emulador.
+
+A .gci file of a GameCube memory card, from an emulator or a memory card manager. Pokos, sprays, the Pikmin in the Onions and the ship, and equipment of every slot in use. Close the emulator first.
+= Un archivo .gci de una tarjeta de memoria de GameCube, de un emulador o un gestor de tarjetas. Pokos, sprays, los Pikmin de las cebollas y la nave, y el equipo de cada ranura en uso. Cierra primero el emulador.
+
+A day's save from the game's save folder. How much juice is left and how many Pikmin of each color are in the Onion. Close the emulator first.
+= La partida de un día de la carpeta de partidas del juego. Cuánto zumo queda y cuántos Pikmin de cada color hay en la cebolla. Cierra primero el emulador.
+
+A .gci file of a GameCube memory card, from an emulator or a memory card manager. Fox's scarabs, health, magic and BafomDads, and Tricky's energy, of every slot in use. Close the emulator first.
+= Un archivo .gci de una tarjeta de memoria de GameCube, de un emulador o un gestor de tarjetas. Los escarabajos, la salud, la magia y los BafomDads de Fox, y la energía de Tricky, de cada ranura en uso. Cierra primero el emulador.
+
+The cartridge save of the Super Nintendo game, from an emulator or a cartridge reader. The exits found and switch palaces of every slot in use. Close the emulator first.
+= La partida del cartucho del juego de Super Nintendo, de un emulador o un lector de cartuchos. Las salidas encontradas y los palacios de interruptores de cada ranura en uso. Cierra primero el emulador.
+
+A .gci file of a GameCube memory card, or the save folder on a PlayStation 2 card. Viewtiful Points, life and VFX Power of every slot in use. Close the emulator first.
+= Un archivo .gci de una tarjeta de memoria de GameCube o la carpeta de la partida en una tarjeta de PlayStation 2. Puntos Viewtiful, vida y energía VFX de cada ranura en uso. Cierra primero el emulador.
+
+Slot00 (one file for each slot) from the game's save folder. Your coins. Close the emulator first.
+= Slot00 (un archivo por ranura) de la carpeta de partidas del juego. Tus monedas. Cierra primero el emulador.
+
+Unlocked episodes
+= Episodios desbloqueados
+
+Episode 1
+= Episodio 1
+
+Episode 2
+= Episodio 2
+
+Episode 3
+= Episodio 3
+
+Bonus episode
+= Episodio extra
+
+Special episode
+= Episodio especial
+
+Helmets
+= Cascos
+
+Karts
+= Karts
+
+Grand Prix
+= Grand Prix
+
+Switch Palaces
+= Palacios de interruptores
+
+savedata.dat from the game's save folder. Beads, and the stamp patches, flowers and wool of every level. Close the emulator first.
+= savedata.dat de la carpeta de partidas del juego. Las cuentas y los parches de sello, las flores y la lana de cada nivel. Cierra primero el emulador.
+
+A .vms or .dci file of a Dreamcast memory card. Your hero's stats, health and gold. Close the emulator first.
+= Un archivo .vms o .dci de una tarjeta de memoria de Dreamcast. Los atributos, la salud y el oro de tu héroe. Cierra primero el emulador.
+
+A .vms or .dci file of a Dreamcast memory card. The money for the Item Shop. Close the emulator first.
+= Un archivo .vms o .dci de una tarjeta de memoria de Dreamcast. El dinero para la tienda de objetos. Cierra primero el emulador.
+
+The cartridge save of the Nintendo 64 game, from an emulator or a cartridge reader. Red Gems. Close the emulator first.
+= La partida del cartucho del juego de Nintendo 64, de un emulador o un lector de cartuchos. Las gemas rojas. Cierra primero el emulador.
+
+VR
+= VR
+
+Midas's Testament
+= Midas's Testament
+
+<save>.vms or .dci
+= <partida>.vms o .dci
+
+BASLUS-21503GODHD000 and up inside the save folder
+= BASLUS-21503GODHD000 y siguientes en la carpeta de la partida
+
+BISLPS-25505S00 and up inside the save folder
+= BISLPS-25505S00 y siguientes en la carpeta de la partida
+
+ProfileData inside the save folder
+= ProfileData en la carpeta de la partida
+
+save0000.sav and up
+= save0000.sav y siguientes
+
+single0.sav and up
+= single0.sav y siguientes
+
+All abilities
+= Todas las habilidades
+
+All flowers and wool
+= Todas las flores y la lana
+
+All stamp patches
+= Todos los parches de sello
+
+Beads
+= Cuentas
+
+Bloody Rose Lollipop
+= Piruleta de rosa sangrienta
+
+Mega Bloody Rose Lollipop
+= Piruleta de rosa sangrienta mega
+
+Green Herb Lollipop
+= Piruleta de hierba verde
+
+Mega Green Herb Lollipop
+= Piruleta de hierba verde mega
+
+Purple Magic Lollipop
+= Piruleta de magia púrpura
+
+Mega Purple Magic Lollipop
+= Piruleta de magia púrpura mega
+
+Yellow Moon Lollipop
+= Piruleta de luna amarilla
+
+Mega Yellow Moon Lollipop
+= Piruleta de luna amarilla mega
+
+Red Hot Shot
+= Red Hot Shot
+
+Blue, bud
+= Azul, capullo
+
+Blue, flower
+= Azul, flor
+
+Blue, leaf
+= Azul, hoja
+
+Red, bud
+= Rojo, capullo
+
+Red, flower
+= Rojo, flor
+
+Red, leaf
+= Rojo, hoja
+
+Rock, bud
+= Roca, capullo
+
+Rock, flower
+= Roca, flor
+
+Rock, leaf
+= Roca, hoja
+
+Winged, bud
+= Alado, capullo
+
+Winged, flower
+= Alado, flor
+
+Winged, leaf
+= Alado, hoja
+
+Yellow, bud
+= Amarillo, capullo
+
+Yellow, flower
+= Amarillo, flor
+
+Yellow, leaf
+= Amarillo, hoja
+
+Pikmin
+= Pikmin
+
+Pixel Toad
+= Toad pixelado
+
+Super Gem 1
+= Supergema 1
+
+Super Gem 2
+= Supergema 2
+
+Super Gem 3
+= Supergema 3
+
+Casino chips
+= Fichas del casino
+
+Costume
+= Traje
+
+Energy Crystals
+= Cristales de energía
+
+Red Gems
+= Gemas rojas
+
+VFX Power
+= Energía VFX
+
+Viewtiful Points
+= Puntos Viewtiful
+
+Weapon Attack
+= Ataque del arma
+
+Weapon Defense
+= Defensa del arma
+
+The cartridge save of the Game Boy Advance game, from an emulator or a cartridge reader. The Energy Crystals of every slot in use. Close the emulator first.
+= La partida del cartucho del juego de Game Boy Advance, de un emulador o un lector de cartuchos. Los cristales de energía de cada ranura en uso. Cierra primero el emulador.
+
+The emulator's memory card folder: Flycast keeps its cards in its data folder, and the cards' own managers save one file for each game
+= La carpeta de tarjetas de memoria del emulador: Flycast guarda las suyas en su carpeta de datos, y los gestores de tarjetas guardan un archivo por juego
+
+Game screen: Energy Crystals of every slot
+= Pantalla del juego: cristales de energía de cada ranura
+
+Game screen: Red Gems
+= Pantalla del juego: gemas rojas
+
+Game screen: beads, stamp patches, flowers and wool
+= Pantalla del juego: cuentas, parches de sello, flores y lana
+
+Game screen: exits found and switch palaces of all three slots
+= Pantalla del juego: salidas encontradas y palacios de interruptores de las tres ranuras
+
+Game screen: for every slot in use the Pokos, sprays, how many Pikmin of each color you have, and equipment
+= Pantalla del juego: por cada ranura en uso, los pokos, los sprays, cuántos Pikmin de cada color tienes y el equipo
+
+Game screen: for every slot in use the Viewtiful Points, life and VFX Power
+= Pantalla del juego: por cada ranura en uso, los puntos Viewtiful, la vida y la energía VFX
+
+Game screen: for every slot in use the scarabs, heart containers, health, magic, BafomDads and Tricky's energy
+= Pantalla del juego: por cada ranura en uso, los escarabajos, los contenedores de corazón, la salud, la magia, los BafomDads y la energía de Tricky
+
+Game screen: gil, every clan member's level, stats and abilities, and every item
+= Pantalla del juego: guiles, el nivel, los atributos y las habilidades de cada miembro del clan, y todos los objetos
+
+Game screen: gold, casino chips and health
+= Pantalla del juego: oro, fichas del casino y salud
+
+Game screen: halos, lollipops, weapons, accessories and costume
+= Pantalla del juego: halos, piruletas, armas, accesorios y traje
+
+Game screen: how many Pikmin of each color you have, and juice
+= Pantalla del juego: cuántos Pikmin de cada color tienes y el zumo
+
+Game screen: lives, episodes, and the Super Gems and challenge of every course
+= Pantalla del juego: vidas, episodios, y las supergemas y el desafío de cada nivel
+
+Game screen: money for the Item Shop
+= Pantalla del juego: dinero para la tienda de objetos
+
+Game screen: unlocked drivers, karts and cups, trophies, ranks and missions
+= Pantalla del juego: pilotos, karts y copas desbloqueados, trofeos, rangos y misiones
+
+Game screen: your cash
+= Pantalla del juego: tu dinero
+
+Game screen: your hero's stats, health and gold
+= Pantalla del juego: los atributos, la salud y el oro de tu héroe
