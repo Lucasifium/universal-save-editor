@@ -101,7 +101,7 @@ impl Map {
         if zlib::inflate_up_to(place, len + 1).as_deref() == Some(inner) {
             return Ok(out);
         }
-        let packed = (1..=9).rev().find_map(|level| padded(&zlib::deflate(inner, level), self.size)).ok_or("the changed map no longer fits its place in the save")?;
+        let packed = padded(&zlib::deflate(inner, 9), self.size).or_else(|| padded(&zlib::deflate_small(inner), self.size)).ok_or("the changed map no longer fits its place in the save")?;
         place.copy_from_slice(&packed);
         Ok(out)
     }
@@ -293,7 +293,8 @@ mod tests {
         for n in (0..DATA + 200).chain([d.len() - 1]) {
             assert!(unpack(&d[..n]).is_none(), "{n}");
         }
-        for at in [0, 0x20, LIST + 2 * ENTRY, LIST + 2 * ENTRY + NAME + 4, d.len() - 200] {
+        let part = DATA + 52 + 99;
+        for at in [0, 0x20, LIST + 2 * ENTRY, LIST + 2 * ENTRY + NAME + 4, part, part + 18, part + 22] {
             let mut bad = d.clone();
             bad[at] ^= 0x15;
             assert!(unpack(&bad).is_none(), "{at:#x}");
@@ -330,10 +331,7 @@ mod tests {
                     let out = m.pack(&bytes).unwrap();
                     assert_eq!(out.len(), d.len());
                     assert_eq!(unpack(&out).unwrap().1, bytes);
-                    for l in 1..10 {
-                        print!("{} ", zlib::deflate(&bytes, l).len() as i64 - m.size as i64);
-                    }
-                    println!();
+                    println!("{key} {v}: {} and {} bytes for {}", zlib::deflate(&bytes, 9).len(), zlib::deflate_small(&bytes).len(), m.size);
                 }
             }
         }
