@@ -1,0 +1,18 @@
+name = "theHunter: Primal"
+tab = "Hunter"
+accent = [150, 120, 60]
+markers = ["/tokens", "/seen_intro", "/unlocked_items", "/world_map"]
+subtitle = '''tHPsave.sav from the game's save folder. Tokens, experience and health. Close the game first.'''
+tiles = [
+    ["Tokens", "/tokens"],
+    ["Experience", "/xp"],
+    ["Health", "/health"],
+]
+
+[[sections]]
+title = "Hunter"
+rows = [
+    ["Tokens", "/tokens"],
+    ["Experience", "/xp"],
+    ["Health", "/health"],
+]

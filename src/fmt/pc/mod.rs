@@ -1,0 +1,101 @@
+//! PC games with a small binary save of their own: a list of named or fixed values, read in one
+//! short file each.
+
+use super::Format;
+
+mod deaths_gambit;
+mod deathwatch;
+mod gris;
+mod hunting_unlimited;
+mod jaws_unleashed;
+mod mad_riders;
+mod magicka;
+mod mega_man_x8;
+mod ninja_gaiden_4;
+mod one_piece_uwr;
+mod river_city_ransom;
+mod sanguo_lizhi_zhuan_2;
+mod sudden_strike_4;
+mod thea;
+mod virtual_city;
+mod walking_dead_si;
+mod wild_eight;
+mod xin_shenqi_3;
+
+pub const READERS: &[Format] = &[
+    (deaths_gambit::looks, deaths_gambit::parse),
+    (deathwatch::looks, deathwatch::parse),
+    (gris::looks, gris::parse),
+    (hunting_unlimited::looks, hunting_unlimited::parse),
+    (jaws_unleashed::looks, jaws_unleashed::parse),
+    (mad_riders::looks, mad_riders::parse),
+    (magicka::looks, magicka::parse),
+    (mega_man_x8::looks, mega_man_x8::parse),
+    (ninja_gaiden_4::looks, ninja_gaiden_4::parse),
+    (one_piece_uwr::looks, one_piece_uwr::parse),
+    (river_city_ransom::looks, river_city_ransom::parse),
+    (sanguo_lizhi_zhuan_2::looks, sanguo_lizhi_zhuan_2::parse),
+    (sudden_strike_4::looks, sudden_strike_4::parse),
+    (thea::looks, thea::parse),
+    (virtual_city::looks, virtual_city::parse),
+    (walking_dead_si::looks, walking_dead_si::parse),
+    (wild_eight::looks, wild_eight::parse),
+    (xin_shenqi_3::looks, xin_shenqi_3::parse),
+];
+
+const ODD: &str = "This save has a layout that is not known yet.";
+
+/// Walks through a save one value after the other.
+struct Walk<'a> {
+    d: &'a [u8],
+    at: usize,
+}
+
+impl<'a> Walk<'a> {
+    fn new(d: &'a [u8]) -> Self {
+        Walk { d, at: 0 }
+    }
+
+    fn take(&mut self, n: usize) -> Option<&'a [u8]> {
+        let part = self.d.get(self.at..self.at.checked_add(n)?)?;
+        self.at += n;
+        Some(part)
+    }
+
+    fn u8(&mut self) -> Option<u8> {
+        Some(self.take(1)?[0])
+    }
+
+    fn u32(&mut self) -> Option<u32> {
+        Some(u32::from_le_bytes(self.take(4)?.try_into().ok()?))
+    }
+
+    /// A whole number in groups of seven bits, the lowest first.
+    fn varint(&mut self) -> Option<u64> {
+        let mut out = 0;
+        for shift in (0..63).step_by(7) {
+            let b = self.u8()?;
+            out |= u64::from(b & 0x7F) << shift;
+            if b < 0x80 {
+                return Some(out);
+            }
+        }
+        None
+    }
+
+    fn utf8(&mut self, n: usize) -> Option<&'a str> {
+        std::str::from_utf8(self.take(n)?).ok()
+    }
+
+    /// Text the way .NET writes it: its length in groups of seven bits first.
+    fn net_text(&mut self) -> Option<&'a str> {
+        let n = self.varint()?;
+        self.utf8(usize::try_from(n).ok()?)
+    }
+
+    /// Text after its length in four bytes.
+    fn long_text(&mut self) -> Option<&'a str> {
+        let n = self.u32()?;
+        self.utf8(n as usize)
+    }
+}

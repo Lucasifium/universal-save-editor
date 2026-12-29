@@ -1,0 +1,31 @@
+name = "Pathologic 2"
+tab = "Haruspex"
+accent = [170, 110, 70]
+kind = "Pathologic 2 save"
+markers = []
+subtitle = '''Simulation.xml.gz from %USERPROFILE%\AppData\LocalLow\Ice-Pick Lodge\Pathologic 2\Saves\<profile>\<save>. The Haruspex's health, immunity, infection, hunger, thirst, fatigue, stamina and reputation, his money, and the count of every item he carries. Close the game first.'''
+tiles = [
+    ["Money", "/Condition/Money"],
+    ["Health", "/Condition/Health"],
+    ["Reputation", "/Condition/Reputation"],
+]
+
+[[sections]]
+title = "Condition"
+rows = [
+    ["Health", "/Condition/Health"],
+    ["Immunity", "/Condition/Immunity"],
+    ["Infection", "/Condition/Infection"],
+    ["Hunger", "/Condition/Hunger"],
+    ["Thirst", "/Condition/Thirst"],
+    ["Fatigue", "/Condition/Fatigue"],
+    ["Stamina", "/Condition/Stamina"],
+    ["Reputation", "/Condition/Reputation"],
+    ["Money", "/Condition/Money"],
+]
+
+[[lists]]
+title = "Items"
+path = "/Items"
+shape = "map"
+names = []
