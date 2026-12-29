@@ -31976,9 +31976,6 @@ Salvage Corp.
 Salvatore
 = Salvatore
 
-Sam
-= Sam
-
 Sea Flower
 = Deniz Çiçeği
 
@@ -41535,9 +41532,6 @@ Lance
 
 Limit
 = Limit
-
-Matt
-= Matt
 
 Money before this stop
 = Bu duraktan önceki para
@@ -66042,9 +66036,6 @@ A PlayStation save (memory card, .mcs, .psx or .psv). Silver, the level, HP, MP,
 Game screen: silver, the level, HP, MP, stats, equipment and carried items of every character, and the shared bag
 = Oyun ekranı: gümüş, her karakterin seviyesi, HP, MP, özellikleri, ekipmanı ve taşıdığı eşyalar ile ortak çanta
 
-Ashley
-= Ashley
-
 DP
 = DP
 
@@ -73759,41 +73750,14 @@ Statements
 Potions and grenades
 = İksirler ve el bombaları
 
-Honest
-= Dürüst
-
-Charitable
-= Yardımsever
-
-Funny
-= Komik
-
-Curious
-= Meraklı
-
 PlayerSaveSlot files from %LOCALAPPDATA%\CrashBandicoot4\Saved\SaveGames. Lives and Wumpa Fruit, the skins, and the gems and relics of every level played. Close the game first.
 = %LOCALAPPDATA%\CrashBandicoot4\Saved\SaveGames klasöründeki PlayerSaveSlot dosyaları. Canlar ve Wumpa meyveleri, görünümler ve oynanan her bölümün mücevherleri ile yadigârları. Önce oyunu kapatın.
-
-The .sav files in %LOCALAPPDATA%\O2\Saved\SaveGames. Zorkins and helidium, plants and finds, the level of weapon modules, and skills. Close the game first.
-= %LOCALAPPDATA%\O2\Saved\SaveGames klasöründeki .sav dosyaları. Zorkin ve helidyum, bitkiler ve buluntular, silah modüllerinin seviyesi ve beceriler. Önce oyunu kapatın.
 
 game.sav from steamapps\common\Troubleshooter\Release\bin\saves. The company's money, statements, crafting materials and combat supplies. Close the game first.
 = steamapps\common\Troubleshooter\Release\bin\saves klasöründeki game.sav. Şirketin parası, ifadeleri, üretim malzemeleri ve savaş malzemeleri. Önce oyunu kapatın.
 
-SaveGame files from Documents\My Games\Bates\Saved\SaveGames. The traits of the eight friends and how they feel about each other. Close the game first.
-= Documents\My Games\Bates\Saved\SaveGames klasöründeki SaveGame dosyaları. Sekiz arkadaşın özellikleri ve birbirlerine karşı hisleri. Önce oyunu kapatın.
-
-Game screen: lives, Wumpa Fruit, the skins, and the gems, relics, tapes and deaths of every level
-= Oyun ekranı: canlar, Wumpa meyveleri, görünümler ve her bölümün mücevherleri, yadigârları, kasetleri ve ölümleri
-
-Game screen: zorkins, helidium, plants and finds, weapon module upgrades, skills and health
-= Oyun ekranı: zorkin, helidyum, bitkiler ve buluntular, silah modülü yükseltmeleri, beceriler ve sağlık
-
 Game screen: money, statements, crafting materials, potions and grenades
 = Oyun ekranı: para, ifadeler, üretim malzemeleri, iksirler ve el bombaları
-
-Game screen: the traits of the eight friends and how they feel about each other
-= Oyun ekranı: sekiz arkadaşın özellikleri ve birbirlerine karşı hisleri
 
 40% of the Wumpa Fruit
 = Wumpa meyvelerinin %40'i
@@ -73804,17 +73768,56 @@ Game screen: the traits of the eight friends and how they feel about each other
 80% of the Wumpa Fruit
 = Wumpa meyvelerinin %80'i
 
-Mike
-= Mike
+SaveGame files from Documents\My Games\Bates\Saved\SaveGames. The traits of each character, and their relationships to look at. The save numbers the characters and traits instead of naming them. Close the game first.
+= Documents\My Games\Bates\Saved\SaveGames klasöründeki SaveGame dosyaları. Her karakterin özellikleri ve yalnızca görüntülenen ilişkileri. Kayıt, karakterleri ve özellikleri adlandırmak yerine numaralandırır. Önce oyunu kapatın.
 
-Jessica
-= Jessica
+The .sav files in %LOCALAPPDATA%\O2\Saved\SaveGames. Green and red helidium, the level of weapon modules, skills and health. The other things you carry are shown. Close the game first.
+= %LOCALAPPDATA%\O2\Saved\SaveGames klasöründeki .sav dosyaları. Yeşil ve kırmızı helidyum, silah modüllerinin seviyesi, beceriler ve sağlık. Taşıdığınız diğer şeyler yalnızca gösterilir. Önce oyunu kapatın.
 
-Emily
-= Emily
+Game screen: lives, Wumpa Fruit, the skins, and the gems, relics and tapes of every level
+= Oyun ekranı: canlar, Wumpa meyveleri, görünümler ve her bölümün mücevherleri, yadigârları ve kasetleri
 
-Josh
-= Josh
+Game screen: green and red helidium, weapon module upgrades, skills and health
+= Oyun ekranı: yeşil ve kırmızı helidyum, silah modülü yükseltmeleri, beceriler ve sağlık
+
+Game screen: the traits of each character, and their relationships to look at
+= Oyun ekranı: her karakterin özellikleri ve yalnızca görüntülenen ilişkileri
+
+Character 7
+= Karakter 7
+
+Character 8
+= Karakter 8
+
+Character 9
+= Karakter 9
+
+Character 10
+= Karakter 10
+
+Trait 3
+= Özellik 3
+
+Trait 4
+= Özellik 4
+
+Trait 5
+= Özellik 5
+
+Trait 6
+= Özellik 6
+
+Ashley
+= Ashley
+
+Chris
+= Chris
+
+Matt
+= Matt
+
+Sam
+= Sam
 
 Game screen: the gold on each tile of your dungeon
 = Oyun ekranı: zindanınızın her karesindeki altın
@@ -74594,9 +74597,6 @@ Omega Mods
 
 The PlayStation 2 save. A gun's amount is what it is loaded with.
 = PlayStation 2 kaydı. Bir silahın miktarı, içindeki mermi sayısıdır.
-
-Chris
-= Chris
 
 Steve
 = Steve
@@ -76847,3 +76847,60 @@ Game screen: the strength of every unit
 
 Game screen: the energy of the vial
 = Oyun ekranı: şişenin enerjisi
+
+Green loot
+= Yeşil ganimet
+
+Purple loot
+= Mor ganimet
+
+Mana upgrades
+= Mana yükseltmeleri
+
+Drinks
+= İçecekler
+
+Toilet paper
+= Tuvalet kağıdı
+
+Premium coins
+= Premium para
+
+Game screen: coins, health and drinks
+= Oyun ekranı: para, can ve içecekler
+
+Game screen: renown and the admiral's level
+= Oyun ekranı: ün ve amiralin seviyesi
+
+Game screen: money and upgrade points
+= Oyun ekranı: para ve yükseltme puanı
+
+Game screen: yarn
+= Oyun ekranı: yumak
+
+Game screen: how many of each item you carry
+= Oyun ekranı: taşıdığın her eşyanın sayısı
+
+Game screen: coins and keys
+= Oyun ekranı: para ve anahtarlar
+
+Game screen: health and loot
+= Oyun ekranı: can ve ganimet
+
+Game screen: money, bait and items
+= Oyun ekranı: para, yem ve eşyalar
+
+Game screen: money and favor
+= Oyun ekranı: para ve itibar
+
+Game screen: resources and the crew's experience
+= Oyun ekranı: kaynaklar ve mürettebat deneyimi
+
+Game screen: money and staff stats
+= Oyun ekranı: para ve çalışan özellikleri
+
+Game screen: money and items
+= Oyun ekranı: para ve eşyalar
+
+Game screen: toilet paper and premium coins
+= Oyun ekranı: tuvalet kağıdı ve premium para

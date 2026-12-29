@@ -1,0 +1,13 @@
+name = "Island Notes"
+tab = "Items"
+accent = [100, 160, 110]
+markers = ["/wupinjihe", "/Jiaosehaogan", "/Jiaosemingjiesuo"]
+subtitle = "Close the game first."
+tiles = [
+]
+
+[[tables]]
+title = "Items"
+path = "/wupinjihe/0"
+name = ["/mingcheng"]
+cols = [["Count", "/yiduidie"]]

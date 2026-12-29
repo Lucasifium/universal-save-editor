@@ -31982,9 +31982,6 @@ Salvage Corp.
 Salvatore
 = Salvatore
 
-Sam
-= Sam
-
 Sea Flower
 = Sea Flower
 
@@ -41541,9 +41538,6 @@ Lance
 
 Limit
 = リミット
-
-Matt
-= Matt
 
 Money before this stop
 = この停車前の所持金
@@ -66046,9 +66040,6 @@ A PlayStation save (memory card, .mcs, .psx or .psv). Silver, the level, HP, MP,
 Game screen: silver, the level, HP, MP, stats, equipment and carried items of every character, and the shared bag
 = ゲーム画面：シルバー、各キャラクターのレベル、HP、MP、能力値、装備、所持品、共有のバッグ
 
-Ashley
-= アシュレイ
-
 DP
 = DP
 
@@ -73763,41 +73754,14 @@ Statements
 Potions and grenades
 = ポーションとグレネード
 
-Honest
-= 正直
-
-Charitable
-= 慈悲
-
-Funny
-= ユーモア
-
-Curious
-= 好奇心
-
 PlayerSaveSlot files from %LOCALAPPDATA%\CrashBandicoot4\Saved\SaveGames. Lives and Wumpa Fruit, the skins, and the gems and relics of every level played. Close the game first.
 = %LOCALAPPDATA%\CrashBandicoot4\Saved\SaveGames の PlayerSaveSlot ファイル。残機とウンパフルーツ、スキン、プレイした各レベルのダイヤとレリック。先にゲームを終了してください。
-
-The .sav files in %LOCALAPPDATA%\O2\Saved\SaveGames. Zorkins and helidium, plants and finds, the level of weapon modules, and skills. Close the game first.
-= %LOCALAPPDATA%\O2\Saved\SaveGames の .sav ファイル。ゾーキンとヘリジウム、植物と拾得物、武器モジュールのレベル、スキル。先にゲームを終了してください。
 
 game.sav from steamapps\common\Troubleshooter\Release\bin\saves. The company's money, statements, crafting materials and combat supplies. Close the game first.
 = steamapps\common\Troubleshooter\Release\bin\saves の game.sav。会社の所持金、記録文書、クラフト素材、戦闘用の消耗品。先にゲームを終了してください。
 
-SaveGame files from Documents\My Games\Bates\Saved\SaveGames. The traits of the eight friends and how they feel about each other. Close the game first.
-= Documents\My Games\Bates\Saved\SaveGames の SaveGame ファイル。8人の友人の性格と、お互いへの気持ち。先にゲームを終了してください。
-
-Game screen: lives, Wumpa Fruit, the skins, and the gems, relics, tapes and deaths of every level
-= ゲーム画面：残機、ウンパフルーツ、スキン、各レベルのダイヤ、レリック、テープ、ミス回数
-
-Game screen: zorkins, helidium, plants and finds, weapon module upgrades, skills and health
-= ゲーム画面：ゾーキン、ヘリジウム、植物と拾得物、武器モジュールの強化、スキル、体力
-
 Game screen: money, statements, crafting materials, potions and grenades
 = ゲーム画面：所持金、記録文書、クラフト素材、ポーション、グレネード
-
-Game screen: the traits of the eight friends and how they feel about each other
-= ゲーム画面：8人の友人の性格と、お互いへの気持ち
 
 40% of the Wumpa Fruit
 = ウンパフルーツ 40%
@@ -73808,17 +73772,56 @@ Game screen: the traits of the eight friends and how they feel about each other
 80% of the Wumpa Fruit
 = ウンパフルーツ 80%
 
-Mike
-= Mike
+SaveGame files from Documents\My Games\Bates\Saved\SaveGames. The traits of each character, and their relationships to look at. The save numbers the characters and traits instead of naming them. Close the game first.
+= Documents\My Games\Bates\Saved\SaveGames の SaveGame ファイル。各キャラクターの性格と、表示のみの関係。セーブデータではキャラクターと性格が名前ではなく番号で保存されています。先にゲームを終了してください。
 
-Jessica
-= Jessica
+The .sav files in %LOCALAPPDATA%\O2\Saved\SaveGames. Green and red helidium, the level of weapon modules, skills and health. The other things you carry are shown. Close the game first.
+= %LOCALAPPDATA%\O2\Saved\SaveGames の .sav ファイル。緑と赤のヘリジウム、武器モジュールのレベル、スキル、体力。そのほかの持ち物は表示のみです。先にゲームを終了してください。
 
-Emily
-= Emily
+Game screen: lives, Wumpa Fruit, the skins, and the gems, relics and tapes of every level
+= ゲーム画面：残機、ウンパフルーツ、スキン、各レベルのダイヤ、レリック、テープ
 
-Josh
-= Josh
+Game screen: green and red helidium, weapon module upgrades, skills and health
+= ゲーム画面：緑と赤のヘリジウム、武器モジュールの強化、スキル、体力
+
+Game screen: the traits of each character, and their relationships to look at
+= ゲーム画面：各キャラクターの性格と、表示のみの関係
+
+Character 7
+= キャラクター 7
+
+Character 8
+= キャラクター 8
+
+Character 9
+= キャラクター 9
+
+Character 10
+= キャラクター 10
+
+Trait 3
+= 特性3
+
+Trait 4
+= 特性4
+
+Trait 5
+= 特性5
+
+Trait 6
+= 特性6
+
+Ashley
+= アシュレイ
+
+Chris
+= クリス
+
+Matt
+= Matt
+
+Sam
+= Sam
 
 Game screen: the gold on each tile of your dungeon
 = ゲーム画面：ダンジョンの各マスにあるゴールド
@@ -74598,9 +74601,6 @@ Omega Mods
 
 The PlayStation 2 save. A gun's amount is what it is loaded with.
 = PlayStation 2 のセーブです。銃の数は装填されている弾数です。
-
-Chris
-= クリス
 
 Steve
 = スティーブ
@@ -76851,3 +76851,60 @@ Game screen: the strength of every unit
 
 Game screen: the energy of the vial
 = ゲーム画面: 小瓶のエネルギー
+
+Green loot
+= 緑の戦利品
+
+Purple loot
+= 紫の戦利品
+
+Mana upgrades
+= マナ強化
+
+Drinks
+= ドリンク
+
+Toilet paper
+= トイレットペーパー
+
+Premium coins
+= プレミアムコイン
+
+Game screen: coins, health and drinks
+= ゲーム画面：コイン、体力、ドリンク
+
+Game screen: renown and the admiral's level
+= ゲーム画面：名声と提督のレベル
+
+Game screen: money and upgrade points
+= ゲーム画面：所持金と強化ポイント
+
+Game screen: yarn
+= ゲーム画面：毛糸
+
+Game screen: how many of each item you carry
+= ゲーム画面：所持しているアイテムの個数
+
+Game screen: coins and keys
+= ゲーム画面：コインと鍵
+
+Game screen: health and loot
+= ゲーム画面：体力と戦利品
+
+Game screen: money, bait and items
+= ゲーム画面：所持金、餌、アイテム
+
+Game screen: money and favor
+= ゲーム画面：所持金と好意度
+
+Game screen: resources and the crew's experience
+= ゲーム画面：資源と乗組員の経験値
+
+Game screen: money and staff stats
+= ゲーム画面：所持金と従業員の能力値
+
+Game screen: money and items
+= ゲーム画面：所持金とアイテム
+
+Game screen: toilet paper and premium coins
+= ゲーム画面：トイレットペーパーとプレミアムコイン

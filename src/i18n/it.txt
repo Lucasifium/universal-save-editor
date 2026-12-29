@@ -31976,9 +31976,6 @@ Salvage Corp.
 Salvatore
 = Salvatore
 
-Sam
-= Sam
-
 Sea Flower
 = Fiore di mare
 
@@ -41538,9 +41535,6 @@ Lance
 
 Limit
 = Limite
-
-Matt
-= Matt
 
 Money before this stop
 = Denaro prima di questa tappa
@@ -66047,9 +66041,6 @@ A PlayStation save (memory card, .mcs, .psx or .psv). Silver, the level, HP, MP,
 Game screen: silver, the level, HP, MP, stats, equipment and carried items of every character, and the shared bag
 = Schermata di gioco: argento, livello, HP, MP, statistiche, equipaggiamento e oggetti portati da ogni personaggio, e la borsa comune
 
-Ashley
-= Ashley
-
 DP
 = DP
 
@@ -73764,41 +73755,14 @@ Statements
 Potions and grenades
 = Pozioni e granate
 
-Honest
-= Onestà
-
-Charitable
-= Generosità
-
-Funny
-= Umorismo
-
-Curious
-= Curiosità
-
 PlayerSaveSlot files from %LOCALAPPDATA%\CrashBandicoot4\Saved\SaveGames. Lives and Wumpa Fruit, the skins, and the gems and relics of every level played. Close the game first.
 = File PlayerSaveSlot da %LOCALAPPDATA%\CrashBandicoot4\Saved\SaveGames. Vite e frutti Wumpa, i costumi, le gemme e le reliquie di ogni livello giocato. Chiudi prima il gioco.
-
-The .sav files in %LOCALAPPDATA%\O2\Saved\SaveGames. Zorkins and helidium, plants and finds, the level of weapon modules, and skills. Close the game first.
-= I file .sav in %LOCALAPPDATA%\O2\Saved\SaveGames. Zorkin ed elidio, piante e ritrovamenti, il livello dei moduli delle armi e le abilità. Chiudi prima il gioco.
 
 game.sav from steamapps\common\Troubleshooter\Release\bin\saves. The company's money, statements, crafting materials and combat supplies. Close the game first.
 = game.sav da steamapps\common\Troubleshooter\Release\bin\saves. Il denaro, le dichiarazioni, i materiali da creazione e le scorte da combattimento della compagnia. Chiudi prima il gioco.
 
-SaveGame files from Documents\My Games\Bates\Saved\SaveGames. The traits of the eight friends and how they feel about each other. Close the game first.
-= File SaveGame da Documents\My Games\Bates\Saved\SaveGames. I tratti degli otto amici e quello che provano l'uno per l'altro. Chiudi prima il gioco.
-
-Game screen: lives, Wumpa Fruit, the skins, and the gems, relics, tapes and deaths of every level
-= Schermata di gioco: vite, frutti Wumpa, i costumi, e gemme, reliquie, cassette e morti di ogni livello
-
-Game screen: zorkins, helidium, plants and finds, weapon module upgrades, skills and health
-= Schermata di gioco: zorkin, elidio, piante e ritrovamenti, potenziamenti dei moduli delle armi, abilità e salute
-
 Game screen: money, statements, crafting materials, potions and grenades
 = Schermata di gioco: denaro, dichiarazioni, materiali da creazione, pozioni e granate
-
-Game screen: the traits of the eight friends and how they feel about each other
-= Schermata di gioco: i tratti degli otto amici e quello che provano l'uno per l'altro
 
 40% of the Wumpa Fruit
 = 40% dei frutti Wumpa
@@ -73809,17 +73773,56 @@ Game screen: the traits of the eight friends and how they feel about each other
 80% of the Wumpa Fruit
 = 80% dei frutti Wumpa
 
-Mike
-= Mike
+SaveGame files from Documents\My Games\Bates\Saved\SaveGames. The traits of each character, and their relationships to look at. The save numbers the characters and traits instead of naming them. Close the game first.
+= File SaveGame da Documents\My Games\Bates\Saved\SaveGames. I tratti di ogni personaggio e le loro relazioni, solo da consultare. Il salvataggio numera personaggi e tratti invece di dare i nomi. Chiudi prima il gioco.
 
-Jessica
-= Jessica
+The .sav files in %LOCALAPPDATA%\O2\Saved\SaveGames. Green and red helidium, the level of weapon modules, skills and health. The other things you carry are shown. Close the game first.
+= I file .sav in %LOCALAPPDATA%\O2\Saved\SaveGames. Elidio verde e rosso, il livello dei moduli delle armi, le abilità e la salute. Il resto di ciò che porti è solo mostrato. Chiudi prima il gioco.
 
-Emily
-= Emily
+Game screen: lives, Wumpa Fruit, the skins, and the gems, relics and tapes of every level
+= Schermata di gioco: vite, frutti Wumpa, i costumi, e gemme, reliquie e cassette di ogni livello
 
-Josh
-= Josh
+Game screen: green and red helidium, weapon module upgrades, skills and health
+= Schermata di gioco: elidio verde e rosso, potenziamenti dei moduli delle armi, abilità e salute
+
+Game screen: the traits of each character, and their relationships to look at
+= Schermata di gioco: i tratti di ogni personaggio e le loro relazioni, solo da consultare
+
+Character 7
+= Personaggio 7
+
+Character 8
+= Personaggio 8
+
+Character 9
+= Personaggio 9
+
+Character 10
+= Personaggio 10
+
+Trait 3
+= Tratto 3
+
+Trait 4
+= Tratto 4
+
+Trait 5
+= Tratto 5
+
+Trait 6
+= Tratto 6
+
+Ashley
+= Ashley
+
+Chris
+= Chris
+
+Matt
+= Matt
+
+Sam
+= Sam
 
 Game screen: the gold on each tile of your dungeon
 = Schermata di gioco: l'oro su ogni casella del tuo dungeon
@@ -74599,9 +74602,6 @@ Omega Mods
 
 The PlayStation 2 save. A gun's amount is what it is loaded with.
 = Il salvataggio per PlayStation 2. La quantità di un'arma indica i colpi caricati.
-
-Chris
-= Chris
 
 Steve
 = Steve
@@ -76852,3 +76852,60 @@ Game screen: the strength of every unit
 
 Game screen: the energy of the vial
 = Schermata di gioco: l'energia della fiala
+
+Green loot
+= Bottino verde
+
+Purple loot
+= Bottino viola
+
+Mana upgrades
+= Potenziamenti del mana
+
+Drinks
+= Bevande
+
+Toilet paper
+= Carta igienica
+
+Premium coins
+= Monete premium
+
+Game screen: coins, health and drinks
+= Schermata di gioco: monete, salute e bevande
+
+Game screen: renown and the admiral's level
+= Schermata di gioco: fama e livello dell'ammiraglio
+
+Game screen: money and upgrade points
+= Schermata di gioco: denaro e punti potenziamento
+
+Game screen: yarn
+= Schermata di gioco: gomitoli
+
+Game screen: how many of each item you carry
+= Schermata di gioco: quanti pezzi porti di ogni oggetto
+
+Game screen: coins and keys
+= Schermata di gioco: monete e chiavi
+
+Game screen: health and loot
+= Schermata di gioco: salute e bottino
+
+Game screen: money, bait and items
+= Schermata di gioco: denaro, esche e oggetti
+
+Game screen: money and favor
+= Schermata di gioco: denaro e favore
+
+Game screen: resources and the crew's experience
+= Schermata di gioco: risorse ed esperienza dell'equipaggio
+
+Game screen: money and staff stats
+= Schermata di gioco: denaro e statistiche del personale
+
+Game screen: money and items
+= Schermata di gioco: denaro e oggetti
+
+Game screen: toilet paper and premium coins
+= Schermata di gioco: carta igienica e monete premium

@@ -2295,6 +2295,23 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Mega Man Zero 2 (GBA, emulator saves)", "action"),
     ("Mega Man Zero 3 (GBA, emulator saves)", "action"),
     ("Mega Man Zero 4 (GBA, emulator saves)", "action"),
+    ("Alien Hallway", "action"),
+    ("All Hands on Deck", "action"),
+    ("Anomalous Coffee Machine 2", "action"),
+    ("Battlefleet Gothic: Armada", "strategy"),
+    ("Can 'Em All", "simulation"),
+    ("CelSector", "action"),
+    ("Clive Barker's Hellraiser: Revival", "action"),
+    ("Dog Man: Bark in Action", "action"),
+    ("Island Notes", "survival"),
+    ("Lost Bitcoin", "simulation"),
+    ("Mages of Mystralia", "action"),
+    ("Orion Blue", "simulation"),
+    ("Prison Escape Simulator: Dig Out", "simulation"),
+    ("Probably Stolen: Cyberpunk Pawnshop Simulator", "simulation"),
+    ("Starcom: Unknown Space", "rpg"),
+    ("Weapon Shop Fantasy", "simulation"),
+    ("Xin Jianxia Chuanqi", "rpg"),
 ];
 
 #[cfg(test)]

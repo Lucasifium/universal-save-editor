@@ -31982,9 +31982,6 @@ Salvage Corp.
 Salvatore
 = Salvatore
 
-Sam
-= Sam
-
 Sea Flower
 = Sea Flower
 
@@ -41541,9 +41538,6 @@ Lance
 
 Limit
 = Limite
-
-Matt
-= Matt
 
 Money before this stop
 = Argent avant cet arrêt
@@ -66042,9 +66036,6 @@ A PlayStation save (memory card, .mcs, .psx or .psv). Silver, the level, HP, MP,
 Game screen: silver, the level, HP, MP, stats, equipment and carried items of every character, and the shared bag
 = Écran de jeu : argent, niveau, HP, MP, caractéristiques, équipement et objets portés par chaque personnage, et le sac commun
 
-Ashley
-= Ashley
-
 DP
 = DP
 
@@ -73759,41 +73750,14 @@ Statements
 Potions and grenades
 = Potions et grenades
 
-Honest
-= Honnête
-
-Charitable
-= Charitable
-
-Funny
-= Drôle
-
-Curious
-= Curieux
-
 PlayerSaveSlot files from %LOCALAPPDATA%\CrashBandicoot4\Saved\SaveGames. Lives and Wumpa Fruit, the skins, and the gems and relics of every level played. Close the game first.
 = Fichiers PlayerSaveSlot de %LOCALAPPDATA%\CrashBandicoot4\Saved\SaveGames. Les vies et les fruits Wumpa, les tenues, et les gemmes et reliques de chaque niveau joué. Fermez d'abord le jeu.
-
-The .sav files in %LOCALAPPDATA%\O2\Saved\SaveGames. Zorkins and helidium, plants and finds, the level of weapon modules, and skills. Close the game first.
-= Les fichiers .sav de %LOCALAPPDATA%\O2\Saved\SaveGames. Les zorkins et l'hélidium, les plantes et trouvailles, le niveau des modules d'arme et les compétences. Fermez d'abord le jeu.
 
 game.sav from steamapps\common\Troubleshooter\Release\bin\saves. The company's money, statements, crafting materials and combat supplies. Close the game first.
 = game.sav de steamapps\common\Troubleshooter\Release\bin\saves. L'argent, les déclarations, les matériaux d'artisanat et les fournitures de combat de la compagnie. Fermez d'abord le jeu.
 
-SaveGame files from Documents\My Games\Bates\Saved\SaveGames. The traits of the eight friends and how they feel about each other. Close the game first.
-= Fichiers SaveGame de Documents\My Games\Bates\Saved\SaveGames. Les traits des huit amis et ce qu'ils ressentent les uns pour les autres. Fermez d'abord le jeu.
-
-Game screen: lives, Wumpa Fruit, the skins, and the gems, relics, tapes and deaths of every level
-= Écran de jeu : les vies, les fruits Wumpa, les tenues, et les gemmes, reliques, cassettes et morts de chaque niveau
-
-Game screen: zorkins, helidium, plants and finds, weapon module upgrades, skills and health
-= Écran de jeu : les zorkins, l'hélidium, les plantes et trouvailles, les améliorations des modules d'arme, les compétences et la santé
-
 Game screen: money, statements, crafting materials, potions and grenades
 = Écran de jeu : l'argent, les déclarations, les matériaux d'artisanat, les potions et les grenades
-
-Game screen: the traits of the eight friends and how they feel about each other
-= Écran de jeu : les traits des huit amis et ce qu'ils ressentent les uns pour les autres
 
 40% of the Wumpa Fruit
 = 40 % des fruits Wumpa
@@ -73804,17 +73768,56 @@ Game screen: the traits of the eight friends and how they feel about each other
 80% of the Wumpa Fruit
 = 80 % des fruits Wumpa
 
-Mike
-= Mike
+SaveGame files from Documents\My Games\Bates\Saved\SaveGames. The traits of each character, and their relationships to look at. The save numbers the characters and traits instead of naming them. Close the game first.
+= Fichiers SaveGame de Documents\My Games\Bates\Saved\SaveGames. Les traits de chaque personnage, et leurs relations à consulter. La sauvegarde numérote les personnages et les traits au lieu de les nommer. Fermez d'abord le jeu.
 
-Jessica
-= Jessica
+The .sav files in %LOCALAPPDATA%\O2\Saved\SaveGames. Green and red helidium, the level of weapon modules, skills and health. The other things you carry are shown. Close the game first.
+= Les fichiers .sav de %LOCALAPPDATA%\O2\Saved\SaveGames. L'hélidium vert et rouge, le niveau des modules d'arme, les compétences et la santé. Le reste de ce que vous portez est affiché. Fermez d'abord le jeu.
 
-Emily
-= Emily
+Game screen: lives, Wumpa Fruit, the skins, and the gems, relics and tapes of every level
+= Écran de jeu : les vies, les fruits Wumpa, les tenues, et les gemmes, reliques et cassettes de chaque niveau
 
-Josh
-= Josh
+Game screen: green and red helidium, weapon module upgrades, skills and health
+= Écran de jeu : l'hélidium vert et rouge, les améliorations des modules d'arme, les compétences et la santé
+
+Game screen: the traits of each character, and their relationships to look at
+= Écran de jeu : les traits de chaque personnage, et leurs relations à consulter
+
+Character 7
+= Personnage 7
+
+Character 8
+= Personnage 8
+
+Character 9
+= Personnage 9
+
+Character 10
+= Personnage 10
+
+Trait 3
+= Trait 3
+
+Trait 4
+= Trait 4
+
+Trait 5
+= Trait 5
+
+Trait 6
+= Trait 6
+
+Ashley
+= Ashley
+
+Chris
+= Chris
+
+Matt
+= Matt
+
+Sam
+= Sam
 
 Game screen: the gold on each tile of your dungeon
 = Écran de jeu : l'or sur chaque case de votre donjon
@@ -74594,9 +74597,6 @@ Omega Mods
 
 The PlayStation 2 save. A gun's amount is what it is loaded with.
 = La sauvegarde PlayStation 2. La quantité d'une arme est le nombre de balles chargées.
-
-Chris
-= Chris
 
 Steve
 = Steve
@@ -76847,3 +76847,60 @@ Game screen: the strength of every unit
 
 Game screen: the energy of the vial
 = Écran de jeu : l'énergie de la fiole
+
+Green loot
+= Butin vert
+
+Purple loot
+= Butin violet
+
+Mana upgrades
+= Améliorations de mana
+
+Drinks
+= Boissons
+
+Toilet paper
+= Papier toilette
+
+Premium coins
+= Pièces premium
+
+Game screen: coins, health and drinks
+= Écran de jeu : pièces, santé et boissons
+
+Game screen: renown and the admiral's level
+= Écran de jeu : renommée et niveau de l'amiral
+
+Game screen: money and upgrade points
+= Écran de jeu : argent et points d'amélioration
+
+Game screen: yarn
+= Écran de jeu : pelotes
+
+Game screen: how many of each item you carry
+= Écran de jeu : la quantité de chaque objet transporté
+
+Game screen: coins and keys
+= Écran de jeu : pièces et clés
+
+Game screen: health and loot
+= Écran de jeu : santé et butin
+
+Game screen: money, bait and items
+= Écran de jeu : argent, appâts et objets
+
+Game screen: money and favor
+= Écran de jeu : argent et faveur
+
+Game screen: resources and the crew's experience
+= Écran de jeu : ressources et expérience de l'équipage
+
+Game screen: money and staff stats
+= Écran de jeu : argent et statistiques des employés
+
+Game screen: money and items
+= Écran de jeu : argent et objets
+
+Game screen: toilet paper and premium coins
+= Écran de jeu : papier toilette et pièces premium

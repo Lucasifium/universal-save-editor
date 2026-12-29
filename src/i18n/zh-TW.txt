@@ -31976,9 +31976,6 @@ Salvage Corp.
 Salvatore
 = Salvatore
 
-Sam
-= Sam
-
 Sea Flower
 = Sea Flower
 
@@ -41535,9 +41532,6 @@ Lance
 
 Limit
 = 極限
-
-Matt
-= Matt
 
 Money before this stop
 = 本次停靠前的金錢
@@ -66042,9 +66036,6 @@ A PlayStation save (memory card, .mcs, .psx or .psv). Silver, the level, HP, MP,
 Game screen: silver, the level, HP, MP, stats, equipment and carried items of every character, and the shared bag
 = 遊戲畫面：銀幣，每名角色的等級、HP、MP、屬性、裝備和攜帶物品，以及公用背包
 
-Ashley
-= 阿什利
-
 DP
 = DP
 
@@ -73759,41 +73750,14 @@ Statements
 Potions and grenades
 = 藥水和手榴彈
 
-Honest
-= 誠實
-
-Charitable
-= 仁慈
-
-Funny
-= 幽默
-
-Curious
-= 好奇
-
 PlayerSaveSlot files from %LOCALAPPDATA%\CrashBandicoot4\Saved\SaveGames. Lives and Wumpa Fruit, the skins, and the gems and relics of every level played. Close the game first.
 = %LOCALAPPDATA%\CrashBandicoot4\Saved\SaveGames 中的 PlayerSaveSlot 檔案。生命和維姆巴果、造型，以及每個玩過的關卡的寶石和聖物。請先關閉遊戲。
-
-The .sav files in %LOCALAPPDATA%\O2\Saved\SaveGames. Zorkins and helidium, plants and finds, the level of weapon modules, and skills. Close the game first.
-= %LOCALAPPDATA%\O2\Saved\SaveGames 中的 .sav 檔案。佐金和氦礦、植物和收集品、武器模組等級以及技能。請先關閉遊戲。
 
 game.sav from steamapps\common\Troubleshooter\Release\bin\saves. The company's money, statements, crafting materials and combat supplies. Close the game first.
 = steamapps\common\Troubleshooter\Release\bin\saves 中的 game.sav。公司的資金、證詞、製作材料和戰鬥補給。請先關閉遊戲。
 
-SaveGame files from Documents\My Games\Bates\Saved\SaveGames. The traits of the eight friends and how they feel about each other. Close the game first.
-= Documents\My Games\Bates\Saved\SaveGames 中的 SaveGame 檔案。八位朋友的性格特徵和彼此的好感。請先關閉遊戲。
-
-Game screen: lives, Wumpa Fruit, the skins, and the gems, relics, tapes and deaths of every level
-= 遊戲畫面：生命、維姆巴果、造型，以及每個關卡的寶石、聖物、錄影帶和死亡次數
-
-Game screen: zorkins, helidium, plants and finds, weapon module upgrades, skills and health
-= 遊戲畫面：佐金、氦礦、植物和收集品、武器模組升級、技能和生命值
-
 Game screen: money, statements, crafting materials, potions and grenades
 = 遊戲畫面：資金、證詞、製作材料、藥水和手榴彈
-
-Game screen: the traits of the eight friends and how they feel about each other
-= 遊戲畫面：八位朋友的性格特徵和彼此的好感
 
 40% of the Wumpa Fruit
 = 40% 的維姆巴果
@@ -73804,17 +73768,56 @@ Game screen: the traits of the eight friends and how they feel about each other
 80% of the Wumpa Fruit
 = 80% 的維姆巴果
 
-Mike
-= Mike
+SaveGame files from Documents\My Games\Bates\Saved\SaveGames. The traits of each character, and their relationships to look at. The save numbers the characters and traits instead of naming them. Close the game first.
+= Documents\My Games\Bates\Saved\SaveGames 中的 SaveGame 檔案。每個角色的性格特徵，以及僅供查看的關係。存檔用編號而不是名字來記錄角色和特徵。請先關閉遊戲。
 
-Jessica
-= Jessica
+The .sav files in %LOCALAPPDATA%\O2\Saved\SaveGames. Green and red helidium, the level of weapon modules, skills and health. The other things you carry are shown. Close the game first.
+= %LOCALAPPDATA%\O2\Saved\SaveGames 中的 .sav 檔案。綠色和紅色氦礦、武器模組等級、技能和生命值。攜帶的其他物品僅供查看。請先關閉遊戲。
 
-Emily
-= Emily
+Game screen: lives, Wumpa Fruit, the skins, and the gems, relics and tapes of every level
+= 遊戲畫面：生命、維姆巴果、造型，以及每個關卡的寶石、聖物和錄影帶
 
-Josh
-= Josh
+Game screen: green and red helidium, weapon module upgrades, skills and health
+= 遊戲畫面：綠色和紅色氦礦、武器模組升級、技能和生命值
+
+Game screen: the traits of each character, and their relationships to look at
+= 遊戲畫面：每個角色的性格特徵，以及僅供查看的關係
+
+Character 7
+= 角色 7
+
+Character 8
+= 角色 8
+
+Character 9
+= 角色 9
+
+Character 10
+= 角色 10
+
+Trait 3
+= 特質 3
+
+Trait 4
+= 特質 4
+
+Trait 5
+= 特質 5
+
+Trait 6
+= 特質 6
+
+Ashley
+= 阿什利
+
+Chris
+= 克里斯
+
+Matt
+= Matt
+
+Sam
+= Sam
 
 Game screen: the gold on each tile of your dungeon
 = 遊戲畫面：地下城每個格子上的金幣
@@ -74594,9 +74597,6 @@ Omega Mods
 
 The PlayStation 2 save. A gun's amount is what it is loaded with.
 = PlayStation 2 存檔。槍械的數量是已裝填的彈藥數。
-
-Chris
-= 克里斯
 
 Steve
 = 史蒂夫
@@ -76847,3 +76847,60 @@ Game screen: the strength of every unit
 
 Game screen: the energy of the vial
 = 遊戲畫面：小瓶的能量
+
+Green loot
+= 綠色戰利品
+
+Purple loot
+= 紫色戰利品
+
+Mana upgrades
+= 法力升級
+
+Drinks
+= 飲品
+
+Toilet paper
+= 衛生紙
+
+Premium coins
+= 高級貨幣
+
+Game screen: coins, health and drinks
+= 遊戲畫面：硬幣、生命值和飲品
+
+Game screen: renown and the admiral's level
+= 遊戲畫面：聲望和艦隊司令等級
+
+Game screen: money and upgrade points
+= 遊戲畫面：金錢和升級點數
+
+Game screen: yarn
+= 遊戲畫面：毛線
+
+Game screen: how many of each item you carry
+= 遊戲畫面：攜帶的每種物品數量
+
+Game screen: coins and keys
+= 遊戲畫面：硬幣和鑰匙
+
+Game screen: health and loot
+= 遊戲畫面：生命值和戰利品
+
+Game screen: money, bait and items
+= 遊戲畫面：金錢、魚餌和物品
+
+Game screen: money and favor
+= 遊戲畫面：金錢和人情
+
+Game screen: resources and the crew's experience
+= 遊戲畫面：資源和船員經驗
+
+Game screen: money and staff stats
+= 遊戲畫面：金錢和員工屬性
+
+Game screen: money and items
+= 遊戲畫面：金錢和物品
+
+Game screen: toilet paper and premium coins
+= 遊戲畫面：衛生紙和高級貨幣

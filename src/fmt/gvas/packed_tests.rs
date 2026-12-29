@@ -74,6 +74,7 @@ fn crash_levels_lives_and_skins() {
     assert_eq!(t.view["Player"], json!({"Lives": "9", "Wumpa": 12}));
     assert_eq!(t.view["Skins"], json!({"Crash: Pirate": "Locked"}));
     assert_eq!(t.view["Levels"]["1-1"]["DeathCount"], 4);
+    assert!(!t.editable.contains_key("/Levels/1-1/DeathCount"));
     for (at, v) in [("/Player/Lives", json!("100")), ("/Player/Lives", json!("x")), ("/Player/Lives", json!("")), ("/Player/Wumpa", json!(100)), ("/Skins/Crash: Pirate", json!("yes")), ("/Levels/1-1/TimeTrialRelic", json!(4))] {
         assert!(t.set(at, v).is_err(), "{at}");
     }
@@ -106,11 +107,14 @@ fn until_dawn_traits_and_feelings() {
     let mut t = parse(&d).unwrap();
     assert_eq!(t.to_bytes().unwrap(), d);
     let at = "/GameSaveData/CharacterRelationshipData";
-    assert_eq!(t.view.pointer(&format!("{at}/Traits/Ashley/Curious")), Some(&json!(55.0)));
-    assert_eq!(t.view.pointer(&format!("{at}/Relationships/Mike/Jessica")), Some(&json!(34.0)));
-    assert!(t.view.pointer(&format!("{at}/Relationships/Mike/Mike")).is_none());
-    assert!(t.set(&format!("{at}/Traits/Sam/Brave"), json!(101.0)).is_err());
-    t.set(&format!("{at}/Traits/Sam/Brave"), json!(100.0)).unwrap();
+    assert_eq!(t.view.pointer(&format!("{at}/Traits/Character 9/Trait 6")), Some(&json!(55.0)));
+    assert_eq!(t.view.pointer(&format!("{at}/Relationships/Character 4/Character 5")), Some(&json!(34.0)));
+    assert!(t.view.pointer(&format!("{at}/Relationships/Character 4/Character 4")).is_none());
+    assert!(!t.editable.contains_key(&format!("{at}/Relationships/Character 4/Character 5")));
+    for v in [9.0, 101.0] {
+        assert!(t.set(&format!("{at}/Traits/Character 3/Trait 4"), json!(v)).is_err());
+    }
+    t.set(&format!("{at}/Traits/Character 3/Trait 4"), json!(100.0)).unwrap();
     assert_eq!(parse(&t.to_bytes().unwrap()).unwrap().view, t.view);
 }
 
@@ -131,7 +135,8 @@ fn outcast() -> Vec<u8> {
     let bag = [
         map_of("CustomLimitsLevels", "IntProperty", &limits, 1),
         end.clone(),
-        3i32.to_le_bytes().to_vec(),
+        4i32.to_le_bytes().to_vec(),
+        item("/Game/A/Fillable_Zorkin.Fillable_Zorkin_C", 700, &[]),
         item("/Game/A/Helidium_Green.Helidium_Green_C", 150, &[]),
         item("/Game/A/Quest_Thing.Quest_Thing_C", 1, &[]),
         item("/Game/A/Module_ConcusiveShotBis_S.Module_ConcusiveShotBis_S_C", 1, &[("level", 1.0), ("Hovered", 1.0)]),
@@ -150,9 +155,10 @@ fn outcast_bag_modules_and_skills() {
     let d = outcast();
     let mut t = parse(&d).unwrap();
     assert_eq!(t.to_bytes().unwrap(), d);
-    assert_eq!(t.view["Supplies"], json!({"Green helidium": 150}));
+    assert_eq!(t.view["Supplies"], json!({"Zorkins": 700, "Green helidium": 150}));
     assert_eq!(t.view["Modules"], json!({"Concussive shot 2": {"Level": 1.0}}));
     assert_eq!(t.view["Skills"], json!({"Parry": false}));
+    assert!(!t.editable.contains_key("/Supplies/Zorkins"));
     for (at, v) in [("/Supplies/Green helidium", json!(401)), ("/Modules/Concussive shot 2/Level", json!(3.0)), ("/Modules/Concussive shot 2/Level", json!(1.5)), ("/Health/LastLifeAmount", json!(131.0))] {
         assert!(t.set(at, v).is_err(), "{at}");
     }

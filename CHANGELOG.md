@@ -69,7 +69,7 @@
 - Super Mario Bros. Remastered: new game screen for the world and level you continue from, lives, coins and score.
 - Tomb Raider: The Dagger of Xian: new game screen for health, medipacks, flares and shotgun shells.
 - Bloodstained: Ritual of the Night: a new screen for coins, health and magic, the rank and grade of every shard, and the bag, with weapons, armor, food and materials to add.
-- New games: Crash Bandicoot 4: It's About Time (lives, skins, and the gems and relics of every level), Until Dawn (2024) (traits and relationships), Outcast: A New Beginning (zorkins, helidium, finds, weapon modules and skills) and Troubleshooter: Abandoned Children (money, statements, materials, potions and grenades).
+- New games: Crash Bandicoot 4: It's About Time (lives, skins, and the gems and relics of every level), Until Dawn (2024) (character traits), Outcast: A New Beginning (helidium, weapon modules, skills and health) and Troubleshooter: Abandoned Children (money, statements, materials, potions and grenades).
 - New game: Over the Hill (the distance of each vehicle, and the areas).
 - New game: SIGNALIS (health, healing items, ammunition and the rounds in each weapon, read from the picture the save is kept in).
 - New game: Stray (badges and memories to tick).
@@ -425,6 +425,23 @@
 - New game: Demon's Tier+ (Switch) (dragon coins, keys, ropes and potions).
 - New game: ITTA (Switch) (health and spirit).
 - New game: Iron Snout (Switch) (lifetime totals).
+- Xin Jianxia Chuanqi: money and the items you carry.
+- Mages of Mystralia: health, green and purple loot and the health and mana upgrades.
+- Weapon Shop Fantasy: money, storage and the stats of your staff.
+- Battlefleet Gothic: Armada: renown and the admiral's level and experience.
+- Alien Hallway: the money of each profile.
+- Anomalous Coffee Machine 2: coins, health and drinks.
+- Clive Barker's Hellraiser: Revival: health and max health.
+- Dog Man: Bark in Action: yarn.
+- CelSector: ammo reserves.
+- Starcom: Unknown Space: resources, skill points and crew experience.
+- All Hands on Deck: coins.
+- Island Notes: the count of the items you carry.
+- Orion Blue: money, bait and the inventory.
+- Probably Stolen: Cyberpunk Pawnshop Simulator: money and favor.
+- Lost Bitcoin: coins and keys.
+- Can 'Em All: money, upgrade points and the day.
+- Prison Escape Simulator: Dig Out: toilet paper and premium coins.
 
 ## 1.1.1
 

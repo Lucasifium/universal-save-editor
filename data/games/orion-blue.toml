@@ -1,0 +1,25 @@
+name = "Orion Blue"
+tab = "Player"
+accent = [50, 120, 200]
+markers = ["/money", "/equipmentRodID", "/equipmentBaitID", "/fishTankCount"]
+subtitle = "Close the game first."
+tiles = [
+    ["Money", "/money"],
+    ["Bait", "/equipmentBaitCount"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Money", "/money"],
+    ["Bait", "/equipmentBaitCount"],
+]
+
+[[lists]]
+title = "Inventory"
+path = "/inventoryItemList"
+shape = "array"
+id_key = "itemID"
+qty_keys = ["itemCount"]
+names = [
+]
