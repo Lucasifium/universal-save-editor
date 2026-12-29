@@ -169,7 +169,7 @@ impl Spec {
     pub(crate) fn matches(&self, kind: &str, root: &Value) -> bool {
         let kind_ok = match self.kind {
             Some(k) => kind == k,
-            None => kind == "JSON" || (kind == crate::fmt::cotl::KIND && self.name == COTL) || (kind == ".NET BinaryFormatter (GameSave)" && self.name == OUTER_WILDS),
+            None => kind == "JSON" || (kind == crate::fmt::cotl::KIND && self.name == COTL) || (kind == ".NET BinaryFormatter (GameSave)" && self.name == OUTER_WILDS) || (kind == "JSON (relaxed)" && self.name == "MiChangSheng"),
         };
         kind_ok
             && self.markers.iter().all(|m| root.pointer(&resolve(root, m)).is_some())
@@ -241,8 +241,10 @@ static HASH_KEYS: [&str; 2] = ["_Hash", "Hash"];
 ///   next to a `_RankPoint`. RE Engine saves keep their managers in lists whose order and
 ///   nesting differ between games, versions and saves; a field with a distinctive name is
 ///   found wherever it is.
+/// - `*.name`: on an object, the first key that ends in `.name`, for games that put the save
+///   slot's number in front of every key.
 pub fn resolve(root: &Value, p: &str) -> String {
-    if !p.contains("/@") && !p.contains("/=") && !p.contains("/**/") && !p.contains("/^") && !p.contains("/$/") && !p.contains("/$?") && !p.ends_with("/$") {
+    if !p.contains("/@") && !p.contains("/=") && !p.contains("/**/") && !p.contains("/^") && !p.contains("/$/") && !p.contains("/$?") && !p.ends_with("/$") && !p.contains("/*.") {
         return p.to_string();
     }
     if p.contains("/**/") {
@@ -294,6 +296,15 @@ fn resolve_steps(root: &Value, p: &str) -> String {
             if !holds(v, k, want) {
                 return "/\u{0}no such entry".to_string();
             }
+            i += 1;
+            continue;
+        }
+        if let Some(suffix) = seg.strip_prefix('*').filter(|s| s.starts_with('.')) {
+            let found = cur.and_then(Value::as_object).and_then(|o| o.iter().find(|(k, _)| k.ends_with(suffix)));
+            let Some((key, value)) = found else { return "/\u{0}no such entry".to_string() };
+            out.push('/');
+            out.push_str(&key.replace('~', "~0").replace('/', "~1"));
+            cur = Some(value);
             i += 1;
             continue;
         }
@@ -2465,6 +2476,10 @@ pub(crate) mod tests {
 
     #[test]
     fn last_and_guard_steps() {
+        let slot = json!({"Avatar2_0.money": 5});
+        assert_eq!(resolve(&slot, "/*.money"), "/Avatar2_0.money");
+        assert!(slot.pointer(&resolve(&slot, "/*.exp")).is_none());
+
         let root = json!({"game": "two", "history": [{"gold": 1}, {"gold": 7}], "empty": []});
         assert_eq!(resolve(&root, "/history/$/gold"), "/history/1/gold");
         assert!(root.pointer(&resolve(&root, "/empty/$/gold")).is_none());

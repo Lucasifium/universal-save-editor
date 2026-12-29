@@ -1,0 +1,15 @@
+name = "Five Nights at Freddy's: Help Wanted 2"
+tab = "Player"
+accent = [120, 60, 160]
+kind = "Unreal Engine save (ThumperSaveGame)"
+markers = ["/TaggedCounters", "/LevelSaveDataList", "/SavedTags"]
+subtitle = '''Slot0.sav from the game's SaveGames folder. Close the game first.'''
+tiles = [
+    ["Coins", "/TaggedCounters/CoinCounter"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Coins", "/TaggedCounters/CoinCounter"],
+]
