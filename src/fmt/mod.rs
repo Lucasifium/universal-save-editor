@@ -1000,6 +1000,7 @@ pub mod phoenix_point;
 pub mod pyre;
 pub mod state_of_decay2;
 pub mod darksiders2;
+pub mod darkness2;
 pub mod darksiders;
 pub mod bastion;
 pub mod simpsons;
@@ -2435,6 +2436,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if twp::looks(d) {
         if let Ok(t) = twp::parse(d) {
+            return Some(t);
+        }
+    }
+    if twp::looks_monkey(d) {
+        if let Ok(t) = twp::parse_monkey(d) {
             return Some(t);
         }
     }

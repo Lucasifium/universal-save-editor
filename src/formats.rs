@@ -355,6 +355,8 @@ pub enum Layer {
     TaleOfImmortal,
     /// Army of Ruin `campaign.mlk`: gzip with every byte taken from 0x1E.
     ArmyOfRuin,
+    /// The Darkness II: LZF with a CRC-32, XORed with a key made of a number, the account and the file's name.
+    Darkness2(Vec<u8>),
     /// Mega Man X DiVE Offline: named texts, most of them JSON, in base64.
     MmxDive(Arc<fmt::mmx_dive::Texts>),
     /// Mouse: P.I. For Hire `.rsf`: two states of the game in deflate streams.
@@ -709,6 +711,7 @@ impl Layer {
             Layer::Wreckfest => "Wreckfest block compression".into(),
             Layer::TaleOfImmortal => "Tale of Immortal key".into(),
             Layer::ArmyOfRuin => "Army of Ruin save (gzip)".into(),
+            Layer::Darkness2(_) => "The Darkness II save (LZF, CRC-32 written again)".into(),
             Layer::MmxDive(_) => "Mega Man X DiVE Offline save (base64)".into(),
             Layer::MousePi(_) => "Mouse: P.I. For Hire save (deflate)".into(),
             Layer::Clutch(_) => "Clutch profile (zlib)".into(),
@@ -1874,6 +1877,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::Wreckfest => fmt::wreckfest::pack(&data)?,
         Layer::TaleOfImmortal => fmt::tale_of_immortal::pack(&data),
         Layer::ArmyOfRuin => fmt::army_of_ruin::pack(&data),
+        Layer::Darkness2(key) => fmt::darkness2::pack(key, &data),
         Layer::MmxDive(texts) => fmt::mmx_dive::pack(texts, &data)?,
         Layer::MousePi(p) => fmt::mouse_pi::close(p, &data),
         Layer::Clutch(p) => fmt::clutch::close(p, &data),
@@ -3232,6 +3236,9 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     }
     if let Some(gzip) = fmt::army_of_ruin::open(data) {
         return Some((Layer::ArmyOfRuin, gzip));
+    }
+    if let Some((key, plain)) = fmt::darkness2::open(data) {
+        return Some((Layer::Darkness2(key), plain));
     }
     if let Some((texts, json)) = fmt::mmx_dive::open(data) {
         return Some((Layer::MmxDive(Arc::new(texts)), json));

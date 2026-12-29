@@ -1,0 +1,31 @@
+name = "The Darkness II"
+tab = "Jackie"
+accent = [140, 30, 60]
+kind = "The Darkness II save"
+markers = ["/Player/Dark Essence"]
+subtitle = '''CONTINUE.SAV in the folder named after your Steam account. Dark Essence, talent points, health, ammo and relics. Restarting a level goes back to what you had when it began. Close the game first.'''
+tiles = [
+    ["Level", "/Save/Level"],
+    ["Dark Essence", "/Player/Dark Essence"],
+    ["Talent points", "/Player/Talent points"],
+]
+
+[[lists]]
+title = "Player"
+path = "/Player"
+shape = "map"
+
+[[lists]]
+title = "Ammo"
+path = "/Ammo"
+shape = "map"
+
+[[lists]]
+title = "Relics"
+path = "/Relics"
+shape = "map"
+
+[[tables]]
+title = "Talents"
+path = "/Talents"
+cols = [["Level", "/Level"]]

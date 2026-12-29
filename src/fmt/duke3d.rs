@@ -529,7 +529,7 @@ mod tests {
             let value = if code == 256 { 7 } else { code - 1 };
             bits.extend((0..width).map(|i| value >> i & 1 == 1));
         }
-        let size = 258 * 259 / 2u16;
+        let size = 33_411u16; // 1 + 2 + ... + 258
         let mut b = [size.to_le_bytes(), 514u16.to_le_bytes()].concat();
         b.extend(bits.chunks(8).map(|c| c.iter().rev().fold(0u8, |n, bit| n << 1 | u8::from(*bit))));
         assert_eq!(unpack_codes(&b, true).unwrap(), vec![7; size.into()]);

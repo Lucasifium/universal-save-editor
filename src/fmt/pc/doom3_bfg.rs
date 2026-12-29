@@ -11,6 +11,7 @@ use super::super::fields::{Builder, Checksum, Kind};
 use super::super::idtech4::DOOM3_AMMO;
 use super::super::zlib::{deflate, inflate_up_to};
 use super::ODD;
+use crate::i18n::tx;
 use crate::tree::TreeDoc;
 use md5::{Digest, Md5};
 
@@ -26,15 +27,15 @@ const LOADED: usize = AMMO + 64;
 const INVENTORY: usize = LOADED + 128;
 
 const WEAPONS: [(u32, &str); 9] = [
-    (2, "Pistol"),
-    (3, "Shotgun"),
-    (4, "Double-barrelled shotgun"),
-    (5, "Machine gun"),
-    (6, "Chaingun"),
-    (7, "Grenades"),
-    (8, "Plasma gun"),
-    (9, "Rocket launcher"),
-    (10, "BFG 9000"),
+    (2, tx("Pistol")),
+    (3, tx("Shotgun")),
+    (4, tx("Double-barreled shotgun")),
+    (5, tx("Machine gun")),
+    (6, tx("Chaingun")),
+    (7, tx("Grenades")),
+    (8, tx("Plasma gun")),
+    (9, tx("Rocket launcher")),
+    (10, tx("BFG 9000")),
 ];
 
 /// The four words of the MD5, folded into one.

@@ -58391,8 +58391,8 @@ A saveg file from the savegame folder. Shields, energy, weapons and ammo. Close 
 
 # Duke Nukem 3D
 
-A GAME file of the Atomic Edition. Health, armor, ammo, weapons and items. Close the game first.
-= Un fichier GAME de l'Atomic Edition. Santé, armure, munitions, armes et objets. Fermez d'abord le jeu.
+A GAME file from the game folder. Health, armor, ammo, weapons and items. Close the game first.
+= Un fichier GAME du dossier du jeu. Santé, armure, munitions, armes et objets. Fermez d'abord le jeu.
 
 # Redneck Rampage
 
@@ -80341,3 +80341,126 @@ systemData (title id 01007AD00013E000)
 
 wiiking2.sav (title id 01002DA013484000)
 = wiiking2.sav (title id 01002DA013484000)
+
+campaign.mlk. The money of every save slot. Close the game first.
+= campaign.mlk. L'argent de chaque emplacement de sauvegarde. Fermez d'abord le jeu.
+
+The files named with 32 letters and digits. Experience and the count of every item, listed by the game's own item numbers. Close the game first.
+= Les fichiers dont le nom compte 32 lettres et chiffres. L'expérience et la quantité de chaque objet, classés par les numéros du jeu. Fermez d'abord le jeu.
+
+save0.rsf to save9.rsf and the checkpoint files. Health, armor, cash, weapon upgrades and ammo. Weapons are listed by the game's own numbers. Restarting a level goes back to what you had when it began. Close the game first.
+= De save0.rsf à save9.rsf et les fichiers de point de contrôle. Santé, armure, argent, améliorations d'armes et munitions. Les armes portent les numéros du jeu. Recommencer un niveau rend ce que vous aviez à son début. Fermez d'abord le jeu.
+
+FMF2_Save.sav in the folder of a save slot. Ammo, the flashlight, and the abilities and perks of the Dark Tome that are unlocked. Close the game first.
+= FMF2_Save.sav dans le dossier d'un emplacement de sauvegarde. Munitions, lampe torche, et capacités et avantages du Dark Tome débloqués. Fermez d'abord le jeu.
+
+gamedata.save in the folder of a saved game (Doom 3, Resurrection of Evil or The Lost Mission). Armor, ammo and weapons. Close the game first.
+= gamedata.save dans le dossier d'une partie sauvegardée (Doom 3, Resurrection of Evil ou The Lost Mission). Armure, munitions et armes. Fermez d'abord le jeu.
+
+A .sav file of the 1999 game, its Gold Edition or Classic 2000. Health, armor, weapons with their ammo, and the saves you have left in the level. Close the game first.
+= Un fichier .sav du jeu de 1999, de sa Gold Edition ou de Classic 2000. Santé, armure, armes avec leurs munitions, et les sauvegardes qu'il vous reste dans le niveau. Fermez d'abord le jeu.
+
+Prize tokens
+= Jetons de prix
+
+Upgrade schematics
+= Schémas d'amélioration
+
+In reserve
+= En réserve
+
+Dark Tome tokens
+= Jetons du Dark Tome
+
+Weapon tokens
+= Jetons d'armes
+
+Dark Tome abilities
+= Capacités du Dark Tome
+
+Dark Tome perks
+= Avantages du Dark Tome
+
+Field charge
+= Charge de champ
+
+Predator
+= Predator
+
+Alien
+= Alien
+
+Smartgun
+= Smartgun
+
+Energy pistol
+= Pistolet à énergie
+
+Speargun
+= Fusil à lances
+
+Shoulder cannon
+= Canon d'épaule
+
+Disc
+= Disque
+
+Medicomp
+= Medicomp
+
+Double-barreled shotgun
+= Fusil à double canon
+
+Chaingun
+= Mitrailleuse
+
+Exotic ammo
+= Munitions exotiques
+
+Game screen: health, armor, weapons with their ammo, and the saves left in the level
+= Écran de jeu : santé, armure, armes avec leurs munitions, et sauvegardes restantes dans le niveau
+
+Game screen: the money of every save slot
+= Écran de jeu : l'argent de chaque emplacement de sauvegarde
+
+Game screen: ammo, the flashlight, and the abilities and perks of the Dark Tome
+= Écran de jeu : munitions, lampe torche, et capacités et avantages du Dark Tome
+
+Game screen: experience and the count of every item
+= Écran de jeu : expérience et quantité de chaque objet
+
+Game screen: health, armor, cash, weapon upgrades and ammo
+= Écran de jeu : santé, armure, argent, améliorations d'armes et munitions
+
+the game's own save folder
+= le dossier de sauvegarde du jeu
+
+files named with 32 letters and digits
+= fichiers aux noms de 32 lettres et chiffres
+
+BFG 9000
+= BFG 9000
+
+Savegame1.save to Savegame9.save. The difficulty. Story flags, characters, rooms and objects are in the Tree under the game's own names. Close the game first.
+= De Savegame1.save à Savegame9.save. La difficulté. Les marqueurs de l'histoire, personnages, lieux et objets sont dans l'Arbre sous les noms du jeu. Fermez d'abord le jeu.
+
+Difficulty (0 Hard, 1 Casual)
+= Difficulté (0 difficile, 1 facile)
+
+Game screen: the difficulty. Every story flag, character, room and object opens by name in the Tree
+= Écran de jeu : la difficulté. Chaque marqueur de l'histoire, personnage, lieu et objet s'ouvre par son nom dans l'Arbre
+
+CONTINUE.SAV in the folder named after your Steam account. Dark Essence, talent points, health, ammo and relics. Restarting a level goes back to what you had when it began. Close the game first.
+= CONTINUE.SAV dans le dossier au numéro de votre compte Steam. Essence sombre, points de talent, santé, munitions et reliques. Recommencer un niveau rend ce que vous aviez à son début. Fermez d'abord le jeu.
+
+Dark Essence
+= Essence sombre
+
+Gas cans
+= Bidons d'essence
+
+Darkness gun ammo
+= Munitions des armes des Ténèbres
+
+Game screen: Dark Essence, talent points, health, ammo and relics
+= Écran de jeu : essence sombre, points de talent, santé, munitions et reliques

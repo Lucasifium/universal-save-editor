@@ -2,6 +2,16 @@
 
 ## Unreleased
 
+- New game: The Darkness II (Dark Essence, talent points, health, ammo and relics).
+- New game: Return to Monkey Island (the difficulty, and every story flag by name).
+- New game: Aliens versus Predator (health, armor, weapons with their ammo, and the saves left in the level).
+- New game: Army of Ruin (the money of every save slot).
+- New game: Doom 3: BFG Edition (armor, ammo and weapons).
+- New game: Forgive Me Father 2 (ammo, the flashlight, and the abilities and perks of the Dark Tome).
+- New game: Mega Man X DiVE Offline (experience and the count of every item).
+- New game: Mouse: P.I. For Hire (health, armor, cash, weapon upgrades and ammo).
+- Duke Nukem 3D: saves of version 1.3 open, those of Life's a Beach and Duke It Out in D.C. included.
+- Redneck Rampage: Rides Again saves open.
 - New screen: Super Paper Mario for the Wii (level, coins, items, Catch Cards, recipes and treasure maps).
 - New screen: Guitar Hero III: Legends of Rock for the PlayStation 2 (bonus songs).
 - New screen: Metal Gear Solid 2 and Metal Gear Solid 3 for the PlayStation 2 (ammunition, items and statistics).

@@ -58349,8 +58349,8 @@ A saveg file from the savegame folder. Shields, energy, weapons and ammo. Close 
 
 # Duke Nukem 3D
 
-A GAME file of the Atomic Edition. Health, armor, ammo, weapons and items. Close the game first.
-= Atomic Edition 的 GAME 文件。生命值、护甲、弹药、武器和物品。请先关闭游戏。
+A GAME file from the game folder. Health, armor, ammo, weapons and items. Close the game first.
+= 游戏文件夹中的 GAME 文件。生命值、护甲、弹药、武器和物品。请先关闭游戏。
 
 # Redneck Rampage
 
@@ -80340,3 +80340,126 @@ systemData (title id 01007AD00013E000)
 
 wiiking2.sav (title id 01002DA013484000)
 = wiiking2.sav（title id 01002DA013484000）
+
+campaign.mlk. The money of every save slot. Close the game first.
+= campaign.mlk。每个存档位的金钱。请先关闭游戏。
+
+The files named with 32 letters and digits. Experience and the count of every item, listed by the game's own item numbers. Close the game first.
+= 文件名由 32 个字母和数字组成的文件。经验值，以及按游戏自身编号列出的每种物品的数量。请先关闭游戏。
+
+save0.rsf to save9.rsf and the checkpoint files. Health, armor, cash, weapon upgrades and ammo. Weapons are listed by the game's own numbers. Restarting a level goes back to what you had when it began. Close the game first.
+= save0.rsf 至 save9.rsf 以及检查点文件。生命值、护甲、现金、武器升级和弹药。武器按游戏自身的编号列出。重新开始关卡会恢复到关卡开始时的状态。请先关闭游戏。
+
+FMF2_Save.sav in the folder of a save slot. Ammo, the flashlight, and the abilities and perks of the Dark Tome that are unlocked. Close the game first.
+= 存档位文件夹中的 FMF2_Save.sav。弹药、手电筒，以及 Dark Tome 中已解锁的能力和特长。请先关闭游戏。
+
+gamedata.save in the folder of a saved game (Doom 3, Resurrection of Evil or The Lost Mission). Armor, ammo and weapons. Close the game first.
+= 存档文件夹中的 gamedata.save（Doom 3、Resurrection of Evil 或 The Lost Mission）。护甲、弹药和武器。请先关闭游戏。
+
+A .sav file of the 1999 game, its Gold Edition or Classic 2000. Health, armor, weapons with their ammo, and the saves you have left in the level. Close the game first.
+= 1999 年原版、Gold Edition 或 Classic 2000 的 .sav 文件。生命值、护甲、武器及其弹药，以及本关剩余的存档次数。请先关闭游戏。
+
+Prize tokens
+= 奖品代币
+
+Upgrade schematics
+= 升级图纸
+
+In reserve
+= 备用
+
+Dark Tome tokens
+= Dark Tome 代币
+
+Weapon tokens
+= 武器代币
+
+Dark Tome abilities
+= Dark Tome 能力
+
+Dark Tome perks
+= Dark Tome 特长
+
+Field charge
+= 力场电量
+
+Predator
+= 铁血战士
+
+Alien
+= 异形
+
+Smartgun
+= 智能机枪
+
+Energy pistol
+= 能量手枪
+
+Speargun
+= 鱼叉枪
+
+Shoulder cannon
+= 肩炮
+
+Disc
+= 飞盘
+
+Medicomp
+= 医疗包 Medicomp
+
+Double-barreled shotgun
+= 双管霰弹枪
+
+Chaingun
+= 链式机枪
+
+Exotic ammo
+= 异种弹药
+
+Game screen: health, armor, weapons with their ammo, and the saves left in the level
+= 游戏界面：生命值、护甲、武器及其弹药，以及本关剩余的存档次数
+
+Game screen: the money of every save slot
+= 游戏界面：每个存档位的金钱
+
+Game screen: ammo, the flashlight, and the abilities and perks of the Dark Tome
+= 游戏界面：弹药、手电筒，以及 Dark Tome 的能力和特长
+
+Game screen: experience and the count of every item
+= 游戏界面：经验值和每种物品的数量
+
+Game screen: health, armor, cash, weapon upgrades and ammo
+= 游戏界面：生命值、护甲、现金、武器升级和弹药
+
+the game's own save folder
+= 游戏自身的存档文件夹
+
+files named with 32 letters and digits
+= 文件名由 32 个字母和数字组成的文件
+
+BFG 9000
+= BFG 9000
+
+Savegame1.save to Savegame9.save. The difficulty. Story flags, characters, rooms and objects are in the Tree under the game's own names. Close the game first.
+= Savegame1.save 至 Savegame9.save。难度。剧情标记、角色、房间和物体以游戏自身的名称列在树中。请先关闭游戏。
+
+Difficulty (0 Hard, 1 Casual)
+= 难度（0 困难，1 休闲）
+
+Game screen: the difficulty. Every story flag, character, room and object opens by name in the Tree
+= 游戏界面：难度。所有剧情标记、角色、房间和物体都按名称显示在树中
+
+CONTINUE.SAV in the folder named after your Steam account. Dark Essence, talent points, health, ammo and relics. Restarting a level goes back to what you had when it began. Close the game first.
+= 以 Steam 账号编号命名的文件夹中的 CONTINUE.SAV。黑暗精华、天赋点、生命值、弹药和圣物。重新开始关卡会恢复到关卡开始时的状态。请先关闭游戏。
+
+Dark Essence
+= 黑暗精华
+
+Gas cans
+= 汽油罐
+
+Darkness gun ammo
+= 黑暗枪械弹药
+
+Game screen: Dark Essence, talent points, health, ammo and relics
+= 游戏界面：黑暗精华、天赋点、生命值、弹药和圣物
