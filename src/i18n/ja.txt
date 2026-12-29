@@ -72822,6 +72822,111 @@ Mark all levels as solved
 Game screen: health, cigarettes, scrap, ink, medical supplies and how many of each thing is in the bag
 = ゲーム画面：体力、タバコ、スクラップ、インク、医療品と、バッグの中の各アイテムの数
 
+Operation points
+= 作戦ポイント
+
+Bandolier
+= バンダリア
+
+Evilness
+= 邪悪さ
+
+Hunger of the cubs
+= 子ギツネの空腹度
+
+Scents followed
+= 追ったにおい
+
+Skills learned by the cubs
+= 子ギツネが覚えたスキル
+
+Shelters reached
+= たどり着いた巣穴
+
+Fights
+= 戦い
+
+Traps set off
+= 作動させた罠
+
+A user_*.json file from Documents\My Games\Xenonauts 2\Saves. The funds, the operation points, what each region thinks of you and the six stats of every soldier. Close the game first.
+= Documents\My Games\Xenonauts 2\Saves の user_*.json ファイル。資金、作戦ポイント、各地域からの評価、兵士全員の6つの能力値。先にゲームを終了してください。
+
+A .blood_west_save file from %USERPROFILE%\AppData\LocalLow\Hyperstrange\Blood West. Health, stamina, and how many rounds, potions and bandages are in each stack of the bag, up to a full one. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Hyperstrange\Blood West の .blood_west_save ファイル。体力、スタミナ、バッグの各スタックにある弾薬・薬・包帯の数（上限は満タンのスタック）。先にゲームを終了してください。
+
+SaveGame_<n>.save from %USERPROFILE%\AppData\LocalLow\BoundingBoxSoftware\Prodeus\SaveGames. Health, armor, the ore to spend in the shop, and the moves it sells. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\BoundingBoxSoftware\Prodeus\SaveGames の SaveGame_<n>.save。体力、アーマー、ショップで使う鉱石、ショップで買えるアクション。先にゲームを終了してください。
+
+A .d4 file. The gold, evilness and mana in store, up to what there is room for. Close the game first.
+= .d4 ファイル。蓄えているゴールド、邪悪さ、マナ（保管できる量まで）。先にゲームを終了してください。
+
+ProgressionData.sav from %LOCALAPPDATA%\Endling\Saved\SaveGames. How hungry the cubs are, and the results shown at the end. Close the game first.
+= %LOCALAPPDATA%\Endling\Saved\SaveGames の ProgressionData.sav。子ギツネの空腹度と、最後に表示される結果。先にゲームを終了してください。
+
+Game screen: the funds, operation points, regions and each soldier's six stats
+= ゲーム画面：資金、作戦ポイント、地域、兵士の6つの能力値
+
+Game screen: health, stamina and the stacks in the bag
+= ゲーム画面：体力、スタミナ、バッグのスタック
+
+Game screen: health, armor, ore and the moves from the shop
+= ゲーム画面：体力、アーマー、鉱石、ショップのアクション
+
+Game screen: the gold, evilness and mana in store
+= ゲーム画面：蓄えているゴールド、邪悪さ、マナ
+
+Game screen: how hungry the cubs are, and the results shown at the end
+= ゲーム画面：子ギツネの空腹度と最後の結果
+
+Chapters started
+= 始めたチャプター
+
+Chapters finished
+= 終えたチャプター
+
+Teleporters
+= テレポーター
+
+Assignments
+= 課題
+
+Cycles
+= サイクル
+
+Symbols
+= シンボル
+
+Reactors
+= リアクター
+
+Best cycles
+= 最少サイクル
+
+Best symbols
+= 最少シンボル
+
+Best reactors
+= 最少リアクター
+
+SG_GameState_<n>.sav from HellPie\Saved\SaveGames in the game's folder. The horns, levels, challenges and teleporters you have. You can add missing ones, not take any away. Close the game first.
+= ゲームのフォルダーの HellPie\Saved\SaveGames にある SG_GameState_<n>.sav。持っている角、レベル、チャレンジ、テレポーター。足りないものは追加できますが、取り除くことはできません。先にゲームを終了してください。
+
+SaveGame.sav. The chapters you have started and finished, and the baby's skins. You can add missing ones, not take any away. Close the game first.
+= SaveGame.sav。始めたチャプターと終えたチャプター、赤ちゃんのスキン。足りないものは追加できますが、取り除くことはできません。先にゲームを終了してください。
+
+000.user from %LOCALAPPDATA%\Zachtronics Industries\SpaceChem\save. Whether each assignment is passed, and its cycles, symbols and reactors. Close the game first.
+= %LOCALAPPDATA%\Zachtronics Industries\SpaceChem\save の 000.user。各課題の合否と、サイクル、シンボル、リアクターの数。先にゲームを終了してください。
+
+Game screen: horns, levels, challenges and teleporters to unlock
+= ゲーム画面：解除できる角、レベル、チャレンジ、テレポーター
+
+Game screen: chapters started and finished, and skins to unlock
+= ゲーム画面：始めたチャプターと終えたチャプター、解除できるスキン
+
+Game screen: every assignment, with its cycles, symbols and reactors
+= ゲーム画面：すべての課題とそのサイクル、シンボル、リアクター
+
 Game screen: the gold on each tile of your dungeon
 = ゲーム画面：ダンジョンの各マスにあるゴールド
 

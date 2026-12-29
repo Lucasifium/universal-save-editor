@@ -72826,6 +72826,111 @@ Mark all levels as solved
 Game screen: health, cigarettes, scrap, ink, medical supplies and how many of each thing is in the bag
 = Schermata di gioco: salute, sigarette, rottami, inchiostro, scorte mediche e la quantità di ogni oggetto nella borsa
 
+Operation points
+= Punti operazione
+
+Bandolier
+= Bandoliera
+
+Evilness
+= Malvagità
+
+Hunger of the cubs
+= Fame dei cuccioli
+
+Scents followed
+= Tracce seguite
+
+Skills learned by the cubs
+= Abilità imparate dai cuccioli
+
+Shelters reached
+= Rifugi raggiunti
+
+Fights
+= Scontri
+
+Traps set off
+= Trappole fatte scattare
+
+A user_*.json file from Documents\My Games\Xenonauts 2\Saves. The funds, the operation points, what each region thinks of you and the six stats of every soldier. Close the game first.
+= Un file user_*.json da Documents\My Games\Xenonauts 2\Saves. I fondi, i punti operazione, cosa pensa di te ogni regione e le sei caratteristiche di ogni soldato. Chiudi prima il gioco.
+
+A .blood_west_save file from %USERPROFILE%\AppData\LocalLow\Hyperstrange\Blood West. Health, stamina, and how many rounds, potions and bandages are in each stack of the bag, up to a full one. Close the game first.
+= Un file .blood_west_save da %USERPROFILE%\AppData\LocalLow\Hyperstrange\Blood West. Salute, resistenza e quanti colpi, pozioni e bende ci sono in ogni pila della borsa, fino a riempirla. Chiudi prima il gioco.
+
+SaveGame_<n>.save from %USERPROFILE%\AppData\LocalLow\BoundingBoxSoftware\Prodeus\SaveGames. Health, armor, the ore to spend in the shop, and the moves it sells. Close the game first.
+= SaveGame_<n>.save da %USERPROFILE%\AppData\LocalLow\BoundingBoxSoftware\Prodeus\SaveGames. Salute, armatura, il minerale da spendere nel negozio e le mosse che vende. Chiudi prima il gioco.
+
+A .d4 file. The gold, evilness and mana in store, up to what there is room for. Close the game first.
+= Un file .d4. L'oro, la malvagità e il mana in deposito, fino allo spazio disponibile. Chiudi prima il gioco.
+
+ProgressionData.sav from %LOCALAPPDATA%\Endling\Saved\SaveGames. How hungry the cubs are, and the results shown at the end. Close the game first.
+= ProgressionData.sav da %LOCALAPPDATA%\Endling\Saved\SaveGames. Quanta fame hanno i cuccioli e i risultati mostrati alla fine. Chiudi prima il gioco.
+
+Game screen: the funds, operation points, regions and each soldier's six stats
+= Schermata di gioco: i fondi, i punti operazione, le regioni e le sei caratteristiche di ogni soldato
+
+Game screen: health, stamina and the stacks in the bag
+= Schermata di gioco: salute, resistenza e le pile nella borsa
+
+Game screen: health, armor, ore and the moves from the shop
+= Schermata di gioco: salute, armatura, minerale e le mosse del negozio
+
+Game screen: the gold, evilness and mana in store
+= Schermata di gioco: l'oro, la malvagità e il mana in deposito
+
+Game screen: how hungry the cubs are, and the results shown at the end
+= Schermata di gioco: la fame dei cuccioli e i risultati finali
+
+Chapters started
+= Capitoli iniziati
+
+Chapters finished
+= Capitoli finiti
+
+Teleporters
+= Teletrasporti
+
+Assignments
+= Incarichi
+
+Cycles
+= Cicli
+
+Symbols
+= Simboli
+
+Reactors
+= Reattori
+
+Best cycles
+= Record di cicli
+
+Best symbols
+= Record di simboli
+
+Best reactors
+= Record di reattori
+
+SG_GameState_<n>.sav from HellPie\Saved\SaveGames in the game's folder. The horns, levels, challenges and teleporters you have. You can add missing ones, not take any away. Close the game first.
+= SG_GameState_<n>.sav da HellPie\Saved\SaveGames nella cartella del gioco. Le corna, i livelli, le sfide e i teletrasporti che hai. Puoi aggiungere quelli che mancano, non toglierne. Chiudi prima il gioco.
+
+SaveGame.sav. The chapters you have started and finished, and the baby's skins. You can add missing ones, not take any away. Close the game first.
+= SaveGame.sav. I capitoli iniziati e finiti e gli aspetti del bambino. Puoi aggiungere quelli che mancano, non toglierne. Chiudi prima il gioco.
+
+000.user from %LOCALAPPDATA%\Zachtronics Industries\SpaceChem\save. Whether each assignment is passed, and its cycles, symbols and reactors. Close the game first.
+= 000.user da %LOCALAPPDATA%\Zachtronics Industries\SpaceChem\save. Se ogni incarico è superato, e i suoi cicli, simboli e reattori. Chiudi prima il gioco.
+
+Game screen: horns, levels, challenges and teleporters to unlock
+= Schermata di gioco: corna, livelli, sfide e teletrasporti da sbloccare
+
+Game screen: chapters started and finished, and skins to unlock
+= Schermata di gioco: capitoli iniziati e finiti, e aspetti da sbloccare
+
+Game screen: every assignment, with its cycles, symbols and reactors
+= Schermata di gioco: ogni incarico, con i suoi cicli, simboli e reattori
+
 Game screen: the gold on each tile of your dungeon
 = Schermata di gioco: l'oro su ogni casella del tuo dungeon
 

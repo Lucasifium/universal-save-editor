@@ -1308,6 +1308,8 @@ fn generic_unzip(data: &[u8], ctx: &mut Ctx) -> Option<(Layer, Vec<u8>)> {
         None if names.iter().any(|n| n.ends_with(HERO_ENTRY)) => names.iter().find(|n| n.ends_with(HERO_ENTRY)).cloned()?,
         // Star Wars: Zero Company keeps the campaign in one entry among several Unreal ones.
         None if names.iter().any(|n| n == fmt::zero_company::ENTRY) && fmt::zero_company::BESIDE.iter().all(|b| names.iter().any(|n| n == b)) => fmt::zero_company::ENTRY.to_string(),
+        // Blood West: the payload is binary, and the texts beside it are about the save.
+        None if fmt::bloodwest::BESIDE.iter().chain([&fmt::bloodwest::ENTRY]).all(|b| names.iter().any(|n| n == b)) => fmt::bloodwest::ENTRY.to_string(),
         // The Fall: the party is in the area it stands in, and the other areas can be as big.
         None if fmt::fall_gaia::BESIDE.iter().chain([&fmt::fall_gaia::ENTRY]).all(|b| names.iter().any(|n| n == b)) => fmt::fall_gaia::ENTRY.to_string(),
         None => {

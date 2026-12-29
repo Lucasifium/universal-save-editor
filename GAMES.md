@@ -489,6 +489,14 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Dungeon Siege | *Party*: gold, and each hero's Melee, Ranged, Nature magic, Combat magic, Strength, Dexterity and Intelligence up to 150, with experience and the character level kept in step. `*.dssave`, `*.dsasave` and `*.dsqsave` |
 | Dungeon Siege II | *Party*: skill ranks up to 20 and power ranks up to 3 for every character in the party, Broken World included. Levels and attributes are shown. `*.ds2party` |
 | Dungeons 2 | *Treasury*: the gold on each tile of the dungeon. |
+| Hell Pie | *Unlocks*: horns, levels, challenges and teleporters to add. |
+| The Baby in Yellow | *Chapters*: the chapters started and finished, and the skins, to add. |
+| SpaceChem | *Assignments*: whether each one is passed, and its cycles, symbols and reactors, now and at best. |
+| Xenonauts 2 | *Organisation*: the funds, operation points, the standing in each region, and every soldier's time units, hit points, accuracy, strength, reflexes and bravery. |
+| Blood West | *Player*: health, stamina, and how much is in each stack of the bag, up to a full one. |
+| Prodeus | *Player*: health, armor, ore, the double jump, the dash and the bandolier. |
+| Dungeons 4 | *Dungeon*: the gold, evilness and mana in store, up to the room there is. |
+| Endling: Extinction is Forever | *Family*: how hungry the cubs are, and the food eaten, scents followed, skills learned, shelters reached, fights and traps. |
 | Dungeons of Hinterberg | *Inventory*: your Hinterbucks, from `Inventory.hb`. |
 | Dustland Delivery | *Truck*: your money, from a slot's `.json`. |
 | Dying Light | *Survivor*: money, the level and experience of each skill tree, weapon condition and loaded rounds, item counts in the backpack and the stash, ammo. |

@@ -72818,6 +72818,111 @@ Mark all levels as solved
 Game screen: health, cigarettes, scrap, ink, medical supplies and how many of each thing is in the bag
 = 遊戲畫面：生命值、香菸、廢料、墨水、醫療用品，以及背包中每件物品的數量
 
+Operation points
+= 行動點數
+
+Bandolier
+= 彈藥帶
+
+Evilness
+= 邪惡值
+
+Hunger of the cubs
+= 幼崽的飢餓度
+
+Scents followed
+= 追蹤的氣味
+
+Skills learned by the cubs
+= 幼崽學會的技能
+
+Shelters reached
+= 抵達的巢穴
+
+Fights
+= 戰鬥
+
+Traps set off
+= 觸發的陷阱
+
+A user_*.json file from Documents\My Games\Xenonauts 2\Saves. The funds, the operation points, what each region thinks of you and the six stats of every soldier. Close the game first.
+= Documents\My Games\Xenonauts 2\Saves 中的 user_*.json 檔案。資金、行動點數、各地區對你的看法，以及每名士兵的六項屬性。請先關閉遊戲。
+
+A .blood_west_save file from %USERPROFILE%\AppData\LocalLow\Hyperstrange\Blood West. Health, stamina, and how many rounds, potions and bandages are in each stack of the bag, up to a full one. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Hyperstrange\Blood West 中的 .blood_west_save 檔案。生命、耐力，以及背包裡每一疊彈藥、藥水和繃帶的數量，最多到疊滿為止。請先關閉遊戲。
+
+SaveGame_<n>.save from %USERPROFILE%\AppData\LocalLow\BoundingBoxSoftware\Prodeus\SaveGames. Health, armor, the ore to spend in the shop, and the moves it sells. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\BoundingBoxSoftware\Prodeus\SaveGames 中的 SaveGame_<n>.save。生命、護甲、可在商店花費的礦石，以及商店販售的動作。請先關閉遊戲。
+
+A .d4 file. The gold, evilness and mana in store, up to what there is room for. Close the game first.
+= .d4 檔案。庫存的金幣、邪惡值和法力，最多到容量上限。請先關閉遊戲。
+
+ProgressionData.sav from %LOCALAPPDATA%\Endling\Saved\SaveGames. How hungry the cubs are, and the results shown at the end. Close the game first.
+= %LOCALAPPDATA%\Endling\Saved\SaveGames 中的 ProgressionData.sav。幼崽的飢餓度，以及結尾顯示的結果。請先關閉遊戲。
+
+Game screen: the funds, operation points, regions and each soldier's six stats
+= 遊戲畫面：資金、行動點數、地區和每名士兵的六項屬性
+
+Game screen: health, stamina and the stacks in the bag
+= 遊戲畫面：生命、耐力和背包裡的每一疊物品
+
+Game screen: health, armor, ore and the moves from the shop
+= 遊戲畫面：生命、護甲、礦石和商店裡的動作
+
+Game screen: the gold, evilness and mana in store
+= 遊戲畫面：庫存的金幣、邪惡值和法力
+
+Game screen: how hungry the cubs are, and the results shown at the end
+= 遊戲畫面：幼崽的飢餓度和結尾的結果
+
+Chapters started
+= 已開始的章節
+
+Chapters finished
+= 已完成的章節
+
+Teleporters
+= 傳送點
+
+Assignments
+= 課題
+
+Cycles
+= 循環數
+
+Symbols
+= 符號數
+
+Reactors
+= 反應器數
+
+Best cycles
+= 最佳循環數
+
+Best symbols
+= 最佳符號數
+
+Best reactors
+= 最佳反應器數
+
+SG_GameState_<n>.sav from HellPie\Saved\SaveGames in the game's folder. The horns, levels, challenges and teleporters you have. You can add missing ones, not take any away. Close the game first.
+= 遊戲資料夾中 HellPie\Saved\SaveGames 裡的 SG_GameState_<n>.sav。你擁有的角、關卡、挑戰和傳送點。可以加入缺少的，但不能移除。請先關閉遊戲。
+
+SaveGame.sav. The chapters you have started and finished, and the baby's skins. You can add missing ones, not take any away. Close the game first.
+= SaveGame.sav。已開始和已完成的章節，以及寶寶的造型。可以加入缺少的，但不能移除。請先關閉遊戲。
+
+000.user from %LOCALAPPDATA%\Zachtronics Industries\SpaceChem\save. Whether each assignment is passed, and its cycles, symbols and reactors. Close the game first.
+= %LOCALAPPDATA%\Zachtronics Industries\SpaceChem\save 中的 000.user。每個課題是否通過，以及它的循環數、符號數和反應器數。請先關閉遊戲。
+
+Game screen: horns, levels, challenges and teleporters to unlock
+= 遊戲畫面：可解鎖的角、關卡、挑戰和傳送點
+
+Game screen: chapters started and finished, and skins to unlock
+= 遊戲畫面：已開始和已完成的章節，以及可解鎖的造型
+
+Game screen: every assignment, with its cycles, symbols and reactors
+= 遊戲畫面：每個課題及其循環數、符號數和反應器數
+
 Game screen: the gold on each tile of your dungeon
 = 遊戲畫面：地下城每個格子上的金幣
 

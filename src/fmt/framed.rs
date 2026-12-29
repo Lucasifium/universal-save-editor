@@ -28,6 +28,7 @@
 //! - The Rogue Prince of Persia: see `rogue_prince`.
 //! - CONSCRIPT: GameMaker's hexadecimal text of a list that holds one text, which is JSON.
 //! - InfraSpace: lines with the version, the map and the date, then JSON.
+//! - Xenonauts 2: see `xenonauts2`.
 //! - Minecraft Dungeons on Switch: JSON with the end of a longer, older save left after it.
 
 use super::bytes::size_at;
@@ -103,6 +104,8 @@ pub enum Frame {
     GameMakerText,
     /// The lines in front.
     InfraSpace(Arc<Vec<u8>>),
+    /// What is in front of the packed world and after it.
+    Xenonauts2(Arc<(Vec<u8>, Vec<u8>)>),
 }
 
 impl Frame {
@@ -140,6 +143,7 @@ impl Frame {
             Frame::RoguePrince(_) => "Text in parts, padded to a fixed size",
             Frame::GameMakerText => "GameMaker list of one text",
             Frame::InfraSpace(_) => "InfraSpace header",
+            Frame::Xenonauts2(_) => "World packed inside JSON (gzip)",
         }
     }
 }
@@ -150,6 +154,10 @@ pub fn open(d: &[u8]) -> Option<(Frame, Vec<u8>)> {
     }
     match d {
         [b'{', b'"', b'b', b'o', b'n', b'u', b's', b'_', ..] => json_leftover(d),
+        [b'{', b'"', b'v', b'e', b'r', b's', b'i', b'o', b'n', b'"', b':', ..] => {
+            let (front, world, rest) = super::xenonauts2::open(d)?;
+            Some((Frame::Xenonauts2(Arc::new((front, rest))), world))
+        }
         [b'{', b'"', b'_', b'f', b'i', b'l', b'e', b's', ..] => file_list(d),
         [b'1', b'0', b't', b'c', ..] => ten_tons(d),
         [b'2', b'F', b'0', b'1', .., 0] => gamemaker_text(d).map(|x| (Frame::GameMakerText, x)),
@@ -228,6 +236,7 @@ pub fn pack(f: &Frame, d: &[u8]) -> Result<Vec<u8>, String> {
             out.push(0);
             Ok(out)
         }
+        Frame::Xenonauts2(parts) => Ok(super::xenonauts2::pack(parts, d)),
         Frame::InfraSpace(head) => Ok([&head[..], d].concat()),
         Frame::LearnTrue(parts) => {
             let packed = lzf_compress(&[&parts.0, d, &parts.1].concat());
