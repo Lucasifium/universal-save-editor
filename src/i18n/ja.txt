@@ -76903,6 +76903,66 @@ Game screen: money and items
 Game screen: toilet paper and premium coins
 = ゲーム画面：トイレットペーパーとプレミアムコイン
 
+Game screen: the player's name, the campaign difficulty, and the best score and number of plays of every mission
+= ゲーム画面：プレイヤーの名前、キャンペーンの難易度、各ミッションのベストスコアとプレイ回数
+
+Game screen: money, the driver's name, and the scores of every event
+= ゲーム画面：お金、ドライバーの名前、各イベントのスコア
+
+Game screen: gold, and the experience, health and attributes of the hero and every companion
+= ゲーム画面：ゴールド、主人公と仲間全員の経験値、体力、能力値
+
+Game screen: money, items, and every character's health and magic
+= ゲーム画面：お金、アイテム、各キャラクターの体力と魔力
+
+The player file in Documents\\Battlestations-Pacific\\save. IJN missions are the Japanese campaign, USN missions the American one. Close the game first.
+= Documents\\Battlestations-Pacific\\saveにあるplayerファイル。IJNは日本軍、USNはアメリカ軍のキャンペーンのミッションです。先にゲームを閉じてください。
+
+0000000N.prfl in Documents\\My Games\\Clutch\\profiles. Close the game first.
+= Documents\\My Games\\Clutch\\profilesにある0000000N.prfl。先にゲームを閉じてください。
+
+slot0_<number> in Steam\\userdata\\<account>\\325600\\remote. Close the game first.
+= Steam\\userdata\\<account>\\325600\\remoteにあるslot0_<number>。先にゲームを閉じてください。
+
+saveNN.pak in the game's save folder. The money and items of the party you are playing, and everyone's health and magic. Close the game first.
+= ゲームのセーブフォルダーにあるsaveNN.pak。プレイ中のパーティのお金とアイテム、全員の体力と魔力を変更できます。先にゲームを閉じてください。
+
+Judgment
+= 判断力
+
+Other parties
+= ほかのパーティ
+
+party {0}
+= パーティ{0}
+
+Facility materials
+= 施設素材
+
+Weapon materials
+= 武器素材
+
+Weapon compatibility
+= 武器適性
+
+Dive
+= ダイブ
+
+Shadow Sprint
+= シャドウスプリント
+
+save.dat in Documents\\TecmoKoei\\Dynasty Warriors 8\\Savedata. Close the game first.
+= Documents\\TecmoKoei\\Dynasty Warriors 8\\Savedataにあるsave.dat。先にゲームを閉じてください。
+
+Close the emulator first. Health is in eighths of a heart, so 24 is three hearts. Only the first file is shown. The save is kept twice in the file; both copies and the file's check are written.
+= 先にエミュレーターを閉じてください。体力はハート1/8単位なので、24でハート3つです。表示されるのは最初のファイルだけです。セーブはファイル内に2つあり、両方のコピーとファイルのチェックサムが書き込まれます。
+
+An emulator's 8 KiB .sav save. The first file: hearts, magic, rupees, bombs and arrows, the sword, shield, tunic and the items.
+= エミュレーターの8 KiBの.savセーブ。最初のファイル：ハート、魔力、ルピー、バクダンと矢、剣、盾、服、アイテム。
+
+Game screen: hearts, magic, rupees, bombs, arrows and items of the first file
+= ゲーム画面：最初のファイルのハート、魔力、ルピー、バクダン、矢、アイテム
+
 Ankhs
 = アンク
 
@@ -77160,6 +77220,20 @@ Knowledge points
 
 Fiona
 = フィオナ
+
+# src/fmt/pc/naruto_storm.rs
+
+storm3.s or storm3trilogy.S from Steam\userdata\<account>\234670\remote. Your Ryo. Close the game first.
+= Steam\userdata\<account>\234670\remote の storm3.s または storm3trilogy.S。所持金（両）。先にゲームを終了してください。
+
+stormr.s from Steam\userdata\<account>\272510\remote. Your Ryo and medals. Close the game first.
+= Steam\userdata\<account>\272510\remote の stormr.s。所持金（両）とメダル。先にゲームを終了してください。
+
+Game screen: Ryo
+= ゲーム画面: 両
+
+Game screen: Ryo and medals
+= ゲーム画面: 両とメダル
 
 Snake
 = スネーク
