@@ -76899,6 +76899,90 @@ Game screen: money and items
 Game screen: toilet paper and premium coins
 = Écran de jeu : papier toilette et pièces premium
 
+Ankhs
+= Ankhs
+
+Death ray
+= Rayon de la mort
+
+Fighter level
+= Niveau de guerrier
+
+Fire bombs
+= Bombes incendiaires
+
+Light saber
+= Sabre laser
+
+Mage experience
+= Expérience de mage
+
+Mage level
+= Niveau de mage
+
+Money (hundreds)
+= Argent (en centaines)
+
+Next extra life at
+= Prochaine vie bonus à
+
+Nukes
+= Bombes nucléaires
+
+Plasma rifle
+= Fusil à plasma
+
+Rogue experience
+= Expérience de voleur
+
+Rogue level
+= Niveau de voleur
+
+Troop 1
+= Troupe 1
+
+Troop 2
+= Troupe 2
+
+Troop 3
+= Troupe 3
+
+Troop 4
+= Troupe 4
+
+Troop 5
+= Troupe 5
+
+Game screen: gold, experience, hit points, mana and attributes
+= Écran de jeu : or, expérience, points de vie, mana et attributs
+
+Game screen: health, bolts, nukes, potions and keys
+= Écran de jeu : santé, éclairs, bombes nucléaires, potions et clés
+
+Game screen: hit points, attributes, levels and experience of the party
+= Écran de jeu : points de vie, attributs, niveaux et expérience du groupe
+
+Game screen: hit points, magic, skill levels and experience of the party
+= Écran de jeu : points de vie, magie, niveaux de compétence et expérience du groupe
+
+Game screen: lives, gems and score
+= Écran de jeu : vies, gemmes et score
+
+Game screen: lives, health, ankhs, score and difficulty
+= Écran de jeu : vies, santé, ankhs, score et difficulté
+
+Game screen: minutes left and hit points
+= Écran de jeu : minutes restantes et points de vie
+
+Game screen: the experience of every unit
+= Écran de jeu : l'expérience de chaque unité
+
+Game screen: the money and loan of every company
+= Écran de jeu : l'argent et l'emprunt de chaque compagnie
+
+Game screen: the resources of every player, and the experience, skills and armies of every hero
+= Écran de jeu : les ressources de chaque joueur, ainsi que l'expérience, les compétences et les armées de chaque héros
+
 Pouch
 = Sacoche
 

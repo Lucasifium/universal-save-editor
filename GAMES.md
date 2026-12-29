@@ -1041,6 +1041,14 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 
 | Game | Screen |
 |---|---|
+| Abuse | *Player*: health, and the ammo of each weapon you own. |
+| Bio Menace | *Game*: lives, gems and score, from `SAVEGAM<n>.BM1` and the files of the other two episodes. |
+| Curse of the Catacombs | *Game*: health, bolts, nukes, potions and the four kinds of key. |
+| Eye of the Beholder II: The Legend of Darkmoon | *Party*: hit points, food, level and experience in each class, attributes and alignment of every character. |
+| Fantasy General | *Units*: the experience of every unit; the level follows it. |
+| Heroes of Might and Magic | *Players*: all seven resources of the four players, experience and the four skills of every hero, and the size of each hero's troops. |
+| Kiloblaster | *Game*: score, with the level shown. |
+| Lands of Lore: The Throne of Chaos | *Party*: hit points, magic, and the fighter, rogue and mage levels and experience of every character. |
 | Mad Max | *Road warrior*: scrap, from `GameSave01.sav` to `GameSave10.sav`. Switch Steam Cloud off for the game. |
 | Mad Riders | *Rider*: experience, and how many achievements are done |
 | Mad Trax | *League*: the points of each driver |
@@ -1133,6 +1141,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Monster Train 2 | *Covenant*: Covenant levels, story progress, clan levels, and the clans, Pyre Hearts, souls, cards and artifacts you have, from `metagameSave.json`. *Run*: gold, the Pyre's health, the dragon's hoard, and every card in the deck to swap, copy, remove or strengthen, from `save-singlePlayer.json`. |
 | Moonlighter | *Will*: gold, days passed and the banker's invested money, and the backpack and equipped items by name with count and enchantment level. A **Max crafting materials** button fills the materials in the backpack to 5 or 10, as in the game. The `gameslot` file opens as JSON. |
 | Morbid: The Seven Acolytes | *Striver*: experience, level, skill points, sanity, health and sanity potions, gas tanks, and the level of all 13 blessings. |
+| Moria | *Character*: gold, experience, hit points, mana and the six attributes, from the DOS version. |
 | Mortal Shell | *Fallgrim*: Tar, the shell points of each shell, max health, deaths, New Game+ level, the Storm Mode run's Tar and Glimpses, and the count of each consumable item (food, tar, effigies, tokens and the like, by the game's item code), in `GPData_<slot>.sav`. |
 | Mortal Shell II | *Harbinger*: Gold, Gloom and Glimpses, their lifetime totals, every item's count, unlocked shells, weapons, sidearms and seals by name, weapon levels up to 20 and each tarstone's level, in `WorldState_<n>.sav`. |
 | MOTHERGUNSHIP | *Joe*: coins, experience, stash boxes bought, and how many of each enemy you killed. |
@@ -1158,6 +1167,11 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Myst | *Pages*: red and blue pages, the page in hand and the marker switches, from `myst-001.mys` and up (ScummVM). |
 | Myst III: Exile | *Items*: the books and pages you carry, play time and zip mode, from `<name>.M3S`. |
 | Myst IV: Revelation | *Puzzles*: solved puzzles, open doors and how far the story is, from `<date>.m4s`. |
+| Prince of Persia (1989) | *Game*: minutes left and hit points, with the level shown, from `PRINCE.SAV` of the DOS version. |
+| Ravenloft: Strahd's Possession | *Party*: hit points, attributes, and the level and experience in each class of every character. |
+| Rise of the Triad: Dark War | *Game*: lives, health, ankhs, score and difficulty, with the checksum made again. |
+| SimTower | *Tower*: money, with the stars and the day shown. |
+| Transport Tycoon | *Companies*: money and loan of every company, from saves of the first DOS version. The checksum is made again. |
 
 </details>
 
@@ -1358,7 +1372,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Q.U.B.E: Director's Cut | *Sectors*: which extra sectors are open, best times, and the counts of moves and pickups. |
 | Quake | *Player*: health, armor, ammo and weapons |
 | Quake 4 | *Marine*: armor, ammo and weapons |
-| Quake II | *Player*: armor, ammo up to what you can carry, and weapons |
+| Quake II | *Player*: armor, ammo up to what you can carry, and weapons. Saves of Quake II RTX open as well. |
 | Quake II (2023) | *Marine*: health, maximum health, and every ammo, weapon and item carried, from `save<n>.pak.gz`. |
 | Quake II: Ground Zero | *Player*: armor, ammo up to what you can carry, and weapons |
 | Quake II: The Reckoning | *Player*: armor, ammo up to what you can carry, and weapons |

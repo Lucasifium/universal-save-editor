@@ -534,8 +534,13 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [X4SaveEditor (X4: Foundations faction, crew and inventory elements and limits)](https://github.com/Tartarshia/X4SaveEditor) | X4SaveEditor contributors | MIT |
 | [Penumbra: Overture source (limits of health and battery, read for facts)](https://github.com/FrictionalGames/PenumbraOverture) | Frictional Games | GPL-3.0 |
 | [GenomeSDK-R (Risen skill order and stack kinds, read for facts)](https://github.com/AdanosGotoman/GenomeSDK-R) | AdanosGotoman | no licence, facts only |
-| [ScummVM (save layouts and item names of Might and Magic: World of Xeen, Might and Magic I, Ultima IV, Ultima VIII and Eye of the Beholder)](https://github.com/scummvm/scummvm) | ScummVM team | GPL-3.0 |
+| [ScummVM (save layouts and item names of Might and Magic: World of Xeen, Might and Magic I, Ultima IV, Ultima VIII, Eye of the Beholder I and II, and Lands of Lore)](https://github.com/scummvm/scummvm) | ScummVM team | GPL-3.0 |
 | [CnC_Renegade (Command & Conquer: Renegade save layout, read for facts)](https://github.com/electronicarts/CnC_Renegade) | Electronic Arts | GPL-3.0 |
+| [Rise of the Triad source, as kept by rottexpr (save layout)](https://github.com/LTCHIPS/rottexpr) | Apogee Software | GPL-2.0-or-later |
+| [Catacomb 3-D source (Curse of the Catacombs save layout)](https://github.com/FlatRockSoft/Catacomb3D) | Flat Rock Software | GPL-2.0-or-later |
+| [Abuse source (save layout and weapon order)](https://github.com/Xenoveritas/abuse) | Crack dot Com, Anthony Cruise and contributors | public domain, later changes GPL-2.0-or-later |
+| [umoria (meaning of the values in a Moria save)](https://github.com/dungeons-of-moria/umoria) | Robert A. Koeneke, James E. Wilson and contributors | GPL-3.0-or-later |
+| [ModdingWiki (save layouts of Bio Menace and Kiloblaster, read for facts)](https://moddingwiki.shikadi.net) | ModdingWiki contributors | facts only |
 | [ScummVM Blade Runner engine (Blade Runner save layout)](https://github.com/scummvm/scummvm) | ScummVM team | GPL-3.0 |
 | [ScummVM Wintermute, SAGA, Sky and SCI engines (order of the saved values, script variables and objects of Barrow Hill: The Dark Path, I Have No Mouth, and I Must Scream, Inherit the Earth, Beneath a Steel Sky and Gabriel Knight 1 and 2)](https://github.com/scummvm/scummvm) | ScummVM team | GPL-3.0 |
 | [ScummVM adventure engines (save layouts and item names of King's Quest, The Legend of Kyrandia, Myst, Myst III, Buried in Time, Lure of the Temptress, Nancy Drew, Lost Eden and Phantasmagoria: A Puzzle of Flesh)](https://github.com/scummvm/scummvm) | ScummVM team | GPL-3.0 |
@@ -778,6 +783,7 @@ Copyright notices of the projects above whose code or tables were used:
 - GDSaveEditor (Geometry Dash icon counts): Copyright (c) 2026 Hung. Licensed under MIT.
 - ac6-save-checker (Armored Core VI save container, sections and mission list): Copyright (c) 2026 AC6 Save Checker Contributors. Licensed under MIT.
 - ac6sl2tool (Armored Core VI save key and checksums): Copyright (c) 2024 WarpZephyr. Licensed under MIT.
+- Marathon (Sonic the Hedgehog (2006) save layout): Copyright (c) 2022 HyperBE32, Copyright (c) 2022 Knuxfan24, Copyright (c) 2020 David Korth, Copyright (c) 2020 Radfordhound. Licensed under MIT.
 - melvor (Melvor Idle 2 save layout): Copyright (c) 2026 Matt Thompson (aevv). Licensed under MIT.
 - scrapmechanicSavEdit (Scrap Mechanic container layout): Copyright (c) 2026 adamvirtualspace-lab. Licensed under MIT.
 - SMSurvivalCustom (Scrap Mechanic item ids and names): Copyright (c) 2026 Namelessys. Licensed under MIT.

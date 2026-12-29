@@ -76903,6 +76903,90 @@ Game screen: money and items
 Game screen: toilet paper and premium coins
 = ゲーム画面：トイレットペーパーとプレミアムコイン
 
+Ankhs
+= アンク
+
+Death ray
+= デスレイ
+
+Fighter level
+= ファイターのレベル
+
+Fire bombs
+= 火炎弾
+
+Light saber
+= ライトセーバー
+
+Mage experience
+= メイジの経験値
+
+Mage level
+= メイジのレベル
+
+Money (hundreds)
+= お金（百単位）
+
+Next extra life at
+= 次の残機追加スコア
+
+Nukes
+= 核爆弾
+
+Plasma rifle
+= プラズマライフル
+
+Rogue experience
+= ローグの経験値
+
+Rogue level
+= ローグのレベル
+
+Troop 1
+= 部隊1
+
+Troop 2
+= 部隊2
+
+Troop 3
+= 部隊3
+
+Troop 4
+= 部隊4
+
+Troop 5
+= 部隊5
+
+Game screen: gold, experience, hit points, mana and attributes
+= ゲーム画面: 金、経験値、ヒットポイント、マナ、能力値
+
+Game screen: health, bolts, nukes, potions and keys
+= ゲーム画面: 体力、ボルト、核爆弾、ポーション、鍵
+
+Game screen: hit points, attributes, levels and experience of the party
+= ゲーム画面: パーティのヒットポイント、能力値、レベル、経験値
+
+Game screen: hit points, magic, skill levels and experience of the party
+= ゲーム画面: パーティのヒットポイント、魔法、スキルレベル、経験値
+
+Game screen: lives, gems and score
+= ゲーム画面: 残機、宝石、スコア
+
+Game screen: lives, health, ankhs, score and difficulty
+= ゲーム画面: 残機、体力、アンク、スコア、難易度
+
+Game screen: minutes left and hit points
+= ゲーム画面: 残り時間とヒットポイント
+
+Game screen: the experience of every unit
+= ゲーム画面: 各ユニットの経験値
+
+Game screen: the money and loan of every company
+= ゲーム画面: 各会社の所持金と借入金
+
+Game screen: the resources of every player, and the experience, skills and armies of every hero
+= ゲーム画面: 各プレイヤーの資源、各ヒーローの経験値、スキル、軍隊
+
 Pouch
 = アイテムポーチ
 

@@ -34,8 +34,8 @@
 //! block that is read once for each name, at 0x3b58 + 0x188 × its number (decimal); `%` ends it.
 //! `&Items|abe0|8|500|items|0|u16|2|u16|1..99` is a bag of up to 500 (decimal) entries, 8 bytes
 //! apart: the id at 0 is named by the list `items` and the count at 2 can be 1 to 99. An entry
-//! with no name in the list or no count is left out; in a list called `#` an item has its id for a name. A last `|1` says that the counts are 1 byte
-//! apart when they are in a list of their own.
+//! with no name in the list or no count is left out. With `#` for a list, items are named after
+//! their id. A last `|1` says that the counts are 1 byte apart when they are in a list of their own.
 
 use std::borrow::Cow;
 use std::collections::HashMap;
