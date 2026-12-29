@@ -71,7 +71,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.ranged(&["Army", &row, "Level"], LEVEL + i, Kind::U8, 1, 50);
         b.ranged(&["Army", &row, "Experience"], EXPERIENCE + i, Kind::U8, 0, 99);
         for (k, stat_name) in STATS.iter().enumerate() {
-            b.ranged(&["Army", &row, stat_name], stat(k, i), Kind::U16, 0, 999);
+            // A unit without max HP is an empty place.
+            b.ranged(&["Army", &row, stat_name], stat(k, i), Kind::U16, i64::from(k == 0), 999);
         }
     }
     let fix = Checksum::Custom(|d| {
@@ -110,6 +111,7 @@ mod tests {
         assert_eq!(doc.view["Army"].as_object().unwrap().keys().collect::<Vec<_>>(), ["1: Hero", "35: Guest"]);
         doc.set("/Army/35: Guest/Dexterity", 300.into()).unwrap();
         doc.set("/Party/Goth", 123_456.into()).unwrap();
+        assert!(doc.set("/Army/35: Guest/Max HP", 0.into()).is_err());
         let out = doc.to_bytes().unwrap();
         assert_eq!((le16(&out, 0x5C8 + 2 * 34), xor(&out)), (300, 0));
         assert_eq!(parse(&out).unwrap().view["Party"]["Goth"], 123_456);
