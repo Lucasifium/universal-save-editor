@@ -1,17 +1,12 @@
 name = "Fantasy Sango 5"
-tab = "Party"
+tab = "Heroes"
 accent = [190, 90, 60]
 kind = "Fantasy Sango 5 save"
 markers = ["/Party/Money"]
-subtitle = '''A saved game from the game's save folder. Money and the party's levels, experience and health. Close the game first.'''
+subtitle = '''A saved game from the game's save folder. Money, items, and the experience, health and stats of your heroes. Close the game first.'''
 tiles = [
     ["Money", "/Party/Money"],
 ]
-
-[[lists]]
-title = "Party"
-path = "/Party"
-shape = "map"
 
 [[lists]]
 title = "Items"
