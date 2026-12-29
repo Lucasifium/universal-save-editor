@@ -1423,6 +1423,7 @@ const PLAIN_PC: &[Format] = &[
     (dungeon_defenders::looks, dungeon_defenders::parse),
     (heroes7::looks, heroes7::parse),
     (grinch2::looks, grinch2::parse),
+    (grinch2::christmas_adventures::looks, grinch2::christmas_adventures::parse),
     (grom::looks, grom::parse),
     (vangers::looks, vangers::parse),
 ];

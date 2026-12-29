@@ -82745,6 +82745,35 @@ Race track {0}
 
 Storage chest
 = Sandık
+Game screen: the puzzles you have solved in each game
+= Oyun ekranı: her oyunda çözdüğünüz bulmacalar
+
+The SaveData file in the game's save folder. The puzzles you have solved in each game. Close the game first.
+= Oyunun kayıt klasöründeki SaveData dosyası. Her oyunda çözdüğünüz bulmacalar. Önce oyunu kapatın.
+
+Level progression
+= Bölüm ilerlemesi
+
+Candy Lasso
+= Şeker kement
+
+Snowboard
+= Snowboard
+
+Heart 1
+= Kalp 1
+
+Heart 2
+= Kalp 2
+
+Snow Balls
+= Kar topları
+
+Sled
+= Kızak
+
+Mirror
+= Ayna
 
 This save has a checksum from the game that the editor can't work out again, so it opens for viewing only.
 = Bu kayıtta oyunun, düzenleyicinin yeniden hesaplayamadığı bir sağlama toplamı var; bu yüzden yalnızca görüntülenebilir.

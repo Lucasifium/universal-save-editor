@@ -82745,6 +82745,35 @@ Race track {0}
 
 Storage chest
 = 儲物箱
+Game screen: the puzzles you have solved in each game
+= 遊戲畫面：每局遊戲中已解開的拼圖
+
+The SaveData file in the game's save folder. The puzzles you have solved in each game. Close the game first.
+= 遊戲存檔資料夾中的 SaveData 檔案。每局遊戲中已解開的拼圖。請先關閉遊戲。
+
+Level progression
+= 關卡進度
+
+Candy Lasso
+= 糖果套索
+
+Snowboard
+= 滑雪板
+
+Heart 1
+= 心 1
+
+Heart 2
+= 心 2
+
+Snow Balls
+= 雪球
+
+Sled
+= 雪橇
+
+Mirror
+= 鏡子
 
 This save has a checksum from the game that the editor can't work out again, so it opens for viewing only.
 = 此存檔帶有遊戲的總和檢查碼，編輯器無法重新計算，因此只能檢視。

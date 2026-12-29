@@ -3,8 +3,8 @@
 ## Unreleased
 
 - Heroes of Might and Magic II: saves of the original game and its expansion open too (.GM1, .GMC, .GX1, .GXC).
-- Kingdom Hearts III: decrypted PlayStation 4 saves from before version 1.09 open too, with munny, level, experience, HP and MP.
 - Terraria: characters saved by version 1.3.0 open on the game screen too.
+- Kingdom Hearts III: decrypted PlayStation 4 saves from before version 1.09 open too, with munny, level, experience, HP and MP.
 - New game: Painkiller (2025) (gold and Ancient Souls).
 - New game: Saints Row: Gat Out of Hell (cash).
 - New game: Sandustry (gold, fluxite, artifacts, energy, tickets and creatures).
@@ -31,6 +31,7 @@
 - New game: Treasure Planet: Battle at Procyon (the campaign's victory points).
 - New game: Railroad Tycoon II (the cash of every railroad company, in all editions).
 - New game: Diner Dash (open shifts and stars of every restaurant).
+- New game: The Grinch: Christmas Adventures (the puzzles you have solved in the main and the mirrored game).
 - New game: Vangers (beebs, luck and dominance).
 - New game: The Grinch 2: Saving Christmas (coins given to Cindy, and stars).
 - New game: Grom (health, weapon skills and items).
