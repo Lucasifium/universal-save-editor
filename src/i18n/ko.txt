@@ -73534,6 +73534,135 @@ Game screen: the Force points earned so far
 Game screen: the rank and how much of the game is finished
 = 게임 화면: 랭크와 게임 진행률
 
+<Steam id>.sav from %LOCALAPPDATA%\\Hatred\\Saved\\SaveGames. The survival score and perks. Close the game first.
+= %LOCALAPPDATA%\Hatred\Saved\SaveGames의 <Steam id>.sav. 생존 점수와 특전. 먼저 게임을 종료하세요.
+
+A .json file from %APPDATA%\\Promotion Software GmbH\\EMERGENCY 5\\local\\campaign, also used by Emergency 2016, 2017 and 20. The score of the saved mission. Close the game first.
+= %APPDATA%\Promotion Software GmbH\EMERGENCY 5\local\campaign의 .json 파일이며 Emergency 2016, 2017, 20도 사용합니다. 저장된 임무의 점수. 먼저 게임을 종료하세요.
+
+Autocracy
+= 전제주의
+
+Brawler slots
+= 전사 칸
+
+Bureaucracy
+= 관료주의
+
+Game screen for Emergency 5, 2016, 2017 and 20: the score of a saved mission
+= Emergency 5, 2016, 2017, 20용 게임 화면: 저장된 임무의 점수
+
+Game screen: bureaucracy, autocracy, independence and humanism
+= 게임 화면: 관료주의, 전제주의, 독립, 인본주의
+
+Game screen: experience, orbs, depth, deaths and time played of each profile
+= 게임 화면: 각 프로필의 경험치, 오브, 깊이, 사망 수, 플레이 시간
+
+Game screen: kills, deaths, best combo and play time
+= 게임 화면: 처치, 사망, 최고 콤보, 플레이 시간
+
+Game screen: player level, games played, MVP awards and brawler slots
+= 게임 화면: 플레이어 레벨, 플레이한 경기, MVP 수상, 전사 칸
+
+Game screen: seeds
+= 게임 화면: 씨앗
+
+Game screen: souls and the times the game was finished
+= 게임 화면: 영혼과 게임을 끝낸 횟수
+
+Game screen: the difficulty of each slot and the best score, grade and time of every level
+= 게임 화면: 각 슬롯의 난이도와 모든 레벨의 최고 점수, 등급, 시간
+
+Game screen: the score of every finished mission of Emergency 3 and Emergency 4
+= 게임 화면: Emergency 3와 Emergency 4에서 끝낸 모든 임무의 점수
+
+Game screen: the survival score and the two survival perks
+= 게임 화면: 생존 점수와 두 가지 생존 특전
+
+Game screen: the veterancy of the squads kept between campaign missions
+= 게임 화면: 캠페인 임무 사이에 유지되는 분대의 숙련도
+
+Humanism
+= 인본주의
+
+Independence
+= 독립
+
+Knight
+= 기사
+
+MVP awards
+= MVP 수상
+
+Max depth
+= 최대 깊이
+
+Perk 1
+= 특전 1
+
+Perk 2
+= 특전 2
+
+RuinerSaveSlot.sav from %LOCALAPPDATA%\\Ruiner\\Saved\\SaveGames. Kills, deaths and combos. Close the game first.
+= %LOCALAPPDATA%\Ruiner\Saved\SaveGames의 RuinerSaveSlot.sav. 처치, 사망, 콤보. 먼저 게임을 종료하세요.
+
+SaveSlot_<n>.sav from %LOCALAPPDATA%\\Gigantosaurus\\Saved\\SaveGames. Seeds. Close the game first.
+= %LOCALAPPDATA%\Gigantosaurus\Saved\SaveGames의 SaveSlot_<n>.sav. 씨앗. 먼저 게임을 종료하세요.
+
+The SaveData file of the game. Player level, games played and MVP awards. Close the game first.
+= 게임의 SaveData 파일. 플레이어 레벨, 플레이한 경기, MVP 수상. 먼저 게임을 종료하세요.
+
+The game's save folder
+= 게임의 저장 폴더
+
+The savegames file from %USERPROFILE%\\AppData\\LocalLow\\SixthVowel\\ElementSpace. Your standing in the four values. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\SixthVowel\ElementSpace의 savegames 파일. 네 가지 값의 현재 위치. 먼저 게임을 종료하세요.
+
+campaignprogress.xml from the Data\\Save folder of the game. The score of every finished mission in Emergency 3 and Emergency 4. Close the game first.
+= 게임의 Data\Save 폴더에 있는 campaignprogress.xml. Emergency 3와 Emergency 4에서 끝낸 모든 임무의 점수. 먼저 게임을 종료하세요.
+
+darkstar_<n>.sav from %LOCALAPPDATA%\\blackstar_uproject\\Saved\\SaveGames. Souls and the times the game was finished. Close the game first.
+= %LOCALAPPDATA%\blackstar_uproject\Saved\SaveGames의 darkstar_<n>.sav. 영혼과 게임을 끝낸 횟수. 먼저 게임을 종료하세요.
+
+gamesave from Steam\\userdata\\<your id>\\1244950\\remote. The difficulty of each slot and the best score, grade and time of every level. Close the game first.
+= Steam\userdata\<your id>\1244950\remote의 gamesave. 각 슬롯의 난이도와 모든 레벨의 최고 점수, 등급, 시간. 먼저 게임을 종료하세요.
+
+persistent_squads.lua from Documents\\My Games\\Company of Heroes\\Savegames. The veterancy of the squads you keep between campaign missions. Close the game first.
+= Documents\My Games\Company of Heroes\Savegames의 persistent_squads.lua. 캠페인 임무 사이에 유지되는 분대의 숙련도. 먼저 게임을 종료하세요.
+
+session.xml from Documents\\My Games\\SteamWorld Dig. Experience, orbs, depth, deaths and time played of each profile. Close the game first.
+= Documents\My Games\SteamWorld Dig의 session.xml. 각 프로필의 경험치, 오브, 깊이, 사망 수, 플레이 시간. 먼저 게임을 종료하세요.
+
+Veterancy
+= 숙련도
+
+Squad 1
+= 분대 1
+
+Squad 2
+= 분대 2
+
+Squad 3
+= 분대 3
+
+Spirit stones
+= 영석
+
+Max mood
+= 최대 기분
+
+Comprehension
+= 오성
+
+The .cache files of a save, in %USERPROFILE%\AppData\LocalLow\guigugame\guigubahuang\Steam\CacheData. Open them one at a time: the screen shows on the one that holds the characters. Your cultivator is the first of them. Close the game first.
+= 세이브의 .cache 파일은 %USERPROFILE%\AppData\LocalLow\guigugame\guigubahuang\Steam\CacheData에 있습니다. 하나씩 여세요. 인물이 들어 있는 파일에서 이 화면이 나타납니다. 당신의 수련자는 그중 첫 번째입니다. 먼저 게임을 종료하세요.
+
+<name>.cache (several per save; the one with the characters)
+= <이름>.cache (세이브마다 여러 개, 인물이 들어 있는 파일)
+
+Game screen: spirit stones, health, energy and mood with their maximums, attack, defence, luck, comprehension, charm and reputation of your cultivator
+= 게임 화면: 영석, 체력·에너지·기분과 그 최대치, 수련자의 공격, 방어, 행운, 오성, 매력, 명성
+
 Extra 1
 = 추가 요소 1
 

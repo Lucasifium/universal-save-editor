@@ -73570,6 +73570,135 @@ Game screen: the Force points earned so far
 Game screen: the rank and how much of the game is finished
 = Schermata di gioco: il rango e quanto del gioco è completato
 
+<Steam id>.sav from %LOCALAPPDATA%\\Hatred\\Saved\\SaveGames. The survival score and perks. Close the game first.
+= <Steam id>.sav in %LOCALAPPDATA%\Hatred\Saved\SaveGames. Il punteggio di sopravvivenza e i vantaggi. Chiudi prima il gioco.
+
+A .json file from %APPDATA%\\Promotion Software GmbH\\EMERGENCY 5\\local\\campaign, also used by Emergency 2016, 2017 and 20. The score of the saved mission. Close the game first.
+= Un file .json in %APPDATA%\Promotion Software GmbH\EMERGENCY 5\local\campaign, usato anche da Emergency 2016, 2017 e 20. Il punteggio della missione salvata. Chiudi prima il gioco.
+
+Autocracy
+= Autocrazia
+
+Brawler slots
+= Posti per lottatori
+
+Bureaucracy
+= Burocrazia
+
+Game screen for Emergency 5, 2016, 2017 and 20: the score of a saved mission
+= Schermata di gioco per Emergency 5, 2016, 2017 e 20: il punteggio di una missione salvata
+
+Game screen: bureaucracy, autocracy, independence and humanism
+= Schermata di gioco: burocrazia, autocrazia, indipendenza e umanesimo
+
+Game screen: experience, orbs, depth, deaths and time played of each profile
+= Schermata di gioco: esperienza, sfere, profondità, morti e tempo di gioco di ogni profilo
+
+Game screen: kills, deaths, best combo and play time
+= Schermata di gioco: uccisioni, morti, combo migliore e tempo di gioco
+
+Game screen: player level, games played, MVP awards and brawler slots
+= Schermata di gioco: livello del giocatore, partite giocate, premi MVP e posti per lottatori
+
+Game screen: seeds
+= Schermata di gioco: semi
+
+Game screen: souls and the times the game was finished
+= Schermata di gioco: le anime e quante volte il gioco è stato finito
+
+Game screen: the difficulty of each slot and the best score, grade and time of every level
+= Schermata di gioco: la difficoltà di ogni slot e il miglior punteggio, voto e tempo di ogni livello
+
+Game screen: the score of every finished mission of Emergency 3 and Emergency 4
+= Schermata di gioco: il punteggio di ogni missione completata di Emergency 3 ed Emergency 4
+
+Game screen: the survival score and the two survival perks
+= Schermata di gioco: il punteggio di sopravvivenza e i due vantaggi di sopravvivenza
+
+Game screen: the veterancy of the squads kept between campaign missions
+= Schermata di gioco: la veteranza delle squadre conservate tra le missioni della campagna
+
+Humanism
+= Umanesimo
+
+Independence
+= Indipendenza
+
+Knight
+= Cavaliere
+
+MVP awards
+= Premi MVP
+
+Max depth
+= Profondità massima
+
+Perk 1
+= Vantaggio 1
+
+Perk 2
+= Vantaggio 2
+
+RuinerSaveSlot.sav from %LOCALAPPDATA%\\Ruiner\\Saved\\SaveGames. Kills, deaths and combos. Close the game first.
+= RuinerSaveSlot.sav in %LOCALAPPDATA%\Ruiner\Saved\SaveGames. Uccisioni, morti e combo. Chiudi prima il gioco.
+
+SaveSlot_<n>.sav from %LOCALAPPDATA%\\Gigantosaurus\\Saved\\SaveGames. Seeds. Close the game first.
+= SaveSlot_<n>.sav in %LOCALAPPDATA%\Gigantosaurus\Saved\SaveGames. Semi. Chiudi prima il gioco.
+
+The SaveData file of the game. Player level, games played and MVP awards. Close the game first.
+= Il file SaveData del gioco. Livello del giocatore, partite giocate e premi MVP. Chiudi prima il gioco.
+
+The game's save folder
+= La cartella dei salvataggi del gioco
+
+The savegames file from %USERPROFILE%\\AppData\\LocalLow\\SixthVowel\\ElementSpace. Your standing in the four values. Close the game first.
+= Il file savegames in %USERPROFILE%\AppData\LocalLow\SixthVowel\ElementSpace. La tua posizione nei quattro valori. Chiudi prima il gioco.
+
+campaignprogress.xml from the Data\\Save folder of the game. The score of every finished mission in Emergency 3 and Emergency 4. Close the game first.
+= campaignprogress.xml nella cartella Data\Save del gioco. Il punteggio di ogni missione completata di Emergency 3 ed Emergency 4. Chiudi prima il gioco.
+
+darkstar_<n>.sav from %LOCALAPPDATA%\\blackstar_uproject\\Saved\\SaveGames. Souls and the times the game was finished. Close the game first.
+= darkstar_<n>.sav in %LOCALAPPDATA%\blackstar_uproject\Saved\SaveGames. Le anime e quante volte il gioco è stato finito. Chiudi prima il gioco.
+
+gamesave from Steam\\userdata\\<your id>\\1244950\\remote. The difficulty of each slot and the best score, grade and time of every level. Close the game first.
+= gamesave in Steam\userdata\<your id>\1244950\remote. La difficoltà di ogni slot e il miglior punteggio, voto e tempo di ogni livello. Chiudi prima il gioco.
+
+persistent_squads.lua from Documents\\My Games\\Company of Heroes\\Savegames. The veterancy of the squads you keep between campaign missions. Close the game first.
+= persistent_squads.lua in Documents\My Games\Company of Heroes\Savegames. La veteranza delle squadre conservate tra le missioni della campagna. Chiudi prima il gioco.
+
+session.xml from Documents\\My Games\\SteamWorld Dig. Experience, orbs, depth, deaths and time played of each profile. Close the game first.
+= session.xml in Documents\My Games\SteamWorld Dig. Esperienza, sfere, profondità, morti e tempo di gioco di ogni profilo. Chiudi prima il gioco.
+
+Veterancy
+= Veteranza
+
+Squad 1
+= Squadra 1
+
+Squad 2
+= Squadra 2
+
+Squad 3
+= Squadra 3
+
+Spirit stones
+= Pietre spirituali
+
+Max mood
+= Umore max
+
+Comprehension
+= Comprensione
+
+The .cache files of a save, in %USERPROFILE%\AppData\LocalLow\guigugame\guigubahuang\Steam\CacheData. Open them one at a time: the screen shows on the one that holds the characters. Your cultivator is the first of them. Close the game first.
+= I file .cache di un salvataggio, in %USERPROFILE%\AppData\LocalLow\guigugame\guigubahuang\Steam\CacheData. Aprili uno alla volta: la schermata compare con quello che contiene i personaggi. Il tuo coltivatore è il primo. Chiudi prima il gioco.
+
+<name>.cache (several per save; the one with the characters)
+= <nome>.cache (più di uno per salvataggio; quello con i personaggi)
+
+Game screen: spirit stones, health, energy and mood with their maximums, attack, defence, luck, comprehension, charm and reputation of your cultivator
+= Schermata di gioco: pietre spirituali, salute, energia e umore con i loro massimi, attacco, difesa, fortuna, comprensione, fascino e reputazione del tuo coltivatore
+
 Extra 1
 = Extra 1
 
