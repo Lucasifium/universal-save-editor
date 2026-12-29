@@ -143,7 +143,11 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         r.take(4)?;
     }
     b.ranged(&["Progress", "Gold"], r.pos, Kind::I32, 0, max);
-    r.take(4 + 20)?;
+    r.take(4 + 16)?;
+    // Named marks some characters carry, then the items.
+    for _ in 0..r.count(1000)? {
+        r.text()?;
+    }
     // Every item has to be read, so the stacks are certain to be where they should.
     let mut seen: HashMap<String, usize> = HashMap::new();
     for _ in 0..r.count(100_000)? {
@@ -205,6 +209,11 @@ pub(crate) mod tests {
 
     /// A made-up character.
     pub fn sample() -> Vec<u8> {
+        made(&[])
+    }
+
+    /// `marks`: the names a later game keeps between the gold and the items.
+    fn made(marks: &[&str]) -> Vec<u8> {
         let mut d = vec![];
         int(&mut d, VERSION);
         text(&mut d, "Alchemist");
@@ -235,7 +244,11 @@ pub(crate) mod tests {
         for v in [10, 20, 30, 40, 777] {
             int(&mut d, v);
         }
-        d.extend([0; 20]);
+        d.extend([0; 16]);
+        int(&mut d, marks.len() as i32);
+        for m in marks {
+            text(&mut d, m);
+        }
         int(&mut d, 3);
         item(&mut d, "Health Potion", 5, Some("HPBONUS"), false);
         item(&mut d, "Sword", 1, None, true);
@@ -276,6 +289,12 @@ pub(crate) mod tests {
         assert_eq!(out.iter().zip(&d).filter(|(a, b)| a != b).count(), 2);
         assert_eq!(out.len(), d.len());
         assert_eq!(parse(&out).unwrap().view.pointer("/Items/Health Potion (2)"), Some(&20.into()));
+    }
+
+    #[test]
+    fn named_marks_ahead_of_the_items_are_skipped() {
+        let t = parse(&made(&["Town portal", "Shrine"])).unwrap();
+        assert_eq!(t.view.pointer("/Items/Health Potion"), Some(&5.into()));
     }
 
     #[test]
