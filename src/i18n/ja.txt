@@ -70395,6 +70395,15 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 {0}: bonuses
 = {0}: ボーナス
 
+Opens with every value of the progress file by name: stars, scores and challenges of each level, unlocked parts and sandboxes
+= 進行ファイルの全項目を名前付きで表示：各レベルの星、スコア、チャレンジ、解放済みのパーツとサンドボックス
+
+Opens with every value the game keeps, by name: story flags, each character, the rooms and objects. Numbers can be changed
+= ゲームが保存する全項目を名前付きで表示：ストーリーフラグ、各キャラクター、部屋とオブジェクト。数値は変更できます
+
+Opens with the finished missions, challenges and collectables, the play time and the game's statistics
+= クリアしたミッション、チャレンジ、収集品、プレイ時間、ゲームの統計を表示
+
 0.sav from the save folder of StarRupture. Data points and the level and reputation of each corporation. Close the game first.
 = StarRupture のセーブフォルダー の 0.sav。データポイントと各企業のレベル・評判。先にゲームを終了してください。
 

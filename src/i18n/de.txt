@@ -70397,6 +70397,15 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 {0}: bonuses
 = {0}: Boni
 
+Opens with every value of the progress file by name: stars, scores and challenges of each level, unlocked parts and sandboxes
+= Öffnet jeden Wert der Fortschrittsdatei mit Namen: Sterne, Punkte und Herausforderungen jedes Levels, freigeschaltete Teile und Sandkästen
+
+Opens with every value the game keeps, by name: story flags, each character, the rooms and objects. Numbers can be changed
+= Öffnet jeden Wert, den das Spiel speichert, mit Namen: Story-Flags, jede Figur, die Räume und Objekte. Zahlen lassen sich ändern
+
+Opens with the finished missions, challenges and collectables, the play time and the game's statistics
+= Öffnet die abgeschlossenen Missionen, Herausforderungen und Sammelobjekte, die Spielzeit und die Statistiken des Spiels
+
 0.sav from the save folder of StarRupture. Data points and the level and reputation of each corporation. Close the game first.
 = 0.sav aus dem Speicherordner von StarRupture. Datenpunkte sowie Stufe und Ansehen jedes Konzerns. Schließe zuerst das Spiel.
 

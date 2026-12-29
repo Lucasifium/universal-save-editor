@@ -411,6 +411,9 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [LethalCompanySaveEditor (Lethal Company save password and value names)](https://github.com/BEMZ01/LethalCompanySaveEditor) | BEMZ01 | MIT; facts only, no code copied, credited |
 | [Save-Editor-Nine-Sols-Edition (Nine Sols save container: raw deflate over MessagePack)](https://github.com/NoelleStern/Save-Editor-Nine-Sols-Edition) | Noelle Stern | MIT; format facts only, no code copied |
 | [R.E.P.O-Save-Editor (R.E.P.O. save password and layout)](https://github.com/N0edL/R.E.P.O-Save-Editor) | N0edL | MIT; facts only, no code copied, credited |
+| [HeavenlyBodiesSaveDeencryptor (Heavenly Bodies save password)](https://github.com/mi5hmash/HeavenlyBodiesSaveDeencryptor) | mi5hmash | MIT; facts only, no code copied, credited |
+| [badpiggies-editor (Bad Piggies save passwords and salt)](https://github.com/LambdaEd1th/badpiggies-editor) | LambdaEd1th | AGPL-3.0; facts only, no code copied, credited |
+| [engge (Thimbleweed Park save key, footer and dictionary layout)](https://github.com/scemino/engge) | scemino | MIT; facts only, no code copied, credited |
 | [PhasmoEditor (Phasmophobia save password and value names)](https://github.com/stth12/PhasmoEditor) | stth12 | facts only (password and value names), credited |
 | [Yurei (Phasmophobia save values: prestige and its badge)](https://github.com/AbstractUmbra/Yurei) | AbstractUmbra | facts only (value names), credited |
 | [jomini (Paradox binary save layout: lexeme ids, number encodings, the `SAV` header and Europa Universalis V's string table)](https://github.com/rakaly/jomini) | Nick Babcock | MIT |

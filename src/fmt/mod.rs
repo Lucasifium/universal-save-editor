@@ -214,6 +214,7 @@ pub mod sr2;
 pub mod tentons;
 pub mod tropico5;
 pub mod twom;
+pub mod twp;
 pub mod nfs_underground;
 pub mod nfsu2;
 pub mod es2;
@@ -2160,6 +2161,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if dw7xl::looks(d) {
         if let Ok(t) = dw7xl::parse(d) {
+            return Some(t);
+        }
+    }
+    if twp::looks(d) {
+        if let Ok(t) = twp::parse(d) {
             return Some(t);
         }
     }

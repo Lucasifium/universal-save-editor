@@ -70394,6 +70394,15 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 {0}: bonuses
 = {0}: bonuslar
 
+Opens with every value of the progress file by name: stars, scores and challenges of each level, unlocked parts and sandboxes
+= İlerleme dosyasındaki her değeri adıyla açar: her bölümün yıldızları, puanları ve görevleri, açılan parçalar ve serbest modlar
+
+Opens with every value the game keeps, by name: story flags, each character, the rooms and objects. Numbers can be changed
+= Oyunun sakladığı her değeri adıyla açar: hikâye bayrakları, her karakter, odalar ve nesneler. Sayılar değiştirilebilir
+
+Opens with the finished missions, challenges and collectables, the play time and the game's statistics
+= Tamamlanan görevleri, meydan okumaları ve koleksiyon öğelerini, oynama süresini ve oyun istatistiklerini açar
+
 0.sav from the save folder of StarRupture. Data points and the level and reputation of each corporation. Close the game first.
 = StarRupture kayıt klasörü içindeki 0.sav. Veri puanları ile her şirketin seviyesi ve itibarı. Önce oyunu kapatın.
 

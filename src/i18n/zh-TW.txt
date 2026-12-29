@@ -70391,6 +70391,15 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 {0}: bonuses
 = {0}：加成
 
+Opens with every value of the progress file by name: stars, scores and challenges of each level, unlocked parts and sandboxes
+= 依名稱列出進度檔中的每個值：每關的星級、分數和挑戰，已解鎖的零件和沙盒
+
+Opens with every value the game keeps, by name: story flags, each character, the rooms and objects. Numbers can be changed
+= 依名稱列出遊戲儲存的每個值：劇情旗標、每個角色、房間和物件。數字可以修改
+
+Opens with the finished missions, challenges and collectables, the play time and the game's statistics
+= 列出已完成的任務、挑戰和收集品，遊戲時間以及遊戲統計
+
 0.sav from the save folder of StarRupture. Data points and the level and reputation of each corporation. Close the game first.
 = StarRupture 的存檔資料夾 中的 0.sav。資料點以及各公司的等級和聲望。請先關閉遊戲。
 
