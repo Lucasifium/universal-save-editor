@@ -1687,6 +1687,9 @@ fn show_spec(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
             if s.name == "Don't Starve" || s.name == "Don't Starve Together (player)" {
                 super::dont_starve::show(ui, cx);
             }
+            if s.name == "Don't Starve Together" {
+                super::dont_starve::world(ui, cx);
+            }
             if s.name == "Sons of the Forest: companions" {
                 super::sotf::companions(ui, cx);
             }

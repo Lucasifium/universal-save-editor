@@ -160,8 +160,9 @@ struct P<'a> {
     nested: bool,
 }
 
-/// The save classes that keep whole objects as byte arrays: Alaskan Road Truckers and Dispatch.
-const NESTED: &[&str] = &["ATSSaveGame", "AdHocSaveGameV2"];
+/// The save classes that keep whole objects as byte arrays: Alaskan Road Truckers, Dispatch and
+/// Ready or Not.
+const NESTED: &[&str] = &["ATSSaveGame", "AdHocSaveGameV2", "CommanderProfile"];
 
 #[derive(Clone, Copy, PartialEq, Eq, Debug)]
 enum Stop {
