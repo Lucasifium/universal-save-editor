@@ -74152,6 +74152,210 @@ Supply 10
 %APPDATA%\\Sword of the Stars - The Pit
 = %APPDATA%\Sword of the Stars - The Pit
 
+Corvus
+= Corvus
+
+Kain
+= Kain
+
+Gauntlets of the Necromancer
+= Gauntlets of the Necromancer
+
+Ethereal Crossbow
+= Ethereal Crossbow
+
+Dragon Claw
+= Dragon Claw
+
+Phoenix Rod
+= Phoenix Rod
+
+Firemace
+= Firemace
+
+Ring of Invincibility
+= Ring of Invincibility
+
+Shadowsphere
+= Shadowsphere
+
+Quartz Flask
+= Quartz Flask
+
+Mystic Urn
+= Mystic Urn
+
+Time Bomb of the Ancients
+= Time Bomb of the Ancients
+
+Wings of Wrath
+= Wings of Wrath
+
+Chaos Device
+= Chaos Device
+
+Silver Shield
+= Silver Shield
+
+Enchanted Shield
+= Enchanted Shield
+
+Game screen: skills of every operative
+= 게임 화면: 모든 대원의 스킬
+
+Operatives
+= 대원
+
+A .cmp file from the Campaigns folder. The skills of every operative. Close the game first.
+= Campaigns 폴더의 .cmp 파일. 모든 대원의 스킬. 먼저 게임을 종료하세요.
+
+Demolitions
+= 폭파
+
+Self Control
+= 자제력
+
+Observation
+= 관찰
+
+Game screen: health and weapon
+= 게임 화면: 체력과 무기
+
+game.bo2 from the folder of a save. Health and the weapon in hand. Close the game first.
+= 세이브 폴더의 game.bo2. 체력과 손에 든 무기. 먼저 게임을 종료하세요.
+
+Game screen: credits and upgrades of every saved game
+= 게임 화면: 모든 세이브의 크레딧과 업그레이드
+
+The saved games file from the game folder. Credits and the upgrades of every saved game. Close the game first.
+= 게임 폴더의 세이브 파일. 모든 세이브의 크레딧과 업그레이드. 먼저 게임을 종료하세요.
+
+Race group
+= 레이스 그룹
+
+Game completed
+= 게임 완료
+
+Game screen: colors found and chapters finished
+= 게임 화면: 찾은 색과 완료한 챕터
+
+saveData.txt. The colors found and the chapters finished. Close the game first.
+= saveData.txt. 찾은 색과 완료한 챕터. 먼저 게임을 종료하세요.
+
+Step
+= 단계
+
+Chapters finished
+= 완료한 챕터
+
+Colors
+= 색
+
+Colors, The Jack Chapter
+= 색, The Jack Chapter
+
+Game screen: points and unlocked levels
+= 게임 화면: 점수와 해금한 레벨
+
+The points of every level and which levels are open. Close the game first.
+= 각 레벨의 점수와 열린 레벨. 먼저 게임을 종료하세요.
+
+Game screen: score, cars, tracks and missions
+= 게임 화면: 점수, 자동차, 트랙, 임무
+
+The career file from the game folder. Score, cars, tracks and missions. Close the game first.
+= 게임 폴더의 커리어 파일. 점수, 자동차, 트랙, 임무. 먼저 게임을 종료하세요.
+
+Championships
+= 챔피언십
+
+Game screen: skills of every soldier
+= 게임 화면: 모든 병사의 스킬
+
+A campaign file from the game folder. The skills of every soldier. Close the game first.
+= 게임 폴더의 캠페인 파일. 모든 병사의 스킬. 먼저 게임을 종료하세요.
+
+Missions begun
+= 시작한 임무
+
+Combat points
+= 전투 점수
+
+Game screen: state of the story
+= 게임 화면: 스토리 상태
+
+The state of the story under the names the game itself uses. Close the game first.
+= 게임이 직접 쓰는 이름으로 된 스토리 상태. 먼저 게임을 종료하세요.
+
+Entries
+= 항목
+
+Jep's health
+= 젭의 체력
+
+Game screen: money, state of puzzles and items
+= 게임 화면: 돈, 퍼즐과 아이템 상태
+
+Days counted
+= 센 날짜 수
+
+Game screen: episodes finished
+= 게임 화면: 완료한 에피소드
+
+How many episodes you have finished, and the subtitles. Close the game first.
+= 완료한 에피소드 수와 자막. 먼저 게임을 종료하세요.
+
+Episodes finished
+= 완료한 에피소드
+
+Subtitles
+= 자막
+
+Game screen: level you play
+= 게임 화면: 플레이 중인 레벨
+
+A game<number>.sav file from the game folder. The level you play. Close the game first.
+= 게임 폴더의 game<번호>.sav 파일. 플레이 중인 레벨. 먼저 게임을 종료하세요.
+
+Wand crystals
+= 지팡이 수정
+
+Ethereal arrows
+= 에테르 화살
+
+Claw orbs
+= 발톱 구슬
+
+Hellstaff runes
+= 지옥 지팡이 룬
+
+Flame orbs
+= 화염 구슬
+
+Mace spheres
+= 철퇴 구체
+
+Long sword
+= 롱소드
+
+Long sword 2
+= 롱소드 2
+
+Scepter
+= 홀
+
+Heavy sword
+= 대형 검
+
+Hand axe
+= 손도끼
+
+Heavy axe
+= 대형 도끼
+
+game.bo2 in the folder of each save
+= 각 세이브 폴더의 game.bo2
+
 Airlines
 = 항공사
 
@@ -74185,8 +74389,8 @@ Gold coins in the bank
 player_a.dat from GTADATA. The best score of each player in every chapter. A chapter with -1 is still closed. Close the game first.
 = GTADATA의 player_a.dat. 각 플레이어의 장별 최고 점수. -1인 장은 아직 닫혀 있습니다. 먼저 게임을 종료하세요.
 
-HTICSAV<number>.HSG. Health, armor, ammo, weapons, keys and the artifacts carried. Close the game first.
-= HTICSAV<number>.HSG. 체력, 방어구, 탄약, 무기, 열쇠와 가지고 있는 아티팩트. 먼저 게임을 종료하세요.
+HTICSAV<number>.HSG / doomsav<number>.dsg. Health, armor, ammo, weapons, keys and the artifacts carried. Close the game first.
+= HTICSAV<number>.HSG / doomsav<number>.dsg. 체력, 방어구, 탄약, 무기, 열쇠와 가지고 있는 아티팩트. 먼저 게임을 종료하세요.
 
 CAM_, CAR_ and LOW_ saves from PlayersProfiles, also those of Sabre Squadron. The seven skills of each soldier, from 0 to 100, in the order the save keeps them. Close the game first.
 = PlayersProfiles의 CAM_, CAR_, LOW_ 세이브. Sabre Squadron의 세이브도 됩니다. 각 병사의 일곱 스킬(0~100)을 세이브에 저장된 순서대로 보여 줍니다. 먼저 게임을 종료하세요.
@@ -74245,68 +74449,8 @@ Owl dead
 No armor
 = 방어구 없음
 
-Silver Shield
-= 은 방패
-
-Enchanted Shield
-= 마법 방패
-
-Ring of Invincibility
-= 무적의 반지
-
-Shadowsphere
-= 그림자 구슬
-
-Quartz Flask
-= 석영 플라스크
-
-Mystic Urn
-= 신비한 단지
-
-Time Bomb of the Ancients
-= 고대인의 시한폭탄
-
-Wings of Wrath
-= 분노의 날개
-
-Chaos Device
-= 혼돈의 장치
-
-Ethereal Crossbow
-= 에테르 석궁
-
-Dragon Claw
-= 용의 발톱
-
-Phoenix Rod
-= 불사조 막대
-
-Firemace
-= 화염 철퇴
-
-Gauntlets of the Necromancer
-= 강령술사의 건틀릿
-
 Elven Wand
 = 엘프 지팡이
-
-Wand crystals
-= 지팡이 수정
-
-Ethereal arrows
-= 에테르 화살
-
-Claw orbs
-= 발톱 구슬
-
-Hellstaff runes
-= 지옥 지팡이 룬
-
-Phoenix orbs
-= 불사조 구슬
-
-Mace spheres
-= 철퇴 구체
 
 Yellow key
 = 노란 열쇠

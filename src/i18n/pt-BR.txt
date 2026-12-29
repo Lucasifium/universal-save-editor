@@ -74185,6 +74185,210 @@ Supply 10
 %APPDATA%\\Sword of the Stars - The Pit
 = %APPDATA%\Sword of the Stars - The Pit
 
+Corvus
+= Corvus
+
+Kain
+= Kain
+
+Gauntlets of the Necromancer
+= Gauntlets of the Necromancer
+
+Ethereal Crossbow
+= Ethereal Crossbow
+
+Dragon Claw
+= Dragon Claw
+
+Phoenix Rod
+= Phoenix Rod
+
+Firemace
+= Firemace
+
+Ring of Invincibility
+= Ring of Invincibility
+
+Shadowsphere
+= Shadowsphere
+
+Quartz Flask
+= Quartz Flask
+
+Mystic Urn
+= Mystic Urn
+
+Time Bomb of the Ancients
+= Time Bomb of the Ancients
+
+Wings of Wrath
+= Wings of Wrath
+
+Chaos Device
+= Chaos Device
+
+Silver Shield
+= Silver Shield
+
+Enchanted Shield
+= Enchanted Shield
+
+Game screen: skills of every operative
+= Tela do jogo: habilidades de cada agente
+
+Operatives
+= Agentes
+
+A .cmp file from the Campaigns folder. The skills of every operative. Close the game first.
+= Um arquivo .cmp da pasta Campaigns. As habilidades de cada agente. Feche o jogo primeiro.
+
+Demolitions
+= Demolição
+
+Self Control
+= Autocontrole
+
+Observation
+= Observação
+
+Game screen: health and weapon
+= Tela do jogo: vida e arma
+
+game.bo2 from the folder of a save. Health and the weapon in hand. Close the game first.
+= game.bo2 da pasta de um save. A vida e a arma na mão. Feche o jogo primeiro.
+
+Game screen: credits and upgrades of every saved game
+= Tela do jogo: créditos e melhorias de cada save
+
+The saved games file from the game folder. Credits and the upgrades of every saved game. Close the game first.
+= O arquivo de saves da pasta do jogo. Os créditos e as melhorias de cada save. Feche o jogo primeiro.
+
+Race group
+= Grupo de corridas
+
+Game completed
+= Jogo concluído
+
+Game screen: colors found and chapters finished
+= Tela do jogo: cores encontradas e capítulos concluídos
+
+saveData.txt. The colors found and the chapters finished. Close the game first.
+= saveData.txt. As cores encontradas e os capítulos concluídos. Feche o jogo primeiro.
+
+Step
+= Etapa
+
+Chapters finished
+= Capítulos concluídos
+
+Colors
+= Cores
+
+Colors, The Jack Chapter
+= Cores, The Jack Chapter
+
+Game screen: points and unlocked levels
+= Tela do jogo: pontos e fases liberadas
+
+The points of every level and which levels are open. Close the game first.
+= Os pontos de cada fase e quais fases estão abertas. Feche o jogo primeiro.
+
+Game screen: score, cars, tracks and missions
+= Tela do jogo: pontuação, carros, pistas e missões
+
+The career file from the game folder. Score, cars, tracks and missions. Close the game first.
+= O arquivo da carreira da pasta do jogo. Pontuação, carros, pistas e missões. Feche o jogo primeiro.
+
+Championships
+= Campeonatos
+
+Game screen: skills of every soldier
+= Tela do jogo: habilidades de cada soldado
+
+A campaign file from the game folder. The skills of every soldier. Close the game first.
+= Um arquivo de campanha da pasta do jogo. As habilidades de cada soldado. Feche o jogo primeiro.
+
+Missions begun
+= Missões iniciadas
+
+Combat points
+= Pontos de combate
+
+Game screen: state of the story
+= Tela do jogo: estado da história
+
+The state of the story under the names the game itself uses. Close the game first.
+= O estado da história com os nomes que o próprio jogo usa. Feche o jogo primeiro.
+
+Entries
+= Entradas
+
+Jep's health
+= Vida do Jep
+
+Game screen: money, state of puzzles and items
+= Tela do jogo: dinheiro, estado dos quebra-cabeças e itens
+
+Days counted
+= Dias contados
+
+Game screen: episodes finished
+= Tela do jogo: episódios concluídos
+
+How many episodes you have finished, and the subtitles. Close the game first.
+= Quantos episódios você concluiu, e as legendas. Feche o jogo primeiro.
+
+Episodes finished
+= Episódios concluídos
+
+Subtitles
+= Legendas
+
+Game screen: level you play
+= Tela do jogo: fase em que você está
+
+A game<number>.sav file from the game folder. The level you play. Close the game first.
+= Um arquivo game<número>.sav da pasta do jogo. A fase em que você está. Feche o jogo primeiro.
+
+Wand crystals
+= Cristais da varinha
+
+Ethereal arrows
+= Flechas etéreas
+
+Claw orbs
+= Orbes da garra
+
+Hellstaff runes
+= Runas do cajado infernal
+
+Flame orbs
+= Orbes de chama
+
+Mace spheres
+= Esferas da maça
+
+Long sword
+= Espada longa
+
+Long sword 2
+= Espada longa 2
+
+Scepter
+= Cetro
+
+Heavy sword
+= Espada pesada
+
+Hand axe
+= Machadinha
+
+Heavy axe
+= Machado pesado
+
+game.bo2 in the folder of each save
+= game.bo2 na pasta de cada save
+
 Airlines
 = Companhias aéreas
 
@@ -74218,8 +74422,8 @@ Gold coins in the bank
 player_a.dat from GTADATA. The best score of each player in every chapter. A chapter with -1 is still closed. Close the game first.
 = player_a.dat de GTADATA. A melhor pontuação de cada jogador em cada capítulo. Um capítulo com -1 ainda está fechado. Feche o jogo primeiro.
 
-HTICSAV<number>.HSG. Health, armor, ammo, weapons, keys and the artifacts carried. Close the game first.
-= HTICSAV<number>.HSG. Saúde, armadura, munição, armas, chaves e os artefatos carregados. Feche o jogo primeiro.
+HTICSAV<number>.HSG / doomsav<number>.dsg. Health, armor, ammo, weapons, keys and the artifacts carried. Close the game first.
+= HTICSAV<number>.HSG / doomsav<number>.dsg. Saúde, armadura, munição, armas, chaves e os artefatos carregados. Feche o jogo primeiro.
 
 CAM_, CAR_ and LOW_ saves from PlayersProfiles, also those of Sabre Squadron. The seven skills of each soldier, from 0 to 100, in the order the save keeps them. Close the game first.
 = Saves CAM_, CAR_ e LOW_ de PlayersProfiles, também os de Sabre Squadron. As sete habilidades de cada soldado, de 0 a 100, na ordem em que o save as guarda. Feche o jogo primeiro.
@@ -74278,68 +74482,8 @@ Owl dead
 No armor
 = Sem armadura
 
-Silver Shield
-= Escudo de prata
-
-Enchanted Shield
-= Escudo encantado
-
-Ring of Invincibility
-= Anel da invencibilidade
-
-Shadowsphere
-= Esfera das sombras
-
-Quartz Flask
-= Frasco de quartzo
-
-Mystic Urn
-= Urna mística
-
-Time Bomb of the Ancients
-= Bomba-relógio dos antigos
-
-Wings of Wrath
-= Asas da ira
-
-Chaos Device
-= Dispositivo do caos
-
-Ethereal Crossbow
-= Besta etérea
-
-Dragon Claw
-= Garra do dragão
-
-Phoenix Rod
-= Vara da fênix
-
-Firemace
-= Maça de fogo
-
-Gauntlets of the Necromancer
-= Manoplas do necromante
-
 Elven Wand
 = Varinha élfica
-
-Wand crystals
-= Cristais da varinha
-
-Ethereal arrows
-= Flechas etéreas
-
-Claw orbs
-= Orbes da garra
-
-Hellstaff runes
-= Runas do cajado infernal
-
-Phoenix orbs
-= Orbes da fênix
-
-Mace spheres
-= Esferas da maça
 
 Yellow key
 = Chave amarela

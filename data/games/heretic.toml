@@ -1,25 +1,27 @@
 name = "Heretic"
-tab = "Player"
-accent = [120, 60, 150]
+tab = "Corvus"
+accent = [120, 60, 140]
 kind = "Heretic save"
-markers = ["/Hero/Health"]
-subtitle = '''HTICSAV<number>.HSG. Health, armor, ammo, weapons, keys and the artifacts carried. Close the game first.'''
+markers = ["/Corvus/Health"]
+subtitle = '''HTICSAV<number>.HSG / doomsav<number>.dsg. Health, armor, ammo, weapons, keys and the artifacts carried. Close the game first.'''
 tiles = [
-    ["Health", "/Hero/Health"],
-    ["Armor", "/Hero/Armor"],
+    ["Episode", "/Save/Episode"],
+    ["Map", "/Save/Map"],
+    ["Kills", "/Save/Kills"],
 ]
 
 [[sections]]
-title = "Player"
+title = "Corvus"
 rows = [
-    ["Health", "/Hero/Health"],
-    ["Armor", "/Hero/Armor"],
-    ["Armor type", "/Hero/Armor type"],
+    ["Health", "/Corvus/Health"],
+    ["Armor", "/Corvus/Armor"],
+    ["Armor type", "/Corvus/Armor type"],
 ]
 
 [[sections]]
-title = "Save"
+title = "Saved game"
 rows = [
+    ["Title", "/Save/Title"],
     ["Episode", "/Save/Episode"],
     ["Map", "/Save/Map"],
     ["Kills", "/Save/Kills"],
@@ -27,22 +29,22 @@ rows = [
     ["Secrets", "/Save/Secrets"],
 ]
 
+[[tables]]
+title = "Weapons"
+path = "/Weapons"
+cols = [["Owned", "/Owned"]]
+
+[[tables]]
+title = "Keys"
+path = "/Keys"
+cols = [["Owned", "/Owned"]]
+
 [[lists]]
 title = "Ammo"
 path = "/Ammo"
 shape = "map"
 
 [[lists]]
-title = "Weapons"
-path = "/Weapons"
-shape = "map"
-
-[[lists]]
 title = "Artifacts"
 path = "/Artifacts"
-shape = "map"
-
-[[lists]]
-title = "Keys"
-path = "/Keys"
 shape = "map"

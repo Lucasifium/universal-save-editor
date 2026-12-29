@@ -6,6 +6,11 @@ use serde_json::Value;
 use std::sync::Arc;
 
 mod airline_tycoon;
+mod auryn_quest;
+mod awe_adventures;
+mod behind_the_frame;
+mod blood_omen_2;
+mod carmageddon_2;
 mod city_car_driving2;
 mod conspiracy_wmd;
 mod constantine;
@@ -13,6 +18,8 @@ mod cthulhu_wasted_land;
 mod deaths_gambit;
 mod deathwatch;
 mod dinner_with_an_owl;
+mod doom_legacy;
+mod ghost_recon;
 mod gris;
 mod gta_london;
 mod heretic;
@@ -27,19 +34,28 @@ mod nascar_heat3;
 mod ninja_gaiden_4;
 mod one_piece_uwr;
 mod outlast;
+mod raven_shield;
 mod river_city_ransom;
 mod sanguo_lizhi_zhuan_2;
+mod story_flags;
 mod sudden_strike_4;
 mod thea;
 mod theos;
 mod vip;
 mod virtual_city;
+mod virus_the_game;
 mod walking_dead_si;
 mod wild_eight;
+mod world_racing;
 mod xin_shenqi_3;
 
 pub const READERS: &[Format] = &[
     (airline_tycoon::looks, airline_tycoon::parse),
+    (auryn_quest::looks, auryn_quest::parse),
+    (awe_adventures::looks, awe_adventures::parse),
+    (behind_the_frame::looks, behind_the_frame::parse),
+    (blood_omen_2::looks, blood_omen_2::parse),
+    (carmageddon_2::looks, carmageddon_2::parse),
     (city_car_driving2::looks, city_car_driving2::parse),
     (conspiracy_wmd::looks, conspiracy_wmd::parse),
     (constantine::looks, constantine::parse),
@@ -47,6 +63,8 @@ pub const READERS: &[Format] = &[
     (deaths_gambit::looks, deaths_gambit::parse),
     (deathwatch::looks, deathwatch::parse),
     (dinner_with_an_owl::looks, dinner_with_an_owl::parse),
+    (doom_legacy::looks, doom_legacy::parse),
+    (ghost_recon::looks, ghost_recon::parse),
     (gris::looks, gris::parse),
     (gta_london::looks, gta_london::parse),
     (heretic::looks, heretic::parse),
@@ -61,15 +79,19 @@ pub const READERS: &[Format] = &[
     (ninja_gaiden_4::looks, ninja_gaiden_4::parse),
     (one_piece_uwr::looks, one_piece_uwr::parse),
     (outlast::looks, outlast::parse),
+    (raven_shield::looks, raven_shield::parse),
     (river_city_ransom::looks, river_city_ransom::parse),
     (sanguo_lizhi_zhuan_2::looks, sanguo_lizhi_zhuan_2::parse),
+    (story_flags::looks, story_flags::parse),
     (sudden_strike_4::looks, sudden_strike_4::parse),
     (thea::looks, thea::parse),
     (theos::looks, theos::parse),
     (vip::looks, vip::parse),
     (virtual_city::looks, virtual_city::parse),
+    (virus_the_game::looks, virus_the_game::parse),
     (walking_dead_si::looks, walking_dead_si::parse),
     (wild_eight::looks, wild_eight::parse),
+    (world_racing::looks, world_racing::parse),
     (xin_shenqi_3::looks, xin_shenqi_3::parse),
 ];
 

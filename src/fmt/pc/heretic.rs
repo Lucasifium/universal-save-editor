@@ -44,7 +44,7 @@ const ARTIFACTS: [&str; 10] = [
 ];
 const WEAPONS: [(&str, usize); 7] =
     [("Ethereal Crossbow", 2), ("Dragon Claw", 3), ("Hellstaff", 4), ("Phoenix Rod", 5), ("Firemace", 6), ("Gauntlets of the Necromancer", 7), ("Elven Wand", 1)];
-const AMMO: [&str; 6] = ["Wand crystals", "Ethereal arrows", "Claw orbs", "Hellstaff runes", "Phoenix orbs", "Mace spheres"];
+const AMMO: [&str; 6] = ["Wand crystals", "Ethereal arrows", "Claw orbs", "Hellstaff runes", "Flame orbs", "Mace spheres"];
 const KEYS: [&str; 3] = ["Yellow key", "Green key", "Blue key"];
 
 fn flags(d: &[u8], at: usize, n: usize) -> bool {
@@ -85,19 +85,19 @@ fn total(d: &mut Vec<u8>) {
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     looks(d).then_some(()).ok_or(ODD)?;
     let mut b = Builder::new(d);
-    b.ranged(&["Hero", tx("Health")], HEALTH, Kind::U32, 1, 200);
-    b.mirror(&["Hero", "Health"], hero(d).ok_or(ODD)?);
-    b.ranged(&["Hero", tx("Armor")], ARMOR, Kind::U32, 0, 200);
+    b.ranged(&["Corvus", tx("Health")], HEALTH, Kind::U32, 1, 200);
+    b.mirror(&["Corvus", "Health"], hero(d).ok_or(ODD)?);
+    b.ranged(&["Corvus", tx("Armor")], ARMOR, Kind::U32, 0, 200);
     let armor = [(tx("No armor").to_string(), 0), (tx("Silver Shield").to_string(), 1), (tx("Enchanted Shield").to_string(), 2)];
-    b.pick(&["Hero", tx("Armor type")], ARMOR_KIND, Kind::U32, &armor);
+    b.pick(&["Corvus", tx("Armor type")], ARMOR_KIND, Kind::U32, &armor);
     for (i, name) in AMMO.into_iter().enumerate() {
         b.ranged(&["Ammo", name], HAS_AMMO + 4 * i, Kind::U32, 0, le32(d, MOST_AMMO + 4 * i).into());
     }
     for (name, i) in WEAPONS {
-        b.tick(&["Weapons", name], OWNED + 4 * i, Kind::U32, 0);
+        b.tick(&["Weapons", name, "Owned"], OWNED + 4 * i, Kind::U32, 0);
     }
     for (i, name) in KEYS.into_iter().enumerate() {
-        b.tick(&["Keys", name], HAS_KEYS + 4 * i, Kind::U32, 0);
+        b.tick(&["Keys", name, "Owned"], HAS_KEYS + 4 * i, Kind::U32, 0);
     }
     for i in 0..SLOTS {
         let at = BAG + 8 * i;
@@ -110,6 +110,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for (i, name) in ["Kills", "Items", "Secrets"].into_iter().enumerate() {
         b.info(&["Save", name], le32(d, KILLS + 4 * i));
     }
+    let title: String = d[..TITLE].iter().take_while(|b| **b != 0).filter(|b| (32..127).contains(*b)).map(|b| char::from(*b)).collect();
+    b.info(&["Save", tx("Title")], title.trim());
     Ok(b.finish(KIND, Checksum::Custom(total)))
 }
 
@@ -120,7 +122,7 @@ fn labels() -> [&'static str; 29] {
         tx("Ring of Invincibility"), tx("Shadowsphere"), tx("Quartz Flask"), tx("Mystic Urn"), tx("Tome of Power"), tx("Torch"),
         tx("Time Bomb of the Ancients"), tx("Morph Ovum"), tx("Wings of Wrath"), tx("Chaos Device"), tx("Ethereal Crossbow"),
         tx("Dragon Claw"), tx("Hellstaff"), tx("Phoenix Rod"), tx("Firemace"), tx("Gauntlets of the Necromancer"), tx("Elven Wand"),
-        tx("Wand crystals"), tx("Ethereal arrows"), tx("Claw orbs"), tx("Hellstaff runes"), tx("Phoenix orbs"), tx("Mace spheres"),
+        tx("Wand crystals"), tx("Ethereal arrows"), tx("Claw orbs"), tx("Hellstaff runes"), tx("Flame orbs"), tx("Mace spheres"),
         tx("Yellow key"), tx("Green key"), tx("Blue key"), tx("Kills"), tx("Items"), tx("Secrets"),
     ]
 }
@@ -153,9 +155,9 @@ mod tests {
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
         assert_eq!(doc.view["Artifacts"]["Tome of Power"], 1);
-        doc.set("/Hero/Health", 200.into()).unwrap();
+        doc.set("/Corvus/Health", 200.into()).unwrap();
         doc.set("/Artifacts/Quartz Flask", 16.into()).unwrap();
-        doc.set("/Weapons/Hellstaff", true.into()).unwrap();
+        doc.set("/Weapons/Hellstaff/Owned", true.into()).unwrap();
         assert!(doc.set("/Ammo/Wand crystals", 101.into()).is_err());
         let out = doc.to_bytes().unwrap();
         assert_eq!((le32(&out, HEALTH), le32(&out, PLAYER_END + 40 + THING_HEALTH), le32(&out, IN_BAG)), (200, 200, 17));

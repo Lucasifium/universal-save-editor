@@ -2,6 +2,39 @@
 
 ## Unreleased
 
+- New game: AGON: The Lost Sword of Toledo (the state of the story).
+- New game: AGON: The Mysterious Codex (the state of the story).
+- New game: And Then There Were None (the state of the story).
+- New game: Auryn Quest (points and unlocked levels).
+- New game: Behind the Frame: The Finest Scenery (colors found and chapters finished).
+- New game: Blood Omen 2 (health and the weapon in hand).
+- New game: Carmageddon II: Carpocalypse Now (credits and upgrades of every saved game).
+- New game: Cold Case Files (the state of the story).
+- New game: Destination: Treasure Island (puzzles and items).
+- New game: Evil Under the Sun (the state of the story).
+- New game: Ghost Recon: Desert Siege (the skills of every soldier).
+- New game: Ghost Recon: Island Thunder (the skills of every soldier).
+- New game: Heretic (health, armor, ammo, weapons, keys and artifacts), from the original .HSG saves or the .dsg saves of Doom Legacy.
+- New game: Mercedes-Benz World Racing (score, cars, tracks and missions).
+- New game: Murder on the Orient Express (the state of the story).
+- New game: Quake II: Ground Zero (armor, ammo and weapons).
+- New game: Quake II: The Reckoning (armor, ammo and weapons).
+- New game: Return to Mysterious Island (health, bonus points, puzzles and items).
+- New game: Sherlock Holmes: The Mystery of the Mummy (the state of the story).
+- New game: Stories Untold (episodes finished).
+- New game: The Moment of Silence (the state of the story).
+- New game: The Secrets of Da Vinci: The Forbidden Manuscript (bonus points, puzzles and items).
+- New game: The SpongeBob SquarePants Movie (the state of the story).
+- New game: The Sum of All Fears (the skills of every soldier).
+- New game: Tom Clancy's Ghost Recon (the skills of every soldier).
+- New game: Tom Clancy's Rainbow Six 3: Raven Shield (the skills of every operative, also in Athena Sword).
+- New game: Tomb Raider: Unfinished Business (medipacks, weapons and ammo).
+- New game: Virus: The Game (the level you play).
+- New game: Voyage: Inspired by Jules Verne (money, puzzles and items).
+- New game: Warcraft II: Beyond the Dark Portal (gold, lumber and oil).
+- New game: World Racing 2 (score, cars, tracks and missions).
+- New game: Zaero (armor, ammo and weapons).
+- Doom II: saves of The Ultimate Doom, Final Doom and the Master Levels made with Doom Legacy open and edit.
 - New game: Secrets of Grindea (money, level, skill points and item counts).
 - New game: MiChangSheng (spirit stones, experience, HP, aptitude and lifespan).
 - New game: Bomb Rush Cyberfunk (reputation in each area, unlocked characters and locked abilities).
@@ -95,7 +128,7 @@
 - Red Dead Redemption 2: PlayStation 4 saves open and edit.
 - Resident Evil 0 and Resident Evil HD Remaster: Switch saves open and edit.
 - Resident Evil 5 and 6: PlayStation 4 saves open and edit.
-- New games: Airline Tycoon First Class, Army of Two (PlayStation 3), Call of Cthulhu: The Wasted Land, City Car Driving 2.0, Conspiracy: Weapons of Mass Destruction, Constantine, Creepy Tale, Dinner With an Owl, Dragon Quest VI (Nintendo DS), Grand Theft Auto: London 1969, Heretic, Hidden & Dangerous 2 (with Sabre Squadron), Hidden Paws, Mayhem Brawler, NASCAR Heat 3, Outlast, Theos: Cities of Myth and V.I.P.
+- New games: Airline Tycoon First Class, Army of Two (PlayStation 3), Call of Cthulhu: The Wasted Land, City Car Driving 2.0, Conspiracy: Weapons of Mass Destruction, Constantine, Creepy Tale, Dinner With an Owl, Dragon Quest VI (Nintendo DS), Grand Theft Auto: London 1969, Hidden & Dangerous 2 (with Sabre Squadron), Hidden Paws, Mayhem Brawler, NASCAR Heat 3, Outlast, Theos: Cities of Myth and V.I.P.
 - New games: 10 Million Pixels, A Juggler's Tale, BIOS, Bright Memory, Cloud Cutter, DC's Justice League: Cosmic Chaos, Deer Hunter: Reloaded, Doors: Paradox, Frontline Zed, Gemini: Heroes Reborn, Hoa, Lego Builder's Journey, Metal Garden, REZ PLZ, Serial Cleaner, Slotbound and The Long Return.
 - New game screens for Antonball Deluxe, Astrea, Clickpocalypse II, Dressmaker, Dustland Delivery, EverSiege, Godzilla: Destroy All Monsters Melee Remastered, Hoop Land, Ikenfell, Invokyr, Pokémon Gamma Emerald, Sonic Project '06, theHunter: Primal, Tidy Up Together and Tunnet, and Bounty of One's gold nuggets.
 - SpongeBob: Battle for Bikini Bottom Rehydrated: a save with no socks yet opens on the game's screen.
