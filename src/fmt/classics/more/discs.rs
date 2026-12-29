@@ -106,6 +106,7 @@ pub fn place<'a>(key: &str, group: &'a str, name: &'a str, column: &'a str) -> O
         ("sol", "Theater bought") => ["Theater", name, "Bought"],
         // There are more Chao than things to know about each.
         ("sa2c", _) if !["Places", "Races", "Races won"].contains(&group) => [group, column, name],
+        ("xml2" | "woc", _) => return brawls::place(key, group, name, column),
         _ => return quests::place(key, group, name, column),
     })
 }

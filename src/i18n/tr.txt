@@ -77557,3 +77557,573 @@ Game screen: Ryo and medals
 
 Game screen: JC Denton's credits, skill points and bioelectric energy
 = Oyun ekranı: JC Denton'ın kredileri, yetenek puanları ve biyoelektrik enerjisi
+
+Boulders cleared
+= Kaldırılan kayalar
+
+Factor Points
+= Faktör puanı
+
+Has a bomb
+= Bombası var
+
+Item number
+= Eşya numarası
+
+Little sisters
+= Küçük kız kardeşler
+
+Madness (100 = 1%)
+= Delilik (100 = %1)
+
+Paragon level
+= Paragon seviyesi
+
+Red Balloons
+= Kırmızı balonlar
+
+World 1 east
+= Dünya 1 doğu
+
+World 1 south
+= Dünya 1 güney
+
+account.dat from a save copied off the console. Normal, Hardcore and seasonal heroes share their currencies in groups of their own. Close the emulator first.
+= Konsoldan kopyalanan kayıttaki account.dat. Normal, Hardcore ve sezon kahramanları para birimlerini kendi gruplarında paylaşır. Önce emülatörü kapatın.
+
+Group 1
+= 1. Grup
+
+Group 2
+= 2. Grup
+
+Group 3
+= 3. Grup
+
+Group 4
+= 4. Grup
+
+Key 1
+= 1. Anahtar
+
+Key 2
+= 2. Anahtar
+
+Key 3
+= 3. Anahtar
+
+0000.bin and the other numbered saves
+= 0000.bin ve diğer numaralı kayıtlar
+
+1-10
+= 1-10
+
+1-2
+= 1-2
+
+1-3
+= 1-3
+
+1-4
+= 1-4
+
+1-5
+= 1-5
+
+1-6
+= 1-6
+
+1-7
+= 1-7
+
+1-8
+= 1-8
+
+1-9
+= 1-9
+
+2-1
+= 2-1
+
+2-2
+= 2-2
+
+2-3
+= 2-3
+
+2-4
+= 2-4
+
+2-5
+= 2-5
+
+2-6
+= 2-6
+
+2-7
+= 2-7
+
+2-8
+= 2-8
+
+3-1
+= 3-1
+
+3-2
+= 3-2
+
+3-3
+= 3-3
+
+3-4
+= 3-4
+
+3-5
+= 3-5
+
+3-6
+= 3-6
+
+3-7
+= 3-7
+
+3-8
+= 3-8
+
+4-1
+= 4-1
+
+4-2
+= 4-2
+
+4-3
+= 4-3
+
+4-4
+= 4-4
+
+4-5
+= 4-5
+
+4-6
+= 4-6
+
+4-7
+= 4-7
+
+4-8
+= 4-8
+
+A decrypted PS4 save, or shadPS4\\user\\savedata\\1\\<CUSA id>
+= Şifresi çözülmüş bir PS4 kaydı ya da shadPS4\\user\\savedata\\1\\<CUSA kimliği>
+
+Charlotta
+= Charlotta
+
+Faria
+= Faria
+
+Game screen: bananas, Banana Coins and red balloons
+= Oyun ekranı: muzlar, muz paraları ve kırmızı balonlar
+
+Game screen: cash and nitro of each player, the experience of every car, the cars you own and the keys found on each track
+= Oyun ekranı: her oyuncunun parası ve nitrosu, her arabanın deneyimi, sahip olduğunuz arabalar ve her pistte bulunan anahtarlar
+
+Game screen: coins, and how many of each thing the backpack and storage hold
+= Oyun ekranı: paralar ve sırt çantası ile depodaki her şeyin adedi
+
+Game screen: each character's level, experience, current HP and SP, the eight stats and mana
+= Oyun ekranı: her karakterin seviyesi, deneyimi, mevcut HP ve SP değeri, sekiz özelliği ve manası
+
+Game screen: essence, the level, experience and stats of all four fighters, materials and food
+= Oyun ekranı: öz, dört savaşçının seviyesi, deneyimi ve özellikleri, malzemeler ve yiyecekler
+
+Game screen: gilt, health and wrath potions, and the points in every skill Death has learned, for every slot
+= Oyun ekranı: altın, sağlık ve gazap iksirleri ve Ölüm’ün öğrendiği her yeteneğin puanı, her yuva için
+
+Game screen: gold, Blood Shards, crafting materials and Greater Rift Keystones, apart for normal, Hardcore and seasonal heroes
+= Oyun ekranı: altın, kan parçaları, üretim malzemeleri ve büyük yarık anahtarları; normal, Hardcore ve sezon kahramanları için ayrı ayrı
+
+Game screen: gold, madness, every character's experience and Factor Points, the bonds, and the growth, fullness and madness of the little sisters
+= Oyun ekranı: altın, delilik, her karakterin deneyimi ve faktör puanı, bağlar ve küçük kız kardeşlerin büyümesi, tokluğu ve deliliği
+
+Game screen: gold, the bank, casino tokens, mini medals, and the level, experience and stats of all six characters
+= Oyun ekranı: altın, banka, kumarhane jetonları, mini madalyalar ve altı karakterin seviyesi, deneyimi ve özellikleri
+
+Game screen: money, stamina, the date, the things in the bag, and the affection and stress of your animals
+= Oyun ekranı: para, dayanıklılık, tarih, çantadaki eşyalar ve hayvanlarınızın sevgisi ile stresi
+
+Game screen: the builder's HP, attack and defence, and how many of each thing the bag and the chest hold
+= Oyun ekranı: inşaatçının HP, saldırı ve savunma değeri ile çanta ve sandıktaki her şeyin adedi
+
+Game screen: the open levels, the level you are on, the boulders cleared and the play time of every slot
+= Oyun ekranı: açık bölümler, bulunduğunuz bölüm, kaldırılan kayalar ve her yuvanın oyun süresi
+
+Game screen: yen, party memory, the ABI, CAM and personality of the party's Digimon, and the items you own
+= Oyun ekranı: yen, ekip belleği, ekipteki Digimonların ABI, CAM ve kişiliği ile sahip olduğunuz eşyalar
+
+Karikaro
+= Karikaro
+
+Laponette
+= Laponette
+
+Minessa
+= Minessa
+
+Slot 1: Skills
+= Slot 1: Yetenekler
+
+Slot 2: Skills
+= Slot 2: Yetenekler
+
+Slot 3: Skills
+= Slot 3: Yetenekler
+
+Slot 4: Skills
+= Slot 4: Yetenekler
+
+save.001 and up
+= save.001 ve sonrakiler
+
+A PlayStation 2 roster, franchise or own team.
+= Bir PlayStation 2 kadrosu, franchise'ı ya da kendi takımın.
+
+A PlayStation 2 roster or dynasty. The save keeps ratings from 0 to 31.
+= Bir PlayStation 2 kadrosu ya da hanedanlığı. Kayıt, değerlendirmeleri 0 ile 31 arasında tutar.
+
+Throw accuracy
+= Pas isabeti
+
+Years pro
+= Profesyonel yıl
+
+Jersey number
+= Forma numarası
+
+Kick return
+= Vuruş dönüşü
+
+Kickers and punters
+= Kicker ve punter oyuncuları
+
+The PlayStation 2 save of a career. Hidden skaters are listed too.
+= Bir kariyerin PlayStation 2 kaydı. Gizli kaykaycılar da listelenir.
+
+Strike
+= Vuruş
+
+Game screen: lives, Wumpa fruit, and the crystals, gems and relics of every level
+= Oyun ekranı: canlar, wumpa meyvesi ve her bölümün kristalleri, mücevherleri ve kalıntıları
+
+Game screen: the career's cash
+= Oyun ekranı: kariyerdeki para
+
+Game screen: every player's ratings, age, years pro, jersey number, height and weight in a roster, franchise or own team
+= Oyun ekranı: bir kadrodaki, franchise'daki ya da kendi takımındaki her oyuncunun değerlendirmeleri, yaşı, profesyonel yılı, forma numarası, boyu ve kilosu
+
+Game screen: every player's ratings, year, jersey number, height and weight in a roster or dynasty
+= Oyun ekranı: bir kadrodaki ya da hanedanlıktaki her oyuncunun değerlendirmeleri, sınıfı, forma numarası, boyu ve kilosu
+
+Game screen: the money of the career, and every skater's stats and points to spend, hidden skaters included
+= Oyun ekranı: kariyerdeki para ve gizliler dahil her kaykaycının özellikleri ile harcanacak puanları
+
+Game screen: the level, stats, skill points and stat points of all 18 heroes
+= Oyun ekranı: 18 kahramanın hepsinin seviyesi, özellikleri, beceri puanları ve özellik puanları
+
+Weight (lb)
+= Ağırlık (lb)
+
+Game screen: items
+= Oyun ekranı: eşyalar
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change items.
+= Bir PlayStation 2 kaydı, hafıza kartında ya da tek dosya olarak dışa aktarılmış. Değiştirilebilenler: eşyalar.
+
+Game screen: every officer's stats and points, weapon experience, items, gold, bodyguard points
+= Oyun ekranı: her subayın nitelikleri ve puanları, silah deneyimi, eşyalar, altın, koruma puanları
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change every officer's stats and points, weapon experience, items, gold, bodyguard points.
+= Bir PlayStation 2 kaydı, hafıza kartında ya da tek dosya olarak dışa aktarılmış. Değiştirilebilenler: her subayın nitelikleri ve puanları, silah deneyimi, eşyalar, altın, koruma puanları.
+
+Game screen: items and stats of the officers you created
+= Oyun ekranı: eşyalar, oluşturulan subayların nitelikleri
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change items and stats of the officers you created.
+= Bir PlayStation 2 kaydı, hafıza kartında ya da tek dosya olarak dışa aktarılmış. Değiştirilebilenler: eşyalar, oluşturulan subayların nitelikleri.
+
+Game screen: every officer's stats and points, items
+= Oyun ekranı: her subayın nitelikleri ve puanları, eşyalar
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change every officer's stats and points, items.
+= Bir PlayStation 2 kaydı, hafıza kartında ya da tek dosya olarak dışa aktarılmış. Değiştirilebilenler: her subayın nitelikleri ve puanları, eşyalar.
+
+Game screen: money, samurai points, weapon stats, and items
+= Oyun ekranı: para, samuray puanları, silah nitelikleri, eşyalar
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change money, samurai points, weapon stats, and items.
+= Bir PlayStation 2 kaydı, hafıza kartında ya da tek dosya olarak dışa aktarılmış. Değiştirilebilenler: para, samuray puanları, silah nitelikleri, eşyalar.
+
+Game screen: life and stats, tablets and scrolls
+= Oyun ekranı: can ve nitelikler, tabletler ve parşömenler
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change life and stats, tablets and scrolls.
+= Bir PlayStation 2 kaydı, hafıza kartında ya da tek dosya olarak dışa aktarılmış. Değiştirilebilenler: can ve nitelikler, tabletler ve parşömenler.
+
+Game screen: gold, health, weapons and shields
+= Oyun ekranı: altın, sağlık, silahlar ve kalkanlar
+
+A PlayStation save, on a memory card or exported as a single file. You can change gold, health, weapons and shields.
+= Bir PlayStation kaydı, hafıza kartında ya da tek dosya olarak dışa aktarılmış. Değiştirilebilenler: altın, sağlık, silahlar ve kalkanlar.
+
+Game screen: lives, coins, levels, clue bottles, vaults and time trials
+= Oyun ekranı: canlar, jetonlar, bölümler, ipucu şişeleri, kasalar ve zamana karşı yarışlar
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change lives, coins, levels, clue bottles, vaults and time trials.
+= Bir PlayStation 2 kaydı, hafıza kartında ya da tek dosya olarak dışa aktarılmış. Değiştirilebilenler: canlar, jetonlar, bölümler, ipucu şişeleri, kasalar ve zamana karşı yarışlar.
+
+Game screen: coins, health and gadget power
+= Oyun ekranı: jetonlar, sağlık ve alet gücü
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change coins, health and gadget power.
+= Bir PlayStation 2 kaydı, hafıza kartında ya da tek dosya olarak dışa aktarılmış. Değiştirilebilenler: jetonlar, sağlık ve alet gücü.
+
+Game screen: coins and challenges
+= Oyun ekranı: jetonlar, meydan okumalar
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change coins and challenges.
+= Bir PlayStation 2 kaydı, hafıza kartında ya da tek dosya olarak dışa aktarılmış. Değiştirilebilenler: jetonlar, meydan okumalar.
+
+Game screen: gella, every character's level, experience, HP and MP, items
+= Oyun ekranı: gella, her karakterin seviyesi, deneyimi, HP'si ve MP'si, eşyalar
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change gella, every character's level, experience, HP and MP, items.
+= Bir PlayStation 2 kaydı, hafıza kartında ya da tek dosya olarak dışa aktarılmış. Değiştirilebilenler: gella, her karakterin seviyesi, deneyimi, HP'si ve MP'si, eşyalar.
+
+Game screen: levels and mission ratings
+= Oyun ekranı: bölümler, görev dereceleri
+
+A PlayStation save, on a memory card or exported as a single file. You can change levels and mission ratings.
+= Bir PlayStation kaydı, hafıza kartında ya da tek dosya olarak dışa aktarılmış. Değiştirilebilenler: bölümler, görev dereceleri.
+
+A PlayStation save, on a memory card or exported as a single file. You can change credits.
+= Bir PlayStation kaydı, hafıza kartında ya da tek dosya olarak dışa aktarılmış. Değiştirilebilenler: krediler.
+
+Game screen: extras, cheats, and unlockables
+= Oyun ekranı: ekstralar, hileler, açılabilir içerik
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change extras, cheats, and unlockables.
+= Bir PlayStation 2 kaydı, hafıza kartında ya da tek dosya olarak dışa aktarılmış. Değiştirilebilenler: ekstralar, hileler, açılabilir içerik.
+
+Game screen: money, every character's level, experience and stats, items, equipment, magic, mana eggs, skills, skill books
+= Oyun ekranı: para, her karakterin seviyesi, deneyimi ve özellikleri, eşyalar, ekipman, büyüler, mana yumurtaları, beceriler, beceri kitapları
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change money, every character's level, experience and stats, items, equipment, magic, mana eggs, skills, skill books.
+= Bir PlayStation 2 kaydı, hafıza kartında ya da tek dosya olarak dışa aktarılmış. Değiştirilebilenler: para, her karakterin seviyesi, deneyimi ve özellikleri, eşyalar, ekipman, büyüler, mana yumurtaları, beceriler, beceri kitapları.
+
+Game screen: ammo of every sub-weapon and enemies defeated
+= Oyun ekranı: her yan silahın cephanesi, yenilen düşmanlar
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change ammo of every sub-weapon and enemies defeated.
+= Bir PlayStation 2 kaydı, hafıza kartında ya da tek dosya olarak dışa aktarılmış. Değiştirilebilenler: her yan silahın cephanesi, yenilen düşmanlar.
+
+Game screen: gil, clan points, the clan's talents, every unit's level and stats, equipment
+= Oyun ekranı: gil, klan puanları, klanın yetenekleri, her birimin seviyesi ve özellikleri, ekipman
+
+The cartridge save, from an emulator. You can change gil, clan points, the clan's talents, every unit's level and stats, equipment.
+= Bir emülatördeki kartuş kaydı. Değiştirilebilenler: gil, klan puanları, klanın yetenekleri, her birimin seviyesi ve özellikleri, ekipman.
+
+Game screen: gil, artifacts, materials, food, and designs
+= Oyun ekranı: gil, eserler, malzemeler, yiyecekler, tasarımlar
+
+A GameCube save (.gci). You can change gil, artifacts, materials, food, and designs.
+= Bir GameCube kaydı (.gci). Değiştirilebilenler: gil, eserler, malzemeler, yiyecekler, tasarımlar.
+
+Game screen: money left to spend, the Crushing difficulty, ammo, and grenades
+= Oyun ekranı: harcanabilir para, Ezici zorluk, cephane, el bombaları
+
+USR-DATA from the save folder, as RPCS3 keeps it. You can change money left to spend, the Crushing difficulty, ammo, and grenades.
+= RPCS3'ün tuttuğu haliyle kayıt klasöründeki USR-DATA. Değiştirilebilenler: harcanabilir para, Ezici zorluk, cephane, el bombaları.
+
+A Dreamcast save (.vms or .dci). You can change gold.
+= Bir Dreamcast kaydı (.vms veya .dci). Değiştirilebilenler: altın.
+
+Game screen: health and VFX gauge, V-Boomerangs and bombs
+= Oyun ekranı: sağlık ve VFX göstergesi, V-Bumeranglar ve bombalar
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change health and VFX gauge, V-Boomerangs and bombs.
+= Bir PlayStation 2 kaydı, hafıza kartında ya da tek dosya olarak dışa aktarılmış. Değiştirilebilenler: sağlık ve VFX göstergesi, V-Bumeranglar ve bombalar.
+
+Game screen: gold, attribute points, strength, intelligence, dexterity and stamina, health and mana
+= Oyun ekranı: altın, nitelik puanları, güç, zekâ, çeviklik ve dayanıklılık, sağlık ve mana
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change gold, attribute points, strength, intelligence, dexterity and stamina, health and mana.
+= Bir PlayStation 2 kaydı, hafıza kartında ya da tek dosya olarak dışa aktarılmış. Değiştirilebilenler: altın, nitelik puanları, güç, zekâ, çeviklik ve dayanıklılık, sağlık ve mana.
+
+Bodyguards
+= Korumalar
+
+Created officers
+= Oluşturulan subaylar
+
+Icol
+= Icol
+
+Max icol
+= Azami icol
+
+Slide
+= Kayma
+
+Charging dash
+= Hücum koşusu
+
+Tablets and scrolls
+= Tabletler ve parşömenler
+
+Health in life bottles
+= Can şişelerindeki sağlık
+
+Room in life bottles
+= Can şişelerinin kapasitesi
+
+Weapons and shields
+= Silahlar ve kalkanlar
+
+Lucky horseshoe
+= Uğurlu at nalı
+
+Time trials beaten
+= Kazanılan zamana karşı yarışlar
+
+Clue bottles
+= İpucu şişeleri
+
+Tide of Terror
+= Tide of Terror
+
+Sunset Snake Eyes
+= Sunset Snake Eyes
+
+Vicious Voodoo
+= Vicious Voodoo
+
+Fire in the Sky
+= Fire in the Sky
+
+The Cold Heart of Hate
+= The Cold Heart of Hate
+
+Gadget power
+= Alet gücü
+
+Films
+= Filmler
+
+Models
+= Modeller
+
+Renders
+= Render görselleri
+
+Concept art
+= Konsept çizimleri
+
+Series links
+= Dizi bağlantıları
+
+Outtakes
+= Kamera arkası hataları
+
+Invincibility
+= Yenilmezlik
+
+Full missiles
+= Tam füze
+
+Wingman options
+= Kanat adamı seçenekleri
+
+Unlockables
+= Açılabilir içerik
+
+Mana eggs
+= Mana yumurtaları
+
+Skill books
+= Beceri kitapları
+
+INI
+= INI
+
+Special EXP
+= Özel deneyimi
+
+Magic EXP
+= Büyü deneyimi
+
+Skill EXP
+= Beceri deneyimi
+
+Special, magic and skill levels
+= Özel, büyü ve beceri seviyeleri
+
+Jehuty
+= Jehuty
+
+Current sub-weapon
+= Geçerli yan silah
+
+Teamwork
+= Takım çalışması
+
+Slot 1: artifacts
+= Yuva 1: eserler
+
+Slot 1: designs
+= Yuva 1: tasarımlar
+
+Slot 2: artifacts
+= Yuva 2: eserler
+
+Slot 2: designs
+= Yuva 2: tasarımlar
+
+Slot 3: artifacts
+= Yuva 3: eserler
+
+Slot 3: designs
+= Yuva 3: tasarımlar
+
+Slot 4: artifacts
+= Yuva 4: eserler
+
+Slot 4: designs
+= Yuva 4: tasarımlar
+
+Crushing difficulty
+= Ezici zorluk
+
+In hand
+= Elde
+
+Ammo of the weapon on the left
+= Soldaki silahın cephanesi
+
+Ammo of the weapon on the right
+= Sağdaki silahın cephanesi
+
+Joe
+= Joe
+
+V-Boomerangs
+= V-Bumeranglar
+
+Take 2
+= Take 2
+
+VFX gauge
+= VFX göstergesi
+
+Max VFX gauge
+= Azami VFX göstergesi

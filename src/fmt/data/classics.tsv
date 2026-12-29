@@ -9785,3 +9785,122 @@ rotk	Left to spend	Faramir	44C	0	whole	0	9999999
 tfu	Status	Force points	105C	0	u32	0	100000000	
 revenge	Status	Rank	17C	0	u32	1	11	
 revenge	Status	Completion	188	0	u32	0	100	
+=woc.relics	0:None	1:Sapphire	3:Gold	7:Platinum
+xml2	Heroes	Level	C	0	u8	1	99	
+xml2	Heroes	Strike	0	0	u8	0	99	
+xml2	Heroes	Speed	1	0	u8	0	99	
+xml2	Heroes	Body	2	0	u8	0	99	
+xml2	Heroes	Focus	3	0	u8	0	99	
+xml2	Heroes	Skill points	8	0	u16	0	999	
+xml2	Heroes	Stat points	A	0	u16	0	999	
+woc	Status	Lives	3FC	0	u8	0	99	
+woc	Status	Wumpa fruit	3FD	0	u8	0	99	
+woc	Crystal	Eskimo Roll	28	0	b3	0	1	
+woc	Crystal	Crash and Burn	44	0	b3	0	1	
+woc	Crystal	H2 Oh No	60	0	b3	0	1	
+woc	Crystal	Smokey and the Bandicoot	7C	0	b3	0	1	
+woc	Crystal	Compactor Reactor	98	0	b3	0	1	
+woc	Crystal	Avalanche	B4	0	b3	0	1	
+woc	Crystal	Coral Canyon	D0	0	b3	0	1	
+woc	Crystal	Arctic Antics	EC	0	b3	0	1	
+woc	Crystal	Jungle Rumble	108	0	b3	0	1	
+woc	Crystal	The Gauntlet	140	0	b3	0	1	
+woc	Crystal	Bamboozled	15C	0	b3	0	1	
+woc	Crystal	Banzai Bonsai	178	0	b3	0	1	
+woc	Crystal	Tornado Alley	194	0	b3	0	1	
+woc	Crystal	Tsunami	1B0	0	b3	0	1	
+woc	Crystal	Fahrenheit Frenzy	1CC	0	b3	0	1	
+woc	Crystal	Medieval Madness	1E8	0	b3	0	1	
+woc	Crystal	Wizards and Lizards	204	0	b3	0	1	
+woc	Crystal	That Sinking Feeling	220	0	b3	0	1	
+woc	Crystal	Gold Rush	23C	0	b3	0	1	
+woc	Crystal	Droid Void	258	0	b3	0	1	
+woc	Crystal	Crashteroids	300	0	b3	0	1	
+woc	Crystal	Weathering Heights	370	0	b3	0	1	
+woc	Crystal	Crate Balls of Fire	38C	0	b3	0	1	
+woc	Crystal	Cortex Vortex	3C4	0	b3	0	1	
+woc	Crystal	Sea Shell Shenanigans	3E0	0	b3	0	1	
+woc	Clear gem	Eskimo Roll	28	0	b4	0	1	
+woc	Clear gem	Crash and Burn	44	0	b4	0	1	
+woc	Clear gem	H2 Oh No	60	0	b4	0	1	
+woc	Clear gem	Smokey and the Bandicoot	7C	0	b4	0	1	
+woc	Clear gem	Compactor Reactor	98	0	b4	0	1	
+woc	Clear gem	Avalanche	B4	0	b4	0	1	
+woc	Clear gem	Coral Canyon	D0	0	b4	0	1	
+woc	Clear gem	Arctic Antics	EC	0	b4	0	1	
+woc	Clear gem	Jungle Rumble	108	0	b4	0	1	
+woc	Clear gem	Force of Nature	124	0	b4	0	1	
+woc	Clear gem	The Gauntlet	140	0	b4	0	1	
+woc	Clear gem	Bamboozled	15C	0	b4	0	1	
+woc	Clear gem	Banzai Bonsai	178	0	b4	0	1	
+woc	Clear gem	Tornado Alley	194	0	b4	0	1	
+woc	Clear gem	Tsunami	1B0	0	b4	0	1	
+woc	Clear gem	Fahrenheit Frenzy	1CC	0	b4	0	1	
+woc	Clear gem	Medieval Madness	1E8	0	b4	0	1	
+woc	Clear gem	Wizards and Lizards	204	0	b4	0	1	
+woc	Clear gem	That Sinking Feeling	220	0	b4	0	1	
+woc	Clear gem	Gold Rush	23C	0	b4	0	1	
+woc	Clear gem	Droid Void	258	0	b4	0	1	
+woc	Clear gem	Crashteroids	300	0	b4	0	1	
+woc	Clear gem	Drain Damage	31C	0	b4	0	1	
+woc	Clear gem	Ghost Town	338	0	b4	0	1	
+woc	Clear gem	Ice Station Bandicoot	354	0	b4	0	1	
+woc	Clear gem	Weathering Heights	370	0	b4	0	1	
+woc	Clear gem	Crate Balls of Fire	38C	0	b4	0	1	
+woc	Clear gem	Solar Bowler	3A8	0	b4	0	1	
+woc	Clear gem	Cortex Vortex	3C4	0	b4	0	1	
+woc	Clear gem	Sea Shell Shenanigans	3E0	0	b4	0	1	
+woc	Second gem	Compactor Reactor	98	0	b5	0	1	
+woc	Second gem	Avalanche	B4	0	b5	0	1	
+woc	Second gem	Force of Nature	124	0	b5	0	1	
+woc	Second gem	Banzai Bonsai	178	0	b5	0	1	
+woc	Second gem	Tsunami	1B0	0	b5	0	1	
+woc	Second gem	Droid Void	258	0	b5	0	1	
+woc	Second gem	Drain Damage	31C	0	b5	0	1	
+woc	Second gem	Ghost Town	338	0	b5	0	1	
+woc	Second gem	Ice Station Bandicoot	354	0	b5	0	1	
+woc	Second gem	Solar Bowler	3A8	0	b5	0	1	
+woc	Second gem	Cortex Vortex	3C4	0	b5	0	1	
+woc	Colored gem	Crash and Burn	44	0	b6	0	1	
+woc	Colored gem	Arctic Antics	ED	0	b0	0	1	
+woc	Colored gem	The Gauntlet	141	0	b2	0	1	
+woc	Colored gem	Wizards and Lizards	204	0	b7	0	1	
+woc	Colored gem	Gold Rush	23D	0	b1	0	1	
+woc	Relic	Eskimo Roll	28	0	n0.3	0	7	woc.relics
+woc	Relic	Crash and Burn	44	0	n0.3	0	7	woc.relics
+woc	Relic	H2 Oh No	60	0	n0.3	0	7	woc.relics
+woc	Relic	Smokey and the Bandicoot	7C	0	n0.3	0	7	woc.relics
+woc	Relic	Compactor Reactor	98	0	n0.3	0	7	woc.relics
+woc	Relic	Avalanche	B4	0	n0.3	0	7	woc.relics
+woc	Relic	Coral Canyon	D0	0	n0.3	0	7	woc.relics
+woc	Relic	Arctic Antics	EC	0	n0.3	0	7	woc.relics
+woc	Relic	Jungle Rumble	108	0	n0.3	0	7	woc.relics
+woc	Relic	Force of Nature	124	0	n0.3	0	7	woc.relics
+woc	Relic	The Gauntlet	140	0	n0.3	0	7	woc.relics
+woc	Relic	Bamboozled	15C	0	n0.3	0	7	woc.relics
+woc	Relic	Banzai Bonsai	178	0	n0.3	0	7	woc.relics
+woc	Relic	Tornado Alley	194	0	n0.3	0	7	woc.relics
+woc	Relic	Tsunami	1B0	0	n0.3	0	7	woc.relics
+woc	Relic	Fahrenheit Frenzy	1CC	0	n0.3	0	7	woc.relics
+woc	Relic	Medieval Madness	1E8	0	n0.3	0	7	woc.relics
+woc	Relic	Wizards and Lizards	204	0	n0.3	0	7	woc.relics
+woc	Relic	That Sinking Feeling	220	0	n0.3	0	7	woc.relics
+woc	Relic	Gold Rush	23C	0	n0.3	0	7	woc.relics
+woc	Relic	Droid Void	258	0	n0.3	0	7	woc.relics
+woc	Relic	Crashteroids	300	0	n0.3	0	7	woc.relics
+woc	Relic	Drain Damage	31C	0	n0.3	0	7	woc.relics
+woc	Relic	Ghost Town	338	0	n0.3	0	7	woc.relics
+woc	Relic	Ice Station Bandicoot	354	0	n0.3	0	7	woc.relics
+woc	Relic	Weathering Heights	370	0	n0.3	0	7	woc.relics
+woc	Relic	Crate Balls of Fire	38C	0	n0.3	0	7	woc.relics
+woc	Relic	Solar Bowler	3A8	0	n0.3	0	7	woc.relics
+woc	Relic	Cortex Vortex	3C4	0	n0.3	0	7	woc.relics
+woc	Relic	Sea Shell Shenanigans	3E0	0	n0.3	0	7	woc.relics
+woc	Status	Boss 1 beaten	275	0	b3	0	1	
+woc	Status	Boss 2 beaten	291	0	b3	0	1	
+woc	Status	Boss 3 beaten	2AD	0	b3	0	1	
+woc	Status	Boss 4 beaten	2C9	0	b3	0	1	
+woc	Status	Boss 5 beaten	2E5	0	b3	0	1	
+ffny	Status	Money	70	0	u32	0	99999999	
+ffny	Status	Development points	78	0	u32	0	99999999	
+fnr3	Status	Cash	1A8	0	u32	0	99999999	

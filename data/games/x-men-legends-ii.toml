@@ -1,0 +1,11 @@
+name = "X-Men Legends II: Rise of Apocalypse"
+tab = "Heroes"
+accent = [230, 190, 40]
+kind = "X-Men Legends II save"
+markers = []
+subtitle = "The PlayStation 2 save."
+
+[[tables]]
+title = "Heroes"
+path = "/Heroes"
+cols = [["Level", "/Level"], ["Strike", "/Strike"], ["Speed", "/Speed"], ["Body", "/Body"], ["Focus", "/Focus"], ["Skill points", "/Skill points"], ["Stat points", "/Stat points"]]
