@@ -196,6 +196,8 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("ReStory: Chill Electronics Repairs", "simulation"),
     ("StarRupture", "survival"),
     ("ENDER MAGNOLIA: Bloom in the Mist", "action"),
+    ("Naruto Shippuden: Ultimate Ninja Storm 3 Full Burst", "action"),
+    ("Naruto Shippuden: Ultimate Ninja Storm Revolution", "action"),
     ("Naruto to Boruto: Shinobi Striker", "action"),
     ("HASTE: Broken Worlds", "action"),
     ("Chrono Ark", "rpg"),

@@ -1173,6 +1173,8 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Naninovel games | *Story*: the story's numbers, flags and text variables with a filter, and what the game's own parts keep. *Shared file (`GlobalSave`)*: unlocked pictures and endings one by one or all at once. |
 | Napoleon: Total War | *Nation*: every nation's treasury, the men and experience of your units, and your research points. |
 | Narita Boy | *Abilities*: health, every ability and the keys you carry in all three slots. |
+| Naruto Shippuden: Ultimate Ninja Storm 3 Full Burst | *Ninja*: your Ryo, from `storm3.s` or `storm3trilogy.S`. |
+| Naruto Shippuden: Ultimate Ninja Storm Revolution | *Ninja*: your Ryo and medals, from `stormr.s`. |
 | Naruto to Boruto: Shinobi Striker | *Ninja*: the scrolls of each grade and your rank points, from `Customize_v002.sav`. |
 | NASCAR Heat 3 | *Career*: career money, fans, cars and team, and the wins and races, from `savedata0_y0.dat` and `savedata0_ag.dat`. |
 | NBA 2K Playgrounds 2 | *Player*: Baller Bucks, Golden Bucks and experience. |

@@ -76580,3 +76580,17 @@ Game screen: money and items
 
 Game screen: toilet paper and premium coins
 = 게임 화면: 화장지와 프리미엄 코인
+
+# src/fmt/pc/naruto_storm.rs
+
+storm3.s or storm3trilogy.S from Steam\userdata\<account>\234670\remote. Your Ryo. Close the game first.
+= Steam\userdata\<account>\234670\remote의 storm3.s 또는 storm3trilogy.S. 료. 먼저 게임을 종료하세요.
+
+stormr.s from Steam\userdata\<account>\272510\remote. Your Ryo and medals. Close the game first.
+= Steam\userdata\<account>\272510\remote의 stormr.s. 료와 메달. 먼저 게임을 종료하세요.
+
+Game screen: Ryo
+= 게임 화면: 료
+
+Game screen: Ryo and medals
+= 게임 화면: 료와 메달

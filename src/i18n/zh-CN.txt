@@ -76610,3 +76610,17 @@ Game screen: money and items
 
 Game screen: toilet paper and premium coins
 = 游戏界面：卫生纸和高级货币
+
+# src/fmt/pc/naruto_storm.rs
+
+storm3.s or storm3trilogy.S from Steam\userdata\<account>\234670\remote. Your Ryo. Close the game first.
+= Steam\userdata\<account>\234670\remote 中的 storm3.s 或 storm3trilogy.S。你的两。请先关闭游戏。
+
+stormr.s from Steam\userdata\<account>\272510\remote. Your Ryo and medals. Close the game first.
+= Steam\userdata\<account>\272510\remote 中的 stormr.s。你的两和奖牌。请先关闭游戏。
+
+Game screen: Ryo
+= 游戏画面：两
+
+Game screen: Ryo and medals
+= 游戏画面：两和奖牌

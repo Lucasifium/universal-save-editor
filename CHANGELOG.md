@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- New game: Naruto Shippuden: Ultimate Ninja Storm 3 Full Burst (Ryo).
+- New game: Naruto Shippuden: Ultimate Ninja Storm Revolution (Ryo and medals).
 - New game: Aporia: Beyond the Valley (the energy of the vial).
 - New game: Codename: Iceman (score and carried items).
 - New game: Commander Keen: Invasion of the Vorticons (lives, ammo, score, ship parts and finished levels).

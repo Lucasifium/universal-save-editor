@@ -76613,3 +76613,17 @@ Game screen: money and items
 
 Game screen: toilet paper and premium coins
 = Tela do jogo: papel higiênico e moedas premium
+
+# src/fmt/pc/naruto_storm.rs
+
+storm3.s or storm3trilogy.S from Steam\userdata\<account>\234670\remote. Your Ryo. Close the game first.
+= storm3.s ou storm3trilogy.S de Steam\userdata\<account>\234670\remote. Seus ryo. Feche o jogo primeiro.
+
+stormr.s from Steam\userdata\<account>\272510\remote. Your Ryo and medals. Close the game first.
+= stormr.s de Steam\userdata\<account>\272510\remote. Seus ryo e medalhas. Feche o jogo primeiro.
+
+Game screen: Ryo
+= Tela do jogo: ryo
+
+Game screen: Ryo and medals
+= Tela do jogo: ryo e medalhas
