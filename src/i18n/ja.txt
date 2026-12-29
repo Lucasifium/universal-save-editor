@@ -81964,6 +81964,45 @@ High scores 10
 Game screen: the scores in all ten high score tables
 = ゲーム画面:全10種類のハイスコア表のスコア
 
+Matchsticks
+= マッチ
+
+Gold hearts
+= 金のハート
+
+Bubbles popped
+= 割った泡
+
+Firecrackers collected
+= 集めた爆竹
+
+Comic {0}
+= コミック{0}
+
+Movie {0}
+= ムービー{0}
+
+Photo {0}
+= 写真{0}
+
+A saved game from the game's save folder. Money, items, and the experience, health and stats of your heroes. Close the game first.
+= ゲームのセーブフォルダーにあるセーブデータ。所持金、アイテム、そしてヒーローの経験値、体力、能力値。先にゲームを終了してください。
+
+Prince
+= 王子
+
+Champion {0}
+= チャンピオン{0}
+
+Troop {0}
+= 部隊{0}
+
+Horse {0}
+= 馬{0}
+
+Officer {0}
+= 武将{0}
+
 Game screen: essence to spend and relics. Talents and ammo are shown
 = ゲーム画面: 使えるエッセンスとレリック。タレントと弾薬は表示のみ
 

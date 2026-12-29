@@ -41,3 +41,4 @@ title = "Inventory"
 path = "/CharacterSaveData/Inventory"
 name = ["/ItemDataTable/RowName"]
 cols = [["Count", "/ChangeableData/CurrentStack"]]
+only = ["!None"]
