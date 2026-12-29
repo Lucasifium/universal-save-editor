@@ -72183,8 +72183,8 @@ release_state.txt and the other state files from the game's dialogic saves folde
 Coins (chapter 2)
 = コイン（第2章）
 
-progressdata.json from the game's save folder. Levels finished, stars and plush toys. Close the game first.
-= ゲームのセーブフォルダー内 progressdata.json。クリアしたレベル、星、ぬいぐるみ。先にゲームを終了してください。
+progressdata.json from the game's save folder. Levels finished and plush toys. Close the game first.
+= ゲームのセーブフォルダー内 progressdata.json。クリアしたレベルとぬいぐるみ。先にゲームを終了してください。
 
 Plush toys
 = ぬいぐるみ
@@ -76902,6 +76902,258 @@ Game screen: money and items
 
 Game screen: toilet paper and premium coins
 = ゲーム画面：トイレットペーパーとプレミアムコイン
+
+Medals, sound and ranking. Close the emulator first.
+= メダル、サウンド、ランキング。先にエミュレーターを閉じてください。
+
+save0.dat to save2.dat, one file per slot. E-tickets, health, paint, thinner and sketches. Close the emulator first.
+= save0.dat から save2.dat まで、スロットごとに1ファイル。Eチケット、体力、ペイント、うすめ液、スケッチ。先にエミュレーターを閉じてください。
+
+autosave.lcgolsave. Levels, weapons, artifacts and relics. What is equipped can't be taken away. Close the game first.
+= autosave.lcgolsave。レベル、武器、アーティファクト、レリック。装備中のものは外せません。先にゲームを閉じてください。
+
+Game screen: the cleared planets and medals of the normal and expert games, sound options and the ranking
+= ゲーム画面: 通常とエキスパートのクリア済みの惑星とメダル、サウンド設定、ランキング
+
+Game screen: e-tickets, health, paint, thinner and sketches
+= ゲーム画面: Eチケット、体力、ペイント、うすめ液、スケッチ
+
+Game screen: levels, weapons, artifacts and relics
+= ゲーム画面: レベル、武器、アーティファクト、レリック
+
+Planets
+= 惑星
+
+Expert cleared
+= エキスパートのクリア
+
+Expert medal
+= エキスパートのメダル
+
+Voice volume
+= ボイスの音量
+
+1st copy
+= 1個目
+
+2nd copy
+= 2個目
+
+Steam\\userdata\\<id>\\35150\\remote (older installs: 35130)
+= Steam\\userdata\\<id>\\35150\\remote (古いインストール: 35130)
+
+save0.dat to save2.dat (one file per slot)
+= save0.dat から save2.dat（スロットごとに1ファイル）
+
+save.bin from the game's save folder. Vehicles, cups and online points. Close the emulator first.
+= ゲームのセーブフォルダーにある save.bin。マシン、カップ、オンラインポイント。先にエミュレーターを閉じてください。
+
+Subsonic
+= サブソニック
+
+Supersonic
+= スーパーソニック
+
+Hypersonic
+= ハイパーソニック
+
+The file DictStr from the game's save folder. The skins of every fighter. Close the emulator first.
+= ゲームのセーブフォルダーにある DictStr ファイル。各ファイターのスキン。先にエミュレーターを閉じてください。
+
+Skin 1
+= スキン1
+
+Skin 2
+= スキン2
+
+Skin 3
+= スキン3
+
+Skin 4
+= スキン4
+
+The decrypted game0 (one file per save). Gil, crystal points, items, atmaliths and materials.
+= 復号した game0（セーブごとに1ファイル）。ギル、クリスタルポイント、アイテム、アトマライト、素材。
+
+Crystal Points
+= クリスタルポイント
+
+Sets every material to 99, the most the game keeps of each.
+= すべての素材を、ゲームで持てる上限の99にします。
+
+Sets every material to 999, the most the game keeps of each.
+= すべての素材を、ゲームで持てる上限の999にします。
+
+Atmaliths
+= アトマライト
+
+The file progession from the game's save folder. The puzzle pieces found on every track. Close the emulator first.
+= ゲームのセーブフォルダーにある progession ファイル。各コースで見つけたパズルのピース。先にエミュレーターを閉じてください。
+
+Puzzle piece 1
+= パズルのピース1
+
+Puzzle piece 2
+= パズルのピース2
+
+Puzzle piece 3
+= パズルのピース3
+
+A .vms or .dci file from a Dreamcast memory card. Cash, lives, health and ammo of each saved game. Close the emulator first.
+= ドリームキャストのメモリーカードから取り出した .vms か .dci ファイル。各セーブの所持金、残機、体力、弾薬。先にエミュレーターを閉じてください。
+
+data0001.bin and the files beside it, from a decrypted save. Precious gems, open mining sites and the volumes.
+= 復号したセーブの data0001.bin と並んでいるファイル。プレシャスジェム、開放した採掘場、音量。
+
+Mining sites
+= 採掘場
+
+A .vms or .dci file from a Dreamcast memory card. The player's bankroll. Close the emulator first.
+= ドリームキャストのメモリーカードから取り出した .vms か .dci ファイル。プレイヤーの手持ち資金。先にエミュレーターを閉じてください。
+
+Bankroll
+= 手持ち資金
+
+Cents
+= セント
+
+zmha.bin from the game's save folder. Rupees, characters and materials. Close the emulator first.
+= ゲームのセーブフォルダーにある zmha.bin。ルピー、キャラクター、素材。先にエミュレーターを閉じてください。
+
+The decrypted zmha.bin of version 1.6 of the game. Rupees, characters and materials.
+= ゲームのバージョン1.6の復号した zmha.bin。ルピー、キャラクター、素材。
+
+APP.BIN from the game's save folder. Rupees, characters, materials and the item cards of the adventure maps. Close the emulator first.
+= ゲームのセーブフォルダーにある APP.BIN。ルピー、キャラクター、素材、アドベンチャーマップのアイテムカード。先にエミュレーターを閉じてください。
+
+Adventure Map
+= アドベンチャーマップ
+
+Master Quest Map
+= マスタークエストマップ
+
+Twilight Map
+= トワイライトマップ
+
+Termina Map
+= タルミナマップ
+
+STATE from the save's folder. The experience points Cole can spend on powers. Close the emulator first.
+= セーブのフォルダーにある STATE。コールが能力に使える経験値。先にエミュレーターを閉じてください。
+
+The file SaveData from the game's save folder. Story mode, the Lost Chapter and party mode. Close the emulator first.
+= ゲームのセーブフォルダーにある SaveData ファイル。ストーリーモード、ロストチャプター、パーティーモード。先にエミュレーターを閉じてください。
+
+Beat Points
+= ビートポイント
+
+Story mode completed
+= ストーリーモードクリア
+
+Lost Chapter completed
+= ロストチャプタークリア
+
+Party mode unlocked
+= パーティーモード解放
+
+data0000.bin and the files beside it, from a decrypted save. The supplies of your base.
+= 復号したセーブの data0000.bin と並んでいるファイル。鎮守府の資源と資材。
+
+Bauxite
+= ボーキサイト
+
+Instant construction
+= 高速建造材
+
+Instant repair
+= 高速修復材
+
+Development material
+= 開発資材
+
+Improvement material
+= 改修資材
+
+Furniture coins
+= 家具コイン
+
+Strategy points
+= 戦略ポイント
+
+Kingdom Hearts HD 1.5+2.5 ReMIX (PlayStation 4): one save slot of the file, the same save as the PlayStation 2 Final Mix. Pick another slot from the archive's list.
+= Kingdom Hearts HD 1.5+2.5 ReMIX（PlayStation 4）：ファイル内のセーブスロット1つで、PlayStation 2 のファイナル ミックスと同じセーブです。別のスロットはアーカイブの一覧から選びます。
+
+Game screen: vehicles, the cups of every league and online points
+= ゲーム画面：マシン、各リーグのカップ、オンラインポイント
+
+Game screen: the four skins of every fighter
+= ゲーム画面：各ファイターの4つのスキン
+
+Game screen: gil, crystal points, items, atmaliths and all 310 materials with a Max crafting materials button
+= ゲーム画面：ギル、クリスタルポイント、アイテム、アトマライト、全310種の素材（「クラフト素材を最大に」ボタン付き）
+
+Game screen: the puzzle pieces found on every track
+= ゲーム画面：各コースで見つけたパズルのピース
+
+Game screen: cash, lives, health and ammo of each saved game
+= ゲーム画面：各セーブの所持金、残機、体力、弾薬
+
+Game screen: precious gems, open mining sites and volumes
+= ゲーム画面：プレシャスジェム、開放した採掘場、音量
+
+Game screen: which scenes are unlocked, on hard as well, and the high scores
+= ゲーム画面：解放したシーン（ハードを含む）とハイスコア
+
+Game screen: a player's bankroll
+= ゲーム画面：プレイヤーの手持ち資金
+
+Game screen: rupees, every character's level and experience, all materials with a Max crafting materials button, and the item cards of the four adventure maps
+= ゲーム画面：ルピー、各キャラクターのレベルと経験値、全素材（「クラフト素材を最大に」ボタン付き）、4つのアドベンチャーマップのアイテムカード
+
+Cemu keeps it in mlc01\\usr\\save\\00050000, in a folder for the game and one for each user
+= Cemu では mlc01\\usr\\save\\00050000 の、ゲームごと、ユーザーごとのフォルダーにあります
+
+Game screen: rupees, the level and experience of all 29 characters, and all 102 materials with a Max crafting materials button
+= ゲーム画面：ルピー、全29キャラクターのレベルと経験値、全102種の素材（「クラフト素材を最大に」ボタン付き）
+
+Game screen: rupees, the level and experience of all 29 characters, and all 102 materials with a Max crafting materials button (saves of version 1.6)
+= ゲーム画面：ルピー、全29キャラクターのレベルと経験値、全102種の素材（「クラフト素材を最大に」ボタン付き）（バージョン1.6のセーブ）
+
+Game screen: experience points to spend on powers
+= ゲーム画面：能力に使う経験値
+
+Game screen: story mode, the Lost Chapter and party mode
+= ゲーム画面：ストーリーモード、ロストチャプター、パーティーモード
+
+Game screen: fuel, ammunition, steel, bauxite and the construction, repair, development and improvement materials
+= ゲーム画面：燃料、弾薬、鋼材、ボーキサイト、高速建造材、高速修復材、開発資材、改修資材
+
+Game screen: munny, difficulty, magic levels, party members and the stock of every item in each save slot of Kingdom Hearts Final Mix and Kingdom Hearts II Final Mix
+= ゲーム画面：キングダム ハーツ ファイナル ミックスとキングダム ハーツII ファイナル ミックスの各セーブスロットのマニー、難易度、魔法レベル、パーティメンバー、全アイテムの所持数
+
+SAVE0.DAT (every slot in one file)
+= SAVE0.DAT（全スロットが1つのファイル）
+
+save.bin (title id 01009510001CA000)
+= save.bin（タイトルID 01009510001CA000）
+
+DictStr (title id 01002F600C684000)
+= DictStr（タイトルID 01002F600C684000）
+
+zmha.bin (title id 0100AE00096EA000)
+= zmha.bin（タイトルID 0100AE00096EA000）
+
+SaveData (title id 0100830008426000)
+= SaveData（タイトルID 0100830008426000）
+
+game0 and up
+= game0以降
+
+data0001.bin and up
+= data0001.bin以降
+
+data0000.bin and up
+= data0000.bin以降
 
 Game screen: the player's name, the campaign difficulty, and the best score and number of plays of every mission
 = ゲーム画面：プレイヤーの名前、キャンペーンの難易度、各ミッションのベストスコアとプレイ回数

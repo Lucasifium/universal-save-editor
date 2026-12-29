@@ -1,0 +1,15 @@
+name = "inFAMOUS (PS3, emulator saves)"
+tab = "Cole"
+accent = [80, 130, 220]
+kind = "inFAMOUS save"
+markers = []
+subtitle = "STATE from the save's folder. The experience points Cole can spend on powers. Close the emulator first."
+tiles = [
+    ["Experience points", "/Player/Experience points"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Experience points", "/Player/Experience points"],
+]

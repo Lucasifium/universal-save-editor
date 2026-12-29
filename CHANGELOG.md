@@ -7,10 +7,8 @@
 - New game: Armored Core 2 (PlayStation 2) (credits, arena rank, and sorties and arena victories).
 - New game: Armored Core 2: Another Age (PlayStation 2) (credits and sorties).
 - New game: Armored Core: Master of Arena (PlayStation) (credits).
-- New game: Battlestations: Pacific (difficulty, and the best score of every mission).
 - New game: Breath of Fire: Dragon Quarter (PlayStation 2) (zenny, party experience, the D-Counter, and the level and stats of every character).
 - New game: Bujingai: The Forsaken City (PlayStation 2) (the level of Lau Wong's swords, health, spells and defense).
-- New game: Clutch (money).
 - New game: Cool Boarders 2001 (PlayStation 2) (the speed, jumping, strength and stamina of every rider).
 - New game: Crash Bandicoot 2: Cortex Strikes Back (PlayStation) (the lives of each slot).
 - New game: Dance Dance Revolution SuperNOVA (PlayStation 2) (the shop points).
@@ -21,6 +19,26 @@
 - New game: Kingdom Hearts Re:coded (DS, emulator saves) (munny and Bug:Removers).
 - New game: Klonoa 2: Lunatea's Veil (PlayStation 2) (the Phantomile stones and dolls of every vision).
 - New game: Kurukuru Kururin (GBA, emulator saves) (the rank, difficulty, extra levels, and the shape and paint of the Helirin).
+- New game: Lara Croft and the Guardian of Light (levels, weapons, artifacts and relics).
+- New screen: Star Fox 64 for the Nintendo 64 (planets, medals and sound options).
+- New screen: Disney Epic Mickey for the Wii (e-tickets, health, paint, thinner and sketches).
+- New console game: Hyrule Warriors (rupees, characters, materials and adventure map items).
+- New console game: Hyrule Warriors: Definitive Edition (rupees, characters and materials).
+- New console game: Hyrule Warriors Legends (rupees, characters and materials).
+- New console game: Final Fantasy Explorers (gil, crystal points, items, atmaliths and materials).
+- New console game: Grand Theft Auto 2 on the Dreamcast (cash, lives, health and ammo).
+- New console game: Hoyle Casino on the Dreamcast (bankroll).
+- New console game: inFAMOUS (experience points).
+- New console game: Gravity Rush 2 (precious gems and mining sites).
+- New console game: FAST RMX (vehicles, cups and online points).
+- New console game: Garfield Kart: Furious Racing on the Switch (puzzle pieces).
+- New console game: Fight of Gods (skins).
+- New console game: Just Shapes & Beats (story, Lost Chapter and party mode).
+- New console game: Kantai Collection Kai (supplies).
+- New console game: Kingdom Hearts HD 1.5+2.5 ReMIX on the PS4 (Kingdom Hearts and Kingdom Hearts II).
+- New console game: Hotline Miami 2: Wrong Number on the PS Vita (scenes and high scores).
+- New game: Battlestations: Pacific (difficulty, and the best score of every mission).
+- New game: Clutch (money).
 - New game: Legaia 2: Duel Saga (PlayStation 2) (gold, items, and the level and experience of every character).
 - New game: Mario & Luigi: Bowser's Inside Story (DS, emulator saves) (coins, items, gear, and the level, experience and stats of Mario, Luigi and Bowser).
 - New game: Mario & Luigi: Partners in Time (DS, emulator saves) (coins, stats, items, Bros. Items, clothing and badges, for each slot).
@@ -33,8 +51,8 @@
 - New game: NFL Street (PlayStation 2) (the team's development points and each player's ratings, jersey number, height and weight).
 - New game: Onimusha: Warlords (PlayStation 2) (enhancement points and items).
 - New game: Pac-Man World 2 (PlayStation 2) (tokens and lives).
-- New game: Pikmin (GameCube saves) (the day and the leaf, bud and flower Pikmin of each color in the Onions).
 - New game: Perfect Dark (N64, emulator saves) (each agent's best times, co-operative missions, challenges, weapons found and firing range medals, and the records of Combat Simulator players).
+- New game: Pikmin (GameCube saves) (the day and the leaf, bud and flower Pikmin of each color in the Onions).
 - New game: Pokémon Ranger (DS, emulator saves) (captures, Poké Assists, conversations, high scores and the other records).
 - New game: Pride FC: Fighting Championships (PlayStation 2) (the six skills of a created fighter).
 - New game: Resident Evil: Dead Aim (PlayStation 2) (the herbs, loaded rounds and ammunition of Bruce and Fong Ling).

@@ -72178,8 +72178,8 @@ release_state.txt and the other state files from the game's dialogic saves folde
 Coins (chapter 2)
 = 硬币（第 2 章）
 
-progressdata.json from the game's save folder. Levels finished, stars and plush toys. Close the game first.
-= 游戏存档文件夹中的 progressdata.json。已完成关卡、星星和毛绒玩具。请先关闭游戏。
+progressdata.json from the game's save folder. Levels finished and plush toys. Close the game first.
+= 游戏存档文件夹中的 progressdata.json。已完成关卡和毛绒玩具。请先关闭游戏。
 
 Plush toys
 = 毛绒玩具
@@ -76897,6 +76897,258 @@ Game screen: money and items
 
 Game screen: toilet paper and premium coins
 = 游戏界面：卫生纸和高级货币
+
+Medals, sound and ranking. Close the emulator first.
+= 奖牌、声音和排名。请先关闭模拟器。
+
+save0.dat to save2.dat, one file per slot. E-tickets, health, paint, thinner and sketches. Close the emulator first.
+= save0.dat 到 save2.dat，每个存档位一个文件。电子券、生命值、颜料、稀释剂和草图。请先关闭模拟器。
+
+autosave.lcgolsave. Levels, weapons, artifacts and relics. What is equipped can't be taken away. Close the game first.
+= autosave.lcgolsave。关卡、武器、神器和遗物。已装备的物品不能移除。请先关闭游戏。
+
+Game screen: the cleared planets and medals of the normal and expert games, sound options and the ranking
+= 游戏界面：普通和专家模式下已通关的星球与奖牌、声音选项和排名
+
+Game screen: e-tickets, health, paint, thinner and sketches
+= 游戏界面：电子券、生命值、颜料、稀释剂和草图
+
+Game screen: levels, weapons, artifacts and relics
+= 游戏界面：关卡、武器、神器和遗物
+
+Planets
+= 星球
+
+Expert cleared
+= 专家通关
+
+Expert medal
+= 专家奖牌
+
+Voice volume
+= 语音音量
+
+1st copy
+= 第一件
+
+2nd copy
+= 第二件
+
+Steam\\userdata\\<id>\\35150\\remote (older installs: 35130)
+= Steam\\userdata\\<id>\\35150\\remote（旧版安装：35130）
+
+save0.dat to save2.dat (one file per slot)
+= save0.dat 到 save2.dat（每个存档位一个文件）
+
+save.bin from the game's save folder. Vehicles, cups and online points. Close the emulator first.
+= 游戏存档文件夹中的 save.bin。赛车、杯赛和在线积分。请先关闭模拟器。
+
+Subsonic
+= Subsonic
+
+Supersonic
+= Supersonic
+
+Hypersonic
+= Hypersonic
+
+The file DictStr from the game's save folder. The skins of every fighter. Close the emulator first.
+= 游戏存档文件夹中的 DictStr 文件。每位斗士的皮肤。请先关闭模拟器。
+
+Skin 1
+= 皮肤 1
+
+Skin 2
+= 皮肤 2
+
+Skin 3
+= 皮肤 3
+
+Skin 4
+= 皮肤 4
+
+The decrypted game0 (one file per save). Gil, crystal points, items, atmaliths and materials.
+= 解密后的 game0（每个存档一个文件）。吉尔、水晶点数、道具、幻石和素材。
+
+Crystal Points
+= 水晶点数
+
+Sets every material to 99, the most the game keeps of each.
+= 将每种素材设为 99，即游戏允许持有的上限。
+
+Sets every material to 999, the most the game keeps of each.
+= 将每种素材设为 999，即游戏允许持有的上限。
+
+Atmaliths
+= 幻石
+
+The file progession from the game's save folder. The puzzle pieces found on every track. Close the emulator first.
+= 游戏存档文件夹中的 progession 文件。每条赛道上找到的拼图块。请先关闭模拟器。
+
+Puzzle piece 1
+= 拼图块 1
+
+Puzzle piece 2
+= 拼图块 2
+
+Puzzle piece 3
+= 拼图块 3
+
+A .vms or .dci file from a Dreamcast memory card. Cash, lives, health and ammo of each saved game. Close the emulator first.
+= Dreamcast 记忆卡中的 .vms 或 .dci 文件。每个存档的现金、生命数、生命值和弹药。请先关闭模拟器。
+
+data0001.bin and the files beside it, from a decrypted save. Precious gems, open mining sites and the volumes.
+= 解密存档中的 data0001.bin 及同目录文件。宝石、已开放的采矿场和音量。
+
+Mining sites
+= 采矿场
+
+A .vms or .dci file from a Dreamcast memory card. The player's bankroll. Close the emulator first.
+= Dreamcast 记忆卡中的 .vms 或 .dci 文件。玩家的资金。请先关闭模拟器。
+
+Bankroll
+= 资金
+
+Cents
+= 美分
+
+zmha.bin from the game's save folder. Rupees, characters and materials. Close the emulator first.
+= 游戏存档文件夹中的 zmha.bin。卢比、角色和素材。请先关闭模拟器。
+
+The decrypted zmha.bin of version 1.6 of the game. Rupees, characters and materials.
+= 游戏 1.6 版的解密 zmha.bin。卢比、角色和素材。
+
+APP.BIN from the game's save folder. Rupees, characters, materials and the item cards of the adventure maps. Close the emulator first.
+= 游戏存档文件夹中的 APP.BIN。卢比、角色、素材和冒险地图的道具卡。请先关闭模拟器。
+
+Adventure Map
+= 冒险地图
+
+Master Quest Map
+= 大师任务地图
+
+Twilight Map
+= 黄昏地图
+
+Termina Map
+= 塔尔米纳地图
+
+STATE from the save's folder. The experience points Cole can spend on powers. Close the emulator first.
+= 存档文件夹中的 STATE。科尔可用于能力的经验值。请先关闭模拟器。
+
+The file SaveData from the game's save folder. Story mode, the Lost Chapter and party mode. Close the emulator first.
+= 游戏存档文件夹中的 SaveData 文件。故事模式、失落篇章和派对模式。请先关闭模拟器。
+
+Beat Points
+= Beat Points
+
+Story mode completed
+= 已完成故事模式
+
+Lost Chapter completed
+= 已完成失落篇章
+
+Party mode unlocked
+= 已解锁派对模式
+
+data0000.bin and the files beside it, from a decrypted save. The supplies of your base.
+= 解密存档中的 data0000.bin 及同目录文件。镇守府的资源。
+
+Bauxite
+= 铝土
+
+Instant construction
+= 高速建造材
+
+Instant repair
+= 高速修复材
+
+Development material
+= 开发资材
+
+Improvement material
+= 改修资材
+
+Furniture coins
+= 家具币
+
+Strategy points
+= 战略点数
+
+Kingdom Hearts HD 1.5+2.5 ReMIX (PlayStation 4): one save slot of the file, the same save as the PlayStation 2 Final Mix. Pick another slot from the archive's list.
+= Kingdom Hearts HD 1.5+2.5 ReMIX（PlayStation 4）：文件中的一个存档位，与 PlayStation 2 Final Mix 的存档相同。从压缩包列表中选择其他存档位。
+
+Game screen: vehicles, the cups of every league and online points
+= 游戏界面：赛车、各联赛的杯赛和在线积分
+
+Game screen: the four skins of every fighter
+= 游戏界面：每位斗士的四款皮肤
+
+Game screen: gil, crystal points, items, atmaliths and all 310 materials with a Max crafting materials button
+= 游戏界面：吉尔、水晶点数、道具、幻石和全部 310 种素材，附“制作材料拉满”按钮
+
+Game screen: the puzzle pieces found on every track
+= 游戏界面：每条赛道上找到的拼图块
+
+Game screen: cash, lives, health and ammo of each saved game
+= 游戏界面：每个存档的现金、生命数、生命值和弹药
+
+Game screen: precious gems, open mining sites and volumes
+= 游戏界面：宝石、已开放的采矿场和音量
+
+Game screen: which scenes are unlocked, on hard as well, and the high scores
+= 游戏界面：已解锁的场景（含困难模式）和最高分
+
+Game screen: a player's bankroll
+= 游戏界面：玩家的资金
+
+Game screen: rupees, every character's level and experience, all materials with a Max crafting materials button, and the item cards of the four adventure maps
+= 游戏界面：卢比、每个角色的等级和经验、全部素材（附“制作材料拉满”按钮），以及四张冒险地图的道具卡
+
+Cemu keeps it in mlc01\\usr\\save\\00050000, in a folder for the game and one for each user
+= Cemu 将其保存在 mlc01\\usr\\save\\00050000 下的游戏文件夹中，每个用户一个文件夹
+
+Game screen: rupees, the level and experience of all 29 characters, and all 102 materials with a Max crafting materials button
+= 游戏界面：卢比、全部 29 名角色的等级和经验，以及全部 102 种素材（附“制作材料拉满”按钮）
+
+Game screen: rupees, the level and experience of all 29 characters, and all 102 materials with a Max crafting materials button (saves of version 1.6)
+= 游戏界面：卢比、全部 29 名角色的等级和经验，以及全部 102 种素材（附“制作材料拉满”按钮）（1.6 版的存档）
+
+Game screen: experience points to spend on powers
+= 游戏界面：可用于能力的经验值
+
+Game screen: story mode, the Lost Chapter and party mode
+= 游戏界面：故事模式、失落篇章和派对模式
+
+Game screen: fuel, ammunition, steel, bauxite and the construction, repair, development and improvement materials
+= 游戏界面：油、弹、钢、铝以及高速建造材、高速修复材、开发资材和改修资材
+
+Game screen: munny, difficulty, magic levels, party members and the stock of every item in each save slot of Kingdom Hearts Final Mix and Kingdom Hearts II Final Mix
+= 游戏界面：《王国之心 Final Mix》和《王国之心 II Final Mix》每个存档位的曼尼、难度、魔法等级、队伍成员和所有道具的数量
+
+SAVE0.DAT (every slot in one file)
+= SAVE0.DAT（所有存档位在一个文件中）
+
+save.bin (title id 01009510001CA000)
+= save.bin（游戏 ID 01009510001CA000）
+
+DictStr (title id 01002F600C684000)
+= DictStr（游戏 ID 01002F600C684000）
+
+zmha.bin (title id 0100AE00096EA000)
+= zmha.bin（游戏 ID 0100AE00096EA000）
+
+SaveData (title id 0100830008426000)
+= SaveData（游戏 ID 0100830008426000）
+
+game0 and up
+= game0 及之后
+
+data0001.bin and up
+= data0001.bin 及之后
+
+data0000.bin and up
+= data0000.bin 及之后
 
 Game screen: the player's name, the campaign difficulty, and the best score and number of plays of every mission
 = 游戏界面：玩家名称、战役难度，以及每个任务的最高分和游玩次数

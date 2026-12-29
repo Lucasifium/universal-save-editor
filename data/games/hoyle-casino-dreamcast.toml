@@ -1,0 +1,16 @@
+name = "Hoyle Casino (Dreamcast)"
+tab = "Casino"
+accent = [40, 130, 80]
+kind = "Hoyle Casino save"
+markers = []
+subtitle = "A .vms or .dci file from a Dreamcast memory card. The player's bankroll. Close the emulator first."
+tiles = [
+    ["Bankroll", "/Player/Bankroll"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Bankroll", "/Player/Bankroll"],
+    ["Cents", "/Player/Cents"],
+]
