@@ -2319,7 +2319,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>PlayStation 2</strong> (188)</summary>
+<summary><strong>PlayStation 2</strong> (189)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2614,7 +2614,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>N64</strong> (30)</summary>
+<summary><strong>N64</strong> (32)</summary>
 
 | Game | Screen |
 |---|---|
