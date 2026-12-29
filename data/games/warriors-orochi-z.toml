@@ -1,0 +1,34 @@
+name = "Warriors Orochi Z"
+tab = "Officers"
+accent = [90, 70, 160]
+kind = "Warriors Orochi Z save"
+markers = ["/Army/Growth points"]
+subtitle = '''save.dat from the Savedata folder. Growth points, officers and weapons. Close the game first.'''
+tiles = [
+    ["Growth points", "/Army/Growth points"],
+]
+
+[[lists]]
+title = "Army"
+path = "/Army"
+shape = "map"
+
+[[tables]]
+title = "Officers"
+path = "/Officers"
+cols = [
+    ["Level", "/Level"],
+    ["Experience", "/Experience"],
+    ["Life", "/Life"],
+    ["Musou", "/Musou"],
+    ["Attack", "/Attack"],
+    ["Defense", "/Defense"],
+    ["Speed", "/Speed"],
+]
+
+[[tables]]
+title = "Weapons"
+path = "/Weapons"
+cols = [
+    ["Attack bonus", "/Attack bonus"],
+]

@@ -1,0 +1,14 @@
+name = "The Walking Dead: Survival Instinct"
+tab = "Items"
+accent = [130, 90, 50]
+kind = "The Walking Dead: Survival Instinct career"
+markers = ["/Items"]
+subtitle = '''CAREER from <install folder>\SavedData. How many of each item and how much ammunition is carried. Close the game first.'''
+tiles = []
+
+[[tables]]
+title = "Items"
+path = "/Items"
+cols = [
+    ["Count", "/Count"],
+]
