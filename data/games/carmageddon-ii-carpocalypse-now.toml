@@ -1,0 +1,20 @@
+name = "Carmageddon II: Carpocalypse Now"
+tab = "Saves"
+accent = [170, 50, 40]
+kind = "Carmageddon II save"
+markers = ["/Saves"]
+subtitle = '''The saved games file from the game folder. Credits and the upgrades of every saved game. Close the game first.'''
+
+[[tables]]
+title = "Saves"
+path = "/Saves"
+cols = [
+    ["Driver", "/Driver"],
+    ["Car", "/Car"],
+    ["Race group", "/Race group"],
+    ["Credits", "/Credits"],
+    ["Armor", "/Armor"],
+    ["Power", "/Power"],
+    ["Offensive", "/Offensive"],
+    ["Game completed", "/Game completed"],
+]
