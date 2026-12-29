@@ -1,0 +1,16 @@
+name = "Nancy Drew: Labyrinth of Lies"
+tab = "Progress"
+accent = [90, 120, 70]
+kind = "Nancy Drew save"
+markers = ["/Game/=?Title=Labyrinth of Lies"]
+subtitle = '''The saves in the game's own folder in Documents. What your phone can do and the list of tasks. Close the game first.'''
+
+[[tables]]
+title = "Tasks"
+path = "/Tasks"
+cols = [["Done", "/Done"]]
+
+[[tables]]
+title = "Phone"
+path = "/Phone"
+cols = [["Unlocked", "/Works"]]

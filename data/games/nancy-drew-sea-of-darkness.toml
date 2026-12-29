@@ -1,0 +1,20 @@
+name = "Nancy Drew: Sea of Darkness"
+tab = "Progress"
+accent = [110, 90, 160]
+kind = "Nancy Drew save"
+markers = ["/Game/=?Title=Sea of Darkness"]
+subtitle = '''The saves in the game's own folder in Documents. Your money, what your phone can do and the list of tasks. Close the game first.'''
+
+[[sections]]
+title = "Money"
+rows = [["Money", "/Money/Money"]]
+
+[[tables]]
+title = "Tasks"
+path = "/Tasks"
+cols = [["Done", "/Done"]]
+
+[[tables]]
+title = "Phone"
+path = "/Phone"
+cols = [["Unlocked", "/Works"]]

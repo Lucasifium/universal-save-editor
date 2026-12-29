@@ -8,6 +8,13 @@
 - New game: Unpacking (stickers).
 - New game: Metal Gear Solid 3: Snake Eater in the Master Collection (ammunition and statistics).
 - New game: S.T.A.L.K.E.R.: Lost Alpha (money, supplies, ammo, and the condition of weapons and suits).
+- New game: Baten Kaitos I & II HD Remaster (money and the level, HP and stats of all six characters of the first game).
+- New game: Dungeon Keeper, with Deeper Dungeons (gold, and the rooms, spells, traps and doors you can use).
+- New game: Yo-kai Watch 2 for the 3DS (money, the level of each Yo-kai, items and equipment).
+- New game: Yo-kai Watch for the 3DS (money, the level of each Yo-kai, items and equipment).
+- New game: Shin Megami Tensei IV for the 3DS (Macca, App Points, and the stats and skills of Flynn and his demons).
+- New game: Pro Evolution Soccer 6 (the option file: every player's abilities, age and height).
+- New games: 22 more Nancy Drew games, from The Final Scene to Sea of Darkness (solved puzzles; money, tasks and phone where the game has them).
 - New game: The Surge (tech scrap).
 - New game: The Surge 2 (tech scrap).
 - New game: Onimusha 2: Samurai's Destiny (2025) (money, souls, items, ammunition and gifts in every slot).
