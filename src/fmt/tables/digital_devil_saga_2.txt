@@ -1,0 +1,134 @@
+!kind|Digital Devil Saga 2 save
+!size|1e840
+!is|0|56455203
+Party>Macca|3c|u32|0..9999999
+%Party members|a60|1c4|Member 1=0|Member 2=1|Member 3=2|Member 4=3|Member 5=4
+?4|u16|9
+Level|14|u16|-
+Experience|10|u32|-
+HP|6|u16|0..999
+Max HP|8|u16|1..999
+MP|a|u16|0..999
+Max MP|c|u16|1..999
+Strength|16|u8|1..99
+Vitality|17|u8|1..99
+Magic|18|u8|1..99
+Agility|19|u8|1..99
+Luck|1a|u8|1..99
+%
+Items>Ration|1341|u8|0..99
+Items>Brave Ration|1342|u8|0..99
+Items>Hero Ration|1343|u8|0..99
+Items>Graven Shard|1344|u8|0..99
+Items>Graven Image|1345|u8|0..99
+Items>Medical Kit|1346|u8|0..99
+Items>Medical Tool|1347|u8|0..99
+Items>Medical Gear|1348|u8|0..99
+Items>Chakra Drop|1349|u8|0..99
+Items>Chakra Elixir|134a|u8|0..99
+Items>Chakra Pot|134b|u8|0..99
+Items>Great Chakra|134c|u8|0..99
+Items>Soma Drop|134d|u8|0..99
+Items>Soma|134e|u8|0..99
+Items>Muscle Drink|134f|u8|0..99
+Items>Revival Bead|1350|u8|0..99
+Items>Revival Gem|1351|u8|0..99
+Items>Revival Orb|1352|u8|0..99
+Items>Dis-Poison|1355|u8|0..99
+Items>Dis-Ache|1356|u8|0..99
+Items>Dis-Mute|1357|u8|0..99
+Items>Dis-Stun|1358|u8|0..99
+Items>Dis-Stone|1359|u8|0..99
+Items>Dis-Curse|135a|u8|0..99
+Items>Panacea|135b|u8|0..99
+Items>Odd Morsel|135c|u8|0..99
+Items>Moldy Roll|135d|u8|0..99
+Items>Rancid Gravy|135e|u8|0..99
+Items>Magic Mirror|1362|u8|0..99
+Items>Attack Mirror|1363|u8|0..99
+Items>Dekaja Rock|1364|u8|0..99
+Items>Molotov|1366|u8|0..99
+Items>Fire Bomb|1367|u8|0..99
+Items>Ice Blast|1368|u8|0..99
+Items>Frost Bomb|1369|u8|0..99
+Items>Thunder Rod|136a|u8|0..99
+Items>Shock Bomb|136b|u8|0..99
+Items>Sonic Stone|136c|u8|0..99
+Items>Impact Bomb|136d|u8|0..99
+Items>Land Mine|136e|u8|0..99
+Items>Magni Bomb|136f|u8|0..99
+Items>Holy Arrow|1370|u8|0..99
+Items>Dark Veil|1371|u8|0..99
+Items>Al Azif|1372|u8|0..99
+Items>Murder Rock|1373|u8|0..99
+Items>Wild Card|1376|u8|0..99
+Items>Megido Fire|1377|u8|0..99
+Items>Wild Bomb|1378|u8|0..99
+Items>Spyglass|137a|u8|0..99
+Items>Estoma Spray|137b|u8|0..99
+Items>Magic Reed|137c|u8|0..99
+Items>Core Shield|137d|u8|0..99
+Items>Light Ball|137e|u8|0..99
+Items>Fire Wall|1382|u8|0..99
+Items>Ice Wall|1383|u8|0..99
+Items>Bolt Wall|1384|u8|0..99
+Items>Wind Wall|1385|u8|0..99
+Items>Earth Wall|1386|u8|0..99
+Items>Rage|1393|u8|0..99
+Items>Impel Stone|1394|u8|0..99
+Items>Power Data|1399|u8|0..99
+Items>Vital Data|139a|u8|0..99
+Items>Magic Data|139b|u8|0..99
+Items>Quick Data|139c|u8|0..99
+Items>Luck Data|139d|u8|0..99
+Items>HP Data|139e|u8|0..99
+Items>MP Data|139f|u8|0..99
+Items>Clover|13a1|u8|0..99
+Items>Narcissus|13a2|u8|0..99
+Items>Amaryllis|13a3|u8|0..99
+Items>Daisy|13a4|u8|0..99
+Items>Rose|13a5|u8|0..99
+Items>Sakura|13a6|u8|0..99
+Items>Jasmine|13a7|u8|0..99
+Items>Manjusaka|13a8|u8|0..99
+Items>Olive Branch|13a9|u8|0..99
+Items>Lotus Seed|13aa|u8|0..99
+Items>Lotus Flower|13ab|u8|0..99
+Items>Cat's Eye|13ad|u8|0..99
+Items>Tiger's Eye|13ae|u8|0..99
+Items>Malachite|13af|u8|0..99
+Items>Blue Diamond|13b0|u8|0..99
+Items>Red Diamond|13b1|u8|0..99
+Items>Hope Diamond|13b2|u8|0..99
+Items>Yellow Crystal|13b3|u8|0..99
+Items>Pink Crystal|13b4|u8|0..99
+Items>Purple Crystal|13b5|u8|0..99
+Items>Ruby|13b6|u8|0..99
+Items>Blood Ruby|13b7|u8|0..99
+Items>Star Ruby|13b8|u8|0..99
+Items>Pearl|13b9|u8|0..99
+Items>Scarlet Pearl|13ba|u8|0..99
+Items>Black Pearl|13bb|u8|0..99
+Items>Sapphire|13bc|u8|0..99
+Items>Pink Sapphire|13bd|u8|0..99
+Items>Star Sapphire|13be|u8|0..99
+Ammo>Bullet|13e1|u8|0..99
+Ammo>Shot Shell|13e2|u8|0..99
+Ammo>Charge Shot|13e3|u8|0..99
+Ammo>Frigid Shot|13e4|u8|0..99
+Ammo>Panic Shell|13e5|u8|0..99
+Ammo>Metal Jacket|13e6|u8|0..99
+Ammo>Tranq Shot|13e7|u8|0..99
+Ammo>Hollow Point|13e8|u8|0..99
+Ammo>Nerve Shot|13e9|u8|0..99
+Ammo>Curse Shot|13ea|u8|0..99
+Ammo>Mute Shot|13eb|u8|0..99
+Ammo>Iron Shot|13ec|u8|0..99
+Ammo>Neutron Shot|13ed|u8|0..99
+Ammo>Silver Shot|13ee|u8|0..99
+Ammo>Charm Shot|13ef|u8|0..99
+Ammo>Dead End|13f0|u8|0..99
+Ammo>Forged Shot|13f1|u8|0..99
+Ammo>Gospel|13f2|u8|0..99
+Ammo>Magatama|13f3|u8|0..99
+Ammo>Pandemonium|13f4|u8|0..99

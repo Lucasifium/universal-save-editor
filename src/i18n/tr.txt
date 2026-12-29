@@ -78770,6 +78770,233 @@ Gold rings
 13
 = 13
 
+A .vms or .dci file from a Dreamcast memory card. Seteks, magic rings and character attributes of every save on it.
+= Dreamcast hafıza kartından bir .vms veya .dci dosyası. İçindeki her kaydın setekleri, sihirli yüzükleri ve karakter nitelikleri.
+
+A .vms or .dci file of a championship save from a Dreamcast memory card. Strength, stamina, dexterity and experience of every boxer (1,000 at most), with the prize money shown.
+= Dreamcast hafıza kartından bir şampiyona kaydının .vms veya .dci dosyası. Her boksörün gücü, dayanıklılığı, çevikliği ve deneyimi (en çok 1.000); ödül parası gösterilir.
+
+A decrypted SAVEDATA from Checkpoint or JKSM. Each puzzle's state with its points, errors and time, and the difficulty, background and music of every save slot.
+= Checkpoint veya JKSM ile çözülmüş bir SAVEDATA. Her bulmacanın durumu, puanı, hataları ve süresi ile her kayıt yuvasının zorluğu, arka planı ve müziği.
+
+A decrypted savedata.bin from Checkpoint or JKSM. Coins, jewels, hearts, items and enhancements.
+= Checkpoint veya JKSM ile çözülmüş bir savedata.bin. Paralar, mücevherler, kalpler, eşyalar ve geliştirmeler.
+
+Awesomeness level
+= Harikalık seviyesi
+
+Background
+= Arka plan
+
+Boxers
+= Boksörler
+
+Bronze cups
+= Bronz kupalar
+
+CampaignSave0 (or a DLC campaign save) from the game's save folder. Whether each level is done and its stars, with the best score shown. Close the emulator first.
+= Oyunun kayıt klasöründeki CampaignSave0 (veya bir DLC kampanya kaydı). Her bölümün bitip bitmediği ve yıldızları; en iyi puan gösterilir. Önce emülatörü kapatın.
+
+CampaignSave0 (title id 01009B900401E000)
+= CampaignSave0 (başlık kimliği 01009B900401E000)
+
+Championship
+= Şampiyona
+
+Diamond cups
+= Elmas kupalar
+
+EV Attack
+= EV Saldırı
+
+EV Defense
+= EV Savunma
+
+EV HP
+= EV Can
+
+EV Special
+= EV Özel
+
+EV Speed
+= EV Hız
+
+Errors
+= Hatalar
+
+Escalation Battle level
+= Tırmanan Savaş seviyesi
+
+Game screen: Beli and the quantity of every coin you own
+= Oyun ekranı: berry ve sahip olduğun her paranın sayısı
+
+Game screen: bolts, weapons with their ammo, gadgets and gold bolts of Ratchet & Clank. Going Commando and Up Your Arsenal saves open on their own screens
+= Oyun ekranı: Ratchet & Clank'in cıvataları, cephaneli silahları, aletleri ve altın cıvataları. Going Commando ve Up Your Arsenal kayıtları kendi ekranlarında açılır
+
+Game screen: coins, jewels, hearts, items and enhancements
+= Oyun ekranı: paralar, mücevherler, kalpler, eşyalar ve geliştirmeler
+
+Game screen: each Pokémon's level, with PM Tickets, battery charges and ingredients shown. Decrypted and encrypted again on save
+= Oyun ekranı: her Pokémon'un seviyesi; PM biletleri, pil şarjları ve malzemeler gösterilir. Kaydederken çözülür ve yeniden şifrelenir
+
+Game screen: each character's level, HP, MP and six stats, with the play time and place shown
+= Oyun ekranı: her karakterin seviyesi, canı, MP'si ve altı niteliği; oynama süresi ve yer gösterilir
+
+Game screen: lives and the level reached in each save slot, with lums and cages shown
+= Oyun ekranı: her kayıt yuvasındaki canlar ve ulaşılan bölüm; lum'lar ve kafesler gösterilir
+
+Game screen: seteks, magic rings and character attributes of every save on the card
+= Oyun ekranı: karttaki her kaydın setekleri, sihirli yüzükleri ve karakter nitelikleri
+
+Game screen: strength, stamina, dexterity and experience of every boxer, with the prize money shown
+= Oyun ekranı: her boksörün gücü, dayanıklılığı, çevikliği ve deneyimi; ödül parası gösterilir
+
+Game screen: the Pokémon in the game's boxes, with level, moves, EVs, IVs and friendship
+= Oyun ekranı: oyunun kutularındaki Pokémon'lar; seviye, hareketler, EV, IV ve dostluk
+
+Game screen: the state, points, errors and time of every puzzle, and each slot's difficulty, background and music
+= Oyun ekranı: her bulmacanın durumu, puanı, hataları ve süresi ile her yuvanın zorluğu, arka planı ve müziği
+
+Game screen: whether each level is done and its stars, with the best score shown
+= Oyun ekranı: her bölümün bitip bitmediği ve yıldızları; en iyi puan gösterilir
+
+Game screen: which levels are done and which Teensies are freed, with lums and cups shown
+= Oyun ekranı: hangi bölümlerin bittiği ve hangi Teensy'lerin kurtarıldığı; lum'lar ve kupalar gösterilir
+
+Game screen: which puzzles are solved, with gold, extra hearts and mistakes shown
+= Oyun ekranı: hangi bulmacaların çözüldüğü; altın, ek kalpler ve yanlışlar gösterilir
+
+Gold Bolts
+= Altın cıvatalar
+
+IV Attack
+= IV Saldırı
+
+IV Defense
+= IV Savunma
+
+IV Special
+= IV Özel
+
+IV Speed
+= IV Hız
+
+Jewels
+= Mücevherler
+
+Lums
+= Lum'lar
+
+Mistakes
+= Yanlışlar
+
+Nanotech
+= Nanoteknoloji
+
+PM Tickets
+= PM biletleri
+
+RC1_SAVEDATA_1.bin and the like, taken off the console with VitaShell or from Vita3K. Bolts, weapons with their ammo, gadgets and gold bolts. Going Commando and Up Your Arsenal saves of the collection open on their own screens.
+= VitaShell ile konsoldan alınan veya Vita3K'deki RC1_SAVEDATA_1.bin ve benzerleri. Cıvatalar, cephaneli silahlar, aletler ve altın cıvatalar. Koleksiyonun Going Commando ve Up Your Arsenal kayıtları kendi ekranlarında açılır.
+
+RC1_SAVEDATA_1.bin and up
+= RC1_SAVEDATA_1.bin ve sonrası
+
+RaymanSave_0.bin, taken off the console with VitaShell or from Vita3K. Which levels are done and which Teensies are freed in each, with the lums and cups shown. Close the emulator first.
+= VitaShell ile konsoldan alınan veya Vita3K'deki RaymanSave_0.bin. Hangi bölümlerin bittiği ve her birinde hangi Teensy'lerin kurtarıldığı; lum'lar ve kupalar gösterilir. Önce emülatörü kapatın.
+
+Room for Pokémon
+= Pokémon yeri
+
+Room for Power Stones
+= Güç taşı yeri
+
+Slot 1: puzzles
+= Slot 1: bulmacalar
+
+Slot 1: skill puzzles
+= Slot 1: beceri bulmacaları
+
+Slot 2: puzzles
+= Slot 2: bulmacalar
+
+Slot 2: skill puzzles
+= Slot 2: beceri bulmacaları
+
+Slot 3: puzzles
+= Slot 3: bulmacalar
+
+Slot 3: skill puzzles
+= Slot 3: beceri bulmacaları
+
+SlotData0 (title id 010089C00DA6A000)
+= SlotData0 (başlık kimliği 010089C00DA6A000)
+
+SlotData0 from the game's save folder. Beli and every coin you already own. Close the emulator first.
+= Oyunun kayıt klasöründeki SlotData0. Berry ve zaten sahip olduğun her para. Önce emülatörü kapatın.
+
+Teensies freed
+= Kurtarılan Teensy'ler
+
+Teensy 1
+= Teensy 1
+
+Teensy 10
+= Teensy 10
+
+Teensy 2
+= Teensy 2
+
+Teensy 3
+= Teensy 3
+
+Teensy 4
+= Teensy 4
+
+Teensy 5
+= Teensy 5
+
+Teensy 6
+= Teensy 6
+
+Teensy 7
+= Teensy 7
+
+Teensy 8
+= Teensy 8
+
+Teensy 9
+= Teensy 9
+
+The .fla or .srm file of the game from the emulator's save folder. The Pokémon kept in the game's boxes: level, moves, EVs, IVs and friendship. Close the emulator first.
+= Emülatörün kayıt klasöründeki oyunun .fla veya .srm dosyası. Oyunun kutularındaki Pokémon'lar: seviye, hareketler, EV, IV ve dostluk. Önce emülatörü kapatın.
+
+The .sav or .srm file of the game from the emulator's save folder. Lives and the level reached in each save slot, with the lums and cages found. Close the emulator first.
+= Emülatörün kayıt klasöründeki oyunun .sav veya .srm dosyası. Her kayıt yuvasındaki canlar ve ulaşılan bölüm, bulunan lum'lar ve kafeslerle. Önce emülatörü kapatın.
+
+The user file from the game's save folder. Each Pokémon's level (100 at most), with PM Tickets, battery charges and ingredients shown. Decrypted and encrypted again on save. Close the emulator first.
+= Oyunun kayıt klasöründeki user dosyası. Her Pokémon'un seviyesi (en çok 100); PM biletleri, pil şarjları ve malzemeler gösterilir. Kaydederken çözülür ve yeniden şifrelenir. Önce emülatörü kapatın.
+
+ninokuni.sav or ninokuni01.sav from the game's save folder. Each character's level, HP, MP and six stats. Close the emulator first.
+= Oyunun kayıt klasöründeki ninokuni.sav veya ninokuni01.sav. Her karakterin seviyesi, canı, MP'si ve altı niteliği. Önce emülatörü kapatın.
+
+ninokuni.sav, ninokuni01.sav, … (title id 0100E5600D446000)
+= ninokuni.sav, ninokuni01.sav, … (başlık kimliği 0100E5600D446000)
+
+saveData (title id 010043B00E1CE000)
+= saveData (başlık kimliği 010043B00E1CE000)
+
+saveData from the game's save folder. Which puzzles are solved, with your gold, extra hearts and mistakes shown. Close the emulator first.
+= Oyunun kayıt klasöründeki saveData. Hangi bulmacaların çözüldüğü; altının, ek kalplerin ve yanlışların gösterilir. Önce emülatörü kapatın.
+
+slot-000.sav (title id 01005FF002E2A000)
+= slot-000.sav (başlık kimliği 01005FF002E2A000)
+
+slot-000.sav from the game's save folder. Which levels are done and which Teensies are freed in each, with the lums and cups shown. Close the emulator first.
+= Oyunun kayıt klasöründeki slot-000.sav. Hangi bölümlerin bittiği ve her birinde hangi Teensy'lerin kurtarıldığı; lum'lar ve kupalar gösterilir. Önce emülatörü kapatın.
+
+user (title id 01005D100807A000)
+= user (başlık kimliği 01005D100807A000)
 Game screen: credits and sorties
 = Oyun ekranı: kredi ve görevler
 
@@ -82156,3 +82383,63 @@ Game screen: score, who has each item, and the events that gave points
 
 save<NNN>.dsv from the game's own save folder. Items, and the state of the story under the names the game uses. Close the game first.
 = Oyunun kendi kayıt klasöründeki save<NNN>.dsv. Eşyalar ve oyunun kullandığı adlarla hikâyenin durumu. Önce oyunu kapat.
+
+.300 rifle rounds
+= .300 tüfek mermisi
+
+A .dsc file from the game's Save folder. The ammo you carry. Close the game first.
+= Oyunun Save klasöründen bir .dsc dosyası. Taşıdığınız cephane. Önce oyunu kapatın.
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change Macca, the party's HP, MP and stats, items, and ammo.
+= Bir PlayStation 2 kaydı, hafıza kartında ya da tek dosya olarak dışa aktarılmış. Değiştirilebilenler: macca, grubun HP, MP ve özellikleri, eşyalar, cephane.
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change Raidou's HP and MAG, and the HP and MP of his demons.
+= Bir PlayStation 2 kaydı, hafıza kartında ya da tek dosya olarak dışa aktarılmış. Değiştirilebilenler: Raidou'nun HP ve MAG değeri, iblislerinin HP ve MP değeri.
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change weapons and accessories.
+= Bir PlayStation 2 kaydı, hafıza kartında ya da tek dosya olarak dışa aktarılmış. Değiştirilebilenler: silahlar, aksesuarlar.
+
+A picture (.jpg) from saveGame\\profile.<name> in the game's folder, with the save inside. Health and ammo. Close the game first.
+= Oyun klasöründeki saveGame\\profile.<name> içinden, kaydı içinde taşıyan bir resim (.jpg). Sağlık ve cephane. Önce oyunu kapatın.
+
+AK ammo
+= AK cephanesi
+
+Game screen: Macca, the party's HP, MP and stats, items, and ammo
+= Oyun ekranı: macca, grubun HP, MP ve özellikleri, eşyalar, cephane
+
+Game screen: Raidou's HP and MAG, and the HP and MP of his demons
+= Oyun ekranı: Raidou'nun HP ve MAG değeri, iblislerinin HP ve MP değeri
+
+Game screen: weapons and accessories
+= Oyun ekranı: silahlar, aksesuarlar
+
+Large health kits
+= Büyük sağlık kitleri
+
+Laser cartridges
+= Lazer kartuşları
+
+Max MAG
+= Maks. MAG
+
+Medium health kits
+= Orta sağlık kitleri
+
+Raidou
+= Raidou
+
+Rat drones
+= Fare dronları
+
+Small health kits
+= Küçük sağlık kitleri
+
+Thunder ammo
+= Thunder cephanesi
+
+save_<date>.save from TYPHOON\\USERS\\<name>\\SAVES in the game's folder. The ammo you carry. Close the game first.
+= Oyun klasöründeki TYPHOON\\USERS\\<name>\\SAVES içinden save_<date>.save. Taşıdığınız cephane. Önce oyunu kapatın.
+
+Demon {0}
+= İblis {0}

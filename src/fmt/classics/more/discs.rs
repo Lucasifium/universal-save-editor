@@ -54,6 +54,7 @@ pub fn little(key: &str, d: &[u8]) -> bool {
 /// Adventure 2 are not where the GameCube one has them.
 pub fn offset(key: &str, at: usize, d: &[u8]) -> usize {
     match (key, at) {
+        ("rc2" | "rc3", _) => super::library::planet_offset(key, at, d),
         _ if !little(key, d) => at,
         // The three stories and the emblems are a byte later.
         ("sa2m", 0x288A..=0x288D) => at + 1,

@@ -1,0 +1,24 @@
+!kind|Pokémon Shuffle save
+!size|12437
+!is|0|0900000040000000ff580000
+Status>Coins|68|u32:3:17|0..99999
+Status>Jewels|6a|u16:4:8|0..150
+Status>Hearts|2d4a|u16:7:7|0..99
+Status>Escalation Battle level|2d59|u16:2:10|1..999
+Items>Moves +5|d0|u16:7:7|0..99
+Items>Time +10|d1|u16:7:7|0..99
+Items>Exp. Points x1.5|d2|u16:7:7|0..99
+Items>Mega Start|d3|u16:7:7|0..99
+Items>Complexity -1|d4|u16:7:7|0..99
+Items>Disruption Delay|d5|u16:7:7|0..99
+Items>Attack Power ↑|d6|u16:7:7|0..99
+Enhancements>Mega Speedup|2d4c|u8:1:7|0..99
+Enhancements>Raise Max Level|2d4d|u8:1:7|0..99
+Enhancements>Level Up|2d4e|u8:1:7|0..99
+Enhancements>Exp. Booster S|2d4f|u8:1:7|0..99
+Enhancements>Exp. Booster M|2d50|u8:1:7|0..99
+Enhancements>Exp. Booster L|2d51|u8:1:7|0..99
+Enhancements>Skill Booster S|2d52|u8:1:7|0..99
+Enhancements>Skill Booster M|2d53|u8:1:7|0..99
+Enhancements>Skill Booster L|2d54|u8:1:7|0..99
+Enhancements>Skill Swapper|2d55|u8:1:7|0..99
