@@ -4,11 +4,16 @@
 //! The container, the CRC and where the money, the career stage and the driver name are kept
 //! come from NFSU2-Savegame-Editor (hackch, MIT). Only the money and the name are written; the
 //! stage is shown but not changed.
+//!
+//! The GameCube game keeps the same container (`MC02`) with its numbers the other way around in a
+//! `.gci` file, behind the banner and icon. Its profile is laid out more loosely; the money stands
+//! before the same run of numbers as in the PC file.
 
 use crate::tree::{Backend, Patches, TreeDoc};
 use serde_json::{Map, Value};
 use std::collections::HashMap;
-use super::bytes::le32_or_0;
+use super::bytes::{be32_or_0, le32_or_0};
+use super::fields::{Builder, Checksum, Kind};
 
 pub const KIND: &str = "Need for Speed: Underground 2 save";
 const LEN: usize = 0xD6B6;
@@ -60,6 +65,49 @@ fn fix_checksums(d: &mut [u8]) -> Option<()> {
     let ch = crc(&d[..0x18]);
     d[0x18..0x1C].copy_from_slice(&ch.to_le_bytes());
     Some(())
+}
+
+/// Where the container is in a GameCube save, and how long it is.
+const GC_AT: usize = 0x2090;
+const GC_LEN: usize = 0xBA92;
+const GC_MONEY: usize = 0x8868;
+
+/// The three checksums of a GameCube container.
+fn gamecube_sums(c: &[u8]) -> Option<[u8; 12]> {
+    let (a, b) = (be32_or_0(c, 8) as usize, be32_or_0(c, 12) as usize);
+    if HEADER.checked_add(a)?.checked_add(b)? != c.len() {
+        return None;
+    }
+    let mut head = c[..HEADER].to_vec();
+    head[0x10..0x14].copy_from_slice(&crc(&c[HEADER..HEADER + a]).to_be_bytes());
+    head[0x14..0x18].copy_from_slice(&crc(&c[HEADER + a..]).to_be_bytes());
+    let sum = crc(&head[..0x18]);
+    head[0x18..].copy_from_slice(&sum.to_be_bytes());
+    head[0x10..].try_into().ok()
+}
+
+pub fn looks_gamecube(d: &[u8]) -> bool {
+    d.len() == 0xE040
+        && d.starts_with(b"GUG")
+        && d[GC_AT..].starts_with(b"MC02")
+        && gamecube_sums(&d[GC_AT..GC_AT + GC_LEN]).is_some_and(|s| d[GC_AT + 0x10..GC_AT + HEADER] == s)
+}
+
+pub fn parse_gamecube(d: &[u8]) -> Result<TreeDoc, String> {
+    if !looks_gamecube(d) {
+        return Err("This is not a Need for Speed: Underground 2 save.".into());
+    }
+    let mut b = Builder::new(d);
+    b.big_endian = true;
+    // The name of the profile is also the name of the file on the card, so it stays.
+    let name: String = d[8..40].iter().skip(5).take_while(|c| **c != 0).map(|c| *c as char).collect();
+    b.info(&["Profile", "Driver name"], name);
+    b.ranged(&["Profile", "Money"], GC_AT + GC_MONEY, Kind::U32, 0, i64::from(i32::MAX));
+    Ok(b.finish(KIND, Checksum::Custom(|d| {
+        if let Some(sums) = gamecube_sums(&d[GC_AT..GC_AT + GC_LEN]) {
+            d[GC_AT + 0x10..GC_AT + HEADER].copy_from_slice(&sums);
+        }
+    })))
 }
 
 pub fn looks(d: &[u8]) -> bool {
@@ -198,5 +246,26 @@ mod tests {
     #[test]
     fn runs_of_edits_hold() {
         crate::edit_fuzz::edits_hold("sample", &sample(), 30);
+    }
+
+    #[test]
+    fn a_gamecube_profile_keeps_its_checksums() {
+        let mut d = b"GUGE69\xFF\0NFSU2ALEX".to_vec();
+        d.resize(0xE040, 0);
+        d[GC_AT..][..4].copy_from_slice(b"MC02");
+        d[GC_AT + 11] = 8;
+        d[GC_AT + 12..][..4].copy_from_slice(&((GC_LEN - HEADER - 8) as u32).to_be_bytes());
+        let seal = |d: &mut [u8]| {
+            let sums = gamecube_sums(&d[GC_AT..GC_AT + GC_LEN]).unwrap();
+            d[GC_AT + 0x10..GC_AT + HEADER].copy_from_slice(&sums);
+        };
+        seal(&mut d);
+        let mut doc = crate::fmt::parse_binary(&d).unwrap();
+        assert_eq!((doc.kind_name.as_str(), doc.to_bytes().unwrap() == d), (KIND, true));
+        assert_eq!(doc.view["Profile"]["Driver name"], "ALEX");
+        doc.set("/Profile/Money", 250_000.into()).unwrap();
+        d[GC_AT + GC_MONEY..][..4].copy_from_slice(&250_000u32.to_be_bytes());
+        seal(&mut d);
+        assert_eq!(doc.to_bytes().unwrap(), d);
     }
 }

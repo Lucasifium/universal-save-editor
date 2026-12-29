@@ -1,0 +1,15 @@
+name = "Donkey Konga 3 (GameCube)"
+tab = "Coins"
+accent = [200, 140, 40]
+kind = "Donkey Konga 3 save"
+markers = ["/Coins"]
+subtitle = "A GameCube save (.gci). You can change coins."
+tiles = [
+    ["Coins", "/Coins"],
+]
+
+[[sections]]
+title = "General"
+rows = [
+    ["Coins", "/Coins"],
+]

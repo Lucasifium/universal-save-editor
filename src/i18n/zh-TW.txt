@@ -47377,8 +47377,8 @@ Saves from patch 2.0 and older keep the level, street cred and attributes in a w
 Game screen: money and driver name of a career profile file (the PC game); the file's three checksums are made again on save, and the career stage is shown
 = 遊戲畫面：生涯檔案（PC 版）的金錢和車手名稱；檔案的三個檢查碼會在儲存時重新計算，並顯示生涯階段
 
-A career profile of the PC game (54,966 bytes, no extension); the file's three checksums are made again on save. The career stage is shown only (0 is the intro, 1 to 5 the career, 6 after it).
-= PC 版的生涯檔案（54,966 位元組，無副檔名）；檔案的三個檢查碼會在儲存時重新計算。生涯階段僅顯示（0 為開場，1 到 5 為生涯，6 為生涯結束後）。
+A career profile of the PC game (54,966 bytes, no extension) or a GameCube save (.gci); the file's three checksums are made again on save. The career stage is shown only (0 is the intro, 1 to 5 the career, 6 after it).
+= PC 版的生涯檔案（54,966 位元組，無副檔名）或 GameCube 存檔（.gci）；檔案的三個檢查碼會在儲存時重新計算。生涯階段僅顯示（0 為開場，1 到 5 為生涯，6 為生涯結束後）。
 
 Driver name
 = 車手名稱
@@ -80723,6 +80723,108 @@ systemData (title id 01007AD00013E000)
 wiiking2.sav (title id 01002DA013484000)
 = wiiking2.sav（title id 01002DA013484000）
 
+A Game Boy save from an emulator or a cartridge. You can change the money and each character's HP and stats.
+= Game Boy 存檔，來自模擬器或卡帶。可以修改：金錢，以及每位角色的 HP 和屬性。
+
+A Game Boy save from an emulator or a cartridge. You can change the money and each character's level, HP and MP.
+= Game Boy 存檔，來自模擬器或卡帶。可以修改：金錢，以及每位角色的等級、HP 和 MP。
+
+An NES save from an emulator or a cartridge. You can change the money and each character's level, experience and HP.
+= NES 存檔，來自模擬器或卡帶。可以修改：金錢，以及每位角色的等級、經驗值和 HP。
+
+A saved game (.pir) from the game's save disk. You can change the gold.
+= 遊戲存檔磁片中的存檔（.pir）。可以修改金幣。
+
+A saved game (CIVIL0.SVE) from the game's save disk. You can change your gold, government and advances, your rivals' gold, and the size, food, shields and buildings of your cities.
+= 遊戲存檔磁片中的存檔（CIVIL0.SVE）。可以修改你的金幣、政體和科技、對手的金幣，以及你的城市的規模、食物、盾牌和建築。
+
+A saved game (save01.mm3) from the game's save disk. You can change the party's gold, gems and food, and each character's level, experience, points and attributes.
+= 遊戲存檔磁片中的存檔（save01.mm3）。可以修改隊伍的金幣、寶石和食物，以及每位角色的等級、經驗值、點數和屬性。
+
+One character to a file. Copy it off the game's save disk or drawer, and put it back afterwards. You can change the experience, Hit Points, abilities and money.
+= 每個檔案一位角色。從遊戲的存檔磁片或資料夾中複製出來，修改後再放回去。可以修改經驗值、生命值、能力值和金錢。
+
+The game's save disk or drawer: an Amiga emulator keeps a save disk as an .adf image, and a game installed on a hard disk keeps its saves in its own drawer
+= 遊戲的存檔磁片或資料夾：Amiga 模擬器把存檔磁片保存為 .adf 映像，安裝在硬碟上的遊戲把存檔放在自己的資料夾裡
+
+Game screen: experience, Hit Points, abilities and money of a character
+= 遊戲頁面：一位角色的經驗值、生命值、能力值和金錢
+
+Game screen: GP, and each character's HP and stats
+= 遊戲頁面：GP，以及每位角色的 HP 和屬性
+
+Game screen: GP, and each character's level, HP, MP and stats
+= 遊戲頁面：GP，以及每位角色的等級、HP、MP 和屬性
+
+Game screen: gold, and each character's level, experience, HP and MP
+= 遊戲頁面：金幣，以及每位角色的等級、經驗值、HP 和 MP
+
+Game screen: gold, gems and food, and each character's level, experience, points and attributes
+= 遊戲頁面：金幣、寶石和食物，以及每位角色的等級、經驗值、點數和屬性
+
+Game screen: gold, government, advances, the rivals' gold, and the size, food, shields and buildings of your cities
+= 遊戲頁面：金幣、政體、科技、對手的金幣，以及你的城市的規模、食物、盾牌和建築
+
+Game screen: money, and each party member's level, HP and MP
+= 遊戲頁面：金錢，以及每位隊員的等級、HP 和 MP
+
+Game screen: money, the bank, and each character's level, experience, HP, PP and stats
+= 遊戲頁面：金錢、銀行存款，以及每位角色的等級、經驗值、HP、PP 和屬性
+
+Abilities now
+= 目前能力值
+
+Advances
+= 科技
+
+Cleric
+= 牧師
+
+Fight
+= 戰鬥
+
+Government
+= 政體
+
+Magic-User
+= 魔法師
+
+Mfg. Plant
+= 製造廠
+
+Palace
+= 宮殿
+
+Paladin
+= 聖騎士
+
+Research so far
+= 已累積的研究
+
+Strength %
+= 力量 %
+
+A GameCube save (.gci). You can change the terabytes that pay for upgrades. The game keeps them in two counts.
+= GameCube 存檔（.gci）。可以修改用來購買升級的 TB 數。遊戲用兩個計數保存它。
+
+An SNES save from an emulator or a cartridge. You can change the gold and how many of each item you carry.
+= 來自模擬器或卡帶的 SNES 存檔。可以修改金幣和隨身攜帶的每種物品的數量。
+
+An SNES save from an emulator or a cartridge. You can change the money and each character's experience, HP, AP and stats.
+= 來自模擬器或卡帶的 SNES 存檔。可以修改金錢，以及每個角色的經驗、HP、AP 和屬性。
+
+Game screen: money, and each character's experience, HP, AP and stats
+= 遊戲畫面：金錢，以及每個角色的經驗、HP、AP 和屬性
+
+Game screen: terabytes
+= 遊戲畫面：TB 數
+
+Terabytes, first count
+= TB 數（第一個計數）
+
+Terabytes, second count
+= TB 數（第二個計數）
+
 Tasks
 = 任務
 
@@ -81035,9 +81137,6 @@ Thrust
 Club
 = 棍棒
 
-Fight
-= 搏鬥
-
 Shoot
 = 射擊
 
@@ -81052,6 +81151,12 @@ Anti-magic
 
 Anti-fire
 = 抗火
+
+Game screen: each character's HP and BP
+= 遊戲畫面：每位角色的 HP 和 BP
+
+An NES save from an emulator or a cartridge. You can change each character's HP and BP.
+= NES 存檔，來自模擬器或卡帶。可以修改：每位角色的 HP 和 BP。
 
 Game screen: gold and every character's level, HP and AP
 = 遊戲畫面：金幣和每個角色的等級、HP和AP
@@ -81172,9 +81277,6 @@ Jewels
 
 Raises every alchemy ingredient to 99, the most the game lets you carry.
 = 將每種鍊金材料提升到 99，即遊戲允許攜帶的上限。
-
-Palace
-= 宮殿
 
 City walls
 = 城牆
@@ -81322,6 +81424,18 @@ Game screen: the fuel and crew of your flagship
 
 Game screen: coins and energy
 = 遊戲畫面：金幣和能量
+
+Game screen: gold, HP and MP
+= 遊戲畫面：金幣、HP 和 MP
+
+A Game Boy save from an emulator or a cartridge. You can change the gold, HP and MP.
+= Game Boy 存檔，來自模擬器或卡帶。可以修改：金幣、HP 和 MP。
+
+Game screen: gold, items, and each character's HP, MP and stats
+= 遊戲畫面：金幣、物品，以及每位角色的 HP、MP 和屬性
+
+A Game Boy save of the Japanese version (Selection II) from an emulator or a cartridge. You can change the gold, the items, and each character's HP, MP and stats.
+= 日版（Selection II）的 Game Boy 存檔，來自模擬器或卡帶。可以修改：金幣、物品，以及每位角色的 HP、MP 和屬性。
 
 Save 1: materials
 = 存檔 1: 材料
@@ -81562,9 +81676,6 @@ Outing Tickets
 
 Miis
 = Mii
-
-Cleric
-= 僧侶
 
 Pop Star
 = 偶像

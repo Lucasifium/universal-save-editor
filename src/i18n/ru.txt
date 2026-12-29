@@ -47377,8 +47377,8 @@ Saves from patch 2.0 and older keep the level, street cred and attributes in a w
 Game screen: money and driver name of a career profile file (the PC game); the file's three checksums are made again on save, and the career stage is shown
 = Экран игры: деньги и имя гонщика из файла профиля карьеры (игра для ПК); три контрольные суммы файла пересчитываются при сохранении, этап карьеры показывается
 
-A career profile of the PC game (54,966 bytes, no extension); the file's three checksums are made again on save. The career stage is shown only (0 is the intro, 1 to 5 the career, 6 after it).
-= Профиль карьеры из игры для ПК (54 966 байт, без расширения); три контрольные суммы файла пересчитываются при сохранении. Этап карьеры только показывается (0 — вступление, от 1 до 5 — карьера, 6 — после неё).
+A career profile of the PC game (54,966 bytes, no extension) or a GameCube save (.gci); the file's three checksums are made again on save. The career stage is shown only (0 is the intro, 1 to 5 the career, 6 after it).
+= Профиль карьеры из игры для ПК (54 966 байт, без расширения) или сохранение GameCube (.gci); три контрольные суммы файла пересчитываются при сохранении. Этап карьеры только показывается (0 — вступление, от 1 до 5 — карьера, 6 — после неё).
 
 Driver name
 = Имя гонщика
@@ -80722,6 +80722,108 @@ systemData (title id 01007AD00013E000)
 wiiking2.sav (title id 01002DA013484000)
 = wiiking2.sav (title id 01002DA013484000)
 
+A Game Boy save from an emulator or a cartridge. You can change the money and each character's HP and stats.
+= Сохранение Game Boy из эмулятора или с картриджа. Можно изменить: деньги, HP и характеристики каждого персонажа.
+
+A Game Boy save from an emulator or a cartridge. You can change the money and each character's level, HP and MP.
+= Сохранение Game Boy из эмулятора или с картриджа. Можно изменить: деньги, уровень, HP и MP каждого персонажа.
+
+An NES save from an emulator or a cartridge. You can change the money and each character's level, experience and HP.
+= Сохранение NES из эмулятора или с картриджа. Можно изменить: деньги, уровень, опыт и HP каждого персонажа.
+
+A saved game (.pir) from the game's save disk. You can change the gold.
+= Сохранение (.pir) с дискеты сохранений игры. Можно изменить золото.
+
+A saved game (CIVIL0.SVE) from the game's save disk. You can change your gold, government and advances, your rivals' gold, and the size, food, shields and buildings of your cities.
+= Сохранение (CIVIL0.SVE) с дискеты сохранений игры. Можно изменить своё золото, форму правления и открытия, золото соперников, а также размер, пищу, щиты и постройки своих городов.
+
+A saved game (save01.mm3) from the game's save disk. You can change the party's gold, gems and food, and each character's level, experience, points and attributes.
+= Сохранение (save01.mm3) с дискеты сохранений игры. Можно изменить золото, самоцветы и еду отряда, а также уровень, опыт, очки и характеристики каждого персонажа.
+
+One character to a file. Copy it off the game's save disk or drawer, and put it back afterwards. You can change the experience, Hit Points, abilities and money.
+= Один персонаж в файле. Скопируйте его с дискеты или из папки сохранений игры, а потом верните на место. Можно изменить опыт, очки здоровья, характеристики и деньги.
+
+The game's save disk or drawer: an Amiga emulator keeps a save disk as an .adf image, and a game installed on a hard disk keeps its saves in its own drawer
+= Дискета или папка сохранений игры: эмулятор Amiga хранит дискету сохранений как образ .adf, а игра, установленная на жёсткий диск, хранит сохранения в своей папке
+
+Game screen: experience, Hit Points, abilities and money of a character
+= Экран игры: опыт, очки здоровья, характеристики и деньги персонажа
+
+Game screen: GP, and each character's HP and stats
+= Экран игры: GP, HP и характеристики каждого персонажа
+
+Game screen: GP, and each character's level, HP, MP and stats
+= Экран игры: GP, уровень, HP, MP и характеристики каждого персонажа
+
+Game screen: gold, and each character's level, experience, HP and MP
+= Экран игры: золото, уровень, опыт, HP и MP каждого персонажа
+
+Game screen: gold, gems and food, and each character's level, experience, points and attributes
+= Экран игры: золото, самоцветы и еда, а также уровень, опыт, очки и характеристики каждого персонажа
+
+Game screen: gold, government, advances, the rivals' gold, and the size, food, shields and buildings of your cities
+= Экран игры: золото, форма правления, открытия, золото соперников, а также размер, пища, щиты и постройки ваших городов
+
+Game screen: money, and each party member's level, HP and MP
+= Экран игры: деньги, уровень, HP и MP каждого члена отряда
+
+Game screen: money, the bank, and each character's level, experience, HP, PP and stats
+= Экран игры: деньги, банк, уровень, опыт, HP, PP и характеристики каждого персонажа
+
+Abilities now
+= Характеристики сейчас
+
+Advances
+= Открытия
+
+Cleric
+= Жрец
+
+Fight
+= Бой
+
+Government
+= Форма правления
+
+Magic-User
+= Маг
+
+Mfg. Plant
+= Завод
+
+Palace
+= Дворец
+
+Paladin
+= Паладин
+
+Research so far
+= Накоплено исследований
+
+Strength %
+= Сила %
+
+A GameCube save (.gci). You can change the terabytes that pay for upgrades. The game keeps them in two counts.
+= Сохранение GameCube (.gci). Можно изменить терабайты, которыми оплачиваются улучшения. Игра хранит их в двух счётчиках.
+
+An SNES save from an emulator or a cartridge. You can change the gold and how many of each item you carry.
+= Сохранение SNES из эмулятора или с картриджа. Можно изменить золото и количество каждого предмета, который вы несёте.
+
+An SNES save from an emulator or a cartridge. You can change the money and each character's experience, HP, AP and stats.
+= Сохранение SNES из эмулятора или с картриджа. Можно изменить деньги, а также опыт, HP, AP и характеристики каждого персонажа.
+
+Game screen: money, and each character's experience, HP, AP and stats
+= Экран игры: деньги, а также опыт, HP, AP и характеристики каждого персонажа
+
+Game screen: terabytes
+= Экран игры: терабайты
+
+Terabytes, first count
+= Терабайты, первый счётчик
+
+Terabytes, second count
+= Терабайты, второй счётчик
+
 Tasks
 = Задания
 
@@ -81034,9 +81136,6 @@ Thrust
 Club
 = Дубина
 
-Fight
-= Бой
-
 Shoot
 = Стрельба
 
@@ -81051,6 +81150,12 @@ Anti-magic
 
 Anti-fire
 = Защита от огня
+
+Game screen: each character's HP and BP
+= Экран игры: HP и BP каждого персонажа
+
+An NES save from an emulator or a cartridge. You can change each character's HP and BP.
+= Сохранение NES из эмулятора или с картриджа. Можно изменить: HP и BP каждого персонажа.
 
 Game screen: gold and every character's level, HP and AP
 = Экран игры: золото и уровень, HP и AP каждого персонажа
@@ -81171,9 +81276,6 @@ Jewels
 
 Raises every alchemy ingredient to 99, the most the game lets you carry.
 = Доводит каждый алхимический ингредиент до 99, больше игра носить не даёт.
-
-Palace
-= Дворец
 
 City walls
 = Городские стены
@@ -81321,6 +81423,18 @@ Game screen: the fuel and crew of your flagship
 
 Game screen: coins and energy
 = Экран игры: монеты и энергия
+
+Game screen: gold, HP and MP
+= Экран игры: золото, HP и MP
+
+A Game Boy save from an emulator or a cartridge. You can change the gold, HP and MP.
+= Сохранение Game Boy из эмулятора или с картриджа. Можно изменить: золото, HP и MP.
+
+Game screen: gold, items, and each character's HP, MP and stats
+= Экран игры: золото, предметы, а также HP, MP и характеристики каждого персонажа
+
+A Game Boy save of the Japanese version (Selection II) from an emulator or a cartridge. You can change the gold, the items, and each character's HP, MP and stats.
+= Сохранение Game Boy японской версии (Selection II) из эмулятора или с картриджа. Можно изменить: золото, предметы, а также HP, MP и характеристики каждого персонажа.
 
 Save 1: materials
 = Сохранение 1: материалы
@@ -81561,9 +81675,6 @@ Outing Tickets
 
 Miis
 = Mii
-
-Cleric
-= Жрец
 
 Pop Star
 = Поп-звезда
