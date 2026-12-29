@@ -1,0 +1,92 @@
+name = "Final Fantasy Tactics Advance (GBA, emulator saves)"
+tab = "Clan"
+accent = [70, 120, 190]
+kind = "Final Fantasy Tactics Advance save"
+markers = []
+subtitle = "The cartridge save of the American or European game, from an emulator or a cartridge reader. Gil, every clan member's level, stats and abilities, and every item. Close the emulator first."
+
+[[tables]]
+title = "Status"
+path = "/Status"
+name = []
+cols = [
+    ["Slot 1", "/Slot 1"],
+    ["Slot 2", "/Slot 2"],
+    ["Slot 3", "/Slot 3"],
+]
+
+[[tables]]
+title = "Clan"
+path = "/Clan"
+name = []
+cols = [
+    ["Level", "/Level"],
+    ["EXP", "/EXP"],
+    ["HP", "/HP"],
+    ["MP", "/MP"],
+    ["Weapon Attack", "/Weapon Attack"],
+    ["Weapon Defense", "/Weapon Defense"],
+    ["Magic Power", "/Magic Power"],
+    ["Magic Resistance", "/Magic Resistance"],
+    ["All abilities", "/All abilities"],
+]
+
+[[tables]]
+title = "Weapons"
+path = "/Weapons"
+name = []
+cols = [
+    ["Slot 1", "/Slot 1"],
+    ["Slot 2", "/Slot 2"],
+    ["Slot 3", "/Slot 3"],
+]
+
+[[tables]]
+title = "Shields"
+path = "/Shields"
+name = []
+cols = [
+    ["Slot 1", "/Slot 1"],
+    ["Slot 2", "/Slot 2"],
+    ["Slot 3", "/Slot 3"],
+]
+
+[[tables]]
+title = "Helmets"
+path = "/Helmets"
+name = []
+cols = [
+    ["Slot 1", "/Slot 1"],
+    ["Slot 2", "/Slot 2"],
+    ["Slot 3", "/Slot 3"],
+]
+
+[[tables]]
+title = "Armor"
+path = "/Armor"
+name = []
+cols = [
+    ["Slot 1", "/Slot 1"],
+    ["Slot 2", "/Slot 2"],
+    ["Slot 3", "/Slot 3"],
+]
+
+[[tables]]
+title = "Accessories"
+path = "/Accessories"
+name = []
+cols = [
+    ["Slot 1", "/Slot 1"],
+    ["Slot 2", "/Slot 2"],
+    ["Slot 3", "/Slot 3"],
+]
+
+[[tables]]
+title = "Items"
+path = "/Items"
+name = []
+cols = [
+    ["Slot 1", "/Slot 1"],
+    ["Slot 2", "/Slot 2"],
+    ["Slot 3", "/Slot 3"],
+]

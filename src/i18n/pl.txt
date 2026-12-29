@@ -74964,3 +74964,285 @@ Challenge 29
 
 Challenge 30
 = Wyzwanie 30
+
+save0000.sav from the game's save folder. Halos, lollipops and what is equipped. Close the emulator first.
+= save0000.sav z folderu zapisów gry. Aureole, lizaki i założone wyposażenie. Najpierw zamknij emulator.
+
+GameData.bin from the game's save folder. Lives, unlocked episodes, and the Super Gems, challenge and Pixel Toad of every course. Close the emulator first.
+= GameData.bin z folderu zapisów gry. Życia, odblokowane epizody oraz superklejnoty, wyzwanie i pikselowy Toad z każdego poziomu. Najpierw zamknij emulator.
+
+ProfileData from the save folder on a PlayStation 2 card. Your cash. Close the emulator first.
+= ProfileData z folderu zapisu na karcie PlayStation 2. Twoja gotówka. Najpierw zamknij emulator.
+
+The cartridge save of the American or European game, from an emulator or a cartridge reader. Gil, every clan member's level, stats and abilities, and every item. Close the emulator first.
+= Zapis z kartridża wersji amerykańskiej lub europejskiej, z emulatora lub czytnika kartridży. Gile, poziom, statystyki i umiejętności każdego członka klanu oraz wszystkie przedmioty. Najpierw zamknij emulator.
+
+One save slot of the save folder on a PlayStation 2 card. Gold, casino chips and health. Close the emulator first.
+= Jeden slot z folderu zapisu na karcie PlayStation 2. Złoto, żetony z kasyna i zdrowie. Najpierw zamknij emulator.
+
+One save slot of the save folder on a PlayStation 2 card. Your money. Close the emulator first.
+= Jeden slot z folderu zapisu na karcie PlayStation 2. Twoje pieniądze. Najpierw zamknij emulator.
+
+The cartridge save of the DS game. The drivers, karts and cups you have unlocked, every cup's trophy and rank, and the rank of every mission. Close the emulator first.
+= Zapis z kartridża gry na DS. Odblokowani kierowcy, gokarty i puchary, trofeum i ranga każdego pucharu oraz ranga każdej misji. Najpierw zamknij emulator.
+
+A .gci file of a GameCube memory card, from an emulator or a memory card manager. Pokos, sprays, the Pikmin in the Onions and the ship, and equipment of every slot in use. Close the emulator first.
+= Plik .gci z karty pamięci GameCube, z emulatora lub programu do obsługi kart. Poko, spraye, Pikminy w Cebulach i na statku oraz wyposażenie każdego używanego slotu. Najpierw zamknij emulator.
+
+A day's save from the game's save folder. How much juice is left and how many Pikmin of each color are in the Onion. Close the emulator first.
+= Zapis jednego dnia z folderu zapisów gry. Ile soku zostało i ile Pikminów każdego koloru jest w Cebuli. Najpierw zamknij emulator.
+
+A .gci file of a GameCube memory card, from an emulator or a memory card manager. Fox's scarabs, health, magic and BafomDads, and Tricky's energy, of every slot in use. Close the emulator first.
+= Plik .gci z karty pamięci GameCube, z emulatora lub programu do obsługi kart. Skarabeusze, zdrowie, magia i BafomDady Foksa oraz energia Tricky'ego w każdym używanym slocie. Najpierw zamknij emulator.
+
+The cartridge save of the Super Nintendo game, from an emulator or a cartridge reader. The exits found and switch palaces of every slot in use. Close the emulator first.
+= Zapis z kartridża gry na Super Nintendo, z emulatora lub czytnika kartridży. Znalezione wyjścia i pałace przełączników każdego używanego slotu. Najpierw zamknij emulator.
+
+A .gci file of a GameCube memory card, or the save folder on a PlayStation 2 card. Viewtiful Points, life and VFX Power of every slot in use. Close the emulator first.
+= Plik .gci z karty pamięci GameCube albo folder zapisu na karcie PlayStation 2. Punkty Viewtiful, życie i moc VFX każdego używanego slotu. Najpierw zamknij emulator.
+
+Slot00 (one file for each slot) from the game's save folder. Your coins. Close the emulator first.
+= Slot00 (jeden plik na slot) z folderu zapisów gry. Twoje monety. Najpierw zamknij emulator.
+
+Unlocked episodes
+= Odblokowane epizody
+
+Episode 1
+= Epizod 1
+
+Episode 2
+= Epizod 2
+
+Episode 3
+= Epizod 3
+
+Bonus episode
+= Epizod dodatkowy
+
+Special episode
+= Epizod specjalny
+
+Helmets
+= Hełmy
+
+Karts
+= Gokarty
+
+Grand Prix
+= Grand Prix
+
+Switch Palaces
+= Pałace przełączników
+
+savedata.dat from the game's save folder. Beads, and the stamp patches, flowers and wool of every level. Close the emulator first.
+= savedata.dat z folderu zapisów gry. Koraliki oraz naszywki z pieczątkami, kwiaty i włóczka z każdego poziomu. Najpierw zamknij emulator.
+
+A .vms or .dci file of a Dreamcast memory card. Your hero's stats, health and gold. Close the emulator first.
+= Plik .vms lub .dci z karty pamięci Dreamcast. Statystyki, zdrowie i złoto twojego bohatera. Najpierw zamknij emulator.
+
+A .vms or .dci file of a Dreamcast memory card. The money for the Item Shop. Close the emulator first.
+= Plik .vms lub .dci z karty pamięci Dreamcast. Pieniądze na zakupy w sklepie z przedmiotami. Najpierw zamknij emulator.
+
+The cartridge save of the Nintendo 64 game, from an emulator or a cartridge reader. Red Gems. Close the emulator first.
+= Zapis z kartridża gry na Nintendo 64, z emulatora lub czytnika kartridży. Czerwone klejnoty. Najpierw zamknij emulator.
+
+VR
+= VR
+
+Midas's Testament
+= Midas's Testament
+
+<save>.vms or .dci
+= <zapis>.vms lub .dci
+
+BASLUS-21503GODHD000 and up inside the save folder
+= BASLUS-21503GODHD000 i kolejne w folderze zapisu
+
+BISLPS-25505S00 and up inside the save folder
+= BISLPS-25505S00 i kolejne w folderze zapisu
+
+ProfileData inside the save folder
+= ProfileData w folderze zapisu
+
+save0000.sav and up
+= save0000.sav i kolejne
+
+single0.sav and up
+= single0.sav i kolejne
+
+All abilities
+= Wszystkie umiejętności
+
+All flowers and wool
+= Wszystkie kwiaty i włóczka
+
+All stamp patches
+= Wszystkie naszywki z pieczątkami
+
+Beads
+= Koraliki
+
+Bloody Rose Lollipop
+= Lizak krwawej róży
+
+Mega Bloody Rose Lollipop
+= Mega lizak krwawej róży
+
+Green Herb Lollipop
+= Lizak z zielonych ziół
+
+Mega Green Herb Lollipop
+= Mega lizak z zielonych ziół
+
+Purple Magic Lollipop
+= Lizak fioletowej magii
+
+Mega Purple Magic Lollipop
+= Mega lizak fioletowej magii
+
+Yellow Moon Lollipop
+= Lizak żółtego księżyca
+
+Mega Yellow Moon Lollipop
+= Mega lizak żółtego księżyca
+
+Red Hot Shot
+= Red Hot Shot
+
+Blue, bud
+= Niebieski, pąk
+
+Blue, flower
+= Niebieski, kwiat
+
+Blue, leaf
+= Niebieski, liść
+
+Red, bud
+= Czerwony, pąk
+
+Red, flower
+= Czerwony, kwiat
+
+Red, leaf
+= Czerwony, liść
+
+Rock, bud
+= Kamienny, pąk
+
+Rock, flower
+= Kamienny, kwiat
+
+Rock, leaf
+= Kamienny, liść
+
+Winged, bud
+= Skrzydlaty, pąk
+
+Winged, flower
+= Skrzydlaty, kwiat
+
+Winged, leaf
+= Skrzydlaty, liść
+
+Yellow, bud
+= Żółty, pąk
+
+Yellow, flower
+= Żółty, kwiat
+
+Yellow, leaf
+= Żółty, liść
+
+Pikmin
+= Pikminy
+
+Pixel Toad
+= Pikselowy Toad
+
+Super Gem 1
+= Superklejnot 1
+
+Super Gem 2
+= Superklejnot 2
+
+Super Gem 3
+= Superklejnot 3
+
+Casino chips
+= Żetony z kasyna
+
+Costume
+= Kostium
+
+Energy Crystals
+= Kryształy energii
+
+Red Gems
+= Czerwone klejnoty
+
+VFX Power
+= Moc VFX
+
+Viewtiful Points
+= Punkty Viewtiful
+
+Weapon Attack
+= Atak broni
+
+Weapon Defense
+= Obrona broni
+
+The cartridge save of the Game Boy Advance game, from an emulator or a cartridge reader. The Energy Crystals of every slot in use. Close the emulator first.
+= Zapis z kartridża gry na Game Boy Advance, z emulatora lub czytnika kartridży. Kryształy energii każdego używanego slotu. Najpierw zamknij emulator.
+
+The emulator's memory card folder: Flycast keeps its cards in its data folder, and the cards' own managers save one file for each game
+= Folder kart pamięci emulatora: Flycast trzyma karty w swoim folderze danych, a programy do obsługi kart zapisują po jednym pliku na grę
+
+Game screen: Energy Crystals of every slot
+= Ekran gry: kryształy energii każdego slotu
+
+Game screen: Red Gems
+= Ekran gry: czerwone klejnoty
+
+Game screen: beads, stamp patches, flowers and wool
+= Ekran gry: koraliki, naszywki z pieczątkami, kwiaty i włóczka
+
+Game screen: exits found and switch palaces of all three slots
+= Ekran gry: znalezione wyjścia i pałace przełączników wszystkich trzech slotów
+
+Game screen: for every slot in use the Pokos, sprays, how many Pikmin of each color you have, and equipment
+= Ekran gry: dla każdego używanego slotu Poko, spraye, liczba Pikminów każdego koloru i wyposażenie
+
+Game screen: for every slot in use the Viewtiful Points, life and VFX Power
+= Ekran gry: dla każdego używanego slotu punkty Viewtiful, życie i moc VFX
+
+Game screen: for every slot in use the scarabs, heart containers, health, magic, BafomDads and Tricky's energy
+= Ekran gry: dla każdego używanego slotu skarabeusze, pojemniki serc, zdrowie, magia, BafomDady i energia Tricky'ego
+
+Game screen: gil, every clan member's level, stats and abilities, and every item
+= Ekran gry: gile, poziom, statystyki i umiejętności każdego członka klanu oraz wszystkie przedmioty
+
+Game screen: gold, casino chips and health
+= Ekran gry: złoto, żetony z kasyna i zdrowie
+
+Game screen: halos, lollipops, weapons, accessories and costume
+= Ekran gry: aureole, lizaki, broń, akcesoria i kostium
+
+Game screen: how many Pikmin of each color you have, and juice
+= Ekran gry: ile masz Pikminów każdego koloru oraz sok
+
+Game screen: lives, episodes, and the Super Gems and challenge of every course
+= Ekran gry: życia, epizody oraz superklejnoty i wyzwanie z każdego poziomu
+
+Game screen: money for the Item Shop
+= Ekran gry: pieniądze na zakupy w sklepie z przedmiotami
+
+Game screen: unlocked drivers, karts and cups, trophies, ranks and missions
+= Ekran gry: odblokowani kierowcy, gokarty i puchary, trofea, rangi i misje
+
+Game screen: your cash
+= Ekran gry: twoja gotówka
+
+Game screen: your hero's stats, health and gold
+= Ekran gry: statystyki, zdrowie i złoto twojego bohatera

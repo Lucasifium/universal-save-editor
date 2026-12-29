@@ -74965,3 +74965,285 @@ Challenge 29
 
 Challenge 30
 = チャレンジ30
+
+save0000.sav from the game's save folder. Halos, lollipops and what is equipped. Close the emulator first.
+= ゲームのセーブフォルダーにあるsave0000.sav。ヘイロウ、キャンディー、装備中のものを編集できます。先にエミュレーターを閉じてください。
+
+GameData.bin from the game's save folder. Lives, unlocked episodes, and the Super Gems, challenge and Pixel Toad of every course. Close the emulator first.
+= ゲームのセーブフォルダーにあるGameData.bin。残り人数、解放したエピソード、各コースのスーパージェム、チャレンジ、ドットキノピオを編集できます。先にエミュレーターを閉じてください。
+
+ProfileData from the save folder on a PlayStation 2 card. Your cash. Close the emulator first.
+= PlayStation 2のメモリーカードのセーブフォルダーにあるProfileData。所持金を編集できます。先にエミュレーターを閉じてください。
+
+The cartridge save of the American or European game, from an emulator or a cartridge reader. Gil, every clan member's level, stats and abilities, and every item. Close the emulator first.
+= 北米版または欧州版のカートリッジセーブ（エミュレーターまたはカートリッジリーダーのもの）。ギル、クランメンバー全員のレベル、能力値、アビリティ、すべてのアイテムを編集できます。先にエミュレーターを閉じてください。
+
+One save slot of the save folder on a PlayStation 2 card. Gold, casino chips and health. Close the emulator first.
+= PlayStation 2のメモリーカードのセーブフォルダーにあるスロット1つ分のファイル。ゴールド、カジノチップ、体力を編集できます。先にエミュレーターを閉じてください。
+
+One save slot of the save folder on a PlayStation 2 card. Your money. Close the emulator first.
+= PlayStation 2のメモリーカードのセーブフォルダーにあるスロット1つ分のファイル。所持金を編集できます。先にエミュレーターを閉じてください。
+
+The cartridge save of the DS game. The drivers, karts and cups you have unlocked, every cup's trophy and rank, and the rank of every mission. Close the emulator first.
+= DS版のカートリッジセーブ。解放したドライバー、カート、カップ、各カップのトロフィーとランク、各ミッションのランクを編集できます。先にエミュレーターを閉じてください。
+
+A .gci file of a GameCube memory card, from an emulator or a memory card manager. Pokos, sprays, the Pikmin in the Onions and the ship, and equipment of every slot in use. Close the emulator first.
+= ゲームキューブのメモリーカードの.gciファイル（エミュレーターまたはカード管理ソフトのもの）。使用中の各スロットのポコ、スプレー、オニヨンと宇宙船にいるピクミン、装備を編集できます。先にエミュレーターを閉じてください。
+
+A day's save from the game's save folder. How much juice is left and how many Pikmin of each color are in the Onion. Close the emulator first.
+= ゲームのセーブフォルダーにある1日分のセーブ。残りの果汁と、オニヨンにいる各色のピクミンの数を編集できます。先にエミュレーターを閉じてください。
+
+A .gci file of a GameCube memory card, from an emulator or a memory card manager. Fox's scarabs, health, magic and BafomDads, and Tricky's energy, of every slot in use. Close the emulator first.
+= ゲームキューブのメモリーカードの.gciファイル（エミュレーターまたはカード管理ソフトのもの）。使用中の各スロットのフォックスのスカラベ、体力、魔力、BafomDadと、トリッキーのエネルギーを編集できます。先にエミュレーターを閉じてください。
+
+The cartridge save of the Super Nintendo game, from an emulator or a cartridge reader. The exits found and switch palaces of every slot in use. Close the emulator first.
+= スーパーファミコン版のカートリッジセーブ（エミュレーターまたはカートリッジリーダーのもの）。使用中の各スロットの見つけたゴールド数とスイッチの宮殿を編集できます。先にエミュレーターを閉じてください。
+
+A .gci file of a GameCube memory card, or the save folder on a PlayStation 2 card. Viewtiful Points, life and VFX Power of every slot in use. Close the emulator first.
+= ゲームキューブのメモリーカードの.gciファイル、またはPlayStation 2のメモリーカードのセーブフォルダー。使用中の各スロットのビューティフルポイント、ライフ、VFXパワーを編集できます。先にエミュレーターを閉じてください。
+
+Slot00 (one file for each slot) from the game's save folder. Your coins. Close the emulator first.
+= ゲームのセーブフォルダーにあるSlot00（スロットごとに1ファイル）。コインを編集できます。先にエミュレーターを閉じてください。
+
+Unlocked episodes
+= 解放したエピソード
+
+Episode 1
+= エピソード1
+
+Episode 2
+= エピソード2
+
+Episode 3
+= エピソード3
+
+Bonus episode
+= ボーナスエピソード
+
+Special episode
+= スペシャルエピソード
+
+Helmets
+= 兜
+
+Karts
+= カート
+
+Grand Prix
+= グランプリ
+
+Switch Palaces
+= スイッチの宮殿
+
+savedata.dat from the game's save folder. Beads, and the stamp patches, flowers and wool of every level. Close the emulator first.
+= ゲームのセーブフォルダーにあるsavedata.dat。ビーズと、各コースのハンコワッペン、スマイルフラワー、毛糸を編集できます。先にエミュレーターを閉じてください。
+
+A .vms or .dci file of a Dreamcast memory card. Your hero's stats, health and gold. Close the emulator first.
+= ドリームキャストのメモリーカードの.vmsまたは.dciファイル。ヒーローの能力値、体力、ゴールドを編集できます。先にエミュレーターを閉じてください。
+
+A .vms or .dci file of a Dreamcast memory card. The money for the Item Shop. Close the emulator first.
+= ドリームキャストのメモリーカードの.vmsまたは.dciファイル。アイテムショップで使うお金を編集できます。先にエミュレーターを閉じてください。
+
+The cartridge save of the Nintendo 64 game, from an emulator or a cartridge reader. Red Gems. Close the emulator first.
+= NINTENDO64版のカートリッジセーブ（エミュレーターまたはカートリッジリーダーのもの）。赤いジェムを編集できます。先にエミュレーターを閉じてください。
+
+VR
+= VR
+
+Midas's Testament
+= Midas's Testament
+
+<save>.vms or .dci
+= <セーブ>.vms または .dci
+
+BASLUS-21503GODHD000 and up inside the save folder
+= セーブフォルダー内のBASLUS-21503GODHD000以降
+
+BISLPS-25505S00 and up inside the save folder
+= セーブフォルダー内のBISLPS-25505S00以降
+
+ProfileData inside the save folder
+= セーブフォルダー内のProfileData
+
+save0000.sav and up
+= save0000.sav以降
+
+single0.sav and up
+= single0.sav以降
+
+All abilities
+= すべてのアビリティ
+
+All flowers and wool
+= すべての花と毛糸
+
+All stamp patches
+= すべてのハンコワッペン
+
+Beads
+= ビーズ
+
+Bloody Rose Lollipop
+= ブラッディローズキャンディー
+
+Mega Bloody Rose Lollipop
+= メガブラッディローズキャンディー
+
+Green Herb Lollipop
+= グリーンハーブキャンディー
+
+Mega Green Herb Lollipop
+= メガグリーンハーブキャンディー
+
+Purple Magic Lollipop
+= パープルマジックキャンディー
+
+Mega Purple Magic Lollipop
+= メガパープルマジックキャンディー
+
+Yellow Moon Lollipop
+= イエロームーンキャンディー
+
+Mega Yellow Moon Lollipop
+= メガイエロームーンキャンディー
+
+Red Hot Shot
+= レッドホットショット
+
+Blue, bud
+= 青、つぼみ
+
+Blue, flower
+= 青、花
+
+Blue, leaf
+= 青、葉
+
+Red, bud
+= 赤、つぼみ
+
+Red, flower
+= 赤、花
+
+Red, leaf
+= 赤、葉
+
+Rock, bud
+= 岩、つぼみ
+
+Rock, flower
+= 岩、花
+
+Rock, leaf
+= 岩、葉
+
+Winged, bud
+= 羽、つぼみ
+
+Winged, flower
+= 羽、花
+
+Winged, leaf
+= 羽、葉
+
+Yellow, bud
+= 黄、つぼみ
+
+Yellow, flower
+= 黄、花
+
+Yellow, leaf
+= 黄、葉
+
+Pikmin
+= ピクミン
+
+Pixel Toad
+= ドットキノピオ
+
+Super Gem 1
+= スーパージェム1
+
+Super Gem 2
+= スーパージェム2
+
+Super Gem 3
+= スーパージェム3
+
+Casino chips
+= カジノチップ
+
+Costume
+= コスチューム
+
+Energy Crystals
+= エネルゲン水晶
+
+Red Gems
+= 赤いジェム
+
+VFX Power
+= VFXパワー
+
+Viewtiful Points
+= ビューティフルポイント
+
+Weapon Attack
+= 武器攻撃力
+
+Weapon Defense
+= 武器防御力
+
+The cartridge save of the Game Boy Advance game, from an emulator or a cartridge reader. The Energy Crystals of every slot in use. Close the emulator first.
+= ゲームボーイアドバンス版のカートリッジセーブ（エミュレーターまたはカートリッジリーダーのもの）。使用中の各スロットのエネルゲン水晶を編集できます。先にエミュレーターを閉じてください。
+
+The emulator's memory card folder: Flycast keeps its cards in its data folder, and the cards' own managers save one file for each game
+= エミュレーターのメモリーカードフォルダー：Flycastはデータフォルダーにカードを保存し、カード管理ソフトはゲームごとに1ファイルを保存します
+
+Game screen: Energy Crystals of every slot
+= ゲーム画面：各スロットのエネルゲン水晶
+
+Game screen: Red Gems
+= ゲーム画面：赤いジェム
+
+Game screen: beads, stamp patches, flowers and wool
+= ゲーム画面：ビーズ、ハンコワッペン、スマイルフラワー、毛糸
+
+Game screen: exits found and switch palaces of all three slots
+= ゲーム画面：3つのスロットすべての見つけたゴールド数とスイッチの宮殿
+
+Game screen: for every slot in use the Pokos, sprays, how many Pikmin of each color you have, and equipment
+= ゲーム画面：使用中の各スロットのポコ、スプレー、各色のピクミンの数、装備
+
+Game screen: for every slot in use the Viewtiful Points, life and VFX Power
+= ゲーム画面：使用中の各スロットのビューティフルポイント、ライフ、VFXパワー
+
+Game screen: for every slot in use the scarabs, heart containers, health, magic, BafomDads and Tricky's energy
+= ゲーム画面：使用中の各スロットのスカラベ、ハートの器、体力、魔力、BafomDad、トリッキーのエネルギー
+
+Game screen: gil, every clan member's level, stats and abilities, and every item
+= ゲーム画面：ギル、クランメンバー全員のレベル、能力値、アビリティ、すべてのアイテム
+
+Game screen: gold, casino chips and health
+= ゲーム画面：ゴールド、カジノチップ、体力
+
+Game screen: halos, lollipops, weapons, accessories and costume
+= ゲーム画面：ヘイロウ、キャンディー、武器、アクセサリー、コスチューム
+
+Game screen: how many Pikmin of each color you have, and juice
+= ゲーム画面：各色のピクミンの数と果汁
+
+Game screen: lives, episodes, and the Super Gems and challenge of every course
+= ゲーム画面：残り人数、エピソード、各コースのスーパージェムとチャレンジ
+
+Game screen: money for the Item Shop
+= ゲーム画面：アイテムショップで使うお金
+
+Game screen: unlocked drivers, karts and cups, trophies, ranks and missions
+= ゲーム画面：解放したドライバー、カート、カップ、トロフィー、ランク、ミッション
+
+Game screen: your cash
+= ゲーム画面：所持金
+
+Game screen: your hero's stats, health and gold
+= ゲーム画面：ヒーローの能力値、体力、ゴールド

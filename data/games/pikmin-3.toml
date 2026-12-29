@@ -1,0 +1,35 @@
+name = "Pikmin 3 (Switch, Wii U)"
+tab = "Pikmin"
+accent = [210, 70, 50]
+kind = "Pikmin 3 save"
+markers = []
+subtitle = "A day's save from the game's save folder. How much juice is left and how many Pikmin of each color are in the Onion. Close the emulator first."
+tiles = [
+    ["Juice", "/Status/Juice"],
+]
+
+[[sections]]
+title = "Status"
+rows = [
+    ["Day", "/Status/Day"],
+]
+
+[[sections]]
+title = "Pikmin"
+rows = [
+    ["Red, leaf", "/Pikmin/Red, leaf"],
+    ["Red, bud", "/Pikmin/Red, bud"],
+    ["Red, flower", "/Pikmin/Red, flower"],
+    ["Yellow, leaf", "/Pikmin/Yellow, leaf"],
+    ["Yellow, bud", "/Pikmin/Yellow, bud"],
+    ["Yellow, flower", "/Pikmin/Yellow, flower"],
+    ["Blue, leaf", "/Pikmin/Blue, leaf"],
+    ["Blue, bud", "/Pikmin/Blue, bud"],
+    ["Blue, flower", "/Pikmin/Blue, flower"],
+    ["Rock, leaf", "/Pikmin/Rock, leaf"],
+    ["Rock, bud", "/Pikmin/Rock, bud"],
+    ["Rock, flower", "/Pikmin/Rock, flower"],
+    ["Winged, leaf", "/Pikmin/Winged, leaf"],
+    ["Winged, bud", "/Pikmin/Winged, bud"],
+    ["Winged, flower", "/Pikmin/Winged, flower"],
+]
