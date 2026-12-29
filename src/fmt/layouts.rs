@@ -237,9 +237,6 @@ pub(super) fn value(b: &mut Builder, slot: Option<&str>, path: &str, at: usize, 
         Some("u16") => Kind::U16,
         Some("u24") => Kind::U24,
         Some("u32") => Kind::U32,
-        Some("c8") => Kind::Bcd8,
-        Some("c16") => Kind::Bcd16,
-        Some("c24") => Kind::Bcd24,
         Some("u64") => Kind::U64,
         Some("i16") => Kind::I16,
         Some("i32") => Kind::I32,
@@ -247,6 +244,7 @@ pub(super) fn value(b: &mut Builder, slot: Option<&str>, path: &str, at: usize, 
         // Decimal digits, two to a byte.
         Some("c8") => Kind::Bcd8,
         Some("c16") => Kind::Bcd16,
+        Some("c24") => Kind::Bcd24,
         _ => return Err(bad()),
     };
     if limits == "-" {
