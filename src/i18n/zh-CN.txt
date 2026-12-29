@@ -39912,8 +39912,8 @@ Common places emulators and games keep save files:
 Common places games keep save files on this PC:
 = 这台电脑上游戏常用的存档位置：
 
-{0} games, {1} of them with a screen of their own: Elden Ring, Baldur's Gate, Mass Effect, Final Fantasy, Stardew Valley, Terraria, Cyberpunk 2077 and many more · Pokémon Gen I–III (emulator saves) · {2}
-= {0} 款游戏，其中 {1} 款有专属界面：Elden Ring、Baldur's Gate、Mass Effect、Final Fantasy、Stardew Valley、Terraria、Cyberpunk 2077 等等 · 宝可梦第一至三世代（模拟器存档） · {2}
+Supports {0}+ PC games and {1}+ console games, {2} of them with a screen of their own: Elden Ring, Baldur's Gate, Mass Effect, Final Fantasy, Stardew Valley, Terraria, Cyberpunk 2077 and many more · Pokémon Gen I–III (emulator saves) · {3}
+= 支持 {0}+ 款 PC 游戏和 {1}+ 款主机游戏，其中 {2} 款有专属界面：Elden Ring、Baldur's Gate、Mass Effect、Final Fantasy、Stardew Valley、Terraria、Cyberpunk 2077 等等 · 宝可梦第一至三世代（模拟器存档） · {3}
 
 the full list is on the website
 = 完整列表见网站
@@ -70861,8 +70861,8 @@ Careers and sandboxes from %USERPROFILE%\Saved Games\Frontier Developments\Juras
 Chitose
 = 千岁
 
-CommanderSlot000.sav from %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames. The officers of your station: their trait, missions, years of service and stress. Stress runs from 0 to 1 and is only in the file for officers who have some. Close the game first.
-= %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames 中的 CommanderSlot000.sav。你警局里的队员：特性、任务数、服役年数和压力。压力为 0 到 1，只有承受压力的队员才会写在文件里。请先关闭游戏。
+CommanderSlot000.sav from %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames. The officers of your station: their trait, missions, years of service and stress. Stress runs from 0 to 1 and is only in the file for officers who have some. A file with the game's checksum in it opens for viewing only. Close the game first.
+= %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames 中的 CommanderSlot000.sav。你警局里的队员：特性、任务数、服役年数和压力。压力为 0 到 1，只有承受压力的队员才会写在文件里。带有游戏校验和的文件只能查看。请先关闭游戏。
 
 Crazy Delivery, course {0}
 = Crazy Delivery，路线 {0}
@@ -70882,8 +70882,8 @@ Game screen: every character's traits and trait points, archetype levels, materi
 Game screen: money, the upgrades of the Goromaru and the best scores of the minigames. The save is decrypted, with its checksum kept right
 = 游戏界面：金钱、Goromaru 号的强化以及小游戏最高分。存档会解密，校验和保持正确
 
-Game screen: the best rating, best time and times completed of every mission (LevelStats.sav), and the missions and grades that open rewards (MetaGameProfile.sav). Commander mode (CommanderSlot000.sav): every officer's trait, missions, years of service and stress
-= 游戏界面：每个任务的最佳评分、最佳时间和完成次数（LevelStats.sav），以及解锁奖励的任务和评级（MetaGameProfile.sav）。指挥官模式（CommanderSlot000.sav）：每名队员的特性、任务数、服役年数和压力
+Game screen: the best rating, best time and times completed of every mission (LevelStats.sav), and the missions and grades that open rewards (MetaGameProfile.sav). Commander mode (CommanderSlot000.sav): every officer's trait, missions, years of service and stress (a file with the game's checksum in it can only be viewed)
+= 游戏界面：每个任务的最佳评分、最佳时间和完成次数（LevelStats.sav），以及解锁奖励的任务和评级（MetaGameProfile.sav）。指挥官模式（CommanderSlot000.sav）：每名队员的特性、任务数、服役年数和压力（带有游戏校验和的文件只能查看）
 
 Game screen: the best score and best time of every mission, on normal and on hard. The save's encryption and checksum are redone on write
 = 游戏界面：每个任务在普通和困难难度下的最高分和最佳用时。存档的加密和校验和会在写入时重新处理
@@ -71004,6 +71004,9 @@ profile.sav from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, in the folder named af
 
 save_0.sav, save_1.sav and so on from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, in the folder named after your account: one file for each character. Shows the places, bosses and items that the campaign and the adventure rolled, and the area each is in. A new difficulty counts for the world as it is, without a new roll. Close the game first.
 = %LOCALAPPDATA%\Remnant2\Saved\SaveGames 下以你的账号命名的文件夹中的 save_0.sav、save_1.sav 等，每个角色一个文件。显示战役和冒险模式随机到的地点、首领和物品，以及它们所在的区域。新的难度直接用于当前的世界，不会重新随机。请先关闭游戏。
+
+This commander file has a checksum from the game that the editor can't work out again, so it opens for viewing only.
+= 此指挥官文件带有游戏的校验和，编辑器无法重新计算，因此只能查看。
 
 Ball
 = 小球

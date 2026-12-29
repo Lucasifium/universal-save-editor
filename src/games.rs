@@ -1396,7 +1396,7 @@ pub const GAMES: &[GameInfo] = &[
     game!("Rayman 2: The Great Escape (N64, emulator saves)", "Game screen: current level, power fists, masks, silver lums, cages and story events of each save slot. Broken cages lengthen the health bar", N64_FOLDER, r"<ROM name>.mpk (Controller Pak, 32 KiB)", [(Documents, "Project64"), (AppData, "Project64"), (Documents, "ROMs")], ["*Rayman 2*.mpk", "*Rayman 2*.n64"], 3),
     game!("Rayman Redemption", "Game screen: tings, lives and health", r"%LOCALAPPDATA%\RaymanRedemption", "rayrede<n>.txt", [(LocalAppData, "RaymanRedemption")], ["rayrede?.txt"], 1),
     game!("Razed (Switch)", "Game screen: abilities, totals and finished levels", SWITCH_FOLDER, "PlayerGameState_ (title id 0100CB5009A2C000)", [(AppData, r"yuzu\nand\user\save\0000000000000000"), (AppData, r"Ryujinx\bis\user\save")], ["PlayerGameState_*"], 4),
-    game!("Ready or Not", "Game screen: the best rating, best time and times completed of every mission (LevelStats.sav), and the missions and grades that open rewards (MetaGameProfile.sav). Commander mode (CommanderSlot000.sav): every officer's trait, missions, years of service and stress", r"%LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames", r"LevelStats.sav, CommanderSlot000.sav, MetaGameProfile.sav", [(LocalAppData, r"ReadyOrNot\Saved\SaveGames")], ["*.sav"], 1),
+    game!("Ready or Not", "Game screen: the best rating, best time and times completed of every mission (LevelStats.sav), and the missions and grades that open rewards (MetaGameProfile.sav). Commander mode (CommanderSlot000.sav): every officer's trait, missions, years of service and stress (a file with the game's checksum in it can only be viewed)", r"%LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames", r"LevelStats.sav, CommanderSlot000.sav, MetaGameProfile.sav", [(LocalAppData, r"ReadyOrNot\Saved\SaveGames")], ["*.sav"], 1),
     game!("Recompile", "Game screen: bits, abilities, weapons, and jumps and dashes in the air", r"%USERPROFILE%\AppData\LocalLow\Phigames\Recompile", "Recompile.sav", [(LocalLow, r"Phigames\Recompile")], ["*.sav"], 1),
     game!("Red Dead Redemption", "Game screen: money, honor, fame, the Dead Eye meter and consumables (snake oil, moonshine, chewing tobacco, medicine, tonics, bait, horse pills…); weapons, horses and kit listed as owned. Decrypted and encrypted again with its CRC-32. Story, Hardcore and Undead Nightmare saves of the PC release; PS4 and Switch saves use the same format", r"Documents\Rockstar Games\Red Dead Redemption\Profiles\<id>", r"RDR2SAVE0.SAV, REDDEAD2HCOR0.SAV, RDR2ZOMBIESAVE0.SAV … (the PC port's own names)", [(Documents, r"Rockstar Games\Red Dead Redemption\Profiles\*")], ["*.SAV"], 1),
     game!("Red Dead Redemption 2", "Game screen (story mode, PC): cash, honor, the health, stamina and Dead Eye cores and XP, weight, saved health, camp funds, the satchel's ammunition, consumables, herbs and provisions (gold bars too), horses' bonding XP, dirt and hunger, every gun's wear, rust, soot and dirt, 17 statistics and the clock; bounties are shown. Missing supplies can be added to the satchel (experimental). Challenge ranks for the nine story challenges, and compendium studied, discovered and owned ticks. Decrypted, with every checksum written again and encrypted on save", r"Documents\Rockstar Games\Red Dead Redemption 2\Profiles\<id>", r"SRDR30000 … SRDR30015", [(Documents, r"Rockstar Games\Red Dead Redemption 2\Profiles\*")], ["SRDR*"], 1),
@@ -3202,7 +3202,17 @@ mod console_tests {
     }
 }
 
-/// The game count as shown to people: rounded down to ten with a plus ("680+").
+/// The PC and console game counts as shown to people, each rounded down to ten.
+pub fn shown_counts() -> (usize, usize) {
+    static COUNTS: std::sync::OnceLock<(usize, usize)> = std::sync::OnceLock::new();
+    *COUNTS.get_or_init(|| {
+        let console = GAMES.iter().filter(|g| !consoles_of(g.name).is_empty()).count();
+        ((GAMES.len() - console) / 10 * 10, console / 10 * 10)
+    })
+}
+
+/// "1500+ PC games and 200+ console games".
 pub fn count_label() -> String {
-    format!("{}+", GAMES.len() / 10 * 10)
+    let (pc, console) = shown_counts();
+    format!("{pc}+ PC games and {console}+ console games")
 }
