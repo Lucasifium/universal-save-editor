@@ -79498,6 +79498,195 @@ The save folder on a PlayStation 2 card. Upgrades of the pilot and the three rob
 The save folder on a PlayStation 2 card. The energy of Jen's four demon forms. Close the emulator first.
 = Папка сохранения на карте PlayStation 2. Энергия четырёх демонических форм Джен. Сначала закройте эмулятор.
 
+A .vms or .dci file from a Dreamcast memory card. The party's money. Close the emulator first.
+= Файл .vms или .dci с карты памяти Dreamcast. Деньги отряда. Сначала закройте эмулятор.
+
+A .vms or .dci file from a Dreamcast memory card. Your driver's money. Close the emulator first.
+= Файл .vms или .dci с карты памяти Dreamcast. Деньги вашего гонщика. Сначала закройте эмулятор.
+
+A .vms or .dci file from a Dreamcast memory card. The funds of your army. Close the emulator first.
+= Файл .vms или .dci с карты памяти Dreamcast. Средства вашей армии. Сначала закройте эмулятор.
+
+A .vms or .dci file from a Dreamcast memory card. HP, EP, EVP and the six nutrients of your creature. Close the emulator first.
+= Файл .vms или .dci с карты памяти Dreamcast. HP, EP, EVP и шесть питательных веществ вашего существа. Сначала закройте эмулятор.
+
+A .vms or .dci file from a Dreamcast memory card. Truguts, pit droids, parts and podracers of up to four pilots. Close the emulator first.
+= Файл .vms или .dci с карты памяти Dreamcast. Трагуты, дроиды-механики, детали и гоночные поды до четырёх пилотов. Сначала закройте эмулятор.
+
+Game screen: Truguts, pit droids, parts and podracers of up to four pilots
+= Экран игры: трагуты, дроиды-механики, детали и гоночные поды до четырёх пилотов
+
+Game screen: your driver's money
+= Экран игры: деньги вашего гонщика
+
+Game screen: funds
+= Экран игры: средства
+
+Game screen: your team's cash
+= Экран игры: деньги вашей команды
+
+Game screen: the gems of each file
+= Экран игры: самоцветы в каждом сохранении
+
+Game screen: money, lives and stats of every fighter
+= Экран игры: деньги, жизни и характеристики каждого бойца
+
+Game screen: your creature's HP, EP, EVP and nutrients
+= Экран игры: HP, EP, EVP и питательные вещества вашего существа
+
+Game screen: the rank and score of every stage, SOS missions and languages
+= Экран игры: ранг и счёт каждого уровня, миссии SOS и языки
+
+Game screen: rings, levels, skill points, seeds, coins and skills of Sonic, Amy, Knuckles and Tails
+= Экран игры: кольца, уровни, очки навыков, семена, монеты и навыки Соника, Эми, Наклза и Тейлза
+
+gamedata.sav from %APPDATA%\\SEGA\\SonicFrontiers\\steam\\<Steam id>. Rings, levels, skill points, seeds, coins and skills, also for Amy, Knuckles and Tails in the Final Horizon story. A save from the Switch opens too. Close the game first.
+= gamedata.sav из %APPDATA%\SEGA\SonicFrontiers\steam\<Steam ID>. Кольца, уровни, очки навыков, семена, монеты и навыки, в том числе Эми, Наклза и Тейлза в истории Final Horizon. Сохранение со Switch тоже открывается. Сначала закройте игру.
+
+save<n>.sav from %APPDATA%\\Wayforward\\ShantaeSiren. The gems of each file. A save from the Switch opens too. Close the game first.
+= save<n>.sav из %APPDATA%\Wayforward\ShantaeSiren. Самоцветы в каждом сохранении. Сохранение со Switch тоже открывается. Сначала закройте игру.
+
+savedata.xml from <game folder>\\savedata\\<Steam account number>. The rank and score of every stage, SOS missions and languages. Close the game first.
+= savedata.xml из <папка игры>\savedata\<номер аккаунта Steam>. Ранг и счёт каждого уровня, миссии SOS и языки. Сначала закройте игру.
+
+savegame_file00.dat, or another numbered file, from a Switch save. Money, lives and stats of every fighter. The last three go by number. Close the game first.
+= savegame_file00.dat или другой нумерованный файл из сохранения Switch. Деньги, жизни и характеристики каждого бойца. Последние трое идут под номерами. Сначала закройте игру.
+
+player.dat from the game's save folder on a PlayStation 2 memory card. Your team's cash. Close the emulator first.
+= player.dat из папки сохранения игры на карте памяти PlayStation 2. Деньги вашей команды. Сначала закройте эмулятор.
+
+player.dat in the game's save folder on a PlayStation 2 card
+= player.dat в папке сохранения игры на карте PlayStation 2
+
+savegame_file00.dat (title id 0100394011C30000)
+= savegame_file00.dat (ID игры 0100394011C30000)
+
+Nutrients
+= Питательные вещества
+
+Calcium
+= Кальций
+
+SOS missions cleared
+= Пройдено миссий SOS
+
+Languages
+= Языки
+
+Stage records
+= Рекорды уровней
+
+Ring count
+= Количество колец
+
+Ring level
+= Уровень колец
+
+Red Seeds of Power
+= Красные семена силы
+
+Blue Seeds of Defense
+= Синие семена защиты
+
+Purple Coins
+= Фиолетовые монеты
+
+Treasure Tokens
+= Жетоны сокровищ
+
+Gold Cards
+= Золотые карты
+
+EVP
+= EVP
+
+HC
+= HC
+
+NBIO
+= NBIO
+
+Scott
+= Scott
+
+Kim
+= Kim
+
+Stephen Stills
+= Stephen Stills
+
+Ramona
+= Ramona
+
+Cyloop
+= Cyloop
+
+Quick Cyloop
+= Quick Cyloop
+
+Recovery Smash
+= Recovery Smash
+
+Air Trick
+= Air Trick
+
+Sonic Boom
+= Sonic Boom
+
+Loop Kick
+= Loop Kick
+
+Spin Slash
+= Spin Slash
+
+Stomp Attack
+= Stomp Attack
+
+Homing Shot
+= Homing Shot
+
+Cross Slash
+= Cross Slash
+
+Auto Combo
+= Auto Combo
+
+Slot 1: parts
+= Слот 1: детали
+
+Slot 1: condition
+= Слот 1: состояние
+
+Slot 1: podracers
+= Слот 1: гоночные поды
+
+Slot 2: parts
+= Слот 2: детали
+
+Slot 2: condition
+= Слот 2: состояние
+
+Slot 2: podracers
+= Слот 2: гоночные поды
+
+Slot 3: parts
+= Слот 3: детали
+
+Slot 3: condition
+= Слот 3: состояние
+
+Slot 3: podracers
+= Слот 3: гоночные поды
+
+Slot 4: parts
+= Слот 4: детали
+
+Slot 4: condition
+= Слот 4: состояние
+
+Slot 4: podracers
+= Слот 4: гоночные поды
+
 Game screen: the Pokédex and the high scores of both tables
 = Экран игры: Покедекс и рекорды обоих столов
 

@@ -79502,6 +79502,195 @@ The save folder on a PlayStation 2 card. Upgrades of the pilot and the three rob
 The save folder on a PlayStation 2 card. The energy of Jen's four demon forms. Close the emulator first.
 = Der Speicherordner auf einer PlayStation-2-Karte. Die Energie von Jens vier Dämonenformen. Schließe zuerst den Emulator.
 
+A .vms or .dci file from a Dreamcast memory card. The party's money. Close the emulator first.
+= Eine .vms- oder .dci-Datei von einer Dreamcast-Speicherkarte. Das Geld der Gruppe. Schließe zuerst den Emulator.
+
+A .vms or .dci file from a Dreamcast memory card. Your driver's money. Close the emulator first.
+= Eine .vms- oder .dci-Datei von einer Dreamcast-Speicherkarte. Das Geld deines Fahrers. Schließe zuerst den Emulator.
+
+A .vms or .dci file from a Dreamcast memory card. The funds of your army. Close the emulator first.
+= Eine .vms- oder .dci-Datei von einer Dreamcast-Speicherkarte. Die Mittel deiner Truppe. Schließe zuerst den Emulator.
+
+A .vms or .dci file from a Dreamcast memory card. HP, EP, EVP and the six nutrients of your creature. Close the emulator first.
+= Eine .vms- oder .dci-Datei von einer Dreamcast-Speicherkarte. HP, EP, EVP und die sechs Nährstoffe deiner Kreatur. Schließe zuerst den Emulator.
+
+A .vms or .dci file from a Dreamcast memory card. Truguts, pit droids, parts and podracers of up to four pilots. Close the emulator first.
+= Eine .vms- oder .dci-Datei von einer Dreamcast-Speicherkarte. Truguts, Boxendroiden, Teile und Podrenner von bis zu vier Piloten. Schließe zuerst den Emulator.
+
+Game screen: Truguts, pit droids, parts and podracers of up to four pilots
+= Spielansicht: Truguts, Boxendroiden, Teile und Podrenner von bis zu vier Piloten
+
+Game screen: your driver's money
+= Spielansicht: das Geld deines Fahrers
+
+Game screen: funds
+= Spielansicht: Mittel
+
+Game screen: your team's cash
+= Spielansicht: das Geld deines Teams
+
+Game screen: the gems of each file
+= Spielansicht: die Edelsteine jedes Spielstands
+
+Game screen: money, lives and stats of every fighter
+= Spielansicht: Geld, Leben und Werte jedes Kämpfers
+
+Game screen: your creature's HP, EP, EVP and nutrients
+= Spielansicht: HP, EP, EVP und Nährstoffe deiner Kreatur
+
+Game screen: the rank and score of every stage, SOS missions and languages
+= Spielansicht: Rang und Punktzahl jedes Abschnitts, SOS-Missionen und Sprachen
+
+Game screen: rings, levels, skill points, seeds, coins and skills of Sonic, Amy, Knuckles and Tails
+= Spielansicht: Ringe, Stufen, Fertigkeitspunkte, Samen, Münzen und Fertigkeiten von Sonic, Amy, Knuckles und Tails
+
+gamedata.sav from %APPDATA%\\SEGA\\SonicFrontiers\\steam\\<Steam id>. Rings, levels, skill points, seeds, coins and skills, also for Amy, Knuckles and Tails in the Final Horizon story. A save from the Switch opens too. Close the game first.
+= gamedata.sav aus %APPDATA%\SEGA\SonicFrontiers\steam\<Steam-ID>. Ringe, Stufen, Fertigkeitspunkte, Samen, Münzen und Fertigkeiten, auch für Amy, Knuckles und Tails in der Geschichte Final Horizon. Ein Spielstand von der Switch lässt sich auch öffnen. Schließe zuerst das Spiel.
+
+save<n>.sav from %APPDATA%\\Wayforward\\ShantaeSiren. The gems of each file. A save from the Switch opens too. Close the game first.
+= save<n>.sav aus %APPDATA%\Wayforward\ShantaeSiren. Die Edelsteine jedes Spielstands. Ein Spielstand von der Switch lässt sich auch öffnen. Schließe zuerst das Spiel.
+
+savedata.xml from <game folder>\\savedata\\<Steam account number>. The rank and score of every stage, SOS missions and languages. Close the game first.
+= savedata.xml aus <Spielordner>\savedata\<Steam-Kontonummer>. Rang und Punktzahl jedes Abschnitts, SOS-Missionen und Sprachen. Schließe zuerst das Spiel.
+
+savegame_file00.dat, or another numbered file, from a Switch save. Money, lives and stats of every fighter. The last three go by number. Close the game first.
+= savegame_file00.dat oder eine andere nummerierte Datei aus einem Switch-Spielstand. Geld, Leben und Werte jedes Kämpfers. Die letzten drei sind nummeriert. Schließe zuerst das Spiel.
+
+player.dat from the game's save folder on a PlayStation 2 memory card. Your team's cash. Close the emulator first.
+= player.dat aus dem Speicherordner des Spiels auf einer PlayStation-2-Speicherkarte. Das Geld deines Teams. Schließe zuerst den Emulator.
+
+player.dat in the game's save folder on a PlayStation 2 card
+= player.dat im Speicherordner des Spiels auf einer PlayStation-2-Karte
+
+savegame_file00.dat (title id 0100394011C30000)
+= savegame_file00.dat (Titel-ID 0100394011C30000)
+
+Nutrients
+= Nährstoffe
+
+Calcium
+= Kalzium
+
+SOS missions cleared
+= Abgeschlossene SOS-Missionen
+
+Languages
+= Sprachen
+
+Stage records
+= Abschnittsrekorde
+
+Ring count
+= Anzahl der Ringe
+
+Ring level
+= Ringstufe
+
+Red Seeds of Power
+= Rote Samen der Kraft
+
+Blue Seeds of Defense
+= Blaue Samen der Verteidigung
+
+Purple Coins
+= Lila Münzen
+
+Treasure Tokens
+= Schatzmarken
+
+Gold Cards
+= Goldkarten
+
+EVP
+= EVP
+
+HC
+= HC
+
+NBIO
+= NBIO
+
+Scott
+= Scott
+
+Kim
+= Kim
+
+Stephen Stills
+= Stephen Stills
+
+Ramona
+= Ramona
+
+Cyloop
+= Cyloop
+
+Quick Cyloop
+= Quick Cyloop
+
+Recovery Smash
+= Recovery Smash
+
+Air Trick
+= Air Trick
+
+Sonic Boom
+= Sonic Boom
+
+Loop Kick
+= Loop Kick
+
+Spin Slash
+= Spin Slash
+
+Stomp Attack
+= Stomp Attack
+
+Homing Shot
+= Homing Shot
+
+Cross Slash
+= Cross Slash
+
+Auto Combo
+= Auto Combo
+
+Slot 1: parts
+= Speicherplatz 1: Teile
+
+Slot 1: condition
+= Speicherplatz 1: Zustand
+
+Slot 1: podracers
+= Speicherplatz 1: Podrenner
+
+Slot 2: parts
+= Speicherplatz 2: Teile
+
+Slot 2: condition
+= Speicherplatz 2: Zustand
+
+Slot 2: podracers
+= Speicherplatz 2: Podrenner
+
+Slot 3: parts
+= Speicherplatz 3: Teile
+
+Slot 3: condition
+= Speicherplatz 3: Zustand
+
+Slot 3: podracers
+= Speicherplatz 3: Podrenner
+
+Slot 4: parts
+= Speicherplatz 4: Teile
+
+Slot 4: condition
+= Speicherplatz 4: Zustand
+
+Slot 4: podracers
+= Speicherplatz 4: Podrenner
+
 Game screen: the Pokédex and the high scores of both tables
 = Spielansicht: Pokédex und Bestpunkte beider Tische
 

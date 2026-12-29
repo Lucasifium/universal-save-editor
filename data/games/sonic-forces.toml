@@ -1,0 +1,38 @@
+name = "Sonic Forces"
+tab = "Stages"
+accent = [30, 100, 200]
+kind = "XML"
+markers = ["/hhdata/object/param/=?@name=game/object/param/=?@name=chalengeMission/object/param/=?@name=sosMissionClearCount/#text", "/hhdata/object/param/=?@name=game/object/param/=?@name=buddies/object/param/=?@name=entryBuddyCount/#text"]
+subtitle = '''savedata.xml from <game folder>\savedata\<Steam account number>. The rank and score of every stage, SOS missions and languages. Close the game first.'''
+tiles = []
+
+[[sections]]
+title = "Progress"
+rows = [
+    ["SOS missions cleared", "/hhdata/object/param/=?@name=game/object/param/=?@name=chalengeMission/object/param/=?@name=sosMissionClearCount/#text"],
+]
+
+[[sections]]
+title = "Languages"
+rows = [
+    ["Voices", "/hhdata/object/param/=?@name=game/object/param/=?@name=configInfo/object/param/=?@name=speech/#text"],
+    ["Text", "/hhdata/object/param/=?@name=game/object/param/=?@name=configInfo/object/param/=?@name=text/#text"],
+]
+
+[[tables]]
+title = "Stage records"
+path = "/hhdata/object/param/=?@name=game/object/param/=?@name=stages/object/param/object"
+name = []
+cols = [["Rank", "/param/=?@name=rank/#text"], ["Score", "/param/=?@name=score/#text"]]
+
+[[picks]]
+at = ["/hhdata/object/param/=?@name=game/object/param/=?@name=stages/object/param/object/*/param/=?@name=rank/#text"]
+names = [["0", "S"], ["1", "A"], ["2", "B"], ["3", "C"]]
+
+[[picks]]
+at = ["/hhdata/object/param/=?@name=game/object/param/=?@name=configInfo/object/param/=?@name=speech/#text"]
+names = [["VOICE_LANGUAGE_ENGLISH", "English"], ["VOICE_LANGUAGE_FRENCH", "French"], ["VOICE_LANGUAGE_ITALIAN", "Italian"], ["VOICE_LANGUAGE_GERMAN", "German"], ["VOICE_LANGUAGE_SPANISH", "Spanish"], ["VOICE_LANGUAGE_JAPANESE", "Japanese"]]
+
+[[picks]]
+at = ["/hhdata/object/param/=?@name=game/object/param/=?@name=configInfo/object/param/=?@name=text/#text"]
+names = [["LANGUAGE_ENGLISH", "English"], ["LANGUAGE_FRENCH", "French"], ["LANGUAGE_ITALIAN", "Italian"], ["LANGUAGE_GERMAN", "German"], ["LANGUAGE_SPANISH", "Spanish"], ["LANGUAGE_POLISH", "Polish"], ["LANGUAGE_RUSSIAN", "Russian"], ["LANGUAGE_JAPANESE", "Japanese"], ["LANGUAGE_KOREAN", "Korean"]]

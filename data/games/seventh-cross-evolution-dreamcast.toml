@@ -1,0 +1,26 @@
+name = "Seventh Cross: Evolution (Dreamcast)"
+tab = "Creature"
+accent = [70, 150, 90]
+kind = "Seventh Cross: Evolution (Dreamcast) save"
+markers = []
+subtitle = '''A .vms or .dci file from a Dreamcast memory card. HP, EP, EVP and the six nutrients of your creature. Close the emulator first.'''
+tiles = []
+
+[[sections]]
+title = "Creature"
+rows = [
+    ["HP", "/Creature/HP"],
+    ["EP", "/Creature/EP"],
+    ["EVP", "/Creature/EVP"],
+]
+
+[[sections]]
+title = "Nutrients"
+rows = [
+    ["Water", "/Nutrients/Water"],
+    ["Protein", "/Nutrients/Protein"],
+    ["Calcium", "/Nutrients/Calcium"],
+    ["Fiber", "/Nutrients/Fiber"],
+    ["HC", "/Nutrients/HC"],
+    ["NBIO", "/Nutrients/NBIO"],
+]

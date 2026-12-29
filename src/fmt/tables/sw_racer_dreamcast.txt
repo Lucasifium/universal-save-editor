@@ -1,0 +1,55 @@
+!kind|Star Wars Episode I: Racer (Dreamcast) save
+!size|800
+!slots|30|4|294
+!not|0|u8
+!le|20|u8|4
+!le|21|u8|5|1|7
+!whole
+!is|280|b6a7d07b
+@part0|0=R-20 Repulsorgrip|1=R-60 Repulsorgrip|2=R-80 Repulsorgrip|3=R-100 Repulsorgrip|4=R-300 Repulsorgrip|5=R-600 Repulsorgrip
+@part1|0=Control Linkage|1=Control Shift Plate|2=Control Vectro-Jet|3=Control Coupling|4=Control Nozzle|5=Control Stabilizer
+@part2|0=Dual 20 PCX Injector|1=44 PCX Injector|2=Dual 32 PCX Injector|3=Quad 32 PCX Injector|4=Quad 44 Injector|5=Mag-6 Injector
+@part3|0=Plug 2 Thrust Coil|1=Plug 3 Thrust Coil|2=Plug 5 Thrust Coil|3=Plug 8 Thrust Coil|4=Block 5 Thrust Coil|5=Block 6 Thrust Coil
+@part4|0=Mark II Air Brake|1=Mark III Air Brake|2=Mark IV Air Brake|3=Mark V Air Brake|4=Tri-Jet Air Brake|5=Quadrijet Air Brake
+@part5|0=Coolant Radiator|1=Stack-3 Radiator|2=Stack-6 Radiator|3=Rod Coolant Pump|4=Dual Coolant Pump|5=Turbo Coolant Pump
+@part6|0=Single Power Cell|1=Dual Power Cell|2=Quad Power Cell|3=Cluster Power Plug|4=Rotary Power Plug|5=Cluster 2 Power Plug
+Pilot>Name|0|t3|-
+Pilot>Truguts|18|u32|0..999999999
+Pilot>Pit droids|20|u8|0..4
+Parts>Traction|21|u8|@part0
+Parts>Turning|22|u8|@part1
+Parts>Acceleration|23|u8|@part2
+Parts>Top speed|24|u8|@part3
+Parts>Air brake|25|u8|@part4
+Parts>Cooling|26|u8|@part5
+Parts>Repair|27|u8|@part6
+Condition>Traction|28|u8|0..255
+Condition>Turning|29|u8|0..255
+Condition>Acceleration|2a|u8|0..255
+Condition>Top speed|2b|u8|0..255
+Condition>Air brake|2c|u8|0..255
+Condition>Cooling|2d|u8|0..255
+Condition>Repair|2e|u8|0..255
+Podracers>Anakin Skywalker|14|w0
+Podracers>Teemto Pagalies|14|w1
+Podracers>Sebulba|14|w2
+Podracers>Ratts Tyerell|14|w3
+Podracers>Aldar Beedo|14|w4
+Podracers>Mawhonic|14|w5
+Podracers>Ark 'Bumpy' Roose|14|w6
+Podracers>Wan Sandage|14|w7
+Podracers>Mars Guo|14|w8
+Podracers>Ebe Endocott|14|w9
+Podracers>Dud Bolt|14|w10
+Podracers>Gasgano|14|w11
+Podracers>Clegg Holdfast|14|w12
+Podracers>Elan Mak|14|w13
+Podracers>Neva Kee|14|w14
+Podracers>Bozzie Baranta|14|w15
+Podracers>Boles Roor|14|w16
+Podracers>Ody Mandrell|14|w17
+Podracers>Fud Sang|14|w18
+Podracers>Ben Quadinaros|14|w19
+Podracers>Slide Paramita|14|w20
+Podracers>Toy Dampner|14|w21
+Podracers>'Bullseye' Navior|14|w22
