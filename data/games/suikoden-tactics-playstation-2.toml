@@ -1,0 +1,35 @@
+name = "Suikoden Tactics (PlayStation 2)"
+tab = "Party"
+accent = [70, 130, 110]
+kind = "Suikoden Tactics save"
+markers = ["/Party/Potch", "/Runes"]
+subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change potch, skill points, experience of every character, stats, rune levels, and items in the bag."
+tiles = [
+    ["Potch", "/Party/Potch"],
+    ["Skill points", "/Party/Skill points"],
+]
+
+[[sections]]
+title = "General"
+rows = [
+    ["Potch", "/Party/Potch"],
+    ["Skill points", "/Party/Skill points"],
+]
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+name = []
+cols = [["Experience", "/Experience"], ["HP", "/HP"], ["Max HP", "/Max HP"], ["STR", "/STR"], ["SKL", "/SKL"], ["MAG", "/MAG"], ["EVA", "/EVA"], ["PDF", "/PDF"], ["MDF", "/MDF"], ["SPD", "/SPD"], ["LUC", "/LUC"]]
+
+[[tables]]
+title = "Runes"
+path = "/Runes"
+name = []
+cols = [["Level 1", "/Level 1"], ["Max level 1", "/Max level 1"], ["Level 2", "/Level 2"], ["Max level 2", "/Max level 2"], ["Level 3", "/Level 3"], ["Max level 3", "/Max level 3"], ["Level 4", "/Level 4"], ["Max level 4", "/Max level 4"]]
+
+[[tables]]
+title = "Items"
+path = "/Items"
+name = []
+cols = [["Quantity", ""]]

@@ -187,8 +187,22 @@
 - New game: Crash Bandicoot: Warped for the PlayStation (lives, super powers and crystals).
 - New game: Crash Tag Team Racing for the PlayStation 2 (coins and Power Crystals).
 - New game: Daemon X Machina: Titanic Scion (money, element release points, mercenary rank points and the counts of materials, attachments, healing, camp and trap items).
+- New game: Dark Cloud 2 for the PlayStation 2 (gilda and level and stats of the equipped weapons).
 - New game: Davyria: Heroes of Eternity (Ungraved) (your gold).
+- New game: Dead to Rights for the PlayStation 2 and GameCube (chapters, movies and minigames).
+- New game: Def Jam Vendetta for the PlayStation 2 (money, unlocked fighters and stages).
 - New game: Door Kickers 2 (the experience and missions won of every trooper).
+- New game: Dragon Quest V for the Nintendo DS (gold, casino tokens, stats and items in the bag).
+- New game: Final Fantasy I & II: Dawn of Souls for the GBA (gil and stats).
+- New game: Final Fantasy IV Advance for the GBA (gil and HP and MP).
+- New game: Front Mission 4 for the PlayStation 2 (funds and experience points of every pilot).
+- New game: Gitaroo Man for the PlayStation 2 (movies).
+- New game: Harvest Moon: Friends of Mineral Town for the GBA (gold, lumber and rucksack size).
+- New game: Killing Time: Resurrected (health and the ammunition of each type).
+- New game: Medal of Honor Frontline for the GameCube (movies).
+- New game: Mega Man Battle Network for the GBA (Zenny, HP and buster upgrades).
+- New game: Mega Man X: Command Mission for the PlayStation 2 and GameCube (Zenny and Force Metal energy).
+- New game: Mega Man ZX for the Nintendo DS (lives and E-Crystals).
 - New game: Gravity Rush for the PS Vita (Precious Gems and the volumes).
 - New game: Killing Time: Resurrected (health and the ammunition of each type).
 - New game: Kirby & The Amazing Mirror for the GBA (vitality, mirror shards, spray paint, music and big chests).
@@ -202,16 +216,22 @@
 - New game: New Super Mario Bros. U for the Wii U (lives, stored items and Star Coins).
 - New game: New Super Mario Bros. Wii for the Wii (score, lives, coins, power-ups, Star Coins and exits).
 - New game: Nickelodeon Kart Racers 3: Slime Speedway (currency earned and spent, and slime tokens).
+- New game: Onimusha 2: Samurai's Destiny for the PlayStation 2 (gold, items, ammunition and gifts).
 - New game: Paper Sorcerer (money and the level and class level of each active character).
 - New game: Ratchet & Clank: Going Commando for the PlayStation 2 (bolts, raritanium, weapons, gadgets, ship upgrades, skill points and Platinum Bolts).
 - New game: Ratchet & Clank: Up Your Arsenal for the PlayStation 2 (bolts, weapons, gadgets, skill points and Titanium Bolts).
 - New game: Ratchet: Deadlocked for the PlayStation 2 (bolts, Dread Points, medals, weapon levels, mods and skill points).
 - New game: Resident Evil Code: Veronica X for the PlayStation 2 (health, inventories and the item box).
 - New game: Rudolph The Red Nosed Reindeer (your money).
+- New game: Shenmue for the Dreamcast (money, tokens, moves and capsule toys).
 - New game: Skyhill (health, food, level, experience, skill points and the three stats).
+- New game: Suikoden III for the PlayStation 2 (potch, level and experience of every character, skill points and stats).
+- New game: Suikoden Tactics for the PlayStation 2 (potch, skill points, experience of every character, stats, rune levels and items in the bag).
+- New game: Suikoden V for the PlayStation 2 (potch, party SP, level and experience of every character, HP and skill ranks).
 - New game: Spyro the Dragon for the PlayStation (gems, dragons and eggs of every level).
 - New game: Star Wars: The Force Unleashed for the PlayStation 2 (Force points).
 - New game: Super Meat Boy 3D (each level's light and dark completion, bandage and deaths).
+- New game: Tales of the Abyss for the PlayStation 2 (Gald, level and experience of every character, HP and TP and items).
 - New game: The Adventures of Sir Kicksalot (every skill's rank).
 - New game: The Incredible Hulk: Ultimate Destruction for the PlayStation 2 (smash points).
 - New game: The Lord of the Rings: The Return of the King for the PlayStation 2 (levels and experience of all nine characters).
@@ -367,6 +387,7 @@
 - Torchlight: saves with named town portals or shrines open.
 - Trails in the Sky, SC and the 3rd: saves from the Chinese releases open, as do early SC saves.
 - Xenonauts: Community Edition saves open.
+- New game: Yu-Gi-Oh! The Duelists of the Roses for the PlayStation 2 (duel locations and wins and losses).
 - New game: Abyssus (soul fragments and difficulty points).
 - New game: Astro Looter: Survivor (gold and experience).
 - New game: Grind Survivors (every currency you own).

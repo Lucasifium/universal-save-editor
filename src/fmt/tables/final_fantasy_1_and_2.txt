@@ -1,0 +1,29 @@
+!kind|Final Fantasy I & II save
+!size|10000
+!slots|d60|3|28,24
+!is|0|8374834083438369838b8374
+!sum|u32|u8|24|d60|20|d60
+Gil|40c|u32|0..999999
+%Characters|0|48|Character 1=0|Character 2=1|Character 3=2|Character 4=3
+Level|33|u8|1..99
+HP|38|u16|0..999
+Max HP|3a|u16|1..999
+MP|3c|u16|0..999
+Max MP|3e|u16|0..999
+Strength|41|u8|0..99
+Agility|42|u8|0..99
+Intellect|43|u8|0..99
+Stamina|44|u8|0..99
+Luck|45|u8|0..99
+%
+!part|4
+!slots|eb4|3|4014,4012
+!is|0|8374834083438369838b8374
+!sum|u32|u8|24|eb4|20|eb4
+Gil|4a8|u32|0..9999999
+%Characters|0|80|Character 1=0|Character 2=1|Character 3=2|Character 4=3
+HP|36|u16|0..9999
+Max HP|38|u16|1..9999
+MP|3a|u16|0..999
+Max MP|3c|u16|0..999
+%

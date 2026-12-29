@@ -1,0 +1,10 @@
+!kind|Mega Man ZX save
+!size|2000
+!size|40000
+!slots|510|3
+!text|0|INTI
+!is|8|f4040000
+!sum|u32|u8|10|504|4
+!copy|1000|504
+Lives|1f4|u8|0..9|260
+E-Crystals|1f8|u32|0..99999|264

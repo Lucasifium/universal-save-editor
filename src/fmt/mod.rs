@@ -1050,6 +1050,7 @@ pub mod scrap_mechanic;
 pub mod shadowgrounds;
 pub mod spaceforce;
 mod sums;
+mod tables;
 mod text_values;
 pub mod amnesia;
 pub mod anachronox;
@@ -1508,6 +1509,9 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
         if let Ok(t) = l.parse(d) {
             return Some(t);
         }
+    }
+    if let Some(t) = tables::open(d) {
+        return Some(t);
     }
     if mmbn::looks(d) {
         if let Ok(t) = mmbn::parse(d) {
