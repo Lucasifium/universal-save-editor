@@ -27,6 +27,7 @@ pub mod dos_games;
 pub mod ducktales;
 pub mod duke_forever;
 pub mod dune2;
+pub mod epic_mickey;
 pub mod epic_mickey_rebrushed;
 pub mod evil_within2;
 pub mod fear;
@@ -705,6 +706,8 @@ pub mod xc2_tables;
 pub mod xc3;
 pub mod xc3_tables;
 pub mod mk64;
+pub mod star_fox_64;
+pub mod guardian_of_light;
 pub mod fzerox;
 pub mod mpk;
 pub mod goemon;
@@ -3075,6 +3078,21 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if epic_mickey::looks(d) {
+        if let Ok(t) = epic_mickey::parse(d) {
+            return Some(t);
+        }
+    }
+    if star_fox_64::looks(d) {
+        if let Ok(t) = star_fox_64::parse(d) {
+            return Some(t);
+        }
+    }
+    if guardian_of_light::looks(d) {
+        if let Ok(t) = guardian_of_light::parse(d) {
+            return Some(t);
+        }
+    }
     if mk64::looks(d) {
         if let Ok(t) = mk64::parse(d) {
             return Some(t);
@@ -4067,6 +4085,12 @@ pub fn parse_text(text: &str, ext: &str) -> Option<TreeDoc> {
     // Noita's player.xml: every nested `Entity` is a list even when it holds one (a lone quick-slot item or a one-spell wand), so the screen's pointers stay the same.
     if t.starts_with("<Entity") && t.get(..400).is_some_and(|h| h.contains("name=\"DEBUG_NAME:player\"")) {
         if let Ok(doc) = xml::parse_with(text, text.as_bytes(), &["Entity"]) {
+            return Some(doc);
+        }
+    }
+    // Door Kickers 2's roster.xml: squads and troopers are lists even when there is only one, so the screen shows them all.
+    if t.starts_with("<Roster ") && t.contains("<Squad ") {
+        if let Ok(doc) = xml::parse_with(text, text.as_bytes(), &["Squad", "Trooper"]) {
             return Some(doc);
         }
     }

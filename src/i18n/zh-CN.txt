@@ -72178,8 +72178,8 @@ release_state.txt and the other state files from the game's dialogic saves folde
 Coins (chapter 2)
 = 硬币（第 2 章）
 
-progressdata.json from the game's save folder. Levels finished, stars and plush toys. Close the game first.
-= 游戏存档文件夹中的 progressdata.json。已完成关卡、星星和毛绒玩具。请先关闭游戏。
+progressdata.json from the game's save folder. Levels finished and plush toys. Close the game first.
+= 游戏存档文件夹中的 progressdata.json。已完成关卡和毛绒玩具。请先关闭游戏。
 
 Plush toys
 = 毛绒玩具
@@ -77167,6 +77167,48 @@ Stop the racers
 
 Stop the bomber
 = 拦截炸弹客
+
+Medals, sound and ranking. Close the emulator first.
+= 奖牌、声音和排名。请先关闭模拟器。
+
+save0.dat to save2.dat, one file per slot. E-tickets, health, paint, thinner and sketches. Close the emulator first.
+= save0.dat 到 save2.dat，每个存档位一个文件。电子券、生命值、颜料、稀释剂和草图。请先关闭模拟器。
+
+autosave.lcgolsave. Levels, weapons, artifacts and relics. What is equipped can't be taken away. Close the game first.
+= autosave.lcgolsave。关卡、武器、神器和遗物。已装备的物品不能移除。请先关闭游戏。
+
+Game screen: the cleared planets and medals of the normal and expert games, sound options and the ranking
+= 游戏界面：普通和专家模式下已通关的星球与奖牌、声音选项和排名
+
+Game screen: e-tickets, health, paint, thinner and sketches
+= 游戏界面：电子券、生命值、颜料、稀释剂和草图
+
+Game screen: levels, weapons, artifacts and relics
+= 游戏界面：关卡、武器、神器和遗物
+
+Planets
+= 星球
+
+Expert cleared
+= 专家通关
+
+Expert medal
+= 专家奖牌
+
+Voice volume
+= 语音音量
+
+1st copy
+= 第一件
+
+2nd copy
+= 第二件
+
+Steam\\userdata\\<id>\\35150\\remote (older installs: 35130)
+= Steam\\userdata\\<id>\\35150\\remote（旧版安装：35130）
+
+save0.dat to save2.dat (one file per slot)
+= save0.dat 到 save2.dat（每个存档位一个文件）
 
 save.bin from the game's save folder. Vehicles, cups and online points. Close the emulator first.
 = 游戏存档文件夹中的 save.bin。赛车、杯赛和在线积分。请先关闭模拟器。

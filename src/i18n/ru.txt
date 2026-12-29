@@ -72178,8 +72178,8 @@ release_state.txt and the other state files from the game's dialogic saves folde
 Coins (chapter 2)
 = Монеты (глава 2)
 
-progressdata.json from the game's save folder. Levels finished, stars and plush toys. Close the game first.
-= progressdata.json из папки сохранений игры. Пройденные уровни, звёзды и плюшевые игрушки. Сначала закройте игру.
+progressdata.json from the game's save folder. Levels finished and plush toys. Close the game first.
+= progressdata.json из папки сохранений игры. Пройденные уровни и плюшевые игрушки. Сначала закройте игру.
 
 Plush toys
 = Плюшевые игрушки
@@ -77167,6 +77167,48 @@ Stop the racers
 
 Stop the bomber
 = Остановить подрывника
+
+Medals, sound and ranking. Close the emulator first.
+= Медали, звук и рейтинг. Сначала закройте эмулятор.
+
+save0.dat to save2.dat, one file per slot. E-tickets, health, paint, thinner and sketches. Close the emulator first.
+= От save0.dat до save2.dat, один файл на слот. E-билеты, здоровье, краска, растворитель и эскизы. Сначала закройте эмулятор.
+
+autosave.lcgolsave. Levels, weapons, artifacts and relics. What is equipped can't be taken away. Close the game first.
+= autosave.lcgolsave. Уровни, оружие, артефакты и реликвии. Экипированное нельзя отобрать. Сначала закройте игру.
+
+Game screen: the cleared planets and medals of the normal and expert games, sound options and the ranking
+= Экран игры: пройденные планеты и медали обычного и экспертного режимов, настройки звука и рейтинг
+
+Game screen: e-tickets, health, paint, thinner and sketches
+= Экран игры: e-билеты, здоровье, краска, растворитель и эскизы
+
+Game screen: levels, weapons, artifacts and relics
+= Экран игры: уровни, оружие, артефакты и реликвии
+
+Planets
+= Планеты
+
+Expert cleared
+= Пройдено (эксперт)
+
+Expert medal
+= Медаль (эксперт)
+
+Voice volume
+= Громкость голосов
+
+1st copy
+= 1-й экземпляр
+
+2nd copy
+= 2-й экземпляр
+
+Steam\\userdata\\<id>\\35150\\remote (older installs: 35130)
+= Steam\\userdata\\<id>\\35150\\remote (старые установки: 35130)
+
+save0.dat to save2.dat (one file per slot)
+= от save0.dat до save2.dat (один файл на слот)
 
 save.bin from the game's save folder. Vehicles, cups and online points. Close the emulator first.
 = save.bin из папки сохранений игры. Машины, кубки и очки онлайн-гонок. Сначала закройте эмулятор.

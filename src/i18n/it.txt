@@ -72184,8 +72184,8 @@ release_state.txt and the other state files from the game's dialogic saves folde
 Coins (chapter 2)
 = Monete (capitolo 2)
 
-progressdata.json from the game's save folder. Levels finished, stars and plush toys. Close the game first.
-= progressdata.json dalla cartella dei salvataggi del gioco. Livelli completati, stelle e peluche. Chiudi prima il gioco.
+progressdata.json from the game's save folder. Levels finished and plush toys. Close the game first.
+= progressdata.json dalla cartella dei salvataggi del gioco. Livelli completati e peluche. Chiudi prima il gioco.
 
 Plush toys
 = Peluche
@@ -77173,6 +77173,48 @@ Stop the racers
 
 Stop the bomber
 = Ferma il bombarolo
+
+Medals, sound and ranking. Close the emulator first.
+= Medaglie, audio e classifica. Chiudi prima l'emulatore.
+
+save0.dat to save2.dat, one file per slot. E-tickets, health, paint, thinner and sketches. Close the emulator first.
+= Da save0.dat a save2.dat, un file per slot. E-ticket, salute, vernice, solvente e schizzi. Chiudi prima l'emulatore.
+
+autosave.lcgolsave. Levels, weapons, artifacts and relics. What is equipped can't be taken away. Close the game first.
+= autosave.lcgolsave. Livelli, armi, artefatti e reliquie. Ciò che è equipaggiato non si può togliere. Chiudi prima il gioco.
+
+Game screen: the cleared planets and medals of the normal and expert games, sound options and the ranking
+= Schermata di gioco: i pianeti completati e le medaglie delle modalità normale ed esperto, le opzioni audio e la classifica
+
+Game screen: e-tickets, health, paint, thinner and sketches
+= Schermata di gioco: e-ticket, salute, vernice, solvente e schizzi
+
+Game screen: levels, weapons, artifacts and relics
+= Schermata di gioco: livelli, armi, artefatti e reliquie
+
+Planets
+= Pianeti
+
+Expert cleared
+= Completato da esperto
+
+Expert medal
+= Medaglia da esperto
+
+Voice volume
+= Volume delle voci
+
+1st copy
+= 1ª copia
+
+2nd copy
+= 2ª copia
+
+Steam\\userdata\\<id>\\35150\\remote (older installs: 35130)
+= Steam\\userdata\\<id>\\35150\\remote (installazioni più vecchie: 35130)
+
+save0.dat to save2.dat (one file per slot)
+= da save0.dat a save2.dat (un file per slot)
 
 save.bin from the game's save folder. Vehicles, cups and online points. Close the emulator first.
 = save.bin dalla cartella dei salvataggi del gioco. Veicoli, coppe e punti online. Chiudi prima l'emulatore.
