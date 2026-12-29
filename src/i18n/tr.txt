@@ -77192,3 +77192,177 @@ Game screen: the money and loan of every company
 
 Game screen: the resources of every player, and the experience, skills and armies of every hero
 = Oyun ekranı: her oyuncunun kaynakları ve her kahramanın deneyimi, becerileri ve orduları
+
+Game screen: health and energy
+= Oyun ekranı: sağlık ve enerji
+
+Health and ammo of a saved game. The save numbers its kinds of ammo and does not name them. Close the game first.
+= Kayıtlı oyundaki sağlık ve cephane. Kayıt dosyası cephane türlerini adlarıyla değil numaralarıyla tutar. Önce oyunu kapatın.
+
+Health, armor and ammo of a saved game. The save numbers its kinds of ammo and does not name them. Close the game first.
+= Kayıtlı oyundaki sağlık, zırh ve cephane. Kayıt dosyası cephane türlerini adlarıyla değil numaralarıyla tutar. Önce oyunu kapatın.
+
+Health and ammo of a saved game. Close the game first.
+= Kayıtlı oyundaki sağlık ve cephane. Önce oyunu kapatın.
+
+Health, armor and ammo of a saved game. Close the game first.
+= Kayıtlı oyundaki sağlık, zırh ve cephane. Önce oyunu kapatın.
+
+Health and energy of a saved game. Close the game first.
+= Kayıtlı oyundaki sağlık ve enerji. Önce oyunu kapatın.
+
+Ammo type 1
+= Cephane türü 1
+
+Ammo type 7
+= Cephane türü 7
+
+Ammo type 8
+= Cephane türü 8
+
+Ammo type 9
+= Cephane türü 9
+
+Ammo type 10
+= Cephane türü 10
+
+Ammo type 11
+= Cephane türü 11
+
+Ammo type 12
+= Cephane türü 12
+
+Ammo type 13
+= Cephane türü 13
+
+Ammo type 14
+= Cephane türü 14
+
+Ammo type 15
+= Cephane türü 15
+
+Ammo type 16
+= Cephane türü 16
+
+Ammo type 17
+= Cephane türü 17
+
+Ammo type 18
+= Cephane türü 18
+
+Ammo type 19
+= Cephane türü 19
+
+Ammo type 20
+= Cephane türü 20
+
+Laser cannon
+= Lazer topu
+
+Bullgut
+= Bullgut
+
+Juggernaut
+= Juggernaut
+
+Shredder
+= Shredder
+
+Energy grenades
+= Enerji bombaları
+
+Kato grenades
+= Kato bombaları
+
+MAC-10
+= MAC-10
+
+TOW launcher
+= TOW fırlatıcı
+
+HK MP5SD with silencer
+= Susturuculu HK MP5SD
+
+Karabiner 98k with scope
+= Dürbünlü Karabiner 98k
+
+M4 with scope
+= Dürbünlü M4
+
+Shotgun shells (8-round gun)
+= Av tüfeği fişekleri (8 atımlık silah)
+
+Shotgun shells (10-round gun)
+= Av tüfeği fişekleri (10 atımlık silah)
+
+Shotgun shells (20-round gun)
+= Av tüfeği fişekleri (20 atımlık silah)
+
+KQ6SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= Oyunun kendi klasöründeki KQ6SG.000 ve sonrası. Puan ve taşınan eşyalar. Önce oyunu kapatın.
+
+LB2SG.000 and up in the game's folder. Items carried. Close the game first.
+= Oyunun kendi klasöründeki LB2SG.000 ve sonrası. Taşınan eşyalar. Önce oyunu kapatın.
+
+LSL5SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= Oyunun kendi klasöründeki LSL5SG.000 ve sonrası. Puan ve taşınan eşyalar. Önce oyunu kapatın.
+
+LSL6SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= Oyunun kendi klasöründeki LSL6SG.000 ve sonrası. Puan ve taşınan eşyalar. Önce oyunu kapatın.
+
+SQ4SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= Oyunun kendi klasöründeki SQ4SG.000 ve sonrası. Puan ve taşınan eşyalar. Önce oyunu kapatın.
+
+SQ5SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= Oyunun kendi klasöründeki SQ5SG.000 ve sonrası. Puan ve taşınan eşyalar. Önce oyunu kapatın.
+
+_saveslot<n>_autosave.bundle from Documents\\Telltale Games\\<the game>. What happened in each episode, yes or no. Close the game first.
+= Documents\Telltale Games\<oyun> klasöründeki _saveslot<n>_autosave.bundle. Her bölümde neler olduğu, evet ya da hayır. Önce oyunu kapatın.
+
+_saveslot<n>_autosave.bundle from Documents\\Telltale Games\\<the game>. What happened in each episode, yes or no, and the items carried. Close the game first.
+= Documents\Telltale Games\<oyun> klasöründeki _saveslot<n>_autosave.bundle. Her bölümde neler olduğu, evet ya da hayır, ve taşınan eşyalar. Önce oyunu kapatın.
+
+_saveslot<n>_autosave.bundle from Documents\\Telltale Games\\<the game>. Fiona's money, the items she carries, and what happened in each episode. Close the game first.
+= Documents\Telltale Games\<oyun> klasöründeki _saveslot<n>_autosave.bundle. Fiona'nın parası, taşıdığı eşyalar ve her bölümde neler olduğu. Önce oyunu kapatın.
+
+Game screen: what happened in each episode
+= Oyun ekranı: her bölümde neler olduğu
+
+Game screen: what happened in each episode, and the items carried
+= Oyun ekranı: her bölümde neler olduğu ve taşınan eşyalar
+
+Game screen: Fiona's money and items, and what happened in each episode
+= Oyun ekranı: Fiona'nın parası ve eşyaları ile her bölümde neler olduğu
+
+Game screen: timber, clay, metal and knowledge points of every player
+= Oyun ekranı: her oyuncunun kerestesi, kili, metali ve bilgi puanları
+
+<name>.txt from AppData\\LocalLow\\Wield Interactive\\The Fertile Crescent\\Saves. Timber, clay, metal and knowledge points of every player. Close the game first.
+= AppData\LocalLow\Wield Interactive\The Fertile Crescent\Saves klasöründeki <name>.txt. Her oyuncunun kerestesi, kili, metali ve bilgi puanları. Önce oyunu kapatın.
+
+Episode 4
+= Bölüm 4
+
+Episode 5
+= Bölüm 5
+
+Episode 7
+= Bölüm 7
+
+Season One
+= 1. sezon
+
+400 Days
+= 400 Days
+
+Happened
+= Oldu
+
+Timber
+= Kereste
+
+Knowledge points
+= Bilgi puanları
+
+Fiona
+= Fiona

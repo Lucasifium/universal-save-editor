@@ -17,6 +17,46 @@
 - New console game: Kantai Collection Kai (supplies).
 - New console game: Kingdom Hearts HD 1.5+2.5 ReMIX on the PS4 (Kingdom Hearts and Kingdom Hearts II).
 - New console game: Hotline Miami 2: Wrong Number on the PS Vita (scenes and high scores).
+- New game: Tales from the Borderlands (Fiona's money and items, and what happened in each episode).
+- New game: The Wolf Among Us (what happened in each episode).
+- New game: Batman: The Telltale Series (what happened in each episode).
+- New game: Minecraft: Story Mode (what happened in each episode).
+- New game: Minecraft: Story Mode - Season Two (what happened in each episode).
+- New game: The Walking Dead: Season Two (what happened in each episode, and the items carried).
+- New game: TFC: The Fertile Crescent (timber, clay, metal and knowledge points of every player).
+- New game: King's Quest VI: Heir Today, Gone Tomorrow (score and items carried).
+- New game: Laura Bow in The Dagger of Amon Ra (items carried).
+- New game: Leisure Suit Larry 5: Passionate Patti Does a Little Undercover Work (score and items carried).
+- New game: Leisure Suit Larry 6: Shape Up or Slip Out! (score and items carried).
+- New game: Space Quest IV: Roger Wilco and the Time Rippers (score and items carried).
+- New game: Space Quest V: The Next Mutation (score and items carried).
+- Gabriel Knight: Sins of the Fathers: saves of the first 1993 release open too.
+- New game: Aliens versus Predator 2 (health, armor and ammo).
+- New game: Aliens versus Predator 2: Primal Hunt (health, armor and ammo).
+- New game: Armed Forces Corp. (health and ammo).
+- New game: Army Ranger: Mogadishu (health and ammo).
+- New game: Battlestrike: Shadow of Stalingrad (health and ammo).
+- New game: CTU: Marine Sharpshooter (health and ammo).
+- New game: Code of Honor 2: Conspiracy Island (health and ammo).
+- New game: Contract J.A.C.K. (health, armor and ammo).
+- New game: Die Hard: Nakatomi Plaza (health and ammo).
+- New game: Elite Forces: Navy SEALs (health and ammo).
+- New game: Elite Forces: Navy SEALs - Weapons of Mass Destruction (health and ammo).
+- New game: Marine Sharpshooter II: Jungle Warfare (health and ammo).
+- New game: Mob Enforcer (health, armor and ammo).
+- New game: NINA: Agent Chronicles (health, armor and ammo).
+- New game: No One Lives Forever (health, armor and ammo).
+- New game: No One Lives Forever 2: A Spy in H.A.R.M.'s Way (health, armor and ammo).
+- New game: Operation Thunderstorm (health and ammo).
+- New game: Shogo: Mobile Armor Division (health, armor and ammo).
+- New game: TRON 2.0 (health and energy).
+- New game: Terrorist Takedown 2: US Navy SEALs (health and ammo).
+- New game: Terrorist Takedown 3 (health and ammo).
+- New game: The Royal Marines Commando (health and ammo).
+- New game: Vietnam 2: Special Assignment (health, armor and ammo).
+- New game: Vietnam: Black Ops (health and ammo).
+- New game: Wolfschanze 2 (health and ammo).
+- New game: World War II Sniper: Call to Victory (health and ammo).
 - Quake II RTX saves open in the Quake II screen.
 - Eye of the Beholder saves open after the party has been put in another order.
 - New screen: Bio Menace (lives, gems and score).
