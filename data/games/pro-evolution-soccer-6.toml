@@ -1,0 +1,68 @@
+name = "Pro Evolution Soccer 6"
+tab = "Players"
+accent = [50, 120, 70]
+kind = "Pro Evolution Soccer 6 option file"
+markers = ["/Players"]
+subtitle = '''KONAMI-WIN32PES6OPT in Documents\KONAMI\Pro Evolution Soccer 6\save\folder1. Every player's abilities, age and height. Close the game first.'''
+
+[[tables]]
+title = "Players"
+path = "/Players"
+cols = [
+    ["Age", "/Age"],
+    ["Height (cm)", "/Height (cm)"],
+    ["Condition", "/Condition"],
+    ["Consistency", "/Consistency"],
+    ["Weak foot accuracy", "/Weak foot accuracy"],
+    ["Weak foot frequency", "/Weak foot frequency"],
+]
+
+[[tables]]
+title = "Shooting"
+path = "/Players"
+cols = [
+    ["Attack", "/Attack"],
+    ["Shot accuracy", "/Shot accuracy"],
+    ["Shot power", "/Shot power"],
+    ["Shot technique", "/Shot technique"],
+    ["Free kick accuracy", "/Free kick accuracy"],
+    ["Swerve", "/Swerve"],
+    ["Heading", "/Heading"],
+]
+
+[[tables]]
+title = "Passing"
+path = "/Players"
+cols = [
+    ["Technique", "/Technique"],
+    ["Dribble accuracy", "/Dribble accuracy"],
+    ["Dribble speed", "/Dribble speed"],
+    ["Short pass accuracy", "/Short pass accuracy"],
+    ["Short pass speed", "/Short pass speed"],
+    ["Long pass accuracy", "/Long pass accuracy"],
+    ["Long pass speed", "/Long pass speed"],
+]
+
+[[tables]]
+title = "Physical"
+path = "/Players"
+cols = [
+    ["Balance", "/Balance"],
+    ["Stamina", "/Stamina"],
+    ["Speed", "/Speed"],
+    ["Acceleration", "/Acceleration"],
+    ["Agility", "/Agility"],
+    ["Jump", "/Jump"],
+]
+
+[[tables]]
+title = "Defense and mentality"
+path = "/Players"
+cols = [
+    ["Defense", "/Defense"],
+    ["Response", "/Response"],
+    ["Aggression", "/Aggression"],
+    ["Mentality", "/Mentality"],
+    ["Teamwork", "/Teamwork"],
+    ["Goalkeeping", "/Goalkeeping"],
+]

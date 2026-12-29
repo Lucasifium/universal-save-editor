@@ -1,0 +1,70 @@
+name = "Shin Megami Tensei IV (3DS, decrypted saves)"
+tab = "Party"
+accent = [150, 40, 50]
+kind = "Shin Megami Tensei IV save"
+markers = []
+subtitle = "sdds4game1.sav and sdds4game2.sav from a decrypted 3DS save. Macca, App Points, and Flynn's and each demon's HP, MP, stats and skills. Close the emulator first."
+tiles = [
+    ["Macca", "/Game/Macca"],
+    ["App Points", "/Game/App Points"],
+]
+
+[[tables]]
+title = "Hero"
+path = "/Hero"
+cols = [
+    ["Level", "/Level"],
+    ["HP", "/HP"],
+    ["Max HP", "/Max HP"],
+    ["MP", "/MP"],
+    ["Max MP", "/Max MP"],
+    ["Strength", "/Strength"],
+    ["Dexterity", "/Dexterity"],
+    ["Magic", "/Magic"],
+    ["Agility", "/Agility"],
+    ["Luck", "/Luck"],
+]
+
+[[tables]]
+title = "Hero's skills"
+path = "/Hero"
+cols = [
+    ["Skill 1", "/Skill 1"],
+    ["Skill 2", "/Skill 2"],
+    ["Skill 3", "/Skill 3"],
+    ["Skill 4", "/Skill 4"],
+    ["Skill 5", "/Skill 5"],
+    ["Skill 6", "/Skill 6"],
+    ["Skill 7", "/Skill 7"],
+    ["Skill 8", "/Skill 8"],
+]
+
+[[tables]]
+title = "Demons"
+path = "/Demons"
+cols = [
+    ["Level", "/Level"],
+    ["HP", "/HP"],
+    ["Max HP", "/Max HP"],
+    ["MP", "/MP"],
+    ["Max MP", "/Max MP"],
+    ["Strength", "/Strength"],
+    ["Dexterity", "/Dexterity"],
+    ["Magic", "/Magic"],
+    ["Agility", "/Agility"],
+    ["Luck", "/Luck"],
+]
+
+[[tables]]
+title = "Demons' skills"
+path = "/Demons"
+cols = [
+    ["Skill 1", "/Skill 1"],
+    ["Skill 2", "/Skill 2"],
+    ["Skill 3", "/Skill 3"],
+    ["Skill 4", "/Skill 4"],
+    ["Skill 5", "/Skill 5"],
+    ["Skill 6", "/Skill 6"],
+    ["Skill 7", "/Skill 7"],
+    ["Skill 8", "/Skill 8"],
+]
