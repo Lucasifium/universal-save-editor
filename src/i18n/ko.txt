@@ -70219,3 +70219,141 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 
 {0}: bonuses
 = {0}: 보너스
+
+Game screen: the experience of each god
+= 게임 화면: 각 신의 경험치
+
+profile from <install folder>\\Thea_Data\\Saves\\<number>. The experience of each god. Close the game first.
+= <install folder>\Thea_Data\Saves\<number>의 profile. 각 신의 경험치. 먼저 게임을 종료하세요.
+
+Game screen: skill levels and how many of each item the backpack holds
+= 게임 화면: 기술 레벨과 배낭에 든 각 아이템의 수
+
+Player.byte from Documents\\TheWildEight. Skill levels and how many of each item the backpack holds. Close the game first.
+= Documents\TheWildEight의 Player.byte. 기술 레벨과 배낭에 든 각 아이템의 수. 먼저 게임을 종료하세요.
+
+Game screen: which Magicks each player has learned
+= 게임 화면: 각 플레이어가 배운 마법
+
+campaign.sav from <install folder>\\SaveData. Which Magicks each player has learned. Close the game first.
+= <install folder>\SaveData의 campaign.sav. 각 플레이어가 배운 마법. 먼저 게임을 종료하세요.
+
+PROFILE<number>.sav. Points. Close the game first.
+= PROFILE<number>.sav. 포인트. 먼저 게임을 종료하세요.
+
+A .sdb file. Points. Close the game first.
+= .sdb 파일. 포인트. 먼저 게임을 종료하세요.
+
+Game screen: experience
+= 게임 화면: 경험치
+
+pc.pro from MadRiders\\out\\profiles. Experience. Close the game first.
+= MadRiders\out\profiles의 pc.pro. 경험치. 먼저 게임을 종료하세요.
+
+Game screen: berries
+= 게임 화면: 베리
+
+user<slot>_save_data.bin from %LOCALAPPDATA%\\BANDAI NAMCO Entertainment\\OP Unlimited World Red\\<account>. Berries. Close the game first.
+= %LOCALAPPDATA%\BANDAI NAMCO Entertainment\OP Unlimited World Red\<account>의 user<slot>_save_data.bin. 베리. 먼저 게임을 종료하세요.
+
+Game screen: the mementos found, and whether the story is finished
+= 게임 화면: 찾은 추억의 물건과 이야기 완료 여부
+
+Persistent.gs from AppData\\LocalLow\\nomada studio\\GRIS\\<account>. The mementos found, and whether the story is finished. Close the game first.
+= AppData\LocalLow\nomada studio\GRIS\<account>의 Persistent.gs. 찾은 추억의 물건과 이야기 완료 여부. 먼저 게임을 종료하세요.
+
+Game screen: attributes, shards and talent points
+= 게임 화면: 능력치, 파편, 특성 포인트
+
+player.sav, inventory.sav. Attributes, shards and talent points. Close the game first.
+= player.sav, inventory.sav. 능력치, 파편, 특성 포인트. 먼저 게임을 종료하세요.
+
+Game screen: requisition, unopened packs, and the level and experience of each marine
+= 게임 화면: 징발 점수, 열지 않은 팩, 각 해병의 레벨과 경험치
+
+dw_metagame.save from %LOCALAPPDATA%\\DeathwatchGame\\Saved\\SaveGames. Requisition, unopened packs, and the level and experience of each marine. Close the game first.
+= %LOCALAPPDATA%\DeathwatchGame\Saved\SaveGames의 dw_metagame.save. 징발 점수, 열지 않은 팩, 각 해병의 레벨과 경험치. 먼저 게임을 종료하세요.
+
+Game screen: skill points and experience
+= 게임 화면: 기술 포인트와 경험치
+
+PlayerSave.sav from %LOCALAPPDATA%\\TheAdmin\\Saved\\SaveGames. Skill points and experience. Close the game first.
+= %LOCALAPPDATA%\TheAdmin\Saved\SaveGames의 PlayerSave.sav. 기술 포인트와 경험치. 먼저 게임을 종료하세요.
+
+Game screen: the money of each city
+= 게임 화면: 각 도시의 자금
+
+ProfileInfo_0.nut from %APPDATA%\\Virtual City. The money of each city. Close the game first.
+= %APPDATA%\Virtual City의 ProfileInfo_0.nut. 각 도시의 자금. 먼저 게임을 종료하세요.
+
+Gods
+= 신
+
+Kill team
+= 킬 팀
+
+Straw Hats
+= 밀짚모자 일당
+
+Requisition
+= 징발 점수
+
+Unopened packs
+= 열지 않은 팩
+
+Heroic bosses killed
+= 처치한 영웅급 보스
+
+Phoenix Plumes
+= 불사조 깃털
+
+Talent points spent
+= 사용한 특성 포인트
+
+Income
+= 수입
+
+Mementos
+= 추억의 물건
+
+Game screen: the stars of each mission
+= 게임 화면: 각 임무의 별
+
+profile.savegame from AppData\\LocalLow\\Kite Games\\Sudden Strike 4\\Profile. The stars of each mission. Close the game first.
+= AppData\LocalLow\Kite Games\Sudden Strike 4\Profile의 profile.savegame. 각 임무의 별. 먼저 게임을 종료하세요.
+
+Game screen: money, and the experience of each character
+= 게임 화면: 돈과 각 캐릭터의 경험치
+
+savegame<slot>.sav from <install folder>\\Saves. Money, and the experience of each character. Close the game first.
+= <install folder>\Saves의 savegame<slot>.sav. 돈과 각 캐릭터의 경험치. 먼저 게임을 종료하세요.
+
+Game screen: how many of each item and how much ammunition is carried
+= 게임 화면: 각 아이템의 수와 보유 탄약
+
+CAREER from <install folder>\\SavedData. How many of each item and how much ammunition is carried. Close the game first.
+= <install folder>\SavedData의 CAREER. 각 아이템의 수와 보유 탄약. 먼저 게임을 종료하세요.
+
+Game screen: NinjaCoin, weapon EXP and items
+= 게임 화면: 닌자 코인, 무기 경험치, 아이템
+
+SlotData_<slot>.dat from %LOCALAPPDATA%\\NINJAGAIDEN4. NinjaCoin, weapon EXP and items. Close the game first.
+= %LOCALAPPDATA%\NINJAGAIDEN4의 SlotData_<slot>.dat. 닌자 코인, 무기 경험치, 아이템. 먼저 게임을 종료하세요.
+
+Game screen: money, experience and items
+= 게임 화면: 돈, 경험치, 아이템
+
+fs<slot>.sav. Money, experience and items. Close the game first.
+= fs<slot>.sav. 돈, 경험치, 아이템. 먼저 게임을 종료하세요.
+
+Game screen: the metals of each save slot
+= 게임 화면: 각 저장 슬롯의 메탈
+
+gamedata.wss. The metals of each save slot. Close the game first.
+= gamedata.wss. 각 저장 슬롯의 메탈. 먼저 게임을 종료하세요.
+
+Game screen: money, and the party's HP and MP
+= 게임 화면: 돈, 파티의 HP와 MP
+
+tks<slot>.sav. Money, and the party's HP and MP. Close the game first.
+= tks<slot>.sav. 돈, 파티의 HP와 MP. 먼저 게임을 종료하세요.
