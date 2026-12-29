@@ -75766,6 +75766,273 @@ Game screen: which of the eight levels are unlocked
 Game screen: levels open and finished
 = Oyun ekranı: açık ve bitmiş seviyeler
 
+crocsworld (title id 010025200FC54000). How many levels are finished in each half, which opens the ones after them. Close the game first.
+= crocsworld (başlık kimliği 010025200FC54000). Her yarıda kaç bölümün bitirildiği; sonrakileri bu açar. Önce oyunu kapatın.
+
+Levels finished, first set
+= Bitirilen bölümler, ilk kısım
+
+Levels finished, second set
+= Bitirilen bölümler, ikinci kısım
+
+savedata.sav (title id 0100161011458000). Dragon coins, keys, ropes and potions. Close the game first.
+= savedata.sav (başlık kimliği 0100161011458000). Ejderha paraları, anahtarlar, ipler ve iksirler. Önce oyunu kapatın.
+
+Dragon coins
+= Ejderha paraları
+
+Silver keys
+= Gümüş anahtarlar
+
+Master keys
+= Ana anahtarlar
+
+Rare keys
+= Nadir anahtarlar
+
+Magic ropes
+= Büyülü ipler
+
+GNFSaveData (title id 010098000D646000). Online ratings and each adventure world’s cleared stages. Close the game first.
+= GNFSaveData (başlık kimliği 010098000D646000). Çevrimiçi puanlar ve her macera dünyasında geçilen aşamalar. Önce oyunu kapatın.
+
+Solo rating
+= Tekli puan
+
+Pair rating
+= Çiftli puan
+
+Adventure worlds
+= Macera dünyaları
+
+Stages cleared
+= Geçilen aşamalar
+
+stats.dat (title id 010010200D09A000). Lifetime totals, which count toward the unlocks. Close the game first.
+= stats.dat (başlık kimliği 010010200D09A000). Kilit açmaya sayılan toplam değerler. Önce oyunu kapatın.
+
+Heads knocked off
+= Uçurulan kafalar
+
+Projectiles deflected
+= Saptırılan mermiler
+
+Projectiles dodged
+= Kaçınılan mermiler
+
+save<N>.ini (title id 010068700C70A000). Health and spirit. Close the game first.
+= save<N>.ini (başlık kimliği 010068700C70A000). Can ve ruh. Önce oyunu kapatın.
+
+SAVEDATA_CLIMAX_FIGHTERS (title id 0100BDC00A664000). Each rider’s growth points and levels. Close the game first.
+= SAVEDATA_CLIMAX_FIGHTERS (başlık kimliği 0100BDC00A664000). Her Rider’ın gelişim puanları ve seviyeleri. Önce oyunu kapatın.
+
+Defence level
+= Savunma seviyesi
+
+Rider {0}
+= Rider {0}
+
+__PlayerPrefsPayload.json from the Save folder (title id 01003B4014204000). The matter you have to spend. Close the game first.
+= Save klasöründeki __PlayerPrefsPayload.json (başlık kimliği 01003B4014204000). Harcanabilecek madde. Önce oyunu kapatın.
+
+Matter
+= Madde
+
+global.save (title id 0100ED100BA3A000). Coins collected and the race totals that unlock parts. Close the game first.
+= global.save (başlık kimliği 0100ED100BA3A000). Toplanan paralar ve parça açan yarış toplamları. Önce oyunu kapatın.
+
+Courses built
+= Kurulan parkurlar
+
+Boost mushrooms used
+= Kullanılan hız mantarları
+
+Red shell hits
+= Kırmızı kabuk isabetleri
+
+PlayerSettingsSave (title id 0100EBE00D5B0000). Score and the stars of every championship race. Close the game first.
+= PlayerSettingsSave (başlık kimliği 0100EBE00D5B0000). Skor ve her şampiyona yarışının yıldızları. Önce oyunu kapatın.
+
+Race 1 stars
+= 1. yarış yıldızları
+
+Race 2 stars
+= 2. yarış yıldızları
+
+Race 3 stars
+= 3. yarış yıldızları
+
+MorphiesLaw (title id 01005DA003E6E000). Coins, experience and player level. Close the game first.
+= MorphiesLaw (başlık kimliği 01005DA003E6E000). Paralar, deneyim ve oyuncu seviyesi. Önce oyunu kapatın.
+
+lockdown.pro from the game's data\save folder. The missions you have finished, on normal and challenge. Close the game first.
+= Oyunun data\save klasöründeki lockdown.pro. Normal ve meydan okuma olarak bitirilen görevler. Önce oyunu kapatın.
+
+Normal finished
+= Normal bitirildi
+
+Challenge finished
+= Meydan okuma bitirildi
+
+profile.db from the game folder. Lives, score and progress of each player. Close the game first.
+= Oyun klasöründeki profile.db. Her oyuncunun canları, skoru ve ilerlemesi. Önce oyunu kapatın.
+
+slot_<N>.sunblaze from %USERPROFILE%\AppData\LocalLow\Games From Earth\Sunblaze. Which chapters are open, deaths and finishes. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Games From Earth\Sunblaze içindeki slot_<N>.sunblaze. Açık bölümler, ölümler ve bitirmeler. Önce oyunu kapatın.
+
+Cats petted
+= Sevilen kediler
+
+<Steam id>.sav from %LOCALAPPDATA%\SuperMagbot\Saved\SaveGames. Finished levels, bonus collectibles, best times and which worlds are open. Close the game first.
+= %LOCALAPPDATA%\SuperMagbot\Saved\SaveGames içindeki <Steam id>.sav. Bitirilen bölümler, bonus eşyalar, en iyi süreler ve açık dünyalar. Önce oyunu kapatın.
+
+B-side open
+= B yüzü açık
+
+Bonus found
+= Bonus bulundu
+
+Best time (1/100 s)
+= En iyi süre (1/100 sn)
+
+TPIRSave.xml from %APPDATA%\LUDIA\TPIR. The first contestant's winnings and records. Close the game first.
+= %APPDATA%\LUDIA\TPIR içindeki TPIRSave.xml. İlk yarışmacının kazançları ve rekorları. Önce oyunu kapatın.
+
+Lifetime winnings
+= Toplam kazanç
+
+Best show
+= En iyi program
+
+Best season
+= En iyi sezon
+
+Shows played
+= Oynanan programlar
+
+Seasons played
+= Oynanan sezonlar
+
+SaveSlot<N>.savegame from %USERPROFILE%\AppData\LocalLow\Tiny Roar\XEL. Circuit boards, ammo and crafting materials you already carry. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Tiny Roar\XEL içindeki SaveSlot<N>.savegame. Üzerindeki devre kartları, cephane ve üretim malzemeleri. Önce oyunu kapatın.
+
+Circuit boards
+= Devre kartları
+
+Money and ammo
+= Para ve cephane
+
+Flamethrower ammo
+= Alev silahı cephanesi
+
+Snare ammo
+= Tuzak cephanesi
+
+Rare herbs
+= Nadir otlar
+
+Mushrooms
+= Mantarlar
+
+Fine meat
+= Kaliteli et
+
+Cables
+= Kablolar
+
+Golden cables
+= Altın kablolar
+
+Clutter
+= Hurda
+
+Broken cores
+= Kırık çekirdekler
+
+Claws
+= Pençeler
+
+Black powder
+= Kara barut
+
+Microchips
+= Mikroçipler
+
+Game screen: circuit boards, ammo and crafting materials
+= Oyun ekranı: devre kartları, cephane ve malzemeler
+
+Game screen: open chapters, deaths and finishes
+= Oyun ekranı: açık bölümler, ölümler ve bitirmeler
+
+Game screen: finished levels, bonus collectibles, best times and open worlds
+= Oyun ekranı: bitirilen bölümler, bonuslar, en iyi süreler ve açık dünyalar
+
+Game screen: finished missions and completion
+= Oyun ekranı: bitirilen görevler ve tamamlanma
+
+Game screen: the first contestant's winnings and records
+= Oyun ekranı: ilk yarışmacının kazançları ve rekorları
+
+Game screen: lives, score and progress of each player
+= Oyun ekranı: her oyuncunun canları, skoru ve ilerlemesi
+
+Game screen: coins, experience and player level
+= Oyun ekranı: paralar, deneyim ve oyuncu seviyesi
+
+MorphiesLaw (title id 01005DA003E6E000)
+= MorphiesLaw (title id 01005DA003E6E000)
+
+global.save (title id 0100ED100BA3A000)
+= global.save (title id 0100ED100BA3A000)
+
+Game screen: matter
+= Oyun ekranı: madde
+
+Save\__PlayerPrefsPayload.json (title id 01003B4014204000)
+= Save\__PlayerPrefsPayload.json (title id 01003B4014204000)
+
+Game screen: score and championship stars
+= Oyun ekranı: skor ve şampiyona yıldızları
+
+PlayerSettingsSave (title id 0100EBE00D5B0000)
+= PlayerSettingsSave (title id 0100EBE00D5B0000)
+
+Game screen: finished levels
+= Oyun ekranı: bitirilen bölümler
+
+crocsworld (title id 010025200FC54000)
+= crocsworld (title id 010025200FC54000)
+
+Game screen: experience, rank and each rider's growth
+= Oyun ekranı: deneyim, rütbe ve her Rider’ın gelişimi
+
+SAVEDATA_CLIMAX_FIGHTERS (title id 0100BDC00A664000)
+= SAVEDATA_CLIMAX_FIGHTERS (title id 0100BDC00A664000)
+
+Game screen: online ratings and adventure progress
+= Oyun ekranı: çevrimiçi puanlar ve macera ilerlemesi
+
+GNFSaveData (title id 010098000D646000)
+= GNFSaveData (title id 010098000D646000)
+
+Game screen: dragon coins, keys, ropes and potions
+= Oyun ekranı: ejderha paraları, anahtarlar, ipler ve iksirler
+
+savedata.sav (title id 0100161011458000)
+= savedata.sav (title id 0100161011458000)
+
+Game screen: health and spirit
+= Oyun ekranı: can ve ruh
+
+save<N>.ini (title id 010068700C70A000)
+= save<N>.ini (title id 010068700C70A000)
+
+Game screen: lifetime totals
+= Oyun ekranı: toplam değerler
+
+stats.dat (title id 010010200D09A000)
+= stats.dat (title id 010010200D09A000)
+
 Gilded falcons
 = Yaldızlı şahinler
 

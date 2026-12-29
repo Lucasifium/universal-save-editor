@@ -1,0 +1,19 @@
+name = "The Price Is Right"
+tab = "Contestant"
+accent = [230, 60, 90]
+kind = "XML"
+markers = ["/root/profiles/_0/lifetimeWinnings", "/root/profiles/_0/bigwheelStats"]
+subtitle = '''TPIRSave.xml from %APPDATA%\LUDIA\TPIR. The first contestant's winnings and records. Close the game first.'''
+tiles = [
+    ["Lifetime winnings", "/root/profiles/_0/lifetimeWinnings"],
+]
+
+[[sections]]
+title = "Records"
+rows = [
+    ["Lifetime winnings", "/root/profiles/_0/lifetimeWinnings"],
+    ["Best show", "/root/profiles/_0/bestShow"],
+    ["Best season", "/root/profiles/_0/bestSeason"],
+    ["Shows played", "/root/profiles/_0/showCount"],
+    ["Seasons played", "/root/profiles/_0/seasonCount"],
+]
