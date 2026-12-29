@@ -5,12 +5,19 @@
 //! of the first two are the PlayStation 2 Final Mix saves (93,184 or 69,568 bytes), so the
 //! PlayStation 2 readers open them. The PNG chunk CRC is written again on save.
 //!
+//! The PlayStation 4 version keeps the same entries in a plain `SAVE0.DAT`, behind a directory of
+//! 0x58-byte records.
+//!
 //! The archive layout follows Alba6rek/Kingdom-Hearts-1FM-Completion-Check (GPL-3.0; see
 //! THIRD_PARTY_NOTICES.md).
+
+use super::bytes::le32;
 
 pub const CHUNK: [u8; 4] = *b"sqEX";
 const DIR: usize = 0x10;
 const RECORD: usize = 0x158;
+/// The directory record of the PlayStation 4 file, which starts the same way.
+const CONSOLE_RECORD: usize = 0x58;
 
 /// One game's archive: record count, entry stride, save size, and a test of a save's first bytes.
 struct Layout {
@@ -62,9 +69,7 @@ fn slots(c: &[u8]) -> Option<(&'static Layout, Vec<(usize, String, usize)>)> {
             if len as usize != l.save || at + l.save > c.len() {
                 continue;
             }
-            let end = r[..0x40].iter().position(|&b| b == 0).unwrap_or(0x40);
-            let name = String::from_utf8_lossy(&r[..end]).to_string();
-            v.push((i, format!("Slot {}: {name}", v.len() + 1), at));
+            v.push((i, slot_name(v.len(), r), at));
         }
         if v.first().is_some_and(|e| (l.check)(&c[e.2..e.2 + l.save])) {
             return Some((l, v));
@@ -73,25 +78,55 @@ fn slots(c: &[u8]) -> Option<(&'static Layout, Vec<(usize, String, usize)>)> {
     None
 }
 
-pub fn looks(png: &[u8]) -> bool {
-    chunk(png).and_then(slots).is_some()
+/// The slots of a PlayStation 4 file.
+fn console_slots(d: &[u8]) -> Option<(&'static Layout, Vec<(usize, String, usize)>)> {
+    let l = LAYOUTS[..2].iter().zip([18_667_520, 6_966_272]).find(|(_, size)| d.len() == *size)?.0;
+    let mut v = vec![];
+    for (i, r) in d[..l.count * CONSOLE_RECORD].chunks(CONSOLE_RECORD).enumerate() {
+        let at = l.count * CONSOLE_RECORD + i * l.stride;
+        if le32(r, 0x50) as usize == l.save {
+            v.push((i, slot_name(v.len(), r), at));
+        }
+    }
+    let first = v.first()?.2;
+    (l.check)(&d[first..first + l.save]).then_some((l, v))
+}
+
+fn slot_name(i: usize, record: &[u8]) -> String {
+    let name = record[..0x40].split(|&b| b == 0).next().unwrap_or_default();
+    format!("Slot {}: {}", i + 1, String::from_utf8_lossy(name))
+}
+
+/// The archive: the picture's chunk, or a whole PlayStation 4 file.
+fn archive(file: &[u8]) -> Option<(&[u8], &'static Layout, Vec<(usize, String, usize)>)> {
+    match chunk(file) {
+        Some(c) => slots(c).map(|(l, v)| (c, l, v)),
+        None => console_slots(file).map(|(l, v)| (file, l, v)),
+    }
+}
+
+/// Whether this is a PlayStation 4 file.
+pub fn is_console(file: &[u8]) -> bool {
+    !file.starts_with(b"\x89PNG")
+}
+
+pub fn looks(file: &[u8]) -> bool {
+    archive(file).is_some()
 }
 
 /// The chosen slot (by its listed name; the first when none is picked), every slot's name, and
 /// the slot's save.
 pub fn unpack(png: &[u8], pick: Option<&str>) -> Result<(usize, Vec<String>, Vec<u8>), String> {
-    let c = chunk(png).ok_or("no Kingdom Hearts save data in this picture")?;
-    let (l, all) = slots(c).ok_or("no saved game in this file yet")?;
+    let (c, l, all) = archive(png).ok_or("no saved game in this file yet")?;
     let i = pick.and_then(|n| all.iter().position(|e| e.1 == n)).unwrap_or(0);
     let at = all[i].2;
     let data = c[at..at + l.save].to_vec();
     Ok((i, all.into_iter().map(|e| e.1).collect(), data))
 }
 
-/// The chunk with slot `slot` (its position in the list) replaced by `data`.
+/// The archive with slot `slot` (its position in the list) replaced by `data`.
 pub fn repack(png: &[u8], slot: usize, data: &[u8]) -> Result<Vec<u8>, String> {
-    let c = chunk(png).ok_or("the save's picture has lost its save data")?;
-    let (l, all) = slots(c).ok_or("the save archive is damaged")?;
+    let (c, l, all) = archive(png).ok_or("the save archive is damaged")?;
     if data.len() != l.save {
         return Err("a Kingdom Hearts save must keep its size".into());
     }
@@ -104,6 +139,25 @@ pub fn repack(png: &[u8], slot: usize, data: &[u8]) -> Result<Vec<u8>, String> {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn a_console_file_opens_and_changes() {
+        let mut d = vec![0; 6_966_272];
+        // The first entry is the system file.
+        for (i, (name, size)) in [("BISLPM-66675FM-SYS", 1024u32), ("BISLPM-66675FM-00", 69_568), ("BISLPM-66675FM-07", 69_568)].into_iter().enumerate() {
+            d[i * 0x58..][..name.len()].copy_from_slice(name.as_bytes());
+            d[i * 0x58 + 0x50..][..4].copy_from_slice(&size.to_le_bytes());
+            d[100 * 0x58 + i * 0x10FC0..][..4].copy_from_slice(b"KH2J");
+        }
+        assert!(looks(&d) && is_console(&d));
+        assert!(!looks(&d[1..]));
+        let (i, names, mut save) = unpack(&d, Some("Slot 2: BISLPM-66675FM-07")).unwrap();
+        assert_eq!((i, names.len(), save.len()), (1, 2, 69_568));
+        save[100] = 7;
+        let out = repack(&d, i, &save).unwrap();
+        assert_eq!(out.iter().zip(&d).enumerate().filter(|(_, (a, b))| a != b).map(|(i, _)| i).collect::<Vec<_>>(), [100 * 0x58 + 2 * 0x10FC0 + 100]);
+        assert_eq!(unpack(&out, Some(&names[1])).unwrap().2, save);
+    }
 
     #[test]
     fn public_sample() {

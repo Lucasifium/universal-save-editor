@@ -1,0 +1,135 @@
+name = "Hyrule Warriors: Definitive Edition (Switch)"
+tab = "Warriors"
+accent = [60, 130, 80]
+kind = "Hyrule Warriors: Definitive Edition save"
+markers = []
+subtitle = "zmha.bin from the game's save folder. Rupees, characters and materials. Close the emulator first."
+tiles = [
+    ["Rupees", "/Player/Rupees"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Rupees", "/Player/Rupees"],
+]
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+name = []
+cols = [["Level", "/Level"], ["Experience", "/Experience"], ["Attack", "/Attack"]]
+
+[[lists]]
+title = "Materials"
+path = "/Materials"
+shape = "map"
+names = [
+    ["Metal Plate", "Metal Plate"],
+    ["Monster Tooth", "Monster Tooth"],
+    ["Old Rag", "Old Rag"],
+    ["Soldier's Uniform", "Soldier's Uniform"],
+    ["Rock", "Rock"],
+    ["Aeralfos Leather", "Aeralfos Leather"],
+    ["Fiery Aeralfos Leather", "Fiery Aeralfos Leather"],
+    ["Gibdo Bandage", "Gibdo Bandage"],
+    ["ReDead Bandage", "ReDead Bandage"],
+    ["Lizalfos Scale", "Lizalfos Scale"],
+    ["Dinolfos Fang", "Dinolfos Fang"],
+    ["Moblin Flank", "Moblin Flank"],
+    ["Shield-Moblin Helmet", "Shield-Moblin Helmet"],
+    ["Piece of Darknut Armor", "Piece of Darknut Armor"],
+    ["Stalmaster Wrist Bone", "Stalmaster Wrist Bone"],
+    ["Big Poe Necklace", "Big Poe Necklace"],
+    ["Essence of Icy Big Poe", "Essence of Icy Big Poe"],
+    ["Hylian Captain Gauntlet", "Hylian Captain Gauntlet"],
+    ["Goron Armor Breastplate", "Goron Armor Breastplate"],
+    ["Ganon's Mane", "Ganon's Mane"],
+    ["King Dodongo's Claws", "King Dodongo's Claws"],
+    ["Gohma's Acid", "Gohma's Acid"],
+    ["Manhandla's Toxic Dust", "Manhandla's Toxic Dust"],
+    ["Argorok's Embers", "Argorok's Embers"],
+    ["The Imprisoned's Scales", "The Imprisoned's Scales"],
+    ["Cia's Bracelet", "Cia's Bracelet"],
+    ["Volga's Helmet", "Volga's Helmet"],
+    ["Wizzro's Robe", "Wizzro's Robe"],
+    ["Link's Boots", "Link's Boots"],
+    ["Lana's Hair Clip", "Lana's Hair Clip"],
+    ["Zelda's Brooch", "Zelda's Brooch"],
+    ["Impa's Hair Band", "Impa's Hair Band"],
+    ["Ganondorf's Gauntlet", "Ganondorf's Gauntlet"],
+    ["Sheik's Kunai", "Sheik's Kunai"],
+    ["Darunia's Spikes", "Darunia's Spikes"],
+    ["Ruto's Earrings", "Ruto's Earrings"],
+    ["Agitha's Basket", "Agitha's Basket"],
+    ["Midna's Hair", "Midna's Hair"],
+    ["Fi's Heels", "Fi's Heels"],
+    ["Ghirahim's Sash", "Ghirahim's Sash"],
+    ["Zant's Magic Gem", "Zant's Magic Gem"],
+    ["Round Aeralfos Shield", "Round Aeralfos Shield"],
+    ["Fiery Aeralfos Wing", "Fiery Aeralfos Wing"],
+    ["Heavy Gibdo Sword", "Heavy Gibdo Sword"],
+    ["ReDead Knight Ashes", "ReDead Knight Ashes"],
+    ["Lizalfos Gauntlet", "Lizalfos Gauntlet"],
+    ["Dinolfos Arm Guard", "Dinolfos Arm Guard"],
+    ["Moblin Spear", "Moblin Spear"],
+    ["Metal Moblin Shield", "Metal Moblin Shield"],
+    ["Large Darknut Sword", "Large Darknut Sword"],
+    ["Stalmaster's Skull", "Stalmaster's Skull"],
+    ["Big Poe's Lantern", "Big Poe's Lantern"],
+    ["Icy Big Poe's Talisman", "Icy Big Poe's Talisman"],
+    ["Holy Hylian Shield", "Holy Hylian Shield"],
+    ["Thick Goron Helmet", "Thick Goron Helmet"],
+    ["Ganon's Fang", "Ganon's Fang"],
+    ["King Dodongo's Crystal", "King Dodongo's Crystal"],
+    ["Gohma's Lens", "Gohma's Lens"],
+    ["Manhandla's Sapling", "Manhandla's Sapling"],
+    ["Argorok's Stone", "Argorok's Stone"],
+    ["The Imprisoned's Pillar", "The Imprisoned's Pillar"],
+    ["Cia's Staff", "Cia's Staff"],
+    ["Volga's Dragon Spear", "Volga's Dragon Spear"],
+    ["Wizzro's Ring", "Wizzro's Ring"],
+    ["Link's Scarf", "Link's Scarf"],
+    ["Lana's Cloak", "Lana's Cloak"],
+    ["Zelda's Tiara", "Zelda's Tiara"],
+    ["Impa's Breastplate", "Impa's Breastplate"],
+    ["Ganondorf's Jewel", "Ganondorf's Jewel"],
+    ["Sheik's Turban", "Sheik's Turban"],
+    ["Darunia's Bracelet", "Darunia's Bracelet"],
+    ["Ruto's Scale", "Ruto's Scale"],
+    ["Agitha's Pendant", "Agitha's Pendant"],
+    ["Midna's Fused Shadow", "Midna's Fused Shadow"],
+    ["Fi's Crystal", "Fi's Crystal"],
+    ["Ghirahim's Cape", "Ghirahim's Cape"],
+    ["Zant's Helmet", "Zant's Helmet"],
+    ["Big Blin Hide", "Big Blin Hide"],
+    ["Stone Blin Buckler", "Stone Blin Buckler"],
+    ["Monster Horn", "Monster Horn"],
+    ["Big Blin Club", "Big Blin Club"],
+    ["Stone Blin Helmet", "Stone Blin Helmet"],
+    ["Helmaroc Plume", "Helmaroc Plume"],
+    ["Phantom Ganon's Cape", "Phantom Ganon's Cape"],
+    ["Twili Midna's Hairpin", "Twili Midna's Hairpin"],
+    ["Young Link's Belt", "Young Link's Belt"],
+    ["Tingle's Map", "Tingle's Map"],
+    ["Linkle's Boots", "Linkle's Boots"],
+    ["Skull Kid's Hat", "Skull Kid's Hat"],
+    ["Pirate's Charm", "Pirate's Charm"],
+    ["Tetra's Sandals", "Tetra's Sandals"],
+    ["King Daphnes's Robe", "King Daphnes's Robe"],
+    ["Helmaroc King's Mask", "Helmaroc King's Mask"],
+    ["Phantom Ganon's Sword", "Phantom Ganon's Sword"],
+    ["Twili Midna's Robe", "Twili Midna's Robe"],
+    ["Keaton Mask", "Keaton Mask"],
+    ["Tingle's Watch", "Tingle's Watch"],
+    ["Linkle's Compass", "Linkle's Compass"],
+    ["Majora's Mask", "Majora's Mask"],
+    ["Island Outfit", "Island Outfit"],
+    ["Tetra's Bandana", "Tetra's Bandana"],
+    ["King Daphnes's Crown", "King Daphnes's Crown"],
+]
+
+[lists.max]
+ids = ["Metal Plate", "Monster Tooth", "Old Rag", "Soldier's Uniform", "Rock", "Aeralfos Leather", "Fiery Aeralfos Leather", "Gibdo Bandage", "ReDead Bandage", "Lizalfos Scale", "Dinolfos Fang", "Moblin Flank", "Shield-Moblin Helmet", "Piece of Darknut Armor", "Stalmaster Wrist Bone", "Big Poe Necklace", "Essence of Icy Big Poe", "Hylian Captain Gauntlet", "Goron Armor Breastplate", "Ganon's Mane", "King Dodongo's Claws", "Gohma's Acid", "Manhandla's Toxic Dust", "Argorok's Embers", "The Imprisoned's Scales", "Cia's Bracelet", "Volga's Helmet", "Wizzro's Robe", "Link's Boots", "Lana's Hair Clip", "Zelda's Brooch", "Impa's Hair Band", "Ganondorf's Gauntlet", "Sheik's Kunai", "Darunia's Spikes", "Ruto's Earrings", "Agitha's Basket", "Midna's Hair", "Fi's Heels", "Ghirahim's Sash", "Zant's Magic Gem", "Round Aeralfos Shield", "Fiery Aeralfos Wing", "Heavy Gibdo Sword", "ReDead Knight Ashes", "Lizalfos Gauntlet", "Dinolfos Arm Guard", "Moblin Spear", "Metal Moblin Shield", "Large Darknut Sword", "Stalmaster's Skull", "Big Poe's Lantern", "Icy Big Poe's Talisman", "Holy Hylian Shield", "Thick Goron Helmet", "Ganon's Fang", "King Dodongo's Crystal", "Gohma's Lens", "Manhandla's Sapling", "Argorok's Stone", "The Imprisoned's Pillar", "Cia's Staff", "Volga's Dragon Spear", "Wizzro's Ring", "Link's Scarf", "Lana's Cloak", "Zelda's Tiara", "Impa's Breastplate", "Ganondorf's Jewel", "Sheik's Turban", "Darunia's Bracelet", "Ruto's Scale", "Agitha's Pendant", "Midna's Fused Shadow", "Fi's Crystal", "Ghirahim's Cape", "Zant's Helmet", "Big Blin Hide", "Stone Blin Buckler", "Monster Horn", "Big Blin Club", "Stone Blin Helmet", "Helmaroc Plume", "Phantom Ganon's Cape", "Twili Midna's Hairpin", "Young Link's Belt", "Tingle's Map", "Linkle's Boots", "Skull Kid's Hat", "Pirate's Charm", "Tetra's Sandals", "King Daphnes's Robe", "Helmaroc King's Mask", "Phantom Ganon's Sword", "Twili Midna's Robe", "Keaton Mask", "Tingle's Watch", "Linkle's Compass", "Majora's Mask", "Island Outfit", "Tetra's Bandana", "King Daphnes's Crown"]
+cap = 999
+about = "Sets every material to 999, the most the game keeps of each."

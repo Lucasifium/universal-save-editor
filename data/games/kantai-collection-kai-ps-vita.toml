@@ -1,0 +1,32 @@
+name = "Kantai Collection Kai (PS Vita)"
+tab = "Fleet"
+accent = [60, 110, 160]
+kind = "Kantai Collection Kai save"
+markers = []
+subtitle = "data0000.bin and the files beside it, from a decrypted save. The supplies of your base."
+tiles = [
+    ["Fuel", "/Supplies/Fuel"],
+    ["Ammunition", "/Supplies/Ammunition"],
+    ["Steel", "/Supplies/Steel"],
+    ["Bauxite", "/Supplies/Bauxite"],
+]
+
+[[sections]]
+title = "Supplies"
+rows = [
+    ["Fuel", "/Supplies/Fuel"],
+    ["Ammunition", "/Supplies/Ammunition"],
+    ["Steel", "/Supplies/Steel"],
+    ["Bauxite", "/Supplies/Bauxite"],
+    ["Instant construction", "/Supplies/Instant construction"],
+    ["Instant repair", "/Supplies/Instant repair"],
+    ["Development material", "/Supplies/Development material"],
+    ["Improvement material", "/Supplies/Improvement material"],
+]
+
+[[sections]]
+title = "Fleet"
+rows = [
+    ["Furniture coins", "/Fleet/Furniture coins"],
+    ["Strategy points", "/Fleet/Strategy points"],
+]

@@ -1,0 +1,410 @@
+!kind|Final Fantasy Explorers save
+!size|31458
+!is|34|581403000000000030000000c001000088030100
+Party>Gil|31424|u32:0:24|0..9999999
+Party>Crystal Points|3142c|u32:0:24|0..9999999
+Items>Potion|23140|u8|0..99
+Items>Hi-Potion|23141|u8|0..99
+Items>X-Potion|23142|u8|0..99
+Items>Ether|23143|u8|0..99
+Items>Turbo Ether|23144|u8|0..99
+Items>Elixir|23145|u8|0..99
+Items>Megalixir|23146|u8|0..99
+Items>Remedy|23147|u8|0..99
+Items>Phoenix Down|23148|u8|0..99
+Items>Phoenix Pinion|23149|u8|0..99
+Items>Stamina Drink|23150|u8|0..99
+Items>Mana Drink|23152|u8|0..99
+Items>Giant's Drink|2314b|u8|0..99
+Items>Wizard's Drink|2314c|u8|0..99
+Items>Vuvuzela|2314e|u8|0..99
+Items>Molulu's Charm|2314f|u8|0..99
+Items>Regenerant|2314a|u8|0..99
+Items>Levistone|23151|u8|0..99
+Items>Bacchus's Wine|23153|u8|0..99
+Items>Celestriad|23155|u8|0..99
+Items>Safety Bit|23156|u8|0..99
+Items>Smoke Bomb|23157|u8|0..99
+Items>Hermes Sandals|23158|u8|0..99
+Items>Teleport Stone|23159|u8|0..99
+Items>Miracle Drink|23154|u8|0..99
+Items>Hero's Drink|2314d|u8|0..99
+Items>Wild Drink|2315c|u8|0..99
+Items>Oracle|2315a|u8|0..99
+Items>Crystal Shard|2315b|u8|0..99
+Materials>Livra Cotton|2ff98|u8|0..99
+Materials>Laribald Hemp|2ff99|u8|0..99
+Materials>Carlyne Flax|2ff9a|u8|0..99
+Materials>Iron Ore|2ff9b|u8|0..99
+Materials>Mythril Ore|2ff9c|u8|0..99
+Materials>Gold Ore|2ff9d|u8|0..99
+Materials>Petrified Log|2ff9e|u8|0..99
+Materials>Hardwood|2ff9f|u8|0..99
+Materials>Sacred Branch|2ffa0|u8|0..99
+Materials>Rope Scrap|2ffa1|u8|0..99
+Materials>Small Compass|2ffa2|u8|0..99
+Materials>Fur Weave|2ffa3|u8|0..99
+Materials>Coarse Silica|2ffa4|u8|0..99
+Materials>Copper Silksand|2ffa5|u8|0..99
+Materials>Auric Sand|2ffa6|u8|0..99
+Materials>Chacker Nut|2ffa7|u8|0..99
+Materials>Amostran Coconut|2ffa8|u8|0..99
+Materials>Lillium Pawpaw|2ffa9|u8|0..99
+Materials>Bird Bone|2ffaa|u8|0..99
+Materials>Animal Bone|2ffab|u8|0..99
+Materials>Beast Bone|2ffac|u8|0..99
+Materials>Sunlight Dew|2ffad|u8|0..99
+Materials>Magic Droplet|2ffae|u8|0..99
+Materials>Holy Water Bead|2ffaf|u8|0..99
+Materials>Subdued Prism|2ffb0|u8|0..99
+Materials>Cloudless Prism|2ffb1|u8|0..99
+Materials>Radiant Prism|2ffb2|u8|0..99
+Materials>Knight Guide|2ffb3|u8|0..99
+Materials>Monk Guide|2ffb4|u8|0..99
+Materials>Ranger Guide|2ffb5|u8|0..99
+Materials>Dark Knight Guide|2ffb6|u8|0..99
+Materials>Paladin Guide|2ffb7|u8|0..99
+Materials>Dragoon Guide|2ffb8|u8|0..99
+Materials>Ninja Guide|2ffb9|u8|0..99
+Materials>Samurai Guide|2ffba|u8|0..99
+Materials>White Mage Guide|2ffbb|u8|0..99
+Materials>Black Mage Guide|2ffbc|u8|0..99
+Materials>Time Mage Guide|2ffbd|u8|0..99
+Materials>Sage Guide|2ffbe|u8|0..99
+Materials>Red Mage Guide|2ffbf|u8|0..99
+Materials>Blue Mage Guide|2ffc0|u8|0..99
+Materials>Thief Guide|2ffc1|u8|0..99
+Materials>Beastmaster Guide|2ffc2|u8|0..99
+Materials>Bard Guide|2ffc3|u8|0..99
+Materials>Machinist Guide|2ffc4|u8|0..99
+Materials>Geomancer Guide|2ffc5|u8|0..99
+Materials>Alchemist Guide|2ffc6|u8|0..99
+Materials>Fire Prismite|2ffc7|u8|0..99
+Materials>Water Prismite|2ffc8|u8|0..99
+Materials>Wind Prismite|2ffc9|u8|0..99
+Materials>Earth Prismite|2ffca|u8|0..99
+Materials>Fire Magethyst|2ffcb|u8|0..99
+Materials>Water Magethyst|2ffcc|u8|0..99
+Materials>Wind Magethyst|2ffcd|u8|0..99
+Materials>Earth Magethyst|2ffce|u8|0..99
+Materials>Rusted Iron Scrap|2ffcf|u8|0..99
+Materials>Hardened Bone|2ffd0|u8|0..99
+Materials>Small Feather|2ffd1|u8|0..99
+Materials>Sharp Fang|2ffd2|u8|0..99
+Materials>Heavy Carapace|2ffd3|u8|0..99
+Materials>Tanned Hide|2ffd4|u8|0..99
+Materials>Blue Liquid|2ffd5|u8|0..99
+Materials>Carrion Ash|2ffd6|u8|0..99
+Materials>Sturdy Vine|2ffd7|u8|0..99
+Materials>Magic Source|2ffd8|u8|0..99
+Materials>Blazing Magethyst|2ffd9|u8|0..99
+Materials>Diluvial Magethyst|2ffda|u8|0..99
+Materials>Howling Magethyst|2ffdb|u8|0..99
+Materials>Seismic Magethyst|2ffdc|u8|0..99
+Materials>Spellcast Iron|2ffdd|u8|0..99
+Materials>Large Bone|2ffde|u8|0..99
+Materials>Large Feather|2ffdf|u8|0..99
+Materials>Vicious Fang|2ffe0|u8|0..99
+Materials>Prism Carapace|2ffe1|u8|0..99
+Materials>Prime Tanned Hide|2ffe2|u8|0..99
+Materials>Silver Liquid|2ffe3|u8|0..99
+Materials>Gleaming Ash|2ffe4|u8|0..99
+Materials>Stinky Vine|2ffe5|u8|0..99
+Materials>Astral Source|2ffe6|u8|0..99
+Materials>Crimson Talon|2ffe7|u8|0..99
+Materials>Fire Tertial|2ffe8|u8|0..99
+Materials>Dayring Stone|2ffe9|u8|0..99
+Materials>Fulmicite|2ffea|u8|0..99
+Materials>Nightmare Figment|2ffeb|u8|0..99
+Materials>Ethereal Dragonclaw|2ffec|u8|0..99
+Materials>Frigid Kiss|2ffed|u8|0..99
+Materials>Lone Wolf's Soul|2ffee|u8|0..99
+Materials>Deepwater Quill|2ffef|u8|0..99
+Materials>Seduction Powder|2fff0|u8|0..99
+Materials>Sacred Device|2fff1|u8|0..99
+Materials>Eiherjar Soul|2fff2|u8|0..99
+Materials>Goblin Horn|2fff3|u8|0..99
+Materials>Goblin Guard's Belt|2fff4|u8|0..99
+Materials>Goblin Lord's Jewel|2fff5|u8|0..99
+Materials>Bomb Fragment|2fff6|u8|0..99
+Materials>Mom Bomb Core|2fff7|u8|0..99
+Materials>Chocobo Feather|2fff8|u8|0..99
+Materials>Vulture Sight|2fffb|u8|0..99
+Materials>Helldiver Pinion|2fffc|u8|0..99
+Materials>Cockatrice Talon|2fffd|u8|0..99
+Materials>Toad Oil|2fffe|u8|0..99
+Materials>Grandtoad Hasma|2ffff|u8|0..99
+Materials>Lamia Oculus|30000|u8|0..99
+Materials>Medusa Glare|30001|u8|0..99
+Materials>Mandragora Leaf|30002|u8|0..99
+Materials>Alraune Root|30003|u8|0..99
+Materials>Malboro Tentacle|30004|u8|0..99
+Materials>Malboro Eyeball|30005|u8|0..99
+Materials>Forfex Shell|30006|u8|0..99
+Materials>Attacker Claw|30007|u8|0..99
+Materials>Land Turtle Shell|30008|u8|0..99
+Materials>Gil Snapper Shell|30009|u8|0..99
+Materials>Adamantite|3000a|u8|0..99
+Materials>Pink Tail|3000b|u8|0..99
+Materials>Flan Gel|3000c|u8|0..99
+Materials>Ghost Tatter|3000d|u8|0..99
+Materials>Specter Leather|3000e|u8|0..99
+Materials>Floating Eyeball|3000f|u8|0..99
+Materials>Fiendish Eyeball|30010|u8|0..99
+Materials>Demon Wing|30011|u8|0..99
+Materials>Belial Tail|30012|u8|0..99
+Materials>Devil Horn|30013|u8|0..99
+Materials>Lizard Leather|30014|u8|0..99
+Materials>Basilisk Slough|30015|u8|0..99
+Materials>Firedrake Scale|30016|u8|0..99
+Materials>Icedrake Talon|30017|u8|0..99
+Materials>Earthdrake Fang|30018|u8|0..99
+Materials>Mordrake Bone|30019|u8|0..99
+Materials>Coeurl Claw|3001a|u8|0..99
+Materials>Sabertooth Pelt|3001b|u8|0..99
+Materials>Behemoth Horn|3001c|u8|0..99
+Materials>Behemoth King Horn|3001d|u8|0..99
+Materials>Iron Giant Alloy|3001e|u8|0..99
+Materials>Wolframitan Gilhorn|3001f|u8|0..99
+Materials>Centaurion Plate|30020|u8|0..99
+Materials>Black Knight Plate|30021|u8|0..99
+Materials>Skeleton Skull|30022|u8|0..99
+Materials>Death Knight Skull|30023|u8|0..99
+Materials>Lich's Skull|30024|u8|0..99
+Materials>Bat Wing|30025|u8|0..99
+Materials>Vampyr Sanguinite|30026|u8|0..99
+Materials>Karmic Lantern|30027|u8|0..99
+Materials>Royal Crown|30028|u8|0..99
+Materials>Cactuar Needle|30029|u8|0..99
+Materials>Gigantuar Needle|3002a|u8|0..99
+Materials>Magic Pot Shard|3002b|u8|0..99
+Materials>Hellish Bauble|3002c|u8|0..99
+Materials>Immolated Hide|3002d|u8|0..99
+Materials>Hellish Horn|3002e|u8|0..99
+Materials>Hellish Bracer|3002f|u8|0..99
+Materials>Tenebrous Horn|30030|u8|0..99
+Materials>Nightweep Bead|30031|u8|0..99
+Materials>Tenebrous Wing|30032|u8|0..99
+Materials>Tenebrous Tailspine|30033|u8|0..99
+Materials>Crackling Vestment|30034|u8|0..99
+Materials>Shattered Levin|30035|u8|0..99
+Materials>Crackling Sash|30036|u8|0..99
+Materials>Crackling Prism|30037|u8|0..99
+Materials>Gelid Diamond|30038|u8|0..99
+Materials>Argent Fabric|30039|u8|0..99
+Materials>Gelid Silverband|3003a|u8|0..99
+Materials>Gelid Chain|3003b|u8|0..99
+Materials>Thalassic Scale|3003c|u8|0..99
+Materials>Tidal Undulation|3003d|u8|0..99
+Materials>Thalassic Horn|3003e|u8|0..99
+Materials>Thalassic Fin|3003f|u8|0..99
+Materials>Thalassic Tail|30040|u8|0..99
+Materials>Bewitching Pollen|30041|u8|0..99
+Materials>Succulent Nectar|30042|u8|0..99
+Materials>Bewitching Petal|30043|u8|0..99
+Materials>Bewitching Bath|30044|u8|0..99
+Materials>Bewitching Infusion|30045|u8|0..99
+Materials>Ireful Sigil|30046|u8|0..99
+Materials>Warlord Plate|30047|u8|0..99
+Materials>Ireful Helmhorn|30048|u8|0..99
+Materials>Ireful Cloak|30049|u8|0..99
+Materials>Ireful Harness|3004a|u8|0..99
+Materials>Revenant Fire|3004b|u8|0..99
+Materials>Solar Firedust|3004c|u8|0..99
+Materials>Revenant Wing|3004d|u8|0..99
+Materials>Revenant Tailfeather|3004e|u8|0..99
+Materials>Crystalline Scale|3004f|u8|0..99
+Materials>Cerulean Prism|30050|u8|0..99
+Materials>Crystalline Core|30051|u8|0..99
+Materials>Crystalline Blade|30052|u8|0..99
+Materials>Crystalline Spine|30053|u8|0..99
+Materials>Inviolable Circuit|30054|u8|0..99
+Materials>Bastion Stone|30055|u8|0..99
+Materials>Inviolable Panel|30056|u8|0..99
+Materials>Inviolable Sprocket|30057|u8|0..99
+Materials>Selenic Prism|30058|u8|0..99
+Materials>Moonlight Droplet|30059|u8|0..99
+Materials>Selenic Fang|3005a|u8|0..99
+Materials>Selenic Pelt|3005b|u8|0..99
+Materials>Selenic Tail|3005c|u8|0..99
+Materials>Daybreak Robe|3005d|u8|0..99
+Materials>Photic Scute|3005e|u8|0..99
+Materials>Daybreak Mask|3005f|u8|0..99
+Materials>Daybreak Shard|30060|u8|0..99
+Materials>Genji Crest|30061|u8|0..99
+Materials>Warrior Sigil|30062|u8|0..99
+Materials>Genji Cowl|30063|u8|0..99
+Materials>Genji Sash|30064|u8|0..99
+Materials>Achilles Heel|30065|u8|0..99
+Materials>Omega Badge|30066|u8|0..99
+Materials>Omega Armor|30067|u8|0..99
+Materials>Omega Circuit (alpha)|30068|u8|0..99
+Materials>Omega Circuit (omega)|30069|u8|0..99
+Materials>Omega Antenna|3006a|u8|0..99
+Materials>Geotic Memory|3006b|u8|0..99
+Materials>Crimson Geode|3006c|u8|0..99
+Materials>Azure Geode|3006d|u8|0..99
+Materials>Verdant Geode|3006e|u8|0..99
+Materials>Gleaming Geode|3006f|u8|0..99
+Materials>Umbral Geode|30070|u8|0..99
+Materials>Crimson Geocrux|30071|u8|0..99
+Materials>Azure Geocrux|30072|u8|0..99
+Materials>Verdant Geocrux|30073|u8|0..99
+Materials>Gleaming Geocrux|30074|u8|0..99
+Materials>Umbral Geocrux|30075|u8|0..99
+Materials>Infernal Jewel|30076|u8|0..99
+Materials>Infernal Gouge|30077|u8|0..99
+Materials>Infernal Shackle|30078|u8|0..99
+Materials>Atramental Crown|30079|u8|0..99
+Materials>Atramental Eclipser|3007a|u8|0..99
+Materials>Atramental Tailspike|3007b|u8|0..99
+Materials>Fulminant Raiment|3007c|u8|0..99
+Materials>Fulminant Girdle|3007d|u8|0..99
+Materials>Fulminant Jadeshard|3007e|u8|0..99
+Materials>Icetouched Zuredian|3007f|u8|0..99
+Materials>Icetouched Goldband|30080|u8|0..99
+Materials>Icetouched Fetters|30081|u8|0..99
+Materials>Pelagic Weave|30082|u8|0..99
+Materials>Pelagic Driver|30083|u8|0..99
+Materials>Pelagic Grandfin|30084|u8|0..99
+Materials>Pelagic Grandtail|30085|u8|0..99
+Materials>Numinous Allergen|30086|u8|0..99
+Materials>Numinous Blossom|30087|u8|0..99
+Materials>Numinous Alkahest|30088|u8|0..99
+Materials>Numinous Tincture|30089|u8|0..99
+Materials>Inimical Crest|3008a|u8|0..99
+Materials>Inimical Silverhorn|3008b|u8|0..99
+Materials>Inimical Greatcoat|3008c|u8|0..99
+Materials>Inimical Goldbridle|3008d|u8|0..99
+Materials>Conflagrant Torrent|3008e|u8|0..99
+Materials>Conflagrant Pennon|3008f|u8|0..99
+Materials>Conflagrant Vane|30090|u8|0..99
+Materials>Omnipotent Lamina|30091|u8|0..99
+Materials>Omnipotent Nexus|30092|u8|0..99
+Materials>Omnipotent Razor|30093|u8|0..99
+Materials>Omnipotent Spike|30094|u8|0..99
+Materials>Sacrosanct Network|30095|u8|0..99
+Materials>Sacrosanct Armor|30096|u8|0..99
+Materials>Sacrosanct Widget|30097|u8|0..99
+Materials>Lunatic Silvercryst|30098|u8|0..99
+Materials>Lunatic Tusk|30099|u8|0..99
+Materials>Lunatic Ironhide|3009a|u8|0..99
+Materials>Lunatic Pendulum|3009b|u8|0..99
+Materials>Sunbeam Raiment|3009c|u8|0..99
+Materials>Sunbeam Visage|3009d|u8|0..99
+Materials>Sunbeam Mirror|3009e|u8|0..99
+Materials>Squishy Cotton|3009f|u8|0..99
+Materials>Gilflax Seed|300a0|u8|0..99
+Materials>Damascus Ore|300a1|u8|0..99
+Materials>Orichalcum Ore|300a2|u8|0..99
+Materials>Aquilaria Log|300a3|u8|0..99
+Materials>Divine Log|300a4|u8|0..99
+Materials>Thick Canvas|300a5|u8|0..99
+Materials>Explorer's Diary|300a6|u8|0..99
+Materials>Emery Powder|300a7|u8|0..99
+Materials>Demention Sands|300a8|u8|0..99
+Materials>Mockmoon Berry|300a9|u8|0..99
+Materials>Woll Fruit|300aa|u8|0..99
+Materials>Grand Beastbone|300ab|u8|0..99
+Materials>Avatar Backbone|300ac|u8|0..99
+Materials>Faerie Droplet|300ad|u8|0..99
+Materials>Spirit Droplet|300ae|u8|0..99
+Materials>Yggra Prism|300af|u8|0..99
+Materials>Eternal Prism|300b0|u8|0..99
+Materials>Knuckle Schema|300b1|u8|0..99
+Materials>Sword Schema|300b2|u8|0..99
+Materials>Dagger Schema|300b3|u8|0..99
+Materials>Katana Schema|300b4|u8|0..99
+Materials>Ninjato Schema|300b5|u8|0..99
+Materials>Spear Schema|300b6|u8|0..99
+Materials>Axe Schema|300b7|u8|0..99
+Materials>Scythe Schema|300b8|u8|0..99
+Materials>Club Schema|300b9|u8|0..99
+Materials>Bell Schema|300ba|u8|0..99
+Materials>Staff Schema|300bb|u8|0..99
+Materials>Bow Schema|300bc|u8|0..99
+Materials>Firearm Schema|300bd|u8|0..99
+Materials>Artillery Schema|300be|u8|0..99
+Materials>Instrument Schema|300bf|u8|0..99
+Materials>Rod Schema|300c0|u8|0..99
+Materials>Tome Schema|300c1|u8|0..99
+Materials>Buckler Schema|300c2|u8|0..99
+Materials>Pavis Schema|300c3|u8|0..99
+Materials>Light Crystal|300e2|u8|0..99
+Materials>Gold Choco Feather|300e3|u8|0..99
+Materials>Stiltzkin's Diary|300e4|u8|0..99
+Materials>SOLDIER's Pride|300e5|u8|0..99
+Materials>Dragoon Lore|300e6|u8|0..99
+Materials>Mark of Destiny|300e7|u8|0..99
+Materials>Jenova Cells|300e8|u8|0..99
+Materials>Phantoma|300e9|u8|0..99
+Materials>Savior's Wish|300ea|u8|0..99
+Materials>Model Gun|300eb|u8|0..99
+Materials>Ruined Relic|300ec|u8|0..99
+Materials>Toolbox|300ed|u8|0..99
+Atmaliths>Goblin|30128|u8|0..99
+Atmaliths>Goblin Guard|30129|u8|0..99
+Atmaliths>Goblin Lord|3012a|u8|0..99
+Atmaliths>Bomb|3012b|u8|0..99
+Atmaliths>Chocobo|3012c|u8|0..99
+Atmaliths>White Chocobo|30151|u8|0..99
+Atmaliths>Black Chocobo|30152|u8|0..99
+Atmaliths>Vulture|3012d|u8|0..99
+Atmaliths>Helldiver|3012e|u8|0..99
+Atmaliths>Toad|3012f|u8|0..99
+Atmaliths>Zombie Toad|30130|u8|0..99
+Atmaliths>Lamia|30131|u8|0..99
+Atmaliths>Medusa|30132|u8|0..99
+Atmaliths>Mandragora|30133|u8|0..99
+Atmaliths>Alraune|30134|u8|0..99
+Atmaliths>Malboro|30135|u8|0..99
+Atmaliths>Forfex|30136|u8|0..99
+Atmaliths>Forfex Attacker|30137|u8|0..99
+Atmaliths>Land Turtle|30138|u8|0..99
+Atmaliths>Gil Snapper|30139|u8|0..99
+Atmaliths>Flan Princess|3013a|u8|0..99
+Atmaliths>Flan|3013b|u8|0..99
+Atmaliths>Ghost|3013c|u8|0..99
+Atmaliths>Specter|3013d|u8|0..99
+Atmaliths>Floating Eye|3013e|u8|0..99
+Atmaliths>Ahriman|3013f|u8|0..99
+Atmaliths>Demon|30140|u8|0..99
+Atmaliths>Belial|30141|u8|0..99
+Atmaliths>Lizard|30142|u8|0..99
+Atmaliths>Basilisk|30143|u8|0..99
+Atmaliths>Coeurl|30144|u8|0..99
+Atmaliths>Sabertooth|30145|u8|0..99
+Atmaliths>Wolframitan|30146|u8|0..99
+Atmaliths>Centaurion|30147|u8|0..99
+Atmaliths>Black Knight|30148|u8|0..99
+Atmaliths>Skeleton|30149|u8|0..99
+Atmaliths>Death Knight|3014a|u8|0..99
+Atmaliths>Lich|3014b|u8|0..99
+Atmaliths>Leech Bat|3014c|u8|0..99
+Atmaliths>Vampyr|3014d|u8|0..99
+Atmaliths>Tonberry|3014e|u8|0..99
+Atmaliths>Cactuar|3014f|u8|0..99
+Atmaliths>Magic Pot|30150|u8|0..99
+Atmaliths>Ifrit|30153|u8|0..99
+Atmaliths>Shiva|30156|u8|0..99
+Atmaliths>Ramuh|30155|u8|0..99
+Atmaliths>Dryad|30158|u8|0..99
+Atmaliths>Phoenix|3015a|u8|0..99
+Atmaliths>Diabolos|30154|u8|0..99
+Atmaliths>Fenrir|3015d|u8|0..99
+Atmaliths>Alexander|3015c|u8|0..99
+Atmaliths>Amaterasu|3015e|u8|0..99
+Atmaliths>Leviathan|30157|u8|0..99
+Atmaliths>Bahamut|3015b|u8|0..99
+Atmaliths>Odin|30159|u8|0..99
+Atmaliths>Cecil|30163|u8|0..99
+Atmaliths>Bartz|30164|u8|0..99
+Atmaliths>Terra|30169|u8|0..99
+Atmaliths>Cloud|3015f|u8|0..99
+Atmaliths>Aerith|30165|u8|0..99
+Atmaliths>Tifa|30166|u8|0..99
+Atmaliths>Squall|30160|u8|0..99
+Atmaliths>Tidus|30161|u8|0..99
+Atmaliths>Vaan|30162|u8|0..99
+Atmaliths>Yuna|30167|u8|0..99
+Atmaliths>Lightning|30168|u8|0..99

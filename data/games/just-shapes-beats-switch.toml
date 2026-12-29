@@ -1,0 +1,18 @@
+name = "Just Shapes & Beats (Switch)"
+tab = "Progress"
+accent = [230, 40, 120]
+kind = "Just Shapes & Beats save"
+markers = []
+subtitle = "The file SaveData from the game's save folder. Story mode, the Lost Chapter and party mode. Close the emulator first."
+tiles = [
+    ["Beat Points", "/Progress/Beat Points"],
+]
+
+[[sections]]
+title = "Progress"
+rows = [
+    ["Story mode completed", "/Progress/Story mode completed"],
+    ["Lost Chapter completed", "/Progress/Lost Chapter completed"],
+    ["Party mode unlocked", "/Progress/Party mode unlocked"],
+    ["Beat Points", "/Progress/Beat Points"],
+]
