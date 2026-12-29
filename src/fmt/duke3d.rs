@@ -2,7 +2,7 @@
 //! saves (`GAME0.SAV`): the state of the engine written as one packed block after another, each with its length before it. The sprites,
 //! which hold the player's health, are written as the difference from the sprite before, and
 //! Redneck Rampage writes the players as the difference from the byte before.
-//! 1.3D has no block for the number of players, so that every other one comes a place earlier.
+//! 1.3D has no block for the number of players, so every later block comes one place earlier.
 //! A block may also be stored as it is, which is how the edited ones are written back.
 
 use super::fields::{Builder, Checksum, Kind};
@@ -158,7 +158,7 @@ const GAMES: [Game; 4] = [
             (tx("Protective Boots"), 1_296, 200),
         ],
     },
-    // Rides Again: room for four or five more weapons.
+    // Rides Again, whose player has room for more weapons.
     Game {
         kind: "Redneck Rampage save",
         start: &[8, 0, 4, 0, 0, 0, 0x6c, 0, 0, 0],

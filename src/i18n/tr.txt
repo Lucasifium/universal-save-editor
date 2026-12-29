@@ -80845,3 +80845,18 @@ Darkness gun ammo
 
 Game screen: Dark Essence, talent points, health, ammo and relics
 = Oyun ekranı: Karanlık Öz, yetenek puanları, sağlık, mühimmat ve kalıntılar
+
+<name>.gk3 from the game folder. The score, who has each item, and the events that have given their points. Close the game first.
+= Oyun klasöründeki <name>.gk3. Puan, her eşyanın kimde olduğu ve puanını vermiş olaylar. Önce oyunu kapat.
+
+Who has it
+= Kimde
+
+Not found
+= Bulunmadı
+
+Game screen: score, who has each item, and the events that gave points
+= Oyun ekranı: puan, her eşyanın kimde olduğu ve puan veren olaylar
+
+save<NNN>.dsv from the game's own save folder. Items, and the state of the story under the names the game uses. Close the game first.
+= Oyunun kendi kayıt klasöründeki save<NNN>.dsv. Eşyalar ve oyunun kullandığı adlarla hikâyenin durumu. Önce oyunu kapat.

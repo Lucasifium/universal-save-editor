@@ -80849,3 +80849,18 @@ Darkness gun ammo
 
 Game screen: Dark Essence, talent points, health, ammo and relics
 = ゲーム画面: ダークエッセンス、タレントポイント、体力、弾薬、レリック
+
+<name>.gk3 from the game folder. The score, who has each item, and the events that have given their points. Close the game first.
+= ゲームフォルダーの <name>.gk3。スコア、各アイテムの持ち主、得点済みの出来事。先にゲームを閉じてください。
+
+Who has it
+= 持ち主
+
+Not found
+= 未発見
+
+Game screen: score, who has each item, and the events that gave points
+= ゲーム画面: スコア、各アイテムの持ち主、得点になった出来事
+
+save<NNN>.dsv from the game's own save folder. Items, and the state of the story under the names the game uses. Close the game first.
+= ゲームのセーブフォルダーにある save<NNN>.dsv。アイテムと、ゲーム内部の名前で並ぶ物語の状態。先にゲームを閉じてください。

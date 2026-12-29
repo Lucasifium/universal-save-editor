@@ -80848,3 +80848,18 @@ Darkness gun ammo
 
 Game screen: Dark Essence, talent points, health, ammo and relics
 = Spielansicht: Dunkle Essenz, Talentpunkte, Gesundheit, Munition und Relikte
+
+<name>.gk3 from the game folder. The score, who has each item, and the events that have given their points. Close the game first.
+= <name>.gk3 aus dem Spielordner. Die Punktzahl, wer jeden Gegenstand hat und welche Ereignisse ihre Punkte schon gegeben haben. Schließe zuerst das Spiel.
+
+Who has it
+= Wer hat es
+
+Not found
+= Nicht gefunden
+
+Game screen: score, who has each item, and the events that gave points
+= Spielansicht: Punktzahl, wer jeden Gegenstand hat und Ereignisse, die Punkte gaben
+
+save<NNN>.dsv from the game's own save folder. Items, and the state of the story under the names the game uses. Close the game first.
+= save<NNN>.dsv aus dem Speicherordner des Spiels. Gegenstände und der Stand der Geschichte unter den Namen, die das Spiel benutzt. Schließe zuerst das Spiel.

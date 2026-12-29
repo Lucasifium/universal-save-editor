@@ -20,10 +20,10 @@ title = "Ammo"
 path = "/Ammo"
 shape = "map"
 
-[[lists]]
+[[tables]]
 title = "Relics"
 path = "/Relics"
-shape = "map"
+cols = [["Found", "/Found"]]
 
 [[tables]]
 title = "Talents"

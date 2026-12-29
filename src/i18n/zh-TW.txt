@@ -80845,3 +80845,18 @@ Darkness gun ammo
 
 Game screen: Dark Essence, talent points, health, ammo and relics
 = 遊戲畫面：黑暗精華、天賦點、生命值、彈藥和聖物
+
+<name>.gk3 from the game folder. The score, who has each item, and the events that have given their points. Close the game first.
+= 遊戲資料夾中的 <name>.gk3。分數、每件物品在誰手裡，以及已經給過分的事件。請先關閉遊戲。
+
+Who has it
+= 持有者
+
+Not found
+= 未找到
+
+Game screen: score, who has each item, and the events that gave points
+= 遊戲畫面：分數、每件物品在誰手裡、給過分的事件
+
+save<NNN>.dsv from the game's own save folder. Items, and the state of the story under the names the game uses. Close the game first.
+= 遊戲存檔資料夾中的 save<NNN>.dsv。物品，以及以遊戲內部名稱列出的劇情狀態。請先關閉遊戲。

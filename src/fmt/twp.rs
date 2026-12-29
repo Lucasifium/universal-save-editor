@@ -8,7 +8,7 @@
 //! it isn't there yet. The key and the layout follow engge by scemino (MIT).
 //!
 //! Return to Monkey Island (`Savegame<N>.save`) keeps the same dictionary with indexes of two
-//! bytes, no footer and no sum. Its size is a step of 10,000 bytes and 100 more, and what is left
+//! bytes, no footer and no sum. Its size is a multiple of 10,000 bytes plus 100, and what is left
 //! after the strings is whatever was in memory. Each byte is XORed with the next one of a run of
 //! 65,536 that repeats; where in the run a file starts depends only on its size. The run was
 //! worked out from public saves: the first bytes of every save are the same, which finds the start.

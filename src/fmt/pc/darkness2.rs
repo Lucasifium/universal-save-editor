@@ -43,9 +43,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut add = |group: &str, label: &str, at: usize, value: &str, kind: Kind| {
         if let Some(v) = spans::read(value.as_bytes(), kind) {
             let list = view.entry(group).or_insert_with(|| json!({}));
-            list[label] = v;
+            let row = group == "Relics";
+            list[label] = if row { json!({ "Found": v }) } else { v };
             let from = start + at;
-            found.push((format!("/{group}/{label}"), Span { at: vec![from..from + value.len()], lengths: vec![size], kind }));
+            found.push((format!("/{group}/{label}{}", if row { "/Found" } else { "" }), Span { at: vec![from..from + value.len()], lengths: vec![size], kind }));
         }
     };
     let (mut at, mut last, mut relic, mut talents) = (0, "", 0, Map::new());
@@ -58,7 +59,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             Some(("Essence", v)) => add("Player", "Dark Essence", value, v, NUMBER),
             Some(("TalentPoints", v)) => add("Player", "Talent points", value, v, NUMBER),
             Some(("IsNewGamePlus", v)) => add("Player", "New Game Plus", value, v, Kind::Tick),
-            Some(("type" | "Talent", v)) => last = v.rsplit('/').next().unwrap_or(v),
+            Some(("type" | "Talent", v)) => last = v.rsplit('/').next().unwrap_or(v).trim_end_matches("Talent"),
             Some(("amount", v)) => {
                 if let Some((_, label)) = AMMO.iter().find(|(id, _)| *id == last) {
                     add("Ammo", label, value, v, NUMBER);
@@ -117,12 +118,12 @@ mod tests {
         assert_eq!((&t.view["Save"]["Level"], &t.view["Talents"]["Dark Life"]["Level"]), (&"HubMain".into(), &1.into()));
         t.set("/Player/Dark Essence", 25_000.into()).unwrap();
         t.set("/Ammo/Pistol ammo", 42.into()).unwrap();
-        t.set("/Relics/Relic 2", true.into()).unwrap();
+        t.set("/Relics/Relic 2/Found", true.into()).unwrap();
         let (_, new) = open(&crate::fmt::darkness2::pack(&key, &t.to_bytes().unwrap())).unwrap();
         assert_eq!(new.len(), d.len() + 3);
         let view = parse(&new).unwrap().view;
         assert_eq!((&view["Player"]["Dark Essence"], &view["Player"]["Talent points"]), (&25_000.into(), &12.into()));
-        assert_eq!((&view["Ammo"]["Pistol ammo"], &view["Relics"]["Relic 2"]), (&42.into(), &true.into()));
+        assert_eq!((&view["Ammo"]["Pistol ammo"], &view["Relics"]["Relic 2"]["Found"]), (&42.into(), &true.into()));
         // The belongings from the start of the level stay.
         assert!(memchr::memmem::rfind(&new, b"Essence=993").is_some());
     }

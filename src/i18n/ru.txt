@@ -80844,3 +80844,18 @@ Darkness gun ammo
 
 Game screen: Dark Essence, talent points, health, ammo and relics
 = Экран игры: тёмная эссенция, очки талантов, здоровье, боеприпасы и реликвии
+
+<name>.gk3 from the game folder. The score, who has each item, and the events that have given their points. Close the game first.
+= <name>.gk3 из папки игры. Счёт, у кого какой предмет и какие события уже принесли очки. Сначала закройте игру.
+
+Who has it
+= У кого
+
+Not found
+= Не найдено
+
+Game screen: score, who has each item, and the events that gave points
+= Экран игры: счёт, у кого какой предмет и события, принёсшие очки
+
+save<NNN>.dsv from the game's own save folder. Items, and the state of the story under the names the game uses. Close the game first.
+= save<NNN>.dsv из папки сохранений игры. Предметы и состояние сюжета под именами, которые использует игра. Сначала закройте игру.

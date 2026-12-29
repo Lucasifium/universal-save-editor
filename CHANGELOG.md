@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+- New game: Amber's Blood: A Carol Reed Mystery (items and the state of the story).
+- New game: Art of Murder: FBI Confidential (items and the state of the story).
+- New game: Black Circle: A Carol Reed Mystery (items and the state of the story).
+- New game: Blue Madonna: A Carol Reed Mystery (items and the state of the story).
+- New game: East Side Story: A Carol Reed Mystery (items and the state of the story).
+- New game: Gabriel Knight 3: Blood of the Sacred, Blood of the Damned (score, who has each item, and the events that gave points).
 - New game: The Darkness II (Dark Essence, talent points, health, ammo and relics).
 - New game: Return to Monkey Island (the difficulty, and every story flag by name).
 - New game: Aliens versus Predator (health, armor, weapons with their ammo, and the saves left in the level).

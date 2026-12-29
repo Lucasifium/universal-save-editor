@@ -1,5 +1,6 @@
-//! Saves of the Wintermute Engine (Barrow Hill: The Dark Path, `save<NNN>.tdps`). A short header
-//! is followed by one zlib stream: a table of the engine's classes with the numbers of their
+//! Saves of the Wintermute Engine (Barrow Hill: The Dark Path, `save<NNN>.tdps`; Art of Murder: FBI
+//! Confidential and the Carol Reed games, `save<NNN>.dsv`). Newer versions put a picture for the
+//! Windows Games Explorer in front, behind the mark `RGMH`. A short header is followed by one zlib stream: a table of the engine's classes with the numbers of their
 //! objects, then every object in turn. The script variables are objects of their own, and the one
 //! that holds all global variables names each of them. The order of the fields comes from the
 //! ScummVM project's Wintermute engine (GPL-3.0-or-later).
@@ -15,13 +16,21 @@ pub const KIND: &str = "Wintermute Engine save";
 const MAGIC: &[u8] = b"\xDE\xAD\xC0\xDEZCMP\x14\0\0\0";
 const HEAD: usize = 20;
 const MOST: usize = 64 << 20;
-/// The first class in the table.
-const FIRST: &[u8] = b"\x08\0\0\0CAdGame\0";
+/// The first class in the table, which depends on the version of the engine.
+const FIRST: [&[u8]; 2] = [b"\x08\0\0\0CAdGame\0", b"\x09\0\0\0CBFontTT\0"];
 /// A constant of the engine that only the list of global variables holds.
 const CONSTANT: &str = "DI_DOWN";
+/// The engine's constants: directions and how texts are set.
+const CONSTANTS: [&str; 3] = ["DI_", "TAL_", "VAL_"];
 
 pub fn looks(d: &[u8]) -> bool {
-    d.starts_with(MAGIC)
+    header(d).is_some()
+}
+
+/// Where the engine's own header starts: at once, or behind the picture and its header.
+fn header(d: &[u8]) -> Option<usize> {
+    let at = if d.starts_with(b"RGMH") { size_at(d, 8)?.checked_add(size_at(d, 20)?)? } else { 0 };
+    d.get(at..)?.starts_with(MAGIC).then_some(at)
 }
 
 /// A text behind its length, and where it ends.
@@ -49,18 +58,28 @@ struct Objects<'a> {
 
 impl<'a> Objects<'a> {
     fn read(d: &'a [u8]) -> Option<Self> {
-        let first = memchr::memmem::find(d, FIRST)?;
+        FIRST.iter().find_map(|name| Self::table(d, memchr::memmem::find(d, name)?))
+    }
+
+    fn table(d: &'a [u8], first: usize) -> Option<Self> {
         let count = size_at(d, first.checked_sub(4)?)?;
         let mut classes = HashMap::new();
         let mut at = first;
-        for _ in 0..count.min(500) {
+        let mut game = None;
+        for i in 0..count.min(500) {
             let (name, end) = text(d, at)?;
-            let objects = size_at(d, end + 4)?;
-            classes.insert(name, (u32_at(d, end)?, objects));
+            let (class, objects) = (u32_at(d, end)?, size_at(d, end + 4)?);
+            if name == "CAdGame" && i > 0 {
+                // The numbers of the objects follow, and there is one game.
+                game = Some([class.to_le_bytes(), u32_at(d, end + 8)?.to_le_bytes()].concat());
+            }
+            classes.insert(name, (class, objects));
             at = end.checked_add(8)?.checked_add(objects.checked_mul(4)?)?;
         }
-        // The number of objects, then the class and number of the first one, the game.
-        Some(Self { d, game: d.get(at + 4..at + 12)?.try_into().ok()?, classes, start: at + 12 })
+        // The number of objects, then the class and number of the first one. That is the game when
+        // its class is the first.
+        let game = game.map_or_else(|| d.get(at + 4..at + 12).map(<[u8]>::to_vec), Some)?;
+        classes.contains_key("CScValue").then_some(Self { d, game: game.try_into().ok()?, classes, start: at + 12 })
     }
 
     /// Where the objects of a class start: behind their class and number, all point at the game.
@@ -126,14 +145,15 @@ impl<'a> Objects<'a> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let size = size_at(d, 16).filter(|n| looks(d) && *n <= MOST).ok_or("not a Wintermute Engine save")?;
-    let inner = super::zlib::unzlib(&d[HEAD..], size).ok_or("the save is cut short or damaged")?;
+    let own = &d[header(d).ok_or("not a Wintermute Engine save")?..];
+    let size = size_at(own, 16).filter(|n| *n <= MOST && own.len() > HEAD).ok_or("not a Wintermute Engine save")?;
+    let inner = super::zlib::unzlib(&own[HEAD..], size).ok_or("the save is cut short or damaged")?;
     let objects = Objects::read(&inner).ok_or("the list of objects was not found in this save")?;
     let variables: HashMap<u32, Variable> = objects.of("CScValue").into_iter().filter_map(|(id, at)| Some((id, objects.variable(at)?))).collect();
     let global = variables.values().find(|v| v.holds.iter().any(|h| h.0 == CONSTANT)).ok_or("the story was not found in this save")?;
     let mut b = Builder::new(&inner);
     for (name, id) in &global.holds {
-        let Some(v) = variables.get(id).filter(|_| !name.starts_with("DI_")) else { continue };
+        let Some(v) = variables.get(id).filter(|_| !CONSTANTS.iter().any(|c| name.starts_with(c))) else { continue };
         match v.kind {
             2 => {
                 let whole = v.at + 9;
@@ -174,7 +194,8 @@ fn carry(d: &mut Vec<u8>, picks: &[(Arc<str>, String)]) -> Result<(), String> {
 
 fn put_back(old: &[u8], new: &[u8]) -> Vec<u8> {
     let packed = super::zlib::zlib(new, 6);
-    [&old[..12], &(packed.len() as u32).to_le_bytes(), &(new.len() as u32).to_le_bytes(), &packed].concat()
+    let own = header(old).unwrap_or(0);
+    [&old[..own + 12], &(packed.len() as u32).to_le_bytes(), &(new.len() as u32).to_le_bytes(), &packed].concat()
 }
 
 #[cfg(test)]
@@ -186,16 +207,29 @@ pub(crate) mod tests {
     }
 
     pub fn sample() -> Vec<u8> {
+        build(false)
+    }
+
+    /// `newer` has the game last in the table and the picture in front.
+    fn build(newer: bool) -> Vec<u8> {
         const GAME: [u8; 8] = [0, 0, 0, 0, 9, 0, 0, 0];
         let words = |w: &[u32]| w.iter().flat_map(|w| w.to_le_bytes()).collect::<Vec<u8>>();
         let mut d = vec![1; 40];
-        d.extend(words(&[4]));
-        for (class, name, count) in [(0u32, "CAdGame", 1u32), (7, "CAdItem", 2), (14, "CAdInventory", 1), (42, "CScValue", 3)] {
+        let mut table = vec![(0u32, "CAdGame", 1u32), (7, "CAdItem", 2), (14, "CAdInventory", 1), (42, "CScValue", 3)];
+        if newer {
+            table.push((60, "CBFontTT", 0));
+            table.reverse();
+        }
+        d.extend(words(&[table.len() as u32]));
+        for (class, name, count) in table {
             d.extend(string(name));
             d.extend(words(&[class, count]));
-            d.extend(vec![0; count as usize * 4]);
+            d.extend(words(&vec![9; count as usize]));
         }
         d.extend(words(&[7]));
+        if newer {
+            d.extend(words(&[43, 2]));
+        }
         d.extend(GAME);
         let mut object = |class: u32, id: u32, data: &[u8]| {
             d.extend(words(&[class, id]));
@@ -226,13 +260,24 @@ pub(crate) mod tests {
         d.extend(words(&[43, 1]));
         d.extend(GAME);
         let packed = crate::fmt::zlib::zlib(&d, 6);
-        [MAGIC, &words(&[packed.len() as u32, d.len() as u32]), &packed].concat()
+        let own = [MAGIC, &words(&[packed.len() as u32, d.len() as u32]), &packed].concat();
+        if newer {
+            [b"RGMH", &words(&[1, 48, 0, 0, 10, 0, 0, 0, 0, 0, 0])[..], &[3; 10], &own].concat()
+        } else {
+            own
+        }
     }
 
     #[test]
     fn story_and_items_change() {
-        let d = sample();
-        let mut doc = parse(&d).unwrap();
+        change(&sample());
+        change(&build(true));
+        assert!(!looks(&build(true)[..50]));
+    }
+
+    fn change(d: &[u8]) {
+        assert!(looks(d));
+        let mut doc = parse(d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
         assert_eq!(doc.view.pointer("/Inventory/torch/Where"), Some(&carried::CARRIED.into()));
         doc.set("/Story/bhrstage/Value", 4.into()).unwrap();
@@ -246,5 +291,6 @@ pub(crate) mod tests {
     #[test]
     fn runs_of_edits_hold() {
         crate::edit_fuzz::edits_hold("sample", &sample(), 30);
+        crate::edit_fuzz::edits_hold("sample", &build(true), 30);
     }
 }

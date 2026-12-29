@@ -80814,3 +80814,18 @@ Darkness gun ammo
 
 Game screen: Dark Essence, talent points, health, ammo and relics
 = 게임 화면: 다크 에센스, 재능 포인트, 체력, 탄약, 유물
+
+<name>.gk3 from the game folder. The score, who has each item, and the events that have given their points. Close the game first.
+= 게임 폴더의 <name>.gk3. 점수, 각 아이템을 가진 사람, 점수를 이미 준 사건. 먼저 게임을 종료하세요.
+
+Who has it
+= 소지자
+
+Not found
+= 찾지 못함
+
+Game screen: score, who has each item, and the events that gave points
+= 게임 화면: 점수, 각 아이템을 가진 사람, 점수를 준 사건
+
+save<NNN>.dsv from the game's own save folder. Items, and the state of the story under the names the game uses. Close the game first.
+= 게임 저장 폴더의 save<NNN>.dsv. 아이템과, 게임이 쓰는 이름으로 된 이야기 상태. 먼저 게임을 종료하세요.
