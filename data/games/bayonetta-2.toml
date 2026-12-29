@@ -1,0 +1,37 @@
+name = "Bayonetta 2 (Switch, Wii U)"
+tab = "Bayonetta"
+accent = [60, 110, 200]
+kind = "Bayonetta 2 save"
+markers = []
+subtitle = "save0000.sav from the game's save folder. Halos, lollipops and what is equipped. Close the emulator first."
+tiles = [
+    ["Halos", "/Items/Halos"],
+]
+
+[[sections]]
+title = "Equipment"
+rows = [
+    ["Costume", "/Equipment/Costume"],
+    ["Weapon 1", "/Equipment/Weapon 1"],
+    ["Weapon 2", "/Equipment/Weapon 2"],
+    ["Weapon 3", "/Equipment/Weapon 3"],
+    ["Weapon 4", "/Equipment/Weapon 4"],
+    ["Accessory 1", "/Equipment/Accessory 1"],
+    ["Accessory 2", "/Equipment/Accessory 2"],
+    ["Accessory 3", "/Equipment/Accessory 3"],
+]
+
+[[sections]]
+title = "Items"
+rows = [
+    ["Green Herb Lollipop", "/Items/Green Herb Lollipop"],
+    ["Mega Green Herb Lollipop", "/Items/Mega Green Herb Lollipop"],
+    ["Purple Magic Lollipop", "/Items/Purple Magic Lollipop"],
+    ["Mega Purple Magic Lollipop", "/Items/Mega Purple Magic Lollipop"],
+    ["Bloody Rose Lollipop", "/Items/Bloody Rose Lollipop"],
+    ["Mega Bloody Rose Lollipop", "/Items/Mega Bloody Rose Lollipop"],
+    ["Yellow Moon Lollipop", "/Items/Yellow Moon Lollipop"],
+    ["Mega Yellow Moon Lollipop", "/Items/Mega Yellow Moon Lollipop"],
+    ["Midas's Testament", "/Items/Midas's Testament"],
+    ["Red Hot Shot", "/Items/Red Hot Shot"],
+]

@@ -64,6 +64,8 @@ fn games() -> &'static [Game] {
             Game { key: "jak3", kind: JAK[2], slots: |d| one(bank(d) == Some(2)), more: daxter, seal: Checksum::Custom(seal_bank) },
         ];
         all.extend(super::consoles_b::games());
+        all.extend(super::consoles_c::games());
+        all.extend(super::consoles_d::games());
         all
     })
 }
@@ -168,7 +170,7 @@ fn rows(b: &mut Builder, d: &[u8], key: &str, slots: &[(String, usize)]) {
 pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     let (game, slots) = games().iter().map(|g| (g, (g.slots)(d))).find(|(_, s)| !s.is_empty())?;
     let mut b = Builder::new(d);
-    b.big_endian = game.key == "spl" || game.key == "sm3" && big(d);
+    b.big_endian = game.key == "spl" || game.key == "sm3" && big(d) || super::consoles_c::big(game.key, d) || super::consoles_d::big(game.key, d);
     rows(&mut b, d, game.key, &slots);
     (game.more)(&mut b, d);
     let doc = b.finish_with(game.kind, game.seal.clone(), Some(post));
@@ -186,6 +188,7 @@ fn post(d: &mut Vec<u8>, changes: &[(Arc<str>, String)]) -> Result<(), String> {
         let number: usize = rest.parse().map_err(|_| "this place is unknown")?;
         match kind {
             "q" => d[number] = value.parse::<u8>().ok().and_then(|n| n.checked_mul(4)).ok_or("this must be a whole number")?,
+            "stamps" | "wool" => super::consoles_d::find_all(d, kind, number, value == "true"),
             "cup" => put32(d, number, if value == "true" { 2 } else { 0 }),
             "lv" => {
                 let level: usize = value.parse().map_err(|_| "this must be a whole number")?;
@@ -495,6 +498,12 @@ mod tests {
         if super::super::consoles_b::games().iter().any(|g| g.key == key) {
             return super::super::consoles_b::sample(key);
         }
+        if super::super::consoles_c::games().iter().any(|g| g.key == key) {
+            return super::super::consoles_c::sample(key);
+        }
+        if super::super::consoles_d::games().iter().any(|g| g.key == key) {
+            return super::super::consoles_d::sample(key);
+        }
         let mut d = match key {
             "aoc" => vec![0; 0x10_0000],
             "albw" => vec![0; 0x1604],
@@ -575,7 +584,7 @@ mod tests {
                     v => (if v.as_f64() == Some(1.0) { 2 } else { 1 }).into(),
                 };
                 if new.set(&ptr, value).is_err() {
-                    new.set(&ptr, 3.into()).unwrap_or_else(|e| panic!("{} {ptr}: {e}", game.key));
+                    new.set(&ptr, 3.into()).or_else(|_| new.set(&ptr, 6.into())).unwrap_or_else(|e| panic!("{} {ptr}: {e}", game.key));
                 }
             }
             let again = parse(&new.to_bytes().unwrap()).unwrap_or_else(|| panic!("{}: doesn't open again", game.key));

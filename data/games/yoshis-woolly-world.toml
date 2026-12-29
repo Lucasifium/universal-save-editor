@@ -1,0 +1,18 @@
+name = "Yoshi's Woolly World (Wii U, 3DS)"
+tab = "Levels"
+accent = [100, 170, 90]
+kind = "Yoshi's Woolly World save"
+markers = []
+subtitle = "savedata.dat from the game's save folder. Beads, and the stamp patches, flowers and wool of every level. Close the emulator first."
+tiles = [
+    ["Beads", "/Status/Beads"],
+]
+
+[[tables]]
+title = "Levels"
+path = "/Levels"
+name = []
+cols = [
+    ["All stamp patches", "/All stamp patches"],
+    ["All flowers and wool", "/All flowers and wool"],
+]
