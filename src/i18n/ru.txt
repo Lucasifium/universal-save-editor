@@ -80754,3 +80754,1092 @@ Game screen: the dollars of each slot
 
 slot-<N>\slot.json from %USERPROFILE%\AppData\LocalLow\DragDropGames\MoonSweepers\MoonSessions. The slot's dollars. Close the game first.
 = slot-<N>\slot.json из %USERPROFILE%\AppData\LocalLow\DragDropGames\MoonSweepers\MoonSessions. Доллары слота. Сначала закройте игру.
+Tasks
+= Задания
+
+The saves in the game's own folder in Documents. Which puzzles are solved, with the play time shown. Close the game first.
+= Сохранения из папки игры в «Документах». Решённые головоломки и время игры для справки. Сначала закройте игру.
+
+The saves in the game's own folder in Documents. Which puzzles are solved. Close the game first.
+= Сохранения из папки игры в «Документах». Решённые головоломки. Сначала закройте игру.
+
+Game screen: which puzzles are solved
+= Экран игры: решённые головоломки
+
+The saves in the game's own folder in Documents. Your money and which puzzles are solved. Close the game first.
+= Сохранения из папки игры в «Документах». Ваши деньги и решённые головоломки. Сначала закройте игру.
+
+Game screen: your money and which puzzles are solved
+= Экран игры: ваши деньги и решённые головоломки
+
+The saves in the game's own folder in Documents. Which puzzles are solved and the list of tasks. Close the game first.
+= Сохранения из папки игры в «Документах». Решённые головоломки и список заданий. Сначала закройте игру.
+
+Game screen: which puzzles are solved and the list of tasks
+= Экран игры: решённые головоломки и список заданий
+
+The saves in the game's own folder in Documents. What your phone can do and the list of tasks. Close the game first.
+= Сохранения из папки игры в «Документах». Возможности телефона и список заданий. Сначала закройте игру.
+
+Game screen: what your phone can do and the list of tasks
+= Экран игры: возможности телефона и список заданий
+
+The saves in the game's own folder in Documents. Your money, what your phone can do and the list of tasks. Close the game first.
+= Сохранения из папки игры в «Документах». Ваши деньги, возможности телефона и список заданий. Сначала закройте игру.
+
+Game screen: your money, what your phone can do and the list of tasks
+= Экран игры: ваши деньги, возможности телефона и список заданий
+
+%USERPROFILE%\Documents\Ransom of the Seven Ships
+= %USERPROFILE%\Documents\Ransom of the Seven Ships
+
+%USERPROFILE%\Documents\Secret of the Scarlet Hand
+= %USERPROFILE%\Documents\Secret of the Scarlet Hand
+
+%USERPROFILE%\Documents\Shadow at the Water's Edge
+= %USERPROFILE%\Documents\Shadow at the Water's Edge
+
+%USERPROFILE%\Documents\Tomb of the Lost Queen
+= %USERPROFILE%\Documents\Tomb of the Lost Queen
+
+%USERPROFILE%\Documents\Trail of the Twister
+= %USERPROFILE%\Documents\Trail of the Twister
+
+Weak foot accuracy
+= Точность слабой ноги
+
+Weak foot frequency
+= Частота игры слабой ногой
+
+Dribble accuracy
+= Точность дриблинга
+
+Dribble speed
+= Скорость дриблинга
+
+Short pass accuracy
+= Точность короткого паса
+
+Short pass speed
+= Скорость короткого паса
+
+Long pass accuracy
+= Точность длинного паса
+
+Long pass speed
+= Скорость длинного паса
+
+Shot accuracy
+= Точность удара
+
+Shot power
+= Сила удара
+
+Shot technique
+= Техника удара
+
+Free kick accuracy
+= Точность штрафных
+
+Swerve
+= Подкрутка
+
+Heading
+= Игра головой
+
+Goalkeeping
+= Игра в воротах
+
+Defense and mentality
+= Оборона и менталитет
+
+KONAMI-WIN32PES6OPT in Documents\KONAMI\Pro Evolution Soccer 6\save\folder1. Every player's abilities, age and height. Close the game first.
+= KONAMI-WIN32PES6OPT в Documents\KONAMI\Pro Evolution Soccer 6\save\folder1. Способности, возраст и рост каждого игрока. Сначала закройте игру.
+
+Game screen: every player's abilities, age and height
+= Экран игры: способности, возраст и рост каждого игрока
+
+Hero's skills
+= Навыки героя
+
+Demons
+= Демоны
+
+Demons' skills
+= Навыки демонов
+
+App Points
+= Очки приложений
+
+sdds4game1.sav and sdds4game2.sav from a decrypted 3DS save. Macca, App Points, and Flynn's and each demon's HP, MP, stats and skills. Close the emulator first.
+= sdds4game1.sav и sdds4game2.sav из расшифрованного сохранения 3DS. Макка, очки приложений, а также HP, MP, характеристики и навыки Флинна и каждого демона. Сначала закройте эмулятор.
+
+Game screen: Macca, App Points, and Flynn's and each demon's HP, MP, stats and skills
+= Экран игры: макка, очки приложений, а также HP, MP, характеристики и навыки Флинна и каждого демона
+
+Yo-kai
+= Ёкаи
+
+game1.yw to game3.yw from a decrypted 3DS save. Money, the level of each Yo-kai, and how many of each item and piece of equipment you have. Close the emulator first.
+= Файлы от game1.yw до game3.yw из расшифрованного сохранения 3DS. Деньги, уровень каждого ёкая, количество предметов и снаряжения. Сначала закройте эмулятор.
+
+game1.yw to game3.yw from a decrypted 3DS save of version 1.0. Money, the level of each Yo-kai, and how many of each item and piece of equipment you have. Close the emulator first.
+= Файлы от game1.yw до game3.yw из расшифрованного сохранения 3DS версии 1.0. Деньги, уровень каждого ёкая, количество предметов и снаряжения. Сначала закройте эмулятор.
+
+Game screen: money, the level of each Yo-kai, and items and equipment
+= Экран игры: деньги, уровень каждого ёкая, предметы и снаряжение
+
+Rooms
+= Комнаты
+
+Gold in treasure rooms
+= Золото в сокровищницах
+
+A .SAV file from the game's SAVE folder, or from Deeper Dungeons. Your gold, and the rooms, spells, traps and doors you can use in this level. Close the game first.
+= Файл .SAV из папки SAVE игры или из Deeper Dungeons. Ваше золото, а также комнаты, заклинания, ловушки и двери, доступные на этом уровне. Сначала закройте игру.
+
+Game screen: gold, and the rooms, spells, traps and doors you can use
+= Экран игры: золото, а также доступные комнаты, заклинания, ловушки и двери
+
+Game screen: money and the level, HP and stats of all six characters of the first game
+= Экран игры: деньги, а также уровень, ОЗ и характеристики всех шести персонажей первой игры
+
+data1, data2 and so on in Batenkaitos1\Batenkaitos_Data\sd\py. You can change money and the level, HP and stats of all six characters of the first game.
+= data1, data2 и так далее в Batenkaitos1\Batenkaitos_Data\sd\py. Можно изменить: деньги, а также уровень, ОЗ и характеристики всех шести персонажей первой игры.
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change money, essence, experience, and the quantity in each item slot.
+= Сохранение PlayStation 2 на карте памяти или в отдельном файле. Можно изменить: деньги, эссенция, опыт, количество в каждой ячейке предметов.
+
+Game screen: money, essence, experience, and the quantity in each item slot
+= Экран игры: деньги, эссенция, опыт, количество в каждой ячейке предметов
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change armor, cleared missions, and weapons.
+= Сохранение PlayStation 2 на карте памяти или в отдельном файле. Можно изменить: броня, пройденные миссии, оружие.
+
+Game screen: armor, cleared missions, and weapons in each slot
+= Экран игры: броня, пройденные миссии и оружие в каждом слоте
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change the level, experience, and weapons of every character, item levels, and what is unlocked.
+= Сохранение PlayStation 2 на карте памяти или в отдельном файле. Можно изменить: уровень, опыт и оружие каждого персонажа, уровни предметов, открытое содержимое.
+
+Game screen: the level, experience and weapons of every character, item levels, and what is unlocked
+= Экран игры: уровень, опыт и оружие каждого персонажа, уровни предметов, открытое содержимое
+
+Essence of Amahagane
+= Эссенция амахаганэ
+
+Yoshitsune's experience
+= Опыт Ёсицунэ
+
+Benkei's experience
+= Опыт Бэнкэя
+
+Infantry armor
+= Броня пехоты
+
+Pale Wing armor
+= Броня Pale Wing
+
+Hardest
+= Самая тяжёлая
+
+Slot 1: infantry missions
+= Слот 1: миссии пехоты
+
+Slot 1: Pale Wing missions
+= Слот 1: миссии Pale Wing
+
+Slot 2: infantry missions
+= Слот 2: миссии пехоты
+
+Slot 2: Pale Wing missions
+= Слот 2: миссии Pale Wing
+
+Slot 3: infantry missions
+= Слот 3: миссии пехоты
+
+Slot 3: Pale Wing missions
+= Слот 3: миссии Pale Wing
+
+Slot 4: infantry missions
+= Слот 4: миссии пехоты
+
+Slot 4: Pale Wing missions
+= Слот 4: миссии Pale Wing
+
+Slot 5: infantry missions
+= Слот 5: миссии пехоты
+
+Slot 5: Pale Wing missions
+= Слот 5: миссии Pale Wing
+
+Slot 5: weapons
+= Слот 5: оружие
+
+Slot 6: infantry missions
+= Слот 6: миссии пехоты
+
+Slot 6: Pale Wing missions
+= Слот 6: миссии Pale Wing
+
+Slot 6: weapons
+= Слот 6: оружие
+
+Slot 7: infantry missions
+= Слот 7: миссии пехоты
+
+Slot 7: Pale Wing missions
+= Слот 7: миссии Pale Wing
+
+Slot 7: weapons
+= Слот 7: оружие
+
+Slot 8: infantry missions
+= Слот 8: миссии пехоты
+
+Slot 8: Pale Wing missions
+= Слот 8: миссии Pale Wing
+
+Slot 8: weapons
+= Слот 8: оружие
+
+Lands
+= Земли
+
+Character gallery
+= Галерея персонажей
+
+Last music tracks
+= Последние мелодии
+
+Weapon 5
+= Оружие 5
+
+Weapon 6
+= Оружие 6
+
+Champions
+= Чемпионы
+
+Champion 1: statistics
+= Чемпион 1: характеристики
+
+Champion 1: skills
+= Чемпион 1: навыки
+
+Champion 2: statistics
+= Чемпион 2: характеристики
+
+Champion 2: skills
+= Чемпион 2: навыки
+
+Champion 3: statistics
+= Чемпион 3: характеристики
+
+Champion 3: skills
+= Чемпион 3: навыки
+
+Champion 4: statistics
+= Чемпион 4: характеристики
+
+Champion 4: skills
+= Чемпион 4: навыки
+
+A saved game of the Amiga or Atari ST version. You can change the health, food, statistics, and skills of your champions.
+= Сохранение версии для Amiga или Atari ST. Можно изменить: здоровье, еду, характеристики и навыки чемпионов.
+
+Game screen: health, food, statistics, and skills of the champions, from the Amiga and Atari ST versions
+= Экран игры: здоровье, еда, характеристики и навыки чемпионов, версии для Amiga и Atari ST
+
+The save disk of the emulator, or the file copied off it
+= Диск сохранений эмулятора или скопированный с него файл
+
+Priest
+= Жрец
+
+Swing
+= Взмах
+
+Thrust
+= Выпад
+
+Club
+= Дубина
+
+Fight
+= Бой
+
+Shoot
+= Стрельба
+
+Identify
+= Опознание
+
+Defend
+= Защита
+
+Anti-magic
+= Защита от магии
+
+Anti-fire
+= Защита от огня
+
+Game screen: gold and every character's level, HP and AP
+= Экран игры: золото и уровень, HP и AP каждого персонажа
+
+Game screen: gold and every character's level and HP
+= Экран игры: золото и уровень и HP каждого персонажа
+
+Game screen: every character's level, HP and MP
+= Экран игры: уровень, HP и MP каждого персонажа
+
+Game screen: gold and every character's level, HP and MP
+= Экран игры: золото и уровень, HP и MP каждого персонажа
+
+Game screen: gold, experience, HP, MP, herbs, keys, items and equipment
+= Экран игры: золото, опыт, HP, MP, травы, ключи, предметы и снаряжение
+
+Game screen: every character's level, HP, MP, stats and items
+= Экран игры: уровень, HP, MP, характеристики и предметы каждого персонажа
+
+Game screen: money, the bank and every character's level, HP, PP and stats
+= Экран игры: деньги, счёт в банке и уровень, HP, PP и характеристики каждого персонажа
+
+Game screen: gold, level, experience, HP, MP, strength and defense
+= Экран игры: золото, уровень, опыт, HP, MP, сила и защита
+
+Game screen: both survivors' health, stamina, water and food
+= Экран игры: здоровье, выносливость, вода и еда обоих выживших
+
+Game screen: all four currencies, every character's level, experience and HP, items, weapons, alchemy, charms, and a Max crafting materials button for the ingredients
+= Экран игры: все четыре валюты, уровень, опыт и HP каждого персонажа, предметы, оружие, алхимия, амулеты и кнопка, которая доводит все ингредиенты до максимума
+
+Game screen: gems and HP
+= Экран игры: самоцветы и HP
+
+Game screen: gems, level, HP, strength, defense and luck
+= Экран игры: самоцветы, уровень, HP, сила, защита и удача
+
+Game screen: the weapons and ammunition carried
+= Экран игры: имеющиеся оружие и патроны
+
+A Super Nintendo save from an emulator or a cartridge.
+= Сохранение Super Nintendo из эмулятора или с картриджа.
+
+A NES save from an emulator or a cartridge.
+= Сохранение NES из эмулятора или с картриджа.
+
+Slot 1: ingredients
+= Слот 1: ингредиенты
+
+Slot 1: alchemy
+= Слот 1: алхимия
+
+Slot 1: charms
+= Слот 1: амулеты
+
+Slot 1: hero items
+= Слот 1: предметы героя
+
+Slot 1: prince items
+= Слот 1: предметы принца
+
+Slot 1: princess items
+= Слот 1: предметы принцессы
+
+Slot 2: ingredients
+= Слот 2: ингредиенты
+
+Slot 2: alchemy
+= Слот 2: алхимия
+
+Slot 2: charms
+= Слот 2: амулеты
+
+Slot 2: hero items
+= Слот 2: предметы героя
+
+Slot 2: prince items
+= Слот 2: предметы принца
+
+Slot 2: princess items
+= Слот 2: предметы принцессы
+
+Slot 3: ingredients
+= Слот 3: ингредиенты
+
+Slot 3: alchemy
+= Слот 3: алхимия
+
+Slot 3: charms
+= Слот 3: амулеты
+
+Slot 3: hero items
+= Слот 3: предметы героя
+
+Slot 3: prince items
+= Слот 3: предметы принца
+
+Slot 3: princess items
+= Слот 3: предметы принцессы
+
+Slot 4: ingredients
+= Слот 4: ингредиенты
+
+Slot 4: alchemy
+= Слот 4: алхимия
+
+Slot 4: charms
+= Слот 4: амулеты
+
+Magic keys
+= Волшебные ключи
+
+Talons
+= Когти
+
+Jewels
+= Драгоценности
+
+Raises every alchemy ingredient to 99, the most the game lets you carry.
+= Доводит каждый алхимический ингредиент до 99, больше игра носить не даёт.
+
+Save 1: materials
+= Сохранение 1: материалы
+
+Save 1: potions
+= Сохранение 1: зелья
+
+Save 1: scrolls
+= Сохранение 1: свитки
+
+Save 1: characters
+= Сохранение 1: персонажи
+
+Save 1: skills
+= Сохранение 1: навыки
+
+Save 2: materials
+= Сохранение 2: материалы
+
+Save 2: potions
+= Сохранение 2: зелья
+
+Save 2: scrolls
+= Сохранение 2: свитки
+
+Save 2: characters
+= Сохранение 2: персонажи
+
+Save 2: skills
+= Сохранение 2: навыки
+
+Save 3: materials
+= Сохранение 3: материалы
+
+Save 3: potions
+= Сохранение 3: зелья
+
+Save 3: scrolls
+= Сохранение 3: свитки
+
+Save 3: characters
+= Сохранение 3: персонажи
+
+Save 3: skills
+= Сохранение 3: навыки
+
+Save 4: materials
+= Сохранение 4: материалы
+
+Save 4: potions
+= Сохранение 4: зелья
+
+Save 4: scrolls
+= Сохранение 4: свитки
+
+Save 4: characters
+= Сохранение 4: персонажи
+
+Save 4: skills
+= Сохранение 4: навыки
+
+Player 1: pockets
+= Игрок 1: карманы
+
+Player 2: pockets
+= Игрок 2: карманы
+
+Player 3: pockets
+= Игрок 3: карманы
+
+Player 4: pockets
+= Игрок 4: карманы
+
+Friendship with Player 1
+= Дружба с игроком 1
+
+Friendship with Player 2
+= Дружба с игроком 2
+
+Friendship with Player 3
+= Дружба с игроком 3
+
+Friendship with Player 4
+= Дружба с игроком 4
+
+Slot 1: vehicles
+= Слот 1: машины
+
+Slot 1: scientists rescued
+= Слот 1: спасённые учёные
+
+Slot 1: levels
+= Слот 1: уровни
+
+Slot 1: spare equipment
+= Слот 1: запасное снаряжение
+
+Slot 2: vehicles
+= Слот 2: машины
+
+Slot 2: scientists rescued
+= Слот 2: спасённые учёные
+
+Slot 2: levels
+= Слот 2: уровни
+
+Slot 2: spare equipment
+= Слот 2: запасное снаряжение
+
+Slot 3: vehicles
+= Слот 3: машины
+
+Slot 3: scientists rescued
+= Слот 3: спасённые учёные
+
+Slot 3: levels
+= Слот 3: уровни
+
+Slot 4: vehicles
+= Слот 4: машины
+
+Slot 4: scientists rescued
+= Слот 4: спасённые учёные
+
+Slot 4: levels
+= Слот 4: уровни
+
+The cartridge save (.sra) of an emulator, or its combined file (.srm).
+= Сохранение картриджа (.sra) из эмулятора или его общий файл (.srm).
+
+Tricks learned
+= Выученные трюки
+
+Time attack completed
+= Заезд на время пройден
+
+Trick attack completed
+= Испытание трюков пройдено
+
+Board
+= Доска
+
+Hundredths
+= Сотые
+
+Contest
+= Состязание
+
+Crystal Lake
+= Crystal Lake
+
+Air Make
+= Air Make
+
+Crystal Peak
+= Crystal Peak
+
+Half Pipe
+= Хафпайп
+
+Golden Forest
+= Golden Forest
+
+A Controller Pak file (.mpk or .n64).
+= Файл Controller Pak (.mpk или .n64).
+
+Sets every material to 99, the most the party carries of one.
+= Ставит каждому материалу 99: больше отряд не унесёт.
+
+Diplomat
+= Дипломат
+
+Loremaster
+= Книжник
+
+Merchant
+= Торговец
+
+Troubadour
+= Трубадур
+
+Hafted
+= Оружие с рукоятью
+
+Pole
+= Древковое оружие
+
+A GameCube save (.gci) from Dolphin or a memory card.
+= Сохранение GameCube (.gci) из Dolphin или с карты памяти.
+
+Bells
+= Колокольчики
+
+Tank
+= Танк
+
+Tank HP
+= HP танка
+
+Tank upgrades
+= Улучшения танка
+
+A decrypted save file (Data0, Data1 or Data2).
+= Расшифрованный файл сохранения (Data0, Data1 или Data2).
+
+Mini Medals
+= Мини-медали
+
+Mini Medals found in total
+= Всего найдено мини-медалей
+
+Mini Medals handed in
+= Сдано мини-медалей
+
+Perfectionist's Pearls
+= Жемчужины перфекциониста
+
+Minikits found in each chapter
+= Мини-наборы по главам
+
+The main.sav of a Switch save dump.
+= Файл main.sav из копии сохранения Switch.
+
+HP Bananas
+= Бананы HP
+
+MP Candies
+= Конфеты MP
+
+Game Tickets
+= Игровые билеты
+
+Miis rescued
+= Спасённые Mii
+
+Outing Tickets
+= Билеты на прогулку
+
+Miis
+= Mii
+
+Cleric
+= Жрец
+
+Pop Star
+= Поп-звезда
+
+Imp
+= Чертёнок
+
+Princess
+= Принцесса
+
+Flower
+= Цветок
+
+Cat
+= Кот
+
+Elf
+= Эльф
+
+Story development points
+= Очки развития в сюжете
+
+Story players
+= Игроки сюжета
+
+Puck control
+= Владение шайбой
+
+Deking
+= Финты
+
+Slap shot power
+= Сила щелчка
+
+Slap shot accuracy
+= Точность щелчка
+
+Wrist shot power
+= Сила кистевого броска
+
+Wrist shot accuracy
+= Точность кистевого броска
+
+Faceoffs
+= Вбрасывания
+
+Checking
+= Силовые приёмы
+
+Penalties
+= Штрафы
+
+Goalies
+= Вратари
+
+Glove side high
+= Сторона ловушки, верх
+
+Glove side low
+= Сторона ловушки, низ
+
+Stick side high
+= Сторона клюшки, верх
+
+Stick side low
+= Сторона клюшки, низ
+
+Five hole
+= Между щитками
+
+Breakaway
+= Выход один на один
+
+Rebound control
+= Контроль отскоков
+
+Shot recovery
+= Восстановление после броска
+
+Poke check
+= Отбор клюшкой
+
+A decrypted save file (pm4_0.bin to pm4_2.bin).
+= Расшифрованный файл сохранения (от pm4_0.bin до pm4_2.bin).
+
+Album pages
+= Страницы альбома
+
+Sticker
+= Наклейка
+
+A decrypted save file (save00.bin to save05.bin).
+= Расшифрованный файл сохранения (от save00.bin до save05.bin).
+
+Skulltula Tokens
+= Знаки Скултулы
+
+Medallions
+= Медальоны
+
+Other quest items
+= Другие предметы заданий
+
+Boss Key
+= Ключ босса
+
+Game screen: match race progress, courses, tricks, and the best times, scores and contest results
+= Экран игры: ход гонок, трассы, трюки, лучшее время, очки и результаты состязаний
+
+Game screen: gold, materials, potions and scrolls, and every character's attributes, skills and experience to spend
+= Экран игры: золото, материалы, зелья и свитки, а также характеристики, навыки и свободный опыт каждого персонажа
+
+Game screen: each player's Bells, savings, loan and pockets, and how much every villager likes them
+= Экран игры: колокольчики, сбережения, долг и карманы каждого игрока и то, как к нему относится каждый житель
+
+Game screen: money, the medal of every level, vehicles and rescued scientists
+= Экран игры: деньги, медаль каждого уровня, машины и спасённые учёные
+
+Game screen: gold, the tank's HP and its upgrades
+= Экран игры: золото, HP танка и его улучшения
+
+Game screen: gold, casino tokens, Mini Medals, and every character's level, experience, HP, MP and skill points
+= Экран игры: золото, жетоны казино, мини-медали, а также уровень, опыт, HP, MP и очки навыков каждого персонажа
+
+Game screen: studs, and the minikits found in each chapter
+= Экран игры: studs и мини-наборы, найденные в каждой главе
+
+Game screen: gold, bananas, candies, tickets, and every Mii's job, personality, job experience and boosts
+= Экран игры: золото, бананы, конфеты, билеты, а также профессия, характер, опыт профессии и прибавки каждого Mii
+
+Game screen: development points, and the ratings, jersey number and weight of every player on both teams
+= Экран игры: очки развития, а также показатели, номер и вес каждого игрока обеих команд
+
+Game screen: the ratings, jersey number, height and weight of every skater and goalie in a roster file
+= Экран игры: показатели, номер, рост и вес каждого полевого игрока и вратаря из файла составов
+
+Game screen: Goth, spare equipment, and every character's level, experience, HP, stats, alignment and element
+= Экран игры: готы, запасное снаряжение, а также уровень, опыт, HP, характеристики, мировоззрение и стихия каждого персонажа
+
+Game screen: coins, HP, album pages, play time, and every sticker in the album
+= Экран игры: монеты, HP, страницы альбома, время игры и каждая наклейка в альбоме
+
+Game screen: hearts, rupees, magic, equipment, ammo and its limits, songs, medallions, and the map, compass and keys of every dungeon
+= Экран игры: сердца, рупии, магия, снаряжение, боеприпасы и их пределы, песни, медальоны, а также карта, компас и ключи каждого подземелья
+
+The gamesave file of a Switch save dump.
+= Файл gamesave из копии сохранения Switch.
+
+Drop rate
+= Шанс добычи
+
+Sync rate
+= Синхронизация
+
+Mastered pins
+= Освоенные значки
+
+Player.sav has the money, food and treasures, Mii.sav the residents.
+= В Player.sav деньги, еда и сокровища, в Mii.sav жители.
+
+Money (hundredths)
+= Деньги (сотые доли)
+
+Fountain level
+= Уровень фонтана
+
+Wishes
+= Желания
+
+Wishes come true
+= Сбывшиеся желания
+
+Level progress (%)
+= Прогресс уровня (%)
+
+Activeness
+= Активность
+
+Audaciousness
+= Смелость
+
+Gaiety
+= Весёлость
+
+Sociability
+= Общительность
+
+Common sense
+= Здравый смысл
+
+Game screen: yen, level, experience, difficulty, the characters' stats and how many of each mastered pin you have
+= Экран игры: иены, уровень, опыт, сложность, характеристики персонажей и число каждого освоенного значка
+
+Game screen: money, every food and treasure, and each Mii's level progress, bond, fullness and personality
+= Экран игры: деньги, вся еда и сокровища, а также прогресс уровня, привязанность, сытость и характер каждого Mii
+
+<ROM name>.sra or .srm
+= <имя ROM>.sra или .srm
+
+Player.sav and Mii.sav (title id 010051F0207B2000)
+= Player.sav и Mii.sav (title id 010051F0207B2000)
+
+gamesave (title id 01001C1009892000)
+= gamesave (title id 01001C1009892000)
+
+main.sav (title id 01003DA010E8A000)
+= main.sav (title id 01003DA010E8A000)
+
+Game screen: for each slot and for Mario and Luigi the Star Bits, deaths, the Hungry Lumas and every Power Star by portal. A ticked Power Star marks its mission as played too
+= Экран игры: для каждого слота, для Марио и Луиджи звёздные осколки, смерти, Голодные Лумы и каждая Силовая звезда по порталам. Отмеченная Силовая звезда помечает и её миссию пройденной
+
+Game screen: for each slot the lives, Star Bits, coins, deaths, the Hungry Lumas, the Power Star gates, and every Power Star and Comet Medal by world. A new Power Star marks the world map as unlocked too
+= Экран игры: для каждого слота жизни, звёздные осколки, монеты, смерти, Голодные Лумы, врата Силовых звёзд, а также каждая Силовая звезда и медаль кометы по мирам. С новой Силовой звездой карта мира тоже отмечается как открытая
+
+The Switch version of Super Mario Galaxy. Per slot and for Mario and Luigi: Star Bits, deaths, the Hungry Lumas and every Power Star by portal.
+= Версия Super Mario Galaxy для Switch. Для каждого слота, для Марио и Луиджи: звёздные осколки, смерти, Голодные Лумы и каждая Силовая звезда по порталам.
+
+The Switch version of Super Mario Galaxy 2. Per slot: lives, Star Bits, coins, deaths, the Hungry Lumas, the Power Star gates, and every Power Star and Comet Medal by world.
+= Версия Super Mario Galaxy 2 для Switch. Для каждого слота: жизни, звёздные осколки, монеты, смерти, Голодные Лумы, врата Силовых звёзд, а также каждая Силовая звезда и медаль кометы по мирам.
+
+GameData.bin (title id 010099C022B96000)
+= GameData.bin (title id 010099C022B96000)
+
+GameData.bin (title id 0100FD8022DAA000)
+= GameData.bin (title id 0100FD8022DAA000)
+
+Game screen: rupees, keys, bombs, heart containers, equipment, and the map, compass and Triforce piece of every level
+= Экран игры: рупии, ключи, бомбы, контейнеры сердец, снаряжение, а также карта, компас и осколок Трифорса каждого уровня
+
+An NES save from an emulator or a cartridge.
+= Сохранение NES из эмулятора или с картриджа.
+
+Bomb capacity
+= Запас бомб
+
+Play count
+= Счётчик игр
+
+Triforce piece
+= Осколок Трифорса
+
+# src/fmt/pc/the_surge.rs
+
+autosave0.sav and its neighbours from Steam\\userdata\\<account>\\378540\\remote. Your tech scrap, and the upgrade materials you hold. Close the game first.
+= autosave0.sav и соседние файлы из Steam\userdata\<account>\378540\remote. Ваш технолом и имеющиеся материалы для улучшения. Сначала закройте игру.
+
+autosave0.sav and its neighbours from Steam\\userdata\\<account>\\644830\\remote. Your tech scrap. Close the game first.
+= autosave0.sav и соседние файлы из Steam\userdata\<account>\644830\remote. Ваш технолом. Сначала закройте игру.
+
+Core level
+= Уровень ядра
+
+Tech scrap carried
+= Технолом с собой
+
+Tech scrap banked
+= Технолом в банке
+
+Tier 1
+= Уровень 1
+
+Tier 2
+= Уровень 2
+
+Tier 3
+= Уровень 3
+
+Tier 4
+= Уровень 4
+
+Tier 5
+= Уровень 5
+
+Tier 6
+= Уровень 6
+
+Tier 7
+= Уровень 7
+
+Tier 8
+= Уровень 8
+
+Tier 9
+= Уровень 9
+
+Tier 10
+= Уровень 10
+
+Game screen: tech scrap. Core level and upgrade materials are shown
+= Экран игры: технолом. Уровень ядра и материалы для улучшения показаны
+
+Game screen: tech scrap. Core level is shown
+= Экран игры: технолом. Уровень ядра показан
+
+# src/fmt/pc/pvz_replanted.rs
+
+0.pb.dat from %LOCALAPPDATA%\\PopCap Games\\PvZ Replanted\\<Steam id>. Money, the Adventure level, game modes and Crazy Dave's shop. Close the game first.
+= 0.pb.dat из %LOCALAPPDATA%\PopCap Games\PvZ Replanted\<Steam id>. Деньги, уровень приключения, режимы игры и магазин Crazy Dave. Сначала закройте игру.
+
+Zen Garden plants
+= Растения в дзен-саду
+
+Mini-games unlocked
+= Мини-игры открыты
+
+Puzzle mode unlocked
+= Режим головоломок открыт
+
+Survival mode unlocked
+= Режим выживания открыт
+
+Crazy Dave's shop
+= Магазин Crazy Dave
+
+Game screen: money, Adventure level and completions, game modes and Crazy Dave's shop
+= Экран игры: деньги, уровень и прохождения приключения, режимы игры и магазин Crazy Dave
+
+# src/fmt/pc/darkness2.rs
+
+CONTINUE.SAV from %APPDATA%\\DarknessII\\<Steam id>. The essence you can spend at a talent shrine. Close the game first.
+= CONTINUE.SAV из %APPDATA%\DarknessII\<Steam id>. Эссенция, которую можно потратить у алтаря талантов. Сначала закройте игру.
+
+Jackie
+= Jackie
+
+Essence to spend
+= Доступная эссенция
+
+Talents bought
+= Купленные таланты
+
+Darkness guns
+= Оружие Тьмы
+
+Game screen: essence to spend. Talents and ammo are shown
+= Экран игры: доступная эссенция. Таланты и патроны показаны
+
+# src/fmt/pc/blood_knights.rs
+
+autosave0.sav and its neighbours from Documents\\BloodKnights\\save. Your gold. Close the game first.
+= autosave0.sav и соседние файлы из Documents\BloodKnights\save. Ваше золото. Сначала закройте игру.
+
+# src/fmt/onimusha2.rs
+
+data001Slot.bin in Steam\\userdata\\<account>\\3046600\\remote\\win64_save, which holds all save slots. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Money, souls and the counts of items, ammunition and gifts in every used slot. Close the game and turn Steam Cloud off for it first.
+= data001Slot.bin в Steam\userdata\<account>\3046600\remote\win64_save, где лежат все слоты. Сохранение открывается собственным ключом, а его контрольная сумма пересчитывается при записи; оно остаётся привязанным к создавшему его аккаунту. Деньги, души и количество предметов, боеприпасов и подарков в каждом занятом слоте. Сначала закройте игру и отключите для неё Steam Cloud.
+
+Slot 17
+= Слот 17
+
+Slot 18
+= Слот 18
+
+Slot 19
+= Слот 19
+
+Slot 20
+= Слот 20
+
+Slot 9: items
+= Слот 9: предметы
+
+Slot 10: items
+= Слот 10: предметы
+
+Slot 11: items
+= Слот 11: предметы
+
+Slot 12: items
+= Слот 12: предметы
+
+Slot 13: items
+= Слот 13: предметы
+
+Slot 14: items
+= Слот 14: предметы
+
+Slot 15: items
+= Слот 15: предметы
+
+Slot 16: items
+= Слот 16: предметы
+
+Slot 17: items
+= Слот 17: предметы
+
+Slot 18: items
+= Слот 18: предметы
+
+Slot 19: items
+= Слот 19: предметы
+
+Slot 20: items
+= Слот 20: предметы
+
+Game screen: money, souls, items, ammunition and gifts in every slot
+= Экран игры: деньги, души, предметы, боеприпасы и подарки в каждом слоте

@@ -61,7 +61,7 @@ pub fn looks(d: &[u8]) -> bool {
 /// LZF (liblzf's format): a control byte below 32 starts that many plus one literal bytes;
 /// otherwise its top three bits are the length minus two (7: one more length byte follows) and
 /// the low five bits with the next byte the distance back minus one.
-fn unlzf(src: &[u8], limit: usize) -> Option<Vec<u8>> {
+pub fn unlzf(src: &[u8], limit: usize) -> Option<Vec<u8>> {
     let mut out = Vec::with_capacity(limit);
     let mut i = 0;
     while i < src.len() {

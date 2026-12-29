@@ -73,6 +73,7 @@ fn search_name(name: &str) -> String {
         // Remakes, told apart from the older game.
         "Secret of Mana" if name.ends_with("(2018)") => "Secret of Mana 2018".into(),
         "System Shock" if name.ends_with("(2023)") => "System Shock 2023".into(),
+        "Onimusha 2: Samurai's Destiny" if name.ends_with("(2025)") => "Onimusha 2: Samurai's Destiny 2025".into(),
         "XIII" if name.ends_with("(2020)") => "XIII 2020".into(),
         "Quake II" if name.ends_with("(2023)") => "Quake II Remastered".into(),
         // The original game, told apart from the Unity remake.
@@ -83,7 +84,8 @@ fn search_name(name: &str) -> String {
         "Devil May Cry 3" | "Mega Man X8" | "God of War" | "Resident Evil 2" | "Resident Evil 4" | "Tomb Raider II" | "Silent Hill 2" | "Grand Theft Auto III" | "Grand Theft Auto: Vice City" if name.contains("PlayStation") => format!("{n} PlayStation"),
         "Tales of Symphonia" | "Beyond Good & Evil" | "The SpongeBob SquarePants Movie" | "LEGO Star Wars: The Video Game" | "LEGO Star Wars II: The Original Trilogy" if name.contains("GameCube") => format!("{n} GameCube"),
         "Grand Theft Auto 2" | "Star Wars Episode I: Racer" | "Tokyo Xtreme Racer" | "Tomb Raider Chronicles" | "Tony Hawk's Pro Skater 2" if name.contains("Dreamcast") => format!("{n} Dreamcast"),
-        "Sushi Striker: The Way of Sushido" if name.contains("Switch") => format!("{n} Switch"),
+        "Sushi Striker: The Way of Sushido" | "Super Mario Galaxy" | "Super Mario Galaxy 2" if name.contains("Switch") => format!("{n} Switch"),
+        "LEGO Star Wars: The Video Game" if name.contains("PlayStation") => format!("{n} PlayStation"),
         // A second entry for the same game's other save folder, or a game with the name of another, gets a page name of its own.
         _ if [" (account)", " (skills)", " (2006)", " (1996)", " (2007)"].iter().any(|end| name.ends_with(end)) => format!("{n} {}", name.rsplit('(').next().unwrap_or("").trim_end_matches(')')),
         _ => n.to_string(),

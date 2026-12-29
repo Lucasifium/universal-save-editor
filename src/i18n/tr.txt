@@ -80755,3 +80755,1092 @@ Game screen: the dollars of each slot
 
 slot-<N>\slot.json from %USERPROFILE%\AppData\LocalLow\DragDropGames\MoonSweepers\MoonSessions. The slot's dollars. Close the game first.
 = %USERPROFILE%\AppData\LocalLow\DragDropGames\MoonSweepers\MoonSessions içindeki slot-<N>\slot.json. Yuvanın doları. Önce oyunu kapat.
+Tasks
+= Görevler
+
+The saves in the game's own folder in Documents. Which puzzles are solved, with the play time shown. Close the game first.
+= Belgeler'de oyunun kendi klasöründeki kayıtlar. Çözülen bulmacalar; oynama süresi de görünür. Önce oyunu kapatın.
+
+The saves in the game's own folder in Documents. Which puzzles are solved. Close the game first.
+= Belgeler'de oyunun kendi klasöründeki kayıtlar. Çözülen bulmacalar. Önce oyunu kapatın.
+
+Game screen: which puzzles are solved
+= Oyun ekranı: çözülen bulmacalar
+
+The saves in the game's own folder in Documents. Your money and which puzzles are solved. Close the game first.
+= Belgeler'de oyunun kendi klasöründeki kayıtlar. Paranız ve çözülen bulmacalar. Önce oyunu kapatın.
+
+Game screen: your money and which puzzles are solved
+= Oyun ekranı: paranız ve çözülen bulmacalar
+
+The saves in the game's own folder in Documents. Which puzzles are solved and the list of tasks. Close the game first.
+= Belgeler'de oyunun kendi klasöründeki kayıtlar. Çözülen bulmacalar ve görev listesi. Önce oyunu kapatın.
+
+Game screen: which puzzles are solved and the list of tasks
+= Oyun ekranı: çözülen bulmacalar ve görev listesi
+
+The saves in the game's own folder in Documents. What your phone can do and the list of tasks. Close the game first.
+= Belgeler'de oyunun kendi klasöründeki kayıtlar. Telefonunuzun yapabildikleri ve görev listesi. Önce oyunu kapatın.
+
+Game screen: what your phone can do and the list of tasks
+= Oyun ekranı: telefonunuzun yapabildikleri ve görev listesi
+
+The saves in the game's own folder in Documents. Your money, what your phone can do and the list of tasks. Close the game first.
+= Belgeler'de oyunun kendi klasöründeki kayıtlar. Paranız, telefonunuzun yapabildikleri ve görev listesi. Önce oyunu kapatın.
+
+Game screen: your money, what your phone can do and the list of tasks
+= Oyun ekranı: paranız, telefonunuzun yapabildikleri ve görev listesi
+
+%USERPROFILE%\Documents\Ransom of the Seven Ships
+= %USERPROFILE%\Documents\Ransom of the Seven Ships
+
+%USERPROFILE%\Documents\Secret of the Scarlet Hand
+= %USERPROFILE%\Documents\Secret of the Scarlet Hand
+
+%USERPROFILE%\Documents\Shadow at the Water's Edge
+= %USERPROFILE%\Documents\Shadow at the Water's Edge
+
+%USERPROFILE%\Documents\Tomb of the Lost Queen
+= %USERPROFILE%\Documents\Tomb of the Lost Queen
+
+%USERPROFILE%\Documents\Trail of the Twister
+= %USERPROFILE%\Documents\Trail of the Twister
+
+Weak foot accuracy
+= Zayıf ayak isabeti
+
+Weak foot frequency
+= Zayıf ayak sıklığı
+
+Dribble accuracy
+= Top sürme isabeti
+
+Dribble speed
+= Top sürme hızı
+
+Short pass accuracy
+= Kısa pas isabeti
+
+Short pass speed
+= Kısa pas hızı
+
+Long pass accuracy
+= Uzun pas isabeti
+
+Long pass speed
+= Uzun pas hızı
+
+Shot accuracy
+= Şut isabeti
+
+Shot power
+= Şut gücü
+
+Shot technique
+= Şut tekniği
+
+Free kick accuracy
+= Serbest vuruş isabeti
+
+Swerve
+= Falso
+
+Heading
+= Kafa vuruşu
+
+Goalkeeping
+= Kalecilik
+
+Defense and mentality
+= Savunma ve mentalite
+
+KONAMI-WIN32PES6OPT in Documents\KONAMI\Pro Evolution Soccer 6\save\folder1. Every player's abilities, age and height. Close the game first.
+= Belgeler\KONAMI\Pro Evolution Soccer 6\save\folder1 içindeki KONAMI-WIN32PES6OPT. Her oyuncunun yetenekleri, yaşı ve boyu. Önce oyunu kapatın.
+
+Game screen: every player's abilities, age and height
+= Oyun ekranı: her oyuncunun yetenekleri, yaşı ve boyu
+
+Hero's skills
+= Kahramanın becerileri
+
+Demons
+= İblisler
+
+Demons' skills
+= İblislerin becerileri
+
+App Points
+= Uygulama puanı
+
+sdds4game1.sav and sdds4game2.sav from a decrypted 3DS save. Macca, App Points, and Flynn's and each demon's HP, MP, stats and skills. Close the emulator first.
+= Şifresi çözülmüş 3DS kaydından sdds4game1.sav ve sdds4game2.sav. Macca, uygulama puanı ve Flynn ile her iblisin HP, MP, nitelik ve becerileri. Önce emülatörü kapatın.
+
+Game screen: Macca, App Points, and Flynn's and each demon's HP, MP, stats and skills
+= Oyun ekranı: Macca, uygulama puanı ve Flynn ile her iblisin HP, MP, nitelik ve becerileri
+
+Yo-kai
+= Yo-kai
+
+game1.yw to game3.yw from a decrypted 3DS save. Money, the level of each Yo-kai, and how many of each item and piece of equipment you have. Close the emulator first.
+= Şifresi çözülmüş 3DS kaydındaki game1.yw ile game3.yw arası dosyalar. Para, her Yo-kai'nin seviyesi, eşya ve ekipman sayıları. Önce emülatörü kapatın.
+
+game1.yw to game3.yw from a decrypted 3DS save of version 1.0. Money, the level of each Yo-kai, and how many of each item and piece of equipment you have. Close the emulator first.
+= Şifresi çözülmüş 1.0 sürümü 3DS kaydındaki game1.yw ile game3.yw arası dosyalar. Para, her Yo-kai'nin seviyesi, eşya ve ekipman sayıları. Önce emülatörü kapatın.
+
+Game screen: money, the level of each Yo-kai, and items and equipment
+= Oyun ekranı: para, her Yo-kai'nin seviyesi, eşyalar ve ekipman
+
+Rooms
+= Odalar
+
+Gold in treasure rooms
+= Hazine odalarındaki altın
+
+A .SAV file from the game's SAVE folder, or from Deeper Dungeons. Your gold, and the rooms, spells, traps and doors you can use in this level. Close the game first.
+= Oyunun SAVE klasöründen veya Deeper Dungeons'tan bir .SAV dosyası. Altınınız ve bu bölümde kullanabildiğiniz odalar, büyüler, tuzaklar ve kapılar. Önce oyunu kapatın.
+
+Game screen: gold, and the rooms, spells, traps and doors you can use
+= Oyun ekranı: altın ve kullanabildiğiniz odalar, büyüler, tuzaklar ve kapılar
+
+Game screen: money and the level, HP and stats of all six characters of the first game
+= Oyun ekranı: ilk oyunun parası ile altı karakterinin seviyesi, canı ve özellikleri
+
+data1, data2 and so on in Batenkaitos1\Batenkaitos_Data\sd\py. You can change money and the level, HP and stats of all six characters of the first game.
+= Batenkaitos1\Batenkaitos_Data\sd\py içindeki data1, data2 vb. Değiştirebileceklerin: ilk oyunun parası ile altı karakterinin seviyesi, canı ve özellikleri.
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change money, essence, experience, and the quantity in each item slot.
+= Bir PlayStation 2 kaydı, hafıza kartında ya da tek dosya olarak dışa aktarılmış. Değiştirilebilenler: para, öz, deneyim, her eşya yuvasındaki miktar.
+
+Game screen: money, essence, experience, and the quantity in each item slot
+= Oyun ekranı: para, öz, deneyim, her eşya yuvasındaki miktar
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change armor, cleared missions, and weapons.
+= Bir PlayStation 2 kaydı, hafıza kartında ya da tek dosya olarak dışa aktarılmış. Değiştirilebilenler: zırh, tamamlanan görevler, silahlar.
+
+Game screen: armor, cleared missions, and weapons in each slot
+= Oyun ekranı: her slottaki zırh, tamamlanan görevler ve silahlar
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change the level, experience, and weapons of every character, item levels, and what is unlocked.
+= Bir PlayStation 2 kaydı, hafıza kartında ya da tek dosya olarak dışa aktarılmış. Değiştirilebilenler: her karakterin seviyesi, deneyimi ve silahları, eşya seviyeleri, açılan içerikler.
+
+Game screen: the level, experience and weapons of every character, item levels, and what is unlocked
+= Oyun ekranı: her karakterin seviyesi, deneyimi ve silahları, eşya seviyeleri, açılan içerikler
+
+Essence of Amahagane
+= Amahagane özü
+
+Yoshitsune's experience
+= Yoshitsune deneyimi
+
+Benkei's experience
+= Benkei deneyimi
+
+Infantry armor
+= Piyade zırhı
+
+Pale Wing armor
+= Pale Wing zırhı
+
+Hardest
+= En zor
+
+Slot 1: infantry missions
+= Slot 1: piyade görevleri
+
+Slot 1: Pale Wing missions
+= Slot 1: Pale Wing görevleri
+
+Slot 2: infantry missions
+= Slot 2: piyade görevleri
+
+Slot 2: Pale Wing missions
+= Slot 2: Pale Wing görevleri
+
+Slot 3: infantry missions
+= Slot 3: piyade görevleri
+
+Slot 3: Pale Wing missions
+= Slot 3: Pale Wing görevleri
+
+Slot 4: infantry missions
+= Slot 4: piyade görevleri
+
+Slot 4: Pale Wing missions
+= Slot 4: Pale Wing görevleri
+
+Slot 5: infantry missions
+= Slot 5: piyade görevleri
+
+Slot 5: Pale Wing missions
+= Slot 5: Pale Wing görevleri
+
+Slot 5: weapons
+= Slot 5: silahlar
+
+Slot 6: infantry missions
+= Slot 6: piyade görevleri
+
+Slot 6: Pale Wing missions
+= Slot 6: Pale Wing görevleri
+
+Slot 6: weapons
+= Slot 6: silahlar
+
+Slot 7: infantry missions
+= Slot 7: piyade görevleri
+
+Slot 7: Pale Wing missions
+= Slot 7: Pale Wing görevleri
+
+Slot 7: weapons
+= Slot 7: silahlar
+
+Slot 8: infantry missions
+= Slot 8: piyade görevleri
+
+Slot 8: Pale Wing missions
+= Slot 8: Pale Wing görevleri
+
+Slot 8: weapons
+= Slot 8: silahlar
+
+Lands
+= Topraklar
+
+Character gallery
+= Karakter galerisi
+
+Last music tracks
+= Son müzikler
+
+Weapon 5
+= Silah 5
+
+Weapon 6
+= Silah 6
+
+Champions
+= Şampiyonlar
+
+Champion 1: statistics
+= Şampiyon 1: nitelikler
+
+Champion 1: skills
+= Şampiyon 1: yetenekler
+
+Champion 2: statistics
+= Şampiyon 2: nitelikler
+
+Champion 2: skills
+= Şampiyon 2: yetenekler
+
+Champion 3: statistics
+= Şampiyon 3: nitelikler
+
+Champion 3: skills
+= Şampiyon 3: yetenekler
+
+Champion 4: statistics
+= Şampiyon 4: nitelikler
+
+Champion 4: skills
+= Şampiyon 4: yetenekler
+
+A saved game of the Amiga or Atari ST version. You can change the health, food, statistics, and skills of your champions.
+= Amiga ya da Atari ST sürümünün kaydı. Değiştirilebilenler: şampiyonların sağlığı, yiyeceği, nitelikleri ve yetenekleri.
+
+Game screen: health, food, statistics, and skills of the champions, from the Amiga and Atari ST versions
+= Oyun ekranı: şampiyonların sağlığı, yiyeceği, nitelikleri ve yetenekleri, Amiga ve Atari ST sürümleri
+
+The save disk of the emulator, or the file copied off it
+= Emülatörün kayıt disketi ya da ondan kopyalanan dosya
+
+Priest
+= Rahip
+
+Swing
+= Savurma
+
+Thrust
+= Saplama
+
+Club
+= Sopa
+
+Fight
+= Dövüş
+
+Shoot
+= Atış
+
+Identify
+= Tanımlama
+
+Defend
+= Savunma
+
+Anti-magic
+= Büyü direnci
+
+Anti-fire
+= Ateş direnci
+
+Game screen: gold and every character's level, HP and AP
+= Oyun ekranı: altın ve her karakter için seviye, HP ve AP
+
+Game screen: gold and every character's level and HP
+= Oyun ekranı: altın ve her karakter için seviye ve HP
+
+Game screen: every character's level, HP and MP
+= Oyun ekranı: her karakter için seviye, HP ve MP
+
+Game screen: gold and every character's level, HP and MP
+= Oyun ekranı: altın ve her karakter için seviye, HP ve MP
+
+Game screen: gold, experience, HP, MP, herbs, keys, items and equipment
+= Oyun ekranı: altın, deneyim, HP, MP, otlar, anahtarlar, eşyalar ve ekipman
+
+Game screen: every character's level, HP, MP, stats and items
+= Oyun ekranı: her karakter için seviye, HP, MP, nitelikler ve eşyalar
+
+Game screen: money, the bank and every character's level, HP, PP and stats
+= Oyun ekranı: para, bankadaki para ve her karakter için seviye, HP, PP ve nitelikler
+
+Game screen: gold, level, experience, HP, MP, strength and defense
+= Oyun ekranı: altın, seviye, deneyim, HP, MP, güç ve savunma
+
+Game screen: both survivors' health, stamina, water and food
+= Oyun ekranı: hayatta kalan iki kişi için sağlık, dayanıklılık, su ve yiyecek
+
+Game screen: all four currencies, every character's level, experience and HP, items, weapons, alchemy, charms, and a Max crafting materials button for the ingredients
+= Oyun ekranı: dört para biriminin tamamı, her karakter için seviye, deneyim ve HP, eşyalar, silahlar, simya, tılsımlar ve tüm malzemeleri en üst sayıya çıkaran bir düğme
+
+Game screen: gems and HP
+= Oyun ekranı: mücevherler ve HP
+
+Game screen: gems, level, HP, strength, defense and luck
+= Oyun ekranı: mücevherler, seviye, HP, güç, savunma ve şans
+
+Game screen: the weapons and ammunition carried
+= Oyun ekranı: taşınan silahlar ve cephane
+
+A Super Nintendo save from an emulator or a cartridge.
+= Bir emülatörden veya kartuştan alınan Super Nintendo kaydı.
+
+A NES save from an emulator or a cartridge.
+= Bir emülatörden veya kartuştan alınan NES kaydı.
+
+Slot 1: ingredients
+= Slot 1: malzemeler
+
+Slot 1: alchemy
+= Slot 1: simya
+
+Slot 1: charms
+= Slot 1: tılsımlar
+
+Slot 1: hero items
+= Slot 1: kahramanın eşyaları
+
+Slot 1: prince items
+= Slot 1: prensin eşyaları
+
+Slot 1: princess items
+= Slot 1: prensesin eşyaları
+
+Slot 2: ingredients
+= Slot 2: malzemeler
+
+Slot 2: alchemy
+= Slot 2: simya
+
+Slot 2: charms
+= Slot 2: tılsımlar
+
+Slot 2: hero items
+= Slot 2: kahramanın eşyaları
+
+Slot 2: prince items
+= Slot 2: prensin eşyaları
+
+Slot 2: princess items
+= Slot 2: prensesin eşyaları
+
+Slot 3: ingredients
+= Slot 3: malzemeler
+
+Slot 3: alchemy
+= Slot 3: simya
+
+Slot 3: charms
+= Slot 3: tılsımlar
+
+Slot 3: hero items
+= Slot 3: kahramanın eşyaları
+
+Slot 3: prince items
+= Slot 3: prensin eşyaları
+
+Slot 3: princess items
+= Slot 3: prensesin eşyaları
+
+Slot 4: ingredients
+= Slot 4: malzemeler
+
+Slot 4: alchemy
+= Slot 4: simya
+
+Slot 4: charms
+= Slot 4: tılsımlar
+
+Magic keys
+= Sihirli anahtarlar
+
+Talons
+= Pençeler
+
+Jewels
+= Mücevherler
+
+Raises every alchemy ingredient to 99, the most the game lets you carry.
+= Her simya malzemesini oyunun taşımanıza izin verdiği en yüksek sayı olan 99'a çıkarır.
+
+Save 1: materials
+= Kayıt 1: malzemeler
+
+Save 1: potions
+= Kayıt 1: iksirler
+
+Save 1: scrolls
+= Kayıt 1: parşömenler
+
+Save 1: characters
+= Kayıt 1: karakterler
+
+Save 1: skills
+= Kayıt 1: yetenekler
+
+Save 2: materials
+= Kayıt 2: malzemeler
+
+Save 2: potions
+= Kayıt 2: iksirler
+
+Save 2: scrolls
+= Kayıt 2: parşömenler
+
+Save 2: characters
+= Kayıt 2: karakterler
+
+Save 2: skills
+= Kayıt 2: yetenekler
+
+Save 3: materials
+= Kayıt 3: malzemeler
+
+Save 3: potions
+= Kayıt 3: iksirler
+
+Save 3: scrolls
+= Kayıt 3: parşömenler
+
+Save 3: characters
+= Kayıt 3: karakterler
+
+Save 3: skills
+= Kayıt 3: yetenekler
+
+Save 4: materials
+= Kayıt 4: malzemeler
+
+Save 4: potions
+= Kayıt 4: iksirler
+
+Save 4: scrolls
+= Kayıt 4: parşömenler
+
+Save 4: characters
+= Kayıt 4: karakterler
+
+Save 4: skills
+= Kayıt 4: yetenekler
+
+Player 1: pockets
+= Oyuncu 1: cepler
+
+Player 2: pockets
+= Oyuncu 2: cepler
+
+Player 3: pockets
+= Oyuncu 3: cepler
+
+Player 4: pockets
+= Oyuncu 4: cepler
+
+Friendship with Player 1
+= Oyuncu 1 ile arkadaşlık
+
+Friendship with Player 2
+= Oyuncu 2 ile arkadaşlık
+
+Friendship with Player 3
+= Oyuncu 3 ile arkadaşlık
+
+Friendship with Player 4
+= Oyuncu 4 ile arkadaşlık
+
+Slot 1: vehicles
+= Slot 1: araçlar
+
+Slot 1: scientists rescued
+= Slot 1: kurtarılan bilim insanları
+
+Slot 1: levels
+= Slot 1: bölümler
+
+Slot 1: spare equipment
+= Slot 1: yedek donanım
+
+Slot 2: vehicles
+= Slot 2: araçlar
+
+Slot 2: scientists rescued
+= Slot 2: kurtarılan bilim insanları
+
+Slot 2: levels
+= Slot 2: bölümler
+
+Slot 2: spare equipment
+= Slot 2: yedek donanım
+
+Slot 3: vehicles
+= Slot 3: araçlar
+
+Slot 3: scientists rescued
+= Slot 3: kurtarılan bilim insanları
+
+Slot 3: levels
+= Slot 3: bölümler
+
+Slot 4: vehicles
+= Slot 4: araçlar
+
+Slot 4: scientists rescued
+= Slot 4: kurtarılan bilim insanları
+
+Slot 4: levels
+= Slot 4: bölümler
+
+The cartridge save (.sra) of an emulator, or its combined file (.srm).
+= Bir emülatörün kartuş kaydı (.sra) veya birleşik dosyası (.srm).
+
+Tricks learned
+= Öğrenilen numaralar
+
+Time attack completed
+= Zamana karşı tamamlandı
+
+Trick attack completed
+= Numara yarışı tamamlandı
+
+Board
+= Tahta
+
+Hundredths
+= Salise
+
+Contest
+= Yarışma
+
+Crystal Lake
+= Crystal Lake
+
+Air Make
+= Air Make
+
+Crystal Peak
+= Crystal Peak
+
+Half Pipe
+= Half Pipe
+
+Golden Forest
+= Golden Forest
+
+A Controller Pak file (.mpk or .n64).
+= Bir Controller Pak dosyası (.mpk veya .n64).
+
+Sets every material to 99, the most the party carries of one.
+= Her malzemeyi 99 yapar; ekip birinden en çok bu kadar taşır.
+
+Diplomat
+= Diplomat
+
+Loremaster
+= Bilgin
+
+Merchant
+= Tüccar
+
+Troubadour
+= Ozan
+
+Hafted
+= Saplı silahlar
+
+Pole
+= Uzun saplı silahlar
+
+A GameCube save (.gci) from Dolphin or a memory card.
+= Dolphin'den veya bir hafıza kartından GameCube kaydı (.gci).
+
+Bells
+= Bells
+
+Tank
+= Tank
+
+Tank HP
+= Tank HP'si
+
+Tank upgrades
+= Tank geliştirmeleri
+
+A decrypted save file (Data0, Data1 or Data2).
+= Şifresi çözülmüş kayıt dosyası (Data0, Data1 veya Data2).
+
+Mini Medals
+= Mini Madalyalar
+
+Mini Medals found in total
+= Bulunan toplam Mini Madalya
+
+Mini Medals handed in
+= Teslim edilen Mini Madalyalar
+
+Perfectionist's Pearls
+= Mükemmeliyetçi İncileri
+
+Minikits found in each chapter
+= Her bölümde bulunan mini kitler
+
+The main.sav of a Switch save dump.
+= Switch kayıt dökümündeki main.sav.
+
+HP Bananas
+= HP Muzları
+
+MP Candies
+= MP Şekerleri
+
+Game Tickets
+= Oyun Biletleri
+
+Miis rescued
+= Kurtarılan Mii'ler
+
+Outing Tickets
+= Gezi Biletleri
+
+Miis
+= Mii'ler
+
+Cleric
+= Rahip
+
+Pop Star
+= Pop Yıldızı
+
+Imp
+= İblisçik
+
+Princess
+= Prenses
+
+Flower
+= Çiçek
+
+Cat
+= Kedi
+
+Elf
+= Elf
+
+Story development points
+= Hikâye gelişim puanları
+
+Story players
+= Hikâye oyuncuları
+
+Puck control
+= Pak kontrolü
+
+Deking
+= Çalım
+
+Slap shot power
+= Slap shot gücü
+
+Slap shot accuracy
+= Slap shot isabeti
+
+Wrist shot power
+= Bilek şutu gücü
+
+Wrist shot accuracy
+= Bilek şutu isabeti
+
+Faceoffs
+= Oyun başlatma
+
+Checking
+= Gövde müdahalesi
+
+Penalties
+= Cezalar
+
+Goalies
+= Kaleciler
+
+Glove side high
+= Eldiven tarafı üst
+
+Glove side low
+= Eldiven tarafı alt
+
+Stick side high
+= Sopa tarafı üst
+
+Stick side low
+= Sopa tarafı alt
+
+Five hole
+= Bacak arası
+
+Breakaway
+= Karşı karşıya
+
+Rebound control
+= Dönen pak kontrolü
+
+Shot recovery
+= Şut sonrası toparlanma
+
+Poke check
+= Sopayla kapma
+
+A decrypted save file (pm4_0.bin to pm4_2.bin).
+= Şifresi çözülmüş kayıt dosyası (pm4_0.bin - pm4_2.bin).
+
+Album pages
+= Albüm sayfaları
+
+Sticker
+= Çıkartma
+
+A decrypted save file (save00.bin to save05.bin).
+= Şifresi çözülmüş kayıt dosyası (save00.bin - save05.bin).
+
+Skulltula Tokens
+= Skulltula simgeleri
+
+Medallions
+= Madalyonlar
+
+Other quest items
+= Diğer görev eşyaları
+
+Boss Key
+= Patron anahtarı
+
+Game screen: match race progress, courses, tricks, and the best times, scores and contest results
+= Oyun ekranı: yarış ilerlemesi, pistler, numaralar, en iyi süreler, puanlar ve yarışma sonuçları
+
+Game screen: gold, materials, potions and scrolls, and every character's attributes, skills and experience to spend
+= Oyun ekranı: altın, malzemeler, iksirler ve parşömenler, her karakterin nitelikleri, yetenekleri ve harcanabilir deneyimi
+
+Game screen: each player's Bells, savings, loan and pockets, and how much every villager likes them
+= Oyun ekranı: her oyuncunun Bells parası, birikimi, borcu ve cepleri, her sakinin onu ne kadar sevdiği
+
+Game screen: money, the medal of every level, vehicles and rescued scientists
+= Oyun ekranı: para, her bölümün madalyası, araçlar ve kurtarılan bilim insanları
+
+Game screen: gold, the tank's HP and its upgrades
+= Oyun ekranı: altın, tankın HP'si ve geliştirmeleri
+
+Game screen: gold, casino tokens, Mini Medals, and every character's level, experience, HP, MP and skill points
+= Oyun ekranı: altın, kumarhane jetonları, Mini Madalyalar, her karakterin seviyesi, deneyimi, HP'si, MP'si ve yetenek puanları
+
+Game screen: studs, and the minikits found in each chapter
+= Oyun ekranı: studs ve her bölümde bulunan mini kitler
+
+Game screen: gold, bananas, candies, tickets, and every Mii's job, personality, job experience and boosts
+= Oyun ekranı: altın, muzlar, şekerler, biletler, her Mii'nin mesleği, kişiliği, meslek deneyimi ve güçlendirmeleri
+
+Game screen: development points, and the ratings, jersey number and weight of every player on both teams
+= Oyun ekranı: gelişim puanları, iki takımdaki her oyuncunun değerleri, forma numarası ve kilosu
+
+Game screen: the ratings, jersey number, height and weight of every skater and goalie in a roster file
+= Oyun ekranı: kadro dosyasındaki her saha oyuncusunun ve kalecinin değerleri, forma numarası, boyu ve kilosu
+
+Game screen: Goth, spare equipment, and every character's level, experience, HP, stats, alignment and element
+= Oyun ekranı: goth, yedek donanım, her karakterin seviyesi, deneyimi, HP'si, değerleri, yönelimi ve elementi
+
+Game screen: coins, HP, album pages, play time, and every sticker in the album
+= Oyun ekranı: paralar, HP, albüm sayfaları, oynama süresi ve albümdeki her çıkartma
+
+Game screen: hearts, rupees, magic, equipment, ammo and its limits, songs, medallions, and the map, compass and keys of every dungeon
+= Oyun ekranı: kalpler, rupiler, büyü, donanım, cephane ve sınırları, şarkılar, madalyonlar, her zindanın haritası, pusulası ve anahtarları
+
+The gamesave file of a Switch save dump.
+= Switch kayıt dökümündeki gamesave dosyası.
+
+Drop rate
+= Düşürme oranı
+
+Sync rate
+= Senkron oranı
+
+Mastered pins
+= Ustalaşılan rozetler
+
+Player.sav has the money, food and treasures, Mii.sav the residents.
+= Player.sav parayı, yiyecekleri ve hazineleri, Mii.sav sakinleri tutar.
+
+Money (hundredths)
+= Para (yüzde birlik)
+
+Fountain level
+= Çeşme seviyesi
+
+Wishes
+= Dilekler
+
+Wishes come true
+= Gerçekleşen dilekler
+
+Level progress (%)
+= Seviye ilerlemesi (%)
+
+Activeness
+= Hareketlilik
+
+Audaciousness
+= Cesaret
+
+Gaiety
+= Neşe
+
+Sociability
+= Sosyallik
+
+Common sense
+= Sağduyu
+
+Game screen: yen, level, experience, difficulty, the characters' stats and how many of each mastered pin you have
+= Oyun ekranı: yen, seviye, deneyim, zorluk, karakterlerin değerleri ve ustalaşılan her rozetten kaç tane olduğu
+
+Game screen: money, every food and treasure, and each Mii's level progress, bond, fullness and personality
+= Oyun ekranı: para, her yiyecek ve hazine, her Mii'nin seviye ilerlemesi, bağı, tokluğu ve kişiliği
+
+<ROM name>.sra or .srm
+= <ROM adı>.sra veya .srm
+
+Player.sav and Mii.sav (title id 010051F0207B2000)
+= Player.sav ve Mii.sav (title id 010051F0207B2000)
+
+gamesave (title id 01001C1009892000)
+= gamesave (title id 01001C1009892000)
+
+main.sav (title id 01003DA010E8A000)
+= main.sav (title id 01003DA010E8A000)
+
+Game screen: for each slot and for Mario and Luigi the Star Bits, deaths, the Hungry Lumas and every Power Star by portal. A ticked Power Star marks its mission as played too
+= Oyun ekranı: her yuva ile Mario ve Luigi için Yıldız Parçaları, ölümler, Aç Lumalar ve portal başına her Güç Yıldızı. İşaretlenen bir Güç Yıldızı görevini de oynanmış olarak işaretler
+
+Game screen: for each slot the lives, Star Bits, coins, deaths, the Hungry Lumas, the Power Star gates, and every Power Star and Comet Medal by world. A new Power Star marks the world map as unlocked too
+= Oyun ekranı: her yuva için canlar, Yıldız Parçaları, madeni paralar, ölümler, Aç Lumalar, Güç Yıldızı kapıları ve dünya başına her Güç Yıldızı ile Kuyruklu Yıldız Madalyası. Yeni bir Güç Yıldızıyla dünya haritası da açık işaretlenir
+
+The Switch version of Super Mario Galaxy. Per slot and for Mario and Luigi: Star Bits, deaths, the Hungry Lumas and every Power Star by portal.
+= Super Mario Galaxy'nin Switch sürümü. Her yuva ile Mario ve Luigi için: Yıldız Parçaları, ölümler, Aç Lumalar ve portal başına her Güç Yıldızı.
+
+The Switch version of Super Mario Galaxy 2. Per slot: lives, Star Bits, coins, deaths, the Hungry Lumas, the Power Star gates, and every Power Star and Comet Medal by world.
+= Super Mario Galaxy 2'nin Switch sürümü. Her yuva için: canlar, Yıldız Parçaları, madeni paralar, ölümler, Aç Lumalar, Güç Yıldızı kapıları ve dünya başına her Güç Yıldızı ile Kuyruklu Yıldız Madalyası.
+
+GameData.bin (title id 010099C022B96000)
+= GameData.bin (title id 010099C022B96000)
+
+GameData.bin (title id 0100FD8022DAA000)
+= GameData.bin (title id 0100FD8022DAA000)
+
+Game screen: rupees, keys, bombs, heart containers, equipment, and the map, compass and Triforce piece of every level
+= Oyun ekranı: rupiler, anahtarlar, bombalar, kalp kapları, ekipman ve her seviyenin haritası, pusulası ve Triforce parçası
+
+An NES save from an emulator or a cartridge.
+= Bir emülatörden veya kartuştan NES kaydı.
+
+Bomb capacity
+= Bomba kapasitesi
+
+Play count
+= Oynama sayısı
+
+Triforce piece
+= Triforce parçası
+
+# src/fmt/pc/the_surge.rs
+
+autosave0.sav and its neighbours from Steam\\userdata\\<account>\\378540\\remote. Your tech scrap, and the upgrade materials you hold. Close the game first.
+= Steam\userdata\<account>\378540\remote klasöründeki autosave0.sav ve yanındaki dosyalar. Teknoloji hurdanız ve elinizdeki yükseltme malzemeleri. Önce oyunu kapatın.
+
+autosave0.sav and its neighbours from Steam\\userdata\\<account>\\644830\\remote. Your tech scrap. Close the game first.
+= Steam\userdata\<account>\644830\remote klasöründeki autosave0.sav ve yanındaki dosyalar. Teknoloji hurdanız. Önce oyunu kapatın.
+
+Core level
+= Çekirdek seviyesi
+
+Tech scrap carried
+= Üzerinizdeki teknoloji hurdası
+
+Tech scrap banked
+= Bankadaki teknoloji hurdası
+
+Tier 1
+= Kademe 1
+
+Tier 2
+= Kademe 2
+
+Tier 3
+= Kademe 3
+
+Tier 4
+= Kademe 4
+
+Tier 5
+= Kademe 5
+
+Tier 6
+= Kademe 6
+
+Tier 7
+= Kademe 7
+
+Tier 8
+= Kademe 8
+
+Tier 9
+= Kademe 9
+
+Tier 10
+= Kademe 10
+
+Game screen: tech scrap. Core level and upgrade materials are shown
+= Oyun ekranı: teknoloji hurdası. Çekirdek seviyesi ve yükseltme malzemeleri gösterilir
+
+Game screen: tech scrap. Core level is shown
+= Oyun ekranı: teknoloji hurdası. Çekirdek seviyesi gösterilir
+
+# src/fmt/pc/pvz_replanted.rs
+
+0.pb.dat from %LOCALAPPDATA%\\PopCap Games\\PvZ Replanted\\<Steam id>. Money, the Adventure level, game modes and Crazy Dave's shop. Close the game first.
+= %LOCALAPPDATA%\PopCap Games\PvZ Replanted\<Steam id> klasöründeki 0.pb.dat. Para, Macera seviyesi, oyun modları ve Crazy Dave’in dükkânı. Önce oyunu kapatın.
+
+Zen Garden plants
+= Zen Bahçesi bitkileri
+
+Mini-games unlocked
+= Mini oyunlar açık
+
+Puzzle mode unlocked
+= Bulmaca modu açık
+
+Survival mode unlocked
+= Hayatta kalma modu açık
+
+Crazy Dave's shop
+= Crazy Dave’in dükkânı
+
+Game screen: money, Adventure level and completions, game modes and Crazy Dave's shop
+= Oyun ekranı: para, Macera seviyesi ve tamamlanmaları, oyun modları ve Crazy Dave’in dükkânı
+
+# src/fmt/pc/darkness2.rs
+
+CONTINUE.SAV from %APPDATA%\\DarknessII\\<Steam id>. The essence you can spend at a talent shrine. Close the game first.
+= %APPDATA%\DarknessII\<Steam id> klasöründeki CONTINUE.SAV. Yetenek sunağında harcayabileceğiniz öz. Önce oyunu kapatın.
+
+Jackie
+= Jackie
+
+Essence to spend
+= Harcanabilir öz
+
+Talents bought
+= Alınan yetenekler
+
+Darkness guns
+= Karanlık silahları
+
+Game screen: essence to spend. Talents and ammo are shown
+= Oyun ekranı: harcanabilir öz. Yetenekler ve cephane gösterilir
+
+# src/fmt/pc/blood_knights.rs
+
+autosave0.sav and its neighbours from Documents\\BloodKnights\\save. Your gold. Close the game first.
+= Documents\BloodKnights\save klasöründeki autosave0.sav ve yanındaki dosyalar. Altınınız. Önce oyunu kapatın.
+
+# src/fmt/onimusha2.rs
+
+data001Slot.bin in Steam\\userdata\\<account>\\3046600\\remote\\win64_save, which holds all save slots. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Money, souls and the counts of items, ammunition and gifts in every used slot. Close the game and turn Steam Cloud off for it first.
+= Steam\userdata\<account>\3046600\remote\win64_save içindeki data001Slot.bin; tüm slotlar bu dosyadadır. Kaydı kendi anahtarı açar ve sağlama toplamı kaydederken yeniden hesaplanır; onu oluşturan hesaba bağlı kalır. Kullanılan her slottaki para, ruhlar ve eşya, cephane ve hediye sayıları. Önce oyunu kapatın ve bu oyun için Steam Cloud'u kapatın.
+
+Slot 17
+= Slot 17
+
+Slot 18
+= Slot 18
+
+Slot 19
+= Slot 19
+
+Slot 20
+= Slot 20
+
+Slot 9: items
+= Slot 9: eşyalar
+
+Slot 10: items
+= Slot 10: eşyalar
+
+Slot 11: items
+= Slot 11: eşyalar
+
+Slot 12: items
+= Slot 12: eşyalar
+
+Slot 13: items
+= Slot 13: eşyalar
+
+Slot 14: items
+= Slot 14: eşyalar
+
+Slot 15: items
+= Slot 15: eşyalar
+
+Slot 16: items
+= Slot 16: eşyalar
+
+Slot 17: items
+= Slot 17: eşyalar
+
+Slot 18: items
+= Slot 18: eşyalar
+
+Slot 19: items
+= Slot 19: eşyalar
+
+Slot 20: items
+= Slot 20: eşyalar
+
+Game screen: money, souls, items, ammunition and gifts in every slot
+= Oyun ekranı: her slottaki para, ruhlar, eşyalar, cephane ve hediyeler

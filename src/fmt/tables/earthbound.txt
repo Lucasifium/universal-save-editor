@@ -1,0 +1,23 @@
+!kind|EarthBound save
+!size|2000
+!slots|a00|3
+!text|0|HAL Laboratory, inc.
+!any|20|500
+!copy|500|500
+!sum|u16|u8|20|500|1c
+!xor|u16|u16|20|500|1e
+General>Money|5c|u32|0..99999
+General>Bank|60|u32|0..9999999
+%Characters|1f9|5f|Ness=0|Paula=1|Jeff=2|Poo=3
+Level|5|u8|1..99
+HP|47|u16|0..999|45
+Max HP|a|u16|1..999
+PP|4d|u16|0..999|4b
+Max PP|c|u16|0..999
+Offense|1c|u8|0..255
+Defense|1d|u8|0..255
+Speed|1e|u8|0..255
+Guts|1f|u8|0..255
+Luck|20|u8|0..255
+Vitality|21|u8|0..255
+IQ|22|u8|0..255

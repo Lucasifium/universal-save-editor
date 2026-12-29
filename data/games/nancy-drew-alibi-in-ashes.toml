@@ -1,0 +1,11 @@
+name = "Nancy Drew: Alibi in Ashes"
+tab = "Puzzles"
+accent = [90, 120, 70]
+kind = "Nancy Drew save"
+markers = ["/Game/=?Title=Alibi in Ashes"]
+subtitle = '''The saves in the game's own folder in Documents. Which puzzles are solved. Close the game first.'''
+
+[[tables]]
+title = "Puzzles"
+path = "/Puzzles"
+cols = [["Solved", "/Solved"]]

@@ -80755,3 +80755,1092 @@ Game screen: the dollars of each slot
 
 slot-<N>\slot.json from %USERPROFILE%\AppData\LocalLow\DragDropGames\MoonSweepers\MoonSessions. The slot's dollars. Close the game first.
 = slot-<N>\slot.json dans %USERPROFILE%\AppData\LocalLow\DragDropGames\MoonSweepers\MoonSessions. Les dollars de l'emplacement. Fermez d'abord le jeu.
+Tasks
+= Tâches
+
+The saves in the game's own folder in Documents. Which puzzles are solved, with the play time shown. Close the game first.
+= Les sauvegardes du dossier du jeu dans Documents. Énigmes résolues, avec le temps de jeu affiché. Fermez d'abord le jeu.
+
+The saves in the game's own folder in Documents. Which puzzles are solved. Close the game first.
+= Les sauvegardes du dossier du jeu dans Documents. Énigmes résolues. Fermez d'abord le jeu.
+
+Game screen: which puzzles are solved
+= Écran de jeu : énigmes résolues
+
+The saves in the game's own folder in Documents. Your money and which puzzles are solved. Close the game first.
+= Les sauvegardes du dossier du jeu dans Documents. Votre argent et les énigmes résolues. Fermez d'abord le jeu.
+
+Game screen: your money and which puzzles are solved
+= Écran de jeu : votre argent et les énigmes résolues
+
+The saves in the game's own folder in Documents. Which puzzles are solved and the list of tasks. Close the game first.
+= Les sauvegardes du dossier du jeu dans Documents. Énigmes résolues et liste des tâches. Fermez d'abord le jeu.
+
+Game screen: which puzzles are solved and the list of tasks
+= Écran de jeu : énigmes résolues et liste des tâches
+
+The saves in the game's own folder in Documents. What your phone can do and the list of tasks. Close the game first.
+= Les sauvegardes du dossier du jeu dans Documents. Fonctions du téléphone et liste des tâches. Fermez d'abord le jeu.
+
+Game screen: what your phone can do and the list of tasks
+= Écran de jeu : fonctions du téléphone et liste des tâches
+
+The saves in the game's own folder in Documents. Your money, what your phone can do and the list of tasks. Close the game first.
+= Les sauvegardes du dossier du jeu dans Documents. Votre argent, les fonctions du téléphone et la liste des tâches. Fermez d'abord le jeu.
+
+Game screen: your money, what your phone can do and the list of tasks
+= Écran de jeu : votre argent, les fonctions du téléphone et la liste des tâches
+
+%USERPROFILE%\Documents\Ransom of the Seven Ships
+= %USERPROFILE%\Documents\Ransom of the Seven Ships
+
+%USERPROFILE%\Documents\Secret of the Scarlet Hand
+= %USERPROFILE%\Documents\Secret of the Scarlet Hand
+
+%USERPROFILE%\Documents\Shadow at the Water's Edge
+= %USERPROFILE%\Documents\Shadow at the Water's Edge
+
+%USERPROFILE%\Documents\Tomb of the Lost Queen
+= %USERPROFILE%\Documents\Tomb of the Lost Queen
+
+%USERPROFILE%\Documents\Trail of the Twister
+= %USERPROFILE%\Documents\Trail of the Twister
+
+Weak foot accuracy
+= Précision du mauvais pied
+
+Weak foot frequency
+= Fréquence du mauvais pied
+
+Dribble accuracy
+= Précision des dribbles
+
+Dribble speed
+= Vitesse des dribbles
+
+Short pass accuracy
+= Précision des passes courtes
+
+Short pass speed
+= Vitesse des passes courtes
+
+Long pass accuracy
+= Précision des passes longues
+
+Long pass speed
+= Vitesse des passes longues
+
+Shot accuracy
+= Précision des tirs
+
+Shot power
+= Puissance des tirs
+
+Shot technique
+= Technique de tir
+
+Free kick accuracy
+= Précision des coups francs
+
+Swerve
+= Effet
+
+Heading
+= Jeu de tête
+
+Goalkeeping
+= Jeu de gardien
+
+Defense and mentality
+= Défense et mental
+
+KONAMI-WIN32PES6OPT in Documents\KONAMI\Pro Evolution Soccer 6\save\folder1. Every player's abilities, age and height. Close the game first.
+= KONAMI-WIN32PES6OPT dans Documents\KONAMI\Pro Evolution Soccer 6\save\folder1. Capacités, âge et taille de chaque joueur. Fermez d'abord le jeu.
+
+Game screen: every player's abilities, age and height
+= Écran de jeu : capacités, âge et taille de chaque joueur
+
+Hero's skills
+= Compétences du héros
+
+Demons
+= Démons
+
+Demons' skills
+= Compétences des démons
+
+App Points
+= Points d'appli
+
+sdds4game1.sav and sdds4game2.sav from a decrypted 3DS save. Macca, App Points, and Flynn's and each demon's HP, MP, stats and skills. Close the emulator first.
+= sdds4game1.sav et sdds4game2.sav d'une sauvegarde 3DS déchiffrée. Macca, points d'appli, et PV, PM, stats et compétences de Flynn et de chaque démon. Fermez d'abord l'émulateur.
+
+Game screen: Macca, App Points, and Flynn's and each demon's HP, MP, stats and skills
+= Écran de jeu : Macca, points d'appli, et PV, PM, stats et compétences de Flynn et de chaque démon
+
+Yo-kai
+= Yo-kai
+
+game1.yw to game3.yw from a decrypted 3DS save. Money, the level of each Yo-kai, and how many of each item and piece of equipment you have. Close the emulator first.
+= game1.yw à game3.yw d'une sauvegarde 3DS déchiffrée. Argent, niveau de chaque Yo-kai et quantité de chaque objet et équipement. Fermez d'abord l'émulateur.
+
+game1.yw to game3.yw from a decrypted 3DS save of version 1.0. Money, the level of each Yo-kai, and how many of each item and piece of equipment you have. Close the emulator first.
+= game1.yw à game3.yw d'une sauvegarde 3DS déchiffrée de la version 1.0. Argent, niveau de chaque Yo-kai et quantité de chaque objet et équipement. Fermez d'abord l'émulateur.
+
+Game screen: money, the level of each Yo-kai, and items and equipment
+= Écran de jeu : argent, niveau de chaque Yo-kai, objets et équipement
+
+Rooms
+= Salles
+
+Gold in treasure rooms
+= Or dans les salles au trésor
+
+A .SAV file from the game's SAVE folder, or from Deeper Dungeons. Your gold, and the rooms, spells, traps and doors you can use in this level. Close the game first.
+= Un fichier .SAV du dossier SAVE du jeu, ou de Deeper Dungeons. Votre or, et les salles, sorts, pièges et portes utilisables dans ce niveau. Fermez d'abord le jeu.
+
+Game screen: gold, and the rooms, spells, traps and doors you can use
+= Écran de jeu : or, et les salles, sorts, pièges et portes utilisables
+
+Game screen: money and the level, HP and stats of all six characters of the first game
+= Écran de jeu : argent et niveau, PV et stats des six personnages du premier jeu
+
+data1, data2 and so on in Batenkaitos1\Batenkaitos_Data\sd\py. You can change money and the level, HP and stats of all six characters of the first game.
+= data1, data2, etc. dans Batenkaitos1\Batenkaitos_Data\sd\py. Modifiable : argent et niveau, PV et stats des six personnages du premier jeu.
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change money, essence, experience, and the quantity in each item slot.
+= Une sauvegarde PlayStation 2, sur une carte mémoire ou exportée dans un seul fichier. Modifiable : argent, essence, expérience, quantité dans chaque case d'objet.
+
+Game screen: money, essence, experience, and the quantity in each item slot
+= Écran de jeu : argent, essence, expérience, quantité dans chaque case d'objet
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change armor, cleared missions, and weapons.
+= Une sauvegarde PlayStation 2, sur une carte mémoire ou exportée dans un seul fichier. Modifiable : armure, missions terminées, armes.
+
+Game screen: armor, cleared missions, and weapons in each slot
+= Écran de jeu : armure, missions terminées et armes de chaque emplacement
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change the level, experience, and weapons of every character, item levels, and what is unlocked.
+= Une sauvegarde PlayStation 2, sur une carte mémoire ou exportée dans un seul fichier. Modifiable : niveau, expérience et armes de chaque personnage, niveaux des objets, contenu débloqué.
+
+Game screen: the level, experience and weapons of every character, item levels, and what is unlocked
+= Écran de jeu : niveau, expérience et armes de chaque personnage, niveaux des objets, contenu débloqué
+
+Essence of Amahagane
+= Essence d'Amahagane
+
+Yoshitsune's experience
+= Expérience de Yoshitsune
+
+Benkei's experience
+= Expérience de Benkei
+
+Infantry armor
+= Armure de l'infanterie
+
+Pale Wing armor
+= Armure de Pale Wing
+
+Hardest
+= Très difficile
+
+Slot 1: infantry missions
+= Emplacement 1 : missions de l'infanterie
+
+Slot 1: Pale Wing missions
+= Emplacement 1 : missions de Pale Wing
+
+Slot 2: infantry missions
+= Emplacement 2 : missions de l'infanterie
+
+Slot 2: Pale Wing missions
+= Emplacement 2 : missions de Pale Wing
+
+Slot 3: infantry missions
+= Emplacement 3 : missions de l'infanterie
+
+Slot 3: Pale Wing missions
+= Emplacement 3 : missions de Pale Wing
+
+Slot 4: infantry missions
+= Emplacement 4 : missions de l'infanterie
+
+Slot 4: Pale Wing missions
+= Emplacement 4 : missions de Pale Wing
+
+Slot 5: infantry missions
+= Emplacement 5 : missions de l'infanterie
+
+Slot 5: Pale Wing missions
+= Emplacement 5 : missions de Pale Wing
+
+Slot 5: weapons
+= Emplacement 5 : armes
+
+Slot 6: infantry missions
+= Emplacement 6 : missions de l'infanterie
+
+Slot 6: Pale Wing missions
+= Emplacement 6 : missions de Pale Wing
+
+Slot 6: weapons
+= Emplacement 6 : armes
+
+Slot 7: infantry missions
+= Emplacement 7 : missions de l'infanterie
+
+Slot 7: Pale Wing missions
+= Emplacement 7 : missions de Pale Wing
+
+Slot 7: weapons
+= Emplacement 7 : armes
+
+Slot 8: infantry missions
+= Emplacement 8 : missions de l'infanterie
+
+Slot 8: Pale Wing missions
+= Emplacement 8 : missions de Pale Wing
+
+Slot 8: weapons
+= Emplacement 8 : armes
+
+Lands
+= Territoires
+
+Character gallery
+= Galerie des personnages
+
+Last music tracks
+= Dernières musiques
+
+Weapon 5
+= Arme 5
+
+Weapon 6
+= Arme 6
+
+Champions
+= Champions
+
+Champion 1: statistics
+= Champion 1 : caractéristiques
+
+Champion 1: skills
+= Champion 1 : compétences
+
+Champion 2: statistics
+= Champion 2 : caractéristiques
+
+Champion 2: skills
+= Champion 2 : compétences
+
+Champion 3: statistics
+= Champion 3 : caractéristiques
+
+Champion 3: skills
+= Champion 3 : compétences
+
+Champion 4: statistics
+= Champion 4 : caractéristiques
+
+Champion 4: skills
+= Champion 4 : compétences
+
+A saved game of the Amiga or Atari ST version. You can change the health, food, statistics, and skills of your champions.
+= Une sauvegarde de la version Amiga ou Atari ST. Modifiable : santé, nourriture, caractéristiques et compétences des champions.
+
+Game screen: health, food, statistics, and skills of the champions, from the Amiga and Atari ST versions
+= Écran de jeu : santé, nourriture, caractéristiques et compétences des champions, versions Amiga et Atari ST
+
+The save disk of the emulator, or the file copied off it
+= La disquette de sauvegarde de l'émulateur ou le fichier copié depuis celle-ci
+
+Priest
+= Prêtre
+
+Swing
+= Balayage
+
+Thrust
+= Estoc
+
+Club
+= Massue
+
+Fight
+= Combattre
+
+Shoot
+= Tirer
+
+Identify
+= Identifier
+
+Defend
+= Défendre
+
+Anti-magic
+= Antimagie
+
+Anti-fire
+= Antifeu
+
+Game screen: gold and every character's level, HP and AP
+= Écran de jeu : or et niveau, HP et AP de chaque personnage
+
+Game screen: gold and every character's level and HP
+= Écran de jeu : or et niveau et HP de chaque personnage
+
+Game screen: every character's level, HP and MP
+= Écran de jeu : niveau, HP et MP de chaque personnage
+
+Game screen: gold and every character's level, HP and MP
+= Écran de jeu : or et niveau, HP et MP de chaque personnage
+
+Game screen: gold, experience, HP, MP, herbs, keys, items and equipment
+= Écran de jeu : or, expérience, HP, MP, herbes, clés, objets et équipement
+
+Game screen: every character's level, HP, MP, stats and items
+= Écran de jeu : niveau, HP, MP, attributs et objets de chaque personnage
+
+Game screen: money, the bank and every character's level, HP, PP and stats
+= Écran de jeu : argent, le compte en banque et niveau, HP, PP et attributs de chaque personnage
+
+Game screen: gold, level, experience, HP, MP, strength and defense
+= Écran de jeu : or, niveau, expérience, HP, MP, force et défense
+
+Game screen: both survivors' health, stamina, water and food
+= Écran de jeu : santé, endurance, eau et nourriture des deux survivants
+
+Game screen: all four currencies, every character's level, experience and HP, items, weapons, alchemy, charms, and a Max crafting materials button for the ingredients
+= Écran de jeu : les quatre monnaies, niveau, expérience et HP de chaque personnage, objets, armes, alchimie, charmes et un bouton qui met tous les ingrédients au maximum
+
+Game screen: gems and HP
+= Écran de jeu : gemmes et HP
+
+Game screen: gems, level, HP, strength, defense and luck
+= Écran de jeu : gemmes, niveau, HP, force, défense et chance
+
+Game screen: the weapons and ammunition carried
+= Écran de jeu : les armes et munitions transportées
+
+A Super Nintendo save from an emulator or a cartridge.
+= Une sauvegarde Super Nintendo venant d'un émulateur ou d'une cartouche.
+
+A NES save from an emulator or a cartridge.
+= Une sauvegarde NES venant d'un émulateur ou d'une cartouche.
+
+Slot 1: ingredients
+= Emplacement 1 : ingrédients
+
+Slot 1: alchemy
+= Emplacement 1 : alchimie
+
+Slot 1: charms
+= Emplacement 1 : charmes
+
+Slot 1: hero items
+= Emplacement 1 : objets du héros
+
+Slot 1: prince items
+= Emplacement 1 : objets du prince
+
+Slot 1: princess items
+= Emplacement 1 : objets de la princesse
+
+Slot 2: ingredients
+= Emplacement 2 : ingrédients
+
+Slot 2: alchemy
+= Emplacement 2 : alchimie
+
+Slot 2: charms
+= Emplacement 2 : charmes
+
+Slot 2: hero items
+= Emplacement 2 : objets du héros
+
+Slot 2: prince items
+= Emplacement 2 : objets du prince
+
+Slot 2: princess items
+= Emplacement 2 : objets de la princesse
+
+Slot 3: ingredients
+= Emplacement 3 : ingrédients
+
+Slot 3: alchemy
+= Emplacement 3 : alchimie
+
+Slot 3: charms
+= Emplacement 3 : charmes
+
+Slot 3: hero items
+= Emplacement 3 : objets du héros
+
+Slot 3: prince items
+= Emplacement 3 : objets du prince
+
+Slot 3: princess items
+= Emplacement 3 : objets de la princesse
+
+Slot 4: ingredients
+= Emplacement 4 : ingrédients
+
+Slot 4: alchemy
+= Emplacement 4 : alchimie
+
+Slot 4: charms
+= Emplacement 4 : charmes
+
+Magic keys
+= Clés magiques
+
+Talons
+= Griffes
+
+Jewels
+= Joyaux
+
+Raises every alchemy ingredient to 99, the most the game lets you carry.
+= Porte chaque ingrédient d'alchimie à 99, le maximum que le jeu permet de transporter.
+
+Save 1: materials
+= Sauvegarde 1 : matériaux
+
+Save 1: potions
+= Sauvegarde 1 : potions
+
+Save 1: scrolls
+= Sauvegarde 1 : parchemins
+
+Save 1: characters
+= Sauvegarde 1 : personnages
+
+Save 1: skills
+= Sauvegarde 1 : compétences
+
+Save 2: materials
+= Sauvegarde 2 : matériaux
+
+Save 2: potions
+= Sauvegarde 2 : potions
+
+Save 2: scrolls
+= Sauvegarde 2 : parchemins
+
+Save 2: characters
+= Sauvegarde 2 : personnages
+
+Save 2: skills
+= Sauvegarde 2 : compétences
+
+Save 3: materials
+= Sauvegarde 3 : matériaux
+
+Save 3: potions
+= Sauvegarde 3 : potions
+
+Save 3: scrolls
+= Sauvegarde 3 : parchemins
+
+Save 3: characters
+= Sauvegarde 3 : personnages
+
+Save 3: skills
+= Sauvegarde 3 : compétences
+
+Save 4: materials
+= Sauvegarde 4 : matériaux
+
+Save 4: potions
+= Sauvegarde 4 : potions
+
+Save 4: scrolls
+= Sauvegarde 4 : parchemins
+
+Save 4: characters
+= Sauvegarde 4 : personnages
+
+Save 4: skills
+= Sauvegarde 4 : compétences
+
+Player 1: pockets
+= Joueur 1 : poches
+
+Player 2: pockets
+= Joueur 2 : poches
+
+Player 3: pockets
+= Joueur 3 : poches
+
+Player 4: pockets
+= Joueur 4 : poches
+
+Friendship with Player 1
+= Amitié avec le joueur 1
+
+Friendship with Player 2
+= Amitié avec le joueur 2
+
+Friendship with Player 3
+= Amitié avec le joueur 3
+
+Friendship with Player 4
+= Amitié avec le joueur 4
+
+Slot 1: vehicles
+= Emplacement 1 : véhicules
+
+Slot 1: scientists rescued
+= Emplacement 1 : scientifiques secourus
+
+Slot 1: levels
+= Emplacement 1 : niveaux
+
+Slot 1: spare equipment
+= Emplacement 1 : équipement de réserve
+
+Slot 2: vehicles
+= Emplacement 2 : véhicules
+
+Slot 2: scientists rescued
+= Emplacement 2 : scientifiques secourus
+
+Slot 2: levels
+= Emplacement 2 : niveaux
+
+Slot 2: spare equipment
+= Emplacement 2 : équipement de réserve
+
+Slot 3: vehicles
+= Emplacement 3 : véhicules
+
+Slot 3: scientists rescued
+= Emplacement 3 : scientifiques secourus
+
+Slot 3: levels
+= Emplacement 3 : niveaux
+
+Slot 4: vehicles
+= Emplacement 4 : véhicules
+
+Slot 4: scientists rescued
+= Emplacement 4 : scientifiques secourus
+
+Slot 4: levels
+= Emplacement 4 : niveaux
+
+The cartridge save (.sra) of an emulator, or its combined file (.srm).
+= La sauvegarde de cartouche (.sra) d'un émulateur ou son fichier combiné (.srm).
+
+Tricks learned
+= Figures apprises
+
+Time attack completed
+= Contre-la-montre terminé
+
+Trick attack completed
+= Défi de figures terminé
+
+Board
+= Planche
+
+Hundredths
+= Centièmes
+
+Contest
+= Concours
+
+Crystal Lake
+= Crystal Lake
+
+Air Make
+= Air Make
+
+Crystal Peak
+= Crystal Peak
+
+Half Pipe
+= Half-pipe
+
+Golden Forest
+= Golden Forest
+
+A Controller Pak file (.mpk or .n64).
+= Un fichier Controller Pak (.mpk ou .n64).
+
+Sets every material to 99, the most the party carries of one.
+= Met chaque matériau à 99, le maximum que le groupe porte de chacun.
+
+Diplomat
+= Diplomate
+
+Loremaster
+= Érudit
+
+Merchant
+= Marchand
+
+Troubadour
+= Troubadour
+
+Hafted
+= Armes à manche
+
+Pole
+= Armes d'hast
+
+A GameCube save (.gci) from Dolphin or a memory card.
+= Une sauvegarde GameCube (.gci) de Dolphin ou d'une carte mémoire.
+
+Bells
+= Clochettes
+
+Tank
+= Tank
+
+Tank HP
+= PV du tank
+
+Tank upgrades
+= Améliorations du tank
+
+A decrypted save file (Data0, Data1 or Data2).
+= Un fichier de sauvegarde déchiffré (Data0, Data1 ou Data2).
+
+Mini Medals
+= Mini-médailles
+
+Mini Medals found in total
+= Mini-médailles trouvées au total
+
+Mini Medals handed in
+= Mini-médailles remises
+
+Perfectionist's Pearls
+= Perles du perfectionniste
+
+Minikits found in each chapter
+= Minikits de chaque chapitre
+
+The main.sav of a Switch save dump.
+= Le main.sav d'une sauvegarde Switch extraite.
+
+HP Bananas
+= Bananes PV
+
+MP Candies
+= Bonbons PM
+
+Game Tickets
+= Tickets de jeu
+
+Miis rescued
+= Miis secourus
+
+Outing Tickets
+= Tickets de sortie
+
+Miis
+= Miis
+
+Cleric
+= Clerc
+
+Pop Star
+= Pop star
+
+Imp
+= Diablotin
+
+Princess
+= Princesse
+
+Flower
+= Fleur
+
+Cat
+= Chat
+
+Elf
+= Elfe
+
+Story development points
+= Points de développement de l'histoire
+
+Story players
+= Joueurs de l'histoire
+
+Puck control
+= Contrôle du palet
+
+Deking
+= Feintes
+
+Slap shot power
+= Puissance du lancer frappé
+
+Slap shot accuracy
+= Précision du lancer frappé
+
+Wrist shot power
+= Puissance du tir du poignet
+
+Wrist shot accuracy
+= Précision du tir du poignet
+
+Faceoffs
+= Mises au jeu
+
+Checking
+= Mises en échec
+
+Penalties
+= Pénalités
+
+Goalies
+= Gardiens
+
+Glove side high
+= Côté gant, haut
+
+Glove side low
+= Côté gant, bas
+
+Stick side high
+= Côté bâton, haut
+
+Stick side low
+= Côté bâton, bas
+
+Five hole
+= Entre les jambières
+
+Breakaway
+= Échappée
+
+Rebound control
+= Contrôle des rebonds
+
+Shot recovery
+= Replacement après un tir
+
+Poke check
+= Harponnage
+
+A decrypted save file (pm4_0.bin to pm4_2.bin).
+= Un fichier de sauvegarde déchiffré (pm4_0.bin à pm4_2.bin).
+
+Album pages
+= Pages de l'album
+
+Sticker
+= Autocollant
+
+A decrypted save file (save00.bin to save05.bin).
+= Un fichier de sauvegarde déchiffré (save00.bin à save05.bin).
+
+Skulltula Tokens
+= Symboles de Skulltula
+
+Medallions
+= Médaillons
+
+Other quest items
+= Autres objets de quête
+
+Boss Key
+= Grande clé
+
+Game screen: match race progress, courses, tricks, and the best times, scores and contest results
+= Écran de jeu : progression des courses, pistes, figures, et les meilleurs temps, scores et résultats de concours
+
+Game screen: gold, materials, potions and scrolls, and every character's attributes, skills and experience to spend
+= Écran de jeu : or, matériaux, potions et parchemins, ainsi que les attributs, compétences et l'expérience à dépenser de chaque personnage
+
+Game screen: each player's Bells, savings, loan and pockets, and how much every villager likes them
+= Écran de jeu : clochettes, économies, prêt et poches de chaque joueur, et à quel point chaque habitant l'apprécie
+
+Game screen: money, the medal of every level, vehicles and rescued scientists
+= Écran de jeu : argent, la médaille de chaque niveau, véhicules et scientifiques secourus
+
+Game screen: gold, the tank's HP and its upgrades
+= Écran de jeu : or, PV du tank et ses améliorations
+
+Game screen: gold, casino tokens, Mini Medals, and every character's level, experience, HP, MP and skill points
+= Écran de jeu : or, jetons de casino, mini-médailles, et niveau, expérience, PV, PM et points de compétence de chaque personnage
+
+Game screen: studs, and the minikits found in each chapter
+= Écran de jeu : studs et les minikits trouvés dans chaque chapitre
+
+Game screen: gold, bananas, candies, tickets, and every Mii's job, personality, job experience and boosts
+= Écran de jeu : or, bananes, bonbons, tickets, et métier, personnalité, expérience de métier et bonus de chaque Mii
+
+Game screen: development points, and the ratings, jersey number and weight of every player on both teams
+= Écran de jeu : points de développement, et les notes, le numéro et le poids de chaque joueur des deux équipes
+
+Game screen: the ratings, jersey number, height and weight of every skater and goalie in a roster file
+= Écran de jeu : les notes, le numéro, la taille et le poids de chaque patineur et gardien d'un fichier d'effectifs
+
+Game screen: Goth, spare equipment, and every character's level, experience, HP, stats, alignment and element
+= Écran de jeu : goth, équipement de réserve, et niveau, expérience, PV, caractéristiques, alignement et élément de chaque personnage
+
+Game screen: coins, HP, album pages, play time, and every sticker in the album
+= Écran de jeu : pièces, PV, pages de l'album, temps de jeu et chaque autocollant de l'album
+
+Game screen: hearts, rupees, magic, equipment, ammo and its limits, songs, medallions, and the map, compass and keys of every dungeon
+= Écran de jeu : cœurs, rubis, magie, équipement, munitions et leurs limites, chants, médaillons, et la carte, la boussole et les clés de chaque donjon
+
+The gamesave file of a Switch save dump.
+= Le fichier gamesave d'une sauvegarde Switch extraite.
+
+Drop rate
+= Taux de butin
+
+Sync rate
+= Taux de synchronisation
+
+Mastered pins
+= Pin's maîtrisés
+
+Player.sav has the money, food and treasures, Mii.sav the residents.
+= Player.sav contient l'argent, la nourriture et les trésors, Mii.sav les habitants.
+
+Money (hundredths)
+= Argent (centièmes)
+
+Fountain level
+= Niveau de la fontaine
+
+Wishes
+= Vœux
+
+Wishes come true
+= Vœux exaucés
+
+Level progress (%)
+= Progression du niveau (%)
+
+Activeness
+= Activité
+
+Audaciousness
+= Audace
+
+Gaiety
+= Gaieté
+
+Sociability
+= Sociabilité
+
+Common sense
+= Bon sens
+
+Game screen: yen, level, experience, difficulty, the characters' stats and how many of each mastered pin you have
+= Écran de jeu : yens, niveau, expérience, difficulté, les caractéristiques des personnages et le nombre de chaque pin's maîtrisé
+
+Game screen: money, every food and treasure, and each Mii's level progress, bond, fullness and personality
+= Écran de jeu : argent, chaque aliment et trésor, et la progression de niveau, le lien, la satiété et la personnalité de chaque Mii
+
+<ROM name>.sra or .srm
+= <nom de la ROM>.sra ou .srm
+
+Player.sav and Mii.sav (title id 010051F0207B2000)
+= Player.sav et Mii.sav (title id 010051F0207B2000)
+
+gamesave (title id 01001C1009892000)
+= gamesave (title id 01001C1009892000)
+
+main.sav (title id 01003DA010E8A000)
+= main.sav (title id 01003DA010E8A000)
+
+Game screen: for each slot and for Mario and Luigi the Star Bits, deaths, the Hungry Lumas and every Power Star by portal. A ticked Power Star marks its mission as played too
+= Écran de jeu : pour chaque emplacement et pour Mario et Luigi les morceaux d'étoile, morts, les Lumas affamés et chaque Étoile de puissance par portail. Une Étoile de puissance cochée marque aussi sa mission comme jouée
+
+Game screen: for each slot the lives, Star Bits, coins, deaths, the Hungry Lumas, the Power Star gates, and every Power Star and Comet Medal by world. A new Power Star marks the world map as unlocked too
+= Écran de jeu : pour chaque emplacement les vies, morceaux d'étoile, pièces, morts, les Lumas affamés, les portes d'Étoiles de puissance, et chaque Étoile de puissance et médaille comète par monde. Avec une nouvelle Étoile de puissance, la carte du monde est aussi marquée comme débloquée
+
+The Switch version of Super Mario Galaxy. Per slot and for Mario and Luigi: Star Bits, deaths, the Hungry Lumas and every Power Star by portal.
+= La version Switch de Super Mario Galaxy. Par emplacement et pour Mario et Luigi : morceaux d'étoile, morts, les Lumas affamés et chaque Étoile de puissance par portail.
+
+The Switch version of Super Mario Galaxy 2. Per slot: lives, Star Bits, coins, deaths, the Hungry Lumas, the Power Star gates, and every Power Star and Comet Medal by world.
+= La version Switch de Super Mario Galaxy 2. Par emplacement : vies, morceaux d'étoile, pièces, morts, les Lumas affamés, les portes d'Étoiles de puissance, et chaque Étoile de puissance et médaille comète par monde.
+
+GameData.bin (title id 010099C022B96000)
+= GameData.bin (title id 010099C022B96000)
+
+GameData.bin (title id 0100FD8022DAA000)
+= GameData.bin (title id 0100FD8022DAA000)
+
+Game screen: rupees, keys, bombs, heart containers, equipment, and the map, compass and Triforce piece of every level
+= Écran de jeu : rubis, clés, bombes, réceptacles de cœur, équipement, ainsi que la carte, la boussole et le fragment de Triforce de chaque niveau
+
+An NES save from an emulator or a cartridge.
+= Une sauvegarde NES d'un émulateur ou d'une cartouche.
+
+Bomb capacity
+= Capacité de bombes
+
+Play count
+= Compteur de parties
+
+Triforce piece
+= Fragment de Triforce
+
+# src/fmt/pc/the_surge.rs
+
+autosave0.sav and its neighbours from Steam\\userdata\\<account>\\378540\\remote. Your tech scrap, and the upgrade materials you hold. Close the game first.
+= autosave0.sav et ses voisins dans Steam\userdata\<account>\378540\remote. Votre ferraille technologique et les matériaux d'amélioration que vous avez. Fermez d'abord le jeu.
+
+autosave0.sav and its neighbours from Steam\\userdata\\<account>\\644830\\remote. Your tech scrap. Close the game first.
+= autosave0.sav et ses voisins dans Steam\userdata\<account>\644830\remote. Votre ferraille technologique. Fermez d'abord le jeu.
+
+Core level
+= Niveau du noyau
+
+Tech scrap carried
+= Ferraille technologique sur vous
+
+Tech scrap banked
+= Ferraille technologique en banque
+
+Tier 1
+= Niveau 1
+
+Tier 2
+= Niveau 2
+
+Tier 3
+= Niveau 3
+
+Tier 4
+= Niveau 4
+
+Tier 5
+= Niveau 5
+
+Tier 6
+= Niveau 6
+
+Tier 7
+= Niveau 7
+
+Tier 8
+= Niveau 8
+
+Tier 9
+= Niveau 9
+
+Tier 10
+= Niveau 10
+
+Game screen: tech scrap. Core level and upgrade materials are shown
+= Écran de jeu : ferraille technologique. Le niveau du noyau et les matériaux d'amélioration sont affichés
+
+Game screen: tech scrap. Core level is shown
+= Écran de jeu : ferraille technologique. Le niveau du noyau est affiché
+
+# src/fmt/pc/pvz_replanted.rs
+
+0.pb.dat from %LOCALAPPDATA%\\PopCap Games\\PvZ Replanted\\<Steam id>. Money, the Adventure level, game modes and Crazy Dave's shop. Close the game first.
+= 0.pb.dat dans %LOCALAPPDATA%\PopCap Games\PvZ Replanted\<Steam id>. Argent, niveau du mode Aventure, modes de jeu et magasin de Crazy Dave. Fermez d'abord le jeu.
+
+Zen Garden plants
+= Plantes du jardin zen
+
+Mini-games unlocked
+= Mini-jeux débloqués
+
+Puzzle mode unlocked
+= Mode Puzzle débloqué
+
+Survival mode unlocked
+= Mode Survie débloqué
+
+Crazy Dave's shop
+= Magasin de Crazy Dave
+
+Game screen: money, Adventure level and completions, game modes and Crazy Dave's shop
+= Écran de jeu : argent, niveau et fins du mode Aventure, modes de jeu et magasin de Crazy Dave
+
+# src/fmt/pc/darkness2.rs
+
+CONTINUE.SAV from %APPDATA%\\DarknessII\\<Steam id>. The essence you can spend at a talent shrine. Close the game first.
+= CONTINUE.SAV dans %APPDATA%\DarknessII\<Steam id>. L'essence que vous pouvez dépenser à un autel de talents. Fermez d'abord le jeu.
+
+Jackie
+= Jackie
+
+Essence to spend
+= Essence à dépenser
+
+Talents bought
+= Talents achetés
+
+Darkness guns
+= Armes des Ténèbres
+
+Game screen: essence to spend. Talents and ammo are shown
+= Écran de jeu : essence à dépenser. Les talents et les munitions sont affichés
+
+# src/fmt/pc/blood_knights.rs
+
+autosave0.sav and its neighbours from Documents\\BloodKnights\\save. Your gold. Close the game first.
+= autosave0.sav et ses voisins dans Documents\BloodKnights\save. Votre or. Fermez d'abord le jeu.
+
+# src/fmt/onimusha2.rs
+
+data001Slot.bin in Steam\\userdata\\<account>\\3046600\\remote\\win64_save, which holds all save slots. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Money, souls and the counts of items, ammunition and gifts in every used slot. Close the game and turn Steam Cloud off for it first.
+= data001Slot.bin dans Steam\userdata\<account>\3046600\remote\win64_save, qui contient tous les emplacements. La clé propre à la sauvegarde l'ouvre et sa somme de contrôle est refaite à l'enregistrement ; elle reste liée au compte qui l'a créée. Argent, âmes et quantités d'objets, de munitions et de cadeaux de chaque emplacement utilisé. Fermez d'abord le jeu et désactivez Steam Cloud pour lui.
+
+Slot 17
+= Emplacement 17
+
+Slot 18
+= Emplacement 18
+
+Slot 19
+= Emplacement 19
+
+Slot 20
+= Emplacement 20
+
+Slot 9: items
+= Emplacement 9 : objets
+
+Slot 10: items
+= Emplacement 10 : objets
+
+Slot 11: items
+= Emplacement 11 : objets
+
+Slot 12: items
+= Emplacement 12 : objets
+
+Slot 13: items
+= Emplacement 13 : objets
+
+Slot 14: items
+= Emplacement 14 : objets
+
+Slot 15: items
+= Emplacement 15 : objets
+
+Slot 16: items
+= Emplacement 16 : objets
+
+Slot 17: items
+= Emplacement 17 : objets
+
+Slot 18: items
+= Emplacement 18 : objets
+
+Slot 19: items
+= Emplacement 19 : objets
+
+Slot 20: items
+= Emplacement 20 : objets
+
+Game screen: money, souls, items, ammunition and gifts in every slot
+= Écran de jeu : argent, âmes, objets, munitions et cadeaux de chaque emplacement

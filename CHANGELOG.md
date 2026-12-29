@@ -7,6 +7,43 @@
 - New game: Papa's restaurant games (tips, tickets, rank and day in the exported save file).
 - New game: Jacksmith (money, score, rank and day in the exported save file).
 - New game: Moon Sweepers (dollars).
+- New game: Baten Kaitos I & II HD Remaster (money and the level, HP and stats of all six characters of the first game).
+- New game: Dungeon Keeper, with Deeper Dungeons (gold, and the rooms, spells, traps and doors you can use).
+- New game: Yo-kai Watch 2 for the 3DS (money, the level of each Yo-kai, items and equipment).
+- New game: Yo-kai Watch for the 3DS (money, the level of each Yo-kai, items and equipment).
+- New game: Shin Megami Tensei IV for the 3DS (Macca, App Points, and the stats and skills of Flynn and his demons).
+- New game: Pro Evolution Soccer 6 (the option file: every player's abilities, age and height).
+- New games: 22 more Nancy Drew games, from The Final Scene to Sea of Darkness (solved puzzles; money, tasks and phone where the game has them).
+- New game: The Surge (tech scrap).
+- New game: The Surge 2 (tech scrap).
+- New game: Onimusha 2: Samurai's Destiny (2025) (money, souls, items, ammunition and gifts in every slot).
+- New game: Plants vs. Zombies: Replanted (money, the Adventure level, game modes and Crazy Dave's shop).
+- New game: The Darkness II (essence).
+- New game: Blood Knights (gold).
+- New game: Dark Souls II, the original release (DARKSII0000.sl2) (the same screen as Scholar of the First Sin).
+- New game: Super Mario Galaxy 2 (Switch) (for each slot the lives, Star Bits, coins, deaths, the Hungry Lumas, the Power Star gates, and every Power Star and Comet Medal by world).
+- New game: Super Mario Galaxy (Switch) (for each slot and for Mario and Luigi the Star Bits, deaths, the Hungry Lumas and every Power Star by portal).
+- New game: The Legend of Zelda (NES, emulator saves) (rupees, keys, bombs, heart containers, equipment, and the map, compass and Triforce piece of every level).
+- New game: Tomodachi Life: Living the Dream (Switch) (money, every food and treasure, and each Mii's level progress, bond, fullness and personality).
+- New game: The World Ends with You: Final Remix (Switch) (yen, level, experience, difficulty, the characters' stats and how many of each mastered pin you have).
+- New game: Aidyn Chronicles: The First Mage (N64, emulator saves) (gold, materials, potions and scrolls, and every character's attributes, skills and experience to spend).
+- New game: Dragon Quest XI (3DS, decrypted saves) (gold, casino tokens, Mini Medals, and every character's level, experience, HP, MP and skill points).
+- New game: Miitopia (Switch) (gold, bananas, candies, tickets, and every Mii's job, personality, job experience and boosts).
+- New game: Paper Mario: Sticker Star (3DS, decrypted saves) (coins, HP, album pages, play time, and every sticker in the album).
+- New game: Animal Crossing (GameCube) (each player's Bells, savings, loan and pockets, and how much every villager likes them).
+- New game: The Legend of Zelda: Ocarina of Time 3D (3DS, decrypted saves) (hearts, rupees, magic, equipment, ammo and its limits, songs, medallions, and the map, compass and keys of every dungeon).
+- New game: NHL 07 (PlayStation 2) (the ratings, jersey number, height and weight of every skater and goalie in a roster file).
+- New game: NHL 06 (PlayStation 2) (the ratings, jersey number, height and weight of every skater and goalie in a roster file).
+- New game: NFL Street 2 (PlayStation 2) (development points, and the ratings, jersey number and weight of every player on both teams).
+- New game: LEGO Star Wars: The Video Game (PlayStation 2) (studs, and the minikits found in each chapter).
+- New game: Dragon Quest Heroes: Rocket Slime (DS, emulator saves) (gold, the tank's HP and its upgrades).
+- New game: 1080° Snowboarding (N64, emulator saves) (match race progress, courses, tricks, and the best times, scores and contest results).
+- New game: Blast Corps (N64, emulator saves) (money, the medal of every level, vehicles and rescued scientists).
+- New game: Ogre Battle 64 (N64, emulator saves) (Goth, spare equipment, and every character's level, experience, HP, stats, alignment and element).
+- New game: Devil Kings for the PlayStation 2 (levels, experience and weapons of the characters, items and unlocks; Sengoku Basara saves too).
+- New game: Genji: Dawn of the Samurai for the PlayStation 2 (money, essence, experience and item counts).
+- New game: Global Defence Force for the PlayStation 2 (armor, cleared missions and weapons; Chikyuu Boueigun 2 saves too).
+- New game: Dungeon Master for the Amiga and Atari ST (health, food, statistics and skills of the champions).
 - New game: Pokémon Box Ruby & Sapphire (GameCube): every Pokémon in the boxes.
 - New game: Donkey Konga (GameCube) (coins).
 - New game: The Polar Express (GameCube) (coins and lives).
@@ -63,11 +100,19 @@
 - New game: Armored Core 2 (PlayStation 2) (credits, arena rank, and sorties and arena victories).
 - New game: Armored Core 2: Another Age (PlayStation 2) (credits and sorties).
 - New game: Armored Core: Master of Arena (PlayStation) (credits).
+- New game: Azure Dreams (PlayStation) (money).
+- New game: Blue Dragon: Awakened Shadow (DS) (gold).
+- New game: Breath of Fire (SNES) (gold and every character's level, HP and AP).
 - New game: Breath of Fire: Dragon Quarter (PlayStation 2) (zenny, party experience, the D-Counter, and the level and stats of every character).
 - New game: Bujingai: The Forsaken City (PlayStation 2) (the level of Lau Wong's swords, health, spells and defense).
 - New game: Cool Boarders 2001 (PlayStation 2) (the speed, jumping, strength and stamina of every rider).
 - New game: Crash Bandicoot 2: Cortex Strikes Back (PlayStation) (the lives of each slot).
 - New game: Dance Dance Revolution SuperNOVA (PlayStation 2) (the shop points).
+- New game: Doraemon: The Revenge of Giga Zombie (NES) (gold and every character's level and HP).
+- New game: Dragon Quest IV: Chapters of the Chosen (DS) (every character's level, HP and MP).
+- New game: Dragon Warrior (NES) (gold, experience, HP, MP, herbs, keys, items and equipment).
+- New game: Dragon Warrior II (NES) (every character's level, HP, MP, stats and items).
+- New game: EarthBound (SNES) (money, the bank and every character's level, HP, PP and stats).
 - New game: Fatal Frame II: Crimson Butterfly (PlayStation 2) (the notebooks, old books, photos and maps found).
 - New game: Guitar Hero (PlayStation 2) (the cash of each difficulty, and the best score and stars of every song).
 - New game: Guitar Hero II (PlayStation 2) (the band's cash and the best score of every song on each difficulty).
@@ -75,11 +120,18 @@
 - New game: Kingdom Hearts Re:coded (DS, emulator saves) (munny and Bug:Removers).
 - New game: Klonoa 2: Lunatea's Veil (PlayStation 2) (the Phantomile stones and dolls of every vision).
 - New game: Kurukuru Kururin (GBA, emulator saves) (the rank, difficulty, extra levels, and the shape and paint of the Helirin).
+- New game: Lagoon (SNES) (gold, level, experience, HP, MP, strength and defense).
 - New game: Lara Croft and the Guardian of Light (levels, weapons, artifacts and relics).
 - New game: Dynasty Warriors 3: Xtreme Legends for the PlayStation 2 (items).
 - New game: Dynasty Warriors 4: Xtreme Legends for the PlayStation 2 (every officer's stats and points, weapon experience, items, gold, bodyguard points).
 - New game: Dynasty Warriors 5: Empires for the PlayStation 2 (items and stats of the officers you created).
 - New game: Dynasty Warriors 5: Xtreme Legends for the PlayStation 2 (every officer's stats and points, items).
+- New game: Lost in Blue (DS) (both survivors' health, stamina, water and food).
+- New game: Resident Evil Survivor (PlayStation) (the weapons and ammunition carried).
+- New game: Secret of Evermore (SNES) (all four currencies, every character's level, experience and HP, items, weapons, alchemy, charms, and a Max crafting materials button for the ingredients).
+- New game: Secret of the Stars (SNES) (gold and every character's level, HP and MP).
+- New game: Soul Blazer (SNES) (gems and HP).
+- New game: Terranigma (SNES) (gems, level, HP, strength, defense and luck).
 - New game: Way of the Samurai 2 for the PlayStation 2 (money, samurai points, weapon stats and items).
 - New game: Rygar: The Legendary Adventure for the PlayStation 2 (life and stats, tablets and scrolls).
 - New game: MediEvil for the PlayStation (gold, health, weapons and shields).
