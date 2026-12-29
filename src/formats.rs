@@ -3184,7 +3184,9 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
         return Some((Layer::Es3 { password, iv }, plain));
     }
     if let Some((w, plain)) = fmt::keyed::open(data) {
-        ctx.hint = Some(crate::i18n::trf("{0} save: decrypted for you and encrypted again on save.", &[&w.game()]));
+        if w != fmt::keyed::Wrap::AdamsVenture {
+            ctx.hint = Some(crate::i18n::trf("{0} save: decrypted for you and encrypted again on save.", &[&w.game()]));
+        }
         return Some((Layer::Keyed(w), plain));
     }
     if let Some((k, plain)) = peel_known_xor(data, json) {
