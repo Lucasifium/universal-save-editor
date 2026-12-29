@@ -1,0 +1,17 @@
+name = "A Juggler's Tale"
+tab = "Progress"
+accent = [190, 90, 70]
+kind = "Unreal Engine save (BPS_ajugglerstale_C)"
+markers = ["/chapter", "/unlockChapter", "/unlockID"]
+subtitle = "saveslot.sav. Close the game first."
+tiles = [
+    ["Chapter", "/chapter"],
+    ["Unlocked chapters", "/unlockChapter"],
+]
+
+[[sections]]
+title = "Progress"
+rows = [
+    ["Chapter", "/chapter"],
+    ["Unlocked chapters", "/unlockChapter"],
+]
