@@ -9,15 +9,22 @@
 //! as `e0|high nibble` and three more bytes). Only that table is edited, and only when every
 //! amount uses that four-byte form, so nothing in the file changes size. Everything else is
 //! copied byte for byte.
+//!
+//! The second game keeps no such table. Its `careerdb` is one table of named values: a type byte
+//! before each (5 a float, 6 a whole number of eight bytes, 7 a table and how many pairs follow,
+//! 8 text and its length, 10 yes or no, 11 a short number, 12 and 13 two or three floats), all
+//! big-endian. Every park has its money and its genomes there.
 
-use crate::tree::{int_in, Backend, TreeDoc};
+use super::fields::{Builder, Checksum, Kind};
+use super::uprops::spaced;
+use crate::tree::{int_in, unique_key, Backend, TreeDoc};
 use serde_json::{Map, Value};
 use std::collections::HashMap;
-use std::io::Read;
 use super::bytes::{size16_at, size_at};
 use super::zlib::deflate;
 
 pub const KIND: &str = "Jurassic World Evolution career";
+pub const KIND_2: &str = "Jurassic World Evolution 2 career";
 /// All the 28 bits hold: a career's own money history runs past 100,000,000.
 const MAX_MONEY: i128 = 0x0FFF_FFFF;
 
@@ -76,15 +83,14 @@ fn entries(d: &[u8]) -> Option<(Vec<Entry>, usize)> {
     (c == e).then_some((out, e))
 }
 
+/// The largest entry of a public save is a few megabytes.
+const MOST_BYTES: usize = 256 << 20;
+
 fn read(d: &[u8], e: &Entry) -> Option<Vec<u8>> {
     let data = &d[e.start + e.header_len..e.end];
     match e.method {
         0 => Some(data.to_vec()),
-        _ => {
-            let mut v = Vec::new();
-            flate2::read::DeflateDecoder::new(data).read_to_end(&mut v).ok()?;
-            Some(v)
-        }
+        _ => super::zlib::inflate_up_to(data, MOST_BYTES),
     }
 }
 
@@ -156,6 +162,47 @@ pub fn looks(d: &[u8]) -> bool {
     has("careerc") && has("careerdb") && has("metadata") && es.iter().any(|e| e.name.starts_with("island"))
 }
 
+/// The save with the entry `ci` holding `body`, its sums written again.
+fn replace(d: &[u8], es: &[Entry], eocd: usize, ci: usize, mut body: Vec<u8>) -> Result<Vec<u8>, String> {
+    let crc = cobra_crc(&body[16..]);
+    body[4..8].copy_from_slice(&crc.to_be_bytes());
+    let packed = deflate(&body, 6);
+    let zip_crc = !super::crc32_raw(!0, &body);
+
+    let mut out = Vec::with_capacity(d.len() + 64);
+    let mut starts = Vec::new();
+    for (i, e) in es.iter().enumerate() {
+        starts.push(out.len());
+        if i == ci {
+            let mut h = d[e.start..e.start + e.header_len].to_vec();
+            h[8..10].copy_from_slice(&8u16.to_le_bytes());
+            h[14..18].copy_from_slice(&zip_crc.to_le_bytes());
+            h[18..22].copy_from_slice(&(packed.len() as u32).to_le_bytes());
+            h[22..26].copy_from_slice(&(body.len() as u32).to_le_bytes());
+            out.extend_from_slice(&h);
+            out.extend_from_slice(&packed);
+        } else {
+            out.extend_from_slice(&d[e.start..e.end]);
+        }
+    }
+    let new_cd = out.len();
+    for (i, e) in es.iter().enumerate() {
+        let mut c = d[e.central..e.central + e.central_len].to_vec();
+        if i == ci {
+            c[10..12].copy_from_slice(&8u16.to_le_bytes());
+            c[16..20].copy_from_slice(&zip_crc.to_le_bytes());
+            c[20..24].copy_from_slice(&(packed.len() as u32).to_le_bytes());
+            c[24..28].copy_from_slice(&(body.len() as u32).to_le_bytes());
+        }
+        c[42..46].copy_from_slice(&(starts[i] as u32).to_le_bytes());
+        out.extend_from_slice(&c);
+    }
+    let mut tail = d[eocd..].to_vec();
+    tail[16..20].copy_from_slice(&(new_cd as u32).to_le_bytes());
+    out.extend_from_slice(&tail);
+    Ok(out)
+}
+
 #[derive(Clone, Debug)]
 struct Jwe {
     raw: Vec<u8>,
@@ -177,43 +224,7 @@ impl Backend for Jwe {
             let p = self.offsets[*leaf];
             body[p..p + 4].copy_from_slice(&(n | 0xe000_0000).to_be_bytes());
         }
-        let crc = cobra_crc(&body[16..]);
-        body[4..8].copy_from_slice(&crc.to_be_bytes());
-        let packed = deflate(&body, 6);
-        let zip_crc = !super::crc32_raw(!0, &body);
-
-        let mut out = Vec::with_capacity(d.len() + 64);
-        let mut starts = Vec::new();
-        for (i, e) in es.iter().enumerate() {
-            starts.push(out.len());
-            if i == ci {
-                let mut h = d[e.start..e.start + e.header_len].to_vec();
-                h[8..10].copy_from_slice(&8u16.to_le_bytes());
-                h[14..18].copy_from_slice(&zip_crc.to_le_bytes());
-                h[18..22].copy_from_slice(&(packed.len() as u32).to_le_bytes());
-                h[22..26].copy_from_slice(&(body.len() as u32).to_le_bytes());
-                out.extend_from_slice(&h);
-                out.extend_from_slice(&packed);
-            } else {
-                out.extend_from_slice(&d[e.start..e.end]);
-            }
-        }
-        let new_cd = out.len();
-        for (i, e) in es.iter().enumerate() {
-            let mut c = d[e.central..e.central + e.central_len].to_vec();
-            if i == ci {
-                c[10..12].copy_from_slice(&8u16.to_le_bytes());
-                c[16..20].copy_from_slice(&zip_crc.to_le_bytes());
-                c[20..24].copy_from_slice(&(packed.len() as u32).to_le_bytes());
-                c[24..28].copy_from_slice(&(body.len() as u32).to_le_bytes());
-            }
-            c[42..46].copy_from_slice(&(starts[i] as u32).to_le_bytes());
-            out.extend_from_slice(&c);
-        }
-        let mut tail = d[eocd..].to_vec();
-        tail[16..20].copy_from_slice(&(new_cd as u32).to_le_bytes());
-        out.extend_from_slice(&tail);
-        Ok(out)
+        replace(d, &es, eocd, ci, body)
     }
 
     fn check(&self, _leaf: usize, v: &Value) -> Result<(), String> {
@@ -260,8 +271,186 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
         root.insert("Money".into(), Value::Object(mo));
     }
+    if editable.is_empty() {
+        if let Some(doc) = get("careerdb").filter(|c| cobra_ok(c)).and_then(|db| second(d, &db, &root)) {
+            return Ok(doc);
+        }
+    }
     let note = crate::i18n::tx("Close the game first. Each island's money is the amount the career keeps for it; the game may still show the island's own balance when you open it.");
     Ok(TreeDoc::new(Value::Object(root), editable, KIND, Box::new(Jwe { raw: d.to_vec(), offsets })).with_note(note))
+}
+
+// ---- Jurassic World Evolution 2 ----
+
+/// The most a public save holds comes close to this.
+const MOST_CASH: i64 = 999_999_999;
+
+/// A value of `careerdb` and where it stands.
+enum Db {
+    Whole(usize),
+    Float(usize),
+    Bool(usize),
+    Table(Vec<(String, Db)>),
+    Other,
+}
+
+impl Db {
+    fn get(&self, name: &str) -> Option<&Db> {
+        match self {
+            Db::Table(rows) => rows.iter().find(|r| r.0 == name).map(|r| &r.1),
+            _ => None,
+        }
+    }
+
+    fn rows(&self) -> &[(String, Db)] {
+        match self {
+            Db::Table(rows) => rows,
+            _ => &[],
+        }
+    }
+}
+
+fn be32(d: &[u8], at: usize) -> Option<usize> {
+    Some(u32::from_be_bytes(d.get(at..at + 4)?.try_into().ok()?) as usize)
+}
+
+/// A table's pairs from its count on, and where they end.
+fn table(d: &[u8], at: usize, depth: u8) -> Option<(Db, usize)> {
+    let n = be32(d, at)?;
+    let mut p = at + 4;
+    // Every pair takes four bytes at least.
+    (depth < 40 && n <= d.len() / 4).then_some(())?;
+    let mut rows = vec![];
+    for _ in 0..n {
+        let key = match *d.get(p)? {
+            8 => {
+                let len = usize::from(u16::from_be_bytes(d.get(p + 1..p + 3)?.try_into().ok()?));
+                let key = String::from_utf8_lossy(d.get(p + 3..p + 3 + len)?).into_owned();
+                p += 3 + len;
+                key
+            }
+            11 => {
+                p += 3;
+                String::new()
+            }
+            6 => {
+                p += 9;
+                String::new()
+            }
+            _ => return None,
+        };
+        let v = p + 1;
+        let (value, end) = match *d.get(p)? {
+            5 => (Db::Float(v), v + 4),
+            6 => (Db::Whole(v), v + 8),
+            7 => table(d, v, depth + 1)?,
+            8 => (Db::Other, v + 2 + usize::from(u16::from_be_bytes(d.get(v..v + 2)?.try_into().ok()?))),
+            10 => (Db::Bool(v), v + 1),
+            11 => (Db::Other, v + 2),
+            12 => (Db::Other, v + 8),
+            13 => (Db::Other, v + 12),
+            _ => return None,
+        };
+        (end <= d.len()).then_some(())?;
+        rows.push((key, value));
+        p = end;
+    }
+    Some((Db::Table(rows), p))
+}
+
+/// The whole of `careerdb`, which its one table fills.
+fn database(db: &[u8]) -> Option<Db> {
+    table(db, 16, 0).filter(|(_, end)| *end == db.len()).map(|t| t.0)
+}
+
+/// Where a genome's percentage and its mark of being there stand, and the kind of the first.
+fn genome(g: &Db) -> Option<(usize, Kind, usize)> {
+    let Some(Db::Bool(there)) = g.get("bExists") else { return None };
+    match g.get("nPercentage")? {
+        Db::Whole(at) => Some((*at, Kind::I64, *there)),
+        Db::Float(at) => Some((*at, Kind::F32, *there)),
+        _ => None,
+    }
+}
+
+/// Every park of the save, by name.
+fn parks(db: &Db) -> Vec<(String, &Db)> {
+    db.get("_tIslands").map_or(&[][..], Db::rows).iter().map(|(id, p)| (park_name(id), p)).collect()
+}
+
+/// "Campaign_10_Malta_03" is "Malta 3": the kind of game and its number say nothing more.
+fn park_name(id: &str) -> String {
+    let words: Vec<&str> = id.split('_').collect();
+    let skip = if words.len() > 2 && words[1].parse::<u8>().is_ok() { 2 } else { 0 };
+    words[skip..].iter().map(|w| w.trim_start_matches('0')).collect::<Vec<_>>().join(" ")
+}
+
+fn second(file: &[u8], d: &[u8], career: &Map<String, Value>) -> Option<TreeDoc> {
+    let db = database(d)?;
+    let mut b = Builder::new(d);
+    b.big_endian = true;
+    if let Some(Value::Object(c)) = career.get("Career") {
+        for (k, v) in c {
+            b.info(&["Career", k], v.clone());
+        }
+    }
+    let visited = |p: &Db| matches!(p.get("Visited"), Some(Db::Bool(at)) if d[*at] != 0);
+    let mut used = Map::new();
+    let mut all: Vec<_> = parks(&db).into_iter().filter(|(_, p)| visited(p)).collect();
+    for (name, _) in &mut all {
+        *name = unique_key(&used, name);
+        used.insert(name.clone(), Value::Null);
+    }
+    for (name, park) in &all {
+        if let Some(Db::Whole(at)) = park.get("CurrentCash") {
+            b.ranged(&["Parks", name, "Money"], *at, Kind::I64, 0, MOST_CASH);
+        }
+        if let Some(Db::Float(at)) = park.get("CurrentIslandRating") {
+            let share = f32::from_be_bytes(d[*at..*at + 4].try_into().ok()?);
+            b.info(&["Parks", name, "Rating (%)"], (f64::from(share) * 100.0).round() as i64);
+        }
+        for (key, label) in [("CurrentGuestCount", "Guests"), ("CurrentAppeal", "Appeal"), ("CurrentProfit", "Profit")] {
+            if let Some(Db::Whole(at)) = park.get(key) {
+                b.info(&["Parks", name, label], i64::from_be_bytes(d[*at..*at + 8].try_into().ok()?));
+            }
+        }
+        for (id, g) in park.get("GenomeLibrary").map_or(&[][..], Db::rows) {
+            let Some((at, kind, _)) = genome(g).filter(|_| !id.is_empty()) else { continue };
+            let species = if all.len() == 1 { spaced(id) } else { format!("{name}: {}", spaced(id)) };
+            b.ranged(&["Genomes", &species], at, kind, 0, 100);
+        }
+    }
+    if all.is_empty() {
+        return None;
+    }
+    b.inside(file, |file, db| {
+        let put = || {
+            let (es, eocd) = entries(file)?;
+            let i = es.iter().position(|e| e.name == "careerdb")?;
+            // A save with nothing changed stays as the game packed it.
+            if read(file, &es[i]).as_deref() == Some(db) {
+                return Some(file.to_vec());
+            }
+            replace(file, &es, eocd, i, db.to_vec()).ok()
+        };
+        put().unwrap_or_else(|| file.to_vec())
+    });
+    Some(b.finish(KIND_2, Checksum::Touched(mark_genomes)))
+}
+
+/// A genome is there as soon as some of it is known, and the other way round.
+fn mark_genomes(d: &mut Vec<u8>, touched: &[usize]) {
+    let marks: Vec<(usize, bool)> = database(d)
+        .iter()
+        .flat_map(parks)
+        .flat_map(|(_, p)| p.get("GenomeLibrary").map_or(&[][..], Db::rows))
+        .filter_map(|(_, g)| genome(g))
+        .filter(|(at, ..)| touched.contains(at))
+        .map(|(at, kind, there)| (there, d[at..at + kind.size()].iter().any(|b| *b != 0)))
+        .collect();
+    for (at, there) in marks {
+        d[at] = u8::from(there);
+    }
 }
 
 #[cfg(test)]
@@ -358,6 +547,67 @@ mod tests {
         }
         let careerc = read(&out, &b[2]).unwrap();
         assert!(cobra_ok(&careerc), "header sum rewritten");
+    }
+
+    fn text(t: &str) -> Vec<u8> {
+        [&[8][..], &(t.len() as u16).to_be_bytes(), t.as_bytes()].concat()
+    }
+
+    fn table(rows: &[(&str, Vec<u8>)]) -> Vec<u8> {
+        let rows_: Vec<u8> = rows.iter().flat_map(|(k, v)| [text(k), v.clone()].concat()).collect();
+        [&[7][..], &(rows.len() as u32).to_be_bytes(), &rows_].concat()
+    }
+
+    fn whole(n: i64) -> Vec<u8> {
+        [&[6][..], &n.to_be_bytes()].concat()
+    }
+
+    fn save_2() -> Vec<u8> {
+        let float = |f: f32| [&[5][..], &f.to_be_bytes()].concat();
+        let genome = |there: u8, f: f32| table(&[("bExists", vec![10, there]), ("nPercentage", float(f)), ("tAssignedMods", [&[7, 0, 0, 0, 1, 11, 0, 6][..], &whole(4)].concat())]);
+        let park = |seen: u8, cash: i64| {
+            table(&[
+                ("Visited", vec![10, seen]),
+                ("CurrentCash", whole(cash)),
+                ("CurrentIslandRating", float(0.58)),
+                ("CurrentGuestCount", whole(1653)),
+                ("GenomeLibrary", table(&[("TyrannosaurusRex", genome(1, 48.0)), ("Maiasaura", genome(0, 0.0))])),
+                ("vPos", [&[13][..], &[0; 12]].concat()),
+            ])
+        };
+        let db = table(&[("sCareerID", text("Classic")), ("_tIslands", table(&[("Classic_02_Desert", park(1, 13_662_472)), ("Later", park(0, 0))]))]);
+        zip(&[("careerc", cobra(b"CobraSav\x03\x04")), ("careerdb", cobra(&db[1..])), ("metadata", cobra(br#"{"career":"Classic","playtime":{"hours":18,"mins":5}}"#)), ("island1", cobra(b"island"))])
+    }
+
+    #[test]
+    fn the_second_game_keeps_money_and_genomes_per_park() {
+        let d = save_2();
+        let mut doc = parse(&d).unwrap();
+        assert_eq!(doc.kind_name, KIND_2);
+        assert_eq!(doc.to_bytes().unwrap(), d);
+        let at = |doc: &TreeDoc, p: &str| doc.view.pointer(p).cloned().unwrap_or_default();
+        assert_eq!(at(&doc, "/Parks/Desert/Money"), 13_662_472);
+        assert_eq!(at(&doc, "/Parks/Desert/Rating (%)"), 58);
+        assert_eq!(at(&doc, "/Parks").as_object().unwrap().len(), 1);
+        assert_eq!(at(&doc, "/Genomes/Tyrannosaurus Rex").as_f64(), Some(48.0));
+        assert!(doc.set("/Genomes/Maiasaura", 101.into()).is_err());
+        doc.set("/Genomes/Maiasaura", 100.into()).unwrap();
+        doc.set("/Genomes/Tyrannosaurus Rex", 0.into()).unwrap();
+        doc.set("/Parks/Desert/Money", 5.into()).unwrap();
+        let out = doc.to_bytes().unwrap();
+        let again = parse(&out).unwrap();
+        assert_eq!(at(&again, "/Parks/Desert/Money"), 5);
+        assert_eq!(at(&again, "/Genomes/Maiasaura").as_f64(), Some(100.0));
+        let (es, _) = entries(&out).unwrap();
+        let db = read(&out, &es[1]).unwrap();
+        assert!(cobra_ok(&db));
+        let all = database(&db).unwrap();
+        let marks: Vec<u8> = parks(&all)[0].1.get("GenomeLibrary").unwrap().rows().iter().map(|(_, g)| db[genome(g).unwrap().2]).collect();
+        assert_eq!(marks, [0, 1]);
+        for n in 0..db.len() {
+            assert!(database(&db[..n]).is_none());
+        }
+        crate::edit_fuzz::edits_hold("save_2", &d, 30);
     }
 
     #[test]

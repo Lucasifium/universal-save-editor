@@ -4,7 +4,7 @@
 //! The game leaves out what is at its default: an item with no use count, fuel or freshness in the
 //! save is a new one, and a stack with no size is a single item. So repairing takes values out.
 
-use super::{cell_grid, columns, panel, quick_action, select, selection, Cell, GameCtx};
+use super::{cell_grid, columns, note_edited, panel, quick_action, select, selection, Cell, GameCtx};
 use crate::i18n::{tr, tr_any, trf, tx};
 use crate::tree::esc;
 use crate::widgets::{choice_editor_named, value_editor_ex, EditOpts, ListBox};
@@ -19,7 +19,7 @@ const POCKETS: usize = 15;
 /// A day in seconds, for how long food keeps.
 const DAY: f64 = 480.0;
 
-const ABOUT: &str = "Raises the twigs, grass, logs, rocks, flint, gold, reeds, silk, gems, feathers and other plain crafting materials you carry, and those in the world's chests in Don't Starve, to the game's stack sizes. Boss drops, food and gear are left alone.";
+const ABOUT: &str = "Raises the twigs, grass, logs, rocks, flint, gold, reeds, silk, gems, feathers and other plain crafting materials you carry, and those in the chests of a world file, to the game's stack sizes. Boss drops, food and gear are left alone.";
 
 /// Plain materials, for "Max crafting materials": no boss drops, nothing a world has few of.
 const MATERIALS: &[&str] = &[
@@ -107,11 +107,16 @@ impl Kind {
 
 fn kind(cx: &GameCtx) -> Kind {
     match () {
-        _ if cx.get("/playerinfo").is_none() => Kind::Together,
+        _ if cx.get("/playerinfo").is_none() || is_world(cx) => Kind::Together,
         // Only the expansions have four seasons.
         _ if cx.get("/map/persistdata/seasonmanager/autumnenabled").is_some() => Kind::Giants,
         _ => Kind::Base,
     }
+}
+
+/// A Don't Starve Together world: its survivors are in files of their own.
+fn is_world(cx: &GameCtx) -> bool {
+    cx.get("/world_network").is_some()
 }
 
 fn survivor(cx: &GameCtx) -> &'static str {
@@ -317,8 +322,7 @@ fn is_low(kind: Kind, item: &Value) -> bool {
     MATERIALS.contains(&prefab(item)) && count(item) < kind.stack(prefab(item))
 }
 
-fn buttons(ui: &mut Ui, cx: &mut GameCtx, me: &str, kind: Kind) {
-    let bags = carried(cx, me);
+fn materials(ui: &mut Ui, cx: &mut GameCtx, bags: &[String], kind: Kind) {
     let mut everywhere = bags.to_vec();
     everywhere.extend(chests(cx).into_iter().map(|c| c.1.table));
     let low = everywhere.iter().filter_map(|t| cx.get(t)?.as_object()).flat_map(|m| m.values()).any(|i| is_low(kind, i) || inside(i).any(|i| is_low(kind, i)));
@@ -330,6 +334,11 @@ fn buttons(ui: &mut Ui, cx: &mut GameCtx, me: &str, kind: Kind) {
             }
         });
     }
+}
+
+fn buttons(ui: &mut Ui, cx: &mut GameCtx, me: &str, kind: Kind) {
+    let bags = carried(cx, me);
+    materials(ui, cx, &bags, kind);
     let who = cx.get(&format!("{me}/prefab")).and_then(Value::as_str).unwrap_or("");
     if let Some(full) = FULL.iter().find(|f| f.0 == who) {
         let want = [("health/health", full.1), ("hunger/hunger", full.2), ("sanity/current", full.3)].map(|(p, n)| (format!("{me}/data/{p}"), n));
@@ -377,7 +386,7 @@ fn slots(ui: &mut Ui, cx: &mut GameCtx, id: &str, s: &Slots, me: &str, kind: Kin
     }
 }
 
-/// A new full stack, kept as carried things are: with the place their carrier stands on.
+/// A new full stack, kept as carried things are: with the place their carrier (or chest) stands on.
 fn fresh(cx: &GameCtx, me: &str, kind: Kind, new: &Item) -> Value {
     let mut item = json!({ "prefab": new.id });
     for axis in ["x", "z"] {
@@ -498,6 +507,77 @@ fn recipes(ui: &mut Ui, cx: &mut GameCtx, me: &str, kind: Kind) {
     });
 }
 
+fn storage(ui: &mut Ui, cx: &mut GameCtx, me: &str, kind: Kind) {
+    let boxes = chests(cx);
+    if !boxes.is_empty() {
+        panel(ui, &format!("{} ({})", tr("Storage"), boxes.len()), |ui| {
+            egui::ScrollArea::vertical().show_list(ui, "dont_starve_storage", 480.0, |ui| {
+                ui.set_width(ui.available_width());
+                for (title, s) in &boxes {
+                    let used = s.all(cx).map_or(0, |m| m.len());
+                    let title = if s.room > 0 { format!("{title} ({used}/{})", s.room) } else { format!("{title} ({used})") };
+                    egui::CollapsingHeader::new(title).id_salt(&s.table).show(ui, |ui| {
+                        let at = if is_world(cx) { s.table.trim_end_matches("/data/container/items") } else { me };
+                        slots(ui, cx, &s.table, s, at, kind);
+                    });
+                }
+            });
+        });
+    }
+}
+
+/// The seasons of a Don't Starve Together world, with how many days each lasts there.
+fn seasons(cx: &GameCtx) -> Vec<(&'static str, &'static str, i64)> {
+    let all = [("autumn", tx("Autumn")), ("winter", tx("Winter")), ("spring", tx("Spring")), ("summer", tx("Summer"))];
+    all.into_iter().filter_map(|(id, name)| Some((id, name, cx.int(&format!("{SEASONS}/lengths/{id}"))?))).filter(|s| s.2 > 0).collect()
+}
+
+const SEASONS: &str = "/world_network/persistdata/seasons";
+
+/// Starts a season on its first day, with all its days ahead.
+fn start_season(cx: &mut GameCtx, id: &str, days: i64) {
+    let set = |cx: &mut GameCtx, k: &str, v: Value| {
+        let p = format!("{SEASONS}/{k}");
+        if cx.can_edit(&p) {
+            cx.set(&p, v);
+        }
+    };
+    set(cx, "season", id.into());
+    set(cx, "premode", false.into());
+    // The days left can't pass the season's length, so the length goes first.
+    set(cx, "totaldaysinseason", days.into());
+    set(cx, "remainingdaysinseason", days.into());
+    set(cx, "elapseddaysinseason", 0.into());
+}
+
+/// The world file of Don't Starve Together: its season and what its chests hold.
+pub fn world(ui: &mut Ui, cx: &mut GameCtx) {
+    materials(ui, cx, &[], Kind::Together);
+    let now = format!("{SEASONS}/season");
+    let all = seasons(cx);
+    if all.len() > 1 && cx.can_edit(&now) {
+        panel(ui, "Season", |ui| {
+            let cur = cx.get(&now).and_then(Value::as_str).unwrap_or("").to_string();
+            if cx.modified(&now) {
+                note_edited(ui);
+            }
+            let mut pick = None;
+            ui.horizontal_wrapped(|ui| {
+                for (id, name, days) in &all {
+                    if ui.selectable_label(cur == *id, tr_any(name)).clicked() && cur != *id {
+                        pick = Some((*id, *days));
+                    }
+                }
+            });
+            if let Some((id, days)) = pick {
+                start_season(cx, id, days);
+            }
+            ui.weak(tr("A season you pick starts on its first day."));
+        });
+    }
+    storage(ui, cx, "", Kind::Together);
+}
+
 pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     let (me, kind) = (survivor(cx), kind(cx));
     let pockets = Slots::new(format!("{me}/data/inventory/items"), POCKETS);
@@ -527,19 +607,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
             }
         }
     });
-    let boxes = chests(cx);
-    if !boxes.is_empty() {
-        panel(ui, &format!("{} ({})", tr("Storage"), boxes.len()), |ui| {
-            egui::ScrollArea::vertical().show_list(ui, "dont_starve_storage", 480.0, |ui| {
-                ui.set_width(ui.available_width());
-                for (title, s) in &boxes {
-                    let used = s.all(cx).map_or(0, |m| m.len());
-                    let title = if s.room > 0 { format!("{title} ({used}/{})", s.room) } else { format!("{title} ({used})") };
-                    egui::CollapsingHeader::new(title).id_salt(&s.table).show(ui, |ui| slots(ui, cx, &s.table, s, me, kind));
-                }
-            });
-        });
-    }
+    storage(ui, cx, me, kind);
     recipes(ui, cx, me, kind);
     let season = "/map/persistdata/seasonmanager/current_season";
     if cx.can_edit(season) {
@@ -603,6 +671,53 @@ pub(crate) mod tests {
         let text = String::from_utf8(t.to_bytes().unwrap()).unwrap();
         assert!(text.contains("act=loadstring(\"\\027Lua\")"));
         assert_eq!(t.view.pointer("/ents/treasurechest/1/data/container/items/9/data/stackable/stack"), Some(&json!(20)));
+    }
+
+    /// A made-up Don't Starve Together world with one chest, in the game's old and its new layout.
+    pub(crate) fn worlds() -> [String; 2] {
+        let network = "{persistdata={seasons={season=\"autumn\",premode=false,totaldaysinseason=40,remainingdaysinseason=2,elapseddaysinseason=18,lengths={summer=15,autumn=20,spring=20,winter=15}},clock={cycles=18}}}";
+        let chests = "{{x=5,z=6,data={container={items={{data={stackable={stack=3}},x=5,prefab=\"twigs\",z=6},[3]={x=5,prefab=\"axe\",z=6}}}}}}";
+        let meta = "{session_identifier=\"5A\"}";
+        [
+            format!("return {{world_network={network},ents={{treasurechest={chests}}},meta={meta}}}\0"),
+            format!(
+                "local savedata = {{}}\nlocal tablefunctions = {{}}\ntablefunctions[\"n\"] = function()\nreturn {network}\nend\nsavedata[\"world_network\"] = tablefunctions[\"n\"]()\nsavedata[\"ents\"] = {{}}\n\
+                 tablefunctions[\"c\"] = function()\nreturn {chests}\nend\nsavedata[\"ents\"][\"treasurechest\"] = tablefunctions[\"c\"]()\nsavedata[\"meta\"] = {meta}\nreturn savedata\n\0"
+            ),
+        ]
+    }
+
+    #[test]
+    fn both_kinds_of_world_take_a_new_season_and_new_items() {
+        for text in worlds() {
+            let mut d = decode_with(text.as_bytes(), &Options::for_path(std::path::Path::new("0000000021")));
+            assert_eq!(encode(&d.layers, &d.content).unwrap(), text.as_bytes());
+            let Content::Tree(t) = &mut d.content else { panic!("{text}") };
+            assert_eq!(t.kind_name, "Don't Starve Together session");
+            let root = (*t.view).clone();
+            let mut c = cx(&root);
+            assert!(is_world(&c) && kind(&c) == Kind::Together && seasons(&c).len() == 4);
+            let chest = chests(&c).remove(0).1;
+            let rope = fresh(&c, "/ents/treasurechest/1", Kind::Together, &items()["rope"]);
+            assert_eq!(rope.get("x"), Some(&json!(5)));
+            chest.change(&mut c, |m| {
+                m.shift_remove("1");
+                m.insert("9".into(), rope);
+            });
+            for (path, v) in std::mem::take(&mut c.edits) {
+                t.set(&path, v).unwrap();
+            }
+            for (k, v) in [("season", json!("winter")), ("totaldaysinseason", json!(15)), ("remainingdaysinseason", json!(15)), ("elapseddaysinseason", json!(0))] {
+                t.set(&format!("{SEASONS}/{k}"), v).unwrap();
+            }
+            let out = encode(&d.layers, &d.content).unwrap();
+            let back = decode_with(&out, &Options::for_path(std::path::Path::new("0000000021")));
+            let (Content::Tree(a), Content::Tree(b)) = (&d.content, &back.content) else { panic!() };
+            assert!(a.agrees_with(b));
+            assert_eq!(b.view.pointer("/ents/treasurechest/1/data/container/items/3/prefab"), Some(&json!("axe")));
+            assert!(b.view.pointer("/ents/treasurechest/1/data/container/items/1").is_none());
+            crate::edit_fuzz::edits_hold("0000000021", text.as_bytes(), 30);
+        }
     }
 
     #[test]
