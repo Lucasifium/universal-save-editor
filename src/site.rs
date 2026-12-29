@@ -577,7 +577,7 @@ impl Chrome {
             to_light: "Switch to light theme".into(),
             to_dark: "Switch to dark theme".into(),
             footer: format!(r#"Universal Save Editor is free and open source under the GPL-3.0. It isn't affiliated with any game developer or publisher, and game names and trademarks belong to their owners.<br><a href="{root}faq/">FAQ</a> · <a href="{DISCUSSIONS}">Questions and ideas</a> · <a href="{REPORT}">Report a problem</a> · <a href="{root}whats-new/">What's new</a> · <a href="{RELEASES}">All versions and release notes</a> · <a href="{REPO}">Source code on GitHub</a> · <a href="{root}code-signing/">Code signing policy</a>"#),
-            og_alt: format!("Universal Save Editor: free, offline save editor for {}+ games", GAMES.len() / 10 * 10),
+            og_alt: format!("Universal Save Editor: free, offline save editor for {}", crate::games::count_label()),
             dl_windows: "Download for Windows".into(),
             dl_version: "Version {0}:".into(),
             dl_for: "Download for ".into(),
@@ -797,7 +797,7 @@ fn save_manager_body() -> String {
 <li>Everything stays on your computer. Nothing is uploaded.</li>
 </ul>
 <p>The save manager is part of the downloaded app for Windows, macOS and Linux. <a href="../{WEB_APP}">The browser version</a> can edit saves but has no save manager (in Chrome and Edge it keeps only the original of a file it saves in place), so keep your own copy when you use it.</p>
-<p><a href="../#games">See all {n} supported games</a></p>
+<p><a href="../#games">See all {n}</a></p>
 "#,
         n = crate::games::count_label(),
     )
@@ -858,7 +858,7 @@ fn whats_new_body(log: &str) -> String {
             out.push_str("</ul>\n");
         }
     }
-    let _ = write!(out, r#"<p><a href="{RELEASES}">All versions and release notes</a> · <a href="../#games">See all {} supported games</a></p>
+    let _ = write!(out, r#"<p><a href="{RELEASES}">All versions and release notes</a> · <a href="../#games">See all {}</a></p>
 "#, crate::games::count_label());
     out
 }
@@ -915,7 +915,7 @@ fn guide_page_body(g: &guides::Guide, skip: &[String]) -> String {
 {faq}<p>Questions that apply to every game are answered in the <a href="../faq/">FAQ</a>.</p>
 <h2>More guides</h2>
 <ul class="grid more">{others}</ul>
-<p><a href="../#games">See all {total} supported games</a></p>
+<p><a href="../#games">See all {total}</a></p>
 "#,
         engine = esc(g.engine),
         lead = format!("{} {FREE_LINE}", g.lead),
@@ -962,7 +962,7 @@ fn pokemon_body(rows: &[(String, String)], pages: &[(&str, String)]) -> String {
 <p>Questions that apply to every game are answered in the <a href="../faq/">FAQ</a>.</p>
 {fusion}
 <p>Pokémon is a trademark of its owners. This editor is not affiliated with or endorsed by them.</p>
-<p><a href="../#games">See all {n} supported games</a></p>
+<p><a href="../#games">See all {n}</a></p>
 "#,
         gen13 = row("Pokémon (Gen I–"),
         gen49 = row("Pokémon (Gen IV–"),
@@ -1116,18 +1116,25 @@ pub(super) fn faq_schema(url: &str, qa: &[(String, String)]) -> serde_json::Valu
     })
 }
 
-/// Rewrites "N+ PC and console games" to the catalog count rounded down to ten.
+/// Rewrites "N+ PC games and M+ console games" to the catalog's counts, each rounded down to ten.
 fn with_game_count(text: &str) -> String {
-    const TAIL: &str = " PC and console games";
+    const MID: &str = "+ PC games and ";
+    const TAIL: &str = "+ console games";
+    let digits_before = |s: &str| s.len() - s.trim_end_matches(|c: char| c.is_ascii_digit()).len();
     let mut out = String::new();
     let mut rest = text;
-    while let Some(i) = rest.find(TAIL) {
-        let head = &rest[..i];
-        let start = head.rfind(|c: char| !(c.is_ascii_digit() || "+ ()".contains(c))).map(|k| k + 1).unwrap_or(0);
-        let start = start + head[start..].len() - head[start..].trim_start_matches(' ').len();
-        out.push_str(&rest[..start]);
-        let _ = write!(out, "{}+{TAIL}", GAMES.len() / 10 * 10);
-        rest = &rest[i + TAIL.len()..];
+    while let Some(i) = rest.find(MID) {
+        let after = &rest[i + MID.len()..];
+        let console = after.len() - after.trim_start_matches(|c: char| c.is_ascii_digit()).len();
+        let pc = digits_before(&rest[..i]);
+        if pc > 0 && console > 0 && after[console..].starts_with(TAIL) {
+            out.push_str(&rest[..i - pc]);
+            out.push_str(&crate::games::count_label());
+            rest = &after[console + TAIL.len()..];
+        } else {
+            out.push_str(&rest[..i + MID.len()]);
+            rest = after;
+        }
     }
     out.push_str(rest);
     out
@@ -1458,7 +1465,7 @@ fn series_page(series: usize, skip: &[String], rows: &[(String, String)]) -> (St
 <h2>Where {h} games keep their saves</h2>
 <ul>
 {folders}</ul>
-<p>{genre}<a href="../#games">See all {total} supported games</a></p>
+<p>{genre}<a href="../#games">See all {total}</a></p>
 "#,
         total = crate::games::count_label(),
     );
@@ -1512,7 +1519,7 @@ fn related_html(g: &GameInfo, pages: &[(&str, String)], skip: &[String]) -> Stri
     if let Some(i) = series.filter(|&i| has_series_page(i) && !skip.contains(&series_queue_name(i))) {
         hub.insert_str(0, &format!(r#"<a href="../{}/">All {} save editors</a> · "#, series_slug(i), esc(crate::series::SERIES[i].name)));
     }
-    format!("<h2>More save editors</h2>\n<ul class=\"grid more\">{links}</ul>\n<p>{hub}<a href=\"../#games\">See all {} supported games</a></p>\n", crate::games::count_label())
+    format!("<h2>More save editors</h2>\n<ul class=\"grid more\">{links}</ul>\n<p>{hub}<a href=\"../#games\">See all {}</a></p>\n", crate::games::count_label())
 }
 
 /// Game names added by each commit, newest commit first, from `git log -p` output of src/games.rs
@@ -1948,12 +1955,13 @@ fn build_site() {
         let _ = write!(cards, r#"<details class="letter"><summary>{title} <span>({count})</span></summary><ul class="grid">{items}</ul></details>"#);
     }
     let full = GAMES.iter().filter(|g| has_screen(g)).count();
-    let many = GAMES.len() / 10 * 10;
-    let desc = format!("Free save editor for {many}+ PC and console games, online in your browser or as an offline download. Elden Ring, Skyrim, Stardew Valley and more: change money, items and stats. Nothing is uploaded.");
+    let count = crate::games::count_label();
+    let (pc, console) = crate::games::shown_counts();
+    let desc = format!("Free save editor for {count}, online in your browser or as an offline download. Elden Ring, Skyrim, Stardew Valley and more: change money, items and stats. Nothing is uploaded.");
     let questions = home_questions();
     let questions_html = qa_html(&questions);
     let body = format!(
-        r#"<section class="hero"><div><h1>Free save editor for {many}+ games, online or offline</h1>
+        r#"<section class="hero"><div><h1>Free save editor for {count}, online or offline</h1>
 <p class="lead">{lead}</p>
 <div class="badges"><span class="badge free">Free</span><span class="badge">Offline</span><span class="badge">Open source</span><span class="badge">Windows · Linux · macOS · Android · Browser</span></div>
 <a class="btn" href="{DOWNLOAD}">Download for free</a><a class="btn alt" href="{WEB_APP}">Use it in your browser</a></div>{hero_shots}</section>
@@ -1962,7 +1970,7 @@ fn build_site() {
 <p>{online}</p>
 <figure class="shot"><picture><source media="(max-width: 600px)" type="image/webp" srcset="screenshot-phone.webp" width="780" height="1500"><source media="(max-width: 600px)" srcset="screenshot-phone.png" width="780" height="1500"><source type="image/webp" srcset="screenshot.webp"><img src="screenshot.png" width="2000" height="1322" alt="The editor with a save open: named values in groups, with fields you can type in and buttons to raise or lower them" loading="lazy" decoding="async"></picture><figcaption>A save open in the editor: every value has a name and is edited where it sits.</figcaption></figure>
 <h2>What is a save editor?</h2>
-<p>A save editor opens the file a game writes when you save and lets you change what is stored in it: money, experience, items, stats, unlocks. Games keep their saves in many formats, often compressed, encrypted or guarded by a checksum, so each one needs its own handling. Universal Save Editor does that for {many}+ games in one program and writes the file back the way the game expects it.</p>
+<p>A save editor opens the file a game writes when you save and lets you change what is stored in it: money, experience, items, stats, unlocks. Games keep their saves in many formats, often compressed, encrypted or guarded by a checksum, so each one needs its own handling. Universal Save Editor does that for {count} in one program and writes the file back the way the game expects it.</p>
 <h2>How to edit a save file</h2>
 <ol>
 <li><a href="{DOWNLOAD}">Download the editor</a>, or open <a href="{WEB_APP}">the browser version</a>.</li>
@@ -1981,7 +1989,7 @@ fn build_site() {
 <div class="find"><input id="q" type="search" placeholder="Find a game" aria-label="Find a game"><select id="only" aria-label="Genre or console">{only}</select></div>
 <p id="note" role="status"></p>
 <ul class="grid" id="found"></ul>
-<details id="all"><summary>Show all {n} supported games</summary>
+<details id="all"><summary>Show all {n}</summary>
 <div id="list">{cards}</div>
 </details>
 <p class="empty" id="none">No game matches. The editor can still open saves of games that aren't listed: try it, or <a href="{REPO}/issues">ask for the game</a>.</p>
@@ -2003,7 +2011,7 @@ fn build_site() {
         series_links = series_links_html(&skip),
         genre_links = GENRES.iter().filter(|g| genre_items.contains_key(g.0)).map(|g| format!(r#"<li><a href="{}/"><span>{}</span><small>{} games</small></a></li>"#, g.1, g.2, genre_items[g.0].len())).collect::<String>(),
     );
-    std::fs::write(out.join("index.html"), page_in(&Chrome::english(""), &format!("Free Save Editor for {many}+ Games, Online or Offline | Universal Save Editor"), &desc, "", &body, &home_schema(&desc), &lang::alternates(&skip, None))).unwrap();
+    std::fs::write(out.join("index.html"), page_in(&Chrome::english(""), &format!("Free Save Editor for {pc}+ PC Games and {console}+ Console Games | Universal Save Editor"), &desc, "", &body, &home_schema(&desc), &lang::alternates(&skip, None))).unwrap();
 
     // Pages about one feature or one series rather than one game; engine guides join them once
     // they are out of the page queue.
@@ -2039,7 +2047,7 @@ fn build_site() {
 <ul class="grid">{list}</ul>
 <h2>Other genres</h2>
 <p>{others}</p>
-<p><a href="../#games">See all {total} supported games</a></p>
+<p><a href="../#games">See all {total}</a></p>
 "#,
             n = items.len(),
             total = crate::games::count_label(),
@@ -2079,7 +2087,7 @@ fn build_site() {
             r#"<section class="hero game"><div><h1>{FAQ_H1}</h1>
 <p class="lead">{FAQ_LEAD}</p>
 <a class="btn" href="{DOWNLOAD}">Download for free</a><a class="btn alt" href="../{WEB_APP}">Use it in your browser</a></div></section>
-{}<p><a href="../#games">See all {} supported games</a></p>
+{}<p><a href="../#games">See all {}</a></p>
 "#,
             qa_html(&qa),
             crate::games::count_label(),
@@ -2148,7 +2156,7 @@ fn confirmed_in_game_names_are_games() {
     }
 }
 
-/// The README and Cargo.toml say "N+ PC and console games"; keep the count equal to the registry.
+/// The README and Cargo.toml say "N+ PC games and M+ console games"; keep both equal to the registry.
 #[test]
 fn readme_game_count_matches_registry() {
     let root = std::path::Path::new(env!("CARGO_MANIFEST_DIR"));
@@ -2425,12 +2433,12 @@ fn bracketed_counts(text: &str) -> Vec<(usize, usize)> {
 #[test]
 fn readme_games_and_cargo_state_the_same_game_count() {
     let root = std::path::Path::new(env!("CARGO_MANIFEST_DIR"));
-    let many = GAMES.len() / 10 * 10;
+    let count = crate::games::count_label();
     for f in ["README.md", "GAMES.md", "Cargo.toml"] {
         let text = std::fs::read_to_string(root.join(f)).unwrap();
         assert!(bracketed_counts(&text).is_empty(), "{f} states an exact game count next to the rounded one");
         if f != "GAMES.md" {
-            assert!(text.contains(&format!("{many}+ ")), "{f} states no game count of {many}+: run `cargo test build_site -- --ignored`");
+            assert!(text.contains(&count), "{f} does not say \"{count}\": run `cargo test build_site -- --ignored`");
         }
     }
 }
@@ -2450,7 +2458,7 @@ fn pages_state_the_current_game_count() {
     let rows = readme_rows();
     let mut pages = lang::pages(&[], &rows);
     pages.push(("save-manager/".into(), page("t", "d", "save-manager/", &save_manager_body(), "{}")));
-    let many = GAMES.len() / 10 * 10;
+    let (pc, console) = crate::games::shown_counts();
     for (path, html) in &pages {
         // Every "N+" big enough to be a game count is the rounded count of the catalog ("590+").
         let b = html.as_bytes();
@@ -2458,16 +2466,16 @@ fn pages_state_the_current_game_count() {
             let start = b[..i].iter().rposition(|c| !c.is_ascii_digit()).map_or(0, |k| k + 1);
             let n: usize = html[start..i].parse().unwrap_or(0);
             if n >= 300 {
-                assert_eq!(n, many, "{path}: states an old game count near {:?}", &html[start.saturating_sub(40)..i + 1]);
+                assert_eq!(n, pc, "{path}: states an old game count near {:?}", &html[start.saturating_sub(40)..i + 1]);
             }
         }
         let alt = html.split("og:image:alt\" content=\"").nth(1).and_then(|s| s.split('"').next()).unwrap_or("");
-        assert!(alt.contains(&many.to_string()), "{path}: the preview picture's text has no game count: {alt:?}");
+        assert!(alt.contains(&pc.to_string()) && alt.contains(&console.to_string()), "{path}: the preview picture's text has no game count: {alt:?}");
     }
     // A translated home page's description has the count too.
     let de = &pages.iter().find(|p| p.0 == "de/").unwrap().1;
     let desc = de.split("name=\"description\" content=\"").nth(1).and_then(|s| s.split('"').next()).unwrap_or("");
-    assert!(desc.contains(&format!("{many}+")), "{desc}");
+    assert!(desc.contains(&format!("{pc}+")) && desc.contains(&format!("{console}+")), "{desc}");
 }
 
 #[test]

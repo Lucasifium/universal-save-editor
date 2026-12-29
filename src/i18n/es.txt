@@ -39915,8 +39915,8 @@ Common places emulators and games keep save files:
 Common places games keep save files on this PC:
 = Lugares habituales donde los juegos guardan partidas en este PC:
 
-{0} games, {1} of them with a screen of their own: Elden Ring, Baldur's Gate, Mass Effect, Final Fantasy, Stardew Valley, Terraria, Cyberpunk 2077 and many more · Pokémon Gen I–III (emulator saves) · {2}
-= {0} juegos, {1} de ellos con pantalla propia: Elden Ring, Baldur's Gate, Mass Effect, Final Fantasy, Stardew Valley, Terraria, Cyberpunk 2077 y muchos más · Pokémon Gen. I–III (partidas de emulador) · {2}
+Supports {0}+ PC games and {1}+ console games, {2} of them with a screen of their own: Elden Ring, Baldur's Gate, Mass Effect, Final Fantasy, Stardew Valley, Terraria, Cyberpunk 2077 and many more · Pokémon Gen I–III (emulator saves) · {3}
+= Compatible con {0}+ juegos de PC y {1}+ juegos de consola, {2} de ellos con pantalla propia: Elden Ring, Baldur's Gate, Mass Effect, Final Fantasy, Stardew Valley, Terraria, Cyberpunk 2077 y muchos más · Pokémon Gen. I–III (partidas de emulador) · {3}
 
 the full list is on the website
 = la lista completa está en el sitio web
@@ -70215,6 +70215,15 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 {0}: bonuses
 = {0}: bonificaciones
 
+Opens with every value of the progress file by name: stars, scores and challenges of each level, unlocked parts and sandboxes
+= Abre cada valor del archivo de progreso por su nombre: estrellas, puntuaciones y desafíos de cada nivel, piezas desbloqueadas y cajas de arena
+
+Opens with every value the game keeps, by name: story flags, each character, the rooms and objects. Numbers can be changed
+= Abre cada valor que guarda el juego por su nombre: marcas de la historia, cada personaje, las salas y los objetos. Los números se pueden cambiar
+
+Opens with the finished missions, challenges and collectables, the play time and the game's statistics
+= Abre las misiones, desafíos y coleccionables completados, el tiempo de juego y las estadísticas del juego
+
 0.sav from the save folder of StarRupture. Data points and the level and reputation of each corporation. Close the game first.
 = 0.sav de la carpeta de guardado de StarRupture. Puntos de datos y nivel y reputación de cada corporación. Cierra primero el juego.
 
@@ -70857,8 +70866,8 @@ Careers and sandboxes from %USERPROFILE%\Saved Games\Frontier Developments\Juras
 Chitose
 = Chitose
 
-CommanderSlot000.sav from %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames. The officers of your station: their trait, missions, years of service and stress. Stress runs from 0 to 1 and is only in the file for officers who have some. Close the game first.
-= CommanderSlot000.sav de %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames. Los agentes de tu comisaría: rasgo, misiones, años de servicio y estrés. El estrés va de 0 a 1 y solo está en el archivo para los agentes que lo tienen. Cierra primero el juego.
+CommanderSlot000.sav from %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames. The officers of your station: their trait, missions, years of service and stress. Stress runs from 0 to 1 and is only in the file for officers who have some. A file with the game's checksum in it opens for viewing only. Close the game first.
+= CommanderSlot000.sav de %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames. Los agentes de tu comisaría: rasgo, misiones, años de servicio y estrés. El estrés va de 0 a 1 y solo está en el archivo para los agentes que lo tienen. Un archivo con la suma de comprobación del juego solo se puede ver. Cierra primero el juego.
 
 Crazy Delivery, course {0}
 = Crazy Delivery, recorrido {0}
@@ -70878,8 +70887,8 @@ Game screen: every character's traits and trait points, archetype levels, materi
 Game screen: money, the upgrades of the Goromaru and the best scores of the minigames. The save is decrypted, with its checksum kept right
 = Pantalla del juego: el dinero, las mejoras del Goromaru y las mejores puntuaciones de los minijuegos. La partida se descifra y su suma de comprobación se mantiene correcta
 
-Game screen: the best rating, best time and times completed of every mission (LevelStats.sav), and the missions and grades that open rewards (MetaGameProfile.sav). Commander mode (CommanderSlot000.sav): every officer's trait, missions, years of service and stress
-= Pantalla del juego: la mejor puntuación, el mejor tiempo y las veces completadas de cada misión (LevelStats.sav), y las misiones y calificaciones que abren recompensas (MetaGameProfile.sav). Modo comandante (CommanderSlot000.sav): el rasgo, las misiones, los años de servicio y el estrés de cada agente
+Game screen: the best rating, best time and times completed of every mission (LevelStats.sav), and the missions and grades that open rewards (MetaGameProfile.sav). Commander mode (CommanderSlot000.sav): every officer's trait, missions, years of service and stress (a file with the game's checksum in it can only be viewed)
+= Pantalla del juego: la mejor puntuación, el mejor tiempo y las veces completadas de cada misión (LevelStats.sav), y las misiones y calificaciones que abren recompensas (MetaGameProfile.sav). Modo comandante (CommanderSlot000.sav): el rasgo, las misiones, los años de servicio y el estrés de cada agente (un archivo con la suma de comprobación del juego solo se puede ver)
 
 Game screen: the best score and best time of every mission, on normal and on hard. The save's encryption and checksum are redone on write
 = Pantalla del juego: la mejor puntuación y el mejor tiempo de cada misión, en normal y en difícil. El cifrado y la suma de comprobación de la partida se rehacen al escribir
@@ -71000,6 +71009,9 @@ profile.sav from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, in the folder named af
 
 save_0.sav, save_1.sav and so on from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, in the folder named after your account: one file for each character. Shows the places, bosses and items that the campaign and the adventure rolled, and the area each is in. A new difficulty counts for the world as it is, without a new roll. Close the game first.
 = save_0.sav, save_1.sav, etc. de %LOCALAPPDATA%\Remnant2\Saved\SaveGames, en la carpeta con el nombre de tu cuenta: un archivo por personaje. Muestra los lugares, jefes y objetos que han salido en la campaña y en la aventura, y la zona de cada uno. Una dificultad nueva vale para el mundo tal como está, sin volver a sortearlo. Cierra primero el juego.
+
+This commander file has a checksum from the game that the editor can't work out again, so it opens for viewing only.
+= Este archivo de comandante tiene una suma de comprobación del juego que el editor no puede volver a calcular, así que solo se puede ver.
 
 ach.sav in the game's Local Store folder. The achievements you have, as ticks. Close the game first.
 = ach.sav en la carpeta Local Store del juego. Los logros que tienes, como casillas. Cierra primero el juego.

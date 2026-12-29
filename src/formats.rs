@@ -333,6 +333,8 @@ pub enum Layer {
     FalloutShelter,
     /// Axiom Verge (Steam) saves: AES-128-CBC XML with the game's fixed key.
     AxiomVerge,
+    /// Bad Piggies: which of its passwords the file uses.
+    BadPiggies(u8),
     /// This War of Mine: a zlib stream with a CRC-32; the bytes in front of it.
     ThisWarOfMine([u8; 12]),
     /// Split Fiction `SaveData.Split`: text flags and counters shown as booleans and numbers.
@@ -669,6 +671,7 @@ impl Layer {
             Layer::HollowKnight => "Hollow Knight encryption".into(),
             Layer::FalloutShelter => "Fallout Shelter save encryption".into(),
             Layer::AxiomVerge => "Axiom Verge save encryption".into(),
+            Layer::BadPiggies(_) => "Bad Piggies save encryption".into(),
             Layer::ThisWarOfMine(_) => "This War of Mine save (zlib, CRC-32)".into(),
             Layer::SplitFiction(_) => "Split Fiction save (flags and counters as text)".into(),
             Layer::PotionCraft => "Potion Craft save encryption".into(),
@@ -1790,6 +1793,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::HollowKnight => fmt::crypto::hollow_knight_encrypt(&data),
         Layer::FalloutShelter => fmt::crypto::fallout_shelter_encrypt(&data),
         Layer::AxiomVerge => fmt::crypto::axiom_verge_encrypt(&data),
+        Layer::BadPiggies(which) => fmt::crypto::bad_piggies_encrypt(*which, &data)?,
         Layer::ThisWarOfMine(head) => fmt::twom::pack(head, &data)?,
         Layer::SplitFiction(layout) => fmt::splitfiction::pack(&data, layout)?,
         Layer::PotionCraft => fmt::potion::pack(&data)?,
@@ -3118,6 +3122,9 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     }
     if let Some(plain) = fmt::crypto::axiom_verge_decrypt(data) {
         return Some((Layer::AxiomVerge, plain));
+    }
+    if let Some((which, plain)) = fmt::crypto::bad_piggies_decrypt(data) {
+        return Some((Layer::BadPiggies(which), plain));
     }
     if let Some((head, plain)) = fmt::twom::open(data) {
         return Some((Layer::ThisWarOfMine(head), plain));
