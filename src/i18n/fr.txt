@@ -39612,9 +39612,6 @@ OKAMI (all 30 save slots in one file)
 Opens as JSON (with its byte-order mark kept): the session in each slot, every value by name. Most numbers are stored as text ("4355"), so keep them in quotes
 = S'ouvre en JSON (avec son indicateur d'ordre des octets conservé) : la session de chaque emplacement, chaque valeur par nom. La plupart des nombres sont stockés sous forme de texte (« 4355 »), gardez-les donc entre guillemets
 
-Opens as JSON, every value by name
-= S'ouvre en JSON, chaque valeur par nom
-
 Opens as JSON, every value by name. The save's XOR encryption is removed and put back on save
 = S'ouvre en JSON, chaque valeur par nom. Le chiffrement XOR de la sauvegarde est retiré puis remis à l'enregistrement
 
@@ -39632,9 +39629,6 @@ Opens as JSON: money, the roster, stats, equipment and inventory, every value by
 
 Opens as an Unreal save: every property by name, numbers and text changed in place
 = S'ouvre comme une sauvegarde Unreal : chaque propriété par nom, nombres et texte modifiés sur place
-
-Opens as an Unreal save: the packed save data is unpacked, every property shown by name in sections, numbers and text changed in place, and the save's checksum written again
-= S'ouvre comme une sauvegarde Unreal : les données de sauvegarde compressées sont décompressées, chaque propriété est affichée par nom en sections, nombres et texte modifiés sur place, et la somme de contrôle de la sauvegarde réécrite
 
 Opens in the Hex view for Value search (find your stud count, then change it); the older TT Games saves are not encrypted. No dedicated screen yet
 = S'ouvre dans la Vue hexadécimale pour la Recherche de valeur (trouvez votre nombre de studs, puis changez-le) . Pas encore d'écran dédié
@@ -39915,8 +39909,8 @@ Common places emulators and games keep save files:
 Common places games keep save files on this PC:
 = Emplacements courants des sauvegardes sur ce PC :
 
-{0} games, {1} of them with a screen of their own: Elden Ring, Baldur's Gate, Mass Effect, Final Fantasy, Stardew Valley, Terraria, Cyberpunk 2077 and many more · Pokémon Gen I–III (emulator saves) · {2}
-= {0} jeux, dont {1} avec leur propre écran : Elden Ring, Baldur's Gate, Mass Effect, Final Fantasy, Stardew Valley, Terraria, Cyberpunk 2077 et bien d'autres · Pokémon Gén. I–III (sauvegardes d'émulateur) · {2}
+Supports {0}+ PC games and {1}+ console games, {2} of them with a screen of their own: Elden Ring, Baldur's Gate, Mass Effect, Final Fantasy, Stardew Valley, Terraria, Cyberpunk 2077 and many more · Pokémon Gen I–III (emulator saves) · {3}
+= Prend en charge {0}+ jeux PC et {1}+ jeux console, dont {2} avec leur propre écran : Elden Ring, Baldur's Gate, Mass Effect, Final Fantasy, Stardew Valley, Terraria, Cyberpunk 2077 et bien d'autres · Pokémon Gén. I–III (sauvegardes d'émulateur) · {3}
 
 the full list is on the website
 = la liste complète est sur le site web
@@ -70331,6 +70325,1056 @@ Game screen: gold, debt, prestige, stock and staff experience
 Game screen: Copper, Genuine Qi and Accolades
 = Écran de jeu : cuivre, Qi véritable et distinctions
 
+Sprint stamina
+= Endurance de course
+
+Breath-holding stamina
+= Endurance en apnée
+
+Primary weapon durability
+= Durabilité de l'arme principale
+
+Contact grenades
+= Grenades à impact
+
+Handguns
+= Armes de poing
+
+Last zone open
+= Dernière zone ouverte
+
+Last scene open
+= Dernière scène ouverte
+
+Drones destroyed
+= Drones détruits
+
+Anar-Chi
+= Anar-Chi
+
+Luminaries
+= Luminaires
+
+Held
+= En possession
+
+Smash dash
+= Charge
+
+Ghost dash
+= Ruée fantôme
+
+Spice (tens of kg)
+= Épice (dizaines de kg)
+
+Spice skill
+= Compétence épice
+
+Military skill
+= Compétence militaire
+
+Ecology skill
+= Compétence écologie
+
+People (tens)
+= Personnes (dizaines)
+
+Troop equipment
+= Équipement des troupes
+
+Harvesters
+= Moissonneuses
+
+Ornithopters
+= Ornithoptères
+
+Krys knives
+= Couteaux krys
+
+Laser guns
+= Pistolets laser
+
+Weirding modules
+= Modules étranges
+
+Atomics
+= Atomiques
+
+Bulbs
+= Bulbes
+
+Spice field
+= Champ d'épice
+
+Spice density
+= Densité d'épice
+
+A save of the Amiga or Atari ST version, or of GLFrontier. Close the game first.
+= Une sauvegarde de la version Amiga ou Atari ST, ou de GLFrontier. Fermez d'abord le jeu.
+
+Federal points
+= Points fédéraux
+
+Imperial points
+= Points impériaux
+
+Registration
+= Immatriculation
+
+Drive
+= Propulseur
+
+Free cargo space
+= Soute libre
+
+Laser Cooling Booster
+= Refroidisseur laser
+
+Auto Refueller
+= Ravitailleur automatique
+
+Military Cameras
+= Caméras militaires
+
+ECM System
+= Système ECM
+
+Fuel Scoop
+= Écope à carburant
+
+Autopilot
+= Pilote automatique
+
+Radar Mapper
+= Cartographe radar
+
+Naval ECM System
+= Système ECM naval
+
+Hyperspace Cloud Analyser
+= Analyseur de nuages hyperspatiaux
+
+Fighter Launch Device
+= Lanceur de chasseurs
+
+Energy Bomb
+= Bombe à énergie
+
+Escape Capsule
+= Capsule de sauvetage
+
+Energy Booster Unit
+= Amplificateur d'énergie
+
+Cargo Scoop Conversion
+= Conversion en écope à cargaison
+
+Atmospheric Shielding
+= Blindage atmosphérique
+
+Animal empathy
+= Empathie animale
+
+Bluff
+= Bluff
+
+Disable device
+= Désamorçage
+
+Knowledge (arcana)
+= Connaissance (mystères)
+
+Move silently
+= Déplacement silencieux
+
+Open lock
+= Crochetage
+
+Use magic device
+= Utilisation d'objets magiques
+
+Wilderness lore
+= Connaissance de la nature
+
+Cogs collected
+= Engrenages ramassés
+
+Blocks collected
+= Blocs ramassés
+
+Blocks built
+= Blocs construits
+
+Blue crates smashed
+= Caisses bleues brisées
+
+Cogs
+= Engrenages
+
+Time trial unlocked
+= Contre-la-montre ouvert
+
+Pickups
+= Objets ramassés
+
+Extra sectors
+= Secteurs supplémentaires
+
+Neighborhood skill points
+= Points de compétence de quartier
+
+Rewire kits
+= Kits de recâblage
+
+Remnants and relics
+= Vestiges et reliques
+
+Hand moves
+= Techniques de main
+
+Leg moves
+= Techniques de jambe
+
+Throws
+= Projections
+
+Capsule toys
+= Jouets en capsule
+
+Tour of duty score
+= Score de campagne
+
+Corellian Cross
+= Corellian Cross
+
+Mantooine Medallion
+= Mantooine Medallion
+
+Star of Alderaan
+= Star of Alderaan
+
+Pilot Proving Ground
+= Terrain d'essai des pilotes
+
+Tours of duty
+= Campagnes
+
+Historical missions
+= Missions historiques
+
+Tour missions
+= Missions de campagne
+
+Hiryu
+= Hiryu
+
+Close the browser first.
+= Fermez d'abord le navigateur.
+
+The save you export in the options, as a text file. Close the game first.
+= La sauvegarde exportée dans les options, en fichier texte. Fermez d'abord le jeu.
+
+Infinity gems
+= Gemmes infinies
+
+Active infinity tokens
+= Jetons infinis actifs
+
+Inactive infinity tokens
+= Jetons infinis inactifs
+
+Highest cleared level
+= Plus haut niveau terminé
+
+Valor points
+= Points de bravoure
+
+Stars found
+= Étoiles trouvées
+
+Story objects found
+= Objets d'histoire trouvés
+
+Jump force
+= Force de saut
+
+Turok
+= Turok
+
+Life force
+= Force vitale
+
+Tek arrows
+= Flèches tek
+
+Explosive shells
+= Cartouches explosives
+
+Tek bow
+= Arc tek
+
+Front weapon power
+= Puissance de l'arme avant
+
+Rear weapon power
+= Puissance de l'arme arrière
+
+Game screen: health, ammo, grenades, skills and unlocked weapons
+= Écran de jeu : santé, munitions, grenades, compétences et armes débloquées
+
+Game screen: the scene you go on from and the chapters that are open
+= Écran de jeu : la scène où vous reprenez et les chapitres ouverts
+
+Game screen: credits, weapon upgrades, mission stars and scores
+= Écran de jeu : crédits, améliorations d'armes, étoiles et scores des missions
+
+Game screen: cash, followers, skill points and stats of each fighter, and the bag
+= Écran de jeu : argent, abonnés, points de compétence et caractéristiques de chaque combattant, et le sac
+
+Game screen: luminaries and Dawn's abilities
+= Écran de jeu : luminaires et capacités de Dawn
+
+Game screen: spice, Fremen troops and the equipment in every place
+= Écran de jeu : épice, troupes fremen et équipement de chaque lieu
+
+Game screen: money, kills, the ship, its fuel and equipment
+= Écran de jeu : argent, victoires, le vaisseau, son carburant et son équipement
+
+The savs folder of GLFrontier
+= Le dossier savs de GLFrontier
+
+Game screen: party gold, reputation, and each character's experience, hit points, abilities and skills
+= Écran de jeu : or et réputation du groupe, et l'expérience, les points de vie, les caractéristiques et les compétences de chaque personnage
+
+Game screen: cogs, deaths and time trials of each level
+= Écran de jeu : engrenages, morts et contre-la-montre de chaque niveau
+
+Game screen: lives and score
+= Écran de jeu : vies et score
+
+Game screen: the extra sectors that are open, with best times
+= Écran de jeu : les secteurs supplémentaires ouverts, avec les meilleurs temps
+
+Game screen: experience, support, medkits, lockpicks, rewire kits, weapons and gear
+= Écran de jeu : expérience, soutien, trousses de soins, crochets, kits de recâblage, armes et équipement
+
+Game screen: money, tokens, moves and capsule toys
+= Écran de jeu : argent, jetons, techniques et jouets en capsule
+
+Game screen: rank, medals, training levels and scores, and tour of duty missions
+= Écran de jeu : grade, médailles, niveaux et scores d'entraînement, et missions de campagne
+
+Game screen: health, difficulty and Hiryu's moves
+= Écran de jeu : santé, difficulté et techniques de Hiryu
+
+Game screen: unlocked fighters
+= Écran de jeu : combattants débloqués
+
+Game screen: gold, tokens, gems, heroes, guardians and spells
+= Écran de jeu : or, jetons, gemmes, héros, gardiens et sorts
+
+The save the game exports in its options
+= La sauvegarde que le jeu exporte dans ses options
+
+Game screen: stars and jump height
+= Écran de jeu : étoiles et hauteur de saut
+
+Game screen: lives, life force, ammunition and weapons
+= Écran de jeu : vies, force vitale, munitions et armes
+
+Game screen: cash, weapon power and difficulty of every save
+= Écran de jeu : argent, puissance des armes et difficulté de chaque sauvegarde
+
+Game screen: gold and lumber
+= Écran de jeu : or et bois
+
+Club and mace
+= Gourdin et masse
+
+Shield battle
+= Combat au bouclier
+
+Attack magic
+= Magie d'attaque
+
+Defense magic
+= Magie de défense
+
+Charm magic
+= Magie de charme
+
+Money (hellers)
+= Argent (hellers)
+
+Max life points
+= Points de vie max.
+
+Astral points
+= Points astraux
+
+Max astral points
+= Points astraux max.
+
+Negative attributes
+= Attributs négatifs
+
+Superstition
+= Superstition
+
+Acrophobia
+= Acrophobie
+
+Claustrophobia
+= Claustrophobie
+
+Avarice
+= Avarice
+
+Necrophobia
+= Nécrophobie
+
+Curiosity
+= Curiosité
+
+Violent temper
+= Colère
+
+Cutting weapons
+= Armes tranchantes
+
+Pointed weapons
+= Armes d'estoc
+
+Pole arms
+= Armes d'hast
+
+Thrown weapons
+= Armes de jet
+
+Physical control
+= Maîtrise du corps
+
+Self control
+= Maîtrise de soi
+
+Hiding
+= Se cacher
+
+Carousing
+= Beuverie
+
+Converting
+= Conversion
+
+Seduction
+= Séduction
+
+Lying
+= Mensonge
+
+Appraising
+= Estimation
+
+Binding
+= Ligotage
+
+Orientation
+= Orientation
+
+Herb lore
+= Connaissance des plantes
+
+Ancient tongues
+= Langues anciennes
+
+Geography
+= Géographie
+
+History
+= Histoire
+
+Rituals
+= Rituels
+
+Read and write
+= Lire et écrire
+
+Tongues
+= Langues
+
+Craft
+= Artisanat
+
+Train animals
+= Dressage
+
+Cheating
+= Tricherie
+
+Treat disease
+= Soigner les maladies
+
+Locks
+= Serrures
+
+Danger sense
+= Sens du danger
+
+Game screen: each character's money, life points, attributes and skills
+= Écran de jeu : argent, points de vie, attributs et compétences de chaque personnage
+
+Game screen: gold, fame, attributes, skills and unspent points
+= Écran de jeu : or, renommée, attributs, compétences et points à dépenser
+
+Game screen: money, the characters and the bag
+= Écran de jeu : argent, les personnages et le sac
+
+Game screen: Drake's attributes, hit points and skills
+= Écran de jeu : attributs, points de vie et compétences de Drake
+
+Weapon use
+= Maniement des armes
+
+Detect magic
+= Détection de la magie
+
+Trigger
+= Déclenchement
+
+Dazzle
+= Éblouissement
+
+Zap
+= Zap
+
+Calm
+= Apaisement
+
+Flame dart
+= Dard de feu
+
+Fetch
+= Rapporter
+
+Food rations
+= Rations de nourriture
+
+Magic mushrooms
+= Champignons magiques
+
+Mana potions
+= Potions de mana
+
+Vigor potions
+= Potions de vigueur
+
+Times
+= Nombre de fois
+
+Blessings
+= Bénédictions
+
+Callings
+= Vocations
+
+Boss kills while blessed
+= Boss vaincus sous bénédiction
+
+Game screen: the hero's attributes, skills, spells, money and items
+= Écran de jeu : attributs, compétences, sorts, argent et objets du héros
+
+Game screen: runs, aspects, weapons, seeds, blessings, relics and boss kills
+= Écran de jeu : parties, aspects, armes, graines, bénédictions, reliques et boss vaincus
+
+Robe
+= Robe
+
+Scarf length
+= Longueur de l'écharpe
+
+Journeys
+= Voyages
+
+Symbol
+= Symbole
+
+Journeys completed
+= Voyages terminés
+
+Symbols found
+= Symboles trouvés
+
+Symbol 1
+= Symbole 1
+
+Symbol 2
+= Symbole 2
+
+Symbol 3
+= Symbole 3
+
+Symbol 4
+= Symbole 4
+
+Game screen: robe, scarf length, symbols found and journeys completed
+= Écran de jeu : robe, longueur de l'écharpe, symboles trouvés et voyages terminés
+
+Close the game first. The values before this adventure come back when you leave it unfinished.
+= Fermez d'abord le jeu. Les valeurs d'avant cette aventure reviennent si vous la quittez sans la terminer.
+
+Before this adventure
+= Avant cette aventure
+
+Game screen: coins, stars, score and the size of the bag
+= Écran de jeu : pièces, étoiles, score et taille du sac
+
+Opens with every value of the progress file by name: stars, scores and challenges of each level, unlocked parts and sandboxes
+= Ouvre chaque valeur du fichier de progression par son nom : étoiles, scores et défis de chaque niveau, pièces débloquées et bacs à sable
+
+Opens with every value the game keeps, by name: story flags, each character, the rooms and objects. Numbers can be changed
+= Ouvre chaque valeur que le jeu conserve, par son nom : indicateurs de l'histoire, chaque personnage, les salles et les objets. Les nombres sont modifiables
+
+Opens with the finished missions, challenges and collectables, the play time and the game's statistics
+= Ouvre les missions, défis et objets à collectionner terminés, le temps de jeu et les statistiques du jeu
+
+0.sav from the save folder of StarRupture. Data points and the level and reputation of each corporation. Close the game first.
+= 0.sav depuis le dossier de sauvegarde de StarRupture. Points de données, niveau et réputation de chaque corporation. Fermez d'abord le jeu.
+
+A scrolls
+= Parchemins A
+
+Aircraft set slots
+= Emplacements d'ensembles d'avions
+
+Ashbite
+= Ashbite
+
+Assemblies finished
+= Assemblages terminés
+
+Attack upgrades
+= Améliorations d'attaque
+
+B scrolls
+= Parchemins B
+
+Bad endings
+= Mauvaises fins
+
+Baseball
+= Baseball
+
+Biggest multikill
+= Plus gros multikill
+
+Birdstar
+= Birdstar
+
+Bolin
+= Bolin
+
+Bomb Run
+= Bomb Run
+
+Boss2
+= Boss2
+
+BuildSave_0.sav from the save folder of Belmont's Curse. Level, experience and upgrade fragments. Close the game first.
+= BuildSave_0.sav depuis le dossier de sauvegarde de Belmont's Curse. Niveau, expérience et fragments d'amélioration. Fermez d'abord le jeu.
+
+C scrolls
+= Parchemins C
+
+Campaign.sav from %LOCALAPPDATA%\\BANDAI NAMCO Entertainment\\ACE COMBAT 8\\Saved\\SaveGames. MRP, score and hangar slots. Close the game first.
+= Campaign.sav depuis %LOCALAPPDATA%\BANDAI NAMCO Entertainment\ACE COMBAT 8\Saved\SaveGames. MRP, score et emplacements de hangar. Fermez d'abord le jeu.
+
+CareLess
+= CareLess
+
+Classy
+= Classy
+
+Clover tickets
+= Tickets trèfle
+
+Cody wins
+= Victoires de Cody
+
+Cody's best score
+= Record de Cody
+
+Connor
+= Connor
+
+Continence
+= Continence
+
+Corporations
+= Corporations
+
+Customize_v002.sav from the save folder of Shinobi Striker. The scrolls of each grade and your rank points. Close the game first.
+= Customize_v002.sav depuis le dossier de sauvegarde de Shinobi Striker. Les parchemins de chaque grade et vos points de rang. Fermez d'abord le jeu.
+
+D scrolls
+= Parchemins D
+
+Data points
+= Points de données
+
+Defence upgrades
+= Améliorations de défense
+
+Drakkan
+= Drakkan
+
+Extra spins
+= Tours en plus
+
+Forge material 1
+= Matériau de forge 1
+
+Forge material 2
+= Matériau de forge 2
+
+Forge material 3
+= Matériau de forge 3
+
+GameDataFull.json from %USERPROFILE%\\AppData\\LocalLow\\Panik\\CloverPit\\SaveData\\GameData. Clover tickets, spins and run counts. Coins are kept in a packed form and stay in the Tree. Close the game first.
+= GameDataFull.json depuis %USERPROFILE%\AppData\LocalLow\Panik\CloverPit\SaveData\GameData. Tickets trèfle, tours et nombre de parties. Les pièces sont enregistrées sous forme compactée et restent dans l'Arbre. Fermez d'abord le jeu.
+
+GameSlot_0.sav from %LOCALAPPDATA%\\EnderMagnolia\\Saved\\SaveGames. Level and currencies. Close the game first.
+= GameSlot_0.sav depuis %LOCALAPPDATA%\EnderMagnolia\Saved\SaveGames. Niveau et monnaies. Fermez d'abord le jeu.
+
+Gerald
+= Gerald
+
+Good endings
+= Bonnes fins
+
+Health fragments
+= Fragments de santé
+
+Hero experience
+= Expérience des héros
+
+Highest damage
+= Dégâts maximum
+
+Highest island
+= Île la plus haute
+
+Ignus
+= Ignus
+
+Illiana
+= Illiana
+
+Intimate
+= Intimate
+
+Level 16
+= Niveau 16
+
+Level 17
+= Niveau 17
+
+Lofi
+= Lofi
+
+MRP
+= MRP
+
+Malik
+= Malik
+
+Mana fragments
+= Fragments de mana
+
+May wins
+= Victoires de May
+
+May's best score
+= Record de May
+
+Most gold
+= Record d'or
+
+Most purchases
+= Record d'achats
+
+Myriath
+= Myriath
+
+Oni
+= Oni
+
+OrientalInsomniac
+= OrientalInsomniac
+
+OrientalTechno
+= OrientalTechno
+
+Player_<Steam id>.sav from the PlayerData folder of a world in %LOCALAPPDATA%\\AbioticFactor\\Saved\\SaveGames. Money, needs, health, skills and item stacks. Close the game first.
+= Player_<Steam id>.sav depuis le dossier PlayerData d'un monde dans %LOCALAPPDATA%\AbioticFactor\Saved\SaveGames. Argent, besoins, santé, compétences et piles d'objets. Fermez d'abord le jeu.
+
+Plunger
+= Plunger
+
+Prismatic
+= Prismatic
+
+Rare currency
+= Monnaie rare
+
+Rhodes
+= Rhodes
+
+S scrolls
+= Parchemins S
+
+SVT
+= SVT
+
+Save1.sav from %USERPROFILE%\\AppData\\LocalLow\\ArkProject\\ChronoArk. Time money and the gold kept between runs. Close the game first.
+= Save1.sav depuis %USERPROFILE%\AppData\LocalLow\ArkProject\ChronoArk. Argent du temps et or conservé entre les parties. Fermez d'abord le jeu.
+
+SaveData from the save folder of Warhammer Survivors. Coins. Close the game first.
+= SaveData depuis le dossier de sauvegarde de Warhammer Survivors. Pièces. Fermez d'abord le jeu.
+
+SaveData.Nuts from %LOCALAPPDATA%\\ItTakesTwo. Minigame high scores and wins. The chapter you have reached stays in the Tree. Close the game first.
+= SaveData.Nuts depuis %LOCALAPPDATA%\ItTakesTwo. Records et victoires des mini-jeux. Le chapitre atteint reste dans l'Arbre. Fermez d'abord le jeu.
+
+SaveSlot.sav from %LOCALAPPDATA%\\CrabChampions\\Saved\\SaveGames. Keys, account level and the wins and attempts of each difficulty. Close the game first.
+= SaveSlot.sav depuis %LOCALAPPDATA%\CrabChampions\Saved\SaveGames. Clés, niveau de compte, victoires et essais de chaque difficulté. Fermez d'abord le jeu.
+
+Saved money
+= Argent mis de côté
+
+Smokin
+= Smokin
+
+SongOfTheSea
+= SongOfTheSea
+
+Spins left
+= Tours restants
+
+Stages completed
+= Niveaux terminés
+
+Story.slot save from the save folder of ReStory. The money in your wallet. Close the game first.
+= Story.slot depuis le dossier de sauvegarde de ReStory. L'argent de votre portefeuille. Fermez d'abord le jeu.
+
+Tank Brothers
+= Tank Brothers
+
+Time money
+= Argent du temps
+
+Total MRP
+= MRP total
+
+Tug of War
+= Tug of War
+
+Whack-A-Cody
+= Whack-A-Cody
+
+World 0
+= Monde 0
+
+Zefira
+= Zefira
+
+data.sav from the User folder inside the game's install folder. Tries for the first worlds. Close the game first.
+= data.sav depuis le dossier User de l'installation. Essais dans les premiers mondes. Fermez d'abord le jeu.
+
+profile.json from the save folder of House Flipper 2. Money and statistics. Close the game first.
+= profile.json depuis le dossier de sauvegarde de House Flipper 2. Argent et statistiques. Fermez d'abord le jeu.
+
+save.haste from the save folder of HASTE. The health, energy and resource of the run in progress. Close the game first.
+= save.haste depuis le dossier de sauvegarde de HASTE. La santé, l'énergie et la ressource de la partie en cours. Fermez d'abord le jeu.
+
+save.json from Steam\\userdata\\<account>\\1337520\\remote. Totals and records across your runs. Close the game first.
+= save.json depuis Steam\userdata\<account>\1337520\remote. Totaux et records de toutes vos parties. Fermez d'abord le jeu.
+
+slot1.rdsave from the save folder of Rhythm Doctor. The rank of each level. Close the game first.
+= slot1.rdsave depuis le dossier de sauvegarde de Rhythm Doctor. Le rang de chaque niveau. Fermez d'abord le jeu.
+
+slot_1.lua to slot_3.lua from the save folder of Kingdom Rush 6. Gems, difficulty, items, level stars and hero experience. Close the game first.
+= slot_1.lua à slot_3.lua depuis le dossier de sauvegarde de Kingdom Rush 6. Gemmes, difficulté, objets, étoiles des niveaux et expérience des héros. Fermez d'abord le jeu.
+
+users.xml from the Shadow Fight 2 save folder. Coins, gems, level, experience and forge materials. Close the game first.
+= users.xml depuis le dossier de sauvegarde de Shadow Fight 2. Pièces, gemmes, niveau, expérience et matériaux de forge. Fermez d'abord le jeu.
+
+Game screen: MRP, score and aircraft set slots. The packed save is unpacked and its checksum written again
+= Écran de jeu : MRP, score et emplacements d'ensembles d'avions. La sauvegarde compactée est décompactée et sa somme de contrôle réécrite
+
+Game screen: clover tickets, spins and run counts. The save's XOR encryption is removed and put back on save
+= Écran de jeu : tickets trèfle, tours et nombre de parties. Le chiffrement XOR est retiré puis remis à l'enregistrement
+
+Game screen: coins, gems, level, experience and forge materials
+= Écran de jeu : pièces, gemmes, niveau, expérience et matériaux de forge
+
+Game screen: data points and each corporation's level and reputation
+= Écran de jeu : points de données, niveau et réputation de chaque corporation
+
+Game screen: gems, difficulty, items, level stars and hero experience
+= Écran de jeu : gemmes, difficulté, objets, étoiles des niveaux et expérience des héros
+
+Game screen: health, energy and resource of the run
+= Écran de jeu : santé, énergie et ressource de la partie
+
+Game screen: keys, account level and the record of each difficulty
+= Écran de jeu : clés, niveau de compte et bilan de chaque difficulté
+
+Game screen: level and currencies
+= Écran de jeu : niveau et monnaies
+
+Game screen: level, experience and upgrade fragments
+= Écran de jeu : niveau, expérience et fragments d'amélioration
+
+Game screen: money, needs, health, skills and item stacks
+= Écran de jeu : argent, besoins, santé, compétences et piles d'objets
+
+Game screen: scrolls and rank points
+= Écran de jeu : parchemins et points de rang
+
+Game screen: the high scores and wins of the minigames
+= Écran de jeu : records et victoires des mini-jeux
+
+Game screen: the money in your wallet
+= Écran de jeu : l'argent de votre portefeuille
+
+Game screen: the rank of each level
+= Écran de jeu : le rang de chaque niveau
+
+Game screen: time money and the saved gold
+= Écran de jeu : argent du temps et or conservé
+
+Game screen: totals and records across your runs
+= Écran de jeu : totaux et records de toutes vos parties
+
+Game screen: tries on the first worlds
+= Écran de jeu : essais dans les premiers mondes
+
+Game screen: your coins
+= Écran de jeu : vos pièces
+
+(open the file with the file browser)
+= (ouvrez le fichier avec l'explorateur de fichiers)
+
+RhythmWeightlifter
+= RhythmWeightlifter
+
+OrientalDubstep
+= OrientalDubstep
+
+IntimateH
+= IntimateH
+
+GongXi
+= GongXi
+
+Unreachable
+= Unreachable
+
+Pomeranian
+= Pomeranian
+
+SongOfTheSeaH
+= SongOfTheSeaH
+
+BeansHopper
+= BeansHopper
+
+MeetAndTweet
+= MeetAndTweet
+
+Lounge
+= Lounge
+
+ClassyH
+= ClassyH
+
+DistantDuet
+= DistantDuet
+
+DistantDuetH
+= DistantDuetH
+
+Lesmis
+= Lesmis
+
+BlackestLuxuryCar
+= BlackestLuxuryCar
+
+Heldbeats
+= Heldbeats
+
+Unbeatable
+= Unbeatable
+
+Invisible
+= Invisible
+
+InvisibleH
+= InvisibleH
+
+Steinway
+= Steinway
+
+KnowYou
+= KnowYou
+
+Murmurs
+= Murmurs
+
+SparkLine
+= SparkLine
+
+InsomniacHard
+= InsomniacHard
+
+LuckyBreak
+= LuckyBreak
+
+Freezeshot
+= Freezeshot
+
+VividStasis
+= VividStasis
+
+FreezeshotH
+= FreezeshotH
+
+AthleteTherapy
+= AthleteTherapy
+
+StevensonsTango
+= StevensonsTango
+
+AthleteFinale
+= AthleteFinale
+
+HaileyDuet
+= HaileyDuet
+
+Beatblock
+= Beatblock
+
+EdegaRave
+= EdegaRave
+
+PaigesReckoning
+= PaigesReckoning
+
+Blurred
+= Blurred
+
+Bitterness
+= Bitterness
+
 Save1.sav to Save3.sav and AutoSave.sav from the game's SaveGames folder. Gold, health, courage, level and experience. Close the game first.
 = Save1.sav à Save3.sav et AutoSave.sav dans le dossier SaveGames du jeu. Or, santé, courage, niveau et expérience. Fermez d'abord le jeu.
 
@@ -70529,9 +71573,6 @@ Game screen: spirit stones, experience, HP, aptitude, comprehension and age
 GameProgress0.brp, one for each save slot. Close the game first.
 = GameProgress0.brp, un par emplacement. Fermez d'abord le jeu.
 
-Locks
-= Verrous
-
 Game screen: reputation in each area, unlocked characters and locked abilities
 = Écran de jeu : réputation dans chaque zone, personnages débloqués et capacités verrouillées
 
@@ -70586,8 +71627,8 @@ Careers and sandboxes from %USERPROFILE%\Saved Games\Frontier Developments\Juras
 Chitose
 = Chitose
 
-CommanderSlot000.sav from %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames. The officers of your station: their trait, missions, years of service and stress. Stress runs from 0 to 1 and is only in the file for officers who have some. Close the game first.
-= CommanderSlot000.sav depuis %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames. Les agents de votre poste : trait, missions, années de service et stress. Le stress va de 0 à 1 et ne figure dans le fichier que pour les agents qui en ont. Fermez d'abord le jeu.
+CommanderSlot000.sav from %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames. The officers of your station: their trait, missions, years of service and stress. Stress runs from 0 to 1 and is only in the file for officers who have some. A file with the game's checksum in it opens for viewing only. Close the game first.
+= CommanderSlot000.sav depuis %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames. Les agents de votre poste : trait, missions, années de service et stress. Le stress va de 0 à 1 et ne figure dans le fichier que pour les agents qui en ont. Un fichier qui contient la somme de contrôle du jeu est en lecture seule. Fermez d'abord le jeu.
 
 Crazy Delivery, course {0}
 = Crazy Delivery, parcours {0}
@@ -70607,8 +71648,8 @@ Game screen: every character's traits and trait points, archetype levels, materi
 Game screen: money, the upgrades of the Goromaru and the best scores of the minigames. The save is decrypted, with its checksum kept right
 = Écran de jeu : l'argent, les améliorations du Goromaru et les meilleurs scores des mini-jeux. La sauvegarde est déchiffrée et sa somme de contrôle reste juste
 
-Game screen: the best rating, best time and times completed of every mission (LevelStats.sav), and the missions and grades that open rewards (MetaGameProfile.sav). Commander mode (CommanderSlot000.sav): every officer's trait, missions, years of service and stress
-= Écran de jeu : le meilleur score, le meilleur temps et le nombre de fins de chaque mission (LevelStats.sav), et les missions et notes qui ouvrent des récompenses (MetaGameProfile.sav). Mode commandant (CommanderSlot000.sav) : le trait, les missions, les années de service et le stress de chaque agent
+Game screen: the best rating, best time and times completed of every mission (LevelStats.sav), and the missions and grades that open rewards (MetaGameProfile.sav). Commander mode (CommanderSlot000.sav): every officer's trait, missions, years of service and stress (a file with the game's checksum in it can only be viewed)
+= Écran de jeu : le meilleur score, le meilleur temps et le nombre de fins de chaque mission (LevelStats.sav), et les missions et notes qui ouvrent des récompenses (MetaGameProfile.sav). Mode commandant (CommanderSlot000.sav) : le trait, les missions, les années de service et le stress de chaque agent (un fichier qui contient la somme de contrôle du jeu est en lecture seule)
 
 Game screen: the best score and best time of every mission, on normal and on hard. The save's encryption and checksum are redone on write
 = Écran de jeu : le meilleur score et le meilleur temps de chaque mission, en normal et en difficile. Le chiffrement et la somme de contrôle de la sauvegarde sont refaits à l'écriture
@@ -70729,3 +71770,174 @@ profile.sav from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, in the folder named af
 
 save_0.sav, save_1.sav and so on from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, in the folder named after your account: one file for each character. Shows the places, bosses and items that the campaign and the adventure rolled, and the area each is in. A new difficulty counts for the world as it is, without a new roll. Close the game first.
 = save_0.sav, save_1.sav et ainsi de suite depuis %LOCALAPPDATA%\Remnant2\Saved\SaveGames, dans le dossier au nom de votre compte : un fichier par personnage. Montre les lieux, boss et objets tirés par la campagne et l'aventure, et la zone où chacun se trouve. Une nouvelle difficulté vaut pour le monde tel qu'il est, sans nouveau tirage. Fermez d'abord le jeu.
+
+This commander file has a checksum from the game that the editor can't work out again, so it opens for viewing only.
+= Ce fichier de commandant contient une somme de contrôle du jeu que l'éditeur ne peut pas recalculer : il est donc en lecture seule.
+
+Ball
+= Balle
+
+Recall capacity
+= Capacité de rappel
+
+Recall cooldown
+= Recharge du rappel
+
+Piercing damage
+= Dégâts perforants
+
+Poison damage
+= Dégâts de poison
+
+Lightning damage
+= Dégâts de foudre
+
+Unlocked chapters
+= Chapitres débloqués
+
+Air combo
+= Combo aérien
+
+Extra speed
+= Vitesse bonus
+
+Damage reduction
+= Réduction des dégâts
+
+Last finished level
+= Dernier niveau terminé
+
+Last played level
+= Dernier niveau joué
+
+Last unlocked scroll
+= Dernier parchemin débloqué
+
+Levels shown
+= Niveaux affichés
+
+Thrust boots
+= Bottes à propulsion
+
+Day levels finished
+= Niveaux de jour terminés
+
+Night levels finished
+= Niveaux de nuit terminés
+
+Blood cleaned (%)
+= Sang nettoyé (%)
+
+Originite
+= Originite
+
+Crystals to spend
+= Cristaux à dépenser
+
+Crystals found
+= Cristaux trouvés
+
+Hints used
+= Indices utilisés
+
+Zones
+= Zones
+
+ballStats_<colour>.json. Close the game first.
+= ballStats_<colour>.json. Fermez d'abord le jeu.
+
+saveslot.sav. Close the game first.
+= saveslot.sav. Fermez d'abord le jeu.
+
+BIOS_SG<N>.sav. Close the game first.
+= BIOS_SG<N>.sav. Fermez d'abord le jeu.
+
+VRSave.sav. Close the game first.
+= VRSave.sav. Fermez d'abord le jeu.
+
+CloudCutter.sav. Close the game first.
+= CloudCutter.sav. Fermez d'abord le jeu.
+
+PlayerPrefs (.reg). Close the game first.
+= PlayerPrefs (.reg). Fermez d'abord le jeu.
+
+PlayerState.dat. Close the game first.
+= PlayerState.dat. Fermez d'abord le jeu.
+
+doorsparadoxlive.dat. Close the game first.
+= doorsparadoxlive.dat. Fermez d'abord le jeu.
+
+SaveData.sav. Close the game first.
+= SaveData.sav. Fermez d'abord le jeu.
+
+Traveler.sav. Close the game first.
+= Traveler.sav. Fermez d'abord le jeu.
+
+PlayerProgress_BossId<N>.dat. Close the game first.
+= PlayerProgress_BossId<N>.dat. Fermez d'abord le jeu.
+
+userdata/<account>/1544360/remote/0. Close the game first.
+= userdata/<account>/1544360/remote/0. Fermez d'abord le jeu.
+
+save.sav. Close the game first.
+= save.sav. Fermez d'abord le jeu.
+
+saveFileOneRef.dat. Close the game first.
+= saveFileOneRef.dat. Fermez d'abord le jeu.
+
+data.sav. Close the game first.
+= data.sav. Fermez d'abord le jeu.
+
+save_fallback.dat. Close the game first.
+= save_fallback.dat. Fermez d'abord le jeu.
+
+game_data.txt. Close the game first.
+= game_data.txt. Fermez d'abord le jeu.
+
+Game screen: each ball's damage, speed and recall
+= Écran de jeu : dégâts, vitesse et rappel de chaque balle
+
+Game screen: the chapter and the chapters unlocked
+= Écran de jeu : le chapitre et les chapitres débloqués
+
+Game screen: level, experience and kill counts
+= Écran de jeu : niveau, expérience et nombre d'ennemis tués
+
+Game screen: ammo and skills
+= Écran de jeu : munitions et compétences
+
+Game screen: the level reached and unlocked ships
+= Écran de jeu : le niveau atteint et les vaisseaux débloqués
+
+Game screen: coins, crafting resources, level and experience
+= Écran de jeu : pièces, ressources de fabrication, niveau et expérience
+
+Game screen: the last finished level and scroll
+= Écran de jeu : le dernier niveau terminé et le dernier parchemin
+
+Game screen: grenades and the area reached
+= Écran de jeu : grenades et zone atteinte
+
+Game screen: health, act and chapter
+= Écran de jeu : santé, acte et chapitre
+
+Game screen: butterflies collected
+= Écran de jeu : papillons ramassés
+
+Game screen: the current level and the levels shown
+= Écran de jeu : le niveau actuel et les niveaux affichés
+
+Game screen: ammo, medkits, grenades, weapons and chapters
+= Écran de jeu : munitions, trousses de soin, grenades, armes et chapitres
+
+Game screen: finished levels, secrets and deaths
+= Écran de jeu : niveaux terminés, secrets et morts
+
+Game screen: finished day and night levels and each level's state
+= Écran de jeu : niveaux de jour et de nuit terminés et état de chaque niveau
+
+Game screen: Originite and runs played
+= Écran de jeu : Originite et parties jouées
+
+Game screen: crystals and deaths, in total and by zone
+= Écran de jeu : cristaux et morts, au total et par zone

@@ -39615,9 +39615,6 @@ OKAMI (all 30 save slots in one file)
 Opens as JSON (with its byte-order mark kept): the session in each slot, every value by name. Most numbers are stored as text ("4355"), so keep them in quotes
 = 以 JSON 打开（保留其字节序标记）：每个存档位中的会话，每个数值按名称列出。大多数数字以文本形式存储（"4355"），因此请保留引号
 
-Opens as JSON, every value by name
-= 以 JSON 打开，每个数值按名称列出
-
 Opens as JSON, every value by name. The save's XOR encryption is removed and put back on save
 = 以 JSON 打开，每个数值按名称列出。存档的 XOR 加密会被去除，并在保存时重新套上
 
@@ -39635,9 +39632,6 @@ Opens as JSON: money, the roster, stats, equipment and inventory, every value by
 
 Opens as an Unreal save: every property by name, numbers and text changed in place
 = 以 Unreal 存档打开：每个属性按名称列出，数字和文本就地修改
-
-Opens as an Unreal save: the packed save data is unpacked, every property shown by name in sections, numbers and text changed in place, and the save's checksum written again
-= 以 Unreal 存档打开：打包的存档数据会被解包，每个属性按名称分节显示，数字和文本就地修改，存档的校验和会重新写入
 
 Opens in the Hex view for Value search (find your stud count, then change it); the older TT Games saves are not encrypted. No dedicated screen yet
 = 在十六进制视图中打开，以便使用数值搜索（查找你的 stud 数量，然后修改它）。暂无专属界面
@@ -39918,8 +39912,8 @@ Common places emulators and games keep save files:
 Common places games keep save files on this PC:
 = 这台电脑上游戏常用的存档位置：
 
-{0} games, {1} of them with a screen of their own: Elden Ring, Baldur's Gate, Mass Effect, Final Fantasy, Stardew Valley, Terraria, Cyberpunk 2077 and many more · Pokémon Gen I–III (emulator saves) · {2}
-= {0} 款游戏，其中 {1} 款有专属界面：Elden Ring、Baldur's Gate、Mass Effect、Final Fantasy、Stardew Valley、Terraria、Cyberpunk 2077 等等 · 宝可梦第一至三世代（模拟器存档） · {2}
+Supports {0}+ PC games and {1}+ console games, {2} of them with a screen of their own: Elden Ring, Baldur's Gate, Mass Effect, Final Fantasy, Stardew Valley, Terraria, Cyberpunk 2077 and many more · Pokémon Gen I–III (emulator saves) · {3}
+= 支持 {0}+ 款 PC 游戏和 {1}+ 款主机游戏，其中 {2} 款有专属界面：Elden Ring、Baldur's Gate、Mass Effect、Final Fantasy、Stardew Valley、Terraria、Cyberpunk 2077 等等 · 宝可梦第一至三世代（模拟器存档） · {3}
 
 the full list is on the website
 = 完整列表见网站
@@ -70330,6 +70324,1056 @@ Game screen: gold, debt, prestige, stock and staff experience
 Game screen: Copper, Genuine Qi and Accolades
 = 游戏界面：铜钱、真气和功绩
 
+Sprint stamina
+= 冲刺耐力
+
+Breath-holding stamina
+= 屏息耐力
+
+Primary weapon durability
+= 主武器耐久度
+
+Contact grenades
+= 触发手雷
+
+Handguns
+= 手枪类
+
+Last zone open
+= 已开放的最后区域
+
+Last scene open
+= 已开放的最后场景
+
+Drones destroyed
+= 击毁的无人机
+
+Anar-Chi
+= Anar-Chi
+
+Luminaries
+= 光球
+
+Held
+= 持有数
+
+Smash dash
+= 冲撞冲刺
+
+Ghost dash
+= 幽灵冲刺
+
+Spice (tens of kg)
+= 香料（10公斤）
+
+Spice skill
+= 香料技能
+
+Military skill
+= 军事技能
+
+Ecology skill
+= 生态技能
+
+People (tens)
+= 人数（十人）
+
+Troop equipment
+= 部队装备
+
+Harvesters
+= 采集机
+
+Ornithopters
+= 扑翼机
+
+Krys knives
+= 晶牙匕
+
+Laser guns
+= 激光枪
+
+Weirding modules
+= 音波模块
+
+Atomics
+= 原子武器
+
+Bulbs
+= 球茎
+
+Spice field
+= 香料田
+
+Spice density
+= 香料密度
+
+A save of the Amiga or Atari ST version, or of GLFrontier. Close the game first.
+= Amiga 或 Atari ST 版、或 GLFrontier 的存档。请先关闭游戏。
+
+Federal points
+= 联邦点数
+
+Imperial points
+= 帝国点数
+
+Registration
+= 注册号
+
+Drive
+= 引擎
+
+Free cargo space
+= 剩余货舱空间
+
+Laser Cooling Booster
+= 激光冷却增强器
+
+Auto Refueller
+= 自动加油器
+
+Military Cameras
+= 军用摄像机
+
+ECM System
+= ECM 系统
+
+Fuel Scoop
+= 燃料收集器
+
+Autopilot
+= 自动驾驶
+
+Radar Mapper
+= 雷达测绘仪
+
+Naval ECM System
+= 海军 ECM 系统
+
+Hyperspace Cloud Analyser
+= 超空间云分析仪
+
+Fighter Launch Device
+= 战斗机发射装置
+
+Energy Bomb
+= 能量炸弹
+
+Escape Capsule
+= 逃生舱
+
+Energy Booster Unit
+= 能量增强器
+
+Cargo Scoop Conversion
+= 货物收集器改装
+
+Atmospheric Shielding
+= 大气护盾
+
+Animal empathy
+= 动物共情
+
+Bluff
+= 唬骗
+
+Disable device
+= 解除装置
+
+Knowledge (arcana)
+= 知识（奥秘）
+
+Move silently
+= 潜行
+
+Open lock
+= 开锁
+
+Use magic device
+= 使用魔法装置
+
+Wilderness lore
+= 野外知识
+
+Cogs collected
+= 收集的齿轮
+
+Blocks collected
+= 收集的方块
+
+Blocks built
+= 建造的方块
+
+Blue crates smashed
+= 打碎的蓝色箱子
+
+Cogs
+= 齿轮
+
+Time trial unlocked
+= 计时赛已解锁
+
+Pickups
+= 拾取次数
+
+Extra sectors
+= 额外扇区
+
+Neighborhood skill points
+= 街区技能点
+
+Rewire kits
+= 重接线工具包
+
+Remnants and relics
+= 残骸与遗物
+
+Hand moves
+= 手技
+
+Leg moves
+= 腿技
+
+Throws
+= 投技
+
+Capsule toys
+= 扭蛋玩具
+
+Tour of duty score
+= 服役得分
+
+Corellian Cross
+= Corellian Cross
+
+Mantooine Medallion
+= Mantooine Medallion
+
+Star of Alderaan
+= Star of Alderaan
+
+Pilot Proving Ground
+= 飞行员试炼场
+
+Tours of duty
+= 服役期
+
+Historical missions
+= 历史任务
+
+Tour missions
+= 服役任务
+
+Hiryu
+= Hiryu
+
+Close the browser first.
+= 请先关闭浏览器。
+
+The save you export in the options, as a text file. Close the game first.
+= 在选项中导出的存档文本文件。请先关闭游戏。
+
+Infinity gems
+= 无限宝石
+
+Active infinity tokens
+= 生效的无限代币
+
+Inactive infinity tokens
+= 未生效的无限代币
+
+Highest cleared level
+= 通过的最高关卡
+
+Valor points
+= 英勇点数
+
+Stars found
+= 找到的星星
+
+Story objects found
+= 找到的故事物品
+
+Jump force
+= 跳跃力
+
+Turok
+= Turok
+
+Life force
+= 生命之力
+
+Tek arrows
+= 爆破箭
+
+Explosive shells
+= 爆炸霰弹
+
+Tek bow
+= 爆破弓
+
+Front weapon power
+= 前部武器威力
+
+Rear weapon power
+= 后部武器威力
+
+Game screen: health, ammo, grenades, skills and unlocked weapons
+= 游戏界面：生命值、弹药、手雷、技能和已解锁的武器
+
+Game screen: the scene you go on from and the chapters that are open
+= 游戏界面：继续游戏的场景和已开放的章节
+
+Game screen: credits, weapon upgrades, mission stars and scores
+= 游戏界面：点数、武器升级、任务星级和得分
+
+Game screen: cash, followers, skill points and stats of each fighter, and the bag
+= 游戏界面：每位斗士的现金、粉丝、技能点和属性，以及背包
+
+Game screen: luminaries and Dawn's abilities
+= 游戏界面：光球和 Dawn 的能力
+
+Game screen: spice, Fremen troops and the equipment in every place
+= 游戏界面：香料、弗雷曼部队和各地的装备
+
+Game screen: money, kills, the ship, its fuel and equipment
+= 游戏界面：金钱、击坠数、飞船及其燃料和装备
+
+The savs folder of GLFrontier
+= GLFrontier 的 savs 文件夹
+
+Game screen: party gold, reputation, and each character's experience, hit points, abilities and skills
+= 游戏界面：队伍的金币和声望，以及每个角色的经验、生命值、属性和技能
+
+Game screen: cogs, deaths and time trials of each level
+= 游戏界面：每个关卡的齿轮、死亡次数和计时赛
+
+Game screen: lives and score
+= 游戏界面：生命数和得分
+
+Game screen: the extra sectors that are open, with best times
+= 游戏界面：已开放的额外扇区和最佳时间
+
+Game screen: experience, support, medkits, lockpicks, rewire kits, weapons and gear
+= 游戏界面：经验、支援、医疗包、撬锁工具、重接线工具包、武器和装备
+
+Game screen: money, tokens, moves and capsule toys
+= 游戏界面：金钱、代币、招式和扭蛋玩具
+
+Game screen: rank, medals, training levels and scores, and tour of duty missions
+= 游戏界面：军衔、勋章、训练等级和得分，以及服役任务
+
+Game screen: health, difficulty and Hiryu's moves
+= 游戏界面：生命值、难度和飞龙的招式
+
+Game screen: unlocked fighters
+= 游戏界面：已解锁的斗士
+
+Game screen: gold, tokens, gems, heroes, guardians and spells
+= 游戏界面：金币、代币、宝石、英雄、守护者和法术
+
+The save the game exports in its options
+= 游戏在选项中导出的存档
+
+Game screen: stars and jump height
+= 游戏界面：星星和跳跃高度
+
+Game screen: lives, life force, ammunition and weapons
+= 游戏界面：生命数、生命之力、弹药和武器
+
+Game screen: cash, weapon power and difficulty of every save
+= 游戏界面：每个存档的现金、武器威力和难度
+
+Game screen: gold and lumber
+= 游戏界面：黄金和木材
+
+Club and mace
+= 棍棒与钉锤
+
+Shield battle
+= 盾牌战斗
+
+Attack magic
+= 攻击魔法
+
+Defense magic
+= 防御魔法
+
+Charm magic
+= 魅惑魔法
+
+Money (hellers)
+= 金钱（赫勒）
+
+Max life points
+= 最大生命点数
+
+Astral points
+= 星界点数
+
+Max astral points
+= 最大星界点数
+
+Negative attributes
+= 负面属性
+
+Superstition
+= 迷信
+
+Acrophobia
+= 恐高
+
+Claustrophobia
+= 幽闭恐惧
+
+Avarice
+= 贪婪
+
+Necrophobia
+= 恐尸
+
+Curiosity
+= 好奇心
+
+Violent temper
+= 暴躁
+
+Cutting weapons
+= 砍击武器
+
+Pointed weapons
+= 刺击武器
+
+Pole arms
+= 长柄武器
+
+Thrown weapons
+= 投掷武器
+
+Physical control
+= 身体控制
+
+Self control
+= 自制力
+
+Hiding
+= 躲藏
+
+Carousing
+= 豪饮
+
+Converting
+= 劝化
+
+Seduction
+= 魅惑
+
+Lying
+= 说谎
+
+Appraising
+= 估价
+
+Binding
+= 捆绑
+
+Orientation
+= 辨向
+
+Herb lore
+= 草药知识
+
+Ancient tongues
+= 古代语言
+
+Geography
+= 地理
+
+History
+= 历史
+
+Rituals
+= 仪式
+
+Read and write
+= 读写
+
+Tongues
+= 语言
+
+Craft
+= 手艺
+
+Train animals
+= 驯兽
+
+Cheating
+= 出千
+
+Treat disease
+= 治疗疾病
+
+Locks
+= 锁具
+
+Danger sense
+= 危险感知
+
+Game screen: each character's money, life points, attributes and skills
+= 游戏界面：每个角色的金钱、生命点数、属性和技能
+
+Game screen: gold, fame, attributes, skills and unspent points
+= 游戏界面：金币、名望、属性、技能和未用点数
+
+Game screen: money, the characters and the bag
+= 游戏界面：金钱、角色和背包
+
+Game screen: Drake's attributes, hit points and skills
+= 游戏界面：德雷克的属性、生命值和技能
+
+Weapon use
+= 武器使用
+
+Detect magic
+= 侦测魔法
+
+Trigger
+= 触发
+
+Dazzle
+= 炫目
+
+Zap
+= Zap
+
+Calm
+= 安抚
+
+Flame dart
+= 火焰飞镖
+
+Fetch
+= 取物
+
+Food rations
+= 口粮
+
+Magic mushrooms
+= 魔法蘑菇
+
+Mana potions
+= 法力药水
+
+Vigor potions
+= 活力药水
+
+Times
+= 次数
+
+Blessings
+= 祝福
+
+Callings
+= 天命
+
+Boss kills while blessed
+= 受祝福时击败的首领
+
+Game screen: the hero's attributes, skills, spells, money and items
+= 游戏界面：主角的属性、技能、法术、金钱和物品
+
+Game screen: runs, aspects, weapons, seeds, blessings, relics and boss kills
+= 游戏界面：轮次、化身、武器、种子、祝福、圣物和击败的首领
+
+Robe
+= 长袍
+
+Scarf length
+= 围巾长度
+
+Journeys
+= 旅程
+
+Symbol
+= 符号
+
+Journeys completed
+= 已完成的旅程
+
+Symbols found
+= 找到的符号
+
+Symbol 1
+= 符号 1
+
+Symbol 2
+= 符号 2
+
+Symbol 3
+= 符号 3
+
+Symbol 4
+= 符号 4
+
+Game screen: robe, scarf length, symbols found and journeys completed
+= 游戏界面：长袍、围巾长度、找到的符号和已完成的旅程
+
+Close the game first. The values before this adventure come back when you leave it unfinished.
+= 请先关闭游戏。如果中途离开冒险，数值会恢复到这次冒险之前。
+
+Before this adventure
+= 这次冒险之前
+
+Game screen: coins, stars, score and the size of the bag
+= 游戏界面：硬币、星星、分数和背包大小
+
+Opens with every value of the progress file by name: stars, scores and challenges of each level, unlocked parts and sandboxes
+= 按名称列出进度文件中的每个值：每关的星级、分数和挑战，已解锁的零件和沙盒
+
+Opens with every value the game keeps, by name: story flags, each character, the rooms and objects. Numbers can be changed
+= 按名称列出游戏保存的每个值：剧情标记、每个角色、房间和物品。数字可以修改
+
+Opens with the finished missions, challenges and collectables, the play time and the game's statistics
+= 列出已完成的任务、挑战和收集品，游戏时间以及游戏统计
+
+0.sav from the save folder of StarRupture. Data points and the level and reputation of each corporation. Close the game first.
+= StarRupture 的存档文件夹 中的 0.sav。数据点以及各公司的等级和声望。请先关闭游戏。
+
+A scrolls
+= A级卷轴
+
+Aircraft set slots
+= 战机组合栏位
+
+Ashbite
+= Ashbite
+
+Assemblies finished
+= 完成的组装
+
+Attack upgrades
+= 攻击强化
+
+B scrolls
+= B级卷轴
+
+Bad endings
+= 坏结局
+
+Baseball
+= Baseball
+
+Biggest multikill
+= 最大连杀
+
+Birdstar
+= Birdstar
+
+Bolin
+= Bolin
+
+Bomb Run
+= Bomb Run
+
+Boss2
+= Boss2
+
+BuildSave_0.sav from the save folder of Belmont's Curse. Level, experience and upgrade fragments. Close the game first.
+= Belmont's Curse 的存档文件夹 中的 BuildSave_0.sav。等级、经验和强化碎片。请先关闭游戏。
+
+C scrolls
+= C级卷轴
+
+Campaign.sav from %LOCALAPPDATA%\\BANDAI NAMCO Entertainment\\ACE COMBAT 8\\Saved\\SaveGames. MRP, score and hangar slots. Close the game first.
+= %LOCALAPPDATA%\BANDAI NAMCO Entertainment\ACE COMBAT 8\Saved\SaveGames 中的 Campaign.sav。MRP、分数和机库栏位。请先关闭游戏。
+
+CareLess
+= CareLess
+
+Classy
+= Classy
+
+Clover tickets
+= 幸运草票券
+
+Cody wins
+= 科迪胜场
+
+Cody's best score
+= 科迪最高分
+
+Connor
+= Connor
+
+Continence
+= 便意
+
+Corporations
+= 公司
+
+Customize_v002.sav from the save folder of Shinobi Striker. The scrolls of each grade and your rank points. Close the game first.
+= Shinobi Striker 的存档文件夹 中的 Customize_v002.sav。各品级的卷轴和段位点数。请先关闭游戏。
+
+D scrolls
+= D级卷轴
+
+Data points
+= 数据点
+
+Defence upgrades
+= 防御强化
+
+Drakkan
+= Drakkan
+
+Extra spins
+= 额外旋转
+
+Forge material 1
+= 锻造材料1
+
+Forge material 2
+= 锻造材料2
+
+Forge material 3
+= 锻造材料3
+
+GameDataFull.json from %USERPROFILE%\\AppData\\LocalLow\\Panik\\CloverPit\\SaveData\\GameData. Clover tickets, spins and run counts. Coins are kept in a packed form and stay in the Tree. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Panik\CloverPit\SaveData\GameData 中的 GameDataFull.json。幸运草票券、旋转次数和游玩次数。硬币以打包形式保存，仅在树视图中显示。请先关闭游戏。
+
+GameSlot_0.sav from %LOCALAPPDATA%\\EnderMagnolia\\Saved\\SaveGames. Level and currencies. Close the game first.
+= %LOCALAPPDATA%\EnderMagnolia\Saved\SaveGames 中的 GameSlot_0.sav。等级和货币。请先关闭游戏。
+
+Gerald
+= Gerald
+
+Good endings
+= 好结局
+
+Health fragments
+= 生命碎片
+
+Hero experience
+= 英雄经验
+
+Highest damage
+= 最高伤害
+
+Highest island
+= 最高到达岛屿
+
+Ignus
+= Ignus
+
+Illiana
+= Illiana
+
+Intimate
+= Intimate
+
+Level 16
+= 关卡16
+
+Level 17
+= 关卡17
+
+Lofi
+= Lofi
+
+MRP
+= MRP
+
+Malik
+= Malik
+
+Mana fragments
+= 魔力碎片
+
+May wins
+= 小梅胜场
+
+May's best score
+= 小梅最高分
+
+Most gold
+= 最多金币
+
+Most purchases
+= 最多购买次数
+
+Myriath
+= Myriath
+
+Oni
+= Oni
+
+OrientalInsomniac
+= OrientalInsomniac
+
+OrientalTechno
+= OrientalTechno
+
+Player_<Steam id>.sav from the PlayerData folder of a world in %LOCALAPPDATA%\\AbioticFactor\\Saved\\SaveGames. Money, needs, health, skills and item stacks. Close the game first.
+= %LOCALAPPDATA%\AbioticFactor\Saved\SaveGames 中某个世界的 PlayerData 文件夹 中的 Player_<Steam id>.sav。金钱、需求、生命、技能和物品数量。请先关闭游戏。
+
+Plunger
+= Plunger
+
+Prismatic
+= Prismatic
+
+Rare currency
+= 稀有货币
+
+Rhodes
+= Rhodes
+
+S scrolls
+= S级卷轴
+
+SVT
+= SVT
+
+Save1.sav from %USERPROFILE%\\AppData\\LocalLow\\ArkProject\\ChronoArk. Time money and the gold kept between runs. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\ArkProject\ChronoArk 中的 Save1.sav。时间货币以及跨轮保留的金币。请先关闭游戏。
+
+SaveData from the save folder of Warhammer Survivors. Coins. Close the game first.
+= Warhammer Survivors 的存档文件夹 中的 SaveData。硬币。请先关闭游戏。
+
+SaveData.Nuts from %LOCALAPPDATA%\\ItTakesTwo. Minigame high scores and wins. The chapter you have reached stays in the Tree. Close the game first.
+= %LOCALAPPDATA%\ItTakesTwo 中的 SaveData.Nuts。小游戏最高分和胜场。已到达的章节仅在树视图中。请先关闭游戏。
+
+SaveSlot.sav from %LOCALAPPDATA%\\CrabChampions\\Saved\\SaveGames. Keys, account level and the wins and attempts of each difficulty. Close the game first.
+= %LOCALAPPDATA%\CrabChampions\Saved\SaveGames 中的 SaveSlot.sav。钥匙、账号等级以及各难度的胜场和尝试次数。请先关闭游戏。
+
+Saved money
+= 存下的钱
+
+Smokin
+= Smokin
+
+SongOfTheSea
+= SongOfTheSea
+
+Spins left
+= 剩余旋转
+
+Stages completed
+= 完成关卡数
+
+Story.slot save from the save folder of ReStory. The money in your wallet. Close the game first.
+= ReStory 的存档文件夹 中的 Story.slot。钱包里的钱。请先关闭游戏。
+
+Tank Brothers
+= Tank Brothers
+
+Time money
+= 时间货币
+
+Total MRP
+= 累计MRP
+
+Tug of War
+= Tug of War
+
+Whack-A-Cody
+= Whack-A-Cody
+
+World 0
+= 世界0
+
+Zefira
+= Zefira
+
+data.sav from the User folder inside the game's install folder. Tries for the first worlds. Close the game first.
+= 游戏安装目录的 User 文件夹 中的 data.sav。前几个世界的尝试次数。请先关闭游戏。
+
+profile.json from the save folder of House Flipper 2. Money and statistics. Close the game first.
+= House Flipper 2 的存档文件夹 中的 profile.json。金钱和统计。请先关闭游戏。
+
+save.haste from the save folder of HASTE. The health, energy and resource of the run in progress. Close the game first.
+= HASTE 的存档文件夹 中的 save.haste。当前进行中这一轮的生命、能量和资源。请先关闭游戏。
+
+save.json from Steam\\userdata\\<account>\\1337520\\remote. Totals and records across your runs. Close the game first.
+= Steam\userdata\<account>\1337520\remote 中的 save.json。所有游玩的累计数据和纪录。请先关闭游戏。
+
+slot1.rdsave from the save folder of Rhythm Doctor. The rank of each level. Close the game first.
+= Rhythm Doctor 的存档文件夹 中的 slot1.rdsave。各关卡的评级。请先关闭游戏。
+
+slot_1.lua to slot_3.lua from the save folder of Kingdom Rush 6. Gems, difficulty, items, level stars and hero experience. Close the game first.
+= Kingdom Rush 6 的存档文件夹 中的 slot_1.lua 至 slot_3.lua。宝石、难度、道具、关卡星数和英雄经验。请先关闭游戏。
+
+users.xml from the Shadow Fight 2 save folder. Coins, gems, level, experience and forge materials. Close the game first.
+= Shadow Fight 2 的存档文件夹 中的 users.xml。金币、宝石、等级、经验和锻造材料。请先关闭游戏。
+
+Game screen: MRP, score and aircraft set slots. The packed save is unpacked and its checksum written again
+= 游戏画面：MRP、分数和战机组合栏位。打包的存档会被解开，校验和重新写入
+
+Game screen: clover tickets, spins and run counts. The save's XOR encryption is removed and put back on save
+= 游戏画面：幸运草票券、旋转次数和游玩次数。去除存档的 XOR 加密，保存时重新加上
+
+Game screen: coins, gems, level, experience and forge materials
+= 游戏画面：金币、宝石、等级、经验和锻造材料
+
+Game screen: data points and each corporation's level and reputation
+= 游戏画面：数据点以及各公司的等级和声望
+
+Game screen: gems, difficulty, items, level stars and hero experience
+= 游戏画面：宝石、难度、道具、关卡星数和英雄经验
+
+Game screen: health, energy and resource of the run
+= 游戏画面：本轮的生命、能量和资源
+
+Game screen: keys, account level and the record of each difficulty
+= 游戏画面：钥匙、账号等级和各难度的战绩
+
+Game screen: level and currencies
+= 游戏画面：等级和货币
+
+Game screen: level, experience and upgrade fragments
+= 游戏画面：等级、经验和强化碎片
+
+Game screen: money, needs, health, skills and item stacks
+= 游戏画面：金钱、需求、生命、技能和物品数量
+
+Game screen: scrolls and rank points
+= 游戏画面：卷轴和段位点数
+
+Game screen: the high scores and wins of the minigames
+= 游戏画面：小游戏最高分和胜场
+
+Game screen: the money in your wallet
+= 游戏画面：钱包里的钱
+
+Game screen: the rank of each level
+= 游戏画面：各关卡的评级
+
+Game screen: time money and the saved gold
+= 游戏画面：时间货币和保存的金币
+
+Game screen: totals and records across your runs
+= 游戏画面：所有游玩的累计数据和纪录
+
+Game screen: tries on the first worlds
+= 游戏画面：前几个世界的尝试次数
+
+Game screen: your coins
+= 游戏画面：你的硬币
+
+(open the file with the file browser)
+= （请用文件浏览器打开该文件）
+
+RhythmWeightlifter
+= RhythmWeightlifter
+
+OrientalDubstep
+= OrientalDubstep
+
+IntimateH
+= IntimateH
+
+GongXi
+= GongXi
+
+Unreachable
+= Unreachable
+
+Pomeranian
+= Pomeranian
+
+SongOfTheSeaH
+= SongOfTheSeaH
+
+BeansHopper
+= BeansHopper
+
+MeetAndTweet
+= MeetAndTweet
+
+Lounge
+= Lounge
+
+ClassyH
+= ClassyH
+
+DistantDuet
+= DistantDuet
+
+DistantDuetH
+= DistantDuetH
+
+Lesmis
+= Lesmis
+
+BlackestLuxuryCar
+= BlackestLuxuryCar
+
+Heldbeats
+= Heldbeats
+
+Unbeatable
+= Unbeatable
+
+Invisible
+= Invisible
+
+InvisibleH
+= InvisibleH
+
+Steinway
+= Steinway
+
+KnowYou
+= KnowYou
+
+Murmurs
+= Murmurs
+
+SparkLine
+= SparkLine
+
+InsomniacHard
+= InsomniacHard
+
+LuckyBreak
+= LuckyBreak
+
+Freezeshot
+= Freezeshot
+
+VividStasis
+= VividStasis
+
+FreezeshotH
+= FreezeshotH
+
+AthleteTherapy
+= AthleteTherapy
+
+StevensonsTango
+= StevensonsTango
+
+AthleteFinale
+= AthleteFinale
+
+HaileyDuet
+= HaileyDuet
+
+Beatblock
+= Beatblock
+
+EdegaRave
+= EdegaRave
+
+PaigesReckoning
+= PaigesReckoning
+
+Blurred
+= Blurred
+
+Bitterness
+= Bitterness
+
 Save1.sav to Save3.sav and AutoSave.sav from the game's SaveGames folder. Gold, health, courage, level and experience. Close the game first.
 = 游戏 SaveGames 文件夹中的 Save1.sav 至 Save3.sav 和 AutoSave.sav。金币、生命值、勇气、等级和经验。请先关闭游戏。
 
@@ -70528,9 +71572,6 @@ Game screen: spirit stones, experience, HP, aptitude, comprehension and age
 GameProgress0.brp, one for each save slot. Close the game first.
 = GameProgress0.brp，每个存档位一个。请先关闭游戏。
 
-Locks
-= 锁定项
-
 Game screen: reputation in each area, unlocked characters and locked abilities
 = 游戏界面：各区域的声望、已解锁角色和未解锁能力
 
@@ -70585,8 +71626,8 @@ Careers and sandboxes from %USERPROFILE%\Saved Games\Frontier Developments\Juras
 Chitose
 = 千岁
 
-CommanderSlot000.sav from %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames. The officers of your station: their trait, missions, years of service and stress. Stress runs from 0 to 1 and is only in the file for officers who have some. Close the game first.
-= %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames 中的 CommanderSlot000.sav。你警局里的队员：特性、任务数、服役年数和压力。压力为 0 到 1，只有承受压力的队员才会写在文件里。请先关闭游戏。
+CommanderSlot000.sav from %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames. The officers of your station: their trait, missions, years of service and stress. Stress runs from 0 to 1 and is only in the file for officers who have some. A file with the game's checksum in it opens for viewing only. Close the game first.
+= %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames 中的 CommanderSlot000.sav。你警局里的队员：特性、任务数、服役年数和压力。压力为 0 到 1，只有承受压力的队员才会写在文件里。带有游戏校验和的文件只能查看。请先关闭游戏。
 
 Crazy Delivery, course {0}
 = Crazy Delivery，路线 {0}
@@ -70606,8 +71647,8 @@ Game screen: every character's traits and trait points, archetype levels, materi
 Game screen: money, the upgrades of the Goromaru and the best scores of the minigames. The save is decrypted, with its checksum kept right
 = 游戏界面：金钱、Goromaru 号的强化以及小游戏最高分。存档会解密，校验和保持正确
 
-Game screen: the best rating, best time and times completed of every mission (LevelStats.sav), and the missions and grades that open rewards (MetaGameProfile.sav). Commander mode (CommanderSlot000.sav): every officer's trait, missions, years of service and stress
-= 游戏界面：每个任务的最佳评分、最佳时间和完成次数（LevelStats.sav），以及解锁奖励的任务和评级（MetaGameProfile.sav）。指挥官模式（CommanderSlot000.sav）：每名队员的特性、任务数、服役年数和压力
+Game screen: the best rating, best time and times completed of every mission (LevelStats.sav), and the missions and grades that open rewards (MetaGameProfile.sav). Commander mode (CommanderSlot000.sav): every officer's trait, missions, years of service and stress (a file with the game's checksum in it can only be viewed)
+= 游戏界面：每个任务的最佳评分、最佳时间和完成次数（LevelStats.sav），以及解锁奖励的任务和评级（MetaGameProfile.sav）。指挥官模式（CommanderSlot000.sav）：每名队员的特性、任务数、服役年数和压力（带有游戏校验和的文件只能查看）
 
 Game screen: the best score and best time of every mission, on normal and on hard. The save's encryption and checksum are redone on write
 = 游戏界面：每个任务在普通和困难难度下的最高分和最佳用时。存档的加密和校验和会在写入时重新处理
@@ -70728,3 +71769,174 @@ profile.sav from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, in the folder named af
 
 save_0.sav, save_1.sav and so on from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, in the folder named after your account: one file for each character. Shows the places, bosses and items that the campaign and the adventure rolled, and the area each is in. A new difficulty counts for the world as it is, without a new roll. Close the game first.
 = %LOCALAPPDATA%\Remnant2\Saved\SaveGames 下以你的账号命名的文件夹中的 save_0.sav、save_1.sav 等，每个角色一个文件。显示战役和冒险模式随机到的地点、首领和物品，以及它们所在的区域。新的难度直接用于当前的世界，不会重新随机。请先关闭游戏。
+
+This commander file has a checksum from the game that the editor can't work out again, so it opens for viewing only.
+= 此指挥官文件带有游戏的校验和，编辑器无法重新计算，因此只能查看。
+
+Ball
+= 小球
+
+Recall capacity
+= 召回容量
+
+Recall cooldown
+= 召回冷却
+
+Piercing damage
+= 穿刺伤害
+
+Poison damage
+= 中毒伤害
+
+Lightning damage
+= 闪电伤害
+
+Unlocked chapters
+= 已解锁章节
+
+Air combo
+= 空中连击
+
+Extra speed
+= 速度提升
+
+Damage reduction
+= 减伤
+
+Last finished level
+= 最后完成的关卡
+
+Last played level
+= 最后游玩的关卡
+
+Last unlocked scroll
+= 最后解锁的卷轴
+
+Levels shown
+= 显示的关卡数
+
+Thrust boots
+= 推进靴
+
+Day levels finished
+= 已完成的白天关卡
+
+Night levels finished
+= 已完成的夜晚关卡
+
+Blood cleaned (%)
+= 清理的血迹（%）
+
+Originite
+= Originite
+
+Crystals to spend
+= 可花费的水晶
+
+Crystals found
+= 找到的水晶
+
+Hints used
+= 使用的提示
+
+Zones
+= 区域
+
+ballStats_<colour>.json. Close the game first.
+= ballStats_<colour>.json。请先关闭游戏。
+
+saveslot.sav. Close the game first.
+= saveslot.sav。请先关闭游戏。
+
+BIOS_SG<N>.sav. Close the game first.
+= BIOS_SG<N>.sav。请先关闭游戏。
+
+VRSave.sav. Close the game first.
+= VRSave.sav。请先关闭游戏。
+
+CloudCutter.sav. Close the game first.
+= CloudCutter.sav。请先关闭游戏。
+
+PlayerPrefs (.reg). Close the game first.
+= PlayerPrefs (.reg)。请先关闭游戏。
+
+PlayerState.dat. Close the game first.
+= PlayerState.dat。请先关闭游戏。
+
+doorsparadoxlive.dat. Close the game first.
+= doorsparadoxlive.dat。请先关闭游戏。
+
+SaveData.sav. Close the game first.
+= SaveData.sav。请先关闭游戏。
+
+Traveler.sav. Close the game first.
+= Traveler.sav。请先关闭游戏。
+
+PlayerProgress_BossId<N>.dat. Close the game first.
+= PlayerProgress_BossId<N>.dat。请先关闭游戏。
+
+userdata/<account>/1544360/remote/0. Close the game first.
+= userdata/<account>/1544360/remote/0。请先关闭游戏。
+
+save.sav. Close the game first.
+= save.sav。请先关闭游戏。
+
+saveFileOneRef.dat. Close the game first.
+= saveFileOneRef.dat。请先关闭游戏。
+
+data.sav. Close the game first.
+= data.sav。请先关闭游戏。
+
+save_fallback.dat. Close the game first.
+= save_fallback.dat。请先关闭游戏。
+
+game_data.txt. Close the game first.
+= game_data.txt。请先关闭游戏。
+
+Game screen: each ball's damage, speed and recall
+= 游戏界面：每个小球的伤害、速度和召回
+
+Game screen: the chapter and the chapters unlocked
+= 游戏界面：当前章节和已解锁章节
+
+Game screen: level, experience and kill counts
+= 游戏界面：等级、经验和击杀数
+
+Game screen: ammo and skills
+= 游戏界面：弹药和技能
+
+Game screen: the level reached and unlocked ships
+= 游戏界面：到达的关卡和已解锁的飞船
+
+Game screen: coins, crafting resources, level and experience
+= 游戏界面：金币、制作材料、等级和经验
+
+Game screen: the last finished level and scroll
+= 游戏界面：最后完成的关卡和卷轴
+
+Game screen: grenades and the area reached
+= 游戏界面：手雷和到达的区域
+
+Game screen: health, act and chapter
+= 游戏界面：生命值、幕和章节
+
+Game screen: butterflies collected
+= 游戏界面：收集的蝴蝶
+
+Game screen: the current level and the levels shown
+= 游戏界面：当前关卡和显示的关卡数
+
+Game screen: ammo, medkits, grenades, weapons and chapters
+= 游戏界面：弹药、医疗包、手雷、武器和章节
+
+Game screen: finished levels, secrets and deaths
+= 游戏界面：完成关卡数、秘密和死亡次数
+
+Game screen: finished day and night levels and each level's state
+= 游戏界面：已完成的白天与夜晚关卡以及每关状态
+
+Game screen: Originite and runs played
+= 游戏界面：Originite 和游戏局数
+
+Game screen: crystals and deaths, in total and by zone
+= 游戏界面：水晶和死亡次数（总计与分区）
