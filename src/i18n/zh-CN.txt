@@ -39627,9 +39627,6 @@ OKAMI (all 30 save slots in one file)
 Opens as JSON (with its byte-order mark kept): the session in each slot, every value by name. Most numbers are stored as text ("4355"), so keep them in quotes
 = 以 JSON 打开（保留其字节序标记）：每个存档位中的会话，每个数值按名称列出。大多数数字以文本形式存储（"4355"），因此请保留引号
 
-Opens as JSON, every value by name
-= 以 JSON 打开，每个数值按名称列出
-
 Opens as JSON, every value by name. The save's XOR encryption is removed and put back on save
 = 以 JSON 打开，每个数值按名称列出。存档的 XOR 加密会被去除，并在保存时重新套上
 
@@ -39647,9 +39644,6 @@ Opens as JSON: money, the roster, stats, equipment and inventory, every value by
 
 Opens as an Unreal save: every property by name, numbers and text changed in place
 = 以 Unreal 存档打开：每个属性按名称列出，数字和文本就地修改
-
-Opens as an Unreal save: the packed save data is unpacked, every property shown by name in sections, numbers and text changed in place, and the save's checksum written again
-= 以 Unreal 存档打开：打包的存档数据会被解包，每个属性按名称分节显示，数字和文本就地修改，存档的校验和会重新写入
 
 Opens in the Hex view for Value search (find your stud count, then change it); the older TT Games saves are not encrypted. No dedicated screen yet
 = 在十六进制视图中打开，以便使用数值搜索（查找你的 stud 数量，然后修改它）。暂无专属界面
@@ -70246,3 +70240,330 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 
 {0}: bonuses
 = {0}：加成
+
+0.sav from the save folder of StarRupture. Data points and the level and reputation of each corporation. Close the game first.
+= StarRupture 的存档文件夹 中的 0.sav。数据点以及各公司的等级和声望。请先关闭游戏。
+
+A scrolls
+= A级卷轴
+
+Aircraft set slots
+= 战机组合栏位
+
+Ashbite
+= Ashbite
+
+Assemblies finished
+= 完成的组装
+
+Attack upgrades
+= 攻击强化
+
+B scrolls
+= B级卷轴
+
+Bad endings
+= 坏结局
+
+Baseball
+= Baseball
+
+Biggest multikill
+= 最大连杀
+
+Birdstar
+= Birdstar
+
+Bolin
+= Bolin
+
+Bomb Run
+= Bomb Run
+
+Boss2
+= Boss2
+
+BuildSave_0.sav from the save folder of Belmont's Curse. Level, experience and upgrade fragments. Close the game first.
+= Belmont's Curse 的存档文件夹 中的 BuildSave_0.sav。等级、经验和强化碎片。请先关闭游戏。
+
+C scrolls
+= C级卷轴
+
+Campaign.sav from %LOCALAPPDATA%\\BANDAI NAMCO Entertainment\\ACE COMBAT 8\\Saved\\SaveGames. MRP, score and hangar slots. Close the game first.
+= %LOCALAPPDATA%\BANDAI NAMCO Entertainment\ACE COMBAT 8\Saved\SaveGames 中的 Campaign.sav。MRP、分数和机库栏位。请先关闭游戏。
+
+CareLess
+= CareLess
+
+Classy
+= Classy
+
+Clover tickets
+= 幸运草票券
+
+Cody wins
+= 科迪胜场
+
+Cody's best score
+= 科迪最高分
+
+Connor
+= Connor
+
+Continence
+= 便意
+
+Corporations
+= 公司
+
+Customize_v002.sav from the save folder of Shinobi Striker. The scrolls of each grade and your rank points. Close the game first.
+= Shinobi Striker 的存档文件夹 中的 Customize_v002.sav。各品级的卷轴和段位点数。请先关闭游戏。
+
+D scrolls
+= D级卷轴
+
+Data points
+= 数据点
+
+Defence upgrades
+= 防御强化
+
+Drakkan
+= Drakkan
+
+Extra spins
+= 额外旋转
+
+Forge material 1
+= 锻造材料1
+
+Forge material 2
+= 锻造材料2
+
+Forge material 3
+= 锻造材料3
+
+GameDataFull.json from %USERPROFILE%\\AppData\\LocalLow\\Panik\\CloverPit\\SaveData\\GameData. Clover tickets, spins and run counts. Coins are kept in a packed form and stay in the Tree. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Panik\CloverPit\SaveData\GameData 中的 GameDataFull.json。幸运草票券、旋转次数和游玩次数。硬币以打包形式保存，仅在树视图中显示。请先关闭游戏。
+
+GameSlot_0.sav from %LOCALAPPDATA%\\EnderMagnolia\\Saved\\SaveGames. Level and currencies. Close the game first.
+= %LOCALAPPDATA%\EnderMagnolia\Saved\SaveGames 中的 GameSlot_0.sav。等级和货币。请先关闭游戏。
+
+Gerald
+= Gerald
+
+Good endings
+= 好结局
+
+Health fragments
+= 生命碎片
+
+Hero experience
+= 英雄经验
+
+Highest damage
+= 最高伤害
+
+Highest island
+= 最高到达岛屿
+
+Ignus
+= Ignus
+
+Illiana
+= Illiana
+
+Intimate
+= Intimate
+
+Level 16
+= 关卡16
+
+Level 17
+= 关卡17
+
+Lofi
+= Lofi
+
+MRP
+= MRP
+
+Malik
+= Malik
+
+Mana fragments
+= 魔力碎片
+
+May wins
+= 小梅胜场
+
+May's best score
+= 小梅最高分
+
+Most gold
+= 最多金币
+
+Most purchases
+= 最多购买次数
+
+Myriath
+= Myriath
+
+Oni
+= Oni
+
+OrientalInsomniac
+= OrientalInsomniac
+
+OrientalTechno
+= OrientalTechno
+
+Player_<Steam id>.sav from the PlayerData folder of a world in %LOCALAPPDATA%\\AbioticFactor\\Saved\\SaveGames. Money, needs, health, skills and item stacks. Close the game first.
+= %LOCALAPPDATA%\AbioticFactor\Saved\SaveGames 中某个世界的 PlayerData 文件夹 中的 Player_<Steam id>.sav。金钱、需求、生命、技能和物品数量。请先关闭游戏。
+
+Plunger
+= Plunger
+
+Prismatic
+= Prismatic
+
+Rare currency
+= 稀有货币
+
+Rhodes
+= Rhodes
+
+S scrolls
+= S级卷轴
+
+SVT
+= SVT
+
+Save1.sav from %USERPROFILE%\\AppData\\LocalLow\\ArkProject\\ChronoArk. Time money and the gold kept between runs. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\ArkProject\ChronoArk 中的 Save1.sav。时间货币以及跨轮保留的金币。请先关闭游戏。
+
+SaveData from the save folder of Warhammer Survivors. Coins. Close the game first.
+= Warhammer Survivors 的存档文件夹 中的 SaveData。硬币。请先关闭游戏。
+
+SaveData.Nuts from %LOCALAPPDATA%\\Nuts\\Saved\\SaveGames. Minigame high scores and wins. The chapter you have reached stays in the Tree. Close the game first.
+= %LOCALAPPDATA%\Nuts\Saved\SaveGames 中的 SaveData.Nuts。小游戏最高分和胜场。已到达的章节仅在树视图中。请先关闭游戏。
+
+SaveSlot.sav from %LOCALAPPDATA%\\CrabChampions\\Saved\\SaveGames. Keys, account level and the wins and attempts of each difficulty. Close the game first.
+= %LOCALAPPDATA%\CrabChampions\Saved\SaveGames 中的 SaveSlot.sav。钥匙、账号等级以及各难度的胜场和尝试次数。请先关闭游戏。
+
+Saved money
+= 存下的钱
+
+Smokin
+= Smokin
+
+SongOfTheSea
+= SongOfTheSea
+
+Spins left
+= 剩余旋转
+
+Stages completed
+= 完成关卡数
+
+Story.slot save from the save folder of ReStory. The money in your wallet. Close the game first.
+= ReStory 的存档文件夹 中的 Story.slot。钱包里的钱。请先关闭游戏。
+
+Tank Brothers
+= Tank Brothers
+
+Time money
+= 时间货币
+
+Total MRP
+= 累计MRP
+
+Tug of War
+= Tug of War
+
+Whack-A-Cody
+= Whack-A-Cody
+
+World 0
+= 世界0
+
+Zefira
+= Zefira
+
+data.sav from the User folder inside the game's install folder. Tries for the first worlds and the furthest tutorial reached. Close the game first.
+= 游戏安装目录的 User 文件夹 中的 data.sav。前几个世界的尝试次数。请先关闭游戏。
+
+profile.json from the save folder of House Flipper 2. Money and statistics. Close the game first.
+= House Flipper 2 的存档文件夹 中的 profile.json。金钱和统计。请先关闭游戏。
+
+save.haste from the save folder of HASTE. The health, energy and resource of the run in progress. Close the game first.
+= HASTE 的存档文件夹 中的 save.haste。当前进行中这一轮的生命、能量和资源。请先关闭游戏。
+
+save.json from Steam\\userdata\\<account>\\1337520\\remote. Totals and records across your runs. Close the game first.
+= Steam\userdata\<account>\1337520\remote 中的 save.json。所有游玩的累计数据和纪录。请先关闭游戏。
+
+slot1.rdsave from the save folder of Rhythm Doctor. The rank of each level. Close the game first.
+= Rhythm Doctor 的存档文件夹 中的 slot1.rdsave。各关卡的评级。请先关闭游戏。
+
+slot_1.lua to slot_3.lua from the save folder of Kingdom Rush 6. Gems, difficulty, items, level stars and hero experience. Close the game first.
+= Kingdom Rush 6 的存档文件夹 中的 slot_1.lua 至 slot_3.lua。宝石、难度、道具、关卡星数和英雄经验。请先关闭游戏。
+
+users.xml from the Shadow Fight 2 save folder. Coins, gems, level, experience and forge materials. Close the game first.
+= Shadow Fight 2 的存档文件夹 中的 users.xml。金币、宝石、等级、经验和锻造材料。请先关闭游戏。
+
+Game screen: MRP, score and aircraft set slots. The packed save is unpacked and its checksum written again
+= 游戏画面：MRP、分数和战机组合栏位。打包的存档会被解开，校验和重新写入
+
+Game screen: clover tickets, spins and run counts. The save's XOR encryption is removed and put back on save
+= 游戏画面：幸运草票券、旋转次数和游玩次数。去除存档的 XOR 加密，保存时重新加上
+
+Game screen: coins, gems, level, experience and forge materials
+= 游戏画面：金币、宝石、等级、经验和锻造材料
+
+Game screen: data points and each corporation's level and reputation
+= 游戏画面：数据点以及各公司的等级和声望
+
+Game screen: gems, difficulty, items, level stars and hero experience
+= 游戏画面：宝石、难度、道具、关卡星数和英雄经验
+
+Game screen: health, energy and resource of the run
+= 游戏画面：本轮的生命、能量和资源
+
+Game screen: keys, account level and the record of each difficulty
+= 游戏画面：钥匙、账号等级和各难度的战绩
+
+Game screen: level and currencies
+= 游戏画面：等级和货币
+
+Game screen: level, experience and upgrade fragments
+= 游戏画面：等级、经验和强化碎片
+
+Game screen: money, needs, health, skills and item stacks
+= 游戏画面：金钱、需求、生命、技能和物品数量
+
+Game screen: scrolls and rank points
+= 游戏画面：卷轴和段位点数
+
+Game screen: the high scores and wins of the minigames
+= 游戏画面：小游戏最高分和胜场
+
+Game screen: the money in your wallet
+= 游戏画面：钱包里的钱
+
+Game screen: the rank of each level
+= 游戏画面：各关卡的评级
+
+Game screen: time money and the saved gold
+= 游戏画面：时间货币和保存的金币
+
+Game screen: totals and records across your runs
+= 游戏画面：所有游玩的累计数据和纪录
+
+Game screen: tries on the first worlds
+= 游戏画面：前几个世界的尝试次数
+
+Game screen: your coins
+= 游戏画面：你的硬币
+
+(open the file with the file browser)
+= （请用文件浏览器打开该文件）

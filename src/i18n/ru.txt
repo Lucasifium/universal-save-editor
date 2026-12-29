@@ -39621,9 +39621,6 @@ OKAMI (all 30 save slots in one file)
 Opens as JSON (with its byte-order mark kept): the session in each slot, every value by name. Most numbers are stored as text ("4355"), so keep them in quotes
 = Открывается как JSON (с сохранением метки порядка байтов): сессия в каждом слоте, каждое значение по имени. Большинство чисел хранится как текст ("4355"), поэтому оставляйте их в кавычках
 
-Opens as JSON, every value by name
-= Открывается как JSON, каждое значение по имени
-
 Opens as JSON, every value by name. The save's XOR encryption is removed and put back on save
 = Открывается как JSON, каждое значение по имени. XOR-шифрование сохранения снимается и накладывается обратно при сохранении
 
@@ -39641,9 +39638,6 @@ Opens as JSON: money, the roster, stats, equipment and inventory, every value by
 
 Opens as an Unreal save: every property by name, numbers and text changed in place
 = Открывается как сохранение Unreal: каждое свойство по имени, числа и текст меняются на месте
-
-Opens as an Unreal save: the packed save data is unpacked, every property shown by name in sections, numbers and text changed in place, and the save's checksum written again
-= Открывается как сохранение Unreal: упакованные данные сохранения распаковываются, каждое свойство показано по имени в разделах, числа и текст меняются на месте, а контрольная сумма сохранения записывается заново
 
 Opens in the Hex view for Value search (find your stud count, then change it); the older TT Games saves are not encrypted. No dedicated screen yet
 = Открывается в шестнадцатеричном виде для поиска значений (найдите количество своих шипов, затем измените его). Отдельного экрана пока нет
@@ -70249,3 +70243,330 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 
 {0}: bonuses
 = {0}: бонусы
+
+0.sav from the save folder of StarRupture. Data points and the level and reputation of each corporation. Close the game first.
+= 0.sav из папки сохранений StarRupture. Очки данных, уровень и репутация каждой корпорации. Сначала закройте игру.
+
+A scrolls
+= Свитки A
+
+Aircraft set slots
+= Ячейки наборов самолётов
+
+Ashbite
+= Ashbite
+
+Assemblies finished
+= Завершённые сборки
+
+Attack upgrades
+= Улучшения атаки
+
+B scrolls
+= Свитки B
+
+Bad endings
+= Плохие концовки
+
+Baseball
+= Baseball
+
+Biggest multikill
+= Лучшее массовое убийство
+
+Birdstar
+= Birdstar
+
+Bolin
+= Bolin
+
+Bomb Run
+= Bomb Run
+
+Boss2
+= Boss2
+
+BuildSave_0.sav from the save folder of Belmont's Curse. Level, experience and upgrade fragments. Close the game first.
+= BuildSave_0.sav из папки сохранений Belmont's Curse. Уровень, опыт и фрагменты улучшений. Сначала закройте игру.
+
+C scrolls
+= Свитки C
+
+Campaign.sav from %LOCALAPPDATA%\\BANDAI NAMCO Entertainment\\ACE COMBAT 8\\Saved\\SaveGames. MRP, score and hangar slots. Close the game first.
+= Campaign.sav из %LOCALAPPDATA%\BANDAI NAMCO Entertainment\ACE COMBAT 8\Saved\SaveGames. MRP, счёт и места в ангаре. Сначала закройте игру.
+
+CareLess
+= CareLess
+
+Classy
+= Classy
+
+Clover tickets
+= Клеверные билеты
+
+Cody wins
+= Победы Коди
+
+Cody's best score
+= Рекорд Коди
+
+Connor
+= Connor
+
+Continence
+= Позывы
+
+Corporations
+= Корпорации
+
+Customize_v002.sav from the save folder of Shinobi Striker. The scrolls of each grade and your rank points. Close the game first.
+= Customize_v002.sav из папки сохранений Shinobi Striker. Свитки каждого ранга и ваши очки ранга. Сначала закройте игру.
+
+D scrolls
+= Свитки D
+
+Data points
+= Очки данных
+
+Defence upgrades
+= Улучшения защиты
+
+Drakkan
+= Drakkan
+
+Extra spins
+= Дополнительные вращения
+
+Forge material 1
+= Материал для ковки 1
+
+Forge material 2
+= Материал для ковки 2
+
+Forge material 3
+= Материал для ковки 3
+
+GameDataFull.json from %USERPROFILE%\\AppData\\LocalLow\\Panik\\CloverPit\\SaveData\\GameData. Clover tickets, spins and run counts. Coins are kept in a packed form and stay in the Tree. Close the game first.
+= GameDataFull.json из %USERPROFILE%\AppData\LocalLow\Panik\CloverPit\SaveData\GameData. Клеверные билеты, вращения и число забегов. Монеты хранятся в упакованном виде и остаются в дереве. Сначала закройте игру.
+
+GameSlot_0.sav from %LOCALAPPDATA%\\EnderMagnolia\\Saved\\SaveGames. Level and currencies. Close the game first.
+= GameSlot_0.sav из %LOCALAPPDATA%\EnderMagnolia\Saved\SaveGames. Уровень и валюты. Сначала закройте игру.
+
+Gerald
+= Gerald
+
+Good endings
+= Хорошие концовки
+
+Health fragments
+= Фрагменты здоровья
+
+Hero experience
+= Опыт героев
+
+Highest damage
+= Наибольший урон
+
+Highest island
+= Самый дальний остров
+
+Ignus
+= Ignus
+
+Illiana
+= Illiana
+
+Intimate
+= Intimate
+
+Level 16
+= Уровень 16
+
+Level 17
+= Уровень 17
+
+Lofi
+= Lofi
+
+MRP
+= MRP
+
+Malik
+= Malik
+
+Mana fragments
+= Фрагменты маны
+
+May wins
+= Победы Мэй
+
+May's best score
+= Рекорд Мэй
+
+Most gold
+= Больше всего золота
+
+Most purchases
+= Больше всего покупок
+
+Myriath
+= Myriath
+
+Oni
+= Oni
+
+OrientalInsomniac
+= OrientalInsomniac
+
+OrientalTechno
+= OrientalTechno
+
+Player_<Steam id>.sav from the PlayerData folder of a world in %LOCALAPPDATA%\\AbioticFactor\\Saved\\SaveGames. Money, needs, health, skills and item stacks. Close the game first.
+= Player_<Steam id>.sav из папки PlayerData мира в %LOCALAPPDATA%\AbioticFactor\Saved\SaveGames. Деньги, потребности, здоровье, навыки и стопки предметов. Сначала закройте игру.
+
+Plunger
+= Plunger
+
+Prismatic
+= Prismatic
+
+Rare currency
+= Редкая валюта
+
+Rhodes
+= Rhodes
+
+S scrolls
+= Свитки S
+
+SVT
+= SVT
+
+Save1.sav from %USERPROFILE%\\AppData\\LocalLow\\ArkProject\\ChronoArk. Time money and the gold kept between runs. Close the game first.
+= Save1.sav из %USERPROFILE%\AppData\LocalLow\ArkProject\ChronoArk. Деньги времени и золото, сохраняемое между забегами. Сначала закройте игру.
+
+SaveData from the save folder of Warhammer Survivors. Coins. Close the game first.
+= SaveData из папки сохранений Warhammer Survivors. Монеты. Сначала закройте игру.
+
+SaveData.Nuts from %LOCALAPPDATA%\\Nuts\\Saved\\SaveGames. Minigame high scores and wins. The chapter you have reached stays in the Tree. Close the game first.
+= SaveData.Nuts из %LOCALAPPDATA%\Nuts\Saved\SaveGames. Рекорды и победы в мини-играх. Достигнутая глава остаётся в дереве. Сначала закройте игру.
+
+SaveSlot.sav from %LOCALAPPDATA%\\CrabChampions\\Saved\\SaveGames. Keys, account level and the wins and attempts of each difficulty. Close the game first.
+= SaveSlot.sav из %LOCALAPPDATA%\CrabChampions\Saved\SaveGames. Ключи, уровень учётной записи, победы и попытки на каждой сложности. Сначала закройте игру.
+
+Saved money
+= Отложенные деньги
+
+Smokin
+= Smokin
+
+SongOfTheSea
+= SongOfTheSea
+
+Spins left
+= Осталось вращений
+
+Stages completed
+= Пройдено этапов
+
+Story.slot save from the save folder of ReStory. The money in your wallet. Close the game first.
+= Story.slot из папки сохранений ReStory. Деньги в вашем кошельке. Сначала закройте игру.
+
+Tank Brothers
+= Tank Brothers
+
+Time money
+= Деньги времени
+
+Total MRP
+= Всего MRP
+
+Tug of War
+= Tug of War
+
+Whack-A-Cody
+= Whack-A-Cody
+
+World 0
+= Мир 0
+
+Zefira
+= Zefira
+
+data.sav from the User folder inside the game's install folder. Tries for the first worlds and the furthest tutorial reached. Close the game first.
+= data.sav из папки User в каталоге игры. Попытки в первых мирах. Сначала закройте игру.
+
+profile.json from the save folder of House Flipper 2. Money and statistics. Close the game first.
+= profile.json из папки сохранений House Flipper 2. Деньги и статистика. Сначала закройте игру.
+
+save.haste from the save folder of HASTE. The health, energy and resource of the run in progress. Close the game first.
+= save.haste из папки сохранений HASTE. Здоровье, энергия и ресурс текущего забега. Сначала закройте игру.
+
+save.json from Steam\\userdata\\<account>\\1337520\\remote. Totals and records across your runs. Close the game first.
+= save.json из Steam\userdata\<account>\1337520\remote. Итоги и рекорды всех забегов. Сначала закройте игру.
+
+slot1.rdsave from the save folder of Rhythm Doctor. The rank of each level. Close the game first.
+= slot1.rdsave из папки сохранений Rhythm Doctor. Оценка за каждый уровень. Сначала закройте игру.
+
+slot_1.lua to slot_3.lua from the save folder of Kingdom Rush 6. Gems, difficulty, items, level stars and hero experience. Close the game first.
+= slot_1.lua – slot_3.lua из папки сохранений Kingdom Rush 6. Самоцветы, сложность, предметы, звёзды уровней и опыт героев. Сначала закройте игру.
+
+users.xml from the Shadow Fight 2 save folder. Coins, gems, level, experience and forge materials. Close the game first.
+= users.xml из папки сохранений Shadow Fight 2. Монеты, самоцветы, уровень, опыт и материалы для ковки. Сначала закройте игру.
+
+Game screen: MRP, score and aircraft set slots. The packed save is unpacked and its checksum written again
+= Экран игры: MRP, счёт и ячейки наборов самолётов. Упакованное сохранение распаковывается, а его контрольная сумма записывается заново
+
+Game screen: clover tickets, spins and run counts. The save's XOR encryption is removed and put back on save
+= Экран игры: клеверные билеты, вращения и число забегов. XOR-шифрование снимается и накладывается снова при сохранении
+
+Game screen: coins, gems, level, experience and forge materials
+= Экран игры: монеты, самоцветы, уровень, опыт и материалы для ковки
+
+Game screen: data points and each corporation's level and reputation
+= Экран игры: очки данных, уровень и репутация каждой корпорации
+
+Game screen: gems, difficulty, items, level stars and hero experience
+= Экран игры: самоцветы, сложность, предметы, звёзды уровней и опыт героев
+
+Game screen: health, energy and resource of the run
+= Экран игры: здоровье, энергия и ресурс забега
+
+Game screen: keys, account level and the record of each difficulty
+= Экран игры: ключи, уровень учётной записи и результаты на каждой сложности
+
+Game screen: level and currencies
+= Экран игры: уровень и валюты
+
+Game screen: level, experience and upgrade fragments
+= Экран игры: уровень, опыт и фрагменты улучшений
+
+Game screen: money, needs, health, skills and item stacks
+= Экран игры: деньги, потребности, здоровье, навыки и стопки предметов
+
+Game screen: scrolls and rank points
+= Экран игры: свитки и очки ранга
+
+Game screen: the high scores and wins of the minigames
+= Экран игры: рекорды и победы в мини-играх
+
+Game screen: the money in your wallet
+= Экран игры: деньги в кошельке
+
+Game screen: the rank of each level
+= Экран игры: оценка за каждый уровень
+
+Game screen: time money and the saved gold
+= Экран игры: деньги времени и сохранённое золото
+
+Game screen: totals and records across your runs
+= Экран игры: итоги и рекорды всех забегов
+
+Game screen: tries on the first worlds
+= Экран игры: попытки в первых мирах
+
+Game screen: your coins
+= Экран игры: ваши монеты
+
+(open the file with the file browser)
+= (откройте файл через обозреватель файлов)

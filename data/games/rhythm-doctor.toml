@@ -1,0 +1,21 @@
+name = "Rhythm Doctor"
+tab = "Ward"
+accent = [90, 190, 200]
+markers = ["/played_passed_level_cutscene", "/mistake_offset"]
+subtitle = '''slot1.rdsave from the save folder of Rhythm Doctor. The rank of each level. Close the game first.'''
+
+[[sections]]
+title = "Ranks"
+rows = [
+    ["OrientalTechno", "/Level_OrientalTechno_rank"],
+    ["Lofi", "/Level_Lofi_rank"],
+    ["SVT", "/Level_SVT_rank"],
+    ["SongOfTheSea", "/Level_SongOfTheSea_rank"],
+    ["Smokin", "/Level_Smokin_rank"],
+    ["Garden", "/Level_Garden_rank"],
+    ["CareLess", "/Level_CareLess_rank"],
+    ["Intimate", "/Level_Intimate_rank"],
+    ["Boss2", "/Level_Boss2_rank"],
+    ["OrientalInsomniac", "/Level_OrientalInsomniac_rank"],
+    ["Classy", "/Level_Classy_rank"],
+]

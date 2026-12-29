@@ -2,6 +2,21 @@
 
 /// (game name as in `games::GAMES`, genre key from `site::GENRES`).
 pub const GAME_GENRES: &[(&str, &str)] = &[
+    ("Kingdom Rush 6: Genesis TD", "strategy"),
+    ("Rhythm Doctor", "action"),
+    ("A Dance of Fire and Ice", "action"),
+    ("ReStory: Chill Electronics Repairs", "simulation"),
+    ("StarRupture", "survival"),
+    ("ENDER MAGNOLIA: Bloom in the Mist", "action"),
+    ("Naruto to Boruto: Shinobi Striker", "action"),
+    ("HASTE: Broken Worlds", "action"),
+    ("Chrono Ark", "rpg"),
+    ("Crab Champions", "action"),
+    ("Shadow Fight 2", "action"),
+    ("Castlevania: Belmont's Curse", "action"),
+    ("Warhammer Survivors", "action"),
+    ("It Takes Two", "action"),
+    ("House Flipper 2", "simulation"),
     ("18 Wheels of Steel: Convoy", "simulation"),
     ("18 Wheels of Steel: Haulin' and American Long Haul", "simulation"),
     ("Act of War: Direct Action", "strategy"),

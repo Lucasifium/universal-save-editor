@@ -13,6 +13,25 @@
 - Pillars of Eternity II: Deadfire: saves from early patches open.
 - FTL: Faster Than Light: runs saved by the older format open.
 - Borderlands Game of the Year Enhanced: saves open, from PC and PlayStation 4. Borderlands 2: saves from PlayStation Vita open.
+- Abiotic Factor: a new screen for money, hunger, thirst and the other needs, health, the experience of each skill and item stacks.
+- House Flipper 2: a new screen for money and statistics.
+- It Takes Two: a new screen for the best scores and wins of the minigames.
+- Warhammer Survivors: a new screen for coins, total and lifetime coins.
+- Castlevania: Belmont's Curse: a new screen for level, experience, health and mana fragments and the attack and defence upgrades.
+- Shadow Fight 2: a new screen for coins, gems, level, experience and forge materials.
+- Crab Champions: a new screen for keys, account level and the attempts, wins and streaks of each difficulty.
+- Chrono Ark: a new screen for time money and the gold kept between runs.
+- HASTE: Broken Worlds: a new screen for lives, health, energy and resource of the run in progress.
+- Naruto to Boruto: Shinobi Striker: a new screen for the scrolls of each grade and your rank points.
+- ENDER MAGNOLIA: Bloom in the Mist: a new screen for level, money, rare currency and upgrade points.
+- Ace Combat 8: Wings of Theve: a new screen for MRP, score and aircraft set slots.
+- StarRupture: a new screen for data points and the level and reputation of each corporation.
+- ReStory: Chill Electronics Repairs: a new screen for the money in your wallet.
+- A Dance of Fire and Ice: a new screen for your tries on the first worlds.
+- Rhythm Doctor: a new screen for the rank of each level.
+- CloverPit: a new screen for clover tickets, spins, interest rate and run counts.
+- Kingdom Rush 6: Genesis TD: a new screen for gems, difficulty, items, the stars on each level and each hero's experience.
+- Risk of Rain Returns: a new screen for totals and records across your runs.
 - New game: Revenge of the Savage Planet (stash, bag and cash). Its saves opened on the screen of Journey to the Savage Planet before.
 - Saves of some games opened on another game's screen: Middle-earth: Shadow of Mordor on Sekiro's, Dragon Ball Z: Budokai Tenkaichi 3 on Budokai Tenkaichi 2's, Call of Duty: Black Ops Cold War on FTL's, and long lists in JSON files on Touhou Luna Nights'. They no longer do.
 - DOOM: saves of versions 1.1 and 1.2 open with their screen.
