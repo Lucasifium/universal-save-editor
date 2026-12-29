@@ -77167,7 +77167,7 @@ Has a bomb
 = A une bombe
 
 Item number
-= Numéro d’objet
+= Numéro d'objet
 
 Little sisters
 = Petites sœurs
@@ -77188,7 +77188,7 @@ World 1 south
 = Monde 1 sud
 
 account.dat from a save copied off the console. Normal, Hardcore and seasonal heroes share their currencies in groups of their own. Close the emulator first.
-= account.dat d’une sauvegarde copiée depuis la console. Les héros normaux, extrêmes et de saison partagent chacun leurs monnaies dans leur propre groupe. Fermez d’abord l’émulateur.
+= account.dat d'une sauvegarde copiée depuis la console. Les héros normaux, extrêmes et de saison partagent chacun leurs monnaies dans leur propre groupe. Fermez d'abord l'émulateur.
 
 Group 1
 = Groupe 1
@@ -77341,7 +77341,7 @@ Game screen: gilt, health and wrath potions, and the points in every skill Death
 = Écran de jeu : or, potions de santé et de colère, et points de chaque compétence apprise par Mort, pour chaque emplacement
 
 Game screen: gold, Blood Shards, crafting materials and Greater Rift Keystones, apart for normal, Hardcore and seasonal heroes
-= Écran de jeu : or, fragments de sang, matériaux d’artisanat et clés de faille supérieure, séparés pour les héros normaux, extrêmes et de saison
+= Écran de jeu : or, fragments de sang, matériaux d'artisanat et clés de faille supérieure, séparés pour les héros normaux, extrêmes et de saison
 
 Game screen: gold, madness, every character's experience and Factor Points, the bonds, and the growth, fullness and madness of the little sisters
 = Écran de jeu : or, folie, expérience et points de facteur de chaque personnage, liens, ainsi que croissance, satiété et folie des petites sœurs
@@ -77359,7 +77359,7 @@ Game screen: the open levels, the level you are on, the boulders cleared and the
 = Écran de jeu : niveaux ouverts, niveau actuel, rochers dégagés et temps de jeu de chaque emplacement
 
 Game screen: yen, party memory, the ABI, CAM and personality of the party's Digimon, and the items you own
-= Écran de jeu : yens, mémoire d’équipe, ABI, CAM et personnalité des Digimon de l’équipe, et objets possédés
+= Écran de jeu : yens, mémoire d'équipe, ABI, CAM et personnalité des Digimon de l'équipe, et objets possédés
 
 Karikaro
 = Karikaro

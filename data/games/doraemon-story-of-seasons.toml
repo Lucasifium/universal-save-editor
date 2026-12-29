@@ -1,4 +1,4 @@
-name = "Doraemon Story of Seasons (PlayStation 4)"
+name = "Doraemon Story of Seasons (PS4)"
 tab = "Farm"
 accent = [40, 140, 210]
 markers = ["/mPlayer/mMoney", "/mPlayer/mStamina/mNow", "/mInventory/mSlots"]
