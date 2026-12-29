@@ -974,3 +974,32 @@ fn old_terraria_files_say_how_to_update_them() {
     assert!(fmt::terraria::old_version_hint(&file(230, 2)).is_none());
     assert!(fmt::terraria::old_version_hint(&file(192, 7)).is_none());
 }
+
+/// The company's money can be changed; how many of an item it may hold isn't known.
+#[test]
+fn troubleshooter_item_counts_are_only_shown() {
+    let path = std::env::temp_dir().join(format!("company_test_{}.sqlite", std::process::id()));
+    {
+        let c = rusqlite::Connection::open(&path).unwrap();
+        c.execute_batch(
+            "CREATE TABLE company (companyID INTEGER PRIMARY KEY, Vill INTEGER);
+                 CREATE TABLE item (itemID INTEGER PRIMARY KEY, itemType TEXT, itemCount INTEGER);
+                 CREATE TABLE masteryMaster (masterIndex INTEGER PRIMARY KEY, masterName TEXT);
+                 INSERT INTO company VALUES (1, 500);
+                 INSERT INTO item VALUES (1, 'MetalPart', 20);
+                 INSERT INTO masteryMaster VALUES (1, 'Any');",
+        )
+        .unwrap();
+    }
+    let raw = std::fs::read(&path).unwrap();
+    let _ = std::fs::remove_file(&path);
+    let d = decode(&raw);
+    let Content::Tree(t) = &d.content else { panic!("expected the database, got {}", d.content.kind()) };
+    assert_eq!(t.view.pointer("/item/0/itemCount"), Some(&serde_json::json!(20)));
+    assert!(!t.editable.contains_key("/item/0/itemCount"));
+    let mut t = t.clone();
+    t.set("/company/0/Vill", serde_json::json!(900)).unwrap();
+    let back = decode(&encode(&d.layers, &Content::Tree(t)).unwrap());
+    let Content::Tree(back) = &back.content else { panic!("expected the database") };
+    assert_eq!(back.view.pointer("/company/0/Vill"), Some(&serde_json::json!(900)));
+}
