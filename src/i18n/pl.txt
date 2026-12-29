@@ -73756,11 +73756,11 @@ Potions and grenades
 PlayerSaveSlot files from %LOCALAPPDATA%\CrashBandicoot4\Saved\SaveGames. Lives and Wumpa Fruit, the skins, and the gems and relics of every level played. Close the game first.
 = Pliki PlayerSaveSlot z %LOCALAPPDATA%\CrashBandicoot4\Saved\SaveGames. Życia i owoce Wumpa, skórki oraz klejnoty i relikty każdego rozegranego poziomu. Najpierw zamknij grę.
 
-game.sav from steamapps\common\Troubleshooter\Release\bin\saves. The company's money, statements, crafting materials and combat supplies. Close the game first.
-= game.sav z steamapps\common\Troubleshooter\Release\bin\saves. Pieniądze, oświadczenia, materiały rzemieślnicze i zapasy bojowe firmy. Najpierw zamknij grę.
+game.sav from steamapps\common\Troubleshooter\Release\bin\saves. The company's money. Statements, crafting materials and combat supplies are shown. Close the game first.
+= game.sav z steamapps\common\Troubleshooter\Release\bin\saves. Pieniądze firmy. Oświadczenia, materiały rzemieślnicze i zapasy bojowe są tylko do wglądu. Najpierw zamknij grę.
 
-Game screen: money, statements, crafting materials, potions and grenades
-= Ekran gry: pieniądze, oświadczenia, materiały rzemieślnicze, mikstury i granaty
+Game screen: money, with statements, crafting materials, potions and grenades to look at
+= Ekran gry: pieniądze oraz oświadczenia, materiały rzemieślnicze, mikstury i granaty tylko do wglądu
 
 40% of the Wumpa Fruit
 = 40% owoców Wumpa
@@ -73771,8 +73771,8 @@ Game screen: money, statements, crafting materials, potions and grenades
 80% of the Wumpa Fruit
 = 80% owoców Wumpa
 
-SaveGame files from Documents\My Games\Bates\Saved\SaveGames. The traits of each character, and their relationships to look at. The save numbers the characters and traits instead of naming them. Close the game first.
-= Pliki SaveGame z Documents\My Games\Bates\Saved\SaveGames. Cechy każdej postaci oraz ich relacje, tylko do wglądu. Zapis numeruje postacie i cechy, zamiast je nazywać. Najpierw zamknij grę.
+SaveGame files from Documents\My Games\Bates\Saved\SaveGames. Clues and collectibles you have found. The traits and relationships of each character are shown. The save numbers the characters and traits instead of naming them. Close the game first.
+= Pliki SaveGame z Documents\My Games\Bates\Saved\SaveGames. Znalezione wskazówki i przedmioty kolekcjonerskie. Cechy i relacje każdej postaci są tylko do wglądu. Zapis numeruje postacie i cechy, zamiast je nazywać. Najpierw zamknij grę.
 
 The .sav files in %LOCALAPPDATA%\O2\Saved\SaveGames. Green and red helidium, the level of weapon modules, skills and health. The other things you carry are shown. Close the game first.
 = Pliki .sav z %LOCALAPPDATA%\O2\Saved\SaveGames. Zielone i czerwone helidium, poziom modułów broni, umiejętności i zdrowie. Reszta niesionych rzeczy jest tylko pokazana. Najpierw zamknij grę.
@@ -73783,8 +73783,8 @@ Game screen: lives, Wumpa Fruit, the skins, and the gems, relics and tapes of ev
 Game screen: green and red helidium, weapon module upgrades, skills and health
 = Ekran gry: zielone i czerwone helidium, ulepszenia modułów broni, umiejętności i zdrowie
 
-Game screen: the traits of each character, and their relationships to look at
-= Ekran gry: cechy każdej postaci oraz ich relacje, tylko do wglądu
+Game screen: clues and collectibles, with the traits and relationships of each character to look at
+= Ekran gry: wskazówki i przedmioty kolekcjonerskie oraz cechy i relacje każdej postaci tylko do wglądu
 
 Character 7
 = Postać 7
@@ -75735,9 +75735,6 @@ VR
 Midas's Testament
 = Midas's Testament
 
-<save>.vms or .dci
-= <zapis>.vms lub .dci
-
 BASLUS-21503GODHD000 and up inside the save folder
 = BASLUS-21503GODHD000 i kolejne w folderze zapisu
 
@@ -76602,9 +76599,6 @@ Mixes
 Two-player games
 = Gry dla dwóch osób
 
-Minigames
-= Minigry
-
 Microgames
 = Mikrogry
 
@@ -76973,3 +76967,87 @@ Game screen: health, max health and Whimsical Stars, and each weapon's type, lev
 
 Game screen: gold, every character's level, stats, magic and equipment, items, crew, the ship's cannons and accessories, and super moves
 = Ekran gry: złoto, poziom, statystyki, magia i ekwipunek każdej postaci, przedmioty, załoga, działa i akcesoria statku oraz superciosy
+
+Ankhs
+= Ankhy
+
+Death ray
+= Promień śmierci
+
+Fighter level
+= Poziom Fighter
+
+Fire bombs
+= Bomby zapalające
+
+Light saber
+= Miecz świetlny
+
+Mage experience
+= Doświadczenie Mage
+
+Mage level
+= Poziom Mage
+
+Money (hundreds)
+= Pieniądze (w setkach)
+
+Next extra life at
+= Następne życie przy
+
+Nukes
+= Bomby atomowe
+
+Plasma rifle
+= Karabin plazmowy
+
+Rogue experience
+= Doświadczenie Rogue
+
+Rogue level
+= Poziom Rogue
+
+Troop 1
+= Oddział 1
+
+Troop 2
+= Oddział 2
+
+Troop 3
+= Oddział 3
+
+Troop 4
+= Oddział 4
+
+Troop 5
+= Oddział 5
+
+Game screen: gold, experience, hit points, mana and attributes
+= Ekran gry: złoto, doświadczenie, punkty życia, mana i atrybuty
+
+Game screen: health, bolts, nukes, potions and keys
+= Ekran gry: zdrowie, pociski, bomby atomowe, mikstury i klucze
+
+Game screen: hit points, attributes, levels and experience of the party
+= Ekran gry: punkty życia, atrybuty, poziomy i doświadczenie drużyny
+
+Game screen: hit points, magic, skill levels and experience of the party
+= Ekran gry: punkty życia, magia, poziomy umiejętności i doświadczenie drużyny
+
+Game screen: lives, gems and score
+= Ekran gry: życia, klejnoty i wynik
+
+Game screen: lives, health, ankhs, score and difficulty
+= Ekran gry: życia, zdrowie, ankhy, wynik i poziom trudności
+
+Game screen: minutes left and hit points
+= Ekran gry: pozostałe minuty i punkty życia
+
+Game screen: the experience of every unit
+= Ekran gry: doświadczenie każdej jednostki
+
+Game screen: the money and loan of every company
+= Ekran gry: pieniądze i pożyczka każdej firmy
+
+Game screen: the resources of every player, and the experience, skills and armies of every hero
+= Ekran gry: zasoby każdego gracza oraz doświadczenie, umiejętności i armie każdego bohatera

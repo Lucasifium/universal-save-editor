@@ -3,7 +3,6 @@
 //! records are the feelings towards each character, the last six the traits.
 
 use super::{Kind, P};
-use crate::tree::{child, TreeDoc};
 use serde_json::{Map, Value};
 
 pub const CLASS: &str = "BatesSaveGame";
@@ -14,14 +13,13 @@ const PEOPLE: usize = 10;
 const TRAITS: usize = 6;
 const RECORD: usize = 9;
 const RECORDS: usize = PEOPLE + TRAITS;
-/// The lowest and highest trait seen in real saves.
-const TRAIT_RANGE: (i64, i64) = (10, 100);
 
 fn character(id: usize) -> String {
     format!("Character {}", id + 1)
 }
 
-pub(super) fn read(p: &mut P, end: usize, ptr: &str, sizes: &[usize]) -> Option<Value> {
+/// How far a trait or a relationship can go isn't known, so they are only shown.
+pub(super) fn read(p: &mut P, end: usize, sizes: &[usize]) -> Option<Value> {
     let d = p.d.get(p.pos..end)?;
     if d.len() != PEOPLE * RECORDS * RECORD {
         return None;
@@ -43,11 +41,9 @@ pub(super) fn read(p: &mut P, end: usize, ptr: &str, sizes: &[usize]) -> Option<
             if !is_trait && id == who {
                 continue;
             }
-            let (group, m, name) = if is_trait { ("Traits", &mut own, format!("Trait {}", id + 1)) } else { ("Relationships", &mut others, character(id)) };
+            let (m, name) = if is_trait { (&mut own, format!("Trait {}", id + 1)) } else { (&mut others, character(id)) };
             p.pos = start + (who * RECORDS + i) * RECORD + 1;
-            // How far a relationship can go isn't known: it is only shown.
-            let at = if is_trait { child(&child(&child(ptr, group), &character(who)), &name) } else { "\u{0}".to_string() };
-            m.insert(name, p.scalar(Kind::F32, &at, sizes).ok()?);
+            m.insert(name, p.scalar(Kind::F32, "\u{0}", sizes).ok()?);
         }
         traits.insert(character(who), Value::Object(own));
         feelings.insert(character(who), Value::Object(others));
@@ -57,9 +53,4 @@ pub(super) fn read(p: &mut P, end: usize, ptr: &str, sizes: &[usize]) -> Option<
     out.insert("Traits".into(), Value::Object(traits));
     out.insert("Relationships".into(), Value::Object(feelings));
     Some(Value::Object(out))
-}
-
-pub(super) fn finish(doc: &mut TreeDoc) {
-    let all: Vec<String> = doc.editable.iter().map(|(p, _)| p).filter(|p| p.starts_with(DATA)).collect();
-    doc.limit(&all, TRAIT_RANGE.0, TRAIT_RANGE.1);
 }

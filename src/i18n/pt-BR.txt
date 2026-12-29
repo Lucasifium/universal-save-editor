@@ -73755,11 +73755,11 @@ Potions and grenades
 PlayerSaveSlot files from %LOCALAPPDATA%\CrashBandicoot4\Saved\SaveGames. Lives and Wumpa Fruit, the skins, and the gems and relics of every level played. Close the game first.
 = Arquivos PlayerSaveSlot de %LOCALAPPDATA%\CrashBandicoot4\Saved\SaveGames. Vidas e frutas Wumpa, os visuais, e as gemas e relíquias de cada fase jogada. Feche o jogo primeiro.
 
-game.sav from steamapps\common\Troubleshooter\Release\bin\saves. The company's money, statements, crafting materials and combat supplies. Close the game first.
-= game.sav de steamapps\common\Troubleshooter\Release\bin\saves. O dinheiro, as declarações, os materiais de criação e os suprimentos de combate da companhia. Feche o jogo primeiro.
+game.sav from steamapps\common\Troubleshooter\Release\bin\saves. The company's money. Statements, crafting materials and combat supplies are shown. Close the game first.
+= game.sav de steamapps\common\Troubleshooter\Release\bin\saves. O dinheiro da companhia. As declarações, os materiais de criação e os suprimentos de combate são só para consulta. Feche o jogo primeiro.
 
-Game screen: money, statements, crafting materials, potions and grenades
-= Tela do jogo: dinheiro, declarações, materiais de criação, poções e granadas
+Game screen: money, with statements, crafting materials, potions and grenades to look at
+= Tela do jogo: dinheiro, com declarações, materiais de criação, poções e granadas só para consulta
 
 40% of the Wumpa Fruit
 = 40% das frutas Wumpa
@@ -73770,8 +73770,8 @@ Game screen: money, statements, crafting materials, potions and grenades
 80% of the Wumpa Fruit
 = 80% das frutas Wumpa
 
-SaveGame files from Documents\My Games\Bates\Saved\SaveGames. The traits of each character, and their relationships to look at. The save numbers the characters and traits instead of naming them. Close the game first.
-= Arquivos SaveGame de Documents\My Games\Bates\Saved\SaveGames. Os traços de cada personagem e as relações deles, só para consulta. O save numera os personagens e os traços em vez de dar nomes. Feche o jogo primeiro.
+SaveGame files from Documents\My Games\Bates\Saved\SaveGames. Clues and collectibles you have found. The traits and relationships of each character are shown. The save numbers the characters and traits instead of naming them. Close the game first.
+= Arquivos SaveGame de Documents\My Games\Bates\Saved\SaveGames. As pistas e os colecionáveis encontrados. Os traços e as relações de cada personagem são só para consulta. O save numera os personagens e os traços em vez de dar nomes. Feche o jogo primeiro.
 
 The .sav files in %LOCALAPPDATA%\O2\Saved\SaveGames. Green and red helidium, the level of weapon modules, skills and health. The other things you carry are shown. Close the game first.
 = Os arquivos .sav em %LOCALAPPDATA%\O2\Saved\SaveGames. Helídio verde e vermelho, o nível dos módulos de arma, as habilidades e a saúde. O resto do que você carrega só é mostrado. Feche o jogo primeiro.
@@ -73782,8 +73782,8 @@ Game screen: lives, Wumpa Fruit, the skins, and the gems, relics and tapes of ev
 Game screen: green and red helidium, weapon module upgrades, skills and health
 = Tela do jogo: helídio verde e vermelho, melhorias dos módulos de arma, habilidades e saúde
 
-Game screen: the traits of each character, and their relationships to look at
-= Tela do jogo: os traços de cada personagem e as relações deles, só para consulta
+Game screen: clues and collectibles, with the traits and relationships of each character to look at
+= Tela do jogo: pistas e colecionáveis, com os traços e as relações de cada personagem só para consulta
 
 Character 7
 = Personagem 7
@@ -75734,9 +75734,6 @@ VR
 Midas's Testament
 = Midas's Testament
 
-<save>.vms or .dci
-= <save>.vms ou .dci
-
 BASLUS-21503GODHD000 and up inside the save folder
 = BASLUS-21503GODHD000 em diante na pasta do save
 
@@ -76601,9 +76598,6 @@ Mixes
 Two-player games
 = Jogos para dois
 
-Minigames
-= Minijogos
-
 Microgames
 = Microjogos
 
@@ -76972,3 +76966,87 @@ Game screen: health, max health and Whimsical Stars, and each weapon's type, lev
 
 Game screen: gold, every character's level, stats, magic and equipment, items, crew, the ship's cannons and accessories, and super moves
 = Tela do jogo: ouro, nível, atributos, magia e equipamento de cada personagem, itens, tripulação, canhões e acessórios do navio, e supergolpes
+
+Ankhs
+= Ankhs
+
+Death ray
+= Raio da morte
+
+Fighter level
+= Nível de lutador
+
+Fire bombs
+= Bombas incendiárias
+
+Light saber
+= Sabre de luz
+
+Mage experience
+= Experiência de mago
+
+Mage level
+= Nível de mago
+
+Money (hundreds)
+= Dinheiro (em centenas)
+
+Next extra life at
+= Próxima vida extra em
+
+Nukes
+= Bombas nucleares
+
+Plasma rifle
+= Rifle de plasma
+
+Rogue experience
+= Experiência de ladino
+
+Rogue level
+= Nível de ladino
+
+Troop 1
+= Tropa 1
+
+Troop 2
+= Tropa 2
+
+Troop 3
+= Tropa 3
+
+Troop 4
+= Tropa 4
+
+Troop 5
+= Tropa 5
+
+Game screen: gold, experience, hit points, mana and attributes
+= Tela do jogo: ouro, experiência, pontos de vida, mana e atributos
+
+Game screen: health, bolts, nukes, potions and keys
+= Tela do jogo: vida, raios, bombas nucleares, poções e chaves
+
+Game screen: hit points, attributes, levels and experience of the party
+= Tela do jogo: pontos de vida, atributos, níveis e experiência do grupo
+
+Game screen: hit points, magic, skill levels and experience of the party
+= Tela do jogo: pontos de vida, magia, níveis de habilidade e experiência do grupo
+
+Game screen: lives, gems and score
+= Tela do jogo: vidas, gemas e pontuação
+
+Game screen: lives, health, ankhs, score and difficulty
+= Tela do jogo: vidas, vida, ankhs, pontuação e dificuldade
+
+Game screen: minutes left and hit points
+= Tela do jogo: minutos restantes e pontos de vida
+
+Game screen: the experience of every unit
+= Tela do jogo: a experiência de cada unidade
+
+Game screen: the money and loan of every company
+= Tela do jogo: o dinheiro e o empréstimo de cada empresa
+
+Game screen: the resources of every player, and the experience, skills and armies of every hero
+= Tela do jogo: os recursos de cada jogador e a experiência, as habilidades e os exércitos de cada herói

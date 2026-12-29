@@ -73752,11 +73752,11 @@ Potions and grenades
 PlayerSaveSlot files from %LOCALAPPDATA%\CrashBandicoot4\Saved\SaveGames. Lives and Wumpa Fruit, the skins, and the gems and relics of every level played. Close the game first.
 = %LOCALAPPDATA%\CrashBandicoot4\Saved\SaveGames 中的 PlayerSaveSlot 文件。生命和维姆巴果、皮肤，以及每个玩过的关卡的宝石和圣物。请先关闭游戏。
 
-game.sav from steamapps\common\Troubleshooter\Release\bin\saves. The company's money, statements, crafting materials and combat supplies. Close the game first.
-= steamapps\common\Troubleshooter\Release\bin\saves 中的 game.sav。公司的资金、证词、制作材料和战斗补给。请先关闭游戏。
+game.sav from steamapps\common\Troubleshooter\Release\bin\saves. The company's money. Statements, crafting materials and combat supplies are shown. Close the game first.
+= steamapps\common\Troubleshooter\Release\bin\saves 中的 game.sav。公司的资金。证词、制作材料和战斗补给仅供查看。请先关闭游戏。
 
-Game screen: money, statements, crafting materials, potions and grenades
-= 游戏画面：资金、证词、制作材料、药水和手雷
+Game screen: money, with statements, crafting materials, potions and grenades to look at
+= 游戏画面：资金，以及仅供查看的证词、制作材料、药水和手雷
 
 40% of the Wumpa Fruit
 = 40% 的维姆巴果
@@ -73767,8 +73767,8 @@ Game screen: money, statements, crafting materials, potions and grenades
 80% of the Wumpa Fruit
 = 80% 的维姆巴果
 
-SaveGame files from Documents\My Games\Bates\Saved\SaveGames. The traits of each character, and their relationships to look at. The save numbers the characters and traits instead of naming them. Close the game first.
-= Documents\My Games\Bates\Saved\SaveGames 中的 SaveGame 文件。每个角色的性格特征，以及仅供查看的关系。存档用编号而不是名字来记录角色和特征。请先关闭游戏。
+SaveGame files from Documents\My Games\Bates\Saved\SaveGames. Clues and collectibles you have found. The traits and relationships of each character are shown. The save numbers the characters and traits instead of naming them. Close the game first.
+= Documents\My Games\Bates\Saved\SaveGames 中的 SaveGame 文件。已找到的线索和收藏品。每个角色的性格特征和关系仅供查看。存档用编号而不是名字来记录角色和特征。请先关闭游戏。
 
 The .sav files in %LOCALAPPDATA%\O2\Saved\SaveGames. Green and red helidium, the level of weapon modules, skills and health. The other things you carry are shown. Close the game first.
 = %LOCALAPPDATA%\O2\Saved\SaveGames 中的 .sav 文件。绿色和红色氦矿、武器模块等级、技能和生命值。携带的其他物品仅供查看。请先关闭游戏。
@@ -73779,8 +73779,8 @@ Game screen: lives, Wumpa Fruit, the skins, and the gems, relics and tapes of ev
 Game screen: green and red helidium, weapon module upgrades, skills and health
 = 游戏画面：绿色和红色氦矿、武器模块升级、技能和生命值
 
-Game screen: the traits of each character, and their relationships to look at
-= 游戏画面：每个角色的性格特征，以及仅供查看的关系
+Game screen: clues and collectibles, with the traits and relationships of each character to look at
+= 游戏画面：线索和收藏品，以及仅供查看的角色性格特征和关系
 
 Character 7
 = 角色 7
@@ -75731,9 +75731,6 @@ VR
 Midas's Testament
 = Midas's Testament
 
-<save>.vms or .dci
-= <存档>.vms 或 .dci
-
 BASLUS-21503GODHD000 and up inside the save folder
 = 存档文件夹中的 BASLUS-21503GODHD000 及之后的文件
 
@@ -76598,9 +76595,6 @@ Mixes
 Two-player games
 = 双人游戏
 
-Minigames
-= 小游戏
-
 Microgames
 = 微游戏
 
@@ -76969,3 +76963,87 @@ Game screen: health, max health and Whimsical Stars, and each weapon's type, lev
 
 Game screen: gold, every character's level, stats, magic and equipment, items, crew, the ship's cannons and accessories, and super moves
 = 游戏界面：金币，每名角色的等级、属性、魔法和装备，物品、船员、飞船的火炮和配件，以及必杀技
+
+Ankhs
+= 安卡
+
+Death ray
+= 死光
+
+Fighter level
+= 战士等级
+
+Fire bombs
+= 燃烧弹
+
+Light saber
+= 光剑
+
+Mage experience
+= 法师经验
+
+Mage level
+= 法师等级
+
+Money (hundreds)
+= 金钱（百）
+
+Next extra life at
+= 下次奖励生命所需得分
+
+Nukes
+= 核弹
+
+Plasma rifle
+= 等离子步枪
+
+Rogue experience
+= 盗贼经验
+
+Rogue level
+= 盗贼等级
+
+Troop 1
+= 部队 1
+
+Troop 2
+= 部队 2
+
+Troop 3
+= 部队 3
+
+Troop 4
+= 部队 4
+
+Troop 5
+= 部队 5
+
+Game screen: gold, experience, hit points, mana and attributes
+= 游戏界面：金币、经验、生命值、法力和属性
+
+Game screen: health, bolts, nukes, potions and keys
+= 游戏界面：生命值、闪电、核弹、药水和钥匙
+
+Game screen: hit points, attributes, levels and experience of the party
+= 游戏界面：队伍的生命值、属性、等级和经验
+
+Game screen: hit points, magic, skill levels and experience of the party
+= 游戏界面：队伍的生命值、魔法、技能等级和经验
+
+Game screen: lives, gems and score
+= 游戏界面：生命数、宝石和得分
+
+Game screen: lives, health, ankhs, score and difficulty
+= 游戏界面：生命数、生命值、安卡、得分和难度
+
+Game screen: minutes left and hit points
+= 游戏界面：剩余分钟和生命值
+
+Game screen: the experience of every unit
+= 游戏界面：每支部队的经验
+
+Game screen: the money and loan of every company
+= 游戏界面：每家公司的资金和贷款
+
+Game screen: the resources of every player, and the experience, skills and armies of every hero
+= 游戏界面：每位玩家的资源，以及每位英雄的经验、技能和军队

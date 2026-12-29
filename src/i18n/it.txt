@@ -73758,11 +73758,11 @@ Potions and grenades
 PlayerSaveSlot files from %LOCALAPPDATA%\CrashBandicoot4\Saved\SaveGames. Lives and Wumpa Fruit, the skins, and the gems and relics of every level played. Close the game first.
 = File PlayerSaveSlot da %LOCALAPPDATA%\CrashBandicoot4\Saved\SaveGames. Vite e frutti Wumpa, i costumi, le gemme e le reliquie di ogni livello giocato. Chiudi prima il gioco.
 
-game.sav from steamapps\common\Troubleshooter\Release\bin\saves. The company's money, statements, crafting materials and combat supplies. Close the game first.
-= game.sav da steamapps\common\Troubleshooter\Release\bin\saves. Il denaro, le dichiarazioni, i materiali da creazione e le scorte da combattimento della compagnia. Chiudi prima il gioco.
+game.sav from steamapps\common\Troubleshooter\Release\bin\saves. The company's money. Statements, crafting materials and combat supplies are shown. Close the game first.
+= game.sav da steamapps\common\Troubleshooter\Release\bin\saves. Il denaro della compagnia. Le dichiarazioni, i materiali da creazione e le scorte da combattimento sono solo mostrati. Chiudi prima il gioco.
 
-Game screen: money, statements, crafting materials, potions and grenades
-= Schermata di gioco: denaro, dichiarazioni, materiali da creazione, pozioni e granate
+Game screen: money, with statements, crafting materials, potions and grenades to look at
+= Schermata di gioco: denaro, con dichiarazioni, materiali da creazione, pozioni e granate solo da consultare
 
 40% of the Wumpa Fruit
 = 40% dei frutti Wumpa
@@ -73773,8 +73773,8 @@ Game screen: money, statements, crafting materials, potions and grenades
 80% of the Wumpa Fruit
 = 80% dei frutti Wumpa
 
-SaveGame files from Documents\My Games\Bates\Saved\SaveGames. The traits of each character, and their relationships to look at. The save numbers the characters and traits instead of naming them. Close the game first.
-= File SaveGame da Documents\My Games\Bates\Saved\SaveGames. I tratti di ogni personaggio e le loro relazioni, solo da consultare. Il salvataggio numera personaggi e tratti invece di dare i nomi. Chiudi prima il gioco.
+SaveGame files from Documents\My Games\Bates\Saved\SaveGames. Clues and collectibles you have found. The traits and relationships of each character are shown. The save numbers the characters and traits instead of naming them. Close the game first.
+= File SaveGame da Documents\My Games\Bates\Saved\SaveGames. Gli indizi e gli oggetti da collezione trovati. I tratti e le relazioni di ogni personaggio sono solo mostrati. Il salvataggio numera personaggi e tratti invece di dare i nomi. Chiudi prima il gioco.
 
 The .sav files in %LOCALAPPDATA%\O2\Saved\SaveGames. Green and red helidium, the level of weapon modules, skills and health. The other things you carry are shown. Close the game first.
 = I file .sav in %LOCALAPPDATA%\O2\Saved\SaveGames. Elidio verde e rosso, il livello dei moduli delle armi, le abilità e la salute. Il resto di ciò che porti è solo mostrato. Chiudi prima il gioco.
@@ -73785,8 +73785,8 @@ Game screen: lives, Wumpa Fruit, the skins, and the gems, relics and tapes of ev
 Game screen: green and red helidium, weapon module upgrades, skills and health
 = Schermata di gioco: elidio verde e rosso, potenziamenti dei moduli delle armi, abilità e salute
 
-Game screen: the traits of each character, and their relationships to look at
-= Schermata di gioco: i tratti di ogni personaggio e le loro relazioni, solo da consultare
+Game screen: clues and collectibles, with the traits and relationships of each character to look at
+= Schermata di gioco: indizi e oggetti da collezione, con i tratti e le relazioni di ogni personaggio solo da consultare
 
 Character 7
 = Personaggio 7
@@ -75737,9 +75737,6 @@ VR
 Midas's Testament
 = Midas's Testament
 
-<save>.vms or .dci
-= <salvataggio>.vms o .dci
-
 BASLUS-21503GODHD000 and up inside the save folder
 = BASLUS-21503GODHD000 e successivi nella cartella del salvataggio
 
@@ -76604,9 +76601,6 @@ Mixes
 Two-player games
 = Giochi per due
 
-Minigames
-= Minigiochi
-
 Microgames
 = Microgiochi
 
@@ -76975,3 +76969,87 @@ Game screen: health, max health and Whimsical Stars, and each weapon's type, lev
 
 Game screen: gold, every character's level, stats, magic and equipment, items, crew, the ship's cannons and accessories, and super moves
 = Schermata di gioco: oro, livello, statistiche, magia ed equipaggiamento di ogni personaggio, oggetti, equipaggio, cannoni e accessori della nave, e supermosse
+
+Ankhs
+= Ankh
+
+Death ray
+= Raggio della morte
+
+Fighter level
+= Livello da Fighter
+
+Fire bombs
+= Bombe incendiarie
+
+Light saber
+= Spada laser
+
+Mage experience
+= Esperienza da Mage
+
+Mage level
+= Livello da Mage
+
+Money (hundreds)
+= Denaro (in centinaia)
+
+Next extra life at
+= Prossima vita extra a
+
+Nukes
+= Bombe nucleari
+
+Plasma rifle
+= Fucile al plasma
+
+Rogue experience
+= Esperienza da Rogue
+
+Rogue level
+= Livello da Rogue
+
+Troop 1
+= Truppa 1
+
+Troop 2
+= Truppa 2
+
+Troop 3
+= Truppa 3
+
+Troop 4
+= Truppa 4
+
+Troop 5
+= Truppa 5
+
+Game screen: gold, experience, hit points, mana and attributes
+= Schermata di gioco: oro, esperienza, punti ferita, mana e attributi
+
+Game screen: health, bolts, nukes, potions and keys
+= Schermata di gioco: salute, fulmini, bombe nucleari, pozioni e chiavi
+
+Game screen: hit points, attributes, levels and experience of the party
+= Schermata di gioco: punti ferita, attributi, livelli ed esperienza del gruppo
+
+Game screen: hit points, magic, skill levels and experience of the party
+= Schermata di gioco: punti ferita, magia, livelli delle abilità ed esperienza del gruppo
+
+Game screen: lives, gems and score
+= Schermata di gioco: vite, gemme e punteggio
+
+Game screen: lives, health, ankhs, score and difficulty
+= Schermata di gioco: vite, salute, ankh, punteggio e difficoltà
+
+Game screen: minutes left and hit points
+= Schermata di gioco: minuti rimasti e punti ferita
+
+Game screen: the experience of every unit
+= Schermata di gioco: l'esperienza di ogni unità
+
+Game screen: the money and loan of every company
+= Schermata di gioco: denaro e prestito di ogni compagnia
+
+Game screen: the resources of every player, and the experience, skills and armies of every hero
+= Schermata di gioco: le risorse di ogni giocatore, e l'esperienza, le abilità e gli eserciti di ogni eroe

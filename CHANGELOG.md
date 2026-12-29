@@ -2,6 +2,22 @@
 
 ## Unreleased
 
+- Quake II RTX saves open in the Quake II screen.
+- Eye of the Beholder saves open after the party has been put in another order.
+- New screen: Bio Menace (lives, gems and score).
+- New screen: Curse of the Catacombs (health, bolts, nukes, potions and keys).
+- New screen: Kiloblaster (score).
+- New screen: Prince of Persia (1989) (minutes left and hit points).
+- New screen: SimTower (money).
+- New screen: Rise of the Triad: Dark War (lives, health, ankhs, score and difficulty).
+- New screen: Heroes of Might and Magic (the resources of every player, and the experience, skills and armies of every hero).
+- New screen: Fantasy General (the experience of every unit).
+- New screen: Ravenloft: Strahd's Possession (hit points, attributes, levels and experience of the party).
+- New screen: Transport Tycoon (the money and loan of every company).
+- New screen: Abuse (health and ammo).
+- New screen: Lands of Lore: The Throne of Chaos (hit points, magic, skill levels and experience of the party).
+- New screen: Eye of the Beholder II: The Legend of Darkmoon (hit points, food, level, experience, attributes and alignment of every character).
+- New screen: Moria (gold, experience, hit points, mana and attributes).
 - New game: Aporia: Beyond the Valley (the energy of the vial).
 - New game: Codename: Iceman (score and carried items).
 - New game: Commander Keen: Invasion of the Vorticons (lives, ammo, score, ship parts and finished levels).
@@ -84,7 +100,7 @@
 - Super Mario Bros. Remastered: new game screen for the world and level you continue from, lives, coins and score.
 - Tomb Raider: The Dagger of Xian: new game screen for health, medipacks, flares and shotgun shells.
 - Bloodstained: Ritual of the Night: a new screen for coins, health and magic, the rank and grade of every shard, and the bag, with weapons, armor, food and materials to add.
-- New games: Crash Bandicoot 4: It's About Time (lives, skins, and the gems and relics of every level), Until Dawn (2024) (character traits), Outcast: A New Beginning (helidium, weapon modules, skills and health) and Troubleshooter: Abandoned Children (money, statements, materials, potions and grenades).
+- New games: Crash Bandicoot 4: It's About Time (lives, skins, and the gems and relics of every level), Until Dawn (2024) (clues and collectibles), Outcast: A New Beginning (helidium, weapon modules, skills and health) and Troubleshooter: Abandoned Children (money).
 - New game: Over the Hill (the distance of each vehicle, and the areas).
 - New game: SIGNALIS (health, healing items, ammunition and the rounds in each weapon, read from the picture the save is kept in).
 - New game: Stray (badges and memories to tick).
