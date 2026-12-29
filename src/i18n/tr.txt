@@ -29226,9 +29226,6 @@ yes
 (actuated)
 = (tetiklenmiş)
 
-#
-= Nr.
-
 (open)
 = (açık)
 
@@ -70391,6 +70388,120 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 {0}: bonuses
 = {0}: bonuslar
 
+SaveGame files from %LOCALAPPDATA%\Breathedge\Saved\SaveGames. Close the game first.
+= %LOCALAPPDATA%\Breathedge\Saved\SaveGames klasöründeki SaveGame. Önce oyunu kapatın.
+
+latest-save.dat from the game's save folder. Close the game first.
+= Oyunun kayıt klasöründeki latest-save.dat. Önce oyunu kapatın.
+
+The DefaultData save from the PlayStation or Switch version.
+= PlayStation veya Switch sürümündeki DefaultData kaydı.
+
+Kimetsu Points
+= Kimetsu Puanı
+
+ProjectBakery_EA_SaveWorld1.sav from %LOCALAPPDATA%\ProjectBakery\Saved\SaveGames. Close the game first.
+= %LOCALAPPDATA%\ProjectBakery\Saved\SaveGames klasöründeki ProjectBakery_EA_SaveWorld1.sav. Önce oyunu kapatın.
+
+Slot0.sav from the game's SaveGames folder. Close the game first.
+= Oyunun SaveGames klasöründeki Slot0.sav. Önce oyunu kapatın.
+
+GameData.es3 from the game's save folder. Close the game first.
+= Oyunun kayıt klasöründeki GameData.es3. Önce oyunu kapatın.
+
+Yuanbao
+= Yuanbao
+
+nsSGv1.sol from the game's Flash save folder. Close the game first.
+= Oyunun Flash kayıt klasöründeki nsSGv1.sol. Önce oyunu kapatın.
+
+The OKAMI file from Steam's userdata folder, with all 30 slots. Close the game first.
+= Steam userdata klasöründeki OKAMI dosyası, 30 yuvanın tümüyle. Önce oyunu kapatın.
+
+Praise
+= Övgü
+
+Total praise
+= Toplam övgü
+
+PlayerInventorySaveSlot.sav from %LOCALAPPDATA%\SessionGame\Saved\SaveGames. Close the game first.
+= %LOCALAPPDATA%\SessionGame\Saved\SaveGames klasöründeki PlayerInventorySaveSlot.sav. Önce oyunu kapatın.
+
+Skater
+= Kaykaycı
+
+Sponsors
+= Sponsorlar
+
+Rockets.txt from the world's Persistent folder. A tank holds from 0 (empty) to 1 (full). Close the game first.
+= Dünyanın Persistent klasöründeki Rockets.txt. Bir tank 0 (boş) ile 1 (dolu) arasındadır. Önce oyunu kapatın.
+
+The .hot save files. Close the game first.
+= .hot kayıt dosyaları. Önce oyunu kapatın.
+
+Save files from the game's SaveData folder. Close the game first.
+= Oyunun SaveData klasöründeki kayıt dosyaları. Önce oyunu kapatın.
+
+Save0.xml from %USERPROFILE%\AppData\LocalLow\OneMoreTime\Tavern Manager Simulator. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\OneMoreTime\Tavern Manager Simulator klasöründeki Save0.xml. Önce oyunu kapatın.
+
+SAVEDATA.BIN from Documents\KoeiTecmo\WoLong\Savedata. Close the game first.
+= Documents\KoeiTecmo\WoLong\Savedata klasöründeki SAVEDATA.BIN. Önce oyunu kapatın.
+
+Genuine Qi
+= Gerçek Qi
+
+Accolades
+= Nişanlar
+
+Game screen: health, oxygen, hunger, thirst, battery and temperature
+= Oyun ekranı: sağlık, oksijen, açlık, susuzluk, pil ve sıcaklık
+
+Game screen: coins and your high score
+= Oyun ekranı: jetonlar ve en yüksek skorunuz
+
+the game's save folder
+= oyunun kayıt klasörü
+
+Game screen: Kimetsu Points and item counts, from the PlayStation and Switch versions
+= Oyun ekranı: PlayStation ve Switch sürümlerinden Kimetsu puanı ve eşya sayıları
+
+a save exported from the console
+= konsoldan dışa aktarılan bir kayıt
+
+Game screen: money, level, experience and the day
+= Oyun ekranı: para, seviye, deneyim ve gün
+
+Game screen: money, yuanbao, food, vegetables and meat
+= Oyun ekranı: para, yuanbao, yiyecek, sebze ve et
+
+the game's Flash save folder
+= oyunun Flash kayıt klasörü
+
+Game screen: money, praise, items and treasures of every save slot
+= Oyun ekranı: her yuvanın parası, övgüsü, eşyaları ve hazineleri
+
+Game screen: money, sponsor standing and park objects
+= Oyun ekranı: para, sponsor durumu ve park nesneleri
+
+Game screen: the fuel in every tank of your rockets
+= Oyun ekranı: roketlerinizin her tankındaki yakıt
+
+Game screen: the finished story and unlock-everything switches
+= Oyun ekranı: biten hikâye ve her şeyi açma anahtarları
+
+Game screen: money, attack, defence, stamina, mood, bag counts and friendship
+= Oyun ekranı: para, saldırı, savunma, dayanıklılık, ruh hali, çanta sayıları ve dostluk
+
+Game screen: money, attribute points and item counts
+= Oyun ekranı: para, özellik puanları ve eşya sayıları
+
+Game screen: gold, debt, prestige, stock and staff experience
+= Oyun ekranı: altın, borç, itibar, stok ve personel deneyimi
+
+Game screen: Copper, Genuine Qi and Accolades
+= Oyun ekranı: bakır, Gerçek Qi ve nişanlar
+
 Talent stars
 = Yetenek yıldızları
 
@@ -71855,6 +71966,54 @@ Game screen: levels completed, last level and plush toys
 Game screen: cookies, fish and the cats' health
 = Oyun ekranı: kurabiyeler, balıklar ve kedilerin canı
 
+The .cha character files in %APPDATA%\Secrets of Grindea\Characters. Close the game first.
+= %APPDATA%\Secrets of Grindea\Characters klasöründeki .cha karakter dosyaları. Önce oyunu kapatın.
+
+Silver skill points
+= Gümüş yetenek puanı
+
+Gold skill points
+= Altın yetenek puanı
+
+Game screen: money, level, skill points and item counts
+= Oyun ekranı: para, seviye, yetenek puanları ve eşya sayıları
+
+Cultivator
+= Gelişimci
+
+The Avatar files from the game's save folder. Close the game first.
+= Oyunun kayıt klasöründeki Avatar dosyaları. Önce oyunu kapatın.
+
+Spirit stones
+= Ruh taşları
+
+Aptitude
+= Yetenek
+
+Comprehension
+= Kavrayış
+
+Divine sense
+= İlahi sezi
+
+State of mind
+= Zihin hali
+
+Dao points
+= Dao puanı
+
+Lifespan
+= Ömür
+
+Game screen: spirit stones, experience, HP, aptitude, comprehension and age
+= Oyun ekranı: ruh taşları, deneyim, HP, yetenek, kavrayış ve yaş
+
+GameProgress0.brp, one for each save slot. Close the game first.
+= GameProgress0.brp, her kayıt yuvası için bir tane. Önce oyunu kapatın.
+
+Game screen: reputation in each area, unlocked characters and locked abilities
+= Oyun ekranı: her bölgedeki itibar, açılan karakterler ve kilitli yetenekler
+
 <name>.save from Documents\Barotrauma\Saves\Multiplayer. The campaign's money, levels passed, reputation with each faction, and your hired crew's experience, salary, talent points and skills. The file holds the submarine as well; it is kept as it is. The players of a multiplayer campaign are in the <name>_CharacterData.xml beside it, which has its own screen. Close the game first.
 = Documents\Barotrauma\Saves\Multiplayer konumundaki <name>.save. Kampanyanın parası, geçilen seviyeler, her grupla itibarınız ve işe aldığınız mürettebatın deneyimi, maaşı, yetenek puanları ve becerileri. Dosya denizaltıyı da içerir; olduğu gibi korunur. Çok oyunculu bir kampanyanın oyuncuları, kendi ekranı olan yandaki <name>_CharacterData.xml dosyasındadır. Önce oyunu kapatın.
 
@@ -72778,9 +72937,6 @@ Unrefined explosive
 
 Phoenix drivers
 = Anka sürücüleri
-
-Kimetsu Points
-= Kimetsu puanları
 
 Amber
 = Kehribar

@@ -13,6 +13,24 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 
 | Game | Screen |
 |---|---|
+| Bomb Rush Cyberfunk | Reputation in each area, unlocked characters and locked abilities |
+| Breathedge | Health, oxygen, hunger, thirst, battery and temperature |
+| Crossy Road | Coins and your high score |
+| Demon Slayer: The Hinokami Chronicles | Kimetsu Points and item counts, from the PlayStation and Switch versions |
+| Fast Food Simulator | Money, level, experience and the day |
+| Five Nights at Freddy's: Help Wanted 2 | Coins |
+| House of Legacy | Money, yuanbao, food, vegetables and meat |
+| MiChangSheng | Spirit stones, experience, HP, aptitude, comprehension and age |
+| NEO Scavenger | Your money |
+| Okami HD | Money, praise, items and treasures of every save slot |
+| Secrets of Grindea | Money, level, skill points and item counts |
+| Session: Skate Sim | Money, sponsor standing and park objects |
+| Spaceflight Simulator | The fuel in every tank of your rockets |
+| SUPERHOT | The finished story and unlock-everything switches |
+| Tale of Wuxia: The Pre-Sequel | Money, attribute points and item counts |
+| Tale of Wuxia | Money, attack, defence, stamina, mood, bag counts and friendship |
+| Tavern Manager Simulator | Gold, debt, prestige, stock and staff experience |
+| Wo Long: Fallen Dynasty | Copper, Genuine Qi and Accolades |
 | 10 Million Pixels | *Ball*: damage, speed, recall and the other stats of each ball, from a slot's `ballStats` files. |
 | 18 Wheels of Steel: Convoy | *Driver*: money, points and totals. |
 | 18 Wheels of Steel: Haulin' and American Long Haul | *Driver*: money, police attention and deliveries until the next hire. |
@@ -26,7 +44,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>A</strong> (100)</summary>
+<summary><strong>A</strong> (96)</summary>
 
 | Game | Screen |
 |---|---|
@@ -134,7 +152,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>B</strong> (93)</summary>
+<summary><strong>B</strong> (91)</summary>
 
 | Game | Screen |
 |---|---|
@@ -235,7 +253,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>C</strong> (116)</summary>
+<summary><strong>C</strong> (114)</summary>
 
 | Game | Screen |
 |---|---|
@@ -359,7 +377,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>D</strong> (147)</summary>
+<summary><strong>D</strong> (146)</summary>
 
 | Game | Screen |
 |---|---|
@@ -427,8 +445,8 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Depth Hunter 2: Deep Dive | *Diver*: coins, gold coins and experience. |
 | Descent 3 | *Ship*: shields, energy, score, weapons and ammo, with the level shown |
 | Desperados III | *Ammunition*: the ammunition John Cooper, Doc McCoy, Hector Mendoza and Kate O'Hara carry in a saved level. |
-| Destination: Treasure Island | *Story*: the state of puzzles and items under the names the game uses |
 | Destroy All Humans! (2020) | Crypto's DNA, the currency for weapon, saucer and ability upgrades. |
+| Destination: Treasure Island | *Story*: the state of puzzles and items under the names the game uses |
 | Destroy All Humans! 2 - Reprobed | *Crypto*: DNA and FuroTech Cells, both spent on upgrades |
 | Deus Ex (2000) | JC Denton: credits, skill points, bioelectric energy, health per body part, ammo, medkits and other item counts, and skill and augmentation levels. Values the game left out can't be set. |
 | Deus Ex: Mankind Divided | *Adam*: credits, Praxis kits, crafting parts and each ammo stack, with total experience and progress to the next Praxis kit shown. Close the game and turn Steam Cloud off for it first, or Steam may bring the old save back. |
@@ -514,7 +532,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>E</strong> (44)</summary>
+<summary><strong>E</strong> (43)</summary>
 
 | Game | Screen |
 |---|---|
@@ -646,7 +664,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>G</strong> (72)</summary>
+<summary><strong>G</strong> (70)</summary>
 
 | Game | Screen |
 |---|---|
@@ -726,7 +744,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>H</strong> (70)</summary>
+<summary><strong>H</strong> (69)</summary>
 
 | Game | Screen |
 |---|---|
@@ -977,7 +995,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>M</strong> (107)</summary>
+<summary><strong>M</strong> (105)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1265,7 +1283,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>Q</strong> (8)</summary>
+<summary><strong>Q</strong> (6)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1281,7 +1299,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>R</strong> (90)</summary>
+<summary><strong>R</strong> (89)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1379,7 +1397,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>S</strong> (190)</summary>
+<summary><strong>S</strong> (188)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1577,7 +1595,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>T</strong> (195)</summary>
+<summary><strong>T</strong> (188)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1810,7 +1828,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>V</strong> (21)</summary>
+<summary><strong>V</strong> (19)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1839,7 +1857,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>W</strong> (65)</summary>
+<summary><strong>W</strong> (63)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1971,7 +1989,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>Z</strong> (8)</summary>
+<summary><strong>Z</strong> (7)</summary>
 
 | Game | Screen |
 |---|---|
