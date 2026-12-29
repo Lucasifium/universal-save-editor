@@ -1,0 +1,48 @@
+name = "The Legend of Zelda: A Link Between Worlds"
+tab = "Link"
+accent = [70, 140, 80]
+kind = "A Link Between Worlds save"
+markers = []
+subtitle = "One save slot (Save_0.bin to Save_2.bin). Rupees, hearts, monster parts, items and bottles. Close the emulator first."
+tiles = [
+    ["Rupees", "/Status/Rupees"],
+    ["Heart containers", "/Status/Heart containers"],
+]
+
+[[sections]]
+title = "Status"
+rows = [
+    ["Health (4 per heart)", "/Status/Health (4 per heart)"],
+    ["Heart pieces", "/Status/Heart pieces"],
+]
+
+[[sections]]
+title = "Materials"
+rows = [
+    ["Monster Tails", "/Materials/Monster Tails"],
+    ["Monster Guts", "/Materials/Monster Guts"],
+    ["Monster Horns", "/Materials/Monster Horns"],
+]
+
+[[sections]]
+title = "Items"
+rows = [
+    ["Bombs", "/Items/Bombs"],
+    ["Boomerang", "/Items/Boomerang"],
+    ["Bow", "/Items/Bow"],
+    ["Hammer", "/Items/Hammer"],
+    ["Fire Rod", "/Items/Fire Rod"],
+    ["Ice Rod", "/Items/Ice Rod"],
+    ["Tornado Rod", "/Items/Tornado Rod"],
+    ["Hookshot", "/Items/Hookshot"],
+]
+
+[[sections]]
+title = "Bottles"
+rows = [
+    ["Bottle 1", "/Bottles/Bottle 1"],
+    ["Bottle 2", "/Bottles/Bottle 2"],
+    ["Bottle 3", "/Bottles/Bottle 3"],
+    ["Bottle 4", "/Bottles/Bottle 4"],
+    ["Bottle 5", "/Bottles/Bottle 5"],
+]
