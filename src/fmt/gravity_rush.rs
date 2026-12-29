@@ -84,7 +84,7 @@ mod tests {
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
         assert_eq!(doc.view["Status"]["Precious Gems"]["Value"], 250);
-        assert_eq!(doc.view["Status"]["Music volume"]["Value"], 60);
+        assert_eq!(doc.view["Status"]["Music volume"]["Value"], 60.0);
         doc.set("/Status/Precious Gems/Value", 9000.into()).unwrap();
         let new = doc.to_bytes().unwrap();
         assert_eq!(new.len(), d.len());

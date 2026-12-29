@@ -2,6 +2,9 @@
 
 /// (game name as in `games::GAMES`, genre key from `site::GENRES`).
 pub const GAME_GENRES: &[(&str, &str)] = &[
+    ("Burnout Revenge (PlayStation 2)", "simulation"),
+    ("Star Wars: The Force Unleashed (PlayStation 2)", "action"),
+    ("The Lord of the Rings: The Return of the King (PlayStation 2)", "action"),
     ("Wonderland Adventures", "action"),
     ("Journey", "action"),
     ("Command & Conquer: Tiberian Sun", "strategy"),

@@ -18,7 +18,8 @@ const DEEPEST: usize = 40;
 
 const STRUCT: u8 = 10;
 const ARRAY: u8 = 12;
-const BYTE: u8 = 14;
+/// A number of one byte, with a sign and without.
+const BYTES: [u8; 2] = [14, 16];
 
 struct Game {
     kind: &'static str,
@@ -107,7 +108,7 @@ impl Reader<'_> {
                 }
                 Some(())
             }
-            BYTE | 16 => self.take(1).map(|_| ()),
+            14 | 16 => self.take(1).map(|_| ()),
             15 | 17 => self.take(2).map(|_| ()),
             // Zero, as a whole number or with decimals.
             18 | 19 => Some(()),
@@ -128,7 +129,7 @@ impl Reader<'_> {
             }
             let name = self.number(if tag & 0x80 != 0 { 1 } else if tag & 0x40 != 0 { 2 } else { 4 })?;
             let kind = tag as u8 & 0x3F;
-            if name == INFO || matches!(kind, 3 | BYTE) {
+            if name == INFO || kind == 3 || BYTES.contains(&kind) {
                 self.items.push(Item { kind, at: self.at, name, owner });
             }
             self.value(kind, name, depth)?;
@@ -176,7 +177,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         // A made skater can have the name of another.
         let name = unique(&mut seen, &name);
         let mut number = |stat: &str, number: u32, least: u8, most: i64| {
-            if let Some(v) = mine().find(|v| v.kind == BYTE && v.name == number && d[v.at] >= least && i64::from(d[v.at]) <= most) {
+            if let Some(v) = mine().find(|v| BYTES.contains(&v.kind) && v.name == number && d[v.at] >= least && i64::from(d[v.at]) <= most) {
                 b.ranged(&["Skaters", &name, stat], v.at, Kind::U8, i64::from(least), most);
             }
         };
@@ -206,10 +207,10 @@ mod tests {
         for skater in ["Player", "Player", "Friend"] {
             d.extend([&[STRUCT, 1, 2, 3, 4, STRUCT][..], &INFO.to_le_bytes(), &[0x83, name], skater.as_bytes(), &[0]].concat());
             for i in 0..9 {
-                d.extend([0x80 | BYTE, air + i, 5 + i % 3]);
+                d.extend([0x80 | BYTES[1], air + i, 5 + i % 3]);
             }
             // The points still to spend are none, which takes no room.
-            d.extend([0x80 | BYTE, flip, 11, 0x80 | 18, air - 1, 0, 0]);
+            d.extend([0x80 | BYTES[1], flip, 11, 0x80 | 18, air - 1, 0, 0]);
         }
         d.extend([ARRAY, 9, 9, 9, 9, STRUCT, 2, 0, 0x80 | 15, 1, 7, 7, 0, 0, 0]);
         d.resize(0x400, b'i');
@@ -261,7 +262,7 @@ mod tests {
         for skater in ["Player", "Friend"] {
             d.extend([&[STRUCT, 1, 2, 3, 4, STRUCT][..], &INFO.to_le_bytes(), &[0x83, 40], skater.as_bytes(), &[0]].concat());
             for i in 0..10 {
-                d.extend([0x80 | BYTE, 51 + i, 1 + i % 9]);
+                d.extend([0x80 | BYTES[1], 51 + i, 1 + i % 9]);
             }
             d.extend([0, 0]);
         }

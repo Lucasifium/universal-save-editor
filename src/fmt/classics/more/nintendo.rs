@@ -153,7 +153,7 @@ pub fn slots(key: &str, d: &[u8]) -> Vec<(String, usize)> {
 /// Shows what isn't a plain number (see `more::value`).
 pub fn value(b: &mut Builder, r: &Row, path: &[&str], at: usize, d: &[u8]) -> bool {
     if r.kind != "network" {
-        return false;
+        return super::playstation::value(b, r, path, at, d);
     }
     let Some(n) = network(d) else { return true };
     // More than fits in the game stays until it's changed.

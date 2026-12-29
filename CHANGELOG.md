@@ -3,6 +3,7 @@
 ## Unreleased
 
 - New game: Antioma (health and coins).
+- New game: Burnout Revenge for the PlayStation 2 (rank and completion).
 - New game: Bus World (driver level and experience).
 - New game: Cralon (gold, health, courage, level and experience).
 - New game: Crash Bandicoot: Warped for the PlayStation (lives, super powers and crystals).
@@ -31,9 +32,11 @@
 - New game: Rudolph The Red Nosed Reindeer (your money).
 - New game: Skyhill (health, food, level, experience, skill points and the three stats).
 - New game: Spyro the Dragon for the PlayStation (gems, dragons and eggs of every level).
+- New game: Star Wars: The Force Unleashed for the PlayStation 2 (Force points).
 - New game: Super Meat Boy 3D (each level's light and dark completion, bandage and deaths).
 - New game: The Adventures of Sir Kicksalot (every skill's rank).
 - New game: The Incredible Hulk: Ultimate Destruction for the PlayStation 2 (smash points).
+- New game: The Lord of the Rings: The Return of the King for the PlayStation 2 (levels and experience of all nine characters).
 - New game: The Simpsons: Road Rage for the PlayStation 2 (money and the ten best scores).
 - New game: TimeSplitters 2 for the PlayStation 2 (the medals of every profile).
 - New game: TimeSplitters: Future Perfect for the PlayStation 2 (the medals of every profile).

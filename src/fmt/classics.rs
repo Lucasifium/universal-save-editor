@@ -80,6 +80,9 @@ pub const GAMES: &[(&str, &str)] = &[
     ("nsmbw", more::nintendo::BROS_WII),
     ("spyro", more::playstation::SPYRO),
     ("crash3", more::playstation::WARPED),
+    ("rotk", more::playstation::RETURN),
+    ("tfu", more::playstation::UNLEASHED),
+    ("revenge", more::playstation::REVENGE),
 ];
 pub const LINKS_AWAKENING: &str = "The Legend of Zelda: Link's Awakening save";
 pub const DKC: &str = "Donkey Kong Country save";

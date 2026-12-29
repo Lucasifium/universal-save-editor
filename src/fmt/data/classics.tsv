@@ -9163,3 +9163,33 @@ crash3	Crystals	Crystal 22	50	0	b0	0	1
 crash3	Crystals	Crystal 23	50	0	b2	0	1	
 crash3	Crystals	Crystal 24	50	0	b3	0	1	
 crash3	Crystals	Crystal 25	50	0	b4	0	1	
+rotk	Level	Aragorn	264	0	whole	1	20	
+rotk	Experience	Aragorn	268	0	whole	0	9999999	
+rotk	Left to spend	Aragorn	26C	0	whole	0	9999999	
+rotk	Level	Legolas	2A0	0	whole	1	20	
+rotk	Experience	Legolas	2A4	0	whole	0	9999999	
+rotk	Left to spend	Legolas	2A8	0	whole	0	9999999	
+rotk	Level	Gimli	2DC	0	whole	1	20	
+rotk	Experience	Gimli	2E0	0	whole	0	9999999	
+rotk	Left to spend	Gimli	2E4	0	whole	0	9999999	
+rotk	Level	Gandalf	318	0	whole	1	20	
+rotk	Experience	Gandalf	31C	0	whole	0	9999999	
+rotk	Left to spend	Gandalf	320	0	whole	0	9999999	
+rotk	Level	Sam	354	0	whole	1	20	
+rotk	Experience	Sam	358	0	whole	0	9999999	
+rotk	Left to spend	Sam	35C	0	whole	0	9999999	
+rotk	Level	Frodo	390	0	whole	1	20	
+rotk	Experience	Frodo	394	0	whole	0	9999999	
+rotk	Left to spend	Frodo	398	0	whole	0	9999999	
+rotk	Level	Pippin	3CC	0	whole	1	20	
+rotk	Experience	Pippin	3D0	0	whole	0	9999999	
+rotk	Left to spend	Pippin	3D4	0	whole	0	9999999	
+rotk	Level	Merry	408	0	whole	1	20	
+rotk	Experience	Merry	40C	0	whole	0	9999999	
+rotk	Left to spend	Merry	410	0	whole	0	9999999	
+rotk	Level	Faramir	444	0	whole	1	20	
+rotk	Experience	Faramir	448	0	whole	0	9999999	
+rotk	Left to spend	Faramir	44C	0	whole	0	9999999	
+tfu	Status	Force points	105C	0	u32	0	100000000	
+revenge	Status	Rank	17C	0	u32	1	11	
+revenge	Status	Completion	188	0	u32	0	100	

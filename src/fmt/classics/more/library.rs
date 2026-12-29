@@ -240,7 +240,9 @@ pub fn place<'a>(key: &str, group: &'a str, name: &'a str) -> Option<[&'a str; 3
     if key == "cvx" {
         return ["Item", "Amount"].into_iter().zip([" items", " amounts"]).find_map(|(column, end)| Some([group.strip_suffix(end)?, name, column]));
     }
-    ratchet(key)?;
+    if ratchet(key).is_none() {
+        return super::playstation::place(key, group, name);
+    }
     match group {
         "Weapons owned" => Some(["Weapons", name, "Owned"]),
         "Weapon experience" => Some(["Weapons", name, "Experience"]),
