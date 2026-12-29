@@ -1,0 +1,41 @@
+name = "New Super Mario Bros. Wii"
+tab = "Mario"
+accent = [220, 50, 60]
+kind = "New Super Mario Bros. Wii save"
+markers = []
+subtitle = "wiimj2d.sav, as an emulator keeps it."
+
+[[tables]]
+title = "Status"
+path = "/Status"
+cols = [["Slot 1", "/Slot 1"], ["Slot 2", "/Slot 2"], ["Slot 3", "/Slot 3"]]
+
+[[tables]]
+title = "Lives"
+path = "/Lives"
+cols = [["Slot 1", "/Slot 1"], ["Slot 2", "/Slot 2"], ["Slot 3", "/Slot 3"]]
+
+[[tables]]
+title = "Coins"
+path = "/Coins"
+cols = [["Slot 1", "/Slot 1"], ["Slot 2", "/Slot 2"], ["Slot 3", "/Slot 3"]]
+
+[[tables]]
+title = "Power-ups"
+path = "/Power-ups"
+cols = [["Slot 1", "/Slot 1"], ["Slot 2", "/Slot 2"], ["Slot 3", "/Slot 3"]]
+
+[[tables]]
+title = "Star Coins"
+path = "/Star Coins"
+cols = [["Slot 1", "/Slot 1"], ["Slot 2", "/Slot 2"], ["Slot 3", "/Slot 3"]]
+
+[[tables]]
+title = "Normal exits"
+path = "/Normal exits"
+cols = [["Slot 1", "/Slot 1"], ["Slot 2", "/Slot 2"], ["Slot 3", "/Slot 3"]]
+
+[[tables]]
+title = "Secret exits"
+path = "/Secret exits"
+cols = [["Slot 1", "/Slot 1"], ["Slot 2", "/Slot 2"], ["Slot 3", "/Slot 3"]]

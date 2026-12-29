@@ -1,0 +1,83 @@
+name = "Unicorn Overlord"
+tab = "Army"
+accent = [70, 110, 170]
+kind = "Unicorn Overlord save"
+markers = []
+subtitle = "UCSAVEFILE.DAT and the numbered files beside it. Gold, renown, everyone's level and stat bonuses, and the items you carry. Close the emulator first."
+tiles = [
+    ["Gold", "/Status/Gold"],
+    ["Renown", "/Status/Renown"],
+]
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+name = []
+cols = [
+    ["Level", "/Level"],
+    ["HP", "/HP"],
+    ["Physical attack", "/Physical attack"],
+    ["Physical defense", "/Physical defense"],
+    ["Magic attack", "/Magic attack"],
+    ["Magic defense", "/Magic defense"],
+    ["Accuracy", "/Accuracy"],
+    ["Evasion", "/Evasion"],
+    ["Critical rate", "/Critical rate"],
+    ["Guard rate", "/Guard rate"],
+    ["Initiative", "/Initiative"],
+]
+
+[[lists]]
+title = "Items"
+path = "/Items"
+shape = "map"
+names = [
+    ["Honors", "Honors"],
+    ["Divine Shard", "Divine Shard"],
+    ["Healing Tonic (S)", "Healing Tonic (S)"],
+    ["Healing Tonic (M)", "Healing Tonic (M)"],
+    ["Healing Tonic (L)", "Healing Tonic (L)"],
+    ["Healing Font (S)", "Healing Font (S)"],
+    ["Healing Font (M)", "Healing Font (M)"],
+    ["Healing Font (L)", "Healing Font (L)"],
+    ["Revival Orb (S)", "Revival Orb (S)"],
+    ["Revival Orb (M)", "Revival Orb (M)"],
+    ["Revival Orb (L)", "Revival Orb (L)"],
+    ["Smoked Nuts", "Smoked Nuts"],
+    ["Silver Hourglass", "Silver Hourglass"],
+    ["Stardust Hourglass", "Stardust Hourglass"],
+    ["Camping Set (S)", "Camping Set (S)"],
+    ["Camping Set (M)", "Camping Set (M)"],
+    ["Camping Set (L)", "Camping Set (L)"],
+    ["Empowering Draught", "Empowering Draught"],
+    ["Defensive Draught", "Defensive Draught"],
+    ["Liquid Fortune", "Liquid Fortune"],
+    ["Light Feather", "Light Feather"],
+    ["Beckoning Bell", "Beckoning Bell"],
+    ["Beckoning Chime", "Beckoning Chime"],
+    ["Wind Faerie's Charm", "Wind Faerie's Charm"],
+    ["Holy Herb", "Holy Herb"],
+    ["Farsight Crystal", "Farsight Crystal"],
+    ["Conveyance Stone", "Conveyance Stone"],
+    ["Barricade Kit", "Barricade Kit"],
+    ["Mantlet Kit", "Mantlet Kit"],
+    ["Steel Trap", "Steel Trap"],
+    ["Magick Mine", "Magick Mine"],
+    ["Novice Military Treatise", "Novice Military Treatise"],
+    ["Miracle Fruit", "Miracle Fruit"],
+    ["Dew of Strength", "Dew of Strength"],
+    ["Cornut Lumber", "Cornut Lumber"],
+    ["Corsite Stone", "Corsite Stone"],
+    ["Corvia Herb", "Corvia Herb"],
+    ["Cornian Sardine", "Cornian Sardine"],
+    ["Cornian Trout", "Cornian Trout"],
+    ["Iron Ore", "Iron Ore"],
+    ["Honey Apple", "Honey Apple"],
+    ["Meager Timber", "Meager Timber"],
+    ["Meager Scrap Metal", "Meager Scrap Metal"],
+    ["Scented Soap", "Scented Soap"],
+    ["Cut Flowers", "Cut Flowers"],
+    ["Flan Patissier", "Flan Patissier"],
+    ["Dice", "Dice"],
+    ["Surcoat", "Surcoat"],
+]

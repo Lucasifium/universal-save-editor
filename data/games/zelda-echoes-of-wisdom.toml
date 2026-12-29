@@ -1,0 +1,10 @@
+name = "The Legend of Zelda: Echoes of Wisdom (Switch)"
+tab = "Zelda"
+accent = [200, 150, 70]
+kind = "Echoes of Wisdom save"
+markers = []
+subtitle = "main.bin of one save slot (slot00, file00). Rupees and health. Close the emulator first."
+tiles = [
+    ["Rupees", "/Status/Rupees"],
+    ["Health (4 per heart)", "/Status/Health (4 per heart)"],
+]

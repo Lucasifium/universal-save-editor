@@ -1,0 +1,43 @@
+name = "Battletoads"
+tab = "Levels"
+accent = [90, 160, 60]
+markers = ["/activeSlotIndex", "/slot1/unlockLocation/episodeIndex"]
+subtitle = '''gamesave from Steam\userdata\<your id>\1244950\remote. The difficulty of each slot and the best score, grade and time of every level. Close the game first.'''
+
+[[sections]]
+title = "Difficulty"
+rows = [
+    ["Slot 1", "/slot1/difficulty"],
+    ["Slot 2", "/slot2/difficulty"],
+    ["Slot 3", "/slot3/difficulty"],
+]
+
+[[tables]]
+title = "Slot 1"
+path = "/slot1/levels"
+name = ["/location/episodeIndex", "/location/chapterIndex"]
+cols = [
+    ["Best score", "/highestScore"],
+    ["Grade", "/highestGrade"],
+    ["Best time (seconds)", "/bestTimeInSeconds"],
+]
+
+[[tables]]
+title = "Slot 2"
+path = "/slot2/levels"
+name = ["/location/episodeIndex", "/location/chapterIndex"]
+cols = [
+    ["Best score", "/highestScore"],
+    ["Grade", "/highestGrade"],
+    ["Best time (seconds)", "/bestTimeInSeconds"],
+]
+
+[[tables]]
+title = "Slot 3"
+path = "/slot3/levels"
+name = ["/location/episodeIndex", "/location/chapterIndex"]
+cols = [
+    ["Best score", "/highestScore"],
+    ["Grade", "/highestGrade"],
+    ["Best time (seconds)", "/bestTimeInSeconds"],
+]
