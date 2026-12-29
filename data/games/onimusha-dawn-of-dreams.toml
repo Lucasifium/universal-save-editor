@@ -1,0 +1,116 @@
+name = "Onimusha: Dawn of Dreams"
+tab = "Party"
+accent = [140, 60, 120]
+kind = "Onimusha: Dawn of Dreams save"
+markers = []
+subtitle = '''Close the emulator first.'''
+
+[[sections]]
+title = "Slot 1: Party"
+rows = [
+    ["Money", "/Slot 1/Party/Money"],
+]
+
+[[tables]]
+title = "Slot 1: Items"
+path = "/Slot 1/Items"
+cols = [["Name", "/Name"], ["Quantity", "/Quantity"], ["Level", "/Level"]]
+
+[[sections]]
+title = "Slot 2: Party"
+rows = [
+    ["Money", "/Slot 2/Party/Money"],
+]
+
+[[tables]]
+title = "Slot 2: Items"
+path = "/Slot 2/Items"
+cols = [["Name", "/Name"], ["Quantity", "/Quantity"], ["Level", "/Level"]]
+
+[[sections]]
+title = "Slot 3: Party"
+rows = [
+    ["Money", "/Slot 3/Party/Money"],
+]
+
+[[tables]]
+title = "Slot 3: Items"
+path = "/Slot 3/Items"
+cols = [["Name", "/Name"], ["Quantity", "/Quantity"], ["Level", "/Level"]]
+
+[[sections]]
+title = "Slot 4: Party"
+rows = [
+    ["Money", "/Slot 4/Party/Money"],
+]
+
+[[tables]]
+title = "Slot 4: Items"
+path = "/Slot 4/Items"
+cols = [["Name", "/Name"], ["Quantity", "/Quantity"], ["Level", "/Level"]]
+
+[[sections]]
+title = "Slot 5: Party"
+rows = [
+    ["Money", "/Slot 5/Party/Money"],
+]
+
+[[tables]]
+title = "Slot 5: Items"
+path = "/Slot 5/Items"
+cols = [["Name", "/Name"], ["Quantity", "/Quantity"], ["Level", "/Level"]]
+
+[[sections]]
+title = "Slot 6: Party"
+rows = [
+    ["Money", "/Slot 6/Party/Money"],
+]
+
+[[tables]]
+title = "Slot 6: Items"
+path = "/Slot 6/Items"
+cols = [["Name", "/Name"], ["Quantity", "/Quantity"], ["Level", "/Level"]]
+
+[[sections]]
+title = "Slot 7: Party"
+rows = [
+    ["Money", "/Slot 7/Party/Money"],
+]
+
+[[tables]]
+title = "Slot 7: Items"
+path = "/Slot 7/Items"
+cols = [["Name", "/Name"], ["Quantity", "/Quantity"], ["Level", "/Level"]]
+
+[[sections]]
+title = "Slot 8: Party"
+rows = [
+    ["Money", "/Slot 8/Party/Money"],
+]
+
+[[tables]]
+title = "Slot 8: Items"
+path = "/Slot 8/Items"
+cols = [["Name", "/Name"], ["Quantity", "/Quantity"], ["Level", "/Level"]]
+
+[[sections]]
+title = "Slot 9: Party"
+rows = [
+    ["Money", "/Slot 9/Party/Money"],
+]
+
+[[tables]]
+title = "Slot 9: Items"
+path = "/Slot 9/Items"
+cols = [["Name", "/Name"], ["Quantity", "/Quantity"], ["Level", "/Level"]]
+
+[[sections]]
+title = "Slot 10: Party"
+rows = [
+    ["Money", "/Slot 10/Party/Money"],
+]
+
+[[tables]]
+title = "Slot 10: Items"
+path = "/Slot 10/Items"
+cols = [["Name", "/Name"], ["Quantity", "/Quantity"], ["Level", "/Level"]]

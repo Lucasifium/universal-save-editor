@@ -7,6 +7,7 @@ A Game About Digging A Hole
 A Knight's Quest
 3D Dot Game Heroes (PS3, emulator saves)
 A Short Hike
+Ace Combat Zero (PlayStation 2)
 ActRaiser (SNES, emulator saves)
 Adrenalin: Extreme Show
 Advance Wars (GBA, emulator saves)
@@ -22,6 +23,7 @@ Agarest: Generations of War
 Alaskan Road Truckers
 Alpha Prime
 Alpha Protocol
+Alundra (PlayStation)
 Alwa's Awakening
 American Fugitive
 American McGee's Alice
@@ -80,6 +82,7 @@ Big Hops
 BioShock Infinite
 BioShock Remastered / BioShock 2 Remastered
 Bitburner
+Black (PlayStation 2)
 Black Myth: Wukong
 Black Skylands
 Black The Fall
@@ -101,6 +104,8 @@ Bright Memory: Infinite
 Brotato
 Brütal Legend
 Bug Fables: The Everlasting Sapling
+Burnout 3: Takedown (PlayStation 2)
+Burnout Dominator (PlayStation 2)
 Bus Flipper: Renovator Simulator
 Bus Simulator 16
 Caesar III
@@ -209,6 +214,7 @@ Devil May Cry HD Collection (Devil May Cry 1)
 Devil's Hunt
 Diablo
 Diddy Kong Racing (N64, emulator saves)
+Digimon Rumble Arena 2 (PlayStation 2)
 Digimon World (PlayStation)
 Digimon World 3 (PlayStation)
 Dino Crisis 2
@@ -246,6 +252,7 @@ DuckTales: Remastered
 Duke of Alpha Centauri
 Dune (1992)
 Dynasty Warriors 3: Complete Edition Remastered
+Dynasty Warriors 4 (PlayStation 2)
 Dynasty Warriors 4 Hyper
 Earthlock
 Duke Nukem Forever
@@ -624,10 +631,12 @@ Of Ash and Steel
 Oddworld: Abe's Exoddus
 Oddworld: Abe's Oddysee
 Of Orcs and Men
+Okami (PlayStation 2)
 Okami HD
 Omikron: The Nomad Soul
 Omega Quintet
 OMORI
+Onimusha: Dawn of Dreams (PlayStation 2)
 Onimusha: Way of the Sword
 ONINAKI
 OpenFL and HaxeFlixel games (Haxe saves)
@@ -834,6 +843,7 @@ Subnautica
 Subnautica: Below Zero
 Sudeki
 Suikoden I & II HD Remaster
+Suikoden II (PlayStation)
 Suikoden IV (PlayStation 2)
 Sundered: Eldritch Edition
 Sunless Sea
@@ -855,6 +865,8 @@ Supraland Six Inches Under
 Swashbucklers: Blue vs. Grey
 System Shock (1994)
 Tails of Iron
+Tales of Destiny (PlayStation)
+Tales of Legendia (PlayStation 2)
 Tales of Phantasia (PlayStation)
 Tales of Symphonia
 Tales of Symphonia (GameCube)
@@ -1014,6 +1026,7 @@ West of Loathing
 while True: learn()
 Wild Arms (PlayStation)
 Wild Arms 2 (PlayStation)
+Wild Arms 4 (PlayStation 2)
 Wildcat Gun Machine
 Windbound
 Wizard of Legend
@@ -1043,6 +1056,9 @@ Xenoblade Chronicles 3 (Switch, emulator saves)
 Xenoblade Chronicles: Definitive Edition (Switch, emulator saves)
 Xenogears (PlayStation)
 Xenonauts
+Xenosaga Episode I (PlayStation 2)
+Xenosaga Episode II (PlayStation 2)
+Xenosaga Episode III (PlayStation 2)
 Yaga
 Yakuza 0
 Yakuza 3 Remastered

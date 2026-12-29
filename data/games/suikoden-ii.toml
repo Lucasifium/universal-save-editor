@@ -1,0 +1,22 @@
+name = "Suikoden II"
+tab = "Characters"
+accent = [90, 120, 190]
+kind = "Suikoden II save"
+markers = ["/General/Potch"]
+subtitle = '''Close the emulator first.'''
+
+[[sections]]
+title = "General"
+rows = [
+    ["Potch", "/General/Potch"],
+]
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+cols = [["Level", "/Level"], ["Experience", "/Experience"], ["HP", "/HP"], ["Max HP", "/Max HP"], ["Strength", "/Strength"], ["Magic", "/Magic"], ["Protection", "/Protection"], ["Magic defense", "/Magic defense"], ["Technique", "/Technique"], ["Speed", "/Speed"], ["Luck", "/Luck"], ["Weapon level", "/Weapon level"]]
+
+[[tables]]
+title = "Spells"
+path = "/Spells"
+cols = [["Level 1", "/Level 1"], ["Level 1 max", "/Level 1 max"], ["Level 2", "/Level 2"], ["Level 2 max", "/Level 2 max"], ["Level 3", "/Level 3"], ["Level 3 max", "/Level 3 max"], ["Level 4", "/Level 4"], ["Level 4 max", "/Level 4 max"]]

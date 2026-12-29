@@ -73200,3 +73200,162 @@ Game screen: money, crystals and skill levels
 
 data (in your profile folder)
 = data（位于玩家档案文件夹）
+
+Game screen: money, every character's level and stats, spells and weapon levels
+= 游戏界面：金钱、每个角色的等级和属性、法术和武器等级
+
+Game screen: money, life and magic and gear
+= 游戏界面：金钱、生命和魔力和装备
+
+Game screen: money and every character's level and stats
+= 游戏界面：金钱和每个角色的等级和属性
+
+Game screen: unlocked missions and kills and headshots
+= 游戏界面：已解锁的任务和击杀数和爆头数
+
+Game screen: points, medals and races with each car
+= 游戏界面：点数、奖牌和每辆车的比赛次数
+
+Game screen: points and medals
+= 游戏界面：点数和奖牌
+
+Game screen: money, every character's level and stats, gear and items
+= 游戏界面：金钱、每个角色的等级和属性、装备和物品
+
+Game screen: money, every character's level and stats, skills and items
+= 游戏界面：金钱、每个角色的等级和属性、技能和物品
+
+Game screen: money, health and items
+= 游戏界面：金钱、生命值和物品
+
+Game screen: every officer's stats and weapon experience
+= 游戏界面：每名武将的属性和武器经验
+
+Game screen: money, aircraft and special weapons
+= 游戏界面：金钱、飞机和特殊武器
+
+Game screen: money, weapons and items
+= 游戏界面：金钱、武器和物品
+
+Game screen: characters and arenas
+= 游戏界面：角色和竞技场
+
+Gilded falcons
+= 镀金猎鹰
+
+Max magic
+= 最大魔力
+
+Lens
+= 晶石
+
+Bullets fired
+= 发射子弹数
+
+Black Ops
+= Black Ops
+
+Burnout points
+= Burnout 点数
+
+Crash damage
+= 撞车损失
+
+Race events
+= 竞速赛事
+
+Crash events
+= 撞车赛事
+
+Playing time (seconds)
+= 游戏时间（秒）
+
+World Tour
+= World Tour
+
+Dominator points
+= Dominator 点数
+
+Highest combo
+= 最高连击
+
+Intelligence bonus
+= 智力加成
+
+Accuracy bonus
+= 命中加成
+
+Evasion bonus
+= 闪避加成
+
+GC points
+= GC 点数
+
+Ether attack
+= 以太攻击
+
+Ether points
+= 以太点数
+
+A.G.W.S. weapons
+= A.G.W.S. 武器
+
+A.G.W.S. ammo
+= A.G.W.S. 弹药
+
+A.G.W.S. accessories
+= A.G.W.S. 饰品
+
+E.S. accessories
+= E.S. 饰品
+
+Class points
+= 职业点数
+
+Ethers
+= 以太技能
+
+chaos
+= chaos
+
+KOS-MOS
+= KOS-MOS
+
+Shion
+= Shion
+
+Ziggy
+= Ziggy
+
+MOMO
+= MOMO
+
+Jr.
+= Jr.
+
+Amaterasu
+= Amaterasu
+
+Break limit
+= Break 上限
+
+Praise
+= 幸玉
+
+Max ink
+= 最大墨量
+
+In the shop
+= 商店有售
+
+Level 1 max
+= 1 级上限
+
+Level 2 max
+= 2 级上限
+
+Level 3 max
+= 3 级上限
+
+Level 4 max
+= 4 级上限

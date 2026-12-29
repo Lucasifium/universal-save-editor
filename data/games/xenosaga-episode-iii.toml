@@ -1,0 +1,22 @@
+name = "Xenosaga Episode III"
+tab = "Party"
+accent = [120, 80, 160]
+kind = "Xenosaga Episode III save"
+markers = ["/Party/Gold"]
+subtitle = '''Close the emulator first.'''
+
+[[sections]]
+title = "Party"
+rows = [
+    ["Gold", "/Party/Gold"],
+]
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+cols = [["Level", "/Level"], ["Max HP", "/Max HP"], ["EP", "/EP"], ["Strength", "/Strength"], ["Vitality", "/Vitality"], ["Ether attack", "/Ether attack"], ["Ether defense", "/Ether defense"], ["Break limit", "/Break limit"], ["Dexterity", "/Dexterity"], ["Evasion", "/Evasion"], ["Agility", "/Agility"], ["Luck", "/Luck"]]
+
+[[tables]]
+title = "Growth"
+path = "/Growth"
+cols = [["Experience", "/Experience"], ["Experience to next level", "/Experience to next level"], ["Skill points", "/Skill points"]]

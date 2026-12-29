@@ -2,6 +2,22 @@
 
 ## Unreleased
 
+- New screen: Digimon Rumble Arena 2 for the PlayStation 2 (characters and arenas).
+- New screen: Onimusha: Dawn of Dreams for the PlayStation 2 (money, weapons and items).
+- New screen: Ace Combat Zero for the PlayStation 2 (money, aircraft and special weapons).
+- New screen: Dynasty Warriors 4 for the PlayStation 2 (every officer's stats and weapon experience).
+- New screen: Okami (PlayStation 2) for the PlayStation 2 (money, health and items).
+- New screen: Xenosaga Episode III for the PlayStation 2 (money and every character's level and stats).
+- New screen: Xenosaga Episode II for the PlayStation 2 (money, every character's level and stats, skills and items).
+- New screen: Xenosaga Episode I for the PlayStation 2 (money, every character's level and stats, gear and items).
+- New screen: Wild Arms 4 for the PlayStation 2 (money, every character's level and stats, gear and items).
+- New screen: Tales of Legendia for the PlayStation 2 (money and every character's level and stats).
+- New screen: Burnout Dominator for the PlayStation 2 (points and medals).
+- New screen: Burnout 3: Takedown for the PlayStation 2 (points, medals and races with each car).
+- New screen: Black for the PlayStation 2 (unlocked missions and kills and headshots).
+- New screen: Tales of Destiny for the PlayStation (money and every character's level and stats).
+- New screen: Alundra for the PlayStation (money, life and magic and gear).
+- New screen: Suikoden II for the PlayStation (money, every character's level and stats, spells and weapon levels).
 - New screen: King's Quest III: To Heir Is Human (score and everything Gwydion carries).
 - New screen: The Black Cauldron (score and everything Taran carries).
 - New screen: Bloodhound (health, armor, demon energy and ammo).

@@ -3,18 +3,25 @@
 .hack	sample	public fixture from the game-tools-collection repository
 .hack//G.U.	sample	public saves from the GameFAQs archive on the Internet Archive
 3D Dot Game Heroes	sample	public fixtures from the game-tools-collection repository
+Ace Combat Zero	sample	public saves from the GameFAQs archive on the Internet Archive
 ActRaiser	sample	public fixtures from the game-tools-collection repository
+Alundra	sample	public saves from the GameFAQs archive on the Internet Archive
+Black	sample	public saves from the GameFAQs archive on the Internet Archive
 Breath of Fire III	sample	public saves from the GameFAQs archive on the Internet Archive
+Burnout 3: Takedown	sample	public saves from the GameFAQs archive on the Internet Archive
+Burnout Dominator	sample	public saves from the GameFAQs archive on the Internet Archive
 Castlevania (Nintendo 64)	sample	public fixtures from the game-tools-collection repository
 Chrono Trigger (PlayStation)	sample	public saves from the GameFAQs archive on the Internet Archive
 Dark Cloud (PlayStation 2)	sample	public saves from the GameFAQs archive on the Internet Archive
 Death's Gambit	sample	public save on playground.ru
 Devil May Cry 3 (PlayStation 2)	sample	public saves from the GameFAQs archive on the Internet Archive
 Diddy Kong Racing	sample	public fixtures from the game-tools-collection repository
+Digimon Rumble Arena 2	sample	public saves from the GameFAQs archive on the Internet Archive
 Digimon Story Cyber Sleuth: Complete Edition	sample	public save from savegame.pro
 Digimon World	sample	public saves from the GameFAQs archive on the Internet Archive
 Digimon World 3	sample	public saves from the GameFAQs archive on the Internet Archive
 Dragon Warrior VII	sample	public saves from the GameFAQs archive on the Internet Archive
+Dynasty Warriors 4	sample	public saves from the GameFAQs archive on the Internet Archive
 Final Fantasy (NES)	sample	public fixtures from the game-tools-collection repository
 Final Fantasy (PlayStation)	sample	public saves from the GameFAQs archive on the Internet Archive
 Final Fantasy II (PlayStation)	sample	public saves from the GameFAQs archive on the Internet Archive
@@ -45,7 +52,9 @@ Mystery Dungeon: Explorers of Sky	sample	GameFAQs saves kept by the Internet Arc
 Mystery Dungeon: Explorers of Time and Darkness	sample	GameFAQs saves kept by the Internet Archive (item game-faqs-saves-2024-09-05)
 Mystery Dungeon: Rescue Team	sample	GameFAQs saves kept by the Internet Archive (item game-faqs-saves-2024-09-05)
 Ninja Gaiden 4	sample	public save on dl.3dmgame.com
+Okami (PlayStation 2)	sample	public saves from the GameFAQs archive on the Internet Archive
 One Piece: Unlimited World Red - Deluxe Edition	sample	public save on dl.3dmgame.com
+Onimusha: Dawn of Dreams	sample	public saves from the GameFAQs archive on the Internet Archive
 Parasite Eve	sample	public saves from the GameFAQs archive on the Internet Archive
 Persona 2: Eternal Punishment	sample	public saves from the GameFAQs archive on the Internet Archive
 One Piece: Pirate Warriors 3	sample	public save from a save-sharing site
@@ -521,6 +530,7 @@ Subnautica	sample	public 100% save from a save-sharing site (gameinfo.json, scen
 Subnautica 2	none	public saves exist, but their data is Oodle-compressed and could not be opened without the library
 Sudden Strike 4	sample	public save on dl.3dmgame.com
 SugarCube	sample	public test fixtures of the SavePrism project
+Suikoden II	sample	public saves from the GameFAQs archive on the Internet Archive
 Suikoden IV	sample	public saves from the GameFAQs archive on the Internet Archive
 SULFUR	sample	public save from a save-sharing site
 Super Kirby Clash	sample	public sample save from the savegame-editors repository (MIT)
@@ -537,6 +547,8 @@ Super Smash Bros. Ultimate	sample	public sample system save from the savegame-ed
 Supermarket Simulator	sample	public saves from player repositories
 Supraland	sample	public fixture from the supraland_saves repository
 Sword Art Online: Fatal Bullet	sample	public save from a save-sharing site
+Tales of Destiny	sample	public saves from the GameFAQs archive on the Internet Archive
+Tales of Legendia	sample	public saves from the GameFAQs archive on the Internet Archive
 Tales of Phantasia	sample	public fixtures from the game-tools-collection repository
 Tales of Symphonia	sample	public fixture from the Game-Saves repository
 Tales of Vesperia: Definitive Edition	sample	public 100% save from a save-sharing site
@@ -636,6 +648,7 @@ WEBFISHING	sample	public save from a save-sharing site
 West of Loathing	sample	public fixture from the Game-Saves repository
 Wild Arms	sample	public saves from the GameFAQs archive on the Internet Archive
 Wild Arms 2	sample	public saves from the GameFAQs archive on the Internet Archive
+Wild Arms 4	sample	public saves from the GameFAQs archive on the Internet Archive
 Winter Burrow	sample	public save from a save-sharing site
 Witcher3	sample	public fixture from the dotfiles repository
 Wizard of Legend	sample	public 100% save from a save-sharing site
@@ -657,6 +670,9 @@ Xenoblade Chronicles: Definitive Edition	sample	public main story saves (levels 
 Xenoblade Chronicles 2	sample	public 100% save from a save game site
 Xenoblade Chronicles 3	sample	public test save (chapter 5, save version 10) from an open-source editor repository
 Xenogears	sample	public saves from the GameFAQs archive on the Internet Archive
+Xenosaga Episode I	sample	public saves from the GameFAQs archive on the Internet Archive
+Xenosaga Episode II	sample	public saves from the GameFAQs archive on the Internet Archive
+Xenosaga Episode III	sample	public saves from the GameFAQs archive on the Internet Archive
 Xin Shenqi Chuanshuo 3	sample	public save on dl.3dmgame.com
 Yakuza 3 Remastered	sample	public fixture from the Game-Saves repository
 Yakuza 4 Remastered	sample	public fixture from the Game-Saves repository

@@ -460,6 +460,7 @@ pub mod cartsave;
 pub mod castlevania;
 pub mod charlie_murder;
 pub mod classic_pc;
+pub mod disc_games;
 pub mod dune1;
 pub mod fate;
 pub mod iwd2;
@@ -1439,7 +1440,7 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
-    if let Some(l) = layouts::LAYOUTS.iter().chain(classic_pc::LAYOUTS).find(|l| l.looks(d)) {
+    if let Some(l) = layouts::LAYOUTS.iter().chain(classic_pc::LAYOUTS).chain(disc_games::LAYOUTS).find(|l| l.looks(d)) {
         if let Ok(t) = l.parse(d) {
             return Some(t);
         }

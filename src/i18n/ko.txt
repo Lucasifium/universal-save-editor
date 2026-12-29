@@ -73173,3 +73173,162 @@ Game screen: money, crystals and skill levels
 
 data (in your profile folder)
 = data (프로필 폴더 안)
+
+Game screen: money, every character's level and stats, spells and weapon levels
+= 게임 화면: 돈, 모든 캐릭터의 레벨과 능력치, 주문, 무기 레벨
+
+Game screen: money, life and magic and gear
+= 게임 화면: 돈, 생명력과 마법력, 장비
+
+Game screen: money and every character's level and stats
+= 게임 화면: 돈, 모든 캐릭터의 레벨과 능력치
+
+Game screen: unlocked missions and kills and headshots
+= 게임 화면: 해금된 미션, 처치 수와 헤드샷 수
+
+Game screen: points, medals and races with each car
+= 게임 화면: 포인트, 메달, 차량별 레이스 수
+
+Game screen: points and medals
+= 게임 화면: 포인트, 메달
+
+Game screen: money, every character's level and stats, gear and items
+= 게임 화면: 돈, 모든 캐릭터의 레벨과 능력치, 장비, 아이템
+
+Game screen: money, every character's level and stats, skills and items
+= 게임 화면: 돈, 모든 캐릭터의 레벨과 능력치, 스킬, 아이템
+
+Game screen: money, health and items
+= 게임 화면: 돈, 체력, 아이템
+
+Game screen: every officer's stats and weapon experience
+= 게임 화면: 모든 무장의 능력치, 무기 경험치
+
+Game screen: money, aircraft and special weapons
+= 게임 화면: 돈, 기체, 특수 무기
+
+Game screen: money, weapons and items
+= 게임 화면: 돈, 무기, 아이템
+
+Game screen: characters and arenas
+= 게임 화면: 캐릭터와 경기장
+
+Gilded falcons
+= 금빛 매
+
+Max magic
+= 최대 마법력
+
+Lens
+= 렌즈
+
+Bullets fired
+= 발사한 총알
+
+Black Ops
+= Black Ops
+
+Burnout points
+= 번아웃 포인트
+
+Crash damage
+= 크래시 피해액
+
+Race events
+= 레이스 이벤트
+
+Crash events
+= 크래시 이벤트
+
+Playing time (seconds)
+= 플레이 시간(초)
+
+World Tour
+= World Tour
+
+Dominator points
+= 도미네이터 포인트
+
+Highest combo
+= 최고 콤보
+
+Intelligence bonus
+= 지성 보너스
+
+Accuracy bonus
+= 명중 보너스
+
+Evasion bonus
+= 회피 보너스
+
+GC points
+= GC 포인트
+
+Ether attack
+= 에테르 공격
+
+Ether points
+= 에테르 포인트
+
+A.G.W.S. weapons
+= A.G.W.S. 무기
+
+A.G.W.S. ammo
+= A.G.W.S. 탄약
+
+A.G.W.S. accessories
+= A.G.W.S. 액세서리
+
+E.S. accessories
+= E.S. 액세서리
+
+Class points
+= 클래스 포인트
+
+Ethers
+= 에테르
+
+chaos
+= chaos
+
+KOS-MOS
+= KOS-MOS
+
+Shion
+= Shion
+
+Ziggy
+= Ziggy
+
+MOMO
+= MOMO
+
+Jr.
+= Jr.
+
+Amaterasu
+= Amaterasu
+
+Break limit
+= 브레이크 한계
+
+Praise
+= 행복 구슬
+
+Max ink
+= 최대 먹물
+
+In the shop
+= 상점에 있음
+
+Level 1 max
+= 레벨 1 최대
+
+Level 2 max
+= 레벨 2 최대
+
+Level 3 max
+= 레벨 3 최대
+
+Level 4 max
+= 레벨 4 최대

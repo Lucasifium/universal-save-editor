@@ -73203,3 +73203,162 @@ Game screen: money, crystals and skill levels
 
 data (in your profile folder)
 = data (в папке профиля)
+
+Game screen: money, every character's level and stats, spells and weapon levels
+= Экран игры: деньги, уровень и характеристики каждого персонажа, заклинания и уровни оружия
+
+Game screen: money, life and magic and gear
+= Экран игры: деньги, жизнь и магия и снаряжение
+
+Game screen: money and every character's level and stats
+= Экран игры: деньги и уровень и характеристики каждого персонажа
+
+Game screen: unlocked missions and kills and headshots
+= Экран игры: открытые миссии и убийства и выстрелы в голову
+
+Game screen: points, medals and races with each car
+= Экран игры: очки, медали и гонки на каждой машине
+
+Game screen: points and medals
+= Экран игры: очки и медали
+
+Game screen: money, every character's level and stats, gear and items
+= Экран игры: деньги, уровень и характеристики каждого персонажа, снаряжение и предметы
+
+Game screen: money, every character's level and stats, skills and items
+= Экран игры: деньги, уровень и характеристики каждого персонажа, навыки и предметы
+
+Game screen: money, health and items
+= Экран игры: деньги, здоровье и предметы
+
+Game screen: every officer's stats and weapon experience
+= Экран игры: характеристики каждого офицера и опыт оружия
+
+Game screen: money, aircraft and special weapons
+= Экран игры: деньги, самолёты и спецоружие
+
+Game screen: money, weapons and items
+= Экран игры: деньги, оружие и предметы
+
+Game screen: characters and arenas
+= Экран игры: персонажи и арены
+
+Gilded falcons
+= Золочёные соколы
+
+Max magic
+= Макс. магия
+
+Lens
+= Линзы
+
+Bullets fired
+= Выпущено пуль
+
+Black Ops
+= Black Ops
+
+Burnout points
+= Очки Burnout
+
+Crash damage
+= Ущерб от аварий
+
+Race events
+= Гоночные события
+
+Crash events
+= События с авариями
+
+Playing time (seconds)
+= Время в игре (секунды)
+
+World Tour
+= World Tour
+
+Dominator points
+= Очки Dominator
+
+Highest combo
+= Лучшее комбо
+
+Intelligence bonus
+= Бонус интеллекта
+
+Accuracy bonus
+= Бонус точности
+
+Evasion bonus
+= Бонус уклонения
+
+GC points
+= Очки GC
+
+Ether attack
+= Атака эфиром
+
+Ether points
+= Очки эфира
+
+A.G.W.S. weapons
+= Оружие A.G.W.S.
+
+A.G.W.S. ammo
+= Боеприпасы A.G.W.S.
+
+A.G.W.S. accessories
+= Аксессуары A.G.W.S.
+
+E.S. accessories
+= Аксессуары E.S.
+
+Class points
+= Очки класса
+
+Ethers
+= Эфиры
+
+chaos
+= chaos
+
+KOS-MOS
+= KOS-MOS
+
+Shion
+= Shion
+
+Ziggy
+= Ziggy
+
+MOMO
+= MOMO
+
+Jr.
+= Jr.
+
+Amaterasu
+= Amaterasu
+
+Break limit
+= Предел Break
+
+Praise
+= Хвала
+
+Max ink
+= Макс. чернила
+
+In the shop
+= В магазине
+
+Level 1 max
+= Макс. уровень 1
+
+Level 2 max
+= Макс. уровень 2
+
+Level 3 max
+= Макс. уровень 3
+
+Level 4 max
+= Макс. уровень 4
