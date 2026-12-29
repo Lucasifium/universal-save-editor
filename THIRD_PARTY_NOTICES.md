@@ -326,6 +326,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [burnout3-save-editor (Burnout 3: Takedown event and car names, save layout)](https://github.com/MagnusHydra/burnout3-save-editor) | MagnusHydra | MIT |
 | [okami-apclient (Okami item names and save layout)](https://github.com/Axertin/okami-apclient) | Axertin | MIT |
 | [game-tools-collection (WarioWare, Inc. save layout and names)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
+| [sh2SaveTools (how a Silent Hill 2 save is mixed and summed)](https://github.com/TheMachineAmbassador/sh2SaveTools) | TheMachineAmbassador | MIT |
 | [TJ-Ritzs-GT3-Save-Editor (Gran Turismo 3: A-Spec save layout, car codes and names)](https://github.com/TJRitz/TJ-Ritzs-GT3-Save-Editor) | TJ Ritz | Zlib |
 | [fireemblem8u (Fire Emblem: The Sacred Stones order of fields, item, class and chapter numbers)](https://github.com/FireEmblemUniverse/fireemblem8u) | FireEmblemUniverse | facts only (offsets and numbers), credited |
 | [PSX-Star-Ocean-2nd-Story-Save-Format (Star Ocean: The Second Story order of fields)](https://github.com/JNiezgoski/PSX-Star-Ocean-2nd-Story-Save-Format) | JNiezgoski | facts only (offsets and numbers), credited |
@@ -556,6 +557,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [timestranger-nx (Digimon Story: Time Stranger save encryption, layout, and item and Digimon names)](https://github.com/cbreezy210/timestranger-nx) and [digimon-story-time-stranger-save-converter (the key of the PC save)](https://github.com/tiago-err/digimon-story-time-stranger-save-converter) | cbreezy210, Tyo | MIT |
 | [crimson-desert-save-editor (Crimson Desert save container and record layout, ported)](https://github.com/geonuz/crimson-desert-save-editor) and [crimsonatomtic (item stack sizes)](https://github.com/bbfox0703/crimsonatomtic) | geonuz, RicePaddySoftware, bbfox0703 | MIT and MPL-2.0 |
 | [fot-save-edit (Fallout Tactics save container and entity layout, ported)](https://github.com/mykola2312/fot-save-edit) | mykola2312 | GPL-3.0 |
+| [MMBNSaveEditor (Mega Man Battle Network 2, 3 and 4 field positions, sums, chip names and codes; facts only, no code)](https://github.com/vgperson/MMBNSaveEditor) | vgperson | facts only, credited |
 | [srsge (where the money and date of a Workers & Resources: Soviet Republic save are; facts only, no code)](https://github.com/henkman/srsge) | henkman | facts only |
 | [batman-arkham-knight-save-editor (Batman: Arkham Knight save layout and its Riddler collectibles, ported)](https://github.com/chocovanis/batman-arkham-knight-save-editor) | chocovanis | GPL-3.0 |
 | [dmc3-save-converter (where the PC versions of Devil May Cry 3 keep what the PlayStation 2 save holds)](https://github.com/xaM9I4uk/dmc3-save-converter) | xaM9I4uk | MIT |
@@ -654,6 +656,7 @@ Copyright notices of the projects above whose code or tables were used:
 - burnout3-save-editor (Burnout 3: Takedown event and car names, save layout): Copyright (c) 2026 MagnusHydra. Licensed under MIT.
 - okami-apclient (Okami item names and save layout): Copyright (c) 2025 okami-apclient contributors. Licensed under MIT.
 - game-tools-collection (WarioWare, Inc. save layout and names): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
+- sh2SaveTools (how a Silent Hill 2 save is mixed and summed): Copyright (c) 2022 The Machine Ambassador. Licensed under MIT.
 - TJ-Ritzs-GT3-Save-Editor (Gran Turismo 3: A-Spec save layout, car codes and names): Copyright (c) 2026 TJ Ritz. Licensed under Zlib. Altered: rewritten in Rust; only the names and codes of the cars are used.
 - game-tools-collection (Fire Emblem: The Blazing Blade save layout and names): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
 - game-tools-collection (Fire Emblem: Path of Radiance save layout and names): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.

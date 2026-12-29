@@ -73606,9 +73606,6 @@ Prize money won
 Bonus cars
 = 보너스 차량
 
-Test {0}
-= 시험 {0}
-
 Score 1
 = 점수 1
 
@@ -73668,3 +73665,45 @@ Game screen: credits, the medal of every license test and the cars in the garage
 
 Game screen: money, every unit's level and stats, weapon ranks, equipment, the convoy
 = 게임 화면: 돈, 모든 유닛의 레벨과 능력치, 무기 레벨, 장비, 수송대
+
+Game screen: HP, Zenny, subchips and how many of each Battle Chip you have
+= 게임 화면: HP, 제니, 서브칩, 배틀칩별 보유 수
+
+Game screen: HP, Zenny, Bug Frags, subchips and how many of each Battle Chip you have
+= 게임 화면: HP, 제니, 버그 조각, 서브칩, 배틀칩별 보유 수
+
+Subchips
+= 서브칩
+
+Battle Chips
+= 배틀칩
+
+Regular Memory
+= 레귤러 메모리
+
+Fight money
+= 파이트 머니
+
+Master Mode
+= 마스터 모드
+
+Playing time: hours
+= 플레이 시간: 시간
+
+Playing time: minutes
+= 플레이 시간: 분
+
+Playing time: seconds
+= 플레이 시간: 초
+
+Game screen: money, the level, HP and chakra of the Master Mode team
+= 게임 화면: 돈, 마스터 모드 팀의 레벨, HP, 차크라
+
+Game screen: points, films, healing items and which files you have found
+= 게임 화면: 포인트, 필름, 회복 아이템, 찾은 파일
+
+Game screen: fight money
+= 게임 화면: 파이트 머니
+
+Game screen: healing items and ammo
+= 게임 화면: 회복 아이템, 탄약

@@ -73638,9 +73638,6 @@ Prize money won
 Bonus cars
 = プレゼントカー
 
-Test {0}
-= 試験{0}
-
 Score 1
 = スコア1
 
@@ -73700,3 +73697,45 @@ Game screen: credits, the medal of every license test and the cars in the garage
 
 Game screen: money, every unit's level and stats, weapon ranks, equipment, the convoy
 = ゲーム画面：お金、全ユニットのレベルと能力値、武器レベル、装備、輸送隊
+
+Game screen: HP, Zenny, subchips and how many of each Battle Chip you have
+= ゲーム画面：HP、ゼニー、サブチップ、バトルチップごとの所持数
+
+Game screen: HP, Zenny, Bug Frags, subchips and how many of each Battle Chip you have
+= ゲーム画面：HP、ゼニー、バグのかけら、サブチップ、バトルチップごとの所持数
+
+Subchips
+= サブチップ
+
+Battle Chips
+= バトルチップ
+
+Regular Memory
+= レギュラーメモリ
+
+Fight money
+= ファイトマネー
+
+Master Mode
+= マスターモード
+
+Playing time: hours
+= プレイ時間：時
+
+Playing time: minutes
+= プレイ時間：分
+
+Playing time: seconds
+= プレイ時間：秒
+
+Game screen: money, the level, HP and chakra of the Master Mode team
+= ゲーム画面：お金、マスターモードの仲間のレベル、HP、チャクラ
+
+Game screen: points, films, healing items and which files you have found
+= ゲーム画面：ポイント、フィルム、回復アイテム、入手したファイル
+
+Game screen: fight money
+= ゲーム画面：ファイトマネー
+
+Game screen: healing items and ammo
+= ゲーム画面：回復アイテム、弾薬

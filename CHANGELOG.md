@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+- New screen: Silent Hill 2 for the PlayStation 2 (healing items and ammo).
+- New screen: Tekken 5 for the PlayStation 2 (fight money).
+- New screen: Fatal Frame III: The Tormented for the PlayStation 2 (points, films, healing items and which files you have found).
+- New screen: Naruto Shippuden: Ultimate Ninja 5 for the PlayStation 2 (money, the level, HP and chakra of the Master Mode team).
+- New screen: Mega Man Battle Network 4 for the Game Boy Advance (HP, Zenny, Bug Frags, subchips and how many of each Battle Chip you have).
+- New screen: Mega Man Battle Network 3 for the Game Boy Advance (HP, Zenny, Bug Frags, subchips and how many of each Battle Chip you have).
+- New screen: Mega Man Battle Network 2 for the Game Boy Advance (HP, Zenny, subchips and how many of each Battle Chip you have).
 - New screen: Fire Emblem: The Sacred Stones for the Game Boy Advance (money, every unit's level and stats, weapon ranks, equipment, the convoy).
 - New screen: Gran Turismo 3: A-Spec for the PlayStation 2 (credits, the medal of every license test and the cars in the garage).
 - New screen: WarioWare, Inc.: Mega Microgame$! for the Game Boy Advance (unlocked stages, microgames and minigames, high scores).

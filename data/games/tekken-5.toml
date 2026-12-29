@@ -1,0 +1,12 @@
+name = "Tekken 5"
+tab = "General"
+accent = [190, 50, 40]
+kind = "Tekken 5 save"
+markers = ["/General/Fight money"]
+subtitle = '''Close the emulator first.'''
+
+[[sections]]
+title = "General"
+rows = [
+    ["Fight money", "/General/Fight money"],
+]

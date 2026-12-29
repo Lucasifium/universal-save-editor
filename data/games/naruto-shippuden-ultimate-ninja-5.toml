@@ -1,0 +1,17 @@
+name = "Naruto Shippuden: Ultimate Ninja 5"
+tab = "General"
+accent = [230, 130, 40]
+kind = "Naruto Shippuden: Ultimate Ninja 5 save"
+markers = ["/General/Money"]
+subtitle = '''Close the emulator first.'''
+
+[[sections]]
+title = "General"
+rows = [
+    ["Money", "/General/Money"],
+]
+
+[[tables]]
+title = "Master Mode"
+path = "/Master Mode"
+cols = [["Master Mode", "/Master Mode"]]

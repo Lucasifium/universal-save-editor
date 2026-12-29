@@ -73642,9 +73642,6 @@ Prize money won
 Bonus cars
 = Auto bonus
 
-Test {0}
-= Prova {0}
-
 Score 1
 = Punteggio 1
 
@@ -73704,3 +73701,45 @@ Game screen: credits, the medal of every license test and the cars in the garage
 
 Game screen: money, every unit's level and stats, weapon ranks, equipment, the convoy
 = Schermata di gioco: denaro, livello e statistiche di ogni unità, gradi delle armi, equipaggiamento, il convoglio
+
+Game screen: HP, Zenny, subchips and how many of each Battle Chip you have
+= Schermata di gioco: PV, zenny, subchip e la quantità di ogni Battle Chip
+
+Game screen: HP, Zenny, Bug Frags, subchips and how many of each Battle Chip you have
+= Schermata di gioco: PV, zenny, frammenti bug, subchip e la quantità di ogni Battle Chip
+
+Subchips
+= Subchip
+
+Battle Chips
+= Battle Chip
+
+Regular Memory
+= Memoria regolare
+
+Fight money
+= Denaro dei combattimenti
+
+Master Mode
+= Modalità Maestro
+
+Playing time: hours
+= Tempo di gioco: ore
+
+Playing time: minutes
+= Tempo di gioco: minuti
+
+Playing time: seconds
+= Tempo di gioco: secondi
+
+Game screen: money, the level, HP and chakra of the Master Mode team
+= Schermata di gioco: denaro, livello, PV e chakra della squadra in Modalità Maestro
+
+Game screen: points, films, healing items and which files you have found
+= Schermata di gioco: punti, pellicole, oggetti curativi e quali documenti hai trovato
+
+Game screen: fight money
+= Schermata di gioco: denaro dei combattimenti
+
+Game screen: healing items and ammo
+= Schermata di gioco: oggetti curativi e munizioni

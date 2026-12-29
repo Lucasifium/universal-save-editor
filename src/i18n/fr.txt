@@ -73530,13 +73530,13 @@ Highest combo
 = Meilleur combo
 
 Intelligence bonus
-= Bonus d’intelligence
+= Bonus d'intelligence
 
 Accuracy bonus
 = Bonus de précision
 
 Evasion bonus
-= Bonus d’esquive
+= Bonus d'esquive
 
 GC points
 = Points GC
@@ -73545,7 +73545,7 @@ Ether attack
 = Attaque éther
 
 Ether points
-= Points d’éther
+= Points d'éther
 
 A.G.W.S. weapons
 = Armes A.G.W.S.
@@ -73637,9 +73637,6 @@ Prize money won
 Bonus cars
 = Voitures bonus
 
-Test {0}
-= Épreuve {0}
-
 Score 1
 = Score 1
 
@@ -73698,4 +73695,46 @@ Game screen: credits, the medal of every license test and the cars in the garage
 = Écran de jeu : crédits, la médaille de chaque épreuve de permis et les voitures du garage
 
 Game screen: money, every unit's level and stats, weapon ranks, equipment, the convoy
-= Écran de jeu : argent, niveau et statistiques de chaque unité, rangs d’armes, équipement, le convoi
+= Écran de jeu : argent, niveau et statistiques de chaque unité, rangs d'armes, équipement, le convoi
+
+Game screen: HP, Zenny, subchips and how many of each Battle Chip you have
+= Écran de jeu : PV, zénis, subchips et le nombre de chaque Battle Chip
+
+Game screen: HP, Zenny, Bug Frags, subchips and how many of each Battle Chip you have
+= Écran de jeu : PV, zénis, fragments de bug, subchips et le nombre de chaque Battle Chip
+
+Subchips
+= Subchips
+
+Battle Chips
+= Battle Chips
+
+Regular Memory
+= Mémoire régulière
+
+Fight money
+= Argent de combat
+
+Master Mode
+= Mode Maître
+
+Playing time: hours
+= Temps de jeu : heures
+
+Playing time: minutes
+= Temps de jeu : minutes
+
+Playing time: seconds
+= Temps de jeu : secondes
+
+Game screen: money, the level, HP and chakra of the Master Mode team
+= Écran de jeu : argent, niveau, PV et chakra de l'équipe du Mode Maître
+
+Game screen: points, films, healing items and which files you have found
+= Écran de jeu : points, pellicules, objets de soin et les documents trouvés
+
+Game screen: fight money
+= Écran de jeu : argent de combat
+
+Game screen: healing items and ammo
+= Écran de jeu : objets de soin et munitions

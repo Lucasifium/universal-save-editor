@@ -341,7 +341,7 @@ mod tests {
     fn the_sacred_stones_convoy() {
         let d = sample_8();
         let mut doc = parse(&d).unwrap();
-        assert_eq!(doc.kind, KIND_8);
+        assert_eq!(doc.kind_name, KIND_8);
         assert_eq!(doc.to_bytes().unwrap(), d);
         doc.set("/Characters/Slot 1: L'Arachel/Level", 12.into()).unwrap();
         for (i, (item, uses)) in [("Elixir", 3), ("Garm", 30), ("Heal", 20)].iter().enumerate() {

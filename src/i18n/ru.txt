@@ -73636,9 +73636,6 @@ Prize money won
 Bonus cars
 = Бонусные машины
 
-Test {0}
-= Тест {0}
-
 Score 1
 = Счёт 1
 
@@ -73698,3 +73695,45 @@ Game screen: credits, the medal of every license test and the cars in the garage
 
 Game screen: money, every unit's level and stats, weapon ranks, equipment, the convoy
 = Экран игры: деньги, уровень и характеристики каждого юнита, ранги оружия, снаряжение, обоз
+
+Game screen: HP, Zenny, subchips and how many of each Battle Chip you have
+= Экран игры: HP, зенни, сабчипы и количество каждого боевого чипа
+
+Game screen: HP, Zenny, Bug Frags, subchips and how many of each Battle Chip you have
+= Экран игры: HP, зенни, фрагменты багов, сабчипы и количество каждого боевого чипа
+
+Subchips
+= Сабчипы
+
+Battle Chips
+= Боевые чипы
+
+Regular Memory
+= Регулярная память
+
+Fight money
+= Деньги за бои
+
+Master Mode
+= Режим мастера
+
+Playing time: hours
+= Время игры: часы
+
+Playing time: minutes
+= Время игры: минуты
+
+Playing time: seconds
+= Время игры: секунды
+
+Game screen: money, the level, HP and chakra of the Master Mode team
+= Экран игры: деньги, уровень, HP и чакра команды в Режиме мастера
+
+Game screen: points, films, healing items and which files you have found
+= Экран игры: очки, плёнки, лечебные предметы и найденные документы
+
+Game screen: fight money
+= Экран игры: деньги за бои
+
+Game screen: healing items and ammo
+= Экран игры: лечебные предметы и боеприпасы

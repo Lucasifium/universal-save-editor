@@ -73637,9 +73637,6 @@ Prize money won
 Bonus cars
 = Bonus arabalar
 
-Test {0}
-= Test {0}
-
 Score 1
 = Skor 1
 
@@ -73699,3 +73696,45 @@ Game screen: credits, the medal of every license test and the cars in the garage
 
 Game screen: money, every unit's level and stats, weapon ranks, equipment, the convoy
 = Oyun ekranı: para, her birimin seviyesi ve özellikleri, silah rütbeleri, ekipman, konvoy
+
+Game screen: HP, Zenny, subchips and how many of each Battle Chip you have
+= Oyun ekranı: HP, zenny, alt çipler ve her Battle Chip’in sayısı
+
+Game screen: HP, Zenny, Bug Frags, subchips and how many of each Battle Chip you have
+= Oyun ekranı: HP, zenny, bug parçaları, alt çipler ve her Battle Chip’in sayısı
+
+Subchips
+= Alt çipler
+
+Battle Chips
+= Battle Chip’ler
+
+Regular Memory
+= Düzenli bellek
+
+Fight money
+= Dövüş parası
+
+Master Mode
+= Usta modu
+
+Playing time: hours
+= Oynama süresi: saat
+
+Playing time: minutes
+= Oynama süresi: dakika
+
+Playing time: seconds
+= Oynama süresi: saniye
+
+Game screen: money, the level, HP and chakra of the Master Mode team
+= Oyun ekranı: para, Usta modu ekibinin seviyesi, HP ve çakrası
+
+Game screen: points, films, healing items and which files you have found
+= Oyun ekranı: puanlar, filmler, iyileştirme eşyaları ve bulduğun dosyalar
+
+Game screen: fight money
+= Oyun ekranı: dövüş parası
+
+Game screen: healing items and ammo
+= Oyun ekranı: iyileştirme eşyaları ve mühimmat

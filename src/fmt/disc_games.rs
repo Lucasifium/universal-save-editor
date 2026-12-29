@@ -24,6 +24,11 @@
 //!   two bytes at 0x218 out.
 //! - WarioWare, Inc. (Game Boy Advance): the sum of the words up to 0x404 at 8. Names and places
 //!   follow RyudoSynbios/game-tools-collection (MIT; see THIRD_PARTY_NOTICES.md).
+//! - Naruto Shippuden: Ultimate Ninja 5: the 16 bits at 2 are the sum of the other bytes.
+//! - Fatal Frame III: no checksum. The items come first, the points and the time further on.
+//! - Tekken 5: an MSB-first CRC-32 of the first 0x5780 bytes behind them.
+//! - Silent Hill 2: the save is mixed with a 40-byte key that sits in the middle of it. How it is
+//!   mixed and summed follows sh2SaveTools (MIT; see THIRD_PARTY_NOTICES.md).
 
 use md5::{Digest, Md5};
 
@@ -51,6 +56,10 @@ pub const ONIMUSHA_DOD: &str = "Onimusha: Dawn of Dreams save";
 pub const DIGIMON_RUMBLE_ARENA_2: &str = "Digimon Rumble Arena 2 save";
 pub const STAR_OCEAN_2: &str = "Star Ocean: The Second Story save";
 pub const WARIOWARE: &str = "WarioWare, Inc. save";
+pub const NARUTO_UN5: &str = "Naruto Shippuden: Ultimate Ninja 5 save";
+pub const FATAL_FRAME_3: &str = "Fatal Frame III save";
+pub const TEKKEN_5: &str = "Tekken 5 save";
+pub const SILENT_HILL_2: &str = "Silent Hill 2 (PlayStation 2) save";
 
 macro_rules! layout {
     ($kind:ident, $file:literal, $open:expr, $used:expr, $sum:expr) => {
@@ -77,6 +86,10 @@ pub const LAYOUTS: &[Layout] = &[
     layout!(DIGIMON_RUMBLE_ARENA_2, "digimon_rumble_arena_2", digimon_open, always, Checksum::Custom(digimon_fix)),
     Layout { kind: STAR_OCEAN_2, text: include_str!("layouts/star_ocean_2.txt"), open: ocean_open, put: Some(ocean_put), used: always, checksum: Checksum::None, note: "" },
     layout!(WARIOWARE, "warioware", wario_open, always, Checksum::Custom(wario_fix)),
+    layout!(NARUTO_UN5, "naruto_un5", naruto_open, always, Checksum::Custom(naruto_fix)),
+    layout!(FATAL_FRAME_3, "fatal_frame_3", fatal_open, always, Checksum::None),
+    layout!(TEKKEN_5, "tekken_5", tekken_open, always, Checksum::Custom(tekken_fix)),
+    Layout { kind: SILENT_HILL_2, text: include_str!("layouts/silent_hill_2.txt"), open: hill_open, put: Some(hill_put), used: always, checksum: Checksum::None, note: "" },
 ];
 
 fn bytes_sum(d: &[u8]) -> u32 {
@@ -392,6 +405,115 @@ fn wario_fix(d: &mut Vec<u8>) {
     put32(d, WARIO_SUM, sum);
 }
 
+const NARUTO_LEN: usize = 0x2400;
+
+fn naruto_sum(d: &[u8]) -> u16 {
+    (bytes_sum(&d[..2]) + bytes_sum(&d[4..])) as u16
+}
+
+fn naruto_open(d: &[u8]) -> Option<Open<'_>> {
+    (d.len() == NARUTO_LEN && le16(d, 0) == 3 && le16(d, 2) == naruto_sum(d)).then(|| plain(d, 0, false))?
+}
+
+fn naruto_fix(d: &mut Vec<u8>) {
+    let sum = naruto_sum(d);
+    put16(d, 2, sum);
+}
+
+fn fatal_open(d: &[u8]) -> Option<Open<'_>> {
+    let ok = d.len() == 63_474
+        && (0..8).all(|i| le16(d, 2 * i) <= 999)
+        && (0x233..0x249).all(|i| d[i] <= 2)
+        && (1..=999_999).contains(&le32(d, 0x626C))
+        && le32(d, 0x6274) <= 999
+        && le32(d, 0x6278) < 60
+        && le32(d, 0x627C) < 60;
+    ok.then(|| plain(d, 0, false))?
+}
+
+const TEKKEN_SUM: usize = 0x5780;
+
+fn tekken_open(d: &[u8]) -> Option<Open<'_>> {
+    (d.len() == TEKKEN_SUM + 4 && le32(d, TEKKEN_SUM) == crc32_bzip2(&d[..TEKKEN_SUM])).then(|| plain(d, 0, false))?
+}
+
+fn tekken_fix(d: &mut Vec<u8>) {
+    let sum = crc32_bzip2(&d[..TEKKEN_SUM]);
+    put32(d, TEKKEN_SUM, sum);
+}
+
+const HILL_LEN: usize = 0x2000;
+/// Everything behind the two words of the header, the key included.
+const HILL_BODY: std::ops::Range<usize> = 8..0x1FF0;
+const HILL_KEY: usize = 40;
+const HILL_DATA: usize = 0x1FC0;
+/// Where the supplies are in the first release and in the one with the extra scenario.
+const HILL_ITEMS: [usize; 2] = [0x55A, 0x562];
+/// Two equal numbers with a fraction that only the later release has here.
+const HILL_LATER: usize = 0x598;
+
+/// Where the key is and the numbers the header is made of: how many bytes end in a zero digit, and
+/// the sum of the bytes.
+fn hill_place(body: &[u8]) -> (usize, u32, u32) {
+    let zeros = body.iter().filter(|b| *b & 15 == 0).count();
+    (HILL_DATA - zeros % (HILL_DATA / 8) * 8, zeros as u32, bytes_sum(body))
+}
+
+fn hill_mix(data: &mut [u8], key: &[u8]) {
+    for (i, b) in data.iter_mut().enumerate() {
+        let block = i / 8;
+        *b ^= key[block % 3 * 8 + i % 8] ^ key[24 + block / 3 % 16];
+    }
+}
+
+fn hill_sums(d: &[u8]) -> [u32; 3] {
+    let (at, zeros, sum) = hill_place(&d[HILL_BODY]);
+    let key = bytes_sum(&d[HILL_BODY.start + at..][..HILL_KEY]);
+    [sum.rotate_left(zeros), zeros.wrapping_sub(key).wrapping_sub(sum).rotate_left(zeros), sum.wrapping_mul(zeros).rotate_left(key)]
+}
+
+/// Every other word of the save, put together.
+fn hill_ends(d: &[u8]) -> [u32; 2] {
+    d[..HILL_LEN - 8].chunks_exact(8).fold([0; 2], |[a, b], w| [a ^ le32(w, 0), b ^ le32(w, 4)])
+}
+
+fn hill_data(d: &[u8]) -> (Vec<u8>, Vec<u8>) {
+    let body = &d[HILL_BODY];
+    let at = hill_place(body).0;
+    let key = body[at..at + HILL_KEY].to_vec();
+    let mut data = [&body[..at], &body[at + HILL_KEY..]].concat();
+    hill_mix(&mut data, &key);
+    (data, key)
+}
+
+fn hill_open(d: &[u8]) -> Option<Open<'_>> {
+    if d.len() != HILL_LEN || hill_sums(d) != [le32(d, 0), le32(d, 4), le32(d, 0x1FF0)] || hill_ends(d) != [le32(d, 0x1FF8), le32(d, 0x1FFC)] {
+        return None;
+    }
+    let (data, _) = hill_data(d);
+    let later = le32(&data, HILL_LATER) == le32(&data, HILL_LATER + 4) && (0x4100_0000..0x4400_0000).contains(&le32(&data, HILL_LATER));
+    let at = HILL_ITEMS[usize::from(later)];
+    let ok = le32(&data, 0) == 5 && [999, 999, 999, 10, 999, 6, 999, 4, 999].iter().enumerate().all(|(i, max)| le16(&data, at + 2 * i) <= *max);
+    ok.then_some(Open { data: data.into(), base: at as isize, big_endian: false, without: &[] })
+}
+
+fn hill_put(outer: &[u8], inner: &[u8]) -> Vec<u8> {
+    let (_, key) = hill_data(outer);
+    let mut data = inner.to_vec();
+    hill_mix(&mut data, &key);
+    let at = hill_place(&[&data[..], &key].concat()).0;
+    let mut out = outer.to_vec();
+    out[HILL_BODY].copy_from_slice(&[&data[..at], &key, &data[at..]].concat());
+    let [first, second, third] = hill_sums(&out);
+    put32(&mut out, 0, first);
+    put32(&mut out, 4, second);
+    put32(&mut out, 0x1FF0, third);
+    let [a, b] = hill_ends(&out);
+    put32(&mut out, 0x1FF8, a);
+    put32(&mut out, 0x1FFC, b);
+    out
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -484,6 +606,24 @@ mod tests {
                 d[..3].copy_from_slice(b"MIW");
                 put16(&mut d, 4, WARIO_LEN as u16);
             }
+            NARUTO_UN5 => {
+                d = vec![0; NARUTO_LEN];
+                d[0] = 3;
+            }
+            FATAL_FRAME_3 => {
+                d = vec![0; 63_474];
+                d[0x626C] = 1;
+            }
+            TEKKEN_5 => d = vec![0; TEKKEN_SUM + 4],
+            SILENT_HILL_2 => {
+                d = vec![0; HILL_LEN];
+                for (i, b) in d[HILL_BODY].iter_mut().enumerate() {
+                    *b = (i * 7 + 1) as u8;
+                }
+                let mut x = vec![0; HILL_DATA];
+                x[0] = 5;
+                d = hill_put(&d, &x);
+            }
             other => panic!("no test save for {other}"),
         }
         let l = LAYOUTS.iter().find(|l| l.kind == kind).unwrap();
@@ -513,6 +653,10 @@ mod tests {
             DIGIMON_RUMBLE_ARENA_2 => ("/Unlocks/Omnimon", "Yes".into()),
             STAR_OCEAN_2 => ("/Party/2/Max HP", 4_321.into()),
             WARIOWARE => ("/Minigames/Sheriff/High score", 1_234.into()),
+            NARUTO_UN5 => ("/Master Mode/Fighter 1/Level", 30.into()),
+            FATAL_FRAME_3 => ("/Items/Herbal Medicine", 9.into()),
+            TEKKEN_5 => ("/General/Fight money", 5_000_000.into()),
+            SILENT_HILL_2 => ("/Items/Health drinks", 12.into()),
             other => panic!("no edit for {other}"),
         }
     }

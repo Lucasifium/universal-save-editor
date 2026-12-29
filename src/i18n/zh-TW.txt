@@ -73634,9 +73634,6 @@ Prize money won
 Bonus cars
 = 獎勵車輛
 
-Test {0}
-= 測試 {0}
-
 Score 1
 = 得分 1
 
@@ -73696,3 +73693,45 @@ Game screen: credits, the medal of every license test and the cars in the garage
 
 Game screen: money, every unit's level and stats, weapon ranks, equipment, the convoy
 = 遊戲畫面：金錢、每個單位的等級和屬性、武器熟練度、裝備、運輸隊
+
+Game screen: HP, Zenny, subchips and how many of each Battle Chip you have
+= 遊戲畫面：HP、金幣、副晶片和每種戰鬥晶片的數量
+
+Game screen: HP, Zenny, Bug Frags, subchips and how many of each Battle Chip you have
+= 遊戲畫面：HP、金幣、漏洞碎片、副晶片和每種戰鬥晶片的數量
+
+Subchips
+= 副晶片
+
+Battle Chips
+= 戰鬥晶片
+
+Regular Memory
+= 常規容量
+
+Fight money
+= 格鬥獎金
+
+Master Mode
+= 大師模式
+
+Playing time: hours
+= 遊戲時間：小時
+
+Playing time: minutes
+= 遊戲時間：分鐘
+
+Playing time: seconds
+= 遊戲時間：秒
+
+Game screen: money, the level, HP and chakra of the Master Mode team
+= 遊戲畫面：金錢、大師模式隊伍的等級、HP 和查克拉
+
+Game screen: points, films, healing items and which files you have found
+= 遊戲畫面：點數、底片、恢復道具和找到的文件
+
+Game screen: fight money
+= 遊戲畫面：格鬥獎金
+
+Game screen: healing items and ammo
+= 遊戲畫面：恢復道具和彈藥
