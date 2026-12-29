@@ -1,0 +1,93 @@
+name = "Night Swarm"
+tab = "Castle"
+accent = [140, 50, 80]
+kind = ".NET BinaryFormatter (Dictionary)"
+markers = ["/PurpleEssence", "/EchoesOfGrandeur", "/completed_run_count"]
+subtitle = '''prefs.dat from AppData\LocalLow. Currencies and rune levels. Close the game first.'''
+tiles = [
+    ["Purple essence", "/PurpleEssence"],
+    ["Shadow silk", "/ShadowSilk"],
+]
+
+[[sections]]
+title = "Currencies"
+rows = [
+    ["Ancient coins", "/AncientCoin"],
+    ["Blood orbs", "/BloodOrb"],
+    ["Blood stones", "/BloodStone"],
+    ["Echoes of Grandeur", "/EchoesOfGrandeur"],
+    ["Purple essence", "/PurpleEssence"],
+    ["Shadow silk", "/ShadowSilk"],
+    ["Reputation", "/Reputation"],
+]
+
+[[sections]]
+title = "Runs"
+rows = [
+    ["Runs completed", "/completed_run_count"],
+    ["Quest level", "/global_quest_level"],
+]
+
+[[sections]]
+title = "Common runes"
+rows = [
+    ["HP", "/rune_level_HP"],
+    ["Damage", "/rune_level_Damage"],
+    ["Critical chance", "/rune_level_CritChance"],
+    ["Critical damage", "/rune_level_CritDamage"],
+    ["Cooldown reduction", "/rune_level_CDR"],
+    ["Movement speed", "/rune_level_MoveSpeed"],
+    ["Projectile size", "/rune_level_ProjectileSize"],
+    ["Projectile speed", "/rune_level_ProjectileSpeed"],
+    ["Life regeneration", "/rune_level_LifeRegeneration"],
+    ["Resource income", "/rune_level_SourceIncomeIncrease"],
+    ["Experience gain", "/rune_level_XpEarnIncrease"],
+]
+
+[[sections]]
+title = "Uncommon runes"
+rows = [
+    ["HP", "/rune_level_HPUncommon"],
+    ["Damage", "/rune_level_DamageUncommon"],
+    ["Critical chance", "/rune_level_CritChanceUncommon"],
+    ["Critical damage", "/rune_level_CritDamageUncommon"],
+    ["Cooldown reduction", "/rune_level_CDRUncommon"],
+    ["Movement speed", "/rune_level_MoveSpeedUncommon"],
+    ["Projectile size", "/rune_level_ProjectileSizeUncommon"],
+    ["Projectile speed", "/rune_level_ProjectileSpeedUncommon"],
+    ["Life regeneration", "/rune_level_LifeRegenerationUncommon"],
+    ["Resource income", "/rune_level_SourceIncomeIncreaseUncommon"],
+    ["Experience gain", "/rune_level_XpEarnIncreaseUncommon"],
+]
+
+[[sections]]
+title = "Rare runes"
+rows = [
+    ["HP", "/rune_level_HPRare"],
+    ["Damage", "/rune_level_DamageRare"],
+    ["Critical chance", "/rune_level_CritChanceRare"],
+    ["Critical damage", "/rune_level_CritDamageRare"],
+    ["Cooldown reduction", "/rune_level_CDRRare"],
+    ["Movement speed", "/rune_level_MoveSpeedRare"],
+    ["Projectile size", "/rune_level_ProjectileSizeRare"],
+    ["Projectile speed", "/rune_level_ProjectileSpeedRare"],
+    ["Life regeneration", "/rune_level_LifeRegenerationRare"],
+    ["Resource income", "/rune_level_SourceIncomeIncreaseRare"],
+    ["Experience gain", "/rune_level_XpEarnIncreaseRare"],
+]
+
+[[sections]]
+title = "Legendary runes"
+rows = [
+    ["HP", "/rune_level_HPLegendary"],
+    ["Damage", "/rune_level_DamageLegendary"],
+    ["Critical chance", "/rune_level_CritChanceLegendary"],
+    ["Critical damage", "/rune_level_CritDamageLegendary"],
+    ["Cooldown reduction", "/rune_level_CDRLegendary"],
+    ["Movement speed", "/rune_level_MoveSpeedLegendary"],
+    ["Projectile size", "/rune_level_ProjectileSizeLegendary"],
+    ["Projectile speed", "/rune_level_ProjectileSpeedLegendary"],
+    ["Life regeneration", "/rune_level_LifeRegenerationLegendary"],
+    ["Resource income", "/rune_level_SourceIncomeIncreaseLegendary"],
+    ["Experience gain", "/rune_level_XpEarnIncreaseLegendary"],
+]

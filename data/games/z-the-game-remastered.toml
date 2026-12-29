@@ -1,0 +1,56 @@
+name = "Z: The Game Remastered"
+tab = "Progress"
+accent = [200, 60, 50]
+kind = "Z progress"
+markers = ["/Open", "/Won"]
+subtitle = '''saveinfo-0 from the game's save folder. Open levels and won levels. Close the game first.'''
+
+[[sections]]
+title = "Open levels"
+rows = [
+    ["Level 1", "/Open/Level 1"],
+    ["Level 2", "/Open/Level 2"],
+    ["Level 3", "/Open/Level 3"],
+    ["Level 4", "/Open/Level 4"],
+    ["Level 5", "/Open/Level 5"],
+    ["Level 6", "/Open/Level 6"],
+    ["Level 7", "/Open/Level 7"],
+    ["Level 8", "/Open/Level 8"],
+    ["Level 9", "/Open/Level 9"],
+    ["Level 10", "/Open/Level 10"],
+    ["Level 11", "/Open/Level 11"],
+    ["Level 12", "/Open/Level 12"],
+    ["Level 13", "/Open/Level 13"],
+    ["Level 14", "/Open/Level 14"],
+    ["Level 15", "/Open/Level 15"],
+    ["Level 16", "/Open/Level 16"],
+    ["Level 17", "/Open/Level 17"],
+    ["Level 18", "/Open/Level 18"],
+    ["Level 19", "/Open/Level 19"],
+    ["Level 20", "/Open/Level 20"],
+]
+
+[[sections]]
+title = "Won levels"
+rows = [
+    ["Level 1", "/Won/Level 1"],
+    ["Level 2", "/Won/Level 2"],
+    ["Level 3", "/Won/Level 3"],
+    ["Level 4", "/Won/Level 4"],
+    ["Level 5", "/Won/Level 5"],
+    ["Level 6", "/Won/Level 6"],
+    ["Level 7", "/Won/Level 7"],
+    ["Level 8", "/Won/Level 8"],
+    ["Level 9", "/Won/Level 9"],
+    ["Level 10", "/Won/Level 10"],
+    ["Level 11", "/Won/Level 11"],
+    ["Level 12", "/Won/Level 12"],
+    ["Level 13", "/Won/Level 13"],
+    ["Level 14", "/Won/Level 14"],
+    ["Level 15", "/Won/Level 15"],
+    ["Level 16", "/Won/Level 16"],
+    ["Level 17", "/Won/Level 17"],
+    ["Level 18", "/Won/Level 18"],
+    ["Level 19", "/Won/Level 19"],
+    ["Level 20", "/Won/Level 20"],
+]

@@ -1,0 +1,18 @@
+name = "3-D Ultra Pinball: Creep Night"
+tab = "Table"
+accent = [130, 80, 150]
+kind = "3-D Ultra Pinball: Creep Night saved game"
+markers = ["/Score", "/Continues"]
+subtitle = '''*.sav from <install folder>. Score and continues. Close the game first.'''
+tiles = [
+    ["Score", "/Score"],
+    ["Continues", "/Continues"],
+]
+
+[[sections]]
+title = "Table"
+rows = [
+    ["Table", "/Table"],
+    ["Score", "/Score"],
+    ["Continues", "/Continues"],
+]

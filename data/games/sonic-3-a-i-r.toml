@@ -1,0 +1,16 @@
+name = "Sonic 3 A.I.R."
+tab = "Saves"
+accent = [50, 110, 220]
+kind = "Sonic 3 A.I.R. save slots"
+markers = ["/Slots"]
+subtitle = '''persistentdata.bin from %APPDATA%\Sonic3AIR. Lives, continues and emeralds. Close the game first.'''
+
+[[tables]]
+title = "Saves"
+path = "/Slots"
+name = []
+cols = [
+    ["Lives", "/Lives"],
+    ["Continues", "/Continues"],
+    ["Emeralds", "/Emeralds"],
+]
