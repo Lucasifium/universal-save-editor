@@ -1,0 +1,9 @@
+!kind|Mega Man X: Command Mission save
+!size|e028
+!mask|5a
+!slots|1a58|8|d68
+!used|808|ac
+!is|1a54|0100
+!ip|0|1a56|1a56
+Zenny|bec|u32|0..9999999
+Force Metal energy|bf0|u32|0..9999999

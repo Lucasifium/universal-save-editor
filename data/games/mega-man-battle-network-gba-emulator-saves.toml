@@ -1,0 +1,21 @@
+name = "Mega Man Battle Network (GBA, emulator saves)"
+tab = "Stats"
+accent = [40, 110, 190]
+kind = "Mega Man Battle Network save"
+markers = ["/MegaMan/Zenny", "/MegaMan/Buster attack"]
+subtitle = "A Game Boy Advance save from an emulator or a cartridge. You can change Zenny, HP, and buster upgrades."
+tiles = [
+    ["Zenny", "/MegaMan/Zenny"],
+    ["HP", "/MegaMan/HP"],
+]
+
+[[sections]]
+title = "Stats"
+rows = [
+    ["Zenny", "/MegaMan/Zenny"],
+    ["HP", "/MegaMan/HP"],
+    ["Max HP", "/MegaMan/Max HP"],
+    ["Buster attack", "/MegaMan/Buster attack"],
+    ["Buster speed", "/MegaMan/Buster speed"],
+    ["Buster charge", "/MegaMan/Buster charge"],
+]

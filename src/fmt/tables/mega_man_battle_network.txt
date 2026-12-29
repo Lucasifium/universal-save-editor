@@ -1,0 +1,11 @@
+!kind|Mega Man Battle Network save
+!size|10000
+!size|8000
+!text|3fc|ROCKMAN EXE 20010
+!sum|u32|u8|0|2308|3f0|16
+MegaMan>Zenny|284|u32|0..99999999
+MegaMan>HP|22c|u16|0..1000
+MegaMan>Max HP|22e|u16|100..1000
+MegaMan>Buster attack|224|u8+1|1..5
+MegaMan>Buster speed|225|u8+1|1..5
+MegaMan>Buster charge|226|u8+1|1..5

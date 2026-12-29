@@ -72901,6 +72901,204 @@ Sorun
 Admin
 = 管理员
 
+Game screen: potch, party SP, level and experience of every character, HP, and skill ranks
+= 游戏界面：波奇、队伍技能点、每名角色的等级和经验、生命、技能等级
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change potch, party SP, level and experience of every character, HP, and skill ranks.
+= PlayStation 2 存档，可以在记忆卡中，也可以是单独导出的文件。可以修改：波奇、队伍技能点、每名角色的等级和经验、生命、技能等级。
+
+MP 1
+= MP 1
+
+MP 2
+= MP 2
+
+MP 3
+= MP 3
+
+MP 4
+= MP 4
+
+Max MP 1
+= 最大MP 1
+
+Max MP 2
+= 最大MP 2
+
+Max MP 3
+= 最大MP 3
+
+Max MP 4
+= 最大MP 4
+
+Party SP
+= 队伍技能点
+
+Skill ranks
+= 技能等级
+
+Game screen: potch, skill points, experience of every character, stats, rune levels, and items in the bag
+= 游戏界面：波奇、技能点、每名角色的经验、属性、纹章等级、背包里的物品
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change potch, skill points, experience of every character, stats, rune levels, and items in the bag.
+= PlayStation 2 存档，可以在记忆卡中，也可以是单独导出的文件。可以修改：波奇、技能点、每名角色的经验、属性、纹章等级、背包里的物品。
+
+Game screen: Gald, level and experience of every character, HP and TP, and items
+= 游戏界面：加尔德、每名角色的等级和经验、生命和TP、物品
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change Gald, level and experience of every character, HP and TP, and items.
+= PlayStation 2 存档，可以在记忆卡中，也可以是单独导出的文件。可以修改：加尔德、每名角色的等级和经验、生命和TP、物品。
+
+Game screen: gold, items, ammunition, and gifts
+= 游戏界面：金币、物品、弹药、礼物
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change gold, items, ammunition, and gifts.
+= PlayStation 2 存档，可以在记忆卡中，也可以是单独导出的文件。可以修改：金币、物品、弹药、礼物。
+
+Game screen: funds and experience points of every pilot
+= 游戏界面：资金、每位驾驶员的经验值
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change funds and experience points of every pilot.
+= PlayStation 2 存档，可以在记忆卡中，也可以是单独导出的文件。可以修改：资金、每位驾驶员的经验值。
+
+Darril's funds
+= 达里尔的资金
+
+Durandal's funds
+= 迪朗达尔的资金
+
+Game screen: chapters, movies, and minigames
+= 游戏界面：章节、影片、小游戏
+
+A PlayStation 2 save, on a memory card or exported as a single file, or a GameCube save (.gci). You can change chapters, movies, and minigames.
+= PlayStation 2 存档，可以在记忆卡中，也可以是单独导出的文件；或 GameCube 存档（.gci）。可以修改：章节、影片、小游戏。
+
+Minigames
+= 小游戏
+
+Game screen: duel locations and wins and losses
+= 游戏界面：决斗地点、胜负场数
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change duel locations and wins and losses.
+= PlayStation 2 存档，可以在记忆卡中，也可以是单独导出的文件。可以修改：决斗地点、胜负场数。
+
+Locations
+= 地点
+
+Game screen: money, unlocked fighters, and stages
+= 游戏界面：金钱、已解锁的选手、场地
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change money, unlocked fighters, and stages.
+= PlayStation 2 存档，可以在记忆卡中，也可以是单独导出的文件。可以修改：金钱、已解锁的选手、场地。
+
+Game screen: Zenny, HP, and buster upgrades
+= 游戏界面：Zenny、生命、爆能炮升级
+
+A Game Boy Advance save from an emulator or a cartridge. You can change Zenny, HP, and buster upgrades.
+= Game Boy Advance 存档，来自模拟器或卡带。可以修改：Zenny、生命、爆能炮升级。
+
+Buster attack
+= 爆能炮攻击
+
+Buster charge
+= 爆能炮蓄力
+
+Buster speed
+= 爆能炮连射
+
+Game screen: movies
+= 游戏界面：影片
+
+A GameCube save (.gci). You can change movies.
+= GameCube 存档（.gci）。可以修改：影片。
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change movies.
+= PlayStation 2 存档，可以在记忆卡中，也可以是单独导出的文件。可以修改：影片。
+
+Game screen: gilda and level and stats of the equipped weapons
+= 游戏界面：吉尔达、已装备武器的等级和属性
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change gilda and level and stats of the equipped weapons.
+= PlayStation 2 存档，可以在记忆卡中，也可以是单独导出的文件。可以修改：吉尔达、已装备武器的等级和属性。
+
+Chill
+= 寒气
+
+Cyclone
+= 旋风
+
+Durable
+= 耐久
+
+Exorcism
+= 驱魔
+
+Smash
+= 粉碎
+
+Synthesis points
+= 合成点数
+
+Game screen: lives and E-Crystals
+= 游戏界面：生命数、E水晶
+
+E-Crystals
+= E水晶
+
+A Nintendo DS save from an emulator or a cartridge. You can change lives and E-Crystals.
+= Nintendo DS 存档，来自模拟器或卡带。可以修改：生命数、E水晶。
+
+Game screen: gold, casino tokens, stats, and items in the bag
+= 游戏界面：金币、赌场代币、属性、背包里的物品
+
+A Nintendo DS save from an emulator or a cartridge. You can change gold, casino tokens, stats, and items in the bag.
+= Nintendo DS 存档，来自模拟器或卡带。可以修改：金币、赌场代币、属性、背包里的物品。
+
+Game screen: gil and stats
+= 游戏界面：金币、属性
+
+A Game Boy Advance save from an emulator or a cartridge. You can change gil and stats.
+= Game Boy Advance 存档，来自模拟器或卡带。可以修改：金币、属性。
+
+Game screen: gil and HP and MP
+= 游戏界面：金币、生命和MP
+
+A Game Boy Advance save from an emulator or a cartridge. You can change gil and HP and MP.
+= Game Boy Advance 存档，来自模拟器或卡带。可以修改：金币、生命和MP。
+
+Game screen: gold, lumber, and rucksack size
+= 游戏界面：金币、木材、背包大小
+
+A Game Boy Advance save from an emulator or a cartridge. You can change gold, lumber, and rucksack size.
+= Game Boy Advance 存档，来自模拟器或卡带。可以修改：金币、木材、背包大小。
+
+Rucksack slots
+= 背包格数
+
+Game screen: Zenny and Force Metal energy
+= 游戏界面：Zenny、原力金属能量
+
+A PlayStation 2 save, on a memory card or exported as a single file, or a GameCube save (.gci). You can change Zenny and Force Metal energy.
+= PlayStation 2 存档，可以在记忆卡中，也可以是单独导出的文件；或 GameCube 存档（.gci）。可以修改：Zenny、原力金属能量。
+
+Force Metal energy
+= 原力金属能量
+
+Repel
+= 闪避
+
+Game screen: potch, level and experience of every character, skill points, and stats
+= 游戏界面：波奇、每名角色的等级和经验、技能点、属性
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change potch, level and experience of every character, skill points, and stats.
+= PlayStation 2 存档，可以在记忆卡中，也可以是单独导出的文件。可以修改：波奇、每名角色的等级和经验、技能点、属性。
+
+A Dreamcast save, exported from a memory card as a .vms or .dci file. You can change money, tokens, moves and capsule toys.
+= Dreamcast 存档，从记忆卡导出为 .vms 或 .dci 文件。可以修改：金钱、代币、招式和扭蛋玩具。
+
+A save copied off a Dreamcast memory card (VMU): VMU tools and save sites keep each one as a .vms or a .dci file
+= 从 Dreamcast 记忆卡（VMU）复制出来的存档：VMU 工具和存档网站都把它保存为 .vms 或 .dci 文件
+
 antonball_save_data.sav from %LOCALAPPDATA%\Antonball_Deluxe. The coins you have to spend. Close the game first.
 = %LOCALAPPDATA%\Antonball_Deluxe中的 antonball_save_data.sav。可花费的金币。请先关闭游戏。
 
@@ -73066,6 +73264,101 @@ Ima
 Gold nuggets collected
 = 已收集金块
 
+<save>.vms or .dci
+= <save>.vms 或 .dci
+
+Final Fantasy: Slot 1
+= Final Fantasy: 存档位 1
+
+Final Fantasy: Slot 1: characters
+= Final Fantasy: 存档位 1: 角色
+
+Final Fantasy: Slot 2
+= Final Fantasy: 存档位 2
+
+Final Fantasy: Slot 2: characters
+= Final Fantasy: 存档位 2: 角色
+
+Final Fantasy: Slot 3
+= Final Fantasy: 存档位 3
+
+Final Fantasy: Slot 3: characters
+= Final Fantasy: 存档位 3: 角色
+
+Final Fantasy II: Slot 1
+= Final Fantasy II: 存档位 1
+
+Final Fantasy II: Slot 1: characters
+= Final Fantasy II: 存档位 1: 角色
+
+Final Fantasy II: Slot 2
+= Final Fantasy II: 存档位 2
+
+Final Fantasy II: Slot 2: characters
+= Final Fantasy II: 存档位 2: 角色
+
+Final Fantasy II: Slot 3
+= Final Fantasy II: 存档位 3
+
+Final Fantasy II: Slot 3: characters
+= Final Fantasy II: 存档位 3: 角色
+
+Slot 1: Hand moves
+= 存档位 1: 手技
+
+Slot 1: Leg moves
+= 存档位 1: 腿技
+
+Slot 1: Throws
+= 存档位 1: 投技
+
+Slot 1: Capsule toys
+= 存档位 1: 扭蛋玩具
+
+Slot 2: Hand moves
+= 存档位 2: 手技
+
+Slot 2: Leg moves
+= 存档位 2: 腿技
+
+Slot 2: Throws
+= 存档位 2: 投技
+
+Slot 2: Capsule toys
+= 存档位 2: 扭蛋玩具
+
+Slot 3: Hand moves
+= 存档位 3: 手技
+
+Slot 3: Leg moves
+= 存档位 3: 腿技
+
+Slot 3: Throws
+= 存档位 3: 投技
+
+Slot 3: Capsule toys
+= 存档位 3: 扭蛋玩具
+
+Slot 4: Hand moves
+= 存档位 4: 手技
+
+Slot 4: Leg moves
+= 存档位 4: 腿技
+
+Slot 4: Throws
+= 存档位 4: 投技
+
+Slot 4: Capsule toys
+= 存档位 4: 扭蛋玩具
+
+Slot 4: characters
+= 存档位 4: 角色
+
+Slot 4: items
+= 存档位 4: 物品
+
+the save folder on a PlayStation 2 card, or <game>.gci
+= PlayStation 2 记忆卡中的存档文件夹，或 <game>.gci
 Story_Slot files from %LOCALAPPDATA%\BloodstainedRotN\Saved\SaveGames. Money, health and magic, shards, and everything in the bag. Close the game first.
 = %LOCALAPPDATA%\BloodstainedRotN\Saved\SaveGames 中的 Story_Slot 文件。金钱、生命与魔力、碎片，以及背包里的一切。请先关闭游戏。
 
@@ -73459,11 +73752,11 @@ Potions and grenades
 PlayerSaveSlot files from %LOCALAPPDATA%\CrashBandicoot4\Saved\SaveGames. Lives and Wumpa Fruit, the skins, and the gems and relics of every level played. Close the game first.
 = %LOCALAPPDATA%\CrashBandicoot4\Saved\SaveGames 中的 PlayerSaveSlot 文件。生命和维姆巴果、皮肤，以及每个玩过的关卡的宝石和圣物。请先关闭游戏。
 
-game.sav from steamapps\common\Troubleshooter\Release\bin\saves. The company's money, statements, crafting materials and combat supplies. Close the game first.
-= steamapps\common\Troubleshooter\Release\bin\saves 中的 game.sav。公司的资金、证词、制作材料和战斗补给。请先关闭游戏。
+game.sav from steamapps\common\Troubleshooter\Release\bin\saves. The company's money. Statements, crafting materials and combat supplies are shown. Close the game first.
+= steamapps\common\Troubleshooter\Release\bin\saves 中的 game.sav。公司的资金。证词、制作材料和战斗补给仅供查看。请先关闭游戏。
 
-Game screen: money, statements, crafting materials, potions and grenades
-= 游戏画面：资金、证词、制作材料、药水和手雷
+Game screen: money, with statements, crafting materials, potions and grenades to look at
+= 游戏画面：资金，以及仅供查看的证词、制作材料、药水和手雷
 
 40% of the Wumpa Fruit
 = 40% 的维姆巴果
@@ -73474,8 +73767,8 @@ Game screen: money, statements, crafting materials, potions and grenades
 80% of the Wumpa Fruit
 = 80% 的维姆巴果
 
-SaveGame files from Documents\My Games\Bates\Saved\SaveGames. The traits of each character, and their relationships to look at. The save numbers the characters and traits instead of naming them. Close the game first.
-= Documents\My Games\Bates\Saved\SaveGames 中的 SaveGame 文件。每个角色的性格特征，以及仅供查看的关系。存档用编号而不是名字来记录角色和特征。请先关闭游戏。
+SaveGame files from Documents\My Games\Bates\Saved\SaveGames. Clues and collectibles you have found. The traits and relationships of each character are shown. The save numbers the characters and traits instead of naming them. Close the game first.
+= Documents\My Games\Bates\Saved\SaveGames 中的 SaveGame 文件。已找到的线索和收藏品。每个角色的性格特征和关系仅供查看。存档用编号而不是名字来记录角色和特征。请先关闭游戏。
 
 The .sav files in %LOCALAPPDATA%\O2\Saved\SaveGames. Green and red helidium, the level of weapon modules, skills and health. The other things you carry are shown. Close the game first.
 = %LOCALAPPDATA%\O2\Saved\SaveGames 中的 .sav 文件。绿色和红色氦矿、武器模块等级、技能和生命值。携带的其他物品仅供查看。请先关闭游戏。
@@ -73486,8 +73779,8 @@ Game screen: lives, Wumpa Fruit, the skins, and the gems, relics and tapes of ev
 Game screen: green and red helidium, weapon module upgrades, skills and health
 = 游戏画面：绿色和红色氦矿、武器模块升级、技能和生命值
 
-Game screen: the traits of each character, and their relationships to look at
-= 游戏画面：每个角色的性格特征，以及仅供查看的关系
+Game screen: clues and collectibles, with the traits and relationships of each character to look at
+= 游戏画面：线索和收藏品，以及仅供查看的角色性格特征和关系
 
 Character 7
 = 角色 7
@@ -75438,9 +75731,6 @@ VR
 Midas's Testament
 = Midas's Testament
 
-<save>.vms or .dci
-= <存档>.vms 或 .dci
-
 BASLUS-21503GODHD000 and up inside the save folder
 = 存档文件夹中的 BASLUS-21503GODHD000 及之后的文件
 
@@ -76304,9 +76594,6 @@ Mixes
 
 Two-player games
 = 双人游戏
-
-Minigames
-= 小游戏
 
 Microgames
 = 微游戏

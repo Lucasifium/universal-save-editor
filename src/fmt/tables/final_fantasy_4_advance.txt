@@ -1,0 +1,12 @@
+!kind|Final Fantasy IV Advance save
+!size|10000
+!slots|1138|3|40
+!is|0|8374834083438369838b8374
+!sum|u32|u8|24|1138|20|1138
+Gil|270|u32|0..9999999
+%Characters|0|48|Cecil=0|Kain=1|Rosa=2|Rydia=3|Cid=4|Tellah=5|Edward=6|Yang=7|Palom=8|Porom=9|Edge=10|Fusoya=11
+HP|38|u16|0..9999
+Max HP|3a|u16|1..9999
+MP|3c|u16|0..999
+Max MP|3e|u16|0..999
+%
