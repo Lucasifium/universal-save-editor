@@ -1545,7 +1545,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>S</strong> (224)</summary>
+<summary><strong>S</strong> (225)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1605,6 +1605,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Shred a Billion | *Progress*: money, gold bars, level, experience and skill points. |
 | Shrek 2: The Game | *Shrek*: coins, and the level shown |
 | Shrek the Third | *Shrek*: dinars, parchment, chalices, costumes and unlocked extras. |
+| Sid Meier's Civilization | *Civilization*: gold, government, advances, the rivals' gold, and the size, food, shields and buildings of your cities. |
 | Sid Meier's Civilization (1991) | *Civilization*: gold, government, advances, difficulty, your rivals' gold, and the size, food, shields and buildings of your cities, from the DOS version. |
 | Sid Meier's Civilization VII | *Civilizations*: every civilization's gold and influence, with its leader and who plays it. The turn, age, speed, map size and difficulty are shown. |
 | Sid Meier's Colonization | *Nation*: gold, tax rate, crosses and difficulty, the size of the king's army, boycotts, and the goods and buildings of every colony |
@@ -3111,7 +3112,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>Amiga</strong> (11)</summary>
+<summary><strong>Amiga</strong> (10)</summary>
 
 | Game | Screen |
 |---|---|
@@ -3123,7 +3124,6 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Pool of Radiance | *Character*: experience, Hit Points, abilities and money of a character. |
 | Pools of Darkness | *Character*: experience, Hit Points, abilities and money of a character. |
 | Secret of the Silver Blades | *Character*: experience, Hit Points, abilities and money of a character. |
-| Sid Meier's Civilization | *Civilization*: gold, government, advances, the rivals' gold, and the size, food, shields and buildings of your cities. |
 | Sid Meier's Pirates! (Amiga) | *Pirate*: gold. |
 | The Dark Queen of Krynn | *Character*: experience, Hit Points, abilities and money of a character. |
 
