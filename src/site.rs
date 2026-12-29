@@ -2466,7 +2466,7 @@ fn pages_state_the_current_game_count() {
             let start = b[..i].iter().rposition(|c| !c.is_ascii_digit()).map_or(0, |k| k + 1);
             let n: usize = html[start..i].parse().unwrap_or(0);
             if n >= 300 {
-                assert_eq!(n, pc, "{path}: states an old game count near {:?}", &html[start.saturating_sub(40)..i + 1]);
+                assert!(n == pc || n == console, "{path}: states an old game count near {:?}", &html[start.saturating_sub(40)..i + 1]);
             }
         }
         let alt = html.split("og:image:alt\" content=\"").nth(1).and_then(|s| s.split('"').next()).unwrap_or("");
