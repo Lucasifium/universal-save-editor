@@ -1,0 +1,18 @@
+name = "Jaws Unleashed"
+tab = "Shark"
+accent = [60, 110, 160]
+kind = "Jaws Unleashed profile"
+markers = ["/Shark/Points"]
+subtitle = '''PROFILE<number>.sav. Points. Close the game first.'''
+tiles = [
+    ["Points", "/Shark/Points"],
+    ["Levels finished", "/Shark/Levels finished"],
+]
+
+[[sections]]
+title = "Shark"
+rows = [
+    ["Name", "/Shark/Name"],
+    ["Points", "/Shark/Points"],
+    ["Levels finished", "/Shark/Levels finished"],
+]
