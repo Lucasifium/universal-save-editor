@@ -1,0 +1,34 @@
+name = "Disney Epic Mickey"
+tab = "Mickey"
+accent = [60, 110, 170]
+kind = "Disney Epic Mickey save"
+markers = ["/Mickey/E-tickets"]
+subtitle = '''save0.dat to save2.dat, one file per slot. E-tickets, health, paint, thinner and sketches. Close the emulator first.'''
+tiles = [
+    ["E-tickets", "/Mickey/E-tickets"],
+    ["Health", "/Mickey/Health"],
+]
+
+[[sections]]
+title = "Mickey"
+rows = [
+    ["E-tickets", "/Mickey/E-tickets"],
+    ["Health", "/Mickey/Health"],
+    ["Paint", "/Mickey/Paint"],
+    ["Thinner", "/Mickey/Thinner"],
+    ["Anvil sketches", "/Mickey/Anvil sketches"],
+    ["TV sketches", "/Mickey/TV sketches"],
+    ["Watch sketches", "/Mickey/Watch sketches"],
+]
+
+[[sections]]
+title = "What Mickey can hold"
+rows = [
+    ["E-tickets", "/Can hold/E-tickets"],
+    ["Health", "/Can hold/Health"],
+    ["Paint", "/Can hold/Paint"],
+    ["Thinner", "/Can hold/Thinner"],
+    ["Anvil sketches", "/Can hold/Anvil sketches"],
+    ["TV sketches", "/Can hold/TV sketches"],
+    ["Watch sketches", "/Can hold/Watch sketches"],
+]
