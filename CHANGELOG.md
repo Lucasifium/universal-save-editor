@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- New game: Lara Croft and the Guardian of Light (levels, weapons, artifacts and relics).
+- New screen: Star Fox 64 for the Nintendo 64 (planets, medals and sound options).
+- New screen: Disney Epic Mickey for the Wii (e-tickets, health, paint, thinner and sketches).
 - New game: Aporia: Beyond the Valley (the energy of the vial).
 - New game: Codename: Iceman (score and carried items).
 - New game: Commander Keen: Invasion of the Vorticons (lives, ammo, score, ship parts and finished levels).

@@ -76611,3 +76611,48 @@ Game screen: money and items
 
 Game screen: toilet paper and premium coins
 = 遊戲畫面：衛生紙和高級貨幣
+
+Medals, sound and ranking. Close the emulator first.
+= 獎牌、聲音和排名。請先關閉模擬器。
+
+save0.dat to save2.dat, one file per slot. E-tickets, health, paint, thinner and sketches. Close the emulator first.
+= save0.dat 到 save2.dat，每個存檔位一個檔案。電子券、生命值、顏料、稀釋劑和草圖。請先關閉模擬器。
+
+autosave.lcgolsave. Levels, weapons, artifacts and relics. What is equipped can't be taken away. Close the game first.
+= autosave.lcgolsave。關卡、武器、神器和遺物。已裝備的物品不能移除。請先關閉遊戲。
+
+Game screen: the cleared planets and medals of the normal and expert games, sound options and the ranking
+= 遊戲畫面：普通和專家模式下已通關的星球與獎牌、聲音選項和排名
+
+Game screen: e-tickets, health, paint, thinner and sketches
+= 遊戲畫面：電子券、生命值、顏料、稀釋劑和草圖
+
+Game screen: levels, weapons, artifacts and relics
+= 遊戲畫面：關卡、武器、神器和遺物
+
+Planets
+= 星球
+
+Expert cleared
+= 專家通關
+
+Expert medal
+= 專家獎牌
+
+Voice volume
+= 語音音量
+
+Lylat
+= 萊拉特
+
+1st copy
+= 第一件
+
+2nd copy
+= 第二件
+
+Steam\\userdata\\<id>\\35150\\remote (older installs: 35130)
+= Steam\\userdata\\<id>\\35150\\remote（舊版安裝：35130）
+
+save0.dat to save2.dat (one file per slot)
+= save0.dat 到 save2.dat（每個存檔位一個檔案）

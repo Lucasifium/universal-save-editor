@@ -76616,3 +76616,48 @@ Game screen: money and items
 
 Game screen: toilet paper and premium coins
 = Schermata di gioco: carta igienica e monete premium
+
+Medals, sound and ranking. Close the emulator first.
+= Medaglie, audio e classifica. Chiudi prima l'emulatore.
+
+save0.dat to save2.dat, one file per slot. E-tickets, health, paint, thinner and sketches. Close the emulator first.
+= Da save0.dat a save2.dat, un file per slot. E-ticket, salute, vernice, solvente e schizzi. Chiudi prima l'emulatore.
+
+autosave.lcgolsave. Levels, weapons, artifacts and relics. What is equipped can't be taken away. Close the game first.
+= autosave.lcgolsave. Livelli, armi, artefatti e reliquie. Ciò che è equipaggiato non si può togliere. Chiudi prima il gioco.
+
+Game screen: the cleared planets and medals of the normal and expert games, sound options and the ranking
+= Schermata di gioco: i pianeti completati e le medaglie delle modalità normale ed esperto, le opzioni audio e la classifica
+
+Game screen: e-tickets, health, paint, thinner and sketches
+= Schermata di gioco: e-ticket, salute, vernice, solvente e schizzi
+
+Game screen: levels, weapons, artifacts and relics
+= Schermata di gioco: livelli, armi, artefatti e reliquie
+
+Planets
+= Pianeti
+
+Expert cleared
+= Completato da esperto
+
+Expert medal
+= Medaglia da esperto
+
+Voice volume
+= Volume delle voci
+
+Lylat
+= Lylat
+
+1st copy
+= 1ª copia
+
+2nd copy
+= 2ª copia
+
+Steam\\userdata\\<id>\\35150\\remote (older installs: 35130)
+= Steam\\userdata\\<id>\\35150\\remote (installazioni più vecchie: 35130)
+
+save0.dat to save2.dat (one file per slot)
+= da save0.dat a save2.dat (un file per slot)

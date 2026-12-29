@@ -76611,3 +76611,48 @@ Game screen: money and items
 
 Game screen: toilet paper and premium coins
 = Oyun ekranı: tuvalet kağıdı ve premium para
+
+Medals, sound and ranking. Close the emulator first.
+= Madalyalar, ses ve sıralama. Önce emülatörü kapatın.
+
+save0.dat to save2.dat, one file per slot. E-tickets, health, paint, thinner and sketches. Close the emulator first.
+= save0.dat ile save2.dat arası, her yuva için bir dosya. E-biletler, sağlık, boya, tiner ve eskizler. Önce emülatörü kapatın.
+
+autosave.lcgolsave. Levels, weapons, artifacts and relics. What is equipped can't be taken away. Close the game first.
+= autosave.lcgolsave. Bölümler, silahlar, artefaktlar ve kalıntılar. Kuşanılmış olanlar geri alınamaz. Önce oyunu kapatın.
+
+Game screen: the cleared planets and medals of the normal and expert games, sound options and the ranking
+= Oyun ekranı: normal ve uzman modunda tamamlanan gezegenler ve madalyalar, ses seçenekleri ve sıralama
+
+Game screen: e-tickets, health, paint, thinner and sketches
+= Oyun ekranı: e-biletler, sağlık, boya, tiner ve eskizler
+
+Game screen: levels, weapons, artifacts and relics
+= Oyun ekranı: bölümler, silahlar, artefaktlar ve kalıntılar
+
+Planets
+= Gezegenler
+
+Expert cleared
+= Uzman: tamamlandı
+
+Expert medal
+= Uzman madalyası
+
+Voice volume
+= Konuşma ses düzeyi
+
+Lylat
+= Lylat
+
+1st copy
+= 1. kopya
+
+2nd copy
+= 2. kopya
+
+Steam\\userdata\\<id>\\35150\\remote (older installs: 35130)
+= Steam\\userdata\\<id>\\35150\\remote (eski kurulumlar: 35130)
+
+save0.dat to save2.dat (one file per slot)
+= save0.dat ile save2.dat arası (her yuva için bir dosya)

@@ -27,6 +27,7 @@ pub mod dos_games;
 pub mod ducktales;
 pub mod duke_forever;
 pub mod dune2;
+pub mod epic_mickey;
 pub mod epic_mickey_rebrushed;
 pub mod evil_within2;
 pub mod fear;
@@ -702,6 +703,8 @@ pub mod xc2_tables;
 pub mod xc3;
 pub mod xc3_tables;
 pub mod mk64;
+pub mod star_fox_64;
+pub mod guardian_of_light;
 pub mod fzerox;
 pub mod mpk;
 pub mod goemon;
@@ -3034,6 +3037,21 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if sunshine::looks(d) {
         if let Ok(t) = sunshine::parse(d) {
+            return Some(t);
+        }
+    }
+    if epic_mickey::looks(d) {
+        if let Ok(t) = epic_mickey::parse(d) {
+            return Some(t);
+        }
+    }
+    if star_fox_64::looks(d) {
+        if let Ok(t) = star_fox_64::parse(d) {
+            return Some(t);
+        }
+    }
+    if guardian_of_light::looks(d) {
+        if let Ok(t) = guardian_of_light::parse(d) {
             return Some(t);
         }
     }

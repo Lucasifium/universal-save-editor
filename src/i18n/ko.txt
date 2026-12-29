@@ -76580,3 +76580,48 @@ Game screen: money and items
 
 Game screen: toilet paper and premium coins
 = 게임 화면: 화장지와 프리미엄 코인
+
+Medals, sound and ranking. Close the emulator first.
+= 메달, 사운드, 순위. 먼저 에뮬레이터를 종료하십시오.
+
+save0.dat to save2.dat, one file per slot. E-tickets, health, paint, thinner and sketches. Close the emulator first.
+= save0.dat부터 save2.dat까지, 슬롯마다 파일 하나입니다. E티켓, 체력, 페인트, 시너, 스케치. 먼저 에뮬레이터를 종료하십시오.
+
+autosave.lcgolsave. Levels, weapons, artifacts and relics. What is equipped can't be taken away. Close the game first.
+= autosave.lcgolsave. 레벨, 무기, 아티팩트, 유물. 장착 중인 것은 뺄 수 없습니다. 먼저 게임을 종료하세요.
+
+Game screen: the cleared planets and medals of the normal and expert games, sound options and the ranking
+= 게임 화면: 일반 및 전문가 모드에서 클리어한 행성과 메달, 사운드 설정, 순위
+
+Game screen: e-tickets, health, paint, thinner and sketches
+= 게임 화면: E티켓, 체력, 페인트, 시너, 스케치
+
+Game screen: levels, weapons, artifacts and relics
+= 게임 화면: 레벨, 무기, 아티팩트, 유물
+
+Planets
+= 행성
+
+Expert cleared
+= 전문가 클리어
+
+Expert medal
+= 전문가 메달
+
+Voice volume
+= 음성 볼륨
+
+Lylat
+= 라일라트
+
+1st copy
+= 첫 번째
+
+2nd copy
+= 두 번째
+
+Steam\\userdata\\<id>\\35150\\remote (older installs: 35130)
+= Steam\\userdata\\<id>\\35150\\remote (이전 설치: 35130)
+
+save0.dat to save2.dat (one file per slot)
+= save0.dat부터 save2.dat까지 (슬롯마다 파일 하나)
