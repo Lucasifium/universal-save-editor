@@ -3,44 +3,56 @@
 
 use super::Format;
 
+mod avatar;
 mod deaths_gambit;
 mod deathwatch;
 mod gris;
 mod hunting_unlimited;
 mod jaws_unleashed;
+mod king_of_fighters_13;
 mod mad_riders;
 mod magicka;
 mod mega_man_x8;
 mod ninja_gaiden_4;
 mod one_piece_uwr;
+mod operation_matriarchy;
 mod river_city_ransom;
 mod sanguo_lizhi_zhuan_2;
+mod skulls_of_the_shogun;
 mod sudden_strike_4;
 mod thea;
+mod thea_2;
 mod virtual_city;
 mod walking_dead_si;
 mod wild_eight;
 mod xin_shenqi_3;
+mod zorro;
 
 pub const READERS: &[Format] = &[
+    (avatar::looks, avatar::parse),
     (deaths_gambit::looks, deaths_gambit::parse),
     (deathwatch::looks, deathwatch::parse),
     (gris::looks, gris::parse),
     (hunting_unlimited::looks, hunting_unlimited::parse),
     (jaws_unleashed::looks, jaws_unleashed::parse),
+    (king_of_fighters_13::looks, king_of_fighters_13::parse),
     (mad_riders::looks, mad_riders::parse),
     (magicka::looks, magicka::parse),
     (mega_man_x8::looks, mega_man_x8::parse),
     (ninja_gaiden_4::looks, ninja_gaiden_4::parse),
     (one_piece_uwr::looks, one_piece_uwr::parse),
+    (operation_matriarchy::looks, operation_matriarchy::parse),
     (river_city_ransom::looks, river_city_ransom::parse),
     (sanguo_lizhi_zhuan_2::looks, sanguo_lizhi_zhuan_2::parse),
+    (skulls_of_the_shogun::looks, skulls_of_the_shogun::parse),
     (sudden_strike_4::looks, sudden_strike_4::parse),
     (thea::looks, thea::parse),
+    (thea_2::looks, thea_2::parse),
     (virtual_city::looks, virtual_city::parse),
     (walking_dead_si::looks, walking_dead_si::parse),
     (wild_eight::looks, wild_eight::parse),
     (xin_shenqi_3::looks, xin_shenqi_3::parse),
+    (zorro::looks, zorro::parse),
 ];
 
 const ODD: &str = "This save has a layout that is not known yet.";

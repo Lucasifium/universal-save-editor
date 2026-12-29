@@ -73619,3 +73619,225 @@ The .cache files of a save, in %USERPROFILE%\AppData\LocalLow\guigugame\guigubah
 
 Game screen: spirit stones, health, energy and mood with their maximums, attack, defence, luck, comprehension, charm and reputation of your cultivator
 = ゲーム画面: 霊石、体力・エネルギー・機嫌とその最大値、攻撃、防御、幸運、悟性、魅力、名声 (あなたの修行者)
+
+Game screen: the levels you can play
+= ゲーム画面: プレイできるレベル
+
+AVAutoSave from Steam\userdata\<account>\400360\remote. The levels you can play. Close the game first.
+= Steam\userdata\<account>\400360\remote の AVAutoSave。プレイできるレベル。先にゲームを終了してください。
+
+Game screen: skill levels, and the stars, high score and progress of each area
+= ゲーム画面: スキルレベルと、各エリアのスター、ハイスコア、進行状況
+
+BBSaveData from %USERPROFILE%\AppData\LocalLow\co_jp_taito\BUBBLE_BOBBLE_4_FRIENDS\BBSave. Skill levels, and the stars, high score and progress of each area. Skills and stars go up to 3. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\co_jp_taito\BUBBLE_BOBBLE_4_FRIENDS\BBSave の BBSaveData。スキルレベルと、各エリアのスター、ハイスコア、進行状況。スキルとスターは3まで。先にゲームを終了してください。
+
+Game screen: points earned and the points of both sides in the conquest game
+= ゲーム画面: 獲得ポイントと、征服ゲームでの両陣営のポイント
+
+<date and time>.sav from Documents\My Games\Avatar\Saved Games. Points earned and the points of both sides in the conquest game. Close the game first.
+= Documents\My Games\Avatar\Saved Games の <date and time>.sav。獲得ポイントと、征服ゲームでの両陣営のポイント。先にゲームを終了してください。
+
+Game screen: health and the ammunition of each weapon
+= ゲーム画面: 体力と各武器の弾薬
+
+save<NN>.sav, autosave<NN>.sav, quicksave<NN>.sav from <install folder>\Saves. Health and the ammunition of each weapon. Close the game first.
+= <install folder>\Saves の save<NN>.sav, autosave<NN>.sav, quicksave<NN>.sav。体力と各武器の弾薬。先にゲームを終了してください。
+
+Game screen: coins and finished challenges
+= ゲーム画面: コインと達成したチャレンジ
+
+save.sav from Steam\userdata\<account>\307590\remote. Coins and finished challenges. Close the game first.
+= Steam\userdata\<account>\307590\remote の save.sav。コインと達成したチャレンジ。先にゲームを終了してください。
+
+Game screen: experience, and the unlocked levels and gold skulls of the campaign
+= ゲーム画面: 経験値と、キャンペーンの解放済みレベルと金のドクロ
+
+campaign.opt from %USERPROFILE%\Saved Games\SkullsOfTheShogun. Experience, and the unlocked levels and gold skulls of the campaign. Close the game first.
+= %USERPROFILE%\Saved Games\SkullsOfTheShogun の campaign.opt。経験値と、キャンペーンの解放済みレベルと金のドクロ。先にゲームを終了してください。
+
+Game screen: hidden characters, best scores, and the hit and cancel records
+= ゲーム画面: 隠しキャラクター、ベストスコア、ヒットとキャンセルの記録
+
+PROGRESS.BIN from Steam\userdata\<account>\222940\remote\KOFXIII. Hidden characters, best scores, and the hit and cancel records. Close the game first.
+= Steam\userdata\<account>\222940\remote\KOFXIII の PROGRESS.BIN。隠しキャラクター、ベストスコア、ヒットとキャンセルの記録。先にゲームを終了してください。
+
+Game screen: the gods and trait cards you can pick for a new game
+= ゲーム画面: 新しいゲームで選べる神と特性カード
+
+PlayerProfile.ppsav from <install folder>\Thea2_Data\Profiles\<number>. The gods and trait cards you can pick for a new game. Close the game first.
+= <install folder>\Thea2_Data\Profiles\<number> の PlayerProfile.ppsav。新しいゲームで選べる神と特性カード。先にゲームを終了してください。
+
+Game screen: Zorro Points
+= ゲーム画面: ゾロポイント
+
+Slot<number>ZpSave.dat from %USERPROFILE%\AppData\LocalLow\BKOM Studios\Zorro The Chronicles. Zorro Points. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\BKOM Studios\Zorro The Chronicles の Slot<number>ZpSave.dat。ゾロポイント。先にゲームを終了してください。
+
+Hidden characters
+= 隠しキャラクター
+
+Straight wins
+= ストレート勝ち
+
+Special move hits
+= 必殺技ヒット数
+
+Desperation move hits
+= 超必殺技ヒット数
+
+Desperation move finishes
+= 超必殺技フィニッシュ数
+
+EX special move hits
+= EX必殺技ヒット数
+
+EX desperation move hits
+= EX超必殺技ヒット数
+
+NEOMAX hits
+= NEOMAXヒット数
+
+NEOMAX finishes
+= NEOMAXフィニッシュ数
+
+Drive cancels
+= ドライブキャンセル数
+
+Super cancels
+= スーパーキャンセル数
+
+HD cancels
+= HDキャンセル数
+
+MAX cancels
+= MAXキャンセル数
+
+Target actions done
+= ターゲットアクション成功数
+
+Trait cards
+= 特性カード
+
+New points
+= 新しいポイント
+
+Gold skull 1
+= 金のドクロ1
+
+Gold skull 2
+= 金のドクロ2
+
+Gold skull 3
+= 金のドクロ3
+
+Challenge mode unlocked
+= チャレンジモード解放済み
+
+Zorro Points
+= ゾロポイント
+
+No. {0}
+= 第{0}位
+
+Side {0}
+= 陣営{0}
+
+Weapon {0}
+= 武器{0}
+
+Area {0}
+= エリア{0}
+
+Challenge 1
+= チャレンジ1
+
+Challenge 2
+= チャレンジ2
+
+Challenge 3
+= チャレンジ3
+
+Challenge 4
+= チャレンジ4
+
+Challenge 5
+= チャレンジ5
+
+Challenge 6
+= チャレンジ6
+
+Challenge 7
+= チャレンジ7
+
+Challenge 8
+= チャレンジ8
+
+Challenge 9
+= チャレンジ9
+
+Challenge 10
+= チャレンジ10
+
+Challenge 11
+= チャレンジ11
+
+Challenge 12
+= チャレンジ12
+
+Challenge 13
+= チャレンジ13
+
+Challenge 14
+= チャレンジ14
+
+Challenge 15
+= チャレンジ15
+
+Challenge 16
+= チャレンジ16
+
+Challenge 17
+= チャレンジ17
+
+Challenge 18
+= チャレンジ18
+
+Challenge 19
+= チャレンジ19
+
+Challenge 20
+= チャレンジ20
+
+Challenge 21
+= チャレンジ21
+
+Challenge 22
+= チャレンジ22
+
+Challenge 23
+= チャレンジ23
+
+Challenge 24
+= チャレンジ24
+
+Challenge 25
+= チャレンジ25
+
+Challenge 26
+= チャレンジ26
+
+Challenge 27
+= チャレンジ27
+
+Challenge 28
+= チャレンジ28
+
+Challenge 29
+= チャレンジ29
+
+Challenge 30
+= チャレンジ30
+
+Arena
+= アリーナ

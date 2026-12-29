@@ -73621,3 +73621,225 @@ The .cache files of a save, in %USERPROFILE%\AppData\LocalLow\guigugame\guigubah
 
 Game screen: spirit stones, health, energy and mood with their maximums, attack, defence, luck, comprehension, charm and reputation of your cultivator
 = Spielansicht: Geistersteine, Gesundheit, Energie und Stimmung mit ihren Höchstwerten, Angriff, Verteidigung, Glück, Auffassungsgabe, Charme und Ansehen deines Kultivierenden
+
+Game screen: the levels you can play
+= Spielansicht: die spielbaren Level
+
+AVAutoSave from Steam\userdata\<account>\400360\remote. The levels you can play. Close the game first.
+= AVAutoSave aus Steam\userdata\<account>\400360\remote. Die spielbaren Level. Schließe zuerst das Spiel.
+
+Game screen: skill levels, and the stars, high score and progress of each area
+= Spielansicht: Fertigkeitsstufen sowie Sterne, Highscore und Fortschritt jedes Gebiets
+
+BBSaveData from %USERPROFILE%\AppData\LocalLow\co_jp_taito\BUBBLE_BOBBLE_4_FRIENDS\BBSave. Skill levels, and the stars, high score and progress of each area. Skills and stars go up to 3. Close the game first.
+= BBSaveData aus %USERPROFILE%\AppData\LocalLow\co_jp_taito\BUBBLE_BOBBLE_4_FRIENDS\BBSave. Fertigkeitsstufen sowie Sterne, Highscore und Fortschritt jedes Gebiets. Fertigkeiten und Sterne gehen bis 3. Schließe zuerst das Spiel.
+
+Game screen: points earned and the points of both sides in the conquest game
+= Spielansicht: verdiente Punkte und die Punkte beider Seiten im Eroberungsspiel
+
+<date and time>.sav from Documents\My Games\Avatar\Saved Games. Points earned and the points of both sides in the conquest game. Close the game first.
+= <date and time>.sav aus Documents\My Games\Avatar\Saved Games. Verdiente Punkte und die Punkte beider Seiten im Eroberungsspiel. Schließe zuerst das Spiel.
+
+Game screen: health and the ammunition of each weapon
+= Spielansicht: Gesundheit und die Munition jeder Waffe
+
+save<NN>.sav, autosave<NN>.sav, quicksave<NN>.sav from <install folder>\Saves. Health and the ammunition of each weapon. Close the game first.
+= save<NN>.sav, autosave<NN>.sav, quicksave<NN>.sav aus <install folder>\Saves. Gesundheit und die Munition jeder Waffe. Schließe zuerst das Spiel.
+
+Game screen: coins and finished challenges
+= Spielansicht: Münzen und abgeschlossene Herausforderungen
+
+save.sav from Steam\userdata\<account>\307590\remote. Coins and finished challenges. Close the game first.
+= save.sav aus Steam\userdata\<account>\307590\remote. Münzen und abgeschlossene Herausforderungen. Schließe zuerst das Spiel.
+
+Game screen: experience, and the unlocked levels and gold skulls of the campaign
+= Spielansicht: Erfahrung sowie die freigeschalteten Level und goldenen Schädel der Kampagne
+
+campaign.opt from %USERPROFILE%\Saved Games\SkullsOfTheShogun. Experience, and the unlocked levels and gold skulls of the campaign. Close the game first.
+= campaign.opt aus %USERPROFILE%\Saved Games\SkullsOfTheShogun. Erfahrung sowie die freigeschalteten Level und goldenen Schädel der Kampagne. Schließe zuerst das Spiel.
+
+Game screen: hidden characters, best scores, and the hit and cancel records
+= Spielansicht: versteckte Figuren, Bestwerte sowie die Treffer- und Cancel-Rekorde
+
+PROGRESS.BIN from Steam\userdata\<account>\222940\remote\KOFXIII. Hidden characters, best scores, and the hit and cancel records. Close the game first.
+= PROGRESS.BIN aus Steam\userdata\<account>\222940\remote\KOFXIII. Versteckte Figuren, Bestwerte sowie die Treffer- und Cancel-Rekorde. Schließe zuerst das Spiel.
+
+Game screen: the gods and trait cards you can pick for a new game
+= Spielansicht: die Götter und Merkmalskarten, die für ein neues Spiel wählbar sind
+
+PlayerProfile.ppsav from <install folder>\Thea2_Data\Profiles\<number>. The gods and trait cards you can pick for a new game. Close the game first.
+= PlayerProfile.ppsav aus <install folder>\Thea2_Data\Profiles\<number>. Die Götter und Merkmalskarten, die für ein neues Spiel wählbar sind. Schließe zuerst das Spiel.
+
+Game screen: Zorro Points
+= Spielansicht: Zorro-Punkte
+
+Slot<number>ZpSave.dat from %USERPROFILE%\AppData\LocalLow\BKOM Studios\Zorro The Chronicles. Zorro Points. Close the game first.
+= Slot<number>ZpSave.dat aus %USERPROFILE%\AppData\LocalLow\BKOM Studios\Zorro The Chronicles. Zorro-Punkte. Schließe zuerst das Spiel.
+
+Hidden characters
+= Versteckte Figuren
+
+Straight wins
+= Siege ohne Rundenverlust
+
+Special move hits
+= Treffer mit Spezialattacken
+
+Desperation move hits
+= Treffer mit Desperation-Attacken
+
+Desperation move finishes
+= Siege mit Desperation-Attacken
+
+EX special move hits
+= Treffer mit EX-Spezialattacken
+
+EX desperation move hits
+= Treffer mit EX-Desperation-Attacken
+
+NEOMAX hits
+= NEOMAX-Treffer
+
+NEOMAX finishes
+= NEOMAX-Siege
+
+Drive cancels
+= Drive Cancels
+
+Super cancels
+= Super Cancels
+
+HD cancels
+= HD Cancels
+
+MAX cancels
+= MAX Cancels
+
+Target actions done
+= Erfüllte Zielaktionen
+
+Trait cards
+= Merkmalskarten
+
+New points
+= Neue Punkte
+
+Gold skull 1
+= Goldener Schädel 1
+
+Gold skull 2
+= Goldener Schädel 2
+
+Gold skull 3
+= Goldener Schädel 3
+
+Challenge mode unlocked
+= Herausforderungsmodus freigeschaltet
+
+Zorro Points
+= Zorro-Punkte
+
+No. {0}
+= Nr. {0}
+
+Side {0}
+= Seite {0}
+
+Weapon {0}
+= Waffe {0}
+
+Area {0}
+= Gebiet {0}
+
+Challenge 1
+= Herausforderung 1
+
+Challenge 2
+= Herausforderung 2
+
+Challenge 3
+= Herausforderung 3
+
+Challenge 4
+= Herausforderung 4
+
+Challenge 5
+= Herausforderung 5
+
+Challenge 6
+= Herausforderung 6
+
+Challenge 7
+= Herausforderung 7
+
+Challenge 8
+= Herausforderung 8
+
+Challenge 9
+= Herausforderung 9
+
+Challenge 10
+= Herausforderung 10
+
+Challenge 11
+= Herausforderung 11
+
+Challenge 12
+= Herausforderung 12
+
+Challenge 13
+= Herausforderung 13
+
+Challenge 14
+= Herausforderung 14
+
+Challenge 15
+= Herausforderung 15
+
+Challenge 16
+= Herausforderung 16
+
+Challenge 17
+= Herausforderung 17
+
+Challenge 18
+= Herausforderung 18
+
+Challenge 19
+= Herausforderung 19
+
+Challenge 20
+= Herausforderung 20
+
+Challenge 21
+= Herausforderung 21
+
+Challenge 22
+= Herausforderung 22
+
+Challenge 23
+= Herausforderung 23
+
+Challenge 24
+= Herausforderung 24
+
+Challenge 25
+= Herausforderung 25
+
+Challenge 26
+= Herausforderung 26
+
+Challenge 27
+= Herausforderung 27
+
+Challenge 28
+= Herausforderung 28
+
+Challenge 29
+= Herausforderung 29
+
+Challenge 30
+= Herausforderung 30
+
+Arena
+= Arena

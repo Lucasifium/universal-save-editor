@@ -73618,3 +73618,225 @@ The .cache files of a save, in %USERPROFILE%\AppData\LocalLow\guigugame\guigubah
 
 Game screen: spirit stones, health, energy and mood with their maximums, attack, defence, luck, comprehension, charm and reputation of your cultivator
 = Oyun ekranı: ruh taşları, sağlık, enerji ve ruh hali ile azami değerleri, yetiştiricinizin saldırı, savunma, şans, kavrayış, çekicilik ve ün değerleri
+
+Game screen: the levels you can play
+= Oyun ekranı: oynanabilen bölümler
+
+AVAutoSave from Steam\userdata\<account>\400360\remote. The levels you can play. Close the game first.
+= Steam\userdata\<account>\400360\remote klasöründeki AVAutoSave. Oynanabilen bölümler. Önce oyunu kapatın.
+
+Game screen: skill levels, and the stars, high score and progress of each area
+= Oyun ekranı: yetenek seviyeleri ile her bölgenin yıldızları, en yüksek puanı ve ilerlemesi
+
+BBSaveData from %USERPROFILE%\AppData\LocalLow\co_jp_taito\BUBBLE_BOBBLE_4_FRIENDS\BBSave. Skill levels, and the stars, high score and progress of each area. Skills and stars go up to 3. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\co_jp_taito\BUBBLE_BOBBLE_4_FRIENDS\BBSave klasöründeki BBSaveData. Yetenek seviyeleri ile her bölgenin yıldızları, en yüksek puanı ve ilerlemesi. Yetenekler ve yıldızlar en fazla 3 olur. Önce oyunu kapatın.
+
+Game screen: points earned and the points of both sides in the conquest game
+= Oyun ekranı: kazanılan puanlar ve fetih oyununda iki tarafın puanları
+
+<date and time>.sav from Documents\My Games\Avatar\Saved Games. Points earned and the points of both sides in the conquest game. Close the game first.
+= Documents\My Games\Avatar\Saved Games klasöründeki <date and time>.sav. Kazanılan puanlar ve fetih oyununda iki tarafın puanları. Önce oyunu kapatın.
+
+Game screen: health and the ammunition of each weapon
+= Oyun ekranı: sağlık ve her silahın cephanesi
+
+save<NN>.sav, autosave<NN>.sav, quicksave<NN>.sav from <install folder>\Saves. Health and the ammunition of each weapon. Close the game first.
+= <install folder>\Saves klasöründeki save<NN>.sav, autosave<NN>.sav, quicksave<NN>.sav. Sağlık ve her silahın cephanesi. Önce oyunu kapatın.
+
+Game screen: coins and finished challenges
+= Oyun ekranı: altınlar ve tamamlanan meydan okumalar
+
+save.sav from Steam\userdata\<account>\307590\remote. Coins and finished challenges. Close the game first.
+= Steam\userdata\<account>\307590\remote klasöründeki save.sav. Altınlar ve tamamlanan meydan okumalar. Önce oyunu kapatın.
+
+Game screen: experience, and the unlocked levels and gold skulls of the campaign
+= Oyun ekranı: deneyim ile seferin açık bölümleri ve altın kafatasları
+
+campaign.opt from %USERPROFILE%\Saved Games\SkullsOfTheShogun. Experience, and the unlocked levels and gold skulls of the campaign. Close the game first.
+= %USERPROFILE%\Saved Games\SkullsOfTheShogun klasöründeki campaign.opt. Deneyim ile seferin açık bölümleri ve altın kafatasları. Önce oyunu kapatın.
+
+Game screen: hidden characters, best scores, and the hit and cancel records
+= Oyun ekranı: gizli karakterler, en iyi puanlar ile vuruş ve iptal rekorları
+
+PROGRESS.BIN from Steam\userdata\<account>\222940\remote\KOFXIII. Hidden characters, best scores, and the hit and cancel records. Close the game first.
+= Steam\userdata\<account>\222940\remote\KOFXIII klasöründeki PROGRESS.BIN. Gizli karakterler, en iyi puanlar ile vuruş ve iptal rekorları. Önce oyunu kapatın.
+
+Game screen: the gods and trait cards you can pick for a new game
+= Oyun ekranı: yeni oyunda seçilebilen tanrılar ve özellik kartları
+
+PlayerProfile.ppsav from <install folder>\Thea2_Data\Profiles\<number>. The gods and trait cards you can pick for a new game. Close the game first.
+= <install folder>\Thea2_Data\Profiles\<number> klasöründeki PlayerProfile.ppsav. Yeni oyunda seçilebilen tanrılar ve özellik kartları. Önce oyunu kapatın.
+
+Game screen: Zorro Points
+= Oyun ekranı: Zorro Puanları
+
+Slot<number>ZpSave.dat from %USERPROFILE%\AppData\LocalLow\BKOM Studios\Zorro The Chronicles. Zorro Points. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\BKOM Studios\Zorro The Chronicles klasöründeki Slot<number>ZpSave.dat. Zorro Puanları. Önce oyunu kapatın.
+
+Hidden characters
+= Gizli karakterler
+
+Straight wins
+= Raunt kaybetmeden galibiyetler
+
+Special move hits
+= Özel hareket vuruşları
+
+Desperation move hits
+= Çaresizlik hareketi vuruşları
+
+Desperation move finishes
+= Çaresizlik hareketiyle bitirişler
+
+EX special move hits
+= EX özel hareket vuruşları
+
+EX desperation move hits
+= EX çaresizlik hareketi vuruşları
+
+NEOMAX hits
+= NEOMAX vuruşları
+
+NEOMAX finishes
+= NEOMAX bitirişleri
+
+Drive cancels
+= Drive Cancel sayısı
+
+Super cancels
+= Super Cancel sayısı
+
+HD cancels
+= HD Cancel sayısı
+
+MAX cancels
+= MAX Cancel sayısı
+
+Target actions done
+= Yapılan hedef eylemler
+
+Trait cards
+= Özellik kartları
+
+New points
+= Yeni puanlar
+
+Gold skull 1
+= Altın kafatası 1
+
+Gold skull 2
+= Altın kafatası 2
+
+Gold skull 3
+= Altın kafatası 3
+
+Challenge mode unlocked
+= Meydan okuma modu açık
+
+Zorro Points
+= Zorro Puanları
+
+No. {0}
+= No. {0}
+
+Side {0}
+= Taraf {0}
+
+Weapon {0}
+= Silah {0}
+
+Area {0}
+= Bölge {0}
+
+Challenge 1
+= Meydan okuma 1
+
+Challenge 2
+= Meydan okuma 2
+
+Challenge 3
+= Meydan okuma 3
+
+Challenge 4
+= Meydan okuma 4
+
+Challenge 5
+= Meydan okuma 5
+
+Challenge 6
+= Meydan okuma 6
+
+Challenge 7
+= Meydan okuma 7
+
+Challenge 8
+= Meydan okuma 8
+
+Challenge 9
+= Meydan okuma 9
+
+Challenge 10
+= Meydan okuma 10
+
+Challenge 11
+= Meydan okuma 11
+
+Challenge 12
+= Meydan okuma 12
+
+Challenge 13
+= Meydan okuma 13
+
+Challenge 14
+= Meydan okuma 14
+
+Challenge 15
+= Meydan okuma 15
+
+Challenge 16
+= Meydan okuma 16
+
+Challenge 17
+= Meydan okuma 17
+
+Challenge 18
+= Meydan okuma 18
+
+Challenge 19
+= Meydan okuma 19
+
+Challenge 20
+= Meydan okuma 20
+
+Challenge 21
+= Meydan okuma 21
+
+Challenge 22
+= Meydan okuma 22
+
+Challenge 23
+= Meydan okuma 23
+
+Challenge 24
+= Meydan okuma 24
+
+Challenge 25
+= Meydan okuma 25
+
+Challenge 26
+= Meydan okuma 26
+
+Challenge 27
+= Meydan okuma 27
+
+Challenge 28
+= Meydan okuma 28
+
+Challenge 29
+= Meydan okuma 29
+
+Challenge 30
+= Meydan okuma 30
+
+Arena
+= Arena

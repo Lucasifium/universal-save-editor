@@ -2,6 +2,16 @@
 
 ## Unreleased
 
+- Adam's Venture: Origins: a screen for the levels you can play.
+- Bubble Bobble 4 Friends: a screen for skill levels and the progress of each area.
+- James Cameron's Avatar: The Game: a screen for points earned and conquest points.
+- Operation Matriarchy: a screen for health and ammunition.
+- Penariums: a screen for coins and challenges.
+- Skulls of the Shogun: a screen for experience, levels and gold skulls.
+- The King of Fighters XIII: a screen for hidden characters, best scores and records.
+- Thea 2: The Shattering: a screen for the gods and trait cards open for a new game.
+- UK Truck Simulator: a screen for money, reputation, trucks, garages and cities.
+- Zorro The Chronicles: a screen for Zorro Points.
 - Company of Heroes: a screen for squad veterancy.
 - SteamWorld Dig: a screen for experience, orbs, depth and deaths.
 - Battletoads: a screen for difficulty and the score, grade and time of each level.

@@ -1,0 +1,35 @@
+name = "Adam's Venture: Origins"
+tab = "Levels"
+accent = [150, 120, 70]
+markers = ["/Unlocks/unlockedIds", "/LastCheckpoint/levelID", "/AchievementProgress"]
+subtitle = '''AVAutoSave from Steam\userdata\<account>\400360\remote. The levels you can play. Close the game first.'''
+tiles = []
+
+[[lists]]
+title = "Levels"
+path = "/Unlocks/unlockedIds"
+shape = "ids"
+free = ["LEVEL_Oxford", "LEVEL_Oxford_Dungeon", "LEVEL_Luz_Road", "LEVEL_Luz Town", "LEVEL_Church", "LEVEL_Gate", "LEVEL_Eden_environment_puzzles_01", "LEVEL_Faith_hope_love", "LEVEL_Leap_of_faith", "LEVEL_Light_Puzzle", "LEVEL_Noise_Puzzle", "LEVEL_Music_Puzzle", "LEVEL_Eden", "LEVEL_Airport", "LEVEL_Jerusalem", "LEVEL_Excavation", "LEVEL_Temple", "LEVEL_Throne_Room", "LEVEL_Mine", "LEVEL_Ending", "LEVEL_The_End"]
+names = [
+    ["LEVEL_Oxford", "Oxford"],
+    ["LEVEL_Oxford_Dungeon", "Oxford dungeon"],
+    ["LEVEL_Luz_Road", "Road to Luz"],
+    ["LEVEL_Luz Town", "Luz town"],
+    ["LEVEL_Church", "Church"],
+    ["LEVEL_Gate", "Gate"],
+    ["LEVEL_Eden_environment_puzzles_01", "Eden puzzles"],
+    ["LEVEL_Faith_hope_love", "Faith, hope and love"],
+    ["LEVEL_Leap_of_faith", "Leap of faith"],
+    ["LEVEL_Light_Puzzle", "Light Puzzle"],
+    ["LEVEL_Noise_Puzzle", "Noise Puzzle"],
+    ["LEVEL_Music_Puzzle", "Music Puzzle"],
+    ["LEVEL_Eden", "Eden"],
+    ["LEVEL_Airport", "Airport"],
+    ["LEVEL_Jerusalem", "Jerusalem"],
+    ["LEVEL_Excavation", "Excavation"],
+    ["LEVEL_Temple", "Temple"],
+    ["LEVEL_Throne_Room", "Throne Room"],
+    ["LEVEL_Mine", "Mine"],
+    ["LEVEL_Ending", "Ending"],
+    ["LEVEL_The_End", "The End"],
+]
