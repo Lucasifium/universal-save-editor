@@ -1,12 +1,12 @@
 //! Final Fantasy VIII on PC (2000 release and the 2019 Remastered): a save file is a 4-byte
-//! little-endian length followed by that many bytes of LZSS (4 KiB ring buffer starting at
-//! 0xFEE, a flag byte per eight items, a literal or a 12-bit position plus 4-bit length of
-//! 3..=18). Unpacked it is the same 8 KiB block the PlayStation version keeps, so the
-//! PlayStation screen reads it (offsets follow the MIT editor in THIRD_PARTY_NOTICES.md).
+//! little-endian length followed by that many bytes of LZSS (`lzss.rs`). Unpacked it is the same
+//! 8 KiB block the PlayStation version keeps, so the PlayStation screen reads it (offsets follow
+//! the MIT editor in THIRD_PARTY_NOTICES.md).
 
 use std::sync::Arc;
 
 const BLOCK: usize = 0x2000;
+const RING_START: usize = 0xfee;
 
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub struct Packed {
@@ -23,82 +23,11 @@ pub fn unpack(d: &[u8]) -> Option<Vec<u8>> {
     if !maybe(d) {
         return None;
     }
-    let s = &d[4..];
-    let mut ring = [0u8; 4096];
-    let mut w = 0xfeeusize;
-    let mut out = Vec::with_capacity(BLOCK);
-    let mut i = 0;
-    while i < s.len() && out.len() < BLOCK {
-        let flags = s[i];
-        i += 1;
-        for bit in 0..8 {
-            if i >= s.len() || out.len() >= BLOCK {
-                break;
-            }
-            if flags >> bit & 1 == 1 {
-                let c = s[i];
-                i += 1;
-                out.push(c);
-                ring[w] = c;
-                w = (w + 1) & 4095;
-            } else {
-                if i + 1 >= s.len() {
-                    return None;
-                }
-                let (a, b) = (s[i] as usize, s[i + 1] as usize);
-                i += 2;
-                let pos = a | ((b & 0xf0) << 4);
-                for j in 0..(b & 0xf) + 3 {
-                    let c = ring[(pos + j) & 4095];
-                    out.push(c);
-                    ring[w] = c;
-                    w = (w + 1) & 4095;
-                }
-            }
-        }
-    }
-    (out.len() == BLOCK).then_some(out)
+    super::lzss::unpack(&d[4..], BLOCK, RING_START)
 }
 
-/// Packs with a greedy match search over the last 4 KiB (matches stay inside bytes already written).
 pub fn pack(data: &[u8]) -> Vec<u8> {
-    let mut body = Vec::new();
-    let mut i = 0;
-    while i < data.len() {
-        let at = body.len();
-        body.push(0);
-        let mut flags = 0u8;
-        for bit in 0..8 {
-            if i >= data.len() {
-                break;
-            }
-            let (mut best, mut at_pos) = (0usize, 0usize);
-            for p in i.saturating_sub(4095)..i {
-                let mut n = 0;
-                while n < 18 && i + n < data.len() && data[p + n] == data[i + n] {
-                    n += 1;
-                }
-                if n > best {
-                    best = n;
-                    at_pos = p;
-                    if n == 18 {
-                        break;
-                    }
-                }
-            }
-            if best >= 3 {
-                let ring = (at_pos + 0xfee) & 4095;
-                body.push(ring as u8);
-                body.push((((ring >> 4) & 0xf0) | (best - 3)) as u8);
-                i += best;
-            } else {
-                flags |= 1 << bit;
-                body.push(data[i]);
-                i += 1;
-            }
-        }
-        body[at] = flags;
-    }
+    let body = super::lzss::pack(data, RING_START);
     let mut out = (body.len() as u32).to_le_bytes().to_vec();
     out.extend(body);
     out

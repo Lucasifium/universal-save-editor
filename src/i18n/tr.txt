@@ -76899,6 +76899,57 @@ Game screen: money and items
 Game screen: toilet paper and premium coins
 = Oyun ekranı: tuvalet kağıdı ve premium para
 
+Game screen: the player's name, the campaign difficulty, and the best score and number of plays of every mission
+= Oyun ekranı: oyuncunun adı, sefer zorluğu ve her görevin en iyi puanı ile oynanma sayısı
+
+Game screen: money, the driver's name, and the scores of every event
+= Oyun ekranı: para, sürücünün adı ve her etkinliğin puanları
+
+Game screen: gold, and the experience, health and attributes of the hero and every companion
+= Oyun ekranı: altın ve kahraman ile tüm yoldaşların deneyimi, sağlığı ve nitelikleri
+
+Game screen: money, items, and every character's health and magic
+= Oyun ekranı: para, eşyalar ve her karakterin sağlığı ile büyüsü
+
+The player file in Documents\\Battlestations-Pacific\\save. IJN missions are the Japanese campaign, USN missions the American one. Close the game first.
+= Documents\\Battlestations-Pacific\\save içindeki player dosyası. IJN görevleri Japon seferi, USN görevleri Amerikan seferidir. Önce oyunu kapatın.
+
+0000000N.prfl in Documents\\My Games\\Clutch\\profiles. Close the game first.
+= Documents\\My Games\\Clutch\\profiles içindeki 0000000N.prfl. Önce oyunu kapatın.
+
+slot0_<number> in Steam\\userdata\\<account>\\325600\\remote. Close the game first.
+= Steam\\userdata\\<account>\\325600\\remote içindeki slot0_<number>. Önce oyunu kapatın.
+
+saveNN.pak in the game's save folder. The money and items of the party you are playing, and everyone's health and magic. Close the game first.
+= Oyunun kayıt klasöründeki saveNN.pak. Oynadığınız grubun parası ve eşyaları ile herkesin sağlığı ve büyüsü. Önce oyunu kapatın.
+
+Judgment
+= Muhakeme
+
+Other parties
+= Diğer gruplar
+
+party {0}
+= grup {0}
+
+Facility materials
+= Tesis malzemeleri
+
+Weapon materials
+= Silah malzemeleri
+
+Weapon compatibility
+= Silah uyumu
+
+Dive
+= Dalış
+
+Shadow Sprint
+= Gölge koşusu
+
+save.dat in Documents\\TecmoKoei\\Dynasty Warriors 8\\Savedata. Close the game first.
+= Documents\\TecmoKoei\\Dynasty Warriors 8\\Savedata içindeki save.dat. Önce oyunu kapatın.
+
 Close the emulator first. Health is in eighths of a heart, so 24 is three hearts. Only the first file is shown. The save is kept twice in the file; both copies and the file's check are written.
 = Önce emülatörü kapatın. Can, kalbin sekizde biri cinsindendir; yani 24 üç kalptir. Yalnızca ilk dosya gösterilir. Kayıt dosyada iki kez bulunur; iki kopya ve dosyanın sağlama toplamı yazılır.
 

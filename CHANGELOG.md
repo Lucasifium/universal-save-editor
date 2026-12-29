@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- New game: Battlestations: Pacific (difficulty, and the best score of every mission).
+- New game: Clutch (money).
+- New game: Sword Coast Legends (gold, and the experience, health and attributes of the hero and companions).
+- New game: Wind Fantasy 2 aLIVE (money, items, health and magic).
+- Dynasty Warriors 8: Xtreme Legends: saves of another PC release open too.
 - New game: The Legend of Zelda: A Link to the Past & Four Swords for Game Boy Advance (hearts, magic, rupees, bombs, arrows and items).
 - New game: Tales from the Borderlands (Fiona's money and items, and what happened in each episode).
 - New game: The Wolf Among Us (what happened in each episode).

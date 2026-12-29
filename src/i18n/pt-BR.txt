@@ -76901,6 +76901,57 @@ Game screen: money and items
 Game screen: toilet paper and premium coins
 = Tela do jogo: papel higiênico e moedas premium
 
+Game screen: the player's name, the campaign difficulty, and the best score and number of plays of every mission
+= Tela do jogo: o nome do jogador, a dificuldade da campanha e a melhor pontuação e o número de partidas de cada missão
+
+Game screen: money, the driver's name, and the scores of every event
+= Tela do jogo: dinheiro, o nome do motorista e as pontuações de cada evento
+
+Game screen: gold, and the experience, health and attributes of the hero and every companion
+= Tela do jogo: ouro, e a experiência, a saúde e os atributos do herói e de cada companheiro
+
+Game screen: money, items, and every character's health and magic
+= Tela do jogo: dinheiro, itens e a saúde e a magia de cada personagem
+
+The player file in Documents\\Battlestations-Pacific\\save. IJN missions are the Japanese campaign, USN missions the American one. Close the game first.
+= O arquivo player em Documents\\Battlestations-Pacific\\save. As missões IJN são a campanha japonesa e as USN, a americana. Feche o jogo primeiro.
+
+0000000N.prfl in Documents\\My Games\\Clutch\\profiles. Close the game first.
+= 0000000N.prfl em Documents\\My Games\\Clutch\\profiles. Feche o jogo primeiro.
+
+slot0_<number> in Steam\\userdata\\<account>\\325600\\remote. Close the game first.
+= slot0_<number> em Steam\\userdata\\<account>\\325600\\remote. Feche o jogo primeiro.
+
+saveNN.pak in the game's save folder. The money and items of the party you are playing, and everyone's health and magic. Close the game first.
+= saveNN.pak na pasta de saves do jogo. O dinheiro e os itens do grupo com que você joga, e a saúde e a magia de todos. Feche o jogo primeiro.
+
+Judgment
+= Julgamento
+
+Other parties
+= Outros grupos
+
+party {0}
+= grupo {0}
+
+Facility materials
+= Materiais de instalações
+
+Weapon materials
+= Materiais de armas
+
+Weapon compatibility
+= Compatibilidade com armas
+
+Dive
+= Mergulho
+
+Shadow Sprint
+= Corrida sombria
+
+save.dat in Documents\\TecmoKoei\\Dynasty Warriors 8\\Savedata. Close the game first.
+= save.dat em Documents\\TecmoKoei\\Dynasty Warriors 8\\Savedata. Feche o jogo primeiro.
+
 Close the emulator first. Health is in eighths of a heart, so 24 is three hearts. Only the first file is shown. The save is kept twice in the file; both copies and the file's check are written.
 = Feche o emulador primeiro. A vida é contada em oitavos de coração, então 24 são três corações. Só o primeiro arquivo é mostrado. O save fica duas vezes no arquivo; as duas cópias e o checksum do arquivo são gravados.
 
