@@ -3,8 +3,6 @@
 !is|0|1800000000000000
 !le|182c|u16|999|8|11
 !le|18c4|u16|999|8|4
-!le|1830|u8|1|8|11
-!le|18c8|u8|1|8|4
 Items>Searing Torch|182c|u16|0..999
 Items>Exp Charm S|1834|u16|0..999
 Items>Exp Charm M|183c|u16|0..999

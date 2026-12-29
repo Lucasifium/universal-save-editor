@@ -79686,7 +79686,7 @@ save.bin (title id 0100C3300D8C4000)
 = save.bin (title id 0100C3300D8C4000)
 
 save0.bin and up (79,384 bytes)
-= save0.bin et suivants (79 384 octets)
+= save0.bin et suivants (79 384 octets)
 
 save_1.bin and up (title id 0100A9400C9C2000)
 = save_1.bin et suivants (title id 0100A9400C9C2000)

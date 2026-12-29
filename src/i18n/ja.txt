@@ -79681,7 +79681,7 @@ backup_slot1.dat (title id 0100DDD0085A4000)
 = backup_slot1.dat (title id 0100DDD0085A4000)
 
 gamedata on Switch (title id 010072000BD32000), gamedata0000.sav on PS Vita
-= gamedata（Switch） (title id 010072000BD32000)、gamedata0000.sav（PS Vita）
+= Switch版は gamedata (title id 010072000BD32000)、PS Vita版は gamedata0000.sav
 
 playerprefs/intmap (title id 0100A7F002830000)
 = playerprefs/intmap (title id 0100A7F002830000)

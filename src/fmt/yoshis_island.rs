@@ -244,6 +244,7 @@ mod tests {
         assert_eq!(out[0x7C00..0x7C68], out[0x7D38..0x7DA0]);
         assert!((0..6).map(snes_at).all(|(at, check)| snes_check(&out, at) == half(&out, check)));
         assert_eq!(*opened(&out).view, *t.view);
+        crate::edit_fuzz::edits_hold("sample", &d, 30);
     }
 
     #[test]
@@ -271,6 +272,7 @@ mod tests {
         assert!((0..6).all(|i| gba_at(&plain, i).is_some()));
         assert_eq!((half(&plain, 0x106), half(&plain, 0x286)), (999, 999));
         assert_eq!(*opened(&out).view, *t.view);
+        crate::edit_fuzz::edits_hold("sample", &d, 30);
     }
 
     #[test]
@@ -292,5 +294,6 @@ mod tests {
         let out = t.to_bytes().unwrap();
         assert_eq!((out[3 * DS_RECORD + 0x3C], out[2 * DS_RECORD + 0x3C]), (1, 101));
         assert_eq!(*opened(&out).view, *t.view);
+        crate::edit_fuzz::edits_hold("sample", &d, 30);
     }
 }

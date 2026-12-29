@@ -39,7 +39,7 @@ pub fn parse_touryst(d: &[u8]) -> Result<TreeDoc, String> {
 
 /// Each character's name in the save.
 const TURTLES: [(&str, &str); 7] =
-    [("Leo", "Leonardo"), ("Michelangelo", "Michelangelo"), ("Raphael", "Raphael"), ("Donatello", "Donatello"), ("April", "April O'Neil"), ("Splinter", "Master Splinter"), ("CaseyN", "Casey Jones")];
+    [("Leo", "Leonardo"), ("Michelangelo", "Michelangelo"), ("Raphael", "Raphael"), ("Donatello", "Donatello"), ("April", "April O'Neil"), ("Splinter", "Master Splinter"), ("Casey", "Casey Jones")];
 const TMNT_HEAD: &[u8] = b"\x0b\0\0\0\x02\0\0\0\x1e\0\0\0\x0dSpecialReport";
 
 /// Where the numbers of every character start: points, a zero, the power level and two flags.
@@ -100,13 +100,15 @@ fn wulverblade(d: &[u8]) -> Option<Vec<(&str, usize)>> {
     for _ in 0..le32_or_0(d, 8) {
         let len = usize::from(*d.get(at + 4)?);
         let value = at + 5 + len;
-        let name = std::str::from_utf8(d.get(at + 5..value)?).ok()?.strip_prefix(PROFILE)?;
+        let name = std::str::from_utf8(d.get(at + 5..value)?).ok()?;
         let size = match le32_or_0(d, at) {
             0 | 1 => 4,
             2 if *d.get(value)? < 2 => {
-                out.push((name, value));
+                out.extend(name.strip_prefix(PROFILE).map(|name| (name, value)));
                 1
             }
+            // A text, such as the time it was written.
+            3 => 1 + usize::from(*d.get(value)?),
             _ => return None,
         };
         at = value + size;
@@ -161,12 +163,20 @@ pub fn parse_tangledeep(d: &[u8]) -> Result<TreeDoc, String> {
     let raw = tangledeep(d).ok_or("not a Tangledeep save")?;
     let mut t = TextValues::new(raw);
     t.inside(d, |file, text| {
-        // The zeros behind the text make up for a longer or shorter number.
         let Some(end) = memchr::memmem::rfind(text, b"</DOCUMENT>").map(|i| i + 11) else { return vec![] };
-        let Some(old) = super::counted_texts::counted(file).filter(|r| r.len() >= end) else { return vec![] };
-        let mut out = file.to_vec();
-        out[old.clone()].fill(0);
-        out[old.start..old.start + end].copy_from_slice(&text[..end]);
+        let mut out = vec![];
+        let mut n = end;
+        while n > 0x7F {
+            out.push(n as u8 | 0x80);
+            n >>= 7;
+        }
+        out.push(n as u8);
+        out.extend_from_slice(&text[..end]);
+        // The zeros behind the text make up for a longer or shorter number.
+        if out.len() > file.len() {
+            return vec![];
+        }
+        out.resize(file.len(), 0);
         out
     });
     let end = memchr::memmem::find(raw, b"</hero>").unwrap_or(raw.len());
@@ -227,8 +237,8 @@ mod tests {
 
     #[test]
     fn wulverblade_ticks() {
-        let mut d = [1337u32, 1, 4].iter().flat_map(|n| n.to_le_bytes()).collect::<Vec<u8>>();
-        for (kind, name, value) in [(2u8, "level_4_complete", &[0u8][..]), (0, "TotalKills", &[1, 2, 3, 4]), (1, "volume", &[0; 4]), (2, "weapon_sword_lugus", &[1])] {
+        let mut d = [1337u32, 1, 5].iter().flat_map(|n| n.to_le_bytes()).collect::<Vec<u8>>();
+        for (kind, name, value) in [(2u8, "level_4_complete", &[0u8][..]), (0, "TotalKills", &[1, 2, 3, 4]), (1, "volume", &[0; 4]), (3, "last_write", b"\x03now"), (2, "weapon_sword_lugus", &[1])] {
             d.extend([kind, 0, 0, 0, (PROFILE.len() + name.len()) as u8]);
             d.extend(PROFILE.bytes().chain(name.bytes()));
             d.extend(value);
@@ -246,11 +256,11 @@ mod tests {
     #[test]
     fn tangledeep_money_keeps_the_length() {
         let text = b"<?xml version=\"1.0\" encoding=\"utf-16\"?><DOCUMENT><GameVersion>129</GameVersion><hero><displayname>A</displayname><money>5</money><herojobs><jp>92.5</jp><jpspent>2</jpspent><jp>0.25</jp></herojobs><sts><lv>3</lv></sts></hero></DOCUMENT>";
-        let mut d = vec![0xAC, 0x02];
+        let mut d = vec![text.len() as u8 | 0x80, (text.len() >> 7) as u8];
         d.extend(text);
         d.resize(700, 0);
         let out = hold(TANGLEDEEP, &d, "/Hero/Money", 40_000);
-        assert!(out.len() == 700 && out[..2] == d[..2] && memchr::memmem::find(&out, b"<money>40000</money>").is_some());
+        assert!(out.len() == 700 && out[0] == d[0] + 4 && memchr::memmem::find(&out, b"<money>40000</money>").is_some());
         let doc = parse_tangledeep(&out).unwrap();
         assert_eq!((doc.view.pointer("/Hero/Level"), doc.view.pointer("/Job Points/Floramancer")), (Some(&3.into()), Some(&0.25.into())));
     }
