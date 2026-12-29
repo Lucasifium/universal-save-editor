@@ -1,0 +1,39 @@
+name = "Cruis'n Blast (Switch)"
+tab = "Garage"
+accent = [220, 60, 130]
+markers = ["/cashMoneyBank", "/nitroBank", "/unlockData/carUnlocks"]
+subtitle = '''Close the emulator first.'''
+
+[[sections]]
+title = "Cash"
+rows = [
+    ["Player 1", "/cashMoneyBank/0"],
+    ["Player 2", "/cashMoneyBank/1"],
+    ["Player 3", "/cashMoneyBank/2"],
+    ["Player 4", "/cashMoneyBank/3"],
+]
+
+[[sections]]
+title = "Nitro"
+rows = [
+    ["Player 1", "/nitroBank/0"],
+    ["Player 2", "/nitroBank/1"],
+    ["Player 3", "/nitroBank/2"],
+    ["Player 4", "/nitroBank/3"],
+]
+
+[[tables]]
+title = "Cars"
+path = "/unlockData/carUnlocks"
+cols = [["Experience", "/carXp"], ["Unlocked", "/car_Unlocked"], ["Bought", "/car_Purchased"]]
+names = [
+    ["#", "Car {0}"],
+]
+
+[[tables]]
+title = "Tracks"
+path = "/tracks"
+cols = [["Key 1", "/trackSecretsFound/0"], ["Key 2", "/trackSecretsFound/1"], ["Key 3", "/trackSecretsFound/2"]]
+names = [
+    ["#", "Track {0}"],
+]

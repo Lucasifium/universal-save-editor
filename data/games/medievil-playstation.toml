@@ -1,0 +1,25 @@
+name = "MediEvil (PlayStation)"
+tab = "Dan"
+accent = [90, 120, 80]
+kind = "MediEvil (PlayStation) save"
+markers = ["/Dan/Gold", "/Weapons/Longbow arrows"]
+subtitle = "A PlayStation save, on a memory card or exported as a single file. You can change gold, health, weapons and shields."
+tiles = [
+    ["Gold", "/Dan/Gold"],
+    ["Health", "/Dan/Health"],
+]
+
+[[sections]]
+title = "Dan"
+rows = [
+    ["Gold", "/Dan/Gold"],
+    ["Health", "/Dan/Health"],
+    ["Health in life bottles", "/Dan/Health in life bottles"],
+    ["Room in life bottles", "/Dan/Room in life bottles"],
+]
+
+[[tables]]
+title = "Weapons and shields"
+path = "/Weapons"
+name = []
+cols = [["Amount", ""]]

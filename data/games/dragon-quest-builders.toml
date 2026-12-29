@@ -1,0 +1,31 @@
+name = "Dragon Quest Builders"
+tab = "Builder"
+accent = [110, 160, 70]
+kind = "Dragon Quest Builders save"
+markers = ["/Builder/Max HP"]
+subtitle = '''Close the emulator first.'''
+
+[[sections]]
+title = "Builder"
+rows = [
+    ["HP", "/Builder/HP"],
+    ["Max HP", "/Builder/Max HP"],
+    ["Attack", "/Builder/Attack"],
+    ["Defence", "/Builder/Defence"],
+]
+
+[[tables]]
+title = "Bag"
+path = "/Bag"
+cols = [["Item number", "/Item number"], ["Count", "/Count"]]
+names = [
+    ["#", "Slot {0}"],
+]
+
+[[tables]]
+title = "Chest"
+path = "/Chest"
+cols = [["Item number", "/Item number"], ["Count", "/Count"]]
+names = [
+    ["#", "Slot {0}"],
+]

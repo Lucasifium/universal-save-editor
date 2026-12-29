@@ -77452,6 +77452,711 @@ Game screen: Ryo
 Game screen: Ryo and medals
 = 게임 화면: 료와 메달
 
+Game screen: JC Denton's credits, skill points and bioelectric energy
+= 게임 화면: JC Denton의 크레딧, 스킬 포인트, 생체 전기 에너지
+
+Boulders cleared
+= 치운 바위
+
+Factor Points
+= 팩터 포인트
+
+Has a bomb
+= 폭탄 보유
+
+Item number
+= 아이템 번호
+
+Little sisters
+= 여동생들
+
+Madness (100 = 1%)
+= 광기(100 = 1%)
+
+Paragon level
+= 정복자 레벨
+
+Red Balloons
+= 빨간 풍선
+
+World 1 east
+= 월드 1 동쪽
+
+World 1 south
+= 월드 1 남쪽
+
+account.dat from a save copied off the console. Normal, Hardcore and seasonal heroes share their currencies in groups of their own. Close the emulator first.
+= 콘솔에서 복사한 저장 파일의 account.dat입니다. 일반, 하드코어, 시즌 영웅은 각각의 그룹에서 화폐를 공유합니다. 먼저 에뮬레이터를 종료하세요.
+
+Group 1
+= 그룹 1
+
+Group 2
+= 그룹 2
+
+Group 3
+= 그룹 3
+
+Group 4
+= 그룹 4
+
+Key 1
+= 열쇠 1
+
+Key 2
+= 열쇠 2
+
+Key 3
+= 열쇠 3
+
+0000.bin and the other numbered saves
+= 0000.bin 및 번호가 붙은 다른 저장 파일
+
+1-10
+= 1-10
+
+1-2
+= 1-2
+
+1-3
+= 1-3
+
+1-4
+= 1-4
+
+1-5
+= 1-5
+
+1-6
+= 1-6
+
+1-7
+= 1-7
+
+1-8
+= 1-8
+
+1-9
+= 1-9
+
+2-1
+= 2-1
+
+2-2
+= 2-2
+
+2-3
+= 2-3
+
+2-4
+= 2-4
+
+2-5
+= 2-5
+
+2-6
+= 2-6
+
+2-7
+= 2-7
+
+2-8
+= 2-8
+
+3-1
+= 3-1
+
+3-2
+= 3-2
+
+3-3
+= 3-3
+
+3-4
+= 3-4
+
+3-5
+= 3-5
+
+3-6
+= 3-6
+
+3-7
+= 3-7
+
+3-8
+= 3-8
+
+4-1
+= 4-1
+
+4-2
+= 4-2
+
+4-3
+= 4-3
+
+4-4
+= 4-4
+
+4-5
+= 4-5
+
+4-6
+= 4-6
+
+4-7
+= 4-7
+
+4-8
+= 4-8
+
+A decrypted PS4 save, or shadPS4\\user\\savedata\\1\\<CUSA id>
+= 복호화한 PS4 저장 파일 또는 shadPS4\\user\\savedata\\1\\<CUSA ID>
+
+Charlotta
+= Charlotta
+
+Faria
+= Faria
+
+Game screen: bananas, Banana Coins and red balloons
+= 게임 화면: 바나나, 바나나 코인, 빨간 풍선
+
+Game screen: cash and nitro of each player, the experience of every car, the cars you own and the keys found on each track
+= 게임 화면: 플레이어별 돈과 니트로, 모든 차의 경험치, 보유한 차, 트랙별로 찾은 열쇠
+
+Game screen: coins, and how many of each thing the backpack and storage hold
+= 게임 화면: 코인과 배낭 및 보관함에 있는 각 물건의 개수
+
+Game screen: each character's level, experience, current HP and SP, the eight stats and mana
+= 게임 화면: 캐릭터별 레벨, 경험치, 현재 HP와 SP, 여덟 가지 능력치, 마나
+
+Game screen: essence, the level, experience and stats of all four fighters, materials and food
+= 게임 화면: 정수, 네 전사의 레벨과 경험치와 능력치, 재료, 음식
+
+Game screen: gilt, health and wrath potions, and the points in every skill Death has learned, for every slot
+= 게임 화면: 금화, 체력 및 분노 물약, 데스가 배운 모든 기술의 포인트(모든 슬롯)
+
+Game screen: gold, Blood Shards, crafting materials and Greater Rift Keystones, apart for normal, Hardcore and seasonal heroes
+= 게임 화면: 금화, 핏빛 파편, 제작 재료, 대균열 쇠돌(일반, 하드코어, 시즌 영웅별)
+
+Game screen: gold, madness, every character's experience and Factor Points, the bonds, and the growth, fullness and madness of the little sisters
+= 게임 화면: 골드, 광기, 캐릭터별 경험치와 팩터 포인트, 유대, 여동생들의 성장과 포만감과 광기
+
+Game screen: gold, the bank, casino tokens, mini medals, and the level, experience and stats of all six characters
+= 게임 화면: 골드, 은행, 카지노 코인, 작은 메달, 여섯 캐릭터의 레벨과 경험치와 능력치
+
+Game screen: money, stamina, the date, the things in the bag, and the affection and stress of your animals
+= 게임 화면: 돈, 체력, 날짜, 가방 속 물건, 동물의 애정도와 스트레스
+
+Game screen: the builder's HP, attack and defence, and how many of each thing the bag and the chest hold
+= 게임 화면: 빌더의 HP와 공격력과 수비력, 가방과 상자에 있는 각 물건의 개수
+
+Game screen: the open levels, the level you are on, the boulders cleared and the play time of every slot
+= 게임 화면: 슬롯별 열린 레벨, 현재 레벨, 치운 바위, 플레이 시간
+
+Game screen: yen, party memory, the ABI, CAM and personality of the party's Digimon, and the items you own
+= 게임 화면: 엔, 파티 메모리, 파티 디지몬의 ABI와 CAM과 성격, 보유한 아이템
+
+Karikaro
+= Karikaro
+
+Laponette
+= Laponette
+
+Minessa
+= Minessa
+
+Slot 1: Skills
+= 슬롯 1: 스킬
+
+Slot 2: Skills
+= 슬롯 2: 스킬
+
+Slot 3: Skills
+= 슬롯 3: 스킬
+
+Slot 4: Skills
+= 슬롯 4: 스킬
+
+save.001 and up
+= save.001 이후 파일
+
+A PlayStation 2 roster, franchise or own team.
+= PlayStation 2의 로스터, 프랜차이즈 또는 직접 만든 팀입니다.
+
+A PlayStation 2 roster or dynasty. The save keeps ratings from 0 to 31.
+= PlayStation 2의 로스터 또는 다이너스티입니다. 세이브의 능력치는 0에서 31까지입니다.
+
+Throw accuracy
+= 패스 정확도
+
+Years pro
+= 프로 연차
+
+Jersey number
+= 등번호
+
+Kick return
+= 킥 리턴
+
+Kickers and punters
+= 키커와 펀터
+
+The PlayStation 2 save of a career. Hidden skaters are listed too.
+= PlayStation 2의 커리어 세이브입니다. 숨겨진 스케이터도 표시됩니다.
+
+Strike
+= 타격
+
+Game screen: lives, Wumpa fruit, and the crystals, gems and relics of every level
+= 게임 화면: 목숨, 움파 열매, 각 레벨의 크리스탈, 젬, 유물
+
+Game screen: the career's cash
+= 게임 화면: 커리어의 돈
+
+Game screen: every player's ratings, age, years pro, jersey number, height and weight in a roster, franchise or own team
+= 게임 화면: 로스터, 프랜차이즈 또는 직접 만든 팀의 모든 선수의 능력치, 나이, 프로 연차, 등번호, 키, 몸무게
+
+Game screen: every player's ratings, year, jersey number, height and weight in a roster or dynasty
+= 게임 화면: 로스터 또는 다이너스티의 모든 선수의 능력치, 학년, 등번호, 키, 몸무게
+
+Game screen: the money of the career, and every skater's stats and points to spend, hidden skaters included
+= 게임 화면: 커리어의 돈과 숨겨진 스케이터를 포함한 모든 스케이터의 능력치와 남은 포인트
+
+Game screen: the level, stats, skill points and stat points of all 18 heroes
+= 게임 화면: 영웅 18명의 레벨, 능력치, 스킬 포인트, 스탯 포인트
+
+Weight (lb)
+= 체중 (lb)
+
+Game screen: items
+= 게임 화면: 아이템
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change items.
+= PlayStation 2 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: 아이템.
+
+Game screen: every officer's stats and points, weapon experience, items, gold, bodyguard points
+= 게임 화면: 모든 무장의 능력치와 포인트, 무기 경험치, 아이템, 골드, 호위병 포인트
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change every officer's stats and points, weapon experience, items, gold, bodyguard points.
+= PlayStation 2 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: 모든 무장의 능력치와 포인트, 무기 경험치, 아이템, 골드, 호위병 포인트.
+
+Game screen: items and stats of the officers you created
+= 게임 화면: 아이템, 직접 만든 무장의 능력치
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change items and stats of the officers you created.
+= PlayStation 2 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: 아이템, 직접 만든 무장의 능력치.
+
+Game screen: every officer's stats and points, items
+= 게임 화면: 모든 무장의 능력치와 포인트, 아이템
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change every officer's stats and points, items.
+= PlayStation 2 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: 모든 무장의 능력치와 포인트, 아이템.
+
+Game screen: money, samurai points, weapon stats, and items
+= 게임 화면: 돈, 사무라이 포인트, 무기 능력치, 아이템
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change money, samurai points, weapon stats, and items.
+= PlayStation 2 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: 돈, 사무라이 포인트, 무기 능력치, 아이템.
+
+Game screen: life and stats, tablets and scrolls
+= 게임 화면: 생명력과 능력치, 석판과 두루마리
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change life and stats, tablets and scrolls.
+= PlayStation 2 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: 생명력과 능력치, 석판과 두루마리.
+
+Game screen: gold, health, weapons and shields
+= 게임 화면: 골드, 체력, 무기와 방패
+
+A PlayStation save, on a memory card or exported as a single file. You can change gold, health, weapons and shields.
+= PlayStation 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: 골드, 체력, 무기와 방패.
+
+Game screen: lives, coins, levels, clue bottles, vaults and time trials
+= 게임 화면: 목숨, 코인, 레벨, 단서 병, 금고와 타임 트라이얼
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change lives, coins, levels, clue bottles, vaults and time trials.
+= PlayStation 2 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: 목숨, 코인, 레벨, 단서 병, 금고와 타임 트라이얼.
+
+Game screen: coins, health and gadget power
+= 게임 화면: 코인, 체력과 도구 에너지
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change coins, health and gadget power.
+= PlayStation 2 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: 코인, 체력과 도구 에너지.
+
+Game screen: coins and challenges
+= 게임 화면: 코인, 도전 과제
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change coins and challenges.
+= PlayStation 2 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: 코인, 도전 과제.
+
+Game screen: gella, every character's level, experience, HP and MP, items
+= 게임 화면: 겔라, 모든 캐릭터의 레벨, 경험치, HP, MP, 아이템
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change gella, every character's level, experience, HP and MP, items.
+= PlayStation 2 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: 겔라, 모든 캐릭터의 레벨, 경험치, HP, MP, 아이템.
+
+Game screen: levels and mission ratings
+= 게임 화면: 레벨, 미션 평가
+
+A PlayStation save, on a memory card or exported as a single file. You can change levels and mission ratings.
+= PlayStation 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: 레벨, 미션 평가.
+
+A PlayStation save, on a memory card or exported as a single file. You can change credits.
+= PlayStation 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: 크레디트.
+
+Game screen: extras, cheats, and unlockables
+= 게임 화면: 특전, 치트, 잠금 해제 요소
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change extras, cheats, and unlockables.
+= PlayStation 2 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: 특전, 치트, 잠금 해제 요소.
+
+Game screen: money, every character's level, experience and stats, items, equipment, magic, mana eggs, skills, skill books
+= 게임 화면: 돈, 모든 캐릭터의 레벨, 경험치, 능력치, 아이템, 장비, 마법, 마나 에그, 스킬, 스킬북
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change money, every character's level, experience and stats, items, equipment, magic, mana eggs, skills, skill books.
+= PlayStation 2 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: 돈, 모든 캐릭터의 레벨, 경험치, 능력치, 아이템, 장비, 마법, 마나 에그, 스킬, 스킬북.
+
+Game screen: ammo of every sub-weapon and enemies defeated
+= 게임 화면: 모든 보조 무기의 탄약, 쓰러뜨린 적
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change ammo of every sub-weapon and enemies defeated.
+= PlayStation 2 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: 모든 보조 무기의 탄약, 쓰러뜨린 적.
+
+Game screen: gil, clan points, the clan's talents, every unit's level and stats, equipment
+= 게임 화면: 길, 클랜 포인트, 클랜의 재능, 모든 유닛의 레벨과 능력치, 장비
+
+The cartridge save, from an emulator. You can change gil, clan points, the clan's talents, every unit's level and stats, equipment.
+= 에뮬레이터의 카트리지 세이브. 바꿀 수 있는 값: 길, 클랜 포인트, 클랜의 재능, 모든 유닛의 레벨과 능력치, 장비.
+
+Game screen: gil, artifacts, materials, food, and designs
+= 게임 화면: 길, 아티팩트, 재료, 음식, 제작법
+
+A GameCube save (.gci). You can change gil, artifacts, materials, food, and designs.
+= GameCube 세이브(.gci). 바꿀 수 있는 값: 길, 아티팩트, 재료, 음식, 제작법.
+
+Game screen: money left to spend, the Crushing difficulty, ammo, and grenades
+= 게임 화면: 쓸 수 있는 돈, 최고 난이도, 탄약, 수류탄
+
+USR-DATA from the save folder, as RPCS3 keeps it. You can change money left to spend, the Crushing difficulty, ammo, and grenades.
+= RPCS3 세이브 폴더의 USR-DATA. 바꿀 수 있는 값: 쓸 수 있는 돈, 최고 난이도, 탄약, 수류탄.
+
+A Dreamcast save (.vms or .dci). You can change gold.
+= 드림캐스트 세이브(.vms 또는 .dci). 바꿀 수 있는 값: 골드.
+
+Game screen: health and VFX gauge, V-Boomerangs and bombs
+= 게임 화면: 체력과 VFX 게이지, V부메랑과 폭탄
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change health and VFX gauge, V-Boomerangs and bombs.
+= PlayStation 2 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: 체력과 VFX 게이지, V부메랑과 폭탄.
+
+Game screen: gold, attribute points, strength, intelligence, dexterity and stamina, health and mana
+= 게임 화면: 골드, 능력치 포인트, 힘, 지능, 민첩, 체력, 생명력과 마나
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change gold, attribute points, strength, intelligence, dexterity and stamina, health and mana.
+= PlayStation 2 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: 골드, 능력치 포인트, 힘, 지능, 민첩, 체력, 생명력과 마나.
+
+Bodyguards
+= 호위병
+
+Created officers
+= 직접 만든 무장
+
+Icol
+= 이콜
+
+Max icol
+= 최대 이콜
+
+Slide
+= 슬라이딩
+
+Charging dash
+= 돌진
+
+Tablets and scrolls
+= 석판과 두루마리
+
+Health in life bottles
+= 생명의 병에 든 체력
+
+Room in life bottles
+= 생명의 병 용량
+
+Weapons and shields
+= 무기와 방패
+
+Lucky horseshoe
+= 행운의 편자
+
+Time trials beaten
+= 완료한 타임 트라이얼
+
+Clue bottles
+= 단서 병
+
+Tide of Terror
+= Tide of Terror
+
+Sunset Snake Eyes
+= Sunset Snake Eyes
+
+Vicious Voodoo
+= Vicious Voodoo
+
+Fire in the Sky
+= Fire in the Sky
+
+The Cold Heart of Hate
+= The Cold Heart of Hate
+
+Gadget power
+= 도구 에너지
+
+Films
+= 영상
+
+Models
+= 모델
+
+Renders
+= 렌더링 이미지
+
+Concept art
+= 콘셉트 아트
+
+Series links
+= 시리즈와의 연결
+
+Outtakes
+= NG 장면
+
+Invincibility
+= 무적
+
+Full missiles
+= 미사일 최대
+
+Wingman options
+= 편대원 옵션
+
+Unlockables
+= 잠금 해제 요소
+
+Mana eggs
+= 마나 에그
+
+Skill books
+= 스킬북
+
+INI
+= INI
+
+Special EXP
+= 필살기 경험치
+
+Magic EXP
+= 마법 경험치
+
+Skill EXP
+= 스킬 경험치
+
+Special, magic and skill levels
+= 필살기, 마법, 스킬 레벨
+
+Jehuty
+= 제후티
+
+Current sub-weapon
+= 현재 보조 무기
+
+Teamwork
+= 팀워크
+
+Slot 1: artifacts
+= 슬롯 1: 아티팩트
+
+Slot 1: designs
+= 슬롯 1: 제작법
+
+Slot 2: artifacts
+= 슬롯 2: 아티팩트
+
+Slot 2: designs
+= 슬롯 2: 제작법
+
+Slot 3: artifacts
+= 슬롯 3: 아티팩트
+
+Slot 3: designs
+= 슬롯 3: 제작법
+
+Slot 4: artifacts
+= 슬롯 4: 아티팩트
+
+Slot 4: designs
+= 슬롯 4: 제작법
+
+Crushing difficulty
+= 최고 난이도
+
+In hand
+= 들고 있는 무기
+
+Ammo of the weapon on the left
+= 왼쪽 무기의 탄약
+
+Ammo of the weapon on the right
+= 오른쪽 무기의 탄약
+
+Joe
+= Joe
+
+V-Boomerangs
+= V부메랑
+
+Take 2
+= Take 2
+
+VFX gauge
+= VFX 게이지
+
+Max VFX gauge
+= 최대 VFX 게이지
+
+Pouch
+= 아이템 포치
+
+Nationality
+= 국적
+
+Last Story
+= 라스트 스토리
+
+Sonic's story
+= 소닉 스토리
+
+Shadow's story
+= 섀도우 스토리
+
+Silver's story
+= 실버 스토리
+
+Battle mode
+= 배틀 모드
+
+Audio room
+= 오디오 룸
+
+Sonic's upgrades
+= 소닉의 업그레이드
+
+Shadow's upgrades
+= 섀도우의 업그레이드
+
+Silver's upgrades
+= 실버의 업그레이드
+
+Light Dash
+= 라이트 대시
+
+Sliding
+= 슬라이딩
+
+Bound Jump
+= 바운드 점프
+
+Homing Smash
+= 호밍 스매시
+
+White Gem
+= 화이트 젬
+
+Sky Gem
+= 스카이 젬
+
+Rainbow Gem
+= 레인보우 젬
+
+Chaos Boost level 1
+= 카오스 부스트 레벨 1
+
+Chaos Boost level 2
+= 카오스 부스트 레벨 2
+
+Chaos Boost level 3
+= 카오스 부스트 레벨 3
+
+Hold Smash
+= 홀드 스매시
+
+Catch All
+= 캐치 올
+
+Psychoshock
+= 사이코 쇼크
+
+Speed Up
+= 스피드 업
+
+Unlocked (15)
+= 해금됨 (15)
+
+Unlocked (255)
+= 해금됨 (255)
+
+Combot
+= 콤봇
+
+Game screen: zenny, the pouch and the item box
+= 게임 화면: 제니, 아이템 포치, 아이템 박스
+
+Game screen: the 100 challenges
+= 게임 화면: 100개의 챌린지
+
+Game screen: the lives and rings of each story, every upgrade, and the stories and extras unlocked
+= 게임 화면: 각 스토리의 목숨과 링, 모든 업그레이드, 해금한 스토리와 추가 요소
+
+Game screen: the unlocked characters and the theater
+= 게임 화면: 해금한 캐릭터와 시어터
+
+Game screen: gold, SP, the stats of Adol and everyone who joins him, and the level of every skill they know
+= 게임 화면: 골드, SP, 아돌과 동료 모두의 능력치, 익힌 모든 스킬의 레벨
+
+%APPDATA%\MarathonRecomp\save, where Marathon Recompiled keeps it; a save taken off the console opens too
+= %APPDATA%\MarathonRecomp\save (Marathon Recompiled의 저장 위치, 콘솔에서 꺼낸 저장 파일도 열립니다)
+
+Member 2
+= 멤버 2
+
+Member 3
+= 멤버 3
+
+Member 4
+= 멤버 4
+
+Member 5
+= 멤버 5
+
+Member 6
+= 멤버 6
+
+Member 7
+= 멤버 7
+
+Gold rings
+= 링
+
+11
+= 11
+
+12
+= 12
+
+13
+= 13
+
 Forms
 = 형태
 

@@ -77485,6 +77485,711 @@ Game screen: Ryo
 Game screen: Ryo and medals
 = Tela do jogo: ryo e medalhas
 
+Game screen: JC Denton's credits, skill points and bioelectric energy
+= Tela do jogo: créditos, pontos de habilidade e energia bioelétrica de JC Denton
+
+Boulders cleared
+= Pedras removidas
+
+Factor Points
+= Pontos de fator
+
+Has a bomb
+= Tem uma bomba
+
+Item number
+= Número do item
+
+Little sisters
+= Irmãzinhas
+
+Madness (100 = 1%)
+= Loucura (100 = 1%)
+
+Paragon level
+= Nível de Excelência
+
+Red Balloons
+= Balões vermelhos
+
+World 1 east
+= Mundo 1, leste
+
+World 1 south
+= Mundo 1, sul
+
+account.dat from a save copied off the console. Normal, Hardcore and seasonal heroes share their currencies in groups of their own. Close the emulator first.
+= account.dat de um save copiado do console. Heróis normais, Hardcore e de temporada dividem as moedas em grupos próprios. Feche o emulador primeiro.
+
+Group 1
+= Grupo 1
+
+Group 2
+= Grupo 2
+
+Group 3
+= Grupo 3
+
+Group 4
+= Grupo 4
+
+Key 1
+= Chave 1
+
+Key 2
+= Chave 2
+
+Key 3
+= Chave 3
+
+0000.bin and the other numbered saves
+= 0000.bin e os outros saves numerados
+
+1-10
+= 1-10
+
+1-2
+= 1-2
+
+1-3
+= 1-3
+
+1-4
+= 1-4
+
+1-5
+= 1-5
+
+1-6
+= 1-6
+
+1-7
+= 1-7
+
+1-8
+= 1-8
+
+1-9
+= 1-9
+
+2-1
+= 2-1
+
+2-2
+= 2-2
+
+2-3
+= 2-3
+
+2-4
+= 2-4
+
+2-5
+= 2-5
+
+2-6
+= 2-6
+
+2-7
+= 2-7
+
+2-8
+= 2-8
+
+3-1
+= 3-1
+
+3-2
+= 3-2
+
+3-3
+= 3-3
+
+3-4
+= 3-4
+
+3-5
+= 3-5
+
+3-6
+= 3-6
+
+3-7
+= 3-7
+
+3-8
+= 3-8
+
+4-1
+= 4-1
+
+4-2
+= 4-2
+
+4-3
+= 4-3
+
+4-4
+= 4-4
+
+4-5
+= 4-5
+
+4-6
+= 4-6
+
+4-7
+= 4-7
+
+4-8
+= 4-8
+
+A decrypted PS4 save, or shadPS4\\user\\savedata\\1\\<CUSA id>
+= Um save de PS4 descriptografado ou shadPS4\\user\\savedata\\1\\<ID CUSA>
+
+Charlotta
+= Charlotta
+
+Faria
+= Faria
+
+Game screen: bananas, Banana Coins and red balloons
+= Tela do jogo: bananas, moedas de banana e balões vermelhos
+
+Game screen: cash and nitro of each player, the experience of every car, the cars you own and the keys found on each track
+= Tela do jogo: dinheiro e nitro de cada jogador, a experiência de cada carro, os carros que você tem e as chaves achadas em cada pista
+
+Game screen: coins, and how many of each thing the backpack and storage hold
+= Tela do jogo: moedas e a quantidade de cada coisa na mochila e no armazém
+
+Game screen: each character's level, experience, current HP and SP, the eight stats and mana
+= Tela do jogo: nível, experiência, HP e SP atuais, os oito atributos e a mana de cada personagem
+
+Game screen: essence, the level, experience and stats of all four fighters, materials and food
+= Tela do jogo: essência, nível, experiência e atributos das quatro lutadoras, materiais e comida
+
+Game screen: gilt, health and wrath potions, and the points in every skill Death has learned, for every slot
+= Tela do jogo: ouro, poções de vida e de ira e os pontos de cada habilidade que Morte aprendeu, em cada slot
+
+Game screen: gold, Blood Shards, crafting materials and Greater Rift Keystones, apart for normal, Hardcore and seasonal heroes
+= Tela do jogo: ouro, estilhaços de sangue, materiais de criação e pedras-chave de fenda maior, separados para heróis normais, Hardcore e de temporada
+
+Game screen: gold, madness, every character's experience and Factor Points, the bonds, and the growth, fullness and madness of the little sisters
+= Tela do jogo: ouro, loucura, experiência e pontos de fator de cada personagem, os laços e o crescimento, a saciedade e a loucura das irmãzinhas
+
+Game screen: gold, the bank, casino tokens, mini medals, and the level, experience and stats of all six characters
+= Tela do jogo: ouro, banco, fichas do cassino, minimedalhas e nível, experiência e atributos dos seis personagens
+
+Game screen: money, stamina, the date, the things in the bag, and the affection and stress of your animals
+= Tela do jogo: dinheiro, energia, data, as coisas na bolsa e o afeto e o estresse dos seus animais
+
+Game screen: the builder's HP, attack and defence, and how many of each thing the bag and the chest hold
+= Tela do jogo: HP, ataque e defesa do construtor e a quantidade de cada coisa na bolsa e no baú
+
+Game screen: the open levels, the level you are on, the boulders cleared and the play time of every slot
+= Tela do jogo: as fases abertas, a fase atual, as pedras removidas e o tempo de jogo de cada slot
+
+Game screen: yen, party memory, the ABI, CAM and personality of the party's Digimon, and the items you own
+= Tela do jogo: ienes, memória do grupo, ABI, CAM e personalidade dos Digimon do grupo e os itens que você tem
+
+Karikaro
+= Karikaro
+
+Laponette
+= Laponette
+
+Minessa
+= Minessa
+
+Slot 1: Skills
+= Slot 1: Habilidades
+
+Slot 2: Skills
+= Slot 2: Habilidades
+
+Slot 3: Skills
+= Slot 3: Habilidades
+
+Slot 4: Skills
+= Slot 4: Habilidades
+
+save.001 and up
+= save.001 e seguintes
+
+A PlayStation 2 roster, franchise or own team.
+= Um elenco, uma franquia ou um time próprio do PlayStation 2.
+
+A PlayStation 2 roster or dynasty. The save keeps ratings from 0 to 31.
+= Um elenco ou uma dinastia do PlayStation 2. O save guarda as notas de 0 a 31.
+
+Throw accuracy
+= Precisão do passe
+
+Years pro
+= Anos como profissional
+
+Jersey number
+= Número da camisa
+
+Kick return
+= Retorno de chute
+
+Kickers and punters
+= Chutadores e punters
+
+The PlayStation 2 save of a career. Hidden skaters are listed too.
+= O save de uma carreira do PlayStation 2. Os skatistas secretos também aparecem.
+
+Strike
+= Golpe
+
+Game screen: lives, Wumpa fruit, and the crystals, gems and relics of every level
+= Tela do jogo: vidas, frutas wumpa e os cristais, gemas e relíquias de cada fase
+
+Game screen: the career's cash
+= Tela do jogo: o dinheiro da carreira
+
+Game screen: every player's ratings, age, years pro, jersey number, height and weight in a roster, franchise or own team
+= Tela do jogo: notas, idade, anos como profissional, número da camisa, altura e peso de cada jogador de um elenco, uma franquia ou um time próprio
+
+Game screen: every player's ratings, year, jersey number, height and weight in a roster or dynasty
+= Tela do jogo: notas, ano, número da camisa, altura e peso de cada jogador de um elenco ou uma dinastia
+
+Game screen: the money of the career, and every skater's stats and points to spend, hidden skaters included
+= Tela do jogo: o dinheiro da carreira e os atributos e pontos a gastar de cada skatista, inclusive os secretos
+
+Game screen: the level, stats, skill points and stat points of all 18 heroes
+= Tela do jogo: o nível, os atributos, os pontos de habilidade e os pontos de atributo dos 18 heróis
+
+Weight (lb)
+= Peso (lb)
+
+Game screen: items
+= Tela do jogo: itens
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change items.
+= Um save de PlayStation 2, em um cartão de memória ou exportado como um único arquivo. Dá para alterar: itens.
+
+Game screen: every officer's stats and points, weapon experience, items, gold, bodyguard points
+= Tela do jogo: atributos e pontos de cada oficial, experiência das armas, itens, ouro, pontos dos guarda-costas
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change every officer's stats and points, weapon experience, items, gold, bodyguard points.
+= Um save de PlayStation 2, em um cartão de memória ou exportado como um único arquivo. Dá para alterar: atributos e pontos de cada oficial, experiência das armas, itens, ouro, pontos dos guarda-costas.
+
+Game screen: items and stats of the officers you created
+= Tela do jogo: itens, atributos dos oficiais criados
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change items and stats of the officers you created.
+= Um save de PlayStation 2, em um cartão de memória ou exportado como um único arquivo. Dá para alterar: itens, atributos dos oficiais criados.
+
+Game screen: every officer's stats and points, items
+= Tela do jogo: atributos e pontos de cada oficial, itens
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change every officer's stats and points, items.
+= Um save de PlayStation 2, em um cartão de memória ou exportado como um único arquivo. Dá para alterar: atributos e pontos de cada oficial, itens.
+
+Game screen: money, samurai points, weapon stats, and items
+= Tela do jogo: dinheiro, pontos de samurai, atributos das armas, itens
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change money, samurai points, weapon stats, and items.
+= Um save de PlayStation 2, em um cartão de memória ou exportado como um único arquivo. Dá para alterar: dinheiro, pontos de samurai, atributos das armas, itens.
+
+Game screen: life and stats, tablets and scrolls
+= Tela do jogo: vida e atributos, tábuas e pergaminhos
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change life and stats, tablets and scrolls.
+= Um save de PlayStation 2, em um cartão de memória ou exportado como um único arquivo. Dá para alterar: vida e atributos, tábuas e pergaminhos.
+
+Game screen: gold, health, weapons and shields
+= Tela do jogo: ouro, vida, armas e escudos
+
+A PlayStation save, on a memory card or exported as a single file. You can change gold, health, weapons and shields.
+= Um save de PlayStation, em um cartão de memória ou exportado como um único arquivo. Dá para alterar: ouro, vida, armas e escudos.
+
+Game screen: lives, coins, levels, clue bottles, vaults and time trials
+= Tela do jogo: vidas, moedas, fases, garrafas de pistas, cofres e provas contra o tempo
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change lives, coins, levels, clue bottles, vaults and time trials.
+= Um save de PlayStation 2, em um cartão de memória ou exportado como um único arquivo. Dá para alterar: vidas, moedas, fases, garrafas de pistas, cofres e provas contra o tempo.
+
+Game screen: coins, health and gadget power
+= Tela do jogo: moedas, vida e energia das engenhocas
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change coins, health and gadget power.
+= Um save de PlayStation 2, em um cartão de memória ou exportado como um único arquivo. Dá para alterar: moedas, vida e energia das engenhocas.
+
+Game screen: coins and challenges
+= Tela do jogo: moedas, desafios
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change coins and challenges.
+= Um save de PlayStation 2, em um cartão de memória ou exportado como um único arquivo. Dá para alterar: moedas, desafios.
+
+Game screen: gella, every character's level, experience, HP and MP, items
+= Tela do jogo: gella, nível, experiência, HP e MP de cada personagem, itens
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change gella, every character's level, experience, HP and MP, items.
+= Um save de PlayStation 2, em um cartão de memória ou exportado como um único arquivo. Dá para alterar: gella, nível, experiência, HP e MP de cada personagem, itens.
+
+Game screen: levels and mission ratings
+= Tela do jogo: fases, avaliações das missões
+
+A PlayStation save, on a memory card or exported as a single file. You can change levels and mission ratings.
+= Um save de PlayStation, em um cartão de memória ou exportado como um único arquivo. Dá para alterar: fases, avaliações das missões.
+
+A PlayStation save, on a memory card or exported as a single file. You can change credits.
+= Um save de PlayStation, em um cartão de memória ou exportado como um único arquivo. Dá para alterar: créditos.
+
+Game screen: extras, cheats, and unlockables
+= Tela do jogo: extras, trapaças, conteúdo desbloqueável
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change extras, cheats, and unlockables.
+= Um save de PlayStation 2, em um cartão de memória ou exportado como um único arquivo. Dá para alterar: extras, trapaças, conteúdo desbloqueável.
+
+Game screen: money, every character's level, experience and stats, items, equipment, magic, mana eggs, skills, skill books
+= Tela do jogo: dinheiro, nível, experiência e atributos de cada personagem, itens, equipamento, magia, ovos de mana, habilidades, livros de habilidades
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change money, every character's level, experience and stats, items, equipment, magic, mana eggs, skills, skill books.
+= Um save de PlayStation 2, em um cartão de memória ou exportado como um único arquivo. Dá para alterar: dinheiro, nível, experiência e atributos de cada personagem, itens, equipamento, magia, ovos de mana, habilidades, livros de habilidades.
+
+Game screen: ammo of every sub-weapon and enemies defeated
+= Tela do jogo: munição de cada arma secundária, inimigos derrotados
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change ammo of every sub-weapon and enemies defeated.
+= Um save de PlayStation 2, em um cartão de memória ou exportado como um único arquivo. Dá para alterar: munição de cada arma secundária, inimigos derrotados.
+
+Game screen: gil, clan points, the clan's talents, every unit's level and stats, equipment
+= Tela do jogo: gil, pontos do clã, talentos do clã, nível e atributos de cada unidade, equipamento
+
+The cartridge save, from an emulator. You can change gil, clan points, the clan's talents, every unit's level and stats, equipment.
+= O save do cartucho, de um emulador. Dá para mudar: gil, pontos do clã, talentos do clã, nível e atributos de cada unidade, equipamento.
+
+Game screen: gil, artifacts, materials, food, and designs
+= Tela do jogo: gil, artefatos, materiais, comida, projetos
+
+A GameCube save (.gci). You can change gil, artifacts, materials, food, and designs.
+= Um save de GameCube (.gci). Dá para mudar: gil, artefatos, materiais, comida, projetos.
+
+Game screen: money left to spend, the Crushing difficulty, ammo, and grenades
+= Tela do jogo: dinheiro disponível, dificuldade Esmagador, munição, granadas
+
+USR-DATA from the save folder, as RPCS3 keeps it. You can change money left to spend, the Crushing difficulty, ammo, and grenades.
+= USR-DATA da pasta do save, como o RPCS3 guarda. Dá para mudar: dinheiro disponível, dificuldade Esmagador, munição, granadas.
+
+A Dreamcast save (.vms or .dci). You can change gold.
+= Um save de Dreamcast (.vms ou .dci). Dá para mudar: ouro.
+
+Game screen: health and VFX gauge, V-Boomerangs and bombs
+= Tela do jogo: vida e barra VFX, V-Bumerangues e bombas
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change health and VFX gauge, V-Boomerangs and bombs.
+= Um save de PlayStation 2, em um cartão de memória ou exportado como um único arquivo. Dá para alterar: vida e barra VFX, V-Bumerangues e bombas.
+
+Game screen: gold, attribute points, strength, intelligence, dexterity and stamina, health and mana
+= Tela do jogo: ouro, pontos de atributo, força, inteligência, destreza e vigor, vida e mana
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change gold, attribute points, strength, intelligence, dexterity and stamina, health and mana.
+= Um save de PlayStation 2, em um cartão de memória ou exportado como um único arquivo. Dá para alterar: ouro, pontos de atributo, força, inteligência, destreza e vigor, vida e mana.
+
+Bodyguards
+= Guarda-costas
+
+Created officers
+= Oficiais criados
+
+Icol
+= Icol
+
+Max icol
+= Icol máximo
+
+Slide
+= Deslizamento
+
+Charging dash
+= Investida
+
+Tablets and scrolls
+= Tábuas e pergaminhos
+
+Health in life bottles
+= Vida nas garrafas de vida
+
+Room in life bottles
+= Capacidade das garrafas de vida
+
+Weapons and shields
+= Armas e escudos
+
+Lucky horseshoe
+= Ferradura da sorte
+
+Time trials beaten
+= Provas contra o tempo vencidas
+
+Clue bottles
+= Garrafas de pistas
+
+Tide of Terror
+= Tide of Terror
+
+Sunset Snake Eyes
+= Sunset Snake Eyes
+
+Vicious Voodoo
+= Vicious Voodoo
+
+Fire in the Sky
+= Fire in the Sky
+
+The Cold Heart of Hate
+= The Cold Heart of Hate
+
+Gadget power
+= Energia das engenhocas
+
+Films
+= Filmes
+
+Models
+= Modelos
+
+Renders
+= Renderizações
+
+Concept art
+= Arte conceitual
+
+Series links
+= Ligações com a série
+
+Outtakes
+= Erros de gravação
+
+Invincibility
+= Invencibilidade
+
+Full missiles
+= Mísseis no máximo
+
+Wingman options
+= Opções dos alas
+
+Unlockables
+= Conteúdo desbloqueável
+
+Mana eggs
+= Ovos de mana
+
+Skill books
+= Livros de habilidades
+
+INI
+= INI
+
+Special EXP
+= EXP de especial
+
+Magic EXP
+= EXP de magia
+
+Skill EXP
+= EXP de habilidade
+
+Special, magic and skill levels
+= Níveis de especial, magia e habilidade
+
+Jehuty
+= Jehuty
+
+Current sub-weapon
+= Arma secundária atual
+
+Teamwork
+= Trabalho em equipe
+
+Slot 1: artifacts
+= Slot 1: artefatos
+
+Slot 1: designs
+= Slot 1: projetos
+
+Slot 2: artifacts
+= Slot 2: artefatos
+
+Slot 2: designs
+= Slot 2: projetos
+
+Slot 3: artifacts
+= Slot 3: artefatos
+
+Slot 3: designs
+= Slot 3: projetos
+
+Slot 4: artifacts
+= Slot 4: artefatos
+
+Slot 4: designs
+= Slot 4: projetos
+
+Crushing difficulty
+= Dificuldade Esmagador
+
+In hand
+= Na mão
+
+Ammo of the weapon on the left
+= Munição da arma da esquerda
+
+Ammo of the weapon on the right
+= Munição da arma da direita
+
+Joe
+= Joe
+
+V-Boomerangs
+= V-Bumerangues
+
+Take 2
+= Take 2
+
+VFX gauge
+= Barra VFX
+
+Max VFX gauge
+= Barra VFX máxima
+
+Pouch
+= Bolsa
+
+Nationality
+= Nacionalidade
+
+Last Story
+= Última história
+
+Sonic's story
+= História do Sonic
+
+Shadow's story
+= História do Shadow
+
+Silver's story
+= História do Silver
+
+Battle mode
+= Modo batalha
+
+Audio room
+= Sala de áudio
+
+Sonic's upgrades
+= Melhorias do Sonic
+
+Shadow's upgrades
+= Melhorias do Shadow
+
+Silver's upgrades
+= Melhorias do Silver
+
+Light Dash
+= Light Dash
+
+Sliding
+= Deslizamento
+
+Bound Jump
+= Bound Jump
+
+Homing Smash
+= Homing Smash
+
+White Gem
+= Gema branca
+
+Sky Gem
+= Gema celeste
+
+Rainbow Gem
+= Gema arco-íris
+
+Chaos Boost level 1
+= Chaos Boost nível 1
+
+Chaos Boost level 2
+= Chaos Boost nível 2
+
+Chaos Boost level 3
+= Chaos Boost nível 3
+
+Hold Smash
+= Hold Smash
+
+Catch All
+= Catch All
+
+Psychoshock
+= Psychoshock
+
+Speed Up
+= Speed Up
+
+Unlocked (15)
+= Desbloqueado (15)
+
+Unlocked (255)
+= Desbloqueado (255)
+
+Combot
+= Combot
+
+Game screen: zenny, the pouch and the item box
+= Tela do jogo: zenny, a bolsa e o baú de itens
+
+Game screen: the 100 challenges
+= Tela do jogo: os 100 desafios
+
+Game screen: the lives and rings of each story, every upgrade, and the stories and extras unlocked
+= Tela do jogo: as vidas e os anéis de cada história, todas as melhorias e as histórias e extras desbloqueados
+
+Game screen: the unlocked characters and the theater
+= Tela do jogo: os personagens desbloqueados e o teatro
+
+Game screen: gold, SP, the stats of Adol and everyone who joins him, and the level of every skill they know
+= Tela do jogo: ouro, SP, os atributos de Adol e de todos que se juntam a ele, e o nível de cada habilidade aprendida
+
+%APPDATA%\MarathonRecomp\save, where Marathon Recompiled keeps it; a save taken off the console opens too
+= %APPDATA%\MarathonRecomp\save, onde o Marathon Recompiled o guarda; um save tirado do console também abre
+
+Member 2
+= Membro 2
+
+Member 3
+= Membro 3
+
+Member 4
+= Membro 4
+
+Member 5
+= Membro 5
+
+Member 6
+= Membro 6
+
+Member 7
+= Membro 7
+
+Gold rings
+= Anéis dourados
+
+11
+= 11
+
+12
+= 12
+
+13
+= 13
+
 Forms
 = Formas
 

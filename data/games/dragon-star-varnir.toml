@@ -1,0 +1,33 @@
+name = "Dragon Star Varnir"
+tab = "Party"
+accent = [140, 60, 80]
+kind = "Dragon Star Varnir save"
+markers = ["/Party/Gold"]
+subtitle = '''Close the emulator first.'''
+
+[[sections]]
+title = "Party"
+rows = [
+    ["Gold", "/Party/Gold"],
+    ["Madness (100 = 1%)", "/Party/Madness (100 = 1%)"],
+]
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+cols = [["Experience", "/Experience"], ["Factor Points", "/Factor Points"]]
+
+[[sections]]
+title = "Bonds"
+rows = [
+    ["Minessa", "/Bonds/Minessa"],
+    ["Karikaro", "/Bonds/Karikaro"],
+    ["Laponette", "/Bonds/Laponette"],
+    ["Charlotta", "/Bonds/Charlotta"],
+    ["Faria", "/Bonds/Faria"],
+]
+
+[[tables]]
+title = "Little sisters"
+path = "/Little sisters"
+cols = [["Growth", "/Growth"], ["Fullness", "/Fullness"], ["Madness", "/Madness"]]

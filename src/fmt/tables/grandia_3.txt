@@ -1,0 +1,418 @@
+!kind|Grandia III save
+!size|11b8
+!adler|10|11b8|0
+Party>Money|88|u32|0..99999999
+%Characters|374|100|Yuki=0|Alfina=1|Miranda=2|Character 4=3|Character 5=4|Character 6=5|Character 7=6
+Level|20|u8|0..99
+EXP|1c|u32|0..99999999
+HP|2|u16|0..9999
+Max HP|0|u16|0..9999
+MP|6|u16|0..9999
+Max MP|4|u16|0..9999
+SP|a|u16|0..9999
+Max SP|8|u16|0..9999
+ATK|c|u16|0..999
+DEF|e|u16|0..999
+MAG|10|u16|0..999
+RES|12|u16|0..999
+INI|14|u16|0..999
+MOV|16|u16|0..999
+%
+%Special, magic and skill levels|374|100|Yuki=0|Alfina=1|Miranda=2|Character 4=3|Character 5=4|Character 6=5|Character 7=6
+Special|21|u8|0..99
+Special EXP|24|u32|0..99999999
+Magic|22|u8|0..99
+Magic EXP|28|u32|0..99999999
+Skill|23|u8|0..99
+Skill EXP|2c|u32|0..99999999
+%
+Consumables>Mystic Potion|11c|u8|0..9
+Consumables>Crimson Potion|11d|u8|0..9
+Consumables>Rez Potion|11e|u8|0..9
+Consumables>Healing Fruit|11f|u8|0..9
+Consumables>Holy Salve|120|u8|0..9
+Consumables>Wound Salve|121|u8|0..9
+Consumables>Healing Herb|122|u8|0..9
+Consumables>Spirit Elixir|123|u8|0..9
+Consumables>Azure Elixir|124|u8|0..9
+Consumables>Cure Powder|126|u8|0..9
+Consumables>Cure Herb|127|u8|0..9
+Consumables>Golden Elixir|128|u8|0..9
+Consumables>Warrior's Tonic|129|u8|0..9
+Consumables>Shining Nut|12a|u8|0..9
+Consumables>Indigo Elixir|12b|u8|0..9
+Consumables>Holy Water|12d|u8|0..9
+Consumables>White Sulfur|12e|u8|0..9
+Consumables>Miracle Elixir|12f|u8|0..9
+Consumables>Hero's Elixir|130|u8|0..9
+Consumables>Revival Elixir|131|u8|0..9
+Consumables>Revival Potion|132|u8|0..9
+Consumables>Panacea|133|u8|0..9
+Consumables>Antidote|134|u8|0..9
+Consumables>Torte's Reedpipe|135|u8|0..9
+Consumables>Smelling Salts|136|u8|0..9
+Consumables>Curse Remover|137|u8|0..9
+Consumables>Vaccine|138|u8|0..9
+Consumables>Life Seed|139|u8|0..9
+Consumables>Magic Seed|13a|u8|0..9
+Consumables>Power Seed|13b|u8|0..9
+Consumables>Defense Seed|13c|u8|0..9
+Consumables>Smart Seed|13d|u8|0..9
+Consumables>Spirit Seed|13e|u8|0..9
+Consumables>Speed Seed|13f|u8|0..9
+Consumables>The Big One|140|u8|0..9
+Consumables>Nitro|141|u8|0..9
+Consumables>Dynamite|142|u8|0..9
+Consumables>Grenade|143|u8|0..9
+Consumables>Cherry Bomb|144|u8|0..9
+Consumables>Fat Mogay Bomb|145|u8|0..9
+Consumables>Big Mogay Bomb|146|u8|0..9
+Consumables>Mogay Bomb|147|u8|0..9
+Consumables>Fat Time Bomb|148|u8|0..9
+Consumables>Time Bomb 2|149|u8|0..9
+Consumables>Time Bomb|14a|u8|0..9
+Consumables>Meteor Bomb|14b|u8|0..9
+Consumables>Icefang Stone|14c|u8|0..9
+Consumables>Lightning Stone|14d|u8|0..9
+Consumables>Phoenix Stone|14f|u8|0..9
+Consumables>Storm Stone|150|u8|0..9
+Consumables>Bond of Trust|151|u8|0..9
+Consumables>Platinum Feather|152|u8|0..9
+Consumables>Golden Feather|153|u8|0..9
+Consumables>Silver Feather|154|u8|0..9
+Consumables>Boomshroom|155|u8|0..9
+Consumables>Quake Stone|156|u8|0..9
+Consumables>Manana Fruit|157|u8|0..9
+Consumables>Healing Gem|158|u8|0..9
+Consumables>Bagoo Nut|159|u8|0..9
+Consumables>Big Time Bomb|15a|u8|0..9
+Equipment>Spirit Sword|180|u8|0..9
+Equipment>Silver Wrench|181|u8|0..9
+Equipment>Grandalf|182|u8|0..9
+Equipment>Lorenzo Blade|183|u8|0..9
+Equipment>Lightning Sword|184|u8|0..9
+Equipment>Ice Brand|185|u8|0..9
+Equipment>Burning Blade|186|u8|0..9
+Equipment>Falchion|187|u8|0..9
+Equipment>Maken Galcion|188|u8|0..9
+Equipment>Mithril Sword|189|u8|0..9
+Equipment>Claymore|18a|u8|0..9
+Equipment>Bastard Sword|18c|u8|0..9
+Equipment>Rune Blade|18d|u8|0..9
+Equipment>Heaven Blade|18e|u8|0..9
+Equipment>Flame Sword|190|u8|0..9
+Equipment>Broadsword|191|u8|0..9
+Equipment>Shock Blade|192|u8|0..9
+Equipment>Small Sword|193|u8|0..9
+Equipment>The Gambler|194|u8|0..9
+Equipment>Staff of Isis|195|u8|0..9
+Equipment>Spirit Staff|196|u8|0..9
+Equipment>Staff of Light|197|u8|0..9
+Equipment>Diviner's Staff|199|u8|0..9
+Equipment>Thunder Staff|19a|u8|0..9
+Equipment>Battle Rod|19b|u8|0..9
+Equipment>Lilith's Staff|19c|u8|0..9
+Equipment>Wizard's Staff|19d|u8|0..9
+Equipment>Staff of Ice|19e|u8|0..9
+Equipment>Staff of Sorcery|19f|u8|0..9
+Equipment>Iron Rod|1a0|u8|0..9
+Equipment>Mage Staff|1a1|u8|0..9
+Equipment>Flame Rod|1a2|u8|0..9
+Equipment>Aromatic Root|1a3|u8|0..9
+Equipment>Staff of Healing|1a4|u8|0..9
+Equipment>Staff of Prayer|1a5|u8|0..9
+Equipment>Cedar Staff|1a6|u8|0..9
+Equipment>Hell Spike|1a7|u8|0..9
+Equipment>Rashik's Hammer|1a8|u8|0..9
+Equipment>Morningstar|1a9|u8|0..9
+Equipment>Blood Hammer|1aa|u8|0..9
+Equipment>Buster Flail|1ab|u8|0..9
+Equipment>Chaos Flail|1ac|u8|0..9
+Equipment>Heavy Flail|1ad|u8|0..9
+Equipment>Flail|1ae|u8|0..9
+Equipment>Power Cards|1af|u8|0..9
+Equipment>Sublime Cards|1b1|u8|0..9
+Equipment>Queen's Cards|1b2|u8|0..9
+Equipment>Judge's Cards|1b3|u8|0..9
+Equipment>Sleep Cards|1b4|u8|0..9
+Equipment>Sun Cards|1b6|u8|0..9
+Equipment>Justice Cards|1b7|u8|0..9
+Equipment>Magic Cards|1b8|u8|0..9
+Equipment>Hunter's Knife|1b9|u8|0..9
+Equipment>Force Knife|1ba|u8|0..9
+Equipment>Multiple Knife|1bb|u8|0..9
+Equipment>Trident|1bc|u8|0..9
+Equipment>Harpoon|1bd|u8|0..9
+Equipment>Baton of Light|1be|u8|0..9
+Equipment>Spirit Armor|1e4|u8|0..9
+Equipment>Phalanx|1e5|u8|0..9
+Equipment>Hero Armor|1e7|u8|0..9
+Equipment>Heavy Mail|1e9|u8|0..9
+Equipment>Mithril Mail|1ea|u8|0..9
+Equipment>Warrior Mail|1eb|u8|0..9
+Equipment>Dragon Armor|1ed|u8|0..9
+Equipment>Plate Mail|1ee|u8|0..9
+Equipment>Chain Mail|1ef|u8|0..9
+Equipment>Leather Armor|1f0|u8|0..9
+Equipment>Ninja Suit|1f1|u8|0..9
+Equipment>Aura Armor|1f2|u8|0..9
+Equipment>Ebony Armor|1f4|u8|0..9
+Equipment>Ceramic Mail|1f5|u8|0..9
+Equipment>Rune Armor|1f6|u8|0..9
+Equipment>Silver Armor|1f7|u8|0..9
+Equipment>Breastplate|1f8|u8|0..9
+Equipment>Shell Armor|1f9|u8|0..9
+Equipment>Angel Dress|1fa|u8|0..9
+Equipment>Hect's Dress|1fb|u8|0..9
+Equipment>Holy Cloak|1fc|u8|0..9
+Equipment>Fairy Cloak|1fd|u8|0..9
+Equipment>Cotton Doublet|1fe|u8|0..9
+Equipment>Quilted Silk|1ff|u8|0..9
+Equipment>Silk Clothes|200|u8|0..9
+Equipment>Sage's Robe|202|u8|0..9
+Equipment>Robes of Light|203|u8|0..9
+Equipment>Silverthread Robe|204|u8|0..9
+Equipment>Magician's Robe|205|u8|0..9
+Equipment>Earthen Robe|206|u8|0..9
+Equipment>Leather Duster|207|u8|0..9
+Equipment>Cotton Robe|208|u8|0..9
+Equipment>Dragon Vest|20a|u8|0..9
+Equipment>Admiral Uniform|20b|u8|0..9
+Equipment>Hunter's Jacket|20c|u8|0..9
+Equipment>Leather Jacket|20d|u8|0..9
+Equipment>Flight Jacket|20e|u8|0..9
+Equipment>Tattered Jacket|20f|u8|0..9
+Equipment>Maiden's Dress|210|u8|0..9
+Equipment>Spirit Boots|216|u8|0..9
+Equipment>Mars Boots|217|u8|0..9
+Equipment>Ninja Slippers|219|u8|0..9
+Equipment>Heavy Leggings|21a|u8|0..9
+Equipment>Mithril Leggings|21b|u8|0..9
+Equipment>Silver Leggings|21c|u8|0..9
+Equipment>Dragon Boots|21d|u8|0..9
+Equipment>Bold Boots|21e|u8|0..9
+Equipment>Traveler's Boots|21f|u8|0..9
+Equipment>Leather Boots|220|u8|0..9
+Equipment>Warp Boots|221|u8|0..9
+Equipment>Mysterious Clogs|222|u8|0..9
+Equipment>Thor's Boots|223|u8|0..9
+Equipment>Lion Boots|224|u8|0..9
+Equipment>Mach Boots|225|u8|0..9
+Equipment>Wolf Boots|226|u8|0..9
+Equipment>Wing Boots|227|u8|0..9
+Equipment>Magic Pumps|228|u8|0..9
+Equipment>Iron Leggings|229|u8|0..9
+Equipment>Rubber Boots|22a|u8|0..9
+Equipment>Hect's Shoes|22b|u8|0..9
+Equipment>Admiral's Boots|22c|u8|0..9
+Equipment>Tattered Shoes|22d|u8|0..9
+Equipment>Hunter's Boots|22e|u8|0..9
+Equipment>Queen's Heels|230|u8|0..9
+Equipment>Rainbow Heels|231|u8|0..9
+Equipment>Witch's Pumps|232|u8|0..9
+Equipment>Glass Slippers|233|u8|0..9
+Equipment>Fairy Pumps|234|u8|0..9
+Equipment>Earthen Heels|235|u8|0..9
+Equipment>Jade Charm|248|u8|0..9
+Equipment>Power Ring|249|u8|0..9
+Equipment>Peerless Belt|24a|u8|0..9
+Equipment>Dragon Scale|24b|u8|0..9
+Equipment>Endurance Ring|24c|u8|0..9
+Equipment>Diamond Badge|24d|u8|0..9
+Equipment>Magic Pendant|24e|u8|0..9
+Equipment>Magic Ring|24f|u8|0..9
+Equipment>Knowledge Medal|250|u8|0..9
+Equipment>Protective Charm|251|u8|0..9
+Equipment>Mental Ring|252|u8|0..9
+Equipment>Goddess Amulet|253|u8|0..9
+Equipment>Yuki's Badge|254|u8|0..9
+Equipment>First Ring|255|u8|0..9
+Equipment>Hurricane Belt|256|u8|0..9
+Equipment>Dash Ring|257|u8|0..9
+Equipment>Spirit Ring|258|u8|0..9
+Equipment>Divine Charm|259|u8|0..9
+Equipment>Fire Ring|25a|u8|0..9
+Equipment>Earth Ring|25b|u8|0..9
+Equipment>Water Ring|25c|u8|0..9
+Equipment>Wind Ring|25d|u8|0..9
+Equipment>Anne's Necklace|25e|u8|0..9
+Equipment>Mithril Ring|25f|u8|0..9
+Equipment>Poison Amulet|260|u8|0..9
+Equipment>Sleep Amulet|261|u8|0..9
+Equipment>Confusion Amulet|262|u8|0..9
+Equipment>Sickness Amulet|263|u8|0..9
+Equipment>Healing Ring|264|u8|0..9
+Equipment>Warrior's Charm|265|u8|0..9
+Equipment>Mana Emblem|266|u8|0..9
+Equipment>Revival Gem|268|u8|0..9
+Equipment>Golden Ring|269|u8|0..9
+Equipment>Pearl Ring|26a|u8|0..9
+Equipment>Amethyst Ring|26b|u8|0..9
+Equipment>Sapphire Ring|26c|u8|0..9
+Equipment>Ruby Ring|26d|u8|0..9
+Equipment>Sheepskin|26e|u8|0..9
+Equipment>Topaz Ring|277|u8|0..9
+Magic>Dark Blitz|161|u8|0..9
+Magic>Dark Mist|162|u8|0..9
+Magic>Dark Force|163|u8|0..9
+Magic>Full Blast|164|u8|0..9
+Magic>Suction|165|u8|0..9
+Magic>Alhealer+|166|u8|0..9
+Magic>Feather|167|u8|0..9
+Magic>Halvah|168|u8|0..9
+Magic>Vanish|169|u8|0..9
+Magic>Stram|16a|u8|0..9
+Magic>Def-Loss|16b|u8|0..9
+Magic>Cold|16c|u8|0..9
+Magic>Wheel|16d|u8|0..9
+Magic>Giga Vanish|16e|u8|0..9
+Magic>Fader|16f|u8|0..9
+Magic>Junay|170|u8|0..9
+Magic>Burn Wall|171|u8|0..9
+Magic>Magic Shield|172|u8|0..9
+Magic>Small Bomb|173|u8|0..9
+Magic>Large Bomb|174|u8|0..9
+Magic>Mogay Bomb|175|u8|0..9
+Magic>Big Mogay Bomb|176|u8|0..9
+Magic>Gift Seed|177|u8|0..9
+Magic>SP Heal|178|u8|0..9
+Magic>MP Heal|179|u8|0..9
+Magic>Refresh|17a|u8|0..9
+Mana eggs>Flare Egg|2ac|u8|0..9
+Mana eggs>Stone Egg|2ad|u8|0..9
+Mana eggs>Aqua Egg|2ae|u8|0..9
+Mana eggs>Wind Egg|2af|u8|0..9
+Mana eggs>Bomb Egg|2b0|u8|0..9
+Mana eggs>Leaf Egg|2b1|u8|0..9
+Mana eggs>Frost Egg|2b2|u8|0..9
+Mana eggs>Thunder Egg|2b3|u8|0..9
+Mana eggs>Blaze Egg|2b4|u8|0..9
+Mana eggs>Quake Egg|2b5|u8|0..9
+Mana eggs>Rain Egg|2b6|u8|0..9
+Mana eggs>Cyclone Egg|2b7|u8|0..9
+Mana eggs>Life Egg|2b8|u8|0..9
+Mana eggs>Burst Egg|2b9|u8|0..9
+Mana eggs>Blast Egg|2ba|u8|0..9
+Mana eggs>Tree Egg|2bb|u8|0..9
+Mana eggs>Icicle Egg|2bc|u8|0..9
+Mana eggs>Lightning Egg|2bd|u8|0..9
+Mana eggs>Volcano Egg|2be|u8|0..9
+Mana eggs>Gravity Egg|2bf|u8|0..9
+Mana eggs>Lake Egg|2c0|u8|0..9
+Mana eggs>Tempest Egg|2c1|u8|0..9
+Mana eggs>Booster Egg|2c2|u8|0..9
+Mana eggs>Heal Egg|2c3|u8|0..9
+Mana eggs>Calamity Egg|2c4|u8|0..9
+Mana eggs>Forest Egg|2c5|u8|0..9
+Mana eggs>Blizzard Egg|2c6|u8|0..9
+Mana eggs>Photon Egg|2c7|u8|0..9
+Mana eggs>Cluster Egg|2c8|u8|0..9
+Mana eggs>Holy Egg|2c9|u8|0..9
+Mana eggs>Fenrir Egg|2ca|u8|0..9
+Mana eggs>Chaos Egg|2cb|u8|0..9
+Mana eggs>Ether Egg|2cc|u8|0..9
+Mana eggs>Dust Egg|2cd|u8|0..9
+Skills>Burn!|310|u8|0..9
+Skills>Burnstrike|311|u8|0..9
+Skills>Hellburner|312|u8|0..9
+Skills>Burnblaze|313|u8|0..9
+Skills>BOOM!|314|u8|0..9
+Skills>BOOMOR!|315|u8|0..9
+Skills>BA-BOOM!|316|u8|0..9
+Skills>Heaven's Gate|317|u8|0..9
+Skills>Galactic Bang|318|u8|0..9
+Skills>WOW!|319|u8|0..9
+Skills>Tremor|31a|u8|0..9
+Skills>Quake|31b|u8|0..9
+Skills>Meteor Strike|31c|u8|0..9
+Skills>Poizn|31d|u8|0..9
+Skills>Absorber|31e|u8|0..9
+Skills>Cure|31f|u8|0..9
+Skills>Halvah|320|u8|0..9
+Skills>Resurrect|321|u8|0..9
+Skills>Diggin'|322|u8|0..9
+Skills>Crystal Wall|323|u8|0..9
+Skills>Gravity|324|u8|0..9
+Skills>Crackle|325|u8|0..9
+Skills>Diamond Dust|326|u8|0..9
+Skills>Crackle Fang|327|u8|0..9
+Skills>Absolute Zero|328|u8|0..9
+Skills>Heal|329|u8|0..9
+Skills>Healer|32a|u8|0..9
+Skills>Healer+|32b|u8|0..9
+Skills>Alheal|32c|u8|0..9
+Skills>Alhealer|32d|u8|0..9
+Skills>Snooze|32e|u8|0..9
+Skills>Howl|32f|u8|0..9
+Skills>Howlslash|330|u8|0..9
+Skills>Howlnado|331|u8|0..9
+Skills>Zap!|332|u8|0..9
+Skills>Gad Zap|334|u8|0..9
+Skills>Astraea Zap|335|u8|0..9
+Skills>Runner|336|u8|0..9
+Skills>Craze|337|u8|0..9
+Skills>Fiora|338|u8|0..9
+Skills>Erebos|339|u8|0..9
+Skills>Magica Esoterica|342|u8|0..9
+Skills>Decoy|343|u8|0..9
+Skills>Prayer|344|u8|0..9
+Skills>Meditation|345|u8|0..9
+Skills>Luck|346|u8|0..9
+Skills>Fire Mastery|347|u8|0..9
+Skills>Earth Mastery|348|u8|0..9
+Skills>Water Mastery|349|u8|0..9
+Skills>Wind Mastery|34a|u8|0..9
+Skills>Guru's Way|34b|u8|0..9
+Skills>Magic Up|34c|u8|0..9
+Skills>Endurance|34d|u8|0..9
+Skills>Sharp Eyes|34e|u8|0..9
+Skills>Absorb Magic|34f|u8|0..9
+Skills>Wide Attack|350|u8|0..9
+Skills>Berserker|351|u8|0..9
+Skills>Item Mastery|352|u8|0..9
+Skills>Legendary Thief|353|u8|0..9
+Skills>Hero's Talent|354|u8|0..9
+Skills>Lizard Hunter|355|u8|0..9
+Skills>Beast Hunter|356|u8|0..9
+Skills>Demon Hunter|357|u8|0..9
+Skills>Verse Hunter|358|u8|0..9
+Skills>Way of Speed|359|u8|0..9
+Skills>Perception|35a|u8|0..9
+Skills>Counter|35b|u8|0..9
+Skills>Jolt Counter|35c|u8|0..9
+Skills>Quick Draw|35d|u8|0..9
+Skills>Force Attack|35e|u8|0..9
+Skills>Auto-Cancel|35f|u8|0..9
+Skills>Super Reflexes|360|u8|0..9
+Skills>Unshakeable Will|361|u8|0..9
+Skills>Mighty Guard|362|u8|0..9
+Skills>Reflect|363|u8|0..9
+Skills>Fighting Spirit|364|u8|0..9
+Skills>Revenge|365|u8|0..9
+Skills>Attack Speed|366|u8|0..9
+Skills>Warrior's Way|367|u8|0..9
+Skills>Life Up|368|u8|0..9
+Skills>Brute Strength|369|u8|0..9
+Skills>Mighty Blow|36a|u8|0..9
+Skills>Passive Defense|36b|u8|0..9
+Skill books>Priest Book|2de|u8|0..9
+Skill books>Ranger Book|2df|u8|0..9
+Skill books>Soldier Book|2e0|u8|0..9
+Skill books>Sorcerer Book|2e1|u8|0..9
+Skill books>Hunter Book|2e2|u8|0..9
+Skill books>Fighter Book|2e3|u8|0..9
+Skill books>Wizard Book|2e4|u8|0..9
+Skill books>Scout Book|2e5|u8|0..9
+Skill books>Warrior Book|2e6|u8|0..9
+Skill books>Lucky Book|2e7|u8|0..9
+Skill books>Shaman Book|2e8|u8|0..9
+Skill books>Veteran Book|2e9|u8|0..9
+Skill books>Guardian Book|2ea|u8|0..9
+Skill books>Bishop Book|2eb|u8|0..9
+Skill books>Ninja Book|2ec|u8|0..9
+Skill books>Paladin Book|2ed|u8|0..9
+Skill books>Divine Book|2ee|u8|0..9
+Skill books>Slayer Book|2ef|u8|0..9
+Skill books>General Book|2f0|u8|0..9
+Skill books>Expert Book|2f1|u8|0..9
+Skill books>Master Book|2f2|u8|0..9

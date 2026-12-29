@@ -1,0 +1,21 @@
+!kind|Dynasty Warriors 5: Empires save
+!size|271a0
+!is|9c|ffffff07ffff0700
+!sum|u32|u8|4|271a0|0
+%Created officers|142|78|Officer 1=0|Officer 2=1|Officer 3=2|Officer 4=3|Officer 5=4|Officer 6=5|Officer 7=6|Officer 8=7|Officer 9=8|Officer 10=9
+Name|56|t12|-
+Life|0|u16|1..400
+Musou|2|u16|0..200
+Attack|4|u8|0..200
+Defense|5|u8|0..200
+%
+Items>Peacock Amulet|d1b9|u8+1|1..20
+Items>Dragon Amulet|d1ba|u8+1|1..20
+Items>Tiger Amulet|d1bb|u8+1|1..20
+Items>Tortoise Amulet|d1bc|u8+1|1..20
+Items>Speed Scroll|d1bd|u8+1|1..20
+Items>Huang's Bow|d1be|u8+1|1..20
+Items>Horned Helm|d1bf|u8+1|1..20
+Items>Seven Star Sash|d1c0|u8+1|1..20
+Items>Ginseng|d1c1|u8+1|1..20
+Items>Herbal Remedy|d1c2|u8+1|1..20

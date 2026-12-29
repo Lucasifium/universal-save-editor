@@ -1,0 +1,26 @@
+name = "Disgaea 1 Complete"
+tab = "Characters"
+accent = [200, 70, 100]
+kind = "Disgaea 1 Complete save"
+markers = ["/Characters"]
+subtitle = '''Close the emulator first.'''
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+name = []
+cols = [
+    ["Level", "/Level"],
+    ["Experience", "/Experience"],
+    ["HP now", "/HP now"],
+    ["SP now", "/SP now"],
+    ["HP", "/HP"],
+    ["SP", "/SP"],
+    ["ATK", "/ATK"],
+    ["DEF", "/DEF"],
+    ["INT", "/INT"],
+    ["SPD", "/SPD"],
+    ["HIT", "/HIT"],
+    ["RES", "/RES"],
+    ["Mana", "/Mana"],
+]
