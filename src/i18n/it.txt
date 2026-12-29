@@ -71050,8 +71050,8 @@ Careers and sandboxes from %USERPROFILE%\Saved Games\Frontier Developments\Juras
 Chitose
 = Chitose
 
-CommanderSlot000.sav from %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames. The officers of your station: their trait, missions, years of service and stress. Stress runs from 0 to 1 and is only in the file for officers who have some. Close the game first.
-= CommanderSlot000.sav da %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames. Gli agenti della tua centrale: tratto, missioni, anni di servizio e stress. Lo stress va da 0 a 1 ed è nel file solo per gli agenti che ne hanno. Chiudi prima il gioco.
+CommanderSlot000.sav from %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames. The officers of your station: their trait, missions, years of service and stress. Stress runs from 0 to 1 and is only in the file for officers who have some. A file with the game's checksum in it opens for viewing only. Close the game first.
+= CommanderSlot000.sav da %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames. Gli agenti della tua centrale: tratto, missioni, anni di servizio e stress. Lo stress va da 0 a 1 ed è nel file solo per gli agenti che ne hanno. Un file con il checksum del gioco si può solo visualizzare. Chiudi prima il gioco.
 
 Crazy Delivery, course {0}
 = Crazy Delivery, percorso {0}
@@ -71071,8 +71071,8 @@ Game screen: every character's traits and trait points, archetype levels, materi
 Game screen: money, the upgrades of the Goromaru and the best scores of the minigames. The save is decrypted, with its checksum kept right
 = Schermata di gioco: denaro, i potenziamenti della Goromaru e i migliori punteggi dei minigiochi. Il salvataggio viene decifrato e il checksum resta corretto
 
-Game screen: the best rating, best time and times completed of every mission (LevelStats.sav), and the missions and grades that open rewards (MetaGameProfile.sav). Commander mode (CommanderSlot000.sav): every officer's trait, missions, years of service and stress
-= Schermata di gioco: miglior punteggio, miglior tempo e completamenti di ogni missione (LevelStats.sav), e le missioni e valutazioni che sbloccano ricompense (MetaGameProfile.sav). Modalità comandante (CommanderSlot000.sav): tratto, missioni, anni di servizio e stress di ogni agente
+Game screen: the best rating, best time and times completed of every mission (LevelStats.sav), and the missions and grades that open rewards (MetaGameProfile.sav). Commander mode (CommanderSlot000.sav): every officer's trait, missions, years of service and stress (a file with the game's checksum in it can only be viewed)
+= Schermata di gioco: miglior punteggio, miglior tempo e completamenti di ogni missione (LevelStats.sav), e le missioni e valutazioni che sbloccano ricompense (MetaGameProfile.sav). Modalità comandante (CommanderSlot000.sav): tratto, missioni, anni di servizio e stress di ogni agente (un file con il checksum del gioco si può solo visualizzare)
 
 Game screen: the best score and best time of every mission, on normal and on hard. The save's encryption and checksum are redone on write
 = Schermata di gioco: miglior punteggio e miglior tempo di ogni missione, a difficoltà normale e difficile. La cifratura e il checksum del salvataggio vengono rifatti in scrittura
@@ -71193,3 +71193,6 @@ profile.sav from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, in the folder named af
 
 save_0.sav, save_1.sav and so on from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, in the folder named after your account: one file for each character. Shows the places, bosses and items that the campaign and the adventure rolled, and the area each is in. A new difficulty counts for the world as it is, without a new roll. Close the game first.
 = save_0.sav, save_1.sav e così via da %LOCALAPPDATA%\Remnant2\Saved\SaveGames, nella cartella con il nome del tuo account: un file per personaggio. Mostra i luoghi, i boss e gli oggetti usciti nella campagna e nell'avventura, e l'area in cui si trovano. Una nuova difficoltà vale per il mondo così com'è, senza una nuova estrazione. Chiudi prima il gioco.
+
+This commander file has a checksum from the game that the editor can't work out again, so it opens for viewing only.
+= Questo file del comandante contiene un checksum del gioco che l'editor non può ricalcolare, quindi si può solo visualizzare.

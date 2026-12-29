@@ -71045,8 +71045,8 @@ Careers and sandboxes from %USERPROFILE%\Saved Games\Frontier Developments\Juras
 Chitose
 = Chitose
 
-CommanderSlot000.sav from %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames. The officers of your station: their trait, missions, years of service and stress. Stress runs from 0 to 1 and is only in the file for officers who have some. Close the game first.
-= %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames içindeki CommanderSlot000.sav. Karakolunuzdaki memurlar: özellik, görevler, hizmet yılı ve stres. Stres 0 ile 1 arasındadır ve dosyada yalnızca stresi olan memurlarda bulunur. Önce oyunu kapatın.
+CommanderSlot000.sav from %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames. The officers of your station: their trait, missions, years of service and stress. Stress runs from 0 to 1 and is only in the file for officers who have some. A file with the game's checksum in it opens for viewing only. Close the game first.
+= %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames içindeki CommanderSlot000.sav. Karakolunuzdaki memurlar: özellik, görevler, hizmet yılı ve stres. Stres 0 ile 1 arasındadır ve dosyada yalnızca stresi olan memurlarda bulunur. Oyunun sağlama toplamını içeren dosya yalnızca görüntülenebilir. Önce oyunu kapatın.
 
 Crazy Delivery, course {0}
 = Crazy Delivery, parkur {0}
@@ -71066,8 +71066,8 @@ Game screen: every character's traits and trait points, archetype levels, materi
 Game screen: money, the upgrades of the Goromaru and the best scores of the minigames. The save is decrypted, with its checksum kept right
 = Oyun ekranı: para, Goromaru'nun yükseltmeleri ve mini oyunların en iyi puanları. Kaydın şifresi çözülür, sağlama toplamı doğru kalır
 
-Game screen: the best rating, best time and times completed of every mission (LevelStats.sav), and the missions and grades that open rewards (MetaGameProfile.sav). Commander mode (CommanderSlot000.sav): every officer's trait, missions, years of service and stress
-= Oyun ekranı: her görevin en iyi puanı, en iyi süresi ve tamamlanma sayısı (LevelStats.sav) ile ödülleri açan görevler ve notlar (MetaGameProfile.sav). Komutan modu (CommanderSlot000.sav): her memurun özelliği, görevleri, hizmet yılı ve stresi
+Game screen: the best rating, best time and times completed of every mission (LevelStats.sav), and the missions and grades that open rewards (MetaGameProfile.sav). Commander mode (CommanderSlot000.sav): every officer's trait, missions, years of service and stress (a file with the game's checksum in it can only be viewed)
+= Oyun ekranı: her görevin en iyi puanı, en iyi süresi ve tamamlanma sayısı (LevelStats.sav) ile ödülleri açan görevler ve notlar (MetaGameProfile.sav). Komutan modu (CommanderSlot000.sav): her memurun özelliği, görevleri, hizmet yılı ve stresi (oyunun sağlama toplamını içeren dosya yalnızca görüntülenebilir)
 
 Game screen: the best score and best time of every mission, on normal and on hard. The save's encryption and checksum are redone on write
 = Oyun ekranı: her görevin normal ve zor seviyedeki en iyi puanı ve en iyi süresi. Kaydın şifrelemesi ve sağlama toplamı yazarken yeniden yapılır
@@ -71188,3 +71188,6 @@ profile.sav from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, in the folder named af
 
 save_0.sav, save_1.sav and so on from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, in the folder named after your account: one file for each character. Shows the places, bosses and items that the campaign and the adventure rolled, and the area each is in. A new difficulty counts for the world as it is, without a new roll. Close the game first.
 = %LOCALAPPDATA%\Remnant2\Saved\SaveGames içinde, hesabınızın adını taşıyan klasördeki save_0.sav, save_1.sav ve devamı: her karakter için bir dosya. Kampanyada ve macerada çıkan yerleri, patronları ve eşyaları ve her birinin bulunduğu bölgeyi gösterir. Yeni zorluk, dünya yeniden kurulmadan olduğu haliyle geçerli olur. Önce oyunu kapatın.
+
+This commander file has a checksum from the game that the editor can't work out again, so it opens for viewing only.
+= Bu komutan dosyasında oyunun, düzenleyicinin yeniden hesaplayamadığı bir sağlama toplamı var; bu yüzden yalnızca görüntülenebilir.
