@@ -14,18 +14,21 @@ const TAG: [u8; 4] = [0x9e, 0x2a, 0x83, 0xc1];
 const BLOCK: usize = 0x20000;
 const FILE: usize = 294_912;
 
-struct Seg {
+/// The wrapper's size and the number it holds in its sixth word, which say which game it is.
+const CITY: (usize, u32) = (40, 4);
+
+pub(super) struct Seg {
     /// Size of the whole segment in the file and once decompressed.
-    len: usize,
-    unc: usize,
+    pub(super) len: usize,
+    pub(super) unc: usize,
 }
 
 /// The segments and the decompressed record.
-fn unpack(d: &[u8]) -> Option<(Vec<Seg>, Vec<u8>)> {
-    if d.len() < 80 || u32_be_at(d, 0)? != 3 || u32_be_at(d, 4)? != 1 || u32_be_at(d, 20)? != 4 || d[40..44] != TAG {
+pub(super) fn unpack(d: &[u8], (head, version): (usize, u32)) -> Option<(Vec<Seg>, Vec<u8>)> {
+    if d.len() < 84 || u32_be_at(d, 0)? != 3 || u32_be_at(d, 4)? != 1 || u32_be_at(d, 20)? != version || d[head..head + 4] != TAG {
         return None;
     }
-    let (mut segs, mut rec, mut p) = (vec![], vec![], 40);
+    let (mut segs, mut rec, mut p) = (vec![], vec![], head);
     while d.get(p..p + 4) == Some(&TAG[..]) {
         let (comp, unc) = (u32_be_at(d, p + 8)? as usize, u32_be_at(d, p + 12)? as usize);
         let n = unc.div_ceil(BLOCK);
@@ -129,7 +132,7 @@ fn xp_at(d: &[u8]) -> Option<usize> {
 }
 
 pub fn looks(d: &[u8]) -> bool {
-    unpack(d).is_some_and(|(_, rec)| xp_at(&rec).is_some())
+    unpack(d, CITY).is_some_and(|(_, rec)| xp_at(&rec).is_some())
 }
 
 fn view(rec: &[u8]) -> Option<Vec<u8>> {
@@ -148,17 +151,22 @@ fn put(outer: &[u8], inner: &[u8]) -> Vec<u8> {
 }
 
 fn repack(outer: &[u8], inner: &[u8]) -> Option<Vec<u8>> {
-    let (segs, mut rec) = unpack(outer)?;
+    let (segs, mut rec) = unpack(outer, CITY)?;
     let x = xp_at(&rec)?;
     let flip = |at: usize| -> [u8; 4] { [inner[at + 3], inner[at + 2], inner[at + 1], inner[at]] };
     rec[8..12].copy_from_slice(&flip(0));
     for (i, off) in [0, 4, 8, 28, 20, 24].into_iter().enumerate() {
         rec[x + off..x + off + 4].copy_from_slice(&flip(4 + 4 * i));
     }
-    let mut out = outer[..40].to_vec();
+    pack(outer, CITY.0, &segs, &rec)
+}
+
+/// The file with `rec` compressed into its segments again.
+pub(super) fn pack(outer: &[u8], head: usize, segs: &[Seg], rec: &[u8]) -> Option<Vec<u8>> {
+    let mut out = outer[..head].to_vec();
     let mut from = 0;
     let mut sizes = vec![];
-    for s in &segs {
+    for s in segs {
         let mut seg = vec![];
         let mut blocks = vec![];
         for part in rec[from..from + s.unc].chunks(BLOCK) {
@@ -196,7 +204,7 @@ fn repack(outer: &[u8], inner: &[u8]) -> Option<Vec<u8>> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (_, rec) = unpack(d).ok_or("not a Batman: Arkham City save")?;
+    let (_, rec) = unpack(d, CITY).ok_or("not a Batman: Arkham City save")?;
     let inner = view(&rec).ok_or("not a Batman: Arkham City save")?;
     let mut b = Builder::new(&inner);
     b.inside(d, put);
@@ -255,7 +263,7 @@ mod tests {
         doc.set("/Options/Difficulty", "Hard".into()).unwrap();
         let out = doc.to_bytes().unwrap();
         assert_eq!(parse(&out).unwrap().view, doc.view);
-        let sizes: Vec<usize> = unpack(&out).unwrap().0.iter().map(|s| s.len).collect();
+        let sizes: Vec<usize> = unpack(&out, CITY).unwrap().0.iter().map(|s| s.len).collect();
         assert_eq!([u32_be_at(&out, 12), u32_be_at(&out, 16), u32_be_at(&out, 24)].map(|n| n.unwrap() as usize), [sizes[0], sizes[1], sizes[2..].iter().sum()]);
         crate::edit_fuzz::edits_hold("Save0.sgd", &d, 30);
     }

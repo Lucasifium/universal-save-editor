@@ -70474,6 +70474,213 @@ Game screen: the world and level you continue from, lives, coins and score
 Game screen: health, medipacks, flares and shotgun shells
 = Экран игры: здоровье, аптечки, шашки и патроны для дробовика
 
+AC60000.sl2 from %APPDATA%\\ArmoredCore6\\<SteamID>. COAM, loghunt points and the best rank of each replay mission. Close the game first and let Steam Cloud finish.
+= AC60000.sl2 из %APPDATA%\ArmoredCore6\<SteamID>. COAM, очки охоты за логами и лучший ранг каждой повторяемой миссии. Сначала закройте игру и дождитесь окончания синхронизации Steam Cloud.
+
+SpSave_v2_<n>.sgd from Steam\\userdata\\<id>\\209000\\remote. Experience, level and difficulty. Close the game first and let Steam Cloud finish.
+= SpSave_v2_<n>.sgd из Steam\userdata\<id>\209000\remote. Опыт, уровень и сложность. Сначала закройте игру и дождитесь окончания синхронизации Steam Cloud.
+
+Saves from Saved Games\\Quantic Dream\\Detroit Become Human. A checkpoint has how the characters get along, from -100 to 100, and what has happened so far. Options.qdsav has the Extras menu and the magazines you have read. Close the game first.
+= Сохранения из Saved Games\Quantic Dream\Detroit Become Human. В контрольной точке записаны отношения персонажей, от -100 до 100, и то, что уже произошло. В Options.qdsav — меню дополнений и прочитанные журналы. Сначала закройте игру.
+
+Save files from Documents\\Marvel's Spider-Man 2. Skill points and tech parts. Close the game first.
+= Сохранения из Documents\Marvel's Spider-Man 2. Очки навыков и технодетали. Сначала закройте игру.
+
+Save files from Documents\\Marvel's Spider-Man Miles Morales. Experience, skill points, activity tokens and tech parts. Close the game first.
+= Сохранения из Documents\Marvel's Spider-Man Miles Morales. Опыт, очки навыков, жетоны активностей и технодетали. Сначала закройте игру.
+
+Save files from Documents\\Marvel's Spider-Man Remastered. Experience, skill points and tokens. Close the game first.
+= Сохранения из Documents\Marvel's Spider-Man Remastered. Опыт, очки навыков и жетоны. Сначала закройте игру.
+
+save_<id>.sav from %APPDATA%\\Games By Malcs\\Melvor Idle 2. Gold and other currencies, skill experience and the items in your bank. The total level follows. Close the game first.
+= save_<id>.sav из %APPDATA%\Games By Malcs\Melvor Idle 2. Золото и другие валюты, опыт навыков и предметы в банке. Общий уровень меняется вместе с ними. Сначала закройте игру.
+
+gamedata.sav from Steam\\userdata\\<id>\\241930\\remote. Level, experience, ability points and Mirian for both games in the file. Close the game first and let Steam Cloud finish.
+= gamedata.sav из Steam\userdata\<id>\241930\remote. Уровень, опыт, очки способностей и мириан обеих игр в файле. Сначала закройте игру и дождитесь окончания синхронизации Steam Cloud.
+
+World saves from %LOCALAPPDATA%\\RSDragonwilds\\Saved\\SaveGames. What lies in chests and the custom difficulty settings. Close the game first.
+= Сохранения миров из %LOCALAPPDATA%\RSDragonwilds\Saved\SaveGames. Содержимое сундуков и настройки своей сложности. Сначала закройте игру.
+
+World files (.db) from %APPDATA%\\Axolot Games\\Scrap Mechanic\\User\\User_<id>\\Save. How many of each item you carry and keep in chests. Tools are left alone. Close the game first.
+= Файлы миров (.db) из %APPDATA%\Axolot Games\Scrap Mechanic\User\User_<id>\Save. Сколько каждого предмета у вас с собой и в сундуках. Инструменты не меняются. Сначала закройте игру.
+
+SaveGameData files from %LOCALAPPDATA%\\SilentHill2\\Saved\\SaveGames. Health, drinks, syringes and ammunition. You can change an amount once you have picked up at least one. Close the game first.
+= Файлы SaveGameData из %LOCALAPPDATA%\SilentHill2\Saved\SaveGames. Здоровье, напитки, шприцы и патроны. Количество можно изменить, если вы уже подобрали хотя бы одну штуку. Сначала закройте игру.
+
+Player.sav from %LOCALAPPDATA%\\SurrounDead\\Saved\\SaveGames\\<slot>. Level, skill points, passive skills and needs. Close the game first.
+= Player.sav из %LOCALAPPDATA%\SurrounDead\Saved\SaveGames\<slot>. Уровень, очки навыков, пассивные навыки и потребности. Сначала закройте игру.
+
+COAM
+= COAM
+
+Loghunt points
+= Очки охоты за логами
+
+Connor and Hank
+= Коннор и Хэнк
+
+Kara and Alice
+= Кэра и Алиса
+
+Connor: software instability
+= Коннор: нестабильность программы
+
+Connor and Amanda
+= Коннор и Аманда
+
+Kara and Luther
+= Кэра и Лютер
+
+Markus and North
+= Маркус и Норт
+
+Markus and Josh
+= Маркус и Джош
+
+Markus and Simon
+= Маркус и Саймон
+
+Markus: standing in Jericho
+= Маркус: репутация в Иерихоне
+
+Public opinion
+= Общественное мнение
+
+Bonus points spent
+= Потрачено бонусных очков
+
+Picture {0}
+= Картинка {0}
+
+Artwork
+= Иллюстрации
+
+Artwork {0}
+= Иллюстрация {0}
+
+Making of
+= О создании игры
+
+Video {0}
+= Видео {0}
+
+Soundtrack
+= Саундтрек
+
+Track {0}
+= Композиция {0}
+
+Read
+= Прочитано
+
+Magazine {0}
+= Журнал {0}
+
+Tech parts
+= Технодетали
+
+Activity tokens
+= Жетоны активностей
+
+Crime tokens
+= Жетоны преступлений
+
+Base tokens
+= Жетоны баз
+
+Backpack tokens
+= Жетоны рюкзаков
+
+Landmark tokens
+= Жетоны достопримечательностей
+
+Research tokens
+= Жетоны исследований
+
+Mirian
+= Мириан
+
+Game 1
+= Игра 1
+
+Game 2
+= Игра 2
+
+No building stability
+= Без устойчивости построек
+
+All building pieces unlocked
+= Все строительные детали открыты
+
+All crafting recipes unlocked
+= Все рецепты создания открыты
+
+Building cost (times)
+= Стоимость строительства (множитель)
+
+Crafting cost (times)
+= Стоимость создания (множитель)
+
+Processing speed (times)
+= Скорость обработки (множитель)
+
+Peaceful enemies
+= Мирные враги
+
+Containers
+= Контейнеры
+
+James
+= Джеймс
+
+Heavy bleeding
+= Сильное кровотечение
+
+Broken bone
+= Перелом
+
+Passive skill levels
+= Уровни пассивных навыков
+
+Passive skill experience
+= Опыт пассивных навыков
+
+Game screen: COAM, loghunt points and the best rank of each replay mission
+= Экран игры: COAM, очки охоты за логами и лучший ранг каждой повторяемой миссии
+
+Game screen: experience, level and difficulty
+= Экран игры: опыт, уровень и сложность
+
+Game screen: how the characters get along, what has happened in the story, the bonus points, everything in the Extras menu and the magazines you have read
+= Экран игры: отношения персонажей, события сюжета, бонусные очки, всё меню дополнений и прочитанные журналы
+
+Game screen: skill points and tech parts
+= Экран игры: очки навыков и технодетали
+
+Game screen: experience, skill points and tokens
+= Экран игры: опыт, очки навыков и жетоны
+
+Game screen: experience, skill points, activity tokens and tech parts
+= Экран игры: опыт, очки навыков, жетоны активностей и технодетали
+
+Game screen: gold and the other currencies, skill experience and the items in the bank
+= Экран игры: золото и другие валюты, опыт навыков и предметы в банке
+
+Game screen: level, experience, ability points and Mirian
+= Экран игры: уровень, опыт, очки способностей и мириан
+
+Game screen: what lies in the chests, and the custom difficulty settings
+= Экран игры: содержимое сундуков и настройки своей сложности
+
+Game screen: how many of each item you carry and keep in chests
+= Экран игры: сколько каждого предмета у вас с собой и в сундуках
+
+Game screen: health, health drinks, syringes, ammunition and what is loaded
+= Экран игры: здоровье, напитки, шприцы, патроны и заряженное оружие
+
+Game screen: level, skill points, passive skills, health and needs
+= Экран игры: уровень, очки навыков, пассивные навыки, здоровье и потребности
+
 SaveGame files from %LOCALAPPDATA%\Breathedge\Saved\SaveGames. Close the game first.
 = SaveGame из %LOCALAPPDATA%\Breathedge\Saved\SaveGames. Сначала закройте игру.
 
@@ -74973,3 +75180,57 @@ Game screen: your cash
 
 Game screen: your hero's stats, health and gold
 = Экран игры: характеристики, здоровье и золото вашего героя
+
+1.save (one file per slot) from Ubisoft Game Launcher\\savegames\\<account>\\4. Florins, and the smoke bombs, throwing knives, poison and bullets Ezio carries. Close the game first.
+= 1.save (по файлу на слот) из Ubisoft Game Launcher\\savegames\\<account>\\4. Флорины, а также дымовые бомбы, метательные ножи, яд и пули, которые есть у Эцио. Сначала закройте игру.
+
+<letters and numbers>.dat (one file per save) from %USERPROFILE%\\AppData\\LocalLow\\Baked Games\\Prison Simulator\\Data. Money, skill points and what you carry. Close the game first.
+= <буквы и цифры>.dat (по файлу на сохранение) из %USERPROFILE%\\AppData\\LocalLow\\Baked Games\\Prison Simulator\\Data. Деньги, очки навыков и вещи, которые у вас с собой. Сначала закройте игру.
+
+<name>.lea from the League folder. The points of each driver. Close the game first.
+= <name>.lea из папки League. Очки каждого гонщика. Сначала закройте игру.
+
+A .JSG file from the game's own folder. The energy left, up to 1,000,000. Close the game first.
+= Файл .JSG из папки игры. Оставшаяся энергия, до 1 000 000. Сначала закройте игру.
+
+A .LBA file from the SAVE folder (the game is also called Relentless: Twinsen's Adventure). Kashes, health, magic points and clovers. Close the game first.
+= Файл .LBA из папки SAVE (игра также выходила под названием Relentless: Twinsen's Adventure). Каши, здоровье, очки магии и клеверы. Сначала закройте игру.
+
+Game screen: Ezio's florins, smoke bombs, throwing knives, poison and bullets
+= Экран игры: флорины, дымовые бомбы, метательные ножи, яд и пули Эцио
+
+Game screen: energy
+= Экран игры: энергия
+
+Game screen: kashes, health, magic points and clovers
+= Экран игры: каши, здоровье, очки магии и клеверы
+
+Game screen: money, the prison's funds, skill points and what you carry
+= Экран игры: деньги, средства тюрьмы, очки навыков и вещи, которые у вас с собой
+
+Game screen: score
+= Экран игры: счёт
+
+Game screen: the money of each saved game
+= Экран игры: деньги в каждом сохранении
+
+Game screen: the points of each driver in a league
+= Экран игры: очки каждого гонщика лиги
+
+Guard
+= Охранник
+
+Prison funds
+= Средства тюрьмы
+
+SAVEGAME.DBS from the game folder, or a .SGM file of Wizardry Gold. Gold, experience, attributes and spell points. Close the game first.
+= SAVEGAME.DBS из папки игры или файл .SGM из Wizardry Gold. Золото, опыт, характеристики и очки заклинаний. Сначала закройте игру.
+
+Save<number>.aww from the game's own folder. The score. Close the game first.
+= Save<number>.aww из папки игры. Счёт. Сначала закройте игру.
+
+SavefileSet_0.dat from the save_steam folder. The money of each saved game. Close the game first.
+= SavefileSet_0.dat из папки save_steam. Деньги в каждом сохранении. Сначала закройте игру.
+
+Score when the level began
+= Счёт в начале уровня

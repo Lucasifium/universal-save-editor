@@ -1,0 +1,26 @@
+name = "RuneScape: Dragonwilds"
+tab = "World"
+accent = [170, 110, 50]
+kind = "RuneScape: Dragonwilds world"
+markers = ["/World"]
+subtitle = '''World saves from %LOCALAPPDATA%\RSDragonwilds\Saved\SaveGames. What lies in chests and the custom difficulty settings. Close the game first.'''
+tiles = [["World", "/World"]]
+
+[[sections]]
+title = "Difficulty"
+rows = [
+    ["No building stability", "/Settings/Player NoBuildingStability"],
+    ["All building pieces unlocked", "/Settings/Progression AllBuildingPiecesUnlocked"],
+    ["All crafting recipes unlocked", "/Settings/Progression AllCraftingRecipesUnlocked"],
+    ["Building cost (times)", "/Settings/Progression BuildingMaterialCostScale"],
+    ["Crafting cost (times)", "/Settings/Progression CraftingCostScale"],
+    ["Processing speed (times)", "/Settings/Progression ProcessingSpeedScale"],
+    ["Friendly fire", "/Settings/Environment FriendlyFire"],
+    ["Peaceful enemies", "/Settings/AI DisableAggressiveAI"],
+]
+
+[[tables]]
+title = "Chests"
+path = "/Chests"
+name = ["/Chest", "/Item"]
+cols = [["Count", "/Count"]]

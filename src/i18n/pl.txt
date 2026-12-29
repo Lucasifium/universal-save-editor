@@ -70478,6 +70478,213 @@ Game screen: the world and level you continue from, lives, coins and score
 Game screen: health, medipacks, flares and shotgun shells
 = Ekran gry: zdrowie, apteczki, flary i naboje do strzelby
 
+AC60000.sl2 from %APPDATA%\\ArmoredCore6\\<SteamID>. COAM, loghunt points and the best rank of each replay mission. Close the game first and let Steam Cloud finish.
+= AC60000.sl2 z %APPDATA%\ArmoredCore6\<SteamID>. COAM, punkty za polowanie na logi i najlepsza ranga każdej powtarzanej misji. Najpierw zamknij grę i poczekaj, aż Steam Cloud skończy.
+
+SpSave_v2_<n>.sgd from Steam\\userdata\\<id>\\209000\\remote. Experience, level and difficulty. Close the game first and let Steam Cloud finish.
+= SpSave_v2_<n>.sgd z Steam\userdata\<id>\209000\remote. Doświadczenie, poziom i trudność. Najpierw zamknij grę i poczekaj, aż Steam Cloud skończy.
+
+Saves from Saved Games\\Quantic Dream\\Detroit Become Human. A checkpoint has how the characters get along, from -100 to 100, and what has happened so far. Options.qdsav has the Extras menu and the magazines you have read. Close the game first.
+= Zapisy z Saved Games\Quantic Dream\Detroit Become Human. Punkt kontrolny zawiera relacje między postaciami, od -100 do 100, i dotychczasowe wydarzenia. Options.qdsav zawiera menu Dodatki i przeczytane magazyny. Najpierw zamknij grę.
+
+Save files from Documents\\Marvel's Spider-Man 2. Skill points and tech parts. Close the game first.
+= Zapisy z Documents\Marvel's Spider-Man 2. Punkty umiejętności i części technologiczne. Najpierw zamknij grę.
+
+Save files from Documents\\Marvel's Spider-Man Miles Morales. Experience, skill points, activity tokens and tech parts. Close the game first.
+= Zapisy z Documents\Marvel's Spider-Man Miles Morales. Doświadczenie, punkty umiejętności, żetony aktywności i części technologiczne. Najpierw zamknij grę.
+
+Save files from Documents\\Marvel's Spider-Man Remastered. Experience, skill points and tokens. Close the game first.
+= Zapisy z Documents\Marvel's Spider-Man Remastered. Doświadczenie, punkty umiejętności i żetony. Najpierw zamknij grę.
+
+save_<id>.sav from %APPDATA%\\Games By Malcs\\Melvor Idle 2. Gold and other currencies, skill experience and the items in your bank. The total level follows. Close the game first.
+= save_<id>.sav z %APPDATA%\Games By Malcs\Melvor Idle 2. Złoto i inne waluty, doświadczenie umiejętności i przedmioty w banku. Łączny poziom dopasowuje się sam. Najpierw zamknij grę.
+
+gamedata.sav from Steam\\userdata\\<id>\\241930\\remote. Level, experience, ability points and Mirian for both games in the file. Close the game first and let Steam Cloud finish.
+= gamedata.sav z Steam\userdata\<id>\241930\remote. Poziom, doświadczenie, punkty zdolności i Mirian dla obu gier w pliku. Najpierw zamknij grę i poczekaj, aż Steam Cloud skończy.
+
+World saves from %LOCALAPPDATA%\\RSDragonwilds\\Saved\\SaveGames. What lies in chests and the custom difficulty settings. Close the game first.
+= Zapisy światów z %LOCALAPPDATA%\RSDragonwilds\Saved\SaveGames. Zawartość skrzyń i ustawienia własnego poziomu trudności. Najpierw zamknij grę.
+
+World files (.db) from %APPDATA%\\Axolot Games\\Scrap Mechanic\\User\\User_<id>\\Save. How many of each item you carry and keep in chests. Tools are left alone. Close the game first.
+= Pliki światów (.db) z %APPDATA%\Axolot Games\Scrap Mechanic\User\User_<id>\Save. Ile sztuk każdego przedmiotu nosisz i trzymasz w skrzyniach. Narzędzia pozostają bez zmian. Najpierw zamknij grę.
+
+SaveGameData files from %LOCALAPPDATA%\\SilentHill2\\Saved\\SaveGames. Health, drinks, syringes and ammunition. You can change an amount once you have picked up at least one. Close the game first.
+= Pliki SaveGameData z %LOCALAPPDATA%\SilentHill2\Saved\SaveGames. Zdrowie, napoje, strzykawki i amunicja. Ilość można zmienić, gdy masz już co najmniej jedną sztukę. Najpierw zamknij grę.
+
+Player.sav from %LOCALAPPDATA%\\SurrounDead\\Saved\\SaveGames\\<slot>. Level, skill points, passive skills and needs. Close the game first.
+= Player.sav z %LOCALAPPDATA%\SurrounDead\Saved\SaveGames\<slot>. Poziom, punkty umiejętności, umiejętności pasywne i potrzeby. Najpierw zamknij grę.
+
+COAM
+= COAM
+
+Loghunt points
+= Punkty za polowanie na logi
+
+Connor and Hank
+= Connor i Hank
+
+Kara and Alice
+= Kara i Alice
+
+Connor: software instability
+= Connor: niestabilność oprogramowania
+
+Connor and Amanda
+= Connor i Amanda
+
+Kara and Luther
+= Kara i Luther
+
+Markus and North
+= Markus i North
+
+Markus and Josh
+= Markus i Josh
+
+Markus and Simon
+= Markus i Simon
+
+Markus: standing in Jericho
+= Markus: pozycja w Jerychu
+
+Public opinion
+= Opinia publiczna
+
+Bonus points spent
+= Wydane punkty bonusowe
+
+Picture {0}
+= Obraz {0}
+
+Artwork
+= Grafiki
+
+Artwork {0}
+= Grafika {0}
+
+Making of
+= Kulisy produkcji
+
+Video {0}
+= Film {0}
+
+Soundtrack
+= Ścieżka dźwiękowa
+
+Track {0}
+= Utwór {0}
+
+Read
+= Przeczytane
+
+Magazine {0}
+= Magazyn {0}
+
+Tech parts
+= Części technologiczne
+
+Activity tokens
+= Żetony aktywności
+
+Crime tokens
+= Żetony przestępstw
+
+Base tokens
+= Żetony baz
+
+Backpack tokens
+= Żetony plecaków
+
+Landmark tokens
+= Żetony zabytków
+
+Research tokens
+= Żetony badań
+
+Mirian
+= Mirian
+
+Game 1
+= Gra 1
+
+Game 2
+= Gra 2
+
+No building stability
+= Bez stabilności budowli
+
+All building pieces unlocked
+= Wszystkie elementy budowlane odblokowane
+
+All crafting recipes unlocked
+= Wszystkie przepisy rzemieślnicze odblokowane
+
+Building cost (times)
+= Koszt budowy (mnożnik)
+
+Crafting cost (times)
+= Koszt wytwarzania (mnożnik)
+
+Processing speed (times)
+= Szybkość przetwarzania (mnożnik)
+
+Peaceful enemies
+= Pokojowi wrogowie
+
+Containers
+= Pojemniki
+
+James
+= James
+
+Heavy bleeding
+= Silne krwawienie
+
+Broken bone
+= Złamana kość
+
+Passive skill levels
+= Poziomy umiejętności pasywnych
+
+Passive skill experience
+= Doświadczenie umiejętności pasywnych
+
+Game screen: COAM, loghunt points and the best rank of each replay mission
+= Ekran gry: COAM, punkty za polowanie na logi i najlepsza ranga każdej powtarzanej misji
+
+Game screen: experience, level and difficulty
+= Ekran gry: doświadczenie, poziom i trudność
+
+Game screen: how the characters get along, what has happened in the story, the bonus points, everything in the Extras menu and the magazines you have read
+= Ekran gry: relacje między postaciami, wydarzenia fabuły, punkty bonusowe, całe menu Dodatki i przeczytane magazyny
+
+Game screen: skill points and tech parts
+= Ekran gry: punkty umiejętności i części technologiczne
+
+Game screen: experience, skill points and tokens
+= Ekran gry: doświadczenie, punkty umiejętności i żetony
+
+Game screen: experience, skill points, activity tokens and tech parts
+= Ekran gry: doświadczenie, punkty umiejętności, żetony aktywności i części technologiczne
+
+Game screen: gold and the other currencies, skill experience and the items in the bank
+= Ekran gry: złoto i inne waluty, doświadczenie umiejętności i przedmioty w banku
+
+Game screen: level, experience, ability points and Mirian
+= Ekran gry: poziom, doświadczenie, punkty zdolności i Mirian
+
+Game screen: what lies in the chests, and the custom difficulty settings
+= Ekran gry: zawartość skrzyń i ustawienia własnego poziomu trudności
+
+Game screen: how many of each item you carry and keep in chests
+= Ekran gry: ile sztuk każdego przedmiotu nosisz i trzymasz w skrzyniach
+
+Game screen: health, health drinks, syringes, ammunition and what is loaded
+= Ekran gry: zdrowie, napoje, strzykawki, amunicja i naboje w broni
+
+Game screen: level, skill points, passive skills, health and needs
+= Ekran gry: poziom, punkty umiejętności, umiejętności pasywne, zdrowie i potrzeby
+
 SaveGame files from %LOCALAPPDATA%\Breathedge\Saved\SaveGames. Close the game first.
 = SaveGame z %LOCALAPPDATA%\Breathedge\Saved\SaveGames. Najpierw zamknij grę.
 
@@ -74977,3 +75184,57 @@ Game screen: your cash
 
 Game screen: your hero's stats, health and gold
 = Ekran gry: statystyki, zdrowie i złoto twojego bohatera
+
+1.save (one file per slot) from Ubisoft Game Launcher\\savegames\\<account>\\4. Florins, and the smoke bombs, throwing knives, poison and bullets Ezio carries. Close the game first.
+= 1.save (jeden plik na slot) z Ubisoft Game Launcher\\savegames\\<account>\\4. Floreny oraz bomby dymne, noże do rzucania, trucizna i kule, które nosi Ezio. Najpierw zamknij grę.
+
+<letters and numbers>.dat (one file per save) from %USERPROFILE%\\AppData\\LocalLow\\Baked Games\\Prison Simulator\\Data. Money, skill points and what you carry. Close the game first.
+= <litery i cyfry>.dat (jeden plik na zapis) z %USERPROFILE%\\AppData\\LocalLow\\Baked Games\\Prison Simulator\\Data. Pieniądze, punkty umiejętności i to, co nosisz przy sobie. Najpierw zamknij grę.
+
+<name>.lea from the League folder. The points of each driver. Close the game first.
+= <name>.lea z folderu League. Punkty każdego kierowcy. Najpierw zamknij grę.
+
+A .JSG file from the game's own folder. The energy left, up to 1,000,000. Close the game first.
+= Plik .JSG z folderu gry. Pozostała energia, do 1 000 000. Najpierw zamknij grę.
+
+A .LBA file from the SAVE folder (the game is also called Relentless: Twinsen's Adventure). Kashes, health, magic points and clovers. Close the game first.
+= Plik .LBA z folderu SAVE (gra nosi też tytuł Relentless: Twinsen's Adventure). Kashes, zdrowie, punkty magii i koniczyny. Najpierw zamknij grę.
+
+Game screen: Ezio's florins, smoke bombs, throwing knives, poison and bullets
+= Ekran gry: floreny, bomby dymne, noże do rzucania, trucizna i kule Ezia
+
+Game screen: energy
+= Ekran gry: energia
+
+Game screen: kashes, health, magic points and clovers
+= Ekran gry: kashes, zdrowie, punkty magii i koniczyny
+
+Game screen: money, the prison's funds, skill points and what you carry
+= Ekran gry: pieniądze, fundusze więzienia, punkty umiejętności i to, co nosisz przy sobie
+
+Game screen: score
+= Ekran gry: wynik
+
+Game screen: the money of each saved game
+= Ekran gry: pieniądze z każdego zapisu gry
+
+Game screen: the points of each driver in a league
+= Ekran gry: punkty każdego kierowcy w lidze
+
+Guard
+= Strażnik
+
+Prison funds
+= Fundusze więzienia
+
+SAVEGAME.DBS from the game folder, or a .SGM file of Wizardry Gold. Gold, experience, attributes and spell points. Close the game first.
+= SAVEGAME.DBS z folderu gry lub plik .SGM z Wizardry Gold. Złoto, doświadczenie, atrybuty i punkty czarów. Najpierw zamknij grę.
+
+Save<number>.aww from the game's own folder. The score. Close the game first.
+= Save<number>.aww z folderu gry. Wynik. Najpierw zamknij grę.
+
+SavefileSet_0.dat from the save_steam folder. The money of each saved game. Close the game first.
+= SavefileSet_0.dat z folderu save_steam. Pieniądze z każdego zapisu gry. Najpierw zamknij grę.
+
+Score when the level began
+= Wynik na początku poziomu

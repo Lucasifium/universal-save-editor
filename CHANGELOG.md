@@ -82,6 +82,7 @@
 - LEGO Brawls: a screen for player level and stats.
 - RUINER: a screen for kills, deaths, combos and play time.
 - Sinner: Sacrifice for Redemption: a screen for souls and times finished.
+- New games: America's 10 Most Wanted, Assassin's Creed II, FlatOut, Little Big Adventure, Mad Trax, Neon Inferno, Prison Simulator, The Journeyman Project and Wizardry: Crusaders of the Dark Savant (with Wizardry Gold).
 - New game: Between the Stars (credits).
 - New game: Sheltered (supplies and family stats).
 - New game: Spider-Man 2 (2004) (health and hero points).
@@ -248,6 +249,18 @@
 - Mount & Blade: With Fire & Sword: saves with companions in the party open.
 - Pokémon Diamond, Pearl, Platinum, HeartGold and SoulSilver: a save file that was written only once opens.
 - Hyperdimension Neptunia Re;Birth2: credits go up to 99,999,999.
+- New game: ARMORED CORE VI FIRES OF RUBICON (COAM, loghunt points and mission ranks).
+- New game: Batman: Arkham Origins (experience, level and difficulty).
+- New game: Detroit: Become Human (relationships, story events, bonus points and the Extras menu).
+- New game: Marvel's Spider-Man 2 (skill points and tech parts).
+- New game: Marvel's Spider-Man Remastered (experience, skill points and tokens).
+- New game: Marvel's Spider-Man: Miles Morales (experience, skill points, activity tokens and tech parts).
+- New game: Melvor Idle 2 (currencies, skill experience and the bank).
+- New game: Middle-earth: Shadow of Mordor (level, experience, ability points and Mirian).
+- New game: RuneScape: Dragonwilds (chests and the custom difficulty settings).
+- New game: Scrap Mechanic (the items you carry and keep in chests).
+- New game: Silent Hill 2 (2024) (health, healing items and ammo).
+- New game: SurrounDead (level, skill points, passive skills and needs).
 - New games: Ys: Memories of Celceta, Dynasty Warriors 6, Warriors Orochi Z, Devil May Cry 2 in the HD Collection, Battle Brothers, Krater, Taikou Risshiden V, Heroes of the Three Kingdoms 3, Sword and Fairy 4, Sword and Fairy 5 Prequel, Xuan-Yuan Sword V and The Clouds Faraway, Fantasy Sango 5, GuJian, Blade & Sword 1 and 2. Money, levels, health and more, listed for each game in GAMES.md.
 - New games: Might & Magic Heroes VII, Dungeon Defenders, the rosters of NBA 2K9, 2K10, 2K12 and 2K13, Divinity II: Ego Draconis, Brothers in Arms: Hell's Highway, Romance of the Three Kingdoms XII, Sword and Fairy 3, Xuan-Yuan Sword 4, Wind Fantasy 3, and Heroes of Jin Yong with the Jinshu Hongyan Lu mod.
 - New games: Star Wars: X-Wing, Monster Bash, Warcraft: Orcs & Humans, Frontier: Elite II, Tyrian, Dune (1992), Shenmue I, Shenmue II, Charlie Murder, Turok: Dinosaur Hunter, Strider (2014), Contrast, Q.U.B.E: Director's Cut, Tap Tap Infinity, Backrooms Break, Junkster, Redfall, Chaos Domain, The First Tree, Black The Fall, Super Smash Flash, Icewind Dale II, Realms of Arkania: Blade of Destiny, Realms of Arkania: Star Trail, Realms of Arkania: Shadows over Riva, FATE, Chinese Paladin: Sword and Fairy (new edition), Stonekeep, Serpent's Gaze, Quest for Glory I: So You Want to Be a Hero, Command & Conquer: Tiberian Sun, Journey, Wonderland Adventures.

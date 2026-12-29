@@ -70474,6 +70474,213 @@ Game screen: the world and level you continue from, lives, coins and score
 Game screen: health, medipacks, flares and shotgun shells
 = 游戏界面：生命值、医疗包、照明棒和霰弹
 
+AC60000.sl2 from %APPDATA%\\ArmoredCore6\\<SteamID>. COAM, loghunt points and the best rank of each replay mission. Close the game first and let Steam Cloud finish.
+= %APPDATA%\ArmoredCore6\<SteamID> 中的 AC60000.sl2。COAM、猎取日志点数和每个可重玩任务的最佳评级。请先关闭游戏并等待 Steam 云同步完成。
+
+SpSave_v2_<n>.sgd from Steam\\userdata\\<id>\\209000\\remote. Experience, level and difficulty. Close the game first and let Steam Cloud finish.
+= Steam\userdata\<id>\209000\remote 中的 SpSave_v2_<n>.sgd。经验、等级和难度。请先关闭游戏并等待 Steam 云同步完成。
+
+Saves from Saved Games\\Quantic Dream\\Detroit Become Human. A checkpoint has how the characters get along, from -100 to 100, and what has happened so far. Options.qdsav has the Extras menu and the magazines you have read. Close the game first.
+= Saved Games\Quantic Dream\Detroit Become Human 中的存档。检查点记录角色之间的关系（-100 到 100）和目前发生过的事件。Options.qdsav 记录额外内容菜单和读过的杂志。请先关闭游戏。
+
+Save files from Documents\\Marvel's Spider-Man 2. Skill points and tech parts. Close the game first.
+= Documents\Marvel's Spider-Man 2 中的存档。技能点和科技零件。请先关闭游戏。
+
+Save files from Documents\\Marvel's Spider-Man Miles Morales. Experience, skill points, activity tokens and tech parts. Close the game first.
+= Documents\Marvel's Spider-Man Miles Morales 中的存档。经验、技能点、活动代币和科技零件。请先关闭游戏。
+
+Save files from Documents\\Marvel's Spider-Man Remastered. Experience, skill points and tokens. Close the game first.
+= Documents\Marvel's Spider-Man Remastered 中的存档。经验、技能点和代币。请先关闭游戏。
+
+save_<id>.sav from %APPDATA%\\Games By Malcs\\Melvor Idle 2. Gold and other currencies, skill experience and the items in your bank. The total level follows. Close the game first.
+= %APPDATA%\Games By Malcs\Melvor Idle 2 中的 save_<id>.sav。金币和其他货币、技能经验以及银行里的物品。总等级会随之调整。请先关闭游戏。
+
+gamedata.sav from Steam\\userdata\\<id>\\241930\\remote. Level, experience, ability points and Mirian for both games in the file. Close the game first and let Steam Cloud finish.
+= Steam\userdata\<id>\241930\remote 中的 gamedata.sav。文件中两个游戏的等级、经验、能力点和米利安。请先关闭游戏并等待 Steam 云同步完成。
+
+World saves from %LOCALAPPDATA%\\RSDragonwilds\\Saved\\SaveGames. What lies in chests and the custom difficulty settings. Close the game first.
+= %LOCALAPPDATA%\RSDragonwilds\Saved\SaveGames 中的世界存档。箱子里的物品和自定义难度设置。请先关闭游戏。
+
+World files (.db) from %APPDATA%\\Axolot Games\\Scrap Mechanic\\User\\User_<id>\\Save. How many of each item you carry and keep in chests. Tools are left alone. Close the game first.
+= %APPDATA%\Axolot Games\Scrap Mechanic\User\User_<id>\Save 中的世界文件（.db）。你携带的和箱子里的每种物品的数量。工具保持不变。请先关闭游戏。
+
+SaveGameData files from %LOCALAPPDATA%\\SilentHill2\\Saved\\SaveGames. Health, drinks, syringes and ammunition. You can change an amount once you have picked up at least one. Close the game first.
+= %LOCALAPPDATA%\SilentHill2\Saved\SaveGames 中的 SaveGameData 文件。生命值、饮料、注射器和弹药。至少捡到过一个之后才能更改数量。请先关闭游戏。
+
+Player.sav from %LOCALAPPDATA%\\SurrounDead\\Saved\\SaveGames\\<slot>. Level, skill points, passive skills and needs. Close the game first.
+= %LOCALAPPDATA%\SurrounDead\Saved\SaveGames\<slot> 中的 Player.sav。等级、技能点、被动技能和需求。请先关闭游戏。
+
+COAM
+= COAM
+
+Loghunt points
+= 猎取日志点数
+
+Connor and Hank
+= 康纳与汉克
+
+Kara and Alice
+= 卡拉与爱丽丝
+
+Connor: software instability
+= 康纳：软件不稳定
+
+Connor and Amanda
+= 康纳与阿曼达
+
+Kara and Luther
+= 卡拉与卢瑟
+
+Markus and North
+= 马库斯与诺丝
+
+Markus and Josh
+= 马库斯与乔许
+
+Markus and Simon
+= 马库斯与赛门
+
+Markus: standing in Jericho
+= 马库斯：在耶利哥的声望
+
+Public opinion
+= 公众舆论
+
+Bonus points spent
+= 已花费的奖励点数
+
+Picture {0}
+= 图片 {0}
+
+Artwork
+= 原画
+
+Artwork {0}
+= 原画 {0}
+
+Making of
+= 制作花絮
+
+Video {0}
+= 视频 {0}
+
+Soundtrack
+= 原声音乐
+
+Track {0}
+= 曲目 {0}
+
+Read
+= 已读
+
+Magazine {0}
+= 杂志 {0}
+
+Tech parts
+= 科技零件
+
+Activity tokens
+= 活动代币
+
+Crime tokens
+= 犯罪代币
+
+Base tokens
+= 基地代币
+
+Backpack tokens
+= 背包代币
+
+Landmark tokens
+= 地标代币
+
+Research tokens
+= 研究代币
+
+Mirian
+= 米利安
+
+Game 1
+= 游戏 1
+
+Game 2
+= 游戏 2
+
+No building stability
+= 无建筑稳定性
+
+All building pieces unlocked
+= 已解锁所有建筑部件
+
+All crafting recipes unlocked
+= 已解锁所有制作配方
+
+Building cost (times)
+= 建造成本（倍率）
+
+Crafting cost (times)
+= 制作成本（倍率）
+
+Processing speed (times)
+= 加工速度（倍率）
+
+Peaceful enemies
+= 敌人不主动攻击
+
+Containers
+= 容器
+
+James
+= 詹姆斯
+
+Heavy bleeding
+= 大量出血
+
+Broken bone
+= 骨折
+
+Passive skill levels
+= 被动技能等级
+
+Passive skill experience
+= 被动技能经验
+
+Game screen: COAM, loghunt points and the best rank of each replay mission
+= 游戏界面：COAM、猎取日志点数和每个可重玩任务的最佳评级
+
+Game screen: experience, level and difficulty
+= 游戏界面：经验、等级和难度
+
+Game screen: how the characters get along, what has happened in the story, the bonus points, everything in the Extras menu and the magazines you have read
+= 游戏界面：角色之间的关系、剧情中发生过的事件、奖励点数、额外内容菜单的全部项目和读过的杂志
+
+Game screen: skill points and tech parts
+= 游戏界面：技能点和科技零件
+
+Game screen: experience, skill points and tokens
+= 游戏界面：经验、技能点和代币
+
+Game screen: experience, skill points, activity tokens and tech parts
+= 游戏界面：经验、技能点、活动代币和科技零件
+
+Game screen: gold and the other currencies, skill experience and the items in the bank
+= 游戏界面：金币和其他货币、技能经验以及银行里的物品
+
+Game screen: level, experience, ability points and Mirian
+= 游戏界面：等级、经验、能力点和米利安
+
+Game screen: what lies in the chests, and the custom difficulty settings
+= 游戏界面：箱子里的物品和自定义难度设置
+
+Game screen: how many of each item you carry and keep in chests
+= 游戏界面：你携带的和箱子里的每种物品的数量
+
+Game screen: health, health drinks, syringes, ammunition and what is loaded
+= 游戏界面：生命值、饮料、注射器、弹药和已装填的子弹
+
+Game screen: level, skill points, passive skills, health and needs
+= 游戏界面：等级、技能点、被动技能、生命值和需求
+
 SaveGame files from %LOCALAPPDATA%\Breathedge\Saved\SaveGames. Close the game first.
 = 位于 %LOCALAPPDATA%\Breathedge\Saved\SaveGames 的 SaveGame。请先关闭游戏。
 
@@ -74973,3 +75180,57 @@ Game screen: your cash
 
 Game screen: your hero's stats, health and gold
 = 游戏界面：英雄的属性、生命值和金币
+
+1.save (one file per slot) from Ubisoft Game Launcher\\savegames\\<account>\\4. Florins, and the smoke bombs, throwing knives, poison and bullets Ezio carries. Close the game first.
+= Ubisoft Game Launcher\\savegames\\<account>\\4 中的 1.save（每个存档位一个文件）。弗罗林金币，以及 Ezio 携带的烟雾弹、飞刀、毒药和子弹。请先关闭游戏。
+
+<letters and numbers>.dat (one file per save) from %USERPROFILE%\\AppData\\LocalLow\\Baked Games\\Prison Simulator\\Data. Money, skill points and what you carry. Close the game first.
+= %USERPROFILE%\\AppData\\LocalLow\\Baked Games\\Prison Simulator\\Data 中的 <字母和数字>.dat（每个存档一个文件）。金钱、技能点和随身物品。请先关闭游戏。
+
+<name>.lea from the League folder. The points of each driver. Close the game first.
+= League 文件夹中的 <name>.lea。每位车手的积分。请先关闭游戏。
+
+A .JSG file from the game's own folder. The energy left, up to 1,000,000. Close the game first.
+= 游戏文件夹中的 .JSG 文件。剩余能量，最多 1,000,000。请先关闭游戏。
+
+A .LBA file from the SAVE folder (the game is also called Relentless: Twinsen's Adventure). Kashes, health, magic points and clovers. Close the game first.
+= SAVE 文件夹中的 .LBA 文件（游戏又名 Relentless: Twinsen's Adventure）。卡什币、生命值、魔法点数和四叶草。请先关闭游戏。
+
+Game screen: Ezio's florins, smoke bombs, throwing knives, poison and bullets
+= 游戏界面：Ezio 的弗罗林金币、烟雾弹、飞刀、毒药和子弹
+
+Game screen: energy
+= 游戏界面：能量
+
+Game screen: kashes, health, magic points and clovers
+= 游戏界面：卡什币、生命值、魔法点数和四叶草
+
+Game screen: money, the prison's funds, skill points and what you carry
+= 游戏界面：金钱、监狱资金、技能点和随身物品
+
+Game screen: score
+= 游戏界面：得分
+
+Game screen: the money of each saved game
+= 游戏界面：每个存档的金钱
+
+Game screen: the points of each driver in a league
+= 游戏界面：联赛中每位车手的积分
+
+Guard
+= 狱警
+
+Prison funds
+= 监狱资金
+
+SAVEGAME.DBS from the game folder, or a .SGM file of Wizardry Gold. Gold, experience, attributes and spell points. Close the game first.
+= 游戏文件夹中的 SAVEGAME.DBS，或 Wizardry Gold 的 .SGM 文件。金币、经验、属性和法术点数。请先关闭游戏。
+
+Save<number>.aww from the game's own folder. The score. Close the game first.
+= 游戏文件夹中的 Save<number>.aww。得分。请先关闭游戏。
+
+SavefileSet_0.dat from the save_steam folder. The money of each saved game. Close the game first.
+= save_steam 文件夹中的 SavefileSet_0.dat。每个存档的金钱。请先关闭游戏。
+
+Score when the level began
+= 关卡开始时的得分
