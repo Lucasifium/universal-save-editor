@@ -47377,8 +47377,8 @@ Saves from patch 2.0 and older keep the level, street cred and attributes in a w
 Game screen: money and driver name of a career profile file (the PC game); the file's three checksums are made again on save, and the career stage is shown
 = Oyun ekranı: bir kariyer profili dosyasının (PC oyunu) parası ve sürücü adı; dosyanın üç sağlama toplamı kaydederken yeniden hesaplanır ve kariyer aşaması gösterilir
 
-A career profile of the PC game (54,966 bytes, no extension); the file's three checksums are made again on save. The career stage is shown only (0 is the intro, 1 to 5 the career, 6 after it).
-= PC oyununun bir kariyer profili (54.966 bayt, uzantısız); dosyanın üç sağlama toplamı kaydederken yeniden hesaplanır. Kariyer aşaması yalnızca gösterilir (0 giriş, 1 ile 5 arası kariyer, 6 kariyerden sonrası).
+A career profile of the PC game (54,966 bytes, no extension) or a GameCube save (.gci); the file's three checksums are made again on save. The career stage is shown only (0 is the intro, 1 to 5 the career, 6 after it).
+= PC oyununun bir kariyer profili (54.966 bayt, uzantısız) veya bir GameCube kaydı (.gci); dosyanın üç sağlama toplamı kaydederken yeniden hesaplanır. Kariyer aşaması yalnızca gösterilir (0 giriş, 1 ile 5 arası kariyer, 6 kariyerden sonrası).
 
 Driver name
 = Sürücü adı
@@ -80723,6 +80723,108 @@ systemData (title id 01007AD00013E000)
 wiiking2.sav (title id 01002DA013484000)
 = wiiking2.sav (title id 01002DA013484000)
 
+A Game Boy save from an emulator or a cartridge. You can change the money and each character's HP and stats.
+= Bir emülatörden ya da kartuştan alınmış Game Boy kaydı. Değiştirilebilenler: para ve her karakterin HP'si ile özellikleri.
+
+A Game Boy save from an emulator or a cartridge. You can change the money and each character's level, HP and MP.
+= Bir emülatörden ya da kartuştan alınmış Game Boy kaydı. Değiştirilebilenler: para ve her karakterin seviyesi, HP'si ve MP'si.
+
+An NES save from an emulator or a cartridge. You can change the money and each character's level, experience and HP.
+= Bir emülatörden ya da kartuştan alınmış NES kaydı. Değiştirilebilenler: para ve her karakterin seviyesi, deneyimi ve HP'si.
+
+A saved game (.pir) from the game's save disk. You can change the gold.
+= Oyunun kayıt disketindeki bir kayıt (.pir). Altın değiştirilebilir.
+
+A saved game (CIVIL0.SVE) from the game's save disk. You can change your gold, government and advances, your rivals' gold, and the size, food, shields and buildings of your cities.
+= Oyunun kayıt disketindeki bir kayıt (CIVIL0.SVE). Değiştirilebilenler: altının, yönetim biçimin ve gelişmelerin, rakiplerinin altını ve şehirlerinin büyüklüğü, yiyeceği, kalkanları ve binaları.
+
+A saved game (save01.mm3) from the game's save disk. You can change the party's gold, gems and food, and each character's level, experience, points and attributes.
+= Oyunun kayıt disketindeki bir kayıt (save01.mm3). Değiştirilebilenler: grubun altını, mücevherleri ve yiyeceği ile her karakterin seviyesi, deneyimi, puanları ve nitelikleri.
+
+One character to a file. Copy it off the game's save disk or drawer, and put it back afterwards. You can change the experience, Hit Points, abilities and money.
+= Her dosyada bir karakter. Dosyayı oyunun kayıt disketinden ya da klasöründen kopyala, sonra yerine geri koy. Değiştirilebilenler: deneyim, can puanları, yetenek değerleri ve para.
+
+The game's save disk or drawer: an Amiga emulator keeps a save disk as an .adf image, and a game installed on a hard disk keeps its saves in its own drawer
+= Oyunun kayıt disketi ya da klasörü: bir Amiga emülatörü kayıt disketini .adf imajı olarak tutar, sabit diske kurulan bir oyun ise kayıtlarını kendi klasöründe saklar
+
+Game screen: experience, Hit Points, abilities and money of a character
+= Oyun ekranı: bir karakterin deneyimi, can puanları, yetenek değerleri ve parası
+
+Game screen: GP, and each character's HP and stats
+= Oyun ekranı: GP ve her karakterin HP'si ile özellikleri
+
+Game screen: GP, and each character's level, HP, MP and stats
+= Oyun ekranı: GP ve her karakterin seviyesi, HP'si, MP'si ve özellikleri
+
+Game screen: gold, and each character's level, experience, HP and MP
+= Oyun ekranı: altın ve her karakterin seviyesi, deneyimi, HP'si ve MP'si
+
+Game screen: gold, gems and food, and each character's level, experience, points and attributes
+= Oyun ekranı: altın, mücevher ve yiyecek ile her karakterin seviyesi, deneyimi, puanları ve nitelikleri
+
+Game screen: gold, government, advances, the rivals' gold, and the size, food, shields and buildings of your cities
+= Oyun ekranı: altın, yönetim biçimi, gelişmeler, rakiplerin altını ve şehirlerinin büyüklüğü, yiyeceği, kalkanları ve binaları
+
+Game screen: money, and each party member's level, HP and MP
+= Oyun ekranı: para ve her grup üyesinin seviyesi, HP'si ve MP'si
+
+Game screen: money, the bank, and each character's level, experience, HP, PP and stats
+= Oyun ekranı: para, banka ve her karakterin seviyesi, deneyimi, HP'si, PP'si ve özellikleri
+
+Abilities now
+= Şu anki yetenek değerleri
+
+Advances
+= Gelişmeler
+
+Cleric
+= Rahip
+
+Fight
+= Dövüş
+
+Government
+= Yönetim biçimi
+
+Magic-User
+= Büyücü
+
+Mfg. Plant
+= Üretim tesisi
+
+Palace
+= Saray
+
+Paladin
+= Paladin
+
+Research so far
+= Şimdiye kadarki araştırma
+
+Strength %
+= Güç %
+
+A GameCube save (.gci). You can change the terabytes that pay for upgrades. The game keeps them in two counts.
+= Bir GameCube kaydı (.gci). Yükseltmeleri satın aldığın terabaytları değiştirebilirsin. Oyun bunları iki ayrı sayaçta tutar.
+
+An SNES save from an emulator or a cartridge. You can change the gold and how many of each item you carry.
+= Bir emülatörden veya kartuştan alınmış SNES kaydı. Altını ve taşıdığın her eşyanın adedini değiştirebilirsin.
+
+An SNES save from an emulator or a cartridge. You can change the money and each character's experience, HP, AP and stats.
+= Bir emülatörden veya kartuştan alınmış SNES kaydı. Parayı ve her karakterin deneyimini, HP, AP ve özelliklerini değiştirebilirsin.
+
+Game screen: money, and each character's experience, HP, AP and stats
+= Oyun ekranı: para ve her karakterin deneyimi, HP, AP ve özellikleri
+
+Game screen: terabytes
+= Oyun ekranı: terabaytlar
+
+Terabytes, first count
+= Terabayt, birinci sayaç
+
+Terabytes, second count
+= Terabayt, ikinci sayaç
+
 Tasks
 = Görevler
 
@@ -81035,9 +81137,6 @@ Thrust
 Club
 = Sopa
 
-Fight
-= Dövüş
-
 Shoot
 = Atış
 
@@ -81052,6 +81151,12 @@ Anti-magic
 
 Anti-fire
 = Ateş direnci
+
+Game screen: each character's HP and BP
+= Oyun ekranı: her karakterin HP ve BP değerleri
+
+An NES save from an emulator or a cartridge. You can change each character's HP and BP.
+= Bir emülatörden ya da kartuştan alınmış NES kaydı. Değiştirilebilenler: her karakterin HP ve BP değerleri.
 
 Game screen: gold and every character's level, HP and AP
 = Oyun ekranı: altın ve her karakter için seviye, HP ve AP
@@ -81172,6 +81277,18 @@ Jewels
 
 Raises every alchemy ingredient to 99, the most the game lets you carry.
 = Her simya malzemesini oyunun taşımanıza izin verdiği en yüksek sayı olan 99'a çıkarır.
+
+Game screen: gold, HP and MP
+= Oyun ekranı: altın, HP ve MP
+
+A Game Boy save from an emulator or a cartridge. You can change the gold, HP and MP.
+= Bir emülatörden ya da kartuştan alınmış Game Boy kaydı. Değiştirilebilenler: altın, HP ve MP.
+
+Game screen: gold, items, and each character's HP, MP and stats
+= Oyun ekranı: altın, eşyalar ve her karakterin HP, MP ve özellikleri
+
+A Game Boy save of the Japanese version (Selection II) from an emulator or a cartridge. You can change the gold, the items, and each character's HP, MP and stats.
+= Bir emülatörden ya da kartuştan alınmış, Japonca sürüme (Selection II) ait Game Boy kaydı. Değiştirilebilenler: altın, eşyalar ve her karakterin HP, MP ve özellikleri.
 
 Save 1: materials
 = Kayıt 1: malzemeler
@@ -81412,9 +81529,6 @@ Outing Tickets
 
 Miis
 = Mii'ler
-
-Cleric
-= Rahip
 
 Pop Star
 = Pop Yıldızı
@@ -81812,6 +81926,46 @@ Slot 20: items
 
 Game screen: money, souls, items, ammunition and gifts in every slot
 = Oyun ekranı: her slottaki para, ruhlar, eşyalar, cephane ve hediyeler
+
+Ring name
+= Ring adı
+
+Game screen: every wrestler's name and ring name, for each of the four outfits
+= Oyun ekranı: dört kıyafetin her biri için her güreşçinin adı ve ring adı
+
+High scores 1
+= Yüksek skorlar 1
+
+High scores 2
+= Yüksek skorlar 2
+
+High scores 3
+= Yüksek skorlar 3
+
+High scores 4
+= Yüksek skorlar 4
+
+High scores 5
+= Yüksek skorlar 5
+
+High scores 6
+= Yüksek skorlar 6
+
+High scores 7
+= Yüksek skorlar 7
+
+High scores 8
+= Yüksek skorlar 8
+
+High scores 9
+= Yüksek skorlar 9
+
+High scores 10
+= Yüksek skorlar 10
+
+Game screen: the scores in all ten high score tables
+= Oyun ekranı: on yüksek skor tablosunun tümündeki skorlar
+
 
 Matchsticks
 = Kibritler

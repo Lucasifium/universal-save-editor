@@ -1,0 +1,21 @@
+!kind|Final Fantasy Legend III save
+!size|2000
+!size|8000
+!slots|2d8|4
+!is|0|c66283
+!le|9|u8|99|60|5
+!not|9|u8
+!sum|u24|u8|6|2d8|3
+General>GP|1e6|u24|0..999999
+%Characters|6|60|Character 1=0|Character 2=1|Character 3=2|Character 4=3|Guest=4
+?3|u8|99
+Level|3|u8|1..99
+HP|10|u16|0..999
+Max HP|12|u16|1..999
+MP|14|u16|0..999
+Max MP|16|u16|0..999
+Attack|18|u8|0..99
+Defense|19|u8|0..99
+Agility|1a|u8|0..99
+Magic|1b|u8|0..99
+%

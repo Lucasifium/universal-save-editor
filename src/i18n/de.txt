@@ -47379,8 +47379,8 @@ Saves from patch 2.0 and older keep the level, street cred and attributes in a w
 Game screen: money and driver name of a career profile file (the PC game); the file's three checksums are made again on save, and the career stage is shown
 = Spielansicht: Geld und Fahrername einer Karriere-Profildatei (PC-Spiel); die drei Prüfsummen der Datei werden beim Speichern neu berechnet, die Karrierestufe wird angezeigt
 
-A career profile of the PC game (54,966 bytes, no extension); the file's three checksums are made again on save. The career stage is shown only (0 is the intro, 1 to 5 the career, 6 after it).
-= Ein Karriereprofil des PC-Spiels (54.966 Bytes, ohne Endung); die drei Prüfsummen der Datei werden beim Speichern neu berechnet. Die Karrierestufe wird nur angezeigt (0 ist das Intro, 1 bis 5 die Karriere, 6 danach).
+A career profile of the PC game (54,966 bytes, no extension) or a GameCube save (.gci); the file's three checksums are made again on save. The career stage is shown only (0 is the intro, 1 to 5 the career, 6 after it).
+= Ein Karriereprofil des PC-Spiels (54.966 Bytes, ohne Endung) oder ein GameCube-Spielstand (.gci); die drei Prüfsummen der Datei werden beim Speichern neu berechnet. Die Karrierestufe wird nur angezeigt (0 ist das Intro, 1 bis 5 die Karriere, 6 danach).
 
 Driver name
 = Fahrername
@@ -80726,6 +80726,108 @@ systemData (title id 01007AD00013E000)
 wiiking2.sav (title id 01002DA013484000)
 = wiiking2.sav (Title-ID 01002DA013484000)
 
+A Game Boy save from an emulator or a cartridge. You can change the money and each character's HP and stats.
+= Ein Game-Boy-Spielstand aus einem Emulator oder von einem Modul. Änderbar sind: Geld, TP und Werte jeder Figur.
+
+A Game Boy save from an emulator or a cartridge. You can change the money and each character's level, HP and MP.
+= Ein Game-Boy-Spielstand aus einem Emulator oder von einem Modul. Änderbar sind: Geld sowie Stufe, TP und MP jeder Figur.
+
+An NES save from an emulator or a cartridge. You can change the money and each character's level, experience and HP.
+= Ein NES-Spielstand aus einem Emulator oder von einem Modul. Änderbar sind: Geld sowie Stufe, Erfahrung und TP jeder Figur.
+
+A saved game (.pir) from the game's save disk. You can change the gold.
+= Ein Spielstand (.pir) von der Speicherdiskette des Spiels. Änderbar ist das Gold.
+
+A saved game (CIVIL0.SVE) from the game's save disk. You can change your gold, government and advances, your rivals' gold, and the size, food, shields and buildings of your cities.
+= Ein Spielstand (CIVIL0.SVE) von der Speicherdiskette des Spiels. Änderbar sind dein Gold, deine Regierungsform und Fortschritte, das Gold der Rivalen sowie Größe, Nahrung, Schilde und Gebäude deiner Städte.
+
+A saved game (save01.mm3) from the game's save disk. You can change the party's gold, gems and food, and each character's level, experience, points and attributes.
+= Ein Spielstand (save01.mm3) von der Speicherdiskette des Spiels. Änderbar sind Gold, Edelsteine und Nahrung der Gruppe sowie Stufe, Erfahrung, Punkte und Attribute jeder Figur.
+
+One character to a file. Copy it off the game's save disk or drawer, and put it back afterwards. You can change the experience, Hit Points, abilities and money.
+= Eine Figur pro Datei. Kopiere sie von der Speicherdiskette oder aus dem Ordner des Spiels und lege sie danach wieder zurück. Änderbar sind Erfahrung, Trefferpunkte, Fähigkeiten und Geld.
+
+The game's save disk or drawer: an Amiga emulator keeps a save disk as an .adf image, and a game installed on a hard disk keeps its saves in its own drawer
+= Die Speicherdiskette oder der Ordner des Spiels: Ein Amiga-Emulator hält eine Speicherdiskette als .adf-Abbild, ein auf Festplatte installiertes Spiel legt seine Spielstände in seinem eigenen Ordner ab
+
+Game screen: experience, Hit Points, abilities and money of a character
+= Spielansicht: Erfahrung, Trefferpunkte, Fähigkeiten und Geld einer Figur
+
+Game screen: GP, and each character's HP and stats
+= Spielansicht: GP sowie TP und Werte jeder Figur
+
+Game screen: GP, and each character's level, HP, MP and stats
+= Spielansicht: GP sowie Stufe, TP, MP und Werte jeder Figur
+
+Game screen: gold, and each character's level, experience, HP and MP
+= Spielansicht: Gold sowie Stufe, Erfahrung, TP und MP jeder Figur
+
+Game screen: gold, gems and food, and each character's level, experience, points and attributes
+= Spielansicht: Gold, Edelsteine und Nahrung sowie Stufe, Erfahrung, Punkte und Attribute jeder Figur
+
+Game screen: gold, government, advances, the rivals' gold, and the size, food, shields and buildings of your cities
+= Spielansicht: Gold, Regierungsform, Fortschritte, das Gold der Rivalen sowie Größe, Nahrung, Schilde und Gebäude deiner Städte
+
+Game screen: money, and each party member's level, HP and MP
+= Spielansicht: Geld sowie Stufe, TP und MP jedes Gruppenmitglieds
+
+Game screen: money, the bank, and each character's level, experience, HP, PP and stats
+= Spielansicht: Geld, Bank sowie Stufe, Erfahrung, TP, PP und Werte jeder Figur
+
+Abilities now
+= Fähigkeiten jetzt
+
+Advances
+= Fortschritte
+
+Cleric
+= Kleriker
+
+Fight
+= Kampf
+
+Government
+= Regierungsform
+
+Magic-User
+= Magier
+
+Mfg. Plant
+= Fertigungswerk
+
+Palace
+= Palast
+
+Paladin
+= Paladin
+
+Research so far
+= Bisherige Forschung
+
+Strength %
+= Stärke %
+
+A GameCube save (.gci). You can change the terabytes that pay for upgrades. The game keeps them in two counts.
+= Ein GameCube-Spielstand (.gci). Änderbar sind die Terabytes, mit denen du Upgrades bezahlst. Das Spiel führt sie in zwei Zählern.
+
+An SNES save from an emulator or a cartridge. You can change the gold and how many of each item you carry.
+= Ein SNES-Spielstand aus einem Emulator oder von einem Modul. Änderbar sind das Gold und die Anzahl jedes Gegenstands, den du trägst.
+
+An SNES save from an emulator or a cartridge. You can change the money and each character's experience, HP, AP and stats.
+= Ein SNES-Spielstand aus einem Emulator oder von einem Modul. Änderbar sind das Geld sowie Erfahrung, TP, AP und Werte jeder Figur.
+
+Game screen: money, and each character's experience, HP, AP and stats
+= Spielansicht: Geld sowie Erfahrung, TP, AP und Werte jeder Figur
+
+Game screen: terabytes
+= Spielansicht: Terabytes
+
+Terabytes, first count
+= Terabytes, erster Zähler
+
+Terabytes, second count
+= Terabytes, zweiter Zähler
+
 Tasks
 = Aufgaben
 
@@ -81038,9 +81140,6 @@ Thrust
 Club
 = Keule
 
-Fight
-= Kämpfen
-
 Shoot
 = Schießen
 
@@ -81055,6 +81154,12 @@ Anti-magic
 
 Anti-fire
 = Feuerschutz
+
+Game screen: each character's HP and BP
+= Spielansicht: TP und BP jeder Figur
+
+An NES save from an emulator or a cartridge. You can change each character's HP and BP.
+= Ein NES-Spielstand aus einem Emulator oder von einem Modul. Änderbar sind: TP und BP jeder Figur.
 
 Game screen: gold and every character's level, HP and AP
 = Spielansicht: Gold und Stufe, HP und AP jeder Figur
@@ -81175,6 +81280,18 @@ Jewels
 
 Raises every alchemy ingredient to 99, the most the game lets you carry.
 = Setzt jede Alchemiezutat auf 99, mehr lässt das Spiel nicht zu.
+
+Game screen: gold, HP and MP
+= Spielansicht: Gold, TP und MP
+
+A Game Boy save from an emulator or a cartridge. You can change the gold, HP and MP.
+= Ein Game-Boy-Spielstand aus einem Emulator oder von einem Modul. Änderbar sind: Gold, TP und MP.
+
+Game screen: gold, items, and each character's HP, MP and stats
+= Spielansicht: Gold, Gegenstände sowie TP, MP und Werte jeder Figur
+
+A Game Boy save of the Japanese version (Selection II) from an emulator or a cartridge. You can change the gold, the items, and each character's HP, MP and stats.
+= Ein Game-Boy-Spielstand der japanischen Fassung (Selection II) aus einem Emulator oder von einem Modul. Änderbar sind: Gold, Gegenstände sowie TP, MP und Werte jeder Figur.
 
 Save 1: materials
 = Spielstand 1: Materialien
@@ -81415,9 +81532,6 @@ Outing Tickets
 
 Miis
 = Miis
-
-Cleric
-= Kleriker
 
 Pop Star
 = Popstar
@@ -81815,6 +81929,46 @@ Slot 20: items
 
 Game screen: money, souls, items, ammunition and gifts in every slot
 = Spielansicht: Geld, Seelen, Gegenstände, Munition und Geschenke in jedem Speicherplatz
+
+Ring name
+= Ringname
+
+Game screen: every wrestler's name and ring name, for each of the four outfits
+= Spielansicht: Name und Ringname jedes Wrestlers für jedes der vier Outfits
+
+High scores 1
+= Highscores 1
+
+High scores 2
+= Highscores 2
+
+High scores 3
+= Highscores 3
+
+High scores 4
+= Highscores 4
+
+High scores 5
+= Highscores 5
+
+High scores 6
+= Highscores 6
+
+High scores 7
+= Highscores 7
+
+High scores 8
+= Highscores 8
+
+High scores 9
+= Highscores 9
+
+High scores 10
+= Highscores 10
+
+Game screen: the scores in all ten high score tables
+= Spielansicht: die Punktzahlen in allen zehn Highscore-Tabellen
+
 
 Matchsticks
 = Streichhölzer

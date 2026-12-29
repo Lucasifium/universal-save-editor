@@ -17,9 +17,9 @@ const YEAR: usize = 614;
 const FOOD: usize = 618;
 const MONEY: usize = 638;
 
-const SEXES: [&str; 2] = ["Male", "Female"];
-const RACES: [&str; 5] = ["Human", "Elf", "Dwarf", "Gnome", "Half-orc"];
-const CLASSES: [&str; 10] = ["Knight", "Paladin", "Archer", "Cleric", "Sorcerer", "Robber", "Ninja", "Barbarian", "Druid", "Ranger"];
+pub(super) const SEXES: [&str; 2] = ["Male", "Female"];
+pub(super) const RACES: [&str; 5] = ["Human", "Elf", "Dwarf", "Gnome", "Half-orc"];
+pub(super) const CLASSES: [&str; 10] = ["Knight", "Paladin", "Archer", "Cleric", "Sorcerer", "Robber", "Ninja", "Barbarian", "Druid", "Ranger"];
 const CONDITIONS: [&str; 16] = [
     "Cursed", "Heart broken", "Weak", "Poisoned", "Diseased", "Insane", "In love", "Drunk", "Asleep", "Depressed", "Confused", "Paralyzed",
     "Unconscious", "Dead", "Stoned", "Eradicated",
