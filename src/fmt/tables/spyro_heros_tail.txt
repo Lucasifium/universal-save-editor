@@ -1,0 +1,15 @@
+!kind|Spyro A Hero's Tail save
+!size|218c4
+!is|40|03000000
+!is|54|d3000001
+General>Gems|2188|u32|0..99999999
+General>Gems collected in total|218c|u32|-
+General>Health|2184|u32|0..160
+General>Lock picks|2190|u8|0..99
+General>Light gems|21d6|u8|0..100
+General>Dark gems|21d7|u8|0..40
+General>Dragon eggs|21d8|u8|0..80
+Ammo>Fire bombs|2194|u8|0..100
+Ammo>Ice missiles|2198|u8|0..100
+Ammo>Aqua bombs|219c|u8|0..100
+Ammo>Ball lightning|21a0|u8|0..100

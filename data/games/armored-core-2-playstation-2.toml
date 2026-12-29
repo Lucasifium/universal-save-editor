@@ -1,0 +1,26 @@
+name = "Armored Core 2 (PlayStation 2)"
+tab = "Raven"
+accent = [80, 100, 130]
+kind = "Armored Core 2 save"
+markers = ["/General/Credits", "/System info/Sorties"]
+subtitle = "The memory card file of an emulator, or one save taken from it."
+tiles = [
+    ["Credits", "/General/Credits"],
+]
+
+[[sections]]
+title = "General"
+rows = [
+    ["Credits", "/General/Credits"],
+    ["Overweight cores allowed", "/General/Overweight cores allowed"],
+    ["Arena rank", "/General/Arena rank"],
+]
+
+[[sections]]
+title = "System info"
+rows = [
+    ["Sorties", "/System info/Sorties"],
+    ["Successful sorties", "/System info/Successful sorties"],
+    ["Arena challenges", "/System info/Arena challenges"],
+    ["Arena victories", "/System info/Arena victories"],
+]

@@ -1,0 +1,7 @@
+!kind|SpyHunter save
+!size|ae4
+!slots|3a0|3|0
+!not|4|u8
+!is|20|900100001200000000
+!le|37c|u32|65
+General>Objective points|37c|u32|0..65

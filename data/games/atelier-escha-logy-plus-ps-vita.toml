@@ -1,0 +1,12 @@
+name = "Atelier Escha & Logy Plus (PS Vita)"
+tab = "Cole"
+accent = [110, 140, 200]
+kind = "Atelier Escha & Logy save"
+markers = ["/Resources/Cole"]
+subtitle = "A save taken off the console unlocked. You can change the Cole."
+
+[[sections]]
+title = "Resources"
+rows = [
+    ["Cole", "/Resources/Cole"],
+]

@@ -1,0 +1,110 @@
+name = "Onimusha: Warlords (PlayStation 2)"
+tab = "Samanosuke"
+accent = [130, 50, 50]
+kind = "Onimusha Warlords save"
+markers = ["/Info/Slots in use"]
+subtitle = "The memory card file of an emulator, or one save taken from it."
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Enhancement points", "/Slot 1/General/Enhancement points"],
+    ["Souls collected in total", "/Slot 1/General/Souls collected in total"],
+]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Enhancement points", "/Slot 2/General/Enhancement points"],
+    ["Souls collected in total", "/Slot 2/General/Souls collected in total"],
+]
+
+[[sections]]
+title = "Slot 3"
+rows = [
+    ["Enhancement points", "/Slot 3/General/Enhancement points"],
+    ["Souls collected in total", "/Slot 3/General/Souls collected in total"],
+]
+
+[[sections]]
+title = "Slot 4"
+rows = [
+    ["Enhancement points", "/Slot 4/General/Enhancement points"],
+    ["Souls collected in total", "/Slot 4/General/Souls collected in total"],
+]
+
+[[sections]]
+title = "Slot 5"
+rows = [
+    ["Enhancement points", "/Slot 5/General/Enhancement points"],
+    ["Souls collected in total", "/Slot 5/General/Souls collected in total"],
+]
+
+[[sections]]
+title = "Slot 6"
+rows = [
+    ["Enhancement points", "/Slot 6/General/Enhancement points"],
+    ["Souls collected in total", "/Slot 6/General/Souls collected in total"],
+]
+
+[[sections]]
+title = "Slot 7"
+rows = [
+    ["Enhancement points", "/Slot 7/General/Enhancement points"],
+    ["Souls collected in total", "/Slot 7/General/Souls collected in total"],
+]
+
+[[sections]]
+title = "Slot 8"
+rows = [
+    ["Enhancement points", "/Slot 8/General/Enhancement points"],
+    ["Souls collected in total", "/Slot 8/General/Souls collected in total"],
+]
+
+[[tables]]
+title = "Slot 1: items"
+path = "/Slot 1/Items"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 2: items"
+path = "/Slot 2/Items"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 3: items"
+path = "/Slot 3/Items"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 4: items"
+path = "/Slot 4/Items"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 5: items"
+path = "/Slot 5/Items"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 6: items"
+path = "/Slot 6/Items"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 7: items"
+path = "/Slot 7/Items"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 8: items"
+path = "/Slot 8/Items"
+name = []
+cols = [["Quantity", ""]]

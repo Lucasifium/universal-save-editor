@@ -1,0 +1,157 @@
+name = "Perfect Dark (N64, emulator saves)"
+tab = "Agents"
+accent = [70, 110, 190]
+kind = "Perfect Dark save"
+markers = ["/Info/Files in use"]
+subtitle = "The cartridge save (.eep) of an emulator, or its Controller Pak file (.mpk or .n64)."
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Name", "/Slot 1/General/Name"],
+    ["Play time (seconds)", "/Slot 1/General/Play time (seconds)"],
+    ["Sound volume", "/Slot 1/General/Sound volume"],
+    ["Music volume", "/Slot 1/General/Music volume"],
+]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Name", "/Slot 2/General/Name"],
+    ["Play time (seconds)", "/Slot 2/General/Play time (seconds)"],
+    ["Sound volume", "/Slot 2/General/Sound volume"],
+    ["Music volume", "/Slot 2/General/Music volume"],
+]
+
+[[sections]]
+title = "Slot 3"
+rows = [
+    ["Name", "/Slot 3/General/Name"],
+    ["Play time (seconds)", "/Slot 3/General/Play time (seconds)"],
+    ["Sound volume", "/Slot 3/General/Sound volume"],
+    ["Music volume", "/Slot 3/General/Music volume"],
+]
+
+[[sections]]
+title = "Slot 4"
+rows = [
+    ["Name", "/Slot 4/General/Name"],
+    ["Play time (seconds)", "/Slot 4/General/Play time (seconds)"],
+    ["Sound volume", "/Slot 4/General/Sound volume"],
+    ["Music volume", "/Slot 4/General/Music volume"],
+]
+
+[[tables]]
+title = "Slot 1: best times in seconds"
+path = "/Slot 1/Best times"
+name = []
+cols = [["Agent", "/Agent"], ["Special Agent", "/Special Agent"], ["Perfect Agent", "/Perfect Agent"]]
+
+[[tables]]
+title = "Slot 1: co-operative missions finished"
+path = "/Slot 1/Co-operative missions"
+name = []
+cols = [["Agent", "/Agent"], ["Special Agent", "/Special Agent"], ["Perfect Agent", "/Perfect Agent"]]
+
+[[tables]]
+title = "Slot 1: challenges"
+path = "/Slot 1/Challenges"
+name = []
+cols = [["1 player", "/1 player"], ["2 players", "/2 players"], ["3 players", "/3 players"], ["4 players", "/4 players"]]
+
+[[tables]]
+title = "Slot 1: weapons"
+path = "/Slot 1/Weapons"
+name = []
+cols = [["Found", "/Found"], ["Medal", "/Medal"]]
+
+[[tables]]
+title = "Slot 2: best times in seconds"
+path = "/Slot 2/Best times"
+name = []
+cols = [["Agent", "/Agent"], ["Special Agent", "/Special Agent"], ["Perfect Agent", "/Perfect Agent"]]
+
+[[tables]]
+title = "Slot 2: co-operative missions finished"
+path = "/Slot 2/Co-operative missions"
+name = []
+cols = [["Agent", "/Agent"], ["Special Agent", "/Special Agent"], ["Perfect Agent", "/Perfect Agent"]]
+
+[[tables]]
+title = "Slot 2: challenges"
+path = "/Slot 2/Challenges"
+name = []
+cols = [["1 player", "/1 player"], ["2 players", "/2 players"], ["3 players", "/3 players"], ["4 players", "/4 players"]]
+
+[[tables]]
+title = "Slot 2: weapons"
+path = "/Slot 2/Weapons"
+name = []
+cols = [["Found", "/Found"], ["Medal", "/Medal"]]
+
+[[tables]]
+title = "Slot 3: best times in seconds"
+path = "/Slot 3/Best times"
+name = []
+cols = [["Agent", "/Agent"], ["Special Agent", "/Special Agent"], ["Perfect Agent", "/Perfect Agent"]]
+
+[[tables]]
+title = "Slot 3: co-operative missions finished"
+path = "/Slot 3/Co-operative missions"
+name = []
+cols = [["Agent", "/Agent"], ["Special Agent", "/Special Agent"], ["Perfect Agent", "/Perfect Agent"]]
+
+[[tables]]
+title = "Slot 3: challenges"
+path = "/Slot 3/Challenges"
+name = []
+cols = [["1 player", "/1 player"], ["2 players", "/2 players"], ["3 players", "/3 players"], ["4 players", "/4 players"]]
+
+[[tables]]
+title = "Slot 3: weapons"
+path = "/Slot 3/Weapons"
+name = []
+cols = [["Found", "/Found"], ["Medal", "/Medal"]]
+
+[[tables]]
+title = "Slot 4: best times in seconds"
+path = "/Slot 4/Best times"
+name = []
+cols = [["Agent", "/Agent"], ["Special Agent", "/Special Agent"], ["Perfect Agent", "/Perfect Agent"]]
+
+[[tables]]
+title = "Slot 4: co-operative missions finished"
+path = "/Slot 4/Co-operative missions"
+name = []
+cols = [["Agent", "/Agent"], ["Special Agent", "/Special Agent"], ["Perfect Agent", "/Perfect Agent"]]
+
+[[tables]]
+title = "Slot 4: challenges"
+path = "/Slot 4/Challenges"
+name = []
+cols = [["1 player", "/1 player"], ["2 players", "/2 players"], ["3 players", "/3 players"], ["4 players", "/4 players"]]
+
+[[tables]]
+title = "Slot 4: weapons"
+path = "/Slot 4/Weapons"
+name = []
+cols = [["Found", "/Found"], ["Medal", "/Medal"]]
+
+[[tables]]
+title = "Combat Simulator players"
+path = "/Combat Simulator players"
+name = ["/Name"]
+cols = [
+    ["Play time (seconds)", "/Play time (seconds)"],
+    ["Kills", "/Kills"],
+    ["Deaths", "/Deaths"],
+    ["Games played", "/Games played"],
+    ["Games won", "/Games won"],
+    ["Games lost", "/Games lost"],
+    ["Headshots", "/Headshots"],
+    ["Ammo used", "/Ammo used"],
+    ["Accuracy medals", "/Accuracy medals"],
+    ["Headshot medals", "/Headshot medals"],
+    ["KillMaster medals", "/KillMaster medals"],
+    ["Survivor medals", "/Survivor medals"],
+]

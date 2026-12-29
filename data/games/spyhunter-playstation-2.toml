@@ -1,0 +1,24 @@
+name = "SpyHunter (PlayStation 2)"
+tab = "Agents"
+accent = [70, 80, 90]
+kind = "SpyHunter save"
+markers = ["/Info/Slots in use"]
+subtitle = "The memory card file of an emulator, or one save taken from it."
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Objective points", "/Slot 1/General/Objective points"],
+]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Objective points", "/Slot 2/General/Objective points"],
+]
+
+[[sections]]
+title = "Slot 3"
+rows = [
+    ["Objective points", "/Slot 3/General/Objective points"],
+]

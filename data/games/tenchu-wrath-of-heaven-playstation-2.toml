@@ -1,0 +1,54 @@
+name = "Tenchu: Wrath of Heaven (PlayStation 2)"
+tab = "Ninja"
+accent = [110, 40, 40]
+kind = "Tenchu Wrath of Heaven save"
+markers = ["/Rikimaru's abilities/Shoulder Thrust", "/Ayame's abilities/Somersault Kick"]
+subtitle = "The memory card file of an emulator, or one save taken from it."
+
+[[tables]]
+title = "Rikimaru's items"
+path = "/Rikimaru's items"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Ayame's items"
+path = "/Ayame's items"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Tesshu's items"
+path = "/Tesshu's items"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Rikimaru's abilities"
+path = "/Rikimaru's abilities"
+name = []
+cols = [["Unlocked", ""]]
+
+[[tables]]
+title = "Ayame's abilities"
+path = "/Ayame's abilities"
+name = []
+cols = [["Unlocked", ""]]
+
+[[tables]]
+title = "Rikimaru's missions"
+path = "/Rikimaru's missions"
+name = []
+cols = [["Done", ""]]
+
+[[tables]]
+title = "Ayame's missions"
+path = "/Ayame's missions"
+name = []
+cols = [["Done", ""]]
+
+[[tables]]
+title = "Tesshu's missions"
+path = "/Tesshu's missions"
+name = []
+cols = [["Done", ""]]

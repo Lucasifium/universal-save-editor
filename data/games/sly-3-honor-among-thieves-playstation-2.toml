@@ -1,0 +1,21 @@
+name = "Sly 3: Honor Among Thieves (PlayStation 2)"
+tab = "Challenges"
+accent = [50, 90, 150]
+kind = "Sly 3: Honor Among Thieves save"
+markers = ["/Coins/Coins", "/Challenges/Air Time"]
+subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change coins and challenges."
+tiles = [
+    ["Coins", "/Coins/Coins"],
+]
+
+[[sections]]
+title = "General"
+rows = [
+    ["Coins", "/Coins/Coins"],
+]
+
+[[tables]]
+title = "Challenges"
+path = "/Challenges"
+name = []
+cols = [["Finished", ""]]

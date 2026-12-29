@@ -30312,7 +30312,7 @@ Complimentary ID obtained
 = Identificación de cortesía obtenida
 
 Controls
-= Controls
+= Controles
 
 Crab
 = Crab
@@ -76900,6 +76900,72 @@ Game screen: money and items
 Game screen: toilet paper and premium coins
 = Pantalla del juego: papel higiénico y monedas premium
 
+A save from an emulator or a dump of your own console.
+= Una partida de un emulador o extraída de tu propia consola.
+
+Extra stage 1 unlocked
+= Fase extra 1 desbloqueada
+
+Extra stage 2 unlocked
+= Fase extra 2 desbloqueada
+
+99Vidas mode unlocked
+= Modo 99Vidas desbloqueado
+
+Punch combo
+= Combo de puñetazos
+
+Kick combo
+= Combo de patadas
+
+Punch blitz
+= Ráfaga de puñetazos
+
+Kick blitz
+= Ráfaga de patadas
+
+A Dreamcast memory card save (.vms or .dci). You can change the money.
+= Una partida de tarjeta de memoria de Dreamcast (.vms o .dci). Puedes cambiar el dinero.
+
+A save taken off the console unlocked. Items are shown by their number, and only those you own are listed.
+= Una partida sacada de la consola sin cifrar. Los objetos aparecen por su número y solo se muestran los que tienes.
+
+A save taken off the console unlocked. The level follows the experience and is only shown.
+= Una partida sacada de la consola sin cifrar. El nivel depende de la experiencia y solo se muestra.
+
+A save taken off the console unlocked. You can change the Cole.
+= Una partida sacada de la consola sin cifrar. Puedes cambiar los Cole.
+
+A decrypted profile1.dat. Weapons fill the slots from Weapon 1 with no gaps.
+= Un profile1.dat descifrado. Las armas ocupan los huecos desde el arma 1, sin dejar espacios.
+
+A Dreamcast memory card save (.vms or .dci). An item set to 0 leaves the bag, and any other item can be added.
+= Una partida de tarjeta de memoria de Dreamcast (.vms o .dci). Un objeto puesto a 0 sale de la bolsa, y se puede añadir cualquier otro.
+
+Game screen: the stars and the favorite mark of every minigame
+= Pantalla del juego: las estrellas y la marca de favorito de cada minijuego
+
+Game screen: XP, every character's unlock and attack upgrades, the unlocked stages, and the lives and continues of the run in progress
+= Pantalla del juego: PX, el desbloqueo y las mejoras de ataque de cada personaje, las fases desbloqueadas, y las vidas y continuaciones de la partida en curso
+
+Game screen: funds and the quantity of every item you own
+= Pantalla del juego: fondos y la cantidad de cada objeto que tienes
+
+Game screen: Cole, and each character's experience, stats and friendship
+= Pantalla del juego: Cole, y la experiencia, los atributos y la amistad de cada personaje
+
+Game screen: Cole
+= Pantalla del juego: Cole
+
+Game screen: Cole, and each character's experience and stats
+= Pantalla del juego: Cole, y la experiencia y los atributos de cada personaje
+
+Game screen: health, max health and Whimsical Stars, and each weapon's type, level, energy and ammo
+= Pantalla del juego: salud, salud máxima y Whimsical Stars, y el tipo, nivel, energía y munición de cada arma
+
+Game screen: gold, every character's level, stats, magic and equipment, items, crew, the ship's cannons and accessories, and super moves
+= Pantalla del juego: oro, nivel, atributos, magia y equipo de cada personaje, objetos, tripulación, cañones y accesorios de la nave, y supermovimientos
+
 Medals, sound and ranking. Close the emulator first.
 = Medallas, sonido y clasificación. Cierra primero el emulador.
 
@@ -77295,6 +77361,12 @@ Game screen: the money and loan of every company
 
 Game screen: the resources of every player, and the experience, skills and armies of every hero
 = Pantalla del juego: los recursos de cada jugador, y la experiencia, las habilidades y los ejércitos de cada héroe
+
+The capsules have the names that the save gives them.
+= Las cápsulas llevan los nombres que les da la partida.
+
+Game screen: each slot's health and which data capsules you have collected
+= Pantalla del juego: la salud de cada ranura y las cápsulas de datos recogidas
 
 Game screen: health and energy
 = Pantalla del juego: salud y energía
@@ -77763,3 +77835,1154 @@ Game screen: the level, stats, skill points and stat points of all 18 heroes
 Weight (lb)
 = Peso (lb)
 
+Game screen: items
+= Pantalla del juego: objetos
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change items.
+= Una partida de PlayStation 2, en una tarjeta de memoria o exportada como un solo archivo. Se puede cambiar: objetos.
+
+Game screen: every officer's stats and points, weapon experience, items, gold, bodyguard points
+= Pantalla del juego: atributos y puntos de cada oficial, experiencia de las armas, objetos, oro, puntos de los guardaespaldas
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change every officer's stats and points, weapon experience, items, gold, bodyguard points.
+= Una partida de PlayStation 2, en una tarjeta de memoria o exportada como un solo archivo. Se puede cambiar: atributos y puntos de cada oficial, experiencia de las armas, objetos, oro, puntos de los guardaespaldas.
+
+Game screen: items and stats of the officers you created
+= Pantalla del juego: objetos, atributos de los oficiales creados
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change items and stats of the officers you created.
+= Una partida de PlayStation 2, en una tarjeta de memoria o exportada como un solo archivo. Se puede cambiar: objetos, atributos de los oficiales creados.
+
+Game screen: every officer's stats and points, items
+= Pantalla del juego: atributos y puntos de cada oficial, objetos
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change every officer's stats and points, items.
+= Una partida de PlayStation 2, en una tarjeta de memoria o exportada como un solo archivo. Se puede cambiar: atributos y puntos de cada oficial, objetos.
+
+Game screen: money, samurai points, weapon stats, and items
+= Pantalla del juego: dinero, puntos de samurái, atributos de las armas, objetos
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change money, samurai points, weapon stats, and items.
+= Una partida de PlayStation 2, en una tarjeta de memoria o exportada como un solo archivo. Se puede cambiar: dinero, puntos de samurái, atributos de las armas, objetos.
+
+Game screen: life and stats, tablets and scrolls
+= Pantalla del juego: vida y atributos, tablillas y pergaminos
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change life and stats, tablets and scrolls.
+= Una partida de PlayStation 2, en una tarjeta de memoria o exportada como un solo archivo. Se puede cambiar: vida y atributos, tablillas y pergaminos.
+
+Game screen: gold, health, weapons and shields
+= Pantalla del juego: oro, salud, armas y escudos
+
+A PlayStation save, on a memory card or exported as a single file. You can change gold, health, weapons and shields.
+= Una partida de PlayStation, en una tarjeta de memoria o exportada como un solo archivo. Se puede cambiar: oro, salud, armas y escudos.
+
+Game screen: lives, coins, levels, clue bottles, vaults and time trials
+= Pantalla del juego: vidas, monedas, niveles, botellas con pistas, cajas fuertes y contrarrelojes
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change lives, coins, levels, clue bottles, vaults and time trials.
+= Una partida de PlayStation 2, en una tarjeta de memoria o exportada como un solo archivo. Se puede cambiar: vidas, monedas, niveles, botellas con pistas, cajas fuertes y contrarrelojes.
+
+Game screen: coins, health and gadget power
+= Pantalla del juego: monedas, salud y energía de los artilugios
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change coins, health and gadget power.
+= Una partida de PlayStation 2, en una tarjeta de memoria o exportada como un solo archivo. Se puede cambiar: monedas, salud y energía de los artilugios.
+
+Game screen: coins and challenges
+= Pantalla del juego: monedas, desafíos
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change coins and challenges.
+= Una partida de PlayStation 2, en una tarjeta de memoria o exportada como un solo archivo. Se puede cambiar: monedas, desafíos.
+
+Game screen: gella, every character's level, experience, HP and MP, items
+= Pantalla del juego: gella, nivel, experiencia, PV y PM de cada personaje, objetos
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change gella, every character's level, experience, HP and MP, items.
+= Una partida de PlayStation 2, en una tarjeta de memoria o exportada como un solo archivo. Se puede cambiar: gella, nivel, experiencia, PV y PM de cada personaje, objetos.
+
+Game screen: levels and mission ratings
+= Pantalla del juego: niveles, valoraciones de las misiones
+
+A PlayStation save, on a memory card or exported as a single file. You can change levels and mission ratings.
+= Una partida de PlayStation, en una tarjeta de memoria o exportada como un solo archivo. Se puede cambiar: niveles, valoraciones de las misiones.
+
+A PlayStation save, on a memory card or exported as a single file. You can change credits.
+= Una partida de PlayStation, en una tarjeta de memoria o exportada como un solo archivo. Se puede cambiar: créditos.
+
+Game screen: extras, cheats, and unlockables
+= Pantalla del juego: extras, trucos, contenido desbloqueable
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change extras, cheats, and unlockables.
+= Una partida de PlayStation 2, en una tarjeta de memoria o exportada como un solo archivo. Se puede cambiar: extras, trucos, contenido desbloqueable.
+
+Game screen: money, every character's level, experience and stats, items, equipment, magic, mana eggs, skills, skill books
+= Pantalla del juego: dinero, nivel, experiencia y atributos de cada personaje, objetos, equipo, magia, huevos de maná, habilidades, libros de habilidades
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change money, every character's level, experience and stats, items, equipment, magic, mana eggs, skills, skill books.
+= Una partida de PlayStation 2, en una tarjeta de memoria o exportada como un solo archivo. Se puede cambiar: dinero, nivel, experiencia y atributos de cada personaje, objetos, equipo, magia, huevos de maná, habilidades, libros de habilidades.
+
+Game screen: ammo of every sub-weapon and enemies defeated
+= Pantalla del juego: munición de cada arma secundaria, enemigos derrotados
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change ammo of every sub-weapon and enemies defeated.
+= Una partida de PlayStation 2, en una tarjeta de memoria o exportada como un solo archivo. Se puede cambiar: munición de cada arma secundaria, enemigos derrotados.
+
+Game screen: gil, clan points, the clan's talents, every unit's level and stats, equipment
+= Pantalla del juego: gil, puntos de clan, talentos del clan, nivel y atributos de cada unidad, equipo
+
+The cartridge save, from an emulator. You can change gil, clan points, the clan's talents, every unit's level and stats, equipment.
+= La partida del cartucho, de un emulador. Se puede cambiar: gil, puntos de clan, talentos del clan, nivel y atributos de cada unidad, equipo.
+
+Game screen: gil, artifacts, materials, food, and designs
+= Pantalla del juego: gil, artefactos, materiales, comida, diseños
+
+A GameCube save (.gci). You can change gil, artifacts, materials, food, and designs.
+= Una partida de GameCube (.gci). Se puede cambiar: gil, artefactos, materiales, comida, diseños.
+
+Game screen: money left to spend, the Crushing difficulty, ammo, and grenades
+= Pantalla del juego: dinero disponible, dificultad Extremo, munición, granadas
+
+USR-DATA from the save folder, as RPCS3 keeps it. You can change money left to spend, the Crushing difficulty, ammo, and grenades.
+= USR-DATA de la carpeta de la partida, como la guarda RPCS3. Se puede cambiar: dinero disponible, dificultad Extremo, munición, granadas.
+
+A Dreamcast save (.vms or .dci). You can change gold.
+= Una partida de Dreamcast (.vms o .dci). Se puede cambiar: oro.
+
+Game screen: health and VFX gauge, V-Boomerangs and bombs
+= Pantalla del juego: salud y medidor VFX, V-Bumeranes y bombas
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change health and VFX gauge, V-Boomerangs and bombs.
+= Una partida de PlayStation 2, en una tarjeta de memoria o exportada como un solo archivo. Se puede cambiar: salud y medidor VFX, V-Bumeranes y bombas.
+
+Game screen: gold, attribute points, strength, intelligence, dexterity and stamina, health and mana
+= Pantalla del juego: oro, puntos de atributo, fuerza, inteligencia, destreza y aguante, salud y maná
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change gold, attribute points, strength, intelligence, dexterity and stamina, health and mana.
+= Una partida de PlayStation 2, en una tarjeta de memoria o exportada como un solo archivo. Se puede cambiar: oro, puntos de atributo, fuerza, inteligencia, destreza y aguante, salud y maná.
+
+Bodyguards
+= Guardaespaldas
+
+Created officers
+= Oficiales creados
+
+Icol
+= Icol
+
+Max icol
+= Icol máximo
+
+Slide
+= Deslizamiento
+
+Charging dash
+= Embestida
+
+Tablets and scrolls
+= Tablillas y pergaminos
+
+Health in life bottles
+= Salud en las botellas de vida
+
+Room in life bottles
+= Capacidad de las botellas de vida
+
+Weapons and shields
+= Armas y escudos
+
+Lucky horseshoe
+= Herradura de la suerte
+
+Time trials beaten
+= Contrarrelojes superadas
+
+Clue bottles
+= Botellas con pistas
+
+Tide of Terror
+= Tide of Terror
+
+Sunset Snake Eyes
+= Sunset Snake Eyes
+
+Vicious Voodoo
+= Vicious Voodoo
+
+Fire in the Sky
+= Fire in the Sky
+
+The Cold Heart of Hate
+= The Cold Heart of Hate
+
+Gadget power
+= Energía de artilugios
+
+Films
+= Vídeos
+
+Models
+= Modelos
+
+Renders
+= Renders
+
+Concept art
+= Arte conceptual
+
+Series links
+= Vínculos con la serie
+
+Outtakes
+= Tomas falsas
+
+Invincibility
+= Invencibilidad
+
+Full missiles
+= Misiles al máximo
+
+Wingman options
+= Opciones de los compañeros
+
+Unlockables
+= Contenido desbloqueable
+
+Mana eggs
+= Huevos de maná
+
+Skill books
+= Libros de habilidades
+
+INI
+= INI
+
+Special EXP
+= EXP de especial
+
+Magic EXP
+= EXP de magia
+
+Skill EXP
+= EXP de habilidad
+
+Special, magic and skill levels
+= Niveles de especial, magia y habilidad
+
+Jehuty
+= Jehuty
+
+Current sub-weapon
+= Arma secundaria actual
+
+Teamwork
+= Trabajo en equipo
+
+Slot 1: artifacts
+= Partida 1: artefactos
+
+Slot 1: designs
+= Partida 1: diseños
+
+Slot 2: artifacts
+= Partida 2: artefactos
+
+Slot 2: designs
+= Partida 2: diseños
+
+Slot 3: artifacts
+= Partida 3: artefactos
+
+Slot 3: designs
+= Partida 3: diseños
+
+Slot 4: artifacts
+= Partida 4: artefactos
+
+Slot 4: designs
+= Partida 4: diseños
+
+Crushing difficulty
+= Dificultad Extremo
+
+In hand
+= En la mano
+
+Ammo of the weapon on the left
+= Munición del arma izquierda
+
+Ammo of the weapon on the right
+= Munición del arma derecha
+
+Joe
+= Joe
+
+V-Boomerangs
+= V-Bumeranes
+
+Take 2
+= Take 2
+
+VFX gauge
+= Medidor VFX
+
+Max VFX gauge
+= Medidor VFX máximo
+
+Pouch
+= Bolsa
+
+Nationality
+= Nacionalidad
+
+Last Story
+= Última historia
+
+Sonic's story
+= Historia de Sonic
+
+Shadow's story
+= Historia de Shadow
+
+Silver's story
+= Historia de Silver
+
+Battle mode
+= Modo batalla
+
+Audio room
+= Sala de audio
+
+Sonic's upgrades
+= Mejoras de Sonic
+
+Shadow's upgrades
+= Mejoras de Shadow
+
+Silver's upgrades
+= Mejoras de Silver
+
+Light Dash
+= Light Dash
+
+Sliding
+= Deslizamiento
+
+Bound Jump
+= Bound Jump
+
+Homing Smash
+= Homing Smash
+
+White Gem
+= Gema blanca
+
+Sky Gem
+= Gema celeste
+
+Rainbow Gem
+= Gema arcoíris
+
+Chaos Boost level 1
+= Chaos Boost nivel 1
+
+Chaos Boost level 2
+= Chaos Boost nivel 2
+
+Chaos Boost level 3
+= Chaos Boost nivel 3
+
+Hold Smash
+= Hold Smash
+
+Catch All
+= Catch All
+
+Psychoshock
+= Psychoshock
+
+Speed Up
+= Speed Up
+
+Unlocked (15)
+= Desbloqueado (15)
+
+Unlocked (255)
+= Desbloqueado (255)
+
+Combot
+= Combot
+
+Game screen: zenny, the pouch and the item box
+= Pantalla del juego: zenny, la bolsa y el baúl de objetos
+
+Game screen: the 100 challenges
+= Pantalla del juego: los 100 desafíos
+
+Game screen: the lives and rings of each story, every upgrade, and the stories and extras unlocked
+= Pantalla del juego: las vidas y los anillos de cada historia, todas las mejoras y las historias y extras desbloqueados
+
+Game screen: the unlocked characters and the theater
+= Pantalla del juego: los personajes desbloqueados y el teatro
+
+Game screen: gold, SP, the stats of Adol and everyone who joins him, and the level of every skill they know
+= Pantalla del juego: oro, SP, las estadísticas de Adol y de todos los que se le unen, y el nivel de cada habilidad que conocen
+
+%APPDATA%\MarathonRecomp\save, where Marathon Recompiled keeps it; a save taken off the console opens too
+= %APPDATA%\MarathonRecomp\save, donde lo guarda Marathon Recompiled; también se abre una partida sacada de la consola
+
+Member 2
+= Miembro 2
+
+Member 3
+= Miembro 3
+
+Member 4
+= Miembro 4
+
+Member 5
+= Miembro 5
+
+Member 6
+= Miembro 6
+
+Member 7
+= Miembro 7
+
+Gold rings
+= Anillos dorados
+
+11
+= 11
+
+12
+= 12
+
+13
+= 13
+
+Game screen: credits and sorties
+= Pantalla del juego: créditos y misiones
+
+System info
+= Información del sistema
+
+Sorties
+= Misiones realizadas
+
+Successful sorties
+= Misiones completadas
+
+Game screen: credits, arena rank, and sorties and arena victories
+= Pantalla del juego: créditos, rango de la arena, misiones y victorias en la arena
+
+Overweight cores allowed
+= Núcleos con sobrepeso permitidos
+
+Arena rank
+= Rango de la arena
+
+Arena challenges
+= Combates en la arena
+
+Arena victories
+= Victorias en la arena
+
+Game screen: zenny, party experience, the D-Counter, and the level and stats of every character
+= Pantalla del juego: zenny, experiencia del grupo, el contador D y el nivel y las estadísticas de cada personaje
+
+D-Counter (hundredths of a percent)
+= Contador D (centésimas de punto porcentual)
+
+Game screen: the level of Lau Wong's swords, health, spells and defense
+= Pantalla del juego: el nivel de las espadas, la salud, los hechizos y la defensa de Lau Wong
+
+Lau Wong
+= Lau Wong
+
+Ryuugatou level
+= Nivel de Ryuugatou
+
+Tenreiken level
+= Nivel de Tenreiken
+
+Defense level
+= Nivel de defensa
+
+Game screen: the speed, jumping, strength and stamina of every rider
+= Pantalla del juego: la velocidad, el salto, la fuerza y la resistencia de cada corredor
+
+Quick race
+= Carrera rápida
+
+Game screen: the lives of each slot
+= Pantalla del juego: las vidas de cada ranura
+
+Game screen: the notebooks, old books, photos and maps found
+= Pantalla del juego: cuadernos, libros antiguos, fotos y mapas encontrados
+
+Notebooks
+= Cuadernos
+
+Old books
+= Libros antiguos
+
+Game screen: the Phantomile stones and dolls of every vision
+= Pantalla del juego: las piedras de Phantomile y los muñecos de cada visión
+
+Slot 1: Phantomile stones
+= Ranura 1: piedras de Phantomile
+
+Slot 1: Momett dolls
+= Ranura 1: muñecos de Momett
+
+Slot 2: Phantomile stones
+= Ranura 2: piedras de Phantomile
+
+Slot 2: Momett dolls
+= Ranura 2: muñecos de Momett
+
+Slot 3: Phantomile stones
+= Ranura 3: piedras de Phantomile
+
+Slot 3: Momett dolls
+= Ranura 3: muñecos de Momett
+
+Slot 4: Phantomile stones
+= Ranura 4: piedras de Phantomile
+
+Slot 4: Momett dolls
+= Ranura 4: muñecos de Momett
+
+Slot 5: Phantomile stones
+= Ranura 5: piedras de Phantomile
+
+Slot 5: Momett dolls
+= Ranura 5: muñecos de Momett
+
+Slot 6: Phantomile stones
+= Ranura 6: piedras de Phantomile
+
+Slot 6: Momett dolls
+= Ranura 6: muñecos de Momett
+
+Slot 7: Phantomile stones
+= Ranura 7: piedras de Phantomile
+
+Slot 7: Momett dolls
+= Ranura 7: muñecos de Momett
+
+Slot 8: Phantomile stones
+= Ranura 8: piedras de Phantomile
+
+Slot 8: Momett dolls
+= Ranura 8: muñecos de Momett
+
+Slot 9: Phantomile stones
+= Ranura 9: piedras de Phantomile
+
+Slot 9: Momett dolls
+= Ranura 9: muñecos de Momett
+
+Slot 10: Phantomile stones
+= Ranura 10: piedras de Phantomile
+
+Slot 10: Momett dolls
+= Ranura 10: muñecos de Momett
+
+Slot 11: Phantomile stones
+= Ranura 11: piedras de Phantomile
+
+Slot 11: Momett dolls
+= Ranura 11: muñecos de Momett
+
+Slot 12: Phantomile stones
+= Ranura 12: piedras de Phantomile
+
+Slot 12: Momett dolls
+= Ranura 12: muñecos de Momett
+
+Slot 13: Phantomile stones
+= Ranura 13: piedras de Phantomile
+
+Slot 13: Momett dolls
+= Ranura 13: muñecos de Momett
+
+Slot 14: Phantomile stones
+= Ranura 14: piedras de Phantomile
+
+Slot 14: Momett dolls
+= Ranura 14: muñecos de Momett
+
+Slot 15: Phantomile stones
+= Ranura 15: piedras de Phantomile
+
+Slot 15: Momett dolls
+= Ranura 15: muñecos de Momett
+
+Slot 16: Phantomile stones
+= Ranura 16: piedras de Phantomile
+
+Slot 16: Momett dolls
+= Ranura 16: muñecos de Momett
+
+Game screen: gold, items, and the level and experience of every character
+= Pantalla del juego: oro, objetos y el nivel y la experiencia de cada personaje
+
+Game screen: metals, retry chips, and the chips of X, Zero and Axl
+= Pantalla del juego: metales, chips de reintento y los chips de X, Zero y Axl
+
+Metals earned in total
+= Metales ganados en total
+
+Retry chips
+= Chips de reintento
+
+Slot 1: Axl's chips
+= Ranura 1: chips de Axl
+
+Slot 1: X's chips
+= Ranura 1: chips de X
+
+Slot 1: Zero's chips
+= Ranura 1: chips de Zero
+
+Slot 2: Axl's chips
+= Ranura 2: chips de Axl
+
+Slot 2: X's chips
+= Ranura 2: chips de X
+
+Slot 2: Zero's chips
+= Ranura 2: chips de Zero
+
+Slot 3: Axl's chips
+= Ranura 3: chips de Axl
+
+Slot 3: X's chips
+= Ranura 3: chips de X
+
+Slot 3: Zero's chips
+= Ranura 3: chips de Zero
+
+Slot 4: Axl's chips
+= Ranura 4: chips de Axl
+
+Slot 4: X's chips
+= Ranura 4: chips de X
+
+Slot 4: Zero's chips
+= Ranura 4: chips de Zero
+
+Slot 5: Axl's chips
+= Ranura 5: chips de Axl
+
+Slot 5: X's chips
+= Ranura 5: chips de X
+
+Slot 5: Zero's chips
+= Ranura 5: chips de Zero
+
+Game screen: reward points
+= Pantalla del juego: puntos de recompensa
+
+Reward points
+= Puntos de recompensa
+
+Game screen: enhancement points and items
+= Pantalla del juego: puntos de mejora y objetos
+
+Enhancement points
+= Puntos de mejora
+
+Souls collected in total
+= Almas recogidas en total
+
+Slot 5: items
+= Ranura 5: objetos
+
+Slot 6: items
+= Ranura 6: objetos
+
+Slot 7: items
+= Ranura 7: objetos
+
+Slot 8: items
+= Ranura 8: objetos
+
+Game screen: the six skills of a created fighter
+= Pantalla del juego: las seis habilidades de un luchador creado
+
+Stand punch
+= Puñetazo de pie
+
+Stand kick
+= Patada de pie
+
+Mount pounding
+= Golpes desde la montada
+
+Takedown
+= Derribo
+
+Submission
+= Sumisión
+
+Game screen: the herbs, loaded rounds and ammunition of Bruce and Fong Ling
+= Pantalla del juego: las hierbas, las balas cargadas y la munición de Bruce y Fong Ling
+
+Slot 1: Bruce McGivern
+= Ranura 1: Bruce McGivern
+
+Slot 1: Fong Ling
+= Ranura 1: Fong Ling
+
+Slot 2: Bruce McGivern
+= Ranura 2: Bruce McGivern
+
+Slot 2: Fong Ling
+= Ranura 2: Fong Ling
+
+Slot 3: Bruce McGivern
+= Ranura 3: Bruce McGivern
+
+Slot 3: Fong Ling
+= Ranura 3: Fong Ling
+
+Slot 4: Bruce McGivern
+= Ranura 4: Bruce McGivern
+
+Slot 4: Fong Ling
+= Ranura 4: Fong Ling
+
+Slot 5: Bruce McGivern
+= Ranura 5: Bruce McGivern
+
+Slot 5: Fong Ling
+= Ranura 5: Fong Ling
+
+Slot 6: Bruce McGivern
+= Ranura 6: Bruce McGivern
+
+Slot 6: Fong Ling
+= Ranura 6: Fong Ling
+
+Slot 7: Bruce McGivern
+= Ranura 7: Bruce McGivern
+
+Slot 7: Fong Ling
+= Ranura 7: Fong Ling
+
+Game screen: cash, items and the souls Yuri can fuse with
+= Pantalla del juego: dinero, objetos y las almas con las que Yuri puede fusionarse
+
+Game screen: gems, health, lock picks, light and dark gems, dragon eggs and ammo
+= Pantalla del juego: gemas, salud, ganzúas, gemas de luz y oscuras, huevos de dragón y munición
+
+Gems collected in total
+= Gemas recogidas en total
+
+Lock picks
+= Ganzúas
+
+Light gems
+= Gemas de luz
+
+Dark gems
+= Gemas oscuras
+
+Ice missiles
+= Misiles de hielo
+
+Aqua bombs
+= Bombas de agua
+
+Ball lightning
+= Rayos globulares
+
+Game screen: the items, abilities and missions of Rikimaru, Ayame and Tesshu
+= Pantalla del juego: los objetos, las habilidades y las misiones de Rikimaru, Ayame y Tesshu
+
+Rikimaru's items
+= Objetos de Rikimaru
+
+Ayame's items
+= Objetos de Ayame
+
+Tesshu's items
+= Objetos de Tesshu
+
+Rikimaru's abilities
+= Habilidades de Rikimaru
+
+Ayame's abilities
+= Habilidades de Ayame
+
+Rikimaru's missions
+= Misiones de Rikimaru
+
+Ayame's missions
+= Misiones de Ayame
+
+Tesshu's missions
+= Misiones de Tesshu
+
+Game screen: money and days
+= Pantalla del juego: dinero y días
+
+Game screen: the hearts found in every world
+= Pantalla del juego: los corazones encontrados en cada mundo
+
+Game screen: money, items, and the experience of every character
+= Pantalla del juego: dinero, objetos y la experiencia de cada personaje
+
+Game screen: the rank, difficulty, extra levels, and the shape and paint of the Helirin
+= Pantalla del juego: el rango, la dificultad, los niveles adicionales y la forma y pintura del Helirin
+
+A Game Boy Advance save from an emulator or a cartridge.
+= Una partida de Game Boy Advance de un emulador o un cartucho.
+
+Adventure difficulty
+= Dificultad de la aventura
+
+The Last Land unlocked
+= The Last Land desbloqueado
+
+Challenge level 11 unlocked
+= Nivel 11 de desafío desbloqueado
+
+Helirin shape
+= Forma del Helirin
+
+Helirin paint
+= Pintura del Helirin
+
+Game screen: coins, items, gear, and the level, experience and stats of Mario, Luigi and Bowser
+= Pantalla del juego: monedas, objetos, equipo y el nivel, la experiencia y las estadísticas de Mario, Luigi y Bowser
+
+A Nintendo DS save from an emulator or a cartridge.
+= Una partida de Nintendo DS de un emulador o un cartucho.
+
+POW
+= POW
+
+STACHE
+= STACHE
+
+Slot 1: gear
+= Ranura 1: equipo
+
+Slot 2: gear
+= Ranura 2: equipo
+
+Game screen: tokens and lives
+= Pantalla del juego: fichas y vidas
+
+Game screen: the health, armor, weapons and ammunition kept for every level
+= Pantalla del juego: la salud, la armadura, las armas y la munición guardadas para cada nivel
+
+Health and armor
+= Salud y armadura
+
+Level 21
+= Nivel 21
+
+Level 22
+= Nivel 22
+
+Level 23
+= Nivel 23
+
+Game screen: lives, cookies, coins, and the comics, tracks, movies, pictures and photos that are unlocked
+= Pantalla del juego: vidas, galletas, monedas y los cómics, temas, vídeos, imágenes y fotos desbloqueados
+
+Comics
+= Cómics
+
+Soundtracks
+= Bandas sonoras
+
+Secret photos
+= Fotos secretas
+
+Enemy photos
+= Fotos de enemigos
+
+Stage photos
+= Fotos de niveles
+
+Game screen: every player's ratings, jersey number, height and weight in a roster file
+= Pantalla del juego: valoraciones, dorsal, altura y peso de cada jugador de un archivo de plantillas
+
+A roster file from an emulator's memory card. The save keeps ratings as 0 to 63.
+= Un archivo de plantillas de la tarjeta de memoria de un emulador. La partida guarda las valoraciones de 0 a 63.
+
+Game screen: the team's development points and each player's ratings, jersey number, height and weight
+= Pantalla del juego: los puntos de desarrollo del equipo y las valoraciones, el dorsal, la altura y el peso de cada jugador
+
+The memory card file of an emulator, or one save taken from it. GameCube saves (.gci) open too.
+= El archivo de la tarjeta de memoria de un emulador, o una partida sacada de él. También se abren las partidas de GameCube (.gci).
+
+Coverage
+= Cobertura
+
+Game screen: health, healing items, ammunition and the numbers behind the results, for every slot
+= Pantalla del juego: salud, objetos curativos, munición y las cifras de los resultados de cada ranura
+
+Beef jerky
+= Cecina
+
+Handgun bullets
+= Balas de pistola
+
+Submachine gun bullets
+= Balas de subfusil
+
+Stun gun batteries
+= Baterías de la pistola eléctrica
+
+Health and weapons
+= Salud y armas
+
+Handgun bullets loaded
+= Balas cargadas en la pistola
+
+Shotgun shells loaded
+= Cartuchos cargados en la escopeta
+
+Submachine gun bullets loaded
+= Balas cargadas en el subfusil
+
+Stun gun battery loaded
+= Batería cargada en la pistola eléctrica
+
+Times continued
+= Veces que se continuó
+
+Enemies defeated by shooting
+= Enemigos derrotados con disparos
+
+Enemies defeated by fighting
+= Enemigos derrotados cuerpo a cuerpo
+
+Total damage
+= Daño total
+
+Game screen: each agent's objective points
+= Pantalla del juego: los puntos de objetivos de cada agente
+
+Objective points
+= Puntos de objetivos
+
+Game screen: each agent's best times, co-operative missions, challenges, weapons found and firing range medals, and the records of Combat Simulator players
+= Pantalla del juego: mejores tiempos, misiones cooperativas, desafíos, armas encontradas y medallas del campo de tiro de cada agente, y los récords de los jugadores del Combat Simulator
+
+The cartridge save (.eep) of an emulator, or its Controller Pak file (.mpk or .n64).
+= La partida del cartucho (.eep) de un emulador o su archivo de Controller Pak (.mpk o .n64).
+
+Sound volume
+= Volumen de efectos
+
+Slot 1: best times in seconds
+= Ranura 1: mejores tiempos en segundos
+
+Special Agent
+= Agente especial
+
+Perfect Agent
+= Agente perfecto
+
+Slot 1: co-operative missions finished
+= Ranura 1: misiones cooperativas completadas
+
+Slot 1: challenges
+= Ranura 1: desafíos
+
+1 player
+= 1 jugador
+
+2 players
+= 2 jugadores
+
+3 players
+= 3 jugadores
+
+4 players
+= 4 jugadores
+
+Slot 2: best times in seconds
+= Ranura 2: mejores tiempos en segundos
+
+Slot 2: co-operative missions finished
+= Ranura 2: misiones cooperativas completadas
+
+Slot 2: challenges
+= Ranura 2: desafíos
+
+Slot 3: best times in seconds
+= Ranura 3: mejores tiempos en segundos
+
+Slot 3: co-operative missions finished
+= Ranura 3: misiones cooperativas completadas
+
+Slot 3: challenges
+= Ranura 3: desafíos
+
+Slot 4: best times in seconds
+= Ranura 4: mejores tiempos en segundos
+
+Slot 4: co-operative missions finished
+= Ranura 4: misiones cooperativas completadas
+
+Slot 4: challenges
+= Ranura 4: desafíos
+
+Slot 4: weapons
+= Ranura 4: armas
+
+Combat Simulator players
+= Jugadores del Combat Simulator
+
+Games won
+= Partidas ganadas
+
+Games lost
+= Partidas perdidas
+
+Ammo used
+= Munición usada
+
+Accuracy medals
+= Medallas de precisión
+
+Headshot medals
+= Medallas de tiros a la cabeza
+
+KillMaster medals
+= Medallas KillMaster
+
+Survivor medals
+= Medallas de superviviente
+
+Game screen: the band's cash and the best score of every song on each difficulty
+= Pantalla del juego: el dinero de la banda y la mejor puntuación de cada canción en cada dificultad
+
+Band
+= Banda
+
+Game screen: the cash of each difficulty, and the best score and stars of every song
+= Pantalla del juego: el dinero de cada dificultad, y la mejor puntuación y las estrellas de cada canción
+
+<ROM name>.eep or .mpk
+= <nombre de la ROM>.eep o .mpk
+
+Game screen: the shop points
+= Pantalla del juego: los puntos de la tienda
+
+Shop points
+= Puntos de la tienda
+
+Game screen: the bolts to spend in the lab, for each of the three slots
+= Pantalla del juego: los tornillos para gastar en el laboratorio, en cada una de las tres ranuras
+
+Game screen: the day and how many leaf, bud and flower Pikmin of each color are in the Onions, for every slot in use
+= Pantalla del juego: el día y cuántos Pikmin de cada color con hoja, capullo y flor hay en las cebollas, en cada ranura en uso
+
+A .gci file of a GameCube memory card, from an emulator or a memory card manager. The day and the Pikmin in the Onions of every slot in use. Close the emulator first.
+= Un archivo .gci de una tarjeta de memoria de GameCube, de un emulador o un gestor de tarjetas. El día y los Pikmin de las cebollas de cada ranura en uso. Cierra primero el emulador.
+
+Game screen: munny, heart points and the crown and Nobody symbols
+= Pantalla del juego: platines, puntos de corazón y los símbolos de corona y de Incorpóreo
+
+Crown symbols
+= Símbolos de corona
+
+Nobody symbols
+= Símbolos de Incorpóreo
+
+Game screen: munny and Bug:Removers
+= Pantalla del juego: platines y Bug:Remover
+
+Bug:Remover (red blocks)
+= Bug:Remover (bloques rojos)
+
+Bug:Remover (yellow blocks)
+= Bug:Remover (bloques amarillos)
+
+Game screen: coins, stats, items, Bros. Items, clothing and badges, for each slot
+= Pantalla del juego: monedas, atributos, objetos, objetos Bros., ropa y medallas, en cada ranura
+
+Slot 1: Bros. Items
+= Ranura 1: Objetos Bros.
+
+Green Shell
+= Caparazón verde
+
+Red Shell
+= Caparazón rojo
+
+Bro. Flower
+= Flor Bros.
+
+Ice Flower
+= Flor de hielo
+
+Cannonballer
+= Bala de cañón
+
+Copy Flower
+= Flor copia
+
+Mix Flower
+= Flor mezcla
+
+Slot 2: Bros. Items
+= Ranura 2: Objetos Bros.
+
+Slot 1: Clothing
+= Ranura 1: Ropa
+
+Slot 1: Badges
+= Ranura 1: Medallas
+
+Slot 2: Clothing
+= Ranura 2: Ropa
+
+Slot 2: Badges
+= Ranura 2: Medallas
+
+Game screen: lives and E-Crystals, for each slot
+= Pantalla del juego: vidas y E-Crystals, en cada ranura
+
+Game screen: captures, Poké Assists, conversations, high scores and the other records
+= Pantalla del juego: capturas, Poké Ayudas, conversaciones, mejores puntuaciones y los demás récords
+
+Game screen: the money to spend in World Circuit
+= Pantalla del juego: el dinero para gastar en World Circuit
+
+A Dreamcast memory card file (.vms or .dci), from an emulator or a memory card manager.
+= Un archivo de tarjeta de memoria de Dreamcast (.vms o .dci), de un emulador o un gestor de tarjetas.
+
+World Circuit money
+= Dinero de World Circuit
+
+Forms
+= Formas
+
+First robot
+= Primer robot
+
+Game screen: the energy of the four demon forms
+= Pantalla del juego: la energía de las cuatro formas demoníacas
+
+Game screen: every upgrade of the pilot and the three robots, and the controls, in all six slots
+= Pantalla del juego: todas las mejoras del piloto y de los tres robots, y los controles, en las seis ranuras
+
+SAVEGAME from the folder of the PlayStation 3 save. Your money. Close the emulator first.
+= SAVEGAME, de la carpeta de la partida de PlayStation 3. Tu dinero. Cierra primero el emulador.
+
+The save folder on a PlayStation 2 card. Upgrades of the pilot and the three robots in every slot, and the controls. Close the emulator first.
+= La carpeta de la partida en una tarjeta de PlayStation 2. Mejoras del piloto y de los tres robots en cada ranura, y los controles. Cierra primero el emulador.
+
+The save folder on a PlayStation 2 card. The energy of Jen's four demon forms. Close the emulator first.
+= La carpeta de la partida en una tarjeta de PlayStation 2. La energía de las cuatro formas demoníacas de Jen. Cierra primero el emulador.

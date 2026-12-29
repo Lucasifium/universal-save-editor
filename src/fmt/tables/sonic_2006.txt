@@ -1,0 +1,40 @@
+!kind|Sonic the Hedgehog 2006 save
+!size|2ac10
+!big
+!is|0|00000000
+!any|14|84
+!le|4|u32|99|4|32
+!le|104|u32|1|4|10240
+@yes|0=No|1=Yes
+Stories>Sonic's story>Lives|4|u32|0..99
+Stories>Sonic's story>Rings|84|u32|0..999999999
+Stories>Shadow's story>Lives|8|u32|0..99
+Stories>Shadow's story>Rings|88|u32|0..999999999
+Stories>Silver's story>Lives|c|u32|0..99
+Stories>Silver's story>Rings|8c|u32|0..999999999
+Stories>Last Story>Lives|10|u32|0..99
+Unlocks>Shadow's story|1d0|u32|@yes
+Unlocks>Silver's story|1cc|u32|@yes
+Unlocks>Battle mode|1dc|u32|@yes
+Unlocks>Audio room|41f0|u32|@yes
+Sonic's upgrades>Light Dash|5ec4|u32|@yes
+Sonic's upgrades>Sliding|5ec8|u32|@yes
+Sonic's upgrades>Bound Jump|5ecc|u32|@yes
+Sonic's upgrades>Homing Smash|5ed0|u32|@yes
+Sonic's upgrades>Green Gem|5ed4|u32|@yes
+Sonic's upgrades>Red Gem|5ed8|u32|@yes
+Sonic's upgrades>Blue Gem|5edc|u32|@yes
+Sonic's upgrades>White Gem|5ee0|u32|@yes
+Sonic's upgrades>Sky Gem|5ee4|u32|@yes
+Sonic's upgrades>Yellow Gem|5ee8|u32|@yes
+Sonic's upgrades>Purple Gem|5eec|u32|@yes
+Sonic's upgrades>Rainbow Gem|5ef0|u32|@yes
+Shadow's upgrades>Light Dash|5ef4|u32|@yes
+Shadow's upgrades>Chaos Boost level 1|5ef8|u32|@yes
+Shadow's upgrades>Chaos Boost level 2|5efc|u32|@yes
+Shadow's upgrades>Chaos Boost level 3|5f00|u32|@yes
+Silver's upgrades>Hold Smash|5f04|u32|@yes
+Silver's upgrades>Catch All|5f08|u32|@yes
+Silver's upgrades>Teleport|5f0c|u32|@yes
+Silver's upgrades>Psychoshock|5f10|u32|@yes
+Silver's upgrades>Speed Up|5f14|u32|@yes

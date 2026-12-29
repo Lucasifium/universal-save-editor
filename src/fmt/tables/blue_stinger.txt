@@ -1,0 +1,6 @@
+!kind|Blue Stinger save
+!size|800
+!text|0|BlueStinger
+!skip|284|4
+!sum|u32|u8|280|72c|72c
+Player>Money|280|u32|0..9454134

@@ -1,0 +1,9 @@
+!kind|Monster Hunter save
+!size|11b88
+!size|11c0c
+!cipher|monster hunter
+!is|0|0001
+Hunter>Name|10268|t16|-
+Hunter>Zenny|10280|u32|0..9999999
+&Pouch|10844|4|20|#|0|u16|2|u16|1..99
+&Item box|104fc|4|200|#|0|u16|2|u16|1..99

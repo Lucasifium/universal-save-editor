@@ -30312,7 +30312,7 @@ Complimentary ID obtained
 = 割引会員証を入手
 
 Controls
-= Controls
+= 操作方法
 
 Crab
 = Crab
@@ -76903,6 +76903,72 @@ Game screen: money and items
 Game screen: toilet paper and premium coins
 = ゲーム画面：トイレットペーパーとプレミアムコイン
 
+A save from an emulator or a dump of your own console.
+= エミュレーターのセーブ、または自分の本体から取り出したセーブです。
+
+Extra stage 1 unlocked
+= エクストラステージ1解放済み
+
+Extra stage 2 unlocked
+= エクストラステージ2解放済み
+
+99Vidas mode unlocked
+= 99Vidasモード解放済み
+
+Punch combo
+= パンチコンボ
+
+Kick combo
+= キックコンボ
+
+Punch blitz
+= パンチブリッツ
+
+Kick blitz
+= キックブリッツ
+
+A Dreamcast memory card save (.vms or .dci). You can change the money.
+= ドリームキャストのメモリーカードのセーブ（.vms または .dci）です。所持金を変更できます。
+
+A save taken off the console unlocked. Items are shown by their number, and only those you own are listed.
+= 本体から復号して取り出したセーブです。アイテムは番号で表示され、持っているものだけが並びます。
+
+A save taken off the console unlocked. The level follows the experience and is only shown.
+= 本体から復号して取り出したセーブです。レベルは経験値で決まるため、表示のみです。
+
+A save taken off the console unlocked. You can change the Cole.
+= 本体から復号して取り出したセーブです。コールを変更できます。
+
+A decrypted profile1.dat. Weapons fill the slots from Weapon 1 with no gaps.
+= 復号済みの profile1.dat です。武器は武器1から順に、間を空けずに入ります。
+
+A Dreamcast memory card save (.vms or .dci). An item set to 0 leaves the bag, and any other item can be added.
+= ドリームキャストのメモリーカードのセーブ（.vms または .dci）です。0にしたアイテムは持ち物から消え、ほかのアイテムを追加できます。
+
+Game screen: the stars and the favorite mark of every minigame
+= ゲーム画面：各ミニゲームの星とお気に入り
+
+Game screen: XP, every character's unlock and attack upgrades, the unlocked stages, and the lives and continues of the run in progress
+= ゲーム画面：XP、各キャラクターの解放と攻撃強化、解放済みステージ、進行中のプレイの残機とコンティニュー
+
+Game screen: funds and the quantity of every item you own
+= ゲーム画面：資金と、持っている各アイテムの数
+
+Game screen: Cole, and each character's experience, stats and friendship
+= ゲーム画面：コールと、各キャラクターの経験値・能力値・友好度
+
+Game screen: Cole
+= ゲーム画面：コール
+
+Game screen: Cole, and each character's experience and stats
+= ゲーム画面：コールと、各キャラクターの経験値・能力値
+
+Game screen: health, max health and Whimsical Stars, and each weapon's type, level, energy and ammo
+= ゲーム画面：体力、最大体力、Whimsical Star と、各武器の種類・レベル・エネルギー・弾数
+
+Game screen: gold, every character's level, stats, magic and equipment, items, crew, the ship's cannons and accessories, and super moves
+= ゲーム画面：ゴールド、各キャラクターのレベル・能力値・魔法・装備、アイテム、乗組員、船の砲とアクセサリー、必殺技
+
 Medals, sound and ranking. Close the emulator first.
 = メダル、サウンド、ランキング。先にエミュレーターを閉じてください。
 
@@ -77298,6 +77364,12 @@ Game screen: the money and loan of every company
 
 Game screen: the resources of every player, and the experience, skills and armies of every hero
 = ゲーム画面: 各プレイヤーの資源、各ヒーローの経験値、スキル、軍隊
+
+The capsules have the names that the save gives them.
+= カプセルはセーブに書かれている名前で表示されます。
+
+Game screen: each slot's health and which data capsules you have collected
+= ゲーム画面：各スロットの体力と、集めたデータカプセル
 
 Game screen: health and energy
 = ゲーム画面: 体力、エネルギー
@@ -77766,3 +77838,1154 @@ Game screen: the level, stats, skill points and stat points of all 18 heroes
 Weight (lb)
 = 体重(lb)
 
+Game screen: items
+= ゲーム画面：アイテム
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change items.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：アイテム。
+
+Game screen: every officer's stats and points, weapon experience, items, gold, bodyguard points
+= ゲーム画面：全武将の能力とポイント、武器の経験値、アイテム、ゴールド、護衛兵のポイント
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change every officer's stats and points, weapon experience, items, gold, bodyguard points.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：全武将の能力とポイント、武器の経験値、アイテム、ゴールド、護衛兵のポイント。
+
+Game screen: items and stats of the officers you created
+= ゲーム画面：アイテム、エディット武将の能力
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change items and stats of the officers you created.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：アイテム、エディット武将の能力。
+
+Game screen: every officer's stats and points, items
+= ゲーム画面：全武将の能力とポイント、アイテム
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change every officer's stats and points, items.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：全武将の能力とポイント、アイテム。
+
+Game screen: money, samurai points, weapon stats, and items
+= ゲーム画面：お金、侍点、武器の性能、アイテム
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change money, samurai points, weapon stats, and items.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：お金、侍点、武器の性能、アイテム。
+
+Game screen: life and stats, tablets and scrolls
+= ゲーム画面：ライフと能力、石板と巻物
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change life and stats, tablets and scrolls.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：ライフと能力、石板と巻物。
+
+Game screen: gold, health, weapons and shields
+= ゲーム画面：ゴールド、体力、武器と盾
+
+A PlayStation save, on a memory card or exported as a single file. You can change gold, health, weapons and shields.
+= PlayStationのセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：ゴールド、体力、武器と盾。
+
+Game screen: lives, coins, levels, clue bottles, vaults and time trials
+= ゲーム画面：残機、コイン、ステージ、ヒントのビン、金庫とタイムトライアル
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change lives, coins, levels, clue bottles, vaults and time trials.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：残機、コイン、ステージ、ヒントのビン、金庫とタイムトライアル。
+
+Game screen: coins, health and gadget power
+= ゲーム画面：コイン、体力とガジェットのパワー
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change coins, health and gadget power.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：コイン、体力とガジェットのパワー。
+
+Game screen: coins and challenges
+= ゲーム画面：コイン、チャレンジ
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change coins and challenges.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：コイン、チャレンジ。
+
+Game screen: gella, every character's level, experience, HP and MP, items
+= ゲーム画面：ギャラ、全キャラクターのレベル、経験値、HP、MP、アイテム
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change gella, every character's level, experience, HP and MP, items.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：ギャラ、全キャラクターのレベル、経験値、HP、MP、アイテム。
+
+Game screen: levels and mission ratings
+= ゲーム画面：ステージ、ミッション評価
+
+A PlayStation save, on a memory card or exported as a single file. You can change levels and mission ratings.
+= PlayStationのセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：ステージ、ミッション評価。
+
+A PlayStation save, on a memory card or exported as a single file. You can change credits.
+= PlayStationのセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：クレジット。
+
+Game screen: extras, cheats, and unlockables
+= ゲーム画面：おまけ、チート、解除できる要素
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change extras, cheats, and unlockables.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：おまけ、チート、解除できる要素。
+
+Game screen: money, every character's level, experience and stats, items, equipment, magic, mana eggs, skills, skill books
+= ゲーム画面：お金、全キャラクターのレベル、経験値、能力、アイテム、装備、魔法、マナエッグ、スキル、スキルブック
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change money, every character's level, experience and stats, items, equipment, magic, mana eggs, skills, skill books.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：お金、全キャラクターのレベル、経験値、能力、アイテム、装備、魔法、マナエッグ、スキル、スキルブック。
+
+Game screen: ammo of every sub-weapon and enemies defeated
+= ゲーム画面：全サブウェポンの弾数、倒した敵の数
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change ammo of every sub-weapon and enemies defeated.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：全サブウェポンの弾数、倒した敵の数。
+
+Game screen: gil, clan points, the clan's talents, every unit's level and stats, equipment
+= ゲーム画面：ギル、クランポイント、クランの才能、全ユニットのレベルと能力、装備
+
+The cartridge save, from an emulator. You can change gil, clan points, the clan's talents, every unit's level and stats, equipment.
+= エミュレーターのカートリッジのセーブデータ。変更できる項目：ギル、クランポイント、クランの才能、全ユニットのレベルと能力、装備。
+
+Game screen: gil, artifacts, materials, food, and designs
+= ゲーム画面：ギル、アーティファクト、素材、食べ物、レシピ
+
+A GameCube save (.gci). You can change gil, artifacts, materials, food, and designs.
+= GameCubeのセーブデータ（.gci）。変更できる項目：ギル、アーティファクト、素材、食べ物、レシピ。
+
+Game screen: money left to spend, the Crushing difficulty, ammo, and grenades
+= ゲーム画面：使えるお金、難易度「プロフェッショナル」、弾薬、グレネード
+
+USR-DATA from the save folder, as RPCS3 keeps it. You can change money left to spend, the Crushing difficulty, ammo, and grenades.
+= RPCS3のセーブフォルダーにあるUSR-DATA。変更できる項目：使えるお金、難易度「プロフェッショナル」、弾薬、グレネード。
+
+A Dreamcast save (.vms or .dci). You can change gold.
+= ドリームキャストのセーブデータ（.vmsまたは.dci）。変更できる項目：ゴールド。
+
+Game screen: health and VFX gauge, V-Boomerangs and bombs
+= ゲーム画面：体力とVFXゲージ、Vブーメランとボム
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change health and VFX gauge, V-Boomerangs and bombs.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：体力とVFXゲージ、Vブーメランとボム。
+
+Game screen: gold, attribute points, strength, intelligence, dexterity and stamina, health and mana
+= ゲーム画面：ゴールド、能力ポイント、筋力・知力・器用さ・スタミナ、体力とマナ
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change gold, attribute points, strength, intelligence, dexterity and stamina, health and mana.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：ゴールド、能力ポイント、筋力・知力・器用さ・スタミナ、体力とマナ。
+
+Bodyguards
+= 護衛兵
+
+Created officers
+= エディット武将
+
+Icol
+= イコル
+
+Max icol
+= 最大イコル
+
+Slide
+= スライディング
+
+Charging dash
+= 突進
+
+Tablets and scrolls
+= 石板と巻物
+
+Health in life bottles
+= ライフボトルの体力
+
+Room in life bottles
+= ライフボトルの容量
+
+Weapons and shields
+= 武器と盾
+
+Lucky horseshoe
+= 幸運の馬てい
+
+Time trials beaten
+= クリアしたタイムトライアル
+
+Clue bottles
+= ヒントのビン
+
+Tide of Terror
+= Tide of Terror
+
+Sunset Snake Eyes
+= Sunset Snake Eyes
+
+Vicious Voodoo
+= Vicious Voodoo
+
+Fire in the Sky
+= Fire in the Sky
+
+The Cold Heart of Hate
+= The Cold Heart of Hate
+
+Gadget power
+= ガジェットのパワー
+
+Films
+= ムービー
+
+Models
+= モデル
+
+Renders
+= レンダー画像
+
+Concept art
+= コンセプトアート
+
+Series links
+= シリーズとのつながり
+
+Outtakes
+= NG集
+
+Invincibility
+= 無敵
+
+Full missiles
+= ミサイル満タン
+
+Wingman options
+= 僚機オプション
+
+Unlockables
+= 解除できる要素
+
+Mana eggs
+= マナエッグ
+
+Skill books
+= スキルブック
+
+INI
+= INI
+
+Special EXP
+= 必殺技の経験値
+
+Magic EXP
+= 魔法の経験値
+
+Skill EXP
+= スキルの経験値
+
+Special, magic and skill levels
+= 必殺技、魔法、スキルのレベル
+
+Jehuty
+= ジェフティ
+
+Current sub-weapon
+= 装備中のサブウェポン
+
+Teamwork
+= チームワーク
+
+Slot 1: artifacts
+= スロット1：アーティファクト
+
+Slot 1: designs
+= スロット1：レシピ
+
+Slot 2: artifacts
+= スロット2：アーティファクト
+
+Slot 2: designs
+= スロット2：レシピ
+
+Slot 3: artifacts
+= スロット3：アーティファクト
+
+Slot 3: designs
+= スロット3：レシピ
+
+Slot 4: artifacts
+= スロット4：アーティファクト
+
+Slot 4: designs
+= スロット4：レシピ
+
+Crushing difficulty
+= 難易度「プロフェッショナル」
+
+In hand
+= 所持中
+
+Ammo of the weapon on the left
+= 左の武器の弾薬
+
+Ammo of the weapon on the right
+= 右の武器の弾薬
+
+Joe
+= Joe
+
+V-Boomerangs
+= Vブーメラン
+
+Take 2
+= Take 2
+
+VFX gauge
+= VFXゲージ
+
+Max VFX gauge
+= 最大VFXゲージ
+
+Pouch
+= アイテムポーチ
+
+Nationality
+= 国籍
+
+Last Story
+= ラストストーリー
+
+Sonic's story
+= ソニック編
+
+Shadow's story
+= シャドウ編
+
+Silver's story
+= シルバー編
+
+Battle mode
+= バトルモード
+
+Audio room
+= オーディオルーム
+
+Sonic's upgrades
+= ソニックの強化
+
+Shadow's upgrades
+= シャドウの強化
+
+Silver's upgrades
+= シルバーの強化
+
+Light Dash
+= ライトダッシュ
+
+Sliding
+= スライディング
+
+Bound Jump
+= バウンドジャンプ
+
+Homing Smash
+= ホーミングスマッシュ
+
+White Gem
+= ホワイトジェム
+
+Sky Gem
+= スカイジェム
+
+Rainbow Gem
+= レインボージェム
+
+Chaos Boost level 1
+= カオスブースト レベル1
+
+Chaos Boost level 2
+= カオスブースト レベル2
+
+Chaos Boost level 3
+= カオスブースト レベル3
+
+Hold Smash
+= ホールドスマッシュ
+
+Catch All
+= キャッチオール
+
+Psychoshock
+= サイコショック
+
+Speed Up
+= スピードアップ
+
+Unlocked (15)
+= 解放済み（15）
+
+Unlocked (255)
+= 解放済み（255）
+
+Combot
+= コンボット
+
+Game screen: zenny, the pouch and the item box
+= ゲーム画面：ゼニー、アイテムポーチ、アイテムボックス
+
+Game screen: the 100 challenges
+= ゲーム画面：100個のチャレンジ
+
+Game screen: the lives and rings of each story, every upgrade, and the stories and extras unlocked
+= ゲーム画面：各ストーリーの残機とリング、すべての強化、解放したストーリーとおまけ
+
+Game screen: the unlocked characters and the theater
+= ゲーム画面：解放したキャラクターとシアター
+
+Game screen: gold, SP, the stats of Adol and everyone who joins him, and the level of every skill they know
+= ゲーム画面：ゴールド、SP、アドルと仲間全員の能力値、習得済みスキルのレベル
+
+%APPDATA%\MarathonRecomp\save, where Marathon Recompiled keeps it; a save taken off the console opens too
+= %APPDATA%\MarathonRecomp\save（Marathon Recompiledの保存先。本体から取り出したセーブも開けます）
+
+Member 2
+= メンバー2
+
+Member 3
+= メンバー3
+
+Member 4
+= メンバー4
+
+Member 5
+= メンバー5
+
+Member 6
+= メンバー6
+
+Member 7
+= メンバー7
+
+Gold rings
+= リング
+
+11
+= 11
+
+12
+= 12
+
+13
+= 13
+
+Game screen: credits and sorties
+= ゲーム画面：クレジット、出撃数
+
+System info
+= システム情報
+
+Sorties
+= 出撃数
+
+Successful sorties
+= 成功した出撃数
+
+Game screen: credits, arena rank, and sorties and arena victories
+= ゲーム画面：クレジット、アリーナ順位、出撃数、アリーナの勝利数
+
+Overweight cores allowed
+= 重量超過の機体を許可
+
+Arena rank
+= アリーナ順位
+
+Arena challenges
+= アリーナの挑戦数
+
+Arena victories
+= アリーナの勝利数
+
+Game screen: zenny, party experience, the D-Counter, and the level and stats of every character
+= ゲーム画面：ゼニー、パーティー経験値、Dカウンター、全キャラクターのレベルと能力値
+
+D-Counter (hundredths of a percent)
+= Dカウンター（0.01%単位）
+
+Game screen: the level of Lau Wong's swords, health, spells and defense
+= ゲーム画面：ラウ・ウォンの剣、体力、術、防御のレベル
+
+Lau Wong
+= ラウ・ウォン
+
+Ryuugatou level
+= 龍牙刀のレベル
+
+Tenreiken level
+= 天霊剣のレベル
+
+Defense level
+= 防御レベル
+
+Game screen: the speed, jumping, strength and stamina of every rider
+= ゲーム画面：全ライダーのスピード、ジャンプ、筋力、スタミナ
+
+Quick race
+= クイックレース
+
+Game screen: the lives of each slot
+= ゲーム画面：各スロットの残機
+
+Game screen: the notebooks, old books, photos and maps found
+= ゲーム画面：見つけた手帳、古書、写真、地図
+
+Notebooks
+= 手帳
+
+Old books
+= 古書
+
+Game screen: the Phantomile stones and dolls of every vision
+= ゲーム画面：各ビジョンの夢のかけらと人形
+
+Slot 1: Phantomile stones
+= スロット 1: 夢のかけら
+
+Slot 1: Momett dolls
+= スロット 1: モメットの人形
+
+Slot 2: Phantomile stones
+= スロット 2: 夢のかけら
+
+Slot 2: Momett dolls
+= スロット 2: モメットの人形
+
+Slot 3: Phantomile stones
+= スロット 3: 夢のかけら
+
+Slot 3: Momett dolls
+= スロット 3: モメットの人形
+
+Slot 4: Phantomile stones
+= スロット 4: 夢のかけら
+
+Slot 4: Momett dolls
+= スロット 4: モメットの人形
+
+Slot 5: Phantomile stones
+= スロット 5: 夢のかけら
+
+Slot 5: Momett dolls
+= スロット 5: モメットの人形
+
+Slot 6: Phantomile stones
+= スロット 6: 夢のかけら
+
+Slot 6: Momett dolls
+= スロット 6: モメットの人形
+
+Slot 7: Phantomile stones
+= スロット 7: 夢のかけら
+
+Slot 7: Momett dolls
+= スロット 7: モメットの人形
+
+Slot 8: Phantomile stones
+= スロット 8: 夢のかけら
+
+Slot 8: Momett dolls
+= スロット 8: モメットの人形
+
+Slot 9: Phantomile stones
+= スロット 9: 夢のかけら
+
+Slot 9: Momett dolls
+= スロット 9: モメットの人形
+
+Slot 10: Phantomile stones
+= スロット 10: 夢のかけら
+
+Slot 10: Momett dolls
+= スロット 10: モメットの人形
+
+Slot 11: Phantomile stones
+= スロット 11: 夢のかけら
+
+Slot 11: Momett dolls
+= スロット 11: モメットの人形
+
+Slot 12: Phantomile stones
+= スロット 12: 夢のかけら
+
+Slot 12: Momett dolls
+= スロット 12: モメットの人形
+
+Slot 13: Phantomile stones
+= スロット 13: 夢のかけら
+
+Slot 13: Momett dolls
+= スロット 13: モメットの人形
+
+Slot 14: Phantomile stones
+= スロット 14: 夢のかけら
+
+Slot 14: Momett dolls
+= スロット 14: モメットの人形
+
+Slot 15: Phantomile stones
+= スロット 15: 夢のかけら
+
+Slot 15: Momett dolls
+= スロット 15: モメットの人形
+
+Slot 16: Phantomile stones
+= スロット 16: 夢のかけら
+
+Slot 16: Momett dolls
+= スロット 16: モメットの人形
+
+Game screen: gold, items, and the level and experience of every character
+= ゲーム画面：ゴールド、アイテム、全キャラクターのレベルと経験値
+
+Game screen: metals, retry chips, and the chips of X, Zero and Axl
+= ゲーム画面：メタル、リトライチップ、エックス、ゼロ、アクセルのチップ
+
+Metals earned in total
+= 獲得したメタルの合計
+
+Retry chips
+= リトライチップ
+
+Slot 1: Axl's chips
+= スロット 1: アクセルのチップ
+
+Slot 1: X's chips
+= スロット 1: エックスのチップ
+
+Slot 1: Zero's chips
+= スロット 1: ゼロのチップ
+
+Slot 2: Axl's chips
+= スロット 2: アクセルのチップ
+
+Slot 2: X's chips
+= スロット 2: エックスのチップ
+
+Slot 2: Zero's chips
+= スロット 2: ゼロのチップ
+
+Slot 3: Axl's chips
+= スロット 3: アクセルのチップ
+
+Slot 3: X's chips
+= スロット 3: エックスのチップ
+
+Slot 3: Zero's chips
+= スロット 3: ゼロのチップ
+
+Slot 4: Axl's chips
+= スロット 4: アクセルのチップ
+
+Slot 4: X's chips
+= スロット 4: エックスのチップ
+
+Slot 4: Zero's chips
+= スロット 4: ゼロのチップ
+
+Slot 5: Axl's chips
+= スロット 5: アクセルのチップ
+
+Slot 5: X's chips
+= スロット 5: エックスのチップ
+
+Slot 5: Zero's chips
+= スロット 5: ゼロのチップ
+
+Game screen: reward points
+= ゲーム画面：リワードポイント
+
+Reward points
+= リワードポイント
+
+Game screen: enhancement points and items
+= ゲーム画面：強化ポイント、アイテム
+
+Enhancement points
+= 強化ポイント
+
+Souls collected in total
+= 集めた魂の合計
+
+Slot 5: items
+= スロット 5: アイテム
+
+Slot 6: items
+= スロット 6: アイテム
+
+Slot 7: items
+= スロット 7: アイテム
+
+Slot 8: items
+= スロット 8: アイテム
+
+Game screen: the six skills of a created fighter
+= ゲーム画面：作成したファイターの6つのスキル
+
+Stand punch
+= スタンドパンチ
+
+Stand kick
+= スタンドキック
+
+Mount pounding
+= マウントパウンド
+
+Takedown
+= テイクダウン
+
+Submission
+= サブミッション
+
+Game screen: the herbs, loaded rounds and ammunition of Bruce and Fong Ling
+= ゲーム画面：ブルースとファンリンのハーブ、装填弾数、弾薬
+
+Slot 1: Bruce McGivern
+= スロット 1: ブルース・マッギャヴァン
+
+Slot 1: Fong Ling
+= スロット 1: ファンリン
+
+Slot 2: Bruce McGivern
+= スロット 2: ブルース・マッギャヴァン
+
+Slot 2: Fong Ling
+= スロット 2: ファンリン
+
+Slot 3: Bruce McGivern
+= スロット 3: ブルース・マッギャヴァン
+
+Slot 3: Fong Ling
+= スロット 3: ファンリン
+
+Slot 4: Bruce McGivern
+= スロット 4: ブルース・マッギャヴァン
+
+Slot 4: Fong Ling
+= スロット 4: ファンリン
+
+Slot 5: Bruce McGivern
+= スロット 5: ブルース・マッギャヴァン
+
+Slot 5: Fong Ling
+= スロット 5: ファンリン
+
+Slot 6: Bruce McGivern
+= スロット 6: ブルース・マッギャヴァン
+
+Slot 6: Fong Ling
+= スロット 6: ファンリン
+
+Slot 7: Bruce McGivern
+= スロット 7: ブルース・マッギャヴァン
+
+Slot 7: Fong Ling
+= スロット 7: ファンリン
+
+Game screen: cash, items and the souls Yuri can fuse with
+= ゲーム画面：所持金、アイテム、ウルが降魔できる魂
+
+Game screen: gems, health, lock picks, light and dark gems, dragon eggs and ammo
+= ゲーム画面：宝石、体力、ロックピック、ライトジェムとダークジェム、ドラゴンの卵、弾薬
+
+Gems collected in total
+= 集めた宝石の合計
+
+Lock picks
+= ロックピック
+
+Light gems
+= ライトジェム
+
+Dark gems
+= ダークジェム
+
+Ice missiles
+= アイスミサイル
+
+Aqua bombs
+= アクアボム
+
+Ball lightning
+= ボールライトニング
+
+Game screen: the items, abilities and missions of Rikimaru, Ayame and Tesshu
+= ゲーム画面：力丸、彩女、鉄舟のアイテム、忍術、任務
+
+Rikimaru's items
+= 力丸のアイテム
+
+Ayame's items
+= 彩女のアイテム
+
+Tesshu's items
+= 鉄舟のアイテム
+
+Rikimaru's abilities
+= 力丸の忍術
+
+Ayame's abilities
+= 彩女の忍術
+
+Rikimaru's missions
+= 力丸の任務
+
+Ayame's missions
+= 彩女の任務
+
+Tesshu's missions
+= 鉄舟の任務
+
+Game screen: money and days
+= ゲーム画面：お金、日数
+
+Game screen: the hearts found in every world
+= ゲーム画面：各ワールドで見つけたハート
+
+Game screen: money, items, and the experience of every character
+= ゲーム画面：お金、アイテム、全キャラクターの経験値
+
+Game screen: the rank, difficulty, extra levels, and the shape and paint of the Helirin
+= ゲーム画面：ランク、難易度、追加レベル、ヘリリンの形と色
+
+A Game Boy Advance save from an emulator or a cartridge.
+= エミュレーターまたはカートリッジのゲームボーイアドバンスのセーブデータ。
+
+Adventure difficulty
+= アドベンチャーの難易度
+
+The Last Land unlocked
+= The Last Land を解放
+
+Challenge level 11 unlocked
+= チャレンジのレベル11を解放
+
+Helirin shape
+= ヘリリンの形
+
+Helirin paint
+= ヘリリンの色
+
+Game screen: coins, items, gear, and the level, experience and stats of Mario, Luigi and Bowser
+= ゲーム画面：コイン、アイテム、装備、マリオ・ルイージ・クッパのレベル、経験値、能力値
+
+A Nintendo DS save from an emulator or a cartridge.
+= エミュレーターまたはカートリッジのニンテンドーDSのセーブデータ。
+
+POW
+= POW
+
+STACHE
+= STACHE
+
+Slot 1: gear
+= スロット 1: 装備
+
+Slot 2: gear
+= スロット 2: 装備
+
+Game screen: tokens and lives
+= ゲーム画面：トークン、残機
+
+Game screen: the health, armor, weapons and ammunition kept for every level
+= ゲーム画面：各レベルに保存された体力、アーマー、武器、弾薬
+
+Health and armor
+= 体力とアーマー
+
+Level 21
+= レベル 21
+
+Level 22
+= レベル 22
+
+Level 23
+= レベル 23
+
+Game screen: lives, cookies, coins, and the comics, tracks, movies, pictures and photos that are unlocked
+= ゲーム画面：残機、クッキー、コイン、解放済みのコミック・曲・ムービー・イラスト・写真
+
+Comics
+= コミック
+
+Soundtracks
+= サウンドトラック
+
+Secret photos
+= シークレットフォト
+
+Enemy photos
+= 敵の写真
+
+Stage photos
+= ステージの写真
+
+Game screen: every player's ratings, jersey number, height and weight in a roster file
+= ゲーム画面：ロースターファイルの全選手の能力値、背番号、身長、体重
+
+A roster file from an emulator's memory card. The save keeps ratings as 0 to 63.
+= エミュレーターのメモリーカードにあるロースターファイル。能力値は 0～63 で保存されます。
+
+Game screen: the team's development points and each player's ratings, jersey number, height and weight
+= ゲーム画面：チームの育成ポイントと、各選手の能力値、背番号、身長、体重
+
+The memory card file of an emulator, or one save taken from it. GameCube saves (.gci) open too.
+= エミュレーターのメモリーカードファイル、またはそこから取り出したセーブ。ゲームキューブのセーブ (.gci) も開けます。
+
+Coverage
+= カバー
+
+Game screen: health, healing items, ammunition and the numbers behind the results, for every slot
+= ゲーム画面：各スロットの体力、回復アイテム、弾薬、リザルトの集計値
+
+Beef jerky
+= ビーフジャーキー
+
+Handgun bullets
+= ハンドガンの弾
+
+Submachine gun bullets
+= サブマシンガンの弾
+
+Stun gun batteries
+= スタンガンのバッテリー
+
+Health and weapons
+= 体力と武器
+
+Handgun bullets loaded
+= 装填済みのハンドガンの弾
+
+Shotgun shells loaded
+= 装填済みのショットガンの弾
+
+Submachine gun bullets loaded
+= 装填済みのサブマシンガンの弾
+
+Stun gun battery loaded
+= スタンガンに入っているバッテリー
+
+Times continued
+= コンティニュー回数
+
+Enemies defeated by shooting
+= 射撃で倒した敵
+
+Enemies defeated by fighting
+= 格闘で倒した敵
+
+Total damage
+= 合計ダメージ
+
+Game screen: each agent's objective points
+= ゲーム画面：各エージェントの目標ポイント
+
+Objective points
+= 目標ポイント
+
+Game screen: each agent's best times, co-operative missions, challenges, weapons found and firing range medals, and the records of Combat Simulator players
+= ゲーム画面：各エージェントのベストタイム、協力ミッション、チャレンジ、見つけた武器、射撃場のメダルと、コンバットシミュレーターの戦績
+
+The cartridge save (.eep) of an emulator, or its Controller Pak file (.mpk or .n64).
+= エミュレーターのカートリッジセーブ (.eep)、またはコントローラーパックのファイル (.mpk か .n64)。
+
+Sound volume
+= 効果音の音量
+
+Slot 1: best times in seconds
+= スロット 1: ベストタイム（秒）
+
+Special Agent
+= スペシャルエージェント
+
+Perfect Agent
+= パーフェクトエージェント
+
+Slot 1: co-operative missions finished
+= スロット 1: クリア済みの協力ミッション
+
+Slot 1: challenges
+= スロット 1: チャレンジ
+
+1 player
+= 1人
+
+2 players
+= 2人
+
+3 players
+= 3人
+
+4 players
+= 4人
+
+Slot 2: best times in seconds
+= スロット 2: ベストタイム（秒）
+
+Slot 2: co-operative missions finished
+= スロット 2: クリア済みの協力ミッション
+
+Slot 2: challenges
+= スロット 2: チャレンジ
+
+Slot 3: best times in seconds
+= スロット 3: ベストタイム（秒）
+
+Slot 3: co-operative missions finished
+= スロット 3: クリア済みの協力ミッション
+
+Slot 3: challenges
+= スロット 3: チャレンジ
+
+Slot 4: best times in seconds
+= スロット 4: ベストタイム（秒）
+
+Slot 4: co-operative missions finished
+= スロット 4: クリア済みの協力ミッション
+
+Slot 4: challenges
+= スロット 4: チャレンジ
+
+Slot 4: weapons
+= スロット 4: 武器
+
+Combat Simulator players
+= コンバットシミュレーターのプレイヤー
+
+Games won
+= 勝った試合
+
+Games lost
+= 負けた試合
+
+Ammo used
+= 使った弾
+
+Accuracy medals
+= 命中率メダル
+
+Headshot medals
+= ヘッドショットメダル
+
+KillMaster medals
+= キルマスターメダル
+
+Survivor medals
+= サバイバーメダル
+
+Game screen: the band's cash and the best score of every song on each difficulty
+= ゲーム画面：バンドの所持金と、全曲の難易度別ハイスコア
+
+Band
+= バンド
+
+Game screen: the cash of each difficulty, and the best score and stars of every song
+= ゲーム画面：難易度ごとの所持金と、全曲のハイスコアと星の数
+
+<ROM name>.eep or .mpk
+= <ROM名>.eep または .mpk
+
+Game screen: the shop points
+= ゲーム画面：ショップポイント
+
+Shop points
+= ショップポイント
+
+Game screen: the bolts to spend in the lab, for each of the three slots
+= ゲーム画面：3つのスロットそれぞれの、ラボで使うネジ
+
+Game screen: the day and how many leaf, bud and flower Pikmin of each color are in the Onions, for every slot in use
+= ゲーム画面：使用中の各スロットの日数と、オニヨンにいる各色の葉・つぼみ・花のピクミンの数
+
+A .gci file of a GameCube memory card, from an emulator or a memory card manager. The day and the Pikmin in the Onions of every slot in use. Close the emulator first.
+= ゲームキューブのメモリーカードの.gciファイル（エミュレーターまたはカード管理ソフトのもの）。使用中の各スロットの日数と、オニヨンにいるピクミンを編集できます。先にエミュレーターを閉じてください。
+
+Game screen: munny, heart points and the crown and Nobody symbols
+= ゲーム画面：マニー、ハートポイント、クラウンとノーバディのシンボル
+
+Crown symbols
+= クラウンシンボル
+
+Nobody symbols
+= ノーバディシンボル
+
+Game screen: munny and Bug:Removers
+= ゲーム画面：マニーとバグ・リムーバー
+
+Bug:Remover (red blocks)
+= バグ・リムーバー（赤ブロック）
+
+Bug:Remover (yellow blocks)
+= バグ・リムーバー（黄ブロック）
+
+Game screen: coins, stats, items, Bros. Items, clothing and badges, for each slot
+= ゲーム画面：各スロットのコイン、ステータス、アイテム、ブラザーアイテム、ズボン、バッジ
+
+Slot 1: Bros. Items
+= スロット 1: ブラザーアイテム
+
+Green Shell
+= ミドリこうら
+
+Red Shell
+= アカこうら
+
+Bro. Flower
+= ブラザーフラワー
+
+Ice Flower
+= アイスフラワー
+
+Cannonballer
+= キャノンボール
+
+Copy Flower
+= コピーフラワー
+
+Mix Flower
+= ミックスフラワー
+
+Slot 2: Bros. Items
+= スロット 2: ブラザーアイテム
+
+Slot 1: Clothing
+= スロット 1: ズボン
+
+Slot 1: Badges
+= スロット 1: バッジ
+
+Slot 2: Clothing
+= スロット 2: ズボン
+
+Slot 2: Badges
+= スロット 2: バッジ
+
+Game screen: lives and E-Crystals, for each slot
+= ゲーム画面：各スロットの残機とエネルゲン水晶
+
+Game screen: captures, Poké Assists, conversations, high scores and the other records
+= ゲーム画面：キャプチャ、ポケアシスト、会話、ハイスコアなどの記録
+
+Game screen: the money to spend in World Circuit
+= ゲーム画面：ワールドサーキットで使えるお金
+
+A Dreamcast memory card file (.vms or .dci), from an emulator or a memory card manager.
+= ドリームキャストのメモリーカードのファイル（.vmsまたは.dci、エミュレーターまたはカード管理ソフトのもの）。
+
+World Circuit money
+= ワールドサーキットの所持金
+
+Forms
+= フォーム
+
+First robot
+= 最初のロボット
+
+Game screen: the energy of the four demon forms
+= ゲーム画面：4つの魔性フォームのエネルギー
+
+Game screen: every upgrade of the pilot and the three robots, and the controls, in all six slots
+= ゲーム画面：6つのスロットすべてのパイロットとロボット3体の強化、操作方法
+
+SAVEGAME from the folder of the PlayStation 3 save. Your money. Close the emulator first.
+= PlayStation 3のセーブフォルダーにあるSAVEGAME。所持金を編集できます。先にエミュレーターを閉じてください。
+
+The save folder on a PlayStation 2 card. Upgrades of the pilot and the three robots in every slot, and the controls. Close the emulator first.
+= PlayStation 2のメモリーカードのセーブフォルダー。各スロットのパイロットとロボット3体の強化、操作方法を編集できます。先にエミュレーターを閉じてください。
+
+The save folder on a PlayStation 2 card. The energy of Jen's four demon forms. Close the emulator first.
+= PlayStation 2のメモリーカードのセーブフォルダー。ジェンの4つの魔性フォームのエネルギーを編集できます。先にエミュレーターを閉じてください。

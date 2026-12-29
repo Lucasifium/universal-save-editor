@@ -1,0 +1,5 @@
+!kind|Dance Dance Revolution SuperNOVA save
+!size|21000
+!is|0|0102021602001500
+!le|20b34|u32|999999999
+General>Shop points|20b34|u32|0..999999999

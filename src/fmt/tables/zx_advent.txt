@@ -1,0 +1,11 @@
+!kind|Mega Man ZX Advent save
+!size|2000
+!size|10000
+!size|40000
+!slots|300|5
+!copy|1000|300
+!text|0|INTI
+!is|8|9c020000
+!sum|u16|u8|10|2ac|4
+General>Lives|110|u8|0..9
+General>E-Crystals|114|u32|0..99999
