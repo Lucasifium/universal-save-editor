@@ -80722,6 +80722,159 @@ systemData (title id 01007AD00013E000)
 wiiking2.sav (title id 01002DA013484000)
 = wiiking2.sav（title id 01002DA013484000）
 
+Tasks
+= 任务
+
+The saves in the game's own folder in Documents. Which puzzles are solved, with the play time shown. Close the game first.
+= “文档”中游戏自身文件夹里的存档。已解开的谜题，并显示游戏时间。请先关闭游戏。
+
+The saves in the game's own folder in Documents. Which puzzles are solved. Close the game first.
+= “文档”中游戏自身文件夹里的存档。已解开的谜题。请先关闭游戏。
+
+Game screen: which puzzles are solved
+= 游戏画面：已解开的谜题
+
+The saves in the game's own folder in Documents. Your money and which puzzles are solved. Close the game first.
+= “文档”中游戏自身文件夹里的存档。你的金钱和已解开的谜题。请先关闭游戏。
+
+Game screen: your money and which puzzles are solved
+= 游戏画面：你的金钱和已解开的谜题
+
+The saves in the game's own folder in Documents. Which puzzles are solved and the list of tasks. Close the game first.
+= “文档”中游戏自身文件夹里的存档。已解开的谜题和任务列表。请先关闭游戏。
+
+Game screen: which puzzles are solved and the list of tasks
+= 游戏画面：已解开的谜题和任务列表
+
+The saves in the game's own folder in Documents. What your phone can do and the list of tasks. Close the game first.
+= “文档”中游戏自身文件夹里的存档。电话可用的功能和任务列表。请先关闭游戏。
+
+Game screen: what your phone can do and the list of tasks
+= 游戏画面：电话可用的功能和任务列表
+
+The saves in the game's own folder in Documents. Your money, what your phone can do and the list of tasks. Close the game first.
+= “文档”中游戏自身文件夹里的存档。你的金钱、电话可用的功能和任务列表。请先关闭游戏。
+
+Game screen: your money, what your phone can do and the list of tasks
+= 游戏画面：你的金钱、电话可用的功能和任务列表
+
+%USERPROFILE%\Documents\Ransom of the Seven Ships
+= %USERPROFILE%\Documents\Ransom of the Seven Ships
+
+%USERPROFILE%\Documents\Secret of the Scarlet Hand
+= %USERPROFILE%\Documents\Secret of the Scarlet Hand
+
+%USERPROFILE%\Documents\Shadow at the Water's Edge
+= %USERPROFILE%\Documents\Shadow at the Water's Edge
+
+%USERPROFILE%\Documents\Tomb of the Lost Queen
+= %USERPROFILE%\Documents\Tomb of the Lost Queen
+
+%USERPROFILE%\Documents\Trail of the Twister
+= %USERPROFILE%\Documents\Trail of the Twister
+
+Weak foot accuracy
+= 逆足精度
+
+Weak foot frequency
+= 逆足频率
+
+Dribble accuracy
+= 盘带精度
+
+Dribble speed
+= 盘带速度
+
+Short pass accuracy
+= 短传精度
+
+Short pass speed
+= 短传速度
+
+Long pass accuracy
+= 长传精度
+
+Long pass speed
+= 长传速度
+
+Shot accuracy
+= 射门精度
+
+Shot power
+= 射门力量
+
+Shot technique
+= 射门技术
+
+Free kick accuracy
+= 任意球精度
+
+Swerve
+= 弧线
+
+Heading
+= 头球
+
+Goalkeeping
+= 守门
+
+Defense and mentality
+= 防守与心态
+
+KONAMI-WIN32PES6OPT in Documents\KONAMI\Pro Evolution Soccer 6\save\folder1. Every player's abilities, age and height. Close the game first.
+= Documents\KONAMI\Pro Evolution Soccer 6\save\folder1 中的 KONAMI-WIN32PES6OPT。每名球员的能力、年龄和身高。请先关闭游戏。
+
+Game screen: every player's abilities, age and height
+= 游戏画面：每名球员的能力、年龄和身高
+
+Hero's skills
+= 主角的技能
+
+Demons
+= 恶魔
+
+Demons' skills
+= 恶魔的技能
+
+App Points
+= 应用点数
+
+sdds4game1.sav and sdds4game2.sav from a decrypted 3DS save. Macca, App Points, and Flynn's and each demon's HP, MP, stats and skills. Close the emulator first.
+= 来自已解密 3DS 存档的 sdds4game1.sav 和 sdds4game2.sav。魔货、应用点数，以及弗林和每个恶魔的 HP、MP、属性和技能。请先关闭模拟器。
+
+Game screen: Macca, App Points, and Flynn's and each demon's HP, MP, stats and skills
+= 游戏画面：魔货、应用点数，以及弗林和每个恶魔的 HP、MP、属性和技能
+
+Yo-kai
+= 妖怪
+
+game1.yw to game3.yw from a decrypted 3DS save. Money, the level of each Yo-kai, and how many of each item and piece of equipment you have. Close the emulator first.
+= 来自已解密 3DS 存档的 game1.yw 到 game3.yw。金钱、每只妖怪的等级，以及各道具和装备的数量。请先关闭模拟器。
+
+game1.yw to game3.yw from a decrypted 3DS save of version 1.0. Money, the level of each Yo-kai, and how many of each item and piece of equipment you have. Close the emulator first.
+= 来自已解密 3DS 存档（1.0 版）的 game1.yw 到 game3.yw。金钱、每只妖怪的等级，以及各道具和装备的数量。请先关闭模拟器。
+
+Game screen: money, the level of each Yo-kai, and items and equipment
+= 游戏画面：金钱、每只妖怪的等级、道具和装备
+
+Rooms
+= 房间
+
+Gold in treasure rooms
+= 宝库中的金币
+
+A .SAV file from the game's SAVE folder, or from Deeper Dungeons. Your gold, and the rooms, spells, traps and doors you can use in this level. Close the game first.
+= 游戏 SAVE 文件夹或 Deeper Dungeons 的 .SAV 文件。你的金币，以及本关可用的房间、法术、陷阱和门。请先关闭游戏。
+
+Game screen: gold, and the rooms, spells, traps and doors you can use
+= 游戏画面：金币，以及可用的房间、法术、陷阱和门
+
+Game screen: money and the level, HP and stats of all six characters of the first game
+= 游戏界面：初代游戏的金钱，以及全部六名角色的等级、HP和属性
+
+data1, data2 and so on in Batenkaitos1\Batenkaitos_Data\sd\py. You can change money and the level, HP and stats of all six characters of the first game.
+= Batenkaitos1\Batenkaitos_Data\sd\py 中的 data1、data2 等。可修改：初代游戏的金钱，以及全部六名角色的等级、HP和属性。
+
 A PlayStation 2 save, on a memory card or exported as a single file. You can change money, essence, experience, and the quantity in each item slot.
 = PlayStation 2 存档，可以在记忆卡中，也可以是单独导出的文件。可以修改：金钱、精华、经验、每个物品栏位的数量。
 
@@ -81501,6 +81654,203 @@ Play count
 
 Triforce piece
 = 三角力量碎片
+
+# src/fmt/pc/the_surge.rs
+
+autosave0.sav and its neighbours from Steam\\userdata\\<account>\\378540\\remote. Your tech scrap, and the upgrade materials you hold. Close the game first.
+= Steam\userdata\<account>\378540\remote 中的 autosave0.sav 及相邻文件。你的科技废料和持有的升级材料。请先关闭游戏。
+
+autosave0.sav and its neighbours from Steam\\userdata\\<account>\\644830\\remote. Your tech scrap. Close the game first.
+= Steam\userdata\<account>\644830\remote 中的 autosave0.sav 及相邻文件。你的科技废料。请先关闭游戏。
+
+Core level
+= 核心等级
+
+Tech scrap carried
+= 随身科技废料
+
+Tech scrap banked
+= 存入的科技废料
+
+Tier 1
+= 1级
+
+Tier 2
+= 2级
+
+Tier 3
+= 3级
+
+Tier 4
+= 4级
+
+Tier 5
+= 5级
+
+Tier 6
+= 6级
+
+Tier 7
+= 7级
+
+Tier 8
+= 8级
+
+Tier 9
+= 9级
+
+Tier 10
+= 10级
+
+Game screen: tech scrap. Core level and upgrade materials are shown
+= 游戏界面：科技废料。核心等级和升级材料仅供查看
+
+Game screen: tech scrap. Core level is shown
+= 游戏界面：科技废料。核心等级仅供查看
+
+# src/fmt/pc/pvz_replanted.rs
+
+0.pb.dat from %LOCALAPPDATA%\\PopCap Games\\PvZ Replanted\\<Steam id>. Money, the Adventure level, game modes and Crazy Dave's shop. Close the game first.
+= %LOCALAPPDATA%\PopCap Games\PvZ Replanted\<Steam id> 中的 0.pb.dat。金钱、冒险关卡、游戏模式和 Crazy Dave 的商店。请先关闭游戏。
+
+Zen Garden plants
+= 禅境花园的植物
+
+Mini-games unlocked
+= 小游戏已解锁
+
+Puzzle mode unlocked
+= 解谜模式已解锁
+
+Survival mode unlocked
+= 生存模式已解锁
+
+Crazy Dave's shop
+= Crazy Dave 的商店
+
+Game screen: money, Adventure level and completions, game modes and Crazy Dave's shop
+= 游戏界面：金钱、冒险关卡和通关次数、游戏模式和 Crazy Dave 的商店
+
+# src/fmt/pc/darkness2.rs
+
+CONTINUE.SAV from %APPDATA%\\DarknessII\\<Steam id>. The essence you can spend at a talent shrine. Close the game first.
+= %APPDATA%\DarknessII\<Steam id> 中的 CONTINUE.SAV。可在天赋神龛使用的精华。请先关闭游戏。
+
+Jackie
+= Jackie
+
+Essence to spend
+= 可用精华
+
+Talents bought
+= 已购买的天赋
+
+Darkness guns
+= 黑暗之枪
+
+Game screen: essence to spend. Talents and ammo are shown
+= 游戏界面：可用精华。天赋和弹药仅供查看
+
+# src/fmt/pc/blood_knights.rs
+
+autosave0.sav and its neighbours from Documents\\BloodKnights\\save. Your gold. Close the game first.
+= Documents\BloodKnights\save 中的 autosave0.sav 及相邻文件。你的金币。请先关闭游戏。
+
+# src/fmt/onimusha2.rs
+
+data001Slot.bin in Steam\\userdata\\<account>\\3046600\\remote\\win64_save, which holds all save slots. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Money, souls and the counts of items, ammunition and gifts in every used slot. Close the game and turn Steam Cloud off for it first.
+= Steam\userdata\<account>\3046600\remote\win64_save 中的 data001Slot.bin，包含所有存档位。存档用自身的密钥打开，保存时重新计算校验和；它仍与创建它的账户绑定。每个已用存档位的金钱、灵魂，以及物品、弹药和礼物的数量。请先关闭游戏，并关闭该游戏的 Steam 云。
+
+Slot 17
+= 存档位17
+
+Slot 18
+= 存档位18
+
+Slot 19
+= 存档位19
+
+Slot 20
+= 存档位20
+
+Slot 9: items
+= 存档位 9: 物品
+
+Slot 10: items
+= 存档位 10: 物品
+
+Slot 11: items
+= 存档位 11: 物品
+
+Slot 12: items
+= 存档位 12: 物品
+
+Slot 13: items
+= 存档位 13: 物品
+
+Slot 14: items
+= 存档位 14: 物品
+
+Slot 15: items
+= 存档位 15: 物品
+
+Slot 16: items
+= 存档位 16: 物品
+
+Slot 17: items
+= 存档位 17: 物品
+
+Slot 18: items
+= 存档位 18: 物品
+
+Slot 19: items
+= 存档位 19: 物品
+
+Slot 20: items
+= 存档位 20: 物品
+
+Game screen: money, souls, items, ammunition and gifts in every slot
+= 游戏界面：每个存档位的金钱、灵魂、物品、弹药和礼物
+
+Ring name
+= 擂台名
+
+Game screen: every wrestler's name and ring name, for each of the four outfits
+= 游戏界面：每位摔跤手在四套服装下的名字和擂台名
+
+High scores 1
+= 最高分 1
+
+High scores 2
+= 最高分 2
+
+High scores 3
+= 最高分 3
+
+High scores 4
+= 最高分 4
+
+High scores 5
+= 最高分 5
+
+High scores 6
+= 最高分 6
+
+High scores 7
+= 最高分 7
+
+High scores 8
+= 最高分 8
+
+High scores 9
+= 最高分 9
+
+High scores 10
+= 最高分 10
+
+Game screen: the scores in all ten high score tables
+= 游戏界面：全部十个最高分榜的分数
+
 Game screen: the ghosts you have met and the key items you hold
 = 游戏界面：遇到过的幽灵和持有的关键物品
 

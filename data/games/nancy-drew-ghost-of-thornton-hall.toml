@@ -1,0 +1,16 @@
+name = "Nancy Drew: Ghost of Thornton Hall"
+tab = "Progress"
+accent = [160, 110, 60]
+kind = "Nancy Drew save"
+markers = ["/Game/=?Title=Ghost of Thornton Hall"]
+subtitle = '''The saves in the game's own folder in Documents. What your phone can do and the list of tasks. Close the game first.'''
+
+[[tables]]
+title = "Tasks"
+path = "/Tasks"
+cols = [["Done", "/Done"]]
+
+[[tables]]
+title = "Phone"
+path = "/Phone"
+cols = [["Unlocked", "/Works"]]

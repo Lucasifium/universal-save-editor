@@ -8,6 +8,11 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 |---|---|---|
 | [universal-koei-tecmo-save-editor (where Dynasty Warriors 6 and Warriors Orochi Z keep their values, and the names of the officers and weapons)](https://github.com/Sanrenan/universal-koei-tecmo-save-editor) | DW3 Save Editor contributors | MIT |
 | [NBA 2K13 Roster Editor (where a player's height, positions, skills and ratings are in a roster)](https://github.com/Leftos/nba-2k13-roster-editor) | Lefteris Aslanoglou | Apache-2.0 |
+| [yw_save (Yo-kai Watch save scrambling and key)](https://github.com/YureiResearchInstitute/yw_save) | togenyan | MIT |
+| [yws1-editor-for-android (Yo-kai Watch save layout)](https://github.com/atuy1219/yws1-editor-for-android) | yuta1 | MIT |
+| [YokaiWatch1-Archipelago (names of Yo-kai and items in Yo-kai Watch)](https://github.com/AntOne147C/YokaiWatch1-Archipelago) | AntOne147C | MIT |
+| [yo-docs (names of Yo-kai and items in Yo-kai Watch 2)](https://github.com/YKW-Modding/yo-docs) | YKW-Modding | MIT |
+| [SMT_IV_Save_Editor (Shin Megami Tensei IV save layout and the names of skills and demons)](https://github.com/waynelimt/SMT_IV_Save_Editor) | waynelimt | MIT |
 | [webfishing-save-editor (WEBFISHING lure, bait and clothing ids and names)](https://github.com/NotNite/webfishing-save-editor) | NotNite | MIT |
 | [OriginEdit (where Okami HD keeps each slot's money, praise, items and treasures, and its checksum)](https://github.com/Shintensu/OriginEdit) | Shintensu | MIT |
 | [Wortoles (Wartales save layout and item names)](https://github.com/geofmigliacci/wortoles) | Geoffrey Migliacci | MIT |
@@ -46,7 +51,9 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [mhrise-save-editor (Monster Hunter Rise "Citrus" save layer and its curve table, ported)](https://github.com/ChevalGrand/mhrise-save-editor) | ChevalGrand | MIT |
 | [KatanaSaveDataResigner (Koei Tecmo Nioh, Wo Long, Fatal Frame II and Stranger of Paradise encryption and checksums, ported; its test files used for checks only)](https://github.com/mi5hmash/KatanaSaveDataResigner) | Michał Gębicki | MIT |
 | [LimebrellaSharp (Resident Evil 4 "Lime" save layer, ported)](https://github.com/mi5hmash/LimebrellaSharp) | Michał Gębicki | MIT |
-| [AutostrongSharp ("Autostrong" save layer; the Devil May Cry 5 key from its game profile, ported; public Devil May Cry 5 sample save from savegame.pro used for checks only, not included)](https://github.com/mi5hmash/AutostrongSharp) | Michał Gębicki | MIT |
+| [BinderTool (the key of the original Dark Souls II saves)](https://github.com/Atvaark/BinderTool) | Atvaark | MIT |
+| [pvz-replanted-save (Plants vs. Zombies: Replanted profile layout, ported)](https://github.com/rh33t/pvz-replanted-save) | rh33t | MIT |
+| [AutostrongSharp ("Autostrong" save layer; the Devil May Cry 5 and Onimusha 2 keys from its game profiles, ported; public Devil May Cry 5 sample save from savegame.pro used for checks only, not included)](https://github.com/mi5hmash/AutostrongSharp) | Michał Gębicki | MIT |
 | [oni-save-parser (Oxygen Not Included save layout)](https://github.com/RoboPhred/oni-save-parser) | RoboPhred | MIT |
 | [liblcf (RPG Maker 2000 and 2003 save and database chunk numbers)](https://github.com/EasyRPG/liblcf) | liblcf authors | MIT |
 | [Gibbed.MassEffect2 / Gibbed.MassEffect3 (Mass Effect save layout)](https://github.com/gibbed/Gibbed.MassEffect3) | Rick (gibbed) | Zlib |
@@ -655,7 +662,9 @@ Copyright notices of the projects above whose code or tables were used:
 - ER-Save-Editor (Elden Ring item names): ClayAmore. Licensed under Apache-2.0.
 - elden-ring-weapon-calculator (weapon upgrade levels and affinities): Copyright (c) 2022 Tom Clark <tom@tclark.io>. Licensed under MIT.
 - MandarinJuice (encrypted save layer, ported): Copyright (c) 2026 Michał Gębicki. Licensed under MIT.
-- AutostrongSharp ("Autostrong" save layer and the Devil May Cry 5 key, ported): Copyright (c) 2026 Michał Gębicki. Licensed under MIT.
+- BinderTool (Dark Souls II save key): Copyright (c) 2015 Atvaark. Licensed under MIT.
+- pvz-replanted-save (Plants vs. Zombies: Replanted profile layout, ported): Copyright (c) 2026 rh33t. Licensed under MIT.
+- AutostrongSharp ("Autostrong" save layer and the Devil May Cry 5 and Onimusha 2 keys, ported): Copyright (c) 2026 Michał Gębicki. Licensed under MIT.
 - ree-save-editor (RE Engine "Autostrong" keys and layout, ported): kvasszn. Licensed under GPL-3.0.
 - FFModdingWPF (Final Fantasy XIII item and ability tables): Copyright (c) 2023 Bartz24. Licensed under MIT.
 - oni-save-parser (Oxygen Not Included save layout): Copyright (c) 2018 RoboPhred. Licensed under MIT.
@@ -760,6 +769,11 @@ Copyright notices of the projects above whose code or tables were used:
 - ML1 and UnicornOverlord (Superstar Saga 3DS items, Unicorn Overlord save layout): Copyright (c) turtle-insect. Licensed under GPL-3.0.
 - DQ7 and DQB1 (Dragon Quest VII and Dragon Quest Builders save layouts): Copyright (c) turtle-insect. Licensed under GPL-3.0.
 - game-tools-collection (Donkey Kong Land save layout, names and sum): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
+- yw_save (Yo-kai Watch save scrambling and key): Copyright (c) 2016 togenyan. Licensed under MIT.
+- yws1-editor-for-android (Yo-kai Watch save layout): Copyright (c) 2026 yuta1. Licensed under MIT.
+- YokaiWatch1-Archipelago (names in Yo-kai Watch): Copyright (c) 2026 AntOne147C. Licensed under MIT.
+- yo-docs (names in Yo-kai Watch 2): Copyright (c) 2022 just-the-docs. Licensed under MIT.
+- SMT_IV_Save_Editor (Shin Megami Tensei IV save layout and names): Copyright (c) 2016 waynelimt. Licensed under MIT.
 - uo-save-editor (Unicorn Overlord levels, ids and field positions): Copyright (c) 2026 Neliphew. Licensed under MIT.
 - mario-kart-world-save-editor (Mario Kart World character and costume ids): Copyright (c) 2026 Ca1nM. Licensed under MIT.
 - OC2SaveDecryption (Overcooked! 2 save encryption, ported): Copyright (c) WTassoux. Licensed under Apache-2.0.

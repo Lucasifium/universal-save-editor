@@ -1,0 +1,12 @@
+name = "Nancy Drew: Danger on Deception Island"
+tab = "Puzzles"
+accent = [60, 130, 130]
+kind = "Nancy Drew save"
+markers = ["/Game/=?Title=Deception Island"]
+subtitle = '''The saves in the game's own folder in Documents. Which puzzles are solved, with the play time shown. Close the game first.'''
+tiles = [["Play time (seconds)", "/Game/Play time (seconds)"]]
+
+[[tables]]
+title = "Puzzles"
+path = "/Puzzles"
+cols = [["Solved", "/Solved"]]

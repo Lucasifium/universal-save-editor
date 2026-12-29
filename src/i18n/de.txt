@@ -80726,6 +80726,159 @@ systemData (title id 01007AD00013E000)
 wiiking2.sav (title id 01002DA013484000)
 = wiiking2.sav (Title-ID 01002DA013484000)
 
+Tasks
+= Aufgaben
+
+The saves in the game's own folder in Documents. Which puzzles are solved, with the play time shown. Close the game first.
+= Die Spielstände im eigenen Ordner des Spiels in Dokumente. Gelöste Rätsel, dazu die Spielzeit. Schließe zuerst das Spiel.
+
+The saves in the game's own folder in Documents. Which puzzles are solved. Close the game first.
+= Die Spielstände im eigenen Ordner des Spiels in Dokumente. Gelöste Rätsel. Schließe zuerst das Spiel.
+
+Game screen: which puzzles are solved
+= Spielansicht: gelöste Rätsel
+
+The saves in the game's own folder in Documents. Your money and which puzzles are solved. Close the game first.
+= Die Spielstände im eigenen Ordner des Spiels in Dokumente. Dein Geld und gelöste Rätsel. Schließe zuerst das Spiel.
+
+Game screen: your money and which puzzles are solved
+= Spielansicht: dein Geld und gelöste Rätsel
+
+The saves in the game's own folder in Documents. Which puzzles are solved and the list of tasks. Close the game first.
+= Die Spielstände im eigenen Ordner des Spiels in Dokumente. Gelöste Rätsel und die Aufgabenliste. Schließe zuerst das Spiel.
+
+Game screen: which puzzles are solved and the list of tasks
+= Spielansicht: gelöste Rätsel und die Aufgabenliste
+
+The saves in the game's own folder in Documents. What your phone can do and the list of tasks. Close the game first.
+= Die Spielstände im eigenen Ordner des Spiels in Dokumente. Was dein Telefon kann und die Aufgabenliste. Schließe zuerst das Spiel.
+
+Game screen: what your phone can do and the list of tasks
+= Spielansicht: was dein Telefon kann und die Aufgabenliste
+
+The saves in the game's own folder in Documents. Your money, what your phone can do and the list of tasks. Close the game first.
+= Die Spielstände im eigenen Ordner des Spiels in Dokumente. Dein Geld, was dein Telefon kann und die Aufgabenliste. Schließe zuerst das Spiel.
+
+Game screen: your money, what your phone can do and the list of tasks
+= Spielansicht: dein Geld, was dein Telefon kann und die Aufgabenliste
+
+%USERPROFILE%\Documents\Ransom of the Seven Ships
+= %USERPROFILE%\Documents\Ransom of the Seven Ships
+
+%USERPROFILE%\Documents\Secret of the Scarlet Hand
+= %USERPROFILE%\Documents\Secret of the Scarlet Hand
+
+%USERPROFILE%\Documents\Shadow at the Water's Edge
+= %USERPROFILE%\Documents\Shadow at the Water's Edge
+
+%USERPROFILE%\Documents\Tomb of the Lost Queen
+= %USERPROFILE%\Documents\Tomb of the Lost Queen
+
+%USERPROFILE%\Documents\Trail of the Twister
+= %USERPROFILE%\Documents\Trail of the Twister
+
+Weak foot accuracy
+= Schwacher Fuß: Genauigkeit
+
+Weak foot frequency
+= Schwacher Fuß: Häufigkeit
+
+Dribble accuracy
+= Dribbelgenauigkeit
+
+Dribble speed
+= Dribbeltempo
+
+Short pass accuracy
+= Kurzpassgenauigkeit
+
+Short pass speed
+= Kurzpasstempo
+
+Long pass accuracy
+= Langpassgenauigkeit
+
+Long pass speed
+= Langpasstempo
+
+Shot accuracy
+= Schussgenauigkeit
+
+Shot power
+= Schusskraft
+
+Shot technique
+= Schusstechnik
+
+Free kick accuracy
+= Freistoßgenauigkeit
+
+Swerve
+= Effet
+
+Heading
+= Kopfball
+
+Goalkeeping
+= Torwartspiel
+
+Defense and mentality
+= Abwehr und Mentalität
+
+KONAMI-WIN32PES6OPT in Documents\KONAMI\Pro Evolution Soccer 6\save\folder1. Every player's abilities, age and height. Close the game first.
+= KONAMI-WIN32PES6OPT in Dokumente\KONAMI\Pro Evolution Soccer 6\save\folder1. Fähigkeiten, Alter und Größe jedes Spielers. Schließe zuerst das Spiel.
+
+Game screen: every player's abilities, age and height
+= Spielansicht: Fähigkeiten, Alter und Größe jedes Spielers
+
+Hero's skills
+= Fertigkeiten des Helden
+
+Demons
+= Dämonen
+
+Demons' skills
+= Fertigkeiten der Dämonen
+
+App Points
+= App-Punkte
+
+sdds4game1.sav and sdds4game2.sav from a decrypted 3DS save. Macca, App Points, and Flynn's and each demon's HP, MP, stats and skills. Close the emulator first.
+= sdds4game1.sav und sdds4game2.sav aus einem entschlüsselten 3DS-Spielstand. Macca, App-Punkte sowie HP, MP, Werte und Fertigkeiten von Flynn und jedem Dämon. Schließe zuerst den Emulator.
+
+Game screen: Macca, App Points, and Flynn's and each demon's HP, MP, stats and skills
+= Spielansicht: Macca, App-Punkte sowie HP, MP, Werte und Fertigkeiten von Flynn und jedem Dämon
+
+Yo-kai
+= Yo-kai
+
+game1.yw to game3.yw from a decrypted 3DS save. Money, the level of each Yo-kai, and how many of each item and piece of equipment you have. Close the emulator first.
+= game1.yw bis game3.yw aus einem entschlüsselten 3DS-Spielstand. Geld, das Level jedes Yo-kai und wie viele von jedem Gegenstand und Ausrüstungsteil du hast. Schließe zuerst den Emulator.
+
+game1.yw to game3.yw from a decrypted 3DS save of version 1.0. Money, the level of each Yo-kai, and how many of each item and piece of equipment you have. Close the emulator first.
+= game1.yw bis game3.yw aus einem entschlüsselten 3DS-Spielstand der Version 1.0. Geld, das Level jedes Yo-kai und wie viele von jedem Gegenstand und Ausrüstungsteil du hast. Schließe zuerst den Emulator.
+
+Game screen: money, the level of each Yo-kai, and items and equipment
+= Spielansicht: Geld, das Level jedes Yo-kai, Gegenstände und Ausrüstung
+
+Rooms
+= Räume
+
+Gold in treasure rooms
+= Gold in Schatzkammern
+
+A .SAV file from the game's SAVE folder, or from Deeper Dungeons. Your gold, and the rooms, spells, traps and doors you can use in this level. Close the game first.
+= Eine .SAV-Datei aus dem Ordner SAVE des Spiels oder von Deeper Dungeons. Dein Gold sowie die Räume, Zauber, Fallen und Türen, die du in diesem Level nutzen kannst. Schließe zuerst das Spiel.
+
+Game screen: gold, and the rooms, spells, traps and doors you can use
+= Spielansicht: Gold sowie die nutzbaren Räume, Zauber, Fallen und Türen
+
+Game screen: money and the level, HP and stats of all six characters of the first game
+= Spielansicht: Geld sowie Level, HP und Werte aller sechs Charaktere des ersten Spiels
+
+data1, data2 and so on in Batenkaitos1\Batenkaitos_Data\sd\py. You can change money and the level, HP and stats of all six characters of the first game.
+= data1, data2 usw. in Batenkaitos1\Batenkaitos_Data\sd\py. Änderbar sind: Geld sowie Level, HP und Werte aller sechs Charaktere des ersten Spiels.
+
 A PlayStation 2 save, on a memory card or exported as a single file. You can change money, essence, experience, and the quantity in each item slot.
 = Ein PlayStation-2-Spielstand, auf einer Speicherkarte oder als einzelne Datei exportiert. Änderbar sind: Geld, Essenz, Erfahrung, Anzahl in jedem Gegenstandsplatz.
 
@@ -81505,6 +81658,203 @@ Play count
 
 Triforce piece
 = Triforce-Fragment
+
+# src/fmt/pc/the_surge.rs
+
+autosave0.sav and its neighbours from Steam\\userdata\\<account>\\378540\\remote. Your tech scrap, and the upgrade materials you hold. Close the game first.
+= autosave0.sav und die Dateien daneben aus Steam\userdata\<account>\378540\remote. Dein Tech-Schrott und deine Verbesserungsmaterialien. Schließe zuerst das Spiel.
+
+autosave0.sav and its neighbours from Steam\\userdata\\<account>\\644830\\remote. Your tech scrap. Close the game first.
+= autosave0.sav und die Dateien daneben aus Steam\userdata\<account>\644830\remote. Dein Tech-Schrott. Schließe zuerst das Spiel.
+
+Core level
+= Kernstufe
+
+Tech scrap carried
+= Tech-Schrott bei dir
+
+Tech scrap banked
+= Tech-Schrott auf der Bank
+
+Tier 1
+= Stufe 1
+
+Tier 2
+= Stufe 2
+
+Tier 3
+= Stufe 3
+
+Tier 4
+= Stufe 4
+
+Tier 5
+= Stufe 5
+
+Tier 6
+= Stufe 6
+
+Tier 7
+= Stufe 7
+
+Tier 8
+= Stufe 8
+
+Tier 9
+= Stufe 9
+
+Tier 10
+= Stufe 10
+
+Game screen: tech scrap. Core level and upgrade materials are shown
+= Spielansicht: Tech-Schrott. Kernstufe und Verbesserungsmaterialien werden angezeigt
+
+Game screen: tech scrap. Core level is shown
+= Spielansicht: Tech-Schrott. Die Kernstufe wird angezeigt
+
+# src/fmt/pc/pvz_replanted.rs
+
+0.pb.dat from %LOCALAPPDATA%\\PopCap Games\\PvZ Replanted\\<Steam id>. Money, the Adventure level, game modes and Crazy Dave's shop. Close the game first.
+= 0.pb.dat aus %LOCALAPPDATA%\PopCap Games\PvZ Replanted\<Steam id>. Geld, das Abenteuer-Level, Spielmodi und der Laden von Crazy Dave. Schließe zuerst das Spiel.
+
+Zen Garden plants
+= Pflanzen im Zen-Garten
+
+Mini-games unlocked
+= Minispiele freigeschaltet
+
+Puzzle mode unlocked
+= Puzzlemodus freigeschaltet
+
+Survival mode unlocked
+= Überlebensmodus freigeschaltet
+
+Crazy Dave's shop
+= Laden von Crazy Dave
+
+Game screen: money, Adventure level and completions, game modes and Crazy Dave's shop
+= Spielansicht: Geld, Abenteuer-Level und Abschlüsse, Spielmodi und der Laden von Crazy Dave
+
+# src/fmt/pc/darkness2.rs
+
+CONTINUE.SAV from %APPDATA%\\DarknessII\\<Steam id>. The essence you can spend at a talent shrine. Close the game first.
+= CONTINUE.SAV aus %APPDATA%\DarknessII\<Steam id>. Die Essenz, die du an einem Talentschrein ausgeben kannst. Schließe zuerst das Spiel.
+
+Jackie
+= Jackie
+
+Essence to spend
+= Verfügbare Essenz
+
+Talents bought
+= Gekaufte Talente
+
+Darkness guns
+= Darkness-Waffen
+
+Game screen: essence to spend. Talents and ammo are shown
+= Spielansicht: verfügbare Essenz. Talente und Munition werden angezeigt
+
+# src/fmt/pc/blood_knights.rs
+
+autosave0.sav and its neighbours from Documents\\BloodKnights\\save. Your gold. Close the game first.
+= autosave0.sav und die Dateien daneben aus Documents\BloodKnights\save. Dein Gold. Schließe zuerst das Spiel.
+
+# src/fmt/onimusha2.rs
+
+data001Slot.bin in Steam\\userdata\\<account>\\3046600\\remote\\win64_save, which holds all save slots. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Money, souls and the counts of items, ammunition and gifts in every used slot. Close the game and turn Steam Cloud off for it first.
+= data001Slot.bin in Steam\userdata\<account>\3046600\remote\win64_save; darin stehen alle Speicherplätze. Der eigene Schlüssel des Spielstands öffnet ihn, und seine Prüfsumme wird beim Speichern neu berechnet; er bleibt an das Konto gebunden, das ihn erstellt hat. Geld, Seelen und die Anzahl der Gegenstände, Munition und Geschenke in jedem benutzten Speicherplatz. Zuerst das Spiel schließen und Steam Cloud dafür ausschalten.
+
+Slot 17
+= Slot 17
+
+Slot 18
+= Slot 18
+
+Slot 19
+= Slot 19
+
+Slot 20
+= Slot 20
+
+Slot 9: items
+= Speicherplatz 9: Gegenstände
+
+Slot 10: items
+= Speicherplatz 10: Gegenstände
+
+Slot 11: items
+= Speicherplatz 11: Gegenstände
+
+Slot 12: items
+= Speicherplatz 12: Gegenstände
+
+Slot 13: items
+= Speicherplatz 13: Gegenstände
+
+Slot 14: items
+= Speicherplatz 14: Gegenstände
+
+Slot 15: items
+= Speicherplatz 15: Gegenstände
+
+Slot 16: items
+= Speicherplatz 16: Gegenstände
+
+Slot 17: items
+= Speicherplatz 17: Gegenstände
+
+Slot 18: items
+= Speicherplatz 18: Gegenstände
+
+Slot 19: items
+= Speicherplatz 19: Gegenstände
+
+Slot 20: items
+= Speicherplatz 20: Gegenstände
+
+Game screen: money, souls, items, ammunition and gifts in every slot
+= Spielansicht: Geld, Seelen, Gegenstände, Munition und Geschenke in jedem Speicherplatz
+
+Ring name
+= Ringname
+
+Game screen: every wrestler's name and ring name, for each of the four outfits
+= Spielansicht: Name und Ringname jedes Wrestlers für jedes der vier Outfits
+
+High scores 1
+= Highscores 1
+
+High scores 2
+= Highscores 2
+
+High scores 3
+= Highscores 3
+
+High scores 4
+= Highscores 4
+
+High scores 5
+= Highscores 5
+
+High scores 6
+= Highscores 6
+
+High scores 7
+= Highscores 7
+
+High scores 8
+= Highscores 8
+
+High scores 9
+= Highscores 9
+
+High scores 10
+= Highscores 10
+
+Game screen: the scores in all ten high score tables
+= Spielansicht: die Punktzahlen in allen zehn Highscore-Tabellen
+
 Game screen: the ghosts you have met and the key items you hold
 = Spielansicht: die Geister, denen du begegnet bist, und deine Schlüsselgegenstände
 

@@ -80692,6 +80692,159 @@ systemData (title id 01007AD00013E000)
 wiiking2.sav (title id 01002DA013484000)
 = wiiking2.sav (title id 01002DA013484000)
 
+Tasks
+= 할 일
+
+The saves in the game's own folder in Documents. Which puzzles are solved, with the play time shown. Close the game first.
+= 문서 폴더에 있는 게임 폴더의 세이브. 해결한 퍼즐(플레이 시간도 표시). 먼저 게임을 종료하세요.
+
+The saves in the game's own folder in Documents. Which puzzles are solved. Close the game first.
+= 문서 폴더에 있는 게임 폴더의 세이브. 해결한 퍼즐. 먼저 게임을 종료하세요.
+
+Game screen: which puzzles are solved
+= 게임 화면: 해결한 퍼즐
+
+The saves in the game's own folder in Documents. Your money and which puzzles are solved. Close the game first.
+= 문서 폴더에 있는 게임 폴더의 세이브. 돈과 해결한 퍼즐. 먼저 게임을 종료하세요.
+
+Game screen: your money and which puzzles are solved
+= 게임 화면: 돈과 해결한 퍼즐
+
+The saves in the game's own folder in Documents. Which puzzles are solved and the list of tasks. Close the game first.
+= 문서 폴더에 있는 게임 폴더의 세이브. 해결한 퍼즐과 할 일 목록. 먼저 게임을 종료하세요.
+
+Game screen: which puzzles are solved and the list of tasks
+= 게임 화면: 해결한 퍼즐과 할 일 목록
+
+The saves in the game's own folder in Documents. What your phone can do and the list of tasks. Close the game first.
+= 문서 폴더에 있는 게임 폴더의 세이브. 전화기로 할 수 있는 일과 할 일 목록. 먼저 게임을 종료하세요.
+
+Game screen: what your phone can do and the list of tasks
+= 게임 화면: 전화기로 할 수 있는 일과 할 일 목록
+
+The saves in the game's own folder in Documents. Your money, what your phone can do and the list of tasks. Close the game first.
+= 문서 폴더에 있는 게임 폴더의 세이브. 돈, 전화기로 할 수 있는 일, 할 일 목록. 먼저 게임을 종료하세요.
+
+Game screen: your money, what your phone can do and the list of tasks
+= 게임 화면: 돈, 전화기로 할 수 있는 일, 할 일 목록
+
+%USERPROFILE%\Documents\Ransom of the Seven Ships
+= %USERPROFILE%\Documents\Ransom of the Seven Ships
+
+%USERPROFILE%\Documents\Secret of the Scarlet Hand
+= %USERPROFILE%\Documents\Secret of the Scarlet Hand
+
+%USERPROFILE%\Documents\Shadow at the Water's Edge
+= %USERPROFILE%\Documents\Shadow at the Water's Edge
+
+%USERPROFILE%\Documents\Tomb of the Lost Queen
+= %USERPROFILE%\Documents\Tomb of the Lost Queen
+
+%USERPROFILE%\Documents\Trail of the Twister
+= %USERPROFILE%\Documents\Trail of the Twister
+
+Weak foot accuracy
+= 약한 발 정확도
+
+Weak foot frequency
+= 약한 발 빈도
+
+Dribble accuracy
+= 드리블 정확도
+
+Dribble speed
+= 드리블 속도
+
+Short pass accuracy
+= 짧은 패스 정확도
+
+Short pass speed
+= 짧은 패스 속도
+
+Long pass accuracy
+= 긴 패스 정확도
+
+Long pass speed
+= 긴 패스 속도
+
+Shot accuracy
+= 슛 정확도
+
+Shot power
+= 슛 파워
+
+Shot technique
+= 슛 기술
+
+Free kick accuracy
+= 프리킥 정확도
+
+Swerve
+= 커브
+
+Heading
+= 헤딩
+
+Goalkeeping
+= 골키핑
+
+Defense and mentality
+= 수비와 정신력
+
+KONAMI-WIN32PES6OPT in Documents\KONAMI\Pro Evolution Soccer 6\save\folder1. Every player's abilities, age and height. Close the game first.
+= Documents\KONAMI\Pro Evolution Soccer 6\save\folder1의 KONAMI-WIN32PES6OPT. 모든 선수의 능력치, 나이, 키. 먼저 게임을 종료하세요.
+
+Game screen: every player's abilities, age and height
+= 게임 화면: 모든 선수의 능력치, 나이, 키
+
+Hero's skills
+= 주인공의 스킬
+
+Demons
+= 악마
+
+Demons' skills
+= 악마의 스킬
+
+App Points
+= 앱 포인트
+
+sdds4game1.sav and sdds4game2.sav from a decrypted 3DS save. Macca, App Points, and Flynn's and each demon's HP, MP, stats and skills. Close the emulator first.
+= 복호화한 3DS 세이브의 sdds4game1.sav와 sdds4game2.sav. 마카, 앱 포인트, 플린과 각 악마의 HP, MP, 능력치, 스킬. 먼저 에뮬레이터를 종료하세요.
+
+Game screen: Macca, App Points, and Flynn's and each demon's HP, MP, stats and skills
+= 게임 화면: 마카, 앱 포인트, 플린과 각 악마의 HP, MP, 능력치, 스킬
+
+Yo-kai
+= 요괴
+
+game1.yw to game3.yw from a decrypted 3DS save. Money, the level of each Yo-kai, and how many of each item and piece of equipment you have. Close the emulator first.
+= 복호화한 3DS 세이브의 game1.yw부터 game3.yw까지. 돈, 각 요괴의 레벨, 아이템과 장비의 개수. 먼저 에뮬레이터를 종료하세요.
+
+game1.yw to game3.yw from a decrypted 3DS save of version 1.0. Money, the level of each Yo-kai, and how many of each item and piece of equipment you have. Close the emulator first.
+= 복호화한 3DS 세이브(버전 1.0)의 game1.yw부터 game3.yw까지. 돈, 각 요괴의 레벨, 아이템과 장비의 개수. 먼저 에뮬레이터를 종료하세요.
+
+Game screen: money, the level of each Yo-kai, and items and equipment
+= 게임 화면: 돈, 각 요괴의 레벨, 아이템과 장비
+
+Rooms
+= 방
+
+Gold in treasure rooms
+= 보물 방의 금화
+
+A .SAV file from the game's SAVE folder, or from Deeper Dungeons. Your gold, and the rooms, spells, traps and doors you can use in this level. Close the game first.
+= 게임의 SAVE 폴더 또는 Deeper Dungeons의 .SAV 파일. 금화와 이 레벨에서 쓸 수 있는 방, 주문, 함정, 문. 먼저 게임을 종료하세요.
+
+Game screen: gold, and the rooms, spells, traps and doors you can use
+= 게임 화면: 금화와 쓸 수 있는 방, 주문, 함정, 문
+
+Game screen: money and the level, HP and stats of all six characters of the first game
+= 게임 화면: 첫 번째 게임의 돈과 여섯 캐릭터의 레벨, HP, 능력치
+
+data1, data2 and so on in Batenkaitos1\Batenkaitos_Data\sd\py. You can change money and the level, HP and stats of all six characters of the first game.
+= Batenkaitos1\Batenkaitos_Data\sd\py의 data1, data2 등. 바꿀 수 있는 것: 첫 번째 게임의 돈과 여섯 캐릭터의 레벨, HP, 능력치.
+
 A PlayStation 2 save, on a memory card or exported as a single file. You can change money, essence, experience, and the quantity in each item slot.
 = PlayStation 2 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: 돈, 정수, 경험치, 각 아이템 칸의 수량.
 
@@ -81471,6 +81624,203 @@ Play count
 
 Triforce piece
 = 트라이포스 조각
+
+# src/fmt/pc/the_surge.rs
+
+autosave0.sav and its neighbours from Steam\\userdata\\<account>\\378540\\remote. Your tech scrap, and the upgrade materials you hold. Close the game first.
+= Steam\userdata\<account>\378540\remote의 autosave0.sav와 옆 파일들. 테크 스크랩과 가지고 있는 강화 재료. 먼저 게임을 종료하세요.
+
+autosave0.sav and its neighbours from Steam\\userdata\\<account>\\644830\\remote. Your tech scrap. Close the game first.
+= Steam\userdata\<account>\644830\remote의 autosave0.sav와 옆 파일들. 테크 스크랩. 먼저 게임을 종료하세요.
+
+Core level
+= 코어 레벨
+
+Tech scrap carried
+= 소지한 테크 스크랩
+
+Tech scrap banked
+= 보관한 테크 스크랩
+
+Tier 1
+= 1단계
+
+Tier 2
+= 2단계
+
+Tier 3
+= 3단계
+
+Tier 4
+= 4단계
+
+Tier 5
+= 5단계
+
+Tier 6
+= 6단계
+
+Tier 7
+= 7단계
+
+Tier 8
+= 8단계
+
+Tier 9
+= 9단계
+
+Tier 10
+= 10단계
+
+Game screen: tech scrap. Core level and upgrade materials are shown
+= 게임 화면: 테크 스크랩. 코어 레벨과 강화 재료는 표시만 됩니다
+
+Game screen: tech scrap. Core level is shown
+= 게임 화면: 테크 스크랩. 코어 레벨은 표시만 됩니다
+
+# src/fmt/pc/pvz_replanted.rs
+
+0.pb.dat from %LOCALAPPDATA%\\PopCap Games\\PvZ Replanted\\<Steam id>. Money, the Adventure level, game modes and Crazy Dave's shop. Close the game first.
+= %LOCALAPPDATA%\PopCap Games\PvZ Replanted\<Steam id>의 0.pb.dat. 돈, 어드벤처 레벨, 게임 모드, Crazy Dave의 상점. 먼저 게임을 종료하세요.
+
+Zen Garden plants
+= 젠 가든 식물
+
+Mini-games unlocked
+= 미니게임 해금
+
+Puzzle mode unlocked
+= 퍼즐 모드 해금
+
+Survival mode unlocked
+= 서바이벌 모드 해금
+
+Crazy Dave's shop
+= Crazy Dave의 상점
+
+Game screen: money, Adventure level and completions, game modes and Crazy Dave's shop
+= 게임 화면: 돈, 어드벤처 레벨과 완료 횟수, 게임 모드, Crazy Dave의 상점
+
+# src/fmt/pc/darkness2.rs
+
+CONTINUE.SAV from %APPDATA%\\DarknessII\\<Steam id>. The essence you can spend at a talent shrine. Close the game first.
+= %APPDATA%\DarknessII\<Steam id>의 CONTINUE.SAV. 재능 제단에서 쓸 수 있는 정수. 먼저 게임을 종료하세요.
+
+Jackie
+= Jackie
+
+Essence to spend
+= 사용할 수 있는 정수
+
+Talents bought
+= 구매한 재능
+
+Darkness guns
+= 다크니스 건
+
+Game screen: essence to spend. Talents and ammo are shown
+= 게임 화면: 사용할 수 있는 정수. 재능과 탄약은 표시만 됩니다
+
+# src/fmt/pc/blood_knights.rs
+
+autosave0.sav and its neighbours from Documents\\BloodKnights\\save. Your gold. Close the game first.
+= Documents\BloodKnights\save의 autosave0.sav와 옆 파일들. 골드. 먼저 게임을 종료하세요.
+
+# src/fmt/onimusha2.rs
+
+data001Slot.bin in Steam\\userdata\\<account>\\3046600\\remote\\win64_save, which holds all save slots. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Money, souls and the counts of items, ammunition and gifts in every used slot. Close the game and turn Steam Cloud off for it first.
+= Steam\userdata\<account>\3046600\remote\win64_save 의 data001Slot.bin. 모든 슬롯이 들어 있습니다. 세이브 자체의 키로 열고 저장할 때 체크섬을 다시 만듭니다. 만든 계정에 묶인 채로 남습니다. 사용 중인 각 슬롯의 돈, 영혼, 아이템과 탄약과 선물의 개수. 먼저 게임을 닫고 이 게임의 Steam 클라우드를 끄세요.
+
+Slot 17
+= 슬롯 17
+
+Slot 18
+= 슬롯 18
+
+Slot 19
+= 슬롯 19
+
+Slot 20
+= 슬롯 20
+
+Slot 9: items
+= 슬롯 9: 아이템
+
+Slot 10: items
+= 슬롯 10: 아이템
+
+Slot 11: items
+= 슬롯 11: 아이템
+
+Slot 12: items
+= 슬롯 12: 아이템
+
+Slot 13: items
+= 슬롯 13: 아이템
+
+Slot 14: items
+= 슬롯 14: 아이템
+
+Slot 15: items
+= 슬롯 15: 아이템
+
+Slot 16: items
+= 슬롯 16: 아이템
+
+Slot 17: items
+= 슬롯 17: 아이템
+
+Slot 18: items
+= 슬롯 18: 아이템
+
+Slot 19: items
+= 슬롯 19: 아이템
+
+Slot 20: items
+= 슬롯 20: 아이템
+
+Game screen: money, souls, items, ammunition and gifts in every slot
+= 게임 화면: 모든 슬롯의 돈, 영혼, 아이템, 탄약, 선물
+
+Ring name
+= 링네임
+
+Game screen: every wrestler's name and ring name, for each of the four outfits
+= 게임 화면: 네 가지 의상별 모든 레슬러의 이름과 링네임
+
+High scores 1
+= 하이 스코어 1
+
+High scores 2
+= 하이 스코어 2
+
+High scores 3
+= 하이 스코어 3
+
+High scores 4
+= 하이 스코어 4
+
+High scores 5
+= 하이 스코어 5
+
+High scores 6
+= 하이 스코어 6
+
+High scores 7
+= 하이 스코어 7
+
+High scores 8
+= 하이 스코어 8
+
+High scores 9
+= 하이 스코어 9
+
+High scores 10
+= 하이 스코어 10
+
+Game screen: the scores in all ten high score tables
+= 게임 화면: 하이 스코어 표 10개의 점수
+
 Game screen: the ghosts you have met and the key items you hold
 = 게임 화면: 만난 유령과 가진 핵심 아이템
 
