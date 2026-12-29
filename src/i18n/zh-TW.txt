@@ -72721,3 +72721,123 @@ Game screen: the characters and levels you have unlocked, by their number, and y
 
 Game screen: coins, the level of every power-up, characters to unlock and the gem slots of every card. The checksum is updated when you save
 = 遊戲畫面：金幣、每個強化道具的等級、可解鎖的角色，以及每張卡牌的寶石槽。儲存時會更新總和檢查碼
+
+savefile<n>.bin. Health, cigarettes, scrap and ink, and how many of each thing is in the bag, by its number. Close the game first.
+= savefile<n>.bin。生命值、香菸、廢料和墨水，以及背包中每件物品的數量（依編號）。請先關閉遊戲。
+
+Shell shock
+= 砲彈休克
+
+Unlimited saves
+= 無限存檔
+
+Results
+= 結果
+
+A .d2z file from %APPDATA%\Kalypso Media\Dungeons 2\savegames. The gold on each tile of your dungeon, by its place on the map: a treasury tile holds 100, one in the throne room 500. Close the game first.
+= %APPDATA%\Kalypso Media\Dungeons 2\savegames 中的 .d2z 檔案。地下城每個格子上的金幣，依地圖位置列出：金庫每格可放 100，王座廳每格可放 500。請先關閉遊戲。
+
+Gold by tile
+= 各格金幣
+
+A .sav file from %USERPROFILE%\AppData\LocalLow\Dionic Software\InfraSpace\saves. The colony's resources, the research and the rules of the world. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Dionic Software\InfraSpace\saves 中的 .sav 檔案。殖民地的資源、研究和世界規則。請先關閉遊戲。
+
+Concrete
+= 混凝土
+
+Adamantine
+= 精金
+
+No building costs
+= 建造免費
+
+All research unlocked
+= 解鎖全部研究
+
+All upgrades unlocked
+= 解鎖全部升級
+
+All needs satisfied
+= 滿足全部需求
+
+Traffic is only visual
+= 交通僅供觀賞
+
+Trucks make round trips
+= 卡車往返行駛
+
+DefaultSlot_KIWF_01.sav from %LOCALAPPDATA%\Kani\Saved\SaveGames. The equipment, upgrades and batteries found; missing ones can be added. Close the game first.
+= %LOCALAPPDATA%\Kani\Saved\SaveGames 中的 DefaultSlot_KIWF_01.sav。已找到的裝備、升級和電池，缺少的可以加入。請先關閉遊戲。
+
+Most kills
+= 最多擊殺
+
+slot1.stsg to slot5.stsg from the save folder, or the world files of a profile in the newer versions. Lives, coins and the bonus Tux wears, and the levels solved. Close the game first.
+= 存檔資料夾中的 slot1.stsg 到 slot5.stsg，或新版本中個人檔案的世界檔案。生命數、金幣、Tux 的增益和已通過的關卡。請先關閉遊戲。
+
+Tux
+= Tux
+
+PHSaveMain.sav. Money, and the items and clothing you own, by their number. Close the game first.
+= PHSaveMain.sav。金錢，以及你擁有的物品和服裝（依編號）。請先關閉遊戲。
+
+Heist
+= 劫案
+
+run.sav from userdata\saves in the game folder. Spirit shards, skill points and the gold, health and energy of the current run. Close the game first.
+= 遊戲資料夾中 userdata\saves 裡的 run.sav。靈魂碎片、技能點，以及目前這一局的金幣、生命值和能量。請先關閉遊戲。
+
+Prince
+= 王子
+
+Spirit shards
+= 靈魂碎片
+
+Corrupted blood
+= 腐化之血
+
+Spirit shards of this run
+= 本局的靈魂碎片
+
+Items owned
+= 擁有的物品
+
+Items in the shop
+= 商店裡的物品
+
+Clothing owned
+= 擁有的服裝
+
+Tick something and save; it counts as found from then on. Only what you haven't found yet is listed. Batteries pay for upgrades.
+= 勾選後儲存，之後就算已找到。這裡只列出你還沒找到的。電池用來支付升級。
+
+Tick an item or piece of clothing and save; it is yours from then on. The save only knows them by number.
+= 勾選物品或服裝後儲存，之後就歸你所有。存檔裡只有它們的編號。
+
+Levels solved
+= 已通過的關卡
+
+Mark all levels as solved
+= 將所有關卡標記為已通過
+
+Game screen: health, cigarettes, scrap, ink, medical supplies and how many of each thing is in the bag
+= 遊戲畫面：生命值、香菸、廢料、墨水、醫療用品，以及背包中每件物品的數量
+
+Game screen: the gold on each tile of your dungeon
+= 遊戲畫面：地下城每個格子上的金幣
+
+Game screen: concrete, steel, cars and adamantine, the points of every research, and the rules of the world
+= 遊戲畫面：混凝土、鋼鐵、汽車和精金，每項研究的點數，以及世界規則
+
+Game screen: the equipment, upgrades and batteries you have found, with the missing ones to add, and your best challenge results
+= 遊戲畫面：已找到的裝備、升級和電池，缺少的可以加入，以及挑戰的最佳成績
+
+Game screen: lives, coins, score, the bonus Tux wears and the levels solved
+= 遊戲畫面：生命數、金幣、分數、Tux 的增益和已通過的關卡
+
+Game screen: money, and the items and clothing you own, by their number
+= 遊戲畫面：金錢，以及你擁有的物品和服裝（依編號）
+
+Game screen: spirit shards, skill points, corrupted blood, and the gold, health and energy of the current run
+= 遊戲畫面：靈魂碎片、技能點、腐化之血，以及目前這一局的金幣、生命值和能量

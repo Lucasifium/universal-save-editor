@@ -1957,6 +1957,15 @@ fn show_spec(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
     if s.name == "Stray" {
         super::dashboards::grouped(ui, cx, tr("Collection"), "/Collection", tr("Tick a badge or memory and save; it counts as found from then on. Memories can be ticked once you have found your first one. The five that belong to the story are left out."));
     }
+    if s.name == "Kill It With Fire" {
+        super::dashboards::grouped(ui, cx, tr("Add items"), "/Add items", tr("Tick something and save; it counts as found from then on. Only what you haven't found yet is listed. Batteries pay for upgrades."));
+    }
+    if s.name == "The Greatest Penguin Heist of All Time" {
+        super::dashboards::grouped(ui, cx, tr("Items"), "/Items", tr("Tick an item or piece of clothing and save; it is yours from then on. The save only knows them by number."));
+    }
+    if s.name == "SuperTux" && cx.get("/Levels").is_some() {
+        super::panel(ui, tr("Levels solved"), |ui| super::ff12::ticks(ui, cx, "/Levels", tr("Mark all levels as solved")));
+    }
     if s.name == "Totally Accurate Battle Simulator" {
         super::dashboards::grouped(ui, cx, tr("Units"), "/Units", tr("Tick a unit and save; it is unlocked from then on. Unlocked units stay ticked."));
     }

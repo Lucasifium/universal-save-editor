@@ -8,6 +8,13 @@
 - New game: Stray (badges and memories to tick).
 - New game: Totally Accurate Battle Simulator (secret and legacy units to unlock).
 - New game: Ultimate Chicken Horse (characters, levels and statistics).
+- New game: CONSCRIPT (health, cigarettes, scrap, ink and the bag).
+- New game: Dungeons 2 (the gold on each tile of the dungeon).
+- New game: InfraSpace (resources, research and the rules of the world).
+- New game: Kill It With Fire (equipment, upgrades and batteries to add, and challenge results).
+- New game: SuperTux (lives, coins, the bonus and the levels solved).
+- New game: The Greatest Penguin Heist of All Time (money, items and clothing).
+- New game: The Rogue Prince of Persia (spirit shards, skill points and the current run).
 - New game: Vampire Crawlers (coins, power-ups, characters and the gem slots of each card).
 - New game: Antioma (health and coins).
 - New game: Bus World (driver level and experience).

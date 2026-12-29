@@ -72693,3 +72693,123 @@ Game screen: the characters and levels you have unlocked, by their number, and y
 
 Game screen: coins, the level of every power-up, characters to unlock and the gem slots of every card. The checksum is updated when you save
 = 게임 화면: 코인, 모든 파워업의 레벨, 잠금 해제할 캐릭터, 모든 카드의 보석 슬롯. 체크섬은 저장할 때 갱신됩니다
+
+savefile<n>.bin. Health, cigarettes, scrap and ink, and how many of each thing is in the bag, by its number. Close the game first.
+= savefile<n>.bin. 체력, 담배, 고철, 잉크와 가방에 든 각 물건의 개수(번호로 표시). 먼저 게임을 종료하세요.
+
+Shell shock
+= 전투 신경증
+
+Unlimited saves
+= 무제한 저장
+
+Results
+= 결과
+
+A .d2z file from %APPDATA%\Kalypso Media\Dungeons 2\savegames. The gold on each tile of your dungeon, by its place on the map: a treasury tile holds 100, one in the throne room 500. Close the game first.
+= %APPDATA%\Kalypso Media\Dungeons 2\savegames의 .d2z 파일. 던전의 각 칸에 있는 금화를 지도 위치별로 보여 줍니다. 보물고 한 칸에는 100, 왕좌의 방 한 칸에는 500까지 들어갑니다. 먼저 게임을 종료하세요.
+
+Gold by tile
+= 칸별 금화
+
+A .sav file from %USERPROFILE%\AppData\LocalLow\Dionic Software\InfraSpace\saves. The colony's resources, the research and the rules of the world. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Dionic Software\InfraSpace\saves의 .sav 파일. 식민지의 자원, 연구, 세계 규칙. 먼저 게임을 종료하세요.
+
+Concrete
+= 콘크리트
+
+Adamantine
+= 아다만틴
+
+No building costs
+= 건설 비용 없음
+
+All research unlocked
+= 모든 연구 해금
+
+All upgrades unlocked
+= 모든 업그레이드 해금
+
+All needs satisfied
+= 모든 욕구 충족
+
+Traffic is only visual
+= 교통은 보이기만 함
+
+Trucks make round trips
+= 트럭이 왕복 운행
+
+DefaultSlot_KIWF_01.sav from %LOCALAPPDATA%\Kani\Saved\SaveGames. The equipment, upgrades and batteries found; missing ones can be added. Close the game first.
+= %LOCALAPPDATA%\Kani\Saved\SaveGames의 DefaultSlot_KIWF_01.sav. 찾은 장비, 업그레이드, 배터리이며 빠진 것은 추가할 수 있습니다. 먼저 게임을 종료하세요.
+
+Most kills
+= 최다 처치
+
+slot1.stsg to slot5.stsg from the save folder, or the world files of a profile in the newer versions. Lives, coins and the bonus Tux wears, and the levels solved. Close the game first.
+= 저장 폴더의 slot1.stsg부터 slot5.stsg까지, 또는 새 버전에서는 프로필의 월드 파일. 목숨, 동전, 턱스의 보너스, 완료한 레벨. 먼저 게임을 종료하세요.
+
+Tux
+= 턱스
+
+PHSaveMain.sav. Money, and the items and clothing you own, by their number. Close the game first.
+= PHSaveMain.sav. 돈과 가진 아이템 및 옷(번호로 표시). 먼저 게임을 종료하세요.
+
+Heist
+= 강도
+
+run.sav from userdata\saves in the game folder. Spirit shards, skill points and the gold, health and energy of the current run. Close the game first.
+= 게임 폴더의 userdata\saves에 있는 run.sav. 영혼 조각, 기술 점수, 현재 도전의 금화, 체력, 기력. 먼저 게임을 종료하세요.
+
+Prince
+= 왕자
+
+Spirit shards
+= 영혼 조각
+
+Corrupted blood
+= 타락한 피
+
+Spirit shards of this run
+= 이번 도전의 영혼 조각
+
+Items owned
+= 가진 아이템
+
+Items in the shop
+= 상점 아이템
+
+Clothing owned
+= 가진 옷
+
+Tick something and save; it counts as found from then on. Only what you haven't found yet is listed. Batteries pay for upgrades.
+= 항목을 선택하고 저장하면 그때부터 찾은 것으로 처리됩니다. 아직 찾지 못한 것만 표시됩니다. 배터리로 업그레이드 값을 냅니다.
+
+Tick an item or piece of clothing and save; it is yours from then on. The save only knows them by number.
+= 아이템이나 옷을 선택하고 저장하면 그때부터 내 것이 됩니다. 저장 파일에는 번호만 있습니다.
+
+Levels solved
+= 완료한 레벨
+
+Mark all levels as solved
+= 모든 레벨을 완료로 표시
+
+Game screen: health, cigarettes, scrap, ink, medical supplies and how many of each thing is in the bag
+= 게임 화면: 체력, 담배, 고철, 잉크, 의료품과 가방에 든 각 물건의 개수
+
+Game screen: the gold on each tile of your dungeon
+= 게임 화면: 던전의 각 칸에 있는 금화
+
+Game screen: concrete, steel, cars and adamantine, the points of every research, and the rules of the world
+= 게임 화면: 콘크리트, 강철, 자동차, 아다만틴, 각 연구의 점수, 세계 규칙
+
+Game screen: the equipment, upgrades and batteries you have found, with the missing ones to add, and your best challenge results
+= 게임 화면: 찾은 장비, 업그레이드, 배터리와 추가할 수 있는 빠진 것들, 도전 과제 최고 기록
+
+Game screen: lives, coins, score, the bonus Tux wears and the levels solved
+= 게임 화면: 목숨, 동전, 점수, 턱스의 보너스, 완료한 레벨
+
+Game screen: money, and the items and clothing you own, by their number
+= 게임 화면: 돈과 가진 아이템 및 옷(번호로 표시)
+
+Game screen: spirit shards, skill points, corrupted blood, and the gold, health and energy of the current run
+= 게임 화면: 영혼 조각, 기술 점수, 타락한 피, 현재 도전의 금화, 체력, 기력

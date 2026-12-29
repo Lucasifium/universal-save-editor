@@ -206,7 +206,7 @@ mod tests {
         assert_eq!(t.to_bytes().unwrap(), d);
         assert_eq!(t.view["PlayerData"], "<300 bytes>");
         assert_eq!((&t.view[VIEW]["Badges"]["Music badge"], &t.view[VIEW]["Memories"]["Tree"]), (&json!(true), &json!(true)));
-        assert!(t.set("/Collection/Memories/Tree", json!(false)).is_err());
+        assert!(!t.editable.contains_key("/Collection/Memories/Tree"));
         t.set("/Collection/Memories/Burger", json!(true)).unwrap();
         t.set("/Collection/Badges/Plant badge", json!(true)).unwrap();
         let back = parse(&t.to_bytes().unwrap()).unwrap();

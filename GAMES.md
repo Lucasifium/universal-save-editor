@@ -296,6 +296,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Command & Conquer: Tiberian Sun | *Sides*: credits of every side. |
 | Command & Conquer: Yuri's Revenge | *Sides*: credits of every side. |
 | Commandos: Origins | *Missions*: the best time and the feats of every mission you have finished, from `StatTrackingGlobal.sav`. |
+| CONSCRIPT | *Soldier*: health, cigarettes, scrap, ink and medical supplies, shell shock, the save rules, the results so far, and the amount, rounds and durability of each thing in the bag. |
 | Constance | *Constance*: glimmer, lightstones, erasers and health. |
 | Content Warning | *Crew*: money, the day, the day of the current quota and the score towards it, from `Save0.bin`, `Save1.bin` or `Save2.bin`. |
 | Contraband Police | *Inspector*: money, experience, the items you carry with their uses left, and the fuel and damage of the vehicles in the garage. |
@@ -474,6 +475,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Dungeon Rats | *Fighters*: health, skill points, stats and skills of yourself, your companions and the other living fighters. |
 | Dungeon Siege | *Party*: gold, and each hero's Melee, Ranged, Nature magic, Combat magic, Strength, Dexterity and Intelligence up to 150, with experience and the character level kept in step. `*.dssave`, `*.dsasave` and `*.dsqsave` |
 | Dungeon Siege II | *Party*: skill ranks up to 20 and power ranks up to 3 for every character in the party, Broken World included. Levels and attributes are shown. `*.ds2party` |
+| Dungeons 2 | *Treasury*: the gold on each tile of the dungeon. |
 | Dustland Delivery | *Truck*: your money, from a slot's `.json`. |
 | Dying Light | *Survivor*: money, the level and experience of each skill tree, weapon condition and loaded rounds, item counts in the backpack and the stash, ammo. |
 | Dying Light 2 / The Beast | *Survivor*: money, health, the Traversal / Combat / Inhibitor levels and points, every skill's level, the condition of each weapon, and the crafting parts and items in the backpack and stash by name. **Max crafting materials**: every crafting part in the backpack to 999, the most one stack holds. |
@@ -782,6 +784,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | INDIKA | *Points*: points and level at each chapter you can load. |
 | INDUSTRIA | *Character*: health, stamina, health vials, ammunition and the rounds in each weapon. |
 | Infernax | *Slots*: money, experience, power, life and magic levels, lives, keys, morality, days passed and casual mode for each save slot. |
+| InfraSpace | *Colony*: concrete, steel, cars and adamantine, the points of every research, and the rules of the world. |
 | Inherit the Earth: Quest for the Orb | *Inventory*: which items Rif carries, for all seven saves in `ITE.SAV`. |
 | Inscryption | *Cards*: the decks of acts 1, 2 and 3 and of Kaycee's Mod. Pick cards by name, add and remove them, and change the power, health and sigils a card has gained. Also items, currency, lives, and the act 2 collection with a button to get every card. In `SaveFile.gwsave`. |
 | Internet Cafe Simulator 2 | *Café*: money, tip box, cash registers, café rating, ability points, abilities, needs and coins. |
@@ -836,6 +839,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Kena: Bridge of Spirits | *Kena*: crystals, the Rot you have found, health upgrades, the abilities bought in the upgrade menu, and how many of each hat you own, from `SaveSlot<n>.sav`. |
 | Kenshi | *Faction* (`quick.save`): cats, how each of the other factions feels about yours, and research to learn, with buttons to befriend everyone you've met and to learn it all. *Squad* (your `.platoon` files, such as `platoon\Nameless_0.platoon`): attributes and skills up to 100, health by body part, robotic limbs and reviving the fallen. For each member's bags it changes stack sizes, the uses left in food and first aid, and the grade of weapons and armour, takes items out and puts new ones into a worn backpack. A button fills the stacks of crafting materials. |
 | Kerbal Space Program | *Space program*: career funds, science and reputation. Set the level of each Space Center building, repair what was destroyed, train your kerbals, change their jobs and bring back lost ones. Every other value and vessel is in the Tree. |
+| Kill It With Fire | *Equipment*: the equipment, upgrades and batteries found, with the missing ones to add, and the challenge results. |
 | Killing Time: Resurrected | *Player*: health and the ammunition of each type. |
 | King Arthur: Knight's Tale | *Camelot*: gold, relic dust, soul, spire shards, morality and faith, Camelot's buildings, and every hero's level, experience, skill points and loyalty. |
 | King of Seas | *Ship*: gold, supplies, hull, crew and sails, level, experience, talent points, the bank and the save slots. |
@@ -1489,6 +1493,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Super Stunt Spectacular | *Driver*: points to spend, career level and best scores. |
 | Superdimension Neptune VS Sega Hard Girls | *Party*: each character's level, experience, HP and SP. |
 | Supermarket Simulator | Money, store name, level and points, the store upgrade and storage levels, equipment bought for the store, unpaid bills and rent, totals and the day. |
+| SuperTux | *Tux*: lives, coins, score, the bonus Tux wears and the levels solved. |
 | Supraland | *Hero*: coins, the coin limit, sword damage and range, progress points, deaths, kills, jumps, play time and completion, from the `.sav`. |
 | Supraland Six Inches Under | *Plumber*: coins, health, sword damage, critical chance and range, jumps in a row, abilities and totals. |
 | Swashbucklers: Blue vs. Grey | *Captain*: money, skill points, level-ups and totals. |
@@ -1559,6 +1564,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | The First Tree | *Fox*: stars and story objects found, and the fox's jump force. |
 | The Forest | *Survivor*: health, stamina, energy, fullness, thirst, sanity, strength, flashlight battery and chainsaw fuel, and every item the player carries with its amount and the limit the game stores for it. **Add items** puts in more than 80 tools, weapons, foods and materials by name; story items are left out. A **Max crafting materials** button raises rocks, sticks, skulls, rope, bones, skins, rabbit fur and circuit boards to those limits. Works on single-player and multiplayer saves. |
 | The Godfather: The Game | *Your mobster*: money, with the year and what was earned and spent shown |
+| The Greatest Penguin Heist of All Time | *Heist*: money, and the items and clothing owned, by their number. |
 | The Hong Kong Massacre | *Progress*: points, unlocked levels and the upgrades of all four weapons. |
 | The Journeyman Project 2: Buried in Time | *Agent 5*: inventory, oxygen, and the deeds that count for the score, from `<name>.sav`. |
 | The Last Hero of Nostalgaia | *Hero*: Memory, stats, and the count of each item you carry. |
@@ -1593,6 +1599,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | The Plucky Squire | *Player*: light bulbs, the moves Jot knows, and the levels of the sword, the sword throw and the spin attack. |
 | The Precinct | *Officer*: upgrade points and the ammunition for every weapon. |
 | The Riftbreaker | *Stock*: every building material and the ammunition, with specimens shown. |
+| The Rogue Prince of Persia | *Prince*: spirit shards, skill points, corrupted blood, and the gold, health and energy of the current run. |
 | The Simpsons: Hit & Run | *Springfield*: coins, all 49 collector cards and the outfits of each level, with the missions, races, wasps and gags you have done |
 | The Sims (2000), The Sims Legacy Collection | One tab per family: funds (up to 9,999,999) and family friends, and for every Sim in the family the seven skills and six personality traits (0–1000, 100 per point on the game's bars) and job performance. Townies and visitors are on the *Values* tab with Advanced on. Open `Neighborhood.iff`. Sims carry their file name (`user00012`). |
 | The Sims 2 (incl. Legacy and Ultimate Collection) | One tab per family: funds, and for every Sim the seven skills and five personality traits (0–1000, 100 per point), job performance and aspiration score. Townies and the default families are on the *Values* tab with Advanced on. Open `N001_Neighborhood.package`. Sims carry their id, not their name. |

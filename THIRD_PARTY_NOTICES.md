@@ -431,6 +431,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [bloodsaved (Bloodstained inventory and shard layout, item ids and names)](https://github.com/jeromydean/bloodsaved) | jeromydean | MIT |
 | [Signalis-Save-Utility (SIGNALIS: the text in the cargo pictures)](https://github.com/thoricelli/Signalis-Save-Utility) | thoricelli | MIT |
 | [inventory-crawler (Vampire Crawlers ids, names and highest levels)](https://github.com/Slydee23/inventory-crawler) | Slydee23 | MIT |
+| [infraspace-savegame-editor (InfraSpace research costs)](https://github.com/heathcliff26/infraspace-savegame-editor) | heathcliff26 | Apache-2.0 |
 | [TABS_AP_Plugin (Totally Accurate Battle Simulator unlock keys)](https://github.com/duckboycool/TABS_AP_Plugin) | duckboycool | MIT |
 | [RoboQuest-save-editor (Roboquest RQProfile.sav layout)](https://github.com/tunip3/RoboQuest-save-editor) | tunip3 | Apache-2.0 |
 | [total-war-save-parser, EsfLib and RPFM (Total War ESF layout)](https://github.com/Frodo45127/rpfm) | Frodo45127 | MIT |

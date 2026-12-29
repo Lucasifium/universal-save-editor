@@ -72727,3 +72727,123 @@ Game screen: the characters and levels you have unlocked, by their number, and y
 
 Game screen: coins, the level of every power-up, characters to unlock and the gem slots of every card. The checksum is updated when you save
 = Ekran gry: monety, poziom każdego wzmocnienia, postacie do odblokowania i sloty na klejnoty każdej karty. Suma kontrolna jest aktualizowana przy zapisie
+
+savefile<n>.bin. Health, cigarettes, scrap and ink, and how many of each thing is in the bag, by its number. Close the game first.
+= savefile<n>.bin. Zdrowie, papierosy, złom i atrament oraz ilość każdej rzeczy w torbie, według jej numeru. Najpierw zamknij grę.
+
+Shell shock
+= Nerwica frontowa
+
+Unlimited saves
+= Nieograniczone zapisy
+
+Results
+= Wyniki
+
+A .d2z file from %APPDATA%\Kalypso Media\Dungeons 2\savegames. The gold on each tile of your dungeon, by its place on the map: a treasury tile holds 100, one in the throne room 500. Close the game first.
+= Plik .d2z z folderu %APPDATA%\Kalypso Media\Dungeons 2\savegames. Złoto na każdym polu twojego lochu, według miejsca na mapie: pole skarbca mieści 100, a pole sali tronowej 500. Najpierw zamknij grę.
+
+Gold by tile
+= Złoto na polach
+
+A .sav file from %USERPROFILE%\AppData\LocalLow\Dionic Software\InfraSpace\saves. The colony's resources, the research and the rules of the world. Close the game first.
+= Plik .sav z folderu %USERPROFILE%\AppData\LocalLow\Dionic Software\InfraSpace\saves. Zasoby kolonii, badania i zasady świata. Najpierw zamknij grę.
+
+Concrete
+= Beton
+
+Adamantine
+= Adamantyn
+
+No building costs
+= Budowanie bez kosztów
+
+All research unlocked
+= Wszystkie badania odblokowane
+
+All upgrades unlocked
+= Wszystkie ulepszenia odblokowane
+
+All needs satisfied
+= Wszystkie potrzeby zaspokojone
+
+Traffic is only visual
+= Ruch drogowy tylko na pokaz
+
+Trucks make round trips
+= Ciężarówki jeżdżą w obie strony
+
+DefaultSlot_KIWF_01.sav from %LOCALAPPDATA%\Kani\Saved\SaveGames. The equipment, upgrades and batteries found; missing ones can be added. Close the game first.
+= DefaultSlot_KIWF_01.sav z folderu %LOCALAPPDATA%\Kani\Saved\SaveGames. Znaleziony sprzęt, ulepszenia i baterie; brakujące można dodać. Najpierw zamknij grę.
+
+Most kills
+= Najwięcej zabójstw
+
+slot1.stsg to slot5.stsg from the save folder, or the world files of a profile in the newer versions. Lives, coins and the bonus Tux wears, and the levels solved. Close the game first.
+= Od slot1.stsg do slot5.stsg z folderu zapisów albo pliki światów z profilu w nowszych wersjach. Życia, monety, premia, którą nosi Tux, i ukończone poziomy. Najpierw zamknij grę.
+
+Tux
+= Tux
+
+PHSaveMain.sav. Money, and the items and clothing you own, by their number. Close the game first.
+= PHSaveMain.sav. Pieniądze oraz posiadane przedmioty i ubrania, według numerów. Najpierw zamknij grę.
+
+Heist
+= Skok
+
+run.sav from userdata\saves in the game folder. Spirit shards, skill points and the gold, health and energy of the current run. Close the game first.
+= run.sav z userdata\saves w folderze gry. Odłamki ducha, punkty umiejętności oraz złoto, zdrowie i energia w bieżącym podejściu. Najpierw zamknij grę.
+
+Prince
+= Książę
+
+Spirit shards
+= Odłamki ducha
+
+Corrupted blood
+= Skażona krew
+
+Spirit shards of this run
+= Odłamki ducha z tego podejścia
+
+Items owned
+= Posiadane przedmioty
+
+Items in the shop
+= Przedmioty w sklepie
+
+Clothing owned
+= Posiadane ubrania
+
+Tick something and save; it counts as found from then on. Only what you haven't found yet is listed. Batteries pay for upgrades.
+= Zaznacz coś i zapisz; od tej chwili liczy się jako znalezione. Lista pokazuje tylko to, czego jeszcze nie masz. Bateriami płaci się za ulepszenia.
+
+Tick an item or piece of clothing and save; it is yours from then on. The save only knows them by number.
+= Zaznacz przedmiot lub ubranie i zapisz; od tej chwili należy do ciebie. Zapis zna je tylko z numeru.
+
+Levels solved
+= Ukończone poziomy
+
+Mark all levels as solved
+= Oznacz wszystkie poziomy jako ukończone
+
+Game screen: health, cigarettes, scrap, ink, medical supplies and how many of each thing is in the bag
+= Ekran gry: zdrowie, papierosy, złom, atrament, środki medyczne i ilość każdej rzeczy w torbie
+
+Game screen: the gold on each tile of your dungeon
+= Ekran gry: złoto na każdym polu twojego lochu
+
+Game screen: concrete, steel, cars and adamantine, the points of every research, and the rules of the world
+= Ekran gry: beton, stal, samochody i adamantyn, punkty każdego badania i zasady świata
+
+Game screen: the equipment, upgrades and batteries you have found, with the missing ones to add, and your best challenge results
+= Ekran gry: znaleziony sprzęt, ulepszenia i baterie, z brakującymi do dodania, oraz najlepsze wyniki wyzwań
+
+Game screen: lives, coins, score, the bonus Tux wears and the levels solved
+= Ekran gry: życia, monety, wynik, premia, którą nosi Tux, i ukończone poziomy
+
+Game screen: money, and the items and clothing you own, by their number
+= Ekran gry: pieniądze oraz posiadane przedmioty i ubrania, według numerów
+
+Game screen: spirit shards, skill points, corrupted blood, and the gold, health and energy of the current run
+= Ekran gry: odłamki ducha, punkty umiejętności, skażona krew oraz złoto, zdrowie i energia w bieżącym podejściu

@@ -332,6 +332,14 @@ const NAME_RULES: &[NameRule] = &[
         ],
     },
     NameRule {
+        class: "Kani_SaveGame",
+        lists: &[
+            ("/DiscoveredEquipment", tx("Equipment"), super::gvas_items::KILL_IT_WITH_FIRE_EQUIPMENT),
+            ("/DiscoveredUpgrades", tx("Upgrades"), super::gvas_items::KILL_IT_WITH_FIRE_UPGRADES),
+            ("/CollectedBatteries", tx("Batteries"), super::gvas_items::KILL_IT_WITH_FIRE_BATTERIES),
+        ],
+    },
+    NameRule {
         class: "DraugenSaveGame",
         lists: &[
             ("/UnlockedJournalPages", tx("Journal pages"), super::gvas_items::DRAUGEN_PAGES),

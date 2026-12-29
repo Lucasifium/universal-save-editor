@@ -72723,3 +72723,123 @@ Game screen: the characters and levels you have unlocked, by their number, and y
 
 Game screen: coins, the level of every power-up, characters to unlock and the gem slots of every card. The checksum is updated when you save
 = Экран игры: монеты, уровень каждого усиления, персонажи, которых можно открыть, и гнёзда для камней каждой карты. Контрольная сумма обновляется при сохранении
+
+savefile<n>.bin. Health, cigarettes, scrap and ink, and how many of each thing is in the bag, by its number. Close the game first.
+= savefile<n>.bin. Здоровье, сигареты, металлолом и чернила, а также количество каждой вещи в сумке по её номеру. Сначала закройте игру.
+
+Shell shock
+= Контузия
+
+Unlimited saves
+= Неограниченные сохранения
+
+Results
+= Результаты
+
+A .d2z file from %APPDATA%\Kalypso Media\Dungeons 2\savegames. The gold on each tile of your dungeon, by its place on the map: a treasury tile holds 100, one in the throne room 500. Close the game first.
+= Файл .d2z из %APPDATA%\Kalypso Media\Dungeons 2\savegames. Золото на каждой клетке вашего подземелья по её месту на карте: клетка сокровищницы вмещает 100, клетка тронного зала — 500. Сначала закройте игру.
+
+Gold by tile
+= Золото по клеткам
+
+A .sav file from %USERPROFILE%\AppData\LocalLow\Dionic Software\InfraSpace\saves. The colony's resources, the research and the rules of the world. Close the game first.
+= Файл .sav из %USERPROFILE%\AppData\LocalLow\Dionic Software\InfraSpace\saves. Ресурсы колонии, исследования и правила мира. Сначала закройте игру.
+
+Concrete
+= Бетон
+
+Adamantine
+= Адамантин
+
+No building costs
+= Строительство без затрат
+
+All research unlocked
+= Все исследования открыты
+
+All upgrades unlocked
+= Все улучшения открыты
+
+All needs satisfied
+= Все потребности удовлетворены
+
+Traffic is only visual
+= Движение только для вида
+
+Trucks make round trips
+= Грузовики ездят туда и обратно
+
+DefaultSlot_KIWF_01.sav from %LOCALAPPDATA%\Kani\Saved\SaveGames. The equipment, upgrades and batteries found; missing ones can be added. Close the game first.
+= DefaultSlot_KIWF_01.sav из %LOCALAPPDATA%\Kani\Saved\SaveGames. Найденное снаряжение, улучшения и батарейки; недостающие можно добавить. Сначала закройте игру.
+
+Most kills
+= Больше всего убийств
+
+slot1.stsg to slot5.stsg from the save folder, or the world files of a profile in the newer versions. Lives, coins and the bonus Tux wears, and the levels solved. Close the game first.
+= Файлы от slot1.stsg до slot5.stsg из папки сохранений или файлы миров профиля в новых версиях. Жизни, монеты, бонус Тукса и пройденные уровни. Сначала закройте игру.
+
+Tux
+= Тукс
+
+PHSaveMain.sav. Money, and the items and clothing you own, by their number. Close the game first.
+= PHSaveMain.sav. Деньги, а также ваши предметы и одежда по номерам. Сначала закройте игру.
+
+Heist
+= Ограбление
+
+run.sav from userdata\saves in the game folder. Spirit shards, skill points and the gold, health and energy of the current run. Close the game first.
+= run.sav из userdata\saves в папке игры. Осколки духа, очки навыков, а также золото, здоровье и энергия текущего забега. Сначала закройте игру.
+
+Prince
+= Принц
+
+Spirit shards
+= Осколки духа
+
+Corrupted blood
+= Осквернённая кровь
+
+Spirit shards of this run
+= Осколки духа за этот забег
+
+Items owned
+= Ваши предметы
+
+Items in the shop
+= Предметы в магазине
+
+Clothing owned
+= Ваша одежда
+
+Tick something and save; it counts as found from then on. Only what you haven't found yet is listed. Batteries pay for upgrades.
+= Отметьте что-нибудь и сохраните: с этого момента оно считается найденным. В списке только то, чего вы ещё не нашли. Батарейками оплачивают улучшения.
+
+Tick an item or piece of clothing and save; it is yours from then on. The save only knows them by number.
+= Отметьте предмет или одежду и сохраните: с этого момента вещь ваша. В сохранении у них есть только номера.
+
+Levels solved
+= Пройденные уровни
+
+Mark all levels as solved
+= Отметить все уровни пройденными
+
+Game screen: health, cigarettes, scrap, ink, medical supplies and how many of each thing is in the bag
+= Экран игры: здоровье, сигареты, металлолом, чернила, медикаменты и количество каждой вещи в сумке
+
+Game screen: the gold on each tile of your dungeon
+= Экран игры: золото на каждой клетке вашего подземелья
+
+Game screen: concrete, steel, cars and adamantine, the points of every research, and the rules of the world
+= Экран игры: бетон, сталь, машины и адамантин, очки каждого исследования и правила мира
+
+Game screen: the equipment, upgrades and batteries you have found, with the missing ones to add, and your best challenge results
+= Экран игры: найденное снаряжение, улучшения и батарейки, недостающие можно добавить, и лучшие результаты испытаний
+
+Game screen: lives, coins, score, the bonus Tux wears and the levels solved
+= Экран игры: жизни, монеты, счёт, бонус Тукса и пройденные уровни
+
+Game screen: money, and the items and clothing you own, by their number
+= Экран игры: деньги, а также ваши предметы и одежда по номерам
+
+Game screen: spirit shards, skill points, corrupted blood, and the gold, health and energy of the current run
+= Экран игры: осколки духа, очки навыков, осквернённая кровь, а также золото, здоровье и энергия текущего забега

@@ -4,6 +4,7 @@
 //! The names of the list are as in TABS_AP_Plugin (duckboycool, MIT).
 
 use super::nrbf::{self, New};
+use crate::i18n::tx;
 use crate::tree::{child, Additions, TreeDoc};
 use serde_json::{Map, Value};
 use std::sync::Arc;
@@ -14,7 +15,7 @@ const LIST: &str = "m_UnlockedSecrets";
 pub const VIEW: &str = "Units";
 
 const GROUPS: [(&str, &[(&str, &str)]); 2] = [
-    ("Secret units", &[
+    (tx("Secret units"), &[
         ("SECRET_BALLOONER", "Ballooner"),
         ("SECRET_BOMBONASTICK", "Bomb on a Stick"),
         ("SECRET_FAN", "Fan Bearer"),
@@ -55,7 +56,7 @@ const GROUPS: [(&str, &[(&str, &str)]); 2] = [
         ("SECRET_ARTEMIS", "Artemis"),
         ("SECRET_ICEGIANT", "Ice Giant"),
     ]),
-    ("Legacy units", &[
+    (tx("Legacy units"), &[
         ("SECRET_BANNER", "Banner Bearer"),
         ("SECRET_POACHER", "Poacher"),
         ("SECRET_BLOWDART", "Blowdarter"),

@@ -9,6 +9,7 @@
 //! is how many of it the inventory holds, so the two are kept the same.
 
 use super::{add, Kind, P};
+use crate::i18n::tx;
 use crate::tree::{child, int_in, Additions, Rules, TreeDoc};
 use serde_json::{Map, Value};
 use std::collections::{BTreeMap, HashMap};
@@ -27,7 +28,7 @@ const BEST: i64 = 9;
 
 /// The sets in the order of the file, by the name each group is shown with.
 const SETS: [&str; 15] = [
-    "Weapons", "Bullets", "Body armor", "Headgear", "Accessories", "Scarves", "Potions and food", "Materials",
+    "Weapons", "Bullets", "Body armor", "Headgear", "Accessories", tx("Scarves"), "Potions and food", "Materials",
     KEYS, BOOKS, "Shards", "Shards", "Shards", "Shards", "Shards",
 ];
 const KEYS: &str = "Key items";

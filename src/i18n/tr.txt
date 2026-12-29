@@ -72724,3 +72724,123 @@ Game screen: the characters and levels you have unlocked, by their number, and y
 
 Game screen: coins, the level of every power-up, characters to unlock and the gem slots of every card. The checksum is updated when you save
 = Oyun ekranı: altınlar, her güçlendirmenin seviyesi, açılacak karakterler ve her kartın mücevher yuvaları. Sağlama toplamı kaydederken güncellenir
+
+savefile<n>.bin. Health, cigarettes, scrap and ink, and how many of each thing is in the bag, by its number. Close the game first.
+= savefile<n>.bin. Sağlık, sigara, hurda ve mürekkep ile çantadaki her eşyadan, numarasına göre, kaç tane olduğu. Önce oyunu kapatın.
+
+Shell shock
+= Savaş şoku
+
+Unlimited saves
+= Sınırsız kayıt
+
+Results
+= Sonuçlar
+
+A .d2z file from %APPDATA%\Kalypso Media\Dungeons 2\savegames. The gold on each tile of your dungeon, by its place on the map: a treasury tile holds 100, one in the throne room 500. Close the game first.
+= %APPDATA%\Kalypso Media\Dungeons 2\savegames klasöründeki bir .d2z dosyası. Zindanınızın her karesindeki altın, haritadaki yerine göre: hazine odasının bir karesi 100, taht odasının bir karesi 500 alır. Önce oyunu kapatın.
+
+Gold by tile
+= Karelere göre altın
+
+A .sav file from %USERPROFILE%\AppData\LocalLow\Dionic Software\InfraSpace\saves. The colony's resources, the research and the rules of the world. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Dionic Software\InfraSpace\saves klasöründeki bir .sav dosyası. Koloninin kaynakları, araştırmalar ve dünyanın kuralları. Önce oyunu kapatın.
+
+Concrete
+= Beton
+
+Adamantine
+= Adamantin
+
+No building costs
+= İnşaat ücretsiz
+
+All research unlocked
+= Tüm araştırmalar açık
+
+All upgrades unlocked
+= Tüm geliştirmeler açık
+
+All needs satisfied
+= Tüm ihtiyaçlar karşılanmış
+
+Traffic is only visual
+= Trafik yalnızca görsel
+
+Trucks make round trips
+= Kamyonlar gidiş dönüş yapar
+
+DefaultSlot_KIWF_01.sav from %LOCALAPPDATA%\Kani\Saved\SaveGames. The equipment, upgrades and batteries found; missing ones can be added. Close the game first.
+= %LOCALAPPDATA%\Kani\Saved\SaveGames klasöründeki DefaultSlot_KIWF_01.sav. Bulunan ekipman, geliştirmeler ve piller; eksikler eklenebilir. Önce oyunu kapatın.
+
+Most kills
+= En çok öldürme
+
+slot1.stsg to slot5.stsg from the save folder, or the world files of a profile in the newer versions. Lives, coins and the bonus Tux wears, and the levels solved. Close the game first.
+= Kayıt klasöründeki slot1.stsg ile slot5.stsg arası dosyalar ya da yeni sürümlerde bir profilin dünya dosyaları. Canlar, paralar, Tux'ın taşıdığı bonus ve bitirilen bölümler. Önce oyunu kapatın.
+
+Tux
+= Tux
+
+PHSaveMain.sav. Money, and the items and clothing you own, by their number. Close the game first.
+= PHSaveMain.sav. Para ile sahip olduğunuz eşya ve giysiler, numaralarına göre. Önce oyunu kapatın.
+
+Heist
+= Soygun
+
+run.sav from userdata\saves in the game folder. Spirit shards, skill points and the gold, health and energy of the current run. Close the game first.
+= Oyun klasöründeki userdata\saves içinden run.sav. Ruh parçaları, yetenek puanları ve süren turun altını, sağlığı ve enerjisi. Önce oyunu kapatın.
+
+Prince
+= Prens
+
+Spirit shards
+= Ruh parçaları
+
+Corrupted blood
+= Bozulmuş kan
+
+Spirit shards of this run
+= Bu turun ruh parçaları
+
+Items owned
+= Sahip olunan eşyalar
+
+Items in the shop
+= Dükkândaki eşyalar
+
+Clothing owned
+= Sahip olunan giysiler
+
+Tick something and save; it counts as found from then on. Only what you haven't found yet is listed. Batteries pay for upgrades.
+= Bir şeyi işaretleyip kaydedin; o andan sonra bulunmuş sayılır. Yalnızca henüz bulmadıklarınız listelenir. Geliştirmeler pillerle alınır.
+
+Tick an item or piece of clothing and save; it is yours from then on. The save only knows them by number.
+= Bir eşyayı ya da giysiyi işaretleyip kaydedin; o andan sonra sizindir. Kayıt bunları yalnızca numarayla bilir.
+
+Levels solved
+= Bitirilen bölümler
+
+Mark all levels as solved
+= Tüm bölümleri bitirilmiş say
+
+Game screen: health, cigarettes, scrap, ink, medical supplies and how many of each thing is in the bag
+= Oyun ekranı: sağlık, sigara, hurda, mürekkep, tıbbi malzeme ve çantadaki her eşyadan kaç tane olduğu
+
+Game screen: the gold on each tile of your dungeon
+= Oyun ekranı: zindanınızın her karesindeki altın
+
+Game screen: concrete, steel, cars and adamantine, the points of every research, and the rules of the world
+= Oyun ekranı: beton, çelik, arabalar ve adamantin, her araştırmanın puanı ve dünyanın kuralları
+
+Game screen: the equipment, upgrades and batteries you have found, with the missing ones to add, and your best challenge results
+= Oyun ekranı: bulduğunuz ekipman, geliştirmeler ve piller, eklenebilecek eksikler ve en iyi meydan okuma sonuçlarınız
+
+Game screen: lives, coins, score, the bonus Tux wears and the levels solved
+= Oyun ekranı: canlar, paralar, puan, Tux'ın taşıdığı bonus ve bitirilen bölümler
+
+Game screen: money, and the items and clothing you own, by their number
+= Oyun ekranı: para ile sahip olduğunuz eşya ve giysiler, numaralarına göre
+
+Game screen: spirit shards, skill points, corrupted blood, and the gold, health and energy of the current run
+= Oyun ekranı: ruh parçaları, yetenek puanları, bozulmuş kan ve süren turun altını, sağlığı ve enerjisi

@@ -10,6 +10,7 @@
 //! A thing in the bag is a number by its id, the same with `store_` in front in the storage box.
 
 use super::jsondoc::{Builder, Field};
+use crate::i18n::tx;
 use crate::tree::TreeDoc;
 use serde_json::Value;
 use std::collections::{HashMap, HashSet};
@@ -259,9 +260,10 @@ const AMMO: [(&str, &str); 7] = [
 const WEAPONS: [(&str, &str, i64); 5] = [("Pistol", "Pistol", 10), ("Revolver", "Revolver", 6), ("Shotgun", "Shotgun", 5), ("SMG", "Submachine Gun", 30), ("FlareGun", "Flare Gun", 1)];
 const STORED: i64 = 99;
 const HEALTH: i64 = 100;
+const CARRIED: &str = tx("Carried weapons");
 /// Where the tree lists what is carried and stored.
 pub const SUPPLY: &str = "Supplies";
-const REST: &str = "Other values";
+const REST: &str = tx("Other values");
 
 pub fn looks(text: &str) -> bool {
     text.starts_with("{\"slotID\":") && text.contains("\"intKeys\":[")
@@ -282,7 +284,7 @@ pub fn parse(text: &str) -> Option<TreeDoc> {
     };
     whole(&mut b, &["Elster", "Health"], "HP", 1, HEALTH);
     for (id, name, size) in WEAPONS {
-        for (id, group) in [(id.to_string(), "Carried weapons"), (format!("store_{id}"), "Stored weapons")] {
+        for (id, group) in [(id.to_string(), CARRIED), (format!("store_{id}"), "Stored weapons")] {
             let Some(at) = place(&id) else { continue };
             if let Some(n) = b.num(&at).filter(|n| *n >= 1) {
                 b.made(&[SUPPLY, group, name], n - 1, Field::Int(0, size.max(n - 1)), format!("weapon {id}"));
@@ -305,7 +307,7 @@ pub fn parse(text: &str) -> Option<TreeDoc> {
         }
     }
     let shot = b.file.get("stringKeys").and_then(Value::as_array).and_then(|k| k.iter().position(|k| k == "Screenshot")).map(|i| format!("/strings/{i}"));
-    b.rest(REST, |p| covered.contains(p) || shot.as_deref() == Some(p));
+    b.rest(REST, |p| covered.contains(p) || p.split('/').nth(1).is_some_and(|list| list.to_lowercase().ends_with("keys")) || shot.as_deref() == Some(p));
     Some(b.finish(KIND, Some(post), None).with_advanced(vec![REST.into()]))
 }
 
@@ -319,7 +321,7 @@ fn post(file: &mut Value, view: &Value, tags: &HashSet<&str>) -> Result<(), Stri
         let (stored, plain) = id.strip_prefix("store_").map_or((false, id), |p| (true, p));
         let name = if what == "weapon" { WEAPONS.iter().find(|w| w.0 == plain).map(|w| w.1) } else { SUPPLIES.iter().map(|s| (s.0, s.1)).chain(AMMO).find(|s| s.0 == plain).map(|s| s.1) };
         let group = match (what, stored) {
-            ("weapon", false) => "Carried weapons",
+            ("weapon", false) => CARRIED,
             ("weapon", true) => "Stored weapons",
             _ => "Storage",
         };

@@ -5,6 +5,7 @@
 //! What the values are and their limits: inventory-crawler (Slydee23, MIT).
 
 use super::jsondoc::{Builder, Field};
+use crate::i18n::tx;
 use crate::tree::TreeDoc;
 use base64::Engine;
 use serde_json::{json, Value};
@@ -218,7 +219,8 @@ const BOUGHT: &str = "CharactersPurchased";
 const UNLOCKED: &str = "AchievementsUnlocked";
 /// Where the tree lists the levels of the power-ups and the gem slots of the cards.
 const UPGRADES: &str = "Upgrades";
-const REST: &str = "Other values";
+const REST: &str = tx("Other values");
+const SLOTS: &str = tx("Gem slots");
 const COINS: i64 = 999_999_999;
 
 pub fn looks(text: &str) -> bool {
@@ -252,10 +254,10 @@ pub fn parse(text: &str) -> Option<TreeDoc> {
     }
     for (id, name, most) in CARDS {
         if let Some(i) = place(&b.file, "CardGemSlots", id) {
-            b.int(&[UPGRADES, "Gem slots", name], &format!("{PROGRESS}/CardGemSlots/{i}/Value"), 0, *most);
+            b.int(&[UPGRADES, SLOTS, name], &format!("{PROGRESS}/CardGemSlots/{i}/Value"), 0, *most);
         }
     }
-    b.rest(REST, |p| p.ends_with("SaveData/TotalCoins") || p.starts_with("/ProgressionSaveData/CharactersPurchased/"));
+    b.rest(REST, |p| p.ends_with("SaveData/TotalCoins") || p.starts_with("/ProgressionSaveData/CharactersPurchased/") || p.ends_with("/Key"));
     Some(b.finish(KIND, Some(post), None).with_advanced(vec![REST.into()]))
 }
 

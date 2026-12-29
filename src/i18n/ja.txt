@@ -72725,3 +72725,123 @@ Game screen: the characters and levels you have unlocked, by their number, and y
 
 Game screen: coins, the level of every power-up, characters to unlock and the gem slots of every card. The checksum is updated when you save
 = ゲーム画面：コイン、各パワーアップのレベル、解放できるキャラクター、各カードの宝石スロット。チェックサムは保存時に更新されます
+
+savefile<n>.bin. Health, cigarettes, scrap and ink, and how many of each thing is in the bag, by its number. Close the game first.
+= savefile<n>.bin。体力、タバコ、スクラップ、インクと、バッグの中の各アイテムの数（番号で表示）。先にゲームを終了してください。
+
+Shell shock
+= シェルショック
+
+Unlimited saves
+= 無制限セーブ
+
+Results
+= 結果
+
+A .d2z file from %APPDATA%\Kalypso Media\Dungeons 2\savegames. The gold on each tile of your dungeon, by its place on the map: a treasury tile holds 100, one in the throne room 500. Close the game first.
+= %APPDATA%\Kalypso Media\Dungeons 2\savegames にある .d2z ファイル。ダンジョンの各マスにあるゴールドを、マップ上の位置ごとに表示します。宝物庫の1マスには100、玉座の間の1マスには500まで入ります。先にゲームを終了してください。
+
+Gold by tile
+= マスごとのゴールド
+
+A .sav file from %USERPROFILE%\AppData\LocalLow\Dionic Software\InfraSpace\saves. The colony's resources, the research and the rules of the world. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Dionic Software\InfraSpace\saves にある .sav ファイル。コロニーの資源、研究、ワールドのルール。先にゲームを終了してください。
+
+Concrete
+= コンクリート
+
+Adamantine
+= アダマンチン
+
+No building costs
+= 建設コストなし
+
+All research unlocked
+= すべての研究を解除
+
+All upgrades unlocked
+= すべてのアップグレードを解除
+
+All needs satisfied
+= すべての需要を満たす
+
+Traffic is only visual
+= 交通は見た目のみ
+
+Trucks make round trips
+= トラックは往復する
+
+DefaultSlot_KIWF_01.sav from %LOCALAPPDATA%\Kani\Saved\SaveGames. The equipment, upgrades and batteries found; missing ones can be added. Close the game first.
+= %LOCALAPPDATA%\Kani\Saved\SaveGames にある DefaultSlot_KIWF_01.sav。見つけた装備、アップグレード、電池。足りないものを追加できます。先にゲームを終了してください。
+
+Most kills
+= 最多キル数
+
+slot1.stsg to slot5.stsg from the save folder, or the world files of a profile in the newer versions. Lives, coins and the bonus Tux wears, and the levels solved. Close the game first.
+= セーブフォルダーの slot1.stsg から slot5.stsg、または新しいバージョンのプロフィールにあるワールドファイル。残機、コイン、タックスのボーナス、クリアしたレベル。先にゲームを終了してください。
+
+Tux
+= タックス
+
+PHSaveMain.sav. Money, and the items and clothing you own, by their number. Close the game first.
+= PHSaveMain.sav。お金と、持っているアイテムや服（番号で表示）。先にゲームを終了してください。
+
+Heist
+= 強盗
+
+run.sav from userdata\saves in the game folder. Spirit shards, skill points and the gold, health and energy of the current run. Close the game first.
+= ゲームフォルダーの userdata\saves にある run.sav。精霊のかけら、スキルポイント、現在のランのゴールド、体力、エネルギー。先にゲームを終了してください。
+
+Prince
+= 王子
+
+Spirit shards
+= 精霊のかけら
+
+Corrupted blood
+= 穢れた血
+
+Spirit shards of this run
+= このランの精霊のかけら
+
+Items owned
+= 持っているアイテム
+
+Items in the shop
+= 店のアイテム
+
+Clothing owned
+= 持っている服
+
+Tick something and save; it counts as found from then on. Only what you haven't found yet is listed. Batteries pay for upgrades.
+= チェックを入れて保存すると、以後は見つけたものとして扱われます。まだ見つけていないものだけが表示されます。電池はアップグレードの支払いに使います。
+
+Tick an item or piece of clothing and save; it is yours from then on. The save only knows them by number.
+= アイテムや服にチェックを入れて保存すると、以後は自分のものになります。セーブデータには番号しかありません。
+
+Levels solved
+= クリアしたレベル
+
+Mark all levels as solved
+= すべてのレベルをクリア済みにする
+
+Game screen: health, cigarettes, scrap, ink, medical supplies and how many of each thing is in the bag
+= ゲーム画面：体力、タバコ、スクラップ、インク、医療品と、バッグの中の各アイテムの数
+
+Game screen: the gold on each tile of your dungeon
+= ゲーム画面：ダンジョンの各マスにあるゴールド
+
+Game screen: concrete, steel, cars and adamantine, the points of every research, and the rules of the world
+= ゲーム画面：コンクリート、鋼鉄、車、アダマンチン、各研究のポイント、ワールドのルール
+
+Game screen: the equipment, upgrades and batteries you have found, with the missing ones to add, and your best challenge results
+= ゲーム画面：見つけた装備、アップグレード、電池（足りないものは追加可能）と、チャレンジの最高記録
+
+Game screen: lives, coins, score, the bonus Tux wears and the levels solved
+= ゲーム画面：残機、コイン、スコア、タックスのボーナス、クリアしたレベル
+
+Game screen: money, and the items and clothing you own, by their number
+= ゲーム画面：お金と、持っているアイテムや服（番号で表示）
+
+Game screen: spirit shards, skill points, corrupted blood, and the gold, health and energy of the current run
+= ゲーム画面：精霊のかけら、スキルポイント、穢れた血、現在のランのゴールド、体力、エネルギー

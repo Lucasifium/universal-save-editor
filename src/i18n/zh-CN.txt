@@ -72720,3 +72720,123 @@ Game screen: the characters and levels you have unlocked, by their number, and y
 
 Game screen: coins, the level of every power-up, characters to unlock and the gem slots of every card. The checksum is updated when you save
 = 游戏界面：金币、每个强化道具的等级、可解锁的角色，以及每张卡牌的宝石槽。保存时会更新校验和
+
+savefile<n>.bin. Health, cigarettes, scrap and ink, and how many of each thing is in the bag, by its number. Close the game first.
+= savefile<n>.bin。生命值、香烟、废料和墨水，以及背包中每件物品的数量（按编号）。请先关闭游戏。
+
+Shell shock
+= 炮弹休克
+
+Unlimited saves
+= 无限存档
+
+Results
+= 结果
+
+A .d2z file from %APPDATA%\Kalypso Media\Dungeons 2\savegames. The gold on each tile of your dungeon, by its place on the map: a treasury tile holds 100, one in the throne room 500. Close the game first.
+= %APPDATA%\Kalypso Media\Dungeons 2\savegames 中的 .d2z 文件。地下城每个格子上的金币，按地图位置列出：金库每格可放 100，王座厅每格可放 500。请先关闭游戏。
+
+Gold by tile
+= 各格金币
+
+A .sav file from %USERPROFILE%\AppData\LocalLow\Dionic Software\InfraSpace\saves. The colony's resources, the research and the rules of the world. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Dionic Software\InfraSpace\saves 中的 .sav 文件。殖民地的资源、研究和世界规则。请先关闭游戏。
+
+Concrete
+= 混凝土
+
+Adamantine
+= 精金
+
+No building costs
+= 建造免费
+
+All research unlocked
+= 解锁全部研究
+
+All upgrades unlocked
+= 解锁全部升级
+
+All needs satisfied
+= 满足全部需求
+
+Traffic is only visual
+= 交通仅作展示
+
+Trucks make round trips
+= 卡车往返行驶
+
+DefaultSlot_KIWF_01.sav from %LOCALAPPDATA%\Kani\Saved\SaveGames. The equipment, upgrades and batteries found; missing ones can be added. Close the game first.
+= %LOCALAPPDATA%\Kani\Saved\SaveGames 中的 DefaultSlot_KIWF_01.sav。已找到的装备、升级和电池，缺少的可以添加。请先关闭游戏。
+
+Most kills
+= 最多击杀
+
+slot1.stsg to slot5.stsg from the save folder, or the world files of a profile in the newer versions. Lives, coins and the bonus Tux wears, and the levels solved. Close the game first.
+= 存档文件夹中的 slot1.stsg 到 slot5.stsg，或新版本中个人档案的世界文件。生命数、金币、Tux 的增益和已通过的关卡。请先关闭游戏。
+
+Tux
+= Tux
+
+PHSaveMain.sav. Money, and the items and clothing you own, by their number. Close the game first.
+= PHSaveMain.sav。金钱，以及你拥有的物品和服装（按编号）。请先关闭游戏。
+
+Heist
+= 劫案
+
+run.sav from userdata\saves in the game folder. Spirit shards, skill points and the gold, health and energy of the current run. Close the game first.
+= 游戏文件夹中 userdata\saves 里的 run.sav。灵魂碎片、技能点，以及当前一局的金币、生命值和能量。请先关闭游戏。
+
+Prince
+= 王子
+
+Spirit shards
+= 灵魂碎片
+
+Corrupted blood
+= 腐化之血
+
+Spirit shards of this run
+= 本局的灵魂碎片
+
+Items owned
+= 拥有的物品
+
+Items in the shop
+= 商店里的物品
+
+Clothing owned
+= 拥有的服装
+
+Tick something and save; it counts as found from then on. Only what you haven't found yet is listed. Batteries pay for upgrades.
+= 勾选后保存，之后就算已找到。这里只列出你还没找到的。电池用来支付升级。
+
+Tick an item or piece of clothing and save; it is yours from then on. The save only knows them by number.
+= 勾选物品或服装后保存，之后就归你所有。存档里只有它们的编号。
+
+Levels solved
+= 已通过的关卡
+
+Mark all levels as solved
+= 将所有关卡标记为已通过
+
+Game screen: health, cigarettes, scrap, ink, medical supplies and how many of each thing is in the bag
+= 游戏画面：生命值、香烟、废料、墨水、医疗用品，以及背包中每件物品的数量
+
+Game screen: the gold on each tile of your dungeon
+= 游戏画面：地下城每个格子上的金币
+
+Game screen: concrete, steel, cars and adamantine, the points of every research, and the rules of the world
+= 游戏画面：混凝土、钢铁、汽车和精金，每项研究的点数，以及世界规则
+
+Game screen: the equipment, upgrades and batteries you have found, with the missing ones to add, and your best challenge results
+= 游戏画面：已找到的装备、升级和电池，缺少的可以添加，以及挑战的最好成绩
+
+Game screen: lives, coins, score, the bonus Tux wears and the levels solved
+= 游戏画面：生命数、金币、分数、Tux 的增益和已通过的关卡
+
+Game screen: money, and the items and clothing you own, by their number
+= 游戏画面：金钱，以及你拥有的物品和服装（按编号）
+
+Game screen: spirit shards, skill points, corrupted blood, and the gold, health and energy of the current run
+= 游戏画面：灵魂碎片、技能点、腐化之血，以及当前一局的金币、生命值和能量

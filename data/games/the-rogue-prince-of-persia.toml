@@ -1,0 +1,25 @@
+name = "The Rogue Prince of Persia"
+tab = "Prince"
+accent = [190, 70, 160]
+markers = ["/MetaProgressionManagerSaveSection/persistentSpiritShards", "/PlayerSaveData/currentGold"]
+subtitle = '''run.sav from userdata\saves in the game folder. Spirit shards, skill points and the gold, health and energy of the current run. Close the game first.'''
+tiles = [["Spirit shards", "/MetaProgressionManagerSaveSection/persistentSpiritShards"], ["Skill points", "/MetaProgressionManagerSaveSection/skillPoints"], ["Gold", "/PlayerSaveData/currentGold"]]
+
+[[sections]]
+title = "Progress"
+rows = [
+    ["Spirit shards", "/MetaProgressionManagerSaveSection/persistentSpiritShards"],
+    ["Skill points", "/MetaProgressionManagerSaveSection/skillPoints"],
+    ["Corrupted blood", "/MetaProgressionManagerSaveSection/corruptedBlood"],
+]
+
+[[sections]]
+title = "Current run"
+rows = [
+    ["Gold", "/PlayerSaveData/currentGold"],
+    ["Spirit shards of this run", "/MetaProgressionManagerSaveSection/runSpiritShards"],
+    ["Health", "/PlayerSaveData/playerStats/CurrentHealth, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"],
+    ["Max health", "/PlayerSaveData/playerStats/Health, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"],
+    ["Energy", "/PlayerSaveData/playerStats/EnergyCurrentValue, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"],
+    ["Max energy", "/PlayerSaveData/playerStats/EnergyMaxValue, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"],
+]

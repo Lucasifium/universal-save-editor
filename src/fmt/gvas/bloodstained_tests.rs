@@ -65,7 +65,7 @@ fn the_bag_and_the_shards_are_read_by_name() {
     assert!(t.set("/InventoryData/Weapons/Encrypted Orchid", json!(0)).is_err());
     assert!(t.set("/InventoryData/Potions and food/Apple Pie", json!(100)).is_err());
     let key = t.view["InventoryData"][KEYS].as_object().unwrap().keys().next().unwrap().clone();
-    assert!(t.set(&child("/InventoryData/Key items", &key), json!(2)).is_err());
+    assert!(!t.editable.contains_key(&child("/InventoryData/Key items", &key)));
 }
 
 #[test]

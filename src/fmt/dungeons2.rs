@@ -1,0 +1,81 @@
+//! Dungeons 2 saves (`.d2z`): gzip around a text of nested blocks, `Name`, `{`, `Key = value`,
+//! `}`. The player's gold isn't kept as one number: `TreasureManager` lists every tile with gold
+//! on it and how much lies there.
+
+use super::spans::{finish, read, Kind, Span};
+use crate::i18n::tx;
+use crate::tree::{child, TreeDoc};
+use memchr::memmem::find;
+use serde_json::{Map, Value};
+
+pub const KIND: &str = "Dungeons 2 save";
+const BLOCK: &[u8] = b"\n  TreasureManager\n  {\n    Storage\n    {\n";
+const GOLD: &str = tx("Gold by tile");
+/// A tile of a treasury takes this much, and one in the throne room five times as much.
+const TILE: i64 = 100;
+const THRONE: i64 = 500;
+
+pub fn looks(d: &[u8]) -> bool {
+    d.starts_with(b"Header\n{\n  SceneName = ") && find(&d[..d.len().min(8192)], b"CurrentDirectory = ").is_some() && find(d, BLOCK).is_some()
+}
+
+pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
+    let from = find(d, BLOCK).ok_or("no treasury in this save")? + BLOCK.len();
+    let end = from + find(&d[from..], b"\n    }").ok_or("the treasury has no end")?;
+    let (mut gold, mut spans, mut tile) = (Map::new(), vec![], None);
+    let mut at = from;
+    for line in d[from..end].split(|b| *b == b'\n') {
+        let start = at;
+        at += line.len() + 1;
+        let text = std::str::from_utf8(line).map_err(|_| "this save isn't UTF-8 text")?;
+        let Some((name, value)) = text.split_once(" = ") else { continue };
+        match name.trim() {
+            "Key" => tile = Some(value.replace(' ', ", ")),
+            "Value" => {
+                let (Some(tile), Some(v)) = (tile.take(), read(value.as_bytes(), Kind::Number(0, 0))) else { return Err("gold on no tile".into()) };
+                let n = v.as_i64().unwrap_or(0);
+                let most = if n <= TILE { TILE } else { THRONE.max(n) };
+                let value = start + name.len() + 3..start + line.len();
+                spans.push((child(&child("", GOLD), &tile), Span { at: vec![value], lengths: vec![], kind: Kind::Number(0, most) }));
+                gold.insert(tile, v);
+            }
+            _ => {}
+        }
+    }
+    if spans.is_empty() || spans.len() != gold.len() {
+        return Err("no gold in this save".into());
+    }
+    let mut view = Map::new();
+    for (key, label) in [("LocaTitle", "Mission"), ("SaveName", "Name"), ("Campaign", "Campaign")] {
+        let line = d[..d.len().min(4096)].split(|b| *b == b'\n').find_map(|l| std::str::from_utf8(l).ok()?.trim().strip_prefix(key)?.strip_prefix(" = "));
+        if let Some(v) = line {
+            view.insert(label.into(), v.into());
+        }
+    }
+    view.insert(GOLD.into(), Value::Object(gold));
+    Ok(finish(d, Value::Object(view), spans, KIND))
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use serde_json::json;
+
+    const SAVE: &str = "Header\n{\n  SceneName = awake\n  SaveName = A New Hope\n  CurrentDirectory = C:/Games/Dungeons2\n  Campaign = Horde\n}\n~2~\n{\n  TreasureManager\n  {\n    Storage\n    {\n      Item\n      {\n        Key = 146 150\n        Value = 30\n      }\n      Item\n      {\n        Key = 42 43\n        Value = 320\n      }\n    }\n    UnusableStorage\n    {\n    }\n  }\n}\n";
+
+    #[test]
+    fn gold_changes_on_its_tile() {
+        let mut t = parse(SAVE.as_bytes()).unwrap();
+        assert_eq!(t.view[GOLD], json!({"146, 150": 30, "42, 43": 320}));
+        assert!(t.set("/Gold by tile/146, 150", 101.into()).is_err());
+        t.set("/Gold by tile/146, 150", 100.into()).unwrap();
+        t.set("/Gold by tile/42, 43", 500.into()).unwrap();
+        let want = SAVE.replace("= 30\n", "= 100\n").replace("= 320\n", "= 500\n");
+        assert_eq!(String::from_utf8(t.to_bytes().unwrap()).unwrap(), want);
+    }
+
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("A_New_Hope.d2z", &super::super::zlib::gzip(SAVE.as_bytes(), 6), 200);
+    }
+}

@@ -72669,7 +72669,7 @@ How many of each thing Miriam has. Worn gear can't go below one. Books and key i
 = Le nombre de chaque objet que possède Miriam. L'équipement porté ne peut pas descendre sous un. Les livres et objets clés sont seulement affichés.
 
 Set a count and save; the thing joins the bag. Only what you don't have yet is listed. Key items and books are left out.
-= Entrez un nombre et enregistrez ; l'objet rejoint le sac. Seul ce que vous n'avez pas encore est affiché. Les objets clés et les livres sont laissés de côté.
+= Entrez un nombre et enregistrez ; l'objet rejoint le sac. Seul ce que vous n'avez pas encore est affiché. Les objets clés et les livres sont laissés de côté.
 
 Each one stops at its highest level in the game.
 = Chacun s'arrête à son plus haut niveau dans le jeu.
@@ -72678,13 +72678,13 @@ Unlock all characters
 = Débloquer tous les personnages
 
 For a weapon, the number is the rounds loaded in it. Only things that are already in the bag can be changed there; the storage takes any of them.
-= Pour une arme, le nombre indique les balles chargées. Dans le sac, seul ce qui s'y trouve déjà peut changer ; la réserve accepte tout.
+= Pour une arme, le nombre indique les balles chargées. Dans le sac, seul ce qui s'y trouve déjà peut changer ; la réserve accepte tout.
 
 Tick a badge or memory and save; it counts as found from then on. Memories can be ticked once you have found your first one. The five that belong to the story are left out.
-= Cochez un badge ou un souvenir et enregistrez ; il compte alors comme trouvé. Les souvenirs se cochent dès que vous avez trouvé le premier. Les cinq qui font partie de l'histoire sont laissés de côté.
+= Cochez un badge ou un souvenir et enregistrez ; il compte alors comme trouvé. Les souvenirs se cochent dès que vous avez trouvé le premier. Les cinq qui font partie de l'histoire sont laissés de côté.
 
 Tick a unit and save; it is unlocked from then on. Unlocked units stay ticked.
-= Cochez une unité et enregistrez ; elle est alors débloquée. Les unités débloquées restent cochées.
+= Cochez une unité et enregistrez ; elle est alors débloquée. Les unités débloquées restent cochées.
 
 Scarves
 = Écharpes
@@ -72705,22 +72705,142 @@ Other values
 = Autres valeurs
 
 Game screen: coins, experience, health, magic and bullets, the rank and grade of every shard, how many of each item is in the bag, and weapons, armor, food and materials to add
-= Écran de jeu : les pièces, l'expérience, la santé, la magie et les balles, le rang et le grade de chaque éclat, le nombre de chaque objet dans le sac, et des armes, armures, plats et matériaux à ajouter
+= Écran de jeu : les pièces, l'expérience, la santé, la magie et les balles, le rang et le grade de chaque éclat, le nombre de chaque objet dans le sac, et des armes, armures, plats et matériaux à ajouter
 
 Game screen: how far each vehicle has driven, and the areas with their time of day
-= Écran de jeu : la distance parcourue par chaque véhicule, et les zones avec leur heure de la journée
+= Écran de jeu : la distance parcourue par chaque véhicule, et les zones avec leur heure de la journée
 
 Game screen: health, the supplies and ammunition in the bag and in storage, and the rounds in each weapon. The save is read from the colors of the picture it is kept in
-= Écran de jeu : la santé, les provisions et munitions du sac et de la réserve, et les balles de chaque arme. La sauvegarde est lue dans les couleurs de l'image qui la contient
+= Écran de jeu : la santé, les provisions et munitions du sac et de la réserve, et les balles de chaque arme. La sauvegarde est lue dans les couleurs de l'image qui la contient
 
 Game screen: the badges and memories you have found, with the ones still missing to tick
-= Écran de jeu : les badges et souvenirs trouvés, et ceux qui manquent à cocher
+= Écran de jeu : les badges et souvenirs trouvés, et ceux qui manquent à cocher
 
 Game screen: every secret and legacy unit, with the locked ones to tick
-= Écran de jeu : toutes les unités secrètes et d'origine, et celles encore verrouillées à cocher
+= Écran de jeu : toutes les unités secrètes et d'origine, et celles encore verrouillées à cocher
 
 Game screen: the characters and levels you have unlocked, by their number, and your statistics
-= Écran de jeu : les personnages et niveaux débloqués, par leur numéro, et vos statistiques
+= Écran de jeu : les personnages et niveaux débloqués, par leur numéro, et vos statistiques
 
 Game screen: coins, the level of every power-up, characters to unlock and the gem slots of every card. The checksum is updated when you save
-= Écran de jeu : les pièces, le niveau de chaque bonus, les personnages à débloquer et les emplacements de gemme de chaque carte. La somme de contrôle est mise à jour à l'enregistrement
+= Écran de jeu : les pièces, le niveau de chaque bonus, les personnages à débloquer et les emplacements de gemme de chaque carte. La somme de contrôle est mise à jour à l'enregistrement
+
+savefile<n>.bin. Health, cigarettes, scrap and ink, and how many of each thing is in the bag, by its number. Close the game first.
+= savefile<n>.bin. La santé, les cigarettes, la ferraille et l'encre, et la quantité de chaque objet du sac, d'après son numéro. Fermez d'abord le jeu.
+
+Shell shock
+= Obusite
+
+Unlimited saves
+= Sauvegardes illimitées
+
+Results
+= Résultats
+
+A .d2z file from %APPDATA%\Kalypso Media\Dungeons 2\savegames. The gold on each tile of your dungeon, by its place on the map: a treasury tile holds 100, one in the throne room 500. Close the game first.
+= Un fichier .d2z du dossier %APPDATA%\Kalypso Media\Dungeons 2\savegames. L'or sur chaque case de votre donjon, d'après sa place sur la carte : une case de la salle au trésor en contient 100, une case de la salle du trône 500. Fermez d'abord le jeu.
+
+Gold by tile
+= Or par case
+
+A .sav file from %USERPROFILE%\AppData\LocalLow\Dionic Software\InfraSpace\saves. The colony's resources, the research and the rules of the world. Close the game first.
+= Un fichier .sav du dossier %USERPROFILE%\AppData\LocalLow\Dionic Software\InfraSpace\saves. Les ressources de la colonie, la recherche et les règles du monde. Fermez d'abord le jeu.
+
+Concrete
+= Béton
+
+Adamantine
+= Adamantine
+
+No building costs
+= Construction gratuite
+
+All research unlocked
+= Toutes les recherches débloquées
+
+All upgrades unlocked
+= Toutes les améliorations débloquées
+
+All needs satisfied
+= Tous les besoins satisfaits
+
+Traffic is only visual
+= Circulation purement visuelle
+
+Trucks make round trips
+= Les camions font l'aller-retour
+
+DefaultSlot_KIWF_01.sav from %LOCALAPPDATA%\Kani\Saved\SaveGames. The equipment, upgrades and batteries found; missing ones can be added. Close the game first.
+= DefaultSlot_KIWF_01.sav du dossier %LOCALAPPDATA%\Kani\Saved\SaveGames. L'équipement, les améliorations et les piles trouvés ; ceux qui manquent peuvent être ajoutés. Fermez d'abord le jeu.
+
+Most kills
+= Record d'éliminations
+
+slot1.stsg to slot5.stsg from the save folder, or the world files of a profile in the newer versions. Lives, coins and the bonus Tux wears, and the levels solved. Close the game first.
+= slot1.stsg à slot5.stsg du dossier de sauvegarde, ou les fichiers de monde d'un profil dans les versions récentes. Les vies, les pièces, le bonus que porte Tux et les niveaux terminés. Fermez d'abord le jeu.
+
+Tux
+= Tux
+
+PHSaveMain.sav. Money, and the items and clothing you own, by their number. Close the game first.
+= PHSaveMain.sav. L'argent, et les objets et vêtements que vous possédez, d'après leur numéro. Fermez d'abord le jeu.
+
+Heist
+= Casse
+
+run.sav from userdata\saves in the game folder. Spirit shards, skill points and the gold, health and energy of the current run. Close the game first.
+= run.sav du dossier userdata\saves dans le dossier du jeu. Les éclats d'esprit, les points de compétence, et l'or, la santé et l'énergie de la partie en cours. Fermez d'abord le jeu.
+
+Prince
+= Prince
+
+Spirit shards
+= Éclats d'esprit
+
+Corrupted blood
+= Sang corrompu
+
+Spirit shards of this run
+= Éclats d'esprit de cette partie
+
+Items owned
+= Objets possédés
+
+Items in the shop
+= Objets en boutique
+
+Clothing owned
+= Vêtements possédés
+
+Tick something and save; it counts as found from then on. Only what you haven't found yet is listed. Batteries pay for upgrades.
+= Cochez un élément et enregistrez ; il compte alors comme trouvé. Seul ce que vous n'avez pas encore trouvé est affiché. Les piles servent à payer les améliorations.
+
+Tick an item or piece of clothing and save; it is yours from then on. The save only knows them by number.
+= Cochez un objet ou un vêtement et enregistrez ; il est alors à vous. La sauvegarde ne les connaît que par leur numéro.
+
+Levels solved
+= Niveaux terminés
+
+Mark all levels as solved
+= Marquer tous les niveaux comme terminés
+
+Game screen: health, cigarettes, scrap, ink, medical supplies and how many of each thing is in the bag
+= Écran de jeu : la santé, les cigarettes, la ferraille, l'encre, les fournitures médicales et la quantité de chaque objet du sac
+
+Game screen: the gold on each tile of your dungeon
+= Écran de jeu : l'or sur chaque case de votre donjon
+
+Game screen: concrete, steel, cars and adamantine, the points of every research, and the rules of the world
+= Écran de jeu : le béton, l'acier, les voitures et l'adamantine, les points de chaque recherche et les règles du monde
+
+Game screen: the equipment, upgrades and batteries you have found, with the missing ones to add, and your best challenge results
+= Écran de jeu : l'équipement, les améliorations et les piles trouvés, avec ceux qui manquent à ajouter, et vos meilleurs résultats aux défis
+
+Game screen: lives, coins, score, the bonus Tux wears and the levels solved
+= Écran de jeu : les vies, les pièces, le score, le bonus que porte Tux et les niveaux terminés
+
+Game screen: money, and the items and clothing you own, by their number
+= Écran de jeu : l'argent, et les objets et vêtements que vous possédez, d'après leur numéro
+
+Game screen: spirit shards, skill points, corrupted blood, and the gold, health and energy of the current run
+= Écran de jeu : les éclats d'esprit, les points de compétence, le sang corrompu, et l'or, la santé et l'énergie de la partie en cours
