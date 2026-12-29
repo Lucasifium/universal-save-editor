@@ -76968,6 +76968,15 @@ Game screen: health, max health and Whimsical Stars, and each weapon's type, lev
 Game screen: gold, every character's level, stats, magic and equipment, items, crew, the ship's cannons and accessories, and super moves
 = Spielansicht: Gold, Stufe, Werte, Magie und Ausrüstung jeder Figur, Gegenstände, Crew, Kanonen und Zubehör des Schiffs und Spezialattacken
 
+Close the emulator first. Health is in eighths of a heart, so 24 is three hearts. Only the first file is shown. The save is kept twice in the file; both copies and the file's check are written.
+= Schließe zuerst den Emulator. Die Gesundheit zählt in Achteln eines Herzens, 24 sind also drei Herzen. Nur die erste Datei wird angezeigt. Der Spielstand steht zweimal in der Datei; beide Kopien und die Prüfsumme der Datei werden geschrieben.
+
+An emulator's 8 KiB .sav save. The first file: hearts, magic, rupees, bombs and arrows, the sword, shield, tunic and the items.
+= Ein 8-KiB-.sav-Spielstand eines Emulators. Die erste Datei: Herzen, Magie, Rubine, Bomben und Pfeile, Schwert, Schild, Tunika und die Gegenstände.
+
+Game screen: hearts, magic, rupees, bombs, arrows and items of the first file
+= Spielansicht: Herzen, Magie, Rubine, Bomben, Pfeile und Gegenstände der ersten Datei
+
 Ankhs
 = Ankhs
 

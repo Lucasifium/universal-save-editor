@@ -693,6 +693,7 @@ pub mod botw;
 pub mod totk;
 pub mod totk_armour;
 pub mod totk_names;
+pub mod lttp_gba;
 pub mod minishcap;
 pub mod mldt;
 pub mod nintendo;
@@ -2308,6 +2309,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if c2ar::looks(d) {
         if let Ok(t) = c2ar::parse(d) {
+            return Some(t);
+        }
+    }
+    if lttp_gba::looks(d) {
+        if let Ok(t) = lttp_gba::parse(d) {
             return Some(t);
         }
     }
