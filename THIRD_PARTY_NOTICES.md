@@ -451,6 +451,13 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [jak-project (Jak and Daxter, Jak II and Jak 3 save layout and checksum)](https://github.com/open-goal/jak-project) | OpenGOAL contributors | ISC |
 | [mf and mzm (Metroid Fusion and Metroid: Zero Mission save layout and checksum)](https://github.com/metroidret/mzm) | YohannDR and contributors | MIT |
 | [mercury-engine-data-structures (Metroid: Samus Returns value names)](https://github.com/randovania/mercury-engine-data-structures) | Henrique Gemignani Passos Lima and contributors | MIT |
+| [ffta-tool (Final Fantasy Tactics Advance save layout, checksum and names)](https://github.com/izaac/ffta-tool) | Izaac Zavaleta | MIT |
+| [mkds-re (Mario Kart DS save layout and checksum)](https://github.com/XorTroll/mkds-re) | XorTroll | MIT |
+| [ds-y-checkpoint (the checksums of Nintendo's DS save library)](https://github.com/YujiSeto/ds-y-checkpoint) | YujiSeto | MIT |
+| [Bayonetta-2-Advanced-Save-Editor (Bayonetta 2 save layout and names)](https://github.com/Lakifume/Bayonetta-2-Advanced-Save-Editor) | Lakifume | MIT |
+| [Captain-Toad-Save-Editor (Captain Toad: Treasure Tracker save layout and course names)](https://github.com/SunakazeKun/Captain-Toad-Save-Editor) | SunakazeKun | GPL-3.0 |
+| [pikmin2 (Pikmin 2 save layout)](https://github.com/projectPiki/pikmin2) | projectPiki | CC0-1.0 |
+| [SFA-Decomp (Star Fox Adventures save layout)](https://github.com/zcanann/SFA-Decomp) | zcanann | CC0-1.0 |
 | [leaflet-wild-world (Animal Crossing: Wild World save layout, checksums and names)](https://github.com/oddnebula/leaflet-wild-world) | oddnebula | MIT |
 | [Spoon-Save-Editor (Splatoon save layout and names)](https://github.com/tvyrval/Spoon-Save-Editor) | tvyrval | GPL-3.0 |
 | [ZTFH_SE (where Tri Force Heroes keeps its materials; facts only)](https://github.com/kwsch/ZTFH_SE) | Kaphotics | facts only |
@@ -556,6 +563,11 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [dmc3-save-converter (where the PC versions of Devil May Cry 3 keep what the PlayStation 2 save holds)](https://github.com/xaM9I4uk/dmc3-save-converter) | xaM9I4uk | MIT |
 | [GDSaveEditor (how many icons of each kind Geometry Dash has)](https://github.com/hunggisagoner/GDSaveEditor) | Hung | MIT |
 | [xoreos (Neverwinter Nights 2 skill numbers; facts only, no code)](https://github.com/xoreos/xoreos) | xoreos team | GPL-3.0 |
+| [ac6-save-checker (Armored Core VI save container, sections and mission list)](https://github.com/HearHeart-Re/ac6-save-checker) | AC6 Save Checker Contributors | MIT |
+| [ac6sl2tool (Armored Core VI save key and checksums)](https://github.com/WarpZephyr/ac6sl2tool) | WarpZephyr | MIT |
+| [melvor (Melvor Idle 2 save layout)](https://github.com/aevv/melvor) | Matt Thompson (aevv) | MIT |
+| [scrapmechanicSavEdit (Scrap Mechanic container layout)](https://github.com/adamvirtualspace-lab/scrapmechanicSavEdit) | adamvirtualspace-lab | MIT |
+| [SMSurvivalCustom (Scrap Mechanic item ids and names)](https://github.com/Namelessys/SMSurvivalCustom) | Namelessys | MIT |
 | [nfsc-save-editor (Need for Speed: Carbon save layout)](https://github.com/Starladdey/nfsc-save-editor) | Starladdey | MIT |
 | [EverwindSaveEditor (Everwind save layout)](https://github.com/matziq/EverwindSaveEditor) | matziq | MIT |
 | [tor-reborn-save-editor (Tactics Ogre: Reborn save layout, and its class, item and equipment names, ported)](https://github.com/ztousignant88/tor-reborn-save-editor) | ztousignant88 | GPL-3.0 |
@@ -686,6 +698,11 @@ Copyright notices of the projects above whose code or tables were used:
 - jak-project (Jak and Daxter save layout and checksum): Copyright (c) 2020-2024 OpenGOAL Team. Licensed under ISC.
 - mf and mzm (Metroid Fusion and Metroid: Zero Mission save layout and checksum): Copyright 2025 YohannDR. Licensed under MIT.
 - mercury-engine-data-structures (Metroid: Samus Returns value names): Copyright (c) 2021 Henrique Gemignani Passos Lima. Licensed under MIT.
+- ffta-tool (Final Fantasy Tactics Advance save layout, checksum and names): Copyright (c) 2026 Izaac Zavaleta. Licensed under MIT.
+- mkds-re (Mario Kart DS save layout and checksum): Copyright (c) 2023 XorTroll. Licensed under MIT.
+- ds-y-checkpoint (the checksums of Nintendo's DS save library): Copyright (c) 2026 YujiSeto. Licensed under MIT.
+- Bayonetta-2-Advanced-Save-Editor (Bayonetta 2 save layout and names): Copyright (c) 2024 Lakifume. Licensed under MIT.
+- Captain-Toad-Save-Editor (Captain Toad: Treasure Tracker save layout and course names): Copyright (c) SunakazeKun. Licensed under GPL-3.0.
 - leaflet-wild-world (Animal Crossing: Wild World save layout, checksums and names): Copyright (c) 2026 oddnebula. Licensed under MIT.
 - Spoon-Save-Editor (Splatoon save layout and names): Copyright (c) tvyrval. Licensed under GPL-3.0.
 - MLDT_SE (Mario & Luigi: Dream Team save offsets and item names): Copyright (c) 2017 Cefo14. Licensed under MIT.
@@ -738,6 +755,11 @@ Copyright notices of the projects above whose code or tables were used:
 - crimson-desert-save-editor (Crimson Desert save layout): Copyright (c) 2026 geonuz, licensed under MIT; its save container and layout files Copyright 2026 RicePaddySoftware, licensed under MPL-2.0 (https://mozilla.org/MPL/2.0/).
 - dmc3-save-converter (Devil May Cry 3 save layouts): Copyright (c) 2026 John Doe. Licensed under MIT.
 - GDSaveEditor (Geometry Dash icon counts): Copyright (c) 2026 Hung. Licensed under MIT.
+- ac6-save-checker (Armored Core VI save container, sections and mission list): Copyright (c) 2026 AC6 Save Checker Contributors. Licensed under MIT.
+- ac6sl2tool (Armored Core VI save key and checksums): Copyright (c) 2024 WarpZephyr. Licensed under MIT.
+- melvor (Melvor Idle 2 save layout): Copyright (c) 2026 Matt Thompson (aevv). Licensed under MIT.
+- scrapmechanicSavEdit (Scrap Mechanic container layout): Copyright (c) 2026 adamvirtualspace-lab. Licensed under MIT.
+- SMSurvivalCustom (Scrap Mechanic item ids and names): Copyright (c) 2026 Namelessys. Licensed under MIT.
 
 The MIT, Apache-2.0 and zlib licence texts are included below with the crates that use them.
 
@@ -762,6 +784,8 @@ The interface is set in [Nunito Sans](https://github.com/googlefonts/NunitoSans)
 | adler2 | 2.0.1 | 0BSD OR MIT OR Apache-2.0 |
 | aes | 0.8.4 | MIT OR Apache-2.0 |
 | ahash | 0.8.12 | MIT OR Apache-2.0 |
+| alloc-no-stdlib | 2.0.4 | BSD-3-Clause |
+| alloc-stdlib | 0.2.4 | BSD-3-Clause |
 | arboard | 3.6.1 | MIT OR Apache-2.0 |
 | arrayvec | 0.7.8 | MIT OR Apache-2.0 |
 | ash | 0.38.0+1.3.281 | MIT OR Apache-2.0 |
@@ -777,6 +801,7 @@ The interface is set in [Nunito Sans](https://github.com/googlefonts/NunitoSans)
 | block-buffer | 0.10.4 | MIT OR Apache-2.0 |
 | block-padding | 0.3.3 | MIT OR Apache-2.0 |
 | blowfish | 0.9.1 | MIT OR Apache-2.0 |
+| brotli-decompressor | 5.0.3 | BSD-3-Clause/MIT |
 | bson | 2.15.0 | MIT |
 | bumpalo | 3.20.3 | MIT OR Apache-2.0 |
 | bytemuck | 1.25.2 | Zlib OR Apache-2.0 OR MIT |
@@ -13628,4 +13653,21 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
 FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS
 IN THE SOFTWARE.
+```
+
+### Used by: alloc-no-stdlib 2.0.4, alloc-stdlib 0.2.4, brotli-decompressor 5.0.3
+
+```
+Copyright (c) 2016 Dropbox, Inc.
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer.
+
+2. Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution.
+
+3. Neither the name of the copyright holder nor the names of its contributors may be used to endorse or promote products derived from this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ```

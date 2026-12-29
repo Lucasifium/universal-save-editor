@@ -18,6 +18,25 @@ const INVENTORY: u32 = 0x00d0_a9df;
 /// The kind of inventory entry that is held in numbers: parts, tokens and gadget refills.
 const COUNTED: u32 = 0xc69d_8b53;
 const DEEPEST: usize = 16;
+/// The hero's experience and skill points, then the skills, one by one.
+const PROGRESS: u32 = 0x586e_01a8;
+const HERO: u32 = 0xf2d6_0b24;
+
+/// Things held in numbers, by the id of what they are: the name shown and the most one can hold.
+const HELD: [(&str, &str, i128); 8] = [
+    ("88a946f601acfae8", "Crime tokens", 999),
+    ("92453b45c4aab55f", "Challenge tokens", 999),
+    ("bd2b928b34e57585", "Base tokens", 999),
+    ("880d4f9f8732b182", "Backpack tokens", 999),
+    ("b0cd586726eecf10", "Landmark tokens", 999),
+    ("89e69a8d1d66f952", "Research tokens", 999),
+    ("823a6e29f2785bd0", "Activity tokens", 999),
+    ("923dfbb3baacc5d5", "Tech parts", 9_999),
+];
+
+/// The same in Marvel's Spider-Man 2, whose items are objects with named fields.
+const ITEMS_2: &str = "/Section 65f6fa6e/Systems/13674975/SaveData/Obj/InventoryActors/Inventories/0/Inventory/Obj/Items";
+const HELD_2: [(&str, i128); 2] = [("0xa647bf58317413f1", 99), ("0xa28bfe321d998759", 9_999)];
 
 /// Sections whose contents say what they are. The rest are named by their tag.
 const NAMES: [(u32, &str); 11] = [
@@ -51,6 +70,8 @@ enum Kind {
 struct Dat1Backend {
     raw: Vec<u8>,
     leaves: Vec<(usize, Kind)>,
+    /// The highest value of a leaf, where the game has a lower one than the number type.
+    most: HashMap<usize, i128>,
 }
 
 fn to_bytes(kind: Kind, v: &Value) -> Result<Vec<u8>, String> {
@@ -93,6 +114,9 @@ impl Backend for Dat1Backend {
     }
 
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
+        if let Some(&most) = self.most.get(&leaf) {
+            int_in(v, 0, most, "this number")?;
+        }
         to_bytes(self.leaves[leaf].1, v).map(|_| ())
     }
 
@@ -105,9 +129,50 @@ struct Build<'a> {
     d: &'a [u8],
     leaves: Vec<(usize, Kind)>,
     editable: HashMap<String, usize>,
+    most: HashMap<usize, i128>,
 }
 
 impl Build<'_> {
+    /// A whole number of four bytes from 0 to `most`, added to `map`.
+    fn number(&mut self, map: &mut Map<String, Value>, ptr: &str, name: &str, at: usize, most: i128) -> Option<()> {
+        let v = u32_at(self.d, at)?;
+        let key = insert_unique(map, name, Value::from(v));
+        // A save that already holds more keeps it.
+        self.most.insert(self.leaves.len(), most.max(v.into()));
+        self.leaf(&child(ptr, &key), at, Kind::Int(4, false));
+        Some(())
+    }
+
+    fn progress(&mut self, at: usize, end: usize, ptr: &str) -> Option<(Value, &'static str)> {
+        if end - at < 33 || u32_at(self.d, at + 5)? != HERO {
+            return None;
+        }
+        // The two games differ in how many skills they have.
+        let (kind, xp) = match u32_at(self.d, at + 29)? {
+            174 => ("Marvel's Spider-Man Remastered save", 450_000),
+            126 => ("Marvel's Spider-Man: Miles Morales save", 200_000),
+            _ => return None,
+        };
+        let mut map = Map::new();
+        self.number(&mut map, ptr, "Experience", at + 9, xp)?;
+        self.number(&mut map, ptr, "Skill points", at + 13, 99)?;
+        Some((Value::Object(map), kind))
+    }
+
+    /// Limits for the counted things of Marvel's Spider-Man 2.
+    fn limit_items(&mut self, v: &Value, ptr: &str) {
+        let Some(items) = v.pointer(ptr).and_then(Value::as_array) else { return };
+        for (i, item) in items.iter().enumerate() {
+            let at = |field: &str| format!("/Prius/Obj/{field}");
+            let id = item.pointer(&at("ItemConfigHash")).and_then(Value::as_str);
+            let Some((_, most)) = HELD_2.iter().find(|(h, _)| Some(*h) == id) else { continue };
+            let held = item.pointer(&at("ItemCount")).and_then(Value::as_u64).unwrap_or(0);
+            if let Some(&leaf) = self.editable.get(&format!("{ptr}/{i}{}", at("ItemCount"))) {
+                self.most.insert(leaf, (*most).max(held.into()));
+            }
+        }
+    }
+
     fn leaf(&mut self, ptr: &str, at: usize, kind: Kind) {
         self.editable.insert(ptr.to_string(), self.leaves.len());
         self.leaves.push((at, kind));
@@ -210,7 +275,7 @@ impl Build<'_> {
         Some((v, at + size))
     }
 
-    /// The held amounts, by the first half of each item's id (the game stores no names).
+    /// The held amounts, by the id of what they are (the game stores no names).
     fn inventory(&mut self, at: usize, end: usize, ptr: &str) -> Option<Value> {
         let mut map = Map::new();
         let mut pos = at + 16;
@@ -220,9 +285,14 @@ impl Build<'_> {
             let body = pos + 8;
             pos = body.checked_add(size).filter(|&p| p <= end)?;
             if kind == COUNTED && size == 28 {
-                let id: String = self.d[body + 1..body + 9].iter().map(|b| format!("{b:02x}")).collect();
-                let key = insert_unique(&mut map, &format!("Amount of {id}"), Value::from(u32_at(self.d, body + 17)?));
-                self.leaf(&child(ptr, &key), body + 17, Kind::Int(4, false));
+                let id: String = self.d[body + 9..body + 17].iter().map(|b| format!("{b:02x}")).collect();
+                match HELD.iter().find(|(h, ..)| *h == id) {
+                    Some((_, name, most)) => self.number(&mut map, ptr, name, body + 17, *most)?,
+                    None => {
+                        let key = insert_unique(&mut map, &format!("Amount of {id}"), Value::from(u32_at(self.d, body + 17)?));
+                        self.leaf(&child(ptr, &key), body + 17, Kind::Int(4, false));
+                    }
+                }
             }
         }
         Some(Value::Object(map))
@@ -237,7 +307,8 @@ fn read(d: &[u8]) -> Option<TreeDoc> {
     if !looks(d) {
         return None;
     }
-    let mut b = Build { d, leaves: vec![], editable: HashMap::new() };
+    let mut b = Build { d, leaves: vec![], editable: HashMap::new(), most: HashMap::new() };
+    let mut kind = "Insomniac Games save";
     let mut root = Map::new();
     let sections = usize::from(u16::from_le_bytes(d.get(12..14)?.try_into().ok()?));
     let mut table = vec![];
@@ -260,6 +331,17 @@ fn read(d: &[u8]) -> Option<TreeDoc> {
                     root.insert(mark.1.into(), v);
                 }
                 _ => b.forget(mark.0),
+            }
+            continue;
+        }
+        if tag == PROGRESS {
+            let known = b.leaves.len();
+            match b.progress(at, end, "/Progress") {
+                Some((v, game)) => {
+                    root.insert("Progress".into(), v);
+                    kind = game;
+                }
+                None => b.forget(known),
             }
             continue;
         }
@@ -287,8 +369,13 @@ fn read(d: &[u8]) -> Option<TreeDoc> {
     if b.leaves.is_empty() {
         return None;
     }
-    let backend = Dat1Backend { raw: d.to_vec(), leaves: b.leaves };
-    Some(TreeDoc::new(Value::Object(root), b.editable, "Insomniac Games save", Box::new(backend)).with_note(crate::i18n::tx(
+    let root = Value::Object(root);
+    if root.pointer(ITEMS_2).is_some() {
+        kind = "Marvel's Spider-Man 2 save";
+        b.limit_items(&root, ITEMS_2);
+    }
+    let backend = Dat1Backend { raw: d.to_vec(), leaves: b.leaves, most: b.most };
+    Some(TreeDoc::new(root, b.editable, kind, Box::new(backend)).with_note(crate::i18n::tx(
         "Play state, settings, challenge times and trophies are in here by name. Items only have ids: compare an amount with the game to tell which one it is. Text can't be changed.",
     )))
 }
@@ -298,6 +385,7 @@ impl Build<'_> {
     fn forget(&mut self, from: usize) {
         self.leaves.truncate(from);
         self.editable.retain(|_, id| *id < from);
+        self.most.retain(|id, _| *id < from);
     }
 }
 
@@ -388,6 +476,29 @@ mod tests {
         let out = doc.to_bytes().unwrap();
         assert_eq!(out.len(), raw.len());
         assert_eq!(parse(&out).unwrap().view, doc.view);
+    }
+
+    #[test]
+    fn experience_and_points_have_limits() {
+        let mut progress = vec![9, 1, 0, 0, 0];
+        for n in [HERO, 92_594, 3, 1, 5, 0, 174] {
+            progress.extend(n.to_le_bytes());
+        }
+        progress.push(0);
+        let mut o = b"1TAD\x08\0\0\0\0\0\0\0\x01\0\0\0".to_vec();
+        for n in [PROGRESS, 28, progress.len() as u32] {
+            o.extend(n.to_le_bytes());
+        }
+        o.extend(progress);
+        let n = o.len() as u32;
+        o[8..12].copy_from_slice(&n.to_le_bytes());
+        let mut doc = parse(&o).unwrap();
+        assert_eq!(doc.kind_name, "Marvel's Spider-Man Remastered save");
+        assert_eq!(doc.view["Progress"], json!({"Experience": 92_594, "Skill points": 3}));
+        doc.set("/Progress/Skill points", json!(99)).unwrap();
+        assert!(doc.set("/Progress/Skill points", json!(100)).is_err());
+        assert!(doc.set("/Progress/Experience", json!(-1)).is_err());
+        assert_eq!(parse(&doc.to_bytes().unwrap()).unwrap().view, doc.view);
     }
 
     #[test]

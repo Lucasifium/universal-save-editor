@@ -1,0 +1,13 @@
+name = "Marvel's Spider-Man 2"
+tab = "Progress"
+accent = [180, 30, 45]
+kind = "Marvel's Spider-Man 2 save"
+markers = ["/Section 65f6fa6e/Systems/13674975/SaveData/Obj/InventoryActors/Inventories/0/Inventory/Obj/Items"]
+subtitle = "Save files from Documents\\Marvel's Spider-Man 2. Skill points and tech parts. Close the game first."
+
+[[sections]]
+title = "Progress"
+rows = [
+    ["Skill points", "/Section 65f6fa6e/Systems/13674975/SaveData/Obj/InventoryActors/Inventories/0/Inventory/Obj/Items/=?Prius~1Obj~1ItemConfigHash=0xa647bf58317413f1/Prius/Obj/ItemCount"],
+    ["Tech parts", "/Section 65f6fa6e/Systems/13674975/SaveData/Obj/InventoryActors/Inventories/0/Inventory/Obj/Items/=?Prius~1Obj~1ItemConfigHash=0xa28bfe321d998759/Prius/Obj/ItemCount"],
+]
