@@ -70387,6 +70387,93 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 {0}: bonuses
 = {0}: бонусы
 
+GarbageCurrency_i.sav from the game's saves folder. The garbage money you have. Close the game first.
+= GarbageCurrency_i.sav из папки saves игры. Ваши мусорные деньги. Сначала закройте игру.
+
+save.json from the game's save folder. Each hero's level, experience, gold, skill points and dungeon points. Close the game first.
+= save.json из папки сохранений игры. Уровень, опыт, золото, очки навыков и очки подземелий каждого героя. Сначала закройте игру.
+
+Dungeon points
+= Очки подземелий
+
+Courier
+= Курьер
+
+RELEASE10_mainsavedata.json from the game's save folder. Money, energy, the day, the cow's happiness and the items you carry. Close the game first.
+= RELEASE10_mainsavedata.json из папки сохранений игры. Деньги, энергия, день, счастье коровы и ваши предметы. Сначала закройте игру.
+
+Cow happiness
+= Счастье коровы
+
+Cow happiness level
+= Уровень счастья коровы
+
+shop-1.json and up from the game's StoreCareers folder. Cash (kept in cents), the shop's score and the day. Close the game first.
+= shop-1.json и следующие из папки StoreCareers игры. Деньги (хранятся в центах), счёт магазина и день. Сначала закройте игру.
+
+Cash (cents)
+= Деньги (в центах)
+
+World0.sav from the game's SaveGames folder. Level, experience, health, ink points, everything you carry and the weapon levels. Close the game first.
+= World0.sav из папки SaveGames игры. Уровень, опыт, здоровье, очки чернил, все ваши вещи и уровни оружия. Сначала закройте игру.
+
+Ink points
+= Очки чернил
+
+Slot0.sav from the game's SaveGames folder. Gold, hearts and the shop level. Close the game first.
+= Slot0.sav из папки SaveGames игры. Золото, сердца и уровень заведения. Сначала закройте игру.
+
+Shop level
+= Уровень заведения
+
+The player file from the game. Money, experience and level of the first four classes. Close the game first.
+= Файл игрока из игры. Деньги, опыт и уровень первых четырёх классов. Сначала закройте игру.
+
+Class 1
+= Класс 1
+
+Class 2
+= Класс 2
+
+Class 3
+= Класс 3
+
+Class 4
+= Класс 4
+
+SMB1.sav, SMBLL.sav, SMBS.sav or SMBANN.sav from the saves folder. The world and level you continue from, lives, coins and score. Close the game first.
+= SMB1.sav, SMBLL.sav, SMBS.sav или SMBANN.sav из папки saves. Мир и уровень, с которых вы продолжите, жизни, монеты и счёт. Сначала закройте игру.
+
+Savegame00.sav and up from %LOCALAPPDATA%\\TombRaiderDOX\\Saved\\SaveGames. Health, medipacks, flares and shotgun shells. Close the game first.
+= Savegame00.sav и следующие из %LOCALAPPDATA%\\TombRaiderDOX\\Saved\\SaveGames. Здоровье, аптечки, сигнальные шашки и патроны для дробовика. Сначала закройте игру.
+
+Game screen: garbage money
+= Экран игры: мусорные деньги
+
+Game screen: each hero's level, experience, gold, skill points and dungeon points
+= Экран игры: уровень, опыт, золото, очки навыков и подземелий каждого героя
+
+Game screen: money, energy, the day, the cow's happiness and the items you carry
+= Экран игры: деньги, энергия, день, счастье коровы и ваши предметы
+
+Game screen: the shop's cash, score and day
+= Экран игры: деньги, счёт и день магазина
+
+Game screen: level, experience, health, ink points, items and weapon levels
+= Экран игры: уровень, опыт, здоровье, очки чернил, предметы и уровни оружия
+
+Game screen: gold, hearts and the shop level
+= Экран игры: золото, сердца и уровень заведения
+
+Game screen: money, experience and level of the first four classes
+= Экран игры: деньги, опыт и уровень первых четырёх классов
+
+Game screen: the world and level you continue from, lives, coins and score
+= Экран игры: мир и уровень продолжения, жизни, монеты и счёт
+
+Game screen: health, medipacks, flares and shotgun shells
+= Экран игры: здоровье, аптечки, шашки и патроны для дробовика
+
 AC60000.sl2 from %APPDATA%\\ArmoredCore6\\<SteamID>. COAM, loghunt points and the best rank of each replay mission. Close the game first and let Steam Cloud finish.
 = AC60000.sl2 из %APPDATA%\ArmoredCore6\<SteamID>. COAM, очки охоты за логами и лучший ранг каждой повторяемой миссии. Сначала закройте игру и дождитесь окончания синхронизации Steam Cloud.
 
@@ -75677,6 +75764,273 @@ Game screen: which of the eight levels are unlocked
 
 Game screen: levels open and finished
 = Экран игры: открытые и пройденные уровни
+
+crocsworld (title id 010025200FC54000). How many levels are finished in each half, which opens the ones after them. Close the game first.
+= crocsworld (title id 010025200FC54000). Сколько уровней пройдено в каждой половине; от этого открываются следующие. Сначала закройте игру.
+
+Levels finished, first set
+= Пройдено уровней, первая часть
+
+Levels finished, second set
+= Пройдено уровней, вторая часть
+
+savedata.sav (title id 0100161011458000). Dragon coins, keys, ropes and potions. Close the game first.
+= savedata.sav (title id 0100161011458000). Драконьи монеты, ключи, верёвки и зелья. Сначала закройте игру.
+
+Dragon coins
+= Драконьи монеты
+
+Silver keys
+= Серебряные ключи
+
+Master keys
+= Универсальные ключи
+
+Rare keys
+= Редкие ключи
+
+Magic ropes
+= Волшебные верёвки
+
+GNFSaveData (title id 010098000D646000). Online ratings and each adventure world’s cleared stages. Close the game first.
+= GNFSaveData (title id 010098000D646000). Сетевые рейтинги и пройденные этапы каждого мира приключения. Сначала закройте игру.
+
+Solo rating
+= Одиночный рейтинг
+
+Pair rating
+= Парный рейтинг
+
+Adventure worlds
+= Миры приключения
+
+Stages cleared
+= Пройдено этапов
+
+stats.dat (title id 010010200D09A000). Lifetime totals, which count toward the unlocks. Close the game first.
+= stats.dat (title id 010010200D09A000). Общие итоги, которые учитываются при открытии наград. Сначала закройте игру.
+
+Heads knocked off
+= Сбитые головы
+
+Projectiles deflected
+= Отражённые снаряды
+
+Projectiles dodged
+= Уклонения от снарядов
+
+save<N>.ini (title id 010068700C70A000). Health and spirit. Close the game first.
+= save<N>.ini (title id 010068700C70A000). Здоровье и дух. Сначала закройте игру.
+
+SAVEDATA_CLIMAX_FIGHTERS (title id 0100BDC00A664000). Each rider’s growth points and levels. Close the game first.
+= SAVEDATA_CLIMAX_FIGHTERS (title id 0100BDC00A664000). Очки развития и уровни каждого райдера. Сначала закройте игру.
+
+Defence level
+= Уровень защиты
+
+Rider {0}
+= Райдер {0}
+
+__PlayerPrefsPayload.json from the Save folder (title id 01003B4014204000). The matter you have to spend. Close the game first.
+= __PlayerPrefsPayload.json из папки Save (title id 01003B4014204000). Материя, которую можно потратить. Сначала закройте игру.
+
+Matter
+= Материя
+
+global.save (title id 0100ED100BA3A000). Coins collected and the race totals that unlock parts. Close the game first.
+= global.save (title id 0100ED100BA3A000). Собранные монеты и итоги гонок, открывающие детали. Сначала закройте игру.
+
+Courses built
+= Построено трасс
+
+Boost mushrooms used
+= Использовано грибов ускорения
+
+Red shell hits
+= Попадания красным панцирем
+
+PlayerSettingsSave (title id 0100EBE00D5B0000). Score and the stars of every championship race. Close the game first.
+= PlayerSettingsSave (title id 0100EBE00D5B0000). Счёт и звёзды за каждую гонку чемпионата. Сначала закройте игру.
+
+Race 1 stars
+= Звёзды за гонку 1
+
+Race 2 stars
+= Звёзды за гонку 2
+
+Race 3 stars
+= Звёзды за гонку 3
+
+MorphiesLaw (title id 01005DA003E6E000). Coins, experience and player level. Close the game first.
+= MorphiesLaw (title id 01005DA003E6E000). Монеты, опыт и уровень игрока. Сначала закройте игру.
+
+lockdown.pro from the game's data\save folder. The missions you have finished, on normal and challenge. Close the game first.
+= lockdown.pro из папки data\save игры. Пройденные задания, обычные и в режиме испытания. Сначала закройте игру.
+
+Normal finished
+= Пройдено в обычном
+
+Challenge finished
+= Испытание пройдено
+
+profile.db from the game folder. Lives, score and progress of each player. Close the game first.
+= profile.db из папки игры. Жизни, счёт и прогресс каждого игрока. Сначала закройте игру.
+
+slot_<N>.sunblaze from %USERPROFILE%\AppData\LocalLow\Games From Earth\Sunblaze. Which chapters are open, deaths and finishes. Close the game first.
+= slot_<N>.sunblaze из %USERPROFILE%\AppData\LocalLow\Games From Earth\Sunblaze. Открытые главы, смерти и прохождения. Сначала закройте игру.
+
+Cats petted
+= Поглаженные коты
+
+<Steam id>.sav from %LOCALAPPDATA%\SuperMagbot\Saved\SaveGames. Finished levels, bonus collectibles, best times and which worlds are open. Close the game first.
+= <Steam id>.sav из %LOCALAPPDATA%\SuperMagbot\Saved\SaveGames. Пройденные уровни, бонусные предметы, лучшее время и открытые миры. Сначала закройте игру.
+
+B-side open
+= Сторона Б открыта
+
+Bonus found
+= Бонус найден
+
+Best time (1/100 s)
+= Лучшее время (1/100 с)
+
+TPIRSave.xml from %APPDATA%\LUDIA\TPIR. The first contestant's winnings and records. Close the game first.
+= TPIRSave.xml из %APPDATA%\LUDIA\TPIR. Выигрыши и рекорды первого участника. Сначала закройте игру.
+
+Lifetime winnings
+= Выигрыш за всё время
+
+Best show
+= Лучшее шоу
+
+Best season
+= Лучший сезон
+
+Shows played
+= Сыграно шоу
+
+Seasons played
+= Сыграно сезонов
+
+SaveSlot<N>.savegame from %USERPROFILE%\AppData\LocalLow\Tiny Roar\XEL. Circuit boards, ammo and crafting materials you already carry. Close the game first.
+= SaveSlot<N>.savegame из %USERPROFILE%\AppData\LocalLow\Tiny Roar\XEL. Платы, боеприпасы и материалы, которые уже есть. Сначала закройте игру.
+
+Circuit boards
+= Платы
+
+Money and ammo
+= Деньги и боеприпасы
+
+Flamethrower ammo
+= Топливо для огнемёта
+
+Snare ammo
+= Заряды ловушки
+
+Rare herbs
+= Редкие травы
+
+Mushrooms
+= Грибы
+
+Fine meat
+= Отборное мясо
+
+Cables
+= Кабели
+
+Golden cables
+= Золотые кабели
+
+Clutter
+= Хлам
+
+Broken cores
+= Сломанные ядра
+
+Claws
+= Когти
+
+Black powder
+= Чёрный порох
+
+Microchips
+= Микрочипы
+
+Game screen: circuit boards, ammo and crafting materials
+= Экран игры: платы, боеприпасы и материалы
+
+Game screen: open chapters, deaths and finishes
+= Экран игры: открытые главы, смерти и прохождения
+
+Game screen: finished levels, bonus collectibles, best times and open worlds
+= Экран игры: пройденные уровни, бонусы, лучшее время и открытые миры
+
+Game screen: finished missions and completion
+= Экран игры: пройденные задания и процент прохождения
+
+Game screen: the first contestant's winnings and records
+= Экран игры: выигрыши и рекорды первого участника
+
+Game screen: lives, score and progress of each player
+= Экран игры: жизни, счёт и прогресс каждого игрока
+
+Game screen: coins, experience and player level
+= Экран игры: монеты, опыт и уровень игрока
+
+MorphiesLaw (title id 01005DA003E6E000)
+= MorphiesLaw (title id 01005DA003E6E000)
+
+global.save (title id 0100ED100BA3A000)
+= global.save (title id 0100ED100BA3A000)
+
+Game screen: matter
+= Экран игры: материя
+
+Save\__PlayerPrefsPayload.json (title id 01003B4014204000)
+= Save\__PlayerPrefsPayload.json (title id 01003B4014204000)
+
+Game screen: score and championship stars
+= Экран игры: счёт и звёзды чемпионата
+
+PlayerSettingsSave (title id 0100EBE00D5B0000)
+= PlayerSettingsSave (title id 0100EBE00D5B0000)
+
+Game screen: finished levels
+= Экран игры: пройденные уровни
+
+crocsworld (title id 010025200FC54000)
+= crocsworld (title id 010025200FC54000)
+
+Game screen: experience, rank and each rider's growth
+= Экран игры: опыт, ранг и развитие каждого райдера
+
+SAVEDATA_CLIMAX_FIGHTERS (title id 0100BDC00A664000)
+= SAVEDATA_CLIMAX_FIGHTERS (title id 0100BDC00A664000)
+
+Game screen: online ratings and adventure progress
+= Экран игры: сетевые рейтинги и прогресс приключения
+
+GNFSaveData (title id 010098000D646000)
+= GNFSaveData (title id 010098000D646000)
+
+Game screen: dragon coins, keys, ropes and potions
+= Экран игры: драконьи монеты, ключи, верёвки и зелья
+
+savedata.sav (title id 0100161011458000)
+= savedata.sav (title id 0100161011458000)
+
+Game screen: health and spirit
+= Экран игры: здоровье и дух
+
+save<N>.ini (title id 010068700C70A000)
+= save<N>.ini (title id 010068700C70A000)
+
+Game screen: lifetime totals
+= Экран игры: общие итоги
+
+stats.dat (title id 010010200D09A000)
+= stats.dat (title id 010010200D09A000)
 
 Green loot
 = Зелёная добыча

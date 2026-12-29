@@ -1,0 +1,18 @@
+name = "Morphies Law (Switch)"
+tab = "Player"
+accent = [240, 150, 40]
+kind = "Unreal Engine save (MorphiesLawPersistentUser)"
+markers = ["/SoftCurrency", "/playerlevel"]
+subtitle = '''MorphiesLaw (title id 01005DA003E6E000). Coins, experience and player level. Close the game first.'''
+tiles = [
+    ["Coins", "/SoftCurrency"],
+    ["Level", "/playerlevel"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Coins", "/SoftCurrency"],
+    ["Level", "/playerlevel"],
+    ["Experience", "/experience"],
+]

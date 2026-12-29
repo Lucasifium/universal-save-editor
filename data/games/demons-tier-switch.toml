@@ -1,0 +1,22 @@
+name = "Demon's Tier+ (Switch)"
+tab = "Hero"
+accent = [170, 80, 200]
+kind = "INI / config"
+markers = ["/save/drop_dragoncoin", "/save/story_cap"]
+subtitle = '''savedata.sav (title id 0100161011458000). Dragon coins, keys, ropes and potions. Close the game first.'''
+tiles = [
+    ["Dragon coins", "/save/drop_dragoncoin"],
+]
+
+[[sections]]
+title = "Bag"
+rows = [
+    ["Dragon coins", "/save/drop_dragoncoin"],
+    ["Keys", "/save/key"],
+    ["Silver keys", "/save/silver_key"],
+    ["Master keys", "/save/master_key"],
+    ["Rare keys", "/save/rare_key"],
+    ["Magic ropes", "/save/magical_rope"],
+    ["Healing potions", "/save/healing_potion"],
+    ["Potions", "/save/potion"],
+]

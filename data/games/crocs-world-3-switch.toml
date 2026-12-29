@@ -1,0 +1,13 @@
+name = "Croc's World 3 (Switch)"
+tab = "Progress"
+accent = [90, 180, 80]
+kind = ".NET BinaryFormatter (settingsData)"
+markers = ["/levelsCompleted2", "/levelCrocPosition"]
+subtitle = '''crocsworld (title id 010025200FC54000). How many levels are finished in each half, which opens the ones after them. Close the game first.'''
+
+[[sections]]
+title = "Progress"
+rows = [
+    ["Levels finished, first set", "/levelsCompleted"],
+    ["Levels finished, second set", "/levelsCompleted2"],
+]

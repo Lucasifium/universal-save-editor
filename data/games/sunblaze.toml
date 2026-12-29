@@ -1,0 +1,26 @@
+name = "Sunblaze"
+tab = "Chapters"
+accent = [240, 120, 90]
+kind = "JSON"
+markers = ["/chapters/0/highestLevel", "/bloodSplatters", "/catPettedCounter"]
+subtitle = '''slot_<N>.sunblaze from %USERPROFILE%\AppData\LocalLow\Games From Earth\Sunblaze. Which chapters are open, deaths and finishes. Close the game first.'''
+
+[[sections]]
+title = "Extras"
+rows = [
+    ["Cats petted", "/catPettedCounter"],
+]
+
+[[tables]]
+title = "Chapters"
+path = "/chapters"
+name = []
+cols = [
+    ["Unlocked", "/unlocked"],
+    ["Furthest level", "/highestLevel"],
+    ["Deaths", "/deaths"],
+    ["Times finished", "/timesCompleted"],
+]
+names = [
+    ["#", "Chapter {0}"],
+]
