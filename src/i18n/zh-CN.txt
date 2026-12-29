@@ -81615,3 +81615,160 @@ Play count
 
 Triforce piece
 = 三角力量碎片
+
+# src/fmt/pc/the_surge.rs
+
+autosave0.sav and its neighbours from Steam\\userdata\\<account>\\378540\\remote. Your tech scrap, and the upgrade materials you hold. Close the game first.
+= Steam\userdata\<account>\378540\remote 中的 autosave0.sav 及相邻文件。你的科技废料和持有的升级材料。请先关闭游戏。
+
+autosave0.sav and its neighbours from Steam\\userdata\\<account>\\644830\\remote. Your tech scrap. Close the game first.
+= Steam\userdata\<account>\644830\remote 中的 autosave0.sav 及相邻文件。你的科技废料。请先关闭游戏。
+
+Core level
+= 核心等级
+
+Tech scrap carried
+= 随身科技废料
+
+Tech scrap banked
+= 存入的科技废料
+
+Tier 1
+= 1级
+
+Tier 2
+= 2级
+
+Tier 3
+= 3级
+
+Tier 4
+= 4级
+
+Tier 5
+= 5级
+
+Tier 6
+= 6级
+
+Tier 7
+= 7级
+
+Tier 8
+= 8级
+
+Tier 9
+= 9级
+
+Tier 10
+= 10级
+
+Game screen: tech scrap. Core level and upgrade materials are shown
+= 游戏界面：科技废料。核心等级和升级材料仅供查看
+
+Game screen: tech scrap. Core level is shown
+= 游戏界面：科技废料。核心等级仅供查看
+
+# src/fmt/pc/pvz_replanted.rs
+
+0.pb.dat from %LOCALAPPDATA%\\PopCap Games\\PvZ Replanted\\<Steam id>. Money, the Adventure level, game modes and Crazy Dave's shop. Close the game first.
+= %LOCALAPPDATA%\PopCap Games\PvZ Replanted\<Steam id> 中的 0.pb.dat。金钱、冒险关卡、游戏模式和 Crazy Dave 的商店。请先关闭游戏。
+
+Zen Garden plants
+= 禅境花园的植物
+
+Mini-games unlocked
+= 小游戏已解锁
+
+Puzzle mode unlocked
+= 解谜模式已解锁
+
+Survival mode unlocked
+= 生存模式已解锁
+
+Crazy Dave's shop
+= Crazy Dave 的商店
+
+Game screen: money, Adventure level and completions, game modes and Crazy Dave's shop
+= 游戏界面：金钱、冒险关卡和通关次数、游戏模式和 Crazy Dave 的商店
+
+# src/fmt/pc/darkness2.rs
+
+CONTINUE.SAV from %APPDATA%\\DarknessII\\<Steam id>. The essence you can spend at a talent shrine. Close the game first.
+= %APPDATA%\DarknessII\<Steam id> 中的 CONTINUE.SAV。可在天赋神龛使用的精华。请先关闭游戏。
+
+Jackie
+= Jackie
+
+Essence to spend
+= 可用精华
+
+Talents bought
+= 已购买的天赋
+
+Darkness guns
+= 黑暗之枪
+
+Game screen: essence to spend. Talents and ammo are shown
+= 游戏界面：可用精华。天赋和弹药仅供查看
+
+# src/fmt/pc/blood_knights.rs
+
+autosave0.sav and its neighbours from Documents\\BloodKnights\\save. Your gold. Close the game first.
+= Documents\BloodKnights\save 中的 autosave0.sav 及相邻文件。你的金币。请先关闭游戏。
+
+# src/fmt/onimusha2.rs
+
+data001Slot.bin in Steam\\userdata\\<account>\\3046600\\remote\\win64_save, which holds all save slots. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Money, souls and the counts of items, ammunition and gifts in every used slot. Close the game and turn Steam Cloud off for it first.
+= Steam\userdata\<account>\3046600\remote\win64_save 中的 data001Slot.bin，包含所有存档位。存档用自身的密钥打开，保存时重新计算校验和；它仍与创建它的账户绑定。每个已用存档位的金钱、灵魂，以及物品、弹药和礼物的数量。请先关闭游戏，并关闭该游戏的 Steam 云。
+
+Slot 17
+= 存档位17
+
+Slot 18
+= 存档位18
+
+Slot 19
+= 存档位19
+
+Slot 20
+= 存档位20
+
+Slot 9: items
+= 存档位 9: 物品
+
+Slot 10: items
+= 存档位 10: 物品
+
+Slot 11: items
+= 存档位 11: 物品
+
+Slot 12: items
+= 存档位 12: 物品
+
+Slot 13: items
+= 存档位 13: 物品
+
+Slot 14: items
+= 存档位 14: 物品
+
+Slot 15: items
+= 存档位 15: 物品
+
+Slot 16: items
+= 存档位 16: 物品
+
+Slot 17: items
+= 存档位 17: 物品
+
+Slot 18: items
+= 存档位 18: 物品
+
+Slot 19: items
+= 存档位 19: 物品
+
+Slot 20: items
+= 存档位 20: 物品
+
+Game screen: money, souls, items, ammunition and gifts in every slot
+= 游戏界面：每个存档位的金钱、灵魂、物品、弹药和礼物

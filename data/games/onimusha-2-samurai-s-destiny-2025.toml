@@ -1,0 +1,266 @@
+name = "Onimusha 2: Samurai's Destiny (2025)"
+tab = "Slots"
+accent = [170, 50, 40]
+kind = "RE Engine save"
+markers = ["/#3cefe78b", "/Slots"]
+subtitle = '''data001Slot.bin in Steam\userdata\<account>\3046600\remote\win64_save, which holds all save slots. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Money, souls and the counts of items, ammunition and gifts in every used slot. Close the game and turn Steam Cloud off for it first.'''
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Money", "/Slots/Slot 1/Money"],
+    ["Souls", "/Slots/Slot 1/Souls"],
+]
+
+[[tables]]
+title = "Slot 1: items"
+path = "/Slots/Slot 1/Items"
+name = []
+cols = [["Quantity", ""]]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Money", "/Slots/Slot 2/Money"],
+    ["Souls", "/Slots/Slot 2/Souls"],
+]
+
+[[tables]]
+title = "Slot 2: items"
+path = "/Slots/Slot 2/Items"
+name = []
+cols = [["Quantity", ""]]
+
+[[sections]]
+title = "Slot 3"
+rows = [
+    ["Money", "/Slots/Slot 3/Money"],
+    ["Souls", "/Slots/Slot 3/Souls"],
+]
+
+[[tables]]
+title = "Slot 3: items"
+path = "/Slots/Slot 3/Items"
+name = []
+cols = [["Quantity", ""]]
+
+[[sections]]
+title = "Slot 4"
+rows = [
+    ["Money", "/Slots/Slot 4/Money"],
+    ["Souls", "/Slots/Slot 4/Souls"],
+]
+
+[[tables]]
+title = "Slot 4: items"
+path = "/Slots/Slot 4/Items"
+name = []
+cols = [["Quantity", ""]]
+
+[[sections]]
+title = "Slot 5"
+rows = [
+    ["Money", "/Slots/Slot 5/Money"],
+    ["Souls", "/Slots/Slot 5/Souls"],
+]
+
+[[tables]]
+title = "Slot 5: items"
+path = "/Slots/Slot 5/Items"
+name = []
+cols = [["Quantity", ""]]
+
+[[sections]]
+title = "Slot 6"
+rows = [
+    ["Money", "/Slots/Slot 6/Money"],
+    ["Souls", "/Slots/Slot 6/Souls"],
+]
+
+[[tables]]
+title = "Slot 6: items"
+path = "/Slots/Slot 6/Items"
+name = []
+cols = [["Quantity", ""]]
+
+[[sections]]
+title = "Slot 7"
+rows = [
+    ["Money", "/Slots/Slot 7/Money"],
+    ["Souls", "/Slots/Slot 7/Souls"],
+]
+
+[[tables]]
+title = "Slot 7: items"
+path = "/Slots/Slot 7/Items"
+name = []
+cols = [["Quantity", ""]]
+
+[[sections]]
+title = "Slot 8"
+rows = [
+    ["Money", "/Slots/Slot 8/Money"],
+    ["Souls", "/Slots/Slot 8/Souls"],
+]
+
+[[tables]]
+title = "Slot 8: items"
+path = "/Slots/Slot 8/Items"
+name = []
+cols = [["Quantity", ""]]
+
+[[sections]]
+title = "Slot 9"
+rows = [
+    ["Money", "/Slots/Slot 9/Money"],
+    ["Souls", "/Slots/Slot 9/Souls"],
+]
+
+[[tables]]
+title = "Slot 9: items"
+path = "/Slots/Slot 9/Items"
+name = []
+cols = [["Quantity", ""]]
+
+[[sections]]
+title = "Slot 10"
+rows = [
+    ["Money", "/Slots/Slot 10/Money"],
+    ["Souls", "/Slots/Slot 10/Souls"],
+]
+
+[[tables]]
+title = "Slot 10: items"
+path = "/Slots/Slot 10/Items"
+name = []
+cols = [["Quantity", ""]]
+
+[[sections]]
+title = "Slot 11"
+rows = [
+    ["Money", "/Slots/Slot 11/Money"],
+    ["Souls", "/Slots/Slot 11/Souls"],
+]
+
+[[tables]]
+title = "Slot 11: items"
+path = "/Slots/Slot 11/Items"
+name = []
+cols = [["Quantity", ""]]
+
+[[sections]]
+title = "Slot 12"
+rows = [
+    ["Money", "/Slots/Slot 12/Money"],
+    ["Souls", "/Slots/Slot 12/Souls"],
+]
+
+[[tables]]
+title = "Slot 12: items"
+path = "/Slots/Slot 12/Items"
+name = []
+cols = [["Quantity", ""]]
+
+[[sections]]
+title = "Slot 13"
+rows = [
+    ["Money", "/Slots/Slot 13/Money"],
+    ["Souls", "/Slots/Slot 13/Souls"],
+]
+
+[[tables]]
+title = "Slot 13: items"
+path = "/Slots/Slot 13/Items"
+name = []
+cols = [["Quantity", ""]]
+
+[[sections]]
+title = "Slot 14"
+rows = [
+    ["Money", "/Slots/Slot 14/Money"],
+    ["Souls", "/Slots/Slot 14/Souls"],
+]
+
+[[tables]]
+title = "Slot 14: items"
+path = "/Slots/Slot 14/Items"
+name = []
+cols = [["Quantity", ""]]
+
+[[sections]]
+title = "Slot 15"
+rows = [
+    ["Money", "/Slots/Slot 15/Money"],
+    ["Souls", "/Slots/Slot 15/Souls"],
+]
+
+[[tables]]
+title = "Slot 15: items"
+path = "/Slots/Slot 15/Items"
+name = []
+cols = [["Quantity", ""]]
+
+[[sections]]
+title = "Slot 16"
+rows = [
+    ["Money", "/Slots/Slot 16/Money"],
+    ["Souls", "/Slots/Slot 16/Souls"],
+]
+
+[[tables]]
+title = "Slot 16: items"
+path = "/Slots/Slot 16/Items"
+name = []
+cols = [["Quantity", ""]]
+
+[[sections]]
+title = "Slot 17"
+rows = [
+    ["Money", "/Slots/Slot 17/Money"],
+    ["Souls", "/Slots/Slot 17/Souls"],
+]
+
+[[tables]]
+title = "Slot 17: items"
+path = "/Slots/Slot 17/Items"
+name = []
+cols = [["Quantity", ""]]
+
+[[sections]]
+title = "Slot 18"
+rows = [
+    ["Money", "/Slots/Slot 18/Money"],
+    ["Souls", "/Slots/Slot 18/Souls"],
+]
+
+[[tables]]
+title = "Slot 18: items"
+path = "/Slots/Slot 18/Items"
+name = []
+cols = [["Quantity", ""]]
+
+[[sections]]
+title = "Slot 19"
+rows = [
+    ["Money", "/Slots/Slot 19/Money"],
+    ["Souls", "/Slots/Slot 19/Souls"],
+]
+
+[[tables]]
+title = "Slot 19: items"
+path = "/Slots/Slot 19/Items"
+name = []
+cols = [["Quantity", ""]]
+
+[[sections]]
+title = "Slot 20"
+rows = [
+    ["Money", "/Slots/Slot 20/Money"],
+    ["Souls", "/Slots/Slot 20/Souls"],
+]
+
+[[tables]]
+title = "Slot 20: items"
+path = "/Slots/Slot 20/Items"
+name = []
+cols = [["Quantity", ""]]
