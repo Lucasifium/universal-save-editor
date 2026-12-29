@@ -73277,3 +73277,108 @@ Game screen: health, collection points and the hero points of each chapter
 
 Game screen: level, experience, skill points, skill trees, weapons and skins
 = ゲーム画面：レベル、経験値、スキルポイント、スキルツリー、武器、スキン
+
+Keen
+= Keen
+
+Wet suit
+= ウェットスーツ
+
+Ship parts
+= 宇宙船の部品
+
+Vacuum cleaner
+= 掃除機
+
+Joystick
+= ジョイスティック
+
+Pogo stick
+= ホッピング
+
+Vulcan rounds
+= バルカン弾
+
+Missiles and bombs
+= ミサイルと爆弾
+
+Robot hand
+= ロボットハンド
+
+Axis units
+= 枢軸国の部隊
+
+Allied units
+= 連合国の部隊
+
+Skipper
+= 艦長
+
+Torpedoes
+= 魚雷
+
+Forward torpedoes
+= 艦首魚雷
+
+Aft torpedoes
+= 艦尾魚雷
+
+Loaded forward tubes
+= 装填済みの艦首発射管
+
+Loaded aft tubes
+= 装填済みの艦尾発射管
+
+Mystic
+= 神秘
+
+Max magic
+= 最大魔力
+
+Max vitality
+= 最大バイタリティ
+
+Game screen: lives, ammo, score, ship parts and finished levels
+= ゲーム画面: 残機、弾薬、スコア、宇宙船の部品、クリア済みのステージ
+
+Game screen: lives, ammo, score, wet suit and finished levels
+= ゲーム画面: 残機、弾薬、スコア、ウェットスーツ、クリア済みのステージ
+
+Game screen: attributes, skills, vitality, mana and skill points
+= ゲーム画面: 能力値、スキル、バイタリティ、マナ、スキルポイント
+
+Game screen: health, firepower and items
+= ゲーム画面: 体力、火力、アイテム
+
+Game screen: a pilot's money
+= ゲーム画面: パイロットの所持金
+
+Game screen: rank and medals
+= ゲーム画面: 階級とメダル
+
+Game screen: attributes, gold, potions, arrows and magic cubes
+= ゲーム画面: 能力値、ゴールド、ポーション、矢、魔法のキューブ
+
+Game screen: torpedoes and loaded tubes
+= ゲーム画面: 魚雷と装填済みの発射管
+
+Game screen: attributes, health and magic
+= ゲーム画面: 能力値、体力、魔力
+
+Game screen: health, armor, weapons, ammunition, scrolls and potions
+= ゲーム画面: 体力、アーマー、武器、弾薬、巻物、ポーション
+
+Game screen: energy, shields, lives, weapons and missiles
+= ゲーム画面: エネルギー、シールド、残機、武器、ミサイル
+
+Game screen: credits and reputation
+= ゲーム画面: クレジットと評判
+
+Game screen: the attributes of the Avatar and companions
+= ゲーム画面: アバターと仲間の能力値
+
+Game screen: ammunition, medicine and armor plates
+= ゲーム画面: 弾薬、薬、装甲板
+
+Game screen: the strength of every unit
+= ゲーム画面: 全部隊の戦力

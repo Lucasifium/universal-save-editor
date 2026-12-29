@@ -1,0 +1,31 @@
+name = "Descent II"
+tab = "Ship"
+accent = [190, 60, 40]
+kind = "Descent II save"
+markers = ["/Ship"]
+subtitle = '''Close the game first.'''
+
+[[sections]]
+title = "Ship"
+rows = [
+    ["Energy", "/Ship/Energy"],
+    ["Shields", "/Ship/Shields"],
+    ["Lives", "/Ship/Lives"],
+    ["Level", "/Ship/Level"],
+]
+
+[[lists]]
+title = "Weapons"
+path = "/Weapons"
+shape = "map"
+
+[[sections]]
+title = "Ammunition"
+rows = [
+    ["Vulcan rounds", "/Ammunition/Vulcan rounds"],
+]
+
+[[lists]]
+title = "Missiles and bombs"
+path = "/Missiles and bombs"
+shape = "map"

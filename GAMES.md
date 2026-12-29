@@ -124,6 +124,26 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Avowed | *Envoy*: the six attributes, health, essence, the count of every stack in the bag and the quality of weapons and armor. |
 | Axiom Verge | *Trace*: deaths, screens explored, red goo and bricks destroyed, from `Save<n>.sav`. |
 | Axiom Verge 2 | *Indra*: skill points, deaths and totals. |
+| BloodNet | *Player*: money |
+| Codename: Iceman | *Player*: score and every carried item, with the room shown |
+| Commander Keen 4: Secret of the Oracle | *Keen*: lives, ammo, score, difficulty, wet suit and finished levels |
+| Commander Keen: Invasion of the Vorticons | *Keen*: lives, ammo, score, ship parts, pogo stick and finished levels, for the first three episodes |
+| CyberMage: Darklight Awakening | *Items*: ammunition, medicine and armor plates |
+| Descent | *Ship*: energy, shields, lives, weapons, Vulcan rounds, missiles and bombs |
+| Descent II | *Ship*: energy, shields, lives, weapons, Vulcan rounds, missiles and bombs |
+| Duke Nukem (1991) | *Duke*: health, firepower, boots, grappling hook and robot hand |
+| Panzer General (1994) | *Units*: the strength of every unit on both sides |
+| Silent Service II | *Boat*: torpedoes forward and aft, and which tubes are loaded |
+| SimFarm | *Farm*: money |
+| Star Wars: Rogue Squadron 3D | *Pilot*: rank, and the medal of every mission |
+| Street Rod 2: The Next Generation | *Garage*: cash |
+| Subwar 2050 | *Pilot*: money, with the name and the mission shown |
+| TechnoMage: Return of Eternity | *Hero*: attributes, gold, arrows, potions, herbs and magic cubes |
+| The Legacy: Realm of Terror | *Character*: attributes, health and magic |
+| Ultima Underworld: The Stygian Abyss | *Avatar*: attributes, twenty skills, vitality, mana and skill points, with level and experience shown |
+| Ultima VII Part Two: Serpent Isle | *Party*: strength, dexterity, intelligence and combat of the Avatar and companions, with experience shown |
+| Wing Commander: Privateer | *Player*: credits and what seven groups think of you, with kills shown |
+| Witchhaven | *Hero*: health, armor, score, weapons, ammunition, scrolls and potions |
 
 </details>
 
@@ -819,7 +839,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 |---|---|
 | Jade Empire: Special Edition | *Attributes*: Body, Mind, Spirit, the conversation skills and alignment, with silver, level, experience and unspent points on top. *Health, chi and focus*. *Character*: name and appearance. *Companions*: each follower's level. Fighting styles, gems and carried items are shown by name. |
 | Jagged Alliance | *Mercenaries*: money, and the health, attributes, skills, level and wage of every mercenary, plus the people in the sector you are in. |
-| Jagged Alliance 2 | *Team*: money, with the day, the time and the number of mercenaries shown. Wildfire saves open too |
+| Jagged Alliance 2 | *Team*: money, with the day, the time and the number of mercenaries shown. Wildfire and Unfinished Business saves open too |
 | Jagged Alliance: Back in Action | *Team*: money, and the level, experience, attributes and skills of your team and of every other mercenary. |
 | Jagged Alliance: Crossfire | *Team*: money, and the level, experience, attributes and skills of your team and of every other mercenary. |
 | Jaws Unleashed | *Shark*: points, and how many levels are finished |

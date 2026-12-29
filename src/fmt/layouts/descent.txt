@@ -1,0 +1,15 @@
+Ship>Energy|13df|u16|0..200
+Ship>Shields|13e3|u16|0..200
+Ship>Lives|13e5|u8|0..255
+Ship>Level|13e6|u8|-
+Weapons>Laser|13eb|u8:0:1|0..1
+Weapons>Vulcan|13eb|u8:1:1|0..1
+Weapons>Spreadfire|13eb|u8:2:1|0..1
+Weapons>Plasma|13eb|u8:3:1|0..1
+Weapons>Fusion|13eb|u8:4:1|0..1
+Ammunition>Vulcan rounds|13ef|u16|0..1568
+Missiles and bombs>Concussion|13f7|u16|0..20
+Missiles and bombs>Homing|13f9|u16|0..10
+Missiles and bombs>Proximity bomb|13fb|u16|0..10
+Missiles and bombs>Smart|13fd|u16|0..5
+Missiles and bombs>Mega|13ff|u16|0..5

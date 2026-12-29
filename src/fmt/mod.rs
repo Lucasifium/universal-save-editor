@@ -460,6 +460,7 @@ pub mod cartsave;
 pub mod castlevania;
 pub mod charlie_murder;
 pub mod classic_pc;
+pub mod dos_games;
 pub mod dune1;
 pub mod fate;
 pub mod iwd2;
@@ -839,6 +840,7 @@ pub mod paris_1313;
 pub mod phantasmagoria;
 pub mod phantasmagoria2;
 pub mod sierra_agi;
+pub mod iceman;
 pub mod sierra_sci0;
 pub mod yuppie;
 pub mod re6;
@@ -1200,6 +1202,7 @@ const ADVENTURES: &[Format] = &[
     (phantasmagoria2::looks, phantasmagoria2::parse),
     (sierra_agi::looks, sierra_agi::parse),
     (sierra_sci0::looks, sierra_sci0::parse),
+    (iceman::looks, iceman::parse),
     (qfg1::looks, qfg1::parse),
 ];
 
@@ -1439,7 +1442,7 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
-    if let Some(l) = layouts::LAYOUTS.iter().chain(classic_pc::LAYOUTS).find(|l| l.looks(d)) {
+    if let Some(l) = layouts::LAYOUTS.iter().chain(classic_pc::LAYOUTS).chain(dos_games::LAYOUTS).find(|l| l.looks(d)) {
         if let Ok(t) = l.parse(d) {
             return Some(t);
         }

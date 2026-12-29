@@ -1,0 +1,22 @@
+name = "Wing Commander: Privateer"
+tab = "Player"
+accent = [190, 120, 50]
+kind = "Wing Commander: Privateer save"
+markers = ["/Reputation"]
+subtitle = '''Close the game first.'''
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Credits", "/Player/Credits"],
+]
+
+[[lists]]
+title = "Reputation"
+path = "/Reputation"
+shape = "map"
+
+[[lists]]
+title = "Kills"
+path = "/Kills"
+shape = "map"

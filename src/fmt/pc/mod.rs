@@ -3,6 +3,7 @@
 
 use super::Format;
 
+mod cybermage;
 mod deaths_gambit;
 mod deathwatch;
 mod gris;
@@ -13,8 +14,11 @@ mod magicka;
 mod mega_man_x8;
 mod ninja_gaiden_4;
 mod one_piece_uwr;
+mod panzer_general;
+mod privateer;
 mod river_city_ransom;
 mod sanguo_lizhi_zhuan_2;
+mod serpent_isle;
 mod sudden_strike_4;
 mod thea;
 mod virtual_city;
@@ -23,6 +27,7 @@ mod wild_eight;
 mod xin_shenqi_3;
 
 pub const READERS: &[Format] = &[
+    (cybermage::looks, cybermage::parse),
     (deaths_gambit::looks, deaths_gambit::parse),
     (deathwatch::looks, deathwatch::parse),
     (gris::looks, gris::parse),
@@ -33,8 +38,11 @@ pub const READERS: &[Format] = &[
     (mega_man_x8::looks, mega_man_x8::parse),
     (ninja_gaiden_4::looks, ninja_gaiden_4::parse),
     (one_piece_uwr::looks, one_piece_uwr::parse),
+    (panzer_general::looks, panzer_general::parse),
+    (privateer::looks, privateer::parse),
     (river_city_ransom::looks, river_city_ransom::parse),
     (sanguo_lizhi_zhuan_2::looks, sanguo_lizhi_zhuan_2::parse),
+    (serpent_isle::looks, serpent_isle::parse),
     (sudden_strike_4::looks, sudden_strike_4::parse),
     (thea::looks, thea::parse),
     (virtual_city::looks, virtual_city::parse),

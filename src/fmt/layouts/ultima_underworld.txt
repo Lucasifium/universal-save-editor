@@ -1,0 +1,30 @@
+Avatar>Strength|1f|u8|1..30
+Avatar>Dexterity|20|u8|1..30
+Avatar>Intelligence|21|u8|1..30
+Avatar>Level|3e|u8|-
+Avatar>Experience|4f|i32/10|-
+Avatar>Skill points|53|u8|0..99
+Health>Vitality|36|u8|1..255
+Health>Max vitality|37|u8|1..255
+Health>Mana|38|u8|0..255
+Health>Max mana|39|u8|0..255
+Skills>Attack|22|u8|0..30
+Skills>Defence|23|u8|0..30
+Skills>Unarmed|24|u8|0..30
+Skills>Sword|25|u8|0..30
+Skills>Axe|26|u8|0..30
+Skills>Mace|27|u8|0..30
+Skills>Missile|28|u8|0..30
+Skills>Mana|29|u8|0..30
+Skills>Lore|2a|u8|0..30
+Skills>Casting|2b|u8|0..30
+Skills>Traps|2c|u8|0..30
+Skills>Search|2d|u8|0..30
+Skills>Track|2e|u8|0..30
+Skills>Sneak|2f|u8|0..30
+Skills>Repair|30|u8|0..30
+Skills>Charm|31|u8|0..30
+Skills>Picklock|32|u8|0..30
+Skills>Acrobat|33|u8|0..30
+Skills>Appraise|34|u8|0..30
+Skills>Swimming|35|u8|0..30
