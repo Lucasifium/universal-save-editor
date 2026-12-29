@@ -70457,10 +70457,10 @@ Tower stats
 = 防御塔属性
 
 Ability 1
-= 技能 1
+= 装备能力1
 
 Ability 2
-= 技能 2
+= 装备能力2
 
 Casting rate
 = 施法速度
@@ -72787,9 +72787,6 @@ Leaflets
 switchini.txt (title id 0100B4D012490000)
 = switchini.txt（游戏 ID 0100B4D012490000）
 
-Attack bonus
-= 攻击加成
-
 Defense bonus
 = 防御加成
 
@@ -73033,12 +73030,6 @@ Splat Bomb
 Burst Bomb
 = 快速炸弹
 
-Ability 1
-= 装备能力1
-
-Ability 2
-= 装备能力2
-
 Ability 3
 = 装备能力3
 
@@ -73212,6 +73203,90 @@ Save 9
 
 Save 10
 = 存档 10
+
+*.sav from %APPDATA%\Sword of the Stars - The Pit. Attributes, skills, health, psi points, food and points to spend. Close the game first.
+= %APPDATA%\Sword of the Stars - The Pit 中的 *.sav。属性、技能、生命值、灵能点数、食物和可用点数。请先关闭游戏。
+
+Game screen: attributes, skills, health, psi points, food and points to spend
+= 游戏界面：属性、技能、生命值、灵能点数、食物和可用点数
+
+Lex
+= 莱克斯
+
+Book
+= 书
+
+Arena
+= 竞技场
+
+Times defeated
+= 战败次数
+
+Words spelled
+= 拼出的单词
+
+Letters used
+= 使用的字母
+
+*.bwa from C:\ProgramData\PopCap Games. Health, unlocked extras and play statistics. Close the game first.
+= C:\ProgramData\PopCap Games 中的 *.bwa。生命值、已解锁的额外内容和游戏统计。请先关闭游戏。
+
+Game screen: health, unlocked extras and play statistics
+= 游戏界面：生命值、已解锁的额外内容和游戏统计
+
+*.sgaA from Documents\AlephOne. Health, oxygen, weapons and ammunition. -1 means you don't have it. Close the game first.
+= Documents\AlephOne 中的 *.sgaA。生命值、氧气、武器和弹药。-1 表示你没有该物品。请先关闭游戏。
+
+Game screen: health, oxygen, weapons and ammunition
+= 游戏界面：生命值、氧气、武器和弹药
+
+Physical regeneration
+= 体力恢复
+
+Mental regeneration
+= 精神恢复
+
+hero<number>.pax from <install folder>\save. Health, attributes and skills. Close the game first.
+= <游戏安装文件夹>\save 中的 hero<number>.pax。生命值、属性和技能。请先关闭游戏。
+
+Game screen: health, attributes and skills
+= 游戏界面：生命值、属性和技能
+
+Garcia
+= 加西亚
+
+White gems
+= 白色宝石
+
+Red gems
+= 红色宝石
+
+AUTOSAVE0.sav from %USERPROFILE%\Saved Games\Shadows Of The Damned. Health, white and red gems and ammunition. Close the game first.
+= %USERPROFILE%\Saved Games\Shadows Of The Damned 中的 AUTOSAVE0.sav。生命值、白色和红色宝石和弹药。请先关闭游戏。
+
+Game screen: health, white and red gems and ammunition
+= 游戏界面：生命值、白色和红色宝石和弹药
+
+*.PetroglyphEaWSave, *.PetroglyphFoCSave from %USERPROFILE%\Saved Games\Petroglyph. The money of every faction. Close the game first.
+= %USERPROFILE%\Saved Games\Petroglyph 中的 *.PetroglyphEaWSave, *.PetroglyphFoCSave。每个阵营的金钱。请先关闭游戏。
+
+Game screen: the money of every faction
+= 游戏界面：每个阵营的金钱
+
+*.sav from Documents\Command and Conquer Generals Data\Save. The general's experience and the difficulty. Close the game first.
+= Documents\Command and Conquer Generals Data\Save 中的 *.sav。将军的经验和难度。请先关闭游戏。
+
+Game screen: the general's experience and the difficulty
+= 游戏界面：将军的经验和难度
+
+Dinars
+= 第纳尔
+
+Parchment
+= 羊皮纸
+
+Chalices
+= 圣杯
 
 Chapter 6
 = 第 6 章
@@ -73485,6 +73560,468 @@ Game screen: the Force points earned so far
 
 Game screen: the rank and how much of the game is finished
 = 游戏界面： 等级和游戏完成度
+
+<Steam id>.sav from %LOCALAPPDATA%\\Hatred\\Saved\\SaveGames. The survival score and perks. Close the game first.
+= %LOCALAPPDATA%\Hatred\Saved\SaveGames 中的 <Steam id>.sav。生存分数和特长。请先关闭游戏。
+
+A .json file from %APPDATA%\\Promotion Software GmbH\\EMERGENCY 5\\local\\campaign, also used by Emergency 2016, 2017 and 20. The score of the saved mission. Close the game first.
+= %APPDATA%\Promotion Software GmbH\EMERGENCY 5\local\campaign 中的 .json 文件，Emergency 2016、2017 和 20 也使用它。已保存任务的分数。请先关闭游戏。
+
+Autocracy
+= 专制
+
+Brawler slots
+= 斗士栏位
+
+Bureaucracy
+= 官僚主义
+
+Game screen for Emergency 5, 2016, 2017 and 20: the score of a saved mission
+= Emergency 5、2016、2017 和 20 的游戏界面：已保存任务的分数
+
+Game screen: bureaucracy, autocracy, independence and humanism
+= 游戏界面：官僚主义、专制、独立和人道主义
+
+Game screen: experience, orbs, depth, deaths and time played of each profile
+= 游戏界面：每个档案的经验、能量球、深度、死亡次数和游戏时间
+
+Game screen: kills, deaths, best combo and play time
+= 游戏界面：击杀、死亡、最高连击和游戏时间
+
+Game screen: player level, games played, MVP awards and brawler slots
+= 游戏界面：玩家等级、游戏场数、MVP 次数和斗士栏位
+
+Game screen: seeds
+= 游戏界面：种子
+
+Game screen: souls and the times the game was finished
+= 游戏界面：灵魂和通关次数
+
+Game screen: the difficulty of each slot and the best score, grade and time of every level
+= 游戏界面：每个存档位的难度，以及每一关的最高分、评级和时间
+
+Game screen: the score of every finished mission of Emergency 3 and Emergency 4
+= 游戏界面：Emergency 3 和 Emergency 4 中每个已完成任务的分数
+
+Game screen: the survival score and the two survival perks
+= 游戏界面：生存分数和两个生存特长
+
+Game screen: the veterancy of the squads kept between campaign missions
+= 游戏界面：战役任务之间保留的小队的老练度
+
+Humanism
+= 人道主义
+
+Independence
+= 独立
+
+Knight
+= 骑士
+
+MVP awards
+= MVP 次数
+
+Max depth
+= 最大深度
+
+Perk 1
+= 特长 1
+
+Perk 2
+= 特长 2
+
+RuinerSaveSlot.sav from %LOCALAPPDATA%\\Ruiner\\Saved\\SaveGames. Kills, deaths and combos. Close the game first.
+= %LOCALAPPDATA%\Ruiner\Saved\SaveGames 中的 RuinerSaveSlot.sav。击杀、死亡和连击。请先关闭游戏。
+
+SaveSlot_<n>.sav from %LOCALAPPDATA%\\Gigantosaurus\\Saved\\SaveGames. Seeds. Close the game first.
+= %LOCALAPPDATA%\Gigantosaurus\Saved\SaveGames 中的 SaveSlot_<n>.sav。种子。请先关闭游戏。
+
+The SaveData file of the game. Player level, games played and MVP awards. Close the game first.
+= 游戏的 SaveData 文件。玩家等级、游戏场数和 MVP 次数。请先关闭游戏。
+
+The game's save folder
+= 游戏的存档文件夹
+
+The savegames file from %USERPROFILE%\\AppData\\LocalLow\\SixthVowel\\ElementSpace. Your standing in the four values. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\SixthVowel\ElementSpace 中的 savegames 文件。你在四项数值上的情况。请先关闭游戏。
+
+campaignprogress.xml from the Data\\Save folder of the game. The score of every finished mission in Emergency 3 and Emergency 4. Close the game first.
+= 游戏 Data\Save 文件夹中的 campaignprogress.xml。Emergency 3 和 Emergency 4 中每个已完成任务的分数。请先关闭游戏。
+
+darkstar_<n>.sav from %LOCALAPPDATA%\\blackstar_uproject\\Saved\\SaveGames. Souls and the times the game was finished. Close the game first.
+= %LOCALAPPDATA%\blackstar_uproject\Saved\SaveGames 中的 darkstar_<n>.sav。灵魂和通关次数。请先关闭游戏。
+
+gamesave from Steam\\userdata\\<your id>\\1244950\\remote. The difficulty of each slot and the best score, grade and time of every level. Close the game first.
+= Steam\userdata\<your id>\1244950\remote 中的 gamesave。每个存档位的难度，以及每一关的最高分、评级和时间。请先关闭游戏。
+
+persistent_squads.lua from Documents\\My Games\\Company of Heroes\\Savegames. The veterancy of the squads you keep between campaign missions. Close the game first.
+= Documents\My Games\Company of Heroes\Savegames 中的 persistent_squads.lua。战役任务之间保留的小队的老练度。请先关闭游戏。
+
+session.xml from Documents\\My Games\\SteamWorld Dig. Experience, orbs, depth, deaths and time played of each profile. Close the game first.
+= Documents\My Games\SteamWorld Dig 中的 session.xml。每个档案的经验、能量球、深度、死亡次数和游戏时间。请先关闭游戏。
+
+Veterancy
+= 老兵等级
+
+Squad 1
+= 小队 1
+
+Squad 2
+= 小队 2
+
+Squad 3
+= 小队 3
+
+Spirit stones
+= 灵石
+
+Max mood
+= 心情上限
+
+Comprehension
+= 悟性
+
+The .cache files of a save, in %USERPROFILE%\AppData\LocalLow\guigugame\guigubahuang\Steam\CacheData. Open them one at a time: the screen shows on the one that holds the characters. Your cultivator is the first of them. Close the game first.
+= 存档的 .cache 文件位于 %USERPROFILE%\AppData\LocalLow\guigugame\guigubahuang\Steam\CacheData。请逐个打开：在保存角色的那个文件上会显示此界面。你的修士是其中第一个。请先关闭游戏。
+
+<name>.cache (several per save; the one with the characters)
+= <名称>.cache（每个存档有多个；选保存角色的那个）
+
+Game screen: spirit stones, health, energy and mood with their maximums, attack, defence, luck, comprehension, charm and reputation of your cultivator
+= 游戏界面：灵石、生命、精力和心情及其上限，你的修士的攻击、防御、气运、悟性、魅力和声望
+
+Extra 1
+= 额外内容 1
+
+Extra 2
+= 额外内容 2
+
+Extra 3
+= 额外内容 3
+
+Extra 4
+= 额外内容 4
+
+Extra 5
+= 额外内容 5
+
+Extra 6
+= 额外内容 6
+
+Extra 7
+= 额外内容 7
+
+Extra 8
+= 额外内容 8
+
+Extra 9
+= 额外内容 9
+
+Extra 10
+= 额外内容 10
+
+Extra 11
+= 额外内容 11
+
+Extra 12
+= 额外内容 12
+
+Extra 13
+= 额外内容 13
+
+Extra 14
+= 额外内容 14
+
+Extra 15
+= 额外内容 15
+
+Extra 16
+= 额外内容 16
+
+Extra 17
+= 额外内容 17
+
+Extra 18
+= 额外内容 18
+
+Extra 19
+= 额外内容 19
+
+Extra 20
+= 额外内容 20
+
+Extra 21
+= 额外内容 21
+
+Extra 22
+= 额外内容 22
+
+Extra 23
+= 额外内容 23
+
+Extra 24
+= 额外内容 24
+
+Extra 25
+= 额外内容 25
+
+SHReK the THiRD.s3b from Activision\SHReK the THiRD. Dinars, parchment, chalices, costumes and unlocked extras. Close the game first.
+= Activision\SHReK the THiRD 中的 SHReK the THiRD.s3b。第纳尔、羊皮纸、圣杯、服装和已解锁的额外内容。请先关闭游戏。
+
+Game screen: dinars, parchment, chalices, costumes and unlocked extras
+= 游戏界面：第纳尔、羊皮纸、圣杯、服装和已解锁的额外内容
+
+*.sav from <install folder>. Score and continues. Close the game first.
+= <游戏安装文件夹> 中的 *.sav。得分和继续次数。请先关闭游戏。
+
+Game screen: score and continues
+= 游戏界面：得分和继续次数
+
+Minutes left
+= 剩余分钟
+
+PRINCE.SAV from <install folder>. The minutes left in every save. Close the game first.
+= <游戏安装文件夹> 中的 PRINCE.SAV。每个存档的剩余分钟数。请先关闭游戏。
+
+Game screen: the minutes left in every save
+= 游戏界面：每个存档的剩余分钟数
+
+Gangsta Bang
+= Gangsta Bang
+
+Heist Almighty
+= Heist Almighty
+
+Mandarin Mayhem
+= Mandarin Mayhem
+
+Tequila Slammer
+= Tequila Slammer
+
+Bent Cop Blues
+= Bent Cop Blues
+
+Rasta Blasta
+= Rasta Blasta
+
+PLAYER_A.DAT from <install folder>. The scores and open episodes of every player. -1 means that the episode isn't open yet. Close the game first.
+= <游戏安装文件夹> 中的 PLAYER_A.DAT。每位玩家的得分和已开放的章节。-1 表示该章节尚未开放。请先关闭游戏。
+
+Game screen: the scores and open episodes of every player
+= 游戏界面：每位玩家的得分和已开放的章节
+
+Trails
+= 征途
+
+First Edition trail
+= 初版征途
+
+Warchest trail
+= Warchest 征途
+
+crusader.cfg from Documents\Stronghold Crusader. The missions won in both trails. Close the game first.
+= Documents\Stronghold Crusader 中的 crusader.cfg。两条征途中已获胜的任务。请先关闭游戏。
+
+SAVEVARS.DAT from <install folder>\SAVE<n>. Attributes. Close the game first.
+= <游戏安装文件夹>\SAVE<n> 中的 SAVEVARS.DAT。属性。请先关闭游戏。
+
+Game screen: attributes
+= 游戏界面：属性
+
+Level 18
+= 关卡 18
+
+Level 19
+= 关卡 19
+
+Level 20
+= 关卡 20
+
+Won levels
+= 已获胜的关卡
+
+saveinfo-0 from the game's save folder. Open levels and won levels. Close the game first.
+= 游戏存档文件夹中的 saveinfo-0。已开放的关卡和已获胜的关卡。请先关闭游戏。
+
+Game screen: open levels and won levels
+= 游戏界面：已开放的关卡和已获胜的关卡
+
+The Shattered Kingdom
+= The Shattered Kingdom
+
+The Peasants Rebellion
+= The Peasants Rebellion
+
+Other campaigns
+= 其他战役
+
+Campaigns.dat from <install folder>\Saves. The open missions of both campaigns. Close the game first.
+= <游戏安装文件夹>\Saves 中的 Campaigns.dat。两个战役中已开放的任务。请先关闭游戏。
+
+Game screen: the open missions of both campaigns
+= 游戏界面：两个战役中已开放的任务
+
+Last open mission
+= 最后一个已开放的任务
+
+*.uvx from <install folder>\SAVES. The last open mission. Close the game first.
+= <游戏安装文件夹>\SAVES 中的 *.uvx。最后一个已开放的任务。请先关闭游戏。
+
+Game screen: the last open mission
+= 游戏界面：最后一个已开放的任务
+
+Database.tdb from <install folder>. Open levels. Close the game first.
+= <游戏安装文件夹> 中的 Database.tdb。已开放的关卡。请先关闭游戏。
+
+Game screen: open levels
+= 游戏界面：已开放的关卡
+
+userdata.ngh from <install folder>. The state and rating of every episode. Close the game first.
+= <游戏安装文件夹> 中的 userdata.ngh。每一集的状态和评分。请先关闭游戏。
+
+Game screen: the state and rating of every episode
+= 游戏界面：每一集的状态和评分
+
+persistentdata.bin from %APPDATA%\Sonic3AIR. Lives, continues and emeralds. Close the game first.
+= %APPDATA%\Sonic3AIR 中的 persistentdata.bin。生命数、继续次数和绿宝石。请先关闭游戏。
+
+Game screen: lives, continues and emeralds
+= 游戏界面：生命数、继续次数和绿宝石
+
+srb2sav<n>.ssg from %USERPROFILE%\SRB2. Lives, score and continues. Close the game first.
+= %USERPROFILE%\SRB2 中的 srb2sav<n>.ssg。生命数、得分和继续次数。请先关闭游戏。
+
+Game screen: lives, score and continues
+= 游戏界面：生命数、得分和继续次数
+
+Challenges won
+= 完成的挑战
+
+PlayerData.ttd from AppData\LocalLow\Tiny Forge Gaming\Tiny Tactics. The points, lives and challenges of every level. Close the game first.
+= AppData\LocalLow\Tiny Forge Gaming\Tiny Tactics 中的 PlayerData.ttd。每一关的点数、生命和挑战。请先关闭游戏。
+
+Game screen: the points, lives and challenges of every level
+= 游戏界面：每一关的点数、生命和挑战
+
+Purple essence
+= 紫色精华
+
+Shadow silk
+= 暗影丝绸
+
+Blood orbs
+= 血球
+
+Blood stones
+= 血石
+
+Echoes of Grandeur
+= 辉煌回响
+
+Runs completed
+= 完成的轮数
+
+Quest level
+= 任务等级
+
+Common runes
+= 普通符文
+
+Cooldown reduction
+= 冷却缩减
+
+Projectile size
+= 投射物大小
+
+Projectile speed
+= 投射物速度
+
+Life regeneration
+= 生命恢复
+
+Resource income
+= 资源收入
+
+Experience gain
+= 经验获取
+
+Uncommon runes
+= 罕见符文
+
+Rare runes
+= 稀有符文
+
+Legendary runes
+= 传奇符文
+
+prefs.dat from AppData\LocalLow. Currencies and rune levels. Close the game first.
+= AppData\LocalLow 中的 prefs.dat。货币和符文等级。请先关闭游戏。
+
+Game screen: currencies and rune levels
+= 游戏界面：货币和符文等级
+
+Hoplite
+= 重装步兵
+
+Ichor
+= 灵液
+
+Battle spirits
+= 战魂
+
+gamedataFinal from AppData\LocalLow. Coins, ichor, battle spirits, points to spend and attributes. Close the game first.
+= AppData\LocalLow 中的 gamedataFinal。金币、灵液、战魂、可用点数和属性。请先关闭游戏。
+
+Game screen: coins, ichor, battle spirits, points to spend and attributes
+= 游戏界面：金币、灵液、战魂、可用点数和属性
+
+The backup memory of a Saturn emulator (*.bkr, *.srm). The HP, MP and experience of the party. Close the game first.
+= 土星模拟器的备份存储（*.bkr、*.srm）。队伍的生命、MP 和经验。请先关闭游戏。
+
+Game screen: the HP, MP and experience of the party
+= 游戏界面：队伍的生命、MP 和经验
+
+Weapons and ammunition
+= 武器和弹药
+
+The decrypted save from Checkpoint, JKSM or GodMode9, or Citra's sdmc folder. Weapons, ammunition, items and medical supplies. -1 means you don't have it. Close the game first.
+= 通过 Checkpoint、JKSM 或 GodMode9 导出的已解密存档，或 Citra 的 sdmc 文件夹。武器、弹药、物品和医疗用品。-1 表示你没有该物品。请先关闭游戏。
+
+Game screen: weapons, ammunition, items and medical supplies
+= 游戏界面：武器、弹药、物品和医疗用品
+
+Supply 1
+= 医疗用品 1
+
+Supply 2
+= 医疗用品 2
+
+Supply 3
+= 医疗用品 3
+
+Supply 4
+= 医疗用品 4
+
+Supply 5
+= 医疗用品 5
+
+Supply 6
+= 医疗用品 6
+
+Supply 7
+= 医疗用品 7
+
+Supply 8
+= 医疗用品 8
+
+Supply 9
+= 医疗用品 9
+
+Supply 10
+= 医疗用品 10
+
+%APPDATA%\\Sword of the Stars - The Pit
+= %APPDATA%\Sword of the Stars - The Pit
 
 Airlines
 = 航空公司

@@ -70460,10 +70460,10 @@ Tower stats
 = Параметры башен
 
 Ability 1
-= Способность 1
+= Эффект 1
 
 Ability 2
-= Способность 2
+= Эффект 2
 
 Casting rate
 = Скорость чтения заклинаний
@@ -72790,9 +72790,6 @@ Leaflets
 switchini.txt (title id 0100B4D012490000)
 = switchini.txt (ID игры 0100B4D012490000)
 
-Attack bonus
-= Бонус атаки
-
 Defense bonus
 = Бонус защиты
 
@@ -73036,12 +73033,6 @@ Splat Bomb
 Burst Bomb
 = Разрывная бомба
 
-Ability 1
-= Эффект 1
-
-Ability 2
-= Эффект 2
-
 Ability 3
 = Эффект 3
 
@@ -73215,6 +73206,90 @@ Save 9
 
 Save 10
 = Сохранение 10
+
+*.sav from %APPDATA%\Sword of the Stars - The Pit. Attributes, skills, health, psi points, food and points to spend. Close the game first.
+= *.sav из %APPDATA%\Sword of the Stars - The Pit. Атрибуты, навыки, здоровье, очки пси, еда и нераспределённые очки. Сначала закройте игру.
+
+Game screen: attributes, skills, health, psi points, food and points to spend
+= Экран игры: атрибуты, навыки, здоровье, очки пси, еда и нераспределённые очки
+
+Lex
+= Лекс
+
+Book
+= Книга
+
+Arena
+= Арена
+
+Times defeated
+= Поражения
+
+Words spelled
+= Составлено слов
+
+Letters used
+= Использовано букв
+
+*.bwa from C:\ProgramData\PopCap Games. Health, unlocked extras and play statistics. Close the game first.
+= *.bwa из C:\ProgramData\PopCap Games. Здоровье, открытые бонусы и статистика игры. Сначала закройте игру.
+
+Game screen: health, unlocked extras and play statistics
+= Экран игры: здоровье, открытые бонусы и статистика игры
+
+*.sgaA from Documents\AlephOne. Health, oxygen, weapons and ammunition. -1 means you don't have it. Close the game first.
+= *.sgaA из Documents\AlephOne. Здоровье, кислород, оружие и боеприпасы. -1 означает, что этого у вас нет. Сначала закройте игру.
+
+Game screen: health, oxygen, weapons and ammunition
+= Экран игры: здоровье, кислород, оружие и боеприпасы
+
+Physical regeneration
+= Физическая регенерация
+
+Mental regeneration
+= Ментальная регенерация
+
+hero<number>.pax from <install folder>\save. Health, attributes and skills. Close the game first.
+= hero<number>.pax из <папка игры>\save. Здоровье, атрибуты и навыки. Сначала закройте игру.
+
+Game screen: health, attributes and skills
+= Экран игры: здоровье, атрибуты и навыки
+
+Garcia
+= Гарсия
+
+White gems
+= Белые самоцветы
+
+Red gems
+= Красные самоцветы
+
+AUTOSAVE0.sav from %USERPROFILE%\Saved Games\Shadows Of The Damned. Health, white and red gems and ammunition. Close the game first.
+= AUTOSAVE0.sav из %USERPROFILE%\Saved Games\Shadows Of The Damned. Здоровье, белые и красные самоцветы и боеприпасы. Сначала закройте игру.
+
+Game screen: health, white and red gems and ammunition
+= Экран игры: здоровье, белые и красные самоцветы и боеприпасы
+
+*.PetroglyphEaWSave, *.PetroglyphFoCSave from %USERPROFILE%\Saved Games\Petroglyph. The money of every faction. Close the game first.
+= *.PetroglyphEaWSave, *.PetroglyphFoCSave из %USERPROFILE%\Saved Games\Petroglyph. Деньги каждой фракции. Сначала закройте игру.
+
+Game screen: the money of every faction
+= Экран игры: деньги каждой фракции
+
+*.sav from Documents\Command and Conquer Generals Data\Save. The general's experience and the difficulty. Close the game first.
+= *.sav из Documents\Command and Conquer Generals Data\Save. Опыт генерала и сложность. Сначала закройте игру.
+
+Game screen: the general's experience and the difficulty
+= Экран игры: опыт генерала и сложность
+
+Dinars
+= Динары
+
+Parchment
+= Пергамент
+
+Chalices
+= Кубки
 
 Chapter 6
 = Глава 6
@@ -73488,6 +73563,468 @@ Game screen: the Force points earned so far
 
 Game screen: the rank and how much of the game is finished
 = Экран игры: ранг и насколько пройдена игра
+
+<Steam id>.sav from %LOCALAPPDATA%\\Hatred\\Saved\\SaveGames. The survival score and perks. Close the game first.
+= <Steam id>.sav из %LOCALAPPDATA%\Hatred\Saved\SaveGames. Счёт выживания и перки. Сначала закройте игру.
+
+A .json file from %APPDATA%\\Promotion Software GmbH\\EMERGENCY 5\\local\\campaign, also used by Emergency 2016, 2017 and 20. The score of the saved mission. Close the game first.
+= Файл .json из %APPDATA%\Promotion Software GmbH\EMERGENCY 5\local\campaign, им пользуются и Emergency 2016, 2017 и 20. Счёт сохранённой миссии. Сначала закройте игру.
+
+Autocracy
+= Автократия
+
+Brawler slots
+= Ячейки бойцов
+
+Bureaucracy
+= Бюрократия
+
+Game screen for Emergency 5, 2016, 2017 and 20: the score of a saved mission
+= Экран игры для Emergency 5, 2016, 2017 и 20: счёт сохранённой миссии
+
+Game screen: bureaucracy, autocracy, independence and humanism
+= Экран игры: бюрократия, автократия, независимость и гуманизм
+
+Game screen: experience, orbs, depth, deaths and time played of each profile
+= Экран игры: опыт, сферы, глубина, смерти и время игры каждого профиля
+
+Game screen: kills, deaths, best combo and play time
+= Экран игры: убийства, смерти, лучшее комбо и время игры
+
+Game screen: player level, games played, MVP awards and brawler slots
+= Экран игры: уровень игрока, сыгранные матчи, награды MVP и ячейки бойцов
+
+Game screen: seeds
+= Экран игры: семена
+
+Game screen: souls and the times the game was finished
+= Экран игры: души и сколько раз пройдена игра
+
+Game screen: the difficulty of each slot and the best score, grade and time of every level
+= Экран игры: сложность каждой ячейки и лучший счёт, оценка и время каждого уровня
+
+Game screen: the score of every finished mission of Emergency 3 and Emergency 4
+= Экран игры: счёт каждой пройденной миссии Emergency 3 и Emergency 4
+
+Game screen: the survival score and the two survival perks
+= Экран игры: счёт выживания и два перка выживания
+
+Game screen: the veterancy of the squads kept between campaign missions
+= Экран игры: ветеранство отрядов, которые остаются между миссиями кампании
+
+Humanism
+= Гуманизм
+
+Independence
+= Независимость
+
+Knight
+= Рыцарь
+
+MVP awards
+= Награды MVP
+
+Max depth
+= Максимальная глубина
+
+Perk 1
+= Перк 1
+
+Perk 2
+= Перк 2
+
+RuinerSaveSlot.sav from %LOCALAPPDATA%\\Ruiner\\Saved\\SaveGames. Kills, deaths and combos. Close the game first.
+= RuinerSaveSlot.sav из %LOCALAPPDATA%\Ruiner\Saved\SaveGames. Убийства, смерти и комбо. Сначала закройте игру.
+
+SaveSlot_<n>.sav from %LOCALAPPDATA%\\Gigantosaurus\\Saved\\SaveGames. Seeds. Close the game first.
+= SaveSlot_<n>.sav из %LOCALAPPDATA%\Gigantosaurus\Saved\SaveGames. Семена. Сначала закройте игру.
+
+The SaveData file of the game. Player level, games played and MVP awards. Close the game first.
+= Файл SaveData из игры. Уровень игрока, сыгранные матчи и награды MVP. Сначала закройте игру.
+
+The game's save folder
+= Папка сохранений игры
+
+The savegames file from %USERPROFILE%\\AppData\\LocalLow\\SixthVowel\\ElementSpace. Your standing in the four values. Close the game first.
+= Файл savegames из %USERPROFILE%\AppData\LocalLow\SixthVowel\ElementSpace. Ваше положение по четырём значениям. Сначала закройте игру.
+
+campaignprogress.xml from the Data\\Save folder of the game. The score of every finished mission in Emergency 3 and Emergency 4. Close the game first.
+= campaignprogress.xml из папки Data\Save игры. Счёт каждой пройденной миссии Emergency 3 и Emergency 4. Сначала закройте игру.
+
+darkstar_<n>.sav from %LOCALAPPDATA%\\blackstar_uproject\\Saved\\SaveGames. Souls and the times the game was finished. Close the game first.
+= darkstar_<n>.sav из %LOCALAPPDATA%\blackstar_uproject\Saved\SaveGames. Души и сколько раз пройдена игра. Сначала закройте игру.
+
+gamesave from Steam\\userdata\\<your id>\\1244950\\remote. The difficulty of each slot and the best score, grade and time of every level. Close the game first.
+= gamesave из Steam\userdata\<your id>\1244950\remote. Сложность каждой ячейки и лучший счёт, оценка и время каждого уровня. Сначала закройте игру.
+
+persistent_squads.lua from Documents\\My Games\\Company of Heroes\\Savegames. The veterancy of the squads you keep between campaign missions. Close the game first.
+= persistent_squads.lua из Documents\My Games\Company of Heroes\Savegames. Ветеранство отрядов, которые остаются между миссиями кампании. Сначала закройте игру.
+
+session.xml from Documents\\My Games\\SteamWorld Dig. Experience, orbs, depth, deaths and time played of each profile. Close the game first.
+= session.xml из Documents\My Games\SteamWorld Dig. Опыт, сферы, глубина, смерти и время игры каждого профиля. Сначала закройте игру.
+
+Veterancy
+= Ветеранство
+
+Squad 1
+= Отряд 1
+
+Squad 2
+= Отряд 2
+
+Squad 3
+= Отряд 3
+
+Spirit stones
+= Духовные камни
+
+Max mood
+= Макс. настроение
+
+Comprehension
+= Понимание
+
+The .cache files of a save, in %USERPROFILE%\AppData\LocalLow\guigugame\guigubahuang\Steam\CacheData. Open them one at a time: the screen shows on the one that holds the characters. Your cultivator is the first of them. Close the game first.
+= Файлы .cache сохранения лежат в %USERPROFILE%\AppData\LocalLow\guigugame\guigubahuang\Steam\CacheData. Открывайте их по одному: экран появится на том, где хранятся персонажи. Ваш культиватор — первый из них. Сначала закройте игру.
+
+<name>.cache (several per save; the one with the characters)
+= <имя>.cache (несколько на сохранение; нужен тот, где персонажи)
+
+Game screen: spirit stones, health, energy and mood with their maximums, attack, defence, luck, comprehension, charm and reputation of your cultivator
+= Экран игры: духовные камни, здоровье, энергия и настроение с их максимумами, атака, защита, удача, понимание, обаяние и репутация вашего культиватора
+
+Extra 1
+= Бонус 1
+
+Extra 2
+= Бонус 2
+
+Extra 3
+= Бонус 3
+
+Extra 4
+= Бонус 4
+
+Extra 5
+= Бонус 5
+
+Extra 6
+= Бонус 6
+
+Extra 7
+= Бонус 7
+
+Extra 8
+= Бонус 8
+
+Extra 9
+= Бонус 9
+
+Extra 10
+= Бонус 10
+
+Extra 11
+= Бонус 11
+
+Extra 12
+= Бонус 12
+
+Extra 13
+= Бонус 13
+
+Extra 14
+= Бонус 14
+
+Extra 15
+= Бонус 15
+
+Extra 16
+= Бонус 16
+
+Extra 17
+= Бонус 17
+
+Extra 18
+= Бонус 18
+
+Extra 19
+= Бонус 19
+
+Extra 20
+= Бонус 20
+
+Extra 21
+= Бонус 21
+
+Extra 22
+= Бонус 22
+
+Extra 23
+= Бонус 23
+
+Extra 24
+= Бонус 24
+
+Extra 25
+= Бонус 25
+
+SHReK the THiRD.s3b from Activision\SHReK the THiRD. Dinars, parchment, chalices, costumes and unlocked extras. Close the game first.
+= SHReK the THiRD.s3b из Activision\SHReK the THiRD. Динары, пергамент, кубки, костюмы и открытые бонусы. Сначала закройте игру.
+
+Game screen: dinars, parchment, chalices, costumes and unlocked extras
+= Экран игры: динары, пергамент, кубки, костюмы и открытые бонусы
+
+*.sav from <install folder>. Score and continues. Close the game first.
+= *.sav из <папка игры>. Счёт и продолжения. Сначала закройте игру.
+
+Game screen: score and continues
+= Экран игры: счёт и продолжения
+
+Minutes left
+= Осталось минут
+
+PRINCE.SAV from <install folder>. The minutes left in every save. Close the game first.
+= PRINCE.SAV из <папка игры>. Оставшиеся минуты в каждом сохранении. Сначала закройте игру.
+
+Game screen: the minutes left in every save
+= Экран игры: оставшиеся минуты в каждом сохранении
+
+Gangsta Bang
+= Gangsta Bang
+
+Heist Almighty
+= Heist Almighty
+
+Mandarin Mayhem
+= Mandarin Mayhem
+
+Tequila Slammer
+= Tequila Slammer
+
+Bent Cop Blues
+= Bent Cop Blues
+
+Rasta Blasta
+= Rasta Blasta
+
+PLAYER_A.DAT from <install folder>. The scores and open episodes of every player. -1 means that the episode isn't open yet. Close the game first.
+= PLAYER_A.DAT из <папка игры>. Счёт и открытые эпизоды каждого игрока. -1 означает, что эпизод ещё не открыт. Сначала закройте игру.
+
+Game screen: the scores and open episodes of every player
+= Экран игры: счёт и открытые эпизоды каждого игрока
+
+Trails
+= Тропы
+
+First Edition trail
+= Тропа первого издания
+
+Warchest trail
+= Тропа Warchest
+
+crusader.cfg from Documents\Stronghold Crusader. The missions won in both trails. Close the game first.
+= crusader.cfg из Documents\Stronghold Crusader. Выигранные миссии обеих троп. Сначала закройте игру.
+
+SAVEVARS.DAT from <install folder>\SAVE<n>. Attributes. Close the game first.
+= SAVEVARS.DAT из <папка игры>\SAVE<n>. Атрибуты. Сначала закройте игру.
+
+Game screen: attributes
+= Экран игры: атрибуты
+
+Level 18
+= Уровень 18
+
+Level 19
+= Уровень 19
+
+Level 20
+= Уровень 20
+
+Won levels
+= Пройденные уровни
+
+saveinfo-0 from the game's save folder. Open levels and won levels. Close the game first.
+= saveinfo-0 из папки сохранений игры. Открытые уровни и пройденные уровни. Сначала закройте игру.
+
+Game screen: open levels and won levels
+= Экран игры: открытые уровни и пройденные уровни
+
+The Shattered Kingdom
+= The Shattered Kingdom
+
+The Peasants Rebellion
+= The Peasants Rebellion
+
+Other campaigns
+= Другие кампании
+
+Campaigns.dat from <install folder>\Saves. The open missions of both campaigns. Close the game first.
+= Campaigns.dat из <папка игры>\Saves. Открытые миссии обеих кампаний. Сначала закройте игру.
+
+Game screen: the open missions of both campaigns
+= Экран игры: открытые миссии обеих кампаний
+
+Last open mission
+= Последняя открытая миссия
+
+*.uvx from <install folder>\SAVES. The last open mission. Close the game first.
+= *.uvx из <папка игры>\SAVES. Последняя открытая миссия. Сначала закройте игру.
+
+Game screen: the last open mission
+= Экран игры: последняя открытая миссия
+
+Database.tdb from <install folder>. Open levels. Close the game first.
+= Database.tdb из <папка игры>. Открытые уровни. Сначала закройте игру.
+
+Game screen: open levels
+= Экран игры: открытые уровни
+
+userdata.ngh from <install folder>. The state and rating of every episode. Close the game first.
+= userdata.ngh из <папка игры>. Состояние и рейтинг каждого эпизода. Сначала закройте игру.
+
+Game screen: the state and rating of every episode
+= Экран игры: состояние и рейтинг каждого эпизода
+
+persistentdata.bin from %APPDATA%\Sonic3AIR. Lives, continues and emeralds. Close the game first.
+= persistentdata.bin из %APPDATA%\Sonic3AIR. Жизни, продолжения и изумруды. Сначала закройте игру.
+
+Game screen: lives, continues and emeralds
+= Экран игры: жизни, продолжения и изумруды
+
+srb2sav<n>.ssg from %USERPROFILE%\SRB2. Lives, score and continues. Close the game first.
+= srb2sav<n>.ssg из %USERPROFILE%\SRB2. Жизни, счёт и продолжения. Сначала закройте игру.
+
+Game screen: lives, score and continues
+= Экран игры: жизни, счёт и продолжения
+
+Challenges won
+= Пройденные испытания
+
+PlayerData.ttd from AppData\LocalLow\Tiny Forge Gaming\Tiny Tactics. The points, lives and challenges of every level. Close the game first.
+= PlayerData.ttd из AppData\LocalLow\Tiny Forge Gaming\Tiny Tactics. Очки, жизни и испытания каждого уровня. Сначала закройте игру.
+
+Game screen: the points, lives and challenges of every level
+= Экран игры: очки, жизни и испытания каждого уровня
+
+Purple essence
+= Пурпурная эссенция
+
+Shadow silk
+= Теневой шёлк
+
+Blood orbs
+= Кровавые сферы
+
+Blood stones
+= Кровавые камни
+
+Echoes of Grandeur
+= Отголоски величия
+
+Runs completed
+= Завершённые забеги
+
+Quest level
+= Уровень заданий
+
+Common runes
+= Обычные руны
+
+Cooldown reduction
+= Сокращение перезарядки
+
+Projectile size
+= Размер снарядов
+
+Projectile speed
+= Скорость снарядов
+
+Life regeneration
+= Восстановление здоровья
+
+Resource income
+= Доход ресурсов
+
+Experience gain
+= Получаемый опыт
+
+Uncommon runes
+= Необычные руны
+
+Rare runes
+= Редкие руны
+
+Legendary runes
+= Легендарные руны
+
+prefs.dat from AppData\LocalLow. Currencies and rune levels. Close the game first.
+= prefs.dat из AppData\LocalLow. Валюты и уровни рун. Сначала закройте игру.
+
+Game screen: currencies and rune levels
+= Экран игры: валюты и уровни рун
+
+Hoplite
+= Гоплит
+
+Ichor
+= Ихор
+
+Battle spirits
+= Духи битвы
+
+gamedataFinal from AppData\LocalLow. Coins, ichor, battle spirits, points to spend and attributes. Close the game first.
+= gamedataFinal из AppData\LocalLow. Монеты, ихор, духи битвы, нераспределённые очки и атрибуты. Сначала закройте игру.
+
+Game screen: coins, ichor, battle spirits, points to spend and attributes
+= Экран игры: монеты, ихор, духи битвы, нераспределённые очки и атрибуты
+
+The backup memory of a Saturn emulator (*.bkr, *.srm). The HP, MP and experience of the party. Close the game first.
+= Резервная память эмулятора Saturn (*.bkr, *.srm). HP, MP и опыт отряда. Сначала закройте игру.
+
+Game screen: the HP, MP and experience of the party
+= Экран игры: HP, MP и опыт отряда
+
+Weapons and ammunition
+= Оружие и боеприпасы
+
+The decrypted save from Checkpoint, JKSM or GodMode9, or Citra's sdmc folder. Weapons, ammunition, items and medical supplies. -1 means you don't have it. Close the game first.
+= Расшифрованное сохранение из Checkpoint, JKSM или GodMode9, либо папка sdmc Citra. Оружие, боеприпасы, предметы и медикаменты. -1 означает, что этого у вас нет. Сначала закройте игру.
+
+Game screen: weapons, ammunition, items and medical supplies
+= Экран игры: оружие, боеприпасы, предметы и медикаменты
+
+Supply 1
+= Медикамент 1
+
+Supply 2
+= Медикамент 2
+
+Supply 3
+= Медикамент 3
+
+Supply 4
+= Медикамент 4
+
+Supply 5
+= Медикамент 5
+
+Supply 6
+= Медикамент 6
+
+Supply 7
+= Медикамент 7
+
+Supply 8
+= Медикамент 8
+
+Supply 9
+= Медикамент 9
+
+Supply 10
+= Медикамент 10
+
+%APPDATA%\\Sword of the Stars - The Pit
+= %APPDATA%\Sword of the Stars - The Pit
 
 Airlines
 = Авиакомпании
