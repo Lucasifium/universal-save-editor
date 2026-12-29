@@ -2548,7 +2548,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>GameCube</strong> (44)</summary>
+<summary><strong>GameCube</strong> (45)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2557,6 +2557,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Beyond Good & Evil | *Units*: units. |
 | Chibi-Robo! | *Chibi-Robo*: money, Happy Points, and battery. |
 | Dead to Rights | *Movies*: chapters, movies, and minigames. |
+| Donkey Konga | *Coins*: coins. |
 | FIFA Street | *Player*: SB Points and reputation. |
 | Final Fantasy Crystal Chronicles | *Characters*: gil, artifacts, materials, food, and designs. |
 | Fire Emblem: Path of Radiance | *Army* (GameCube `.gci` saves): each slot's funds, bonus experience and fixed level-ups, every character's level, experience, battle record, stat gains, weapon experience and equipment, and the convoy. |

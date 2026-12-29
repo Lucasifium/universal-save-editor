@@ -79644,3 +79644,6 @@ inventory.rage in the folder of a save (GAMES-AUTOSAVE, GAMES-RAGE_<number>)
 
 Game screen: the artifacts you have found, with money and upgrade levels shown
 = Tela do jogo: os artefatos encontrados; dinheiro e níveis de melhoria são exibidos
+
+A GameCube save (.gci). You can change coins.
+= Um save de GameCube (.gci). Dá para alterar: moedas.

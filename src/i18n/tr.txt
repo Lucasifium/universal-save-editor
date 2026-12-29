@@ -79642,3 +79642,6 @@ inventory.rage in the folder of a save (GAMES-AUTOSAVE, GAMES-RAGE_<number>)
 
 Game screen: the artifacts you have found, with money and upgrade levels shown
 = Oyun ekranı: bulunan eserler; para ve yükseltme seviyeleri gösterilir
+
+A GameCube save (.gci). You can change coins.
+= Bir GameCube kaydı (.gci). Değiştirilebilenler: jetonlar.

@@ -79641,3 +79641,6 @@ inventory.rage in the folder of a save (GAMES-AUTOSAVE, GAMES-RAGE_<number>)
 
 Game screen: the artifacts you have found, with money and upgrade levels shown
 = 游戏界面：已找到的神器；金钱和升级等级仅供查看
+
+A GameCube save (.gci). You can change coins.
+= GameCube 存档（.gci）。可以修改：硬币。

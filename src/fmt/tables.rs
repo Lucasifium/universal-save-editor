@@ -82,6 +82,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/dead_to_rights_gc.txt"),
     include_str!("tables/dead_to_rights_ps2.txt"),
     include_str!("tables/def_jam_vendetta.txt"),
+    include_str!("tables/donkey_konga.txt"),
     include_str!("tables/dragon_quest_5.txt"),
     include_str!("tables/duelists_of_the_roses.txt"),
     include_str!("tables/dynasty_warriors_3_xl.txt"),

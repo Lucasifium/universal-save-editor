@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- New game: Donkey Konga (GameCube) (coins).
 - New game: The Polar Express (GameCube) (coins and lives).
 - New game: Beyond Good & Evil (GameCube) (units).
 - New game: The Incredibles: Rise of the Underminer (GameCube) (the experience, super moves and upgrades of both heroes).

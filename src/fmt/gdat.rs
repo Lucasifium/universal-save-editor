@@ -46,7 +46,7 @@ pub const LAYOUTS: &[Layout] = &[
 
 /// Where GDAT and the player's values are.
 fn place(d: &[u8]) -> Option<(usize, usize)> {
-    let start = STARTS.into_iter().find(|s| d.get(*s..s + 8).is_some_and(|h| h == b"GDAT\0\0\0\x01"))?;
+    let start = STARTS.into_iter().find(|s| d.get(*s..s + 16).is_some_and(|h| h.starts_with(b"GDAT\0\0\0\x01")))?;
     let end = start.checked_add(be32(d, start + 8) as usize).filter(|e| *e <= d.len())?;
     let mut at = start + 16;
     while at + 12 <= end {
@@ -129,8 +129,9 @@ mod tests {
             if id == b"GQP" {
                 assert_eq!(be32(&out, start + MENU), 91);
             }
-            for end in (0..d.len()).step_by(97) {
-                let _ = l.parse(&d[..end]);
+            for end in (0..d.len()).step_by(97).chain(STARTS.into_iter().flat_map(|s| s..s + 40)) {
+                let _ = l.looks(&d[..end.min(d.len())]);
+                let _ = l.parse(&d[..end.min(d.len())]);
             }
         }
     }
