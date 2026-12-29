@@ -9,12 +9,14 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [universal-koei-tecmo-save-editor (where Dynasty Warriors 6 and Warriors Orochi Z keep their values, and the names of the officers and weapons)](https://github.com/Sanrenan/universal-koei-tecmo-save-editor) | DW3 Save Editor contributors | MIT |
 | [NBA 2K13 Roster Editor (where a player's height, positions, skills and ratings are in a roster)](https://github.com/Leftos/nba-2k13-roster-editor) | Lefteris Aslanoglou | Apache-2.0 |
 | [webfishing-save-editor (WEBFISHING lure, bait and clothing ids and names)](https://github.com/NotNite/webfishing-save-editor) | NotNite | MIT |
+| [OriginEdit (where Okami HD keeps each slot's money, praise, items and treasures, and its checksum)](https://github.com/Shintensu/OriginEdit) | Shintensu | MIT |
 | [Wortoles (Wartales save layout and item names)](https://github.com/geofmigliacci/wortoles) | Geoffrey Migliacci | MIT |
 | [fallout-shelter-save-editor (Fallout Shelter weapon, outfit, junk and recipe ids and names)](https://github.com/dneverson/fallout-shelter-save-editor) | dneverson | MIT |
 | [snowrunner-save-editor (SnowRunner map names and where garages, watchtowers and upgrades are kept)](https://github.com/randombits-dev/snowrunner-save-editor) | Matthew Nienow | MIT |
 | [SpaceHaven-Save-Editor (Space Haven item ids and names, and how much each storage holds)](https://github.com/xLPMG/SpaceHaven-Save-Editor) | xLPMG | GPL-3.0 |
 | [PCEdit (The Planet Crafter item ids and names)](https://github.com/Valkerran/PCEdit) | Valkerran | GPL-3.0 |
 | [Star Wars: Zero Company Save Editor (where the campaign values, gear, focus points and bonds are kept)](https://github.com/starmast/zero-company-save-editor) | Zero Company Save Editor contributors | MIT |
+| [ggse (the Tale of Immortal save key and what the character fields mean)](https://github.com/godcong/ggse) | godcong | MIT |
 | [bloons-td-5-vita (the Bloons TD 5 save checksum and byte shift)](https://github.com/reallootfury/bloons-td-5-vita) | Andy Nguyen | MIT |
 | [LastEpochBuilder (Last Epoch save and item layout notes; item, affix, unique and skill names and passive and skill tree shapes)](https://github.com/weksil/LastEpochBuilder) | Kirill Mamontov | MIT |
 | [le-save-editor (Last Epoch item layout and test vectors)](https://github.com/IgorBabayan/le-save-editor) | Igor Babayan | MIT |

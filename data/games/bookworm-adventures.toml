@@ -1,0 +1,38 @@
+name = "Bookworm Adventures"
+tab = "Lex"
+accent = [120, 150, 80]
+kind = "Bookworm Adventures save"
+markers = ["/Totals/Words spelled"]
+subtitle = '''*.bwa from C:\ProgramData\PopCap Games. Health, unlocked extras and play statistics. Close the game first.'''
+tiles = [
+    ["Level", "/Level"],
+    ["Health", "/Health"],
+]
+
+[[sections]]
+title = "Lex"
+rows = [
+    ["Level", "/Level"],
+    ["Health", "/Health"],
+    ["Max health", "/Most health"],
+    ["Book", "/Book"],
+    ["Chapter", "/Chapter"],
+    ["Stage", "/Stage"],
+]
+
+[[sections]]
+title = "Unlocked"
+rows = [
+    ["Arena", "/Unlocked/Arena"],
+    ["Bestiary", "/Unlocked/Bestiary"],
+    ["Mini-games", "/Unlocked/Mini-games"],
+]
+
+[[sections]]
+title = "Totals"
+rows = [
+    ["Enemies defeated", "/Totals/Enemies defeated"],
+    ["Times defeated", "/Totals/Times defeated"],
+    ["Words spelled", "/Totals/Words spelled"],
+    ["Letters used", "/Totals/Letters used"],
+]

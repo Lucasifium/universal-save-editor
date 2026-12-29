@@ -29226,9 +29226,6 @@ yes
 (actuated)
 = (작동됨)
 
-#
-= Nr.
-
 (open)
 = (열림)
 
@@ -70360,6 +70357,120 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 {0}: bonuses
 = {0}: 보너스
 
+SaveGame files from %LOCALAPPDATA%\Breathedge\Saved\SaveGames. Close the game first.
+= %LOCALAPPDATA%\Breathedge\Saved\SaveGames의 SaveGame 파일. 먼저 게임을 종료하세요.
+
+latest-save.dat from the game's save folder. Close the game first.
+= 게임 저장 폴더의 latest-save.dat 파일. 먼저 게임을 종료하세요.
+
+The DefaultData save from the PlayStation or Switch version.
+= PlayStation 또는 Switch 버전의 DefaultData 저장 파일.
+
+Kimetsu Points
+= 귀멸 포인트
+
+ProjectBakery_EA_SaveWorld1.sav from %LOCALAPPDATA%\ProjectBakery\Saved\SaveGames. Close the game first.
+= %LOCALAPPDATA%\ProjectBakery\Saved\SaveGames의 ProjectBakery_EA_SaveWorld1.sav 파일. 먼저 게임을 종료하세요.
+
+Slot0.sav from the game's SaveGames folder. Close the game first.
+= 게임 SaveGames 폴더의 Slot0.sav 파일. 먼저 게임을 종료하세요.
+
+GameData.es3 from the game's save folder. Close the game first.
+= 게임 저장 폴더의 GameData.es3 파일. 먼저 게임을 종료하세요.
+
+Yuanbao
+= 원보
+
+nsSGv1.sol from the game's Flash save folder. Close the game first.
+= 게임 Flash 저장 폴더의 nsSGv1.sol 파일. 먼저 게임을 종료하세요.
+
+The OKAMI file from Steam's userdata folder, with all 30 slots. Close the game first.
+= Steam userdata 폴더의 OKAMI 파일(30개 슬롯 전체). 먼저 게임을 종료하세요.
+
+Praise
+= 행옥
+
+Total praise
+= 총 행옥
+
+PlayerInventorySaveSlot.sav from %LOCALAPPDATA%\SessionGame\Saved\SaveGames. Close the game first.
+= %LOCALAPPDATA%\SessionGame\Saved\SaveGames의 PlayerInventorySaveSlot.sav 파일. 먼저 게임을 종료하세요.
+
+Skater
+= 스케이터
+
+Sponsors
+= 스폰서
+
+Rockets.txt from the world's Persistent folder. A tank holds from 0 (empty) to 1 (full). Close the game first.
+= 월드 Persistent 폴더의 Rockets.txt. 탱크는 0(비어 있음)부터 1(가득 참)까지입니다. 먼저 게임을 종료하세요.
+
+The .hot save files. Close the game first.
+= .hot 저장 파일. 먼저 게임을 종료하세요.
+
+Save files from the game's SaveData folder. Close the game first.
+= 게임 SaveData 폴더의 저장 파일. 먼저 게임을 종료하세요.
+
+Save0.xml from %USERPROFILE%\AppData\LocalLow\OneMoreTime\Tavern Manager Simulator. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\OneMoreTime\Tavern Manager Simulator의 Save0.xml 파일. 먼저 게임을 종료하세요.
+
+SAVEDATA.BIN from Documents\KoeiTecmo\WoLong\Savedata. Close the game first.
+= Documents\KoeiTecmo\WoLong\Savedata의 SAVEDATA.BIN 파일. 먼저 게임을 종료하세요.
+
+Genuine Qi
+= 진기
+
+Accolades
+= 공적
+
+Game screen: health, oxygen, hunger, thirst, battery and temperature
+= 게임 화면: 체력, 산소, 배고픔, 갈증, 배터리, 체온
+
+Game screen: coins and your high score
+= 게임 화면: 코인과 최고 점수
+
+the game's save folder
+= 게임의 저장 폴더
+
+Game screen: Kimetsu Points and item counts, from the PlayStation and Switch versions
+= 게임 화면: 귀멸 포인트와 아이템 수(PlayStation 및 Switch 버전)
+
+a save exported from the console
+= 콘솔에서 내보낸 저장 파일
+
+Game screen: money, level, experience and the day
+= 게임 화면: 돈, 레벨, 경험치, 날짜
+
+Game screen: money, yuanbao, food, vegetables and meat
+= 게임 화면: 돈, 원보, 식량, 채소, 고기
+
+the game's Flash save folder
+= 게임의 Flash 저장 폴더
+
+Game screen: money, praise, items and treasures of every save slot
+= 게임 화면: 모든 슬롯의 돈, 행옥, 아이템, 보물
+
+Game screen: money, sponsor standing and park objects
+= 게임 화면: 돈, 스폰서 평판, 파크 오브젝트
+
+Game screen: the fuel in every tank of your rockets
+= 게임 화면: 로켓의 모든 연료 탱크
+
+Game screen: the finished story and unlock-everything switches
+= 게임 화면: 스토리 완료 및 모두 잠금 해제 스위치
+
+Game screen: money, attack, defence, stamina, mood, bag counts and friendship
+= 게임 화면: 돈, 공격, 방어, 지구력, 기분, 가방 수량, 호감도
+
+Game screen: money, attribute points and item counts
+= 게임 화면: 돈, 능력치 포인트, 아이템 수
+
+Game screen: gold, debt, prestige, stock and staff experience
+= 게임 화면: 골드, 빚, 명성, 재고, 직원 경험치
+
+Game screen: Copper, Genuine Qi and Accolades
+= 게임 화면: 동전, 진기, 공적
+
 Talent stars
 = 재능 별
 
@@ -70430,10 +70541,10 @@ Tower stats
 = 타워 능력치
 
 Ability 1
-= 능력 1
+= 기어 파워 1
 
 Ability 2
-= 능력 2
+= 기어 파워 2
 
 Casting rate
 = 시전 속도
@@ -71824,6 +71935,54 @@ Game screen: levels completed, last level and plush toys
 Game screen: cookies, fish and the cats' health
 = 게임 화면: 쿠키, 물고기, 고양이의 체력
 
+The .cha character files in %APPDATA%\Secrets of Grindea\Characters. Close the game first.
+= %APPDATA%\Secrets of Grindea\Characters의 .cha 캐릭터 파일. 먼저 게임을 종료하세요.
+
+Silver skill points
+= 은 기술 포인트
+
+Gold skill points
+= 금 기술 포인트
+
+Game screen: money, level, skill points and item counts
+= 게임 화면: 돈, 레벨, 기술 포인트, 아이템 수
+
+Cultivator
+= 수도자
+
+The Avatar files from the game's save folder. Close the game first.
+= 게임 저장 폴더의 Avatar 파일. 먼저 게임을 종료하세요.
+
+Spirit stones
+= 영석
+
+Aptitude
+= 자질
+
+Comprehension
+= 오성
+
+Divine sense
+= 신식
+
+State of mind
+= 심경
+
+Dao points
+= 오도 포인트
+
+Lifespan
+= 수명
+
+Game screen: spirit stones, experience, HP, aptitude, comprehension and age
+= 게임 화면: 영석, 경험치, HP, 자질, 오성, 나이
+
+GameProgress0.brp, one for each save slot. Close the game first.
+= GameProgress0.brp, 저장 슬롯마다 하나씩. 먼저 게임을 종료하세요.
+
+Game screen: reputation in each area, unlocked characters and locked abilities
+= 게임 화면: 지역별 평판, 해금된 캐릭터, 잠긴 능력
+
 <name>.save from Documents\Barotrauma\Saves\Multiplayer. The campaign's money, levels passed, reputation with each faction, and your hired crew's experience, salary, talent points and skills. The file holds the submarine as well; it is kept as it is. The players of a multiplayer campaign are in the <name>_CharacterData.xml beside it, which has its own screen. Close the game first.
 = Documents\Barotrauma\Saves\Multiplayer의 <name>.save. 캠페인의 자금, 통과한 레벨, 각 세력과의 평판, 그리고 고용한 승무원의 경험치, 급여, 재능 포인트, 스킬. 이 파일에는 잠수함도 들어 있으며 그대로 유지됩니다. 멀티플레이 캠페인의 플레이어는 같은 위치의 <name>_CharacterData.xml에 있으며 별도 화면으로 열립니다. 먼저 게임을 종료하십시오.
 
@@ -72748,9 +72907,6 @@ Unrefined explosive
 Phoenix drivers
 = 피닉스 드라이버
 
-Kimetsu Points
-= 귀멸 포인트
-
 Amber
 = 호박석
 
@@ -73177,6 +73333,90 @@ Save 9
 Save 10
 = 저장 10
 
+*.sav from %APPDATA%\Sword of the Stars - The Pit. Attributes, skills, health, psi points, food and points to spend. Close the game first.
+= %APPDATA%\Sword of the Stars - The Pit의 *.sav. 능력치, 스킬, 체력, 사이 포인트, 식량, 남은 포인트. 먼저 게임을 종료하세요.
+
+Game screen: attributes, skills, health, psi points, food and points to spend
+= 게임 화면: 능력치, 스킬, 체력, 사이 포인트, 식량, 남은 포인트
+
+Lex
+= 렉스
+
+Book
+= 책
+
+Arena
+= 투기장
+
+Times defeated
+= 패배 횟수
+
+Words spelled
+= 만든 단어
+
+Letters used
+= 사용한 글자
+
+*.bwa from C:\ProgramData\PopCap Games. Health, unlocked extras and play statistics. Close the game first.
+= C:\ProgramData\PopCap Games의 *.bwa. 체력, 해금된 추가 요소, 플레이 통계. 먼저 게임을 종료하세요.
+
+Game screen: health, unlocked extras and play statistics
+= 게임 화면: 체력, 해금된 추가 요소, 플레이 통계
+
+*.sgaA from Documents\AlephOne. Health, oxygen, weapons and ammunition. -1 means you don't have it. Close the game first.
+= Documents\AlephOne의 *.sgaA. 체력, 산소, 무기, 탄약. -1은 가지고 있지 않다는 뜻입니다. 먼저 게임을 종료하세요.
+
+Game screen: health, oxygen, weapons and ammunition
+= 게임 화면: 체력, 산소, 무기, 탄약
+
+Physical regeneration
+= 신체 재생
+
+Mental regeneration
+= 정신 재생
+
+hero<number>.pax from <install folder>\save. Health, attributes and skills. Close the game first.
+= <게임 설치 폴더>\save의 hero<number>.pax. 체력, 능력치, 스킬. 먼저 게임을 종료하세요.
+
+Game screen: health, attributes and skills
+= 게임 화면: 체력, 능력치, 스킬
+
+Garcia
+= 가르시아
+
+White gems
+= 흰색 보석
+
+Red gems
+= 빨간색 보석
+
+AUTOSAVE0.sav from %USERPROFILE%\Saved Games\Shadows Of The Damned. Health, white and red gems and ammunition. Close the game first.
+= %USERPROFILE%\Saved Games\Shadows Of The Damned의 AUTOSAVE0.sav. 체력, 흰색과 빨간색 보석, 탄약. 먼저 게임을 종료하세요.
+
+Game screen: health, white and red gems and ammunition
+= 게임 화면: 체력, 흰색과 빨간색 보석, 탄약
+
+*.PetroglyphEaWSave, *.PetroglyphFoCSave from %USERPROFILE%\Saved Games\Petroglyph. The money of every faction. Close the game first.
+= %USERPROFILE%\Saved Games\Petroglyph의 *.PetroglyphEaWSave, *.PetroglyphFoCSave. 모든 진영의 돈. 먼저 게임을 종료하세요.
+
+Game screen: the money of every faction
+= 게임 화면: 모든 진영의 돈
+
+*.sav from Documents\Command and Conquer Generals Data\Save. The general's experience and the difficulty. Close the game first.
+= Documents\Command and Conquer Generals Data\Save의 *.sav. 장군의 경험치, 난이도. 먼저 게임을 종료하세요.
+
+Game screen: the general's experience and the difficulty
+= 게임 화면: 장군의 경험치, 난이도
+
+Dinars
+= 디나르
+
+Parchment
+= 양피지
+
+Chalices
+= 성배
+
 Chapter 6
 = 챕터 6
 
@@ -73560,6 +73800,351 @@ Squad 2
 
 Squad 3
 = 분대 3
+
+Max mood
+= 최대 기분
+
+The .cache files of a save, in %USERPROFILE%\AppData\LocalLow\guigugame\guigubahuang\Steam\CacheData. Open them one at a time: the screen shows on the one that holds the characters. Your cultivator is the first of them. Close the game first.
+= 세이브의 .cache 파일은 %USERPROFILE%\AppData\LocalLow\guigugame\guigubahuang\Steam\CacheData에 있습니다. 하나씩 여세요. 인물이 들어 있는 파일에서 이 화면이 나타납니다. 당신의 수련자는 그중 첫 번째입니다. 먼저 게임을 종료하세요.
+
+<name>.cache (several per save; the one with the characters)
+= <이름>.cache (세이브마다 여러 개, 인물이 들어 있는 파일)
+
+Game screen: spirit stones, health, energy and mood with their maximums, attack, defence, luck, comprehension, charm and reputation of your cultivator
+= 게임 화면: 영석, 체력·에너지·기분과 그 최대치, 수련자의 공격, 방어, 행운, 오성, 매력, 명성
+
+Extra 1
+= 추가 요소 1
+
+Extra 2
+= 추가 요소 2
+
+Extra 3
+= 추가 요소 3
+
+Extra 4
+= 추가 요소 4
+
+Extra 5
+= 추가 요소 5
+
+Extra 6
+= 추가 요소 6
+
+Extra 7
+= 추가 요소 7
+
+Extra 8
+= 추가 요소 8
+
+Extra 9
+= 추가 요소 9
+
+Extra 10
+= 추가 요소 10
+
+Extra 11
+= 추가 요소 11
+
+Extra 12
+= 추가 요소 12
+
+Extra 13
+= 추가 요소 13
+
+Extra 14
+= 추가 요소 14
+
+Extra 15
+= 추가 요소 15
+
+Extra 16
+= 추가 요소 16
+
+Extra 17
+= 추가 요소 17
+
+Extra 18
+= 추가 요소 18
+
+Extra 19
+= 추가 요소 19
+
+Extra 20
+= 추가 요소 20
+
+Extra 21
+= 추가 요소 21
+
+Extra 22
+= 추가 요소 22
+
+Extra 23
+= 추가 요소 23
+
+Extra 24
+= 추가 요소 24
+
+Extra 25
+= 추가 요소 25
+
+SHReK the THiRD.s3b from Activision\SHReK the THiRD. Dinars, parchment, chalices, costumes and unlocked extras. Close the game first.
+= Activision\SHReK the THiRD의 SHReK the THiRD.s3b. 디나르, 양피지, 성배, 의상, 해금된 추가 요소. 먼저 게임을 종료하세요.
+
+Game screen: dinars, parchment, chalices, costumes and unlocked extras
+= 게임 화면: 디나르, 양피지, 성배, 의상, 해금된 추가 요소
+
+*.sav from <install folder>. Score and continues. Close the game first.
+= <게임 설치 폴더>의 *.sav. 점수, 컨티뉴. 먼저 게임을 종료하세요.
+
+Game screen: score and continues
+= 게임 화면: 점수, 컨티뉴
+
+Minutes left
+= 남은 시간(분)
+
+PRINCE.SAV from <install folder>. The minutes left in every save. Close the game first.
+= <게임 설치 폴더>의 PRINCE.SAV. 각 세이브의 남은 시간(분). 먼저 게임을 종료하세요.
+
+Game screen: the minutes left in every save
+= 게임 화면: 각 세이브의 남은 시간(분)
+
+Gangsta Bang
+= Gangsta Bang
+
+Heist Almighty
+= Heist Almighty
+
+Mandarin Mayhem
+= Mandarin Mayhem
+
+Tequila Slammer
+= Tequila Slammer
+
+Bent Cop Blues
+= Bent Cop Blues
+
+Rasta Blasta
+= Rasta Blasta
+
+PLAYER_A.DAT from <install folder>. The scores and open episodes of every player. -1 means that the episode isn't open yet. Close the game first.
+= <게임 설치 폴더>의 PLAYER_A.DAT. 각 플레이어의 점수와 열린 에피소드. -1은 에피소드가 아직 열리지 않았다는 뜻입니다. 먼저 게임을 종료하세요.
+
+Game screen: the scores and open episodes of every player
+= 게임 화면: 각 플레이어의 점수와 열린 에피소드
+
+Trails
+= 트레일
+
+First Edition trail
+= 초판 트레일
+
+Warchest trail
+= Warchest 트레일
+
+crusader.cfg from Documents\Stronghold Crusader. The missions won in both trails. Close the game first.
+= Documents\Stronghold Crusader의 crusader.cfg. 두 트레일에서 승리한 임무. 먼저 게임을 종료하세요.
+
+SAVEVARS.DAT from <install folder>\SAVE<n>. Attributes. Close the game first.
+= <게임 설치 폴더>\SAVE<n>의 SAVEVARS.DAT. 능력치. 먼저 게임을 종료하세요.
+
+Game screen: attributes
+= 게임 화면: 능력치
+
+Level 18
+= 레벨 18
+
+Level 19
+= 레벨 19
+
+Level 20
+= 레벨 20
+
+Won levels
+= 승리한 레벨
+
+saveinfo-0 from the game's save folder. Open levels and won levels. Close the game first.
+= 게임 세이브 폴더의 saveinfo-0. 열린 레벨, 승리한 레벨. 먼저 게임을 종료하세요.
+
+Game screen: open levels and won levels
+= 게임 화면: 열린 레벨, 승리한 레벨
+
+The Shattered Kingdom
+= The Shattered Kingdom
+
+The Peasants Rebellion
+= The Peasants Rebellion
+
+Other campaigns
+= 다른 캠페인
+
+Campaigns.dat from <install folder>\Saves. The open missions of both campaigns. Close the game first.
+= <게임 설치 폴더>\Saves의 Campaigns.dat. 두 캠페인의 열린 임무. 먼저 게임을 종료하세요.
+
+Game screen: the open missions of both campaigns
+= 게임 화면: 두 캠페인의 열린 임무
+
+Last open mission
+= 마지막으로 열린 임무
+
+*.uvx from <install folder>\SAVES. The last open mission. Close the game first.
+= <게임 설치 폴더>\SAVES의 *.uvx. 마지막으로 열린 임무. 먼저 게임을 종료하세요.
+
+Game screen: the last open mission
+= 게임 화면: 마지막으로 열린 임무
+
+Database.tdb from <install folder>. Open levels. Close the game first.
+= <게임 설치 폴더>의 Database.tdb. 열린 레벨. 먼저 게임을 종료하세요.
+
+Game screen: open levels
+= 게임 화면: 열린 레벨
+
+userdata.ngh from <install folder>. The state and rating of every episode. Close the game first.
+= <게임 설치 폴더>의 userdata.ngh. 모든 에피소드의 상태와 평가. 먼저 게임을 종료하세요.
+
+Game screen: the state and rating of every episode
+= 게임 화면: 모든 에피소드의 상태와 평가
+
+persistentdata.bin from %APPDATA%\Sonic3AIR. Lives, continues and emeralds. Close the game first.
+= %APPDATA%\Sonic3AIR의 persistentdata.bin. 생명, 컨티뉴, 에메랄드. 먼저 게임을 종료하세요.
+
+Game screen: lives, continues and emeralds
+= 게임 화면: 생명, 컨티뉴, 에메랄드
+
+srb2sav<n>.ssg from %USERPROFILE%\SRB2. Lives, score and continues. Close the game first.
+= %USERPROFILE%\SRB2의 srb2sav<n>.ssg. 생명, 점수, 컨티뉴. 먼저 게임을 종료하세요.
+
+Game screen: lives, score and continues
+= 게임 화면: 생명, 점수, 컨티뉴
+
+Challenges won
+= 완료한 도전
+
+PlayerData.ttd from AppData\LocalLow\Tiny Forge Gaming\Tiny Tactics. The points, lives and challenges of every level. Close the game first.
+= AppData\LocalLow\Tiny Forge Gaming\Tiny Tactics의 PlayerData.ttd. 모든 레벨의 포인트, 생명, 도전. 먼저 게임을 종료하세요.
+
+Game screen: the points, lives and challenges of every level
+= 게임 화면: 모든 레벨의 포인트, 생명, 도전
+
+Purple essence
+= 보라색 정수
+
+Shadow silk
+= 그림자 비단
+
+Blood orbs
+= 피의 구슬
+
+Blood stones
+= 피의 돌
+
+Echoes of Grandeur
+= 위엄의 메아리
+
+Runs completed
+= 완료한 도전 횟수
+
+Quest level
+= 퀘스트 레벨
+
+Common runes
+= 일반 룬
+
+Cooldown reduction
+= 재사용 대기시간 감소
+
+Projectile size
+= 투사체 크기
+
+Projectile speed
+= 투사체 속도
+
+Life regeneration
+= 생명력 재생
+
+Resource income
+= 자원 수입
+
+Experience gain
+= 경험치 획득량
+
+Uncommon runes
+= 고급 룬
+
+Rare runes
+= 희귀 룬
+
+Legendary runes
+= 전설 룬
+
+prefs.dat from AppData\LocalLow. Currencies and rune levels. Close the game first.
+= AppData\LocalLow의 prefs.dat. 재화, 룬 레벨. 먼저 게임을 종료하세요.
+
+Game screen: currencies and rune levels
+= 게임 화면: 재화, 룬 레벨
+
+Hoplite
+= 호플리테스
+
+Ichor
+= 이코르
+
+Battle spirits
+= 전투의 영혼
+
+gamedataFinal from AppData\LocalLow. Coins, ichor, battle spirits, points to spend and attributes. Close the game first.
+= AppData\LocalLow의 gamedataFinal. 코인, 이코르, 전투의 영혼, 남은 포인트, 능력치. 먼저 게임을 종료하세요.
+
+Game screen: coins, ichor, battle spirits, points to spend and attributes
+= 게임 화면: 코인, 이코르, 전투의 영혼, 남은 포인트, 능력치
+
+The backup memory of a Saturn emulator (*.bkr, *.srm). The HP, MP and experience of the party. Close the game first.
+= 새턴 에뮬레이터의 백업 메모리(*.bkr, *.srm). 파티의 HP, MP, 경험치. 먼저 게임을 종료하세요.
+
+Game screen: the HP, MP and experience of the party
+= 게임 화면: 파티의 HP, MP, 경험치
+
+Weapons and ammunition
+= 무기와 탄약
+
+The decrypted save from Checkpoint, JKSM or GodMode9, or Citra's sdmc folder. Weapons, ammunition, items and medical supplies. -1 means you don't have it. Close the game first.
+= Checkpoint, JKSM 또는 GodMode9의 복호화된 세이브, 또는 Citra의 sdmc 폴더. 무기, 탄약, 아이템, 의료품. -1은 가지고 있지 않다는 뜻입니다. 먼저 게임을 종료하세요.
+
+Game screen: weapons, ammunition, items and medical supplies
+= 게임 화면: 무기, 탄약, 아이템, 의료품
+
+Supply 1
+= 의료품 1
+
+Supply 2
+= 의료품 2
+
+Supply 3
+= 의료품 3
+
+Supply 4
+= 의료품 4
+
+Supply 5
+= 의료품 5
+
+Supply 6
+= 의료품 6
+
+Supply 7
+= 의료품 7
+
+Supply 8
+= 의료품 8
+
+Supply 9
+= 의료품 9
+
+Supply 10
+= 의료품 10
+
+%APPDATA%\\Sword of the Stars - The Pit
+= %APPDATA%\Sword of the Stars - The Pit
 
 save0000.sav from the game's save folder. Halos, lollipops and what is equipped. Close the emulator first.
 = 게임 저장 폴더의 save0000.sav. 헤일로, 롤리팝, 장착한 장비를 편집합니다. 먼저 에뮬레이터를 종료하십시오.

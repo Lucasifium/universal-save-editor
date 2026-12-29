@@ -1,0 +1,36 @@
+name = "Sword of the Stars: The Pit"
+tab = "Character"
+accent = [110, 150, 190]
+kind = "Sword of the Stars: The Pit save"
+markers = ["/Attributes/Might"]
+subtitle = '''*.sav from %APPDATA%\Sword of the Stars - The Pit. Attributes, skills, health, psi points, food and points to spend. Close the game first.'''
+tiles = [
+    ["Level", "/Character/Level"],
+    ["Base health", "/Character/Base health"],
+]
+
+[[sections]]
+title = "Character"
+rows = [
+    ["Level", "/Character/Level"],
+    ["Experience", "/Character/Experience"],
+    ["Attribute points", "/Character/Attribute points"],
+    ["Skill points", "/Character/Skill points"],
+    ["Base health", "/Character/Base health"],
+    ["Psi points", "/Character/Psi points"],
+    ["Food", "/Character/Food"],
+]
+
+[[sections]]
+title = "Attributes"
+rows = [
+    ["Might", "/Attributes/Might"],
+    ["Finesse", "/Attributes/Finesse"],
+    ["Brains", "/Attributes/Brains"],
+    ["Power", "/Attributes/Power"],
+]
+
+[[lists]]
+title = "Skills"
+path = "/Skills"
+shape = "map"
