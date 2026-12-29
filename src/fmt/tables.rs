@@ -97,6 +97,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/armored_core_project_phantasma.txt"),
     include_str!("tables/azure_dreams.txt"),
     include_str!("tables/baten_kaitos.txt"),
+    include_str!("tables/baten_kaitos_hd.txt"),
     include_str!("tables/baten_kaitos_origins.txt"),
     include_str!("tables/battlestar_galactica.txt"),
     include_str!("tables/beat_down.txt"),

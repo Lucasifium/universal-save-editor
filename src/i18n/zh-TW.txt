@@ -80723,6 +80723,159 @@ systemData (title id 01007AD00013E000)
 wiiking2.sav (title id 01002DA013484000)
 = wiiking2.sav（title id 01002DA013484000）
 
+Tasks
+= 任務
+
+The saves in the game's own folder in Documents. Which puzzles are solved, with the play time shown. Close the game first.
+= 「文件」中遊戲自身資料夾裡的存檔。已解開的謎題，並顯示遊戲時間。請先關閉遊戲。
+
+The saves in the game's own folder in Documents. Which puzzles are solved. Close the game first.
+= 「文件」中遊戲自身資料夾裡的存檔。已解開的謎題。請先關閉遊戲。
+
+Game screen: which puzzles are solved
+= 遊戲畫面：已解開的謎題
+
+The saves in the game's own folder in Documents. Your money and which puzzles are solved. Close the game first.
+= 「文件」中遊戲自身資料夾裡的存檔。你的金錢和已解開的謎題。請先關閉遊戲。
+
+Game screen: your money and which puzzles are solved
+= 遊戲畫面：你的金錢和已解開的謎題
+
+The saves in the game's own folder in Documents. Which puzzles are solved and the list of tasks. Close the game first.
+= 「文件」中遊戲自身資料夾裡的存檔。已解開的謎題和任務清單。請先關閉遊戲。
+
+Game screen: which puzzles are solved and the list of tasks
+= 遊戲畫面：已解開的謎題和任務清單
+
+The saves in the game's own folder in Documents. What your phone can do and the list of tasks. Close the game first.
+= 「文件」中遊戲自身資料夾裡的存檔。電話可用的功能和任務清單。請先關閉遊戲。
+
+Game screen: what your phone can do and the list of tasks
+= 遊戲畫面：電話可用的功能和任務清單
+
+The saves in the game's own folder in Documents. Your money, what your phone can do and the list of tasks. Close the game first.
+= 「文件」中遊戲自身資料夾裡的存檔。你的金錢、電話可用的功能和任務清單。請先關閉遊戲。
+
+Game screen: your money, what your phone can do and the list of tasks
+= 遊戲畫面：你的金錢、電話可用的功能和任務清單
+
+%USERPROFILE%\Documents\Ransom of the Seven Ships
+= %USERPROFILE%\Documents\Ransom of the Seven Ships
+
+%USERPROFILE%\Documents\Secret of the Scarlet Hand
+= %USERPROFILE%\Documents\Secret of the Scarlet Hand
+
+%USERPROFILE%\Documents\Shadow at the Water's Edge
+= %USERPROFILE%\Documents\Shadow at the Water's Edge
+
+%USERPROFILE%\Documents\Tomb of the Lost Queen
+= %USERPROFILE%\Documents\Tomb of the Lost Queen
+
+%USERPROFILE%\Documents\Trail of the Twister
+= %USERPROFILE%\Documents\Trail of the Twister
+
+Weak foot accuracy
+= 逆足精度
+
+Weak foot frequency
+= 逆足頻率
+
+Dribble accuracy
+= 盤帶精度
+
+Dribble speed
+= 盤帶速度
+
+Short pass accuracy
+= 短傳精度
+
+Short pass speed
+= 短傳速度
+
+Long pass accuracy
+= 長傳精度
+
+Long pass speed
+= 長傳速度
+
+Shot accuracy
+= 射門精度
+
+Shot power
+= 射門力量
+
+Shot technique
+= 射門技術
+
+Free kick accuracy
+= 自由球精度
+
+Swerve
+= 弧線
+
+Heading
+= 頭球
+
+Goalkeeping
+= 守門
+
+Defense and mentality
+= 防守與心態
+
+KONAMI-WIN32PES6OPT in Documents\KONAMI\Pro Evolution Soccer 6\save\folder1. Every player's abilities, age and height. Close the game first.
+= Documents\KONAMI\Pro Evolution Soccer 6\save\folder1 中的 KONAMI-WIN32PES6OPT。每名球員的能力、年齡和身高。請先關閉遊戲。
+
+Game screen: every player's abilities, age and height
+= 遊戲畫面：每名球員的能力、年齡和身高
+
+Hero's skills
+= 主角的技能
+
+Demons
+= 惡魔
+
+Demons' skills
+= 惡魔的技能
+
+App Points
+= 應用程式點數
+
+sdds4game1.sav and sdds4game2.sav from a decrypted 3DS save. Macca, App Points, and Flynn's and each demon's HP, MP, stats and skills. Close the emulator first.
+= 來自已解密 3DS 存檔的 sdds4game1.sav 和 sdds4game2.sav。魔貨、應用程式點數，以及弗林和每個惡魔的 HP、MP、屬性和技能。請先關閉模擬器。
+
+Game screen: Macca, App Points, and Flynn's and each demon's HP, MP, stats and skills
+= 遊戲畫面：魔貨、應用程式點數，以及弗林和每個惡魔的 HP、MP、屬性和技能
+
+Yo-kai
+= 妖怪
+
+game1.yw to game3.yw from a decrypted 3DS save. Money, the level of each Yo-kai, and how many of each item and piece of equipment you have. Close the emulator first.
+= 來自已解密 3DS 存檔的 game1.yw 到 game3.yw。金錢、每隻妖怪的等級，以及各道具和裝備的數量。請先關閉模擬器。
+
+game1.yw to game3.yw from a decrypted 3DS save of version 1.0. Money, the level of each Yo-kai, and how many of each item and piece of equipment you have. Close the emulator first.
+= 來自已解密 3DS 存檔（1.0 版）的 game1.yw 到 game3.yw。金錢、每隻妖怪的等級，以及各道具和裝備的數量。請先關閉模擬器。
+
+Game screen: money, the level of each Yo-kai, and items and equipment
+= 遊戲畫面：金錢、每隻妖怪的等級、道具和裝備
+
+Rooms
+= 房間
+
+Gold in treasure rooms
+= 寶庫中的金幣
+
+A .SAV file from the game's SAVE folder, or from Deeper Dungeons. Your gold, and the rooms, spells, traps and doors you can use in this level. Close the game first.
+= 遊戲 SAVE 資料夾或 Deeper Dungeons 的 .SAV 檔案。你的金幣，以及本關可用的房間、法術、陷阱和門。請先關閉遊戲。
+
+Game screen: gold, and the rooms, spells, traps and doors you can use
+= 遊戲畫面：金幣，以及可用的房間、法術、陷阱和門
+
+Game screen: money and the level, HP and stats of all six characters of the first game
+= 遊戲畫面：初代遊戲的金錢，以及全部六名角色的等級、HP和能力值
+
+data1, data2 and so on in Batenkaitos1\Batenkaitos_Data\sd\py. You can change money and the level, HP and stats of all six characters of the first game.
+= Batenkaitos1\Batenkaitos_Data\sd\py 中的 data1、data2 等。可修改：初代遊戲的金錢，以及全部六名角色的等級、HP和能力值。
+
 A PlayStation 2 save, on a memory card or exported as a single file. You can change money, essence, experience, and the quantity in each item slot.
 = PlayStation 2 存檔，可以在記憶卡中，也可以是單獨匯出的檔案。可以修改：金錢、精華、經驗、每個物品欄位的數量。
 
@@ -81680,9 +81833,6 @@ A picture (.jpg) from saveGame\\profile.<name> in the game's folder, with the sa
 
 AK ammo
 = AK彈藥
-
-Demons
-= 仲魔
 
 Game screen: Macca, the party's HP, MP and stats, items, and ammo
 = 遊戲畫面：魔貨、隊伍的HP、MP和屬性、物品、彈藥
