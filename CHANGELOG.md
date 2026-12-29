@@ -7,6 +7,22 @@
 - New game: Sword Coast Legends (gold, and the experience, health and attributes of the hero and companions).
 - New game: Wind Fantasy 2 aLIVE (money, items, health and magic).
 - Dynasty Warriors 8: Xtreme Legends: saves of another PC release open too.
+- Quake II RTX saves open in the Quake II screen.
+- Eye of the Beholder saves open after the party has been put in another order.
+- New screen: Bio Menace (lives, gems and score).
+- New screen: Curse of the Catacombs (health, bolts, nukes, potions and keys).
+- New screen: Kiloblaster (score).
+- New screen: Prince of Persia (1989) (minutes left and hit points).
+- New screen: SimTower (money).
+- New screen: Rise of the Triad: Dark War (lives, health, ankhs, score and difficulty).
+- New screen: Heroes of Might and Magic (the resources of every player, and the experience, skills and armies of every hero).
+- New screen: Fantasy General (the experience of every unit).
+- New screen: Ravenloft: Strahd's Possession (hit points, attributes, levels and experience of the party).
+- New screen: Transport Tycoon (the money and loan of every company).
+- New screen: Abuse (health and ammo).
+- New screen: Lands of Lore: The Throne of Chaos (hit points, magic, skill levels and experience of the party).
+- New screen: Eye of the Beholder II: The Legend of Darkmoon (hit points, food, level, experience, attributes and alignment of every character).
+- New screen: Moria (gold, experience, hit points, mana and attributes).
 - New game: Aporia: Beyond the Valley (the energy of the vial).
 - New game: Codename: Iceman (score and carried items).
 - New game: Commander Keen: Invasion of the Vorticons (lives, ammo, score, ship parts and finished levels).
