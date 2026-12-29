@@ -1,0 +1,128 @@
+Statistics>Total stars|2046|u16|0..10000
+Boards>Toad's Midway Madness>Times played|20e4|u8|0..99
+Boards>Toad's Midway Madness>Most stars|20ee|u16|0..999
+Boards>Toad's Midway Madness>Most coins|2100|u16|0..999
+Boards>Goomba's Greedy Gala>Times played|20e5|u8|0..99
+Boards>Goomba's Greedy Gala>Most stars|20f0|u16|0..999
+Boards>Goomba's Greedy Gala>Most coins|2102|u16|0..999
+Boards>Shy Guy's Jungle Jam>Times played|20e6|u8|0..99
+Boards>Shy Guy's Jungle Jam>Most stars|20f2|u16|0..999
+Boards>Shy Guy's Jungle Jam>Most coins|2104|u16|0..999
+Boards>Boo's Haunted Bash>Times played|20e7|u8|0..99
+Boards>Boo's Haunted Bash>Most stars|20f4|u16|0..999
+Boards>Boo's Haunted Bash>Most coins|2106|u16|0..999
+Boards>Koopa's Seaside Soiree>Times played|20e8|u8|0..99
+Boards>Koopa's Seaside Soiree>Most stars|20f6|u16|0..999
+Boards>Koopa's Seaside Soiree>Most coins|2108|u16|0..999
+Boards>Bowser's Gnarly Party>Times played|20e9|u8|0..99
+Boards>Bowser's Gnarly Party>Most stars|20f8|u16|0..999
+Boards>Bowser's Gnarly Party>Most coins|210a|u16|0..999
+Wins>Toad's Midway Madness: Mario|209c|u8|0..99
+Wins>Toad's Midway Madness: Luigi|209d|u8|0..99
+Wins>Toad's Midway Madness: Peach|209e|u8|0..99
+Wins>Toad's Midway Madness: Yoshi|209f|u8|0..99
+Wins>Toad's Midway Madness: Wario|20a0|u8|0..99
+Wins>Toad's Midway Madness: Donkey Kong|20a1|u8|0..99
+Wins>Toad's Midway Madness: Daisy|20a2|u8|0..99
+Wins>Toad's Midway Madness: Waluigi|20a3|u8|0..99
+Wins>Goomba's Greedy Gala: Mario|20a4|u8|0..99
+Wins>Goomba's Greedy Gala: Luigi|20a5|u8|0..99
+Wins>Goomba's Greedy Gala: Peach|20a6|u8|0..99
+Wins>Goomba's Greedy Gala: Yoshi|20a7|u8|0..99
+Wins>Goomba's Greedy Gala: Wario|20a8|u8|0..99
+Wins>Goomba's Greedy Gala: Donkey Kong|20a9|u8|0..99
+Wins>Goomba's Greedy Gala: Daisy|20aa|u8|0..99
+Wins>Goomba's Greedy Gala: Waluigi|20ab|u8|0..99
+Wins>Shy Guy's Jungle Jam: Mario|20ac|u8|0..99
+Wins>Shy Guy's Jungle Jam: Luigi|20ad|u8|0..99
+Wins>Shy Guy's Jungle Jam: Peach|20ae|u8|0..99
+Wins>Shy Guy's Jungle Jam: Yoshi|20af|u8|0..99
+Wins>Shy Guy's Jungle Jam: Wario|20b0|u8|0..99
+Wins>Shy Guy's Jungle Jam: Donkey Kong|20b1|u8|0..99
+Wins>Shy Guy's Jungle Jam: Daisy|20b2|u8|0..99
+Wins>Shy Guy's Jungle Jam: Waluigi|20b3|u8|0..99
+Wins>Boo's Haunted Bash: Mario|20b4|u8|0..99
+Wins>Boo's Haunted Bash: Luigi|20b5|u8|0..99
+Wins>Boo's Haunted Bash: Peach|20b6|u8|0..99
+Wins>Boo's Haunted Bash: Yoshi|20b7|u8|0..99
+Wins>Boo's Haunted Bash: Wario|20b8|u8|0..99
+Wins>Boo's Haunted Bash: Donkey Kong|20b9|u8|0..99
+Wins>Boo's Haunted Bash: Daisy|20ba|u8|0..99
+Wins>Boo's Haunted Bash: Waluigi|20bb|u8|0..99
+Wins>Koopa's Seaside Soiree: Mario|20bc|u8|0..99
+Wins>Koopa's Seaside Soiree: Luigi|20bd|u8|0..99
+Wins>Koopa's Seaside Soiree: Peach|20be|u8|0..99
+Wins>Koopa's Seaside Soiree: Yoshi|20bf|u8|0..99
+Wins>Koopa's Seaside Soiree: Wario|20c0|u8|0..99
+Wins>Koopa's Seaside Soiree: Donkey Kong|20c1|u8|0..99
+Wins>Koopa's Seaside Soiree: Daisy|20c2|u8|0..99
+Wins>Koopa's Seaside Soiree: Waluigi|20c3|u8|0..99
+Wins>Bowser's Gnarly Party: Mario|20c4|u8|0..99
+Wins>Bowser's Gnarly Party: Luigi|20c5|u8|0..99
+Wins>Bowser's Gnarly Party: Peach|20c6|u8|0..99
+Wins>Bowser's Gnarly Party: Yoshi|20c7|u8|0..99
+Wins>Bowser's Gnarly Party: Wario|20c8|u8|0..99
+Wins>Bowser's Gnarly Party: Donkey Kong|20c9|u8|0..99
+Wins>Bowser's Gnarly Party: Daisy|20ca|u8|0..99
+Wins>Bowser's Gnarly Party: Waluigi|20cb|u8|0..99
+@on|0=No|1=Yes
+Presents>Mario: present 1|2112|u8|@on
+Presents>Mario: present 2|2113|u8|@on
+Presents>Mario: present 3|2114|u8|@on
+Presents>Mario: present 4|2115|u8|@on
+Presents>Mario: present 5|2116|u8|@on
+Presents>Mario: present 6|2117|u8|@on
+Presents>Luigi: present 1|2118|u8|@on
+Presents>Luigi: present 2|2119|u8|@on
+Presents>Luigi: present 3|211a|u8|@on
+Presents>Luigi: present 4|211b|u8|@on
+Presents>Luigi: present 5|211c|u8|@on
+Presents>Luigi: present 6|211d|u8|@on
+Presents>Peach: present 1|211e|u8|@on
+Presents>Peach: present 2|211f|u8|@on
+Presents>Peach: present 3|2120|u8|@on
+Presents>Peach: present 4|2121|u8|@on
+Presents>Peach: present 5|2122|u8|@on
+Presents>Peach: present 6|2123|u8|@on
+Presents>Yoshi: present 1|2124|u8|@on
+Presents>Yoshi: present 2|2125|u8|@on
+Presents>Yoshi: present 3|2126|u8|@on
+Presents>Yoshi: present 4|2127|u8|@on
+Presents>Yoshi: present 5|2128|u8|@on
+Presents>Yoshi: present 6|2129|u8|@on
+Presents>Wario: present 1|212a|u8|@on
+Presents>Wario: present 2|212b|u8|@on
+Presents>Wario: present 3|212c|u8|@on
+Presents>Wario: present 4|212d|u8|@on
+Presents>Wario: present 5|212e|u8|@on
+Presents>Wario: present 6|212f|u8|@on
+Presents>Donkey Kong: present 1|2130|u8|@on
+Presents>Donkey Kong: present 2|2131|u8|@on
+Presents>Donkey Kong: present 3|2132|u8|@on
+Presents>Donkey Kong: present 4|2133|u8|@on
+Presents>Donkey Kong: present 5|2134|u8|@on
+Presents>Donkey Kong: present 6|2135|u8|@on
+Presents>Daisy: present 1|2136|u8|@on
+Presents>Daisy: present 2|2137|u8|@on
+Presents>Daisy: present 3|2138|u8|@on
+Presents>Daisy: present 4|2139|u8|@on
+Presents>Daisy: present 5|213a|u8|@on
+Presents>Daisy: present 6|213b|u8|@on
+Presents>Waluigi: present 1|213c|u8|@on
+Presents>Waluigi: present 2|213d|u8|@on
+Presents>Waluigi: present 3|213e|u8|@on
+Presents>Waluigi: present 4|213f|u8|@on
+Presents>Waluigi: present 5|2140|u8|@on
+Presents>Waluigi: present 6|2141|u8|@on
+Presents>Other present 1|2142|u8|@on
+Presents>Other present 2|2143|u8|@on
+Presents>Other present 3|2144|u8|@on
+Presents>Other present 4|2145|u8|@on
+Presents>Other present 5|2146|u8|@on
+Presents>Other present 6|2147|u8|@on
+Presents>Other present 7|2148|u8|@on
+Presents>Other present 8|2149|u8|@on
+Presents>Other present 9|214a|u8|@on
+Presents>Other present 10|214b|u8|@on
+Presents>Other present 11|214c|u8|@on
+Presents>Other present 12|214d|u8|@on

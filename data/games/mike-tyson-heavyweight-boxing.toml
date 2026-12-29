@@ -1,0 +1,11 @@
+name = "Mike Tyson Heavyweight Boxing"
+tab = "Boxers"
+accent = [190, 150, 60]
+kind = "Mike Tyson Heavyweight Boxing save"
+markers = []
+subtitle = '''Close the emulator first.'''
+
+[[tables]]
+title = "Boxers"
+path = "/Boxers"
+cols = [["Earnings", "/Earnings"], ["Bank", "/Bank"]]

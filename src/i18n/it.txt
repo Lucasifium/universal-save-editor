@@ -77636,6 +77636,249 @@ Game screen: the money and loan of every company
 Game screen: the resources of every player, and the experience, skills and armies of every hero
 = Schermata di gioco: le risorse di ogni giocatore, e l'esperienza, le abilità e gli eserciti di ogni eroe
 
+Dennis
+= Dennis
+
+Game screen: health, ammunition, weapon parts, items and documents
+= Schermata di gioco: salute, munizioni, parti di armi, oggetti e documenti
+
+Dog tags
+= Piastrine
+
+Dennis' memos
+= Appunti di Dennis
+
+Operation manuals
+= Manuali operativi
+
+Staff logs
+= Diari del personale
+
+Classified files
+= File riservati
+
+Top secret files
+= File top secret
+
+Ranch
+= Ranch
+
+Game screen: gold, fame, items and the monsters raised to each rank
+= Schermata di gioco: oro, fama, oggetti e mostri allevati fino a ogni grado
+
+Monsters raised
+= Mostri allevati
+
+Game screen: completed chapters and missions and unlocked weapons
+= Schermata di gioco: capitoli e missioni completati e armi sbloccate
+
+Game screen: unlocked cars, tracks and cups
+= Schermata di gioco: auto, tracciati e coppe sbloccati
+
+Game screen: unlocked levels, upgrades and snapshots
+= Schermata di gioco: livelli sbloccati, potenziamenti e istantanee
+
+Shrek's Swamp
+= La palude di Shrek
+
+Spooky Forest
+= Foresta spettrale
+
+Far Far Away
+= Molto Molto Lontano
+
+Ogre Killer
+= L'ammazzaorchi
+
+Walking the Path
+= Lungo il sentiero
+
+Jack and Jill's Farm
+= La fattoria di Jack e Jill
+
+Fairy Godmother's
+= Dalla Fata Madrina
+
+Prison Break
+= Evasione
+
+The Mines
+= Le miniere
+
+Final Fight
+= Scontro finale
+
+Game screen: characters, caddies, courses, clubs, balls and shop items
+= Schermata di gioco: personaggi, caddie, campi, mazze, palline e articoli del negozio
+
+Pinch Hit Coupons
+= Buoni Pinch Hit
+
+0 to 3 (0 is locked)
+= Da 0 a 3 (0 è bloccato)
+
+Caddies
+= Caddie
+
+Game screen: abilities and unlocked levels
+= Schermata di gioco: abilità e livelli sbloccati
+
+Maximo
+= Maximo
+
+Game screen: lives, koins, spirits, keys, armor, shield and sword
+= Schermata di gioco: vite, koin, spiriti, chiavi, armatura, scudo e spada
+
+Red keys
+= Chiavi rosse
+
+Death coins
+= Monete della Morte
+
+Boxers
+= Boxer
+
+Shield energy
+= Energia dello scudo
+
+Sword power
+= Potere della spada
+
+Sword energy
+= Energia della spada
+
+Game screen: lives, health, ammunition and the gallery
+= Schermata di gioco: vite, salute, munizioni e la galleria
+
+Game screen: unlocked levels, movies and mobile suits
+= Schermata di gioco: livelli, filmati e mobile suit sbloccati
+
+Mobile suits
+= Mobile suit
+
+Presents
+= Regali
+
+Game screen: presents found
+= Schermata di gioco: regali trovati
+
+Game screen: health, gold, weapons, ammunition and shields
+= Schermata di gioco: salute, oro, armi, munizioni e scudi
+
+Antidote
+= Antidoto
+
+Quantity (-1 is none)
+= Quantità (-1 è nessuna)
+
+Game screen: machines, classes, cleared circuits and options
+= Schermata di gioco: macchine, classi, circuiti completati e opzioni
+
+Extra machines
+= Macchine extra
+
+Jet Vermilion
+= Jet Vermilion
+
+Queen class
+= Classe Queen
+
+Championship
+= Campionato
+
+Spare machines
+= Macchine di riserva
+
+Controller
+= Controller
+
+Cleared circuits
+= Circuiti completati
+
+Pawn
+= Pawn
+
+Bishop
+= Bishop
+
+Queen
+= Queen
+
+Game screen: gold and three characters
+= Schermata di gioco: oro e tre personaggi
+
+Ammunition and shields
+= Munizioni e scudi
+
+Game screen: high scores and MINIMARIO cards
+= Schermata di gioco: punteggi migliori e carte MINIMARIO
+
+MINIMARIO cards
+= Carte MINIMARIO
+
+Game screen: the monsters' levels and experience and the items they carry
+= Schermata di gioco: livello ed esperienza dei mostri e gli oggetti che portano
+
+Game screen: gil, gems and each hero's HP, experience, AP and stats
+= Schermata di gioco: Gil, gemme e PV, esperienza, PA e statistiche di ogni eroe
+
+Multiplayer points
+= Punti multigiocatore
+
+AP (100 each)
+= PA (100 ciascuno)
+
+Max AP (100 each)
+= PA massimi (100 ciascuno)
+
+Game screen: gold and who is in the party
+= Schermata di gioco: oro e chi fa parte del gruppo
+
+Game screen: the earnings and bank account of the four custom boxers
+= Schermata di gioco: guadagni e conto in banca dei quattro pugili creati
+
+Earnings
+= Guadagni
+
+Game screen: Scooby Snacks, bubble gum, soap and monster tokens
+= Schermata di gioco: Scooby Snack, gomme, sapone e gettoni dei mostri
+
+Scooby Snacks
+= Scooby Snack
+
+Bubble gum
+= Gomme da masticare
+
+Bubble gum limit
+= Limite di gomme
+
+Soap
+= Sapone
+
+Soap limit
+= Limite di sapone
+
+Monster tokens
+= Gettoni dei mostri
+
+Game screen: every warrior's Pokémon: species, link experience and IVs
+= Schermata di gioco: i Pokémon di ogni guerriero: specie, esperienza di legame e IV
+
+Link experience
+= Esperienza di legame
+
+HP IV
+= IV PS
+
+Attack IV
+= IV Attacco
+
+Defense IV
+= IV Difesa
+
+Speed IV
+= IV Velocità
+
 The capsules have the names that the save gives them.
 = Le capsule hanno i nomi che dà loro il salvataggio.
 
@@ -79260,6 +79503,60 @@ The save folder on a PlayStation 2 card. Upgrades of the pilot and the three rob
 
 The save folder on a PlayStation 2 card. The energy of Jen's four demon forms. Close the emulator first.
 = La cartella del salvataggio su una scheda PlayStation 2. L'energia delle quattro forme demoniache di Jen. Chiudi prima l'emulatore.
+
+Game screen: the Pokédex and the high scores of both tables
+= Schermata di gioco: il Pokédex e i record di entrambi i tavoli
+
+Hundreds of millions
+= Centinaia di milioni
+
+Game screen: medals and high scores of every game, perfects, reading material and drum kits
+= Schermata di gioco: medaglie e record di ogni gioco, perfetti, letture e batterie
+
+Perfects
+= Perfetti
+
+Achieved
+= Ottenuto
+
+Reading material
+= Letture
+
+Drum kits
+= Batterie
+
+Endless games
+= Giochi infiniti
+
+Game screen: total stars, board records, wins of every character and presents
+= Schermata di gioco: stelle totali, record dei tabelloni, vittorie di ogni personaggio e regali
+
+Total stars
+= Stelle totali
+
+Most stars
+= Record di stelle
+
+Most coins
+= Record di monete
+
+Game screen: total stars, Super Duel points and the board records of every character in all three files
+= Schermata di gioco: stelle totali, punti di Super Duel e record sui tabelloni di ogni personaggio nei tre file
+
+4-Player points
+= Punti a 4 giocatori
+
+1-vs-3 points
+= Punti 1 contro 3
+
+2-vs-2 points
+= Punti 2 contro 2
+
+Battle points
+= Punti battaglia
+
+Board records
+= Record dei tabelloni
 
 Game screen: money, level and experience, items
 = Schermata di gioco: denaro, livello ed esperienza, oggetti

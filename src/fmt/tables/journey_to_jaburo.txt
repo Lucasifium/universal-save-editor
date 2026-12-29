@@ -1,0 +1,90 @@
+!kind|Mobile Suit Gundam: Journey to Jaburo save
+!size|17f0
+!is|190|01
+!is|1b0|01
+!is|e59|33
+!is|e79|33
+!is|f19|33
+!is|f39|33
+!le|36|u16|8
+Progress>Levels unlocked|36|u16|0..8
+Movies>Movie 1|18|b0
+Movies>Movie 2|18|b1
+Movies>Movie 3|18|b2
+Movies>Movie 4|18|b3
+Movies>Movie 5|18|b4
+Movies>Movie 6|18|b5
+Movies>Movie 7|18|b6
+Movies>Movie 8|18|b7
+Movies>Movie 9|19|b0
+Movies>Movie 10|19|b1
+Movies>Movie 11|19|b2
+Movies>Movie 12|19|b3
+Movies>Movie 13|19|b4
+Movies>Movie 14|19|b5
+Movies>Movie 15|19|b6
+Movies>Movie 16|19|b7
+Movies>Movie 17|1a|b0
+Movies>Movie 18|1a|b1
+Movies>Movie 19|1a|b2
+Movies>Movie 20|1a|b3
+Movies>Movie 21|1a|b4
+Movies>Movie 22|1a|b5
+Movies>Movie 23|1a|b6
+Movies>Movie 24|1a|b7
+Movies>Movie 25|1b|b0
+Movies>Movie 26|1b|b1
+Movies>Movie 27|1b|b2
+Movies>Movie 28|1b|b3
+Movies>Movie 29|1b|b4
+Movies>Movie 30|1b|b5
+Movies>Movie 31|1b|b6
+Movies>Movie 32|1b|b7
+Movies>Movie 33|1c|b0
+Movies>Movie 34|1c|b1
+Movies>Movie 35|1c|b2
+Movies>Movie 36|1c|b3
+Movies>Movie 37|1c|b4
+Movies>Movie 38|1c|b5
+Movies>Movie 39|1c|b6
+Movies>Movie 40|1c|b7
+Movies>Movie 41|1d|b0
+Movies>Movie 42|1d|b1
+Movies>Movie 43|1d|b2
+Movies>Movie 44|1d|b3
+Movies>Movie 45|1d|b4
+Movies>Movie 46|1d|b5
+Movies>Movie 47|1d|b6
+Movies>Movie 48|1d|b7
+Mobile suits>Mobile suit 1|20|b0
+Mobile suits>Mobile suit 2|20|b1
+Mobile suits>Mobile suit 3|20|b2
+Mobile suits>Mobile suit 4|20|b3
+Mobile suits>Mobile suit 5|20|b4
+Mobile suits>Mobile suit 6|20|b5
+Mobile suits>Mobile suit 7|20|b6
+Mobile suits>Mobile suit 8|20|b7
+Mobile suits>Mobile suit 9|21|b0
+Mobile suits>Mobile suit 10|21|b1
+Mobile suits>Mobile suit 11|21|b2
+Mobile suits>Mobile suit 12|21|b3
+Mobile suits>Mobile suit 13|21|b4
+Mobile suits>Mobile suit 14|21|b5
+Mobile suits>Mobile suit 15|21|b6
+Mobile suits>Mobile suit 16|21|b7
+Mobile suits>Mobile suit 17|22|b0
+Mobile suits>Mobile suit 18|22|b1
+Mobile suits>Mobile suit 19|22|b2
+Mobile suits>Mobile suit 20|22|b3
+Mobile suits>Mobile suit 21|22|b4
+Mobile suits>Mobile suit 22|22|b5
+Mobile suits>Mobile suit 23|22|b6
+Mobile suits>Mobile suit 24|22|b7
+Mobile suits>Mobile suit 25|23|b0
+Mobile suits>Mobile suit 26|23|b1
+Mobile suits>Mobile suit 27|23|b2
+Mobile suits>Mobile suit 28|23|b3
+Mobile suits>Mobile suit 29|23|b4
+Mobile suits>Mobile suit 30|23|b5
+Mobile suits>Mobile suit 31|23|b6
+Mobile suits>Mobile suit 32|23|b7

@@ -77630,6 +77630,249 @@ Game screen: the money and loan of every company
 Game screen: the resources of every player, and the experience, skills and armies of every hero
 = Экран игры: ресурсы каждого игрока, а также опыт, навыки и армии каждого героя
 
+Dennis
+= Деннис
+
+Game screen: health, ammunition, weapon parts, items and documents
+= Экран игры: здоровье, боеприпасы, детали оружия, предметы и документы
+
+Dog tags
+= Жетоны
+
+Dennis' memos
+= Записки Денниса
+
+Operation manuals
+= Инструкции
+
+Staff logs
+= Журналы персонала
+
+Classified files
+= Секретные файлы
+
+Top secret files
+= Совершенно секретные файлы
+
+Ranch
+= Ранчо
+
+Game screen: gold, fame, items and the monsters raised to each rank
+= Экран игры: золото, слава, предметы и монстры, выращенные до каждого ранга
+
+Monsters raised
+= Выращенные монстры
+
+Game screen: completed chapters and missions and unlocked weapons
+= Экран игры: пройденные главы и миссии и открытое оружие
+
+Game screen: unlocked cars, tracks and cups
+= Экран игры: открытые машины, трассы и кубки
+
+Game screen: unlocked levels, upgrades and snapshots
+= Экран игры: открытые уровни, улучшения и снимки
+
+Shrek's Swamp
+= Болото Шрека
+
+Spooky Forest
+= Жуткий лес
+
+Far Far Away
+= Тридевятое королевство
+
+Ogre Killer
+= Убийца огров
+
+Walking the Path
+= По тропе
+
+Jack and Jill's Farm
+= Ферма Джека и Джилл
+
+Fairy Godmother's
+= У Феи-крёстной
+
+Prison Break
+= Побег из тюрьмы
+
+The Mines
+= Шахты
+
+Final Fight
+= Последний бой
+
+Game screen: characters, caddies, courses, clubs, balls and shop items
+= Экран игры: персонажи, кедди, поля, клюшки, мячи и товары магазина
+
+Pinch Hit Coupons
+= Купоны Pinch Hit
+
+0 to 3 (0 is locked)
+= От 0 до 3 (0 — закрыто)
+
+Caddies
+= Кедди
+
+Game screen: abilities and unlocked levels
+= Экран игры: способности и открытые уровни
+
+Maximo
+= Максимо
+
+Game screen: lives, koins, spirits, keys, armor, shield and sword
+= Экран игры: жизни, монеты, духи, ключи, доспехи, щит и меч
+
+Red keys
+= Красные ключи
+
+Death coins
+= Монеты смерти
+
+Boxers
+= Трусы
+
+Shield energy
+= Энергия щита
+
+Sword power
+= Сила меча
+
+Sword energy
+= Энергия меча
+
+Game screen: lives, health, ammunition and the gallery
+= Экран игры: жизни, здоровье, боеприпасы и галерея
+
+Game screen: unlocked levels, movies and mobile suits
+= Экран игры: открытые уровни, ролики и мобильные доспехи
+
+Mobile suits
+= Мобильные доспехи
+
+Presents
+= Подарки
+
+Game screen: presents found
+= Экран игры: найденные подарки
+
+Game screen: health, gold, weapons, ammunition and shields
+= Экран игры: здоровье, золото, оружие, боеприпасы и щиты
+
+Antidote
+= Противоядие
+
+Quantity (-1 is none)
+= Количество (-1 — нет)
+
+Game screen: machines, classes, cleared circuits and options
+= Экран игры: машины, классы, пройденные трассы и настройки
+
+Extra machines
+= Дополнительные машины
+
+Jet Vermilion
+= Jet Vermilion
+
+Queen class
+= Класс Queen
+
+Championship
+= Чемпионат
+
+Spare machines
+= Запасные машины
+
+Controller
+= Контроллер
+
+Cleared circuits
+= Пройденные трассы
+
+Pawn
+= Pawn
+
+Bishop
+= Bishop
+
+Queen
+= Queen
+
+Game screen: gold and three characters
+= Экран игры: золото и три персонажа
+
+Ammunition and shields
+= Боеприпасы и щиты
+
+Game screen: high scores and MINIMARIO cards
+= Экран игры: рекорды и карточки MINIMARIO
+
+MINIMARIO cards
+= Карточки MINIMARIO
+
+Game screen: the monsters' levels and experience and the items they carry
+= Экран игры: уровень и опыт монстров и их предметы
+
+Game screen: gil, gems and each hero's HP, experience, AP and stats
+= Экран игры: гили, самоцветы, HP, опыт, ОД и характеристики героев
+
+Multiplayer points
+= Очки сетевой игры
+
+AP (100 each)
+= ОД (по 100)
+
+Max AP (100 each)
+= Макс. ОД (по 100)
+
+Game screen: gold and who is in the party
+= Экран игры: золото и состав отряда
+
+Game screen: the earnings and bank account of the four custom boxers
+= Экран игры: заработок и банковский счёт четырёх созданных боксёров
+
+Earnings
+= Заработок
+
+Game screen: Scooby Snacks, bubble gum, soap and monster tokens
+= Экран игры: снэки Скуби, жвачка, мыло и жетоны монстров
+
+Scooby Snacks
+= Снэки Скуби
+
+Bubble gum
+= Жвачка
+
+Bubble gum limit
+= Предел жвачки
+
+Soap
+= Мыло
+
+Soap limit
+= Предел мыла
+
+Monster tokens
+= Жетоны монстров
+
+Game screen: every warrior's Pokémon: species, link experience and IVs
+= Экран игры: покемоны каждого воина: вид, опыт связи и IV
+
+Link experience
+= Опыт связи
+
+HP IV
+= IV HP
+
+Attack IV
+= IV атаки
+
+Defense IV
+= IV защиты
+
+Speed IV
+= IV скорости
+
 The capsules have the names that the save gives them.
 = Капсулы названы так, как в самом сохранении.
 
@@ -79254,6 +79497,60 @@ The save folder on a PlayStation 2 card. Upgrades of the pilot and the three rob
 
 The save folder on a PlayStation 2 card. The energy of Jen's four demon forms. Close the emulator first.
 = Папка сохранения на карте PlayStation 2. Энергия четырёх демонических форм Джен. Сначала закройте эмулятор.
+
+Game screen: the Pokédex and the high scores of both tables
+= Экран игры: Покедекс и рекорды обоих столов
+
+Hundreds of millions
+= Сотни миллионов
+
+Game screen: medals and high scores of every game, perfects, reading material and drum kits
+= Экран игры: медали и рекорды каждой игры, идеальные прохождения, тексты и ударные установки
+
+Perfects
+= Идеальные прохождения
+
+Achieved
+= Получено
+
+Reading material
+= Тексты
+
+Drum kits
+= Ударные установки
+
+Endless games
+= Бесконечные игры
+
+Game screen: total stars, board records, wins of every character and presents
+= Экран игры: всего звёзд, рекорды полей, победы каждого персонажа и подарки
+
+Total stars
+= Всего звёзд
+
+Most stars
+= Больше всего звёзд
+
+Most coins
+= Больше всего монет
+
+Game screen: total stars, Super Duel points and the board records of every character in all three files
+= Экран игры: всего звёзд, очки Super Duel и рекорды каждого персонажа на полях во всех трёх сохранениях
+
+4-Player points
+= Очки «Все против всех»
+
+1-vs-3 points
+= Очки «1 на 3»
+
+2-vs-2 points
+= Очки «2 на 2»
+
+Battle points
+= Очки битв
+
+Board records
+= Рекорды полей
 
 Game screen: money, level and experience, items
 = Экран игры: деньги, уровень и опыт, предметы
