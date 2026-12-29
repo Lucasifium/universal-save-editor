@@ -39636,9 +39636,6 @@ Opens as JSON: money, the roster, stats, equipment and inventory, every value by
 Opens as an Unreal save: every property by name, numbers and text changed in place
 = Si apre come salvataggio Unreal: ogni proprietà per nome, numeri e testo modificati sul posto
 
-Opens as an Unreal save: the packed save data is unpacked, every property shown by name in sections, numbers and text changed in place, and the save's checksum written again
-= Si apre come salvataggio Unreal: i dati compressi del salvataggio vengono decompressi, ogni proprietà è mostrata per nome in sezioni, numeri e testo modificati sul posto, e il checksum del salvataggio viene riscritto
-
 Opens in the Hex view for Value search (find your stud count, then change it); the older TT Games saves are not encrypted. No dedicated screen yet
 = Si apre nella Vista esadecimale per la Ricerca valori (trova il tuo numero di stud, poi modificalo). Ancora nessuna schermata dedicata
 
@@ -70249,3 +70246,78 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 
 {0}: bonuses
 = {0}: bonus
+
+Green loot
+= Bottino verde
+
+Purple loot
+= Bottino viola
+
+Mana upgrades
+= Potenziamenti del mana
+
+Extra skill points
+= Punti abilità extra
+
+MRP
+= MRP
+
+Total MRP
+= MRP totali
+
+Drinks
+= Bevande
+
+Production points
+= Punti produzione
+
+Toilet paper
+= Carta igienica
+
+Premium coins
+= Monete premium
+
+Game screen: money and total money
+= Schermata di gioco: denaro e denaro totale
+
+Game screen: coins, health and drinks
+= Schermata di gioco: monete, salute e bevande
+
+Game screen: renown and the admiral's level
+= Schermata di gioco: fama e livello dell'ammiraglio
+
+Game screen: money and upgrade points
+= Schermata di gioco: denaro e punti potenziamento
+
+Game screen: yarn
+= Schermata di gioco: gomitoli
+
+Game screen: experience and skill points of the party
+= Schermata di gioco: esperienza e punti abilità del gruppo
+
+Game screen: how many of each item you carry
+= Schermata di gioco: quanti pezzi porti di ogni oggetto
+
+Game screen: coins and keys
+= Schermata di gioco: monete e chiavi
+
+Game screen: health and loot
+= Schermata di gioco: salute e bottino
+
+Game screen: money, bait and items
+= Schermata di gioco: denaro, esche e oggetti
+
+Game screen: money and favor
+= Schermata di gioco: denaro e favore
+
+Game screen: gold, energy and tickets
+= Schermata di gioco: oro, energia e biglietti
+
+Game screen: resources and the crew's experience
+= Schermata di gioco: risorse ed esperienza dell'equipaggio
+
+Game screen: money and staff stats
+= Schermata di gioco: denaro e statistiche del personale
+
+Game screen: money and items
+= Schermata di gioco: denaro e oggetti

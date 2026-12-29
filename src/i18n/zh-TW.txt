@@ -39636,9 +39636,6 @@ Opens as JSON: money, the roster, stats, equipment and inventory, every value by
 Opens as an Unreal save: every property by name, numbers and text changed in place
 = 以 Unreal 存檔開啟：每個屬性按名稱列出，數字和文字就地修改
 
-Opens as an Unreal save: the packed save data is unpacked, every property shown by name in sections, numbers and text changed in place, and the save's checksum written again
-= 以 Unreal 存檔開啟：打包的存檔資料會被解包，每個屬性按名稱分節顯示，數字和文字就地修改，存檔的總和檢查碼會重新寫入
-
 Opens in the Hex view for Value search (find your stud count, then change it); the older TT Games saves are not encrypted. No dedicated screen yet
 = 在十六進位檢視中開啟，以便使用數值搜尋（查詢你的 stud 數量，然後修改它）。暫無專屬介面
 
@@ -70241,3 +70238,78 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 
 {0}: bonuses
 = {0}：加成
+
+Green loot
+= 綠色戰利品
+
+Purple loot
+= 紫色戰利品
+
+Mana upgrades
+= 法力升級
+
+Extra skill points
+= 額外技能點
+
+MRP
+= MRP
+
+Total MRP
+= 累計 MRP
+
+Drinks
+= 飲品
+
+Production points
+= 生產點數
+
+Toilet paper
+= 衛生紙
+
+Premium coins
+= 高級貨幣
+
+Game screen: money and total money
+= 遊戲畫面：金錢和累計金錢
+
+Game screen: coins, health and drinks
+= 遊戲畫面：硬幣、生命值和飲品
+
+Game screen: renown and the admiral's level
+= 遊戲畫面：聲望和艦隊司令等級
+
+Game screen: money and upgrade points
+= 遊戲畫面：金錢和升級點數
+
+Game screen: yarn
+= 遊戲畫面：毛線
+
+Game screen: experience and skill points of the party
+= 遊戲畫面：隊伍的經驗和技能點
+
+Game screen: how many of each item you carry
+= 遊戲畫面：攜帶的每種物品數量
+
+Game screen: coins and keys
+= 遊戲畫面：硬幣和鑰匙
+
+Game screen: health and loot
+= 遊戲畫面：生命值和戰利品
+
+Game screen: money, bait and items
+= 遊戲畫面：金錢、魚餌和物品
+
+Game screen: money and favor
+= 遊戲畫面：金錢和人情
+
+Game screen: gold, energy and tickets
+= 遊戲畫面：黃金、能量和票券
+
+Game screen: resources and the crew's experience
+= 遊戲畫面：資源和船員經驗
+
+Game screen: money and staff stats
+= 遊戲畫面：金錢和員工屬性
+
+Game screen: money and items
+= 遊戲畫面：金錢和物品

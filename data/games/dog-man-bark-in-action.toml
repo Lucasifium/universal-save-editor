@@ -1,0 +1,15 @@
+name = "Dog Man: Bark in Action"
+tab = "Player"
+accent = [70, 130, 200]
+kind = ".NET BinaryFormatter (PlayerCampaignData)"
+markers = ["/NumYarn", "/UnlockedSupaGadgetsById", "/EquippedCostumes"]
+subtitle = "Close the game first."
+tiles = [
+    ["Yarn", "/NumYarn"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Yarn", "/NumYarn"],
+]

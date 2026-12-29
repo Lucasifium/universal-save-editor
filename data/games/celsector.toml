@@ -1,0 +1,20 @@
+name = "CelSector"
+tab = "Ammo"
+accent = [90, 150, 160]
+markers = ["/floats/Float_AmmoReserveCurrent_AR", "/bools/Difficulty_RunStarted", "/vector2s/PlayerCheckpointPosition"]
+subtitle = "Close the game first."
+tiles = [
+    ["Assault rifle", "/floats/Float_AmmoReserveCurrent_AR"],
+    ["Rifle", "/floats/Float_AmmoReserveCurrent_Rifle"],
+    ["Shotgun", "/floats/Float_AmmoReserveCurrent_Shotgun"],
+    ["SMG", "/floats/Float_AmmoReserveCurrent_SMG"],
+]
+
+[[sections]]
+title = "Ammo"
+rows = [
+    ["Assault rifle", "/floats/Float_AmmoReserveCurrent_AR"],
+    ["Rifle", "/floats/Float_AmmoReserveCurrent_Rifle"],
+    ["Shotgun", "/floats/Float_AmmoReserveCurrent_Shotgun"],
+    ["SMG", "/floats/Float_AmmoReserveCurrent_SMG"],
+]

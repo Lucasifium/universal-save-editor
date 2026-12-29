@@ -39636,9 +39636,6 @@ Opens as JSON: money, the roster, stats, equipment and inventory, every value by
 Opens as an Unreal save: every property by name, numbers and text changed in place
 = Открывается как сохранение Unreal: каждое свойство по имени, числа и текст меняются на месте
 
-Opens as an Unreal save: the packed save data is unpacked, every property shown by name in sections, numbers and text changed in place, and the save's checksum written again
-= Открывается как сохранение Unreal: упакованные данные сохранения распаковываются, каждое свойство показано по имени в разделах, числа и текст меняются на месте, а контрольная сумма сохранения записывается заново
-
 Opens in the Hex view for Value search (find your stud count, then change it); the older TT Games saves are not encrypted. No dedicated screen yet
 = Открывается в шестнадцатеричном виде для поиска значений (найдите количество своих шипов, затем измените его). Отдельного экрана пока нет
 
@@ -70243,3 +70240,78 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 
 {0}: bonuses
 = {0}: бонусы
+
+Green loot
+= Зелёная добыча
+
+Purple loot
+= Фиолетовая добыча
+
+Mana upgrades
+= Улучшения маны
+
+Extra skill points
+= Дополнительные очки навыков
+
+MRP
+= MRP
+
+Total MRP
+= Всего MRP
+
+Drinks
+= Напитки
+
+Production points
+= Очки производства
+
+Toilet paper
+= Туалетная бумага
+
+Premium coins
+= Премиум-монеты
+
+Game screen: money and total money
+= Экран игры: деньги и всего денег
+
+Game screen: coins, health and drinks
+= Экран игры: монеты, здоровье и напитки
+
+Game screen: renown and the admiral's level
+= Экран игры: слава и уровень адмирала
+
+Game screen: money and upgrade points
+= Экран игры: деньги и очки улучшений
+
+Game screen: yarn
+= Экран игры: пряжа
+
+Game screen: experience and skill points of the party
+= Экран игры: опыт и очки навыков отряда
+
+Game screen: how many of each item you carry
+= Экран игры: количество каждого предмета в инвентаре
+
+Game screen: coins and keys
+= Экран игры: монеты и ключи
+
+Game screen: health and loot
+= Экран игры: здоровье и добыча
+
+Game screen: money, bait and items
+= Экран игры: деньги, наживка и предметы
+
+Game screen: money and favor
+= Экран игры: деньги и расположение
+
+Game screen: gold, energy and tickets
+= Экран игры: золото, энергия и билеты
+
+Game screen: resources and the crew's experience
+= Экран игры: ресурсы и опыт команды
+
+Game screen: money and staff stats
+= Экран игры: деньги и характеристики работников
+
+Game screen: money and items
+= Экран игры: деньги и предметы

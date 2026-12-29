@@ -39636,9 +39636,6 @@ Opens as JSON: money, the roster, stats, equipment and inventory, every value by
 Opens as an Unreal save: every property by name, numbers and text changed in place
 = Unreal 세이브로 열림: 이름이 있는 모든 속성이 표시되며, 숫자와 텍스트는 제자리에서 변경됩니다
 
-Opens as an Unreal save: the packed save data is unpacked, every property shown by name in sections, numbers and text changed in place, and the save's checksum written again
-= Unreal 세이브로 열림: 압축된 세이브 데이터의 압축을 풀고, 이름이 있는 모든 속성을 섹션별로 표시하며, 숫자와 텍스트는 제자리에서 변경되고 세이브의 체크섬이 다시 기록됩니다
-
 Opens in the Hex view for Value search (find your stud count, then change it); the older TT Games saves are not encrypted. No dedicated screen yet
 = 값 검색용 Hex 보기에서 열림(스터드 수를 찾은 다음 변경하세요). 오래된 TT Games 세이브는 암호화되어 있지 않습니다. 전용 화면은 아직 없습니다
 
@@ -70213,3 +70210,78 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 
 {0}: bonuses
 = {0}: 보너스
+
+Green loot
+= 초록 전리품
+
+Purple loot
+= 보라 전리품
+
+Mana upgrades
+= 마나 강화
+
+Extra skill points
+= 추가 기술 점수
+
+MRP
+= MRP
+
+Total MRP
+= 누적 MRP
+
+Drinks
+= 음료
+
+Production points
+= 생산 점수
+
+Toilet paper
+= 화장지
+
+Premium coins
+= 프리미엄 코인
+
+Game screen: money and total money
+= 게임 화면: 돈과 누적 금액
+
+Game screen: coins, health and drinks
+= 게임 화면: 코인, 체력, 음료
+
+Game screen: renown and the admiral's level
+= 게임 화면: 명성과 제독 레벨
+
+Game screen: money and upgrade points
+= 게임 화면: 돈과 강화 점수
+
+Game screen: yarn
+= 게임 화면: 털실
+
+Game screen: experience and skill points of the party
+= 게임 화면: 파티의 경험치와 기술 점수
+
+Game screen: how many of each item you carry
+= 게임 화면: 소지한 아이템별 개수
+
+Game screen: coins and keys
+= 게임 화면: 코인과 열쇠
+
+Game screen: health and loot
+= 게임 화면: 체력과 전리품
+
+Game screen: money, bait and items
+= 게임 화면: 돈, 미끼, 아이템
+
+Game screen: money and favor
+= 게임 화면: 돈과 호의
+
+Game screen: gold, energy and tickets
+= 게임 화면: 골드, 에너지, 티켓
+
+Game screen: resources and the crew's experience
+= 게임 화면: 자원과 승무원 경험치
+
+Game screen: money and staff stats
+= 게임 화면: 돈과 직원 능력치
+
+Game screen: money and items
+= 게임 화면: 돈과 아이템

@@ -39645,9 +39645,6 @@ Opens as JSON: money, the roster, stats, equipment and inventory, every value by
 Opens as an Unreal save: every property by name, numbers and text changed in place
 = Se abre como una partida de Unreal: cada propiedad por nombre, con números y texto modificados en el sitio
 
-Opens as an Unreal save: the packed save data is unpacked, every property shown by name in sections, numbers and text changed in place, and the save's checksum written again
-= Se abre como una partida de Unreal: los datos empaquetados de la partida se desempaquetan, cada propiedad se muestra por nombre en secciones, con números y texto modificados en el sitio, y se reescribe la suma de comprobación de la partida
-
 Opens in the Hex view for Value search (find your stud count, then change it); the older TT Games saves are not encrypted. No dedicated screen yet
 = Se abre en la vista hex para la Búsqueda de valores (encuentra tu cantidad de studs y luego cámbiela). Aún no hay una pantalla específica
 
@@ -70245,3 +70242,78 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 
 {0}: bonuses
 = {0}: bonificaciones
+
+Green loot
+= Botín verde
+
+Purple loot
+= Botín morado
+
+Mana upgrades
+= Mejoras de maná
+
+Extra skill points
+= Puntos de habilidad extra
+
+MRP
+= MRP
+
+Total MRP
+= MRP total
+
+Drinks
+= Bebidas
+
+Production points
+= Puntos de producción
+
+Toilet paper
+= Papel higiénico
+
+Premium coins
+= Monedas premium
+
+Game screen: money and total money
+= Pantalla del juego: dinero y dinero total
+
+Game screen: coins, health and drinks
+= Pantalla del juego: monedas, salud y bebidas
+
+Game screen: renown and the admiral's level
+= Pantalla del juego: renombre y nivel del almirante
+
+Game screen: money and upgrade points
+= Pantalla del juego: dinero y puntos de mejora
+
+Game screen: yarn
+= Pantalla del juego: ovillos
+
+Game screen: experience and skill points of the party
+= Pantalla del juego: experiencia y puntos de habilidad del grupo
+
+Game screen: how many of each item you carry
+= Pantalla del juego: cuántas unidades llevas de cada objeto
+
+Game screen: coins and keys
+= Pantalla del juego: monedas y llaves
+
+Game screen: health and loot
+= Pantalla del juego: salud y botín
+
+Game screen: money, bait and items
+= Pantalla del juego: dinero, cebo y objetos
+
+Game screen: money and favor
+= Pantalla del juego: dinero y favor
+
+Game screen: gold, energy and tickets
+= Pantalla del juego: oro, energía y boletos
+
+Game screen: resources and the crew's experience
+= Pantalla del juego: recursos y experiencia de la tripulación
+
+Game screen: money and staff stats
+= Pantalla del juego: dinero y atributos del personal
+
+Game screen: money and items
+= Pantalla del juego: dinero y objetos

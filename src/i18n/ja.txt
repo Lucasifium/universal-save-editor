@@ -39642,9 +39642,6 @@ Opens as JSON: money, the roster, stats, equipment and inventory, every value by
 Opens as an Unreal save: every property by name, numbers and text changed in place
 = Unreal のセーブとして開きます: すべてのプロパティが名前付きで表示され、数値とテキストをその場で変更します
 
-Opens as an Unreal save: the packed save data is unpacked, every property shown by name in sections, numbers and text changed in place, and the save's checksum written again
-= Unreal のセーブとして開きます: 圧縮されたセーブデータは展開され、すべてのプロパティがセクションごとに名前付きで表示され、数値とテキストをその場で変更し、セーブのチェックサムは書き直されます
-
 Opens in the Hex view for Value search (find your stud count, then change it); the older TT Games saves are not encrypted. No dedicated screen yet
 = 値の検索用に 16進ビューで開きます (スタッド数を探してから変更します)。古い TT Games のセーブは暗号化されていません。専用画面はまだありません
 
@@ -70245,3 +70242,78 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 
 {0}: bonuses
 = {0}: ボーナス
+
+Green loot
+= 緑の戦利品
+
+Purple loot
+= 紫の戦利品
+
+Mana upgrades
+= マナ強化
+
+Extra skill points
+= 追加スキルポイント
+
+MRP
+= MRP
+
+Total MRP
+= 累計MRP
+
+Drinks
+= ドリンク
+
+Production points
+= 生産ポイント
+
+Toilet paper
+= トイレットペーパー
+
+Premium coins
+= プレミアムコイン
+
+Game screen: money and total money
+= ゲーム画面：所持金と累計獲得額
+
+Game screen: coins, health and drinks
+= ゲーム画面：コイン、体力、ドリンク
+
+Game screen: renown and the admiral's level
+= ゲーム画面：名声と提督のレベル
+
+Game screen: money and upgrade points
+= ゲーム画面：所持金と強化ポイント
+
+Game screen: yarn
+= ゲーム画面：毛糸
+
+Game screen: experience and skill points of the party
+= ゲーム画面：パーティの経験値とスキルポイント
+
+Game screen: how many of each item you carry
+= ゲーム画面：所持しているアイテムの個数
+
+Game screen: coins and keys
+= ゲーム画面：コインと鍵
+
+Game screen: health and loot
+= ゲーム画面：体力と戦利品
+
+Game screen: money, bait and items
+= ゲーム画面：所持金、餌、アイテム
+
+Game screen: money and favor
+= ゲーム画面：所持金と好意度
+
+Game screen: gold, energy and tickets
+= ゲーム画面：ゴールド、エネルギー、チケット
+
+Game screen: resources and the crew's experience
+= ゲーム画面：資源と乗組員の経験値
+
+Game screen: money and staff stats
+= ゲーム画面：所持金と従業員の能力値
+
+Game screen: money and items
+= ゲーム画面：所持金とアイテム

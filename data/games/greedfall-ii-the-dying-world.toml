@@ -1,0 +1,22 @@
+name = "GreedFall II: The Dying World"
+tab = "Party"
+accent = [60, 140, 110]
+kind = "GreedFall save"
+markers = ["/Player/Extra skill points", "/Companions/Alvida", "/Party/Area"]
+subtitle = "Close the game first."
+tiles = [
+    ["Experience", "/Player/Experience"],
+    ["Extra skill points", "/Player/Extra skill points"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Experience", "/Player/Experience"],
+    ["Extra skill points", "/Player/Extra skill points"],
+]
+
+[[tables]]
+title = "Companions"
+path = "/Companions"
+cols = [["Experience", "/Experience"], ["Extra skill points", "/Extra skill points"]]

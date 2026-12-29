@@ -39636,9 +39636,6 @@ Opens as JSON: money, the roster, stats, equipment and inventory, every value by
 Opens as an Unreal save: every property by name, numbers and text changed in place
 = Unreal kaydı olarak açılır: her özellik adıyla, sayılar ve metin yerinde değiştirilir
 
-Opens as an Unreal save: the packed save data is unpacked, every property shown by name in sections, numbers and text changed in place, and the save's checksum written again
-= Unreal kaydı olarak açılır: paketlenmiş kayıt verisi açılır, her özellik bölümler halinde adıyla gösterilir, sayılar ve metin yerinde değiştirilir ve kaydın sağlama toplamı yeniden yazılır
-
 Opens in the Hex view for Value search (find your stud count, then change it); the older TT Games saves are not encrypted. No dedicated screen yet
 = Değer arama için Hex görünümünde açılır (stud sayınızı bulun, sonra değiştirin). Henüz özel bir ekran yok
 
@@ -70244,3 +70241,78 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 
 {0}: bonuses
 = {0}: bonuslar
+
+Green loot
+= Yeşil ganimet
+
+Purple loot
+= Mor ganimet
+
+Mana upgrades
+= Mana yükseltmeleri
+
+Extra skill points
+= Ek yetenek puanı
+
+MRP
+= MRP
+
+Total MRP
+= Toplam MRP
+
+Drinks
+= İçecekler
+
+Production points
+= Üretim puanı
+
+Toilet paper
+= Tuvalet kağıdı
+
+Premium coins
+= Premium para
+
+Game screen: money and total money
+= Oyun ekranı: para ve toplam para
+
+Game screen: coins, health and drinks
+= Oyun ekranı: para, can ve içecekler
+
+Game screen: renown and the admiral's level
+= Oyun ekranı: ün ve amiralin seviyesi
+
+Game screen: money and upgrade points
+= Oyun ekranı: para ve yükseltme puanı
+
+Game screen: yarn
+= Oyun ekranı: yumak
+
+Game screen: experience and skill points of the party
+= Oyun ekranı: grubun deneyimi ve yetenek puanları
+
+Game screen: how many of each item you carry
+= Oyun ekranı: taşıdığın her eşyanın sayısı
+
+Game screen: coins and keys
+= Oyun ekranı: para ve anahtarlar
+
+Game screen: health and loot
+= Oyun ekranı: can ve ganimet
+
+Game screen: money, bait and items
+= Oyun ekranı: para, yem ve eşyalar
+
+Game screen: money and favor
+= Oyun ekranı: para ve itibar
+
+Game screen: gold, energy and tickets
+= Oyun ekranı: altın, enerji ve biletler
+
+Game screen: resources and the crew's experience
+= Oyun ekranı: kaynaklar ve mürettebat deneyimi
+
+Game screen: money and staff stats
+= Oyun ekranı: para ve çalışan özellikleri
+
+Game screen: money and items
+= Oyun ekranı: para ve eşyalar

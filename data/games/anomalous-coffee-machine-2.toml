@@ -1,0 +1,24 @@
+name = "Anomalous Coffee Machine 2"
+tab = "Player"
+accent = [150, 100, 70]
+kind = "Godot binary save (store_var)"
+markers = ["/main/game_info/drinks", "/main/active_cups", "/main/bookmarked_forms"]
+subtitle = "Close the game first."
+tiles = [
+    ["Coins", "/main/game_info/coins"],
+    ["Health", "/main/game_info/health"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Coins", "/main/game_info/coins"],
+    ["Health", "/main/game_info/health"],
+]
+
+[[lists]]
+title = "Drinks"
+path = "/main/game_info/drinks"
+shape = "map"
+names = [
+]

@@ -39642,9 +39642,6 @@ Opens as JSON: money, the roster, stats, equipment and inventory, every value by
 Opens as an Unreal save: every property by name, numbers and text changed in place
 = S'ouvre comme une sauvegarde Unreal : chaque propriété par nom, nombres et texte modifiés sur place
 
-Opens as an Unreal save: the packed save data is unpacked, every property shown by name in sections, numbers and text changed in place, and the save's checksum written again
-= S'ouvre comme une sauvegarde Unreal : les données de sauvegarde compressées sont décompressées, chaque propriété est affichée par nom en sections, nombres et texte modifiés sur place, et la somme de contrôle de la sauvegarde réécrite
-
 Opens in the Hex view for Value search (find your stud count, then change it); the older TT Games saves are not encrypted. No dedicated screen yet
 = S'ouvre dans la Vue hexadécimale pour la Recherche de valeur (trouvez votre nombre de studs, puis changez-le) . Pas encore d'écran dédié
 
@@ -70244,3 +70241,78 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 
 {0}: bonuses
 = {0} : bonus
+
+Green loot
+= Butin vert
+
+Purple loot
+= Butin violet
+
+Mana upgrades
+= Améliorations de mana
+
+Extra skill points
+= Points de compétence bonus
+
+MRP
+= MRP
+
+Total MRP
+= MRP total
+
+Drinks
+= Boissons
+
+Production points
+= Points de production
+
+Toilet paper
+= Papier toilette
+
+Premium coins
+= Pièces premium
+
+Game screen: money and total money
+= Écran du jeu : argent et argent total
+
+Game screen: coins, health and drinks
+= Écran du jeu : pièces, santé et boissons
+
+Game screen: renown and the admiral's level
+= Écran du jeu : renommée et niveau de l'amiral
+
+Game screen: money and upgrade points
+= Écran du jeu : argent et points d'amélioration
+
+Game screen: yarn
+= Écran du jeu : pelotes
+
+Game screen: experience and skill points of the party
+= Écran du jeu : expérience et points de compétence du groupe
+
+Game screen: how many of each item you carry
+= Écran du jeu : la quantité de chaque objet transporté
+
+Game screen: coins and keys
+= Écran du jeu : pièces et clés
+
+Game screen: health and loot
+= Écran du jeu : santé et butin
+
+Game screen: money, bait and items
+= Écran du jeu : argent, appâts et objets
+
+Game screen: money and favor
+= Écran du jeu : argent et faveur
+
+Game screen: gold, energy and tickets
+= Écran du jeu : or, énergie et tickets
+
+Game screen: resources and the crew's experience
+= Écran du jeu : ressources et expérience de l'équipage
+
+Game screen: money and staff stats
+= Écran du jeu : argent et statistiques des employés
+
+Game screen: money and items
+= Écran du jeu : argent et objets

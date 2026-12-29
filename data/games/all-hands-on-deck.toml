@@ -1,0 +1,14 @@
+name = "All Hands on Deck"
+tab = "Player"
+accent = [220, 150, 60]
+markers = ["/coins", "/CollectedButtons", "/CompletedMiniatureCutsceneSeen"]
+subtitle = "Close the game first."
+tiles = [
+    ["Coins", "/coins"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Coins", "/coins"],
+]

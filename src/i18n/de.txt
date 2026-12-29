@@ -39642,9 +39642,6 @@ Opens as JSON: money, the roster, stats, equipment and inventory, every value by
 Opens as an Unreal save: every property by name, numbers and text changed in place
 = Öffnet sich als Unreal-Spielstand: jede Eigenschaft nach Namen, Zahlen und Text direkt geändert
 
-Opens as an Unreal save: the packed save data is unpacked, every property shown by name in sections, numbers and text changed in place, and the save's checksum written again
-= Öffnet sich als Unreal-Spielstand: die gepackten Spielstanddaten werden entpackt, jede Eigenschaft wird nach Namen in Abschnitten angezeigt, Zahlen und Text werden direkt geändert und die Prüfsumme des Spielstands wird neu geschrieben
-
 Opens in the Hex view for Value search (find your stud count, then change it); the older TT Games saves are not encrypted. No dedicated screen yet
 = Öffnet sich in der Hex-Ansicht für die Wertsuche (die Stud-Anzahl finden, dann ändern). Noch keine eigene Spielansicht
 
@@ -70247,3 +70244,78 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 
 {0}: bonuses
 = {0}: Boni
+
+Green loot
+= Grüne Beute
+
+Purple loot
+= Violette Beute
+
+Mana upgrades
+= Mana-Verbesserungen
+
+Extra skill points
+= Zusätzliche Talentpunkte
+
+MRP
+= MRP
+
+Total MRP
+= MRP insgesamt
+
+Drinks
+= Getränke
+
+Production points
+= Produktionspunkte
+
+Toilet paper
+= Toilettenpapier
+
+Premium coins
+= Premiummünzen
+
+Game screen: money and total money
+= Spielbildschirm: Geld und insgesamt verdientes Geld
+
+Game screen: coins, health and drinks
+= Spielbildschirm: Münzen, Gesundheit und Getränke
+
+Game screen: renown and the admiral's level
+= Spielbildschirm: Ansehen und die Stufe des Admirals
+
+Game screen: money and upgrade points
+= Spielbildschirm: Geld und Verbesserungspunkte
+
+Game screen: yarn
+= Spielbildschirm: Wolle
+
+Game screen: experience and skill points of the party
+= Spielbildschirm: Erfahrung und Talentpunkte der Gruppe
+
+Game screen: how many of each item you carry
+= Spielbildschirm: die Anzahl jedes getragenen Gegenstands
+
+Game screen: coins and keys
+= Spielbildschirm: Münzen und Schlüssel
+
+Game screen: health and loot
+= Spielbildschirm: Gesundheit und Beute
+
+Game screen: money, bait and items
+= Spielbildschirm: Geld, Köder und Gegenstände
+
+Game screen: money and favor
+= Spielbildschirm: Geld und Gunst
+
+Game screen: gold, energy and tickets
+= Spielbildschirm: Gold, Energie und Tickets
+
+Game screen: resources and the crew's experience
+= Spielbildschirm: Rohstoffe und die Erfahrung der Crew
+
+Game screen: money and staff stats
+= Spielbildschirm: Geld und Werte der Angestellten
+
+Game screen: money and items
+= Spielbildschirm: Geld und Gegenstände

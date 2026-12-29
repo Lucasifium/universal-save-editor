@@ -1,0 +1,17 @@
+name = "Ace Combat 8: Wings of Theve"
+tab = "Campaign"
+accent = [60, 130, 190]
+kind = "Unreal Engine save (LiveCampaignSaveGame)"
+markers = ["/Section 1/CurrentMRP", "/Section 2/AircraftTypeRecords"]
+subtitle = "Close the game first."
+tiles = [
+    ["MRP", "/Section 1/CurrentMRP"],
+    ["Total MRP", "/Section 1/TotalMRP"],
+]
+
+[[sections]]
+title = "Campaign"
+rows = [
+    ["MRP", "/Section 1/CurrentMRP"],
+    ["Total MRP", "/Section 1/TotalMRP"],
+]

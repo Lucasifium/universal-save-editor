@@ -1,0 +1,21 @@
+name = "Mages of Mystralia"
+tab = "Hero"
+accent = [120, 90, 200]
+kind = ".NET BinaryFormatter (PlayerData)"
+markers = ["/healthUpgradeIndex", "/manaUpgradeIndex", "/unlockedBossSouls", "/purpleLoot"]
+subtitle = "Close the game first."
+tiles = [
+    ["Health", "/healthPoints"],
+    ["Green loot", "/greenLoot"],
+    ["Purple loot", "/purpleLoot"],
+]
+
+[[sections]]
+title = "Hero"
+rows = [
+    ["Health", "/healthPoints"],
+    ["Green loot", "/greenLoot"],
+    ["Purple loot", "/purpleLoot"],
+    ["Health upgrades", "/healthUpgradeIndex"],
+    ["Mana upgrades", "/manaUpgradeIndex"],
+]
