@@ -80215,3 +80215,321 @@ A GameCube save (.gci). You can change coins.
 
 Game screen: every Pokémon in the boxes: level, nature, held item, moves, friendship, IVs and EVs
 = 遊戲畫面：盒子裡的每隻寶可夢：等級、性格、攜帶物品、招式、親密度、個體值和努力值
+
+Big Renewal Bean
+= Big Renewal Bean
+
+Blue karma
+= 藍色業力
+
+Blue tickets
+= 藍色票券
+
+Blue totem
+= 藍色圖騰
+
+Bonuses
+= 獎勵道具
+
+Canned Power
+= Canned Power
+
+Canned Stamina
+= Canned Stamina
+
+Dark blue tickets
+= 深藍色票券
+
+Exp Charm L
+= Exp Charm L
+
+Exp Charm M
+= Exp Charm M
+
+Exp Charm S
+= Exp Charm S
+
+Extra time
+= 額外時間
+
+Fence
+= 圍欄
+
+Game screen: CP and the day
+= 遊戲畫面：CP 和天數
+
+Game screen: CP, the day, races, wins and losses
+= 遊戲畫面：CP、天數、比賽、勝場和敗場
+
+Game screen: EXP
+= 遊戲畫面：經驗值
+
+Game screen: Zeni, tickets and items
+= 遊戲畫面：澤尼、票券和物品
+
+Game screen: charms, canned food and renewal beans
+= 遊戲畫面：護符、罐頭和 Renewal Bean
+
+Game screen: coins and tokens
+= 遊戲畫面：硬幣和代幣
+
+Game screen: gil, each mirage's experience and the items you own
+= 遊戲畫面：金幣（Gil）、每個幻象的經驗值和持有的物品
+
+Game screen: light rings, experience, and the level of every bonus, totem and part of the ziggurat
+= 遊戲畫面：光環、經驗值，以及每個獎勵道具、圖騰和神塔各部分的等級
+
+Game screen: money and the Job Points of every job
+= 遊戲畫面：金錢和每個職業的職業點數
+
+Game screen: money, and each character's level, EXP and HP
+= 遊戲畫面：金錢，以及每個角色的等級、經驗值和 HP
+
+Game screen: money, karma, and the level, HP and MP of Hayato and Lua
+= 遊戲畫面：金錢、業力，以及 Hayato 和 Lua 的等級、HP 和 MP
+
+Game screen: rupees, health, and every treasure and bug with a Max crafting materials button, for each slot
+= 遊戲畫面：每個存檔位的盧比、生命值，以及所有寶物和昆蟲（附有「製作材料拉滿」按鈕）
+
+Game screen: rupees, health, magic, equipment, ammunition, items, masks, songs and boss remains
+= 遊戲畫面：盧比、生命值、魔力、裝備、彈藥、物品、面具、歌曲和首領遺骸
+
+Game screen: the best scores and times of every level and of the infinite mode
+= 遊戲畫面：每個關卡和無盡模式的最佳得分和時間
+
+Game screen: the completed levels, and the weapons, history, letters and research you have found
+= 遊戲畫面：已完成的關卡，以及找到的武器、歷史、信件和研究
+
+Game screen: the gold of the party
+= 遊戲畫面：隊伍的金幣
+
+Game screen: the keys that unlock songs
+= 遊戲畫面：用於解鎖歌曲的鑰匙
+
+Game screen: the power level of all seven characters
+= 遊戲畫面：全部七名角色的力量等級
+
+Game screen: weapons, ammunition, medipacks, flares and secrets
+= 遊戲畫面：武器、彈藥、醫療包、照明棒和祕密
+
+Game screen: yen, and each character's level, HP, EP and stats
+= 遊戲畫面：日圓，以及每個角色的等級、HP、EP 和屬性
+
+Game screen: yen, and how many you have of every item you hold
+= 遊戲畫面：日圓，以及持有的每種物品的數量
+
+Game screen: your lives, and the score of every level and whether it is finished
+= 遊戲畫面：你的生命數，以及每個關卡的得分和是否已完成
+
+Game screen: your lives, and the score of every level you have finished
+= 遊戲畫面：你的生命數，以及每個已完成關卡的得分
+
+GameSave.sav (title id 0100FE701475A000)
+= GameSave.sav（title id 0100FE701475A000）
+
+Gold tickets
+= 金色票券
+
+Grappling hooks
+= 抓鉤
+
+Great Renewal Bean
+= Great Renewal Bean
+
+Great Skill Charm
+= Great Skill Charm
+
+Green totem
+= 綠色圖騰
+
+Guardian Charm L
+= Guardian Charm L
+
+Guardian Charm M
+= Guardian Charm M
+
+Guardian Charm S
+= Guardian Charm S
+
+Hayato
+= Hayato
+
+Health (quarters of a heart)
+= 生命值（四分之一顆心）
+
+Hint
+= 提示
+
+Infinite mode
+= 無盡模式
+
+Job Points
+= 職業點數
+
+Letters
+= 信件
+
+Light rings
+= 光環
+
+Lua
+= Lua
+
+Max health (quarters of a heart)
+= 最大生命值（四分之一顆心）
+
+Mirages
+= 幻象
+
+MySaveData0 and up (title id 01008A000A404000)
+= MySaveData0 及後續（title id 01008A000A404000）
+
+One color
+= 單色
+
+Orange totem
+= 橙色圖騰
+
+Purple karma
+= 紫色業力
+
+Purple totem
+= 紫色圖騰
+
+Red karma
+= 紅色業力
+
+Red totem
+= 紅色圖騰
+
+Renewal Bean
+= Renewal Bean
+
+Score 1: seconds
+= 得分 1：秒
+
+Score 2: seconds
+= 得分 2：秒
+
+Score 3: seconds
+= 得分 3：秒
+
+Score 4
+= 得分 4
+
+Score 4: seconds
+= 得分 4：秒
+
+Score 5
+= 得分 5
+
+Score 5: seconds
+= 得分 5：秒
+
+Searing Torch
+= Searing Torch
+
+Skill Charm
+= Skill Charm
+
+Slot 1: bugs
+= 存檔位 1: 昆蟲
+
+Slot 1: treasures
+= 存檔位 1: 寶物
+
+Slot 2: bugs
+= 存檔位 2: 昆蟲
+
+Slot 2: treasures
+= 存檔位 2: 寶物
+
+Slot 3: bugs
+= 存檔位 3: 昆蟲
+
+Slot 3: treasures
+= 存檔位 3: 寶物
+
+Small Renewal Bean
+= Small Renewal Bean
+
+Super mode
+= 超級模式
+
+Totems
+= 圖騰
+
+UserProfile0 (title id 010033700418A000)
+= UserProfile0（title id 010033700418A000）
+
+Wave 1
+= 第1波
+
+Wave 1: seconds
+= 第1波：秒
+
+Wave 2
+= 第2波
+
+Wave 2: seconds
+= 第2波：秒
+
+Wave 3
+= 第3波
+
+Wave 3: seconds
+= 第3波：秒
+
+Wave 4
+= 第4波
+
+Wave 4: seconds
+= 第4波：秒
+
+Wave 5
+= 第5波
+
+Wave 5: seconds
+= 第5波：秒
+
+White totem
+= 白色圖騰
+
+Wideshot ammo
+= 寬射彈藥
+
+Yellow totem
+= 黃色圖騰
+
+Ziggurat
+= 金字形神塔
+
+backup_slot1.dat (title id 0100DDD0085A4000)
+= backup_slot1.dat（title id 0100DDD0085A4000）
+
+gamedata on Switch (title id 010072000BD32000), gamedata0000.sav on PS Vita
+= Switch 上為 gamedata（title id 010072000BD32000），PS Vita 上為 gamedata0000.sav
+
+playerprefs/intmap (title id 0100A7F002830000)
+= playerprefs/intmap（title id 0100A7F002830000）
+
+save.bin (title id 0100C3300D8C4000)
+= save.bin（title id 0100C3300D8C4000）
+
+save0.bin and up (79,384 bytes)
+= save0.bin 及後續（79,384 位元組）
+
+save_1.bin and up (title id 0100A9400C9C2000)
+= save_1.bin 及後續（title id 0100A9400C9C2000）
+
+save_play_data.dat (title id 0100E5E00C464000)
+= save_play_data.dat（title id 0100E5E00C464000）
+
+savedGame0.xml and up (title id 010048F007ADE000)
+= savedGame0.xml 及後續（title id 010048F007ADE000）
+
+systemData (title id 01007AD00013E000)
+= systemData（title id 01007AD00013E000）
+
+wiiking2.sav (title id 01002DA013484000)
+= wiiking2.sav（title id 01002DA013484000）

@@ -411,16 +411,18 @@ fn legion(b: &mut Builder, d: &[u8]) {
 /// Which of the three Jak and Daxter games a `bank` file is from. One that was never saved to has
 /// no mark.
 fn bank(d: &[u8]) -> Option<usize> {
-    let game = [0x1_1800, 0x2_1800, 0x1_F800].iter().position(|n| *n == d.len())?;
+    let game = BANKS.iter().position(|n| [n.0, n.0 + n.1].contains(&d.len()))?;
     let sum = le32_or_0(d, 4);
     (le32_or_0(d, 0) != 0 && le32_or_0(d, 8) == MARK && sum == bank_sum(d) && has(d, footer(d), &d[..12])).then_some(game)
 }
 
 const MARK: u32 = 0x1234_5678;
+/// How long a bank of each game is, and how many bytes the PS Vita puts after it.
+const BANKS: [(usize, usize); 3] = [(0x1_1800, 12), (0x2_1800, 12), (0x1_F800, 4)];
 
 /// The header is there once more behind the data, then 0x1000 unused bytes.
 fn footer(d: &[u8]) -> usize {
-    d.len() - 0x1400
+    d.len() / 0x800 * 0x800 - 0x1400
 }
 
 fn bank_sum(d: &[u8]) -> u32 {

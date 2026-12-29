@@ -1,0 +1,81 @@
+name = "Tobu Tobu Girl (Game Boy, emulator saves)"
+tab = "Scores"
+accent = [220, 110, 150]
+kind = "Tobu Tobu Girl save"
+markers = []
+subtitle = "Close the emulator first."
+
+[[sections]]
+title = "Level 1"
+rows = [
+    ["Score 1", "/Level 1/Score 1"],
+    ["Score 1: seconds", "/Level 1/Score 1: seconds"],
+    ["Score 2", "/Level 1/Score 2"],
+    ["Score 2: seconds", "/Level 1/Score 2: seconds"],
+    ["Score 3", "/Level 1/Score 3"],
+    ["Score 3: seconds", "/Level 1/Score 3: seconds"],
+    ["Score 4", "/Level 1/Score 4"],
+    ["Score 4: seconds", "/Level 1/Score 4: seconds"],
+    ["Score 5", "/Level 1/Score 5"],
+    ["Score 5: seconds", "/Level 1/Score 5: seconds"],
+]
+
+[[sections]]
+title = "Level 2"
+rows = [
+    ["Score 1", "/Level 2/Score 1"],
+    ["Score 1: seconds", "/Level 2/Score 1: seconds"],
+    ["Score 2", "/Level 2/Score 2"],
+    ["Score 2: seconds", "/Level 2/Score 2: seconds"],
+    ["Score 3", "/Level 2/Score 3"],
+    ["Score 3: seconds", "/Level 2/Score 3: seconds"],
+    ["Score 4", "/Level 2/Score 4"],
+    ["Score 4: seconds", "/Level 2/Score 4: seconds"],
+    ["Score 5", "/Level 2/Score 5"],
+    ["Score 5: seconds", "/Level 2/Score 5: seconds"],
+]
+
+[[sections]]
+title = "Level 3"
+rows = [
+    ["Score 1", "/Level 3/Score 1"],
+    ["Score 1: seconds", "/Level 3/Score 1: seconds"],
+    ["Score 2", "/Level 3/Score 2"],
+    ["Score 2: seconds", "/Level 3/Score 2: seconds"],
+    ["Score 3", "/Level 3/Score 3"],
+    ["Score 3: seconds", "/Level 3/Score 3: seconds"],
+    ["Score 4", "/Level 3/Score 4"],
+    ["Score 4: seconds", "/Level 3/Score 4: seconds"],
+    ["Score 5", "/Level 3/Score 5"],
+    ["Score 5: seconds", "/Level 3/Score 5: seconds"],
+]
+
+[[sections]]
+title = "Level 4"
+rows = [
+    ["Score 1", "/Level 4/Score 1"],
+    ["Score 1: seconds", "/Level 4/Score 1: seconds"],
+    ["Score 2", "/Level 4/Score 2"],
+    ["Score 2: seconds", "/Level 4/Score 2: seconds"],
+    ["Score 3", "/Level 4/Score 3"],
+    ["Score 3: seconds", "/Level 4/Score 3: seconds"],
+    ["Score 4", "/Level 4/Score 4"],
+    ["Score 4: seconds", "/Level 4/Score 4: seconds"],
+    ["Score 5", "/Level 4/Score 5"],
+    ["Score 5: seconds", "/Level 4/Score 5: seconds"],
+]
+
+[[sections]]
+title = "Infinite mode"
+rows = [
+    ["Wave 1", "/Infinite mode/Wave 1"],
+    ["Wave 1: seconds", "/Infinite mode/Wave 1: seconds"],
+    ["Wave 2", "/Infinite mode/Wave 2"],
+    ["Wave 2: seconds", "/Infinite mode/Wave 2: seconds"],
+    ["Wave 3", "/Infinite mode/Wave 3"],
+    ["Wave 3: seconds", "/Infinite mode/Wave 3: seconds"],
+    ["Wave 4", "/Infinite mode/Wave 4"],
+    ["Wave 4: seconds", "/Infinite mode/Wave 4: seconds"],
+    ["Wave 5", "/Infinite mode/Wave 5"],
+    ["Wave 5: seconds", "/Infinite mode/Wave 5: seconds"],
+]

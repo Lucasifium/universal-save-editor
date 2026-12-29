@@ -1,0 +1,18 @@
+name = "Tangledeep (Switch)"
+tab = "Hero"
+accent = [130, 90, 60]
+kind = "Tangledeep (Switch) save"
+markers = []
+subtitle = "Close the emulator first."
+
+[[sections]]
+title = "Hero"
+rows = [
+    ["Money", "/Hero/Money"],
+    ["Level", "/Hero/Level"],
+]
+
+[[lists]]
+title = "Job Points"
+path = "/Job Points"
+shape = "map"
