@@ -81500,6 +81500,163 @@ Play count
 Triforce piece
 = Fragment de Triforce
 
+# src/fmt/pc/the_surge.rs
+
+autosave0.sav and its neighbours from Steam\\userdata\\<account>\\378540\\remote. Your tech scrap, and the upgrade materials you hold. Close the game first.
+= autosave0.sav et ses voisins dans Steam\userdata\<account>\378540\remote. Votre ferraille technologique et les matériaux d'amélioration que vous avez. Fermez d'abord le jeu.
+
+autosave0.sav and its neighbours from Steam\\userdata\\<account>\\644830\\remote. Your tech scrap. Close the game first.
+= autosave0.sav et ses voisins dans Steam\userdata\<account>\644830\remote. Votre ferraille technologique. Fermez d'abord le jeu.
+
+Core level
+= Niveau du noyau
+
+Tech scrap carried
+= Ferraille technologique sur vous
+
+Tech scrap banked
+= Ferraille technologique en banque
+
+Tier 1
+= Niveau 1
+
+Tier 2
+= Niveau 2
+
+Tier 3
+= Niveau 3
+
+Tier 4
+= Niveau 4
+
+Tier 5
+= Niveau 5
+
+Tier 6
+= Niveau 6
+
+Tier 7
+= Niveau 7
+
+Tier 8
+= Niveau 8
+
+Tier 9
+= Niveau 9
+
+Tier 10
+= Niveau 10
+
+Game screen: tech scrap. Core level and upgrade materials are shown
+= Écran de jeu : ferraille technologique. Le niveau du noyau et les matériaux d'amélioration sont affichés
+
+Game screen: tech scrap. Core level is shown
+= Écran de jeu : ferraille technologique. Le niveau du noyau est affiché
+
+# src/fmt/pc/pvz_replanted.rs
+
+0.pb.dat from %LOCALAPPDATA%\\PopCap Games\\PvZ Replanted\\<Steam id>. Money, the Adventure level, game modes and Crazy Dave's shop. Close the game first.
+= 0.pb.dat dans %LOCALAPPDATA%\PopCap Games\PvZ Replanted\<Steam id>. Argent, niveau du mode Aventure, modes de jeu et magasin de Crazy Dave. Fermez d'abord le jeu.
+
+Zen Garden plants
+= Plantes du jardin zen
+
+Mini-games unlocked
+= Mini-jeux débloqués
+
+Puzzle mode unlocked
+= Mode Puzzle débloqué
+
+Survival mode unlocked
+= Mode Survie débloqué
+
+Crazy Dave's shop
+= Magasin de Crazy Dave
+
+Game screen: money, Adventure level and completions, game modes and Crazy Dave's shop
+= Écran de jeu : argent, niveau et fins du mode Aventure, modes de jeu et magasin de Crazy Dave
+
+# src/fmt/pc/darkness2.rs
+
+CONTINUE.SAV from %APPDATA%\\DarknessII\\<Steam id>. The essence you can spend at a talent shrine. Close the game first.
+= CONTINUE.SAV dans %APPDATA%\DarknessII\<Steam id>. L'essence que vous pouvez dépenser à un autel de talents. Fermez d'abord le jeu.
+
+Jackie
+= Jackie
+
+Essence to spend
+= Essence à dépenser
+
+Talents bought
+= Talents achetés
+
+Darkness guns
+= Armes des Ténèbres
+
+Game screen: essence to spend and relics. Talents and ammo are shown
+= Écran de jeu : essence à dépenser et reliques. Les talents et les munitions sont affichés
+
+# src/fmt/pc/blood_knights.rs
+
+autosave0.sav and its neighbours from Documents\\BloodKnights\\save. Your gold. Close the game first.
+= autosave0.sav et ses voisins dans Documents\BloodKnights\save. Votre or. Fermez d'abord le jeu.
+
+# src/fmt/onimusha2.rs
+
+data001Slot.bin in Steam\\userdata\\<account>\\3046600\\remote\\win64_save, which holds all save slots. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Money, souls and the counts of items, ammunition and gifts in every used slot. Close the game and turn Steam Cloud off for it first.
+= data001Slot.bin dans Steam\userdata\<account>\3046600\remote\win64_save, qui contient tous les emplacements. La clé propre à la sauvegarde l'ouvre et sa somme de contrôle est refaite à l'enregistrement ; elle reste liée au compte qui l'a créée. Argent, âmes et quantités d'objets, de munitions et de cadeaux de chaque emplacement utilisé. Fermez d'abord le jeu et désactivez Steam Cloud pour lui.
+
+Slot 17
+= Emplacement 17
+
+Slot 18
+= Emplacement 18
+
+Slot 19
+= Emplacement 19
+
+Slot 20
+= Emplacement 20
+
+Slot 9: items
+= Emplacement 9 : objets
+
+Slot 10: items
+= Emplacement 10 : objets
+
+Slot 11: items
+= Emplacement 11 : objets
+
+Slot 12: items
+= Emplacement 12 : objets
+
+Slot 13: items
+= Emplacement 13 : objets
+
+Slot 14: items
+= Emplacement 14 : objets
+
+Slot 15: items
+= Emplacement 15 : objets
+
+Slot 16: items
+= Emplacement 16 : objets
+
+Slot 17: items
+= Emplacement 17 : objets
+
+Slot 18: items
+= Emplacement 18 : objets
+
+Slot 19: items
+= Emplacement 19 : objets
+
+Slot 20: items
+= Emplacement 20 : objets
+
+Game screen: money, souls, items, ammunition and gifts in every slot
+= Écran de jeu : argent, âmes, objets, munitions et cadeaux de chaque emplacement
+
 campaign.mlk. The money of every save slot. Close the game first.
 = campaign.mlk. L'argent de chaque emplacement de sauvegarde. Fermez d'abord le jeu.
 
@@ -81608,20 +81765,8 @@ Difficulty (0 Hard, 1 Casual)
 Game screen: the difficulty. Every story flag, character, room and object opens by name in the Tree
 = Écran de jeu : la difficulté. Chaque marqueur de l'histoire, personnage, lieu et objet s'ouvre par son nom dans l'Arbre
 
-CONTINUE.SAV in the folder named after your Steam account. Dark Essence, talent points, health, ammo and relics. Restarting a level goes back to what you had when it began. Close the game first.
-= CONTINUE.SAV dans le dossier au numéro de votre compte Steam. Essence sombre, points de talent, santé, munitions et reliques. Recommencer un niveau rend ce que vous aviez à son début. Fermez d'abord le jeu.
-
-Dark Essence
-= Essence sombre
-
 Gas cans
 = Bidons d'essence
-
-Darkness gun ammo
-= Munitions des armes des Ténèbres
-
-Game screen: Dark Essence, talent points, health, ammo and relics
-= Écran de jeu : essence sombre, points de talent, santé, munitions et reliques
 
 <name>.gk3 from the game folder. The score, who has each item, and the events that have given their points. Close the game first.
 = <name>.gk3 dans le dossier du jeu. Le score, qui a chaque objet et les événements qui ont déjà donné leurs points. Fermez d'abord le jeu.

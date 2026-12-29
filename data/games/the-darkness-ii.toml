@@ -1,31 +1,34 @@
 name = "The Darkness II"
 tab = "Jackie"
-accent = [140, 30, 60]
+accent = [150, 45, 60]
 kind = "The Darkness II save"
-markers = ["/Player/Dark Essence"]
-subtitle = '''CONTINUE.SAV in the folder named after your Steam account. Dark Essence, talent points, health, ammo and relics. Restarting a level goes back to what you had when it began. Close the game first.'''
+markers = ["/Jackie/Essence to spend"]
+subtitle = '''CONTINUE.SAV from %APPDATA%\DarknessII\<Steam id>. The essence you can spend at a talent shrine. Close the game first.'''
 tiles = [
-    ["Level", "/Save/Level"],
-    ["Dark Essence", "/Player/Dark Essence"],
-    ["Talent points", "/Player/Talent points"],
+    ["Essence to spend", "/Jackie/Essence to spend"],
+    ["Talents bought", "/Jackie/Talents bought"],
 ]
 
-[[lists]]
-title = "Player"
-path = "/Player"
-shape = "map"
+[[sections]]
+title = "Jackie"
+rows = [
+    ["Essence to spend", "/Jackie/Essence to spend"],
+    ["Talents bought", "/Jackie/Talents bought"],
+]
 
-[[lists]]
-title = "Ammo"
-path = "/Ammo"
-shape = "map"
+[[sections]]
+title = "Ammunition"
+rows = [
+    ["Pistol", "/Ammunition/Pistol"],
+    ["SMG", "/Ammunition/SMG"],
+    ["Assault rifle", "/Ammunition/Assault rifle"],
+    ["Shotgun", "/Ammunition/Shotgun"],
+    ["Sniper rifle", "/Ammunition/Sniper rifle"],
+    ["Gas can", "/Ammunition/Gas can"],
+    ["Darkness guns", "/Ammunition/Darkness guns"],
+]
 
 [[tables]]
 title = "Relics"
 path = "/Relics"
 cols = [["Found", "/Found"]]
-
-[[tables]]
-title = "Talents"
-path = "/Talents"
-cols = [["Level", "/Level"]]

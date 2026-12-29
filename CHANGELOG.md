@@ -8,7 +8,6 @@
 - New game: Blue Madonna: A Carol Reed Mystery (items and the state of the story).
 - New game: East Side Story: A Carol Reed Mystery (items and the state of the story).
 - New game: Gabriel Knight 3: Blood of the Sacred, Blood of the Damned (score, who has each item, and the events that gave points).
-- New game: The Darkness II (Dark Essence, talent points, health, ammo and relics).
 - New game: Return to Monkey Island (the difficulty, and every story flag by name).
 - New game: Aliens versus Predator (health, armor, weapons with their ammo, and the saves left in the level).
 - New game: Army of Ruin (the money of every save slot).
@@ -18,6 +17,13 @@
 - New game: Mouse: P.I. For Hire (health, armor, cash, weapon upgrades and ammo).
 - Duke Nukem 3D: saves of version 1.3 open, those of Life's a Beach and Duke It Out in D.C. included.
 - Redneck Rampage: Rides Again saves open.
+- New game: The Surge (tech scrap).
+- New game: The Surge 2 (tech scrap).
+- New game: Onimusha 2: Samurai's Destiny (2025) (money, souls, items, ammunition and gifts in every slot).
+- New game: Plants vs. Zombies: Replanted (money, the Adventure level, game modes and Crazy Dave's shop).
+- New game: The Darkness II (essence and relics).
+- New game: Blood Knights (gold).
+- New game: Dark Souls II, the original release (DARKSII0000.sl2) (the same screen as Scholar of the First Sin).
 - New game: Super Mario Galaxy 2 (Switch) (for each slot the lives, Star Bits, coins, deaths, the Hungry Lumas, the Power Star gates, and every Power Star and Comet Medal by world).
 - New game: Super Mario Galaxy (Switch) (for each slot and for Mario and Luigi the Star Bits, deaths, the Hungry Lumas and every Power Star by portal).
 - New game: The Legend of Zelda (NES, emulator saves) (rupees, keys, bombs, heart containers, equipment, and the map, compass and Triforce piece of every level).
