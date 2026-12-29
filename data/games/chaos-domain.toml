@@ -1,0 +1,29 @@
+name = "Chaos Domain"
+tab = "Profile"
+accent = [200, 110, 50]
+kind = "Unreal Engine 3 save"
+markers = ["/ArsenalUpgrades", "/Credits", "/KilledDronesCount"]
+subtitle = '''Close the game first.'''
+tiles = [["Credits", "/Credits"]]
+
+[[sections]]
+title = "Profile"
+rows = [
+    ["Credits", "/Credits"],
+    ["Enemies killed", "/KilledBots"],
+    ["Drones destroyed", "/KilledDronesCount"],
+    ["Medkits used", "/UseMedKitCount"],
+    ["Weapons picked up", "/WeaponPickUpCount"],
+]
+
+[[tables]]
+title = "Weapons"
+path = "/ArsenalUpgrades"
+name = ["/ObjectClass"]
+cols = [["Upgrade level", "/Level"]]
+
+[[tables]]
+title = "Missions"
+path = "/Levels/*/Zones"
+name = ["/ZoneName"]
+cols = [["Stars", "/LevelResultStars"], ["Score", "/LevelResultScore"], ["Status", "/ZoneStatus"]]

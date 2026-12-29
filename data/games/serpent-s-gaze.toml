@@ -1,0 +1,64 @@
+name = "Serpent's Gaze"
+tab = "Progress"
+accent = [150, 70, 170]
+kind = "Serpent's Gaze save"
+markers = ["/Aspects"]
+subtitle = '''Close the game first.'''
+tiles = [["Runs", "/Runs/Started"], ["Won", "/Runs/Won"]]
+
+[[sections]]
+title = "Runs"
+rows = [
+    ["Started", "/Runs/Started"],
+    ["Won", "/Runs/Won"],
+]
+
+[[tables]]
+title = "Aspects"
+path = "/Aspects"
+cols = [["Times", ""]]
+
+[[tables]]
+title = "Weapons"
+path = "/Weapons"
+cols = [["Times", ""]]
+
+[[tables]]
+title = "Seeds"
+path = "/Seeds"
+cols = [["Times", ""]]
+
+[[tables]]
+title = "Blessings"
+path = "/Blessings"
+cols = [["Times", ""]]
+
+[[tables]]
+title = "Callings"
+path = "/Callings"
+cols = [["Times", ""]]
+
+[[tables]]
+title = "Relics"
+path = "/Relics"
+cols = [["Times", ""]]
+
+[[tables]]
+title = "Curses"
+path = "/Curses"
+cols = [["Times", ""]]
+
+[[tables]]
+title = "Prayers"
+path = "/Prayers"
+cols = [["Times", ""]]
+
+[[tables]]
+title = "Bosses defeated"
+path = "/Bosses defeated"
+cols = [["Times", ""]]
+
+[[tables]]
+title = "Boss kills while blessed"
+path = "/Boss kills while blessed"
+cols = [["Times", ""]]

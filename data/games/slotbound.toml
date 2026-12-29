@@ -1,0 +1,16 @@
+name = "Slotbound"
+tab = "Progress"
+accent = [200, 140, 50]
+kind = "Lua table"
+markers = ["/originite", "/upgrades", "/endless"]
+subtitle = "save_fallback.dat. Close the game first."
+tiles = [
+    ["Originite", "/originite"],
+]
+
+[[sections]]
+title = "Progress"
+rows = [
+    ["Originite", "/originite"],
+    ["Runs played", "/achievements/played"],
+]
