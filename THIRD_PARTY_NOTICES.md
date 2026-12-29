@@ -541,6 +541,15 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [melvor (Melvor Idle 2 save layout)](https://github.com/aevv/melvor) | Matt Thompson (aevv) | MIT |
 | [scrapmechanicSavEdit (Scrap Mechanic container layout)](https://github.com/adamvirtualspace-lab/scrapmechanicSavEdit) | adamvirtualspace-lab | MIT |
 | [SMSurvivalCustom (Scrap Mechanic item ids and names)](https://github.com/Namelessys/SMSurvivalCustom) | Namelessys | MIT |
+| [nfsc-save-editor (Need for Speed: Carbon save layout)](https://github.com/Starladdey/nfsc-save-editor) | Starladdey | MIT |
+| [EverwindSaveEditor (Everwind save layout)](https://github.com/matziq/EverwindSaveEditor) | matziq | MIT |
+| [tor-reborn-save-editor (Tactics Ogre: Reborn save layout, and its class, item and equipment names, ported)](https://github.com/ztousignant88/tor-reborn-save-editor) | ztousignant88 | GPL-3.0 |
+| [Gibbed.Reborn (Tactics Ogre: Reborn class, item and equipment names)](https://github.com/gibbed/Gibbed.Reborn) | Rick (gibbed) | zlib |
+| [TropicoAdvisor (Tropico 6 save layout)](https://github.com/NabilBennai/TropicoAdvisor) | Nabil Bennaï | MIT |
+| [tdu2savedecryptor (Test Drive Unlimited 2 save encryption, ported)](https://github.com/Sivenesis/tdu2savedecryptor) | Sivenesis | MIT |
+| [control-resonant-save-editor (CONTROL Resonant save layout and item names)](https://github.com/tgbender/control-resonant-save-editor) | tgbender | MIT |
+| [game-data-absolum (names of the values in Absolum saves)](https://github.com/VdustR/game-data-absolum) | VdustR | MIT |
+| [Nioh-Save-Editor (Nioh save layout, item names and stack limits)](https://github.com/lousuan/Nioh-Save-Editor) | lousuan | MIT |
 | [DuneEdit (Dune save packing, troop and place layout, ported)](https://github.com/boazy/DuneEdit) | Boaz Yaniv | BSD-2-Clause |
 | [fe2 (Frontier: Elite II save packing and layout, ported)](https://github.com/gbin/fe2) | gbin | GPL-3.0 |
 | [OpenTyrian (Tyrian save cipher, check bytes and layout)](https://github.com/opentyrian/opentyrian) | OpenTyrian Development Team | GPL-2.0-or-later |
