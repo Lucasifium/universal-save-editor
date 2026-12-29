@@ -1,0 +1,28 @@
+name = "The Surge"
+tab = "Player"
+accent = [225, 130, 45]
+kind = "The Surge save"
+markers = ["/Player/Tech scrap banked"]
+subtitle = '''autosave0.sav and its neighbours from Steam\userdata\<account>\378540\remote. Your tech scrap, and the upgrade materials you hold. Close the game first.'''
+tiles = [
+    ["Core level", "/Player/Core level"],
+    ["Tech scrap carried", "/Player/Tech scrap carried"],
+    ["Tech scrap banked", "/Player/Tech scrap banked"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Core level", "/Player/Core level"],
+    ["Tech scrap carried", "/Player/Tech scrap carried"],
+    ["Tech scrap banked", "/Player/Tech scrap banked"],
+]
+
+[[tables]]
+title = "Upgrade materials"
+path = "/Materials"
+name = []
+cols = [
+    ["Tier 1", "/1"], ["Tier 2", "/2"], ["Tier 3", "/3"], ["Tier 4", "/4"], ["Tier 5", "/5"],
+    ["Tier 6", "/6"], ["Tier 7", "/7"], ["Tier 8", "/8"], ["Tier 9", "/9"], ["Tier 10", "/10"],
+]

@@ -81472,6 +81472,163 @@ Play count
 Triforce piece
 = 트라이포스 조각
 
+# src/fmt/pc/the_surge.rs
+
+autosave0.sav and its neighbours from Steam\\userdata\\<account>\\378540\\remote. Your tech scrap, and the upgrade materials you hold. Close the game first.
+= Steam\userdata\<account>\378540\remote의 autosave0.sav와 옆 파일들. 테크 스크랩과 가지고 있는 강화 재료. 먼저 게임을 종료하세요.
+
+autosave0.sav and its neighbours from Steam\\userdata\\<account>\\644830\\remote. Your tech scrap. Close the game first.
+= Steam\userdata\<account>\644830\remote의 autosave0.sav와 옆 파일들. 테크 스크랩. 먼저 게임을 종료하세요.
+
+Core level
+= 코어 레벨
+
+Tech scrap carried
+= 소지한 테크 스크랩
+
+Tech scrap banked
+= 보관한 테크 스크랩
+
+Tier 1
+= 1단계
+
+Tier 2
+= 2단계
+
+Tier 3
+= 3단계
+
+Tier 4
+= 4단계
+
+Tier 5
+= 5단계
+
+Tier 6
+= 6단계
+
+Tier 7
+= 7단계
+
+Tier 8
+= 8단계
+
+Tier 9
+= 9단계
+
+Tier 10
+= 10단계
+
+Game screen: tech scrap. Core level and upgrade materials are shown
+= 게임 화면: 테크 스크랩. 코어 레벨과 강화 재료는 표시만 됩니다
+
+Game screen: tech scrap. Core level is shown
+= 게임 화면: 테크 스크랩. 코어 레벨은 표시만 됩니다
+
+# src/fmt/pc/pvz_replanted.rs
+
+0.pb.dat from %LOCALAPPDATA%\\PopCap Games\\PvZ Replanted\\<Steam id>. Money, the Adventure level, game modes and Crazy Dave's shop. Close the game first.
+= %LOCALAPPDATA%\PopCap Games\PvZ Replanted\<Steam id>의 0.pb.dat. 돈, 어드벤처 레벨, 게임 모드, Crazy Dave의 상점. 먼저 게임을 종료하세요.
+
+Zen Garden plants
+= 젠 가든 식물
+
+Mini-games unlocked
+= 미니게임 해금
+
+Puzzle mode unlocked
+= 퍼즐 모드 해금
+
+Survival mode unlocked
+= 서바이벌 모드 해금
+
+Crazy Dave's shop
+= Crazy Dave의 상점
+
+Game screen: money, Adventure level and completions, game modes and Crazy Dave's shop
+= 게임 화면: 돈, 어드벤처 레벨과 완료 횟수, 게임 모드, Crazy Dave의 상점
+
+# src/fmt/pc/darkness2.rs
+
+CONTINUE.SAV from %APPDATA%\\DarknessII\\<Steam id>. The essence you can spend at a talent shrine. Close the game first.
+= %APPDATA%\DarknessII\<Steam id>의 CONTINUE.SAV. 재능 제단에서 쓸 수 있는 정수. 먼저 게임을 종료하세요.
+
+Jackie
+= Jackie
+
+Essence to spend
+= 사용할 수 있는 정수
+
+Talents bought
+= 구매한 재능
+
+Darkness guns
+= 다크니스 건
+
+Game screen: essence to spend. Talents and ammo are shown
+= 게임 화면: 사용할 수 있는 정수. 재능과 탄약은 표시만 됩니다
+
+# src/fmt/pc/blood_knights.rs
+
+autosave0.sav and its neighbours from Documents\\BloodKnights\\save. Your gold. Close the game first.
+= Documents\BloodKnights\save의 autosave0.sav와 옆 파일들. 골드. 먼저 게임을 종료하세요.
+
+# src/fmt/onimusha2.rs
+
+data001Slot.bin in Steam\\userdata\\<account>\\3046600\\remote\\win64_save, which holds all save slots. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Money, souls and the counts of items, ammunition and gifts in every used slot. Close the game and turn Steam Cloud off for it first.
+= Steam\userdata\<account>\3046600\remote\win64_save 의 data001Slot.bin. 모든 슬롯이 들어 있습니다. 세이브 자체의 키로 열고 저장할 때 체크섬을 다시 만듭니다. 만든 계정에 묶인 채로 남습니다. 사용 중인 각 슬롯의 돈, 영혼, 아이템과 탄약과 선물의 개수. 먼저 게임을 닫고 이 게임의 Steam 클라우드를 끄세요.
+
+Slot 17
+= 슬롯 17
+
+Slot 18
+= 슬롯 18
+
+Slot 19
+= 슬롯 19
+
+Slot 20
+= 슬롯 20
+
+Slot 9: items
+= 슬롯 9: 아이템
+
+Slot 10: items
+= 슬롯 10: 아이템
+
+Slot 11: items
+= 슬롯 11: 아이템
+
+Slot 12: items
+= 슬롯 12: 아이템
+
+Slot 13: items
+= 슬롯 13: 아이템
+
+Slot 14: items
+= 슬롯 14: 아이템
+
+Slot 15: items
+= 슬롯 15: 아이템
+
+Slot 16: items
+= 슬롯 16: 아이템
+
+Slot 17: items
+= 슬롯 17: 아이템
+
+Slot 18: items
+= 슬롯 18: 아이템
+
+Slot 19: items
+= 슬롯 19: 아이템
+
+Slot 20: items
+= 슬롯 20: 아이템
+
+Game screen: money, souls, items, ammunition and gifts in every slot
+= 게임 화면: 모든 슬롯의 돈, 영혼, 아이템, 탄약, 선물
+
 Ring name
 = 링네임
 

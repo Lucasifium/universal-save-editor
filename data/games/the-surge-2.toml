@@ -1,0 +1,19 @@
+name = "The Surge 2"
+tab = "Player"
+accent = [60, 170, 190]
+kind = "The Surge 2 save"
+markers = ["/Player/Tech scrap banked"]
+subtitle = '''autosave0.sav and its neighbours from Steam\userdata\<account>\644830\remote. Your tech scrap. Close the game first.'''
+tiles = [
+    ["Core level", "/Player/Core level"],
+    ["Tech scrap carried", "/Player/Tech scrap carried"],
+    ["Tech scrap banked", "/Player/Tech scrap banked"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Core level", "/Player/Core level"],
+    ["Tech scrap carried", "/Player/Tech scrap carried"],
+    ["Tech scrap banked", "/Player/Tech scrap banked"],
+]
