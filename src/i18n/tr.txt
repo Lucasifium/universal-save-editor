@@ -72179,8 +72179,8 @@ release_state.txt and the other state files from the game's dialogic saves folde
 Coins (chapter 2)
 = Sikke (2. bölüm)
 
-progressdata.json from the game's save folder. Levels finished, stars and plush toys. Close the game first.
-= oyunun kayıt klasöründeki progressdata.json. Bitirilen bölümler, yıldızlar ve peluş oyuncaklar. Önce oyunu kapatın.
+progressdata.json from the game's save folder. Levels finished and plush toys. Close the game first.
+= oyunun kayıt klasöründeki progressdata.json. Bitirilen bölümler ve peluş oyuncaklar. Önce oyunu kapatın.
 
 Plush toys
 = Peluş oyuncaklar

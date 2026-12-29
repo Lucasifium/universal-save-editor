@@ -72178,8 +72178,8 @@ release_state.txt and the other state files from the game's dialogic saves folde
 Coins (chapter 2)
 = Монеты (глава 2)
 
-progressdata.json from the game's save folder. Levels finished, stars and plush toys. Close the game first.
-= progressdata.json из папки сохранений игры. Пройденные уровни, звёзды и плюшевые игрушки. Сначала закройте игру.
+progressdata.json from the game's save folder. Levels finished and plush toys. Close the game first.
+= progressdata.json из папки сохранений игры. Пройденные уровни и плюшевые игрушки. Сначала закройте игру.
 
 Plush toys
 = Плюшевые игрушки

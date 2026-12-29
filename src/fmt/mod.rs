@@ -4095,6 +4095,12 @@ pub fn parse_text(text: &str, ext: &str) -> Option<TreeDoc> {
             return Some(doc);
         }
     }
+    // Door Kickers 2's roster.xml: squads and troopers are lists even when there is only one, so the screen shows them all.
+    if t.starts_with("<Roster ") && t.contains("<Squad ") {
+        if let Ok(doc) = xml::parse_with(text, text.as_bytes(), &["Squad", "Trooper"]) {
+            return Some(doc);
+        }
+    }
     if penumbra::looks(t) {
         if let Ok(doc) = penumbra::parse(text) {
             return Some(doc);
