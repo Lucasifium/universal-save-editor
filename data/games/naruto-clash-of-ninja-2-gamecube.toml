@@ -1,0 +1,12 @@
+name = "Naruto: Clash of Ninja 2 (GameCube)"
+tab = "Money"
+accent = [220, 120, 40]
+kind = "Naruto: Clash of Ninja 2 save"
+markers = ["/General/Money"]
+subtitle = "A GameCube save (.gci). You can change money."
+
+[[sections]]
+title = "General"
+rows = [
+    ["Money", "/General/Money"],
+]

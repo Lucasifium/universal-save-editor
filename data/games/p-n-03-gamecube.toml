@@ -1,0 +1,71 @@
+name = "P.N.03 (GameCube)"
+tab = "Points"
+accent = [90, 150, 170]
+kind = "P.N.03 save"
+markers = ["/Info/Slots in use"]
+subtitle = "A GameCube save (.gci). You can change points, continues, and suits."
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Points", "/Slot 1/Points"],
+    ["Continues", "/Slot 1/Continues"],
+]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Points", "/Slot 2/Points"],
+    ["Continues", "/Slot 2/Continues"],
+]
+
+[[sections]]
+title = "Slot 3"
+rows = [
+    ["Points", "/Slot 3/Points"],
+    ["Continues", "/Slot 3/Continues"],
+]
+
+[[sections]]
+title = "Slot 4"
+rows = [
+    ["Points", "/Slot 4/Points"],
+    ["Continues", "/Slot 4/Continues"],
+]
+
+[[sections]]
+title = "Slot 5"
+rows = [
+    ["Points", "/Slot 5/Points"],
+    ["Continues", "/Slot 5/Continues"],
+]
+
+[[tables]]
+title = "Slot 1: suits"
+path = "/Slot 1/Suits"
+name = []
+cols = [["Unlocked", ""]]
+
+[[tables]]
+title = "Slot 2: suits"
+path = "/Slot 2/Suits"
+name = []
+cols = [["Unlocked", ""]]
+
+[[tables]]
+title = "Slot 3: suits"
+path = "/Slot 3/Suits"
+name = []
+cols = [["Unlocked", ""]]
+
+[[tables]]
+title = "Slot 4: suits"
+path = "/Slot 4/Suits"
+name = []
+cols = [["Unlocked", ""]]
+
+[[tables]]
+title = "Slot 5: suits"
+path = "/Slot 5/Suits"
+name = []
+cols = [["Unlocked", ""]]

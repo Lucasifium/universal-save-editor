@@ -63937,11 +63937,11 @@ An emulator's Controller Pak file (.mpk) of the Nintendo 64 game. Current level,
 A GameCube .gci or PlayStation 2 save. Current mission, the high score and medal of every mission, and the gold and platinum rewards of each save slot.
 = 게임큐브(.gci) 또는 PlayStation 2 세이브입니다. 슬롯별 현재 임무, 임무마다의 최고 점수와 메달, 골드 및 플래티넘 보상을 다룹니다.
 
-A PlayStation save (memory card, .mcs, .psx or .psv) of either disc. Health, the inventory and all 64 item box slots with item and quantity.
-= 두 디스크 중 어느 쪽이든 PlayStation 세이브(메모리 카드, .mcs, .psx, .psv)입니다. 체력, 소지품, 아이템 박스 64칸의 아이템과 수량을 다룹니다.
+A PlayStation save (memory card, .mcs, .psx or .psv) of either disc, or a GameCube save (.gci). Health, the inventory and all 64 item box slots with item and quantity.
+= 두 디스크 중 어느 쪽이든 PlayStation 세이브(메모리 카드, .mcs, .psx, .psv)이나 게임큐브 세이브(.gci)입니다. 체력, 소지품, 아이템 박스 64칸의 아이템과 수량을 다룹니다.
 
-A PlayStation save (memory card, .mcs, .psx or .psv). Health, and the inventory and 64 item box slots of Jill and Carlos with item and quantity.
-= PlayStation 세이브(메모리 카드, .mcs, .psx, .psv)입니다. 체력과 질, 카를로스 각각의 소지품 및 아이템 박스 64칸의 아이템과 수량을 다룹니다.
+A PlayStation save (memory card, .mcs, .psx or .psv), or a GameCube save (.gci). Health, and the inventory and 64 item box slots of Jill and Carlos with item and quantity.
+= PlayStation 세이브(메모리 카드, .mcs, .psx, .psv)이나 게임큐브 세이브(.gci)입니다. 체력과 질, 카를로스 각각의 소지품 및 아이템 박스 64칸의 아이템과 수량을 다룹니다.
 
 Close the emulator first. A quantity of 255 never runs out.
 = 먼저 에뮬레이터를 닫으세요. 수량이 255이면 줄어들지 않습니다.
@@ -79750,6 +79750,192 @@ Demolition Shot option
 Stage select
 = 스테이지 선택
 
+A GameCube save (.gci). You can change money and the level, HP and stats of all six characters.
+= 게임큐브 세이브(.gci). 바꿀 수 있는 값: 돈, 캐릭터 6명의 레벨, HP, 능력치.
+
+Game screen: money and the level, HP and stats of all six characters
+= 게임 화면: 돈, 캐릭터 6명의 레벨, HP, 능력치
+
+Deck class
+= 덱 클래스
+
+A GameCube save (.gci). You can change the party's TP and the experience of every character.
+= 게임큐브 세이브(.gci). 바꿀 수 있는 값: 파티의 TP, 모든 캐릭터의 경험치.
+
+Game screen: the party's TP and the experience of every character
+= 게임 화면: 파티의 TP, 모든 캐릭터의 경험치
+
+A GameCube save (.gci). You can change money, Happy Points, and battery.
+= 게임큐브 세이브(.gci). 바꿀 수 있는 값: 돈, 해피 포인트, 배터리.
+
+Game screen: money, Happy Points, and battery
+= 게임 화면: 돈, 해피 포인트, 배터리
+
+Happy Points
+= 해피 포인트
+
+Max battery
+= 최대 배터리
+
+A GameCube save (.gci). You can change SB Points and reputation.
+= 게임큐브 세이브(.gci). 바꿀 수 있는 값: SB 포인트, 평판.
+
+Game screen: SB Points and reputation
+= 게임 화면: SB 포인트, 평판
+
+SB Points
+= SB 포인트
+
+A GameCube save (.gci). You can change skill points.
+= 게임큐브 세이브(.gci). 바꿀 수 있는 값: 스킬 포인트.
+
+A GameCube save (.gci). You can change studs and the minikits of every chapter.
+= 게임큐브 세이브(.gci). 바꿀 수 있는 값: 스터드, 챕터별 미니 키트.
+
+Game screen: studs and the minikits of every chapter
+= 게임 화면: 스터드, 챕터별 미니 키트
+
+Slot 1: Episode I
+= 슬롯 1: 에피소드 I
+
+Slot 1: Episode II
+= 슬롯 1: 에피소드 II
+
+Slot 1: Episode III
+= 슬롯 1: 에피소드 III
+
+Slot 2: Episode I
+= 슬롯 2: 에피소드 I
+
+Slot 2: Episode II
+= 슬롯 2: 에피소드 II
+
+Slot 2: Episode III
+= 슬롯 2: 에피소드 III
+
+Slot 3: Episode I
+= 슬롯 3: 에피소드 I
+
+Slot 3: Episode II
+= 슬롯 3: 에피소드 II
+
+Slot 3: Episode III
+= 슬롯 3: 에피소드 III
+
+A GameCube save (.gci). You can change studs, finished chapters, minikits, gold bricks, and red bricks.
+= 게임큐브 세이브(.gci). 바꿀 수 있는 값: 스터드, 완료한 챕터, 미니 키트, 골드 브릭, 레드 브릭.
+
+Game screen: studs, finished chapters, minikits, gold bricks, and red bricks
+= 게임 화면: 스터드, 완료한 챕터, 미니 키트, 골드 브릭, 레드 브릭
+
+Episode IV
+= 에피소드 IV
+
+Story unlocked
+= 스토리 해금
+
+Story done
+= 스토리 완료
+
+Free play unlocked
+= 자유 플레이 해금
+
+Free play done
+= 자유 플레이 완료
+
+Gold brick
+= 골드 브릭
+
+Episode V
+= 에피소드 V
+
+Episode VI
+= 에피소드 VI
+
+A GameCube save (.gci). You can change how many of each card you own.
+= 게임큐브 세이브(.gci). 바꿀 수 있는 값: 카드별 보유 수.
+
+Game screen: how many of each card you own
+= 게임 화면: 카드별 보유 수
+
+A GameCube save (.gci). You can change the skill in each element and how many of each card you own.
+= 게임큐브 세이브(.gci). 바꿀 수 있는 값: 속성별 스킬, 카드별 보유 수.
+
+Game screen: the skill in each element and how many of each card you own
+= 게임 화면: 속성별 스킬, 카드별 보유 수
+
+A GameCube save (.gci). You can change money.
+= 게임큐브 세이브(.gci). 바꿀 수 있는 값: 돈.
+
+A GameCube save (.gci). You can change points, continues, and suits.
+= 게임큐브 세이브(.gci). 바꿀 수 있는 값: 포인트, 컨티뉴, 슈트.
+
+Game screen: points, continues, and suits
+= 게임 화면: 포인트, 컨티뉴, 슈트
+
+Slot 1: suits
+= 슬롯 1: 슈트
+
+Slot 2: suits
+= 슬롯 2: 슈트
+
+Slot 3: suits
+= 슬롯 3: 슈트
+
+Slot 4: suits
+= 슬롯 4: 슈트
+
+Slot 5: suits
+= 슬롯 5: 슈트
+
+A GameCube save (.gci). You can change Manliness points and SpongeBob's and Patrick's upgrades.
+= 게임큐브 세이브(.gci). 바꿀 수 있는 값: 남자다움 포인트, 스폰지밥과 뚱이의 업그레이드.
+
+Game screen: Manliness points and SpongeBob's and Patrick's upgrades
+= 게임 화면: 남자다움 포인트, 스폰지밥과 뚱이의 업그레이드
+
+Manliness points
+= 남자다움 포인트
+
+SpongeBob
+= 스폰지밥
+
+Upgrade 1
+= 업그레이드 1
+
+Upgrade 2
+= 업그레이드 2
+
+Upgrade 3
+= 업그레이드 3
+
+Upgrade 4
+= 업그레이드 4
+
+Patrick
+= 뚱이
+
+A GameCube save (.gci). You can change the experience, super moves and upgrades of both heroes.
+= 게임큐브 세이브(.gci). 바꿀 수 있는 값: 두 영웅의 경험치, 슈퍼 기술, 업그레이드.
+
+Game screen: the experience, super moves and upgrades of both heroes
+= 게임 화면: 두 영웅의 경험치, 슈퍼 기술, 업그레이드
+
+Upgrade 5
+= 업그레이드 5
+
+shared_card_1.mcd, <save>.mcs (one save per card slot), <game>.gci
+= shared_card_1.mcd, <save>.mcs (카드 슬롯당 세이브 하나), <game>.gci
+
+A GameCube save (.gci). You can change units.
+= 게임큐브 세이브(.gci). 바꿀 수 있는 값: 유닛.
+
+A GameCube save (.gci). You can change coins and lives.
+= 게임큐브 세이브(.gci). 바꿀 수 있는 값: 코인과 목숨.
+
+Game screen: coins and lives
+= 게임 화면: 코인과 목숨
+
 1-Ups
 = 1-Up
 
@@ -80181,6 +80367,12 @@ inventory.rage in the folder of a save (GAMES-AUTOSAVE, GAMES-RAGE_<number>)
 
 Game screen: the artifacts you have found, with money and upgrade levels shown
 = 게임 화면: 찾은 유물. 돈과 업그레이드 레벨은 표시만 됩니다
+
+A GameCube save (.gci). You can change coins.
+= 게임큐브 세이브(.gci). 바꿀 수 있는 값: 코인.
+
+Game screen: every Pokémon in the boxes: level, nature, held item, moves, friendship, IVs and EVs
+= 게임 화면: 박스의 모든 포켓몬: 레벨, 성격, 지닌 물건, 기술, 친밀도, 개체값, 노력치
 
 Big Renewal Bean
 = Big Renewal Bean

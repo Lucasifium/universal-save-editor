@@ -1,0 +1,18 @@
+name = "Chibi-Robo! (GameCube)"
+tab = "Chibi-Robo"
+accent = [210, 130, 60]
+kind = "Chibi-Robo! save"
+markers = ["/Chibi-Robo/Money"]
+subtitle = "A GameCube save (.gci). You can change money, Happy Points, and battery."
+tiles = [
+    ["Money", "/Chibi-Robo/Money"],
+]
+
+[[sections]]
+title = "General"
+rows = [
+    ["Money", "/Chibi-Robo/Money"],
+    ["Happy Points", "/Chibi-Robo/Happy Points"],
+    ["Battery", "/Chibi-Robo/Battery"],
+    ["Max battery", "/Chibi-Robo/Max Battery"],
+]
