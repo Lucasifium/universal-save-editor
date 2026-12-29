@@ -322,7 +322,7 @@ fn encode(l: &Leaf, v: &Value) -> Result<Vec<u8>, String> {
             int_in(v, lo.into(), hi.into(), "This value")? as u64 * u64::from(one)
         }
         Kind::Bcd8 | Kind::Bcd16 | Kind::Bcd24 => {
-            let top = 10i64.pow(2 * l.kind.size() as u32) - 1;
+            let top = 100i64.pow(l.kind.size() as u32) - 1;
             let (lo, hi) = l.range.map_or((0, top), |(a, b)| (a.max(0), b.min(top)));
             to_bcd(int_in(v, lo.into(), hi.into(), "This value")? as u64)
         }

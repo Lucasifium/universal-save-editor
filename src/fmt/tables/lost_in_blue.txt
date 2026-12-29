@@ -1,0 +1,10 @@
+!kind|Lost in Blue save
+!size|2000
+!size|207a
+!text|0|Lost in blue
+!sum|u32|u32|90|6e4|8c
+%Characters|268|4|Keith=0|Skye=1
+Health|0|u8|0..100
+Stamina|1|u8|0..100
+Water|2|u8|0..100
+Food|3|u8|0..100

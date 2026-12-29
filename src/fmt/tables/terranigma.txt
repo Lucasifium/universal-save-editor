@@ -1,0 +1,16 @@
+!kind|Terranigma save
+!size|2000
+!slots|600|2
+!copy|1000|5fe
+!any|0|5fa
+!le|156|u8|99
+!not|156|u8
+!sum|u16|u16|0|5fa|5fa|2236
+!xor|u16|u16|0|5fa|5fc|5236
+General>Gems|194|c24|0..99999
+General>Level|156|u8|1..99
+General>HP|15d|u16|0..32767
+General>Max HP|19c|u16|1..32767
+General>Strength|1a0|u16|0..255
+General>Defense|1a2|u16|0..255
+General>Luck|19e|u16|0..255
