@@ -1,0 +1,25 @@
+name = "Fatal Frame III: The Tormented"
+tab = "Items"
+accent = [110, 90, 130]
+kind = "Fatal Frame III save"
+markers = ["/General/Points"]
+subtitle = '''Close the emulator first.'''
+
+[[sections]]
+title = "General"
+rows = [
+    ["Points", "/General/Points"],
+    ["Playing time: hours", "/General/Playing time: hours"],
+    ["Playing time: minutes", "/General/Playing time: minutes"],
+    ["Playing time: seconds", "/General/Playing time: seconds"],
+]
+
+[[tables]]
+title = "Items"
+path = "/Items"
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Files"
+path = "/Files"
+cols = [["State", ""]]

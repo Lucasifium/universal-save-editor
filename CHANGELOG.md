@@ -2,6 +2,37 @@
 
 ## Unreleased
 
+- New screen: Mortal Kombat: Deadly Alliance for the PlayStation 2 (koins, Konquest missions done, wins and losses).
+- New screen: Tactics Ogre for the PlayStation (money, every unit's level and stats).
+- New screen: Super Mario Advance 4: Super Mario Bros. 3 for the Game Boy Advance (lives, coins and items).
+- New screen: SpongeBob SquarePants: Battle for Bikini Bottom for the PlayStation 2 (shiny objects, golden spatulas, socks and maximum health).
+- New screen: Silent Hill 2 for the PlayStation 2 (healing items and ammo).
+- New screen: Tekken 5 for the PlayStation 2 (fight money).
+- New screen: Fatal Frame III: The Tormented for the PlayStation 2 (points, films, healing items and which files you have found).
+- New screen: Naruto Shippuden: Ultimate Ninja 5 for the PlayStation 2 (money, the level, HP and chakra of the Master Mode team).
+- New screen: Mega Man Battle Network 4 for the Game Boy Advance (HP, Zenny, Bug Frags, subchips and how many of each Battle Chip you have).
+- New screen: Mega Man Battle Network 3 for the Game Boy Advance (HP, Zenny, Bug Frags, subchips and how many of each Battle Chip you have).
+- New screen: Mega Man Battle Network 2 for the Game Boy Advance (HP, Zenny, subchips and how many of each Battle Chip you have).
+- New screen: Fire Emblem: The Sacred Stones for the Game Boy Advance (money, every unit's level and stats, weapon ranks, equipment, the convoy).
+- New screen: Gran Turismo 3: A-Spec for the PlayStation 2 (credits, the medal of every license test and the cars in the garage).
+- New screen: WarioWare, Inc.: Mega Microgame$! for the Game Boy Advance (unlocked stages, microgames and minigames, high scores).
+- New screen: Star Ocean: The Second Story for the PlayStation (money, every character's level and stats, skills).
+- New screen: Digimon Rumble Arena 2 for the PlayStation 2 (characters and arenas).
+- New screen: Onimusha: Dawn of Dreams for the PlayStation 2 (money, weapons and items).
+- New screen: Ace Combat Zero for the PlayStation 2 (money, aircraft and special weapons).
+- New screen: Dynasty Warriors 4 for the PlayStation 2 (every officer's stats and weapon experience).
+- New screen: Okami for the PlayStation 2 (money, health and items).
+- New screen: Xenosaga Episode III for the PlayStation 2 (money, every character's level and stats).
+- New screen: Xenosaga Episode II for the PlayStation 2 (money, every character's level and stats, skills, items).
+- New screen: Xenosaga Episode I for the PlayStation 2 (money, every character's level and stats, gear, items).
+- New screen: Wild Arms 4 for the PlayStation 2 (money, every character's level and stats, gear, items).
+- New screen: Tales of Legendia for the PlayStation 2 (money, every character's level and stats).
+- New screen: Burnout Dominator for the PlayStation 2 (points and medals).
+- New screen: Burnout 3: Takedown for the PlayStation 2 (points, medals and races with each car).
+- New screen: Black for the PlayStation 2 (unlocked missions, kills and headshots).
+- New screen: Tales of Destiny for the PlayStation (money, every character's level and stats).
+- New screen: Alundra for the PlayStation (money, life and magic, gear).
+- New screen: Suikoden II for the PlayStation (money, every character's level and stats, spells, weapon levels).
 - New game screens: Quake II (2023), The Henry Stickmin Collection (achievements and bios), Risk of Rain and Kingdom Rush's slot.data saves.
 - In Stars and Time is in the game list, and its weapons and armor show by name even without the game's folder.
 - Dumpster Gang: new game screen for the garbage money, from `GarbageCurrency_i.sav`.

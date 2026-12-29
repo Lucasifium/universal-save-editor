@@ -76173,3 +76173,279 @@ Game screen: the records kept across runs
 
 Game screen: the achievements and bios you have, as ticks
 = Écran de jeu : vos succès et biographies, sous forme de cases à cocher
+
+Gilded falcons
+= Faucons dorés
+
+Max magic
+= Magie max.
+
+Lens
+= Lentilles
+
+Bullets fired
+= Balles tirées
+
+Black Ops
+= Black Ops
+
+Burnout points
+= Points Burnout
+
+Crash damage
+= Dégâts des crashs
+
+Race events
+= Épreuves de course
+
+Crash events
+= Épreuves de crash
+
+Playing time (seconds)
+= Temps de jeu (secondes)
+
+World Tour
+= World Tour
+
+Dominator points
+= Points Dominator
+
+Highest combo
+= Meilleur combo
+
+Intelligence bonus
+= Bonus d'intelligence
+
+Accuracy bonus
+= Bonus de précision
+
+Evasion bonus
+= Bonus d'esquive
+
+GC points
+= Points GC
+
+Ether attack
+= Attaque éther
+
+Ether points
+= Points d'éther
+
+A.G.W.S. weapons
+= Armes A.G.W.S.
+
+A.G.W.S. ammo
+= Munitions A.G.W.S.
+
+A.G.W.S. accessories
+= Accessoires A.G.W.S.
+
+E.S. accessories
+= Accessoires E.S.
+
+Class points
+= Points de classe
+
+Ethers
+= Éthers
+
+chaos
+= chaos
+
+KOS-MOS
+= KOS-MOS
+
+Shion
+= Shion
+
+Ziggy
+= Ziggy
+
+MOMO
+= MOMO
+
+Jr.
+= Jr.
+
+Break limit
+= Limite de Break
+
+Max ink
+= Encre max.
+
+In the shop
+= En boutique
+
+Level 1 max
+= Niveau 1 max.
+
+Level 2 max
+= Niveau 2 max.
+
+Level 3 max
+= Niveau 3 max.
+
+Level 4 max
+= Niveau 4 max.
+
+Fol
+= Fol
+
+I-B
+= I-B
+
+I-A
+= I-A
+
+R
+= R
+
+Mixes
+= Mélanges
+
+Two-player games
+= Jeux à deux
+
+Minigames
+= Mini-jeux
+
+Microgames
+= Micro-jeux
+
+Prize money won
+= Gains remportés
+
+Bonus cars
+= Voitures bonus
+
+Score 1
+= Score 1
+
+Score 2
+= Score 2
+
+Score 3
+= Score 3
+
+Game screen: money, every character's level and stats, spells, weapon levels
+= Écran de jeu : argent, niveau et statistiques de chaque personnage, sorts, niveaux des armes
+
+Game screen: money, life and magic, gear
+= Écran de jeu : argent, vie et magie, équipement
+
+Game screen: money, every character's level and stats
+= Écran de jeu : argent, niveau et statistiques de chaque personnage
+
+Game screen: unlocked missions, kills and headshots
+= Écran de jeu : missions débloquées, ennemis tués et tirs à la tête
+
+Game screen: points, medals and races with each car
+= Écran de jeu : points, médailles et courses avec chaque voiture
+
+Game screen: points and medals
+= Écran de jeu : points et médailles
+
+Game screen: money, every character's level and stats, gear, items
+= Écran de jeu : argent, niveau et statistiques de chaque personnage, équipement, objets
+
+Game screen: money, every character's level and stats, skills, items
+= Écran de jeu : argent, niveau et statistiques de chaque personnage, compétences, objets
+
+Game screen: money, health and items
+= Écran de jeu : argent, santé et objets
+
+Game screen: every officer's stats and weapon experience
+= Écran de jeu : statistiques de chaque officier et expérience des armes
+
+Game screen: money, aircraft and special weapons
+= Écran de jeu : argent, avions et armes spéciales
+
+Game screen: money, weapons and items
+= Écran de jeu : argent, armes et objets
+
+Game screen: characters and arenas
+= Écran de jeu : personnages et arènes
+
+Game screen: money, every character's level and stats, skills
+= Écran de jeu : argent, niveau et statistiques de chaque personnage, compétences
+
+Game screen: unlocked stages, microgames and minigames, high scores
+= Écran de jeu : niveaux débloqués, micro-jeux et mini-jeux, meilleurs scores
+
+Game screen: credits, the medal of every license test and the cars in the garage
+= Écran de jeu : crédits, la médaille de chaque épreuve de permis et les voitures du garage
+
+Game screen: money, every unit's level and stats, weapon ranks, equipment, the convoy
+= Écran de jeu : argent, niveau et statistiques de chaque unité, rangs d'armes, équipement, le convoi
+
+Game screen: HP, Zenny, subchips and how many of each Battle Chip you have
+= Écran de jeu : PV, zénis, subchips et le nombre de chaque Battle Chip
+
+Game screen: HP, Zenny, Bug Frags, subchips and how many of each Battle Chip you have
+= Écran de jeu : PV, zénis, fragments de bug, subchips et le nombre de chaque Battle Chip
+
+Subchips
+= Subchips
+
+Battle Chips
+= Battle Chips
+
+Regular Memory
+= Mémoire régulière
+
+Fight money
+= Argent de combat
+
+Master Mode
+= Mode Maître
+
+Playing time: hours
+= Temps de jeu : heures
+
+Playing time: minutes
+= Temps de jeu : minutes
+
+Playing time: seconds
+= Temps de jeu : secondes
+
+Game screen: money, the level, HP and chakra of the Master Mode team
+= Écran de jeu : argent, niveau, PV et chakra de l'équipe du Mode Maître
+
+Game screen: points, films, healing items and which files you have found
+= Écran de jeu : points, pellicules, objets de soin et les documents trouvés
+
+Game screen: fight money
+= Écran de jeu : argent de combat
+
+Game screen: healing items and ammo
+= Écran de jeu : objets de soin et munitions
+
+Socks to trade in
+= Chaussettes à échanger
+
+Socks found
+= Chaussettes trouvées
+
+Game screen: shiny objects, golden spatulas, socks and maximum health
+= Écran de jeu : objets brillants, spatules dorées, chaussettes et santé maximale
+
+Game screen: lives, coins and items
+= Écran de jeu : vies, pièces et objets
+
+Game screen: money, every unit's level and stats
+= Écran de jeu : argent, niveau et statistiques de chaque unité
+
+Koins
+= Koins
+
+Konquest
+= Konquest
+
+Game screen: koins, Konquest missions done, wins and losses
+= Écran de jeu : Koins, missions Konquest terminées, victoires et défaites
+
+Chakra
+= Chakra
+
+Max chakra
+= Chakra max.

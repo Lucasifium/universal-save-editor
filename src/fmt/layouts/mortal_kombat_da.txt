@@ -1,0 +1,29 @@
+#Slot|1fc|8
+Profile>Name|1|t8
+Profile>Wins|14|u32|0..999999
+Profile>Losses|18|u32|0..999999
+%Koins|40|4|Platinum,Onyx,Sapphire,Jade,Ruby,Gold
+Held|0|u32|0..999999
+Earned|18|u32|0..999999
+%
+Konquest>Scorpion|24|u8|0..10
+Konquest>Jax Briggs|25|u8|0..10
+Konquest>Shang Tsung|26|u8|0..10
+Konquest>Kung Lao|27|u8|0..10
+Konquest>Li Mei|28|u8|0..10
+Konquest>Kenshi|29|u8|0..10
+Konquest>Cyrax|2a|u8|0..10
+Konquest>Hsu Hao|2b|u8|0..10
+Konquest>Sonya Blade|2d|u8|0..10
+Konquest>Raiden|2e|u8|0..10
+Konquest>Frost|2f|u8|0..10
+Konquest>Quan Chi|30|u8|0..10
+Konquest>Mavado|31|u8|0..10
+Konquest>Johnny Cage|32|u8|0..10
+Konquest>Kitana|33|u8|0..10
+Konquest>Reptile|34|u8|0..10
+Konquest>Nitara|35|u8|0..10
+Konquest>Drahmin|36|u8|0..10
+Konquest>Sub-Zero|37|u8|0..10
+Konquest>Bo' Rai Cho|38|u8|0..10
+Konquest>Kano|39|u8|0..10

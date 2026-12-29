@@ -463,12 +463,16 @@ pub mod endling;
 pub mod prodeus;
 pub mod khcom;
 pub mod fe7;
+pub mod mmbn;
+pub mod tactics_ogre_ps1;
+pub mod gt3;
 pub mod fe9;
 pub mod advancewars;
 pub mod cartsave;
 pub mod castlevania;
 pub mod charlie_murder;
 pub mod classic_pc;
+pub mod disc_games;
 pub mod dune1;
 pub mod fate;
 pub mod iwd2;
@@ -1496,8 +1500,23 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
-    if let Some(l) = layouts::LAYOUTS.iter().chain(classic_pc::LAYOUTS).find(|l| l.looks(d)) {
+    if let Some(l) = layouts::LAYOUTS.iter().chain(classic_pc::LAYOUTS).chain(disc_games::LAYOUTS).find(|l| l.looks(d)) {
         if let Ok(t) = l.parse(d) {
+            return Some(t);
+        }
+    }
+    if mmbn::looks(d) {
+        if let Ok(t) = mmbn::parse(d) {
+            return Some(t);
+        }
+    }
+    if tactics_ogre_ps1::looks(d) {
+        if let Ok(t) = tactics_ogre_ps1::parse(d) {
+            return Some(t);
+        }
+    }
+    if gt3::looks(d) {
+        if let Ok(t) = gt3::parse(d) {
             return Some(t);
         }
     }

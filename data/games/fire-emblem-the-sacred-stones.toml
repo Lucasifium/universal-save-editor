@@ -1,0 +1,71 @@
+name = "Fire Emblem: The Sacred Stones"
+tab = "Army"
+accent = [70, 150, 110]
+kind = "Fire Emblem: The Sacred Stones save"
+markers = []
+subtitle = '''Close the emulator first.'''
+
+[[tables]]
+title = "Save slots"
+path = "/Slots"
+cols = [
+    ["Main character", "/Main character"],
+    ["Chapter", "/Chapter"],
+    ["Difficulty", "/Difficulty"],
+    ["Funds", "/Funds"],
+]
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+cols = [
+    ["Class", "/Class"],
+    ["Status", "/Status"],
+    ["Level", "/Level"],
+    ["Experience", "/Experience"],
+    ["Max HP", "/Max HP"],
+    ["Strength / Magic", "/Strength / Magic"],
+    ["Skill", "/Skill"],
+    ["Speed", "/Speed"],
+    ["Luck", "/Luck"],
+    ["Defense", "/Defense"],
+    ["Resistance", "/Resistance"],
+]
+
+[[tables]]
+title = "Weapon experience"
+path = "/Weapon experience"
+cols = [
+    ["Sword", "/Sword"],
+    ["Lance", "/Lance"],
+    ["Axe", "/Axe"],
+    ["Bow", "/Bow"],
+    ["Staff", "/Staff"],
+    ["Anima", "/Anima"],
+    ["Light", "/Light"],
+    ["Dark", "/Dark"],
+]
+
+[[tables]]
+title = "Equipment"
+path = "/Equipment"
+cols = [
+    ["Item 1", "/Item 1"],
+    ["Item 1 uses", "/Item 1 uses"],
+    ["Item 2", "/Item 2"],
+    ["Item 2 uses", "/Item 2 uses"],
+    ["Item 3", "/Item 3"],
+    ["Item 3 uses", "/Item 3 uses"],
+    ["Item 4", "/Item 4"],
+    ["Item 4 uses", "/Item 4 uses"],
+    ["Item 5", "/Item 5"],
+    ["Item 5 uses", "/Item 5 uses"],
+]
+
+[[tables]]
+title = "Convoy"
+path = "/Convoy"
+cols = [
+    ["Item", "/Item"],
+    ["Uses", "/Uses"],
+]

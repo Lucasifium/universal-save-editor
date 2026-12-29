@@ -1,0 +1,24 @@
+General>Potch|16ca|u32|0..999999
+%Characters|a64|24|Hero,Flik,Viktor,Viki,Sheena,Clive,Hix,Tengaar,Futch,Humphrey,Georg,Valeria,Pesmerga,Lorelai,Shin,Rikimaru,Tomo,Nanami,Eilie,Rina,Bolgan,Tuta,Hanna,Millie,Karen,Shiro,Zamza,Gengen,Gabocha,Kinnison,Shilo,Miklotov,Camus,Hauser,Freed Y,Kahn,Amada,Tai Ho,Anita,Bob,Meg,Gadget,Ayda,Killey,Sierra,Oulan,Genshu,Mukumuku,Abizboah,Feather,Badeaux,Tsai,Luc,Chaco,Nina,Sid,Yoshino,Gijimu,Koyu,Lo Wen,Mazus,Sasuke,Mondo,Vincent,Simone,Hai Yo,Stallion,Wakaba,L.C. Chan,Gantetsu,Hoi,Sigfried,Kasumi,Rulodia,Makumaku,Mikumiku,Mekumeku,Mokumoku,Chuchara,Jowy,Jowy (2),McDohl
+Level|0|u8|1..99
+Experience|2|u16|0..999
+HP|4|u16|0..999
+Max HP|6|u16|1..999
+Strength|c|u8|0..255
+Magic|d|u8|0..255
+Protection|e|u8|0..255
+Magic defense|f|u8|0..255
+Technique|10|u8|0..255
+Speed|11|u8|0..255
+Luck|12|u8|0..255
+%Characters|a64|24|Hero,Flik,Viktor,Viki,Sheena,Clive,Hix,Tengaar,Futch,Humphrey,Georg,Valeria,Pesmerga,Lorelai,Shin,Rikimaru,Tomo,Nanami,Eilie,Rina,Bolgan,Tuta,Hanna,Millie,Karen,-,Zamza,Gengen,Gabocha,Kinnison,Shilo,Miklotov,Camus,Hauser,Freed Y,Kahn,Amada,Tai Ho,Anita,Bob,Meg,-,Ayda,Killey,Sierra,Oulan,Genshu,-,-,-,Badeaux,Tsai,Luc,Chaco,Nina,Sid,Yoshino,Gijimu,Koyu,Lo Wen,Mazus,Sasuke,Mondo,Vincent,Simone,Hai Yo,Stallion,Wakaba,L.C. Chan,Gantetsu,Hoi,-,Kasumi,-,-,-,-,-,-,Jowy,Jowy (2),McDohl
+Weapon level|13|u8|0..16
+%Spells|a64|24|Hero,Flik,Viktor,Viki,Sheena,Clive,Hix,Tengaar,Futch,Humphrey,Georg,Valeria,Pesmerga,Lorelai,Shin,Rikimaru,Tomo,Nanami,Eilie,Rina,Bolgan,Tuta,Hanna,Millie,Karen,Shiro,Zamza,Gengen,Gabocha,Kinnison,Shilo,Miklotov,Camus,Hauser,Freed Y,Kahn,Amada,Tai Ho,Anita,Bob,Meg,Gadget,Ayda,Killey,Sierra,Oulan,Genshu,Mukumuku,Abizboah,Feather,Badeaux,Tsai,Luc,Chaco,Nina,Sid,Yoshino,Gijimu,Koyu,Lo Wen,Mazus,Sasuke,Mondo,Vincent,Simone,Hai Yo,Stallion,Wakaba,L.C. Chan,Gantetsu,Hoi,Sigfried,Kasumi,Rulodia,Makumaku,Mikumiku,Mekumeku,Mokumoku,Chuchara,Jowy,Jowy (2),McDohl
+Level 1|8|u8:4:4|0..9
+Level 1 max|8|u8:0:4|0..9
+Level 2|9|u8:4:4|0..9
+Level 2 max|9|u8:0:4|0..9
+Level 3|a|u8:4:4|0..9
+Level 3 max|a|u8:0:4|0..9
+Level 4|b|u8:4:4|0..9
+Level 4 max|b|u8:0:4|0..9

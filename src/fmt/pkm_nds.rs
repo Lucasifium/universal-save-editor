@@ -94,7 +94,7 @@ fn detect4(d: &[u8]) -> Option<Game> {
 }
 
 fn crc_ok(d: &[u8], off: usize, len: usize, footer: usize) -> bool {
-    crc16_ccitt(&d[off..off + len - footer]) == u16::from_le_bytes([d[off + len - 2], d[off + len - 1]])
+    crc16_ccitt(0xFFFF, &d[off..off + len - footer]) == u16::from_le_bytes([d[off + len - 2], d[off + len - 1]])
 }
 
 fn blocks5(game: Game) -> Vec<[usize; 4]> {
@@ -113,7 +113,7 @@ fn detect5(d: &[u8]) -> Option<Game> {
     for (g, main, info) in [(Game::BlackWhite, 0x24000, 0x8C), (Game::Black2White2, 0x26000, 0x94)] {
         let f = &d[main - 0x100..main - 0x100 + info + 0x10];
         let stored = u16::from_le_bytes([f[f.len() - 2], f[f.len() - 1]]);
-        if crc16_ccitt(&f[..info]) == stored {
+        if crc16_ccitt(0xFFFF, &f[..info]) == stored {
             return Some(g);
         }
     }
@@ -128,13 +128,13 @@ pub fn looks(d: &[u8]) -> bool {
 fn finish4(out: &mut Vec<u8>, p: &[usize]) -> Result<Vec<u8>, String> {
     // p: general offset, general len, storage offset, storage len, footer, hgss
     let (go, gl, so, sl, foot, hgss) = (p[0], p[1], p[2], p[3], p[4], p[5]);
-    let storage = crc16_ccitt(&out[so..so + sl - foot]).to_le_bytes();
+    let storage = crc16_ccitt(0xFFFF, &out[so..so + sl - foot]).to_le_bytes();
     if hgss == 1 && out[so + sl - 2..so + sl] != storage {
         // The game skips boxes it thinks haven't changed, so mark all of them.
         out[so + 0x12000 + 4..so + 0x12000 + 8].copy_from_slice(&0x3_FFFFu32.to_le_bytes());
     }
     for (o, l) in [(go, gl), (so, sl)] {
-        let sum = crc16_ccitt(&out[o..o + l - foot]);
+        let sum = crc16_ccitt(0xFFFF, &out[o..o + l - foot]);
         out[o + l - 2..o + l].copy_from_slice(&sum.to_le_bytes());
     }
     Ok(out.clone())
@@ -142,7 +142,7 @@ fn finish4(out: &mut Vec<u8>, p: &[usize]) -> Result<Vec<u8>, String> {
 
 fn finish5(out: &mut Vec<u8>, p: &[usize]) -> Result<Vec<u8>, String> {
     for b in p.chunks_exact(4) {
-        let sum = crc16_ccitt(&out[b[0]..b[0] + b[1]]).to_le_bytes();
+        let sum = crc16_ccitt(0xFFFF, &out[b[0]..b[0] + b[1]]).to_le_bytes();
         out[b[2]..b[2] + 2].copy_from_slice(&sum);
         out[b[3]..b[3] + 2].copy_from_slice(&sum);
     }
@@ -366,7 +366,7 @@ mod tests {
             d[foot + 8..foot + 12].copy_from_slice(&(len as u32).to_le_bytes());
             d[foot + 12..foot + 16].copy_from_slice(&0x2006_0623u32.to_le_bytes());
             d[foot + 16] = magic;
-            let sum = crc16_ccitt(&d[at..foot]).to_le_bytes();
+            let sum = crc16_ccitt(0xFFFF, &d[at..foot]).to_le_bytes();
             d[foot + 18..foot + 20].copy_from_slice(&sum);
         }
         let mut doc = parse(&d).unwrap();

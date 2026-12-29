@@ -1,0 +1,25 @@
+name = "SpongeBob SquarePants: Battle for Bikini Bottom"
+tab = "General"
+accent = [230, 200, 40]
+kind = "Battle for Bikini Bottom save"
+markers = ["/General/Shiny objects"]
+subtitle = '''Close the emulator first.'''
+
+[[sections]]
+title = "General"
+rows = [
+    ["Shiny objects", "/General/Shiny objects"],
+    ["Golden spatulas", "/General/Golden spatulas"],
+    ["Maximum health", "/General/Maximum health"],
+    ["Socks to trade in", "/General/Socks to trade in"],
+]
+
+[[tables]]
+title = "Moves"
+path = "/Moves"
+cols = [["Owned", ""]]
+
+[[tables]]
+title = "Socks found"
+path = "/Socks found"
+cols = [["Quantity", ""]]

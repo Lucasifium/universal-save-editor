@@ -1,0 +1,47 @@
+name = "Xenosaga Episode II"
+tab = "Party"
+accent = [100, 90, 180]
+kind = "Xenosaga Episode II save"
+markers = ["/Party/Gold"]
+subtitle = '''Close the emulator first.'''
+
+[[sections]]
+title = "Party"
+rows = [
+    ["Gold", "/Party/Gold"],
+]
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+cols = [["Level", "/Level"], ["HP", "/HP"], ["Max HP", "/Max HP"], ["EP", "/EP"], ["Strength", "/Strength"], ["Vitality", "/Vitality"], ["Ether attack", "/Ether attack"], ["Ether defense", "/Ether defense"], ["Dexterity", "/Dexterity"], ["Evasion", "/Evasion"], ["Agility", "/Agility"]]
+
+[[tables]]
+title = "Growth"
+path = "/Growth"
+cols = [["Experience", "/Experience"], ["Experience to next level", "/Experience to next level"], ["Skill points", "/Skill points"], ["Class points", "/Class points"]]
+
+[[tables]]
+title = "Ethers"
+path = "/Ethers"
+cols = [["chaos", "/chaos"], ["KOS-MOS", "/KOS-MOS"], ["Shion", "/Shion"], ["Jin", "/Jin"], ["Ziggy", "/Ziggy"], ["MOMO", "/MOMO"], ["Jr.", "/Jr."]]
+
+[[tables]]
+title = "Skills"
+path = "/Skills"
+cols = [["chaos", "/chaos"], ["KOS-MOS", "/KOS-MOS"], ["Shion", "/Shion"], ["Jin", "/Jin"], ["Ziggy", "/Ziggy"], ["MOMO", "/MOMO"], ["Jr.", "/Jr."]]
+
+[[tables]]
+title = "Items"
+path = "/Items"
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "E.S. accessories"
+path = "/E.S. accessories"
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Key items"
+path = "/Key items"
+cols = [["Owned", ""]]
