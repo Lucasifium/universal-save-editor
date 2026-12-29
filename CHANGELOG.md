@@ -2,6 +2,30 @@
 
 ## Unreleased
 
+- Bloodstained: Ritual of the Night: a new screen for coins, health and magic, the rank and grade of every shard, and the bag, with weapons, armor, food and materials to add.
+- New game: Over the Hill (the distance of each vehicle, and the areas).
+- New game: SIGNALIS (health, healing items, ammunition and the rounds in each weapon, read from the picture the save is kept in).
+- New game: Stray (badges and memories to tick).
+- New game: Totally Accurate Battle Simulator (secret and legacy units to unlock).
+- New game: Ultimate Chicken Horse (characters, levels and statistics).
+- New game: CONSCRIPT (health, cigarettes, scrap, ink and the bag).
+- New game: Dungeons 2 (the gold on each tile of the dungeon).
+- New game: Aragami (the results of every level, skills, scrolls and statistics).
+- New console game: FAST Racing NEO on Wii U (vehicles, leagues and the jukebox).
+- New game: Hell Pie (horns, levels, challenges and teleporters to unlock).
+- New game: The Baby in Yellow (chapters and skins to unlock).
+- New game: SpaceChem (every assignment and its results).
+- New game: Xenonauts 2 (funds, operation points, regions and every soldier's stats).
+- New game: Blood West (health, stamina and the stacks in the bag).
+- New game: Prodeus (health, armor, ore and the moves from the shop).
+- New game: Dungeons 4 (the gold, evilness and mana in store).
+- New game: Endling: Extinction is Forever (how hungry the cubs are, and the results).
+- New game: InfraSpace (resources, research and the rules of the world).
+- New game: Kill It With Fire (equipment, upgrades and batteries to add, and challenge results).
+- New game: SuperTux (lives, coins, the bonus and the levels solved).
+- New game: The Greatest Penguin Heist of All Time (money, items and clothing).
+- New game: The Rogue Prince of Persia (spirit shards, skill points and the current run).
+- New game: Vampire Crawlers (coins, power-ups, characters and the gem slots of each card).
 - Adam's Venture: Origins: a screen for the levels you can play.
 - Bubble Bobble 4 Friends: a screen for skill levels and the progress of each area.
 - James Cameron's Avatar: The Game: a screen for points earned and conquest points.

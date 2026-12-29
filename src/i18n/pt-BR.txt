@@ -72991,6 +72991,368 @@ Ima
 Gold nuggets collected
 = Pepitas de ouro coletadas
 
+Story_Slot files from %LOCALAPPDATA%\BloodstainedRotN\Saved\SaveGames. Money, health and magic, shards, and everything in the bag. Close the game first.
+= Arquivos Story_Slot de %LOCALAPPDATA%\BloodstainedRotN\Saved\SaveGames. Dinheiro, vida e magia, fragmentos e tudo o que há na bolsa. Feche o jogo primeiro.
+
+Extra max HP
+= PV máx. extra
+
+Extra max MP
+= PM máx. extra
+
+Extra max bullets
+= Balas máx. extra
+
+SaveProfile0.save from %USERPROFILE%\AppData\LocalLow\Nosebleed Interactive\Vampire Crawlers\Save. Coins, power-ups, characters and the gem slots of every card. Close the game first.
+= SaveProfile0.save de %USERPROFILE%\AppData\LocalLow\Nosebleed Interactive\Vampire Crawlers\Save. Moedas, power-ups, personagens e os encaixes de gema de cada carta. Feche o jogo primeiro.
+
+cargo0.png and cargo1.png from SIGNALIS_Data\save\<profile> in the game folder. Health, supplies and ammunition, and the rounds in each weapon. The game keeps the save in the colors of the picture. Close the game first.
+= cargo0.png e cargo1.png de SIGNALIS_Data\save\<profile> na pasta do jogo. Vida, suprimentos e munição, e as balas em cada arma. O jogo guarda o save nas cores da imagem. Feche o jogo primeiro.
+
+Data.sav from the slot folders in %LOCALAPPDATA%\Hk_project\Saved\SaveGames. The cat's badges and B-12's memories. Close the game first.
+= Data.sav das pastas de slot em %LOCALAPPDATA%\Hk_project\Saved\SaveGames. Os distintivos do gato e as memórias do B-12. Feche o jogo primeiro.
+
+tabssave.tabsprogress from %USERPROFILE%\AppData\LocalLow\Landfall Games\Totally Accurate Battle Simulator\Saved. The secret and legacy units you have unlocked. Close the game first.
+= tabssave.tabsprogress de %USERPROFILE%\AppData\LocalLow\Landfall Games\Totally Accurate Battle Simulator\Saved. As unidades secretas e clássicas que você desbloqueou. Feche o jogo primeiro.
+
+saveData.uch from %USERPROFILE%\AppData\LocalLow\Clever Endeavour Games\Ultimate Chicken Horse. The unlocked characters and levels, by their number, and your statistics. Close the game first.
+= saveData.uch de %USERPROFILE%\AppData\LocalLow\Clever Endeavour Games\Ultimate Chicken Horse. Os personagens e fases desbloqueados, pelo número, e suas estatísticas. Feche o jogo primeiro.
+
+Online games
+= Partidas online
+
+Player1.json from Documents\My Games\over the hill\Saves. How far each vehicle has driven, and the areas, by their number. Close the game first.
+= Player1.json de Documents\My Games\over the hill\Saves. Quanto cada veículo rodou, e as áreas, pelo número. Feche o jogo primeiro.
+
+Meters driven
+= Metros rodados
+
+Vehicle {0}
+= Veículo {0}
+
+Area {0}
+= Área {0}
+
+How many of each thing Miriam has. Worn gear can't go below one. Books and key items can only be looked at.
+= Quantos de cada item a Miriam tem. O equipamento em uso não pode ficar abaixo de um. Livros e itens-chave só podem ser vistos.
+
+Set a count and save; the thing joins the bag. Only what you don't have yet is listed. Key items and books are left out.
+= Defina uma quantidade e salve; o item vai para a bolsa. Só aparece o que você ainda não tem. Itens-chave e livros ficam de fora.
+
+Each one stops at its highest level in the game.
+= Cada um para no seu nível mais alto no jogo.
+
+Unlock all characters
+= Desbloquear todos os personagens
+
+For a weapon, the number is the rounds loaded in it. Only things that are already in the bag can be changed there; the storage takes any of them.
+= Em uma arma, o número são as balas carregadas. Na bolsa só dá para mudar o que já está nela; o depósito aceita qualquer um.
+
+Tick a badge or memory and save; it counts as found from then on. Memories can be ticked once you have found your first one. The five that belong to the story are left out.
+= Marque um distintivo ou memória e salve; passa a contar como encontrado. As memórias podem ser marcadas depois que você encontra a primeira. As cinco da história ficam de fora.
+
+Tick a unit and save; it is unlocked from then on. Unlocked units stay ticked.
+= Marque uma unidade e salve; ela passa a estar desbloqueada. As unidades desbloqueadas continuam marcadas.
+
+Scarves
+= Cachecóis
+
+Secret units
+= Unidades secretas
+
+Legacy units
+= Unidades clássicas
+
+Carried weapons
+= Armas carregadas
+
+Gem slots
+= Encaixes de gema
+
+Other values
+= Outros valores
+
+Game screen: coins, experience, health, magic and bullets, the rank and grade of every shard, how many of each item is in the bag, and weapons, armor, food and materials to add
+= Tela do jogo: moedas, experiência, vida, magia e balas, o nível e o grau de cada fragmento, quantos de cada item há na bolsa, e armas, armaduras, comida e materiais para adicionar
+
+Game screen: how far each vehicle has driven, and the areas with their time of day
+= Tela do jogo: quanto cada veículo rodou, e as áreas com a hora do dia
+
+Game screen: health, the supplies and ammunition in the bag and in storage, and the rounds in each weapon. The save is read from the colors of the picture it is kept in
+= Tela do jogo: vida, os suprimentos e a munição na bolsa e no depósito, e as balas em cada arma. O save é lido das cores da imagem em que fica guardado
+
+Game screen: the badges and memories you have found, with the ones still missing to tick
+= Tela do jogo: os distintivos e memórias encontrados, com os que faltam para marcar
+
+Game screen: every secret and legacy unit, with the locked ones to tick
+= Tela do jogo: todas as unidades secretas e clássicas, com as bloqueadas para marcar
+
+Game screen: the characters and levels you have unlocked, by their number, and your statistics
+= Tela do jogo: os personagens e fases desbloqueados, pelo número, e suas estatísticas
+
+Game screen: coins, the level of every power-up, characters to unlock and the gem slots of every card. The checksum is updated when you save
+= Tela do jogo: moedas, o nível de cada power-up, personagens para desbloquear e os encaixes de gema de cada carta. O checksum é atualizado ao salvar
+
+savefile<n>.bin. Health, cigarettes, scrap and ink, and how many of each thing is in the bag, by its number. Close the game first.
+= savefile<n>.bin. Saúde, cigarros, sucata e tinta, e quanto há de cada coisa na bolsa, pelo número dela. Feche o jogo primeiro.
+
+Shell shock
+= Neurose de guerra
+
+Unlimited saves
+= Salvamentos ilimitados
+
+Results
+= Resultados
+
+A .d2z file from %APPDATA%\Kalypso Media\Dungeons 2\savegames. The gold on each tile of your dungeon, by its place on the map: a treasury tile holds 100, one in the throne room 500. Close the game first.
+= Um arquivo .d2z de %APPDATA%\Kalypso Media\Dungeons 2\savegames. O ouro em cada bloco da sua masmorra, pelo lugar no mapa: um bloco da sala do tesouro guarda 100, um da sala do trono, 500. Feche o jogo primeiro.
+
+Gold by tile
+= Ouro por bloco
+
+A .sav file from %USERPROFILE%\AppData\LocalLow\Dionic Software\InfraSpace\saves. The colony's resources, the research and the rules of the world. Close the game first.
+= Um arquivo .sav de %USERPROFILE%\AppData\LocalLow\Dionic Software\InfraSpace\saves. Os recursos da colônia, a pesquisa e as regras do mundo. Feche o jogo primeiro.
+
+Concrete
+= Concreto
+
+Adamantine
+= Adamantina
+
+No building costs
+= Construção sem custo
+
+All research unlocked
+= Todas as pesquisas liberadas
+
+All upgrades unlocked
+= Todas as melhorias liberadas
+
+All needs satisfied
+= Todas as necessidades atendidas
+
+Traffic is only visual
+= Trânsito apenas visual
+
+Trucks make round trips
+= Caminhões fazem ida e volta
+
+DefaultSlot_KIWF_01.sav from %LOCALAPPDATA%\Kani\Saved\SaveGames. The equipment, upgrades and batteries found; missing ones can be added. Close the game first.
+= DefaultSlot_KIWF_01.sav de %LOCALAPPDATA%\Kani\Saved\SaveGames. O equipamento, as melhorias e as pilhas encontrados; os que faltam podem ser adicionados. Feche o jogo primeiro.
+
+Most kills
+= Mais abates
+
+slot1.stsg to slot5.stsg from the save folder, or the world files of a profile in the newer versions. Lives, coins and the bonus Tux wears, and the levels solved. Close the game first.
+= slot1.stsg a slot5.stsg da pasta de salvamento, ou os arquivos de mundo de um perfil nas versões mais novas. Vidas, moedas, o bônus que Tux usa e as fases concluídas. Feche o jogo primeiro.
+
+Tux
+= Tux
+
+PHSaveMain.sav. Money, and the items and clothing you own, by their number. Close the game first.
+= PHSaveMain.sav. Dinheiro, e os itens e as roupas que você tem, pelo número. Feche o jogo primeiro.
+
+run.sav from userdata\saves in the game folder. Spirit shards, skill points and the gold, health and energy of the current run. Close the game first.
+= run.sav de userdata\saves na pasta do jogo. Fragmentos de espírito, pontos de habilidade e o ouro, a saúde e a energia da partida atual. Feche o jogo primeiro.
+
+Spirit shards
+= Fragmentos de espírito
+
+Corrupted blood
+= Sangue corrompido
+
+Spirit shards of this run
+= Fragmentos de espírito desta partida
+
+Items owned
+= Itens que você tem
+
+Items in the shop
+= Itens na loja
+
+Clothing owned
+= Roupas que você tem
+
+Tick something and save; it counts as found from then on. Only what you haven't found yet is listed. Batteries pay for upgrades.
+= Marque algo e salve; a partir daí conta como encontrado. Só aparece o que você ainda não encontrou. As pilhas pagam as melhorias.
+
+Tick an item or piece of clothing and save; it is yours from then on. The save only knows them by number.
+= Marque um item ou uma peça de roupa e salve; a partir daí é seu. O jogo salvo só os conhece pelo número.
+
+Levels solved
+= Fases concluídas
+
+Mark all levels as solved
+= Marcar todas as fases como concluídas
+
+Game screen: health, cigarettes, scrap, ink, medical supplies and how many of each thing is in the bag
+= Tela do jogo: saúde, cigarros, sucata, tinta, suprimentos médicos e quanto há de cada coisa na bolsa
+
+Operation points
+= Pontos de operação
+
+Bandolier
+= Bandoleira
+
+Evilness
+= Maldade
+
+Hunger of the cubs
+= Fome dos filhotes
+
+Scents followed
+= Rastros seguidos
+
+Skills learned by the cubs
+= Habilidades aprendidas pelos filhotes
+
+Shelters reached
+= Abrigos alcançados
+
+Fights
+= Lutas
+
+Traps set off
+= Armadilhas disparadas
+
+A user_*.json file from Documents\My Games\Xenonauts 2\Saves. The funds, the operation points, what each region thinks of you and the six stats of every soldier. Close the game first.
+= Um arquivo user_*.json de Documents\My Games\Xenonauts 2\Saves. Os fundos, os pontos de operação, o que cada região pensa de você e os seis atributos de cada soldado. Feche o jogo primeiro.
+
+A .blood_west_save file from %USERPROFILE%\AppData\LocalLow\Hyperstrange\Blood West. Health, stamina, and how many rounds, potions and bandages are in each stack of the bag, up to a full one. Close the game first.
+= Um arquivo .blood_west_save de %USERPROFILE%\AppData\LocalLow\Hyperstrange\Blood West. Vida, vigor e quantas balas, poções e bandagens há em cada pilha da bolsa, até enchê-la. Feche o jogo primeiro.
+
+SaveGame_<n>.save from %USERPROFILE%\AppData\LocalLow\BoundingBoxSoftware\Prodeus\SaveGames. Health, armor, the ore to spend in the shop, and the moves it sells. Close the game first.
+= SaveGame_<n>.save de %USERPROFILE%\AppData\LocalLow\BoundingBoxSoftware\Prodeus\SaveGames. Vida, armadura, o minério para gastar na loja e os movimentos que ela vende. Feche o jogo primeiro.
+
+A .d4 file. The gold, evilness and mana in store, up to what there is room for. Close the game first.
+= Um arquivo .d4. O ouro, a maldade e a mana guardados, até onde houver espaço. Feche o jogo primeiro.
+
+ProgressionData.sav from %LOCALAPPDATA%\Endling\Saved\SaveGames. How hungry the cubs are, and the results shown at the end. Close the game first.
+= ProgressionData.sav de %LOCALAPPDATA%\Endling\Saved\SaveGames. A fome dos filhotes e os resultados mostrados no fim. Feche o jogo primeiro.
+
+Game screen: the funds, operation points, regions and each soldier's six stats
+= Tela do jogo: os fundos, os pontos de operação, as regiões e os seis atributos de cada soldado
+
+Game screen: health, stamina and the stacks in the bag
+= Tela do jogo: vida, vigor e as pilhas da bolsa
+
+Game screen: health, armor, ore and the moves from the shop
+= Tela do jogo: vida, armadura, minério e os movimentos da loja
+
+Game screen: the gold, evilness and mana in store
+= Tela do jogo: o ouro, a maldade e a mana guardados
+
+Game screen: how hungry the cubs are, and the results shown at the end
+= Tela do jogo: a fome dos filhotes e os resultados do fim
+
+Chapters started
+= Capítulos iniciados
+
+Chapters finished
+= Capítulos concluídos
+
+Teleporters
+= Teletransportadores
+
+Assignments
+= Tarefas
+
+Cycles
+= Ciclos
+
+Symbols
+= Símbolos
+
+Reactors
+= Reatores
+
+Best cycles
+= Recorde de ciclos
+
+Best symbols
+= Recorde de símbolos
+
+Best reactors
+= Recorde de reatores
+
+SG_GameState_<n>.sav from HellPie\Saved\SaveGames in the game's folder. The horns, levels, challenges and teleporters you have. You can add missing ones, not take any away. Close the game first.
+= SG_GameState_<n>.sav de HellPie\Saved\SaveGames na pasta do jogo. Os chifres, níveis, desafios e teletransportadores que você tem. Dá para adicionar os que faltam, mas não tirar nenhum. Feche o jogo primeiro.
+
+SaveGame.sav. The chapters you have started and finished, and the baby's skins. You can add missing ones, not take any away. Close the game first.
+= SaveGame.sav. Os capítulos iniciados e concluídos e os visuais do bebê. Dá para adicionar os que faltam, mas não tirar nenhum. Feche o jogo primeiro.
+
+000.user from %LOCALAPPDATA%\Zachtronics Industries\SpaceChem\save. Whether each assignment is passed, and its cycles, symbols and reactors. Close the game first.
+= 000.user de %LOCALAPPDATA%\Zachtronics Industries\SpaceChem\save. Se cada tarefa foi aprovada, e seus ciclos, símbolos e reatores. Feche o jogo primeiro.
+
+Game screen: horns, levels, challenges and teleporters to unlock
+= Tela do jogo: chifres, níveis, desafios e teletransportadores para desbloquear
+
+Game screen: chapters started and finished, and skins to unlock
+= Tela do jogo: capítulos iniciados e concluídos, e visuais para desbloquear
+
+Game screen: every assignment, with its cycles, symbols and reactors
+= Tela do jogo: cada tarefa, com seus ciclos, símbolos e reatores
+
+Vehicles unlocked
+= Veículos desbloqueados
+
+Leagues unlocked
+= Ligas desbloqueadas
+
+Jukebox
+= Jukebox
+
+Online points
+= Pontos online
+
+Shadows created
+= Sombras criadas
+
+Shadow leaps
+= Saltos de sombra
+
+Scrolls found
+= Pergaminhos encontrados
+
+Easy levels
+= Níveis no fácil
+
+Normal levels
+= Níveis no normal
+
+Hard levels
+= Níveis no difícil
+
+saveData.dat. The result of every level on each difficulty, the skills learned, the scrolls and the statistics. Close the game first.
+= saveData.dat. O resultado de cada nível em cada dificuldade, as habilidades aprendidas, os pergaminhos e as estatísticas. Feche o jogo primeiro.
+
+save<n>.bin from Cemu or a save dump of the console. How many vehicles and leagues are open, the jukebox and the online points. Close the game first.
+= save<n>.bin do Cemu ou de uma cópia do console. Quantos veículos e ligas estão abertos, a jukebox e os pontos online. Feche o jogo primeiro.
+
+Game screen: the results of every level, skills, scrolls and statistics
+= Tela do jogo: os resultados de cada nível, habilidades, pergaminhos e estatísticas
+
+Game screen: vehicles, leagues, the jukebox and online points
+= Tela do jogo: veículos, ligas, a jukebox e os pontos online
+
+Game screen: the gold on each tile of your dungeon
+= Tela do jogo: o ouro em cada bloco da sua masmorra
+
+Game screen: concrete, steel, cars and adamantine, the points of every research, and the rules of the world
+= Tela do jogo: concreto, aço, carros e adamantina, os pontos de cada pesquisa e as regras do mundo
+
+Game screen: the equipment, upgrades and batteries you have found, with the missing ones to add, and your best challenge results
+= Tela do jogo: o equipamento, as melhorias e as pilhas que você encontrou, com os que faltam para adicionar, e seus melhores resultados nos desafios
+
+Game screen: lives, coins, score, the bonus Tux wears and the levels solved
+= Tela do jogo: vidas, moedas, pontuação, o bônus que Tux usa e as fases concluídas
+
+Game screen: money, and the items and clothing you own, by their number
+= Tela do jogo: dinheiro, e os itens e as roupas que você tem, pelo número
+
+Game screen: spirit shards, skill points, corrupted blood, and the gold, health and energy of the current run
+= Tela do jogo: fragmentos de espírito, pontos de habilidade, sangue corrompido e o ouro, a saúde e a energia da partida atual
 Game screen: soul fragments and difficulty points
 = Tela do jogo: fragmentos de alma e pontos de dificuldade
 
@@ -74479,9 +74841,6 @@ saveData.txt. The colors found and the chapters finished. Close the game first.
 Step
 = Etapa
 
-Chapters finished
-= Capítulos concluídos
-
 Colors
 = Cores
 
@@ -74715,9 +75074,6 @@ Side {0}
 
 Weapon {0}
 = Arma {0}
-
-Area {0}
-= Área {0}
 
 Challenge 1
 = Desafio 1

@@ -1,0 +1,47 @@
+name = "The Baby in Yellow"
+tab = "Chapters"
+accent = [230, 190, 40]
+kind = "Unreal Engine save (DefaultSaveGame_C)"
+markers = ["/StartedChapters", "/CompetedChapters"]
+subtitle = '''SaveGame.sav. The chapters you have started and finished, and the baby's skins. You can add missing ones, not take any away. Close the game first.'''
+
+[[lists]]
+title = "Chapters started"
+path = "/StartedChapters"
+shape = "ids"
+free = ["Christmas", "House_Tutorial", "House_Night1", "House_Night2", "House_Night3", "House_Escape", "Escape_Floor1", "Escape_Floor2", "House_Lab", "Lab_Basement", "Lab_Experiments", "Lab_Confrontation", "Daycare_Chapter1", "Daycare_Chapter2", "Daycare_Chapter3", "Daycare_Epilogue"]
+names = [
+    ["Christmas", "Christmas"],
+    ["House_Tutorial", "House: tutorial"],
+    ["House_Night1", "House: night 1"],
+    ["House_Night2", "House: night 2"],
+    ["House_Night3", "House: night 3"],
+    ["House_Escape", "House: escape"],
+    ["Escape_Floor1", "Escape: floor 1"],
+    ["Escape_Floor2", "Escape: floor 2"],
+    ["House_Lab", "House: lab"],
+    ["Lab_Basement", "Lab: basement"],
+    ["Lab_Experiments", "Lab: experiments"],
+    ["Lab_Confrontation", "Lab: confrontation"],
+    ["Daycare_Chapter1", "Daycare: chapter 1"],
+    ["Daycare_Chapter2", "Daycare: chapter 2"],
+    ["Daycare_Chapter3", "Daycare: chapter 3"],
+    ["Daycare_Epilogue", "Daycare: epilogue"],
+]
+
+[[lists]]
+title = "Chapters finished"
+path = "/CompetedChapters"
+shape = "ids"
+free = ["Christmas", "House_Tutorial", "House_Night1", "House_Night2", "House_Night3", "House_Escape", "Escape_Floor1", "Escape_Floor2", "House_Lab", "Lab_Basement", "Lab_Experiments", "Lab_Confrontation", "Daycare_Chapter1", "Daycare_Chapter2", "Daycare_Chapter3", "Daycare_Epilogue"]
+names_from = "Chapters started"
+
+[[lists]]
+title = "Skins"
+path = "/UnlockedSkins"
+shape = "ids"
+free = ["/Game/Data/BabySkins/DefaultBabySkin:DefaultBabySkin", "/Game/Data/BabySkins/TuxedoBaseSkin:TuxedoBaseSkin"]
+names = [
+    ["/Game/Data/BabySkins/DefaultBabySkin:DefaultBabySkin", "Default"],
+    ["/Game/Data/BabySkins/TuxedoBaseSkin:TuxedoBaseSkin", "Tuxedo"],
+]

@@ -1,0 +1,16 @@
+name = "FAST Racing NEO (Wii U)"
+tab = "Garage"
+accent = [30, 150, 210]
+kind = "FAST Racing NEO save"
+markers = ["/Vehicles unlocked"]
+subtitle = '''save<n>.bin from Cemu or a save dump of the console. How many vehicles and leagues are open, the jukebox and the online points. Close the game first.'''
+tiles = [["Vehicles unlocked", "/Vehicles unlocked"], ["Leagues unlocked", "/Leagues unlocked"]]
+
+[[sections]]
+title = "Garage"
+rows = [
+    ["Vehicles unlocked", "/Vehicles unlocked"],
+    ["Leagues unlocked", "/Leagues unlocked"],
+    ["Jukebox", "/Jukebox"],
+    ["Online points", "/Online points"],
+]

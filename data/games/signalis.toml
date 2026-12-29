@@ -1,0 +1,15 @@
+name = "SIGNALIS"
+tab = "SIGNALIS"
+accent = [190, 40, 40]
+kind = "SIGNALIS save"
+markers = ["/Elster/Health"]
+subtitle = '''cargo0.png and cargo1.png from SIGNALIS_Data\save\<profile> in the game folder. Health, supplies and ammunition, and the rounds in each weapon. The game keeps the save in the colors of the picture. Close the game first.'''
+tiles = [
+    ["Health", "/Elster/Health"],
+]
+
+[[sections]]
+title = "Character"
+rows = [
+    ["Health", "/Elster/Health"],
+]

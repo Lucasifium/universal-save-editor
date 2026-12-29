@@ -1,0 +1,11 @@
+name = "Dungeons 2"
+tab = "Treasury"
+accent = [170, 60, 40]
+kind = "Dungeons 2 save"
+markers = ["/Gold by tile"]
+subtitle = '''A .d2z file from %APPDATA%\Kalypso Media\Dungeons 2\savegames. The gold on each tile of your dungeon, by its place on the map: a treasury tile holds 100, one in the throne room 500. Close the game first.'''
+
+[[lists]]
+title = "Gold by tile"
+path = "/Gold by tile"
+shape = "map"
