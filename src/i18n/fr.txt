@@ -82748,10 +82748,10 @@ Storage chest
 
 # src/fmt/pc/first_light.rs
 data.save in Steam\\userdata\\<account>\\3768760\\remote\\KntSlotSaveFile-0 and its neighbours, one folder per save slot. Your instinct, the supplies your gadgets use up and the difficulty at the last checkpoint. The index.save beside it stays as it is. Close the game and turn Steam Cloud off for it first.
-= data.save dans Steam\\userdata\\<account>\\3768760\\remote\\KntSlotSaveFile-0 et les dossiers voisins, un dossier par emplacement de sauvegarde. Ton instinct, les fournitures qu'utilisent tes gadgets et la difficulté au dernier point de contrôle. Le fichier index.save à côté reste tel quel. Ferme d'abord le jeu et désactive Steam Cloud pour lui.
+= data.save dans Steam\\userdata\\<account>\\3768760\\remote\\KntSlotSaveFile-0 et les dossiers voisins, un dossier par emplacement de sauvegarde. Votre instinct, les fournitures qu'utilisent vos gadgets et la difficulté au dernier point de contrôle. Le fichier index.save à côté reste tel quel. Fermez d'abord le jeu et désactivez Steam Cloud pour lui.
 
 Game screen: instinct, gadget supplies and difficulty at the last checkpoint
-= Écran du jeu : instinct, fournitures des gadgets et difficulté au dernier point de contrôle
+= Écran de jeu : instinct, fournitures des gadgets et difficulté au dernier point de contrôle
 
 Gadget supply 1
 = Fournitures de gadgets 1

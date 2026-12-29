@@ -82756,7 +82756,7 @@ data.save in Steam\\userdata\\<account>\\3768760\\remote\\KntSlotSaveFile-0 and 
 = data.save in Steam\\userdata\\<account>\\3768760\\remote\\KntSlotSaveFile-0 e nelle cartelle accanto, una per slot di salvataggio. Il tuo istinto, le scorte usate dai gadget e la difficoltà all'ultimo checkpoint. Il file index.save accanto resta com'è. Chiudi prima il gioco e disattiva Steam Cloud per questo gioco.
 
 Game screen: instinct, gadget supplies and difficulty at the last checkpoint
-= Schermata del gioco: istinto, scorte dei gadget e difficoltà all'ultimo checkpoint
+= Schermata di gioco: istinto, scorte dei gadget e difficoltà all'ultimo checkpoint
 
 Gadget supply 1
 = Scorte gadget 1
