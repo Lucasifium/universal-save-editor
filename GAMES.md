@@ -2200,7 +2200,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>PlayStation 2</strong> (84)</summary>
+<summary><strong>PlayStation 2</strong> (85)</summary>
 
 | Game | Screen |
 |---|---|
