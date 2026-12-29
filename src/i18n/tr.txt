@@ -82742,3 +82742,6 @@ Missile launcher
 
 Race track {0}
 = Pist {0}
+
+Storage chest
+= Sandık

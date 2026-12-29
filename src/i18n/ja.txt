@@ -82746,3 +82746,6 @@ Missile launcher
 
 Race track {0}
 = コース{0}
+
+Storage chest
+= 収納箱

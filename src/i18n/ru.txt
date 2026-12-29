@@ -82741,3 +82741,6 @@ Missile launcher
 
 Race track {0}
 = Трасса {0}
+
+Storage chest
+= Сундук

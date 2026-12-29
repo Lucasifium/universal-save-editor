@@ -82742,3 +82742,6 @@ Missile launcher
 
 Race track {0}
 = Circuit {0}
+
+Storage chest
+= Coffre

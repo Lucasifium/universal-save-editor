@@ -82747,3 +82747,6 @@ Missile launcher
 
 Race track {0}
 = Circuito {0}
+
+Storage chest
+= Forziere

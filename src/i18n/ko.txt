@@ -82711,3 +82711,6 @@ Missile launcher
 
 Race track {0}
 = 코스 {0}
+
+Storage chest
+= 보관함

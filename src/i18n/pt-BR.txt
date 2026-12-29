@@ -82744,3 +82744,6 @@ Missile launcher
 
 Race track {0}
 = Pista {0}
+
+Storage chest
+= Baú

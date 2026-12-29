@@ -82741,3 +82741,6 @@ Missile launcher
 
 Race track {0}
 = 赛道 {0}
+
+Storage chest
+= 储物箱
