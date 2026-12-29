@@ -73420,6 +73420,108 @@ Game screen: the results of every level, skills, scrolls and statistics
 Game screen: vehicles, leagues, the jukebox and online points
 = Экран игры: машины, лиги, музыкальный автомат и сетевые очки
 
+Zorkins
+= Зоркины
+
+Wumpa Fruit
+= Фрукты вумпа
+
+N. Verted completed
+= N. Verted пройден
+
+Flashback tape
+= Кассета с воспоминанием
+
+N. Sanely Perfect Relic
+= Реликвия N. Sanely Perfect
+
+Time trial relic
+= Реликвия за время
+
+All crates
+= Все ящики
+
+Three deaths or fewer
+= Не больше трёх смертей
+
+Hidden gem
+= Спрятанный кристалл
+
+N. Verted gems
+= Кристаллы N. Verted
+
+Blue helidium
+= Синий гелидий
+
+Weapon modules
+= Модули оружия
+
+Upgrades (0 to 2)
+= Улучшения (от 0 до 2)
+
+Statements
+= Заявления
+
+Potions and grenades
+= Зелья и гранаты
+
+Honest
+= Честность
+
+Charitable
+= Доброта
+
+Funny
+= Юмор
+
+Curious
+= Любопытство
+
+PlayerSaveSlot files from %LOCALAPPDATA%\CrashBandicoot4\Saved\SaveGames. Lives and Wumpa Fruit, the skins, and the gems and relics of every level played. Close the game first.
+= Файлы PlayerSaveSlot из %LOCALAPPDATA%\CrashBandicoot4\Saved\SaveGames. Жизни и фрукты вумпа, облики, а также кристаллы и реликвии каждого пройденного уровня. Сначала закройте игру.
+
+The .sav files in %LOCALAPPDATA%\O2\Saved\SaveGames. Zorkins and helidium, plants and finds, the level of weapon modules, and skills. Close the game first.
+= Файлы .sav из %LOCALAPPDATA%\O2\Saved\SaveGames. Зоркины и гелидий, растения и находки, уровень модулей оружия и навыки. Сначала закройте игру.
+
+game.sav from steamapps\common\Troubleshooter\Release\bin\saves. The company's money, statements, crafting materials and combat supplies. Close the game first.
+= game.sav из steamapps\common\Troubleshooter\Release\bin\saves. Деньги, заявления, материалы для создания и боевые припасы компании. Сначала закройте игру.
+
+SaveGame files from Documents\My Games\Bates\Saved\SaveGames. The traits of the eight friends and how they feel about each other. Close the game first.
+= Файлы SaveGame из Documents\My Games\Bates\Saved\SaveGames. Черты восьми друзей и их отношение друг к другу. Сначала закройте игру.
+
+Game screen: lives, Wumpa Fruit, the skins, and the gems, relics, tapes and deaths of every level
+= Экран игры: жизни, фрукты вумпа, облики, а также кристаллы, реликвии, кассеты и смерти на каждом уровне
+
+Game screen: zorkins, helidium, plants and finds, weapon module upgrades, skills and health
+= Экран игры: зоркины, гелидий, растения и находки, улучшения модулей оружия, навыки и здоровье
+
+Game screen: money, statements, crafting materials, potions and grenades
+= Экран игры: деньги, заявления, материалы для создания, зелья и гранаты
+
+Game screen: the traits of the eight friends and how they feel about each other
+= Экран игры: черты восьми друзей и их отношение друг к другу
+
+40% of the Wumpa Fruit
+= 40% фруктов вумпа
+
+60% of the Wumpa Fruit
+= 60% фруктов вумпа
+
+80% of the Wumpa Fruit
+= 80% фруктов вумпа
+
+Mike
+= Mike
+
+Jessica
+= Jessica
+
+Emily
+= Emily
+
+Josh
+= Josh
+
 Game screen: the gold on each tile of your dungeon
 = Экран игры: золото на каждой клетке вашего подземелья
 
