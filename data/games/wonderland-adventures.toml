@@ -1,0 +1,29 @@
+name = "Wonderland Adventures"
+tab = "Player"
+accent = [240, 170, 50]
+kind = "Wonderland Adventures save"
+markers = ["/Player/Bag size"]
+subtitle = '''Close the game first. The values before this adventure come back when you leave it unfinished.'''
+tiles = [["Name", "/Player/Name"], ["Coins", "/Player/Coins"], ["Stars", "/Player/Stars"]]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Coins", "/Player/Coins"],
+    ["Coins collected", "/Player/Coins collected"],
+    ["Stars", "/Player/Stars"],
+    ["Score", "/Player/Score"],
+    ["Bag size", "/Player/Bag size"],
+    ["Bag", "/Player/Bag"],
+]
+
+[[sections]]
+title = "Before this adventure"
+rows = [
+    ["Coins", "/Before this adventure/Coins"],
+    ["Coins collected", "/Before this adventure/Coins collected"],
+    ["Stars", "/Before this adventure/Stars"],
+    ["Score", "/Before this adventure/Score"],
+    ["Bag size", "/Before this adventure/Bag size"],
+    ["Bag", "/Before this adventure/Bag"],
+]
