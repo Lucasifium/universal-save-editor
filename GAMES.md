@@ -2287,7 +2287,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>PlayStation 2</strong> (181)</summary>
+<summary><strong>PlayStation 2</strong> (184)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2321,6 +2321,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Def Jam Vendetta | *Fighters*: money, unlocked fighters, and stages. |
 | Def Jam: Fight for NY | *Status*: money and development points. |
 | Deus Ex: The Conspiracy | *JC Denton*: credits, skill points and bioelectric energy, with health and the skill points earned shown. |
+| Devil Kings | *Characters*: the level, experience and weapons of every character, item levels, and the generals, lands, gallery characters, music and movies you have unlocked. Sengoku Basara saves open too. |
 | Devil May Cry (PlayStation 2) | *Dante*: clear and save counts, character, difficulty, mission, maximum health, red, yellow and blue orbs, the Alastor and Ifrit skills, every mission rank, the secret missions, statistics and combo rankings. Each `SaveData-NN` file is one slot. USA, Europe, Japan and Korea. |
 | Devil May Cry 3 (PlayStation 2) | *Orbs*: red orbs, health, magic, the items carried and the level and experience of every style, for each save slot. The first release and the Special Edition both open. |
 | Digimon Rumble Arena 2 | *Unlocks*: characters and arenas. |
@@ -2341,7 +2342,9 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Final Fantasy XII (PlayStation 2) | *Party*: gil and clan points, and each character's level, experience, license points, stats and gear. Pick gambits from lists and tick licenses. Every item, weapon, armor, accessory and piece of loot is listed by name with how many you own, and a **Max crafting materials** button sets the loot the bazaar uses. *Magicks*, *Technicks* and *Gambits* can be learned one by one or all at once. The first release and the International Zodiac Job System one. |
 | Front Mission 4 | *Pilots*: funds and experience points of every pilot. |
 | Futurama | *Progress*: lives, health, ammunition and the gallery. |
+| Genji: Dawn of the Samurai | *Status*: money, Essence of Amahagane, and the experience of Yoshitsune and Benkei. *Items*, *Weapons*, *Armor* and *Accessories*: the quantity in each slot. |
 | Gitaroo Man | *Movies*: movies. |
+| Global Defence Force | *Slots*: armor, the missions cleared on each difficulty, and weapons, for infantry and Pale Wing. Chikyuu Boueigun 2 saves open too. |
 | God Hand | *Gene* (one save slot): gold, casino chips and health. |
 | God of War (PlayStation 2) | *Kratos*: red orbs, health, magic and rage, the length of the health and magic bars, Gorgon Eyes and Phoenix Feathers. |
 | God of War II | *Kratos*: red orbs, health and magic, the length of the health and magic bars, Gorgon Eyes and Phoenix Feathers. |
@@ -3027,5 +3030,14 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Albert Odyssey: Legend of Eldean | *Party*: the HP, MP and experience of the party. |
 | Shining Force III | All three scenarios: gold, battle difficulty, every hero's level, HP, MP, stats, kills, items and spells, and how many of each weapon, accessory and item the headquarters holds. |
 | Shining the Holy Ark | Gold, every hero's level, experience, HP, MP, stats, items and spells, and the pixies found. |
+
+</details>
+
+<details>
+<summary><strong>Amiga</strong> (1)</summary>
+
+| Game | Screen |
+|---|---|
+| Dungeon Master | *Champions*: health, stamina, mana, food, water, statistics and skills of every champion. Atari ST saves open too. |
 
 </details>
