@@ -36,9 +36,10 @@ pub struct Gc {
     pub after: fn(&mut [u8]),
 }
 
+/// The two-part sum of everything but the last four bytes.
 pub fn sum(s: &[u8]) -> u32 {
     let (mut a, mut b) = (0u32, 0u32);
-    for c in s[..SECTION - 4].chunks(2) {
+    for c in s[..s.len() - 4].chunks(2) {
         let v = u16::from_be_bytes([c[0], c[1]]);
         a = a.wrapping_add(u32::from(v));
         b = b.wrapping_add(u32::from(!v));

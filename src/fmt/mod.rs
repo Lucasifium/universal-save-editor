@@ -82,6 +82,7 @@ pub mod ultima123;
 pub mod ultima4;
 pub mod ultima8;
 pub mod starcraft;
+pub mod armored_core6;
 pub mod arrowhead;
 pub mod disney_infinity;
 pub mod hard_reset;
@@ -308,6 +309,8 @@ pub mod trials_of_mana;
 pub mod triangle;
 pub mod triangle_items;
 pub mod dragonage;
+pub mod dragonwilds;
+pub mod mordor;
 pub mod gff4;
 pub mod greedfall;
 pub mod in_sound_mind;
@@ -480,6 +483,8 @@ pub mod ue3_json;
 pub mod classics;
 pub mod consoles;
 mod consoles_b;
+mod consoles_c;
+mod consoles_d;
 pub mod overcooked2;
 pub mod dot_heroes;
 pub mod mystery_dungeon;
@@ -646,6 +651,7 @@ pub mod mgs1;
 pub mod re4;
 pub mod thps;
 pub mod silent_hill_f;
+pub mod silent_hill2;
 pub mod silenthill;
 pub mod tekken;
 pub mod dmcps2;
@@ -738,6 +744,8 @@ pub mod zero_company;
 pub mod uprops;
 pub mod samson;
 pub mod samus_returns;
+pub mod ffta;
+pub mod mkds;
 pub mod rama;
 pub mod the_ascent;
 pub mod mafia_toc;
@@ -1023,6 +1031,8 @@ pub mod inherit_earth;
 pub mod scummvm_adventures;
 pub mod dracula_origin;
 pub mod scrapland;
+#[cfg(not(target_arch = "wasm32"))]
+pub mod scrap_mechanic;
 pub mod shadowgrounds;
 pub mod spaceforce;
 mod sums;
@@ -1084,6 +1094,9 @@ pub mod gtade;
 pub mod gtasa;
 pub mod gta4;
 pub mod arkhamcity;
+pub mod arkham_origins;
+pub mod detroit;
+pub mod melvor2;
 pub mod deadspace2;
 pub mod bloodlines;
 pub mod witcher2;
@@ -1349,6 +1362,9 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
         if let Ok(t) = veilguard::parse(d) {
             return Some(t);
         }
+    }
+    if let Some(t) = armored_core6::parse(d).or_else(|| mordor::parse(d)).or_else(|| silent_hill2::parse(d)) {
+        return Some(t);
     }
     if nightreign::looks(d) {
         if let Ok(t) = nightreign::parse(d) {
@@ -1885,6 +1901,9 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
                     return Some(t);
                 }
             }
+            if let Some(t) = scrap_mechanic::parse(d) {
+                return Some(t);
+            }
             if gdt::looks(d) {
                 if let Ok(t) = gdt::parse(d) {
                     return Some(t);
@@ -1971,6 +1990,9 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
         if let Ok(t) = mdread::parse(d) {
             return Some(t);
         }
+    }
+    if let Some(t) = ffta::parse(d).or_else(|| mkds::parse(d)) {
+        return Some(t);
     }
     if let Some(t) = samus_returns::parse(d) {
         return Some(t);
@@ -3429,6 +3451,14 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
         if let Ok(t) = arkhamcity::parse(d) {
             return Some(t);
         }
+    }
+    if arkham_origins::looks(d) {
+        if let Ok(t) = arkham_origins::parse(d) {
+            return Some(t);
+        }
+    }
+    if let Some(t) = detroit::parse(d).or_else(|| melvor2::parse(d)).or_else(|| dragonwilds::decode(d)) {
+        return Some(t);
     }
     if gtade::looks(d) {
         if let Some(t) = gtade::parse(d) {

@@ -1,0 +1,28 @@
+name = "Middle-earth: Shadow of Mordor"
+tab = "Talion"
+accent = [150, 60, 40]
+kind = "Middle-earth: Shadow of Mordor save"
+markers = ["/File"]
+subtitle = '''gamedata.sav from Steam\userdata\<id>\241930\remote. Level, experience, ability points and Mirian for both games in the file. Close the game first and let Steam Cloud finish.'''
+tiles = [
+    ["Level", "/Game 1/Level"],
+    ["Mirian", "/Game 1/Mirian"],
+]
+
+[[sections]]
+title = "Game 1"
+rows = [
+    ["Level", "/Game 1/Level"],
+    ["Experience", "/Game 1/Experience"],
+    ["Ability points", "/Game 1/Ability points"],
+    ["Mirian", "/Game 1/Mirian"],
+]
+
+[[sections]]
+title = "Game 2"
+rows = [
+    ["Level", "/Game 2/Level"],
+    ["Experience", "/Game 2/Experience"],
+    ["Ability points", "/Game 2/Ability points"],
+    ["Mirian", "/Game 2/Mirian"],
+]

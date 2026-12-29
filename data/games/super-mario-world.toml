@@ -1,0 +1,26 @@
+name = "Super Mario World (SNES, emulator saves)"
+tab = "Mario"
+accent = [220, 60, 60]
+kind = "Super Mario World save"
+markers = []
+subtitle = "The cartridge save of the Super Nintendo game, from an emulator or a cartridge reader. The exits found and switch palaces of every slot in use. Close the emulator first."
+
+[[tables]]
+title = "Progress"
+path = "/Progress"
+name = []
+cols = [
+    ["Slot 1", "/Slot 1"],
+    ["Slot 2", "/Slot 2"],
+    ["Slot 3", "/Slot 3"],
+]
+
+[[tables]]
+title = "Switch Palaces"
+path = "/Switch Palaces"
+name = []
+cols = [
+    ["Slot 1", "/Slot 1"],
+    ["Slot 2", "/Slot 2"],
+    ["Slot 3", "/Slot 3"],
+]

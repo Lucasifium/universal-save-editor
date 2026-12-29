@@ -70393,6 +70393,213 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 {0}: bonuses
 = {0}: bonus
 
+AC60000.sl2 from %APPDATA%\\ArmoredCore6\\<SteamID>. COAM, loghunt points and the best rank of each replay mission. Close the game first and let Steam Cloud finish.
+= AC60000.sl2 da %APPDATA%\ArmoredCore6\<SteamID>. COAM, punti caccia ai log e il grado migliore di ogni missione rigiocabile. Chiudi prima il gioco e lascia finire Steam Cloud.
+
+SpSave_v2_<n>.sgd from Steam\\userdata\\<id>\\209000\\remote. Experience, level and difficulty. Close the game first and let Steam Cloud finish.
+= SpSave_v2_<n>.sgd da Steam\userdata\<id>\209000\remote. Esperienza, livello e difficoltà. Chiudi prima il gioco e lascia finire Steam Cloud.
+
+Saves from Saved Games\\Quantic Dream\\Detroit Become Human. A checkpoint has how the characters get along, from -100 to 100, and what has happened so far. Options.qdsav has the Extras menu and the magazines you have read. Close the game first.
+= Salvataggi da Saved Games\Quantic Dream\Detroit Become Human. Un checkpoint contiene i rapporti tra i personaggi, da -100 a 100, e quello che è successo finora. Options.qdsav contiene il menu Extra e le riviste lette. Chiudi prima il gioco.
+
+Save files from Documents\\Marvel's Spider-Man 2. Skill points and tech parts. Close the game first.
+= Salvataggi da Documents\Marvel's Spider-Man 2. Punti abilità e parti tecnologiche. Chiudi prima il gioco.
+
+Save files from Documents\\Marvel's Spider-Man Miles Morales. Experience, skill points, activity tokens and tech parts. Close the game first.
+= Salvataggi da Documents\Marvel's Spider-Man Miles Morales. Esperienza, punti abilità, gettoni attività e parti tecnologiche. Chiudi prima il gioco.
+
+Save files from Documents\\Marvel's Spider-Man Remastered. Experience, skill points and tokens. Close the game first.
+= Salvataggi da Documents\Marvel's Spider-Man Remastered. Esperienza, punti abilità e gettoni. Chiudi prima il gioco.
+
+save_<id>.sav from %APPDATA%\\Games By Malcs\\Melvor Idle 2. Gold and other currencies, skill experience and the items in your bank. The total level follows. Close the game first.
+= save_<id>.sav da %APPDATA%\Games By Malcs\Melvor Idle 2. Oro e altre valute, esperienza delle abilità e gli oggetti nella tua banca. Il livello totale si adegua. Chiudi prima il gioco.
+
+gamedata.sav from Steam\\userdata\\<id>\\241930\\remote. Level, experience, ability points and Mirian for both games in the file. Close the game first and let Steam Cloud finish.
+= gamedata.sav da Steam\userdata\<id>\241930\remote. Livello, esperienza, punti abilità e Mirian di entrambe le partite nel file. Chiudi prima il gioco e lascia finire Steam Cloud.
+
+World saves from %LOCALAPPDATA%\\RSDragonwilds\\Saved\\SaveGames. What lies in chests and the custom difficulty settings. Close the game first.
+= Salvataggi del mondo da %LOCALAPPDATA%\RSDragonwilds\Saved\SaveGames. Il contenuto dei forzieri e le impostazioni di difficoltà personalizzata. Chiudi prima il gioco.
+
+World files (.db) from %APPDATA%\\Axolot Games\\Scrap Mechanic\\User\\User_<id>\\Save. How many of each item you carry and keep in chests. Tools are left alone. Close the game first.
+= File di mondo (.db) da %APPDATA%\Axolot Games\Scrap Mechanic\User\User_<id>\Save. Quanti oggetti di ogni tipo porti e tieni nelle casse. Gli attrezzi non vengono toccati. Chiudi prima il gioco.
+
+SaveGameData files from %LOCALAPPDATA%\\SilentHill2\\Saved\\SaveGames. Health, drinks, syringes and ammunition. You can change an amount once you have picked up at least one. Close the game first.
+= File SaveGameData da %LOCALAPPDATA%\SilentHill2\Saved\SaveGames. Salute, bevande, siringhe e munizioni. Puoi cambiare una quantità dopo aver raccolto almeno un'unità. Chiudi prima il gioco.
+
+Player.sav from %LOCALAPPDATA%\\SurrounDead\\Saved\\SaveGames\\<slot>. Level, skill points, passive skills and needs. Close the game first.
+= Player.sav da %LOCALAPPDATA%\SurrounDead\Saved\SaveGames\<slot>. Livello, punti abilità, abilità passive e bisogni. Chiudi prima il gioco.
+
+COAM
+= COAM
+
+Loghunt points
+= Punti caccia ai log
+
+Connor and Hank
+= Connor e Hank
+
+Kara and Alice
+= Kara e Alice
+
+Connor: software instability
+= Connor: instabilità del software
+
+Connor and Amanda
+= Connor e Amanda
+
+Kara and Luther
+= Kara e Luther
+
+Markus and North
+= Markus e North
+
+Markus and Josh
+= Markus e Josh
+
+Markus and Simon
+= Markus e Simon
+
+Markus: standing in Jericho
+= Markus: reputazione a Jericho
+
+Public opinion
+= Opinione pubblica
+
+Bonus points spent
+= Punti bonus spesi
+
+Picture {0}
+= Immagine {0}
+
+Artwork
+= Illustrazioni
+
+Artwork {0}
+= Illustrazione {0}
+
+Making of
+= Dietro le quinte
+
+Video {0}
+= Video {0}
+
+Soundtrack
+= Colonna sonora
+
+Track {0}
+= Traccia {0}
+
+Read
+= Letto
+
+Magazine {0}
+= Rivista {0}
+
+Tech parts
+= Parti tecnologiche
+
+Activity tokens
+= Gettoni attività
+
+Crime tokens
+= Gettoni crimine
+
+Base tokens
+= Gettoni base
+
+Backpack tokens
+= Gettoni zaino
+
+Landmark tokens
+= Gettoni monumento
+
+Research tokens
+= Gettoni ricerca
+
+Mirian
+= Mirian
+
+Game 1
+= Partita 1
+
+Game 2
+= Partita 2
+
+No building stability
+= Nessuna stabilità degli edifici
+
+All building pieces unlocked
+= Tutti i pezzi da costruzione sbloccati
+
+All crafting recipes unlocked
+= Tutte le ricette di creazione sbloccate
+
+Building cost (times)
+= Costo di costruzione (moltiplicatore)
+
+Crafting cost (times)
+= Costo di creazione (moltiplicatore)
+
+Processing speed (times)
+= Velocità di lavorazione (moltiplicatore)
+
+Peaceful enemies
+= Nemici pacifici
+
+Containers
+= Contenitori
+
+James
+= James
+
+Heavy bleeding
+= Emorragia grave
+
+Broken bone
+= Osso rotto
+
+Passive skill levels
+= Livelli delle abilità passive
+
+Passive skill experience
+= Esperienza delle abilità passive
+
+Game screen: COAM, loghunt points and the best rank of each replay mission
+= Schermata di gioco: COAM, punti caccia ai log e il grado migliore di ogni missione rigiocabile
+
+Game screen: experience, level and difficulty
+= Schermata di gioco: esperienza, livello e difficoltà
+
+Game screen: how the characters get along, what has happened in the story, the bonus points, everything in the Extras menu and the magazines you have read
+= Schermata di gioco: i rapporti tra i personaggi, gli eventi della storia, i punti bonus, tutto il menu Extra e le riviste lette
+
+Game screen: skill points and tech parts
+= Schermata di gioco: punti abilità e parti tecnologiche
+
+Game screen: experience, skill points and tokens
+= Schermata di gioco: esperienza, punti abilità e gettoni
+
+Game screen: experience, skill points, activity tokens and tech parts
+= Schermata di gioco: esperienza, punti abilità, gettoni attività e parti tecnologiche
+
+Game screen: gold and the other currencies, skill experience and the items in the bank
+= Schermata di gioco: oro e altre valute, esperienza delle abilità e gli oggetti nella banca
+
+Game screen: level, experience, ability points and Mirian
+= Schermata di gioco: livello, esperienza, punti abilità e Mirian
+
+Game screen: what lies in the chests, and the custom difficulty settings
+= Schermata di gioco: il contenuto dei forzieri e le impostazioni di difficoltà personalizzata
+
+Game screen: how many of each item you carry and keep in chests
+= Schermata di gioco: quanti oggetti di ogni tipo porti e tieni nelle casse
+
+Game screen: health, health drinks, syringes, ammunition and what is loaded
+= Schermata di gioco: salute, bevande, siringhe, munizioni e colpi caricati
+
+Game screen: level, skill points, passive skills, health and needs
+= Schermata di gioco: livello, punti abilità, abilità passive, salute e bisogni
+
 SaveGame files from %LOCALAPPDATA%\Breathedge\Saved\SaveGames. Close the game first.
 = SaveGame da %LOCALAPPDATA%\Breathedge\Saved\SaveGames. Chiudi prima il gioco.
 
@@ -73837,14 +74044,8 @@ Squad 2
 Squad 3
 = Squadra 3
 
-Spirit stones
-= Pietre spirituali
-
 Max mood
 = Umore max
-
-Comprehension
-= Comprensione
 
 The .cache files of a save, in %USERPROFILE%\AppData\LocalLow\guigugame\guigubahuang\Steam\CacheData. Open them one at a time: the screen shows on the one that holds the characters. Your cultivator is the first of them. Close the game first.
 = I file .cache di un salvataggio, in %USERPROFILE%\AppData\LocalLow\guigugame\guigubahuang\Steam\CacheData. Aprili uno alla volta: la schermata compare con quello che contiene i personaggi. Il tuo coltivatore è il primo. Chiudi prima il gioco.
@@ -74616,6 +74817,288 @@ Challenge 29
 
 Challenge 30
 = Sfida 30
+
+save0000.sav from the game's save folder. Halos, lollipops and what is equipped. Close the emulator first.
+= save0000.sav dalla cartella dei salvataggi del gioco. Aureole, lecca-lecca e ciò che è equipaggiato. Chiudi prima l'emulatore.
+
+GameData.bin from the game's save folder. Lives, unlocked episodes, and the Super Gems, challenge and Pixel Toad of every course. Close the emulator first.
+= GameData.bin dalla cartella dei salvataggi del gioco. Vite, episodi sbloccati e le supergemme, la sfida e il Toad pixel di ogni livello. Chiudi prima l'emulatore.
+
+ProfileData from the save folder on a PlayStation 2 card. Your cash. Close the emulator first.
+= ProfileData dalla cartella del salvataggio su una scheda PlayStation 2. I tuoi contanti. Chiudi prima l'emulatore.
+
+The cartridge save of the American or European game, from an emulator or a cartridge reader. Gil, every clan member's level, stats and abilities, and every item. Close the emulator first.
+= Il salvataggio su cartuccia della versione americana o europea, da un emulatore o un lettore di cartucce. Guil, livello, statistiche e abilità di ogni membro del clan e tutti gli oggetti. Chiudi prima l'emulatore.
+
+One save slot of the save folder on a PlayStation 2 card. Gold, casino chips and health. Close the emulator first.
+= Uno slot della cartella del salvataggio su una scheda PlayStation 2. Oro, fiche del casinò e salute. Chiudi prima l'emulatore.
+
+One save slot of the save folder on a PlayStation 2 card. Your money. Close the emulator first.
+= Uno slot della cartella del salvataggio su una scheda PlayStation 2. Il tuo denaro. Chiudi prima l'emulatore.
+
+The cartridge save of the DS game. The drivers, karts and cups you have unlocked, every cup's trophy and rank, and the rank of every mission. Close the emulator first.
+= Il salvataggio su cartuccia del gioco DS. I piloti, i kart e i trofei che hai sbloccato, la coppa e il grado di ogni trofeo e il grado di ogni missione. Chiudi prima l'emulatore.
+
+A .gci file of a GameCube memory card, from an emulator or a memory card manager. Pokos, sprays, the Pikmin in the Onions and the ship, and equipment of every slot in use. Close the emulator first.
+= Un file .gci di una scheda di memoria GameCube, da un emulatore o un gestore di schede. Poko, spray, i Pikmin nelle Cipolle e nella nave e l'equipaggiamento di ogni slot in uso. Chiudi prima l'emulatore.
+
+A day's save from the game's save folder. How much juice is left and how many Pikmin of each color are in the Onion. Close the emulator first.
+= Il salvataggio di un giorno dalla cartella dei salvataggi del gioco. Quanto succo resta e quanti Pikmin di ogni colore ci sono nella Cipolla. Chiudi prima l'emulatore.
+
+A .gci file of a GameCube memory card, from an emulator or a memory card manager. Fox's scarabs, health, magic and BafomDads, and Tricky's energy, of every slot in use. Close the emulator first.
+= Un file .gci di una scheda di memoria GameCube, da un emulatore o un gestore di schede. Scarabei, salute, magia e BafomDad di Fox e l'energia di Tricky, per ogni slot in uso. Chiudi prima l'emulatore.
+
+The cartridge save of the Super Nintendo game, from an emulator or a cartridge reader. The exits found and switch palaces of every slot in use. Close the emulator first.
+= Il salvataggio su cartuccia del gioco per Super Nintendo, da un emulatore o un lettore di cartucce. Le uscite trovate e i palazzi degli interruttori di ogni slot in uso. Chiudi prima l'emulatore.
+
+A .gci file of a GameCube memory card, or the save folder on a PlayStation 2 card. Viewtiful Points, life and VFX Power of every slot in use. Close the emulator first.
+= Un file .gci di una scheda di memoria GameCube o la cartella del salvataggio su una scheda PlayStation 2. Punti Viewtiful, vita e potenza VFX di ogni slot in uso. Chiudi prima l'emulatore.
+
+Slot00 (one file for each slot) from the game's save folder. Your coins. Close the emulator first.
+= Slot00 (un file per ogni slot) dalla cartella dei salvataggi del gioco. Le tue monete. Chiudi prima l'emulatore.
+
+Unlocked episodes
+= Episodi sbloccati
+
+Episode 1
+= Episodio 1
+
+Episode 2
+= Episodio 2
+
+Episode 3
+= Episodio 3
+
+Bonus episode
+= Episodio bonus
+
+Special episode
+= Episodio speciale
+
+Helmets
+= Elmi
+
+Karts
+= Kart
+
+Grand Prix
+= Gran Premio
+
+Switch Palaces
+= Palazzi degli interruttori
+
+savedata.dat from the game's save folder. Beads, and the stamp patches, flowers and wool of every level. Close the emulator first.
+= savedata.dat dalla cartella dei salvataggi del gioco. Le perline e le toppe timbro, i fiori e la lana di ogni livello. Chiudi prima l'emulatore.
+
+A .vms or .dci file of a Dreamcast memory card. Your hero's stats, health and gold. Close the emulator first.
+= Un file .vms o .dci di una scheda di memoria Dreamcast. Statistiche, salute e oro del tuo eroe. Chiudi prima l'emulatore.
+
+A .vms or .dci file of a Dreamcast memory card. The money for the Item Shop. Close the emulator first.
+= Un file .vms o .dci di una scheda di memoria Dreamcast. Il denaro per il negozio di oggetti. Chiudi prima l'emulatore.
+
+The cartridge save of the Nintendo 64 game, from an emulator or a cartridge reader. Red Gems. Close the emulator first.
+= Il salvataggio su cartuccia del gioco per Nintendo 64, da un emulatore o un lettore di cartucce. Le gemme rosse. Chiudi prima l'emulatore.
+
+VR
+= VR
+
+Midas's Testament
+= Midas's Testament
+
+<save>.vms or .dci
+= <salvataggio>.vms o .dci
+
+BASLUS-21503GODHD000 and up inside the save folder
+= BASLUS-21503GODHD000 e successivi nella cartella del salvataggio
+
+BISLPS-25505S00 and up inside the save folder
+= BISLPS-25505S00 e successivi nella cartella del salvataggio
+
+ProfileData inside the save folder
+= ProfileData nella cartella del salvataggio
+
+save0000.sav and up
+= save0000.sav e successivi
+
+single0.sav and up
+= single0.sav e successivi
+
+All abilities
+= Tutte le abilità
+
+All flowers and wool
+= Tutti i fiori e la lana
+
+All stamp patches
+= Tutte le toppe timbro
+
+Beads
+= Perline
+
+Bloody Rose Lollipop
+= Lecca-lecca rosa di sangue
+
+Mega Bloody Rose Lollipop
+= Lecca-lecca rosa di sangue mega
+
+Green Herb Lollipop
+= Lecca-lecca all'erba verde
+
+Mega Green Herb Lollipop
+= Lecca-lecca all'erba verde mega
+
+Purple Magic Lollipop
+= Lecca-lecca magia viola
+
+Mega Purple Magic Lollipop
+= Lecca-lecca magia viola mega
+
+Yellow Moon Lollipop
+= Lecca-lecca luna gialla
+
+Mega Yellow Moon Lollipop
+= Lecca-lecca luna gialla mega
+
+Red Hot Shot
+= Red Hot Shot
+
+Blue, bud
+= Blu, bocciolo
+
+Blue, flower
+= Blu, fiore
+
+Blue, leaf
+= Blu, foglia
+
+Red, bud
+= Rosso, bocciolo
+
+Red, flower
+= Rosso, fiore
+
+Red, leaf
+= Rosso, foglia
+
+Rock, bud
+= Roccia, bocciolo
+
+Rock, flower
+= Roccia, fiore
+
+Rock, leaf
+= Roccia, foglia
+
+Winged, bud
+= Alato, bocciolo
+
+Winged, flower
+= Alato, fiore
+
+Winged, leaf
+= Alato, foglia
+
+Yellow, bud
+= Giallo, bocciolo
+
+Yellow, flower
+= Giallo, fiore
+
+Yellow, leaf
+= Giallo, foglia
+
+Pikmin
+= Pikmin
+
+Pixel Toad
+= Toad pixel
+
+Super Gem 1
+= Supergemma 1
+
+Super Gem 2
+= Supergemma 2
+
+Super Gem 3
+= Supergemma 3
+
+Casino chips
+= Fiche del casinò
+
+Costume
+= Costume
+
+Energy Crystals
+= Cristalli di energia
+
+Red Gems
+= Gemme rosse
+
+VFX Power
+= Potenza VFX
+
+Viewtiful Points
+= Punti Viewtiful
+
+Weapon Attack
+= Attacco dell'arma
+
+Weapon Defense
+= Difesa dell'arma
+
+The cartridge save of the Game Boy Advance game, from an emulator or a cartridge reader. The Energy Crystals of every slot in use. Close the emulator first.
+= Il salvataggio su cartuccia del gioco per Game Boy Advance, da un emulatore o un lettore di cartucce. I cristalli di energia di ogni slot in uso. Chiudi prima l'emulatore.
+
+The emulator's memory card folder: Flycast keeps its cards in its data folder, and the cards' own managers save one file for each game
+= La cartella delle schede di memoria dell'emulatore: Flycast tiene le sue nella cartella dei dati, e i gestori di schede salvano un file per ogni gioco
+
+Game screen: Energy Crystals of every slot
+= Schermata di gioco: cristalli di energia di ogni slot
+
+Game screen: Red Gems
+= Schermata di gioco: gemme rosse
+
+Game screen: beads, stamp patches, flowers and wool
+= Schermata di gioco: perline, toppe timbro, fiori e lana
+
+Game screen: exits found and switch palaces of all three slots
+= Schermata di gioco: uscite trovate e palazzi degli interruttori di tutti e tre gli slot
+
+Game screen: for every slot in use the Pokos, sprays, how many Pikmin of each color you have, and equipment
+= Schermata di gioco: per ogni slot in uso, i Poko, gli spray, quanti Pikmin di ogni colore hai e l'equipaggiamento
+
+Game screen: for every slot in use the Viewtiful Points, life and VFX Power
+= Schermata di gioco: per ogni slot in uso, i punti Viewtiful, la vita e la potenza VFX
+
+Game screen: for every slot in use the scarabs, heart containers, health, magic, BafomDads and Tricky's energy
+= Schermata di gioco: per ogni slot in uso, gli scarabei, i portacuori, la salute, la magia, i BafomDad e l'energia di Tricky
+
+Game screen: gil, every clan member's level, stats and abilities, and every item
+= Schermata di gioco: guil, livello, statistiche e abilità di ogni membro del clan e tutti gli oggetti
+
+Game screen: gold, casino chips and health
+= Schermata di gioco: oro, fiche del casinò e salute
+
+Game screen: halos, lollipops, weapons, accessories and costume
+= Schermata di gioco: aureole, lecca-lecca, armi, accessori e costume
+
+Game screen: how many Pikmin of each color you have, and juice
+= Schermata di gioco: quanti Pikmin di ogni colore hai e il succo
+
+Game screen: lives, episodes, and the Super Gems and challenge of every course
+= Schermata di gioco: vite, episodi e le supergemme e la sfida di ogni livello
+
+Game screen: money for the Item Shop
+= Schermata di gioco: denaro per il negozio di oggetti
+
+Game screen: unlocked drivers, karts and cups, trophies, ranks and missions
+= Schermata di gioco: piloti, kart e trofei sbloccati, coppe, gradi e missioni
+
+Game screen: your cash
+= Schermata di gioco: i tuoi contanti
+
+Game screen: your hero's stats, health and gold
+= Schermata di gioco: statistiche, salute e oro del tuo eroe
 
 Gilded falcons
 = Falchi dorati

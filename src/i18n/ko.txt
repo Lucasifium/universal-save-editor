@@ -70357,6 +70357,213 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 {0}: bonuses
 = {0}: 보너스
 
+AC60000.sl2 from %APPDATA%\\ArmoredCore6\\<SteamID>. COAM, loghunt points and the best rank of each replay mission. Close the game first and let Steam Cloud finish.
+= %APPDATA%\ArmoredCore6\<SteamID>의 AC60000.sl2. COAM, 로그헌트 포인트, 리플레이 미션별 최고 랭크. 먼저 게임을 종료하고 Steam 클라우드 동기화가 끝날 때까지 기다리세요.
+
+SpSave_v2_<n>.sgd from Steam\\userdata\\<id>\\209000\\remote. Experience, level and difficulty. Close the game first and let Steam Cloud finish.
+= Steam\userdata\<id>\209000\remote의 SpSave_v2_<n>.sgd. 경험치, 레벨, 난이도. 먼저 게임을 종료하고 Steam 클라우드 동기화가 끝날 때까지 기다리세요.
+
+Saves from Saved Games\\Quantic Dream\\Detroit Become Human. A checkpoint has how the characters get along, from -100 to 100, and what has happened so far. Options.qdsav has the Extras menu and the magazines you have read. Close the game first.
+= Saved Games\Quantic Dream\Detroit Become Human의 저장 파일. 체크포인트에는 인물 사이의 관계(-100~100)와 지금까지 일어난 일이 들어 있습니다. Options.qdsav에는 엑스트라 메뉴와 읽은 잡지가 들어 있습니다. 먼저 게임을 종료하세요.
+
+Save files from Documents\\Marvel's Spider-Man 2. Skill points and tech parts. Close the game first.
+= Documents\Marvel's Spider-Man 2의 저장 파일. 스킬 포인트와 기술 부품. 먼저 게임을 종료하세요.
+
+Save files from Documents\\Marvel's Spider-Man Miles Morales. Experience, skill points, activity tokens and tech parts. Close the game first.
+= Documents\Marvel's Spider-Man Miles Morales의 저장 파일. 경험치, 스킬 포인트, 활동 토큰, 기술 부품. 먼저 게임을 종료하세요.
+
+Save files from Documents\\Marvel's Spider-Man Remastered. Experience, skill points and tokens. Close the game first.
+= Documents\Marvel's Spider-Man Remastered의 저장 파일. 경험치, 스킬 포인트, 토큰. 먼저 게임을 종료하세요.
+
+save_<id>.sav from %APPDATA%\\Games By Malcs\\Melvor Idle 2. Gold and other currencies, skill experience and the items in your bank. The total level follows. Close the game first.
+= %APPDATA%\Games By Malcs\Melvor Idle 2의 save_<id>.sav. 골드와 다른 화폐, 스킬 경험치, 은행의 아이템. 총 레벨은 그에 맞게 바뀝니다. 먼저 게임을 종료하세요.
+
+gamedata.sav from Steam\\userdata\\<id>\\241930\\remote. Level, experience, ability points and Mirian for both games in the file. Close the game first and let Steam Cloud finish.
+= Steam\userdata\<id>\241930\remote의 gamedata.sav. 파일에 든 두 게임의 레벨, 경험치, 능력 포인트, 미리안. 먼저 게임을 종료하고 Steam 클라우드 동기화가 끝날 때까지 기다리세요.
+
+World saves from %LOCALAPPDATA%\\RSDragonwilds\\Saved\\SaveGames. What lies in chests and the custom difficulty settings. Close the game first.
+= %LOCALAPPDATA%\RSDragonwilds\Saved\SaveGames의 월드 저장 파일. 상자에 든 것과 사용자 지정 난이도 설정. 먼저 게임을 종료하세요.
+
+World files (.db) from %APPDATA%\\Axolot Games\\Scrap Mechanic\\User\\User_<id>\\Save. How many of each item you carry and keep in chests. Tools are left alone. Close the game first.
+= %APPDATA%\Axolot Games\Scrap Mechanic\User\User_<id>\Save의 월드 파일(.db). 들고 있거나 상자에 넣어 둔 아이템별 개수. 도구는 건드리지 않습니다. 먼저 게임을 종료하세요.
+
+SaveGameData files from %LOCALAPPDATA%\\SilentHill2\\Saved\\SaveGames. Health, drinks, syringes and ammunition. You can change an amount once you have picked up at least one. Close the game first.
+= %LOCALAPPDATA%\SilentHill2\Saved\SaveGames의 SaveGameData 파일. 체력, 드링크, 주사기, 탄약. 하나라도 주운 것만 개수를 바꿀 수 있습니다. 먼저 게임을 종료하세요.
+
+Player.sav from %LOCALAPPDATA%\\SurrounDead\\Saved\\SaveGames\\<slot>. Level, skill points, passive skills and needs. Close the game first.
+= %LOCALAPPDATA%\SurrounDead\Saved\SaveGames\<slot>의 Player.sav. 레벨, 스킬 포인트, 패시브 스킬, 욕구. 먼저 게임을 종료하세요.
+
+COAM
+= COAM
+
+Loghunt points
+= 로그헌트 포인트
+
+Connor and Hank
+= 코너와 행크
+
+Kara and Alice
+= 카라와 앨리스
+
+Connor: software instability
+= 코너: 소프트웨어 불안정성
+
+Connor and Amanda
+= 코너와 아만다
+
+Kara and Luther
+= 카라와 루터
+
+Markus and North
+= 마커스와 노스
+
+Markus and Josh
+= 마커스와 조쉬
+
+Markus and Simon
+= 마커스와 사이먼
+
+Markus: standing in Jericho
+= 마커스: 제리코에서의 평판
+
+Public opinion
+= 여론
+
+Bonus points spent
+= 사용한 보너스 포인트
+
+Picture {0}
+= 이미지 {0}
+
+Artwork
+= 아트워크
+
+Artwork {0}
+= 아트워크 {0}
+
+Making of
+= 메이킹 영상
+
+Video {0}
+= 영상 {0}
+
+Soundtrack
+= 사운드트랙
+
+Track {0}
+= 트랙 {0}
+
+Read
+= 읽음
+
+Magazine {0}
+= 잡지 {0}
+
+Tech parts
+= 기술 부품
+
+Activity tokens
+= 활동 토큰
+
+Crime tokens
+= 범죄 토큰
+
+Base tokens
+= 기지 토큰
+
+Backpack tokens
+= 배낭 토큰
+
+Landmark tokens
+= 명소 토큰
+
+Research tokens
+= 연구 토큰
+
+Mirian
+= 미리안
+
+Game 1
+= 게임 1
+
+Game 2
+= 게임 2
+
+No building stability
+= 건축 안정성 없음
+
+All building pieces unlocked
+= 모든 건축 부품 해금
+
+All crafting recipes unlocked
+= 모든 제작법 해금
+
+Building cost (times)
+= 건축 비용(배율)
+
+Crafting cost (times)
+= 제작 비용(배율)
+
+Processing speed (times)
+= 가공 속도(배율)
+
+Peaceful enemies
+= 평화로운 적
+
+Containers
+= 보관함
+
+James
+= 제임스
+
+Heavy bleeding
+= 심한 출혈
+
+Broken bone
+= 골절
+
+Passive skill levels
+= 패시브 스킬 레벨
+
+Passive skill experience
+= 패시브 스킬 경험치
+
+Game screen: COAM, loghunt points and the best rank of each replay mission
+= 게임 화면: COAM, 로그헌트 포인트, 리플레이 미션별 최고 랭크
+
+Game screen: experience, level and difficulty
+= 게임 화면: 경험치, 레벨, 난이도
+
+Game screen: how the characters get along, what has happened in the story, the bonus points, everything in the Extras menu and the magazines you have read
+= 게임 화면: 인물 사이의 관계, 이야기에서 일어난 일, 보너스 포인트, 엑스트라 메뉴 전체, 읽은 잡지
+
+Game screen: skill points and tech parts
+= 게임 화면: 스킬 포인트와 기술 부품
+
+Game screen: experience, skill points and tokens
+= 게임 화면: 경험치, 스킬 포인트, 토큰
+
+Game screen: experience, skill points, activity tokens and tech parts
+= 게임 화면: 경험치, 스킬 포인트, 활동 토큰, 기술 부품
+
+Game screen: gold and the other currencies, skill experience and the items in the bank
+= 게임 화면: 골드와 다른 화폐, 스킬 경험치, 은행의 아이템
+
+Game screen: level, experience, ability points and Mirian
+= 게임 화면: 레벨, 경험치, 능력 포인트, 미리안
+
+Game screen: what lies in the chests, and the custom difficulty settings
+= 게임 화면: 상자에 든 것과 사용자 지정 난이도 설정
+
+Game screen: how many of each item you carry and keep in chests
+= 게임 화면: 들고 있거나 상자에 넣어 둔 아이템별 개수
+
+Game screen: health, health drinks, syringes, ammunition and what is loaded
+= 게임 화면: 체력, 드링크, 주사기, 탄약, 장전된 탄
+
+Game screen: level, skill points, passive skills, health and needs
+= 게임 화면: 레벨, 스킬 포인트, 패시브 스킬, 체력과 욕구
+
 SaveGame files from %LOCALAPPDATA%\Breathedge\Saved\SaveGames. Close the game first.
 = %LOCALAPPDATA%\Breathedge\Saved\SaveGames의 SaveGame 파일. 먼저 게임을 종료하세요.
 
@@ -73801,14 +74008,8 @@ Squad 2
 Squad 3
 = 분대 3
 
-Spirit stones
-= 영석
-
 Max mood
 = 최대 기분
-
-Comprehension
-= 오성
 
 The .cache files of a save, in %USERPROFILE%\AppData\LocalLow\guigugame\guigubahuang\Steam\CacheData. Open them one at a time: the screen shows on the one that holds the characters. Your cultivator is the first of them. Close the game first.
 = 세이브의 .cache 파일은 %USERPROFILE%\AppData\LocalLow\guigugame\guigubahuang\Steam\CacheData에 있습니다. 하나씩 여세요. 인물이 들어 있는 파일에서 이 화면이 나타납니다. 당신의 수련자는 그중 첫 번째입니다. 먼저 게임을 종료하세요.
@@ -74580,6 +74781,288 @@ Challenge 29
 
 Challenge 30
 = 도전 30
+
+save0000.sav from the game's save folder. Halos, lollipops and what is equipped. Close the emulator first.
+= 게임 저장 폴더의 save0000.sav. 헤일로, 롤리팝, 장착한 장비를 편집합니다. 먼저 에뮬레이터를 종료하십시오.
+
+GameData.bin from the game's save folder. Lives, unlocked episodes, and the Super Gems, challenge and Pixel Toad of every course. Close the emulator first.
+= 게임 저장 폴더의 GameData.bin. 남은 목숨, 해금한 에피소드, 각 코스의 슈퍼젬, 도전, 도트 키노피오를 편집합니다. 먼저 에뮬레이터를 종료하십시오.
+
+ProfileData from the save folder on a PlayStation 2 card. Your cash. Close the emulator first.
+= PlayStation 2 메모리 카드 저장 폴더의 ProfileData. 소지금을 편집합니다. 먼저 에뮬레이터를 종료하십시오.
+
+The cartridge save of the American or European game, from an emulator or a cartridge reader. Gil, every clan member's level, stats and abilities, and every item. Close the emulator first.
+= 북미판 또는 유럽판의 카트리지 저장(에뮬레이터나 카트리지 리더에서 가져온 것). 길, 모든 클랜원의 레벨, 능력치, 어빌리티와 모든 아이템을 편집합니다. 먼저 에뮬레이터를 종료하십시오.
+
+One save slot of the save folder on a PlayStation 2 card. Gold, casino chips and health. Close the emulator first.
+= PlayStation 2 메모리 카드 저장 폴더의 슬롯 파일 하나. 골드, 카지노 칩, 체력을 편집합니다. 먼저 에뮬레이터를 종료하십시오.
+
+One save slot of the save folder on a PlayStation 2 card. Your money. Close the emulator first.
+= PlayStation 2 메모리 카드 저장 폴더의 슬롯 파일 하나. 소지금을 편집합니다. 먼저 에뮬레이터를 종료하십시오.
+
+The cartridge save of the DS game. The drivers, karts and cups you have unlocked, every cup's trophy and rank, and the rank of every mission. Close the emulator first.
+= DS 게임의 카트리지 저장. 해금한 드라이버, 카트, 컵, 각 컵의 트로피와 랭크, 각 미션의 랭크를 편집합니다. 먼저 에뮬레이터를 종료하십시오.
+
+A .gci file of a GameCube memory card, from an emulator or a memory card manager. Pokos, sprays, the Pikmin in the Onions and the ship, and equipment of every slot in use. Close the emulator first.
+= 게임큐브 메모리 카드의 .gci 파일(에뮬레이터나 카드 관리 프로그램에서 가져온 것). 사용 중인 각 슬롯의 포코, 스프레이, 어니언과 우주선의 피크민, 장비를 편집합니다. 먼저 에뮬레이터를 종료하십시오.
+
+A day's save from the game's save folder. How much juice is left and how many Pikmin of each color are in the Onion. Close the emulator first.
+= 게임 저장 폴더에 있는 하루치 저장. 남은 주스의 양과 어니언에 있는 색깔별 피크민 수를 편집합니다. 먼저 에뮬레이터를 종료하십시오.
+
+A .gci file of a GameCube memory card, from an emulator or a memory card manager. Fox's scarabs, health, magic and BafomDads, and Tricky's energy, of every slot in use. Close the emulator first.
+= 게임큐브 메모리 카드의 .gci 파일(에뮬레이터나 카드 관리 프로그램에서 가져온 것). 사용 중인 각 슬롯에서 폭스의 스캐럽, 체력, 마력, BafomDad와 트리키의 에너지를 편집합니다. 먼저 에뮬레이터를 종료하십시오.
+
+The cartridge save of the Super Nintendo game, from an emulator or a cartridge reader. The exits found and switch palaces of every slot in use. Close the emulator first.
+= 슈퍼 패미컴 게임의 카트리지 저장(에뮬레이터나 카트리지 리더에서 가져온 것). 사용 중인 각 슬롯의 찾은 출구 수와 스위치 궁전을 편집합니다. 먼저 에뮬레이터를 종료하십시오.
+
+A .gci file of a GameCube memory card, or the save folder on a PlayStation 2 card. Viewtiful Points, life and VFX Power of every slot in use. Close the emulator first.
+= 게임큐브 메모리 카드의 .gci 파일 또는 PlayStation 2 메모리 카드의 저장 폴더. 사용 중인 각 슬롯의 뷰티풀 포인트, 라이프, VFX 파워를 편집합니다. 먼저 에뮬레이터를 종료하십시오.
+
+Slot00 (one file for each slot) from the game's save folder. Your coins. Close the emulator first.
+= 게임 저장 폴더의 Slot00(슬롯마다 파일 하나). 코인을 편집합니다. 먼저 에뮬레이터를 종료하십시오.
+
+Unlocked episodes
+= 해금한 에피소드
+
+Episode 1
+= 에피소드 1
+
+Episode 2
+= 에피소드 2
+
+Episode 3
+= 에피소드 3
+
+Bonus episode
+= 보너스 에피소드
+
+Special episode
+= 스페셜 에피소드
+
+Helmets
+= 투구
+
+Karts
+= 카트
+
+Grand Prix
+= 그랑프리
+
+Switch Palaces
+= 스위치 궁전
+
+savedata.dat from the game's save folder. Beads, and the stamp patches, flowers and wool of every level. Close the emulator first.
+= 게임 저장 폴더의 savedata.dat. 비즈와 각 코스의 스탬프 와펜, 꽃, 털실을 편집합니다. 먼저 에뮬레이터를 종료하십시오.
+
+A .vms or .dci file of a Dreamcast memory card. Your hero's stats, health and gold. Close the emulator first.
+= 드림캐스트 메모리 카드의 .vms 또는 .dci 파일. 영웅의 능력치, 체력, 골드를 편집합니다. 먼저 에뮬레이터를 종료하십시오.
+
+A .vms or .dci file of a Dreamcast memory card. The money for the Item Shop. Close the emulator first.
+= 드림캐스트 메모리 카드의 .vms 또는 .dci 파일. 아이템 상점에서 쓰는 돈을 편집합니다. 먼저 에뮬레이터를 종료하십시오.
+
+The cartridge save of the Nintendo 64 game, from an emulator or a cartridge reader. Red Gems. Close the emulator first.
+= 닌텐도 64 게임의 카트리지 저장(에뮬레이터나 카트리지 리더에서 가져온 것). 빨간 젬을 편집합니다. 먼저 에뮬레이터를 종료하십시오.
+
+VR
+= VR
+
+Midas's Testament
+= Midas's Testament
+
+<save>.vms or .dci
+= <저장>.vms 또는 .dci
+
+BASLUS-21503GODHD000 and up inside the save folder
+= 저장 폴더 안의 BASLUS-21503GODHD000 및 그 이후
+
+BISLPS-25505S00 and up inside the save folder
+= 저장 폴더 안의 BISLPS-25505S00 및 그 이후
+
+ProfileData inside the save folder
+= 저장 폴더 안의 ProfileData
+
+save0000.sav and up
+= save0000.sav 및 그 이후
+
+single0.sav and up
+= single0.sav 및 그 이후
+
+All abilities
+= 모든 어빌리티
+
+All flowers and wool
+= 모든 꽃과 털실
+
+All stamp patches
+= 모든 스탬프 와펜
+
+Beads
+= 비즈
+
+Bloody Rose Lollipop
+= 블러디 로즈 롤리팝
+
+Mega Bloody Rose Lollipop
+= 메가 블러디 로즈 롤리팝
+
+Green Herb Lollipop
+= 그린 허브 롤리팝
+
+Mega Green Herb Lollipop
+= 메가 그린 허브 롤리팝
+
+Purple Magic Lollipop
+= 퍼플 매직 롤리팝
+
+Mega Purple Magic Lollipop
+= 메가 퍼플 매직 롤리팝
+
+Yellow Moon Lollipop
+= 옐로 문 롤리팝
+
+Mega Yellow Moon Lollipop
+= 메가 옐로 문 롤리팝
+
+Red Hot Shot
+= 레드 핫 샷
+
+Blue, bud
+= 파랑, 꽃봉오리
+
+Blue, flower
+= 파랑, 꽃
+
+Blue, leaf
+= 파랑, 잎
+
+Red, bud
+= 빨강, 꽃봉오리
+
+Red, flower
+= 빨강, 꽃
+
+Red, leaf
+= 빨강, 잎
+
+Rock, bud
+= 바위, 꽃봉오리
+
+Rock, flower
+= 바위, 꽃
+
+Rock, leaf
+= 바위, 잎
+
+Winged, bud
+= 날개, 꽃봉오리
+
+Winged, flower
+= 날개, 꽃
+
+Winged, leaf
+= 날개, 잎
+
+Yellow, bud
+= 노랑, 꽃봉오리
+
+Yellow, flower
+= 노랑, 꽃
+
+Yellow, leaf
+= 노랑, 잎
+
+Pikmin
+= 피크민
+
+Pixel Toad
+= 도트 키노피오
+
+Super Gem 1
+= 슈퍼젬 1
+
+Super Gem 2
+= 슈퍼젬 2
+
+Super Gem 3
+= 슈퍼젬 3
+
+Casino chips
+= 카지노 칩
+
+Costume
+= 의상
+
+Energy Crystals
+= 에너지 크리스털
+
+Red Gems
+= 빨간 젬
+
+VFX Power
+= VFX 파워
+
+Viewtiful Points
+= 뷰티풀 포인트
+
+Weapon Attack
+= 무기 공격력
+
+Weapon Defense
+= 무기 방어력
+
+The cartridge save of the Game Boy Advance game, from an emulator or a cartridge reader. The Energy Crystals of every slot in use. Close the emulator first.
+= 게임보이 어드밴스 게임의 카트리지 저장(에뮬레이터나 카트리지 리더에서 가져온 것). 사용 중인 각 슬롯의 에너지 크리스털을 편집합니다. 먼저 에뮬레이터를 종료하십시오.
+
+The emulator's memory card folder: Flycast keeps its cards in its data folder, and the cards' own managers save one file for each game
+= 에뮬레이터의 메모리 카드 폴더: Flycast는 데이터 폴더에 카드를 저장하고, 카드 관리 프로그램은 게임마다 파일 하나를 저장합니다
+
+Game screen: Energy Crystals of every slot
+= 게임 화면: 각 슬롯의 에너지 크리스털
+
+Game screen: Red Gems
+= 게임 화면: 빨간 젬
+
+Game screen: beads, stamp patches, flowers and wool
+= 게임 화면: 비즈, 스탬프 와펜, 꽃, 털실
+
+Game screen: exits found and switch palaces of all three slots
+= 게임 화면: 세 슬롯 모두의 찾은 출구 수와 스위치 궁전
+
+Game screen: for every slot in use the Pokos, sprays, how many Pikmin of each color you have, and equipment
+= 게임 화면: 사용 중인 각 슬롯의 포코, 스프레이, 색깔별 피크민 수, 장비
+
+Game screen: for every slot in use the Viewtiful Points, life and VFX Power
+= 게임 화면: 사용 중인 각 슬롯의 뷰티풀 포인트, 라이프, VFX 파워
+
+Game screen: for every slot in use the scarabs, heart containers, health, magic, BafomDads and Tricky's energy
+= 게임 화면: 사용 중인 각 슬롯의 스캐럽, 하트 그릇, 체력, 마력, BafomDad, 트리키의 에너지
+
+Game screen: gil, every clan member's level, stats and abilities, and every item
+= 게임 화면: 길, 모든 클랜원의 레벨, 능력치, 어빌리티와 모든 아이템
+
+Game screen: gold, casino chips and health
+= 게임 화면: 골드, 카지노 칩, 체력
+
+Game screen: halos, lollipops, weapons, accessories and costume
+= 게임 화면: 헤일로, 롤리팝, 무기, 액세서리, 의상
+
+Game screen: how many Pikmin of each color you have, and juice
+= 게임 화면: 색깔별 피크민 수와 주스
+
+Game screen: lives, episodes, and the Super Gems and challenge of every course
+= 게임 화면: 목숨, 에피소드, 각 코스의 슈퍼젬과 도전
+
+Game screen: money for the Item Shop
+= 게임 화면: 아이템 상점에서 쓰는 돈
+
+Game screen: unlocked drivers, karts and cups, trophies, ranks and missions
+= 게임 화면: 해금한 드라이버, 카트, 컵, 트로피, 랭크, 미션
+
+Game screen: your cash
+= 게임 화면: 소지금
+
+Game screen: your hero's stats, health and gold
+= 게임 화면: 영웅의 능력치, 체력, 골드
 
 Gilded falcons
 = 금빛 매

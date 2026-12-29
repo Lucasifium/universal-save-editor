@@ -2,7 +2,7 @@
 name = "universal_save_editor"
 version = "1.1.1"
 edition = "2021"
-description = "Universal Save Editor: a free, offline save editor and manager (with backups and restore) for 1840+ PC games and 310+ console games"
+description = "Universal Save Editor: a free, offline save editor and manager (with backups and restore) for 1850+ PC games and 330+ console games"
 license = "GPL-3.0-or-later"
 repository = "https://github.com/Lucasifium/universal-save-editor"
 
@@ -81,6 +81,7 @@ lzokay-native = "0.1"
 # More wrappers: CBOR documents, Snappy frames and Brotli streams.
 ciborium = "0.2"
 snap = "1"
+brotli-decompressor = "5"
 # Text in the Windows code page of the player's system (Bethesda save headers, shown in the chosen encoding).
 encoding_rs = "0.8"
 # Diablo II characters and shared stashes: the bit-packed item lists, read and written exactly.
