@@ -70389,6 +70389,93 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 {0}: bonuses
 = {0}: bonificaciones
 
+GarbageCurrency_i.sav from the game's saves folder. The garbage money you have. Close the game first.
+= GarbageCurrency_i.sav de la carpeta saves del juego. El dinero de basura que tienes. Cierra primero el juego.
+
+save.json from the game's save folder. Each hero's level, experience, gold, skill points and dungeon points. Close the game first.
+= save.json de la carpeta de guardado del juego. Nivel, experiencia, oro, puntos de habilidad y puntos de mazmorra de cada héroe. Cierra primero el juego.
+
+Dungeon points
+= Puntos de mazmorra
+
+Courier
+= Mensajera
+
+RELEASE10_mainsavedata.json from the game's save folder. Money, energy, the day, the cow's happiness and the items you carry. Close the game first.
+= RELEASE10_mainsavedata.json de la carpeta de guardado del juego. Dinero, energía, el día, la felicidad de la vaca y los objetos que llevas. Cierra primero el juego.
+
+Cow happiness
+= Felicidad de la vaca
+
+Cow happiness level
+= Nivel de felicidad de la vaca
+
+shop-1.json and up from the game's StoreCareers folder. Cash (kept in cents), the shop's score and the day. Close the game first.
+= shop-1.json y siguientes de la carpeta StoreCareers del juego. El dinero (guardado en céntimos), la puntuación de la tienda y el día. Cierra primero el juego.
+
+Cash (cents)
+= Dinero (céntimos)
+
+World0.sav from the game's SaveGames folder. Level, experience, health, ink points, everything you carry and the weapon levels. Close the game first.
+= World0.sav de la carpeta SaveGames del juego. Nivel, experiencia, salud, puntos de tinta, todo lo que llevas y los niveles de las armas. Cierra primero el juego.
+
+Ink points
+= Puntos de tinta
+
+Slot0.sav from the game's SaveGames folder. Gold, hearts and the shop level. Close the game first.
+= Slot0.sav de la carpeta SaveGames del juego. Oro, corazones y el nivel del local. Cierra primero el juego.
+
+Shop level
+= Nivel del local
+
+The player file from the game. Money, experience and level of the first four classes. Close the game first.
+= El archivo de jugador del juego. Dinero, experiencia y nivel de las cuatro primeras clases. Cierra primero el juego.
+
+Class 1
+= Clase 1
+
+Class 2
+= Clase 2
+
+Class 3
+= Clase 3
+
+Class 4
+= Clase 4
+
+SMB1.sav, SMBLL.sav, SMBS.sav or SMBANN.sav from the saves folder. The world and level you continue from, lives, coins and score. Close the game first.
+= SMB1.sav, SMBLL.sav, SMBS.sav o SMBANN.sav de la carpeta saves. El mundo y el nivel desde los que continúas, vidas, monedas y puntuación. Cierra primero el juego.
+
+Savegame00.sav and up from %LOCALAPPDATA%\\TombRaiderDOX\\Saved\\SaveGames. Health, medipacks, flares and shotgun shells. Close the game first.
+= Savegame00.sav y siguientes de %LOCALAPPDATA%\\TombRaiderDOX\\Saved\\SaveGames. Salud, botiquines, bengalas y cartuchos de escopeta. Cierra primero el juego.
+
+Game screen: garbage money
+= Pantalla del juego: dinero de basura
+
+Game screen: each hero's level, experience, gold, skill points and dungeon points
+= Pantalla del juego: nivel, experiencia, oro, puntos de habilidad y de mazmorra de cada héroe
+
+Game screen: money, energy, the day, the cow's happiness and the items you carry
+= Pantalla del juego: dinero, energía, día, felicidad de la vaca y objetos que llevas
+
+Game screen: the shop's cash, score and day
+= Pantalla del juego: dinero, puntuación y día de la tienda
+
+Game screen: level, experience, health, ink points, items and weapon levels
+= Pantalla del juego: nivel, experiencia, salud, puntos de tinta, objetos y niveles de armas
+
+Game screen: gold, hearts and the shop level
+= Pantalla del juego: oro, corazones y nivel del local
+
+Game screen: money, experience and level of the first four classes
+= Pantalla del juego: dinero, experiencia y nivel de las cuatro primeras clases
+
+Game screen: the world and level you continue from, lives, coins and score
+= Pantalla del juego: mundo y nivel desde los que continúas, vidas, monedas y puntuación
+
+Game screen: health, medipacks, flares and shotgun shells
+= Pantalla del juego: salud, botiquines, bengalas y cartuchos de escopeta
+
 AC60000.sl2 from %APPDATA%\\ArmoredCore6\\<SteamID>. COAM, loghunt points and the best rank of each replay mission. Close the game first and let Steam Cloud finish.
 = AC60000.sl2 de %APPDATA%\ArmoredCore6\<SteamID>. COAM, puntos de caza de registros y el mejor rango de cada misión repetible. Cierra el juego antes y deja que Steam Cloud termine.
 
