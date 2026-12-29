@@ -8,6 +8,13 @@ use crate::i18n::tr;
 pub fn all() -> Vec<&'static str> {
     vec![
         tr("Slot {0}"),
+        tr("Place 6"),
+        tr("Place 7"),
+        tr("Place 8"),
+        tr("Place 9"),
+        tr("Place 10"),
+        tr("kind"),
+        tr("rounds"),
         tr("File {0}"),
         tr("Demon {0}"),
         tr("Time Trials"),

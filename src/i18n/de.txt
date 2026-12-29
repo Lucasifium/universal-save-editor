@@ -59191,6 +59191,21 @@ Place 4
 Place 5
 = Platz 5
 
+Place 6
+= Platz 6
+
+Place 7
+= Platz 7
+
+Place 8
+= Platz 8
+
+Place 9
+= Platz 9
+
+Place 10
+= Platz 10
+
 Poké Flute
 = Pokéflöte
 
@@ -59846,25 +59861,25 @@ Void Shift
 = Void Shift
 
 Slot 10
-= Spielstand 10
+= Speicherplatz 10
 
 Slot 11
-= Spielstand 11
+= Speicherplatz 11
 
 Slot 12
-= Spielstand 12
+= Speicherplatz 12
 
 Slot 13
-= Spielstand 13
+= Speicherplatz 13
 
 Slot 14
-= Spielstand 14
+= Speicherplatz 14
 
 Slot 15
-= Spielstand 15
+= Speicherplatz 15
 
 Slot 16
-= Spielstand 16
+= Speicherplatz 16
 
 <ROM name>.sav, .dsv or .duc
 = <ROM-Name>.sav, .dsv oder .duc
@@ -77041,28 +77056,28 @@ Bullet camera
 = Geschosskamera
 
 Slot 1: bounties
-= Slot 1: Kopfgelder
+= Speicherplatz 1: Kopfgelder
 
 Slot 2: bounties
-= Slot 2: Kopfgelder
+= Speicherplatz 2: Kopfgelder
 
 Slot 3: bounties
-= Slot 3: Kopfgelder
+= Speicherplatz 3: Kopfgelder
 
 Slot 4: bounties
-= Slot 4: Kopfgelder
+= Speicherplatz 4: Kopfgelder
 
 Slot 5: bounties
-= Slot 5: Kopfgelder
+= Speicherplatz 5: Kopfgelder
 
 Slot 6: bounties
-= Slot 6: Kopfgelder
+= Speicherplatz 6: Kopfgelder
 
 Slot 7: bounties
-= Slot 7: Kopfgelder
+= Speicherplatz 7: Kopfgelder
 
 Slot 8: bounties
-= Slot 8: Kopfgelder
+= Speicherplatz 8: Kopfgelder
 
 Power points
 = Kraftpunkte
@@ -77125,13 +77140,13 @@ Downward thrust
 = Stoß nach unten
 
 Slot 1: spells
-= Slot 1: Zauber
+= Speicherplatz 1: Zauber
 
 Slot 2: spells
-= Slot 2: Zauber
+= Speicherplatz 2: Zauber
 
 Slot 3: spells
-= Slot 3: Zauber
+= Speicherplatz 3: Zauber
 
 Picarats
 = Picarats
@@ -78591,28 +78606,28 @@ Teamwork
 = Teamarbeit
 
 Slot 1: artifacts
-= Spielstand 1: Artefakte
+= Speicherplatz 1: Artefakte
 
 Slot 1: designs
-= Spielstand 1: Baupläne
+= Speicherplatz 1: Baupläne
 
 Slot 2: artifacts
-= Spielstand 2: Artefakte
+= Speicherplatz 2: Artefakte
 
 Slot 2: designs
-= Spielstand 2: Baupläne
+= Speicherplatz 2: Baupläne
 
 Slot 3: artifacts
-= Spielstand 3: Artefakte
+= Speicherplatz 3: Artefakte
 
 Slot 3: designs
-= Spielstand 3: Baupläne
+= Speicherplatz 3: Baupläne
 
 Slot 4: artifacts
-= Spielstand 4: Artefakte
+= Speicherplatz 4: Artefakte
 
 Slot 4: designs
-= Spielstand 4: Baupläne
+= Speicherplatz 4: Baupläne
 
 Crushing difficulty
 = Schwierigkeitsgrad „Extrem“
@@ -78909,22 +78924,22 @@ Room for Power Stones
 = Platz für Kraftsteine
 
 Slot 1: puzzles
-= Slot 1: Rätsel
+= Speicherplatz 1: Rätsel
 
 Slot 1: skill puzzles
-= Slot 1: Fertigkeitsrätsel
+= Speicherplatz 1: Fertigkeitsrätsel
 
 Slot 2: puzzles
-= Slot 2: Rätsel
+= Speicherplatz 2: Rätsel
 
 Slot 2: skill puzzles
-= Slot 2: Fertigkeitsrätsel
+= Speicherplatz 2: Fertigkeitsrätsel
 
 Slot 3: puzzles
-= Slot 3: Rätsel
+= Speicherplatz 3: Rätsel
 
 Slot 3: skill puzzles
-= Slot 3: Fertigkeitsrätsel
+= Speicherplatz 3: Fertigkeitsrätsel
 
 SlotData0 (title id 010089C00DA6A000)
 = SlotData0 (Titel-ID 010089C00DA6A000)
@@ -80048,31 +80063,31 @@ Game screen: studs and the minikits of every chapter
 = Spielansicht: Studs, Minikits aller Kapitel
 
 Slot 1: Episode I
-= Slot 1: Episode I
+= Speicherplatz 1: Episode I
 
 Slot 1: Episode II
-= Slot 1: Episode II
+= Speicherplatz 1: Episode II
 
 Slot 1: Episode III
-= Slot 1: Episode III
+= Speicherplatz 1: Episode III
 
 Slot 2: Episode I
-= Slot 2: Episode I
+= Speicherplatz 2: Episode I
 
 Slot 2: Episode II
-= Slot 2: Episode II
+= Speicherplatz 2: Episode II
 
 Slot 2: Episode III
-= Slot 2: Episode III
+= Speicherplatz 2: Episode III
 
 Slot 3: Episode I
-= Slot 3: Episode I
+= Speicherplatz 3: Episode I
 
 Slot 3: Episode II
-= Slot 3: Episode II
+= Speicherplatz 3: Episode II
 
 Slot 3: Episode III
-= Slot 3: Episode III
+= Speicherplatz 3: Episode III
 
 A GameCube save (.gci). You can change studs, finished chapters, minikits, gold bricks, and red bricks.
 = Ein GameCube-Spielstand (.gci). Änderbar sind: Studs, abgeschlossene Kapitel, Minikits, goldene Steine, rote Steine.
@@ -80126,19 +80141,19 @@ Game screen: points, continues, and suits
 = Spielansicht: Punkte, Fortsetzungen, Anzüge
 
 Slot 1: suits
-= Slot 1: Anzüge
+= Speicherplatz 1: Anzüge
 
 Slot 2: suits
-= Slot 2: Anzüge
+= Speicherplatz 2: Anzüge
 
 Slot 3: suits
-= Slot 3: Anzüge
+= Speicherplatz 3: Anzüge
 
 Slot 4: suits
-= Slot 4: Anzüge
+= Speicherplatz 4: Anzüge
 
 Slot 5: suits
-= Slot 5: Anzüge
+= Speicherplatz 5: Anzüge
 
 A GameCube save (.gci). You can change Manliness points and SpongeBob's and Patrick's upgrades.
 = Ein GameCube-Spielstand (.gci). Änderbar sind: Männlichkeitspunkte, Verbesserungen von SpongeBob und Patrick.
@@ -82748,3 +82763,9 @@ Race track {0}
 
 Storage chest
 = Truhe
+
+kind
+= Art
+
+rounds
+= Schuss

@@ -992,6 +992,10 @@ fn tr_text(s: &str) -> String {
             }
         }
     }
+    // "Ammo slot 2, kind": one of the things kept for a numbered place.
+    if let Some((head, what @ ("kind" | "rounds"))) = s.rsplit_once(", ") {
+        return format!("{}, {}", tr_text(head), tr_any(what));
+    }
     if let Some(name) = s.strip_suffix(" jiggies") {
         return format!("{name} {}", tr_any("jiggies"));
     }
@@ -1527,7 +1531,7 @@ fn show_spec(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                 // column; the label column is held to the room left of the box (and its −/+) and wraps.
                 let steppers = if ui.ctx().screen_rect().width() < 640.0 { 24.0 } else { 84.0 };
                 // A drop-down of names needs more room than a number, but has no −/+.
-                let is_pick = |cx: &GameCtx, p: &str| cx.get(p).is_some_and(|v| picks::at(p, v).is_some());
+                let is_pick = |cx: &GameCtx, p: &str| cx.get(p).is_some_and(|v| picks::at(p, v, cx.root).is_some());
                 let any_pick = shown[range.clone()].iter().any(|(_, p)| is_pick(cx, p));
                 let boxes = if any_pick { f32::max(170.0, 110.0 + steppers) } else { 110.0 + steppers };
                 let grid = egui::Grid::new(("simple_grid", i, k, col)).num_columns(2).spacing([14.0, 5.0]).max_col_width((ui.available_width() - boxes - 14.0).max(90.0));
