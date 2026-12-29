@@ -82383,3 +82383,63 @@ Game screen: score, who has each item, and the events that gave points
 
 save<NNN>.dsv from the game's own save folder. Items, and the state of the story under the names the game uses. Close the game first.
 = Oyunun kendi kayıt klasöründeki save<NNN>.dsv. Eşyalar ve oyunun kullandığı adlarla hikâyenin durumu. Önce oyunu kapat.
+
+.300 rifle rounds
+= .300 tüfek mermisi
+
+A .dsc file from the game's Save folder. The ammo you carry. Close the game first.
+= Oyunun Save klasöründen bir .dsc dosyası. Taşıdığınız cephane. Önce oyunu kapatın.
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change Macca, the party's HP, MP and stats, items, and ammo.
+= Bir PlayStation 2 kaydı, hafıza kartında ya da tek dosya olarak dışa aktarılmış. Değiştirilebilenler: macca, grubun HP, MP ve özellikleri, eşyalar, cephane.
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change Raidou's HP and MAG, and the HP and MP of his demons.
+= Bir PlayStation 2 kaydı, hafıza kartında ya da tek dosya olarak dışa aktarılmış. Değiştirilebilenler: Raidou'nun HP ve MAG değeri, iblislerinin HP ve MP değeri.
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change weapons and accessories.
+= Bir PlayStation 2 kaydı, hafıza kartında ya da tek dosya olarak dışa aktarılmış. Değiştirilebilenler: silahlar, aksesuarlar.
+
+A picture (.jpg) from saveGame\\profile.<name> in the game's folder, with the save inside. Health and ammo. Close the game first.
+= Oyun klasöründeki saveGame\\profile.<name> içinden, kaydı içinde taşıyan bir resim (.jpg). Sağlık ve cephane. Önce oyunu kapatın.
+
+AK ammo
+= AK cephanesi
+
+Game screen: Macca, the party's HP, MP and stats, items, and ammo
+= Oyun ekranı: macca, grubun HP, MP ve özellikleri, eşyalar, cephane
+
+Game screen: Raidou's HP and MAG, and the HP and MP of his demons
+= Oyun ekranı: Raidou'nun HP ve MAG değeri, iblislerinin HP ve MP değeri
+
+Game screen: weapons and accessories
+= Oyun ekranı: silahlar, aksesuarlar
+
+Large health kits
+= Büyük sağlık kitleri
+
+Laser cartridges
+= Lazer kartuşları
+
+Max MAG
+= Maks. MAG
+
+Medium health kits
+= Orta sağlık kitleri
+
+Raidou
+= Raidou
+
+Rat drones
+= Fare dronları
+
+Small health kits
+= Küçük sağlık kitleri
+
+Thunder ammo
+= Thunder cephanesi
+
+save_<date>.save from TYPHOON\\USERS\\<name>\\SAVES in the game's folder. The ammo you carry. Close the game first.
+= Oyun klasöründeki TYPHOON\\USERS\\<name>\\SAVES içinden save_<date>.save. Taşıdığınız cephane. Önce oyunu kapatın.
+
+Demon {0}
+= İblis {0}

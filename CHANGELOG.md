@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+- New game: Digital Devil Saga for the PlayStation 2 (Macca, the party's HP, MP and stats, items, and ammo).
+- New game: Digital Devil Saga 2 for the PlayStation 2 (Macca, the party's HP, MP and stats, items, and ammo).
+- New game: Devil Summoner: Raidou Kuzunoha vs. the Soulless Army for the PlayStation 2 (Raidou's HP and MAG, and the HP and MP of his demons).
+- New game: Samurai Western for the PlayStation 2 (weapons and accessories).
+- New game: Collapse (health and ammo).
+- New game: Collapse: The Rage (health and ammo).
+- New game: El Matador (ammo).
+- New game: Devastation (ammo).
 - New game: Amber's Blood: A Carol Reed Mystery (items and the state of the story).
 - New game: Art of Murder: FBI Confidential (items and the state of the story).
 - New game: Black Circle: A Carol Reed Mystery (items and the state of the story).

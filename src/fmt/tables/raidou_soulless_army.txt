@@ -1,0 +1,19 @@
+!kind|Raidou Kuzunoha vs. the Soulless Army save
+!size|7270
+!is|0|564552
+!is|1ccc|0f270000
+Raidou>Level|1cdc|u16|-
+Raidou>Experience|1ce8|u32|-
+Raidou>Money|1cc8|u32|-
+Raidou>MAG|1cc0|u32|0..9999
+Raidou>Max MAG|1cc4|u32|1..9999
+Raidou>HP|1cec|u32|1..999
+Raidou>Max HP|1cf0|u32|1..999
+%Demons|1f78|110|Demon 1=0|Demon 2=1|Demon 3=2|Demon 4=3|Demon 5=4|Demon 6=5|Demon 7=6|Demon 8=7|Demon 9=8|Demon 10=9|Demon 11=10|Demon 12=11
+?6|u16|999
+Level|8|u8|-
+Experience|14|u32|-
+HP|18|u32|0..999
+Max HP|1c|u32|1..999
+MP|20|u32|0..999
+Max MP|24|u32|1..999
