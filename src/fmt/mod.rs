@@ -1175,6 +1175,11 @@ pub mod tov;
 pub mod tov_items;
 pub mod jedi;
 pub mod sr3;
+pub mod code_vein;
+pub mod cthulhu_2018;
+pub mod danganronpa;
+pub mod serious_sam2;
+pub mod sandustry;
 pub mod sr4;
 pub mod wd2;
 pub mod tos;
@@ -3618,6 +3623,36 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if serious_sam2::looks(d) {
+        if let Ok(t) = serious_sam2::parse(d) {
+            return Some(t);
+        }
+    }
+    if danganronpa::looks(d) {
+        if let Ok(t) = danganronpa::parse(d) {
+            return Some(t);
+        }
+    }
+    if danganronpa::looks_v3(d) {
+        if let Ok(t) = danganronpa::parse_v3(d) {
+            return Some(t);
+        }
+    }
+    if cthulhu_2018::looks(d) {
+        if let Ok(t) = cthulhu_2018::parse(d) {
+            return Some(t);
+        }
+    }
+    if code_vein::looks(d) {
+        if let Ok(t) = code_vein::parse(d) {
+            return Some(t);
+        }
+    }
+    if sr4::is_gat(d) {
+        if let Ok(t) = sr4::parse_gat(d) {
+            return Some(t);
+        }
+    }
     if sr4::looks(d) {
         if let Ok(t) = sr4::parse(d) {
             return Some(t);
@@ -4174,6 +4209,11 @@ pub fn parse_text(text: &str, ext: &str) -> Option<TreeDoc> {
     }
     if lua::looks_dst_session(t) {
         if let Ok(doc) = lua::parse_dst_session(text) {
+            return Some(doc);
+        }
+    }
+    if lua::looks_objects(text) {
+        if let Ok(doc) = lua::parse_objects(text) {
             return Some(doc);
         }
     }

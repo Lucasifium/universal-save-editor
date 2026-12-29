@@ -81856,3 +81856,185 @@ High scores 10
 Game screen: the scores in all ten high score tables
 = ゲーム画面:全10種類のハイスコア表のスコア
 
+This save has a checksum from the game that the editor can't work out again, so it opens for viewing only.
+= このセーブデータにはエディターで計算し直せないゲームのチェックサムが入っているため、表示のみできます。
+
+Close the game first. Cash is in cents (500000 is $5,000).
+= 先にゲームを閉じてください。現金はセント単位です（500000 は $5,000）。
+
+Game screen: gold and Ancient Souls
+= ゲーム画面: ゴールドと古の魂
+
+Ancient Souls
+= 古の魂
+
+PKSave_PlayerCore_N.sav. Your gold and Ancient Souls. The save's hash is written again. Close the game first.
+= PKSave_PlayerCore_N.sav。ゴールドと古の魂。セーブのハッシュは書き直されます。先にゲームを閉じてください。
+
+Game screen: cash (in cents)
+= ゲーム画面: 所持金（セント単位）
+
+srgsave_NN.srgs_pc in the Steam remote folder. Your cash, kept in cents. Close the game first.
+= Steam の remote フォルダーにある srgsave_NN.srgs_pc。所持金はセント単位で保存されます。先にゲームを閉じてください。
+
+Game screen: gold, fluxite, artifacts, energy, tickets and creatures
+= ゲーム画面: ゴールド、フラクサイト、アーティファクト、エネルギー、チケット、生き物
+
+A .save file from %APPDATA%\\sandustry\\saves. Gold, fluxite, artifacts, energy and creatures. The list of saves in the menu shows the new amounts too. Close the game first.
+= %APPDATA%\\sandustry\\saves の .save ファイル。ゴールド、フラクサイト、アーティファクト、エネルギー、生き物。メニューのセーブ一覧にも新しい数が表示されます。先にゲームを閉じてください。
+
+Fluxite
+= フラクサイト
+
+Lumlings
+= Lumlings
+
+Shinelets
+= Shinelets
+
+Game screen: gold, experience, health and stamina
+= ゲーム画面: ゴールド、経験値、体力、スタミナ
+
+globalgamestate.lua from Documents\\My Games\\Beltion\\Saves. Gold, experience, health and stamina. Close the game first.
+= Documents\\My Games\\Beltion\\Saves にある globalgamestate.lua。ゴールド、経験値、体力、スタミナ。先にゲームを閉じてください。
+
+Unspent experience
+= 未使用の経験値
+
+Game screen: score, stars and hints
+= ゲーム画面: スコア、スター、ヒント
+
+1.tbl, 2.tbl and so on, one file for each player. Score, stars and hints. Close the game first.
+= 1.tbl、2.tbl など、プレイヤーごとに1ファイル。スコア、スター、ヒント。先にゲームを閉じてください。
+
+Sheriff
+= 保安官
+
+Hints
+= ヒント
+
+Game screen: Haze, level and items
+= ゲーム画面: ヘイズ、レベル、アイテム
+
+GameData_Slot0v011.sav from %LOCALAPPDATA%\\CodeVein\\Saved\\SaveGames. Haze, level and the materials, valuables and supplies you carry, under the game's own item codes. The menu shows the old level until you save in the game. Close the game first.
+= %LOCALAPPDATA%\\CodeVein\\Saved\\SaveGames にある GameData_Slot0v011.sav。ヘイズ、レベル、所持している素材・換金アイテム・補給品（ゲーム内のアイテムコードで表示）。メニューにはゲーム内でセーブするまで元のレベルが表示されます。先にゲームを閉じてください。
+
+Haze
+= ヘイズ
+
+Revenant
+= 吸血鬼
+
+Game screen: gold, amber and experience
+= ゲーム画面: ゴールド、琥珀、経験値
+
+GameData000 from an emulator or a dump of your own console. Gold, amber and the party's experience.
+= エミュレーター、または自分の本体から取り出した GameData000。ゴールド、琥珀、パーティの経験値。
+
+Game screen: health, armor, lives, ammo and score
+= ゲーム画面: 体力、アーマー、残機、弾薬、スコア
+
+Profile.dat from Content\\SeriousSam2\\PlayerProfiles in the game's folder. What you carry when you continue the campaign: health, armor, lives and ammo. Close the game first.
+= ゲームフォルダーの Content\\SeriousSam2\\PlayerProfiles にある Profile.dat。キャンペーンを再開したときの体力、アーマー、残機、弾薬。先にゲームを閉じてください。
+
+Game screen: the seven skills
+= ゲーム画面: 7つのスキル
+
+SaveSlot_00.sav from %LOCALAPPDATA%\\CallOfCthulhu\\Saved\\SaveGames. Edward Pierce's seven skills, in percent. Close the game first.
+= %LOCALAPPDATA%\\CallOfCthulhu\\Saved\\SaveGames にある SaveSlot_00.sav。エドワード・ピアースの7つのスキル（パーセント）。先にゲームを閉じてください。
+
+Investigator
+= 探偵
+
+Eloquence
+= 話術
+
+Investigation
+= 調査
+
+Spot Hidden
+= 目星
+
+Occultism
+= オカルト
+
+Game screen: healing charges, overdrive, cats and arcade records
+= ゲーム画面: 回復回数、オーバードライブ、猫、アーケードの記録
+
+A Scene file from AppData\\LocalLow\\Sad Cat Studios\\REPLACED. Healing charges, overdrive, and the cats and arcade records of the stations. Close the game first.
+= AppData\\LocalLow\\Sad Cat Studios\\REPLACED にある Scene ファイル。回復回数、オーバードライブ、各ステーションの猫とアーケードの記録。先にゲームを閉じてください。
+
+Overdrive
+= オーバードライブ
+
+Stations
+= ステーション
+
+Cat found, station 1
+= 猫を発見、ステーション1
+
+Arcade record beaten, station 1
+= アーケードの記録を更新、ステーション1
+
+Cat found, station 2
+= 猫を発見、ステーション2
+
+Arcade record beaten, station 2
+= アーケードの記録を更新、ステーション2
+
+Cat found, station 3
+= 猫を発見、ステーション3
+
+Arcade record beaten, station 3
+= アーケードの記録を更新、ステーション3
+
+Game screen: Beli
+= ゲーム画面: ベリー
+
+SYSTEM-DATA from Steam\\userdata\\<your Steam ID>\\425220\\remote. Your Beli. Close the game first.
+= Steam\\userdata\\<Steam ID>\\425220\\remote にある SYSTEM-DATA。所持ベリー。先にゲームを閉じてください。
+
+Monocoins
+= モノクマメダル
+
+Game screen: the Monocoins of each slot
+= ゲーム画面: 各スロットのモノクマメダル
+
+Game screen: Monocoins, casino coins and level
+= ゲーム画面: モノクマメダル、カジノコイン、レベル
+
+savedata.vfs from Documents\\My Games\\Danganronpa. The Monocoins of each slot, up to 999. The load menu shows the old number until you save in the game. Close the game first.
+= Documents\\My Games\\Danganronpa にある savedata.vfs。各スロットのモノクマメダル（最大999）。ゲーム内でセーブするまで、ロード画面には以前の数が表示されます。先にゲームを閉じてください。
+
+A SAVE-DATA file from Steam\\userdata\\<your Steam ID>\\567640\\remote. Monocoins, casino coins and level. A new level brings the experience it starts with. Close the game first.
+= Steam\\userdata\\<Steam ID>\\567640\\remote にある SAVE-DATA ファイル。モノクマメダル、カジノコイン、レベル。レベルを変えると、経験値もそのレベルの開始値になります。先にゲームを閉じてください。
+
+Game screen: zeni, characters and stages
+= ゲーム画面: ゼニー、キャラクター、ステージ
+
+A PlayStation 2 save, on a memory card or exported as a single file. Zeni, and the characters and stages you can pick, counted in the order the save keeps them.
+= メモリーカードまたは単体ファイルに書き出した PlayStation 2 のセーブ。ゼニーと、選べるキャラクターとステージ（セーブ内の順番）。
+
+Character 161
+= キャラクター 161
+
+Characters 1 to 32
+= キャラクター 1～32
+
+Characters 33 to 64
+= キャラクター 33～64
+
+Characters 65 to 96
+= キャラクター 65～96
+
+Characters 97 to 128
+= キャラクター 97～128
+
+Characters 129 to 160
+= キャラクター 129～160
+
+Stages 1 to 32
+= ステージ 1～32
+
+Stages 33 to 35
+= ステージ 33～35

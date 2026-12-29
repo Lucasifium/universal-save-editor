@@ -81852,3 +81852,185 @@ High scores 10
 Game screen: the scores in all ten high score tables
 = 遊戲畫面：全部十個最高分榜的分數
 
+This save has a checksum from the game that the editor can't work out again, so it opens for viewing only.
+= 此存檔帶有遊戲的總和檢查碼，編輯器無法重新計算，因此只能檢視。
+
+Close the game first. Cash is in cents (500000 is $5,000).
+= 請先關閉遊戲。現金以美分計（500000 即 $5,000）。
+
+Game screen: gold and Ancient Souls
+= 遊戲畫面：金幣和遠古靈魂
+
+Ancient Souls
+= 遠古靈魂
+
+PKSave_PlayerCore_N.sav. Your gold and Ancient Souls. The save's hash is written again. Close the game first.
+= PKSave_PlayerCore_N.sav。你的金幣和遠古靈魂。存檔的雜湊會重新寫入。請先關閉遊戲。
+
+Game screen: cash (in cents)
+= 遊戲畫面：現金（以美分計）
+
+srgsave_NN.srgs_pc in the Steam remote folder. Your cash, kept in cents. Close the game first.
+= Steam remote 資料夾中的 srgsave_NN.srgs_pc。你的現金，以美分儲存。請先關閉遊戲。
+
+Game screen: gold, fluxite, artifacts, energy, tickets and creatures
+= 遊戲畫面：金幣、通量石、神器、能量、門票和生物
+
+A .save file from %APPDATA%\\sandustry\\saves. Gold, fluxite, artifacts, energy and creatures. The list of saves in the menu shows the new amounts too. Close the game first.
+= %APPDATA%\\sandustry\\saves 中的 .save 檔案。金幣、通量石、神器、能量和生物。選單中的存檔清單也會顯示新的數量。請先關閉遊戲。
+
+Fluxite
+= 通量石
+
+Lumlings
+= Lumlings
+
+Shinelets
+= Shinelets
+
+Game screen: gold, experience, health and stamina
+= 遊戲畫面：金幣、經驗、生命值和耐力
+
+globalgamestate.lua from Documents\\My Games\\Beltion\\Saves. Gold, experience, health and stamina. Close the game first.
+= Documents\\My Games\\Beltion\\Saves 中的 globalgamestate.lua。金幣、經驗、生命值和耐力。請先關閉遊戲。
+
+Unspent experience
+= 未使用的經驗
+
+Game screen: score, stars and hints
+= 遊戲畫面：分數、星星和提示
+
+1.tbl, 2.tbl and so on, one file for each player. Score, stars and hints. Close the game first.
+= 1.tbl、2.tbl 等，每位玩家一個檔案。分數、星星和提示。請先關閉遊戲。
+
+Sheriff
+= 警長
+
+Hints
+= 提示
+
+Game screen: Haze, level and items
+= 遊戲畫面：Haze、等級和物品
+
+GameData_Slot0v011.sav from %LOCALAPPDATA%\\CodeVein\\Saved\\SaveGames. Haze, level and the materials, valuables and supplies you carry, under the game's own item codes. The menu shows the old level until you save in the game. Close the game first.
+= %LOCALAPPDATA%\\CodeVein\\Saved\\SaveGames 中的 GameData_Slot0v011.sav。Haze、等級，以及攜帶的素材、貴重品和補給品（以遊戲自己的物品代碼顯示）。在遊戲中存檔之前，選單仍顯示舊等級。請先關閉遊戲。
+
+Haze
+= Haze
+
+Revenant
+= 吸血鬼
+
+Game screen: gold, amber and experience
+= 遊戲畫面：金幣、琥珀和經驗
+
+GameData000 from an emulator or a dump of your own console. Gold, amber and the party's experience.
+= 來自模擬器或自己主機轉儲的 GameData000。金幣、琥珀和隊伍的經驗。
+
+Game screen: health, armor, lives, ammo and score
+= 遊戲畫面：生命值、護甲、命數、彈藥和分數
+
+Profile.dat from Content\\SeriousSam2\\PlayerProfiles in the game's folder. What you carry when you continue the campaign: health, armor, lives and ammo. Close the game first.
+= 遊戲資料夾中 Content\\SeriousSam2\\PlayerProfiles 裡的 Profile.dat。繼續戰役時攜帶的生命值、護甲、命數和彈藥。請先關閉遊戲。
+
+Game screen: the seven skills
+= 遊戲畫面：七項技能
+
+SaveSlot_00.sav from %LOCALAPPDATA%\\CallOfCthulhu\\Saved\\SaveGames. Edward Pierce's seven skills, in percent. Close the game first.
+= %LOCALAPPDATA%\\CallOfCthulhu\\Saved\\SaveGames 中的 SaveSlot_00.sav。愛德華·皮爾斯的七項技能（百分比）。請先關閉遊戲。
+
+Investigator
+= 偵探
+
+Eloquence
+= 口才
+
+Investigation
+= 調查
+
+Spot Hidden
+= 偵查
+
+Occultism
+= 神秘學
+
+Game screen: healing charges, overdrive, cats and arcade records
+= 遊戲畫面：治療次數、超載、貓和街機紀錄
+
+A Scene file from AppData\\LocalLow\\Sad Cat Studios\\REPLACED. Healing charges, overdrive, and the cats and arcade records of the stations. Close the game first.
+= AppData\\LocalLow\\Sad Cat Studios\\REPLACED 中的 Scene 檔案。治療次數、超載，以及各站的貓和街機紀錄。請先關閉遊戲。
+
+Overdrive
+= 超載
+
+Stations
+= 車站
+
+Cat found, station 1
+= 找到貓，1號站
+
+Arcade record beaten, station 1
+= 打破街機紀錄，1號站
+
+Cat found, station 2
+= 找到貓，2號站
+
+Arcade record beaten, station 2
+= 打破街機紀錄，2號站
+
+Cat found, station 3
+= 找到貓，3號站
+
+Arcade record beaten, station 3
+= 打破街機紀錄，3號站
+
+Game screen: Beli
+= 遊戲畫面：貝里
+
+SYSTEM-DATA from Steam\\userdata\\<your Steam ID>\\425220\\remote. Your Beli. Close the game first.
+= Steam\\userdata\\<你的 Steam ID>\\425220\\remote 中的 SYSTEM-DATA。你的貝里。請先關閉遊戲。
+
+Monocoins
+= 黑白熊獎章
+
+Game screen: the Monocoins of each slot
+= 遊戲畫面：每個欄位的黑白熊獎章
+
+Game screen: Monocoins, casino coins and level
+= 遊戲畫面：黑白熊獎章、賭場硬幣和等級
+
+savedata.vfs from Documents\\My Games\\Danganronpa. The Monocoins of each slot, up to 999. The load menu shows the old number until you save in the game. Close the game first.
+= Documents\\My Games\\Danganronpa 中的 savedata.vfs。每個欄位的黑白熊獎章，最多 999。在遊戲內存檔之前，讀取選單仍顯示舊數字。請先關閉遊戲。
+
+A SAVE-DATA file from Steam\\userdata\\<your Steam ID>\\567640\\remote. Monocoins, casino coins and level. A new level brings the experience it starts with. Close the game first.
+= Steam\\userdata\\<你的 Steam ID>\\567640\\remote 中的 SAVE-DATA 檔案。黑白熊獎章、賭場硬幣和等級。更改等級時，經驗值會變為該等級的起始值。請先關閉遊戲。
+
+Game screen: zeni, characters and stages
+= 遊戲畫面：齊尼、角色和場景
+
+A PlayStation 2 save, on a memory card or exported as a single file. Zeni, and the characters and stages you can pick, counted in the order the save keeps them.
+= 記憶卡上或匯出為單一檔案的 PlayStation 2 存檔。齊尼，以及可選的角色和場景，依存檔中的順序編號。
+
+Character 161
+= 角色 161
+
+Characters 1 to 32
+= 角色 1 至 32
+
+Characters 33 to 64
+= 角色 33 至 64
+
+Characters 65 to 96
+= 角色 65 至 96
+
+Characters 97 to 128
+= 角色 97 至 128
+
+Characters 129 to 160
+= 角色 129 至 160
+
+Stages 1 to 32
+= 場景 1 至 32
+
+Stages 33 to 35
+= 場景 33 至 35

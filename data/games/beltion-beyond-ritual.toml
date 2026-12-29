@@ -1,0 +1,22 @@
+name = "Beltion: Beyond Ritual"
+tab = "Hero"
+accent = [150, 90, 60]
+kind = "Lua objects"
+markers = ["/GlobalGameState/io/freeXpAmount", "/money/counts"]
+subtitle = '''globalgamestate.lua from Documents\My Games\Beltion\Saves. Gold, experience, health and stamina. Close the game first.'''
+tiles = [
+    ["Gold", "/money/counts"],
+    ["Unspent experience", "/GlobalGameState/io/freeXpAmount"],
+]
+
+[[sections]]
+title = "Hero"
+rows = [
+    ["Gold", "/money/counts"],
+    ["Unspent experience", "/GlobalGameState/io/freeXpAmount"],
+    ["Total experience", "/GlobalGameState/io/globalXpAmount"],
+    ["Health", "/Avatar/stats/hp"],
+    ["Max health", "/Avatar/stats/maxHp"],
+    ["Stamina", "/Avatar/stats/sp"],
+    ["Max stamina", "/Avatar/stats/maxSp"],
+]

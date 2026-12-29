@@ -27,7 +27,7 @@ fn map(name: &str, of: &[(&str, Vec<u8>)]) -> Vec<u8> {
     prop(name, "MapProperty", &types, &[&0i32.to_le_bytes()[..], &(of.len() as i32).to_le_bytes(), &entries].concat())
 }
 
-fn file(class: &str, body: &[Vec<u8>]) -> Vec<u8> {
+pub(super) fn file(class: &str, body: &[Vec<u8>]) -> Vec<u8> {
     let mut d = b"GVAS".to_vec();
     d.extend(2i32.to_le_bytes());
     d.extend(522i32.to_le_bytes());

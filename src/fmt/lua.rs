@@ -105,6 +105,10 @@ impl P<'_> {
                         b't' => out.push(b'\t'),
                         b'r' => out.push(b'\r'),
                         b'\\' | b'"' | b'\'' | b'\n' => out.push(e),
+                        b'\r' => {
+                            self.i += usize::from(self.s.get(self.i) == Some(&b'\n'));
+                            out.push(b'\n');
+                        }
                         b'0'..=b'9' => {
                             let mut n = (e - b'0') as u32;
                             for _ in 0..2 {
@@ -948,6 +952,51 @@ pub fn parse_dst_player(d: &[u8]) -> Result<TreeDoc, String> {
     Ok(TreeDoc::new(doc_parts.0, doc_parts.1, DST_PLAYER, Box::new(backend)))
 }
 
+/// Beltion: a file of `GameScene.createObject("name", "Class", { ... });` calls.
+const OBJECT: &str = "GameScene.createObject(";
+
+pub fn looks_objects(text: &str) -> bool {
+    text.starts_with(OBJECT)
+}
+
+/// Every object's table under its name. Two of one name (which the game never writes) are refused.
+pub fn parse_objects(raw: &str) -> Result<TreeDoc, String> {
+    let mut p = P::new(raw.as_bytes(), 0);
+    let mut root = Map::new();
+    loop {
+        p.ws();
+        if p.i == raw.len() {
+            break;
+        }
+        if !raw.as_bytes()[p.i..].starts_with(OBJECT.as_bytes()) {
+            return Err("not an object of the game".into());
+        }
+        p.i += OBJECT.len();
+        let mut names = vec![];
+        while p.i < raw.len() && matches!(raw.as_bytes()[p.i], b'"') {
+            names.push(p.string()?);
+            if !p.eat(b',') {
+                return Err("expected a comma".into());
+            }
+            p.ws();
+        }
+        let name = names.into_iter().next().ok_or("an object without a name")?;
+        if root.contains_key(&name) || raw.as_bytes().get(p.i) != Some(&b'{') {
+            return Err("expected a table".into());
+        }
+        let v = p.table(&child("", &name))?;
+        if !(p.eat(b')') && p.eat(b';')) {
+            return Err("expected the end of the object".into());
+        }
+        root.insert(name, v);
+    }
+    let root = Value::Object(root);
+    // The code page is told by the Russian text, so that stays as it is.
+    p.editable.retain(|at, _| root.pointer(at).and_then(Value::as_str).is_none_or(str::is_ascii));
+    let backend = LuaBackend { raw: raw.to_string(), spans: p.spans, form: Form::One };
+    Ok(TreeDoc::new(root, p.editable, "Lua objects", Box::new(backend)))
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -1019,6 +1068,19 @@ mod tests {
         let out = String::from_utf8(doc.to_bytes().unwrap()).unwrap();
         assert!(out.contains("clock={cycles=100,phase=\"night\"}") && out.contains("{{x=1.5,z=7},{x=3,z=4}}"));
         assert!(parse_dst_session(&t.replace("return savedata\n\0", "")).is_err());
+    }
+
+    #[test]
+    fn objects_with_russian_text() {
+        let t = "GameScene.createObject(\"money\", \"InventoryItem\", {\r\n\t[\"counts\"] =5,\r\n\t[\"hint\"] =\"Привет, это деньги\",\r\n\t[\"code\"] =\"a \\\r\nb\",\r\n\t[\"tm\"] ={\r\n\t\t[1] = 1,\r\n\t},\r\n});\r\nGameScene.createObject(\"Avatar\", \"Male\", {\r\n\t[\"hp\"] =2.5,\r\n});\r\n";
+        let d = encoding_rs::WINDOWS_1251.encode(t).0.into_owned();
+        let read = crate::formats::decode_with(&d, &crate::formats::Options::default());
+        let crate::formats::Content::Tree(mut doc) = read.content else { panic!("not a tree") };
+        assert_eq!((doc.kind_name.as_ref(), &doc.view["money"]["hint"]), ("Lua objects", &Value::from("Привет, это деньги")));
+        assert_eq!(doc.to_bytes().unwrap(), t.as_bytes());
+        doc.set("/money/counts", Value::from(700)).unwrap();
+        assert_eq!(doc.to_bytes().unwrap(), t.replace("=5", "=700").as_bytes());
+        crate::edit_fuzz::edits_hold("globalgamestate.lua", &d, 10);
     }
 
     fn dst_player(text: &str) -> Vec<u8> {

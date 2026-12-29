@@ -115,6 +115,11 @@ pub enum Frame {
     InfraSpace(Arc<Vec<u8>>),
     /// What is in front of the packed world and after it.
     Xenonauts2(Arc<(Vec<u8>, Vec<u8>)>),
+    /// The whole file.
+    Sandustry(Arc<Vec<u8>>),
+    /// The whole file.
+    CodeVein(Arc<Vec<u8>>),
+    SeriousSam2,
 }
 
 impl Frame {
@@ -156,6 +161,9 @@ impl Frame {
             Frame::GameMakerText => "GameMaker list of one text",
             Frame::InfraSpace(_) => "InfraSpace header",
             Frame::Xenonauts2(_) => "World packed inside JSON (gzip)",
+            Frame::SeriousSam2 => "Serious Sam 2 profile (CRC-32)",
+            Frame::CodeVein(_) => "Code Vein save (XOR)",
+            Frame::Sandustry(_) => "Sandustry save (gzip)",
         }
     }
 }
@@ -175,6 +183,12 @@ pub fn open(d: &[u8]) -> Option<(Frame, Vec<u8>)> {
         }
         [0, _, _, 0, 0, 0, _, 0, _, b'C', b'G', b'_', ..] => setting_json(d),
         [b'{', b'"', b'b', b'o', b'n', b'u', b's', b'_', ..] => json_leftover(d),
+        [4, 0, 0, 0, 0, 0x20, 0, 0, ..] => super::serious_sam2::open(d).map(|x| (Frame::SeriousSam2, x)),
+        [b'G', b'V', b'A', b'S', ..] => super::code_vein::open(d).map(|x| (Frame::CodeVein(Arc::new(d.to_vec())), x)),
+        [b'{', b'"', b'i', b'd', b'"', ..] => match super::sandustry::open(d) {
+            Some(world) => Some((Frame::Sandustry(Arc::new(d.to_vec())), world)),
+            None => json_lines(d).or_else(|| bare_keys(d)),
+        },
         [b'{', b'"', b'v', b'e', b'r', b's', b'i', b'o', b'n', b'"', b':', ..] => match super::xenonauts2::open(d) {
             Some((front, world, rest)) => Some((Frame::Xenonauts2(Arc::new((front, rest))), world)),
             None => json_lines(d).or_else(|| bare_keys(d)),
@@ -277,6 +291,9 @@ pub fn pack(f: &Frame, d: &[u8]) -> Result<Vec<u8>, String> {
             Ok(out)
         }
         Frame::Xenonauts2(parts) => Ok(super::xenonauts2::pack(parts, d)),
+        Frame::SeriousSam2 => Ok(super::serious_sam2::pack(d)),
+        Frame::CodeVein(old) => super::code_vein::pack(old, d),
+        Frame::Sandustry(old) => super::sandustry::pack(old, d),
         Frame::InfraSpace(head) => Ok([&head[..], d].concat()),
         Frame::LearnTrue(parts) => {
             let packed = lzf_compress(&[&parts.0, d, &parts.1].concat());

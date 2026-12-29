@@ -2,6 +2,20 @@
 
 ## Unreleased
 
+- New game: Dragon Ball Z: Budokai Tenkaichi 3 (PlayStation 2) (zeni, characters and stages).
+- New game: Danganronpa V3: Killing Harmony (Monocoins, casino coins and level).
+- New game: Danganronpa: Trigger Happy Havoc (the Monocoins of each slot).
+- New game: One Piece: Burning Blood (Beli).
+- New game: Serious Sam 2 (health, armor, lives, ammo and score).
+- New game: Call of Cthulhu (2018) (the seven skills).
+- New game: REPLACED (healing charges, overdrive, cats and arcade records).
+- New game: Code Vein (Haze, level and items).
+- New game: Infinity Strash: Dragon Quest The Adventure of Dai (Switch) (gold, amber and experience).
+- New game: Beltion: Beyond Ritual (gold, experience, health and stamina).
+- New game: Golden Trails: The New Western Rush (score, stars and hints).
+- New game: Painkiller (2025) (gold and Ancient Souls).
+- New game: Saints Row: Gat Out of Hell (cash).
+- New game: Sandustry (gold, fluxite, artifacts, energy, tickets and creatures).
 - New game: Sega Superstars Tennis (PlayStation 2) (the scores in all ten high score tables).
 - New game: WWF WrestleMania 2000 (N64, emulator saves) (every wrestler's name and ring name, for each of the four outfits).
 - New game: WCW/nWo Revenge (N64, emulator saves) (every wrestler's name and ring name, for each of the four outfits).
@@ -48,6 +62,7 @@
 - New game: Beyond Good & Evil (GameCube) (units).
 - New game: The Incredibles: Rise of the Underminer (GameCube) (the experience, super moves and upgrades of both heroes).
 - New game: The SpongeBob SquarePants Movie (GameCube) (Manliness points and SpongeBob's and Patrick's upgrades).
+- Fixed: Grand Theft Auto 2 showed lives as the multiplier and the multiplier as lives.
 - Resident Evil 2, Resident Evil 3: Nemesis, The Simpsons: Hit & Run and SpongeBob SquarePants: Battle for Bikini Bottom also open GameCube saves (.gci).
 - New game: P.N.03 (GameCube) (points, continues, and suits).
 - New game: Naruto: Clash of Ninja 2 (GameCube) (money).

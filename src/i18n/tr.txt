@@ -81852,3 +81852,185 @@ High scores 10
 Game screen: the scores in all ten high score tables
 = Oyun ekranı: on yüksek skor tablosunun tümündeki skorlar
 
+This save has a checksum from the game that the editor can't work out again, so it opens for viewing only.
+= Bu kayıtta oyunun, düzenleyicinin yeniden hesaplayamadığı bir sağlama toplamı var; bu yüzden yalnızca görüntülenebilir.
+
+Close the game first. Cash is in cents (500000 is $5,000).
+= Önce oyunu kapatın. Nakit sent cinsindendir (500000 = 5.000 $).
+
+Game screen: gold and Ancient Souls
+= Oyun ekranı: altın ve kadim ruhlar
+
+Ancient Souls
+= Kadim ruhlar
+
+PKSave_PlayerCore_N.sav. Your gold and Ancient Souls. The save's hash is written again. Close the game first.
+= PKSave_PlayerCore_N.sav. Altınınız ve kadim ruhlarınız. Kaydın özeti yeniden yazılır. Önce oyunu kapatın.
+
+Game screen: cash (in cents)
+= Oyun ekranı: nakit (sent olarak)
+
+srgsave_NN.srgs_pc in the Steam remote folder. Your cash, kept in cents. Close the game first.
+= Steam remote klasöründeki srgsave_NN.srgs_pc. Nakitiniz, sent olarak saklanır. Önce oyunu kapatın.
+
+Game screen: gold, fluxite, artifacts, energy, tickets and creatures
+= Oyun ekranı: altın, fluksit, eserler, enerji, biletler ve yaratıklar
+
+A .save file from %APPDATA%\\sandustry\\saves. Gold, fluxite, artifacts, energy and creatures. The list of saves in the menu shows the new amounts too. Close the game first.
+= %APPDATA%\\sandustry\\saves içindeki bir .save dosyası. Altın, fluksit, eserler, enerji ve yaratıklar. Menüdeki kayıt listesi de yeni miktarları gösterir. Önce oyunu kapatın.
+
+Fluxite
+= Fluksit
+
+Lumlings
+= Lumlings
+
+Shinelets
+= Shinelets
+
+Game screen: gold, experience, health and stamina
+= Oyun ekranı: altın, deneyim, sağlık ve dayanıklılık
+
+globalgamestate.lua from Documents\\My Games\\Beltion\\Saves. Gold, experience, health and stamina. Close the game first.
+= Belgeler\\My Games\\Beltion\\Saves klasöründeki globalgamestate.lua. Altın, deneyim, sağlık ve dayanıklılık. Önce oyunu kapatın.
+
+Unspent experience
+= Harcanmamış deneyim
+
+Game screen: score, stars and hints
+= Oyun ekranı: puan, yıldızlar ve ipuçları
+
+1.tbl, 2.tbl and so on, one file for each player. Score, stars and hints. Close the game first.
+= 1.tbl, 2.tbl ve devamı, her oyuncu için bir dosya. Puan, yıldızlar ve ipuçları. Önce oyunu kapatın.
+
+Sheriff
+= Şerif
+
+Hints
+= İpuçları
+
+Game screen: Haze, level and items
+= Oyun ekranı: Haze, seviye ve eşyalar
+
+GameData_Slot0v011.sav from %LOCALAPPDATA%\\CodeVein\\Saved\\SaveGames. Haze, level and the materials, valuables and supplies you carry, under the game's own item codes. The menu shows the old level until you save in the game. Close the game first.
+= %LOCALAPPDATA%\\CodeVein\\Saved\\SaveGames klasöründeki GameData_Slot0v011.sav. Haze, seviye ve taşıdığın malzemeler, değerli eşyalar ve ikmaller, oyunun kendi eşya kodlarıyla. Oyunda kaydedene kadar menü eski seviyeyi gösterir. Önce oyunu kapatın.
+
+Haze
+= Haze
+
+Revenant
+= Revenant
+
+Game screen: gold, amber and experience
+= Oyun ekranı: altın, kehribar ve deneyim
+
+GameData000 from an emulator or a dump of your own console. Gold, amber and the party's experience.
+= Bir emülatörden GameData000 veya kendi konsolunun dökümü. Altın, kehribar ve ekibin deneyimi.
+
+Game screen: health, armor, lives, ammo and score
+= Oyun ekranı: sağlık, zırh, canlar, cephane ve puan
+
+Profile.dat from Content\\SeriousSam2\\PlayerProfiles in the game's folder. What you carry when you continue the campaign: health, armor, lives and ammo. Close the game first.
+= Oyun klasöründeki Content\\SeriousSam2\\PlayerProfiles içinden Profile.dat. Seferi sürdürdüğünde yanında olanlar: sağlık, zırh, canlar ve cephane. Önce oyunu kapatın.
+
+Game screen: the seven skills
+= Oyun ekranı: yedi yetenek
+
+SaveSlot_00.sav from %LOCALAPPDATA%\\CallOfCthulhu\\Saved\\SaveGames. Edward Pierce's seven skills, in percent. Close the game first.
+= %LOCALAPPDATA%\\CallOfCthulhu\\Saved\\SaveGames klasöründeki SaveSlot_00.sav. Edward Pierce'ın yedi yeteneği, yüzde olarak. Önce oyunu kapatın.
+
+Investigator
+= Dedektif
+
+Eloquence
+= Hitabet
+
+Investigation
+= Araştırma
+
+Spot Hidden
+= Gizliyi Fark Etme
+
+Occultism
+= Okültizm
+
+Game screen: healing charges, overdrive, cats and arcade records
+= Oyun ekranı: iyileştirme hakları, overdrive, kediler ve atari rekorları
+
+A Scene file from AppData\\LocalLow\\Sad Cat Studios\\REPLACED. Healing charges, overdrive, and the cats and arcade records of the stations. Close the game first.
+= AppData\\LocalLow\\Sad Cat Studios\\REPLACED klasöründen bir Scene dosyası. İyileştirme hakları, overdrive ve istasyonlardaki kediler ile atari rekorları. Önce oyunu kapatın.
+
+Overdrive
+= Overdrive
+
+Stations
+= İstasyonlar
+
+Cat found, station 1
+= Kedi bulundu, istasyon 1
+
+Arcade record beaten, station 1
+= Atari rekoru kırıldı, istasyon 1
+
+Cat found, station 2
+= Kedi bulundu, istasyon 2
+
+Arcade record beaten, station 2
+= Atari rekoru kırıldı, istasyon 2
+
+Cat found, station 3
+= Kedi bulundu, istasyon 3
+
+Arcade record beaten, station 3
+= Atari rekoru kırıldı, istasyon 3
+
+Game screen: Beli
+= Oyun ekranı: Beli
+
+SYSTEM-DATA from Steam\\userdata\\<your Steam ID>\\425220\\remote. Your Beli. Close the game first.
+= Steam\\userdata\\<Steam kimliğin>\\425220\\remote klasöründeki SYSTEM-DATA. Belilerin. Önce oyunu kapatın.
+
+Monocoins
+= Monocoin
+
+Game screen: the Monocoins of each slot
+= Oyun ekranı: her yuvadaki Monocoinler
+
+Game screen: Monocoins, casino coins and level
+= Oyun ekranı: Monocoinler, kumarhane jetonları ve seviye
+
+savedata.vfs from Documents\\My Games\\Danganronpa. The Monocoins of each slot, up to 999. The load menu shows the old number until you save in the game. Close the game first.
+= Documents\\My Games\\Danganronpa klasöründeki savedata.vfs. Her yuvadaki Monocoinler, en fazla 999. Yükleme menüsü, oyunda kaydedene kadar eski sayıyı gösterir. Önce oyunu kapatın.
+
+A SAVE-DATA file from Steam\\userdata\\<your Steam ID>\\567640\\remote. Monocoins, casino coins and level. A new level brings the experience it starts with. Close the game first.
+= Steam\\userdata\\<Steam kimliğin>\\567640\\remote klasöründen bir SAVE-DATA dosyası. Monocoinler, kumarhane jetonları ve seviye. Yeni bir seviye, başladığı deneyimi de getirir. Önce oyunu kapatın.
+
+Game screen: zeni, characters and stages
+= Oyun ekranı: zeni, karakterler ve sahneler
+
+A PlayStation 2 save, on a memory card or exported as a single file. Zeni, and the characters and stages you can pick, counted in the order the save keeps them.
+= Hafıza kartında ya da tek dosya olarak dışa aktarılmış bir PlayStation 2 kaydı. Zeni ile seçebileceğin karakterler ve sahneler, kayıttaki sıraya göre sayılır.
+
+Character 161
+= Karakter 161
+
+Characters 1 to 32
+= Karakterler 1-32
+
+Characters 33 to 64
+= Karakterler 33-64
+
+Characters 65 to 96
+= Karakterler 65-96
+
+Characters 97 to 128
+= Karakterler 97-128
+
+Characters 129 to 160
+= Karakterler 129-160
+
+Stages 1 to 32
+= Sahneler 1-32
+
+Stages 33 to 35
+= Sahneler 33-35

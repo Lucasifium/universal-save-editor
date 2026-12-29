@@ -81855,3 +81855,185 @@ High scores 10
 Game screen: the scores in all ten high score tables
 = Spielansicht: die Punktzahlen in allen zehn Highscore-Tabellen
 
+This save has a checksum from the game that the editor can't work out again, so it opens for viewing only.
+= Dieser Spielstand enthält eine Prüfsumme des Spiels, die der Editor nicht neu berechnen kann. Er lässt sich daher nur ansehen.
+
+Close the game first. Cash is in cents (500000 is $5,000).
+= Schließe zuerst das Spiel. Bargeld steht in Cent (500000 sind 5.000 $).
+
+Game screen: gold and Ancient Souls
+= Spielansicht: Gold und Uralte Seelen
+
+Ancient Souls
+= Uralte Seelen
+
+PKSave_PlayerCore_N.sav. Your gold and Ancient Souls. The save's hash is written again. Close the game first.
+= PKSave_PlayerCore_N.sav. Dein Gold und deine Uralten Seelen. Der Hash des Spielstands wird neu geschrieben. Schließe zuerst das Spiel.
+
+Game screen: cash (in cents)
+= Spielansicht: Bargeld (in Cent)
+
+srgsave_NN.srgs_pc in the Steam remote folder. Your cash, kept in cents. Close the game first.
+= srgsave_NN.srgs_pc im Steam-Ordner remote. Dein Bargeld, in Cent gespeichert. Schließe zuerst das Spiel.
+
+Game screen: gold, fluxite, artifacts, energy, tickets and creatures
+= Spielansicht: Gold, Fluxit, Artefakte, Energie, Tickets und Kreaturen
+
+A .save file from %APPDATA%\\sandustry\\saves. Gold, fluxite, artifacts, energy and creatures. The list of saves in the menu shows the new amounts too. Close the game first.
+= Eine .save-Datei aus %APPDATA%\\sandustry\\saves. Gold, Fluxit, Artefakte, Energie und Kreaturen. Die Liste der Spielstände im Menü zeigt die neuen Mengen ebenfalls. Schließe zuerst das Spiel.
+
+Fluxite
+= Fluxit
+
+Lumlings
+= Lumlings
+
+Shinelets
+= Shinelets
+
+Game screen: gold, experience, health and stamina
+= Spielansicht: Gold, Erfahrung, Gesundheit und Ausdauer
+
+globalgamestate.lua from Documents\\My Games\\Beltion\\Saves. Gold, experience, health and stamina. Close the game first.
+= globalgamestate.lua aus Dokumente\\My Games\\Beltion\\Saves. Gold, Erfahrung, Gesundheit und Ausdauer. Schließe zuerst das Spiel.
+
+Unspent experience
+= Nicht ausgegebene Erfahrung
+
+Game screen: score, stars and hints
+= Spielansicht: Punkte, Sterne und Tipps
+
+1.tbl, 2.tbl and so on, one file for each player. Score, stars and hints. Close the game first.
+= 1.tbl, 2.tbl und so weiter, eine Datei pro Spieler. Punkte, Sterne und Tipps. Schließe zuerst das Spiel.
+
+Sheriff
+= Sheriff
+
+Hints
+= Tipps
+
+Game screen: Haze, level and items
+= Spielansicht: Haze, Stufe und Gegenstände
+
+GameData_Slot0v011.sav from %LOCALAPPDATA%\\CodeVein\\Saved\\SaveGames. Haze, level and the materials, valuables and supplies you carry, under the game's own item codes. The menu shows the old level until you save in the game. Close the game first.
+= GameData_Slot0v011.sav aus %LOCALAPPDATA%\\CodeVein\\Saved\\SaveGames. Haze, Stufe und die Materialien, Wertsachen und Vorräte, die du bei dir trägst, unter den Gegenstandscodes des Spiels. Das Menü zeigt die alte Stufe, bis du im Spiel speicherst. Schließe zuerst das Spiel.
+
+Haze
+= Haze
+
+Revenant
+= Revenant
+
+Game screen: gold, amber and experience
+= Spielansicht: Gold, Bernstein und Erfahrung
+
+GameData000 from an emulator or a dump of your own console. Gold, amber and the party's experience.
+= GameData000 aus einem Emulator oder ein Dump deiner eigenen Konsole. Gold, Bernstein und die Erfahrung der Gruppe.
+
+Game screen: health, armor, lives, ammo and score
+= Spielansicht: Gesundheit, Rüstung, Leben, Munition und Punkte
+
+Profile.dat from Content\\SeriousSam2\\PlayerProfiles in the game's folder. What you carry when you continue the campaign: health, armor, lives and ammo. Close the game first.
+= Profile.dat aus Content\\SeriousSam2\\PlayerProfiles im Spielordner. Was du beim Fortsetzen der Kampagne bei dir hast: Gesundheit, Rüstung, Leben und Munition. Schließe zuerst das Spiel.
+
+Game screen: the seven skills
+= Spielansicht: die sieben Fähigkeiten
+
+SaveSlot_00.sav from %LOCALAPPDATA%\\CallOfCthulhu\\Saved\\SaveGames. Edward Pierce's seven skills, in percent. Close the game first.
+= SaveSlot_00.sav aus %LOCALAPPDATA%\\CallOfCthulhu\\Saved\\SaveGames. Edward Pierces sieben Fähigkeiten in Prozent. Schließe zuerst das Spiel.
+
+Investigator
+= Ermittler
+
+Eloquence
+= Eloquenz
+
+Investigation
+= Ermittlung
+
+Spot Hidden
+= Verborgenes erkennen
+
+Occultism
+= Okkultismus
+
+Game screen: healing charges, overdrive, cats and arcade records
+= Spielansicht: Heilladungen, Overdrive, Katzen und Arcade-Rekorde
+
+A Scene file from AppData\\LocalLow\\Sad Cat Studios\\REPLACED. Healing charges, overdrive, and the cats and arcade records of the stations. Close the game first.
+= Eine Scene-Datei aus AppData\\LocalLow\\Sad Cat Studios\\REPLACED. Heilladungen, Overdrive sowie die Katzen und Arcade-Rekorde der Stationen. Schließe zuerst das Spiel.
+
+Overdrive
+= Overdrive
+
+Stations
+= Stationen
+
+Cat found, station 1
+= Katze gefunden, Station 1
+
+Arcade record beaten, station 1
+= Arcade-Rekord gebrochen, Station 1
+
+Cat found, station 2
+= Katze gefunden, Station 2
+
+Arcade record beaten, station 2
+= Arcade-Rekord gebrochen, Station 2
+
+Cat found, station 3
+= Katze gefunden, Station 3
+
+Arcade record beaten, station 3
+= Arcade-Rekord gebrochen, Station 3
+
+Game screen: Beli
+= Spielansicht: Berry
+
+SYSTEM-DATA from Steam\\userdata\\<your Steam ID>\\425220\\remote. Your Beli. Close the game first.
+= SYSTEM-DATA aus Steam\\userdata\\<deine Steam-ID>\\425220\\remote. Deine Berry. Schließe zuerst das Spiel.
+
+Monocoins
+= Monocoins
+
+Game screen: the Monocoins of each slot
+= Spielansicht: die Monocoins jedes Speicherplatzes
+
+Game screen: Monocoins, casino coins and level
+= Spielansicht: Monocoins, Casinomünzen und Stufe
+
+savedata.vfs from Documents\\My Games\\Danganronpa. The Monocoins of each slot, up to 999. The load menu shows the old number until you save in the game. Close the game first.
+= savedata.vfs aus Documents\\My Games\\Danganronpa. Die Monocoins jedes Speicherplatzes, bis zu 999. Das Lademenü zeigt die alte Zahl, bis du im Spiel speicherst. Schließe zuerst das Spiel.
+
+A SAVE-DATA file from Steam\\userdata\\<your Steam ID>\\567640\\remote. Monocoins, casino coins and level. A new level brings the experience it starts with. Close the game first.
+= Eine SAVE-DATA-Datei aus Steam\\userdata\\<deine Steam-ID>\\567640\\remote. Monocoins, Casinomünzen und Stufe. Eine neue Stufe bringt die Erfahrung mit, mit der sie beginnt. Schließe zuerst das Spiel.
+
+Game screen: zeni, characters and stages
+= Spielansicht: Zeni, Charaktere und Arenen
+
+A PlayStation 2 save, on a memory card or exported as a single file. Zeni, and the characters and stages you can pick, counted in the order the save keeps them.
+= Ein PlayStation-2-Spielstand, auf einer Memory Card oder als einzelne Datei exportiert. Zeni sowie die wählbaren Charaktere und Arenen, gezählt in der Reihenfolge des Spielstands.
+
+Character 161
+= Charakter 161
+
+Characters 1 to 32
+= Charaktere 1 bis 32
+
+Characters 33 to 64
+= Charaktere 33 bis 64
+
+Characters 65 to 96
+= Charaktere 65 bis 96
+
+Characters 97 to 128
+= Charaktere 97 bis 128
+
+Characters 129 to 160
+= Charaktere 129 bis 160
+
+Stages 1 to 32
+= Arenen 1 bis 32
+
+Stages 33 to 35
+= Arenen 33 bis 35

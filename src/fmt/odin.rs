@@ -612,9 +612,11 @@ pub fn parse_after(d: &[u8], head: usize) -> Result<TreeDoc, String> {
     }
     let mut w = Walk::new(d);
     w.pos = head;
+    // REPLACED fills its files up with zeros, which no entry starts with.
+    let end = d.iter().rposition(|b| *b != 0).map_or(0, |i| i + 1);
     // Usually one node; a game that writes its values one by one has several, each with a name.
     let mut roots = vec![];
-    while w.pos < d.len() && !(w.pos + 1 == d.len() && d[w.pos] == 0x31) {
+    while w.pos < end && !(w.pos + 1 == d.len() && d[w.pos] == 0x31) {
         let code = w.u8()?;
         roots.push(w.entry(code)?);
     }

@@ -81851,3 +81851,185 @@ High scores 10
 Game screen: the scores in all ten high score tables
 = Экран игры: очки во всех десяти таблицах рекордов
 
+This save has a checksum from the game that the editor can't work out again, so it opens for viewing only.
+= В этом сохранении есть контрольная сумма игры, которую редактор не может пересчитать, поэтому его можно только просматривать.
+
+Close the game first. Cash is in cents (500000 is $5,000).
+= Сначала закройте игру. Наличные указаны в центах (500000 — это $5 000).
+
+Game screen: gold and Ancient Souls
+= Экран игры: золото и древние души
+
+Ancient Souls
+= Древние души
+
+PKSave_PlayerCore_N.sav. Your gold and Ancient Souls. The save's hash is written again. Close the game first.
+= PKSave_PlayerCore_N.sav. Ваше золото и древние души. Хеш сохранения записывается заново. Сначала закройте игру.
+
+Game screen: cash (in cents)
+= Экран игры: наличные (в центах)
+
+srgsave_NN.srgs_pc in the Steam remote folder. Your cash, kept in cents. Close the game first.
+= srgsave_NN.srgs_pc в папке remote Steam. Ваши наличные, хранятся в центах. Сначала закройте игру.
+
+Game screen: gold, fluxite, artifacts, energy, tickets and creatures
+= Экран игры: золото, флюксит, артефакты, энергия, билеты и существа
+
+A .save file from %APPDATA%\\sandustry\\saves. Gold, fluxite, artifacts, energy and creatures. The list of saves in the menu shows the new amounts too. Close the game first.
+= Файл .save из %APPDATA%\\sandustry\\saves. Золото, флюксит, артефакты, энергия и существа. Список сохранений в меню тоже покажет новые количества. Сначала закройте игру.
+
+Fluxite
+= Флюксит
+
+Lumlings
+= Lumlings
+
+Shinelets
+= Shinelets
+
+Game screen: gold, experience, health and stamina
+= Экран игры: золото, опыт, здоровье и выносливость
+
+globalgamestate.lua from Documents\\My Games\\Beltion\\Saves. Gold, experience, health and stamina. Close the game first.
+= globalgamestate.lua из папки Documents\\My Games\\Beltion\\Saves. Золото, опыт, здоровье и выносливость. Сначала закройте игру.
+
+Unspent experience
+= Неизрасходованный опыт
+
+Game screen: score, stars and hints
+= Экран игры: очки, звёзды и подсказки
+
+1.tbl, 2.tbl and so on, one file for each player. Score, stars and hints. Close the game first.
+= 1.tbl, 2.tbl и так далее, по одному файлу на игрока. Очки, звёзды и подсказки. Сначала закройте игру.
+
+Sheriff
+= Шериф
+
+Hints
+= Подсказки
+
+Game screen: Haze, level and items
+= Экран игры: Haze, уровень и предметы
+
+GameData_Slot0v011.sav from %LOCALAPPDATA%\\CodeVein\\Saved\\SaveGames. Haze, level and the materials, valuables and supplies you carry, under the game's own item codes. The menu shows the old level until you save in the game. Close the game first.
+= GameData_Slot0v011.sav из папки %LOCALAPPDATA%\\CodeVein\\Saved\\SaveGames. Haze, уровень, а также материалы, ценности и припасы при себе, под кодами предметов из игры. Меню показывает старый уровень, пока вы не сохранитесь в игре. Сначала закройте игру.
+
+Haze
+= Haze
+
+Revenant
+= Ревенант
+
+Game screen: gold, amber and experience
+= Экран игры: золото, янтарь и опыт
+
+GameData000 from an emulator or a dump of your own console. Gold, amber and the party's experience.
+= GameData000 из эмулятора или дамп вашей консоли. Золото, янтарь и опыт группы.
+
+Game screen: health, armor, lives, ammo and score
+= Экран игры: здоровье, броня, жизни, боеприпасы и очки
+
+Profile.dat from Content\\SeriousSam2\\PlayerProfiles in the game's folder. What you carry when you continue the campaign: health, armor, lives and ammo. Close the game first.
+= Profile.dat из Content\\SeriousSam2\\PlayerProfiles в папке игры. С чем вы продолжаете кампанию: здоровье, броня, жизни и боеприпасы. Сначала закройте игру.
+
+Game screen: the seven skills
+= Экран игры: семь навыков
+
+SaveSlot_00.sav from %LOCALAPPDATA%\\CallOfCthulhu\\Saved\\SaveGames. Edward Pierce's seven skills, in percent. Close the game first.
+= SaveSlot_00.sav из папки %LOCALAPPDATA%\\CallOfCthulhu\\Saved\\SaveGames. Семь навыков Эдварда Пирса в процентах. Сначала закройте игру.
+
+Investigator
+= Сыщик
+
+Eloquence
+= Красноречие
+
+Investigation
+= Расследование
+
+Spot Hidden
+= Поиск
+
+Occultism
+= Оккультизм
+
+Game screen: healing charges, overdrive, cats and arcade records
+= Экран игры: заряды лечения, овердрайв, коты и рекорды автоматов
+
+A Scene file from AppData\\LocalLow\\Sad Cat Studios\\REPLACED. Healing charges, overdrive, and the cats and arcade records of the stations. Close the game first.
+= Файл Scene из папки AppData\\LocalLow\\Sad Cat Studios\\REPLACED. Заряды лечения, овердрайв, а также коты и рекорды автоматов на станциях. Сначала закройте игру.
+
+Overdrive
+= Овердрайв
+
+Stations
+= Станции
+
+Cat found, station 1
+= Кот найден, станция 1
+
+Arcade record beaten, station 1
+= Рекорд автомата побит, станция 1
+
+Cat found, station 2
+= Кот найден, станция 2
+
+Arcade record beaten, station 2
+= Рекорд автомата побит, станция 2
+
+Cat found, station 3
+= Кот найден, станция 3
+
+Arcade record beaten, station 3
+= Рекорд автомата побит, станция 3
+
+Game screen: Beli
+= Экран игры: белли
+
+SYSTEM-DATA from Steam\\userdata\\<your Steam ID>\\425220\\remote. Your Beli. Close the game first.
+= SYSTEM-DATA из папки Steam\\userdata\\<ваш Steam ID>\\425220\\remote. Ваши белли. Сначала закройте игру.
+
+Monocoins
+= Монокоины
+
+Game screen: the Monocoins of each slot
+= Экран игры: монокоины каждого слота
+
+Game screen: Monocoins, casino coins and level
+= Экран игры: монокоины, монеты казино и уровень
+
+savedata.vfs from Documents\\My Games\\Danganronpa. The Monocoins of each slot, up to 999. The load menu shows the old number until you save in the game. Close the game first.
+= savedata.vfs из папки Documents\\My Games\\Danganronpa. Монокоины каждого слота, до 999. Меню загрузки показывает прежнее число, пока вы не сохранитесь в игре. Сначала закройте игру.
+
+A SAVE-DATA file from Steam\\userdata\\<your Steam ID>\\567640\\remote. Monocoins, casino coins and level. A new level brings the experience it starts with. Close the game first.
+= Файл SAVE-DATA из папки Steam\\userdata\\<ваш Steam ID>\\567640\\remote. Монокоины, монеты казино и уровень. Новый уровень приносит опыт, с которого он начинается. Сначала закройте игру.
+
+Game screen: zeni, characters and stages
+= Экран игры: зени, персонажи и арены
+
+A PlayStation 2 save, on a memory card or exported as a single file. Zeni, and the characters and stages you can pick, counted in the order the save keeps them.
+= Сохранение PlayStation 2 на карте памяти или в виде отдельного файла. Зени, а также доступные персонажи и арены в том порядке, в каком их хранит сохранение.
+
+Character 161
+= Персонаж 161
+
+Characters 1 to 32
+= Персонажи с 1 по 32
+
+Characters 33 to 64
+= Персонажи с 33 по 64
+
+Characters 65 to 96
+= Персонажи с 65 по 96
+
+Characters 97 to 128
+= Персонажи с 97 по 128
+
+Characters 129 to 160
+= Персонажи с 129 по 160
+
+Stages 1 to 32
+= Арены с 1 по 32
+
+Stages 33 to 35
+= Арены с 33 по 35

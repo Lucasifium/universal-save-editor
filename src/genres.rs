@@ -2703,6 +2703,20 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Wolfschanze 2", "shooter"),
     ("World War II Sniper: Call to Victory", "shooter"),
     ("Xin Jianxia Chuanqi", "rpg"),
+    ("Painkiller (2025)", "shooter"),
+    ("Saints Row: Gat Out of Hell", "action"),
+    ("Sandustry", "simulation"),
+    ("Beltion: Beyond Ritual", "rpg"),
+    ("Golden Trails: The New Western Rush", "action"),
+    ("Code Vein", "soulslike"),
+    ("Infinity Strash: Dragon Quest The Adventure of Dai (Switch)", "rpg"),
+    ("Serious Sam 2", "shooter"),
+    ("Call of Cthulhu (2018)", "rpg"),
+    ("REPLACED", "action"),
+    ("One Piece: Burning Blood", "action"),
+    ("Danganronpa V3: Killing Harmony", "action"),
+    ("Danganronpa: Trigger Happy Havoc", "action"),
+    ("Dragon Ball Z: Budokai Tenkaichi 3 (PlayStation 2)", "action"),
 ];
 
 #[cfg(test)]
