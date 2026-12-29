@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- New game: The Legend of Zelda: A Link to the Past & Four Swords for Game Boy Advance (hearts, magic, rupees, bombs, arrows and items).
 - New game: Tales from the Borderlands (Fiona's money and items, and what happened in each episode).
 - New game: The Wolf Among Us (what happened in each episode).
 - New game: Batman: The Telltale Series (what happened in each episode).

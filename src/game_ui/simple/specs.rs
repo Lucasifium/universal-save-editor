@@ -298,6 +298,7 @@ pub static SPECS: &[Spec] = &[
     MQ_SNES,
     ORACLE_AGES,
     ORACLE_SEASONS,
+    LTTP_GBA,
     MINISH_CAP,
     TWILIGHT_PRINCESS,
     MELEE,

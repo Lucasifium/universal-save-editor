@@ -2028,6 +2028,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Super Mario RPG: Legend of the Seven Stars (SNES, emulator saves)", "rpg"),
     ("Super Metroid (SNES, emulator saves)", "soulslike"),
     ("Super Punch-Out!! (SNES, emulator saves)", "action"),
+    ("The Legend of Zelda: A Link to the Past & Four Swords (Game Boy Advance, emulator saves)", "action"),
     ("The Legend of Zelda: A Link to the Past (SNES, emulator saves)", "action"),
     ("Banjo-Kazooie (N64, emulator saves)", "action"),
     ("Banjo-Tooie (N64, emulator saves)", "action"),
