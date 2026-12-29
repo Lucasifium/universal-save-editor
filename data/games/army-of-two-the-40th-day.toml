@@ -1,5 +1,5 @@
 name = "Army of Two: The 40th Day"
-tab = "Save"
+tab = "Money"
 accent = [150, 90, 60]
 kind = "Army of Two: The 40th Day save"
 markers = ["/Save/Money"]
@@ -10,7 +10,7 @@ tiles = [
 ]
 
 [[sections]]
-title = "Save"
+title = "Money"
 rows = [
     ["Money", "/Save/Money"],
 ]
