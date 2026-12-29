@@ -149,7 +149,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>B</strong> (105)</summary>
+<summary><strong>B</strong> (106)</summary>
 
 | Game | Screen |
 |---|---|
@@ -224,6 +224,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Bleed | *Wryn*: money, health and energy bars, and the turbo charger. |
 | Blood | *Player*: health, armor, ammo, weapons and the items in your inventory |
 | Blood Bowl 2 | *Teams*: money, fan factor, rerolls and staff of the teams you made, and the points, level and stats of their players. |
+| Blood Knights | *Player*: your gold, with the level shown. |
 | Blood Omen 2 | *Kain*: health and the weapon in hand, with the chapter and place shown |
 | Blood West | *Player*: health, stamina, and how much is in each stack of the bag, up to a full one. |
 | Bloodhound | *Player*: health, armor, demon energy and every kind of ammo. |
@@ -406,7 +407,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>D</strong> (159)</summary>
+<summary><strong>D</strong> (160)</summary>
 
 | Game | Screen |
 |---|---|
@@ -421,6 +422,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Dark Envoy | *Loot*: gold, soul cores, knowledge fragments and ingots, and each party member's health, with level and unspent points shown |
 | Dark Messiah of Might and Magic | *Sareth*: skill points, health, stamina and arrows, with mana and adrenaline shown |
 | Dark Sector | *Hayden*: rubles, pistol and rifle rounds and grenades, with the weapons and upgrades he has |
+| Dark Souls II | The original release (`DARKSII0000.sl2`), with the same screen as Scholar of the First Sin. |
 | Dark Souls II: Scholar of the First Sin | *Character*: name, souls, New Game+ cycle and the nine attributes, with the soul level following them, and class, soul memory and HP shown. *Inventory*: grids with a search box for items, spells, key items, gestures, the item box, weapons (level and infusion), armor (level) and rings, where you can change what you have or add something new. Levels, infusions and quantities stop where the game stops them. A *Max upgrade materials* button sets every titanite to 99. *Bonfires*: a tick for every bonfire, DLC included. |
 | Dark Souls III | *Character*: name, souls, New Game+ cycle and the nine attributes. Soul level, HP, FP and stamina follow the attributes, and the souls to the next level are shown. *Estus Flasks*: how the uses are split between the two flasks, and their level. *Attuned spells*: pick a spell you carry for each attunement slot. *Progress*: a tick for every bonfire, boss and gesture, DLC included. *Inventory*: grids with a search box for items, key items, storage, weapons (level and infusion), armor and rings, where you can change what you have or add something new. Quantities stop at what the game lets you carry. A *Max upgrade materials* button sets every titanite to 99. Saves from early 2017 patches open for Value search only. |
 | Dark Souls Remastered | *Character*: name, souls, humanity, New Game+ cycle and the eight attributes, with the soul level, HP and stamina following them. *Attuned spells*: pick a spell you carry for each attunement slot. *Progress*: bosses, the bonfires you can warp to, how far each bonfire you have lit is kindled, the Estus Flask's level, and your covenant with what you have offered to each one. *Inventory*: grids with a search box for items, key items, weapons (level and infusion), armor (level) and rings, where you can change what you have or add something new. Quantities stop at what the game lets you carry. A *Max upgrade materials* button sets every titanite to 99. |
@@ -1260,7 +1262,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>O</strong> (36)</summary>
+<summary><strong>O</strong> (37)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1279,6 +1281,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | One Piece: Pirate Warriors 3 | *Characters*: each of the 47 character slots' health, attack, defence, special bars and skill slots (a level-up may reset the stats). The Beli is shown but not editable. |
 | One Piece: Pirate Warriors 4 | *Resources*: Beli, and the quantity of every coin you own (by coin id). |
 | One Piece: Unlimited World Red - Deluxe Edition | *Straw Hats*: berries and the time played |
+| Onimusha 2: Samurai's Destiny (2025) | *Slots*: money, souls and the counts of items, ammunition and gifts in every used slot of `data001Slot.bin`. |
 | Onimusha: Way of the Sword | Each save slot (place, play time, difficulty, objective), red souls, health and Oni energy, items by name (on hand and in storage) and every charm of the game (charm level, worn, and **Add** for the ones you don't have yet). **Add material** gives a slot an upgrade material it doesn't have yet. A **Max crafting materials** button fills the upgrade materials on hand in the slot you're viewing (cloths, leather, whetstones, iron, Tamahagane, Malicite, Byakue's Talisman, Dohatsu-ten's Horn) to 999, adding any that are missing, and leaves Power Stones, Oni Stones, Oni Cloth and key items alone. An **Appearances** panel unlocks the base-game sword looks, outfits and haori coats for every slot, leaving looks from paid editions alone. Equipment experience. Your Steam account is found automatically. |
 | ONINAKI | The Watcher's level, health, experience, souls and healing charges, the record, and every daemon's rank and soul count. |
 | OpenTTD | *Companies*: each company's money, loan and maximum loan, for savegame versions up to 207. |
@@ -1304,7 +1307,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>P</strong> (79)</summary>
+<summary><strong>P</strong> (80)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1354,6 +1357,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Planescape: Torment: Enhanced Edition | Coppers, and for the Nameless One and each companion: experience, level, hit points, abilities, alignment and item stacks. Every global variable by name (quest stages, story choices). |
 | Planetbase | *Colony*: coins, extra prestige, landing permissions, and the health, food, water, oxygen, sleep and morale of every colonist and the condition of every bot. |
 | Plants vs. Zombies (Game of the Year Edition) | *Profile*: money (stored divided by 10), Adventure level and completions, Crazy Dave's shop (the nine plants, tools, cleaners), fertilizer, bug spray, chocolate and tree food, seed slots, Tree of Wisdom and Survival progress. The Zen Garden's plants. The mini-game and puzzle trophies as ticks, with Win all mini-games and Win all puzzles buttons that leave the hidden Limbo Page entries and endless streaks alone. Open `user1.dat`. |
+| Plants vs. Zombies: Replanted | *Profile*: money, the Adventure level and how often you finished it, the unlocked game modes, and Crazy Dave's shop. |
 | Pokémon (Gen IV–IX: Diamond/Pearl/Platinum/HeartGold/SoulSilver, Black/White and Black 2/White 2, X/Y, Omega Ruby/Alpha Sapphire, Sun/Moon and Ultra Sun/Ultra Moon, Let's Go, Pikachu!/Eevee!, Sword/Shield, Brilliant Diamond/Shining Pearl, Legends: Arceus, Scarlet/Violet) | Trainer, money and the game's other currencies, badges and play time. Every Pokémon in the party and the PC boxes: species, form, nickname, level, gender, nature, shiny, ability, held item, Poké Ball, moves with PP and PP Ups, IVs and EVs, plus Hyper Training, Dynamax Level, Gigantamax or Tera Type where the game has them. Only the choices that game allows are listed, and the stats follow each change. *Bag*: change counts and add items by name, with a **Max crafting materials** button (999 each) in Legends: Arceus and Scarlet/Violet. *Pokédex*: mark Pokémon as seen or caught, one by one or all at once (not in Legends: Arceus). In Let's Go, change AVs too, and CP follows. *All badges*, *Heal the party* and *Max IVs (party)* buttons. |
 | Pokémon (Gen I–III) | Trainer card, money, coins and each Gym badge. Party cards and the PC boxes: species, level, nickname, moves with PP and PP Ups, HP, IVs and stat experience or EVs, plus shiny and held item from Gen II, and nature and ability in Gen III. Bag pockets, and the *Pokédex* with every Pokémon as seen or caught. |
 | Pokémon fan games (Pokémon Essentials) | *Trainer*: money, coins and badges. Every Pokémon in the party and the PC boxes: nickname, level or Exp. Points, happiness, IVs, EVs and the PP of its moves. In games that use the official Pokémon, its stats change with them. Games made with Essentials 19 or later also let you change the nature, shiny, held item and Poké Ball. How many of each item is in the bag; older games only store item numbers, so the names aren't shown. Open `Game.rxdata`, in `Saved Games\<game>` or `%APPDATA%\<game>`. |
@@ -1743,7 +1747,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>T</strong> (224)</summary>
+<summary><strong>T</strong> (227)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1796,6 +1800,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | The Callisto Protocol | *Inventory*: Callisto Credits and the ammunition in every inventory slot, up to a full stack. |
 | The Dark Occult | *House*: talismans, voodoo dolls, crow eyes and the flashlight battery. |
 | The Darkest Tales | *Hero*: level, experience, skill points, the five skill trees, and which weapons and skins are unlocked. |
+| The Darkness II | *Jackie*: the essence you can spend on talents. Bought talents and ammo are shown. |
 | The Disappearing of Gensokyo | *Progress*: points, each character's level and experience, and Kogasa's upgrades. |
 | The Dungeon of Naheulbeuk: The Amulet of Chaos | *Party*: gold, the experience, stat points, skill points, health and astral energy of every hero, and the amounts in the backpack. |
 | The Elder Scrolls Adventures: Redguard | *Cyrus*: gold, potions and other supplies, and which items Cyrus carries. |
@@ -1867,6 +1872,8 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | The Spell Brigade | *Progress*: gold, every upgrade's level and the rank of every wizard. |
 | The SpongeBob SquarePants Movie | *Story*: the state of the story under the names the game itself uses |
 | The Sum of All Fears | *Soldiers*: weapon, stealth, stamina, leadership and combat points of every soldier |
+| The Surge | *Player*: tech scrap, carried and banked. The core level and your upgrade materials are shown. |
+| The Surge 2 | *Player*: tech scrap, carried and banked. The core level is shown. |
 | The Technomancer | *Hero*: serum, experience of the hero and the companions, potions and crafting parts. |
 | The Tenants | *Landlord*: money, level, experience, skill points, tenants housed, which leases, bank offers, storage sizes, helpers, gifts, services and sabotage are unlocked, and the needs of each tenant. |
 | The Thing: Remastered | *Ammunition*: the ammunition carried for every weapon you have found, up to what the game lets you carry. |
@@ -2287,7 +2294,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>PlayStation 2</strong> (184)</summary>
+<summary><strong>PlayStation 2</strong> (188)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2375,6 +2382,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Kingdom Hearts II (PlayStation 2) | *Sora*: munny, difficulty, magic levels, drive gauge, summon level, each party member's level, experience, HP, MP and bonuses, and the stock of every item, weapon, armor, accessory, key item and synthesis material. A **Max crafting materials** button sets the synthesis materials to 99, the most the stock holds. USA, Europe, Japan and Final Mix. |
 | Klonoa 2: Lunatea's Veil | *Klonoa*: the Phantomile stones and dolls of every vision. |
 | Legaia 2: Duel Saga | *Party*: gold, items, and the level and experience of every character. |
+| LEGO Star Wars: The Video Game (PlayStation 2) | *Studs*: studs, and the minikits found in each chapter. |
 | Mad Maestro! | *Unlocks*: free play songs, bonus games, and music room. |
 | Madden NFL 2005 to 09 | *Roster*: every player's ratings, age, years pro, jersey number, height and weight in a roster, franchise or own team, by position. |
 | Marvel vs. Capcom 2 | *Shop*: level, experience, points, and every character, color and stage from the shop. Dreamcast saves (`.vms`, `.dci`) open too. |
@@ -2395,9 +2403,12 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | NCAA Football 06 and 07 | *Roster*: every player's ratings, year, jersey number, height and weight in a roster or dynasty, by position. |
 | NCAA Football 2003 | *Roster*: every player's ratings, jersey number, height and weight in a roster file. |
 | NFL Street | *Team*: the team's development points and each player's ratings, jersey number, height and weight. |
+| NFL Street 2 | *Team*: development points, and the ratings, jersey number and weight of every player on both teams. |
+| NHL 06 | *Roster*: the ratings, jersey number, height and weight of every skater and goalie in a roster file. |
+| NHL 07 | *Roster*: the ratings, jersey number, height and weight of every skater and goalie in a roster file. |
 | Ninja Assault | *Missions*: completed chapters and missions and unlocked weapons. |
 | Okami (PlayStation 2) | *Amaterasu*: money, health and items. |
-| Onimusha 2: Samurai's Destiny | *Items*: gold, items, ammunition, and gifts. |
+| Onimusha 2: Samurai's Destiny (PlayStation 2) | *Items*: gold, items, ammunition, and gifts. |
 | Onimusha: Dawn of Dreams | *Party*: money, weapons and items. |
 | Onimusha: Warlords | *Samanosuke*: enhancement points and items. |
 | Pac-Man World 2 | *Pac-Man*: tokens and lives. |
@@ -2511,7 +2522,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>PS Vita</strong> (15)</summary>
+<summary><strong>PS Vita</strong> (13)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2525,8 +2536,6 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Gravity Rush | *Kat* (`data0000.bin`): Precious Gems and the volumes. |
 | Hotline Miami 2: Wrong Number | *Scenes* (`vfs.bin`): which scenes are unlocked, on hard as well, and the high score of each. |
 | Kantai Collection Kai | *Fleet* (`data0000.bin` and up): fuel, ammunition, steel, bauxite and the four kinds of tools, with furniture coins and strategy points shown. |
-| Ratchet & Clank Collection | *Ratchet & Clank* (`RC1_SAVEDATA_1.bin`): bolts, weapons with their ammo, gadgets and gold bolts. Going Commando and Up Your Arsenal saves open on their own screens. |
-| Rayman Legends | *Levels* (`RaymanSave_0.bin`): which levels are done and which Teensies are freed, with lums and cups shown. |
 | The Treasures of Montezuma 4 | *Ziggurat* (`DATA`): light rings, experience, and the level of every bonus, totem and part of the ziggurat. |
 | Tokyo Xanadu | *Party* (`save<NNN>.dat`): yen, and how many you have of every item you hold. |
 | World of Final Fantasy | *Mirages* (`gamedata`, or `gamedata0000.sav` from a PS Vita): gil, each mirage's experience and the items you own. |
@@ -2534,7 +2543,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>NES</strong> (6)</summary>
+<summary><strong>NES</strong> (7)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2543,6 +2552,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Dragon Warrior II | *Party*: every character's level, HP, MP, stats and items. |
 | Final Fantasy | Gil, orbs, ship and airship, items and key items, and every hero's class, level, HP, stats, weapons, armor, spells and spell charges. |
 | Kirby's Adventure | Every door, switch and cleared level, for all three slots. The completion rate follows. |
+| The Legend of Zelda | *Link*: rupees, keys, bombs, heart containers, equipment, and the map, compass and Triforce piece of every level. |
 | Zelda II: The Adventure of Link | *Link*: levels, containers, spells, items, and sword techniques. |
 
 </details>
@@ -2578,12 +2588,15 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>N64</strong> (28)</summary>
+<summary><strong>N64</strong> (30)</summary>
 
 | Game | Screen |
 |---|---|
+| 1080° Snowboarding | *Progress*: match race progress, courses, tricks, and the best times, scores and contest results. |
+| Aidyn Chronicles: The First Mage | *Party*: gold, materials, potions and scrolls, and every character's attributes, skills and experience to spend. |
 | Banjo-Kazooie | *Banjo* (N64 emulator `.eep` saves): per save slot jiggies, Mumbo tokens, health, eggs and feathers with their maximums, every move, each world's jiggies and the Stop 'n' Swop items. All other flags are in the Tree. |
 | Banjo-Tooie | *Banjo-Tooie* (N64 emulator `.eep` or `.srm` saves): per save slot eggs, feathers, honeycombs, Cheato's pages, Glowbos and the other carried items, every move, the cheats, the minigame high scores and the time spent in each world. Jiggies, notes and world flags are left out because the American release stores them elsewhere. |
+| Blast Corps | *Progress*: money, the medal of every level, vehicles and rescued scientists. |
 | Castlevania | For every slot: gold, red jewels, health, difficulty, subweapon, healing items, cards, keys, the gold paid to Renon, Hard Mode, costumes and endings. |
 | Diddy Kong Racing | Every race, silver coin challenge, boss and T.T. challenge, trophies, keys and the balloons on the island for all three slots, plus Drumstick, T.T. and Adventure Two. The balloon count and the amulets follow. |
 | Donkey Kong 64 | *DK64* (N64 emulator `.eep` or `.srm` saves): per save slot play time, melons, the Kongs freed, each Kong's Banana Coins and move upgrades, the moves and items, and the Mystery menu unlocks. The Tree has the Banana Fairies, Battle Crowns, Boss Keys and every level's Golden Bananas, medals, blueprints and coloured bananas. Golden Banana counts follow the bananas ticked. |
@@ -2597,11 +2610,10 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Mario Party 2 | Coins, each character's wins on every board, Bowser Land, the Credits Machine, all mini-games and the Mini-Game Coaster. |
 | Mischief Makers | *Marina* (`.eep`, `.srm`): Red Gems. |
 | Mystical Ninja Starring Goemon | *Goemon* (N64 emulator Controller Pak `.mpk` or `.srm` saves): per slot ryo, play time, food, armour, fortune doll pieces, fish, keys, each character's unlock, weapon level and items, the key and miracle items, and every castle's map and boss. |
+| Ogre Battle 64 | *Army*: Goth, spare equipment, and every character's level, experience, HP, stats, alignment and element. |
 | Paper Mario | *Paper Mario* (N64 emulator `.fla` or `.srm` saves): per file coins, Star Pieces, Star Points, level, HP, FP and BP with their maximums, Star Energy and its maximum, boots and hammer, the bag items, partners and their ranks, and the battle records. Badges, stored and key items, recipes and found star pieces are in the Tree. The newest save of each file is the one edited. |
 | Perfect Dark | *Agents*: each agent's best times, co-operative missions, challenges, weapons found and firing range medals, and the records of Combat Simulator players. |
 | Pokémon Snap | Open courses, Pokémon Food, Pester Balls, the Poké Flute and the Dash Engine, the Challenge Scores, and the score of every photo in the Pokémon Report. |
-| Pokémon Stadium | *Boxes* (`.fla`): the Pokémon in the game's boxes, with level, moves, EVs, IVs and friendship. |
-| Pokémon Stadium 2 | *Boxes* (`.fla`): the Pokémon in the game's boxes, with level, moves, EVs, IVs and friendship. |
 | Quest 64 | Also known as Holy Magic Century. For every save on the Controller Pak: HP, MP, agility, defense, the level of each element, and how many of each food, potion, wing and amulet the bag holds. |
 | Rayman 2: The Great Escape | *Rayman*: for each used slot the current level, power fists, levels, masks, silver lums, every cage and the story events. The health bar follows the cages you have broken. |
 | Star Fox 64 | *Lylat* (N64 emulator `.eep` saves): the cleared planets and medals of the normal and expert games, the sound options and the ranking. |
@@ -2614,10 +2626,11 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>GameCube</strong> (48)</summary>
+<summary><strong>GameCube</strong> (49)</summary>
 
 | Game | Screen |
 |---|---|
+| Animal Crossing | *Town*: each player's Bells, savings, loan and pockets, and how much every villager likes them. |
 | Baten Kaitos Origins | *Party*: the party's TP and the experience of every character. |
 | Baten Kaitos: Eternal Wings and the Lost Ocean | *Party*: money and the level, HP and stats of all six characters. |
 | Beyond Good & Evil (GameCube) | *Units*: units. |
@@ -2678,8 +2691,8 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Mario Kart Wii | *Licenses* (`rksys.dat`): for each license the VR and BR ratings, races and battles won and lost, distance, the cups, and the characters and vehicles that are unlocked. |
 | Muramasa: The Demon Blade | For all five slots: the difficulty, and for Kisuke and Momohime the level, Mon, Spirit and Souls, every item, ingredient, accessory and book. Opens a decrypted `save.dat`. |
 | New Super Mario Bros. Wii | *Mario* (`wiimj2d.sav`): score, the lives, coins and power-up of each player, and the Star Coins and exits of all 77 levels. |
-| Super Mario Galaxy | *Slots* (decrypted `GameData.bin`): per slot and for Mario and Luigi the Star Bits, deaths, Hungry Lumas and every Power Star by portal. |
-| Super Mario Galaxy 2 | *Slots* (decrypted `GameData.bin`): per slot lives, Star Bits, coins, deaths, Hungry Lumas, Power Star gates, and every Power Star and Comet Medal by world. A new Power Star marks the world map unlocked. |
+| Super Mario Galaxy (Wii) | *Slots* (decrypted `GameData.bin`): per slot and for Mario and Luigi the Star Bits, deaths, Hungry Lumas and every Power Star by portal. |
+| Super Mario Galaxy 2 (Wii) | *Slots* (decrypted `GameData.bin`): per slot lives, Star Bits, coins, deaths, Hungry Lumas, Power Star gates, and every Power Star and Comet Medal by world. A new Power Star marks the world map unlocked. |
 | Super Paper Mario | *Party*: level, attack, HP, score and coins, arcade tokens, carried and stored items, Catch Cards, recipes and treasure maps. |
 | Super Smash Bros. Brawl | The hidden fighters, stages, modes, assist trophies, stage parts and masterpieces, all 544 trophies and 699 stickers with how many are owned, songs, movies, every square of the challenge walls, coins, Golden Hammers and the match records. Opens autosv0.bin. |
 | The Legend of Zelda: Skyward Sword | *Link* (`wiiking2.sav`): rupees, health, and every treasure and bug with a Max crafting materials button, for each slot. |
@@ -2704,7 +2717,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>Switch</strong> (109)</summary>
+<summary><strong>Switch</strong> (108)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2764,23 +2777,18 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Mega Man Zero/ZX Legacy Collection | *Zero*: the Energy Crystals in every save of Mega Man Zero, Zero 3 and Zero 4. |
 | Meow Motors (Switch) | *Career*: score and the stars of every championship race. |
 | Metroid Dread | *Samus* (`common.bmssv`): energy, missiles and Power Bombs with their maximums, play time, and every suit, beam, missile, Morph Ball, movement and Aeion ability. |
+| Miitopia | *Party*: gold, bananas, candies, tickets, and every Mii's job, personality, job experience and boosts. |
 | Miraculous: Rise of the Sphinx | *Heroes* (`gamedata.bin`): money, macaroons and the upgrades of Ladybug and Cat Noir. |
 | Monster Hunter Generations Ultimate | *Hunters* (`system`): Hunter Rank once the game has lifted its limit, zenny, Wycademy and village points and play time of every hunter, every slot of the item box, Max crafting materials (99 a slot), talismans limited to what their charm can give, and Palico levels. |
 | Morphies Law (Switch) | *Player*: coins, experience and player level. |
 | Must Dash Amigos | *Garage* (`mda`): money and unlocked outfits. |
 | New Super Mario Bros. U Deluxe | *Mario* (`rp_savedata.dat`): lives, the stored items and the Star Coins of each slot, those of New Super Luigi U included. |
-| Ni no Kuni: Wrath of the White Witch | *Party* (`ninokuni.sav`): each character's level, HP, MP and six stats, with the play time and place shown. |
 | No More Heroes 3 | *Travis* (`JCTSaveSlot`): money, WESN, skill levels, sushi and story unlocks. |
-| One Piece: Pirate Warriors 4 (Switch) | *Pirates* (`SlotData0`): Beli and the quantity of every coin you own. |
 | One Step From Eden | *Heroes* (`SaveData`): unlock level, hell passes and the heroes and kits you can pick. |
-| Overcooked: Special Edition | *Kitchens* (`CampaignSave0`): whether each level is done and its stars, with the best score shown. |
 | Part Time UFO | *Jobski* (`RootData.json`): coins, plane tickets and unlocked costumes. |
-| PictoQuest | *Puzzles* (`saveData`): which puzzles are solved, with gold, extra hearts and mistakes shown. |
 | Pikmin 3 | *Pikmin* (`single0.sav` and up): leaf, bud and flower Pikmin of all five colors, and the juice left. Wii U and Deluxe saves. |
 | Pikmin 4 | *Pack* (`single.sav`): raw material, Pup Drive and every item in the pack. |
 | Poi: Explorer Edition | *Explorer* (`poi_save`): coins, tools and totals of all three save slots. |
-| Pokémon Quest | *Expedition* (`user`): each Pokémon's level, with PM Tickets, battery charges and ingredients shown. Decrypted and encrypted again on save. |
-| Rayman Legends: Definitive Edition | *Levels* (`slot-000.sav`): which levels are done and which Teensies are freed, with lums and cups shown. |
 | Razed | *Runner* (`PlayerGameState_`): abilities, totals and finished levels. |
 | Samurai Jack: Battle Through Time | *Jack* (`SaveData`): money, skill points, health and energy of the first save slot. |
 | Scott Pilgrim vs. The World: The Game (Switch) | *Fighters*: money, lives, strength, defense, speed and willpower of every fighter. |
@@ -2790,6 +2798,8 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Super Dragon Ball Heroes: World Mission | *Player* (`save_play_data.dat`): Zeni, tickets and items. |
 | Super Mario 3D World | *Levels* (`GameData.bin`): the Green Stars and stamp of every level. Wii U saves open too, with lives and coins. |
 | Super Mario Bros. Wonder | *Mario* (`game_data.sav`): coins, Flower Coins and the lives of all four players. |
+| Super Mario Galaxy (Switch) | *Slots*: for each slot and for Mario and Luigi the Star Bits, deaths, the Hungry Lumas and every Power Star by portal. |
+| Super Mario Galaxy 2 (Switch) | *Slots*: for each slot the lives, Star Bits, coins, deaths, the Hungry Lumas, the Power Star gates, and every Power Star and Comet Medal by world. |
 | Super Mario Odyssey | *Mario* (`File1.bin` to `File5.bin`): coins, the Life-Up Heart, Assist Mode, the Jump-Rope Challenge and Beach Volleyball records, every Power Moon by kingdom, and outfits, hats, souvenirs and stickers. Moons that move a kingdom's story on are shown but left to the game. |
 | Super Mario Party | *Party* (`buffer_save.dat`): the Party Points. |
 | Super Mario RPG | *Party* (`SMR_Save` files): coins, Frog Coins, flower points, and every party member's level, experience, HP, stats and stat bonuses. |
@@ -2802,7 +2812,9 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | The Legend of Zelda: Skyward Sword HD | *Link* (`wiiking2.sav`): rupees, health, and every treasure and bug with a Max crafting materials button, for each slot. |
 | The Lost Child | *Party* (`MySaveData0`): money, karma, and the level, HP and MP of Hayato and Lua. |
 | The Touryst | *Player* (`save.bin`): coins and tokens. |
+| The World Ends with You: Final Remix | *Team*: yen, level, experience, difficulty, the characters' stats and how many of each mastered pin you have. |
 | Tokyo Mirage Sessions #FE Encore | *Party* (`save_1.bin`): yen, and each character's level, HP, EP and stats. |
+| Tomodachi Life: Living the Dream | *Island*: money, every food and treasure, and each Mii's level progress, bond, fullness and personality. |
 | Tony Hawk's Pro Skater 1 + 2 | *Skaters* (`AlcatrazSaveSlot`): skate shop money, career experience and every skater's stat points. |
 | Travis Strikes Again: No More Heroes | *Travis* (`MainSaveSlot`): money, experience, level, Azteca stones and UE tokens. |
 | Turnip Boy Commits Tax Evasion | *Turnip Boy* (`save.tnp`): hearts and dungeon keys. |
@@ -2830,7 +2842,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>Game Boy</strong> (14)</summary>
+<summary><strong>Game Boy</strong> (13)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2841,7 +2853,6 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Mega Man Xtreme 2 | *X*: the energy of every weapon. |
 | Metroid II: Return of Samus | *Samus*: energy, missiles, the beam and every item. |
 | Pokémon Trading Card Game | Your spare copies of each of the 228 cards (the ones not in built decks), the eight Master Medals and the Challenge Machine. The album count follows. |
-| Rayman 2 Forever | *Saves* (`.sav`): lives and the level reached in each save slot, with lums and cages shown. |
 | The Legend of Zelda: Link's Awakening | Hearts, heart pieces, rupees, the item in each place, sword, shield and bracelet levels, bombs, arrows and magic powder, the trading item, seashells, instruments, dungeon items and keys, songs, and the photos and tunic of the Color version. All three slots, `.sav` saves of the original and DX. |
 | The Legend of Zelda: Oracle of Ages and Oracle of Seasons (Game Boy Color, emulator `.sav` saves) | *Slots*: health, heart pieces, rupees, deaths, sword and shield levels, bombs, bombchus and every kind of seed. |
 | Tobu Tobu Girl | *Scores*: the best scores and times of every level and of the infinite mode. |
@@ -2902,7 +2913,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>Nintendo DS</strong> (31)</summary>
+<summary><strong>Nintendo DS</strong> (32)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2911,6 +2922,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Castlevania: Dawn of Sorrow | *Slots* (`.sav`, DeSmuME `.dsv` or Action Replay `.duc`): difficulty, level, experience, gold, HP, MP, and the souls and gear of both equipment sets. *Souls* (up to 9 each), *Inventory* by name, abilities, warp rooms and the extra modes. |
 | Castlevania: Order of Ecclesia | *Slots* (`.sav`, DeSmuME `.dsv` or Action Replay `.duc`): level with its experience, gold, HP, MP, hearts, the glyphs of all four sets and what is worn. Every glyph and relic, the *Inventory* by name and the extra modes. |
 | Castlevania: Portrait of Ruin | *Slots* (`.sav`, DeSmuME `.dsv` or Action Replay `.duc`): level with its experience, gold, HP, MP and the gear of Jonathan and Charlotte. *Inventory* by name, every skill and relic, the points toward mastering a skill and the extra modes. |
+| Dragon Quest Heroes: Rocket Slime | *Tank*: gold, the tank's HP and its upgrades. |
 | Dragon Quest IV: Chapters of the Chosen | *Characters*: every character's level, HP and MP. |
 | Dragon Quest IX: Sentinels of the Starry Skies | *Party* (`.sav`): gold, the bank, mini medals, everyone's skill points to spend, and how many of each item, weapon and piece of armor the bag holds. |
 | Dragon Quest V | *Characters*: gold, casino tokens, stats, and items in the bag. |
@@ -2941,7 +2953,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>3DS</strong> (26)</summary>
+<summary><strong>3DS</strong> (27)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2950,6 +2962,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Cave Story 3D | *Player*: health, max health and Whimsical Stars, and each weapon's type, level, energy and ammo. Equipment and items are listed. |
 | Donkey Kong Country Returns 3D | *Items*: bananas, Banana Coins and red balloons. |
 | Dragon Quest VII | *Characters*: gold, the bank, casino tokens, mini medals, and the level, experience and stats of all six characters. |
+| Dragon Quest XI | *Party*: gold, casino tokens, Mini Medals, and every character's level, experience, HP, MP and skill points. |
 | Final Fantasy Explorers | *Explorer* (`game0` and up): gil, crystal points, items, atmaliths and every material. A **Max crafting materials** button sets them to 99. |
 | Hyrule Warriors Legends | *Warriors* (`zmha.bin`, version 1.6): rupees, each character's level and experience, and every material. A **Max crafting materials** button sets them to 999. |
 | Kid Icarus: Uprising | *Hearts*: hearts, hearts offered to Palutena and Viridi, and the play statistics, from a decrypted 3DS `0x.sav`. |
@@ -2961,13 +2974,13 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Mario Kart 7 | *Player*: coins, StreetPass count, online wins and losses and VR points, from a decrypted 3DS `system<N>.dat`. |
 | Metal Gear Solid: Snake Eater 3D | *Snake*: weapons, ammunition, items and medical supplies. |
 | Metroid: Samus Returns | *Samus* and *Abilities* (`common.bmssv`): energy, Aeion, missiles, Super Missiles and Power Bombs with their maximums, beams, suits and Aeion abilities. |
-| Picross 3D: Round 2 | *Puzzles* (`SAVEDATA`): the state, points, errors and time of every puzzle, and each slot's difficulty, background and music. |
-| Pokémon Shuffle | *Stages* (`savedata.bin`): coins, jewels, hearts, items and enhancements. |
+| Paper Mario: Sticker Star | *Album*: coins, HP, album pages, play time, and every sticker in the album. |
 | Super Kirby Clash | *Resources*: apple gems and the red, blue, yellow and rare shards, from a decrypted 3DS `savedata.dat`. |
 | Sushi Striker: The Way of Sushido | *Items* (`backup_slot1.dat`): charms, canned food and renewal beans. |
 | Team Kirby Clash Deluxe | *Resources*: apple gems, the four kinds of shards and the profile's counters, from a decrypted 3DS `savedata.dat`. |
 | The Legend of Zelda: A Link Between Worlds | *Link* (`Save_0.bin` to `Save_2.bin`): rupees, heart containers, monster parts, items with their upgrades, and what each bottle holds. |
 | The Legend of Zelda: Majora's Mask 3D | *Majora* (`save0.bin`): rupees, health, magic, equipment, ammunition, items, masks, songs and boss remains. |
+| The Legend of Zelda: Ocarina of Time 3D | *Link*: hearts, rupees, magic, equipment, ammo and its limits, songs, medallions, and the map, compass and keys of every dungeon. |
 | The Legend of Zelda: Tri Force Heroes | *Link* (`SaveData.bin`): Rupees and every material, with a button that sets all materials to 99. |
 | Theatrhythm Final Fantasy: Curtain Call | Both slots: Rhythmia, each of the 65 characters (unlocked, level, resets and bonus stats), items, shards, ability scrolls, Quest Medley items, and how many of every CollectaCard you hold. |
 | Yoshi's Woolly World | *Levels* (`savedata.dat`): beads, and the stamp patches, flowers and wool of every level. |
@@ -2984,7 +2997,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>Dreamcast</strong> (25)</summary>
+<summary><strong>Dreamcast</strong> (23)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2996,9 +3009,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Hoyle Casino | *Casino* (`.vms`, `.dci`): the player's bankroll. |
 | Marvel vs. Capcom 2 | *Shop*: level, experience, points, and every character, color and stage from the shop. Dreamcast saves (`.vms`, `.dci`) open too. |
 | Metropolis Street Racer | *Career*: chapters unlocked. |
-| Omikron: The Nomad Soul (Dreamcast) | *Saves* (`.vms`, `.dci`): seteks, magic rings and character attributes of every save on the card. |
 | Power Stone 2 | *Shop* (`.vms`, `.dci`): the money for the Item Shop. |
-| Ready 2 Rumble Boxing | *Boxers* (`.vms`, `.dci`): strength, stamina, dexterity and experience of every boxer, with the prize money shown. |
 | Resident Evil Code: Veronica X | *Health*: the health of Claire, Chris, Steve and Wesker, what each of them carries and what is in the item box. |
 | Rhapsody of Zephyr (Dreamcast) | *Party* (`.vms`, `.dci`): the party's money. |
 | Seventh Cross: Evolution (Dreamcast) | *Creature* (`.vms`, `.dci`): HP, EP, EVP and the six nutrients of your creature. |

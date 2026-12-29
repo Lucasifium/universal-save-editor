@@ -46,7 +46,9 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [mhrise-save-editor (Monster Hunter Rise "Citrus" save layer and its curve table, ported)](https://github.com/ChevalGrand/mhrise-save-editor) | ChevalGrand | MIT |
 | [KatanaSaveDataResigner (Koei Tecmo Nioh, Wo Long, Fatal Frame II and Stranger of Paradise encryption and checksums, ported; its test files used for checks only)](https://github.com/mi5hmash/KatanaSaveDataResigner) | Michał Gębicki | MIT |
 | [LimebrellaSharp (Resident Evil 4 "Lime" save layer, ported)](https://github.com/mi5hmash/LimebrellaSharp) | Michał Gębicki | MIT |
-| [AutostrongSharp ("Autostrong" save layer; the Devil May Cry 5 key from its game profile, ported; public Devil May Cry 5 sample save from savegame.pro used for checks only, not included)](https://github.com/mi5hmash/AutostrongSharp) | Michał Gębicki | MIT |
+| [BinderTool (the key of the original Dark Souls II saves)](https://github.com/Atvaark/BinderTool) | Atvaark | MIT |
+| [pvz-replanted-save (Plants vs. Zombies: Replanted profile layout, ported)](https://github.com/rh33t/pvz-replanted-save) | rh33t | MIT |
+| [AutostrongSharp ("Autostrong" save layer; the Devil May Cry 5 and Onimusha 2 keys from its game profiles, ported; public Devil May Cry 5 sample save from savegame.pro used for checks only, not included)](https://github.com/mi5hmash/AutostrongSharp) | Michał Gębicki | MIT |
 | [oni-save-parser (Oxygen Not Included save layout)](https://github.com/RoboPhred/oni-save-parser) | RoboPhred | MIT |
 | [liblcf (RPG Maker 2000 and 2003 save and database chunk numbers)](https://github.com/EasyRPG/liblcf) | liblcf authors | MIT |
 | [Gibbed.MassEffect2 / Gibbed.MassEffect3 (Mass Effect save layout)](https://github.com/gibbed/Gibbed.MassEffect3) | Rick (gibbed) | Zlib |
@@ -334,6 +336,17 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [burnout3-save-editor (Burnout 3: Takedown event and car names, save layout)](https://github.com/MagnusHydra/burnout3-save-editor) | MagnusHydra | MIT |
 | [okami-apclient (Okami item names and save layout)](https://github.com/Axertin/okami-apclient) | Axertin | MIT |
 | [game-tools-collection (WarioWare, Inc. save layout and names)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
+| [LordlyCaliber (Ogre Battle 64 save layout, names and checksum)](https://github.com/rempred/LordlyCaliber) | rempred | MIT |
+| [game-tools-collection (Blast Corps and 1080° Snowboarding save layouts, names and sums)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
+| [dqhrs_save_editor (Dragon Quest Heroes: Rocket Slime save layout, names and checksum)](https://github.com/ExcaliburZero/dqhrs_save_editor) | ExcaliburZero | MIT |
+| [OoT3D_Randomizer (Ocarina of Time 3D save layout)](https://github.com/gamestabled/OoT3D_Randomizer) | gamestabled | MIT |
+| [Miitopia-Save-Editor-Switch-Version (Miitopia save layout and names)](https://github.com/Brionjv/Miitopia-Save-Editor-Switch-Version) | Brionjv | MIT |
+| [Paper-Mario-SS-Save-Editor (Paper Mario: Sticker Star save layout and sticker names)](https://github.com/Brionjv/Paper-Mario-SS-Save-Editor) | Brionjv | MIT |
+| [dq11_3ds (Dragon Quest XI 3DS field positions)](https://github.com/turtle-insect/dq11_3ds) | turtle-insect | GPL-3.0 |
+| [ac-decomp (layout and checksum of an Animal Crossing GameCube save)](https://github.com/ACreTeam/ac-decomp) | ACreTeam | CC0-1.0 |
+| [Scramble (The World Ends with You: Final Remix field positions and limits)](https://github.com/supremetakoyaki/Scramble) | supremetakoyaki | facts only, credited |
+| [ltd-save-editor (Tomodachi Life: Living the Dream variable names, item names and limits)](https://github.com/alexislours/ltd-save-editor) | Alexis Lours | facts only (ids and names), credited |
+| [Aidyn (Aidyn Chronicles field positions, item names and limits)](https://github.com/blackgamma7/Aidyn) | blackgamma7 | facts only, credited |
 | [pikmin (layout and checksum of a Pikmin save)](https://github.com/projectPiki/pikmin) | projectPiki | CC0-1.0 |
 | [silent-hill-3-decomp (how a Silent Hill 3 save is scrambled and summed, and what its parts are)](https://github.com/HUNK2/silent-hill-3-decomp) | HUNK2 | MIT |
 | [PDSaveEditor (layout and checksums of Perfect Dark saves)](https://github.com/MaikelChan/PDSaveEditor) | MaikelChan | MIT |
@@ -462,6 +475,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [BhdTool (Resident Evil HD Remaster item numbers and slots)](https://github.com/eleval/BhdTool) | eleval | GPL-3.0 |
 | [game-tools-collection (Resident Evil 0 items and the order of the save's values)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
 | [DSCSTools and MVGLTools (Digimon Story Cyber Sleuth save cipher, ported)](https://github.com/SydMontague/MVGLTools) | SydMontague | BSD-3-Clause |
+| [legend-of-zelda-sram-editor (The Legend of Zelda (NES) value places and checksum)](https://github.com/optroodt/legend-of-zelda-sram-editor) | optroodt | Unlicense |
 | [DigimonSaveEditor (Digimon Story Cyber Sleuth money, memory and item places)](https://github.com/AnalogMan151/DigimonSaveEditor) | AnalogMan | Unlicense |
 | [Digimon-Story-Cyber-Sleuth-Complete-Edition-Switch-Save-Editor (Digimon and item numbers and names)](https://github.com/M1CR0H4CK3R/Digimon-Story-Cyber-Sleuth-Complete-Edition-Switch-Save-Editor) | GreenMii and M1CR0H4CK3R | facts only (numbers, names and places), credited |
 | [TLOZ-A-Link-Between-Worlds-Save-Editor (A Link Between Worlds save layout and names)](https://github.com/Brionjv/TLOZ-A-Link-Between-Worlds-Save-Editor) | Brionjv | MIT |
@@ -649,7 +663,9 @@ Copyright notices of the projects above whose code or tables were used:
 - ER-Save-Editor (Elden Ring item names): ClayAmore. Licensed under Apache-2.0.
 - elden-ring-weapon-calculator (weapon upgrade levels and affinities): Copyright (c) 2022 Tom Clark <tom@tclark.io>. Licensed under MIT.
 - MandarinJuice (encrypted save layer, ported): Copyright (c) 2026 Michał Gębicki. Licensed under MIT.
-- AutostrongSharp ("Autostrong" save layer and the Devil May Cry 5 key, ported): Copyright (c) 2026 Michał Gębicki. Licensed under MIT.
+- BinderTool (Dark Souls II save key): Copyright (c) 2015 Atvaark. Licensed under MIT.
+- pvz-replanted-save (Plants vs. Zombies: Replanted profile layout, ported): Copyright (c) 2026 rh33t. Licensed under MIT.
+- AutostrongSharp ("Autostrong" save layer and the Devil May Cry 5 and Onimusha 2 keys, ported): Copyright (c) 2026 Michał Gębicki. Licensed under MIT.
 - ree-save-editor (RE Engine "Autostrong" keys and layout, ported): kvasszn. Licensed under GPL-3.0.
 - FFModdingWPF (Final Fantasy XIII item and ability tables): Copyright (c) 2023 Bartz24. Licensed under MIT.
 - oni-save-parser (Oxygen Not Included save layout): Copyright (c) 2018 RoboPhred. Licensed under MIT.
@@ -706,6 +722,13 @@ Copyright notices of the projects above whose code or tables were used:
 - burnout3-save-editor (Burnout 3: Takedown event and car names, save layout): Copyright (c) 2026 MagnusHydra. Licensed under MIT.
 - okami-apclient (Okami item names and save layout): Copyright (c) 2025 okami-apclient contributors. Licensed under MIT.
 - game-tools-collection (WarioWare, Inc. save layout and names): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
+- LordlyCaliber (Ogre Battle 64 save layout, names and checksum): Copyright (c) 2026 rempred. Licensed under MIT.
+- game-tools-collection (Blast Corps and 1080° Snowboarding save layouts, names and sums): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
+- dqhrs_save_editor (Dragon Quest Heroes: Rocket Slime save layout, names and checksum): Copyright (c) 2026 ExcaliburZero. Licensed under MIT.
+- OoT3D_Randomizer (Ocarina of Time 3D save layout): Copyright (c) 2017 Amazing Ampharos. Licensed under MIT.
+- Miitopia-Save-Editor-Switch-Version (Miitopia save layout and names): Copyright (c) 2021 Brionjv. Licensed under MIT.
+- Paper-Mario-SS-Save-Editor (Paper Mario: Sticker Star save layout and sticker names): Copyright (c) 2017 Brionjv. Licensed under MIT.
+- dq11_3ds (Dragon Quest XI 3DS field positions): Copyright (c) turtle-insect. Licensed under GPL-3.0.
 - silent-hill-3-decomp (how a Silent Hill 3 save is scrambled and summed, and what its parts are): Copyright (c) 2026 HUNK2. Licensed under MIT.
 - PDSaveEditor (layout and checksums of Perfect Dark saves): Copyright (c) 2024 MaikelChan. Licensed under MIT.
 - sh2SaveTools (how a Silent Hill 2 save is mixed and summed): Copyright (c) 2022 The Machine Ambassador. Licensed under MIT.

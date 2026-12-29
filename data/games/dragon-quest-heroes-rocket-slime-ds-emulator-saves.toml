@@ -1,0 +1,22 @@
+name = "Dragon Quest Heroes: Rocket Slime (DS, emulator saves)"
+tab = "Tank"
+accent = [60, 120, 200]
+kind = "Dragon Quest Heroes: Rocket Slime save"
+markers = ["/General/Tank HP"]
+subtitle = "A Nintendo DS save from an emulator or a cartridge."
+tiles = [
+    ["Gold", "/General/Gold"],
+]
+
+[[sections]]
+title = "General"
+rows = [
+    ["Gold", "/General/Gold"],
+    ["Tank HP", "/General/Tank HP"],
+]
+
+[[tables]]
+title = "Tank upgrades"
+path = "/Tank upgrades"
+name = []
+cols = [["Upgrade", ""]]

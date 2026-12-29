@@ -112,6 +112,25 @@ pub trait ReadBytes<'a> {
     take_numbers! { u16 i16 u32 i32 u64 i64 f32 f64 }
 }
 
+/// Up to `max` little-endian UTF-16 letters, as far as the first zero.
+pub fn utf16_text(d: &[u8], at: usize, max: usize) -> String {
+    let letters = d[at..at + max * 2].chunks_exact(2).map(|c| le16(c, 0)).take_while(|c| *c != 0);
+    char::decode_utf16(letters).map(|c| c.unwrap_or('?')).collect()
+}
+
+/// The number `width` bits long that starts `at` bits in, the highest bit first (Nintendo 64
+/// saves that give every value only as many bits as it needs).
+pub fn bits_at(d: &[u8], at: usize, width: usize) -> u32 {
+    (at..at + width).fold(0, |n, i| n << 1 | u32::from(d[i / 8] >> (7 - i % 8) & 1))
+}
+
+pub fn put_bits_at(d: &mut [u8], at: usize, width: usize, n: u32) {
+    for (k, i) in (at..at + width).enumerate() {
+        let on = n >> (width - 1 - k) & 1;
+        d[i / 8] = d[i / 8] & !(0x80 >> (i % 8)) | (on as u8) << (7 - i % 8);
+    }
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;

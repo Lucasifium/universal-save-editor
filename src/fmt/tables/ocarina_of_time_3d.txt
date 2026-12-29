@@ -1,0 +1,105 @@
+!kind|Ocarina of Time 3D save
+!size|14dc
+!text|30|ZELDAZ
+!crc16arc|0|14dc|14d8|0
+@age|0=Adult|1=Child
+@magic|0=-|1=Normal|2=Double
+@quest|0=The Legend of Zelda|1=Master Quest
+@wallet|0=99|1=200|2=500
+@quiver|0=0|1=30|2=40|3=50
+@bombs|0=0|1=20|2=30|3=40
+@seeds|0=0|1=30|2=40|3=50
+@sticks|0=0|1=10|2=20|3=30
+@nuts|0=0|1=20|2=30|3=40
+@strength|0=-|1=Goron's Bracelet|2=Silver Gauntlets|3=Golden Gauntlets
+@scale|0=-|1=Silver Scale|2=Golden Scale
+@keys|255=-|0=0|1=1|2=2|3=3|4=4|5=5|6=6|7=7|8=8|9=9
+General>Health (sixteenths of a heart)|44|u16|0..320
+General>Max health (sixteenths of a heart)|42|u16|48..320
+General>Heart Pieces|bf|u8:4:2|0..3
+General>Rupees|48|u16|0..500
+General>Rupees max|b8|u32:12:2|@wallet
+General>Magic Level|46|u8|@magic
+General>Magic|47|u8|0..96
+General>Skulltula Tokens|e8|u16|0..100
+General>Age|4|u32|@age
+General>Quest|e|u8|@quest
+Equipment>Kokiri Sword|b6|b0|
+Equipment>Master Sword|b6|b1|
+Equipment>Deku Shield|b6|b4|
+Equipment>Hylian Shield|b6|b5|
+Equipment>Mirror Shield|b6|b6|
+Equipment>Kokiri Tunic|b7|b0|
+Equipment>Goron Tunic|b7|b1|
+Equipment>Zora Tunic|b7|b2|
+Equipment>Bracelet / Gauntlets|b8|u32:6:2|@strength
+Equipment>Scale|b8|u32:9:2|@scale
+Quantities>Deku Sticks|a6|u8|0..30
+Quantities>Deku Sticks max|b8|u32:17:2|@sticks
+Quantities>Deku Nuts|a7|u8|0..40
+Quantities>Deku Nuts max|b8|u32:20:2|@nuts
+Quantities>Bombs|a8|u8|0..40
+Quantities>Bombs max|b8|u32:3:2|@bombs
+Quantities>Arrows|a9|u8|0..50
+Quantities>Arrows max|b8|u32:0:2|@quiver
+Quantities>Deku Seeds|ac|u8|0..50
+Quantities>Deku Seeds max|b8|u32:14:2|@seeds
+Quantities>Bombchu|ae|u8|0..50
+Medallions>Forest Medallion|bc|b0|
+Medallions>Fire Medallion|bc|b1|
+Medallions>Water Medallion|bc|b2|
+Medallions>Spirit Medallion|bc|b3|
+Medallions>Shadow Medallion|bc|b4|
+Medallions>Light Medallion|bc|b5|
+Songs>Minuet of Forest|bc|b6|
+Songs>Bolero of Fire|bc|b7|
+Songs>Serenade of Water|bd|b0|
+Songs>Requiem of Spirit|bd|b1|
+Songs>Nocturne of Shadow|bd|b2|
+Songs>Prelude of Light|bd|b3|
+Songs>Zelda's Lullaby|bd|b4|
+Songs>Epona's Song|bd|b5|
+Songs>Saria's Song|bd|b6|
+Songs>Sun's Song|bd|b7|
+Songs>Song of Time|be|b0|
+Songs>Song of Storms|be|b1|
+Other quest items>Kokiri's Emerald|be|b2|
+Other quest items>Goron's Ruby|be|b3|
+Other quest items>Zora's Sapphire|be|b4|
+Other quest items>Shard of Agony|be|b5|
+Other quest items>Gerudo's Card|be|b6|
+Dungeons>Inside the Deku Tree>Dungeon Map|c0|b2|
+Dungeons>Inside the Deku Tree>Compass|c0|b1|
+Dungeons>Dodongo's Cavern>Dungeon Map|c1|b2|
+Dungeons>Dodongo's Cavern>Compass|c1|b1|
+Dungeons>Inside Jabu-Jabu's Belly>Dungeon Map|c2|b2|
+Dungeons>Inside Jabu-Jabu's Belly>Compass|c2|b1|
+Dungeons>Forest Temple>Dungeon Map|c3|b2|
+Dungeons>Forest Temple>Compass|c3|b1|
+Dungeons>Forest Temple>Boss Key|c3|b0|
+Dungeons>Forest Temple>Keys|d7|u8|@keys
+Dungeons>Fire Temple>Dungeon Map|c4|b2|
+Dungeons>Fire Temple>Compass|c4|b1|
+Dungeons>Fire Temple>Boss Key|c4|b0|
+Dungeons>Fire Temple>Keys|d8|u8|@keys
+Dungeons>Water Temple>Dungeon Map|c5|b2|
+Dungeons>Water Temple>Compass|c5|b1|
+Dungeons>Water Temple>Boss Key|c5|b0|
+Dungeons>Water Temple>Keys|d9|u8|@keys
+Dungeons>Spirit Temple>Dungeon Map|c6|b2|
+Dungeons>Spirit Temple>Compass|c6|b1|
+Dungeons>Spirit Temple>Boss Key|c6|b0|
+Dungeons>Spirit Temple>Keys|da|u8|@keys
+Dungeons>Shadow Temple>Dungeon Map|c7|b2|
+Dungeons>Shadow Temple>Compass|c7|b1|
+Dungeons>Shadow Temple>Boss Key|c7|b0|
+Dungeons>Shadow Temple>Keys|db|u8|@keys
+Dungeons>Bottom of the Well>Dungeon Map|c8|b2|
+Dungeons>Bottom of the Well>Compass|c8|b1|
+Dungeons>Bottom of the Well>Keys|dc|u8|@keys
+Dungeons>Ice Cavern>Dungeon Map|c9|b2|
+Dungeons>Ice Cavern>Compass|c9|b1|
+Dungeons>Ganon's Tower>Boss Key|ca|b0|
+Dungeons>Gerudo Training Grounds>Keys|df|u8|@keys
+Dungeons>Thieves' Hideout>Keys|e0|u8|@keys
+Dungeons>Inside Ganon's Castle>Keys|e1|u8|@keys

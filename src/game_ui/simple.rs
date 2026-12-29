@@ -1612,7 +1612,7 @@ fn show_spec(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                     if lists_first && t.path == "/Skills" {
                         equip_all_skills(ui, cx, t_path, &rows.iter().map(|(_, k, n)| (k.clone(), n.clone())).collect::<Vec<_>>());
                     }
-                    if t.path == "/Medallions" {
+                    if t.path == "/Medallions" && t.cols.iter().any(|c| c.1 == "/Medallion") {
                         gold_medallions(ui, cx, t_path, &rows.iter().map(|(_, k, _)| k.clone()).collect::<Vec<_>>());
                     }
                     if s.name == "RollerCoaster Tycoon 2" {

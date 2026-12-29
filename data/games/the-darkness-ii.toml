@@ -1,0 +1,29 @@
+name = "The Darkness II"
+tab = "Jackie"
+accent = [150, 45, 60]
+kind = "The Darkness II save"
+markers = ["/Jackie/Essence to spend"]
+subtitle = '''CONTINUE.SAV from %APPDATA%\DarknessII\<Steam id>. The essence you can spend at a talent shrine. Close the game first.'''
+tiles = [
+    ["Essence to spend", "/Jackie/Essence to spend"],
+    ["Talents bought", "/Jackie/Talents bought"],
+]
+
+[[sections]]
+title = "Jackie"
+rows = [
+    ["Essence to spend", "/Jackie/Essence to spend"],
+    ["Talents bought", "/Jackie/Talents bought"],
+]
+
+[[sections]]
+title = "Ammunition"
+rows = [
+    ["Pistol", "/Ammunition/Pistol"],
+    ["SMG", "/Ammunition/SMG"],
+    ["Assault rifle", "/Ammunition/Assault rifle"],
+    ["Shotgun", "/Ammunition/Shotgun"],
+    ["Sniper rifle", "/Ammunition/Sniper rifle"],
+    ["Gas can", "/Ammunition/Gas can"],
+    ["Darkness guns", "/Ammunition/Darkness guns"],
+]
