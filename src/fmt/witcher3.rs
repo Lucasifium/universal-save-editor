@@ -173,8 +173,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     // points: an array of {free, used} — skill points, then experience. For experience "used" is what the levels
     // reached so far took (9000 at level 10, 22500 at level 19) and "free" is what has been earned since. Fields at their
-    // default (0) aren't stored, so each element is read on its own.
-    let (free, used) = (ix("free")?, ix("used")?);
+    // default (0) aren't stored, so each element is read on its own, and a name no element has used yet isn't in the table.
+    let (free, used) = (nt.index("free"), nt.index("used"));
     let arr = pair(ix("points")?, ix("array:2,0,SSpendablePoints")?);
     if let Some(o) = find(block, &arr) {
         let start = lm + o;
@@ -200,7 +200,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
                 }
                 let ty = (u32_at(d, q).unwrap_or(0) >> 16) as u16;
                 if ty == int32 && size == 8 {
-                    let which = if name == free { Some(a) } else if name == used { Some(c) } else { None };
+                    let which = if Some(name) == free { Some(a) } else if Some(name) == used { Some(c) } else { None };
                     if let Some(w) = which {
                         b.ranged(&["Geralt", label, w], q + 8, Kind::I32, 0, i32::MAX as i64);
                     }
@@ -907,6 +907,18 @@ mod tests {
         assert!(t.view.get("Add items").is_none());
         assert!(t.view["Gwent"].as_object().unwrap().values().flat_map(|m| m.as_object().unwrap().values()).all(Value::is_number));
         assert_eq!(t.view["Geralt"]["Crowns"], 500);
+    }
+
+    /// A new character's save has no name for points already spent.
+    #[test]
+    fn a_name_nothing_uses_can_be_missing() {
+        let mut d = sample(3084);
+        let view = parse(&d).unwrap().view;
+        let at = crate::fmt::find_bytes(&d, b"\x04used").unwrap();
+        d[at + 1..at + 5].copy_from_slice(b"kept");
+        let t = parse(&d).unwrap();
+        assert_eq!(t.view, view);
+        assert_eq!(t.to_bytes().unwrap(), d);
     }
 
     #[test]
