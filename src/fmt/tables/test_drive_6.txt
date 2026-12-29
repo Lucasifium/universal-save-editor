@@ -4,7 +4,7 @@
 !is|4|827382648272827381408263827182688275826481408255
 !sum|u32|u8|204|2000|200
 General>Money|374|u32|0..999999999
-@place|0=1st place|65535=None
+@place|0=1st place|255=None
 Tournaments>Class 1, tour 1|43c|u16|@place
 Tournaments>Class 1, tour 2|48c|u16|@place
 Tournaments>Class 2, tour 1|5d4|u16|@place
