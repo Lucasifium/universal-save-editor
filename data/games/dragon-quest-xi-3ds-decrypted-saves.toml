@@ -1,0 +1,37 @@
+name = "Dragon Quest XI (3DS, decrypted saves)"
+tab = "Party"
+accent = [70, 110, 180]
+kind = "Dragon Quest XI (3DS) save"
+markers = ["/General/Gold", "/Characters"]
+subtitle = "A decrypted save file (Data0, Data1 or Data2)."
+tiles = [
+    ["Gold", "/General/Gold"],
+    ["Casino tokens", "/General/Casino tokens"],
+    ["Mini Medals", "/General/Mini Medals"],
+]
+
+[[sections]]
+title = "General"
+rows = [
+    ["Gold", "/General/Gold"],
+    ["Gold in the bank", "/General/Gold in the bank"],
+    ["Gold earned in total", "/General/Gold earned in total"],
+    ["Casino tokens", "/General/Casino tokens"],
+    ["Mini Medals", "/General/Mini Medals"],
+    ["Mini Medals found in total", "/General/Mini Medals found in total"],
+    ["Mini Medals handed in", "/General/Mini Medals handed in"],
+    ["Perfectionist's Pearls", "/General/Perfectionist's Pearls"],
+    ["Monsters defeated", "/General/Monsters defeated"],
+]
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+name = []
+cols = [
+    ["Level", "/Level"],
+    ["Experience", "/Experience"],
+    ["HP", "/HP"],
+    ["MP", "/MP"],
+    ["Skill points", "/Skill points"],
+]

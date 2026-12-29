@@ -1,0 +1,55 @@
+name = "Animal Crossing (GameCube)"
+tab = "Town"
+accent = [90, 150, 70]
+kind = "Animal Crossing save"
+markers = ["/General/Town", "/Players", "/Villagers"]
+subtitle = "A GameCube save (.gci) from Dolphin or a memory card."
+tiles = [
+    ["Town", "/General/Town"],
+]
+
+[[tables]]
+title = "Player 1: pockets"
+path = "/Pockets/Player 1"
+name = []
+cols = [["Item", ""]]
+
+[[tables]]
+title = "Player 2: pockets"
+path = "/Pockets/Player 2"
+name = []
+cols = [["Item", ""]]
+
+[[tables]]
+title = "Player 3: pockets"
+path = "/Pockets/Player 3"
+name = []
+cols = [["Item", ""]]
+
+[[tables]]
+title = "Player 4: pockets"
+path = "/Pockets/Player 4"
+name = []
+cols = [["Item", ""]]
+
+[[tables]]
+title = "Players"
+path = "/Players"
+name = []
+cols = [
+    ["Name", "/Name"],
+    ["Bells", "/Bells"],
+    ["Savings", "/Savings"],
+    ["Loan", "/Loan"],
+]
+
+[[tables]]
+title = "Villagers"
+path = "/Villagers"
+name = []
+cols = [
+    ["Friendship with Player 1", "/Friendship with Player 1"],
+    ["Friendship with Player 2", "/Friendship with Player 2"],
+    ["Friendship with Player 3", "/Friendship with Player 3"],
+    ["Friendship with Player 4", "/Friendship with Player 4"],
+]
