@@ -1,0 +1,14 @@
+name = "The Incredible Hulk: Ultimate Destruction"
+tab = "Status"
+accent = [70, 150, 60]
+kind = "Hulk: Ultimate Destruction save"
+markers = []
+subtitle = "The PlayStation 2 save."
+tiles = [
+    ["Smash Points", "/Status/Smash Points/Value"],
+]
+
+[[tables]]
+title = "Status"
+path = "/Status"
+cols = [["Value", "/Value"]]

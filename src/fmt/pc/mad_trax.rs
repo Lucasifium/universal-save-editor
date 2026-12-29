@@ -1,4 +1,4 @@
-//! Mad Trax leagues (`League\<name>.lea`): the points and places of the eight drivers.
+//! Mad Trax leagues (`League\<name>.lea`): the points of the eight drivers.
 
 use super::super::bytes::le32;
 use super::super::fields::{Builder, Checksum, Kind};
@@ -13,7 +13,7 @@ const FIRST: usize = 4;
 const RECORD: usize = 0x58;
 /// The driver's name, then the vehicle.
 const TEXT: usize = 32;
-const PLACE: usize = 0x40;
+const NUMBER: usize = 0x40;
 const POINTS: usize = 0x44;
 const MOST_POINTS: i64 = 9_999;
 
@@ -28,7 +28,7 @@ pub fn looks(d: &[u8]) -> bool {
         && le32(d, 0) as usize == DRIVERS
         && (0..DRIVERS).all(|i| {
             let at = FIRST + i * RECORD;
-            le32(d, at + PLACE) as usize == i && text(d, at).is_some() && text(d, at + TEXT).is_some() && le32(d, at + POINTS) < 1_000_000
+            le32(d, at + NUMBER) as usize == i && text(d, at).is_some() && text(d, at + TEXT).is_some() && le32(d, at + POINTS) < 1_000_000
         })
 }
 
@@ -56,7 +56,7 @@ mod tests {
             let at = FIRST + i * RECORD;
             d[at..at + 6].copy_from_slice(b"Driver");
             d[at + TEXT..at + TEXT + 4].copy_from_slice(b"zz10");
-            d[at + PLACE] = i as u8;
+            d[at + NUMBER] = i as u8;
             d[at + POINTS] = 100 + i as u8;
         }
         d

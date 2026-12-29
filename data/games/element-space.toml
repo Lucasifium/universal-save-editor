@@ -1,0 +1,15 @@
+name = "Element Space"
+tab = "Factions"
+accent = [60, 110, 180]
+kind = "XML"
+markers = ["/DOCUMENT_ROOT/ElementSpace.GameProgressData/System.Int32/2/@value"]
+subtitle = '''The savegames file from %USERPROFILE%\AppData\LocalLow\SixthVowel\ElementSpace. Your standing in the four values. Close the game first.'''
+
+[[sections]]
+title = "Values"
+rows = [
+    ["Bureaucracy", "/DOCUMENT_ROOT/ElementSpace.GameProgressData/System.Int32/2/@value"],
+    ["Autocracy", "/DOCUMENT_ROOT/ElementSpace.GameProgressData/System.Int32/3/@value"],
+    ["Independence", "/DOCUMENT_ROOT/ElementSpace.GameProgressData/System.Int32/4/@value"],
+    ["Humanism", "/DOCUMENT_ROOT/ElementSpace.GameProgressData/System.Int32/5/@value"],
+]

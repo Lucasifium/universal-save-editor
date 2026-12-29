@@ -73277,6 +73277,330 @@ Game screen: health, collection points and the hero points of each chapter
 Game screen: level, experience, skill points, skill trees, weapons and skins
 = Écran de jeu : niveau, expérience, points et arbres de compétences, armes et apparences
 
+The PlayStation 2 save.
+= La sauvegarde PlayStation 2.
+
+rksys.dat, as an emulator keeps it.
+= rksys.dat, tel qu'un émulateur le conserve.
+
+The .sav file of an emulator or flash cart.
+= Le fichier .sav d'un émulateur ou d'une carte flash.
+
+Also sold as Ratchet & Clank 2: Locked and Loaded.
+= Aussi vendu sous le nom Ratchet & Clank 2: Locked and Loaded.
+
+Also sold as Ratchet & Clank 3.
+= Aussi vendu sous le nom Ratchet & Clank 3.
+
+Also sold as Ratchet: Gladiator.
+= Aussi vendu sous le nom Ratchet: Gladiator.
+
+Platinum Bolts
+= Boulons en platine
+
+Titanium Bolts
+= Boulons en titane
+
+Dread Points
+= Points Dread
+
+Alpha Mods
+= Mods Alpha
+
+Omega Mods
+= Mods Oméga
+
+The PlayStation 2 save. A gun's amount is what it is loaded with.
+= La sauvegarde PlayStation 2. La quantité d'une arme est le nombre de balles chargées.
+
+Chris
+= Chris
+
+Steve
+= Steve
+
+Wesker
+= Wesker
+
+Smash Points
+= Points Smash
+
+The PlayStation 2 save. Medals unlock characters and modes.
+= La sauvegarde PlayStation 2. Les médailles débloquent des personnages et des modes.
+
+Arcade league
+= Ligue arcade
+
+The PlayStation 2 save. Hidden skaters and the ones you made are listed too.
+= La sauvegarde PlayStation 2. Les skateurs cachés et ceux que vous avez créés sont aussi dans la liste.
+
+Flip speed
+= Vitesse de flip
+
+Manual balance
+= Équilibre en manual
+
+<game id> save folder
+= Dossier de sauvegarde <game id>
+
+RMCE\data\rksys.dat (RMCP or RMCJ for the other regions)
+= RMCE\data\rksys.dat (RMCP ou RMCJ pour les autres régions)
+
+Game screen: coins and Power Crystals
+= Écran de jeu : pièces et cristaux de pouvoir
+
+Game screen: for each license the VR and BR ratings, races and battles won and lost, distance, coins, the cups with their ranks, and the characters and vehicles that are unlocked. Opens the emulator's rksys.dat
+= Écran de jeu : pour chaque permis, les cotes VR et BR, les courses et batailles gagnées et perdues, la distance, les pièces, les coupes avec leur rang, et les personnages et véhicules débloqués. Ouvre le rksys.dat de l'émulateur
+
+Game screen: for each of the three slots lives, coins, score and the Star Coins left to spend
+= Écran de jeu : pour chacun des trois emplacements, vies, pièces, score et pièces étoile à dépenser
+
+Game screen: bolts, raritanium, health experience, weapons with their experience, gadgets, ship upgrades, skill points and Platinum Bolts
+= Écran de jeu : boulons, raritanium, expérience de santé, armes avec leur expérience, gadgets, améliorations du vaisseau, points de compétence et boulons en platine
+
+Game screen: bolts, experience, weapons with their experience, gadgets, skill points and Titanium Bolts
+= Écran de jeu : boulons, expérience, armes avec leur expérience, gadgets, points de compétence et boulons en titane
+
+Game screen: bolts, Dread Points, medals, weapon levels, Alpha and Omega Mods and skill points
+= Écran de jeu : boulons, points Dread, médailles, niveaux d'armes, mods Alpha et Oméga et points de compétence
+
+Game screen: the health of Claire, Chris, Steve and Wesker, what each of them carries and what is in the item box
+= Écran de jeu : la santé de Claire, Chris, Steve et Wesker, ce que chacun porte et le contenu du coffre
+
+Game screen: the smash points left to spend on moves
+= Écran de jeu : les points Smash encore à dépenser en coups
+
+Game screen: the money earned so far, which unlocks drivers and places, and the ten best scores
+= Écran de jeu : l'argent gagné jusqu'ici, qui débloque conducteurs et lieux, et les dix meilleurs scores
+
+Game screen: every profile's medals in the arcade league and the challenges, which unlock characters and modes
+= Écran de jeu : les médailles de chaque profil en ligue arcade et dans les défis, qui débloquent personnages et modes
+
+Game screen: the ten stats of every skater, hidden and made ones included
+= Écran de jeu : les dix statistiques de chaque skateur, y compris ceux cachés ou créés
+
+Extra Game
+= Partie extra
+
+Extra Game switches
+= Interrupteurs de la partie extra
+
+Mirror Shards
+= Éclats de miroir
+
+Spray paint
+= Bombes de peinture
+
+Big chests
+= Grands coffres
+
+Bug Frags
+= Fragments de bug
+
+The .gci file of a memory card.
+= Le fichier .gci d'une carte mémoire.
+
+rp_savedata.dat. Slots 4 to 6 belong to New Super Luigi U.
+= rp_savedata.dat. Les emplacements 4 à 6 sont ceux de New Super Luigi U.
+
+wiimj2d.sav, as an emulator keeps it.
+= wiimj2d.sav, tel qu'un émulateur le conserve.
+
+Normal exits
+= Sorties normales
+
+Secret exits
+= Sorties secrètes
+
+The Cemu emulator's folder
+= Le dossier de l'émulateur Cemu
+
+SMNE\data\wiimj2d.sav (SMNP or SMNJ for the other regions)
+= SMNE\data\wiimj2d.sav (SMNP ou SMNJ pour les autres régions)
+
+Game screen: vitality, the mirror shards, spray paint, music and big chests of each slot
+= Écran de jeu : vitalité, éclats de miroir, bombes de peinture, musique et grands coffres de chaque emplacement
+
+Game screen: completion, and the stages and switches of the main game and the Extra Game in each slot
+= Écran de jeu : progression, niveaux et interrupteurs de la partie normale et de la partie extra dans chaque emplacement
+
+Game screen: Zenny and Bug Frags, in Team ProtoMan and Team Colonel
+= Écran de jeu : zennys et fragments de bug, dans Team ProtoMan et Team Colonel
+
+Game screen: Zenny and Bug Frags, in Cybeast Gregar and Cybeast Falzar
+= Écran de jeu : zennys et fragments de bug, dans Cybeast Gregar et Cybeast Falzar
+
+Game screen: health, missiles, power bombs and energy tanks, the beams, visors, suits and other equipment, the twelve artifacts and hard mode of each slot
+= Écran de jeu : énergie, missiles, super bombes et réservoirs, rayons, viseurs, combinaisons et autres équipements, les douze artefacts et le mode difficile de chaque emplacement
+
+Game screen: lives, the stored items and the Star Coins of each slot, those of New Super Luigi U included
+= Écran de jeu : vies, objets en réserve et pièces étoile de chaque emplacement, y compris ceux de New Super Luigi U
+
+Game screen: score, and the lives, coins and power-up of each player, with the Star Coins and exits of all 77 levels
+= Écran de jeu : score, vies, pièces et power-up de chaque joueur, ainsi que les pièces étoile et sorties des 77 niveaux
+
+The memory card file of an emulator, or one save taken from it.
+= Le fichier de carte mémoire d'un émulateur, ou une seule sauvegarde qui en est tirée.
+
+Super Powers
+= Super pouvoirs
+
+data0000.bin and the files beside it, taken off the console unlocked.
+= data0000.bin et les fichiers voisins, copiés déchiffrés depuis la console.
+
+Precious Gems
+= Gemmes précieuses
+
+Dragons freed
+= Dragons libérés
+
+Dragon eggs
+= Œufs de dragon
+
+Game screen: lives, the super powers and the crystals of each slot
+= Écran de jeu : vies, super pouvoirs et cristaux de chaque emplacement
+
+Game screen: the gems, freed dragons and dragon eggs of every level
+= Écran de jeu : gemmes, dragons libérés et œufs de dragon de chaque niveau
+
+Game screen: Precious Gems and the volumes
+= Écran de jeu : gemmes précieuses et volumes
+
+The Vita3K emulator's folder, or the save taken off the console unlocked with VitaShell
+= Le dossier de l'émulateur Vita3K, ou la sauvegarde copiée déchiffrée de la console avec VitaShell
+
+Hang time
+= Temps en l'air
+
+The PlayStation 2 save with the options and the pros. Hidden skaters are listed too.
+= La sauvegarde PlayStation 2 avec les options et les pros. Les skateurs cachés sont aussi dans la liste.
+
+Game screen: the nine stats and stat points of every skater, hidden ones included
+= Écran de jeu : les neuf statistiques et les points de chaque skateur, y compris ceux cachés
+
+Left to spend
+= À dépenser
+
+Game screen: the level of all nine characters, their experience and what they have left to spend
+= Écran de jeu : le niveau des neuf personnages, leur expérience et ce qu'il leur reste à dépenser
+
+Game screen: the Force points earned so far
+= Écran de jeu : les points de Force gagnés jusqu'ici
+
+Game screen: the rank and how much of the game is finished
+= Écran de jeu : le rang et la part du jeu terminée
+
+<Steam id>.sav from %LOCALAPPDATA%\\Hatred\\Saved\\SaveGames. The survival score and perks. Close the game first.
+= <Steam id>.sav dans %LOCALAPPDATA%\Hatred\Saved\SaveGames. Le score de survie et les atouts. Fermez d'abord le jeu.
+
+A .json file from %APPDATA%\\Promotion Software GmbH\\EMERGENCY 5\\local\\campaign, also used by Emergency 2016, 2017 and 20. The score of the saved mission. Close the game first.
+= Un fichier .json dans %APPDATA%\Promotion Software GmbH\EMERGENCY 5\local\campaign, aussi utilisé par Emergency 2016, 2017 et 20. Le score de la mission sauvegardée. Fermez d'abord le jeu.
+
+Autocracy
+= Autocratie
+
+Brawler slots
+= Emplacements de combattant
+
+Bureaucracy
+= Bureaucratie
+
+Game screen for Emergency 5, 2016, 2017 and 20: the score of a saved mission
+= Écran de jeu pour Emergency 5, 2016, 2017 et 20 : le score d'une mission sauvegardée
+
+Game screen: bureaucracy, autocracy, independence and humanism
+= Écran de jeu : bureaucratie, autocratie, indépendance et humanisme
+
+Game screen: experience, orbs, depth, deaths and time played of each profile
+= Écran de jeu : expérience, orbes, profondeur, morts et temps de jeu de chaque profil
+
+Game screen: kills, deaths, best combo and play time
+= Écran de jeu : éliminations, morts, meilleur combo et temps de jeu
+
+Game screen: player level, games played, MVP awards and brawler slots
+= Écran de jeu : niveau du joueur, parties jouées, titres de meilleur joueur et emplacements de combattant
+
+Game screen: seeds
+= Écran de jeu : graines
+
+Game screen: souls and the times the game was finished
+= Écran de jeu : les âmes et le nombre de fois où le jeu a été terminé
+
+Game screen: the difficulty of each slot and the best score, grade and time of every level
+= Écran de jeu : la difficulté de chaque emplacement et le meilleur score, la note et le temps de chaque niveau
+
+Game screen: the score of every finished mission of Emergency 3 and Emergency 4
+= Écran de jeu : le score de chaque mission terminée d'Emergency 3 et d'Emergency 4
+
+Game screen: the survival score and the two survival perks
+= Écran de jeu : le score de survie et les deux atouts de survie
+
+Game screen: the veterancy of the squads kept between campaign missions
+= Écran de jeu : l'expérience des escouades conservées entre les missions de campagne
+
+Humanism
+= Humanisme
+
+Independence
+= Indépendance
+
+Knight
+= Chevalier
+
+MVP awards
+= Titres de meilleur joueur
+
+Max depth
+= Profondeur maximale
+
+Perk 1
+= Atout 1
+
+Perk 2
+= Atout 2
+
+RuinerSaveSlot.sav from %LOCALAPPDATA%\\Ruiner\\Saved\\SaveGames. Kills, deaths and combos. Close the game first.
+= RuinerSaveSlot.sav dans %LOCALAPPDATA%\Ruiner\Saved\SaveGames. Éliminations, morts et combos. Fermez d'abord le jeu.
+
+SaveSlot_<n>.sav from %LOCALAPPDATA%\\Gigantosaurus\\Saved\\SaveGames. Seeds. Close the game first.
+= SaveSlot_<n>.sav dans %LOCALAPPDATA%\Gigantosaurus\Saved\SaveGames. Graines. Fermez d'abord le jeu.
+
+The SaveData file of the game. Player level, games played and MVP awards. Close the game first.
+= Le fichier SaveData du jeu. Niveau du joueur, parties jouées et titres de meilleur joueur. Fermez d'abord le jeu.
+
+The game's save folder
+= Le dossier de sauvegarde du jeu
+
+The savegames file from %USERPROFILE%\\AppData\\LocalLow\\SixthVowel\\ElementSpace. Your standing in the four values. Close the game first.
+= Le fichier savegames dans %USERPROFILE%\AppData\LocalLow\SixthVowel\ElementSpace. Votre position sur les quatre valeurs. Fermez d'abord le jeu.
+
+campaignprogress.xml from the Data\\Save folder of the game. The score of every finished mission in Emergency 3 and Emergency 4. Close the game first.
+= campaignprogress.xml dans le dossier Data\Save du jeu. Le score de chaque mission terminée d'Emergency 3 et d'Emergency 4. Fermez d'abord le jeu.
+
+darkstar_<n>.sav from %LOCALAPPDATA%\\blackstar_uproject\\Saved\\SaveGames. Souls and the times the game was finished. Close the game first.
+= darkstar_<n>.sav dans %LOCALAPPDATA%\blackstar_uproject\Saved\SaveGames. Les âmes et le nombre de fois où le jeu a été terminé. Fermez d'abord le jeu.
+
+gamesave from Steam\\userdata\\<your id>\\1244950\\remote. The difficulty of each slot and the best score, grade and time of every level. Close the game first.
+= gamesave dans Steam\userdata\<your id>\1244950\remote. La difficulté de chaque emplacement et le meilleur score, la note et le temps de chaque niveau. Fermez d'abord le jeu.
+
+persistent_squads.lua from Documents\\My Games\\Company of Heroes\\Savegames. The veterancy of the squads you keep between campaign missions. Close the game first.
+= persistent_squads.lua dans Documents\My Games\Company of Heroes\Savegames. L'expérience des escouades conservées entre les missions de campagne. Fermez d'abord le jeu.
+
+session.xml from Documents\\My Games\\SteamWorld Dig. Experience, orbs, depth, deaths and time played of each profile. Close the game first.
+= session.xml dans Documents\My Games\SteamWorld Dig. Expérience, orbes, profondeur, morts et temps de jeu de chaque profil. Fermez d'abord le jeu.
+
+Veterancy
+= Vétérance
+
+Squad 1
+= Escouade 1
+
+Squad 2
+= Escouade 2
+
+Squad 3
+= Escouade 3
+
 1.save (one file per slot) from Ubisoft Game Launcher\\savegames\\<account>\\4. Florins, and the smoke bombs, throwing knives, poison and bullets Ezio carries. Close the game first.
 = 1.save (un fichier par emplacement) du dossier Ubisoft Game Launcher\\savegames\\<account>\\4. Les florins, ainsi que les bombes fumigènes, couteaux de lancer, poisons et balles que porte Ezio. Fermez d'abord le jeu.
 

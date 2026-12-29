@@ -73246,6 +73246,330 @@ Game screen: health, collection points and the hero points of each chapter
 Game screen: level, experience, skill points, skill trees, weapons and skins
 = 게임 화면: 레벨, 경험치, 스킬 포인트, 스킬 트리, 무기와 스킨
 
+The PlayStation 2 save.
+= PlayStation 2 세이브입니다.
+
+rksys.dat, as an emulator keeps it.
+= 에뮬레이터가 보관하는 rksys.dat입니다.
+
+The .sav file of an emulator or flash cart.
+= 에뮬레이터나 플래시 카트의 .sav 파일입니다.
+
+Also sold as Ratchet & Clank 2: Locked and Loaded.
+= Ratchet & Clank 2: Locked and Loaded(이)라는 이름으로도 판매되었습니다.
+
+Also sold as Ratchet & Clank 3.
+= Ratchet & Clank 3(이)라는 이름으로도 판매되었습니다.
+
+Also sold as Ratchet: Gladiator.
+= Ratchet: Gladiator(이)라는 이름으로도 판매되었습니다.
+
+Platinum Bolts
+= 플래티넘 볼트
+
+Titanium Bolts
+= 티타늄 볼트
+
+Dread Points
+= 드레드 포인트
+
+Alpha Mods
+= 알파 모드
+
+Omega Mods
+= 오메가 모드
+
+The PlayStation 2 save. A gun's amount is what it is loaded with.
+= PlayStation 2 세이브입니다. 총의 수량은 장전된 탄약 수입니다.
+
+Chris
+= 크리스
+
+Steve
+= 스티브
+
+Wesker
+= 웨스커
+
+Smash Points
+= 스매시 포인트
+
+The PlayStation 2 save. Medals unlock characters and modes.
+= PlayStation 2 세이브입니다. 메달로 캐릭터와 모드가 해금됩니다.
+
+Arcade league
+= 아케이드 리그
+
+The PlayStation 2 save. Hidden skaters and the ones you made are listed too.
+= PlayStation 2 세이브입니다. 숨겨진 스케이터와 직접 만든 스케이터도 표시됩니다.
+
+Flip speed
+= 플립 속도
+
+Manual balance
+= 매뉴얼 균형
+
+<game id> save folder
+= <game id> 세이브 폴더
+
+RMCE\data\rksys.dat (RMCP or RMCJ for the other regions)
+= RMCE\data\rksys.dat (다른 지역은 RMCP 또는 RMCJ)
+
+Game screen: coins and Power Crystals
+= 게임 화면: 코인과 파워 크리스털
+
+Game screen: for each license the VR and BR ratings, races and battles won and lost, distance, coins, the cups with their ranks, and the characters and vehicles that are unlocked. Opens the emulator's rksys.dat
+= 게임 화면: 라이선스별 VR과 BR 점수, 레이스와 배틀의 승패, 주행 거리, 코인, 컵과 랭크, 해금한 캐릭터와 탈것. 에뮬레이터의 rksys.dat을 엽니다
+
+Game screen: for each of the three slots lives, coins, score and the Star Coins left to spend
+= 게임 화면: 세 슬롯의 목숨, 코인, 점수, 쓸 수 있는 스타 코인
+
+Game screen: bolts, raritanium, health experience, weapons with their experience, gadgets, ship upgrades, skill points and Platinum Bolts
+= 게임 화면: 볼트, 라리타늄, 체력 경험치, 무기와 경험치, 가젯, 우주선 업그레이드, 스킬 포인트, 플래티넘 볼트
+
+Game screen: bolts, experience, weapons with their experience, gadgets, skill points and Titanium Bolts
+= 게임 화면: 볼트, 경험치, 무기와 경험치, 가젯, 스킬 포인트, 티타늄 볼트
+
+Game screen: bolts, Dread Points, medals, weapon levels, Alpha and Omega Mods and skill points
+= 게임 화면: 볼트, 드레드 포인트, 메달, 무기 레벨, 알파와 오메가 모드, 스킬 포인트
+
+Game screen: the health of Claire, Chris, Steve and Wesker, what each of them carries and what is in the item box
+= 게임 화면: 클레어, 크리스, 스티브, 웨스커의 체력과 소지품, 아이템 박스의 내용물
+
+Game screen: the smash points left to spend on moves
+= 게임 화면: 기술에 쓸 수 있는 스매시 포인트
+
+Game screen: the money earned so far, which unlocks drivers and places, and the ten best scores
+= 게임 화면: 운전자와 장소를 여는 누적 수입과 최고 점수 10개
+
+Game screen: every profile's medals in the arcade league and the challenges, which unlock characters and modes
+= 게임 화면: 프로필별 아케이드 리그와 챌린지 메달. 캐릭터와 모드가 해금됩니다
+
+Game screen: the ten stats of every skater, hidden and made ones included
+= 게임 화면: 숨겨진 스케이터와 직접 만든 스케이터를 포함한 모든 스케이터의 능력치 10종
+
+Extra Game
+= 엑스트라 게임
+
+Extra Game switches
+= 엑스트라 게임 스위치
+
+Mirror Shards
+= 거울 조각
+
+Spray paint
+= 스프레이
+
+Big chests
+= 큰 보물 상자
+
+Bug Frags
+= 버그 조각
+
+The .gci file of a memory card.
+= 메모리 카드의 .gci 파일입니다.
+
+rp_savedata.dat. Slots 4 to 6 belong to New Super Luigi U.
+= rp_savedata.dat입니다. 슬롯 4~6은 New Super Luigi U의 것입니다.
+
+wiimj2d.sav, as an emulator keeps it.
+= 에뮬레이터가 보관하는 wiimj2d.sav입니다.
+
+Normal exits
+= 일반 골
+
+Secret exits
+= 비밀 골
+
+The Cemu emulator's folder
+= Cemu 에뮬레이터 폴더
+
+SMNE\data\wiimj2d.sav (SMNP or SMNJ for the other regions)
+= SMNE\data\wiimj2d.sav (다른 지역은 SMNP 또는 SMNJ)
+
+Game screen: vitality, the mirror shards, spray paint, music and big chests of each slot
+= 게임 화면: 슬롯별 체력, 거울 조각, 스프레이, 음악, 큰 보물 상자
+
+Game screen: completion, and the stages and switches of the main game and the Extra Game in each slot
+= 게임 화면: 슬롯별 달성률과 본편과 엑스트라 게임의 스테이지와 스위치
+
+Game screen: Zenny and Bug Frags, in Team ProtoMan and Team Colonel
+= 게임 화면: 제니와 버그 조각 (팀 오브 블루스, 팀 오브 커널)
+
+Game screen: Zenny and Bug Frags, in Cybeast Gregar and Cybeast Falzar
+= 게임 화면: 제니와 버그 조각 (전뇌수 그레이가, 전뇌수 팔저)
+
+Game screen: health, missiles, power bombs and energy tanks, the beams, visors, suits and other equipment, the twelve artifacts and hard mode of each slot
+= 게임 화면: 슬롯별 에너지, 미사일, 파워 폭탄, 에너지 탱크, 빔, 바이저, 슈트 등의 장비, 유물 12개, 하드 모드
+
+Game screen: lives, the stored items and the Star Coins of each slot, those of New Super Luigi U included
+= 게임 화면: 슬롯별 목숨, 보관 아이템, 스타 코인 (New Super Luigi U 포함)
+
+Game screen: score, and the lives, coins and power-up of each player, with the Star Coins and exits of all 77 levels
+= 게임 화면: 점수, 각 플레이어의 목숨, 코인, 파워업, 77개 코스의 스타 코인과 골
+
+The memory card file of an emulator, or one save taken from it.
+= 에뮬레이터의 메모리 카드 파일 또는 거기서 꺼낸 세이브 하나입니다.
+
+Super Powers
+= 슈퍼 파워
+
+data0000.bin and the files beside it, taken off the console unlocked.
+= data0000.bin과 옆에 있는 파일들입니다. 본체에서 암호화를 풀고 꺼낸 것이어야 합니다.
+
+Precious Gems
+= 프레셔스 젬
+
+Dragons freed
+= 구한 드래곤
+
+Dragon eggs
+= 드래곤 알
+
+Game screen: lives, the super powers and the crystals of each slot
+= 게임 화면: 슬롯별 목숨, 슈퍼 파워, 크리스털
+
+Game screen: the gems, freed dragons and dragon eggs of every level
+= 게임 화면: 스테이지별 보석, 구한 드래곤, 드래곤 알
+
+Game screen: Precious Gems and the volumes
+= 게임 화면: 프레셔스 젬과 음량
+
+The Vita3K emulator's folder, or the save taken off the console unlocked with VitaShell
+= Vita3K 에뮬레이터 폴더 또는 VitaShell로 암호화를 풀고 본체에서 꺼낸 세이브
+
+Hang time
+= 체공 시간
+
+The PlayStation 2 save with the options and the pros. Hidden skaters are listed too.
+= 옵션과 프로 선수가 담긴 PlayStation 2 세이브입니다. 숨겨진 스케이터도 목록에 나옵니다.
+
+Game screen: the nine stats and stat points of every skater, hidden ones included
+= 게임 화면: 숨겨진 캐릭터를 포함한 모든 스케이터의 능력치 9개와 능력치 포인트
+
+Left to spend
+= 남은 양
+
+Game screen: the level of all nine characters, their experience and what they have left to spend
+= 게임 화면: 캐릭터 아홉 명의 레벨, 경험치와 아직 쓰지 않은 경험치
+
+Game screen: the Force points earned so far
+= 게임 화면: 지금까지 얻은 포스 포인트
+
+Game screen: the rank and how much of the game is finished
+= 게임 화면: 랭크와 게임 진행률
+
+<Steam id>.sav from %LOCALAPPDATA%\\Hatred\\Saved\\SaveGames. The survival score and perks. Close the game first.
+= %LOCALAPPDATA%\Hatred\Saved\SaveGames의 <Steam id>.sav. 생존 점수와 특전. 먼저 게임을 종료하세요.
+
+A .json file from %APPDATA%\\Promotion Software GmbH\\EMERGENCY 5\\local\\campaign, also used by Emergency 2016, 2017 and 20. The score of the saved mission. Close the game first.
+= %APPDATA%\Promotion Software GmbH\EMERGENCY 5\local\campaign의 .json 파일이며 Emergency 2016, 2017, 20도 사용합니다. 저장된 임무의 점수. 먼저 게임을 종료하세요.
+
+Autocracy
+= 전제주의
+
+Brawler slots
+= 전사 칸
+
+Bureaucracy
+= 관료주의
+
+Game screen for Emergency 5, 2016, 2017 and 20: the score of a saved mission
+= Emergency 5, 2016, 2017, 20용 게임 화면: 저장된 임무의 점수
+
+Game screen: bureaucracy, autocracy, independence and humanism
+= 게임 화면: 관료주의, 전제주의, 독립, 인본주의
+
+Game screen: experience, orbs, depth, deaths and time played of each profile
+= 게임 화면: 각 프로필의 경험치, 오브, 깊이, 사망 수, 플레이 시간
+
+Game screen: kills, deaths, best combo and play time
+= 게임 화면: 처치, 사망, 최고 콤보, 플레이 시간
+
+Game screen: player level, games played, MVP awards and brawler slots
+= 게임 화면: 플레이어 레벨, 플레이한 경기, MVP 수상, 전사 칸
+
+Game screen: seeds
+= 게임 화면: 씨앗
+
+Game screen: souls and the times the game was finished
+= 게임 화면: 영혼과 게임을 끝낸 횟수
+
+Game screen: the difficulty of each slot and the best score, grade and time of every level
+= 게임 화면: 각 슬롯의 난이도와 모든 레벨의 최고 점수, 등급, 시간
+
+Game screen: the score of every finished mission of Emergency 3 and Emergency 4
+= 게임 화면: Emergency 3와 Emergency 4에서 끝낸 모든 임무의 점수
+
+Game screen: the survival score and the two survival perks
+= 게임 화면: 생존 점수와 두 가지 생존 특전
+
+Game screen: the veterancy of the squads kept between campaign missions
+= 게임 화면: 캠페인 임무 사이에 유지되는 분대의 숙련도
+
+Humanism
+= 인본주의
+
+Independence
+= 독립
+
+Knight
+= 기사
+
+MVP awards
+= MVP 수상
+
+Max depth
+= 최대 깊이
+
+Perk 1
+= 특전 1
+
+Perk 2
+= 특전 2
+
+RuinerSaveSlot.sav from %LOCALAPPDATA%\\Ruiner\\Saved\\SaveGames. Kills, deaths and combos. Close the game first.
+= %LOCALAPPDATA%\Ruiner\Saved\SaveGames의 RuinerSaveSlot.sav. 처치, 사망, 콤보. 먼저 게임을 종료하세요.
+
+SaveSlot_<n>.sav from %LOCALAPPDATA%\\Gigantosaurus\\Saved\\SaveGames. Seeds. Close the game first.
+= %LOCALAPPDATA%\Gigantosaurus\Saved\SaveGames의 SaveSlot_<n>.sav. 씨앗. 먼저 게임을 종료하세요.
+
+The SaveData file of the game. Player level, games played and MVP awards. Close the game first.
+= 게임의 SaveData 파일. 플레이어 레벨, 플레이한 경기, MVP 수상. 먼저 게임을 종료하세요.
+
+The game's save folder
+= 게임의 저장 폴더
+
+The savegames file from %USERPROFILE%\\AppData\\LocalLow\\SixthVowel\\ElementSpace. Your standing in the four values. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\SixthVowel\ElementSpace의 savegames 파일. 네 가지 값의 현재 위치. 먼저 게임을 종료하세요.
+
+campaignprogress.xml from the Data\\Save folder of the game. The score of every finished mission in Emergency 3 and Emergency 4. Close the game first.
+= 게임의 Data\Save 폴더에 있는 campaignprogress.xml. Emergency 3와 Emergency 4에서 끝낸 모든 임무의 점수. 먼저 게임을 종료하세요.
+
+darkstar_<n>.sav from %LOCALAPPDATA%\\blackstar_uproject\\Saved\\SaveGames. Souls and the times the game was finished. Close the game first.
+= %LOCALAPPDATA%\blackstar_uproject\Saved\SaveGames의 darkstar_<n>.sav. 영혼과 게임을 끝낸 횟수. 먼저 게임을 종료하세요.
+
+gamesave from Steam\\userdata\\<your id>\\1244950\\remote. The difficulty of each slot and the best score, grade and time of every level. Close the game first.
+= Steam\userdata\<your id>\1244950\remote의 gamesave. 각 슬롯의 난이도와 모든 레벨의 최고 점수, 등급, 시간. 먼저 게임을 종료하세요.
+
+persistent_squads.lua from Documents\\My Games\\Company of Heroes\\Savegames. The veterancy of the squads you keep between campaign missions. Close the game first.
+= Documents\My Games\Company of Heroes\Savegames의 persistent_squads.lua. 캠페인 임무 사이에 유지되는 분대의 숙련도. 먼저 게임을 종료하세요.
+
+session.xml from Documents\\My Games\\SteamWorld Dig. Experience, orbs, depth, deaths and time played of each profile. Close the game first.
+= Documents\My Games\SteamWorld Dig의 session.xml. 각 프로필의 경험치, 오브, 깊이, 사망 수, 플레이 시간. 먼저 게임을 종료하세요.
+
+Veterancy
+= 숙련도
+
+Squad 1
+= 분대 1
+
+Squad 2
+= 분대 2
+
+Squad 3
+= 분대 3
+
 1.save (one file per slot) from Ubisoft Game Launcher\\savegames\\<account>\\4. Florins, and the smoke bombs, throwing knives, poison and bullets Ezio carries. Close the game first.
 = Ubisoft Game Launcher\\savegames\\<account>\\4의 1.save(슬롯마다 파일 하나). 플로린과 에지오가 가진 연막탄, 투척용 칼, 독, 총알. 먼저 게임을 종료하세요.
 

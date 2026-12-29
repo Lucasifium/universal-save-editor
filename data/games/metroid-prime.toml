@@ -1,0 +1,21 @@
+name = "Metroid Prime"
+tab = "Samus"
+accent = [230, 120, 40]
+kind = "Metroid Prime save"
+markers = []
+subtitle = "The .gci file of a memory card."
+
+[[tables]]
+title = "Status"
+path = "/Status"
+cols = [["Slot 1", "/Slot 1"], ["Slot 2", "/Slot 2"], ["Slot 3", "/Slot 3"]]
+
+[[tables]]
+title = "Equipment"
+path = "/Equipment"
+cols = [["Slot 1", "/Slot 1"], ["Slot 2", "/Slot 2"], ["Slot 3", "/Slot 3"]]
+
+[[tables]]
+title = "Artifacts"
+path = "/Artifacts"
+cols = [["Slot 1", "/Slot 1"], ["Slot 2", "/Slot 2"], ["Slot 3", "/Slot 3"]]
