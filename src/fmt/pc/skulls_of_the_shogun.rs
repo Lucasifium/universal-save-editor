@@ -32,8 +32,8 @@ fn levels(d: &[u8]) -> Vec<usize> {
 
 /// Where the three gold skulls of the level at `open` are.
 fn skulls(d: &[u8], open: usize) -> Option<Vec<usize>> {
-    let from = open + memchr::memmem::find(d.get(open..open + 200)?, b"\x0Cm_goldSkulls")?;
-    let first = from + memchr::memmem::find(d.get(from..from + 200)?, &[0, 1, SKULLS as u8, 6, 0, 0, 1])? + 7;
+    let from = open + memchr::memmem::find(d.get(open..d.len().min(open + 200))?, b"\x0Cm_goldSkulls")?;
+    let first = from + memchr::memmem::find(d.get(from..d.len().min(from + 200))?, &[0, 1, SKULLS as u8, 6, 0, 0, 1])? + 7;
     let at: Vec<usize> = (0..SKULLS).map(|i| first + 5 * i).collect();
     let marked = |at: usize| d.get(at - 4..at) == Some(&[6, 0, 0, 1]) && d.get(at).is_some_and(|b| *b < 2);
     at.iter().all(|at| marked(*at)).then_some(at)
@@ -70,7 +70,6 @@ mod tests {
                 d.extend([6, 0, 0, 1, s]);
             }
         }
-        d.extend([0; 200]);
         d
     }
 

@@ -100,7 +100,10 @@ fn read(d: &[u8]) -> Option<Profile<'_>> {
     while w.at < d.len() {
         let from = w.at;
         match w.varint()? {
-            0x0A if from == 0 => p.name = w.net_text()?,
+            0x0A if from == 0 => {
+                p.name = w.net_text()?;
+                p.end = w.at;
+            }
             0x22 => {
                 let n = usize::try_from(w.varint()?).ok()?;
                 let end = w.at.checked_add(n)?;
@@ -157,9 +160,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let has = |code: &str| p.open.iter().any(|(c, _)| *c == code);
     let mut b = Builder::new(d);
     b.info(&["Profile", tx("Name")], p.name);
+    // The god of the last game stays open, or the first one if there was no game yet.
+    let kept = p.god.or_else(|| p.open.iter().find_map(|(code, _)| code.strip_prefix(GOD)));
     for god in GODS {
-        // The god of the last game stays open.
-        if p.god == Some(god) {
+        if kept == Some(god) {
             b.info(&["Gods", &name(god), tx("Unlocked")], true);
             continue;
         }
@@ -190,6 +194,18 @@ mod tests {
         assert!(doc.editable.get("/Gods/Lada/Unlocked").is_none());
         let out = doc.to_bytes().unwrap();
         assert_eq!(out, b"\x0a\x05Guest\x10\x05\x22\x0a\x0a\x08GOD-LADA\x22\x0a\x0a\x08GOD-HORZ\x2a\x08GOD-LADA\x30\x05\x40\x00\x40\x01");
+    }
+
+    #[test]
+    fn a_god_stays_and_the_name_comes_first() {
+        let d = b"\x0a\x05Guest\x10\x05\x22\x0a\x0a\x08GOD-LADA";
+        let mut doc = parse(d).unwrap();
+        assert!(doc.editable.get("/Gods/Lada/Unlocked").is_none());
+        doc.set("/Gods/Horz/Unlocked", true.into()).unwrap();
+        assert!(looks(&doc.to_bytes().unwrap()));
+        let mut bare = b"\x0a\x05Guest\x10\x05".to_vec();
+        post(&mut bare, &[("GOD-LADA".into(), "true".into())]).unwrap();
+        assert_eq!(read(&bare).unwrap().name, "Guest");
     }
 
     #[test]
