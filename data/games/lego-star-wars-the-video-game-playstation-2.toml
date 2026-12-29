@@ -1,0 +1,14 @@
+name = "LEGO Star Wars: The Video Game (PlayStation 2)"
+tab = "Studs"
+accent = [200, 160, 30]
+kind = "LEGO Star Wars: The Video Game save"
+markers = ["/General/Studs"]
+subtitle = "The memory card file of an emulator, or one save taken from it."
+tiles = [
+    ["Studs", "/General/Studs"],
+]
+
+[[lists]]
+title = "Minikits found in each chapter"
+path = "/Minikits"
+shape = "map"
