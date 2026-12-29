@@ -11,10 +11,10 @@ pub const QUAKE4: &str = "Quake 4 save";
 pub const PREY: &str = "Prey (2006) save";
 
 /// The ammunition's place in the inventory, its name and the most the game lets you carry.
-type Ammo = &'static [(usize, &'static str, i64)];
+pub(super) type Ammo = &'static [(usize, &'static str, i64)];
 type Weapons = &'static [(u32, &'static str)];
 
-const DOOM3_AMMO: Ammo = &[
+pub(super) const DOOM3_AMMO: Ammo = &[
     (2, "Pistol rounds", 360),
     (1, "Shells", 320),
     (8, "Machine gun rounds", 600),

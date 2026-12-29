@@ -58388,9 +58388,6 @@ A saveg file from the savegame folder. Shields, energy, weapons and ammo. Close 
 
 # Duke Nukem 3D
 
-A GAME file of the Atomic Edition. Health, armor, ammo, weapons and items. Close the game first.
-= Atomic Edition'ın bir GAME dosyası. Sağlık, zırh, mühimmat, silahlar ve eşyalar. Önce oyunu kapat.
-
 # Redneck Rampage
 
 A GAME file from the game folder. Health, ammo, weapons and items. Close the game first.
@@ -82027,9 +82024,6 @@ Talents bought
 Darkness guns
 = Karanlık silahları
 
-Game screen: essence to spend. Talents and ammo are shown
-= Oyun ekranı: harcanabilir öz. Yetenekler ve cephane gösterilir
-
 # src/fmt/pc/blood_knights.rs
 
 autosave0.sav and its neighbours from Documents\\BloodKnights\\save. Your gold. Close the game first.
@@ -82130,7 +82124,6 @@ High scores 10
 Game screen: the scores in all ten high score tables
 = Oyun ekranı: on yüksek skor tablosunun tümündeki skorlar
 
-
 Matchsticks
 = Kibritler
 
@@ -82169,3 +82162,129 @@ Horse {0}
 
 Officer {0}
 = Subay {0}
+
+Game screen: essence to spend and relics. Talents and ammo are shown
+= Oyun ekranı: harcanabilir öz ve kalıntılar. Yetenekler ve cephane gösterilir
+
+campaign.mlk. The money of every save slot. Close the game first.
+= campaign.mlk. Her kayıt yuvasının parası. Önce oyunu kapat.
+
+The files named with 32 letters and digits. Experience and the count of every item, listed by the game's own item numbers. Close the game first.
+= Adı 32 harf ve rakamdan oluşan dosyalar. Deneyim ve oyunun kendi numaralarıyla listelenen her eşyanın sayısı. Önce oyunu kapat.
+
+save0.rsf to save9.rsf and the checkpoint files. Health, armor, cash, weapon upgrades and ammo. Weapons are listed by the game's own numbers. Restarting a level goes back to what you had when it began. Close the game first.
+= save0.rsf ile save9.rsf arası ve kontrol noktası dosyaları. Sağlık, zırh, nakit, silah yükseltmeleri ve mühimmat. Silahlar oyunun kendi numaralarıyla listelenir. Bölümü yeniden başlatmak, başındaki duruma döndürür. Önce oyunu kapat.
+
+FMF2_Save.sav in the folder of a save slot. Ammo, the flashlight, and the abilities and perks of the Dark Tome that are unlocked. Close the game first.
+= Bir kayıt yuvasının klasöründeki FMF2_Save.sav. Mühimmat, el feneri ve Dark Tome'un açılmış yetenekleri ile avantajları. Önce oyunu kapat.
+
+gamedata.save in the folder of a saved game (Doom 3, Resurrection of Evil or The Lost Mission). Armor, ammo and weapons. Close the game first.
+= Kayıtlı bir oyunun klasöründeki gamedata.save (Doom 3, Resurrection of Evil veya The Lost Mission). Zırh, mühimmat ve silahlar. Önce oyunu kapat.
+
+A .sav file of the 1999 game, its Gold Edition or Classic 2000. Health, armor, weapons with their ammo, and the saves you have left in the level. Close the game first.
+= 1999 oyununun, Gold Edition'ın veya Classic 2000'in bir .sav dosyası. Sağlık, zırh, mühimmatıyla silahlar ve bölümde kalan kayıt hakkı. Önce oyunu kapat.
+
+Prize tokens
+= Ödül jetonları
+
+Upgrade schematics
+= Yükseltme şemaları
+
+In reserve
+= Yedekte
+
+Dark Tome tokens
+= Dark Tome jetonları
+
+Weapon tokens
+= Silah jetonları
+
+Dark Tome abilities
+= Dark Tome yetenekleri
+
+Dark Tome perks
+= Dark Tome avantajları
+
+Field charge
+= Alan şarjı
+
+Predator
+= Predator
+
+Alien
+= Alien
+
+Smartgun
+= Smartgun
+
+Energy pistol
+= Enerji tabancası
+
+Speargun
+= Zıpkın tüfeği
+
+Shoulder cannon
+= Omuz topu
+
+Disc
+= Disk
+
+Medicomp
+= Medicomp
+
+Double-barreled shotgun
+= Çift namlulu av tüfeği
+
+Chaingun
+= Zincirli makineli
+
+Exotic ammo
+= Egzotik mühimmat
+
+Game screen: health, armor, weapons with their ammo, and the saves left in the level
+= Oyun ekranı: sağlık, zırh, mühimmatıyla silahlar ve bölümde kalan kayıt hakkı
+
+Game screen: the money of every save slot
+= Oyun ekranı: her kayıt yuvasının parası
+
+Game screen: ammo, the flashlight, and the abilities and perks of the Dark Tome
+= Oyun ekranı: mühimmat, el feneri ve Dark Tome'un yetenekleri ile avantajları
+
+Game screen: experience and the count of every item
+= Oyun ekranı: deneyim ve her eşyanın sayısı
+
+Game screen: health, armor, cash, weapon upgrades and ammo
+= Oyun ekranı: sağlık, zırh, nakit, silah yükseltmeleri ve mühimmat
+
+the game's own save folder
+= oyunun kendi kayıt klasörü
+
+files named with 32 letters and digits
+= adı 32 harf ve rakamdan oluşan dosyalar
+
+BFG 9000
+= BFG 9000
+
+Savegame1.save to Savegame9.save. The difficulty. Story flags, characters, rooms and objects are in the Tree under the game's own names. Close the game first.
+= Savegame1.save ile Savegame9.save arası. Zorluk. Hikâye işaretleri, karakterler, odalar ve nesneler oyunun kendi adlarıyla Ağaç'tadır. Önce oyunu kapat.
+
+Difficulty (0 Hard, 1 Casual)
+= Zorluk (0 zor, 1 kolay)
+
+Game screen: the difficulty. Every story flag, character, room and object opens by name in the Tree
+= Oyun ekranı: zorluk. Her hikâye işareti, karakter, oda ve nesne Ağaç'ta adıyla açılır
+
+<name>.gk3 from the game folder. The score, who has each item, and the events that have given their points. Close the game first.
+= Oyun klasöründeki <name>.gk3. Puan, her eşyanın kimde olduğu ve puanını vermiş olaylar. Önce oyunu kapat.
+
+Who has it
+= Kimde
+
+Not found
+= Bulunmadı
+
+Game screen: score, who has each item, and the events that gave points
+= Oyun ekranı: puan, her eşyanın kimde olduğu ve puan veren olaylar
+
+save<NNN>.dsv from the game's own save folder. Items, and the state of the story under the names the game uses. Close the game first.
+= Oyunun kendi kayıt klasöründeki save<NNN>.dsv. Eşyalar ve oyunun kullandığı adlarla hikâyenin durumu. Önce oyunu kapat.

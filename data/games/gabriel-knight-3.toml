@@ -1,0 +1,20 @@
+name = "Gabriel Knight 3: Blood of the Sacred, Blood of the Damned"
+tab = "Inventory"
+accent = [150, 60, 50]
+kind = "Gabriel Knight 3 save"
+markers = ["/Score"]
+subtitle = '<name>.gk3 from the game folder. The score, who has each item, and the events that have given their points. Close the game first.'
+
+[[sections]]
+title = "Progress"
+rows = [["Score", "/Score"]]
+
+[[tables]]
+title = "Items"
+path = "/Inventory"
+cols = [["Who has it", "/Who has it"]]
+
+[[tables]]
+title = "Points"
+path = "/Points"
+cols = [["Received", "/Received"]]

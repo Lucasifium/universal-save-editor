@@ -58392,9 +58392,6 @@ A saveg file from the savegame folder. Shields, energy, weapons and ammo. Close 
 
 # Duke Nukem 3D
 
-A GAME file of the Atomic Edition. Health, armor, ammo, weapons and items. Close the game first.
-= Atomic Edition の GAME ファイル。体力、アーマー、弾薬、武器、アイテム。先にゲームを閉じてください。
-
 # Redneck Rampage
 
 A GAME file from the game folder. Health, ammo, weapons and items. Close the game first.
@@ -82031,9 +82028,6 @@ Talents bought
 Darkness guns
 = ダークネスガン
 
-Game screen: essence to spend. Talents and ammo are shown
-= ゲーム画面: 使えるエッセンス。タレントと弾薬は表示のみ
-
 # src/fmt/pc/blood_knights.rs
 
 autosave0.sav and its neighbours from Documents\\BloodKnights\\save. Your gold. Close the game first.
@@ -82134,7 +82128,6 @@ High scores 10
 Game screen: the scores in all ten high score tables
 = ゲーム画面:全10種類のハイスコア表のスコア
 
-
 Matchsticks
 = マッチ
 
@@ -82173,3 +82166,129 @@ Horse {0}
 
 Officer {0}
 = 武将{0}
+
+Game screen: essence to spend and relics. Talents and ammo are shown
+= ゲーム画面: 使えるエッセンスとレリック。タレントと弾薬は表示のみ
+
+campaign.mlk. The money of every save slot. Close the game first.
+= campaign.mlk。すべてのセーブスロットの所持金。先にゲームを閉じてください。
+
+The files named with 32 letters and digits. Experience and the count of every item, listed by the game's own item numbers. Close the game first.
+= 32 文字の英数字の名前が付いたファイル。経験値と、ゲーム内の番号で並ぶ各アイテムの数。先にゲームを閉じてください。
+
+save0.rsf to save9.rsf and the checkpoint files. Health, armor, cash, weapon upgrades and ammo. Weapons are listed by the game's own numbers. Restarting a level goes back to what you had when it began. Close the game first.
+= save0.rsf から save9.rsf とチェックポイントのファイル。体力、アーマー、現金、武器の強化、弾薬。武器はゲーム内の番号で並びます。レベルをやり直すと、開始時の持ち物に戻ります。先にゲームを閉じてください。
+
+FMF2_Save.sav in the folder of a save slot. Ammo, the flashlight, and the abilities and perks of the Dark Tome that are unlocked. Close the game first.
+= セーブスロットのフォルダーにある FMF2_Save.sav。弾薬、懐中電灯、Dark Tome で解放済みのアビリティとパーク。先にゲームを閉じてください。
+
+gamedata.save in the folder of a saved game (Doom 3, Resurrection of Evil or The Lost Mission). Armor, ammo and weapons. Close the game first.
+= セーブデータのフォルダーにある gamedata.save（Doom 3、Resurrection of Evil、The Lost Mission）。アーマー、弾薬、武器。先にゲームを閉じてください。
+
+A .sav file of the 1999 game, its Gold Edition or Classic 2000. Health, armor, weapons with their ammo, and the saves you have left in the level. Close the game first.
+= 1999 年版、Gold Edition、Classic 2000 の .sav ファイル。体力、アーマー、武器とその弾薬、レベル内の残りセーブ回数。先にゲームを閉じてください。
+
+Prize tokens
+= 景品トークン
+
+Upgrade schematics
+= 強化用の設計図
+
+In reserve
+= 予備
+
+Dark Tome tokens
+= Dark Tome のトークン
+
+Weapon tokens
+= 武器トークン
+
+Dark Tome abilities
+= Dark Tome のアビリティ
+
+Dark Tome perks
+= Dark Tome のパーク
+
+Field charge
+= フィールドチャージ
+
+Predator
+= プレデター
+
+Alien
+= エイリアン
+
+Smartgun
+= スマートガン
+
+Energy pistol
+= エネルギーピストル
+
+Speargun
+= スピアガン
+
+Shoulder cannon
+= ショルダーキャノン
+
+Disc
+= ディスク
+
+Medicomp
+= メディコンプ
+
+Double-barreled shotgun
+= ダブルバレルショットガン
+
+Chaingun
+= チェーンガン
+
+Exotic ammo
+= エキゾチック弾
+
+Game screen: health, armor, weapons with their ammo, and the saves left in the level
+= ゲーム画面: 体力、アーマー、武器とその弾薬、レベル内の残りセーブ回数
+
+Game screen: the money of every save slot
+= ゲーム画面: すべてのセーブスロットの所持金
+
+Game screen: ammo, the flashlight, and the abilities and perks of the Dark Tome
+= ゲーム画面: 弾薬、懐中電灯、Dark Tome のアビリティとパーク
+
+Game screen: experience and the count of every item
+= ゲーム画面: 経験値と各アイテムの数
+
+Game screen: health, armor, cash, weapon upgrades and ammo
+= ゲーム画面: 体力、アーマー、現金、武器の強化、弾薬
+
+the game's own save folder
+= ゲームのセーブフォルダー
+
+files named with 32 letters and digits
+= 32 文字の英数字の名前が付いたファイル
+
+BFG 9000
+= BFG 9000
+
+Savegame1.save to Savegame9.save. The difficulty. Story flags, characters, rooms and objects are in the Tree under the game's own names. Close the game first.
+= Savegame1.save から Savegame9.save。難易度。ストーリーフラグ、キャラクター、部屋、オブジェクトはゲーム内の名前でツリーにあります。先にゲームを閉じてください。
+
+Difficulty (0 Hard, 1 Casual)
+= 難易度（0 ハード、1 カジュアル）
+
+Game screen: the difficulty. Every story flag, character, room and object opens by name in the Tree
+= ゲーム画面: 難易度。ストーリーフラグ、キャラクター、部屋、オブジェクトはツリーで名前付きで開きます
+
+<name>.gk3 from the game folder. The score, who has each item, and the events that have given their points. Close the game first.
+= ゲームフォルダーの <name>.gk3。スコア、各アイテムの持ち主、得点済みの出来事。先にゲームを閉じてください。
+
+Who has it
+= 持ち主
+
+Not found
+= 未発見
+
+Game screen: score, who has each item, and the events that gave points
+= ゲーム画面: スコア、各アイテムの持ち主、得点になった出来事
+
+save<NNN>.dsv from the game's own save folder. Items, and the state of the story under the names the game uses. Close the game first.
+= ゲームのセーブフォルダーにある save<NNN>.dsv。アイテムと、ゲーム内部の名前で並ぶ物語の状態。先にゲームを閉じてください。
