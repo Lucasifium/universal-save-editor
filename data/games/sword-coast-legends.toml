@@ -1,0 +1,54 @@
+name = "Sword Coast Legends"
+tab = "Hero"
+accent = [170, 60, 60]
+markers = ["/PlayerData/Inventory/GoldAmount", "/PlayerData/MainPlayer/XP"]
+subtitle = '''slot0_<number> in Steam\userdata\<account>\325600\remote. Close the game first.'''
+tiles = [
+    ["Gold", "/PlayerData/Inventory/GoldAmount"],
+]
+
+[[sections]]
+title = "Hero"
+rows = [
+    ["Name", "/PlayerData/MainPlayer/mCustomCreatedData/Name"],
+    ["Experience", "/PlayerData/MainPlayer/XP"],
+    ["Health", "/PlayerData/MainPlayer/mHealth"],
+]
+
+[[sections]]
+title = "Attributes"
+rows = [
+    ["Strength", "/PlayerData/MainPlayer/Stats/AbilityScores/0/BaseValue"],
+    ["Dexterity", "/PlayerData/MainPlayer/Stats/AbilityScores/1/BaseValue"],
+    ["Constitution", "/PlayerData/MainPlayer/Stats/AbilityScores/2/BaseValue"],
+    ["Intelligence", "/PlayerData/MainPlayer/Stats/AbilityScores/3/BaseValue"],
+    ["Wisdom", "/PlayerData/MainPlayer/Stats/AbilityScores/4/BaseValue"],
+    ["Charisma", "/PlayerData/MainPlayer/Stats/AbilityScores/5/BaseValue"],
+]
+
+[[tables]]
+title = "Companions"
+path = "/PlayerData"
+name = []
+cols = [
+    ["Experience", "/XP"],
+    ["Health", "/mHealth"],
+    ["Strength", "/Stats/AbilityScores/0/BaseValue"],
+    ["Dexterity", "/Stats/AbilityScores/1/BaseValue"],
+    ["Constitution", "/Stats/AbilityScores/2/BaseValue"],
+    ["Intelligence", "/Stats/AbilityScores/3/BaseValue"],
+    ["Wisdom", "/Stats/AbilityScores/4/BaseValue"],
+    ["Charisma", "/Stats/AbilityScores/5/BaseValue"],
+]
+only = ["Belamy", "Illydia", "Larethar", "Hommet", "Jarhild", "Bryn", "Dalanir", "Javen", "Izhkin"]
+names = [
+    ["companion_belamy", "Belamy"],
+    ["companion_illydia", "Illydia"],
+    ["companion_larethar", "Larethar"],
+    ["companion_hommet", "Hommet"],
+    ["companion_jarhild", "Jarhild"],
+    ["companion_bryn", "Bryn"],
+    ["companion_dalanir", "Dalanir"],
+    ["companion_javen", "Javen"],
+    ["companion_izhkin", "Izhkin"],
+]

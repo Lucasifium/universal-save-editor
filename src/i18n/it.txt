@@ -76903,3 +76903,54 @@ Game screen: money and items
 
 Game screen: toilet paper and premium coins
 = Schermata di gioco: carta igienica e monete premium
+
+Game screen: the player's name, the campaign difficulty, and the best score and number of plays of every mission
+= Schermata di gioco: il nome del giocatore, la difficoltà della campagna, il punteggio migliore e il numero di partite di ogni missione
+
+Game screen: money, the driver's name, and the scores of every event
+= Schermata di gioco: denaro, nome del pilota e punteggi di ogni evento
+
+Game screen: gold, and the experience, health and attributes of the hero and every companion
+= Schermata di gioco: oro, ed esperienza, salute e attributi dell'eroe e di ogni compagno
+
+Game screen: money, items, and every character's health and magic
+= Schermata di gioco: denaro, oggetti, e salute e magia di ogni personaggio
+
+The player file in Documents\\Battlestations-Pacific\\save. IJN missions are the Japanese campaign, USN missions the American one. Close the game first.
+= Il file player in Documents\\Battlestations-Pacific\\save. Le missioni IJN sono la campagna giapponese, le USN quella americana. Chiudi prima il gioco.
+
+0000000N.prfl in Documents\\My Games\\Clutch\\profiles. Close the game first.
+= 0000000N.prfl in Documents\\My Games\\Clutch\\profiles. Chiudi prima il gioco.
+
+slot0_<number> in Steam\\userdata\\<account>\\325600\\remote. Close the game first.
+= slot0_<number> in Steam\\userdata\\<account>\\325600\\remote. Chiudi prima il gioco.
+
+saveNN.pak in the game's save folder. The money and items of the party you are playing, and everyone's health and magic. Close the game first.
+= saveNN.pak nella cartella dei salvataggi del gioco. Il denaro e gli oggetti del gruppo con cui giochi, e la salute e la magia di tutti. Chiudi prima il gioco.
+
+Judgment
+= Giudizio
+
+Other parties
+= Altri gruppi
+
+party {0}
+= gruppo {0}
+
+Facility materials
+= Materiali per strutture
+
+Weapon materials
+= Materiali per armi
+
+Weapon compatibility
+= Compatibilità con le armi
+
+Dive
+= Tuffo
+
+Shadow Sprint
+= Scatto d'ombra
+
+save.dat in Documents\\TecmoKoei\\Dynasty Warriors 8\\Savedata. Close the game first.
+= save.dat in Documents\\TecmoKoei\\Dynasty Warriors 8\\Savedata. Chiudi prima il gioco.

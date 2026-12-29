@@ -76867,3 +76867,54 @@ Game screen: money and items
 
 Game screen: toilet paper and premium coins
 = 게임 화면: 화장지와 프리미엄 코인
+
+Game screen: the player's name, the campaign difficulty, and the best score and number of plays of every mission
+= 게임 화면: 플레이어 이름, 캠페인 난이도, 각 임무의 최고 점수와 플레이 횟수
+
+Game screen: money, the driver's name, and the scores of every event
+= 게임 화면: 돈, 운전자 이름, 각 이벤트의 점수
+
+Game screen: gold, and the experience, health and attributes of the hero and every companion
+= 게임 화면: 골드, 영웅과 모든 동료의 경험치, 체력, 능력치
+
+Game screen: money, items, and every character's health and magic
+= 게임 화면: 돈, 아이템, 각 캐릭터의 체력과 마력
+
+The player file in Documents\\Battlestations-Pacific\\save. IJN missions are the Japanese campaign, USN missions the American one. Close the game first.
+= Documents\\Battlestations-Pacific\\save에 있는 player 파일. IJN 임무는 일본 캠페인, USN 임무는 미국 캠페인입니다. 먼저 게임을 종료하세요.
+
+0000000N.prfl in Documents\\My Games\\Clutch\\profiles. Close the game first.
+= Documents\\My Games\\Clutch\\profiles에 있는 0000000N.prfl. 먼저 게임을 종료하세요.
+
+slot0_<number> in Steam\\userdata\\<account>\\325600\\remote. Close the game first.
+= Steam\\userdata\\<account>\\325600\\remote에 있는 slot0_<number>. 먼저 게임을 종료하세요.
+
+saveNN.pak in the game's save folder. The money and items of the party you are playing, and everyone's health and magic. Close the game first.
+= 게임의 세이브 폴더에 있는 saveNN.pak. 플레이 중인 파티의 돈과 아이템, 모두의 체력과 마력을 바꿉니다. 먼저 게임을 종료하세요.
+
+Judgment
+= 판단력
+
+Other parties
+= 다른 파티
+
+party {0}
+= 파티 {0}
+
+Facility materials
+= 시설 재료
+
+Weapon materials
+= 무기 재료
+
+Weapon compatibility
+= 무기 적성
+
+Dive
+= 다이브
+
+Shadow Sprint
+= 섀도 스프린트
+
+save.dat in Documents\\TecmoKoei\\Dynasty Warriors 8\\Savedata. Close the game first.
+= Documents\\TecmoKoei\\Dynasty Warriors 8\\Savedata에 있는 save.dat. 먼저 게임을 종료하세요.

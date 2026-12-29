@@ -2018,6 +2018,10 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | while True: learn() | *Coder*: money, the week and day, and the servers, views and action points of your startup. |
 | Wild West Supermarket Simulator | *Store*: the money of your store, from `save_1.dat`. |
 | Wildcat Gun Machine | *Run*: money, lives, health, armor, ammo, speed and unlocked dash, grenades and special weapons. |
+| Battlestations: Pacific | *Campaign*: your name, the difficulty, and the best score and number of plays of every mission. The `player` file |
+| Clutch | *Profile*: money, your name, and your best scores. The `.prfl` file of the profile |
+| Sword Coast Legends | *Hero*: gold, and the experience, health and attributes of the hero and each companion. The `slot0_` file |
+| Wind Fantasy 2 aLIVE | *Party*: money, items, and each character's health and magic. The `.pak` save files |
 | Wind Fantasy 3 | *Party*: money, each character's level, experience, job level, attributes and unspent points, and how many of each item and gem you have. The `UnfixedData` files |
 | Windbound | *Kara*: sea shards. |
 | Wing Commander: Privateer | *Player*: credits and what seven groups think of you, with kills shown |
