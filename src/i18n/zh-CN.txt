@@ -80721,3 +80721,63 @@ systemData (title id 01007AD00013E000)
 
 wiiking2.sav (title id 01002DA013484000)
 = wiiking2.sav（title id 01002DA013484000）
+
+.300 rifle rounds
+= .300步枪弹
+
+A .dsc file from the game's Save folder. The ammo you carry. Close the game first.
+= 来自游戏 Save 文件夹的 .dsc 文件。你携带的弹药。请先关闭游戏。
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change Macca, the party's HP, MP and stats, items, and ammo.
+= PlayStation 2 存档，可以在记忆卡中，也可以是单独导出的文件。可以修改：魔货、队伍的HP、MP和属性、物品、弹药。
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change Raidou's HP and MAG, and the HP and MP of his demons.
+= PlayStation 2 存档，可以在记忆卡中，也可以是单独导出的文件。可以修改：雷道的HP和MAG、仲魔的HP和MP。
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change weapons and accessories.
+= PlayStation 2 存档，可以在记忆卡中，也可以是单独导出的文件。可以修改：武器、饰品。
+
+A picture (.jpg) from saveGame\\profile.<name> in the game's folder, with the save inside. Health and ammo. Close the game first.
+= 游戏文件夹内 saveGame\\profile.<name> 中的图片（.jpg），存档就在其中。生命值和弹药。请先关闭游戏。
+
+AK ammo
+= AK弹药
+
+Demons
+= 仲魔
+
+Game screen: Macca, the party's HP, MP and stats, items, and ammo
+= 游戏界面：魔货、队伍的HP、MP和属性、物品、弹药
+
+Game screen: Raidou's HP and MAG, and the HP and MP of his demons
+= 游戏界面：雷道的HP和MAG、仲魔的HP和MP
+
+Game screen: weapons and accessories
+= 游戏界面：武器、饰品
+
+Large health kits
+= 大型急救包
+
+Laser cartridges
+= 激光弹匣
+
+Max MAG
+= 最大MAG
+
+Medium health kits
+= 中型急救包
+
+Raidou
+= 雷道
+
+Rat drones
+= 老鼠无人机
+
+Small health kits
+= 小型急救包
+
+Thunder ammo
+= Thunder弹药
+
+save_<date>.save from TYPHOON\\USERS\\<name>\\SAVES in the game's folder. Health and ammo. Close the game first.
+= 游戏文件夹内 TYPHOON\\USERS\\<name>\\SAVES 中的 save_<date>.save。生命值和弹药。请先关闭游戏。

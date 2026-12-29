@@ -1,0 +1,26 @@
+name = "El Matador"
+tab = "Player"
+accent = [170, 60, 50]
+kind = "El Matador save"
+markers = ["/Save/Level", "/Player/Health"]
+subtitle = '''save_<date>.save from TYPHOON\USERS\<name>\SAVES in the game's folder. Health and ammo. Close the game first.'''
+tiles = [
+    ["Map", "/Save/Level"],
+    ["Health", "/Player/Health"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Health", "/Player/Health"],
+]
+
+[[lists]]
+title = "Ammo"
+path = "/Ammo"
+shape = "map"
+
+[[lists]]
+title = "Loaded rounds"
+path = "/Weapons"
+shape = "map"

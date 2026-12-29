@@ -80721,3 +80721,63 @@ systemData (title id 01007AD00013E000)
 
 wiiking2.sav (title id 01002DA013484000)
 = wiiking2.sav (title id 01002DA013484000)
+
+.300 rifle rounds
+= Винтовочные патроны .300
+
+A .dsc file from the game's Save folder. The ammo you carry. Close the game first.
+= Файл .dsc из папки Save игры. Боеприпасы, которые у вас с собой. Сначала закройте игру.
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change Macca, the party's HP, MP and stats, items, and ammo.
+= Сохранение PlayStation 2 на карте памяти или в отдельном файле. Можно изменить: макка, HP, MP и характеристики отряда, предметы, боеприпасы.
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change Raidou's HP and MAG, and the HP and MP of his demons.
+= Сохранение PlayStation 2 на карте памяти или в отдельном файле. Можно изменить: HP и MAG Райдо, HP и MP его демонов.
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change weapons and accessories.
+= Сохранение PlayStation 2 на карте памяти или в отдельном файле. Можно изменить: оружие, аксессуары.
+
+A picture (.jpg) from saveGame\\profile.<name> in the game's folder, with the save inside. Health and ammo. Close the game first.
+= Картинка (.jpg) из saveGame\\profile.<name> в папке игры, внутри которой лежит сохранение. Здоровье и боеприпасы. Сначала закройте игру.
+
+AK ammo
+= Патроны для АК
+
+Demons
+= Демоны
+
+Game screen: Macca, the party's HP, MP and stats, items, and ammo
+= Экран игры: макка, HP, MP и характеристики отряда, предметы, боеприпасы
+
+Game screen: Raidou's HP and MAG, and the HP and MP of his demons
+= Экран игры: HP и MAG Райдо, HP и MP его демонов
+
+Game screen: weapons and accessories
+= Экран игры: оружие, аксессуары
+
+Large health kits
+= Большие аптечки
+
+Laser cartridges
+= Лазерные картриджи
+
+Max MAG
+= Макс. MAG
+
+Medium health kits
+= Средние аптечки
+
+Raidou
+= Райдо
+
+Rat drones
+= Дроны-крысы
+
+Small health kits
+= Малые аптечки
+
+Thunder ammo
+= Патроны для Thunder
+
+save_<date>.save from TYPHOON\\USERS\\<name>\\SAVES in the game's folder. Health and ammo. Close the game first.
+= save_<date>.save из TYPHOON\\USERS\\<name>\\SAVES в папке игры. Здоровье и боеприпасы. Сначала закройте игру.

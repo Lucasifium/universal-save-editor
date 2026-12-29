@@ -1,0 +1,27 @@
+name = "Collapse"
+tab = "Rodan"
+accent = [120, 130, 90]
+kind = "Collapse save"
+markers = ["/Save/Level", "/Player/Health"]
+subtitle = '''A picture (.jpg) from saveGame\profile.<name> in the game's folder, with the save inside. Health and ammo. Close the game first.'''
+tiles = [
+    ["Level", "/Save/Level"],
+    ["Health", "/Player/Health"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Health", "/Player/Health"],
+    ["Max health", "/Player/Max health"],
+]
+
+[[lists]]
+title = "Ammo"
+path = "/Ammo"
+shape = "map"
+
+[[lists]]
+title = "Items"
+path = "/Items"
+shape = "map"

@@ -1,0 +1,29 @@
+name = "Devil Summoner: Raidou Kuzunoha vs. the Soulless Army (PlayStation 2)"
+tab = "Raidou"
+accent = [130, 60, 90]
+kind = "Raidou Kuzunoha vs. the Soulless Army save"
+markers = ["/Raidou/MAG", "/Raidou/Max HP"]
+subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change Raidou's HP and MAG, and the HP and MP of his demons."
+tiles = [
+    ["Level", "/Raidou/Level"],
+    ["Money", "/Raidou/Money"],
+    ["MAG", "/Raidou/MAG"],
+]
+
+[[sections]]
+title = "Raidou"
+rows = [
+    ["Level", "/Raidou/Level"],
+    ["Experience", "/Raidou/Experience"],
+    ["Money", "/Raidou/Money"],
+    ["MAG", "/Raidou/MAG"],
+    ["Max MAG", "/Raidou/Max MAG"],
+    ["HP", "/Raidou/HP"],
+    ["Max HP", "/Raidou/Max HP"],
+]
+
+[[tables]]
+title = "Demons"
+path = "/Demons"
+name = []
+cols = [["Level", "/Level"], ["Experience", "/Experience"], ["HP", "/HP"], ["Max HP", "/Max HP"], ["MP", "/MP"], ["Max MP", "/Max MP"]]

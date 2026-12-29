@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+- New game: Digital Devil Saga for the PlayStation 2 (Macca, the party's HP, MP and stats, items, and ammo).
+- New game: Digital Devil Saga 2 for the PlayStation 2 (Macca, the party's HP, MP and stats, items, and ammo).
+- New game: Devil Summoner: Raidou Kuzunoha vs. the Soulless Army for the PlayStation 2 (Raidou's HP and MAG, and the HP and MP of his demons).
+- New game: Samurai Western for the PlayStation 2 (weapons and accessories).
+- New game: Collapse (health and ammo).
+- New game: Collapse: The Rage (health and ammo).
+- New game: El Matador (health and ammo).
+- New game: Devastation (ammo).
 - New game: Pokémon Box Ruby & Sapphire (GameCube): every Pokémon in the boxes.
 - New game: Donkey Konga (GameCube) (coins).
 - New game: The Polar Express (GameCube) (coins and lives).
