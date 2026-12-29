@@ -1,0 +1,59 @@
+name = "SurrounDead"
+tab = "Survivor"
+accent = [120, 140, 70]
+kind = "Easy Multi Save player"
+markers = ["/PassiveSkillsComponent/CurrentFitnessLevel", "/TechTreeComponent/SkillPoints"]
+subtitle = '''Player.sav from %LOCALAPPDATA%\SurrounDead\Saved\SaveGames\<slot>. Level, skill points, passive skills and needs. Close the game first.'''
+tiles = [
+    ["Level", "/LevellingComponent/CurrentLevel"],
+    ["Skill points", "/TechTreeComponent/SkillPoints"],
+]
+
+[[sections]]
+title = "Survivor"
+rows = [
+    ["Level", "/LevellingComponent/CurrentLevel"],
+    ["Experience", "/LevellingComponent/CurrentXP"],
+    ["Skill points", "/TechTreeComponent/SkillPoints"],
+]
+
+[[sections]]
+title = "Needs"
+rows = [
+    ["Health", "/Body/MedicalComponent/Health"],
+    ["Stamina", "/Body/StaminaComponent/CurrentStamina"],
+    ["Hunger", "/Body/HungerThirstComponent/CurrentHunger"],
+    ["Thirst", "/Body/HungerThirstComponent/CurrentThirst"],
+    ["Radiation", "/Body/RadiationComponent/CurrentRadiation"],
+    ["Bleeding", "/Body/MedicalComponent/Bleed?"],
+    ["Heavy bleeding", "/Body/MedicalComponent/HeavyBleed?"],
+    ["Broken bone", "/Body/MedicalComponent/BrokenBone?"],
+]
+
+[[sections]]
+title = "Passive skill levels"
+rows = [
+    ["Fitness", "/PassiveSkillsComponent/CurrentFitnessLevel"],
+    ["Strength", "/PassiveSkillsComponent/CurrentStrengthLevel"],
+    ["Toughness", "/PassiveSkillsComponent/CurrentToughessLevel"],
+    ["Sneaking", "/PassiveSkillsComponent/CurrentSneakingLevel"],
+    ["First aid", "/PassiveSkillsComponent/CurrentFirstAidLevel"],
+    ["Marksmanship", "/PassiveSkillsComponent/CurrentMarksmanshipLevel"],
+    ["Reloading", "/PassiveSkillsComponent/CurrentReloadingLevel"],
+    ["Thief", "/PassiveSkillsComponent/CurrentThiefLevel"],
+    ["Fishing", "/PassiveSkillsComponent/CurrentFishingLevel"],
+]
+
+[[sections]]
+title = "Passive skill experience"
+rows = [
+    ["Fitness", "/PassiveSkillsComponent/CurrentFitnessXP"],
+    ["Strength", "/PassiveSkillsComponent/CurrentStrengthXP"],
+    ["Toughness", "/PassiveSkillsComponent/CurrentToughessXP"],
+    ["Sneaking", "/PassiveSkillsComponent/CurrentSneakingXP"],
+    ["First aid", "/PassiveSkillsComponent/CurrentFirstAidXP"],
+    ["Marksmanship", "/PassiveSkillsComponent/CurrentMarksmanshipXP"],
+    ["Reloading", "/PassiveSkillsComponent/CurrentReloadingXP"],
+    ["Thief", "/PassiveSkillsComponent/CurrentThiefXP"],
+    ["Fishing", "/PassiveSkillsComponent/CurrentFishingXP"],
+]

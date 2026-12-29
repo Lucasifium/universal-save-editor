@@ -81,6 +81,7 @@ lzokay-native = "0.1"
 # More wrappers: CBOR documents, Snappy frames and Brotli streams.
 ciborium = "0.2"
 snap = "1"
+brotli-decompressor = "5"
 # Text in the Windows code page of the player's system (Bethesda save headers, shown in the chosen encoding).
 encoding_rs = "0.8"
 # Diablo II characters and shared stashes: the bit-packed item lists, read and written exactly.
