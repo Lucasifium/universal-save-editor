@@ -35,9 +35,9 @@ const ARCHMASTER: i64 = 500 << 14;
 /// The game counts with no more than this.
 const STATISTIC: u8 = 170;
 
-const STATISTICS: [&str; 7] = ["Luck", "Strength", "Dexterity", "Wisdom", "Vitality", "Anti-magic", "Anti-fire"];
+const STATISTICS: [&str; 7] = [tx("Luck"), tx("Strength"), tx("Dexterity"), tx("Wisdom"), tx("Vitality"), tx("Anti-magic"), tx("Anti-fire")];
 const SKILLS: [&str; 20] = [
-    "Fighter", "Ninja", "Priest", "Wizard", "Swing", "Thrust", "Club", "Parry", "Steal", "Fight", "Throw", "Shoot", "Identify", "Heal", "Influence", "Defend", "Fire", "Air", "Earth", "Water",
+    tx("Fighter"), tx("Ninja"), tx("Priest"), tx("Wizard"), tx("Swing"), tx("Thrust"), tx("Club"), tx("Parry"), tx("Steal"), tx("Fight"), tx("Throw"), tx("Shoot"), tx("Identify"), tx("Heal"), tx("Influence"), tx("Defend"), tx("Fire"), tx("Air"), tx("Earth"), tx("Water"),
 ];
 
 /// Puts the run of numbers that starts at `key` on the words of `d`, or takes it off. Gives the

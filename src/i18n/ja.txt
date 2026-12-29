@@ -80535,11 +80535,11 @@ systemData (title id 01007AD00013E000)
 wiiking2.sav (title id 01002DA013484000)
 = wiiking2.sav (title id 01002DA013484000)
 
-A PlayStation 2 save, on a memory card or exported as a single file. You can change money, essence, experience, and how many you have of each item.
-= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：お金、アマハガネのエッセンス、経験値、各アイテムの所持数。
+A PlayStation 2 save, on a memory card or exported as a single file. You can change money, essence, experience, and the quantity in each item slot.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：お金、アマハガネのエッセンス、経験値、各アイテム枠の個数。
 
-Game screen: money, essence, experience, and how many of each item you have
-= ゲーム画面：お金、アマハガネのエッセンス、経験値、各アイテムの所持数
+Game screen: money, essence, experience, and the quantity in each item slot
+= ゲーム画面：お金、アマハガネのエッセンス、経験値、各アイテム枠の個数
 
 A PlayStation 2 save, on a memory card or exported as a single file. You can change armor, cleared missions, and weapons.
 = PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：アーマー、クリアしたミッション、武器。

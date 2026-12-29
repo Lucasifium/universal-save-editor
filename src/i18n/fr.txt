@@ -80531,26 +80531,26 @@ systemData (title id 01007AD00013E000)
 wiiking2.sav (title id 01002DA013484000)
 = wiiking2.sav (title id 01002DA013484000)
 
-A PlayStation 2 save, on a memory card or exported as a single file. You can change money, essence, experience, and how many you have of each item.
-= Une sauvegarde PlayStation 2, sur une carte mémoire ou exportée dans un seul fichier. Modifiable : argent, essence, expérience, nombre de chaque objet.
+A PlayStation 2 save, on a memory card or exported as a single file. You can change money, essence, experience, and the quantity in each item slot.
+= Une sauvegarde PlayStation 2, sur une carte mémoire ou exportée dans un seul fichier. Modifiable : argent, essence, expérience, quantité dans chaque case d'objet.
 
-Game screen: money, essence, experience, and how many of each item you have
-= Écran de jeu : argent, essence, expérience, nombre de chaque objet
+Game screen: money, essence, experience, and the quantity in each item slot
+= Écran de jeu : argent, essence, expérience, quantité dans chaque case d'objet
 
 A PlayStation 2 save, on a memory card or exported as a single file. You can change armor, cleared missions, and weapons.
-= Une sauvegarde PlayStation 2, sur une carte mémoire ou exportée dans un seul fichier. Modifiable : armure, missions terminées, armes.
+= Une sauvegarde PlayStation 2, sur une carte mémoire ou exportée dans un seul fichier. Modifiable : armure, missions terminées, armes.
 
 Game screen: armor, cleared missions, and weapons in each slot
-= Écran de jeu : armure, missions terminées et armes de chaque emplacement
+= Écran de jeu : armure, missions terminées et armes de chaque emplacement
 
 A PlayStation 2 save, on a memory card or exported as a single file. You can change the level, experience, and weapons of every character, item levels, and what is unlocked.
-= Une sauvegarde PlayStation 2, sur une carte mémoire ou exportée dans un seul fichier. Modifiable : niveau, expérience et armes de chaque personnage, niveaux des objets, contenu débloqué.
+= Une sauvegarde PlayStation 2, sur une carte mémoire ou exportée dans un seul fichier. Modifiable : niveau, expérience et armes de chaque personnage, niveaux des objets, contenu débloqué.
 
 Game screen: the level, experience and weapons of every character, item levels, and what is unlocked
-= Écran de jeu : niveau, expérience et armes de chaque personnage, niveaux des objets, contenu débloqué
+= Écran de jeu : niveau, expérience et armes de chaque personnage, niveaux des objets, contenu débloqué
 
 Essence of Amahagane
-= Essence d’Amahagane
+= Essence d'Amahagane
 
 Yoshitsune's experience
 = Expérience de Yoshitsune
@@ -80559,7 +80559,7 @@ Benkei's experience
 = Expérience de Benkei
 
 Infantry armor
-= Armure de l’infanterie
+= Armure de l'infanterie
 
 Pale Wing armor
 = Armure de Pale Wing
@@ -80568,64 +80568,64 @@ Hardest
 = Très difficile
 
 Slot 1: infantry missions
-= Emplacement 1 : missions de l’infanterie
+= Emplacement 1 : missions de l'infanterie
 
 Slot 1: Pale Wing missions
-= Emplacement 1 : missions de Pale Wing
+= Emplacement 1 : missions de Pale Wing
 
 Slot 2: infantry missions
-= Emplacement 2 : missions de l’infanterie
+= Emplacement 2 : missions de l'infanterie
 
 Slot 2: Pale Wing missions
-= Emplacement 2 : missions de Pale Wing
+= Emplacement 2 : missions de Pale Wing
 
 Slot 3: infantry missions
-= Emplacement 3 : missions de l’infanterie
+= Emplacement 3 : missions de l'infanterie
 
 Slot 3: Pale Wing missions
-= Emplacement 3 : missions de Pale Wing
+= Emplacement 3 : missions de Pale Wing
 
 Slot 4: infantry missions
-= Emplacement 4 : missions de l’infanterie
+= Emplacement 4 : missions de l'infanterie
 
 Slot 4: Pale Wing missions
-= Emplacement 4 : missions de Pale Wing
+= Emplacement 4 : missions de Pale Wing
 
 Slot 5: infantry missions
-= Emplacement 5 : missions de l’infanterie
+= Emplacement 5 : missions de l'infanterie
 
 Slot 5: Pale Wing missions
-= Emplacement 5 : missions de Pale Wing
+= Emplacement 5 : missions de Pale Wing
 
 Slot 5: weapons
-= Emplacement 5 : armes
+= Emplacement 5 : armes
 
 Slot 6: infantry missions
-= Emplacement 6 : missions de l’infanterie
+= Emplacement 6 : missions de l'infanterie
 
 Slot 6: Pale Wing missions
-= Emplacement 6 : missions de Pale Wing
+= Emplacement 6 : missions de Pale Wing
 
 Slot 6: weapons
-= Emplacement 6 : armes
+= Emplacement 6 : armes
 
 Slot 7: infantry missions
-= Emplacement 7 : missions de l’infanterie
+= Emplacement 7 : missions de l'infanterie
 
 Slot 7: Pale Wing missions
-= Emplacement 7 : missions de Pale Wing
+= Emplacement 7 : missions de Pale Wing
 
 Slot 7: weapons
-= Emplacement 7 : armes
+= Emplacement 7 : armes
 
 Slot 8: infantry missions
-= Emplacement 8 : missions de l’infanterie
+= Emplacement 8 : missions de l'infanterie
 
 Slot 8: Pale Wing missions
-= Emplacement 8 : missions de Pale Wing
+= Emplacement 8 : missions de Pale Wing
 
 Slot 8: weapons
-= Emplacement 8 : armes
+= Emplacement 8 : armes
 
 Lands
 = Territoires
@@ -80646,37 +80646,37 @@ Champions
 = Champions
 
 Champion 1: statistics
-= Champion 1 : caractéristiques
+= Champion 1 : caractéristiques
 
 Champion 1: skills
-= Champion 1 : compétences
+= Champion 1 : compétences
 
 Champion 2: statistics
-= Champion 2 : caractéristiques
+= Champion 2 : caractéristiques
 
 Champion 2: skills
-= Champion 2 : compétences
+= Champion 2 : compétences
 
 Champion 3: statistics
-= Champion 3 : caractéristiques
+= Champion 3 : caractéristiques
 
 Champion 3: skills
-= Champion 3 : compétences
+= Champion 3 : compétences
 
 Champion 4: statistics
-= Champion 4 : caractéristiques
+= Champion 4 : caractéristiques
 
 Champion 4: skills
-= Champion 4 : compétences
+= Champion 4 : compétences
 
 A saved game of the Amiga or Atari ST version. You can change the health, food, statistics, and skills of your champions.
-= Une sauvegarde de la version Amiga ou Atari ST. Modifiable : santé, nourriture, caractéristiques et compétences des champions.
+= Une sauvegarde de la version Amiga ou Atari ST. Modifiable : santé, nourriture, caractéristiques et compétences des champions.
 
 Game screen: health, food, statistics, and skills of the champions, from the Amiga and Atari ST versions
-= Écran de jeu : santé, nourriture, caractéristiques et compétences des champions, versions Amiga et Atari ST
+= Écran de jeu : santé, nourriture, caractéristiques et compétences des champions, versions Amiga et Atari ST
 
 The save disk of the emulator, or the file copied off it
-= La disquette de sauvegarde de l’émulateur ou le fichier copié depuis celle-ci
+= La disquette de sauvegarde de l'émulateur ou le fichier copié depuis celle-ci
 
 Priest
 = Prêtre

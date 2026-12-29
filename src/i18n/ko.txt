@@ -80500,11 +80500,11 @@ systemData (title id 01007AD00013E000)
 wiiking2.sav (title id 01002DA013484000)
 = wiiking2.sav (title id 01002DA013484000)
 
-A PlayStation 2 save, on a memory card or exported as a single file. You can change money, essence, experience, and how many you have of each item.
-= PlayStation 2 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: 돈, 정수, 경험치, 각 아이템의 개수.
+A PlayStation 2 save, on a memory card or exported as a single file. You can change money, essence, experience, and the quantity in each item slot.
+= PlayStation 2 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: 돈, 정수, 경험치, 각 아이템 칸의 수량.
 
-Game screen: money, essence, experience, and how many of each item you have
-= 게임 화면: 돈, 정수, 경험치, 각 아이템의 개수
+Game screen: money, essence, experience, and the quantity in each item slot
+= 게임 화면: 돈, 정수, 경험치, 각 아이템 칸의 수량
 
 A PlayStation 2 save, on a memory card or exported as a single file. You can change armor, cleared missions, and weapons.
 = PlayStation 2 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: 아머, 클리어한 미션, 무기.

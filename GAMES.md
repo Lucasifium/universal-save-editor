@@ -2340,7 +2340,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Final Fantasy XII (PlayStation 2) | *Party*: gil and clan points, and each character's level, experience, license points, stats and gear. Pick gambits from lists and tick licenses. Every item, weapon, armor, accessory and piece of loot is listed by name with how many you own, and a **Max crafting materials** button sets the loot the bazaar uses. *Magicks*, *Technicks* and *Gambits* can be learned one by one or all at once. The first release and the International Zodiac Job System one. |
 | Front Mission 4 | *Pilots*: funds and experience points of every pilot. |
 | Futurama | *Progress*: lives, health, ammunition and the gallery. |
-| Genji: Dawn of the Samurai | *Status*: money, Essence of Amahagane, the experience of Yoshitsune and Benkei, and how many you have of each item, weapon, armor and accessory. |
+| Genji: Dawn of the Samurai | *Status*: money, Essence of Amahagane, and the experience of Yoshitsune and Benkei. *Items*, *Weapons*, *Armor* and *Accessories*: the quantity in each slot. |
 | Gitaroo Man | *Movies*: movies. |
 | Global Defence Force | *Slots*: armor, the missions cleared on each difficulty, and weapons, for infantry and Pale Wing. Chikyuu Boueigun 2 saves open too. |
 | God Hand | *Gene* (one save slot): gold, casino chips and health. |

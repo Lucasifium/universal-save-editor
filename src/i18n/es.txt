@@ -80532,11 +80532,11 @@ systemData (title id 01007AD00013E000)
 wiiking2.sav (title id 01002DA013484000)
 = wiiking2.sav (id de título 01002DA013484000)
 
-A PlayStation 2 save, on a memory card or exported as a single file. You can change money, essence, experience, and how many you have of each item.
-= Una partida de PlayStation 2, en una tarjeta de memoria o exportada como un solo archivo. Se puede cambiar: dinero, esencia, experiencia, cantidad de cada objeto.
+A PlayStation 2 save, on a memory card or exported as a single file. You can change money, essence, experience, and the quantity in each item slot.
+= Una partida de PlayStation 2, en una tarjeta de memoria o exportada como un solo archivo. Se puede cambiar: dinero, esencia, experiencia, cantidad en cada casilla de objetos.
 
-Game screen: money, essence, experience, and how many of each item you have
-= Pantalla del juego: dinero, esencia, experiencia, cantidad de cada objeto
+Game screen: money, essence, experience, and the quantity in each item slot
+= Pantalla del juego: dinero, esencia, experiencia, cantidad en cada casilla de objetos
 
 A PlayStation 2 save, on a memory card or exported as a single file. You can change armor, cleared missions, and weapons.
 = Una partida de PlayStation 2, en una tarjeta de memoria o exportada como un solo archivo. Se puede cambiar: armadura, misiones completadas, armas.

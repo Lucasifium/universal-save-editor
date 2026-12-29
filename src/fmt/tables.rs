@@ -806,6 +806,8 @@ mod tests {
             let mut d = blank(t);
             let (stride, _, first) = t[0].slots.clone().unwrap();
             d[first[0] + stride..first[0] + 2 * stride].fill(0xFF);
+            t[0].used.iter().for_each(|&(at, apart, _)| d[at + apart] = 0);
+            t[0].file_sums.iter().for_each(|x| x.write(&mut d, t[0].big, &t[0].skip));
             let doc = open(&d).unwrap();
             assert!(doc.view.pointer("/Slot 1").is_some() && doc.view.pointer("/Slot 2").is_none(), "{}", t[0].kind);
             let mut new = d.clone();

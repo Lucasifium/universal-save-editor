@@ -80531,11 +80531,11 @@ systemData (title id 01007AD00013E000)
 wiiking2.sav (title id 01002DA013484000)
 = wiiking2.sav（title id 01002DA013484000）
 
-A PlayStation 2 save, on a memory card or exported as a single file. You can change money, essence, experience, and how many you have of each item.
-= PlayStation 2 存檔，可以在記憶卡中，也可以是單獨匯出的檔案。可以修改：金錢、精華、經驗值、每種物品的數量。
+A PlayStation 2 save, on a memory card or exported as a single file. You can change money, essence, experience, and the quantity in each item slot.
+= PlayStation 2 存檔，可以在記憶卡中，也可以是單獨匯出的檔案。可以修改：金錢、精華、經驗、每個物品欄位的數量。
 
-Game screen: money, essence, experience, and how many of each item you have
-= 遊戲畫面：金錢、精華、經驗值、每種物品的數量
+Game screen: money, essence, experience, and the quantity in each item slot
+= 遊戲畫面：金錢、精華、經驗、每個物品欄位的數量
 
 A PlayStation 2 save, on a memory card or exported as a single file. You can change armor, cleared missions, and weapons.
 = PlayStation 2 存檔，可以在記憶卡中，也可以是單獨匯出的檔案。可以修改：裝甲、已完成的任務、武器。

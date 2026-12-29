@@ -80531,11 +80531,11 @@ systemData (title id 01007AD00013E000)
 wiiking2.sav (title id 01002DA013484000)
 = wiiking2.sav (title id 01002DA013484000)
 
-A PlayStation 2 save, on a memory card or exported as a single file. You can change money, essence, experience, and how many you have of each item.
-= Bir PlayStation 2 kaydı, hafıza kartında ya da tek dosya olarak dışa aktarılmış. Değiştirilebilenler: para, öz, deneyim, her eşyanın sayısı.
+A PlayStation 2 save, on a memory card or exported as a single file. You can change money, essence, experience, and the quantity in each item slot.
+= Bir PlayStation 2 kaydı, hafıza kartında ya da tek dosya olarak dışa aktarılmış. Değiştirilebilenler: para, öz, deneyim, her eşya yuvasındaki miktar.
 
-Game screen: money, essence, experience, and how many of each item you have
-= Oyun ekranı: para, öz, deneyim, her eşyanın sayısı
+Game screen: money, essence, experience, and the quantity in each item slot
+= Oyun ekranı: para, öz, deneyim, her eşya yuvasındaki miktar
 
 A PlayStation 2 save, on a memory card or exported as a single file. You can change armor, cleared missions, and weapons.
 = Bir PlayStation 2 kaydı, hafıza kartında ya da tek dosya olarak dışa aktarılmış. Değiştirilebilenler: zırh, tamamlanan görevler, silahlar.
