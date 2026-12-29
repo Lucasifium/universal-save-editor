@@ -1,0 +1,21 @@
+name = "Thea 2: The Shattering"
+tab = "Gods"
+accent = [140, 100, 60]
+kind = "Thea 2 profile"
+markers = ["/Gods/Lada", "/Trait cards"]
+subtitle = '''PlayerProfile.ppsav from <install folder>\Thea2_Data\Profiles\<number>. The gods and trait cards you can pick for a new game. Close the game first.'''
+tiles = []
+
+[[tables]]
+title = "Gods"
+path = "/Gods"
+cols = [
+    ["Unlocked", "/Unlocked"],
+]
+
+[[tables]]
+title = "Trait cards"
+path = "/Trait cards"
+cols = [
+    ["Unlocked", "/Unlocked"],
+]

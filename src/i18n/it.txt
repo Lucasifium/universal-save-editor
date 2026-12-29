@@ -74398,6 +74398,225 @@ Heavy axe
 game.bo2 in the folder of each save
 = game.bo2 nella cartella di ogni salvataggio
 
+Game screen: the levels you can play
+= Schermata di gioco: i livelli giocabili
+
+AVAutoSave from Steam\userdata\<account>\400360\remote. The levels you can play. Close the game first.
+= AVAutoSave da Steam\userdata\<account>\400360\remote. I livelli giocabili. Chiudi prima il gioco.
+
+Game screen: skill levels, and the stars, high score and progress of each area
+= Schermata di gioco: livelli delle abilità, e stelle, punteggio migliore e progressi di ogni area
+
+BBSaveData from %USERPROFILE%\AppData\LocalLow\co_jp_taito\BUBBLE_BOBBLE_4_FRIENDS\BBSave. Skill levels, and the stars, high score and progress of each area. Skills and stars go up to 3. Close the game first.
+= BBSaveData da %USERPROFILE%\AppData\LocalLow\co_jp_taito\BUBBLE_BOBBLE_4_FRIENDS\BBSave. Livelli delle abilità, e stelle, punteggio migliore e progressi di ogni area. Abilità e stelle arrivano fino a 3. Chiudi prima il gioco.
+
+Game screen: points earned and the points of both sides in the conquest game
+= Schermata di gioco: punti guadagnati e punti delle due fazioni nel gioco di conquista
+
+<date and time>.sav from Documents\My Games\Avatar\Saved Games. Points earned and the points of both sides in the conquest game. Close the game first.
+= <date and time>.sav da Documents\My Games\Avatar\Saved Games. Punti guadagnati e punti delle due fazioni nel gioco di conquista. Chiudi prima il gioco.
+
+Game screen: health and the ammunition of each weapon
+= Schermata di gioco: salute e munizioni di ogni arma
+
+save<NN>.sav, autosave<NN>.sav, quicksave<NN>.sav from <install folder>\Saves. Health and the ammunition of each weapon. Close the game first.
+= save<NN>.sav, autosave<NN>.sav, quicksave<NN>.sav da <install folder>\Saves. Salute e munizioni di ogni arma. Chiudi prima il gioco.
+
+Game screen: coins and finished challenges
+= Schermata di gioco: monete e sfide completate
+
+save.sav from Steam\userdata\<account>\307590\remote. Coins and finished challenges. Close the game first.
+= save.sav da Steam\userdata\<account>\307590\remote. Monete e sfide completate. Chiudi prima il gioco.
+
+Game screen: experience, and the unlocked levels and gold skulls of the campaign
+= Schermata di gioco: esperienza, e i livelli sbloccati e i teschi d'oro della campagna
+
+campaign.opt from %USERPROFILE%\Saved Games\SkullsOfTheShogun. Experience, and the unlocked levels and gold skulls of the campaign. Close the game first.
+= campaign.opt da %USERPROFILE%\Saved Games\SkullsOfTheShogun. Esperienza, e i livelli sbloccati e i teschi d'oro della campagna. Chiudi prima il gioco.
+
+Game screen: hidden characters, best scores, and the hit and cancel records
+= Schermata di gioco: personaggi nascosti, punteggi migliori e i record di colpi e cancel
+
+PROGRESS.BIN from Steam\userdata\<account>\222940\remote\KOFXIII. Hidden characters, best scores, and the hit and cancel records. Close the game first.
+= PROGRESS.BIN da Steam\userdata\<account>\222940\remote\KOFXIII. Personaggi nascosti, punteggi migliori e i record di colpi e cancel. Chiudi prima il gioco.
+
+Game screen: the gods and trait cards you can pick for a new game
+= Schermata di gioco: gli dei e le carte tratto che puoi scegliere per una nuova partita
+
+PlayerProfile.ppsav from <install folder>\Thea2_Data\Profiles\<number>. The gods and trait cards you can pick for a new game. Close the game first.
+= PlayerProfile.ppsav da <install folder>\Thea2_Data\Profiles\<number>. Gli dei e le carte tratto che puoi scegliere per una nuova partita. Chiudi prima il gioco.
+
+Game screen: Zorro Points
+= Schermata di gioco: punti Zorro
+
+Slot<number>ZpSave.dat from %USERPROFILE%\AppData\LocalLow\BKOM Studios\Zorro The Chronicles. Zorro Points. Close the game first.
+= Slot<number>ZpSave.dat da %USERPROFILE%\AppData\LocalLow\BKOM Studios\Zorro The Chronicles. Punti Zorro. Chiudi prima il gioco.
+
+Hidden characters
+= Personaggi nascosti
+
+Straight wins
+= Vittorie senza perdere round
+
+Special move hits
+= Colpi con mosse speciali
+
+Desperation move hits
+= Colpi con mosse disperate
+
+Desperation move finishes
+= KO con mosse disperate
+
+EX special move hits
+= Colpi con mosse speciali EX
+
+EX desperation move hits
+= Colpi con mosse disperate EX
+
+NEOMAX hits
+= Colpi NEOMAX
+
+NEOMAX finishes
+= KO NEOMAX
+
+Drive cancels
+= Drive Cancel
+
+Super cancels
+= Super Cancel
+
+HD cancels
+= HD Cancel
+
+MAX cancels
+= MAX Cancel
+
+Target actions done
+= Azioni obiettivo riuscite
+
+Trait cards
+= Carte tratto
+
+New points
+= Nuovi punti
+
+Gold skull 1
+= Teschio d'oro 1
+
+Gold skull 2
+= Teschio d'oro 2
+
+Gold skull 3
+= Teschio d'oro 3
+
+Challenge mode unlocked
+= Modalità sfida sbloccata
+
+Zorro Points
+= Punti Zorro
+
+No. {0}
+= N. {0}
+
+Side {0}
+= Fazione {0}
+
+Weapon {0}
+= Arma {0}
+
+Area {0}
+= Area {0}
+
+Challenge 1
+= Sfida 1
+
+Challenge 2
+= Sfida 2
+
+Challenge 3
+= Sfida 3
+
+Challenge 4
+= Sfida 4
+
+Challenge 5
+= Sfida 5
+
+Challenge 6
+= Sfida 6
+
+Challenge 7
+= Sfida 7
+
+Challenge 8
+= Sfida 8
+
+Challenge 9
+= Sfida 9
+
+Challenge 10
+= Sfida 10
+
+Challenge 11
+= Sfida 11
+
+Challenge 12
+= Sfida 12
+
+Challenge 13
+= Sfida 13
+
+Challenge 14
+= Sfida 14
+
+Challenge 15
+= Sfida 15
+
+Challenge 16
+= Sfida 16
+
+Challenge 17
+= Sfida 17
+
+Challenge 18
+= Sfida 18
+
+Challenge 19
+= Sfida 19
+
+Challenge 20
+= Sfida 20
+
+Challenge 21
+= Sfida 21
+
+Challenge 22
+= Sfida 22
+
+Challenge 23
+= Sfida 23
+
+Challenge 24
+= Sfida 24
+
+Challenge 25
+= Sfida 25
+
+Challenge 26
+= Sfida 26
+
+Challenge 27
+= Sfida 27
+
+Challenge 28
+= Sfida 28
+
+Challenge 29
+= Sfida 29
+
+Challenge 30
+= Sfida 30
+
 1.save (one file per slot) from Ubisoft Game Launcher\\savegames\\<account>\\4. Florins, and the smoke bombs, throwing knives, poison and bullets Ezio carries. Close the game first.
 = 1.save (un file per slot) da Ubisoft Game Launcher\\savegames\\<account>\\4. Fiorini e le bombe fumogene, i coltelli da lancio, il veleno e i proiettili che Ezio porta con sé. Chiudi prima il gioco.
 
