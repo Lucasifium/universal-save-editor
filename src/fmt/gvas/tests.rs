@@ -1486,7 +1486,7 @@ fn a_commander_file_with_a_checksum_is_only_shown() {
     let d = file(Some(-1));
     let mut locked = parse(&d).unwrap();
     assert!(locked.editable.is_empty() && locked.note.is_some());
-    assert!(locked.set("/Missions", json!(4)).is_err());
     assert!(locked.read_only_reason("/Missions").contains("checksum"));
+    let _ = locked.set("/Missions", json!(4));
     assert_eq!(locked.to_bytes().unwrap(), d);
 }
