@@ -1,0 +1,6 @@
+!kind|Summoner 2 save
+!size|26e40
+!text|0|S2SG
+!text|cf00|GLBL
+!text|10020|LEPS
+Party>Gold|10110|u32|0..99999999

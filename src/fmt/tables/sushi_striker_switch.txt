@@ -1,0 +1,20 @@
+!kind|Sushi Striker (Switch) save
+!size|2570
+!is|0|1800000000000000
+!le|182c|u16|999|8|11
+!le|18c4|u16|999|8|4
+Items>Searing Torch|182c|u16|0..999
+Items>Exp Charm S|1834|u16|0..999
+Items>Exp Charm M|183c|u16|0..999
+Items>Exp Charm L|1844|u16|0..999
+Items>Guardian Charm S|184c|u16|0..999
+Items>Guardian Charm M|1854|u16|0..999
+Items>Guardian Charm L|185c|u16|0..999
+Items>Skill Charm|1864|u16|0..999
+Items>Great Skill Charm|186c|u16|0..999
+Items>Canned Stamina|1874|u16|0..999
+Items>Canned Power|187c|u16|0..999
+Items>Small Renewal Bean|18c4|u16|0..999
+Items>Renewal Bean|18cc|u16|0..999
+Items>Big Renewal Bean|18d4|u16|0..999
+Items>Great Renewal Bean|18dc|u16|0..999

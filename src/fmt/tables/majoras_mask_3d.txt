@@ -1,0 +1,123 @@
+!kind|Majora's Mask 3D save
+!size|13618
+!text|0|MJR
+!le|13e|u8|2
+!le|13f|u8|96
+!crc16r|1017|0|13618|1a88
+@magic|0=-|1=Normal|2=Double
+@sword|0=-|1=Kokiri Sword|2=Razor Sword|3=Gilded Sword
+@shield|0=-|1=Hero's Shield|2=Mirror Shield
+@wallet|0=Wallet|1=Adult Wallet|2=Giant Wallet
+@quiver|0=-|1=Quiver|2=Large Quiver|3=Largest Quiver
+@bombs|0=-|1=Bomb Bag|2=Big Bomb Bag|3=Biggest Bomb Bag
+@i0|255=No|0=Yes
+@i1|255=No|1=Yes
+@i2|255=No|2=Yes
+@i3|255=No|3=Yes
+@i4|255=No|4=Yes
+@i6|255=No|6=Yes
+@i7|255=No|7=Yes
+@i8|255=No|8=Yes
+@i9|255=No|9=Yes
+@i10|255=No|10=Yes
+@i12|255=No|12=Yes
+@i13|255=No|13=Yes
+@i14|255=No|14=Yes
+@i15|255=No|15=Yes
+@i16|255=No|16=Yes
+@i62|255=No|62=Yes
+@i56|255=No|56=Yes
+@i71|255=No|71=Yes
+@i69|255=No|69=Yes
+@i64|255=No|64=Yes
+@i50|255=No|50=Yes
+@i58|255=No|58=Yes
+@i70|255=No|70=Yes
+@i57|255=No|57=Yes
+@i66|255=No|66=Yes
+@i72|255=No|72=Yes
+@i51|255=No|51=Yes
+@i60|255=No|60=Yes
+@i61|255=No|61=Yes
+@i55|255=No|55=Yes
+@i63|255=No|63=Yes
+@i54|255=No|54=Yes
+@i52|255=No|52=Yes
+@i67|255=No|67=Yes
+@i65|255=No|65=Yes
+@i59|255=No|59=Yes
+@i68|255=No|68=Yes
+@i73|255=No|73=Yes
+@i53|255=No|53=Yes
+General>Rupees|140|u16|0..500
+General>Wallet|1f4|u32:12:2|@wallet
+General>Health|13c|u16|1..320
+General>Max health|13a|u16|48..320
+General>Heart Pieces|1f8|u32:28:4|0..3
+General>Magic Level|13e|u8|@magic
+General>Magic|13f|u8|0..96
+Equipment>Sword|17a|u8:0:4|@sword
+Equipment>Shield|17a|u8:4:4|@shield
+Equipment>Quiver|1f4|u32:0:3|@quiver
+Equipment>Bomb Bag|1f4|u32:3:3|@bombs
+Items>Ocarina of Time|17c|u8|@i0
+Items>Hero's Bow|17d|u8|@i1
+Items>Fire Arrow|17e|u8|@i2
+Items>Ice Arrow|17f|u8|@i3
+Items>Light Arrow|180|u8|@i4
+Items>Bomb|182|u8|@i6
+Items>Bombchu|183|u8|@i7
+Items>Deku Stick|184|u8|@i8
+Items>Deku Nut|185|u8|@i9
+Items>Magic Beans|186|u8|@i10
+Items>Powder Keg|188|u8|@i12
+Items>Pictograph Box|189|u8|@i13
+Items>Lens of Truth|18a|u8|@i14
+Items>Hookshot|18b|u8|@i15
+Items>Great Fairy's Sword|18c|u8|@i16
+Quantities>Arrows|1b9|u8|0..50
+Quantities>Bombs|1be|u8|0..40
+Quantities>Bombchus|1bf|u8|0..40
+Quantities>Deku Sticks|1c0|u8|0..10
+Quantities>Deku Nuts|1c1|u8|0..20
+Quantities>Magic Beans|1c2|u8|0..20
+Quantities>Powder Kegs|1c4|u8|0..1
+Masks>Postman's Hat|194|u8|@i62
+Masks>All-Night Mask|195|u8|@i56
+Masks>Blast Mask|196|u8|@i71
+Masks>Stone Mask|197|u8|@i69
+Masks>Great Fairy's Mask|198|u8|@i64
+Masks>Deku Mask|199|u8|@i50
+Masks>Keaton Mask|19a|u8|@i58
+Masks>Bremen Mask|19b|u8|@i70
+Masks>Bunny Hood|19c|u8|@i57
+Masks>Don Gero's Mask|19d|u8|@i66
+Masks>Mask of Scents|19e|u8|@i72
+Masks>Goron Mask|19f|u8|@i51
+Masks>Romani's Mask|1a0|u8|@i60
+Masks>Circus Leader's Mask|1a1|u8|@i61
+Masks>Kafei's Mask|1a2|u8|@i55
+Masks>Couple's Mask|1a3|u8|@i63
+Masks>Mask of Truth|1a4|u8|@i54
+Masks>Zora Mask|1a5|u8|@i52
+Masks>Kamaro's Mask|1a6|u8|@i67
+Masks>Gibdo Mask|1a7|u8|@i65
+Masks>Garo's Mask|1a8|u8|@i59
+Masks>Captain's Hat|1a9|u8|@i68
+Masks>Giant's Mask|1aa|u8|@i73
+Masks>Fierce Deity's Mask|1ab|u8|@i53
+Boss Remains>Odolwa's Remains|1f8|w0|
+Boss Remains>Goht's Remains|1f8|w1|
+Boss Remains>Gyorg's Remains|1f8|w2|
+Boss Remains>Twinmold's Remains|1f8|w3|
+Songs>Song of Time|1f8|w12|
+Songs>Song of Healing|1f8|w13|
+Songs>Epona's Song|1f8|w14|
+Songs>Song of Soaring|1f8|w15|
+Songs>Song of Storms|1f8|w16|
+Songs>Sonata of Awakening|1f8|w6|
+Songs>Lullaby Intro|1f8|w24|
+Songs>Goron Lullaby|1f8|w7|
+Songs>New Wave Bossa Nova|1f8|w8|
+Songs>Elegy of Emptiness|1f8|w9|
+Songs>Oath to Order|1f8|w10|

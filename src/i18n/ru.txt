@@ -80022,3 +80022,321 @@ inventory.rage in the folder of a save (GAMES-AUTOSAVE, GAMES-RAGE_<number>)
 
 Game screen: the artifacts you have found, with money and upgrade levels shown
 = Экран игры: найденные артефакты; деньги и уровни улучшений только показываются
+
+Big Renewal Bean
+= Big Renewal Bean
+
+Blue karma
+= Синяя карма
+
+Blue tickets
+= Синие билеты
+
+Blue totem
+= Синий тотем
+
+Bonuses
+= Бонусы
+
+Canned Power
+= Canned Power
+
+Canned Stamina
+= Canned Stamina
+
+Dark blue tickets
+= Тёмно-синие билеты
+
+Exp Charm L
+= Exp Charm L
+
+Exp Charm M
+= Exp Charm M
+
+Exp Charm S
+= Exp Charm S
+
+Extra time
+= Дополнительное время
+
+Fence
+= Ограда
+
+Game screen: CP and the day
+= Экран игры: CP и день
+
+Game screen: CP, the day, races, wins and losses
+= Экран игры: CP, день, гонки, победы и поражения
+
+Game screen: EXP
+= Экран игры: опыт
+
+Game screen: Zeni, tickets and items
+= Экран игры: дзэни, билеты и предметы
+
+Game screen: charms, canned food and renewal beans
+= Экран игры: талисманы, консервы и Renewal Beans
+
+Game screen: coins and tokens
+= Экран игры: монеты и жетоны
+
+Game screen: gil, each mirage's experience and the items you own
+= Экран игры: гилы, опыт каждого миража и ваши предметы
+
+Game screen: light rings, experience, and the level of every bonus, totem and part of the ziggurat
+= Экран игры: кольца света, опыт и уровень каждого бонуса, тотема и части зиккурата
+
+Game screen: money and the Job Points of every job
+= Экран игры: деньги и очки каждой профессии
+
+Game screen: money, and each character's level, EXP and HP
+= Экран игры: деньги, а также уровень, опыт и HP каждого персонажа
+
+Game screen: money, karma, and the level, HP and MP of Hayato and Lua
+= Экран игры: деньги, карма, а также уровень, HP и MP Hayato и Lua
+
+Game screen: rupees, health, and every treasure and bug with a Max crafting materials button, for each slot
+= Экран игры: для каждого слота рупии, здоровье, все сокровища и насекомые с кнопкой «Максимум материалов для крафта»
+
+Game screen: rupees, health, magic, equipment, ammunition, items, masks, songs and boss remains
+= Экран игры: рупии, здоровье, магия, снаряжение, боеприпасы, предметы, маски, песни и останки боссов
+
+Game screen: the best scores and times of every level and of the infinite mode
+= Экран игры: лучшие результаты и время каждого уровня и бесконечного режима
+
+Game screen: the completed levels, and the weapons, history, letters and research you have found
+= Экран игры: пройденные уровни, а также найденные оружие, история, письма и исследования
+
+Game screen: the gold of the party
+= Экран игры: золото отряда
+
+Game screen: the keys that unlock songs
+= Экран игры: ключи, открывающие песни
+
+Game screen: the power level of all seven characters
+= Экран игры: уровень силы всех семи персонажей
+
+Game screen: weapons, ammunition, medipacks, flares and secrets
+= Экран игры: оружие, патроны, аптечки, факелы и секреты
+
+Game screen: yen, and each character's level, HP, EP and stats
+= Экран игры: иены, а также уровень, HP, EP и характеристики каждого персонажа
+
+Game screen: yen, and how many you have of every item you hold
+= Экран игры: иены и количество каждого имеющегося предмета
+
+Game screen: your lives, and the score of every level and whether it is finished
+= Экран игры: ваши жизни, счёт каждого уровня и пройден ли он
+
+Game screen: your lives, and the score of every level you have finished
+= Экран игры: ваши жизни и счёт каждого пройденного уровня
+
+GameSave.sav (title id 0100FE701475A000)
+= GameSave.sav (title id 0100FE701475A000)
+
+Gold tickets
+= Золотые билеты
+
+Grappling hooks
+= Крюки-кошки
+
+Great Renewal Bean
+= Great Renewal Bean
+
+Great Skill Charm
+= Great Skill Charm
+
+Green totem
+= Зелёный тотем
+
+Guardian Charm L
+= Guardian Charm L
+
+Guardian Charm M
+= Guardian Charm M
+
+Guardian Charm S
+= Guardian Charm S
+
+Hayato
+= Hayato
+
+Health (quarters of a heart)
+= Здоровье (четверти сердца)
+
+Hint
+= Подсказка
+
+Infinite mode
+= Бесконечный режим
+
+Job Points
+= Очки профессий
+
+Letters
+= Письма
+
+Light rings
+= Кольца света
+
+Lua
+= Lua
+
+Max health (quarters of a heart)
+= Макс. здоровье (четверти сердца)
+
+Mirages
+= Миражи
+
+MySaveData0 and up (title id 01008A000A404000)
+= MySaveData0 и далее (title id 01008A000A404000)
+
+One color
+= Один цвет
+
+Orange totem
+= Оранжевый тотем
+
+Purple karma
+= Фиолетовая карма
+
+Purple totem
+= Фиолетовый тотем
+
+Red karma
+= Красная карма
+
+Red totem
+= Красный тотем
+
+Renewal Bean
+= Renewal Bean
+
+Score 1: seconds
+= Счёт 1: секунды
+
+Score 2: seconds
+= Счёт 2: секунды
+
+Score 3: seconds
+= Счёт 3: секунды
+
+Score 4
+= Счёт 4
+
+Score 4: seconds
+= Счёт 4: секунды
+
+Score 5
+= Счёт 5
+
+Score 5: seconds
+= Счёт 5: секунды
+
+Searing Torch
+= Searing Torch
+
+Skill Charm
+= Skill Charm
+
+Slot 1: bugs
+= Слот 1: насекомые
+
+Slot 1: treasures
+= Слот 1: сокровища
+
+Slot 2: bugs
+= Слот 2: насекомые
+
+Slot 2: treasures
+= Слот 2: сокровища
+
+Slot 3: bugs
+= Слот 3: насекомые
+
+Slot 3: treasures
+= Слот 3: сокровища
+
+Small Renewal Bean
+= Small Renewal Bean
+
+Super mode
+= Суперрежим
+
+Totems
+= Тотемы
+
+UserProfile0 (title id 010033700418A000)
+= UserProfile0 (title id 010033700418A000)
+
+Wave 1
+= Волна 1
+
+Wave 1: seconds
+= Волна 1: секунды
+
+Wave 2
+= Волна 2
+
+Wave 2: seconds
+= Волна 2: секунды
+
+Wave 3
+= Волна 3
+
+Wave 3: seconds
+= Волна 3: секунды
+
+Wave 4
+= Волна 4
+
+Wave 4: seconds
+= Волна 4: секунды
+
+Wave 5
+= Волна 5
+
+Wave 5: seconds
+= Волна 5: секунды
+
+White totem
+= Белый тотем
+
+Wideshot ammo
+= Патроны с широким разбросом
+
+Yellow totem
+= Жёлтый тотем
+
+Ziggurat
+= Зиккурат
+
+backup_slot1.dat (title id 0100DDD0085A4000)
+= backup_slot1.dat (title id 0100DDD0085A4000)
+
+gamedata on Switch (title id 010072000BD32000), gamedata0000.sav on PS Vita
+= gamedata на Switch (title id 010072000BD32000), gamedata0000.sav на PS Vita
+
+playerprefs/intmap (title id 0100A7F002830000)
+= playerprefs/intmap (title id 0100A7F002830000)
+
+save.bin (title id 0100C3300D8C4000)
+= save.bin (title id 0100C3300D8C4000)
+
+save0.bin and up (79,384 bytes)
+= save0.bin и далее (79 384 байта)
+
+save_1.bin and up (title id 0100A9400C9C2000)
+= save_1.bin и далее (title id 0100A9400C9C2000)
+
+save_play_data.dat (title id 0100E5E00C464000)
+= save_play_data.dat (title id 0100E5E00C464000)
+
+savedGame0.xml and up (title id 010048F007ADE000)
+= savedGame0.xml и далее (title id 010048F007ADE000)
+
+systemData (title id 01007AD00013E000)
+= systemData (title id 01007AD00013E000)
+
+wiiking2.sav (title id 01002DA013484000)
+= wiiking2.sav (title id 01002DA013484000)

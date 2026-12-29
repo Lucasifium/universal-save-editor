@@ -80023,3 +80023,321 @@ inventory.rage in the folder of a save (GAMES-AUTOSAVE, GAMES-RAGE_<number>)
 
 Game screen: the artifacts you have found, with money and upgrade levels shown
 = Oyun ekranı: bulunan eserler; para ve yükseltme seviyeleri gösterilir
+
+Big Renewal Bean
+= Big Renewal Bean
+
+Blue karma
+= Mavi karma
+
+Blue tickets
+= Mavi biletler
+
+Blue totem
+= Mavi totem
+
+Bonuses
+= Bonuslar
+
+Canned Power
+= Canned Power
+
+Canned Stamina
+= Canned Stamina
+
+Dark blue tickets
+= Lacivert biletler
+
+Exp Charm L
+= Exp Charm L
+
+Exp Charm M
+= Exp Charm M
+
+Exp Charm S
+= Exp Charm S
+
+Extra time
+= Ek süre
+
+Fence
+= Çit
+
+Game screen: CP and the day
+= Oyun ekranı: CP ve gün
+
+Game screen: CP, the day, races, wins and losses
+= Oyun ekranı: CP, gün, yarışlar, galibiyetler ve yenilgiler
+
+Game screen: EXP
+= Oyun ekranı: deneyim
+
+Game screen: Zeni, tickets and items
+= Oyun ekranı: zeni, biletler ve eşyalar
+
+Game screen: charms, canned food and renewal beans
+= Oyun ekranı: tılsımlar, konserveler ve Renewal Beans
+
+Game screen: coins and tokens
+= Oyun ekranı: paralar ve jetonlar
+
+Game screen: gil, each mirage's experience and the items you own
+= Oyun ekranı: gil, her mirage'ın deneyimi ve sahip olduğunuz eşyalar
+
+Game screen: light rings, experience, and the level of every bonus, totem and part of the ziggurat
+= Oyun ekranı: ışık halkaları, deneyim ve her bonusun, totemin ve ziggurat bölümünün seviyesi
+
+Game screen: money and the Job Points of every job
+= Oyun ekranı: para ve her mesleğin meslek puanları
+
+Game screen: money, and each character's level, EXP and HP
+= Oyun ekranı: para ve her karakterin seviyesi, deneyimi ve canı
+
+Game screen: money, karma, and the level, HP and MP of Hayato and Lua
+= Oyun ekranı: para, karma ve Hayato ile Lua'nın seviyesi, canı ve manası
+
+Game screen: rupees, health, and every treasure and bug with a Max crafting materials button, for each slot
+= Oyun ekranı: her slot için rupi, sağlık ve tüm hazineler ile böcekler, üretim malzemelerini en üste çıkaran bir düğmeyle
+
+Game screen: rupees, health, magic, equipment, ammunition, items, masks, songs and boss remains
+= Oyun ekranı: rupi, sağlık, büyü, ekipman, mühimmat, eşyalar, maskeler, şarkılar ve boss kalıntıları
+
+Game screen: the best scores and times of every level and of the infinite mode
+= Oyun ekranı: her bölümün ve sonsuz modun en iyi skorları ve süreleri
+
+Game screen: the completed levels, and the weapons, history, letters and research you have found
+= Oyun ekranı: tamamlanan bölümler ile bulduğunuz silahlar, tarih, mektuplar ve araştırmalar
+
+Game screen: the gold of the party
+= Oyun ekranı: grubun altını
+
+Game screen: the keys that unlock songs
+= Oyun ekranı: şarkıların kilidini açan anahtarlar
+
+Game screen: the power level of all seven characters
+= Oyun ekranı: yedi karakterin hepsinin güç seviyesi
+
+Game screen: weapons, ammunition, medipacks, flares and secrets
+= Oyun ekranı: silahlar, mühimmat, sağlık paketleri, işaret fişekleri ve gizli yerler
+
+Game screen: yen, and each character's level, HP, EP and stats
+= Oyun ekranı: yen ve her karakterin seviyesi, canı, EP'si ve özellikleri
+
+Game screen: yen, and how many you have of every item you hold
+= Oyun ekranı: yen ve sahip olduğunuz her eşyanın sayısı
+
+Game screen: your lives, and the score of every level and whether it is finished
+= Oyun ekranı: canlarınız, her bölümün skoru ve bitip bitmediği
+
+Game screen: your lives, and the score of every level you have finished
+= Oyun ekranı: canlarınız ve bitirdiğiniz her bölümün skoru
+
+GameSave.sav (title id 0100FE701475A000)
+= GameSave.sav (title id 0100FE701475A000)
+
+Gold tickets
+= Altın biletler
+
+Grappling hooks
+= Kancalar
+
+Great Renewal Bean
+= Great Renewal Bean
+
+Great Skill Charm
+= Great Skill Charm
+
+Green totem
+= Yeşil totem
+
+Guardian Charm L
+= Guardian Charm L
+
+Guardian Charm M
+= Guardian Charm M
+
+Guardian Charm S
+= Guardian Charm S
+
+Hayato
+= Hayato
+
+Health (quarters of a heart)
+= Sağlık (çeyrek kalp)
+
+Hint
+= İpucu
+
+Infinite mode
+= Sonsuz mod
+
+Job Points
+= Meslek puanları
+
+Letters
+= Mektuplar
+
+Light rings
+= Işık halkaları
+
+Lua
+= Lua
+
+Max health (quarters of a heart)
+= Maks. sağlık (çeyrek kalp)
+
+Mirages
+= Mirages
+
+MySaveData0 and up (title id 01008A000A404000)
+= MySaveData0 ve sonrası (title id 01008A000A404000)
+
+One color
+= Tek renk
+
+Orange totem
+= Turuncu totem
+
+Purple karma
+= Mor karma
+
+Purple totem
+= Mor totem
+
+Red karma
+= Kırmızı karma
+
+Red totem
+= Kırmızı totem
+
+Renewal Bean
+= Renewal Bean
+
+Score 1: seconds
+= Skor 1: saniye
+
+Score 2: seconds
+= Skor 2: saniye
+
+Score 3: seconds
+= Skor 3: saniye
+
+Score 4
+= Skor 4
+
+Score 4: seconds
+= Skor 4: saniye
+
+Score 5
+= Skor 5
+
+Score 5: seconds
+= Skor 5: saniye
+
+Searing Torch
+= Searing Torch
+
+Skill Charm
+= Skill Charm
+
+Slot 1: bugs
+= Slot 1: böcekler
+
+Slot 1: treasures
+= Slot 1: hazineler
+
+Slot 2: bugs
+= Slot 2: böcekler
+
+Slot 2: treasures
+= Slot 2: hazineler
+
+Slot 3: bugs
+= Slot 3: böcekler
+
+Slot 3: treasures
+= Slot 3: hazineler
+
+Small Renewal Bean
+= Small Renewal Bean
+
+Super mode
+= Süper mod
+
+Totems
+= Totemler
+
+UserProfile0 (title id 010033700418A000)
+= UserProfile0 (title id 010033700418A000)
+
+Wave 1
+= Dalga 1
+
+Wave 1: seconds
+= Dalga 1: saniye
+
+Wave 2
+= Dalga 2
+
+Wave 2: seconds
+= Dalga 2: saniye
+
+Wave 3
+= Dalga 3
+
+Wave 3: seconds
+= Dalga 3: saniye
+
+Wave 4
+= Dalga 4
+
+Wave 4: seconds
+= Dalga 4: saniye
+
+Wave 5
+= Dalga 5
+
+Wave 5: seconds
+= Dalga 5: saniye
+
+White totem
+= Beyaz totem
+
+Wideshot ammo
+= Geniş saçılımlı mermi
+
+Yellow totem
+= Sarı totem
+
+Ziggurat
+= Ziggurat
+
+backup_slot1.dat (title id 0100DDD0085A4000)
+= backup_slot1.dat (title id 0100DDD0085A4000)
+
+gamedata on Switch (title id 010072000BD32000), gamedata0000.sav on PS Vita
+= gamedata (Switch) (title id 010072000BD32000), gamedata0000.sav (PS Vita)
+
+playerprefs/intmap (title id 0100A7F002830000)
+= playerprefs/intmap (title id 0100A7F002830000)
+
+save.bin (title id 0100C3300D8C4000)
+= save.bin (title id 0100C3300D8C4000)
+
+save0.bin and up (79,384 bytes)
+= save0.bin ve sonrası (79.384 bayt)
+
+save_1.bin and up (title id 0100A9400C9C2000)
+= save_1.bin ve sonrası (title id 0100A9400C9C2000)
+
+save_play_data.dat (title id 0100E5E00C464000)
+= save_play_data.dat (title id 0100E5E00C464000)
+
+savedGame0.xml and up (title id 010048F007ADE000)
+= savedGame0.xml ve sonrası (title id 010048F007ADE000)
+
+systemData (title id 01007AD00013E000)
+= systemData (title id 01007AD00013E000)
+
+wiiking2.sav (title id 01002DA013484000)
+= wiiking2.sav (title id 01002DA013484000)

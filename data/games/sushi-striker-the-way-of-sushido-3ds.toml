@@ -1,0 +1,26 @@
+name = "Sushi Striker: The Way of Sushido (3DS, decrypted saves)"
+tab = "Items"
+accent = [200, 80, 60]
+kind = "Sushi Striker (3DS) save"
+markers = []
+subtitle = "Close the emulator first."
+
+[[sections]]
+title = "Items"
+rows = [
+    ["Searing Torch", "/Items/Searing Torch"],
+    ["Exp Charm S", "/Items/Exp Charm S"],
+    ["Exp Charm M", "/Items/Exp Charm M"],
+    ["Exp Charm L", "/Items/Exp Charm L"],
+    ["Guardian Charm S", "/Items/Guardian Charm S"],
+    ["Guardian Charm M", "/Items/Guardian Charm M"],
+    ["Guardian Charm L", "/Items/Guardian Charm L"],
+    ["Skill Charm", "/Items/Skill Charm"],
+    ["Great Skill Charm", "/Items/Great Skill Charm"],
+    ["Canned Stamina", "/Items/Canned Stamina"],
+    ["Canned Power", "/Items/Canned Power"],
+    ["Small Renewal Bean", "/Items/Small Renewal Bean"],
+    ["Renewal Bean", "/Items/Renewal Bean"],
+    ["Big Renewal Bean", "/Items/Big Renewal Bean"],
+    ["Great Renewal Bean", "/Items/Great Renewal Bean"],
+]
