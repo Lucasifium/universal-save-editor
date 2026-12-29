@@ -1,9 +1,13 @@
-//! Resident Evil HD Remaster (`biodata.bin`) and Resident Evil 0 HD Remaster (`data0.bin`) on PC.
+//! Resident Evil HD Remaster (`biodata.bin`) and Resident Evil 0 HD Remaster (`data0.bin`), on PC
+//! and Switch.
 //!
 //! The whole file is Blowfish in little-endian words, each 8-byte block on its own. Inside: a
 //! 0x40-byte head with the size of the table at 8 and, at 0xC, the SHA-1 of everything from
 //! 0x40 on (each word turned around), then a table of where each part starts. A part begins with
 //! the inverted CRC-32 of its name (`GAMEDATA0` is the first save), 12, the size of its data and 0.
+//!
+//! The Switch files are not encrypted and have no hash: a 0x10-byte head with the size of the
+//! table at 8, then the table (64-bit places) and the same parts.
 //!
 //! Key and hash place from save-decrypters (GPL-3.0); Resident Evil items and the pairs they are
 //! kept in from BhdTool (GPL-3.0); Resident Evil 0 values, in the order the GameCube version has
@@ -56,6 +60,19 @@ fn open(d: &[u8]) -> Option<Vec<u8>> {
     (p[HASH..HASH + 20] == sha(&p)).then_some(p)
 }
 
+/// Is this a plain Switch file: 0, 1, the size of the table, and a table that leads to saves?
+fn switch(d: &[u8]) -> bool {
+    let table = u32_at(d, 8).unwrap_or(0) as usize;
+    d.len() >= 0x1000
+        && d.len() <= 16 << 20
+        && u32_at(d, 0) == Some(0)
+        && u32_at(d, 4).is_some_and(|v| v <= 1)
+        && (8..=0x200).contains(&table)
+        && table % 8 == 0
+        && u32_at(d, 0xC) == Some(0)
+        && (!saves(d, RE1_SIZE, true).is_empty() || !saves(d, RE0_SIZE, true).is_empty())
+}
+
 fn close(p: &mut Vec<u8>) {
     let h = sha(p);
     p[HASH..HASH + 20].copy_from_slice(&h);
@@ -64,11 +81,16 @@ fn close(p: &mut Vec<u8>) {
 }
 
 /// The parts that are saves: their number (from 1) and where each starts.
-fn saves(p: &[u8], size: u32) -> Vec<(usize, usize)> {
-    let count = u32_at(p, 8).unwrap_or(0) as usize / 4;
+fn saves(p: &[u8], size: u32, switch: bool) -> Vec<(usize, usize)> {
+    let width = if switch { 8 } else { 4 };
+    let table = if switch { 0x10 } else { HEAD };
+    let count = u32_at(p, 8).unwrap_or(0) as usize / width;
     let mut out: Vec<(usize, usize)> = (0..count.min(64))
         .filter_map(|i| {
-            let at = u32_at(p, HEAD + 4 * i)? as usize;
+            if switch && u32_at(p, table + width * i + 4)? != 0 {
+                return None;
+            }
+            let at = u32_at(p, table + width * i)? as usize;
             if u32_at(p, at + 4)? != 12 || u32_at(p, at + 8)? != size || p.len().saturating_sub(at) < size as usize {
                 return None;
             }
@@ -253,12 +275,13 @@ impl Rules for Slots {
 }
 
 pub fn parse(d: &[u8]) -> Option<TreeDoc> {
-    let p = open(d)?;
+    let switch = switch(d);
+    let p = if switch { d.to_vec() } else { open(d)? };
     let mut b = Builder::new(&p);
-    let re0 = saves(&p, RE0_SIZE);
+    let re0 = saves(&p, RE0_SIZE, switch);
     let kind = if re0.is_empty() {
         let pick = choices(RE1_ITEMS, false);
-        for (n, at) in saves(&p, RE1_SIZE) {
+        for (n, at) in saves(&p, RE1_SIZE, switch) {
             let held = |s: usize| u32_at(&p, at + s).filter(|&id| RE1_ITEMS.iter().any(|i| i.id == id)).is_some();
             for (place, from, to) in [("carried", RE1_CARRIED, RE1_BOX), ("item box", RE1_BOX, RE1_BOX_END)] {
                 for (i, s) in (from..to).step_by(8).filter(|s| held(*s)).enumerate() {
@@ -297,9 +320,10 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     if b.is_empty() {
         return None;
     }
-    let mut doc = b.finish(kind, Checksum::Repack(close));
+    let mut doc = b.finish(kind, if switch { Checksum::None } else { Checksum::Repack(close) });
     doc.rule(Arc::new(Slots(if kind == KIND_RE0 { RE0_ITEMS } else { RE1_ITEMS })));
-    Some(doc.with_note(tx("Close the game and turn off Steam cloud saves first. The save's encryption and checksum are handled.")))
+    let note = if switch { tx("Close the game first.") } else { tx("Close the game and turn off Steam cloud saves first. The save's encryption and checksum are handled.") };
+    Some(doc.with_note(note))
 }
 
 #[cfg(test)]
@@ -414,4 +438,26 @@ mod tests {
         assert!(open(&d).is_none(), "the hash is wrong");
         assert!(parse(&d[..0x1004]).is_none());
     }
+
+    #[test]
+    fn switch_files_are_plain() {
+        let step = RE1_SIZE as usize + 0x10;
+        let mut d = vec![0u8; 0x20 + step];
+        put(&mut d, 4, 1);
+        put(&mut d, 8, 0x10);
+        put(&mut d, 0x10, 0x20);
+        put(&mut d, 0x20, crate::fmt::sums::crc32_raw(!0, b"GAMEDATA0"));
+        put(&mut d, 0x24, 12);
+        put(&mut d, 0x28, RE1_SIZE);
+        put(&mut d, 0x20 + RE1_CARRIED, 17);
+        put(&mut d, 0x20 + RE1_CARRIED + 4, 15);
+        let mut doc = parse(&d).unwrap();
+        assert_eq!(doc.to_bytes().unwrap(), d);
+        doc.set("/Items/Save 1, carried 1/Count", json!(99)).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert_eq!(out[0x20 + RE1_CARRIED + 4], 99);
+        assert_eq!(parse(&out).unwrap().view, doc.view);
+        crate::edit_fuzz::edits_hold("switch", &d, 30);
+    }
+
 }
