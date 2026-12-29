@@ -101,6 +101,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/dead_to_rights_gc.txt"),
     include_str!("tables/dead_to_rights_ps2.txt"),
     include_str!("tables/def_jam_vendetta.txt"),
+    include_str!("tables/devil_kings.txt"),
     include_str!("tables/donkey_konga.txt"),
     include_str!("tables/donkey_konga_2.txt"),
     include_str!("tables/donkey_konga_3.txt"),
@@ -125,7 +126,9 @@ const TEXTS: &[&str] = &[
     include_str!("tables/from_russia_with_love.txt"),
     include_str!("tables/front_mission_4.txt"),
     include_str!("tables/futurama_extras.txt"),
+    include_str!("tables/genji.txt"),
     include_str!("tables/gitaroo_man.txt"),
+    include_str!("tables/global_defence_force.txt"),
     include_str!("tables/grandia_3.txt"),
     include_str!("tables/gta_2_dreamcast.txt"),
     include_str!("tables/gungrave.txt"),
@@ -847,6 +850,7 @@ mod tests {
             let mut d = blank(t);
             let (stride, _, first) = t[0].slots.clone().unwrap();
             d[first[0] + stride..first[0] + 2 * stride].fill(0xFF);
+            t[0].used.iter().for_each(|&(at, apart, _)| d[at + apart] = 0);
             t[0].file_sums.iter().for_each(|x| x.write(&mut d, t[0].big, &t[0].skip));
             let doc = open(&d).unwrap();
             assert!(doc.view.pointer("/Slot 1").is_some() && doc.view.pointer("/Slot 2").is_none(), "{}", t[0].kind);

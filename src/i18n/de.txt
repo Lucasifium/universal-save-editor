@@ -80827,3 +80827,177 @@ Terabytes, first count
 
 Terabytes, second count
 = Terabytes, zweiter Zähler
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change money, essence, experience, and the quantity in each item slot.
+= Ein PlayStation-2-Spielstand, auf einer Speicherkarte oder als einzelne Datei exportiert. Änderbar sind: Geld, Essenz, Erfahrung, Anzahl in jedem Gegenstandsplatz.
+
+Game screen: money, essence, experience, and the quantity in each item slot
+= Spielansicht: Geld, Essenz, Erfahrung, Anzahl in jedem Gegenstandsplatz
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change armor, cleared missions, and weapons.
+= Ein PlayStation-2-Spielstand, auf einer Speicherkarte oder als einzelne Datei exportiert. Änderbar sind: Rüstung, abgeschlossene Missionen, Waffen.
+
+Game screen: armor, cleared missions, and weapons in each slot
+= Spielansicht: Rüstung, abgeschlossene Missionen und Waffen in jedem Speicherplatz
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change the level, experience, and weapons of every character, item levels, and what is unlocked.
+= Ein PlayStation-2-Spielstand, auf einer Speicherkarte oder als einzelne Datei exportiert. Änderbar sind: Stufe, Erfahrung und Waffen aller Charaktere, Gegenstandsstufen, Freischaltungen.
+
+Game screen: the level, experience and weapons of every character, item levels, and what is unlocked
+= Spielansicht: Stufe, Erfahrung und Waffen aller Charaktere, Gegenstandsstufen, Freischaltungen
+
+Essence of Amahagane
+= Amahagane-Essenz
+
+Yoshitsune's experience
+= Erfahrung von Yoshitsune
+
+Benkei's experience
+= Erfahrung von Benkei
+
+Infantry armor
+= Rüstung der Infanterie
+
+Pale Wing armor
+= Rüstung von Pale Wing
+
+Hardest
+= Am schwersten
+
+Slot 1: infantry missions
+= Speicherplatz 1: Infanterie-Missionen
+
+Slot 1: Pale Wing missions
+= Speicherplatz 1: Pale-Wing-Missionen
+
+Slot 2: infantry missions
+= Speicherplatz 2: Infanterie-Missionen
+
+Slot 2: Pale Wing missions
+= Speicherplatz 2: Pale-Wing-Missionen
+
+Slot 3: infantry missions
+= Speicherplatz 3: Infanterie-Missionen
+
+Slot 3: Pale Wing missions
+= Speicherplatz 3: Pale-Wing-Missionen
+
+Slot 4: infantry missions
+= Speicherplatz 4: Infanterie-Missionen
+
+Slot 4: Pale Wing missions
+= Speicherplatz 4: Pale-Wing-Missionen
+
+Slot 5: infantry missions
+= Speicherplatz 5: Infanterie-Missionen
+
+Slot 5: Pale Wing missions
+= Speicherplatz 5: Pale-Wing-Missionen
+
+Slot 5: weapons
+= Speicherplatz 5: Waffen
+
+Slot 6: infantry missions
+= Speicherplatz 6: Infanterie-Missionen
+
+Slot 6: Pale Wing missions
+= Speicherplatz 6: Pale-Wing-Missionen
+
+Slot 6: weapons
+= Speicherplatz 6: Waffen
+
+Slot 7: infantry missions
+= Speicherplatz 7: Infanterie-Missionen
+
+Slot 7: Pale Wing missions
+= Speicherplatz 7: Pale-Wing-Missionen
+
+Slot 7: weapons
+= Speicherplatz 7: Waffen
+
+Slot 8: infantry missions
+= Speicherplatz 8: Infanterie-Missionen
+
+Slot 8: Pale Wing missions
+= Speicherplatz 8: Pale-Wing-Missionen
+
+Slot 8: weapons
+= Speicherplatz 8: Waffen
+
+Lands
+= Länder
+
+Character gallery
+= Charaktergalerie
+
+Last music tracks
+= Letzte Musikstücke
+
+Weapon 5
+= Waffe 5
+
+Weapon 6
+= Waffe 6
+
+Champions
+= Champions
+
+Champion 1: statistics
+= Champion 1: Attribute
+
+Champion 1: skills
+= Champion 1: Fertigkeiten
+
+Champion 2: statistics
+= Champion 2: Attribute
+
+Champion 2: skills
+= Champion 2: Fertigkeiten
+
+Champion 3: statistics
+= Champion 3: Attribute
+
+Champion 3: skills
+= Champion 3: Fertigkeiten
+
+Champion 4: statistics
+= Champion 4: Attribute
+
+Champion 4: skills
+= Champion 4: Fertigkeiten
+
+A saved game of the Amiga or Atari ST version. You can change the health, food, statistics, and skills of your champions.
+= Ein Spielstand der Amiga- oder Atari-ST-Version. Änderbar sind: Gesundheit, Nahrung, Attribute und Fertigkeiten der Champions.
+
+Game screen: health, food, statistics, and skills of the champions, from the Amiga and Atari ST versions
+= Spielansicht: Gesundheit, Nahrung, Attribute und Fertigkeiten der Champions, für die Amiga- und Atari-ST-Version
+
+The save disk of the emulator, or the file copied off it
+= Die Speicherdiskette des Emulators oder die davon kopierte Datei
+
+Priest
+= Priester
+
+Swing
+= Schwingen
+
+Thrust
+= Stechen
+
+Club
+= Keule
+
+Shoot
+= Schießen
+
+Identify
+= Identifizieren
+
+Defend
+= Verteidigen
+
+Anti-magic
+= Magieschutz
+
+Anti-fire
+= Feuerschutz

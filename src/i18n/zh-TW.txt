@@ -80824,3 +80824,177 @@ Terabytes, first count
 
 Terabytes, second count
 = TB 數（第二個計數）
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change money, essence, experience, and the quantity in each item slot.
+= PlayStation 2 存檔，可以在記憶卡中，也可以是單獨匯出的檔案。可以修改：金錢、精華、經驗、每個物品欄位的數量。
+
+Game screen: money, essence, experience, and the quantity in each item slot
+= 遊戲畫面：金錢、精華、經驗、每個物品欄位的數量
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change armor, cleared missions, and weapons.
+= PlayStation 2 存檔，可以在記憶卡中，也可以是單獨匯出的檔案。可以修改：裝甲、已完成的任務、武器。
+
+Game screen: armor, cleared missions, and weapons in each slot
+= 遊戲畫面：每個存檔位的裝甲、已完成的任務和武器
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change the level, experience, and weapons of every character, item levels, and what is unlocked.
+= PlayStation 2 存檔，可以在記憶卡中，也可以是單獨匯出的檔案。可以修改：每個角色的等級、經驗值和武器、物品等級、已解鎖內容。
+
+Game screen: the level, experience and weapons of every character, item levels, and what is unlocked
+= 遊戲畫面：每個角色的等級、經驗值和武器、物品等級、已解鎖內容
+
+Essence of Amahagane
+= 天鋼精華
+
+Yoshitsune's experience
+= 義經的經驗值
+
+Benkei's experience
+= 弁慶的經驗值
+
+Infantry armor
+= 步兵的裝甲
+
+Pale Wing armor
+= Pale Wing 的裝甲
+
+Hardest
+= 最難
+
+Slot 1: infantry missions
+= 存檔位 1: 步兵任務
+
+Slot 1: Pale Wing missions
+= 存檔位 1: Pale Wing 任務
+
+Slot 2: infantry missions
+= 存檔位 2: 步兵任務
+
+Slot 2: Pale Wing missions
+= 存檔位 2: Pale Wing 任務
+
+Slot 3: infantry missions
+= 存檔位 3: 步兵任務
+
+Slot 3: Pale Wing missions
+= 存檔位 3: Pale Wing 任務
+
+Slot 4: infantry missions
+= 存檔位 4: 步兵任務
+
+Slot 4: Pale Wing missions
+= 存檔位 4: Pale Wing 任務
+
+Slot 5: infantry missions
+= 存檔位 5: 步兵任務
+
+Slot 5: Pale Wing missions
+= 存檔位 5: Pale Wing 任務
+
+Slot 5: weapons
+= 存檔位 5: 武器
+
+Slot 6: infantry missions
+= 存檔位 6: 步兵任務
+
+Slot 6: Pale Wing missions
+= 存檔位 6: Pale Wing 任務
+
+Slot 6: weapons
+= 存檔位 6: 武器
+
+Slot 7: infantry missions
+= 存檔位 7: 步兵任務
+
+Slot 7: Pale Wing missions
+= 存檔位 7: Pale Wing 任務
+
+Slot 7: weapons
+= 存檔位 7: 武器
+
+Slot 8: infantry missions
+= 存檔位 8: 步兵任務
+
+Slot 8: Pale Wing missions
+= 存檔位 8: Pale Wing 任務
+
+Slot 8: weapons
+= 存檔位 8: 武器
+
+Lands
+= 領地
+
+Character gallery
+= 角色圖鑑
+
+Last music tracks
+= 最後幾首音樂
+
+Weapon 5
+= 武器 5
+
+Weapon 6
+= 武器 6
+
+Champions
+= 勇士
+
+Champion 1: statistics
+= 勇士 1: 屬性
+
+Champion 1: skills
+= 勇士 1: 技能
+
+Champion 2: statistics
+= 勇士 2: 屬性
+
+Champion 2: skills
+= 勇士 2: 技能
+
+Champion 3: statistics
+= 勇士 3: 屬性
+
+Champion 3: skills
+= 勇士 3: 技能
+
+Champion 4: statistics
+= 勇士 4: 屬性
+
+Champion 4: skills
+= 勇士 4: 技能
+
+A saved game of the Amiga or Atari ST version. You can change the health, food, statistics, and skills of your champions.
+= Amiga 或 Atari ST 版的存檔。可以修改：勇士的生命、食物、屬性和技能。
+
+Game screen: health, food, statistics, and skills of the champions, from the Amiga and Atari ST versions
+= 遊戲畫面：勇士的生命、食物、屬性和技能，適用於 Amiga 和 Atari ST 版
+
+The save disk of the emulator, or the file copied off it
+= 模擬器的存檔磁碟，或從中複製出的檔案
+
+Priest
+= 牧師
+
+Swing
+= 揮砍
+
+Thrust
+= 突刺
+
+Club
+= 棍棒
+
+Shoot
+= 射擊
+
+Identify
+= 鑑定
+
+Defend
+= 防禦
+
+Anti-magic
+= 抗魔法
+
+Anti-fire
+= 抗火

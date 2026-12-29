@@ -26,6 +26,10 @@
 - New game: The Dark Queen of Krynn for the Amiga (experience, Hit Points, abilities, gems and jewelry).
 - New game: Curse of the Azure Bonds for the Amiga (experience, Hit Points, abilities and money).
 - New game: Champions of Krynn for the Amiga (experience, Hit Points, abilities and money).
+- New game: Devil Kings for the PlayStation 2 (levels, experience and weapons of the characters, items and unlocks; Sengoku Basara saves too).
+- New game: Genji: Dawn of the Samurai for the PlayStation 2 (money, essence, experience and item counts).
+- New game: Global Defence Force for the PlayStation 2 (armor, cleared missions and weapons; Chikyuu Boueigun 2 saves too).
+- New game: Dungeon Master for the Amiga and Atari ST (health, food, statistics and skills of the champions).
 - New game: Pokémon Box Ruby & Sapphire (GameCube): every Pokémon in the boxes.
 - New game: Donkey Konga (GameCube) (coins).
 - New game: The Polar Express (GameCube) (coins and lives).

@@ -1,0 +1,103 @@
+!kind|Devil Kings save
+!size|2800
+!le|288|u32|999999|20c|16
+!le|298|u8|19|20c|16
+!le|2348|u8|99|1|80
+!ip|0|286|286
+!ip|288|27fe|27fe
+Unlocked>Generals|2398|u32*fff|
+Unlocked>Lands|239c|u32*3ffff|
+Unlocked>Character gallery|2400|u32*3ffff|
+Unlocked>Music|2404|u32*ffffffff|
+Unlocked>Last music tracks|2408|u32*7|
+Unlocked>Movies|240c|u32*3fffffff|
+%Characters|288|20c|Character 1 (Japan)=0|Azure Dragon=1|Scorpio=2|Devil King=3|Lady Butterfly=4|Red Minotaur=5|Frost=6|Hornet=7|Puff=8|Talon=9|Character 11 (Japan)=10|Q-Ball=11|Character 13 (Japan)=12|Iron Ox=13|Character 15 (Japan)=14|Venus=15
+Level|10|u8+1|1..20
+Experience|0|u32|0..999999
+Weapon 1|1b|u8|0..99
+Weapon 2|1c|u8|0..99
+Weapon 3|1d|u8|0..99
+Weapon 4|1e|u8|0..99
+Weapon 5|1f|u8|0..99
+Weapon 6|20|u8|0..99
+%
+Items>Spartan Brace|2348|u8|0..99
+Items>Armor|2349|u8|0..99
+Items>Energy Bead|234a|u8|0..99
+Items>Health Ring|234b|u8|0..99
+Items>Fire Charm|234c|u8|0..99
+Items>Lightning Charm|234d|u8|0..99
+Items>Ice Charm|234e|u8|0..99
+Items>Dark Charm|234f|u8|0..99
+Items>Fury Quencher|2350|u8|0..99
+Items>Shield Crusher|2351|u8|0..99
+Items>Awakening Vial|2352|u8|0..99
+Items>Sage Hairpin|2353|u8|0..99
+Items>Rally Pipe|2354|u8|0..99
+Items>Fury Soul|2355|u8|0..99
+Items>Saddle of the Whirlwind|2356|u8|0..99
+Items>Hourglass of Fate|2357|u8|0..99
+Items>Ground Killer Gauntlets|2358|u8|0..99
+Items>Air Killer Gauntlets|2359|u8|0..99
+Items>Flame Killer Gauntlets|235a|u8|0..99
+Items>Shadow Killer Gauntlets|235b|u8|0..99
+Items>Machine Killer Gauntlets|235c|u8|0..99
+Items>Iron Gauntlets|235d|u8|0..99
+Items>Wood Killer Gauntlets|235e|u8|0..99
+Items>Parchment of Infamy|235f|u8|0..99
+Items>Disciplinarian Paddle|2360|u8|0..99
+Items>Bronze Award|2361|u8|0..99
+Items>Silver Award|2362|u8|0..99
+Items>Gold Award|2363|u8|0..99
+Items>Headdress of the Minotaur|2364|u8|0..99
+Items>Wheel of Gale-I|2365|u8|0..99
+Items>Wheel of Gale-II|2366|u8|0..99
+Items>Wheel of Gale-III|2367|u8|0..99
+Items>Hilt of Reflection|2368|u8|0..99
+Items>Face of the Berserker|2369|u8|0..99
+Items>Skull of the Berserker|236a|u8|0..99
+Items>Eyes of the Berserker|236b|u8|0..99
+Items>Power Shot|236c|u8|0..99
+Items>Bounty Chest-I|236d|u8|0..99
+Items>Bounty Chest-II|236e|u8|0..99
+Items>Bounty Chest-III|236f|u8|0..99
+Items>Back Scratcher|2370|u8|0..99
+Items>Red Mask of Demoness|2371|u8|0..99
+Items>White Mask of Demoness|2372|u8|0..99
+Items>Blue Mask of Demoness|2373|u8|0..99
+Items>Hammer Displacer|2374|u8|0..99
+Items>Cursed Mask|2375|u8|0..99
+Items>Cursed Jacket|2376|u8|0..99
+Items>Cursed Cloak|2377|u8|0..99
+Items>Chain of Necrosis|2378|u8|0..99
+Items>Breakthrough Secret|2379|u8|0..99
+Items>Coup d'Etat Scale|237a|u8|0..99
+Items>Jewel of Rage|237b|u8|0..99
+Items>Charm of Good Fortune|237c|u8|0..99
+Items>Top Lottery Ticket Fragment|237d|u8|0..99
+Items>Middle Lottery Ticket Fragment|237e|u8|0..99
+Items>Bottom Lottery Ticket Fragment|237f|u8|0..99
+Items>Medal of Valor|2380|u8|0..99
+Items>Cursed King Doll|2381|u8|0..99
+Items>Cursed Princess Doll|2382|u8|0..99
+Items>Cursed Minstrel Doll|2383|u8|0..99
+Items>Soothing Harp|2384|u8|0..99
+Items>Tainted Figurine Head|2385|u8|0..99
+Items>Tainted Figurine Torso|2386|u8|0..99
+Items>Tainted Figurine Legs|2387|u8|0..99
+Items>Helmet of Betrayer|2388|u8|0..99
+Items>Beads of Mercy|2389|u8|0..99
+Items>Grave Power|238a|u8|0..99
+Items>Gift Box of Reward|238b|u8|0..99
+Items>Sash of Atonement|238c|u8|0..99
+Items>Die of Fortune-I|238d|u8|0..99
+Items>Die of Fortune-II|238e|u8|0..99
+Items>Die of Fortune-III|238f|u8|0..99
+Items>Foul Incense|2390|u8|0..99
+Items>Book of Immortality-I|2391|u8|0..99
+Items>Book of Immortality-II|2392|u8|0..99
+Items>Book of Immortality-III|2393|u8|0..99
+Items>Plasma Generator|2394|u8|0..99
+Items>Warrior's Code-Loyalty|2395|u8|0..99
+Items>Warrior's Code-Valor|2396|u8|0..99
+Items>Warrior's Code-Honor|2397|u8|0..99
