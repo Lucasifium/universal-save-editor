@@ -67,8 +67,25 @@ pub struct Prop {
     pub flag: bool,
 }
 
+/// Where the names of a package come from.
+#[derive(Clone, Copy, PartialEq, Eq)]
+enum Names {
+    Written,
+    Numbered,
+}
+
 impl<'a> Pkg<'a> {
     pub fn open(d: &'a [u8]) -> Option<Self> {
+        Self::open_with(d, Names::Written)
+    }
+
+    /// A package of Deus Ex on the PlayStation 2: a name the game has built in is only its
+    /// number, read as `#7731`. Names from the map come with their text.
+    pub fn open_numbered(d: &'a [u8]) -> Option<Self> {
+        Self::open_with(d, Names::Numbered)
+    }
+
+    fn open_with(d: &'a [u8], kind: Names) -> Option<Self> {
         if u32_at(d, 0)? != MAGIC {
             return None;
         }
@@ -85,6 +102,18 @@ impl<'a> Pkg<'a> {
         let mut names = Vec::with_capacity(nn);
         let mut p = no;
         for _ in 0..nn {
+            if kind == Names::Numbered {
+                let (number, q) = cidx(d, p)?;
+                let text = usize::from(*d.get(q)?);
+                let text = d.get(q + 1..q + 1 + text)?.strip_suffix(&[0]).filter(|t| !t.is_empty() && t.iter().all(|c| (0x20..0x7F).contains(c)));
+                names.push(match text {
+                    Some(t) => String::from_utf8_lossy(t).into_owned(),
+                    None if number == 0 => "None".into(),
+                    None => format!("#{number}"),
+                });
+                p = q + text.map_or(0, |t| t.len() + 2) + 4;
+                continue;
+            }
             let (len, q) = if pariah { (i32::from(u16::from_le_bytes(d.get(p..p + 2)?.try_into().ok()?)) + 1, p + 2) } else { cidx(d, p)? };
             // Newer engines count a UTF-16 name with a minus.
             let wide = len < 0;

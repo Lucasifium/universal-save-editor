@@ -117,35 +117,106 @@ fn sjis(b: &[u8]) -> String {
     s.trim().to_string()
 }
 
+/// The rows of the character that starts at `at`, with its name `name_at` bytes on.
+fn character(b: &mut Builder, u: &[u8], i: usize, at: usize, name_at: usize) {
+    let name = sjis(&u[at + name_at..at + name_at + 0x20]);
+    let label = format!("{:03} - {}", i + 1, if name.is_empty() { "?" } else { &name });
+    b.ranged(&["Characters", &label, "Level"], at + 0x660, Kind::U16, 1, 9_999);
+    b.ranged(&["Characters", &label, "Experience"], at, Kind::U64, 0, 2_147_483_647);
+    b.ranged(&["Characters", &label, "HP now"], at + 0x5C4, Kind::U32, 0, 9_999_999);
+    b.ranged(&["Characters", &label, "SP now"], at + 0x5C8, Kind::U32, 0, 9_999_999);
+    // The character's own eight stats come after the eight with the equipment added, and the
+    // game adds the equipment to those again. So the own stat moves with the one shown, and
+    // what the equipment gives stays.
+    let stat = |o: usize| i64::from(u32::from_le_bytes([u[o], u[o + 1], u[o + 2], u[o + 3]]));
+    for (k, s) in ["HP", "SP", "ATK", "DEF", "INT", "SPD", "HIT", "RES"].iter().enumerate() {
+        let (shown, own) = (at + 0x5CC + 4 * k, at + 0x5EC + 4 * k);
+        let worn = stat(shown) - stat(own);
+        b.ranged(&["Characters", &label, s], shown, Kind::U32, worn.max(0), 9_999_999);
+        if worn >= 0 {
+            b.mirror_less(&["Characters", &label, s], own, worn);
+        }
+    }
+    b.ranged(&["Characters", &label, "Mana"], at + 0x62C, Kind::U32, 0, 999_999_999);
+}
+
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let o = open(d).ok_or("not a Disgaea PC save")?;
     let u = &o.unpacked;
     let count = u16::from_le_bytes([u[COUNT_AT], u[COUNT_AT + 1]]) as usize;
     let mut b = Builder::new(u);
     for i in 0..count {
-        let at = CHARS + i * CHAR_SIZE;
-        let name = sjis(&u[at + 0x248..at + 0x268]);
-        let label = format!("{:03} - {}", i + 1, if name.is_empty() { "?" } else { &name });
-        b.ranged(&["Characters", &label, "Level"], at + 0x660, Kind::U16, 1, 9_999);
-        b.ranged(&["Characters", &label, "Experience"], at, Kind::U64, 0, 2_147_483_647);
-        b.ranged(&["Characters", &label, "HP now"], at + 0x5C4, Kind::U32, 0, 9_999_999);
-        b.ranged(&["Characters", &label, "SP now"], at + 0x5C8, Kind::U32, 0, 9_999_999);
-        // The character's own eight stats come after the eight with the equipment added, and the
-        // game adds the equipment to those again. So the own stat moves with the one shown, and
-        // what the equipment gives stays.
-        let stat = |o: usize| i64::from(u32::from_le_bytes([u[o], u[o + 1], u[o + 2], u[o + 3]]));
-        for (k, s) in ["HP", "SP", "ATK", "DEF", "INT", "SPD", "HIT", "RES"].iter().enumerate() {
-            let (shown, own) = (at + 0x5CC + 4 * k, at + 0x5EC + 4 * k);
-            let worn = stat(shown) - stat(own);
-            b.ranged(&["Characters", &label, s], shown, Kind::U32, worn.max(0), 9_999_999);
-            if worn >= 0 {
-                b.mirror_less(&["Characters", &label, s], own, worn);
-            }
-        }
-        b.ranged(&["Characters", &label, "Mana"], at + 0x62C, Kind::U32, 0, 999_999_999);
+        character(&mut b, u, i, CHARS + i * CHAR_SIZE, 0x248);
     }
     b.inside(d, put);
     Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the game first. The packed save is opened and packed again for you.")))
+}
+
+/// Disgaea 1 Complete on the Switch: the same characters in a plain file, their names 8 bytes
+/// earlier.
+pub mod complete {
+    use super::*;
+
+    pub const KIND: &str = "Disgaea 1 Complete save";
+    const SIZE: usize = 628_012;
+    const NAME: usize = 0x240;
+
+    pub fn looks(d: &[u8]) -> bool {
+        d.len() == SIZE && d.starts_with(&[3, 0, 0xFD, 0xFD]) && count(d) > 0
+    }
+
+    /// Places nobody has taken hold the same made-up fighter many times over.
+    fn count(d: &[u8]) -> usize {
+        let who = |i: usize| {
+            let c = &d[CHARS + i * CHAR_SIZE..][..CHAR_SIZE];
+            (&c[..8], &c[NAME..NAME + 0x20], &c[0x660..0x662])
+        };
+        (0..MAX_CHARS).take_while(|&i| d[CHARS + i * CHAR_SIZE + NAME] != 0 && who(i) != who(i + 1)).count()
+    }
+
+    pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
+        if !looks(d) {
+            return Err("not a Disgaea 1 Complete save".into());
+        }
+        let mut b = Builder::new(d);
+        for i in 0..count(d) {
+            character(&mut b, d, i, CHARS + i * CHAR_SIZE, NAME);
+        }
+        Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the emulator first.")))
+    }
+
+    #[cfg(test)]
+    mod tests {
+        use super::*;
+
+        fn made() -> Vec<u8> {
+            let mut d = vec![0u8; SIZE];
+            d[..4].copy_from_slice(&[3, 0, 0xFD, 0xFD]);
+            for i in 0..MAX_CHARS + 1 {
+                let c = &mut d[CHARS + i * CHAR_SIZE..][..CHAR_SIZE];
+                c[NAME..NAME + 4].copy_from_slice(if i == 0 { &[0x82, 0x6B, 0x82, 0x81] } else { &[0x82, 0x64, 0x82, 0x94] });
+                c[0x660] = [9, 8].get(i).copied().unwrap_or(1);
+                for k in 0..8 {
+                    (c[0x5CC + 4 * k], c[0x5EC + 4 * k]) = (20, 15);
+                }
+            }
+            d
+        }
+
+        #[test]
+        fn opens_edits_and_reads_back() {
+            let d = made();
+            assert!(looks(&d) && !looks(&d[1..]) && !looks(&vec![0; SIZE]));
+            let mut doc = parse(&d).unwrap();
+            assert_eq!(doc.view["Characters"].as_object().unwrap().keys().collect::<Vec<_>>(), ["001 - La", "002 - Et"]);
+            assert_eq!(doc.to_bytes().unwrap(), d);
+            doc.set("/Characters/001 - La/ATK", 500.into()).unwrap();
+            let out = doc.to_bytes().unwrap();
+            assert_eq!(out[CHARS + 0x5EC + 8..][..4], 495u32.to_le_bytes());
+            assert_eq!(parse(&out).unwrap().view["Characters"]["001 - La"]["ATK"], 500);
+            crate::edit_fuzz::edits_hold("sample", &d, 10);
+        }
+    }
 }
 
 #[cfg(test)]

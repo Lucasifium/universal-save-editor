@@ -77483,6 +77483,237 @@ Game screen: Ryo
 Game screen: Ryo and medals
 = 遊戲畫面：兩和獎牌
 
+Game screen: JC Denton's credits, skill points and bioelectric energy
+= 遊戲畫面：JC Denton 的點數、技能點和生物電能
+
+Boulders cleared
+= 已清除的巨石
+
+Factor Points
+= 因子點數
+
+Has a bomb
+= 持有炸彈
+
+Item number
+= 物品編號
+
+Little sisters
+= 妹妹們
+
+Madness (100 = 1%)
+= 瘋狂值（100 = 1%）
+
+Paragon level
+= 巔峰等級
+
+Red Balloons
+= 紅氣球
+
+World 1 east
+= 世界1 東
+
+World 1 south
+= 世界1 南
+
+account.dat from a save copied off the console. Normal, Hardcore and seasonal heroes share their currencies in groups of their own. Close the emulator first.
+= 從主機複製出來的存檔中的 account.dat。一般、專家和賽季英雄各自在自己的群組內共用貨幣。請先關閉模擬器。
+
+Group 1
+= 群組 1
+
+Group 2
+= 群組 2
+
+Group 3
+= 群組 3
+
+Group 4
+= 群組 4
+
+Key 1
+= 鑰匙 1
+
+Key 2
+= 鑰匙 2
+
+Key 3
+= 鑰匙 3
+
+0000.bin and the other numbered saves
+= 0000.bin 和其他帶編號的存檔
+
+1-10
+= 1-10
+
+1-2
+= 1-2
+
+1-3
+= 1-3
+
+1-4
+= 1-4
+
+1-5
+= 1-5
+
+1-6
+= 1-6
+
+1-7
+= 1-7
+
+1-8
+= 1-8
+
+1-9
+= 1-9
+
+2-1
+= 2-1
+
+2-2
+= 2-2
+
+2-3
+= 2-3
+
+2-4
+= 2-4
+
+2-5
+= 2-5
+
+2-6
+= 2-6
+
+2-7
+= 2-7
+
+2-8
+= 2-8
+
+3-1
+= 3-1
+
+3-2
+= 3-2
+
+3-3
+= 3-3
+
+3-4
+= 3-4
+
+3-5
+= 3-5
+
+3-6
+= 3-6
+
+3-7
+= 3-7
+
+3-8
+= 3-8
+
+4-1
+= 4-1
+
+4-2
+= 4-2
+
+4-3
+= 4-3
+
+4-4
+= 4-4
+
+4-5
+= 4-5
+
+4-6
+= 4-6
+
+4-7
+= 4-7
+
+4-8
+= 4-8
+
+A decrypted PS4 save, or shadPS4\\user\\savedata\\1\\<CUSA id>
+= 已解密的 PS4 存檔，或 shadPS4\\user\\savedata\\1\\<CUSA ID>
+
+Charlotta
+= Charlotta
+
+Faria
+= Faria
+
+Game screen: bananas, Banana Coins and red balloons
+= 遊戲畫面：香蕉、香蕉幣和紅氣球
+
+Game screen: cash and nitro of each player, the experience of every car, the cars you own and the keys found on each track
+= 遊戲畫面：每位玩家的現金和氮氣、每輛車的經驗、擁有的車輛以及每條賽道找到的鑰匙
+
+Game screen: coins, and how many of each thing the backpack and storage hold
+= 遊戲畫面：硬幣，以及背包和倉庫中每種物品的數量
+
+Game screen: each character's level, experience, current HP and SP, the eight stats and mana
+= 遊戲畫面：每個角色的等級、經驗、目前 HP 和 SP、八項屬性和魔力
+
+Game screen: essence, the level, experience and stats of all four fighters, materials and food
+= 遊戲畫面：精華、四名戰士的等級、經驗和屬性、材料以及食物
+
+Game screen: gilt, health and wrath potions, and the points in every skill Death has learned, for every slot
+= 遊戲畫面：金幣、生命與憤怒藥水，以及死神已學會的每項技能的點數（每個存檔位）
+
+Game screen: gold, Blood Shards, crafting materials and Greater Rift Keystones, apart for normal, Hardcore and seasonal heroes
+= 遊戲畫面：金幣、血岩碎片、製作材料和大祕境鑰石，一般、專家和賽季英雄分開
+
+Game screen: gold, madness, every character's experience and Factor Points, the bonds, and the growth, fullness and madness of the little sisters
+= 遊戲畫面：金幣、瘋狂值、每個角色的經驗和因子點數、羈絆，以及妹妹們的成長、飽食度和瘋狂值
+
+Game screen: gold, the bank, casino tokens, mini medals, and the level, experience and stats of all six characters
+= 遊戲畫面：金幣、銀行存款、賭場代幣、小獎章，以及全部六名角色的等級、經驗和屬性
+
+Game screen: money, stamina, the date, the things in the bag, and the affection and stress of your animals
+= 遊戲畫面：金錢、體力、日期、包裡的物品，以及動物的好感和壓力
+
+Game screen: the builder's HP, attack and defence, and how many of each thing the bag and the chest hold
+= 遊戲畫面：建造者的 HP、攻擊和防禦，以及包和箱子裡每種物品的數量
+
+Game screen: the open levels, the level you are on, the boulders cleared and the play time of every slot
+= 遊戲畫面：每個存檔位的已開放關卡、目前關卡、已清除的巨石和遊戲時間
+
+Game screen: yen, party memory, the ABI, CAM and personality of the party's Digimon, and the items you own
+= 遊戲畫面：日圓、隊伍記憶體、隊伍中數碼獸的 ABI、CAM 和性格，以及擁有的物品
+
+Karikaro
+= Karikaro
+
+Laponette
+= Laponette
+
+Minessa
+= Minessa
+
+Slot 1: Skills
+= 存檔位 1: 技能
+
+Slot 2: Skills
+= 存檔位 2: 技能
+
+Slot 3: Skills
+= 存檔位 3: 技能
+
+Slot 4: Skills
+= 存檔位 4: 技能
+
+save.001 and up
+= save.001 及之後的檔案
+
 Game screen: credits and sorties
 = 遊戲畫面：資金和出擊次數
 

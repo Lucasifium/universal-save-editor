@@ -63,26 +63,94 @@ fn skill_at(d: &[u8], at: usize) -> Option<(&str, usize)> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
+    let mut b = Builder::new(d);
+    read(&mut b, None, d, 0)?;
+    Ok(b.finish(KIND, Checksum::None))
+}
+
+/// The Switch version keeps every slot in one file: a list of where they start, whether each is in
+/// use, and the saves themselves.
+pub mod switch {
+    use super::*;
+
+    pub const KIND: &str = "Darksiders II (Switch) save";
+    const SIZE: usize = 1_435_648;
+    const HEAD: &[u8] = b"\x01\0\0\0\0\x04\0\0\0\x08\0\0";
+    const FIRST: usize = 0x800;
+    const SLOT: usize = 0x5_7800;
+
+    pub fn looks(d: &[u8]) -> bool {
+        d.len() == SIZE && d.starts_with(HEAD)
+    }
+
+    pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
+        if !looks(d) {
+            return Err("not a Darksiders II save".into());
+        }
+        let mut b = Builder::new(d);
+        let mut any = false;
+        for (i, slot) in d[FIRST..].chunks(SLOT).enumerate().filter(|(_, s)| super::looks(s)) {
+            any |= read(&mut b, Some(&format!("Slot {}", i + 1)), slot, FIRST + i * SLOT).is_ok();
+        }
+        if !any {
+            return Err("no slot of this save is in use".into());
+        }
+        Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the emulator first.")))
+    }
+
+    #[cfg(test)]
+    mod tests {
+        use super::*;
+
+        #[test]
+        fn each_slot_reads_and_writes() {
+            let mut d = vec![0; SIZE];
+            d[..HEAD.len()].copy_from_slice(HEAD);
+            assert!(parse(&d).is_err());
+            let one = super::super::tests::sample();
+            for i in [0, 2] {
+                d[FIRST + i * SLOT..][..one.len()].copy_from_slice(&one);
+            }
+            let mut doc = parse(&d).unwrap();
+            assert_eq!(doc.to_bytes().unwrap(), d);
+            assert!(doc.view.get("Slot 2").is_none());
+            doc.set("/Slot 3/Hero/Gilt", 50_000.into()).unwrap();
+            doc.set("/Slot 1/Skills/Ice Crows", 3.into()).unwrap();
+            let again = parse(&doc.to_bytes().unwrap()).unwrap();
+            assert_eq!((again.view["Slot 1"]["Hero"]["Gilt"].as_i64(), again.view["Slot 3"]["Hero"]["Gilt"].as_i64()), (Some(1500), Some(50_000)));
+            assert_eq!(again.view["Slot 1"]["Skills"]["Ice Crows"], 3);
+            crate::edit_fuzz::edits_hold("sample", &d, 10);
+        }
+    }
+}
+
+fn path<'a>(slot: Option<&'a str>, group: &'a str, row: &'a str) -> Vec<&'a str> {
+    slot.into_iter().chain([group, row]).collect()
+}
+
+/// Everything a save shows, for the save `d` that starts at `from` in its file.
+fn read(b: &mut Builder, slot: Option<&str>, d: &[u8], from: usize) -> Result<(), String> {
     if !looks(d) {
         return Err("not a Darksiders II save".into());
     }
     let level = u32_at(d, LEVEL).filter(|n| (1..=TOP_LEVEL).contains(n)).ok_or("the hero's level could not be read")?;
     let purse = purse(d).ok_or("the hero's gilt could not be found in this save")?;
-    let played = u32_at(d, PLAYED).unwrap_or(0);
 
-    let mut b = Builder::new(d);
     // Cheat tools go past the game's limit: what the save has can stay.
-    b.ranged(&["Hero", "Gilt"], purse, Kind::I32, 0, MOST_GILT.max(u32_at(d, purse).map_or(0, i64::from)));
+    b.ranged(&path(slot, "Hero", "Gilt"), from + purse, Kind::I32, 0, MOST_GILT.max(u32_at(d, purse).map_or(0, i64::from)));
     if let Some(coins) = only(d, COINS).and_then(|at| u32_at(d, at + COINS.len())) {
-        b.info(&["Hero", "Boatman coins"], coins);
+        b.info(&path(slot, "Hero", "Boatman coins"), coins);
     }
     for (shown, id) in POTIONS {
         if let Some(at) = only(d, id).map(|at| at + id.len() + TO_COUNT).filter(|at| u32_at(d, *at).is_some_and(|n| i64::from(n) <= MOST_POTIONS)) {
-            b.ranged(&["Hero", shown], at, Kind::I32, 0, MOST_POTIONS);
+            b.ranged(&path(slot, "Hero", shown), from + at, Kind::I32, 0, MOST_POTIONS);
         }
     }
-    b.info(&["Hero", "Level"], level);
-    b.info(&["Hero", "Hours played"], (f64::from(played) / 360.0).round() / 10.0);
+    b.info(&path(slot, "Hero", "Level"), level);
+    if slot.is_none() {
+        let played = u32_at(d, PLAYED).unwrap_or(0);
+        b.info(&["Hero", "Hours played"], (f64::from(played) / 360.0).round() / 10.0);
+    }
 
     if let Some(start) = only(d, SKILLS) {
         let end = d.len().min(start + SKILL_BYTES);
@@ -93,12 +161,12 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
                 continue;
             };
             if (1..=SKILL_POINTS).contains(&i64::from(d[points])) {
-                b.ranged(&["Skills", &spaced(name).replace("Deaths", "Death's")], points, Kind::U8, 1, SKILL_POINTS);
+                b.ranged(&path(slot, "Skills", &spaced(name).replace("Deaths", "Death's")), from + points, Kind::U8, 1, SKILL_POINTS);
             }
             at = points;
         }
     }
-    Ok(b.finish(KIND, Checksum::None))
+    Ok(())
 }
 
 #[cfg(test)]
@@ -111,7 +179,7 @@ mod tests {
         out.extend(s.as_bytes());
     }
 
-    fn sample() -> Vec<u8> {
+    pub(super) fn sample() -> Vec<u8> {
         let mut d = MAGIC.to_vec();
         d.resize(0x46, 0);
         d[PLAYED..PLAYED + 4].copy_from_slice(&7200u32.to_le_bytes());

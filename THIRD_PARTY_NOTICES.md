@@ -482,6 +482,10 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [HWL-SaveEditor (Hyrule Warriors Legends save layout and limits; facts only, no code)](https://github.com/nedron92/HWL-SaveEditor) | nedron92 | facts only |
 | [EdiZon configs (where Super Mario Party keeps its Party Points and Hyrule Warriors: Definitive Edition its materials; facts only)](https://github.com/WerWolv/EdiZon_CheatsConfigsAndScripts) | WerWolv and contributors | facts only |
 | [BravelyDefault2 (Bravely Default II save layout and property names)](https://github.com/turtle-insect/BravelyDefault2) | turtle-insect | GPL-3.0 |
+| [DQ7 (Dragon Quest VII 3DS checksum, field positions and limits)](https://github.com/turtle-insect/DQ7) | turtle-insect | GPL-3.0 |
+| [DQB1 (Dragon Quest Builders field positions and limits)](https://github.com/turtle-insect/DQB1) | turtle-insect | GPL-3.0 |
+| [apollo-patches (field positions, limits and names of CRYSTAR, Dragon Star Varnir and Digimon Story: Cyber Sleuth for the PS Vita)](https://github.com/bucanero/apollo-patches) | bucanero and contributors | GPL-3.0-or-later |
+| [game-tools-collection (Donkey Kong Land save layout, names and sum)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
 | [GameSaveEditor (Trails in the Sky, SC, the 3rd and Trails of Cold Steel save offsets and item names)](https://github.com/Stormwave/SaveEditor) | Andrew Cornforth, Stormwave and contributors | GPL-3.0 |
 | [Universal Koei Tecmo Save Editor (Warriors Orochi 1, 3 Ultimate and 4, Samurai Warriors 2, 4-II and 5, Dynasty Warriors 7 XL and Warriors All-Stars envelopes, key derivation and field offsets, and the Atelier Sophie/Firis layouts, ported)](https://github.com/Sanrenan/Universal-Koei-Tecmo-Save-Editor) | Sanrenan | MIT |
 | [nier_replicant (save layout)](https://github.com/dskrypa/nier_replicant) | dskrypa | MIT |
@@ -724,6 +728,8 @@ Copyright notices of the projects above whose code or tables were used:
 - animalwellsave (Animal Well save layout and names): Copyright (c) 2024 Christopher J. Kucera. Licensed under GPL-3.0.
 - MLSS_SE (Superstar Saga 3DS save layout): Copyright (c) 2018 Cefo14. Licensed under MIT.
 - ML1 and UnicornOverlord (Superstar Saga 3DS items, Unicorn Overlord save layout): Copyright (c) turtle-insect. Licensed under GPL-3.0.
+- DQ7 and DQB1 (Dragon Quest VII and Dragon Quest Builders save layouts): Copyright (c) turtle-insect. Licensed under GPL-3.0.
+- game-tools-collection (Donkey Kong Land save layout, names and sum): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
 - uo-save-editor (Unicorn Overlord levels, ids and field positions): Copyright (c) 2026 Neliphew. Licensed under MIT.
 - mario-kart-world-save-editor (Mario Kart World character and costume ids): Copyright (c) 2026 Ca1nM. Licensed under MIT.
 - OC2SaveDecryption (Overcooked! 2 save encryption, ported): Copyright (c) WTassoux. Licensed under Apache-2.0.

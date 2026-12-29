@@ -77482,6 +77482,237 @@ Game screen: Ryo
 Game screen: Ryo and medals
 = Экран игры: рё и медали
 
+Game screen: JC Denton's credits, skill points and bioelectric energy
+= Экран игры: кредиты, очки навыков и биоэлектрическая энергия JC Denton
+
+Boulders cleared
+= Убранные валуны
+
+Factor Points
+= Очки фактора
+
+Has a bomb
+= Есть бомба
+
+Item number
+= Номер предмета
+
+Little sisters
+= Младшие сёстры
+
+Madness (100 = 1%)
+= Безумие (100 = 1%)
+
+Paragon level
+= Уровень парагона
+
+Red Balloons
+= Красные шары
+
+World 1 east
+= Мир 1, восток
+
+World 1 south
+= Мир 1, юг
+
+account.dat from a save copied off the console. Normal, Hardcore and seasonal heroes share their currencies in groups of their own. Close the emulator first.
+= account.dat из сохранения, скопированного с консоли. У обычных, героических и сезонных персонажей общая валюта в своих группах. Сначала закройте эмулятор.
+
+Group 1
+= Группа 1
+
+Group 2
+= Группа 2
+
+Group 3
+= Группа 3
+
+Group 4
+= Группа 4
+
+Key 1
+= Ключ 1
+
+Key 2
+= Ключ 2
+
+Key 3
+= Ключ 3
+
+0000.bin and the other numbered saves
+= 0000.bin и остальные сохранения с номерами
+
+1-10
+= 1-10
+
+1-2
+= 1-2
+
+1-3
+= 1-3
+
+1-4
+= 1-4
+
+1-5
+= 1-5
+
+1-6
+= 1-6
+
+1-7
+= 1-7
+
+1-8
+= 1-8
+
+1-9
+= 1-9
+
+2-1
+= 2-1
+
+2-2
+= 2-2
+
+2-3
+= 2-3
+
+2-4
+= 2-4
+
+2-5
+= 2-5
+
+2-6
+= 2-6
+
+2-7
+= 2-7
+
+2-8
+= 2-8
+
+3-1
+= 3-1
+
+3-2
+= 3-2
+
+3-3
+= 3-3
+
+3-4
+= 3-4
+
+3-5
+= 3-5
+
+3-6
+= 3-6
+
+3-7
+= 3-7
+
+3-8
+= 3-8
+
+4-1
+= 4-1
+
+4-2
+= 4-2
+
+4-3
+= 4-3
+
+4-4
+= 4-4
+
+4-5
+= 4-5
+
+4-6
+= 4-6
+
+4-7
+= 4-7
+
+4-8
+= 4-8
+
+A decrypted PS4 save, or shadPS4\\user\\savedata\\1\\<CUSA id>
+= Расшифрованное сохранение PS4 или shadPS4\\user\\savedata\\1\\<CUSA ID>
+
+Charlotta
+= Charlotta
+
+Faria
+= Faria
+
+Game screen: bananas, Banana Coins and red balloons
+= Экран игры: бананы, банановые монеты и красные шары
+
+Game screen: cash and nitro of each player, the experience of every car, the cars you own and the keys found on each track
+= Экран игры: деньги и нитро каждого игрока, опыт каждой машины, ваши машины и ключи, найденные на каждой трассе
+
+Game screen: coins, and how many of each thing the backpack and storage hold
+= Экран игры: монеты и количество каждой вещи в рюкзаке и хранилище
+
+Game screen: each character's level, experience, current HP and SP, the eight stats and mana
+= Экран игры: уровень, опыт, текущие HP и SP, восемь характеристик и мана каждого персонажа
+
+Game screen: essence, the level, experience and stats of all four fighters, materials and food
+= Экран игры: эссенция, уровень, опыт и характеристики всех четырёх бойцов, материалы и еда
+
+Game screen: gilt, health and wrath potions, and the points in every skill Death has learned, for every slot
+= Экран игры: золото, зелья здоровья и гнева и очки каждого навыка, изученного Смертью, для каждого слота
+
+Game screen: gold, Blood Shards, crafting materials and Greater Rift Keystones, apart for normal, Hardcore and seasonal heroes
+= Экран игры: золото, кровавые осколки, материалы для ремесла и ключи великих порталов, отдельно для обычных, героических и сезонных персонажей
+
+Game screen: gold, madness, every character's experience and Factor Points, the bonds, and the growth, fullness and madness of the little sisters
+= Экран игры: золото, безумие, опыт и очки фактора каждого персонажа, узы, а также рост, сытость и безумие младших сестёр
+
+Game screen: gold, the bank, casino tokens, mini medals, and the level, experience and stats of all six characters
+= Экран игры: золото, банк, фишки казино, мини-медали, а также уровень, опыт и характеристики всех шести персонажей
+
+Game screen: money, stamina, the date, the things in the bag, and the affection and stress of your animals
+= Экран игры: деньги, выносливость, дата, вещи в сумке, а также привязанность и стресс животных
+
+Game screen: the builder's HP, attack and defence, and how many of each thing the bag and the chest hold
+= Экран игры: HP, атака и защита строителя и количество каждой вещи в сумке и сундуке
+
+Game screen: the open levels, the level you are on, the boulders cleared and the play time of every slot
+= Экран игры: открытые уровни, текущий уровень, убранные валуны и время игры каждого слота
+
+Game screen: yen, party memory, the ABI, CAM and personality of the party's Digimon, and the items you own
+= Экран игры: иены, память группы, ABI, CAM и характер дигимонов в группе и ваши предметы
+
+Karikaro
+= Karikaro
+
+Laponette
+= Laponette
+
+Minessa
+= Minessa
+
+Slot 1: Skills
+= Слот 1: Навыки
+
+Slot 2: Skills
+= Слот 2: Навыки
+
+Slot 3: Skills
+= Слот 3: Навыки
+
+Slot 4: Skills
+= Слот 4: Навыки
+
+save.001 and up
+= save.001 и далее
+
 Game screen: credits and sorties
 = Экран игры: кредиты и вылеты
 
