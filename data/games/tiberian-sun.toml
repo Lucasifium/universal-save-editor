@@ -1,0 +1,21 @@
+name = "Command & Conquer: Tiberian Sun"
+tab = "Sides"
+accent = [90, 150, 60]
+kind = "Tiberian Sun save"
+markers = ["/Your side/Credits"]
+subtitle = '''Close the game first.'''
+tiles = [
+    ["Side", "/Your side/Name"],
+    ["Credits", "/Your side/Credits"],
+]
+
+[[sections]]
+title = "Your side"
+rows = [
+    ["Credits", "/Your side/Credits"],
+]
+
+[[tables]]
+title = "Other sides"
+path = "/Other sides"
+cols = [["Credits", "/Credits"]]

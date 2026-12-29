@@ -70217,6 +70217,609 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 {0}: bonuses
 = {0}: premie
 
+Sprint stamina
+= Wytrzymałość sprintu
+
+Breath-holding stamina
+= Wytrzymałość wstrzymania oddechu
+
+Primary weapon durability
+= Trwałość broni głównej
+
+Contact grenades
+= Granaty uderzeniowe
+
+Handguns
+= Broń krótka
+
+Last zone open
+= Ostatnia otwarta strefa
+
+Last scene open
+= Ostatnia otwarta scena
+
+Drones destroyed
+= Zniszczone drony
+
+Anar-Chi
+= Anar-Chi
+
+Luminaries
+= Luminaria
+
+Held
+= Posiadane
+
+Smash dash
+= Szarża
+
+Ghost dash
+= Widmowy zryw
+
+Spice (tens of kg)
+= Przyprawa (dziesiątki kg)
+
+Spice skill
+= Umiejętność: przyprawa
+
+Military skill
+= Umiejętność: wojsko
+
+Ecology skill
+= Umiejętność: ekologia
+
+People (tens)
+= Ludzie (dziesiątki)
+
+Troop equipment
+= Wyposażenie oddziałów
+
+Harvesters
+= Żniwiarki
+
+Ornithopters
+= Ornitoptery
+
+Krys knives
+= Krysnoże
+
+Laser guns
+= Broń laserowa
+
+Weirding modules
+= Moduły dziwne
+
+Atomics
+= Atomówki
+
+Bulbs
+= Cebulki
+
+Spice field
+= Pole przyprawy
+
+Spice density
+= Gęstość przyprawy
+
+A save of the Amiga or Atari ST version, or of GLFrontier. Close the game first.
+= Zapis z wersji na Amigę lub Atari ST albo z GLFrontier. Najpierw zamknij grę.
+
+Federal points
+= Punkty Federacji
+
+Imperial points
+= Punkty Imperium
+
+Registration
+= Rejestracja
+
+Drive
+= Napęd
+
+Free cargo space
+= Wolne miejsce w ładowni
+
+Laser Cooling Booster
+= Chłodzenie lasera
+
+Auto Refueller
+= Automatyczne tankowanie
+
+Military Cameras
+= Kamery wojskowe
+
+ECM System
+= System ECM
+
+Fuel Scoop
+= Czerpak paliwa
+
+Autopilot
+= Autopilot
+
+Radar Mapper
+= Mapper radarowy
+
+Naval ECM System
+= Wojskowy system ECM
+
+Hyperspace Cloud Analyser
+= Analizator chmur nadprzestrzennych
+
+Fighter Launch Device
+= Wyrzutnia myśliwców
+
+Energy Bomb
+= Bomba energetyczna
+
+Escape Capsule
+= Kapsuła ratunkowa
+
+Energy Booster Unit
+= Wzmacniacz energii
+
+Cargo Scoop Conversion
+= Przeróbka na czerpak ładunku
+
+Atmospheric Shielding
+= Osłona atmosferyczna
+
+Animal empathy
+= Empatia ze zwierzętami
+
+Bluff
+= Blefowanie
+
+Disable device
+= Unieszkodliwianie mechanizmów
+
+Knowledge (arcana)
+= Wiedza (tajemna)
+
+Move silently
+= Ciche poruszanie
+
+Open lock
+= Otwieranie zamków
+
+Use magic device
+= Używanie magicznych urządzeń
+
+Wilderness lore
+= Wiedza o dziczy
+
+Cogs collected
+= Zebrane trybiki
+
+Blocks collected
+= Zebrane bloki
+
+Blocks built
+= Zbudowane bloki
+
+Blue crates smashed
+= Rozbite niebieskie skrzynie
+
+Cogs
+= Trybiki
+
+Time trial unlocked
+= Próba czasowa odblokowana
+
+Pickups
+= Podniesienia
+
+Extra sectors
+= Dodatkowe sektory
+
+Neighborhood skill points
+= Punkty umiejętności dzielnicy
+
+Rewire kits
+= Zestawy do przepinania
+
+Remnants and relics
+= Szczątki i relikty
+
+Hand moves
+= Techniki rąk
+
+Leg moves
+= Techniki nóg
+
+Throws
+= Rzuty
+
+Capsule toys
+= Zabawki z kapsułek
+
+Tour of duty score
+= Wynik tury
+
+Corellian Cross
+= Corellian Cross
+
+Mantooine Medallion
+= Mantooine Medallion
+
+Star of Alderaan
+= Star of Alderaan
+
+Pilot Proving Ground
+= Poligon pilotów
+
+Tours of duty
+= Tury bojowe
+
+Historical missions
+= Misje historyczne
+
+Tour missions
+= Misje tury
+
+Hiryu
+= Hiryu
+
+Close the browser first.
+= Najpierw zamknij przeglądarkę.
+
+The save you export in the options, as a text file. Close the game first.
+= Zapis wyeksportowany w opcjach, jako plik tekstowy. Najpierw zamknij grę.
+
+Infinity gems
+= Klejnoty nieskończoności
+
+Active infinity tokens
+= Aktywne żetony nieskończoności
+
+Inactive infinity tokens
+= Nieaktywne żetony nieskończoności
+
+Highest cleared level
+= Najwyższy ukończony poziom
+
+Valor points
+= Punkty męstwa
+
+Stars found
+= Znalezione gwiazdy
+
+Story objects found
+= Znalezione przedmioty z opowieści
+
+Jump force
+= Siła skoku
+
+Turok
+= Turok
+
+Life force
+= Siła życiowa
+
+Tek arrows
+= Strzały tek
+
+Explosive shells
+= Naboje wybuchowe
+
+Tek bow
+= Łuk tek
+
+Front weapon power
+= Moc broni przedniej
+
+Rear weapon power
+= Moc broni tylnej
+
+Game screen: health, ammo, grenades, skills and unlocked weapons
+= Ekran gry: zdrowie, amunicja, granaty, umiejętności i odblokowane bronie
+
+Game screen: the scene you go on from and the chapters that are open
+= Ekran gry: scena, od której grasz dalej, i otwarte rozdziały
+
+Game screen: credits, weapon upgrades, mission stars and scores
+= Ekran gry: kredyty, ulepszenia broni, gwiazdki i wyniki misji
+
+Game screen: cash, followers, skill points and stats of each fighter, and the bag
+= Ekran gry: gotówka, obserwujący, punkty umiejętności i statystyki każdego wojownika oraz torba
+
+Game screen: luminaries and Dawn's abilities
+= Ekran gry: luminaria i zdolności Dawn
+
+Game screen: spice, Fremen troops and the equipment in every place
+= Ekran gry: przyprawa, oddziały Fremenów i wyposażenie w każdym miejscu
+
+Game screen: money, kills, the ship, its fuel and equipment
+= Ekran gry: pieniądze, zestrzelenia, statek, jego paliwo i wyposażenie
+
+The savs folder of GLFrontier
+= Folder savs programu GLFrontier
+
+Game screen: party gold, reputation, and each character's experience, hit points, abilities and skills
+= Ekran gry: złoto i reputacja drużyny oraz doświadczenie, punkty życia, atrybuty i umiejętności każdej postaci
+
+Game screen: cogs, deaths and time trials of each level
+= Ekran gry: trybiki, śmierci i próby czasowe każdego poziomu
+
+Game screen: lives and score
+= Ekran gry: życia i wynik
+
+Game screen: the extra sectors that are open, with best times
+= Ekran gry: otwarte dodatkowe sektory i najlepsze czasy
+
+Game screen: experience, support, medkits, lockpicks, rewire kits, weapons and gear
+= Ekran gry: doświadczenie, wsparcie, apteczki, wytrychy, zestawy do przepinania, broń i wyposażenie
+
+Game screen: money, tokens, moves and capsule toys
+= Ekran gry: pieniądze, żetony, techniki i zabawki z kapsułek
+
+Game screen: rank, medals, training levels and scores, and tour of duty missions
+= Ekran gry: stopień, medale, poziomy i wyniki treningu oraz misje tury
+
+Game screen: health, difficulty and Hiryu's moves
+= Ekran gry: zdrowie, poziom trudności i ruchy Hiryu
+
+Game screen: unlocked fighters
+= Ekran gry: odblokowani wojownicy
+
+Game screen: gold, tokens, gems, heroes, guardians and spells
+= Ekran gry: złoto, żetony, klejnoty, bohaterowie, strażnicy i zaklęcia
+
+The save the game exports in its options
+= Zapis eksportowany w opcjach gry
+
+Game screen: stars and jump height
+= Ekran gry: gwiazdy i wysokość skoku
+
+Game screen: lives, life force, ammunition and weapons
+= Ekran gry: życia, siła życiowa, amunicja i broń
+
+Game screen: cash, weapon power and difficulty of every save
+= Ekran gry: gotówka, moc broni i poziom trudności każdego zapisu
+
+Game screen: gold and lumber
+= Ekran gry: złoto i drewno
+
+Club and mace
+= Maczuga i buzdygan
+
+Shield battle
+= Walka tarczą
+
+Attack magic
+= Magia ataku
+
+Defense magic
+= Magia obrony
+
+Charm magic
+= Magia uroku
+
+Money (hellers)
+= Pieniądze (halerze)
+
+Max life points
+= Maks. punkty życia
+
+Astral points
+= Punkty astralne
+
+Max astral points
+= Maks. punkty astralne
+
+Negative attributes
+= Cechy negatywne
+
+Superstition
+= Przesądność
+
+Acrophobia
+= Lęk wysokości
+
+Claustrophobia
+= Klaustrofobia
+
+Avarice
+= Chciwość
+
+Necrophobia
+= Lęk przed zmarłymi
+
+Curiosity
+= Ciekawość
+
+Violent temper
+= Porywczość
+
+Cutting weapons
+= Broń sieczna
+
+Pointed weapons
+= Broń kłująca
+
+Pole arms
+= Broń drzewcowa
+
+Thrown weapons
+= Broń miotana
+
+Physical control
+= Panowanie nad ciałem
+
+Self control
+= Samokontrola
+
+Hiding
+= Ukrywanie się
+
+Carousing
+= Picie
+
+Converting
+= Nawracanie
+
+Seduction
+= Uwodzenie
+
+Lying
+= Kłamanie
+
+Appraising
+= Wycena
+
+Binding
+= Krępowanie
+
+Orientation
+= Orientacja
+
+Herb lore
+= Wiedza o ziołach
+
+Ancient tongues
+= Dawne języki
+
+Geography
+= Geografia
+
+History
+= Historia
+
+Rituals
+= Rytuały
+
+Read and write
+= Czytanie i pisanie
+
+Tongues
+= Języki
+
+Craft
+= Rzemiosło
+
+Train animals
+= Tresura zwierząt
+
+Cheating
+= Szulerstwo
+
+Treat disease
+= Leczenie chorób
+
+Locks
+= Zamki
+
+Danger sense
+= Wyczucie niebezpieczeństwa
+
+Game screen: each character's money, life points, attributes and skills
+= Ekran gry: pieniądze, punkty życia, cechy i umiejętności każdej postaci
+
+Game screen: gold, fame, attributes, skills and unspent points
+= Ekran gry: złoto, sława, cechy, umiejętności i niewydane punkty
+
+Game screen: money, the characters and the bag
+= Ekran gry: pieniądze, postacie i torba
+
+Game screen: Drake's attributes, hit points and skills
+= Ekran gry: cechy, punkty wytrzymałości i umiejętności Drake'a
+
+Weapon use
+= Władanie bronią
+
+Detect magic
+= Wykrycie magii
+
+Trigger
+= Wyzwolenie
+
+Dazzle
+= Oślepienie
+
+Zap
+= Zap
+
+Calm
+= Uspokojenie
+
+Flame dart
+= Ognista strzała
+
+Fetch
+= Przywołanie przedmiotu
+
+Food rations
+= Racje żywnościowe
+
+Magic mushrooms
+= Magiczne grzyby
+
+Mana potions
+= Mikstury many
+
+Vigor potions
+= Mikstury wigoru
+
+Times
+= Liczba razy
+
+Blessings
+= Błogosławieństwa
+
+Callings
+= Powołania
+
+Boss kills while blessed
+= Bossowie pokonani z błogosławieństwem
+
+Game screen: the hero's attributes, skills, spells, money and items
+= Ekran gry: cechy, umiejętności, zaklęcia, pieniądze i przedmioty bohatera
+
+Game screen: runs, aspects, weapons, seeds, blessings, relics and boss kills
+= Ekran gry: podejścia, aspekty, bronie, nasiona, błogosławieństwa, relikty i pokonani bossowie
+
+Robe
+= Szata
+
+Scarf length
+= Długość szalika
+
+Journeys
+= Podróże
+
+Symbol
+= Symbol
+
+Journeys completed
+= Ukończone podróże
+
+Symbols found
+= Znalezione symbole
+
+Symbol 1
+= Symbol 1
+
+Symbol 2
+= Symbol 2
+
+Symbol 3
+= Symbol 3
+
+Symbol 4
+= Symbol 4
+
+Game screen: robe, scarf length, symbols found and journeys completed
+= Ekran gry: szata, długość szalika, znalezione symbole i ukończone podróże
+
+Close the game first. The values before this adventure come back when you leave it unfinished.
+= Najpierw zamknij grę. Wartości sprzed tej przygody wracają, gdy przerwiesz ją przed końcem.
+
+Before this adventure
+= Przed tą przygodą
+
+Game screen: coins, stars, score and the size of the bag
+= Ekran gry: monety, gwiazdy, wynik i rozmiar torby
+
 Opens with every value of the progress file by name: stars, scores and challenges of each level, unlocked parts and sandboxes
 = Otwiera każdą wartość pliku postępu z nazwą: gwiazdki, wyniki i wyzwania każdego poziomu, odblokowane części i piaskownice
 

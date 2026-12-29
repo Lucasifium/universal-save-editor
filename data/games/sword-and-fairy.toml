@@ -1,0 +1,28 @@
+name = "Chinese Paladin: Sword and Fairy (new edition)"
+tab = "Party"
+accent = [200, 80, 90]
+kind = "Sword and Fairy save"
+markers = ["/Party/Money"]
+subtitle = '''Close the game first.'''
+tiles = [["Money", "/Party/Money"]]
+
+[[sections]]
+title = "Party"
+rows = [
+    ["Money", "/Party/Money"],
+]
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+cols = [["Level", "/Level"], ["Experience", "/Experience"], ["Health", "/Health"], ["Max health", "/Max health"], ["Mana", "/Mana"], ["Max mana", "/Max mana"]]
+
+[[tables]]
+title = "Stats"
+path = "/Characters"
+cols = [["Attack", "/Attack"], ["Magic attack", "/Magic attack"], ["Defense", "/Defense"], ["Speed", "/Speed"], ["Luck", "/Luck"]]
+
+[[tables]]
+title = "Bag"
+path = "/Bag"
+cols = [["Quantity", ""]]

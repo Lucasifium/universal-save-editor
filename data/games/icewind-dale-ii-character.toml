@@ -1,0 +1,21 @@
+name = "Icewind Dale II (character)"
+tab = "Party"
+accent = [120, 150, 190]
+kind = "Icewind Dale II character"
+markers = ["/Characters"]
+subtitle = '''Close the game first.'''
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+cols = [["Class", "/Class"], ["Experience", "/Experience"], ["Hit points", "/Hit points"], ["Max hit points", "/Max hit points"], ["Unspent skill points", "/Unspent skill points"]]
+
+[[tables]]
+title = "Abilities"
+path = "/Characters"
+cols = [["Strength", "/Abilities/Strength"], ["Dexterity", "/Abilities/Dexterity"], ["Constitution", "/Abilities/Constitution"], ["Intelligence", "/Abilities/Intelligence"], ["Wisdom", "/Abilities/Wisdom"], ["Charisma", "/Abilities/Charisma"]]
+
+[[tables]]
+title = "Skills"
+path = "/Characters"
+cols = [["Alchemy", "/Skills/Alchemy"], ["Animal empathy", "/Skills/Animal empathy"], ["Bluff", "/Skills/Bluff"], ["Concentration", "/Skills/Concentration"], ["Diplomacy", "/Skills/Diplomacy"], ["Disable device", "/Skills/Disable device"], ["Hide", "/Skills/Hide"], ["Intimidate", "/Skills/Intimidate"], ["Knowledge (arcana)", "/Skills/Knowledge (arcana)"], ["Move silently", "/Skills/Move silently"], ["Open lock", "/Skills/Open lock"], ["Pick pocket", "/Skills/Pick pocket"], ["Search", "/Skills/Search"], ["Spellcraft", "/Skills/Spellcraft"], ["Use magic device", "/Skills/Use magic device"], ["Wilderness lore", "/Skills/Wilderness lore"]]

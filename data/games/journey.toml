@@ -1,0 +1,22 @@
+name = "Journey"
+tab = "Traveller"
+accent = [210, 140, 60]
+kind = "Journey save"
+markers = ["/Traveller/Scarf length"]
+subtitle = '''Close the game first.'''
+tiles = [["Robe", "/Traveller/Robe"], ["Scarf length", "/Traveller/Scarf length"], ["Journeys", "/Traveller/Journeys completed"]]
+
+[[sections]]
+title = "Traveller"
+rows = [
+    ["Robe", "/Traveller/Robe"],
+    ["Symbol", "/Traveller/Symbol"],
+    ["Scarf length", "/Traveller/Scarf length"],
+    ["Place", "/Traveller/Place"],
+    ["Journeys completed", "/Traveller/Journeys completed"],
+]
+
+[[tables]]
+title = "Symbols found"
+path = "/Symbols found"
+cols = [["Symbol 1", "/Symbol 1"], ["Symbol 2", "/Symbol 2"], ["Symbol 3", "/Symbol 3"], ["Symbol 4", "/Symbol 4"]]
