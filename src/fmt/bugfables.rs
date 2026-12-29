@@ -90,7 +90,7 @@ fn item(id: i64) -> String {
     names().iter().find(|n| n.kind == "item" && n.id == id).map_or_else(|| format!("Item {id}"), |n| n.name.to_string())
 }
 
-fn xor(text: &str) -> Option<String> {
+pub(super) fn xor(text: &str) -> Option<String> {
     text.chars().map(|c| char::from_u32(c as u32 ^ KEY)).collect()
 }
 

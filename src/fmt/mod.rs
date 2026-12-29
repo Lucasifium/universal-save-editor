@@ -263,6 +263,7 @@ pub mod rainworld;
 pub mod madden;
 pub mod madmax;
 pub mod bugfables;
+pub mod console_wrap;
 pub mod cookieclicker;
 pub mod avowed;
 pub mod constance;
