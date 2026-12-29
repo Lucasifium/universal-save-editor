@@ -138,7 +138,7 @@ const START: &[u8] = b"FITini";
 /// Where each text is and how it is kept.
 fn packets(d: &[u8]) -> Option<Vec<(Range<usize>, u32)>> {
     let first = size_at(d, 4)?;
-    let n = (first % 4 == 0 && (16..4096).contains(&first) && first < d.len()).then_some(first / 4 - 2)?;
+    let n = (first % 4 == 0 && (16..4096).contains(&first) && first < d.len()).then(|| first / 4 - 2)?;
     let place = |i: usize| if i == n { (d.len(), 0) } else { ((le32(d, 8 + 4 * i) & PLACE) as usize, le32(d, 8 + 4 * i) >> PACKING) };
     (0..n)
         .map(|i| {
