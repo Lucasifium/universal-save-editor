@@ -140,6 +140,7 @@
 - New screen: Tales of Legendia for the PlayStation 2 (money, every character's level and stats).
 - New screen: Burnout Dominator for the PlayStation 2 (points and medals).
 - New screen: Burnout 3: Takedown for the PlayStation 2 (points, medals and races with each car).
+- New screen: Deus Ex: The Conspiracy for the PlayStation 2 (credits, skill points and bioelectric energy).
 - New screen: Black for the PlayStation 2 (unlocked missions, kills and headshots).
 - New screen: Tales of Destiny for the PlayStation (money, every character's level and stats).
 - New screen: Alundra for the PlayStation (money, life and magic, gear).

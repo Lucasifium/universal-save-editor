@@ -1993,6 +1993,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("SoulCalibur II (GameCube and PlayStation 2)", "action"),
     ("Suikoden IV (PlayStation 2)", "rpg"),
     ("Black (PlayStation 2)", "action"),
+    ("Deus Ex: The Conspiracy (PlayStation 2)", "action"),
     ("Burnout 3: Takedown (PlayStation 2)", "simulation"),
     ("Burnout Dominator (PlayStation 2)", "simulation"),
     ("Tales of Legendia (PlayStation 2)", "rpg"),

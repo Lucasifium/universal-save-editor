@@ -50,6 +50,14 @@ pub fn deflate(d: &[u8], level: u32) -> Vec<u8> {
     z.write_all(d).and_then(|()| z.finish()).expect("writing to memory")
 }
 
+/// Raw deflate data a few percent smaller than `deflate` at level 9, and much slower to make.
+pub fn deflate_small(d: &[u8]) -> Vec<u8> {
+    let options = zopfli::Options { iteration_count: 5.try_into().expect("not zero"), ..Default::default() };
+    let mut out = vec![];
+    zopfli::compress(options, zopfli::Format::Deflate, d, &mut out).expect("writing to memory");
+    out
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
