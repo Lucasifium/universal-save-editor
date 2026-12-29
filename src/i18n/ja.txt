@@ -80829,6 +80829,159 @@ Terabytes, first count
 Terabytes, second count
 = テラバイト(2つ目)
 
+Tasks
+= タスク
+
+The saves in the game's own folder in Documents. Which puzzles are solved, with the play time shown. Close the game first.
+= 「ドキュメント」にあるゲームのフォルダー内のセーブ。解いたパズル（プレイ時間も表示）。先にゲームを終了してください。
+
+The saves in the game's own folder in Documents. Which puzzles are solved. Close the game first.
+= 「ドキュメント」にあるゲームのフォルダー内のセーブ。解いたパズル。先にゲームを終了してください。
+
+Game screen: which puzzles are solved
+= ゲーム画面: 解いたパズル
+
+The saves in the game's own folder in Documents. Your money and which puzzles are solved. Close the game first.
+= 「ドキュメント」にあるゲームのフォルダー内のセーブ。所持金と解いたパズル。先にゲームを終了してください。
+
+Game screen: your money and which puzzles are solved
+= ゲーム画面: 所持金と解いたパズル
+
+The saves in the game's own folder in Documents. Which puzzles are solved and the list of tasks. Close the game first.
+= 「ドキュメント」にあるゲームのフォルダー内のセーブ。解いたパズルとタスクの一覧。先にゲームを終了してください。
+
+Game screen: which puzzles are solved and the list of tasks
+= ゲーム画面: 解いたパズルとタスクの一覧
+
+The saves in the game's own folder in Documents. What your phone can do and the list of tasks. Close the game first.
+= 「ドキュメント」にあるゲームのフォルダー内のセーブ。電話で使える機能とタスクの一覧。先にゲームを終了してください。
+
+Game screen: what your phone can do and the list of tasks
+= ゲーム画面: 電話で使える機能とタスクの一覧
+
+The saves in the game's own folder in Documents. Your money, what your phone can do and the list of tasks. Close the game first.
+= 「ドキュメント」にあるゲームのフォルダー内のセーブ。所持金、電話で使える機能、タスクの一覧。先にゲームを終了してください。
+
+Game screen: your money, what your phone can do and the list of tasks
+= ゲーム画面: 所持金、電話で使える機能、タスクの一覧
+
+%USERPROFILE%\Documents\Ransom of the Seven Ships
+= %USERPROFILE%\Documents\Ransom of the Seven Ships
+
+%USERPROFILE%\Documents\Secret of the Scarlet Hand
+= %USERPROFILE%\Documents\Secret of the Scarlet Hand
+
+%USERPROFILE%\Documents\Shadow at the Water's Edge
+= %USERPROFILE%\Documents\Shadow at the Water's Edge
+
+%USERPROFILE%\Documents\Tomb of the Lost Queen
+= %USERPROFILE%\Documents\Tomb of the Lost Queen
+
+%USERPROFILE%\Documents\Trail of the Twister
+= %USERPROFILE%\Documents\Trail of the Twister
+
+Weak foot accuracy
+= 逆足精度
+
+Weak foot frequency
+= 逆足頻度
+
+Dribble accuracy
+= ドリブル精度
+
+Dribble speed
+= ドリブルスピード
+
+Short pass accuracy
+= ショートパス精度
+
+Short pass speed
+= ショートパススピード
+
+Long pass accuracy
+= ロングパス精度
+
+Long pass speed
+= ロングパススピード
+
+Shot accuracy
+= シュート精度
+
+Shot power
+= シュート力
+
+Shot technique
+= シュートテクニック
+
+Free kick accuracy
+= FK精度
+
+Swerve
+= カーブ
+
+Heading
+= ヘディング精度
+
+Goalkeeping
+= GKスキル
+
+Defense and mentality
+= 守備とメンタル
+
+KONAMI-WIN32PES6OPT in Documents\KONAMI\Pro Evolution Soccer 6\save\folder1. Every player's abilities, age and height. Close the game first.
+= Documents\KONAMI\Pro Evolution Soccer 6\save\folder1 の KONAMI-WIN32PES6OPT。全選手の能力、年齢、身長。先にゲームを終了してください。
+
+Game screen: every player's abilities, age and height
+= ゲーム画面: 全選手の能力、年齢、身長
+
+Hero's skills
+= 主人公のスキル
+
+Demons
+= 悪魔
+
+Demons' skills
+= 悪魔のスキル
+
+App Points
+= アプリポイント
+
+sdds4game1.sav and sdds4game2.sav from a decrypted 3DS save. Macca, App Points, and Flynn's and each demon's HP, MP, stats and skills. Close the emulator first.
+= 復号した3DSセーブの sdds4game1.sav と sdds4game2.sav。マッカ、アプリポイント、フリンと各悪魔のHP、MP、能力値、スキル。先にエミュレーターを終了してください。
+
+Game screen: Macca, App Points, and Flynn's and each demon's HP, MP, stats and skills
+= ゲーム画面: マッカ、アプリポイント、フリンと各悪魔のHP、MP、能力値、スキル
+
+Yo-kai
+= 妖怪
+
+game1.yw to game3.yw from a decrypted 3DS save. Money, the level of each Yo-kai, and how many of each item and piece of equipment you have. Close the emulator first.
+= 復号した3DSセーブの game1.yw から game3.yw。所持金、各妖怪のレベル、どうぐとそうびの所持数。先にエミュレーターを終了してください。
+
+game1.yw to game3.yw from a decrypted 3DS save of version 1.0. Money, the level of each Yo-kai, and how many of each item and piece of equipment you have. Close the emulator first.
+= 復号した3DSセーブ（バージョン1.0）の game1.yw から game3.yw。所持金、各妖怪のレベル、どうぐとそうびの所持数。先にエミュレーターを終了してください。
+
+Game screen: money, the level of each Yo-kai, and items and equipment
+= ゲーム画面: 所持金、各妖怪のレベル、どうぐとそうび
+
+Rooms
+= 部屋
+
+Gold in treasure rooms
+= 宝物庫のゴールド
+
+A .SAV file from the game's SAVE folder, or from Deeper Dungeons. Your gold, and the rooms, spells, traps and doors you can use in this level. Close the game first.
+= ゲームの SAVE フォルダー、または Deeper Dungeons の .SAV ファイル。ゴールドと、このレベルで使える部屋、呪文、罠、扉。先にゲームを終了してください。
+
+Game screen: gold, and the rooms, spells, traps and doors you can use
+= ゲーム画面: ゴールドと、使える部屋、呪文、罠、扉
+
+Game screen: money and the level, HP and stats of all six characters of the first game
+= ゲーム画面：1作目の所持金と、6人全員のレベル、HP、能力値
+
+data1, data2 and so on in Batenkaitos1\Batenkaitos_Data\sd\py. You can change money and the level, HP and stats of all six characters of the first game.
+= Batenkaitos1\Batenkaitos_Data\sd\py の data1、data2 など。変更できるもの：1作目の所持金と、6人全員のレベル、HP、能力値。
+
 A PlayStation 2 save, on a memory card or exported as a single file. You can change money, essence, experience, and the quantity in each item slot.
 = PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：お金、アマハガネのエッセンス、経験値、各アイテム枠の個数。
 
