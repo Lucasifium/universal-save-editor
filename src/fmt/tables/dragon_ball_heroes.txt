@@ -1,0 +1,12 @@
+!kind|Super Dragon Ball Heroes World Mission save
+!size|1d6a8
+!is|0|1300000000000000
+!is|10|01000000
+!is|18|02000000
+!is|20|03000000
+!is|28|04000000
+!le|8|u32|999999999
+@tickets|1=Blue tickets|2=Gold tickets|3=Dark blue tickets
+Player>Zeni|8|u32|0..999999999
+&Tickets|10|8|3|tickets|0|u32|4|u16|1..999
+&Items|30|8|46|#|0|u32|4|u16|1..99

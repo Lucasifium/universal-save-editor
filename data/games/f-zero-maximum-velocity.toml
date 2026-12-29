@@ -1,0 +1,135 @@
+name = "F-Zero: Maximum Velocity"
+tab = "Grand Prix"
+accent = [60, 120, 210]
+kind = "F-Zero: Maximum Velocity save"
+markers = []
+subtitle = '''Close the emulator first.'''
+
+[[sections]]
+title = "Slot 1: Progress"
+rows = [
+    ["Championships won", "/Slot 1/Progress/Championships won"],
+    ["Extra machines", "/Slot 1/Progress/Extra machines"],
+    ["Jet Vermilion", "/Slot 1/Progress/Jet Vermilion"],
+    ["Queen class", "/Slot 1/Progress/Queen class"],
+    ["Championship", "/Slot 1/Progress/Championship"],
+]
+
+[[sections]]
+title = "Slot 1: Options"
+rows = [
+    ["Spare machines", "/Slot 1/Options/Spare machines"],
+    ["Controller", "/Slot 1/Options/Controller"],
+    ["Music", "/Slot 1/Options/Music"],
+]
+
+[[tables]]
+title = "Slot 1: Cleared circuits"
+path = "/Slot 1/Cleared circuits"
+cols = [["Completed", ""]]
+
+[[tables]]
+title = "Slot 1: Beginner"
+path = "/Slot 1/Beginner"
+cols = [["Pawn", "/Pawn"], ["Knight", "/Knight"], ["Bishop", "/Bishop"], ["Queen", "/Queen"]]
+
+[[tables]]
+title = "Slot 1: Standard"
+path = "/Slot 1/Standard"
+cols = [["Pawn", "/Pawn"], ["Knight", "/Knight"], ["Bishop", "/Bishop"], ["Queen", "/Queen"]]
+
+[[tables]]
+title = "Slot 1: Expert"
+path = "/Slot 1/Expert"
+cols = [["Pawn", "/Pawn"], ["Knight", "/Knight"], ["Bishop", "/Bishop"], ["Queen", "/Queen"]]
+
+[[tables]]
+title = "Slot 1: Master"
+path = "/Slot 1/Master"
+cols = [["Pawn", "/Pawn"], ["Knight", "/Knight"], ["Bishop", "/Bishop"], ["Queen", "/Queen"]]
+
+[[sections]]
+title = "Slot 2: Progress"
+rows = [
+    ["Championships won", "/Slot 2/Progress/Championships won"],
+    ["Extra machines", "/Slot 2/Progress/Extra machines"],
+    ["Jet Vermilion", "/Slot 2/Progress/Jet Vermilion"],
+    ["Queen class", "/Slot 2/Progress/Queen class"],
+    ["Championship", "/Slot 2/Progress/Championship"],
+]
+
+[[sections]]
+title = "Slot 2: Options"
+rows = [
+    ["Spare machines", "/Slot 2/Options/Spare machines"],
+    ["Controller", "/Slot 2/Options/Controller"],
+    ["Music", "/Slot 2/Options/Music"],
+]
+
+[[tables]]
+title = "Slot 2: Cleared circuits"
+path = "/Slot 2/Cleared circuits"
+cols = [["Completed", ""]]
+
+[[tables]]
+title = "Slot 2: Beginner"
+path = "/Slot 2/Beginner"
+cols = [["Pawn", "/Pawn"], ["Knight", "/Knight"], ["Bishop", "/Bishop"], ["Queen", "/Queen"]]
+
+[[tables]]
+title = "Slot 2: Standard"
+path = "/Slot 2/Standard"
+cols = [["Pawn", "/Pawn"], ["Knight", "/Knight"], ["Bishop", "/Bishop"], ["Queen", "/Queen"]]
+
+[[tables]]
+title = "Slot 2: Expert"
+path = "/Slot 2/Expert"
+cols = [["Pawn", "/Pawn"], ["Knight", "/Knight"], ["Bishop", "/Bishop"], ["Queen", "/Queen"]]
+
+[[tables]]
+title = "Slot 2: Master"
+path = "/Slot 2/Master"
+cols = [["Pawn", "/Pawn"], ["Knight", "/Knight"], ["Bishop", "/Bishop"], ["Queen", "/Queen"]]
+
+[[sections]]
+title = "Slot 3: Progress"
+rows = [
+    ["Championships won", "/Slot 3/Progress/Championships won"],
+    ["Extra machines", "/Slot 3/Progress/Extra machines"],
+    ["Jet Vermilion", "/Slot 3/Progress/Jet Vermilion"],
+    ["Queen class", "/Slot 3/Progress/Queen class"],
+    ["Championship", "/Slot 3/Progress/Championship"],
+]
+
+[[sections]]
+title = "Slot 3: Options"
+rows = [
+    ["Spare machines", "/Slot 3/Options/Spare machines"],
+    ["Controller", "/Slot 3/Options/Controller"],
+    ["Music", "/Slot 3/Options/Music"],
+]
+
+[[tables]]
+title = "Slot 3: Cleared circuits"
+path = "/Slot 3/Cleared circuits"
+cols = [["Completed", ""]]
+
+[[tables]]
+title = "Slot 3: Beginner"
+path = "/Slot 3/Beginner"
+cols = [["Pawn", "/Pawn"], ["Knight", "/Knight"], ["Bishop", "/Bishop"], ["Queen", "/Queen"]]
+
+[[tables]]
+title = "Slot 3: Standard"
+path = "/Slot 3/Standard"
+cols = [["Pawn", "/Pawn"], ["Knight", "/Knight"], ["Bishop", "/Bishop"], ["Queen", "/Queen"]]
+
+[[tables]]
+title = "Slot 3: Expert"
+path = "/Slot 3/Expert"
+cols = [["Pawn", "/Pawn"], ["Knight", "/Knight"], ["Bishop", "/Bishop"], ["Queen", "/Queen"]]
+
+[[tables]]
+title = "Slot 3: Master"
+path = "/Slot 3/Master"
+cols = [["Pawn", "/Pawn"], ["Knight", "/Knight"], ["Bishop", "/Bishop"], ["Queen", "/Queen"]]

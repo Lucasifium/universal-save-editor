@@ -1,0 +1,36 @@
+name = "Wulverblade (Switch)"
+tab = "Progress"
+accent = [150, 60, 50]
+kind = "Wulverblade save"
+markers = []
+subtitle = "Close the emulator first."
+
+[[tables]]
+title = "Levels"
+path = "/Levels"
+name = []
+cols = [["Completed", "/Completed"]]
+
+[[tables]]
+title = "Weapons"
+path = "/Weapons"
+name = []
+cols = [["Unlocked", "/Unlocked"]]
+
+[[tables]]
+title = "History"
+path = "/History"
+name = []
+cols = [["Unlocked", "/Unlocked"]]
+
+[[tables]]
+title = "Letters"
+path = "/Letters"
+name = []
+cols = [["Unlocked", "/Unlocked"]]
+
+[[tables]]
+title = "Research"
+path = "/Research"
+name = []
+cols = [["Unlocked", "/Unlocked"]]

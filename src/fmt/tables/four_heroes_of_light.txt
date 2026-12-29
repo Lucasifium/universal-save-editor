@@ -1,0 +1,25 @@
+!kind|Final Fantasy: The 4 Heroes of Light save
+!size|2000
+!size|40000
+!is|0|63643130303055524f424f52
+!sum|u32|u32|20|1e30|18
+Party>Gil|1adc|u32|0..9999999
+Party>Multiplayer points|1bd0|u32|0..99999
+Gems>Gem 1|1a47|u8:1:7|0..99
+Gems>Gem 2|1a4b|u8:1:7|0..99
+Gems>Gem 3|1a4f|u8:1:7|0..99
+Gems>Gem 4|1a53|u8:1:7|0..99
+Gems>Gem 5|1a57|u8:1:7|0..99
+Gems>Gem 6|1a5b|u8:1:7|0..99
+Gems>Gem 7|1a5f|u8:1:7|0..99
+Gems>Gem 8|1a63|u8:1:7|0..99
+%Heroes|0|128|Yunita=0|Brandt=1|Jusqua=2|Aire=3|Krinjh=4|Torte=5|Rekoteh=6|Rolan=7|Adventurer=8
+HP|d2|u16|0..9999
+Max HP|d4|u16|1..9999
+Experience|c0|u32|0..1048575
+AP (100 each)|13c|u16|0..500
+Max AP (100 each)|13e|u16|0..500
+Strength|c8|u8|0..99
+Intellect|cb|u8|0..99
+Spirit|cc|u8|0..99
+%

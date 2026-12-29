@@ -1,0 +1,31 @@
+name = "The Lost Child (Switch)"
+tab = "Party"
+accent = [110, 80, 150]
+kind = "The Lost Child save"
+markers = []
+subtitle = "Close the emulator first."
+
+[[sections]]
+title = "Party"
+rows = [
+    ["Money", "/Party/Money"],
+    ["Blue karma", "/Party/Blue karma"],
+    ["Purple karma", "/Party/Purple karma"],
+    ["Red karma", "/Party/Red karma"],
+]
+
+[[sections]]
+title = "Hayato"
+rows = [
+    ["Level", "/Hayato/Level"],
+    ["HP", "/Hayato/HP"],
+    ["MP", "/Hayato/MP"],
+]
+
+[[sections]]
+title = "Lua"
+rows = [
+    ["Level", "/Lua/Level"],
+    ["HP", "/Lua/HP"],
+    ["MP", "/Lua/MP"],
+]

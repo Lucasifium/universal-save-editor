@@ -1,0 +1,23 @@
+name = "World of Final Fantasy (Switch, PS Vita)"
+tab = "Mirages"
+accent = [80, 110, 180]
+kind = "World of Final Fantasy save"
+markers = []
+subtitle = "Close the emulator first."
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Gil", "/Player/Gil"],
+]
+
+[[tables]]
+title = "Mirages"
+path = "/Mirages"
+name = []
+cols = [["Experience", "/Experience"]]
+
+[[lists]]
+title = "Items"
+path = "/Items"
+shape = "map"

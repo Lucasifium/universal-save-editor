@@ -8,6 +8,16 @@
 - New game: Shin Megami Tensei IV for the 3DS (Macca, App Points, and the stats and skills of Flynn and his demons).
 - New game: Pro Evolution Soccer 6 (the option file: every player's abilities, age and height).
 - New games: 22 more Nancy Drew games, from The Final Scene to Sea of Darkness (solved puzzles; money, tasks and phone where the game has them).
+- New game: Rhapsody of Zephyr (Dreamcast) (money).
+- New game: Robot Wars: Arenas of Destruction (PlayStation 2) (your team's cash).
+- New game: Scott Pilgrim vs. The World: The Game (Switch) (money, lives and stats of every fighter).
+- New game: Seventh Cross: Evolution (Dreamcast) (your creature's HP, EP, EVP and nutrients).
+- New game: Shantae and the Seven Sirens (the gems of each file).
+- New game: Sonic Forces (the rank and score of every stage, SOS missions and languages).
+- New game: Sonic Frontiers (rings, levels, skill points, seeds, coins and skills, also for Amy, Knuckles and Tails).
+- New game: Speed Devils (Dreamcast) (your driver's money).
+- New game: Star Wars Episode I: Racer (Dreamcast) (Truguts, pit droids, parts and podracers of up to four pilots).
+- New game: Super Robot Wars Alpha (Dreamcast) (funds).
 - New screen: Super Paper Mario for the Wii (level, coins, items, Catch Cards, recipes and treasure maps).
 - New screen: Guitar Hero III: Legends of Rock for the PlayStation 2 (bonus songs).
 - New screen: Metal Gear Solid 2 and Metal Gear Solid 3 for the PlayStation 2 (ammunition, items and statistics).
@@ -71,6 +81,10 @@
 - New game: Time Stalkers for the Dreamcast (gold).
 - New game: Viewtiful Joe 2 for the PlayStation 2 (health and VFX gauge, V-Boomerangs and bombs).
 - New game: Champions of Norrath for the PlayStation 2 (gold, attribute points, strength, intelligence, dexterity and stamina, health and mana).
+- New screen: Pokémon Pinball: Ruby & Sapphire for the Game Boy Advance (the Pokédex and the high scores of both tables).
+- New screen: Rhythm Tengoku for the Game Boy Advance (medals and high scores of every game, perfects, reading material and drum kits).
+- New screen: Mario Party 4 for the GameCube (total stars, board records, wins of every character and presents).
+- New screen: Mario Party 5 for the GameCube (total stars, Super Duel points and the board records of every character in all three files).
 - New game: Beat Down: Fists of Vengeance for the PlayStation 2 (money, level and experience, items).
 - New game: Gungrave for the PlayStation 2 (options and extras).
 - New game: Tomb Raider: The Angel of Darkness for the PlayStation 2 (money).
@@ -125,6 +139,9 @@
 - New game: Wild Arms 5 (PlayStation 2) (money, items, and the experience of every character).
 - New game: Wind Fantasy 2 aLIVE (money, items, health and magic).
 - Dynasty Warriors 8: Xtreme Legends: saves of another PC release open too.
+- Dynasty Warriors 8: Xtreme Legends: decrypted PS Vita saves open too.
+- Saints Row: The Third: Switch saves open too.
+- Saints Row (2022): decrypted PS4 saves open too.
 - New game: The Legend of Zelda: A Link to the Past & Four Swords for Game Boy Advance (hearts, magic, rupees, bombs, arrows and items).
 - New game: Tales from the Borderlands (Fiona's money and items, and what happened in each episode).
 - New game: The Wolf Among Us (what happened in each episode).
@@ -168,6 +185,27 @@
 - New game: World War II Sniper: Call to Victory (health and ammo).
 - Quake II RTX saves open in the Quake II screen.
 - Eye of the Beholder saves open after the party has been put in another order.
+- New screen: Pokémon Conquest for the Nintendo DS (every warrior's Pokémon: species, link experience and IVs).
+- New screen: Mario vs. Donkey Kong 2: March of the Minis for the Nintendo DS (high scores and MINIMARIO cards).
+- New screen: LostMagic for the Nintendo DS (the monsters' levels and experience and the items they carry).
+- New screen: Final Fantasy: The 4 Heroes of Light for the Nintendo DS (gil, gems and each hero's HP, experience, AP and stats).
+- New screen: Vandal Hearts II for the PlayStation (gold and who is in the party).
+- New screen: Mike Tyson Heavyweight Boxing for the PlayStation 2 (the earnings and bank account of the four custom boxers).
+- New screen: Scooby-Doo! Night of 100 Frights for the PlayStation 2 (Scooby Snacks, bubble gum, soap and monster tokens).
+- New screen: Extermination for the PlayStation 2 (health, ammunition, weapon parts, items and documents).
+- New screen: Monster Rancher 4 for the PlayStation 2 (gold, fame, items and the monsters raised to each rank).
+- New screen: Ninja Assault for the PlayStation 2 (completed chapters and missions and unlocked weapons).
+- New screen: Rumble Racing for the PlayStation 2 (unlocked cars, tracks and cups).
+- New screen: Shrek 2 for the PlayStation 2 (unlocked levels, upgrades and snapshots).
+- New screen: Hot Shots Golf 3 for the PlayStation 2 (characters, caddies, courses, clubs, balls and shop items).
+- New screen: Herdy Gerdy for the PlayStation 2 (abilities and unlocked levels).
+- New screen: Maximo: Ghosts to Glory for the PlayStation 2 (lives, koins, spirits, keys, armor, shield and sword).
+- New screen: Futurama for the PlayStation 2 (lives, health, ammunition and the gallery).
+- New screen: Mobile Suit Gundam: Journey to Jaburo for the PlayStation 2 (unlocked levels, movies and mobile suits).
+- New screen: Katamari Damacy for the PlayStation 2 (presents found).
+- New screen: MediEvil II for the PlayStation (health, gold, weapons, ammunition and shields).
+- New screen: F-Zero: Maximum Velocity for the Game Boy Advance (machines, classes, cleared circuits and options).
+- New screen: JoJo's Bizarre Adventure: All Star Battle for the PlayStation 3 (gold and three characters).
 - New screen: Bio Menace (lives, gems and score).
 - New screen: Curse of the Catacombs (health, bolts, nukes, potions and keys).
 - New screen: Kiloblaster (score).
@@ -687,6 +725,37 @@
 - Lost Bitcoin: coins and keys.
 - Can 'Em All: money, upgrade points and the day.
 - Prison Escape Simulator: Dig Out: toilet paper and premium coins.
+- New game: Tokyo Xtreme Racer (Dreamcast) (CP and the day).
+- New game: Tokyo Xtreme Racer 2 (Dreamcast) (CP, the day, races, wins and losses).
+- New game: Tricolore Crises (Dreamcast) (money, and each character's level, EXP and HP).
+- New game: Tokyo Bus Guide (Dreamcast) (EXP).
+- New game: Tony Hawk's Pro Skater 2 (Dreamcast) (cash and skater stats).
+- New game: Tomb Raider Chronicles (Dreamcast) (weapons, ammunition, medipacks, flares and secrets).
+- New game: The Legend of Zelda: Majora's Mask 3D (3DS, decrypted saves) (rupees, health, magic, equipment, ammunition, items, masks, songs and boss remains).
+- New game: The Legend of Zelda: Skyward Sword HD (Switch) (rupees, health, and every treasure and bug with a Max crafting materials button, for each slot).
+- New game: The Legend of Zelda: Skyward Sword (Wii) (rupees, health, and every treasure and bug with a Max crafting materials button, for each slot).
+- New game: Tokyo Mirage Sessions #FE Encore (Switch) (yen, and each character's level, HP, EP and stats).
+- New game: The Lost Child (Switch) (money, karma, and the level, HP and MP of Hayato and Lua).
+- New game: Super Dragon Ball Heroes: World Mission (Switch) (Zeni, tickets and items).
+- New game: Super Bomberman R (Switch) (coins).
+- New game: Sushi Striker: The Way of Sushido (3DS, decrypted saves) (charms, canned food and renewal beans).
+- New game: Sushi Striker: The Way of Sushido (Switch) (charms, canned food and renewal beans).
+- New game: World of Final Fantasy (Switch, PS Vita) (gil, each mirage's experience and the items you own).
+- New game: The Touryst (Switch) (coins and tokens).
+- New game: Teenage Mutant Ninja Turtles: Shredder's Revenge (Switch) (the power level of all seven characters).
+- New game: VOEZ (Switch) (the keys that unlock songs).
+- New game: Tangledeep (Switch) (money and the Job Points of every job).
+- New game: Wulverblade (Switch) (the completed levels, and the weapons, history, letters and research you have found).
+- New game: The King of Route 66 (PlayStation 2) (your money).
+- New game: Summoner 2 (PlayStation 2) (the gold of the party).
+- New game: Tokyo Xanadu (PS Vita) (yen, and how many you have of every item you hold).
+- New game: The Treasures of Montezuma 4 (PS Vita) (light rings, experience, and the level of every bonus, totem and part of the ziggurat).
+- New game: Super Mario World 2: Yoshi's Island (SNES, emulator saves) (your lives, and the score of every level and whether it is finished).
+- New game: Yoshi's Island: Super Mario Advance 3 (GBA, emulator saves) (your lives, and the score of every level and whether it is finished).
+- New game: Yoshi's Island DS (DS, emulator saves) (your lives, and the score of every level you have finished).
+- New game: Tobu Tobu Girl (Game Boy, emulator saves) (the best scores and times of every level and of the infinite mode).
+- Jak and Daxter, Jak II, Jak 3 and Sly Cooper and the Thievius Raccoonus: PS Vita saves open too.
+- Trails from Zero: Switch saves open too.
 
 ## 1.1.1
 

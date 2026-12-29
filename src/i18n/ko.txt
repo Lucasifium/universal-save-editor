@@ -77600,6 +77600,249 @@ Game screen: the money and loan of every company
 Game screen: the resources of every player, and the experience, skills and armies of every hero
 = 게임 화면: 모든 플레이어의 자원과 모든 영웅의 경험치, 기술, 군대
 
+Dennis
+= 데니스
+
+Game screen: health, ammunition, weapon parts, items and documents
+= 게임 화면: 체력, 탄약, 무기 부품, 아이템, 문서
+
+Dog tags
+= 인식표
+
+Dennis' memos
+= 데니스의 메모
+
+Operation manuals
+= 조작 설명서
+
+Staff logs
+= 직원 기록
+
+Classified files
+= 기밀 문서
+
+Top secret files
+= 극비 문서
+
+Ranch
+= 목장
+
+Game screen: gold, fame, items and the monsters raised to each rank
+= 게임 화면: 골드, 명성, 아이템, 등급별 육성 몬스터 수
+
+Monsters raised
+= 육성한 몬스터
+
+Game screen: completed chapters and missions and unlocked weapons
+= 게임 화면: 완료한 챕터와 임무, 해금한 무기
+
+Game screen: unlocked cars, tracks and cups
+= 게임 화면: 해금한 차량, 트랙, 컵
+
+Game screen: unlocked levels, upgrades and snapshots
+= 게임 화면: 해금한 레벨, 강화, 스냅샷
+
+Shrek's Swamp
+= 슈렉의 늪
+
+Spooky Forest
+= 으스스한 숲
+
+Far Far Away
+= 겁나먼 왕국
+
+Ogre Killer
+= 오거 사냥꾼
+
+Walking the Path
+= 길을 따라
+
+Jack and Jill's Farm
+= 잭과 질의 농장
+
+Fairy Godmother's
+= 요정 대모의 집
+
+Prison Break
+= 탈옥
+
+The Mines
+= 광산
+
+Final Fight
+= 최후의 결전
+
+Game screen: characters, caddies, courses, clubs, balls and shop items
+= 게임 화면: 캐릭터, 캐디, 코스, 클럽, 공, 상점 물품
+
+Pinch Hit Coupons
+= 대타 쿠폰
+
+0 to 3 (0 is locked)
+= 0~3 (0은 잠김)
+
+Caddies
+= 캐디
+
+Game screen: abilities and unlocked levels
+= 게임 화면: 능력과 해금한 레벨
+
+Maximo
+= 막시모
+
+Game screen: lives, koins, spirits, keys, armor, shield and sword
+= 게임 화면: 목숨, 코인, 영혼, 열쇠, 갑옷, 방패, 검
+
+Red keys
+= 빨간 열쇠
+
+Death coins
+= 죽음의 동전
+
+Boxers
+= 사각팬티
+
+Shield energy
+= 방패 에너지
+
+Sword power
+= 검의 힘
+
+Sword energy
+= 검 에너지
+
+Game screen: lives, health, ammunition and the gallery
+= 게임 화면: 목숨, 체력, 탄약, 갤러리
+
+Game screen: unlocked levels, movies and mobile suits
+= 게임 화면: 해금한 레벨, 영상, 모빌슈트
+
+Mobile suits
+= 모빌슈트
+
+Presents
+= 선물
+
+Game screen: presents found
+= 게임 화면: 찾은 선물
+
+Game screen: health, gold, weapons, ammunition and shields
+= 게임 화면: 체력, 골드, 무기, 탄약, 방패
+
+Antidote
+= 해독제
+
+Quantity (-1 is none)
+= 수량 (-1은 없음)
+
+Game screen: machines, classes, cleared circuits and options
+= 게임 화면: 머신, 클래스, 완주한 서킷, 옵션
+
+Extra machines
+= 추가 머신
+
+Jet Vermilion
+= 제트 버밀리언
+
+Queen class
+= 퀸 클래스
+
+Championship
+= 챔피언십
+
+Spare machines
+= 예비 머신
+
+Controller
+= 컨트롤러
+
+Cleared circuits
+= 완주한 서킷
+
+Pawn
+= 폰
+
+Bishop
+= 비숍
+
+Queen
+= 퀸
+
+Game screen: gold and three characters
+= 게임 화면: 골드와 캐릭터 3명
+
+Ammunition and shields
+= 탄약과 방패
+
+Game screen: high scores and MINIMARIO cards
+= 게임 화면: 최고 점수와 MINIMARIO 카드
+
+MINIMARIO cards
+= MINIMARIO 카드
+
+Game screen: the monsters' levels and experience and the items they carry
+= 게임 화면: 몬스터의 레벨, 경험치, 지닌 아이템
+
+Game screen: gil, gems and each hero's HP, experience, AP and stats
+= 게임 화면: 길, 보석, 각 영웅의 HP, 경험치, AP, 능력치
+
+Multiplayer points
+= 멀티플레이 포인트
+
+AP (100 each)
+= AP (하나에 100)
+
+Max AP (100 each)
+= 최대 AP (하나에 100)
+
+Game screen: gold and who is in the party
+= 게임 화면: 골드와 파티 구성원
+
+Game screen: the earnings and bank account of the four custom boxers
+= 게임 화면: 직접 만든 복서 네 명의 수입과 은행 잔고
+
+Earnings
+= 수입
+
+Game screen: Scooby Snacks, bubble gum, soap and monster tokens
+= 게임 화면: 스쿠비 스낵, 풍선껌, 비누, 몬스터 토큰
+
+Scooby Snacks
+= 스쿠비 스낵
+
+Bubble gum
+= 풍선껌
+
+Bubble gum limit
+= 풍선껌 한도
+
+Soap
+= 비누
+
+Soap limit
+= 비누 한도
+
+Monster tokens
+= 몬스터 토큰
+
+Game screen: every warrior's Pokémon: species, link experience and IVs
+= 게임 화면: 무장별 포켓몬: 종류, 링크 경험치, 개체값
+
+Link experience
+= 링크 경험치
+
+HP IV
+= HP 개체값
+
+Attack IV
+= 공격 개체값
+
+Defense IV
+= 방어 개체값
+
+Speed IV
+= 스피드 개체값
+
 The capsules have the names that the save gives them.
 = 캡슐은 세이브에 적힌 이름으로 표시됩니다.
 
@@ -79225,6 +79468,249 @@ The save folder on a PlayStation 2 card. Upgrades of the pilot and the three rob
 The save folder on a PlayStation 2 card. The energy of Jen's four demon forms. Close the emulator first.
 = PlayStation 2 메모리 카드의 저장 폴더. 젠의 네 가지 악마 형태의 에너지를 편집합니다. 먼저 에뮬레이터를 종료하십시오.
 
+A .vms or .dci file from a Dreamcast memory card. The party's money. Close the emulator first.
+= 드림캐스트 메모리 카드의 .vms 또는 .dci 파일. 파티의 돈을 편집합니다. 먼저 에뮬레이터를 종료하십시오.
+
+A .vms or .dci file from a Dreamcast memory card. Your driver's money. Close the emulator first.
+= 드림캐스트 메모리 카드의 .vms 또는 .dci 파일. 드라이버의 돈을 편집합니다. 먼저 에뮬레이터를 종료하십시오.
+
+A .vms or .dci file from a Dreamcast memory card. The funds of your army. Close the emulator first.
+= 드림캐스트 메모리 카드의 .vms 또는 .dci 파일. 부대의 자금을 편집합니다. 먼저 에뮬레이터를 종료하십시오.
+
+A .vms or .dci file from a Dreamcast memory card. HP, EP, EVP and the six nutrients of your creature. Close the emulator first.
+= 드림캐스트 메모리 카드의 .vms 또는 .dci 파일. 생물의 HP, EP, EVP와 여섯 가지 영양소를 편집합니다. 먼저 에뮬레이터를 종료하십시오.
+
+A .vms or .dci file from a Dreamcast memory card. Truguts, pit droids, parts and podracers of up to four pilots. Close the emulator first.
+= 드림캐스트 메모리 카드의 .vms 또는 .dci 파일. 최대 네 명의 파일럿의 트루구트, 피트 드로이드, 부품, 포드레이서를 편집합니다. 먼저 에뮬레이터를 종료하십시오.
+
+Game screen: Truguts, pit droids, parts and podracers of up to four pilots
+= 게임 화면: 최대 네 명의 파일럿의 트루구트, 피트 드로이드, 부품, 포드레이서
+
+Game screen: your driver's money
+= 게임 화면: 드라이버의 돈
+
+Game screen: funds
+= 게임 화면: 자금
+
+Game screen: your team's cash
+= 게임 화면: 팀의 돈
+
+Game screen: the gems of each file
+= 게임 화면: 각 파일의 보석
+
+Game screen: money, lives and stats of every fighter
+= 게임 화면: 각 캐릭터의 돈, 목숨, 능력치
+
+Game screen: your creature's HP, EP, EVP and nutrients
+= 게임 화면: 생물의 HP, EP, EVP, 영양소
+
+Game screen: the rank and score of every stage, SOS missions and languages
+= 게임 화면: 각 스테이지의 랭크와 점수, SOS 미션, 언어
+
+Game screen: rings, levels, skill points, seeds, coins and skills of Sonic, Amy, Knuckles and Tails
+= 게임 화면: 소닉, 에이미, 너클즈, 테일즈의 링, 레벨, 스킬 포인트, 씨앗, 코인, 스킬
+
+gamedata.sav from %APPDATA%\\SEGA\\SonicFrontiers\\steam\\<Steam id>. Rings, levels, skill points, seeds, coins and skills, also for Amy, Knuckles and Tails in the Final Horizon story. A save from the Switch opens too. Close the game first.
+= %APPDATA%\SEGA\SonicFrontiers\steam\<Steam ID>의 gamedata.sav. 링, 레벨, 스킬 포인트, 씨앗, 코인, 스킬을 편집하며 Final Horizon 스토리의 에이미, 너클즈, 테일즈도 편집합니다. Switch 세이브도 열립니다. 먼저 게임을 종료하세요.
+
+save<n>.sav from %APPDATA%\\Wayforward\\ShantaeSiren. The gems of each file. A save from the Switch opens too. Close the game first.
+= %APPDATA%\Wayforward\ShantaeSiren의 save<n>.sav. 각 파일의 보석을 편집합니다. Switch 세이브도 열립니다. 먼저 게임을 종료하세요.
+
+savedata.xml from <game folder>\\savedata\\<Steam account number>. The rank and score of every stage, SOS missions and languages. Close the game first.
+= <게임 폴더>\savedata\<Steam 계정 번호>의 savedata.xml. 각 스테이지의 랭크와 점수, SOS 미션, 언어를 편집합니다. 먼저 게임을 종료하세요.
+
+savegame_file00.dat, or another numbered file, from a Switch save. Money, lives and stats of every fighter. The last three go by number. Close the game first.
+= Switch 세이브의 savegame_file00.dat 또는 다른 번호의 파일. 각 캐릭터의 돈, 목숨, 능력치를 편집합니다. 마지막 세 명은 번호로 표시됩니다. 먼저 게임을 종료하세요.
+
+player.dat from the game's save folder on a PlayStation 2 memory card. Your team's cash. Close the emulator first.
+= PlayStation 2 메모리 카드의 게임 저장 폴더에 있는 player.dat. 팀의 돈을 편집합니다. 먼저 에뮬레이터를 종료하십시오.
+
+player.dat in the game's save folder on a PlayStation 2 card
+= PlayStation 2 메모리 카드의 게임 저장 폴더에 있는 player.dat
+
+savegame_file00.dat (title id 0100394011C30000)
+= savegame_file00.dat (타이틀 ID 0100394011C30000)
+
+Nutrients
+= 영양소
+
+Calcium
+= 칼슘
+
+SOS missions cleared
+= 클리어한 SOS 미션
+
+Languages
+= 언어
+
+Stage records
+= 스테이지 기록
+
+Ring count
+= 링 개수
+
+Ring level
+= 링 레벨
+
+Red Seeds of Power
+= 힘의 붉은 씨앗
+
+Blue Seeds of Defense
+= 방어의 푸른 씨앗
+
+Purple Coins
+= 보라색 코인
+
+Treasure Tokens
+= 보물 토큰
+
+Gold Cards
+= 골드 카드
+
+EVP
+= EVP
+
+HC
+= HC
+
+NBIO
+= NBIO
+
+Scott
+= 스콧
+
+Kim
+= 킴
+
+Stephen Stills
+= 스티븐 스틸스
+
+Ramona
+= 라모나
+
+Cyloop
+= Cyloop
+
+Quick Cyloop
+= Quick Cyloop
+
+Recovery Smash
+= Recovery Smash
+
+Air Trick
+= Air Trick
+
+Sonic Boom
+= Sonic Boom
+
+Loop Kick
+= Loop Kick
+
+Spin Slash
+= Spin Slash
+
+Stomp Attack
+= Stomp Attack
+
+Homing Shot
+= Homing Shot
+
+Cross Slash
+= Cross Slash
+
+Auto Combo
+= Auto Combo
+
+Slot 1: parts
+= 슬롯 1: 부품
+
+Slot 1: condition
+= 슬롯 1: 컨디션
+
+Slot 1: podracers
+= 슬롯 1: 포드레이서
+
+Slot 2: parts
+= 슬롯 2: 부품
+
+Slot 2: condition
+= 슬롯 2: 컨디션
+
+Slot 2: podracers
+= 슬롯 2: 포드레이서
+
+Slot 3: parts
+= 슬롯 3: 부품
+
+Slot 3: condition
+= 슬롯 3: 컨디션
+
+Slot 3: podracers
+= 슬롯 3: 포드레이서
+
+Slot 4: parts
+= 슬롯 4: 부품
+
+Slot 4: condition
+= 슬롯 4: 컨디션
+
+Slot 4: podracers
+= 슬롯 4: 포드레이서
+
+Game screen: the Pokédex and the high scores of both tables
+= 게임 화면: 포켓몬 도감과 두 테이블의 최고 점수
+
+Hundreds of millions
+= 억
+
+Game screen: medals and high scores of every game, perfects, reading material and drum kits
+= 게임 화면: 게임별 메달과 최고 점수, 퍼펙트, 읽을거리, 드럼 세트
+
+Perfects
+= 퍼펙트
+
+Achieved
+= 달성
+
+Reading material
+= 읽을거리
+
+Drum kits
+= 드럼 세트
+
+Endless games
+= 엔들리스 게임
+
+Game screen: total stars, board records, wins of every character and presents
+= 게임 화면: 총 스타, 보드 기록, 캐릭터별 승리 수, 선물
+
+Total stars
+= 총 스타
+
+Most stars
+= 최다 스타
+
+Most coins
+= 최다 코인
+
+Game screen: total stars, Super Duel points and the board records of every character in all three files
+= 게임 화면: 세 파일의 총 스타, 슈퍼 듀얼 포인트, 캐릭터별 보드 기록
+
+4-Player points
+= 4인용 포인트
+
+1-vs-3 points
+= 1대3 포인트
+
+2-vs-2 points
+= 2대2 포인트
+
+Battle points
+= 배틀 포인트
+
+Board records
+= 보드 기록
+
 Game screen: money, level and experience, items
 = 게임 화면: 돈, 레벨과 경험치, 아이템
 
@@ -79695,6 +80181,324 @@ inventory.rage in the folder of a save (GAMES-AUTOSAVE, GAMES-RAGE_<number>)
 
 Game screen: the artifacts you have found, with money and upgrade levels shown
 = 게임 화면: 찾은 유물. 돈과 업그레이드 레벨은 표시만 됩니다
+
+Big Renewal Bean
+= Big Renewal Bean
+
+Blue karma
+= 파란 카르마
+
+Blue tickets
+= 파란 티켓
+
+Blue totem
+= 파란 토템
+
+Bonuses
+= 보너스
+
+Canned Power
+= Canned Power
+
+Canned Stamina
+= Canned Stamina
+
+Dark blue tickets
+= 남색 티켓
+
+Exp Charm L
+= Exp Charm L
+
+Exp Charm M
+= Exp Charm M
+
+Exp Charm S
+= Exp Charm S
+
+Extra time
+= 추가 시간
+
+Fence
+= 울타리
+
+Game screen: CP and the day
+= 게임 화면: CP와 날짜
+
+Game screen: CP, the day, races, wins and losses
+= 게임 화면: CP, 날짜, 레이스, 승리와 패배
+
+Game screen: EXP
+= 게임 화면: 경험치
+
+Game screen: Zeni, tickets and items
+= 게임 화면: 제니, 티켓, 아이템
+
+Game screen: charms, canned food and renewal beans
+= 게임 화면: 부적, 통조림, Renewal Bean
+
+Game screen: coins and tokens
+= 게임 화면: 코인과 토큰
+
+Game screen: gil, each mirage's experience and the items you own
+= 게임 화면: 길, 각 미라주의 경험치, 보유 아이템
+
+Game screen: light rings, experience, and the level of every bonus, totem and part of the ziggurat
+= 게임 화면: 빛의 고리, 경험치, 각 보너스와 토템, 지구라트 각 부분의 레벨
+
+Game screen: money and the Job Points of every job
+= 게임 화면: 돈과 모든 직업의 직업 포인트
+
+Game screen: money, and each character's level, EXP and HP
+= 게임 화면: 돈과 각 캐릭터의 레벨, 경험치, HP
+
+Game screen: money, karma, and the level, HP and MP of Hayato and Lua
+= 게임 화면: 돈, 카르마, Hayato와 Lua의 레벨, HP, MP
+
+Game screen: rupees, health, and every treasure and bug with a Max crafting materials button, for each slot
+= 게임 화면: 슬롯별 루피, 체력, 모든 보물과 곤충('제작 재료 최대로' 버튼 포함)
+
+Game screen: rupees, health, magic, equipment, ammunition, items, masks, songs and boss remains
+= 게임 화면: 루피, 체력, 마력, 장비, 탄약, 아이템, 가면, 노래, 보스의 유해
+
+Game screen: the best scores and times of every level and of the infinite mode
+= 게임 화면: 모든 레벨과 무한 모드의 최고 점수와 시간
+
+Game screen: the completed levels, and the weapons, history, letters and research you have found
+= 게임 화면: 완료한 레벨과 발견한 무기, 역사, 편지, 연구
+
+Game screen: the gold of the party
+= 게임 화면: 파티의 골드
+
+Game screen: the keys that unlock songs
+= 게임 화면: 곡을 해금하는 열쇠
+
+Game screen: the power level of all seven characters
+= 게임 화면: 일곱 캐릭터 모두의 파워 레벨
+
+Game screen: weapons, ammunition, medipacks, flares and secrets
+= 게임 화면: 무기, 탄약, 구급상자, 조명탄, 비밀
+
+Game screen: yen, and each character's level, HP, EP and stats
+= 게임 화면: 엔과 각 캐릭터의 레벨, HP, EP, 능력치
+
+Game screen: yen, and how many you have of every item you hold
+= 게임 화면: 엔과 보유한 각 아이템의 개수
+
+Game screen: your lives, and the score of every level and whether it is finished
+= 게임 화면: 목숨, 각 레벨의 점수와 클리어 여부
+
+Game screen: your lives, and the score of every level you have finished
+= 게임 화면: 목숨과 클리어한 각 레벨의 점수
+
+GameSave.sav (title id 0100FE701475A000)
+= GameSave.sav (title id 0100FE701475A000)
+
+Gold tickets
+= 금색 티켓
+
+Grappling hooks
+= 갈고리 총알
+
+Great Renewal Bean
+= Great Renewal Bean
+
+Great Skill Charm
+= Great Skill Charm
+
+Green totem
+= 초록 토템
+
+Guardian Charm L
+= Guardian Charm L
+
+Guardian Charm M
+= Guardian Charm M
+
+Guardian Charm S
+= Guardian Charm S
+
+Hayato
+= Hayato
+
+Health (quarters of a heart)
+= 체력(하트 4분의 1 단위)
+
+Hint
+= 힌트
+
+Infinite mode
+= 무한 모드
+
+Job Points
+= 직업 포인트
+
+Letters
+= 편지
+
+Light rings
+= 빛의 고리
+
+Lua
+= Lua
+
+Max health (quarters of a heart)
+= 최대 체력(하트 4분의 1 단위)
+
+Mirages
+= 미라주
+
+MySaveData0 and up (title id 01008A000A404000)
+= MySaveData0 이후 (title id 01008A000A404000)
+
+One color
+= 단색
+
+Orange totem
+= 주황 토템
+
+Purple karma
+= 보라 카르마
+
+Purple totem
+= 보라 토템
+
+Red karma
+= 빨간 카르마
+
+Red totem
+= 빨간 토템
+
+Renewal Bean
+= Renewal Bean
+
+Score 1: seconds
+= 점수 1: 초
+
+Score 2: seconds
+= 점수 2: 초
+
+Score 3: seconds
+= 점수 3: 초
+
+Score 4
+= 점수 4
+
+Score 4: seconds
+= 점수 4: 초
+
+Score 5
+= 점수 5
+
+Score 5: seconds
+= 점수 5: 초
+
+Searing Torch
+= Searing Torch
+
+Skill Charm
+= Skill Charm
+
+Slot 1: bugs
+= 슬롯 1: 곤충
+
+Slot 1: treasures
+= 슬롯 1: 보물
+
+Slot 2: bugs
+= 슬롯 2: 곤충
+
+Slot 2: treasures
+= 슬롯 2: 보물
+
+Slot 3: bugs
+= 슬롯 3: 곤충
+
+Slot 3: treasures
+= 슬롯 3: 보물
+
+Small Renewal Bean
+= Small Renewal Bean
+
+Super mode
+= 슈퍼 모드
+
+Totems
+= 토템
+
+UserProfile0 (title id 010033700418A000)
+= UserProfile0 (title id 010033700418A000)
+
+Wave 1
+= 웨이브 1
+
+Wave 1: seconds
+= 웨이브 1: 초
+
+Wave 2
+= 웨이브 2
+
+Wave 2: seconds
+= 웨이브 2: 초
+
+Wave 3
+= 웨이브 3
+
+Wave 3: seconds
+= 웨이브 3: 초
+
+Wave 4
+= 웨이브 4
+
+Wave 4: seconds
+= 웨이브 4: 초
+
+Wave 5
+= 웨이브 5
+
+Wave 5: seconds
+= 웨이브 5: 초
+
+White totem
+= 하얀 토템
+
+Wideshot ammo
+= 와이드샷 탄약
+
+Yellow totem
+= 노란 토템
+
+Ziggurat
+= 지구라트
+
+backup_slot1.dat (title id 0100DDD0085A4000)
+= backup_slot1.dat (title id 0100DDD0085A4000)
+
+gamedata on Switch (title id 010072000BD32000), gamedata0000.sav on PS Vita
+= Switch에서는 gamedata (title id 010072000BD32000), PS Vita에서는 gamedata0000.sav
+
+playerprefs/intmap (title id 0100A7F002830000)
+= playerprefs/intmap (title id 0100A7F002830000)
+
+save.bin (title id 0100C3300D8C4000)
+= save.bin (title id 0100C3300D8C4000)
+
+save0.bin and up (79,384 bytes)
+= save0.bin 이후 (79,384 바이트)
+
+save_1.bin and up (title id 0100A9400C9C2000)
+= save_1.bin 이후 (title id 0100A9400C9C2000)
+
+save_play_data.dat (title id 0100E5E00C464000)
+= save_play_data.dat (title id 0100E5E00C464000)
+
+savedGame0.xml and up (title id 010048F007ADE000)
+= savedGame0.xml 이후 (title id 010048F007ADE000)
+
+systemData (title id 01007AD00013E000)
+= systemData (title id 01007AD00013E000)
+
+wiiking2.sav (title id 01002DA013484000)
+= wiiking2.sav (title id 01002DA013484000)
 
 Tasks
 = 할 일

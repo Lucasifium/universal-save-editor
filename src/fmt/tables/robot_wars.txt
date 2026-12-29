@@ -1,0 +1,8 @@
+!kind|Robot Wars: Arenas of Destruction (PS2) save
+!size|11b8
+!is|0|03000000
+!text|30|_
+!text|35|_
+!text|74|_
+!text|79|_
+Team>Cash|4|u32|0..99999999

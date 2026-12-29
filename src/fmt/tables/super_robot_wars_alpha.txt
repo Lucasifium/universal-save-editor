@@ -1,0 +1,5 @@
+!kind|Super Robot Wars Alpha (Dreamcast) save
+!size|2600
+!is|0|b2ddc0b0d0afbcaedd
+!is|10|bdb0cadfb0dbcedeafc4
+Army>Funds|290|u32|0..99999999

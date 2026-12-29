@@ -1,0 +1,189 @@
+name = "The Legend of Zelda: Skyward Sword (Wii)"
+tab = "Link"
+accent = [70, 130, 190]
+kind = "Skyward Sword save"
+markers = ["/Info/Slots in use"]
+subtitle = "Close the emulator first."
+tiles = [
+    ["Slots in use", "/Info/Slots in use"],
+]
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Rupees", "/Slot 1/Player/Rupees"],
+    ["Health (quarters of a heart)", "/Slot 1/Player/Health (quarters of a heart)"],
+    ["Max health (quarters of a heart)", "/Slot 1/Player/Max health (quarters of a heart)"],
+]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Rupees", "/Slot 2/Player/Rupees"],
+    ["Health (quarters of a heart)", "/Slot 2/Player/Health (quarters of a heart)"],
+    ["Max health (quarters of a heart)", "/Slot 2/Player/Max health (quarters of a heart)"],
+]
+
+[[sections]]
+title = "Slot 3"
+rows = [
+    ["Rupees", "/Slot 3/Player/Rupees"],
+    ["Health (quarters of a heart)", "/Slot 3/Player/Health (quarters of a heart)"],
+    ["Max health (quarters of a heart)", "/Slot 3/Player/Max health (quarters of a heart)"],
+]
+
+[[lists]]
+title = "Slot 1: treasures"
+path = "/Slot 1/Treasures"
+shape = "map"
+names = [
+    ["Hornet Larvae", "Hornet Larvae"],
+    ["Bird Feather", "Bird Feather"],
+    ["Tumbleweed", "Tumbleweed"],
+    ["Lizard Tail", "Lizard Tail"],
+    ["Eldin Ore", "Eldin Ore"],
+    ["Ancient Flower", "Ancient Flower"],
+    ["Amber Relic", "Amber Relic"],
+    ["Dusk Relic", "Dusk Relic"],
+    ["Jelly Blob", "Jelly Blob"],
+    ["Monster Claw", "Monster Claw"],
+    ["Monster Horn", "Monster Horn"],
+    ["Ornamental Skull", "Ornamental Skull"],
+    ["Evil Crystal", "Evil Crystal"],
+    ["Blue Bird Feather", "Blue Bird Feather"],
+    ["Golden Skull", "Golden Skull"],
+    ["Goddess Plume", "Goddess Plume"],
+]
+
+[lists.max]
+ids = ["*"]
+cap = 99
+about = "Sets every material to 99, the most the game keeps of each."
+
+[[lists]]
+title = "Slot 1: bugs"
+path = "/Slot 1/Bugs"
+shape = "map"
+names = [
+    ["Faron Grasshopper", "Faron Grasshopper"],
+    ["Woodland Rhino Beetle", "Woodland Rhino Beetle"],
+    ["Deku Hornet", "Deku Hornet"],
+    ["Skyloft Mantis", "Skyloft Mantis"],
+    ["Volcanic Ladybug", "Volcanic Ladybug"],
+    ["Blessed Butterfly", "Blessed Butterfly"],
+    ["Lanayru Ant", "Lanayru Ant"],
+    ["Sand Cicada", "Sand Cicada"],
+    ["Gerudo Dragonfly", "Gerudo Dragonfly"],
+    ["Eldin Roller", "Eldin Roller"],
+    ["Sky Stag Beetle", "Sky Stag Beetle"],
+    ["Starry Firefly", "Starry Firefly"],
+]
+
+[lists.max]
+ids = ["*"]
+cap = 99
+about = "Sets every material to 99, the most the game keeps of each."
+
+[[lists]]
+title = "Slot 2: treasures"
+path = "/Slot 2/Treasures"
+shape = "map"
+names = [
+    ["Hornet Larvae", "Hornet Larvae"],
+    ["Bird Feather", "Bird Feather"],
+    ["Tumbleweed", "Tumbleweed"],
+    ["Lizard Tail", "Lizard Tail"],
+    ["Eldin Ore", "Eldin Ore"],
+    ["Ancient Flower", "Ancient Flower"],
+    ["Amber Relic", "Amber Relic"],
+    ["Dusk Relic", "Dusk Relic"],
+    ["Jelly Blob", "Jelly Blob"],
+    ["Monster Claw", "Monster Claw"],
+    ["Monster Horn", "Monster Horn"],
+    ["Ornamental Skull", "Ornamental Skull"],
+    ["Evil Crystal", "Evil Crystal"],
+    ["Blue Bird Feather", "Blue Bird Feather"],
+    ["Golden Skull", "Golden Skull"],
+    ["Goddess Plume", "Goddess Plume"],
+]
+
+[lists.max]
+ids = ["*"]
+cap = 99
+about = "Sets every material to 99, the most the game keeps of each."
+
+[[lists]]
+title = "Slot 2: bugs"
+path = "/Slot 2/Bugs"
+shape = "map"
+names = [
+    ["Faron Grasshopper", "Faron Grasshopper"],
+    ["Woodland Rhino Beetle", "Woodland Rhino Beetle"],
+    ["Deku Hornet", "Deku Hornet"],
+    ["Skyloft Mantis", "Skyloft Mantis"],
+    ["Volcanic Ladybug", "Volcanic Ladybug"],
+    ["Blessed Butterfly", "Blessed Butterfly"],
+    ["Lanayru Ant", "Lanayru Ant"],
+    ["Sand Cicada", "Sand Cicada"],
+    ["Gerudo Dragonfly", "Gerudo Dragonfly"],
+    ["Eldin Roller", "Eldin Roller"],
+    ["Sky Stag Beetle", "Sky Stag Beetle"],
+    ["Starry Firefly", "Starry Firefly"],
+]
+
+[lists.max]
+ids = ["*"]
+cap = 99
+about = "Sets every material to 99, the most the game keeps of each."
+
+[[lists]]
+title = "Slot 3: treasures"
+path = "/Slot 3/Treasures"
+shape = "map"
+names = [
+    ["Hornet Larvae", "Hornet Larvae"],
+    ["Bird Feather", "Bird Feather"],
+    ["Tumbleweed", "Tumbleweed"],
+    ["Lizard Tail", "Lizard Tail"],
+    ["Eldin Ore", "Eldin Ore"],
+    ["Ancient Flower", "Ancient Flower"],
+    ["Amber Relic", "Amber Relic"],
+    ["Dusk Relic", "Dusk Relic"],
+    ["Jelly Blob", "Jelly Blob"],
+    ["Monster Claw", "Monster Claw"],
+    ["Monster Horn", "Monster Horn"],
+    ["Ornamental Skull", "Ornamental Skull"],
+    ["Evil Crystal", "Evil Crystal"],
+    ["Blue Bird Feather", "Blue Bird Feather"],
+    ["Golden Skull", "Golden Skull"],
+    ["Goddess Plume", "Goddess Plume"],
+]
+
+[lists.max]
+ids = ["*"]
+cap = 99
+about = "Sets every material to 99, the most the game keeps of each."
+
+[[lists]]
+title = "Slot 3: bugs"
+path = "/Slot 3/Bugs"
+shape = "map"
+names = [
+    ["Faron Grasshopper", "Faron Grasshopper"],
+    ["Woodland Rhino Beetle", "Woodland Rhino Beetle"],
+    ["Deku Hornet", "Deku Hornet"],
+    ["Skyloft Mantis", "Skyloft Mantis"],
+    ["Volcanic Ladybug", "Volcanic Ladybug"],
+    ["Blessed Butterfly", "Blessed Butterfly"],
+    ["Lanayru Ant", "Lanayru Ant"],
+    ["Sand Cicada", "Sand Cicada"],
+    ["Gerudo Dragonfly", "Gerudo Dragonfly"],
+    ["Eldin Roller", "Eldin Roller"],
+    ["Sky Stag Beetle", "Sky Stag Beetle"],
+    ["Starry Firefly", "Starry Firefly"],
+]
+
+[lists.max]
+ids = ["*"]
+cap = 99
+about = "Sets every material to 99, the most the game keeps of each."

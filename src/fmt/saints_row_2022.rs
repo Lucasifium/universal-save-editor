@@ -83,7 +83,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let all = section(d, INVENTORY).ok_or("the player's things were not found")?;
     let mut b = Builder::new(d);
     let (mut perks, mut skins) = (vec![], vec![]);
-    let mut at = all.start;
+    // PS4 saves can have an empty word in front of the first record.
+    let mut at = if u32_at(d, all.start) == Some(0) { all.start + 4 } else { all.start };
     // The last four bytes are the end mark.
     while at + 4 < all.end {
         let Some((r, next)) = record(d, at, all.end) else { break };
@@ -157,6 +158,18 @@ mod tests {
             one("ally_taco", &[(0, WHOLE), (3, WHOLE), (0, TICK)]),
         ];
         [b"evas\x01\0\0\0\x02\0\0\0".to_vec(), part(5, &[one("other", &[(1, TICK)])]), part(INVENTORY, &things), vec![0; 64]].concat()
+    }
+
+    #[test]
+    fn an_empty_word_in_front_of_the_records_is_skipped() {
+        let mut things = part(INVENTORY, &[one("cash", &[(500, WHOLE), (1200, WHOLE), (1, TICK)])]);
+        things.splice(24..24, [0; 4]);
+        for at in [4, 16] {
+            let more = u32_at(&things, at).unwrap() + 4;
+            things[at..at + 4].copy_from_slice(&more.to_le_bytes());
+        }
+        let d = [b"evas\x01\0\0\0\x26\0\0\0".to_vec(), things, vec![0; 64]].concat();
+        assert_eq!(parse(&d).unwrap().view, json!({"Player": {"Cash": 1200}}));
     }
 
     #[test]

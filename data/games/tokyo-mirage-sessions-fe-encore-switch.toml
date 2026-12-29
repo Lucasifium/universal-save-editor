@@ -1,0 +1,18 @@
+name = "Tokyo Mirage Sessions #FE Encore (Switch)"
+tab = "Party"
+accent = [200, 70, 130]
+kind = "Tokyo Mirage Sessions save"
+markers = []
+subtitle = "Close the emulator first."
+
+[[sections]]
+title = "Party"
+rows = [
+    ["Yen", "/Party/Yen"],
+]
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+name = []
+cols = [["Level", "/Level"], ["HP", "/HP"], ["Max HP", "/Max HP"], ["EP", "/EP"], ["Max EP", "/Max EP"], ["Strength", "/Strength"], ["Magic", "/Magic"], ["Skill", "/Skill"], ["Speed", "/Speed"], ["Defense", "/Defense"], ["Resistance", "/Resistance"], ["Luck", "/Luck"]]
