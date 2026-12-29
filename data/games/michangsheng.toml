@@ -1,0 +1,27 @@
+name = "MiChangSheng"
+tab = "Cultivator"
+accent = [70, 130, 140]
+markers = ["/*.ZiZhi", "/*.shouYuan", "/*.BanBenHao"]
+subtitle = '''The Avatar files from the game's save folder. Close the game first.'''
+tiles = [
+    ["Spirit stones", "/*.money"],
+    ["Experience", "/*.exp"],
+    ["Age", "/*.age"],
+]
+
+[[sections]]
+title = "Cultivator"
+rows = [
+    ["Spirit stones", "/*.money"],
+    ["Experience", "/*.exp"],
+    ["HP", "/*.HP"],
+    ["Max HP", "/*._HP_Max"],
+    ["Aptitude", "/*.ZiZhi"],
+    ["Comprehension", "/*.wuXin"],
+    ["Divine sense", "/*._shengShi"],
+    ["Movement speed", "/*._dunSu"],
+    ["State of mind", "/*._xinjin"],
+    ["Dao points", "/*._WuDaoDian"],
+    ["Age", "/*.age"],
+    ["Lifespan", "/*.shouYuan"],
+]

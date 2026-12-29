@@ -1,25 +1,24 @@
 name = "Tale of Wuxia: The Pre-Sequel"
-tab = "Party"
-accent = [170, 70, 60]
-markers = ["/m_iMoney", "/m_iAttributePoints", "/m_NpcList", "/m_BackpackList"]
-subtitle = "Close the game first."
+tab = "Hero"
+accent = [170, 100, 60]
+markers = ["/m_iMoney", "/m_iAttributePoints", "/m_iRound", "/m_BackpackList"]
+subtitle = '''Save files from the game's SaveData folder. Close the game first.'''
 tiles = [
     ["Money", "/m_iMoney"],
     ["Attribute points", "/m_iAttributePoints"],
 ]
 
 [[sections]]
-title = "Party"
+title = "Hero"
 rows = [
     ["Money", "/m_iMoney"],
     ["Attribute points", "/m_iAttributePoints"],
 ]
 
 [[lists]]
-title = "Inventory"
+title = "Items"
 path = "/m_BackpackList"
 shape = "array"
 id_key = "m_ItemID"
 qty_keys = ["m_iAmount"]
-names = [
-]
+names = []

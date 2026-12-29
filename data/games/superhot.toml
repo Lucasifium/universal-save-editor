@@ -1,0 +1,14 @@
+name = "SUPERHOT"
+tab = "Unlocks"
+accent = [220, 50, 50]
+markers = ["/booleanDictionary/storyFinished", "/booleanDictionary/unlockEverything", "/stringDictionary/achievementStats"]
+subtitle = '''The .hot save files. Close the game first.'''
+tiles = [
+]
+
+[[sections]]
+title = "Unlocks"
+rows = [
+    ["Story finished", "/booleanDictionary/storyFinished"],
+    ["Everything unlocked", "/booleanDictionary/unlockEverything"],
+]

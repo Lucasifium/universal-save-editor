@@ -1,0 +1,26 @@
+name = "Okami HD"
+tab = "Amaterasu"
+accent = [200, 60, 50]
+kind = "Okami HD save"
+markers = ["/General"]
+subtitle = '''The OKAMI file from Steam's userdata folder, with all 30 slots. Close the game first.'''
+tiles = [
+]
+
+[[tables]]
+title = "Slots"
+path = "/General"
+name = []
+cols = [["Money", "/Money"], ["Praise", "/Praise"], ["Total praise", "/Total praise"]]
+
+[[tables]]
+title = "Items"
+path = "/Items"
+name = []
+cols = [["Count", "/Count"]]
+
+[[tables]]
+title = "Treasures"
+path = "/Treasures"
+name = []
+cols = [["Count", "/Count"]]

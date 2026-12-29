@@ -13,6 +13,24 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 
 | Game | Screen |
 |---|---|
+| Bomb Rush Cyberfunk | Reputation in each area, unlocked characters and locked abilities |
+| Breathedge | Health, oxygen, hunger, thirst, battery and temperature |
+| Crossy Road | Coins and your high score |
+| Demon Slayer: The Hinokami Chronicles | Kimetsu Points and item counts, from the PlayStation and Switch versions |
+| Fast Food Simulator | Money, level, experience and the day |
+| Five Nights at Freddy's: Help Wanted 2 | Coins |
+| House of Legacy | Money, yuanbao, food, vegetables and meat |
+| MiChangSheng | Spirit stones, experience, HP, aptitude, comprehension and age |
+| NEO Scavenger | Your money |
+| Okami HD | Money, praise, items and treasures of every save slot |
+| Secrets of Grindea | Money, level, skill points and item counts |
+| Session: Skate Sim | Money, sponsor standing and park objects |
+| Spaceflight Simulator | The fuel in every tank of your rockets |
+| SUPERHOT | The finished story and unlock-everything switches |
+| Tale of Wuxia: The Pre-Sequel | Money, attribute points and item counts |
+| Tale of Wuxia | Money, attack, defence, stamina, mood, bag counts and friendship |
+| Tavern Manager Simulator | Gold, debt, prestige, stock and staff experience |
+| Wo Long: Fallen Dynasty | Copper, Genuine Qi and Accolades |
 | 10 Million Pixels | *Ball*: damage, speed, recall and the other stats of each ball, from a slot's `ballStats` files. |
 | 18 Wheels of Steel: Convoy | *Driver*: money, points and totals. |
 | 18 Wheels of Steel: Haulin' and American Long Haul | *Driver*: money, police attention and deliveries until the next hire. |
@@ -1581,7 +1599,6 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Taikou Risshiden V | *Hero*: your money and savings. *Castles*: the soldiers, food, money, morale, training, guns, horses and cannons of 180 castles. `.TR5` |
 | Tails of Iron | *Redgi*: health and maximum health, arrows, bolts, spears and bullets, and which weapon and ammunition types are unlocked. |
 | Tale of Immortal | *Cultivator*: spirit stones, health, energy and mood with their maximums, attack, defence, luck, comprehension, charm and reputation, from the save's `.cache` file that holds the characters. |
-| Tale of Wuxia: The Pre-Sequel | *Party*: money, attribute points and the inventory. |
 | Tales of Symphonia | *Party*: gald (written in both places the game keeps it), grade points, the records, all nine characters (level, experience, HP, TP, strength, attack, defense, luck, accuracy, evasion, intelligence, overlimit, affection) and every item up to 20. |
 | Tales of Vesperia: Definitive Edition | *Party*: gald (also in the save list) and play time. *Characters*: level, experience, HP, TP, attack, magic attack, defense, magic defense, agility and luck of all nine characters. *Items*, *Food* and *Synthesis materials*: how many of each the party carries, by name, 0 to 99, including ones not yet held. |
 | Tap Tap Infinity | *Progress*: gold, infinity tokens and gems, the levels of heroes, guardians and spells, from an exported save. |
