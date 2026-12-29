@@ -70254,6 +70254,159 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 {0}: bonuses
 = {0}: premie
 
+Save1.sav to Save3.sav and AutoSave.sav from the game's SaveGames folder. Gold, health, courage, level and experience. Close the game first.
+= Od Save1.sav do Save3.sav oraz AutoSave.sav z folderu SaveGames gry. Złoto, zdrowie, odwaga, poziom i doświadczenie. Najpierw zamknij grę.
+
+Max courage
+= Maksymalna odwaga
+
+Auto04.sav and the other slots from the DXMTS\Saved\SaveGames folder. Money, points and item counts. Close the game first.
+= Auto04.sav i pozostałe sloty z folderu DXMTS\Saved\SaveGames. Pieniądze, punkty i liczba przedmiotów. Najpierw zamknij grę.
+
+Element release points
+= Punkty uwolnienia żywiołów
+
+Mercenary rank points
+= Punkty rangi najemnika
+
+Healing items
+= Przedmioty leczące
+
+Camp items
+= Przedmioty obozowe
+
+NorGame.sav from the game's SaveGames folder. Currency and slime tokens. Close the game first.
+= NorGame.sav z folderu SaveGames gry. Waluta i żetony szlamu. Najpierw zamknij grę.
+
+Currency earned
+= Zdobyta waluta
+
+Currency spent
+= Wydana waluta
+
+Slime tokens
+= Żetony szlamu
+
+savefileA, savefileB and savefileC from the game's Saves folder. Items carried and run statistics. Close the game first.
+= savefileA, savefileB i savefileC z folderu Saves gry. Niesione przedmioty i statystyki rozgrywki. Najpierw zamknij grę.
+
+The .json.gz files in the ktsav folders of the game's saves folder. Health and ammunition. Close the game first.
+= Pliki .json.gz z folderów ktsav w folderze saves gry. Zdrowie i amunicja. Najpierw zamknij grę.
+
+Ammo type 2
+= Amunicja typu 2
+
+Ammo type 3
+= Amunicja typu 3
+
+Ammo type 4
+= Amunicja typu 4
+
+Ammo type 5
+= Amunicja typu 5
+
+Ammo type 6
+= Amunicja typu 6
+
+The .tres save named after your character. Skill ranks. Close the game first.
+= Zapis .tres nazwany imieniem postaci. Rangi umiejętności. Najpierw zamknij grę.
+
+Db.xml from the Daedalic Entertainment GmbH\Skyhill\Savegames folder. Health, food, level and skill points. Close the game first.
+= Db.xml z folderu Daedalic Entertainment GmbH\Skyhill\Savegames. Zdrowie, jedzenie, poziom i punkty umiejętności. Najpierw zamknij grę.
+
+Max food
+= Maksymalne jedzenie
+
+savegame1.save and the other slots from the game's save folder. Money and the levels of the active party. Close the game first.
+= savegame1.save i pozostałe sloty z folderu zapisów gry. Pieniądze i poziomy aktywnej drużyny. Najpierw zamknij grę.
+
+Active party
+= Aktywna drużyna
+
+Class level
+= Poziom klasy
+
+Slot1_m0.sav and its neighbours from the slot folders in the game's SaveGames folder. Gold. Close the game first.
+= Slot1_m0.sav i sąsiednie pliki z folderów slotów w folderze SaveGames gry. Złoto. Najpierw zamknij grę.
+
+release_state.txt and the other state files from the game's dialogic saves folder. Health and coins. Close the game first.
+= release_state.txt i pozostałe sloty z folderu dialogic saves gry. Zdrowie i monety. Najpierw zamknij grę.
+
+Coins (chapter 2)
+= Monety (rozdział 2)
+
+progressdata.json from the game's save folder. Levels finished, stars and plush toys. Close the game first.
+= progressdata.json z folderu zapisów gry. Ukończone poziomy, gwiazdki i pluszaki. Najpierw zamknij grę.
+
+Plush toys
+= Pluszaki
+
+Slot1.es3 from the game's save folder. Money. Close the game first.
+= Slot1.es3 z folderu zapisów gry. Pieniądze. Najpierw zamknij grę.
+
+yg0.save and the other slots from the game's save folder. Cookies, fish and the cats' health. Close the game first.
+= yg0.save i pozostałe sloty z folderu zapisów gry. Ciastka, ryby i zdrowie kotów. Najpierw zamknij grę.
+
+Health (cat 1)
+= Zdrowie (kot 1)
+
+Health (cat 2)
+= Zdrowie (kot 2)
+
+saveData.sav from the game's save folder. Driver level and experience. Close the game first.
+= saveData.sav z folderu zapisów gry. Poziom i doświadczenie kierowcy. Najpierw zamknij grę.
+
+roster.xml from the game's save folder. The experience of every trooper. Close the game first.
+= roster.xml z folderu zapisów gry. Doświadczenie każdego żołnierza. Najpierw zamknij grę.
+
+SG_SaveSlotData_Slot1.sav and the other slots from the game's SaveGames folder. Each level's progress and deaths. Close the game first.
+= SG_SaveSlotData_Slot1.sav i pozostałe sloty z folderu SaveGames gry. Postępy i zgony na każdym poziomie. Najpierw zamknij grę.
+
+Bandage
+= Bandaż
+
+Game screen: health and coins
+= Ekran gry: zdrowie i monety
+
+Game screen: driver level and experience
+= Ekran gry: poziom i doświadczenie kierowcy
+
+Game screen: gold, health, courage, level and experience
+= Ekran gry: złoto, zdrowie, odwaga, poziom i doświadczenie
+
+Game screen: money, element release points, mercenary rank points and item counts
+= Ekran gry: pieniądze, punkty uwolnienia żywiołów, punkty rangi najemnika i liczba przedmiotów
+
+Game screen: the experience and missions won of every trooper
+= Ekran gry: doświadczenie i wygrane misje każdego żołnierza
+
+Game screen: health and ammunition
+= Ekran gry: zdrowie i amunicja
+
+Game screen: currency earned and spent, and slime tokens
+= Ekran gry: zdobyta i wydana waluta oraz żetony szlamu
+
+Game screen: money and the levels of the active party
+= Ekran gry: pieniądze i poziomy aktywnej drużyny
+
+Game screen: health, food, level, experience and skill points
+= Ekran gry: zdrowie, jedzenie, poziom, doświadczenie i punkty umiejętności
+
+Game screen: each level's completion, bandage and deaths
+= Ekran gry: ukończenie, bandaż i zgony na każdym poziomie
+
+Game screen: skill ranks
+= Ekran gry: rangi umiejętności
+
+Game screen: the items you carry, loaded ammo and run statistics
+= Ekran gry: niesione przedmioty, załadowana amunicja i statystyki
+
+Game screen: levels completed, last level and plush toys
+= Ekran gry: ukończone poziomy, ostatni poziom i pluszaki
+
+Game screen: cookies, fish and the cats' health
+= Ekran gry: ciastka, ryby i zdrowie kotów
+
 Attack bonus
 = Premia do ataku
 

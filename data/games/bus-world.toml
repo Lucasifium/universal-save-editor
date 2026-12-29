@@ -1,0 +1,15 @@
+name = "Bus World"
+tab = "Driver"
+accent = [230, 170, 40]
+markers = ["/StringData/0/Value/boughtBusesIds", "/StringData/0/Value/unlockedScenariosIDs", "/IntData"]
+subtitle = "saveData.sav from the game's save folder. Driver level and experience. Close the game first."
+tiles = [
+    ["Level", "/IntData/=?Key=NewUI.Level/Value"],
+]
+
+[[sections]]
+title = "Driver"
+rows = [
+    ["Level", "/IntData/=?Key=NewUI.Level/Value"],
+    ["Experience", "/IntData/=?Key=NewUI.Experience/Value"],
+]
