@@ -1,0 +1,14 @@
+name = "Thea: The Awakening"
+tab = "Gods"
+accent = [150, 110, 60]
+kind = "Thea: The Awakening profile"
+markers = ["/Gods"]
+subtitle = '''profile from <install folder>\Thea_Data\Saves\<number>. The experience of each god. Close the game first.'''
+tiles = []
+
+[[tables]]
+title = "Gods"
+path = "/Gods"
+cols = [
+    ["Experience", "/Experience"],
+]
