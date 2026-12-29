@@ -872,6 +872,11 @@ pub mod paris_1313;
 pub mod phantasmagoria;
 pub mod phantasmagoria2;
 pub mod sierra_agi;
+mod city_interactive;
+mod dcl;
+mod lithtech;
+mod sierra_sci1;
+mod telltale;
 pub mod sierra_sci0;
 pub mod yuppie;
 pub mod re6;
@@ -890,6 +895,7 @@ pub mod neighbours;
 pub mod podracer;
 pub mod sacred1;
 pub mod shadows_damned;
+mod small_dos;
 pub mod small_pc;
 pub mod sonic_fan;
 pub mod sots_pit;
@@ -1266,6 +1272,10 @@ const ADVENTURES: &[Format] = &[
     (phantasmagoria2::looks, phantasmagoria2::parse),
     (sierra_agi::looks, sierra_agi::parse),
     (sierra_sci0::looks, sierra_sci0::parse),
+    (city_interactive::looks, city_interactive::parse),
+    (lithtech::looks, lithtech::parse),
+    (sierra_sci1::looks, sierra_sci1::parse),
+    (telltale::looks, telltale::parse),
     (iceman::looks, iceman::parse),
     (qfg1::looks, qfg1::parse),
 ];
@@ -1516,7 +1526,7 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
-    if let Some(l) = layouts::LAYOUTS.iter().chain(classic_pc::LAYOUTS).chain(dos_games::LAYOUTS).chain(disc_games::LAYOUTS).find(|l| l.looks(d)) {
+    if let Some(l) = layouts::LAYOUTS.iter().chain(classic_pc::LAYOUTS).chain(dos_games::LAYOUTS).chain(disc_games::LAYOUTS).chain(small_dos::LAYOUTS).find(|l| l.looks(d)) {
         if let Ok(t) = l.parse(d) {
             return Some(t);
         }

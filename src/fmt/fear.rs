@@ -8,13 +8,13 @@ use crate::i18n::tx;
 use crate::tree::TreeDoc;
 
 const KIND: &str = "F.E.A.R. save";
-const MARK: u32 = 0xABCD_EFAF;
+pub(super) const MARK: u32 = 0xABCD_EFAF;
 const HEAD: [u8; 13] = [0xD2, 7, 0, 0, 0xAF, 0xEF, 0xCD, 0xAB, 1, 0xAF, 0xEF, 0xCD, 0xAB];
 /// Seconds played, as a double after the header.
 const TIME: usize = 33;
 /// The display's copy starts with the bits it takes and its number; then health, damage, armor,
 /// most health, most armor and every kind of ammo.
-const VIEW: usize = 24;
+pub(super) const VIEW: usize = 24;
 /// In the first game the display's copy also has the medkits, this far behind the ammo.
 const VIEW_MEDKITS: usize = 251;
 const MEDKITS: i64 = 10;
@@ -51,7 +51,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 /// `n` bits (up to 32) from bit `at`.
-fn bits(d: &[u8], at: usize, n: usize) -> u32 {
+pub(super) fn bits(d: &[u8], at: usize, n: usize) -> u32 {
     let mut b = [0; 8];
     let from = d.get(at / 8..).unwrap_or_default();
     let have = from.len().min(8);
@@ -59,7 +59,7 @@ fn bits(d: &[u8], at: usize, n: usize) -> u32 {
     ((u64::from_le_bytes(b) >> (at % 8)) & ((1 << n) - 1)) as u32
 }
 
-fn put_bits(d: &mut [u8], at: usize, n: usize, v: u32) {
+pub(super) fn put_bits(d: &mut [u8], at: usize, n: usize, v: u32) {
     for k in 0..n {
         let (byte, bit) = ((at + k) / 8, (at + k) % 8);
         d[byte] = d[byte] & !(1 << bit) | (((v >> k) & 1) as u8) << bit;
@@ -67,7 +67,7 @@ fn put_bits(d: &mut [u8], at: usize, n: usize, v: u32) {
 }
 
 /// The bits between one marker and the next.
-fn values(d: &[u8]) -> Vec<Range<usize>> {
+pub(super) fn values(d: &[u8]) -> Vec<Range<usize>> {
     let mut out: Vec<Range<usize>> = Vec::new();
     let mut last: Option<usize> = None;
     for (byte, w) in d.windows(5).enumerate() {
@@ -85,7 +85,7 @@ fn values(d: &[u8]) -> Vec<Range<usize>> {
     out
 }
 
-fn text(d: &[u8], v: &Range<usize>) -> Option<String> {
+pub(super) fn text(d: &[u8], v: &Range<usize>) -> Option<String> {
     let n = v.len() / 8;
     if v.len() % 8 != 0 || !(2..=64).contains(&n) {
         return None;
@@ -96,7 +96,7 @@ fn text(d: &[u8], v: &Range<usize>) -> Option<String> {
 }
 
 /// A list the game writes as a count, then a name and a value of `width` bits for each entry.
-fn list(d: &[u8], v: &[Range<usize>], i: usize, width: usize) -> Option<Vec<(String, usize)>> {
+pub(super) fn list(d: &[u8], v: &[Range<usize>], i: usize, width: usize) -> Option<Vec<(String, usize)>> {
     let first = v.get(i).filter(|r| r.len() == 8)?;
     let n = bits(d, first.start, 8) as usize;
     let rows = v.get(i + 1..i + 1 + 2 * n)?;
@@ -244,28 +244,28 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 }
 
 #[cfg(test)]
-mod tests {
+pub(super) mod tests {
     use super::*;
     use serde_json::json;
 
     /// Writes values the way the engine does.
     #[derive(Default)]
-    struct Packed(Vec<u8>, usize);
+    pub struct Packed(pub Vec<u8>, pub usize);
 
     impl Packed {
-        fn bits(&mut self, n: usize, v: u32) {
+        pub fn bits(&mut self, n: usize, v: u32) {
             self.0.resize((self.1 + n).div_ceil(8) + 8, 0);
             put_bits(&mut self.0, self.1, n, v);
             self.1 += n;
         }
-        fn value(&mut self, n: usize, v: u32) {
+        pub fn value(&mut self, n: usize, v: u32) {
             self.bits(n, v);
             self.bits(32, MARK);
         }
-        fn floats(&mut self, all: &[f32]) {
+        pub fn floats(&mut self, all: &[f32]) {
             all.iter().for_each(|f| self.value(32, f.to_bits()));
         }
-        fn text(&mut self, s: &str) {
+        pub fn text(&mut self, s: &str) {
             s.bytes().chain([0]).for_each(|c| self.bits(8, c.into()));
             self.bits(32, MARK);
         }
