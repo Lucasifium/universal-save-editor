@@ -2,6 +2,17 @@
 
 ## Unreleased
 
+- Company of Heroes: a screen for squad veterancy.
+- SteamWorld Dig: a screen for experience, orbs, depth and deaths.
+- Battletoads: a screen for difficulty and the score, grade and time of each level.
+- Element Space: a screen for the four faction values.
+- Emergency 3 and 4: a screen for mission scores.
+- Emergency 5: a screen for the score of a saved mission, also for Emergency 2016, 2017 and 20.
+- Gigantosaurus: The Game: a screen for seeds.
+- Hatred: a screen for the survival score and perks.
+- LEGO Brawls: a screen for player level and stats.
+- RUINER: a screen for kills, deaths, combos and play time.
+- Sinner: Sacrifice for Redemption: a screen for souls and times finished.
 - New game: Between the Stars (credits).
 - New game: Sheltered (supplies and family stats).
 - New game: Spider-Man 2 (2004) (health and hero points).
