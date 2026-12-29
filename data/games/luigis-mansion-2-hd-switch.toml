@@ -1,0 +1,55 @@
+name = "Luigi's Mansion 2 HD (Switch)"
+tab = "Luigi"
+accent = [70, 150, 70]
+kind = "Luigi's Mansion 2 HD save"
+markers = []
+subtitle = "A Switch save from an emulator or a dump (profile1.txt). You can change treasure, upgrades, mission grades, Boos, ghosts and gems."
+
+[[sections]]
+title = "Luigi"
+rows = [
+    ["Treasure", "/General/Treasure"],
+    ["Dark-Light level", "/General/Dark-Light level"],
+    ["Poltergust level", "/General/Poltergust level"],
+    ["Super Poltergust", "/General/Super Poltergust"],
+]
+
+[[sections]]
+title = "ScareScraper"
+rows = [
+    ["Endless Hunter", "/ScareScraper/Endless Hunter"],
+    ["Endless Rush", "/ScareScraper/Endless Rush"],
+    ["Endless Polterpup", "/ScareScraper/Endless Polterpup"],
+    ["Endless Surprise", "/ScareScraper/Endless Surprise"],
+    ["Surprise mode", "/ScareScraper/Surprise mode"],
+]
+
+[[tables]]
+title = "Grades"
+path = "/Grades"
+name = []
+cols = [["Best", "/Best"]]
+
+[[tables]]
+title = "Boos"
+path = "/Boos"
+name = []
+cols = [["Caught", "/Caught"]]
+
+[[tables]]
+title = "Ghosts"
+path = "/Ghosts"
+name = []
+cols = [["Caught", "/Caught"]]
+
+[[tables]]
+title = "Tower ghosts"
+path = "/Tower ghosts"
+name = []
+cols = [["In the vault", "/In the vault"], ["Caught", "/Caught"]]
+
+[[tables]]
+title = "Gems"
+path = "/Gems"
+name = []
+cols = [["Found", "/Found"]]

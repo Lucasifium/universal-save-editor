@@ -79320,3 +79320,435 @@ Demolition Shot option
 
 Stage select
 = Выбор уровня
+
+1-Ups
+= 1-Up
+
+A Dreamcast save (.vms or .dci). You can change chapters unlocked.
+= Сохранение Dreamcast (.vms или .dci). Можно изменить: открытые главы.
+
+A Game Boy Color save from an emulator or a cartridge. You can change gold and items.
+= Сохранение Game Boy Color из эмулятора или с картриджа. Можно изменить: золото и предметы.
+
+A Game Boy Color save from an emulator or a cartridge. You can change gold, Martian Ammo and Life Atoms.
+= Сохранение Game Boy Color из эмулятора или с картриджа. Можно изменить: золото, марсианские патроны и атомы жизни.
+
+A Game Boy Color save from an emulator or a cartridge. You can change health, weapons with their energy, and Sub Tanks.
+= Сохранение Game Boy Color из эмулятора или с картриджа. Можно изменить: здоровье, оружие с его энергией, запасные баки.
+
+A Game Boy Color save from an emulator or a cartridge. You can change the energy of every weapon.
+= Сохранение Game Boy Color из эмулятора или с картриджа. Можно изменить: энергия каждого оружия.
+
+A Game Boy save from an emulator or a cartridge. You can change energy, missiles, the beam and every item.
+= Сохранение Game Boy из эмулятора или с картриджа. Можно изменить: энергия, ракеты, луч и все предметы.
+
+A Nintendo 64 save from an emulator or a cartridge. You can change the crystal shards of every stage.
+= Сохранение Nintendo 64 из эмулятора или с картриджа. Можно изменить: осколки кристалла на каждом уровне.
+
+A PlayStation save (memory card, .mcs, .psx or .psv). You can change health, glyph power, abilities and glyphs.
+= Сохранение PlayStation (карта памяти, .mcs, .psx или .psv). Можно изменить: здоровье, сила глифов, способности и глифы.
+
+A PlayStation save (memory card, .mcs, .psx or .psv). You can change max health and weapon energy of X and Zero, and tanks.
+= Сохранение PlayStation (карта памяти, .mcs, .psx или .psv). Можно изменить: максимальное здоровье и энергия оружия Икса и Зеро, баки.
+
+A PlayStation save (memory card, .mcs, .psx or .psv). You can change max health, weapon energy and Nightmare Souls of X and Zero.
+= Сохранение PlayStation (карта памяти, .mcs, .psx или .psv). Можно изменить: максимальное здоровье, энергия оружия и Nightmare Souls Икса и Зеро.
+
+A PlayStation save (memory card, .mcs, .psx or .psv). You can change the character, max health, armor and tanks.
+= Сохранение PlayStation (карта памяти, .mcs, .psx или .psv). Можно изменить: персонаж, максимальное здоровье, броня и баки.
+
+A Switch save from an emulator or a dump (GAMEDATA.bin). You can change Bolts, 1-Ups, tanks and support items.
+= Сохранение Switch из эмулятора или дампа (GAMEDATA.bin). Можно изменить: болты, 1-Up, баки и вспомогательные предметы.
+
+A Switch save from an emulator or a dump (data.bin). You can change the Energy Crystals in every save of Mega Man Zero, Zero 3 and Zero 4.
+= Сохранение Switch из эмулятора или дампа (data.bin). Можно изменить: энергокристаллы в каждом сохранении Mega Man Zero, Zero 3 и Zero 4.
+
+A Switch save from an emulator or a dump (file). You can change reward points, costumes, colors and character treats.
+= Сохранение Switch из эмулятора или дампа (file). Можно изменить: очки наград, костюмы, цвета и сладости с персонажами.
+
+A Switch save from an emulator or a dump (profile1.txt). You can change treasure, upgrades, mission grades, Boos, ghosts and gems.
+= Сохранение Switch из эмулятора или дампа (profile1.txt). Можно изменить: сокровища, улучшения, оценки за миссии, Бу, призраки и самоцветы.
+
+A decrypted 3DS save (ML_001.sav or ML_002.sav). You can change coins, and the HP, BP and experience of Mario, Luigi and Paper Mario.
+= Расшифрованное сохранение 3DS (ML_001.sav или ML_002.sav). Можно изменить: монеты, HP, BP и опыт Марио, Луиджи и Бумажного Марио.
+
+A decrypted 3DS save (profile1.sav). You can change treasure, upgrades, mission grades, Boos, ghosts and gems.
+= Расшифрованное сохранение 3DS (profile1.sav). Можно изменить: сокровища, улучшения, оценки за миссии, Бу, призраки и самоцветы.
+
+A decrypted 3DS save (savedata.dat). You can change the amiibo statues.
+= Расшифрованное сохранение 3DS (savedata.dat). Можно изменить: статуи amiibo.
+
+Beat Call
+= Beat Call
+
+Best
+= Лучшая
+
+Bomb Bee
+= Bomb Bee
+
+Bros.
+= Bros.
+
+Character Treats
+= Сладости с персонажами
+
+Completion (percent)
+= Прохождение (в процентах)
+
+Constrict
+= Сжатие
+
+Dark-Light level
+= Уровень Dark-Light
+
+Eddie Call
+= Eddie Call
+
+Endless Hunter
+= Бесконечный: Охота
+
+Endless Polterpup
+= Бесконечный: Призрачный пёс
+
+Endless Rush
+= Бесконечный: Спешка
+
+Endless Surprise
+= Бесконечный: Сюрприз
+
+Energy Tanks
+= Энергобаки
+
+Energy tanks
+= Энергобаки
+
+Fire Reaver
+= Огненный Похититель
+
+Fire Wave
+= Fire Wave
+
+Force Projectile
+= Силовой снаряд
+
+Game screen: Bolts, 1-Ups, tanks and support items
+= Экран игры: болты, 1-Up, баки и вспомогательные предметы
+
+Game screen: chapters unlocked
+= Экран игры: открытые главы
+
+Game screen: coins, and the HP, BP and experience of Mario, Luigi and Paper Mario
+= Экран игры: монеты, HP, BP и опыт Марио, Луиджи и Бумажного Марио
+
+Game screen: energy, missiles, the beam and every item
+= Экран игры: энергия, ракеты, луч и все предметы
+
+Game screen: gold and items
+= Экран игры: золото и предметы
+
+Game screen: gold, Martian Ammo and Life Atoms
+= Экран игры: золото, марсианские патроны и атомы жизни
+
+Game screen: health, glyph power, abilities and glyphs
+= Экран игры: здоровье, сила глифов, способности и глифы
+
+Game screen: health, weapons with their energy, and Sub Tanks
+= Экран игры: здоровье, оружие с его энергией, запасные баки
+
+Game screen: max health and weapon energy of X and Zero, and tanks
+= Экран игры: максимальное здоровье и энергия оружия Икса и Зеро, баки
+
+Game screen: max health, weapon energy and Nightmare Souls of X and Zero
+= Экран игры: максимальное здоровье, энергия оружия и Nightmare Souls Икса и Зеро
+
+Game screen: reward points, costumes, colors and character treats
+= Экран игры: очки наград, костюмы, цвета и сладости с персонажами
+
+Game screen: the Energy Crystals in every save of Mega Man Zero, Zero 3 and Zero 4
+= Экран игры: энергокристаллы в каждом сохранении Mega Man Zero, Zero 3 и Zero 4
+
+Game screen: the amiibo statues
+= Экран игры: статуи amiibo
+
+Game screen: the character, max health, armor and tanks
+= Экран игры: персонаж, максимальное здоровье, броня и баки
+
+Game screen: the crystal shards of every stage
+= Экран игры: осколки кристалла на каждом уровне
+
+Game screen: the energy of every weapon
+= Экран игры: энергия каждого оружия
+
+Game screen: treasure, upgrades, mission grades, Boos, ghosts and gems
+= Экран игры: сокровища, улучшения, оценки за миссии, Бу, призраки и самоцветы
+
+Ghosts
+= Призраки
+
+Glyph power
+= Сила глифов
+
+Glyphs
+= Глифы
+
+Health pieces
+= Части здоровья
+
+High Jump Boots
+= Ботинки высокого прыжка
+
+In the vault
+= В хранилище
+
+Item counts
+= Количество предметов
+
+Marine Tornado
+= Marine Tornado
+
+Max glyph power
+= Максимальная сила глифов
+
+Max health (X)
+= Максимальное здоровье (Икс)
+
+Max health (Zero)
+= Максимальное здоровье (Зеро)
+
+Max missiles
+= Максимум ракет
+
+Max weapon energy (X)
+= Максимальная энергия оружия (Икс)
+
+Max weapon energy (Zero)
+= Максимальная энергия оружия (Зеро)
+
+Mega Man Zero
+= Mega Man Zero
+
+Mega Man Zero 3
+= Mega Man Zero 3
+
+Mega Man Zero 4
+= Mega Man Zero 4
+
+Metroids left
+= Осталось метроидов
+
+Mystery Tanks
+= Загадочные баки
+
+Nightmare Souls (X)
+= Nightmare Souls (Икс)
+
+Nightmare Souls (Zero)
+= Nightmare Souls (Зеро)
+
+Pass Through Barriers
+= Проход сквозь преграды
+
+Pierce Protector
+= Pierce Protector
+
+Poltergust level
+= Уровень Poltergust
+
+Ray Claw
+= Ray Claw
+
+Raziel
+= Разиэль
+
+ScareScraper
+= Жутоскрёб
+
+Screw Attack
+= Винтовая атака
+
+Shard 1
+= Осколок 1
+
+Shard 2
+= Осколок 2
+
+Shard 3
+= Осколок 3
+
+Slot 1: crystal shards
+= Слот 1: осколки кристалла
+
+Slot 1: energy
+= Слот 1: энергия
+
+Slot 1: sub tanks
+= Слот 1: запасные баки
+
+Slot 2: crystal shards
+= Слот 2: осколки кристалла
+
+Slot 2: energy
+= Слот 2: энергия
+
+Slot 2: sub tanks
+= Слот 2: запасные баки
+
+Slot 3: crystal shards
+= Слот 3: осколки кристалла
+
+Slot 3: energy
+= Слот 3: энергия
+
+Slot 3: sub tanks
+= Слот 3: запасные баки
+
+Slot 4: energy
+= Слот 4: энергия
+
+Slot 4: sub tanks
+= Слот 4: запасные баки
+
+Sonic Slicer
+= Sonic Slicer
+
+Soul Reaver
+= Похититель душ
+
+Space Jump
+= Космический прыжок
+
+Spider Ball
+= Шар-паук
+
+Spring Ball
+= Прыгающий шар
+
+Statue 1
+= Статуя 1
+
+Statue 2
+= Статуя 2
+
+Statue 3
+= Статуя 3
+
+Statue 4
+= Статуя 4
+
+Statue 5
+= Статуя 5
+
+Strike Chain
+= Strike Chain
+
+Sunlight
+= Солнечный свет
+
+Super Guard
+= Super Guard
+
+Super Poltergust
+= Супер-Poltergust
+
+Surprise mode
+= Режим «Сюрприз»
+
+Tornado Fang
+= Tornado Fang
+
+Tower ghosts
+= Призраки башни
+
+Tri-Thunder
+= Tri-Thunder
+
+Varia Suit
+= Костюм Варии
+
+Wall Crawling
+= Лазание по стенам
+
+Weapon Tanks
+= Оружейные баки
+
+Zero
+= Зеро
+
+Zero energy
+= Энергия Зеро
+
+amiibo statues
+= Статуи amiibo
+
+Snake
+= Снейк
+
+Raiden
+= Райден
+
+Alerts
+= Тревоги
+
+Serious injuries
+= Тяжёлые ранения
+
+Meals eaten
+= Съедено порций
+
+Life medicine used
+= Использовано лекарств жизни
+
+Bonus songs
+= Бонусные песни
+
+Catch Cards
+= Карты поимки
+
+Album
+= Альбом карт
+
+Treasure maps
+= Карты сокровищ
+
+Arcade tokens
+= Жетоны игровых автоматов
+
+Longest jump combo
+= Самая длинная серия прыжков
+
+Longest stylish combo
+= Самая длинная серия стильных приёмов
+
+Race certificates
+= Гоночные сертификаты
+
+inventory.rage in the folder of a save. Close the game first.
+= inventory.rage в папке сохранения. Сначала закройте игру.
+
+savegame_00<number>.dat. Close the game first.
+= savegame_00<number>.dat. Сначала закройте игру.
+
+Game screen: the bonus songs you own, with the cash of every band shown
+= Экран игры: купленные бонусные песни; деньги каждой группы только показываются
+
+Game screen: ammunition, items and equipment of Snake and Raiden, up to what each can carry, and the statistics
+= Экран игры: боеприпасы, предметы и снаряжение Снейка и Райдена, до предела, который каждый может нести, и статистика
+
+Game screen: ammunition for every weapon you own, up to what Snake can carry, and the statistics
+= Экран игры: боеприпасы для каждого имеющегося оружия, до предела, который может нести Снейк, и статистика
+
+Game screen: level, attack, HP, score and coins, arcade tokens, carried and stored items, Catch Cards, recipes and treasure maps
+= Экран игры: уровень, атака, HP, счёт и монеты, жетоны автоматов, предметы при себе и на хранении, карты поимки, рецепты и карты сокровищ
+
+R8PE\\data\\wiimario00 to wiimario03 (R8PP and R8PJ for the European and Japanese disc)
+= R8PE\\data\\wiimario00 – wiimario03 (R8PP и R8PJ для европейского и японского диска)
+
+Game screen: dollars and the ammunition for every weapon, with ingredients and race certificates shown
+= Экран игры: доллары и боеприпасы для каждого оружия; ингредиенты и гоночные сертификаты только показываются
+
+inventory.rage in the folder of a save (GAMES-AUTOSAVE, GAMES-RAGE_<number>)
+= inventory.rage в папке сохранения (GAMES-AUTOSAVE, GAMES-RAGE_<number>)
+
+Game screen: the artifacts you have found, with money and upgrade levels shown
+= Экран игры: найденные артефакты; деньги и уровни улучшений только показываются

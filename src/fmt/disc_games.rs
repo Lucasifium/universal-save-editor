@@ -1,4 +1,4 @@
-//! PlayStation, PlayStation 2 and handheld games whose saves are plain tables of values, read with the text
+//! PlayStation, PlayStation 2, Wii and handheld games whose saves are plain tables of values, read with the text
 //! files of `layouts`. What each game's file looks like and how its checksum is made:
 //!
 //! - Suikoden II: two blocks, no checksum.
@@ -37,10 +37,13 @@
 //! - SpongeBob SquarePants: Battle for Bikini Bottom: named blocks behind an MSB-first CRC-32. The
 //!   player's block is written bit by bit behind one flag, so every number sits one bit further on.
 //!   The names and order follow the bfbb decompilation (CC0; see THIRD_PARTY_NOTICES.md).
+//! - Super Paper Mario (Wii): the sum of the bytes at the end, and the same sum with every bit
+//!   turned. Places, limits and item numbers follow spm-headers (MIT) and spm-decomp (CC0; see
+//!   THIRD_PARTY_NOTICES.md).
 
 use md5::{Digest, Md5};
 
-use super::bytes::{le16, le32, le64, put16, put32};
+use super::bytes::{be32, le16, le32, le64, put16, put32};
 use super::fields::Checksum;
 use super::layouts::{always, plain, Layout, Open};
 use super::ps1;
@@ -70,6 +73,7 @@ pub const TEKKEN_5: &str = "Tekken 5 save";
 pub const BATTLE_FOR_BIKINI_BOTTOM: &str = "Battle for Bikini Bottom save";
 pub const SUPER_MARIO_ADVANCE_4: &str = "Super Mario Advance 4 save";
 pub const MORTAL_KOMBAT_DA: &str = "Mortal Kombat: Deadly Alliance save";
+pub const SUPER_PAPER_MARIO: &str = "Super Paper Mario save";
 pub const SILENT_HILL_2: &str = "Silent Hill 2 (PlayStation 2) save";
 
 macro_rules! layout {
@@ -103,6 +107,7 @@ pub const LAYOUTS: &[Layout] = &[
     layout!(BATTLE_FOR_BIKINI_BOTTOM, "battle_for_bikini_bottom", sponge_open, always, Checksum::Custom(sponge_fix)),
     layout!(SUPER_MARIO_ADVANCE_4, "super_mario_advance_4", mario_open, mario_used, Checksum::Against(mario_fix)),
     layout!(MORTAL_KOMBAT_DA, "mortal_kombat_da", kombat_open, kombat_used, Checksum::None),
+    layout!(SUPER_PAPER_MARIO, "super_paper_mario", paper_open, always, Checksum::Custom(paper_fix)),
     Layout { kind: SILENT_HILL_2, text: include_str!("layouts/silent_hill_2.txt"), open: hill_open, put: Some(hill_put), used: always, checksum: Checksum::None, note: "" },
 ];
 
@@ -622,6 +627,29 @@ fn hill_put(outer: &[u8], inner: &[u8]) -> Vec<u8> {
     out
 }
 
+const PAPER_SUM: usize = 0x25B0;
+
+/// While it is made, the two sums count as 0 and 0xFFFFFFFF.
+fn paper_sum(d: &[u8]) -> u32 {
+    bytes_sum(&d[..PAPER_SUM]) + 4 * 0xFF
+}
+
+fn paper_open(d: &[u8]) -> Option<Open<'_>> {
+    if d.len() != PAPER_SUM + 8 {
+        return None;
+    }
+    let sum = be32(d, PAPER_SUM);
+    // An unused file has no level yet.
+    let ok = sum == paper_sum(d) && be32(d, PAPER_SUM + 4) == !sum && (1..=99).contains(&be32(d, 0x1B14));
+    ok.then(|| plain(d, 0, true))?
+}
+
+fn paper_fix(d: &mut Vec<u8>) {
+    let sum = paper_sum(d);
+    d[PAPER_SUM..PAPER_SUM + 4].copy_from_slice(&sum.to_be_bytes());
+    d[PAPER_SUM + 4..].copy_from_slice(&(!sum).to_be_bytes());
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -645,6 +673,11 @@ mod tests {
     fn blank(kind: &str) -> Vec<u8> {
         let mut d;
         match kind {
+            SUPER_PAPER_MARIO => {
+                d = vec![0; PAPER_SUM + 8];
+                d[0x1B17] = 17;
+                d[0x1B23] = 50;
+            }
             SUIKODEN_2 => d = ps1_block(2, "SUIKODEN2"),
             ALUNDRA => {
                 d = ps1_block(1, "ALUNDRA");
@@ -798,6 +831,7 @@ mod tests {
             MORTAL_KOMBAT_DA => ("/Slot 1/Koins/Jade/Held", 5_000.into()),
             SUPER_MARIO_ADVANCE_4 => ("/Slot 2/Items/Place 3/Item", "P-Wing".into()),
             BATTLE_FOR_BIKINI_BOTTOM => ("/General/Shiny objects", 99_999.into()),
+            SUPER_PAPER_MARIO => ("/Items/Place 2/Item", "Shroom Shake".into()),
             SILENT_HILL_2 => ("/Items/Health drinks", 12.into()),
             other => panic!("no edit for {other}"),
         }

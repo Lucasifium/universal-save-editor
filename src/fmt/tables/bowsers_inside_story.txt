@@ -1,4 +1,5 @@
 !kind|Mario & Luigi: Bowser's Inside Story save
+!size|2000
 !size|40000
 !slots|fd8|2|10
 !not|10|u8
