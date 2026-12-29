@@ -30,32 +30,32 @@ rows = [
     ["Longest stylish combo", "/Records/Longest stylish combo"],
 ]
 
-[[lists]]
+[[tables]]
 title = "Items"
 path = "/Items"
-shape = "map"
+name = []
+cols = [["Item", "/Item"]]
 
-[[lists]]
+[[tables]]
 title = "Stored items"
 path = "/Stored items"
-shape = "map"
+name = []
+cols = [["Item", "/Item"]]
 
-[[lists]]
+[[tables]]
 title = "Catch Cards"
 path = "/Catch Cards"
-shape = "map"
+name = []
+cols = [["Cards", "/Cards"], ["Album", "/Album"]]
 
-[[lists]]
-title = "Card album"
-path = "/Card album"
-shape = "map"
-
-[[lists]]
+[[tables]]
 title = "Recipes"
 path = "/Recipes"
-shape = "map"
+name = []
+cols = [["Found", "/Found"]]
 
-[[lists]]
+[[tables]]
 title = "Treasure maps"
 path = "/Treasure maps"
-shape = "map"
+name = []
+cols = [["Owned", "/Owned"]]

@@ -304,7 +304,7 @@ fn guitar_hero(b: &mut Builder, wide: &[u8], found: &Found, texts: &Found) {
     let number = |path: [u32; 3]| found.iter().find(|f| f.0 == path).map(|f| f.1);
     for (key, title) in SONGS {
         if let Some(at) = number([PROGRESS, id(key), id("unlocked")]) {
-            b.pick(&["Bonus songs", title], at, Kind::U32, &[("No".into(), 0), ("Yes".into(), 1)]);
+            b.pick(&["Bonus songs", title, "Owned"], at, Kind::U32, &[("No".into(), 0), ("Yes".into(), 1)]);
         }
     }
     let mut seen = vec![];
@@ -425,10 +425,10 @@ mod tests {
         let d = guitar_hero_save();
         let mut t = parse(&d).unwrap();
         assert_eq!((t.kind_name.as_str(), t.to_bytes().unwrap()), (KIND_GH3, d.clone()));
-        assert_eq!((&t.view["Bonus songs"]["Ruby"], &t.view["Bonus songs"]["Closer"], &t.view["Bands"]["Player"]), (&"No".into(), &"Yes".into(), &13_840.into()));
-        t.set("/Bonus songs/Ruby", Value::from("Yes")).unwrap();
+        assert_eq!((&t.view["Bonus songs"]["Ruby"]["Owned"], &t.view["Bonus songs"]["Closer"]["Owned"], &t.view["Bands"]["Player"]), (&"No".into(), &"Yes".into(), &13_840.into()));
+        t.set("/Bonus songs/Ruby/Owned", Value::from("Yes")).unwrap();
         let out = t.to_bytes().unwrap();
-        assert_eq!((out.len(), &parse(&out).unwrap().view["Bonus songs"]["Ruby"]), (d.len(), &"Yes".into()));
+        assert_eq!((out.len(), &parse(&out).unwrap().view["Bonus songs"]["Ruby"]["Owned"]), (d.len(), &"Yes".into()));
         crate::edit_fuzz::edits_hold("gh3", &d, 20);
     }
 

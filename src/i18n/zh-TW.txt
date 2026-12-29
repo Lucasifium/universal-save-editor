@@ -77255,9 +77255,6 @@ Bonus songs
 Catch Cards
 = 捕捉卡片
 
-Card album
-= 卡片圖鑑
-
 Treasure maps
 = 藏寶圖
 
@@ -77302,3 +77299,6 @@ inventory.rage in the folder of a save (GAMES-AUTOSAVE, GAMES-RAGE_<number>)
 
 Game screen: the artifacts you have found, with money and upgrade levels shown
 = 遊戲畫面：已找到的神器；金錢和升級等級僅供查看
+
+Album
+= 卡片圖鑑

@@ -8,10 +8,11 @@ tiles = [
     ["Money", "/Progress/Money"],
 ]
 
-[[lists]]
+[[tables]]
 title = "Artifacts"
 path = "/Artifacts"
-shape = "map"
+name = []
+cols = [["Found", "/Found"]]
 
 [[lists]]
 title = "Upgrades"

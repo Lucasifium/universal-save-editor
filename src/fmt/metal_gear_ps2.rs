@@ -230,7 +230,7 @@ fn sons_of_liberty(b: &mut Builder, v: &[u8], shift: usize) {
         }
         for (i, name) in [(8, "Stealth"), (32, "Bandana"), (36, "Infinity wig")] {
             if le16(v, most + 2 * i) == 1 {
-                b.pick(&[who, name], items + 2 * i, Kind::U16, &[("No".into(), 0), ("Yes".into(), 1)]);
+                b.pick(&["Equipment", name, who], items + 2 * i, Kind::U16, &[("No".into(), 0), ("Yes".into(), 1)]);
             }
         }
     }
@@ -342,7 +342,7 @@ mod tests {
     fn a_weapon_that_is_not_carried_is_left_out() {
         let doc = parse(&sons(28_066)).unwrap();
         assert_eq!((&doc.view["Snake"]["M9"], doc.view["Raiden"].get("M9")), (&26.into(), None));
-        assert_eq!(doc.view["Raiden"]["Bandana"], "No");
+        assert_eq!(doc.view["Equipment"]["Bandana"]["Raiden"], "No");
     }
 
     #[test]

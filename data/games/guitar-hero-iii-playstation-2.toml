@@ -5,10 +5,11 @@ kind = "Guitar Hero III (PlayStation 2) save"
 markers = []
 subtitle = '''Close the emulator first.'''
 
-[[lists]]
+[[tables]]
 title = "Bonus songs"
 path = "/Bonus songs"
-shape = "map"
+name = []
+cols = [["Owned", "/Owned"]]
 
 [[lists]]
 title = "Cash"

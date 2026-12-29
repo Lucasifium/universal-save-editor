@@ -77260,9 +77260,6 @@ Bonus songs
 Catch Cards
 = Carte cattura
 
-Card album
-= Album delle carte
-
 Treasure maps
 = Mappe del tesoro
 
@@ -77307,3 +77304,6 @@ inventory.rage in the folder of a save (GAMES-AUTOSAVE, GAMES-RAGE_<number>)
 
 Game screen: the artifacts you have found, with money and upgrade levels shown
 = Schermata del gioco: i manufatti trovati; denaro e livelli dei potenziamenti sono mostrati
+
+Album
+= Album delle carte

@@ -77224,9 +77224,6 @@ Bonus songs
 Catch Cards
 = 캐치 카드
 
-Card album
-= 카드 앨범
-
 Treasure maps
 = 보물 지도
 
@@ -77271,3 +77268,6 @@ inventory.rage in the folder of a save (GAMES-AUTOSAVE, GAMES-RAGE_<number>)
 
 Game screen: the artifacts you have found, with money and upgrade levels shown
 = 게임 화면: 찾은 유물. 돈과 업그레이드 레벨은 표시만 됩니다
+
+Album
+= 카드 앨범

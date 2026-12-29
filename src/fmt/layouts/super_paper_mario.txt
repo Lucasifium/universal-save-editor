@@ -10,701 +10,701 @@ Records>Arcade tokens|2198|u32|0..9999
 Records>Enemies defeated|21a8|u32|-
 Records>Longest jump combo|21a0|u32|-
 Records>Longest stylish combo|21a4|u32|-
-Items>Item 1|1b70|u16|@items
-Items>Item 2|1b72|u16|@items
-Items>Item 3|1b74|u16|@items
-Items>Item 4|1b76|u16|@items
-Items>Item 5|1b78|u16|@items
-Items>Item 6|1b7a|u16|@items
-Items>Item 7|1b7c|u16|@items
-Items>Item 8|1b7e|u16|@items
-Items>Item 9|1b80|u16|@items
-Items>Item 10|1b82|u16|@items
-Stored items>Item 1|1b84|u16|@items
-Stored items>Item 2|1b86|u16|@items
-Stored items>Item 3|1b88|u16|@items
-Stored items>Item 4|1b8a|u16|@items
-Stored items>Item 5|1b8c|u16|@items
-Stored items>Item 6|1b8e|u16|@items
-Stored items>Item 7|1b90|u16|@items
-Stored items>Item 8|1b92|u16|@items
-Stored items>Item 9|1b94|u16|@items
-Stored items>Item 10|1b96|u16|@items
-Stored items>Item 11|1b98|u16|@items
-Stored items>Item 12|1b9a|u16|@items
-Stored items>Item 13|1b9c|u16|@items
-Stored items>Item 14|1b9e|u16|@items
-Stored items>Item 15|1ba0|u16|@items
-Stored items>Item 16|1ba2|u16|@items
-Stored items>Item 17|1ba4|u16|@items
-Stored items>Item 18|1ba6|u16|@items
-Stored items>Item 19|1ba8|u16|@items
-Stored items>Item 20|1baa|u16|@items
-Stored items>Item 21|1bac|u16|@items
-Stored items>Item 22|1bae|u16|@items
-Stored items>Item 23|1bb0|u16|@items
-Stored items>Item 24|1bb2|u16|@items
-Stored items>Item 25|1bb4|u16|@items
-Stored items>Item 26|1bb6|u16|@items
-Stored items>Item 27|1bb8|u16|@items
-Stored items>Item 28|1bba|u16|@items
-Stored items>Item 29|1bbc|u16|@items
-Stored items>Item 30|1bbe|u16|@items
-Stored items>Item 31|1bc0|u16|@items
-Stored items>Item 32|1bc2|u16|@items
-Catch Cards>Goomba|1c1c|u8|0..99
-Catch Cards>Spiked Goomba|1c1d|u8|0..99
-Catch Cards>Dark Spiked Goomba|1c1e|u8|0..99
-Catch Cards>Paragoomba|1c1f|u8|0..99
-Catch Cards>Dark Paragoomba|1c20|u8|0..99
-Catch Cards>Gloomba|1c21|u8|0..99
-Catch Cards>Headbonk Goomba|1c22|u8|0..99
-Catch Cards>Dark Headbonk Goomba|1c23|u8|0..99
-Catch Cards>Dark Goomba|1c24|u8|0..99
-Catch Cards>Koopa Troopa|1c25|u8|0..99
-Catch Cards>Koopatrol|1c26|u8|0..99
-Catch Cards>Dark Koopatrol|1c27|u8|0..99
-Catch Cards>Dark Koopa|1c28|u8|0..99
-Catch Cards>Mega Koopa|1c29|u8|0..99
-Catch Cards>Paratroopa|1c2a|u8|0..99
-Catch Cards>Dark Paratroopa|1c2b|u8|0..99
-Catch Cards>Buzzy Beetle|1c2c|u8|0..99
-Catch Cards>Spike Top|1c2d|u8|0..99
-Catch Cards>Dark Spike Top|1c2e|u8|0..99
-Catch Cards>Parabuzzy|1c2f|u8|0..99
-Catch Cards>Spiky Parabuzzy|1c30|u8|0..99
-Catch Cards>Stone Buzzy|1c31|u8|0..99
-Catch Cards>Dark Stone Buzzy|1c32|u8|0..99
-Catch Cards>Spiny|1c33|u8|0..99
-Catch Cards>Dark Spiny|1c34|u8|0..99
-Catch Cards>Lakitu|1c35|u8|0..99
-Catch Cards>Dull Bones|1c36|u8|0..99
-Catch Cards>Dark Dull Bones|1c37|u8|0..99
-Catch Cards>Dry Bones|1c38|u8|0..99
-Catch Cards>Hammer Bro|1c39|u8|0..99
-Catch Cards>Boomerang Bro|1c3a|u8|0..99
-Catch Cards>Fire Bro|1c3b|u8|0..99
-Catch Cards>Dark Hammer Bro|1c3c|u8|0..99
-Catch Cards>Dark Boomerang Bro|1c3d|u8|0..99
-Catch Cards>Dark Fire Bro|1c3e|u8|0..99
-Catch Cards>Magikoopa|1c3f|u8|0..99
-Catch Cards>Dark Magikoopa|1c40|u8|0..99
-Catch Cards>Koopa Striker|1c41|u8|0..99
-Catch Cards>Toopa Striker|1c42|u8|0..99
-Catch Cards>Soopa Striker|1c43|u8|0..99
-Catch Cards>Dark Striker|1c44|u8|0..99
-Catch Cards>Clubba|1c45|u8|0..99
-Catch Cards>Dark Clubba|1c46|u8|0..99
-Catch Cards>Piranha Plant|1c47|u8|0..99
-Catch Cards>Putrid Piranha|1c48|u8|0..99
-Catch Cards>Frost Piranha|1c49|u8|0..99
-Catch Cards>Crazee Dayzee|1c4a|u8|0..99
-Catch Cards>Amazy Dayzee|1c4b|u8|0..99
-Catch Cards>Dark Dayzee|1c4c|u8|0..99
-Catch Cards>Fuzzy|1c4d|u8|0..99
-Catch Cards>Pink Fuzzy|1c4e|u8|0..99
-Catch Cards>Dark Fuzzy|1c4f|u8|0..99
-Catch Cards>Pokey|1c50|u8|0..99
-Catch Cards>Poison Pokey|1c51|u8|0..99
-Catch Cards>Dark Pokey|1c52|u8|0..99
-Catch Cards>Swooper|1c53|u8|0..99
-Catch Cards>Cheep Cheep|1c54|u8|0..99
-Catch Cards>Blooper|1c55|u8|0..99
-Catch Cards>Bittacuda|1c56|u8|0..99
-Catch Cards>Ruff Puff|1c57|u8|0..99
-Catch Cards>Dark Ruff Puff|1c58|u8|0..99
-Catch Cards>Spania|1c59|u8|0..99
-Catch Cards>Dark Spania|1c5a|u8|0..99
-Catch Cards>Cursya|1c5b|u8|0..99
-Catch Cards>Back Cursya|1c5c|u8|0..99
-Catch Cards>Tech Cursya|1c5d|u8|0..99
-Catch Cards>Heavy Cursya|1c5e|u8|0..99
-Catch Cards>Reversya Cursya|1c5f|u8|0..99
-Catch Cards>Dark Cursya|1c60|u8|0..99
-Catch Cards>Dark Tech Cursya|1c61|u8|0..99
-Catch Cards>Dark Heavy Cursya|1c62|u8|0..99
-Catch Cards>Dark Reversya Cursya|1c63|u8|0..99
-Catch Cards>Boo|1c64|u8|0..99
-Catch Cards>Dark Boo|1c65|u8|0..99
-Catch Cards>Dark Dark Boo|1c66|u8|0..99
-Catch Cards>Lava Bubble|1c67|u8|0..99
-Catch Cards>Chain Chomp|1c68|u8|0..99
-Catch Cards>Dark Chomp|1c69|u8|0..99
-Catch Cards>Red Chomp|1c6a|u8|0..99
-Catch Cards>The Underchomp|1c6b|u8|0..99
-Catch Cards>Bald Cleft|1c6c|u8|0..99
-Catch Cards>Moon Cleft|1c6d|u8|0..99
-Catch Cards>Dark Cleft|1c6e|u8|0..99
-Catch Cards>Shlurp|1c6f|u8|0..99
-Catch Cards>Shlorp|1c70|u8|0..99
-Catch Cards>Dark Shlurp|1c71|u8|0..99
-Catch Cards>Thwomp|1c72|u8|0..99
-Catch Cards>Spiny Tromp|1c73|u8|0..99
-Catch Cards>Spiky Tromp|1c74|u8|0..99
-Catch Cards>Bullet Bill|1c75|u8|0..99
-Catch Cards>Bill Blaster|1c76|u8|0..99
-Catch Cards>Squiglet|1c77|u8|0..99
-Catch Cards>Squig|1c78|u8|0..99
-Catch Cards>Squog|1c79|u8|0..99
-Catch Cards>Dark Squiglet|1c7a|u8|0..99
-Catch Cards>Squoinker|1c7b|u8|0..99
-Catch Cards>Sproing-Oing|1c7c|u8|0..99
-Catch Cards>Boing-Oing|1c7d|u8|0..99
-Catch Cards>Zoing-Oing|1c7e|u8|0..99
-Catch Cards>Dark Sproing-Oing|1c7f|u8|0..99
-Catch Cards>Boomboxer|1c80|u8|0..99
-Catch Cards>Beepboxer|1c81|u8|0..99
-Catch Cards>Dark Boomboxer|1c82|u8|0..99
-Catch Cards>Blastboxer|1c83|u8|0..99
-Catch Cards>Jawbus|1c84|u8|0..99
-Catch Cards>Rawbus|1c85|u8|0..99
-Catch Cards>Dark Jawbus|1c86|u8|0..99
-Catch Cards>Gawbus|1c87|u8|0..99
-Catch Cards>Howl|1c88|u8|0..99
-Catch Cards>Growl|1c89|u8|0..99
-Catch Cards>Mister I|1c8a|u8|0..99
-Catch Cards>Red I|1c8b|u8|0..99
-Catch Cards>Growmeba|1c8c|u8|0..99
-Catch Cards>Blomeba|1c8d|u8|0..99
-Catch Cards>Chromeba|1c8e|u8|0..99
-Catch Cards>Dark Growmeba|1c8f|u8|0..99
-Catch Cards>Tileoid G|1c90|u8|0..99
-Catch Cards>Tileoid B|1c91|u8|0..99
-Catch Cards>Tileoid R|1c92|u8|0..99
-Catch Cards>Tileoid Y|1c93|u8|0..99
-Catch Cards>Dark Tileoid|1c94|u8|0..99
-Catch Cards>Meowbomb|1c95|u8|0..99
-Catch Cards>PatrolMeow|1c96|u8|0..99
-Catch Cards>AirMeow|1c97|u8|0..99
-Catch Cards>SurpriseMeow|1c98|u8|0..99
-Catch Cards>BigMeow|1c99|u8|0..99
-Catch Cards>Jellien|1c9a|u8|0..99
-Catch Cards>Foton|1c9b|u8|0..99
-Catch Cards>Warpid|1c9c|u8|0..99
-Catch Cards>Eeligon|1c9d|u8|0..99
-Catch Cards>Hooligon|1c9e|u8|0..99
-Catch Cards>Dark Eeligon|1c9f|u8|0..99
-Catch Cards>Longator|1ca0|u8|0..99
-Catch Cards>Longadile|1ca1|u8|0..99
-Catch Cards>Dark Longator|1ca2|u8|0..99
-Catch Cards>Barribad|1ca3|u8|0..99
-Catch Cards>Sobarribad|1ca4|u8|0..99
-Catch Cards>Dark Barribad|1ca5|u8|0..99
-Catch Cards>Pigarithm|1ca6|u8|0..99
-Catch Cards>Hogarithm|1ca7|u8|0..99
-Catch Cards>Dark Pigarithm|1ca8|u8|0..99
-Catch Cards>Choppa|1ca9|u8|0..99
-Catch Cards>Copta|1caa|u8|0..99
-Catch Cards>Dark Choppa|1cab|u8|0..99
-Catch Cards>Muth|1cac|u8|0..99
-Catch Cards>Dark Muth|1cad|u8|0..99
-Catch Cards>Mega Muth|1cae|u8|0..99
-Catch Cards>Floro Sapien|1caf|u8|0..99
-Catch Cards>Floro Cragnien|1cb0|u8|0..99
-Catch Cards>Ninjoe|1cb1|u8|0..99
-Catch Cards>Ninjohn|1cb2|u8|0..99
-Catch Cards>Ninjerry|1cb3|u8|0..99
-Catch Cards>Dark Ninjoe|1cb4|u8|0..99
-Catch Cards>Underhand|1cb5|u8|0..99
-Catch Cards>Skellobit|1cb6|u8|0..99
-Catch Cards>Spiky Skellobit|1cb7|u8|0..99
-Catch Cards>Dark Skellobit|1cb8|u8|0..99
-Catch Cards>Dark Spiky Skellobit|1cb9|u8|0..99
-Catch Cards>Skellobomber|1cba|u8|0..99
-Catch Cards>Skellobait|1cbb|u8|0..99
-Catch Cards>Spiky Skellobait|1cbc|u8|0..99
-Catch Cards>Megabite|1cbd|u8|0..99
-Catch Cards>Gigabite|1cbe|u8|0..99
-Catch Cards>Dark Megabite|1cbf|u8|0..99
-Catch Cards>Red Magiblot|1cc0|u8|0..99
-Catch Cards>Blue Magiblot|1cc1|u8|0..99
-Catch Cards>Yellow Magiblot|1cc2|u8|0..99
-Catch Cards>Dark Magiblot|1cc3|u8|0..99
-Catch Cards>Sammer Guy|1cc4|u8|0..99
-Catch Cards>Zombie Shroom|1cc5|u8|0..99
-Catch Cards>Ghoul Shroom|1cc6|u8|0..99
-Catch Cards>O'Chunks|1cc7|u8|0..99
-Catch Cards>Dimentio|1cc8|u8|0..99
-Catch Cards>Mimi|1cc9|u8|0..99
-Catch Cards>Fracktail|1cca|u8|0..99
-Catch Cards>Wracktail|1ccb|u8|0..99
-Catch Cards>Bowser (1)|1ccc|u8|0..99
-Catch Cards>Dark Bowser|1ccd|u8|0..99
-Catch Cards>Dark Luigi|1cce|u8|0..99
-Catch Cards>Dark Mario|1ccf|u8|0..99
-Catch Cards>Dark Peach|1cd0|u8|0..99
-Catch Cards>Big Blooper|1cd1|u8|0..99
-Catch Cards>Francis|1cd2|u8|0..99
-Catch Cards>King Croacus|1cd3|u8|0..99
-Catch Cards>Mr. L|1cd4|u8|0..99
-Catch Cards>Brobot|1cd5|u8|0..99
-Catch Cards>Brobot L-type|1cd6|u8|0..99
-Catch Cards>Bonechill|1cd7|u8|0..99
-Catch Cards>Count Bleck|1cd8|u8|0..99
-Catch Cards>Nastasia|1cd9|u8|0..99
-Catch Cards>Super Dimentio|1cda|u8|0..99
-Catch Cards>Bowser (2)|1cdb|u8|0..99
-Catch Cards>Peach (2)|1cdc|u8|0..99
-Catch Cards>Peach (3)|1cdd|u8|0..99
-Catch Cards>Tippi|1cde|u8|0..99
-Catch Cards>Thoreau|1cdf|u8|0..99
-Catch Cards>Boomer|1ce0|u8|0..99
-Catch Cards>Slim|1ce1|u8|0..99
-Catch Cards>Thudley|1ce2|u8|0..99
-Catch Cards>Carrie|1ce3|u8|0..99
-Catch Cards>Fleep|1ce4|u8|0..99
-Catch Cards>Cudge|1ce5|u8|0..99
-Catch Cards>Dottie|1ce6|u8|0..99
-Catch Cards>Piccolo|1ce7|u8|0..99
-Catch Cards>Barry|1ce8|u8|0..99
-Catch Cards>Dashell|1ce9|u8|0..99
-Catch Cards>Goombario|1cea|u8|0..99
-Catch Cards>Kooper|1ceb|u8|0..99
-Catch Cards>Bombette|1cec|u8|0..99
-Catch Cards>Parakarry|1ced|u8|0..99
-Catch Cards>Bow|1cee|u8|0..99
-Catch Cards>Watt|1cef|u8|0..99
-Catch Cards>Sushie|1cf0|u8|0..99
-Catch Cards>Lakilester|1cf1|u8|0..99
-Catch Cards>Goombella|1cf2|u8|0..99
-Catch Cards>Koops|1cf3|u8|0..99
-Catch Cards>Madame Flurrie|1cf4|u8|0..99
-Catch Cards>Yoshi|1cf5|u8|0..99
-Catch Cards>Vivian|1cf6|u8|0..99
-Catch Cards>Admiral Bobbery|1cf7|u8|0..99
-Catch Cards>Ms. Mowz|1cf8|u8|0..99
-Catch Cards>Meowmaid|1cf9|u8|0..99
-Catch Cards>SecuriMeow|1cfa|u8|0..99
-Catch Cards>Merlon|1cfb|u8|0..99
-Catch Cards>Nolrem|1cfc|u8|0..99
-Catch Cards>Merluvlee|1cfd|u8|0..99
-Catch Cards>Merlee|1cfe|u8|0..99
-Catch Cards>Merlumina|1cff|u8|0..99
-Catch Cards>Bestovius|1d00|u8|0..99
-Catch Cards>Watchitt|1d01|u8|0..99
-Catch Cards>Whacka|1d02|u8|0..99
-Catch Cards>Squirps|1d03|u8|0..99
-Catch Cards>Flint Cragley|1d04|u8|0..99
-Catch Cards>Hornfels & Monzo|1d05|u8|0..99
-Catch Cards>King Sammer|1d06|u8|0..99
-Catch Cards>Luvbi|1d07|u8|0..99
-Catch Cards>Jaydes|1d08|u8|0..99
-Catch Cards>Grambi|1d09|u8|0..99
-Catch Cards>The InterNed|1d0a|u8|0..99
-Catch Cards>Luigi|1d0b|u8|0..99
-Catch Cards>Mario|1d0c|u8|0..99
-Catch Cards>Peach (1)|1d0d|u8|0..99
-Catch Cards>Red & Green|1d0e|u8|0..99
-Catch Cards>Atomic Boo|1d0f|u8|0..99
-Catch Cards>Small Sammer Guy|1d10|u8|0..99
-Catch Cards>Big Sammer Guy|1d11|u8|0..99
-Catch Cards>Cherbil|1d12|u8|0..99
-Catch Cards>Ice Cherbil|1d13|u8|0..99
-Catch Cards>Poison Cherbil|1d14|u8|0..99
-Catch Cards>Frackle|1d15|u8|0..99
-Catch Cards>Wrackle|1d16|u8|0..99
-Catch Cards>Welderberg|1d17|u8|0..99
-Catch Cards>The InterChet|1d18|u8|0..99
-Catch Cards>Dark Cherbil|1d19|u8|0..99
-Catch Cards>Tiptron|1d1a|u8|0..99
-Catch Cards>Toad|1d1b|u8|0..99
-Card album>Goomba|1e38|w0|
-Card album>Spiked Goomba|1e38|w1|
-Card album>Dark Spiked Goomba|1e38|w2|
-Card album>Paragoomba|1e38|w3|
-Card album>Dark Paragoomba|1e38|w4|
-Card album>Gloomba|1e38|w5|
-Card album>Headbonk Goomba|1e38|w6|
-Card album>Dark Headbonk Goomba|1e38|w7|
-Card album>Dark Goomba|1e38|w8|
-Card album>Koopa Troopa|1e38|w9|
-Card album>Koopatrol|1e38|w10|
-Card album>Dark Koopatrol|1e38|w11|
-Card album>Dark Koopa|1e38|w12|
-Card album>Mega Koopa|1e38|w13|
-Card album>Paratroopa|1e38|w14|
-Card album>Dark Paratroopa|1e38|w15|
-Card album>Buzzy Beetle|1e38|w16|
-Card album>Spike Top|1e38|w17|
-Card album>Dark Spike Top|1e38|w18|
-Card album>Parabuzzy|1e38|w19|
-Card album>Spiky Parabuzzy|1e38|w20|
-Card album>Stone Buzzy|1e38|w21|
-Card album>Dark Stone Buzzy|1e38|w22|
-Card album>Spiny|1e38|w23|
-Card album>Dark Spiny|1e38|w24|
-Card album>Lakitu|1e38|w25|
-Card album>Dull Bones|1e38|w26|
-Card album>Dark Dull Bones|1e38|w27|
-Card album>Dry Bones|1e38|w28|
-Card album>Hammer Bro|1e38|w29|
-Card album>Boomerang Bro|1e38|w30|
-Card album>Fire Bro|1e38|w31|
-Card album>Dark Hammer Bro|1e3c|w0|
-Card album>Dark Boomerang Bro|1e3c|w1|
-Card album>Dark Fire Bro|1e3c|w2|
-Card album>Magikoopa|1e3c|w3|
-Card album>Dark Magikoopa|1e3c|w4|
-Card album>Koopa Striker|1e3c|w5|
-Card album>Toopa Striker|1e3c|w6|
-Card album>Soopa Striker|1e3c|w7|
-Card album>Dark Striker|1e3c|w8|
-Card album>Clubba|1e3c|w9|
-Card album>Dark Clubba|1e3c|w10|
-Card album>Piranha Plant|1e3c|w11|
-Card album>Putrid Piranha|1e3c|w12|
-Card album>Frost Piranha|1e3c|w13|
-Card album>Crazee Dayzee|1e3c|w14|
-Card album>Amazy Dayzee|1e3c|w15|
-Card album>Dark Dayzee|1e3c|w16|
-Card album>Fuzzy|1e3c|w17|
-Card album>Pink Fuzzy|1e3c|w18|
-Card album>Dark Fuzzy|1e3c|w19|
-Card album>Pokey|1e3c|w20|
-Card album>Poison Pokey|1e3c|w21|
-Card album>Dark Pokey|1e3c|w22|
-Card album>Swooper|1e3c|w23|
-Card album>Cheep Cheep|1e3c|w24|
-Card album>Blooper|1e3c|w25|
-Card album>Bittacuda|1e3c|w26|
-Card album>Ruff Puff|1e3c|w27|
-Card album>Dark Ruff Puff|1e3c|w28|
-Card album>Spania|1e3c|w29|
-Card album>Dark Spania|1e3c|w30|
-Card album>Cursya|1e3c|w31|
-Card album>Back Cursya|1e40|w0|
-Card album>Tech Cursya|1e40|w1|
-Card album>Heavy Cursya|1e40|w2|
-Card album>Reversya Cursya|1e40|w3|
-Card album>Dark Cursya|1e40|w4|
-Card album>Dark Tech Cursya|1e40|w5|
-Card album>Dark Heavy Cursya|1e40|w6|
-Card album>Dark Reversya Cursya|1e40|w7|
-Card album>Boo|1e40|w8|
-Card album>Dark Boo|1e40|w9|
-Card album>Dark Dark Boo|1e40|w10|
-Card album>Lava Bubble|1e40|w11|
-Card album>Chain Chomp|1e40|w12|
-Card album>Dark Chomp|1e40|w13|
-Card album>Red Chomp|1e40|w14|
-Card album>The Underchomp|1e40|w15|
-Card album>Bald Cleft|1e40|w16|
-Card album>Moon Cleft|1e40|w17|
-Card album>Dark Cleft|1e40|w18|
-Card album>Shlurp|1e40|w19|
-Card album>Shlorp|1e40|w20|
-Card album>Dark Shlurp|1e40|w21|
-Card album>Thwomp|1e40|w22|
-Card album>Spiny Tromp|1e40|w23|
-Card album>Spiky Tromp|1e40|w24|
-Card album>Bullet Bill|1e40|w25|
-Card album>Bill Blaster|1e40|w26|
-Card album>Squiglet|1e40|w27|
-Card album>Squig|1e40|w28|
-Card album>Squog|1e40|w29|
-Card album>Dark Squiglet|1e40|w30|
-Card album>Squoinker|1e40|w31|
-Card album>Sproing-Oing|1e44|w0|
-Card album>Boing-Oing|1e44|w1|
-Card album>Zoing-Oing|1e44|w2|
-Card album>Dark Sproing-Oing|1e44|w3|
-Card album>Boomboxer|1e44|w4|
-Card album>Beepboxer|1e44|w5|
-Card album>Dark Boomboxer|1e44|w6|
-Card album>Blastboxer|1e44|w7|
-Card album>Jawbus|1e44|w8|
-Card album>Rawbus|1e44|w9|
-Card album>Dark Jawbus|1e44|w10|
-Card album>Gawbus|1e44|w11|
-Card album>Howl|1e44|w12|
-Card album>Growl|1e44|w13|
-Card album>Mister I|1e44|w14|
-Card album>Red I|1e44|w15|
-Card album>Growmeba|1e44|w16|
-Card album>Blomeba|1e44|w17|
-Card album>Chromeba|1e44|w18|
-Card album>Dark Growmeba|1e44|w19|
-Card album>Tileoid G|1e44|w20|
-Card album>Tileoid B|1e44|w21|
-Card album>Tileoid R|1e44|w22|
-Card album>Tileoid Y|1e44|w23|
-Card album>Dark Tileoid|1e44|w24|
-Card album>Meowbomb|1e44|w25|
-Card album>PatrolMeow|1e44|w26|
-Card album>AirMeow|1e44|w27|
-Card album>SurpriseMeow|1e44|w28|
-Card album>BigMeow|1e44|w29|
-Card album>Jellien|1e44|w30|
-Card album>Foton|1e44|w31|
-Card album>Warpid|1e48|w0|
-Card album>Eeligon|1e48|w1|
-Card album>Hooligon|1e48|w2|
-Card album>Dark Eeligon|1e48|w3|
-Card album>Longator|1e48|w4|
-Card album>Longadile|1e48|w5|
-Card album>Dark Longator|1e48|w6|
-Card album>Barribad|1e48|w7|
-Card album>Sobarribad|1e48|w8|
-Card album>Dark Barribad|1e48|w9|
-Card album>Pigarithm|1e48|w10|
-Card album>Hogarithm|1e48|w11|
-Card album>Dark Pigarithm|1e48|w12|
-Card album>Choppa|1e48|w13|
-Card album>Copta|1e48|w14|
-Card album>Dark Choppa|1e48|w15|
-Card album>Muth|1e48|w16|
-Card album>Dark Muth|1e48|w17|
-Card album>Mega Muth|1e48|w18|
-Card album>Floro Sapien|1e48|w19|
-Card album>Floro Cragnien|1e48|w20|
-Card album>Ninjoe|1e48|w21|
-Card album>Ninjohn|1e48|w22|
-Card album>Ninjerry|1e48|w23|
-Card album>Dark Ninjoe|1e48|w24|
-Card album>Underhand|1e48|w25|
-Card album>Skellobit|1e48|w26|
-Card album>Spiky Skellobit|1e48|w27|
-Card album>Dark Skellobit|1e48|w28|
-Card album>Dark Spiky Skellobit|1e48|w29|
-Card album>Skellobomber|1e48|w30|
-Card album>Skellobait|1e48|w31|
-Card album>Spiky Skellobait|1e4c|w0|
-Card album>Megabite|1e4c|w1|
-Card album>Gigabite|1e4c|w2|
-Card album>Dark Megabite|1e4c|w3|
-Card album>Red Magiblot|1e4c|w4|
-Card album>Blue Magiblot|1e4c|w5|
-Card album>Yellow Magiblot|1e4c|w6|
-Card album>Dark Magiblot|1e4c|w7|
-Card album>Sammer Guy|1e4c|w8|
-Card album>Zombie Shroom|1e4c|w9|
-Card album>Ghoul Shroom|1e4c|w10|
-Card album>O'Chunks|1e4c|w11|
-Card album>Dimentio|1e4c|w12|
-Card album>Mimi|1e4c|w13|
-Card album>Fracktail|1e4c|w14|
-Card album>Wracktail|1e4c|w15|
-Card album>Bowser (1)|1e4c|w16|
-Card album>Dark Bowser|1e4c|w17|
-Card album>Dark Luigi|1e4c|w18|
-Card album>Dark Mario|1e4c|w19|
-Card album>Dark Peach|1e4c|w20|
-Card album>Big Blooper|1e4c|w21|
-Card album>Francis|1e4c|w22|
-Card album>King Croacus|1e4c|w23|
-Card album>Mr. L|1e4c|w24|
-Card album>Brobot|1e4c|w25|
-Card album>Brobot L-type|1e4c|w26|
-Card album>Bonechill|1e4c|w27|
-Card album>Count Bleck|1e4c|w28|
-Card album>Nastasia|1e4c|w29|
-Card album>Super Dimentio|1e4c|w30|
-Card album>Bowser (2)|1e4c|w31|
-Card album>Peach (2)|1e50|w0|
-Card album>Peach (3)|1e50|w1|
-Card album>Tippi|1e50|w2|
-Card album>Thoreau|1e50|w3|
-Card album>Boomer|1e50|w4|
-Card album>Slim|1e50|w5|
-Card album>Thudley|1e50|w6|
-Card album>Carrie|1e50|w7|
-Card album>Fleep|1e50|w8|
-Card album>Cudge|1e50|w9|
-Card album>Dottie|1e50|w10|
-Card album>Piccolo|1e50|w11|
-Card album>Barry|1e50|w12|
-Card album>Dashell|1e50|w13|
-Card album>Goombario|1e50|w14|
-Card album>Kooper|1e50|w15|
-Card album>Bombette|1e50|w16|
-Card album>Parakarry|1e50|w17|
-Card album>Bow|1e50|w18|
-Card album>Watt|1e50|w19|
-Card album>Sushie|1e50|w20|
-Card album>Lakilester|1e50|w21|
-Card album>Goombella|1e50|w22|
-Card album>Koops|1e50|w23|
-Card album>Madame Flurrie|1e50|w24|
-Card album>Yoshi|1e50|w25|
-Card album>Vivian|1e50|w26|
-Card album>Admiral Bobbery|1e50|w27|
-Card album>Ms. Mowz|1e50|w28|
-Card album>Meowmaid|1e50|w29|
-Card album>SecuriMeow|1e50|w30|
-Card album>Merlon|1e50|w31|
-Card album>Nolrem|1e54|w0|
-Card album>Merluvlee|1e54|w1|
-Card album>Merlee|1e54|w2|
-Card album>Merlumina|1e54|w3|
-Card album>Bestovius|1e54|w4|
-Card album>Watchitt|1e54|w5|
-Card album>Whacka|1e54|w6|
-Card album>Squirps|1e54|w7|
-Card album>Flint Cragley|1e54|w8|
-Card album>Hornfels & Monzo|1e54|w9|
-Card album>King Sammer|1e54|w10|
-Card album>Luvbi|1e54|w11|
-Card album>Jaydes|1e54|w12|
-Card album>Grambi|1e54|w13|
-Card album>The InterNed|1e54|w14|
-Card album>Luigi|1e54|w15|
-Card album>Mario|1e54|w16|
-Card album>Peach (1)|1e54|w17|
-Card album>Red & Green|1e54|w18|
-Card album>Atomic Boo|1e54|w19|
-Card album>Small Sammer Guy|1e54|w20|
-Card album>Big Sammer Guy|1e54|w21|
-Card album>Cherbil|1e54|w22|
-Card album>Ice Cherbil|1e54|w23|
-Card album>Poison Cherbil|1e54|w24|
-Card album>Frackle|1e54|w25|
-Card album>Wrackle|1e54|w26|
-Card album>Welderberg|1e54|w27|
-Card album>The InterChet|1e54|w28|
-Card album>Dark Cherbil|1e54|w29|
-Card album>Tiptron|1e54|w30|
-Card album>Toad|1e54|w31|
-Recipes>Sweet Choco-bar|1e2c|w0|
-Recipes>Shroom Choco-bar|1e2c|w1|
-Recipes>Golden Choco-bar|1e2c|w2|
-Recipes>Gradual Syrup|1e2c|w3|
-Recipes>Dayzee Syrup|1e2c|w4|
-Recipes>Slimy Extract|1e2c|w5|
-Recipes>Fried Shroom Plate|1e2c|w6|
-Recipes>Roast Shroom Dish|1e2c|w7|
-Recipes>Shroom Steak|1e2c|w8|
-Recipes>Honey Shroom|1e2c|w9|
-Recipes>Honey Super|1e2c|w10|
-Recipes>Shroom Broth|1e2c|w11|
-Recipes>Mushroom Crepe|1e2c|w12|
-Recipes>Shroom Cake|1e2c|w13|
-Recipes>Chocolate Cake|1e2c|w14|
-Recipes>Heartful Cake|1e2c|w15|
-Recipes>Mousse|1e2c|w16|
-Recipes>Peach Tart|1e2c|w17|
-Recipes>Horsetail Tart|1e2c|w18|
-Recipes>Sweet Cookie Snack|1e2c|w19|
-Recipes>Koopa Dumpling|1e2c|w20|
-Recipes>Sap Muffin|1e2c|w21|
-Recipes>Town Special|1e2c|w22|
-Recipes>Mango Pudding|1e2c|w23|
-Recipes>Love Pudding|1e2c|w24|
-Recipes>Couple's Cake|1e2c|w25|
-Recipes>Fruit Parfait|1e2c|w26|
-Recipes>Snow Cone|1e2c|w27|
-Recipes>Snow Bunny|1e2c|w28|
-Recipes>Berry Snow Bunny|1e2c|w29|
-Recipes>Honey Candy|1e2c|w30|
-Recipes>Electro Pop|1e2c|w31|
-Recipes>Herb Tea|1e30|w0|
-Recipes>Koopa Tea|1e30|w1|
-Recipes>Spaghetti Plate|1e30|w2|
-Recipes>Spicy Pasta Dish|1e30|w3|
-Recipes>Ink Pasta Dish|1e30|w4|
-Recipes>Koopasta Dish|1e30|w5|
-Recipes>Love Noodle Dish|1e30|w6|
-Recipes>Fried Egg|1e30|w7|
-Recipes>Egg Bomb|1e30|w8|
-Recipes>Dyllis Dynamite|1e30|w9|
-Recipes>Roast Meat|1e30|w10|
-Recipes>Meteor Meal|1e30|w11|
-Recipes>Omelette Plate|1e30|w12|
-Recipes>Spicy Soup|1e30|w13|
-Recipes>Hot Dog|1e30|w14|
-Recipes>Healthy Salad|1e30|w15|
-Recipes>Dyllis Dinner|1e30|w16|
-Recipes>Dyllis Special|1e30|w17|
-Recipes>Dyllis Deluxe|1e30|w18|
-Recipes>Space Food|1e30|w19|
-Recipes>Emergency Ration|1e30|w20|
-Recipes>Dangerous Delight|1e30|w21|
-Recipes>Trial Stew|1e30|w22|
-Recipes>Mistake|1e30|w23|
-Recipes>Mistake (2)|1e30|w24|
-Recipes>Warm Cocoa|1e30|w25|
-Recipes>Odd Dinner|1e30|w26|
-Recipes>Inky Soup|1e30|w27|
-Recipes>Gingerbread House|1e30|w28|
-Recipes>Volcano Shroom|1e30|w29|
-Recipes>Koopa Pilaf|1e30|w30|
-Recipes>Spicy Dinner|1e30|w31|
-Recipes>Shroom Pudding|1e34|w0|
-Recipes>Heavy Meal|1e34|w1|
-Recipes>Primordial Dinner|1e34|w2|
-Recipes>Gorgeous Steak|1e34|w3|
-Recipes>Golden Meal|1e34|w4|
-Recipes>Luxurious Set|1e34|w5|
-Recipes>Roast Whacka Bump|1e34|w6|
-Recipes>Dyllis Breakfast|1e34|w7|
-Recipes>Dyllis Lunch|1e34|w8|
-Recipes>Sky Juice|1e34|w9|
-Recipes>Stamina Juice|1e34|w10|
-Recipes>Choco Pasta Dish|1e34|w11|
-Recipes>Shroom Delicacy|1e34|w12|
-Recipes>Roast Horsetail|1e34|w13|
-Recipes>Sap Syrup|1e34|w14|
-Recipes>Hamburger|1e34|w15|
-Recipes>Peach Juice|1e34|w16|
-Recipes>Standard Chocolate|1e34|w17|
-Recipes>Fruity Cake|1e34|w18|
-Recipes>Fruity Hamburger|1e34|w19|
-Recipes>Fruity Punch|1e34|w20|
-Recipes>Fruity Shroom|1e34|w21|
-Recipes>Block Meal|1e34|w22|
-Recipes>Veggie Set|1e34|w23|
-Recipes>Weird Extract|1e34|w24|
-Recipes>Awesome Snack|1e34|w25|
-Recipes>Mango Juice|1e34|w26|
-Recipes>Meat Pasta Dish|1e34|w27|
-Recipes>Mixed Shake|1e34|w28|
-Recipes>Miracle Dinner|1e34|w29|
-Recipes>Megaton Dinner|1e34|w30|
-Recipes>Lovely Chocolate|1e34|w31|
-Treasure maps>Map 1|1e1c|w0|
-Treasure maps>Map 2|1e1c|w1|
-Treasure maps>Map 3|1e1c|w2|
-Treasure maps>Map 4|1e1c|w3|
-Treasure maps>Map 5|1e1c|w4|
-Treasure maps>Map 6|1e1c|w5|
-Treasure maps>Map 7|1e1c|w6|
-Treasure maps>Map 8|1e1c|w7|
-Treasure maps>Map 9|1e1c|w8|
-Treasure maps>Map 10|1e1c|w9|
-Treasure maps>Map 11|1e1c|w10|
-Treasure maps>Map 12|1e1c|w11|
-Treasure maps>Map 13|1e1c|w12|
-Treasure maps>Map 14|1e1c|w13|
-Treasure maps>Map 15|1e1c|w14|
-Treasure maps>Map 16|1e1c|w15|
-Treasure maps>Map 17|1e1c|w16|
-Treasure maps>Map 18|1e1c|w17|
-Treasure maps>Map 19|1e1c|w18|
-Treasure maps>Map 20|1e1c|w19|
-Treasure maps>Map 21|1e1c|w20|
-Treasure maps>Map 22|1e1c|w21|
-Treasure maps>Map 23|1e1c|w22|
-Treasure maps>Map 24|1e1c|w23|
-Treasure maps>Map 25|1e1c|w24|
-Treasure maps>Map 26|1e1c|w25|
-Treasure maps>Map 27|1e1c|w26|
-Treasure maps>Map 28|1e1c|w27|
-Treasure maps>Map 29|1e1c|w28|
-Treasure maps>Map 30|1e1c|w29|
-Treasure maps>Map 31|1e1c|w30|
-Treasure maps>Map 32|1e1c|w31|
-Treasure maps>Map 33|1e20|w0|
-Treasure maps>Map 34|1e20|w1|
-Treasure maps>Map 35|1e20|w2|
-Treasure maps>Map 36|1e20|w3|
-Treasure maps>Map 37|1e20|w4|
-Treasure maps>Map 38|1e20|w5|
-Treasure maps>Map 39|1e20|w6|
-Treasure maps>Map 40|1e20|w7|
-Treasure maps>Map 41|1e20|w8|
-Treasure maps>Map 42|1e20|w9|
-Treasure maps>Map 43|1e20|w10|
-Treasure maps>Map 44|1e20|w11|
-Treasure maps>Map 45|1e20|w12|
-Treasure maps>Map 46|1e20|w13|
-Treasure maps>Map 47|1e20|w14|
-Treasure maps>Map 48|1e20|w15|
+Items>Place 1>Item|1b70|u16|@items
+Items>Place 2>Item|1b72|u16|@items
+Items>Place 3>Item|1b74|u16|@items
+Items>Place 4>Item|1b76|u16|@items
+Items>Place 5>Item|1b78|u16|@items
+Items>Place 6>Item|1b7a|u16|@items
+Items>Place 7>Item|1b7c|u16|@items
+Items>Place 8>Item|1b7e|u16|@items
+Items>Place 9>Item|1b80|u16|@items
+Items>Place 10>Item|1b82|u16|@items
+Stored items>Place 1>Item|1b84|u16|@items
+Stored items>Place 2>Item|1b86|u16|@items
+Stored items>Place 3>Item|1b88|u16|@items
+Stored items>Place 4>Item|1b8a|u16|@items
+Stored items>Place 5>Item|1b8c|u16|@items
+Stored items>Place 6>Item|1b8e|u16|@items
+Stored items>Place 7>Item|1b90|u16|@items
+Stored items>Place 8>Item|1b92|u16|@items
+Stored items>Place 9>Item|1b94|u16|@items
+Stored items>Place 10>Item|1b96|u16|@items
+Stored items>Place 11>Item|1b98|u16|@items
+Stored items>Place 12>Item|1b9a|u16|@items
+Stored items>Place 13>Item|1b9c|u16|@items
+Stored items>Place 14>Item|1b9e|u16|@items
+Stored items>Place 15>Item|1ba0|u16|@items
+Stored items>Place 16>Item|1ba2|u16|@items
+Stored items>Place 17>Item|1ba4|u16|@items
+Stored items>Place 18>Item|1ba6|u16|@items
+Stored items>Place 19>Item|1ba8|u16|@items
+Stored items>Place 20>Item|1baa|u16|@items
+Stored items>Place 21>Item|1bac|u16|@items
+Stored items>Place 22>Item|1bae|u16|@items
+Stored items>Place 23>Item|1bb0|u16|@items
+Stored items>Place 24>Item|1bb2|u16|@items
+Stored items>Place 25>Item|1bb4|u16|@items
+Stored items>Place 26>Item|1bb6|u16|@items
+Stored items>Place 27>Item|1bb8|u16|@items
+Stored items>Place 28>Item|1bba|u16|@items
+Stored items>Place 29>Item|1bbc|u16|@items
+Stored items>Place 30>Item|1bbe|u16|@items
+Stored items>Place 31>Item|1bc0|u16|@items
+Stored items>Place 32>Item|1bc2|u16|@items
+Catch Cards>Goomba>Cards|1c1c|u8|0..99
+Catch Cards>Spiked Goomba>Cards|1c1d|u8|0..99
+Catch Cards>Dark Spiked Goomba>Cards|1c1e|u8|0..99
+Catch Cards>Paragoomba>Cards|1c1f|u8|0..99
+Catch Cards>Dark Paragoomba>Cards|1c20|u8|0..99
+Catch Cards>Gloomba>Cards|1c21|u8|0..99
+Catch Cards>Headbonk Goomba>Cards|1c22|u8|0..99
+Catch Cards>Dark Headbonk Goomba>Cards|1c23|u8|0..99
+Catch Cards>Dark Goomba>Cards|1c24|u8|0..99
+Catch Cards>Koopa Troopa>Cards|1c25|u8|0..99
+Catch Cards>Koopatrol>Cards|1c26|u8|0..99
+Catch Cards>Dark Koopatrol>Cards|1c27|u8|0..99
+Catch Cards>Dark Koopa>Cards|1c28|u8|0..99
+Catch Cards>Mega Koopa>Cards|1c29|u8|0..99
+Catch Cards>Paratroopa>Cards|1c2a|u8|0..99
+Catch Cards>Dark Paratroopa>Cards|1c2b|u8|0..99
+Catch Cards>Buzzy Beetle>Cards|1c2c|u8|0..99
+Catch Cards>Spike Top>Cards|1c2d|u8|0..99
+Catch Cards>Dark Spike Top>Cards|1c2e|u8|0..99
+Catch Cards>Parabuzzy>Cards|1c2f|u8|0..99
+Catch Cards>Spiky Parabuzzy>Cards|1c30|u8|0..99
+Catch Cards>Stone Buzzy>Cards|1c31|u8|0..99
+Catch Cards>Dark Stone Buzzy>Cards|1c32|u8|0..99
+Catch Cards>Spiny>Cards|1c33|u8|0..99
+Catch Cards>Dark Spiny>Cards|1c34|u8|0..99
+Catch Cards>Lakitu>Cards|1c35|u8|0..99
+Catch Cards>Dull Bones>Cards|1c36|u8|0..99
+Catch Cards>Dark Dull Bones>Cards|1c37|u8|0..99
+Catch Cards>Dry Bones>Cards|1c38|u8|0..99
+Catch Cards>Hammer Bro>Cards|1c39|u8|0..99
+Catch Cards>Boomerang Bro>Cards|1c3a|u8|0..99
+Catch Cards>Fire Bro>Cards|1c3b|u8|0..99
+Catch Cards>Dark Hammer Bro>Cards|1c3c|u8|0..99
+Catch Cards>Dark Boomerang Bro>Cards|1c3d|u8|0..99
+Catch Cards>Dark Fire Bro>Cards|1c3e|u8|0..99
+Catch Cards>Magikoopa>Cards|1c3f|u8|0..99
+Catch Cards>Dark Magikoopa>Cards|1c40|u8|0..99
+Catch Cards>Koopa Striker>Cards|1c41|u8|0..99
+Catch Cards>Toopa Striker>Cards|1c42|u8|0..99
+Catch Cards>Soopa Striker>Cards|1c43|u8|0..99
+Catch Cards>Dark Striker>Cards|1c44|u8|0..99
+Catch Cards>Clubba>Cards|1c45|u8|0..99
+Catch Cards>Dark Clubba>Cards|1c46|u8|0..99
+Catch Cards>Piranha Plant>Cards|1c47|u8|0..99
+Catch Cards>Putrid Piranha>Cards|1c48|u8|0..99
+Catch Cards>Frost Piranha>Cards|1c49|u8|0..99
+Catch Cards>Crazee Dayzee>Cards|1c4a|u8|0..99
+Catch Cards>Amazy Dayzee>Cards|1c4b|u8|0..99
+Catch Cards>Dark Dayzee>Cards|1c4c|u8|0..99
+Catch Cards>Fuzzy>Cards|1c4d|u8|0..99
+Catch Cards>Pink Fuzzy>Cards|1c4e|u8|0..99
+Catch Cards>Dark Fuzzy>Cards|1c4f|u8|0..99
+Catch Cards>Pokey>Cards|1c50|u8|0..99
+Catch Cards>Poison Pokey>Cards|1c51|u8|0..99
+Catch Cards>Dark Pokey>Cards|1c52|u8|0..99
+Catch Cards>Swooper>Cards|1c53|u8|0..99
+Catch Cards>Cheep Cheep>Cards|1c54|u8|0..99
+Catch Cards>Blooper>Cards|1c55|u8|0..99
+Catch Cards>Bittacuda>Cards|1c56|u8|0..99
+Catch Cards>Ruff Puff>Cards|1c57|u8|0..99
+Catch Cards>Dark Ruff Puff>Cards|1c58|u8|0..99
+Catch Cards>Spania>Cards|1c59|u8|0..99
+Catch Cards>Dark Spania>Cards|1c5a|u8|0..99
+Catch Cards>Cursya>Cards|1c5b|u8|0..99
+Catch Cards>Back Cursya>Cards|1c5c|u8|0..99
+Catch Cards>Tech Cursya>Cards|1c5d|u8|0..99
+Catch Cards>Heavy Cursya>Cards|1c5e|u8|0..99
+Catch Cards>Reversya Cursya>Cards|1c5f|u8|0..99
+Catch Cards>Dark Cursya>Cards|1c60|u8|0..99
+Catch Cards>Dark Tech Cursya>Cards|1c61|u8|0..99
+Catch Cards>Dark Heavy Cursya>Cards|1c62|u8|0..99
+Catch Cards>Dark Reversya Cursya>Cards|1c63|u8|0..99
+Catch Cards>Boo>Cards|1c64|u8|0..99
+Catch Cards>Dark Boo>Cards|1c65|u8|0..99
+Catch Cards>Dark Dark Boo>Cards|1c66|u8|0..99
+Catch Cards>Lava Bubble>Cards|1c67|u8|0..99
+Catch Cards>Chain Chomp>Cards|1c68|u8|0..99
+Catch Cards>Dark Chomp>Cards|1c69|u8|0..99
+Catch Cards>Red Chomp>Cards|1c6a|u8|0..99
+Catch Cards>The Underchomp>Cards|1c6b|u8|0..99
+Catch Cards>Bald Cleft>Cards|1c6c|u8|0..99
+Catch Cards>Moon Cleft>Cards|1c6d|u8|0..99
+Catch Cards>Dark Cleft>Cards|1c6e|u8|0..99
+Catch Cards>Shlurp>Cards|1c6f|u8|0..99
+Catch Cards>Shlorp>Cards|1c70|u8|0..99
+Catch Cards>Dark Shlurp>Cards|1c71|u8|0..99
+Catch Cards>Thwomp>Cards|1c72|u8|0..99
+Catch Cards>Spiny Tromp>Cards|1c73|u8|0..99
+Catch Cards>Spiky Tromp>Cards|1c74|u8|0..99
+Catch Cards>Bullet Bill>Cards|1c75|u8|0..99
+Catch Cards>Bill Blaster>Cards|1c76|u8|0..99
+Catch Cards>Squiglet>Cards|1c77|u8|0..99
+Catch Cards>Squig>Cards|1c78|u8|0..99
+Catch Cards>Squog>Cards|1c79|u8|0..99
+Catch Cards>Dark Squiglet>Cards|1c7a|u8|0..99
+Catch Cards>Squoinker>Cards|1c7b|u8|0..99
+Catch Cards>Sproing-Oing>Cards|1c7c|u8|0..99
+Catch Cards>Boing-Oing>Cards|1c7d|u8|0..99
+Catch Cards>Zoing-Oing>Cards|1c7e|u8|0..99
+Catch Cards>Dark Sproing-Oing>Cards|1c7f|u8|0..99
+Catch Cards>Boomboxer>Cards|1c80|u8|0..99
+Catch Cards>Beepboxer>Cards|1c81|u8|0..99
+Catch Cards>Dark Boomboxer>Cards|1c82|u8|0..99
+Catch Cards>Blastboxer>Cards|1c83|u8|0..99
+Catch Cards>Jawbus>Cards|1c84|u8|0..99
+Catch Cards>Rawbus>Cards|1c85|u8|0..99
+Catch Cards>Dark Jawbus>Cards|1c86|u8|0..99
+Catch Cards>Gawbus>Cards|1c87|u8|0..99
+Catch Cards>Howl>Cards|1c88|u8|0..99
+Catch Cards>Growl>Cards|1c89|u8|0..99
+Catch Cards>Mister I>Cards|1c8a|u8|0..99
+Catch Cards>Red I>Cards|1c8b|u8|0..99
+Catch Cards>Growmeba>Cards|1c8c|u8|0..99
+Catch Cards>Blomeba>Cards|1c8d|u8|0..99
+Catch Cards>Chromeba>Cards|1c8e|u8|0..99
+Catch Cards>Dark Growmeba>Cards|1c8f|u8|0..99
+Catch Cards>Tileoid G>Cards|1c90|u8|0..99
+Catch Cards>Tileoid B>Cards|1c91|u8|0..99
+Catch Cards>Tileoid R>Cards|1c92|u8|0..99
+Catch Cards>Tileoid Y>Cards|1c93|u8|0..99
+Catch Cards>Dark Tileoid>Cards|1c94|u8|0..99
+Catch Cards>Meowbomb>Cards|1c95|u8|0..99
+Catch Cards>PatrolMeow>Cards|1c96|u8|0..99
+Catch Cards>AirMeow>Cards|1c97|u8|0..99
+Catch Cards>SurpriseMeow>Cards|1c98|u8|0..99
+Catch Cards>BigMeow>Cards|1c99|u8|0..99
+Catch Cards>Jellien>Cards|1c9a|u8|0..99
+Catch Cards>Foton>Cards|1c9b|u8|0..99
+Catch Cards>Warpid>Cards|1c9c|u8|0..99
+Catch Cards>Eeligon>Cards|1c9d|u8|0..99
+Catch Cards>Hooligon>Cards|1c9e|u8|0..99
+Catch Cards>Dark Eeligon>Cards|1c9f|u8|0..99
+Catch Cards>Longator>Cards|1ca0|u8|0..99
+Catch Cards>Longadile>Cards|1ca1|u8|0..99
+Catch Cards>Dark Longator>Cards|1ca2|u8|0..99
+Catch Cards>Barribad>Cards|1ca3|u8|0..99
+Catch Cards>Sobarribad>Cards|1ca4|u8|0..99
+Catch Cards>Dark Barribad>Cards|1ca5|u8|0..99
+Catch Cards>Pigarithm>Cards|1ca6|u8|0..99
+Catch Cards>Hogarithm>Cards|1ca7|u8|0..99
+Catch Cards>Dark Pigarithm>Cards|1ca8|u8|0..99
+Catch Cards>Choppa>Cards|1ca9|u8|0..99
+Catch Cards>Copta>Cards|1caa|u8|0..99
+Catch Cards>Dark Choppa>Cards|1cab|u8|0..99
+Catch Cards>Muth>Cards|1cac|u8|0..99
+Catch Cards>Dark Muth>Cards|1cad|u8|0..99
+Catch Cards>Mega Muth>Cards|1cae|u8|0..99
+Catch Cards>Floro Sapien>Cards|1caf|u8|0..99
+Catch Cards>Floro Cragnien>Cards|1cb0|u8|0..99
+Catch Cards>Ninjoe>Cards|1cb1|u8|0..99
+Catch Cards>Ninjohn>Cards|1cb2|u8|0..99
+Catch Cards>Ninjerry>Cards|1cb3|u8|0..99
+Catch Cards>Dark Ninjoe>Cards|1cb4|u8|0..99
+Catch Cards>Underhand>Cards|1cb5|u8|0..99
+Catch Cards>Skellobit>Cards|1cb6|u8|0..99
+Catch Cards>Spiky Skellobit>Cards|1cb7|u8|0..99
+Catch Cards>Dark Skellobit>Cards|1cb8|u8|0..99
+Catch Cards>Dark Spiky Skellobit>Cards|1cb9|u8|0..99
+Catch Cards>Skellobomber>Cards|1cba|u8|0..99
+Catch Cards>Skellobait>Cards|1cbb|u8|0..99
+Catch Cards>Spiky Skellobait>Cards|1cbc|u8|0..99
+Catch Cards>Megabite>Cards|1cbd|u8|0..99
+Catch Cards>Gigabite>Cards|1cbe|u8|0..99
+Catch Cards>Dark Megabite>Cards|1cbf|u8|0..99
+Catch Cards>Red Magiblot>Cards|1cc0|u8|0..99
+Catch Cards>Blue Magiblot>Cards|1cc1|u8|0..99
+Catch Cards>Yellow Magiblot>Cards|1cc2|u8|0..99
+Catch Cards>Dark Magiblot>Cards|1cc3|u8|0..99
+Catch Cards>Sammer Guy>Cards|1cc4|u8|0..99
+Catch Cards>Zombie Shroom>Cards|1cc5|u8|0..99
+Catch Cards>Ghoul Shroom>Cards|1cc6|u8|0..99
+Catch Cards>O'Chunks>Cards|1cc7|u8|0..99
+Catch Cards>Dimentio>Cards|1cc8|u8|0..99
+Catch Cards>Mimi>Cards|1cc9|u8|0..99
+Catch Cards>Fracktail>Cards|1cca|u8|0..99
+Catch Cards>Wracktail>Cards|1ccb|u8|0..99
+Catch Cards>Bowser (1)>Cards|1ccc|u8|0..99
+Catch Cards>Dark Bowser>Cards|1ccd|u8|0..99
+Catch Cards>Dark Luigi>Cards|1cce|u8|0..99
+Catch Cards>Dark Mario>Cards|1ccf|u8|0..99
+Catch Cards>Dark Peach>Cards|1cd0|u8|0..99
+Catch Cards>Big Blooper>Cards|1cd1|u8|0..99
+Catch Cards>Francis>Cards|1cd2|u8|0..99
+Catch Cards>King Croacus>Cards|1cd3|u8|0..99
+Catch Cards>Mr. L>Cards|1cd4|u8|0..99
+Catch Cards>Brobot>Cards|1cd5|u8|0..99
+Catch Cards>Brobot L-type>Cards|1cd6|u8|0..99
+Catch Cards>Bonechill>Cards|1cd7|u8|0..99
+Catch Cards>Count Bleck>Cards|1cd8|u8|0..99
+Catch Cards>Nastasia>Cards|1cd9|u8|0..99
+Catch Cards>Super Dimentio>Cards|1cda|u8|0..99
+Catch Cards>Bowser (2)>Cards|1cdb|u8|0..99
+Catch Cards>Peach (2)>Cards|1cdc|u8|0..99
+Catch Cards>Peach (3)>Cards|1cdd|u8|0..99
+Catch Cards>Tippi>Cards|1cde|u8|0..99
+Catch Cards>Thoreau>Cards|1cdf|u8|0..99
+Catch Cards>Boomer>Cards|1ce0|u8|0..99
+Catch Cards>Slim>Cards|1ce1|u8|0..99
+Catch Cards>Thudley>Cards|1ce2|u8|0..99
+Catch Cards>Carrie>Cards|1ce3|u8|0..99
+Catch Cards>Fleep>Cards|1ce4|u8|0..99
+Catch Cards>Cudge>Cards|1ce5|u8|0..99
+Catch Cards>Dottie>Cards|1ce6|u8|0..99
+Catch Cards>Piccolo>Cards|1ce7|u8|0..99
+Catch Cards>Barry>Cards|1ce8|u8|0..99
+Catch Cards>Dashell>Cards|1ce9|u8|0..99
+Catch Cards>Goombario>Cards|1cea|u8|0..99
+Catch Cards>Kooper>Cards|1ceb|u8|0..99
+Catch Cards>Bombette>Cards|1cec|u8|0..99
+Catch Cards>Parakarry>Cards|1ced|u8|0..99
+Catch Cards>Bow>Cards|1cee|u8|0..99
+Catch Cards>Watt>Cards|1cef|u8|0..99
+Catch Cards>Sushie>Cards|1cf0|u8|0..99
+Catch Cards>Lakilester>Cards|1cf1|u8|0..99
+Catch Cards>Goombella>Cards|1cf2|u8|0..99
+Catch Cards>Koops>Cards|1cf3|u8|0..99
+Catch Cards>Madame Flurrie>Cards|1cf4|u8|0..99
+Catch Cards>Yoshi>Cards|1cf5|u8|0..99
+Catch Cards>Vivian>Cards|1cf6|u8|0..99
+Catch Cards>Admiral Bobbery>Cards|1cf7|u8|0..99
+Catch Cards>Ms. Mowz>Cards|1cf8|u8|0..99
+Catch Cards>Meowmaid>Cards|1cf9|u8|0..99
+Catch Cards>SecuriMeow>Cards|1cfa|u8|0..99
+Catch Cards>Merlon>Cards|1cfb|u8|0..99
+Catch Cards>Nolrem>Cards|1cfc|u8|0..99
+Catch Cards>Merluvlee>Cards|1cfd|u8|0..99
+Catch Cards>Merlee>Cards|1cfe|u8|0..99
+Catch Cards>Merlumina>Cards|1cff|u8|0..99
+Catch Cards>Bestovius>Cards|1d00|u8|0..99
+Catch Cards>Watchitt>Cards|1d01|u8|0..99
+Catch Cards>Whacka>Cards|1d02|u8|0..99
+Catch Cards>Squirps>Cards|1d03|u8|0..99
+Catch Cards>Flint Cragley>Cards|1d04|u8|0..99
+Catch Cards>Hornfels & Monzo>Cards|1d05|u8|0..99
+Catch Cards>King Sammer>Cards|1d06|u8|0..99
+Catch Cards>Luvbi>Cards|1d07|u8|0..99
+Catch Cards>Jaydes>Cards|1d08|u8|0..99
+Catch Cards>Grambi>Cards|1d09|u8|0..99
+Catch Cards>The InterNed>Cards|1d0a|u8|0..99
+Catch Cards>Luigi>Cards|1d0b|u8|0..99
+Catch Cards>Mario>Cards|1d0c|u8|0..99
+Catch Cards>Peach (1)>Cards|1d0d|u8|0..99
+Catch Cards>Red & Green>Cards|1d0e|u8|0..99
+Catch Cards>Atomic Boo>Cards|1d0f|u8|0..99
+Catch Cards>Small Sammer Guy>Cards|1d10|u8|0..99
+Catch Cards>Big Sammer Guy>Cards|1d11|u8|0..99
+Catch Cards>Cherbil>Cards|1d12|u8|0..99
+Catch Cards>Ice Cherbil>Cards|1d13|u8|0..99
+Catch Cards>Poison Cherbil>Cards|1d14|u8|0..99
+Catch Cards>Frackle>Cards|1d15|u8|0..99
+Catch Cards>Wrackle>Cards|1d16|u8|0..99
+Catch Cards>Welderberg>Cards|1d17|u8|0..99
+Catch Cards>The InterChet>Cards|1d18|u8|0..99
+Catch Cards>Dark Cherbil>Cards|1d19|u8|0..99
+Catch Cards>Tiptron>Cards|1d1a|u8|0..99
+Catch Cards>Toad>Cards|1d1b|u8|0..99
+Catch Cards>Goomba>Album|1e38|w0|
+Catch Cards>Spiked Goomba>Album|1e38|w1|
+Catch Cards>Dark Spiked Goomba>Album|1e38|w2|
+Catch Cards>Paragoomba>Album|1e38|w3|
+Catch Cards>Dark Paragoomba>Album|1e38|w4|
+Catch Cards>Gloomba>Album|1e38|w5|
+Catch Cards>Headbonk Goomba>Album|1e38|w6|
+Catch Cards>Dark Headbonk Goomba>Album|1e38|w7|
+Catch Cards>Dark Goomba>Album|1e38|w8|
+Catch Cards>Koopa Troopa>Album|1e38|w9|
+Catch Cards>Koopatrol>Album|1e38|w10|
+Catch Cards>Dark Koopatrol>Album|1e38|w11|
+Catch Cards>Dark Koopa>Album|1e38|w12|
+Catch Cards>Mega Koopa>Album|1e38|w13|
+Catch Cards>Paratroopa>Album|1e38|w14|
+Catch Cards>Dark Paratroopa>Album|1e38|w15|
+Catch Cards>Buzzy Beetle>Album|1e38|w16|
+Catch Cards>Spike Top>Album|1e38|w17|
+Catch Cards>Dark Spike Top>Album|1e38|w18|
+Catch Cards>Parabuzzy>Album|1e38|w19|
+Catch Cards>Spiky Parabuzzy>Album|1e38|w20|
+Catch Cards>Stone Buzzy>Album|1e38|w21|
+Catch Cards>Dark Stone Buzzy>Album|1e38|w22|
+Catch Cards>Spiny>Album|1e38|w23|
+Catch Cards>Dark Spiny>Album|1e38|w24|
+Catch Cards>Lakitu>Album|1e38|w25|
+Catch Cards>Dull Bones>Album|1e38|w26|
+Catch Cards>Dark Dull Bones>Album|1e38|w27|
+Catch Cards>Dry Bones>Album|1e38|w28|
+Catch Cards>Hammer Bro>Album|1e38|w29|
+Catch Cards>Boomerang Bro>Album|1e38|w30|
+Catch Cards>Fire Bro>Album|1e38|w31|
+Catch Cards>Dark Hammer Bro>Album|1e3c|w0|
+Catch Cards>Dark Boomerang Bro>Album|1e3c|w1|
+Catch Cards>Dark Fire Bro>Album|1e3c|w2|
+Catch Cards>Magikoopa>Album|1e3c|w3|
+Catch Cards>Dark Magikoopa>Album|1e3c|w4|
+Catch Cards>Koopa Striker>Album|1e3c|w5|
+Catch Cards>Toopa Striker>Album|1e3c|w6|
+Catch Cards>Soopa Striker>Album|1e3c|w7|
+Catch Cards>Dark Striker>Album|1e3c|w8|
+Catch Cards>Clubba>Album|1e3c|w9|
+Catch Cards>Dark Clubba>Album|1e3c|w10|
+Catch Cards>Piranha Plant>Album|1e3c|w11|
+Catch Cards>Putrid Piranha>Album|1e3c|w12|
+Catch Cards>Frost Piranha>Album|1e3c|w13|
+Catch Cards>Crazee Dayzee>Album|1e3c|w14|
+Catch Cards>Amazy Dayzee>Album|1e3c|w15|
+Catch Cards>Dark Dayzee>Album|1e3c|w16|
+Catch Cards>Fuzzy>Album|1e3c|w17|
+Catch Cards>Pink Fuzzy>Album|1e3c|w18|
+Catch Cards>Dark Fuzzy>Album|1e3c|w19|
+Catch Cards>Pokey>Album|1e3c|w20|
+Catch Cards>Poison Pokey>Album|1e3c|w21|
+Catch Cards>Dark Pokey>Album|1e3c|w22|
+Catch Cards>Swooper>Album|1e3c|w23|
+Catch Cards>Cheep Cheep>Album|1e3c|w24|
+Catch Cards>Blooper>Album|1e3c|w25|
+Catch Cards>Bittacuda>Album|1e3c|w26|
+Catch Cards>Ruff Puff>Album|1e3c|w27|
+Catch Cards>Dark Ruff Puff>Album|1e3c|w28|
+Catch Cards>Spania>Album|1e3c|w29|
+Catch Cards>Dark Spania>Album|1e3c|w30|
+Catch Cards>Cursya>Album|1e3c|w31|
+Catch Cards>Back Cursya>Album|1e40|w0|
+Catch Cards>Tech Cursya>Album|1e40|w1|
+Catch Cards>Heavy Cursya>Album|1e40|w2|
+Catch Cards>Reversya Cursya>Album|1e40|w3|
+Catch Cards>Dark Cursya>Album|1e40|w4|
+Catch Cards>Dark Tech Cursya>Album|1e40|w5|
+Catch Cards>Dark Heavy Cursya>Album|1e40|w6|
+Catch Cards>Dark Reversya Cursya>Album|1e40|w7|
+Catch Cards>Boo>Album|1e40|w8|
+Catch Cards>Dark Boo>Album|1e40|w9|
+Catch Cards>Dark Dark Boo>Album|1e40|w10|
+Catch Cards>Lava Bubble>Album|1e40|w11|
+Catch Cards>Chain Chomp>Album|1e40|w12|
+Catch Cards>Dark Chomp>Album|1e40|w13|
+Catch Cards>Red Chomp>Album|1e40|w14|
+Catch Cards>The Underchomp>Album|1e40|w15|
+Catch Cards>Bald Cleft>Album|1e40|w16|
+Catch Cards>Moon Cleft>Album|1e40|w17|
+Catch Cards>Dark Cleft>Album|1e40|w18|
+Catch Cards>Shlurp>Album|1e40|w19|
+Catch Cards>Shlorp>Album|1e40|w20|
+Catch Cards>Dark Shlurp>Album|1e40|w21|
+Catch Cards>Thwomp>Album|1e40|w22|
+Catch Cards>Spiny Tromp>Album|1e40|w23|
+Catch Cards>Spiky Tromp>Album|1e40|w24|
+Catch Cards>Bullet Bill>Album|1e40|w25|
+Catch Cards>Bill Blaster>Album|1e40|w26|
+Catch Cards>Squiglet>Album|1e40|w27|
+Catch Cards>Squig>Album|1e40|w28|
+Catch Cards>Squog>Album|1e40|w29|
+Catch Cards>Dark Squiglet>Album|1e40|w30|
+Catch Cards>Squoinker>Album|1e40|w31|
+Catch Cards>Sproing-Oing>Album|1e44|w0|
+Catch Cards>Boing-Oing>Album|1e44|w1|
+Catch Cards>Zoing-Oing>Album|1e44|w2|
+Catch Cards>Dark Sproing-Oing>Album|1e44|w3|
+Catch Cards>Boomboxer>Album|1e44|w4|
+Catch Cards>Beepboxer>Album|1e44|w5|
+Catch Cards>Dark Boomboxer>Album|1e44|w6|
+Catch Cards>Blastboxer>Album|1e44|w7|
+Catch Cards>Jawbus>Album|1e44|w8|
+Catch Cards>Rawbus>Album|1e44|w9|
+Catch Cards>Dark Jawbus>Album|1e44|w10|
+Catch Cards>Gawbus>Album|1e44|w11|
+Catch Cards>Howl>Album|1e44|w12|
+Catch Cards>Growl>Album|1e44|w13|
+Catch Cards>Mister I>Album|1e44|w14|
+Catch Cards>Red I>Album|1e44|w15|
+Catch Cards>Growmeba>Album|1e44|w16|
+Catch Cards>Blomeba>Album|1e44|w17|
+Catch Cards>Chromeba>Album|1e44|w18|
+Catch Cards>Dark Growmeba>Album|1e44|w19|
+Catch Cards>Tileoid G>Album|1e44|w20|
+Catch Cards>Tileoid B>Album|1e44|w21|
+Catch Cards>Tileoid R>Album|1e44|w22|
+Catch Cards>Tileoid Y>Album|1e44|w23|
+Catch Cards>Dark Tileoid>Album|1e44|w24|
+Catch Cards>Meowbomb>Album|1e44|w25|
+Catch Cards>PatrolMeow>Album|1e44|w26|
+Catch Cards>AirMeow>Album|1e44|w27|
+Catch Cards>SurpriseMeow>Album|1e44|w28|
+Catch Cards>BigMeow>Album|1e44|w29|
+Catch Cards>Jellien>Album|1e44|w30|
+Catch Cards>Foton>Album|1e44|w31|
+Catch Cards>Warpid>Album|1e48|w0|
+Catch Cards>Eeligon>Album|1e48|w1|
+Catch Cards>Hooligon>Album|1e48|w2|
+Catch Cards>Dark Eeligon>Album|1e48|w3|
+Catch Cards>Longator>Album|1e48|w4|
+Catch Cards>Longadile>Album|1e48|w5|
+Catch Cards>Dark Longator>Album|1e48|w6|
+Catch Cards>Barribad>Album|1e48|w7|
+Catch Cards>Sobarribad>Album|1e48|w8|
+Catch Cards>Dark Barribad>Album|1e48|w9|
+Catch Cards>Pigarithm>Album|1e48|w10|
+Catch Cards>Hogarithm>Album|1e48|w11|
+Catch Cards>Dark Pigarithm>Album|1e48|w12|
+Catch Cards>Choppa>Album|1e48|w13|
+Catch Cards>Copta>Album|1e48|w14|
+Catch Cards>Dark Choppa>Album|1e48|w15|
+Catch Cards>Muth>Album|1e48|w16|
+Catch Cards>Dark Muth>Album|1e48|w17|
+Catch Cards>Mega Muth>Album|1e48|w18|
+Catch Cards>Floro Sapien>Album|1e48|w19|
+Catch Cards>Floro Cragnien>Album|1e48|w20|
+Catch Cards>Ninjoe>Album|1e48|w21|
+Catch Cards>Ninjohn>Album|1e48|w22|
+Catch Cards>Ninjerry>Album|1e48|w23|
+Catch Cards>Dark Ninjoe>Album|1e48|w24|
+Catch Cards>Underhand>Album|1e48|w25|
+Catch Cards>Skellobit>Album|1e48|w26|
+Catch Cards>Spiky Skellobit>Album|1e48|w27|
+Catch Cards>Dark Skellobit>Album|1e48|w28|
+Catch Cards>Dark Spiky Skellobit>Album|1e48|w29|
+Catch Cards>Skellobomber>Album|1e48|w30|
+Catch Cards>Skellobait>Album|1e48|w31|
+Catch Cards>Spiky Skellobait>Album|1e4c|w0|
+Catch Cards>Megabite>Album|1e4c|w1|
+Catch Cards>Gigabite>Album|1e4c|w2|
+Catch Cards>Dark Megabite>Album|1e4c|w3|
+Catch Cards>Red Magiblot>Album|1e4c|w4|
+Catch Cards>Blue Magiblot>Album|1e4c|w5|
+Catch Cards>Yellow Magiblot>Album|1e4c|w6|
+Catch Cards>Dark Magiblot>Album|1e4c|w7|
+Catch Cards>Sammer Guy>Album|1e4c|w8|
+Catch Cards>Zombie Shroom>Album|1e4c|w9|
+Catch Cards>Ghoul Shroom>Album|1e4c|w10|
+Catch Cards>O'Chunks>Album|1e4c|w11|
+Catch Cards>Dimentio>Album|1e4c|w12|
+Catch Cards>Mimi>Album|1e4c|w13|
+Catch Cards>Fracktail>Album|1e4c|w14|
+Catch Cards>Wracktail>Album|1e4c|w15|
+Catch Cards>Bowser (1)>Album|1e4c|w16|
+Catch Cards>Dark Bowser>Album|1e4c|w17|
+Catch Cards>Dark Luigi>Album|1e4c|w18|
+Catch Cards>Dark Mario>Album|1e4c|w19|
+Catch Cards>Dark Peach>Album|1e4c|w20|
+Catch Cards>Big Blooper>Album|1e4c|w21|
+Catch Cards>Francis>Album|1e4c|w22|
+Catch Cards>King Croacus>Album|1e4c|w23|
+Catch Cards>Mr. L>Album|1e4c|w24|
+Catch Cards>Brobot>Album|1e4c|w25|
+Catch Cards>Brobot L-type>Album|1e4c|w26|
+Catch Cards>Bonechill>Album|1e4c|w27|
+Catch Cards>Count Bleck>Album|1e4c|w28|
+Catch Cards>Nastasia>Album|1e4c|w29|
+Catch Cards>Super Dimentio>Album|1e4c|w30|
+Catch Cards>Bowser (2)>Album|1e4c|w31|
+Catch Cards>Peach (2)>Album|1e50|w0|
+Catch Cards>Peach (3)>Album|1e50|w1|
+Catch Cards>Tippi>Album|1e50|w2|
+Catch Cards>Thoreau>Album|1e50|w3|
+Catch Cards>Boomer>Album|1e50|w4|
+Catch Cards>Slim>Album|1e50|w5|
+Catch Cards>Thudley>Album|1e50|w6|
+Catch Cards>Carrie>Album|1e50|w7|
+Catch Cards>Fleep>Album|1e50|w8|
+Catch Cards>Cudge>Album|1e50|w9|
+Catch Cards>Dottie>Album|1e50|w10|
+Catch Cards>Piccolo>Album|1e50|w11|
+Catch Cards>Barry>Album|1e50|w12|
+Catch Cards>Dashell>Album|1e50|w13|
+Catch Cards>Goombario>Album|1e50|w14|
+Catch Cards>Kooper>Album|1e50|w15|
+Catch Cards>Bombette>Album|1e50|w16|
+Catch Cards>Parakarry>Album|1e50|w17|
+Catch Cards>Bow>Album|1e50|w18|
+Catch Cards>Watt>Album|1e50|w19|
+Catch Cards>Sushie>Album|1e50|w20|
+Catch Cards>Lakilester>Album|1e50|w21|
+Catch Cards>Goombella>Album|1e50|w22|
+Catch Cards>Koops>Album|1e50|w23|
+Catch Cards>Madame Flurrie>Album|1e50|w24|
+Catch Cards>Yoshi>Album|1e50|w25|
+Catch Cards>Vivian>Album|1e50|w26|
+Catch Cards>Admiral Bobbery>Album|1e50|w27|
+Catch Cards>Ms. Mowz>Album|1e50|w28|
+Catch Cards>Meowmaid>Album|1e50|w29|
+Catch Cards>SecuriMeow>Album|1e50|w30|
+Catch Cards>Merlon>Album|1e50|w31|
+Catch Cards>Nolrem>Album|1e54|w0|
+Catch Cards>Merluvlee>Album|1e54|w1|
+Catch Cards>Merlee>Album|1e54|w2|
+Catch Cards>Merlumina>Album|1e54|w3|
+Catch Cards>Bestovius>Album|1e54|w4|
+Catch Cards>Watchitt>Album|1e54|w5|
+Catch Cards>Whacka>Album|1e54|w6|
+Catch Cards>Squirps>Album|1e54|w7|
+Catch Cards>Flint Cragley>Album|1e54|w8|
+Catch Cards>Hornfels & Monzo>Album|1e54|w9|
+Catch Cards>King Sammer>Album|1e54|w10|
+Catch Cards>Luvbi>Album|1e54|w11|
+Catch Cards>Jaydes>Album|1e54|w12|
+Catch Cards>Grambi>Album|1e54|w13|
+Catch Cards>The InterNed>Album|1e54|w14|
+Catch Cards>Luigi>Album|1e54|w15|
+Catch Cards>Mario>Album|1e54|w16|
+Catch Cards>Peach (1)>Album|1e54|w17|
+Catch Cards>Red & Green>Album|1e54|w18|
+Catch Cards>Atomic Boo>Album|1e54|w19|
+Catch Cards>Small Sammer Guy>Album|1e54|w20|
+Catch Cards>Big Sammer Guy>Album|1e54|w21|
+Catch Cards>Cherbil>Album|1e54|w22|
+Catch Cards>Ice Cherbil>Album|1e54|w23|
+Catch Cards>Poison Cherbil>Album|1e54|w24|
+Catch Cards>Frackle>Album|1e54|w25|
+Catch Cards>Wrackle>Album|1e54|w26|
+Catch Cards>Welderberg>Album|1e54|w27|
+Catch Cards>The InterChet>Album|1e54|w28|
+Catch Cards>Dark Cherbil>Album|1e54|w29|
+Catch Cards>Tiptron>Album|1e54|w30|
+Catch Cards>Toad>Album|1e54|w31|
+Recipes>Sweet Choco-bar>Found|1e2c|w0|
+Recipes>Shroom Choco-bar>Found|1e2c|w1|
+Recipes>Golden Choco-bar>Found|1e2c|w2|
+Recipes>Gradual Syrup>Found|1e2c|w3|
+Recipes>Dayzee Syrup>Found|1e2c|w4|
+Recipes>Slimy Extract>Found|1e2c|w5|
+Recipes>Fried Shroom Plate>Found|1e2c|w6|
+Recipes>Roast Shroom Dish>Found|1e2c|w7|
+Recipes>Shroom Steak>Found|1e2c|w8|
+Recipes>Honey Shroom>Found|1e2c|w9|
+Recipes>Honey Super>Found|1e2c|w10|
+Recipes>Shroom Broth>Found|1e2c|w11|
+Recipes>Mushroom Crepe>Found|1e2c|w12|
+Recipes>Shroom Cake>Found|1e2c|w13|
+Recipes>Chocolate Cake>Found|1e2c|w14|
+Recipes>Heartful Cake>Found|1e2c|w15|
+Recipes>Mousse>Found|1e2c|w16|
+Recipes>Peach Tart>Found|1e2c|w17|
+Recipes>Horsetail Tart>Found|1e2c|w18|
+Recipes>Sweet Cookie Snack>Found|1e2c|w19|
+Recipes>Koopa Dumpling>Found|1e2c|w20|
+Recipes>Sap Muffin>Found|1e2c|w21|
+Recipes>Town Special>Found|1e2c|w22|
+Recipes>Mango Pudding>Found|1e2c|w23|
+Recipes>Love Pudding>Found|1e2c|w24|
+Recipes>Couple's Cake>Found|1e2c|w25|
+Recipes>Fruit Parfait>Found|1e2c|w26|
+Recipes>Snow Cone>Found|1e2c|w27|
+Recipes>Snow Bunny>Found|1e2c|w28|
+Recipes>Berry Snow Bunny>Found|1e2c|w29|
+Recipes>Honey Candy>Found|1e2c|w30|
+Recipes>Electro Pop>Found|1e2c|w31|
+Recipes>Herb Tea>Found|1e30|w0|
+Recipes>Koopa Tea>Found|1e30|w1|
+Recipes>Spaghetti Plate>Found|1e30|w2|
+Recipes>Spicy Pasta Dish>Found|1e30|w3|
+Recipes>Ink Pasta Dish>Found|1e30|w4|
+Recipes>Koopasta Dish>Found|1e30|w5|
+Recipes>Love Noodle Dish>Found|1e30|w6|
+Recipes>Fried Egg>Found|1e30|w7|
+Recipes>Egg Bomb>Found|1e30|w8|
+Recipes>Dyllis Dynamite>Found|1e30|w9|
+Recipes>Roast Meat>Found|1e30|w10|
+Recipes>Meteor Meal>Found|1e30|w11|
+Recipes>Omelette Plate>Found|1e30|w12|
+Recipes>Spicy Soup>Found|1e30|w13|
+Recipes>Hot Dog>Found|1e30|w14|
+Recipes>Healthy Salad>Found|1e30|w15|
+Recipes>Dyllis Dinner>Found|1e30|w16|
+Recipes>Dyllis Special>Found|1e30|w17|
+Recipes>Dyllis Deluxe>Found|1e30|w18|
+Recipes>Space Food>Found|1e30|w19|
+Recipes>Emergency Ration>Found|1e30|w20|
+Recipes>Dangerous Delight>Found|1e30|w21|
+Recipes>Trial Stew>Found|1e30|w22|
+Recipes>Mistake>Found|1e30|w23|
+Recipes>Mistake (2)>Found|1e30|w24|
+Recipes>Warm Cocoa>Found|1e30|w25|
+Recipes>Odd Dinner>Found|1e30|w26|
+Recipes>Inky Soup>Found|1e30|w27|
+Recipes>Gingerbread House>Found|1e30|w28|
+Recipes>Volcano Shroom>Found|1e30|w29|
+Recipes>Koopa Pilaf>Found|1e30|w30|
+Recipes>Spicy Dinner>Found|1e30|w31|
+Recipes>Shroom Pudding>Found|1e34|w0|
+Recipes>Heavy Meal>Found|1e34|w1|
+Recipes>Primordial Dinner>Found|1e34|w2|
+Recipes>Gorgeous Steak>Found|1e34|w3|
+Recipes>Golden Meal>Found|1e34|w4|
+Recipes>Luxurious Set>Found|1e34|w5|
+Recipes>Roast Whacka Bump>Found|1e34|w6|
+Recipes>Dyllis Breakfast>Found|1e34|w7|
+Recipes>Dyllis Lunch>Found|1e34|w8|
+Recipes>Sky Juice>Found|1e34|w9|
+Recipes>Stamina Juice>Found|1e34|w10|
+Recipes>Choco Pasta Dish>Found|1e34|w11|
+Recipes>Shroom Delicacy>Found|1e34|w12|
+Recipes>Roast Horsetail>Found|1e34|w13|
+Recipes>Sap Syrup>Found|1e34|w14|
+Recipes>Hamburger>Found|1e34|w15|
+Recipes>Peach Juice>Found|1e34|w16|
+Recipes>Standard Chocolate>Found|1e34|w17|
+Recipes>Fruity Cake>Found|1e34|w18|
+Recipes>Fruity Hamburger>Found|1e34|w19|
+Recipes>Fruity Punch>Found|1e34|w20|
+Recipes>Fruity Shroom>Found|1e34|w21|
+Recipes>Block Meal>Found|1e34|w22|
+Recipes>Veggie Set>Found|1e34|w23|
+Recipes>Weird Extract>Found|1e34|w24|
+Recipes>Awesome Snack>Found|1e34|w25|
+Recipes>Mango Juice>Found|1e34|w26|
+Recipes>Meat Pasta Dish>Found|1e34|w27|
+Recipes>Mixed Shake>Found|1e34|w28|
+Recipes>Miracle Dinner>Found|1e34|w29|
+Recipes>Megaton Dinner>Found|1e34|w30|
+Recipes>Lovely Chocolate>Found|1e34|w31|
+Treasure maps>Map 1>Owned|1e1c|w0|
+Treasure maps>Map 2>Owned|1e1c|w1|
+Treasure maps>Map 3>Owned|1e1c|w2|
+Treasure maps>Map 4>Owned|1e1c|w3|
+Treasure maps>Map 5>Owned|1e1c|w4|
+Treasure maps>Map 6>Owned|1e1c|w5|
+Treasure maps>Map 7>Owned|1e1c|w6|
+Treasure maps>Map 8>Owned|1e1c|w7|
+Treasure maps>Map 9>Owned|1e1c|w8|
+Treasure maps>Map 10>Owned|1e1c|w9|
+Treasure maps>Map 11>Owned|1e1c|w10|
+Treasure maps>Map 12>Owned|1e1c|w11|
+Treasure maps>Map 13>Owned|1e1c|w12|
+Treasure maps>Map 14>Owned|1e1c|w13|
+Treasure maps>Map 15>Owned|1e1c|w14|
+Treasure maps>Map 16>Owned|1e1c|w15|
+Treasure maps>Map 17>Owned|1e1c|w16|
+Treasure maps>Map 18>Owned|1e1c|w17|
+Treasure maps>Map 19>Owned|1e1c|w18|
+Treasure maps>Map 20>Owned|1e1c|w19|
+Treasure maps>Map 21>Owned|1e1c|w20|
+Treasure maps>Map 22>Owned|1e1c|w21|
+Treasure maps>Map 23>Owned|1e1c|w22|
+Treasure maps>Map 24>Owned|1e1c|w23|
+Treasure maps>Map 25>Owned|1e1c|w24|
+Treasure maps>Map 26>Owned|1e1c|w25|
+Treasure maps>Map 27>Owned|1e1c|w26|
+Treasure maps>Map 28>Owned|1e1c|w27|
+Treasure maps>Map 29>Owned|1e1c|w28|
+Treasure maps>Map 30>Owned|1e1c|w29|
+Treasure maps>Map 31>Owned|1e1c|w30|
+Treasure maps>Map 32>Owned|1e1c|w31|
+Treasure maps>Map 33>Owned|1e20|w0|
+Treasure maps>Map 34>Owned|1e20|w1|
+Treasure maps>Map 35>Owned|1e20|w2|
+Treasure maps>Map 36>Owned|1e20|w3|
+Treasure maps>Map 37>Owned|1e20|w4|
+Treasure maps>Map 38>Owned|1e20|w5|
+Treasure maps>Map 39>Owned|1e20|w6|
+Treasure maps>Map 40>Owned|1e20|w7|
+Treasure maps>Map 41>Owned|1e20|w8|
+Treasure maps>Map 42>Owned|1e20|w9|
+Treasure maps>Map 43>Owned|1e20|w10|
+Treasure maps>Map 44>Owned|1e20|w11|
+Treasure maps>Map 45>Owned|1e20|w12|
+Treasure maps>Map 46>Owned|1e20|w13|
+Treasure maps>Map 47>Owned|1e20|w14|
+Treasure maps>Map 48>Owned|1e20|w15|

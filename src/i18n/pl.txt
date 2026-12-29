@@ -77258,9 +77258,6 @@ Bonus songs
 Catch Cards
 = Karty łapania
 
-Card album
-= Album kart
-
 Treasure maps
 = Mapy skarbów
 
@@ -77305,3 +77302,6 @@ inventory.rage in the folder of a save (GAMES-AUTOSAVE, GAMES-RAGE_<number>)
 
 Game screen: the artifacts you have found, with money and upgrade levels shown
 = Ekran gry: znalezione artefakty; pieniądze i poziomy ulepszeń są wyświetlane
+
+Album
+= Album kart

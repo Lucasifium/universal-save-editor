@@ -26,3 +26,9 @@ rows = [
     ["Damage taken", "/Statistics/Damage taken"],
     ["Play time", "/Statistics/Play time"],
 ]
+
+[[tables]]
+title = "Equipment"
+path = "/Equipment"
+name = []
+cols = [["Snake", "/Snake"], ["Raiden", "/Raiden"]]

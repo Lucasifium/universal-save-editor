@@ -53,7 +53,10 @@ fn block<'a>(d: &'a [u8], tag: &[u8; 5], entry: &[u8], size: usize) -> Option<Ve
 }
 
 fn title(id: &str) -> String {
-    let text = id.replace('_', " ").replace('.', ": ");
+    let mut text = id.trim_end_matches("_01").replace('_', " ").replace('.', ": ");
+    for (run, apart) in [("watertank", "water tank"), ("pressurebomb", "pressure bomb"), ("falldamage", "fall damage"), ("resistliquids", "resist liquids"), ("hp bar", "HP bar"), ("bonus xp", "bonus XP"), ("xpx2", "double XP")] {
+        text = text.replace(run, apart);
+    }
     text[..1].to_uppercase() + &text[1..]
 }
 
@@ -63,7 +66,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut b = Builder::new(d);
     b.info(&["Progress", tx("Money")], u32_at(d, MONEY).unwrap_or(0));
     for (id, at) in artifacts {
-        b.pick(&["Artifacts", &title(id)], at + 1, Kind::U8, &[("No".into(), 0), ("Yes".into(), 1)]);
+        b.pick(&["Artifacts", &title(id), "Found"], at + 1, Kind::U8, &[("No".into(), 0), ("Yes".into(), 1)]);
     }
     for (id, at) in block(d, b"Upgr\0", b"", 4).unwrap_or_default() {
         b.info(&["Upgrades", &title(id)], u32_at(d, at).unwrap_or(0));
@@ -80,7 +83,7 @@ mod tests {
         d.resize(0x120, 0);
         d[MONEY..MONEY + 2].copy_from_slice(&500u16.to_le_bytes());
         let text = |t: &str| [&(t.len() as u16).to_le_bytes()[..], t.as_bytes()].concat();
-        d.extend([b"Upgr\0\x02".to_vec(), text("pickaxe"), vec![3, 0, 0, 0], text("lamp.lit_pickups"), vec![1, 0, 0, 0]].concat());
+        d.extend([b"Upgr\0\x02".to_vec(), text("pickaxe"), vec![3, 0, 0, 0], text("watertank.speed_01"), vec![1, 0, 0, 0]].concat());
         d.extend([b"Coll\0\x02CoSl\0".to_vec(), text("amulet"), vec![0, 1], b"CoSl\0".to_vec(), text("dead_rat"), vec![0, 0], vec![0; 9]].concat());
         fix(&mut d);
         d
@@ -90,11 +93,11 @@ mod tests {
     fn artifacts() {
         let d = sample();
         let mut doc = parse(&d).unwrap();
-        assert_eq!((&doc.view["Progress"]["Money"], &doc.view["Upgrades"]["Pickaxe"], &doc.view["Upgrades"]["Lamp: lit pickups"]), (&500.into(), &3.into(), &1.into()));
-        assert_eq!((&doc.view["Artifacts"]["Amulet"], doc.to_bytes().unwrap()), (&"Yes".into(), d.clone()));
-        doc.set("/Artifacts/Dead rat", "Yes".into()).unwrap();
+        assert_eq!((&doc.view["Progress"]["Money"], &doc.view["Upgrades"]["Pickaxe"], &doc.view["Upgrades"]["Water tank: speed"]), (&500.into(), &3.into(), &1.into()));
+        assert_eq!((&doc.view["Artifacts"]["Amulet"]["Found"], doc.to_bytes().unwrap()), (&"Yes".into(), d.clone()));
+        doc.set("/Artifacts/Dead rat/Found", "Yes".into()).unwrap();
         let out = doc.to_bytes().unwrap();
-        assert!(looks(&out) && parse(&out).unwrap().view["Artifacts"]["Dead rat"] == "Yes");
+        assert!(looks(&out) && parse(&out).unwrap().view["Artifacts"]["Dead rat"]["Found"] == "Yes");
         for n in 0..d.len() {
             assert!(!looks(&d[..n]));
         }
