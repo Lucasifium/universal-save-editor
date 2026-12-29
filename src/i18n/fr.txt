@@ -73117,3 +73117,285 @@ common.bmssv in a profile folder
 
 mlc01\\usr\\save of Cemu, or a save dump of the console
 = mlc01\usr\save de Cemu, ou une copie de sauvegarde de la console
+
+save0000.sav from the game's save folder. Halos, lollipops and what is equipped. Close the emulator first.
+= save0000.sav du dossier de sauvegarde du jeu. Halos, sucettes et équipement porté. Fermez d'abord l'émulateur.
+
+GameData.bin from the game's save folder. Lives, unlocked episodes, and the Super Gems, challenge and Pixel Toad of every course. Close the emulator first.
+= GameData.bin du dossier de sauvegarde du jeu. Vies, épisodes débloqués, et les super gemmes, le défi et le Toad pixel de chaque niveau. Fermez d'abord l'émulateur.
+
+ProfileData from the save folder on a PlayStation 2 card. Your cash. Close the emulator first.
+= ProfileData du dossier de sauvegarde d'une carte PlayStation 2. Votre argent. Fermez d'abord l'émulateur.
+
+The cartridge save of the American or European game, from an emulator or a cartridge reader. Gil, every clan member's level, stats and abilities, and every item. Close the emulator first.
+= La sauvegarde de cartouche du jeu américain ou européen, issue d'un émulateur ou d'un lecteur de cartouches. Gils, niveau, statistiques et compétences de chaque membre du clan, et tous les objets. Fermez d'abord l'émulateur.
+
+One save slot of the save folder on a PlayStation 2 card. Gold, casino chips and health. Close the emulator first.
+= Un emplacement du dossier de sauvegarde d'une carte PlayStation 2. Or, jetons de casino et santé. Fermez d'abord l'émulateur.
+
+One save slot of the save folder on a PlayStation 2 card. Your money. Close the emulator first.
+= Un emplacement du dossier de sauvegarde d'une carte PlayStation 2. Votre argent. Fermez d'abord l'émulateur.
+
+The cartridge save of the DS game. The drivers, karts and cups you have unlocked, every cup's trophy and rank, and the rank of every mission. Close the emulator first.
+= La sauvegarde de cartouche du jeu DS. Les pilotes, karts et coupes débloqués, le trophée et le rang de chaque coupe, et le rang de chaque mission. Fermez d'abord l'émulateur.
+
+A .gci file of a GameCube memory card, from an emulator or a memory card manager. Pokos, sprays, the Pikmin in the Onions and the ship, and equipment of every slot in use. Close the emulator first.
+= Un fichier .gci d'une carte mémoire GameCube, issu d'un émulateur ou d'un gestionnaire de cartes. Pokos, sprays, Pikmin des Oignons et du vaisseau, et équipement de chaque emplacement utilisé. Fermez d'abord l'émulateur.
+
+A day's save from the game's save folder. How much juice is left and how many Pikmin of each color are in the Onion. Close the emulator first.
+= La sauvegarde d'un jour du dossier de sauvegarde du jeu. La quantité de jus restante et le nombre de Pikmin de chaque couleur dans l'Oignon. Fermez d'abord l'émulateur.
+
+A .gci file of a GameCube memory card, from an emulator or a memory card manager. Fox's scarabs, health, magic and BafomDads, and Tricky's energy, of every slot in use. Close the emulator first.
+= Un fichier .gci d'une carte mémoire GameCube, issu d'un émulateur ou d'un gestionnaire de cartes. Scarabées, santé, magie et BafomDads de Fox, et énergie de Tricky, pour chaque emplacement utilisé. Fermez d'abord l'émulateur.
+
+The cartridge save of the Super Nintendo game, from an emulator or a cartridge reader. The exits found and switch palaces of every slot in use. Close the emulator first.
+= La sauvegarde de cartouche du jeu Super Nintendo, issue d'un émulateur ou d'un lecteur de cartouches. Les sorties trouvées et les palais des interrupteurs de chaque emplacement utilisé. Fermez d'abord l'émulateur.
+
+A .gci file of a GameCube memory card, or the save folder on a PlayStation 2 card. Viewtiful Points, life and VFX Power of every slot in use. Close the emulator first.
+= Un fichier .gci d'une carte mémoire GameCube, ou le dossier de sauvegarde d'une carte PlayStation 2. Points Viewtiful, vie et énergie VFX de chaque emplacement utilisé. Fermez d'abord l'émulateur.
+
+Slot00 (one file for each slot) from the game's save folder. Your coins. Close the emulator first.
+= Slot00 (un fichier par emplacement) du dossier de sauvegarde du jeu. Vos pièces. Fermez d'abord l'émulateur.
+
+Unlocked episodes
+= Épisodes débloqués
+
+Episode 1
+= Épisode 1
+
+Episode 2
+= Épisode 2
+
+Episode 3
+= Épisode 3
+
+Bonus episode
+= Épisode bonus
+
+Special episode
+= Épisode spécial
+
+Helmets
+= Casques
+
+Karts
+= Karts
+
+Grand Prix
+= Grand Prix
+
+Switch Palaces
+= Palais des interrupteurs
+
+savedata.dat from the game's save folder. Beads, and the stamp patches, flowers and wool of every level. Close the emulator first.
+= savedata.dat du dossier de sauvegarde du jeu. Les perles, et les pièces tampons, les fleurs et la laine de chaque niveau. Fermez d'abord l'émulateur.
+
+A .vms or .dci file of a Dreamcast memory card. Your hero's stats, health and gold. Close the emulator first.
+= Un fichier .vms ou .dci d'une carte mémoire Dreamcast. Statistiques, santé et or de votre héros. Fermez d'abord l'émulateur.
+
+A .vms or .dci file of a Dreamcast memory card. The money for the Item Shop. Close the emulator first.
+= Un fichier .vms ou .dci d'une carte mémoire Dreamcast. L'argent de la boutique d'objets. Fermez d'abord l'émulateur.
+
+The cartridge save of the Nintendo 64 game, from an emulator or a cartridge reader. Red Gems. Close the emulator first.
+= La sauvegarde de cartouche du jeu Nintendo 64, issue d'un émulateur ou d'un lecteur de cartouches. Les gemmes rouges. Fermez d'abord l'émulateur.
+
+VR
+= VR
+
+Midas's Testament
+= Midas's Testament
+
+<save>.vms or .dci
+= <sauvegarde>.vms ou .dci
+
+BASLUS-21503GODHD000 and up inside the save folder
+= BASLUS-21503GODHD000 et suivants dans le dossier de sauvegarde
+
+BISLPS-25505S00 and up inside the save folder
+= BISLPS-25505S00 et suivants dans le dossier de sauvegarde
+
+ProfileData inside the save folder
+= ProfileData dans le dossier de sauvegarde
+
+save0000.sav and up
+= save0000.sav et suivants
+
+single0.sav and up
+= single0.sav et suivants
+
+All abilities
+= Toutes les compétences
+
+All flowers and wool
+= Toutes les fleurs et la laine
+
+All stamp patches
+= Toutes les pièces tampons
+
+Beads
+= Perles
+
+Bloody Rose Lollipop
+= Sucette rose sanglante
+
+Mega Bloody Rose Lollipop
+= Sucette rose sanglante mega
+
+Green Herb Lollipop
+= Sucette herbe verte
+
+Mega Green Herb Lollipop
+= Sucette herbe verte mega
+
+Purple Magic Lollipop
+= Sucette magie violette
+
+Mega Purple Magic Lollipop
+= Sucette magie violette mega
+
+Yellow Moon Lollipop
+= Sucette lune jaune
+
+Mega Yellow Moon Lollipop
+= Sucette lune jaune mega
+
+Red Hot Shot
+= Red Hot Shot
+
+Blue, bud
+= Bleu, bourgeon
+
+Blue, flower
+= Bleu, fleur
+
+Blue, leaf
+= Bleu, feuille
+
+Red, bud
+= Rouge, bourgeon
+
+Red, flower
+= Rouge, fleur
+
+Red, leaf
+= Rouge, feuille
+
+Rock, bud
+= Roche, bourgeon
+
+Rock, flower
+= Roche, fleur
+
+Rock, leaf
+= Roche, feuille
+
+Winged, bud
+= Ailé, bourgeon
+
+Winged, flower
+= Ailé, fleur
+
+Winged, leaf
+= Ailé, feuille
+
+Yellow, bud
+= Jaune, bourgeon
+
+Yellow, flower
+= Jaune, fleur
+
+Yellow, leaf
+= Jaune, feuille
+
+Pikmin
+= Pikmin
+
+Pixel Toad
+= Toad pixel
+
+Super Gem 1
+= Super gemme 1
+
+Super Gem 2
+= Super gemme 2
+
+Super Gem 3
+= Super gemme 3
+
+Casino chips
+= Jetons de casino
+
+Costume
+= Costume
+
+Energy Crystals
+= Cristaux d'énergie
+
+Red Gems
+= Gemmes rouges
+
+VFX Power
+= Énergie VFX
+
+Viewtiful Points
+= Points Viewtiful
+
+Weapon Attack
+= Attaque de l'arme
+
+Weapon Defense
+= Défense de l'arme
+
+The cartridge save of the Game Boy Advance game, from an emulator or a cartridge reader. The Energy Crystals of every slot in use. Close the emulator first.
+= La sauvegarde de cartouche du jeu Game Boy Advance, issue d'un émulateur ou d'un lecteur de cartouches. Les cristaux d'énergie de chaque emplacement utilisé. Fermez d'abord l'émulateur.
+
+The emulator's memory card folder: Flycast keeps its cards in its data folder, and the cards' own managers save one file for each game
+= Le dossier des cartes mémoire de l'émulateur : Flycast garde les siennes dans son dossier de données, et les gestionnaires de cartes enregistrent un fichier par jeu
+
+Game screen: Energy Crystals of every slot
+= Écran de jeu : cristaux d'énergie de chaque emplacement
+
+Game screen: Red Gems
+= Écran de jeu : gemmes rouges
+
+Game screen: beads, stamp patches, flowers and wool
+= Écran de jeu : perles, pièces tampons, fleurs et laine
+
+Game screen: exits found and switch palaces of all three slots
+= Écran de jeu : sorties trouvées et palais des interrupteurs des trois emplacements
+
+Game screen: for every slot in use the Pokos, sprays, how many Pikmin of each color you have, and equipment
+= Écran de jeu : pour chaque emplacement utilisé, les Pokos, les sprays, le nombre de Pikmin de chaque couleur et l'équipement
+
+Game screen: for every slot in use the Viewtiful Points, life and VFX Power
+= Écran de jeu : pour chaque emplacement utilisé, les points Viewtiful, la vie et l'énergie VFX
+
+Game screen: for every slot in use the scarabs, heart containers, health, magic, BafomDads and Tricky's energy
+= Écran de jeu : pour chaque emplacement utilisé, les scarabées, les réceptacles de cœur, la santé, la magie, les BafomDads et l'énergie de Tricky
+
+Game screen: gil, every clan member's level, stats and abilities, and every item
+= Écran de jeu : gils, niveau, statistiques et compétences de chaque membre du clan, et tous les objets
+
+Game screen: gold, casino chips and health
+= Écran de jeu : or, jetons de casino et santé
+
+Game screen: halos, lollipops, weapons, accessories and costume
+= Écran de jeu : halos, sucettes, armes, accessoires et costume
+
+Game screen: how many Pikmin of each color you have, and juice
+= Écran de jeu : le nombre de Pikmin de chaque couleur et le jus
+
+Game screen: lives, episodes, and the Super Gems and challenge of every course
+= Écran de jeu : vies, épisodes, et super gemmes et défi de chaque niveau
+
+Game screen: money for the Item Shop
+= Écran de jeu : argent de la boutique d'objets
+
+Game screen: unlocked drivers, karts and cups, trophies, ranks and missions
+= Écran de jeu : pilotes, karts et coupes débloqués, trophées, rangs et missions
+
+Game screen: your cash
+= Écran de jeu : votre argent
+
+Game screen: your hero's stats, health and gold
+= Écran de jeu : statistiques, santé et or de votre héros

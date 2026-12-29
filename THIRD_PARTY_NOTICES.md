@@ -448,6 +448,13 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [jak-project (Jak and Daxter, Jak II and Jak 3 save layout and checksum)](https://github.com/open-goal/jak-project) | OpenGOAL contributors | ISC |
 | [mf and mzm (Metroid Fusion and Metroid: Zero Mission save layout and checksum)](https://github.com/metroidret/mzm) | YohannDR and contributors | MIT |
 | [mercury-engine-data-structures (Metroid: Samus Returns value names)](https://github.com/randovania/mercury-engine-data-structures) | Henrique Gemignani Passos Lima and contributors | MIT |
+| [ffta-tool (Final Fantasy Tactics Advance save layout, checksum and names)](https://github.com/izaac/ffta-tool) | Izaac Zavaleta | MIT |
+| [mkds-re (Mario Kart DS save layout and checksum)](https://github.com/XorTroll/mkds-re) | XorTroll | MIT |
+| [ds-y-checkpoint (the checksums of Nintendo's DS save library)](https://github.com/YujiSeto/ds-y-checkpoint) | YujiSeto | MIT |
+| [Bayonetta-2-Advanced-Save-Editor (Bayonetta 2 save layout and names)](https://github.com/Lakifume/Bayonetta-2-Advanced-Save-Editor) | Lakifume | MIT |
+| [Captain-Toad-Save-Editor (Captain Toad: Treasure Tracker save layout and course names)](https://github.com/SunakazeKun/Captain-Toad-Save-Editor) | SunakazeKun | GPL-3.0 |
+| [pikmin2 (Pikmin 2 save layout)](https://github.com/projectPiki/pikmin2) | projectPiki | CC0-1.0 |
+| [SFA-Decomp (Star Fox Adventures save layout)](https://github.com/zcanann/SFA-Decomp) | zcanann | CC0-1.0 |
 | [leaflet-wild-world (Animal Crossing: Wild World save layout, checksums and names)](https://github.com/oddnebula/leaflet-wild-world) | oddnebula | MIT |
 | [Spoon-Save-Editor (Splatoon save layout and names)](https://github.com/tvyrval/Spoon-Save-Editor) | tvyrval | GPL-3.0 |
 | [ZTFH_SE (where Tri Force Heroes keeps its materials; facts only)](https://github.com/kwsch/ZTFH_SE) | Kaphotics | facts only |
@@ -682,6 +689,11 @@ Copyright notices of the projects above whose code or tables were used:
 - jak-project (Jak and Daxter save layout and checksum): Copyright (c) 2020-2024 OpenGOAL Team. Licensed under ISC.
 - mf and mzm (Metroid Fusion and Metroid: Zero Mission save layout and checksum): Copyright 2025 YohannDR. Licensed under MIT.
 - mercury-engine-data-structures (Metroid: Samus Returns value names): Copyright (c) 2021 Henrique Gemignani Passos Lima. Licensed under MIT.
+- ffta-tool (Final Fantasy Tactics Advance save layout, checksum and names): Copyright (c) 2026 Izaac Zavaleta. Licensed under MIT.
+- mkds-re (Mario Kart DS save layout and checksum): Copyright (c) 2023 XorTroll. Licensed under MIT.
+- ds-y-checkpoint (the checksums of Nintendo's DS save library): Copyright (c) 2026 YujiSeto. Licensed under MIT.
+- Bayonetta-2-Advanced-Save-Editor (Bayonetta 2 save layout and names): Copyright (c) 2024 Lakifume. Licensed under MIT.
+- Captain-Toad-Save-Editor (Captain Toad: Treasure Tracker save layout and course names): Copyright (c) SunakazeKun. Licensed under GPL-3.0.
 - leaflet-wild-world (Animal Crossing: Wild World save layout, checksums and names): Copyright (c) 2026 oddnebula. Licensed under MIT.
 - Spoon-Save-Editor (Splatoon save layout and names): Copyright (c) tvyrval. Licensed under GPL-3.0.
 - MLDT_SE (Mario & Luigi: Dream Team save offsets and item names): Copyright (c) 2017 Cefo14. Licensed under MIT.

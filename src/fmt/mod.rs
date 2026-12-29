@@ -475,6 +475,8 @@ pub mod ue3_json;
 pub mod classics;
 pub mod consoles;
 mod consoles_b;
+mod consoles_c;
+mod consoles_d;
 pub mod overcooked2;
 pub mod dot_heroes;
 pub mod mystery_dungeon;
@@ -730,6 +732,8 @@ pub mod zero_company;
 pub mod uprops;
 pub mod samson;
 pub mod samus_returns;
+pub mod ffta;
+pub mod mkds;
 pub mod rama;
 pub mod the_ascent;
 pub mod mafia_toc;
@@ -1920,6 +1924,9 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
         if let Ok(t) = mdread::parse(d) {
             return Some(t);
         }
+    }
+    if let Some(t) = ffta::parse(d).or_else(|| mkds::parse(d)) {
+        return Some(t);
     }
     if let Some(t) = samus_returns::parse(d) {
         return Some(t);

@@ -33,6 +33,10 @@
 - New Switch games: Fire Emblem: Three Houses, Hyrule Warriors: Age of Calamity, The Legend of Zelda: Echoes of Wisdom, Super Mario RPG, Super Mario 3D World (Wii U saves too), Super Mario Party, Mario + Rabbids Kingdom Battle and Sparks of Hope, Pikmin 4, Unicorn Overlord, and Mario Kart World on the Switch 2.
 - New 3DS games: A Link Between Worlds, Tri Force Heroes, Metroid: Samus Returns and Mario & Luigi: Superstar Saga + Bowser's Minions.
 - New Game Boy Advance and DS games: Metroid Fusion, Metroid: Zero Mission, Animal Crossing: Wild World and Dragon Quest IX.
+- New Switch and Wii U games: Bayonetta 2, Captain Toad: Treasure Tracker (also 3DS), Pikmin 3, Yoshi's Crafted World and Yoshi's Woolly World (also 3DS).
+- New GameCube and PlayStation 2 games: Pikmin 2, Star Fox Adventures, Viewtiful Joe, God Hand, Namco x Capcom and Driver: Parallel Lines.
+- New Dreamcast games: Gauntlet Legends and Power Stone 2.
+- New games for older Nintendo consoles: Super Mario World, Mischief Makers, Final Fantasy Tactics Advance, Mega Man Zero 1 to 4 and Mario Kart DS.
 - New Wii U game: Splatoon.
 - New PlayStation 2 games: Jak and Daxter: The Precursor Legacy, Jak II and Jak 3.
 - Grand Theft Auto V: story saves made after the August 2024 update, and those of the Enhanced version, open.
