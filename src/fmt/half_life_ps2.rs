@@ -201,19 +201,19 @@ pub(crate) mod tests {
         let d = sample();
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
-        assert_eq!((&doc.view["Player"]["Health"], &doc.view["Save"]["Chapter"]), (&75.into(), &"Blast Pit".into()));
+        assert_eq!((&doc.view["Player"]["Health"], &doc.view["Save"]["Chapter"]), (&75.0.into(), &"Blast Pit".into()));
         // No armor is not stored.
         assert!(doc.view["Player"].get("Armor").is_none());
         assert_eq!((&doc.view["Ammo"]["Buckshot"], &doc.view["Ammo"]["Hornets"]), (&1.into(), &12.into()));
-        doc.set("/Player/Health", 100.into()).unwrap();
+        doc.set("/Player/Health", 100.0.into()).unwrap();
         doc.set("/Ammo/9mm", 250.into()).unwrap();
         assert!(doc.set("/Ammo/Rockets", 6.into()).is_err());
         let out = doc.to_bytes().unwrap();
         let (old, new) = (open(&d).unwrap(), open(&out).unwrap());
-        assert_eq!(old.map.iter().zip(&new.map).filter(|(a, b)| a != b).count(), 3);
+        assert_eq!(old.map.iter().zip(&new.map).filter(|(a, b)| a != b).count(), 2);
         assert_eq!((old.map.len(), &old.whole[..old.at - 4]), (new.map.len(), &new.whole[..new.at - 4]));
         let again = parse(&out).unwrap();
-        assert_eq!((&again.view["Player"]["Health"], &again.view["Ammo"]["9mm"]), (&100.into(), &250.into()));
+        assert_eq!((&again.view["Player"]["Health"], &again.view["Ammo"]["9mm"]), (&100.0.into(), &250.into()));
         crate::edit_fuzz::edits_hold(KIND, &d, 20);
     }
 
