@@ -39609,9 +39609,6 @@ OKAMI (all 30 save slots in one file)
 Opens as JSON (with its byte-order mark kept): the session in each slot, every value by name. Most numbers are stored as text ("4355"), so keep them in quotes
 = 以 JSON 開啟（保留其位元組序標記）：每個存檔位中的會話，每個數值按名稱列出。大多數數字以文字形式儲存（"4355"），因此請保留引號
 
-Opens as JSON, every value by name
-= 以 JSON 開啟，每個數值按名稱列出
-
 Opens as JSON, every value by name. The save's XOR encryption is removed and put back on save
 = 以 JSON 開啟，每個數值按名稱列出。存檔的 XOR 加密會被去除，並在儲存時重新套上
 
@@ -39629,9 +39626,6 @@ Opens as JSON: money, the roster, stats, equipment and inventory, every value by
 
 Opens as an Unreal save: every property by name, numbers and text changed in place
 = 以 Unreal 存檔開啟：每個屬性按名稱列出，數字和文字就地修改
-
-Opens as an Unreal save: the packed save data is unpacked, every property shown by name in sections, numbers and text changed in place, and the save's checksum written again
-= 以 Unreal 存檔開啟：打包的存檔資料會被解包，每個屬性按名稱分節顯示，數字和文字就地修改，存檔的總和檢查碼會重新寫入
 
 Opens in the Hex view for Value search (find your stud count, then change it); the older TT Games saves are not encrypted. No dedicated screen yet
 = 在十六進位檢視中開啟，以便使用數值搜尋（查詢你的 stud 數量，然後修改它）。暫無專屬介面
@@ -69973,7 +69967,6 @@ Zanthia
 Game screen: bonus points, state of puzzles and items
 = 遊戲畫面：獎勵點數、謎題和物品的狀態
 
-
 Game screen: journal finds and murals by chapter
 = 遊戲畫面：各章節的日記發現和壁畫
 
@@ -70308,6 +70301,453 @@ Game screen: health, medipacks, flares and shotgun shells
 the game's save folder
 = 遊戲的存檔資料夾
 
+Opens with every value of the progress file by name: stars, scores and challenges of each level, unlocked parts and sandboxes
+= 依名稱列出進度檔中的每個值：每關的星級、分數和挑戰，已解鎖的零件和沙盒
+
+Opens with every value the game keeps, by name: story flags, each character, the rooms and objects. Numbers can be changed
+= 依名稱列出遊戲儲存的每個值：劇情旗標、每個角色、房間和物件。數字可以修改
+
+Opens with the finished missions, challenges and collectables, the play time and the game's statistics
+= 列出已完成的任務、挑戰和收集品，遊戲時間以及遊戲統計
+
+0.sav from the save folder of StarRupture. Data points and the level and reputation of each corporation. Close the game first.
+= StarRupture 的存檔資料夾 中的 0.sav。資料點以及各公司的等級和聲望。請先關閉遊戲。
+
+A scrolls
+= A級卷軸
+
+Aircraft set slots
+= 戰機組合欄位
+
+Ashbite
+= Ashbite
+
+Assemblies finished
+= 完成的組裝
+
+Attack upgrades
+= 攻擊強化
+
+B scrolls
+= B級卷軸
+
+Bad endings
+= 壞結局
+
+Baseball
+= Baseball
+
+Biggest multikill
+= 最大連殺
+
+Birdstar
+= Birdstar
+
+Bolin
+= Bolin
+
+Bomb Run
+= Bomb Run
+
+Boss2
+= Boss2
+
+BuildSave_0.sav from the save folder of Belmont's Curse. Level, experience and upgrade fragments. Close the game first.
+= Belmont's Curse 的存檔資料夾 中的 BuildSave_0.sav。等級、經驗和強化碎片。請先關閉遊戲。
+
+C scrolls
+= C級卷軸
+
+Campaign.sav from %LOCALAPPDATA%\\BANDAI NAMCO Entertainment\\ACE COMBAT 8\\Saved\\SaveGames. MRP, score and hangar slots. Close the game first.
+= %LOCALAPPDATA%\BANDAI NAMCO Entertainment\ACE COMBAT 8\Saved\SaveGames 中的 Campaign.sav。MRP、分數和機庫欄位。請先關閉遊戲。
+
+CareLess
+= CareLess
+
+Classy
+= Classy
+
+Clover tickets
+= 幸運草票券
+
+Cody wins
+= 科迪勝場
+
+Cody's best score
+= 科迪最高分
+
+Connor
+= Connor
+
+Continence
+= 便意
+
+Corporations
+= 公司
+
+Customize_v002.sav from the save folder of Shinobi Striker. The scrolls of each grade and your rank points. Close the game first.
+= Shinobi Striker 的存檔資料夾 中的 Customize_v002.sav。各品級的卷軸和段位點數。請先關閉遊戲。
+
+D scrolls
+= D級卷軸
+
+Data points
+= 資料點
+
+Defence upgrades
+= 防禦強化
+
+Drakkan
+= Drakkan
+
+Extra spins
+= 額外旋轉
+
+Forge material 1
+= 鍛造材料1
+
+Forge material 2
+= 鍛造材料2
+
+Forge material 3
+= 鍛造材料3
+
+GameDataFull.json from %USERPROFILE%\\AppData\\LocalLow\\Panik\\CloverPit\\SaveData\\GameData. Clover tickets, spins and run counts. Coins are kept in a packed form and stay in the Tree. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Panik\CloverPit\SaveData\GameData 中的 GameDataFull.json。幸運草票券、旋轉次數和遊玩次數。硬幣以打包形式儲存，僅在樹狀檢視中顯示。請先關閉遊戲。
+
+GameSlot_0.sav from %LOCALAPPDATA%\\EnderMagnolia\\Saved\\SaveGames. Level and currencies. Close the game first.
+= %LOCALAPPDATA%\EnderMagnolia\Saved\SaveGames 中的 GameSlot_0.sav。等級和貨幣。請先關閉遊戲。
+
+Gerald
+= Gerald
+
+Good endings
+= 好結局
+
+Health fragments
+= 生命碎片
+
+Hero experience
+= 英雄經驗
+
+Highest damage
+= 最高傷害
+
+Highest island
+= 最高到達島嶼
+
+Ignus
+= Ignus
+
+Illiana
+= Illiana
+
+Intimate
+= Intimate
+
+Level 16
+= 關卡16
+
+Level 17
+= 關卡17
+
+Lofi
+= Lofi
+
+MRP
+= MRP
+
+Malik
+= Malik
+
+Mana fragments
+= 魔力碎片
+
+May wins
+= 小梅勝場
+
+May's best score
+= 小梅最高分
+
+Most gold
+= 最多金幣
+
+Most purchases
+= 最多購買次數
+
+Myriath
+= Myriath
+
+Oni
+= Oni
+
+OrientalInsomniac
+= OrientalInsomniac
+
+OrientalTechno
+= OrientalTechno
+
+Player_<Steam id>.sav from the PlayerData folder of a world in %LOCALAPPDATA%\\AbioticFactor\\Saved\\SaveGames. Money, needs, health, skills and item stacks. Close the game first.
+= %LOCALAPPDATA%\AbioticFactor\Saved\SaveGames 中某個世界的 PlayerData 資料夾 中的 Player_<Steam id>.sav。金錢、需求、生命、技能和物品數量。請先關閉遊戲。
+
+Plunger
+= Plunger
+
+Prismatic
+= Prismatic
+
+Rare currency
+= 稀有貨幣
+
+Rhodes
+= Rhodes
+
+S scrolls
+= S級卷軸
+
+SVT
+= SVT
+
+Save1.sav from %USERPROFILE%\\AppData\\LocalLow\\ArkProject\\ChronoArk. Time money and the gold kept between runs. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\ArkProject\ChronoArk 中的 Save1.sav。時間貨幣以及跨輪保留的金幣。請先關閉遊戲。
+
+SaveData from the save folder of Warhammer Survivors. Coins. Close the game first.
+= Warhammer Survivors 的存檔資料夾 中的 SaveData。硬幣。請先關閉遊戲。
+
+SaveData.Nuts from %LOCALAPPDATA%\\ItTakesTwo. Minigame high scores and wins. The chapter you have reached stays in the Tree. Close the game first.
+= %LOCALAPPDATA%\ItTakesTwo 中的 SaveData.Nuts。小遊戲最高分和勝場。已到達的章節僅在樹狀檢視中。請先關閉遊戲。
+
+SaveSlot.sav from %LOCALAPPDATA%\\CrabChampions\\Saved\\SaveGames. Keys, account level and the wins and attempts of each difficulty. Close the game first.
+= %LOCALAPPDATA%\CrabChampions\Saved\SaveGames 中的 SaveSlot.sav。鑰匙、帳號等級以及各難度的勝場和嘗試次數。請先關閉遊戲。
+
+Saved money
+= 存下的錢
+
+Smokin
+= Smokin
+
+SongOfTheSea
+= SongOfTheSea
+
+Spins left
+= 剩餘旋轉
+
+Stages completed
+= 完成關卡數
+
+Story.slot save from the save folder of ReStory. The money in your wallet. Close the game first.
+= ReStory 的存檔資料夾 中的 Story.slot。錢包裡的錢。請先關閉遊戲。
+
+Tank Brothers
+= Tank Brothers
+
+Time money
+= 時間貨幣
+
+Total MRP
+= 累計MRP
+
+Tug of War
+= Tug of War
+
+Whack-A-Cody
+= Whack-A-Cody
+
+World 0
+= 世界0
+
+Zefira
+= Zefira
+
+data.sav from the User folder inside the game's install folder. Tries for the first worlds. Close the game first.
+= 遊戲安裝目錄的 User 資料夾 中的 data.sav。前幾個世界的嘗試次數。請先關閉遊戲。
+
+profile.json from the save folder of House Flipper 2. Money and statistics. Close the game first.
+= House Flipper 2 的存檔資料夾 中的 profile.json。金錢和統計。請先關閉遊戲。
+
+save.haste from the save folder of HASTE. The health, energy and resource of the run in progress. Close the game first.
+= HASTE 的存檔資料夾 中的 save.haste。目前進行中這一輪的生命、能量和資源。請先關閉遊戲。
+
+save.json from Steam\\userdata\\<account>\\1337520\\remote. Totals and records across your runs. Close the game first.
+= Steam\userdata\<account>\1337520\remote 中的 save.json。所有遊玩的累計資料和紀錄。請先關閉遊戲。
+
+slot1.rdsave from the save folder of Rhythm Doctor. The rank of each level. Close the game first.
+= Rhythm Doctor 的存檔資料夾 中的 slot1.rdsave。各關卡的評級。請先關閉遊戲。
+
+slot_1.lua to slot_3.lua from the save folder of Kingdom Rush 6. Gems, difficulty, items, level stars and hero experience. Close the game first.
+= Kingdom Rush 6 的存檔資料夾 中的 slot_1.lua 至 slot_3.lua。寶石、難度、道具、關卡星數和英雄經驗。請先關閉遊戲。
+
+users.xml from the Shadow Fight 2 save folder. Coins, gems, level, experience and forge materials. Close the game first.
+= Shadow Fight 2 的存檔資料夾 中的 users.xml。金幣、寶石、等級、經驗和鍛造材料。請先關閉遊戲。
+
+Game screen: MRP, score and aircraft set slots. The packed save is unpacked and its checksum written again
+= 遊戲畫面：MRP、分數和戰機組合欄位。打包的存檔會被解開，校驗和重新寫入
+
+Game screen: clover tickets, spins and run counts. The save's XOR encryption is removed and put back on save
+= 遊戲畫面：幸運草票券、旋轉次數和遊玩次數。移除存檔的 XOR 加密，儲存時重新加上
+
+Game screen: coins, gems, level, experience and forge materials
+= 遊戲畫面：金幣、寶石、等級、經驗和鍛造材料
+
+Game screen: data points and each corporation's level and reputation
+= 遊戲畫面：資料點以及各公司的等級和聲望
+
+Game screen: gems, difficulty, items, level stars and hero experience
+= 遊戲畫面：寶石、難度、道具、關卡星數和英雄經驗
+
+Game screen: health, energy and resource of the run
+= 遊戲畫面：本輪的生命、能量和資源
+
+Game screen: keys, account level and the record of each difficulty
+= 遊戲畫面：鑰匙、帳號等級和各難度的戰績
+
+Game screen: level and currencies
+= 遊戲畫面：等級和貨幣
+
+Game screen: level, experience and upgrade fragments
+= 遊戲畫面：等級、經驗和強化碎片
+
+Game screen: money, needs, health, skills and item stacks
+= 遊戲畫面：金錢、需求、生命、技能和物品數量
+
+Game screen: scrolls and rank points
+= 遊戲畫面：卷軸和段位點數
+
+Game screen: the high scores and wins of the minigames
+= 遊戲畫面：小遊戲最高分和勝場
+
+Game screen: the money in your wallet
+= 遊戲畫面：錢包裡的錢
+
+Game screen: the rank of each level
+= 遊戲畫面：各關卡的評級
+
+Game screen: time money and the saved gold
+= 遊戲畫面：時間貨幣和保存的金幣
+
+Game screen: totals and records across your runs
+= 遊戲畫面：所有遊玩的累計資料和紀錄
+
+Game screen: tries on the first worlds
+= 遊戲畫面：前幾個世界的嘗試次數
+
+Game screen: your coins
+= 遊戲畫面：你的硬幣
+
+(open the file with the file browser)
+= （請用檔案瀏覽器開啟該檔案）
+
+RhythmWeightlifter
+= RhythmWeightlifter
+
+OrientalDubstep
+= OrientalDubstep
+
+IntimateH
+= IntimateH
+
+GongXi
+= GongXi
+
+Unreachable
+= Unreachable
+
+Pomeranian
+= Pomeranian
+
+SongOfTheSeaH
+= SongOfTheSeaH
+
+BeansHopper
+= BeansHopper
+
+MeetAndTweet
+= MeetAndTweet
+
+Lounge
+= Lounge
+
+ClassyH
+= ClassyH
+
+DistantDuet
+= DistantDuet
+
+DistantDuetH
+= DistantDuetH
+
+Lesmis
+= Lesmis
+
+BlackestLuxuryCar
+= BlackestLuxuryCar
+
+Heldbeats
+= Heldbeats
+
+Unbeatable
+= Unbeatable
+
+Invisible
+= Invisible
+
+InvisibleH
+= InvisibleH
+
+Steinway
+= Steinway
+
+KnowYou
+= KnowYou
+
+Murmurs
+= Murmurs
+
+SparkLine
+= SparkLine
+
+InsomniacHard
+= InsomniacHard
+
+LuckyBreak
+= LuckyBreak
+
+Freezeshot
+= Freezeshot
+
+VividStasis
+= VividStasis
+
+FreezeshotH
+= FreezeshotH
+
+AthleteTherapy
+= AthleteTherapy
+
+StevensonsTango
+= StevensonsTango
+
+AthleteFinale
+= AthleteFinale
+
+HaileyDuet
+= HaileyDuet
+
+Beatblock
+= Beatblock
+
+EdegaRave
+= EdegaRave
+
+PaigesReckoning
+= PaigesReckoning
+
+Blurred
+= Blurred
+
+Bitterness
+= Bitterness
+
 Save1.sav to Save3.sav and AutoSave.sav from the game's SaveGames folder. Gold, health, courage, level and experience. Close the game first.
 = 遊戲 SaveGames 資料夾中的 Save1.sav 至 Save3.sav 與 AutoSave.sav。金幣、生命值、勇氣、等級和經驗。請先關閉遊戲。
 
@@ -70431,9 +70871,6 @@ Game screen: gold, health, courage, level and experience
 Game screen: money, element release points, mercenary rank points and item counts
 = 遊戲畫面：金錢、元素釋放點數、傭兵等級點數和物品數量
 
-Game screen: gold
-= 遊戲畫面：金幣
-
 Game screen: the experience and missions won of every trooper
 = 遊戲畫面：每名隊員的經驗和勝利任務數
 
@@ -70445,9 +70882,6 @@ Game screen: currency earned and spent, and slime tokens
 
 Game screen: money and the levels of the active party
 = 遊戲畫面：金錢和出戰隊伍的等級
-
-Game screen: money
-= 遊戲畫面：金錢
 
 Game screen: health, food, level, experience and skill points
 = 遊戲畫面：生命值、食物、等級、經驗和技能點
