@@ -1,0 +1,16 @@
+name = "Frontline Zed"
+tab = "Army"
+accent = [110, 130, 90]
+markers = ["/survivorIDs", "/unlockedWeaponIDs", "/grenadeCount"]
+subtitle = "SaveData.sav. Close the game first."
+tiles = [
+    ["Grenades", "/grenadeCount"],
+    ["Area", "/currentArea"],
+]
+
+[[sections]]
+title = "Army"
+rows = [
+    ["Grenades", "/grenadeCount"],
+    ["Area", "/currentArea"],
+]
