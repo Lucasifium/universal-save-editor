@@ -70257,9 +70257,6 @@ Purple loot
 Mana upgrades
 = Améliorations de mana
 
-Extra skill points
-= Points de compétence bonus
-
 MRP
 = MRP
 
@@ -70269,9 +70266,6 @@ Total MRP
 Drinks
 = Boissons
 
-Production points
-= Points de production
-
 Toilet paper
 = Papier toilette
 
@@ -70279,46 +70273,43 @@ Premium coins
 = Pièces premium
 
 Game screen: money and total money
-= Écran du jeu : argent et argent total
+= Écran de jeu : argent et argent total
 
 Game screen: coins, health and drinks
-= Écran du jeu : pièces, santé et boissons
+= Écran de jeu : pièces, santé et boissons
 
 Game screen: renown and the admiral's level
-= Écran du jeu : renommée et niveau de l'amiral
+= Écran de jeu : renommée et niveau de l'amiral
 
 Game screen: money and upgrade points
-= Écran du jeu : argent et points d'amélioration
+= Écran de jeu : argent et points d'amélioration
 
 Game screen: yarn
-= Écran du jeu : pelotes
-
-Game screen: experience and skill points of the party
-= Écran du jeu : expérience et points de compétence du groupe
+= Écran de jeu : pelotes
 
 Game screen: how many of each item you carry
-= Écran du jeu : la quantité de chaque objet transporté
+= Écran de jeu : la quantité de chaque objet transporté
 
 Game screen: coins and keys
-= Écran du jeu : pièces et clés
+= Écran de jeu : pièces et clés
 
 Game screen: health and loot
-= Écran du jeu : santé et butin
+= Écran de jeu : santé et butin
 
 Game screen: money, bait and items
-= Écran du jeu : argent, appâts et objets
+= Écran de jeu : argent, appâts et objets
 
 Game screen: money and favor
-= Écran du jeu : argent et faveur
-
-Game screen: gold, energy and tickets
-= Écran du jeu : or, énergie et tickets
+= Écran de jeu : argent et faveur
 
 Game screen: resources and the crew's experience
-= Écran du jeu : ressources et expérience de l'équipage
+= Écran de jeu : ressources et expérience de l'équipage
 
 Game screen: money and staff stats
-= Écran du jeu : argent et statistiques des employés
+= Écran de jeu : argent et statistiques des employés
 
 Game screen: money and items
-= Écran du jeu : argent et objets
+= Écran de jeu : argent et objets
+
+Game screen: toilet paper and premium coins
+= Écran de jeu : papier toilette et pièces premium

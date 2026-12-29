@@ -70257,9 +70257,6 @@ Purple loot
 Mana upgrades
 = Mana yükseltmeleri
 
-Extra skill points
-= Ek yetenek puanı
-
 MRP
 = MRP
 
@@ -70268,9 +70265,6 @@ Total MRP
 
 Drinks
 = İçecekler
-
-Production points
-= Üretim puanı
 
 Toilet paper
 = Tuvalet kağıdı
@@ -70293,9 +70287,6 @@ Game screen: money and upgrade points
 Game screen: yarn
 = Oyun ekranı: yumak
 
-Game screen: experience and skill points of the party
-= Oyun ekranı: grubun deneyimi ve yetenek puanları
-
 Game screen: how many of each item you carry
 = Oyun ekranı: taşıdığın her eşyanın sayısı
 
@@ -70311,9 +70302,6 @@ Game screen: money, bait and items
 Game screen: money and favor
 = Oyun ekranı: para ve itibar
 
-Game screen: gold, energy and tickets
-= Oyun ekranı: altın, enerji ve biletler
-
 Game screen: resources and the crew's experience
 = Oyun ekranı: kaynaklar ve mürettebat deneyimi
 
@@ -70322,3 +70310,6 @@ Game screen: money and staff stats
 
 Game screen: money and items
 = Oyun ekranı: para ve eşyalar
+
+Game screen: toilet paper and premium coins
+= Oyun ekranı: tuvalet kağıdı ve premium para

@@ -70226,9 +70226,6 @@ Purple loot
 Mana upgrades
 = 마나 강화
 
-Extra skill points
-= 추가 기술 점수
-
 MRP
 = MRP
 
@@ -70237,9 +70234,6 @@ Total MRP
 
 Drinks
 = 음료
-
-Production points
-= 생산 점수
 
 Toilet paper
 = 화장지
@@ -70262,9 +70256,6 @@ Game screen: money and upgrade points
 Game screen: yarn
 = 게임 화면: 털실
 
-Game screen: experience and skill points of the party
-= 게임 화면: 파티의 경험치와 기술 점수
-
 Game screen: how many of each item you carry
 = 게임 화면: 소지한 아이템별 개수
 
@@ -70280,9 +70271,6 @@ Game screen: money, bait and items
 Game screen: money and favor
 = 게임 화면: 돈과 호의
 
-Game screen: gold, energy and tickets
-= 게임 화면: 골드, 에너지, 티켓
-
 Game screen: resources and the crew's experience
 = 게임 화면: 자원과 승무원 경험치
 
@@ -70291,3 +70279,6 @@ Game screen: money and staff stats
 
 Game screen: money and items
 = 게임 화면: 돈과 아이템
+
+Game screen: toilet paper and premium coins
+= 게임 화면: 화장지와 프리미엄 코인

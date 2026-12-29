@@ -70260,9 +70260,6 @@ Purple loot
 Mana upgrades
 = Mana-Verbesserungen
 
-Extra skill points
-= Zusätzliche Talentpunkte
-
 MRP
 = MRP
 
@@ -70272,9 +70269,6 @@ Total MRP
 Drinks
 = Getränke
 
-Production points
-= Produktionspunkte
-
 Toilet paper
 = Toilettenpapier
 
@@ -70282,46 +70276,43 @@ Premium coins
 = Premiummünzen
 
 Game screen: money and total money
-= Spielbildschirm: Geld und insgesamt verdientes Geld
+= Spielansicht: Geld und insgesamt verdientes Geld
 
 Game screen: coins, health and drinks
-= Spielbildschirm: Münzen, Gesundheit und Getränke
+= Spielansicht: Münzen, Gesundheit und Getränke
 
 Game screen: renown and the admiral's level
-= Spielbildschirm: Ansehen und die Stufe des Admirals
+= Spielansicht: Ansehen und die Stufe des Admirals
 
 Game screen: money and upgrade points
-= Spielbildschirm: Geld und Verbesserungspunkte
+= Spielansicht: Geld und Verbesserungspunkte
 
 Game screen: yarn
-= Spielbildschirm: Wolle
-
-Game screen: experience and skill points of the party
-= Spielbildschirm: Erfahrung und Talentpunkte der Gruppe
+= Spielansicht: Wolle
 
 Game screen: how many of each item you carry
-= Spielbildschirm: die Anzahl jedes getragenen Gegenstands
+= Spielansicht: die Anzahl jedes getragenen Gegenstands
 
 Game screen: coins and keys
-= Spielbildschirm: Münzen und Schlüssel
+= Spielansicht: Münzen und Schlüssel
 
 Game screen: health and loot
-= Spielbildschirm: Gesundheit und Beute
+= Spielansicht: Gesundheit und Beute
 
 Game screen: money, bait and items
-= Spielbildschirm: Geld, Köder und Gegenstände
+= Spielansicht: Geld, Köder und Gegenstände
 
 Game screen: money and favor
-= Spielbildschirm: Geld und Gunst
-
-Game screen: gold, energy and tickets
-= Spielbildschirm: Gold, Energie und Tickets
+= Spielansicht: Geld und Gunst
 
 Game screen: resources and the crew's experience
-= Spielbildschirm: Rohstoffe und die Erfahrung der Crew
+= Spielansicht: Rohstoffe und die Erfahrung der Crew
 
 Game screen: money and staff stats
-= Spielbildschirm: Geld und Werte der Angestellten
+= Spielansicht: Geld und Werte der Angestellten
 
 Game screen: money and items
-= Spielbildschirm: Geld und Gegenstände
+= Spielansicht: Geld und Gegenstände
+
+Game screen: toilet paper and premium coins
+= Spielansicht: Toilettenpapier und Premiummünzen

@@ -70258,9 +70258,6 @@ Purple loot
 Mana upgrades
 = Mejoras de maná
 
-Extra skill points
-= Puntos de habilidad extra
-
 MRP
 = MRP
 
@@ -70269,9 +70266,6 @@ Total MRP
 
 Drinks
 = Bebidas
-
-Production points
-= Puntos de producción
 
 Toilet paper
 = Papel higiénico
@@ -70294,9 +70288,6 @@ Game screen: money and upgrade points
 Game screen: yarn
 = Pantalla del juego: ovillos
 
-Game screen: experience and skill points of the party
-= Pantalla del juego: experiencia y puntos de habilidad del grupo
-
 Game screen: how many of each item you carry
 = Pantalla del juego: cuántas unidades llevas de cada objeto
 
@@ -70312,9 +70303,6 @@ Game screen: money, bait and items
 Game screen: money and favor
 = Pantalla del juego: dinero y favor
 
-Game screen: gold, energy and tickets
-= Pantalla del juego: oro, energía y boletos
-
 Game screen: resources and the crew's experience
 = Pantalla del juego: recursos y experiencia de la tripulación
 
@@ -70323,3 +70311,6 @@ Game screen: money and staff stats
 
 Game screen: money and items
 = Pantalla del juego: dinero y objetos
+
+Game screen: toilet paper and premium coins
+= Pantalla del juego: papel higiénico y monedas premium

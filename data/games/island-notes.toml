@@ -8,6 +8,6 @@ tiles = [
 
 [[tables]]
 title = "Items"
-path = "/wupinjihe/*/"
+path = "/wupinjihe/0"
 name = ["/mingcheng"]
 cols = [["Count", "/yiduidie"]]

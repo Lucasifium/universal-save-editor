@@ -70254,9 +70254,6 @@ Purple loot
 Mana upgrades
 = 法力升級
 
-Extra skill points
-= 額外技能點
-
 MRP
 = MRP
 
@@ -70265,9 +70262,6 @@ Total MRP
 
 Drinks
 = 飲品
-
-Production points
-= 生產點數
 
 Toilet paper
 = 衛生紙
@@ -70290,9 +70284,6 @@ Game screen: money and upgrade points
 Game screen: yarn
 = 遊戲畫面：毛線
 
-Game screen: experience and skill points of the party
-= 遊戲畫面：隊伍的經驗和技能點
-
 Game screen: how many of each item you carry
 = 遊戲畫面：攜帶的每種物品數量
 
@@ -70308,9 +70299,6 @@ Game screen: money, bait and items
 Game screen: money and favor
 = 遊戲畫面：金錢和人情
 
-Game screen: gold, energy and tickets
-= 遊戲畫面：黃金、能量和票券
-
 Game screen: resources and the crew's experience
 = 遊戲畫面：資源和船員經驗
 
@@ -70319,3 +70307,6 @@ Game screen: money and staff stats
 
 Game screen: money and items
 = 遊戲畫面：金錢和物品
+
+Game screen: toilet paper and premium coins
+= 遊戲畫面：衛生紙和高級貨幣

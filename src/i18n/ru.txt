@@ -70256,9 +70256,6 @@ Purple loot
 Mana upgrades
 = Улучшения маны
 
-Extra skill points
-= Дополнительные очки навыков
-
 MRP
 = MRP
 
@@ -70267,9 +70264,6 @@ Total MRP
 
 Drinks
 = Напитки
-
-Production points
-= Очки производства
 
 Toilet paper
 = Туалетная бумага
@@ -70292,9 +70286,6 @@ Game screen: money and upgrade points
 Game screen: yarn
 = Экран игры: пряжа
 
-Game screen: experience and skill points of the party
-= Экран игры: опыт и очки навыков отряда
-
 Game screen: how many of each item you carry
 = Экран игры: количество каждого предмета в инвентаре
 
@@ -70310,9 +70301,6 @@ Game screen: money, bait and items
 Game screen: money and favor
 = Экран игры: деньги и расположение
 
-Game screen: gold, energy and tickets
-= Экран игры: золото, энергия и билеты
-
 Game screen: resources and the crew's experience
 = Экран игры: ресурсы и опыт команды
 
@@ -70321,3 +70309,6 @@ Game screen: money and staff stats
 
 Game screen: money and items
 = Экран игры: деньги и предметы
+
+Game screen: toilet paper and premium coins
+= Экран игры: туалетная бумага и премиум-монеты
