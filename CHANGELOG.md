@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- New game: Devil Kings for the PlayStation 2 (levels, experience and weapons of the characters, items and unlocks; Sengoku Basara saves too).
+- New game: Genji: Dawn of the Samurai for the PlayStation 2 (money, essence, experience and item counts).
+- New game: Global Defence Force for the PlayStation 2 (armor, cleared missions and weapons; Chikyuu Boueigun 2 saves too).
+- New game: Dungeon Master for the Amiga and Atari ST (health, food, statistics and skills of the champions).
 - New screen: Super Paper Mario for the Wii (level, coins, items, Catch Cards, recipes and treasure maps).
 - New screen: Guitar Hero III: Legends of Rock for the PlayStation 2 (bonus songs).
 - New screen: Metal Gear Solid 2 and Metal Gear Solid 3 for the PlayStation 2 (ammunition, items and statistics).
