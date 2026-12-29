@@ -79646,3 +79646,6 @@ Game screen: the artifacts you have found, with money and upgrade levels shown
 
 A GameCube save (.gci). You can change coins.
 = Una partida de GameCube (.gci). Se puede cambiar: monedas.
+
+Game screen: every Pokémon in the boxes: level, nature, held item, moves, friendship, IVs and EVs
+= Pantalla del juego: todos los Pokémon de las cajas: nivel, naturaleza, objeto equipado, movimientos, amistad, IV y EV

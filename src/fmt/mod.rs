@@ -2141,6 +2141,9 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if let Some(t) = pokemon3::parse_storage(d) {
+        return Some(t);
+    }
     if pokemon3::looks(d) {
         if let Ok(t) = pokemon3::parse(d) {
             return Some(t);

@@ -2548,7 +2548,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>GameCube</strong> (45)</summary>
+<summary><strong>GameCube</strong> (46)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2581,6 +2581,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Paper Mario: The Thousand-Year Door | *Slots* (GameCube `.gci` saves of the NTSC and PAL discs): coins, Shine Sprites, Star Pieces, Mario's level, Star Points, HP, FP, BP and Star Power. |
 | Pikmin | *Pikmin* (GameCube `.gci` saves): per slot the day and the leaf, bud and flower Pikmin of each color in the Onions. |
 | Pikmin 2 | *Pikmin* (GameCube `.gci` saves): per slot the Pokos, sprays and berries, leaf, bud and flower Pikmin of all five colors, and the ship's equipment. |
+| Pokémon Box Ruby & Sapphire | *Trainer* (GameCube `.gci` saves): every Pokémon in the 25 boxes: level, nature, held item, moves, friendship, IVs and EVs. |
 | Pokémon Colosseum | *Trainer* (GameCube `.gci` saves): money, Poké Coupons, the bag, and every Pokémon in the party and the PC: level, moves, held item, friendship, IVs, EVs and a Shadow Pokémon's heart gauge. |
 | Pokémon XD: Gale of Darkness | *Trainer* (GameCube `.gci` saves): money, Poké Coupons, the bag, Battle CDs, and every Pokémon in the party and the PC: level, moves, held item, friendship, IVs, EVs and a Shadow Pokémon's heart gauge. |
 | The Polar Express | *Coins*: coins and lives. |

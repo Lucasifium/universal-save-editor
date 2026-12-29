@@ -79614,3 +79614,6 @@ Game screen: the artifacts you have found, with money and upgrade levels shown
 
 A GameCube save (.gci). You can change coins.
 = 게임큐브 세이브(.gci). 바꿀 수 있는 값: 코인.
+
+Game screen: every Pokémon in the boxes: level, nature, held item, moves, friendship, IVs and EVs
+= 게임 화면: 박스의 모든 포켓몬: 레벨, 성격, 지닌 물건, 기술, 친밀도, 개체값, 노력치

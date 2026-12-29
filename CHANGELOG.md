@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- New game: Pokémon Box Ruby & Sapphire (GameCube): every Pokémon in the boxes.
 - New game: Donkey Konga (GameCube) (coins).
 - New game: The Polar Express (GameCube) (coins and lives).
 - New game: Beyond Good & Evil (GameCube) (units).

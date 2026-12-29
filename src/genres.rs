@@ -2199,6 +2199,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Fire Emblem: Path of Radiance (GameCube saves)", "strategy"),
     ("Luigi's Mansion (GameCube saves)", "action"),
     ("Paper Mario: The Thousand-Year Door (GameCube saves)", "rpg"),
+    ("Pokémon Box Ruby & Sapphire (GameCube saves)", "rpg"),
     ("Pokémon Colosseum (GameCube saves)", "rpg"),
     ("Pokémon XD: Gale of Darkness (GameCube saves)", "rpg"),
     ("Resident Evil Zero (GameCube saves)", "action"),

@@ -79645,3 +79645,6 @@ Game screen: the artifacts you have found, with money and upgrade levels shown
 
 A GameCube save (.gci). You can change coins.
 = Bir GameCube kaydı (.gci). Değiştirilebilenler: jetonlar.
+
+Game screen: every Pokémon in the boxes: level, nature, held item, moves, friendship, IVs and EVs
+= Oyun ekranı: kutulardaki her Pokémon: seviye, mizaç, taşıdığı eşya, hamleler, dostluk, IV'ler ve EV'ler
