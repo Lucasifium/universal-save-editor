@@ -1,0 +1,18 @@
+name = "Titanfall 2"
+tab = "Campaign"
+accent = [110, 160, 200]
+kind = "Titanfall 2 profile"
+markers = ["/Campaign/Missions unlocked"]
+subtitle = '''profile.cfg from Documents\Respawn\Titanfall2\profile. The campaign missions you can pick and the campaign difficulty. Close the game first.'''
+tiles = [["Missions unlocked", "/Campaign/Missions unlocked"]]
+
+[[sections]]
+title = "Campaign"
+rows = [
+    ["Missions unlocked", "/Campaign/Missions unlocked"],
+    ["Difficulty", "/Campaign/Difficulty"],
+]
+
+[[picks]]
+at = ["/Campaign/Difficulty"]
+names = [["0", "Easy"], ["1", "Regular"], ["2", "Hard"], ["3", "Master"]]

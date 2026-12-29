@@ -1,0 +1,606 @@
+1000	Mend Leaf
+1001	Mend Leaf +1
+1002	Mend Leaf +2
+1003	Mend Leaf +3
+1004	Mending Seed
+1005	Mending Seed +1
+1006	Mending Seed +2
+1007	Mending Seed +3
+1008	Mending Salve
+1009	Mending Salve +1
+1010	Mending Salve +2
+1011	Mending Essence
+1012	Magic Leaf
+1013	Magic Leaf +1
+1014	Magic Leaf +2
+1015	Magic Leaf +3
+1016	Magic Seed
+1017	Magic Seed +1
+1018	Magic Seed +2
+1019	Magic Seed +3
+1020	Magic Salve
+1021	Magic Salve +1
+1022	Magic Salve +2
+1023	Magic Essence
+1024	Fruit of the Adept
+1025	Fruit of the Adept +1
+1026	Fruit of the Sage
+1027	Fruit of the Sage +1
+1028	Fruit of the Seraph
+1029	Overripe Fruit
+1030	Zolia Draught
+1032	Zena Wine
+1033	Illumina Nectar
+1034	Gerun Powder
+1035	Feyrn Bolus
+1036	Maca Antidote
+1038	Jaarn's Poultice
+1039	Ishtar's Ambrosia
+1040	Ashmedai's Grog
+1041	Blessing Stone
+1042	Hallowing Stone
+1043	Areion Plume
+1044	Basin of Time
+1045	Spiritstone of the Stars
+1046	Faeriescale Powder
+1047	Crystallized Flame
+1048	Mercurial Phial
+1049	Jewel of the Avatar
+1050	Hair of the Unicorn
+1051	Philtre of Ashes
+1052	Black Lizard Powder
+1054	Dragon Steak
+1055	Braised Skewer
+1056	Steamed Mollusk
+1057	Minced Patty
+1058	Wyrm Gem
+1059	Dried Eyestem
+1060	Shoulder Shard
+1061	Salted Lobe
+1062	Bloodied Ventricle
+1063	Brand of the Sacrifice
+1064	Dynast-King's Mead
+1065	Echo Stone
+1066	Blackwing Leg
+1067	Rood Upright
+1068	Haunt's Tome
+1069	Darkscale Tome
+1070	Cursed Unicorn Blood
+1071	Skulldust Nostrum
+1072	Magedrain Gland
+1073	Shiftstone
+1074	Horn of the Savage
+1075	Coral Harp
+1076	Whirlwind Shot
+1077	Duststorm Shot
+1078	Thunder Shot
+1079	Torrent Shot
+1080	Conflagration Shot
+1081	Firnice Shot
+1082	Coruscate Shot
+1083	Murk Shot
+1084	Book of the Dead
+1085	Ring of the Dead
+1086	Ensanguined Rood
+1087	Seal of Rebirth
+1088	Void Orb
+1089	Gale Orb
+1090	Dust Orb
+1091	Storm Orb
+1092	Cataract Orb
+1093	Inferno Orb
+1094	Black Ice Orb
+1095	Radiant Orb
+1096	Gloom Orb
+1097	Elixir
+1098	Charm of Remission
+1099	Songstress's Score
+1101	Intelligence Card
+1102	Mind Card
+1106	Loyalty Card
+1107	Strength Card
+1110	Avoidance Card
+1112	Vitality Card
+1113	Luck Card
+1114	Resistance Card
+1117	Dexterity Card
+1118	Agility Card
+1123	Vibrant Whetstone
+1124	Attercop Web
+1125	Nightjar Bell
+1126	Tortoiseshell Pin
+1127	Fuse Ash
+1128	Crow Track
+1129	Short Kunai
+1131	Grappling Hook
+1132	Water Striders
+1133	Paper Doll
+1134	Horse Bit
+1135	Beaded Frogwax
+1136	Vermin Ichor
+1137	Fan of the Brave
+1138	Fan of the Merciful
+1139	Fan of Protection
+1140	Fan of the Mists
+1141	Fan of the Serpent
+1142	Fan of Depravity
+1143	Fan of Wasting
+1144	Fan of Charisma
+1145	Copper Oberyth
+1146	Bronze Oberyth
+1147	Silver Oberyth
+1148	Gold Oberyth
+1149	Platinum Oberyth
+1151	Deadshot
+1152	Deadshot II
+1153	Deadshot III
+1154	Deadshot IV
+1155	Tornado
+1156	Tornado II
+1157	Tornado III
+1158	Tornado IV
+1159	Sylphide
+1160	Sylphide II
+1161	Aeroflux
+1162	Aeroflux II
+1163	Instill Air
+1164	Aeroguard
+1165	Whirlwind
+1166	Guarding Gale
+1167	Balmy Breeze
+1168	Black Williwaw
+1169	Vulcan Lance
+1170	Vulcan Lance II
+1171	Vulcan Lance III
+1172	Vulcan Lance IV
+1173	Cragfall
+1174	Cragfall II
+1175	Cragfall III
+1176	Cragfall IV
+1177	Gnome
+1178	Gnome II
+1179	Earthquake
+1180	Earthquake II
+1181	Instill Earth
+1182	Petroguard
+1183	Protect
+1184	Blade Ward
+1185	Duststorm
+1186	Petrifog
+1187	Lightning Bow
+1188	Lightning Bow II
+1189	Lightning Bow III
+1190	Lightning Bow IV
+1191	Thunderflare
+1192	Thunderflare II
+1193	Thunderflare III
+1194	Thunderflare IV
+1195	Thunderbird
+1196	Thunderbird II
+1197	Thunderburst
+1198	Thunderburst II
+1199	Instill Lightning
+1200	Electriguard
+1201	Galvanize
+1202	Stormspark
+1203	Stunbomb
+1204	Stunslay
+1205	Aquablast
+1206	Aquablast II
+1207	Aquablast III
+1208	Aquablast IV
+1209	Acid Rain
+1210	Acid Rain II
+1211	Acid Rain III
+1212	Acid Rain IV
+1213	Undine
+1214	Undine II
+1215	Dread Vapor
+1216	Dread Vapor II
+1217	Instill Water
+1218	Aquaguard
+1219	Quench
+1220	Stagnate
+1221	Poison Mist
+1222	Sludgebind
+1223	Sparksphere
+1224	Sparksphere II
+1225	Sparksphere III
+1226	Sparksphere IV
+1227	Firestorm
+1228	Firestorm II
+1229	Firestorm III
+1230	Firestorm IV
+1231	Salamander
+1232	Salamander II
+1233	Supernova
+1234	Supernova II
+1235	Instill Fire
+1236	Pyroguard
+1237	Flame Fusion
+1238	Pyroclastic Flow
+1239	Misery
+1240	Brimstone
+1241	Iceblast
+1242	Iceblast II
+1243	Iceblast III
+1244	Iceblast IV
+1245	Avalanche
+1246	Avalanche II
+1247	Avalanche III
+1248	Avalanche IV
+1249	Wendigo
+1250	Wendigo II
+1251	Ice Requiem
+1252	Ice Requiem II
+1253	Instill Ice
+1254	Frostguard
+1255	Icy Focus
+1256	Indomitable Will
+1257	Numbing Cold
+1258	Freezing Gust
+1259	Spiritsurge
+1260	Spiritsurge II
+1261	Spiritsurge III
+1262	Spiritsurge IV
+1263	Judgement
+1264	Judgement II
+1265	Judgement III
+1266	Judgement IV
+1267	Wisplight
+1268	Wisplight II
+1269	Heavenly Judge
+1270	Heavenly Judge II
+1271	Exorcism
+1272	Exorcism II
+1273	Instill Light
+1274	Lightguard
+1275	Silent Light
+1276	Boon of Swiftness
+1277	Dispel
+1278	Awaken
+1279	Awaken II
+1280	Innervate
+1281	Singing Light
+1282	Awaken Stone
+1283	Liberate
+1284	Cleanse
+1285	Cleanse II
+1286	Unburden
+1287	Decurse
+1288	Hearten
+1289	Ease
+1290	Heal
+1291	Heal II
+1292	Heal III
+1293	Heal IV
+1294	Major Heal
+1295	Major Heal II
+1296	Major Heal III
+1297	Resurrect
+1298	Resurrect II
+1299	Word of Pain
+1300	Word of Pain II
+1301	Word of Pain III
+1302	Word of Pain IV
+1303	Meteor Strike
+1304	Meteor Strike II
+1305	Meteor Strike III
+1306	Meteor Strike IV
+1307	Hellhound
+1308	Hellhound II
+1309	Abyss
+1310	Abyss II
+1311	Drain Heart
+1312	Drain Mind
+1313	Drain Power
+1314	Instill Shadow
+1315	Shadow Guard
+1316	Spellcharge
+1317	Paradigm Shift
+1318	Torpor
+1319	Petriburst
+1320	Paralytic Wave
+1321	Poison Cloud
+1322	Deadly Poison
+1323	Sleep
+1324	Charm
+1325	Dominate
+1326	Shackle
+1327	Fixate
+1328	Gravity Flux
+1329	Deadscream
+1330	Dead Man's Ivy
+1331	Tempest
+1332	Tempest II
+1333	Gaia Strike
+1334	Gaia Strike II
+1335	Vortex
+1336	Vortex II
+1337	Deluge
+1338	Deluge II
+1339	Annihilation
+1340	Annihilation II
+1341	Iceover
+1342	Iceover II
+1343	Starfall
+1344	Starfall II
+1345	Diablo's Spite
+1346	Diablo's Spite II
+1347	Palace Guidebook
+1348	Detect
+1349	Springboard
+1350	Teleport
+1351	Palace Guidebook II
+1352	Gift of Restoration
+1353	Gift of Renewal
+1354	Nullify Strike
+1355	Negate Spell
+1356	Dodge Blades
+1357	Ballistics
+1358	Enlighten
+1359	Phantom Shell
+1360	Holy Shield
+1361	Sacrifice
+1363	Living Corpse
+1364	Banish
+1365	Curse
+1366	Curse II
+1367	Curse III
+1368	Tainted Love
+1371	Phantom Pain
+1372	Life Force
+1373	Putrify
+1374	Putrify II
+1375	Brainrot
+1376	Summon Darkness
+1377	Black Plume
+1378	Styx Shift
+1379	Wind Dervish
+1380	Wind Dervish II
+1381	Sand Spider
+1382	Sand Spider II
+1383	Chimaera
+1384	Chimaera II
+1385	Water Tiger
+1386	Water Tiger II
+1387	Fire Snake
+1388	Fire Snake II
+1389	Rime Raven
+1390	Rime Raven II
+1391	Shadowbind
+1392	Palace Guidebook III
+1393	Leaping Monkey
+1394	Waterstep
+1395	Decoy
+1396	Bridle
+1397	Benumb
+1398	Envenom
+1399	Lion Dance
+1400	Harvest Dance
+1401	Bellows Dance
+1402	Shriving Dance
+1403	Comely Dance
+1404	Bedeviling Dance
+1405	Envigorating Dance
+1406	Demonpetal Dance
+1407	Ardent Conga
+1408	Weakening Joropo
+1409	Taunting Mambo
+1410	Stirring Folclore
+1411	Somber Chacarera
+1412	Escalating Sanat
+1413	Poised Arabesque
+1414	Glass Pumpkin
+1415	Heaven's Fork
+1416	Warrior's Mark
+1417	Archer's Mark
+1418	Mage's Mark
+1419	Sibyl's Mark
+1420	Mage-Knight's Mark
+1421	Knight's Mark
+1422	Dreadknight's Mark
+1423	Berserker's Mark
+1424	Swordsman's Mark
+1425	Dragoon's Mark
+1426	Ninja's Mark
+1427	Bandit's Mark
+1428	Fusilier's Mark
+1429	Beastmaster's Mark
+1430	Magus's Mark
+1431	Necroprentice's Mark
+1432	Footsoldier's Mark
+1433	Juggernaut's Mark
+1434	Chief's Mark
+1435	Familiar's Mark
+1437	Windwyrm's Mark
+1438	Cragwyrm's Mark
+1439	Stormwyrm's Mark
+1440	Waterwyrm's Mark
+1441	Firewyrm's Mark
+1442	Icewyrm's Mark
+1443	Gleamwyrm's Mark
+1444	Gloomwyrm's Mark
+1445	Sandstone's Mark
+1446	Granite's Mark
+1447	Black Iron's Mark
+1448	Magesteel's Mark
+1449	Sovereign's Mark
+1450	Brave's Mark
+1451	Abuna's Mark
+1452	Heretic's Mark
+1453	Princess's Mark
+1454	Holy Knight's Mark
+1455	Star Seer's Mark
+1456	Peregrine's Mark
+1457	White Knight's Mark
+1458	Oracle's Mark
+1459	Wicce's Mark
+1460	Songstress's Mark
+1461	Hagiaknight's Mark
+1462	Pirate's Mark
+1463	Inferior Ore
+1464	Iron Sand
+1465	Copper Ore
+1466	Tin Ore
+1467	Graphite
+1468	Iron Ore
+1469	Silver Ore
+1470	Baldur Ore
+1471	Gold Ore
+1472	Platinum Ore
+1473	Saltpeter
+1474	Sulfur
+1475	Limestone
+1476	Skyiron
+1477	Gemstones
+1478	Krystallos Ore
+1479	Bronze Ingot
+1480	Iron Ingot
+1481	Silver Ingot
+1482	Baldur Ingot
+1483	Steel Ingot
+1484	Hagane Steel
+1485	Wootz Steel
+1486	Golden Ingot
+1487	Platinum Ingot
+1488	Fiery Gems
+1489	Verdant Gems
+1490	Regal Gems
+1491	White Gems
+1492	Black Gems
+1493	Air Krystallos
+1494	Earth Krystallos
+1495	Lightning Krystallos
+1496	Water Krystallos
+1497	Fire Krystallos
+1498	Ice Krystallos
+1499	Light Krystallos
+1500	Dark Krystallos
+1501	Toneriwood
+1502	Birnewood
+1503	Ananawood
+1504	Baobawood
+1505	Beasthide
+1506	Tannin
+1507	Leather
+1508	Parchment
+1509	Ink
+1510	Gold Leaf
+1511	Water
+1512	Log
+1513	Bundle of Herbs
+1514	Herbal Extract
+1515	Nightshade
+1516	Nightshade Extract
+1517	Fruit
+1518	Spirits
+1519	Hempen Thread
+1520	Woolen Thread
+1521	Cotton Thread
+1522	Silken Thread
+1523	Silver Thread
+1524	Golden Thread
+1525	Linen
+1526	Pincord
+1527	Flannel
+1528	Velvet
+1529	Satin
+1530	Blackpowder
+1531	Beast Horn
+1532	Beast Fang
+1533	Beast Claw
+1534	Wyrm Fang
+1535	Wyrm Claw
+1536	Wyrm Scale
+1537	Wyrm Horn
+1538	Wyrm Whisker
+1539	Wyrm Thighbone
+1540	Tooth & Claw
+1541	Unicorn Horn
+1542	Enchanted Feather
+1543	Ancient Wood
+1544	Ancient Bone
+1545	Orichalcum
+1546	Gorgon Head
+1547	Daedalus Pinion
+1548	Daedalus Rack
+1549	Melee Weapons I
+1550	Melee Weapons II
+1551	The Fist
+1552	Fist Enchiridion
+1553	The Blade
+1554	Dagger Enchiridion
+1555	Sword Enchiridion
+1556	2-H Sword Enchiridion
+1557	Axe, Spear & Hammer
+1558	Axe Enchiridion
+1559	Spear Enchiridion
+1560	Hammer Enchiridion
+1561	The Katana
+1562	Katana Enchiridion
+1563	2-H Katana Enchiridion
+1564	Cudgel & Whip
+1565	Cudgel Enchiridion
+1566	Whip Enchiridion
+1567	Transcription
+1568	Musical Instruments I
+1569	Musical Instruments II
+1570	Ranged Weapons I
+1571	Ranged Weapons II
+1572	Ways of the Gerges
+1573	The Bow
+1574	Bow Enchiridion
+1575	The Crossbow
+1576	Crossbow Enchiridion
+1577	The Fusil
+1578	Fusil Enchiridion
+1579	Thrown Weapons I
+1580	Thrown Weapons II
+1581	Smithing Armor I
+1582	Smithing Armor II
+1583	Armorcraft
+1584	Shieldcraft
+1585	Shield Enchiridion
+1586	Helm Enchiridion
+1587	Body Armor Enchiridion
+1588	Armguard Enchiridion
+1589	Legguard Enchiridion
+1590	Codex of Jewelry I
+1591	Codex of Jewelry II
+1592	Codex of Jewelry III
+1593	Codex of Jewelry IV
+1594	Codex of Ores
+1595	Codex of Gems
+1596	Codex of Timber
+1597	Codex of Textiles
+1598	On Medicine I
+1599	On Medicine II
+1600	Secrets of the Master
+1602	Ease II
+1604	Strength Charm
+1605	Vitality Charm
+1606	Dexterity Charm
+1607	Agility Charm
+1608	Avoidance Charm
+1609	Intelligence Charm
+1610	Mind Charm
+1611	Resistance Charm
+1612	Luck Charm
+1613	Air Charm
+1614	Earth Charm
+1615	Lightning Charm
+1616	Water Charm
+1617	Fire Charm
+1618	Ice Charm
+1619	Light Charm
+1620	Dark Charm
+1621	Experience Charm
+1622	Experience Charm II
+1623	Experience Charm III
+1624	Experience Charm IV
+1625	Experience Charm V
+1626	Level Up Charm
+1627	Grimoire Exorcisme
+1628	Max HP Charm
+1629	Max MP Charm

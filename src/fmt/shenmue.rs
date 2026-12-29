@@ -39,11 +39,12 @@ fn names(of: &str) -> Vec<&'static str> {
 }
 
 fn sum(d: &[u8]) -> [u8; 4] {
-    sum_of(&d[SUMMED])
+    1u32.wrapping_sub(super::crc32_msb(u32::MAX, &d[SUMMED])).to_le_bytes()
 }
 
-fn sum_of(slot: &[u8]) -> [u8; 4] {
-    1u32.wrapping_sub(super::crc32_msb(u32::MAX, slot)).to_le_bytes()
+/// Dreamcast: one less than the later release's.
+fn slot_sum(slot: &[u8]) -> [u8; 4] {
+    super::crc32_msb(u32::MAX, slot).wrapping_neg().to_le_bytes()
 }
 
 /// Dreamcast: where the slots in use start, each with its number and its checksum's place.
@@ -53,12 +54,12 @@ fn slots(d: &[u8]) -> Vec<(usize, usize, usize)> {
     }
     let place = |i: usize| (i + 1, SUMMED.start - SLOT_BACK + i * SLOT_BACK, SUM - SUM_BACK + i * SUM_BACK);
     // The year opens the line about a slot, and is 0 for one never saved to.
-    (0..4).map(place).filter(|(_, at, sum)| le16(d, sum - 0x20) != 0 && d[*sum..sum + 4] == sum_of(&d[*at..at + SLOT_BACK])).collect()
+    (0..4).map(place).filter(|(_, at, sum)| le16(d, sum - 0x20) != 0 && d[*sum..sum + 4] == slot_sum(&d[*at..at + SLOT_BACK])).collect()
 }
 
 fn fix_slots(d: &mut Vec<u8>, before: &[u8]) {
     for (_, at, sum) in slots(before) {
-        let b = sum_of(&d[at..at + SLOT_BACK]);
+        let b = slot_sum(&d[at..at + SLOT_BACK]);
         d[sum..sum + 4].copy_from_slice(&b);
     }
 }
@@ -160,7 +161,7 @@ mod tests {
         for (at, sum) in [(0x2000, 0x760), (0x5000, 0x7E0)] {
             (d[sum - 0x20], d[sum - 0x1F]) = (0xD1, 7);
             (d[at + 0x18], d[at + 0x82], d[at + 0x32], d[at + 0x5C]) = (77, 1, 40, 13);
-            let b = sum_of(&d[at..at + SLOT_BACK]);
+            let b = slot_sum(&d[at..at + SLOT_BACK]);
             d[sum..sum + 4].copy_from_slice(&b);
         }
         d

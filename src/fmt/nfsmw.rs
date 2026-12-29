@@ -57,7 +57,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 /// The header's CRC-32: highest bit first, started from the first four bytes.
-fn crc(d: &[u8]) -> u32 {
+pub(super) fn crc(d: &[u8]) -> u32 {
     let start = !u32::from_be_bytes(d[..4].try_into().unwrap());
     !d[4..].iter().fold(start, |crc, b| {
         // The byte that comes in takes the place of the one shifted out.

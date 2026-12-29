@@ -1,0 +1,17 @@
+name = "Romance of the Three Kingdoms XII"
+tab = "Officers"
+accent = [160, 70, 50]
+kind = "Romance of the Three Kingdoms XII officers"
+markers = ["/Officers"]
+subtitle = '''MakeData.s12 from the EDIT folder. The officers you made. Close the game first.'''
+
+[[tables]]
+title = "Officers"
+path = "/Officers"
+cols = [
+    ["Name", "/Name"],
+    ["Leadership", "/Leadership"],
+    ["War", "/War"],
+    ["Intelligence", "/Intelligence"],
+    ["Politics", "/Politics"],
+]

@@ -1,0 +1,20 @@
+name = "EverSiege: Untold Ages"
+tab = "Legacy"
+accent = [190, 90, 60]
+kind = "Unreal Engine save (CampaignSaveGame)"
+markers = ["/LegacySave/EssencePureShard", "/CampaignTerritoriesSave"]
+subtitle = '''Campaign.sav from the game's save folder. Glory and shards. Close the game first.'''
+tiles = [
+    ["Glory", "/LegacySave/CurrentGlory"],
+    ["Wargear shards", "/LegacySave/WargearPureShard"],
+    ["Essence shards", "/LegacySave/EssencePureShard"],
+]
+
+[[sections]]
+title = "Legacy"
+rows = [
+    ["Glory", "/LegacySave/CurrentGlory"],
+    ["Wargear shards", "/LegacySave/WargearPureShard"],
+    ["Essence shards", "/LegacySave/EssencePureShard"],
+    ["Total glory earned", "/LegacySave/TotalCumulatedGlory"],
+]
