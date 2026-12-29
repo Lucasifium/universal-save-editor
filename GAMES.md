@@ -2170,8 +2170,8 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Burnout Dominator | *Driver*: points and medals. |
 | Burnout Revenge | *Status*: the rank and how much of the game is finished. |
 | Crash Tag Team Racing | *Status*: coins and Power Crystals. |
-| Dark Cloud 2 | *Weapons*: gilda and level and stats of the equipped weapons. |
 | Dark Cloud | *Adventure*: gilda, HP and defense of the six characters, the bag, the storage and the stats of every weapon. |
+| Dark Cloud 2 | *Weapons*: gilda and level and stats of the equipped weapons. |
 | Dead or Alive 2 (PlayStation 2) | *General*: points, games played, play time and play counts, the unlocked characters and menus, each fighter's unlocked costumes and story completions, and the count of every collection item. USA, Europe and Japan. |
 | Dead to Rights | *Movies*: chapters, movies, and minigames. |
 | Def Jam Vendetta | *Fighters*: money, unlocked fighters, and stages. |
@@ -2341,14 +2341,16 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>GameCube</strong> (22)</summary>
+<summary><strong>GameCube</strong> (24)</summary>
 
 | Game | Screen |
 |---|---|
+| Dead to Rights | *Movies*: chapters, movies, and minigames. |
 | Fire Emblem: Path of Radiance | *Army* (GameCube `.gci` saves): each slot's funds, bonus experience and fixed level-ups, every character's level, experience, battle record, stat gains, weapon experience and equipment, and the convoy. |
 | James Bond 007: Agent Under Fire | *Agent*: for each used slot the current mission, every mission's high score and medal, and the gold and platinum rewards. PlayStation 2 saves open too. |
 | Luigi's Mansion | *Luigi* (GameCube `.gci` saves): per slot the treasures, medals, Mario's items, gallery, boos, portrait ghosts and every mansion room's flags, plus the options. |
 | Medal of Honor Frontline | *Movies*: movies. |
+| Mega Man X: Command Mission | *Zenny*: Zenny and Force Metal energy. |
 | Metroid Prime | *Samus*: health, missiles, power bombs and energy tanks, the beams, visors, suits and other equipment, the twelve artifacts and hard mode of each slot. |
 | Paper Mario: The Thousand-Year Door | *Slots* (GameCube `.gci` saves of the NTSC and PAL discs): coins, Shine Sprites, Star Pieces, Mario's level, Star Points, HP, FP, BP and Star Power. |
 | Pikmin 2 | *Pikmin* (GameCube `.gci` saves): per slot the Pokos, sprays and berries, leaf, bud and flower Pikmin of all five colors, and the ship's equipment. |
