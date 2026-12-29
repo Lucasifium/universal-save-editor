@@ -2358,19 +2358,20 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>PlayStation 4</strong> (1)</summary>
+<summary><strong>PlayStation 4</strong> (5)</summary>
 
 | Game | Screen |
 |---|---|
 | Bloodborne | *Hunter*: blood echoes, insight, level, the six attributes and the level of each weapon, which opens its gem slots at +1, +3 and +6. Consumables, hunter tools and materials can be added to your inventory and storage or changed. Health and stamina are shown only. Opens a decrypted PS4 save or a shadPS4 save. A save with an attribute above 99, or without its appearance block, doesn't open. Changing a save on a PlayStation Network profile you play online with can get the account banned. |
 | CRYSTAR | *Fighters*: essence, the level, experience and stats of all four fighters, materials and food. |
+| Diablo III | *Currencies*: gold, Blood Shards, crafting materials and Greater Rift Keystones, apart for normal, Hardcore and seasonal heroes. |
 | Doraemon Story of Seasons | *Farm*: money, stamina, the date, the things in the bag, and the affection and stress of your animals. |
 | Dragon Star Varnir | *Party*: gold, madness, every character's experience and Factor Points, the bonds, and the growth, fullness and madness of the little sisters. |
 
 </details>
 
 <details>
-<summary><strong>PS Vita</strong> (1)</summary>
+<summary><strong>PS Vita</strong> (2)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2505,7 +2506,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>Switch</strong> (73)</summary>
+<summary><strong>Switch</strong> (79)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2522,7 +2523,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Creature in the Well | *Engineer* (`CITW`): health, energy and core upgrades of every save slot. |
 | Croc's World 3 (Switch) | *Progress*: how many levels are finished in each half. |
 | Cruis'n Blast | *Garage*: cash and nitro of each player, the experience of every car, the cars you own and the keys found on each track. |
-| Darksiders II | *Hero*: gilt, health and wrath potions, and the points in every skill Death has learned, for every slot. |
+| Darksiders II: Deathinitive Edition | *Hero*: gilt, health and wrath potions, and the points in every skill Death has learned, for every slot. |
 | Demon's Tier+ (Switch) | *Hero*: dragon coins, keys, magic ropes and potions. |
 | Diablo III | *Currencies*: gold, Blood Shards, crafting materials and Greater Rift Keystones, apart for normal, Hardcore and seasonal heroes. |
 | Disgaea 1 Complete | *Characters*: each character's level, experience, current HP and SP, the eight stats and mana. |
@@ -2601,7 +2602,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>Game Boy</strong> (6)</summary>
+<summary><strong>Game Boy</strong> (7)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2683,7 +2684,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>3DS</strong> (14)</summary>
+<summary><strong>3DS</strong> (16)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2707,7 +2708,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>Dreamcast</strong> (4)</summary>
+<summary><strong>Dreamcast</strong> (5)</summary>
 
 | Game | Screen |
 |---|---|

@@ -93,7 +93,7 @@
 - New screen: Donkey Kong Land for the Game Boy (the open levels, the level you are on, the boulders cleared and the play time of every slot).
 - New screen: CRYSTAR for the PlayStation 4 (essence, the level, experience and stats of all four fighters, materials and food).
 - New screen: Diablo III for the Switch and PlayStation 4 (gold, Blood Shards, crafting materials and Greater Rift Keystones, apart for normal, Hardcore and seasonal heroes).
-- New screen: Darksiders II for the Switch (gilt, health and wrath potions, and the points in every skill Death has learned, for every slot).
+- New screen: Darksiders II: Deathinitive Edition for the Switch (gilt, health and wrath potions, and the points in every skill Death has learned, for every slot).
 - New screen: Disgaea 1 Complete for the Switch (each character's level, experience, current HP and SP, the eight stats and mana).
 - New screen: Digimon Story: Cyber Sleuth for the PS Vita (yen, party memory, the ABI, CAM and personality of the party's Digimon, and the items you own).
 - New screen: Cozy Grove for the Switch (coins, and how many of each thing the backpack and storage hold).

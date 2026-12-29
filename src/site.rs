@@ -70,7 +70,6 @@ fn search_name(name: &str) -> String {
     match n {
         "Terraria" if name.contains("worlds") => "Terraria world".into(),
         "Terraria" => "Terraria character".into(),
-        "Darksiders II" if name.ends_with("(Switch)") => "Darksiders II Switch".into(),
         // Remakes, told apart from the older game.
         "Secret of Mana" if name.ends_with("(2018)") => "Secret of Mana 2018".into(),
         "System Shock" if name.ends_with("(2023)") => "System Shock 2023".into(),

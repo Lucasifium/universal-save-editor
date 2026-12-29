@@ -2082,7 +2082,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Cozy Grove (Switch)", "simulation"),
     ("Digimon Story: Cyber Sleuth (PS Vita)", "rpg"),
     ("Disgaea 1 Complete (Switch)", "strategy"),
-    ("Darksiders II (Switch)", "action"),
+    ("Darksiders II: Deathinitive Edition (Switch)", "action"),
     ("Diablo III (Switch and PS4, decrypted saves)", "rpg"),
     ("CRYSTAR (PS4, decrypted saves)", "rpg"),
     ("Donkey Kong Land (Game Boy, emulator saves)", "action"),
