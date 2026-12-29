@@ -72621,3 +72621,105 @@ Ima
 
 Gold nuggets collected
 = Собрано самородков
+
+Story_Slot files from %LOCALAPPDATA%\BloodstainedRotN\Saved\SaveGames. Money, health and magic, shards, and everything in the bag. Close the game first.
+= Файлы Story_Slot из %LOCALAPPDATA%\BloodstainedRotN\Saved\SaveGames. Деньги, здоровье и магия, осколки и всё, что лежит в сумке. Сначала закройте игру.
+
+Extra max HP
+= Доп. макс. ОЗ
+
+Extra max MP
+= Доп. макс. ОМ
+
+Extra max bullets
+= Доп. макс. пуль
+
+SaveProfile0.save from %USERPROFILE%\AppData\LocalLow\Nosebleed Interactive\Vampire Crawlers\Save. Coins, power-ups, characters and the gem slots of every card. Close the game first.
+= SaveProfile0.save из %USERPROFILE%\AppData\LocalLow\Nosebleed Interactive\Vampire Crawlers\Save. Монеты, усиления, персонажи и гнёзда для камней каждой карты. Сначала закройте игру.
+
+cargo0.png and cargo1.png from SIGNALIS_Data\save\<profile> in the game folder. Health, supplies and ammunition, and the rounds in each weapon. The game keeps the save in the colors of the picture. Close the game first.
+= cargo0.png и cargo1.png из SIGNALIS_Data\save\<profile> в папке игры. Здоровье, припасы и боеприпасы, а также патроны в каждом оружии. Игра хранит сохранение в цветах картинки. Сначала закройте игру.
+
+Data.sav from the slot folders in %LOCALAPPDATA%\Hk_project\Saved\SaveGames. The cat's badges and B-12's memories. Close the game first.
+= Data.sav из папок слотов в %LOCALAPPDATA%\Hk_project\Saved\SaveGames. Значки кота и воспоминания B-12. Сначала закройте игру.
+
+tabssave.tabsprogress from %USERPROFILE%\AppData\LocalLow\Landfall Games\Totally Accurate Battle Simulator\Saved. The secret and legacy units you have unlocked. Close the game first.
+= tabssave.tabsprogress из %USERPROFILE%\AppData\LocalLow\Landfall Games\Totally Accurate Battle Simulator\Saved. Открытые секретные и классические юниты. Сначала закройте игру.
+
+saveData.uch from %USERPROFILE%\AppData\LocalLow\Clever Endeavour Games\Ultimate Chicken Horse. The unlocked characters and levels, by their number, and your statistics. Close the game first.
+= saveData.uch из %USERPROFILE%\AppData\LocalLow\Clever Endeavour Games\Ultimate Chicken Horse. Открытые персонажи и уровни по номерам и ваша статистика. Сначала закройте игру.
+
+Online games
+= Игры по сети
+
+Player1.json from Documents\My Games\over the hill\Saves. How far each vehicle has driven, and the areas, by their number. Close the game first.
+= Player1.json из Documents\My Games\over the hill\Saves. Сколько проехала каждая машина, и области по номерам. Сначала закройте игру.
+
+Meters driven
+= Пройдено метров
+
+Vehicle {0}
+= Машина {0}
+
+Area {0}
+= Область {0}
+
+How many of each thing Miriam has. Worn gear can't go below one. Books and key items can only be looked at.
+= Сколько каждого предмета у Мириам. Надетого снаряжения не может быть меньше одного. Книги и ключевые предметы можно только смотреть.
+
+Set a count and save; the thing joins the bag. Only what you don't have yet is listed. Key items and books are left out.
+= Задайте количество и сохраните: предмет попадёт в сумку. В списке только то, чего у вас ещё нет. Ключевые предметы и книги не включены.
+
+Each one stops at its highest level in the game.
+= Каждое останавливается на своём высшем уровне в игре.
+
+Unlock all characters
+= Открыть всех персонажей
+
+For a weapon, the number is the rounds loaded in it. Only things that are already in the bag can be changed there; the storage takes any of them.
+= Для оружия число означает заряженные патроны. В сумке можно изменить только то, что там уже есть; хранилище принимает всё.
+
+Tick a badge or memory and save; it counts as found from then on. Memories can be ticked once you have found your first one. The five that belong to the story are left out.
+= Отметьте значок или воспоминание и сохраните: с этого момента оно считается найденным. Воспоминания можно отмечать, когда найдено первое. Пять сюжетных не включены.
+
+Tick a unit and save; it is unlocked from then on. Unlocked units stay ticked.
+= Отметьте юнита и сохраните: с этого момента он открыт. Открытые юниты остаются отмеченными.
+
+Scarves
+= Шарфы
+
+Secret units
+= Секретные юниты
+
+Legacy units
+= Классические юниты
+
+Carried weapons
+= Оружие при себе
+
+Gem slots
+= Гнёзда для камней
+
+Other values
+= Другие значения
+
+Game screen: coins, experience, health, magic and bullets, the rank and grade of every shard, how many of each item is in the bag, and weapons, armor, food and materials to add
+= Экран игры: монеты, опыт, здоровье, магия и пули, ранг и степень каждого осколка, количество каждого предмета в сумке, а также оружие, броня, еда и материалы, которые можно добавить
+
+Game screen: how far each vehicle has driven, and the areas with their time of day
+= Экран игры: сколько проехала каждая машина, и области с их временем суток
+
+Game screen: health, the supplies and ammunition in the bag and in storage, and the rounds in each weapon. The save is read from the colors of the picture it is kept in
+= Экран игры: здоровье, припасы и боеприпасы в сумке и хранилище, а также патроны в каждом оружии. Сохранение читается из цветов картинки, в которой оно лежит
+
+Game screen: the badges and memories you have found, with the ones still missing to tick
+= Экран игры: найденные значки и воспоминания, недостающие можно отметить
+
+Game screen: every secret and legacy unit, with the locked ones to tick
+= Экран игры: все секретные и классические юниты, закрытые можно отметить
+
+Game screen: the characters and levels you have unlocked, by their number, and your statistics
+= Экран игры: открытые персонажи и уровни по номерам и ваша статистика
+
+Game screen: coins, the level of every power-up, characters to unlock and the gem slots of every card. The checksum is updated when you save
+= Экран игры: монеты, уровень каждого усиления, персонажи, которых можно открыть, и гнёзда для камней каждой карты. Контрольная сумма обновляется при сохранении

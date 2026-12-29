@@ -127,3 +127,51 @@ impl Additions for Locked {
         want == got
     }
 }
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use serde_json::json;
+
+    fn text(s: &str) -> Vec<u8> {
+        [&[s.len() as u8][..], s.as_bytes()].concat()
+    }
+
+    /// A made-up file with one unit and `free` empty places behind it.
+    fn save(free: u8) -> Vec<u8> {
+        let mut d = vec![0];
+        d.extend([1i32, -1, 1, 0].map(i32::to_le_bytes).concat());
+        d.extend([&[12][..], &2i32.to_le_bytes(), &text("Assembly-CSharp")].concat());
+        // The root: one member of a system class type.
+        d.extend([&[5][..], &1i32.to_le_bytes(), &text("Landfall.TABS.Save.TABSSave"), &1i32.to_le_bytes(), &text(LIST), &[3], &text("System.Collections.Generic.List`1[[System.String]]"), &2i32.to_le_bytes(), &[9], &3i32.to_le_bytes()].concat());
+        d.extend([&[4][..], &3i32.to_le_bytes(), &text("System.Collections.Generic.List`1[[System.String]]"), &3i32.to_le_bytes(), &text("_items"), &text("_size"), &text("_version"), &[6, 0, 0, 8, 8, 9], &4i32.to_le_bytes(), &1i32.to_le_bytes(), &1i32.to_le_bytes()].concat());
+        d.extend([&[17][..], &4i32.to_le_bytes(), &(1 + i32::from(free)).to_le_bytes(), &[6], &5i32.to_le_bytes(), &text("SECRET_VLAD")].concat());
+        match free {
+            0 => {}
+            1 => d.push(10),
+            n => d.extend([13, n]),
+        }
+        d.push(11);
+        d
+    }
+
+    #[test]
+    fn units_are_unlocked() {
+        for free in [0, 1, 2, 3] {
+            let d = save(free);
+            let mut t = offer(nrbf::parse(&d).unwrap());
+            assert_eq!(t.to_bytes().unwrap(), d);
+            assert_eq!(t.view[VIEW]["Secret units"]["Vlad"], true);
+            t.set("/Units/Secret units/Ullr", json!(true)).unwrap();
+            t.set("/Units/Legacy units/Tank", json!(true)).unwrap();
+            let back = offer(nrbf::parse(&t.to_bytes().unwrap()).unwrap());
+            assert_eq!(back.view[LIST], json!(["SECRET_VLAD", "SECRET_ULLR", "SECRET_TANK"]));
+            assert_eq!(back.view[VIEW], t.view[VIEW]);
+        }
+    }
+
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("tabssave.tabsprogress", &save(1), 200);
+    }
+}

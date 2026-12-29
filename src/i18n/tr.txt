@@ -72622,3 +72622,105 @@ Ima
 
 Gold nuggets collected
 = Toplanan altın külçeleri
+
+Story_Slot files from %LOCALAPPDATA%\BloodstainedRotN\Saved\SaveGames. Money, health and magic, shards, and everything in the bag. Close the game first.
+= %LOCALAPPDATA%\BloodstainedRotN\Saved\SaveGames içindeki Story_Slot dosyaları. Para, sağlık ve büyü, parçalar ve çantadaki her şey. Önce oyunu kapat.
+
+Extra max HP
+= Ek azami CP
+
+Extra max MP
+= Ek azami BP
+
+Extra max bullets
+= Ek azami mermi
+
+SaveProfile0.save from %USERPROFILE%\AppData\LocalLow\Nosebleed Interactive\Vampire Crawlers\Save. Coins, power-ups, characters and the gem slots of every card. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Nosebleed Interactive\Vampire Crawlers\Save içindeki SaveProfile0.save. Altınlar, güçlendirmeler, karakterler ve her kartın mücevher yuvaları. Önce oyunu kapat.
+
+cargo0.png and cargo1.png from SIGNALIS_Data\save\<profile> in the game folder. Health, supplies and ammunition, and the rounds in each weapon. The game keeps the save in the colors of the picture. Close the game first.
+= Oyun klasöründeki SIGNALIS_Data\save\<profile> içinden cargo0.png ve cargo1.png. Sağlık, malzemeler ve cephane ile her silahtaki mermiler. Oyun kaydı resmin renklerinde tutar. Önce oyunu kapat.
+
+Data.sav from the slot folders in %LOCALAPPDATA%\Hk_project\Saved\SaveGames. The cat's badges and B-12's memories. Close the game first.
+= %LOCALAPPDATA%\Hk_project\Saved\SaveGames içindeki yuva klasörlerinden Data.sav. Kedinin rozetleri ve B-12'nin anıları. Önce oyunu kapat.
+
+tabssave.tabsprogress from %USERPROFILE%\AppData\LocalLow\Landfall Games\Totally Accurate Battle Simulator\Saved. The secret and legacy units you have unlocked. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Landfall Games\Totally Accurate Battle Simulator\Saved içindeki tabssave.tabsprogress. Açtığın gizli ve klasik birimler. Önce oyunu kapat.
+
+saveData.uch from %USERPROFILE%\AppData\LocalLow\Clever Endeavour Games\Ultimate Chicken Horse. The unlocked characters and levels, by their number, and your statistics. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Clever Endeavour Games\Ultimate Chicken Horse içindeki saveData.uch. Numaralarına göre açılan karakterler ve bölümler ile istatistiklerin. Önce oyunu kapat.
+
+Online games
+= Çevrimiçi oyunlar
+
+Player1.json from Documents\My Games\over the hill\Saves. How far each vehicle has driven, and the areas, by their number. Close the game first.
+= Documents\My Games\over the hill\Saves içindeki Player1.json. Her aracın ne kadar yol yaptığı ve numaralarına göre bölgeler. Önce oyunu kapat.
+
+Meters driven
+= Gidilen metre
+
+Vehicle {0}
+= Araç {0}
+
+Area {0}
+= Bölge {0}
+
+How many of each thing Miriam has. Worn gear can't go below one. Books and key items can only be looked at.
+= Miriam'da her eşyadan kaç tane olduğu. Kuşanılan teçhizat birin altına inemez. Kitaplara ve anahtar eşyalara yalnızca bakılabilir.
+
+Set a count and save; the thing joins the bag. Only what you don't have yet is listed. Key items and books are left out.
+= Bir sayı gir ve kaydet; eşya çantaya eklenir. Yalnızca henüz sahip olmadıkların listelenir. Anahtar eşyalar ve kitaplar dışarıda bırakıldı.
+
+Each one stops at its highest level in the game.
+= Her biri oyundaki en yüksek seviyesinde durur.
+
+Unlock all characters
+= Tüm karakterleri aç
+
+For a weapon, the number is the rounds loaded in it. Only things that are already in the bag can be changed there; the storage takes any of them.
+= Bir silahta sayı, içindeki mermileri gösterir. Çantada yalnızca zaten orada olanlar değiştirilebilir; depo hepsini alır.
+
+Tick a badge or memory and save; it counts as found from then on. Memories can be ticked once you have found your first one. The five that belong to the story are left out.
+= Bir rozeti veya anıyı işaretle ve kaydet; o andan itibaren bulunmuş sayılır. Anılar, ilkini bulduktan sonra işaretlenebilir. Hikâyeye ait beş tanesi dışarıda bırakıldı.
+
+Tick a unit and save; it is unlocked from then on. Unlocked units stay ticked.
+= Bir birimi işaretle ve kaydet; o andan itibaren açık olur. Açılmış birimler işaretli kalır.
+
+Scarves
+= Atkılar
+
+Secret units
+= Gizli birimler
+
+Legacy units
+= Klasik birimler
+
+Carried weapons
+= Taşınan silahlar
+
+Gem slots
+= Mücevher yuvaları
+
+Other values
+= Diğer değerler
+
+Game screen: coins, experience, health, magic and bullets, the rank and grade of every shard, how many of each item is in the bag, and weapons, armor, food and materials to add
+= Oyun ekranı: altınlar, deneyim, sağlık, büyü ve mermiler, her parçanın rütbesi ve derecesi, çantada her eşyadan kaç tane olduğu ve eklenebilecek silahlar, zırhlar, yiyecekler ve malzemeler
+
+Game screen: how far each vehicle has driven, and the areas with their time of day
+= Oyun ekranı: her aracın ne kadar yol yaptığı ve günün saatiyle birlikte bölgeler
+
+Game screen: health, the supplies and ammunition in the bag and in storage, and the rounds in each weapon. The save is read from the colors of the picture it is kept in
+= Oyun ekranı: sağlık, çantadaki ve depodaki malzemeler ile cephane ve her silahtaki mermiler. Kayıt, içinde tutulduğu resmin renklerinden okunur
+
+Game screen: the badges and memories you have found, with the ones still missing to tick
+= Oyun ekranı: bulduğun rozetler ve anılar, eksik olanlar işaretlenebilir
+
+Game screen: every secret and legacy unit, with the locked ones to tick
+= Oyun ekranı: tüm gizli ve klasik birimler, kilitli olanlar işaretlenebilir
+
+Game screen: the characters and levels you have unlocked, by their number, and your statistics
+= Oyun ekranı: numaralarına göre açılan karakterler ve bölümler ile istatistiklerin
+
+Game screen: coins, the level of every power-up, characters to unlock and the gem slots of every card. The checksum is updated when you save
+= Oyun ekranı: altınlar, her güçlendirmenin seviyesi, açılacak karakterler ve her kartın mücevher yuvaları. Sağlama toplamı kaydederken güncellenir

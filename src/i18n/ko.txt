@@ -72591,3 +72591,105 @@ Ima
 
 Gold nuggets collected
 = 모은 금덩이
+
+Story_Slot files from %LOCALAPPDATA%\BloodstainedRotN\Saved\SaveGames. Money, health and magic, shards, and everything in the bag. Close the game first.
+= %LOCALAPPDATA%\BloodstainedRotN\Saved\SaveGames의 Story_Slot 파일. 돈, 체력과 마력, 샤드, 그리고 가방 속의 모든 것. 먼저 게임을 종료하세요.
+
+Extra max HP
+= 추가 최대 HP
+
+Extra max MP
+= 추가 최대 MP
+
+Extra max bullets
+= 추가 최대 탄약
+
+SaveProfile0.save from %USERPROFILE%\AppData\LocalLow\Nosebleed Interactive\Vampire Crawlers\Save. Coins, power-ups, characters and the gem slots of every card. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Nosebleed Interactive\Vampire Crawlers\Save의 SaveProfile0.save. 코인, 파워업, 캐릭터, 모든 카드의 보석 슬롯. 먼저 게임을 종료하세요.
+
+cargo0.png and cargo1.png from SIGNALIS_Data\save\<profile> in the game folder. Health, supplies and ammunition, and the rounds in each weapon. The game keeps the save in the colors of the picture. Close the game first.
+= 게임 폴더의 SIGNALIS_Data\save\<profile>에 있는 cargo0.png와 cargo1.png. 체력, 보급품과 탄약, 각 무기에 장전된 탄약. 이 게임은 세이브를 그림의 색 속에 저장합니다. 먼저 게임을 종료하세요.
+
+Data.sav from the slot folders in %LOCALAPPDATA%\Hk_project\Saved\SaveGames. The cat's badges and B-12's memories. Close the game first.
+= %LOCALAPPDATA%\Hk_project\Saved\SaveGames의 슬롯 폴더에 있는 Data.sav. 고양이의 배지와 B-12의 기억. 먼저 게임을 종료하세요.
+
+tabssave.tabsprogress from %USERPROFILE%\AppData\LocalLow\Landfall Games\Totally Accurate Battle Simulator\Saved. The secret and legacy units you have unlocked. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Landfall Games\Totally Accurate Battle Simulator\Saved의 tabssave.tabsprogress. 잠금 해제한 비밀 유닛과 레거시 유닛. 먼저 게임을 종료하세요.
+
+saveData.uch from %USERPROFILE%\AppData\LocalLow\Clever Endeavour Games\Ultimate Chicken Horse. The unlocked characters and levels, by their number, and your statistics. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Clever Endeavour Games\Ultimate Chicken Horse의 saveData.uch. 번호순으로 정리된 잠금 해제한 캐릭터와 레벨, 그리고 통계. 먼저 게임을 종료하세요.
+
+Online games
+= 온라인 게임
+
+Player1.json from Documents\My Games\over the hill\Saves. How far each vehicle has driven, and the areas, by their number. Close the game first.
+= Documents\My Games\over the hill\Saves의 Player1.json. 각 차량의 주행 거리와 번호순 지역. 먼저 게임을 종료하세요.
+
+Meters driven
+= 주행 거리(m)
+
+Vehicle {0}
+= 차량 {0}
+
+Area {0}
+= 지역 {0}
+
+How many of each thing Miriam has. Worn gear can't go below one. Books and key items can only be looked at.
+= 미리엄이 가진 각 아이템의 개수. 착용 중인 장비는 하나보다 적어질 수 없습니다. 책과 핵심 아이템은 볼 수만 있습니다.
+
+Set a count and save; the thing joins the bag. Only what you don't have yet is listed. Key items and books are left out.
+= 개수를 정하고 저장하면 가방에 들어갑니다. 아직 없는 것만 표시됩니다. 핵심 아이템과 책은 제외했습니다.
+
+Each one stops at its highest level in the game.
+= 각각 게임 내 최고 레벨까지만 오릅니다.
+
+Unlock all characters
+= 모든 캐릭터 잠금 해제
+
+For a weapon, the number is the rounds loaded in it. Only things that are already in the bag can be changed there; the storage takes any of them.
+= 무기의 숫자는 장전된 탄약 수입니다. 가방에서는 이미 들어 있는 것만 바꿀 수 있고, 보관함에는 무엇이든 넣을 수 있습니다.
+
+Tick a badge or memory and save; it counts as found from then on. Memories can be ticked once you have found your first one. The five that belong to the story are left out.
+= 배지나 기억에 체크하고 저장하면 그때부터 찾은 것으로 처리됩니다. 기억은 첫 번째를 찾은 뒤부터 체크할 수 있습니다. 스토리에 속한 다섯 개는 제외했습니다.
+
+Tick a unit and save; it is unlocked from then on. Unlocked units stay ticked.
+= 유닛에 체크하고 저장하면 그때부터 잠금 해제됩니다. 잠금 해제된 유닛은 체크된 채로 남습니다.
+
+Scarves
+= 스카프
+
+Secret units
+= 비밀 유닛
+
+Legacy units
+= 레거시 유닛
+
+Carried weapons
+= 소지한 무기
+
+Gem slots
+= 보석 슬롯
+
+Other values
+= 기타 값
+
+Game screen: coins, experience, health, magic and bullets, the rank and grade of every shard, how many of each item is in the bag, and weapons, armor, food and materials to add
+= 게임 화면: 코인, 경험치, 체력, 마력과 탄약, 모든 샤드의 랭크와 등급, 가방 속 각 아이템의 개수, 추가할 수 있는 무기, 방어구, 음식, 재료
+
+Game screen: how far each vehicle has driven, and the areas with their time of day
+= 게임 화면: 각 차량의 주행 거리와 지역별 시각
+
+Game screen: health, the supplies and ammunition in the bag and in storage, and the rounds in each weapon. The save is read from the colors of the picture it is kept in
+= 게임 화면: 체력, 가방과 보관함의 보급품과 탄약, 각 무기에 장전된 탄약. 세이브는 그것이 담긴 그림의 색에서 읽습니다
+
+Game screen: the badges and memories you have found, with the ones still missing to tick
+= 게임 화면: 찾은 배지와 기억, 아직 없는 것은 체크할 수 있음
+
+Game screen: every secret and legacy unit, with the locked ones to tick
+= 게임 화면: 모든 비밀 유닛과 레거시 유닛, 잠긴 것은 체크할 수 있음
+
+Game screen: the characters and levels you have unlocked, by their number, and your statistics
+= 게임 화면: 번호순으로 정리된 잠금 해제한 캐릭터와 레벨, 그리고 통계
+
+Game screen: coins, the level of every power-up, characters to unlock and the gem slots of every card. The checksum is updated when you save
+= 게임 화면: 코인, 모든 파워업의 레벨, 잠금 해제할 캐릭터, 모든 카드의 보석 슬롯. 체크섬은 저장할 때 갱신됩니다

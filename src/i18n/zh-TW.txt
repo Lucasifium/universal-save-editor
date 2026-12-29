@@ -72619,3 +72619,105 @@ Ima
 
 Gold nuggets collected
 = 已收集金塊
+
+Story_Slot files from %LOCALAPPDATA%\BloodstainedRotN\Saved\SaveGames. Money, health and magic, shards, and everything in the bag. Close the game first.
+= %LOCALAPPDATA%\BloodstainedRotN\Saved\SaveGames 中的 Story_Slot 檔案。金錢、生命與魔力、碎片，以及背包裡的一切。請先關閉遊戲。
+
+Extra max HP
+= 額外最大生命值
+
+Extra max MP
+= 額外最大魔力值
+
+Extra max bullets
+= 額外最大子彈數
+
+SaveProfile0.save from %USERPROFILE%\AppData\LocalLow\Nosebleed Interactive\Vampire Crawlers\Save. Coins, power-ups, characters and the gem slots of every card. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Nosebleed Interactive\Vampire Crawlers\Save 中的 SaveProfile0.save。金幣、強化道具、角色，以及每張卡牌的寶石槽。請先關閉遊戲。
+
+cargo0.png and cargo1.png from SIGNALIS_Data\save\<profile> in the game folder. Health, supplies and ammunition, and the rounds in each weapon. The game keeps the save in the colors of the picture. Close the game first.
+= 遊戲資料夾中 SIGNALIS_Data\save\<profile> 裡的 cargo0.png 和 cargo1.png。生命值、補給和彈藥，以及每把武器裡的子彈。遊戲把存檔保存在圖片的顏色裡。請先關閉遊戲。
+
+Data.sav from the slot folders in %LOCALAPPDATA%\Hk_project\Saved\SaveGames. The cat's badges and B-12's memories. Close the game first.
+= %LOCALAPPDATA%\Hk_project\Saved\SaveGames 中各存檔欄位資料夾裡的 Data.sav。貓的徽章和 B-12 的記憶。請先關閉遊戲。
+
+tabssave.tabsprogress from %USERPROFILE%\AppData\LocalLow\Landfall Games\Totally Accurate Battle Simulator\Saved. The secret and legacy units you have unlocked. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Landfall Games\Totally Accurate Battle Simulator\Saved 中的 tabssave.tabsprogress。你已解鎖的秘密單位和經典單位。請先關閉遊戲。
+
+saveData.uch from %USERPROFILE%\AppData\LocalLow\Clever Endeavour Games\Ultimate Chicken Horse. The unlocked characters and levels, by their number, and your statistics. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Clever Endeavour Games\Ultimate Chicken Horse 中的 saveData.uch。依編號列出的已解鎖角色和關卡，以及你的統計資料。請先關閉遊戲。
+
+Online games
+= 線上局數
+
+Player1.json from Documents\My Games\over the hill\Saves. How far each vehicle has driven, and the areas, by their number. Close the game first.
+= Documents\My Games\over the hill\Saves 中的 Player1.json。每輛車行駛的距離，以及依編號列出的區域。請先關閉遊戲。
+
+Meters driven
+= 行駛公尺數
+
+Vehicle {0}
+= 車輛 {0}
+
+Area {0}
+= 區域 {0}
+
+How many of each thing Miriam has. Worn gear can't go below one. Books and key items can only be looked at.
+= 米莉亞姆持有的每種物品的數量。已穿戴的裝備不能少於一件。書籍和關鍵物品只能查看。
+
+Set a count and save; the thing joins the bag. Only what you don't have yet is listed. Key items and books are left out.
+= 設定數量並儲存，物品就會進入背包。只列出你還沒有的物品。關鍵物品和書籍未包含在內。
+
+Each one stops at its highest level in the game.
+= 每項都以遊戲中的最高等級為上限。
+
+Unlock all characters
+= 解鎖所有角色
+
+For a weapon, the number is the rounds loaded in it. Only things that are already in the bag can be changed there; the storage takes any of them.
+= 對於武器，數字是已裝填的子彈數。背包裡只能更改已有的物品；儲物箱可以放入任意一種。
+
+Tick a badge or memory and save; it counts as found from then on. Memories can be ticked once you have found your first one. The five that belong to the story are left out.
+= 勾選徽章或記憶並儲存，之後就算作已找到。找到第一段記憶後才能勾選記憶。屬於劇情的五段未包含在內。
+
+Tick a unit and save; it is unlocked from then on. Unlocked units stay ticked.
+= 勾選單位並儲存，之後它就會解鎖。已解鎖的單位會保持勾選。
+
+Scarves
+= 圍巾
+
+Secret units
+= 秘密單位
+
+Legacy units
+= 經典單位
+
+Carried weapons
+= 攜帶的武器
+
+Gem slots
+= 寶石槽
+
+Other values
+= 其他數值
+
+Game screen: coins, experience, health, magic and bullets, the rank and grade of every shard, how many of each item is in the bag, and weapons, armor, food and materials to add
+= 遊戲畫面：金幣、經驗、生命、魔力和子彈，每個碎片的等級和品級，背包中每種物品的數量，以及可加入的武器、護甲、食物和材料
+
+Game screen: how far each vehicle has driven, and the areas with their time of day
+= 遊戲畫面：每輛車行駛的距離，以及各區域的時間
+
+Game screen: health, the supplies and ammunition in the bag and in storage, and the rounds in each weapon. The save is read from the colors of the picture it is kept in
+= 遊戲畫面：生命值、背包和儲物箱中的補給與彈藥，以及每把武器裡的子彈。存檔從保存它的圖片的顏色中讀取
+
+Game screen: the badges and memories you have found, with the ones still missing to tick
+= 遊戲畫面：你找到的徽章和記憶，尚缺的可以勾選
+
+Game screen: every secret and legacy unit, with the locked ones to tick
+= 遊戲畫面：所有秘密單位和經典單位，未解鎖的可以勾選
+
+Game screen: the characters and levels you have unlocked, by their number, and your statistics
+= 遊戲畫面：依編號列出的已解鎖角色和關卡，以及你的統計資料
+
+Game screen: coins, the level of every power-up, characters to unlock and the gem slots of every card. The checksum is updated when you save
+= 遊戲畫面：金幣、每個強化道具的等級、可解鎖的角色，以及每張卡牌的寶石槽。儲存時會更新總和檢查碼

@@ -165,3 +165,64 @@ impl Additions for Finds {
         want == got
     }
 }
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use crate::fmt::gvas::parse;
+    use serde_json::json;
+
+    fn prop(name: &str, ty: &str, tag: &[u8], value: &[u8]) -> Vec<u8> {
+        [&fstring_bytes(name)[..], &fstring_bytes(ty), &(value.len() as i32).to_le_bytes(), &[0; 4], tag, &[0], value].concat()
+    }
+
+    /// A made-up save with these memories and one badge.
+    fn save(memories: &[&str]) -> Vec<u8> {
+        let fs = fstring_bytes;
+        let mut inner = [&fs("BadgeMusicUnlocked")[..], &fs("BoolProperty"), &[0, 0, 0, 0, 0, 0, 0, 0, 1, 0]].concat();
+        if !memories.is_empty() {
+            let set = [&[0; 4][..], &(memories.len() as i32).to_le_bytes(), &memories.iter().flat_map(|m| fs(m)).collect::<Vec<u8>>()].concat();
+            inner.extend(prop(MEMORIES, "SetProperty", &fs("NameProperty"), &set));
+        }
+        inner.extend([&fs("None")[..], &[0; 4]].concat());
+        let mut d = b"GVAS".to_vec();
+        d.extend([2i32, 522].map(i32::to_le_bytes).concat());
+        d.extend([4, 0, 27, 0, 2, 0, 0, 0, 0, 0]);
+        d.extend(fs("++UE4+Release-4.27"));
+        d.extend([3i32, 0].map(i32::to_le_bytes).concat());
+        d.extend(fs("/Script/Hk_project.HKSaveGame"));
+        for (name, body) in [("PlayerData", vec![7; 300]), ("PersistentData", inner)] {
+            d.extend(prop(name, "ArrayProperty", &fs("ByteProperty"), &[&(body.len() as i32).to_le_bytes()[..], &body].concat()));
+        }
+        d.extend(prop("Slot", "IntProperty", &[], &1i32.to_le_bytes()));
+        d.extend(fs("None"));
+        d
+    }
+
+    #[test]
+    fn badges_and_memories_are_added() {
+        let d = save(&["MAIN1", "Tree"]);
+        let mut t = parse(&d).unwrap();
+        assert_eq!(t.to_bytes().unwrap(), d);
+        assert_eq!(t.view["PlayerData"], "<300 bytes>");
+        assert_eq!((&t.view[VIEW]["Badges"]["Music badge"], &t.view[VIEW]["Memories"]["Tree"]), (&json!(true), &json!(true)));
+        assert!(t.set("/Collection/Memories/Tree", json!(false)).is_err());
+        t.set("/Collection/Memories/Burger", json!(true)).unwrap();
+        t.set("/Collection/Badges/Plant badge", json!(true)).unwrap();
+        let back = parse(&t.to_bytes().unwrap()).unwrap();
+        assert_eq!(back.view["PersistentData"][MEMORIES], json!(["MAIN1", "Tree", "Burger"]));
+        assert_eq!((&back.view["PersistentData"]["BadgePlantUnlocked"], &back.view["Slot"]), (&json!(true), &json!(1)));
+        assert_eq!(back.view[VIEW], t.view[VIEW]);
+    }
+
+    #[test]
+    fn without_a_memory_only_badges_are_offered() {
+        let t = parse(&save(&[])).unwrap();
+        assert!(t.view[VIEW].get("Memories").is_none() && t.view[VIEW]["Badges"]["Plant badge"] == false);
+    }
+
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("Data.sav", &save(&["RIP"]), 200);
+    }
+}

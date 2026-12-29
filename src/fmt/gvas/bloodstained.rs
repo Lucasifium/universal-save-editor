@@ -310,3 +310,7 @@ pub(super) fn finish(doc: &mut TreeDoc) {
     top.insert(add::VIEW.into(), Value::Object(groups));
     doc.offer(top, pointers, Arc::new(New { items: items_ }));
 }
+
+#[cfg(test)]
+#[path = "bloodstained_tests.rs"]
+mod tests;

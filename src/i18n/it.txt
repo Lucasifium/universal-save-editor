@@ -72627,3 +72627,105 @@ Ima
 
 Gold nuggets collected
 = Pepite d'oro raccolte
+
+Story_Slot files from %LOCALAPPDATA%\BloodstainedRotN\Saved\SaveGames. Money, health and magic, shards, and everything in the bag. Close the game first.
+= File Story_Slot da %LOCALAPPDATA%\BloodstainedRotN\Saved\SaveGames. Denaro, salute e magia, frammenti e tutto ciò che c'è nella borsa. Chiudi prima il gioco.
+
+Extra max HP
+= PV max. extra
+
+Extra max MP
+= PM max. extra
+
+Extra max bullets
+= Proiettili max. extra
+
+SaveProfile0.save from %USERPROFILE%\AppData\LocalLow\Nosebleed Interactive\Vampire Crawlers\Save. Coins, power-ups, characters and the gem slots of every card. Close the game first.
+= SaveProfile0.save da %USERPROFILE%\AppData\LocalLow\Nosebleed Interactive\Vampire Crawlers\Save. Monete, potenziamenti, personaggi e gli slot per gemme di ogni carta. Chiudi prima il gioco.
+
+cargo0.png and cargo1.png from SIGNALIS_Data\save\<profile> in the game folder. Health, supplies and ammunition, and the rounds in each weapon. The game keeps the save in the colors of the picture. Close the game first.
+= cargo0.png e cargo1.png da SIGNALIS_Data\save\<profile> nella cartella del gioco. Salute, provviste e munizioni, e i colpi in ogni arma. Il gioco conserva il salvataggio nei colori dell'immagine. Chiudi prima il gioco.
+
+Data.sav from the slot folders in %LOCALAPPDATA%\Hk_project\Saved\SaveGames. The cat's badges and B-12's memories. Close the game first.
+= Data.sav dalle cartelle degli slot in %LOCALAPPDATA%\Hk_project\Saved\SaveGames. I distintivi del gatto e i ricordi di B-12. Chiudi prima il gioco.
+
+tabssave.tabsprogress from %USERPROFILE%\AppData\LocalLow\Landfall Games\Totally Accurate Battle Simulator\Saved. The secret and legacy units you have unlocked. Close the game first.
+= tabssave.tabsprogress da %USERPROFILE%\AppData\LocalLow\Landfall Games\Totally Accurate Battle Simulator\Saved. Le unità segrete e classiche che hai sbloccato. Chiudi prima il gioco.
+
+saveData.uch from %USERPROFILE%\AppData\LocalLow\Clever Endeavour Games\Ultimate Chicken Horse. The unlocked characters and levels, by their number, and your statistics. Close the game first.
+= saveData.uch da %USERPROFILE%\AppData\LocalLow\Clever Endeavour Games\Ultimate Chicken Horse. I personaggi e i livelli sbloccati, per numero, e le tue statistiche. Chiudi prima il gioco.
+
+Online games
+= Partite online
+
+Player1.json from Documents\My Games\over the hill\Saves. How far each vehicle has driven, and the areas, by their number. Close the game first.
+= Player1.json da Documents\My Games\over the hill\Saves. Quanta strada ha fatto ogni veicolo, e le aree, per numero. Chiudi prima il gioco.
+
+Meters driven
+= Metri percorsi
+
+Vehicle {0}
+= Veicolo {0}
+
+Area {0}
+= Area {0}
+
+How many of each thing Miriam has. Worn gear can't go below one. Books and key items can only be looked at.
+= Quanti oggetti di ogni tipo ha Miriam. L'equipaggiamento indossato non può scendere sotto uno. Libri e oggetti chiave si possono solo guardare.
+
+Set a count and save; the thing joins the bag. Only what you don't have yet is listed. Key items and books are left out.
+= Imposta una quantità e salva; l'oggetto entra nella borsa. È elencato solo ciò che non hai ancora. Oggetti chiave e libri sono esclusi.
+
+Each one stops at its highest level in the game.
+= Ognuno si ferma al suo livello più alto nel gioco.
+
+Unlock all characters
+= Sblocca tutti i personaggi
+
+For a weapon, the number is the rounds loaded in it. Only things that are already in the bag can be changed there; the storage takes any of them.
+= Per un'arma, il numero indica i colpi caricati. Nella borsa si può cambiare solo ciò che c'è già; il deposito accetta tutto.
+
+Tick a badge or memory and save; it counts as found from then on. Memories can be ticked once you have found your first one. The five that belong to the story are left out.
+= Spunta un distintivo o un ricordo e salva; da quel momento conta come trovato. I ricordi si possono spuntare dopo aver trovato il primo. I cinque che fanno parte della storia sono esclusi.
+
+Tick a unit and save; it is unlocked from then on. Unlocked units stay ticked.
+= Spunta un'unità e salva; da quel momento è sbloccata. Le unità sbloccate restano spuntate.
+
+Scarves
+= Sciarpe
+
+Secret units
+= Unità segrete
+
+Legacy units
+= Unità classiche
+
+Carried weapons
+= Armi trasportate
+
+Gem slots
+= Slot per gemme
+
+Other values
+= Altri valori
+
+Game screen: coins, experience, health, magic and bullets, the rank and grade of every shard, how many of each item is in the bag, and weapons, armor, food and materials to add
+= Schermata di gioco: monete, esperienza, salute, magia e proiettili, il rango e il grado di ogni frammento, quanti oggetti di ogni tipo ci sono nella borsa, e armi, armature, cibo e materiali da aggiungere
+
+Game screen: how far each vehicle has driven, and the areas with their time of day
+= Schermata di gioco: quanta strada ha fatto ogni veicolo, e le aree con la loro ora del giorno
+
+Game screen: health, the supplies and ammunition in the bag and in storage, and the rounds in each weapon. The save is read from the colors of the picture it is kept in
+= Schermata di gioco: salute, provviste e munizioni nella borsa e nel deposito, e i colpi in ogni arma. Il salvataggio è letto dai colori dell'immagine che lo contiene
+
+Game screen: the badges and memories you have found, with the ones still missing to tick
+= Schermata di gioco: i distintivi e i ricordi trovati, con quelli che mancano da spuntare
+
+Game screen: every secret and legacy unit, with the locked ones to tick
+= Schermata di gioco: tutte le unità segrete e classiche, con quelle bloccate da spuntare
+
+Game screen: the characters and levels you have unlocked, by their number, and your statistics
+= Schermata di gioco: i personaggi e i livelli sbloccati, per numero, e le tue statistiche
+
+Game screen: coins, the level of every power-up, characters to unlock and the gem slots of every card. The checksum is updated when you save
+= Schermata di gioco: monete, il livello di ogni potenziamento, personaggi da sbloccare e gli slot per gemme di ogni carta. Il checksum è aggiornato quando salvi

@@ -72623,3 +72623,105 @@ Ima
 
 Gold nuggets collected
 = 集めた金塊
+
+Story_Slot files from %LOCALAPPDATA%\BloodstainedRotN\Saved\SaveGames. Money, health and magic, shards, and everything in the bag. Close the game first.
+= %LOCALAPPDATA%\BloodstainedRotN\Saved\SaveGames の Story_Slot ファイル。所持金、体力と魔力、シャード、バッグの中身すべて。先にゲームを終了してください。
+
+Extra max HP
+= 最大HPの追加分
+
+Extra max MP
+= 最大MPの追加分
+
+Extra max bullets
+= 最大弾数の追加分
+
+SaveProfile0.save from %USERPROFILE%\AppData\LocalLow\Nosebleed Interactive\Vampire Crawlers\Save. Coins, power-ups, characters and the gem slots of every card. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Nosebleed Interactive\Vampire Crawlers\Save の SaveProfile0.save。コイン、パワーアップ、キャラクター、各カードの宝石スロット。先にゲームを終了してください。
+
+cargo0.png and cargo1.png from SIGNALIS_Data\save\<profile> in the game folder. Health, supplies and ammunition, and the rounds in each weapon. The game keeps the save in the colors of the picture. Close the game first.
+= ゲームフォルダーの SIGNALIS_Data\save\<profile> にある cargo0.png と cargo1.png。体力、補給品と弾薬、各武器の装填数。このゲームはセーブを画像の色の中に保存しています。先にゲームを終了してください。
+
+Data.sav from the slot folders in %LOCALAPPDATA%\Hk_project\Saved\SaveGames. The cat's badges and B-12's memories. Close the game first.
+= %LOCALAPPDATA%\Hk_project\Saved\SaveGames の各スロットフォルダーにある Data.sav。猫のバッジとB-12の記憶。先にゲームを終了してください。
+
+tabssave.tabsprogress from %USERPROFILE%\AppData\LocalLow\Landfall Games\Totally Accurate Battle Simulator\Saved. The secret and legacy units you have unlocked. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Landfall Games\Totally Accurate Battle Simulator\Saved の tabssave.tabsprogress。解放済みのシークレットユニットとレガシーユニット。先にゲームを終了してください。
+
+saveData.uch from %USERPROFILE%\AppData\LocalLow\Clever Endeavour Games\Ultimate Chicken Horse. The unlocked characters and levels, by their number, and your statistics. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Clever Endeavour Games\Ultimate Chicken Horse の saveData.uch。解放済みのキャラクターとレベル（番号順）と統計。先にゲームを終了してください。
+
+Online games
+= オンラインのゲーム数
+
+Player1.json from Documents\My Games\over the hill\Saves. How far each vehicle has driven, and the areas, by their number. Close the game first.
+= Documents\My Games\over the hill\Saves の Player1.json。各車両の走行距離と、番号順のエリア。先にゲームを終了してください。
+
+Meters driven
+= 走行距離（m）
+
+Vehicle {0}
+= 車両 {0}
+
+Area {0}
+= エリア {0}
+
+How many of each thing Miriam has. Worn gear can't go below one. Books and key items can only be looked at.
+= ミリアムが持っている各アイテムの数。装備中のものは1より少なくできません。本と大事なものは見るだけです。
+
+Set a count and save; the thing joins the bag. Only what you don't have yet is listed. Key items and books are left out.
+= 数を入れて保存すると、バッグに加わります。まだ持っていないものだけを表示しています。大事なものと本は含まれません。
+
+Each one stops at its highest level in the game.
+= どれもゲーム内の最高レベルまでです。
+
+Unlock all characters
+= 全キャラクターを解放
+
+For a weapon, the number is the rounds loaded in it. Only things that are already in the bag can be changed there; the storage takes any of them.
+= 武器の数字は装填されている弾の数です。バッグではすでに入っているものだけを変更でき、保管庫にはどれでも入れられます。
+
+Tick a badge or memory and save; it counts as found from then on. Memories can be ticked once you have found your first one. The five that belong to the story are left out.
+= バッジや記憶にチェックを入れて保存すると、発見済みになります。記憶は最初の1つを見つけた後でチェックできます。ストーリーに属する5つは含まれません。
+
+Tick a unit and save; it is unlocked from then on. Unlocked units stay ticked.
+= ユニットにチェックを入れて保存すると、解放されます。解放済みのユニットはチェックが付いたままです。
+
+Scarves
+= スカーフ
+
+Secret units
+= シークレットユニット
+
+Legacy units
+= レガシーユニット
+
+Carried weapons
+= 所持中の武器
+
+Gem slots
+= 宝石スロット
+
+Other values
+= その他の値
+
+Game screen: coins, experience, health, magic and bullets, the rank and grade of every shard, how many of each item is in the bag, and weapons, armor, food and materials to add
+= ゲーム画面：コイン、経験値、体力、魔力、弾数、各シャードのランクとグレード、バッグの各アイテムの数、追加できる武器、防具、食べ物、素材
+
+Game screen: how far each vehicle has driven, and the areas with their time of day
+= ゲーム画面：各車両の走行距離と、エリアごとの時刻
+
+Game screen: health, the supplies and ammunition in the bag and in storage, and the rounds in each weapon. The save is read from the colors of the picture it is kept in
+= ゲーム画面：体力、バッグと保管庫の補給品と弾薬、各武器の装填数。セーブは保存先の画像の色から読み取ります
+
+Game screen: the badges and memories you have found, with the ones still missing to tick
+= ゲーム画面：見つけたバッジと記憶。まだのものにはチェックを入れられます
+
+Game screen: every secret and legacy unit, with the locked ones to tick
+= ゲーム画面：すべてのシークレットユニットとレガシーユニット。未解放のものにはチェックを入れられます
+
+Game screen: the characters and levels you have unlocked, by their number, and your statistics
+= ゲーム画面：解放済みのキャラクターとレベル（番号順）と統計
+
+Game screen: coins, the level of every power-up, characters to unlock and the gem slots of every card. The checksum is updated when you save
+= ゲーム画面：コイン、各パワーアップのレベル、解放できるキャラクター、各カードの宝石スロット。チェックサムは保存時に更新されます
