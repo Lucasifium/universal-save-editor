@@ -75450,3 +75450,57 @@ Game screen: your cash
 
 Game screen: your hero's stats, health and gold
 = Oyun ekranı: kahramanınızın özellikleri, sağlığı ve altını
+
+1.save (one file per slot) from Ubisoft Game Launcher\\savegames\\<account>\\4. Florins, and the smoke bombs, throwing knives, poison and bullets Ezio carries. Close the game first.
+= 1.save (her yuva için bir dosya), Ubisoft Game Launcher\\savegames\\<account>\\4 klasöründen. Florinler ile Ezio'nun taşıdığı duman bombaları, fırlatma bıçakları, zehir ve mermiler. Önce oyunu kapat.
+
+<letters and numbers>.dat (one file per save) from %USERPROFILE%\\AppData\\LocalLow\\Baked Games\\Prison Simulator\\Data. Money, skill points and what you carry. Close the game first.
+= <harf ve rakamlar>.dat (her kayıt için bir dosya), %USERPROFILE%\\AppData\\LocalLow\\Baked Games\\Prison Simulator\\Data klasöründen. Para, yetenek puanları ve üzerinde taşıdıkların. Önce oyunu kapat.
+
+<name>.lea from the League folder. The points of each driver. Close the game first.
+= League klasöründeki <name>.lea. Her sürücünün puanları. Önce oyunu kapat.
+
+A .JSG file from the game's own folder. The energy left, up to 1,000,000. Close the game first.
+= Oyunun kendi klasöründeki bir .JSG dosyası. Kalan enerji, en fazla 1.000.000. Önce oyunu kapat.
+
+A .LBA file from the SAVE folder (the game is also called Relentless: Twinsen's Adventure). Kashes, health, magic points and clovers. Close the game first.
+= SAVE klasöründeki bir .LBA dosyası (oyunun diğer adı Relentless: Twinsen's Adventure). Kashes, sağlık, büyü puanları ve yoncalar. Önce oyunu kapat.
+
+Game screen: Ezio's florins, smoke bombs, throwing knives, poison and bullets
+= Oyun ekranı: Ezio'nun florinleri, duman bombaları, fırlatma bıçakları, zehri ve mermileri
+
+Game screen: energy
+= Oyun ekranı: enerji
+
+Game screen: kashes, health, magic points and clovers
+= Oyun ekranı: kashes, sağlık, büyü puanları ve yoncalar
+
+Game screen: money, the prison's funds, skill points and what you carry
+= Oyun ekranı: para, hapishane kasası, yetenek puanları ve üzerinde taşıdıkların
+
+Game screen: score
+= Oyun ekranı: skor
+
+Game screen: the money of each saved game
+= Oyun ekranı: her kayıtlı oyundaki para
+
+Game screen: the points of each driver in a league
+= Oyun ekranı: bir ligdeki her sürücünün puanları
+
+Guard
+= Gardiyan
+
+Prison funds
+= Hapishane kasası
+
+SAVEGAME.DBS from the game folder, or a .SGM file of Wizardry Gold. Gold, experience, attributes and spell points. Close the game first.
+= Oyun klasöründeki SAVEGAME.DBS ya da Wizardry Gold'un bir .SGM dosyası. Altın, deneyim, nitelikler ve büyü puanları. Önce oyunu kapat.
+
+Save<number>.aww from the game's own folder. The score. Close the game first.
+= Oyunun kendi klasöründeki Save<number>.aww. Skor. Önce oyunu kapat.
+
+SavefileSet_0.dat from the save_steam folder. The money of each saved game. Close the game first.
+= save_steam klasöründeki SavefileSet_0.dat. Her kayıtlı oyundaki para. Önce oyunu kapat.
+
+Score when the level began
+= Bölüm başındaki skor

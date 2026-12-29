@@ -75454,3 +75454,57 @@ Game screen: your cash
 
 Game screen: your hero's stats, health and gold
 = ゲーム画面：ヒーローの能力値、体力、ゴールド
+
+1.save (one file per slot) from Ubisoft Game Launcher\\savegames\\<account>\\4. Florins, and the smoke bombs, throwing knives, poison and bullets Ezio carries. Close the game first.
+= Ubisoft Game Launcher\\savegames\\<account>\\4 の 1.save (スロットごとに 1 ファイル)。フローリンと、エツィオが持つ煙幕弾、投げナイフ、毒、弾丸。先にゲームを閉じてください。
+
+<letters and numbers>.dat (one file per save) from %USERPROFILE%\\AppData\\LocalLow\\Baked Games\\Prison Simulator\\Data. Money, skill points and what you carry. Close the game first.
+= %USERPROFILE%\\AppData\\LocalLow\\Baked Games\\Prison Simulator\\Data の <英数字>.dat (セーブごとに 1 ファイル)。お金、スキルポイント、持ち物。先にゲームを閉じてください。
+
+<name>.lea from the League folder. The points of each driver. Close the game first.
+= League フォルダーの <name>.lea。各ドライバーのポイント。先にゲームを閉じてください。
+
+A .JSG file from the game's own folder. The energy left, up to 1,000,000. Close the game first.
+= ゲームフォルダーの .JSG ファイル。残りのエネルギー (最大 1,000,000)。先にゲームを閉じてください。
+
+A .LBA file from the SAVE folder (the game is also called Relentless: Twinsen's Adventure). Kashes, health, magic points and clovers. Close the game first.
+= SAVE フォルダーの .LBA ファイル (別名 Relentless: Twinsen's Adventure)。カッシュ、体力、マジックポイント、クローバー。先にゲームを閉じてください。
+
+Game screen: Ezio's florins, smoke bombs, throwing knives, poison and bullets
+= ゲーム画面: エツィオのフローリン、煙幕弾、投げナイフ、毒、弾丸
+
+Game screen: energy
+= ゲーム画面: エネルギー
+
+Game screen: kashes, health, magic points and clovers
+= ゲーム画面: カッシュ、体力、マジックポイント、クローバー
+
+Game screen: money, the prison's funds, skill points and what you carry
+= ゲーム画面: お金、刑務所の資金、スキルポイント、持ち物
+
+Game screen: score
+= ゲーム画面: スコア
+
+Game screen: the money of each saved game
+= ゲーム画面: 各セーブデータのお金
+
+Game screen: the points of each driver in a league
+= ゲーム画面: リーグの各ドライバーのポイント
+
+Guard
+= 看守
+
+Prison funds
+= 刑務所の資金
+
+SAVEGAME.DBS from the game folder, or a .SGM file of Wizardry Gold. Gold, experience, attributes and spell points. Close the game first.
+= ゲームフォルダーの SAVEGAME.DBS、または Wizardry Gold の .SGM ファイル。ゴールド、経験値、能力値、呪文ポイント。先にゲームを閉じてください。
+
+Save<number>.aww from the game's own folder. The score. Close the game first.
+= ゲームフォルダーの Save<number>.aww。スコア。先にゲームを閉じてください。
+
+SavefileSet_0.dat from the save_steam folder. The money of each saved game. Close the game first.
+= save_steam フォルダーの SavefileSet_0.dat。各セーブデータのお金。先にゲームを閉じてください。
+
+Score when the level began
+= レベル開始時のスコア
