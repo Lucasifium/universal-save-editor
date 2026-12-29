@@ -1,0 +1,21 @@
+!kind|The Legend of Alon D'ar save
+!size|24658
+!size|24322
+!size|23fec
+!size|23cb6
+!text|0|save
+!crc32m|18|-0|c
+Party>Gold|84|u32|0..999999
+%Heroes|d0|310|Hero 1=0|Hero 2=1|Hero 3=2|Hero 4=3
+?4|u32|4
+Level|14|u32|-
+Power points|8|u32|0..999999
+Total power points|c|u32|0..999999
+HP|1c|u32|0..9999
+Max HP|18|u32|0..9999
+MP|24|u32|0..999
+Max MP|20|u32|0..999
+Strength|28|u32|0..999
+Dexterity|2c|u32|0..999
+Spirit|30|u32|0..999
+%

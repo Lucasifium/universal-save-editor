@@ -1,0 +1,24 @@
+name = "The Legend of Alon D'ar (PlayStation 2)"
+tab = "Heroes"
+accent = [120, 80, 140]
+kind = "The Legend of Alon D'ar save"
+markers = ["/Party/Gold"]
+subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change gold, power points, and hero stats."
+
+[[sections]]
+title = "Party"
+rows = [
+    ["Gold", "/Party/Gold"],
+]
+
+[[tables]]
+title = "Heroes"
+path = "/Heroes"
+name = []
+cols = [["Level", "/Level"], ["HP", "/HP"], ["Max HP", "/Max HP"], ["MP", "/MP"], ["Max MP", "/Max MP"], ["Strength", "/Strength"], ["Dexterity", "/Dexterity"], ["Spirit", "/Spirit"]]
+
+[[tables]]
+title = "Power points"
+path = "/Heroes"
+name = []
+cols = [["Power points", "/Power points"], ["Total power points", "/Total power points"]]

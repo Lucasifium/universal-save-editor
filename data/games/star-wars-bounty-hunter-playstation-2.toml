@@ -1,0 +1,118 @@
+name = "Star Wars: Bounty Hunter (PlayStation 2)"
+tab = "Bounties"
+accent = [110, 90, 60]
+kind = "Star Wars: Bounty Hunter save"
+markers = ["/Info/Slots in use"]
+subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change bounties, levels, and secrets."
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Name", "/Slot 1/Info/Name"],
+    ["Levels", "/Slot 1/Progress/Levels"],
+    ["Secrets", "/Slot 1/Progress/Secrets"],
+]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Name", "/Slot 2/Info/Name"],
+    ["Levels", "/Slot 2/Progress/Levels"],
+    ["Secrets", "/Slot 2/Progress/Secrets"],
+]
+
+[[sections]]
+title = "Slot 3"
+rows = [
+    ["Name", "/Slot 3/Info/Name"],
+    ["Levels", "/Slot 3/Progress/Levels"],
+    ["Secrets", "/Slot 3/Progress/Secrets"],
+]
+
+[[sections]]
+title = "Slot 4"
+rows = [
+    ["Name", "/Slot 4/Info/Name"],
+    ["Levels", "/Slot 4/Progress/Levels"],
+    ["Secrets", "/Slot 4/Progress/Secrets"],
+]
+
+[[sections]]
+title = "Slot 5"
+rows = [
+    ["Name", "/Slot 5/Info/Name"],
+    ["Levels", "/Slot 5/Progress/Levels"],
+    ["Secrets", "/Slot 5/Progress/Secrets"],
+]
+
+[[sections]]
+title = "Slot 6"
+rows = [
+    ["Name", "/Slot 6/Info/Name"],
+    ["Levels", "/Slot 6/Progress/Levels"],
+    ["Secrets", "/Slot 6/Progress/Secrets"],
+]
+
+[[sections]]
+title = "Slot 7"
+rows = [
+    ["Name", "/Slot 7/Info/Name"],
+    ["Levels", "/Slot 7/Progress/Levels"],
+    ["Secrets", "/Slot 7/Progress/Secrets"],
+]
+
+[[sections]]
+title = "Slot 8"
+rows = [
+    ["Name", "/Slot 8/Info/Name"],
+    ["Levels", "/Slot 8/Progress/Levels"],
+    ["Secrets", "/Slot 8/Progress/Secrets"],
+]
+
+[[tables]]
+title = "Slot 1: bounties"
+path = "/Slot 1/Bounties"
+name = []
+cols = [["Captured", ""]]
+
+[[tables]]
+title = "Slot 2: bounties"
+path = "/Slot 2/Bounties"
+name = []
+cols = [["Captured", ""]]
+
+[[tables]]
+title = "Slot 3: bounties"
+path = "/Slot 3/Bounties"
+name = []
+cols = [["Captured", ""]]
+
+[[tables]]
+title = "Slot 4: bounties"
+path = "/Slot 4/Bounties"
+name = []
+cols = [["Captured", ""]]
+
+[[tables]]
+title = "Slot 5: bounties"
+path = "/Slot 5/Bounties"
+name = []
+cols = [["Captured", ""]]
+
+[[tables]]
+title = "Slot 6: bounties"
+path = "/Slot 6/Bounties"
+name = []
+cols = [["Captured", ""]]
+
+[[tables]]
+title = "Slot 7: bounties"
+path = "/Slot 7/Bounties"
+name = []
+cols = [["Captured", ""]]
+
+[[tables]]
+title = "Slot 8: bounties"
+path = "/Slot 8/Bounties"
+name = []
+cols = [["Captured", ""]]

@@ -2201,7 +2201,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 **Console games**, grouped by console (emulator, memory card and decrypted console saves):
 
 <details>
-<summary><strong>PlayStation</strong> (70)</summary>
+<summary><strong>PlayStation</strong> (71)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2268,6 +2268,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Tekken (PlayStation) | *Characters*: the unlocked characters, the characters the arcade mode was completed with and the game options. |
 | Tekken 2 (PlayStation) | *Characters*: the unlocked characters, the characters the arcade mode was completed with, the game options and each character's arcade and versus statistics. |
 | Tekken 3 (PlayStation) | *Characters*: the unlocked characters, costumes, modes and movies, the characters the arcade mode was completed with, the Tekken Force key and high score, the game options and each character's arcade and versus statistics. |
+| Test Drive 6 (PlayStation) | *Career*: money, tournaments, and challenges. |
 | The Legend of Dragoon (PlayStation) | *Party*: gold, stardust, the level, HP, MP and SP of all nine characters, their equipment and additions, and the items carried. |
 | Tomb Raider II (PlayStation) | *Lara*: the levels reached, and the weapons, ammunition, medi packs, flares, secrets and statistics of each level. |
 | Tony Hawk's Skateboarding (PlayStation) | *Skater*: every skater's tapes in each level, the medals of the three competitions, the high scores and the sound levels. |
@@ -2279,14 +2280,16 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>PlayStation 2</strong> (148)</summary>
+<summary><strong>PlayStation 2</strong> (162)</summary>
 
 | Game | Screen |
 |---|---|
 | .hack (PlayStation 2) | *Party*: play time, unlocked servers, each party member's class, level, experience, money, affection and stats, and the items in Elf's Haven. Works with .hack//Infection, Mutation, Outbreak and Quarantine, where each `dhdata` file is one slot. Saves can be `.psu`, `.psv` or memory card files. |
 | .hack//G.U. (PlayStation 2) | *Party*: level, experience, GP, HP, SP, attack, defense and elements for Haseo and everyone who joins the party. Works with Rebirth, Reminisce and Redemption, where each `data` file is one slot. |
 | Ace Combat Zero | *Pilot*: money, aircraft and special weapons. |
+| Activision Anthology | *Extras*: game modes, commercials, and patches. |
 | Aeon Flux | *Slots*: each slot's health and which data capsules you have collected. |
+| Alter Echo | *Abilities*: plasm and abilities. |
 | Ape Escape 2 | *Collection*: lives, cookies, coins, and the comics, tracks, movies, pictures and photos that are unlocked. |
 | Armored Core 2 | *Raven*: credits, arena rank, and sorties and arena victories. |
 | Armored Core 2: Another Age | *Raven*: credits and sorties. |
@@ -2298,6 +2301,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Burnout 3: Takedown | *Driver*: points, medals and races with each car. |
 | Burnout Dominator | *Driver*: points and medals. |
 | Burnout Revenge | *Status*: the rank and how much of the game is finished. |
+| Cabela's Big Game Hunter | *Hunting*: money, hunting areas, and options. |
 | Champions of Norrath | *Champion*: gold, attribute points, strength, intelligence, dexterity and stamina, health and mana. |
 | Cool Boarders 2001 | *Riders*: the speed, jumping, strength and stamina of every rider. |
 | Crash Bandicoot: The Wrath of Cortex | *Crash*: lives, Wumpa fruit, and the crystals, gems and relics of every level. |
@@ -2344,6 +2348,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Guitar Hero III: Legends of Rock | *Songs*: the 24 bonus songs you can buy; the cash of every band is shown. |
 | Gungrave | *Extras*: options and extras. |
 | Half-Life | *Player*: health and armor, flashlight, ammo. |
+| Heroes of Might and Magic: Quest for the DragonBone Staff | *Hero*: gold, leadership, army, and spells. |
 | Jak 3 | *Jak* (`bank0.bin` and up in the save folder): Precursor Orbs, Skull Gems, Dark Eco and Light Eco. |
 | Jak and Daxter: The Precursor Legacy | *Jak* (`bank0.bin` and up in the save folder): Precursor Orbs. |
 | Jak II | *Jak* (`bank0.bin` and up in the save folder): Precursor Orbs, Skull Gems, Dark Eco and the ammo of all four guns. |
@@ -2352,6 +2357,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Kingdom Hearts II (PlayStation 2) | *Sora*: munny, difficulty, magic levels, drive gauge, summon level, each party member's level, experience, HP, MP and bonuses, and the stock of every item, weapon, armor, accessory, key item and synthesis material. A **Max crafting materials** button sets the synthesis materials to 99, the most the stock holds. USA, Europe, Japan and Final Mix. |
 | Klonoa 2: Lunatea's Veil | *Klonoa*: the Phantomile stones and dolls of every vision. |
 | Legaia 2: Duel Saga | *Party*: gold, items, and the level and experience of every character. |
+| Mad Maestro! | *Unlocks*: free play songs, bonus games, and music room. |
 | Madden NFL 2005 to 09 | *Roster*: every player's ratings, age, years pro, jersey number, height and weight in a roster, franchise or own team, by position. |
 | Marvel vs. Capcom 2 | *Shop*: level, experience, points, and every character, color and stage from the shop. Dreamcast saves (`.vms`, `.dci`) open too. |
 | Mega Man X: Command Mission | *Zenny*: Zenny and Force Metal energy. |
@@ -2386,21 +2392,28 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Rogue Galaxy | *Party*: zehn, hunter points, and the level, HP, AP and stats of all eight party members. |
 | Rygar: The Legendary Adventure | *Status*: life and stats, tablets and scrolls. |
 | Shadow Hearts | *Items*: cash, items and the souls Yuri can fuse with. |
+| Shaun Palmer's Pro Snowboarder | *Riders*: rider stats, levels, cheats, and movies. |
 | Shin Megami Tensei: Lucifer's Call (PlayStation 2) | *Party*: Macca and the playthrough cycle, the protagonist's and each demon's level, experience, HP, MP, stats and skills, the stock of every item and gem, and the special items. USA and Europe. |
+| Shox | *Garage*: money, cars, stages, and trophies. |
 | Silent Hill 2 (PlayStation 2) | *Items*: healing items and ammo. |
 | Silent Hill 3 | *Items*: health, healing items, ammunition and the numbers behind the results, for every slot. |
 | Sly 2: Band of Thieves | *Coins*: coins, health and gadget power. |
 | Sly 3: Honor Among Thieves | *Challenges*: coins and challenges. |
 | Sly Cooper and the Thievius Raccoonus | *Levels*: lives, coins, levels, clue bottles, vaults and time trials. |
 | SoulCalibur II | *SoulCalibur*: the modes, characters, costumes, stages, gallery and weapons unlocked, and the gold and experience of Weapon Master mode. PlayStation 2 saves open too. |
+| Speed Kings | *Challenges*: respect challenges. |
 | SpongeBob SquarePants: Battle for Bikini Bottom | *General*: shiny objects, golden spatulas, socks and maximum health. |
 | SpyHunter | *Agents*: each agent's objective points. |
 | Spyro: A Hero's Tail | *Spyro*: gems, health, lock picks, light and dark gems, dragon eggs and ammo. |
+| Star Wars: Bounty Hunter | *Bounties*: bounties, levels, and secrets. |
 | Star Wars: The Force Unleashed | *Status*: the Force points earned so far. |
+| State of Emergency | *Progress*: characters, Revolution levels, and Kaos stages. |
+| Stuntman | *Scenes*: scenes and toys. |
 | Suikoden III | *Party*: potch, level and experience of every character, skill points, and stats. |
 | Suikoden IV | *Party*: potch, experience, weapon level and stats of every character, how many spells of each level they can cast, and the items in the bag. |
 | Suikoden Tactics | *Party*: potch, skill points, experience of every character, stats, rune levels, and items in the bag. |
 | Suikoden V | *Party*: potch, party SP, level and experience of every character, HP, and skill ranks. |
+| Sunny Garcia Surfing | *Surfers*: surfers, beaches, boards, and outfits. |
 | Tales of Legendia | *Party*: money, every character's level and stats. |
 | Tales of the Abyss | *Party*: Gald, level and experience of every character, HP and TP, and items. |
 | Tekken 4 | *Unlocks*: the unlocked characters and the theater. |
@@ -2408,6 +2421,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Tenchu: Wrath of Heaven | *Ninja*: the items, abilities and missions of Rikimaru, Ayame and Tesshu. |
 | The Bouncer (PlayStation 2) | *Sion Barzahd*: each slot's clear count, the Bouncer Points of Sion, Volt and Kou, their stat levels, ranks and skills, the unlocked stages, characters and costumes, and the survival mode records. The save file holds 16 slots. USA, Europe and Japan. |
 | The Incredible Hulk: Ultimate Destruction | *Status*: the smash points left to spend on moves. |
+| The Legend of Alon D'ar | *Heroes*: gold, power points, and hero stats. |
 | The Lord of the Rings: The Return of the King | *Characters*: the level of all nine characters, their experience and what they have left to spend. |
 | The Simpsons: Road Rage | *Records*: the money earned so far, which unlocks drivers and places, and the ten best scores. |
 | TimeSplitters 2 | *Medals*: every profile's medals in the arcade league and the challenges. |
@@ -2429,6 +2443,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Xenosaga Episode I | *Party*: money, every character's level and stats, gear, items. |
 | Xenosaga Episode II | *Party*: money, every character's level and stats, skills, items. |
 | Xenosaga Episode III | *Party*: money, every character's level and stats. |
+| Yanya Caballista: City Skater | *Challenges*: challenges. |
 | Yu-Gi-Oh! The Duelists of the Roses | *Locations*: duel locations and wins and losses. |
 | Zone of the Enders | *Jehuty*: ammo of every sub-weapon and enemies defeated. |
 
@@ -2484,7 +2499,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>NES</strong> (5)</summary>
+<summary><strong>NES</strong> (6)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2493,6 +2508,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Dragon Warrior II | *Party*: every character's level, HP, MP, stats and items. |
 | Final Fantasy | Gil, orbs, ship and airship, items and key items, and every hero's class, level, HP, stats, weapons, armor, spells and spell charges. |
 | Kirby's Adventure | Every door, switch and cleared level, for all three slots. The completion rate follows. |
+| Zelda II: The Adventure of Link | *Link*: levels, containers, spells, items, and sword techniques. |
 
 </details>
 
@@ -2801,7 +2817,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>Nintendo DS</strong> (25)</summary>
+<summary><strong>Nintendo DS</strong> (26)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2828,6 +2844,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Pokémon Mystery Dungeon: Explorers of Time and Darkness | Money, rank points, the level, IQ, HP, stats, experience and moves of every Pokémon that joined, the bag, and every item in the storage. |
 | Pokémon Mystery Dungeon: Red Rescue Team and Blue Rescue Team | Money, rank points, the level, IQ, HP, stats, experience and moves of every Pokémon in your friend areas, the bag, and how many of each item the storage holds. |
 | Pokémon Ranger | *Records*: captures, Poké Assists, conversations, high scores and the other records. |
+| Professor Layton and the Unwound Future | *Progress*: picarats and hint coins. |
 | Solatorobo: Red the Hunter | Level, rings, P Crystals, Hunter Rank and quest points, every robot part, fuselage and racing craft, all quests, songs and theater scenes, and the library's counters. |
 | Sonic Rush | How far Sonic and Blaze have come, their lives, the Chaos Emeralds, Time Attack, the sound test and the best score of every act. |
 

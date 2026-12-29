@@ -1,0 +1,59 @@
+!kind|Speed Kings save
+!size|1060
+!has|Climax
+!le|18|u32|1|4|18
+!le|f38|u32|1|4|54
+Challenges>Hambusters: Do a boost start|f38|u32?1|
+Challenges>Hambusters: Jump for 250 feet|f3c|u32?1|
+Challenges>Hambusters: Wheelie for 1000 feet|f40|u32?1|
+Challenges>UberBurg: 8 powerbands|f44|u32?1|
+Challenges>UberBurg: Do 20 dings|f48|u32?1|
+Challenges>UberBurg: Endo for 200 feet|f4c|u32?1|
+Challenges>Dune Drive: 16 powerbands|f50|u32?1|
+Challenges>Dune Drive: Do 230 MPH past speed camera|f54|u32?1|
+Challenges>Dune Drive: Do 1 back flip|f58|u32?1|
+Challenges>Petrol Pastoral: Do 12 donuts|f5c|u32?1|
+Challenges>Petrol Pastoral: Jump for 250 feet|f60|u32?1|
+Challenges>Petrol Pastoral: Do handstand for 500 feet|f64|u32?1|
+Challenges>Freeway Abandon: 8 powerbands|f68|u32?1|
+Challenges>Freeway Abandon: Do 15 dings|f6c|u32?1|
+Challenges>Freeway Abandon: Wheelie for 1200 feet|f70|u32?1|
+Challenges>Lumber Run: Do 8 donuts|f74|u32?1|
+Challenges>Lumber Run: Do 20 dings|f78|u32?1|
+Challenges>Lumber Run: Do surfing powerdown for 200 feet|f7c|u32?1|
+Challenges>Capital Loop: Do not crash for 1 lap|f80|u32?1|
+Challenges>Capital Loop: Do 15 dings|f84|u32?1|
+Challenges>Capital Loop: Do standing wheelie for 1400 feet|f88|u32?1|
+Challenges>Mountain Pass: 12 powerbands|f8c|u32?1|
+Challenges>Mountain Pass: Do not crash for 1 lap|f90|u32?1|
+Challenges>Mountain Pass: Do handstand powerdown for 500 feet|f94|u32?1|
+Challenges>Mountain Pass: Do not crash during race|f98|u32?1|
+Challenges>Mountain Pass: Do 10 dings|f9c|u32?1|
+Challenges>Mountain Pass: Do standing wheelie for 1500 feet|fa0|u32?1|
+Challenges>Casino Run: Do not crash for 1 lap|fa4|u32?1|
+Challenges>Casino Run: Do 15 dings|fa8|u32?1|
+Challenges>Casino Run: Wheelie for 2000 feet|fac|u32?1|
+Challenges>Bridge Spin: 14 powerbands|fb0|u32?1|
+Challenges>Bridge Spin: Do not crash during race|fb4|u32?1|
+Challenges>Bridge Spin: Wheelie for 1600 feet|fb8|u32?1|
+Challenges>Lumber Run: 8 powerbands|fbc|u32?1|
+Challenges>Lumber Run: Jump for 270 feet|fc0|u32?1|
+Challenges>Lumber Run: Endo for 350 feet|fc4|u32?1|
+Challenges>Arizona Stars: Knock down 6 players|fc8|u32?1|
+Challenges>Arizona Stars: Do not crash during race|fcc|u32?1|
+Challenges>Arizona Stars: Do 1 front flip|fd0|u32?1|
+Challenges>Stein Bender: Knock down 6 players|fd4|u32?1|
+Challenges>Stein Bender: Do 160 MPH past speed camera|fd8|u32?1|
+Challenges>Stein Bender: Surf for 500 feet|fdc|u32?1|
+Challenges>Petrol Pastoral: Knock down 6 players|fe0|u32?1|
+Challenges>Petrol Pastoral: Do 170 MPH past speed camera|fe4|u32?1|
+Challenges>Petrol Pastoral: Do standing wheelie for 1500 feet|fe8|u32?1|
+Challenges>Sunny Detroit: Knock down 6 players|fec|u32?1|
+Challenges>Sunny Detroit: Do 170 MPH past speed camera|ff0|u32?1|
+Challenges>Sunny Detroit: Do pavement ride for 700 feet|ff4|u32?1|
+Challenges>Inner Limits: Knock down 6 players|ff8|u32?1|
+Challenges>Inner Limits: Do 180 MPH past speed camera|ffc|u32?1|
+Challenges>Inner Limits: Do surfing wheelie for 500 feet|1000|u32?1|
+Challenges>Snow Cap: Knock down 6 players|1004|u32?1|
+Challenges>Snow Cap: Do 190 MPH past speed camera|1008|u32?1|
+Challenges>Snow Cap: Do handstand for 600 feet|100c|u32?1|
