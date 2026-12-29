@@ -1,0 +1,22 @@
+name = "Super Mario 3D World"
+tab = "Levels"
+accent = [220, 60, 50]
+kind = "Super Mario 3D World save"
+markers = []
+subtitle = "GameData.bin from the Wii U or Switch version. Green Stars and stamps of every level. Close the emulator first."
+
+[[sections]]
+title = "Status"
+rows = [
+    ["Lives", "/Status/Lives"],
+    ["Coins", "/Status/Coins"],
+]
+
+[[tables]]
+title = "Levels"
+path = "/Levels"
+name = []
+cols = [
+    ["Green Stars", "/Green Stars"],
+    ["Stamp", "/Stamp"],
+]

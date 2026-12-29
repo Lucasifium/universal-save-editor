@@ -1,0 +1,20 @@
+name = "Between the Stars"
+tab = "Credits"
+accent = [86, 132, 196]
+markers = ["/0UltimoIndice/value", "/00Credits/value", "/00bpData/value"]
+subtitle = '''SaveFile.es3. The credits held in each of the game's stored saves. Close the game first.'''
+
+[[sections]]
+title = "Credits"
+rows = [
+    ["Save 1", "/00Credits/value"],
+    ["Save 2", "/01Credits/value"],
+    ["Save 3", "/02Credits/value"],
+    ["Save 4", "/03Credits/value"],
+    ["Save 5", "/04Credits/value"],
+    ["Save 6", "/05Credits/value"],
+    ["Save 7", "/06Credits/value"],
+    ["Save 8", "/07Credits/value"],
+    ["Save 9", "/08Credits/value"],
+    ["Save 10", "/09Credits/value"],
+]

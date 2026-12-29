@@ -1,0 +1,59 @@
+name = "Splatoon (Wii U)"
+tab = "Inkling"
+accent = [235, 110, 40]
+kind = "Splatoon save"
+markers = []
+subtitle = "save.dat from the game's save folder. Money, level, rank, Octo Valley upgrades and the abilities of your gear. Close the emulator first."
+tiles = [
+    ["Money", "/Status/Money"],
+    ["Level", "/Status/Level"],
+    ["Super Sea Snails", "/Status/Super Sea Snails"],
+]
+
+[[sections]]
+title = "Status"
+rows = [
+    ["Rank", "/Status/Rank"],
+    ["Rank points", "/Status/Rank points"],
+]
+
+[[sections]]
+title = "Octo Valley"
+rows = [
+    ["Power Eggs", "/Octo Valley/Power Eggs"],
+    ["Hero Shot", "/Octo Valley/Hero Shot"],
+    ["Ink tank", "/Octo Valley/Ink tank"],
+    ["Splat Bomb", "/Octo Valley/Splat Bomb"],
+    ["Burst Bomb", "/Octo Valley/Burst Bomb"],
+    ["Seeker", "/Octo Valley/Seeker"],
+]
+
+[[tables]]
+title = "Headgear"
+path = "/Headgear"
+name = []
+cols = [
+    ["Ability 1", "/Ability 1"],
+    ["Ability 2", "/Ability 2"],
+    ["Ability 3", "/Ability 3"],
+]
+
+[[tables]]
+title = "Clothes"
+path = "/Clothes"
+name = []
+cols = [
+    ["Ability 1", "/Ability 1"],
+    ["Ability 2", "/Ability 2"],
+    ["Ability 3", "/Ability 3"],
+]
+
+[[tables]]
+title = "Shoes"
+path = "/Shoes"
+name = []
+cols = [
+    ["Ability 1", "/Ability 1"],
+    ["Ability 2", "/Ability 2"],
+    ["Ability 3", "/Ability 3"],
+]

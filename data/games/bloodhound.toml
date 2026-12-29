@@ -1,0 +1,23 @@
+name = "Bloodhound"
+tab = "Player"
+accent = [170, 40, 40]
+kind = "Unreal Engine save (StorySaveGame)"
+markers = ["/DemonEnergy", "/OwnedGunsBP", "/OwnedAmmo"]
+subtitle = '''AutoSave.sav and QuickSave.sav. Health, armor, demon energy and ammo. Close the game first.'''
+tiles = [["Health", "/Health"], ["Armor", "/Armor"]]
+
+[[sections]]
+title = "Player"
+rows = [["Health", "/Health"], ["Armor", "/Armor"], ["Max armor", "/MaxArmor"], ["Demon energy", "/DemonEnergy"]]
+
+[[sections]]
+title = "Ammo"
+rows = [
+    ["Revolver", "/OwnedAmmo/Revolver"],
+    ["Shotgun", "/OwnedAmmo/Shotgun"],
+    ["Rifle", "/OwnedAmmo/Rifle"],
+    ["Bolts", "/OwnedAmmo/Bolt"],
+    ["Explosives", "/OwnedAmmo/Explosive"],
+    ["Fuel", "/OwnedAmmo/Fuel"],
+    ["Energy", "/OwnedAmmo/Energy"],
+]

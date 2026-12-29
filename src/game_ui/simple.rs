@@ -160,9 +160,10 @@ const COTL: &str = "Cult of the Lamb";
 /// Kept as JSON by some versions and packed by others, with the same names in both.
 const OUTER_WILDS: &str = "Outer Wilds";
 
-/// Games that keep their saves the way an older one does: the older game's name, and a place only
-/// the newer game's saves have.
-const NEWER_GAME: [(&str, &str); 1] = [("Journey to the Savage Planet", "/SaveGameData/HomeSaveData")];
+/// Saves that look like a game's but aren't for its screen: the screen's name, and a place only the
+/// others have (a newer game with the same layout; Overcooked! 2 on the Switch, whose files hold a
+/// checksum of their own).
+const OTHER_SAVES: [(&str, &str); 2] = [("Journey to the Savage Planet", "/SaveGameData/HomeSaveData"), ("Overcooked! 2", "/^m_Keys=CRC32/m_Entries")];
 
 impl Spec {
     pub(crate) fn matches(&self, kind: &str, root: &Value) -> bool {
@@ -172,7 +173,7 @@ impl Spec {
         };
         kind_ok
             && self.markers.iter().all(|m| root.pointer(&resolve(root, m)).is_some())
-            && !NEWER_GAME.iter().any(|(older, place)| self.name == *older && root.pointer(place).is_some())
+            && !OTHER_SAVES.iter().any(|(name, place)| self.name == *name && root.pointer(&resolve(root, place)).is_some())
     }
 }
 
@@ -457,7 +458,8 @@ mod deep {
 /// Whether the field `key` of `v` is the text or number `want`.
 fn holds(v: &Value, key: &str, want: &str) -> bool {
     // `value~1#text` looks at the text inside `value`.
-    let field = if key.contains("~1") { v.pointer(&format!("/{}", key.replace("~1", "/"))) } else { v.get(key) };
+    // In a list, `key` is a place (`=?0=gold` finds a pair that starts with "gold").
+    let field = if key.contains("~1") || v.is_array() { v.pointer(&format!("/{}", key.replace("~1", "/"))) } else { v.get(key) };
     field.is_some_and(|x| x.as_str().map_or_else(|| x.to_string() == want, |s| s == want))
 }
 
