@@ -75095,6 +75095,60 @@ Game screen: your cash
 Game screen: your hero's stats, health and gold
 = 遊戲介面：英雄的屬性、生命值和金幣
 
+1.save (one file per slot) from Ubisoft Game Launcher\\savegames\\<account>\\4. Florins, and the smoke bombs, throwing knives, poison and bullets Ezio carries. Close the game first.
+= Ubisoft Game Launcher\\savegames\\<account>\\4 中的 1.save（每個存檔位一個檔案）。弗羅林金幣，以及 Ezio 攜帶的煙霧彈、飛刀、毒藥和子彈。請先關閉遊戲。
+
+<letters and numbers>.dat (one file per save) from %USERPROFILE%\\AppData\\LocalLow\\Baked Games\\Prison Simulator\\Data. Money, skill points and what you carry. Close the game first.
+= %USERPROFILE%\\AppData\\LocalLow\\Baked Games\\Prison Simulator\\Data 中的 <字母和數字>.dat（每個存檔一個檔案）。金錢、技能點和隨身物品。請先關閉遊戲。
+
+<name>.lea from the League folder. The points of each driver. Close the game first.
+= League 資料夾中的 <name>.lea。每位車手的積分。請先關閉遊戲。
+
+A .JSG file from the game's own folder. The energy left, up to 1,000,000. Close the game first.
+= 遊戲資料夾中的 .JSG 檔案。剩餘能量，最多 1,000,000。請先關閉遊戲。
+
+A .LBA file from the SAVE folder (the game is also called Relentless: Twinsen's Adventure). Kashes, health, magic points and clovers. Close the game first.
+= SAVE 資料夾中的 .LBA 檔案（遊戲又名 Relentless: Twinsen's Adventure）。卡什幣、生命值、魔法點數和四葉草。請先關閉遊戲。
+
+Game screen: Ezio's florins, smoke bombs, throwing knives, poison and bullets
+= 遊戲畫面：Ezio 的弗羅林金幣、煙霧彈、飛刀、毒藥和子彈
+
+Game screen: energy
+= 遊戲畫面：能量
+
+Game screen: kashes, health, magic points and clovers
+= 遊戲畫面：卡什幣、生命值、魔法點數和四葉草
+
+Game screen: money, the prison's funds, skill points and what you carry
+= 遊戲畫面：金錢、監獄資金、技能點和隨身物品
+
+Game screen: score
+= 遊戲畫面：得分
+
+Game screen: the money of each saved game
+= 遊戲畫面：每個存檔的金錢
+
+Game screen: the points of each driver in a league
+= 遊戲畫面：聯賽中每位車手的積分
+
+Guard
+= 獄警
+
+Prison funds
+= 監獄資金
+
+SAVEGAME.DBS from the game folder, or a .SGM file of Wizardry Gold. Gold, experience, attributes and spell points. Close the game first.
+= 遊戲資料夾中的 SAVEGAME.DBS，或 Wizardry Gold 的 .SGM 檔案。金幣、經驗、屬性和法術點數。請先關閉遊戲。
+
+Save<number>.aww from the game's own folder. The score. Close the game first.
+= 遊戲資料夾中的 Save<number>.aww。得分。請先關閉遊戲。
+
+SavefileSet_0.dat from the save_steam folder. The money of each saved game. Close the game first.
+= save_steam 資料夾中的 SavefileSet_0.dat。每個存檔的金錢。請先關閉遊戲。
+
+Score when the level began
+= 關卡開始時的得分
+
 Green loot
 = 綠色戰利品
 
