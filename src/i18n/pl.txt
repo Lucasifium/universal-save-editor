@@ -47380,8 +47380,8 @@ Saves from patch 2.0 and older keep the level, street cred and attributes in a w
 Game screen: money and driver name of a career profile file (the PC game); the file's three checksums are made again on save, and the career stage is shown
 = Ekran gry: pieniądze i nazwa kierowcy z pliku profilu kariery (gra na PC); trzy sumy kontrolne pliku są liczone ponownie przy zapisie, a etap kariery jest wyświetlany
 
-A career profile of the PC game (54,966 bytes, no extension); the file's three checksums are made again on save. The career stage is shown only (0 is the intro, 1 to 5 the career, 6 after it).
-= Profil kariery z gry na PC (54 966 bajtów, bez rozszerzenia); trzy sumy kontrolne pliku są liczone ponownie przy zapisie. Etap kariery jest tylko wyświetlany (0 to intro, od 1 do 5 kariera, 6 po niej).
+A career profile of the PC game (54,966 bytes, no extension) or a GameCube save (.gci); the file's three checksums are made again on save. The career stage is shown only (0 is the intro, 1 to 5 the career, 6 after it).
+= Profil kariery z gry na PC (54 966 bajtów, bez rozszerzenia) albo zapis z GameCube (.gci); trzy sumy kontrolne pliku są liczone ponownie przy zapisie. Etap kariery jest tylko wyświetlany (0 to intro, od 1 do 5 kariera, 6 po niej).
 
 Driver name
 = Nazwa kierowcy
@@ -80723,6 +80723,63 @@ systemData (title id 01007AD00013E000)
 wiiking2.sav (title id 01002DA013484000)
 = wiiking2.sav (title id 01002DA013484000)
 
+A Game Boy save from an emulator or a cartridge. You can change the money and each character's HP and stats.
+= Zapis z Game Boya, z emulatora lub kartridża. Można zmienić: pieniądze oraz PŻ i statystyki każdej postaci.
+
+A Game Boy save from an emulator or a cartridge. You can change the money and each character's level, HP and MP.
+= Zapis z Game Boya, z emulatora lub kartridża. Można zmienić: pieniądze oraz poziom, PŻ i PM każdej postaci.
+
+An NES save from an emulator or a cartridge. You can change the money and each character's level, experience and HP.
+= Zapis z NES-a, z emulatora lub kartridża. Można zmienić: pieniądze oraz poziom, doświadczenie i PŻ każdej postaci.
+
+A saved game (.pir) from the game's save disk. You can change the gold.
+= Zapis gry (.pir) z dyskietki z zapisami. Można zmienić złoto.
+
+A saved game (CIVIL0.SVE) from the game's save disk. You can change your gold, government and advances, your rivals' gold, and the size, food, shields and buildings of your cities.
+= Zapis gry (CIVIL0.SVE) z dyskietki z zapisami. Można zmienić swoje złoto, ustrój i odkrycia, złoto rywali oraz wielkość, żywność, tarcze i budynki swoich miast.
+
+A saved game (save01.mm3) from the game's save disk. You can change the party's gold, gems and food, and each character's level, experience, points and attributes.
+= Zapis gry (save01.mm3) z dyskietki z zapisami. Można zmienić złoto, klejnoty i żywność drużyny oraz poziom, doświadczenie, punkty i atrybuty każdej postaci.
+
+One character to a file. Copy it off the game's save disk or drawer, and put it back afterwards. You can change the experience, Hit Points, abilities and money.
+= Jedna postać w pliku. Skopiuj go z dyskietki lub folderu z zapisami gry, a potem odłóż z powrotem. Można zmienić doświadczenie, punkty życia, cechy i pieniądze.
+
+The game's save disk or drawer: an Amiga emulator keeps a save disk as an .adf image, and a game installed on a hard disk keeps its saves in its own drawer
+= Dyskietka lub folder z zapisami gry: emulator Amigi trzyma dyskietkę z zapisami jako obraz .adf, a gra zainstalowana na dysku twardym trzyma zapisy we własnym folderze
+
+Game screen: experience, Hit Points, abilities and money of a character
+= Ekran gry: doświadczenie, punkty życia, cechy i pieniądze postaci
+
+Game screen: GP, and each character's HP and stats
+= Ekran gry: GP oraz PŻ i statystyki każdej postaci
+
+Game screen: GP, and each character's level, HP, MP and stats
+= Ekran gry: GP oraz poziom, PŻ, PM i statystyki każdej postaci
+
+Game screen: gold, and each character's level, experience, HP and MP
+= Ekran gry: złoto oraz poziom, doświadczenie, PŻ i PM każdej postaci
+
+Game screen: gold, gems and food, and each character's level, experience, points and attributes
+= Ekran gry: złoto, klejnoty i żywność oraz poziom, doświadczenie, punkty i atrybuty każdej postaci
+
+Game screen: gold, government, advances, the rivals' gold, and the size, food, shields and buildings of your cities
+= Ekran gry: złoto, ustrój, odkrycia, złoto rywali oraz wielkość, żywność, tarcze i budynki twoich miast
+
+Game screen: money, and each party member's level, HP and MP
+= Ekran gry: pieniądze oraz poziom, PŻ i PM każdego członka drużyny
+
+Game screen: money, the bank, and each character's level, experience, HP, PP and stats
+= Ekran gry: pieniądze, bank oraz poziom, doświadczenie, PŻ, PP i statystyki każdej postaci
+
+Abilities now
+= Obecne cechy
+
+Advances
+= Odkrycia
+
+Cleric
+= Kleryk
+
 Tasks
 = Zadania
 
@@ -81038,6 +81095,48 @@ Club
 Fight
 = Walka
 
+Government
+= Ustrój
+
+Magic-User
+= Mag
+
+Mfg. Plant
+= Fabryka
+
+Palace
+= Pałac
+
+Paladin
+= Paladyn
+
+Research so far
+= Dotychczasowe badania
+
+Strength %
+= Siła %
+
+A GameCube save (.gci). You can change the terabytes that pay for upgrades. The game keeps them in two counts.
+= Zapis z GameCube (.gci). Możesz zmienić terabajty, którymi płacisz za ulepszenia. Gra trzyma je w dwóch licznikach.
+
+An SNES save from an emulator or a cartridge. You can change the gold and how many of each item you carry.
+= Zapis z SNES z emulatora lub kartridża. Możesz zmienić złoto i liczbę każdego niesionego przedmiotu.
+
+An SNES save from an emulator or a cartridge. You can change the money and each character's experience, HP, AP and stats.
+= Zapis z SNES z emulatora lub kartridża. Możesz zmienić pieniądze oraz doświadczenie, PŻ, PA i statystyki każdej postaci.
+
+Game screen: money, and each character's experience, HP, AP and stats
+= Ekran gry: pieniądze oraz doświadczenie, PŻ, PA i statystyki każdej postaci
+
+Game screen: terabytes
+= Ekran gry: terabajty
+
+Terabytes, first count
+= Terabajty, pierwszy licznik
+
+Terabytes, second count
+= Terabajty, drugi licznik
+
 Shoot
 = Strzelanie
 
@@ -81052,6 +81151,12 @@ Anti-magic
 
 Anti-fire
 = Ochrona przed ogniem
+
+Game screen: each character's HP and BP
+= Ekran gry: PŻ i BP każdej postaci
+
+An NES save from an emulator or a cartridge. You can change each character's HP and BP.
+= Zapis z NES-a, z emulatora lub kartridża. Można zmienić: PŻ i BP każdej postaci.
 
 Game screen: gold and every character's level, HP and AP
 = Ekran gry: złoto i poziom, HP i AP każdej postaci
@@ -81172,6 +81277,18 @@ Jewels
 
 Raises every alchemy ingredient to 99, the most the game lets you carry.
 = Ustawia każdy składnik alchemiczny na 99, czyli tyle, ile gra pozwala nosić.
+
+Game screen: gold, HP and MP
+= Ekran gry: złoto, PŻ i PM
+
+A Game Boy save from an emulator or a cartridge. You can change the gold, HP and MP.
+= Zapis z Game Boya, z emulatora lub kartridża. Można zmienić: złoto, PŻ i PM.
+
+Game screen: gold, items, and each character's HP, MP and stats
+= Ekran gry: złoto, przedmioty oraz PŻ, PM i statystyki każdej postaci
+
+A Game Boy save of the Japanese version (Selection II) from an emulator or a cartridge. You can change the gold, the items, and each character's HP, MP and stats.
+= Zapis z Game Boya z wersji japońskiej (Selection II), z emulatora lub kartridża. Można zmienić: złoto, przedmioty oraz PŻ, PM i statystyki każdej postaci.
 
 Save 1: materials
 = Zapis 1: materiały
@@ -81412,9 +81529,6 @@ Outing Tickets
 
 Miis
 = Mii
-
-Cleric
-= Kapłan
 
 Pop Star
 = Gwiazda pop

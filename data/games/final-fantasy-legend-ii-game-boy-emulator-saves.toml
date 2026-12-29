@@ -1,0 +1,63 @@
+name = "Final Fantasy Legend II (Game Boy, emulator saves)"
+tab = "Party"
+accent = [150, 110, 60]
+kind = "Final Fantasy Legend II save"
+markers = ["/Info/Slots in use"]
+subtitle = "A Game Boy save from an emulator or a cartridge. You can change the money and each character's HP and stats."
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["GP", "/Slot 1/General/GP"],
+]
+
+[[tables]]
+title = "Slot 1: characters"
+path = "/Slot 1/Characters"
+name = []
+cols = [
+    ["HP", "/HP"],
+    ["Max HP", "/Max HP"],
+    ["Strength", "/Strength"],
+    ["Agility", "/Agility"],
+    ["Mana", "/Mana"],
+    ["Defense", "/Defense"],
+]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["GP", "/Slot 2/General/GP"],
+]
+
+[[tables]]
+title = "Slot 2: characters"
+path = "/Slot 2/Characters"
+name = []
+cols = [
+    ["HP", "/HP"],
+    ["Max HP", "/Max HP"],
+    ["Strength", "/Strength"],
+    ["Agility", "/Agility"],
+    ["Mana", "/Mana"],
+    ["Defense", "/Defense"],
+]
+
+[[sections]]
+title = "Slot 3"
+rows = [
+    ["GP", "/Slot 3/General/GP"],
+]
+
+[[tables]]
+title = "Slot 3: characters"
+path = "/Slot 3/Characters"
+name = []
+cols = [
+    ["HP", "/HP"],
+    ["Max HP", "/Max HP"],
+    ["Strength", "/Strength"],
+    ["Agility", "/Agility"],
+    ["Mana", "/Mana"],
+    ["Defense", "/Defense"],
+]

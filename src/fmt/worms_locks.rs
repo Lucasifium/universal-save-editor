@@ -1,8 +1,11 @@
 //! Worms 3D and Worms Forts: Under Siege saves (`SaveGame.xom`), in the container of the later
 //! games: one object for everything that has to be unlocked, with its name, its group and whether
-//! it is still locked. The `defsave.xom` that comes with Worms 3D has every lock closed.
+//! it is still locked. The `defsave.xom` that comes with Worms 3D has every lock closed. The
+//! GameCube game keeps the same file behind the banner and icon of its `.gci`, under a CRC-32.
 
+use super::bytes::{size_be_at, u32_be_at};
 use super::fields::{Builder, Checksum};
+use super::sums::crc32_msb;
 use super::uprops::u32_at;
 use super::worms_xom::{label, short, File};
 use crate::i18n::tx;
@@ -105,8 +108,46 @@ fn put(d: &mut Vec<u8>, changes: &[(Arc<str>, String)]) -> Result<(), String> {
     Ok(())
 }
 
+/// What stands before the save in a `.gci`: the head of the memory card, then the checksum of
+/// everything after it, the length of the front part and the length of the save.
+const CARD: usize = 0x40;
+
+/// Where the save is in a GameCube file.
+fn gamecube(d: &[u8]) -> Option<Range<usize>> {
+    if !d.starts_with(b"GWM") {
+        return None;
+    }
+    let at = CARD.checked_add(size_be_at(d, CARD + 4)?)?;
+    let end = at.checked_add(size_be_at(d, CARD + 8)?)?;
+    (at > CARD + 12 && end <= d.len()).then_some(at..end)
+}
+
+pub fn looks_gamecube(d: &[u8]) -> bool {
+    gamecube(d).is_some_and(|r| File::read(&d[r.clone()], true).is_some_and(|f| locks(&f, &d[r.clone()]).is_some()) && u32_be_at(d, CARD) == Some(crc32_msb(0, &d[CARD + 4..r.end])))
+}
+
+pub fn parse_gamecube(d: &[u8]) -> Result<TreeDoc, String> {
+    let r = gamecube(d).ok_or("This is not a Worms save.")?;
+    read(&d[r], Some(d))
+}
+
+/// The edited save back in its GameCube file.
+fn onto_card(file: &[u8], save: &[u8]) -> Vec<u8> {
+    let mut out = file.to_vec();
+    if let Some(r) = gamecube(file).filter(|r| r.len() == save.len()) {
+        out[r.clone()].copy_from_slice(save);
+        let sum = crc32_msb(0, &out[CARD + 4..r.end]);
+        out[CARD..CARD + 4].copy_from_slice(&sum.to_be_bytes());
+    }
+    out
+}
+
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let file = File::new(d).ok_or("This is not a Worms save.")?;
+    read(d, None)
+}
+
+fn read(d: &[u8], card: Option<&[u8]>) -> Result<TreeDoc, String> {
+    let file = File::read(d, card.is_some()).ok_or("This is not a Worms save.")?;
     let (early, locks) = locks(&file, d).ok_or("This Worms save has nothing to unlock.")?;
     let groups: &[(usize, &str)] = if early { &GROUPS_3D } else { &GROUPS_FORTS };
     let mut b = Builder::new(d);
@@ -128,6 +169,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     b.info(&["Progress", tx("Unlocked")], format!("{open} / {all}"));
+    if let Some(card) = card {
+        b.inside(card, onto_card);
+    }
     Ok(b.finish_with(if early { WORMS_3D } else { FORTS }, Checksum::None, Some(put)))
 }
 
@@ -184,6 +228,32 @@ mod tests {
         let out = doc.to_bytes().unwrap();
         assert_eq!(out.iter().zip(&d).filter(|(a, b)| a != b).count(), 1);
         assert_eq!(parse(&out).unwrap().view["Progress"]["Unlocked"], "2 / 3");
+    }
+
+    #[test]
+    fn worms_3d_on_the_gamecube() {
+        let mut save = early();
+        let own = save.len();
+        // The end of a longer save that was there before.
+        save.extend(b"CTNR\0\0\0\x01\x01\x05\0\0\0");
+        let mut d = b"GWME51\0\0Worms3DSave".to_vec();
+        d.resize(CARD + 4, 0);
+        d.extend(0x2Cu32.to_be_bytes());
+        d.extend((save.len() as u32).to_be_bytes());
+        d.resize(CARD + 0x2C, 1);
+        d.extend(&save);
+        d.resize(d.len() + 40, 0);
+        let sum = crc32_msb(0, &d[CARD + 4..CARD + 0x2C + save.len()]);
+        d[CARD..CARD + 4].copy_from_slice(&sum.to_be_bytes());
+        let mut doc = crate::fmt::parse_binary(&d).unwrap();
+        assert_eq!(doc.kind_name, WORMS_3D);
+        assert_eq!(doc.to_bytes().unwrap(), d);
+        assert_eq!(doc.view["Progress"]["Unlocked"], "1 / 3");
+        doc.set("/Voices/French Lover/Unlocked", true.into()).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert!(looks_gamecube(&out));
+        assert_eq!(out[CARD + 0x2C + own..], d[CARD + 0x2C + own..]);
+        assert_eq!(parse_gamecube(&out).unwrap().view["Progress"]["Unlocked"], "2 / 3");
     }
 
     #[test]

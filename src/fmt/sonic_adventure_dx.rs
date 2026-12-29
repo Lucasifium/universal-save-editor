@@ -1,5 +1,6 @@
 //! Sonic Adventure DX saves (`SonicDX01.snc`): one fixed table of 1392 bytes with a CRC-16 of the
-//! rest in front. Places from the headers of the SADX Mod Loader.
+//! rest in front. Places from the headers of the SADX Mod Loader. The GameCube game keeps the same
+//! table with its numbers the other way around, behind the banner and icon of its `.gci` file.
 
 use super::fields::{Builder, Checksum, Kind};
 use crate::i18n::tx;
@@ -9,6 +10,8 @@ pub const KIND: &str = "Sonic Adventure DX save";
 
 const SIZE: usize = 1392;
 const PLAYED: usize = 4;
+/// Where the table is in a GameCube save.
+const GAMECUBE: usize = 0x1480;
 const EMBLEMS: usize = 576;
 const LIVES: usize = 594;
 const EVENTS: usize = 608;
@@ -50,7 +53,35 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
         return Err("This is not a Sonic Adventure DX save.".into());
     }
-    let mut b = Builder::new(d);
+    Ok(read(Builder::new(d), d).finish(KIND, Checksum::Custom(|d| {
+        let sum = sum(d);
+        d[..PLAYED].copy_from_slice(&sum.to_le_bytes());
+    })))
+}
+
+pub fn looks_gamecube(d: &[u8]) -> bool {
+    d.len() == 0x2040
+        && d.starts_with(b"GXS")
+        && d[8..].starts_with(b"SONICADVENTURE_DX_PLAYRECORD")
+        && d[GAMECUBE..GAMECUBE + PLAYED] == sum(&d[GAMECUBE..GAMECUBE + SIZE]).to_be_bytes()
+}
+
+pub fn parse_gamecube(d: &[u8]) -> Result<TreeDoc, String> {
+    if !looks_gamecube(d) {
+        return Err("This is not a Sonic Adventure DX save.".into());
+    }
+    let table = &d[GAMECUBE..GAMECUBE + SIZE];
+    let mut b = Builder::new(table);
+    b.big_endian = true;
+    let mut b = read(b, table);
+    b.inside(d, |file, table| [&file[..GAMECUBE], table, &file[GAMECUBE + SIZE..]].concat());
+    Ok(b.finish(KIND, Checksum::Custom(|d| {
+        let sum = sum(d);
+        d[..PLAYED].copy_from_slice(&sum.to_be_bytes());
+    })))
+}
+
+fn read<'a>(mut b: Builder<'a>, d: &[u8]) -> Builder<'a> {
     let ones = |at: usize, len: usize| d[at..at + len].iter().map(|n| n.count_ones()).sum::<u32>();
     b.ranged(&["Save", tx("Black market rings")], RINGS, Kind::I32, 0, MOST_RINGS);
     b.info(&["Save", tx("Emblems")], ones(EMBLEMS, 17).min(MOST_EMBLEMS));
@@ -62,10 +93,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for (label, event) in UPGRADES {
         b.tick(&["Upgrades", label, "Found"], EVENTS + event / 8, Kind::U8, event as u32 % 8);
     }
-    Ok(b.finish(KIND, Checksum::Custom(|d| {
-        let sum = sum(d);
-        d[..PLAYED].copy_from_slice(&sum.to_le_bytes());
-    })))
+    b
 }
 
 #[cfg(test)]
@@ -92,5 +120,25 @@ mod tests {
         assert_eq!((out[RINGS..RINGS + 2].to_vec(), out[LIVES], out[EVENTS + 17]), (5_000u16.to_le_bytes().to_vec(), 99, 0x20));
         d[RINGS] ^= 1;
         assert!(!looks(&d));
+    }
+
+    #[test]
+    fn a_gamecube_save_reads_the_same_table() {
+        let mut d = b"GXSE8P\xFF\0SONICADVENTURE_DX_PLAYRECORD_1".to_vec();
+        d.resize(0x2040, 0);
+        d[GAMECUBE + RINGS..][..4].copy_from_slice(&500u32.to_be_bytes());
+        d[GAMECUBE + LIVES] = 9;
+        let seal = |d: &mut [u8]| {
+            let sum = sum(&d[GAMECUBE..GAMECUBE + SIZE]);
+            d[GAMECUBE..GAMECUBE + PLAYED].copy_from_slice(&sum.to_be_bytes());
+        };
+        seal(&mut d);
+        let mut doc = crate::fmt::parse_binary(&d).unwrap();
+        assert_eq!((doc.kind_name.as_str(), doc.to_bytes().unwrap() == d), (KIND, true));
+        assert_eq!((doc.view["Save"]["Black market rings"].as_i64(), doc.view["Characters"]["Sonic"]["Lives"].as_i64()), (Some(500), Some(9)));
+        doc.set("/Save/Black market rings", 99_999.into()).unwrap();
+        d[GAMECUBE + RINGS..][..4].copy_from_slice(&99_999u32.to_be_bytes());
+        seal(&mut d);
+        assert_eq!(doc.to_bytes().unwrap(), d);
     }
 }

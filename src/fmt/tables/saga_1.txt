@@ -1,0 +1,15 @@
+!kind|The Final Fantasy Legend save
+!size|200
+!cipher|saga
+!is|fc|1be4
+!not|8|u16
+General>GP|8d|c24|0..999999
+%Characters|0|1f|Character 1=0|Character 2=1|Character 3=2|Character 4=3
+?8|u16|9999
+HP|6|u16|0..999
+Max HP|8|u16|1..999
+Strength|b|u8|0..99
+Defense|c|u8|0..99
+Agility|d|u8|0..99
+Mana|e|u8|0..99
+%

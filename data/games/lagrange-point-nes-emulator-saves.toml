@@ -1,0 +1,45 @@
+name = "Lagrange Point (NES, emulator saves)"
+tab = "Party"
+accent = [70, 90, 170]
+kind = "Lagrange Point save"
+markers = ["/Info/Slots in use"]
+subtitle = "An NES save from an emulator or a cartridge. You can change each character's HP and BP."
+
+[[tables]]
+title = "Slot 1: characters"
+path = "/Slot 1/Characters"
+name = []
+cols = [
+    ["Level", "/Level"],
+    ["Experience", "/Experience"],
+    ["HP", "/HP"],
+    ["Max HP", "/Max HP"],
+    ["BP", "/BP"],
+    ["Max BP", "/Max BP"],
+]
+
+[[tables]]
+title = "Slot 2: characters"
+path = "/Slot 2/Characters"
+name = []
+cols = [
+    ["Level", "/Level"],
+    ["Experience", "/Experience"],
+    ["HP", "/HP"],
+    ["Max HP", "/Max HP"],
+    ["BP", "/BP"],
+    ["Max BP", "/Max BP"],
+]
+
+[[tables]]
+title = "Slot 3: characters"
+path = "/Slot 3/Characters"
+name = []
+cols = [
+    ["Level", "/Level"],
+    ["Experience", "/Experience"],
+    ["HP", "/HP"],
+    ["Max HP", "/Max HP"],
+    ["BP", "/BP"],
+    ["Max BP", "/Max BP"],
+]

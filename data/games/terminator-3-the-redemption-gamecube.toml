@@ -1,0 +1,48 @@
+name = "Terminator 3: The Redemption (GameCube)"
+tab = "Terabytes"
+accent = [170, 50, 50]
+kind = "Terminator 3: The Redemption save"
+markers = ["/Info/Slots in use"]
+subtitle = "A GameCube save (.gci). You can change the terabytes that pay for upgrades. The game keeps them in two counts."
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Terabytes, first count", "/Slot 1/General/Terabytes, first count"],
+    ["Terabytes, second count", "/Slot 1/General/Terabytes, second count"],
+]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Terabytes, first count", "/Slot 2/General/Terabytes, first count"],
+    ["Terabytes, second count", "/Slot 2/General/Terabytes, second count"],
+]
+
+[[sections]]
+title = "Slot 3"
+rows = [
+    ["Terabytes, first count", "/Slot 3/General/Terabytes, first count"],
+    ["Terabytes, second count", "/Slot 3/General/Terabytes, second count"],
+]
+
+[[sections]]
+title = "Slot 4"
+rows = [
+    ["Terabytes, first count", "/Slot 4/General/Terabytes, first count"],
+    ["Terabytes, second count", "/Slot 4/General/Terabytes, second count"],
+]
+
+[[sections]]
+title = "Slot 5"
+rows = [
+    ["Terabytes, first count", "/Slot 5/General/Terabytes, first count"],
+    ["Terabytes, second count", "/Slot 5/General/Terabytes, second count"],
+]
+
+[[sections]]
+title = "Slot 6"
+rows = [
+    ["Terabytes, first count", "/Slot 6/General/Terabytes, first count"],
+    ["Terabytes, second count", "/Slot 6/General/Terabytes, second count"],
+]

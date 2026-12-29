@@ -1,0 +1,78 @@
+name = "Lufia & The Fortress of Doom (SNES, emulator saves)"
+tab = "Party"
+accent = [60, 110, 170]
+kind = "Lufia & The Fortress of Doom save"
+markers = ["/Info/Slots in use"]
+subtitle = "An SNES save from an emulator or a cartridge. You can change the gold and how many of each item you carry."
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Gold", "/Slot 1/General/Gold"],
+]
+
+[[tables]]
+title = "Slot 1: characters"
+path = "/Slot 1/Party"
+name = []
+cols = [
+    ["Level", "/Level"],
+    ["HP", "/HP"],
+    ["MP", "/MP"],
+]
+
+[[tables]]
+title = "Slot 1: items"
+path = "/Slot 1/Items"
+name = []
+cols = [
+    ["Quantity", ""],
+]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Gold", "/Slot 2/General/Gold"],
+]
+
+[[tables]]
+title = "Slot 2: characters"
+path = "/Slot 2/Party"
+name = []
+cols = [
+    ["Level", "/Level"],
+    ["HP", "/HP"],
+    ["MP", "/MP"],
+]
+
+[[tables]]
+title = "Slot 2: items"
+path = "/Slot 2/Items"
+name = []
+cols = [
+    ["Quantity", ""],
+]
+
+[[sections]]
+title = "Slot 3"
+rows = [
+    ["Gold", "/Slot 3/General/Gold"],
+]
+
+[[tables]]
+title = "Slot 3: characters"
+path = "/Slot 3/Party"
+name = []
+cols = [
+    ["Level", "/Level"],
+    ["HP", "/HP"],
+    ["MP", "/MP"],
+]
+
+[[tables]]
+title = "Slot 3: items"
+path = "/Slot 3/Items"
+name = []
+cols = [
+    ["Quantity", ""],
+]
