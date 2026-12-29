@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- New game: Baten Kaitos I & II HD Remaster (money and the level, HP and stats of all six characters of the first game).
 - New game: Dungeon Keeper, with Deeper Dungeons (gold, and the rooms, spells, traps and doors you can use).
 - New game: Yo-kai Watch 2 for the 3DS (money, the level of each Yo-kai, items and equipment).
 - New game: Yo-kai Watch for the 3DS (money, the level of each Yo-kai, items and equipment).

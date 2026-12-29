@@ -80872,3 +80872,9 @@ A .SAV file from the game's SAVE folder, or from Deeper Dungeons. Your gold, and
 
 Game screen: gold, and the rooms, spells, traps and doors you can use
 = Spielansicht: Gold sowie die nutzbaren Räume, Zauber, Fallen und Türen
+
+Game screen: money and the level, HP and stats of all six characters of the first game
+= Spielansicht: Geld sowie Level, HP und Werte aller sechs Charaktere des ersten Spiels
+
+data1, data2 and so on in Batenkaitos1\Batenkaitos_Data\sd\py. You can change money and the level, HP and stats of all six characters of the first game.
+= data1, data2 usw. in Batenkaitos1\Batenkaitos_Data\sd\py. Änderbar sind: Geld sowie Level, HP und Werte aller sechs Charaktere des ersten Spiels.

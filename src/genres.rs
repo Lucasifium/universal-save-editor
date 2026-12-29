@@ -38,6 +38,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Monster Rancher 4 (PlayStation 2)", "simulation"),
     ("Extermination (PlayStation 2)", "action"),
     ("Armored Core: Project Phantasma (PlayStation)", "action"),
+    ("Baten Kaitos I & II HD Remaster", "rpg"),
     ("Battlestar Galactica (PlayStation 2)", "action"),
     ("Battlestations: Pacific", "strategy"),
     ("Beat Down: Fists of Vengeance (PlayStation 2)", "action"),

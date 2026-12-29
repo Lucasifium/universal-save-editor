@@ -1,0 +1,21 @@
+!kind|Baten Kaitos HD save
+!game
+!size|bfd8
+!big
+!not|f76|u16
+!not|f7e|u8
+!le|f74|u16|9999|44|6
+!le|f76|u16|9999|44|6
+!le|f7e|u8|99|44|6
+!le|f7f|u8|6|44|6
+!le|8e18|u32|99999
+Party>Money|8e18|u32|0..99999
+%Characters|f74|44|Kalas=0|Xelha=1|Gibari=2|Lyude=3|Savyna=4|Mizuti=5
+Level|a|u8|1..99
+HP|0|u16|0..9999
+Max HP|2|u16|1..9999
+Deck Class|b|u8|0..6
+Attack|18|f32|0..999
+Defense|1c|f32|0..999
+Agility|20|f32|0..999
+Vitality|24|f32|0..999

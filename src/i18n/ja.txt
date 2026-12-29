@@ -80873,3 +80873,9 @@ A .SAV file from the game's SAVE folder, or from Deeper Dungeons. Your gold, and
 
 Game screen: gold, and the rooms, spells, traps and doors you can use
 = ゲーム画面: ゴールドと、使える部屋、呪文、罠、扉
+
+Game screen: money and the level, HP and stats of all six characters of the first game
+= ゲーム画面：1作目の所持金と、6人全員のレベル、HP、能力値
+
+data1, data2 and so on in Batenkaitos1\Batenkaitos_Data\sd\py. You can change money and the level, HP and stats of all six characters of the first game.
+= Batenkaitos1\Batenkaitos_Data\sd\py の data1、data2 など。変更できるもの：1作目の所持金と、6人全員のレベル、HP、能力値。
