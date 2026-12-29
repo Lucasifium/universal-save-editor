@@ -1,0 +1,17 @@
+name = "Hatred"
+tab = "Survival"
+accent = [150, 40, 40]
+kind = "Unreal Engine save (HatredPersistentUser)"
+markers = ["/SurviKillScoreWithNiceCheatProtectionHaha", "/CompletedMaps"]
+subtitle = '''<Steam id>.sav from %LOCALAPPDATA%\Hatred\Saved\SaveGames. The survival score and perks. Close the game first.'''
+tiles = [
+    ["Score", "/SurviKillScoreWithNiceCheatProtectionHaha"],
+]
+
+[[sections]]
+title = "Survival"
+rows = [
+    ["Score", "/SurviKillScoreWithNiceCheatProtectionHaha"],
+    ["Perk 1", "/SurvivalPerk1"],
+    ["Perk 2", "/SurvivalPerk2"],
+]

@@ -73489,6 +73489,135 @@ Game screen: the Force points earned so far
 Game screen: the rank and how much of the game is finished
 = Экран игры: ранг и насколько пройдена игра
 
+<Steam id>.sav from %LOCALAPPDATA%\\Hatred\\Saved\\SaveGames. The survival score and perks. Close the game first.
+= <Steam id>.sav из %LOCALAPPDATA%\Hatred\Saved\SaveGames. Счёт выживания и перки. Сначала закройте игру.
+
+A .json file from %APPDATA%\\Promotion Software GmbH\\EMERGENCY 5\\local\\campaign, also used by Emergency 2016, 2017 and 20. The score of the saved mission. Close the game first.
+= Файл .json из %APPDATA%\Promotion Software GmbH\EMERGENCY 5\local\campaign, им пользуются и Emergency 2016, 2017 и 20. Счёт сохранённой миссии. Сначала закройте игру.
+
+Autocracy
+= Автократия
+
+Brawler slots
+= Ячейки бойцов
+
+Bureaucracy
+= Бюрократия
+
+Game screen for Emergency 5, 2016, 2017 and 20: the score of a saved mission
+= Экран игры для Emergency 5, 2016, 2017 и 20: счёт сохранённой миссии
+
+Game screen: bureaucracy, autocracy, independence and humanism
+= Экран игры: бюрократия, автократия, независимость и гуманизм
+
+Game screen: experience, orbs, depth, deaths and time played of each profile
+= Экран игры: опыт, сферы, глубина, смерти и время игры каждого профиля
+
+Game screen: kills, deaths, best combo and play time
+= Экран игры: убийства, смерти, лучшее комбо и время игры
+
+Game screen: player level, games played, MVP awards and brawler slots
+= Экран игры: уровень игрока, сыгранные матчи, награды MVP и ячейки бойцов
+
+Game screen: seeds
+= Экран игры: семена
+
+Game screen: souls and the times the game was finished
+= Экран игры: души и сколько раз пройдена игра
+
+Game screen: the difficulty of each slot and the best score, grade and time of every level
+= Экран игры: сложность каждой ячейки и лучший счёт, оценка и время каждого уровня
+
+Game screen: the score of every finished mission of Emergency 3 and Emergency 4
+= Экран игры: счёт каждой пройденной миссии Emergency 3 и Emergency 4
+
+Game screen: the survival score and the two survival perks
+= Экран игры: счёт выживания и два перка выживания
+
+Game screen: the veterancy of the squads kept between campaign missions
+= Экран игры: ветеранство отрядов, которые остаются между миссиями кампании
+
+Humanism
+= Гуманизм
+
+Independence
+= Независимость
+
+Knight
+= Рыцарь
+
+MVP awards
+= Награды MVP
+
+Max depth
+= Максимальная глубина
+
+Perk 1
+= Перк 1
+
+Perk 2
+= Перк 2
+
+RuinerSaveSlot.sav from %LOCALAPPDATA%\\Ruiner\\Saved\\SaveGames. Kills, deaths and combos. Close the game first.
+= RuinerSaveSlot.sav из %LOCALAPPDATA%\Ruiner\Saved\SaveGames. Убийства, смерти и комбо. Сначала закройте игру.
+
+SaveSlot_<n>.sav from %LOCALAPPDATA%\\Gigantosaurus\\Saved\\SaveGames. Seeds. Close the game first.
+= SaveSlot_<n>.sav из %LOCALAPPDATA%\Gigantosaurus\Saved\SaveGames. Семена. Сначала закройте игру.
+
+The SaveData file of the game. Player level, games played and MVP awards. Close the game first.
+= Файл SaveData из игры. Уровень игрока, сыгранные матчи и награды MVP. Сначала закройте игру.
+
+The game's save folder
+= Папка сохранений игры
+
+The savegames file from %USERPROFILE%\\AppData\\LocalLow\\SixthVowel\\ElementSpace. Your standing in the four values. Close the game first.
+= Файл savegames из %USERPROFILE%\AppData\LocalLow\SixthVowel\ElementSpace. Ваше положение по четырём значениям. Сначала закройте игру.
+
+campaignprogress.xml from the Data\\Save folder of the game. The score of every finished mission in Emergency 3 and Emergency 4. Close the game first.
+= campaignprogress.xml из папки Data\Save игры. Счёт каждой пройденной миссии Emergency 3 и Emergency 4. Сначала закройте игру.
+
+darkstar_<n>.sav from %LOCALAPPDATA%\\blackstar_uproject\\Saved\\SaveGames. Souls and the times the game was finished. Close the game first.
+= darkstar_<n>.sav из %LOCALAPPDATA%\blackstar_uproject\Saved\SaveGames. Души и сколько раз пройдена игра. Сначала закройте игру.
+
+gamesave from Steam\\userdata\\<your id>\\1244950\\remote. The difficulty of each slot and the best score, grade and time of every level. Close the game first.
+= gamesave из Steam\userdata\<your id>\1244950\remote. Сложность каждой ячейки и лучший счёт, оценка и время каждого уровня. Сначала закройте игру.
+
+persistent_squads.lua from Documents\\My Games\\Company of Heroes\\Savegames. The veterancy of the squads you keep between campaign missions. Close the game first.
+= persistent_squads.lua из Documents\My Games\Company of Heroes\Savegames. Ветеранство отрядов, которые остаются между миссиями кампании. Сначала закройте игру.
+
+session.xml from Documents\\My Games\\SteamWorld Dig. Experience, orbs, depth, deaths and time played of each profile. Close the game first.
+= session.xml из Documents\My Games\SteamWorld Dig. Опыт, сферы, глубина, смерти и время игры каждого профиля. Сначала закройте игру.
+
+Veterancy
+= Ветеранство
+
+Squad 1
+= Отряд 1
+
+Squad 2
+= Отряд 2
+
+Squad 3
+= Отряд 3
+
+Spirit stones
+= Духовные камни
+
+Max mood
+= Макс. настроение
+
+Comprehension
+= Понимание
+
+The .cache files of a save, in %USERPROFILE%\AppData\LocalLow\guigugame\guigubahuang\Steam\CacheData. Open them one at a time: the screen shows on the one that holds the characters. Your cultivator is the first of them. Close the game first.
+= Файлы .cache сохранения лежат в %USERPROFILE%\AppData\LocalLow\guigugame\guigubahuang\Steam\CacheData. Открывайте их по одному: экран появится на том, где хранятся персонажи. Ваш культиватор — первый из них. Сначала закройте игру.
+
+<name>.cache (several per save; the one with the characters)
+= <имя>.cache (несколько на сохранение; нужен тот, где персонажи)
+
+Game screen: spirit stones, health, energy and mood with their maximums, attack, defence, luck, comprehension, charm and reputation of your cultivator
+= Экран игры: духовные камни, здоровье, энергия и настроение с их максимумами, атака, защита, удача, понимание, обаяние и репутация вашего культиватора
+
 crocsworld (title id 010025200FC54000). How many levels are finished in each half, which opens the ones after them. Close the game first.
 = crocsworld (title id 010025200FC54000). Сколько уровней пройдено в каждой половине; от этого открываются следующие. Сначала закройте игру.
 
