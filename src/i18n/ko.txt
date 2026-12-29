@@ -73836,3 +73836,18 @@ Game screen: fight money
 
 Game screen: healing items and ammo
 = 게임 화면: 회복 아이템, 탄약
+
+Socks to trade in
+= 교환할 양말
+
+Socks found
+= 찾은 양말
+
+Game screen: shiny objects, golden spatulas, socks and maximum health
+= 게임 화면: 반짝이는 물건, 황금 뒤집개, 양말, 최대 체력
+
+Game screen: lives, coins and items
+= 게임 화면: 목숨, 코인, 아이템
+
+Game screen: money, every unit's level and stats
+= 게임 화면: 돈, 모든 유닛의 레벨과 능력치

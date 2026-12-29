@@ -29,6 +29,12 @@
 //! - Tekken 5: an MSB-first CRC-32 of the first 0x5780 bytes behind them.
 //! - Silent Hill 2: the save is mixed with a 40-byte key that sits in the middle of it. How it is
 //!   mixed and summed follows sh2SaveTools (MIT; see THIRD_PARTY_NOTICES.md).
+//! - Super Mario Advance 4: a first block with a byte sum, then three games of 0x1000 bytes. A game
+//!   is there twice, and the sum in the first copy counts both. The bag, the coins and what lies
+//!   between them are in the order of the NES game.
+//! - SpongeBob SquarePants: Battle for Bikini Bottom: named blocks behind an MSB-first CRC-32. The
+//!   player's block is written bit by bit behind one flag, so every number sits one bit further on.
+//!   The names and order follow the bfbb decompilation (CC0; see THIRD_PARTY_NOTICES.md).
 
 use md5::{Digest, Md5};
 
@@ -36,7 +42,7 @@ use super::bytes::{le16, le32, le64, put16, put32};
 use super::fields::Checksum;
 use super::layouts::{always, plain, Layout, Open};
 use super::ps1;
-use super::sums::{crc32_bzip2};
+use super::sums::{bytes_sum, crc16_ccitt, crc32_bzip2, crc32_msb};
 
 pub const SUIKODEN_2: &str = "Suikoden II save";
 pub const ALUNDRA: &str = "Alundra save";
@@ -59,6 +65,8 @@ pub const WARIOWARE: &str = "WarioWare, Inc. save";
 pub const NARUTO_UN5: &str = "Naruto Shippuden: Ultimate Ninja 5 save";
 pub const FATAL_FRAME_3: &str = "Fatal Frame III save";
 pub const TEKKEN_5: &str = "Tekken 5 save";
+pub const BATTLE_FOR_BIKINI_BOTTOM: &str = "Battle for Bikini Bottom save";
+pub const SUPER_MARIO_ADVANCE_4: &str = "Super Mario Advance 4 save";
 pub const SILENT_HILL_2: &str = "Silent Hill 2 (PlayStation 2) save";
 
 macro_rules! layout {
@@ -89,12 +97,10 @@ pub const LAYOUTS: &[Layout] = &[
     layout!(NARUTO_UN5, "naruto_un5", naruto_open, always, Checksum::Custom(naruto_fix)),
     layout!(FATAL_FRAME_3, "fatal_frame_3", fatal_open, always, Checksum::None),
     layout!(TEKKEN_5, "tekken_5", tekken_open, always, Checksum::Custom(tekken_fix)),
+    layout!(BATTLE_FOR_BIKINI_BOTTOM, "battle_for_bikini_bottom", sponge_open, always, Checksum::Custom(sponge_fix)),
+    layout!(SUPER_MARIO_ADVANCE_4, "super_mario_advance_4", mario_open, mario_used, Checksum::Against(mario_fix)),
     Layout { kind: SILENT_HILL_2, text: include_str!("layouts/silent_hill_2.txt"), open: hill_open, put: Some(hill_put), used: always, checksum: Checksum::None, note: "" },
 ];
-
-fn bytes_sum(d: &[u8]) -> u32 {
-    d.iter().fold(0, |a, b| a.wrapping_add(u32::from(*b)))
-}
 
 fn words_sum(d: &[u8]) -> u32 {
     d.chunks_exact(4).fold(0, |a, w| a.wrapping_add(le32(w, 0)))
@@ -198,9 +204,7 @@ fn legendia_fix(d: &mut Vec<u8>) {
 
 /// CRC-16 (polynomial 0x1021) from 0x3C3F.
 fn wild_arms_sum(d: &[u8]) -> u16 {
-    d[4..].iter().fold(0x3C3F, |c, b| {
-        (0..8).fold(c ^ (u16::from(*b) << 8), |c, _| if c & 0x8000 != 0 { (c << 1) ^ 0x1021 } else { c << 1 })
-    })
+    crc16_ccitt(0x3C3F, &d[4..])
 }
 
 fn wild_arms_open(d: &[u8]) -> Option<Open<'_>> {
@@ -377,14 +381,15 @@ fn ocean_put(outer: &[u8], inner: &[u8]) -> Vec<u8> {
     let mut out = outer.to_vec();
     let packed = ocean_pack(inner);
     let end = OCEAN_DATA + packed.len();
-    if end <= out.len() {
-        out[OCEAN_DATA..end].copy_from_slice(&packed);
-        put16(&mut out, OCEAN_DATA - 2, packed.len() as u16);
-        put16(&mut out, OCEAN_END, end as u16);
-        let sums = ocean_sums(&out, end);
-        put32(&mut out, OCEAN_SUMS, sums[0]);
-        put32(&mut out, OCEAN_SUMS + 4, sums[1]);
+    if end > out.len() {
+        return vec![];
     }
+    out[OCEAN_DATA..end].copy_from_slice(&packed);
+    put16(&mut out, OCEAN_DATA - 2, packed.len() as u16);
+    put16(&mut out, OCEAN_END, end as u16);
+    let sums = ocean_sums(&out, end);
+    put32(&mut out, OCEAN_SUMS, sums[0]);
+    put32(&mut out, OCEAN_SUMS + 4, sums[1]);
     out
 }
 
@@ -440,6 +445,75 @@ fn tekken_open(d: &[u8]) -> Option<Open<'_>> {
 fn tekken_fix(d: &mut Vec<u8>) {
     let sum = crc32_bzip2(&d[..TEKKEN_SUM]);
     put32(d, TEKKEN_SUM, sum);
+}
+
+const MARIO_GAMES: usize = 0x1000;
+const MARIO_GAME: usize = 0x1000;
+/// Where the second copy of a game starts in its place.
+const MARIO_COPY: usize = 0x800;
+
+fn mario_open(d: &[u8]) -> Option<Open<'_>> {
+    let ok = matches!(d.len(), 0x1_0000 | 0x2_0000) && d.starts_with(b"SMA4MW") && le32(d, 8) == bytes_sum(&d[..8]).wrapping_add(bytes_sum(&d[12..0x7F4]));
+    ok.then(|| plain(d, MARIO_GAMES as isize, false))?
+}
+
+fn mario_sum(s: &[u8]) -> u16 {
+    (bytes_sum(&s[..4]) + bytes_sum(&s[6..MARIO_GAME])) as u16
+}
+
+fn mario_used(s: &[u8]) -> bool {
+    s.starts_with(b"M3") && s[3] == b'0' && s[6..8] != [0xFF; 2] && le16(s, 4) == mario_sum(s)
+}
+
+fn mario_fix(d: &mut Vec<u8>, was: &[u8]) {
+    for (s, was) in d[MARIO_GAMES..][..3 * MARIO_GAME].chunks_mut(MARIO_GAME).zip(was[MARIO_GAMES..].chunks(MARIO_GAME)) {
+        if s != was {
+            let (first, second) = s.split_at_mut(MARIO_COPY);
+            second.copy_from_slice(first);
+            put16(second, 4, 0);
+            let sum = mario_sum(s);
+            put16(s, 4, sum);
+        }
+    }
+}
+
+/// The number of golden spatulas in the block the save menu reads.
+const SPONGE_MENU: usize = 0x5C;
+const SPONGE_PLAYER: usize = 328;
+
+fn sponge_sum(d: &[u8]) -> u32 {
+    crc32_msb(!0, &d[16..])
+}
+
+/// Where the player's block starts.
+fn sponge_player(d: &[u8]) -> Option<usize> {
+    let mut at = 16;
+    while let Some(h) = d.get(at..at + 12) {
+        let len = le32(h, 4) as usize;
+        if h.starts_with(b"RYLP") {
+            return (len == SPONGE_PLAYER && at + 12 + len <= d.len()).then_some(at + 12);
+        }
+        at = at.checked_add(12)?.checked_add(len)?;
+        if at >= d.len() {
+            break;
+        }
+    }
+    None
+}
+
+fn sponge_open(d: &[u8]) -> Option<Open<'_>> {
+    let ok = d.starts_with(b"TADG\x01\0\0\0") && d.get(16..20) == Some(b"RDEL") && le32(d, 8) as usize == d.len() && le32(d, 12) == sponge_sum(d);
+    let at = sponge_player(d).filter(|_| ok)?;
+    plain(d, at as isize, false)
+}
+
+fn sponge_fix(d: &mut Vec<u8>) {
+    if let Some(at) = sponge_player(d) {
+        let spatulas = le32(d, at + 12) >> 1;
+        put32(d, SPONGE_MENU, spatulas);
+        let sum = sponge_sum(d);
+        put32(d, 12, sum);
+    }
 }
 
 const HILL_LEN: usize = 0x2000;
@@ -615,6 +689,28 @@ mod tests {
                 d[0x626C] = 1;
             }
             TEKKEN_5 => d = vec![0; TEKKEN_SUM + 4],
+            SUPER_MARIO_ADVANCE_4 => {
+                d = vec![0; 0x1_0000];
+                d[..8].copy_from_slice(b"SMA4MWE0");
+                let sum = bytes_sum(&d[..8]);
+                put32(&mut d, 8, sum);
+                for s in d[MARIO_GAMES..][..2 * MARIO_GAME].chunks_mut(MARIO_COPY) {
+                    s[..4].copy_from_slice(b"M3E0");
+                    s[10] = 4;
+                }
+                for s in d[MARIO_GAMES..][..2 * MARIO_GAME].chunks_mut(MARIO_GAME) {
+                    let sum = mario_sum(s);
+                    put16(s, 4, sum);
+                }
+            }
+            BATTLE_FOR_BIKINI_BOTTOM => {
+                d = b"TADG\x01\0\0\0\0\0\0\0\0\0\0\0RDEL\0\x01\0\0\x6E\0\0\0".to_vec();
+                d.resize(28 + 0x100, 0);
+                d.extend(b"RYLP\x48\x01\0\0\x48\x01\0\0\x07");
+                d.resize(28 + 0x100 + 12 + SPONGE_PLAYER, 0);
+                let len = d.len() as u32;
+                put32(&mut d, 8, len);
+            }
             SILENT_HILL_2 => {
                 d = vec![0; HILL_LEN];
                 for (i, b) in d[HILL_BODY].iter_mut().enumerate() {
@@ -656,6 +752,8 @@ mod tests {
             NARUTO_UN5 => ("/Master Mode/Fighter 1/Level", 30.into()),
             FATAL_FRAME_3 => ("/Items/Herbal Medicine", 9.into()),
             TEKKEN_5 => ("/General/Fight money", 5_000_000.into()),
+            SUPER_MARIO_ADVANCE_4 => ("/Slot 2/Items/Place 3/Item", "P-Wing".into()),
+            BATTLE_FOR_BIKINI_BOTTOM => ("/General/Shiny objects", 99_999.into()),
             SILENT_HILL_2 => ("/Items/Health drinks", 12.into()),
             other => panic!("no edit for {other}"),
         }

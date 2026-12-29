@@ -1935,7 +1935,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 **Console games**, grouped by console (emulator, memory card and decrypted console saves):
 
 <details>
-<summary><strong>PlayStation</strong> (54)</summary>
+<summary><strong>PlayStation</strong> (55)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1981,6 +1981,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Spyro the Dragon | *Spyro*: the gems, freed dragons and dragon eggs of every level. |
 | Star Ocean: The Second Story (PlayStation) | *Party*: money, every character's level and stats, skills. |
 | Suikoden II (PlayStation) | *Characters*: money, every character's level and stats, spells, weapon levels. |
+| Tactics Ogre (PlayStation) | *Army*: money, every unit's level and stats. |
 | Tales of Destiny (PlayStation) | *Party*: money, every character's level and stats. |
 | Tales of Phantasia | Gald, everyone's level, HP, TP, stats and tactics, Cress's mastery of his sword arts, and how many of each item, food, weapon, piece of armor and accessory you hold. |
 | Tekken (PlayStation) | *Characters*: the unlocked characters, the characters the arcade mode was completed with and the game options. |
@@ -1997,7 +1998,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>PlayStation 2</strong> (66)</summary>
+<summary><strong>PlayStation 2</strong> (67)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2050,6 +2051,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Shin Megami Tensei: Lucifer's Call (PlayStation 2) | *Party*: Macca and the playthrough cycle, the protagonist's and each demon's level, experience, HP, MP, stats and skills, the stock of every item and gem, and the special items. USA and Europe. |
 | Silent Hill 2 (PlayStation 2) | *Items*: healing items and ammo. |
 | SoulCalibur II | *SoulCalibur*: the modes, characters, costumes, stages, gallery and weapons unlocked, and the gold and experience of Weapon Master mode. PlayStation 2 saves open too. |
+| SpongeBob SquarePants: Battle for Bikini Bottom | *General*: shiny objects, golden spatulas, socks and maximum health. |
 | Star Wars: The Force Unleashed | *Status*: the Force points earned so far. |
 | Suikoden IV | *Party*: potch, experience, weapon level and stats of every character, how many spells of each level they can cast, and the items in the bag. |
 | Tales of Legendia | *Party*: money, every character's level and stats. |
@@ -2300,7 +2302,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>GBA</strong> (26)</summary>
+<summary><strong>GBA</strong> (27)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2327,6 +2329,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Sonic Advance | How far each character has come, the Chaos Emeralds, versus wins and losses, and the rings for the Tiny Chao Garden. |
 | Sonic Advance 2 | Unlocked characters and modes, each character's Chaos Emeralds, versus records and the rings for the Tiny Chao Garden. |
 | Sonic Advance 3 | Cleared acts and medals, the Chao of every zone, special keys, unlocked characters and extras, and versus records. |
+| Super Mario Advance 4: Super Mario Bros. 3 | *Mario*: lives, coins and items. |
 | The Legend of Zelda: The Minish Cap | *Slots* (GBA emulator `.sav` and Wii U virtual console saves): per slot health, heart pieces, rupees and wallet, bombs and arrows with their bags, items, bottles, quest items, tiger scrolls and dungeon keys, and the options. |
 | Wario Land 4 | Money, medals, minigame scores, difficulty, and the jewel pieces, CD and Keyzer of every level, for both slots. |
 | WarioWare, Inc.: Mega Microgame$! | *Games*: unlocked stages, microgames and minigames, high scores. |

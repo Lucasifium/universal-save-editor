@@ -73870,3 +73870,18 @@ Game screen: fight money
 
 Game screen: healing items and ammo
 = Spielansicht: Heilgegenstände und Munition
+
+Socks to trade in
+= Socken zum Eintauschen
+
+Socks found
+= Gefundene Socken
+
+Game screen: shiny objects, golden spatulas, socks and maximum health
+= Spielansicht: glänzende Objekte, goldene Pfannenwender, Socken und maximale Gesundheit
+
+Game screen: lives, coins and items
+= Spielansicht: Leben, Münzen und Gegenstände
+
+Game screen: money, every unit's level and stats
+= Spielansicht: Geld, Level und Werte aller Einheiten

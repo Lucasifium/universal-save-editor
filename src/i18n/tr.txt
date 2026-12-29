@@ -73867,3 +73867,18 @@ Game screen: fight money
 
 Game screen: healing items and ammo
 = Oyun ekranı: iyileştirme eşyaları ve mühimmat
+
+Socks to trade in
+= Takas edilecek çoraplar
+
+Socks found
+= Bulunan çoraplar
+
+Game screen: shiny objects, golden spatulas, socks and maximum health
+= Oyun ekranı: parlak nesneler, altın spatulalar, çoraplar ve azami can
+
+Game screen: lives, coins and items
+= Oyun ekranı: canlar, jetonlar ve eşyalar
+
+Game screen: money, every unit's level and stats
+= Oyun ekranı: para, her birimin seviyesi ve özellikleri

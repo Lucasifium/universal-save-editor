@@ -73872,3 +73872,18 @@ Game screen: fight money
 
 Game screen: healing items and ammo
 = Schermata di gioco: oggetti curativi e munizioni
+
+Socks to trade in
+= Calzini da scambiare
+
+Socks found
+= Calzini trovati
+
+Game screen: shiny objects, golden spatulas, socks and maximum health
+= Schermata di gioco: oggetti luccicanti, spatole d'oro, calzini e salute massima
+
+Game screen: lives, coins and items
+= Schermata di gioco: vite, monete e oggetti
+
+Game screen: money, every unit's level and stats
+= Schermata di gioco: denaro, livello e statistiche di ogni unità

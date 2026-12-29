@@ -73863,3 +73863,18 @@ Game screen: fight money
 
 Game screen: healing items and ammo
 = 游戏界面：恢复道具和弹药
+
+Socks to trade in
+= 可交换的袜子
+
+Socks found
+= 找到的袜子
+
+Game screen: shiny objects, golden spatulas, socks and maximum health
+= 游戏界面：闪亮物品、金锅铲、袜子和最大生命值
+
+Game screen: lives, coins and items
+= 游戏界面：生命数、金币和物品
+
+Game screen: money, every unit's level and stats
+= 游戏界面：金钱、每个单位的等级和属性

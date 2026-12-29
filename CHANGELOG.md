@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- New screen: Tactics Ogre for the PlayStation (money, every unit's level and stats).
+- New screen: Super Mario Advance 4: Super Mario Bros. 3 for the Game Boy Advance (lives, coins and items).
+- New screen: SpongeBob SquarePants: Battle for Bikini Bottom for the PlayStation 2 (shiny objects, golden spatulas, socks and maximum health).
 - New screen: Silent Hill 2 for the PlayStation 2 (healing items and ammo).
 - New screen: Tekken 5 for the PlayStation 2 (fight money).
 - New screen: Fatal Frame III: The Tormented for the PlayStation 2 (points, films, healing items and which files you have found).

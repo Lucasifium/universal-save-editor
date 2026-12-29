@@ -1,0 +1,17 @@
+General>Shiny objects|8|u32:1:31|0..99999
+General>Golden spatulas|c|u32:1:31|0..100
+General>Maximum health|0|u32:1:31|3..6
+General>Socks to trade in|88|u32:17:15|0..80
+@owned|0=No|1=Yes
+Moves>Bubble Bowl|10|u32:1:8|@owned
+Moves>Cruise Bubble|10|u32:9:8|@owned
+Socks found>Bikini Bottom|10|u32:17:15|0..8
+Socks found>Jellyfish Fields|18|u32:17:15|0..14
+Socks found>Downtown Bikini Bottom|20|u32:17:15|0..9
+Socks found>Goo Lagoon|28|u32:17:15|0..11
+Socks found>Rock Bottom|38|u32:17:15|0..9
+Socks found>Mermalair|40|u32:17:15|0..4
+Socks found>Sand Mountain|48|u32:17:15|0..10
+Socks found>Kelp Forest|58|u32:17:15|0..7
+Socks found>Flying Dutchman's Graveyard|60|u32:17:15|0..3
+Socks found>SpongeBob's Dream|68|u32:17:15|0..5

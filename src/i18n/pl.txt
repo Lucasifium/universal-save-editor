@@ -73870,3 +73870,18 @@ Game screen: fight money
 
 Game screen: healing items and ammo
 = Ekran gry: przedmioty leczące i amunicja
+
+Socks to trade in
+= Skarpetki na wymianę
+
+Socks found
+= Znalezione skarpetki
+
+Game screen: shiny objects, golden spatulas, socks and maximum health
+= Ekran gry: błyskotki, złote łopatki, skarpetki i maksymalne zdrowie
+
+Game screen: lives, coins and items
+= Ekran gry: życia, monety i przedmioty
+
+Game screen: money, every unit's level and stats
+= Ekran gry: pieniądze, poziom i statystyki każdej jednostki

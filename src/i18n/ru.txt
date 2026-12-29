@@ -73866,3 +73866,18 @@ Game screen: fight money
 
 Game screen: healing items and ammo
 = Экран игры: лечебные предметы и боеприпасы
+
+Socks to trade in
+= Носки для обмена
+
+Socks found
+= Найденные носки
+
+Game screen: shiny objects, golden spatulas, socks and maximum health
+= Экран игры: блестяшки, золотые лопатки, носки и максимальное здоровье
+
+Game screen: lives, coins and items
+= Экран игры: жизни, монеты и предметы
+
+Game screen: money, every unit's level and stats
+= Экран игры: деньги, уровень и характеристики каждого юнита

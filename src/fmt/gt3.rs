@@ -44,8 +44,11 @@ fn places(x: &[u8]) -> Option<(usize, usize)> {
         return None;
     }
     let (cars, skips) = (le32(x, 48) as usize, le32(x, 52) as usize);
-    let tests = CARS_AT + cars.checked_mul(CAR)? + skips.checked_mul(SKIP)?;
-    (cars <= 200 && tests + LICENCES.len() * 8 * TEST <= x.len()).then_some((cars, tests))
+    if cars > 200 || skips > x.len() / SKIP {
+        return None;
+    }
+    let tests = CARS_AT + cars * CAR + skips * SKIP;
+    (tests + LICENCES.len() * 8 * TEST <= x.len()).then_some((cars, tests))
 }
 
 pub fn looks(d: &[u8]) -> bool {

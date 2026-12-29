@@ -73869,3 +73869,18 @@ Game screen: fight money
 
 Game screen: healing items and ammo
 = Tela do jogo: itens de cura e munição
+
+Socks to trade in
+= Meias para trocar
+
+Socks found
+= Meias encontradas
+
+Game screen: shiny objects, golden spatulas, socks and maximum health
+= Tela do jogo: objetos brilhantes, espátulas douradas, meias e vida máxima
+
+Game screen: lives, coins and items
+= Tela do jogo: vidas, moedas e itens
+
+Game screen: money, every unit's level and stats
+= Tela do jogo: dinheiro, nível e atributos de cada unidade

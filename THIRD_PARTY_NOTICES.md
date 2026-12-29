@@ -328,6 +328,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [okami-apclient (Okami item names and save layout)](https://github.com/Axertin/okami-apclient) | Axertin | MIT |
 | [game-tools-collection (WarioWare, Inc. save layout and names)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
 | [sh2SaveTools (how a Silent Hill 2 save is mixed and summed)](https://github.com/TheMachineAmbassador/sh2SaveTools) | TheMachineAmbassador | MIT |
+| [bfbb (what the player block of a Battle for Bikini Bottom save holds, level names and sock counts)](https://github.com/bfbbdecomp/bfbb) | bfbbdecomp | CC0-1.0 |
 | [TJ-Ritzs-GT3-Save-Editor (Gran Turismo 3: A-Spec save layout, car codes and names)](https://github.com/TJRitz/TJ-Ritzs-GT3-Save-Editor) | TJ Ritz | Zlib |
 | [fireemblem8u (Fire Emblem: The Sacred Stones order of fields, item, class and chapter numbers)](https://github.com/FireEmblemUniverse/fireemblem8u) | FireEmblemUniverse | facts only (offsets and numbers), credited |
 | [PSX-Star-Ocean-2nd-Story-Save-Format (Star Ocean: The Second Story order of fields)](https://github.com/JNiezgoski/PSX-Star-Ocean-2nd-Story-Save-Format) | JNiezgoski | facts only (offsets and numbers), credited |

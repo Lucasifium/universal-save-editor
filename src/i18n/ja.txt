@@ -73868,3 +73868,18 @@ Game screen: fight money
 
 Game screen: healing items and ammo
 = ゲーム画面：回復アイテム、弾薬
+
+Socks to trade in
+= 交換できるくつ下
+
+Socks found
+= 見つけたくつ下
+
+Game screen: shiny objects, golden spatulas, socks and maximum health
+= ゲーム画面：ピカピカ、金のフライ返し、くつ下、最大体力
+
+Game screen: lives, coins and items
+= ゲーム画面：残機、コイン、アイテム
+
+Game screen: money, every unit's level and stats
+= ゲーム画面：お金、全ユニットのレベルと能力値

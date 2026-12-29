@@ -26,6 +26,7 @@ use std::collections::HashMap;
 use super::bytes::{be32, le16, le32};
 use super::fields::{Builder, Checksum, Kind, Wrap};
 use super::mpk;
+use super::sums::bytes_sum;
 use crate::tree::TreeDoc;
 
 pub struct Layout {
@@ -251,10 +252,6 @@ fn value(b: &mut Builder, slot: Option<&str>, path: &str, at: usize, ty: &str, l
     Ok(())
 }
 
-fn sum8(d: &[u8]) -> u32 {
-    d.iter().fold(0, |a, &b| a.wrapping_add(u32::from(b)))
-}
-
 pub(super) fn always(_: &[u8]) -> bool {
     true
 }
@@ -283,7 +280,7 @@ fn krazy_fix(d: &mut Vec<u8>, touched: &[usize]) {
         let at = 0x3DC + i * KRAZY_SLOT;
         if touched.iter().any(|t| (at..at + KRAZY_SLOT).contains(t)) {
             d[at + 0x10C..at + 0x10E].fill(0);
-            let sum = sum8(&d[at..at + KRAZY_SLOT]) as u16 ^ 0xFFFF;
+            let sum = bytes_sum(&d[at..at + KRAZY_SLOT]) as u16 ^ 0xFFFF;
             d[at + 0x10C..at + 0x10E].copy_from_slice(&sum.to_le_bytes());
         }
     }
@@ -297,7 +294,7 @@ const MVC2_PS2: std::ops::Range<usize> = 0..0x750;
 
 fn mvc2_sum(d: &[u8]) -> u32 {
     let words = d.chunks(2).fold(0u32, |a, w| a + u32::from(u16::from_le_bytes([w[0], w[1]])));
-    words & 0xFFFF | sum8(d) << 16
+    words & 0xFFFF | bytes_sum(d) << 16
 }
 
 /// The Japanese game alone has the N and V points and the net rank. Its file calls itself a system
@@ -329,14 +326,14 @@ const TR2_SUM: usize = 0x64B;
 
 fn tr2_open(d: &[u8]) -> Option<Open<'_>> {
     // All bytes from 0x200, the checksum's own included, add up to zero.
-    let ok = d.len() == 0x2000 && d.starts_with(b"SC") && sum8(&d[0x200..0x1ED0]) as u8 == 0;
+    let ok = d.len() == 0x2000 && d.starts_with(b"SC") && bytes_sum(&d[0x200..0x1ED0]) as u8 == 0;
     let title = super::ps1::title(d).to_uppercase();
     (ok && d[0x640] <= 1 && d[0x240..0x243].iter().any(|&b| b != 0) && title.contains("TOMB RAIDER II") && !title.contains("III")).then(|| plain(d, 0, false))?
 }
 
 fn tr2_fix(d: &mut Vec<u8>) {
     d[TR2_SUM] = 0;
-    d[TR2_SUM] = (sum8(&d[0x200..0x1ED0]) as u8).wrapping_neg();
+    d[TR2_SUM] = (bytes_sum(&d[0x200..0x1ED0]) as u8).wrapping_neg();
 }
 
 /// Each level's block of 0x2C bytes starts here with Lara's Home; the number of the level being
@@ -388,7 +385,7 @@ fn is_rayman(code: &[u8; 4]) -> bool {
 /// The first bytes, the header, are added as signed numbers.
 fn rayman_sum(d: &[u8]) -> u32 {
     let head = d[4..0x20].iter().fold(0i32, |a, &b| a + i32::from(b as i8));
-    (head as u32).wrapping_add(sum8(&d[0x20..0xE0]))
+    (head as u32).wrapping_add(bytes_sum(&d[0x20..0xE0]))
 }
 
 fn rayman_used(s: &[u8]) -> bool {
@@ -457,7 +454,7 @@ fn sc2_take(d: &[u8]) -> Option<(usize, Vec<u8>)> {
 
 fn sc2_open(d: &[u8]) -> Option<Open<'_>> {
     let (at, data) = sc2_take(d)?;
-        // One byte near the start is missing in the American version, three in the Japanese one.
+    // One byte near the start is missing in the American version, three in the Japanese one.
     let version = if at != 0 { be32(&data, 0) } else { le32(&data, 0) };
     let (base, without): (isize, &[&str]) = match version {
         1 => (0, &[]),
@@ -507,7 +504,7 @@ fn bond_sum(d: &[u8]) -> u16 {
 fn bond_open(d: &[u8]) -> Option<Open<'_>> {
     let gci = d.starts_with(b"GW7") && d.get(4..6) == Some(b"69");
     let at = if gci { BOND_GCI } else { 0 };
-    let ok = d.get(at..at + BOND_LEN)?.starts_with(b"Version 1.") && (gci || d.len() < 0x4000);
+    let ok = d.get(at..at + BOND_LEN)?.starts_with(b"Version 1.") && d[at + 12..at + 16] == [0; 4] && (gci || d.len() < 0x4000);
     ok.then(|| plain(d, at as isize, gci))?
 }
 
