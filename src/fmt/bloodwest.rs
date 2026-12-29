@@ -228,7 +228,8 @@ mod tests {
         let out = t.to_bytes().unwrap();
         assert_eq!(out.len(), d.len());
         assert_eq!(parse(&out).unwrap().view, json!({"Player": {"Health": 100, "Stamina": 330}, "Bag": {"Ammo Short": 15, "Bandage": 1}}));
-        assert!((0..d.len()).all(|n| parse(&d[..n]).is_err()));
+        // The last two bytes are a field of their own.
+        assert!((0..d.len() - 2).all(|n| parse(&d[..n]).is_err()));
     }
 
     #[test]

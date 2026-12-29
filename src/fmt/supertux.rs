@@ -12,8 +12,8 @@ pub const KIND: &str = "SuperTux save";
 const HEAD: &str = "(supertux-savegame";
 const LEVELS: &str = tx("Levels");
 const BONUS: &[&str] = &["none", "growup", "iceflower", "fireflower", "airflower", "earthflower"];
-/// Newer versions call the egg by its name.
-const EGG: &[&str] = &["none", "egg", "iceflower", "fireflower", "airflower", "earthflower"];
+/// Newer versions write the egg by its name, and read both.
+const EGG: &[&str] = &["none", "growup", "egg", "iceflower", "fireflower", "airflower", "earthflower"];
 /// Key, label and most: the hundredth coin becomes a life in the old versions, and the newer
 /// ones stop at 9,999 coins.
 const VALUES: [(&str, &str, i64); 4] = [("lives", tx("Lives"), 999), ("score", tx("Score"), 99_999_999), ("distros", tx("Coins"), 99), ("coins", tx("Coins"), 9_999)];
