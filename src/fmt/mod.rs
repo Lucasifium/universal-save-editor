@@ -99,6 +99,8 @@ pub mod earthlock;
 pub mod silenthill4;
 pub mod sin;
 pub mod uncharted2;
+pub mod angel_of_darkness;
+pub mod half_life_ps2;
 pub mod vampire_names;
 pub mod spire_ids;
 pub mod bethesda;
@@ -476,6 +478,8 @@ pub mod prodeus;
 pub mod khcom;
 pub mod fe7;
 pub mod mmbn;
+pub mod mega_man_zero_zx;
+pub mod soul_reaver_ps1;
 pub mod tactics_ogre_ps1;
 pub mod gt3;
 pub mod fe9;
@@ -1582,6 +1586,16 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if mega_man_zero_zx::looks(d) {
+        if let Ok(t) = mega_man_zero_zx::parse(d) {
+            return Some(t);
+        }
+    }
+    if soul_reaver_ps1::looks(d) {
+        if let Ok(t) = soul_reaver_ps1::parse(d) {
+            return Some(t);
+        }
+    }
     if tactics_ogre_ps1::looks(d) {
         if let Ok(t) = tactics_ogre_ps1::parse(d) {
             return Some(t);
@@ -2087,7 +2101,7 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
-    if let Some(t) = ffta::parse(d).or_else(|| mkds::parse(d)).or_else(|| ffcc::parse(d)).or_else(|| ffta2::parse(d)).or_else(|| uncharted2::parse(d)) {
+    if let Some(t) = ffta::parse(d).or_else(|| mkds::parse(d)).or_else(|| ffcc::parse(d)).or_else(|| ffta2::parse(d)).or_else(|| uncharted2::parse(d)).or_else(|| angel_of_darkness::parse(d)).or_else(|| half_life_ps2::parse(d)) {
         return Some(t);
     }
     if let Some(t) = samus_returns::parse(d) {

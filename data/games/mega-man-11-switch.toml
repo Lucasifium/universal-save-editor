@@ -1,0 +1,118 @@
+name = "Mega Man 11 (Switch)"
+tab = "Items"
+accent = [40, 100, 200]
+kind = "Mega Man 11 save"
+markers = ["/Info/Slots in use"]
+subtitle = "A Switch save from an emulator or a dump (GAMEDATA.bin). You can change Bolts, 1-Ups, tanks and support items."
+
+[[sections]]
+title = "Slot 1: items"
+rows = [
+    ["Bolts", "/Slot 1/Items/Bolts"],
+    ["1-Ups", "/Slot 1/Items/1-Ups"],
+    ["Energy Tanks", "/Slot 1/Items/Energy Tanks"],
+    ["Weapon Tanks", "/Slot 1/Items/Weapon Tanks"],
+    ["Mystery Tanks", "/Slot 1/Items/Mystery Tanks"],
+    ["Super Guard", "/Slot 1/Items/Super Guard"],
+    ["Pierce Protector", "/Slot 1/Items/Pierce Protector"],
+    ["Eddie Call", "/Slot 1/Items/Eddie Call"],
+    ["Beat Call", "/Slot 1/Items/Beat Call"],
+]
+
+[[sections]]
+title = "Slot 2: items"
+rows = [
+    ["Bolts", "/Slot 2/Items/Bolts"],
+    ["1-Ups", "/Slot 2/Items/1-Ups"],
+    ["Energy Tanks", "/Slot 2/Items/Energy Tanks"],
+    ["Weapon Tanks", "/Slot 2/Items/Weapon Tanks"],
+    ["Mystery Tanks", "/Slot 2/Items/Mystery Tanks"],
+    ["Super Guard", "/Slot 2/Items/Super Guard"],
+    ["Pierce Protector", "/Slot 2/Items/Pierce Protector"],
+    ["Eddie Call", "/Slot 2/Items/Eddie Call"],
+    ["Beat Call", "/Slot 2/Items/Beat Call"],
+]
+
+[[sections]]
+title = "Slot 3: items"
+rows = [
+    ["Bolts", "/Slot 3/Items/Bolts"],
+    ["1-Ups", "/Slot 3/Items/1-Ups"],
+    ["Energy Tanks", "/Slot 3/Items/Energy Tanks"],
+    ["Weapon Tanks", "/Slot 3/Items/Weapon Tanks"],
+    ["Mystery Tanks", "/Slot 3/Items/Mystery Tanks"],
+    ["Super Guard", "/Slot 3/Items/Super Guard"],
+    ["Pierce Protector", "/Slot 3/Items/Pierce Protector"],
+    ["Eddie Call", "/Slot 3/Items/Eddie Call"],
+    ["Beat Call", "/Slot 3/Items/Beat Call"],
+]
+
+[[sections]]
+title = "Slot 4: items"
+rows = [
+    ["Bolts", "/Slot 4/Items/Bolts"],
+    ["1-Ups", "/Slot 4/Items/1-Ups"],
+    ["Energy Tanks", "/Slot 4/Items/Energy Tanks"],
+    ["Weapon Tanks", "/Slot 4/Items/Weapon Tanks"],
+    ["Mystery Tanks", "/Slot 4/Items/Mystery Tanks"],
+    ["Super Guard", "/Slot 4/Items/Super Guard"],
+    ["Pierce Protector", "/Slot 4/Items/Pierce Protector"],
+    ["Eddie Call", "/Slot 4/Items/Eddie Call"],
+    ["Beat Call", "/Slot 4/Items/Beat Call"],
+]
+
+[[sections]]
+title = "Slot 5: items"
+rows = [
+    ["Bolts", "/Slot 5/Items/Bolts"],
+    ["1-Ups", "/Slot 5/Items/1-Ups"],
+    ["Energy Tanks", "/Slot 5/Items/Energy Tanks"],
+    ["Weapon Tanks", "/Slot 5/Items/Weapon Tanks"],
+    ["Mystery Tanks", "/Slot 5/Items/Mystery Tanks"],
+    ["Super Guard", "/Slot 5/Items/Super Guard"],
+    ["Pierce Protector", "/Slot 5/Items/Pierce Protector"],
+    ["Eddie Call", "/Slot 5/Items/Eddie Call"],
+    ["Beat Call", "/Slot 5/Items/Beat Call"],
+]
+
+[[sections]]
+title = "Slot 6: items"
+rows = [
+    ["Bolts", "/Slot 6/Items/Bolts"],
+    ["1-Ups", "/Slot 6/Items/1-Ups"],
+    ["Energy Tanks", "/Slot 6/Items/Energy Tanks"],
+    ["Weapon Tanks", "/Slot 6/Items/Weapon Tanks"],
+    ["Mystery Tanks", "/Slot 6/Items/Mystery Tanks"],
+    ["Super Guard", "/Slot 6/Items/Super Guard"],
+    ["Pierce Protector", "/Slot 6/Items/Pierce Protector"],
+    ["Eddie Call", "/Slot 6/Items/Eddie Call"],
+    ["Beat Call", "/Slot 6/Items/Beat Call"],
+]
+
+[[sections]]
+title = "Slot 7: items"
+rows = [
+    ["Bolts", "/Slot 7/Items/Bolts"],
+    ["1-Ups", "/Slot 7/Items/1-Ups"],
+    ["Energy Tanks", "/Slot 7/Items/Energy Tanks"],
+    ["Weapon Tanks", "/Slot 7/Items/Weapon Tanks"],
+    ["Mystery Tanks", "/Slot 7/Items/Mystery Tanks"],
+    ["Super Guard", "/Slot 7/Items/Super Guard"],
+    ["Pierce Protector", "/Slot 7/Items/Pierce Protector"],
+    ["Eddie Call", "/Slot 7/Items/Eddie Call"],
+    ["Beat Call", "/Slot 7/Items/Beat Call"],
+]
+
+[[sections]]
+title = "Slot 8: items"
+rows = [
+    ["Bolts", "/Slot 8/Items/Bolts"],
+    ["1-Ups", "/Slot 8/Items/1-Ups"],
+    ["Energy Tanks", "/Slot 8/Items/Energy Tanks"],
+    ["Weapon Tanks", "/Slot 8/Items/Weapon Tanks"],
+    ["Mystery Tanks", "/Slot 8/Items/Mystery Tanks"],
+    ["Super Guard", "/Slot 8/Items/Super Guard"],
+    ["Pierce Protector", "/Slot 8/Items/Pierce Protector"],
+    ["Eddie Call", "/Slot 8/Items/Eddie Call"],
+    ["Beat Call", "/Slot 8/Items/Beat Call"],
+]

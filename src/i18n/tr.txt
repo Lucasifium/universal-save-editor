@@ -78986,6 +78986,405 @@ The save folder on a PlayStation 2 card. Upgrades of the pilot and the three rob
 The save folder on a PlayStation 2 card. The energy of Jen's four demon forms. Close the emulator first.
 = PlayStation 2 kartındaki kayıt klasörü. Jen'in dört iblis formunun enerjisi. Önce emülatörü kapatın.
 
+Game screen: money, level and experience, items
+= Oyun ekranı: para, seviye ve deneyim, eşyalar
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change money, level and experience, items.
+= Bir PlayStation 2 kaydı, hafıza kartında ya da tek dosya olarak dışa aktarılmış. Değiştirilebilenler: para, seviye ve deneyim, eşyalar.
+
+Game screen: options and extras
+= Oyun ekranı: seçenekler, ekstralar
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change options and extras.
+= Bir PlayStation 2 kaydı, hafıza kartında ya da tek dosya olarak dışa aktarılmış. Değiştirilebilenler: seçenekler, ekstralar.
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change money.
+= Bir PlayStation 2 kaydı, hafıza kartında ya da tek dosya olarak dışa aktarılmış. Değiştirilebilenler: para.
+
+Game screen: health and armor, flashlight, ammo
+= Oyun ekranı: sağlık ve zırh, el feneri, cephane
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change health and armor, flashlight, ammo.
+= Bir PlayStation 2 kaydı, hafıza kartında ya da tek dosya olarak dışa aktarılmış. Değiştirilebilenler: sağlık ve zırh, el feneri, cephane.
+
+Endless Demolition Shots
+= Sınırsız Demolition Shot
+
+Rapid fire
+= Seri ateş
+
+Low camera
+= Alçak kamera
+
+Slow motion option
+= Ağır çekim seçeneği
+
+Demolition Shot option
+= Demolition Shot seçeneği
+
+Stage select
+= Bölüm seçimi
+
+1-Ups
+= 1-Up'lar
+
+A Dreamcast save (.vms or .dci). You can change chapters unlocked.
+= Bir Dreamcast kaydı (.vms veya .dci). Değiştirilebilenler: açılmış bölümler.
+
+A Game Boy Color save from an emulator or a cartridge. You can change gold and items.
+= Bir emülatörden ya da kartuştan alınmış Game Boy Color kaydı. Değiştirilebilenler: altın ve eşyalar.
+
+A Game Boy Color save from an emulator or a cartridge. You can change gold, Martian Ammo and Life Atoms.
+= Bir emülatörden ya da kartuştan alınmış Game Boy Color kaydı. Değiştirilebilenler: altın, Mars cephanesi ve yaşam atomları.
+
+A Game Boy Color save from an emulator or a cartridge. You can change health, weapons with their energy, and Sub Tanks.
+= Bir emülatörden ya da kartuştan alınmış Game Boy Color kaydı. Değiştirilebilenler: sağlık, enerjileriyle silahlar, Sub Tank'ler.
+
+A Game Boy Color save from an emulator or a cartridge. You can change the energy of every weapon.
+= Bir emülatörden ya da kartuştan alınmış Game Boy Color kaydı. Değiştirilebilenler: her silahın enerjisi.
+
+A Game Boy save from an emulator or a cartridge. You can change energy, missiles, the beam and every item.
+= Bir emülatörden ya da kartuştan alınmış Game Boy kaydı. Değiştirilebilenler: enerji, füzeler, ışın ve tüm eşyalar.
+
+A Nintendo 64 save from an emulator or a cartridge. You can change the crystal shards of every stage.
+= Bir emülatörden ya da kartuştan alınmış Nintendo 64 kaydı. Değiştirilebilenler: her bölümün kristal parçaları.
+
+A PlayStation save (memory card, .mcs, .psx or .psv). You can change health, glyph power, abilities and glyphs.
+= Bir PlayStation kaydı (hafıza kartı, .mcs, .psx veya .psv). Değiştirilebilenler: sağlık, glif gücü, yetenekler ve glifler.
+
+A PlayStation save (memory card, .mcs, .psx or .psv). You can change max health and weapon energy of X and Zero, and tanks.
+= Bir PlayStation kaydı (hafıza kartı, .mcs, .psx veya .psv). Değiştirilebilenler: X ve Zero'nun azami sağlığı ve silah enerjisi, tanklar.
+
+A PlayStation save (memory card, .mcs, .psx or .psv). You can change max health, weapon energy and Nightmare Souls of X and Zero.
+= Bir PlayStation kaydı (hafıza kartı, .mcs, .psx veya .psv). Değiştirilebilenler: X ve Zero'nun azami sağlığı, silah enerjisi ve Nightmare Souls sayısı.
+
+A PlayStation save (memory card, .mcs, .psx or .psv). You can change the character, max health, armor and tanks.
+= Bir PlayStation kaydı (hafıza kartı, .mcs, .psx veya .psv). Değiştirilebilenler: karakter, azami sağlık, zırh ve tanklar.
+
+A Switch save from an emulator or a dump (GAMEDATA.bin). You can change Bolts, 1-Ups, tanks and support items.
+= Bir emülatörden veya dökümden alınmış Switch kaydı (GAMEDATA.bin). Değiştirilebilenler: cıvatalar, 1-Up'lar, tanklar ve destek eşyaları.
+
+A Switch save from an emulator or a dump (data.bin). You can change the Energy Crystals in every save of Mega Man Zero, Zero 3 and Zero 4.
+= Bir emülatörden veya dökümden alınmış Switch kaydı (data.bin). Değiştirilebilenler: Mega Man Zero, Zero 3 ve Zero 4'ün her kaydındaki enerji kristalleri.
+
+A Switch save from an emulator or a dump (file). You can change reward points, costumes, colors and character treats.
+= Bir emülatörden veya dökümden alınmış Switch kaydı (file). Değiştirilebilenler: ödül puanları, kostümler, renkler ve karakter şekerlemeleri.
+
+A Switch save from an emulator or a dump (profile1.txt). You can change treasure, upgrades, mission grades, Boos, ghosts and gems.
+= Bir emülatörden veya dökümden alınmış Switch kaydı (profile1.txt). Değiştirilebilenler: hazineler, geliştirmeler, görev notları, Boo'lar, hayaletler ve mücevherler.
+
+A decrypted 3DS save (ML_001.sav or ML_002.sav). You can change coins, and the HP, BP and experience of Mario, Luigi and Paper Mario.
+= Şifresi çözülmüş bir 3DS kaydı (ML_001.sav veya ML_002.sav). Değiştirilebilenler: madeni paralar, Mario, Luigi ve Paper Mario'nun HP, BP ve deneyimi.
+
+A decrypted 3DS save (profile1.sav). You can change treasure, upgrades, mission grades, Boos, ghosts and gems.
+= Şifresi çözülmüş bir 3DS kaydı (profile1.sav). Değiştirilebilenler: hazineler, geliştirmeler, görev notları, Boo'lar, hayaletler ve mücevherler.
+
+A decrypted 3DS save (savedata.dat). You can change the amiibo statues.
+= Şifresi çözülmüş bir 3DS kaydı (savedata.dat). Değiştirilebilenler: amiibo heykelleri.
+
+Beat Call
+= Beat Call
+
+Best
+= En iyi
+
+Bomb Bee
+= Bomb Bee
+
+Bros.
+= Bros.
+
+Character Treats
+= Karakter şekerlemeleri
+
+Completion (percent)
+= Tamamlanma (yüzde)
+
+Constrict
+= Sıkıştırma
+
+Dark-Light level
+= Dark-Light seviyesi
+
+Eddie Call
+= Eddie Call
+
+Endless Hunter
+= Sonsuz: Av
+
+Endless Polterpup
+= Sonsuz: Polterpup
+
+Endless Rush
+= Sonsuz: Koşu
+
+Endless Surprise
+= Sonsuz: Sürpriz
+
+Energy Tanks
+= Enerji tankları
+
+Energy tanks
+= Enerji tankları
+
+Fire Reaver
+= Ateş Reaver'ı
+
+Fire Wave
+= Fire Wave
+
+Force Projectile
+= Güç mermisi
+
+Game screen: Bolts, 1-Ups, tanks and support items
+= Oyun ekranı: cıvatalar, 1-Up'lar, tanklar ve destek eşyaları
+
+Game screen: chapters unlocked
+= Oyun ekranı: açılmış bölümler
+
+Game screen: coins, and the HP, BP and experience of Mario, Luigi and Paper Mario
+= Oyun ekranı: madeni paralar, Mario, Luigi ve Paper Mario'nun HP, BP ve deneyimi
+
+Game screen: energy, missiles, the beam and every item
+= Oyun ekranı: enerji, füzeler, ışın ve tüm eşyalar
+
+Game screen: gold and items
+= Oyun ekranı: altın ve eşyalar
+
+Game screen: gold, Martian Ammo and Life Atoms
+= Oyun ekranı: altın, Mars cephanesi ve yaşam atomları
+
+Game screen: health, glyph power, abilities and glyphs
+= Oyun ekranı: sağlık, glif gücü, yetenekler ve glifler
+
+Game screen: health, weapons with their energy, and Sub Tanks
+= Oyun ekranı: sağlık, enerjileriyle silahlar, Sub Tank'ler
+
+Game screen: max health and weapon energy of X and Zero, and tanks
+= Oyun ekranı: X ve Zero'nun azami sağlığı ve silah enerjisi, tanklar
+
+Game screen: max health, weapon energy and Nightmare Souls of X and Zero
+= Oyun ekranı: X ve Zero'nun azami sağlığı, silah enerjisi ve Nightmare Souls sayısı
+
+Game screen: reward points, costumes, colors and character treats
+= Oyun ekranı: ödül puanları, kostümler, renkler ve karakter şekerlemeleri
+
+Game screen: the Energy Crystals in every save of Mega Man Zero, Zero 3 and Zero 4
+= Oyun ekranı: Mega Man Zero, Zero 3 ve Zero 4'ün her kaydındaki enerji kristalleri
+
+Game screen: the amiibo statues
+= Oyun ekranı: amiibo heykelleri
+
+Game screen: the character, max health, armor and tanks
+= Oyun ekranı: karakter, azami sağlık, zırh ve tanklar
+
+Game screen: the crystal shards of every stage
+= Oyun ekranı: her bölümün kristal parçaları
+
+Game screen: the energy of every weapon
+= Oyun ekranı: her silahın enerjisi
+
+Game screen: treasure, upgrades, mission grades, Boos, ghosts and gems
+= Oyun ekranı: hazineler, geliştirmeler, görev notları, Boo'lar, hayaletler ve mücevherler
+
+Ghosts
+= Hayaletler
+
+Glyph power
+= Glif gücü
+
+Glyphs
+= Glifler
+
+Health pieces
+= Sağlık parçaları
+
+High Jump Boots
+= Yüksek Zıplama Botları
+
+In the vault
+= Kasada
+
+Item counts
+= Eşya sayıları
+
+Marine Tornado
+= Marine Tornado
+
+Max glyph power
+= Azami glif gücü
+
+Max health (X)
+= Azami sağlık (X)
+
+Max health (Zero)
+= Azami sağlık (Zero)
+
+Max missiles
+= Azami füze
+
+Max weapon energy (X)
+= Azami silah enerjisi (X)
+
+Max weapon energy (Zero)
+= Azami silah enerjisi (Zero)
+
+Mega Man Zero
+= Mega Man Zero
+
+Mega Man Zero 3
+= Mega Man Zero 3
+
+Mega Man Zero 4
+= Mega Man Zero 4
+
+Metroids left
+= Kalan Metroid sayısı
+
+Mystery Tanks
+= Gizemli tanklar
+
+Nightmare Souls (X)
+= Nightmare Souls (X)
+
+Nightmare Souls (Zero)
+= Nightmare Souls (Zero)
+
+Pass Through Barriers
+= Engellerden geçme
+
+Pierce Protector
+= Pierce Protector
+
+Poltergust level
+= Poltergust seviyesi
+
+Ray Claw
+= Ray Claw
+
+Raziel
+= Raziel
+
+ScareScraper
+= ScareScraper
+
+Screw Attack
+= Vida Saldırısı
+
+Shard 1
+= Parça 1
+
+Shard 2
+= Parça 2
+
+Shard 3
+= Parça 3
+
+Slot 1: crystal shards
+= Slot 1: kristal parçaları
+
+Slot 1: energy
+= Slot 1: enerji
+
+Slot 1: sub tanks
+= Slot 1: Sub Tank'ler
+
+Slot 2: crystal shards
+= Slot 2: kristal parçaları
+
+Slot 2: energy
+= Slot 2: enerji
+
+Slot 2: sub tanks
+= Slot 2: Sub Tank'ler
+
+Slot 3: crystal shards
+= Slot 3: kristal parçaları
+
+Slot 3: energy
+= Slot 3: enerji
+
+Slot 3: sub tanks
+= Slot 3: Sub Tank'ler
+
+Slot 4: energy
+= Slot 4: enerji
+
+Slot 4: sub tanks
+= Slot 4: Sub Tank'ler
+
+Sonic Slicer
+= Sonic Slicer
+
+Soul Reaver
+= Soul Reaver
+
+Space Jump
+= Uzay Zıplaması
+
+Spider Ball
+= Örümcek Topu
+
+Spring Ball
+= Yaylı Top
+
+Statue 1
+= Heykel 1
+
+Statue 2
+= Heykel 2
+
+Statue 3
+= Heykel 3
+
+Statue 4
+= Heykel 4
+
+Statue 5
+= Heykel 5
+
+Strike Chain
+= Strike Chain
+
+Sunlight
+= Güneş ışığı
+
+Super Guard
+= Super Guard
+
+Super Poltergust
+= Süper Poltergust
+
+Surprise mode
+= Sürpriz modu
+
+Tornado Fang
+= Tornado Fang
+
+Tower ghosts
+= Kule hayaletleri
+
+Tri-Thunder
+= Tri-Thunder
+
+Varia Suit
+= Varia Giysisi
+
+Wall Crawling
+= Duvara tırmanma
+
+Weapon Tanks
+= Silah tankları
+
+Zero
+= Zero
+
+Zero energy
+= Zero enerjisi
+
+amiibo statues
+= amiibo heykelleri
+
 Big Renewal Bean
 = Big Renewal Bean
 

@@ -78990,6 +78990,405 @@ The save folder on a PlayStation 2 card. Upgrades of the pilot and the three rob
 The save folder on a PlayStation 2 card. The energy of Jen's four demon forms. Close the emulator first.
 = PlayStation 2のメモリーカードのセーブフォルダー。ジェンの4つの魔性フォームのエネルギーを編集できます。先にエミュレーターを閉じてください。
 
+Game screen: money, level and experience, items
+= ゲーム画面：お金、レベルと経験値、アイテム
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change money, level and experience, items.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：お金、レベルと経験値、アイテム。
+
+Game screen: options and extras
+= ゲーム画面：オプション、おまけ
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change options and extras.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：オプション、おまけ。
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change money.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：お金。
+
+Game screen: health and armor, flashlight, ammo
+= ゲーム画面：体力とアーマー、フラッシュライト、弾薬
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change health and armor, flashlight, ammo.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：体力とアーマー、フラッシュライト、弾薬。
+
+Endless Demolition Shots
+= デモリッションショット無制限
+
+Rapid fire
+= 連射
+
+Low camera
+= 低いカメラ
+
+Slow motion option
+= スローのオプション
+
+Demolition Shot option
+= デモリッションショットのオプション
+
+Stage select
+= ステージセレクト
+
+1-Ups
+= 1UP
+
+A Dreamcast save (.vms or .dci). You can change chapters unlocked.
+= ドリームキャストのセーブデータ（.vmsまたは.dci）。変更できる項目：解放済みのチャプター。
+
+A Game Boy Color save from an emulator or a cartridge. You can change gold and items.
+= ゲームボーイカラーのセーブデータ（エミュレーター、またはカートリッジから取り出したもの）。変更できる項目：ゴールドとアイテム。
+
+A Game Boy Color save from an emulator or a cartridge. You can change gold, Martian Ammo and Life Atoms.
+= ゲームボーイカラーのセーブデータ（エミュレーター、またはカートリッジから取り出したもの）。変更できる項目：ゴールド、火星の弾、ライフアトム。
+
+A Game Boy Color save from an emulator or a cartridge. You can change health, weapons with their energy, and Sub Tanks.
+= ゲームボーイカラーのセーブデータ（エミュレーター、またはカートリッジから取り出したもの）。変更できる項目：体力、武器とそのエネルギー、サブタンク。
+
+A Game Boy Color save from an emulator or a cartridge. You can change the energy of every weapon.
+= ゲームボーイカラーのセーブデータ（エミュレーター、またはカートリッジから取り出したもの）。変更できる項目：各武器のエネルギー。
+
+A Game Boy save from an emulator or a cartridge. You can change energy, missiles, the beam and every item.
+= ゲームボーイのセーブデータ（エミュレーター、またはカートリッジから取り出したもの）。変更できる項目：エネルギー、ミサイル、ビーム、全アイテム。
+
+A Nintendo 64 save from an emulator or a cartridge. You can change the crystal shards of every stage.
+= ニンテンドウ64のセーブデータ（エミュレーター、またはカートリッジから取り出したもの）。変更できる項目：各ステージのクリスタルのかけら。
+
+A PlayStation save (memory card, .mcs, .psx or .psv). You can change health, glyph power, abilities and glyphs.
+= PlayStationのセーブ（メモリーカード、.mcs、.psx、.psv）。変更できる項目：体力、グリフパワー、能力、グリフ。
+
+A PlayStation save (memory card, .mcs, .psx or .psv). You can change max health and weapon energy of X and Zero, and tanks.
+= PlayStationのセーブ（メモリーカード、.mcs、.psx、.psv）。変更できる項目：エックスとゼロの最大体力と武器エネルギー、タンク。
+
+A PlayStation save (memory card, .mcs, .psx or .psv). You can change max health, weapon energy and Nightmare Souls of X and Zero.
+= PlayStationのセーブ（メモリーカード、.mcs、.psx、.psv）。変更できる項目：エックスとゼロの最大体力、武器エネルギー、ナイトメアソウル。
+
+A PlayStation save (memory card, .mcs, .psx or .psv). You can change the character, max health, armor and tanks.
+= PlayStationのセーブ（メモリーカード、.mcs、.psx、.psv）。変更できる項目：キャラクター、最大体力、アーマー、タンク。
+
+A Switch save from an emulator or a dump (GAMEDATA.bin). You can change Bolts, 1-Ups, tanks and support items.
+= エミュレーターまたは吸い出したSwitchのセーブ（GAMEDATA.bin）。変更できる項目：ネジ、1UP、缶、サポートアイテム。
+
+A Switch save from an emulator or a dump (data.bin). You can change the Energy Crystals in every save of Mega Man Zero, Zero 3 and Zero 4.
+= エミュレーターまたは吸い出したSwitchのセーブ（data.bin）。変更できる項目：ロックマン ゼロ、ゼロ3、ゼロ4の各セーブのエネルゲン水晶。
+
+A Switch save from an emulator or a dump (file). You can change reward points, costumes, colors and character treats.
+= エミュレーターまたは吸い出したSwitchのセーブ（file）。変更できる項目：ごほうびポイント、コスチューム、カラー、キャラピック。
+
+A Switch save from an emulator or a dump (profile1.txt). You can change treasure, upgrades, mission grades, Boos, ghosts and gems.
+= エミュレーターまたは吸い出したSwitchのセーブ（profile1.txt）。変更できる項目：お宝、強化、ミッションの評価、テレサ、オバケ、宝石。
+
+A decrypted 3DS save (ML_001.sav or ML_002.sav). You can change coins, and the HP, BP and experience of Mario, Luigi and Paper Mario.
+= 復号済みの3DSセーブ（ML_001.savまたはML_002.sav）。変更できる項目：コイン、マリオ・ルイージ・ペーパーマリオのHP、BP、経験値。
+
+A decrypted 3DS save (profile1.sav). You can change treasure, upgrades, mission grades, Boos, ghosts and gems.
+= 復号済みの3DSセーブ（profile1.sav）。変更できる項目：お宝、強化、ミッションの評価、テレサ、オバケ、宝石。
+
+A decrypted 3DS save (savedata.dat). You can change the amiibo statues.
+= 復号済みの3DSセーブ（savedata.dat）。変更できる項目：amiiboの像。
+
+Beat Call
+= Beat Call
+
+Best
+= 最高
+
+Bomb Bee
+= Bomb Bee
+
+Bros.
+= Bros.
+
+Character Treats
+= キャラピック
+
+Completion (percent)
+= 達成率（パーセント）
+
+Constrict
+= 締め付け
+
+Dark-Light level
+= ダークライトのレベル
+
+Eddie Call
+= Eddie Call
+
+Endless Hunter
+= エンドレス：ハンター
+
+Endless Polterpup
+= エンドレス：オバケ犬
+
+Endless Rush
+= エンドレス：ラッシュ
+
+Endless Surprise
+= エンドレス：おまかせ
+
+Energy Tanks
+= E缶
+
+Energy tanks
+= エネルギータンク
+
+Fire Reaver
+= ファイアリーヴァー
+
+Fire Wave
+= Fire Wave
+
+Force Projectile
+= フォース弾
+
+Game screen: Bolts, 1-Ups, tanks and support items
+= ゲーム画面：ネジ、1UP、缶、サポートアイテム
+
+Game screen: chapters unlocked
+= ゲーム画面：解放済みのチャプター
+
+Game screen: coins, and the HP, BP and experience of Mario, Luigi and Paper Mario
+= ゲーム画面：コイン、マリオ・ルイージ・ペーパーマリオのHP、BP、経験値
+
+Game screen: energy, missiles, the beam and every item
+= ゲーム画面：エネルギー、ミサイル、ビーム、全アイテム
+
+Game screen: gold and items
+= ゲーム画面：ゴールドとアイテム
+
+Game screen: gold, Martian Ammo and Life Atoms
+= ゲーム画面：ゴールド、火星の弾、ライフアトム
+
+Game screen: health, glyph power, abilities and glyphs
+= ゲーム画面：体力、グリフパワー、能力、グリフ
+
+Game screen: health, weapons with their energy, and Sub Tanks
+= ゲーム画面：体力、武器とそのエネルギー、サブタンク
+
+Game screen: max health and weapon energy of X and Zero, and tanks
+= ゲーム画面：エックスとゼロの最大体力と武器エネルギー、タンク
+
+Game screen: max health, weapon energy and Nightmare Souls of X and Zero
+= ゲーム画面：エックスとゼロの最大体力、武器エネルギー、ナイトメアソウル
+
+Game screen: reward points, costumes, colors and character treats
+= ゲーム画面：ごほうびポイント、コスチューム、カラー、キャラピック
+
+Game screen: the Energy Crystals in every save of Mega Man Zero, Zero 3 and Zero 4
+= ゲーム画面：ロックマン ゼロ、ゼロ3、ゼロ4の各セーブのエネルゲン水晶
+
+Game screen: the amiibo statues
+= ゲーム画面：amiiboの像
+
+Game screen: the character, max health, armor and tanks
+= ゲーム画面：キャラクター、最大体力、アーマー、タンク
+
+Game screen: the crystal shards of every stage
+= ゲーム画面：各ステージのクリスタルのかけら
+
+Game screen: the energy of every weapon
+= ゲーム画面：各武器のエネルギー
+
+Game screen: treasure, upgrades, mission grades, Boos, ghosts and gems
+= ゲーム画面：お宝、強化、ミッションの評価、テレサ、オバケ、宝石
+
+Ghosts
+= オバケ
+
+Glyph power
+= グリフパワー
+
+Glyphs
+= グリフ
+
+Health pieces
+= 体力のかけら
+
+High Jump Boots
+= ハイジャンプブーツ
+
+In the vault
+= 保管庫にある
+
+Item counts
+= アイテムの個数
+
+Marine Tornado
+= Marine Tornado
+
+Max glyph power
+= 最大グリフパワー
+
+Max health (X)
+= 最大体力（エックス）
+
+Max health (Zero)
+= 最大体力（ゼロ）
+
+Max missiles
+= 最大ミサイル数
+
+Max weapon energy (X)
+= 最大武器エネルギー（エックス）
+
+Max weapon energy (Zero)
+= 最大武器エネルギー（ゼロ）
+
+Mega Man Zero
+= ロックマン ゼロ
+
+Mega Man Zero 3
+= ロックマン ゼロ3
+
+Mega Man Zero 4
+= ロックマン ゼロ4
+
+Metroids left
+= 残りメトロイド数
+
+Mystery Tanks
+= M缶
+
+Nightmare Souls (X)
+= ナイトメアソウル（エックス）
+
+Nightmare Souls (Zero)
+= ナイトメアソウル（ゼロ）
+
+Pass Through Barriers
+= 障壁のすり抜け
+
+Pierce Protector
+= Pierce Protector
+
+Poltergust level
+= オバキュームのレベル
+
+Ray Claw
+= Ray Claw
+
+Raziel
+= ラジエル
+
+ScareScraper
+= テラータワー
+
+Screw Attack
+= スクリューアタック
+
+Shard 1
+= かけら1
+
+Shard 2
+= かけら2
+
+Shard 3
+= かけら3
+
+Slot 1: crystal shards
+= スロット 1: クリスタルのかけら
+
+Slot 1: energy
+= スロット 1: エネルギー
+
+Slot 1: sub tanks
+= スロット 1: サブタンク
+
+Slot 2: crystal shards
+= スロット 2: クリスタルのかけら
+
+Slot 2: energy
+= スロット 2: エネルギー
+
+Slot 2: sub tanks
+= スロット 2: サブタンク
+
+Slot 3: crystal shards
+= スロット 3: クリスタルのかけら
+
+Slot 3: energy
+= スロット 3: エネルギー
+
+Slot 3: sub tanks
+= スロット 3: サブタンク
+
+Slot 4: energy
+= スロット 4: エネルギー
+
+Slot 4: sub tanks
+= スロット 4: サブタンク
+
+Sonic Slicer
+= Sonic Slicer
+
+Soul Reaver
+= ソウルリーヴァー
+
+Space Jump
+= スペースジャンプ
+
+Spider Ball
+= スパイダーボール
+
+Spring Ball
+= スプリングボール
+
+Statue 1
+= 像1
+
+Statue 2
+= 像2
+
+Statue 3
+= 像3
+
+Statue 4
+= 像4
+
+Statue 5
+= 像5
+
+Strike Chain
+= Strike Chain
+
+Sunlight
+= 日光
+
+Super Guard
+= Super Guard
+
+Super Poltergust
+= スーパーオバキューム
+
+Surprise mode
+= おまかせモード
+
+Tornado Fang
+= Tornado Fang
+
+Tower ghosts
+= タワーのオバケ
+
+Tri-Thunder
+= Tri-Thunder
+
+Varia Suit
+= バリアスーツ
+
+Wall Crawling
+= 壁登り
+
+Weapon Tanks
+= W缶
+
+Zero
+= ゼロ
+
+Zero energy
+= ゼロのエネルギー
+
+amiibo statues
+= amiiboの像
+
 Big Renewal Bean
 = Big Renewal Bean
 

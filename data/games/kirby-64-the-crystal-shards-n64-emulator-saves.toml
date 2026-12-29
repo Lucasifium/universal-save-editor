@@ -1,0 +1,42 @@
+name = "Kirby 64: The Crystal Shards (N64, emulator saves)"
+tab = "Kirby"
+accent = [220, 110, 160]
+kind = "Kirby 64 save"
+markers = ["/Info/Slots in use"]
+subtitle = "A Nintendo 64 save from an emulator or a cartridge. You can change the crystal shards of every stage."
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Completion (percent)", "/Slot 1/Completion (percent)"],
+]
+
+[[tables]]
+title = "Slot 1: crystal shards"
+path = "/Slot 1/Crystal Shards"
+name = []
+cols = [["Shard 1", "/Shard 1"], ["Shard 2", "/Shard 2"], ["Shard 3", "/Shard 3"]]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Completion (percent)", "/Slot 2/Completion (percent)"],
+]
+
+[[tables]]
+title = "Slot 2: crystal shards"
+path = "/Slot 2/Crystal Shards"
+name = []
+cols = [["Shard 1", "/Shard 1"], ["Shard 2", "/Shard 2"], ["Shard 3", "/Shard 3"]]
+
+[[sections]]
+title = "Slot 3"
+rows = [
+    ["Completion (percent)", "/Slot 3/Completion (percent)"],
+]
+
+[[tables]]
+title = "Slot 3: crystal shards"
+path = "/Slot 3/Crystal Shards"
+name = []
+cols = [["Shard 1", "/Shard 1"], ["Shard 2", "/Shard 2"], ["Shard 3", "/Shard 3"]]

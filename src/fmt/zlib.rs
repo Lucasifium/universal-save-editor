@@ -50,12 +50,21 @@ pub fn deflate(d: &[u8], level: u32) -> Vec<u8> {
     z.write_all(d).and_then(|()| z.finish()).expect("writing to memory")
 }
 
-/// Raw deflate data a few percent smaller than `deflate` at level 9, and much slower to make.
-pub fn deflate_small(d: &[u8]) -> Vec<u8> {
+fn small(d: &[u8], format: zopfli::Format) -> Vec<u8> {
     let options = zopfli::Options { iteration_count: 5.try_into().expect("not zero"), ..Default::default() };
     let mut out = vec![];
-    zopfli::compress(options, zopfli::Format::Deflate, d, &mut out).expect("writing to memory");
+    zopfli::compress(options, format, d, &mut out).expect("writing to memory");
     out
+}
+
+/// Raw deflate data a few percent smaller than `deflate` at level 9, and much slower to make.
+pub fn deflate_small(d: &[u8]) -> Vec<u8> {
+    small(d, zopfli::Format::Deflate)
+}
+
+/// The same for zlib data.
+pub fn zlib_small(d: &[u8]) -> Vec<u8> {
+    small(d, zopfli::Format::Zlib)
 }
 
 #[cfg(test)]
@@ -77,6 +86,7 @@ mod tests {
             read::DeflateDecoder::new(&deflate(&d, level)[..]).read_to_end(&mut plain).unwrap();
             assert_eq!(plain, d);
         }
+        assert_eq!(unzlib(&zlib_small(&d), d.len()).as_ref(), Some(&d));
         assert_eq!((unzlib(&zlib(&d, 6)[..20], d.len()), unzlib(b"plain", 5)), (None, None));
     }
 }

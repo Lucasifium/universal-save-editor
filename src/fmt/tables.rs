@@ -12,7 +12,7 @@
 //! - `!part|4`: another set of slots in the same save, laid out by the lines below it; the first is
 //!   shown as slot 4 (decimal).
 //! - `!used|808|ac`: a slot is empty when the u32 at 0x808, 0xac further on for each next slot
-//!   and counted from the start of the file, is 0.
+//!   and counted from the start of the file, is 0. A last `|u16` or `|u8` reads less.
 //! - `!copy|2000|400`: a second copy of the save's (or slot's) first 0x400 bytes, 0x2000 bytes on.
 //!   A copy that was the same before an edit is the same after it.
 //! - `!mask|5a`: every byte is kept combined (XOR) with 0x5a. Checks and checksums go by the bytes
@@ -65,6 +65,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/armored_core_master_of_arena.txt"),
     include_str!("tables/armored_core_project_phantasma.txt"),
     include_str!("tables/battlestar_galactica.txt"),
+    include_str!("tables/beat_down.txt"),
     include_str!("tables/blue_stinger.txt"),
     include_str!("tables/bowsers_inside_story.txt"),
     include_str!("tables/breath_of_fire_dragon_quarter.txt"),
@@ -94,6 +95,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/gitaroo_man.txt"),
     include_str!("tables/grandia_3.txt"),
     include_str!("tables/gta_2_dreamcast.txt"),
+    include_str!("tables/gungrave.txt"),
     include_str!("tables/harvest_moon_fomt.txt"),
     include_str!("tables/hoyle_casino.txt"),
     include_str!("tables/hyrule_warriors.txt"),
@@ -101,21 +103,36 @@ const TEXTS: &[&str] = &[
     include_str!("tables/hyrule_warriors_legends.txt"),
     include_str!("tables/infamous.txt"),
     include_str!("tables/king_of_route_66.txt"),
+    include_str!("tables/kirby_64.txt"),
+    include_str!("tables/kirbys_blowout_blast.txt"),
     include_str!("tables/klonoa_2.txt"),
     include_str!("tables/kurukuru_kururin_a.txt"),
     include_str!("tables/kurukuru_kururin_b.txt"),
     include_str!("tables/legaia_2.txt"),
+    include_str!("tables/looney_tunes_collector_alert.txt"),
+    include_str!("tables/looney_tunes_collector_revenge.txt"),
     include_str!("tables/lost_child.txt"),
+    include_str!("tables/luigis_mansion_2.txt"),
+    include_str!("tables/luigis_mansion_2_hd.txt"),
     include_str!("tables/majoras_mask_3d.txt"),
+    include_str!("tables/mario_and_luigi_paper_jam.txt"),
     include_str!("tables/medal_of_honor_frontline.txt"),
     include_str!("tables/medal_of_honor_underground.txt"),
     include_str!("tables/medievil.txt"),
+    include_str!("tables/mega_man_11.txt"),
     include_str!("tables/mega_man_8.txt"),
     include_str!("tables/mega_man_battle_network.txt"),
+    include_str!("tables/mega_man_x4.txt"),
+    include_str!("tables/mega_man_x5.txt"),
+    include_str!("tables/mega_man_x6.txt"),
     include_str!("tables/mega_man_x8.txt"),
     include_str!("tables/mega_man_x_command_mission_gc.txt"),
     include_str!("tables/mega_man_x_command_mission_ps2.txt"),
+    include_str!("tables/mega_man_xtreme.txt"),
+    include_str!("tables/mega_man_xtreme_2.txt"),
     include_str!("tables/mega_man_zx.txt"),
+    include_str!("tables/metroid_2.txt"),
+    include_str!("tables/metropolis_street_racer.txt"),
     include_str!("tables/monster_hunter_ps2.txt"),
     include_str!("tables/motogp_3.txt"),
     include_str!("tables/naruto_un2.txt"),
@@ -183,8 +200,8 @@ struct Table {
     slots: Option<(usize, usize, Vec<usize>)>,
     /// The number the first slot is shown with.
     number: usize,
-    /// Where each slot's own word about being in use is, and how far apart they are.
-    used: Option<(usize, usize)>,
+    /// Where each slot's own word about being in use is, how far apart they are, and its size.
+    used: Option<(usize, usize, usize)>,
     mask: u8,
     cipher: Option<Cipher>,
     /// How far on the second copy is, and its length.
@@ -331,7 +348,7 @@ impl Table {
                     let first = f.get(3).map_or(Some(vec![0]), |x| x.split(',').map(|x| hex(Some(x))).collect())?;
                     t.slots = Some((h(1)?, n(2)?, first));
                 }
-                "used" => t.used = Some((h(1)?, h(2)?)),
+                "used" => t.used = Some((h(1)?, h(2)?, size(3).unwrap_or(4))),
                 "mask" => t.mask = h(1)? as u8,
                 "cipher" => t.cipher = Some(Cipher::named(f.get(1)?)?),
                 "any" => checks.push(Check::Any(h(1)?, h(2)?)),
@@ -405,7 +422,7 @@ impl Table {
             None => vec![],
             Some((stride, count, first)) => {
                 let found = |at: &usize| -> Vec<(usize, usize)> {
-                    let used = |i: usize| self.used.is_none_or(|(at, apart)| number(d, at + i * apart, 4, false).is_some_and(|x| x != 0));
+                    let used = |i: usize| self.used.is_none_or(|(at, apart, size)| number(d, at + i * apart, size, false).is_some_and(|x| x != 0));
                     let all = (0..*count).filter(|i| used(*i)).map(|i| (self.number + i, at + i * stride));
                     all.filter(|(_, at)| d.get(*at..at + stride).is_some_and(|s| self.whole(s))).collect()
                 };
@@ -592,7 +609,7 @@ mod tests {
         let mut d = vec![0; parts[0].sizes[0]];
         for t in parts {
             let (len, count, first) = t.slots.clone().unwrap_or((d.len(), 1, vec![0]));
-            if let Some((at, apart)) = t.used {
+            if let Some((at, apart, _)) = t.used {
                 (0..count).for_each(|i| d[at + i * apart] = 1);
             }
             for s in d[first[0]..].chunks_mut(len).take(count) {
