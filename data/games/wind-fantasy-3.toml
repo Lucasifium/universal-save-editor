@@ -1,0 +1,54 @@
+name = "Wind Fantasy 3"
+tab = "Party"
+accent = [90, 130, 180]
+kind = "Wind Fantasy 3 save file"
+markers = []
+subtitle = '''One file of a save folder. UnfixedData_Game has the money, UnfixedData_TeamOur the characters and UnfixedData_WarehouseTool the items. Close the game first.'''
+tiles = [
+    ["Money", "/Game/Money"],
+]
+
+[[lists]]
+title = "Game"
+path = "/Game"
+shape = "map"
+
+[[lists]]
+title = "Items"
+path = "/Items"
+shape = "map"
+
+[[lists]]
+title = "Gems"
+path = "/Gems"
+shape = "map"
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+cols = [
+    ["Level", "/Level"],
+    ["Experience", "/Experience"],
+    ["Unused points", "/Unused points"],
+    ["Job level", "/Job level"],
+    ["Job experience", "/Job experience"],
+    ["Unused job points", "/Unused job points"],
+    ["HP", "/HP"],
+    ["Max HP", "/Max HP"],
+    ["SP", "/SP"],
+    ["Max SP", "/Max SP"],
+]
+
+[[tables]]
+title = "Attributes"
+path = "/Characters"
+cols = [
+    ["Strength", "/Strength"],
+    ["Vitality", "/Vitality"],
+    ["Agility", "/Agility"],
+    ["Dexterity", "/Dexterity"],
+    ["Intelligence", "/Intelligence"],
+    ["Wisdom", "/Wisdom"],
+    ["Charm", "/Charm"],
+    ["Luck", "/Luck"],
+]

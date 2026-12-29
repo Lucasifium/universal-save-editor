@@ -117,6 +117,8 @@
 - Mount & Blade: With Fire & Sword: saves with companions in the party open.
 - Pokémon Diamond, Pearl, Platinum, HeartGold and SoulSilver: a save file that was written only once opens.
 - Hyperdimension Neptunia Re;Birth2: credits go up to 99,999,999.
+- New games: Ys: Memories of Celceta, Dynasty Warriors 6, Warriors Orochi Z, Devil May Cry 2 in the HD Collection, Battle Brothers, Krater, Taikou Risshiden V, Heroes of the Three Kingdoms 3, Sword and Fairy 4, Sword and Fairy 5 Prequel, Xuan-Yuan Sword V and The Clouds Faraway, Fantasy Sango 5, GuJian, Blade & Sword 1 and 2. Money, levels, health and more, listed for each game in GAMES.md.
+- New games: Might & Magic Heroes VII, Dungeon Defenders, the rosters of NBA 2K9, 2K10, 2K12 and 2K13, Divinity II: Ego Draconis, Brothers in Arms: Hell's Highway, Romance of the Three Kingdoms XII, Sword and Fairy 3, Xuan-Yuan Sword 4, Wind Fantasy 3, and Heroes of Jin Yong with the Jinshu Hongyan Lu mod.
 - New games: Star Wars: X-Wing, Monster Bash, Warcraft: Orcs & Humans, Frontier: Elite II, Tyrian, Dune (1992), Shenmue I, Shenmue II, Charlie Murder, Turok: Dinosaur Hunter, Strider (2014), Contrast, Q.U.B.E: Director's Cut, Tap Tap Infinity, Backrooms Break, Junkster, Redfall, Chaos Domain, The First Tree, Black The Fall, Super Smash Flash, Icewind Dale II, Realms of Arkania: Blade of Destiny, Realms of Arkania: Star Trail, Realms of Arkania: Shadows over Riva, FATE, Chinese Paladin: Sword and Fairy (new edition), Stonekeep, Serpent's Gaze, Quest for Glory I: So You Want to Be a Hero, Command & Conquer: Tiberian Sun, Journey, Wonderland Adventures.
 - New games: Thimbleweed Park (every saved value by name), Heavenly Bodies (missions, challenges, collectables and statistics) and Bad Piggies (stars, scores, parts and sandboxes).
 - Dynasty Warriors 7: saves of the 2012 Japanese PC release open with the same screen.
@@ -137,6 +139,28 @@
 - Torchlight: saves with named town portals or shrines open.
 - Trails in the Sky, SC and the 3rd: saves from the Chinese releases open, as do early SC saves.
 - Xenonauts: Community Edition saves open.
+- New game: Abyssus (soul fragments and difficulty points).
+- New game: Astro Looter: Survivor (gold and experience).
+- New game: Grind Survivors (every currency you own).
+- New game: Greedland (money and crystals).
+- New game: R.I.P. - Reincarnation Insurance Program (gold coins, crystals and hero levels).
+- New game: Let Them Come Onslaught (credits for the armory).
+- New game: Slyders (gold and crystals).
+- New game: The House Always Wins (the money of your casino).
+- New game: Storage Hunter Simulator (the credits of each player).
+- New game: Tetris Effect (your player level and its points).
+- New game: Wild West Supermarket Simulator (the money of your store).
+- New game: Wanted: Dead (skill points of the first save slot).
+- New game: Hordes of Hunger (the currency you spend between runs).
+- New game: Twisted Tower (coins, snacks, grenades, health and ammo).
+- New game: Phantom Fury (health, armor, upgrade materials and ammo).
+- New game: Dungeons of Hinterberg (your Hinterbucks).
+- New game: Sonic Triple Trouble 16-Bit (lives and score of each save slot).
+- New game: Albacete Warrior (health, shields, healing items and score).
+- New game: Toy Shire (your T-Coins).
+- New game: Alien Hallway 2 (your money).
+- New game: Demon Slayer: The Hinokami Chronicles 2 (your Kimetsu Points).
+- New game: Garden Story (Switch) (amber and leaflets).
 
 ## 1.1.1
 

@@ -6,6 +6,8 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 
 | What | By | Licence |
 |---|---|---|
+| [universal-koei-tecmo-save-editor (where Dynasty Warriors 6 and Warriors Orochi Z keep their values, and the names of the officers and weapons)](https://github.com/Sanrenan/universal-koei-tecmo-save-editor) | DW3 Save Editor contributors | MIT |
+| [NBA 2K13 Roster Editor (where a player's height, positions, skills and ratings are in a roster)](https://github.com/Leftos/nba-2k13-roster-editor) | Lefteris Aslanoglou | Apache-2.0 |
 | [webfishing-save-editor (WEBFISHING lure, bait and clothing ids and names)](https://github.com/NotNite/webfishing-save-editor) | NotNite | MIT |
 | [Wortoles (Wartales save layout and item names)](https://github.com/geofmigliacci/wortoles) | Geoffrey Migliacci | MIT |
 | [fallout-shelter-save-editor (Fallout Shelter weapon, outfit, junk and recipe ids and names)](https://github.com/dneverson/fallout-shelter-save-editor) | dneverson | MIT |
@@ -561,6 +563,8 @@ Copyright notices of the projects above whose code or tables were used:
 - Elden Ring, Dark Souls III, Dark Souls II save editors (item, weapon and flag tables): Copyright (c) 2024 Ahmed. Licensed under MIT.
 - Elden Ring Nightreign save editor (relic, effect and effect pool tables): Copyright (c) 2024 Ahmed. Licensed under MIT.
 - er-save-manager 1.7.0 (Dark Souls and Dark Souls III carry limits, durabilities and event flags): Copyright (c) 2026 Hapfel. Licensed under MIT.
+- NBA 2K13 Roster Editor (player layout): Copyright (c) 2011-2013 Eleftherios Aslanoglou. Licensed under Apache-2.0.
+- universal-koei-tecmo-save-editor (Dynasty Warriors 6 and Warriors Orochi Z layout and names): Copyright (c) 2026 DW3 Save Editor contributors. Licensed under MIT.
 - Dark Souls Remastered and Sekiro save editors (item tables): alfizari. Licensed under Apache-2.0.
 - XBDE Save Editor (Xenoblade Chronicles: Definitive Edition layout, limits, ids and names): Copyright (c) 2026 Jing Haihan. Licensed under MIT.
 - y0-cli-save (Yakuza 0 item ids, names, limits and places in the save, and the hostess list): Copyright (c) 2021 CJ Kucera. Licensed under BSD-3-Clause.

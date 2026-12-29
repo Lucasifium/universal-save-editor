@@ -1,0 +1,25 @@
+name = "Twisted Tower"
+tab = "Player"
+accent = [120, 80, 170]
+markers = ["/files/PlayerStats/coins", "/files/PlayerStats/gunStatistics", "/files/PlayerStats/grenadesRemaining"]
+subtitle = "The Slot1.Bundle.save file from the save folder. Coins, snacks, grenades, health and ammo. Close the game first."
+tiles = [
+    ["Coins", "/files/PlayerStats/coins"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Coins", "/files/PlayerStats/coins"],
+    ["Health", "/files/PlayerStats/health"],
+    ["Snacks", "/files/PlayerStats/snacks"],
+    ["Grenades", "/files/PlayerStats/grenadesRemaining"],
+]
+
+[[tables]]
+title = "Weapons"
+path = "/files/PlayerStats/gunStatistics"
+cols = [
+    ["Ammo", "/ammoRemaining"],
+    ["Ammo in magazine", "/ammoRemainingInClip"],
+]

@@ -1,0 +1,63 @@
+name = "NBA 2K10"
+tab = "Roster"
+accent = [190, 60, 50]
+kind = "NBA 2K10 roster"
+markers = ["/Players"]
+subtitle = '''A roster, association or My Player save from the Saves folder. Every player's height, weight and ratings. Close the game first.'''
+
+[[tables]]
+title = "Shooting"
+path = "/Players"
+cols = [
+    ["Close shot", "/Close shot"],
+    ["Medium shot", "/Medium shot"],
+    ["Three-point shot", "/Three-point shot"],
+    ["Free throw", "/Free throw"],
+    ["Layup", "/Layup"],
+    ["Dunk", "/Dunk"],
+    ["Standing dunk", "/Standing dunk"],
+    ["Shot in traffic", "/Shot in traffic"],
+    ["Shot off the dribble", "/Shot off the dribble"],
+]
+
+[[tables]]
+title = "Skills"
+path = "/Players"
+cols = [
+    ["Ball handling", "/Ball handling"],
+    ["Off-hand dribble", "/Off-hand dribble"],
+    ["Ball security", "/Ball security"],
+    ["Passing", "/Passing"],
+    ["Hands", "/Hands"],
+    ["Offensive awareness", "/Offensive awareness"],
+    ["Offensive rebound", "/Offensive rebound"],
+    ["Consistency", "/Consistency"],
+]
+
+[[tables]]
+title = "Defense"
+path = "/Players"
+cols = [
+    ["Low post defense", "/Low post defense"],
+    ["On-ball defense", "/On-ball defense"],
+    ["Defensive awareness", "/Defensive awareness"],
+    ["Defensive rebound", "/Defensive rebound"],
+    ["Block", "/Block"],
+    ["Steal", "/Steal"],
+]
+
+[[tables]]
+title = "Physical"
+path = "/Players"
+cols = [
+    ["Height (inches)", "/Height (inches)"],
+    ["Weight (pounds)", "/Weight (pounds)"],
+    ["Speed", "/Speed"],
+    ["Quickness", "/Quickness"],
+    ["Strength", "/Strength"],
+    ["Vertical jump", "/Vertical jump"],
+    ["Stamina", "/Stamina"],
+    ["Durability", "/Durability"],
+    ["Hustle", "/Hustle"],
+    ["Emotion", "/Emotion"],
+]
