@@ -1,0 +1,25 @@
+name = "Abuse"
+tab = "Player"
+accent = [90, 100, 130]
+kind = "Abuse save"
+markers = ["/Player/Health", "/Ammo"]
+subtitle = '''Close the game first.'''
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Name", "/Player/Name"],
+    ["Health", "/Player/Health"],
+]
+
+[[sections]]
+title = "Ammo"
+rows = [
+    ["Laser rifle", "/Ammo/Laser rifle"],
+    ["Grenades", "/Ammo/Grenades"],
+    ["Rockets", "/Ammo/Rockets"],
+    ["Fire bombs", "/Ammo/Fire bombs"],
+    ["Plasma rifle", "/Ammo/Plasma rifle"],
+    ["Light saber", "/Ammo/Light saber"],
+    ["Death ray", "/Ammo/Death ray"],
+]
