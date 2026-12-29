@@ -237,7 +237,7 @@ pub fn parse(file: &[u8]) -> Result<TreeDoc, String> {
     t.whole(&["Company", "Resource points"], points.clone(), 0, MOST_POINTS.max(number(d, points)));
     for start in memmem::find_iter(&d[company.clone()], b"\n[Componant") {
         let s = section(&d[..company.end], start);
-        let name = between(&d[..s.end], s.start, "\n// ", b'\r').map(|at| text(d, Some(at)).replace("(CLAN)", "(Clan)"));
+        let name = between(&d[..s.end], s.start, "\n// ", b'\r').map(|at| text(d, Some(at)).replace("(CLAN)", "(Clan)").replace('/', " "));
         if let Some(name) = name {
             t.show(&["Components", &name, tx("Owned")], number(d, between(&d[..s.end], s.start, " NumAvailable=", b'\r')));
         }
@@ -286,7 +286,7 @@ pub fn parse(file: &[u8]) -> Result<TreeDoc, String> {
 mod tests {
     use super::*;
 
-    const COMPANY: &str = "FITini \r\n\r\n[General]\r\nl MissionNumber=4\r\n\r\n[ResourcePoints]\r\nul numPoints=5000\r\n\r\n[Componant0]\r\n// Large Laser (IS) \r\nuc ComponantId=140\r\nl NumAvailable=9\r\nFITend \r\n";
+    const COMPANY: &str = "FITini \r\n\r\n[General]\r\nl MissionNumber=4\r\n\r\n[ResourcePoints]\r\nul numPoints=5000\r\n\r\n[Componant0]\r\n// Long-Range Missile/5 (IS) \r\nuc ComponantId=140\r\nl NumAvailable=9\r\nFITend \r\n";
     const PILOT: &str = "FITini \r\n\r\n[General]\r\nst Name=\"Lynx\"\r\n\r\n[Skills]\r\nc Piloting=65\r\nc Gunnery=80\r\n\r\n[LatestSkills]\r\nc Piloting=65\r\nc Gunnery=80\r\n\r\n[Status]\r\nc Wounds=2\r\nFITend \r\n";
     const MECH: &str = "FITini \r\n\r\n[Header]\r\nst FileType=\"MechProfile\"\r\n\r\n[General]\r\nst MechType=\"Atlas J\"\r\nst Name=\"AS7-J\"\r\n\r\n[MaxArmorPoints]\r\nuc Head=9\r\n\r\n[CurArmorPoints]\r\nuc Head=3\r\nFITend \r\n";
     const TRUCK: &str = "FITini \r\n\r\n[Header]\r\nst FileType=\"GroundVehicleProfile\"\r\n\r\n[General]\r\nst Name=\"Refit Truck\"\r\n\r\n[Front]\r\nuc MaxArmorPoints=20\r\nuc CurArmorPoints=7\r\nFITend \r\n";
@@ -334,7 +334,7 @@ mod tests {
             assert!(looks(&d));
             let mut doc = parse(&d).unwrap();
             assert_eq!(doc.to_bytes().unwrap(), d);
-            assert_eq!(doc.view["Components"]["Large Laser (IS)"]["Owned"], 9);
+            assert_eq!(doc.view["Components"]["Long-Range Missile 5 (IS)"]["Owned"], 9);
             assert!(doc.set("/Pilots/Lynx/Piloting", 81.into()).is_err());
             doc.set("/Company/Resource points", MOST_POINTS.into()).unwrap();
             doc.set("/Pilots/Lynx/Piloting", 80.into()).unwrap();
