@@ -1,0 +1,46 @@
+name = "NCAA Football 06 and 07"
+tab = "Roster"
+accent = [190, 90, 50]
+kind = "NCAA Football save (PlayStation 2)"
+markers = []
+subtitle = "A PlayStation 2 roster or dynasty. The save keeps ratings from 0 to 31."
+
+[[tables]]
+title = "Quarterbacks"
+path = "/Quarterbacks"
+cols = [["Position", "/Position"], ["Team", "/Team"], ["Overall", "/Overall"], ["Throw power", "/Throw power"], ["Throw accuracy", "/Throw accuracy"], ["Break tackle", "/Break tackle"], ["Carrying", "/Carrying"], ["Speed", "/Speed"], ["Acceleration", "/Acceleration"], ["Agility", "/Agility"], ["Strength", "/Strength"], ["Awareness", "/Awareness"], ["Jumping", "/Jumping"], ["Stamina", "/Stamina"], ["Injury", "/Injury"], ["Toughness", "/Toughness"], ["Year", "/Year"], ["Jersey number", "/Jersey number"], ["Height (inches)", "/Height (inches)"], ["Weight (lb)", "/Weight (lb)"]]
+
+[[tables]]
+title = "Running backs"
+path = "/Running backs"
+cols = [["Position", "/Position"], ["Team", "/Team"], ["Overall", "/Overall"], ["Carrying", "/Carrying"], ["Break tackle", "/Break tackle"], ["Catching", "/Catching"], ["Pass block", "/Pass block"], ["Run block", "/Run block"], ["Kick return", "/Kick return"], ["Speed", "/Speed"], ["Acceleration", "/Acceleration"], ["Agility", "/Agility"], ["Strength", "/Strength"], ["Awareness", "/Awareness"], ["Jumping", "/Jumping"], ["Stamina", "/Stamina"], ["Injury", "/Injury"], ["Toughness", "/Toughness"], ["Year", "/Year"], ["Jersey number", "/Jersey number"], ["Height (inches)", "/Height (inches)"], ["Weight (lb)", "/Weight (lb)"]]
+
+[[tables]]
+title = "Receivers"
+path = "/Receivers"
+cols = [["Position", "/Position"], ["Team", "/Team"], ["Overall", "/Overall"], ["Catching", "/Catching"], ["Carrying", "/Carrying"], ["Break tackle", "/Break tackle"], ["Run block", "/Run block"], ["Kick return", "/Kick return"], ["Speed", "/Speed"], ["Acceleration", "/Acceleration"], ["Agility", "/Agility"], ["Strength", "/Strength"], ["Awareness", "/Awareness"], ["Jumping", "/Jumping"], ["Stamina", "/Stamina"], ["Injury", "/Injury"], ["Toughness", "/Toughness"], ["Year", "/Year"], ["Jersey number", "/Jersey number"], ["Height (inches)", "/Height (inches)"], ["Weight (lb)", "/Weight (lb)"]]
+
+[[tables]]
+title = "Offensive line"
+path = "/Offensive line"
+cols = [["Position", "/Position"], ["Team", "/Team"], ["Overall", "/Overall"], ["Pass block", "/Pass block"], ["Run block", "/Run block"], ["Speed", "/Speed"], ["Acceleration", "/Acceleration"], ["Agility", "/Agility"], ["Strength", "/Strength"], ["Awareness", "/Awareness"], ["Jumping", "/Jumping"], ["Stamina", "/Stamina"], ["Injury", "/Injury"], ["Toughness", "/Toughness"], ["Year", "/Year"], ["Jersey number", "/Jersey number"], ["Height (inches)", "/Height (inches)"], ["Weight (lb)", "/Weight (lb)"]]
+
+[[tables]]
+title = "Defensive line"
+path = "/Defensive line"
+cols = [["Position", "/Position"], ["Team", "/Team"], ["Overall", "/Overall"], ["Tackle", "/Tackle"], ["Speed", "/Speed"], ["Acceleration", "/Acceleration"], ["Agility", "/Agility"], ["Strength", "/Strength"], ["Awareness", "/Awareness"], ["Jumping", "/Jumping"], ["Stamina", "/Stamina"], ["Injury", "/Injury"], ["Toughness", "/Toughness"], ["Year", "/Year"], ["Jersey number", "/Jersey number"], ["Height (inches)", "/Height (inches)"], ["Weight (lb)", "/Weight (lb)"]]
+
+[[tables]]
+title = "Linebackers"
+path = "/Linebackers"
+cols = [["Position", "/Position"], ["Team", "/Team"], ["Overall", "/Overall"], ["Tackle", "/Tackle"], ["Catching", "/Catching"], ["Speed", "/Speed"], ["Acceleration", "/Acceleration"], ["Agility", "/Agility"], ["Strength", "/Strength"], ["Awareness", "/Awareness"], ["Jumping", "/Jumping"], ["Stamina", "/Stamina"], ["Injury", "/Injury"], ["Toughness", "/Toughness"], ["Year", "/Year"], ["Jersey number", "/Jersey number"], ["Height (inches)", "/Height (inches)"], ["Weight (lb)", "/Weight (lb)"]]
+
+[[tables]]
+title = "Defensive backs"
+path = "/Defensive backs"
+cols = [["Position", "/Position"], ["Team", "/Team"], ["Overall", "/Overall"], ["Tackle", "/Tackle"], ["Catching", "/Catching"], ["Kick return", "/Kick return"], ["Speed", "/Speed"], ["Acceleration", "/Acceleration"], ["Agility", "/Agility"], ["Strength", "/Strength"], ["Awareness", "/Awareness"], ["Jumping", "/Jumping"], ["Stamina", "/Stamina"], ["Injury", "/Injury"], ["Toughness", "/Toughness"], ["Year", "/Year"], ["Jersey number", "/Jersey number"], ["Height (inches)", "/Height (inches)"], ["Weight (lb)", "/Weight (lb)"]]
+
+[[tables]]
+title = "Kickers and punters"
+path = "/Kickers and punters"
+cols = [["Position", "/Position"], ["Team", "/Team"], ["Overall", "/Overall"], ["Kick power", "/Kick power"], ["Kick accuracy", "/Kick accuracy"], ["Speed", "/Speed"], ["Acceleration", "/Acceleration"], ["Agility", "/Agility"], ["Strength", "/Strength"], ["Awareness", "/Awareness"], ["Jumping", "/Jumping"], ["Stamina", "/Stamina"], ["Injury", "/Injury"], ["Toughness", "/Toughness"], ["Year", "/Year"], ["Jersey number", "/Jersey number"], ["Height (inches)", "/Height (inches)"], ["Weight (lb)", "/Weight (lb)"]]

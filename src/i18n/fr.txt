@@ -77714,6 +77714,54 @@ Slot 4: Skills
 save.001 and up
 = save.001 et suivants
 
+A PlayStation 2 roster, franchise or own team.
+= Un effectif, une franchise ou une équipe créée sur PlayStation 2.
+
+A PlayStation 2 roster or dynasty. The save keeps ratings from 0 to 31.
+= Un effectif ou une dynastie sur PlayStation 2. La sauvegarde garde des notes de 0 à 31.
+
+Throw accuracy
+= Précision de passe
+
+Years pro
+= Années pro
+
+Jersey number
+= Numéro de maillot
+
+Kick return
+= Retour de coup de pied
+
+Kickers and punters
+= Botteurs et punters
+
+The PlayStation 2 save of a career. Hidden skaters are listed too.
+= La sauvegarde PlayStation 2 d'une carrière. Les skateurs cachés y figurent aussi.
+
+Strike
+= Frappe
+
+Game screen: lives, Wumpa fruit, and the crystals, gems and relics of every level
+= Écran de jeu : vies, fruits wumpa, et les cristaux, gemmes et reliques de chaque niveau
+
+Game screen: the career's cash
+= Écran de jeu : l'argent de la carrière
+
+Game screen: every player's ratings, age, years pro, jersey number, height and weight in a roster, franchise or own team
+= Écran de jeu : notes, âge, années pro, numéro de maillot, taille et poids de chaque joueur d'un effectif, d'une franchise ou d'une équipe créée
+
+Game screen: every player's ratings, year, jersey number, height and weight in a roster or dynasty
+= Écran de jeu : notes, année d'études, numéro de maillot, taille et poids de chaque joueur d'un effectif ou d'une dynastie
+
+Game screen: the money of the career, and every skater's stats and points to spend, hidden skaters included
+= Écran de jeu : l'argent de la carrière, et les stats et points à dépenser de chaque skateur, même caché
+
+Game screen: the level, stats, skill points and stat points of all 18 heroes
+= Écran de jeu : le niveau, les stats, les points de compétence et les points de stats des 18 héros
+
+Weight (lb)
+= Poids (lb)
+
 Pouch
 = Sacoche
 

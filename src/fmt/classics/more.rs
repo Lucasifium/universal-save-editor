@@ -5,6 +5,7 @@ use crate::fmt::fields::Wrap;
 use crate::fmt::n64data::swap32;
 use serde_json::Value;
 
+pub mod brawls;
 pub mod discs;
 pub mod library;
 pub mod nintendo;

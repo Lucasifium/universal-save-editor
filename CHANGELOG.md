@@ -268,9 +268,16 @@
 - Sinner: Sacrifice for Redemption: a screen for souls and times finished.
 - New games: America's 10 Most Wanted, Assassin's Creed II, FlatOut, Little Big Adventure, Mad Trax, Neon Inferno, Prison Simulator, The Journeyman Project and Wizardry: Crusaders of the Dark Savant (with Wizardry Gold).
 - New game: Between the Stars (credits).
+- New game: Crash Bandicoot: The Wrath of Cortex for the PlayStation 2 (lives, fruit, crystals, gems and relics).
+- New game: Def Jam: Fight for NY for the PlayStation 2 (money and development points).
+- New game: Fight Night Round 3 for the PlayStation 2 (cash).
+- New game: Madden NFL 2005 to 09 for the PlayStation 2 (player ratings).
+- New game: NCAA Football 06 and 07 for the PlayStation 2 (player ratings).
 - New game: Sheltered (supplies and family stats).
 - New game: Spider-Man 2 (2004) (health and hero points).
 - New game: The Darkest Tales (experience, skills and unlocks).
+- New game: Tony Hawk's Pro Skater 4 for the PlayStation 2 (cash, stats and points to spend).
+- New game: X-Men Legends II: Rise of Apocalypse for the PlayStation 2 (levels, stats and points of all heroes).
 - New screen: King's Quest III: To Heir Is Human (score and everything Gwydion carries).
 - New screen: The Black Cauldron (score and everything Taran carries).
 - New screen: Bloodhound (health, armor, demon energy and ammo).

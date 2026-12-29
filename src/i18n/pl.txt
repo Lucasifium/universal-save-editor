@@ -77717,6 +77717,54 @@ Slot 4: Skills
 save.001 and up
 = save.001 i kolejne
 
+A PlayStation 2 roster, franchise or own team.
+= Skład, tryb franczyzy lub własna drużyna z PlayStation 2.
+
+A PlayStation 2 roster or dynasty. The save keeps ratings from 0 to 31.
+= Skład lub dynastia z PlayStation 2. Zapis przechowuje oceny od 0 do 31.
+
+Throw accuracy
+= Celność podania
+
+Years pro
+= Lata w zawodowstwie
+
+Jersey number
+= Numer na koszulce
+
+Kick return
+= Akcja powrotna po kopnięciu
+
+Kickers and punters
+= Kopacze i punterzy
+
+The PlayStation 2 save of a career. Hidden skaters are listed too.
+= Zapis kariery z PlayStation 2. Lista obejmuje też ukrytych skaterów.
+
+Strike
+= Uderzenie
+
+Game screen: lives, Wumpa fruit, and the crystals, gems and relics of every level
+= Ekran gry: życia, owoce wumpa oraz kryształy, klejnoty i relikty każdego poziomu
+
+Game screen: the career's cash
+= Ekran gry: pieniądze z kariery
+
+Game screen: every player's ratings, age, years pro, jersey number, height and weight in a roster, franchise or own team
+= Ekran gry: oceny, wiek, lata w zawodowstwie, numer, wzrost i waga każdego gracza w składzie, franczyzie lub własnej drużynie
+
+Game screen: every player's ratings, year, jersey number, height and weight in a roster or dynasty
+= Ekran gry: oceny, rok studiów, numer, wzrost i waga każdego gracza w składzie lub dynastii
+
+Game screen: the money of the career, and every skater's stats and points to spend, hidden skaters included
+= Ekran gry: pieniądze z kariery oraz statystyki i punkty do wydania każdego skatera, także ukrytego
+
+Game screen: the level, stats, skill points and stat points of all 18 heroes
+= Ekran gry: poziom, statystyki, punkty umiejętności i punkty statystyk wszystkich 18 bohaterów
+
+Weight (lb)
+= Waga (lb)
+
 Pouch
 = Torba
 

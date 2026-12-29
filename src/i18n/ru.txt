@@ -77713,6 +77713,54 @@ Slot 4: Skills
 save.001 and up
 = save.001 и далее
 
+A PlayStation 2 roster, franchise or own team.
+= Состав, франшиза или своя команда с PlayStation 2.
+
+A PlayStation 2 roster or dynasty. The save keeps ratings from 0 to 31.
+= Состав или династия с PlayStation 2. Оценки в сохранении идут от 0 до 31.
+
+Throw accuracy
+= Точность паса
+
+Years pro
+= Лет в профессионалах
+
+Jersey number
+= Игровой номер
+
+Kick return
+= Возврат удара
+
+Kickers and punters
+= Кикеры и пантеры
+
+The PlayStation 2 save of a career. Hidden skaters are listed too.
+= Сохранение карьеры с PlayStation 2. Скрытые скейтеры тоже в списке.
+
+Strike
+= Удар
+
+Game screen: lives, Wumpa fruit, and the crystals, gems and relics of every level
+= Экран игры: жизни, фрукты вумпа, а также кристаллы, самоцветы и реликвии каждого уровня
+
+Game screen: the career's cash
+= Экран игры: деньги карьеры
+
+Game screen: every player's ratings, age, years pro, jersey number, height and weight in a roster, franchise or own team
+= Экран игры: оценки, возраст, годы в профессионалах, номер, рост и вес каждого игрока в составе, франшизе или своей команде
+
+Game screen: every player's ratings, year, jersey number, height and weight in a roster or dynasty
+= Экран игры: оценки, курс, номер, рост и вес каждого игрока в составе или династии
+
+Game screen: the money of the career, and every skater's stats and points to spend, hidden skaters included
+= Экран игры: деньги карьеры, характеристики и свободные очки каждого скейтера, включая скрытых
+
+Game screen: the level, stats, skill points and stat points of all 18 heroes
+= Экран игры: уровень, характеристики, очки навыков и очки характеристик всех 18 героев
+
+Weight (lb)
+= Вес (фунты)
+
 Pouch
 = Сумка
 

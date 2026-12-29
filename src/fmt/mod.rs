@@ -817,6 +817,7 @@ pub mod gravity_rush;
 pub mod gravity_rush2;
 pub mod metroid_prime;
 pub mod underground;
+pub mod ea_tables;
 pub mod super_luckys_tale;
 pub mod named_values;
 pub mod nine_years_of_shadows;
@@ -2697,6 +2698,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if metroid_prime::looks(d) {
         if let Ok(t) = metroid_prime::parse(d) {
+            return Some(t);
+        }
+    }
+    if ea_tables::looks(d) {
+        if let Ok(t) = ea_tables::parse(d) {
             return Some(t);
         }
     }
