@@ -1,0 +1,208 @@
+name = "Global Defence Force (PlayStation 2)"
+tab = "Slot 1"
+accent = [90, 120, 70]
+kind = "Global Defence Force save"
+markers = []
+subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change armor, cleared missions, and weapons."
+tiles = [
+]
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Infantry armor", "/Slot 1/Armor/Infantry"],
+    ["Pale Wing armor", "/Slot 1/Armor/Pale Wing"],
+]
+
+[[tables]]
+title = "Slot 1: infantry missions"
+path = "/Slot 1/Infantry missions"
+name = []
+cols = [["Easy", "/Easy"], ["Normal", "/Normal"], ["Hard", "/Hard"], ["Hardest", "/Hardest"], ["Inferno", "/Inferno"], ["Impossible", "/Impossible"]]
+
+[[tables]]
+title = "Slot 1: Pale Wing missions"
+path = "/Slot 1/Pale Wing missions"
+name = []
+cols = [["Easy", "/Easy"], ["Normal", "/Normal"], ["Hard", "/Hard"], ["Hardest", "/Hardest"], ["Inferno", "/Inferno"], ["Impossible", "/Impossible"]]
+
+[[tables]]
+title = "Slot 1: weapons"
+path = "/Slot 1/Weapons"
+name = []
+cols = [["Owned", "/Owned"]]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Infantry armor", "/Slot 2/Armor/Infantry"],
+    ["Pale Wing armor", "/Slot 2/Armor/Pale Wing"],
+]
+
+[[tables]]
+title = "Slot 2: infantry missions"
+path = "/Slot 2/Infantry missions"
+name = []
+cols = [["Easy", "/Easy"], ["Normal", "/Normal"], ["Hard", "/Hard"], ["Hardest", "/Hardest"], ["Inferno", "/Inferno"], ["Impossible", "/Impossible"]]
+
+[[tables]]
+title = "Slot 2: Pale Wing missions"
+path = "/Slot 2/Pale Wing missions"
+name = []
+cols = [["Easy", "/Easy"], ["Normal", "/Normal"], ["Hard", "/Hard"], ["Hardest", "/Hardest"], ["Inferno", "/Inferno"], ["Impossible", "/Impossible"]]
+
+[[tables]]
+title = "Slot 2: weapons"
+path = "/Slot 2/Weapons"
+name = []
+cols = [["Owned", "/Owned"]]
+
+[[sections]]
+title = "Slot 3"
+rows = [
+    ["Infantry armor", "/Slot 3/Armor/Infantry"],
+    ["Pale Wing armor", "/Slot 3/Armor/Pale Wing"],
+]
+
+[[tables]]
+title = "Slot 3: infantry missions"
+path = "/Slot 3/Infantry missions"
+name = []
+cols = [["Easy", "/Easy"], ["Normal", "/Normal"], ["Hard", "/Hard"], ["Hardest", "/Hardest"], ["Inferno", "/Inferno"], ["Impossible", "/Impossible"]]
+
+[[tables]]
+title = "Slot 3: Pale Wing missions"
+path = "/Slot 3/Pale Wing missions"
+name = []
+cols = [["Easy", "/Easy"], ["Normal", "/Normal"], ["Hard", "/Hard"], ["Hardest", "/Hardest"], ["Inferno", "/Inferno"], ["Impossible", "/Impossible"]]
+
+[[tables]]
+title = "Slot 3: weapons"
+path = "/Slot 3/Weapons"
+name = []
+cols = [["Owned", "/Owned"]]
+
+[[sections]]
+title = "Slot 4"
+rows = [
+    ["Infantry armor", "/Slot 4/Armor/Infantry"],
+    ["Pale Wing armor", "/Slot 4/Armor/Pale Wing"],
+]
+
+[[tables]]
+title = "Slot 4: infantry missions"
+path = "/Slot 4/Infantry missions"
+name = []
+cols = [["Easy", "/Easy"], ["Normal", "/Normal"], ["Hard", "/Hard"], ["Hardest", "/Hardest"], ["Inferno", "/Inferno"], ["Impossible", "/Impossible"]]
+
+[[tables]]
+title = "Slot 4: Pale Wing missions"
+path = "/Slot 4/Pale Wing missions"
+name = []
+cols = [["Easy", "/Easy"], ["Normal", "/Normal"], ["Hard", "/Hard"], ["Hardest", "/Hardest"], ["Inferno", "/Inferno"], ["Impossible", "/Impossible"]]
+
+[[tables]]
+title = "Slot 4: weapons"
+path = "/Slot 4/Weapons"
+name = []
+cols = [["Owned", "/Owned"]]
+
+[[sections]]
+title = "Slot 5"
+rows = [
+    ["Infantry armor", "/Slot 5/Armor/Infantry"],
+    ["Pale Wing armor", "/Slot 5/Armor/Pale Wing"],
+]
+
+[[tables]]
+title = "Slot 5: infantry missions"
+path = "/Slot 5/Infantry missions"
+name = []
+cols = [["Easy", "/Easy"], ["Normal", "/Normal"], ["Hard", "/Hard"], ["Hardest", "/Hardest"], ["Inferno", "/Inferno"], ["Impossible", "/Impossible"]]
+
+[[tables]]
+title = "Slot 5: Pale Wing missions"
+path = "/Slot 5/Pale Wing missions"
+name = []
+cols = [["Easy", "/Easy"], ["Normal", "/Normal"], ["Hard", "/Hard"], ["Hardest", "/Hardest"], ["Inferno", "/Inferno"], ["Impossible", "/Impossible"]]
+
+[[tables]]
+title = "Slot 5: weapons"
+path = "/Slot 5/Weapons"
+name = []
+cols = [["Owned", "/Owned"]]
+
+[[sections]]
+title = "Slot 6"
+rows = [
+    ["Infantry armor", "/Slot 6/Armor/Infantry"],
+    ["Pale Wing armor", "/Slot 6/Armor/Pale Wing"],
+]
+
+[[tables]]
+title = "Slot 6: infantry missions"
+path = "/Slot 6/Infantry missions"
+name = []
+cols = [["Easy", "/Easy"], ["Normal", "/Normal"], ["Hard", "/Hard"], ["Hardest", "/Hardest"], ["Inferno", "/Inferno"], ["Impossible", "/Impossible"]]
+
+[[tables]]
+title = "Slot 6: Pale Wing missions"
+path = "/Slot 6/Pale Wing missions"
+name = []
+cols = [["Easy", "/Easy"], ["Normal", "/Normal"], ["Hard", "/Hard"], ["Hardest", "/Hardest"], ["Inferno", "/Inferno"], ["Impossible", "/Impossible"]]
+
+[[tables]]
+title = "Slot 6: weapons"
+path = "/Slot 6/Weapons"
+name = []
+cols = [["Owned", "/Owned"]]
+
+[[sections]]
+title = "Slot 7"
+rows = [
+    ["Infantry armor", "/Slot 7/Armor/Infantry"],
+    ["Pale Wing armor", "/Slot 7/Armor/Pale Wing"],
+]
+
+[[tables]]
+title = "Slot 7: infantry missions"
+path = "/Slot 7/Infantry missions"
+name = []
+cols = [["Easy", "/Easy"], ["Normal", "/Normal"], ["Hard", "/Hard"], ["Hardest", "/Hardest"], ["Inferno", "/Inferno"], ["Impossible", "/Impossible"]]
+
+[[tables]]
+title = "Slot 7: Pale Wing missions"
+path = "/Slot 7/Pale Wing missions"
+name = []
+cols = [["Easy", "/Easy"], ["Normal", "/Normal"], ["Hard", "/Hard"], ["Hardest", "/Hardest"], ["Inferno", "/Inferno"], ["Impossible", "/Impossible"]]
+
+[[tables]]
+title = "Slot 7: weapons"
+path = "/Slot 7/Weapons"
+name = []
+cols = [["Owned", "/Owned"]]
+
+[[sections]]
+title = "Slot 8"
+rows = [
+    ["Infantry armor", "/Slot 8/Armor/Infantry"],
+    ["Pale Wing armor", "/Slot 8/Armor/Pale Wing"],
+]
+
+[[tables]]
+title = "Slot 8: infantry missions"
+path = "/Slot 8/Infantry missions"
+name = []
+cols = [["Easy", "/Easy"], ["Normal", "/Normal"], ["Hard", "/Hard"], ["Hardest", "/Hardest"], ["Inferno", "/Inferno"], ["Impossible", "/Impossible"]]
+
+[[tables]]
+title = "Slot 8: Pale Wing missions"
+path = "/Slot 8/Pale Wing missions"
+name = []
+cols = [["Easy", "/Easy"], ["Normal", "/Normal"], ["Hard", "/Hard"], ["Hardest", "/Hardest"], ["Inferno", "/Inferno"], ["Impossible", "/Impossible"]]
+
+[[tables]]
+title = "Slot 8: weapons"
+path = "/Slot 8/Weapons"
+name = []
+cols = [["Owned", "/Owned"]]

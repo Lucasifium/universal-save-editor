@@ -1,0 +1,31 @@
+name = "Devil Kings (PlayStation 2)"
+tab = "Characters"
+accent = [130, 50, 60]
+kind = "Devil Kings save"
+markers = ["/Unlocked/Generals"]
+subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change the level, experience, and weapons of every character, item levels, and what is unlocked."
+tiles = [
+]
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+name = []
+cols = [["Level", "/Level"], ["Experience", "/Experience"], ["Weapon 1", "/Weapon 1"], ["Weapon 2", "/Weapon 2"], ["Weapon 3", "/Weapon 3"], ["Weapon 4", "/Weapon 4"], ["Weapon 5", "/Weapon 5"], ["Weapon 6", "/Weapon 6"]]
+
+[[tables]]
+title = "Items"
+path = "/Items"
+name = []
+cols = [["Level", ""]]
+
+[[sections]]
+title = "Unlocked"
+rows = [
+    ["Generals", "/Unlocked/Generals"],
+    ["Lands", "/Unlocked/Lands"],
+    ["Character gallery", "/Unlocked/Character gallery"],
+    ["Music", "/Unlocked/Music"],
+    ["Last music tracks", "/Unlocked/Last music tracks"],
+    ["Movies", "/Unlocked/Movies"],
+]

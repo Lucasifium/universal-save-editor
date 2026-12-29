@@ -80823,3 +80823,300 @@ Sticker 22
 
 Sticker 23
 = 스티커 23
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change money, essence, experience, and the quantity in each item slot.
+= PlayStation 2 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: 돈, 정수, 경험치, 각 아이템 칸의 수량.
+
+Game screen: money, essence, experience, and the quantity in each item slot
+= 게임 화면: 돈, 정수, 경험치, 각 아이템 칸의 수량
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change armor, cleared missions, and weapons.
+= PlayStation 2 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: 아머, 클리어한 미션, 무기.
+
+Game screen: armor, cleared missions, and weapons in each slot
+= 게임 화면: 각 슬롯의 아머, 클리어한 미션, 무기
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change the level, experience, and weapons of every character, item levels, and what is unlocked.
+= PlayStation 2 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: 모든 캐릭터의 레벨, 경험치, 무기, 아이템 레벨, 해금 요소.
+
+Game screen: the level, experience and weapons of every character, item levels, and what is unlocked
+= 게임 화면: 모든 캐릭터의 레벨, 경험치, 무기, 아이템 레벨, 해금 요소
+
+Essence of Amahagane
+= 아마하가네의 정수
+
+Yoshitsune's experience
+= 요시츠네의 경험치
+
+Benkei's experience
+= 벤케이의 경험치
+
+Infantry armor
+= 육전병의 아머
+
+Pale Wing armor
+= 페일 윙의 아머
+
+Hardest
+= 매우 어려움
+
+Slot 1: infantry missions
+= 슬롯 1: 육전병 미션
+
+Slot 1: Pale Wing missions
+= 슬롯 1: 페일 윙 미션
+
+Slot 2: infantry missions
+= 슬롯 2: 육전병 미션
+
+Slot 2: Pale Wing missions
+= 슬롯 2: 페일 윙 미션
+
+Slot 3: infantry missions
+= 슬롯 3: 육전병 미션
+
+Slot 3: Pale Wing missions
+= 슬롯 3: 페일 윙 미션
+
+Slot 4: infantry missions
+= 슬롯 4: 육전병 미션
+
+Slot 4: Pale Wing missions
+= 슬롯 4: 페일 윙 미션
+
+Slot 5: infantry missions
+= 슬롯 5: 육전병 미션
+
+Slot 5: Pale Wing missions
+= 슬롯 5: 페일 윙 미션
+
+Slot 5: weapons
+= 슬롯 5: 무기
+
+Slot 6: infantry missions
+= 슬롯 6: 육전병 미션
+
+Slot 6: Pale Wing missions
+= 슬롯 6: 페일 윙 미션
+
+Slot 6: weapons
+= 슬롯 6: 무기
+
+Slot 7: infantry missions
+= 슬롯 7: 육전병 미션
+
+Slot 7: Pale Wing missions
+= 슬롯 7: 페일 윙 미션
+
+Slot 7: weapons
+= 슬롯 7: 무기
+
+Slot 8: infantry missions
+= 슬롯 8: 육전병 미션
+
+Slot 8: Pale Wing missions
+= 슬롯 8: 페일 윙 미션
+
+Slot 8: weapons
+= 슬롯 8: 무기
+
+Lands
+= 영토
+
+Character gallery
+= 캐릭터 갤러리
+
+Last music tracks
+= 마지막 음악
+
+Weapon 5
+= 무기 5
+
+Weapon 6
+= 무기 6
+
+Champions
+= 챔피언
+
+Champion 1: statistics
+= 챔피언 1: 능력치
+
+Champion 1: skills
+= 챔피언 1: 스킬
+
+Champion 2: statistics
+= 챔피언 2: 능력치
+
+Champion 2: skills
+= 챔피언 2: 스킬
+
+Champion 3: statistics
+= 챔피언 3: 능력치
+
+Champion 3: skills
+= 챔피언 3: 스킬
+
+Champion 4: statistics
+= 챔피언 4: 능력치
+
+Champion 4: skills
+= 챔피언 4: 스킬
+
+A saved game of the Amiga or Atari ST version. You can change the health, food, statistics, and skills of your champions.
+= Amiga 또는 Atari ST 버전의 세이브. 바꿀 수 있는 값: 챔피언의 체력, 음식, 능력치, 스킬.
+
+Game screen: health, food, statistics, and skills of the champions, from the Amiga and Atari ST versions
+= 게임 화면: 챔피언의 체력, 음식, 능력치, 스킬(Amiga 및 Atari ST 버전)
+
+The save disk of the emulator, or the file copied off it
+= 에뮬레이터의 저장 디스크 또는 거기서 복사한 파일
+
+Priest
+= 사제
+
+Swing
+= 휘두르기
+
+Thrust
+= 찌르기
+
+Club
+= 곤봉
+
+Fight
+= 격투
+
+Shoot
+= 사격
+
+Identify
+= 감정
+
+Defend
+= 방어
+
+Anti-magic
+= 마법 저항
+
+Anti-fire
+= 화염 저항
+
+Game screen: gold and every character's level, HP and AP
+= 게임 화면: 골드, 모든 캐릭터의 레벨, HP, AP
+
+Game screen: gold and every character's level and HP
+= 게임 화면: 골드, 모든 캐릭터의 레벨, HP
+
+Game screen: every character's level, HP and MP
+= 게임 화면: 모든 캐릭터의 레벨, HP, MP
+
+Game screen: gold and every character's level, HP and MP
+= 게임 화면: 골드, 모든 캐릭터의 레벨, HP, MP
+
+Game screen: gold, experience, HP, MP, herbs, keys, items and equipment
+= 게임 화면: 골드, 경험치, HP, MP, 약초, 열쇠, 아이템, 장비
+
+Game screen: every character's level, HP, MP, stats and items
+= 게임 화면: 모든 캐릭터의 레벨, HP, MP, 능력치, 아이템
+
+Game screen: money, the bank and every character's level, HP, PP and stats
+= 게임 화면: 돈, 은행 예금, 모든 캐릭터의 레벨, HP, PP, 능력치
+
+Game screen: gold, level, experience, HP, MP, strength and defense
+= 게임 화면: 골드, 레벨, 경험치, HP, MP, 힘, 방어
+
+Game screen: both survivors' health, stamina, water and food
+= 게임 화면: 두 생존자의 체력, 스태미나, 수분, 포만감
+
+Game screen: all four currencies, every character's level, experience and HP, items, weapons, alchemy, charms, and a Max crafting materials button for the ingredients
+= 게임 화면: 네 가지 화폐, 모든 캐릭터의 레벨, 경험치, HP, 아이템, 무기, 연금술, 부적, 모든 재료를 최대로 채우는 버튼
+
+Game screen: gems and HP
+= 게임 화면: 보석, HP
+
+Game screen: gems, level, HP, strength, defense and luck
+= 게임 화면: 보석, 레벨, HP, 힘, 방어, 행운
+
+Game screen: the weapons and ammunition carried
+= 게임 화면: 소지한 무기와 탄약
+
+A Super Nintendo save from an emulator or a cartridge.
+= 에뮬레이터나 카트리지의 슈퍼 닌텐도 세이브입니다.
+
+A NES save from an emulator or a cartridge.
+= 에뮬레이터나 카트리지의 NES 세이브입니다.
+
+Slot 1: ingredients
+= 슬롯 1: 재료
+
+Slot 1: alchemy
+= 슬롯 1: 연금술
+
+Slot 1: charms
+= 슬롯 1: 부적
+
+Slot 1: hero items
+= 슬롯 1: 용사의 아이템
+
+Slot 1: prince items
+= 슬롯 1: 왕자의 아이템
+
+Slot 1: princess items
+= 슬롯 1: 공주의 아이템
+
+Slot 2: ingredients
+= 슬롯 2: 재료
+
+Slot 2: alchemy
+= 슬롯 2: 연금술
+
+Slot 2: charms
+= 슬롯 2: 부적
+
+Slot 2: hero items
+= 슬롯 2: 용사의 아이템
+
+Slot 2: prince items
+= 슬롯 2: 왕자의 아이템
+
+Slot 2: princess items
+= 슬롯 2: 공주의 아이템
+
+Slot 3: ingredients
+= 슬롯 3: 재료
+
+Slot 3: alchemy
+= 슬롯 3: 연금술
+
+Slot 3: charms
+= 슬롯 3: 부적
+
+Slot 3: hero items
+= 슬롯 3: 용사의 아이템
+
+Slot 3: prince items
+= 슬롯 3: 왕자의 아이템
+
+Slot 3: princess items
+= 슬롯 3: 공주의 아이템
+
+Slot 4: ingredients
+= 슬롯 4: 재료
+
+Slot 4: alchemy
+= 슬롯 4: 연금술
+
+Slot 4: charms
+= 슬롯 4: 부적
+
+Magic keys
+= 마법 열쇠
+
+Talons
+= 탤런
+
+Jewels
+= 주얼
+
+Raises every alchemy ingredient to 99, the most the game lets you carry.
+= 모든 연금술 재료를 게임에서 가질 수 있는 최대치인 99로 올립니다.
