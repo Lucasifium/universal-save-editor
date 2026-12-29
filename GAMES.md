@@ -1247,7 +1247,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Need for Speed: Carbon | *Career*: cash. |
 | Need for Speed: Most Wanted (2005) | *Driver*: money, bounty and offenses from a PC or PlayStation 2 profile. On PC also every car's bounty, heat level, upgrades and Junkman parts (with a button for the best parts) and the reward markers. |
 | Need for Speed: Underground | *Driver*: money, with what was earned and spent shown |
-| Need for Speed: Underground 2 | *Driver*: money and driver name of a career profile (54,966 bytes, PC). The career stage is shown. Opens by its layout, wherever the file is kept. |
+| Need for Speed: Underground 2 | *Driver*: money and driver name of a career profile (54,966 bytes, PC). The career stage is shown. Opens by its layout, wherever the file is kept. GameCube saves (`.gci`) open too. |
 | Neighbours back From Hell | *Woody*: best coins, best score, and times played, solved and perfected for every episode. |
 | Neighbours From Hell | *Episodes*: the state and rating of every episode. |
 | NEO Scavenger | Your money |
@@ -1541,7 +1541,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>S</strong> (222)</summary>
+<summary><strong>S</strong> (223)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1604,6 +1604,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Sid Meier's Civilization VII | *Civilizations*: every civilization's gold and influence, with its leader and who plays it. The turn, age, speed, map size and difficulty are shown. |
 | Sid Meier's Colonization | *Nation*: gold, tax rate, crosses and difficulty, the size of the king's army, boycotts, and the goods and buildings of every colony |
 | Sid Meier's Pirates! | *Captain*: gold, months at sea and difficulty, your rank with each nation, specialists, hull and sail damage, ship upgrades, and the cities with their nation, soldiers and wealth |
+| Sid Meier's Pirates! | *Pirate*: gold. |
 | SIGNALIS | *Elster*: health. *Supplies*: healing items and ammunition in the bag and in storage, and the rounds in every weapon. |
 | Silent Hill 2 (2024) | *Inventory*: health, health drinks, syringes, ammunition and what is loaded in each gun |
 | Silent Hill 4: The Room | *Saves*: Henry's and Eileen's health in every slot, and the ammo and supplies in the chest |
@@ -1643,7 +1644,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Solitairica | *Profile*: Wildstones, which buy new decks and upgrades. |
 | Sonic 3 A.I.R. | *Saves*: lives, continues and emeralds. |
 | Sonic Adventure 2 | *Progress* (`SONIC2B__S01`): lives, rings, the three stories, upgrades, kart racing, and the rank, best score, time and rings of every mission. *Chao garden* (`SONIC2B__ALF`): races, and every Chao's type, garden, stats, looks, animal parts, medals and lessons. |
-| Sonic Adventure DX | *Save*: rings for the black market, every character's lives and whether their story is open, and the upgrades they found |
+| Sonic Adventure DX | *Save*: rings for the black market, every character's lives and whether their story is open, and the upgrades they found. GameCube saves (`.gci`) open too. |
 | Sonic Forces | *Stages*: the rank and score of every stage, SOS missions cleared, and the voice and text languages. |
 | Sonic Frontiers | *Sonic*: rings, ring, speed, attack and defense levels, skill points, seeds, Purple Coins, Treasure Tokens, Gold Cards and skills, and the same for Amy, Knuckles and Tails in the Final Horizon story. Switch saves open too. |
 | Sonic Mania | *Slots*: all eight Mania Mode and three Encore Mode slots (state, character, zone, lives, score, each Chaos Emerald, continues, next special stage), Debug Mode and the other Mania Mode options, and the 32 Blue Spheres medallions. |
@@ -2141,7 +2142,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | World War II Sniper: Call to Victory | *Player*: health. *Ammo*: every kind the save lists. |
 | World War Z (and Aftermath) | *Survivor*: currency, coins, account level, classes with their skills and prestige, weapons, outfits and rewards, from `user_progression.dat`. *Weapons*: weapon levels, from `user_firearms.dat`. |
 | WorldBox - God Simulator | *World*: every unit's level, experience, health, hunger and ruler stats (diplomacy, intelligence, stewardship, warfare) and traits, the world laws and ages, and every village's stored resources, from `map.wbox`. |
-| Worms 3D | *Weapons*, *Maps*, *Challenges*, *Game styles*, *Voices* and *Wormapedia*: unlock or lock each one |
+| Worms 3D | *Weapons*, *Maps*, *Challenges*, *Game styles*, *Voices* and *Wormapedia*: unlock or lock each one. GameCube saves (`.gci`) open too. |
 | Worms 4 Mayhem | *Shop*: coins, and every weapon, map, hat, voice and other item of the shop |
 | Worms Forts: Under Siege | *Weapons*, *Missions*, *Maps*, *Hats*, *Flags*, *Gravestones*, *Game styles*, *Voices* and *Fortapedia*: unlock or lock each one |
 | Worms Revolution | *Team*: credits earned and spent, and kills, deaths, damage, wins and more for every worm. |
@@ -2565,27 +2566,31 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>NES</strong> (7)</summary>
+<summary><strong>NES</strong> (10)</summary>
 
 | Game | Screen |
 |---|---|
 | Doraemon: The Revenge of Giga Zombie | *Party*: gold and every character's level and HP. |
+| Dragon Quest IV | *Party*: gold, and each character's level, experience, HP and MP. |
 | Dragon Warrior | *Hero*: gold, experience, HP, MP, herbs, keys, items and equipment. |
 | Dragon Warrior II | *Party*: every character's level, HP, MP, stats and items. |
+| EarthBound Beginnings | *Party*: money, the bank, and each character's level, experience, HP, PP and stats. |
 | Final Fantasy | Gil, orbs, ship and airship, items and key items, and every hero's class, level, HP, stats, weapons, armor, spells and spell charges. |
 | Kirby's Adventure | Every door, switch and cleared level, for all three slots. The completion rate follows. |
+| Lagrange Point | *Party*: each character's HP and BP. |
 | The Legend of Zelda | *Link*: rupees, keys, bombs, heart containers, equipment, and the map, compass and Triforce piece of every level. |
 | Zelda II: The Adventure of Link | *Link*: levels, containers, spells, items, and sword techniques. |
 
 </details>
 
 <details>
-<summary><strong>SNES</strong> (22)</summary>
+<summary><strong>SNES</strong> (24)</summary>
 
 | Game | Screen |
 |---|---|
 | ActRaiser | Level, lives, HP, the angel's HP and SP, magic and scrolls, the items carried, the best score of every act, and Professional Mode. |
 | Breath of Fire | *Party*: gold and every character's level, HP and AP. |
+| Breath of Fire II | *Party*: money, and each character's experience, HP, AP and stats. |
 | Chrono Trigger (SNES, emulator `.srm` saves) | *Slots*: gold and silver points, each character's experience, tech points, HP, MP, base stats and equipment. |
 | Donkey Kong Country | Who finished each level first, every bonus room and where the Kongs stand on the map, for all three slots and both players. The completion rate is counted again. |
 | Donkey Kong Country 2 | Kremkoins, every bonus room and Hero's Coin, for all three slots and both players of a contest. The completion rate and the coin count are worked out again. |
@@ -2593,6 +2598,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | EarthBound | *Party*: money, the bank and every character's level, HP, PP and stats. |
 | Final Fantasy VI (SNES, emulator `.srm` saves) | *Slots*: gil, steps and play time, every party member's level, HP, MP, experience, stats, esper and equipment, and the inventory's items and quantities. |
 | Lagoon | *Hero*: gold, level, experience, HP, MP, strength and defense. |
+| Lufia & The Fortress of Doom | *Party*: gold and items. |
 | Mystic Quest (SNES, emulator `.srm` saves) | *Slots*: money, and the hero's and partner's level, experience, HP and spell charges. |
 | Secret of Evermore | *Party*: all four currencies, every character's level, experience and HP, items, weapons, alchemy, charms, and a Max crafting materials button for the ingredients. |
 | Secret of Mana (SNES, emulator `.srm` saves) | *Slots*: money, each hero's level, experience, HP and MP, and weapon and spirit levels. |
@@ -2650,7 +2656,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>GameCube</strong> (49)</summary>
+<summary><strong>GameCube</strong> (52)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2661,6 +2667,8 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Chibi-Robo! | *Chibi-Robo*: money, Happy Points, and battery. |
 | Dead to Rights | *Movies*: chapters, movies, and minigames. |
 | Donkey Konga | *Coins*: coins. |
+| Donkey Konga 2 | *Coins*: coins. |
+| Donkey Konga 3 | *Coins*: coins. |
 | FIFA Street | *Player*: SB Points and reputation. |
 | Final Fantasy Crystal Chronicles | *Characters*: gil, artifacts, materials, food, and designs. |
 | Fire Emblem: Path of Radiance | *Army* (GameCube `.gci` saves): each slot's funds, bonus experience and fixed level-ups, every character's level, experience, battle record, stat gains, weapon experience and equipment, and the convoy. |
@@ -2695,6 +2703,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Star Fox Adventures | *Fox* (GameCube `.gci` saves): per slot the scarabs, heart containers, health, magic, BafomDads and Tricky's energy. |
 | Super Mario Sunshine | *Mario* (GameCube `.gci` saves): per file lives, nozzles, Yoshi and, for each area, shine sprites, blue coins, events and scores. The shine sprite total follows your edits. |
 | Super Smash Bros. Melee | *Player* (GameCube `.gci` saves): the coins and the unlocked challengers, stages and modes. Trophies and records are left out. |
+| Terminator 3: The Redemption | *Terabytes*: terabytes. |
 | The Incredibles: Rise of the Underminer | *Upgrades*: the experience, super moves and upgrades of both heroes. |
 | The Legend of Zelda: Majora's Mask | *Majora* (N64 `.fla` or `.srm` and GameCube `.gci` saves): per slot rupees and wallet, health, heart pieces, magic, double defense, the sword, shield, quiver and bomb bag with all ammunition, every item, mask, song and boss remains, each temple's stray fairies, keys, map, compass and boss key, and the owl statues. The Bombers' Notebook and other events are in the Tree. |
 | The Legend of Zelda: Ocarina of Time | *Link* (N64 `.sra` or `.srm` and GameCube `.gci` saves): per file health, magic, rupees, equipment, every item with ammunition and upgrades, songs, medallions, stones and each dungeon's map, compass and boss key. All other flags are in the Tree. |
@@ -2866,19 +2875,26 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>Game Boy</strong> (13)</summary>
+<summary><strong>Game Boy</strong> (20)</summary>
 
 | Game | Screen |
 |---|---|
 | Donkey Kong Land | *Levels*: the open levels, the level you are on, the boulders cleared and the play time of every slot. |
+| Final Fantasy Legend II | *Party*: GP, and each character's HP and stats. |
+| Final Fantasy Legend III | *Party*: GP, and each character's level, HP, MP and stats. |
+| Great Greed | *Party*: gold, HP and MP. |
 | Looney Tunes Collector: Martian Alert! | *Items*: gold and items. |
 | Looney Tunes Collector: Martian Revenge! | *Items*: gold, Martian Ammo and Life Atoms. |
 | Mega Man Xtreme | *X*: health, weapons with their energy, and Sub Tanks. |
 | Mega Man Xtreme 2 | *X*: the energy of every weapon. |
+| Megami Tensei Gaiden: Last Bible | *Party*: money, and each party member's level, HP and MP. |
+| Megami Tensei Gaiden: Last Bible II | *Party*: money, and each party member's level, HP and MP. |
 | Metroid II: Return of Samus | *Samus*: energy, missiles, the beam and every item. |
 | Pokémon Trading Card Game | Your spare copies of each of the 228 cards (the ones not in built decks), the eight Master Medals and the Challenge Machine. The album count follows. |
+| The Final Fantasy Legend | *Party*: GP, and each character's HP and stats. |
 | The Legend of Zelda: Link's Awakening | Hearts, heart pieces, rupees, the item in each place, sword, shield and bracelet levels, bombs, arrows and magic powder, the trading item, seashells, instruments, dungeon items and keys, songs, and the photos and tunic of the Color version. All three slots, `.sav` saves of the original and DX. |
 | The Legend of Zelda: Oracle of Ages and Oracle of Seasons (Game Boy Color, emulator `.sav` saves) | *Slots*: health, heart pieces, rupees, deaths, sword and shield levels, bombs, bombchus and every kind of seed. |
+| The Sword of Hope II | *Party*: gold, items, and each character's HP, MP and stats. |
 | Tobu Tobu Girl | *Scores*: the best scores and times of every level and of the infinite mode. |
 | Wario Land 3 | Coins, Wario's power-ups, all 100 treasures by level and the musical coins. |
 | Wario Land II | Stage coins, opened and cleared levels in every chapter, treasures, picture panels and the Flagman D.D high score. |
@@ -2887,7 +2903,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>GBA</strong> (42)</summary>
+<summary><strong>GBA</strong> (43)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2899,6 +2915,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Final Fantasy I & II: Dawn of Souls | *Characters*: gil and stats. |
 | Final Fantasy IV Advance | *Characters*: gil and HP and MP. |
 | Final Fantasy Tactics Advance | *Clan* (`.sav`): gil, the level, experience, stats and abilities of every clan member, and how many of each weapon, piece of armor and item you have. American and European saves. |
+| Fire Emblem: The Binding Blade | *Army*: money, every unit's level and stats, weapon ranks, equipment, the convoy. |
 | Fire Emblem: The Blazing Blade | *Slots* (GBA emulator `.sav` saves): the funds of each used slot, every unit's level, experience, maximum HP, stats, weapon experience and equipment, and Merlinus's stock. |
 | Fire Emblem: The Sacred Stones | *Army*: money, every unit's level and stats, weapon ranks, equipment, the convoy. |
 | Golden Sun | *Party*: every file in the flash with its coins, and each party member's level, experience, HP / PP, base stats and items. The Djinn grid lets you give each Djinni to a character (set or on standby) or take it away. A *Story* panel holds the choices the password carries into The Lost Age (saved Hammet, beat Colosso, Hsu died, beat Deadbeard, returned to Vale or to the Vault). |
@@ -3088,10 +3105,19 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>Amiga</strong> (1)</summary>
+<summary><strong>Amiga</strong> (10)</summary>
 
 | Game | Screen |
 |---|---|
+| Champions of Krynn | *Character*: experience, Hit Points, abilities and money of a character. |
+| Curse of the Azure Bonds | *Character*: experience, Hit Points, abilities and money of a character. |
 | Dungeon Master | *Champions*: health, stamina, mana, food, water, statistics and skills of every champion. Atari ST saves open too. |
+| Gateway to the Savage Frontier and Treasures of the Savage Frontier | *Character*: experience, Hit Points, abilities and money of a character. |
+| Might and Magic III: Isles of Terra | *Party*: gold, gems and food, and each character's level, experience, points and attributes. |
+| Pool of Radiance | *Character*: experience, Hit Points, abilities and money of a character. |
+| Pools of Darkness | *Character*: experience, Hit Points, abilities and money of a character. |
+| Secret of the Silver Blades | *Character*: experience, Hit Points, abilities and money of a character. |
+| Sid Meier's Civilization | *Civilization*: gold, government, advances, the rivals' gold, and the size, food, shields and buildings of your cities. |
+| The Dark Queen of Krynn | *Character*: experience, Hit Points, abilities and money of a character. |
 
 </details>

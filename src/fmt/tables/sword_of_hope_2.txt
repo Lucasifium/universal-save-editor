@@ -1,0 +1,23 @@
+!kind|Sword of Hope II save
+!size|2000
+!slots|800|2|400
+!copy|400|400
+!text|1|SELECTION2
+!skip|e|1
+!sum|u8|u8|b|400|e
+General>Gold|198|u24|0..999999
+Items>Wheat|110|u8|0..9
+Items>Blue Medicine|111|u8|0..9
+Items>Herb|112|u8|0..9
+Items>Barley|113|u8|0..9
+Items>Red Medicine|114|u8|0..9
+Items>Miracle Nut|115|u8|0..9
+%Characters|30|30|Theo=0|Mute=1|Nina=2
+HP|2|u16|0..999
+Max HP|0|u16|1..999
+MP|6|u16|0..999
+Max MP|4|u16|0..999
+Strength|8|u16|0..999
+Agility|a|u16|0..999
+Defense|c|u16|0..999
+%

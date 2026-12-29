@@ -1,0 +1,304 @@
+H	0	Tutorial	Tutorial
+H	1	Ch. 1	Ch. 1
+H	2	Ch. 2	Ch. 2
+H	3	Ch. 3	Ch. 3
+H	4	Ch. 4	Ch. 4
+H	5	Ch. 5	Ch. 5
+H	6	Ch. 6	Ch. 6
+H	7	Ch. 7	Ch. 7
+H	8	Ch. 8	Ch. 8
+H	9	Ch. 9	Ch. 9
+H	10	Ch. 10 (route A)	Ch. 10 (route A)
+H	11	Ch. 11 (route A)	Ch. 11 (route A)
+H	12	Ch. 12	Ch. 12
+H	13	Ch. 13	Ch. 13
+H	14	Ch. 14	Ch. 14
+H	15	Ch. 15	Ch. 15
+H	16	Ch. 16	Ch. 16
+H	17	Ch. 17 (Ilia)	Ch. 17 (Ilia)
+H	18	Ch. 18 (Ilia)	Ch. 18 (Ilia)
+H	19	Ch. 19 (Ilia)	Ch. 19 (Ilia)
+H	20	Ch. 20 (Ilia)	Ch. 20 (Ilia)
+H	21	Ch. 21	Ch. 21
+H	22	Ch. 22	Ch. 22
+H	23	Ch. 23	Ch. 23
+H	24	Ch. 24	Ch. 24
+H	25	Final chapter	Final chapter
+H	26	Ch. 10 (route B)	Ch. 10 (route B)
+H	27	Ch. 11 (route B)	Ch. 11 (route B)
+H	28	Ch. 17 (Sacae)	Ch. 17 (Sacae)
+H	29	Ch. 18 (Sacae)	Ch. 18 (Sacae)
+H	30	Ch. 19 (Sacae)	Ch. 19 (Sacae)
+H	31	Ch. 20 (Sacae)	Ch. 20 (Sacae)
+H	32	Ch. 8x	Ch. 8x
+H	33	Ch. 12x	Ch. 12x
+H	34	Ch. 14x	Ch. 14x
+H	35	Ch. 16x	Ch. 16x
+H	36	Ch. 20x (Ilia)	Ch. 20x (Ilia)
+H	37	Ch. 20x (Sacae)	Ch. 20x (Sacae)
+H	38	Ch. 21x	Ch. 21x
+I	1	Iron sword
+I	2	Iron blade
+I	3	Steel sword
+I	4	Silver sword
+I	5	Slim sword
+I	6	Poison sword
+I	7	Brave sword
+I	8	Light Brand
+I	9	Durandal
+I	10	Armorslayer
+I	11	Rapier
+I	12	Killing edge
+I	13	Lancereaver
+I	14	Wo Dao
+I	15	Binding Blade
+I	16	Iron lance
+I	17	Steel lance
+I	18	Silver lance
+I	19	Slim lance
+I	20	Poison lance
+I	21	Brave lance
+I	22	Javelin
+I	23	Maltet
+I	24	Horseslayer
+I	25	Killer lance
+I	26	Axereaver
+I	27	Iron axe
+I	28	Steel axe
+I	29	Silver axe
+I	30	Poison axe
+I	31	Brave axe
+I	32	Hand axe
+I	33	Armads
+I	34	Hammer
+I	35	Killer axe
+I	36	Swordreaver
+I	37	Devil axe
+I	38	Halberd
+I	39	Iron bow
+I	40	Steel bow
+I	41	Silver bow
+I	42	Poison bow
+I	43	Killer bow
+I	44	Brave bow
+I	45	Short bow
+I	46	Longbow
+I	47	Mulagir
+X	48	Ballista
+X	49	Long ballista
+X	50	Killer ballista
+I	51	Fire
+I	52	Thunder
+I	53	Fimbulvetr
+I	54	Elfire
+I	55	Aircalibur
+I	56	Fenrir
+I	57	Bolting
+I	58	Forblaze
+I	59	Lightning
+I	60	Divine
+I	61	Purge
+I	62	Aureola
+I	63	Flux
+I	64	Nosferatu
+I	65	Eclipse
+I	66	Apocalypse
+I	67	Heal
+I	68	Mend
+I	69	Recover
+I	70	Physic
+I	71	Fortify
+I	72	Warp
+I	73	Rescue
+I	74	Restore
+I	75	Silence
+I	76	Sleep
+I	77	Torch (staff)
+I	78	Hammerne
+I	79	Watch
+I	80	Berserk
+I	81	Unlock
+I	82	Barrier
+X	83	Firestone
+I	84	Divinestone
+X	85	Demonstone
+I	86	Secret book
+I	87	Goddess icon
+I	88	Angelic robe
+I	89	Dragonshield
+I	90	Energy ring
+I	91	Speedwings
+I	92	Talisman
+I	93	Boots
+I	94	Body ring
+I	95	Hero crest
+I	96	Knight crest
+I	97	Orion's bolt
+I	98	Elysian whip
+I	99	Guiding ring
+I	100	Chest key
+I	101	Door key
+I	102	Bridge key
+I	103	Lockpick
+I	104	Vulnerary
+I	105	Elixir
+I	106	Pure water
+I	107	Torch
+I	108	Antitoxin
+I	109	Member card
+I	110	Silver card
+X	111	Gold
+X	112	Dark breath
+I	113	Eckesachs
+I	114	Steel blade
+I	115	Silver blade
+I	116	Al's sword
+I	117	Gant's lance
+I	118	Tina's staff
+I	119	Saint's staff
+I	120	Wyrmslayer
+I	121	White gem
+I	122	Blue gem
+I	123	Red gem
+I	124	Delphi shield
+I	125	Runesword
+I	126	Spear
+I	127	Tomahawk
+K	1	Lord
+K	2	Mercenary (Male)
+K	3	Mercenary (Female)
+K	4	Hero (Male)
+K	5	Hero (Female)
+K	6	Myrmidon (Male)
+K	7	Myrmidon (Female)
+K	8	Swordmaster (Male)
+K	9	Swordmaster (Female)
+K	10	Fighter
+K	11	Warrior
+K	12	Knight (Male)
+K	13	Knight (Female)
+K	14	General (Male)
+K	15	General (Female)
+K	16	Archer (Male)
+K	17	Archer (Female)
+K	18	Sniper (Male)
+K	19	Sniper (Female)
+K	20	Priest
+K	21	Cleric
+K	22	Bishop (Male)
+K	23	Bishop (Female)
+K	24	Mage (Male)
+K	25	Mage (Female)
+K	26	Sage (Male)
+K	27	Sage (Female)
+K	28	Shaman (Male)
+K	29	Shaman (Female)
+K	30	Druid (Male)
+K	31	Druid (Female)
+K	32	Cavalier (Male)
+K	33	Cavalier (Female)
+K	34	Paladin (Male)
+K	35	Paladin (Female)
+K	36	Troubadour
+K	37	Valkyrie
+K	38	Nomad (Male)
+K	39	Nomad (Female)
+K	40	Nomadic Trooper (Male)
+K	41	Nomadic Trooper (Female)
+K	42	Pegasus Knight
+K	43	Falcoknight
+K	44	Wyvern Rider (Male)
+K	45	Wyvern Rider (Female)
+K	46	Wyvern Lord (Male)
+K	47	Wyvern Lord (Female)
+K	48	Soldier
+K	49	Brigand
+K	50	Pirate
+K	51	Berserker
+K	52	Thief (Male)
+K	53	Thief (Female)
+K	54	Bard
+K	55	Dancer
+K	56	Manakete (Male)
+K	57	Manakete (Female)
+K	58	Fire Dragon
+K	59	Divine Dragon
+K	60	Demon Dragon
+K	61	King
+K	62	Civilian (Male)
+K	63	Civilian (Female)
+K	64	Child (Male)
+K	65	Child (Female)
+K	66	Transporter
+K	67	Great Lord
+K	68	Archer
+K	69	Archer
+K	70	Archer
+N	1	Roy
+N	2	Clarine
+N	3	Fae
+N	4	Shin
+N	5	Sue
+N	6	Dayan
+N	7	Dayan
+N	8	Barthe
+N	9	Bors
+N	10	Gwendolyn
+N	11	Douglas
+N	12	Douglas
+N	13	Wolt
+N	14	Dorothy
+N	15	Klein
+N	16	Saul
+N	17	Ellen
+N	18	Yoder
+N	19	Yoder
+N	20	Chad
+N	21	Karel
+N	22	Fir
+N	23	Rutger
+N	24	Dieck
+N	25	Ogier
+N	26	Garret
+N	27	Allen
+N	28	Lance
+N	29	Perceval
+N	30	Igrene
+N	31	Marcus
+N	32	Astolfo
+N	33	Wade
+N	34	Lot
+N	35	Bartre
+N	36	Bartre
+N	37	Lugh
+N	38	Lilina
+N	39	Hugh
+N	40	Niime
+N	41	Niime
+N	42	Raigh
+N	43	Lalum
+N	44	Juno
+N	45	Juno
+N	46	Thea
+N	47	Thea
+N	48	Thea
+N	49	Shanna
+N	50	Zeiss
+N	51	Galle
+N	52	Elffin
+N	53	Cath
+N	54	Sophia
+N	55	Melady
+N	56	Gonzalez
+N	57	Gonzalez
+N	58	Noah
+N	59	Treck
+N	60	Zelot
+N	61	Echidna
+N	62	Echidna
+N	63	Cecilia
+N	64	Geese
+N	65	Geese
+N	66	Merlinus
+N	67	Eliwood
+N	68	Guinivere
