@@ -70387,6 +70387,267 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 {0}: bonuses
 = {0}：加成
 
+Talent stars
+= 天赋星级
+
+Hitpoints
+= 生命值
+
+Ranged skill
+= 远程技能
+
+Melee skill
+= 近战技能
+
+Melee defense
+= 近战防御
+
+Ranged defense
+= 远程防御
+
+Medical supplies
+= 医疗用品
+
+Qi
+= 气
+
+Inner force
+= 内力
+
+Castles
+= 城池
+
+Attack bonus
+= 攻击加成
+
+Growth points
+= 成长点数
+
+Generals
+= 武将
+
+A saved game from the game's save folder. Money and the party's levels, experience and health. Close the game first.
+= 游戏存档文件夹中的存档。可修改金钱以及队伍的等级、经验和生命。请先关闭游戏。
+
+save.dat from the Savedata folder. Officers, weapons and horses. Close the game first.
+= Savedata 文件夹中的 save.dat。武将、武器和马匹。请先关闭游戏。
+
+save.dat from the Savedata folder. Growth points, officers and weapons. Close the game first.
+= Savedata 文件夹中的 save.dat。成长点数、武将和武器。请先关闭游戏。
+
+dmc2.sav from the game's save folder. The red orbs of every saved game. Close the game first.
+= 游戏存档文件夹中的 dmc2.sav。每个存档的红魂。请先关闭游戏。
+
+A .TR5 save. Your money and savings, and the garrison of every castle. Close the game first.
+= .TR5 存档。你的金钱和积蓄，以及每座城的驻军。请先关闭游戏。
+
+A saved game from the game's save folder. The health, magic, strength and intelligence of every general. Close the game first.
+= 游戏存档文件夹中的存档。可修改每名武将的体力、技力、武力和智力。请先关闭游戏。
+
+A saved game from the game's save folder. The heroes' levels, experience and health, and what is in the bag. Close the game first.
+= 游戏存档文件夹中的存档。可修改主角们的等级、经验和生命，以及背包中的物品。请先关闭游戏。
+
+A .sav from Documents\Battle Brothers\savegames. The company's crowns and supplies, and every mercenary. Close the game first.
+= Documents\Battle Brothers\savegames 中的 .sav。战团的克朗和补给，以及每名佣兵。请先关闭游戏。
+
+The file dummy_backend. Money and the experience of every character. Close the game first.
+= dummy_backend 文件。金钱和每个角色的经验。请先关闭游戏。
+
+Tower stats
+= 防御塔属性
+
+Ability 1
+= 技能 1
+
+Ability 2
+= 技能 2
+
+Casting rate
+= 施法速度
+
+Hero health
+= 英雄生命
+
+Hero speed
+= 英雄速度
+
+Hero damage
+= 英雄伤害
+
+Tower health
+= 防御塔生命
+
+Tower attack rate
+= 防御塔攻速
+
+Tower damage
+= 防御塔伤害
+
+Tower range
+= 防御塔范围
+
+Curing poison
+= 解毒
+
+Hidden weapons
+= 暗器
+
+Rare weapons
+= 奇门兵器
+
+Max inner force
+= 内力上限
+
+Max qi
+= 气上限
+
+Politics
+= 政治
+
+Battle
+= 战斗
+
+Unused points
+= 未用点数
+
+Unused job points
+= 未用职业点数
+
+Spare rounds
+= 备用子弹
+
+Second position
+= 第二位置
+
+Height (inches)
+= 身高（英寸）
+
+Weight (pounds)
+= 体重（磅）
+
+Inside shot
+= 内线投篮
+
+Close shot
+= 近距离投篮
+
+Medium shot
+= 中距离投篮
+
+Three-point shot
+= 三分球
+
+Free throw
+= 罚球
+
+Layup
+= 上篮
+
+Dunk
+= 扣篮
+
+Standing dunk
+= 原地扣篮
+
+Shot in traffic
+= 对抗投篮
+
+Shot off the dribble
+= 运球投篮
+
+Post fadeaway
+= 背身后仰
+
+Post hook
+= 背身勾手
+
+Ball handling
+= 控球
+
+Off-hand dribble
+= 非惯用手运球
+
+Ball security
+= 护球
+
+Passing
+= 传球
+
+Low post offense
+= 低位进攻
+
+Low post defense
+= 低位防守
+
+On-ball defense
+= 持球防守
+
+Defensive awareness
+= 防守意识
+
+Offensive awareness
+= 进攻意识
+
+Defensive rebound
+= 防守篮板
+
+Offensive rebound
+= 进攻篮板
+
+Consistency
+= 稳定性
+
+Emotion
+= 情绪
+
+Hustle
+= 拼抢
+
+Vertical jump
+= 弹跳
+
+Signature skill 1
+= 招牌技能 1
+
+Signature skill 2
+= 招牌技能 2
+
+Signature skill 3
+= 招牌技能 3
+
+Signature skill 4
+= 招牌技能 4
+
+Signature skill 5
+= 招牌技能 5
+
+This file of the save holds no money, people or items. Open UnfixedData_Game, UnfixedData_TeamOur or UnfixedData_WarehouseTool.
+= 这个存档文件里没有金钱、人物或物品。请打开 UnfixedData_Game、UnfixedData_TeamOur 或 UnfixedData_WarehouseTool。
+
+A roster, association or My Player save from the Saves folder. Every player's height, weight and ratings. Close the game first.
+= Saves 文件夹中的名单、王朝或 My Player 存档。每名球员的身高、体重和能力值。请先关闭游戏。
+
+A checkpoint file from the folder with your profile name, such as CP01_BoF. The rounds for each weapon you carry. Close the game first.
+= 以你的档案名命名的文件夹中的检查点文件，例如 CP01_BoF。你携带的每把武器的子弹。请先关闭游戏。
+
+One file of a save folder. UnfixedData_Game has the money, UnfixedData_TeamOur the characters and UnfixedData_WarehouseTool the items. Close the game first.
+= 存档文件夹中的一个文件。UnfixedData_Game 存金钱，UnfixedData_TeamOur 存人物，UnfixedData_WarehouseTool 存物品。请先关闭游戏。
+
+MakeData.s12 from the EDIT folder. The officers you made. Close the game first.
+= EDIT 文件夹中的 MakeData.s12。你创建的武将。请先关闭游戏。
+
+savegame<NN>.dsg from the Savegames folder. Gold, experience, unspent points and attributes (no attributes in a save made in dragon form). Close the game first.
+= Savegames 文件夹中的 savegame<NN>.dsg。金币、经验、未使用的点数和属性（在龙形态下的存档没有属性）。请先关闭游戏。
+
+R1.grp, R2.grp or R3.grp from the save folder of version 2.20. Silver, the bag and the party. Close the game first.
+= 2.20 版 save 文件夹中的 R1.grp、R2.grp 或 R3.grp。银两、背包和队伍。请先关闭游戏。
+
+DunDefHeroes.dun, with the heroes you play offline. Levels, experience and points. Close the game first.
+= DunDefHeroes.dun，存放离线游玩的英雄。等级、经验和点数。请先关闭游戏。
+
+A saved game from the Savegames folder. Your gold and resources, heroes and armies. Close the game first.
+= Savegames 文件夹中的存档。金币和资源、英雄和军队。请先关闭游戏。
+
 Sprint stamina
 = 冲刺耐力
 
@@ -71784,6 +72045,93 @@ profile.sav from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, in the folder named af
 
 save_0.sav, save_1.sav and so on from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, in the folder named after your account: one file for each character. Shows the places, bosses and items that the campaign and the adventure rolled, and the area each is in. A new difficulty counts for the world as it is, without a new roll. Close the game first.
 = %LOCALAPPDATA%\Remnant2\Saved\SaveGames 下以你的账号命名的文件夹中的 save_0.sav、save_1.sav 等，每个角色一个文件。显示战役和冒险模式随机到的地点、首领和物品，以及它们所在的区域。新的难度直接用于当前的世界，不会重新随机。请先关闭游戏。
+
+Game screen: crowns and supplies, and every mercenary's level, experience, attributes and talent stars
+= 游戏界面：克朗和物资，以及每名佣兵的等级、经验、属性和天赋星级
+
+Game screen: money, experience, life and mana
+= 游戏界面：金钱、经验、生命和法力
+
+Game screen: the rounds loaded and spare for each weapon you carry at a checkpoint
+= 游戏界面：检查点上所带每把武器的已装弹药和备用弹药
+
+Game screen: the red orbs of every saved game, with play time and date
+= 游戏界面：每个存档的红魂，以及游戏时间和日期
+
+Game screen: each hero's level, experience, and hero and tower stat points
+= 游戏界面：每位英雄的等级、经验，以及英雄和防御塔点数
+
+Game screen: every officer's level, experience and kills, the weapons with their attack bonus and element, and the horses
+= 游戏界面：每名武将的等级、经验和击破数，武器的攻击加成和属性，以及马匹
+
+Game screen: money, items, and the experience, HP, MP and attributes of every hero
+= 游戏界面：金钱、物品，以及每位英雄的经验、HP、MP 和属性
+
+Game screen: money, items, and the level, experience, HP and MP of every hero
+= 游戏界面：金钱、物品，以及每位英雄的等级、经验、HP 和 MP
+
+Game screen: silver, the bag, and the party's levels, experience, attributes and martial skills
+= 游戏界面：银两、背包，以及队伍的等级、经验、属性和武功
+
+Game screen: the HP, MP, strength and intelligence of all 429 generals
+= 游戏界面：全部 429 名武将的 HP、MP、武力和智力
+
+Game screen: money and the experience of every character
+= 游戏界面：金钱和每个角色的经验
+
+Game screen: gold and resources, and each of your heroes' experience, skill points, attributes, mana and army
+= 游戏界面：金币和资源，以及你每位英雄的经验、技能点、属性、法力和军队
+
+Game screen: every player's height, weight and ratings
+= 游戏界面：每名球员的身高、体重和能力值
+
+Game screen: every player's height, weight, ratings, position, number and signature skills
+= 游戏界面：每名球员的身高、体重、能力值、位置、号码和招牌技能
+
+Game screen: the leadership, war, intelligence and politics of the officers you made
+= 游戏界面：你创建的武将的统率、武力、智力和政治
+
+Game screen: money, items, and the level, experience, HP, qi, MP and attributes of the five heroes
+= 游戏界面：金钱、物品，以及五位主角的等级、经验、HP、气、MP 和属性
+
+Game screen: money, and the level, experience, HP, MP, rage and attributes of the four heroes
+= 游戏界面：金钱，以及四位主角的等级、经验、HP、MP、怒气和属性
+
+Game screen: items, and the level, experience, HP, MP and qi of the five heroes
+= 游戏界面：物品，以及五位主角的等级、经验、HP、MP 和气
+
+Game screen: your money and savings, and the soldiers, food, money and equipment of 180 castles
+= 游戏界面：你的金钱和存款，以及 180 座城的士兵、兵粮、资金和装备
+
+Game screen: growth points, every officer's level, experience and stats, and the attack bonus of every weapon
+= 游戏界面：成长点数，每名武将的等级、经验和能力，以及每件武器的攻击加成
+
+Game screen: money, items and gems, and each character's level, experience, job level and attributes
+= 游戏界面：金钱、物品和宝石，以及每个角色的等级、经验、职业等级和属性
+
+Game screen: money, and the level, experience, HP, MP and SP of the three characters
+= 游戏界面：金钱，以及三名角色的等级、经验、HP、MP 和 SP
+
+Game screen: money, and the level, HP and MP of every character
+= 游戏界面：金钱，以及每个角色的等级、HP 和 MP
+
+Game screen: gold, and the level, experience and HP of Adol and everyone who joins him
+= 游戏界面：金币，以及亚特鲁和所有同伴的等级、经验和 HP
+
+savedata.dat, in a folder for each slot
+= savedata.dat，每个存档位一个文件夹
+
+the checkpoint files, such as CP01_BoF
+= 检查点文件，例如 CP01_BoF
+
+the game's save folder, in the folder with your profile name
+= 游戏的存档文件夹，在以你的档案名命名的文件夹中
+
+the numbered saves in the save folder
+= save 文件夹中带编号的存档
+
+your .sav files
+= 你的 .sav 文件
 
 This commander file has a checksum from the game that the editor can't work out again, so it opens for viewing only.
 = 此指挥官文件带有游戏的校验和，编辑器无法重新计算，因此只能查看。
