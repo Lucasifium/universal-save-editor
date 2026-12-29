@@ -115,7 +115,7 @@ impl<'a> Records<'a> {
         let f = self.field(name)?;
         let at = self.at + i * self.size + f.bit / 8;
         let s = self.d.get(at..at + f.width / 8)?;
-        Some(s.iter().take_while(|c| **c != 0).map(|c| *c as char).filter(|c| !c.is_control()).collect())
+        Some(s.iter().take(64).take_while(|c| **c != 0).map(|c| *c as char).filter(|c| !c.is_control()).collect())
     }
 }
 
@@ -197,41 +197,57 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         Some(teams.get(&p.number(i, "TGID")?).map_or("Free agents", |t| t).to_string())
     };
     let mut players: Vec<(usize, u32, u32)> = (0..p.count).filter_map(|i| Some((i, p.number(i, "PPOS")?, p.number(i, "POVR")?))).collect();
+    // Players who share a name are numbered in the order of the save, which no edit changes.
+    let mut seen: [Vec<_>; GROUPS.len()] = Default::default();
+    let names: Vec<(String, bool)> = players
+        .iter()
+        .map(|&(i, position, _)| {
+            let name = if college { [letters(&p, i, "PF"), letters(&p, i, "PL")] } else { ["PFNA", "PLNA"].map(|f| p.text(i, f).unwrap_or_default()) }.join(" ");
+            let group = GROUPS.iter().position(|g| position <= g.1);
+            let (name, named) = match name.trim() {
+                // College players come without names.
+                "" => (format!("{} #{}", POSITIONS.get(position as usize).unwrap_or(&"?"), p.number(i, "PJEN").unwrap_or(0)), false),
+                name => (name.to_string(), true),
+            };
+            (group.map_or(name.clone(), |g| unique(&mut seen[g], &name)), named)
+        })
+        .collect();
+    let names: std::collections::HashMap<usize, (String, bool)> = players.iter().map(|q| q.0).zip(names).collect();
     // The best first.
     players.sort_by_key(|&(i, _, overall)| (std::cmp::Reverse(overall), i));
     let mut b = Builder::new(d);
     let years: Vec<(String, u64)> = (0..).zip(YEARS).map(|(n, y)| (y.to_string(), n)).collect();
     let mut lowest = 0;
     for (group, highest, own) in GROUPS {
-        let mut seen = vec![];
         for &(i, position, _) in players.iter().filter(|q| (lowest..=highest).contains(&q.1)) {
             let short = POSITIONS[position as usize];
-            let name = if college { [letters(&p, i, "PF"), letters(&p, i, "PL")] } else { ["PFNA", "PLNA"].map(|f| p.text(i, f).unwrap_or_default()) }.join(" ");
-            let name = match name.trim() {
-                // College players come without names.
-                "" => format!("{short} #{}", p.number(i, "PJEN").unwrap_or(0)),
-                name => name.to_string(),
-            };
-            let name = unique(&mut seen, &name);
-            b.info(&[group, &name, "Position"], short);
+            let (name, named) = &names[&i];
+            b.info(&[group, name, "Position"], short);
             if let Some(team) = team(i) {
-                b.info(&[group, &name, "Team"], team);
+                b.info(&[group, name, "Team"], team);
             }
             let mut number = |label: &str, field: &str, bias: i64, lo: i64, hi: i64| {
                 let Some(f) = p.field(field) else { return };
                 let Some((at, shift)) = p.place(i, f) else { return };
                 let now = i64::from(le32_or_0(d, at) >> shift & ((1 << f.width) - 1)) + bias;
-                b.bits(&[group, &name, label], at, Kind::U32, shift, f.width as u32, bias, lo.min(now), hi.max(now));
+                b.bits(&[group, name, label], at, Kind::U32, shift, f.width as u32, bias, lo.min(now), hi.max(now));
             };
             for (label, field) in COMMON.iter().chain(own) {
                 number(label, field, 0, 0, if college { 31 } else { 99 });
             }
             for (label, field, bias, lo, hi) in PERSON {
+                if field == "PJEN" && !named {
+                    continue;
+                }
                 number(label, field, bias, lo, hi);
+            }
+            // The number is part of the name of a player who has none, so it stays.
+            if let (false, Some(n)) = (named, p.number(i, "PJEN")) {
+                b.info(&[group, name, "Jersey number"], n);
             }
             if let Some((at, shift)) = p.field("PYER").and_then(|f| p.place(i, f)) {
                 let width = p.field("PYER").map_or(0, |f| f.width as u32);
-                b.pick_bits(&[group, &name, "Year"], at, Kind::U32, shift, width, &years);
+                b.pick_bits(&[group, name, "Year"], at, Kind::U32, shift, width, &years);
             }
         }
         lowest = highest + 1;
@@ -333,9 +349,9 @@ mod tests {
             let mut doc = parse(&d).unwrap();
             assert_eq!(doc.to_bytes().unwrap(), d);
             let backs: Vec<&String> = doc.view["Defensive backs"].as_object().unwrap().keys().collect();
-            assert_eq!(backs, ["Smith", "Smith (2)"]);
-            assert_eq!(doc.view.pointer("/Defensive backs/Smith/Team"), Some(&"Free agents".into()));
-            assert_eq!(doc.view.pointer("/Defensive backs/Smith (2)/Team"), Some(&"Bears".into()));
+            assert_eq!(backs, ["Smith (2)", "Smith"]);
+            assert_eq!(doc.view.pointer("/Defensive backs/Smith (2)/Team"), Some(&"Free agents".into()));
+            assert_eq!(doc.view.pointer("/Defensive backs/Smith/Team"), Some(&"Bears".into()));
             assert_eq!(doc.view.pointer("/Kickers and punters/Brown/Kick power"), Some(&63.into()));
             assert_eq!(doc.view.pointer("/Kickers and punters/Brown/Weight (lb)"), Some(&200.into()));
             doc.set("/Defensive backs/Smith/Speed", 99.into()).unwrap();

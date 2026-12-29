@@ -113,7 +113,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Kirby & The Amazing Mirror (GBA, emulator saves)", "action"),
     ("Kirby: Nightmare in Dream Land (GBA, emulator saves)", "action"),
     ("Lego Builder's Journey", "strategy"),
-    ("Madden NFL 2005, 07, 08 and 09 (PlayStation 2)", "action"),
+    ("Madden NFL 2005 to 09 (PlayStation 2)", "action"),
     ("Mario Kart Wii (Wii)", "simulation"),
     ("Mega Man Battle Network 5 (GBA, emulator saves)", "rpg"),
     ("Mega Man Battle Network 6 (GBA, emulator saves)", "rpg"),

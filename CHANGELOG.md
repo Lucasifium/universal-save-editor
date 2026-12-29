@@ -169,7 +169,7 @@
 - New game: Crash Bandicoot: The Wrath of Cortex for the PlayStation 2 (lives, fruit, crystals, gems and relics).
 - New game: Def Jam: Fight for NY for the PlayStation 2 (money and development points).
 - New game: Fight Night Round 3 for the PlayStation 2 (cash).
-- New game: Madden NFL 2005, 07, 08 and 09 for the PlayStation 2 (player ratings).
+- New game: Madden NFL 2005 to 09 for the PlayStation 2 (player ratings).
 - New game: NCAA Football 06 and 07 for the PlayStation 2 (player ratings).
 - New game: Sheltered (supplies and family stats).
 - New game: Spider-Man 2 (2004) (health and hero points).
