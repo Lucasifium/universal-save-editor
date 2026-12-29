@@ -80724,6 +80724,183 @@ systemData (title id 01007AD00013E000)
 wiiking2.sav (title id 01002DA013484000)
 = wiiking2.sav (id de título 01002DA013484000)
 
+A PlayStation 2 save, on a memory card or exported as a single file. You can change money, essence, experience, and the quantity in each item slot.
+= Una partida de PlayStation 2, en una tarjeta de memoria o exportada como un solo archivo. Se puede cambiar: dinero, esencia, experiencia, cantidad en cada casilla de objetos.
+
+Game screen: money, essence, experience, and the quantity in each item slot
+= Pantalla del juego: dinero, esencia, experiencia, cantidad en cada casilla de objetos
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change armor, cleared missions, and weapons.
+= Una partida de PlayStation 2, en una tarjeta de memoria o exportada como un solo archivo. Se puede cambiar: armadura, misiones completadas, armas.
+
+Game screen: armor, cleared missions, and weapons in each slot
+= Pantalla del juego: armadura, misiones completadas y armas de cada ranura
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change the level, experience, and weapons of every character, item levels, and what is unlocked.
+= Una partida de PlayStation 2, en una tarjeta de memoria o exportada como un solo archivo. Se puede cambiar: nivel, experiencia y armas de cada personaje, niveles de los objetos, contenido desbloqueado.
+
+Game screen: the level, experience and weapons of every character, item levels, and what is unlocked
+= Pantalla del juego: nivel, experiencia y armas de cada personaje, niveles de los objetos, contenido desbloqueado
+
+Essence of Amahagane
+= Esencia de Amahagane
+
+Yoshitsune's experience
+= Experiencia de Yoshitsune
+
+Benkei's experience
+= Experiencia de Benkei
+
+Infantry armor
+= Armadura de la infantería
+
+Pale Wing armor
+= Armadura de Pale Wing
+
+Hardest
+= Muy difícil
+
+Slot 1: infantry missions
+= Ranura 1: misiones de infantería
+
+Slot 1: Pale Wing missions
+= Ranura 1: misiones de Pale Wing
+
+Slot 2: infantry missions
+= Ranura 2: misiones de infantería
+
+Slot 2: Pale Wing missions
+= Ranura 2: misiones de Pale Wing
+
+Slot 3: infantry missions
+= Ranura 3: misiones de infantería
+
+Slot 3: Pale Wing missions
+= Ranura 3: misiones de Pale Wing
+
+Slot 4: infantry missions
+= Ranura 4: misiones de infantería
+
+Slot 4: Pale Wing missions
+= Ranura 4: misiones de Pale Wing
+
+Slot 5: infantry missions
+= Ranura 5: misiones de infantería
+
+Slot 5: Pale Wing missions
+= Ranura 5: misiones de Pale Wing
+
+Slot 5: weapons
+= Ranura 5: armas
+
+Slot 6: infantry missions
+= Ranura 6: misiones de infantería
+
+Slot 6: Pale Wing missions
+= Ranura 6: misiones de Pale Wing
+
+Slot 6: weapons
+= Ranura 6: armas
+
+Slot 7: infantry missions
+= Ranura 7: misiones de infantería
+
+Slot 7: Pale Wing missions
+= Ranura 7: misiones de Pale Wing
+
+Slot 7: weapons
+= Ranura 7: armas
+
+Slot 8: infantry missions
+= Ranura 8: misiones de infantería
+
+Slot 8: Pale Wing missions
+= Ranura 8: misiones de Pale Wing
+
+Slot 8: weapons
+= Ranura 8: armas
+
+Lands
+= Territorios
+
+Character gallery
+= Galería de personajes
+
+Last music tracks
+= Últimas pistas de música
+
+Weapon 5
+= Arma 5
+
+Weapon 6
+= Arma 6
+
+Champions
+= Campeones
+
+Champion 1: statistics
+= Campeón 1: atributos
+
+Champion 1: skills
+= Campeón 1: habilidades
+
+Champion 2: statistics
+= Campeón 2: atributos
+
+Champion 2: skills
+= Campeón 2: habilidades
+
+Champion 3: statistics
+= Campeón 3: atributos
+
+Champion 3: skills
+= Campeón 3: habilidades
+
+Champion 4: statistics
+= Campeón 4: atributos
+
+Champion 4: skills
+= Campeón 4: habilidades
+
+A saved game of the Amiga or Atari ST version. You can change the health, food, statistics, and skills of your champions.
+= Una partida de la versión de Amiga o Atari ST. Se puede cambiar: salud, comida, atributos y habilidades de los campeones.
+
+Game screen: health, food, statistics, and skills of the champions, from the Amiga and Atari ST versions
+= Pantalla del juego: salud, comida, atributos y habilidades de los campeones, en las versiones de Amiga y Atari ST
+
+The save disk of the emulator, or the file copied off it
+= El disco de guardado del emulador o el archivo copiado de él
+
+Priest
+= Sacerdote
+
+Swing
+= Blandir
+
+Thrust
+= Estocada
+
+Club
+= Garrote
+
+Fight
+= Luchar
+
+Shoot
+= Disparar
+
+Identify
+= Identificar
+
+Defend
+= Defender
+
+Anti-magic
+= Antimagia
+
+Anti-fire
+= Antifuego
+
 # src/fmt/pc/the_surge.rs
 
 autosave0.sav and its neighbours from Steam\\userdata\\<account>\\378540\\remote. Your tech scrap, and the upgrade materials you hold. Close the game first.

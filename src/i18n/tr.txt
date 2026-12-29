@@ -80723,6 +80723,183 @@ systemData (title id 01007AD00013E000)
 wiiking2.sav (title id 01002DA013484000)
 = wiiking2.sav (title id 01002DA013484000)
 
+A PlayStation 2 save, on a memory card or exported as a single file. You can change money, essence, experience, and the quantity in each item slot.
+= Bir PlayStation 2 kaydı, hafıza kartında ya da tek dosya olarak dışa aktarılmış. Değiştirilebilenler: para, öz, deneyim, her eşya yuvasındaki miktar.
+
+Game screen: money, essence, experience, and the quantity in each item slot
+= Oyun ekranı: para, öz, deneyim, her eşya yuvasındaki miktar
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change armor, cleared missions, and weapons.
+= Bir PlayStation 2 kaydı, hafıza kartında ya da tek dosya olarak dışa aktarılmış. Değiştirilebilenler: zırh, tamamlanan görevler, silahlar.
+
+Game screen: armor, cleared missions, and weapons in each slot
+= Oyun ekranı: her slottaki zırh, tamamlanan görevler ve silahlar
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change the level, experience, and weapons of every character, item levels, and what is unlocked.
+= Bir PlayStation 2 kaydı, hafıza kartında ya da tek dosya olarak dışa aktarılmış. Değiştirilebilenler: her karakterin seviyesi, deneyimi ve silahları, eşya seviyeleri, açılan içerikler.
+
+Game screen: the level, experience and weapons of every character, item levels, and what is unlocked
+= Oyun ekranı: her karakterin seviyesi, deneyimi ve silahları, eşya seviyeleri, açılan içerikler
+
+Essence of Amahagane
+= Amahagane özü
+
+Yoshitsune's experience
+= Yoshitsune deneyimi
+
+Benkei's experience
+= Benkei deneyimi
+
+Infantry armor
+= Piyade zırhı
+
+Pale Wing armor
+= Pale Wing zırhı
+
+Hardest
+= En zor
+
+Slot 1: infantry missions
+= Slot 1: piyade görevleri
+
+Slot 1: Pale Wing missions
+= Slot 1: Pale Wing görevleri
+
+Slot 2: infantry missions
+= Slot 2: piyade görevleri
+
+Slot 2: Pale Wing missions
+= Slot 2: Pale Wing görevleri
+
+Slot 3: infantry missions
+= Slot 3: piyade görevleri
+
+Slot 3: Pale Wing missions
+= Slot 3: Pale Wing görevleri
+
+Slot 4: infantry missions
+= Slot 4: piyade görevleri
+
+Slot 4: Pale Wing missions
+= Slot 4: Pale Wing görevleri
+
+Slot 5: infantry missions
+= Slot 5: piyade görevleri
+
+Slot 5: Pale Wing missions
+= Slot 5: Pale Wing görevleri
+
+Slot 5: weapons
+= Slot 5: silahlar
+
+Slot 6: infantry missions
+= Slot 6: piyade görevleri
+
+Slot 6: Pale Wing missions
+= Slot 6: Pale Wing görevleri
+
+Slot 6: weapons
+= Slot 6: silahlar
+
+Slot 7: infantry missions
+= Slot 7: piyade görevleri
+
+Slot 7: Pale Wing missions
+= Slot 7: Pale Wing görevleri
+
+Slot 7: weapons
+= Slot 7: silahlar
+
+Slot 8: infantry missions
+= Slot 8: piyade görevleri
+
+Slot 8: Pale Wing missions
+= Slot 8: Pale Wing görevleri
+
+Slot 8: weapons
+= Slot 8: silahlar
+
+Lands
+= Topraklar
+
+Character gallery
+= Karakter galerisi
+
+Last music tracks
+= Son müzikler
+
+Weapon 5
+= Silah 5
+
+Weapon 6
+= Silah 6
+
+Champions
+= Şampiyonlar
+
+Champion 1: statistics
+= Şampiyon 1: nitelikler
+
+Champion 1: skills
+= Şampiyon 1: yetenekler
+
+Champion 2: statistics
+= Şampiyon 2: nitelikler
+
+Champion 2: skills
+= Şampiyon 2: yetenekler
+
+Champion 3: statistics
+= Şampiyon 3: nitelikler
+
+Champion 3: skills
+= Şampiyon 3: yetenekler
+
+Champion 4: statistics
+= Şampiyon 4: nitelikler
+
+Champion 4: skills
+= Şampiyon 4: yetenekler
+
+A saved game of the Amiga or Atari ST version. You can change the health, food, statistics, and skills of your champions.
+= Amiga ya da Atari ST sürümünün kaydı. Değiştirilebilenler: şampiyonların sağlığı, yiyeceği, nitelikleri ve yetenekleri.
+
+Game screen: health, food, statistics, and skills of the champions, from the Amiga and Atari ST versions
+= Oyun ekranı: şampiyonların sağlığı, yiyeceği, nitelikleri ve yetenekleri, Amiga ve Atari ST sürümleri
+
+The save disk of the emulator, or the file copied off it
+= Emülatörün kayıt disketi ya da ondan kopyalanan dosya
+
+Priest
+= Rahip
+
+Swing
+= Savurma
+
+Thrust
+= Saplama
+
+Club
+= Sopa
+
+Fight
+= Dövüş
+
+Shoot
+= Atış
+
+Identify
+= Tanımlama
+
+Defend
+= Savunma
+
+Anti-magic
+= Büyü direnci
+
+Anti-fire
+= Ateş direnci
+
 # src/fmt/pc/the_surge.rs
 
 autosave0.sav and its neighbours from Steam\\userdata\\<account>\\378540\\remote. Your tech scrap, and the upgrade materials you hold. Close the game first.

@@ -80726,6 +80726,183 @@ systemData (title id 01007AD00013E000)
 wiiking2.sav (title id 01002DA013484000)
 = wiiking2.sav (title id 01002DA013484000)
 
+A PlayStation 2 save, on a memory card or exported as a single file. You can change money, essence, experience, and the quantity in each item slot.
+= Zapis z PlayStation 2, na karcie pamięci lub wyeksportowany jako osobny plik. Można zmienić: pieniądze, esencja, doświadczenie, liczba sztuk w każdym polu przedmiotów.
+
+Game screen: money, essence, experience, and the quantity in each item slot
+= Ekran gry: pieniądze, esencja, doświadczenie, liczba sztuk w każdym polu przedmiotów
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change armor, cleared missions, and weapons.
+= Zapis z PlayStation 2, na karcie pamięci lub wyeksportowany jako osobny plik. Można zmienić: pancerz, ukończone misje, bronie.
+
+Game screen: armor, cleared missions, and weapons in each slot
+= Ekran gry: pancerz, ukończone misje i bronie w każdym slocie
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change the level, experience, and weapons of every character, item levels, and what is unlocked.
+= Zapis z PlayStation 2, na karcie pamięci lub wyeksportowany jako osobny plik. Można zmienić: poziom, doświadczenie i bronie każdej postaci, poziomy przedmiotów, odblokowana zawartość.
+
+Game screen: the level, experience and weapons of every character, item levels, and what is unlocked
+= Ekran gry: poziom, doświadczenie i bronie każdej postaci, poziomy przedmiotów, odblokowana zawartość
+
+Essence of Amahagane
+= Esencja Amahagane
+
+Yoshitsune's experience
+= Doświadczenie Yoshitsune
+
+Benkei's experience
+= Doświadczenie Benkei
+
+Infantry armor
+= Pancerz piechoty
+
+Pale Wing armor
+= Pancerz Pale Wing
+
+Hardest
+= Najtrudniejszy
+
+Slot 1: infantry missions
+= Slot 1: misje piechoty
+
+Slot 1: Pale Wing missions
+= Slot 1: misje Pale Wing
+
+Slot 2: infantry missions
+= Slot 2: misje piechoty
+
+Slot 2: Pale Wing missions
+= Slot 2: misje Pale Wing
+
+Slot 3: infantry missions
+= Slot 3: misje piechoty
+
+Slot 3: Pale Wing missions
+= Slot 3: misje Pale Wing
+
+Slot 4: infantry missions
+= Slot 4: misje piechoty
+
+Slot 4: Pale Wing missions
+= Slot 4: misje Pale Wing
+
+Slot 5: infantry missions
+= Slot 5: misje piechoty
+
+Slot 5: Pale Wing missions
+= Slot 5: misje Pale Wing
+
+Slot 5: weapons
+= Slot 5: bronie
+
+Slot 6: infantry missions
+= Slot 6: misje piechoty
+
+Slot 6: Pale Wing missions
+= Slot 6: misje Pale Wing
+
+Slot 6: weapons
+= Slot 6: bronie
+
+Slot 7: infantry missions
+= Slot 7: misje piechoty
+
+Slot 7: Pale Wing missions
+= Slot 7: misje Pale Wing
+
+Slot 7: weapons
+= Slot 7: bronie
+
+Slot 8: infantry missions
+= Slot 8: misje piechoty
+
+Slot 8: Pale Wing missions
+= Slot 8: misje Pale Wing
+
+Slot 8: weapons
+= Slot 8: bronie
+
+Lands
+= Ziemie
+
+Character gallery
+= Galeria postaci
+
+Last music tracks
+= Ostatnie utwory
+
+Weapon 5
+= Broń 5
+
+Weapon 6
+= Broń 6
+
+Champions
+= Czempioni
+
+Champion 1: statistics
+= Czempion 1: atrybuty
+
+Champion 1: skills
+= Czempion 1: umiejętności
+
+Champion 2: statistics
+= Czempion 2: atrybuty
+
+Champion 2: skills
+= Czempion 2: umiejętności
+
+Champion 3: statistics
+= Czempion 3: atrybuty
+
+Champion 3: skills
+= Czempion 3: umiejętności
+
+Champion 4: statistics
+= Czempion 4: atrybuty
+
+Champion 4: skills
+= Czempion 4: umiejętności
+
+A saved game of the Amiga or Atari ST version. You can change the health, food, statistics, and skills of your champions.
+= Zapis z wersji na Amigę lub Atari ST. Można zmienić: zdrowie, pożywienie, atrybuty i umiejętności czempionów.
+
+Game screen: health, food, statistics, and skills of the champions, from the Amiga and Atari ST versions
+= Ekran gry: zdrowie, pożywienie, atrybuty i umiejętności czempionów, z wersji na Amigę i Atari ST
+
+The save disk of the emulator, or the file copied off it
+= Dyskietka z zapisami emulatora lub skopiowany z niej plik
+
+Priest
+= Kapłan
+
+Swing
+= Zamach
+
+Thrust
+= Pchnięcie
+
+Club
+= Maczuga
+
+Fight
+= Walka
+
+Shoot
+= Strzelanie
+
+Identify
+= Identyfikacja
+
+Defend
+= Obrona
+
+Anti-magic
+= Ochrona przed magią
+
+Anti-fire
+= Ochrona przed ogniem
+
 # src/fmt/pc/the_surge.rs
 
 autosave0.sav and its neighbours from Steam\\userdata\\<account>\\378540\\remote. Your tech scrap, and the upgrade materials you hold. Close the game first.
