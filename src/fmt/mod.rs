@@ -693,6 +693,7 @@ pub mod botw;
 pub mod totk;
 pub mod totk_armour;
 pub mod totk_names;
+pub mod lttp_gba;
 pub mod minishcap;
 pub mod mldt;
 pub mod nintendo;
@@ -1199,7 +1200,12 @@ pub mod x4;
 pub mod heroes7;
 pub mod xuan_yuan4;
 pub mod hells_highway;
+pub mod wind_fantasy2;
 pub mod wind_fantasy3;
+pub mod lzss;
+pub mod clutch;
+pub mod battlestations_pacific;
+pub mod sword_coast;
 pub mod nba2k;
 pub mod three_kingdoms12;
 pub mod jin_yong;
@@ -1300,6 +1306,7 @@ const PLAIN_PC: &[Format] = &[
     (fantasy_sango5::looks, fantasy_sango5::parse),
     (xuan_yuan4::looks, xuan_yuan4::parse),
     (hells_highway::looks, hells_highway::parse),
+    (wind_fantasy2::looks, wind_fantasy2::parse),
     (wind_fantasy3::looks, wind_fantasy3::parse),
     (nba2k::looks, nba2k::parse),
     (three_kingdoms12::looks, three_kingdoms12::parse),
@@ -2306,6 +2313,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if c2ar::looks(d) {
         if let Ok(t) = c2ar::parse(d) {
+            return Some(t);
+        }
+    }
+    if lttp_gba::looks(d) {
+        if let Ok(t) = lttp_gba::parse(d) {
             return Some(t);
         }
     }

@@ -76944,6 +76944,66 @@ Steam\\userdata\\<id>\\35150\\remote (older installs: 35130)
 save0.dat to save2.dat (one file per slot)
 = od save0.dat do save2.dat (jeden plik na slot)
 
+Game screen: the player's name, the campaign difficulty, and the best score and number of plays of every mission
+= Ekran gry: nazwa gracza, poziom trudności kampanii oraz najlepszy wynik i liczba rozegrań każdej misji
+
+Game screen: money, the driver's name, and the scores of every event
+= Ekran gry: pieniądze, imię kierowcy i wyniki każdego wydarzenia
+
+Game screen: gold, and the experience, health and attributes of the hero and every companion
+= Ekran gry: złoto oraz doświadczenie, zdrowie i atrybuty bohatera i każdego towarzysza
+
+Game screen: money, items, and every character's health and magic
+= Ekran gry: pieniądze, przedmioty oraz zdrowie i magia każdej postaci
+
+The player file in Documents\\Battlestations-Pacific\\save. IJN missions are the Japanese campaign, USN missions the American one. Close the game first.
+= Plik player z Documents\\Battlestations-Pacific\\save. Misje IJN to kampania japońska, a USN amerykańska. Najpierw zamknij grę.
+
+0000000N.prfl in Documents\\My Games\\Clutch\\profiles. Close the game first.
+= 0000000N.prfl z Documents\\My Games\\Clutch\\profiles. Najpierw zamknij grę.
+
+slot0_<number> in Steam\\userdata\\<account>\\325600\\remote. Close the game first.
+= slot0_<number> z Steam\\userdata\\<account>\\325600\\remote. Najpierw zamknij grę.
+
+saveNN.pak in the game's save folder. The money and items of the party you are playing, and everyone's health and magic. Close the game first.
+= saveNN.pak z folderu zapisów gry. Pieniądze i przedmioty drużyny, którą grasz, oraz zdrowie i magia wszystkich postaci. Najpierw zamknij grę.
+
+Judgment
+= Osąd
+
+Other parties
+= Inne drużyny
+
+party {0}
+= drużyna {0}
+
+Facility materials
+= Materiały na budynki
+
+Weapon materials
+= Materiały na broń
+
+Weapon compatibility
+= Zgodność z bronią
+
+Dive
+= Nurkowanie
+
+Shadow Sprint
+= Bieg cienia
+
+save.dat in Documents\\TecmoKoei\\Dynasty Warriors 8\\Savedata. Close the game first.
+= save.dat z Documents\\TecmoKoei\\Dynasty Warriors 8\\Savedata. Najpierw zamknij grę.
+
+Close the emulator first. Health is in eighths of a heart, so 24 is three hearts. Only the first file is shown. The save is kept twice in the file; both copies and the file's check are written.
+= Najpierw zamknij emulator. Zdrowie liczy się w ósmych częściach serca, więc 24 to trzy serca. Pokazywany jest tylko pierwszy plik. Zapis jest w pliku dwa razy; zapisywane są obie kopie i suma kontrolna pliku.
+
+An emulator's 8 KiB .sav save. The first file: hearts, magic, rupees, bombs and arrows, the sword, shield, tunic and the items.
+= Zapis .sav emulatora o rozmiarze 8 KiB. Pierwszy plik: serca, magia, rupie, bomby i strzały, miecz, tarcza, tunika i przedmioty.
+
+Game screen: hearts, magic, rupees, bombs, arrows and items of the first file
+= Ekran gry: serca, magia, rupie, bomby, strzały i przedmioty z pierwszego pliku
+
 Ankhs
 = Ankhy
 
@@ -77201,3 +77261,17 @@ Knowledge points
 
 Fiona
 = Fiona
+
+# src/fmt/pc/naruto_storm.rs
+
+storm3.s or storm3trilogy.S from Steam\userdata\<account>\234670\remote. Your Ryo. Close the game first.
+= storm3.s lub storm3trilogy.S z Steam\userdata\<account>\234670\remote. Twoje ryo. Najpierw zamknij grę.
+
+stormr.s from Steam\userdata\<account>\272510\remote. Your Ryo and medals. Close the game first.
+= stormr.s z Steam\userdata\<account>\272510\remote. Twoje ryo i medale. Najpierw zamknij grę.
+
+Game screen: Ryo
+= Ekran gry: ryo
+
+Game screen: Ryo and medals
+= Ekran gry: ryo i medale
