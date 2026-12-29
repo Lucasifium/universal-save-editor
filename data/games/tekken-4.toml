@@ -1,0 +1,16 @@
+name = "Tekken 4 (PlayStation 2)"
+tab = "Unlocks"
+accent = [60, 90, 160]
+kind = "Tekken 4 save"
+markers = ["/Extras/Theater"]
+subtitle = "Close the emulator first."
+
+[[lists]]
+title = "Characters"
+path = "/Characters"
+shape = "map"
+
+[[lists]]
+title = "Extras"
+path = "/Extras"
+shape = "map"

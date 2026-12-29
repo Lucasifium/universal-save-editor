@@ -76867,3 +76867,123 @@ Game screen: money and items
 
 Game screen: toilet paper and premium coins
 = 게임 화면: 화장지와 프리미엄 코인
+
+Pouch
+= 아이템 포치
+
+Nationality
+= 국적
+
+Last Story
+= 라스트 스토리
+
+Sonic's story
+= 소닉 스토리
+
+Shadow's story
+= 섀도우 스토리
+
+Silver's story
+= 실버 스토리
+
+Battle mode
+= 배틀 모드
+
+Audio room
+= 오디오 룸
+
+Sonic's upgrades
+= 소닉의 업그레이드
+
+Shadow's upgrades
+= 섀도우의 업그레이드
+
+Silver's upgrades
+= 실버의 업그레이드
+
+Light Dash
+= 라이트 대시
+
+Sliding
+= 슬라이딩
+
+Bound Jump
+= 바운드 점프
+
+Homing Smash
+= 호밍 스매시
+
+White Gem
+= 화이트 젬
+
+Sky Gem
+= 스카이 젬
+
+Rainbow Gem
+= 레인보우 젬
+
+Chaos Boost level 1
+= 카오스 부스트 레벨 1
+
+Chaos Boost level 2
+= 카오스 부스트 레벨 2
+
+Chaos Boost level 3
+= 카오스 부스트 레벨 3
+
+Hold Smash
+= 홀드 스매시
+
+Catch All
+= 캐치 올
+
+Psychoshock
+= 사이코 쇼크
+
+Speed Up
+= 스피드 업
+
+Unlocked (15)
+= 해금됨 (15)
+
+Unlocked (255)
+= 해금됨 (255)
+
+Combot
+= 콤봇
+
+Game screen: zenny, the pouch and the item box
+= 게임 화면: 제니, 아이템 포치, 아이템 박스
+
+Game screen: the 100 challenges
+= 게임 화면: 100개의 챌린지
+
+Game screen: the lives and rings of each story, every upgrade, and the stories and extras unlocked
+= 게임 화면: 각 스토리의 목숨과 링, 모든 업그레이드, 해금한 스토리와 추가 요소
+
+Game screen: the unlocked characters and the theater
+= 게임 화면: 해금한 캐릭터와 시어터
+
+Game screen: gold, SP, the stats of Adol and everyone who joins him, and the level of every skill they know
+= 게임 화면: 골드, SP, 아돌과 동료 모두의 능력치, 익힌 모든 스킬의 레벨
+
+%APPDATA%\MarathonRecomp\save, where Marathon Recompiled keeps it; a save taken off the console opens too
+= %APPDATA%\MarathonRecomp\save (Marathon Recompiled의 저장 위치, 콘솔에서 꺼낸 저장 파일도 열립니다)
+
+Member 2
+= 멤버 2
+
+Member 3
+= 멤버 3
+
+Member 4
+= 멤버 4
+
+Member 5
+= 멤버 5
+
+Member 6
+= 멤버 6
+
+Member 7
+= 멤버 7

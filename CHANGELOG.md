@@ -26,6 +26,11 @@
 - Hexen: saves of the first release open too.
 - The Legend of Kyrandia: Book One: the DOS game's own saves open too, with the inventory to edit.
 - Jagged Alliance 2: Unfinished Business saves open too.
+- New game: Ys Seven (gold, SP, stats and skill levels).
+- New screen: Sonic the Hedgehog (2006) for the Xbox 360 and Marathon Recompiled (lives, rings, upgrades and unlocks).
+- New screen: Monster Hunter for the PlayStation 2 (zenny, the pouch and the item box).
+- New screen: Tekken 4 for the PlayStation 2 (unlocked characters and the theater).
+- New screen: MotoGP 3 for the PlayStation 2 (the 100 challenges).
 - New screen: Mortal Kombat: Deadly Alliance for the PlayStation 2 (koins, Konquest missions done, wins and losses).
 - New screen: Tactics Ogre for the PlayStation (money, every unit's level and stats).
 - New screen: Super Mario Advance 4: Super Mario Bros. 3 for the Game Boy Advance (lives, coins and items).

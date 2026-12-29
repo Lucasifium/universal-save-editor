@@ -1,0 +1,36 @@
+name = "Sonic the Hedgehog (2006) (Xbox 360)"
+tab = "Stories"
+accent = [40, 100, 210]
+kind = "Sonic the Hedgehog 2006 save"
+markers = ["/Stories/Sonic's story/Lives"]
+subtitle = "Close the game first."
+tiles = [
+    ["Rings", "/Stories/Sonic's story/Rings"],
+    ["Lives", "/Stories/Sonic's story/Lives"],
+]
+
+[[tables]]
+title = "Stories"
+path = "/Stories"
+name = []
+cols = [["Lives", "/Lives"], ["Rings", "/Rings"]]
+
+[[lists]]
+title = "Unlocks"
+path = "/Unlocks"
+shape = "map"
+
+[[lists]]
+title = "Sonic's upgrades"
+path = "/Sonic's upgrades"
+shape = "map"
+
+[[lists]]
+title = "Shadow's upgrades"
+path = "/Shadow's upgrades"
+shape = "map"
+
+[[lists]]
+title = "Silver's upgrades"
+path = "/Silver's upgrades"
+shape = "map"

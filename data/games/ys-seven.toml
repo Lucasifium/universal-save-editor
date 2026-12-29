@@ -1,0 +1,31 @@
+name = "Ys Seven"
+tab = "Party"
+accent = [190, 90, 60]
+kind = "Ys Seven save"
+markers = ["/Party/Gold", "/Skills"]
+subtitle = "Close the game first."
+tiles = [
+    ["Gold", "/Party/Gold"],
+    ["SP", "/Party/SP"],
+]
+
+[[lists]]
+title = "Party"
+path = "/Party"
+shape = "map"
+
+[[tables]]
+title = "Members"
+path = "/Members"
+cols = [
+    ["Level", "/Level"],
+    ["Strength", "/Strength"],
+    ["Defense", "/Defense"],
+    ["Dexterity", "/Dexterity"],
+    ["Agility", "/Agility"],
+]
+
+[[tables]]
+title = "Skill levels"
+path = "/Skills"
+cols = [["1", "/Skill 1"], ["2", "/Skill 2"], ["3", "/Skill 3"], ["4", "/Skill 4"], ["5", "/Skill 5"], ["6", "/Skill 6"], ["7", "/Skill 7"], ["8", "/Skill 8"], ["9", "/Skill 9"], ["10", "/Skill 10"], ["11", "/Skill 11"], ["12", "/Skill 12"], ["13", "/Skill 13"]]

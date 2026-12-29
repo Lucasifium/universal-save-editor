@@ -76898,3 +76898,123 @@ Game screen: money and items
 
 Game screen: toilet paper and premium coins
 = 遊戲畫面：衛生紙和高級貨幣
+
+Pouch
+= 道具袋
+
+Nationality
+= 國籍
+
+Last Story
+= 最終故事
+
+Sonic's story
+= 音速小子篇
+
+Shadow's story
+= 夏特篇
+
+Silver's story
+= 希爾弗篇
+
+Battle mode
+= 對戰模式
+
+Audio room
+= 音樂室
+
+Sonic's upgrades
+= 音速小子的強化
+
+Shadow's upgrades
+= 夏特的強化
+
+Silver's upgrades
+= 希爾弗的強化
+
+Light Dash
+= 光速衝刺
+
+Sliding
+= 滑鏟
+
+Bound Jump
+= 彈跳
+
+Homing Smash
+= 追蹤重擊
+
+White Gem
+= 白色寶石
+
+Sky Gem
+= 天空寶石
+
+Rainbow Gem
+= 彩虹寶石
+
+Chaos Boost level 1
+= 混沌強化等級 1
+
+Chaos Boost level 2
+= 混沌強化等級 2
+
+Chaos Boost level 3
+= 混沌強化等級 3
+
+Hold Smash
+= 蓄力重擊
+
+Catch All
+= 全部抓取
+
+Psychoshock
+= 念力衝擊
+
+Speed Up
+= 加速
+
+Unlocked (15)
+= 已解鎖（15）
+
+Unlocked (255)
+= 已解鎖（255）
+
+Combot
+= Combot
+
+Game screen: zenny, the pouch and the item box
+= 遊戲畫面：金幣、道具袋和物品箱
+
+Game screen: the 100 challenges
+= 遊戲畫面：100 個挑戰
+
+Game screen: the lives and rings of each story, every upgrade, and the stories and extras unlocked
+= 遊戲畫面：每個故事的生命數和戒指、全部強化，以及已解鎖的故事和額外內容
+
+Game screen: the unlocked characters and the theater
+= 遊戲畫面：已解鎖的角色和劇場
+
+Game screen: gold, SP, the stats of Adol and everyone who joins him, and the level of every skill they know
+= 遊戲畫面：金幣、SP、亞特魯和所有同伴的屬性，以及每個已學技能的等級
+
+%APPDATA%\MarathonRecomp\save, where Marathon Recompiled keeps it; a save taken off the console opens too
+= %APPDATA%\MarathonRecomp\save（Marathon Recompiled 的存檔位置；從主機取出的存檔也能開啟）
+
+Member 2
+= 成員 2
+
+Member 3
+= 成員 3
+
+Member 4
+= 成員 4
+
+Member 5
+= 成員 5
+
+Member 6
+= 成員 6
+
+Member 7
+= 成員 7

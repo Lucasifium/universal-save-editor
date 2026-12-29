@@ -76902,3 +76902,123 @@ Game screen: money and items
 
 Game screen: toilet paper and premium coins
 = ゲーム画面：トイレットペーパーとプレミアムコイン
+
+Pouch
+= アイテムポーチ
+
+Nationality
+= 国籍
+
+Last Story
+= ラストストーリー
+
+Sonic's story
+= ソニック編
+
+Shadow's story
+= シャドウ編
+
+Silver's story
+= シルバー編
+
+Battle mode
+= バトルモード
+
+Audio room
+= オーディオルーム
+
+Sonic's upgrades
+= ソニックの強化
+
+Shadow's upgrades
+= シャドウの強化
+
+Silver's upgrades
+= シルバーの強化
+
+Light Dash
+= ライトダッシュ
+
+Sliding
+= スライディング
+
+Bound Jump
+= バウンドジャンプ
+
+Homing Smash
+= ホーミングスマッシュ
+
+White Gem
+= ホワイトジェム
+
+Sky Gem
+= スカイジェム
+
+Rainbow Gem
+= レインボージェム
+
+Chaos Boost level 1
+= カオスブースト レベル1
+
+Chaos Boost level 2
+= カオスブースト レベル2
+
+Chaos Boost level 3
+= カオスブースト レベル3
+
+Hold Smash
+= ホールドスマッシュ
+
+Catch All
+= キャッチオール
+
+Psychoshock
+= サイコショック
+
+Speed Up
+= スピードアップ
+
+Unlocked (15)
+= 解放済み（15）
+
+Unlocked (255)
+= 解放済み（255）
+
+Combot
+= コンボット
+
+Game screen: zenny, the pouch and the item box
+= ゲーム画面：ゼニー、アイテムポーチ、アイテムボックス
+
+Game screen: the 100 challenges
+= ゲーム画面：100個のチャレンジ
+
+Game screen: the lives and rings of each story, every upgrade, and the stories and extras unlocked
+= ゲーム画面：各ストーリーの残機とリング、すべての強化、解放したストーリーとおまけ
+
+Game screen: the unlocked characters and the theater
+= ゲーム画面：解放したキャラクターとシアター
+
+Game screen: gold, SP, the stats of Adol and everyone who joins him, and the level of every skill they know
+= ゲーム画面：ゴールド、SP、アドルと仲間全員の能力値、習得済みスキルのレベル
+
+%APPDATA%\MarathonRecomp\save, where Marathon Recompiled keeps it; a save taken off the console opens too
+= %APPDATA%\MarathonRecomp\save（Marathon Recompiledの保存先。本体から取り出したセーブも開けます）
+
+Member 2
+= メンバー2
+
+Member 3
+= メンバー3
+
+Member 4
+= メンバー4
+
+Member 5
+= メンバー5
+
+Member 6
+= メンバー6
+
+Member 7
+= メンバー7
