@@ -63963,11 +63963,11 @@ An emulator's Controller Pak file (.mpk) of the Nintendo 64 game. Current level,
 A GameCube .gci or PlayStation 2 save. Current mission, the high score and medal of every mission, and the gold and platinum rewards of each save slot.
 = ゲームキューブ(.gci)またはPlayStation 2のセーブ。セーブスロットごとの現在のミッション、各ミッションのハイスコアとメダル、ゴールドとプラチナの報酬を編集できます。
 
-A PlayStation save (memory card, .mcs, .psx or .psv) of either disc. Health, the inventory and all 64 item box slots with item and quantity.
-= PlayStationのセーブ(メモリーカード、.mcs、.psx、.psv)。どちらのディスクにも対応。体力、所持品、アイテムボックス64枠のアイテムと個数を編集できます。
+A PlayStation save (memory card, .mcs, .psx or .psv) of either disc, or a GameCube save (.gci). Health, the inventory and all 64 item box slots with item and quantity.
+= PlayStationのセーブ(メモリーカード、.mcs、.psx、.psv)またはゲームキューブのセーブ(.gci)。どちらのディスクにも対応。体力、所持品、アイテムボックス64枠のアイテムと個数を編集できます。
 
-A PlayStation save (memory card, .mcs, .psx or .psv). Health, and the inventory and 64 item box slots of Jill and Carlos with item and quantity.
-= PlayStationのセーブ(メモリーカード、.mcs、.psx、.psv)。体力と、ジルとカルロスそれぞれの所持品とアイテムボックス64枠のアイテムと個数を編集できます。
+A PlayStation save (memory card, .mcs, .psx or .psv), or a GameCube save (.gci). Health, and the inventory and 64 item box slots of Jill and Carlos with item and quantity.
+= PlayStationのセーブ(メモリーカード、.mcs、.psx、.psv)またはゲームキューブのセーブ(.gci)。体力と、ジルとカルロスそれぞれの所持品とアイテムボックス64枠のアイテムと個数を編集できます。
 
 Close the emulator first. A quantity of 255 never runs out.
 = 先にエミュレーターを閉じてください。個数255は使っても減りません。
@@ -80012,6 +80012,192 @@ Demolition Shot option
 Stage select
 = ステージセレクト
 
+A GameCube save (.gci). You can change money and the level, HP and stats of all six characters.
+= ゲームキューブのセーブデータ（.gci）。変更できる項目：お金、6人のキャラクターのレベル、HP、能力値。
+
+Game screen: money and the level, HP and stats of all six characters
+= ゲーム画面：お金、6人のキャラクターのレベル、HP、能力値
+
+Deck class
+= デッキクラス
+
+A GameCube save (.gci). You can change the party's TP and the experience of every character.
+= ゲームキューブのセーブデータ（.gci）。変更できる項目：パーティのTP、全キャラクターの経験値。
+
+Game screen: the party's TP and the experience of every character
+= ゲーム画面：パーティのTP、全キャラクターの経験値
+
+A GameCube save (.gci). You can change money, Happy Points, and battery.
+= ゲームキューブのセーブデータ（.gci）。変更できる項目：お金、ハッピーポイント、バッテリー。
+
+Game screen: money, Happy Points, and battery
+= ゲーム画面：お金、ハッピーポイント、バッテリー
+
+Happy Points
+= ハッピーポイント
+
+Max battery
+= 最大バッテリー
+
+A GameCube save (.gci). You can change SB Points and reputation.
+= ゲームキューブのセーブデータ（.gci）。変更できる項目：SBポイント、評判。
+
+Game screen: SB Points and reputation
+= ゲーム画面：SBポイント、評判
+
+SB Points
+= SBポイント
+
+A GameCube save (.gci). You can change skill points.
+= ゲームキューブのセーブデータ（.gci）。変更できる項目：スキルポイント。
+
+A GameCube save (.gci). You can change studs and the minikits of every chapter.
+= ゲームキューブのセーブデータ（.gci）。変更できる項目：スタッド、各チャプターのミニキット。
+
+Game screen: studs and the minikits of every chapter
+= ゲーム画面：スタッド、各チャプターのミニキット
+
+Slot 1: Episode I
+= スロット1：エピソードI
+
+Slot 1: Episode II
+= スロット1：エピソードII
+
+Slot 1: Episode III
+= スロット1：エピソードIII
+
+Slot 2: Episode I
+= スロット2：エピソードI
+
+Slot 2: Episode II
+= スロット2：エピソードII
+
+Slot 2: Episode III
+= スロット2：エピソードIII
+
+Slot 3: Episode I
+= スロット3：エピソードI
+
+Slot 3: Episode II
+= スロット3：エピソードII
+
+Slot 3: Episode III
+= スロット3：エピソードIII
+
+A GameCube save (.gci). You can change studs, finished chapters, minikits, gold bricks, and red bricks.
+= ゲームキューブのセーブデータ（.gci）。変更できる項目：スタッド、クリア済みチャプター、ミニキット、ゴールドブロック、レッドブロック。
+
+Game screen: studs, finished chapters, minikits, gold bricks, and red bricks
+= ゲーム画面：スタッド、クリア済みチャプター、ミニキット、ゴールドブロック、レッドブロック
+
+Episode IV
+= エピソードIV
+
+Story unlocked
+= ストーリー解放
+
+Story done
+= ストーリークリア
+
+Free play unlocked
+= フリープレイ解放
+
+Free play done
+= フリープレイクリア
+
+Gold brick
+= ゴールドブロック
+
+Episode V
+= エピソードV
+
+Episode VI
+= エピソードVI
+
+A GameCube save (.gci). You can change how many of each card you own.
+= ゲームキューブのセーブデータ（.gci）。変更できる項目：各カードの枚数。
+
+Game screen: how many of each card you own
+= ゲーム画面：各カードの枚数
+
+A GameCube save (.gci). You can change the skill in each element and how many of each card you own.
+= ゲームキューブのセーブデータ（.gci）。変更できる項目：各属性のスキル、各カードの枚数。
+
+Game screen: the skill in each element and how many of each card you own
+= ゲーム画面：各属性のスキル、各カードの枚数
+
+A GameCube save (.gci). You can change money.
+= ゲームキューブのセーブデータ（.gci）。変更できる項目：お金。
+
+A GameCube save (.gci). You can change points, continues, and suits.
+= ゲームキューブのセーブデータ（.gci）。変更できる項目：ポイント、コンティニュー回数、スーツ。
+
+Game screen: points, continues, and suits
+= ゲーム画面：ポイント、コンティニュー回数、スーツ
+
+Slot 1: suits
+= スロット1：スーツ
+
+Slot 2: suits
+= スロット2：スーツ
+
+Slot 3: suits
+= スロット3：スーツ
+
+Slot 4: suits
+= スロット4：スーツ
+
+Slot 5: suits
+= スロット5：スーツ
+
+A GameCube save (.gci). You can change Manliness points and SpongeBob's and Patrick's upgrades.
+= ゲームキューブのセーブデータ（.gci）。変更できる項目：男らしさポイント、スポンジ・ボブとパトリックの強化。
+
+Game screen: Manliness points and SpongeBob's and Patrick's upgrades
+= ゲーム画面：男らしさポイント、スポンジ・ボブとパトリックの強化
+
+Manliness points
+= 男らしさポイント
+
+SpongeBob
+= スポンジ・ボブ
+
+Upgrade 1
+= 強化1
+
+Upgrade 2
+= 強化2
+
+Upgrade 3
+= 強化3
+
+Upgrade 4
+= 強化4
+
+Patrick
+= パトリック
+
+A GameCube save (.gci). You can change the experience, super moves and upgrades of both heroes.
+= ゲームキューブのセーブデータ（.gci）。変更できる項目：ヒーロー2人の経験値、必殺技、強化。
+
+Game screen: the experience, super moves and upgrades of both heroes
+= ゲーム画面：ヒーロー2人の経験値、必殺技、強化
+
+Upgrade 5
+= 強化5
+
+shared_card_1.mcd, <save>.mcs (one save per card slot), <game>.gci
+= shared_card_1.mcd、<save>.mcs (カードスロットごとに 1 つのセーブ)、<game>.gci
+
+A GameCube save (.gci). You can change units.
+= ゲームキューブのセーブデータ（.gci）。変更できる項目：ユニット。
+
+A GameCube save (.gci). You can change coins and lives.
+= ゲームキューブのセーブデータ（.gci）。変更できる項目：コインと残機。
+
+Game screen: coins and lives
+= ゲーム画面：コインと残機
+
 1-Ups
 = 1UP
 
@@ -80444,6 +80630,12 @@ inventory.rage in the folder of a save (GAMES-AUTOSAVE, GAMES-RAGE_<number>)
 Game screen: the artifacts you have found, with money and upgrade levels shown
 = ゲーム画面: 見つけたアーティファクト。お金とアップグレードのレベルは表示のみ
 
+A GameCube save (.gci). You can change coins.
+= ゲームキューブのセーブデータ（.gci）。変更できる項目：コイン。
+
+Game screen: every Pokémon in the boxes: level, nature, held item, moves, friendship, IVs and EVs
+= ゲーム画面: ボックスのすべてのポケモン: レベル、せいかく、もちもの、わざ、なかよし度、個体値、努力値
+
 Big Renewal Bean
 = Big Renewal Bean
 
@@ -80761,3 +80953,180 @@ systemData (title id 01007AD00013E000)
 
 wiiking2.sav (title id 01002DA013484000)
 = wiiking2.sav (title id 01002DA013484000)
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change money, essence, experience, and the quantity in each item slot.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：お金、アマハガネのエッセンス、経験値、各アイテム枠の個数。
+
+Game screen: money, essence, experience, and the quantity in each item slot
+= ゲーム画面：お金、アマハガネのエッセンス、経験値、各アイテム枠の個数
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change armor, cleared missions, and weapons.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：アーマー、クリアしたミッション、武器。
+
+Game screen: armor, cleared missions, and weapons in each slot
+= ゲーム画面：各スロットのアーマー、クリアしたミッション、武器
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change the level, experience, and weapons of every character, item levels, and what is unlocked.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：各キャラクターのレベル、経験値、武器、アイテムのレベル、解放済みの要素。
+
+Game screen: the level, experience and weapons of every character, item levels, and what is unlocked
+= ゲーム画面：各キャラクターのレベル、経験値、武器、アイテムのレベル、解放済みの要素
+
+Essence of Amahagane
+= アマハガネのエッセンス
+
+Yoshitsune's experience
+= 義経の経験値
+
+Benkei's experience
+= 弁慶の経験値
+
+Infantry armor
+= 陸戦兵のアーマー
+
+Pale Wing armor
+= ペイルウイングのアーマー
+
+Hardest
+= ハーデスト
+
+Slot 1: infantry missions
+= スロット 1: 陸戦兵のミッション
+
+Slot 1: Pale Wing missions
+= スロット 1: ペイルウイングのミッション
+
+Slot 2: infantry missions
+= スロット 2: 陸戦兵のミッション
+
+Slot 2: Pale Wing missions
+= スロット 2: ペイルウイングのミッション
+
+Slot 3: infantry missions
+= スロット 3: 陸戦兵のミッション
+
+Slot 3: Pale Wing missions
+= スロット 3: ペイルウイングのミッション
+
+Slot 4: infantry missions
+= スロット 4: 陸戦兵のミッション
+
+Slot 4: Pale Wing missions
+= スロット 4: ペイルウイングのミッション
+
+Slot 5: infantry missions
+= スロット 5: 陸戦兵のミッション
+
+Slot 5: Pale Wing missions
+= スロット 5: ペイルウイングのミッション
+
+Slot 5: weapons
+= スロット 5: 武器
+
+Slot 6: infantry missions
+= スロット 6: 陸戦兵のミッション
+
+Slot 6: Pale Wing missions
+= スロット 6: ペイルウイングのミッション
+
+Slot 6: weapons
+= スロット 6: 武器
+
+Slot 7: infantry missions
+= スロット 7: 陸戦兵のミッション
+
+Slot 7: Pale Wing missions
+= スロット 7: ペイルウイングのミッション
+
+Slot 7: weapons
+= スロット 7: 武器
+
+Slot 8: infantry missions
+= スロット 8: 陸戦兵のミッション
+
+Slot 8: Pale Wing missions
+= スロット 8: ペイルウイングのミッション
+
+Slot 8: weapons
+= スロット 8: 武器
+
+Lands
+= 領地
+
+Character gallery
+= キャラクターギャラリー
+
+Last music tracks
+= 最後の楽曲
+
+Weapon 5
+= 武器5
+
+Weapon 6
+= 武器6
+
+Champions
+= チャンピオン
+
+Champion 1: statistics
+= チャンピオン 1: 能力値
+
+Champion 1: skills
+= チャンピオン 1: スキル
+
+Champion 2: statistics
+= チャンピオン 2: 能力値
+
+Champion 2: skills
+= チャンピオン 2: スキル
+
+Champion 3: statistics
+= チャンピオン 3: 能力値
+
+Champion 3: skills
+= チャンピオン 3: スキル
+
+Champion 4: statistics
+= チャンピオン 4: 能力値
+
+Champion 4: skills
+= チャンピオン 4: スキル
+
+A saved game of the Amiga or Atari ST version. You can change the health, food, statistics, and skills of your champions.
+= AmigaまたはAtari ST版のセーブデータ。変更できる項目：チャンピオンの体力、食料、能力値、スキル。
+
+Game screen: health, food, statistics, and skills of the champions, from the Amiga and Atari ST versions
+= ゲーム画面：チャンピオンの体力、食料、能力値、スキル（Amiga版とAtari ST版）
+
+The save disk of the emulator, or the file copied off it
+= エミュレーターのセーブディスク、またはそこから取り出したファイル
+
+Priest
+= 僧侶
+
+Swing
+= スイング
+
+Thrust
+= 突き
+
+Club
+= こん棒
+
+Fight
+= 戦う
+
+Shoot
+= 射撃
+
+Identify
+= 鑑定
+
+Defend
+= 防御
+
+Anti-magic
+= 魔法防御
+
+Anti-fire
+= 炎防御

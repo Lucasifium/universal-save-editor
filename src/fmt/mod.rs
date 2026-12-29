@@ -492,6 +492,7 @@ pub mod classic_pc;
 pub mod console_saves;
 pub mod disc_games;
 pub mod console_layouts;
+pub mod gdat;
 pub mod crystar;
 pub mod diablo3;
 pub mod dune1;
@@ -779,6 +780,7 @@ pub mod zero_company;
 pub mod uprops;
 pub mod samson;
 pub mod samus_returns;
+pub mod dungeon_master;
 pub mod ffcc;
 pub mod ffta;
 pub mod ffta2;
@@ -1582,7 +1584,7 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
-    if let Some(l) = layouts::LAYOUTS.iter().chain(classic_pc::LAYOUTS).chain(dos_games::LAYOUTS).chain(disc_games::LAYOUTS).chain(small_dos::LAYOUTS).chain(console_layouts::LAYOUTS).chain(console_saves::LAYOUTS).chain(nintendo_saves::LAYOUTS).find(|l| l.looks(d)) {
+    if let Some(l) = layouts::LAYOUTS.iter().chain(classic_pc::LAYOUTS).chain(dos_games::LAYOUTS).chain(disc_games::LAYOUTS).chain(small_dos::LAYOUTS).chain(console_layouts::LAYOUTS).chain(console_saves::LAYOUTS).chain(nintendo_saves::LAYOUTS).chain(gdat::LAYOUTS).find(|l| l.looks(d)) {
         if let Ok(t) = l.parse(d) {
             return Some(t);
         }
@@ -2110,7 +2112,7 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
-    if let Some(t) = ffta::parse(d).or_else(|| mkds::parse(d)).or_else(|| ffcc::parse(d)).or_else(|| ffta2::parse(d)).or_else(|| uncharted2::parse(d)).or_else(|| angel_of_darkness::parse(d)).or_else(|| half_life_ps2::parse(d)) {
+    if let Some(t) = ffta::parse(d).or_else(|| mkds::parse(d)).or_else(|| ffcc::parse(d)).or_else(|| ffta2::parse(d)).or_else(|| uncharted2::parse(d)).or_else(|| dungeon_master::parse(d)).or_else(|| angel_of_darkness::parse(d)).or_else(|| half_life_ps2::parse(d)) {
         return Some(t);
     }
     if let Some(t) = samus_returns::parse(d) {
@@ -2150,6 +2152,9 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
         if let Ok(t) = pkm_nds::parse(d) {
             return Some(t);
         }
+    }
+    if let Some(t) = pokemon3::parse_storage(d) {
+        return Some(t);
     }
     if pokemon3::looks(d) {
         if let Ok(t) = pokemon3::parse(d) {

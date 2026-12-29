@@ -63960,11 +63960,11 @@ An emulator's Controller Pak file (.mpk) of the Nintendo 64 game. Current level,
 A GameCube .gci or PlayStation 2 save. Current mission, the high score and medal of every mission, and the gold and platinum rewards of each save slot.
 = Una partida de GameCube (.gci) o PlayStation 2. Misión actual, la mejor puntuación y la medalla de cada misión, y las recompensas de oro y platino de cada ranura.
 
-A PlayStation save (memory card, .mcs, .psx or .psv) of either disc. Health, the inventory and all 64 item box slots with item and quantity.
-= Una partida de PlayStation (tarjeta de memoria, .mcs, .psx o .psv) de cualquiera de los dos discos. Salud, el inventario y los 64 huecos del baúl con objeto y cantidad.
+A PlayStation save (memory card, .mcs, .psx or .psv) of either disc, or a GameCube save (.gci). Health, the inventory and all 64 item box slots with item and quantity.
+= Una partida de PlayStation (tarjeta de memoria, .mcs, .psx o .psv) de cualquiera de los dos discos, o una partida de GameCube (.gci). Salud, el inventario y los 64 huecos del baúl con objeto y cantidad.
 
-A PlayStation save (memory card, .mcs, .psx or .psv). Health, and the inventory and 64 item box slots of Jill and Carlos with item and quantity.
-= Una partida de PlayStation (tarjeta de memoria, .mcs, .psx o .psv). Salud, y el inventario y los 64 huecos del baúl de Jill y de Carlos con objeto y cantidad.
+A PlayStation save (memory card, .mcs, .psx or .psv), or a GameCube save (.gci). Health, and the inventory and 64 item box slots of Jill and Carlos with item and quantity.
+= Una partida de PlayStation (tarjeta de memoria, .mcs, .psx o .psv), o una partida de GameCube (.gci). Salud, y el inventario y los 64 huecos del baúl de Jill y de Carlos con objeto y cantidad.
 
 Close the emulator first. A quantity of 255 never runs out.
 = Cierra primero el emulador. Una cantidad de 255 no se agota nunca.
@@ -80009,6 +80009,192 @@ Demolition Shot option
 Stage select
 = Selección de fase
 
+A GameCube save (.gci). You can change money and the level, HP and stats of all six characters.
+= Una partida de GameCube (.gci). Se puede cambiar: dinero, nivel, PV y atributos de los seis personajes.
+
+Game screen: money and the level, HP and stats of all six characters
+= Pantalla del juego: dinero, nivel, PV y atributos de los seis personajes
+
+Deck class
+= Clase de mazo
+
+A GameCube save (.gci). You can change the party's TP and the experience of every character.
+= Una partida de GameCube (.gci). Se puede cambiar: TP del grupo, experiencia de cada personaje.
+
+Game screen: the party's TP and the experience of every character
+= Pantalla del juego: TP del grupo, experiencia de cada personaje
+
+A GameCube save (.gci). You can change money, Happy Points, and battery.
+= Una partida de GameCube (.gci). Se puede cambiar: dinero, Happy Points, batería (carga).
+
+Game screen: money, Happy Points, and battery
+= Pantalla del juego: dinero, Happy Points, batería (carga)
+
+Happy Points
+= Happy Points
+
+Max battery
+= Batería máx.
+
+A GameCube save (.gci). You can change SB Points and reputation.
+= Una partida de GameCube (.gci). Se puede cambiar: SB Points, reputación.
+
+Game screen: SB Points and reputation
+= Pantalla del juego: SB Points, reputación
+
+SB Points
+= SB Points
+
+A GameCube save (.gci). You can change skill points.
+= Una partida de GameCube (.gci). Se puede cambiar: puntos de habilidad.
+
+A GameCube save (.gci). You can change studs and the minikits of every chapter.
+= Una partida de GameCube (.gci). Se puede cambiar: studs, minikits de cada capítulo.
+
+Game screen: studs and the minikits of every chapter
+= Pantalla del juego: studs, minikits de cada capítulo
+
+Slot 1: Episode I
+= Ranura 1: Episodio I
+
+Slot 1: Episode II
+= Ranura 1: Episodio II
+
+Slot 1: Episode III
+= Ranura 1: Episodio III
+
+Slot 2: Episode I
+= Ranura 2: Episodio I
+
+Slot 2: Episode II
+= Ranura 2: Episodio II
+
+Slot 2: Episode III
+= Ranura 2: Episodio III
+
+Slot 3: Episode I
+= Ranura 3: Episodio I
+
+Slot 3: Episode II
+= Ranura 3: Episodio II
+
+Slot 3: Episode III
+= Ranura 3: Episodio III
+
+A GameCube save (.gci). You can change studs, finished chapters, minikits, gold bricks, and red bricks.
+= Una partida de GameCube (.gci). Se puede cambiar: studs, capítulos terminados, minikits, bloques dorados, bloques rojos.
+
+Game screen: studs, finished chapters, minikits, gold bricks, and red bricks
+= Pantalla del juego: studs, capítulos terminados, minikits, bloques dorados, bloques rojos
+
+Episode IV
+= Episodio IV
+
+Story unlocked
+= Historia desbloqueada
+
+Story done
+= Historia terminada
+
+Free play unlocked
+= Juego libre desbloqueado
+
+Free play done
+= Juego libre terminado
+
+Gold brick
+= Bloque dorado
+
+Episode V
+= Episodio V
+
+Episode VI
+= Episodio VI
+
+A GameCube save (.gci). You can change how many of each card you own.
+= Una partida de GameCube (.gci). Se puede cambiar: cantidad de cada carta.
+
+Game screen: how many of each card you own
+= Pantalla del juego: cantidad de cada carta
+
+A GameCube save (.gci). You can change the skill in each element and how many of each card you own.
+= Una partida de GameCube (.gci). Se puede cambiar: habilidad de cada elemento, cantidad de cada carta.
+
+Game screen: the skill in each element and how many of each card you own
+= Pantalla del juego: habilidad de cada elemento, cantidad de cada carta
+
+A GameCube save (.gci). You can change money.
+= Una partida de GameCube (.gci). Se puede cambiar: dinero.
+
+A GameCube save (.gci). You can change points, continues, and suits.
+= Una partida de GameCube (.gci). Se puede cambiar: puntos, continuaciones, trajes.
+
+Game screen: points, continues, and suits
+= Pantalla del juego: puntos, continuaciones, trajes
+
+Slot 1: suits
+= Ranura 1: trajes
+
+Slot 2: suits
+= Ranura 2: trajes
+
+Slot 3: suits
+= Ranura 3: trajes
+
+Slot 4: suits
+= Ranura 4: trajes
+
+Slot 5: suits
+= Ranura 5: trajes
+
+A GameCube save (.gci). You can change Manliness points and SpongeBob's and Patrick's upgrades.
+= Una partida de GameCube (.gci). Se puede cambiar: puntos de hombría, mejoras de Bob Esponja y Patricio.
+
+Game screen: Manliness points and SpongeBob's and Patrick's upgrades
+= Pantalla del juego: puntos de hombría, mejoras de Bob Esponja y Patricio
+
+Manliness points
+= Puntos de hombría
+
+SpongeBob
+= Bob Esponja
+
+Upgrade 1
+= Mejora 1
+
+Upgrade 2
+= Mejora 2
+
+Upgrade 3
+= Mejora 3
+
+Upgrade 4
+= Mejora 4
+
+Patrick
+= Patricio
+
+A GameCube save (.gci). You can change the experience, super moves and upgrades of both heroes.
+= Una partida de GameCube (.gci). Se puede cambiar: experiencia, superataques y mejoras de ambos héroes.
+
+Game screen: the experience, super moves and upgrades of both heroes
+= Pantalla del juego: experiencia, superataques y mejoras de ambos héroes
+
+Upgrade 5
+= Mejora 5
+
+shared_card_1.mcd, <save>.mcs (one save per card slot), <game>.gci
+= shared_card_1.mcd, <save>.mcs (una partida por ranura de tarjeta), <game>.gci
+
+A GameCube save (.gci). You can change units.
+= Una partida de GameCube (.gci). Se puede cambiar: unidades.
+
+A GameCube save (.gci). You can change coins and lives.
+= Una partida de GameCube (.gci). Se puede cambiar: monedas y vidas.
+
+Game screen: coins and lives
+= Pantalla del juego: monedas y vidas
+
 1-Ups
 = 1-Ups
 
@@ -80441,6 +80627,12 @@ inventory.rage in the folder of a save (GAMES-AUTOSAVE, GAMES-RAGE_<number>)
 Game screen: the artifacts you have found, with money and upgrade levels shown
 = Pantalla del juego: los artefactos encontrados; se muestran el dinero y los niveles de mejora
 
+A GameCube save (.gci). You can change coins.
+= Una partida de GameCube (.gci). Se puede cambiar: monedas.
+
+Game screen: every Pokémon in the boxes: level, nature, held item, moves, friendship, IVs and EVs
+= Pantalla del juego: todos los Pokémon de las cajas: nivel, naturaleza, objeto equipado, movimientos, amistad, IV y EV
+
 Big Renewal Bean
 = Big Renewal Bean
 
@@ -80758,3 +80950,180 @@ systemData (title id 01007AD00013E000)
 
 wiiking2.sav (title id 01002DA013484000)
 = wiiking2.sav (id de título 01002DA013484000)
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change money, essence, experience, and the quantity in each item slot.
+= Una partida de PlayStation 2, en una tarjeta de memoria o exportada como un solo archivo. Se puede cambiar: dinero, esencia, experiencia, cantidad en cada casilla de objetos.
+
+Game screen: money, essence, experience, and the quantity in each item slot
+= Pantalla del juego: dinero, esencia, experiencia, cantidad en cada casilla de objetos
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change armor, cleared missions, and weapons.
+= Una partida de PlayStation 2, en una tarjeta de memoria o exportada como un solo archivo. Se puede cambiar: armadura, misiones completadas, armas.
+
+Game screen: armor, cleared missions, and weapons in each slot
+= Pantalla del juego: armadura, misiones completadas y armas de cada ranura
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change the level, experience, and weapons of every character, item levels, and what is unlocked.
+= Una partida de PlayStation 2, en una tarjeta de memoria o exportada como un solo archivo. Se puede cambiar: nivel, experiencia y armas de cada personaje, niveles de los objetos, contenido desbloqueado.
+
+Game screen: the level, experience and weapons of every character, item levels, and what is unlocked
+= Pantalla del juego: nivel, experiencia y armas de cada personaje, niveles de los objetos, contenido desbloqueado
+
+Essence of Amahagane
+= Esencia de Amahagane
+
+Yoshitsune's experience
+= Experiencia de Yoshitsune
+
+Benkei's experience
+= Experiencia de Benkei
+
+Infantry armor
+= Armadura de la infantería
+
+Pale Wing armor
+= Armadura de Pale Wing
+
+Hardest
+= Muy difícil
+
+Slot 1: infantry missions
+= Ranura 1: misiones de infantería
+
+Slot 1: Pale Wing missions
+= Ranura 1: misiones de Pale Wing
+
+Slot 2: infantry missions
+= Ranura 2: misiones de infantería
+
+Slot 2: Pale Wing missions
+= Ranura 2: misiones de Pale Wing
+
+Slot 3: infantry missions
+= Ranura 3: misiones de infantería
+
+Slot 3: Pale Wing missions
+= Ranura 3: misiones de Pale Wing
+
+Slot 4: infantry missions
+= Ranura 4: misiones de infantería
+
+Slot 4: Pale Wing missions
+= Ranura 4: misiones de Pale Wing
+
+Slot 5: infantry missions
+= Ranura 5: misiones de infantería
+
+Slot 5: Pale Wing missions
+= Ranura 5: misiones de Pale Wing
+
+Slot 5: weapons
+= Ranura 5: armas
+
+Slot 6: infantry missions
+= Ranura 6: misiones de infantería
+
+Slot 6: Pale Wing missions
+= Ranura 6: misiones de Pale Wing
+
+Slot 6: weapons
+= Ranura 6: armas
+
+Slot 7: infantry missions
+= Ranura 7: misiones de infantería
+
+Slot 7: Pale Wing missions
+= Ranura 7: misiones de Pale Wing
+
+Slot 7: weapons
+= Ranura 7: armas
+
+Slot 8: infantry missions
+= Ranura 8: misiones de infantería
+
+Slot 8: Pale Wing missions
+= Ranura 8: misiones de Pale Wing
+
+Slot 8: weapons
+= Ranura 8: armas
+
+Lands
+= Territorios
+
+Character gallery
+= Galería de personajes
+
+Last music tracks
+= Últimas pistas de música
+
+Weapon 5
+= Arma 5
+
+Weapon 6
+= Arma 6
+
+Champions
+= Campeones
+
+Champion 1: statistics
+= Campeón 1: atributos
+
+Champion 1: skills
+= Campeón 1: habilidades
+
+Champion 2: statistics
+= Campeón 2: atributos
+
+Champion 2: skills
+= Campeón 2: habilidades
+
+Champion 3: statistics
+= Campeón 3: atributos
+
+Champion 3: skills
+= Campeón 3: habilidades
+
+Champion 4: statistics
+= Campeón 4: atributos
+
+Champion 4: skills
+= Campeón 4: habilidades
+
+A saved game of the Amiga or Atari ST version. You can change the health, food, statistics, and skills of your champions.
+= Una partida de la versión de Amiga o Atari ST. Se puede cambiar: salud, comida, atributos y habilidades de los campeones.
+
+Game screen: health, food, statistics, and skills of the champions, from the Amiga and Atari ST versions
+= Pantalla del juego: salud, comida, atributos y habilidades de los campeones, en las versiones de Amiga y Atari ST
+
+The save disk of the emulator, or the file copied off it
+= El disco de guardado del emulador o el archivo copiado de él
+
+Priest
+= Sacerdote
+
+Swing
+= Blandir
+
+Thrust
+= Estocada
+
+Club
+= Garrote
+
+Fight
+= Luchar
+
+Shoot
+= Disparar
+
+Identify
+= Identificar
+
+Defend
+= Defender
+
+Anti-magic
+= Antimagia
+
+Anti-fire
+= Antifuego

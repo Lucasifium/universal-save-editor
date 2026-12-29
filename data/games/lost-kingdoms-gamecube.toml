@@ -1,0 +1,12 @@
+name = "Lost Kingdoms (GameCube)"
+tab = "Cards"
+accent = [120, 80, 160]
+kind = "Lost Kingdoms (GameCube) save"
+markers = ["/Cards/Skeleton"]
+subtitle = "A GameCube save (.gci). You can change how many of each card you own."
+
+[[tables]]
+title = "Cards"
+path = "/Cards"
+name = []
+cols = [["Count", ""]]

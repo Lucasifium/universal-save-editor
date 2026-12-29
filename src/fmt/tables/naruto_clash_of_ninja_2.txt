@@ -1,0 +1,6 @@
+!kind|Naruto: Clash of Ninja 2 save
+!size|4040
+!big
+!text|0|GNU
+!sum|u32|u8|40|403c|403c
+General>Money|2f80|u32|0..999999

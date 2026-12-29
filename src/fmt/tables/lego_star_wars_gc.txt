@@ -1,0 +1,28 @@
+!kind|LEGO Star Wars: The Video Game (GameCube) save
+!size|6040
+!big
+!slots|1c04|3|680
+!any|10|218
+!le|c|u32|99999999
+!sum|u32|u32|10|220|220
+!whole
+!text|0|GL5
+!sum|u32|u8|680|5a98|5a98|deae90f7
+Studs|218|u32|0..99999999|c
+Minikits>Episode I>Chapter 1|124|u8|0..10
+Minikits>Episode I>Chapter 2|12c|u8|0..10
+Minikits>Episode I>Chapter 3|134|u8|0..10
+Minikits>Episode I>Chapter 4|13c|u8|0..10
+Minikits>Episode I>Chapter 5|144|u8|0..10
+Minikits>Episode I>Chapter 6|14c|u8|0..10
+Minikits>Episode II>Chapter 1|15c|u8|0..10
+Minikits>Episode II>Chapter 2|164|u8|0..10
+Minikits>Episode II>Chapter 3|16c|u8|0..10
+Minikits>Episode II>Chapter 4|174|u8|0..10
+Minikits>Episode II>Chapter 5|17c|u8|0..10
+Minikits>Episode III>Chapter 1|18c|u8|0..10
+Minikits>Episode III>Chapter 2|194|u8|0..10
+Minikits>Episode III>Chapter 3|19c|u8|0..10
+Minikits>Episode III>Chapter 4|1a4|u8|0..10
+Minikits>Episode III>Chapter 5|1ac|u8|0..10
+Minikits>Episode III>Chapter 6|1b4|u8|0..10

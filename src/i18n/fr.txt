@@ -63962,11 +63962,11 @@ An emulator's Controller Pak file (.mpk) of the Nintendo 64 game. Current level,
 A GameCube .gci or PlayStation 2 save. Current mission, the high score and medal of every mission, and the gold and platinum rewards of each save slot.
 = Une sauvegarde GameCube (.gci) ou PlayStation 2. Mission en cours, meilleur score et médaille de chaque mission, et récompenses d'or et de platine de chaque emplacement.
 
-A PlayStation save (memory card, .mcs, .psx or .psv) of either disc. Health, the inventory and all 64 item box slots with item and quantity.
-= Une sauvegarde PlayStation (carte mémoire, .mcs, .psx ou .psv) de l'un des deux disques. Santé, inventaire et les 64 emplacements du coffre, avec objet et quantité.
+A PlayStation save (memory card, .mcs, .psx or .psv) of either disc, or a GameCube save (.gci). Health, the inventory and all 64 item box slots with item and quantity.
+= Une sauvegarde PlayStation (carte mémoire, .mcs, .psx ou .psv) de l'un des deux disques, ou une sauvegarde GameCube (.gci). Santé, inventaire et les 64 emplacements du coffre, avec objet et quantité.
 
-A PlayStation save (memory card, .mcs, .psx or .psv). Health, and the inventory and 64 item box slots of Jill and Carlos with item and quantity.
-= Une sauvegarde PlayStation (carte mémoire, .mcs, .psx ou .psv). Santé, inventaire et 64 emplacements de coffre de Jill et de Carlos, avec objet et quantité.
+A PlayStation save (memory card, .mcs, .psx or .psv), or a GameCube save (.gci). Health, and the inventory and 64 item box slots of Jill and Carlos with item and quantity.
+= Une sauvegarde PlayStation (carte mémoire, .mcs, .psx ou .psv), ou une sauvegarde GameCube (.gci). Santé, inventaire et 64 emplacements de coffre de Jill et de Carlos, avec objet et quantité.
 
 Close the emulator first. A quantity of 255 never runs out.
 = Fermez d'abord l'émulateur. Une quantité de 255 ne s'épuise jamais.
@@ -80008,6 +80008,192 @@ Demolition Shot option
 Stage select
 = Choix du niveau
 
+A GameCube save (.gci). You can change money and the level, HP and stats of all six characters.
+= Une sauvegarde GameCube (.gci). Modifiable : argent, niveau, PV et caractéristiques des six personnages.
+
+Game screen: money and the level, HP and stats of all six characters
+= Écran de jeu : argent, niveau, PV et caractéristiques des six personnages
+
+Deck class
+= Classe du deck
+
+A GameCube save (.gci). You can change the party's TP and the experience of every character.
+= Une sauvegarde GameCube (.gci). Modifiable : TP de l'équipe, expérience de chaque personnage.
+
+Game screen: the party's TP and the experience of every character
+= Écran de jeu : TP de l'équipe, expérience de chaque personnage
+
+A GameCube save (.gci). You can change money, Happy Points, and battery.
+= Une sauvegarde GameCube (.gci). Modifiable : argent, Happy Points, batterie.
+
+Game screen: money, Happy Points, and battery
+= Écran de jeu : argent, Happy Points, batterie
+
+Happy Points
+= Happy Points
+
+Max battery
+= Batterie max.
+
+A GameCube save (.gci). You can change SB Points and reputation.
+= Une sauvegarde GameCube (.gci). Modifiable : SB Points, réputation.
+
+Game screen: SB Points and reputation
+= Écran de jeu : SB Points, réputation
+
+SB Points
+= SB Points
+
+A GameCube save (.gci). You can change skill points.
+= Une sauvegarde GameCube (.gci). Modifiable : points de compétence.
+
+A GameCube save (.gci). You can change studs and the minikits of every chapter.
+= Une sauvegarde GameCube (.gci). Modifiable : studs, minikits de chaque chapitre.
+
+Game screen: studs and the minikits of every chapter
+= Écran de jeu : studs, minikits de chaque chapitre
+
+Slot 1: Episode I
+= Emplacement 1 : Épisode I
+
+Slot 1: Episode II
+= Emplacement 1 : Épisode II
+
+Slot 1: Episode III
+= Emplacement 1 : Épisode III
+
+Slot 2: Episode I
+= Emplacement 2 : Épisode I
+
+Slot 2: Episode II
+= Emplacement 2 : Épisode II
+
+Slot 2: Episode III
+= Emplacement 2 : Épisode III
+
+Slot 3: Episode I
+= Emplacement 3 : Épisode I
+
+Slot 3: Episode II
+= Emplacement 3 : Épisode II
+
+Slot 3: Episode III
+= Emplacement 3 : Épisode III
+
+A GameCube save (.gci). You can change studs, finished chapters, minikits, gold bricks, and red bricks.
+= Une sauvegarde GameCube (.gci). Modifiable : studs, chapitres terminés, minikits, briques dorées, briques rouges.
+
+Game screen: studs, finished chapters, minikits, gold bricks, and red bricks
+= Écran de jeu : studs, chapitres terminés, minikits, briques dorées, briques rouges
+
+Episode IV
+= Épisode IV
+
+Story unlocked
+= Histoire débloquée
+
+Story done
+= Histoire terminée
+
+Free play unlocked
+= Jeu libre débloqué
+
+Free play done
+= Jeu libre terminé
+
+Gold brick
+= Brique dorée
+
+Episode V
+= Épisode V
+
+Episode VI
+= Épisode VI
+
+A GameCube save (.gci). You can change how many of each card you own.
+= Une sauvegarde GameCube (.gci). Modifiable : nombre d'exemplaires de chaque carte.
+
+Game screen: how many of each card you own
+= Écran de jeu : nombre d'exemplaires de chaque carte
+
+A GameCube save (.gci). You can change the skill in each element and how many of each card you own.
+= Une sauvegarde GameCube (.gci). Modifiable : compétence dans chaque élément, nombre d'exemplaires de chaque carte.
+
+Game screen: the skill in each element and how many of each card you own
+= Écran de jeu : compétence dans chaque élément, nombre d'exemplaires de chaque carte
+
+A GameCube save (.gci). You can change money.
+= Une sauvegarde GameCube (.gci). Modifiable : argent.
+
+A GameCube save (.gci). You can change points, continues, and suits.
+= Une sauvegarde GameCube (.gci). Modifiable : points, continuations, combinaisons.
+
+Game screen: points, continues, and suits
+= Écran de jeu : points, continuations, combinaisons
+
+Slot 1: suits
+= Emplacement 1 : combinaisons
+
+Slot 2: suits
+= Emplacement 2 : combinaisons
+
+Slot 3: suits
+= Emplacement 3 : combinaisons
+
+Slot 4: suits
+= Emplacement 4 : combinaisons
+
+Slot 5: suits
+= Emplacement 5 : combinaisons
+
+A GameCube save (.gci). You can change Manliness points and SpongeBob's and Patrick's upgrades.
+= Une sauvegarde GameCube (.gci). Modifiable : points de virilité, améliorations de Bob l'éponge et Patrick.
+
+Game screen: Manliness points and SpongeBob's and Patrick's upgrades
+= Écran de jeu : points de virilité, améliorations de Bob l'éponge et Patrick
+
+Manliness points
+= Points de virilité
+
+SpongeBob
+= Bob l'éponge
+
+Upgrade 1
+= Amélioration 1
+
+Upgrade 2
+= Amélioration 2
+
+Upgrade 3
+= Amélioration 3
+
+Upgrade 4
+= Amélioration 4
+
+Patrick
+= Patrick
+
+A GameCube save (.gci). You can change the experience, super moves and upgrades of both heroes.
+= Une sauvegarde GameCube (.gci). Modifiable : expérience, super attaques et améliorations des deux héros.
+
+Game screen: the experience, super moves and upgrades of both heroes
+= Écran de jeu : expérience, super attaques et améliorations des deux héros
+
+Upgrade 5
+= Amélioration 5
+
+shared_card_1.mcd, <save>.mcs (one save per card slot), <game>.gci
+= shared_card_1.mcd, <save>.mcs (une sauvegarde par emplacement de carte), <game>.gci
+
+A GameCube save (.gci). You can change units.
+= Une sauvegarde GameCube (.gci). Modifiable : unités.
+
+A GameCube save (.gci). You can change coins and lives.
+= Une sauvegarde GameCube (.gci). Modifiable : pièces et vies.
+
+Game screen: coins and lives
+= Écran de jeu : pièces et vies
+
 1-Ups
 = 1-Ups
 
@@ -80440,6 +80626,12 @@ inventory.rage in the folder of a save (GAMES-AUTOSAVE, GAMES-RAGE_<number>)
 Game screen: the artifacts you have found, with money and upgrade levels shown
 = Écran de jeu : les artefacts trouvés ; l'argent et les niveaux d'amélioration sont affichés
 
+A GameCube save (.gci). You can change coins.
+= Une sauvegarde GameCube (.gci). Modifiable : pièces.
+
+Game screen: every Pokémon in the boxes: level, nature, held item, moves, friendship, IVs and EVs
+= Écran de jeu : chaque Pokémon des boîtes : niveau, nature, objet tenu, capacités, bonheur, IV et EV
+
 Big Renewal Bean
 = Big Renewal Bean
 
@@ -80757,3 +80949,180 @@ systemData (title id 01007AD00013E000)
 
 wiiking2.sav (title id 01002DA013484000)
 = wiiking2.sav (title id 01002DA013484000)
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change money, essence, experience, and the quantity in each item slot.
+= Une sauvegarde PlayStation 2, sur une carte mémoire ou exportée dans un seul fichier. Modifiable : argent, essence, expérience, quantité dans chaque case d'objet.
+
+Game screen: money, essence, experience, and the quantity in each item slot
+= Écran de jeu : argent, essence, expérience, quantité dans chaque case d'objet
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change armor, cleared missions, and weapons.
+= Une sauvegarde PlayStation 2, sur une carte mémoire ou exportée dans un seul fichier. Modifiable : armure, missions terminées, armes.
+
+Game screen: armor, cleared missions, and weapons in each slot
+= Écran de jeu : armure, missions terminées et armes de chaque emplacement
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change the level, experience, and weapons of every character, item levels, and what is unlocked.
+= Une sauvegarde PlayStation 2, sur une carte mémoire ou exportée dans un seul fichier. Modifiable : niveau, expérience et armes de chaque personnage, niveaux des objets, contenu débloqué.
+
+Game screen: the level, experience and weapons of every character, item levels, and what is unlocked
+= Écran de jeu : niveau, expérience et armes de chaque personnage, niveaux des objets, contenu débloqué
+
+Essence of Amahagane
+= Essence d'Amahagane
+
+Yoshitsune's experience
+= Expérience de Yoshitsune
+
+Benkei's experience
+= Expérience de Benkei
+
+Infantry armor
+= Armure de l'infanterie
+
+Pale Wing armor
+= Armure de Pale Wing
+
+Hardest
+= Très difficile
+
+Slot 1: infantry missions
+= Emplacement 1 : missions de l'infanterie
+
+Slot 1: Pale Wing missions
+= Emplacement 1 : missions de Pale Wing
+
+Slot 2: infantry missions
+= Emplacement 2 : missions de l'infanterie
+
+Slot 2: Pale Wing missions
+= Emplacement 2 : missions de Pale Wing
+
+Slot 3: infantry missions
+= Emplacement 3 : missions de l'infanterie
+
+Slot 3: Pale Wing missions
+= Emplacement 3 : missions de Pale Wing
+
+Slot 4: infantry missions
+= Emplacement 4 : missions de l'infanterie
+
+Slot 4: Pale Wing missions
+= Emplacement 4 : missions de Pale Wing
+
+Slot 5: infantry missions
+= Emplacement 5 : missions de l'infanterie
+
+Slot 5: Pale Wing missions
+= Emplacement 5 : missions de Pale Wing
+
+Slot 5: weapons
+= Emplacement 5 : armes
+
+Slot 6: infantry missions
+= Emplacement 6 : missions de l'infanterie
+
+Slot 6: Pale Wing missions
+= Emplacement 6 : missions de Pale Wing
+
+Slot 6: weapons
+= Emplacement 6 : armes
+
+Slot 7: infantry missions
+= Emplacement 7 : missions de l'infanterie
+
+Slot 7: Pale Wing missions
+= Emplacement 7 : missions de Pale Wing
+
+Slot 7: weapons
+= Emplacement 7 : armes
+
+Slot 8: infantry missions
+= Emplacement 8 : missions de l'infanterie
+
+Slot 8: Pale Wing missions
+= Emplacement 8 : missions de Pale Wing
+
+Slot 8: weapons
+= Emplacement 8 : armes
+
+Lands
+= Territoires
+
+Character gallery
+= Galerie des personnages
+
+Last music tracks
+= Dernières musiques
+
+Weapon 5
+= Arme 5
+
+Weapon 6
+= Arme 6
+
+Champions
+= Champions
+
+Champion 1: statistics
+= Champion 1 : caractéristiques
+
+Champion 1: skills
+= Champion 1 : compétences
+
+Champion 2: statistics
+= Champion 2 : caractéristiques
+
+Champion 2: skills
+= Champion 2 : compétences
+
+Champion 3: statistics
+= Champion 3 : caractéristiques
+
+Champion 3: skills
+= Champion 3 : compétences
+
+Champion 4: statistics
+= Champion 4 : caractéristiques
+
+Champion 4: skills
+= Champion 4 : compétences
+
+A saved game of the Amiga or Atari ST version. You can change the health, food, statistics, and skills of your champions.
+= Une sauvegarde de la version Amiga ou Atari ST. Modifiable : santé, nourriture, caractéristiques et compétences des champions.
+
+Game screen: health, food, statistics, and skills of the champions, from the Amiga and Atari ST versions
+= Écran de jeu : santé, nourriture, caractéristiques et compétences des champions, versions Amiga et Atari ST
+
+The save disk of the emulator, or the file copied off it
+= La disquette de sauvegarde de l'émulateur ou le fichier copié depuis celle-ci
+
+Priest
+= Prêtre
+
+Swing
+= Balayage
+
+Thrust
+= Estoc
+
+Club
+= Massue
+
+Fight
+= Combattre
+
+Shoot
+= Tirer
+
+Identify
+= Identifier
+
+Defend
+= Défendre
+
+Anti-magic
+= Antimagie
+
+Anti-fire
+= Antifeu
