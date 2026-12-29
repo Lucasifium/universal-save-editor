@@ -76899,6 +76899,66 @@ Game screen: money and items
 Game screen: toilet paper and premium coins
 = Écran de jeu : papier toilette et pièces premium
 
+Game screen: the player's name, the campaign difficulty, and the best score and number of plays of every mission
+= Écran de jeu : le nom du joueur, la difficulté de la campagne, ainsi que le meilleur score et le nombre de parties de chaque mission
+
+Game screen: money, the driver's name, and the scores of every event
+= Écran de jeu : argent, nom du pilote et scores de chaque épreuve
+
+Game screen: gold, and the experience, health and attributes of the hero and every companion
+= Écran de jeu : or, ainsi que l'expérience, la santé et les attributs du héros et de chaque compagnon
+
+Game screen: money, items, and every character's health and magic
+= Écran de jeu : argent, objets, ainsi que la santé et la magie de chaque personnage
+
+The player file in Documents\\Battlestations-Pacific\\save. IJN missions are the Japanese campaign, USN missions the American one. Close the game first.
+= Le fichier player dans Documents\\Battlestations-Pacific\\save. Les missions IJN sont la campagne japonaise, les missions USN la campagne américaine. Fermez d'abord le jeu.
+
+0000000N.prfl in Documents\\My Games\\Clutch\\profiles. Close the game first.
+= 0000000N.prfl dans Documents\\My Games\\Clutch\\profiles. Fermez d'abord le jeu.
+
+slot0_<number> in Steam\\userdata\\<account>\\325600\\remote. Close the game first.
+= slot0_<number> dans Steam\\userdata\\<account>\\325600\\remote. Fermez d'abord le jeu.
+
+saveNN.pak in the game's save folder. The money and items of the party you are playing, and everyone's health and magic. Close the game first.
+= saveNN.pak dans le dossier de sauvegarde du jeu. L'argent et les objets du groupe que vous jouez, ainsi que la santé et la magie de tous. Fermez d'abord le jeu.
+
+Judgment
+= Jugement
+
+Other parties
+= Autres groupes
+
+party {0}
+= groupe {0}
+
+Facility materials
+= Matériaux d'installation
+
+Weapon materials
+= Matériaux d'arme
+
+Weapon compatibility
+= Compatibilité des armes
+
+Dive
+= Plongeon
+
+Shadow Sprint
+= Course de l'ombre
+
+save.dat in Documents\\TecmoKoei\\Dynasty Warriors 8\\Savedata. Close the game first.
+= save.dat dans Documents\\TecmoKoei\\Dynasty Warriors 8\\Savedata. Fermez d'abord le jeu.
+
+Close the emulator first. Health is in eighths of a heart, so 24 is three hearts. Only the first file is shown. The save is kept twice in the file; both copies and the file's check are written.
+= Fermez d'abord l'émulateur. La santé se compte en huitièmes de cœur, donc 24 font trois cœurs. Seul le premier fichier est affiché. La sauvegarde figure deux fois dans le fichier ; les deux copies et la somme de contrôle du fichier sont écrites.
+
+An emulator's 8 KiB .sav save. The first file: hearts, magic, rupees, bombs and arrows, the sword, shield, tunic and the items.
+= Une sauvegarde .sav de 8 Kio d'un émulateur. Le premier fichier : cœurs, magie, rubis, bombes et flèches, l'épée, le bouclier, la tunique et les objets.
+
+Game screen: hearts, magic, rupees, bombs, arrows and items of the first file
+= Écran de jeu : cœurs, magie, rubis, bombes, flèches et objets du premier fichier
+
 Ankhs
 = Ankhs
 
@@ -76982,6 +77042,194 @@ Game screen: the money and loan of every company
 
 Game screen: the resources of every player, and the experience, skills and armies of every hero
 = Écran de jeu : les ressources de chaque joueur, ainsi que l'expérience, les compétences et les armées de chaque héros
+
+Game screen: health and energy
+= Écran de jeu : santé et énergie
+
+Health and ammo of a saved game. The save numbers its kinds of ammo and does not name them. Close the game first.
+= Santé et munitions d'une partie sauvegardée. La sauvegarde numérote les types de munitions sans les nommer. Fermez d'abord le jeu.
+
+Health, armor and ammo of a saved game. The save numbers its kinds of ammo and does not name them. Close the game first.
+= Santé, armure et munitions d'une partie sauvegardée. La sauvegarde numérote les types de munitions sans les nommer. Fermez d'abord le jeu.
+
+Health and ammo of a saved game. Close the game first.
+= Santé et munitions d'une partie sauvegardée. Fermez d'abord le jeu.
+
+Health, armor and ammo of a saved game. Close the game first.
+= Santé, armure et munitions d'une partie sauvegardée. Fermez d'abord le jeu.
+
+Health and energy of a saved game. Close the game first.
+= Santé et énergie d'une partie sauvegardée. Fermez d'abord le jeu.
+
+Ammo type 1
+= Munitions type 1
+
+Ammo type 7
+= Munitions type 7
+
+Ammo type 8
+= Munitions type 8
+
+Ammo type 9
+= Munitions type 9
+
+Ammo type 10
+= Munitions type 10
+
+Ammo type 11
+= Munitions type 11
+
+Ammo type 12
+= Munitions type 12
+
+Ammo type 13
+= Munitions type 13
+
+Ammo type 14
+= Munitions type 14
+
+Ammo type 15
+= Munitions type 15
+
+Ammo type 16
+= Munitions type 16
+
+Ammo type 17
+= Munitions type 17
+
+Ammo type 18
+= Munitions type 18
+
+Ammo type 19
+= Munitions type 19
+
+Ammo type 20
+= Munitions type 20
+
+Laser cannon
+= Canon laser
+
+Bullgut
+= Bullgut
+
+Juggernaut
+= Juggernaut
+
+Shredder
+= Shredder
+
+Energy grenades
+= Grenades à énergie
+
+Kato grenades
+= Grenades Kato
+
+MAC-10
+= MAC-10
+
+TOW launcher
+= Lance-missiles TOW
+
+HK MP5SD with silencer
+= HK MP5SD avec silencieux
+
+Karabiner 98k with scope
+= Karabiner 98k avec lunette
+
+M4 with scope
+= M4 avec lunette
+
+Shotgun shells (8-round gun)
+= Cartouches de fusil à pompe (arme à 8 coups)
+
+Shotgun shells (10-round gun)
+= Cartouches de fusil à pompe (arme à 10 coups)
+
+Shotgun shells (20-round gun)
+= Cartouches de fusil à pompe (arme à 20 coups)
+
+KQ6SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= KQ6SG.000 et suivants dans le dossier du jeu. Score et objets portés. Fermez d'abord le jeu.
+
+LB2SG.000 and up in the game's folder. Items carried. Close the game first.
+= LB2SG.000 et suivants dans le dossier du jeu. Objets portés. Fermez d'abord le jeu.
+
+LSL5SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= LSL5SG.000 et suivants dans le dossier du jeu. Score et objets portés. Fermez d'abord le jeu.
+
+LSL6SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= LSL6SG.000 et suivants dans le dossier du jeu. Score et objets portés. Fermez d'abord le jeu.
+
+SQ4SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= SQ4SG.000 et suivants dans le dossier du jeu. Score et objets portés. Fermez d'abord le jeu.
+
+SQ5SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= SQ5SG.000 et suivants dans le dossier du jeu. Score et objets portés. Fermez d'abord le jeu.
+
+_saveslot<n>_autosave.bundle from Documents\\Telltale Games\\<the game>. What happened in each episode, yes or no. Close the game first.
+= _saveslot<n>_autosave.bundle dans Documents\Telltale Games\<le jeu>. Ce qui s'est passé dans chaque épisode, oui ou non. Fermez d'abord le jeu.
+
+_saveslot<n>_autosave.bundle from Documents\\Telltale Games\\<the game>. What happened in each episode, yes or no, and the items carried. Close the game first.
+= _saveslot<n>_autosave.bundle dans Documents\Telltale Games\<le jeu>. Ce qui s'est passé dans chaque épisode, oui ou non, et les objets portés. Fermez d'abord le jeu.
+
+_saveslot<n>_autosave.bundle from Documents\\Telltale Games\\<the game>. Fiona's money, the items she carries, and what happened in each episode. Close the game first.
+= _saveslot<n>_autosave.bundle dans Documents\Telltale Games\<le jeu>. L'argent de Fiona, les objets qu'elle porte et ce qui s'est passé dans chaque épisode. Fermez d'abord le jeu.
+
+Game screen: what happened in each episode
+= Écran de jeu : ce qui s'est passé dans chaque épisode
+
+Game screen: what happened in each episode, and the items carried
+= Écran de jeu : ce qui s'est passé dans chaque épisode et les objets portés
+
+Game screen: Fiona's money and items, and what happened in each episode
+= Écran de jeu : l'argent et les objets de Fiona, et ce qui s'est passé dans chaque épisode
+
+Game screen: timber, clay, metal and knowledge points of every player
+= Écran de jeu : bois, argile, métal et points de connaissance de chaque joueur
+
+<name>.txt from AppData\\LocalLow\\Wield Interactive\\The Fertile Crescent\\Saves. Timber, clay, metal and knowledge points of every player. Close the game first.
+= <name>.txt dans AppData\LocalLow\Wield Interactive\The Fertile Crescent\Saves. Bois, argile, métal et points de connaissance de chaque joueur. Fermez d'abord le jeu.
+
+Episode 4
+= Épisode 4
+
+Episode 5
+= Épisode 5
+
+Episode 7
+= Épisode 7
+
+Season One
+= Saison 1
+
+400 Days
+= 400 Days
+
+Happened
+= Arrivé
+
+Timber
+= Bois
+
+Knowledge points
+= Points de connaissance
+
+Fiona
+= Fiona
+
+# src/fmt/pc/naruto_storm.rs
+
+storm3.s or storm3trilogy.S from Steam\userdata\<account>\234670\remote. Your Ryo. Close the game first.
+= storm3.s ou storm3trilogy.S dans Steam\userdata\<account>\234670\remote. Vos ryos. Fermez d'abord le jeu.
+
+stormr.s from Steam\userdata\<account>\272510\remote. Your Ryo and medals. Close the game first.
+= stormr.s dans Steam\userdata\<account>\272510\remote. Vos ryos et médailles. Fermez d'abord le jeu.
+
+Game screen: Ryo
+= Écran de jeu : ryos
+
+Game screen: Ryo and medals
+= Écran de jeu : ryos et médailles
 
 Game screen: credits and sorties
 = Écran de jeu : crédits et sorties
@@ -77204,9 +77452,6 @@ Slot 5: X's chips
 
 Slot 5: Zero's chips
 = Emplacement 5 : puces de Zero
-
-Game screen: Ryo
-= Écran de jeu : ryo
 
 Game screen: reward points
 = Écran de jeu : points de récompense

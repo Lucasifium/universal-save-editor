@@ -76899,6 +76899,66 @@ Game screen: money and items
 Game screen: toilet paper and premium coins
 = 遊戲畫面：衛生紙和高級貨幣
 
+Game screen: the player's name, the campaign difficulty, and the best score and number of plays of every mission
+= 遊戲畫面：玩家名稱、戰役難度，以及每個任務的最高分和遊玩次數
+
+Game screen: money, the driver's name, and the scores of every event
+= 遊戲畫面：金錢、車手名稱和每個賽事的得分
+
+Game screen: gold, and the experience, health and attributes of the hero and every companion
+= 遊戲畫面：金幣，以及主角和每位同伴的經驗、生命值和屬性
+
+Game screen: money, items, and every character's health and magic
+= 遊戲畫面：金錢、物品，以及每個角色的體力和魔力
+
+The player file in Documents\\Battlestations-Pacific\\save. IJN missions are the Japanese campaign, USN missions the American one. Close the game first.
+= Documents\\Battlestations-Pacific\\save 中的 player 檔案。IJN 任務是日軍戰役，USN 任務是美軍戰役。請先關閉遊戲。
+
+0000000N.prfl in Documents\\My Games\\Clutch\\profiles. Close the game first.
+= Documents\\My Games\\Clutch\\profiles 中的 0000000N.prfl。請先關閉遊戲。
+
+slot0_<number> in Steam\\userdata\\<account>\\325600\\remote. Close the game first.
+= Steam\\userdata\\<account>\\325600\\remote 中的 slot0_<number>。請先關閉遊戲。
+
+saveNN.pak in the game's save folder. The money and items of the party you are playing, and everyone's health and magic. Close the game first.
+= 遊戲存檔資料夾中的 saveNN.pak。可修改目前隊伍的金錢和物品，以及所有人的體力和魔力。請先關閉遊戲。
+
+Judgment
+= 判斷
+
+Other parties
+= 其他隊伍
+
+party {0}
+= 隊伍 {0}
+
+Facility materials
+= 設施素材
+
+Weapon materials
+= 武器素材
+
+Weapon compatibility
+= 武器適性
+
+Dive
+= 俯衝
+
+Shadow Sprint
+= 暗影衝刺
+
+save.dat in Documents\\TecmoKoei\\Dynasty Warriors 8\\Savedata. Close the game first.
+= Documents\\TecmoKoei\\Dynasty Warriors 8\\Savedata 中的 save.dat。請先關閉遊戲。
+
+Close the emulator first. Health is in eighths of a heart, so 24 is three hearts. Only the first file is shown. The save is kept twice in the file; both copies and the file's check are written.
+= 請先關閉模擬器。生命值以八分之一顆心為單位，所以 24 是三顆心。只顯示第一個檔案。存檔在檔案中保存了兩份；兩份副本和檔案的校驗和都會寫入。
+
+An emulator's 8 KiB .sav save. The first file: hearts, magic, rupees, bombs and arrows, the sword, shield, tunic and the items.
+= 模擬器的 8 KiB .sav 存檔。第一個檔案：心、魔力、盧比、炸彈和箭、劍、盾、衣服和道具。
+
+Game screen: hearts, magic, rupees, bombs, arrows and items of the first file
+= 遊戲畫面：第一個檔案的心、魔力、盧比、炸彈、箭和道具
+
 Ankhs
 = 安卡
 
@@ -76982,6 +77042,194 @@ Game screen: the money and loan of every company
 
 Game screen: the resources of every player, and the experience, skills and armies of every hero
 = 遊戲畫面：每位玩家的資源，以及每位英雄的經驗、技能和軍隊
+
+Game screen: health and energy
+= 遊戲畫面：生命值和能量
+
+Health and ammo of a saved game. The save numbers its kinds of ammo and does not name them. Close the game first.
+= 存檔中的生命值和彈藥。存檔只給彈藥種類編號，沒有名稱。請先關閉遊戲。
+
+Health, armor and ammo of a saved game. The save numbers its kinds of ammo and does not name them. Close the game first.
+= 存檔中的生命值、護甲和彈藥。存檔只給彈藥種類編號，沒有名稱。請先關閉遊戲。
+
+Health and ammo of a saved game. Close the game first.
+= 存檔中的生命值和彈藥。請先關閉遊戲。
+
+Health, armor and ammo of a saved game. Close the game first.
+= 存檔中的生命值、護甲和彈藥。請先關閉遊戲。
+
+Health and energy of a saved game. Close the game first.
+= 存檔中的生命值和能量。請先關閉遊戲。
+
+Ammo type 1
+= 彈藥類型 1
+
+Ammo type 7
+= 彈藥類型 7
+
+Ammo type 8
+= 彈藥類型 8
+
+Ammo type 9
+= 彈藥類型 9
+
+Ammo type 10
+= 彈藥類型 10
+
+Ammo type 11
+= 彈藥類型 11
+
+Ammo type 12
+= 彈藥類型 12
+
+Ammo type 13
+= 彈藥類型 13
+
+Ammo type 14
+= 彈藥類型 14
+
+Ammo type 15
+= 彈藥類型 15
+
+Ammo type 16
+= 彈藥類型 16
+
+Ammo type 17
+= 彈藥類型 17
+
+Ammo type 18
+= 彈藥類型 18
+
+Ammo type 19
+= 彈藥類型 19
+
+Ammo type 20
+= 彈藥類型 20
+
+Laser cannon
+= 雷射砲
+
+Bullgut
+= Bullgut
+
+Juggernaut
+= 主宰砲
+
+Shredder
+= 撕裂者
+
+Energy grenades
+= 能量手榴彈
+
+Kato grenades
+= 加藤手榴彈
+
+MAC-10
+= MAC-10
+
+TOW launcher
+= 拖式飛彈發射器
+
+HK MP5SD with silencer
+= 附滅音器的 HK MP5SD
+
+Karabiner 98k with scope
+= 附瞄準鏡的 Karabiner 98k
+
+M4 with scope
+= 附瞄準鏡的 M4
+
+Shotgun shells (8-round gun)
+= 霰彈（8 發槍）
+
+Shotgun shells (10-round gun)
+= 霰彈（10 發槍）
+
+Shotgun shells (20-round gun)
+= 霰彈（20 發槍）
+
+KQ6SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= 遊戲自身資料夾中的 KQ6SG.000 及之後。分數和攜帶的物品。請先關閉遊戲。
+
+LB2SG.000 and up in the game's folder. Items carried. Close the game first.
+= 遊戲自身資料夾中的 LB2SG.000 及之後。攜帶的物品。請先關閉遊戲。
+
+LSL5SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= 遊戲自身資料夾中的 LSL5SG.000 及之後。分數和攜帶的物品。請先關閉遊戲。
+
+LSL6SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= 遊戲自身資料夾中的 LSL6SG.000 及之後。分數和攜帶的物品。請先關閉遊戲。
+
+SQ4SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= 遊戲自身資料夾中的 SQ4SG.000 及之後。分數和攜帶的物品。請先關閉遊戲。
+
+SQ5SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= 遊戲自身資料夾中的 SQ5SG.000 及之後。分數和攜帶的物品。請先關閉遊戲。
+
+_saveslot<n>_autosave.bundle from Documents\\Telltale Games\\<the game>. What happened in each episode, yes or no. Close the game first.
+= Documents\Telltale Games\<遊戲名> 中的 _saveslot<n>_autosave.bundle。每一章中發生的事，是或否。請先關閉遊戲。
+
+_saveslot<n>_autosave.bundle from Documents\\Telltale Games\\<the game>. What happened in each episode, yes or no, and the items carried. Close the game first.
+= Documents\Telltale Games\<遊戲名> 中的 _saveslot<n>_autosave.bundle。每一章中發生的事（是或否）和攜帶的物品。請先關閉遊戲。
+
+_saveslot<n>_autosave.bundle from Documents\\Telltale Games\\<the game>. Fiona's money, the items she carries, and what happened in each episode. Close the game first.
+= Documents\Telltale Games\<遊戲名> 中的 _saveslot<n>_autosave.bundle。菲歐娜的金錢、攜帶的物品，以及每一章中發生的事。請先關閉遊戲。
+
+Game screen: what happened in each episode
+= 遊戲畫面：每一章中發生的事
+
+Game screen: what happened in each episode, and the items carried
+= 遊戲畫面：每一章中發生的事和攜帶的物品
+
+Game screen: Fiona's money and items, and what happened in each episode
+= 遊戲畫面：菲歐娜的金錢和物品，以及每一章中發生的事
+
+Game screen: timber, clay, metal and knowledge points of every player
+= 遊戲畫面：每位玩家的木材、黏土、金屬和知識點
+
+<name>.txt from AppData\\LocalLow\\Wield Interactive\\The Fertile Crescent\\Saves. Timber, clay, metal and knowledge points of every player. Close the game first.
+= AppData\LocalLow\Wield Interactive\The Fertile Crescent\Saves 中的 <name>.txt。每位玩家的木材、黏土、金屬和知識點。請先關閉遊戲。
+
+Episode 4
+= 第 4 章
+
+Episode 5
+= 第 5 章
+
+Episode 7
+= 第 7 章
+
+Season One
+= 第一季
+
+400 Days
+= 400 Days
+
+Happened
+= 已發生
+
+Timber
+= 木材
+
+Knowledge points
+= 知識點
+
+Fiona
+= 菲歐娜
+
+# src/fmt/pc/naruto_storm.rs
+
+storm3.s or storm3trilogy.S from Steam\userdata\<account>\234670\remote. Your Ryo. Close the game first.
+= Steam\userdata\<account>\234670\remote 中的 storm3.s 或 storm3trilogy.S。你的兩。請先關閉遊戲。
+
+stormr.s from Steam\userdata\<account>\272510\remote. Your Ryo and medals. Close the game first.
+= Steam\userdata\<account>\272510\remote 中的 stormr.s。你的兩和獎牌。請先關閉遊戲。
+
+Game screen: Ryo
+= 遊戲畫面：兩
+
+Game screen: Ryo and medals
+= 遊戲畫面：兩和獎牌
 
 Game screen: credits and sorties
 = 遊戲畫面：資金和出擊次數
@@ -77204,9 +77452,6 @@ Slot 5: X's chips
 
 Slot 5: Zero's chips
 = 存檔位 5: ZERO的晶片
-
-Game screen: Ryo
-= 遊戲畫面：兩
 
 Game screen: reward points
 = 遊戲畫面：獎勵點數

@@ -76903,6 +76903,66 @@ Game screen: money and items
 Game screen: toilet paper and premium coins
 = ゲーム画面：トイレットペーパーとプレミアムコイン
 
+Game screen: the player's name, the campaign difficulty, and the best score and number of plays of every mission
+= ゲーム画面：プレイヤーの名前、キャンペーンの難易度、各ミッションのベストスコアとプレイ回数
+
+Game screen: money, the driver's name, and the scores of every event
+= ゲーム画面：お金、ドライバーの名前、各イベントのスコア
+
+Game screen: gold, and the experience, health and attributes of the hero and every companion
+= ゲーム画面：ゴールド、主人公と仲間全員の経験値、体力、能力値
+
+Game screen: money, items, and every character's health and magic
+= ゲーム画面：お金、アイテム、各キャラクターの体力と魔力
+
+The player file in Documents\\Battlestations-Pacific\\save. IJN missions are the Japanese campaign, USN missions the American one. Close the game first.
+= Documents\\Battlestations-Pacific\\saveにあるplayerファイル。IJNは日本軍、USNはアメリカ軍のキャンペーンのミッションです。先にゲームを閉じてください。
+
+0000000N.prfl in Documents\\My Games\\Clutch\\profiles. Close the game first.
+= Documents\\My Games\\Clutch\\profilesにある0000000N.prfl。先にゲームを閉じてください。
+
+slot0_<number> in Steam\\userdata\\<account>\\325600\\remote. Close the game first.
+= Steam\\userdata\\<account>\\325600\\remoteにあるslot0_<number>。先にゲームを閉じてください。
+
+saveNN.pak in the game's save folder. The money and items of the party you are playing, and everyone's health and magic. Close the game first.
+= ゲームのセーブフォルダーにあるsaveNN.pak。プレイ中のパーティのお金とアイテム、全員の体力と魔力を変更できます。先にゲームを閉じてください。
+
+Judgment
+= 判断力
+
+Other parties
+= ほかのパーティ
+
+party {0}
+= パーティ{0}
+
+Facility materials
+= 施設素材
+
+Weapon materials
+= 武器素材
+
+Weapon compatibility
+= 武器適性
+
+Dive
+= ダイブ
+
+Shadow Sprint
+= シャドウスプリント
+
+save.dat in Documents\\TecmoKoei\\Dynasty Warriors 8\\Savedata. Close the game first.
+= Documents\\TecmoKoei\\Dynasty Warriors 8\\Savedataにあるsave.dat。先にゲームを閉じてください。
+
+Close the emulator first. Health is in eighths of a heart, so 24 is three hearts. Only the first file is shown. The save is kept twice in the file; both copies and the file's check are written.
+= 先にエミュレーターを閉じてください。体力はハート1/8単位なので、24でハート3つです。表示されるのは最初のファイルだけです。セーブはファイル内に2つあり、両方のコピーとファイルのチェックサムが書き込まれます。
+
+An emulator's 8 KiB .sav save. The first file: hearts, magic, rupees, bombs and arrows, the sword, shield, tunic and the items.
+= エミュレーターの8 KiBの.savセーブ。最初のファイル：ハート、魔力、ルピー、バクダンと矢、剣、盾、服、アイテム。
+
+Game screen: hearts, magic, rupees, bombs, arrows and items of the first file
+= ゲーム画面：最初のファイルのハート、魔力、ルピー、バクダン、矢、アイテム
+
 Ankhs
 = アンク
 
@@ -76986,6 +77046,194 @@ Game screen: the money and loan of every company
 
 Game screen: the resources of every player, and the experience, skills and armies of every hero
 = ゲーム画面: 各プレイヤーの資源、各ヒーローの経験値、スキル、軍隊
+
+Game screen: health and energy
+= ゲーム画面: 体力、エネルギー
+
+Health and ammo of a saved game. The save numbers its kinds of ammo and does not name them. Close the game first.
+= セーブデータの体力と弾薬。セーブデータでは弾薬の種類は番号だけで、名前はありません。先にゲームを終了してください。
+
+Health, armor and ammo of a saved game. The save numbers its kinds of ammo and does not name them. Close the game first.
+= セーブデータの体力、アーマー、弾薬。セーブデータでは弾薬の種類は番号だけで、名前はありません。先にゲームを終了してください。
+
+Health and ammo of a saved game. Close the game first.
+= セーブデータの体力と弾薬。先にゲームを終了してください。
+
+Health, armor and ammo of a saved game. Close the game first.
+= セーブデータの体力、アーマー、弾薬。先にゲームを終了してください。
+
+Health and energy of a saved game. Close the game first.
+= セーブデータの体力とエネルギー。先にゲームを終了してください。
+
+Ammo type 1
+= 弾薬タイプ1
+
+Ammo type 7
+= 弾薬タイプ7
+
+Ammo type 8
+= 弾薬タイプ8
+
+Ammo type 9
+= 弾薬タイプ9
+
+Ammo type 10
+= 弾薬タイプ10
+
+Ammo type 11
+= 弾薬タイプ11
+
+Ammo type 12
+= 弾薬タイプ12
+
+Ammo type 13
+= 弾薬タイプ13
+
+Ammo type 14
+= 弾薬タイプ14
+
+Ammo type 15
+= 弾薬タイプ15
+
+Ammo type 16
+= 弾薬タイプ16
+
+Ammo type 17
+= 弾薬タイプ17
+
+Ammo type 18
+= 弾薬タイプ18
+
+Ammo type 19
+= 弾薬タイプ19
+
+Ammo type 20
+= 弾薬タイプ20
+
+Laser cannon
+= レーザーキャノン
+
+Bullgut
+= ブルガット
+
+Juggernaut
+= ジャガーノート
+
+Shredder
+= シュレッダー
+
+Energy grenades
+= エネルギーグレネード
+
+Kato grenades
+= カトーグレネード
+
+MAC-10
+= MAC-10
+
+TOW launcher
+= TOWランチャー
+
+HK MP5SD with silencer
+= HK MP5SD（サイレンサー付き）
+
+Karabiner 98k with scope
+= Karabiner 98k（スコープ付き）
+
+M4 with scope
+= M4（スコープ付き）
+
+Shotgun shells (8-round gun)
+= ショットガンの弾（8発の銃）
+
+Shotgun shells (10-round gun)
+= ショットガンの弾（10発の銃）
+
+Shotgun shells (20-round gun)
+= ショットガンの弾（20発の銃）
+
+KQ6SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= ゲーム本体のフォルダーにある KQ6SG.000 以降。スコアと所持アイテム。先にゲームを終了してください。
+
+LB2SG.000 and up in the game's folder. Items carried. Close the game first.
+= ゲーム本体のフォルダーにある LB2SG.000 以降。所持アイテム。先にゲームを終了してください。
+
+LSL5SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= ゲーム本体のフォルダーにある LSL5SG.000 以降。スコアと所持アイテム。先にゲームを終了してください。
+
+LSL6SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= ゲーム本体のフォルダーにある LSL6SG.000 以降。スコアと所持アイテム。先にゲームを終了してください。
+
+SQ4SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= ゲーム本体のフォルダーにある SQ4SG.000 以降。スコアと所持アイテム。先にゲームを終了してください。
+
+SQ5SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= ゲーム本体のフォルダーにある SQ5SG.000 以降。スコアと所持アイテム。先にゲームを終了してください。
+
+_saveslot<n>_autosave.bundle from Documents\\Telltale Games\\<the game>. What happened in each episode, yes or no. Close the game first.
+= Documents\Telltale Games\<ゲーム名> にある _saveslot<n>_autosave.bundle。各エピソードで起きたこと（はい・いいえ）。先にゲームを終了してください。
+
+_saveslot<n>_autosave.bundle from Documents\\Telltale Games\\<the game>. What happened in each episode, yes or no, and the items carried. Close the game first.
+= Documents\Telltale Games\<ゲーム名> にある _saveslot<n>_autosave.bundle。各エピソードで起きたこと（はい・いいえ）と所持アイテム。先にゲームを終了してください。
+
+_saveslot<n>_autosave.bundle from Documents\\Telltale Games\\<the game>. Fiona's money, the items she carries, and what happened in each episode. Close the game first.
+= Documents\Telltale Games\<ゲーム名> にある _saveslot<n>_autosave.bundle。フィオナの所持金と所持アイテム、各エピソードで起きたこと。先にゲームを終了してください。
+
+Game screen: what happened in each episode
+= ゲーム画面：各エピソードで起きたこと
+
+Game screen: what happened in each episode, and the items carried
+= ゲーム画面：各エピソードで起きたことと所持アイテム
+
+Game screen: Fiona's money and items, and what happened in each episode
+= ゲーム画面：フィオナの所持金とアイテム、各エピソードで起きたこと
+
+Game screen: timber, clay, metal and knowledge points of every player
+= ゲーム画面：各プレイヤーの木材、粘土、金属、知識ポイント
+
+<name>.txt from AppData\\LocalLow\\Wield Interactive\\The Fertile Crescent\\Saves. Timber, clay, metal and knowledge points of every player. Close the game first.
+= AppData\LocalLow\Wield Interactive\The Fertile Crescent\Saves にある <name>.txt。各プレイヤーの木材、粘土、金属、知識ポイント。先にゲームを終了してください。
+
+Episode 4
+= エピソード4
+
+Episode 5
+= エピソード5
+
+Episode 7
+= エピソード7
+
+Season One
+= シーズン1
+
+400 Days
+= 400 Days
+
+Happened
+= 起きた
+
+Timber
+= 木材
+
+Knowledge points
+= 知識ポイント
+
+Fiona
+= フィオナ
+
+# src/fmt/pc/naruto_storm.rs
+
+storm3.s or storm3trilogy.S from Steam\userdata\<account>\234670\remote. Your Ryo. Close the game first.
+= Steam\userdata\<account>\234670\remote の storm3.s または storm3trilogy.S。所持金（両）。先にゲームを終了してください。
+
+stormr.s from Steam\userdata\<account>\272510\remote. Your Ryo and medals. Close the game first.
+= Steam\userdata\<account>\272510\remote の stormr.s。所持金（両）とメダル。先にゲームを終了してください。
+
+Game screen: Ryo
+= ゲーム画面: 両
+
+Game screen: Ryo and medals
+= ゲーム画面: 両とメダル
 
 Game screen: credits and sorties
 = ゲーム画面：クレジット、出撃数
@@ -77208,9 +77456,6 @@ Slot 5: X's chips
 
 Slot 5: Zero's chips
 = スロット 5: ゼロのチップ
-
-Game screen: Ryo
-= ゲーム画面：両
 
 Game screen: reward points
 = ゲーム画面：リワードポイント

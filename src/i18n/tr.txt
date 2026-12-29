@@ -76899,6 +76899,66 @@ Game screen: money and items
 Game screen: toilet paper and premium coins
 = Oyun ekranı: tuvalet kağıdı ve premium para
 
+Game screen: the player's name, the campaign difficulty, and the best score and number of plays of every mission
+= Oyun ekranı: oyuncunun adı, sefer zorluğu ve her görevin en iyi puanı ile oynanma sayısı
+
+Game screen: money, the driver's name, and the scores of every event
+= Oyun ekranı: para, sürücünün adı ve her etkinliğin puanları
+
+Game screen: gold, and the experience, health and attributes of the hero and every companion
+= Oyun ekranı: altın ve kahraman ile tüm yoldaşların deneyimi, sağlığı ve nitelikleri
+
+Game screen: money, items, and every character's health and magic
+= Oyun ekranı: para, eşyalar ve her karakterin sağlığı ile büyüsü
+
+The player file in Documents\\Battlestations-Pacific\\save. IJN missions are the Japanese campaign, USN missions the American one. Close the game first.
+= Documents\\Battlestations-Pacific\\save içindeki player dosyası. IJN görevleri Japon seferi, USN görevleri Amerikan seferidir. Önce oyunu kapatın.
+
+0000000N.prfl in Documents\\My Games\\Clutch\\profiles. Close the game first.
+= Documents\\My Games\\Clutch\\profiles içindeki 0000000N.prfl. Önce oyunu kapatın.
+
+slot0_<number> in Steam\\userdata\\<account>\\325600\\remote. Close the game first.
+= Steam\\userdata\\<account>\\325600\\remote içindeki slot0_<number>. Önce oyunu kapatın.
+
+saveNN.pak in the game's save folder. The money and items of the party you are playing, and everyone's health and magic. Close the game first.
+= Oyunun kayıt klasöründeki saveNN.pak. Oynadığınız grubun parası ve eşyaları ile herkesin sağlığı ve büyüsü. Önce oyunu kapatın.
+
+Judgment
+= Muhakeme
+
+Other parties
+= Diğer gruplar
+
+party {0}
+= grup {0}
+
+Facility materials
+= Tesis malzemeleri
+
+Weapon materials
+= Silah malzemeleri
+
+Weapon compatibility
+= Silah uyumu
+
+Dive
+= Dalış
+
+Shadow Sprint
+= Gölge koşusu
+
+save.dat in Documents\\TecmoKoei\\Dynasty Warriors 8\\Savedata. Close the game first.
+= Documents\\TecmoKoei\\Dynasty Warriors 8\\Savedata içindeki save.dat. Önce oyunu kapatın.
+
+Close the emulator first. Health is in eighths of a heart, so 24 is three hearts. Only the first file is shown. The save is kept twice in the file; both copies and the file's check are written.
+= Önce emülatörü kapatın. Can, kalbin sekizde biri cinsindendir; yani 24 üç kalptir. Yalnızca ilk dosya gösterilir. Kayıt dosyada iki kez bulunur; iki kopya ve dosyanın sağlama toplamı yazılır.
+
+An emulator's 8 KiB .sav save. The first file: hearts, magic, rupees, bombs and arrows, the sword, shield, tunic and the items.
+= Bir emülatörün 8 KiB'lık .sav kaydı. İlk dosya: kalpler, büyü, rupiler, bombalar ve oklar, kılıç, kalkan, tunik ve eşyalar.
+
+Game screen: hearts, magic, rupees, bombs, arrows and items of the first file
+= Oyun ekranı: ilk dosyanın kalpleri, büyüsü, rupileri, bombaları, okları ve eşyaları
+
 Ankhs
 = Ankhlar
 
@@ -76982,6 +77042,194 @@ Game screen: the money and loan of every company
 
 Game screen: the resources of every player, and the experience, skills and armies of every hero
 = Oyun ekranı: her oyuncunun kaynakları ve her kahramanın deneyimi, becerileri ve orduları
+
+Game screen: health and energy
+= Oyun ekranı: sağlık ve enerji
+
+Health and ammo of a saved game. The save numbers its kinds of ammo and does not name them. Close the game first.
+= Kayıtlı oyundaki sağlık ve cephane. Kayıt dosyası cephane türlerini adlarıyla değil numaralarıyla tutar. Önce oyunu kapatın.
+
+Health, armor and ammo of a saved game. The save numbers its kinds of ammo and does not name them. Close the game first.
+= Kayıtlı oyundaki sağlık, zırh ve cephane. Kayıt dosyası cephane türlerini adlarıyla değil numaralarıyla tutar. Önce oyunu kapatın.
+
+Health and ammo of a saved game. Close the game first.
+= Kayıtlı oyundaki sağlık ve cephane. Önce oyunu kapatın.
+
+Health, armor and ammo of a saved game. Close the game first.
+= Kayıtlı oyundaki sağlık, zırh ve cephane. Önce oyunu kapatın.
+
+Health and energy of a saved game. Close the game first.
+= Kayıtlı oyundaki sağlık ve enerji. Önce oyunu kapatın.
+
+Ammo type 1
+= Cephane türü 1
+
+Ammo type 7
+= Cephane türü 7
+
+Ammo type 8
+= Cephane türü 8
+
+Ammo type 9
+= Cephane türü 9
+
+Ammo type 10
+= Cephane türü 10
+
+Ammo type 11
+= Cephane türü 11
+
+Ammo type 12
+= Cephane türü 12
+
+Ammo type 13
+= Cephane türü 13
+
+Ammo type 14
+= Cephane türü 14
+
+Ammo type 15
+= Cephane türü 15
+
+Ammo type 16
+= Cephane türü 16
+
+Ammo type 17
+= Cephane türü 17
+
+Ammo type 18
+= Cephane türü 18
+
+Ammo type 19
+= Cephane türü 19
+
+Ammo type 20
+= Cephane türü 20
+
+Laser cannon
+= Lazer topu
+
+Bullgut
+= Bullgut
+
+Juggernaut
+= Juggernaut
+
+Shredder
+= Shredder
+
+Energy grenades
+= Enerji bombaları
+
+Kato grenades
+= Kato bombaları
+
+MAC-10
+= MAC-10
+
+TOW launcher
+= TOW fırlatıcı
+
+HK MP5SD with silencer
+= Susturuculu HK MP5SD
+
+Karabiner 98k with scope
+= Dürbünlü Karabiner 98k
+
+M4 with scope
+= Dürbünlü M4
+
+Shotgun shells (8-round gun)
+= Av tüfeği fişekleri (8 atımlık silah)
+
+Shotgun shells (10-round gun)
+= Av tüfeği fişekleri (10 atımlık silah)
+
+Shotgun shells (20-round gun)
+= Av tüfeği fişekleri (20 atımlık silah)
+
+KQ6SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= Oyunun kendi klasöründeki KQ6SG.000 ve sonrası. Puan ve taşınan eşyalar. Önce oyunu kapatın.
+
+LB2SG.000 and up in the game's folder. Items carried. Close the game first.
+= Oyunun kendi klasöründeki LB2SG.000 ve sonrası. Taşınan eşyalar. Önce oyunu kapatın.
+
+LSL5SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= Oyunun kendi klasöründeki LSL5SG.000 ve sonrası. Puan ve taşınan eşyalar. Önce oyunu kapatın.
+
+LSL6SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= Oyunun kendi klasöründeki LSL6SG.000 ve sonrası. Puan ve taşınan eşyalar. Önce oyunu kapatın.
+
+SQ4SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= Oyunun kendi klasöründeki SQ4SG.000 ve sonrası. Puan ve taşınan eşyalar. Önce oyunu kapatın.
+
+SQ5SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= Oyunun kendi klasöründeki SQ5SG.000 ve sonrası. Puan ve taşınan eşyalar. Önce oyunu kapatın.
+
+_saveslot<n>_autosave.bundle from Documents\\Telltale Games\\<the game>. What happened in each episode, yes or no. Close the game first.
+= Documents\Telltale Games\<oyun> klasöründeki _saveslot<n>_autosave.bundle. Her bölümde neler olduğu, evet ya da hayır. Önce oyunu kapatın.
+
+_saveslot<n>_autosave.bundle from Documents\\Telltale Games\\<the game>. What happened in each episode, yes or no, and the items carried. Close the game first.
+= Documents\Telltale Games\<oyun> klasöründeki _saveslot<n>_autosave.bundle. Her bölümde neler olduğu, evet ya da hayır, ve taşınan eşyalar. Önce oyunu kapatın.
+
+_saveslot<n>_autosave.bundle from Documents\\Telltale Games\\<the game>. Fiona's money, the items she carries, and what happened in each episode. Close the game first.
+= Documents\Telltale Games\<oyun> klasöründeki _saveslot<n>_autosave.bundle. Fiona'nın parası, taşıdığı eşyalar ve her bölümde neler olduğu. Önce oyunu kapatın.
+
+Game screen: what happened in each episode
+= Oyun ekranı: her bölümde neler olduğu
+
+Game screen: what happened in each episode, and the items carried
+= Oyun ekranı: her bölümde neler olduğu ve taşınan eşyalar
+
+Game screen: Fiona's money and items, and what happened in each episode
+= Oyun ekranı: Fiona'nın parası ve eşyaları ile her bölümde neler olduğu
+
+Game screen: timber, clay, metal and knowledge points of every player
+= Oyun ekranı: her oyuncunun kerestesi, kili, metali ve bilgi puanları
+
+<name>.txt from AppData\\LocalLow\\Wield Interactive\\The Fertile Crescent\\Saves. Timber, clay, metal and knowledge points of every player. Close the game first.
+= AppData\LocalLow\Wield Interactive\The Fertile Crescent\Saves klasöründeki <name>.txt. Her oyuncunun kerestesi, kili, metali ve bilgi puanları. Önce oyunu kapatın.
+
+Episode 4
+= Bölüm 4
+
+Episode 5
+= Bölüm 5
+
+Episode 7
+= Bölüm 7
+
+Season One
+= 1. sezon
+
+400 Days
+= 400 Days
+
+Happened
+= Oldu
+
+Timber
+= Kereste
+
+Knowledge points
+= Bilgi puanları
+
+Fiona
+= Fiona
+
+# src/fmt/pc/naruto_storm.rs
+
+storm3.s or storm3trilogy.S from Steam\userdata\<account>\234670\remote. Your Ryo. Close the game first.
+= Steam\userdata\<account>\234670\remote klasöründeki storm3.s veya storm3trilogy.S. Ryo miktarınız. Önce oyunu kapatın.
+
+stormr.s from Steam\userdata\<account>\272510\remote. Your Ryo and medals. Close the game first.
+= Steam\userdata\<account>\272510\remote klasöründeki stormr.s. Ryo miktarınız ve madalyalarınız. Önce oyunu kapatın.
+
+Game screen: Ryo
+= Oyun ekranı: ryo
+
+Game screen: Ryo and medals
+= Oyun ekranı: ryo ve madalyalar
 
 Game screen: credits and sorties
 = Oyun ekranı: kredi ve görevler
@@ -77204,9 +77452,6 @@ Slot 5: X's chips
 
 Slot 5: Zero's chips
 = Slot 5: Zero'nun çipleri
-
-Game screen: Ryo
-= Oyun ekranı: Ryo
 
 Game screen: reward points
 = Oyun ekranı: ödül puanları

@@ -76898,6 +76898,66 @@ Game screen: money and items
 Game screen: toilet paper and premium coins
 = Экран игры: туалетная бумага и премиум-монеты
 
+Game screen: the player's name, the campaign difficulty, and the best score and number of plays of every mission
+= Экран игры: имя игрока, сложность кампании, лучший счёт и число прохождений каждой миссии
+
+Game screen: money, the driver's name, and the scores of every event
+= Экран игры: деньги, имя водителя и очки каждого события
+
+Game screen: gold, and the experience, health and attributes of the hero and every companion
+= Экран игры: золото, а также опыт, здоровье и характеристики героя и каждого спутника
+
+Game screen: money, items, and every character's health and magic
+= Экран игры: деньги, предметы, а также здоровье и магия каждого персонажа
+
+The player file in Documents\\Battlestations-Pacific\\save. IJN missions are the Japanese campaign, USN missions the American one. Close the game first.
+= Файл player из Documents\\Battlestations-Pacific\\save. Миссии IJN относятся к японской кампании, USN к американской. Сначала закройте игру.
+
+0000000N.prfl in Documents\\My Games\\Clutch\\profiles. Close the game first.
+= 0000000N.prfl из Documents\\My Games\\Clutch\\profiles. Сначала закройте игру.
+
+slot0_<number> in Steam\\userdata\\<account>\\325600\\remote. Close the game first.
+= slot0_<number> из Steam\\userdata\\<account>\\325600\\remote. Сначала закройте игру.
+
+saveNN.pak in the game's save folder. The money and items of the party you are playing, and everyone's health and magic. Close the game first.
+= saveNN.pak из папки сохранений игры. Деньги и предметы отряда, за который вы играете, а также здоровье и магия всех персонажей. Сначала закройте игру.
+
+Judgment
+= Рассудительность
+
+Other parties
+= Другие отряды
+
+party {0}
+= отряд {0}
+
+Facility materials
+= Материалы для построек
+
+Weapon materials
+= Материалы для оружия
+
+Weapon compatibility
+= Совместимость с оружием
+
+Dive
+= Пикирование
+
+Shadow Sprint
+= Теневой рывок
+
+save.dat in Documents\\TecmoKoei\\Dynasty Warriors 8\\Savedata. Close the game first.
+= save.dat из Documents\\TecmoKoei\\Dynasty Warriors 8\\Savedata. Сначала закройте игру.
+
+Close the emulator first. Health is in eighths of a heart, so 24 is three hearts. Only the first file is shown. The save is kept twice in the file; both copies and the file's check are written.
+= Сначала закройте эмулятор. Здоровье считается в восьмых долях сердца, так что 24 — это три сердца. Показан только первый файл. Сохранение хранится в файле дважды; записываются обе копии и контрольная сумма файла.
+
+An emulator's 8 KiB .sav save. The first file: hearts, magic, rupees, bombs and arrows, the sword, shield, tunic and the items.
+= Сохранение .sav эмулятора размером 8 КиБ. Первый файл: сердца, магия, рупии, бомбы и стрелы, меч, щит, туника и предметы.
+
+Game screen: hearts, magic, rupees, bombs, arrows and items of the first file
+= Экран игры: сердца, магия, рупии, бомбы, стрелы и предметы первого файла
+
 Ankhs
 = Анкхи
 
@@ -76981,6 +77041,194 @@ Game screen: the money and loan of every company
 
 Game screen: the resources of every player, and the experience, skills and armies of every hero
 = Экран игры: ресурсы каждого игрока, а также опыт, навыки и армии каждого героя
+
+Game screen: health and energy
+= Экран игры: здоровье и энергия
+
+Health and ammo of a saved game. The save numbers its kinds of ammo and does not name them. Close the game first.
+= Здоровье и боеприпасы из сохранённой игры. Виды боеприпасов в сохранении обозначены номерами, без названий. Сначала закройте игру.
+
+Health, armor and ammo of a saved game. The save numbers its kinds of ammo and does not name them. Close the game first.
+= Здоровье, броня и боеприпасы из сохранённой игры. Виды боеприпасов в сохранении обозначены номерами, без названий. Сначала закройте игру.
+
+Health and ammo of a saved game. Close the game first.
+= Здоровье и боеприпасы из сохранённой игры. Сначала закройте игру.
+
+Health, armor and ammo of a saved game. Close the game first.
+= Здоровье, броня и боеприпасы из сохранённой игры. Сначала закройте игру.
+
+Health and energy of a saved game. Close the game first.
+= Здоровье и энергия из сохранённой игры. Сначала закройте игру.
+
+Ammo type 1
+= Боеприпасы, тип 1
+
+Ammo type 7
+= Боеприпасы, тип 7
+
+Ammo type 8
+= Боеприпасы, тип 8
+
+Ammo type 9
+= Боеприпасы, тип 9
+
+Ammo type 10
+= Боеприпасы, тип 10
+
+Ammo type 11
+= Боеприпасы, тип 11
+
+Ammo type 12
+= Боеприпасы, тип 12
+
+Ammo type 13
+= Боеприпасы, тип 13
+
+Ammo type 14
+= Боеприпасы, тип 14
+
+Ammo type 15
+= Боеприпасы, тип 15
+
+Ammo type 16
+= Боеприпасы, тип 16
+
+Ammo type 17
+= Боеприпасы, тип 17
+
+Ammo type 18
+= Боеприпасы, тип 18
+
+Ammo type 19
+= Боеприпасы, тип 19
+
+Ammo type 20
+= Боеприпасы, тип 20
+
+Laser cannon
+= Лазерная пушка
+
+Bullgut
+= Bullgut
+
+Juggernaut
+= Джаггернаут
+
+Shredder
+= Шреддер
+
+Energy grenades
+= Энергетические гранаты
+
+Kato grenades
+= Гранаты Като
+
+MAC-10
+= MAC-10
+
+TOW launcher
+= Пусковая установка TOW
+
+HK MP5SD with silencer
+= HK MP5SD с глушителем
+
+Karabiner 98k with scope
+= Karabiner 98k с оптическим прицелом
+
+M4 with scope
+= M4 с оптическим прицелом
+
+Shotgun shells (8-round gun)
+= Патроны для дробовика (оружие на 8 патронов)
+
+Shotgun shells (10-round gun)
+= Патроны для дробовика (оружие на 10 патронов)
+
+Shotgun shells (20-round gun)
+= Патроны для дробовика (оружие на 20 патронов)
+
+KQ6SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= KQ6SG.000 и далее в папке самой игры. Счёт и предметы при себе. Сначала закройте игру.
+
+LB2SG.000 and up in the game's folder. Items carried. Close the game first.
+= LB2SG.000 и далее в папке самой игры. Предметы при себе. Сначала закройте игру.
+
+LSL5SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= LSL5SG.000 и далее в папке самой игры. Счёт и предметы при себе. Сначала закройте игру.
+
+LSL6SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= LSL6SG.000 и далее в папке самой игры. Счёт и предметы при себе. Сначала закройте игру.
+
+SQ4SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= SQ4SG.000 и далее в папке самой игры. Счёт и предметы при себе. Сначала закройте игру.
+
+SQ5SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= SQ5SG.000 и далее в папке самой игры. Счёт и предметы при себе. Сначала закройте игру.
+
+_saveslot<n>_autosave.bundle from Documents\\Telltale Games\\<the game>. What happened in each episode, yes or no. Close the game first.
+= _saveslot<n>_autosave.bundle из Documents\Telltale Games\<игра>. Что произошло в каждом эпизоде: да или нет. Сначала закройте игру.
+
+_saveslot<n>_autosave.bundle from Documents\\Telltale Games\\<the game>. What happened in each episode, yes or no, and the items carried. Close the game first.
+= _saveslot<n>_autosave.bundle из Documents\Telltale Games\<игра>. Что произошло в каждом эпизоде: да или нет, и предметы при себе. Сначала закройте игру.
+
+_saveslot<n>_autosave.bundle from Documents\\Telltale Games\\<the game>. Fiona's money, the items she carries, and what happened in each episode. Close the game first.
+= _saveslot<n>_autosave.bundle из Documents\Telltale Games\<игра>. Деньги Фионы, предметы при ней и что произошло в каждом эпизоде. Сначала закройте игру.
+
+Game screen: what happened in each episode
+= Экран игры: что произошло в каждом эпизоде
+
+Game screen: what happened in each episode, and the items carried
+= Экран игры: что произошло в каждом эпизоде и предметы при себе
+
+Game screen: Fiona's money and items, and what happened in each episode
+= Экран игры: деньги и предметы Фионы и что произошло в каждом эпизоде
+
+Game screen: timber, clay, metal and knowledge points of every player
+= Экран игры: древесина, глина, металл и очки знаний каждого игрока
+
+<name>.txt from AppData\\LocalLow\\Wield Interactive\\The Fertile Crescent\\Saves. Timber, clay, metal and knowledge points of every player. Close the game first.
+= <name>.txt из AppData\LocalLow\Wield Interactive\The Fertile Crescent\Saves. Древесина, глина, металл и очки знаний каждого игрока. Сначала закройте игру.
+
+Episode 4
+= Эпизод 4
+
+Episode 5
+= Эпизод 5
+
+Episode 7
+= Эпизод 7
+
+Season One
+= Первый сезон
+
+400 Days
+= 400 Days
+
+Happened
+= Произошло
+
+Timber
+= Древесина
+
+Knowledge points
+= Очки знаний
+
+Fiona
+= Фиона
+
+# src/fmt/pc/naruto_storm.rs
+
+storm3.s or storm3trilogy.S from Steam\userdata\<account>\234670\remote. Your Ryo. Close the game first.
+= storm3.s или storm3trilogy.S из Steam\userdata\<account>\234670\remote. Ваши рё. Сначала закройте игру.
+
+stormr.s from Steam\userdata\<account>\272510\remote. Your Ryo and medals. Close the game first.
+= stormr.s из Steam\userdata\<account>\272510\remote. Ваши рё и медали. Сначала закройте игру.
+
+Game screen: Ryo
+= Экран игры: рё
+
+Game screen: Ryo and medals
+= Экран игры: рё и медали
 
 Game screen: credits and sorties
 = Экран игры: кредиты и вылеты
@@ -77203,9 +77451,6 @@ Slot 5: X's chips
 
 Slot 5: Zero's chips
 = Слот 5: чипы Зеро
-
-Game screen: Ryo
-= Экран игры: рё
 
 Game screen: reward points
 = Экран игры: призовые очки
