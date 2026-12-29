@@ -71003,25 +71003,25 @@ save_0.sav, save_1.sav and so on from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, i
 = save_0.sav, save_1.sav e assim por diante de %LOCALAPPDATA%\Remnant2\Saved\SaveGames, na pasta com o nome da sua conta: um arquivo por personagem. Mostra os lugares, chefes e itens que saíram na campanha e na aventura, e a área de cada um. Uma nova dificuldade vale para o mundo como ele está, sem novo sorteio. Feche o jogo primeiro.
 
 ach.sav in the game's Local Store folder. The achievements you have, as ticks. Close the game first.
-= ach.sav na pasta Local Store do jogo. As conquistas que você tem, como caixas de marcação. Feche o jogo antes.
+= ach.sav na pasta Local Store do jogo. As conquistas que você tem, como caixas de marcação. Feche o jogo primeiro.
 
 Bios
 = Biografias
 
 bios.sav in the game's Local Store folder. The bios you have, as ticks. Close the game first.
-= bios.sav na pasta Local Store do jogo. As biografias que você tem, como caixas de marcação. Feche o jogo antes.
+= bios.sav na pasta Local Store do jogo. As biografias que você tem, como caixas de marcação. Feche o jogo primeiro.
 
 save<number>.pak.gz of the 2023 release. Health, ammo and everything carried. Close the game first.
-= save<number>.pak.gz da edição de 2023. Vida, munição e tudo o que você carrega. Feche o jogo antes.
+= save<number>.pak.gz da edição de 2023. Vida, munição e tudo o que você carrega. Feche o jogo primeiro.
 
 Save.ini of the first Risk of Rain. The records kept across runs. Close the game first.
-= Save.ini do primeiro Risk of Rain. Os recordes mantidos entre partidas. Feche o jogo antes.
+= Save.ini do primeiro Risk of Rain. Os recordes mantidos entre partidas. Feche o jogo primeiro.
 
 Longest run
 = Partida mais longa
 
 slot<n>.data of the older Steam version. Stars, upgrades and the stars on each level. Close the game first.
-= slot<n>.data da versão antiga da Steam. Estrelas, melhorias e as estrelas de cada fase. Feche o jogo antes.
+= slot<n>.data da versão antiga da Steam. Estrelas, melhorias e as estrelas de cada fase. Feche o jogo primeiro.
 
 Stars spent
 = Estrelas gastas

@@ -71002,25 +71002,25 @@ save_0.sav, save_1.sav and so on from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, i
 = save_0.sav, save_1.sav, etc. de %LOCALAPPDATA%\Remnant2\Saved\SaveGames, en la carpeta con el nombre de tu cuenta: un archivo por personaje. Muestra los lugares, jefes y objetos que han salido en la campaña y en la aventura, y la zona de cada uno. Una dificultad nueva vale para el mundo tal como está, sin volver a sortearlo. Cierra primero el juego.
 
 ach.sav in the game's Local Store folder. The achievements you have, as ticks. Close the game first.
-= ach.sav en la carpeta Local Store del juego. Los logros que tienes, como casillas. Cierra antes el juego.
+= ach.sav en la carpeta Local Store del juego. Los logros que tienes, como casillas. Cierra primero el juego.
 
 Bios
 = Biografías
 
 bios.sav in the game's Local Store folder. The bios you have, as ticks. Close the game first.
-= bios.sav en la carpeta Local Store del juego. Las biografías que tienes, como casillas. Cierra antes el juego.
+= bios.sav en la carpeta Local Store del juego. Las biografías que tienes, como casillas. Cierra primero el juego.
 
 save<number>.pak.gz of the 2023 release. Health, ammo and everything carried. Close the game first.
-= save<number>.pak.gz de la edición de 2023. Salud, munición y todo lo que llevas. Cierra antes el juego.
+= save<number>.pak.gz de la edición de 2023. Salud, munición y todo lo que llevas. Cierra primero el juego.
 
 Save.ini of the first Risk of Rain. The records kept across runs. Close the game first.
-= Save.ini del primer Risk of Rain. Los récords que se guardan entre partidas. Cierra antes el juego.
+= Save.ini del primer Risk of Rain. Los récords que se guardan entre partidas. Cierra primero el juego.
 
 Longest run
 = Partida más larga
 
 slot<n>.data of the older Steam version. Stars, upgrades and the stars on each level. Close the game first.
-= slot<n>.data de la versión antigua de Steam. Estrellas, mejoras y las estrellas de cada nivel. Cierra antes el juego.
+= slot<n>.data de la versión antigua de Steam. Estrellas, mejoras y las estrellas de cada nivel. Cierra primero el juego.
 
 Stars spent
 = Estrellas gastadas
