@@ -1,0 +1,52 @@
+!kind|Dark Cloud 2 save
+!size|659c0
+!text|0|dc2Ver4
+General>Gilda|620bc|u32|0..9999999
+Weapons>Max, right hand>Level|213f8|u16|0..99
+Weapons>Max, right hand>Attack|213fa|u16|0..500
+Weapons>Max, right hand>Durable|213fc|u16|0..99
+Weapons>Max, right hand>Flame|213fe|u16|0..300
+Weapons>Max, right hand>Chill|21400|u16|0..300
+Weapons>Max, right hand>Lightning|21402|u16|0..300
+Weapons>Max, right hand>Cyclone|21404|u16|0..300
+Weapons>Max, right hand>Smash|21406|u16|0..300
+Weapons>Max, right hand>Exorcism|21408|u16|0..300
+Weapons>Max, right hand>Beast|2140a|u16|0..300
+Weapons>Max, right hand>Scale|2140c|u16|0..300
+Weapons>Max, right hand>Synthesis points|21414|u16|0..999
+Weapons>Max, left hand>Level|21464|u16|0..99
+Weapons>Max, left hand>Attack|21466|u16|0..500
+Weapons>Max, left hand>Durable|21468|u16|0..99
+Weapons>Max, left hand>Flame|2146a|u16|0..300
+Weapons>Max, left hand>Chill|2146c|u16|0..300
+Weapons>Max, left hand>Lightning|2146e|u16|0..300
+Weapons>Max, left hand>Cyclone|21470|u16|0..300
+Weapons>Max, left hand>Smash|21472|u16|0..300
+Weapons>Max, left hand>Exorcism|21474|u16|0..300
+Weapons>Max, left hand>Beast|21476|u16|0..300
+Weapons>Max, left hand>Scale|21478|u16|0..300
+Weapons>Max, left hand>Synthesis points|21480|u16|0..999
+Weapons>Monica, right hand>Level|21784|u16|0..99
+Weapons>Monica, right hand>Attack|21786|u16|0..500
+Weapons>Monica, right hand>Durable|21788|u16|0..99
+Weapons>Monica, right hand>Flame|2178a|u16|0..300
+Weapons>Monica, right hand>Chill|2178c|u16|0..300
+Weapons>Monica, right hand>Lightning|2178e|u16|0..300
+Weapons>Monica, right hand>Cyclone|21790|u16|0..300
+Weapons>Monica, right hand>Smash|21792|u16|0..300
+Weapons>Monica, right hand>Exorcism|21794|u16|0..300
+Weapons>Monica, right hand>Beast|21796|u16|0..300
+Weapons>Monica, right hand>Scale|21798|u16|0..300
+Weapons>Monica, right hand>Synthesis points|217a0|u16|0..999
+Weapons>Monica, left hand>Level|217f0|u16|0..99
+Weapons>Monica, left hand>Attack|217f2|u16|0..500
+Weapons>Monica, left hand>Durable|217f4|u16|0..99
+Weapons>Monica, left hand>Flame|217f6|u16|0..300
+Weapons>Monica, left hand>Chill|217f8|u16|0..300
+Weapons>Monica, left hand>Lightning|217fa|u16|0..300
+Weapons>Monica, left hand>Cyclone|217fc|u16|0..300
+Weapons>Monica, left hand>Smash|217fe|u16|0..300
+Weapons>Monica, left hand>Exorcism|21800|u16|0..300
+Weapons>Monica, left hand>Beast|21802|u16|0..300
+Weapons>Monica, left hand>Scale|21804|u16|0..300
+Weapons>Monica, left hand>Synthesis points|2180c|u16|0..999

@@ -1050,6 +1050,7 @@ pub mod scrap_mechanic;
 pub mod shadowgrounds;
 pub mod spaceforce;
 mod sums;
+mod tables;
 mod text_values;
 pub mod amnesia;
 pub mod anachronox;
@@ -1221,6 +1222,15 @@ fn car_dealer_texts(t: TreeDoc) -> TreeDoc {
     let named = rows.into_iter().flatten().enumerate().filter_map(|(i, r)| Some((format!("/table_additional_systems/{i}/json_content"), Some(r.get("system_id")?.as_str()?.to_string()))));
     let named: Vec<_> = named.collect();
     t.open_texts(named)
+}
+
+/// How many of an item Troubleshooter lets a company hold isn't known, so the counts are only shown.
+#[cfg(not(target_arch = "wasm32"))]
+fn troubleshooter_items(mut t: TreeDoc) -> TreeDoc {
+    if t.view.pointer("/company/0/Vill").is_some() && t.view.pointer("/masteryMaster/0/masterName").is_some() {
+        t.editable.retain(|at, _| !(at.starts_with("/item/") && at.ends_with("/itemCount")));
+    }
+    t
 }
 
 /// Tells whether a file is of one format, and reads it.
@@ -1508,6 +1518,9 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
         if let Ok(t) = l.parse(d) {
             return Some(t);
         }
+    }
+    if let Some(t) = tables::open(d) {
+        return Some(t);
     }
     if mmbn::looks(d) {
         if let Ok(t) = mmbn::parse(d) {
@@ -1947,7 +1960,7 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
                     return Some(t);
                 }
             }
-            return sqlite::parse(d).ok().map(car_dealer_texts);
+            return sqlite::parse(d).ok().map(car_dealer_texts).map(troubleshooter_items);
         }
         // The browser version has no SQLite: the file opens as hex.
         #[cfg(target_arch = "wasm32")]

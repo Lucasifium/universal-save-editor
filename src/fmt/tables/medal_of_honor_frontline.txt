@@ -1,0 +1,24 @@
+!kind|Medal of Honor Frontline save
+!size|4040
+!big
+!text|0|GMF
+!text|8|MOHFLx
+!le|343c|u8|1|1|17
+!crc32|2040|391c|391c
+Movies>A Storm in the Port: History|343c|b0|
+Movies>A Storm in the Port: Making of|343d|b0|
+Movies>Needle in a Haystack: History|343e|b0|
+Movies>Needle in a Haystack: Making of|343f|b0|
+Movies>Several Bridges Too Far: History|3440|b0|
+Movies>Several Bridges Too Far: Making of|3441|b0|
+Movies>Rolling Thunder: History|3442|b0|
+Movies>Rolling Thunder: Making of|3443|b0|
+Movies>The Horten's Nest: History|3444|b0|
+Movies>The Horten's Nest: Making of|3445|b0|
+Movies>D-Day: History|3446|b0|
+Movies>D-Day: Making of|3447|b0|
+Movies>From the Animator's Desk|3448|b0|
+Movies>A Good Day to 'Dye'|3449|b0|
+Movies>Team Screens|344a|b0|
+Movies>The Orchestration of War|344b|b0|
+Movies>Bit-Chat|344c|b0|

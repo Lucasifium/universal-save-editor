@@ -1,0 +1,142 @@
+!kind|Dead to Rights save
+!size|ce68
+!is|c940|0a00adde
+!is|ca40|0a00adde
+!is|cb40|0a00adde
+!is|cc40|0a00adde
+!is|cd40|0a00adde
+Chapters>Slot 1|c948|u32|0..15
+Chapters>Slot 2|ca48|u32|0..15
+Chapters>Slot 3|cb48|u32|0..15
+Chapters>Slot 4|cc48|u32|0..15
+Chapters>Slot 5|cd48|u32|0..15
+Movies>Slot 1>Trailer|c94c|w0|
+Movies>Slot 1>Title Sequence|c950|w0|
+Movies>Slot 1>Last Call|c954|w0|
+Movies>Slot 1>Catching Blatz|c958|w0|
+Movies>Slot 1>Old Sparky|c95c|w0|
+Movies>Slot 1>On The Loose|c960|w0|
+Movies>Slot 1>A Late Goodbye|c964|w0|
+Movies>Slot 1>Call To Eve|c968|w0|
+Movies>Slot 1>Rooftop Escape|c96c|w0|
+Movies>Slot 1>Meeting Fohook|c970|w0|
+Movies>Slot 1>The Revelation|c974|w0|
+Movies>Slot 1>Meeting The Mayor|c978|w0|
+Movies>Slot 1>Dick's Locker|c97c|w0|
+Movies>Slot 1>The Hand-off|c980|w0|
+Movies>Slot 1>The Last Straw|c984|w0|
+Movies>Slot 1>Enter The Twins|c988|w0|
+Movies>Slot 1>Chasing The Plane|c98c|w0|
+Movies>Slot 1>Waterman's Deal|c990|w0|
+Movies>Slot 1>The End|c994|w0|
+Minigames>Slot 1>Lockpicking|c998|w0|
+Minigames>Slot 1>Hildy Dancing|c99c|w0|
+Minigames>Slot 1>Speedbag|c9a0|w0|
+Minigames>Slot 1>Weightlifting|c9a4|w0|
+Minigames>Slot 1>Arm Wrestling|c9a8|w0|
+Minigames>Slot 1>Bomb Disarming|c9ac|w0|
+Minigames>Slot 1>Drowning|c9b0|w0|
+Movies>Slot 2>Trailer|ca4c|w0|
+Movies>Slot 2>Title Sequence|ca50|w0|
+Movies>Slot 2>Last Call|ca54|w0|
+Movies>Slot 2>Catching Blatz|ca58|w0|
+Movies>Slot 2>Old Sparky|ca5c|w0|
+Movies>Slot 2>On The Loose|ca60|w0|
+Movies>Slot 2>A Late Goodbye|ca64|w0|
+Movies>Slot 2>Call To Eve|ca68|w0|
+Movies>Slot 2>Rooftop Escape|ca6c|w0|
+Movies>Slot 2>Meeting Fohook|ca70|w0|
+Movies>Slot 2>The Revelation|ca74|w0|
+Movies>Slot 2>Meeting The Mayor|ca78|w0|
+Movies>Slot 2>Dick's Locker|ca7c|w0|
+Movies>Slot 2>The Hand-off|ca80|w0|
+Movies>Slot 2>The Last Straw|ca84|w0|
+Movies>Slot 2>Enter The Twins|ca88|w0|
+Movies>Slot 2>Chasing The Plane|ca8c|w0|
+Movies>Slot 2>Waterman's Deal|ca90|w0|
+Movies>Slot 2>The End|ca94|w0|
+Minigames>Slot 2>Lockpicking|ca98|w0|
+Minigames>Slot 2>Hildy Dancing|ca9c|w0|
+Minigames>Slot 2>Speedbag|caa0|w0|
+Minigames>Slot 2>Weightlifting|caa4|w0|
+Minigames>Slot 2>Arm Wrestling|caa8|w0|
+Minigames>Slot 2>Bomb Disarming|caac|w0|
+Minigames>Slot 2>Drowning|cab0|w0|
+Movies>Slot 3>Trailer|cb4c|w0|
+Movies>Slot 3>Title Sequence|cb50|w0|
+Movies>Slot 3>Last Call|cb54|w0|
+Movies>Slot 3>Catching Blatz|cb58|w0|
+Movies>Slot 3>Old Sparky|cb5c|w0|
+Movies>Slot 3>On The Loose|cb60|w0|
+Movies>Slot 3>A Late Goodbye|cb64|w0|
+Movies>Slot 3>Call To Eve|cb68|w0|
+Movies>Slot 3>Rooftop Escape|cb6c|w0|
+Movies>Slot 3>Meeting Fohook|cb70|w0|
+Movies>Slot 3>The Revelation|cb74|w0|
+Movies>Slot 3>Meeting The Mayor|cb78|w0|
+Movies>Slot 3>Dick's Locker|cb7c|w0|
+Movies>Slot 3>The Hand-off|cb80|w0|
+Movies>Slot 3>The Last Straw|cb84|w0|
+Movies>Slot 3>Enter The Twins|cb88|w0|
+Movies>Slot 3>Chasing The Plane|cb8c|w0|
+Movies>Slot 3>Waterman's Deal|cb90|w0|
+Movies>Slot 3>The End|cb94|w0|
+Minigames>Slot 3>Lockpicking|cb98|w0|
+Minigames>Slot 3>Hildy Dancing|cb9c|w0|
+Minigames>Slot 3>Speedbag|cba0|w0|
+Minigames>Slot 3>Weightlifting|cba4|w0|
+Minigames>Slot 3>Arm Wrestling|cba8|w0|
+Minigames>Slot 3>Bomb Disarming|cbac|w0|
+Minigames>Slot 3>Drowning|cbb0|w0|
+Movies>Slot 4>Trailer|cc4c|w0|
+Movies>Slot 4>Title Sequence|cc50|w0|
+Movies>Slot 4>Last Call|cc54|w0|
+Movies>Slot 4>Catching Blatz|cc58|w0|
+Movies>Slot 4>Old Sparky|cc5c|w0|
+Movies>Slot 4>On The Loose|cc60|w0|
+Movies>Slot 4>A Late Goodbye|cc64|w0|
+Movies>Slot 4>Call To Eve|cc68|w0|
+Movies>Slot 4>Rooftop Escape|cc6c|w0|
+Movies>Slot 4>Meeting Fohook|cc70|w0|
+Movies>Slot 4>The Revelation|cc74|w0|
+Movies>Slot 4>Meeting The Mayor|cc78|w0|
+Movies>Slot 4>Dick's Locker|cc7c|w0|
+Movies>Slot 4>The Hand-off|cc80|w0|
+Movies>Slot 4>The Last Straw|cc84|w0|
+Movies>Slot 4>Enter The Twins|cc88|w0|
+Movies>Slot 4>Chasing The Plane|cc8c|w0|
+Movies>Slot 4>Waterman's Deal|cc90|w0|
+Movies>Slot 4>The End|cc94|w0|
+Minigames>Slot 4>Lockpicking|cc98|w0|
+Minigames>Slot 4>Hildy Dancing|cc9c|w0|
+Minigames>Slot 4>Speedbag|cca0|w0|
+Minigames>Slot 4>Weightlifting|cca4|w0|
+Minigames>Slot 4>Arm Wrestling|cca8|w0|
+Minigames>Slot 4>Bomb Disarming|ccac|w0|
+Minigames>Slot 4>Drowning|ccb0|w0|
+Movies>Slot 5>Trailer|cd4c|w0|
+Movies>Slot 5>Title Sequence|cd50|w0|
+Movies>Slot 5>Last Call|cd54|w0|
+Movies>Slot 5>Catching Blatz|cd58|w0|
+Movies>Slot 5>Old Sparky|cd5c|w0|
+Movies>Slot 5>On The Loose|cd60|w0|
+Movies>Slot 5>A Late Goodbye|cd64|w0|
+Movies>Slot 5>Call To Eve|cd68|w0|
+Movies>Slot 5>Rooftop Escape|cd6c|w0|
+Movies>Slot 5>Meeting Fohook|cd70|w0|
+Movies>Slot 5>The Revelation|cd74|w0|
+Movies>Slot 5>Meeting The Mayor|cd78|w0|
+Movies>Slot 5>Dick's Locker|cd7c|w0|
+Movies>Slot 5>The Hand-off|cd80|w0|
+Movies>Slot 5>The Last Straw|cd84|w0|
+Movies>Slot 5>Enter The Twins|cd88|w0|
+Movies>Slot 5>Chasing The Plane|cd8c|w0|
+Movies>Slot 5>Waterman's Deal|cd90|w0|
+Movies>Slot 5>The End|cd94|w0|
+Minigames>Slot 5>Lockpicking|cd98|w0|
+Minigames>Slot 5>Hildy Dancing|cd9c|w0|
+Minigames>Slot 5>Speedbag|cda0|w0|
+Minigames>Slot 5>Weightlifting|cda4|w0|
+Minigames>Slot 5>Arm Wrestling|cda8|w0|
+Minigames>Slot 5>Bomb Disarming|cdac|w0|
+Minigames>Slot 5>Drowning|cdb0|w0|
