@@ -1,0 +1,17 @@
+name = "Bio Menace"
+tab = "Game"
+accent = [120, 150, 60]
+kind = "Bio Menace save"
+markers = ["/Game/Gems"]
+subtitle = '''Close the game first.'''
+
+[[sections]]
+title = "Game"
+rows = [
+    ["Save name", "/Game/Save name"],
+    ["Lives", "/Game/Lives"],
+    ["Gems", "/Game/Gems"],
+    ["Score", "/Game/Score"],
+    ["Next extra life at", "/Game/Next extra life at"],
+    ["Level", "/Game/Level"],
+]

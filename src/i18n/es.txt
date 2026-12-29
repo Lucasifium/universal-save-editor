@@ -73754,11 +73754,11 @@ Potions and grenades
 PlayerSaveSlot files from %LOCALAPPDATA%\CrashBandicoot4\Saved\SaveGames. Lives and Wumpa Fruit, the skins, and the gems and relics of every level played. Close the game first.
 = Archivos PlayerSaveSlot de %LOCALAPPDATA%\CrashBandicoot4\Saved\SaveGames. Vidas y frutas Wumpa, los aspectos, y las gemas y reliquias de cada nivel jugado. Cierra primero el juego.
 
-game.sav from steamapps\common\Troubleshooter\Release\bin\saves. The company's money, statements, crafting materials and combat supplies. Close the game first.
-= game.sav de steamapps\common\Troubleshooter\Release\bin\saves. El dinero, las declaraciones, los materiales de fabricación y los suministros de combate de la compañía. Cierra primero el juego.
+game.sav from steamapps\common\Troubleshooter\Release\bin\saves. The company's money. Statements, crafting materials and combat supplies are shown. Close the game first.
+= game.sav de steamapps\common\Troubleshooter\Release\bin\saves. El dinero de la compañía. Las declaraciones, los materiales de fabricación y los suministros de combate solo se muestran. Cierra primero el juego.
 
-Game screen: money, statements, crafting materials, potions and grenades
-= Pantalla del juego: dinero, declaraciones, materiales de fabricación, pociones y granadas
+Game screen: money, with statements, crafting materials, potions and grenades to look at
+= Pantalla del juego: dinero, con declaraciones, materiales de fabricación, pociones y granadas solo para consultar
 
 40% of the Wumpa Fruit
 = 40 % de las frutas Wumpa
@@ -73769,8 +73769,8 @@ Game screen: money, statements, crafting materials, potions and grenades
 80% of the Wumpa Fruit
 = 80 % de las frutas Wumpa
 
-SaveGame files from Documents\My Games\Bates\Saved\SaveGames. The traits of each character, and their relationships to look at. The save numbers the characters and traits instead of naming them. Close the game first.
-= Archivos SaveGame de Documents\My Games\Bates\Saved\SaveGames. Los rasgos de cada personaje y sus relaciones, solo para consultar. La partida numera los personajes y los rasgos en vez de nombrarlos. Cierra primero el juego.
+SaveGame files from Documents\My Games\Bates\Saved\SaveGames. Clues and collectibles you have found. The traits and relationships of each character are shown. The save numbers the characters and traits instead of naming them. Close the game first.
+= Archivos SaveGame de Documents\My Games\Bates\Saved\SaveGames. Las pistas y los coleccionables que has encontrado. Los rasgos y las relaciones de cada personaje solo se muestran. La partida numera los personajes y los rasgos en vez de nombrarlos. Cierra primero el juego.
 
 The .sav files in %LOCALAPPDATA%\O2\Saved\SaveGames. Green and red helidium, the level of weapon modules, skills and health. The other things you carry are shown. Close the game first.
 = Los archivos .sav de %LOCALAPPDATA%\O2\Saved\SaveGames. Helidio verde y rojo, el nivel de los módulos de armas, las habilidades y la salud. Lo demás que llevas solo se muestra. Cierra primero el juego.
@@ -73781,8 +73781,8 @@ Game screen: lives, Wumpa Fruit, the skins, and the gems, relics and tapes of ev
 Game screen: green and red helidium, weapon module upgrades, skills and health
 = Pantalla del juego: helidio verde y rojo, mejoras de los módulos de armas, habilidades y salud
 
-Game screen: the traits of each character, and their relationships to look at
-= Pantalla del juego: los rasgos de cada personaje y sus relaciones, solo para consultar
+Game screen: clues and collectibles, with the traits and relationships of each character to look at
+= Pantalla del juego: pistas y coleccionables, con los rasgos y las relaciones de cada personaje solo para consultar
 
 Character 7
 = Personaje 7
@@ -75733,9 +75733,6 @@ VR
 Midas's Testament
 = Midas's Testament
 
-<save>.vms or .dci
-= <partida>.vms o .dci
-
 BASLUS-21503GODHD000 and up inside the save folder
 = BASLUS-21503GODHD000 y siguientes en la carpeta de la partida
 
@@ -76600,9 +76597,6 @@ Mixes
 Two-player games
 = Juegos para dos
 
-Minigames
-= Minijuegos
-
 Microgames
 = Microjuegos
 
@@ -76905,6 +76899,264 @@ Game screen: money and items
 
 Game screen: toilet paper and premium coins
 = Pantalla del juego: papel higiénico y monedas premium
+
+Ankhs
+= Anjs
+
+Death ray
+= Rayo de la muerte
+
+Fighter level
+= Nivel de guerrero
+
+Fire bombs
+= Bombas incendiarias
+
+Light saber
+= Sable de luz
+
+Mage experience
+= Experiencia de mago
+
+Mage level
+= Nivel de mago
+
+Money (hundreds)
+= Dinero (en cientos)
+
+Next extra life at
+= Próxima vida extra a los
+
+Nukes
+= Bombas nucleares
+
+Plasma rifle
+= Rifle de plasma
+
+Rogue experience
+= Experiencia de pícaro
+
+Rogue level
+= Nivel de pícaro
+
+Troop 1
+= Tropa 1
+
+Troop 2
+= Tropa 2
+
+Troop 3
+= Tropa 3
+
+Troop 4
+= Tropa 4
+
+Troop 5
+= Tropa 5
+
+Game screen: gold, experience, hit points, mana and attributes
+= Pantalla del juego: oro, experiencia, puntos de vida, maná y atributos
+
+Game screen: health, bolts, nukes, potions and keys
+= Pantalla del juego: salud, rayos, bombas nucleares, pociones y llaves
+
+Game screen: hit points, attributes, levels and experience of the party
+= Pantalla del juego: puntos de vida, atributos, niveles y experiencia del grupo
+
+Game screen: hit points, magic, skill levels and experience of the party
+= Pantalla del juego: puntos de vida, magia, niveles de habilidad y experiencia del grupo
+
+Game screen: lives, gems and score
+= Pantalla del juego: vidas, gemas y puntuación
+
+Game screen: lives, health, ankhs, score and difficulty
+= Pantalla del juego: vidas, salud, anjs, puntuación y dificultad
+
+Game screen: minutes left and hit points
+= Pantalla del juego: minutos restantes y puntos de vida
+
+Game screen: the experience of every unit
+= Pantalla del juego: la experiencia de cada unidad
+
+Game screen: the money and loan of every company
+= Pantalla del juego: el dinero y el préstamo de cada empresa
+
+Game screen: the resources of every player, and the experience, skills and armies of every hero
+= Pantalla del juego: los recursos de cada jugador, y la experiencia, las habilidades y los ejércitos de cada héroe
+
+Game screen: health and energy
+= Pantalla del juego: salud y energía
+
+Health and ammo of a saved game. The save numbers its kinds of ammo and does not name them. Close the game first.
+= Salud y munición de una partida guardada. La partida numera los tipos de munición, pero no los nombra. Cierra primero el juego.
+
+Health, armor and ammo of a saved game. The save numbers its kinds of ammo and does not name them. Close the game first.
+= Salud, armadura y munición de una partida guardada. La partida numera los tipos de munición, pero no los nombra. Cierra primero el juego.
+
+Health and ammo of a saved game. Close the game first.
+= Salud y munición de una partida guardada. Cierra primero el juego.
+
+Health, armor and ammo of a saved game. Close the game first.
+= Salud, armadura y munición de una partida guardada. Cierra primero el juego.
+
+Health and energy of a saved game. Close the game first.
+= Salud y energía de una partida guardada. Cierra primero el juego.
+
+Ammo type 1
+= Munición tipo 1
+
+Ammo type 7
+= Munición tipo 7
+
+Ammo type 8
+= Munición tipo 8
+
+Ammo type 9
+= Munición tipo 9
+
+Ammo type 10
+= Munición tipo 10
+
+Ammo type 11
+= Munición tipo 11
+
+Ammo type 12
+= Munición tipo 12
+
+Ammo type 13
+= Munición tipo 13
+
+Ammo type 14
+= Munición tipo 14
+
+Ammo type 15
+= Munición tipo 15
+
+Ammo type 16
+= Munición tipo 16
+
+Ammo type 17
+= Munición tipo 17
+
+Ammo type 18
+= Munición tipo 18
+
+Ammo type 19
+= Munición tipo 19
+
+Ammo type 20
+= Munición tipo 20
+
+Laser cannon
+= Cañón láser
+
+Bullgut
+= Bullgut
+
+Juggernaut
+= Juggernaut
+
+Shredder
+= Trituradora
+
+Energy grenades
+= Granadas de energía
+
+Kato grenades
+= Granadas Kato
+
+MAC-10
+= MAC-10
+
+TOW launcher
+= Lanzamisiles TOW
+
+HK MP5SD with silencer
+= HK MP5SD con silenciador
+
+Karabiner 98k with scope
+= Karabiner 98k con mira telescópica
+
+M4 with scope
+= M4 con mira telescópica
+
+Shotgun shells (8-round gun)
+= Cartuchos de escopeta (arma de 8 disparos)
+
+Shotgun shells (10-round gun)
+= Cartuchos de escopeta (arma de 10 disparos)
+
+Shotgun shells (20-round gun)
+= Cartuchos de escopeta (arma de 20 disparos)
+
+KQ6SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= KQ6SG.000 y siguientes en la carpeta del juego. Puntuación y objetos que llevas. Cierra primero el juego.
+
+LB2SG.000 and up in the game's folder. Items carried. Close the game first.
+= LB2SG.000 y siguientes en la carpeta del juego. Objetos que llevas. Cierra primero el juego.
+
+LSL5SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= LSL5SG.000 y siguientes en la carpeta del juego. Puntuación y objetos que llevas. Cierra primero el juego.
+
+LSL6SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= LSL6SG.000 y siguientes en la carpeta del juego. Puntuación y objetos que llevas. Cierra primero el juego.
+
+SQ4SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= SQ4SG.000 y siguientes en la carpeta del juego. Puntuación y objetos que llevas. Cierra primero el juego.
+
+SQ5SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= SQ5SG.000 y siguientes en la carpeta del juego. Puntuación y objetos que llevas. Cierra primero el juego.
+
+_saveslot<n>_autosave.bundle from Documents\\Telltale Games\\<the game>. What happened in each episode, yes or no. Close the game first.
+= _saveslot<n>_autosave.bundle de Documents\Telltale Games\<el juego>. Lo que pasó en cada episodio, sí o no. Cierra primero el juego.
+
+_saveslot<n>_autosave.bundle from Documents\\Telltale Games\\<the game>. What happened in each episode, yes or no, and the items carried. Close the game first.
+= _saveslot<n>_autosave.bundle de Documents\Telltale Games\<el juego>. Lo que pasó en cada episodio, sí o no, y los objetos que llevas. Cierra primero el juego.
+
+_saveslot<n>_autosave.bundle from Documents\\Telltale Games\\<the game>. Fiona's money, the items she carries, and what happened in each episode. Close the game first.
+= _saveslot<n>_autosave.bundle de Documents\Telltale Games\<el juego>. El dinero de Fiona, los objetos que lleva y lo que pasó en cada episodio. Cierra primero el juego.
+
+Game screen: what happened in each episode
+= Pantalla del juego: lo que pasó en cada episodio
+
+Game screen: what happened in each episode, and the items carried
+= Pantalla del juego: lo que pasó en cada episodio y los objetos que llevas
+
+Game screen: Fiona's money and items, and what happened in each episode
+= Pantalla del juego: el dinero y los objetos de Fiona, y lo que pasó en cada episodio
+
+Game screen: timber, clay, metal and knowledge points of every player
+= Pantalla del juego: madera, arcilla, metal y puntos de conocimiento de cada jugador
+
+<name>.txt from AppData\\LocalLow\\Wield Interactive\\The Fertile Crescent\\Saves. Timber, clay, metal and knowledge points of every player. Close the game first.
+= <name>.txt de AppData\LocalLow\Wield Interactive\The Fertile Crescent\Saves. Madera, arcilla, metal y puntos de conocimiento de cada jugador. Cierra primero el juego.
+
+Episode 4
+= Episodio 4
+
+Episode 5
+= Episodio 5
+
+Episode 7
+= Episodio 7
+
+Season One
+= Primera temporada
+
+400 Days
+= 400 Days
+
+Happened
+= Ocurrió
+
+Timber
+= Madera
+
+Knowledge points
+= Puntos de conocimiento
+
+Fiona
+= Fiona
 
 Boulders cleared
 = Rocas despejadas

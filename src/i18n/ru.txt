@@ -73752,11 +73752,11 @@ Potions and grenades
 PlayerSaveSlot files from %LOCALAPPDATA%\CrashBandicoot4\Saved\SaveGames. Lives and Wumpa Fruit, the skins, and the gems and relics of every level played. Close the game first.
 = Файлы PlayerSaveSlot из %LOCALAPPDATA%\CrashBandicoot4\Saved\SaveGames. Жизни и фрукты вумпа, облики, а также кристаллы и реликвии каждого пройденного уровня. Сначала закройте игру.
 
-game.sav from steamapps\common\Troubleshooter\Release\bin\saves. The company's money, statements, crafting materials and combat supplies. Close the game first.
-= game.sav из steamapps\common\Troubleshooter\Release\bin\saves. Деньги, заявления, материалы для создания и боевые припасы компании. Сначала закройте игру.
+game.sav from steamapps\common\Troubleshooter\Release\bin\saves. The company's money. Statements, crafting materials and combat supplies are shown. Close the game first.
+= game.sav из steamapps\common\Troubleshooter\Release\bin\saves. Деньги компании. Заявления, материалы для создания и боевые припасы только показаны. Сначала закройте игру.
 
-Game screen: money, statements, crafting materials, potions and grenades
-= Экран игры: деньги, заявления, материалы для создания, зелья и гранаты
+Game screen: money, with statements, crafting materials, potions and grenades to look at
+= Экран игры: деньги, а также заявления, материалы для создания, зелья и гранаты для просмотра
 
 40% of the Wumpa Fruit
 = 40% фруктов вумпа
@@ -73767,8 +73767,8 @@ Game screen: money, statements, crafting materials, potions and grenades
 80% of the Wumpa Fruit
 = 80% фруктов вумпа
 
-SaveGame files from Documents\My Games\Bates\Saved\SaveGames. The traits of each character, and their relationships to look at. The save numbers the characters and traits instead of naming them. Close the game first.
-= Файлы SaveGame из Documents\My Games\Bates\Saved\SaveGames. Черты каждого персонажа, а также их отношения для просмотра. В сохранении персонажи и черты пронумерованы, а не названы. Сначала закройте игру.
+SaveGame files from Documents\My Games\Bates\Saved\SaveGames. Clues and collectibles you have found. The traits and relationships of each character are shown. The save numbers the characters and traits instead of naming them. Close the game first.
+= Файлы SaveGame из Documents\My Games\Bates\Saved\SaveGames. Найденные улики и коллекционные предметы. Черты и отношения каждого персонажа только показаны. В сохранении персонажи и черты пронумерованы, а не названы. Сначала закройте игру.
 
 The .sav files in %LOCALAPPDATA%\O2\Saved\SaveGames. Green and red helidium, the level of weapon modules, skills and health. The other things you carry are shown. Close the game first.
 = Файлы .sav из %LOCALAPPDATA%\O2\Saved\SaveGames. Зелёный и красный гелидий, уровень модулей оружия, навыки и здоровье. Остальные вещи при себе только показаны. Сначала закройте игру.
@@ -73779,8 +73779,8 @@ Game screen: lives, Wumpa Fruit, the skins, and the gems, relics and tapes of ev
 Game screen: green and red helidium, weapon module upgrades, skills and health
 = Экран игры: зелёный и красный гелидий, улучшения модулей оружия, навыки и здоровье
 
-Game screen: the traits of each character, and their relationships to look at
-= Экран игры: черты каждого персонажа, а также их отношения для просмотра
+Game screen: clues and collectibles, with the traits and relationships of each character to look at
+= Экран игры: улики и коллекционные предметы, а также черты и отношения каждого персонажа для просмотра
 
 Character 7
 = Персонаж 7
@@ -75731,9 +75731,6 @@ VR
 Midas's Testament
 = Midas's Testament
 
-<save>.vms or .dci
-= <сохранение>.vms или .dci
-
 BASLUS-21503GODHD000 and up inside the save folder
 = BASLUS-21503GODHD000 и далее в папке сохранения
 
@@ -76598,9 +76595,6 @@ Mixes
 Two-player games
 = Игры на двоих
 
-Minigames
-= Мини-игры
-
 Microgames
 = Микроигры
 
@@ -76903,6 +76897,264 @@ Game screen: money and items
 
 Game screen: toilet paper and premium coins
 = Экран игры: туалетная бумага и премиум-монеты
+
+Ankhs
+= Анкхи
+
+Death ray
+= Луч смерти
+
+Fighter level
+= Уровень бойца
+
+Fire bombs
+= Зажигательные бомбы
+
+Light saber
+= Световой меч
+
+Mage experience
+= Опыт мага
+
+Mage level
+= Уровень мага
+
+Money (hundreds)
+= Деньги (в сотнях)
+
+Next extra life at
+= Следующая жизнь при
+
+Nukes
+= Ядерные бомбы
+
+Plasma rifle
+= Плазменная винтовка
+
+Rogue experience
+= Опыт разбойника
+
+Rogue level
+= Уровень разбойника
+
+Troop 1
+= Отряд 1
+
+Troop 2
+= Отряд 2
+
+Troop 3
+= Отряд 3
+
+Troop 4
+= Отряд 4
+
+Troop 5
+= Отряд 5
+
+Game screen: gold, experience, hit points, mana and attributes
+= Экран игры: золото, опыт, очки здоровья, мана и характеристики
+
+Game screen: health, bolts, nukes, potions and keys
+= Экран игры: здоровье, молнии, ядерные бомбы, зелья и ключи
+
+Game screen: hit points, attributes, levels and experience of the party
+= Экран игры: очки здоровья, характеристики, уровни и опыт отряда
+
+Game screen: hit points, magic, skill levels and experience of the party
+= Экран игры: очки здоровья, магия, уровни навыков и опыт отряда
+
+Game screen: lives, gems and score
+= Экран игры: жизни, самоцветы и очки
+
+Game screen: lives, health, ankhs, score and difficulty
+= Экран игры: жизни, здоровье, анкхи, очки и сложность
+
+Game screen: minutes left and hit points
+= Экран игры: оставшиеся минуты и очки здоровья
+
+Game screen: the experience of every unit
+= Экран игры: опыт каждого отряда
+
+Game screen: the money and loan of every company
+= Экран игры: деньги и кредит каждой компании
+
+Game screen: the resources of every player, and the experience, skills and armies of every hero
+= Экран игры: ресурсы каждого игрока, а также опыт, навыки и армии каждого героя
+
+Game screen: health and energy
+= Экран игры: здоровье и энергия
+
+Health and ammo of a saved game. The save numbers its kinds of ammo and does not name them. Close the game first.
+= Здоровье и боеприпасы из сохранённой игры. Виды боеприпасов в сохранении обозначены номерами, без названий. Сначала закройте игру.
+
+Health, armor and ammo of a saved game. The save numbers its kinds of ammo and does not name them. Close the game first.
+= Здоровье, броня и боеприпасы из сохранённой игры. Виды боеприпасов в сохранении обозначены номерами, без названий. Сначала закройте игру.
+
+Health and ammo of a saved game. Close the game first.
+= Здоровье и боеприпасы из сохранённой игры. Сначала закройте игру.
+
+Health, armor and ammo of a saved game. Close the game first.
+= Здоровье, броня и боеприпасы из сохранённой игры. Сначала закройте игру.
+
+Health and energy of a saved game. Close the game first.
+= Здоровье и энергия из сохранённой игры. Сначала закройте игру.
+
+Ammo type 1
+= Боеприпасы, тип 1
+
+Ammo type 7
+= Боеприпасы, тип 7
+
+Ammo type 8
+= Боеприпасы, тип 8
+
+Ammo type 9
+= Боеприпасы, тип 9
+
+Ammo type 10
+= Боеприпасы, тип 10
+
+Ammo type 11
+= Боеприпасы, тип 11
+
+Ammo type 12
+= Боеприпасы, тип 12
+
+Ammo type 13
+= Боеприпасы, тип 13
+
+Ammo type 14
+= Боеприпасы, тип 14
+
+Ammo type 15
+= Боеприпасы, тип 15
+
+Ammo type 16
+= Боеприпасы, тип 16
+
+Ammo type 17
+= Боеприпасы, тип 17
+
+Ammo type 18
+= Боеприпасы, тип 18
+
+Ammo type 19
+= Боеприпасы, тип 19
+
+Ammo type 20
+= Боеприпасы, тип 20
+
+Laser cannon
+= Лазерная пушка
+
+Bullgut
+= Bullgut
+
+Juggernaut
+= Джаггернаут
+
+Shredder
+= Шреддер
+
+Energy grenades
+= Энергетические гранаты
+
+Kato grenades
+= Гранаты Като
+
+MAC-10
+= MAC-10
+
+TOW launcher
+= Пусковая установка TOW
+
+HK MP5SD with silencer
+= HK MP5SD с глушителем
+
+Karabiner 98k with scope
+= Karabiner 98k с оптическим прицелом
+
+M4 with scope
+= M4 с оптическим прицелом
+
+Shotgun shells (8-round gun)
+= Патроны для дробовика (оружие на 8 патронов)
+
+Shotgun shells (10-round gun)
+= Патроны для дробовика (оружие на 10 патронов)
+
+Shotgun shells (20-round gun)
+= Патроны для дробовика (оружие на 20 патронов)
+
+KQ6SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= KQ6SG.000 и далее в папке самой игры. Счёт и предметы при себе. Сначала закройте игру.
+
+LB2SG.000 and up in the game's folder. Items carried. Close the game first.
+= LB2SG.000 и далее в папке самой игры. Предметы при себе. Сначала закройте игру.
+
+LSL5SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= LSL5SG.000 и далее в папке самой игры. Счёт и предметы при себе. Сначала закройте игру.
+
+LSL6SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= LSL6SG.000 и далее в папке самой игры. Счёт и предметы при себе. Сначала закройте игру.
+
+SQ4SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= SQ4SG.000 и далее в папке самой игры. Счёт и предметы при себе. Сначала закройте игру.
+
+SQ5SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= SQ5SG.000 и далее в папке самой игры. Счёт и предметы при себе. Сначала закройте игру.
+
+_saveslot<n>_autosave.bundle from Documents\\Telltale Games\\<the game>. What happened in each episode, yes or no. Close the game first.
+= _saveslot<n>_autosave.bundle из Documents\Telltale Games\<игра>. Что произошло в каждом эпизоде: да или нет. Сначала закройте игру.
+
+_saveslot<n>_autosave.bundle from Documents\\Telltale Games\\<the game>. What happened in each episode, yes or no, and the items carried. Close the game first.
+= _saveslot<n>_autosave.bundle из Documents\Telltale Games\<игра>. Что произошло в каждом эпизоде: да или нет, и предметы при себе. Сначала закройте игру.
+
+_saveslot<n>_autosave.bundle from Documents\\Telltale Games\\<the game>. Fiona's money, the items she carries, and what happened in each episode. Close the game first.
+= _saveslot<n>_autosave.bundle из Documents\Telltale Games\<игра>. Деньги Фионы, предметы при ней и что произошло в каждом эпизоде. Сначала закройте игру.
+
+Game screen: what happened in each episode
+= Экран игры: что произошло в каждом эпизоде
+
+Game screen: what happened in each episode, and the items carried
+= Экран игры: что произошло в каждом эпизоде и предметы при себе
+
+Game screen: Fiona's money and items, and what happened in each episode
+= Экран игры: деньги и предметы Фионы и что произошло в каждом эпизоде
+
+Game screen: timber, clay, metal and knowledge points of every player
+= Экран игры: древесина, глина, металл и очки знаний каждого игрока
+
+<name>.txt from AppData\\LocalLow\\Wield Interactive\\The Fertile Crescent\\Saves. Timber, clay, metal and knowledge points of every player. Close the game first.
+= <name>.txt из AppData\LocalLow\Wield Interactive\The Fertile Crescent\Saves. Древесина, глина, металл и очки знаний каждого игрока. Сначала закройте игру.
+
+Episode 4
+= Эпизод 4
+
+Episode 5
+= Эпизод 5
+
+Episode 7
+= Эпизод 7
+
+Season One
+= Первый сезон
+
+400 Days
+= 400 Days
+
+Happened
+= Произошло
+
+Timber
+= Древесина
+
+Knowledge points
+= Очки знаний
+
+Fiona
+= Фиона
 
 Boulders cleared
 = Убранные валуны

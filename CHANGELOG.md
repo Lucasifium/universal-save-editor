@@ -2,6 +2,62 @@
 
 ## Unreleased
 
+- New game: Tales from the Borderlands (Fiona's money and items, and what happened in each episode).
+- New game: The Wolf Among Us (what happened in each episode).
+- New game: Batman: The Telltale Series (what happened in each episode).
+- New game: Minecraft: Story Mode (what happened in each episode).
+- New game: Minecraft: Story Mode - Season Two (what happened in each episode).
+- New game: The Walking Dead: Season Two (what happened in each episode, and the items carried).
+- New game: TFC: The Fertile Crescent (timber, clay, metal and knowledge points of every player).
+- New game: King's Quest VI: Heir Today, Gone Tomorrow (score and items carried).
+- New game: Laura Bow in The Dagger of Amon Ra (items carried).
+- New game: Leisure Suit Larry 5: Passionate Patti Does a Little Undercover Work (score and items carried).
+- New game: Leisure Suit Larry 6: Shape Up or Slip Out! (score and items carried).
+- New game: Space Quest IV: Roger Wilco and the Time Rippers (score and items carried).
+- New game: Space Quest V: The Next Mutation (score and items carried).
+- Gabriel Knight: Sins of the Fathers: saves of the first 1993 release open too.
+- New game: Aliens versus Predator 2 (health, armor and ammo).
+- New game: Aliens versus Predator 2: Primal Hunt (health, armor and ammo).
+- New game: Armed Forces Corp. (health and ammo).
+- New game: Army Ranger: Mogadishu (health and ammo).
+- New game: Battlestrike: Shadow of Stalingrad (health and ammo).
+- New game: CTU: Marine Sharpshooter (health and ammo).
+- New game: Code of Honor 2: Conspiracy Island (health and ammo).
+- New game: Contract J.A.C.K. (health, armor and ammo).
+- New game: Die Hard: Nakatomi Plaza (health and ammo).
+- New game: Elite Forces: Navy SEALs (health and ammo).
+- New game: Elite Forces: Navy SEALs - Weapons of Mass Destruction (health and ammo).
+- New game: Marine Sharpshooter II: Jungle Warfare (health and ammo).
+- New game: Mob Enforcer (health, armor and ammo).
+- New game: NINA: Agent Chronicles (health, armor and ammo).
+- New game: No One Lives Forever (health, armor and ammo).
+- New game: No One Lives Forever 2: A Spy in H.A.R.M.'s Way (health, armor and ammo).
+- New game: Operation Thunderstorm (health and ammo).
+- New game: Shogo: Mobile Armor Division (health, armor and ammo).
+- New game: TRON 2.0 (health and energy).
+- New game: Terrorist Takedown 2: US Navy SEALs (health and ammo).
+- New game: Terrorist Takedown 3 (health and ammo).
+- New game: The Royal Marines Commando (health and ammo).
+- New game: Vietnam 2: Special Assignment (health, armor and ammo).
+- New game: Vietnam: Black Ops (health and ammo).
+- New game: Wolfschanze 2 (health and ammo).
+- New game: World War II Sniper: Call to Victory (health and ammo).
+- Quake II RTX saves open in the Quake II screen.
+- Eye of the Beholder saves open after the party has been put in another order.
+- New screen: Bio Menace (lives, gems and score).
+- New screen: Curse of the Catacombs (health, bolts, nukes, potions and keys).
+- New screen: Kiloblaster (score).
+- New screen: Prince of Persia (1989) (minutes left and hit points).
+- New screen: SimTower (money).
+- New screen: Rise of the Triad: Dark War (lives, health, ankhs, score and difficulty).
+- New screen: Heroes of Might and Magic (the resources of every player, and the experience, skills and armies of every hero).
+- New screen: Fantasy General (the experience of every unit).
+- New screen: Ravenloft: Strahd's Possession (hit points, attributes, levels and experience of the party).
+- New screen: Transport Tycoon (the money and loan of every company).
+- New screen: Abuse (health and ammo).
+- New screen: Lands of Lore: The Throne of Chaos (hit points, magic, skill levels and experience of the party).
+- New screen: Eye of the Beholder II: The Legend of Darkmoon (hit points, food, level, experience, attributes and alignment of every character).
+- New screen: Moria (gold, experience, hit points, mana and attributes).
 - New game: Aporia: Beyond the Valley (the energy of the vial).
 - New game: Codename: Iceman (score and carried items).
 - New game: Commander Keen: Invasion of the Vorticons (lives, ammo, score, ship parts and finished levels).
@@ -83,7 +139,7 @@
 - Super Mario Bros. Remastered: new game screen for the world and level you continue from, lives, coins and score.
 - Tomb Raider: The Dagger of Xian: new game screen for health, medipacks, flares and shotgun shells.
 - Bloodstained: Ritual of the Night: a new screen for coins, health and magic, the rank and grade of every shard, and the bag, with weapons, armor, food and materials to add.
-- New games: Crash Bandicoot 4: It's About Time (lives, skins, and the gems and relics of every level), Until Dawn (2024) (character traits), Outcast: A New Beginning (helidium, weapon modules, skills and health) and Troubleshooter: Abandoned Children (money, statements, materials, potions and grenades).
+- New games: Crash Bandicoot 4: It's About Time (lives, skins, and the gems and relics of every level), Until Dawn (2024) (clues and collectibles), Outcast: A New Beginning (helidium, weapon modules, skills and health) and Troubleshooter: Abandoned Children (money).
 - New game: Over the Hill (the distance of each vehicle, and the areas).
 - New game: SIGNALIS (health, healing items, ammunition and the rounds in each weapon, read from the picture the save is kept in).
 - New game: Stray (badges and memories to tick).

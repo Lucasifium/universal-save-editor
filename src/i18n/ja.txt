@@ -73757,11 +73757,11 @@ Potions and grenades
 PlayerSaveSlot files from %LOCALAPPDATA%\CrashBandicoot4\Saved\SaveGames. Lives and Wumpa Fruit, the skins, and the gems and relics of every level played. Close the game first.
 = %LOCALAPPDATA%\CrashBandicoot4\Saved\SaveGames の PlayerSaveSlot ファイル。残機とウンパフルーツ、スキン、プレイした各レベルのダイヤとレリック。先にゲームを終了してください。
 
-game.sav from steamapps\common\Troubleshooter\Release\bin\saves. The company's money, statements, crafting materials and combat supplies. Close the game first.
-= steamapps\common\Troubleshooter\Release\bin\saves の game.sav。会社の所持金、記録文書、クラフト素材、戦闘用の消耗品。先にゲームを終了してください。
+game.sav from steamapps\common\Troubleshooter\Release\bin\saves. The company's money. Statements, crafting materials and combat supplies are shown. Close the game first.
+= steamapps\common\Troubleshooter\Release\bin\saves の game.sav。会社の所持金。記録文書、クラフト素材、戦闘用の消耗品は表示のみです。先にゲームを終了してください。
 
-Game screen: money, statements, crafting materials, potions and grenades
-= ゲーム画面：所持金、記録文書、クラフト素材、ポーション、グレネード
+Game screen: money, with statements, crafting materials, potions and grenades to look at
+= ゲーム画面：所持金と、表示のみの記録文書、クラフト素材、ポーション、グレネード
 
 40% of the Wumpa Fruit
 = ウンパフルーツ 40%
@@ -73772,8 +73772,8 @@ Game screen: money, statements, crafting materials, potions and grenades
 80% of the Wumpa Fruit
 = ウンパフルーツ 80%
 
-SaveGame files from Documents\My Games\Bates\Saved\SaveGames. The traits of each character, and their relationships to look at. The save numbers the characters and traits instead of naming them. Close the game first.
-= Documents\My Games\Bates\Saved\SaveGames の SaveGame ファイル。各キャラクターの性格と、表示のみの関係。セーブデータではキャラクターと性格が名前ではなく番号で保存されています。先にゲームを終了してください。
+SaveGame files from Documents\My Games\Bates\Saved\SaveGames. Clues and collectibles you have found. The traits and relationships of each character are shown. The save numbers the characters and traits instead of naming them. Close the game first.
+= Documents\My Games\Bates\Saved\SaveGames の SaveGame ファイル。見つけた手がかりと収集品。各キャラクターの性格と関係は表示のみです。セーブデータではキャラクターと性格が名前ではなく番号で保存されています。先にゲームを終了してください。
 
 The .sav files in %LOCALAPPDATA%\O2\Saved\SaveGames. Green and red helidium, the level of weapon modules, skills and health. The other things you carry are shown. Close the game first.
 = %LOCALAPPDATA%\O2\Saved\SaveGames の .sav ファイル。緑と赤のヘリジウム、武器モジュールのレベル、スキル、体力。そのほかの持ち物は表示のみです。先にゲームを終了してください。
@@ -73784,8 +73784,8 @@ Game screen: lives, Wumpa Fruit, the skins, and the gems, relics and tapes of ev
 Game screen: green and red helidium, weapon module upgrades, skills and health
 = ゲーム画面：緑と赤のヘリジウム、武器モジュールの強化、スキル、体力
 
-Game screen: the traits of each character, and their relationships to look at
-= ゲーム画面：各キャラクターの性格と、表示のみの関係
+Game screen: clues and collectibles, with the traits and relationships of each character to look at
+= ゲーム画面：手がかりと収集品、表示のみの各キャラクターの性格と関係
 
 Character 7
 = キャラクター 7
@@ -75736,9 +75736,6 @@ VR
 Midas's Testament
 = Midas's Testament
 
-<save>.vms or .dci
-= <セーブ>.vms または .dci
-
 BASLUS-21503GODHD000 and up inside the save folder
 = セーブフォルダー内のBASLUS-21503GODHD000以降
 
@@ -76603,9 +76600,6 @@ Mixes
 Two-player games
 = 2人用ゲーム
 
-Minigames
-= ミニゲーム
-
 Microgames
 = プチゲーム
 
@@ -76908,6 +76902,264 @@ Game screen: money and items
 
 Game screen: toilet paper and premium coins
 = ゲーム画面：トイレットペーパーとプレミアムコイン
+
+Ankhs
+= アンク
+
+Death ray
+= デスレイ
+
+Fighter level
+= ファイターのレベル
+
+Fire bombs
+= 火炎弾
+
+Light saber
+= ライトセーバー
+
+Mage experience
+= メイジの経験値
+
+Mage level
+= メイジのレベル
+
+Money (hundreds)
+= お金（百単位）
+
+Next extra life at
+= 次の残機追加スコア
+
+Nukes
+= 核爆弾
+
+Plasma rifle
+= プラズマライフル
+
+Rogue experience
+= ローグの経験値
+
+Rogue level
+= ローグのレベル
+
+Troop 1
+= 部隊1
+
+Troop 2
+= 部隊2
+
+Troop 3
+= 部隊3
+
+Troop 4
+= 部隊4
+
+Troop 5
+= 部隊5
+
+Game screen: gold, experience, hit points, mana and attributes
+= ゲーム画面: 金、経験値、ヒットポイント、マナ、能力値
+
+Game screen: health, bolts, nukes, potions and keys
+= ゲーム画面: 体力、ボルト、核爆弾、ポーション、鍵
+
+Game screen: hit points, attributes, levels and experience of the party
+= ゲーム画面: パーティのヒットポイント、能力値、レベル、経験値
+
+Game screen: hit points, magic, skill levels and experience of the party
+= ゲーム画面: パーティのヒットポイント、魔法、スキルレベル、経験値
+
+Game screen: lives, gems and score
+= ゲーム画面: 残機、宝石、スコア
+
+Game screen: lives, health, ankhs, score and difficulty
+= ゲーム画面: 残機、体力、アンク、スコア、難易度
+
+Game screen: minutes left and hit points
+= ゲーム画面: 残り時間とヒットポイント
+
+Game screen: the experience of every unit
+= ゲーム画面: 各ユニットの経験値
+
+Game screen: the money and loan of every company
+= ゲーム画面: 各会社の所持金と借入金
+
+Game screen: the resources of every player, and the experience, skills and armies of every hero
+= ゲーム画面: 各プレイヤーの資源、各ヒーローの経験値、スキル、軍隊
+
+Game screen: health and energy
+= ゲーム画面: 体力、エネルギー
+
+Health and ammo of a saved game. The save numbers its kinds of ammo and does not name them. Close the game first.
+= セーブデータの体力と弾薬。セーブデータでは弾薬の種類は番号だけで、名前はありません。先にゲームを終了してください。
+
+Health, armor and ammo of a saved game. The save numbers its kinds of ammo and does not name them. Close the game first.
+= セーブデータの体力、アーマー、弾薬。セーブデータでは弾薬の種類は番号だけで、名前はありません。先にゲームを終了してください。
+
+Health and ammo of a saved game. Close the game first.
+= セーブデータの体力と弾薬。先にゲームを終了してください。
+
+Health, armor and ammo of a saved game. Close the game first.
+= セーブデータの体力、アーマー、弾薬。先にゲームを終了してください。
+
+Health and energy of a saved game. Close the game first.
+= セーブデータの体力とエネルギー。先にゲームを終了してください。
+
+Ammo type 1
+= 弾薬タイプ1
+
+Ammo type 7
+= 弾薬タイプ7
+
+Ammo type 8
+= 弾薬タイプ8
+
+Ammo type 9
+= 弾薬タイプ9
+
+Ammo type 10
+= 弾薬タイプ10
+
+Ammo type 11
+= 弾薬タイプ11
+
+Ammo type 12
+= 弾薬タイプ12
+
+Ammo type 13
+= 弾薬タイプ13
+
+Ammo type 14
+= 弾薬タイプ14
+
+Ammo type 15
+= 弾薬タイプ15
+
+Ammo type 16
+= 弾薬タイプ16
+
+Ammo type 17
+= 弾薬タイプ17
+
+Ammo type 18
+= 弾薬タイプ18
+
+Ammo type 19
+= 弾薬タイプ19
+
+Ammo type 20
+= 弾薬タイプ20
+
+Laser cannon
+= レーザーキャノン
+
+Bullgut
+= ブルガット
+
+Juggernaut
+= ジャガーノート
+
+Shredder
+= シュレッダー
+
+Energy grenades
+= エネルギーグレネード
+
+Kato grenades
+= カトーグレネード
+
+MAC-10
+= MAC-10
+
+TOW launcher
+= TOWランチャー
+
+HK MP5SD with silencer
+= HK MP5SD（サイレンサー付き）
+
+Karabiner 98k with scope
+= Karabiner 98k（スコープ付き）
+
+M4 with scope
+= M4（スコープ付き）
+
+Shotgun shells (8-round gun)
+= ショットガンの弾（8発の銃）
+
+Shotgun shells (10-round gun)
+= ショットガンの弾（10発の銃）
+
+Shotgun shells (20-round gun)
+= ショットガンの弾（20発の銃）
+
+KQ6SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= ゲーム本体のフォルダーにある KQ6SG.000 以降。スコアと所持アイテム。先にゲームを終了してください。
+
+LB2SG.000 and up in the game's folder. Items carried. Close the game first.
+= ゲーム本体のフォルダーにある LB2SG.000 以降。所持アイテム。先にゲームを終了してください。
+
+LSL5SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= ゲーム本体のフォルダーにある LSL5SG.000 以降。スコアと所持アイテム。先にゲームを終了してください。
+
+LSL6SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= ゲーム本体のフォルダーにある LSL6SG.000 以降。スコアと所持アイテム。先にゲームを終了してください。
+
+SQ4SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= ゲーム本体のフォルダーにある SQ4SG.000 以降。スコアと所持アイテム。先にゲームを終了してください。
+
+SQ5SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= ゲーム本体のフォルダーにある SQ5SG.000 以降。スコアと所持アイテム。先にゲームを終了してください。
+
+_saveslot<n>_autosave.bundle from Documents\\Telltale Games\\<the game>. What happened in each episode, yes or no. Close the game first.
+= Documents\Telltale Games\<ゲーム名> にある _saveslot<n>_autosave.bundle。各エピソードで起きたこと（はい・いいえ）。先にゲームを終了してください。
+
+_saveslot<n>_autosave.bundle from Documents\\Telltale Games\\<the game>. What happened in each episode, yes or no, and the items carried. Close the game first.
+= Documents\Telltale Games\<ゲーム名> にある _saveslot<n>_autosave.bundle。各エピソードで起きたこと（はい・いいえ）と所持アイテム。先にゲームを終了してください。
+
+_saveslot<n>_autosave.bundle from Documents\\Telltale Games\\<the game>. Fiona's money, the items she carries, and what happened in each episode. Close the game first.
+= Documents\Telltale Games\<ゲーム名> にある _saveslot<n>_autosave.bundle。フィオナの所持金と所持アイテム、各エピソードで起きたこと。先にゲームを終了してください。
+
+Game screen: what happened in each episode
+= ゲーム画面：各エピソードで起きたこと
+
+Game screen: what happened in each episode, and the items carried
+= ゲーム画面：各エピソードで起きたことと所持アイテム
+
+Game screen: Fiona's money and items, and what happened in each episode
+= ゲーム画面：フィオナの所持金とアイテム、各エピソードで起きたこと
+
+Game screen: timber, clay, metal and knowledge points of every player
+= ゲーム画面：各プレイヤーの木材、粘土、金属、知識ポイント
+
+<name>.txt from AppData\\LocalLow\\Wield Interactive\\The Fertile Crescent\\Saves. Timber, clay, metal and knowledge points of every player. Close the game first.
+= AppData\LocalLow\Wield Interactive\The Fertile Crescent\Saves にある <name>.txt。各プレイヤーの木材、粘土、金属、知識ポイント。先にゲームを終了してください。
+
+Episode 4
+= エピソード4
+
+Episode 5
+= エピソード5
+
+Episode 7
+= エピソード7
+
+Season One
+= シーズン1
+
+400 Days
+= 400 Days
+
+Happened
+= 起きた
+
+Timber
+= 木材
+
+Knowledge points
+= 知識ポイント
+
+Fiona
+= フィオナ
 
 Boulders cleared
 = 取り除いた岩

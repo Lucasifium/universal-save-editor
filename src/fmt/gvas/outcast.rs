@@ -48,7 +48,7 @@ const SUPPLIES: &[(&str, &str)] = &[
     ("VentilopeStatuette_BP", "Ventilope statuette"),
 ];
 /// The bag has a known limit for these two: 200, and 100 more for each of the first two upgrades.
-/// The other counts are only shown.
+/// Every other count is only shown.
 const LIMITED: [&str; 2] = ["Green helidium", "Red helidium"];
 /// A module has three levels, counted from 0.
 const BEST_MODULE: i64 = 2;
@@ -178,20 +178,23 @@ pub(super) fn lift(p: &mut P, props: &mut Map<String, Value>) {
         for (k, item) in data.get(ITEMS).and_then(Value::as_array).into_iter().flatten().enumerate() {
             let at = child(&child(&at, ITEMS), &k.to_string());
             let id = short(item["Class"].as_str().unwrap_or(""));
+            let mut count = child(&at, "Count");
             if let Some((_, name)) = SUPPLIES.iter().find(|s| s.0 == id) {
                 // A second pile of the same thing stays where it is.
                 if !supplies.contains_key(*name) {
-                    to.insert(child(&at, "Count"), child("/Supplies", name));
-                    if !LIMITED.contains(name) {
-                        fixed.insert(child("/Supplies", name));
-                    }
+                    let shown = child("/Supplies", name);
+                    to.insert(std::mem::replace(&mut count, shown.clone()), shown);
                     supplies.insert(name.to_string(), item["Count"].clone());
+                }
+                if LIMITED.contains(name) {
+                    continue;
                 }
             } else if let (Some(name), Some(level)) = (module(id), item.get("level")) {
                 let key = unique_key(&modules, &name);
                 to.insert(child(&at, "level"), child(&child("/Modules", &key), "Level"));
                 modules.insert(key, serde_json::json!({ "Level": level }));
             }
+            fixed.insert(count);
         }
         for (path, on) in data.get("UpgradesSave").and_then(Value::as_object).into_iter().flatten() {
             if let Some((_, name)) = SKILLS.iter().find(|s| s.0 == short(path) && !skills.contains_key(s.1)) {
@@ -216,7 +219,7 @@ pub(super) fn lift(p: &mut P, props: &mut Map<String, Value>) {
     for old in to.keys() {
         if let Some((parent, key)) = old.rsplit_once('/') {
             let parent = props.get_mut(RECORDS).and_then(|r| r.pointer_mut(&parent[RECORDS.len() + 1..]));
-            parent.and_then(Value::as_object_mut).map(|m| m.remove(&key.replace("~1", "/").replace("~0", "~")));
+            parent.and_then(Value::as_object_mut).map(|m| m.shift_remove(&key.replace("~1", "/").replace("~0", "~")));
         }
     }
     for (name, m) in [("Health", health), ("Supplies", supplies), ("Modules", modules), ("Skills", skills)] {
@@ -251,11 +254,29 @@ impl Rules for Steps {
     }
 }
 
+/// The counts of a supply that were left in their records.
+fn piles(records: Option<&Value>, name: &str) -> Vec<(String, i64)> {
+    let mut out = vec![];
+    for (i, r) in records.and_then(Value::as_array).into_iter().flatten().enumerate() {
+        for (k, item) in r.pointer("/DataSerialize/Items").and_then(Value::as_array).into_iter().flatten().enumerate() {
+            let id = short(item["Class"].as_str().unwrap_or(""));
+            if let Some(n) = item.get("Count").and_then(Value::as_i64).filter(|_| SUPPLIES.contains(&(id, name))) {
+                out.push((format!("/{RECORDS}/{i}{DATA}/{ITEMS}/{k}/Count"), n));
+            }
+        }
+    }
+    out
+}
+
 pub(super) fn finish(doc: &mut TreeDoc) {
     for name in LIMITED {
         let at = child("/Supplies", name);
         let have = doc.view.pointer(&at).and_then(Value::as_i64).unwrap_or(0);
-        doc.limit(&[at], 0, bag(doc.view.get(RECORDS), name).max(have));
+        let most = bag(doc.view.get(RECORDS), name);
+        doc.limit(&[at], 0, most.max(have));
+        for (at, have) in piles(doc.view.get(RECORDS), name) {
+            doc.limit(&[at], 0, most.max(have));
+        }
     }
     let modules: Vec<String> = doc.view.get("Modules").and_then(Value::as_object).into_iter().flat_map(|m| m.keys()).map(|k| child(&child("/Modules", k), "Level")).collect();
     doc.limit(&modules, 0, BEST_MODULE);
