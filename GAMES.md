@@ -149,7 +149,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>B</strong> (104)</summary>
+<summary><strong>B</strong> (105)</summary>
 
 | Game | Screen |
 |---|---|
@@ -184,6 +184,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Battlefield V | *Campaign*: the finished chapters of each war story, from `PROFSAVE`. |
 | Battlefield: Bad Company 2 | *Campaign*: how often each mission was finished on each difficulty, kills, deaths and score, from `GameSettings.bin`. |
 | Battlefleet Gothic: Armada | *Admiral*: renown and the admiral's level and experience. |
+| Battlestations: Pacific | *Campaign*: your name, the difficulty, and the best score and number of plays of every mission. The `player` file |
 | Battlestrike: Shadow of Stalingrad | *Player*: health. *Ammo*: every kind the save lists. |
 | Battletoads | *Levels*: the difficulty of each slot and the best score, grade and time of every level. |
 | Bayonetta | *Bayonetta*: halos and how many of each item you carry (up to 99), from `data00` and the other data files. |
@@ -261,7 +262,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>C</strong> (135)</summary>
+<summary><strong>C</strong> (136)</summary>
 
 | Game | Screen |
 |---|---|
@@ -337,6 +338,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Cloudpunk | *Credits*: your credits, from `Slot0.sav` or one of its backups. |
 | CloverPit | *Player*: clover tickets, spins, interest rate and run counts, from `GameDataFull.json`. |
 | Clue Chronicles: Fatal Illusion | *Inventory*: which items you carry, from `savegame.<number>`. |
+| Clutch | *Profile*: money, your name, and your best scores. The `.prfl` file of the profile |
 | Code of Honor 2: Conspiracy Island | *Player*: health. *Ammo*: every kind the save lists. |
 | Codename: Iceman | *Player*: score and every carried item, with the room shown |
 | Codename: Panzers, Phase One | *Player*: prestige. *Units*: the experience of every unit you take from mission to mission |
@@ -1191,7 +1193,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>N</strong> (55)</summary>
+<summary><strong>N</strong> (57)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1202,6 +1204,8 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Naninovel games | *Story*: the story's numbers, flags and text variables with a filter, and what the game's own parts keep. *Shared file (`GlobalSave`)*: unlocked pictures and endings one by one or all at once. |
 | Napoleon: Total War | *Nation*: every nation's treasury, the men and experience of your units, and your research points. |
 | Narita Boy | *Abilities*: health, every ability and the keys you carry in all three slots. |
+| Naruto Shippuden: Ultimate Ninja Storm 3 Full Burst | *Ninja*: your Ryo, from `storm3.s` or `storm3trilogy.S`. |
+| Naruto Shippuden: Ultimate Ninja Storm Revolution | *Ninja*: your Ryo and medals, from `stormr.s`. |
 | Naruto to Boruto: Shinobi Striker | *Ninja*: the scrolls of each grade and your rank points, from `Customize_v002.sav`. |
 | NASCAR Heat 3 | *Career*: career money, fans, cars and team, and the wins and races, from `savedata0_y0.dat` and `savedata0_ag.dat`. |
 | NBA 2K Playgrounds 2 | *Player*: Baller Bucks, Golden Bucks and experience. |
@@ -1506,7 +1510,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>S</strong> (217)</summary>
+<summary><strong>S</strong> (218)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1723,6 +1727,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Sword and Fairy 4 | *Party*: money, and the level, experience, HP, MP, rage and attributes of the four heroes. |
 | Sword and Fairy 5 Prequel | *Party*: the level, experience, HP, MP and qi of the five heroes, and how many of each item you carry. |
 | Sword Art Online: Fatal Bullet | *Inventory*: the quantity of every weapon, costume, accessory, bullet and material, with item names, from `SaveData.sav`. |
+| Sword Coast Legends | *Hero*: gold, and the experience, health and attributes of the hero and each companion. The `slot0_` file |
 | Sword of the Stars: The Pit | *Character*: attributes, skills, health, psi points, food and points to spend. |
 | Syndicate (2012) | *Missions*: difficulty, the high score and best rank of every mission, and running totals, from `_profile`. |
 | System Shock (1994) | *Hacker*: health, energy, cyberspace integrity and difficulty. Counts of every type of ammo clip, patch and explosive, and the version of each piece of hardware. Works for the original game and the Enhanced Edition |
@@ -1731,7 +1736,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>T</strong> (222)</summary>
+<summary><strong>T</strong> (223)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1825,6 +1830,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | The Legend of Heroes: Trails through Daybreak II | *Party*: mira, S-Tokens, sepith, difficulty, and each character's experience, HP, EP and CP. *Items*: every item by name, including ones you don't have yet, with a *Max crafting materials* button. From `user.dat`. |
 | The Legend of Kyrandia: Book One | *Brandon*: inventory, birthstones, the item in hand and the amulet's powers, from `kyra1-cd.000` and up (ScummVM). In the DOS game's own `_KYRA000.SAV` the inventory |
 | The Legend of Kyrandia: Hand of Fate | *Zanthia*: inventory, spellbook pages and the item in hand, from `kyra2-cd.000` and up (ScummVM). |
+| The Legend of Zelda: A Link to the Past & Four Swords | *Link* (GBA emulator `.sav` saves): hearts, magic, rupees, bombs and arrows, the sword, shield, tunic and the items of the first file. |
 | The Legend of Zelda: Breath of the Wild | *Player*: rupees, Mon (Kilton's currency), max hearts and stamina, Korok seeds, boss counts and play time. *Weapons*, *Bows* and *Shields*: durability and bonuses. *Armour*: upgrade stars and dye colours. *Horses*: how bonded each one is. *Champion abilities*: the uses left. *Materials* and *Arrows*: amounts by name, food included, with a Max crafting materials button at 999. Wii U or Switch `game_data.sav`, any game version. |
 | The Legend of Zelda: Tears of the Kingdom | *Player*: rupees, max hearts, max stamina, battery size, pony points, and the amounts of materials and arrows by name, with a Max crafting materials button at the game's limits (999, or 999999 for Zonaite). For each weapon, bow and shield, its durability and bonus (kind and value, with what is fused shown), and each armour piece's dye colour and upgrade (0 to 4). Switch `progress.sav`, any game version. |
 | The LEGO NINJAGO Movie Video Game | *Studs*: the stud wallet. The game keeps it in several places, and all of them are written. |
@@ -2029,7 +2035,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>W</strong> (72)</summary>
+<summary><strong>W</strong> (73)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2069,6 +2075,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | while True: learn() | *Coder*: money, the week and day, and the servers, views and action points of your startup. |
 | Wild West Supermarket Simulator | *Store*: the money of your store, from `save_1.dat`. |
 | Wildcat Gun Machine | *Run*: money, lives, health, armor, ammo, speed and unlocked dash, grenades and special weapons. |
+| Wind Fantasy 2 aLIVE | *Party*: money, items, and each character's health and magic. The `.pak` save files |
 | Wind Fantasy 3 | *Party*: money, each character's level, experience, job level, attributes and unspent points, and how many of each item and gem you have. The `UnfixedData` files |
 | Windbound | *Kara*: sea shards. |
 | Wing Commander: Privateer | *Player*: credits and what seven groups think of you, with kills shown |
@@ -2603,7 +2610,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>GBA</strong> (37)</summary>
+<summary><strong>GBA</strong> (36)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2640,7 +2647,6 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Sonic Advance 2 | Unlocked characters and modes, each character's Chaos Emeralds, versus records and the rings for the Tiny Chao Garden. |
 | Sonic Advance 3 | Cleared acts and medals, the Chao of every zone, special keys, unlocked characters and extras, and versus records. |
 | Super Mario Advance 4: Super Mario Bros. 3 | *Mario*: lives, coins and items. |
-| The Legend of Zelda: A Link to the Past & Four Swords | *Link* (GBA emulator `.sav` saves): hearts, magic, rupees, bombs and arrows, the sword, shield, tunic and the items of the first file. |
 | The Legend of Zelda: The Minish Cap | *Slots* (GBA emulator `.sav` and Wii U virtual console saves): per slot health, heart pieces, rupees and wallet, bombs and arrows with their bags, items, bottles, quest items, tiger scrolls and dungeon keys, and the options. |
 | Wario Land 4 | Money, medals, minigame scores, difficulty, and the jewel pieces, CD and Keyzer of every level, for both slots. |
 | WarioWare, Inc.: Mega Microgame$! | *Games*: unlocked stages, microgames and minigames, high scores. |
