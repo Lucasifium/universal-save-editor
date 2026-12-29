@@ -1,0 +1,18 @@
+name = "Ace Combat 8: Wings of Theve"
+tab = "Pilot"
+accent = [60, 120, 200]
+kind = "Unreal Engine save (LiveCampaignSaveGame)"
+markers = ["/Section 1/CurrentMRP", "/Section 2/AccumulatedScore"]
+subtitle = '''Campaign.sav from %LOCALAPPDATA%\BANDAI NAMCO Entertainment\ACE COMBAT 8\Saved\SaveGames. MRP, score and hangar slots. Close the game first.'''
+tiles = [
+    ["MRP", "/Section 1/CurrentMRP"],
+]
+
+[[sections]]
+title = "Campaign"
+rows = [
+    ["MRP", "/Section 1/CurrentMRP"],
+    ["Total MRP", "/Section 1/TotalMRP"],
+    ["Score", "/Section 2/AccumulatedScore"],
+    ["Aircraft set slots", "/Section 2/OwnedAircraftSetSlotCount"],
+]

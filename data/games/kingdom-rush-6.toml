@@ -1,0 +1,62 @@
+name = "Kingdom Rush 6: Genesis TD"
+tab = "Kingdom"
+accent = [200, 150, 50]
+kind = "Lua table"
+markers = ["/gems", "/upgrades_trees/hero_gerald", "/powers/selected", "/items/status/hearts"]
+subtitle = '''slot_1.lua to slot_3.lua from the save folder of Kingdom Rush 6. Gems, difficulty, items, level stars and hero experience. Close the game first.'''
+tiles = [
+    ["Gems", "/gems"],
+]
+
+[[sections]]
+title = "Game"
+rows = [
+    ["Difficulty", "/difficulty"],
+]
+
+[[sections]]
+title = "Items"
+rows = [
+    ["Hearts", "/items/status/hearts"],
+    ["Gold", "/items/status/gold"],
+    ["Bombs", "/items/status/bomb"],
+]
+
+[[sections]]
+title = "Stars"
+rows = [
+    ["Level 1", "/levels/1/stars"],
+    ["Level 2", "/levels/2/stars"],
+    ["Level 3", "/levels/3/stars"],
+    ["Level 4", "/levels/4/stars"],
+    ["Level 5", "/levels/5/stars"],
+    ["Level 6", "/levels/6/stars"],
+    ["Level 7", "/levels/7/stars"],
+    ["Level 8", "/levels/8/stars"],
+    ["Level 9", "/levels/9/stars"],
+    ["Level 10", "/levels/10/stars"],
+    ["Level 11", "/levels/11/stars"],
+    ["Level 12", "/levels/12/stars"],
+    ["Level 13", "/levels/13/stars"],
+    ["Level 14", "/levels/14/stars"],
+    ["Level 15", "/levels/15/stars"],
+    ["Level 16", "/levels/16/stars"],
+    ["Level 17", "/levels/17/stars"],
+]
+
+[[sections]]
+title = "Hero experience"
+rows = [
+    ["Gerald", "/heroes/status/hero_gerald/xp"],
+    ["Ashbite", "/heroes/status/hero_ashbite/xp"],
+    ["Drakkan", "/heroes/status/hero_drakkan/xp"],
+    ["Zefira", "/heroes/status/hero_zefira/xp"],
+    ["Bolin", "/heroes/status/hero_bolin/xp"],
+    ["Connor", "/heroes/status/hero_connor/xp"],
+    ["Ignus", "/heroes/status/hero_ignus/xp"],
+    ["Illiana", "/heroes/status/hero_illiana/xp"],
+    ["Malik", "/heroes/status/hero_malik/xp"],
+    ["Myriath", "/heroes/status/hero_myriath/xp"],
+    ["Oni", "/heroes/status/hero_oni/xp"],
+    ["Rhodes", "/heroes/status/hero_rhodes/xp"],
+]
