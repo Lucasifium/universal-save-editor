@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- New screen: Super Paper Mario for the Wii (level, coins, items, Catch Cards, recipes and treasure maps).
+- New screen: Guitar Hero III: Legends of Rock for the PlayStation 2 (bonus songs).
+- New screen: Metal Gear Solid 2 and Metal Gear Solid 3 for the PlayStation 2 (ammunition, items and statistics).
+- New game: SteamWorld Dig 2 (artifacts).
+- New game: RAGE (dollars and ammunition).
 - New game: Tales from the Borderlands (Fiona's money and items, and what happened in each episode).
 - New game: The Wolf Among Us (what happened in each episode).
 - New game: Batman: The Telltale Series (what happened in each episode).

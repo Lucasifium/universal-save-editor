@@ -1,4 +1,4 @@
-//! PlayStation, PlayStation 2 and handheld games whose saves are plain tables of values, read with the text
+//! PlayStation, PlayStation 2, Wii and handheld games whose saves are plain tables of values, read with the text
 //! files of `layouts`. What each game's file looks like and how its checksum is made:
 //!
 //! - Suikoden II: two blocks, no checksum.

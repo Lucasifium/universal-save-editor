@@ -77125,3 +77125,75 @@ Knowledge points
 
 Fiona
 = 피오나
+
+Snake
+= 스네이크
+
+Raiden
+= 라이덴
+
+Alerts
+= 경보
+
+Serious injuries
+= 중상
+
+Meals eaten
+= 먹은 식사
+
+Life medicine used
+= 사용한 라이프 회복약
+
+Bonus songs
+= 보너스 곡
+
+Catch Cards
+= 캐치 카드
+
+Card album
+= 카드 앨범
+
+Treasure maps
+= 보물 지도
+
+Arcade tokens
+= 오락실 토큰
+
+Longest jump combo
+= 최장 점프 콤보
+
+Longest stylish combo
+= 최장 스타일 콤보
+
+Race certificates
+= 레이스 증명서
+
+inventory.rage in the folder of a save. Close the game first.
+= 각 세이브 폴더에 있는 inventory.rage. 먼저 게임을 종료하세요.
+
+savegame_00<number>.dat. Close the game first.
+= savegame_00<number>.dat. 먼저 게임을 종료하세요.
+
+Game screen: the bonus songs you own, with the cash of every band shown
+= 게임 화면: 가지고 있는 보너스 곡. 밴드마다의 돈은 표시만 됩니다
+
+Game screen: ammunition, items and equipment of Snake and Raiden, up to what each can carry, and the statistics
+= 게임 화면: 스네이크와 라이덴의 탄약, 아이템, 장비(각자 들 수 있는 만큼)와 통계
+
+Game screen: ammunition for every weapon you own, up to what Snake can carry, and the statistics
+= 게임 화면: 가진 무기마다의 탄약(스네이크가 들 수 있는 만큼)과 통계
+
+Game screen: level, attack, HP, score and coins, arcade tokens, carried and stored items, Catch Cards, recipes and treasure maps
+= 게임 화면: 레벨, 공격력, HP, 점수와 코인, 오락실 토큰, 가지고 있거나 맡긴 아이템, 캐치 카드, 레시피, 보물 지도
+
+R8PE\\data\\wiimario00 to wiimario03 (R8PP and R8PJ for the European and Japanese disc)
+= R8PE\\data\\wiimario00부터 wiimario03까지(유럽판은 R8PP, 일본판은 R8PJ)
+
+Game screen: dollars and the ammunition for every weapon, with ingredients and race certificates shown
+= 게임 화면: 달러와 무기마다의 탄약. 재료와 레이스 증명서는 표시만 됩니다
+
+inventory.rage in the folder of a save (GAMES-AUTOSAVE, GAMES-RAGE_<number>)
+= 각 세이브 폴더(GAMES-AUTOSAVE, GAMES-RAGE_<number>)에 있는 inventory.rage
+
+Game screen: the artifacts you have found, with money and upgrade levels shown
+= 게임 화면: 찾은 유물. 돈과 업그레이드 레벨은 표시만 됩니다

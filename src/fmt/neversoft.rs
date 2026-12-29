@@ -309,6 +309,10 @@ fn guitar_hero(b: &mut Builder, wide: &[u8], found: &Found, texts: &Found) {
     }
     let mut seen = vec![];
     for (path, at) in texts {
+        // No card holds this many bands.
+        if seen.len() == 64 {
+            break;
+        }
         let [PROGRESS, band, name] = path[..] else { continue };
         let Some(cash) = number([PROGRESS, band, id("cash")]).filter(|_| name == id("name")) else { continue };
         let text: String = wide[*at..].iter().take_while(|c| **c != 0).map(|c| char::from(*c)).collect();

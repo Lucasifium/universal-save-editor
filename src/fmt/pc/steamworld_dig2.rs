@@ -1,7 +1,7 @@
 //! SteamWorld Dig 2 saves (`savegame_00N.dat`): the artifacts found, and to look at, the money and
 //! the level of every upgrade. A CRC-32 of the rest of the file follows its first five bytes. The
-//! file is a row of blocks that each start with a four-letter tag; only the two that hold names are
-//! read.
+//! file is a row of blocks that each start with a four-letter tag; besides the money, only the two that
+//! hold names are read.
 
 use super::super::bytes::{le32, u16_at, u32_at};
 use super::super::crc32;

@@ -77155,3 +77155,75 @@ Knowledge points
 
 Fiona
 = Фиона
+
+Snake
+= Снейк
+
+Raiden
+= Райден
+
+Alerts
+= Тревоги
+
+Serious injuries
+= Тяжёлые ранения
+
+Meals eaten
+= Съедено порций
+
+Life medicine used
+= Использовано лекарств жизни
+
+Bonus songs
+= Бонусные песни
+
+Catch Cards
+= Карты поимки
+
+Card album
+= Альбом карт
+
+Treasure maps
+= Карты сокровищ
+
+Arcade tokens
+= Жетоны игровых автоматов
+
+Longest jump combo
+= Самая длинная серия прыжков
+
+Longest stylish combo
+= Самая длинная серия стильных приёмов
+
+Race certificates
+= Гоночные сертификаты
+
+inventory.rage in the folder of a save. Close the game first.
+= inventory.rage в папке сохранения. Сначала закройте игру.
+
+savegame_00<number>.dat. Close the game first.
+= savegame_00<number>.dat. Сначала закройте игру.
+
+Game screen: the bonus songs you own, with the cash of every band shown
+= Экран игры: купленные бонусные песни; деньги каждой группы только показываются
+
+Game screen: ammunition, items and equipment of Snake and Raiden, up to what each can carry, and the statistics
+= Экран игры: боеприпасы, предметы и снаряжение Снейка и Райдена, до предела, который каждый может нести, и статистика
+
+Game screen: ammunition for every weapon you own, up to what Snake can carry, and the statistics
+= Экран игры: боеприпасы для каждого имеющегося оружия, до предела, который может нести Снейк, и статистика
+
+Game screen: level, attack, HP, score and coins, arcade tokens, carried and stored items, Catch Cards, recipes and treasure maps
+= Экран игры: уровень, атака, HP, счёт и монеты, жетоны автоматов, предметы при себе и на хранении, карты поимки, рецепты и карты сокровищ
+
+R8PE\\data\\wiimario00 to wiimario03 (R8PP and R8PJ for the European and Japanese disc)
+= R8PE\\data\\wiimario00 – wiimario03 (R8PP и R8PJ для европейского и японского диска)
+
+Game screen: dollars and the ammunition for every weapon, with ingredients and race certificates shown
+= Экран игры: доллары и боеприпасы для каждого оружия; ингредиенты и гоночные сертификаты только показываются
+
+inventory.rage in the folder of a save (GAMES-AUTOSAVE, GAMES-RAGE_<number>)
+= inventory.rage в папке сохранения (GAMES-AUTOSAVE, GAMES-RAGE_<number>)
+
+Game screen: the artifacts you have found, with money and upgrade levels shown
+= Экран игры: найденные артефакты; деньги и уровни улучшений только показываются

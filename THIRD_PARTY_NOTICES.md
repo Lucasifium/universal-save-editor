@@ -785,6 +785,9 @@ Copyright notices of the projects above whose code or tables were used:
 - ac6sl2tool (Armored Core VI save key and checksums): Copyright (c) 2024 WarpZephyr. Licensed under MIT.
 - melvor (Melvor Idle 2 save layout): Copyright (c) 2026 Matt Thompson (aevv). Licensed under MIT.
 - scrapmechanicSavEdit (Scrap Mechanic container layout): Copyright (c) 2026 adamvirtualspace-lab. Licensed under MIT.
+- MGS-Master-Collection-Save-Decrypter (how Metal Gear Solid 2 and 3 saves are scrambled, and places of values in them): Copyright (c) 2023 mwoerner77. Licensed under MIT.
+- spm-headers (Super Paper Mario save layout): Copyright (c) 2022 Seeky. Licensed under MIT.
+- spm-decomp (Super Paper Mario names and limits): by SeekyCt and contributors. Licensed under CC0.
 - SMSurvivalCustom (Scrap Mechanic item ids and names): Copyright (c) 2026 Namelessys. Licensed under MIT.
 
 The MIT, Apache-2.0 and zlib licence texts are included below with the crates that use them.

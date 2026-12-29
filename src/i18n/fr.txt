@@ -77156,3 +77156,75 @@ Knowledge points
 
 Fiona
 = Fiona
+
+Snake
+= Snake
+
+Raiden
+= Raiden
+
+Alerts
+= Alertes
+
+Serious injuries
+= Blessures graves
+
+Meals eaten
+= Repas mangés
+
+Life medicine used
+= Remèdes de vie utilisés
+
+Bonus songs
+= Chansons bonus
+
+Catch Cards
+= Cartes attrape
+
+Card album
+= Album de cartes
+
+Treasure maps
+= Cartes au trésor
+
+Arcade tokens
+= Jetons d'arcade
+
+Longest jump combo
+= Plus long enchaînement de sauts
+
+Longest stylish combo
+= Plus long enchaînement stylé
+
+Race certificates
+= Certificats de course
+
+inventory.rage in the folder of a save. Close the game first.
+= inventory.rage, dans le dossier d'une sauvegarde. Fermez d'abord le jeu.
+
+savegame_00<number>.dat. Close the game first.
+= savegame_00<number>.dat. Fermez d'abord le jeu.
+
+Game screen: the bonus songs you own, with the cash of every band shown
+= Écran de jeu : les chansons bonus que vous possédez ; l'argent de chaque groupe est affiché
+
+Game screen: ammunition, items and equipment of Snake and Raiden, up to what each can carry, and the statistics
+= Écran de jeu : munitions, objets et équipement de Snake et Raiden, jusqu'à ce que chacun peut porter, et les statistiques
+
+Game screen: ammunition for every weapon you own, up to what Snake can carry, and the statistics
+= Écran de jeu : munitions de chaque arme que vous possédez, jusqu'à ce que Snake peut porter, et les statistiques
+
+Game screen: level, attack, HP, score and coins, arcade tokens, carried and stored items, Catch Cards, recipes and treasure maps
+= Écran de jeu : niveau, attaque, PV, score et pièces, jetons d'arcade, objets portés et rangés, cartes attrape, recettes et cartes au trésor
+
+R8PE\\data\\wiimario00 to wiimario03 (R8PP and R8PJ for the European and Japanese disc)
+= R8PE\\data\\wiimario00 à wiimario03 (R8PP et R8PJ pour le disque européen et japonais)
+
+Game screen: dollars and the ammunition for every weapon, with ingredients and race certificates shown
+= Écran de jeu : dollars et munitions de chaque arme ; les ingrédients et les certificats de course sont affichés
+
+inventory.rage in the folder of a save (GAMES-AUTOSAVE, GAMES-RAGE_<number>)
+= inventory.rage, dans le dossier d'une sauvegarde (GAMES-AUTOSAVE, GAMES-RAGE_<number>)
+
+Game screen: the artifacts you have found, with money and upgrade levels shown
+= Écran de jeu : les artefacts trouvés ; l'argent et les niveaux d'amélioration sont affichés
