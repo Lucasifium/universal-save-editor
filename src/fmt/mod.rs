@@ -893,6 +893,10 @@ pub mod myst;
 pub mod myst3;
 pub mod myst4;
 pub mod nancy_drew;
+pub mod nancy_drew_sections;
+pub mod pes6;
+pub mod smt4;
+pub mod yokai_watch;
 pub mod paris_1313;
 pub mod phantasmagoria;
 pub mod phantasmagoria2;
@@ -1205,6 +1209,7 @@ pub mod rogue_prince;
 pub mod infraspace;
 pub mod penguin_heist;
 pub mod supertux;
+pub mod dungeon_keeper;
 pub mod dungeons2;
 pub mod valheim;
 pub mod wasteland3;
@@ -1307,6 +1312,11 @@ const ADVENTURES: &[Format] = &[
     (myst3::looks, myst3::parse),
     (myst4::looks, myst4::parse),
     (nancy_drew::looks, nancy_drew::parse),
+    (nancy_drew_sections::looks, nancy_drew_sections::parse),
+    (dungeon_keeper::looks, dungeon_keeper::parse),
+    (pes6::looks, pes6::parse),
+    (smt4::looks, smt4::parse),
+    (yokai_watch::looks, yokai_watch::parse),
     (paris_1313::looks, paris_1313::parse),
     (phantasmagoria::looks, phantasmagoria::parse),
     (phantasmagoria2::looks, phantasmagoria2::parse),
