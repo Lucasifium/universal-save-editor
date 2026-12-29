@@ -78186,3 +78186,231 @@ Gold rings
 
 13
 = 13
+
+A .vms or .dci file from a Dreamcast memory card. Seteks, magic rings and character attributes of every save on it.
+= Dreamcast 记忆卡上的 .vms 或 .dci 文件。其中每个存档的塞特克、魔法戒指与角色属性。
+
+A .vms or .dci file of a championship save from a Dreamcast memory card. Strength, stamina, dexterity and experience of every boxer (1,000 at most), with the prize money shown.
+= Dreamcast 记忆卡上锦标赛存档的 .vms 或 .dci 文件。每名拳击手的力量、耐力、敏捷与经验（最多 1,000），并显示奖金。
+
+A decrypted SAVEDATA from Checkpoint or JKSM. Each puzzle's state with its points, errors and time, and the difficulty, background and music of every save slot.
+= 用 Checkpoint 或 JKSM 解密的 SAVEDATA。每个谜题的状态及其点数、失误与时间，以及每个存档槽的难度、背景和音乐。
+
+A decrypted savedata.bin from Checkpoint or JKSM. Coins, jewels, hearts, items and enhancements.
+= 用 Checkpoint 或 JKSM 解密的 savedata.bin。金币、宝石、爱心、道具与强化。
+
+Awesomeness level
+= 厉害等级
+
+Background
+= 背景
+
+Boxers
+= 拳击手
+
+Bronze cups
+= 铜杯
+
+CampaignSave0 (or a DLC campaign save) from the game's save folder. Whether each level is done and its stars, with the best score shown. Close the emulator first.
+= 游戏存档文件夹中的 CampaignSave0（或 DLC 战役存档）。每个关卡是否完成及其星星，并显示最高分。请先关闭模拟器。
+
+CampaignSave0 (title id 01009B900401E000)
+= CampaignSave0（游戏 ID 01009B900401E000）
+
+Championship
+= 锦标赛
+
+Diamond cups
+= 钻石杯
+
+EV Attack
+= 努力值 攻击
+
+EV Defense
+= 努力值 防御
+
+EV HP
+= 努力值 HP
+
+EV Special
+= 努力值 特殊
+
+EV Speed
+= 努力值 速度
+
+Errors
+= 失误
+
+Escalation Battle level
+= 升级关卡等级
+
+Game screen: Beli and the quantity of every coin you own
+= 游戏界面：贝利与拥有的每种硬币数量
+
+Game screen: bolts, weapons with their ammo, gadgets and gold bolts of Ratchet & Clank. Going Commando and Up Your Arsenal saves open on their own screens
+= 游戏界面：《瑞奇与叮当》的螺栓、武器与弹药、道具和金螺栓。Going Commando 与 Up Your Arsenal 的存档在各自的界面打开
+
+Game screen: coins, jewels, hearts, items and enhancements
+= 游戏界面：金币、宝石、爱心、道具与强化
+
+Game screen: each Pokémon's level, with PM Tickets, battery charges and ingredients shown. Decrypted and encrypted again on save
+= 游戏界面：每只宝可梦的等级，并显示PM券、电池电量和食材。保存时解密并重新加密
+
+Game screen: each character's level, HP, MP and six stats, with the play time and place shown
+= 游戏界面：每个角色的等级、HP、MP和六项能力，并显示游戏时间与地点
+
+Game screen: lives and the level reached in each save slot, with lums and cages shown
+= 游戏界面：每个存档槽的生命数与到达的关卡，并显示光精灵与笼子
+
+Game screen: seteks, magic rings and character attributes of every save on the card
+= 游戏界面：记忆卡上每个存档的塞特克、魔法戒指与角色属性
+
+Game screen: strength, stamina, dexterity and experience of every boxer, with the prize money shown
+= 游戏界面：每名拳击手的力量、耐力、敏捷与经验，并显示奖金
+
+Game screen: the Pokémon in the game's boxes, with level, moves, EVs, IVs and friendship
+= 游戏界面：游戏盒子中的宝可梦，含等级、招式、努力值、个体值与亲密度
+
+Game screen: the state, points, errors and time of every puzzle, and each slot's difficulty, background and music
+= 游戏界面：每个谜题的状态、点数、失误与时间，以及每个槽位的难度、背景和音乐
+
+Game screen: whether each level is done and its stars, with the best score shown
+= 游戏界面：每个关卡是否完成及其星星，并显示最高分
+
+Game screen: which levels are done and which Teensies are freed, with lums and cups shown
+= 游戏界面：哪些关卡已完成、哪些Teensy已救出，并显示光精灵与奖杯
+
+Game screen: which puzzles are solved, with gold, extra hearts and mistakes shown
+= 游戏界面：哪些谜题已解开，并显示金币、额外爱心与错误次数
+
+Gold Bolts
+= 金螺栓
+
+IV Attack
+= 个体值 攻击
+
+IV Defense
+= 个体值 防御
+
+IV Special
+= 个体值 特殊
+
+IV Speed
+= 个体值 速度
+
+Jewels
+= 宝石
+
+Lums
+= 光精灵
+
+Mistakes
+= 错误次数
+
+Nanotech
+= 纳米科技
+
+PM Tickets
+= PM券
+
+RC1_SAVEDATA_1.bin and the like, taken off the console with VitaShell or from Vita3K. Bolts, weapons with their ammo, gadgets and gold bolts. Going Commando and Up Your Arsenal saves of the collection open on their own screens.
+= 用 VitaShell 从主机取出或来自 Vita3K 的 RC1_SAVEDATA_1.bin 等文件。螺栓、武器与弹药、道具和金螺栓。合集中 Going Commando 与 Up Your Arsenal 的存档在各自的界面打开。
+
+RC1_SAVEDATA_1.bin and up
+= RC1_SAVEDATA_1.bin 及之后
+
+RaymanSave_0.bin, taken off the console with VitaShell or from Vita3K. Which levels are done and which Teensies are freed in each, with the lums and cups shown. Close the emulator first.
+= 用 VitaShell 从主机取出或来自 Vita3K 的 RaymanSave_0.bin。哪些关卡已完成、每关救出了哪些Teensy，并显示光精灵与奖杯。请先关闭模拟器。
+
+Room for Pokémon
+= 宝可梦空位
+
+Room for Power Stones
+= 能量石空位
+
+Slot 1: puzzles
+= 槽位1：谜题
+
+Slot 1: skill puzzles
+= 槽位1：技巧谜题
+
+Slot 2: puzzles
+= 槽位2：谜题
+
+Slot 2: skill puzzles
+= 槽位2：技巧谜题
+
+Slot 3: puzzles
+= 槽位3：谜题
+
+Slot 3: skill puzzles
+= 槽位3：技巧谜题
+
+SlotData0 (title id 010089C00DA6A000)
+= SlotData0（游戏 ID 010089C00DA6A000）
+
+SlotData0 from the game's save folder. Beli and every coin you already own. Close the emulator first.
+= 游戏存档文件夹中的 SlotData0。贝利与已拥有的每种硬币。请先关闭模拟器。
+
+Teensies freed
+= 救出的Teensy
+
+Teensy 1
+= Teensy 1
+
+Teensy 10
+= Teensy 10
+
+Teensy 2
+= Teensy 2
+
+Teensy 3
+= Teensy 3
+
+Teensy 4
+= Teensy 4
+
+Teensy 5
+= Teensy 5
+
+Teensy 6
+= Teensy 6
+
+Teensy 7
+= Teensy 7
+
+Teensy 8
+= Teensy 8
+
+Teensy 9
+= Teensy 9
+
+The .fla or .srm file of the game from the emulator's save folder. The Pokémon kept in the game's boxes: level, moves, EVs, IVs and friendship. Close the emulator first.
+= 模拟器存档文件夹中该游戏的 .fla 或 .srm 文件。游戏盒子中的宝可梦：等级、招式、努力值、个体值与亲密度。请先关闭模拟器。
+
+The .sav or .srm file of the game from the emulator's save folder. Lives and the level reached in each save slot, with the lums and cages found. Close the emulator first.
+= 模拟器存档文件夹中该游戏的 .sav 或 .srm 文件。每个存档槽的生命数与到达的关卡，以及找到的光精灵与笼子。请先关闭模拟器。
+
+The user file from the game's save folder. Each Pokémon's level (100 at most), with PM Tickets, battery charges and ingredients shown. Decrypted and encrypted again on save. Close the emulator first.
+= 游戏存档文件夹中的 user 文件。每只宝可梦的等级（最多 100），并显示PM券、电池电量和食材。保存时解密并重新加密。请先关闭模拟器。
+
+ninokuni.sav or ninokuni01.sav from the game's save folder. Each character's level, HP, MP and six stats. Close the emulator first.
+= 游戏存档文件夹中的 ninokuni.sav 或 ninokuni01.sav。每个角色的等级、HP、MP和六项能力。请先关闭模拟器。
+
+ninokuni.sav, ninokuni01.sav, … (title id 0100E5600D446000)
+= ninokuni.sav, ninokuni01.sav, …（游戏 ID 0100E5600D446000）
+
+saveData (title id 010043B00E1CE000)
+= saveData（游戏 ID 010043B00E1CE000）
+
+saveData from the game's save folder. Which puzzles are solved, with your gold, extra hearts and mistakes shown. Close the emulator first.
+= 游戏存档文件夹中的 saveData。哪些谜题已解开，并显示金币、额外爱心与错误次数。请先关闭模拟器。
+
+slot-000.sav (title id 01005FF002E2A000)
+= slot-000.sav（游戏 ID 01005FF002E2A000）
+
+slot-000.sav from the game's save folder. Which levels are done and which Teensies are freed in each, with the lums and cups shown. Close the emulator first.
+= 游戏存档文件夹中的 slot-000.sav。哪些关卡已完成、每关救出了哪些Teensy，并显示光精灵与奖杯。请先关闭模拟器。
+
+user (title id 01005D100807A000)
+= user（游戏 ID 01005D100807A000）

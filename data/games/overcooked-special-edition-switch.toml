@@ -1,0 +1,11 @@
+name = "Overcooked: Special Edition (Switch)"
+tab = "Kitchens"
+accent = [220, 120, 40]
+kind = "Overcooked: Special Edition save"
+markers = ["/Levels"]
+subtitle = "CampaignSave0 (or a DLC campaign save) from the game's save folder. Whether each level is done and its stars, with the best score shown. Close the emulator first."
+
+[[tables]]
+title = "Levels"
+path = "/Levels"
+cols = [["Completed", "/Completed"], ["Best score", "/Best score"], ["Stars", "/Stars"]]

@@ -4,6 +4,8 @@
 //! - Just Shapes & Beats (Switch, `SaveData`): two JSON texts, each with its length the same way.
 //! - Kantai Collection Kai (Vita, `data<n>.bin`): "SVGM", the length in four bytes and XML. What
 //!   an older, longer save left behind it stays.
+//! - PictoQuest (Switch, `saveData`): the length seven bits to a byte, one JSON text, and zeros,
+//!   some of which the length can take in too.
 
 use super::bytes::{le32_or_0, put32};
 use super::text_values::{between, TextValues};
@@ -14,6 +16,7 @@ use std::ops::Range;
 pub const GODS: &str = "Fight of Gods save";
 pub const SHAPES: &str = "Just Shapes & Beats save";
 pub const KANTAI: &str = "Kantai Collection Kai save";
+pub const PICTO: &str = "PictoQuest save";
 
 /// The text behind a length written seven bits to a byte.
 fn counted(d: &[u8]) -> Option<Range<usize>> {
@@ -171,6 +174,67 @@ pub fn parse_kantai(d: &[u8]) -> Result<TreeDoc, String> {
     Ok(t.finish(KANTAI))
 }
 
+// ---------------------------------------------------------------- PictoQuest
+
+const PUZZLE: &str = "{\"id\":\"";
+
+/// The JSON text, and how many bytes the length in front of it counts.
+fn picto(d: &[u8]) -> Option<(&[u8], usize)> {
+    let whole = counted(d)?;
+    let text = &d[whole.clone()];
+    let text = &text[..text.iter().rposition(|b| *b != 0)? + 1];
+    let known = text.starts_with(b"{\"numMaxLifeItems\":") && text.ends_with(b"}") && memchr::memmem::find(text, b"\"currentWaypointIndex\":").is_some();
+    (known && d[whole.end..].iter().all(|b| *b == 0)).then_some((text, whole.len()))
+}
+
+pub fn looks_picto(d: &[u8]) -> bool {
+    picto(d).is_some()
+}
+
+/// "10x10_chicken_leg" as "Chicken leg (10x10)", and "quest_01" as "Quest 1".
+fn puzzle(id: &str) -> Option<String> {
+    let (first, rest) = id.split_once('_')?;
+    if first == "quest" {
+        return Some(format!("Quest {}", rest.parse::<u8>().ok()?));
+    }
+    let rest = rest.replace('_', " ");
+    let start = rest.chars().next()?;
+    Some(format!("{}{} ({first})", start.to_uppercase(), &rest[start.len_utf8()..]))
+}
+
+pub fn parse_picto(d: &[u8]) -> Result<TreeDoc, String> {
+    let raw = picto(d).ok_or("not a PictoQuest save")?.0;
+    let mut t = TextValues::new(raw);
+    t.inside(d, |file, text| {
+        let Some((was, counted)) = picto(file) else { return vec![] };
+        let mut text = text.to_vec();
+        if counted > was.len() {
+            text.resize(counted.max(text.len()), 0);
+        }
+        let mut out = count(&text);
+        out.resize(file.len().max(out.len()), 0);
+        out
+    });
+    for (name, key) in [(tx("Gold"), "\"gold\":"), (tx("Extra hearts"), "\"numMaxLifeItems\":"), (tx("Mistakes"), "\"numMistakes\":")] {
+        let number = memchr::memmem::find(raw, key.as_bytes()).map(|at| &raw[at + key.len()..]).map(|r| r.iter().take_while(|b| b.is_ascii_digit()).fold(0i64, |n, b| n.saturating_mul(10).saturating_add(i64::from(b - b'0'))));
+        if let Some(n) = number {
+            t.show(&["Player", name], n);
+        }
+    }
+    let mut seen = vec![];
+    for at in memchr::memmem::find_iter(raw, PUZZLE.as_bytes()) {
+        let Some(id) = between(raw, at, PUZZLE, b'"') else { continue };
+        let Some(name) = std::str::from_utf8(&raw[id.clone()]).ok().and_then(puzzle) else { continue };
+        // The settings are lists of the same form without this.
+        if !raw[id.end..].starts_with(b"\",\"done\":") {
+            continue;
+        }
+        let name = super::fields::unique(&mut seen, &name);
+        t.flag(&["Puzzles", &name, tx("Solved")], truth(raw, id.end, "\",\"done\":"));
+    }
+    Ok(t.finish(PICTO))
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -259,5 +323,23 @@ mod tests {
         crate::edit_fuzz::edits_hold("DictStr", &gods_save(), 40);
         crate::edit_fuzz::edits_hold("SaveData", &shapes_save(), 40);
         crate::edit_fuzz::edits_hold("data0000.bin", &kantai_save(), 40);
+    }
+
+    #[test]
+    fn a_puzzle_of_pictoquest_gets_solved() {
+        let text = br#"{"numMaxLifeItems":2,"map":{"currentWaypointIndex":2},"levels":[{"id":"5x5_coin","done":true,"rank":0},{"id":"","done":true,"rank":0},{"id":"10x10_chicken_leg","done":false,"rank":0},{"id":"quest_01","done":false,"rank":0}],"gold":120,"numMistakes":0}"#;
+        for spare in [0, 9] {
+            let mut d = count(&[&text[..], &vec![0; spare]].concat());
+            d.resize(2000, 0);
+            let mut doc = parse_picto(&d).unwrap();
+            assert_eq!(doc.to_bytes().unwrap(), d);
+            assert_eq!(doc.view, json!({"Player": {"Gold": 120, "Extra hearts": 2, "Mistakes": 0}, "Puzzles": {"Coin (5x5)": {"Solved": true}, "Chicken leg (10x10)": {"Solved": false}, "Quest 1": {"Solved": false}}}));
+            doc.set("/Puzzles/Quest 1/Solved", true.into()).unwrap();
+            let new = doc.to_bytes().unwrap();
+            assert_eq!(new.len(), d.len());
+            assert_eq!(parse_picto(&new).unwrap().view, doc.view);
+            crate::edit_fuzz::edits_hold("pictoquest", &d, 20);
+        }
+        assert!(!looks_picto(&[0; 2000]) && !looks_picto(&count(b"{}")));
     }
 }

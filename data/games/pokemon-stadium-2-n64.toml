@@ -1,0 +1,16 @@
+name = "Pokémon Stadium 2 (N64, emulator saves)"
+tab = "Boxes"
+accent = [200, 60, 60]
+kind = "Pokémon Stadium 2 save"
+markers = ["/Pokémon"]
+subtitle = "The .fla or .srm file of the game from the emulator's save folder. The Pokémon kept in the game's boxes: level, moves, EVs, IVs and friendship. Close the emulator first."
+
+[[tables]]
+title = "Pokémon"
+path = "/Pokémon"
+cols = [["Species", "/Species"], ["Nickname", "/Nickname"], ["Level", "/Level"], ["Move 1", "/Move 1"], ["Move 2", "/Move 2"], ["Move 3", "/Move 3"], ["Move 4", "/Move 4"]]
+
+[[tables]]
+title = "Training"
+path = "/Pokémon"
+cols = [["EV HP", "/EV HP"], ["EV Attack", "/EV Attack"], ["EV Defense", "/EV Defense"], ["EV Speed", "/EV Speed"], ["EV Special", "/EV Special"], ["IV Attack", "/IV Attack"], ["IV Defense", "/IV Defense"], ["IV Speed", "/IV Speed"], ["IV Special", "/IV Special"], ["Friendship", "/Friendship"]]
