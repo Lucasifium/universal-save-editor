@@ -1,7 +1,8 @@
 //! Saves of Kheops Studio's adventure games (ECHO: Secrets of the Lost Cavern, Cleopatra: Riddle
-//! of the Tomb, Nostradamus: The Last Prophecy, Dracula 3: The Path of the Dragon). A picture of the scene is followed by the
-//! variables of the game's scripts, each with its name: numbers, texts and tables. The names are
-//! the game's own, in French.
+//! of the Tomb, Nostradamus: The Last Prophecy, Dracula 3: The Path of the Dragon, Return to
+//! Mysterious Island, Voyage, The Secrets of Da Vinci, Destination: Treasure Island). A picture of
+//! the scene is followed by the variables of the game's scripts, each with its name: numbers,
+//! texts and tables. The names are the game's own, in French.
 
 use super::bytes::{f32_at, size_at};
 use super::fields::{Builder, Checksum, Kind};
@@ -19,12 +20,16 @@ struct Game {
     top: &'static [(&'static str, &'static str, i64)],
 }
 
-const GAMES: [Game; 4] = [
+const GAMES: [Game; 8] = [
     Game { kind: "ECHO save", sign: "nNiveauTorcheM", top: &[("Moves", "nDeplacements", 99_999)] },
     Game { kind: "Cleopatra save", sign: "aPapyrusCount", top: &[("Papyri", "aPapyrusCount", 0)] },
     // The game's list of 80 bonuses adds up to 370 points.
     Game { kind: "Nostradamus save", sign: "nTiroirBureauNostradamus", top: &[("Bonus points", "nBonus", 370)] },
     Game { kind: "Dracula 3 save", sign: "DocumentCounter", top: &[("Documents", "DocumentCounter", 0), ("DiceGamesWon", "JeuxBohemienne_nJeuDeDesPartiesGagnees", 99)] },
+    Game { kind: "Return to Mysterious Island save", sign: "nVieMina", top: &[("Health", "nVieMina", 40), ("Jep's health", "nVieJep", 40), ("Bonus points", "nBonus", 0)] },
+    Game { kind: "Voyage save", sign: "bArgentLunaireDevoile", top: &[("Money", "nArgent", 999)] },
+    Game { kind: "The Secrets of Da Vinci save", sign: "nPiecesDonneesASaturninC", top: &[("Bonus points", "nBonus", 0)] },
+    Game { kind: "Destination: Treasure Island save", sign: "nJoursComptes", top: &[("Days counted", "nJoursComptes", 0)] },
 ];
 
 pub fn looks(d: &[u8]) -> bool {

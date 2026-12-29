@@ -1,0 +1,11 @@
+name = "Auryn Quest"
+tab = "Levels"
+accent = [200, 160, 60]
+kind = "Auryn Quest save"
+markers = ["/Levels"]
+subtitle = '''The points of every level and which levels are open. Close the game first.'''
+
+[[tables]]
+title = "Levels"
+path = "/Levels"
+cols = [["Unlocked", "/Unlocked"], ["Points", "/Points"]]
