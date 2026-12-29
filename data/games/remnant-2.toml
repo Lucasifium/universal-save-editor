@@ -1,0 +1,50 @@
+name = "Remnant 2"
+tab = "Characters"
+accent = [170, 55, 50]
+kind = "Remnant II characters"
+markers = ["/Characters"]
+subtitle = '''profile.sav from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, in the folder named after your account. With more than one character, each entry starts with the character's number. Close the game first.'''
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+cols = [
+    ["Power level", "/Power level"],
+    ["Trait points", "/Trait points"],
+    ["Experience", "/Experience"],
+]
+
+[[lists]]
+title = "Archetype levels"
+path = "/Archetype levels"
+shape = "map"
+
+[[lists]]
+title = "Traits"
+path = "/Traits"
+shape = "map"
+
+[[lists]]
+title = "Materials"
+path = "/Materials"
+shape = "map"
+
+[[lists]]
+title = "Consumables"
+path = "/Consumables"
+shape = "map"
+
+[[lists]]
+title = "Weapons"
+path = "/Weapons"
+shape = "map"
+
+[[lists]]
+title = "Mutators"
+path = "/Mutators"
+shape = "map"
+
+[[lists]]
+title = "Relic fragments"
+path = "/Relic fragments"
+shape = "map"
