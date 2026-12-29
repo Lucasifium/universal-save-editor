@@ -19,6 +19,27 @@
 - Mount & Blade: With Fire & Sword: saves with companions in the party open.
 - Pokémon Diamond, Pearl, Platinum, HeartGold and SoulSilver: a save file that was written only once opens.
 - Hyperdimension Neptunia Re;Birth2: credits go up to 99,999,999.
+- Tale of Wuxia: The Pre-Sequel: money, attribute points and the inventory.
+- Xin Jianxia Chuanqi: money and the items you carry.
+- Mages of Mystralia: health, green and purple loot and the health and mana upgrades.
+- Weapon Shop Fantasy: money, storage and the stats of your staff.
+- Battlefleet Gothic: Armada: renown and the admiral's level and experience.
+- Alien Hallway: the money of each profile.
+- GreedFall II: The Dying World: experience and extra skill points of you and your companions.
+- Ace Combat 8: Wings of Theve: MRP and total MRP on their own screen.
+- Anomalous Coffee Machine 2: coins, health and drinks.
+- Clive Barker's Hellraiser: Revival: health and max health.
+- Dog Man: Bark in Action: yarn.
+- Sandustry: gold, energy, tickets and production points.
+- CelSector: ammo reserves.
+- Starcom: Unknown Space: resources, skill points and crew experience.
+- All Hands on Deck: coins.
+- Island Notes: the count of every item.
+- Orion Blue: money, bait and the inventory.
+- Probably Stolen: Cyberpunk Pawnshop Simulator: money and favor.
+- Lost Bitcoin: coins and keys.
+- Can 'Em All: money, upgrade points and the day.
+- Prison Escape Simulator: Dig Out: toilet paper and premium coins.
 
 ## 1.1.1
 
