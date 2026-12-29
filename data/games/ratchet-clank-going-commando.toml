@@ -1,0 +1,39 @@
+name = "Ratchet & Clank: Going Commando"
+tab = "Status"
+accent = [230, 150, 30]
+kind = "Ratchet & Clank: Going Commando save"
+markers = []
+subtitle = "Also sold as Ratchet & Clank 2: Locked and Loaded."
+tiles = [
+    ["Bolts", "/Status/Bolts/Value"],
+]
+
+[[tables]]
+title = "Status"
+path = "/Status"
+cols = [["Value", "/Value"]]
+
+[[tables]]
+title = "Weapons"
+path = "/Weapons"
+cols = [["Owned", "/Owned"], ["Experience", "/Experience"]]
+
+[[tables]]
+title = "Gadgets"
+path = "/Gadgets"
+cols = [["Owned", "/Value"]]
+
+[[tables]]
+title = "Skill points"
+path = "/Skill points"
+cols = [["Owned", "/Value"]]
+
+[[tables]]
+title = "Platinum Bolts"
+path = "/Platinum Bolts"
+cols = [["Owned", "/Value"]]
+
+[[tables]]
+title = "Ship"
+path = "/Ship"
+cols = [["Value", "/Value"]]
