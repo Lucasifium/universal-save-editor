@@ -70250,3 +70250,93 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 
 {0}: bonuses
 = {0} : bonus
+
+GarbageCurrency_i.sav from the game's saves folder. The garbage money you have. Close the game first.
+= GarbageCurrency_i.sav du dossier saves du jeu. Votre argent des déchets. Fermez d'abord le jeu.
+
+save.json from the game's save folder. Each hero's level, experience, gold, skill points and dungeon points. Close the game first.
+= save.json du dossier de sauvegarde du jeu. Niveau, expérience, or, points de compétence et points de donjon de chaque héros. Fermez d'abord le jeu.
+
+Dungeon points
+= Points de donjon
+
+Courier
+= Coursière
+
+RELEASE10_mainsavedata.json from the game's save folder. Money, energy, the day, the cow's happiness and the items you carry. Close the game first.
+= RELEASE10_mainsavedata.json du dossier de sauvegarde du jeu. Argent, énergie, jour, bonheur de la vache et objets transportés. Fermez d'abord le jeu.
+
+Cow happiness
+= Bonheur de la vache
+
+Cow happiness level
+= Niveau de bonheur de la vache
+
+shop-1.json and up from the game's StoreCareers folder. Cash (kept in cents), the shop's score and the day. Close the game first.
+= shop-1.json et suivants du dossier StoreCareers du jeu. L'argent (enregistré en centimes), le score de la boutique et le jour. Fermez d'abord le jeu.
+
+Cash (cents)
+= Argent (centimes)
+
+World0.sav from the game's SaveGames folder. Level, experience, health, ink points, everything you carry and the weapon levels. Close the game first.
+= World0.sav du dossier SaveGames du jeu. Niveau, expérience, santé, points d'encre, tout ce que vous portez et les niveaux des armes. Fermez d'abord le jeu.
+
+Ink points
+= Points d'encre
+
+Slot0.sav from the game's SaveGames folder. Gold, hearts and the shop level. Close the game first.
+= Slot0.sav du dossier SaveGames du jeu. Or, cœurs et niveau de l'établissement. Fermez d'abord le jeu.
+
+Shop level
+= Niveau de l'établissement
+
+The player file from the game. Money, experience and level of the first four classes. Close the game first.
+= Le fichier joueur du jeu. Argent, expérience et niveau des quatre premières classes. Fermez d'abord le jeu.
+
+Class 1
+= Classe 1
+
+Class 2
+= Classe 2
+
+Class 3
+= Classe 3
+
+Class 4
+= Classe 4
+
+SMB1.sav, SMBLL.sav, SMBS.sav or SMBANN.sav from the saves folder. The world and level you continue from, lives, coins and score. Close the game first.
+= SMB1.sav, SMBLL.sav, SMBS.sav ou SMBANN.sav du dossier saves. Le monde et le niveau où vous reprenez, les vies, les pièces et le score. Fermez d'abord le jeu.
+
+Savegame00.sav and up from %LOCALAPPDATA%\\TombRaiderDOX\\Saved\\SaveGames. Health, medipacks, flares and shotgun shells. Close the game first.
+= Savegame00.sav et suivants dans %LOCALAPPDATA%\\TombRaiderDOX\\Saved\\SaveGames. Santé, trousses de soins, fusées éclairantes et cartouches. Fermez d'abord le jeu.
+
+Game screen: garbage money
+= Écran de jeu : argent des déchets
+
+Game screen: each hero's level, experience, gold, skill points and dungeon points
+= Écran de jeu : niveau, expérience, or, points de compétence et de donjon de chaque héros
+
+Game screen: money, energy, the day, the cow's happiness and the items you carry
+= Écran de jeu : argent, énergie, jour, bonheur de la vache et objets transportés
+
+Game screen: the shop's cash, score and day
+= Écran de jeu : argent, score et jour de la boutique
+
+Game screen: level, experience, health, ink points, items and weapon levels
+= Écran de jeu : niveau, expérience, santé, points d'encre, objets et niveaux d'armes
+
+Game screen: gold, hearts and the shop level
+= Écran de jeu : or, cœurs et niveau de l'établissement
+
+Game screen: money, experience and level of the first four classes
+= Écran de jeu : argent, expérience et niveau des quatre premières classes
+
+Game screen: the world and level you continue from, lives, coins and score
+= Écran de jeu : monde et niveau de reprise, vies, pièces et score
+
+Game screen: health, medipacks, flares and shotgun shells
+= Écran de jeu : santé, trousses de soins, fusées et cartouches
+
+the game's save folder
+= le dossier de sauvegarde du jeu

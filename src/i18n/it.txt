@@ -70255,3 +70255,93 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 
 {0}: bonuses
 = {0}: bonus
+
+GarbageCurrency_i.sav from the game's saves folder. The garbage money you have. Close the game first.
+= GarbageCurrency_i.sav dalla cartella saves del gioco. I soldi della spazzatura che hai. Chiudi prima il gioco.
+
+save.json from the game's save folder. Each hero's level, experience, gold, skill points and dungeon points. Close the game first.
+= save.json dalla cartella dei salvataggi del gioco. Livello, esperienza, oro, punti abilità e punti dungeon di ogni eroe. Chiudi prima il gioco.
+
+Dungeon points
+= Punti dungeon
+
+Courier
+= Corriere
+
+RELEASE10_mainsavedata.json from the game's save folder. Money, energy, the day, the cow's happiness and the items you carry. Close the game first.
+= RELEASE10_mainsavedata.json dalla cartella dei salvataggi del gioco. Soldi, energia, giorno, felicità della mucca e oggetti che porti. Chiudi prima il gioco.
+
+Cow happiness
+= Felicità della mucca
+
+Cow happiness level
+= Livello di felicità della mucca
+
+shop-1.json and up from the game's StoreCareers folder. Cash (kept in cents), the shop's score and the day. Close the game first.
+= shop-1.json e successivi dalla cartella StoreCareers del gioco. I soldi (salvati in centesimi), il punteggio del negozio e il giorno. Chiudi prima il gioco.
+
+Cash (cents)
+= Soldi (centesimi)
+
+World0.sav from the game's SaveGames folder. Level, experience, health, ink points, everything you carry and the weapon levels. Close the game first.
+= World0.sav dalla cartella SaveGames del gioco. Livello, esperienza, salute, punti inchiostro, tutto ciò che porti e i livelli delle armi. Chiudi prima il gioco.
+
+Ink points
+= Punti inchiostro
+
+Slot0.sav from the game's SaveGames folder. Gold, hearts and the shop level. Close the game first.
+= Slot0.sav dalla cartella SaveGames del gioco. Oro, cuori e livello del locale. Chiudi prima il gioco.
+
+Shop level
+= Livello del locale
+
+The player file from the game. Money, experience and level of the first four classes. Close the game first.
+= Il file giocatore del gioco. Soldi, esperienza e livello delle prime quattro classi. Chiudi prima il gioco.
+
+Class 1
+= Classe 1
+
+Class 2
+= Classe 2
+
+Class 3
+= Classe 3
+
+Class 4
+= Classe 4
+
+SMB1.sav, SMBLL.sav, SMBS.sav or SMBANN.sav from the saves folder. The world and level you continue from, lives, coins and score. Close the game first.
+= SMB1.sav, SMBLL.sav, SMBS.sav o SMBANN.sav dalla cartella saves. Il mondo e il livello da cui continui, vite, monete e punteggio. Chiudi prima il gioco.
+
+Savegame00.sav and up from %LOCALAPPDATA%\\TombRaiderDOX\\Saved\\SaveGames. Health, medipacks, flares and shotgun shells. Close the game first.
+= Savegame00.sav e successivi da %LOCALAPPDATA%\\TombRaiderDOX\\Saved\\SaveGames. Salute, medikit, razzi e cartucce per fucile. Chiudi prima il gioco.
+
+Game screen: garbage money
+= Schermata di gioco: soldi della spazzatura
+
+Game screen: each hero's level, experience, gold, skill points and dungeon points
+= Schermata di gioco: livello, esperienza, oro, punti abilità e dungeon di ogni eroe
+
+Game screen: money, energy, the day, the cow's happiness and the items you carry
+= Schermata di gioco: soldi, energia, giorno, felicità della mucca e oggetti che porti
+
+Game screen: the shop's cash, score and day
+= Schermata di gioco: soldi, punteggio e giorno del negozio
+
+Game screen: level, experience, health, ink points, items and weapon levels
+= Schermata di gioco: livello, esperienza, salute, punti inchiostro, oggetti e livelli delle armi
+
+Game screen: gold, hearts and the shop level
+= Schermata di gioco: oro, cuori e livello del locale
+
+Game screen: money, experience and level of the first four classes
+= Schermata di gioco: soldi, esperienza e livello delle prime quattro classi
+
+Game screen: the world and level you continue from, lives, coins and score
+= Schermata di gioco: mondo e livello da cui continui, vite, monete e punteggio
+
+Game screen: health, medipacks, flares and shotgun shells
+= Schermata di gioco: salute, medikit, razzi e cartucce
+
+the game's save folder
+= la cartella dei salvataggi del gioco

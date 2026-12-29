@@ -70250,3 +70250,93 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 
 {0}: bonuses
 = {0}: bonuslar
+
+GarbageCurrency_i.sav from the game's saves folder. The garbage money you have. Close the game first.
+= Oyunun saves klasöründeki GarbageCurrency_i.sav. Elindeki çöp parası. Önce oyunu kapatın.
+
+save.json from the game's save folder. Each hero's level, experience, gold, skill points and dungeon points. Close the game first.
+= Oyunun kayıt klasöründeki save.json. Her kahramanın seviyesi, deneyimi, altını, yetenek puanları ve zindan puanları. Önce oyunu kapatın.
+
+Dungeon points
+= Zindan puanı
+
+Courier
+= Kurye
+
+RELEASE10_mainsavedata.json from the game's save folder. Money, energy, the day, the cow's happiness and the items you carry. Close the game first.
+= Oyunun kayıt klasöründeki RELEASE10_mainsavedata.json. Para, enerji, gün, ineğin mutluluğu ve taşıdığın eşyalar. Önce oyunu kapatın.
+
+Cow happiness
+= İneğin mutluluğu
+
+Cow happiness level
+= İneğin mutluluk seviyesi
+
+shop-1.json and up from the game's StoreCareers folder. Cash (kept in cents), the shop's score and the day. Close the game first.
+= Oyunun StoreCareers klasöründeki shop-1.json ve sonrakiler. Para (sent olarak tutulur), dükkânın puanı ve gün. Önce oyunu kapatın.
+
+Cash (cents)
+= Para (sent)
+
+World0.sav from the game's SaveGames folder. Level, experience, health, ink points, everything you carry and the weapon levels. Close the game first.
+= Oyunun SaveGames klasöründeki World0.sav. Seviye, deneyim, can, mürekkep puanı, taşıdığın her şey ve silah seviyeleri. Önce oyunu kapatın.
+
+Ink points
+= Mürekkep puanı
+
+Slot0.sav from the game's SaveGames folder. Gold, hearts and the shop level. Close the game first.
+= Oyunun SaveGames klasöründeki Slot0.sav. Altın, kalpler ve dükkân seviyesi. Önce oyunu kapatın.
+
+Shop level
+= Dükkân seviyesi
+
+The player file from the game. Money, experience and level of the first four classes. Close the game first.
+= Oyunun oyuncu dosyası. İlk dört sınıfın parası, deneyimi ve seviyesi. Önce oyunu kapatın.
+
+Class 1
+= Sınıf 1
+
+Class 2
+= Sınıf 2
+
+Class 3
+= Sınıf 3
+
+Class 4
+= Sınıf 4
+
+SMB1.sav, SMBLL.sav, SMBS.sav or SMBANN.sav from the saves folder. The world and level you continue from, lives, coins and score. Close the game first.
+= saves klasöründeki SMB1.sav, SMBLL.sav, SMBS.sav veya SMBANN.sav. Devam edeceğin dünya ve bölüm, canlar, altınlar ve skor. Önce oyunu kapatın.
+
+Savegame00.sav and up from %LOCALAPPDATA%\\TombRaiderDOX\\Saved\\SaveGames. Health, medipacks, flares and shotgun shells. Close the game first.
+= %LOCALAPPDATA%\\TombRaiderDOX\\Saved\\SaveGames içindeki Savegame00.sav ve sonrakiler. Can, sağlık paketleri, işaret fişekleri ve pompalı mermisi. Önce oyunu kapatın.
+
+Game screen: garbage money
+= Oyun ekranı: çöp parası
+
+Game screen: each hero's level, experience, gold, skill points and dungeon points
+= Oyun ekranı: her kahramanın seviyesi, deneyimi, altını, yetenek ve zindan puanları
+
+Game screen: money, energy, the day, the cow's happiness and the items you carry
+= Oyun ekranı: para, enerji, gün, ineğin mutluluğu ve taşıdığın eşyalar
+
+Game screen: the shop's cash, score and day
+= Oyun ekranı: dükkânın parası, puanı ve günü
+
+Game screen: level, experience, health, ink points, items and weapon levels
+= Oyun ekranı: seviye, deneyim, can, mürekkep puanı, eşyalar ve silah seviyeleri
+
+Game screen: gold, hearts and the shop level
+= Oyun ekranı: altın, kalpler ve dükkân seviyesi
+
+Game screen: money, experience and level of the first four classes
+= Oyun ekranı: ilk dört sınıfın parası, deneyimi ve seviyesi
+
+Game screen: the world and level you continue from, lives, coins and score
+= Oyun ekranı: devam edeceğin dünya ve bölüm, canlar, altınlar ve skor
+
+Game screen: health, medipacks, flares and shotgun shells
+= Oyun ekranı: can, sağlık paketleri, işaret fişekleri ve pompalı mermisi
+
+the game's save folder
+= oyunun kayıt klasörü

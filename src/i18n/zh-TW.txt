@@ -70247,3 +70247,93 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 
 {0}: bonuses
 = {0}：加成
+
+GarbageCurrency_i.sav from the game's saves folder. The garbage money you have. Close the game first.
+= 遊戲 saves 資料夾中的 GarbageCurrency_i.sav。你擁有的垃圾貨幣。請先關閉遊戲。
+
+save.json from the game's save folder. Each hero's level, experience, gold, skill points and dungeon points. Close the game first.
+= 遊戲存檔資料夾中的 save.json。每位英雄的等級、經驗值、金幣、技能點與地城點數。請先關閉遊戲。
+
+Dungeon points
+= 地城點數
+
+Courier
+= 送貨員
+
+RELEASE10_mainsavedata.json from the game's save folder. Money, energy, the day, the cow's happiness and the items you carry. Close the game first.
+= 遊戲存檔資料夾中的 RELEASE10_mainsavedata.json。金錢、體力、天數、乳牛的心情與攜帶的物品。請先關閉遊戲。
+
+Cow happiness
+= 乳牛心情
+
+Cow happiness level
+= 乳牛心情等級
+
+shop-1.json and up from the game's StoreCareers folder. Cash (kept in cents), the shop's score and the day. Close the game first.
+= 遊戲 StoreCareers 資料夾中的 shop-1.json 等。現金（以美分儲存）、商店分數與天數。請先關閉遊戲。
+
+Cash (cents)
+= 現金（美分）
+
+World0.sav from the game's SaveGames folder. Level, experience, health, ink points, everything you carry and the weapon levels. Close the game first.
+= 遊戲 SaveGames 資料夾中的 World0.sav。等級、經驗值、生命值、墨水點數、攜帶的所有物品與武器等級。請先關閉遊戲。
+
+Ink points
+= 墨水點數
+
+Slot0.sav from the game's SaveGames folder. Gold, hearts and the shop level. Close the game first.
+= 遊戲 SaveGames 資料夾中的 Slot0.sav。金幣、愛心與店鋪等級。請先關閉遊戲。
+
+Shop level
+= 店鋪等級
+
+The player file from the game. Money, experience and level of the first four classes. Close the game first.
+= 遊戲的玩家檔案。前四個職業的金錢、經驗值與等級。請先關閉遊戲。
+
+Class 1
+= 職業 1
+
+Class 2
+= 職業 2
+
+Class 3
+= 職業 3
+
+Class 4
+= 職業 4
+
+SMB1.sav, SMBLL.sav, SMBS.sav or SMBANN.sav from the saves folder. The world and level you continue from, lives, coins and score. Close the game first.
+= saves 資料夾中的 SMB1.sav、SMBLL.sav、SMBS.sav 或 SMBANN.sav。接續遊戲的世界與關卡、生命數、金幣與分數。請先關閉遊戲。
+
+Savegame00.sav and up from %LOCALAPPDATA%\\TombRaiderDOX\\Saved\\SaveGames. Health, medipacks, flares and shotgun shells. Close the game first.
+= %LOCALAPPDATA%\\TombRaiderDOX\\Saved\\SaveGames 中的 Savegame00.sav 等。生命值、醫療包、照明棒與霰彈。請先關閉遊戲。
+
+Game screen: garbage money
+= 遊戲畫面：垃圾貨幣
+
+Game screen: each hero's level, experience, gold, skill points and dungeon points
+= 遊戲畫面：每位英雄的等級、經驗值、金幣、技能點與地城點數
+
+Game screen: money, energy, the day, the cow's happiness and the items you carry
+= 遊戲畫面：金錢、體力、天數、乳牛心情與攜帶的物品
+
+Game screen: the shop's cash, score and day
+= 遊戲畫面：商店的現金、分數與天數
+
+Game screen: level, experience, health, ink points, items and weapon levels
+= 遊戲畫面：等級、經驗值、生命值、墨水點數、物品與武器等級
+
+Game screen: gold, hearts and the shop level
+= 遊戲畫面：金幣、愛心與店鋪等級
+
+Game screen: money, experience and level of the first four classes
+= 遊戲畫面：前四個職業的金錢、經驗值與等級
+
+Game screen: the world and level you continue from, lives, coins and score
+= 遊戲畫面：接續遊戲的世界與關卡、生命數、金幣與分數
+
+Game screen: health, medipacks, flares and shotgun shells
+= 遊戲畫面：生命值、醫療包、照明棒與霰彈
+
+the game's save folder
+= 遊戲的存檔資料夾

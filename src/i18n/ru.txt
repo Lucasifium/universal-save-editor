@@ -70249,3 +70249,93 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 
 {0}: bonuses
 = {0}: бонусы
+
+GarbageCurrency_i.sav from the game's saves folder. The garbage money you have. Close the game first.
+= GarbageCurrency_i.sav из папки saves игры. Ваши мусорные деньги. Сначала закройте игру.
+
+save.json from the game's save folder. Each hero's level, experience, gold, skill points and dungeon points. Close the game first.
+= save.json из папки сохранений игры. Уровень, опыт, золото, очки навыков и очки подземелий каждого героя. Сначала закройте игру.
+
+Dungeon points
+= Очки подземелий
+
+Courier
+= Курьер
+
+RELEASE10_mainsavedata.json from the game's save folder. Money, energy, the day, the cow's happiness and the items you carry. Close the game first.
+= RELEASE10_mainsavedata.json из папки сохранений игры. Деньги, энергия, день, счастье коровы и ваши предметы. Сначала закройте игру.
+
+Cow happiness
+= Счастье коровы
+
+Cow happiness level
+= Уровень счастья коровы
+
+shop-1.json and up from the game's StoreCareers folder. Cash (kept in cents), the shop's score and the day. Close the game first.
+= shop-1.json и следующие из папки StoreCareers игры. Деньги (хранятся в центах), счёт магазина и день. Сначала закройте игру.
+
+Cash (cents)
+= Деньги (в центах)
+
+World0.sav from the game's SaveGames folder. Level, experience, health, ink points, everything you carry and the weapon levels. Close the game first.
+= World0.sav из папки SaveGames игры. Уровень, опыт, здоровье, очки чернил, все ваши вещи и уровни оружия. Сначала закройте игру.
+
+Ink points
+= Очки чернил
+
+Slot0.sav from the game's SaveGames folder. Gold, hearts and the shop level. Close the game first.
+= Slot0.sav из папки SaveGames игры. Золото, сердца и уровень заведения. Сначала закройте игру.
+
+Shop level
+= Уровень заведения
+
+The player file from the game. Money, experience and level of the first four classes. Close the game first.
+= Файл игрока из игры. Деньги, опыт и уровень первых четырёх классов. Сначала закройте игру.
+
+Class 1
+= Класс 1
+
+Class 2
+= Класс 2
+
+Class 3
+= Класс 3
+
+Class 4
+= Класс 4
+
+SMB1.sav, SMBLL.sav, SMBS.sav or SMBANN.sav from the saves folder. The world and level you continue from, lives, coins and score. Close the game first.
+= SMB1.sav, SMBLL.sav, SMBS.sav или SMBANN.sav из папки saves. Мир и уровень, с которых вы продолжите, жизни, монеты и счёт. Сначала закройте игру.
+
+Savegame00.sav and up from %LOCALAPPDATA%\\TombRaiderDOX\\Saved\\SaveGames. Health, medipacks, flares and shotgun shells. Close the game first.
+= Savegame00.sav и следующие из %LOCALAPPDATA%\\TombRaiderDOX\\Saved\\SaveGames. Здоровье, аптечки, сигнальные шашки и патроны для дробовика. Сначала закройте игру.
+
+Game screen: garbage money
+= Экран игры: мусорные деньги
+
+Game screen: each hero's level, experience, gold, skill points and dungeon points
+= Экран игры: уровень, опыт, золото, очки навыков и подземелий каждого героя
+
+Game screen: money, energy, the day, the cow's happiness and the items you carry
+= Экран игры: деньги, энергия, день, счастье коровы и ваши предметы
+
+Game screen: the shop's cash, score and day
+= Экран игры: деньги, счёт и день магазина
+
+Game screen: level, experience, health, ink points, items and weapon levels
+= Экран игры: уровень, опыт, здоровье, очки чернил, предметы и уровни оружия
+
+Game screen: gold, hearts and the shop level
+= Экран игры: золото, сердца и уровень заведения
+
+Game screen: money, experience and level of the first four classes
+= Экран игры: деньги, опыт и уровень первых четырёх классов
+
+Game screen: the world and level you continue from, lives, coins and score
+= Экран игры: мир и уровень продолжения, жизни, монеты и счёт
+
+Game screen: health, medipacks, flares and shotgun shells
+= Экран игры: здоровье, аптечки, шашки и патроны для дробовика
+
+the game's save folder
+= папка сохранений игры

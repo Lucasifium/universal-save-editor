@@ -2,6 +2,15 @@
 
 /// (game name as in `games::GAMES`, genre key from `site::GENRES`).
 pub const GAME_GENRES: &[(&str, &str)] = &[
+    ("Dumpster Gang", "simulation"),
+    ("Dungeonbound", "rpg"),
+    ("Milki Delivery", "simulation"),
+    ("PC Store Together", "simulation"),
+    ("Queen's Domain", "rpg"),
+    ("Rekindled: Cozy Tavern Life", "simulation"),
+    ("Strike Force Heroes 2", "action"),
+    ("Super Mario Bros. Remastered", "action"),
+    ("Tomb Raider: The Dagger of Xian", "action"),
     ("18 Wheels of Steel: Convoy", "simulation"),
     ("18 Wheels of Steel: Haulin' and American Long Haul", "simulation"),
     ("Act of War: Direct Action", "strategy"),

@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+- Dumpster Gang: new game screen for the garbage money, from `GarbageCurrency_i.sav`.
+- Dungeonbound: new game screen for each hero's level, experience, gold, skill points and dungeon points.
+- Milki Delivery: new game screen for money, energy, the day, the cow's happiness and the items you carry.
+- PC Store Together: new game screen for the shop's cash, score and day.
+- Queen's Domain: new game screen for level, experience, health, ink points, items and weapon levels.
+- Rekindled: Cozy Tavern Life: new game screen for gold, hearts and the shop level.
+- Strike Force Heroes 2: new game screen for money, experience and level of the first four classes.
+- Super Mario Bros. Remastered: new game screen for the world and level you continue from, lives, coins and score.
+- Tomb Raider: The Dagger of Xian: new game screen for health, medipacks, flares and shotgun shells.
 - Grand Theft Auto V: story saves made after the August 2024 update, and those of the Enhanced version, open.
 - The Witcher 3: saves of a new character, with no skill point spent yet, open.
 - Kingdom Come: Deliverance II: saves from recent patches show Henry's money and items.

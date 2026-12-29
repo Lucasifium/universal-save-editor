@@ -1,0 +1,14 @@
+name = "PC Store Together"
+tab = "Store"
+accent = [70, 150, 190]
+markers = ["/payload/storeName", "/payload/cash", "/payload/serviceSkillMask"]
+subtitle = "shop-1.json and up from the game's StoreCareers folder. Cash (kept in cents), the shop's score and the day. Close the game first."
+tiles = [["Cash (cents)", "/payload/cash"]]
+
+[[sections]]
+title = "Store"
+rows = [
+    ["Cash (cents)", "/payload/cash"],
+    ["Score", "/payload/score"],
+    ["Day", "/payload/day"],
+]

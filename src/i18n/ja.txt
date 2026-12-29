@@ -70251,3 +70251,93 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 
 {0}: bonuses
 = {0}: ボーナス
+
+GarbageCurrency_i.sav from the game's saves folder. The garbage money you have. Close the game first.
+= ゲームのsavesフォルダーにあるGarbageCurrency_i.sav。所持しているゴミ通貨。先にゲームを閉じてください。
+
+save.json from the game's save folder. Each hero's level, experience, gold, skill points and dungeon points. Close the game first.
+= ゲームのセーブフォルダーにあるsave.json。各ヒーローのレベル、経験値、ゴールド、スキルポイント、ダンジョンポイント。先にゲームを閉じてください。
+
+Dungeon points
+= ダンジョンポイント
+
+Courier
+= 配達員
+
+RELEASE10_mainsavedata.json from the game's save folder. Money, energy, the day, the cow's happiness and the items you carry. Close the game first.
+= ゲームのセーブフォルダーにあるRELEASE10_mainsavedata.json。所持金、エネルギー、日数、牛のごきげん、持ち物。先にゲームを閉じてください。
+
+Cow happiness
+= 牛のごきげん
+
+Cow happiness level
+= 牛のごきげんレベル
+
+shop-1.json and up from the game's StoreCareers folder. Cash (kept in cents), the shop's score and the day. Close the game first.
+= ゲームのStoreCareersフォルダーにあるshop-1.json以降。所持金（セント単位）、店のスコア、日数。先にゲームを閉じてください。
+
+Cash (cents)
+= 所持金（セント）
+
+World0.sav from the game's SaveGames folder. Level, experience, health, ink points, everything you carry and the weapon levels. Close the game first.
+= ゲームのSaveGamesフォルダーにあるWorld0.sav。レベル、経験値、体力、インクポイント、所持品すべて、武器レベル。先にゲームを閉じてください。
+
+Ink points
+= インクポイント
+
+Slot0.sav from the game's SaveGames folder. Gold, hearts and the shop level. Close the game first.
+= ゲームのSaveGamesフォルダーにあるSlot0.sav。ゴールド、ハート、店のレベル。先にゲームを閉じてください。
+
+Shop level
+= 店のレベル
+
+The player file from the game. Money, experience and level of the first four classes. Close the game first.
+= ゲームのプレイヤーファイル。最初の4クラスの所持金、経験値、レベル。先にゲームを閉じてください。
+
+Class 1
+= クラス1
+
+Class 2
+= クラス2
+
+Class 3
+= クラス3
+
+Class 4
+= クラス4
+
+SMB1.sav, SMBLL.sav, SMBS.sav or SMBANN.sav from the saves folder. The world and level you continue from, lives, coins and score. Close the game first.
+= savesフォルダーのSMB1.sav、SMBLL.sav、SMBS.sav、SMBANN.sav。再開するワールドとレベル、残機、コイン、スコア。先にゲームを閉じてください。
+
+Savegame00.sav and up from %LOCALAPPDATA%\\TombRaiderDOX\\Saved\\SaveGames. Health, medipacks, flares and shotgun shells. Close the game first.
+= %LOCALAPPDATA%\\TombRaiderDOX\\Saved\\SaveGamesにあるSavegame00.sav以降。体力、メディパック、発炎筒、ショットガンの弾。先にゲームを閉じてください。
+
+Game screen: garbage money
+= ゲーム画面：ゴミ通貨
+
+Game screen: each hero's level, experience, gold, skill points and dungeon points
+= ゲーム画面：各ヒーローのレベル、経験値、ゴールド、スキルポイント、ダンジョンポイント
+
+Game screen: money, energy, the day, the cow's happiness and the items you carry
+= ゲーム画面：所持金、エネルギー、日数、牛のごきげん、持ち物
+
+Game screen: the shop's cash, score and day
+= ゲーム画面：店の所持金、スコア、日数
+
+Game screen: level, experience, health, ink points, items and weapon levels
+= ゲーム画面：レベル、経験値、体力、インクポイント、アイテム、武器レベル
+
+Game screen: gold, hearts and the shop level
+= ゲーム画面：ゴールド、ハート、店のレベル
+
+Game screen: money, experience and level of the first four classes
+= ゲーム画面：最初の4クラスの所持金、経験値、レベル
+
+Game screen: the world and level you continue from, lives, coins and score
+= ゲーム画面：再開するワールドとレベル、残機、コイン、スコア
+
+Game screen: health, medipacks, flares and shotgun shells
+= ゲーム画面：体力、メディパック、発炎筒、ショットガンの弾
+
+the game's save folder
+= ゲームのセーブフォルダー
