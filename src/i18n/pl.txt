@@ -70391,6 +70391,93 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 {0}: bonuses
 = {0}: premie
 
+GarbageCurrency_i.sav from the game's saves folder. The garbage money you have. Close the game first.
+= GarbageCurrency_i.sav z folderu saves gry. Posiadane pieniądze za śmieci. Najpierw zamknij grę.
+
+save.json from the game's save folder. Each hero's level, experience, gold, skill points and dungeon points. Close the game first.
+= save.json z folderu zapisów gry. Poziom, doświadczenie, złoto, punkty umiejętności i punkty lochów każdego bohatera. Najpierw zamknij grę.
+
+Dungeon points
+= Punkty lochów
+
+Courier
+= Kurier
+
+RELEASE10_mainsavedata.json from the game's save folder. Money, energy, the day, the cow's happiness and the items you carry. Close the game first.
+= RELEASE10_mainsavedata.json z folderu zapisów gry. Pieniądze, energia, dzień, szczęście krowy i niesione przedmioty. Najpierw zamknij grę.
+
+Cow happiness
+= Szczęście krowy
+
+Cow happiness level
+= Poziom szczęścia krowy
+
+shop-1.json and up from the game's StoreCareers folder. Cash (kept in cents), the shop's score and the day. Close the game first.
+= shop-1.json i kolejne z folderu StoreCareers gry. Gotówka (zapisana w centach), wynik sklepu i dzień. Najpierw zamknij grę.
+
+Cash (cents)
+= Gotówka (centy)
+
+World0.sav from the game's SaveGames folder. Level, experience, health, ink points, everything you carry and the weapon levels. Close the game first.
+= World0.sav z folderu SaveGames gry. Poziom, doświadczenie, zdrowie, punkty atramentu, cały ekwipunek i poziomy broni. Najpierw zamknij grę.
+
+Ink points
+= Punkty atramentu
+
+Slot0.sav from the game's SaveGames folder. Gold, hearts and the shop level. Close the game first.
+= Slot0.sav z folderu SaveGames gry. Złoto, serca i poziom lokalu. Najpierw zamknij grę.
+
+Shop level
+= Poziom lokalu
+
+The player file from the game. Money, experience and level of the first four classes. Close the game first.
+= Plik gracza z gry. Pieniądze, doświadczenie i poziom czterech pierwszych klas. Najpierw zamknij grę.
+
+Class 1
+= Klasa 1
+
+Class 2
+= Klasa 2
+
+Class 3
+= Klasa 3
+
+Class 4
+= Klasa 4
+
+SMB1.sav, SMBLL.sav, SMBS.sav or SMBANN.sav from the saves folder. The world and level you continue from, lives, coins and score. Close the game first.
+= SMB1.sav, SMBLL.sav, SMBS.sav lub SMBANN.sav z folderu saves. Świat i poziom, od których kontynuujesz, życia, monety i wynik. Najpierw zamknij grę.
+
+Savegame00.sav and up from %LOCALAPPDATA%\\TombRaiderDOX\\Saved\\SaveGames. Health, medipacks, flares and shotgun shells. Close the game first.
+= Savegame00.sav i kolejne z %LOCALAPPDATA%\\TombRaiderDOX\\Saved\\SaveGames. Zdrowie, apteczki, flary i naboje do strzelby. Najpierw zamknij grę.
+
+Game screen: garbage money
+= Ekran gry: pieniądze za śmieci
+
+Game screen: each hero's level, experience, gold, skill points and dungeon points
+= Ekran gry: poziom, doświadczenie, złoto, punkty umiejętności i lochów każdego bohatera
+
+Game screen: money, energy, the day, the cow's happiness and the items you carry
+= Ekran gry: pieniądze, energia, dzień, szczęście krowy i niesione przedmioty
+
+Game screen: the shop's cash, score and day
+= Ekran gry: gotówka, wynik i dzień sklepu
+
+Game screen: level, experience, health, ink points, items and weapon levels
+= Ekran gry: poziom, doświadczenie, zdrowie, punkty atramentu, przedmioty i poziomy broni
+
+Game screen: gold, hearts and the shop level
+= Ekran gry: złoto, serca i poziom lokalu
+
+Game screen: money, experience and level of the first four classes
+= Ekran gry: pieniądze, doświadczenie i poziom czterech pierwszych klas
+
+Game screen: the world and level you continue from, lives, coins and score
+= Ekran gry: świat i poziom kontynuacji, życia, monety i wynik
+
+Game screen: health, medipacks, flares and shotgun shells
+= Ekran gry: zdrowie, apteczki, flary i naboje do strzelby
+
 AC60000.sl2 from %APPDATA%\\ArmoredCore6\\<SteamID>. COAM, loghunt points and the best rank of each replay mission. Close the game first and let Steam Cloud finish.
 = AC60000.sl2 z %APPDATA%\ArmoredCore6\<SteamID>. COAM, punkty za polowanie na logi i najlepsza ranga każdej powtarzanej misji. Najpierw zamknij grę i poczekaj, aż Steam Cloud skończy.
 

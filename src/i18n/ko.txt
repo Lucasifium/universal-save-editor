@@ -70357,6 +70357,93 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 {0}: bonuses
 = {0}: 보너스
 
+GarbageCurrency_i.sav from the game's saves folder. The garbage money you have. Close the game first.
+= 게임의 saves 폴더에 있는 GarbageCurrency_i.sav. 보유한 쓰레기 화폐입니다. 먼저 게임을 종료하세요.
+
+save.json from the game's save folder. Each hero's level, experience, gold, skill points and dungeon points. Close the game first.
+= 게임의 저장 폴더에 있는 save.json. 영웅별 레벨, 경험치, 골드, 스킬 포인트, 던전 포인트입니다. 먼저 게임을 종료하세요.
+
+Dungeon points
+= 던전 포인트
+
+Courier
+= 배달원
+
+RELEASE10_mainsavedata.json from the game's save folder. Money, energy, the day, the cow's happiness and the items you carry. Close the game first.
+= 게임의 저장 폴더에 있는 RELEASE10_mainsavedata.json. 돈, 에너지, 날짜, 소의 행복도, 소지품입니다. 먼저 게임을 종료하세요.
+
+Cow happiness
+= 소의 행복도
+
+Cow happiness level
+= 소의 행복 레벨
+
+shop-1.json and up from the game's StoreCareers folder. Cash (kept in cents), the shop's score and the day. Close the game first.
+= 게임의 StoreCareers 폴더에 있는 shop-1.json 등. 현금(센트 단위), 가게 점수, 날짜입니다. 먼저 게임을 종료하세요.
+
+Cash (cents)
+= 현금(센트)
+
+World0.sav from the game's SaveGames folder. Level, experience, health, ink points, everything you carry and the weapon levels. Close the game first.
+= 게임의 SaveGames 폴더에 있는 World0.sav. 레벨, 경험치, 체력, 잉크 포인트, 모든 소지품, 무기 레벨입니다. 먼저 게임을 종료하세요.
+
+Ink points
+= 잉크 포인트
+
+Slot0.sav from the game's SaveGames folder. Gold, hearts and the shop level. Close the game first.
+= 게임의 SaveGames 폴더에 있는 Slot0.sav. 골드, 하트, 가게 레벨입니다. 먼저 게임을 종료하세요.
+
+Shop level
+= 가게 레벨
+
+The player file from the game. Money, experience and level of the first four classes. Close the game first.
+= 게임의 플레이어 파일. 처음 네 클래스의 돈, 경험치, 레벨입니다. 먼저 게임을 종료하세요.
+
+Class 1
+= 클래스 1
+
+Class 2
+= 클래스 2
+
+Class 3
+= 클래스 3
+
+Class 4
+= 클래스 4
+
+SMB1.sav, SMBLL.sav, SMBS.sav or SMBANN.sav from the saves folder. The world and level you continue from, lives, coins and score. Close the game first.
+= saves 폴더의 SMB1.sav, SMBLL.sav, SMBS.sav 또는 SMBANN.sav. 이어서 시작할 월드와 레벨, 목숨, 코인, 점수입니다. 먼저 게임을 종료하세요.
+
+Savegame00.sav and up from %LOCALAPPDATA%\\TombRaiderDOX\\Saved\\SaveGames. Health, medipacks, flares and shotgun shells. Close the game first.
+= %LOCALAPPDATA%\\TombRaiderDOX\\Saved\\SaveGames에 있는 Savegame00.sav 등. 체력, 구급상자, 조명탄, 산탄입니다. 먼저 게임을 종료하세요.
+
+Game screen: garbage money
+= 게임 화면: 쓰레기 화폐
+
+Game screen: each hero's level, experience, gold, skill points and dungeon points
+= 게임 화면: 영웅별 레벨, 경험치, 골드, 스킬 포인트, 던전 포인트
+
+Game screen: money, energy, the day, the cow's happiness and the items you carry
+= 게임 화면: 돈, 에너지, 날짜, 소의 행복도, 소지품
+
+Game screen: the shop's cash, score and day
+= 게임 화면: 가게의 현금, 점수, 날짜
+
+Game screen: level, experience, health, ink points, items and weapon levels
+= 게임 화면: 레벨, 경험치, 체력, 잉크 포인트, 아이템, 무기 레벨
+
+Game screen: gold, hearts and the shop level
+= 게임 화면: 골드, 하트, 가게 레벨
+
+Game screen: money, experience and level of the first four classes
+= 게임 화면: 처음 네 클래스의 돈, 경험치, 레벨
+
+Game screen: the world and level you continue from, lives, coins and score
+= 게임 화면: 이어서 시작할 월드와 레벨, 목숨, 코인, 점수
+
+Game screen: health, medipacks, flares and shotgun shells
+= 게임 화면: 체력, 구급상자, 조명탄, 산탄
+
 AC60000.sl2 from %APPDATA%\\ArmoredCore6\\<SteamID>. COAM, loghunt points and the best rank of each replay mission. Close the game first and let Steam Cloud finish.
 = %APPDATA%\ArmoredCore6\<SteamID>의 AC60000.sl2. COAM, 로그헌트 포인트, 리플레이 미션별 최고 랭크. 먼저 게임을 종료하고 Steam 클라우드 동기화가 끝날 때까지 기다리세요.
 
