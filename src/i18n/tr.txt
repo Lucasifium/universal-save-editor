@@ -76899,6 +76899,15 @@ Game screen: money and items
 Game screen: toilet paper and premium coins
 = Oyun ekranı: tuvalet kağıdı ve premium para
 
+Close the emulator first. Health is in eighths of a heart, so 24 is three hearts. Only the first file is shown. The save is kept twice in the file; both copies and the file's check are written.
+= Önce emülatörü kapatın. Can, kalbin sekizde biri cinsindendir; yani 24 üç kalptir. Yalnızca ilk dosya gösterilir. Kayıt dosyada iki kez bulunur; iki kopya ve dosyanın sağlama toplamı yazılır.
+
+An emulator's 8 KiB .sav save. The first file: hearts, magic, rupees, bombs and arrows, the sword, shield, tunic and the items.
+= Bir emülatörün 8 KiB'lık .sav kaydı. İlk dosya: kalpler, büyü, rupiler, bombalar ve oklar, kılıç, kalkan, tunik ve eşyalar.
+
+Game screen: hearts, magic, rupees, bombs, arrows and items of the first file
+= Oyun ekranı: ilk dosyanın kalpleri, büyüsü, rupileri, bombaları, okları ve eşyaları
+
 Ankhs
 = Ankhlar
 
@@ -77156,6 +77165,20 @@ Knowledge points
 
 Fiona
 = Fiona
+
+# src/fmt/pc/naruto_storm.rs
+
+storm3.s or storm3trilogy.S from Steam\userdata\<account>\234670\remote. Your Ryo. Close the game first.
+= Steam\userdata\<account>\234670\remote klasöründeki storm3.s veya storm3trilogy.S. Ryo miktarınız. Önce oyunu kapatın.
+
+stormr.s from Steam\userdata\<account>\272510\remote. Your Ryo and medals. Close the game first.
+= Steam\userdata\<account>\272510\remote klasöründeki stormr.s. Ryo miktarınız ve madalyalarınız. Önce oyunu kapatın.
+
+Game screen: Ryo
+= Oyun ekranı: ryo
+
+Game screen: Ryo and medals
+= Oyun ekranı: ryo ve madalyalar
 
 A PlayStation 2 roster, franchise or own team.
 = Bir PlayStation 2 kadrosu, franchise'ı ya da kendi takımın.

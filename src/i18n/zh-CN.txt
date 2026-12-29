@@ -76898,6 +76898,15 @@ Game screen: money and items
 Game screen: toilet paper and premium coins
 = 游戏界面：卫生纸和高级货币
 
+Close the emulator first. Health is in eighths of a heart, so 24 is three hearts. Only the first file is shown. The save is kept twice in the file; both copies and the file's check are written.
+= 请先关闭模拟器。生命值以八分之一颗心为单位，所以 24 是三颗心。只显示第一个文件。存档在文件中保存了两份；两份副本和文件的校验和都会写入。
+
+An emulator's 8 KiB .sav save. The first file: hearts, magic, rupees, bombs and arrows, the sword, shield, tunic and the items.
+= 模拟器的 8 KiB .sav 存档。第一个文件：心、魔力、卢比、炸弹和箭、剑、盾、衣服和道具。
+
+Game screen: hearts, magic, rupees, bombs, arrows and items of the first file
+= 游戏界面：第一个文件的心、魔力、卢比、炸弹、箭和道具
+
 Ankhs
 = 安卡
 
@@ -77155,6 +77164,20 @@ Knowledge points
 
 Fiona
 = 菲奥娜
+
+# src/fmt/pc/naruto_storm.rs
+
+storm3.s or storm3trilogy.S from Steam\userdata\<account>\234670\remote. Your Ryo. Close the game first.
+= Steam\userdata\<account>\234670\remote 中的 storm3.s 或 storm3trilogy.S。你的两。请先关闭游戏。
+
+stormr.s from Steam\userdata\<account>\272510\remote. Your Ryo and medals. Close the game first.
+= Steam\userdata\<account>\272510\remote 中的 stormr.s。你的两和奖牌。请先关闭游戏。
+
+Game screen: Ryo
+= 游戏画面：两
+
+Game screen: Ryo and medals
+= 游戏画面：两和奖牌
 
 A PlayStation 2 roster, franchise or own team.
 = PlayStation 2 的阵容、特许经营或自建球队存档。

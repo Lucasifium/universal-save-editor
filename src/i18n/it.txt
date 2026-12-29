@@ -76904,6 +76904,15 @@ Game screen: money and items
 Game screen: toilet paper and premium coins
 = Schermata di gioco: carta igienica e monete premium
 
+Close the emulator first. Health is in eighths of a heart, so 24 is three hearts. Only the first file is shown. The save is kept twice in the file; both copies and the file's check are written.
+= Chiudi prima l'emulatore. La salute è in ottavi di cuore, quindi 24 sono tre cuori. Viene mostrato solo il primo file. Il salvataggio è presente due volte nel file; vengono scritte entrambe le copie e il checksum del file.
+
+An emulator's 8 KiB .sav save. The first file: hearts, magic, rupees, bombs and arrows, the sword, shield, tunic and the items.
+= Un salvataggio .sav da 8 KiB di un emulatore. Il primo file: cuori, magia, rupie, bombe e frecce, la spada, lo scudo, la tunica e gli oggetti.
+
+Game screen: hearts, magic, rupees, bombs, arrows and items of the first file
+= Schermata di gioco: cuori, magia, rupie, bombe, frecce e oggetti del primo file
+
 Ankhs
 = Ankh
 
@@ -77161,6 +77170,20 @@ Knowledge points
 
 Fiona
 = Fiona
+
+# src/fmt/pc/naruto_storm.rs
+
+storm3.s or storm3trilogy.S from Steam\userdata\<account>\234670\remote. Your Ryo. Close the game first.
+= storm3.s o storm3trilogy.S da Steam\userdata\<account>\234670\remote. I tuoi ryo. Chiudi prima il gioco.
+
+stormr.s from Steam\userdata\<account>\272510\remote. Your Ryo and medals. Close the game first.
+= stormr.s da Steam\userdata\<account>\272510\remote. I tuoi ryo e le medaglie. Chiudi prima il gioco.
+
+Game screen: Ryo
+= Schermata di gioco: ryo
+
+Game screen: Ryo and medals
+= Schermata di gioco: ryo e medaglie
 
 A PlayStation 2 roster, franchise or own team.
 = Una rosa, una franchigia o una squadra creata su PlayStation 2.
