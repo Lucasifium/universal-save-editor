@@ -72784,14 +72784,8 @@ Tux
 PHSaveMain.sav. Money, and the items and clothing you own, by their number. Close the game first.
 = PHSaveMain.sav. Деньги, а также ваши предметы и одежда по номерам. Сначала закройте игру.
 
-Heist
-= Ограбление
-
 run.sav from userdata\saves in the game folder. Spirit shards, skill points and the gold, health and energy of the current run. Close the game first.
 = run.sav из userdata\saves в папке игры. Осколки духа, очки навыков, а также золото, здоровье и энергия текущего забега. Сначала закройте игру.
-
-Prince
-= Принц
 
 Spirit shards
 = Осколки духа

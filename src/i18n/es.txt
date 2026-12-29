@@ -72786,14 +72786,8 @@ Tux
 PHSaveMain.sav. Money, and the items and clothing you own, by their number. Close the game first.
 = PHSaveMain.sav. Dinero, y los objetos y la ropa que tienes, según su número. Cierra primero el juego.
 
-Heist
-= Atraco
-
 run.sav from userdata\saves in the game folder. Spirit shards, skill points and the gold, health and energy of the current run. Close the game first.
 = run.sav de userdata\saves, en la carpeta del juego. Fragmentos de espíritu, puntos de habilidad y el oro, la salud y la energía de la partida en curso. Cierra primero el juego.
-
-Prince
-= Príncipe
 
 Spirit shards
 = Fragmentos de espíritu

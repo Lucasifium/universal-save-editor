@@ -72785,14 +72785,8 @@ Tux
 PHSaveMain.sav. Money, and the items and clothing you own, by their number. Close the game first.
 = PHSaveMain.sav. Para ile sahip olduğunuz eşya ve giysiler, numaralarına göre. Önce oyunu kapatın.
 
-Heist
-= Soygun
-
 run.sav from userdata\saves in the game folder. Spirit shards, skill points and the gold, health and energy of the current run. Close the game first.
 = Oyun klasöründeki userdata\saves içinden run.sav. Ruh parçaları, yetenek puanları ve süren turun altını, sağlığı ve enerjisi. Önce oyunu kapatın.
-
-Prince
-= Prens
 
 Spirit shards
 = Ruh parçaları

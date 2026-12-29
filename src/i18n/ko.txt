@@ -72754,14 +72754,8 @@ Tux
 PHSaveMain.sav. Money, and the items and clothing you own, by their number. Close the game first.
 = PHSaveMain.sav. 돈과 가진 아이템 및 옷(번호로 표시). 먼저 게임을 종료하세요.
 
-Heist
-= 강도
-
 run.sav from userdata\saves in the game folder. Spirit shards, skill points and the gold, health and energy of the current run. Close the game first.
 = 게임 폴더의 userdata\saves에 있는 run.sav. 영혼 조각, 기술 점수, 현재 도전의 금화, 체력, 기력. 먼저 게임을 종료하세요.
-
-Prince
-= 왕자
 
 Spirit shards
 = 영혼 조각

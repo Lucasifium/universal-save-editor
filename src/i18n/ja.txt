@@ -72786,14 +72786,8 @@ Tux
 PHSaveMain.sav. Money, and the items and clothing you own, by their number. Close the game first.
 = PHSaveMain.sav。お金と、持っているアイテムや服（番号で表示）。先にゲームを終了してください。
 
-Heist
-= 強盗
-
 run.sav from userdata\saves in the game folder. Spirit shards, skill points and the gold, health and energy of the current run. Close the game first.
 = ゲームフォルダーの userdata\saves にある run.sav。精霊のかけら、スキルポイント、現在のランのゴールド、体力、エネルギー。先にゲームを終了してください。
-
-Prince
-= 王子
 
 Spirit shards
 = 精霊のかけら
