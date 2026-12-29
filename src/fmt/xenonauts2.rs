@@ -426,8 +426,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     };
     let mut leaves: Vec<(String, Leaf)> = vec![];
     let mut view = Map::new();
-    // Everyone on the payroll has a cost of the same kind, which may go below zero.
-    let funds: Vec<i64> = owners(CASH).into_iter().filter(|w| world.value(CASH, *w, "_min") == Some(0.0)).collect();
+    // Costs and rewards are of the same kind: the first may go below zero, the others are full.
+    let funds: Vec<i64> = owners(CASH).into_iter().filter(|w| world.value(CASH, *w, "_min") == Some(0.0) && world.value(CASH, *w, "_max").is_some_and(|m| m > 1e9)).collect();
     if let ([who], Some(v)) = (&funds[..], funds.first().and_then(|w| world.value(CASH, *w, "_val"))) {
         view.insert(FUNDS.into(), shown(v));
         leaves.push((child("", FUNDS), Leaf { who: *who, table: CASH, way: Way::Value, least: 0.0, most: v.max(16_000_000.0) }));
