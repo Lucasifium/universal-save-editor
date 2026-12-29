@@ -136,6 +136,7 @@
 - Kingdom Rush 6: Genesis TD: a new screen for gems, difficulty, items, the stars on each level and each hero's experience.
 - Risk of Rain Returns: a new screen for totals and records across your runs.
 - New games: Death's Gambit, GRIS, Hunting Unlimited 2011, Jaws Unleashed, Mad Riders, Magicka, Mega Man X8, Ninja Gaiden 4, One Piece: Unlimited World Red, River City Ransom: Underground, Sanguo Lizhi Zhuan 2, Sudden Strike 4, The Admin, The Walking Dead: Survival Instinct, The Wild Eight, Thea: The Awakening, Virtual City, Warhammer 40,000: Deathwatch and Xin Shenqi Chuanshuo 3.
+- Tale of Immortal: a new screen for spirit stones and your cultivator's health, energy, mood and attributes.
 - New game: Revenge of the Savage Planet (stash, bag and cash). Its saves opened on the screen of Journey to the Savage Planet before.
 - New game: Metal Gear Solid V: Ground Zeroes (best scores and times of the missions).
 - Remnant 2 has its own screens: traits, materials, consumables and gear levels of every character, and what your campaign and adventure rolled.

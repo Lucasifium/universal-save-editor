@@ -73597,6 +73597,24 @@ Squad 2
 Squad 3
 = 小队 3
 
+Spirit stones
+= 灵石
+
+Max mood
+= 心情上限
+
+Comprehension
+= 悟性
+
+The .cache files of a save, in %USERPROFILE%\AppData\LocalLow\guigugame\guigubahuang\Steam\CacheData. Open them one at a time: the screen shows on the one that holds the characters. Your cultivator is the first of them. Close the game first.
+= 存档的 .cache 文件位于 %USERPROFILE%\AppData\LocalLow\guigugame\guigubahuang\Steam\CacheData。请逐个打开：在保存角色的那个文件上会显示此界面。你的修士是其中第一个。请先关闭游戏。
+
+<name>.cache (several per save; the one with the characters)
+= <名称>.cache（每个存档有多个；选保存角色的那个）
+
+Game screen: spirit stones, health, energy and mood with their maximums, attack, defence, luck, comprehension, charm and reputation of your cultivator
+= 游戏界面：灵石、生命、精力和心情及其上限，你的修士的攻击、防御、气运、悟性、魅力和声望
+
 1.save (one file per slot) from Ubisoft Game Launcher\\savegames\\<account>\\4. Florins, and the smoke bombs, throwing knives, poison and bullets Ezio carries. Close the game first.
 = Ubisoft Game Launcher\\savegames\\<account>\\4 中的 1.save（每个存档位一个文件）。弗罗林金币，以及 Ezio 携带的烟雾弹、飞刀、毒药和子弹。请先关闭游戏。
 

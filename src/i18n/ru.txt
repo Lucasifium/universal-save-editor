@@ -73600,6 +73600,24 @@ Squad 2
 Squad 3
 = Отряд 3
 
+Spirit stones
+= Духовные камни
+
+Max mood
+= Макс. настроение
+
+Comprehension
+= Понимание
+
+The .cache files of a save, in %USERPROFILE%\AppData\LocalLow\guigugame\guigubahuang\Steam\CacheData. Open them one at a time: the screen shows on the one that holds the characters. Your cultivator is the first of them. Close the game first.
+= Файлы .cache сохранения лежат в %USERPROFILE%\AppData\LocalLow\guigugame\guigubahuang\Steam\CacheData. Открывайте их по одному: экран появится на том, где хранятся персонажи. Ваш культиватор — первый из них. Сначала закройте игру.
+
+<name>.cache (several per save; the one with the characters)
+= <имя>.cache (несколько на сохранение; нужен тот, где персонажи)
+
+Game screen: spirit stones, health, energy and mood with their maximums, attack, defence, luck, comprehension, charm and reputation of your cultivator
+= Экран игры: духовные камни, здоровье, энергия и настроение с их максимумами, атака, защита, удача, понимание, обаяние и репутация вашего культиватора
+
 1.save (one file per slot) from Ubisoft Game Launcher\\savegames\\<account>\\4. Florins, and the smoke bombs, throwing knives, poison and bullets Ezio carries. Close the game first.
 = 1.save (по файлу на слот) из Ubisoft Game Launcher\\savegames\\<account>\\4. Флорины, а также дымовые бомбы, метательные ножи, яд и пули, которые есть у Эцио. Сначала закройте игру.
 

@@ -73570,6 +73570,24 @@ Squad 2
 Squad 3
 = 분대 3
 
+Spirit stones
+= 영석
+
+Max mood
+= 최대 기분
+
+Comprehension
+= 오성
+
+The .cache files of a save, in %USERPROFILE%\AppData\LocalLow\guigugame\guigubahuang\Steam\CacheData. Open them one at a time: the screen shows on the one that holds the characters. Your cultivator is the first of them. Close the game first.
+= 세이브의 .cache 파일은 %USERPROFILE%\AppData\LocalLow\guigugame\guigubahuang\Steam\CacheData에 있습니다. 하나씩 여세요. 인물이 들어 있는 파일에서 이 화면이 나타납니다. 당신의 수련자는 그중 첫 번째입니다. 먼저 게임을 종료하세요.
+
+<name>.cache (several per save; the one with the characters)
+= <이름>.cache (세이브마다 여러 개, 인물이 들어 있는 파일)
+
+Game screen: spirit stones, health, energy and mood with their maximums, attack, defence, luck, comprehension, charm and reputation of your cultivator
+= 게임 화면: 영석, 체력·에너지·기분과 그 최대치, 수련자의 공격, 방어, 행운, 오성, 매력, 명성
+
 1.save (one file per slot) from Ubisoft Game Launcher\\savegames\\<account>\\4. Florins, and the smoke bombs, throwing knives, poison and bullets Ezio carries. Close the game first.
 = Ubisoft Game Launcher\\savegames\\<account>\\4의 1.save(슬롯마다 파일 하나). 플로린과 에지오가 가진 연막탄, 투척용 칼, 독, 총알. 먼저 게임을 종료하세요.
 

@@ -1162,6 +1162,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("SULFUR", "shooter"),
     ("Supraland", "action"),
     ("Sword Art Online: Fatal Bullet", "rpg"),
+    ("Tale of Immortal", "rpg"),
     ("Tales of Symphonia", "rpg"),
     ("Tales of Vesperia: Definitive Edition", "rpg"),
     ("Tavern Master", "simulation"),

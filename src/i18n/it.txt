@@ -73606,6 +73606,24 @@ Squad 2
 Squad 3
 = Squadra 3
 
+Spirit stones
+= Pietre spirituali
+
+Max mood
+= Umore max
+
+Comprehension
+= Comprensione
+
+The .cache files of a save, in %USERPROFILE%\AppData\LocalLow\guigugame\guigubahuang\Steam\CacheData. Open them one at a time: the screen shows on the one that holds the characters. Your cultivator is the first of them. Close the game first.
+= I file .cache di un salvataggio, in %USERPROFILE%\AppData\LocalLow\guigugame\guigubahuang\Steam\CacheData. Aprili uno alla volta: la schermata compare con quello che contiene i personaggi. Il tuo coltivatore è il primo. Chiudi prima il gioco.
+
+<name>.cache (several per save; the one with the characters)
+= <nome>.cache (più di uno per salvataggio; quello con i personaggi)
+
+Game screen: spirit stones, health, energy and mood with their maximums, attack, defence, luck, comprehension, charm and reputation of your cultivator
+= Schermata di gioco: pietre spirituali, salute, energia e umore con i loro massimi, attacco, difesa, fortuna, comprensione, fascino e reputazione del tuo coltivatore
+
 1.save (one file per slot) from Ubisoft Game Launcher\\savegames\\<account>\\4. Florins, and the smoke bombs, throwing knives, poison and bullets Ezio carries. Close the game first.
 = 1.save (un file per slot) da Ubisoft Game Launcher\\savegames\\<account>\\4. Fiorini e le bombe fumogene, i coltelli da lancio, il veleno e i proiettili che Ezio porta con sé. Chiudi prima il gioco.
 

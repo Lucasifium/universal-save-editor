@@ -1544,7 +1544,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>T</strong> (186)</summary>
+<summary><strong>T</strong> (187)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1552,6 +1552,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Tactics Ogre: Reborn | *Army*: Goth, the union level, Chariot Tarot turns, the regard of every faction, the level and loyalty of each unit, and the count of consumables, magic, marks, materials, charms and equipment. |
 | Taikou Risshiden V | *Hero*: your money and savings. *Castles*: the soldiers, food, money, morale, training, guns, horses and cannons of 180 castles. `.TR5` |
 | Tails of Iron | *Redgi*: health and maximum health, arrows, bolts, spears and bullets, and which weapon and ammunition types are unlocked. |
+| Tale of Immortal | *Cultivator*: spirit stones, health, energy and mood with their maximums, attack, defence, luck, comprehension, charm and reputation, from the save's `.cache` file that holds the characters. |
 | Tales of Symphonia | *Party*: gald (written in both places the game keeps it), grade points, the records, all nine characters (level, experience, HP, TP, strength, attack, defense, luck, accuracy, evasion, intelligence, overlimit, affection) and every item up to 20. |
 | Tales of Vesperia: Definitive Edition | *Party*: gald (also in the save list) and play time. *Characters*: level, experience, HP, TP, attack, magic attack, defense, magic defense, agility and luck of all nine characters. *Items*, *Food* and *Synthesis materials*: how many of each the party carries, by name, 0 to 99, including ones not yet held. |
 | Tap Tap Infinity | *Progress*: gold, infinity tokens and gems, the levels of heroes, guardians and spells, from an exported save. |
