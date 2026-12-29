@@ -1,0 +1,12 @@
+!kind|Illusion of Gaia save
+!size|2000
+!slots|200|3|200
+!not|ca|u16
+!sum|u16|u16|0|1fc|1fc|3652
+!xor|u16|u16|0|1fc|1fe|3652
+HP|ce|u16|0..40
+Max HP|ca|u16|1..40
+Strength|de|u8|0..99
+Defense|dc|u8|0..99
+Dark gems|d6|u16|0..999
+Red jewels|b0|c8|0..50

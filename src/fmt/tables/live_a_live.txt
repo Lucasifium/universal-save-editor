@@ -1,0 +1,58 @@
+!kind|Live A Live save
+!size|2000
+!slots|1ff4|1|0
+!is|1fe0|1be4
+!is|1ff0|1be40000
+!xor|u16|u16|0|800|1fe8
+%Characters|300|40|Character 1=0|Pogo=1|Cube=2|Character 4=3|Character 5=4|Masaru=5|Akira=6|Oboro=7|Character 9=8|Uranus=9
+?a|u16|999
+Level|6|u8|-
+HP|8|u16|0..999
+Max HP|a|u16|1..999
+PW|10|u8|0..255
+Max PW|11|u8|0..255
+SP|13|u8|0..255
+Max SP|14|u8|0..255
+CN|16|u8|0..255
+Max CN|17|u8|0..255
+IQ|19|u8|0..255
+Max IQ|1a|u8|0..255
+%
+!part|2
+!slots|17f4|1|800
+!is|17e2|1be4
+!is|17f0|1be40000
+!xor|u16|u16|0|800|17ea
+%Characters|300|40|Character 1=0|Pogo=1|Cube=2|Character 4=3|Character 5=4|Masaru=5|Akira=6|Oboro=7|Character 9=8|Uranus=9
+?a|u16|999
+Level|6|u8|-
+HP|8|u16|0..999
+Max HP|a|u16|1..999
+PW|10|u8|0..255
+Max PW|11|u8|0..255
+SP|13|u8|0..255
+Max SP|14|u8|0..255
+CN|16|u8|0..255
+Max CN|17|u8|0..255
+IQ|19|u8|0..255
+Max IQ|1a|u8|0..255
+%
+!part|3
+!slots|ff4|1|1000
+!is|fe4|1be4
+!is|ff0|1be40000
+!xor|u16|u16|0|800|fec
+%Characters|300|40|Character 1=0|Pogo=1|Cube=2|Character 4=3|Character 5=4|Masaru=5|Akira=6|Oboro=7|Character 9=8|Uranus=9
+?a|u16|999
+Level|6|u8|-
+HP|8|u16|0..999
+Max HP|a|u16|1..999
+PW|10|u8|0..255
+Max PW|11|u8|0..255
+SP|13|u8|0..255
+Max SP|14|u8|0..255
+CN|16|u8|0..255
+Max CN|17|u8|0..255
+IQ|19|u8|0..255
+Max IQ|1a|u8|0..255
+%

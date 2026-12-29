@@ -82216,3 +82216,147 @@ save_<date>.save from TYPHOON\\USERS\\<name>\\SAVES in the game's folder. The am
 
 Demon {0}
 = 仲魔 {0}
+
+Gold triangles
+= 金三角
+
+Jade
+= 翡翠
+
+Scales
+= 鱗片
+
+Monster
+= 怪獸
+
+Top records
+= 最高紀錄
+
+Mario unlocked
+= 已解鎖瑪利歐
+
+Luigi unlocked
+= 已解鎖路易吉
+
+Wario unlocked
+= 已解鎖瓦利歐
+
+Star 7
+= 星星 7
+
+Slot 1: courses
+= 存檔位 1: 關卡
+
+Slot 2: courses
+= 存檔位 2: 關卡
+
+Slot 3: courses
+= 存檔位 3: 關卡
+
+Slot 1: cannons
+= 存檔位 1: 大砲
+
+Slot 2: cannons
+= 存檔位 2: 大砲
+
+Slot 3: cannons
+= 存檔位 3: 大砲
+
+Created wrestlers on a Controller Pak (.mpk or a DexDrive .n64), or in an emulator's combined file (.srm).
+= 控制器記憶卡（.mpk 或 DexDrive 的 .n64）或模擬器合併檔（.srm）中的自創摔角手。
+
+A PlayStation save, on a memory card or as a single file.
+= PlayStation 存檔，可以是記憶卡或單獨檔案。
+
+Starchips
+= 星片
+
+Free Duel
+= 自由決鬥
+
+Game screen: lives, gold triangles and the state of every level
+= 遊戲介面：生命、金三角和每個關卡的狀態
+
+Game screen: Jade, fruit, scales and the items you have found
+= 遊戲介面：翡翠、果實、鱗片和已找到的物品
+
+Game screen: Lufia, level, HP, SP, stats, and the items you carry and store
+= 遊戲介面：盧菲亞、等級、HP、SP、屬性，以及攜帶和存放的物品
+
+Game screen: HP, strength, defense, dark gems and red jewels in each save slot
+= 遊戲介面：每個存檔位的 HP、力量、防禦、黑暗寶石和紅寶石
+
+Game screen: Mon, and every character's experience, HP, EP and stats
+= 遊戲介面：文，以及每個角色的經驗、HP、EP 和屬性
+
+Game screen: HP and stats of every hero in each save slot
+= 遊戲介面：每個存檔位中每位主角的 HP 和屬性
+
+Game screen: gold, your monster's stats and wins, and every item
+= 遊戲介面：金幣、怪獸的屬性和勝場，以及所有物品
+
+Game screen: gold and your monster's stats and fame
+= 遊戲介面：金幣，以及怪獸的屬性和名聲
+
+Game screen: Ryo, and the health, chakra and stats of your ninja
+= 遊戲介面：兩，以及忍者的生命、查克拉和屬性
+
+Game screen: the unlocked endings and the top record of every stage
+= 遊戲介面：已解鎖的結局和每個關卡的最高紀錄
+
+Game screen: HP and MP of every character
+= 遊戲介面：每個角色的 HP 和 MP
+
+Game screen: for each of the three files the characters, every course's stars and coin record, and the open cannons
+= 遊戲介面：三個檔案各自的角色、每個關卡的星星和金幣紀錄，以及已開啟的大砲
+
+Game screen: the names and ring names of the created wrestlers on a Controller Pak, for each of their four outfits
+= 遊戲介面：控制器記憶卡中自創摔角手四套服裝各自的名字和擂台名
+
+Game screen: starchips, the deck, every card in the chest, and Free Duel wins and losses
+= 遊戲介面：星片、牌組、箱中的所有卡片，以及自由決鬥的勝負
+
+PW
+= PW
+
+CN
+= CN
+
+Lufia
+= 盧菲亞
+
+Mon
+= 文
+
+Max PW
+= 最大PW
+
+Max CN
+= 最大CN
+
+Max IQ
+= 最大IQ
+
+Status points
+= 屬性點
+
+Stat 1
+= 屬性 1
+
+Stat 2
+= 屬性 2
+
+Stat 3
+= 屬性 3
+
+Stat 4
+= 屬性 4
+
+Stat 5
+= 屬性 5
+
+Stat 6
+= 屬性 6
+
+Red jewels
+= 紅寶石

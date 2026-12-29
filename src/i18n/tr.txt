@@ -82216,3 +82216,147 @@ save_<date>.save from TYPHOON\\USERS\\<name>\\SAVES in the game's folder. The am
 
 Demon {0}
 = İblis {0}
+
+Gold triangles
+= Altın üçgenler
+
+Jade
+= Yeşim
+
+Scales
+= Pullar
+
+Monster
+= Canavar
+
+Top records
+= En iyi rekorlar
+
+Mario unlocked
+= Mario açık
+
+Luigi unlocked
+= Luigi açık
+
+Wario unlocked
+= Wario açık
+
+Star 7
+= Yıldız 7
+
+Slot 1: courses
+= Slot 1: parkurlar
+
+Slot 2: courses
+= Slot 2: parkurlar
+
+Slot 3: courses
+= Slot 3: parkurlar
+
+Slot 1: cannons
+= Slot 1: toplar
+
+Slot 2: cannons
+= Slot 2: toplar
+
+Slot 3: cannons
+= Slot 3: toplar
+
+Created wrestlers on a Controller Pak (.mpk or a DexDrive .n64), or in an emulator's combined file (.srm).
+= Controller Pak'teki (.mpk veya DexDrive .n64) ya da emülatörün birleşik dosyasındaki (.srm) oluşturulmuş güreşçiler.
+
+A PlayStation save, on a memory card or as a single file.
+= Hafıza kartında veya tek dosya halinde bir PlayStation kaydı.
+
+Starchips
+= Yıldız çipleri
+
+Free Duel
+= Serbest düello
+
+Game screen: lives, gold triangles and the state of every level
+= Oyun ekranı: canlar, altın üçgenler ve her bölümün durumu
+
+Game screen: Jade, fruit, scales and the items you have found
+= Oyun ekranı: yeşim, meyve, pullar ve bulduğun eşyalar
+
+Game screen: Lufia, level, HP, SP, stats, and the items you carry and store
+= Oyun ekranı: Lufia, seviye, HP, SP, özellikler ile taşıdığın ve depoladığın eşyalar
+
+Game screen: HP, strength, defense, dark gems and red jewels in each save slot
+= Oyun ekranı: her slottaki HP, güç, savunma, karanlık taşlar ve kırmızı mücevherler
+
+Game screen: Mon, and every character's experience, HP, EP and stats
+= Oyun ekranı: mon ile her karakterin deneyimi, HP, EP ve özellikleri
+
+Game screen: HP and stats of every hero in each save slot
+= Oyun ekranı: her slottaki her kahramanın HP ve özellikleri
+
+Game screen: gold, your monster's stats and wins, and every item
+= Oyun ekranı: altın, canavarının özellikleri ve galibiyetleri ile tüm eşyalar
+
+Game screen: gold and your monster's stats and fame
+= Oyun ekranı: altın ile canavarının özellikleri ve ünü
+
+Game screen: Ryo, and the health, chakra and stats of your ninja
+= Oyun ekranı: ryo ile ninjalarının canı, çakrası ve özellikleri
+
+Game screen: the unlocked endings and the top record of every stage
+= Oyun ekranı: açılan sonlar ve her görevin en iyi rekoru
+
+Game screen: HP and MP of every character
+= Oyun ekranı: her karakterin HP ve MP değerleri
+
+Game screen: for each of the three files the characters, every course's stars and coin record, and the open cannons
+= Oyun ekranı: üç dosyanın her biri için karakterler, her parkurun yıldızları ve para rekoru ile açık toplar
+
+Game screen: the names and ring names of the created wrestlers on a Controller Pak, for each of their four outfits
+= Oyun ekranı: Controller Pak'teki oluşturulmuş güreşçilerin dört kıyafetinin her biri için adları ve ring adları
+
+Game screen: starchips, the deck, every card in the chest, and Free Duel wins and losses
+= Oyun ekranı: yıldız çipleri, deste, sandıktaki her kart ile serbest düello galibiyet ve yenilgileri
+
+PW
+= PW
+
+CN
+= CN
+
+Lufia
+= Lufia
+
+Mon
+= Mon
+
+Max PW
+= Azami PW
+
+Max CN
+= Azami CN
+
+Max IQ
+= Azami IQ
+
+Status points
+= Durum puanları
+
+Stat 1
+= Özellik 1
+
+Stat 2
+= Özellik 2
+
+Stat 3
+= Özellik 3
+
+Stat 4
+= Özellik 4
+
+Stat 5
+= Özellik 5
+
+Stat 6
+= Özellik 6
+
+Red jewels
+= Kırmızı mücevherler

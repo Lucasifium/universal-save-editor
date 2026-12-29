@@ -42,6 +42,10 @@
 //!   over (`!crc32|20|d6b0|c|1234` combined with 0x1234) and `!md5r` with its 16 bytes in reverse. Checksums are written in the order given.
 //!   `!crc32z|40|2340|2088` starts from 0 too, ends with every bit turned over and counts its own
 //!   place as zero.
+//! - `!turnxor|a|4e|0|30f`: starts from 0x30f, and for each byte turns a u16 left by one bit and then
+//!   combines it (XOR) with the byte.
+//! - `!xorplace|0|1c4|10`: for each byte, combines a u32 (XOR) with it and then adds the byte's place.
+//!   Its own four bytes count as zero.
 //! - `!mc02|20b4|67c9|20a4`: the sum in EA's MC02 files, a u32.
 //! - `!crc32?|…`: with a `?` after its name, a checksum that some saves go without. It is made again only
 //!   where it was right.
@@ -78,6 +82,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/airforce_delta.txt"),
     include_str!("tables/alon_dar.txt"),
     include_str!("tables/alter_echo.txt"),
+    include_str!("tables/ape_escape.txt"),
     include_str!("tables/armored_core.txt"),
     include_str!("tables/armored_core_2.txt"),
     include_str!("tables/armored_core_2_another_age.txt"),
@@ -118,6 +123,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/dragon_quest_4.txt"),
     include_str!("tables/dragon_quest_4_nes.txt"),
     include_str!("tables/dragon_quest_5.txt"),
+    include_str!("tables/dragon_view.txt"),
     include_str!("tables/dragon_warrior.txt"),
     include_str!("tables/dragon_warrior_2.txt"),
     include_str!("tables/dragonbone_staff.txt"),
@@ -135,8 +141,10 @@ const TEXTS: &[&str] = &[
     include_str!("tables/final_fantasy_1_and_2.txt"),
     include_str!("tables/final_fantasy_4_advance.txt"),
     include_str!("tables/final_fantasy_explorers.txt"),
+    include_str!("tables/forbidden_memories.txt"),
     include_str!("tables/four_heroes_of_light.txt"),
     include_str!("tables/from_russia_with_love.txt"),
+    include_str!("tables/from_the_abyss.txt"),
     include_str!("tables/front_mission_4.txt"),
     include_str!("tables/futurama_extras.txt"),
     include_str!("tables/genji.txt"),
@@ -154,7 +162,9 @@ const TEXTS: &[&str] = &[
     include_str!("tables/hyrule_warriors.txt"),
     include_str!("tables/hyrule_warriors_definitive.txt"),
     include_str!("tables/hyrule_warriors_legends.txt"),
+    include_str!("tables/illusion_of_gaia.txt"),
     include_str!("tables/infamous.txt"),
+    include_str!("tables/inuyasha_divine_jewel.txt"),
     include_str!("tables/jojo_all_star_battle.txt"),
     include_str!("tables/journey_to_jaburo.txt"),
     include_str!("tables/katamari_damacy.txt"),
@@ -173,6 +183,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/lego_star_wars_2_gc.txt"),
     include_str!("tables/lego_star_wars_gc.txt"),
     include_str!("tables/lego_star_wars_ps2.txt"),
+    include_str!("tables/live_a_live.txt"),
     include_str!("tables/looney_tunes_collector_alert.txt"),
     include_str!("tables/looney_tunes_collector_revenge.txt"),
     include_str!("tables/lost_child.txt"),
@@ -208,8 +219,11 @@ const TEXTS: &[&str] = &[
     include_str!("tables/mike_tyson_boxing.txt"),
     include_str!("tables/monster_hunter_ps2.txt"),
     include_str!("tables/monster_rancher_4.txt"),
+    include_str!("tables/monster_rancher_advance.txt"),
+    include_str!("tables/monster_rancher_advance_2.txt"),
     include_str!("tables/motogp_3.txt"),
     include_str!("tables/naruto_clash_of_ninja_2.txt"),
+    include_str!("tables/naruto_path_of_the_ninja.txt"),
     include_str!("tables/naruto_un2.txt"),
     include_str!("tables/nba_street_vol_2.txt"),
     include_str!("tables/ocarina_of_time_3d.txt"),
@@ -258,6 +272,8 @@ const TEXTS: &[&str] = &[
     include_str!("tables/speed_kings.txt"),
     include_str!("tables/spyhunter.txt"),
     include_str!("tables/spyro_heros_tail.txt"),
+    include_str!("tables/star_fox_command.txt"),
+    include_str!("tables/star_ocean.txt"),
     include_str!("tables/state_of_emergency.txt"),
     include_str!("tables/sticker_star.txt"),
     include_str!("tables/stuntman.txt"),
@@ -267,6 +283,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/summoner_2.txt"),
     include_str!("tables/sunny_garcia_surfing.txt"),
     include_str!("tables/super_bomberman_r.txt"),
+    include_str!("tables/super_mario_64_ds.txt"),
     include_str!("tables/super_robot_wars_alpha.txt"),
     include_str!("tables/sushi_striker_3ds.txt"),
     include_str!("tables/sushi_striker_switch.txt"),
@@ -371,6 +388,10 @@ enum How {
     /// Like `Crc16`, with the bits left as they are.
     Ccitt { start: u16 },
     Md5 { reversed: bool },
+    /// Turned left by one bit before each byte is combined with it.
+    TurnXor { start: u16 },
+    /// Combined with each byte before that byte's place is added.
+    XorPlace,
 }
 
 /// Further copies of a part of the save, each `on` bytes after the one before it.
@@ -453,6 +474,13 @@ impl Sum {
                 u32::from(crc16_arc(start, &part))
             }
             How::Adler => adler32(part),
+            How::TurnXor { start } => part.iter().fold(start, |sum, x| sum.rotate_left(1) ^ u16::from(*x)).into(),
+            How::XorPlace => {
+                // The checksum's own place counts as zero.
+                let own = self.at..self.at + self.size;
+                let part = part.iter().zip(self.from..).map(|(b, i)| if own.contains(&i) { 0 } else { u32::from(*b) });
+                part.zip(0..).fold(0, |sum: u32, (x, place)| (sum ^ x).wrapping_add(place))
+            }
             How::Crc16Back => {
                 let start = (part.len() as u16 - 1) & 0xFF;
                 let back: Vec<u8> = part.iter().rev().copied().collect();
@@ -590,6 +618,8 @@ impl Table {
                         "ccitt" => Sum { optional, how: How::Ccitt { start: h(4).unwrap_or(0xffff) as u16 }, size: 2, from: h(1)?, to: end(f.get(2))?, at: end(f.get(3))? },
                         "crc16r" => Sum { optional, how: How::Crc16Low { start: h(1)? as u16 }, size: 2, from: h(2)?, to: h(3)?, at: h(4)? },
                         "adler" => Sum { optional, how: How::Adler, size: 4, from: h(1)?, to: h(2)?, at: h(3)? },
+                        "turnxor" => Sum { optional, how: How::TurnXor { start: h(4)? as u16 }, size: 2, from: h(1)?, to: h(2)?, at: h(3)? },
+                        "xorplace" => Sum { optional, how: How::XorPlace, size: 4, from: h(1)?, to: h(2)?, at: h(3)? },
                         "crc16b" => Sum { optional, how: How::Crc16Back, size: 2, from: h(1)?, to: h(2)?, at: h(3)? },
                         "evermore" => Sum { optional, how: How::Evermore, size: 2, from: h(1)?, to: h(2)?, at: h(3)? },
                         "crc32" | "crc32n" | "crc32m" => {

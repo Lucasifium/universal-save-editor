@@ -82215,3 +82215,147 @@ save_<date>.save from TYPHOON\\USERS\\<name>\\SAVES in the game's folder. The am
 
 Demon {0}
 = Демон {0}
+
+Gold triangles
+= Золотые треугольники
+
+Jade
+= Нефрит
+
+Scales
+= Чешуя
+
+Monster
+= Монстр
+
+Top records
+= Лучшие рекорды
+
+Mario unlocked
+= Марио открыт
+
+Luigi unlocked
+= Луиджи открыт
+
+Wario unlocked
+= Варио открыт
+
+Star 7
+= Звезда 7
+
+Slot 1: courses
+= Слот 1: курсы
+
+Slot 2: courses
+= Слот 2: курсы
+
+Slot 3: courses
+= Слот 3: курсы
+
+Slot 1: cannons
+= Слот 1: пушки
+
+Slot 2: cannons
+= Слот 2: пушки
+
+Slot 3: cannons
+= Слот 3: пушки
+
+Created wrestlers on a Controller Pak (.mpk or a DexDrive .n64), or in an emulator's combined file (.srm).
+= Созданные рестлеры на Controller Pak (.mpk или .n64 от DexDrive) или в общем файле эмулятора (.srm).
+
+A PlayStation save, on a memory card or as a single file.
+= Сохранение PlayStation: на карте памяти или отдельным файлом.
+
+Starchips
+= Звёздные фишки
+
+Free Duel
+= Свободная дуэль
+
+Game screen: lives, gold triangles and the state of every level
+= Экран игры: жизни, золотые треугольники и состояние каждого уровня
+
+Game screen: Jade, fruit, scales and the items you have found
+= Экран игры: нефрит, фрукты, чешуя и найденные предметы
+
+Game screen: Lufia, level, HP, SP, stats, and the items you carry and store
+= Экран игры: луфии, уровень, HP, SP, характеристики, предметы при себе и на складе
+
+Game screen: HP, strength, defense, dark gems and red jewels in each save slot
+= Экран игры: HP, сила, защита, тёмные самоцветы и красные самоцветы в каждом слоте
+
+Game screen: Mon, and every character's experience, HP, EP and stats
+= Экран игры: моны, а также опыт, HP, EP и характеристики каждого персонажа
+
+Game screen: HP and stats of every hero in each save slot
+= Экран игры: HP и характеристики каждого героя в каждом слоте
+
+Game screen: gold, your monster's stats and wins, and every item
+= Экран игры: золото, характеристики и победы монстра и все предметы
+
+Game screen: gold and your monster's stats and fame
+= Экран игры: золото, характеристики и слава монстра
+
+Game screen: Ryo, and the health, chakra and stats of your ninja
+= Экран игры: рё, а также здоровье, чакра и характеристики ваших ниндзя
+
+Game screen: the unlocked endings and the top record of every stage
+= Экран игры: открытые концовки и лучший рекорд каждой миссии
+
+Game screen: HP and MP of every character
+= Экран игры: HP и MP каждого персонажа
+
+Game screen: for each of the three files the characters, every course's stars and coin record, and the open cannons
+= Экран игры: для каждого из трёх файлов персонажи, звёзды и рекорд монет каждого курса и открытые пушки
+
+Game screen: the names and ring names of the created wrestlers on a Controller Pak, for each of their four outfits
+= Экран игры: имена и имена на ринге созданных рестлеров на Controller Pak для каждого из четырёх костюмов
+
+Game screen: starchips, the deck, every card in the chest, and Free Duel wins and losses
+= Экран игры: звёздные фишки, колода, все карты в сундуке, победы и поражения в свободной дуэли
+
+PW
+= PW
+
+CN
+= CN
+
+Lufia
+= Луфии
+
+Mon
+= Моны
+
+Max PW
+= Макс. PW
+
+Max CN
+= Макс. CN
+
+Max IQ
+= Макс. IQ
+
+Status points
+= Очки характеристик
+
+Stat 1
+= Характеристика 1
+
+Stat 2
+= Характеристика 2
+
+Stat 3
+= Характеристика 3
+
+Stat 4
+= Характеристика 4
+
+Stat 5
+= Характеристика 5
+
+Stat 6
+= Характеристика 6
+
+Red jewels
+= Красные самоцветы

@@ -82221,3 +82221,147 @@ save_<date>.save from TYPHOON\\USERS\\<name>\\SAVES in the game's folder. The am
 
 Demon {0}
 = Demone {0}
+
+Gold triangles
+= Triangoli d'oro
+
+Jade
+= Giada
+
+Scales
+= Scaglie
+
+Monster
+= Mostro
+
+Top records
+= Record migliori
+
+Mario unlocked
+= Mario sbloccato
+
+Luigi unlocked
+= Luigi sbloccato
+
+Wario unlocked
+= Wario sbloccato
+
+Star 7
+= Stella 7
+
+Slot 1: courses
+= Slot 1: percorsi
+
+Slot 2: courses
+= Slot 2: percorsi
+
+Slot 3: courses
+= Slot 3: percorsi
+
+Slot 1: cannons
+= Slot 1: cannoni
+
+Slot 2: cannons
+= Slot 2: cannoni
+
+Slot 3: cannons
+= Slot 3: cannoni
+
+Created wrestlers on a Controller Pak (.mpk or a DexDrive .n64), or in an emulator's combined file (.srm).
+= Wrestler creati su un Controller Pak (.mpk o .n64 di DexDrive) o nel file combinato di un emulatore (.srm).
+
+A PlayStation save, on a memory card or as a single file.
+= Un salvataggio PlayStation, su una memory card o come file singolo.
+
+Starchips
+= Stelle chip
+
+Free Duel
+= Duello libero
+
+Game screen: lives, gold triangles and the state of every level
+= Schermata di gioco: vite, triangoli d'oro e lo stato di ogni livello
+
+Game screen: Jade, fruit, scales and the items you have found
+= Schermata di gioco: giada, frutti, scaglie e gli oggetti trovati
+
+Game screen: Lufia, level, HP, SP, stats, and the items you carry and store
+= Schermata di gioco: Lufia, livello, PV, PS, statistiche e gli oggetti trasportati e in deposito
+
+Game screen: HP, strength, defense, dark gems and red jewels in each save slot
+= Schermata di gioco: PV, forza, difesa, gemme scure e gioielli rossi di ogni slot
+
+Game screen: Mon, and every character's experience, HP, EP and stats
+= Schermata di gioco: mon, e l'esperienza, PV, PE e statistiche di ogni personaggio
+
+Game screen: HP and stats of every hero in each save slot
+= Schermata di gioco: PV e statistiche di ogni eroe in ogni slot
+
+Game screen: gold, your monster's stats and wins, and every item
+= Schermata di gioco: oro, statistiche e vittorie del tuo mostro e tutti gli oggetti
+
+Game screen: gold and your monster's stats and fame
+= Schermata di gioco: oro, statistiche e fama del tuo mostro
+
+Game screen: Ryo, and the health, chakra and stats of your ninja
+= Schermata di gioco: ryo, e la salute, il chakra e le statistiche dei tuoi ninja
+
+Game screen: the unlocked endings and the top record of every stage
+= Schermata di gioco: i finali sbloccati e il record migliore di ogni missione
+
+Game screen: HP and MP of every character
+= Schermata di gioco: PV e PM di ogni personaggio
+
+Game screen: for each of the three files the characters, every course's stars and coin record, and the open cannons
+= Schermata di gioco: per ognuno dei tre file i personaggi, le stelle e il record di monete di ogni percorso e i cannoni aperti
+
+Game screen: the names and ring names of the created wrestlers on a Controller Pak, for each of their four outfits
+= Schermata di gioco: i nomi e i nomi sul ring dei wrestler creati su un Controller Pak, per ognuno dei loro quattro costumi
+
+Game screen: starchips, the deck, every card in the chest, and Free Duel wins and losses
+= Schermata di gioco: stelle chip, il mazzo, ogni carta nel baule e le vittorie e sconfitte del duello libero
+
+PW
+= PW
+
+CN
+= CN
+
+Lufia
+= Lufia
+
+Mon
+= Mon
+
+Max PW
+= PW max
+
+Max CN
+= CN max
+
+Max IQ
+= IQ max
+
+Status points
+= Punti stato
+
+Stat 1
+= Statistica 1
+
+Stat 2
+= Statistica 2
+
+Stat 3
+= Statistica 3
+
+Stat 4
+= Statistica 4
+
+Stat 5
+= Statistica 5
+
+Stat 6
+= Statistica 6
+
+Red jewels
+= Gioielli rossi

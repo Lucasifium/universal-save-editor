@@ -2258,11 +2258,12 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 **Console games**, grouped by console (emulator, memory card and decrypted console saves):
 
 <details>
-<summary><strong>PlayStation</strong> (73)</summary>
+<summary><strong>PlayStation</strong> (75)</summary>
 
 | Game | Screen |
 |---|---|
 | Alundra (PlayStation) | *Adventure*: money, life and magic, gear. |
+| Ape Escape | *Levels*: lives, gold triangles and the state of every level. |
 | Armored Core | *Raven*: credits. |
 | Armored Core: Master of Arena | *Raven*: credits. |
 | Armored Core: Project Phantasma | *Pilot*: credits. |
@@ -2335,6 +2336,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Wild Arms (PlayStation) | *Party*: gella, and the level, experience, HP, MP and stats of Rudy, Jack and Cecilia. |
 | Wild Arms 2 (PlayStation) | *Party*: gella, the level, experience, HP, stats and equipment of every character, and the items. |
 | Xenogears (PlayStation) | *Party*: gold, and the level, HP, EP and stats of all eleven party members. |
+| Yu-Gi-Oh! Forbidden Memories | *Cards*: starchips, the deck, every card in the chest, and Free Duel wins and losses. |
 
 </details>
 
@@ -2609,7 +2611,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>SNES</strong> (24)</summary>
+<summary><strong>SNES</strong> (28)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2620,15 +2622,19 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Donkey Kong Country | Who finished each level first, every bonus room and where the Kongs stand on the map, for all three slots and both players. The completion rate is counted again. |
 | Donkey Kong Country 2 | Kremkoins, every bonus room and Hero's Coin, for all three slots and both players of a contest. The completion rate and the coin count are worked out again. |
 | Donkey Kong Country 3 | DK Coins, Bear Coins and Bonus Coins, for all three slots and both players of a contest. |
+| Dragon View | *Items*: Jade, fruit, scales and the items you have found. |
 | EarthBound | *Party*: money, the bank and every character's level, HP, PP and stats. |
 | Final Fantasy VI (SNES, emulator `.srm` saves) | *Slots*: gil, steps and play time, every party member's level, HP, MP, experience, stats, esper and equipment, and the inventory's items and quantities. |
+| Illusion of Gaia | *Will*: HP, strength, defense, dark gems and red jewels in each save slot. |
 | Lagoon | *Hero*: gold, level, experience, HP, MP, strength and defense. |
+| Live A Live | *Heroes*: HP and stats of every hero in each save slot. |
 | Lufia & The Fortress of Doom | *Party*: gold and items. |
 | Mystic Quest (SNES, emulator `.srm` saves) | *Slots*: money, and the hero's and partner's level, experience, HP and spell charges. |
 | Secret of Evermore | *Party*: all four currencies, every character's level, experience and HP, items, weapons, alchemy, charms, and a Max crafting materials button for the ingredients. |
 | Secret of Mana (SNES, emulator `.srm` saves) | *Slots*: money, each hero's level, experience, HP and MP, and weapon and spirit levels. |
 | Secret of the Stars | *Party*: gold and every character's level, HP and MP. |
 | Soul Blazer | *Hero*: gems and HP. |
+| Star Ocean | *Party*: HP and MP of every character. |
 | Super Mario Kart | The cups won in 50cc, 100cc and 150cc, and the best times of all twenty tracks with their drivers. |
 | Super Mario RPG: Legend of the Seven Stars | *Slots* (SNES emulator `.srm` or `.sav` saves): coins, frog coins, flower points and Star Pieces, and every party member's level, experience, HP and stats. |
 | Super Mario World | *Mario* (`.srm`): the exits found and the four switch palaces of every slot. |
@@ -2641,7 +2647,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>N64</strong> (32)</summary>
+<summary><strong>N64</strong> (33)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2675,6 +2681,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | The Legend of Zelda: Majora's Mask | *Majora* (N64 `.fla` or `.srm` and GameCube `.gci` saves): per slot rupees and wallet, health, heart pieces, magic, double defense, the sword, shield, quiver and bomb bag with all ammunition, every item, mask, song and boss remains, each temple's stray fairies, keys, map, compass and boss key, and the owl statues. The Bombers' Notebook and other events are in the Tree. |
 | The Legend of Zelda: Ocarina of Time | *Link* (N64 `.sra` or `.srm` and GameCube `.gci` saves): per file health, magic, rupees, equipment, every item with ammunition and upgrades, songs, medallions, stones and each dungeon's map, compass and boss key. All other flags are in the Tree. |
 | WCW/nWo Revenge | *Wrestlers*: every wrestler's name and ring name, for each of the four outfits. |
+| WWF No Mercy | *Wrestlers*: the names and ring names of the created wrestlers on a Controller Pak, for each of their four outfits. |
 | WWF WrestleMania 2000 | *Wrestlers*: every wrestler's name and ring name, for each of the four outfits. |
 | Yoshi's Story | Black and White Yoshi, every course of Trial mode, and the best scores of the story and each course. |
 
@@ -2928,7 +2935,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>GBA</strong> (43)</summary>
+<summary><strong>GBA</strong> (45)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2963,6 +2970,8 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Mega Man Zero 4 | *Zero* (`.sav`): the Energy Crystals of every slot in use. |
 | Metroid Fusion | *Samus* and *Abilities* (`.sav`): energy, missiles and Power Bombs with their maximums, security level, beams, missiles and suits of every slot. Japanese saves are left out. |
 | Metroid: Zero Mission | *Samus* and *Abilities* (`.sav`): energy, missiles, Super Missiles and Power Bombs with their maximums, beams, suits and abilities of every slot. |
+| Monster Rancher Advance | *Ranch*: gold, your monster's stats and wins, and every item. |
+| Monster Rancher Advance 2 | *Ranch*: gold and your monster's stats and fame. |
 | Pokémon Mystery Dungeon: Red Rescue Team and Blue Rescue Team | Money, rank points, the level, IQ, HP, stats, experience and moves of every Pokémon in your friend areas, the bag, and how many of each item the storage holds. |
 | Pokémon Pinball: Ruby & Sapphire | *Pokédex*: the Pokédex and the high scores of both tables. |
 | Rhythm Tengoku | *Games*: medals and high scores of every game, perfects, reading material and drum kits. |
@@ -2979,7 +2988,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>Nintendo DS</strong> (32)</summary>
+<summary><strong>Nintendo DS</strong> (37)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2995,6 +3004,8 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Dragon Quest VI | *Party* (`.sav` or DeSmuME `.dsv`): gold, the bank, and the experience, HP and MP of each character in every slot |
 | Final Fantasy Tactics A2: Grimoire of the Rift | *Clan*: gil, clan points, the clan's talents, every unit's level and stats, equipment. |
 | Final Fantasy: The 4 Heroes of Light | *Party*: gil, gems and each hero's HP, experience, AP and stats. |
+| From the Abyss | *Character*: Lufia, level, HP, SP, stats, and the items you carry and store. |
+| InuYasha: Secret of the Divine Jewel | *Party*: Mon, and every character's experience, HP, EP and stats. |
 | Kingdom Hearts 358/2 Days | *Status*: munny, heart points and the crown and Nobody symbols. |
 | Kingdom Hearts Re:coded | *Status*: munny and Bug:Removers. |
 | Lost in Blue | *Survivors*: both survivors' health, stamina, water and food. |
@@ -3005,6 +3016,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Mario vs. Donkey Kong 2: March of the Minis | *High scores*: high scores and MINIMARIO cards. |
 | Mega Man ZX | *Stats*: lives and E-Crystals. |
 | Mega Man ZX Advent | *Status*: lives and E-Crystals, for each slot. |
+| Naruto: Path of the Ninja | *Party*: Ryo, and the health, chakra and stats of your ninja. |
 | New Super Mario Bros. | *Mario*: for each of the three slots lives, coins, score and the Star Coins left to spend. |
 | Pokémon Conquest | *Pokémon*: every warrior's Pokémon: species, link experience and IVs. |
 | Pokémon Mystery Dungeon: Explorers of Sky | Money, rank points, the level, IQ, HP, stats, experience and moves of every Pokémon that joined, the bag, and every item in the storage. |
@@ -3014,6 +3026,8 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Professor Layton and the Unwound Future | *Progress*: picarats and hint coins. |
 | Solatorobo: Red the Hunter | Level, rings, P Crystals, Hunter Rank and quest points, every robot part, fuselage and racing craft, all quests, songs and theater scenes, and the library's counters. |
 | Sonic Rush | How far Sonic and Blaze have come, their lives, the Chaos Emeralds, Time Attack, the sound test and the best score of every act. |
+| Star Fox Command | *Records*: the unlocked endings and the top record of every stage. |
+| Super Mario 64 DS | *Courses*: for each of the three files the characters, every course's stars and coin record, and the open cannons. |
 | Yoshi's Island DS | *Yoshi*: your lives, and the score of every level you have finished. |
 
 </details>

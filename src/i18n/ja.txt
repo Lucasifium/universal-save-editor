@@ -82220,3 +82220,147 @@ save_<date>.save from TYPHOON\\USERS\\<name>\\SAVES in the game's folder. The am
 
 Demon {0}
 = 仲魔{0}
+
+Gold triangles
+= 金の三角
+
+Jade
+= ジェイド
+
+Scales
+= ウロコ
+
+Monster
+= モンスター
+
+Top records
+= トップ記録
+
+Mario unlocked
+= マリオ解放済み
+
+Luigi unlocked
+= ルイージ解放済み
+
+Wario unlocked
+= ワリオ解放済み
+
+Star 7
+= 星7
+
+Slot 1: courses
+= スロット 1: コース
+
+Slot 2: courses
+= スロット 2: コース
+
+Slot 3: courses
+= スロット 3: コース
+
+Slot 1: cannons
+= スロット 1: 大砲
+
+Slot 2: cannons
+= スロット 2: 大砲
+
+Slot 3: cannons
+= スロット 3: 大砲
+
+Created wrestlers on a Controller Pak (.mpk or a DexDrive .n64), or in an emulator's combined file (.srm).
+= コントローラパック（.mpk、またはDexDriveの.n64）か、エミュレーターの統合ファイル（.srm）にあるエディットレスラー。
+
+A PlayStation save, on a memory card or as a single file.
+= プレイステーションのセーブデータ（メモリーカードまたは単体ファイル）。
+
+Starchips
+= スターチップ
+
+Free Duel
+= フリーデュエル
+
+Game screen: lives, gold triangles and the state of every level
+= ゲーム画面：残機、金の三角、各ステージの状態
+
+Game screen: Jade, fruit, scales and the items you have found
+= ゲーム画面：ジェイド、果物、ウロコ、見つけたアイテム
+
+Game screen: Lufia, level, HP, SP, stats, and the items you carry and store
+= ゲーム画面：ルフィア、レベル、HP、SP、能力値、所持品と保管品
+
+Game screen: HP, strength, defense, dark gems and red jewels in each save slot
+= ゲーム画面：各スロットのHP、ちから、防御、ダークジェム、赤い宝石
+
+Game screen: Mon, and every character's experience, HP, EP and stats
+= ゲーム画面：文、各キャラクターの経験値、HP、EP、能力値
+
+Game screen: HP and stats of every hero in each save slot
+= ゲーム画面：各スロットの全主人公のHPと能力値
+
+Game screen: gold, your monster's stats and wins, and every item
+= ゲーム画面：ゴールド、モンスターの能力値と勝利数、全アイテム
+
+Game screen: gold and your monster's stats and fame
+= ゲーム画面：ゴールド、モンスターの能力値と名声
+
+Game screen: Ryo, and the health, chakra and stats of your ninja
+= ゲーム画面：両、忍者たちの体力、チャクラ、能力値
+
+Game screen: the unlocked endings and the top record of every stage
+= ゲーム画面：解放したエンディングと各ステージのトップ記録
+
+Game screen: HP and MP of every character
+= ゲーム画面：各キャラクターのHPとMP
+
+Game screen: for each of the three files the characters, every course's stars and coin record, and the open cannons
+= ゲーム画面：3つのファイルごとのキャラクター、各コースのスターとコイン記録、開いた大砲
+
+Game screen: the names and ring names of the created wrestlers on a Controller Pak, for each of their four outfits
+= ゲーム画面：コントローラパックにあるエディットレスラーの名前とリングネーム（4つのコスチュームごと）
+
+Game screen: starchips, the deck, every card in the chest, and Free Duel wins and losses
+= ゲーム画面：スターチップ、デッキ、チェストの全カード、フリーデュエルの勝敗
+
+PW
+= PW
+
+CN
+= CN
+
+Lufia
+= ルフィア
+
+Mon
+= 文
+
+Max PW
+= 最大PW
+
+Max CN
+= 最大CN
+
+Max IQ
+= 最大IQ
+
+Status points
+= ステータスポイント
+
+Stat 1
+= 能力値1
+
+Stat 2
+= 能力値2
+
+Stat 3
+= 能力値3
+
+Stat 4
+= 能力値4
+
+Stat 5
+= 能力値5
+
+Stat 6
+= 能力値6
+
+Red jewels
+= 赤い宝石

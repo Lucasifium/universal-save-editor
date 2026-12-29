@@ -1,0 +1,739 @@
+!kind|Forbidden Memories save
+!size|2000
+!text|0|SC
+!le|250|u8|250|1|722
+!le|200|u16|722|2|40
+!not|200|u16
+!not|24e|u16
+!copy|680|680|1|200
+Starchips|7e0|u32|0..999999
+@cards|1=Blue-eyes White Dragon|2=Mystical Elf|3=Hitotsu-me Giant|4=Baby Dragon|5=Ryu-kishin|6=Feral Imp|7=Winged Dragon #1|8=Mushroom Man|9=Shadow Specter|10=Blackland Fire Dragon|11=Sword Arm of Dragon|12=Swamp Battleguard|13=Tyhone|14=Battle Steer|15=Flame Swordsman|16=Time Wizard|17=Right Leg of the Forbidden One|18=Left Leg of the Forbidden One|19=Right Arm of the Forbidden One|20=Left Arm of the Forbidden One|21=Exodia the Forbidden|22=Summoned Skull|23=The Wicked Worm Beast|24=Skull Servant|25=Horn Imp|26=Battle Ox|27=Beaver Warrior|28=Rock Ogre Grotto #1|29=Mountain Warrior|30=Zombie Warrior|31=Koumori Dragon|32=Two-headed King Rex|33=Judge Man|34=Saggi the Dark Clown|35=Dark Magician|36=The Snake Hair|37=Gaia the Dragon Champion|38=Gaia the Fierce Knight|39=Curse of Dragon|40=Dragon Piper|41=Celtic Guardian|42=Illusionist Faceless Mage|43=Karbonala Warrior|44=Rogue Doll|45=Oscillo Hero #2|46=Griffore|47=Torike|48=Sangan|49=Big Insect|50=Basic Insect|51=Armored Lizard|52=Hercules Beetle|53=Killer Needle|54=Gokibore|55=Giant Flea|56=Larvae Moth|57=Great Moth|58=Kuriboh|59=Mammoth Graveyard|60=Great White|61=Wolf|62=Harpie Lady|63=Harpie Lady Sisters|64=Tiger Axe|65=Silver Fang|66=Kojikocy|67=Perfectly Ultimate Great Moth|68=Garoozis|69=Thousand Dragon|70=Fiend Kraken|71=Jellyfish|72=Cocoon of Evolution|73=Kairyu-Shin|74=Giant Soldier of Stone|75=Man-eating Plant|76=Krokodilus|77=Grappler|78=Axe Raider|79=Megazowler|80=Uraby|81=Crawling Dragon #2|82=Red-eyes B. Dragon|83=Castle of Dark Illusions|84=Reaper of the Cards|85=King of Yamimakai|86=Barox|87=Dark Chimera|88=Metal Guardian|89=Catapult Turtle|90=Gyakutenno Megami|91=Mystic Horseman|92=Rabid Horseman|93=Zanki|94=Crawling Dragon|95=Crass Clown|96=Armored Zombie|97=Dragon Zombie|98=Clown Zombie|99=Pumpking the King of Ghosts|100=Battle Warrior|101=Wings of Wicked Flame|102=Mask of Darkness|103=Job-Change Mirror|104=Curtain of the Dark Ones|105=Tomozaurus|106=Spirit of the Winds|107=Kageningen|108=Graveyard and the Hand of Invitation|109=Goddess with the Third Eye|110=Hero of the East|111=Doma The Angel of Silence|112=That Which Feeds on Life|113=Dark Gray|114=White Magical Hat|115=Kamion Wizard|116=Nightmare Scorpion|117=Spirit of the Books|118=Supporter in the Shadows|119=Trial of Nightmares|120=Dream Clown|121=Sleeping Lion|122=Yamatano Dragon Scroll|123=Dark Plant|124=Ancient Tool|125=Faith Bird|126=Orion the Battle King|127=Ansatsu|128=LaMoon|129=Nemuriko|130=Weather Control|131=Octoberser|132=The 13th Grave|133=Charubin the Fire Knight|134=Mystical Capture Chain|135=Fiend's Hand|136=Witty Phantom|137=Mystery Hand|138=Dragon Statue|139=Blue-eyed Silver Zombie|140=Toad Master|141=Spiked Snail|142=Flame Manipulator|143=Necrolancer the Timelord|144=Djinn the Watcher of the Wind|145=The Bewitching Phantom Thief|146=Temple of Skulls|147=Monster Egg|148=The Shadow Who Controls the Dark|149=Lord of the Lamp|150=Akihiron|151=Rhaimundos of the Red Sword|152=The Melting Red Shadow|153=Dokuroizo the Grim Reaper|154=Fire Reaper|155=Larvas|156=Hard Armor|157=Firegrass|158=Man Eater|159=Dig Beak|160=M-warrior #1|161=M-warrior #2|162=Tainted Wisdom|163=Lisark|164=Lord of Zemia|165=The Judgement Hand|166=Mysterious Puppeteer|167=Ancient Jar|168=Darkfire Dragon|169=Dark King of the Abyss|170=Spirit of the Harp|171=Big Eye|172=Armaill|173=Dark Prisoner|174=Hurricail|175=Ancient Brain|176=Fire Eye|177=Monsturtle|178=Claw Reacher|179=Phantom Dewan|180=Arlownay|181=Dark Shade|182=Masked Clown|183=Lucky Trinket|184=Genin|185=Eyearmor|186=Fiend Refrection #2|187=Gate Deeg|188=Synchar|189=Fusionist|190=Akakieisu|191=LALA Li-oon|192=Key Mace|193=Turtle Tiger|194=Terra the Terrible|195=Doron|196=Arma Knight|197=Mech Mole Zombie|198=Happy Lover|199=Penguin Knight|200=Petit Dragon|201=Frenzied Panda|202=Air Marmot of Nefariousness|203=Phantom Ghost|204=Mabarrel|205=Dorover|206=Twin Long Rods #1|207=Droll Bird|208=Petit Angel|209=Winged Cleaver|210=Hinotama Soul|211=Kaminarikozou|212=Meotoko|213=Aqua Madoor|214=Kagemusha of the Blue Flame|215=Flame Ghost|216=Dryad|217=B. Skull Dragon|218=Two-mouth Darkruler|219=Solitude|220=Masked Sorcerer|221=Kumootoko|222=Midnight Fiend|223=Roaring Ocean Snake|224=Trap Master|225=Fiend Sword|226=Skull Stalker|227=Hitodenchak|228=Wood Remains|229=Hourglass of Life|230=Rare Fish|231=Wood Clown|232=Madjinn Gunn|233=Dark Titan of Terror|234=Beautiful Headhuntress|235=Wodan the Resident of the Forest|236=Guardian of the Labyrinth|237=Haniwa|238=Yashinoki|239=Vishwar Randi|240=The Drdek|241=Dark Assailant|242=Candle of Fate|243=Water Element|244=Dissolverock|245=Meda Bat|246=One Who Hunts Souls|247=Root Water|248=Master & Expert|249=Water Omotics|250=Hyo|251=Enchanting Mermaid|252=Nekogal #1|253=Angelwitch|254=Embryonic Beast|255=Prevent Rat|256=Dimensional Warrior|257=Stone Armadiller|258=Beastking of the Swamps|259=Ancient Sorcerer|260=Lunar Queen Elzaim|261=Wicked Mirror|262=The Little Swordsman of Aile|263=Rock Ogre Grotto #2|264=Wing Egg Elf|265=The Furious Sea King|266=Princess of Tsurugi|267=Unknown Warrior of Fiend|268=Sectarian of Secrets|269=Versago the Destroyer|270=Wetha|271=Megirus Light|272=Mavelus|273=Ancient Tree of Enlightenment|274=Green Phantom King|275=Ground Attacker Bugroth|276=Ray & Temperature|277=Gorgon Egg|278=Petit Moth|279=King Fog|280=Protector of the Throne|281=Mystic Clown|282=Mystical Sheep #2|283=Holograh|284=Tao the Chanter|285=Serpent Marauder|286=Gatekeeper|287=Ogre of the Black Shadow|288=Dark Artist|289=Change Slime|290=Moon Envoy|291=Fireyarou|292=Psychic Kappa|293=Masaki the Legendary Swordsman|294=Dragoness the Wicked Knight|295=Bio Plant|296=One-eyed Shield Dragon|297=Cyber Soldier of Darkworld|298=Wicked Dragon with the Ersatz Head|299=Sonic Maid|300=Kurama|301=Legendary Sword|302=Sword of Dark Destruction|303=Dark Energy|304=Axe of Despair|305=Laser Cannon Armor|306=Insect Armor with Laser Cannon|307=Elf's Light|308=Beast Fangs|309=Steel Shell|310=Vile Germs|311=Black Pendant|312=Silver Bow and Arrow|313=Horn of Light|314=Horn of the Unicorn|315=Dragon Treasure|316=Electro-whip|317=Cyber Shield|318=Elegant Egotist|319=Mystical Moon|320=Stop Defense|321=Malevolent Nuzzler|322=Violet Crystal|323=Book of Secret Arts|324=Invigoration|325=Machine Conversion Factory|326=Raise Body Heat|327=Follow Wind|328=Power of Kaishin|329=Dragon Capture Jar|330=Forest|331=Wasteland|332=Mountain|333=Sogen|334=Umi|335=Yami|336=Dark Hole|337=Raigeki|338=Mooyan Curry|339=Red Medicine|340=Goblin's Secret Remedy|341=Soul of the Pure|342=Dian Keto the Cure Master|343=Sparks|344=Hinotama|345=Final Flame|346=Ookazi|347=Tremendous Fire|348=Swords of Revealing Light|349=Spellbinding Circle|350=Dark-piercing Light|351=Yaranzo|352=Kanan the Swordmistress|353=Takriminos|354=Stuffed Animal|355=Megasonic Eye|356=Super War-lion|357=Yamadron|358=Seiyaryu|359=Three-legged Zombies|360=Zera The Mant|361=Flying Penguin|362=Millennium Shield|363=Fairy's Gift|364=Black Luster Soldier|365=Fiend's Mirror|366=Labyrinth Wall|367=Jirai Gumo|368=Shadow Ghoul|369=Wall Shadow|370=Labyrinth Tank|371=Sanga of the Thunder|372=Kazejin|373=Suijin|374=Gate Guardian|375=Dungeon Worm|376=Monster Tamer|377=Ryu-kishin Powered|378=Swordstalker|379=La Jinn the Mystical Genie|380=Blue-eyes Ultimate Dragon|381=Toon Alligator|382=Rude Kaiser|383=Parrot Dragon|384=Dark Rabbit|385=Bickuribox|386=Harpie's Pet Dragon|387=Mystic Lamp|388=Pendulum Machine|389=Giltia the D. Knight|390=Launcher Spider|391=Zoa|392=Metalzoa|393=Zone Eater|394=Steel Scorpion|395=Dancing Elf|396=Ocubeam|397=Leghul|398=Ooguchi|399=Swordsman from a Foreign Land|400=Emperor of the Land and Sea|401=Ushi Oni|402=Monster Eye|403=Leogun|404=Tatsunootoshigo|405=Saber Slasher|406=Yaiba Robo|407=Machine King|408=Giant Mech-soldier|409=Metal Dragon|410=Mechanical Spider|411=Bat|412=Giga-tech Wolf|413=Cyber Soldier|414=Shovel Crusher|415=Mechanicalchacer|416=Blocker|417=Blast Juggler|418=Golgoil|419=Giganto|420=Cyber-Stein|421=Cyber Commander|422=Jinzo #7|423=Dice Armadillo|424=Sky Dragon|425=Thunder Dragon|426=Stone D.|427=Kaiser Dragon|428=Magician of Faith|429=Goddess of Whim|430=Water Magician|431=Ice Water|432=Waterdragon Fairy|433=Ancient Elf|434=Beautiful Beast Trainer|435=Water Girl|436=White Dolphin|437=Deepsea Shark|438=Metal Fish|439=Bottom Dweller|440=7 Colored Fish|441=Mech Bass|442=Aqua Dragon|443=Sea King Dragon|444=Turu-Purun|445=Guardian of the Sea|446=Aqua Snake|447=Giant Red Seasnake|448=Spike Seadra|449=30,000-Year White Turtle|450=Kappa Avenger|451=Kanikabuto|452=Zarigun|453=Millennium Golem|454=Destroyer Golem|455=Barrel Rock|456=Minomushi Warrior|457=Stone Ghost|458=Kaminari Attack|459=Tripwire Beast|460=Bolt Escargot|461=Bolt Penguin|462=The Immortal of Thunder|463=Electric Snake|464=Wing Eagle|465=Punished Eagle|466=Skull Red Bird|467=Crimson Sunbird|468=Queen Bird|469=Armed Ninja|470=Magical Ghost|471=Soul Hunter|472=Air Eater|473=Vermillion Sparrow|474=Sea Kamen|475=Sinister Serpent|476=Ganigumo|477=Alinsection|478=Insect Soldiers of the Sky|479=Cockroach Knight|480=Kuwagata α|481=Burglar|482=Pragtical|483=Garvas|484=Ameba|485=Korogashi|486=Boo Koo|487=Flower Wolf|488=Rainbow Flower|489=Barrel Lily|490=Needle Ball|491=Peacock|492=Hoshiningen|493=Maha Vailo|494=Rainbow Marine Mermaid|495=Musician King|496=Wilmee|497=Yado Karu|498=Morinphen|499=Kattapillar|500=Dragon Seeker|501=Man-eater Bug|502=D. Human|503=Turtle Raccoon|504=Fungi of the Musk|505=Prisman|506=Gale Dogra|507=Crazy Fish|508=Cyber Saurus|509=Bracchio-raidus|510=Laughing Flower|511=Bean Soldier|512=Cannon Soldier|513=Guardian of the Throne Room|514=Brave Scizzar|515=The Statue of Easter Island|516=Muka Muka|517=Sand Stone|518=Boulder Tortoise|519=Fire Kraken|520=Turtle Bird|521=Skullbird|522=Monstrous Bird|523=The Bistro Butcher|524=Star Boy|525=Spirit of the Mountain|526=Neck Hunter|527=Milus Radiant|528=Togex|529=Flame Cerebrus|530=Eldeen|531=Mystical Sand|532=Gemini Elf|533=Kwagar Hercules|534=Minar|535=Kamakiriman|536=Mechaleon|537=Mega Thunderball|538=Niwatori|539=Corroding Shark|540=Skelengel|541=Hane-Hane|542=Misairuzame|543=Tongyo|544=Dharma Cannon|545=Skelgon|546=Wow Warrior|547=Griggle|548=Bone Mouse|549=Frog The Jam|550=Behegon|551=Dark Elf|552=Winged Dragon #2|553=Mushroom Man #2|554=Lava Battleguard|555=Tyhone #2|556=The Wandering Doomed|557=Steel Ogre Grotto #1|558=Pot the Trick|559=Oscillo Hero|560=Invader from Another Dimension|561=Lesser Dragon|562=Needle Worm|563=Wretched Ghost of the Attic|564=Great Mammoth of Goldfine|565=Man-eating Black Shark|566=Yormungarde|567=Darkworld Thorns|568=Anthrosaurus|569=Drooling Lizard|570=Trakadon|571=B. Dragon Jungle King|572=Empress Judge|573=Little D|574=Witch of the Black Forest|575=Ancient One of the Deep Forest|576=Giant Scorpion of the Tundra|577=Crow Goblin|578=Leo Wizard|579=Abyss Flower|580=Patrol Robo|581=Takuhee|582=Dark Witch|583=Weather Report|584=Binding Chain|585=Mechanical Snail|586=Greenkappa|587=Mon Larvas|588=Living Vase|589=Tentacle Plant|590=Beaked Snake|591=Morphing Jar|592=Muse-A|593=Giant Turtle Who Feeds on Flames|594=Rose Spectre of Dunn|595=Fiend Refrection #1|596=Ghoul with an Appetite|597=Pale Beast|598=Little Chimera|599=Violent Rain|600=Key Mace #2|601=Tenderness|602=Penguin Soldier|603=Fairy Dragon|604=Obese Marmot of Nefariousness|605=Liquid Beast|606=Twin Long Rods #2|607=Great Bill|608=Shining Friendship|609=Bladefly|610=Electric Lizard|611=Hiro's Shadow Scout|612=Lady of Faith|613=Twin-headed Thunder Dragon|614=Hunter Spider|615=Armored Starfish|616=Hourglass of Courage|617=Marine Beast|618=Warrior of Tradition|619=Rock Spirit|620=Snakeyashi|621=Succubus Knight|622=Ill Witch|623=The Thing That Hides In the Mud|624=High Tide Gyojin|625=Fairy of the Fountain|626=Amazon of the Seas|627=Nekogal #2|628=Witch's Apprentice|629=Armored Rat|630=Ancient Lizard Warrior|631=Maiden of the Moonlight|632=Stone Ogre Grotto|633=Winged Egg of New Life|634=Night Lizard|635=Queen's Double|636=Blue-winged Crown|637=Trent|638=Queen of Autumn Leaves|639=Amphibious Bugroth|640=Acid Crawler|641=Invader of the Throne|642=Mystical Sheep #1|643=Disk Magician|644=Flame Viper|645=Royal Guard|646=Gruesome Goo|647=Hyosube|648=Machine Attacker|649=Hibikime|650=Whiptail Crow|651=Kunai with Chain|652=Magical Labyrinth|653=Warrior Elimination|654=Salamandra|655=Cursebreaker|656=Eternal Rest|657=Megamorph|658=Metalmorph|659=Winged Trumpeter|660=Stain Storm|661=Crush Card|662=Eradicating Aerosol|663=Breath of Light|664=Eternal Draught|665=Curse of Millennium Shield|666=Yamadron Ritual|667=Gate Guardian Ritual|668=Bright Castle|669=Shadow Spell|670=Black Luster Ritual|671=Zera Ritual|672=Harpie's Feather Duster|673=War-lion Ritual|674=Beastry Mirror Ritual|675=Ultimate Dragon|676=Commencement Dance|677=Hamburger Recipe|678=Revival of Sennen Genjin|679=Novox's Prayer|680=Curse of Tri-Horned Dragon|681=House of Adhesive Tape|682=Eatgaboon|683=Bear Trap|684=Invisible Wire|685=Acid Trap Hole|686=Widespread Ruin|687=Goblin Fan|688=Bad Reaction to Simochi|689=Reverse Trap|690=Fake Trap|691=Revived of Serpent Night Dragon|692=Turtle Oath|693=Contruct of Mask|694=Resurrection of Chakra|695=Puppet Ritual|696=Javelin Beetle Pact|697=Garma Sword Oath|698=Cosmo Queen's Prayer|699=Revival of Skeleton Rider|700=Fortress Whale's Oath|701=Performance of Sword|702=Hungry Burger|703=Sengenjin|704=Skull Guardian|705=Tri-horned Dragon|706=Serpent Night Dragon|707=Skull Knight|708=Cosmo Queen|709=Chakra|710=Crab Turtle|711=Mikazukinoyaiba|712=Meteor Dragon|713=Meteor B. Dragon|714=Firewing Pegasus|715=Psycho-Puppet|716=Garma Sword|717=Javelin Beetle|718=Fortress Whale|719=Dokurorider|720=Mask of Shine & Dark|721=Dark Magic Ritual|722=Magician of Black Chaos
+%Deck|200|2|Card 1=0|Card 2=1|Card 3=2|Card 4=3|Card 5=4|Card 6=5|Card 7=6|Card 8=7|Card 9=8|Card 10=9|Card 11=10|Card 12=11|Card 13=12|Card 14=13|Card 15=14|Card 16=15|Card 17=16|Card 18=17|Card 19=18|Card 20=19|Card 21=20|Card 22=21|Card 23=22|Card 24=23|Card 25=24|Card 26=25|Card 27=26|Card 28=27|Card 29=28|Card 30=29|Card 31=30|Card 32=31|Card 33=32|Card 34=33|Card 35=34|Card 36=35|Card 37=36|Card 38=37|Card 39=38|Card 40=39
+Card|0|u16|@cards
+%
+%Free Duel|71c|4|Simon Muran=1|Teana=2|Jono=3|Villager 1=4|Villager 2=5|Villager 3=6|Seto=7|Heishin=8|Rex Raptor=9|Weevil Underwood=10|Mai Valentine=11|Bandit Keith=12|Shadi=13|Yami Bakura=14|Pegasus=15|Isis=16|Kaiba=17|Mage Soldier=18|Jono 2nd=19|Teana 2nd=20|Ocean Mage=21|High Mage Secmeton=22|Forest Mage=23|High Mage Anubisius=24|Mountain Mage=25|High Mage Atenza=26|Desert Mage=27|High Mage Martis=28|Meadow Mage=29|High Mage Kepura=30|Labyrinth Mage=31|Seto 2nd=32|Guardian Sebek=33|Guardian Neku=34|Heishin 2nd=35|Seto 3rd=36|DarkNite=37|Nitemare=38|Duel Master K=39
+Wins|0|u16|0..9999
+Losses|2|u16|0..9999
+%
+Chest>Blue-eyes White Dragon|250|u8|0..250
+Chest>Mystical Elf|251|u8|0..250
+Chest>Hitotsu-me Giant|252|u8|0..250
+Chest>Baby Dragon|253|u8|0..250
+Chest>Ryu-kishin|254|u8|0..250
+Chest>Feral Imp|255|u8|0..250
+Chest>Winged Dragon #1|256|u8|0..250
+Chest>Mushroom Man|257|u8|0..250
+Chest>Shadow Specter|258|u8|0..250
+Chest>Blackland Fire Dragon|259|u8|0..250
+Chest>Sword Arm of Dragon|25a|u8|0..250
+Chest>Swamp Battleguard|25b|u8|0..250
+Chest>Tyhone|25c|u8|0..250
+Chest>Battle Steer|25d|u8|0..250
+Chest>Flame Swordsman|25e|u8|0..250
+Chest>Time Wizard|25f|u8|0..250
+Chest>Right Leg of the Forbidden One|260|u8|0..250
+Chest>Left Leg of the Forbidden One|261|u8|0..250
+Chest>Right Arm of the Forbidden One|262|u8|0..250
+Chest>Left Arm of the Forbidden One|263|u8|0..250
+Chest>Exodia the Forbidden|264|u8|0..250
+Chest>Summoned Skull|265|u8|0..250
+Chest>The Wicked Worm Beast|266|u8|0..250
+Chest>Skull Servant|267|u8|0..250
+Chest>Horn Imp|268|u8|0..250
+Chest>Battle Ox|269|u8|0..250
+Chest>Beaver Warrior|26a|u8|0..250
+Chest>Rock Ogre Grotto #1|26b|u8|0..250
+Chest>Mountain Warrior|26c|u8|0..250
+Chest>Zombie Warrior|26d|u8|0..250
+Chest>Koumori Dragon|26e|u8|0..250
+Chest>Two-headed King Rex|26f|u8|0..250
+Chest>Judge Man|270|u8|0..250
+Chest>Saggi the Dark Clown|271|u8|0..250
+Chest>Dark Magician|272|u8|0..250
+Chest>The Snake Hair|273|u8|0..250
+Chest>Gaia the Dragon Champion|274|u8|0..250
+Chest>Gaia the Fierce Knight|275|u8|0..250
+Chest>Curse of Dragon|276|u8|0..250
+Chest>Dragon Piper|277|u8|0..250
+Chest>Celtic Guardian|278|u8|0..250
+Chest>Illusionist Faceless Mage|279|u8|0..250
+Chest>Karbonala Warrior|27a|u8|0..250
+Chest>Rogue Doll|27b|u8|0..250
+Chest>Oscillo Hero #2|27c|u8|0..250
+Chest>Griffore|27d|u8|0..250
+Chest>Torike|27e|u8|0..250
+Chest>Sangan|27f|u8|0..250
+Chest>Big Insect|280|u8|0..250
+Chest>Basic Insect|281|u8|0..250
+Chest>Armored Lizard|282|u8|0..250
+Chest>Hercules Beetle|283|u8|0..250
+Chest>Killer Needle|284|u8|0..250
+Chest>Gokibore|285|u8|0..250
+Chest>Giant Flea|286|u8|0..250
+Chest>Larvae Moth|287|u8|0..250
+Chest>Great Moth|288|u8|0..250
+Chest>Kuriboh|289|u8|0..250
+Chest>Mammoth Graveyard|28a|u8|0..250
+Chest>Great White|28b|u8|0..250
+Chest>Wolf|28c|u8|0..250
+Chest>Harpie Lady|28d|u8|0..250
+Chest>Harpie Lady Sisters|28e|u8|0..250
+Chest>Tiger Axe|28f|u8|0..250
+Chest>Silver Fang|290|u8|0..250
+Chest>Kojikocy|291|u8|0..250
+Chest>Perfectly Ultimate Great Moth|292|u8|0..250
+Chest>Garoozis|293|u8|0..250
+Chest>Thousand Dragon|294|u8|0..250
+Chest>Fiend Kraken|295|u8|0..250
+Chest>Jellyfish|296|u8|0..250
+Chest>Cocoon of Evolution|297|u8|0..250
+Chest>Kairyu-Shin|298|u8|0..250
+Chest>Giant Soldier of Stone|299|u8|0..250
+Chest>Man-eating Plant|29a|u8|0..250
+Chest>Krokodilus|29b|u8|0..250
+Chest>Grappler|29c|u8|0..250
+Chest>Axe Raider|29d|u8|0..250
+Chest>Megazowler|29e|u8|0..250
+Chest>Uraby|29f|u8|0..250
+Chest>Crawling Dragon #2|2a0|u8|0..250
+Chest>Red-eyes B. Dragon|2a1|u8|0..250
+Chest>Castle of Dark Illusions|2a2|u8|0..250
+Chest>Reaper of the Cards|2a3|u8|0..250
+Chest>King of Yamimakai|2a4|u8|0..250
+Chest>Barox|2a5|u8|0..250
+Chest>Dark Chimera|2a6|u8|0..250
+Chest>Metal Guardian|2a7|u8|0..250
+Chest>Catapult Turtle|2a8|u8|0..250
+Chest>Gyakutenno Megami|2a9|u8|0..250
+Chest>Mystic Horseman|2aa|u8|0..250
+Chest>Rabid Horseman|2ab|u8|0..250
+Chest>Zanki|2ac|u8|0..250
+Chest>Crawling Dragon|2ad|u8|0..250
+Chest>Crass Clown|2ae|u8|0..250
+Chest>Armored Zombie|2af|u8|0..250
+Chest>Dragon Zombie|2b0|u8|0..250
+Chest>Clown Zombie|2b1|u8|0..250
+Chest>Pumpking the King of Ghosts|2b2|u8|0..250
+Chest>Battle Warrior|2b3|u8|0..250
+Chest>Wings of Wicked Flame|2b4|u8|0..250
+Chest>Mask of Darkness|2b5|u8|0..250
+Chest>Job-Change Mirror|2b6|u8|0..250
+Chest>Curtain of the Dark Ones|2b7|u8|0..250
+Chest>Tomozaurus|2b8|u8|0..250
+Chest>Spirit of the Winds|2b9|u8|0..250
+Chest>Kageningen|2ba|u8|0..250
+Chest>Graveyard and the Hand of Invitation|2bb|u8|0..250
+Chest>Goddess with the Third Eye|2bc|u8|0..250
+Chest>Hero of the East|2bd|u8|0..250
+Chest>Doma The Angel of Silence|2be|u8|0..250
+Chest>That Which Feeds on Life|2bf|u8|0..250
+Chest>Dark Gray|2c0|u8|0..250
+Chest>White Magical Hat|2c1|u8|0..250
+Chest>Kamion Wizard|2c2|u8|0..250
+Chest>Nightmare Scorpion|2c3|u8|0..250
+Chest>Spirit of the Books|2c4|u8|0..250
+Chest>Supporter in the Shadows|2c5|u8|0..250
+Chest>Trial of Nightmares|2c6|u8|0..250
+Chest>Dream Clown|2c7|u8|0..250
+Chest>Sleeping Lion|2c8|u8|0..250
+Chest>Yamatano Dragon Scroll|2c9|u8|0..250
+Chest>Dark Plant|2ca|u8|0..250
+Chest>Ancient Tool|2cb|u8|0..250
+Chest>Faith Bird|2cc|u8|0..250
+Chest>Orion the Battle King|2cd|u8|0..250
+Chest>Ansatsu|2ce|u8|0..250
+Chest>LaMoon|2cf|u8|0..250
+Chest>Nemuriko|2d0|u8|0..250
+Chest>Weather Control|2d1|u8|0..250
+Chest>Octoberser|2d2|u8|0..250
+Chest>The 13th Grave|2d3|u8|0..250
+Chest>Charubin the Fire Knight|2d4|u8|0..250
+Chest>Mystical Capture Chain|2d5|u8|0..250
+Chest>Fiend's Hand|2d6|u8|0..250
+Chest>Witty Phantom|2d7|u8|0..250
+Chest>Mystery Hand|2d8|u8|0..250
+Chest>Dragon Statue|2d9|u8|0..250
+Chest>Blue-eyed Silver Zombie|2da|u8|0..250
+Chest>Toad Master|2db|u8|0..250
+Chest>Spiked Snail|2dc|u8|0..250
+Chest>Flame Manipulator|2dd|u8|0..250
+Chest>Necrolancer the Timelord|2de|u8|0..250
+Chest>Djinn the Watcher of the Wind|2df|u8|0..250
+Chest>The Bewitching Phantom Thief|2e0|u8|0..250
+Chest>Temple of Skulls|2e1|u8|0..250
+Chest>Monster Egg|2e2|u8|0..250
+Chest>The Shadow Who Controls the Dark|2e3|u8|0..250
+Chest>Lord of the Lamp|2e4|u8|0..250
+Chest>Akihiron|2e5|u8|0..250
+Chest>Rhaimundos of the Red Sword|2e6|u8|0..250
+Chest>The Melting Red Shadow|2e7|u8|0..250
+Chest>Dokuroizo the Grim Reaper|2e8|u8|0..250
+Chest>Fire Reaper|2e9|u8|0..250
+Chest>Larvas|2ea|u8|0..250
+Chest>Hard Armor|2eb|u8|0..250
+Chest>Firegrass|2ec|u8|0..250
+Chest>Man Eater|2ed|u8|0..250
+Chest>Dig Beak|2ee|u8|0..250
+Chest>M-warrior #1|2ef|u8|0..250
+Chest>M-warrior #2|2f0|u8|0..250
+Chest>Tainted Wisdom|2f1|u8|0..250
+Chest>Lisark|2f2|u8|0..250
+Chest>Lord of Zemia|2f3|u8|0..250
+Chest>The Judgement Hand|2f4|u8|0..250
+Chest>Mysterious Puppeteer|2f5|u8|0..250
+Chest>Ancient Jar|2f6|u8|0..250
+Chest>Darkfire Dragon|2f7|u8|0..250
+Chest>Dark King of the Abyss|2f8|u8|0..250
+Chest>Spirit of the Harp|2f9|u8|0..250
+Chest>Big Eye|2fa|u8|0..250
+Chest>Armaill|2fb|u8|0..250
+Chest>Dark Prisoner|2fc|u8|0..250
+Chest>Hurricail|2fd|u8|0..250
+Chest>Ancient Brain|2fe|u8|0..250
+Chest>Fire Eye|2ff|u8|0..250
+Chest>Monsturtle|300|u8|0..250
+Chest>Claw Reacher|301|u8|0..250
+Chest>Phantom Dewan|302|u8|0..250
+Chest>Arlownay|303|u8|0..250
+Chest>Dark Shade|304|u8|0..250
+Chest>Masked Clown|305|u8|0..250
+Chest>Lucky Trinket|306|u8|0..250
+Chest>Genin|307|u8|0..250
+Chest>Eyearmor|308|u8|0..250
+Chest>Fiend Refrection #2|309|u8|0..250
+Chest>Gate Deeg|30a|u8|0..250
+Chest>Synchar|30b|u8|0..250
+Chest>Fusionist|30c|u8|0..250
+Chest>Akakieisu|30d|u8|0..250
+Chest>LALA Li-oon|30e|u8|0..250
+Chest>Key Mace|30f|u8|0..250
+Chest>Turtle Tiger|310|u8|0..250
+Chest>Terra the Terrible|311|u8|0..250
+Chest>Doron|312|u8|0..250
+Chest>Arma Knight|313|u8|0..250
+Chest>Mech Mole Zombie|314|u8|0..250
+Chest>Happy Lover|315|u8|0..250
+Chest>Penguin Knight|316|u8|0..250
+Chest>Petit Dragon|317|u8|0..250
+Chest>Frenzied Panda|318|u8|0..250
+Chest>Air Marmot of Nefariousness|319|u8|0..250
+Chest>Phantom Ghost|31a|u8|0..250
+Chest>Mabarrel|31b|u8|0..250
+Chest>Dorover|31c|u8|0..250
+Chest>Twin Long Rods #1|31d|u8|0..250
+Chest>Droll Bird|31e|u8|0..250
+Chest>Petit Angel|31f|u8|0..250
+Chest>Winged Cleaver|320|u8|0..250
+Chest>Hinotama Soul|321|u8|0..250
+Chest>Kaminarikozou|322|u8|0..250
+Chest>Meotoko|323|u8|0..250
+Chest>Aqua Madoor|324|u8|0..250
+Chest>Kagemusha of the Blue Flame|325|u8|0..250
+Chest>Flame Ghost|326|u8|0..250
+Chest>Dryad|327|u8|0..250
+Chest>B. Skull Dragon|328|u8|0..250
+Chest>Two-mouth Darkruler|329|u8|0..250
+Chest>Solitude|32a|u8|0..250
+Chest>Masked Sorcerer|32b|u8|0..250
+Chest>Kumootoko|32c|u8|0..250
+Chest>Midnight Fiend|32d|u8|0..250
+Chest>Roaring Ocean Snake|32e|u8|0..250
+Chest>Trap Master|32f|u8|0..250
+Chest>Fiend Sword|330|u8|0..250
+Chest>Skull Stalker|331|u8|0..250
+Chest>Hitodenchak|332|u8|0..250
+Chest>Wood Remains|333|u8|0..250
+Chest>Hourglass of Life|334|u8|0..250
+Chest>Rare Fish|335|u8|0..250
+Chest>Wood Clown|336|u8|0..250
+Chest>Madjinn Gunn|337|u8|0..250
+Chest>Dark Titan of Terror|338|u8|0..250
+Chest>Beautiful Headhuntress|339|u8|0..250
+Chest>Wodan the Resident of the Forest|33a|u8|0..250
+Chest>Guardian of the Labyrinth|33b|u8|0..250
+Chest>Haniwa|33c|u8|0..250
+Chest>Yashinoki|33d|u8|0..250
+Chest>Vishwar Randi|33e|u8|0..250
+Chest>The Drdek|33f|u8|0..250
+Chest>Dark Assailant|340|u8|0..250
+Chest>Candle of Fate|341|u8|0..250
+Chest>Water Element|342|u8|0..250
+Chest>Dissolverock|343|u8|0..250
+Chest>Meda Bat|344|u8|0..250
+Chest>One Who Hunts Souls|345|u8|0..250
+Chest>Root Water|346|u8|0..250
+Chest>Master & Expert|347|u8|0..250
+Chest>Water Omotics|348|u8|0..250
+Chest>Hyo|349|u8|0..250
+Chest>Enchanting Mermaid|34a|u8|0..250
+Chest>Nekogal #1|34b|u8|0..250
+Chest>Angelwitch|34c|u8|0..250
+Chest>Embryonic Beast|34d|u8|0..250
+Chest>Prevent Rat|34e|u8|0..250
+Chest>Dimensional Warrior|34f|u8|0..250
+Chest>Stone Armadiller|350|u8|0..250
+Chest>Beastking of the Swamps|351|u8|0..250
+Chest>Ancient Sorcerer|352|u8|0..250
+Chest>Lunar Queen Elzaim|353|u8|0..250
+Chest>Wicked Mirror|354|u8|0..250
+Chest>The Little Swordsman of Aile|355|u8|0..250
+Chest>Rock Ogre Grotto #2|356|u8|0..250
+Chest>Wing Egg Elf|357|u8|0..250
+Chest>The Furious Sea King|358|u8|0..250
+Chest>Princess of Tsurugi|359|u8|0..250
+Chest>Unknown Warrior of Fiend|35a|u8|0..250
+Chest>Sectarian of Secrets|35b|u8|0..250
+Chest>Versago the Destroyer|35c|u8|0..250
+Chest>Wetha|35d|u8|0..250
+Chest>Megirus Light|35e|u8|0..250
+Chest>Mavelus|35f|u8|0..250
+Chest>Ancient Tree of Enlightenment|360|u8|0..250
+Chest>Green Phantom King|361|u8|0..250
+Chest>Ground Attacker Bugroth|362|u8|0..250
+Chest>Ray & Temperature|363|u8|0..250
+Chest>Gorgon Egg|364|u8|0..250
+Chest>Petit Moth|365|u8|0..250
+Chest>King Fog|366|u8|0..250
+Chest>Protector of the Throne|367|u8|0..250
+Chest>Mystic Clown|368|u8|0..250
+Chest>Mystical Sheep #2|369|u8|0..250
+Chest>Holograh|36a|u8|0..250
+Chest>Tao the Chanter|36b|u8|0..250
+Chest>Serpent Marauder|36c|u8|0..250
+Chest>Gatekeeper|36d|u8|0..250
+Chest>Ogre of the Black Shadow|36e|u8|0..250
+Chest>Dark Artist|36f|u8|0..250
+Chest>Change Slime|370|u8|0..250
+Chest>Moon Envoy|371|u8|0..250
+Chest>Fireyarou|372|u8|0..250
+Chest>Psychic Kappa|373|u8|0..250
+Chest>Masaki the Legendary Swordsman|374|u8|0..250
+Chest>Dragoness the Wicked Knight|375|u8|0..250
+Chest>Bio Plant|376|u8|0..250
+Chest>One-eyed Shield Dragon|377|u8|0..250
+Chest>Cyber Soldier of Darkworld|378|u8|0..250
+Chest>Wicked Dragon with the Ersatz Head|379|u8|0..250
+Chest>Sonic Maid|37a|u8|0..250
+Chest>Kurama|37b|u8|0..250
+Chest>Legendary Sword|37c|u8|0..250
+Chest>Sword of Dark Destruction|37d|u8|0..250
+Chest>Dark Energy|37e|u8|0..250
+Chest>Axe of Despair|37f|u8|0..250
+Chest>Laser Cannon Armor|380|u8|0..250
+Chest>Insect Armor with Laser Cannon|381|u8|0..250
+Chest>Elf's Light|382|u8|0..250
+Chest>Beast Fangs|383|u8|0..250
+Chest>Steel Shell|384|u8|0..250
+Chest>Vile Germs|385|u8|0..250
+Chest>Black Pendant|386|u8|0..250
+Chest>Silver Bow and Arrow|387|u8|0..250
+Chest>Horn of Light|388|u8|0..250
+Chest>Horn of the Unicorn|389|u8|0..250
+Chest>Dragon Treasure|38a|u8|0..250
+Chest>Electro-whip|38b|u8|0..250
+Chest>Cyber Shield|38c|u8|0..250
+Chest>Elegant Egotist|38d|u8|0..250
+Chest>Mystical Moon|38e|u8|0..250
+Chest>Stop Defense|38f|u8|0..250
+Chest>Malevolent Nuzzler|390|u8|0..250
+Chest>Violet Crystal|391|u8|0..250
+Chest>Book of Secret Arts|392|u8|0..250
+Chest>Invigoration|393|u8|0..250
+Chest>Machine Conversion Factory|394|u8|0..250
+Chest>Raise Body Heat|395|u8|0..250
+Chest>Follow Wind|396|u8|0..250
+Chest>Power of Kaishin|397|u8|0..250
+Chest>Dragon Capture Jar|398|u8|0..250
+Chest>Forest|399|u8|0..250
+Chest>Wasteland|39a|u8|0..250
+Chest>Mountain|39b|u8|0..250
+Chest>Sogen|39c|u8|0..250
+Chest>Umi|39d|u8|0..250
+Chest>Yami|39e|u8|0..250
+Chest>Dark Hole|39f|u8|0..250
+Chest>Raigeki|3a0|u8|0..250
+Chest>Mooyan Curry|3a1|u8|0..250
+Chest>Red Medicine|3a2|u8|0..250
+Chest>Goblin's Secret Remedy|3a3|u8|0..250
+Chest>Soul of the Pure|3a4|u8|0..250
+Chest>Dian Keto the Cure Master|3a5|u8|0..250
+Chest>Sparks|3a6|u8|0..250
+Chest>Hinotama|3a7|u8|0..250
+Chest>Final Flame|3a8|u8|0..250
+Chest>Ookazi|3a9|u8|0..250
+Chest>Tremendous Fire|3aa|u8|0..250
+Chest>Swords of Revealing Light|3ab|u8|0..250
+Chest>Spellbinding Circle|3ac|u8|0..250
+Chest>Dark-piercing Light|3ad|u8|0..250
+Chest>Yaranzo|3ae|u8|0..250
+Chest>Kanan the Swordmistress|3af|u8|0..250
+Chest>Takriminos|3b0|u8|0..250
+Chest>Stuffed Animal|3b1|u8|0..250
+Chest>Megasonic Eye|3b2|u8|0..250
+Chest>Super War-lion|3b3|u8|0..250
+Chest>Yamadron|3b4|u8|0..250
+Chest>Seiyaryu|3b5|u8|0..250
+Chest>Three-legged Zombies|3b6|u8|0..250
+Chest>Zera The Mant|3b7|u8|0..250
+Chest>Flying Penguin|3b8|u8|0..250
+Chest>Millennium Shield|3b9|u8|0..250
+Chest>Fairy's Gift|3ba|u8|0..250
+Chest>Black Luster Soldier|3bb|u8|0..250
+Chest>Fiend's Mirror|3bc|u8|0..250
+Chest>Labyrinth Wall|3bd|u8|0..250
+Chest>Jirai Gumo|3be|u8|0..250
+Chest>Shadow Ghoul|3bf|u8|0..250
+Chest>Wall Shadow|3c0|u8|0..250
+Chest>Labyrinth Tank|3c1|u8|0..250
+Chest>Sanga of the Thunder|3c2|u8|0..250
+Chest>Kazejin|3c3|u8|0..250
+Chest>Suijin|3c4|u8|0..250
+Chest>Gate Guardian|3c5|u8|0..250
+Chest>Dungeon Worm|3c6|u8|0..250
+Chest>Monster Tamer|3c7|u8|0..250
+Chest>Ryu-kishin Powered|3c8|u8|0..250
+Chest>Swordstalker|3c9|u8|0..250
+Chest>La Jinn the Mystical Genie|3ca|u8|0..250
+Chest>Blue-eyes Ultimate Dragon|3cb|u8|0..250
+Chest>Toon Alligator|3cc|u8|0..250
+Chest>Rude Kaiser|3cd|u8|0..250
+Chest>Parrot Dragon|3ce|u8|0..250
+Chest>Dark Rabbit|3cf|u8|0..250
+Chest>Bickuribox|3d0|u8|0..250
+Chest>Harpie's Pet Dragon|3d1|u8|0..250
+Chest>Mystic Lamp|3d2|u8|0..250
+Chest>Pendulum Machine|3d3|u8|0..250
+Chest>Giltia the D. Knight|3d4|u8|0..250
+Chest>Launcher Spider|3d5|u8|0..250
+Chest>Zoa|3d6|u8|0..250
+Chest>Metalzoa|3d7|u8|0..250
+Chest>Zone Eater|3d8|u8|0..250
+Chest>Steel Scorpion|3d9|u8|0..250
+Chest>Dancing Elf|3da|u8|0..250
+Chest>Ocubeam|3db|u8|0..250
+Chest>Leghul|3dc|u8|0..250
+Chest>Ooguchi|3dd|u8|0..250
+Chest>Swordsman from a Foreign Land|3de|u8|0..250
+Chest>Emperor of the Land and Sea|3df|u8|0..250
+Chest>Ushi Oni|3e0|u8|0..250
+Chest>Monster Eye|3e1|u8|0..250
+Chest>Leogun|3e2|u8|0..250
+Chest>Tatsunootoshigo|3e3|u8|0..250
+Chest>Saber Slasher|3e4|u8|0..250
+Chest>Yaiba Robo|3e5|u8|0..250
+Chest>Machine King|3e6|u8|0..250
+Chest>Giant Mech-soldier|3e7|u8|0..250
+Chest>Metal Dragon|3e8|u8|0..250
+Chest>Mechanical Spider|3e9|u8|0..250
+Chest>Bat|3ea|u8|0..250
+Chest>Giga-tech Wolf|3eb|u8|0..250
+Chest>Cyber Soldier|3ec|u8|0..250
+Chest>Shovel Crusher|3ed|u8|0..250
+Chest>Mechanicalchacer|3ee|u8|0..250
+Chest>Blocker|3ef|u8|0..250
+Chest>Blast Juggler|3f0|u8|0..250
+Chest>Golgoil|3f1|u8|0..250
+Chest>Giganto|3f2|u8|0..250
+Chest>Cyber-Stein|3f3|u8|0..250
+Chest>Cyber Commander|3f4|u8|0..250
+Chest>Jinzo #7|3f5|u8|0..250
+Chest>Dice Armadillo|3f6|u8|0..250
+Chest>Sky Dragon|3f7|u8|0..250
+Chest>Thunder Dragon|3f8|u8|0..250
+Chest>Stone D.|3f9|u8|0..250
+Chest>Kaiser Dragon|3fa|u8|0..250
+Chest>Magician of Faith|3fb|u8|0..250
+Chest>Goddess of Whim|3fc|u8|0..250
+Chest>Water Magician|3fd|u8|0..250
+Chest>Ice Water|3fe|u8|0..250
+Chest>Waterdragon Fairy|3ff|u8|0..250
+Chest>Ancient Elf|400|u8|0..250
+Chest>Beautiful Beast Trainer|401|u8|0..250
+Chest>Water Girl|402|u8|0..250
+Chest>White Dolphin|403|u8|0..250
+Chest>Deepsea Shark|404|u8|0..250
+Chest>Metal Fish|405|u8|0..250
+Chest>Bottom Dweller|406|u8|0..250
+Chest>7 Colored Fish|407|u8|0..250
+Chest>Mech Bass|408|u8|0..250
+Chest>Aqua Dragon|409|u8|0..250
+Chest>Sea King Dragon|40a|u8|0..250
+Chest>Turu-Purun|40b|u8|0..250
+Chest>Guardian of the Sea|40c|u8|0..250
+Chest>Aqua Snake|40d|u8|0..250
+Chest>Giant Red Seasnake|40e|u8|0..250
+Chest>Spike Seadra|40f|u8|0..250
+Chest>30,000-Year White Turtle|410|u8|0..250
+Chest>Kappa Avenger|411|u8|0..250
+Chest>Kanikabuto|412|u8|0..250
+Chest>Zarigun|413|u8|0..250
+Chest>Millennium Golem|414|u8|0..250
+Chest>Destroyer Golem|415|u8|0..250
+Chest>Barrel Rock|416|u8|0..250
+Chest>Minomushi Warrior|417|u8|0..250
+Chest>Stone Ghost|418|u8|0..250
+Chest>Kaminari Attack|419|u8|0..250
+Chest>Tripwire Beast|41a|u8|0..250
+Chest>Bolt Escargot|41b|u8|0..250
+Chest>Bolt Penguin|41c|u8|0..250
+Chest>The Immortal of Thunder|41d|u8|0..250
+Chest>Electric Snake|41e|u8|0..250
+Chest>Wing Eagle|41f|u8|0..250
+Chest>Punished Eagle|420|u8|0..250
+Chest>Skull Red Bird|421|u8|0..250
+Chest>Crimson Sunbird|422|u8|0..250
+Chest>Queen Bird|423|u8|0..250
+Chest>Armed Ninja|424|u8|0..250
+Chest>Magical Ghost|425|u8|0..250
+Chest>Soul Hunter|426|u8|0..250
+Chest>Air Eater|427|u8|0..250
+Chest>Vermillion Sparrow|428|u8|0..250
+Chest>Sea Kamen|429|u8|0..250
+Chest>Sinister Serpent|42a|u8|0..250
+Chest>Ganigumo|42b|u8|0..250
+Chest>Alinsection|42c|u8|0..250
+Chest>Insect Soldiers of the Sky|42d|u8|0..250
+Chest>Cockroach Knight|42e|u8|0..250
+Chest>Kuwagata α|42f|u8|0..250
+Chest>Burglar|430|u8|0..250
+Chest>Pragtical|431|u8|0..250
+Chest>Garvas|432|u8|0..250
+Chest>Ameba|433|u8|0..250
+Chest>Korogashi|434|u8|0..250
+Chest>Boo Koo|435|u8|0..250
+Chest>Flower Wolf|436|u8|0..250
+Chest>Rainbow Flower|437|u8|0..250
+Chest>Barrel Lily|438|u8|0..250
+Chest>Needle Ball|439|u8|0..250
+Chest>Peacock|43a|u8|0..250
+Chest>Hoshiningen|43b|u8|0..250
+Chest>Maha Vailo|43c|u8|0..250
+Chest>Rainbow Marine Mermaid|43d|u8|0..250
+Chest>Musician King|43e|u8|0..250
+Chest>Wilmee|43f|u8|0..250
+Chest>Yado Karu|440|u8|0..250
+Chest>Morinphen|441|u8|0..250
+Chest>Kattapillar|442|u8|0..250
+Chest>Dragon Seeker|443|u8|0..250
+Chest>Man-eater Bug|444|u8|0..250
+Chest>D. Human|445|u8|0..250
+Chest>Turtle Raccoon|446|u8|0..250
+Chest>Fungi of the Musk|447|u8|0..250
+Chest>Prisman|448|u8|0..250
+Chest>Gale Dogra|449|u8|0..250
+Chest>Crazy Fish|44a|u8|0..250
+Chest>Cyber Saurus|44b|u8|0..250
+Chest>Bracchio-raidus|44c|u8|0..250
+Chest>Laughing Flower|44d|u8|0..250
+Chest>Bean Soldier|44e|u8|0..250
+Chest>Cannon Soldier|44f|u8|0..250
+Chest>Guardian of the Throne Room|450|u8|0..250
+Chest>Brave Scizzar|451|u8|0..250
+Chest>The Statue of Easter Island|452|u8|0..250
+Chest>Muka Muka|453|u8|0..250
+Chest>Sand Stone|454|u8|0..250
+Chest>Boulder Tortoise|455|u8|0..250
+Chest>Fire Kraken|456|u8|0..250
+Chest>Turtle Bird|457|u8|0..250
+Chest>Skullbird|458|u8|0..250
+Chest>Monstrous Bird|459|u8|0..250
+Chest>The Bistro Butcher|45a|u8|0..250
+Chest>Star Boy|45b|u8|0..250
+Chest>Spirit of the Mountain|45c|u8|0..250
+Chest>Neck Hunter|45d|u8|0..250
+Chest>Milus Radiant|45e|u8|0..250
+Chest>Togex|45f|u8|0..250
+Chest>Flame Cerebrus|460|u8|0..250
+Chest>Eldeen|461|u8|0..250
+Chest>Mystical Sand|462|u8|0..250
+Chest>Gemini Elf|463|u8|0..250
+Chest>Kwagar Hercules|464|u8|0..250
+Chest>Minar|465|u8|0..250
+Chest>Kamakiriman|466|u8|0..250
+Chest>Mechaleon|467|u8|0..250
+Chest>Mega Thunderball|468|u8|0..250
+Chest>Niwatori|469|u8|0..250
+Chest>Corroding Shark|46a|u8|0..250
+Chest>Skelengel|46b|u8|0..250
+Chest>Hane-Hane|46c|u8|0..250
+Chest>Misairuzame|46d|u8|0..250
+Chest>Tongyo|46e|u8|0..250
+Chest>Dharma Cannon|46f|u8|0..250
+Chest>Skelgon|470|u8|0..250
+Chest>Wow Warrior|471|u8|0..250
+Chest>Griggle|472|u8|0..250
+Chest>Bone Mouse|473|u8|0..250
+Chest>Frog The Jam|474|u8|0..250
+Chest>Behegon|475|u8|0..250
+Chest>Dark Elf|476|u8|0..250
+Chest>Winged Dragon #2|477|u8|0..250
+Chest>Mushroom Man #2|478|u8|0..250
+Chest>Lava Battleguard|479|u8|0..250
+Chest>Tyhone #2|47a|u8|0..250
+Chest>The Wandering Doomed|47b|u8|0..250
+Chest>Steel Ogre Grotto #1|47c|u8|0..250
+Chest>Pot the Trick|47d|u8|0..250
+Chest>Oscillo Hero|47e|u8|0..250
+Chest>Invader from Another Dimension|47f|u8|0..250
+Chest>Lesser Dragon|480|u8|0..250
+Chest>Needle Worm|481|u8|0..250
+Chest>Wretched Ghost of the Attic|482|u8|0..250
+Chest>Great Mammoth of Goldfine|483|u8|0..250
+Chest>Man-eating Black Shark|484|u8|0..250
+Chest>Yormungarde|485|u8|0..250
+Chest>Darkworld Thorns|486|u8|0..250
+Chest>Anthrosaurus|487|u8|0..250
+Chest>Drooling Lizard|488|u8|0..250
+Chest>Trakadon|489|u8|0..250
+Chest>B. Dragon Jungle King|48a|u8|0..250
+Chest>Empress Judge|48b|u8|0..250
+Chest>Little D|48c|u8|0..250
+Chest>Witch of the Black Forest|48d|u8|0..250
+Chest>Ancient One of the Deep Forest|48e|u8|0..250
+Chest>Giant Scorpion of the Tundra|48f|u8|0..250
+Chest>Crow Goblin|490|u8|0..250
+Chest>Leo Wizard|491|u8|0..250
+Chest>Abyss Flower|492|u8|0..250
+Chest>Patrol Robo|493|u8|0..250
+Chest>Takuhee|494|u8|0..250
+Chest>Dark Witch|495|u8|0..250
+Chest>Weather Report|496|u8|0..250
+Chest>Binding Chain|497|u8|0..250
+Chest>Mechanical Snail|498|u8|0..250
+Chest>Greenkappa|499|u8|0..250
+Chest>Mon Larvas|49a|u8|0..250
+Chest>Living Vase|49b|u8|0..250
+Chest>Tentacle Plant|49c|u8|0..250
+Chest>Beaked Snake|49d|u8|0..250
+Chest>Morphing Jar|49e|u8|0..250
+Chest>Muse-A|49f|u8|0..250
+Chest>Giant Turtle Who Feeds on Flames|4a0|u8|0..250
+Chest>Rose Spectre of Dunn|4a1|u8|0..250
+Chest>Fiend Refrection #1|4a2|u8|0..250
+Chest>Ghoul with an Appetite|4a3|u8|0..250
+Chest>Pale Beast|4a4|u8|0..250
+Chest>Little Chimera|4a5|u8|0..250
+Chest>Violent Rain|4a6|u8|0..250
+Chest>Key Mace #2|4a7|u8|0..250
+Chest>Tenderness|4a8|u8|0..250
+Chest>Penguin Soldier|4a9|u8|0..250
+Chest>Fairy Dragon|4aa|u8|0..250
+Chest>Obese Marmot of Nefariousness|4ab|u8|0..250
+Chest>Liquid Beast|4ac|u8|0..250
+Chest>Twin Long Rods #2|4ad|u8|0..250
+Chest>Great Bill|4ae|u8|0..250
+Chest>Shining Friendship|4af|u8|0..250
+Chest>Bladefly|4b0|u8|0..250
+Chest>Electric Lizard|4b1|u8|0..250
+Chest>Hiro's Shadow Scout|4b2|u8|0..250
+Chest>Lady of Faith|4b3|u8|0..250
+Chest>Twin-headed Thunder Dragon|4b4|u8|0..250
+Chest>Hunter Spider|4b5|u8|0..250
+Chest>Armored Starfish|4b6|u8|0..250
+Chest>Hourglass of Courage|4b7|u8|0..250
+Chest>Marine Beast|4b8|u8|0..250
+Chest>Warrior of Tradition|4b9|u8|0..250
+Chest>Rock Spirit|4ba|u8|0..250
+Chest>Snakeyashi|4bb|u8|0..250
+Chest>Succubus Knight|4bc|u8|0..250
+Chest>Ill Witch|4bd|u8|0..250
+Chest>The Thing That Hides In the Mud|4be|u8|0..250
+Chest>High Tide Gyojin|4bf|u8|0..250
+Chest>Fairy of the Fountain|4c0|u8|0..250
+Chest>Amazon of the Seas|4c1|u8|0..250
+Chest>Nekogal #2|4c2|u8|0..250
+Chest>Witch's Apprentice|4c3|u8|0..250
+Chest>Armored Rat|4c4|u8|0..250
+Chest>Ancient Lizard Warrior|4c5|u8|0..250
+Chest>Maiden of the Moonlight|4c6|u8|0..250
+Chest>Stone Ogre Grotto|4c7|u8|0..250
+Chest>Winged Egg of New Life|4c8|u8|0..250
+Chest>Night Lizard|4c9|u8|0..250
+Chest>Queen's Double|4ca|u8|0..250
+Chest>Blue-winged Crown|4cb|u8|0..250
+Chest>Trent|4cc|u8|0..250
+Chest>Queen of Autumn Leaves|4cd|u8|0..250
+Chest>Amphibious Bugroth|4ce|u8|0..250
+Chest>Acid Crawler|4cf|u8|0..250
+Chest>Invader of the Throne|4d0|u8|0..250
+Chest>Mystical Sheep #1|4d1|u8|0..250
+Chest>Disk Magician|4d2|u8|0..250
+Chest>Flame Viper|4d3|u8|0..250
+Chest>Royal Guard|4d4|u8|0..250
+Chest>Gruesome Goo|4d5|u8|0..250
+Chest>Hyosube|4d6|u8|0..250
+Chest>Machine Attacker|4d7|u8|0..250
+Chest>Hibikime|4d8|u8|0..250
+Chest>Whiptail Crow|4d9|u8|0..250
+Chest>Kunai with Chain|4da|u8|0..250
+Chest>Magical Labyrinth|4db|u8|0..250
+Chest>Warrior Elimination|4dc|u8|0..250
+Chest>Salamandra|4dd|u8|0..250
+Chest>Cursebreaker|4de|u8|0..250
+Chest>Eternal Rest|4df|u8|0..250
+Chest>Megamorph|4e0|u8|0..250
+Chest>Metalmorph|4e1|u8|0..250
+Chest>Winged Trumpeter|4e2|u8|0..250
+Chest>Stain Storm|4e3|u8|0..250
+Chest>Crush Card|4e4|u8|0..250
+Chest>Eradicating Aerosol|4e5|u8|0..250
+Chest>Breath of Light|4e6|u8|0..250
+Chest>Eternal Draught|4e7|u8|0..250
+Chest>Curse of Millennium Shield|4e8|u8|0..250
+Chest>Yamadron Ritual|4e9|u8|0..250
+Chest>Gate Guardian Ritual|4ea|u8|0..250
+Chest>Bright Castle|4eb|u8|0..250
+Chest>Shadow Spell|4ec|u8|0..250
+Chest>Black Luster Ritual|4ed|u8|0..250
+Chest>Zera Ritual|4ee|u8|0..250
+Chest>Harpie's Feather Duster|4ef|u8|0..250
+Chest>War-lion Ritual|4f0|u8|0..250
+Chest>Beastry Mirror Ritual|4f1|u8|0..250
+Chest>Ultimate Dragon|4f2|u8|0..250
+Chest>Commencement Dance|4f3|u8|0..250
+Chest>Hamburger Recipe|4f4|u8|0..250
+Chest>Revival of Sennen Genjin|4f5|u8|0..250
+Chest>Novox's Prayer|4f6|u8|0..250
+Chest>Curse of Tri-Horned Dragon|4f7|u8|0..250
+Chest>House of Adhesive Tape|4f8|u8|0..250
+Chest>Eatgaboon|4f9|u8|0..250
+Chest>Bear Trap|4fa|u8|0..250
+Chest>Invisible Wire|4fb|u8|0..250
+Chest>Acid Trap Hole|4fc|u8|0..250
+Chest>Widespread Ruin|4fd|u8|0..250
+Chest>Goblin Fan|4fe|u8|0..250
+Chest>Bad Reaction to Simochi|4ff|u8|0..250
+Chest>Reverse Trap|500|u8|0..250
+Chest>Fake Trap|501|u8|0..250
+Chest>Revived of Serpent Night Dragon|502|u8|0..250
+Chest>Turtle Oath|503|u8|0..250
+Chest>Contruct of Mask|504|u8|0..250
+Chest>Resurrection of Chakra|505|u8|0..250
+Chest>Puppet Ritual|506|u8|0..250
+Chest>Javelin Beetle Pact|507|u8|0..250
+Chest>Garma Sword Oath|508|u8|0..250
+Chest>Cosmo Queen's Prayer|509|u8|0..250
+Chest>Revival of Skeleton Rider|50a|u8|0..250
+Chest>Fortress Whale's Oath|50b|u8|0..250
+Chest>Performance of Sword|50c|u8|0..250
+Chest>Hungry Burger|50d|u8|0..250
+Chest>Sengenjin|50e|u8|0..250
+Chest>Skull Guardian|50f|u8|0..250
+Chest>Tri-horned Dragon|510|u8|0..250
+Chest>Serpent Night Dragon|511|u8|0..250
+Chest>Skull Knight|512|u8|0..250
+Chest>Cosmo Queen|513|u8|0..250
+Chest>Chakra|514|u8|0..250
+Chest>Crab Turtle|515|u8|0..250
+Chest>Mikazukinoyaiba|516|u8|0..250
+Chest>Meteor Dragon|517|u8|0..250
+Chest>Meteor B. Dragon|518|u8|0..250
+Chest>Firewing Pegasus|519|u8|0..250
+Chest>Psycho-Puppet|51a|u8|0..250
+Chest>Garma Sword|51b|u8|0..250
+Chest>Javelin Beetle|51c|u8|0..250
+Chest>Fortress Whale|51d|u8|0..250
+Chest>Dokurorider|51e|u8|0..250
+Chest>Mask of Shine & Dark|51f|u8|0..250
+Chest>Dark Magic Ritual|520|u8|0..250
+Chest>Magician of Black Chaos|521|u8|0..250

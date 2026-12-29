@@ -1,0 +1,16 @@
+!kind|Dragon View save
+!size|2000
+!text|104|S-DRAKKHEN
+!sum|u16|u8|104|300|100|1fe
+!xor|u16|u16|100|102|102|ffff
+!copy|200|200|3|100
+Jade|1c1|u16|0..9999
+Items>Fruit|1a1|u8|0..99
+Items>Scales|1a5|u8|0..20
+Found>Mirror|1a2|u8?1|
+Found>Horn|1a6|u8?1|
+Found>Fire Boots|1b4|u8?1|
+Found>Bow|1b6|u8?1|
+Found>Musical score|1b8|u8?1|
+Found>Glove|1ba|u8?1|
+Found>Bag|1bc|u8?1|

@@ -2,6 +2,20 @@
 
 ## Unreleased
 
+- New game: Live A Live for the Super Nintendo (HP and stats of every hero).
+- New game: Illusion of Gaia for the Super Nintendo (HP, strength, defense, dark gems and red jewels).
+- New game: From the Abyss for the Nintendo DS (Lufia, level, stats and items).
+- New game: InuYasha: Secret of the Divine Jewel for the Nintendo DS (Mon, and every character's HP, EP and stats).
+- New game: Naruto: Path of the Ninja for the Nintendo DS (Ryo, health, chakra and stats).
+- New game: Ape Escape for the PlayStation (lives, gold triangles and finished levels).
+- New game: Dragon View for the Super Nintendo (Jade, fruit, scales and found items).
+- New game: Star Ocean for the Super Nintendo (HP and MP of every character).
+- New game: Star Fox Command for the Nintendo DS (unlocked endings and top records).
+- New game: Monster Rancher Advance 2 for the Game Boy Advance (gold, your monster's stats and fame).
+- New game: Monster Rancher Advance for the Game Boy Advance (gold, your monster's stats and wins, and items).
+- New game: WWF No Mercy for the Nintendo 64 (the names of created wrestlers on a Controller Pak).
+- New game: Yu-Gi-Oh! Forbidden Memories for the PlayStation (starchips, the deck, the cards in the chest, and Free Duel records).
+- New game: Super Mario 64 DS for the Nintendo DS (characters, the stars and coin record of every course, and cannons).
 - New game: Digital Devil Saga for the PlayStation 2 (Macca, the party's HP, MP and stats, items, and ammo).
 - New game: Digital Devil Saga 2 for the PlayStation 2 (Macca, the party's HP, MP and stats, items, and ammo).
 - New game: Devil Summoner: Raidou Kuzunoha vs. the Soulless Army for the PlayStation 2 (Raidou's HP and MAG, and the HP and MP of his demons).

@@ -1,0 +1,44 @@
+!kind|Star Fox Command save
+!size|40000
+!size|80000
+!text|9838|Manta_2_0710a
+!xorplace|9838|99fc|9848
+!copy|1c4|1c4|1|9838
+Unlocked>Prologue|9946|u8?1|
+Unlocked>The Anglar Emperor|9948|u8?1|
+Unlocked>Good-Bye, Fox|9949|u8?1|
+Unlocked>Fox and Krystal|994a|u8?1|
+Unlocked>Dash Makes a Choice|994b|u8?1|
+Unlocked>Lucy and Krystal|994c|u8?1|
+Unlocked>Star Wolf Returns!|994d|u8?1|
+Unlocked>Slippy's Resolve|994e|u8?1|
+Unlocked>Pigma's Revenge|994f|u8?1|
+Unlocked>Curse of Pigma|9950|u8?1|
+Unlocked>Credits|9951|u8?1|
+Top records>Asteroid Belt: Missile Threat|98b8|u16|0..9999
+Top records>Asteroid Belt: The Meteorite Trap|98ba|u16|0..9999
+Top records>Asteroid Belt: Falco's Decision|98bc|u16|0..9999
+Top records>Asteroid Belt: The Anglar Emperor|98be|u16|0..9999
+Top records>Fichina: Fog of War|98c6|u16|0..9999
+Top records>Fichina: Oikonny Strikes Back|98c8|u16|0..9999
+Top records>Fichina: Former Rivals|98ca|u16|0..9999
+Top records>Aquas: Amanda|98e2|u16|0..9999
+Top records>Aquas: Slippy's Resolve|98e4|u16|0..9999
+Top records>Aquas: Octoman's Ruse|98e6|u16|0..9999
+Top records>Aquas: Beneath the Waves|98e8|u16|0..9999
+Top records>Katina: Krystal|98d4|u16|0..9999
+Top records>Katina: Hold Firm, Katina!|98d6|u16|0..9999
+Top records>Katina: Falco to the Fore!|98d8|u16|0..9999
+Top records>Solar: The Red-Hot Planet|98f0|u16|0..9999
+Top records>Solar: The Ultimate Weapon|98f2|u16|0..9999
+Top records>Titania: Andross's Legacy|98fe|u16|0..9999
+Top records>Titania: Wolf's Plot|9900|u16|0..9999
+Top records>Titania: The Worm|9902|u16|0..9999
+Top records>Titania: Dash|9904|u16|0..9999
+Top records>Venom: Star Wolf Returns!|990c|u16|0..9999
+Top records>Venom: Dash Makes a Choice|990e|u16|0..9999
+Top records>Venom: Good-Bye, Fox|9910|u16|0..9999
+Top records>Venom: Fox and Krystal|9912|u16|0..9999
+Top records>Sector X, Y, Z: Pigma's Revenge|991a|u16|0..9999
+Top records>Sector X, Y, Z: The Curse of Pigma|991c|u16|0..9999
+Top records>Sector X, Y, Z: We Meet Again|991e|u16|0..9999

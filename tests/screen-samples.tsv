@@ -6,6 +6,7 @@
 Ace Combat Zero	sample	public saves from the GameFAQs archive on the Internet Archive
 ActRaiser	sample	public fixtures from the game-tools-collection repository
 Alundra	sample	public saves from the GameFAQs archive on the Internet Archive
+Ape Escape (PlayStation)	sample	public saves from the GameFAQs archive on the Internet Archive
 Black	sample	public saves from the GameFAQs archive on the Internet Archive
 Breath of Fire III	sample	public saves from the GameFAQs archive on the Internet Archive
 Burnout 3: Takedown	sample	public saves from the GameFAQs archive on the Internet Archive
@@ -33,6 +34,7 @@ Digimon World 3	sample	public saves from the GameFAQs archive on the Internet Ar
 Dragon Quest V (DS, emulator saves)	sample	public saves from the GameFAQs archive on the Internet Archive
 Dinner With an Owl	sample	public save on pcsavegames.com
 Dragon Quest VI	sample	public saves from a save-sharing site
+Dragon View (SNES, emulator saves)	sample	public saves from the Retro Game Saves collection
 Dragon Warrior VII	sample	public saves from the GameFAQs archive on the Internet Archive
 Dynasty Warriors 4	sample	public saves from the GameFAQs archive on the Internet Archive
 Extermination	sample	public saves from the GameFAQs archive on the Internet Archive
@@ -46,6 +48,7 @@ Final Fantasy IV Advance (GBA, emulator saves)	sample	public saves from the Game
 Final Fantasy V	sample	public saves from the GameFAQs archive on the Internet Archive
 Final Fantasy VI (PlayStation)	sample	public saves from the GameFAQs archive on the Internet Archive
 Final Fantasy: The 4 Heroes of Light	sample	public saves from the GameFAQs archive on the Internet Archive
+From the Abyss (DS, emulator saves)	sample	public saves from the Retro Game Saves collection
 Front Mission 4 (PlayStation 2)	sample	public saves from the GameFAQs archive on the Internet Archive
 Futurama	sample	public saves from the GameFAQs archive on the Internet Archive
 Gitaroo Man (PlayStation 2)	sample	public saves from the GameFAQs archive on the Internet Archive
@@ -65,6 +68,8 @@ Hidden & Dangerous 2	sample	public save on pcsavegames.com
 Hidden Paws	sample	public save on pcsavegames.com
 Hot Shots Golf 3	sample	public saves from the GameFAQs archive on the Internet Archive
 Hunting Unlimited 2011	sample	public save on dl.3dmgame.com
+Illusion of Gaia (SNES, emulator saves)	sample	public saves from the Retro Game Saves collection
+InuYasha: Secret of the Divine Jewel (DS, emulator saves)	sample	public saves from the Retro Game Saves collection
 James Bond 007: Agent Under Fire	sample	public saves from the GameFAQs archive on the Internet Archive
 Jaws Unleashed	sample	public save on dl.3dmgame.com
 JoJo's Bizarre Adventure: All Star Battle	sample	public save from bucanero/apollo-saves
@@ -73,6 +78,7 @@ Kingdom Rush (slot.data)	sample	public save from 3dmgame.com
 Konami Krazy Racers	sample	public saves from the GameFAQs archive on the Internet Archive
 Legend of Legaia	sample	public saves from the GameFAQs archive on the Internet Archive
 Legend of Mana (PlayStation)	sample	public saves from the GameFAQs archive on the Internet Archive
+Live A Live (SNES, emulator saves)	sample	public saves from the Retro Game Saves collection
 LostMagic	sample	public saves from the GameFAQs archive on the Internet Archive
 Lunar 2: Eternal Blue Complete	sample	public saves from the GameFAQs archive on the Internet Archive
 Lunar: Silver Star Story Complete	sample	public saves from the GameFAQs archive on the Internet Archive
@@ -98,12 +104,15 @@ Metal Gear Solid (PlayStation)	sample	public saves from the GameFAQs archive on 
 Mike Tyson Heavyweight Boxing	sample	public saves from the GameFAQs archive on the Internet Archive
 Mobile Suit Gundam: Journey to Jaburo	sample	public saves from the GameFAQs archive on the Internet Archive
 Monster Rancher 4	sample	public saves from the GameFAQs archive on the Internet Archive
+Monster Rancher Advance (GBA, emulator saves)	sample	public saves from the GameFAQs archive on the Internet Archive
+Monster Rancher Advance 2 (GBA, emulator saves)	sample	public saves from the GameFAQs archive on the Internet Archive
 Mortal Kombat: Deadly Alliance	sample	public saves from the GameFAQs archive on the Internet Archive
 Muramasa: The Demon Blade	sample	public fixtures from the game-tools-collection repository
 Mystery Dungeon: Explorers of Sky	sample	GameFAQs saves kept by the Internet Archive (item game-faqs-saves-2024-09-05)
 Mystery Dungeon: Explorers of Time and Darkness	sample	GameFAQs saves kept by the Internet Archive (item game-faqs-saves-2024-09-05)
 Mystery Dungeon: Rescue Team	sample	GameFAQs saves kept by the Internet Archive (item game-faqs-saves-2024-09-05)
 Naruto Shippuden: Ultimate Ninja 5	sample	public saves from the GameFAQs archive on the Internet Archive
+Naruto: Path of the Ninja (DS, emulator saves)	sample	public saves from the Retro Game Saves collection
 NASCAR Heat 3	sample	public save on gamesardor.com
 Ninja Assault	sample	public saves from the GameFAQs archive on the Internet Archive
 Ninja Gaiden 4	sample	public save on dl.3dmgame.com
@@ -587,6 +596,8 @@ Space Engineers	sample	public worlds from an LGPL-3.0 test-fixture repository (S
 Space Haven	sample	public sample games from the MIT-licensed Space-Haven-Save-Game-Editor repository (two saves, 1.7 MB each)
 Split Fiction	sample	public saves from savegame.pro
 SpongeBob SquarePants: Battle for Bikini Bottom	sample	public saves from the Apollo save database
+Star Fox Command (DS, emulator saves)	sample	public saves from the GameFAQs archive on the Internet Archive
+Star Ocean (SNES, emulator saves)	sample	a public save from the Retro Game Saves collection
 Star Ocean: The Second Story	sample	public saves from the GameFAQs archive on the Internet Archive
 Star Wars Jedi: Fallen Order / Survivor	sample	public practice/speedrun save pack
 Star Wars: Zero Company	sample	public campaign saves from an open-source save editor (MIT)
@@ -609,6 +620,7 @@ Suikoden V (PlayStation 2)	sample	public saves from the GameFAQs archive on the 
 SULFUR	sample	public save from a save-sharing site
 Super Kirby Clash	sample	public sample save from the savegame-editors repository (MIT)
 Super Mario 64	sample	public fixture from the game-tools-collection repository
+Super Mario 64 DS (DS, emulator saves)	sample	public saves from the GameFAQs archive on the Internet Archive
 Super Mario Advance 4: Super Mario Bros. 3	sample	public saves from the GameFAQs archive on the Internet Archive
 Super Mario Bros. Wonder	sample	public save from a Switch save repository
 Super Mario Kart	sample	public fixtures from the game-tools-collection repository
@@ -747,6 +759,7 @@ WorldBox - God Simulator	sample	public 100% save from a save-sharing site
 WorldOfHorror	none	no public save found
 Wreckfest	sample	public career.cres of the older one-block form (header number 4) from savegame.pro
 Wreckfest garage	sample	public cars5.ccrs of both header numbers (4 from savegame.pro, 7 from the RSWreckGarage samples)
+WWF No Mercy (N64, emulator saves)	sample	public saves from the GameFAQs archive on the Internet Archive
 X Rebirth	sample	public save from a save-sharing site (early build)
 X-COM: UFO Defense and Terror from the Deep (original saves)	sample	public original-game save from a save-sharing site
 X4: Foundations	sample	public late-game saves (147 and 166 MB XML) from savegame.pro
@@ -778,6 +791,7 @@ Darkwood	sample	public save pack from a save-sharing site (one PC profile)
 Big Ambitions	sample	public Early Access 0.7 save from a save-sharing repository
 Barotrauma	sample	public saves from a save-editor repository (two campaigns)
 Barotrauma (single player)	none	no public single-player save found; synthetic only
+Yu-Gi-Oh! Forbidden Memories (PlayStation)	sample	public saves from the GameFAQs archive on the Internet Archive
 Yu-Gi-Oh! The Duelists of the Roses (PlayStation 2)	sample	public saves from the GameFAQs archive on the Internet Archive
 Zomboid	sample	public players.db from the project-zomboid-save-editor repository (three characters)
 Epic Battle Fantasy 5	sample	public save pack from a save-sharing site

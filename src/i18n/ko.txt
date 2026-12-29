@@ -82185,3 +82185,147 @@ save_<date>.save from TYPHOON\\USERS\\<name>\\SAVES in the game's folder. The am
 
 Demon {0}
 = 악마 {0}
+
+Gold triangles
+= 황금 삼각형
+
+Jade
+= 제이드
+
+Scales
+= 비늘
+
+Monster
+= 몬스터
+
+Top records
+= 최고 기록
+
+Mario unlocked
+= 마리오 해금됨
+
+Luigi unlocked
+= 루이지 해금됨
+
+Wario unlocked
+= 와리오 해금됨
+
+Star 7
+= 별 7
+
+Slot 1: courses
+= 슬롯 1: 코스
+
+Slot 2: courses
+= 슬롯 2: 코스
+
+Slot 3: courses
+= 슬롯 3: 코스
+
+Slot 1: cannons
+= 슬롯 1: 대포
+
+Slot 2: cannons
+= 슬롯 2: 대포
+
+Slot 3: cannons
+= 슬롯 3: 대포
+
+Created wrestlers on a Controller Pak (.mpk or a DexDrive .n64), or in an emulator's combined file (.srm).
+= 컨트롤러 팩(.mpk 또는 DexDrive의 .n64)이나 에뮬레이터 통합 파일(.srm)에 있는 생성 레슬러입니다.
+
+A PlayStation save, on a memory card or as a single file.
+= 플레이스테이션 세이브입니다. 메모리 카드나 단일 파일을 엽니다.
+
+Starchips
+= 스타 칩
+
+Free Duel
+= 프리 듀얼
+
+Game screen: lives, gold triangles and the state of every level
+= 게임 화면: 목숨, 황금 삼각형, 각 레벨의 상태
+
+Game screen: Jade, fruit, scales and the items you have found
+= 게임 화면: 제이드, 과일, 비늘, 찾은 아이템
+
+Game screen: Lufia, level, HP, SP, stats, and the items you carry and store
+= 게임 화면: 루피아, 레벨, HP, SP, 능력치, 소지한 아이템과 보관한 아이템
+
+Game screen: HP, strength, defense, dark gems and red jewels in each save slot
+= 게임 화면: 각 슬롯의 HP, 힘, 방어, 어둠의 보석, 붉은 보석
+
+Game screen: Mon, and every character's experience, HP, EP and stats
+= 게임 화면: 몬, 각 캐릭터의 경험치, HP, EP, 능력치
+
+Game screen: HP and stats of every hero in each save slot
+= 게임 화면: 각 슬롯에 있는 모든 영웅의 HP와 능력치
+
+Game screen: gold, your monster's stats and wins, and every item
+= 게임 화면: 골드, 몬스터의 능력치와 승리, 모든 아이템
+
+Game screen: gold and your monster's stats and fame
+= 게임 화면: 골드, 몬스터의 능력치와 명성
+
+Game screen: Ryo, and the health, chakra and stats of your ninja
+= 게임 화면: 료, 닌자들의 체력, 차크라, 능력치
+
+Game screen: the unlocked endings and the top record of every stage
+= 게임 화면: 해금한 엔딩과 각 스테이지의 최고 기록
+
+Game screen: HP and MP of every character
+= 게임 화면: 각 캐릭터의 HP와 MP
+
+Game screen: for each of the three files the characters, every course's stars and coin record, and the open cannons
+= 게임 화면: 세 파일 각각의 캐릭터, 코스별 별과 코인 기록, 열린 대포
+
+Game screen: the names and ring names of the created wrestlers on a Controller Pak, for each of their four outfits
+= 게임 화면: 컨트롤러 팩에 있는 생성 레슬러의 이름과 링네임(네 가지 복장별)
+
+Game screen: starchips, the deck, every card in the chest, and Free Duel wins and losses
+= 게임 화면: 스타 칩, 덱, 상자의 모든 카드, 프리 듀얼 승패
+
+PW
+= PW
+
+CN
+= CN
+
+Lufia
+= 루피아
+
+Mon
+= 몬
+
+Max PW
+= 최대 PW
+
+Max CN
+= 최대 CN
+
+Max IQ
+= 최대 IQ
+
+Status points
+= 스탯 포인트
+
+Stat 1
+= 능력치 1
+
+Stat 2
+= 능력치 2
+
+Stat 3
+= 능력치 3
+
+Stat 4
+= 능력치 4
+
+Stat 5
+= 능력치 5
+
+Stat 6
+= 능력치 6
+
+Red jewels
+= 붉은 보석

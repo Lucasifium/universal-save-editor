@@ -1,0 +1,36 @@
+!kind|Super Mario 64 DS save
+!size|2000
+!size|10000
+!size|40000
+!size|80000
+!slots|80|3
+!text|2|ds mario8000
+!turnxor|a|4e|0|30f
+!copy|1000|80
+@who|0=Mario|1=Luigi|2=Wario|3=Yoshi
+Character|4b|u8|@who
+Mario unlocked|12|b0|
+Luigi unlocked|12|b1|
+Wario unlocked|12|b2|
+%Courses|1e|1|Bob-omb Battlefield=0|Whomp's Fortress=1|Jolly Roger Bay=2|Cool, Cool Mountain=3|Big Boo's Haunt=4|Hazy Maze Cave=5|Lethal Lava Land=6|Shifting Sand Land=7|Dire, Dire Docks=8|Snowman's Land=9|Wet-Dry World=10|Tall, Tall Mountain=11|Tiny-Huge Island=12|Tick Tock Clock=13|Rainbow Ride=14
+Star 1|0|b1|
+Star 2|0|b2|
+Star 3|0|b3|
+Star 4|0|b4|
+Star 5|0|b5|
+Star 6|0|b6|
+Star 7|0|b7|
+100 coins|0|b0|
+Coin record|1e|u8|0..255
+%
+Cannons>Bob-omb Battlefield|1a|w0|
+Cannons>Whomp's Fortress|1a|w1|
+Cannons>Jolly Roger Bay|1a|w2|
+Cannons>Cool, Cool Mountain|1a|w3|
+Cannons>Shifting Sand Land|1a|w7|
+Cannons>Snowman's Land|1a|w9|
+Cannons>Wet-Dry World|1a|w10|
+Cannons>Tall, Tall Mountain|1a|w11|
+Cannons>Tiny-Huge Island|1a|w12|
+Cannons>Rainbow Ride|1a|w14|
+Cannons>Over the Rainbows|1a|w26|

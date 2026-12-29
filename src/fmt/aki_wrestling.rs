@@ -36,7 +36,7 @@ const GAMES: [Game; 2] = [
     Game { kind: WRESTLEMANIA, mark: [0x19, 0x99, 0x09, 0x01], first: 0x12c, count: 66, outfit: 0x40, record: 0x108, short: 28 },
 ];
 
-fn sum(record: &[u8]) -> u32 {
+pub(super) fn sum(record: &[u8]) -> u32 {
     record.iter().zip(0u32..).fold(0, |s: u32, (b, i)| s.wrapping_add(u32::from(*b) << (i % 16)).wrapping_add(i))
 }
 
