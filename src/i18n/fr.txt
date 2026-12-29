@@ -74183,6 +74183,216 @@ Supply 10
 %APPDATA%\\Sword of the Stars - The Pit
 = %APPDATA%\Sword of the Stars - The Pit
 
+Corvus
+= Corvus
+
+Kain
+= Kain
+
+Gauntlets of the Necromancer
+= Gauntlets of the Necromancer
+
+Ethereal Crossbow
+= Ethereal Crossbow
+
+Dragon Claw
+= Dragon Claw
+
+Phoenix Rod
+= Phoenix Rod
+
+Firemace
+= Firemace
+
+Ring of Invincibility
+= Ring of Invincibility
+
+Shadowsphere
+= Shadowsphere
+
+Quartz Flask
+= Quartz Flask
+
+Mystic Urn
+= Mystic Urn
+
+Time Bomb of the Ancients
+= Time Bomb of the Ancients
+
+Wings of Wrath
+= Wings of Wrath
+
+Chaos Device
+= Chaos Device
+
+Silver Shield
+= Silver Shield
+
+Enchanted Shield
+= Enchanted Shield
+
+Game screen: health, armor, ammo, weapons and artifacts
+= Écran de jeu : santé, armure, munitions, armes et artefacts
+
+A .dsg file from the game folder. Health, armor, ammo, weapons and artifacts. Close the game first.
+= Un fichier .dsg du dossier du jeu. Santé, armure, munitions, armes et artefacts. Fermez d'abord le jeu.
+
+Game screen: skills of every operative
+= Écran de jeu : compétences de chaque agent
+
+Operatives
+= Agents
+
+A .cmp file from the Campaigns folder. The skills of every operative. Close the game first.
+= Un fichier .cmp du dossier Campaigns. Les compétences de chaque agent. Fermez d'abord le jeu.
+
+Demolitions
+= Explosifs
+
+Self Control
+= Sang-froid
+
+Observation
+= Observation
+
+Game screen: health and weapon
+= Écran de jeu : santé et arme
+
+game.bo2 from the folder of a save. Health and the weapon in hand. Close the game first.
+= game.bo2 du dossier d'une sauvegarde. La santé et l'arme en main. Fermez d'abord le jeu.
+
+Game screen: credits and upgrades of every saved game
+= Écran de jeu : crédits et améliorations de chaque sauvegarde
+
+The saved games file from the game folder. Credits and the upgrades of every saved game. Close the game first.
+= Le fichier des sauvegardes du dossier du jeu. Les crédits et les améliorations de chaque sauvegarde. Fermez d'abord le jeu.
+
+Race group
+= Groupe de courses
+
+Game completed
+= Jeu terminé
+
+Game screen: colors found and chapters finished
+= Écran de jeu : couleurs trouvées et chapitres terminés
+
+saveData.txt. The colors found and the chapters finished. Close the game first.
+= saveData.txt. Les couleurs trouvées et les chapitres terminés. Fermez d'abord le jeu.
+
+Step
+= Étape
+
+Chapters finished
+= Chapitres terminés
+
+Colors
+= Couleurs
+
+Colors, The Jack Chapter
+= Couleurs, The Jack Chapter
+
+Game screen: points and unlocked levels
+= Écran de jeu : points et niveaux débloqués
+
+The points of every level and which levels are open. Close the game first.
+= Les points de chaque niveau et les niveaux ouverts. Fermez d'abord le jeu.
+
+Game screen: score, cars, tracks and missions
+= Écran de jeu : score, voitures, circuits et missions
+
+The career file from the game folder. Score, cars, tracks and missions. Close the game first.
+= Le fichier de carrière du dossier du jeu. Score, voitures, circuits et missions. Fermez d'abord le jeu.
+
+Championships
+= Championnats
+
+Game screen: skills of every soldier
+= Écran de jeu : compétences de chaque soldat
+
+A campaign file from the game folder. The skills of every soldier. Close the game first.
+= Un fichier de campagne du dossier du jeu. Les compétences de chaque soldat. Fermez d'abord le jeu.
+
+Missions begun
+= Missions commencées
+
+Combat points
+= Points de combat
+
+Game screen: state of the story
+= Écran de jeu : état de l'histoire
+
+The state of the story under the names the game itself uses. Close the game first.
+= L'état de l'histoire sous les noms que le jeu utilise lui-même. Fermez d'abord le jeu.
+
+Entries
+= Entrées
+
+Jep's health
+= Santé de Jep
+
+Game screen: money, state of puzzles and items
+= Écran de jeu : argent, état des énigmes et des objets
+
+Days counted
+= Jours comptés
+
+Game screen: episodes finished
+= Écran de jeu : épisodes terminés
+
+How many episodes you have finished, and the subtitles. Close the game first.
+= Combien d'épisodes vous avez terminés, et les sous-titres. Fermez d'abord le jeu.
+
+Episodes finished
+= Épisodes terminés
+
+Subtitles
+= Sous-titres
+
+Game screen: level you play
+= Écran de jeu : niveau en cours
+
+A game<number>.sav file from the game folder. The level you play. Close the game first.
+= Un fichier game<numéro>.sav du dossier du jeu. Le niveau en cours. Fermez d'abord le jeu.
+
+Wand crystals
+= Cristaux de baguette
+
+Ethereal arrows
+= Flèches éthérées
+
+Claw orbs
+= Orbes de griffe
+
+Hellstaff runes
+= Runes du bâton infernal
+
+Flame orbs
+= Orbes de flamme
+
+Mace spheres
+= Sphères de masse
+
+Long sword
+= Épée longue
+
+Long sword 2
+= Épée longue 2
+
+Scepter
+= Sceptre
+
+Heavy sword
+= Épée lourde
+
+Hand axe
+= Hachette
+
+Heavy axe
+= Hache lourde
+
+game.bo2 in the folder of each save
+= game.bo2 dans le dossier de chaque sauvegarde
+
 Green loot
 = Butin vert
 
