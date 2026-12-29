@@ -1,0 +1,25 @@
+name = "R.I.P. - Reincarnation Insurance Program"
+tab = "Profile"
+accent = [150, 100, 180]
+kind = "Unreal Engine save (BTDataSaveGame)"
+markers = ["/GoldCoin", "/arr_HeroData"]
+subtitle = "The BTDataSaveGame.sav file from the SaveGames folder. Gold coins, crystals and hero levels. Close the game first."
+tiles = [
+    ["Coins", "/GoldCoin"],
+    ["Crystals", "/CorrosionCrystal"],
+]
+
+[[sections]]
+title = "Currencies"
+rows = [
+    ["Coins", "/GoldCoin"],
+    ["Crystals", "/CorrosionCrystal"],
+]
+
+[[tables]]
+title = "Heroes"
+path = "/arr_HeroData"
+cols = [
+    ["Level", "/Level"],
+    ["Experience", "/CurExp"],
+]
