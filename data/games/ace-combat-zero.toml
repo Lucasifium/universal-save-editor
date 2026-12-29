@@ -1,0 +1,17 @@
+name = "Ace Combat Zero"
+tab = "Pilot"
+accent = [70, 110, 150]
+kind = "Ace Combat Zero save"
+markers = ["/Pilot/Credits"]
+subtitle = '''Close the emulator first.'''
+
+[[sections]]
+title = "Pilot"
+rows = [
+    ["Credits", "/Pilot/Credits"],
+]
+
+[[tables]]
+title = "Aircraft"
+path = "/Aircraft"
+cols = [["Owned", "/Owned"], ["In the shop", "/In the shop"], ["Weapon 1", "/Weapon 1"], ["Weapon 2", "/Weapon 2"], ["Weapon 3", "/Weapon 3"]]

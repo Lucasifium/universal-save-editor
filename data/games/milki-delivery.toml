@@ -1,0 +1,23 @@
+name = "Milki Delivery"
+tab = "Courier"
+accent = [100, 160, 230]
+markers = ["/PlayerSaveData/Money", "/PlayerSaveData/CowHappinessValue", "/ProgressSaveData"]
+subtitle = "RELEASE10_mainsavedata.json from the game's save folder. Money, energy, the day, the cow's happiness and the items you carry. Close the game first."
+tiles = [["Money", "/PlayerSaveData/Money"]]
+
+[[sections]]
+title = "Courier"
+rows = [
+    ["Money", "/PlayerSaveData/Money"],
+    ["Energy", "/PlayerSaveData/Energy"],
+    ["Day", "/PlayerSaveData/Day"],
+    ["Cow happiness", "/PlayerSaveData/CowHappinessValue"],
+    ["Cow happiness level", "/PlayerSaveData/CowHappinessLevel"],
+]
+
+[[lists]]
+title = "Items"
+path = "/PlayerSaveData/InventorySaveData/Items"
+shape = "array"
+id_key = "ItemId"
+qty_keys = ["Amount"]

@@ -1,0 +1,42 @@
+name = "Super Mario Advance 4: Super Mario Bros. 3"
+tab = "Mario"
+accent = [210, 50, 50]
+kind = "Super Mario Advance 4 save"
+markers = []
+subtitle = '''Close the emulator first.'''
+
+[[sections]]
+title = "Slot 1: General"
+rows = [
+    ["Lives", "/Slot 1/General/Lives"],
+    ["Coins", "/Slot 1/General/Coins"],
+]
+
+[[tables]]
+title = "Slot 1: Items"
+path = "/Slot 1/Items"
+cols = [["Item", "/Item"]]
+
+[[sections]]
+title = "Slot 2: General"
+rows = [
+    ["Lives", "/Slot 2/General/Lives"],
+    ["Coins", "/Slot 2/General/Coins"],
+]
+
+[[tables]]
+title = "Slot 2: Items"
+path = "/Slot 2/Items"
+cols = [["Item", "/Item"]]
+
+[[sections]]
+title = "Slot 3: General"
+rows = [
+    ["Lives", "/Slot 3/General/Lives"],
+    ["Coins", "/Slot 3/General/Coins"],
+]
+
+[[tables]]
+title = "Slot 3: Items"
+path = "/Slot 3/Items"
+cols = [["Item", "/Item"]]

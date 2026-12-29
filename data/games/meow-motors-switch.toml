@@ -1,0 +1,28 @@
+name = "Meow Motors (Switch)"
+tab = "Career"
+accent = [240, 130, 60]
+kind = "Unreal Engine save (PlayerSaveGame_C)"
+markers = ["/PlayerCar", "/ChampionshipsProgress", "/Score"]
+subtitle = '''PlayerSettingsSave (title id 0100EBE00D5B0000). Score and the stars of every championship race. Close the game first.'''
+tiles = [
+    ["Score", "/Score"],
+]
+
+[[sections]]
+title = "Career"
+rows = [
+    ["Score", "/Score"],
+]
+
+[[tables]]
+title = "Championships"
+path = "/ChampionshipsProgress"
+name = []
+cols = [
+    ["Race 1 stars", "/RacesProgress_10_1BDD4E274968C36CEFBAC081C6C1432F/0/StarCount_3_D735D16443CE8D4FAB098E9074F29D45"],
+    ["Race 2 stars", "/RacesProgress_10_1BDD4E274968C36CEFBAC081C6C1432F/1/StarCount_3_D735D16443CE8D4FAB098E9074F29D45"],
+    ["Race 3 stars", "/RacesProgress_10_1BDD4E274968C36CEFBAC081C6C1432F/2/StarCount_3_D735D16443CE8D4FAB098E9074F29D45"],
+]
+names = [
+    ["#", "Championship {0}"],
+]

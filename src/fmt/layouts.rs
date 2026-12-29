@@ -4,16 +4,20 @@
 //!
 //! The layouts and names follow RyudoSynbios/game-tools-collection (MIT; see THIRD_PARTY_NOTICES.md).
 //!
-//! A layout file has three kinds of lines:
+//! A layout file has four kinds of lines:
 //! - `@name|0=Off|1=On`: a list of named values.
 //! - `#Slot|stride|count` (or `#Saves>Slot`, slots kept in a group): the lines below repeat for each slot (`#` alone ends that).
+//! - `%Heroes|offset|stride|Ann,Bob` (or `%Bag>Slot|offset|stride|40`, numbered): the lines below repeat for each
+//!   name, one record after the other, in the group before the bar (`%` alone ends that; `-` skips a record).
+//!   With a fifth part, records whose 16 bits there are zero are left out; of a numbered list, the
+//!   first few empty ones after the last in use stay.
 //! - `Group>Name|offset|type|limits`: a value. The offset is hexadecimal and counts from the slot.
 //!   After `=` it counts from the start of the save, wherever the values start.
 //!   Types are u8 to u32, i16 and i32, `b3` (one bit), `n3` (one bit, 0 = yes), `w17` and `v17` (the same
 //!   in a 32-bit number) and `u8:4:2` (two
 //!   bits from bit 4). A `+1` after the type is added to the stored number. `u16/6` is a count
 //!   kept as so many parts to one and shown in whole ones (six pellets to a shell). `i32/10` is an
-//!   amount kept in tenths. `t14` is a text of 14 bytes, shown only. Limits are `0..99`, `@name` for a list, or
+//!   amount kept in tenths. `f32` is a number with a fraction. `u16&2` is written two bytes further on as well. `t14` is a text of 14 bytes, shown only. Limits are `0..99`, `@name` for a list, or
 //!   `-` for a value that is only shown.
 
 use std::borrow::Cow;
@@ -22,6 +26,7 @@ use std::collections::HashMap;
 use super::bytes::{be32, le16, le32};
 use super::fields::{Builder, Checksum, Kind, Wrap};
 use super::mpk;
+use super::sums::bytes_sum;
 use crate::tree::TreeDoc;
 
 pub struct Layout {
@@ -68,6 +73,7 @@ impl Layout {
         let mut group: Option<(&str, usize, usize)> = None;
         let mut in_use: Vec<usize> = vec![];
         let mut any_group = false;
+        let mut run: Option<Run> = None;
         for line in self.text.lines().filter(|l| !l.is_empty()) {
             if let Some(l) = line.strip_prefix('@') {
                 let mut it = l.split('|');
@@ -87,6 +93,8 @@ impl Layout {
                 if any_group && group.is_some() {
                     b.info(&["Info", "Slots in use"], in_use.len());
                 }
+            } else if let Some(l) = line.strip_prefix('%') {
+                run = Run::read(l);
             } else {
                 let f: Vec<&str> = line.split('|').collect();
                 let place = f.get(1).copied().unwrap_or("");
@@ -98,11 +106,22 @@ impl Layout {
                 }
                 let base = if place.starts_with('=') { 0 } else { base };
                 let limits = f.get(3).copied().unwrap_or("");
-                match group {
-                    None => value(&mut b, None, path, spot(base, at)?, ty, limits, &lists)?,
-                    Some((name, stride, _)) => {
-                        for &i in &in_use {
-                            value(&mut b, Some(&format!("{name} {}", i + 1)), path, spot(base, i * stride + at)?, ty, limits, &lists)?;
+                let slots: Vec<(Option<String>, usize)> = match group {
+                    None => vec![(None, 0)],
+                    Some((name, stride, _)) => in_use.iter().map(|&i| (Some(format!("{name} {}", i + 1)), i * stride)).collect(),
+                };
+                for (slot, from) in slots {
+                    match &run {
+                        None => value(&mut b, slot.as_deref(), path, spot(base, from + at)?, ty, limits, &lists)?,
+                        Some(r) => {
+                            for (name, record) in r.records(d, spot(base, from)?) {
+                                let path = format!("{name}>{path}");
+                                value(&mut b, slot.as_deref(), &path, record + at, ty, limits, &lists)?;
+                                // A longer or shorter bag shows more or fewer empty places.
+                                if r.places > 0 && r.used == Some(at) {
+                                    b.moves(&slot.iter().flat_map(|s| s.split('>')).chain(path.split('>')).collect::<Vec<_>>());
+                                }
+                            }
                         }
                     }
                 }
@@ -113,6 +132,44 @@ impl Layout {
         }
         let doc = b.finish(self.kind, self.checksum.clone());
         Ok(if self.note.is_empty() { doc.with_note(crate::i18n::tx("Close the emulator first.")) } else { doc.with_note(self.note) })
+    }
+}
+
+/// Records of one shape, one after the other: heroes, or the places of a bag.
+struct Run<'a> {
+    group: &'a str,
+    at: usize,
+    stride: usize,
+    names: Vec<&'a str>,
+    /// How many numbered places there are, when they have no names.
+    places: usize,
+    /// Where a record in use isn't zero.
+    used: Option<usize>,
+}
+
+/// Empty places shown after the last one in use.
+const SPARE: usize = 5;
+
+impl<'a> Run<'a> {
+    fn read(line: &'a str) -> Option<Self> {
+        let f: Vec<&str> = line.split('|').collect();
+        let [group, at, stride, names, ..] = f[..] else { return None };
+        let places = names.parse().unwrap_or(0);
+        let names = if places == 0 { names.split(',').collect() } else { vec![] };
+        Some(Self { group, at: hex(Some(at))?, stride: hex(Some(stride))?, names, places, used: hex(f.get(4).copied()) })
+    }
+
+    /// The path of each record to show, and where it starts in `d`.
+    fn records(&self, d: &[u8], base: usize) -> Vec<(String, usize)> {
+        let at = |i: usize| base + self.at + i * self.stride;
+        let used = |i: usize| self.used.is_none_or(|u| d.get(at(i) + u..at(i) + u + 2).is_some_and(|x| x != [0, 0]));
+        if self.places > 0 {
+            let n = (0..self.places).rev().find(|&i| used(i)).map_or(0, |i| i + 1);
+            let n = (n + SPARE).min(self.places);
+            return (0..n).map(|i| (format!("{} {}", self.group, i + 1), at(i))).collect();
+        }
+        let named = self.names.iter().enumerate().filter(|(i, n)| **n != "-" && used(*i));
+        named.map(|(i, n)| (format!("{}>{n}", self.group), at(i))).collect()
     }
 }
 
@@ -162,6 +219,7 @@ fn value(b: &mut Builder, slot: Option<&str>, path: &str, at: usize, ty: &str, l
         b.field(&p, at, Kind::TenthsI32);
         return Ok(());
     }
+    let (ty, copy) = ty.split_once('&').map_or((ty, None), |(t, c)| (t, hex(Some(c))));
     let (ty, add) = ty.split_once('+').map_or((ty, 0), |(t, a)| (t, a.parse().unwrap_or(0)));
     let mut it = ty.split(':');
     let kind = match it.next() {
@@ -170,6 +228,7 @@ fn value(b: &mut Builder, slot: Option<&str>, path: &str, at: usize, ty: &str, l
         Some("u32") => Kind::U32,
         Some("i16") => Kind::I16,
         Some("i32") => Kind::I32,
+        Some("f32") => Kind::F32,
         _ => return Err(bad()),
     };
     if limits == "-" {
@@ -193,11 +252,10 @@ fn value(b: &mut Builder, slot: Option<&str>, path: &str, at: usize, ty: &str, l
         (None, 0) => b.ranged(&p, at, kind, lo, hi),
         (None, _) => b.bits(&p, at, kind, 0, 8 * kind.size() as u32, add, lo, hi),
     };
+    if let Some(c) = copy {
+        b.mirror(&p, at + c);
+    }
     Ok(())
-}
-
-fn sum8(d: &[u8]) -> u32 {
-    d.iter().fold(0, |a, &b| a.wrapping_add(u32::from(b)))
 }
 
 pub(super) fn always(_: &[u8]) -> bool {
@@ -228,7 +286,7 @@ fn krazy_fix(d: &mut Vec<u8>, touched: &[usize]) {
         let at = 0x3DC + i * KRAZY_SLOT;
         if touched.iter().any(|t| (at..at + KRAZY_SLOT).contains(t)) {
             d[at + 0x10C..at + 0x10E].fill(0);
-            let sum = sum8(&d[at..at + KRAZY_SLOT]) as u16 ^ 0xFFFF;
+            let sum = bytes_sum(&d[at..at + KRAZY_SLOT]) as u16 ^ 0xFFFF;
             d[at + 0x10C..at + 0x10E].copy_from_slice(&sum.to_le_bytes());
         }
     }
@@ -242,7 +300,7 @@ const MVC2_PS2: std::ops::Range<usize> = 0..0x750;
 
 fn mvc2_sum(d: &[u8]) -> u32 {
     let words = d.chunks(2).fold(0u32, |a, w| a + u32::from(u16::from_le_bytes([w[0], w[1]])));
-    words & 0xFFFF | sum8(d) << 16
+    words & 0xFFFF | bytes_sum(d) << 16
 }
 
 /// The Japanese game alone has the N and V points and the net rank. Its file calls itself a system
@@ -274,14 +332,14 @@ const TR2_SUM: usize = 0x64B;
 
 fn tr2_open(d: &[u8]) -> Option<Open<'_>> {
     // All bytes from 0x200, the checksum's own included, add up to zero.
-    let ok = d.len() == 0x2000 && d.starts_with(b"SC") && sum8(&d[0x200..0x1ED0]) as u8 == 0;
+    let ok = d.len() == 0x2000 && d.starts_with(b"SC") && bytes_sum(&d[0x200..0x1ED0]) as u8 == 0;
     let title = super::ps1::title(d).to_uppercase();
     (ok && d[0x640] <= 1 && d[0x240..0x243].iter().any(|&b| b != 0) && title.contains("TOMB RAIDER II") && !title.contains("III")).then(|| plain(d, 0, false))?
 }
 
 fn tr2_fix(d: &mut Vec<u8>) {
     d[TR2_SUM] = 0;
-    d[TR2_SUM] = (sum8(&d[0x200..0x1ED0]) as u8).wrapping_neg();
+    d[TR2_SUM] = (bytes_sum(&d[0x200..0x1ED0]) as u8).wrapping_neg();
 }
 
 /// Each level's block of 0x2C bytes starts here with Lara's Home; the number of the level being
@@ -333,7 +391,7 @@ fn is_rayman(code: &[u8; 4]) -> bool {
 /// The first bytes, the header, are added as signed numbers.
 fn rayman_sum(d: &[u8]) -> u32 {
     let head = d[4..0x20].iter().fold(0i32, |a, &b| a + i32::from(b as i8));
-    (head as u32).wrapping_add(sum8(&d[0x20..0xE0]))
+    (head as u32).wrapping_add(bytes_sum(&d[0x20..0xE0]))
 }
 
 fn rayman_used(s: &[u8]) -> bool {
@@ -402,7 +460,7 @@ fn sc2_take(d: &[u8]) -> Option<(usize, Vec<u8>)> {
 
 fn sc2_open(d: &[u8]) -> Option<Open<'_>> {
     let (at, data) = sc2_take(d)?;
-        // One byte near the start is missing in the American version, three in the Japanese one.
+    // One byte near the start is missing in the American version, three in the Japanese one.
     let version = if at != 0 { be32(&data, 0) } else { le32(&data, 0) };
     let (base, without): (isize, &[&str]) = match version {
         1 => (0, &[]),
@@ -452,7 +510,7 @@ fn bond_sum(d: &[u8]) -> u16 {
 fn bond_open(d: &[u8]) -> Option<Open<'_>> {
     let gci = d.starts_with(b"GW7") && d.get(4..6) == Some(b"69");
     let at = if gci { BOND_GCI } else { 0 };
-    let ok = d.get(at..at + BOND_LEN)?.starts_with(b"Version 1.") && (gci || d.len() < 0x4000);
+    let ok = d.get(at..at + BOND_LEN)?.starts_with(b"Version 1.") && d[at + 12..at + 16] == [0; 4] && (gci || d.len() < 0x4000);
     ok.then(|| plain(d, at as isize, gci))?
 }
 

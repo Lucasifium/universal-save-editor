@@ -1,0 +1,22 @@
+name = "Strike Force Heroes 2"
+tab = "Classes"
+accent = [110, 140, 80]
+kind = "AMF3 object"
+markers = ["/classSaves1/funds", "/classSaves1/gunInv", "/achOb"]
+subtitle = "The player file from the game. Money, experience and level of the first four classes. Close the game first."
+
+[[sections]]
+title = "Class 1"
+rows = [["Money", "/classSaves1/funds"], ["Experience", "/classSaves1/exp"], ["Level", "/classSaves1/level"]]
+
+[[sections]]
+title = "Class 2"
+rows = [["Money", "/classSaves2/funds"], ["Experience", "/classSaves2/exp"], ["Level", "/classSaves2/level"]]
+
+[[sections]]
+title = "Class 3"
+rows = [["Money", "/classSaves3/funds"], ["Experience", "/classSaves3/exp"], ["Level", "/classSaves3/level"]]
+
+[[sections]]
+title = "Class 4"
+rows = [["Money", "/classSaves4/funds"], ["Experience", "/classSaves4/exp"], ["Level", "/classSaves4/level"]]

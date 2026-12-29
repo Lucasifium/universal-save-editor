@@ -1,0 +1,407 @@
+Party>Money|15088|u32|0..999999999
+Characters>Shion>Level|10718|u8|1..99
+Characters>Shion>HP|10738|u16|0..9999
+Characters>Shion>Max HP|10704|u16|1..9999
+Characters>Shion>EP|1073a|u16|0..99
+Characters>Shion>Max EP|10706|u16|0..99
+Characters>Shion>Strength|10708|u16|0..999
+Characters>Shion>Vitality|1070a|u16|0..999
+Characters>Shion>Ether attack|1070c|u16|0..999
+Characters>Shion>Ether defense|1070e|u16|0..999
+Characters>Shion>Dexterity|10710|u8|0..99
+Characters>Shion>Evasion|10711|u8|0..99
+Characters>Shion>Agility|10712|u8|0..99
+Characters>Shion>Experience|136d4|u32|0..9999999
+Characters>Shion>Tech points|136e0|u32|0..9999
+Characters>Shion>Ether points|136e4|u32|0..9999
+Characters>Shion>Skill points|136e8|u32|0..9999
+Characters>KOS-MOS>Level|10598|u8|1..99
+Characters>KOS-MOS>HP|105b8|u16|0..9999
+Characters>KOS-MOS>Max HP|10584|u16|1..9999
+Characters>KOS-MOS>EP|105ba|u16|0..99
+Characters>KOS-MOS>Max EP|10586|u16|0..99
+Characters>KOS-MOS>Strength|10588|u16|0..999
+Characters>KOS-MOS>Vitality|1058a|u16|0..999
+Characters>KOS-MOS>Ether attack|1058c|u16|0..999
+Characters>KOS-MOS>Ether defense|1058e|u16|0..999
+Characters>KOS-MOS>Dexterity|10590|u8|0..99
+Characters>KOS-MOS>Evasion|10591|u8|0..99
+Characters>KOS-MOS>Agility|10592|u8|0..99
+Characters>KOS-MOS>Experience|1362c|u32|0..9999999
+Characters>KOS-MOS>Tech points|13638|u32|0..9999
+Characters>KOS-MOS>Ether points|1363c|u32|0..9999
+Characters>KOS-MOS>Skill points|13640|u32|0..9999
+Characters>chaos>Level|10418|u8|1..99
+Characters>chaos>HP|10438|u16|0..9999
+Characters>chaos>Max HP|10404|u16|1..9999
+Characters>chaos>EP|1043a|u16|0..99
+Characters>chaos>Max EP|10406|u16|0..99
+Characters>chaos>Strength|10408|u16|0..999
+Characters>chaos>Vitality|1040a|u16|0..999
+Characters>chaos>Ether attack|1040c|u16|0..999
+Characters>chaos>Ether defense|1040e|u16|0..999
+Characters>chaos>Dexterity|10410|u8|0..99
+Characters>chaos>Evasion|10411|u8|0..99
+Characters>chaos>Agility|10412|u8|0..99
+Characters>chaos>Experience|13584|u32|0..9999999
+Characters>chaos>Tech points|13590|u32|0..9999
+Characters>chaos>Ether points|13594|u32|0..9999
+Characters>chaos>Skill points|13598|u32|0..9999
+Characters>Jr.>Level|10d18|u8|1..99
+Characters>Jr.>HP|10d38|u16|0..9999
+Characters>Jr.>Max HP|10d04|u16|1..9999
+Characters>Jr.>EP|10d3a|u16|0..99
+Characters>Jr.>Max EP|10d06|u16|0..99
+Characters>Jr.>Strength|10d08|u16|0..999
+Characters>Jr.>Vitality|10d0a|u16|0..999
+Characters>Jr.>Ether attack|10d0c|u16|0..999
+Characters>Jr.>Ether defense|10d0e|u16|0..999
+Characters>Jr.>Dexterity|10d10|u8|0..99
+Characters>Jr.>Evasion|10d11|u8|0..99
+Characters>Jr.>Agility|10d12|u8|0..99
+Characters>Jr.>Experience|13974|u32|0..9999999
+Characters>Jr.>Tech points|13980|u32|0..9999
+Characters>Jr.>Ether points|13984|u32|0..9999
+Characters>Jr.>Skill points|13988|u32|0..9999
+Characters>MOMO>Level|10b98|u8|1..99
+Characters>MOMO>HP|10bb8|u16|0..9999
+Characters>MOMO>Max HP|10b84|u16|1..9999
+Characters>MOMO>EP|10bba|u16|0..99
+Characters>MOMO>Max EP|10b86|u16|0..99
+Characters>MOMO>Strength|10b88|u16|0..999
+Characters>MOMO>Vitality|10b8a|u16|0..999
+Characters>MOMO>Ether attack|10b8c|u16|0..999
+Characters>MOMO>Ether defense|10b8e|u16|0..999
+Characters>MOMO>Dexterity|10b90|u8|0..99
+Characters>MOMO>Evasion|10b91|u8|0..99
+Characters>MOMO>Agility|10b92|u8|0..99
+Characters>MOMO>Experience|138cc|u32|0..9999999
+Characters>MOMO>Tech points|138d8|u32|0..9999
+Characters>MOMO>Ether points|138dc|u32|0..9999
+Characters>MOMO>Skill points|138e0|u32|0..9999
+Characters>Ziggy>Level|10a18|u8|1..99
+Characters>Ziggy>HP|10a38|u16|0..9999
+Characters>Ziggy>Max HP|10a04|u16|1..9999
+Characters>Ziggy>EP|10a3a|u16|0..99
+Characters>Ziggy>Max EP|10a06|u16|0..99
+Characters>Ziggy>Strength|10a08|u16|0..999
+Characters>Ziggy>Vitality|10a0a|u16|0..999
+Characters>Ziggy>Ether attack|10a0c|u16|0..999
+Characters>Ziggy>Ether defense|10a0e|u16|0..999
+Characters>Ziggy>Dexterity|10a10|u8|0..99
+Characters>Ziggy>Evasion|10a11|u8|0..99
+Characters>Ziggy>Agility|10a12|u8|0..99
+Characters>Ziggy>Experience|13824|u32|0..9999999
+Characters>Ziggy>Tech points|13830|u32|0..9999
+Characters>Ziggy>Ether points|13834|u32|0..9999
+Characters>Ziggy>Skill points|13838|u32|0..9999
+Items>Med Kit|14684|u16|0..99
+Items>Med Kit S|14686|u16|0..99
+Items>Med Kit DX|14688|u16|0..99
+Items>Med Kit MAX|1468a|u16|0..99
+Items>Ether Pack|1468c|u16|0..99
+Items>Ether Pack S|1468e|u16|0..99
+Items>Ether Pack DX|14690|u16|0..99
+Items>Ether Pack MAX|14692|u16|0..99
+Items>Rejuvenator|14694|u16|0..99
+Items>Revive|14696|u16|0..99
+Items>Revive DX|14698|u16|0..99
+Items>Cure-All|1469a|u16|0..99
+Items>Antidote|1469c|u16|0..99
+Items>Neuro Stim|1469e|u16|0..99
+Items>Booster Pack|146a0|u16|0..99
+Items>Escape Pack|146a2|u16|0..99
+Items>Stim|146a4|u16|0..99
+Items>Stim DX|146a6|u16|0..99
+Items>Hemlock|146a8|u16|0..99
+Items>Speed Stim|146aa|u16|0..99
+Items>Speed Stim SX|146ac|u16|0..99
+Items>Defense Shield|146ae|u16|0..99
+Items>Speed Stim DX|146b0|u16|0..99
+Items>Veil|146b2|u16|0..99
+Items>Anti-Veil|146b4|u16|0..99
+Items>Bio Sphere|146ca|u16|0..99
+Items>Frame Repair A|146cc|u16|0..99
+Items>Frame Repair Z|146ce|u16|0..99
+Items>Scrap Iron|146d0|u16|0..99
+Items>JUnked Circuit A|146d2|u16|0..99
+Items>Skill Upgrade|146d4|u16|0..99
+Items>Tech Upgrade A|146d6|u16|0..99
+Items>Tech Upgrade S|146d8|u16|0..99
+Items>Tech Upgrade Z|146da|u16|0..99
+Items>Ether Upgrade A|146dc|u16|0..99
+Items>Ether Upgrade S|146de|u16|0..99
+Items>Ether Upgrade Z|146e0|u16|0..99
+Items>Skill Upgrade A|146e2|u16|0..99
+Items>Skill Upgrade S|146e4|u16|0..99
+Items>Skill Upgrade Z|146e6|u16|0..99
+Items>Unicorn Horn|146ea|u16|0..99
+Items>Kobold Blade|146ec|u16|0..99
+Items>Precious Stone|146ee|u16|0..99
+Items>Junked Circuit B|146f0|u16|0..99
+Items>Garnet|146f4|u16|0..99
+Items>Sapphire|146f6|u16|0..99
+Items>Ruby|146f8|u16|0..99
+Items>Emerald|146fa|u16|0..99
+Items>Diamond|146fc|u16|0..99
+Weapons>Space Gloves|14884|u16|0..99
+Weapons>Navy Gloves|14886|u16|0..99
+Weapons>Rider Gloves|14888|u16|0..99
+Weapons>Work Gloves|1488a|u16|0..99
+Weapons>Holey Golves|1488e|u16|0..99
+Weapons>F-GShot|148a6|u16|0..99
+Weapons>F-MShot|148a8|u16|0..99
+Weapons>F-BShot|148aa|u16|0..99
+Weapons>F-RShot|148ac|u16|0..99
+Weapons>F-Scythe|148ae|u16|0..99
+Weapons>Battle Rod|148b2|u16|0..99
+Weapons>Metal Rod|148b4|u16|0..99
+Weapons>Platinum Rod|148b6|u16|0..99
+Weapons>Mithril Rod|148b8|u16|0..99
+Weapons>W Hammer Rod|148ba|u16|0..99
+Weapons>Saint Rod|148bc|u16|0..99
+Weapons>Dragon Rod|148c0|u16|0..99
+Weapons>Penguin Rod|148c2|u16|0..99
+Weapons>BMP55SX|148d6|u16|0..99
+Weapons>MSP89SX|148d8|u16|0..99
+Weapons>Rook505|148de|u16|0..99
+Weapons>Makarov|148e0|u16|0..99
+Weapons>Saifar45|148e2|u16|0..99
+Weapons>Cross|148e4|u16|0..99
+Weapons>Blood9|148e6|u16|0..99
+Weapons>M.W.S.|1490c|u16|0..99
+Ammo>BXS001V|14a84|u16|0..99
+Ammo>BXS002V|14a86|u16|0..99
+Ammo>BXS003V|14a88|u16|0..99
+Ammo>BXS004V|14a8a|u16|0..99
+Ammo>BXS005V|14a8c|u16|0..99
+Ammo>BXS006V|14a8e|u16|0..99
+Ammo>BXS007V|14a90|u16|0..99
+Ammo>BXS008V|14a92|u16|0..99
+Ammo>BXS009V|14a94|u16|0..99
+Ammo>BXS000V|14a96|u16|0..99
+Ammo>BXS011V|14a98|u16|0..99
+Ammo>BXS012V|14a9a|u16|0..99
+Ammo>BXS013V|14a9c|u16|0..99
+Ammo>BXS014V|14a9e|u16|0..99
+Ammo>BXS015V|14aa0|u16|0..99
+Ammo>KSG10V|14aa2|u16|0..99
+Ammo>KMS30V|14aa4|u16|0..99
+Ammo>KGS12V|14aa6|u16|0..99
+Ammo>KMS32V|14aa8|u16|0..99
+Ammo>KRS50V|14aaa|u16|0..99
+Ammo>KGS14V|14aac|u16|0..99
+Ammo>KMS34V|14aae|u16|0..99
+Ammo>KRS52V|14ab0|u16|0..99
+Ammo>KMS36V|14ab2|u16|0..99
+Ammo>KGS16V|14ab4|u16|0..99
+Ammo>KMS38V|14ab6|u16|0..99
+Ammo>KRS54V|14ab8|u16|0..99
+Ammo>MSS500|14ac0|u16|0..99
+Ammo>MSS520|14ac2|u16|0..99
+Ammo>MSS540|14ac4|u16|0..99
+Ammo>MSS560|14ac6|u16|0..99
+Ammo>MSS580|14ac8|u16|0..99
+Ammo>RK200|14ade|u16|0..99
+Ammo>MAKAROV Bullets|14ae0|u16|0..99
+Ammo>RK280|14ae2|u16|0..99
+Ammo>SR500|14ae6|u16|0..99
+Ammo>CS700|14aea|u16|0..99
+Ammo>BD900|14aec|u16|0..99
+Ammo>CS700SLW|14aee|u16|0..99
+Ammo>CS700PWD|14af0|u16|0..99
+Ammo>CS700DFD|14af2|u16|0..99
+Ammo>CS700UVL|14af4|u16|0..99
+Accessories>Uniform|14c84|u16|0..99
+Accessories>Metal Wear|14c86|u16|0..99
+Accessories>Fiber Suit|14c88|u16|0..99
+Accessories>Stylish Armor|14c8a|u16|0..99
+Accessories>Battle Gear|14c8c|u16|0..99
+Accessories>Neo Armor Alpha|14c8e|u16|0..99
+Accessories>Neo Armor Beta|14c90|u16|0..99
+Accessories>Ruby Suit|14c92|u16|0..99
+Accessories>Techtron Clothes|14c94|u16|0..99
+Accessories>D Unit V1|14c96|u16|0..99
+Accessories>D Unit V2|14c98|u16|0..99
+Accessories>D Unit V3|14c9a|u16|0..99
+Accessories>D Unit V4|14c9c|u16|0..99
+Accessories>D Unit V5|14c9e|u16|0..99
+Accessories>D Unit V6|14ca0|u16|0..99
+Accessories>Survival Wear|14ca4|u16|0..99
+Accessories>VOLG10|14caa|u16|0..99
+Accessories>VOLG20|14cac|u16|0..99
+Accessories>VOLG30|14cae|u16|0..99
+Accessories>VOLG40|14cb0|u16|0..99
+Accessories>VOLG50|14cb2|u16|0..99
+Accessories>Shield Armor|14cc2|u16|0..99
+Accessories>Craft Apron|14cc4|u16|0..99
+Accessories>Coat-Fire|14cc6|u16|0..99
+Accessories>Coat-Lightning|14cc8|u16|0..99
+Accessories>Coat-Ice|14cca|u16|0..99
+Accessories>Coat-Beam|14ccc|u16|0..99
+Accessories>Coat-Sword|14cce|u16|0..99
+Accessories>Soul|14cd0|u16|0..99
+Accessories>Spirit|14cd2|u16|0..99
+Accessories>Swimsuit|14cdc|u16|0..99
+Accessories>Metal Helmet|14cde|u16|0..99
+Accessories>Cowboy Hat|14ce0|u16|0..99
+Accessories>Space Helmet|14ce2|u16|0..99
+Accessories>Ruby Helmet|14ce8|u16|0..99
+Accessories>Techtron Helmet|14cea|u16|0..99
+Accessories>Nightwalker|14cf2|u16|0..99
+Accessories>Magical Hat|14cf4|u16|0..99
+Accessories>Star Hat|14cf8|u16|0..99
+Accessories>Protector|14d04|u16|0..99
+Accessories>Trauma Plate|14d0c|u16|0..99
+Accessories>Venom Block|14d0e|u16|0..99
+Accessories>Wooden Idol|14d12|u16|0..99
+Accessories>Rune Crystal|14d14|u16|0..99
+Accessories>Sniper Goggles|14d16|u16|0..99
+Accessories>Hyper Shoes|14d18|u16|0..99
+Accessories>Power Brace|14d1a|u16|0..99
+Accessories>Guard Pendant|14d1c|u16|0..99
+Accessories>Spirit Pendant|14d1e|u16|0..99
+Accessories>Jade Mask|14d20|u16|0..99
+Accessories>Clock Shield|14d22|u16|0..99
+Accessories>Snake Hunter|14d24|u16|0..99
+Accessories>Defibrillator Vest|14d26|u16|0..99
+Accessories>Soldier's Honor|14d28|u16|0..99
+Accessories>Chakra Shield|14d2a|u16|0..99
+Accessories>Red Ring|14d2c|u16|0..99
+Accessories>Green Ring|14d2e|u16|0..99
+Accessories>Blue Ring|14d30|u16|0..99
+Accessories>Kobold Ring|14d32|u16|0..99
+Accessories>Purple Ring|14d34|u16|0..99
+Accessories>Orange Ring|14d36|u16|0..99
+Accessories>White Ring|14d38|u16|0..99
+Accessories>Hunter Gobble|14d3a|u16|0..99
+Accessories>Samurai Heart|14d3c|u16|0..99
+Accessories>Cross|14d3e|u16|0..99
+Accessories>Yamato Belt|14d40|u16|0..99
+Accessories>Silver Crown|14d42|u16|0..99
+Accessories>Thief Ring|14d44|u16|0..99
+Accessories>Cat Burglar Gloves|14d46|u16|0..99
+Accessories>Commander's Crest|14d48|u16|0..99
+Accessories>Golden Dice|14d4a|u16|0..99
+Accessories>Speed Shoes|14d4c|u16|0..99
+Accessories>Double Buster|14d4e|u16|0..99
+Accessories>Battle Mask|14d50|u16|0..99
+Accessories>Angel Ring|14d52|u16|0..99
+Accessories>Gemini Clock|14d54|u16|0..99
+Accessories>Life Stone|14d56|u16|0..99
+Accessories>Master's Pendant|14d58|u16|0..99
+Accessories>Bravesoul|14d5c|u16|0..99
+Accessories>Blue Topaz|14d5e|u16|0..99
+Accessories>Red Topaz|14d60|u16|0..99
+Accessories>Red Ring S|14d62|u16|0..99
+Accessories>Green Ring S|14d64|u16|0..99
+Accessories>Blue Ring S|14d66|u16|0..99
+Accessories>Cobalt Ring S|14d68|u16|0..99
+Accessories>Purple Ring S|14d6a|u16|0..99
+Accessories>Orange Ring S|14d6c|u16|0..99
+Accessories>Scope|14d6e|u16|0..99
+Accessories>Blade Soul|14d70|u16|0..99
+Accessories>Field Ring|14d72|u16|0..99
+Accessories>Revenge Power|14d74|u16|0..99
+Accessories>Boost Pack|14d76|u16|0..99
+A.G.W.S. weapons>Hand|1490e|u16|0..99
+A.G.W.S. weapons>AXE11AG|14910|u16|0..99
+A.G.W.S. weapons>SWD21AG|14912|u16|0..99
+A.G.W.S. weapons>SWD34VX|14914|u16|0..99
+A.G.W.S. weapons>DLCO2AG4|14916|u16|0..99
+A.G.W.S. weapons>HG45VX|14918|u16|0..99
+A.G.W.S. weapons>HG75VX|1491a|u16|0..99
+A.G.W.S. weapons>HMR55AG|1491c|u16|0..99
+A.G.W.S. weapons>VCT02AG4|1491e|u16|0..99
+A.G.W.S. weapons>HMR-AG5|14920|u16|0..99
+A.G.W.S. weapons>SMG99AG|14922|u16|0..99
+A.G.W.S. weapons>SMG32VX|14924|u16|0..99
+A.G.W.S. weapons>LG10AG|14926|u16|0..99
+A.G.W.S. weapons>LG24VX|14928|u16|0..99
+A.G.W.S. weapons>LG100VX|1492a|u16|0..99
+A.G.W.S. weapons>BA15VX|1492c|u16|0..99
+A.G.W.S. weapons>BSW13AG|1492e|u16|0..99
+A.G.W.S. weapons>LM11VX|14930|u16|0..99
+A.G.W.S. weapons>PB55AG|14932|u16|0..99
+A.G.W.S. weapons>FLM64AG|14934|u16|0..99
+A.G.W.S. weapons>GRD20AG|14936|u16|0..99
+A.G.W.S. weapons>GLG76AG|14938|u16|0..99
+A.G.W.S. weapons>HGG-AG5|1493a|u16|0..99
+A.G.W.S. weapons>HMP33AG|1493c|u16|0..99
+A.G.W.S. weapons>HMP-AG5|1493e|u16|0..99
+A.G.W.S. weapons>BL24AG|14940|u16|0..99
+A.G.W.S. weapons>CB85VX|14942|u16|0..99
+A.G.W.S. weapons>AIRC-AG2|14944|u16|0..99
+A.G.W.S. weapons>BMP45VX|14946|u16|0..99
+A.G.W.S. weapons>LC-AG5|14948|u16|0..99
+A.G.W.S. weapons>BMP-AG5|1494a|u16|0..99
+A.G.W.S. weapons>SHB67AG|1494c|u16|0..99
+A.G.W.S. weapons>SHD02AG|1494e|u16|0..99
+A.G.W.S. weapons>SHD12VX|14950|u16|0..99
+A.G.W.S. weapons>BBC-AG5|14952|u16|0..99
+A.G.W.S. weapons>AIRD-AG2|14954|u16|0..99
+A.G.W.S. weapons>ECM1-VX|14956|u16|0..99
+A.G.W.S. weapons>ECM2-VX|14958|u16|0..99
+A.G.W.S. weapons>SMP53AG|1495a|u16|0..99
+A.G.W.S. weapons>ER-VX|1495c|u16|0..99
+A.G.W.S. weapons>LW-VX2|1495e|u16|0..99
+A.G.W.S. weapons>DEF-VX|14960|u16|0..99
+A.G.W.S. weapons>GLG76AG (2)|14962|u16|0..99
+A.G.W.S. weapons>HGG-AG5 (2)|14964|u16|0..99
+A.G.W.S. weapons>HMP-AG5 (2)|14966|u16|0..99
+A.G.W.S. ammo>HG45B1|14b0c|u16|0..99
+A.G.W.S. ammo>LG10B1|14b16|u16|0..99
+A.G.W.S. ammo>SMG99B1|14b20|u16|0..99
+A.G.W.S. ammo>GRD20B1|14b2a|u16|0..99
+A.G.W.S. ammo>HMP33B1|14b34|u16|0..99
+A.G.W.S. ammo>LG100B1|14b3e|u16|0..99
+A.G.W.S. ammo>CB85B1|14b48|u16|0..99
+A.G.W.S. ammo>CB85B2|14b4a|u16|0..99
+A.G.W.S. ammo>CB85B3|14b4c|u16|0..99
+A.G.W.S. ammo>CB85B4|14b4e|u16|0..99
+A.G.W.S. ammo>CB85B5|14b50|u16|0..99
+A.G.W.S. ammo>ECM1B1|14b52|u16|0..99
+A.G.W.S. ammo>ECM1B2|14b54|u16|0..99
+A.G.W.S. ammo>ECM1B3|14b56|u16|0..99
+A.G.W.S. ammo>ECM1B4|14b58|u16|0..99
+A.G.W.S. ammo>ECM1B5|14b5a|u16|0..99
+A.G.W.S. ammo>HG75B1|14b66|u16|0..99
+A.G.W.S. ammo>GLG76B1|14b70|u16|0..99
+A.G.W.S. ammo>AXE11B1|14b7a|u16|0..99
+A.G.W.S. ammo>SMP53B1|14b84|u16|0..99
+A.G.W.S. ammo>SMG32B1|14b8e|u16|0..99
+A.G.W.S. ammo>ECM2B1|14b98|u16|0..99
+A.G.W.S. ammo>ECM2B2|14b9a|u16|0..99
+A.G.W.S. ammo>ECM2B3|14b9c|u16|0..99
+A.G.W.S. ammo>ECM2B4|14b9e|u16|0..99
+A.G.W.S. ammo>ECM2B5|14ba0|u16|0..99
+A.G.W.S. ammo>BMPB1|14bac|u16|0..99
+A.G.W.S. ammo>HMPB1|14bb6|u16|0..99
+A.G.W.S. ammo>HGGB1|14bc0|u16|0..99
+A.G.W.S. ammo>LCB1|14bca|u16|0..99
+A.G.W.S. accessories>Fast Circuit 25|14d84|u16|0..99
+A.G.W.S. accessories>Fast Circuit 50|14d86|u16|0..99
+A.G.W.S. accessories>B-MAX Circuit|14d88|u16|0..99
+A.G.W.S. accessories>Armor Protect Unit|14d8a|u16|0..99
+A.G.W.S. accessories>Scope Shield|14d8c|u16|0..99
+A.G.W.S. accessories>Power Shield|14d8e|u16|0..99
+A.G.W.S. accessories>Engine Shield|14d90|u16|0..99
+A.G.W.S. accessories>Gear Shield|14d92|u16|0..99
+A.G.W.S. accessories>E Circuit Shield|14d94|u16|0..99
+A.G.W.S. accessories>M Chip Guard|14d96|u16|0..99
+A.G.W.S. accessories>AP Shield|14d98|u16|0..99
+A.G.W.S. accessories>W Circuit Shield|14d9a|u16|0..99
+A.G.W.S. accessories>Cockpit Guard|14d9c|u16|0..99
+A.G.W.S. accessories>Tuned Circuit|14d9e|u16|0..99
+A.G.W.S. accessories>Guard Cleaner|14da0|u16|0..99
+A.G.W.S. accessories>Guard Recovery|14da2|u16|0..99
+A.G.W.S. accessories>Auxiliary Armor A|14da4|u16|0..99
+A.G.W.S. accessories>Auxiliary Armor B|14da6|u16|0..99
+A.G.W.S. accessories>Auxiliary Armor C|14da8|u16|0..99
+A.G.W.S. accessories>EF Circuit A|14db8|u16|0..99
+A.G.W.S. accessories>EF Circuit B|14dba|u16|0..99
+A.G.W.S. accessories>EF Circuit C|14dbc|u16|0..99
+A.G.W.S. accessories>Anti-Fire Armor|14dcc|u16|0..99
+A.G.W.S. accessories>Anti-Ice Armor|14dce|u16|0..99
+A.G.W.S. accessories>Anti-Lightning Armor|14dd0|u16|0..99
+A.G.W.S. accessories>Anti-Beam Armor|14dd2|u16|0..99

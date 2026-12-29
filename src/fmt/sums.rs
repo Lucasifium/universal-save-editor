@@ -27,9 +27,9 @@ pub(crate) fn adler32(d: &[u8]) -> u32 {
     b << 16 | a
 }
 
-/// CRC-16 with the polynomial 0x1021, highest bit first, starting at 0xFFFF.
-pub(crate) fn crc16_ccitt(d: &[u8]) -> u16 {
-    d.iter().fold(0xFFFF, |c, &b| (0..8).fold(c ^ u16::from(b) << 8, |c, _| if c & 0x8000 != 0 { c << 1 ^ 0x1021 } else { c << 1 }))
+/// CRC-16 with the polynomial 0x1021, highest bit first, from `start`.
+pub(crate) fn crc16_ccitt(start: u16, d: &[u8]) -> u16 {
+    d.iter().fold(start, |c, &b| (0..8).fold(c ^ u16::from(b) << 8, |c, _| if c & 0x8000 != 0 { c << 1 ^ 0x1021 } else { c << 1 }))
 }
 
 /// CRC-16 with the polynomial 0x8005, lowest bit first, from `start`.
@@ -51,6 +51,11 @@ const fn lsb_table(poly: u32) -> [u32; 256] {
         i += 1;
     }
     t
+}
+
+/// All bytes added up.
+pub(crate) fn bytes_sum(d: &[u8]) -> u32 {
+    d.iter().fold(0, |a, b| a.wrapping_add(u32::from(*b)))
 }
 
 /// CRC-32/BZIP2 (MSB-first, polynomial 0x04C11DB7), as XCOM uses.
@@ -93,7 +98,7 @@ mod tests {
         let d = b"123456789";
         assert_eq!((super::crc32(d), super::crc32c(d)), (0xCBF4_3926, 0xE306_9283));
         assert_eq!((super::crc32_bzip2(d), super::crc32_msb(!0, d)), (0xFC89_1918, 0x0376_E6E7));
-        assert_eq!((super::adler32(d), super::crc16_ccitt(d), super::crc16_arc(0, d)), (0x091E_01DE, 0x29B1, 0xBB3D));
+        assert_eq!((super::adler32(d), super::crc16_ccitt(0xFFFF, d), super::crc16_arc(0, d)), (0x091E_01DE, 0x29B1, 0xBB3D));
     }
 
     #[test]

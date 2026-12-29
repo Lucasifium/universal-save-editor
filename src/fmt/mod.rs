@@ -23,6 +23,7 @@ pub mod carnivores2;
 pub mod command_conquer;
 pub mod crash_nsane;
 pub mod deadpool;
+pub mod dos_games;
 pub mod ducktales;
 pub mod duke_forever;
 pub mod dune2;
@@ -34,6 +35,7 @@ pub mod ghost_master;
 pub mod gta2;
 pub mod call_of_duty;
 pub mod halo1;
+pub mod iceman;
 pub mod lost_crown;
 pub mod kaze;
 pub mod lost_planet3;
@@ -463,13 +465,16 @@ pub mod endling;
 pub mod prodeus;
 pub mod khcom;
 pub mod fe7;
+pub mod mmbn;
+pub mod tactics_ogre_ps1;
+pub mod gt3;
 pub mod fe9;
 pub mod advancewars;
 pub mod cartsave;
 pub mod castlevania;
 pub mod charlie_murder;
 pub mod classic_pc;
-pub mod dos_games;
+pub mod disc_games;
 pub mod dune1;
 pub mod fate;
 pub mod iwd2;
@@ -864,7 +869,6 @@ pub mod paris_1313;
 pub mod phantasmagoria;
 pub mod phantasmagoria2;
 pub mod sierra_agi;
-pub mod iceman;
 pub mod sierra_sci0;
 pub mod yuppie;
 pub mod re6;
@@ -1022,6 +1026,8 @@ pub mod true_crime;
 pub mod qfg1;
 pub mod quake;
 pub mod quake2;
+pub mod quake_pak;
+pub mod stickmin;
 pub mod raven;
 pub mod rtcw;
 pub mod sof2;
@@ -1497,8 +1503,23 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
-    if let Some(l) = layouts::LAYOUTS.iter().chain(classic_pc::LAYOUTS).chain(dos_games::LAYOUTS).find(|l| l.looks(d)) {
+    if let Some(l) = layouts::LAYOUTS.iter().chain(classic_pc::LAYOUTS).chain(dos_games::LAYOUTS).chain(disc_games::LAYOUTS).find(|l| l.looks(d)) {
         if let Ok(t) = l.parse(d) {
+            return Some(t);
+        }
+    }
+    if mmbn::looks(d) {
+        if let Ok(t) = mmbn::parse(d) {
+            return Some(t);
+        }
+    }
+    if tactics_ogre_ps1::looks(d) {
+        if let Ok(t) = tactics_ogre_ps1::parse(d) {
+            return Some(t);
+        }
+    }
+    if gt3::looks(d) {
+        if let Ok(t) = gt3::parse(d) {
             return Some(t);
         }
     }

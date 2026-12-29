@@ -69,7 +69,7 @@ fn finish(out: &mut Vec<u8>, p: &[usize]) -> Result<Vec<u8>, String> {
             // This block holds the signature, and its checksum is the one from before signing.
             continue;
         }
-        let sum = if p[0] == 6 { crc16_ccitt(&out[b[0]..b[0] + b[1]]) } else { crc16_usb(&out[b[0]..b[0] + b[1]]) };
+        let sum = if p[0] == 6 { crc16_ccitt(0xFFFF, &out[b[0]..b[0] + b[1]]) } else { crc16_usb(&out[b[0]..b[0] + b[1]]) };
         let at = meta + 0x14 + id * 8 + 6;
         out[at..at + 2].copy_from_slice(&sum.to_le_bytes());
     }

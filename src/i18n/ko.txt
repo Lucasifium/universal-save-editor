@@ -70357,6 +70357,93 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 {0}: bonuses
 = {0}: 보너스
 
+GarbageCurrency_i.sav from the game's saves folder. The garbage money you have. Close the game first.
+= 게임의 saves 폴더에 있는 GarbageCurrency_i.sav. 보유한 쓰레기 화폐입니다. 먼저 게임을 종료하세요.
+
+save.json from the game's save folder. Each hero's level, experience, gold, skill points and dungeon points. Close the game first.
+= 게임의 저장 폴더에 있는 save.json. 영웅별 레벨, 경험치, 골드, 스킬 포인트, 던전 포인트입니다. 먼저 게임을 종료하세요.
+
+Dungeon points
+= 던전 포인트
+
+Courier
+= 배달원
+
+RELEASE10_mainsavedata.json from the game's save folder. Money, energy, the day, the cow's happiness and the items you carry. Close the game first.
+= 게임의 저장 폴더에 있는 RELEASE10_mainsavedata.json. 돈, 에너지, 날짜, 소의 행복도, 소지품입니다. 먼저 게임을 종료하세요.
+
+Cow happiness
+= 소의 행복도
+
+Cow happiness level
+= 소의 행복 레벨
+
+shop-1.json and up from the game's StoreCareers folder. Cash (kept in cents), the shop's score and the day. Close the game first.
+= 게임의 StoreCareers 폴더에 있는 shop-1.json 등. 현금(센트 단위), 가게 점수, 날짜입니다. 먼저 게임을 종료하세요.
+
+Cash (cents)
+= 현금(센트)
+
+World0.sav from the game's SaveGames folder. Level, experience, health, ink points, everything you carry and the weapon levels. Close the game first.
+= 게임의 SaveGames 폴더에 있는 World0.sav. 레벨, 경험치, 체력, 잉크 포인트, 모든 소지품, 무기 레벨입니다. 먼저 게임을 종료하세요.
+
+Ink points
+= 잉크 포인트
+
+Slot0.sav from the game's SaveGames folder. Gold, hearts and the shop level. Close the game first.
+= 게임의 SaveGames 폴더에 있는 Slot0.sav. 골드, 하트, 가게 레벨입니다. 먼저 게임을 종료하세요.
+
+Shop level
+= 가게 레벨
+
+The player file from the game. Money, experience and level of the first four classes. Close the game first.
+= 게임의 플레이어 파일. 처음 네 클래스의 돈, 경험치, 레벨입니다. 먼저 게임을 종료하세요.
+
+Class 1
+= 클래스 1
+
+Class 2
+= 클래스 2
+
+Class 3
+= 클래스 3
+
+Class 4
+= 클래스 4
+
+SMB1.sav, SMBLL.sav, SMBS.sav or SMBANN.sav from the saves folder. The world and level you continue from, lives, coins and score. Close the game first.
+= saves 폴더의 SMB1.sav, SMBLL.sav, SMBS.sav 또는 SMBANN.sav. 이어서 시작할 월드와 레벨, 목숨, 코인, 점수입니다. 먼저 게임을 종료하세요.
+
+Savegame00.sav and up from %LOCALAPPDATA%\\TombRaiderDOX\\Saved\\SaveGames. Health, medipacks, flares and shotgun shells. Close the game first.
+= %LOCALAPPDATA%\\TombRaiderDOX\\Saved\\SaveGames에 있는 Savegame00.sav 등. 체력, 구급상자, 조명탄, 산탄입니다. 먼저 게임을 종료하세요.
+
+Game screen: garbage money
+= 게임 화면: 쓰레기 화폐
+
+Game screen: each hero's level, experience, gold, skill points and dungeon points
+= 게임 화면: 영웅별 레벨, 경험치, 골드, 스킬 포인트, 던전 포인트
+
+Game screen: money, energy, the day, the cow's happiness and the items you carry
+= 게임 화면: 돈, 에너지, 날짜, 소의 행복도, 소지품
+
+Game screen: the shop's cash, score and day
+= 게임 화면: 가게의 현금, 점수, 날짜
+
+Game screen: level, experience, health, ink points, items and weapon levels
+= 게임 화면: 레벨, 경험치, 체력, 잉크 포인트, 아이템, 무기 레벨
+
+Game screen: gold, hearts and the shop level
+= 게임 화면: 골드, 하트, 가게 레벨
+
+Game screen: money, experience and level of the first four classes
+= 게임 화면: 처음 네 클래스의 돈, 경험치, 레벨
+
+Game screen: the world and level you continue from, lives, coins and score
+= 게임 화면: 이어서 시작할 월드와 레벨, 목숨, 코인, 점수
+
+Game screen: health, medipacks, flares and shotgun shells
+= 게임 화면: 체력, 구급상자, 조명탄, 산탄
+
 AC60000.sl2 from %APPDATA%\\ArmoredCore6\\<SteamID>. COAM, loghunt points and the best rank of each replay mission. Close the game first and let Steam Cloud finish.
 = %APPDATA%\ArmoredCore6\<SteamID>의 AC60000.sl2. COAM, 로그헌트 포인트, 리플레이 미션별 최고 랭크. 먼저 게임을 종료하고 Steam 클라우드 동기화가 끝날 때까지 기다리세요.
 
@@ -75648,6 +75735,588 @@ Game screen: which of the eight levels are unlocked
 Game screen: levels open and finished
 = 게임 화면: 열린 레벨과 완료한 레벨
 
+crocsworld (title id 010025200FC54000). How many levels are finished in each half, which opens the ones after them. Close the game first.
+= crocsworld (타이틀 ID 010025200FC54000). 각 절반에서 클리어한 레벨 수이며, 이에 따라 다음 레벨이 열립니다. 먼저 게임을 종료하세요.
+
+Levels finished, first set
+= 클리어한 레벨 (전반)
+
+Levels finished, second set
+= 클리어한 레벨 (후반)
+
+savedata.sav (title id 0100161011458000). Dragon coins, keys, ropes and potions. Close the game first.
+= savedata.sav (타이틀 ID 0100161011458000). 드래곤 코인, 열쇠, 밧줄, 물약. 먼저 게임을 종료하세요.
+
+Dragon coins
+= 드래곤 코인
+
+Silver keys
+= 은 열쇠
+
+Master keys
+= 마스터 키
+
+Rare keys
+= 희귀 열쇠
+
+Magic ropes
+= 마법 밧줄
+
+GNFSaveData (title id 010098000D646000). Online ratings and each adventure world’s cleared stages. Close the game first.
+= GNFSaveData (타이틀 ID 010098000D646000). 온라인 레이팅과 모험 월드별 클리어한 스테이지. 먼저 게임을 종료하세요.
+
+Solo rating
+= 솔로 레이팅
+
+Pair rating
+= 페어 레이팅
+
+Adventure worlds
+= 모험 월드
+
+Stages cleared
+= 클리어한 스테이지
+
+stats.dat (title id 010010200D09A000). Lifetime totals, which count toward the unlocks. Close the game first.
+= stats.dat (타이틀 ID 010010200D09A000). 누적 기록이며 해금 조건에 반영됩니다. 먼저 게임을 종료하세요.
+
+Heads knocked off
+= 날려 버린 머리
+
+Projectiles deflected
+= 튕겨낸 투사체
+
+Projectiles dodged
+= 피한 투사체
+
+save<N>.ini (title id 010068700C70A000). Health and spirit. Close the game first.
+= save<N>.ini (타이틀 ID 010068700C70A000). 체력과 정신력. 먼저 게임을 종료하세요.
+
+SAVEDATA_CLIMAX_FIGHTERS (title id 0100BDC00A664000). Each rider’s growth points and levels. Close the game first.
+= SAVEDATA_CLIMAX_FIGHTERS (타이틀 ID 0100BDC00A664000). 각 라이더의 육성 포인트와 레벨. 먼저 게임을 종료하세요.
+
+Defence level
+= 방어 레벨
+
+Rider {0}
+= 라이더 {0}
+
+__PlayerPrefsPayload.json from the Save folder (title id 01003B4014204000). The matter you have to spend. Close the game first.
+= Save 폴더의 __PlayerPrefsPayload.json (타이틀 ID 01003B4014204000). 사용할 수 있는 물질. 먼저 게임을 종료하세요.
+
+Matter
+= 물질
+
+global.save (title id 0100ED100BA3A000). Coins collected and the race totals that unlock parts. Close the game first.
+= global.save (타이틀 ID 0100ED100BA3A000). 모은 코인과 부품을 해금하는 레이스 누적 기록. 먼저 게임을 종료하세요.
+
+Courses built
+= 만든 코스
+
+Boost mushrooms used
+= 사용한 대시 버섯
+
+Red shell hits
+= 빨간 등껍질 명중
+
+PlayerSettingsSave (title id 0100EBE00D5B0000). Score and the stars of every championship race. Close the game first.
+= PlayerSettingsSave (타이틀 ID 0100EBE00D5B0000). 점수와 챔피언십 레이스별 별. 먼저 게임을 종료하세요.
+
+Race 1 stars
+= 레이스 1 별
+
+Race 2 stars
+= 레이스 2 별
+
+Race 3 stars
+= 레이스 3 별
+
+MorphiesLaw (title id 01005DA003E6E000). Coins, experience and player level. Close the game first.
+= MorphiesLaw (타이틀 ID 01005DA003E6E000). 코인, 경험치, 플레이어 레벨. 먼저 게임을 종료하세요.
+
+lockdown.pro from the game's data\save folder. The missions you have finished, on normal and challenge. Close the game first.
+= 게임의 data\save 폴더에 있는 lockdown.pro. 일반과 챌린지로 완료한 임무. 먼저 게임을 종료하세요.
+
+Normal finished
+= 일반 완료
+
+Challenge finished
+= 챌린지 완료
+
+profile.db from the game folder. Lives, score and progress of each player. Close the game first.
+= 게임 폴더의 profile.db. 플레이어별 목숨, 점수, 진행 상황. 먼저 게임을 종료하세요.
+
+slot_<N>.sunblaze from %USERPROFILE%\AppData\LocalLow\Games From Earth\Sunblaze. Which chapters are open, deaths and finishes. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Games From Earth\Sunblaze의 slot_<N>.sunblaze. 열린 챕터, 사망 횟수, 클리어 횟수. 먼저 게임을 종료하세요.
+
+Cats petted
+= 쓰다듬은 고양이
+
+<Steam id>.sav from %LOCALAPPDATA%\SuperMagbot\Saved\SaveGames. Finished levels, bonus collectibles, best times and which worlds are open. Close the game first.
+= %LOCALAPPDATA%\SuperMagbot\Saved\SaveGames의 <Steam id>.sav. 클리어한 레벨, 보너스 수집품, 최고 기록, 열린 월드. 먼저 게임을 종료하세요.
+
+B-side open
+= B사이드 열림
+
+Bonus found
+= 보너스 획득
+
+Best time (1/100 s)
+= 최고 기록 (1/100초)
+
+TPIRSave.xml from %APPDATA%\LUDIA\TPIR. The first contestant's winnings and records. Close the game first.
+= %APPDATA%\LUDIA\TPIR의 TPIRSave.xml. 첫 번째 참가자의 상금과 기록. 먼저 게임을 종료하세요.
+
+Lifetime winnings
+= 누적 상금
+
+Best show
+= 최고 방송 기록
+
+Best season
+= 최고 시즌 기록
+
+Shows played
+= 출연한 방송
+
+Seasons played
+= 플레이한 시즌
+
+SaveSlot<N>.savegame from %USERPROFILE%\AppData\LocalLow\Tiny Roar\XEL. Circuit boards, ammo and crafting materials you already carry. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Tiny Roar\XEL의 SaveSlot<N>.savegame. 이미 지닌 회로 기판, 탄약, 제작 재료. 먼저 게임을 종료하세요.
+
+Circuit boards
+= 회로 기판
+
+Money and ammo
+= 돈과 탄약
+
+Flamethrower ammo
+= 화염방사기 탄약
+
+Snare ammo
+= 올가미 탄약
+
+Rare herbs
+= 희귀 약초
+
+Mushrooms
+= 버섯
+
+Fine meat
+= 고급 고기
+
+Cables
+= 케이블
+
+Golden cables
+= 황금 케이블
+
+Clutter
+= 잡동사니
+
+Broken cores
+= 부서진 코어
+
+Claws
+= 발톱
+
+Black powder
+= 흑색 화약
+
+Microchips
+= 마이크로칩
+
+Game screen: circuit boards, ammo and crafting materials
+= 게임 화면: 회로 기판, 탄약, 제작 재료
+
+Game screen: open chapters, deaths and finishes
+= 게임 화면: 열린 챕터, 사망 및 클리어 횟수
+
+Game screen: finished levels, bonus collectibles, best times and open worlds
+= 게임 화면: 클리어한 레벨, 보너스 수집품, 최고 기록, 열린 월드
+
+Game screen: finished missions and completion
+= 게임 화면: 완료한 임무와 달성률
+
+Game screen: the first contestant's winnings and records
+= 게임 화면: 첫 번째 참가자의 상금과 기록
+
+Game screen: lives, score and progress of each player
+= 게임 화면: 플레이어별 목숨, 점수, 진행 상황
+
+Game screen: coins, experience and player level
+= 게임 화면: 코인, 경험치, 플레이어 레벨
+
+MorphiesLaw (title id 01005DA003E6E000)
+= MorphiesLaw (title id 01005DA003E6E000)
+
+global.save (title id 0100ED100BA3A000)
+= global.save (title id 0100ED100BA3A000)
+
+Game screen: matter
+= 게임 화면: 물질
+
+Save\__PlayerPrefsPayload.json (title id 01003B4014204000)
+= Save\__PlayerPrefsPayload.json (title id 01003B4014204000)
+
+Game screen: score and championship stars
+= 게임 화면: 점수와 챔피언십 별
+
+PlayerSettingsSave (title id 0100EBE00D5B0000)
+= PlayerSettingsSave (title id 0100EBE00D5B0000)
+
+Game screen: finished levels
+= 게임 화면: 클리어한 레벨
+
+crocsworld (title id 010025200FC54000)
+= crocsworld (title id 010025200FC54000)
+
+Game screen: experience, rank and each rider's growth
+= 게임 화면: 경험치, 랭크, 라이더별 육성
+
+SAVEDATA_CLIMAX_FIGHTERS (title id 0100BDC00A664000)
+= SAVEDATA_CLIMAX_FIGHTERS (title id 0100BDC00A664000)
+
+Game screen: online ratings and adventure progress
+= 게임 화면: 온라인 레이팅과 모험 진행
+
+GNFSaveData (title id 010098000D646000)
+= GNFSaveData (title id 010098000D646000)
+
+Game screen: dragon coins, keys, ropes and potions
+= 게임 화면: 드래곤 코인, 열쇠, 밧줄, 물약
+
+savedata.sav (title id 0100161011458000)
+= savedata.sav (title id 0100161011458000)
+
+Game screen: health and spirit
+= 게임 화면: 체력과 정신력
+
+save<N>.ini (title id 010068700C70A000)
+= save<N>.ini (title id 010068700C70A000)
+
+Game screen: lifetime totals
+= 게임 화면: 누적 기록
+
+stats.dat (title id 010010200D09A000)
+= stats.dat (title id 010010200D09A000)
+
+ach.sav in the game's Local Store folder. The achievements you have, as ticks. Close the game first.
+= 게임의 Local Store 폴더에 있는 ach.sav. 획득한 업적을 체크로 보여 줍니다. 먼저 게임을 종료하세요.
+
+Bios
+= 인물 소개
+
+bios.sav in the game's Local Store folder. The bios you have, as ticks. Close the game first.
+= 게임의 Local Store 폴더에 있는 bios.sav. 해금한 인물 소개를 체크로 보여 줍니다. 먼저 게임을 종료하세요.
+
+save<number>.pak.gz of the 2023 release. Health, ammo and everything carried. Close the game first.
+= 2023년판의 save<number>.pak.gz. 체력, 탄약, 소지품 전부. 먼저 게임을 종료하세요.
+
+Save.ini of the first Risk of Rain. The records kept across runs. Close the game first.
+= 첫 번째 Risk of Rain의 Save.ini. 여러 판에 걸쳐 남는 기록입니다. 먼저 게임을 종료하세요.
+
+Longest run
+= 가장 긴 플레이
+
+slot<n>.data of the older Steam version. Stars, upgrades and the stars on each level. Close the game first.
+= 이전 Steam 버전의 slot<n>.data. 별, 업그레이드, 각 레벨의 별. 먼저 게임을 종료하세요.
+
+Stars spent
+= 사용한 별
+
+Rain of fire
+= 불의 비
+
+Game screen: the party's levels and stats, items and equipment, and the game's variables and switches
+= 게임 화면: 파티의 레벨과 능력치, 아이템과 장비, 게임의 변수와 스위치
+
+Game screen: health, ammo, weapons and everything carried
+= 게임 화면: 체력, 탄약, 무기, 소지품 전부
+
+Game screen: the records kept across runs
+= 게임 화면: 여러 판에 걸쳐 남는 기록
+
+Game screen: the achievements and bios you have, as ticks
+= 게임 화면: 획득한 업적과 인물 소개를 체크로 표시
+
+Gilded falcons
+= 금빛 매
+
+Max magic
+= 최대 마법력
+
+Lens
+= 렌즈
+
+Bullets fired
+= 발사한 총알
+
+Black Ops
+= Black Ops
+
+Burnout points
+= 번아웃 포인트
+
+Crash damage
+= 크래시 피해액
+
+Race events
+= 레이스 이벤트
+
+Crash events
+= 크래시 이벤트
+
+Playing time (seconds)
+= 플레이 시간(초)
+
+World Tour
+= World Tour
+
+Dominator points
+= 도미네이터 포인트
+
+Highest combo
+= 최고 콤보
+
+Intelligence bonus
+= 지성 보너스
+
+Accuracy bonus
+= 명중 보너스
+
+Evasion bonus
+= 회피 보너스
+
+GC points
+= GC 포인트
+
+Ether attack
+= 에테르 공격
+
+Ether points
+= 에테르 포인트
+
+A.G.W.S. weapons
+= A.G.W.S. 무기
+
+A.G.W.S. ammo
+= A.G.W.S. 탄약
+
+A.G.W.S. accessories
+= A.G.W.S. 액세서리
+
+E.S. accessories
+= E.S. 액세서리
+
+Class points
+= 클래스 포인트
+
+Ethers
+= 에테르
+
+chaos
+= chaos
+
+KOS-MOS
+= KOS-MOS
+
+Shion
+= Shion
+
+Ziggy
+= Ziggy
+
+MOMO
+= MOMO
+
+Jr.
+= Jr.
+
+Break limit
+= 브레이크 한계
+
+Max ink
+= 최대 먹물
+
+In the shop
+= 상점에 있음
+
+Level 1 max
+= 레벨 1 최대
+
+Level 2 max
+= 레벨 2 최대
+
+Level 3 max
+= 레벨 3 최대
+
+Level 4 max
+= 레벨 4 최대
+
+Fol
+= Fol
+
+I-B
+= I-B
+
+I-A
+= I-A
+
+R
+= R
+
+Mixes
+= 믹스
+
+Two-player games
+= 2인용 게임
+
+Minigames
+= 미니게임
+
+Microgames
+= 마이크로게임
+
+Prize money won
+= 획득한 상금
+
+Bonus cars
+= 보너스 차량
+
+Score 1
+= 점수 1
+
+Score 2
+= 점수 2
+
+Score 3
+= 점수 3
+
+Game screen: money, every character's level and stats, spells, weapon levels
+= 게임 화면: 돈, 모든 캐릭터의 레벨과 능력치, 주문, 무기 레벨
+
+Game screen: money, life and magic, gear
+= 게임 화면: 돈, 생명력과 마법력, 장비
+
+Game screen: money, every character's level and stats
+= 게임 화면: 돈, 모든 캐릭터의 레벨과 능력치
+
+Game screen: unlocked missions, kills and headshots
+= 게임 화면: 해금된 미션, 처치 수와 헤드샷 수
+
+Game screen: points, medals and races with each car
+= 게임 화면: 포인트, 메달, 차량별 레이스 수
+
+Game screen: points and medals
+= 게임 화면: 포인트, 메달
+
+Game screen: money, every character's level and stats, gear, items
+= 게임 화면: 돈, 모든 캐릭터의 레벨과 능력치, 장비, 아이템
+
+Game screen: money, every character's level and stats, skills, items
+= 게임 화면: 돈, 모든 캐릭터의 레벨과 능력치, 스킬, 아이템
+
+Game screen: money, health and items
+= 게임 화면: 돈, 체력, 아이템
+
+Game screen: every officer's stats and weapon experience
+= 게임 화면: 모든 무장의 능력치, 무기 경험치
+
+Game screen: money, aircraft and special weapons
+= 게임 화면: 돈, 기체, 특수 무기
+
+Game screen: money, weapons and items
+= 게임 화면: 돈, 무기, 아이템
+
+Game screen: characters and arenas
+= 게임 화면: 캐릭터와 경기장
+
+Game screen: money, every character's level and stats, skills
+= 게임 화면: 돈, 모든 캐릭터의 레벨과 능력치, 스킬
+
+Game screen: unlocked stages, microgames and minigames, high scores
+= 게임 화면: 해금된 스테이지, 마이크로게임과 미니게임, 최고 점수
+
+Game screen: credits, the medal of every license test and the cars in the garage
+= 게임 화면: 크레딧, 모든 라이선스 시험의 메달, 차고의 차량
+
+Game screen: money, every unit's level and stats, weapon ranks, equipment, the convoy
+= 게임 화면: 돈, 모든 유닛의 레벨과 능력치, 무기 레벨, 장비, 수송대
+
+Game screen: HP, Zenny, subchips and how many of each Battle Chip you have
+= 게임 화면: HP, 제니, 서브칩, 배틀칩별 보유 수
+
+Game screen: HP, Zenny, Bug Frags, subchips and how many of each Battle Chip you have
+= 게임 화면: HP, 제니, 버그 조각, 서브칩, 배틀칩별 보유 수
+
+Subchips
+= 서브칩
+
+Battle Chips
+= 배틀칩
+
+Regular Memory
+= 레귤러 메모리
+
+Fight money
+= 파이트 머니
+
+Master Mode
+= 마스터 모드
+
+Playing time: hours
+= 플레이 시간: 시간
+
+Playing time: minutes
+= 플레이 시간: 분
+
+Playing time: seconds
+= 플레이 시간: 초
+
+Game screen: money, the level, HP and chakra of the Master Mode team
+= 게임 화면: 돈, 마스터 모드 팀의 레벨, HP, 차크라
+
+Game screen: points, films, healing items and which files you have found
+= 게임 화면: 포인트, 필름, 회복 아이템, 찾은 파일
+
+Game screen: fight money
+= 게임 화면: 파이트 머니
+
+Game screen: healing items and ammo
+= 게임 화면: 회복 아이템, 탄약
+
+Socks to trade in
+= 교환할 양말
+
+Socks found
+= 찾은 양말
+
+Game screen: shiny objects, golden spatulas, socks and maximum health
+= 게임 화면: 반짝이는 물건, 황금 뒤집개, 양말, 최대 체력
+
+Game screen: lives, coins and items
+= 게임 화면: 목숨, 코인, 아이템
+
+Game screen: money, every unit's level and stats
+= 게임 화면: 돈, 모든 유닛의 레벨과 능력치
+
+Koins
+= Koins
+
+Konquest
+= Konquest
+
+Game screen: koins, Konquest missions done, wins and losses
+= 게임 화면: Koins, 완료한 Konquest 임무, 승패
+
+Chakra
+= 차크라
+
+Max chakra
+= 최대 차크라
+
 Keen
 = Keen
 
@@ -75701,9 +76370,6 @@ Loaded aft tubes
 
 Mystic
 = 신비
-
-Max magic
-= 최대 마력
 
 Max vitality
 = 최대 활력

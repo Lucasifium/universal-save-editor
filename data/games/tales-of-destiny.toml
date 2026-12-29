@@ -1,0 +1,18 @@
+name = "Tales of Destiny"
+tab = "Party"
+accent = [80, 150, 110]
+kind = "Tales of Destiny save"
+markers = ["/Party/Gald"]
+subtitle = '''Close the emulator first.'''
+
+[[sections]]
+title = "Party"
+rows = [
+    ["Gald", "/Party/Gald"],
+    ["Lens", "/Party/Lens"],
+]
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+cols = [["Level", "/Level"], ["Experience", "/Experience"], ["HP", "/HP"], ["Max HP", "/Max HP"], ["TP", "/TP"], ["Max TP", "/Max TP"], ["Strength", "/Strength"], ["Intellect", "/Intellect"], ["Constitution", "/Constitution"], ["Agility", "/Agility"], ["Luck", "/Luck"]]

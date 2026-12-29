@@ -1,0 +1,19 @@
+name = "Tales of Legendia"
+tab = "Party"
+accent = [60, 140, 190]
+kind = "Tales of Legendia save"
+markers = ["/Party/Gald"]
+subtitle = '''Close the emulator first.'''
+
+[[sections]]
+title = "Party"
+rows = [
+    ["Gald", "/Party/Gald"],
+    ["Encounters", "/Party/Encounters"],
+    ["Highest combo", "/Party/Highest combo"],
+]
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+cols = [["Level", "/Level"], ["Experience", "/Experience"], ["HP", "/HP"], ["Max HP", "/Max HP"], ["TP", "/TP"], ["Max TP", "/Max TP"], ["Attack", "/Attack"], ["Defense", "/Defense"], ["Intelligence", "/Intelligence"], ["Accuracy", "/Accuracy"], ["Evasion", "/Evasion"], ["Luck", "/Luck"], ["Attack bonus", "/Attack bonus"], ["Defense bonus", "/Defense bonus"], ["Intelligence bonus", "/Intelligence bonus"], ["Accuracy bonus", "/Accuracy bonus"], ["Evasion bonus", "/Evasion bonus"]]

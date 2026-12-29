@@ -70390,6 +70390,96 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 {0}: bonuses
 = {0}: bônus
 
+GarbageCurrency_i.sav from the game's saves folder. The garbage money you have. Close the game first.
+= GarbageCurrency_i.sav da pasta saves do jogo. O dinheiro de lixo que você tem. Feche o jogo primeiro.
+
+save.json from the game's save folder. Each hero's level, experience, gold, skill points and dungeon points. Close the game first.
+= save.json da pasta de jogos salvos. Nível, experiência, ouro, pontos de habilidade e pontos de masmorra de cada herói. Feche o jogo primeiro.
+
+Dungeon points
+= Pontos de masmorra
+
+Courier
+= Entregadora
+
+RELEASE10_mainsavedata.json from the game's save folder. Money, energy, the day, the cow's happiness and the items you carry. Close the game first.
+= RELEASE10_mainsavedata.json da pasta de jogos salvos. Dinheiro, energia, o dia, a felicidade da vaca e os itens que você carrega. Feche o jogo primeiro.
+
+Cow happiness
+= Felicidade da vaca
+
+Cow happiness level
+= Nível de felicidade da vaca
+
+shop-1.json and up from the game's StoreCareers folder. Cash (kept in cents), the shop's score and the day. Close the game first.
+= shop-1.json e seguintes da pasta StoreCareers do jogo. O dinheiro (salvo em centavos), a pontuação da loja e o dia. Feche o jogo primeiro.
+
+Cash (cents)
+= Dinheiro (centavos)
+
+World0.sav from the game's SaveGames folder. Level, experience, health, ink points, everything you carry and the weapon levels. Close the game first.
+= World0.sav da pasta SaveGames do jogo. Nível, experiência, vida, pontos de tinta, tudo o que você carrega e os níveis das armas. Feche o jogo primeiro.
+
+Ink points
+= Pontos de tinta
+
+Slot0.sav from the game's SaveGames folder. Gold, hearts and the shop level. Close the game first.
+= Slot0.sav da pasta SaveGames do jogo. Ouro, corações e o nível do estabelecimento. Feche o jogo primeiro.
+
+Shop level
+= Nível do estabelecimento
+
+The player file from the game. Money, experience and level of the first four classes. Close the game first.
+= O arquivo de jogador do jogo. Dinheiro, experiência e nível das quatro primeiras classes. Feche o jogo primeiro.
+
+Class 1
+= Classe 1
+
+Class 2
+= Classe 2
+
+Class 3
+= Classe 3
+
+Class 4
+= Classe 4
+
+SMB1.sav, SMBLL.sav, SMBS.sav or SMBANN.sav from the saves folder. The world and level you continue from, lives, coins and score. Close the game first.
+= SMB1.sav, SMBLL.sav, SMBS.sav ou SMBANN.sav da pasta saves. O mundo e a fase de onde você continua, vidas, moedas e pontuação. Feche o jogo primeiro.
+
+Savegame00.sav and up from %LOCALAPPDATA%\\TombRaiderDOX\\Saved\\SaveGames. Health, medipacks, flares and shotgun shells. Close the game first.
+= Savegame00.sav e seguintes de %LOCALAPPDATA%\\TombRaiderDOX\\Saved\\SaveGames. Vida, kits médicos, sinalizadores e cartuchos de escopeta. Feche o jogo primeiro.
+
+Game screen: garbage money
+= Tela do jogo: dinheiro de lixo
+
+Game screen: each hero's level, experience, gold, skill points and dungeon points
+= Tela do jogo: nível, experiência, ouro, pontos de habilidade e de masmorra de cada herói
+
+Game screen: money, energy, the day, the cow's happiness and the items you carry
+= Tela do jogo: dinheiro, energia, dia, felicidade da vaca e itens que você carrega
+
+Game screen: the shop's cash, score and day
+= Tela do jogo: dinheiro, pontuação e dia da loja
+
+Game screen: level, experience, health, ink points, items and weapon levels
+= Tela do jogo: nível, experiência, vida, pontos de tinta, itens e níveis das armas
+
+Game screen: gold, hearts and the shop level
+= Tela do jogo: ouro, corações e nível do estabelecimento
+
+Game screen: money, experience and level of the first four classes
+= Tela do jogo: dinheiro, experiência e nível das quatro primeiras classes
+
+Game screen: the world and level you continue from, lives, coins and score
+= Tela do jogo: mundo e fase de onde você continua, vidas, moedas e pontuação
+
+Game screen: health, medipacks, flares and shotgun shells
+= Tela do jogo: vida, kits médicos, sinalizadores e cartuchos
+
+the game's save folder
+= a pasta de jogos salvos
+
 AC60000.sl2 from %APPDATA%\\ArmoredCore6\\<SteamID>. COAM, loghunt points and the best rank of each replay mission. Close the game first and let Steam Cloud finish.
 = AC60000.sl2 de %APPDATA%\ArmoredCore6\<SteamID>. COAM, pontos de caça a registros e a melhor classificação de cada missão repetível. Feche o jogo antes e deixe a Steam Cloud terminar.
 
@@ -70668,9 +70758,6 @@ Game screen: health, oxygen, hunger, thirst, battery and temperature
 
 Game screen: coins and your high score
 = Tela do jogo: moedas e seu recorde
-
-the game's save folder
-= a pasta de saves do jogo
 
 Game screen: Kimetsu Points and item counts, from the PlayStation and Switch versions
 = Tela do jogo: pontos Kimetsu e quantidades de itens, das versões de PlayStation e Switch
@@ -75681,6 +75768,588 @@ Game screen: which of the eight levels are unlocked
 Game screen: levels open and finished
 = Tela do jogo: fases abertas e concluídas
 
+crocsworld (title id 010025200FC54000). How many levels are finished in each half, which opens the ones after them. Close the game first.
+= crocsworld (title id 010025200FC54000). Quantas fases foram concluídas em cada metade, o que abre as seguintes. Feche o jogo primeiro.
+
+Levels finished, first set
+= Fases concluídas, primeira parte
+
+Levels finished, second set
+= Fases concluídas, segunda parte
+
+savedata.sav (title id 0100161011458000). Dragon coins, keys, ropes and potions. Close the game first.
+= savedata.sav (title id 0100161011458000). Moedas de dragão, chaves, cordas e poções. Feche o jogo primeiro.
+
+Dragon coins
+= Moedas de dragão
+
+Silver keys
+= Chaves de prata
+
+Master keys
+= Chaves mestras
+
+Rare keys
+= Chaves raras
+
+Magic ropes
+= Cordas mágicas
+
+GNFSaveData (title id 010098000D646000). Online ratings and each adventure world’s cleared stages. Close the game first.
+= GNFSaveData (title id 010098000D646000). Pontuações online e fases concluídas de cada mundo da aventura. Feche o jogo primeiro.
+
+Solo rating
+= Pontuação solo
+
+Pair rating
+= Pontuação em dupla
+
+Adventure worlds
+= Mundos da aventura
+
+Stages cleared
+= Fases concluídas
+
+stats.dat (title id 010010200D09A000). Lifetime totals, which count toward the unlocks. Close the game first.
+= stats.dat (title id 010010200D09A000). Totais acumulados, que contam para os desbloqueios. Feche o jogo primeiro.
+
+Heads knocked off
+= Cabeças arrancadas
+
+Projectiles deflected
+= Projéteis rebatidos
+
+Projectiles dodged
+= Projéteis desviados
+
+save<N>.ini (title id 010068700C70A000). Health and spirit. Close the game first.
+= save<N>.ini (title id 010068700C70A000). Vida e espírito. Feche o jogo primeiro.
+
+SAVEDATA_CLIMAX_FIGHTERS (title id 0100BDC00A664000). Each rider’s growth points and levels. Close the game first.
+= SAVEDATA_CLIMAX_FIGHTERS (title id 0100BDC00A664000). Pontos de evolução e níveis de cada Rider. Feche o jogo primeiro.
+
+Defence level
+= Nível de defesa
+
+Rider {0}
+= Rider {0}
+
+__PlayerPrefsPayload.json from the Save folder (title id 01003B4014204000). The matter you have to spend. Close the game first.
+= __PlayerPrefsPayload.json da pasta Save (title id 01003B4014204000). A matéria que você pode gastar. Feche o jogo primeiro.
+
+Matter
+= Matéria
+
+global.save (title id 0100ED100BA3A000). Coins collected and the race totals that unlock parts. Close the game first.
+= global.save (title id 0100ED100BA3A000). Moedas coletadas e totais de corrida que liberam peças. Feche o jogo primeiro.
+
+Courses built
+= Pistas criadas
+
+Boost mushrooms used
+= Cogumelos turbo usados
+
+Red shell hits
+= Acertos com casco vermelho
+
+PlayerSettingsSave (title id 0100EBE00D5B0000). Score and the stars of every championship race. Close the game first.
+= PlayerSettingsSave (title id 0100EBE00D5B0000). Pontuação e estrelas de cada corrida de campeonato. Feche o jogo primeiro.
+
+Race 1 stars
+= Estrelas da corrida 1
+
+Race 2 stars
+= Estrelas da corrida 2
+
+Race 3 stars
+= Estrelas da corrida 3
+
+MorphiesLaw (title id 01005DA003E6E000). Coins, experience and player level. Close the game first.
+= MorphiesLaw (title id 01005DA003E6E000). Moedas, experiência e nível do jogador. Feche o jogo primeiro.
+
+lockdown.pro from the game's data\save folder. The missions you have finished, on normal and challenge. Close the game first.
+= lockdown.pro da pasta data\save do jogo. As missões concluídas, no normal e no desafio. Feche o jogo primeiro.
+
+Normal finished
+= Concluída no normal
+
+Challenge finished
+= Desafio concluído
+
+profile.db from the game folder. Lives, score and progress of each player. Close the game first.
+= profile.db da pasta do jogo. Vidas, pontuação e progresso de cada jogador. Feche o jogo primeiro.
+
+slot_<N>.sunblaze from %USERPROFILE%\AppData\LocalLow\Games From Earth\Sunblaze. Which chapters are open, deaths and finishes. Close the game first.
+= slot_<N>.sunblaze em %USERPROFILE%\AppData\LocalLow\Games From Earth\Sunblaze. Capítulos abertos, mortes e conclusões. Feche o jogo primeiro.
+
+Cats petted
+= Gatos acariciados
+
+<Steam id>.sav from %LOCALAPPDATA%\SuperMagbot\Saved\SaveGames. Finished levels, bonus collectibles, best times and which worlds are open. Close the game first.
+= <Steam id>.sav em %LOCALAPPDATA%\SuperMagbot\Saved\SaveGames. Fases concluídas, colecionáveis bônus, melhores tempos e mundos abertos. Feche o jogo primeiro.
+
+B-side open
+= Lado B aberto
+
+Bonus found
+= Bônus encontrado
+
+Best time (1/100 s)
+= Melhor tempo (1/100 s)
+
+TPIRSave.xml from %APPDATA%\LUDIA\TPIR. The first contestant's winnings and records. Close the game first.
+= TPIRSave.xml em %APPDATA%\LUDIA\TPIR. Prêmios e recordes do primeiro participante. Feche o jogo primeiro.
+
+Lifetime winnings
+= Prêmios totais
+
+Best show
+= Melhor programa
+
+Best season
+= Melhor temporada
+
+Shows played
+= Programas jogados
+
+Seasons played
+= Temporadas jogadas
+
+SaveSlot<N>.savegame from %USERPROFILE%\AppData\LocalLow\Tiny Roar\XEL. Circuit boards, ammo and crafting materials you already carry. Close the game first.
+= SaveSlot<N>.savegame em %USERPROFILE%\AppData\LocalLow\Tiny Roar\XEL. Placas de circuito, munição e materiais que você já carrega. Feche o jogo primeiro.
+
+Circuit boards
+= Placas de circuito
+
+Money and ammo
+= Dinheiro e munição
+
+Flamethrower ammo
+= Munição de lança-chamas
+
+Snare ammo
+= Munição de armadilha
+
+Rare herbs
+= Ervas raras
+
+Mushrooms
+= Cogumelos
+
+Fine meat
+= Carne nobre
+
+Cables
+= Cabos
+
+Golden cables
+= Cabos dourados
+
+Clutter
+= Tralhas
+
+Broken cores
+= Núcleos quebrados
+
+Claws
+= Garras
+
+Black powder
+= Pólvora negra
+
+Microchips
+= Microchips
+
+Game screen: circuit boards, ammo and crafting materials
+= Tela do jogo: placas de circuito, munição e materiais
+
+Game screen: open chapters, deaths and finishes
+= Tela do jogo: capítulos abertos, mortes e conclusões
+
+Game screen: finished levels, bonus collectibles, best times and open worlds
+= Tela do jogo: fases concluídas, colecionáveis, melhores tempos e mundos abertos
+
+Game screen: finished missions and completion
+= Tela do jogo: missões concluídas e progresso
+
+Game screen: the first contestant's winnings and records
+= Tela do jogo: prêmios e recordes do primeiro participante
+
+Game screen: lives, score and progress of each player
+= Tela do jogo: vidas, pontuação e progresso de cada jogador
+
+Game screen: coins, experience and player level
+= Tela do jogo: moedas, experiência e nível do jogador
+
+MorphiesLaw (title id 01005DA003E6E000)
+= MorphiesLaw (title id 01005DA003E6E000)
+
+global.save (title id 0100ED100BA3A000)
+= global.save (title id 0100ED100BA3A000)
+
+Game screen: matter
+= Tela do jogo: matéria
+
+Save\__PlayerPrefsPayload.json (title id 01003B4014204000)
+= Save\__PlayerPrefsPayload.json (title id 01003B4014204000)
+
+Game screen: score and championship stars
+= Tela do jogo: pontuação e estrelas de campeonato
+
+PlayerSettingsSave (title id 0100EBE00D5B0000)
+= PlayerSettingsSave (title id 0100EBE00D5B0000)
+
+Game screen: finished levels
+= Tela do jogo: fases concluídas
+
+crocsworld (title id 010025200FC54000)
+= crocsworld (title id 010025200FC54000)
+
+Game screen: experience, rank and each rider's growth
+= Tela do jogo: experiência, ranque e evolução de cada Rider
+
+SAVEDATA_CLIMAX_FIGHTERS (title id 0100BDC00A664000)
+= SAVEDATA_CLIMAX_FIGHTERS (title id 0100BDC00A664000)
+
+Game screen: online ratings and adventure progress
+= Tela do jogo: pontuações online e progresso da aventura
+
+GNFSaveData (title id 010098000D646000)
+= GNFSaveData (title id 010098000D646000)
+
+Game screen: dragon coins, keys, ropes and potions
+= Tela do jogo: moedas de dragão, chaves, cordas e poções
+
+savedata.sav (title id 0100161011458000)
+= savedata.sav (title id 0100161011458000)
+
+Game screen: health and spirit
+= Tela do jogo: vida e espírito
+
+save<N>.ini (title id 010068700C70A000)
+= save<N>.ini (title id 010068700C70A000)
+
+Game screen: lifetime totals
+= Tela do jogo: totais acumulados
+
+stats.dat (title id 010010200D09A000)
+= stats.dat (title id 010010200D09A000)
+
+ach.sav in the game's Local Store folder. The achievements you have, as ticks. Close the game first.
+= ach.sav na pasta Local Store do jogo. As conquistas que você tem, como caixas de marcação. Feche o jogo primeiro.
+
+Bios
+= Biografias
+
+bios.sav in the game's Local Store folder. The bios you have, as ticks. Close the game first.
+= bios.sav na pasta Local Store do jogo. As biografias que você tem, como caixas de marcação. Feche o jogo primeiro.
+
+save<number>.pak.gz of the 2023 release. Health, ammo and everything carried. Close the game first.
+= save<number>.pak.gz da edição de 2023. Vida, munição e tudo o que você carrega. Feche o jogo primeiro.
+
+Save.ini of the first Risk of Rain. The records kept across runs. Close the game first.
+= Save.ini do primeiro Risk of Rain. Os recordes mantidos entre partidas. Feche o jogo primeiro.
+
+Longest run
+= Partida mais longa
+
+slot<n>.data of the older Steam version. Stars, upgrades and the stars on each level. Close the game first.
+= slot<n>.data da versão antiga da Steam. Estrelas, melhorias e as estrelas de cada fase. Feche o jogo primeiro.
+
+Stars spent
+= Estrelas gastas
+
+Rain of fire
+= Chuva de fogo
+
+Game screen: the party's levels and stats, items and equipment, and the game's variables and switches
+= Tela do jogo: níveis e atributos do grupo, itens e equipamento, e as variáveis e interruptores do jogo
+
+Game screen: health, ammo, weapons and everything carried
+= Tela do jogo: vida, munição, armas e tudo o que você carrega
+
+Game screen: the records kept across runs
+= Tela do jogo: os recordes mantidos entre partidas
+
+Game screen: the achievements and bios you have, as ticks
+= Tela do jogo: suas conquistas e biografias, como caixas de marcação
+
+Gilded falcons
+= Falcões dourados
+
+Max magic
+= Magia máx.
+
+Lens
+= Lentes
+
+Bullets fired
+= Balas disparadas
+
+Black Ops
+= Black Ops
+
+Burnout points
+= Pontos Burnout
+
+Crash damage
+= Danos de batidas
+
+Race events
+= Eventos de corrida
+
+Crash events
+= Eventos de batida
+
+Playing time (seconds)
+= Tempo de jogo (segundos)
+
+World Tour
+= World Tour
+
+Dominator points
+= Pontos Dominator
+
+Highest combo
+= Maior combo
+
+Intelligence bonus
+= Bônus de inteligência
+
+Accuracy bonus
+= Bônus de precisão
+
+Evasion bonus
+= Bônus de evasão
+
+GC points
+= Pontos GC
+
+Ether attack
+= Ataque etéreo
+
+Ether points
+= Pontos de éter
+
+A.G.W.S. weapons
+= Armas de A.G.W.S.
+
+A.G.W.S. ammo
+= Munição de A.G.W.S.
+
+A.G.W.S. accessories
+= Acessórios de A.G.W.S.
+
+E.S. accessories
+= Acessórios de E.S.
+
+Class points
+= Pontos de classe
+
+Ethers
+= Éteres
+
+chaos
+= chaos
+
+KOS-MOS
+= KOS-MOS
+
+Shion
+= Shion
+
+Ziggy
+= Ziggy
+
+MOMO
+= MOMO
+
+Jr.
+= Jr.
+
+Break limit
+= Limite de Break
+
+Max ink
+= Tinta máx.
+
+In the shop
+= Na loja
+
+Level 1 max
+= Nível 1 máx.
+
+Level 2 max
+= Nível 2 máx.
+
+Level 3 max
+= Nível 3 máx.
+
+Level 4 max
+= Nível 4 máx.
+
+Fol
+= Fol
+
+I-B
+= I-B
+
+I-A
+= I-A
+
+R
+= R
+
+Mixes
+= Misturas
+
+Two-player games
+= Jogos para dois
+
+Minigames
+= Minijogos
+
+Microgames
+= Microjogos
+
+Prize money won
+= Prêmios ganhos
+
+Bonus cars
+= Carros de bônus
+
+Score 1
+= Pontuação 1
+
+Score 2
+= Pontuação 2
+
+Score 3
+= Pontuação 3
+
+Game screen: money, every character's level and stats, spells, weapon levels
+= Tela do jogo: dinheiro, nível e atributos de cada personagem, magias, níveis das armas
+
+Game screen: money, life and magic, gear
+= Tela do jogo: dinheiro, vida e magia, equipamento
+
+Game screen: money, every character's level and stats
+= Tela do jogo: dinheiro, nível e atributos de cada personagem
+
+Game screen: unlocked missions, kills and headshots
+= Tela do jogo: missões desbloqueadas, abates e tiros na cabeça
+
+Game screen: points, medals and races with each car
+= Tela do jogo: pontos, medalhas e corridas com cada carro
+
+Game screen: points and medals
+= Tela do jogo: pontos e medalhas
+
+Game screen: money, every character's level and stats, gear, items
+= Tela do jogo: dinheiro, nível e atributos de cada personagem, equipamento, itens
+
+Game screen: money, every character's level and stats, skills, items
+= Tela do jogo: dinheiro, nível e atributos de cada personagem, habilidades, itens
+
+Game screen: money, health and items
+= Tela do jogo: dinheiro, vida e itens
+
+Game screen: every officer's stats and weapon experience
+= Tela do jogo: atributos de cada oficial e experiência das armas
+
+Game screen: money, aircraft and special weapons
+= Tela do jogo: dinheiro, aeronaves e armas especiais
+
+Game screen: money, weapons and items
+= Tela do jogo: dinheiro, armas e itens
+
+Game screen: characters and arenas
+= Tela do jogo: personagens e arenas
+
+Game screen: money, every character's level and stats, skills
+= Tela do jogo: dinheiro, nível e atributos de cada personagem, habilidades
+
+Game screen: unlocked stages, microgames and minigames, high scores
+= Tela do jogo: fases desbloqueadas, microjogos e minijogos, recordes
+
+Game screen: credits, the medal of every license test and the cars in the garage
+= Tela do jogo: créditos, a medalha de cada teste de licença e os carros na garagem
+
+Game screen: money, every unit's level and stats, weapon ranks, equipment, the convoy
+= Tela do jogo: dinheiro, nível e atributos de cada unidade, níveis de arma, equipamento, o comboio
+
+Game screen: HP, Zenny, subchips and how many of each Battle Chip you have
+= Tela do jogo: HP, zenny, subchips e a quantidade de cada Battle Chip
+
+Game screen: HP, Zenny, Bug Frags, subchips and how many of each Battle Chip you have
+= Tela do jogo: HP, zenny, fragmentos de bug, subchips e a quantidade de cada Battle Chip
+
+Subchips
+= Subchips
+
+Battle Chips
+= Battle Chips
+
+Regular Memory
+= Memória regular
+
+Fight money
+= Dinheiro de luta
+
+Master Mode
+= Modo Mestre
+
+Playing time: hours
+= Tempo de jogo: horas
+
+Playing time: minutes
+= Tempo de jogo: minutos
+
+Playing time: seconds
+= Tempo de jogo: segundos
+
+Game screen: money, the level, HP and chakra of the Master Mode team
+= Tela do jogo: dinheiro, nível, HP e chakra da equipe do Modo Mestre
+
+Game screen: points, films, healing items and which files you have found
+= Tela do jogo: pontos, filmes, itens de cura e quais arquivos você encontrou
+
+Game screen: fight money
+= Tela do jogo: dinheiro de luta
+
+Game screen: healing items and ammo
+= Tela do jogo: itens de cura e munição
+
+Socks to trade in
+= Meias para trocar
+
+Socks found
+= Meias encontradas
+
+Game screen: shiny objects, golden spatulas, socks and maximum health
+= Tela do jogo: objetos brilhantes, espátulas douradas, meias e vida máxima
+
+Game screen: lives, coins and items
+= Tela do jogo: vidas, moedas e itens
+
+Game screen: money, every unit's level and stats
+= Tela do jogo: dinheiro, nível e atributos de cada unidade
+
+Koins
+= Koins
+
+Konquest
+= Konquest
+
+Game screen: koins, Konquest missions done, wins and losses
+= Tela do jogo: Koins, missões de Konquest concluídas, vitórias e derrotas
+
+Chakra
+= Chakra
+
+Max chakra
+= Chakra máx.
+
 Keen
 = Keen
 
@@ -75734,9 +76403,6 @@ Loaded aft tubes
 
 Mystic
 = Mística
-
-Max magic
-= Magia máxima
 
 Max vitality
 = Vitalidade máxima

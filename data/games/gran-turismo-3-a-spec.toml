@@ -1,0 +1,28 @@
+name = "Gran Turismo 3: A-Spec"
+tab = "Career"
+accent = [40, 90, 170]
+kind = "Gran Turismo 3: A-Spec save"
+markers = []
+subtitle = '''Close the emulator first.'''
+
+[[sections]]
+title = "Career"
+rows = [
+    ["Credits", "/Career/Credits"],
+    ["Prize money won", "/Career/Prize money won"],
+    ["Days", "/Career/Days"],
+    ["Races", "/Career/Races"],
+    ["Wins", "/Career/Wins"],
+    ["Trophies", "/Career/Trophies"],
+    ["Bonus cars", "/Career/Bonus cars"],
+]
+
+[[tables]]
+title = "Licenses"
+path = "/Licenses"
+cols = [["B", "/B"], ["A", "/A"], ["I-B", "/I-B"], ["I-A", "/I-A"], ["S", "/S"], ["R", "/R"]]
+
+[[tables]]
+title = "Garage"
+path = "/Garage"
+cols = [["Car", "/Car"], ["Dirt", "/Dirt"]]

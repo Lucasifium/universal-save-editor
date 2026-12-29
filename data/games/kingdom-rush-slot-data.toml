@@ -1,0 +1,36 @@
+name = "Kingdom Rush (slot.data)"
+tab = "Campaign"
+accent = [200, 140, 50]
+kind = ".NET BinaryFormatter (SaveGame)"
+markers = ["/towerBuilded", "/starsToSpent", "/campaignLevels/_items", "/archersUpLevel"]
+subtitle = '''slot<n>.data of the older Steam version. Stars, upgrades and the stars on each level. Close the game first.'''
+tiles = [
+    ["Stars won", "/starsWon"],
+    ["Stars to spend", "/starsToSpent"],
+    ["Enemies killed", "/killedEnemies"],
+]
+
+[[sections]]
+title = "Stars"
+rows = [
+    ["Stars won", "/starsWon"],
+    ["Stars to spend", "/starsToSpent"],
+    ["Stars spent", "/starsSpent"],
+    ["Difficulty", "/difficulty"],
+]
+
+[[sections]]
+title = "Upgrades"
+rows = [
+    ["Archers", "/archersUpLevel"],
+    ["Barracks", "/barracksUpLevel"],
+    ["Mages", "/magesUpLevel"],
+    ["Engineers", "/engineersUpLevel"],
+    ["Rain of fire", "/rainUpLevel"],
+    ["Reinforcements", "/reinforcementLevel"],
+]
+
+[[tables]]
+title = "Levels"
+path = "/campaignLevels/_items"
+cols = [["Stars", "/starsWon"]]
