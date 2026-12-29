@@ -25,7 +25,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>A</strong> (88)</summary>
+<summary><strong>A</strong> (90)</summary>
 
 | Game | Screen |
 |---|---|
@@ -123,7 +123,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>B</strong> (80)</summary>
+<summary><strong>B</strong> (81)</summary>
 
 | Game | Screen |
 |---|---|
@@ -212,7 +212,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>C</strong> (109)</summary>
+<summary><strong>C</strong> (110)</summary>
 
 | Game | Screen |
 |---|---|
@@ -330,7 +330,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>D</strong> (138)</summary>
+<summary><strong>D</strong> (140)</summary>
 
 | Game | Screen |
 |---|---|
@@ -478,7 +478,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>E</strong> (39)</summary>
+<summary><strong>E</strong> (40)</summary>
 
 | Game | Screen |
 |---|---|
@@ -605,7 +605,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>G</strong> (64)</summary>
+<summary><strong>G</strong> (65)</summary>
 
 | Game | Screen |
 |---|---|
@@ -678,7 +678,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>H</strong> (64)</summary>
+<summary><strong>H</strong> (65)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1115,7 +1115,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>P</strong> (67)</summary>
+<summary><strong>P</strong> (68)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1299,7 +1299,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>S</strong> (169)</summary>
+<summary><strong>S</strong> (170)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1477,7 +1477,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>T</strong> (174)</summary>
+<summary><strong>T</strong> (177)</summary>
 
 | Game | Screen |
 |---|---|
