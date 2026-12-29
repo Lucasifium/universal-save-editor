@@ -18,6 +18,10 @@
 - New game: Mouse: P.I. For Hire (health, armor, cash, weapon upgrades and ammo).
 - Duke Nukem 3D: saves of version 1.3 open, those of Life's a Beach and Duke It Out in D.C. included.
 - Redneck Rampage: Rides Again saves open.
+- New game: Devil Kings for the PlayStation 2 (levels, experience and weapons of the characters, items and unlocks; Sengoku Basara saves too).
+- New game: Genji: Dawn of the Samurai for the PlayStation 2 (money, essence, experience and item counts).
+- New game: Global Defence Force for the PlayStation 2 (armor, cleared missions and weapons; Chikyuu Boueigun 2 saves too).
+- New game: Dungeon Master for the Amiga and Atari ST (health, food, statistics and skills of the champions).
 - New game: Pokémon Box Ruby & Sapphire (GameCube): every Pokémon in the boxes.
 - New game: Donkey Konga (GameCube) (coins).
 - New game: The Polar Express (GameCube) (coins and lives).

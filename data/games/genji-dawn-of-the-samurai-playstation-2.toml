@@ -1,0 +1,43 @@
+name = "Genji: Dawn of the Samurai (PlayStation 2)"
+tab = "Status"
+accent = [150, 60, 50]
+kind = "Genji: Dawn of the Samurai save"
+markers = ["/Status/Essence of Amahagane"]
+subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change money, essence, experience, and the quantity in each item slot."
+tiles = [
+    ["Money", "/Status/Money"],
+    ["Essence of Amahagane", "/Status/Essence of Amahagane"],
+]
+
+[[sections]]
+title = "Status"
+rows = [
+    ["Money", "/Status/Money"],
+    ["Essence of Amahagane", "/Status/Essence of Amahagane"],
+    ["Yoshitsune's experience", "/Experience/Yoshitsune"],
+    ["Benkei's experience", "/Experience/Benkei"],
+]
+
+[[tables]]
+title = "Items"
+path = "/Items"
+name = []
+cols = [["Quantity", "/Quantity"]]
+
+[[tables]]
+title = "Weapons"
+path = "/Weapons"
+name = []
+cols = [["Quantity", "/Quantity"]]
+
+[[tables]]
+title = "Armor"
+path = "/Armor"
+name = []
+cols = [["Quantity", "/Quantity"]]
+
+[[tables]]
+title = "Accessories"
+path = "/Accessories"
+name = []
+cols = [["Quantity", "/Quantity"]]

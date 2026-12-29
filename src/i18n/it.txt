@@ -58393,9 +58393,6 @@ A saveg file from the savegame folder. Shields, energy, weapons and ammo. Close 
 
 # Duke Nukem 3D
 
-A GAME file from the game folder. Health, armor, ammo, weapons and items. Close the game first.
-= Un file GAME della cartella del gioco. Salute, armatura, munizioni, armi e oggetti. Chiudi prima il gioco.
-
 # Redneck Rampage
 
 A GAME file from the game folder. Health, ammo, weapons and items. Close the game first.
@@ -80727,6 +80724,183 @@ systemData (title id 01007AD00013E000)
 
 wiiking2.sav (title id 01002DA013484000)
 = wiiking2.sav (title id 01002DA013484000)
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change money, essence, experience, and the quantity in each item slot.
+= Un salvataggio PlayStation 2, su una memory card o esportato come file singolo. Modificabili: denaro, essenza, esperienza, quantità in ogni casella degli oggetti.
+
+Game screen: money, essence, experience, and the quantity in each item slot
+= Schermata di gioco: denaro, essenza, esperienza, quantità in ogni casella degli oggetti
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change armor, cleared missions, and weapons.
+= Un salvataggio PlayStation 2, su una memory card o esportato come file singolo. Modificabili: armatura, missioni completate, armi.
+
+Game screen: armor, cleared missions, and weapons in each slot
+= Schermata di gioco: armatura, missioni completate e armi di ogni slot
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change the level, experience, and weapons of every character, item levels, and what is unlocked.
+= Un salvataggio PlayStation 2, su una memory card o esportato come file singolo. Modificabili: livello, esperienza e armi di ogni personaggio, livelli degli oggetti, contenuti sbloccati.
+
+Game screen: the level, experience and weapons of every character, item levels, and what is unlocked
+= Schermata di gioco: livello, esperienza e armi di ogni personaggio, livelli degli oggetti, contenuti sbloccati
+
+Essence of Amahagane
+= Essenza di Amahagane
+
+Yoshitsune's experience
+= Esperienza di Yoshitsune
+
+Benkei's experience
+= Esperienza di Benkei
+
+Infantry armor
+= Armatura della fanteria
+
+Pale Wing armor
+= Armatura di Pale Wing
+
+Hardest
+= Difficilissimo
+
+Slot 1: infantry missions
+= Slot 1: missioni della fanteria
+
+Slot 1: Pale Wing missions
+= Slot 1: missioni di Pale Wing
+
+Slot 2: infantry missions
+= Slot 2: missioni della fanteria
+
+Slot 2: Pale Wing missions
+= Slot 2: missioni di Pale Wing
+
+Slot 3: infantry missions
+= Slot 3: missioni della fanteria
+
+Slot 3: Pale Wing missions
+= Slot 3: missioni di Pale Wing
+
+Slot 4: infantry missions
+= Slot 4: missioni della fanteria
+
+Slot 4: Pale Wing missions
+= Slot 4: missioni di Pale Wing
+
+Slot 5: infantry missions
+= Slot 5: missioni della fanteria
+
+Slot 5: Pale Wing missions
+= Slot 5: missioni di Pale Wing
+
+Slot 5: weapons
+= Slot 5: armi
+
+Slot 6: infantry missions
+= Slot 6: missioni della fanteria
+
+Slot 6: Pale Wing missions
+= Slot 6: missioni di Pale Wing
+
+Slot 6: weapons
+= Slot 6: armi
+
+Slot 7: infantry missions
+= Slot 7: missioni della fanteria
+
+Slot 7: Pale Wing missions
+= Slot 7: missioni di Pale Wing
+
+Slot 7: weapons
+= Slot 7: armi
+
+Slot 8: infantry missions
+= Slot 8: missioni della fanteria
+
+Slot 8: Pale Wing missions
+= Slot 8: missioni di Pale Wing
+
+Slot 8: weapons
+= Slot 8: armi
+
+Lands
+= Territori
+
+Character gallery
+= Galleria dei personaggi
+
+Last music tracks
+= Ultimi brani musicali
+
+Weapon 5
+= Arma 5
+
+Weapon 6
+= Arma 6
+
+Champions
+= Campioni
+
+Champion 1: statistics
+= Campione 1: attributi
+
+Champion 1: skills
+= Campione 1: abilità
+
+Champion 2: statistics
+= Campione 2: attributi
+
+Champion 2: skills
+= Campione 2: abilità
+
+Champion 3: statistics
+= Campione 3: attributi
+
+Champion 3: skills
+= Campione 3: abilità
+
+Champion 4: statistics
+= Campione 4: attributi
+
+Champion 4: skills
+= Campione 4: abilità
+
+A saved game of the Amiga or Atari ST version. You can change the health, food, statistics, and skills of your champions.
+= Un salvataggio della versione Amiga o Atari ST. Modificabili: salute, cibo, attributi e abilità dei campioni.
+
+Game screen: health, food, statistics, and skills of the champions, from the Amiga and Atari ST versions
+= Schermata di gioco: salute, cibo, attributi e abilità dei campioni, dalle versioni Amiga e Atari ST
+
+The save disk of the emulator, or the file copied off it
+= Il disco di salvataggio dell’emulatore o il file copiato da esso
+
+Priest
+= Sacerdote
+
+Swing
+= Fendente
+
+Thrust
+= Affondo
+
+Club
+= Clava
+
+Fight
+= Combattere
+
+Shoot
+= Tirare
+
+Identify
+= Identificare
+
+Defend
+= Difendere
+
+Anti-magic
+= Antimagia
+
+Anti-fire
+= Antifuoco
 
 campaign.mlk. The money of every save slot. Close the game first.
 = campaign.mlk. Il denaro di ogni slot di salvataggio. Chiudi prima il gioco.

@@ -58392,9 +58392,6 @@ A saveg file from the savegame folder. Shields, energy, weapons and ammo. Close 
 
 # Duke Nukem 3D
 
-A GAME file from the game folder. Health, armor, ammo, weapons and items. Close the game first.
-= ゲームフォルダーの GAME ファイル。体力、アーマー、弾薬、武器、アイテム。先にゲームを閉じてください。
-
 # Redneck Rampage
 
 A GAME file from the game folder. Health, ammo, weapons and items. Close the game first.
@@ -80726,6 +80723,183 @@ systemData (title id 01007AD00013E000)
 
 wiiking2.sav (title id 01002DA013484000)
 = wiiking2.sav (title id 01002DA013484000)
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change money, essence, experience, and the quantity in each item slot.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：お金、アマハガネのエッセンス、経験値、各アイテム枠の個数。
+
+Game screen: money, essence, experience, and the quantity in each item slot
+= ゲーム画面：お金、アマハガネのエッセンス、経験値、各アイテム枠の個数
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change armor, cleared missions, and weapons.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：アーマー、クリアしたミッション、武器。
+
+Game screen: armor, cleared missions, and weapons in each slot
+= ゲーム画面：各スロットのアーマー、クリアしたミッション、武器
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change the level, experience, and weapons of every character, item levels, and what is unlocked.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：各キャラクターのレベル、経験値、武器、アイテムのレベル、解放済みの要素。
+
+Game screen: the level, experience and weapons of every character, item levels, and what is unlocked
+= ゲーム画面：各キャラクターのレベル、経験値、武器、アイテムのレベル、解放済みの要素
+
+Essence of Amahagane
+= アマハガネのエッセンス
+
+Yoshitsune's experience
+= 義経の経験値
+
+Benkei's experience
+= 弁慶の経験値
+
+Infantry armor
+= 陸戦兵のアーマー
+
+Pale Wing armor
+= ペイルウイングのアーマー
+
+Hardest
+= ハーデスト
+
+Slot 1: infantry missions
+= スロット 1: 陸戦兵のミッション
+
+Slot 1: Pale Wing missions
+= スロット 1: ペイルウイングのミッション
+
+Slot 2: infantry missions
+= スロット 2: 陸戦兵のミッション
+
+Slot 2: Pale Wing missions
+= スロット 2: ペイルウイングのミッション
+
+Slot 3: infantry missions
+= スロット 3: 陸戦兵のミッション
+
+Slot 3: Pale Wing missions
+= スロット 3: ペイルウイングのミッション
+
+Slot 4: infantry missions
+= スロット 4: 陸戦兵のミッション
+
+Slot 4: Pale Wing missions
+= スロット 4: ペイルウイングのミッション
+
+Slot 5: infantry missions
+= スロット 5: 陸戦兵のミッション
+
+Slot 5: Pale Wing missions
+= スロット 5: ペイルウイングのミッション
+
+Slot 5: weapons
+= スロット 5: 武器
+
+Slot 6: infantry missions
+= スロット 6: 陸戦兵のミッション
+
+Slot 6: Pale Wing missions
+= スロット 6: ペイルウイングのミッション
+
+Slot 6: weapons
+= スロット 6: 武器
+
+Slot 7: infantry missions
+= スロット 7: 陸戦兵のミッション
+
+Slot 7: Pale Wing missions
+= スロット 7: ペイルウイングのミッション
+
+Slot 7: weapons
+= スロット 7: 武器
+
+Slot 8: infantry missions
+= スロット 8: 陸戦兵のミッション
+
+Slot 8: Pale Wing missions
+= スロット 8: ペイルウイングのミッション
+
+Slot 8: weapons
+= スロット 8: 武器
+
+Lands
+= 領地
+
+Character gallery
+= キャラクターギャラリー
+
+Last music tracks
+= 最後の楽曲
+
+Weapon 5
+= 武器5
+
+Weapon 6
+= 武器6
+
+Champions
+= チャンピオン
+
+Champion 1: statistics
+= チャンピオン 1: 能力値
+
+Champion 1: skills
+= チャンピオン 1: スキル
+
+Champion 2: statistics
+= チャンピオン 2: 能力値
+
+Champion 2: skills
+= チャンピオン 2: スキル
+
+Champion 3: statistics
+= チャンピオン 3: 能力値
+
+Champion 3: skills
+= チャンピオン 3: スキル
+
+Champion 4: statistics
+= チャンピオン 4: 能力値
+
+Champion 4: skills
+= チャンピオン 4: スキル
+
+A saved game of the Amiga or Atari ST version. You can change the health, food, statistics, and skills of your champions.
+= AmigaまたはAtari ST版のセーブデータ。変更できる項目：チャンピオンの体力、食料、能力値、スキル。
+
+Game screen: health, food, statistics, and skills of the champions, from the Amiga and Atari ST versions
+= ゲーム画面：チャンピオンの体力、食料、能力値、スキル（Amiga版とAtari ST版）
+
+The save disk of the emulator, or the file copied off it
+= エミュレーターのセーブディスク、またはそこから取り出したファイル
+
+Priest
+= 僧侶
+
+Swing
+= スイング
+
+Thrust
+= 突き
+
+Club
+= こん棒
+
+Fight
+= 戦う
+
+Shoot
+= 射撃
+
+Identify
+= 鑑定
+
+Defend
+= 防御
+
+Anti-magic
+= 魔法防御
+
+Anti-fire
+= 炎防御
 
 campaign.mlk. The money of every save slot. Close the game first.
 = campaign.mlk。すべてのセーブスロットの所持金。先にゲームを閉じてください。
