@@ -58352,9 +58352,6 @@ A saveg file from the savegame folder. Shields, energy, weapons and ammo. Close 
 
 # Duke Nukem 3D
 
-A GAME file of the Atomic Edition. Health, armor, ammo, weapons and items. Close the game first.
-= Файл GAME из Atomic Edition. Здоровье, броня, боеприпасы, оружие и предметы. Сначала закройте игру.
-
 # Redneck Rampage
 
 A GAME file from the game folder. Health, ammo, weapons and items. Close the game first.
@@ -82011,9 +82008,6 @@ Talents bought
 Darkness guns
 = Оружие Тьмы
 
-Game screen: essence to spend. Talents and ammo are shown
-= Экран игры: доступная эссенция. Таланты и патроны показаны
-
 # src/fmt/pc/blood_knights.rs
 
 autosave0.sav and its neighbours from Documents\\BloodKnights\\save. Your gold. Close the game first.
@@ -82152,3 +82146,129 @@ Horse {0}
 
 Officer {0}
 = Офицер {0}
+
+Game screen: essence to spend and relics. Talents and ammo are shown
+= Экран игры: доступная эссенция и реликвии. Таланты и патроны показаны
+
+campaign.mlk. The money of every save slot. Close the game first.
+= campaign.mlk. Деньги каждой ячейки сохранения. Сначала закройте игру.
+
+The files named with 32 letters and digits. Experience and the count of every item, listed by the game's own item numbers. Close the game first.
+= Файлы с именами из 32 букв и цифр. Опыт и количество каждого предмета по номерам, принятым в игре. Сначала закройте игру.
+
+save0.rsf to save9.rsf and the checkpoint files. Health, armor, cash, weapon upgrades and ammo. Weapons are listed by the game's own numbers. Restarting a level goes back to what you had when it began. Close the game first.
+= От save0.rsf до save9.rsf и файлы контрольных точек. Здоровье, броня, деньги, улучшения оружия и боеприпасы. Оружие указано под номерами из игры. Перезапуск уровня возвращает то, что было в его начале. Сначала закройте игру.
+
+FMF2_Save.sav in the folder of a save slot. Ammo, the flashlight, and the abilities and perks of the Dark Tome that are unlocked. Close the game first.
+= FMF2_Save.sav в папке ячейки сохранения. Боеприпасы, фонарик и открытые способности и перки Dark Tome. Сначала закройте игру.
+
+gamedata.save in the folder of a saved game (Doom 3, Resurrection of Evil or The Lost Mission). Armor, ammo and weapons. Close the game first.
+= gamedata.save в папке сохранённой игры (Doom 3, Resurrection of Evil или The Lost Mission). Броня, боеприпасы и оружие. Сначала закройте игру.
+
+A .sav file of the 1999 game, its Gold Edition or Classic 2000. Health, armor, weapons with their ammo, and the saves you have left in the level. Close the game first.
+= Файл .sav игры 1999 года, её Gold Edition или Classic 2000. Здоровье, броня, оружие с боеприпасами и оставшиеся на уровне сохранения. Сначала закройте игру.
+
+Prize tokens
+= Призовые жетоны
+
+Upgrade schematics
+= Схемы улучшений
+
+In reserve
+= В запасе
+
+Dark Tome tokens
+= Жетоны Dark Tome
+
+Weapon tokens
+= Оружейные жетоны
+
+Dark Tome abilities
+= Способности Dark Tome
+
+Dark Tome perks
+= Перки Dark Tome
+
+Field charge
+= Заряд поля
+
+Predator
+= Хищник
+
+Alien
+= Чужой
+
+Smartgun
+= Смартган
+
+Energy pistol
+= Энергетический пистолет
+
+Speargun
+= Гарпунное ружьё
+
+Shoulder cannon
+= Наплечная пушка
+
+Disc
+= Диск
+
+Medicomp
+= Медикомп
+
+Double-barreled shotgun
+= Двустволка
+
+Chaingun
+= Пулемёт
+
+Exotic ammo
+= Экзотические боеприпасы
+
+Game screen: health, armor, weapons with their ammo, and the saves left in the level
+= Экран игры: здоровье, броня, оружие с боеприпасами и оставшиеся на уровне сохранения
+
+Game screen: the money of every save slot
+= Экран игры: деньги каждой ячейки сохранения
+
+Game screen: ammo, the flashlight, and the abilities and perks of the Dark Tome
+= Экран игры: боеприпасы, фонарик, способности и перки Dark Tome
+
+Game screen: experience and the count of every item
+= Экран игры: опыт и количество каждого предмета
+
+Game screen: health, armor, cash, weapon upgrades and ammo
+= Экран игры: здоровье, броня, деньги, улучшения оружия и боеприпасы
+
+the game's own save folder
+= папка сохранений игры
+
+files named with 32 letters and digits
+= файлы с именами из 32 букв и цифр
+
+BFG 9000
+= BFG 9000
+
+Savegame1.save to Savegame9.save. The difficulty. Story flags, characters, rooms and objects are in the Tree under the game's own names. Close the game first.
+= От Savegame1.save до Savegame9.save. Сложность. Сюжетные флаги, персонажи, комнаты и объекты находятся в дереве под именами из игры. Сначала закройте игру.
+
+Difficulty (0 Hard, 1 Casual)
+= Сложность (0 сложная, 1 лёгкая)
+
+Game screen: the difficulty. Every story flag, character, room and object opens by name in the Tree
+= Экран игры: сложность. Все сюжетные флаги, персонажи, комнаты и объекты открываются по именам в дереве
+
+<name>.gk3 from the game folder. The score, who has each item, and the events that have given their points. Close the game first.
+= <name>.gk3 из папки игры. Счёт, у кого какой предмет и какие события уже принесли очки. Сначала закройте игру.
+
+Who has it
+= У кого
+
+Not found
+= Не найдено
+
+Game screen: score, who has each item, and the events that gave points
+= Экран игры: счёт, у кого какой предмет и события, принёсшие очки
+
+save<NNN>.dsv from the game's own save folder. Items, and the state of the story under the names the game uses. Close the game first.
+= save<NNN>.dsv из папки сохранений игры. Предметы и состояние сюжета под именами, которые использует игра. Сначала закройте игру.
