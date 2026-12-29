@@ -1815,6 +1815,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Tekken 5 (PlayStation 2)", "action"),
     ("Silent Hill 2 (PlayStation 2)", "survival"),
     ("SpongeBob SquarePants: Battle for Bikini Bottom (PlayStation 2)", "action"),
+    ("Mortal Kombat: Deadly Alliance (PlayStation 2)", "action"),
     ("The Bouncer (PlayStation 2)", "action"),
     ("3D Dot Game Heroes (PS3, emulator saves)", "action"),
     ("WarioWare, Inc.: Mega Microgame$! (GBA, emulator saves)", "action"),

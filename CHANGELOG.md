@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- New screen: Mortal Kombat: Deadly Alliance for the PlayStation 2 (koins, Konquest missions done, wins and losses).
 - New screen: Tactics Ogre for the PlayStation (money, every unit's level and stats).
 - New screen: Super Mario Advance 4: Super Mario Bros. 3 for the Game Boy Advance (lives, coins and items).
 - New screen: SpongeBob SquarePants: Battle for Bikini Bottom for the PlayStation 2 (shiny objects, golden spatulas, socks and maximum health).

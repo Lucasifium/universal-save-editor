@@ -74286,3 +74286,18 @@ Game screen: lives, coins and items
 
 Game screen: money, every unit's level and stats
 = 游戏界面：金钱、每个单位的等级和属性
+
+Koins
+= Koins
+
+Konquest
+= Konquest
+
+Game screen: koins, Konquest missions done, wins and losses
+= 游戏界面：Koins、已完成的 Konquest 任务、胜负场次
+
+Chakra
+= 查克拉
+
+Max chakra
+= 最大查克拉

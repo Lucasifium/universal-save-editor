@@ -14,4 +14,4 @@ rows = [
 [[tables]]
 title = "Master Mode"
 path = "/Master Mode"
-cols = [["Master Mode", "/Master Mode"]]
+cols = [["Level", "/Level"], ["Experience", "/Experience"], ["HP", "/HP"], ["Max HP", "/Max HP"], ["Chakra", "/Chakra"], ["Max chakra", "/Max chakra"]]

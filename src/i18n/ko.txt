@@ -74259,3 +74259,18 @@ Game screen: lives, coins and items
 
 Game screen: money, every unit's level and stats
 = 게임 화면: 돈, 모든 유닛의 레벨과 능력치
+
+Koins
+= Koins
+
+Konquest
+= Konquest
+
+Game screen: koins, Konquest missions done, wins and losses
+= 게임 화면: Koins, 완료한 Konquest 임무, 승패
+
+Chakra
+= 차크라
+
+Max chakra
+= 최대 차크라

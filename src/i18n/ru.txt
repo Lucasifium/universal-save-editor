@@ -74289,3 +74289,18 @@ Game screen: lives, coins and items
 
 Game screen: money, every unit's level and stats
 = Экран игры: деньги, уровень и характеристики каждого юнита
+
+Koins
+= Koins
+
+Konquest
+= Konquest
+
+Game screen: koins, Konquest missions done, wins and losses
+= Экран игры: Koins, пройденные миссии Konquest, победы и поражения
+
+Chakra
+= Чакра
+
+Max chakra
+= Макс. чакра

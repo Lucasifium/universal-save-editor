@@ -74291,3 +74291,18 @@ Game screen: lives, coins and items
 
 Game screen: money, every unit's level and stats
 = ゲーム画面：お金、全ユニットのレベルと能力値
+
+Koins
+= Koins
+
+Konquest
+= Konquest
+
+Game screen: koins, Konquest missions done, wins and losses
+= ゲーム画面：Koins、クリアしたKonquestミッション、勝敗数
+
+Chakra
+= チャクラ
+
+Max chakra
+= 最大チャクラ

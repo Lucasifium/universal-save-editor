@@ -74290,3 +74290,18 @@ Game screen: lives, coins and items
 
 Game screen: money, every unit's level and stats
 = Oyun ekranı: para, her birimin seviyesi ve özellikleri
+
+Koins
+= Koins
+
+Konquest
+= Konquest
+
+Game screen: koins, Konquest missions done, wins and losses
+= Oyun ekranı: Koins, tamamlanan Konquest görevleri, galibiyetler ve mağlubiyetler
+
+Chakra
+= Çakra
+
+Max chakra
+= Maks. çakra

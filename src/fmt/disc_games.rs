@@ -32,6 +32,8 @@
 //! - Super Mario Advance 4: a first block with a byte sum, then three games of 0x1000 bytes. A game
 //!   is there twice, and the sum in the first copy counts both. The bag, the coins and what lies
 //!   between them are in the order of the NES game.
+//! - Mortal Kombat: Deadly Alliance: eight profiles behind the settings, the same in the American
+//!   and European PlayStation 2 saves and the GameCube one but for where they start.
 //! - SpongeBob SquarePants: Battle for Bikini Bottom: named blocks behind an MSB-first CRC-32. The
 //!   player's block is written bit by bit behind one flag, so every number sits one bit further on.
 //!   The names and order follow the bfbb decompilation (CC0; see THIRD_PARTY_NOTICES.md).
@@ -67,6 +69,7 @@ pub const FATAL_FRAME_3: &str = "Fatal Frame III save";
 pub const TEKKEN_5: &str = "Tekken 5 save";
 pub const BATTLE_FOR_BIKINI_BOTTOM: &str = "Battle for Bikini Bottom save";
 pub const SUPER_MARIO_ADVANCE_4: &str = "Super Mario Advance 4 save";
+pub const MORTAL_KOMBAT_DA: &str = "Mortal Kombat: Deadly Alliance save";
 pub const SILENT_HILL_2: &str = "Silent Hill 2 (PlayStation 2) save";
 
 macro_rules! layout {
@@ -99,6 +102,7 @@ pub const LAYOUTS: &[Layout] = &[
     layout!(TEKKEN_5, "tekken_5", tekken_open, always, Checksum::Custom(tekken_fix)),
     layout!(BATTLE_FOR_BIKINI_BOTTOM, "battle_for_bikini_bottom", sponge_open, always, Checksum::Custom(sponge_fix)),
     layout!(SUPER_MARIO_ADVANCE_4, "super_mario_advance_4", mario_open, mario_used, Checksum::Against(mario_fix)),
+    layout!(MORTAL_KOMBAT_DA, "mortal_kombat_da", kombat_open, kombat_used, Checksum::None),
     Layout { kind: SILENT_HILL_2, text: include_str!("layouts/silent_hill_2.txt"), open: hill_open, put: Some(hill_put), used: always, checksum: Checksum::None, note: "" },
 ];
 
@@ -477,6 +481,30 @@ fn mario_fix(d: &mut Vec<u8>, was: &[u8]) {
     }
 }
 
+const KOMBAT_PROFILE: usize = 0x1FC;
+
+fn kombat_open(d: &[u8]) -> Option<Open<'_>> {
+    let (base, big) = match d.len() {
+        0x1010 => (0x2C, false),
+        0x1014 => (0x30, false),
+        0x2040 if d.starts_with(b"GMK") => (0x8AC, true),
+        _ => return None,
+    };
+    // Every profile holds the same list of single bits.
+    let ok = (0..8).all(|i| {
+        let at = base + KOMBAT_PROFILE * i;
+        (0..3).all(|k| {
+            let n = le32(d, at + 0x168 + 12 * k);
+            (if big { n.swap_bytes() } else { n }) == 0x80 << k
+        })
+    });
+    ok.then(|| plain(d, base as isize, big))?
+}
+
+fn kombat_used(s: &[u8]) -> bool {
+    s[1] != 0 && !s[1..].starts_with(b"EMPTY")
+}
+
 /// The number of golden spatulas in the block the save menu reads.
 const SPONGE_MENU: usize = 0x5C;
 const SPONGE_PLAYER: usize = 328;
@@ -689,6 +717,15 @@ mod tests {
                 d[0x626C] = 1;
             }
             TEKKEN_5 => d = vec![0; TEKKEN_SUM + 4],
+            MORTAL_KOMBAT_DA => {
+                d = vec![0; 0x1010];
+                for (i, p) in d[0x2C..].chunks_exact_mut(KOMBAT_PROFILE).enumerate() {
+                    p[1..6].copy_from_slice(if i == 0 { b"RIVAL" } else { b"EMPTY" });
+                    for k in 0..3 {
+                        put32(p, 0x168 + 12 * k, 0x80 << k);
+                    }
+                }
+            }
             SUPER_MARIO_ADVANCE_4 => {
                 d = vec![0; 0x1_0000];
                 d[..8].copy_from_slice(b"SMA4MWE0");
@@ -752,6 +789,7 @@ mod tests {
             NARUTO_UN5 => ("/Master Mode/Fighter 1/Level", 30.into()),
             FATAL_FRAME_3 => ("/Items/Herbal Medicine", 9.into()),
             TEKKEN_5 => ("/General/Fight money", 5_000_000.into()),
+            MORTAL_KOMBAT_DA => ("/Slot 1/Koins/Jade/Held", 5_000.into()),
             SUPER_MARIO_ADVANCE_4 => ("/Slot 2/Items/Place 3/Item", "P-Wing".into()),
             BATTLE_FOR_BIKINI_BOTTOM => ("/General/Shiny objects", 99_999.into()),
             SILENT_HILL_2 => ("/Items/Health drinks", 12.into()),
