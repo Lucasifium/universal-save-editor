@@ -1,0 +1,43 @@
+name = "Heroes of Might and Magic"
+tab = "Players"
+accent = [150, 110, 50]
+kind = "Heroes of Might and Magic save"
+markers = ["/Players", "/Heroes"]
+subtitle = '''Close the game first.'''
+
+[[tables]]
+title = "Players"
+path = "/Players"
+cols = [
+    ["Wood", "/Wood"],
+    ["Mercury", "/Mercury"],
+    ["Ore", "/Ore"],
+    ["Sulfur", "/Sulfur"],
+    ["Crystal", "/Crystal"],
+    ["Gems", "/Gems"],
+    ["Gold", "/Gold"],
+]
+
+[[tables]]
+title = "Heroes"
+path = "/Heroes"
+cols = [
+    ["Owner", "/Owner"],
+    ["Level", "/Level"],
+    ["Experience", "/Experience"],
+    ["Attack", "/Attack"],
+    ["Defense", "/Defense"],
+    ["Spell power", "/Spell power"],
+    ["Knowledge", "/Knowledge"],
+]
+
+[[tables]]
+title = "Armies"
+path = "/Armies"
+cols = [
+    ["Troop 1", "/Troop 1"],
+    ["Troop 2", "/Troop 2"],
+    ["Troop 3", "/Troop 3"],
+    ["Troop 4", "/Troop 4"],
+    ["Troop 5", "/Troop 5"],
+]

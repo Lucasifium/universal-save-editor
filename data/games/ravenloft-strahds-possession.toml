@@ -1,0 +1,39 @@
+name = "Ravenloft: Strahd's Possession"
+tab = "Party"
+accent = [120, 50, 70]
+kind = "Ravenloft: Strahd's Possession save"
+markers = ["/Characters", "/Attributes"]
+subtitle = '''Close the game first.'''
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+cols = [
+    ["Class", "/Class"],
+    ["Hit points", "/Hit points"],
+    ["Max hit points", "/Max hit points"],
+]
+
+[[tables]]
+title = "Attributes"
+path = "/Attributes"
+cols = [
+    ["Strength", "/Strength"],
+    ["Intelligence", "/Intelligence"],
+    ["Wisdom", "/Wisdom"],
+    ["Dexterity", "/Dexterity"],
+    ["Constitution", "/Constitution"],
+    ["Charisma", "/Charisma"],
+]
+
+[[tables]]
+title = "Experience"
+path = "/Experience"
+cols = [
+    ["Level", "/Level"],
+    ["Experience", "/Experience"],
+    ["Second class level", "/Second class level"],
+    ["Second class experience", "/Second class experience"],
+    ["Third class level", "/Third class level"],
+    ["Third class experience", "/Third class experience"],
+]

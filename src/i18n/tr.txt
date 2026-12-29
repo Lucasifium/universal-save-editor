@@ -73753,11 +73753,11 @@ Potions and grenades
 PlayerSaveSlot files from %LOCALAPPDATA%\CrashBandicoot4\Saved\SaveGames. Lives and Wumpa Fruit, the skins, and the gems and relics of every level played. Close the game first.
 = %LOCALAPPDATA%\CrashBandicoot4\Saved\SaveGames klasöründeki PlayerSaveSlot dosyaları. Canlar ve Wumpa meyveleri, görünümler ve oynanan her bölümün mücevherleri ile yadigârları. Önce oyunu kapatın.
 
-game.sav from steamapps\common\Troubleshooter\Release\bin\saves. The company's money, statements, crafting materials and combat supplies. Close the game first.
-= steamapps\common\Troubleshooter\Release\bin\saves klasöründeki game.sav. Şirketin parası, ifadeleri, üretim malzemeleri ve savaş malzemeleri. Önce oyunu kapatın.
+game.sav from steamapps\common\Troubleshooter\Release\bin\saves. The company's money. Statements, crafting materials and combat supplies are shown. Close the game first.
+= steamapps\common\Troubleshooter\Release\bin\saves klasöründeki game.sav. Şirketin parası. İfadeler, üretim malzemeleri ve savaş malzemeleri yalnızca görüntülenir. Önce oyunu kapatın.
 
-Game screen: money, statements, crafting materials, potions and grenades
-= Oyun ekranı: para, ifadeler, üretim malzemeleri, iksirler ve el bombaları
+Game screen: money, with statements, crafting materials, potions and grenades to look at
+= Oyun ekranı: para ve yalnızca görüntülenen ifadeler, üretim malzemeleri, iksirler ve el bombaları
 
 40% of the Wumpa Fruit
 = Wumpa meyvelerinin %40'i
@@ -73768,8 +73768,8 @@ Game screen: money, statements, crafting materials, potions and grenades
 80% of the Wumpa Fruit
 = Wumpa meyvelerinin %80'i
 
-SaveGame files from Documents\My Games\Bates\Saved\SaveGames. The traits of each character, and their relationships to look at. The save numbers the characters and traits instead of naming them. Close the game first.
-= Documents\My Games\Bates\Saved\SaveGames klasöründeki SaveGame dosyaları. Her karakterin özellikleri ve yalnızca görüntülenen ilişkileri. Kayıt, karakterleri ve özellikleri adlandırmak yerine numaralandırır. Önce oyunu kapatın.
+SaveGame files from Documents\My Games\Bates\Saved\SaveGames. Clues and collectibles you have found. The traits and relationships of each character are shown. The save numbers the characters and traits instead of naming them. Close the game first.
+= Documents\My Games\Bates\Saved\SaveGames klasöründeki SaveGame dosyaları. Bulunan ipuçları ve koleksiyon parçaları. Her karakterin özellikleri ve ilişkileri yalnızca görüntülenir. Kayıt, karakterleri ve özellikleri adlandırmak yerine numaralandırır. Önce oyunu kapatın.
 
 The .sav files in %LOCALAPPDATA%\O2\Saved\SaveGames. Green and red helidium, the level of weapon modules, skills and health. The other things you carry are shown. Close the game first.
 = %LOCALAPPDATA%\O2\Saved\SaveGames klasöründeki .sav dosyaları. Yeşil ve kırmızı helidyum, silah modüllerinin seviyesi, beceriler ve sağlık. Taşıdığınız diğer şeyler yalnızca gösterilir. Önce oyunu kapatın.
@@ -73780,8 +73780,8 @@ Game screen: lives, Wumpa Fruit, the skins, and the gems, relics and tapes of ev
 Game screen: green and red helidium, weapon module upgrades, skills and health
 = Oyun ekranı: yeşil ve kırmızı helidyum, silah modülü yükseltmeleri, beceriler ve sağlık
 
-Game screen: the traits of each character, and their relationships to look at
-= Oyun ekranı: her karakterin özellikleri ve yalnızca görüntülenen ilişkileri
+Game screen: clues and collectibles, with the traits and relationships of each character to look at
+= Oyun ekranı: ipuçları ve koleksiyon parçaları, yalnızca görüntülenen karakter özellikleri ve ilişkileri
 
 Character 7
 = Karakter 7
@@ -75732,9 +75732,6 @@ VR
 Midas's Testament
 = Midas's Testament
 
-<save>.vms or .dci
-= <kayıt>.vms veya .dci
-
 BASLUS-21503GODHD000 and up inside the save folder
 = Kayıt klasöründeki BASLUS-21503GODHD000 ve sonrası
 
@@ -76599,9 +76596,6 @@ Mixes
 Two-player games
 = İki kişilik oyunlar
 
-Minigames
-= Mini oyunlar
-
 Microgames
 = Mikro oyunlar
 
@@ -77114,3 +77108,87 @@ data0001.bin and up
 
 data0000.bin and up
 = data0000.bin ve sonrası
+
+Ankhs
+= Ankhlar
+
+Death ray
+= Ölüm ışını
+
+Fighter level
+= Fighter seviyesi
+
+Fire bombs
+= Yangın bombaları
+
+Light saber
+= Işın kılıcı
+
+Mage experience
+= Mage deneyimi
+
+Mage level
+= Mage seviyesi
+
+Money (hundreds)
+= Para (yüzlük)
+
+Next extra life at
+= Sonraki ek can puanı
+
+Nukes
+= Nükleer bombalar
+
+Plasma rifle
+= Plazma tüfeği
+
+Rogue experience
+= Rogue deneyimi
+
+Rogue level
+= Rogue seviyesi
+
+Troop 1
+= Birlik 1
+
+Troop 2
+= Birlik 2
+
+Troop 3
+= Birlik 3
+
+Troop 4
+= Birlik 4
+
+Troop 5
+= Birlik 5
+
+Game screen: gold, experience, hit points, mana and attributes
+= Oyun ekranı: altın, deneyim, can puanları, mana ve nitelikler
+
+Game screen: health, bolts, nukes, potions and keys
+= Oyun ekranı: can, yıldırımlar, nükleer bombalar, iksirler ve anahtarlar
+
+Game screen: hit points, attributes, levels and experience of the party
+= Oyun ekranı: grubun can puanları, nitelikleri, seviyeleri ve deneyimi
+
+Game screen: hit points, magic, skill levels and experience of the party
+= Oyun ekranı: grubun can puanları, büyüsü, beceri seviyeleri ve deneyimi
+
+Game screen: lives, gems and score
+= Oyun ekranı: can hakkı, mücevherler ve puan
+
+Game screen: lives, health, ankhs, score and difficulty
+= Oyun ekranı: can hakkı, can, ankhlar, puan ve zorluk
+
+Game screen: minutes left and hit points
+= Oyun ekranı: kalan dakika ve can puanları
+
+Game screen: the experience of every unit
+= Oyun ekranı: her birliğin deneyimi
+
+Game screen: the money and loan of every company
+= Oyun ekranı: her şirketin parası ve kredisi
+
+Game screen: the resources of every player, and the experience, skills and armies of every hero
+= Oyun ekranı: her oyuncunun kaynakları ve her kahramanın deneyimi, becerileri ve orduları

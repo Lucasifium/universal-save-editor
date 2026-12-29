@@ -73722,11 +73722,11 @@ Potions and grenades
 PlayerSaveSlot files from %LOCALAPPDATA%\CrashBandicoot4\Saved\SaveGames. Lives and Wumpa Fruit, the skins, and the gems and relics of every level played. Close the game first.
 = %LOCALAPPDATA%\CrashBandicoot4\Saved\SaveGames의 PlayerSaveSlot 파일입니다. 목숨과 움파 열매, 스킨, 플레이한 레벨별 보석과 유물이 있습니다. 먼저 게임을 종료하세요.
 
-game.sav from steamapps\common\Troubleshooter\Release\bin\saves. The company's money, statements, crafting materials and combat supplies. Close the game first.
-= steamapps\common\Troubleshooter\Release\bin\saves의 game.sav입니다. 회사의 돈, 진술서, 제작 재료, 전투 소모품이 있습니다. 먼저 게임을 종료하세요.
+game.sav from steamapps\common\Troubleshooter\Release\bin\saves. The company's money. Statements, crafting materials and combat supplies are shown. Close the game first.
+= steamapps\common\Troubleshooter\Release\bin\saves의 game.sav입니다. 회사의 돈을 바꿀 수 있습니다. 진술서, 제작 재료, 전투 소모품은 볼 수만 있습니다. 먼저 게임을 종료하세요.
 
-Game screen: money, statements, crafting materials, potions and grenades
-= 게임 화면: 돈, 진술서, 제작 재료, 물약, 수류탄
+Game screen: money, with statements, crafting materials, potions and grenades to look at
+= 게임 화면: 돈, 볼 수만 있는 진술서, 제작 재료, 물약, 수류탄
 
 40% of the Wumpa Fruit
 = 움파 열매 40%
@@ -73737,8 +73737,8 @@ Game screen: money, statements, crafting materials, potions and grenades
 80% of the Wumpa Fruit
 = 움파 열매 80%
 
-SaveGame files from Documents\My Games\Bates\Saved\SaveGames. The traits of each character, and their relationships to look at. The save numbers the characters and traits instead of naming them. Close the game first.
-= Documents\My Games\Bates\Saved\SaveGames의 SaveGame 파일입니다. 캐릭터별 성격을 바꿀 수 있고 관계는 볼 수만 있습니다. 세이브에는 캐릭터와 성격이 이름 대신 번호로 저장됩니다. 먼저 게임을 종료하세요.
+SaveGame files from Documents\My Games\Bates\Saved\SaveGames. Clues and collectibles you have found. The traits and relationships of each character are shown. The save numbers the characters and traits instead of naming them. Close the game first.
+= Documents\My Games\Bates\Saved\SaveGames의 SaveGame 파일입니다. 찾은 단서와 수집품을 바꿀 수 있습니다. 캐릭터별 성격과 관계는 볼 수만 있습니다. 세이브에는 캐릭터와 성격이 이름 대신 번호로 저장됩니다. 먼저 게임을 종료하세요.
 
 The .sav files in %LOCALAPPDATA%\O2\Saved\SaveGames. Green and red helidium, the level of weapon modules, skills and health. The other things you carry are shown. Close the game first.
 = %LOCALAPPDATA%\O2\Saved\SaveGames의 .sav 파일입니다. 초록과 빨간 헬리듐, 무기 모듈 레벨, 기술, 체력이 있습니다. 그 밖의 소지품은 표시만 됩니다. 먼저 게임을 종료하세요.
@@ -73749,8 +73749,8 @@ Game screen: lives, Wumpa Fruit, the skins, and the gems, relics and tapes of ev
 Game screen: green and red helidium, weapon module upgrades, skills and health
 = 게임 화면: 초록과 빨간 헬리듐, 무기 모듈 강화, 기술, 체력
 
-Game screen: the traits of each character, and their relationships to look at
-= 게임 화면: 캐릭터별 성격과 볼 수만 있는 관계
+Game screen: clues and collectibles, with the traits and relationships of each character to look at
+= 게임 화면: 단서와 수집품, 볼 수만 있는 캐릭터별 성격과 관계
 
 Character 7
 = 캐릭터 7
@@ -75701,9 +75701,6 @@ VR
 Midas's Testament
 = Midas's Testament
 
-<save>.vms or .dci
-= <저장>.vms 또는 .dci
-
 BASLUS-21503GODHD000 and up inside the save folder
 = 저장 폴더 안의 BASLUS-21503GODHD000 및 그 이후
 
@@ -76568,9 +76565,6 @@ Mixes
 Two-player games
 = 2인용 게임
 
-Minigames
-= 미니게임
-
 Microgames
 = 마이크로게임
 
@@ -77083,3 +77077,87 @@ data0001.bin and up
 
 data0000.bin and up
 = data0000.bin 및 그 이후
+
+Ankhs
+= 앙크
+
+Death ray
+= 죽음의 광선
+
+Fighter level
+= 파이터 레벨
+
+Fire bombs
+= 화염 폭탄
+
+Light saber
+= 광선검
+
+Mage experience
+= 메이지 경험치
+
+Mage level
+= 메이지 레벨
+
+Money (hundreds)
+= 돈(백 단위)
+
+Next extra life at
+= 다음 추가 목숨 점수
+
+Nukes
+= 핵폭탄
+
+Plasma rifle
+= 플라스마 소총
+
+Rogue experience
+= 로그 경험치
+
+Rogue level
+= 로그 레벨
+
+Troop 1
+= 부대 1
+
+Troop 2
+= 부대 2
+
+Troop 3
+= 부대 3
+
+Troop 4
+= 부대 4
+
+Troop 5
+= 부대 5
+
+Game screen: gold, experience, hit points, mana and attributes
+= 게임 화면: 금, 경험치, 히트 포인트, 마나, 능력치
+
+Game screen: health, bolts, nukes, potions and keys
+= 게임 화면: 체력, 볼트, 핵폭탄, 물약, 열쇠
+
+Game screen: hit points, attributes, levels and experience of the party
+= 게임 화면: 파티의 히트 포인트, 능력치, 레벨, 경험치
+
+Game screen: hit points, magic, skill levels and experience of the party
+= 게임 화면: 파티의 히트 포인트, 마법, 기술 레벨, 경험치
+
+Game screen: lives, gems and score
+= 게임 화면: 목숨, 보석, 점수
+
+Game screen: lives, health, ankhs, score and difficulty
+= 게임 화면: 목숨, 체력, 앙크, 점수, 난이도
+
+Game screen: minutes left and hit points
+= 게임 화면: 남은 시간과 히트 포인트
+
+Game screen: the experience of every unit
+= 게임 화면: 모든 부대의 경험치
+
+Game screen: the money and loan of every company
+= 게임 화면: 모든 회사의 돈과 대출금
+
+Game screen: the resources of every player, and the experience, skills and armies of every hero
+= 게임 화면: 모든 플레이어의 자원과 모든 영웅의 경험치, 기술, 군대

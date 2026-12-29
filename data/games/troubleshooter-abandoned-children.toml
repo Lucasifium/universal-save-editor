@@ -3,7 +3,7 @@ tab = "Company"
 accent = [60, 130, 190]
 kind = "SQLite database"
 markers = ["/company/0/Vill", "/masteryMaster/0/masterName"]
-subtitle = '''game.sav from steamapps\common\Troubleshooter\Release\bin\saves. The company's money, statements, crafting materials and combat supplies. Close the game first.'''
+subtitle = '''game.sav from steamapps\common\Troubleshooter\Release\bin\saves. The company's money. Statements, crafting materials and combat supplies are shown. Close the game first.'''
 tiles = [["Money", "/company/0/Vill"]]
 
 [[sections]]
