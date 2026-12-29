@@ -5,7 +5,7 @@ kind = "Sonic the Hedgehog 2006 save"
 markers = ["/Stories/Sonic's story/Lives"]
 subtitle = "Close the game first."
 tiles = [
-    ["Rings", "/Stories/Sonic's story/Rings"],
+    ["Gold rings", "/Stories/Sonic's story/Rings"],
     ["Lives", "/Stories/Sonic's story/Lives"],
 ]
 
@@ -13,21 +13,21 @@ tiles = [
 title = "Sonic's story"
 rows = [
     ["Lives", "/Stories/Sonic's story/Lives"],
-    ["Rings", "/Stories/Sonic's story/Rings"],
+    ["Gold rings", "/Stories/Sonic's story/Rings"],
 ]
 
 [[sections]]
 title = "Shadow's story"
 rows = [
     ["Lives", "/Stories/Shadow's story/Lives"],
-    ["Rings", "/Stories/Shadow's story/Rings"],
+    ["Gold rings", "/Stories/Shadow's story/Rings"],
 ]
 
 [[sections]]
 title = "Silver's story"
 rows = [
     ["Lives", "/Stories/Silver's story/Lives"],
-    ["Rings", "/Stories/Silver's story/Rings"],
+    ["Gold rings", "/Stories/Silver's story/Rings"],
 ]
 
 [[sections]]
