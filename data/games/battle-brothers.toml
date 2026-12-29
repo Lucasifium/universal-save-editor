@@ -1,0 +1,53 @@
+name = "Battle Brothers"
+tab = "Company"
+accent = [140, 100, 60]
+kind = "Battle Brothers save"
+markers = ["/Mercenaries"]
+subtitle = '''A .sav from Documents\Battle Brothers\savegames. The company's crowns and supplies, and every mercenary. Close the game first.'''
+tiles = [
+    ["Crowns", "/Company/Crowns"],
+    ["Tools", "/Company/Tools"],
+]
+
+[[lists]]
+title = "Company"
+path = "/Company"
+shape = "map"
+
+[[tables]]
+title = "Mercenaries"
+path = "/Mercenaries"
+cols = [
+    ["Level", "/Level"],
+    ["Experience", "/Experience"],
+    ["Perk points", "/Perk points"],
+    ["Level-ups to spend", "/Level-ups to spend"],
+]
+
+[[tables]]
+title = "Attributes"
+path = "/Attributes"
+cols = [
+    ["Hitpoints", "/Hitpoints"],
+    ["Resolve", "/Resolve"],
+    ["Fatigue", "/Fatigue"],
+    ["Initiative", "/Initiative"],
+    ["Melee skill", "/Melee skill"],
+    ["Ranged skill", "/Ranged skill"],
+    ["Melee defense", "/Melee defense"],
+    ["Ranged defense", "/Ranged defense"],
+]
+
+[[tables]]
+title = "Talent stars"
+path = "/Talent stars"
+cols = [
+    ["Hitpoints", "/Hitpoints"],
+    ["Resolve", "/Resolve"],
+    ["Fatigue", "/Fatigue"],
+    ["Initiative", "/Initiative"],
+    ["Melee skill", "/Melee skill"],
+    ["Ranged skill", "/Ranged skill"],
+    ["Melee defense", "/Melee defense"],
+    ["Ranged defense", "/Ranged defense"],
+]

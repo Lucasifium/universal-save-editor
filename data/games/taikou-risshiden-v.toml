@@ -1,0 +1,29 @@
+name = "Taikou Risshiden V"
+tab = "Hero"
+accent = [180, 120, 50]
+kind = "Taikou Risshiden V save"
+markers = ["/Hero/Savings", "/Castles"]
+subtitle = '''A .TR5 save. Your money and savings, and the garrison of every castle. Close the game first.'''
+tiles = [
+    ["Money", "/Hero/Money"],
+    ["Savings", "/Hero/Savings"],
+]
+
+[[lists]]
+title = "Hero"
+path = "/Hero"
+shape = "map"
+
+[[tables]]
+title = "Castles"
+path = "/Castles"
+cols = [
+    ["Soldiers", "/Soldiers"],
+    ["Food", "/Food"],
+    ["Money", "/Money"],
+    ["Morale", "/Morale"],
+    ["Training", "/Training"],
+    ["Guns", "/Guns"],
+    ["Horses", "/Horses"],
+    ["Cannons", "/Cannons"],
+]
