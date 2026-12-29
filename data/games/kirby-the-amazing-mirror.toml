@@ -1,0 +1,31 @@
+name = "Kirby & The Amazing Mirror"
+tab = "Kirby"
+accent = [240, 130, 170]
+kind = "Kirby & The Amazing Mirror save"
+markers = []
+subtitle = "The .sav file of an emulator or flash cart."
+
+[[tables]]
+title = "Status"
+path = "/Status"
+cols = [["Slot 1", "/Slot 1"], ["Slot 2", "/Slot 2"], ["Slot 3", "/Slot 3"]]
+
+[[tables]]
+title = "Mirror Shards"
+path = "/Mirror Shards"
+cols = [["Slot 1", "/Slot 1"], ["Slot 2", "/Slot 2"], ["Slot 3", "/Slot 3"]]
+
+[[tables]]
+title = "Spray paint"
+path = "/Spray paint"
+cols = [["Slot 1", "/Slot 1"], ["Slot 2", "/Slot 2"], ["Slot 3", "/Slot 3"]]
+
+[[tables]]
+title = "Music"
+path = "/Music"
+cols = [["Slot 1", "/Slot 1"], ["Slot 2", "/Slot 2"], ["Slot 3", "/Slot 3"]]
+
+[[tables]]
+title = "Big chests"
+path = "/Big chests"
+cols = [["Slot 1", "/Slot 1"], ["Slot 2", "/Slot 2"], ["Slot 3", "/Slot 3"]]

@@ -398,6 +398,8 @@ pub enum Layer {
     DsssPlain,
     /// Borderlands 4: AES-256-ECB under the Steam account's key around zlib, Adler-32 and length.
     Bl4 { user: Vec<u8> },
+    /// Overcooked! 2: the Steam ID its key is made from and the random start value.
+    Overcooked2 { account: u64, start: [u8; 16] },
     /// Animal Crossing: New Horizons: AES-CTR with the key in the header file beside the save.
     Acnh { header: Vec<u8> },
     /// Samurai Warriors 5: AES-128-CBC keyed by the Steam account number, the IV seed kept.
@@ -703,6 +705,7 @@ impl Layer {
             Layer::Autostrong { game } => format!("{} save encryption", fmt::autostrong::GAMES[*game].title),
             Layer::DsssPlain => "Capcom save checksum".into(),
             Layer::Bl4 { .. } => "Borderlands 4 save encryption".into(),
+            Layer::Overcooked2 { .. } => "Overcooked! 2 save encryption".into(),
             Layer::Acnh { .. } => "Animal Crossing save encryption".into(),
             Layer::Sw5 { .. } => "Samurai Warriors 5 save encryption".into(),
             Layer::Sow { .. } => "Shadow of War save encryption (checksum written again)".into(),
@@ -1844,6 +1847,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::Autostrong { game } => fmt::autostrong::encrypt(&data, *game)?,
         Layer::DsssPlain => fmt::ree::seal_plain(&data)?,
         Layer::Bl4 { user } => fmt::bl4::encrypt(&data, user)?,
+        Layer::Overcooked2 { account, start } => fmt::overcooked2::encrypt(&data, *account, *start),
         Layer::Acnh { header } => fmt::acnh::crypt(&data, header)?,
         Layer::Sw5 { account, seed } => fmt::sw5::encrypt(&data, *account, *seed)?,
         Layer::Sow { user } => fmt::sow::encrypt(&data, *user),
@@ -2699,6 +2703,14 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
             return Some((Layer::Sw5 { account, seed: fmt::sw5::seed(data) }, plain));
         }
         ctx.hint = Some(tx("This looks like a Samurai Warriors 5 save, but none of the Steam accounts on this computer opens it. Open it from its own folder (keep steam_autocloud.vdf beside it) or enter your Steam ID in Tools \u{203A} Decrypt with password.").into());
+    }
+    if fmt::overcooked2::looks(data) {
+        let ids = fmt::overcooked2::accounts(&ctx.opts.path.clone().unwrap_or_default(), ree_accounts(ctx));
+        if let Some((account, plain)) = fmt::overcooked2::find(data, &ids) {
+            return Some((Layer::Overcooked2 { account, start: data[..16].try_into().ok()? }, plain));
+        }
+        ctx.hint = Some(tx("This is an encrypted Overcooked! 2 save. Open it from its own folder (Overcooked2\\<Steam ID>) or enter your Steam ID (17 digits) in Tools \u{203A} Decrypt with password.").into());
+        return None;
     }
     if ctx.opts.ext == "sav" && data.len() >= 32 && data.len() % 16 == 0 {
         let mut ids: Vec<Vec<u8>> = ctx.opts.password.as_deref().and_then(fmt::bl4::typed_id).into_iter().collect();
