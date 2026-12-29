@@ -2,6 +2,30 @@
 
 ## Unreleased
 
+- Bloodstained: Ritual of the Night: a new screen for coins, health and magic, the rank and grade of every shard, and the bag, with weapons, armor, food and materials to add.
+- New game: Over the Hill (the distance of each vehicle, and the areas).
+- New game: SIGNALIS (health, healing items, ammunition and the rounds in each weapon, read from the picture the save is kept in).
+- New game: Stray (badges and memories to tick).
+- New game: Totally Accurate Battle Simulator (secret and legacy units to unlock).
+- New game: Ultimate Chicken Horse (characters, levels and statistics).
+- New game: CONSCRIPT (health, cigarettes, scrap, ink and the bag).
+- New game: Dungeons 2 (the gold on each tile of the dungeon).
+- New game: Aragami (the results of every level, skills, scrolls and statistics).
+- New console game: FAST Racing NEO on Wii U (vehicles, leagues and the jukebox).
+- New game: Hell Pie (horns, levels, challenges and teleporters to unlock).
+- New game: The Baby in Yellow (chapters and skins to unlock).
+- New game: SpaceChem (every assignment and its results).
+- New game: Xenonauts 2 (funds, operation points, regions and every soldier's stats).
+- New game: Blood West (health, stamina and the stacks in the bag).
+- New game: Prodeus (health, armor, ore and the moves from the shop).
+- New game: Dungeons 4 (the gold, evilness and mana in store).
+- New game: Endling: Extinction is Forever (how hungry the cubs are, and the results).
+- New game: InfraSpace (resources, research and the rules of the world).
+- New game: Kill It With Fire (equipment, upgrades and batteries to add, and challenge results).
+- New game: SuperTux (lives, coins, the bonus and the levels solved).
+- New game: The Greatest Penguin Heist of All Time (money, items and clothing).
+- New game: The Rogue Prince of Persia (spirit shards, skill points and the current run).
+- New game: Vampire Crawlers (coins, power-ups, characters and the gem slots of each card).
 - Adam's Venture: Origins: a screen for the levels you can play.
 - Bubble Bobble 4 Friends: a screen for skill levels and the progress of each area.
 - James Cameron's Avatar: The Game: a screen for points earned and conquest points.
@@ -24,7 +48,7 @@
 - New game: Evil Under the Sun (the state of the story).
 - New game: Ghost Recon: Desert Siege (the skills of every soldier).
 - New game: Ghost Recon: Island Thunder (the skills of every soldier).
-- New game: Heretic (health, armor, ammo, weapons and artifacts).
+- New game: Heretic (health, armor, ammo, weapons, keys and artifacts), from the original .HSG saves or the .dsg saves of Doom Legacy.
 - New game: Mercedes-Benz World Racing (score, cars, tracks and missions).
 - New game: Murder on the Orient Express (the state of the story).
 - New game: Quake II: Ground Zero (armor, ammo and weapons).
@@ -139,6 +163,7 @@
 - Red Dead Redemption 2: PlayStation 4 saves open and edit.
 - Resident Evil 0 and Resident Evil HD Remaster: Switch saves open and edit.
 - Resident Evil 5 and 6: PlayStation 4 saves open and edit.
+- New games: Airline Tycoon First Class, Army of Two (PlayStation 3), Call of Cthulhu: The Wasted Land, City Car Driving 2.0, Conspiracy: Weapons of Mass Destruction, Constantine, Creepy Tale, Dinner With an Owl, Dragon Quest VI (Nintendo DS), Grand Theft Auto: London 1969, Hidden & Dangerous 2 (with Sabre Squadron), Hidden Paws, Mayhem Brawler, NASCAR Heat 3, Outlast, Theos: Cities of Myth and V.I.P.
 - New games: 10 Million Pixels, A Juggler's Tale, BIOS, Bright Memory, Cloud Cutter, DC's Justice League: Cosmic Chaos, Deer Hunter: Reloaded, Doors: Paradox, Frontline Zed, Gemini: Heroes Reborn, Hoa, Lego Builder's Journey, Metal Garden, REZ PLZ, Serial Cleaner, Slotbound and The Long Return.
 - New game screens for Antonball Deluxe, Astrea, Clickpocalypse II, Dressmaker, Dustland Delivery, EverSiege, Godzilla: Destroy All Monsters Melee Remastered, Hoop Land, Ikenfell, Invokyr, Pokémon Gamma Emerald, Sonic Project '06, theHunter: Primal, Tidy Up Together and Tunnet, and Bounty of One's gold nuggets.
 - SpongeBob: Battle for Bikini Bottom Rehydrated: a save with no socks yet opens on the game's screen.

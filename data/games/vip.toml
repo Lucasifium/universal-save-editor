@@ -1,0 +1,17 @@
+name = "V.I.P."
+tab = "Score"
+accent = [220, 90, 140]
+kind = "V.I.P. save"
+markers = ["/Score/Score"]
+subtitle = '''vip<number>.sav. The score. Close the game first.'''
+tiles = [
+    ["Score", "/Score/Score"],
+]
+
+[[sections]]
+title = "Score"
+rows = [
+    ["Score", "/Score/Score"],
+    ["Total score", "/Score/Total score"],
+    ["Time", "/Score/Time"],
+]

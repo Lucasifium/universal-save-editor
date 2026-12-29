@@ -1,0 +1,27 @@
+name = "InfraSpace"
+tab = "Colony"
+accent = [70, 150, 200]
+kind = "InfraSpace save"
+markers = ["/Resources", "/Research"]
+subtitle = '''A .sav file from %USERPROFILE%\AppData\LocalLow\Dionic Software\InfraSpace\saves. The colony's resources, the research and the rules of the world. Close the game first.'''
+tiles = [["Concrete", "/Resources/Concrete"], ["Steel", "/Resources/Steel"], ["Adamantine", "/Resources/Adamantine"]]
+
+[[sections]]
+title = "Resources"
+rows = [["Concrete", "/Resources/Concrete"], ["Steel", "/Resources/Steel"], ["Cars", "/Resources/Cars"], ["Adamantine", "/Resources/Adamantine"]]
+
+[[sections]]
+title = "Rules"
+rows = [
+    ["No building costs", "/Rules/No building costs"],
+    ["All research unlocked", "/Rules/All research unlocked"],
+    ["All upgrades unlocked", "/Rules/All upgrades unlocked"],
+    ["All needs satisfied", "/Rules/All needs satisfied"],
+    ["Traffic is only visual", "/Rules/Traffic is only visual"],
+    ["Trucks make round trips", "/Rules/Trucks make round trips"],
+]
+
+[[lists]]
+title = "Research points"
+path = "/Research"
+shape = "map"

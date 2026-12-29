@@ -1,0 +1,11 @@
+name = "Dungeons 4"
+tab = "Dungeon"
+accent = [140, 40, 90]
+kind = "Dungeons 4 save"
+markers = ["/Stores"]
+subtitle = '''A .d4 file. The gold, evilness and mana in store, up to what there is room for. Close the game first.'''
+tiles = [["Gold", "/Stores/Gold"], ["Evilness", "/Stores/Evilness"], ["Mana", "/Stores/Mana"]]
+
+[[sections]]
+title = "Stores"
+rows = [["Gold", "/Stores/Gold"], ["Evilness", "/Stores/Evilness"], ["Mana", "/Stores/Mana"]]

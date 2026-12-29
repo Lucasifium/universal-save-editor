@@ -25,6 +25,10 @@
 //!   zeros up to a fixed file size.
 //! - Switch versions of Rogue Legacy and Salt and Sanctuary: a `BLOB` of the game's files.
 //! - Inscryption on Switch: JSON that holds the game's files as lists of bytes; the save is opened.
+//! - The Rogue Prince of Persia: see `rogue_prince`.
+//! - CONSCRIPT: GameMaker's hexadecimal text of a list that holds one text, which is JSON.
+//! - InfraSpace: lines with the version, the map and the date, then JSON.
+//! - Xenonauts 2: see `xenonauts2`.
 //! - Minecraft Dungeons on Switch: JSON with the end of a longer, older save left after it.
 
 use super::bytes::size_at;
@@ -95,6 +99,13 @@ pub enum Frame {
     FileList { file: Arc<Vec<u8>>, from: usize, to: usize },
     /// What follows the JSON.
     JsonLeftover(Arc<Vec<u8>>),
+    /// The whole file.
+    RoguePrince(Arc<Vec<u8>>),
+    GameMakerText,
+    /// The lines in front.
+    InfraSpace(Arc<Vec<u8>>),
+    /// What is in front of the packed world and after it.
+    Xenonauts2(Arc<(Vec<u8>, Vec<u8>)>),
 }
 
 impl Frame {
@@ -129,6 +140,10 @@ impl Frame {
             Frame::SwitchBlob { .. } => "Switch save file holding the game's files",
             Frame::JsonLeftover(_) => "JSON with old bytes after it",
             Frame::FileList { .. } => "Switch save file holding the game's files",
+            Frame::RoguePrince(_) => "Text in parts, padded to a fixed size",
+            Frame::GameMakerText => "GameMaker list of one text",
+            Frame::InfraSpace(_) => "InfraSpace header",
+            Frame::Xenonauts2(_) => "World packed inside JSON (gzip)",
         }
     }
 }
@@ -139,8 +154,17 @@ pub fn open(d: &[u8]) -> Option<(Frame, Vec<u8>)> {
     }
     match d {
         [b'{', b'"', b'b', b'o', b'n', b'u', b's', b'_', ..] => json_leftover(d),
+        [b'{', b'"', b'v', b'e', b'r', b's', b'i', b'o', b'n', b'"', b':', ..] => match super::xenonauts2::open(d) {
+            Some((front, world, rest)) => Some((Frame::Xenonauts2(Arc::new((front, rest))), world)),
+            None => json_lines(d).or_else(|| bare_keys(d)),
+        },
         [b'{', b'"', b'_', b'f', b'i', b'l', b'e', b's', ..] => file_list(d),
         [b'1', b'0', b't', b'c', ..] => ten_tons(d),
+        [b'2', b'F', b'0', b'1', .., 0] => gamemaker_text(d).map(|x| (Frame::GameMakerText, x)),
+        [b'I', b'n', b'f', b'r', b'a', b'S', b'p', b'a', b'c', b'e', b'\n', ..] => {
+            let at = d.get(..d.len().min(400))?.windows(2).position(|w| w == b"\n{")? + 1;
+            Some((Frame::InfraSpace(Arc::new(d[..at].to_vec())), d[at..].to_vec()))
+        }
         [b'1', b'0', b'T', b'O', ..] => Some((Frame::TenTonsSecret, super::tentons::open(d)?)),
         // One or two closing NULs are a terminator, not a block of a fixed size.
         [b'<', b'?', b'x', b'm', b'l', ..] if d.ends_with(&[0; 16]) => {
@@ -174,7 +198,7 @@ pub fn open(d: &[u8]) -> Option<(Frame, Vec<u8>)> {
             let plain = xor(d);
             super::gk::looks(&plain).then_some((Frame::PunchClub2, plain))
         }
-        _ => learn_true(d).or_else(|| size_lz4(d)),
+        _ => super::rogue_prince::open(d).map(|x| (Frame::RoguePrince(Arc::new(d.to_vec())), x)).or_else(|| learn_true(d)).or_else(|| size_lz4(d)),
     }
 }
 
@@ -204,6 +228,16 @@ pub fn pack(f: &Frame, d: &[u8]) -> Result<Vec<u8>, String> {
             Ok([&file[..*from], data.as_bytes(), &file[*to..]].concat())
         }
         Frame::JsonLeftover(left) => Ok([d, &left[..]].concat()),
+        Frame::RoguePrince(old) => super::rogue_prince::pack(old, d),
+        Frame::GameMakerText => {
+            let size = u32::try_from(d.len()).map_err(|_| "The save is too big")?;
+            let list = [&GAMEMAKER_LIST[..], &size.to_le_bytes(), d].concat();
+            let mut out: Vec<u8> = list.iter().flat_map(|b| [b >> 4, b & 15]).map(|n| b"0123456789ABCDEF"[usize::from(n)]).collect();
+            out.push(0);
+            Ok(out)
+        }
+        Frame::Xenonauts2(parts) => Ok(super::xenonauts2::pack(parts, d)),
+        Frame::InfraSpace(head) => Ok([&head[..], d].concat()),
         Frame::LearnTrue(parts) => {
             let packed = lzf_compress(&[&parts.0, d, &parts.1].concat());
             Ok([&Md5::digest(&packed)[..], &packed].concat())
@@ -394,7 +428,7 @@ fn gzip_leftover(d: &[u8]) -> Option<(Frame, Vec<u8>)> {
 }
 
 /// Splits the number .NET writes in front of a string: (the number, the bytes it took).
-fn seven_bit(d: &[u8]) -> Option<(usize, usize)> {
+pub(super) fn seven_bit(d: &[u8]) -> Option<(usize, usize)> {
     let mut n = 0usize;
     for (i, &b) in d.iter().take(4).enumerate() {
         n |= usize::from(b & 0x7F) << (7 * i);
@@ -405,12 +439,24 @@ fn seven_bit(d: &[u8]) -> Option<(usize, usize)> {
     None
 }
 
-fn write_seven_bit(mut n: usize, out: &mut Vec<u8>) {
+pub(super) fn write_seven_bit(mut n: usize, out: &mut Vec<u8>) {
     while n >= 0x80 {
         out.push(n as u8 | 0x80);
         n >>= 7;
     }
     out.push(n as u8);
+}
+
+/// A list, one entry in it, a text.
+const GAMEMAKER_LIST: [u8; 12] = [0x2F, 1, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0];
+
+fn gamemaker_text(d: &[u8]) -> Option<Vec<u8>> {
+    let digit = |b: u8| if b.is_ascii_lowercase() { None } else { char::from(b).to_digit(16).map(|n| n as u8) };
+    let (pairs, []) = d.strip_suffix(&[0])?.as_chunks::<2>() else { return None };
+    let list = pairs.iter().map(|[a, b]| Some(digit(*a)? << 4 | digit(*b)?)).collect::<Option<Vec<u8>>>()?;
+    let text = list.strip_prefix(&GAMEMAKER_LIST)?;
+    let json = text.get(4..).filter(|t| size_at(text, 0) == Some(t.len()))?;
+    (json.starts_with(b"{\"") || json.starts_with(b"[{\"")).then(|| json.to_vec())
 }
 
 /// JSON, or a Base64 .NET message, written as one string in a file filled up with zeros.
@@ -1047,5 +1093,22 @@ nt":1}"#;
         assert_eq!(super::open(&d), Some((f, b"\xEF\xBB\xBF<SaveData />".to_vec())));
         let zeros = Frame::GzipLeftover(Arc::new(vec![0; 9]));
         assert!(super::open(&pack(&zeros, b"<SaveData />").unwrap()).is_none());
+    }
+
+    #[test]
+    fn one_text_in_a_gamemaker_list() {
+        let json = br#"[{"obj":"Player","ink":3.0}]"#;
+        let d = pack(&Frame::GameMakerText, json).unwrap();
+        assert!(d.starts_with(b"2F01000001000000010000001C0000005B7B22") && d.ends_with(&[0]));
+        assert_eq!(round(&d).1, json);
+        for end in 0..d.len() {
+            assert!(super::open(&d[..end]).is_none());
+        }
+    }
+
+    #[test]
+    fn lines_in_front_of_the_json_stay() {
+        let d = b"InfraSpace\nInfraSpace 1.55.454\nCampaignMap\n01/01/2026 08:37:39\n{\n  \"mapSeed\": -1\n}\n";
+        assert!(round(d).1.starts_with(b"{\n  \"mapSeed\""));
     }
 }

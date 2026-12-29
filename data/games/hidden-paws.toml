@@ -1,0 +1,26 @@
+name = "Hidden Paws"
+tab = "Levels"
+accent = [210, 150, 90]
+kind = ".NET BinaryFormatter (SaveData)"
+markers = ["/Levels", "/LastOpenLevel", "/HintCatLearnt"]
+subtitle = '''savegame<number>.dat. Which levels are open and finished. Close the game first.'''
+tiles = [
+    ["Last open level", "/LastOpenLevel"],
+]
+
+[[sections]]
+title = "Progress"
+rows = [
+    ["Last open level", "/LastOpenLevel"],
+]
+
+[[tables]]
+title = "Levels"
+path = "/Levels"
+cols = [
+    ["Finished", "/LevelCompleted"],
+    ["Next level open", "/EnoughCatsFoundToUnlockNextLevel"],
+    ["All cats found", "/AllCatsFound"],
+    ["All collectibles found", "/AllCollectiblesFound"],
+]
+names = [["#", "Level {0}"]]

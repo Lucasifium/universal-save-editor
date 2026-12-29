@@ -14,6 +14,10 @@ pub enum Kind {
     Tick,
     /// `true` or `false`, shown as a tick.
     Truth,
+    /// `True` or `False`, shown as a tick.
+    Capital,
+    /// `t` or `f`, shown as a tick.
+    Letter,
     /// Something the player has when this is `true` or a number other than 0, shown as a tick.
     Unlocked,
     /// A whole number between two limits.
@@ -57,6 +61,8 @@ impl Backend for Spans {
             let text = match (span.kind, v) {
                 (Kind::Tick, Value::Bool(b)) => u8::from(*b).to_string(),
                 (Kind::Truth, Value::Bool(b)) => b.to_string(),
+                (Kind::Capital, Value::Bool(b)) => if *b { "True" } else { "False" }.to_string(),
+                (Kind::Letter, Value::Bool(b)) => if *b { "t" } else { "f" }.to_string(),
                 (Kind::Unlocked, Value::Bool(b)) => if *b { "2.000000" } else { "0.000000" }.to_string(),
                 (_, Value::String(s)) => s.clone(),
                 (Kind::Dotted(..), v) => format!("{}.", v.as_i64().ok_or("expected a whole number")?),
@@ -92,8 +98,8 @@ impl Backend for Spans {
 
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
         match self.spans[leaf].kind {
-            Kind::Tick | Kind::Truth | Kind::Unlocked if v.is_boolean() => Ok(()),
-            Kind::Tick | Kind::Truth | Kind::Unlocked => Err("must be true or false".into()),
+            Kind::Tick | Kind::Truth | Kind::Capital | Kind::Letter | Kind::Unlocked if v.is_boolean() => Ok(()),
+            Kind::Tick | Kind::Truth | Kind::Capital | Kind::Letter | Kind::Unlocked => Err("must be true or false".into()),
             Kind::Number(least, most) | Kind::Dotted(least, most) | Kind::Whole(least, most) => match v.as_i64() {
                 Some(n) if (least..=most).contains(&n) => Ok(()),
                 _ => Err(format!("must be a whole number between {least} and {most}")),
@@ -131,6 +137,8 @@ pub fn read(text: &[u8], kind: Kind) -> Option<Value> {
     match kind {
         Kind::Tick => matches!(s, "0" | "1").then(|| (s == "1").into()),
         Kind::Truth => matches!(s, "true" | "false").then(|| (s == "true").into()),
+        Kind::Capital => matches!(s, "True" | "False").then(|| (s == "True").into()),
+        Kind::Letter => matches!(s, "t" | "f").then(|| (s == "t").into()),
         Kind::Unlocked => match s {
             "true" | "false" => Some((s == "true").into()),
             _ => s.parse::<f64>().ok().map(|n| (n != 0.0).into()),
