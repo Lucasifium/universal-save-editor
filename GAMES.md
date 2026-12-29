@@ -26,7 +26,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>A</strong> (119)</summary>
+<summary><strong>A</strong> (121)</summary>
 
 | Game | Screen |
 |---|---|
@@ -50,9 +50,11 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Afterimage | *Renee*: coins, health, mana, attack, defense, potions, ingredients, food and trade goods. |
 | Agarest: Generations of War | *Party*: gold, TP, EP, and each character's level, experience, HP and stats. |
 | Agatha Christie - Hercule Poirot: The First Cases | *Clues*: clues found and used, mind maps, deductions, places inspected, conversations and achievements, under the names the game uses, from `GameData_v3.bin`. |
+| Age of Empires | *Players*: food, wood, stone and gold of every player, in Age of Empires and The Rise of Rome, from `<save name>.gam`, `.gmx`. |
 | Age of Empires II: Definitive Edition | *Players*: food, wood, stone and gold of every player, from `<save name>.aoe2spgame`. |
 | Age of Empires II: The Age of Kings | *Players*: food, wood, stone and gold of every player, in The Age of Kings and The Conquerors, from `<save name>.gam`, `.gax`. |
 | Age of Empires III | *Home city*: each home city's name, explorer, level, experience and shipment points. |
+| Age of Mythology | *Players*: food, wood, gold and favor of every player, in Age of Mythology and The Titans, from `<save name>.sav`, `.svx`. Favor stops at the player's own limit. |
 | Age of Pirates 2: City of Abandoned Ships | *Captain*: money, level, reputation, health, skills, attributes, the ship, its crew and cargo. |
 | Age of Pirates: Caribbean Tales | *Captain*: money, level, skill points, all eleven skills, the ship and its cargo. |
 | Agents of Mayhem | *Agency*: cash, intel, dark matter shards and cores. *Tech*: common and rare tech |
@@ -929,10 +931,11 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>J</strong> (21)</summary>
+<summary><strong>J</strong> (22)</summary>
 
 | Game | Screen |
 |---|---|
+| Jacksmith | *Shop*: money, score, rank and day, from the `.papa` save file the game exports. |
 | Jade Empire: Special Edition | *Attributes*: Body, Mind, Spirit, the conversation skills and alignment, with silver, level, experience and unspent points on top. *Health, chi and focus*. *Character*: name and appearance. *Companions*: each follower's level. Fighting styles, gems and carried items are shown by name. |
 | Jagged Alliance | *Mercenaries*: money, and the health, attributes, skills, level and wage of every mercenary, plus the people in the sector you are in. |
 | Jagged Alliance 2 | *Team*: money, with the day, the time and the number of mercenaries shown. Wildfire and Unfinished Business saves open too |
@@ -1078,7 +1081,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>M</strong> (124)</summary>
+<summary><strong>M</strong> (125)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1177,6 +1180,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Monster Sanctuary | *Keeper*: gold, every item you carry by name, food, potions, materials, catalysts and eggs you can add, and the level, experience and skill points of every monster in the party, in storage and on the farm, by name. |
 | Monster Train | *Covenant*: Covenant levels, clan levels, and the clans, cards and artifacts you have, from `metagameSave.json`. *Run*: gold, the Pyre's health, pact shards, and every card in the deck to swap, copy, remove or strengthen, from `save-singlePlayer.json`. |
 | Monster Train 2 | *Covenant*: Covenant levels, story progress, clan levels, and the clans, Pyre Hearts, souls, cards and artifacts you have, from `metagameSave.json`. *Run*: gold, the Pyre's health, the dragon's hoard, and every card in the deck to swap, copy, remove or strengthen, from `save-singlePlayer.json`. |
+| Moon Sweepers | *Slot*: the dollars of each slot, from `slot.json`. |
 | Moonlighter | *Will*: gold, days passed and the banker's invested money, and the backpack and equipped items by name with count and enchantment level. A **Max crafting materials** button fills the materials in the backpack to 5 or 10, as in the game. The `gameslot` file opens as JSON. |
 | Morbid: The Seven Acolytes | *Striver*: experience, level, skill points, sanity, health and sanity potions, gas tanks, and the level of all 13 blessings. |
 | Moria | *Character*: gold, experience, hit points, mana and the six attributes, from the DOS version. |
@@ -1342,7 +1346,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>P</strong> (81)</summary>
+<summary><strong>P</strong> (82)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1351,6 +1355,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Painkiller: Overdose | *Belial*: gold for the tarot cards, with weapons and cards shown |
 | Palworld | *World*: each player's level, experience and stat points, and each Pal's level, experience, rank, talents (IVs), souls and up to four passive skills picked by name from a list you can filter (`Level.sav`). Gold, materials, food, ammo and other stacks in every inventory and storage of the world, by name and up to the game's stack size, with a Max crafting materials button. A value the save leaves out because it is at its default, such as a Pal at level 1 or a stat at 0, is added when you change it, and a new level moves the experience to match. A character's moves, equipment and health are kept as they are and left out of the full list of values. A world too big for the free memory on your computer says so and changes nothing. *Player* (`Players\*.sav`): technology points, ancient technology points, Lifmunk effigies and the record counters. |
 | Panzer General (1994) | *Units*: the strength of every unit on both sides |
+| Papa's restaurant games | *Restaurant*: tips, tickets, points, rank and day in Papa's Bakeria, Cupcakeria, Donuteria, Hot Doggeria, Pancakeria, Taco Mia! and Wingeria, from the `.papa` save file the game exports. |
 | Paper Sorcerer | *Party*: money and the level and class level of each active character. |
 | Pariah | *Player*: health, weapon energy cores, ammo and the last unlocked chapter, from `SP_LEVEL` and `SP_GAME_PROFILE`. |
 | Paris 1313: The Mystery of Notre-Dame Cathedral | *Saves*: the chapter each saved game starts from, from `svg`. |
