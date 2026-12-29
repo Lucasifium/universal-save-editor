@@ -10,6 +10,25 @@
 - New game: Star Control II (the fuel and crew of your flagship).
 - New game: Shining Force Neo (PlayStation 2) (coins and energy).
 - Shin Megami Tensei: Lucifer's Call also opens saves of the Japanese Nocturne Maniax.
+- New game: Super Mario Galaxy 2 (Switch) (for each slot the lives, Star Bits, coins, deaths, the Hungry Lumas, the Power Star gates, and every Power Star and Comet Medal by world).
+- New game: Super Mario Galaxy (Switch) (for each slot and for Mario and Luigi the Star Bits, deaths, the Hungry Lumas and every Power Star by portal).
+- New game: The Legend of Zelda (NES, emulator saves) (rupees, keys, bombs, heart containers, equipment, and the map, compass and Triforce piece of every level).
+- New game: Tomodachi Life: Living the Dream (Switch) (money, every food and treasure, and each Mii's level progress, bond, fullness and personality).
+- New game: The World Ends with You: Final Remix (Switch) (yen, level, experience, difficulty, the characters' stats and how many of each mastered pin you have).
+- New game: Aidyn Chronicles: The First Mage (N64, emulator saves) (gold, materials, potions and scrolls, and every character's attributes, skills and experience to spend).
+- New game: Dragon Quest XI (3DS, decrypted saves) (gold, casino tokens, Mini Medals, and every character's level, experience, HP, MP and skill points).
+- New game: Miitopia (Switch) (gold, bananas, candies, tickets, and every Mii's job, personality, job experience and boosts).
+- New game: Paper Mario: Sticker Star (3DS, decrypted saves) (coins, HP, album pages, play time, and every sticker in the album).
+- New game: Animal Crossing (GameCube) (each player's Bells, savings, loan and pockets, and how much every villager likes them).
+- New game: The Legend of Zelda: Ocarina of Time 3D (3DS, decrypted saves) (hearts, rupees, magic, equipment, ammo and its limits, songs, medallions, and the map, compass and keys of every dungeon).
+- New game: NHL 07 (PlayStation 2) (the ratings, jersey number, height and weight of every skater and goalie in a roster file).
+- New game: NHL 06 (PlayStation 2) (the ratings, jersey number, height and weight of every skater and goalie in a roster file).
+- New game: NFL Street 2 (PlayStation 2) (development points, and the ratings, jersey number and weight of every player on both teams).
+- New game: LEGO Star Wars: The Video Game (PlayStation 2) (studs, and the minikits found in each chapter).
+- New game: Dragon Quest Heroes: Rocket Slime (DS, emulator saves) (gold, the tank's HP and its upgrades).
+- New game: 1080° Snowboarding (N64, emulator saves) (match race progress, courses, tricks, and the best times, scores and contest results).
+- New game: Blast Corps (N64, emulator saves) (money, the medal of every level, vehicles and rescued scientists).
+- New game: Ogre Battle 64 (N64, emulator saves) (Goth, spare equipment, and every character's level, experience, HP, stats, alignment and element).
 - New game: Devil Kings for the PlayStation 2 (levels, experience and weapons of the characters, items and unlocks; Sengoku Basara saves too).
 - New game: Genji: Dawn of the Samurai for the PlayStation 2 (money, essence, experience and item counts).
 - New game: Global Defence Force for the PlayStation 2 (armor, cleared missions and weapons; Chikyuu Boueigun 2 saves too).

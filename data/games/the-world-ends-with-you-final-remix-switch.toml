@@ -1,0 +1,41 @@
+name = "The World Ends with You: Final Remix (Switch)"
+tab = "Team"
+accent = [230, 90, 40]
+kind = "The World Ends with You: Final Remix save"
+markers = ["/General/Yen"]
+subtitle = "The gamesave file of a Switch save dump."
+tiles = [
+    ["Yen", "/General/Yen"],
+    ["Level", "/General/Level"],
+]
+
+[[sections]]
+title = "General"
+rows = [
+    ["Yen", "/General/Yen"],
+    ["Level", "/General/Level"],
+    ["Highest level", "/General/Highest level"],
+    ["Experience", "/General/Experience"],
+    ["Difficulty", "/General/Difficulty"],
+]
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+name = []
+cols = [
+    ["Attack", "/Attack"],
+    ["Defense", "/Defense"],
+    ["Drop rate", "/Drop rate"],
+    ["Sync rate", "/Sync rate"],
+    ["Bravery", "/Bravery"],
+]
+
+[[tables]]
+title = "Mastered pins"
+path = "/Mastered pins"
+name = []
+cols = [
+    ["Level", "/Level"],
+    ["Count", "/Count"],
+]

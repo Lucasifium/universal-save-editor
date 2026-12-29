@@ -8,6 +8,20 @@ mod galaxy2;
 pub use galaxy::GALAXY1;
 pub use galaxy2::GALAXY2;
 
+/// The Switch release keeps the same values.
+pub const GALAXY1_SWITCH: Spec = Spec {
+    name: "Super Mario Galaxy (Switch)",
+    kind: Some(crate::fmt::galaxy::KIND_SWITCH),
+    subtitle: tx("The Switch version of Super Mario Galaxy. Per slot and for Mario and Luigi: Star Bits, deaths, the Hungry Lumas and every Power Star by portal."),
+    ..GALAXY1
+};
+pub const GALAXY2_SWITCH: Spec = Spec {
+    name: "Super Mario Galaxy 2 (Switch)",
+    kind: Some(crate::fmt::galaxy::KIND2_SWITCH),
+    subtitle: tx("The Switch version of Super Mario Galaxy 2. Per slot: lives, Star Bits, coins, deaths, the Hungry Lumas, the Power Star gates, and every Power Star and Comet Medal by world."),
+    ..GALAXY2
+};
+
 // ------------------------------------------------------------------ Super Mario 64
 
 pub const SM64: Spec = Spec {

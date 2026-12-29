@@ -81169,3 +81169,486 @@ Game screen: the fuel and crew of your flagship
 
 Game screen: coins and energy
 = Oyun ekranı: jetonlar ve enerji
+
+Save 1: materials
+= Kayıt 1: malzemeler
+
+Save 1: potions
+= Kayıt 1: iksirler
+
+Save 1: scrolls
+= Kayıt 1: parşömenler
+
+Save 1: characters
+= Kayıt 1: karakterler
+
+Save 1: skills
+= Kayıt 1: yetenekler
+
+Save 2: materials
+= Kayıt 2: malzemeler
+
+Save 2: potions
+= Kayıt 2: iksirler
+
+Save 2: scrolls
+= Kayıt 2: parşömenler
+
+Save 2: characters
+= Kayıt 2: karakterler
+
+Save 2: skills
+= Kayıt 2: yetenekler
+
+Save 3: materials
+= Kayıt 3: malzemeler
+
+Save 3: potions
+= Kayıt 3: iksirler
+
+Save 3: scrolls
+= Kayıt 3: parşömenler
+
+Save 3: characters
+= Kayıt 3: karakterler
+
+Save 3: skills
+= Kayıt 3: yetenekler
+
+Save 4: materials
+= Kayıt 4: malzemeler
+
+Save 4: potions
+= Kayıt 4: iksirler
+
+Save 4: scrolls
+= Kayıt 4: parşömenler
+
+Save 4: characters
+= Kayıt 4: karakterler
+
+Save 4: skills
+= Kayıt 4: yetenekler
+
+Player 1: pockets
+= Oyuncu 1: cepler
+
+Player 2: pockets
+= Oyuncu 2: cepler
+
+Player 3: pockets
+= Oyuncu 3: cepler
+
+Player 4: pockets
+= Oyuncu 4: cepler
+
+Friendship with Player 1
+= Oyuncu 1 ile arkadaşlık
+
+Friendship with Player 2
+= Oyuncu 2 ile arkadaşlık
+
+Friendship with Player 3
+= Oyuncu 3 ile arkadaşlık
+
+Friendship with Player 4
+= Oyuncu 4 ile arkadaşlık
+
+Slot 1: vehicles
+= Slot 1: araçlar
+
+Slot 1: scientists rescued
+= Slot 1: kurtarılan bilim insanları
+
+Slot 1: levels
+= Slot 1: bölümler
+
+Slot 1: spare equipment
+= Slot 1: yedek donanım
+
+Slot 2: vehicles
+= Slot 2: araçlar
+
+Slot 2: scientists rescued
+= Slot 2: kurtarılan bilim insanları
+
+Slot 2: levels
+= Slot 2: bölümler
+
+Slot 2: spare equipment
+= Slot 2: yedek donanım
+
+Slot 3: vehicles
+= Slot 3: araçlar
+
+Slot 3: scientists rescued
+= Slot 3: kurtarılan bilim insanları
+
+Slot 3: levels
+= Slot 3: bölümler
+
+Slot 4: vehicles
+= Slot 4: araçlar
+
+Slot 4: scientists rescued
+= Slot 4: kurtarılan bilim insanları
+
+Slot 4: levels
+= Slot 4: bölümler
+
+The cartridge save (.sra) of an emulator, or its combined file (.srm).
+= Bir emülatörün kartuş kaydı (.sra) veya birleşik dosyası (.srm).
+
+Tricks learned
+= Öğrenilen numaralar
+
+Time attack completed
+= Zamana karşı tamamlandı
+
+Trick attack completed
+= Numara yarışı tamamlandı
+
+Board
+= Tahta
+
+Hundredths
+= Salise
+
+Contest
+= Yarışma
+
+Crystal Lake
+= Crystal Lake
+
+Air Make
+= Air Make
+
+Crystal Peak
+= Crystal Peak
+
+Half Pipe
+= Half Pipe
+
+Golden Forest
+= Golden Forest
+
+A Controller Pak file (.mpk or .n64).
+= Bir Controller Pak dosyası (.mpk veya .n64).
+
+Sets every material to 99, the most the party carries of one.
+= Her malzemeyi 99 yapar; ekip birinden en çok bu kadar taşır.
+
+Diplomat
+= Diplomat
+
+Loremaster
+= Bilgin
+
+Merchant
+= Tüccar
+
+Troubadour
+= Ozan
+
+Hafted
+= Saplı silahlar
+
+Pole
+= Uzun saplı silahlar
+
+A GameCube save (.gci) from Dolphin or a memory card.
+= Dolphin'den veya bir hafıza kartından GameCube kaydı (.gci).
+
+Bells
+= Bells
+
+Tank
+= Tank
+
+Tank HP
+= Tank HP'si
+
+Tank upgrades
+= Tank geliştirmeleri
+
+A decrypted save file (Data0, Data1 or Data2).
+= Şifresi çözülmüş kayıt dosyası (Data0, Data1 veya Data2).
+
+Mini Medals
+= Mini Madalyalar
+
+Mini Medals found in total
+= Bulunan toplam Mini Madalya
+
+Mini Medals handed in
+= Teslim edilen Mini Madalyalar
+
+Perfectionist's Pearls
+= Mükemmeliyetçi İncileri
+
+Minikits found in each chapter
+= Her bölümde bulunan mini kitler
+
+The main.sav of a Switch save dump.
+= Switch kayıt dökümündeki main.sav.
+
+HP Bananas
+= HP Muzları
+
+MP Candies
+= MP Şekerleri
+
+Game Tickets
+= Oyun Biletleri
+
+Miis rescued
+= Kurtarılan Mii'ler
+
+Outing Tickets
+= Gezi Biletleri
+
+Miis
+= Mii'ler
+
+Cleric
+= Rahip
+
+Pop Star
+= Pop Yıldızı
+
+Imp
+= İblisçik
+
+Princess
+= Prenses
+
+Flower
+= Çiçek
+
+Cat
+= Kedi
+
+Elf
+= Elf
+
+Story development points
+= Hikâye gelişim puanları
+
+Story players
+= Hikâye oyuncuları
+
+Puck control
+= Pak kontrolü
+
+Deking
+= Çalım
+
+Slap shot power
+= Slap shot gücü
+
+Slap shot accuracy
+= Slap shot isabeti
+
+Wrist shot power
+= Bilek şutu gücü
+
+Wrist shot accuracy
+= Bilek şutu isabeti
+
+Faceoffs
+= Oyun başlatma
+
+Checking
+= Gövde müdahalesi
+
+Penalties
+= Cezalar
+
+Goalies
+= Kaleciler
+
+Glove side high
+= Eldiven tarafı üst
+
+Glove side low
+= Eldiven tarafı alt
+
+Stick side high
+= Sopa tarafı üst
+
+Stick side low
+= Sopa tarafı alt
+
+Five hole
+= Bacak arası
+
+Breakaway
+= Karşı karşıya
+
+Rebound control
+= Dönen pak kontrolü
+
+Shot recovery
+= Şut sonrası toparlanma
+
+Poke check
+= Sopayla kapma
+
+A decrypted save file (pm4_0.bin to pm4_2.bin).
+= Şifresi çözülmüş kayıt dosyası (pm4_0.bin - pm4_2.bin).
+
+Album pages
+= Albüm sayfaları
+
+Sticker
+= Çıkartma
+
+A decrypted save file (save00.bin to save05.bin).
+= Şifresi çözülmüş kayıt dosyası (save00.bin - save05.bin).
+
+Skulltula Tokens
+= Skulltula simgeleri
+
+Medallions
+= Madalyonlar
+
+Other quest items
+= Diğer görev eşyaları
+
+Boss Key
+= Patron anahtarı
+
+Game screen: match race progress, courses, tricks, and the best times, scores and contest results
+= Oyun ekranı: yarış ilerlemesi, pistler, numaralar, en iyi süreler, puanlar ve yarışma sonuçları
+
+Game screen: gold, materials, potions and scrolls, and every character's attributes, skills and experience to spend
+= Oyun ekranı: altın, malzemeler, iksirler ve parşömenler, her karakterin nitelikleri, yetenekleri ve harcanabilir deneyimi
+
+Game screen: each player's Bells, savings, loan and pockets, and how much every villager likes them
+= Oyun ekranı: her oyuncunun Bells parası, birikimi, borcu ve cepleri, her sakinin onu ne kadar sevdiği
+
+Game screen: money, the medal of every level, vehicles and rescued scientists
+= Oyun ekranı: para, her bölümün madalyası, araçlar ve kurtarılan bilim insanları
+
+Game screen: gold, the tank's HP and its upgrades
+= Oyun ekranı: altın, tankın HP'si ve geliştirmeleri
+
+Game screen: gold, casino tokens, Mini Medals, and every character's level, experience, HP, MP and skill points
+= Oyun ekranı: altın, kumarhane jetonları, Mini Madalyalar, her karakterin seviyesi, deneyimi, HP'si, MP'si ve yetenek puanları
+
+Game screen: studs, and the minikits found in each chapter
+= Oyun ekranı: studs ve her bölümde bulunan mini kitler
+
+Game screen: gold, bananas, candies, tickets, and every Mii's job, personality, job experience and boosts
+= Oyun ekranı: altın, muzlar, şekerler, biletler, her Mii'nin mesleği, kişiliği, meslek deneyimi ve güçlendirmeleri
+
+Game screen: development points, and the ratings, jersey number and weight of every player on both teams
+= Oyun ekranı: gelişim puanları, iki takımdaki her oyuncunun değerleri, forma numarası ve kilosu
+
+Game screen: the ratings, jersey number, height and weight of every skater and goalie in a roster file
+= Oyun ekranı: kadro dosyasındaki her saha oyuncusunun ve kalecinin değerleri, forma numarası, boyu ve kilosu
+
+Game screen: Goth, spare equipment, and every character's level, experience, HP, stats, alignment and element
+= Oyun ekranı: goth, yedek donanım, her karakterin seviyesi, deneyimi, HP'si, değerleri, yönelimi ve elementi
+
+Game screen: coins, HP, album pages, play time, and every sticker in the album
+= Oyun ekranı: paralar, HP, albüm sayfaları, oynama süresi ve albümdeki her çıkartma
+
+Game screen: hearts, rupees, magic, equipment, ammo and its limits, songs, medallions, and the map, compass and keys of every dungeon
+= Oyun ekranı: kalpler, rupiler, büyü, donanım, cephane ve sınırları, şarkılar, madalyonlar, her zindanın haritası, pusulası ve anahtarları
+
+The gamesave file of a Switch save dump.
+= Switch kayıt dökümündeki gamesave dosyası.
+
+Drop rate
+= Düşürme oranı
+
+Sync rate
+= Senkron oranı
+
+Mastered pins
+= Ustalaşılan rozetler
+
+Player.sav has the money, food and treasures, Mii.sav the residents.
+= Player.sav parayı, yiyecekleri ve hazineleri, Mii.sav sakinleri tutar.
+
+Money (hundredths)
+= Para (yüzde birlik)
+
+Fountain level
+= Çeşme seviyesi
+
+Wishes
+= Dilekler
+
+Wishes come true
+= Gerçekleşen dilekler
+
+Level progress (%)
+= Seviye ilerlemesi (%)
+
+Activeness
+= Hareketlilik
+
+Audaciousness
+= Cesaret
+
+Gaiety
+= Neşe
+
+Sociability
+= Sosyallik
+
+Common sense
+= Sağduyu
+
+Game screen: yen, level, experience, difficulty, the characters' stats and how many of each mastered pin you have
+= Oyun ekranı: yen, seviye, deneyim, zorluk, karakterlerin değerleri ve ustalaşılan her rozetten kaç tane olduğu
+
+Game screen: money, every food and treasure, and each Mii's level progress, bond, fullness and personality
+= Oyun ekranı: para, her yiyecek ve hazine, her Mii'nin seviye ilerlemesi, bağı, tokluğu ve kişiliği
+
+<ROM name>.sra or .srm
+= <ROM adı>.sra veya .srm
+
+Player.sav and Mii.sav (title id 010051F0207B2000)
+= Player.sav ve Mii.sav (title id 010051F0207B2000)
+
+gamesave (title id 01001C1009892000)
+= gamesave (title id 01001C1009892000)
+
+main.sav (title id 01003DA010E8A000)
+= main.sav (title id 01003DA010E8A000)
+
+Game screen: for each slot and for Mario and Luigi the Star Bits, deaths, the Hungry Lumas and every Power Star by portal. A ticked Power Star marks its mission as played too
+= Oyun ekranı: her yuva ile Mario ve Luigi için Yıldız Parçaları, ölümler, Aç Lumalar ve portal başına her Güç Yıldızı. İşaretlenen bir Güç Yıldızı görevini de oynanmış olarak işaretler
+
+Game screen: for each slot the lives, Star Bits, coins, deaths, the Hungry Lumas, the Power Star gates, and every Power Star and Comet Medal by world. A new Power Star marks the world map as unlocked too
+= Oyun ekranı: her yuva için canlar, Yıldız Parçaları, madeni paralar, ölümler, Aç Lumalar, Güç Yıldızı kapıları ve dünya başına her Güç Yıldızı ile Kuyruklu Yıldız Madalyası. Yeni bir Güç Yıldızıyla dünya haritası da açık işaretlenir
+
+The Switch version of Super Mario Galaxy. Per slot and for Mario and Luigi: Star Bits, deaths, the Hungry Lumas and every Power Star by portal.
+= Super Mario Galaxy'nin Switch sürümü. Her yuva ile Mario ve Luigi için: Yıldız Parçaları, ölümler, Aç Lumalar ve portal başına her Güç Yıldızı.
+
+The Switch version of Super Mario Galaxy 2. Per slot: lives, Star Bits, coins, deaths, the Hungry Lumas, the Power Star gates, and every Power Star and Comet Medal by world.
+= Super Mario Galaxy 2'nin Switch sürümü. Her yuva için: canlar, Yıldız Parçaları, madeni paralar, ölümler, Aç Lumalar, Güç Yıldızı kapıları ve dünya başına her Güç Yıldızı ile Kuyruklu Yıldız Madalyası.
+
+GameData.bin (title id 010099C022B96000)
+= GameData.bin (title id 010099C022B96000)
+
+GameData.bin (title id 0100FD8022DAA000)
+= GameData.bin (title id 0100FD8022DAA000)
+
+Game screen: rupees, keys, bombs, heart containers, equipment, and the map, compass and Triforce piece of every level
+= Oyun ekranı: rupiler, anahtarlar, bombalar, kalp kapları, ekipman ve her seviyenin haritası, pusulası ve Triforce parçası
+
+An NES save from an emulator or a cartridge.
+= Bir emülatörden veya kartuştan NES kaydı.
+
+Bomb capacity
+= Bomba kapasitesi
+
+Play count
+= Oynama sayısı
+
+Triforce piece
+= Triforce parçası

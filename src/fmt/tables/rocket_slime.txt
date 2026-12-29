@@ -1,0 +1,27 @@
+!kind|Dragon Quest Heroes: Rocket Slime save
+!size|2000
+!text|0|hiyama_v1
+!crc16arc|0|352|352|11
+@upgrade|0=Not available|1=On sale|3=Bought
+General>Gold|335|u32|0..999999
+General>Tank HP|305|u16|1..999
+Tank upgrades>Upgrade 1|2f1|u8|@upgrade
+Tank upgrades>Upgrade 2|2f2|u8|@upgrade
+Tank upgrades>Upgrade 3|2f3|u8|@upgrade
+Tank upgrades>Upgrade 4|2f4|u8|@upgrade
+Tank upgrades>Upgrade 5|2f5|u8|@upgrade
+Tank upgrades>Upgrade 6|2f6|u8|@upgrade
+Tank upgrades>Upgrade 7|2f7|u8|@upgrade
+Tank upgrades>Upgrade 8|2f8|u8|@upgrade
+Tank upgrades>Upgrade 9|2f9|u8|@upgrade
+Tank upgrades>Upgrade 10|2fa|u8|@upgrade
+Tank upgrades>Upgrade 11|2fb|u8|@upgrade
+Tank upgrades>Upgrade 12|2fc|u8|@upgrade
+Tank upgrades>Upgrade 13|2fd|u8|@upgrade
+Tank upgrades>Upgrade 14|2fe|u8|@upgrade
+Tank upgrades>Upgrade 15|2ff|u8|@upgrade
+Tank upgrades>Upgrade 16|300|u8|@upgrade
+Tank upgrades>Upgrade 17|301|u8|@upgrade
+Tank upgrades>Upgrade 18|302|u8|@upgrade
+Tank upgrades>Upgrade 19|303|u8|@upgrade
+Tank upgrades>Upgrade 20|304|u8|@upgrade
