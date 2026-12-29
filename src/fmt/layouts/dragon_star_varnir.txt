@@ -1,0 +1,15 @@
+Party>Gold|9670|u64|0..999999999999
+Party>Madness (100 = 1%)|5b8|u16|0..10000
+%Characters|1088|b0|Zephy,Minessa,Karikaro,Laponette,Charlotta,Faria
+Experience|0|u32|0..999999999
+Factor Points|c|u32|0..9999999
+%
+Bonds>Minessa|9620|u32|0..999
+Bonds>Karikaro|9624|u32|0..999
+Bonds>Laponette|9628|u32|0..999
+Bonds>Charlotta|962c|u32|0..999
+Bonds>Faria|9630|u32|0..999
+%Little sisters|9636|c|Monet,Chiquita,Pio
+Growth|0|u16|0..9999
+Fullness|2|u16|0..1000
+Madness|4|u16|0..999

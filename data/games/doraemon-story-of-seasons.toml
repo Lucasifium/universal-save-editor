@@ -1,0 +1,29 @@
+name = "Doraemon Story of Seasons (PS4)"
+tab = "Farm"
+accent = [40, 140, 210]
+markers = ["/mPlayer/mMoney", "/mPlayer/mStamina/mNow", "/mInventory/mSlots"]
+subtitle = '''Close the emulator first.'''
+
+[[sections]]
+title = "General"
+rows = [
+    ["Money", "/mPlayer/mMoney"],
+    ["Stamina", "/mPlayer/mStamina/mNow"],
+    ["Max stamina", "/mPlayer/mStamina/mMax"],
+    ["Year", "/mTime/mYear"],
+    ["Day", "/mTime/mDay"],
+]
+
+[[tables]]
+title = "Bag"
+path = "/mInventory/mSlots"
+cols = [["Item number", "/mId"], ["Count", "/mCount"], ["Quality", "/mQuality"]]
+names = [
+    ["#", "Slot {0}"],
+]
+
+[[tables]]
+title = "Animals"
+path = "/mAnimals"
+name = ["/mNickName"]
+cols = [["Affection", "/mAffectionDegree"], ["Stress", "/mStressValue"]]

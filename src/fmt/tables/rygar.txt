@@ -1,0 +1,47 @@
+!kind|Rygar: The Legendary Adventure save
+!size|fa8
+!is|0|01000000
+!sum|u32|u8|0|fa0|fa0
+Status>Points|a18|u32|0..9999
+Status>Life|9f4|u32|1..10000
+Status>Max life|9f0|u32|1..10000
+Status>Icol|9fc|u32|0..9999
+Status>Max icol|9f8|u32|0..9999
+Status>Attack|a04|u32|0..999
+Status>Defense|a08|u32|0..999
+Status>Slide|b8a|b0|
+Status>Charging dash|b8e|b0|
+@i125|0=No|293=Yes
+Tablets and scrolls>Tablet 1|b68|u16|@i125
+@i126|0=No|294=Yes
+Tablets and scrolls>Tablet 2|b6a|u16|@i126
+@i127|0=No|295=Yes
+Tablets and scrolls>Tablet 3|b6c|u16|@i127
+@i128|0=No|296=Yes
+Tablets and scrolls>Vellum Scroll 1|b6e|u16|@i128
+@i129|0=No|297=Yes
+Tablets and scrolls>Vellum Scroll 2|b70|u16|@i129
+@i12a|0=No|298=Yes
+Tablets and scrolls>Vellum Scroll 3|b72|u16|@i12a
+@i12b|0=No|299=Yes
+Tablets and scrolls>Vellum Scroll 4|b74|u16|@i12b
+@i12c|0=No|300=Yes
+Tablets and scrolls>Vellum Scroll 5|b76|u16|@i12c
+@i12d|0=No|301=Yes
+Tablets and scrolls>Vellum Scroll 6|b78|u16|@i12d
+@i12e|0=No|302=Yes
+Tablets and scrolls>Vellum Scroll 7|b7a|u16|@i12e
+@i12f|0=No|303=Yes
+Tablets and scrolls>Vellum Scroll 8|b7c|u16|@i12f
+@i130|0=No|304=Yes
+Tablets and scrolls>Letter 1|b7e|u16|@i130
+@i131|0=No|305=Yes
+Tablets and scrolls>Letter 2|b80|u16|@i131
+@i132|0=No|306=Yes
+Tablets and scrolls>Letter 3|b82|u16|@i132
+@i133|0=No|307=Yes
+Tablets and scrolls>Letter 4|b84|u16|@i133
+@i134|0=No|308=Yes
+Tablets and scrolls>Ancient Tablet 1|b86|u16|@i134
+@i135|0=No|309=Yes
+Tablets and scrolls>Ancient Tablet 2|b88|u16|@i135

@@ -1064,7 +1064,9 @@ fn decode_here(raw: &[u8], opts: &Options) -> Decoded {
     // collection's own codes decrypt or unpack them.
     if let Some(path) = &opts.path {
         let path = path.to_string_lossy();
-        if let Some(o) = crate::apollo::console::open(&path, raw) {
+        // Diablo III's account file has a reader that takes the packing off itself.
+        let patch = if fmt::diablo3::looks(raw) { None } else { crate::apollo::console::open(&path, raw) };
+        if let Some(o) = patch {
             ctx.hint = Some(if o.plain[..] == raw[..] {
                 crate::i18n::trf("{0} ({1}) save: its checksums are written again on save, with the codes from its Apollo patch file.", &[&o.title, &o.platform])
             } else if o.var.is_some() {
@@ -2181,8 +2183,8 @@ fn first_known<T>(saves: &[T], read: impl Fn(&T) -> Vec<u8>) -> Option<&T> {
 }
 
 fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)> {
-    // The reader unpacks the file and packs it again on its own.
-    if fmt::dark_envoy::looks(data) {
+    // These readers unpack the file and pack it again on their own.
+    if fmt::dark_envoy::looks(data) || fmt::diablo3::looks(data) || fmt::console_layouts::unpacks(data) {
         return None;
     }
     if let Some(o) = fmt::console_wrap::open(data, ctx.opts.zip_entry.as_deref()) {

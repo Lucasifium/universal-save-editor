@@ -1,0 +1,63 @@
+name = "Grandia III (PlayStation 2)"
+tab = "Party"
+accent = [190, 130, 60]
+kind = "Grandia III save"
+markers = ["/Party/Money", "/Characters/Yuki"]
+subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change money, every character's level, experience and stats, items, equipment, magic, mana eggs, skills, skill books."
+tiles = [
+    ["Money", "/Party/Money"],
+]
+
+[[sections]]
+title = "Party"
+rows = [
+    ["Money", "/Party/Money"],
+]
+
+[[tables]]
+title = "Consumables"
+path = "/Consumables"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Equipment"
+path = "/Equipment"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Magic"
+path = "/Magic"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Mana eggs"
+path = "/Mana eggs"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Skills"
+path = "/Skills"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Skill books"
+path = "/Skill books"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+name = []
+cols = [["Level", "/Level"], ["EXP", "/EXP"], ["HP", "/HP"], ["Max HP", "/Max HP"], ["MP", "/MP"], ["Max MP", "/Max MP"], ["SP", "/SP"], ["Max SP", "/Max SP"], ["ATK", "/ATK"], ["DEF", "/DEF"], ["MAG", "/MAG"], ["RES", "/RES"], ["INI", "/INI"], ["MOV", "/MOV"]]
+
+[[tables]]
+title = "Special, magic and skill levels"
+path = "/Special, magic and skill levels"
+name = []
+cols = [["Special", "/Special"], ["Special EXP", "/Special EXP"], ["Magic", "/Magic"], ["Magic EXP", "/Magic EXP"], ["Skill", "/Skill"], ["Skill EXP", "/Skill EXP"]]

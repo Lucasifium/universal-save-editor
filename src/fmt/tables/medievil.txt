@@ -1,0 +1,21 @@
+!kind|MediEvil (PlayStation) save
+!size|2000
+!text|200|60SM
+!sum|u32|u8|210|3ec|20c
+Dan>Gold|344|u16|0..9999
+Dan>Health|22c|u16|0..300
+Dan>Health in life bottles|230|u16|0..2700
+Dan>Room in life bottles|234|u16|-
+Weapons>Throwing daggers|2c0|i16|-1..250
+Weapons>Chicken drumsticks|2c8|i16|-1..30
+Weapons>Crossbow bolts|2cc|i16|-1..200
+Weapons>Longbow arrows|2d0|i16|-1..200
+Weapons>Flaming arrows|2d4|i16|-1..100
+Weapons>Magic arrows|2d8|i16|-1..50
+Weapons>Spears|2dc|i16|-1..30
+Weapons>Lightning charge|2e0|i16|-1..4096
+Weapons>Broad Sword charge|2b0|i16|-1..4096
+Weapons>Club strength|2b8|i16|-1..4096
+Weapons>Copper Shield strength|334|i16|-1..150
+Weapons>Silver Shield strength|338|i16|-1..250
+Weapons>Gold Shield strength|34c|i16|-1..400

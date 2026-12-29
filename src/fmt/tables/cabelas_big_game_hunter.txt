@@ -2,7 +2,7 @@
 !size|f60
 !size|e88
 !text|0|BGH save 2.3
-!crc16|14|-4|-4
+!ccitt|14|-4|-4
 General>Money|9c|u32|0..99999999
 Hunting areas>Alaska|afc|u8?1|
 Hunting areas>Alberta|afd|u8?1|

@@ -1,0 +1,59 @@
+!kind|Medal of Honor: Underground save
+!size|2000
+!text|200|MOH
+!text|b7c|MOH
+@open|0=No|1=Yes
+Records>Shots fired|210|u32|-
+Records>Hits|214|u32|-
+Records>Hits taken|218|u32|-
+Records>Enemies killed|220|u32|-
+Levels>Mission 1, level 2|408|u16|@open
+Levels>Mission 1, level 3|438|u16|@open
+Levels>Mission 1, level 4|468|u16|@open
+Ratings>Mission 1, level 1|3d0|i16|-1..2
+Ratings>Mission 1, level 2|400|i16|-1..2
+Ratings>Mission 1, level 3|430|i16|-1..2
+Ratings>Mission 1, level 4|460|i16|-1..2
+Levels>Mission 2, level 1|4a0|u16|@open
+Levels>Mission 2, level 2|4d0|u16|@open
+Levels>Mission 2, level 3|500|u16|@open
+Levels>Mission 2, level 4|530|u16|@open
+Ratings>Mission 2, level 1|498|i16|-1..2
+Ratings>Mission 2, level 2|4c8|i16|-1..2
+Ratings>Mission 2, level 3|4f8|i16|-1..2
+Ratings>Mission 2, level 4|528|i16|-1..2
+Levels>Mission 3, level 1|568|u16|@open
+Levels>Mission 3, level 2|598|u16|@open
+Levels>Mission 3, level 3|5c8|u16|@open
+Ratings>Mission 3, level 1|560|i16|-1..2
+Ratings>Mission 3, level 2|590|i16|-1..2
+Ratings>Mission 3, level 3|5c0|i16|-1..2
+Levels>Mission 4, level 1|630|u16|@open
+Levels>Mission 4, level 2|660|u16|@open
+Levels>Mission 4, level 3|690|u16|@open
+Ratings>Mission 4, level 1|628|i16|-1..2
+Ratings>Mission 4, level 2|658|i16|-1..2
+Ratings>Mission 4, level 3|688|i16|-1..2
+Levels>Mission 5, level 1|6f8|u16|@open
+Levels>Mission 5, level 2|728|u16|@open
+Levels>Mission 5, level 3|758|u16|@open
+Ratings>Mission 5, level 1|6f0|i16|-1..2
+Ratings>Mission 5, level 2|720|i16|-1..2
+Ratings>Mission 5, level 3|750|i16|-1..2
+Levels>Mission 6, level 1|7c0|u16|@open
+Levels>Mission 6, level 2|7f0|u16|@open
+Levels>Mission 6, level 3|820|u16|@open
+Ratings>Mission 6, level 1|7b8|i16|-1..2
+Ratings>Mission 6, level 2|7e8|i16|-1..2
+Ratings>Mission 6, level 3|818|i16|-1..2
+Levels>Mission 7, level 1|888|u16|@open
+Ratings>Mission 7, level 1|880|i16|-1..2
+Ratings>Mission 7, level 2|8b0|i16|-1..2
+Ratings>Mission 7, level 3|8e0|i16|-1..2
+Ratings>Mission 7, level 4|910|i16|-1..2
+Levels>Mission 8, level 1|950|u16|@open
+Levels>Mission 8, level 2|980|u16|@open
+Levels>Mission 8, level 3|9b0|u16|@open
+Ratings>Mission 8, level 1|948|i16|-1..2
+Ratings>Mission 8, level 2|978|i16|-1..2
+Ratings>Mission 8, level 3|9a8|i16|-1..2

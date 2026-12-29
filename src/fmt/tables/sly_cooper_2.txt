@@ -1,0 +1,13 @@
+!kind|Sly 2: Band of Thieves save
+!size|5408
+!is|8|01000000
+!le|4|u32|8|4|1
+!le|50|u32|60|18|3
+!le|54|u32|100|18|3
+Coins>Coins|a0|u32|0..99999999
+Health>Sly|50|u32|1..40
+Health>Bentley|68|u32|1..40
+Health>Murray|80|u32|1..60
+Gadget power>Sly|54|u32|0..100
+Gadget power>Bentley|6c|u32|0..100
+Gadget power>Murray|84|u32|0..100

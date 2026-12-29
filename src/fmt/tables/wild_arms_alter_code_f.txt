@@ -1,0 +1,17 @@
+!kind|Wild Arms Alter Code: F save
+!size|9400
+!crc16|2|9400|0
+@items|0=Heal Berry|1=Potion Berry|2=Mega Berry|3=Revive Fruit|4=Antidote|5=Medicine|6=Toy Hammer|7=Peppy Acorn|8=Breath Mint|9=Pin Wheel|10=Hard Grape|11=Force Carrot|12=Nectar|13=Ambrosia|14=Earth Gem|15=Wind Gem|16=Fire Gem|17=Ice Gem|18=Water Gem|19=Thunder Gem|20=Light Gem|21=Dark Gem|22=Lucky Card|23=Galla Card|24=Small Flower|25=LVL Apple|26=DUplicator|27=Name Tag|28=Teleport Gem|29=Gimel Coin|150=Memoirs Pen 1|151=Memoirs Pen 2|152=Memoirs Pen 3|153=Memoirs Pen 4|154=Angel Quill 1|155=Angel Quill 2|156=Angel Quill 3|157=Angel Quill 4|158=Moon Stone 1|159=Moon Stone 2|160=Moon Stone 3|161=Moon Stone 4|162=Olive Branch 1|163=Olive Branch 2|164=Olive Branch 3|165=Olive Branch 4|166=Silver Harp 1|167=Silver Harp 2|168=Silver Harp 3|169=Silver Harp 4|170=Clear Chime 1|171=Clear Chime 2|172=Clear Chime 3|173=Clear Chime 4|174=Blue Circlet 1|175=Blue Circlet 2|176=Blue Circlet 3|177=Blue Circlet 4|178=Full Libra 1|179=Full Libra 2|180=Full Libra 3|181=Full Libra 4|182=Gala Stop 1|183=Gala Stop 2|184=Gala Stop 3|185=Gala Stop 4|186=Windbreaker 1|187=Windbreaker 2|188=Windbreaker 3|189=Windbreaker 4|190=Fire Break 1|191=Fire Break 2|192=Fire Break 3|193=Fire Break 4|194=Ice Break 1|195=Ice Break 2|196=Ice Break 3|197=Ice Break 4|198=Water Break 1|199=Water Break 2|200=Water Break 3|201=Water Break 4|202=Boom Break 1|203=Boom Break 2|204=Boom Break 3|205=Boom Break 4|206=Ray Break 1|207=Ray Break 2|208=Ray Break 3|209=Ray Break 4|210=Dark Break 1|211=Dark Break 2|212=Dark Break 3|213=Dark Break 4|214=Critical 1|215=Critical 2|216=Counter Up 1|217=Counter Up 2|218=Blocker 1|219=Blocker 2|220=Defend 1|221=Defend 2|222=Defense Up 1|223=Defense Up 2|224=Defense Up 3|225=Defense Up 4|226=Resist Up 1|227=Resist Up 2|228=Resist Up 3|229=Resist Up 4|230=HP Up 1|231=HP Up 2|232=HP Up 3|233=HP Up 4|234=MP Up 1|235=MP Up 2|236=MP Up 3|237=MP Up 4|238=MP Repair|239=Penetrator|240=Life Charger|241=Regeneration|242=Remove Trap|243=SOS FP Up|244=SOS Auto Guard|245=SUprise Guard|246=Initiative|247=Assist Blitz|248=FP Advance|249=Finest Arts|250=Floral Arts|251=Necronomicon|252=Sheriff Star
+Party>Gella|1db8|u32|0..9999999
+%Characters|1eb0|120|Rudy=0|Jack=1|Cecilia=2|Jane=3|Zed=4|Emma=5|Magdalen=6|Mariel=7
+Level|8c|u16|1..100
+EXP|0|u32|0..9999999
+HP|8|u32|0..9999
+Max HP|c|u32|1..9999
+MP|18|u32|0..9999
+Max MP|1c|u32|0..9999
+Attack|86|u16|-
+Defense|7c|u16|-
+Magic|7e|u16|-
+%
+&Items|81d0|a|64|items|4|u16|6|u16|1..99
