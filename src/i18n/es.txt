@@ -80856,6 +80856,38 @@ Sticker 22
 Sticker 23
 = Pegatina 23
 
+Game screen: food, wood, stone and gold of every player, in Age of Empires and The Rise of Rome
+= Pantalla del juego: comida, madera, piedra y oro de cada jugador, en Age of Empires y The Rise of Rome
+
+<save name>.gam, .gmx from <install folder>\savegame. Food, wood, stone and gold of every player, in Age of Empires and The Rise of Rome. Close the game first.
+= <save name>.gam, .gmx de <carpeta del juego>\savegame. Comida, madera, piedra y oro de cada jugador, en Age of Empires y The Rise of Rome. Cierra primero el juego.
+
+Game screen: food, wood, gold and favor of every player, in Age of Mythology and The Titans
+= Pantalla del juego: comida, madera, oro y favor de cada jugador, en Age of Mythology y The Titans
+
+<save name>.sav, .svx from <install folder>\savegame. Food, wood, gold and favor of every player, in Age of Mythology and The Titans. Favor stops at the player's own limit. Close the game first.
+= <save name>.sav, .svx de <carpeta del juego>\savegame. Comida, madera, oro y favor de cada jugador, en Age of Mythology y The Titans. El favor llega hasta el límite propio de cada jugador. Cierra primero el juego.
+
+Tips
+= Propinas
+
+Game screen: tips, tickets, points, rank and day
+= Pantalla del juego: propinas, entradas, puntos, rango y día
+
+<name>_rank<N>.papa, the save file the game exports. Tips, tickets, rank and day in Papa's Bakeria, Cupcakeria, Donuteria, Hot Doggeria, Pancakeria, Taco Mia! and Wingeria.
+= <name>_rank<N>.papa, el archivo de guardado que exporta el juego. Propinas, entradas, rango y día en Papa's Bakeria, Cupcakeria, Donuteria, Hot Doggeria, Pancakeria, Taco Mia! y Wingeria.
+
+Game screen: money, score, rank and day
+= Pantalla del juego: dinero, puntuación, rango y día
+
+Jacksmith Save Data <N>.papa, the save file the game exports. Money, score, rank and day.
+= Jacksmith Save Data <N>.papa, el archivo de guardado que exporta el juego. Dinero, puntuación, rango y día.
+
+Game screen: the dollars of each slot
+= Pantalla del juego: los dólares de cada ranura
+
+slot-<N>\slot.json from %USERPROFILE%\AppData\LocalLow\DragDropGames\MoonSweepers\MoonSessions. The slot's dollars. Close the game first.
+= slot-<N>\slot.json de %USERPROFILE%\AppData\LocalLow\DragDropGames\MoonSweepers\MoonSessions. Los dólares de la ranura. Cierra primero el juego.
 A Game Boy save from an emulator or a cartridge. You can change the money and each character's HP and stats.
 = Una partida de Game Boy de un emulador o de un cartucho. Se puede cambiar: el dinero y los PV y atributos de cada personaje.
 

@@ -80859,6 +80859,38 @@ Sticker 22
 Sticker 23
 = ステッカー23
 
+Game screen: food, wood, stone and gold of every player, in Age of Empires and The Rise of Rome
+= ゲーム画面：全プレイヤーの食料・木・石・金（Age of Empires と The Rise of Rome）
+
+<save name>.gam, .gmx from <install folder>\savegame. Food, wood, stone and gold of every player, in Age of Empires and The Rise of Rome. Close the game first.
+= <ゲームのインストールフォルダー>\savegame の <save name>.gam, .gmx。全プレイヤーの食料・木・石・金（Age of Empires と The Rise of Rome）。先にゲームを終了してください。
+
+Game screen: food, wood, gold and favor of every player, in Age of Mythology and The Titans
+= ゲーム画面：全プレイヤーの食料・木・金・寵愛（Age of Mythology と The Titans）
+
+<save name>.sav, .svx from <install folder>\savegame. Food, wood, gold and favor of every player, in Age of Mythology and The Titans. Favor stops at the player's own limit. Close the game first.
+= <ゲームのインストールフォルダー>\savegame の <save name>.sav, .svx。全プレイヤーの食料・木・金・寵愛（Age of Mythology と The Titans）。寵愛は各プレイヤーの上限までです。先にゲームを終了してください。
+
+Tips
+= チップ
+
+Game screen: tips, tickets, points, rank and day
+= ゲーム画面：チップ、チケット、ポイント、ランク、日
+
+<name>_rank<N>.papa, the save file the game exports. Tips, tickets, rank and day in Papa's Bakeria, Cupcakeria, Donuteria, Hot Doggeria, Pancakeria, Taco Mia! and Wingeria.
+= <name>_rank<N>.papa（ゲームが書き出すセーブファイル）。Papa's Bakeria、Cupcakeria、Donuteria、Hot Doggeria、Pancakeria、Taco Mia!、Wingeria のチップ、チケット、ランク、日。
+
+Game screen: money, score, rank and day
+= ゲーム画面：お金、スコア、ランク、日
+
+Jacksmith Save Data <N>.papa, the save file the game exports. Money, score, rank and day.
+= Jacksmith Save Data <N>.papa（ゲームが書き出すセーブファイル）。お金、スコア、ランク、日。
+
+Game screen: the dollars of each slot
+= ゲーム画面：各スロットのドル
+
+slot-<N>\slot.json from %USERPROFILE%\AppData\LocalLow\DragDropGames\MoonSweepers\MoonSessions. The slot's dollars. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\DragDropGames\MoonSweepers\MoonSessions の slot-<N>\slot.json。スロットのドル。先にゲームを終了してください。
 A Game Boy save from an emulator or a cartridge. You can change the money and each character's HP and stats.
 = ゲームボーイのセーブデータ（エミュレーター、またはカートリッジから取り出したもの）。変更できる項目：お金、各キャラクターのHPと能力値。
 

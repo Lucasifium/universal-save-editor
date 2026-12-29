@@ -80855,6 +80855,38 @@ Sticker 22
 Sticker 23
 = Çıkartma 23
 
+Game screen: food, wood, stone and gold of every player, in Age of Empires and The Rise of Rome
+= Oyun ekranı: Age of Empires ve The Rise of Rome'da her oyuncunun yiyeceği, odunu, taşı ve altını
+
+<save name>.gam, .gmx from <install folder>\savegame. Food, wood, stone and gold of every player, in Age of Empires and The Rise of Rome. Close the game first.
+= <oyun klasörü>\savegame içindeki <save name>.gam, .gmx. Age of Empires ve The Rise of Rome'da her oyuncunun yiyeceği, odunu, taşı ve altını. Önce oyunu kapat.
+
+Game screen: food, wood, gold and favor of every player, in Age of Mythology and The Titans
+= Oyun ekranı: Age of Mythology ve The Titans'ta her oyuncunun yiyeceği, odunu, altını ve iltimasını
+
+<save name>.sav, .svx from <install folder>\savegame. Food, wood, gold and favor of every player, in Age of Mythology and The Titans. Favor stops at the player's own limit. Close the game first.
+= <oyun klasörü>\savegame içindeki <save name>.sav, .svx. Age of Mythology ve The Titans'ta her oyuncunun yiyeceği, odunu, altını ve iltiması. İltimas, oyuncunun kendi sınırında durur. Önce oyunu kapat.
+
+Tips
+= Bahşiş
+
+Game screen: tips, tickets, points, rank and day
+= Oyun ekranı: bahşiş, biletler, puan, rütbe ve gün
+
+<name>_rank<N>.papa, the save file the game exports. Tips, tickets, rank and day in Papa's Bakeria, Cupcakeria, Donuteria, Hot Doggeria, Pancakeria, Taco Mia! and Wingeria.
+= <name>_rank<N>.papa, oyunun dışa aktardığı kayıt dosyası. Papa's Bakeria, Cupcakeria, Donuteria, Hot Doggeria, Pancakeria, Taco Mia! ve Wingeria'da bahşiş, biletler, rütbe ve gün.
+
+Game screen: money, score, rank and day
+= Oyun ekranı: para, skor, rütbe ve gün
+
+Jacksmith Save Data <N>.papa, the save file the game exports. Money, score, rank and day.
+= Jacksmith Save Data <N>.papa, oyunun dışa aktardığı kayıt dosyası. Para, skor, rütbe ve gün.
+
+Game screen: the dollars of each slot
+= Oyun ekranı: her yuvanın doları
+
+slot-<N>\slot.json from %USERPROFILE%\AppData\LocalLow\DragDropGames\MoonSweepers\MoonSessions. The slot's dollars. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\DragDropGames\MoonSweepers\MoonSessions içindeki slot-<N>\slot.json. Yuvanın doları. Önce oyunu kapat.
 A Game Boy save from an emulator or a cartridge. You can change the money and each character's HP and stats.
 = Bir emülatörden ya da kartuştan alınmış Game Boy kaydı. Değiştirilebilenler: para ve her karakterin HP'si ile özellikleri.
 
