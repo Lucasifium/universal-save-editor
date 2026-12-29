@@ -39621,9 +39621,6 @@ Opens as JSON (with its byte-order mark kept): the session in each slot, every v
 Opens as JSON, every value by name. The save's XOR encryption is removed and put back on save
 = Abre como JSON, cada valor por nome. A criptografia XOR do save é removida e recolocada ao salvar
 
-Opens as JSON: gold nuggets, meta bonuses, achievements, characters and stats, every value by name. The save's XOR encryption is removed and put back on save
-= Abre como JSON: gold nuggets, bônus meta, conquistas, personagens e estatísticas, cada valor por nome. A criptografia XOR do save é removida e recolocada ao salvar
-
 Opens as JSON: goods in storage, reputation and impatience, hostility, the year and season, orders and hearths in Save.save; food stockpiles, machinery, artifacts and the Smoldering City level in MetaSave.save. Every value by name; the game's own backups are left alone
 = Abre como JSON: bens em estoque, reputação e impaciência, hostilidade, o ano e a estação, pedidos e lareiras em Save.save; estoques de comida, maquinário, artefatos e o nível da Smoldering City em MetaSave.save. Cada valor por nome; os backups do próprio jogo ficam intactos
 
@@ -70106,6 +70103,186 @@ Hardest finished in co-op
 Game screen: which chapters are unlocked in chapter select, with the hardest difficulty finished in each
 = Tela do jogo: quais capítulos estão desbloqueados na seleção de capítulos, com a dificuldade mais alta concluída em cada um
 
+Game screen: the cash of your career
+= Tela do jogo: o dinheiro da sua carreira
+
+<profile> from Documents\\NFS Carbon\\<profile>. The cash of your career. Close the game first.
+= <profile> de Documents\NFS Carbon\<profile>. O dinheiro da sua carreira. Feche o jogo primeiro.
+
+Game screen: the character's level, the number of items in every bag slot, and the level of tools, weapons and armour
+= Tela do jogo: o nível do personagem, a quantidade de itens em cada espaço da bolsa e o nível de ferramentas, armas e armadura
+
+Player_Local.sav from %LOCALAPPDATA%\\Everwind\\Saved\\SaveGames\\<slot>. The character's level, the number of items in every bag slot, and the level of tools, weapons and armour. Close the game first.
+= Player_Local.sav de %LOCALAPPDATA%\Everwind\Saved\SaveGames\<slot>. O nível do personagem, a quantidade de itens em cada espaço da bolsa e o nível de ferramentas, armas e armadura. Feche o jogo primeiro.
+
+Game screen: Goth, the union level, Chariot Tarot turns, the regard of every faction, the level and loyalty of each unit, and the count of consumables, magic, marks, materials, charms and equipment
+= Tela do jogo: Goth, o nível da união, os turnos do Tarô da Carruagem, a estima de cada facção, o nível e a lealdade de cada unidade e a quantidade de consumíveis, magias, insígnias, materiais, amuletos e equipamentos
+
+GAME-<number>.SAV from Documents\\My Games\\Tactics Ogre Reborn\\Steam\\<number>. Goth, the union level, Chariot Tarot turns, the regard of every faction, the level and loyalty of each unit, and the count of consumables, magic, marks, materials, charms and equipment. Close the game first.
+= GAME-<number>.SAV de Documents\My Games\Tactics Ogre Reborn\Steam\<number>. Goth, o nível da união, os turnos do Tarô da Carruagem, a estima de cada facção, o nível e a lealdade de cada unidade e a quantidade de consumíveis, magias, insígnias, materiais, amuletos e equipamentos. Feche o jogo primeiro.
+
+Game screen: money, casino coupons, the competition, collection, social and discovery points, and the upgrades of every car
+= Tela do jogo: dinheiro, cupons do cassino, os pontos de competição, coleção, vida social e exploração, e as melhorias de cada carro
+
+DATA from Documents\\Eden Games\\Test Drive Unlimited 2\\savegame\\<profile>\\PLAYERSAVE. Money, casino coupons, the competition, collection, social and discovery points, and the upgrades of every car. Close the game first.
+= DATA de Documents\Eden Games\Test Drive Unlimited 2\savegame\<profile>\PLAYERSAVE. Dinheiro, cupons do cassino, os pontos de competição, coleção, vida social e exploração, e as melhorias de cada carro. Feche o jogo primeiro.
+
+Game screen: Source, upgrade and talent points, crafting materials, rare materials and charm parts
+= Tela do jogo: Fonte, pontos de melhoria e de talento, materiais de criação, materiais raros e peças de amuletos
+
+slot-<n>_<name>-persi-global from Steam\\userdata\\<account>\\3669870\\remote. Source, upgrade and talent points, crafting materials, rare materials and charm parts. Close the game first.
+= slot-<n>_<name>-persi-global de Steam\userdata\<account>\3669870\remote. Fonte, pontos de melhoria e de talento, materiais de criação, materiais raros e peças de amuletos. Feche o jogo primeiro.
+
+Game screen: the Crystals, Primordial Seeds, Imbued Fruits and Radiance level of each slot
+= Tela do jogo: os cristais, as sementes primordiais, os frutos imbuídos e o nível de radiância de cada slot
+
+Save.bin from %LOCALAPPDATA%\\Absolum_SaveGame_Steam\\<account>. The Crystals, Primordial Seeds, Imbued Fruits and Radiance level of each slot. Close the game first.
+= Save.bin de %LOCALAPPDATA%\Absolum_SaveGame_Steam\<account>. Os cristais, as sementes primordiais, os frutos imbuídos e o nível de radiância de cada slot. Feche o jogo primeiro.
+
+Game screen: gold, amrita, the number of consumables, ammunition and smithing materials you carry or keep in the storehouse, and the level of your gear
+= Tela do jogo: ouro, amrita, a quantidade de consumíveis, munição e materiais de forja que você carrega ou guarda no armazém, e o nível do seu equipamento
+
+SAVEDATA.BIN from Documents\\KoeiTecmo\\NIOH\\Savedata\\<id>\\SAVEDATA00. Gold, amrita, the number of consumables, ammunition and smithing materials you carry or keep in the storehouse, and the level of your gear. Close the game first.
+= SAVEDATA.BIN de Documents\KoeiTecmo\NIOH\Savedata\<id>\SAVEDATA00. Ouro, amrita, a quantidade de consumíveis, munição e materiais de forja que você carrega ou guarda no armazém, e o nível do seu equipamento. Feche o jogo primeiro.
+
+Goth
+= Goth
+
+Union level
+= Nível da união
+
+Chariot Tarot turns
+= Turnos do Tarô da Carruagem
+
+Magic and finishers
+= Magias e finalizações
+
+Marks
+= Insígnias
+
+Casino coupons
+= Cupons do cassino
+
+Model number
+= Número do modelo
+
+Braking
+= Frenagem
+
+Charm parts
+= Peças de amuletos
+
+Source
+= Fonte
+
+World level
+= Nível do mundo
+
+Primordial Seeds
+= Sementes primordiais
+
+Imbued Fruits
+= Frutos imbuídos
+
+Radiance level
+= Nível de radiância
+
+Sets each crafting material you have to 999, the most the game keeps of one.
+= Define cada material de criação que você tem como 999, o máximo que o jogo guarda de cada um.
+
+Sets each smithing material you have to 9,999, the most the game keeps of one.
+= Define cada material de forja que você tem como 9.999, o máximo que o jogo guarda de cada um.
+
+Close the game first. The save is decrypted and encrypted again for you.
+= Feche o jogo primeiro. O save é descriptografado e criptografado de novo para você.
+
+Game screen: the treasury, the Swiss bank account, raid points and research points
+= Tela do jogo: o tesouro, a conta na Suíça, os pontos de ataque e os pontos de pesquisa
+
+<save name>.t6sav from %LOCALAPPDATA%\\Tropico6\\Saved\\SaveGames. The treasury, the Swiss bank account, raid points and research points. Close the game first.
+= <save name>.t6sav de %LOCALAPPDATA%\Tropico6\Saved\SaveGames. O tesouro, a conta na Suíça, os pontos de ataque e os pontos de pesquisa. Feche o jogo primeiro.
+
+Game screen: the Haruspex's health, immunity, infection, hunger, thirst, fatigue, stamina and reputation, his money, and the count of every item he carries
+= Tela do jogo: a saúde, a imunidade, a infecção, a fome, a sede, o cansaço, o vigor e a reputação do Arúspice, o dinheiro dele e a quantidade de cada item que ele carrega
+
+Simulation.xml.gz from %USERPROFILE%\\AppData\\LocalLow\\Ice-Pick Lodge\\Pathologic 2\\Saves\\<profile>\\<save>. The Haruspex's health, immunity, infection, hunger, thirst, fatigue, stamina and reputation, his money, and the count of every item he carries. Close the game first.
+= Simulation.xml.gz de %USERPROFILE%\AppData\LocalLow\Ice-Pick Lodge\Pathologic 2\Saves\<profile>\<save>. A saúde, a imunidade, a infecção, a fome, a sede, o cansaço, o vigor e a reputação do Arúspice, o dinheiro dele e a quantidade de cada item que ele carrega. Feche o jogo primeiro.
+
+Game screen: each player's technology points and the unspent attribute points of the body they use, with both levels shown
+= Tela do jogo: os pontos de tecnologia de cada jogador e os pontos de atributo não gastos do corpo que ele usa, com os dois níveis exibidos
+
+world.db from %LOCALAPPDATA%\\WS\\<Steam id>\\2646460\\AutoGames\\<world>. Each player's technology points and the unspent attribute points of the body they use, with both levels shown. Close the game first.
+= world.db de %LOCALAPPDATA%\WS\<Steam id>\2646460\AutoGames\<world>. Os pontos de tecnologia de cada jogador e os pontos de atributo não gastos do corpo que ele usa, com os dois níveis exibidos. Feche o jogo primeiro.
+
+Game screen: the stock of every building material and the ammunition, with specimens shown
+= Tela do jogo: o estoque de cada material de construção e a munição, com os espécimes exibidos
+
+<save>.cs from Documents\\The Riftbreaker\\campaignV2. The stock of every building material and the ammunition, with specimens shown. Close the game first.
+= <save>.cs de Documents\The Riftbreaker\campaignV2. O estoque de cada material de construção e a munição, com os espécimes exibidos. Feche o jogo primeiro.
+
+Game screen: Callisto Credits and the ammunition in every inventory slot, up to a full stack
+= Tela do jogo: os créditos Callisto e a munição de cada espaço do inventário, até a pilha cheia
+
+PhxManualSave<number>.sav from %LOCALAPPDATA%\\CallistoProtocol\\Saved\\SaveGames. Callisto Credits and the ammunition in every inventory slot, up to a full stack. Close the game first.
+= PhxManualSave<number>.sav de %LOCALAPPDATA%\CallistoProtocol\Saved\SaveGames. Os créditos Callisto e a munição de cada espaço do inventário, até a pilha cheia. Feche o jogo primeiro.
+
+Game screen: Tears of Atonement and unspent Marks of Martyrdom, with health, fervour and flasks shown
+= Tela do jogo: Lágrimas de Expiação e Marcas do Martírio não gastas, com a saúde, o fervor e os frascos exibidos
+
+savegame_<slot>.bin from %USERPROFILE%\\AppData\\LocalLow\\The Game Kitchen\\Blasphemous 2\\Savegames. Tears of Atonement and unspent Marks of Martyrdom, with health, fervour and flasks shown. Close the game first.
+= savegame_<slot>.bin de %USERPROFILE%\AppData\LocalLow\The Game Kitchen\Blasphemous 2\Savegames. Lágrimas de Expiação e Marcas do Martírio não gastas, com a saúde, o fervor e os frascos exibidos. Feche o jogo primeiro.
+
+Game screen: the campaign missions you can pick and the campaign difficulty
+= Tela do jogo: as missões da campanha que você pode escolher e a dificuldade da campanha
+
+profile.cfg from Documents\\Respawn\\Titanfall2\\profile. The campaign missions you can pick and the campaign difficulty. Close the game first.
+= profile.cfg de Documents\Respawn\Titanfall2\profile. As missões da campanha que você pode escolher e a dificuldade da campanha. Feche o jogo primeiro.
+
+Game screen: your experience points, and the count of consumables and upgrade materials you carry or keep in the stash
+= Tela do jogo: seus pontos de experiência e a quantidade de consumíveis e materiais de melhoria que você carrega ou guarda no baú
+
+Autosave<number>.sav from %LOCALAPPDATA%\\ValorMortis\\Saved\\SaveGames. Your experience points, and the count of consumables and upgrade materials you carry or keep in the stash. Close the game first.
+= Autosave<number>.sav de %LOCALAPPDATA%\ValorMortis\Saved\SaveGames. Seus pontos de experiência e a quantidade de consumíveis e materiais de melhoria que você carrega ou guarda no baú. Feche o jogo primeiro.
+
+Raid points
+= Pontos de ataque
+
+Infection
+= Infecção
+
+Technology points earned
+= Pontos de tecnologia ganhos
+
+Technology points spent
+= Pontos de tecnologia gastos
+
+Specimens
+= Espécimes
+
+Marks of Martyrdom
+= Marcas do Martírio
+
+Bile Flasks
+= Frascos de bile
+
+Penitent One
+= O Penitente
+
+Game screen: the ammunition John Cooper, Doc McCoy, Hector Mendoza and Kate O'Hara carry in a saved level
+= Tela do jogo: a munição que John Cooper, Doc McCoy, Hector Mendoza e Kate O'Hara carregam em uma fase salva
+
+<level><number>.save from %LOCALAPPDATA%\\Desperados III\\<user>\\gameState_00\\quickSave. The ammunition John Cooper, Doc McCoy, Hector Mendoza and Kate O'Hara carry in a saved level. Close the game first.
+= <level><number>.save de %LOCALAPPDATA%\Desperados III\<user>\gameState_00\quickSave. A munição que John Cooper, Doc McCoy, Hector Mendoza e Kate O'Hara carregam em uma fase salva. Feche o jogo primeiro.
+
+Carbonium
+= Carbônio
+
+Cobalt
+= Cobalto
+
+Ironium
+= Irônio
+
 # src/layout_check.rs
 Experience (Kaine)
 = Experiência (Kaine)
@@ -70215,6 +70392,267 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 
 {0}: bonuses
 = {0}: bônus
+
+Talent stars
+= Estrelas de talento
+
+Hitpoints
+= Pontos de vida
+
+Ranged skill
+= Habilidade à distância
+
+Melee skill
+= Habilidade corpo a corpo
+
+Melee defense
+= Defesa corpo a corpo
+
+Ranged defense
+= Defesa à distância
+
+Medical supplies
+= Suprimentos médicos
+
+Qi
+= Qi
+
+Inner force
+= Força interior
+
+Castles
+= Castelos
+
+Attack bonus
+= Bônus de ataque
+
+Growth points
+= Pontos de crescimento
+
+Generals
+= Generais
+
+A saved game from the game's save folder. Money and the party's levels, experience and health. Close the game first.
+= Um jogo salvo da pasta de salvamentos do jogo. O dinheiro e os níveis, a experiência e a vida do grupo. Feche o jogo primeiro.
+
+save.dat from the Savedata folder. Officers, weapons and horses. Close the game first.
+= save.dat da pasta Savedata. Oficiais, armas e cavalos. Feche o jogo primeiro.
+
+save.dat from the Savedata folder. Growth points, officers and weapons. Close the game first.
+= save.dat da pasta Savedata. Pontos de crescimento, oficiais e armas. Feche o jogo primeiro.
+
+dmc2.sav from the game's save folder. The red orbs of every saved game. Close the game first.
+= dmc2.sav da pasta de salvamentos do jogo. Os orbes vermelhos de cada jogo salvo. Feche o jogo primeiro.
+
+A .TR5 save. Your money and savings, and the garrison of every castle. Close the game first.
+= Um salvamento .TR5. Seu dinheiro e suas economias, e a guarnição de cada castelo. Feche o jogo primeiro.
+
+A saved game from the game's save folder. The health, magic, strength and intelligence of every general. Close the game first.
+= Um jogo salvo da pasta de salvamentos do jogo. A vida, a magia, a força e a inteligência de cada general. Feche o jogo primeiro.
+
+A saved game from the game's save folder. The heroes' levels, experience and health, and what is in the bag. Close the game first.
+= Um jogo salvo da pasta de salvamentos do jogo. Os níveis, a experiência e a vida dos heróis, e o que há na bolsa. Feche o jogo primeiro.
+
+A .sav from Documents\Battle Brothers\savegames. The company's crowns and supplies, and every mercenary. Close the game first.
+= Um .sav de Documents\Battle Brothers\savegames. As coroas e os suprimentos da companhia, e cada mercenário. Feche o jogo primeiro.
+
+The file dummy_backend. Money and the experience of every character. Close the game first.
+= O arquivo dummy_backend. O dinheiro e a experiência de cada personagem. Feche o jogo primeiro.
+
+Tower stats
+= Atributos das torres
+
+Ability 1
+= Habilidade 1
+
+Ability 2
+= Habilidade 2
+
+Casting rate
+= Velocidade de conjuração
+
+Hero health
+= Vida do herói
+
+Hero speed
+= Velocidade do herói
+
+Hero damage
+= Dano do herói
+
+Tower health
+= Vida das torres
+
+Tower attack rate
+= Cadência das torres
+
+Tower damage
+= Dano das torres
+
+Tower range
+= Alcance das torres
+
+Curing poison
+= Cura de veneno
+
+Hidden weapons
+= Armas ocultas
+
+Rare weapons
+= Armas raras
+
+Max inner force
+= Força interior máx.
+
+Max qi
+= Qi máx.
+
+Politics
+= Política
+
+Battle
+= Batalha
+
+Unused points
+= Pontos não usados
+
+Unused job points
+= Pontos de classe não usados
+
+Spare rounds
+= Munição reserva
+
+Second position
+= Segunda posição
+
+Height (inches)
+= Altura (polegadas)
+
+Weight (pounds)
+= Peso (libras)
+
+Inside shot
+= Arremesso interno
+
+Close shot
+= Arremesso de perto
+
+Medium shot
+= Arremesso de média distância
+
+Three-point shot
+= Arremesso de três
+
+Free throw
+= Lance livre
+
+Layup
+= Bandeja
+
+Dunk
+= Enterrada
+
+Standing dunk
+= Enterrada parado
+
+Shot in traffic
+= Arremesso marcado
+
+Shot off the dribble
+= Arremesso após drible
+
+Post fadeaway
+= Fadeaway no poste
+
+Post hook
+= Gancho no poste
+
+Ball handling
+= Controle de bola
+
+Off-hand dribble
+= Drible com a mão fraca
+
+Ball security
+= Proteção da bola
+
+Passing
+= Passe
+
+Low post offense
+= Ataque no poste baixo
+
+Low post defense
+= Defesa no poste baixo
+
+On-ball defense
+= Defesa na bola
+
+Defensive awareness
+= Percepção defensiva
+
+Offensive awareness
+= Percepção ofensiva
+
+Defensive rebound
+= Rebote defensivo
+
+Offensive rebound
+= Rebote ofensivo
+
+Consistency
+= Consistência
+
+Emotion
+= Emoção
+
+Hustle
+= Garra
+
+Vertical jump
+= Impulsão
+
+Signature skill 1
+= Habilidade marcante 1
+
+Signature skill 2
+= Habilidade marcante 2
+
+Signature skill 3
+= Habilidade marcante 3
+
+Signature skill 4
+= Habilidade marcante 4
+
+Signature skill 5
+= Habilidade marcante 5
+
+This file of the save holds no money, people or items. Open UnfixedData_Game, UnfixedData_TeamOur or UnfixedData_WarehouseTool.
+= Este arquivo do save não contém dinheiro, personagens nem itens. Abra UnfixedData_Game, UnfixedData_TeamOur ou UnfixedData_WarehouseTool.
+
+A roster, association or My Player save from the Saves folder. Every player's height, weight and ratings. Close the game first.
+= Um save de elenco, associação ou My Player da pasta Saves. Altura, peso e notas de cada jogador. Feche o jogo primeiro.
+
+A checkpoint file from the folder with your profile name, such as CP01_BoF. The rounds for each weapon you carry. Close the game first.
+= Um arquivo de checkpoint da pasta com o nome do seu perfil, como CP01_BoF. A munição de cada arma que você carrega. Feche o jogo primeiro.
+
+One file of a save folder. UnfixedData_Game has the money, UnfixedData_TeamOur the characters and UnfixedData_WarehouseTool the items. Close the game first.
+= Um arquivo de uma pasta de save. UnfixedData_Game tem o dinheiro, UnfixedData_TeamOur os personagens e UnfixedData_WarehouseTool os itens. Feche o jogo primeiro.
+
+MakeData.s12 from the EDIT folder. The officers you made. Close the game first.
+= MakeData.s12 da pasta EDIT. Os oficiais que você criou. Feche o jogo primeiro.
+
+savegame<NN>.dsg from the Savegames folder. Gold, experience, unspent points and attributes (no attributes in a save made in dragon form). Close the game first.
+= savegame<NN>.dsg da pasta Savegames. Ouro, experiência, pontos não gastos e atributos (sem atributos em um save feito em forma de dragão). Feche o jogo primeiro.
+
+R1.grp, R2.grp or R3.grp from the save folder of version 2.20. Silver, the bag and the party. Close the game first.
+= R1.grp, R2.grp ou R3.grp da pasta save da versão 2.20. A prata, a bolsa e o grupo. Feche o jogo primeiro.
+
+DunDefHeroes.dun, with the heroes you play offline. Levels, experience and points. Close the game first.
+= DunDefHeroes.dun, com os heróis que você usa offline. Níveis, experiência e pontos. Feche o jogo primeiro.
+
+A saved game from the Savegames folder. Your gold and resources, heroes and armies. Close the game first.
+= Um jogo salvo da pasta Savegames. Seu ouro e recursos, heróis e exércitos. Feche o jogo primeiro.
 
 Sprint stamina
 = Vigor de corrida
@@ -71614,6 +72052,93 @@ profile.sav from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, in the folder named af
 save_0.sav, save_1.sav and so on from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, in the folder named after your account: one file for each character. Shows the places, bosses and items that the campaign and the adventure rolled, and the area each is in. A new difficulty counts for the world as it is, without a new roll. Close the game first.
 = save_0.sav, save_1.sav e assim por diante de %LOCALAPPDATA%\Remnant2\Saved\SaveGames, na pasta com o nome da sua conta: um arquivo por personagem. Mostra os lugares, chefes e itens que saíram na campanha e na aventura, e a área de cada um. Uma nova dificuldade vale para o mundo como ele está, sem novo sorteio. Feche o jogo primeiro.
 
+Game screen: crowns and supplies, and every mercenary's level, experience, attributes and talent stars
+= Tela do jogo: coroas e suprimentos, e o nível, a experiência, os atributos e as estrelas de talento de cada mercenário
+
+Game screen: money, experience, life and mana
+= Tela do jogo: dinheiro, experiência, vida e mana
+
+Game screen: the rounds loaded and spare for each weapon you carry at a checkpoint
+= Tela do jogo: as balas carregadas e de reserva de cada arma que você leva em um ponto de controle
+
+Game screen: the red orbs of every saved game, with play time and date
+= Tela do jogo: os orbes vermelhos de cada jogo salvo, com tempo de jogo e data
+
+Game screen: each hero's level, experience, and hero and tower stat points
+= Tela do jogo: o nível, a experiência e os pontos de herói e de torre de cada herói
+
+Game screen: every officer's level, experience and kills, the weapons with their attack bonus and element, and the horses
+= Tela do jogo: o nível, a experiência e os abates de cada oficial, as armas com bônus de ataque e elemento, e os cavalos
+
+Game screen: money, items, and the experience, HP, MP and attributes of every hero
+= Tela do jogo: dinheiro, itens, e a experiência, os HP, os MP e os atributos de cada herói
+
+Game screen: money, items, and the level, experience, HP and MP of every hero
+= Tela do jogo: dinheiro, itens, e o nível, a experiência, os HP e os MP de cada herói
+
+Game screen: silver, the bag, and the party's levels, experience, attributes and martial skills
+= Tela do jogo: prata, a bolsa, e os níveis, a experiência, os atributos e as artes marciais do grupo
+
+Game screen: the HP, MP, strength and intelligence of all 429 generals
+= Tela do jogo: os HP, os MP, a força e a inteligência dos 429 generais
+
+Game screen: money and the experience of every character
+= Tela do jogo: dinheiro e a experiência de cada personagem
+
+Game screen: gold and resources, and each of your heroes' experience, skill points, attributes, mana and army
+= Tela do jogo: ouro e recursos, e a experiência, os pontos de habilidade, os atributos, a mana e o exército de cada um dos seus heróis
+
+Game screen: every player's height, weight and ratings
+= Tela do jogo: a altura, o peso e as notas de cada jogador
+
+Game screen: every player's height, weight, ratings, position, number and signature skills
+= Tela do jogo: a altura, o peso, as notas, a posição, o número e as habilidades marcantes de cada jogador
+
+Game screen: the leadership, war, intelligence and politics of the officers you made
+= Tela do jogo: a liderança, a guerra, a inteligência e a política dos oficiais que você criou
+
+Game screen: money, items, and the level, experience, HP, qi, MP and attributes of the five heroes
+= Tela do jogo: dinheiro, itens, e o nível, a experiência, os HP, o qi, os MP e os atributos dos cinco heróis
+
+Game screen: money, and the level, experience, HP, MP, rage and attributes of the four heroes
+= Tela do jogo: dinheiro, e o nível, a experiência, os HP, os MP, a fúria e os atributos dos quatro heróis
+
+Game screen: items, and the level, experience, HP, MP and qi of the five heroes
+= Tela do jogo: itens, e o nível, a experiência, os HP, os MP e o qi dos cinco heróis
+
+Game screen: your money and savings, and the soldiers, food, money and equipment of 180 castles
+= Tela do jogo: seu dinheiro e suas economias, e os soldados, a comida, o dinheiro e o equipamento de 180 castelos
+
+Game screen: growth points, every officer's level, experience and stats, and the attack bonus of every weapon
+= Tela do jogo: pontos de crescimento, o nível, a experiência e os atributos de cada oficial, e o bônus de ataque de cada arma
+
+Game screen: money, items and gems, and each character's level, experience, job level and attributes
+= Tela do jogo: dinheiro, itens e gemas, e o nível, a experiência, o nível de classe e os atributos de cada personagem
+
+Game screen: money, and the level, experience, HP, MP and SP of the three characters
+= Tela do jogo: dinheiro, e o nível, a experiência, os HP, os MP e os SP dos três personagens
+
+Game screen: money, and the level, HP and MP of every character
+= Tela do jogo: dinheiro, e o nível, os HP e os MP de cada personagem
+
+Game screen: gold, and the level, experience and HP of Adol and everyone who joins him
+= Tela do jogo: ouro, e o nível, a experiência e os HP de Adol e de todos que se juntam a ele
+
+savedata.dat, in a folder for each slot
+= savedata.dat, em uma pasta por espaço
+
+the checkpoint files, such as CP01_BoF
+= os arquivos de ponto de controle, como CP01_BoF
+
+the game's save folder, in the folder with your profile name
+= a pasta de salvamento do jogo, na pasta com o nome do seu perfil
+
+the numbered saves in the save folder
+= os jogos salvos numerados da pasta save
+
+your .sav files
+= seus arquivos .sav
+
 This commander file has a checksum from the game that the editor can't work out again, so it opens for viewing only.
 = Este arquivo de comandante tem um checksum do jogo que o editor não consegue recalcular, então só pode ser visualizado.
 
@@ -71935,6 +72460,171 @@ Sorun
 Admin
 = Administrador
 
+antonball_save_data.sav from %LOCALAPPDATA%\Antonball_Deluxe. The coins you have to spend. Close the game first.
+= antonball_save_data.sav em %LOCALAPPDATA%\Antonball_Deluxe. As moedas para gastar. Feche o jogo primeiro.
+
+Game screen: the coins you have to spend
+= Tela do jogo: as moedas para gastar
+
+SaveFile.sav from %USERPROFILE%\AppData\LocalLow\Little Leo Games\Astrea. Gold of the run and each oracle's experience. Close the game first.
+= SaveFile.sav em %USERPROFILE%\AppData\LocalLow\Little Leo Games\Astrea. Ouro da partida e experiência de cada oráculo. Feche o jogo primeiro.
+
+Game screen: gold of the run and each oracle's experience
+= Tela do jogo: ouro da partida e experiência de cada oráculo
+
+gamedata.sav from %USERPROFILE%\AppData\LocalLow\OptizOnion\BountyOfOne. Gold nuggets collected and spent. Close the game first.
+= gamedata.sav em %USERPROFILE%\AppData\LocalLow\OptizOnion\BountyOfOne. Pepitas de ouro coletadas e gastas. Feche o jogo primeiro.
+
+Game screen: gold nuggets collected and spent
+= Tela do jogo: pepitas de ouro coletadas e gastas
+
+save* from the game's save folder. The party's gold and experience. Close the game first.
+= save* da pasta de saves do jogo. Ouro e experiência do grupo. Feche o jogo primeiro.
+
+Game screen: the party's gold and experience
+= Tela do jogo: ouro e experiência do grupo
+
+*.json from the game's save folder. Your gold. Close the game first.
+= *.json da pasta de saves do jogo. Seu ouro. Feche o jogo primeiro.
+
+Game screen: your gold
+= Tela do jogo: seu ouro
+
+*.json from the game's save folder. Your money. Close the game first.
+= *.json da pasta de saves do jogo. Seu dinheiro. Feche o jogo primeiro.
+
+Campaign.sav from the game's save folder. Glory and shards. Close the game first.
+= Campaign.sav da pasta de saves do jogo. Glória e fragmentos. Feche o jogo primeiro.
+
+Game screen: glory and shards
+= Tela do jogo: glória e fragmentos
+
+GZProSave.sav from %LOCALAPPDATA%\GZPro\Saved\SaveGames. Each monster's level, experience, wins, losses and survival score. Close the game first.
+= GZProSave.sav em %LOCALAPPDATA%\GZPro\Saved\SaveGames. Nível, experiência, vitórias, derrotas e pontuação de sobrevivência de cada monstro. Feche o jogo primeiro.
+
+Game screen: each monster's level, experience, wins, losses and survival score
+= Tela do jogo: nível, experiência, vitórias, derrotas e pontuação de sobrevivência de cada monstro
+
+*.json from the game's save folder. The coins of every team. Close the game first.
+= *.json da pasta de saves do jogo. As moedas de cada time. Feche o jogo primeiro.
+
+Game screen: the coins of every team
+= Tela do jogo: as moedas de cada time
+
+save1, save2, save3 from the game's save folder. Money and the party's levels and experience. Close the game first.
+= save1, save2, save3 da pasta de saves do jogo. Dinheiro e níveis e experiência do grupo. Feche o jogo primeiro.
+
+Game screen: money and the party's levels and experience
+= Tela do jogo: dinheiro e níveis e experiência do grupo
+
+*.sav from the game's save folder. The score in your bank. Close the game first.
+= *.sav da pasta de saves do jogo. Os pontos no seu banco. Feche o jogo primeiro.
+
+Game screen: the score in your bank
+= Tela do jogo: os pontos no seu banco
+
+Slot1.sav from the game's save folder. Your money. Close the game first.
+= Slot1.sav da pasta de saves do jogo. Seu dinheiro. Feche o jogo primeiro.
+
+GameData.bin, File*.bin from Sonic the Hedgehog_Data. The lives of each story. Close the game first.
+= GameData.bin, File*.bin em Sonic the Hedgehog_Data. As vidas de cada história. Feche o jogo primeiro.
+
+Game screen: the lives of each story
+= Tela do jogo: as vidas de cada história
+
+tHPsave.sav from the game's save folder. Tokens, experience and health. Close the game first.
+= tHPsave.sav da pasta de saves do jogo. Fichas, experiência e vida. Feche o jogo primeiro.
+
+Game screen: tokens, experience and health
+= Tela do jogo: fichas, experiência e vida
+
+Slot1.sav from %LOCALAPPDATA%\TidyUpTogether\Saved\SaveGames. Gold, shop upgrades and clothes unlocked. Close the game first.
+= Slot1.sav em %LOCALAPPDATA%\TidyUpTogether\Saved\SaveGames. Ouro, melhorias da loja e roupas desbloqueadas. Feche o jogo primeiro.
+
+Game screen: gold, shop upgrades and clothes unlocked
+= Tela do jogo: ouro, melhorias da loja e roupas desbloqueadas
+
+*.json from %APPDATA%\tunnet. Your credits. Close the game first.
+= *.json em %APPDATA%\tunnet. Seus créditos. Feche o jogo primeiro.
+
+Gold nuggets spent
+= Pepitas de ouro gastas
+
+Legacy
+= Legado
+
+Wargear shards
+= Fragmentos de equipamento
+
+Essence shards
+= Fragmentos de essência
+
+Total glory earned
+= Glória total obtida
+
+Best survival score
+= Melhor pontuação de sobrevivência
+
+Teams
+= Times
+
+Sonic lives
+= Vidas do Sonic
+
+Shadow lives
+= Vidas do Shadow
+
+Silver lives
+= Vidas do Silver
+
+Last story lives
+= Vidas na história final
+
+Speed level
+= Nível de velocidade
+
+Capacity level
+= Nível de capacidade
+
+Clothes unlocked
+= Roupas desbloqueadas
+
+Network
+= Rede
+
+Moonie
+= Moonie
+
+Cellarius
+= Cellarius
+
+Hevelius
+= Hevelius
+
+Austra
+= Austra
+
+Sothis
+= Sothis
+
+Orion
+= Orion
+
+Maritte
+= Maritte
+
+Petronella
+= Petronella
+
+Pertisia
+= Pertisia
+
+Ima
+= Ima
+
+Gold nuggets collected
+= Pepitas de ouro coletadas
+
 crocsworld (title id 010025200FC54000). How many levels are finished in each half, which opens the ones after them. Close the game first.
 = crocsworld (title id 010025200FC54000). Quantas fases foram concluídas em cada metade, o que abre as seguintes. Feche o jogo primeiro.
 
@@ -71995,14 +72685,8 @@ save<N>.ini (title id 010068700C70A000). Health and spirit. Close the game first
 SAVEDATA_CLIMAX_FIGHTERS (title id 0100BDC00A664000). Each rider’s growth points and levels. Close the game first.
 = SAVEDATA_CLIMAX_FIGHTERS (title id 0100BDC00A664000). Pontos de evolução e níveis de cada Rider. Feche o jogo primeiro.
 
-Growth points
-= Pontos de evolução
-
 Defence level
 = Nível de defesa
-
-Speed level
-= Nível de velocidade
 
 Rider {0}
 = Rider {0}

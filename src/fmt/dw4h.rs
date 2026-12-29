@@ -9,7 +9,7 @@ use crate::tree::TreeDoc;
 pub const KIND: &str = "Dynasty Warriors 4 Hyper save";
 const SIZE: usize = 0x10FC0;
 const CK: usize = 0x10FA8;
-const NAMES: [&str; 42] = [
+pub const NAMES: [&str; 42] = [
     "Zhao Yun", "Guan Yu", "Zhang Fei", "Xiahou Dun", "Dian Wei", "Xu Zhu", "Zhou Yu", "Lu Xun", "Taishi Ci", "Diao Chan", "Zhuge Liang", "Cao Cao", "Lu Bu", "Sun Shang Xiang",
     "Liu Bei", "Sun Jian", "Sun Quan", "Dong Zhuo", "Yuan Shao", "Ma Chao", "Huang Zhong", "Xiahou Yuan", "Zhang Liao", "Sima Yi", "Lu Meng", "Gan Ning", "Jiang Wei",
     "Zhang Jiao", "Xu Huang", "Zhang He", "Zhen Ji", "Huang Gai", "Sun Ce", "Wei Yan", "Pang Tong", "Meng Huo", "Zhu Rong", "Da Qiao", "Xiao Qiao", "Cao Ren", "Zhou Tai", "Yue Ying",

@@ -1,0 +1,37 @@
+name = "Dungeon Defenders"
+tab = "Heroes"
+accent = [120, 80, 170]
+kind = "Dungeon Defenders heroes"
+markers = ["/Heroes"]
+subtitle = '''DunDefHeroes.dun, with the heroes you play offline. Levels, experience and points. Close the game first.'''
+
+[[tables]]
+title = "Heroes"
+path = "/Heroes"
+cols = [
+    ["Class", "/Class"],
+    ["Level", "/Level"],
+    ["Experience", "/Experience"],
+]
+
+[[tables]]
+title = "Hero stats"
+path = "/Heroes"
+cols = [
+    ["Hero health", "/Hero health"],
+    ["Hero speed", "/Hero speed"],
+    ["Hero damage", "/Hero damage"],
+    ["Casting rate", "/Casting rate"],
+    ["Ability 1", "/Ability 1"],
+    ["Ability 2", "/Ability 2"],
+]
+
+[[tables]]
+title = "Tower stats"
+path = "/Heroes"
+cols = [
+    ["Tower health", "/Tower health"],
+    ["Tower attack rate", "/Tower attack rate"],
+    ["Tower damage", "/Tower damage"],
+    ["Tower range", "/Tower range"],
+]

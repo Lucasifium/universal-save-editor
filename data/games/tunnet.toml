@@ -1,0 +1,14 @@
+name = "Tunnet"
+tab = "Network"
+accent = [80, 190, 120]
+markers = ["/player/credits", "/story/shop_level", "/chunk_types"]
+subtitle = '''*.json from %APPDATA%\tunnet. Your credits. Close the game first.'''
+tiles = [
+    ["Credits", "/player/credits"],
+]
+
+[[sections]]
+title = "Network"
+rows = [
+    ["Credits", "/player/credits"],
+]
