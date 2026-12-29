@@ -70428,8 +70428,8 @@ Careers and sandboxes from %USERPROFILE%\Saved Games\Frontier Developments\Juras
 Chitose
 = 千歲
 
-CommanderSlot000.sav from %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames. The officers of your station: their trait, missions, years of service and stress. Stress runs from 0 to 1 and is only in the file for officers who have some. Close the game first.
-= %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames 中的 CommanderSlot000.sav。你警局裡的隊員：特性、任務數、服役年數和壓力。壓力為 0 到 1，只有承受壓力的隊員才會寫在檔案裡。請先關閉遊戲。
+CommanderSlot000.sav from %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames. The officers of your station: their trait, missions, years of service and stress. Stress runs from 0 to 1 and is only in the file for officers who have some. A file with the game's checksum in it opens for viewing only. Close the game first.
+= %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames 中的 CommanderSlot000.sav。你警局裡的隊員：特性、任務數、服役年數和壓力。壓力為 0 到 1，只有承受壓力的隊員才會寫在檔案裡。帶有遊戲總和檢查碼的檔案只能檢視。請先關閉遊戲。
 
 Crazy Delivery, course {0}
 = Crazy Delivery，路線 {0}
@@ -70449,8 +70449,8 @@ Game screen: every character's traits and trait points, archetype levels, materi
 Game screen: money, the upgrades of the Goromaru and the best scores of the minigames. The save is decrypted, with its checksum kept right
 = 遊戲介面：金錢、Goromaru 號的強化以及小遊戲最高分。存檔會解密，校驗和保持正確
 
-Game screen: the best rating, best time and times completed of every mission (LevelStats.sav), and the missions and grades that open rewards (MetaGameProfile.sav). Commander mode (CommanderSlot000.sav): every officer's trait, missions, years of service and stress
-= 遊戲介面：每個任務的最佳評分、最佳時間和完成次數（LevelStats.sav），以及解鎖獎勵的任務和評級（MetaGameProfile.sav）。指揮官模式（CommanderSlot000.sav）：每名隊員的特性、任務數、服役年數和壓力
+Game screen: the best rating, best time and times completed of every mission (LevelStats.sav), and the missions and grades that open rewards (MetaGameProfile.sav). Commander mode (CommanderSlot000.sav): every officer's trait, missions, years of service and stress (a file with the game's checksum in it can only be viewed)
+= 遊戲介面：每個任務的最佳評分、最佳時間和完成次數（LevelStats.sav），以及解鎖獎勵的任務和評級（MetaGameProfile.sav）。指揮官模式（CommanderSlot000.sav）：每名隊員的特性、任務數、服役年數和壓力（帶有遊戲總和檢查碼的檔案只能檢視）
 
 Game screen: the best score and best time of every mission, on normal and on hard. The save's encryption and checksum are redone on write
 = 遊戲介面：每個任務在普通和困難難度下的最高分和最佳用時。存檔的加密和校驗和會在寫入時重新處理
@@ -70571,3 +70571,6 @@ profile.sav from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, in the folder named af
 
 save_0.sav, save_1.sav and so on from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, in the folder named after your account: one file for each character. Shows the places, bosses and items that the campaign and the adventure rolled, and the area each is in. A new difficulty counts for the world as it is, without a new roll. Close the game first.
 = %LOCALAPPDATA%\Remnant2\Saved\SaveGames 下以你的賬號命名的資料夾中的 save_0.sav、save_1.sav 等，每個角色一個檔案。顯示戰役和冒險模式隨機到的地點、首領和物品，以及它們所在的區域。新的難度直接用於當前的世界，不會重新隨機。請先關閉遊戲。
+
+This commander file has a checksum from the game that the editor can't work out again, so it opens for viewing only.
+= 此指揮官檔案帶有遊戲的總和檢查碼，編輯器無法重新計算，因此只能檢視。
