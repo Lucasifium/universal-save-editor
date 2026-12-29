@@ -79657,3 +79657,75 @@ Zero energy
 
 amiibo statues
 = Posągi amiibo
+
+Snake
+= Snake
+
+Raiden
+= Raiden
+
+Alerts
+= Alarmy
+
+Serious injuries
+= Ciężkie rany
+
+Meals eaten
+= Zjedzone posiłki
+
+Life medicine used
+= Użyte leki życia
+
+Bonus songs
+= Utwory bonusowe
+
+Catch Cards
+= Karty łapania
+
+Album
+= Album kart
+
+Treasure maps
+= Mapy skarbów
+
+Arcade tokens
+= Żetony do automatów
+
+Longest jump combo
+= Najdłuższe kombo skoków
+
+Longest stylish combo
+= Najdłuższe kombo stylu
+
+Race certificates
+= Certyfikaty wyścigowe
+
+inventory.rage in the folder of a save. Close the game first.
+= inventory.rage w folderze zapisu. Najpierw zamknij grę.
+
+savegame_00<number>.dat. Close the game first.
+= savegame_00<number>.dat. Najpierw zamknij grę.
+
+Game screen: the bonus songs you own, with the cash of every band shown
+= Ekran gry: posiadane utwory bonusowe; gotówka każdego zespołu jest wyświetlana
+
+Game screen: ammunition, items and equipment of Snake and Raiden, up to what each can carry, and the statistics
+= Ekran gry: amunicja, przedmioty i wyposażenie Snake'a i Raidena, do tego, ile każdy może unieść, oraz statystyki
+
+Game screen: ammunition for every weapon you own, up to what Snake can carry, and the statistics
+= Ekran gry: amunicja do każdej posiadanej broni, do tego, ile Snake może unieść, oraz statystyki
+
+Game screen: level, attack, HP, score and coins, arcade tokens, carried and stored items, Catch Cards, recipes and treasure maps
+= Ekran gry: poziom, atak, PŻ, wynik i monety, żetony do automatów, przedmioty noszone i przechowywane, karty łapania, przepisy i mapy skarbów
+
+R8PE\\data\\wiimario00 to wiimario03 (R8PP and R8PJ for the European and Japanese disc)
+= Od R8PE\\data\\wiimario00 do wiimario03 (R8PP i R8PJ na płycie europejskiej i japońskiej)
+
+Game screen: dollars and the ammunition for every weapon, with ingredients and race certificates shown
+= Ekran gry: dolary i amunicja do każdej broni; składniki i certyfikaty wyścigowe są wyświetlane
+
+inventory.rage in the folder of a save (GAMES-AUTOSAVE, GAMES-RAGE_<number>)
+= inventory.rage w folderze zapisu (GAMES-AUTOSAVE, GAMES-RAGE_<number>)
+
+Game screen: the artifacts you have found, with money and upgrade levels shown
+= Ekran gry: znalezione artefakty; pieniądze i poziomy ulepszeń są wyświetlane
