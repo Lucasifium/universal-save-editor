@@ -1,0 +1,26 @@
+name = "Queen's Domain"
+tab = "Hero"
+accent = [150, 110, 190]
+kind = "Unreal Engine save (FS_SaveSlot_C)"
+markers = ["/XPAmount", "/SavedPlayerLevel", "/InventoryContents"]
+subtitle = "World0.sav from the game's SaveGames folder. Level, experience, health, ink points, everything you carry and the weapon levels. Close the game first."
+tiles = [["Level", "/SavedPlayerLevel"], ["Experience", "/XPAmount"]]
+
+[[sections]]
+title = "Hero"
+rows = [
+    ["Level", "/SavedPlayerLevel"],
+    ["Experience", "/XPAmount"],
+    ["Health", "/CurrentPlayerHealth"],
+    ["Ink points", "/GrimoireInkPoints"],
+]
+
+[[lists]]
+title = "Items"
+path = "/InventoryContents"
+shape = "map"
+
+[[lists]]
+title = "Weapon levels"
+path = "/WeaponLevels"
+shape = "map"
