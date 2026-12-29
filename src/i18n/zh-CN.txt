@@ -70246,3 +70246,12 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 
 {0}: bonuses
 = {0}：加成
+
+Opens with every value of the progress file by name: stars, scores and challenges of each level, unlocked parts and sandboxes
+= 按名称列出进度文件中的每个值：每关的星级、分数和挑战，已解锁的零件和沙盒
+
+Opens with every value the game keeps, by name: story flags, each character, the rooms and objects. Numbers can be changed
+= 按名称列出游戏保存的每个值：剧情标记、每个角色、房间和物品。数字可以修改
+
+Opens with the finished missions, challenges and collectables, the play time and the game's statistics
+= 列出已完成的任务、挑战和收集品，游戏时间以及游戏统计

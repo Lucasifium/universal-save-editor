@@ -70252,3 +70252,12 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 
 {0}: bonuses
 = {0}: bônus
+
+Opens with every value of the progress file by name: stars, scores and challenges of each level, unlocked parts and sandboxes
+= Abre cada valor do arquivo de progresso pelo nome: estrelas, pontuações e desafios de cada fase, peças desbloqueadas e sandboxes
+
+Opens with every value the game keeps, by name: story flags, each character, the rooms and objects. Numbers can be changed
+= Abre cada valor que o jogo guarda, pelo nome: marcadores da história, cada personagem, as salas e os objetos. Os números podem ser alterados
+
+Opens with the finished missions, challenges and collectables, the play time and the game's statistics
+= Abre as missões, desafios e colecionáveis concluídos, o tempo de jogo e as estatísticas do jogo
