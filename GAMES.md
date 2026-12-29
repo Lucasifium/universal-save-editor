@@ -2137,7 +2137,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 **Console games**, grouped by console (emulator, memory card and decrypted console saves):
 
 <details>
-<summary><strong>PlayStation</strong> (57)</summary>
+<summary><strong>PlayStation</strong> (56)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2190,7 +2190,6 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Tekken 2 (PlayStation) | *Characters*: the unlocked characters, the characters the arcade mode was completed with, the game options and each character's arcade and versus statistics. |
 | Tekken 3 (PlayStation) | *Characters*: the unlocked characters, costumes, modes and movies, the characters the arcade mode was completed with, the Tekken Force key and high score, the game options and each character's arcade and versus statistics. |
 | Test Drive 6 (PlayStation) | *Career*: money, tournaments, and challenges. |
-| The Grinch (PlayStation) | *Presents*: rotten eggs and presents. |
 | The Legend of Dragoon (PlayStation) | *Party*: gold, stardust, the level, HP, MP and SP of all nine characters, their equipment and additions, and the items carried. |
 | Tomb Raider II (PlayStation) | *Lara*: the levels reached, and the weapons, ammunition, medi packs, flares, secrets and statistics of each level. |
 | Tony Hawk's Skateboarding (PlayStation) | *Skater*: every skater's tapes in each level, the medals of the three competitions, the high scores and the sound levels. |
@@ -2217,8 +2216,8 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Burnout Revenge | *Status*: the rank and how much of the game is finished. |
 | Cabela's Big Game Hunter | *Hunting*: money, hunting areas, and options. |
 | Crash Tag Team Racing | *Status*: coins and Power Crystals. |
-| Dark Cloud 2 | *Weapons*: gilda and level and stats of the equipped weapons. |
 | Dark Cloud | *Adventure*: gilda, HP and defense of the six characters, the bag, the storage and the stats of every weapon. |
+| Dark Cloud 2 | *Weapons*: gilda and level and stats of the equipped weapons. |
 | Dead or Alive 2 (PlayStation 2) | *General*: points, games played, play time and play counts, the unlocked characters and menus, each fighter's unlocked costumes and story completions, and the count of every collection item. USA, Europe and Japan. |
 | Dead to Rights | *Movies*: chapters, movies, and minigames. |
 | Def Jam Vendetta | *Fighters*: money, unlocked fighters, and stages. |
@@ -2295,8 +2294,8 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | TimeSplitters 2 | *Medals*: every profile's medals in the arcade league and the challenges. |
 | TimeSplitters: Future Perfect | *Medals*: every profile's medals in the challenges and the arcade league. |
 | Tony Hawk's Pro Skater 3 | *Skaters*: the nine stats and stat points of every skater, hidden ones included. |
-| Tony Hawk's Underground 2 | *Skaters*: the ten stats of every skater, hidden and made ones included. |
 | Tony Hawk's Underground | *Skaters*: the ten stats of every skater, hidden and made ones included. |
+| Tony Hawk's Underground 2 | *Skaters*: the ten stats of every skater, hidden and made ones included. |
 | Viewtiful Joe | *Joe* (GameCube `.gci` and PlayStation 2 saves): per slot the Viewtiful Points, life and VFX Power. |
 | Wild Arms 4 | *Party*: money, every character's level and stats, gear, items. |
 | Xenosaga Episode I | *Party*: money, every character's level and stats, gear, items. |

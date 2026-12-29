@@ -66,7 +66,6 @@ const TEXTS: &[&str] = &[
     include_str!("tables/final_fantasy_4_advance.txt"),
     include_str!("tables/front_mission_4.txt"),
     include_str!("tables/gitaroo_man.txt"),
-    include_str!("tables/grinch.txt"),
     include_str!("tables/harvest_moon_fomt.txt"),
     include_str!("tables/layton_unwound_future.txt"),
     include_str!("tables/mad_maestro.txt"),
@@ -393,7 +392,7 @@ fn flags(b: &mut Builder, slot: Option<&str>, path: &str, at: usize, ty: &str, b
         (false, _) => vec![("No", 0), ("Yes", now)],
         (true, 0) => vec![("None", 0), ("All", full)],
         (true, _) if now & full == full => vec![("None", 0), ("All", now)],
-        (true, _) => vec![("None", 0), ("Some", now), ("All", full)],
+        (true, _) => vec![("None", 0), (crate::i18n::tx("Some"), now), ("All", full)],
     };
     b.pick(&p, at, kind(ty)?, &list.iter().map(|(n, v)| (n.to_string(), *v)).collect::<Vec<_>>());
     Some(())

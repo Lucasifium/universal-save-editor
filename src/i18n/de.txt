@@ -76995,12 +76995,6 @@ Game screen: picarats and hint coins
 A Nintendo DS save from an emulator or a cartridge. You can change picarats and hint coins.
 = Ein Nintendo-DS-Spielstand aus einem Emulator oder von einem Modul. Änderbar sind: Picarats, Hinweismünzen.
 
-Game screen: rotten eggs and presents
-= Spielansicht: faule Eier, Geschenke
-
-A PlayStation save, on a memory card or exported as a single file. You can change rotten eggs and presents.
-= Ein PlayStation-Spielstand, auf einer Speicherkarte oder als einzelne Datei exportiert. Änderbar sind: faule Eier, Geschenke.
-
 Plasm
 = Plasma
 
@@ -77118,9 +77112,6 @@ Basic Controls
 Gawoo Attack
 = Gawoo-Angriff
 
-Link
-= Link
-
 Attack level
 = Angriffslevel
 
@@ -77160,24 +77151,6 @@ Puzzles found
 Puzzles solved
 = Gelöste Rätsel
 
-Presents
-= Geschenke
-
-Rotten eggs
-= Faule Eier
-
-Whoville
-= Whoville
-
-Whoforest
-= Whoforest
-
-The Dump
-= The Dump
-
-Wholake
-= Wholake
-
 Some
 = Einige
 
@@ -77198,9 +77171,3 @@ Stop the racers
 
 Stop the bomber
 = Bombenleger stoppen
-
-1st
-= 1.
-
-Not finished
-= Nicht beendet

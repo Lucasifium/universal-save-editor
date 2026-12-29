@@ -76996,12 +76996,6 @@ Game screen: picarats and hint coins
 A Nintendo DS save from an emulator or a cartridge. You can change picarats and hint coins.
 = ニンテンドーDSのセーブデータ（エミュレーター、またはカートリッジから取り出したもの）。変更できる項目：ピカラット、ひらめきコイン。
 
-Game screen: rotten eggs and presents
-= ゲーム画面：くさったタマゴ、プレゼント
-
-A PlayStation save, on a memory card or exported as a single file. You can change rotten eggs and presents.
-= PlayStationのセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：くさったタマゴ、プレゼント。
-
 Plasm
 = プラズム
 
@@ -77119,9 +77113,6 @@ Basic Controls
 Gawoo Attack
 = ガウーアタック
 
-Link
-= リンク
-
 Attack level
 = こうげきレベル
 
@@ -77161,24 +77152,6 @@ Puzzles found
 Puzzles solved
 = 解いたナゾ
 
-Presents
-= プレゼント
-
-Rotten eggs
-= くさったタマゴ
-
-Whoville
-= Whoville
-
-Whoforest
-= Whoforest
-
-The Dump
-= The Dump
-
-Wholake
-= Wholake
-
 Some
 = 一部
 
@@ -77199,9 +77172,3 @@ Stop the racers
 
 Stop the bomber
 = 爆弾魔を止めろ
-
-1st
-= 1位
-
-Not finished
-= 未完走

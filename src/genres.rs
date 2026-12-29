@@ -2003,7 +2003,6 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Yanya Caballista: City Skater (PlayStation 2)", "action"),
     ("Zelda II: The Adventure of Link (NES, emulator saves)", "action"),
     ("Professor Layton and the Unwound Future (DS, emulator saves)", "strategy"),
-    ("The Grinch (PlayStation)", "action"),
     ("Silent Hill 2 (PlayStation 2)", "survival"),
     ("SpongeBob SquarePants: Battle for Bikini Bottom (PlayStation 2)", "action"),
     ("Mortal Kombat: Deadly Alliance (PlayStation 2)", "action"),

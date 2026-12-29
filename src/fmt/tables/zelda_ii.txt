@@ -1,7 +1,7 @@
 !kind|Zelda II save
 !size|2000
-!head|1400|a500
-!head|1498|5a00
+!head|1401|00
+!head|1498|5a00ffffffffffff
 !slots|32|3|1402
 !not|26|f4f4f4f4f4f4f4f4
 !le|0|u8|8|1|3

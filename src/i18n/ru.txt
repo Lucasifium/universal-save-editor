@@ -76991,12 +76991,6 @@ Game screen: picarats and hint coins
 A Nintendo DS save from an emulator or a cartridge. You can change picarats and hint coins.
 = Сохранение Nintendo DS из эмулятора или с картриджа. Можно изменить: пикараты, монеты подсказок.
 
-Game screen: rotten eggs and presents
-= Экран игры: тухлые яйца, подарки
-
-A PlayStation save, on a memory card or exported as a single file. You can change rotten eggs and presents.
-= Сохранение PlayStation на карте памяти или в отдельном файле. Можно изменить: тухлые яйца, подарки.
-
 Plasm
 = Плазма
 
@@ -77114,9 +77108,6 @@ Basic Controls
 Gawoo Attack
 = Атака Gawoo
 
-Link
-= Линк
-
 Attack level
 = Уровень атаки
 
@@ -77156,24 +77147,6 @@ Puzzles found
 Puzzles solved
 = Решено загадок
 
-Presents
-= Подарки
-
-Rotten eggs
-= Тухлые яйца
-
-Whoville
-= Whoville
-
-Whoforest
-= Whoforest
-
-The Dump
-= The Dump
-
-Wholake
-= Wholake
-
 Some
 = Некоторые
 
@@ -77194,9 +77167,3 @@ Stop the racers
 
 Stop the bomber
 = Остановить подрывника
-
-1st
-= 1-е место
-
-Not finished
-= Не пройдено

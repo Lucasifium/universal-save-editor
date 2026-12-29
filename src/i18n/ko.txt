@@ -76961,12 +76961,6 @@ Game screen: picarats and hint coins
 A Nintendo DS save from an emulator or a cartridge. You can change picarats and hint coins.
 = 닌텐도 DS 세이브(에뮬레이터 또는 카트리지에서 꺼낸 파일). 바꿀 수 있는 값: 피카라트, 힌트 코인.
 
-Game screen: rotten eggs and presents
-= 게임 화면: 썩은 달걀, 선물
-
-A PlayStation save, on a memory card or exported as a single file. You can change rotten eggs and presents.
-= PlayStation 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: 썩은 달걀, 선물.
-
 Plasm
 = 플라즘
 
@@ -77084,9 +77078,6 @@ Basic Controls
 Gawoo Attack
 = 가우 어택
 
-Link
-= 링크
-
 Attack level
 = 공격 레벨
 
@@ -77126,24 +77117,6 @@ Puzzles found
 Puzzles solved
 = 푼 수수께끼
 
-Presents
-= 선물
-
-Rotten eggs
-= 썩은 달걀
-
-Whoville
-= Whoville
-
-Whoforest
-= Whoforest
-
-The Dump
-= The Dump
-
-Wholake
-= Wholake
-
 Some
 = 일부
 
@@ -77164,9 +77137,3 @@ Stop the racers
 
 Stop the bomber
 = 폭탄범 막기
-
-1st
-= 1위
-
-Not finished
-= 미완료

@@ -76992,12 +76992,6 @@ Game screen: picarats and hint coins
 A Nintendo DS save from an emulator or a cartridge. You can change picarats and hint coins.
 = Nintendo DS 存檔，來自模擬器或卡帶。可以修改：皮卡拉特、提示硬幣。
 
-Game screen: rotten eggs and presents
-= 遊戲畫面：臭雞蛋、禮物
-
-A PlayStation save, on a memory card or exported as a single file. You can change rotten eggs and presents.
-= PlayStation 存檔，可以在記憶卡中，也可以是單獨匯出的檔案。可以修改：臭雞蛋、禮物。
-
 Plasm
 = 等離子
 
@@ -77115,9 +77109,6 @@ Basic Controls
 Gawoo Attack
 = Gawoo 攻擊
 
-Link
-= 林克
-
 Attack level
 = 攻擊等級
 
@@ -77157,24 +77148,6 @@ Puzzles found
 Puzzles solved
 = 已解開的謎題
 
-Presents
-= 禮物
-
-Rotten eggs
-= 臭雞蛋
-
-Whoville
-= Whoville
-
-Whoforest
-= Whoforest
-
-The Dump
-= The Dump
-
-Wholake
-= Wholake
-
 Some
 = 部分
 
@@ -77195,9 +77168,3 @@ Stop the racers
 
 Stop the bomber
 = 攔截炸彈客
-
-1st
-= 第一名
-
-Not finished
-= 未完成

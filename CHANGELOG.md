@@ -43,7 +43,6 @@
 - New screen: Yanya Caballista: City Skater for the PlayStation 2 (challenges).
 - New screen: Zelda II: The Adventure of Link for the NES (levels, containers, spells, items, and sword techniques).
 - New screen: Professor Layton and the Unwound Future for the Nintendo DS (picarats and hint coins).
-- New screen: The Grinch for the PlayStation (rotten eggs and presents).
 - New screen: Test Drive 6 for the PlayStation (money, tournaments, and challenges).
 - New screen: Tactics Ogre for the PlayStation (money, every unit's level and stats).
 - New screen: Super Mario Advance 4: Super Mario Bros. 3 for the Game Boy Advance (lives, coins and items).
