@@ -451,6 +451,8 @@ pub mod advancewars;
 pub mod cartsave;
 pub mod castlevania;
 pub mod classics;
+pub mod consoles;
+pub mod overcooked2;
 pub mod dot_heroes;
 pub mod mystery_dungeon;
 pub mod theatrhythm;
@@ -1991,7 +1993,7 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     if let Some(t) = mystery_dungeon::parse(d).or_else(|| dot_heroes::parse(d)).or_else(|| theatrhythm::parse(d)) {
         return Some(t);
     }
-    if let Some(t) = classics::parse(d) {
+    if let Some(t) = classics::parse(d).or_else(|| consoles::parse(d)) {
         return Some(t);
     }
     if castlevania::looks(d) {

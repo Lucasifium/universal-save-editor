@@ -1,0 +1,765 @@
+# Layouts and names from open save editors and from public saves; see THIRD_PARTY_NOTICES.md.
+=own	0:Not owned	1:Rented	2:Owned	3:Upgraded
+=bottle	0:Empty	1:Red Potion	2:Blue Potion	3:Purple Potion	4:Yellow Potion	5:Fairy	6:Bee	7:Golden Bee	8:Heart	9:Apple	10:Green Apple	11:Letter in a Bottle	12:Milk	13:Premium Milk
+=drivers	3437319870:Baby Daisy	1750181011:Baby Daisy: Casual	2400867126:Baby Daisy: Explore	2371375540:Baby Daisy: Marine	3983038500:Baby Daisy: Racing	3430956819:Baby Luigi	1864336031:Baby Luigi: Factory	2768865099:Baby Luigi: Racing	1847987657:Baby Mario	900999190:Baby Mario: Factory	1245612380:Baby Mario: Racing	1888104433:Baby Mario: Swimwear	1319380641:Baby Peach	2180058074:Baby Peach: Casual	2263166688:Baby Peach: Explore	533968861:Baby Peach: Marine	2179892439:Baby Peach: Racing	3277054877:Baby Rosalina	3356285764:Baby Rosalina: Casual	4125767109:Baby Rosalina: Explore	1675787704:Baby Rosalina: Marine	3794858795:Baby Rosalina: Racing	1364378521:Birdo	22827787:Birdo: Lagoon City	2229564479:Birdo: Racing	2499630446:Bowser	4061386396:Bowser Jr.	1160580153:Bowser Jr.: Biker	3427906986:Bowser Jr.: Racing	2389990801:Bowser Jr.: Scout	4182566957:Bowser: Biker	3649760771:Bowser: Hot Rod	1721662406:Bowser: Off-road	3046280449:Bowser: Racing	1156400758:Cataquack	2402712607:Chargin' Chuck	750034857:Cheep Cheep	4238459641:Coin Coffer	3354633721:Conkdor	2967956686:Cow	3689313932:Daisy	3113307561:Daisy: Casual	2666632594:Daisy: Desert	3755222243:Daisy: Lagoon City	16845704:Daisy: Off-road	2022065746:Daisy: Racing	884349409:Daisy: Swimwear	1200815032:Dolphin	2074768434:Donkey Kong	674123710:Donkey Kong: Off-road	3400418891:Dry Bones	765020035:Fish Bone	3439794794:Goomba	3795581238:Hammer Bro	4071205806:King Boo	2833828494:King Boo: Movie	1301914133:King Boo: Pirate	3903238810:King Boo: Racing	3838180539:Koopa Troopa	1168320484:Koopa Troopa: Flagman	4078984416:Koopa Troopa: Off-road	3519487940:Koopa Troopa: Racing	3655176779:Koopa Troopa: Runner	1386597378:Koopa Troopa: Sailor	3668639384:Lakitu	2259353112:Lakitu: Angler	674237111:Lakitu: Racing	101950513:Luigi	4109170727:Luigi: Casual	1333197342:Luigi: Desert	3796169734:Luigi: Farmer	526720462:Luigi: Festival	1746456944:Luigi: Lagoon City	3520297147:Luigi: Mechanic	3224381260:Luigi: Off-road	1996611936:Luigi: Racing	3576893249:Mario	2375388182:Mario: Casual	3897307882:Mario: Desert	335362631:Mario: Festival	2381072441:Mario: Mechanic	4291121634:Mario: Off-road	614237688:Mario: Pilot	2718765414:Mario: Racing	2982216011:Mario: Sheriff	3535374378:Mario: Vacation	1601351261:Monty Mole	755930709:Nabbit	1599786742:Para-Biddybud	1825869710:Pauline	1380430694:Pauline: Off-road	2257943625:Peach	1160488501:Peach: Casual	2203012009:Peach: Farmer	2214366862:Peach: Lagoon City	1642077862:Peach: Off-road	1598108056:Peach: Pilot	667222375:Peach: Racing	605111750:Peach: Resort	3487843274:Peach: Yukata	4132890629:Peepa	3823932654:Penguin	2257479166:Pianta	4007809279:Piranha Plant	2258419461:Pokey	3109436865:Rocky Wrench	4033188127:Rosalina	3499753817:Rosalina: Aurora	678122033:Rosalina: Casual	2847252705:Rosalina: Off-road	3919404822:Rosalina: Racing	1596579899:Shy Guy	492410685:Shy Guy: Racing	1251132256:Shy Guy: Snow	3054427150:Sidestepper	2558490611:Snowman	3757986208:Spike	4018767191:Stingby	2770459904:Swoop	4050827892:Toad	2339024470:Toadette	1649295700:Toadette: Conductor	4069054370:Toadette: Explore	690147096:Toadette: Ice	2362403089:Toadette: Racing	2072377392:Toad: Diner	1214398550:Toad: Engineer	2424535037:Toad: Explore	1175044969:Toad: Racing	398466898:Waluigi	1002070914:Waluigi: Diner	4149917551:Waluigi: Horror	1463770750:Waluigi: Mariachi	3318210483:Waluigi: Racing	3009695805:Waluigi: Stadium	3811406526:Wario	159075660:Wario: Desert	1022459986:Wario: Diner	224858951:Wario: Factory	4282022380:Wario: Fairy	398399395:Wario: Pirate	1118497057:Wario: Racing	3864766834:Wario: Stadium	1543364763:Wiggler	334956949:Yoshi	903715497:Yoshi: Casual	3133209812:Yoshi: Delivery	1075979310:Yoshi: Headband	3656919876:Yoshi: Ice	689565608:Yoshi: Movie	1324518240:Yoshi: Racing	3532744494:Yoshi: Stadium	2084957647:Yoshi: Swimwear
+=fe.c0	Byleth	88	77,55,66,66,66,55,55,99,99
+=fe.c1	Byleth	88	77,55,66,66,66,55,55,99,99
+=fe.c2	Edelgard	81	81,72,61,57,42,61,47,99,85
+=fe.c3	Dimitri	99	87,38,69,69,42,57,36,99,77
+=fe.c4	Claude	71	61,40,89,76,63,50,42,99,76
+=fe.c5	Hubert	67	43,80,62,63,51,45,57,99,49
+=fe.c6	Ferdinand	93	64,40,56,70,56,49,36,99,57
+=fe.c7	Linhardt	63	42,66,56,55,63,48,65,99,43
+=fe.c8	Caspar	97	65,41,61,62,58,51,35,99,46
+=fe.c9	Bernadetta	70	51,40,75,69,41,41,39,99,49
+=fe.c10	Dorothea	76	30,61,62,57,49,38,50,99,58
+=fe.c11	Petra	83	59,36,69,85,63,42,35,99,63
+=fe.c12	Dedue	108	74,30,42,35,44,70,35,99,41
+=fe.c13	Felix	84	78,42,62,77,55,51,35,99,42
+=fe.c14	Ashe	68	51,36,76,71,56,43,49,99,36
+=fe.c15	Sylvain	98	65,42,48,70,49,56,38,99,57
+=fe.c16	Mercedes	64	37,72,62,58,54,44,65,99,58
+=fe.c17	Annette	55	43,73,69,50,49,40,41,99,49
+=fe.c18	Ingrid	79	51,49,56,83,62,51,58,99,64
+=fe.c19	Lorenz	99	58,57,62,57,48,55,56,99,46
+=fe.c20	Raphael	114	73,31,48,33,49,63,36,99,51
+=fe.c21	Ignatz	70	51,42,69,70,76,43,49,99,45
+=fe.c22	Lysithea	48	30,86,82,69,40,36,41,99,44
+=fe.c23	Marianne	68	30,73,56,57,49,39,64,99,57
+=fe.c24	Hilda	94	66,36,42,70,49,49,39,99,76
+=fe.c25	Leonie	78	59,38,76,84,56,57,36,99,57
+=fe.c26	Seteth	92	65,51,70,67,49,43,41,99,65
+=fe.c27	Flayn	56	37,77,62,48,46,36,72,99,65
+=fe.c28	Hanneman	77	43,78,62,35,49,36,57,99,48
+=fe.c29	Manuela	91	53,48,56,83,52,42,44,99,69
+=fe.c30	Gilbert	101	65,35,62,42,40,61,35,99,49
+=fe.c31	Alois	86	71,33,48,56,42,55,37,99,57
+=fe.c32	Catherine	92	70,36,56,75,43,42,37,99,35
+=fe.c33	Shamir	71	58,35,75,56,76,37,35,99,43
+=fe.c34	Cyril	85	55,48,78,76,66,45,41,99,48
+=fe.c35	Jeralt	94	64,30,62,54,40,49,48,99,49
+=fe.c36	Rhea	86	52,65,56,56,56,43,60,99,97
+=fe.c37	Sothis	71	43,93,56,56,89,43,85,99,99
+=fe.c38	Kronya	99	99,99,99,99,99,99,99,7,99
+=fe.c39	Solon	99	99,99,99,99,99,99,99,7,99
+=fe.c40	Thales	99	99,99,99,99,99,99,99,7,99
+=fe.c41	Cornelia	99	99,99,99,99,99,99,99,7,99
+=fe.c42	Death Knight	99	99,99,99,99,99,99,99,7,99
+=fe.c43	Kostas	99	99,99,99,99,99,99,99,7,99
+=fe.c44	Lonato	99	99,99,99,99,99,99,99,7,99
+=fe.c45	Miklan	99	99,99,99,99,99,99,99,7,99
+=fe.c46	Randolph	99	99,99,99,99,99,99,99,7,99
+=fe.c47	Flame Emperor	99	99,99,99,99,99,99,99,7,99
+=fe.c48	Anna	99	99,99,99,99,99,99,99,7,99
+=fe.c49	Jeritza	99	99,99,99,99,99,99,99,7,99
+=fe.c1040	Byleth	99	99,99,99,99,99,99,99,7,99
+=fe.c1041	Byleth	99	99,99,99,99,99,99,99,7,99
+=fe.c1042	Byleth	99	99,99,99,99,99,99,99,7,99
+=fe.c1043	Byleth	99	99,99,99,99,99,99,99,7,99
+=fe.c1044	Byleth	99	99,99,99,99,99,99,99,7,99
+=fe.c1045	Byleth	99	99,99,99,99,99,99,99,7,99
+=fe.c1046	Byleth	99	99,99,99,99,99,99,99,7,99
+=fe.c1047	Byleth	99	99,99,99,99,99,99,99,7,99
+=fe.c1048	Byleth	99	99,99,99,99,99,99,99,7,99
+=fe.c1049	Byleth	99	99,99,99,99,99,99,99,7,99
+=fe.c1050	Byleth	99	99,99,99,99,99,99,99,7,99
+=fe.c1051	Byleth	99	99,99,99,99,99,99,99,7,99
+=fe.c1052	Byleth	99	99,99,99,99,99,99,99,7,99
+=fe.c1053	Byleth	99	99,99,99,99,99,99,99,7,99
+=fe.c1054	Byleth	99	99,99,99,99,99,99,99,7,99
+=fe.c1055	Byleth	99	99,99,99,99,99,99,99,7,99
+=fe.c1056	Byleth	99	99,99,99,99,99,99,99,7,99
+=fe.c1057	Byleth	99	99,99,99,99,99,99,99,7,99
+=fe.c1058	Byleth	99	99,99,99,99,99,99,99,7,99
+=fe.items	10:100:Unarmed	11:100:Broken Sword	12:100:Broken Lance	13:100:Broken Axe	14:100:Broken Bow	15:100:Broken Gauntlet	16:40:Iron Sword	17:50:Steel Sword	18:30:Silver Sword	19:30:Brave Sword	20:20:Killing Edge	21:50:Training Sword	22:30:Iron Lance	23:40:Steel Lance	24:25:Silver Lance	25:25:Brave Lance	26:20:Killer Lance	27:50:Training Lance	28:45:Iron Axe	29:55:Steel Axe	30:30:Silver Axe	31:30:Brave Axe	32:20:Killer Axe	33:50:Training Axe	34:40:Iron Bow	35:50:Steel Bow	36:30:Silver Bow	37:30:Brave Bow	38:20:Killer Bow	39:50:Training Bow	40:50:Iron Gauntlets	41:60:Steel Gauntlets	42:40:Silver Gauntlets	43:70:Training Gauntlets	44:25:Levin Sword	45:25:Bolt Axe	46:25:Magic Bow	47:30:Javelin	48:25:Short Spear	49:20:Spear	50:30:Hand Axe	51:25:Short Axe	52:20:Tomahawk	53:20:Longbow	54:50:Mini Bow	55:20:Armorslayer	56:40:Rapier	57:20:Horseslayer	58:20:Hammer	59:20:Blessed Lance	60:20:Blessed Bow	61:30:Devil Sword	62:30:Devil Axe	63:15:Wo Dao	64:50:Crescent Sickle	65:30:Sword of Seiros	66:30:Sword of Begalta	67:30:Sword of Moralta	68:15:Cursed Ashiya Sword	69:25:Sword of Zoltan	70:30:Thunderbrand	71:20:Blutgang	72:20:Sword of the Creator	73:20:Lance of Zoltan	74:20:Lance of Ruin	75:20:Areadbhar	76:20:Lúin	77:30:Spear of Assal	78:30:Scythe of Sariel	79:30:Arrow of Indra	80:20:Freikugel	81:20:Crusher	82:30:Axe of Ukonvasara	83:20:Axe of Zoltan	84:30:Tathlum Bow	85:30:The Inexhaustible	86:20:Bow of Zoltan	87:20:Failnaught	88:30:Dragon Claws	89:20:Mace	90:30:Athame	91:50:Ridill	92:20:Aymr	93:30:Dark Creator Sword	94:20:Venin Edge	95:20:Venin Lance	96:20:Venin Axe	97:20:Venin Bow	98:40:Mercurius	99:30:Gradivus	100:40:Hauteclere	101:40:Parthia	102:30:Killer Knuckles	103:30:Aura Knuckles	104:100:Rusted Sword	105:100:Rusted Sword	106:100:Rusted Sword	107:100:Rusted Sword	108:100:Rusted Sword	109:100:Rusted Lance	110:100:Rusted Lance	111:100:Rusted Lance	112:100:Rusted Lance	113:100:Rusted Lance	114:100:Rusted Axe	115:100:Rusted Axe	116:100:Rusted Axe	117:100:Rusted Axe	118:100:Rusted Axe	119:100:Rusted Bow	120:100:Rusted Bow	121:100:Rusted Bow	122:100:Rusted Bow	123:100:Rusted Bow	124:100:Rusted Gauntlets	125:100:Rusted Gauntlets	126:100:Rusted Gauntlets	127:100:Rusted Gauntlets	128:45:Iron Sword+	129:55:Steel Sword+	130:40:Silver Sword+	131:40:Brave Sword+	132:25:Killing Edge+	133:65:Training Sword+	134:35:Iron Lance+	135:45:Steel Lance+	136:35:Silver Lance+	137:35:Brave Lance+	138:25:Killer Lance+	139:65:Training Lance+	140:50:Iron Axe+	141:60:Steel Axe+	142:40:Silver Axe+	143:40:Brave Axe+	144:25:Killer Axe+	145:65:Training Axe+	146:45:Iron Bow+	147:55:Steel Bow+	148:40:Silver Bow+	149:40:Brave Bow+	150:25:Killer Bow+	151:65:Training Bow+	152:60:Iron Gauntlets+	153:70:Steel Gauntlets+	154:55:Silver Gauntlets+	155:90:Training Gauntlets+	156:30:Levin Sword+	157:30:Bolt Axe+	158:30:Magic Bow+	159:40:Javelin+	160:35:Short Spear+	161:30:Spear+	162:40:Hand Axe+	163:35:Short Axe+	164:30:Tomahawk+	165:25:Longbow+	166:55:Mini Bow+	167:25:Armorslayer+	168:45:Rapier+	169:25:Horseslayer+	170:25:Hammer+	171:20:Blessed Lance+	172:20:Blessed Bow+	173:30:Devil Sword+	174:30:Devil Axe+	175:25:Wo Dao+	176:55:Crescent Sickle+	177:20:Cursed Ashiya Sword+	178:30:Sword of Zoltan+	179:25:Lance of Zoltan+	180:35:Arrow of Indra+	181:25:Axe of Zoltan+	182:25:Bow of Zoltan+	183:40:Dragon Claws+	184:25:Mace+	185:25:Venin Edge+	186:25:Venin Lance+	187:25:Venin Axe+	188:25:Venin Bow+	189:40:Killer Knuckles+	190:40:Aura Knuckles+	191:20:Sublime Creator Sword	192:30:Dark Thunderbrand	193:20:Dark Blutgang	194:20:Dark Lance of Ruin	195:20:Areadbhar Γ	196:20:Lúin Δ	197:20:Freikugel Λ	198:20:Dark Crusher	199:20:Failnaught Τ	210:100:Crest Stone (Gautier)	211:100:Crest Stone (Beast)	212:100:Cracked Crest Stone	213:100:Crest Stone Shard	214:100:Artificial Crest Stone S	215:100:Artificial Crest Stone L	216:100:Giant Art. Crest Stone	217:100:Pointy Art. Crest Stone	218:100:Lance of Light	219:100:Lance of Light+	220:100:Giant Katar	221:100:Blest Crest Stone Shard	222:100:Crest Stone of Seiros	223:100:Crest Stone of Seiros	224:100:Real Seiros Crest Stone	225:100:Crest Stone of Macuil	226:100:Crest Stone of Indech	227:100:Dark Stone (Bird)	228:100:Dark Stone (Crawler)	229:100:Dark Stone (Wolf)	230:100:Crest of Flames Power	231:100:Twin-Crest Power	232:100:Piercing Light Lance	233:100:Throwing Light Lance	234:100:Sharp Wings	235:100:Lost Crest Stone	236:100:Lost Crest Stone (Lg)	237:100:Crest of Flames Power	238:100:Crest of Flames Power	310:100:Viskam	600:100:Leather Shield	601:100:Iron Shield	602:100:Steel Shield	603:100:Silver Shield	604:100:Talisman Shield	605:100:Hexlock Shield	606:100:Aegis Shield	607:100:Ochain Shield	608:100:Seiros Shield	609:100:Aurora Shield	610:100:Kadmos Shield	611:100:Lampos Shield	612:100:Accuracy Ring	613:100:Critical Ring	614:100:Evasion Ring	615:100:Speed Ring	616:100:March Ring	617:100:Goddess Ring	618:100:Prayer Ring	619:100:Magic Staff	620:100:Healing Staff	621:100:Caduceus Staff	622:100:Thyrsus	623:100:Rafail Gem	624:100:Experience Gem	625:100:Knowledge Gem	626:100:Circe Staff	627:100:Tomas's Staff	628:100:Armored Soldier Shield	629:100:Armored Knight Shield	630:100:Fortress Soldier Shield	631:100:Asclepius	632:100:Dark Aegis Shield	633:100:Dark Thyrsus	634:100:Dark Rafail Gem	635:100:Flame Shield	636:100:Emperor Shield	637:100:Black Eagle Pendant	638:100:Blue Lion Brooch	639:100:Golden Deer Bracelet	640:100:White Dragon Scarf	641:100:Item 41	642:100:Item 42	643:100:Item 43	644:100:Item 44	645:100:Item 45	646:100:Item 46	647:100:Item 47	648:100:Item 48	649:100:Item 49	1000:3:Vulnerary	1001:3:Concoction	1002:3:Elixir	1003:1:Intermediate Seal	1004:1:Advanced Seal	1005:1:Combined Seal	1006:1:Master Seal	1007:3:Torch	1008:100:Bullion	1009:100:Large Bullion	1010:100:Extra Large Bullion	1011:3:Antitoxin	1012:3:Pure Water	1013:1:Door Key	1014:1:Chest Key	1015:3:Master Key	1016:1:Seraph Robe	1017:1:Energy Drop	1018:1:Spirit Dust	1019:1:Secret Book	1020:1:Speedwing	1021:1:Goddess Icon	1022:1:Giant Shell	1023:1:Talisman	1024:1:Black Pearl	1025:1:Shoes of the Wind	1026:1:Grilled Duck	1027:1:Fried Boar	1028:1:Magical Herb Salad	1029:1:Dried Plums	1030:1:Pike Casserole	1031:1:Bear & Vegetable Soup	1032:1:Fried Gar	1033:1:Fried Queen Koi	1034:1:Sculpin Gratin	1035:1:Grilled Wolverine & Herbs	1036:1:Grilled Duck +	1037:1:Fried Boar +	1038:1:Magical Herb Salad +	1039:1:Dried Plums +	1040:1:Pike Casserole +	1041:1:Bear & Vegetable Soup +	1042:1:Fried Gar +	1043:1:Fried Queen Koi +	1044:1:Sculpin Gratin +	1045:1:Grilled Wolverine & Herbs +	1046:1:Albinea Juice	1047:1:Grilled Chicken & Herbs	1048:1:Roast Duck	1049:1:Grilled Chicken & Herbs +	1050:1:Roast Duck +	1051:1:0	1052:1:0	1053:1:0	1054:1:0	1055:1:0	1056:1:0	1057:1:0	1058:1:0	1059:1:0	1060:1:0	1061:1:0	1062:1:0	1063:1:0	1064:1:0	1065:1:0	1066:1:0	1067:1:0	1068:1:0	1069:1:0	1070:1:0	1071:1:0	1072:1:0	1073:1:0	1074:1:0	1075:1:0	1076:1:0	1077:1:0	1078:1:0	1079:1:0	1080:1:0	1081:1:0	1082:1:0	1083:1:0	1084:1:0	1085:1:0	1086:1:0	1087:1:0	1088:1:0	1089:1:Dish 63	1090:1:Dish 64	1091:1:Dish 65	1092:1:Dish 66	1093:1:Dish 67	1094:1:Dish 68	1095:1:Dish 69	1096:1:Dish 70	1097:1:Dish 71	1098:1:Dish 72	1099:1:Dish 73	1100:1:Dish 74	1101:1:Dish 75	1102:1:Dish 76	1103:1:Dish 77	1104:1:Dish 78	1105:1:Dish 79	1106:1:Dish 80	1107:1:Dish 81	1108:1:Dish 82	1109:1:Dish 83	1110:1:Dish 84	1111:1:Dish 85	1112:1:Dish 86	1113:1:Dish 87	1114:1:Dish 88	1115:1:Dish 89	1116:1:Dish 90	1117:1:Dish 91	1118:1:Dish 92	1119:1:Dish 93	1120:1:Dish 94	1121:1:Dish 95	1122:1:Dish 96	1123:1:Dish 97	1124:1:Dish 98	1125:1:Dish 99	1126:100:Thorn Dragon Sign	1127:100:Wind Dragon Sign	1128:100:Sky Dragon Sign	1129:100:Crusher Dragon Sign	1130:100:Shield Dragon Sign	1131:100:Bloom Dragon Sign	1132:100:Light Dragon Sign	1133:100:Flame Dragon Sign	1134:100:Grim Dragon Sign	1135:100:Craft Dragon Sign	1136:100:Kalpa Dragon Sign	1137:100:Earth Dragon Sign	1138:100:Ice Dragon Sign	1139:100:Fissure Dragon Sign	1140:100:Water Dragon Sign	1141:100:Storm Dragon Sign	1142:100:Lightning Dragon Sign	1143:100:Dark Dragon Sign	1144:100:Star Dragon Sign	1145:100:Snow Dragon Sign	1146:100:Aegis Dragon Sign	1147:100:Crest Stone	1148:1:Rocky Burdock	1149:1:Premium Magic Herbs	1150:1:Ailell Pomegranate	1151:1:Speed Carrot	1152:1:Miracle Bean	1153:1:Ambrosia	1154:1:White Verona	1155:1:Golden Apple	1156:1:Fruit of Life	1157:1:Dark Seal	1158:1:Beginner Seal	1159:100:Spare slot 12	1160:100:Spare slot 13	1161:100:Spare slot 14	1162:100:Spare slot 15	1163:100:Spare slot 16	1164:100:Spare slot 17	1165:100:Spare slot 18	1166:100:Spare slot 19	1167:100:Spare slot 20	1168:100:Spare slot 21	1169:100:Spare slot 22	1170:100:Spare slot 23	1171:100:Spare slot 24	1172:100:Spare slot 25	1173:100:Spare slot 26	1174:100:Spare slot 27	1175:100:Spare slot 28	1176:100:Spare slot 29	1177:100:Spare slot 30	1178:100:Spare slot 31	1179:100:Spare slot 32	1180:100:Spare slot 33	1181:100:Spare slot 34	1182:100:Spare slot 35	1183:100:Spare slot 36	1184:100:Spare slot 37	1185:100:Spare slot 38	1186:100:Spare slot 39	1187:100:Spare slot 40	1188:100:Spare slot 41	1189:100:Spare slot 42	1190:100:Spare slot 43	1191:100:Spare slot 44	1192:100:Spare slot 45	1193:100:Spare slot 46	1194:100:Spare slot 47	1195:100:Spare slot 48	1196:100:Spare slot 49	1197:100:Spare slot 50	1198:100:Spare slot 51	1199:100:Spare slot 52	4000:10:Fire	4001:5:Bolganone	4002:3:Ragnarok	4003:8:Thunder	4004:4:Thoron	4005:2:Bolting	4006:12:Wind	4007:6:Cutting Gale	4008:4:Excalibur	4009:10:Blizzard	4010:3:Fimbulvetr	4011:10:Sagittae	4012:1:Meteor	4013:2:Agnea's Arrow	4014:10:Miasma Δ	4015:8:Mire Β	4016:8:Swarm Ζ	4017:5:Banshee Θ	4018:4:Death Γ	4019:2:Luna Λ	4020:3:Dark Spikes Τ	4021:2:Hades Ω	4022:3:Bohr Χ	4023:1:Quake Σ	4024:10:Heal	4025:5:Recover	4026:5:Physic	4027:2:Fortify	4028:12:Nosferatu	4029:8:Seraphim	4030:3:Aura	4031:2:Abraxas	4032:10:Torch	4033:10:Restore	4034:5:Ward	4035:3:Silence	4036:3:Rescue	4037:1:Warp	5000:100:Onager	5001:100:Ballista	5002:100:Fire Orb	6000:100:Onslaught	6001:100:Assembly	6002:100:Reversal	6003:100:Lure	6004:100:Disturbance	6005:100:Blaze	6006:100:Fusillade	6007:100:Assault Troop	6008:100:Absorption	6009:100:Poisoned Arrows	6010:100:Resonant Flames	6011:100:Resonant Ice	6012:100:Resonant Lightning	6013:100:Resonant White Magic	6014:100:Flash-Fire Arrows	6015:100:Group Lance Attack	6016:100:Linked Horses	6017:100:Poison Tactic	6018:100:Bag of Tricks	6019:100:Recovery Roar	6020:100:Spare	6021:100:Impregnable Wall	6022:100:Sacred Shield	6023:100:Spare	6024:100:Retribution	6025:100:Stride	6026:100:Blessing	6027:100:Dance of the Goddess	6028:100:Ashes and Dust	6029:100:Raging Flames	6030:100:Wave Attack	6031:100:Line of Lances	6032:100:Group Flames	6033:100:Group Ice	6034:100:Group Lightning	6035:100:Mad Melee	6036:100:Random Shot	7000:100:Thorns of Ruin	7001:100:Heavy Strike	7002:100:Poison Breath	7003:100:Flame Breath	7004:100:Brimstone Breath	7005:100:Arm Press	7006:100:Annihilation	7007:100:Light-Lance Barrage	7008:100:Titanomachy	7009:100:Light Breath	7010:100:Aurora Breath	7011:100:Hoarfrost	7012:100:Gale	7013:100:Rapids	7014:100:Sky Fissure	7015:100:Sandstorm	7016:100:Cyclone	7017:100:Wilted Flower
+=fe.rank	0:E	1:E+	2:D	3:D+	4:C	5:C+	6:B	7:B+	8:A	9:A+	10:S	11:S+
+=uo.people	2:Alain	4:Scarlett	5:Lex	6:Chloe	7:Josef	8:Josef	9:Zenoiran Soldier	10:Zenoiran Soldier	11:Zenoiran Soldier	40:Zenoiran Soldier	12:Hodrick	13:Clive	14:Clive	15:Travis	17:Travis	16:Aubin	18:Mercenary	159:Mercenary	160:Mercenary	339:Mercenary	342:Mercenary	343:Mercenary	344:Mercenary	19:Berengaria	20:Bruno	21:Ochlys	23:Sharon	27:Mordon	29:Yahna	32:Adel	33:Adel	36:Kitra	37:Miriam	38:Fran	41:Berenice	42:Berenice	43:Nina	45:Bryce	46:Bryce	52:Rolf	60:Melisandre	61:Colm	63:Monica	72:Tatiana	73:Auch	75:Selvie	76:Virginia	77:Leah	78:Primm	79:Aramis	82:Magellan	83:Jeremy	84:Hilda	85:Gilbert	86:Gilbert	87:Amalia	108:Gloucester	115:Rosalinde	116:Lhinalagos	121:Ithilion	129:Celeste	131:Mandrin	133:Eltolinde	134:Alcina	135:Alcina	142:Galadmir	143:Railanor	144:Ridiel	145:Yunifi	146:Morard	148:Dinah	153:Ramona	156:Govil	157:Bertrand	163:Raenys	164:Umerus	167:Nigel	168:Sanatio	169:Jerome	171:Fodoquia	191:Beaumont
+=uo.items	3:Honors	5:Divine Shard	8:Healing Tonic (S)	9:Healing Tonic (M)	10:Healing Tonic (L)	11:Healing Font (S)	12:Healing Font (M)	13:Healing Font (L)	14:Revival Orb (S)	15:Revival Orb (M)	16:Revival Orb (L)	18:Smoked Nuts	21:Silver Hourglass	23:Stardust Hourglass	24:Camping Set (S)	25:Camping Set (M)	26:Camping Set (L)	27:Empowering Draught	28:Defensive Draught	29:Liquid Fortune	30:Light Feather	32:Beckoning Bell	33:Beckoning Chime	34:Wind Faerie's Charm	35:Holy Herb	38:Farsight Crystal	39:Conveyance Stone	42:Barricade Kit	43:Mantlet Kit	44:Steel Trap	45:Magick Mine	47:Novice Military Treatise	52:Miracle Fruit	54:Dew of Strength	90:Cornut Lumber	95:Corsite Stone	100:Corvia Herb	105:Cornian Sardine	110:Cornian Trout	115:Iron Ore	120:Honey Apple	125:Meager Timber	128:Meager Scrap Metal	145:Scented Soap	148:Cut Flowers	151:Flan Patissier	160:Dice	163:Surcoat
+aoc	Status|Rupees	2C3A4	u32	0	9999999	-
+aoc	Food|Hearty Durian	2C14E	u16	0	999	-
+aoc	Food|Palm Fruit	2C150	u16	0	999	-
+aoc	Food|Wildberry	2C152	u16	0	999	-
+aoc	Food|Hydromelon	2C154	u16	0	999	-
+aoc	Food|Spicy Pepper	2C156	u16	0	999	-
+aoc	Food|Voltfruit	2C158	u16	0	999	-
+aoc	Food|Fleet-Lotus Seeds	2C15A	u16	0	999	-
+aoc	Food|Mighty Bananas	2C296	u16	0	999	-
+aoc	Food|Big Hearty Truffle	2C15C	u16	0	999	-
+aoc	Food|Hearty Truffle	2C15E	u16	0	999	-
+aoc	Food|Endura Shroom	2C160	u16	0	999	-
+aoc	Food|Hylian Shroom	2C162	u16	0	999	-
+aoc	Food|Stamella Shroom	2C164	u16	0	999	-
+aoc	Food|Chillshroom	2C166	u16	0	999	-
+aoc	Food|Sunshroom	2C168	u16	0	999	-
+aoc	Food|Zapshroom	2C16A	u16	0	999	-
+aoc	Food|Rushroom	2C16C	u16	0	999	-
+aoc	Food|Razorshroom	2C16E	u16	0	999	-
+aoc	Food|Ironshroom	2C170	u16	0	999	-
+aoc	Food|Silent Shroom	2C172	u16	0	999	-
+aoc	Food|Big Hearty Radish	2C174	u16	0	999	-
+aoc	Food|Hearty Radish	2C176	u16	0	999	-
+aoc	Food|Endura Carrot	2C178	u16	0	999	-
+aoc	Food|Hyrule Herb	2C17A	u16	0	999	-
+aoc	Food|Swift Carrot	2C17C	u16	0	999	-
+aoc	Food|Fortified Pumpkin	2C17E	u16	0	999	-
+aoc	Food|Cool Safflina	2C180	u16	0	999	-
+aoc	Food|Warm Safflina	2C182	u16	0	999	-
+aoc	Food|Electric Safflina	2C184	u16	0	999	-
+aoc	Food|Swift Violet	2C186	u16	0	999	-
+aoc	Food|Mighty Thistle	2C188	u16	0	999	-
+aoc	Food|Armoranth	2C18A	u16	0	999	-
+aoc	Food|Blue Nightshade	2C18C	u16	0	999	-
+aoc	Food|Silent Princess	2C18E	u16	0	999	-
+aoc	Food|Wood	2C272	u16	0	999	-
+aoc	Food|Raw Gourmet Meat	2C190	u16	0	999	-
+aoc	Food|Raw Whole Bird	2C192	u16	0	999	-
+aoc	Food|Raw Prime Meat	2C194	u16	0	999	-
+aoc	Food|Raw Bird Thigh	2C196	u16	0	999	-
+aoc	Food|Raw Meat	2C198	u16	0	999	-
+aoc	Food|Raw Bird Drumstick	2C19A	u16	0	999	-
+aoc	Food|Courser Bee Honey	2C19C	u16	0	999	-
+aoc	Food|Hylian Rice	2C19E	u16	0	999	-
+aoc	Food|Bird Egg	2C1A0	u16	0	999	-
+aoc	Food|Tabantha Wheat	2C1A2	u16	0	999	-
+aoc	Food|Fresh Milk	2C1A4	u16	0	999	-
+aoc	Food|Acorn	2C1A6	u16	0	999	-
+aoc	Food|Chickaloo Tree Nut	2C1A8	u16	0	999	-
+aoc	Food|Cane Sugar	2C1AA	u16	0	999	-
+aoc	Food|Goat Butter	2C1AC	u16	0	999	-
+aoc	Food|Goron Spice	2C1AE	u16	0	999	-
+aoc	Food|Rock Salt	2C1B0	u16	0	999	-
+aoc	Food|Monster Extract	2C1B2	u16	0	999	-
+aoc	Food|Star Fragment	2C1B4	u16	0	999	-
+aoc	Food|Hearty Salmon	2C1CE	u16	0	999	-
+aoc	Food|Hearty Blueshell Snail	2C1D0	u16	0	999	-
+aoc	Food|Hearty Bass	2C1D2	u16	0	999	-
+aoc	Food|Hyrule Bass	2C1D4	u16	0	999	-
+aoc	Food|Staminoka Bass	2C1D6	u16	0	999	-
+aoc	Food|Chillfin Trout	2C1D8	u16	0	999	-
+aoc	Food|Sizzlefin Trout	2C1DA	u16	0	999	-
+aoc	Food|Voltfin Trout	2C1DC	u16	0	999	-
+aoc	Food|Stealthfin Trout	2C1DE	u16	0	999	-
+aoc	Food|Mighty Carp	2C1E0	u16	0	999	-
+aoc	Food|Armored Carp	2C1E2	u16	0	999	-
+aoc	Food|Sanke Carp	2C1E4	u16	0	999	-
+aoc	Food|Mighty Porgy	2C1E6	u16	0	999	-
+aoc	Food|Armored Porgy	2C1E8	u16	0	999	-
+aoc	Food|Sneaky River Snail	2C1EA	u16	0	999	-
+aoc	Food|Razorclaw Crab	2C1EC	u16	0	999	-
+aoc	Food|Ironshell Crab	2C1EE	u16	0	999	-
+aoc	Food|Bright-Eyed Crab	2C1F0	u16	0	999	-
+aoc	Materials|Fairy	2C1F2	u16	0	999	-
+aoc	Materials|Winterwing Butterfly	2C1F4	u16	0	999	-
+aoc	Materials|Summerwing Butterfly	2C1F6	u16	0	999	-
+aoc	Materials|Thunderwing Butterfly	2C1F8	u16	0	999	-
+aoc	Materials|Smotherwing Butterfly	2C1FA	u16	0	999	-
+aoc	Materials|Cold Darner	2C1FC	u16	0	999	-
+aoc	Materials|Warm Darner	2C1FE	u16	0	999	-
+aoc	Materials|Electric Darner	2C200	u16	0	999	-
+aoc	Materials|Restless Cricket	2C202	u16	0	999	-
+aoc	Materials|Bladed Rhino Beetle	2C204	u16	0	999	-
+aoc	Materials|Rugged Rhino Beetle	2C206	u16	0	999	-
+aoc	Materials|Energetic Rhino Beetle	2C208	u16	0	999	-
+aoc	Materials|Sunset Firefly	2C20A	u16	0	999	-
+aoc	Materials|Hot-Footed Frog	2C20C	u16	0	999	-
+aoc	Materials|Tireless Frog	2C20E	u16	0	999	-
+aoc	Materials|Hightail Lizard	2C210	u16	0	999	-
+aoc	Materials|Hearty Lizard	2C212	u16	0	999	-
+aoc	Materials|Fireproof Lizard	2C214	u16	0	999	-
+aoc	Materials|Flint	2C216	u16	0	999	-
+aoc	Materials|Amber	2C218	u16	0	999	-
+aoc	Materials|Opal	2C21A	u16	0	999	-
+aoc	Materials|Luminous Stone	2C21C	u16	0	999	-
+aoc	Materials|Topaz	2C21E	u16	0	999	-
+aoc	Materials|Ruby	2C220	u16	0	999	-
+aoc	Materials|Sapphire	2C222	u16	0	999	-
+aoc	Materials|Diamond	2C224	u16	0	999	-
+aoc	Materials|Bokoblin Horn	2C226	u16	0	999	-
+aoc	Materials|Bokoblin Fang	2C228	u16	0	999	-
+aoc	Materials|Bokoblin Guts	2C22A	u16	0	999	-
+aoc	Materials|Moblin Horn	2C22C	u16	0	999	-
+aoc	Materials|Moblin Fang	2C22E	u16	0	999	-
+aoc	Materials|Moblin Guts	2C230	u16	0	999	-
+aoc	Materials|Lizalfos Horn	2C232	u16	0	999	-
+aoc	Materials|Lizalfos Talon	2C234	u16	0	999	-
+aoc	Materials|Lizalfos Tail	2C236	u16	0	999	-
+aoc	Materials|Icy Lizalfos Tail	2C238	u16	0	999	-
+aoc	Materials|Red Lizalfos Tail	2C23A	u16	0	999	-
+aoc	Materials|Yellow Lizalfos Tail	2C23C	u16	0	999	-
+aoc	Materials|Lynel Horn	2C23E	u16	0	999	-
+aoc	Materials|Lynel Hoof	2C240	u16	0	999	-
+aoc	Materials|Lynel Guts	2C242	u16	0	999	-
+aoc	Materials|Chuchu Jelly	2C244	u16	0	999	-
+aoc	Materials|White Chuchu Jelly	2C246	u16	0	999	-
+aoc	Materials|Red Chuchu Jelly	2C248	u16	0	999	-
+aoc	Materials|Yellow Chuchu Jelly	2C24A	u16	0	999	-
+aoc	Materials|Keese Wing	2C24C	u16	0	999	-
+aoc	Materials|Ice Keese Wing	2C24E	u16	0	999	-
+aoc	Materials|Fire Keese Wing	2C250	u16	0	999	-
+aoc	Materials|Electric Keese Wing	2C252	u16	0	999	-
+aoc	Materials|Keese Eyeball	2C254	u16	0	999	-
+aoc	Materials|Octorok Tentacle	2C256	u16	0	999	-
+aoc	Materials|Octorok Eyeball	2C258	u16	0	999	-
+aoc	Materials|Octo Balloon	2C25A	u16	0	999	-
+aoc	Materials|Molduga Fin	2C25C	u16	0	999	-
+aoc	Materials|Molduga Guts	2C25E	u16	0	999	-
+aoc	Materials|Hinox Toenail	2C260	u16	0	999	-
+aoc	Materials|Hinox Tooth	2C262	u16	0	999	-
+aoc	Materials|Hinox Guts	2C264	u16	0	999	-
+aoc	Materials|Ancient Screw	2C266	u16	0	999	-
+aoc	Materials|Ancient Spring	2C268	u16	0	999	-
+aoc	Materials|Ancient Gear	2C26A	u16	0	999	-
+aoc	Materials|Ancient Shaft	2C26C	u16	0	999	-
+aoc	Materials|Ancient Core	2C26E	u16	0	999	-
+aoc	Materials|Giant Ancient Core	2C270	u16	0	999	-
+aoc	Materials|Guardian Claw	2C298	u16	0	999	-
+aoc	Materials|High-Yield Ancient Furnace	2C29A	u16	0	999	-
+aoc	Materials|Robbie's Maintenance Oil	2C29C	u16	0	999	-
+aoc	Materials|Robbie's Machine Lubricant	2C29E	u16	0	999	-
+aoc	Materials|Robbie's Curing Agent	2C2A0	u16	0	999	-
+aoc	Trophies and reports|Guardian Trophy	2C27C	u16	0	9999	-
+aoc	Trophies and reports|Molduga Trophy	2C27E	u16	0	9999	-
+aoc	Trophies and reports|Stone Talus Trophy	2C280	u16	0	9999	-
+aoc	Trophies and reports|Hinox Trophy	2C282	u16	0	9999	-
+aoc	Trophies and reports|Lynel Trophy	2C284	u16	0	9999	-
+aoc	Trophies and reports|Moblin Trophy	2C286	u16	0	9999	-
+aoc	Trophies and reports|Wizzrobe Trophy	2C288	u16	0	9999	-
+aoc	Trophies and reports|Bokoblin Trophy	2C28A	u16	0	9999	-
+aoc	Trophies and reports|Lizalfos Trophy	2C28C	u16	0	9999	-
+aoc	Trophies and reports|Chuchu Trophy	2C28E	u16	0	9999	-
+aoc	Trophies and reports|Keese Trophy	2C290	u16	0	9999	-
+aoc	Trophies and reports|Octorok Trophy	2C292	u16	0	9999	-
+aoc	Trophies and reports|Stone Pebblit Trophy	2C294	u16	0	9999	-
+aoc	Trophies and reports|Report: Monster Ecology	2C2A2	u16	0	9999	-
+aoc	Trophies and reports|Report: Relic Analysis	2C2A4	u16	0	9999	-
+aoc	Trophies and reports|Report: Battle Records	2C2A6	u16	0	9999	-
+aoc	Trophies and reports|Report: Material Properties	2C2A8	u16	0	9999	-
+aoc	Trophies and reports|Report: Vicious Monsters	2C2AA	u16	0	9999	-
+aoc	Characters|Link|Level	2BCAD	less8	1	100	-
+aoc	Characters|Zelda|Level	2BCCB	less8	1	100	-
+aoc	Characters|King Rhoam|Level	2BCE9	less8	1	100	-
+aoc	Characters|Mipha|Level	2BD07	less8	1	100	-
+aoc	Characters|Daruk|Level	2BD25	less8	1	100	-
+aoc	Characters|Revali|Level	2BD43	less8	1	100	-
+aoc	Characters|Urbosa|Level	2BD61	less8	1	100	-
+aoc	Characters|Impa|Level	2BD7F	less8	1	100	-
+aoc	Characters|Sidon|Level	2BD9D	less8	1	100	-
+aoc	Characters|Yunobo|Level	2BDBB	less8	1	100	-
+aoc	Characters|Teba|Level	2BDD9	less8	1	100	-
+aoc	Characters|Riju|Level	2BDF7	less8	1	100	-
+aoc	Characters|Hestu|Level	2BE15	less8	1	100	-
+aoc	Characters|Great Fairies|Level	2BE33	less8	1	100	-
+aoc	Characters|Master Kohga|Level	2BE51	less8	1	100	-
+aoc	Characters|Monk Maz Koshia|Level	2BE6F	less8	1	100	-
+aoc	Characters|Terrako|Level	2BE8D	less8	1	100	-
+aoc	Characters|Calamity Ganon|Level	2BEAB	less8	1	100	-
+aoc	Characters|Battle-Tested Guardian|Level	2BEC9	less8	1	100	-
+aoc	Characters|Purah & Robbie|Level	2BEE7	less8	1	100	-
+aoc	Characters|Sooga|Level	2BF05	less8	1	100	-
+albw	Status|Rupees	18E	u16	0	9999	-
+albw	Status|Heart containers	C1	q8	3	20	-
+albw	Status|Health (4 per heart)	C0	u8	1	80	-
+albw	Status|Heart pieces	C2	u8	0	3	-
+albw	Materials|Monster Tails	18B	u8	0	99	-
+albw	Materials|Monster Guts	18C	u8	0	99	-
+albw	Materials|Monster Horns	18D	u8	0	99	-
+albw	Items|Bombs	CA	u8	0	3	own
+albw	Items|Boomerang	CB	u8	0	3	own
+albw	Items|Bow	CC	u8	0	3	own
+albw	Items|Hammer	CE	u8	0	3	own
+albw	Items|Fire Rod	D0	u8	0	3	own
+albw	Items|Ice Rod	D1	u8	0	3	own
+albw	Items|Tornado Rod	D2	u8	0	3	own
+albw	Items|Hookshot	D3	u8	0	3	own
+albw	Bottles|Bottle 1	C3	u8	0	13	bottle
+albw	Bottles|Bottle 2	C4	u8	0	13	bottle
+albw	Bottles|Bottle 3	C5	u8	0	13	bottle
+albw	Bottles|Bottle 4	C6	u8	0	13	bottle
+albw	Bottles|Bottle 5	C7	u8	0	13	bottle
+eow	Status|Rupees	170	u16	0	9999	-
+eow	Status|Health (4 per heart)	174	u8	1	80	-
+aw	Status|Health	1B4	u8	1	12	-
+aw	Status|Gold hearts	1B5	u8	0	4	-
+aw	Status|Keys	1B1	u8	0	9	-
+aw	Status|Matches	1B2	u8	0	9	-
+aw	Status|Firecrackers	1B3	u8	0	6	-
+aw	Status|Steps	108	u32	0	999999999	-
+aw	Status|Bubbles popped	1A4	u16	0	65535	-
+aw	Status|Firecrackers collected	1A2	u16	0	65535	-
+aw	Status|Times saved	1A8	u16	0	65535	-
+aw	Status|Hits taken	1E2	u16	0	65535	-
+aw	Status|Deaths	1E4	u16	0	65535	-
+aw	Equipment|Firecracker	1DC	b1	0	0	-
+aw	Equipment|Flute	1DC	b2	0	0	-
+aw	Equipment|Lantern	1DC	b3	0	0	-
+aw	Equipment|Top	1DC	b4	0	0	-
+aw	Equipment|Disc	1DC	b5	0	0	-
+aw	Equipment|B. Wand	1DC	b6	0	0	-
+aw	Equipment|Yoyo	1DC	b7	0	0	-
+aw	Equipment|Slink	1DD	b0	0	0	-
+aw	Equipment|Remote	1DD	b1	0	0	-
+aw	Equipment|Ball	1DD	b2	0	0	-
+aw	Equipment|Wheel	1DD	b3	0	0	-
+aw	Equipment|UV Light	1DD	b4	0	0	-
+aw	Eggs|Reference	180	b0	0	0	-
+aw	Eggs|Brown	180	b1	0	0	-
+aw	Eggs|Raw	180	b2	0	0	-
+aw	Eggs|Pickled	180	b3	0	0	-
+aw	Eggs|Big	180	b4	0	0	-
+aw	Eggs|Swan	180	b5	0	0	-
+aw	Eggs|Forbidden	180	b6	0	0	-
+aw	Eggs|Shadow	180	b7	0	0	-
+aw	Eggs|Vanity	181	b0	0	0	-
+aw	Eggs|Egg as a Service	181	b1	0	0	-
+aw	Eggs|Depraved	181	b2	0	0	-
+aw	Eggs|Chaos	181	b3	0	0	-
+aw	Eggs|Upside Down	181	b4	0	0	-
+aw	Eggs|Evil	181	b5	0	0	-
+aw	Eggs|Sweet	181	b6	0	0	-
+aw	Eggs|Chocolate	181	b7	0	0	-
+aw	Eggs|Value	182	b0	0	0	-
+aw	Eggs|Plant	182	b1	0	0	-
+aw	Eggs|Red	182	b2	0	0	-
+aw	Eggs|Orange	182	b3	0	0	-
+aw	Eggs|Sour	182	b4	0	0	-
+aw	Eggs|Post Modern	182	b5	0	0	-
+aw	Eggs|Universal Basic	182	b6	0	0	-
+aw	Eggs|Laissez-Faire	182	b7	0	0	-
+aw	Eggs|Zen	183	b0	0	0	-
+aw	Eggs|Future	183	b1	0	0	-
+aw	Eggs|Friendship	183	b2	0	0	-
+aw	Eggs|Truth	183	b3	0	0	-
+aw	Eggs|Transcendental	183	b4	0	0	-
+aw	Eggs|Ancient	183	b5	0	0	-
+aw	Eggs|Magic	183	b6	0	0	-
+aw	Eggs|Mystic	183	b7	0	0	-
+aw	Eggs|Holiday	184	b0	0	0	-
+aw	Eggs|Rain	184	b1	0	0	-
+aw	Eggs|Razzle	184	b2	0	0	-
+aw	Eggs|Dazzle	184	b3	0	0	-
+aw	Eggs|Virtual	184	b4	0	0	-
+aw	Eggs|Normal	184	b5	0	0	-
+aw	Eggs|Great	184	b6	0	0	-
+aw	Eggs|Gorgeous	184	b7	0	0	-
+aw	Eggs|Planet	185	b0	0	0	-
+aw	Eggs|Moon	185	b1	0	0	-
+aw	Eggs|Galaxy	185	b2	0	0	-
+aw	Eggs|Sunset	185	b3	0	0	-
+aw	Eggs|Goodnight	185	b4	0	0	-
+aw	Eggs|Dream	185	b5	0	0	-
+aw	Eggs|Travel	185	b6	0	0	-
+aw	Eggs|Promise	185	b7	0	0	-
+aw	Eggs|Ice	186	b0	0	0	-
+aw	Eggs|Fire	186	b1	0	0	-
+aw	Eggs|Bubble	186	b2	0	0	-
+aw	Eggs|Desert	186	b3	0	0	-
+aw	Eggs|Clover	186	b4	0	0	-
+aw	Eggs|Brick	186	b5	0	0	-
+aw	Eggs|Neon	186	b6	0	0	-
+aw	Eggs|Iridescent	186	b7	0	0	-
+aw	Eggs|Rust	187	b0	0	0	-
+aw	Eggs|Scarlet	187	b1	0	0	-
+aw	Eggs|Sapphire	187	b2	0	0	-
+aw	Eggs|Ruby	187	b3	0	0	-
+aw	Eggs|Jade	187	b4	0	0	-
+aw	Eggs|Obsidian	187	b5	0	0	-
+aw	Eggs|Crystal	187	b6	0	0	-
+aw	Eggs|Golden	187	b7	0	0	-
+aw	Bunnies|Tutorial	190	b0	0	0	-
+aw	Bunnies|Origami	190	b2	0	0	-
+aw	Bunnies|Spike Room	190	b3	0	0	-
+aw	Bunnies|Ghost	190	b4	0	0	-
+aw	Bunnies|Fish Mural	190	b6	0	0	-
+aw	Bunnies|Map Numbers	190	b7	0	0	-
+aw	Bunnies|TV	191	b0	0	0	-
+aw	Bunnies|UV	191	b1	0	0	-
+aw	Bunnies|Bulb	191	b2	0	0	-
+aw	Bunnies|Chinchilla	191	b3	0	0	-
+aw	Bunnies|Bunny Mural	191	b7	0	0	-
+aw	Bunnies|Duck	192	b6	0	0	-
+aw	Bunnies|Ghost Dog	193	b1	0	0	-
+aw	Bunnies|Dream	193	b4	0	0	-
+aw	Bunnies|Floor Is Lava	193	b6	0	0	-
+aw	Bunnies|Crow	193	b7	0	0	-
+awh	Figurines|Origami Figurines|Owned	10	b4	0	0	-
+awh	Figurines|Two Rabbits|Owned	10	b5	0	0	-
+awh	Figurines|Owl Figurine|Owned	10	b6	0	0	-
+awh	Figurines|Cat Figurine|Owned	10	b7	0	0	-
+awh	Figurines|Fish Figurine|Owned	11	b0	0	0	-
+awh	Figurines|Donkey Figurine|Owned	11	b1	0	0	-
+awh	Figurines|Decorative Rabbit|Owned	11	b2	0	0	-
+awh	Figurines|mama cha|Owned	11	b3	0	0	-
+awh	Figurines|Giraffe Figurine|Owned	11	b4	0	0	-
+awh	Figurines|Incense Burner|Owned	11	b5	0	0	-
+awh	Figurines|Peacock Figurine|Owned	11	b6	0	0	-
+awh	Figurines|Otter Figurine|Owned	11	b7	0	0	-
+awh	Figurines|Duck Figurine|Owned	12	b0	0	0	-
+ml1	Status|Coins	50	u32	0	999999	-
+ml1	Brothers|Mario|HP	0	u16	1	999	-
+ml1	Brothers|Mario|BP	2	u16	0	999	-
+ml1	Brothers|Mario|Experience	1C	u32	0	9999999	-
+ml1	Bonus points|Mario|HP	6	u16	0	999	-
+ml1	Bonus points|Mario|BP	A	u16	0	999	-
+ml1	Bonus points|Mario|Power	E	u16	0	999	-
+ml1	Bonus points|Mario|Defense	12	u16	0	999	-
+ml1	Bonus points|Mario|Speed	16	u16	0	999	-
+ml1	Bonus points|Mario|Stache	1A	u16	0	999	-
+ml1	Brothers|Luigi|HP	28	u16	1	999	-
+ml1	Brothers|Luigi|BP	2A	u16	0	999	-
+ml1	Brothers|Luigi|Experience	44	u32	0	9999999	-
+ml1	Bonus points|Luigi|HP	2E	u16	0	999	-
+ml1	Bonus points|Luigi|BP	32	u16	0	999	-
+ml1	Bonus points|Luigi|Power	36	u16	0	999	-
+ml1	Bonus points|Luigi|Defense	3A	u16	0	999	-
+ml1	Bonus points|Luigi|Speed	3E	u16	0	999	-
+ml1	Bonus points|Luigi|Stache	42	u16	0	999	-
+ml1	Items|Mushroom	54	u8	0	99	-
+ml1	Items|Super Mushroom	55	u8	0	99	-
+ml1	Items|Ultra Mushroom	56	u8	0	99	-
+ml1	Items|Max Mushroom	57	u8	0	99	-
+ml1	Items|Nut	58	u8	0	99	-
+ml1	Items|Super Nut	59	u8	0	99	-
+ml1	Items|Ultra Nut	5A	u8	0	99	-
+ml1	Items|Max Nut	5B	u8	0	99	-
+ml1	Items|Syrup	5C	u8	0	99	-
+ml1	Items|Super Syrup	5D	u8	0	99	-
+ml1	Items|Ultra Syrup	5E	u8	0	99	-
+ml1	Items|Max Syrup	5F	u8	0	99	-
+ml1	Items|1-up	60	u8	0	99	-
+ml1	Items|1-up Super	61	u8	0	99	-
+ml1	Items|Golden Mushroom	62	u8	0	99	-
+ml1	Items|Refreshing Herb	63	u8	0	99	-
+ml1	Items|Boo Biscuit	64	u8	0	99	-
+ml1	Items|Red Pepper	65	u8	0	99	-
+ml1	Items|Green Pepper	66	u8	0	99	-
+ml1	Items|Woohoo Blend	67	u8	0	99	-
+ml1	Items|Hoohoo Blend	68	u8	0	99	-
+ml1	Items|Chuckle Blend	69	u8	0	99	-
+ml1	Items|Teehee Blend	6A	u8	0	99	-
+ml1	Items|Hoolumbian	6B	u8	0	99	-
+ml1	Items|Chuckoccino	6C	u8	0	99	-
+ml1	Items|Teeheespresso	6D	u8	0	99	-
+ml1	Pants|Work Pants	74	u8	0	99	-
+ml1	Pants|Work Jeans	75	u8	0	99	-
+ml1	Pants|Bean Pants	76	u8	0	99	-
+ml1	Pants|Bean Trouser	77	u8	0	99	-
+ml1	Pants|Blue Jeans	78	u8	0	99	-
+ml1	Pants|Parasol Pants	79	u8	0	99	-
+ml1	Pants|Hard Pants	7A	u8	0	99	-
+ml1	Pants|Heart Pants	7B	u8	0	99	-
+ml1	Pants|Plaid Trouser	7C	u8	0	99	-
+ml1	Pants|#1 Trouser	7D	u8	0	99	-
+ml1	Pants|Safety Slack	7E	u8	0	99	-
+ml1	Pants|Shroom Pants	7F	u8	0	99	-
+ml1	Pants|Shroom Bell	80	u8	0	99	-
+ml1	Pants|Shroom Slack	81	u8	0	99	-
+ml1	Pants|Peachy Jeans	82	u8	0	99	-
+ml1	Pants|Mushwin Pants	83	u8	0	99	-
+ml1	Pants|Mushluck Pants	84	u8	0	99	-
+ml1	Pants|Scandal Jeans	85	u8	0	99	-
+ml1	Pants|Street Jeans	86	u8	0	99	-
+ml1	Pants|Tropic Slack	87	u8	0	99	-
+ml1	Pants|Hermetic Pants	88	u8	0	99	-
+ml1	Pants|Beanstar Pants	89	u8	0	99	-
+ml1	Pants|Peasley Slack	8A	u8	0	99	-
+ml1	Pants|Queen B. Jeans	8B	u8	0	99	-
+ml1	Pants|B. Brand Jeans	8C	u8	0	99	-
+ml1	Pants|Heart Slack	8D	u8	0	99	-
+ml1	Pants|Casual Slack	8E	u8	0	99	-
+ml1	Pants|Bubbles's Gear	8F	u8	0	99	-
+ml1	Pants|Smart Pants	90	u8	0	99	-
+ml1	Pants|School Slack	91	u8	0	99	-
+ml1	Pants|Oho Jee Wear	92	u8	0	99	-
+ml1	Pants|Oho Gear	93	u8	0	99	-
+ml1	Pants|Casual Coral	94	u8	0	99	-
+ml1	Pants|Piranha Suit	95	u8	0	99	-
+ml1	Pants|Anuboo Jeans	96	u8	0	99	-
+ml1	Pants|Ancient Pants	97	u8	0	99	-
+ml1	Pants|Harhall's Pants	98	u8	0	99	-
+ml1	Pants|Wool Trouser	99	u8	0	99	-
+ml1	Pants|Random Slack	9A	u8	0	99	-
+ml1	Pants|Iron Pants	9B	u8	0	99	-
+ml1	Pants|Cosmic Pants	9C	u8	0	99	-
+ml1	Pants|Hoohooros Slack	9D	u8	0	99	-
+ml1	Pants|Muddy Jeans	9E	u8	0	99	-
+ml1	Pants|Flower Pants	9F	u8	0	99	-
+ml1	Pants|Bat Wear	A0	u8	0	99	-
+ml1	Pants|Stealth Suit	A1	u8	0	99	-
+ml1	Pants|Stone Slacks	A2	u8	0	99	-
+ml1	Pants|Defense Pants	A3	u8	0	99	-
+ml1	Pants|Wellness Wear	A4	u8	0	99	-
+ml1	Pants|Guard Slacks	A5	u8	0	99	-
+ml1	Pants|Revenge Jeans	A6	u8	0	99	-
+ml1	Pants|Daredevil Pants	A7	u8	0	99	-
+ml1	Pants|Rescue Suit	A8	u8	0	99	-
+ml1	Pants|Space Suit	A9	u8	0	99	-
+ml1	Badges|Bean Badge	AC	u8	0	99	-
+ml1	Badges|Castle Badge	AD	u8	0	99	-
+ml1	Badges|Pea Badge	AE	u8	0	99	-
+ml1	Badges|Bean B. Badge	AF	u8	0	99	-
+ml1	Badges|Counter Badge	B0	u8	0	99	-
+ml1	Badges|Charity Badge	B1	u8	0	99	-
+ml1	Badges|Bros. Badge	B2	u8	0	99	-
+ml1	Badges|Miracle Badge	B3	u8	0	99	-
+ml1	Badges|Ohoracle Badge	B4	u8	0	99	-
+ml1	Badges|Mush Badge	B5	u8	0	99	-
+ml1	Badges|Mari-Lui Badge	B6	u8	0	99	-
+ml1	Badges|Muscle Badge	B7	u8	0	99	-
+ml1	Badges|Spiny Badge AA	B8	u8	0	99	-
+ml1	Badges|Mush Badge A	B9	u8	0	99	-
+ml1	Badges|Grab Badge	BA	u8	0	99	-
+ml1	Badges|Mush Badge AA	BB	u8	0	99	-
+ml1	Badges|Power Badge	BC	u8	0	99	-
+ml1	Badges|Wonder Badge	BD	u8	0	99	-
+ml1	Badges|Beauty Badge	BE	u8	0	99	-
+ml1	Badges|Salvage Badge	BF	u8	0	99	-
+ml1	Badges|Oh-Pah Badge	C0	u8	0	99	-
+ml1	Badges|Brilliant Badge	C1	u8	0	99	-
+ml1	Badges|Sarge Badge	C2	u8	0	99	-
+ml1	Badges|General Badge	C3	u8	0	99	-
+ml1	Badges|Tank Badge	C4	u8	0	99	-
+ml1	Badges|School Emblem	C5	u8	0	99	-
+ml1	Badges|Steady Badge	C6	u8	0	99	-
+ml1	Badges|Oho Jee Symbol	C7	u8	0	99	-
+ml1	Badges|Spiny Badge A	C8	u8	0	99	-
+ml1	Badges|Piranha Swing	C9	u8	0	99	-
+ml1	Badges|Bros. Rock	CA	u8	0	99	-
+ml1	Badges|Lucky Ribbon	CB	u8	0	99	-
+ml1	Badges|Soulful Bros.	CC	u8	0	99	-
+ml1	Badges|High-End Badge	CD	u8	0	99	-
+ml1	Badges|Hand Aura	CE	u8	0	99	-
+ml1	Badges|Sledge Heart	CF	u8	0	99	-
+ml1	Badges|Lucky Bros.	D0	u8	0	99	-
+ml1	Badges|Bowser Fist	D1	u8	0	99	-
+ml1	Badges|Bowser Fang	D2	u8	0	99	-
+ml1	Badges|Spike Badge	D3	u8	0	99	-
+ml1	Badges|Chuckola Badge	D4	u8	0	99	-
+ml1	Badges|Bwaha Badge	D5	u8	0	99	-
+ml1	Badges|Queen's Token	D6	u8	0	99	-
+ml1	Badges|Get the Jump Badge	D7	u8	0	99	-
+ml1	Badges|Popple Badge A	D8	u8	0	99	-
+ml1	Badges|Rookie Emblem A	D9	u8	0	99	-
+ml1	Badges|Bubbles Badge	DA	u8	0	99	-
+ml1	Badges|Rookie Emblem AA	DB	u8	0	99	-
+ml1	Badges|Sea Legs Badge	DC	u8	0	99	-
+ml1	Badges|Pokey Flower	DD	u8	0	99	-
+ml1	Badges|Elite Chuck Guy Badge	DE	u8	0	99	-
+ml1	Badges|Beast Badge	DF	u8	0	99	-
+ml1	Badges|Burn Badge	E0	u8	0	99	-
+ml1	Badges|Popple Badge AA	E1	u8	0	99	-
+ml1	Badges|Gravity Jump Badge	E2	u8	0	99	-
+ml1	Badges|Lightning Badge	E3	u8	0	99	-
+ml1	Badges|Bean Master Badge	E4	u8	0	99	-
+ml1	Badges|Bullet Bill Badge	E5	u8	0	99	-
+ml1	Badges|Burning Love	E6	u8	0	99	-
+ml1	Accessories|Greed Wallet	E8	u8	0	99	-
+ml1	Accessories|Bonus Ring	E9	u8	0	99	-
+ml1	Accessories|Excite Sprint	EA	u8	0	99	-
+ml1	Accessories|Great Force	EB	u8	0	99	-
+ml1	Accessories|Secret Spec	EC	u8	0	99	-
+ml1	Accessories|Cobalt Necktie	ED	u8	0	99	-
+ml1	Accessories|Game Boy Horror SP	EE	u8	0	99	-
+ml1	Accessories|Jumping Boot	EF	u8	0	99	-
+ml1	Accessories|Quick Collector	F0	u8	0	99	-
+ml1	Accessories|Critical Bat	F1	u8	0	99	-
+ml1	Accessories|Super Switch	F2	u8	0	99	-
+ml1	Accessories|Risky Excellence	F3	u8	0	99	-
+ml1	Accessories|Gravity Shield	F4	u8	0	99	-
+ml1	Accessories|Master Glove	F5	u8	0	99	-
+ml1	Beans|Woo Bean	130	u8	0	99	-
+ml1	Beans|Hoo Bean	131	u8	0	99	-
+ml1	Beans|Chuckle Bean	132	u8	0	99	-
+ml1	Beans|Hee Bean	133	u8	0	99	-
+sm3	Levels|World 1-1|Green Stars	8	u32	0	3	-
+sm3	Levels|World 1-1|Stamp	C	tick	0	0	-
+sm3	Levels|World 1-2|Green Stars	28	u32	0	3	-
+sm3	Levels|World 1-2|Stamp	2C	tick	0	0	-
+sm3	Levels|World 1-3|Green Stars	48	u32	0	3	-
+sm3	Levels|World 1-3|Stamp	4C	tick	0	0	-
+sm3	Levels|World 1-4|Green Stars	68	u32	0	3	-
+sm3	Levels|World 1-4|Stamp	6C	tick	0	0	-
+sm3	Levels|World 1-5|Green Stars	88	u32	0	3	-
+sm3	Levels|World 1-5|Stamp	8C	tick	0	0	-
+sm3	Levels|World 1-Captain Toad|Green Stars	A8	u32	0	5	-
+sm3	Levels|World 1-Castle|Green Stars	C8	u32	0	3	-
+sm3	Levels|World 1-Castle|Stamp	CC	tick	0	0	-
+sm3	Levels|World 1-A|Green Stars	E8	u32	0	1	-
+sm3	Levels|World 2-1|Green Stars	108	u32	0	3	-
+sm3	Levels|World 2-1|Stamp	10C	tick	0	0	-
+sm3	Levels|World 2-2|Green Stars	128	u32	0	3	-
+sm3	Levels|World 2-2|Stamp	12C	tick	0	0	-
+sm3	Levels|World 2-3|Green Stars	148	u32	0	3	-
+sm3	Levels|World 2-3|Stamp	14C	tick	0	0	-
+sm3	Levels|World 2-4|Green Stars	168	u32	0	3	-
+sm3	Levels|World 2-4|Stamp	16C	tick	0	0	-
+sm3	Levels|World 2-5|Green Stars	188	u32	0	3	-
+sm3	Levels|World 2-5|Stamp	18C	tick	0	0	-
+sm3	Levels|World 2-Captain Toad|Green Stars	1A8	u32	0	5	-
+sm3	Levels|World 2-Tank|Green Stars	1C8	u32	0	3	-
+sm3	Levels|World 2-Tank|Stamp	1CC	tick	0	0	-
+sm3	Levels|World 2-A|Green Stars	1E8	u32	0	1	-
+sm3	Levels|World 3-1|Green Stars	208	u32	0	3	-
+sm3	Levels|World 3-1|Stamp	20C	tick	0	0	-
+sm3	Levels|World 3-2|Green Stars	228	u32	0	3	-
+sm3	Levels|World 3-2|Stamp	22C	tick	0	0	-
+sm3	Levels|World 3-3|Green Stars	248	u32	0	3	-
+sm3	Levels|World 3-3|Stamp	24C	tick	0	0	-
+sm3	Levels|World 3-4|Green Stars	268	u32	0	3	-
+sm3	Levels|World 3-4|Stamp	26C	tick	0	0	-
+sm3	Levels|World 3-5|Green Stars	288	u32	0	3	-
+sm3	Levels|World 3-5|Stamp	28C	tick	0	0	-
+sm3	Levels|World 3-6|Green Stars	2A8	u32	0	3	-
+sm3	Levels|World 3-6|Stamp	2AC	tick	0	0	-
+sm3	Levels|World 3-7|Green Stars	2C8	u32	0	3	-
+sm3	Levels|World 3-7|Stamp	2CC	tick	0	0	-
+sm3	Levels|World 3-Captain Toad|Green Stars	2E8	u32	0	5	-
+sm3	Levels|World 3-Train|Green Stars	308	u32	0	3	-
+sm3	Levels|World 3-Train|Stamp	30C	tick	0	0	-
+sm3	Levels|World 3-A|Green Stars	328	u32	0	1	-
+sm3	Levels|World 3-B|Green Stars	348	u32	0	1	-
+sm3	Levels|World 4-1|Green Stars	368	u32	0	3	-
+sm3	Levels|World 4-1|Stamp	36C	tick	0	0	-
+sm3	Levels|World 4-2|Green Stars	388	u32	0	3	-
+sm3	Levels|World 4-2|Stamp	38C	tick	0	0	-
+sm3	Levels|World 4-3|Green Stars	3A8	u32	0	3	-
+sm3	Levels|World 4-3|Stamp	3AC	tick	0	0	-
+sm3	Levels|World 4-4|Green Stars	3C8	u32	0	3	-
+sm3	Levels|World 4-4|Stamp	3CC	tick	0	0	-
+sm3	Levels|World 4-5|Green Stars	3E8	u32	0	3	-
+sm3	Levels|World 4-5|Stamp	3EC	tick	0	0	-
+sm3	Levels|World 4-Mystery House|Green Stars	408	u32	0	10	-
+sm3	Levels|World 4-Castle|Green Stars	428	u32	0	3	-
+sm3	Levels|World 4-Castle|Stamp	42C	tick	0	0	-
+sm3	Levels|World 4-A|Green Stars	448	u32	0	1	-
+sm3	Levels|World 4-B|Green Stars	468	u32	0	1	-
+sm3	Levels|World 5-1|Green Stars	488	u32	0	3	-
+sm3	Levels|World 5-1|Stamp	48C	tick	0	0	-
+sm3	Levels|World 5-2|Green Stars	4A8	u32	0	3	-
+sm3	Levels|World 5-2|Stamp	4AC	tick	0	0	-
+sm3	Levels|World 5-3|Green Stars	4C8	u32	0	3	-
+sm3	Levels|World 5-3|Stamp	4CC	tick	0	0	-
+sm3	Levels|World 5-4|Green Stars	4E8	u32	0	3	-
+sm3	Levels|World 5-4|Stamp	4EC	tick	0	0	-
+sm3	Levels|World 5-5|Green Stars	508	u32	0	3	-
+sm3	Levels|World 5-5|Stamp	50C	tick	0	0	-
+sm3	Levels|World 5-6|Green Stars	528	u32	0	3	-
+sm3	Levels|World 5-6|Stamp	52C	tick	0	0	-
+sm3	Levels|World 5-7|Green Stars	548	u32	0	3	-
+sm3	Levels|World 5-7|Stamp	54C	tick	0	0	-
+sm3	Levels|World 5-Captain Toad|Green Stars	588	u32	0	5	-
+sm3	Levels|World 5-Castle|Green Stars	5A8	u32	0	3	-
+sm3	Levels|World 5-Castle|Stamp	5AC	tick	0	0	-
+sm3	Levels|World 5-A|Green Stars	5C8	u32	0	1	-
+sm3	Levels|World 5-B|Green Stars	5E8	u32	0	1	-
+sm3	Levels|World 6-1|Green Stars	608	u32	0	3	-
+sm3	Levels|World 6-1|Stamp	60C	tick	0	0	-
+sm3	Levels|World 6-2|Green Stars	628	u32	0	3	-
+sm3	Levels|World 6-2|Stamp	62C	tick	0	0	-
+sm3	Levels|World 6-3|Green Stars	648	u32	0	3	-
+sm3	Levels|World 6-3|Stamp	64C	tick	0	0	-
+sm3	Levels|World 6-4|Green Stars	668	u32	0	3	-
+sm3	Levels|World 6-4|Stamp	66C	tick	0	0	-
+sm3	Levels|World 6-5|Green Stars	688	u32	0	3	-
+sm3	Levels|World 6-5|Stamp	68C	tick	0	0	-
+sm3	Levels|World 6-6|Green Stars	6A8	u32	0	3	-
+sm3	Levels|World 6-6|Stamp	6AC	tick	0	0	-
+sm3	Levels|World 6-7|Green Stars	6C8	u32	0	3	-
+sm3	Levels|World 6-7|Stamp	6CC	tick	0	0	-
+sm3	Levels|World 6-Captain Toad|Green Stars	6E8	u32	0	5	-
+sm3	Levels|World 6-Tank|Green Stars	708	u32	0	3	-
+sm3	Levels|World 6-Tank|Stamp	70C	tick	0	0	-
+sm3	Levels|World 6-A|Green Stars	728	u32	0	1	-
+sm3	Levels|World 6-B|Green Stars	748	u32	0	1	-
+sm3	Levels|World 6-C|Green Stars	768	u32	0	1	-
+sm3	Levels|World Castle-1|Green Stars	788	u32	0	3	-
+sm3	Levels|World Castle-1|Stamp	78C	tick	0	0	-
+sm3	Levels|World Castle-2|Green Stars	7A8	u32	0	3	-
+sm3	Levels|World Castle-2|Stamp	7AC	tick	0	0	-
+sm3	Levels|World Castle-3|Green Stars	7C8	u32	0	3	-
+sm3	Levels|World Castle-3|Stamp	7CC	tick	0	0	-
+sm3	Levels|World Castle-4|Green Stars	7E8	u32	0	3	-
+sm3	Levels|World Castle-4|Stamp	7EC	tick	0	0	-
+sm3	Levels|World Castle-5|Green Stars	808	u32	0	3	-
+sm3	Levels|World Castle-5|Stamp	80C	tick	0	0	-
+sm3	Levels|World Castle-6|Green Stars	828	u32	0	3	-
+sm3	Levels|World Castle-6|Stamp	82C	tick	0	0	-
+sm3	Levels|World Castle-7|Green Stars	848	u32	0	3	-
+sm3	Levels|World Castle-7|Stamp	84C	tick	0	0	-
+sm3	Levels|World Castle-Captain Toad|Green Stars	868	u32	0	5	-
+sm3	Levels|World Castle-Castle|Green Stars	888	u32	0	3	-
+sm3	Levels|World Castle-Castle|Stamp	88C	tick	0	0	-
+sm3	Levels|World Castle-A|Green Stars	8A8	u32	0	1	-
+sm3	Levels|World Castle-B|Green Stars	8C8	u32	0	1	-
+sm3	Levels|World Castle-C|Green Stars	8E8	u32	0	1	-
+sm3	Levels|World Bowser-1|Green Stars	908	u32	0	3	-
+sm3	Levels|World Bowser-1|Stamp	90C	tick	0	0	-
+sm3	Levels|World Bowser-2|Green Stars	928	u32	0	3	-
+sm3	Levels|World Bowser-2|Stamp	92C	tick	0	0	-
+sm3	Levels|World Bowser-3|Green Stars	948	u32	0	3	-
+sm3	Levels|World Bowser-3|Stamp	94C	tick	0	0	-
+sm3	Levels|World Bowser-4|Green Stars	968	u32	0	3	-
+sm3	Levels|World Bowser-4|Stamp	96C	tick	0	0	-
+sm3	Levels|World Bowser-5|Green Stars	988	u32	0	3	-
+sm3	Levels|World Bowser-5|Stamp	98C	tick	0	0	-
+sm3	Levels|World Bowser-6|Green Stars	9A8	u32	0	3	-
+sm3	Levels|World Bowser-6|Stamp	9AC	tick	0	0	-
+sm3	Levels|World Bowser-7|Green Stars	9C8	u32	0	3	-
+sm3	Levels|World Bowser-7|Stamp	9CC	tick	0	0	-
+sm3	Levels|World Bowser-Mystery House|Green Stars	9E8	u32	0	10	-
+sm3	Levels|World Bowser-8|Green Stars	A08	u32	0	3	-
+sm3	Levels|World Bowser-8|Stamp	A0C	tick	0	0	-
+sm3	Levels|World Bowser-9|Green Stars	A28	u32	0	3	-
+sm3	Levels|World Bowser-9|Stamp	A2C	tick	0	0	-
+sm3	Levels|World Bowser-A|Green Stars	A48	u32	0	1	-
+sm3	Levels|World Bowser-B|Green Stars	A68	u32	0	1	-
+sm3	Levels|World Star-1|Green Stars	A88	u32	0	3	-
+sm3	Levels|World Star-1|Stamp	A8C	tick	0	0	-
+sm3	Levels|World Star-2|Green Stars	AA8	u32	0	3	-
+sm3	Levels|World Star-2|Stamp	AAC	tick	0	0	-
+sm3	Levels|World Star-3|Green Stars	AC8	u32	0	3	-
+sm3	Levels|World Star-3|Stamp	ACC	tick	0	0	-
+sm3	Levels|World Star-4|Green Stars	AE8	u32	0	3	-
+sm3	Levels|World Star-4|Stamp	AEC	tick	0	0	-
+sm3	Levels|World Star-5|Green Stars	B08	u32	0	3	-
+sm3	Levels|World Star-5|Stamp	B0C	tick	0	0	-
+sm3	Levels|World Star-6|Green Stars	B28	u32	0	3	-
+sm3	Levels|World Star-6|Stamp	B2C	tick	0	0	-
+sm3	Levels|World Star-7|Green Stars	B48	u32	0	3	-
+sm3	Levels|World Star-7|Stamp	B4C	tick	0	0	-
+sm3	Levels|World Star-8|Green Stars	B68	u32	0	3	-
+sm3	Levels|World Star-8|Stamp	B6C	tick	0	0	-
+sm3	Levels|World Star-9|Green Stars	B88	u32	0	3	-
+sm3	Levels|World Star-9|Stamp	B8C	tick	0	0	-
+sm3	Levels|World Star-Captain Toad|Green Stars	BA8	u32	0	5	-
+sm3	Levels|World Mushroom-1|Green Stars	BC8	u32	0	3	-
+sm3	Levels|World Mushroom-2|Green Stars	BE8	u32	0	3	-
+sm3	Levels|World Mushroom-3|Green Stars	C08	u32	0	3	-
+sm3	Levels|World Mushroom-4|Green Stars	C28	u32	0	3	-
+sm3	Levels|World Mushroom-5|Green Stars	C48	u32	0	3	-
+sm3	Levels|World Mushroom-6|Green Stars	C68	u32	0	3	-
+sm3	Levels|World Mushroom-7|Green Stars	C88	u32	0	3	-
+sm3	Levels|World Mushroom-Mystery House|Green Stars	CA8	u32	0	10	-
+sm3	Levels|World Flower-1|Green Stars	CC8	u32	0	3	-
+sm3	Levels|World Flower-2|Green Stars	CE8	u32	0	3	-
+sm3	Levels|World Flower-3|Green Stars	D08	u32	0	3	-
+sm3	Levels|World Flower-4|Green Stars	D28	u32	0	3	-
+sm3	Levels|World Flower-5|Green Stars	D48	u32	0	3	-
+sm3	Levels|World Flower-6|Green Stars	D68	u32	0	3	-
+sm3	Levels|World Flower-7|Green Stars	D88	u32	0	3	-
+sm3	Levels|World Flower-8|Green Stars	DA8	u32	0	3	-
+sm3	Levels|World Flower-9|Green Stars	DC8	u32	0	3	-
+sm3	Levels|World Flower-10|Green Stars	DE8	u32	0	3	-
+sm3	Levels|World Flower-11|Green Stars	E08	u32	0	3	-
+sm3	Levels|World Flower-12|Green Stars	E28	u32	0	3	-
+sm3	Levels|World Crown-1|Green Stars	E48	u32	0	3	-
+sm3	Levels|World Crown-1|Stamp	E4C	tick	0	0	-
+sm3	Levels|World Crown-Captain Toad|Green Stars	E68	u32	0	5	-
+sm3	Levels|World Crown-Captain Toad|Stamp	E6C	tick	0	0	-
+sm3	Levels|World Crown-Mystery House|Green Stars	E88	u32	0	30	-
+sm3	Levels|World Crown-Mystery House|Stamp	E8C	tick	0	0	-
+sm3w	Status|Lives	FE0	u32	0	1110	-
+sm3w	Status|Coins	FE4	u32	0	99	-
+mkw	Status|Special Cup shown	F5EC	cup	0	0	-
+smp	Status|Party Points	C	u32	0	999999	-
+uo	Status|Gold	20	u32	0	9999999	-
+uo	Status|Renown	24	u32	0	9999999	-

@@ -70251,3 +70251,204 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 
 {0}: bonuses
 = {0}: bonificaciones
+
+Attack bonus
+= Bonificación de ataque
+
+Defense bonus
+= Bonificación de defensa
+
+HP bonus
+= Bonificación de PV
+
+Magic attack bonus
+= Bonificación de ataque mágico
+
+Magic defense bonus
+= Bonificación de defensa mágica
+
+Bunnies
+= Conejos
+
+Critical rate
+= Tasa de crítico
+
+Guard rate
+= Tasa de guardia
+
+Dark Eco
+= Dark Eco
+
+Light Eco
+= Light Eco
+
+Eco
+= Eco
+
+Precursor Orbs
+= Precursor Orbs
+
+Skull Gems
+= Skull Gems
+
+Scatter Gun
+= Scatter Gun
+
+Vulcan Fury
+= Vulcan Fury
+
+Peace Maker
+= Peace Maker
+
+Power Orbs
+= Power Orbs
+
+Fire Rod
+= Cetro de fuego
+
+Ice Rod
+= Cetro de hielo
+
+Tornado Rod
+= Cetro de tornado
+
+Flying
+= Vuelo
+
+Reason
+= Magia negra
+
+Green Stars
+= Estrellas verdes
+
+Stamp
+= Sello
+
+Special Cup
+= Copa Especial
+
+Health (4 per heart)
+= Salud (4 por corazón)
+
+Mario and Luigi
+= Mario y Luigi
+
+Monster Guts
+= Entrañas de monstruo
+
+Monster Horns
+= Cuernos de monstruo
+
+Monster Tails
+= Colas de monstruo
+
+Most flower points
+= Puntos de flor máximos
+
+Party Points
+= Puntos de fiesta
+
+Trophies and reports
+= Trofeos e informes
+
+Sets every material to 999, the most the game holds. Food, trophies and reports stay as they are.
+= Pone cada material en 999, lo máximo que admite el juego. La comida, los trofeos y los informes se quedan como están.
+
+This is an encrypted Overcooked! 2 save. Open it from its own folder (Overcooked2\\<Steam ID>) or enter your Steam ID (17 digits) in Tools › Decrypt with password.
+= Es una partida cifrada de Overcooked! 2. Ábrela desde su propia carpeta (Overcooked2\\<Steam ID>) o escribe tu Steam ID (17 cifras) en Herramientas › Descifrar con contraseña.
+
+bank0.bin inside the save folder
+= bank0.bin dentro de la carpeta de la partida
+
+Game screen: Precursor Orbs
+= Pantalla del juego: Precursor Orbs
+
+Game screen: Precursor Orbs, Skull Gems, Dark Eco and Light Eco
+= Pantalla del juego: Precursor Orbs, Skull Gems, Dark Eco y Light Eco
+
+Game screen: Precursor Orbs, Skull Gems, Dark Eco and the ammo of all four guns
+= Pantalla del juego: Precursor Orbs, Skull Gems, Dark Eco y la munición de las cuatro armas
+
+Game screen: coins and Power Orbs, also of Donkey Kong Adventure
+= Pantalla del juego: monedas y Power Orbs, también de Donkey Kong Adventure
+
+Game screen: coins and Star Bits
+= Pantalla del juego: monedas y trozos de estrella
+
+Game screen: coins, Frog Coins, flower points, and every party member's level, experience, HP, stats and stat bonuses
+= Pantalla del juego: monedas, monedas rana, puntos de flor, y el nivel, la experiencia, los PV, los atributos y sus bonificaciones de cada miembro del grupo
+
+Game screen: coins, each brother's HP, BP, stats, bonus points and experience, items, pants, badges, accessories and beans
+= Pantalla del juego: monedas, PV, PH, atributos, puntos extra y experiencia de cada hermano, objetos, pantalones, insignias, accesorios y alubias
+
+Game screen: gold, every unit's level, HP, stats, motivation and skill levels, and the convoy with uses left; each stat stops at that character's own limit
+= Pantalla del juego: oro, nivel, PV, atributos, motivación y niveles de habilidad de cada unidad, y el convoy con los usos restantes; cada atributo se detiene en el límite propio del personaje
+
+Game screen: gold, renown, everyone's level and stat bonuses, and the items you carry
+= Pantalla del juego: oro, renombre, nivel y bonificaciones de atributos de todos, y los objetos que llevas
+
+Game screen: health, keys, matches, Firecrackers, equipment, eggs and bunnies of every save slot, and the figurines
+= Pantalla del juego: salud, llaves, cerillas, petardos, equipo, huevos y conejos de cada ranura, y las figuritas
+
+Game screen: rupees and health
+= Pantalla del juego: rupias y salud
+
+Game screen: rupees, every character's level, food, materials and trophies by name, with Max crafting materials (999 each)
+= Pantalla del juego: rupias, el nivel de cada personaje, comida, materiales y trofeos por su nombre, con materiales al máximo (999 de cada uno)
+
+Game screen: rupees, heart containers, monster parts, items and their upgrades, and bottles
+= Pantalla del juego: rupias, contenedores de corazón, partes de monstruo, objetos y sus mejoras, y botellas
+
+Game screen: the Green Stars and stamp of every level, and lives and coins in Wii U saves
+= Pantalla del juego: las estrellas verdes y el sello de cada nivel, y las vidas y monedas en partidas de Wii U
+
+Game screen: the Party Points you spend in the shop
+= Pantalla del juego: los puntos de fiesta que se gastan en la tienda
+
+Game screen: the characters and costumes you own, and the Special Cup
+= Pantalla del juego: los personajes y trajes que tienes, y la Copa Especial
+
+A SMR_Save file from the game's save folder. Coins, Frog Coins, flower points and the party. Close the emulator first.
+= Un archivo SMR_Save de la carpeta de partidas del juego. Monedas, monedas rana, puntos de flor y el grupo. Cierra primero el emulador.
+
+AnimalWell.sav from AppData\LocalLow\Billy Basso\Animal Well. Every slot in use has its own column. Close the game first.
+= AnimalWell.sav de AppData\LocalLow\Billy Basso\Animal Well. Cada ranura en uso tiene su propia columna. Cierra primero el juego.
+
+CoopSlot_SaveFile_0.save from AppData\LocalLow\Team17\Overcooked2\<Steam ID>. The score, stars and state of every level. The DLC files hold the expansions. Close the game first.
+= CoopSlot_SaveFile_0.save de AppData\LocalLow\Team17\Overcooked2\<Steam ID>. La puntuación, las estrellas y el estado de cada nivel. Los archivos DLC guardan las expansiones. Cierra primero el juego.
+
+GameData.bin from the Wii U or Switch version. Green Stars and stamps of every level. Close the emulator first.
+= GameData.bin de la versión de Wii U o Switch. Estrellas verdes y sellos de cada nivel. Cierra primero el emulador.
+
+ML1_001.sav to ML1_003.sav, one for each slot. Coins, the brothers, items, gear and beans. Close the emulator first.
+= De ML1_001.sav a ML1_003.sav, uno por ranura. Monedas, los hermanos, objetos, equipo y alubias. Cierra primero el emulador.
+
+One save slot (Save_0.bin to Save_2.bin). Rupees, hearts, monster parts, items and bottles. Close the emulator first.
+= Una ranura (de Save_0.bin a Save_2.bin). Rupias, corazones, partes de monstruo, objetos y botellas. Cierra primero el emulador.
+
+One save slot (bank0.bin and up) of the save folder. Close the emulator first.
+= Una ranura (bank0.bin en adelante) de la carpeta de la partida. Cierra primero el emulador.
+
+RKB1_Slot.SAVE to RKB3_Slot.SAVE, and the _DK_ files for Donkey Kong Adventure. Coins and Power Orbs. Close the emulator first.
+= De RKB1_Slot.SAVE a RKB3_Slot.SAVE, y los archivos _DK_ de Donkey Kong Adventure. Monedas y Power Orbs. Cierra primero el emulador.
+
+SHK_SaveFile0_Slot0_Slot.SAVE and the other slots. Coins and Star Bits. Close the emulator first.
+= SHK_SaveFile0_Slot0_Slot.SAVE y las demás ranuras. Monedas y trozos de estrella. Cierra primero el emulador.
+
+UCSAVEFILE.DAT and the numbered files beside it. Gold, renown, everyone's level and stat bonuses, and the items you carry. Close the emulator first.
+= UCSAVEFILE.DAT y los archivos numerados junto a él. Oro, renombre, nivel y bonificaciones de atributos de todos, y los objetos que llevas. Cierra primero el emulador.
+
+account.sav from the game's save data. The characters and costumes you own, and the Special Cup. Close the emulator first.
+= account.sav de los datos guardados del juego. Los personajes y trajes que tienes, y la Copa Especial. Cierra primero el emulador.
+
+buffer_save.dat from the game's save folder. The Party Points you spend in the shop. Close the emulator first.
+= buffer_save.dat de la carpeta de partidas del juego. Los puntos de fiesta que se gastan en la tienda. Cierra primero el emulador.
+
+main.bin of one save slot (slot00, file00). Rupees and health. Close the emulator first.
+= main.bin de una ranura (slot00, file00). Rupias y salud. Cierra primero el emulador.
+
+slot00 to slot24. Gold, every unit's level, stats and skill levels, and the convoy. Each stat stops at that character's own limit. Close the emulator first.
+= De slot00 a slot24. Oro, nivel, atributos y niveles de habilidad de cada unidad, y el convoy. Cada atributo se detiene en el límite propio del personaje. Cierra primero el emulador.
+
+svdt from the game's save folder. Rupees, every character's level, food, materials and trophies. Close the emulator first.
+= svdt de la carpeta de partidas del juego. Rupias, el nivel de cada personaje, comida, materiales y trofeos. Cierra primero el emulador.

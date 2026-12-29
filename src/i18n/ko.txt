@@ -70219,3 +70219,204 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 
 {0}: bonuses
 = {0}: 보너스
+
+Attack bonus
+= 공격 보너스
+
+Defense bonus
+= 방어 보너스
+
+HP bonus
+= HP 보너스
+
+Magic attack bonus
+= 마법 공격 보너스
+
+Magic defense bonus
+= 마법 방어 보너스
+
+Bunnies
+= 토끼
+
+Critical rate
+= 치명타율
+
+Guard rate
+= 가드율
+
+Dark Eco
+= Dark Eco
+
+Light Eco
+= Light Eco
+
+Eco
+= Eco
+
+Precursor Orbs
+= Precursor Orbs
+
+Skull Gems
+= Skull Gems
+
+Scatter Gun
+= Scatter Gun
+
+Vulcan Fury
+= Vulcan Fury
+
+Peace Maker
+= Peace Maker
+
+Power Orbs
+= Power Orbs
+
+Fire Rod
+= 파이어 로드
+
+Ice Rod
+= 아이스 로드
+
+Tornado Rod
+= 토네이도 로드
+
+Flying
+= 비행
+
+Reason
+= 이학
+
+Green Stars
+= 그린스타
+
+Stamp
+= 스탬프
+
+Special Cup
+= 스페셜컵
+
+Health (4 per heart)
+= 체력(하트당 4)
+
+Mario and Luigi
+= 마리오와 루이지
+
+Monster Guts
+= 마물의 간
+
+Monster Horns
+= 마물의 뿔
+
+Monster Tails
+= 마물의 꼬리
+
+Most flower points
+= 최대 플라워 포인트
+
+Party Points
+= 파티 포인트
+
+Trophies and reports
+= 트로피와 보고서
+
+Sets every material to 999, the most the game holds. Food, trophies and reports stay as they are.
+= 모든 재료를 게임의 최대치인 999로 맞춥니다. 음식, 트로피, 보고서는 그대로 둡니다.
+
+This is an encrypted Overcooked! 2 save. Open it from its own folder (Overcooked2\\<Steam ID>) or enter your Steam ID (17 digits) in Tools › Decrypt with password.
+= 암호화된 Overcooked! 2 세이브입니다. 원래 폴더(Overcooked2\\<Steam ID>)에서 열거나 도구 › 암호로 복호화에 Steam ID(17자리)를 입력하십시오.
+
+bank0.bin inside the save folder
+= 세이브 폴더 안의 bank0.bin
+
+Game screen: Precursor Orbs
+= 게임 화면: Precursor Orbs
+
+Game screen: Precursor Orbs, Skull Gems, Dark Eco and Light Eco
+= 게임 화면: Precursor Orbs, Skull Gems, Dark Eco, Light Eco
+
+Game screen: Precursor Orbs, Skull Gems, Dark Eco and the ammo of all four guns
+= 게임 화면: Precursor Orbs, Skull Gems, Dark Eco, 네 가지 총의 탄약
+
+Game screen: coins and Power Orbs, also of Donkey Kong Adventure
+= 게임 화면: 코인과 Power Orbs, Donkey Kong Adventure 포함
+
+Game screen: coins and Star Bits
+= 게임 화면: 코인과 스타 조각
+
+Game screen: coins, Frog Coins, flower points, and every party member's level, experience, HP, stats and stat bonuses
+= 게임 화면: 코인, 개구리 코인, 플라워 포인트, 모든 동료의 레벨, 경험치, HP, 능력치, 능력치 보너스
+
+Game screen: coins, each brother's HP, BP, stats, bonus points and experience, items, pants, badges, accessories and beans
+= 게임 화면: 코인, 형제 각각의 HP, BP, 능력치, 보너스 포인트, 경험치, 아이템, 바지, 배지, 액세서리, 콩
+
+Game screen: gold, every unit's level, HP, stats, motivation and skill levels, and the convoy with uses left; each stat stops at that character's own limit
+= 게임 화면: 소지금, 각 유닛의 레벨, HP, 능력치, 의욕, 기능 레벨, 수송대와 남은 사용 횟수. 능력치는 각 캐릭터의 한계까지만 오름
+
+Game screen: gold, renown, everyone's level and stat bonuses, and the items you carry
+= 게임 화면: 골드, 명성, 모두의 레벨과 능력치 보너스, 가지고 있는 아이템
+
+Game screen: health, keys, matches, Firecrackers, equipment, eggs and bunnies of every save slot, and the figurines
+= 게임 화면: 각 슬롯의 체력, 열쇠, 성냥, 폭죽, 장비, 알, 토끼, 그리고 피규어
+
+Game screen: rupees and health
+= 게임 화면: 루피와 체력
+
+Game screen: rupees, every character's level, food, materials and trophies by name, with Max crafting materials (999 each)
+= 게임 화면: 루피, 각 캐릭터의 레벨, 이름으로 표시되는 음식, 재료, 트로피, 재료 최대로 채우기(각 999개)
+
+Game screen: rupees, heart containers, monster parts, items and their upgrades, and bottles
+= 게임 화면: 루피, 하트 그릇, 마물 소재, 아이템과 그 강화, 병
+
+Game screen: the Green Stars and stamp of every level, and lives and coins in Wii U saves
+= 게임 화면: 각 코스의 그린스타와 스탬프, Wii U 세이브에서는 목숨과 코인도
+
+Game screen: the Party Points you spend in the shop
+= 게임 화면: 상점에서 쓰는 파티 포인트
+
+Game screen: the characters and costumes you own, and the Special Cup
+= 게임 화면: 보유한 캐릭터와 의상, 스페셜컵
+
+A SMR_Save file from the game's save folder. Coins, Frog Coins, flower points and the party. Close the emulator first.
+= 게임 세이브 폴더의 SMR_Save 파일입니다. 코인, 개구리 코인, 플라워 포인트, 동료를 편집합니다. 먼저 에뮬레이터를 종료하십시오.
+
+AnimalWell.sav from AppData\LocalLow\Billy Basso\Animal Well. Every slot in use has its own column. Close the game first.
+= AppData\LocalLow\Billy Basso\Animal Well의 AnimalWell.sav입니다. 사용 중인 슬롯마다 열이 있습니다. 먼저 게임을 종료하세요.
+
+CoopSlot_SaveFile_0.save from AppData\LocalLow\Team17\Overcooked2\<Steam ID>. The score, stars and state of every level. The DLC files hold the expansions. Close the game first.
+= AppData\LocalLow\Team17\Overcooked2\<Steam ID>의 CoopSlot_SaveFile_0.save입니다. 각 레벨의 점수, 별, 상태를 편집합니다. DLC 파일에는 확장팩이 들어 있습니다. 먼저 게임을 종료하세요.
+
+GameData.bin from the Wii U or Switch version. Green Stars and stamps of every level. Close the emulator first.
+= Wii U 또는 Switch 버전의 GameData.bin입니다. 각 코스의 그린스타와 스탬프를 편집합니다. 먼저 에뮬레이터를 종료하십시오.
+
+ML1_001.sav to ML1_003.sav, one for each slot. Coins, the brothers, items, gear and beans. Close the emulator first.
+= ML1_001.sav부터 ML1_003.sav까지 슬롯마다 하나씩입니다. 코인, 형제, 아이템, 장비, 콩을 편집합니다. 먼저 에뮬레이터를 종료하십시오.
+
+One save slot (Save_0.bin to Save_2.bin). Rupees, hearts, monster parts, items and bottles. Close the emulator first.
+= 세이브 슬롯 하나입니다(Save_0.bin부터 Save_2.bin). 루피, 하트, 마물 소재, 아이템, 병을 편집합니다. 먼저 에뮬레이터를 종료하십시오.
+
+One save slot (bank0.bin and up) of the save folder. Close the emulator first.
+= 세이브 폴더의 슬롯 하나입니다(bank0.bin부터). 먼저 에뮬레이터를 종료하십시오.
+
+RKB1_Slot.SAVE to RKB3_Slot.SAVE, and the _DK_ files for Donkey Kong Adventure. Coins and Power Orbs. Close the emulator first.
+= RKB1_Slot.SAVE부터 RKB3_Slot.SAVE까지, Donkey Kong Adventure는 _DK_ 파일입니다. 코인과 Power Orbs를 편집합니다. 먼저 에뮬레이터를 종료하십시오.
+
+SHK_SaveFile0_Slot0_Slot.SAVE and the other slots. Coins and Star Bits. Close the emulator first.
+= SHK_SaveFile0_Slot0_Slot.SAVE와 다른 슬롯입니다. 코인과 스타 조각을 편집합니다. 먼저 에뮬레이터를 종료하십시오.
+
+UCSAVEFILE.DAT and the numbered files beside it. Gold, renown, everyone's level and stat bonuses, and the items you carry. Close the emulator first.
+= UCSAVEFILE.DAT와 그 옆의 번호가 붙은 파일입니다. 골드, 명성, 모두의 레벨과 능력치 보너스, 가지고 있는 아이템을 편집합니다. 먼저 에뮬레이터를 종료하십시오.
+
+account.sav from the game's save data. The characters and costumes you own, and the Special Cup. Close the emulator first.
+= 게임 세이브 데이터의 account.sav입니다. 보유한 캐릭터와 의상, 스페셜컵을 편집합니다. 먼저 에뮬레이터를 종료하십시오.
+
+buffer_save.dat from the game's save folder. The Party Points you spend in the shop. Close the emulator first.
+= 게임 세이브 폴더의 buffer_save.dat입니다. 상점에서 쓰는 파티 포인트를 편집합니다. 먼저 에뮬레이터를 종료하십시오.
+
+main.bin of one save slot (slot00, file00). Rupees and health. Close the emulator first.
+= 세이브 슬롯 하나의 main.bin입니다(slot00, file00). 루피와 체력을 편집합니다. 먼저 에뮬레이터를 종료하십시오.
+
+slot00 to slot24. Gold, every unit's level, stats and skill levels, and the convoy. Each stat stops at that character's own limit. Close the emulator first.
+= slot00부터 slot24까지입니다. 소지금, 각 유닛의 레벨, 능력치, 기능 레벨, 수송대를 편집합니다. 능력치는 각 캐릭터의 한계까지만 오릅니다. 먼저 에뮬레이터를 종료하십시오.
+
+svdt from the game's save folder. Rupees, every character's level, food, materials and trophies. Close the emulator first.
+= 게임 세이브 폴더의 svdt입니다. 루피, 각 캐릭터의 레벨, 음식, 재료, 트로피를 편집합니다. 먼저 에뮬레이터를 종료하십시오.

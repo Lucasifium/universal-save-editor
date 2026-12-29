@@ -70249,3 +70249,204 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 
 {0}: bonuses
 = {0}: бонусы
+
+Attack bonus
+= Бонус атаки
+
+Defense bonus
+= Бонус защиты
+
+HP bonus
+= Бонус ОЗ
+
+Magic attack bonus
+= Бонус магической атаки
+
+Magic defense bonus
+= Бонус магической защиты
+
+Bunnies
+= Кролики
+
+Critical rate
+= Шанс крит. удара
+
+Guard rate
+= Шанс блока
+
+Dark Eco
+= Dark Eco
+
+Light Eco
+= Light Eco
+
+Eco
+= Eco
+
+Precursor Orbs
+= Precursor Orbs
+
+Skull Gems
+= Skull Gems
+
+Scatter Gun
+= Scatter Gun
+
+Vulcan Fury
+= Vulcan Fury
+
+Peace Maker
+= Peace Maker
+
+Power Orbs
+= Power Orbs
+
+Fire Rod
+= Огненный жезл
+
+Ice Rod
+= Ледяной жезл
+
+Tornado Rod
+= Жезл торнадо
+
+Flying
+= Полёт
+
+Reason
+= Чёрная магия
+
+Green Stars
+= Зелёные звёзды
+
+Stamp
+= Штамп
+
+Special Cup
+= Особый кубок
+
+Health (4 per heart)
+= Здоровье (4 на сердце)
+
+Mario and Luigi
+= Марио и Луиджи
+
+Monster Guts
+= Потроха монстра
+
+Monster Horns
+= Рога монстра
+
+Monster Tails
+= Хвосты монстра
+
+Most flower points
+= Макс. очки цветов
+
+Party Points
+= Очки вечеринки
+
+Trophies and reports
+= Трофеи и отчёты
+
+Sets every material to 999, the most the game holds. Food, trophies and reports stay as they are.
+= Ставит каждому материалу 999, это предел игры. Еда, трофеи и отчёты остаются как есть.
+
+This is an encrypted Overcooked! 2 save. Open it from its own folder (Overcooked2\\<Steam ID>) or enter your Steam ID (17 digits) in Tools › Decrypt with password.
+= Это зашифрованное сохранение Overcooked! 2. Откройте его из его папки (Overcooked2\\<Steam ID>) или введите свой Steam ID (17 цифр) в меню Инструменты › Расшифровать паролем.
+
+bank0.bin inside the save folder
+= bank0.bin в папке сохранения
+
+Game screen: Precursor Orbs
+= Экран игры: Precursor Orbs
+
+Game screen: Precursor Orbs, Skull Gems, Dark Eco and Light Eco
+= Экран игры: Precursor Orbs, Skull Gems, Dark Eco и Light Eco
+
+Game screen: Precursor Orbs, Skull Gems, Dark Eco and the ammo of all four guns
+= Экран игры: Precursor Orbs, Skull Gems, Dark Eco и боеприпасы всех четырёх пушек
+
+Game screen: coins and Power Orbs, also of Donkey Kong Adventure
+= Экран игры: монеты и Power Orbs, в том числе в Donkey Kong Adventure
+
+Game screen: coins and Star Bits
+= Экран игры: монеты и звёздные осколки
+
+Game screen: coins, Frog Coins, flower points, and every party member's level, experience, HP, stats and stat bonuses
+= Экран игры: монеты, лягушачьи монеты, очки цветов, а также уровень, опыт, ОЗ, характеристики и бонусы каждого члена отряда
+
+Game screen: coins, each brother's HP, BP, stats, bonus points and experience, items, pants, badges, accessories and beans
+= Экран игры: монеты, ОЗ, ОБ, характеристики, бонусные очки и опыт каждого из братьев, предметы, штаны, значки, аксессуары и бобы
+
+Game screen: gold, every unit's level, HP, stats, motivation and skill levels, and the convoy with uses left; each stat stops at that character's own limit
+= Экран игры: золото, уровень, ОЗ, характеристики, мотивация и уровни навыков каждого бойца, а также обоз с оставшимися применениями; каждая характеристика ограничена пределом персонажа
+
+Game screen: gold, renown, everyone's level and stat bonuses, and the items you carry
+= Экран игры: золото, известность, уровень и бонусы характеристик каждого и предметы при себе
+
+Game screen: health, keys, matches, Firecrackers, equipment, eggs and bunnies of every save slot, and the figurines
+= Экран игры: здоровье, ключи, спички, петарды, снаряжение, яйца и кролики каждого слота, а также фигурки
+
+Game screen: rupees and health
+= Экран игры: рупии и здоровье
+
+Game screen: rupees, every character's level, food, materials and trophies by name, with Max crafting materials (999 each)
+= Экран игры: рупии, уровень каждого персонажа, еда, материалы и трофеи по названиям, а также максимум материалов (по 999)
+
+Game screen: rupees, heart containers, monster parts, items and their upgrades, and bottles
+= Экран игры: рупии, вместилища сердец, части монстров, предметы и их улучшения, бутылки
+
+Game screen: the Green Stars and stamp of every level, and lives and coins in Wii U saves
+= Экран игры: зелёные звёзды и штамп каждого уровня, а в сохранениях Wii U ещё жизни и монеты
+
+Game screen: the Party Points you spend in the shop
+= Экран игры: очки вечеринки, которые тратятся в магазине
+
+Game screen: the characters and costumes you own, and the Special Cup
+= Экран игры: доступные персонажи и костюмы и Особый кубок
+
+A SMR_Save file from the game's save folder. Coins, Frog Coins, flower points and the party. Close the emulator first.
+= Файл SMR_Save из папки сохранений игры. Монеты, лягушачьи монеты, очки цветов и отряд. Сначала закройте эмулятор.
+
+AnimalWell.sav from AppData\LocalLow\Billy Basso\Animal Well. Every slot in use has its own column. Close the game first.
+= AnimalWell.sav из AppData\LocalLow\Billy Basso\Animal Well. У каждого занятого слота свой столбец. Сначала закройте игру.
+
+CoopSlot_SaveFile_0.save from AppData\LocalLow\Team17\Overcooked2\<Steam ID>. The score, stars and state of every level. The DLC files hold the expansions. Close the game first.
+= CoopSlot_SaveFile_0.save из AppData\LocalLow\Team17\Overcooked2\<Steam ID>. Счёт, звёзды и состояние каждого уровня. В файлах DLC хранятся дополнения. Сначала закройте игру.
+
+GameData.bin from the Wii U or Switch version. Green Stars and stamps of every level. Close the emulator first.
+= GameData.bin из версии для Wii U или Switch. Зелёные звёзды и штампы каждого уровня. Сначала закройте эмулятор.
+
+ML1_001.sav to ML1_003.sav, one for each slot. Coins, the brothers, items, gear and beans. Close the emulator first.
+= От ML1_001.sav до ML1_003.sav, по одному на слот. Монеты, братья, предметы, снаряжение и бобы. Сначала закройте эмулятор.
+
+One save slot (Save_0.bin to Save_2.bin). Rupees, hearts, monster parts, items and bottles. Close the emulator first.
+= Один слот (от Save_0.bin до Save_2.bin). Рупии, сердца, части монстров, предметы и бутылки. Сначала закройте эмулятор.
+
+One save slot (bank0.bin and up) of the save folder. Close the emulator first.
+= Один слот (bank0.bin и далее) из папки сохранения. Сначала закройте эмулятор.
+
+RKB1_Slot.SAVE to RKB3_Slot.SAVE, and the _DK_ files for Donkey Kong Adventure. Coins and Power Orbs. Close the emulator first.
+= От RKB1_Slot.SAVE до RKB3_Slot.SAVE и файлы _DK_ для Donkey Kong Adventure. Монеты и Power Orbs. Сначала закройте эмулятор.
+
+SHK_SaveFile0_Slot0_Slot.SAVE and the other slots. Coins and Star Bits. Close the emulator first.
+= SHK_SaveFile0_Slot0_Slot.SAVE и остальные слоты. Монеты и звёздные осколки. Сначала закройте эмулятор.
+
+UCSAVEFILE.DAT and the numbered files beside it. Gold, renown, everyone's level and stat bonuses, and the items you carry. Close the emulator first.
+= UCSAVEFILE.DAT и пронумерованные файлы рядом. Золото, известность, уровень и бонусы характеристик каждого и предметы при себе. Сначала закройте эмулятор.
+
+account.sav from the game's save data. The characters and costumes you own, and the Special Cup. Close the emulator first.
+= account.sav из данных сохранения игры. Доступные персонажи и костюмы и Особый кубок. Сначала закройте эмулятор.
+
+buffer_save.dat from the game's save folder. The Party Points you spend in the shop. Close the emulator first.
+= buffer_save.dat из папки сохранений игры. Очки вечеринки, которые тратятся в магазине. Сначала закройте эмулятор.
+
+main.bin of one save slot (slot00, file00). Rupees and health. Close the emulator first.
+= main.bin одного слота (slot00, file00). Рупии и здоровье. Сначала закройте эмулятор.
+
+slot00 to slot24. Gold, every unit's level, stats and skill levels, and the convoy. Each stat stops at that character's own limit. Close the emulator first.
+= От slot00 до slot24. Золото, уровень, характеристики и уровни навыков каждого бойца и обоз. Каждая характеристика ограничена пределом персонажа. Сначала закройте эмулятор.
+
+svdt from the game's save folder. Rupees, every character's level, food, materials and trophies. Close the emulator first.
+= svdt из папки сохранений игры. Рупии, уровень каждого персонажа, еда, материалы и трофеи. Сначала закройте эмулятор.

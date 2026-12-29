@@ -70247,3 +70247,204 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 
 {0}: bonuses
 = {0}：加成
+
+Attack bonus
+= 攻擊加成
+
+Defense bonus
+= 防禦加成
+
+HP bonus
+= 生命加成
+
+Magic attack bonus
+= 魔法攻擊加成
+
+Magic defense bonus
+= 魔法防禦加成
+
+Bunnies
+= 兔子
+
+Critical rate
+= 爆擊率
+
+Guard rate
+= 格擋率
+
+Dark Eco
+= Dark Eco
+
+Light Eco
+= Light Eco
+
+Eco
+= Eco
+
+Precursor Orbs
+= Precursor Orbs
+
+Skull Gems
+= Skull Gems
+
+Scatter Gun
+= Scatter Gun
+
+Vulcan Fury
+= Vulcan Fury
+
+Peace Maker
+= Peace Maker
+
+Power Orbs
+= Power Orbs
+
+Fire Rod
+= 火焰魔杖
+
+Ice Rod
+= 冰凍魔杖
+
+Tornado Rod
+= 龍捲風魔杖
+
+Flying
+= 飛行
+
+Reason
+= 理學
+
+Green Stars
+= 綠星
+
+Stamp
+= 印章
+
+Special Cup
+= 特別盃
+
+Health (4 per heart)
+= 生命值（每顆心為4）
+
+Mario and Luigi
+= 瑪利歐和路易吉
+
+Monster Guts
+= 魔物的內臟
+
+Monster Horns
+= 魔物的角
+
+Monster Tails
+= 魔物的尾巴
+
+Most flower points
+= 花朵點數上限
+
+Party Points
+= 派對點數
+
+Trophies and reports
+= 獎盃與報告
+
+Sets every material to 999, the most the game holds. Food, trophies and reports stay as they are.
+= 將所有材料設為遊戲上限999。食物、獎盃和報告保持不變。
+
+This is an encrypted Overcooked! 2 save. Open it from its own folder (Overcooked2\\<Steam ID>) or enter your Steam ID (17 digits) in Tools › Decrypt with password.
+= 這是加密的《Overcooked! 2》存檔。請從它自己的資料夾（Overcooked2\\<Steam ID>）開啟，或在「工具 › 用密碼解密」中輸入你的Steam ID（17位）。
+
+bank0.bin inside the save folder
+= 存檔資料夾中的 bank0.bin
+
+Game screen: Precursor Orbs
+= 遊戲介面：Precursor Orbs
+
+Game screen: Precursor Orbs, Skull Gems, Dark Eco and Light Eco
+= 遊戲介面：Precursor Orbs、Skull Gems、Dark Eco 和 Light Eco
+
+Game screen: Precursor Orbs, Skull Gems, Dark Eco and the ammo of all four guns
+= 遊戲介面：Precursor Orbs、Skull Gems、Dark Eco 和四種槍的彈藥
+
+Game screen: coins and Power Orbs, also of Donkey Kong Adventure
+= 遊戲介面：金幣和 Power Orbs，也包括 Donkey Kong Adventure
+
+Game screen: coins and Star Bits
+= 遊戲介面：金幣和星星碎片
+
+Game screen: coins, Frog Coins, flower points, and every party member's level, experience, HP, stats and stat bonuses
+= 遊戲介面：金幣、青蛙硬幣、花朵點數，以及每名隊員的等級、經驗、生命值、屬性和屬性加成
+
+Game screen: coins, each brother's HP, BP, stats, bonus points and experience, items, pants, badges, accessories and beans
+= 遊戲介面：金幣、每位兄弟的HP、BP、屬性、獎勵點數和經驗、道具、褲子、徽章、飾品和豆子
+
+Game screen: gold, every unit's level, HP, stats, motivation and skill levels, and the convoy with uses left; each stat stops at that character's own limit
+= 遊戲介面：金錢、每個單位的等級、HP、屬性、幹勁和技能等級，以及運輸隊與剩餘使用次數；每項屬性不超過該角色自身的上限
+
+Game screen: gold, renown, everyone's level and stat bonuses, and the items you carry
+= 遊戲介面：金幣、名聲、所有人的等級和屬性加成，以及攜帶的物品
+
+Game screen: health, keys, matches, Firecrackers, equipment, eggs and bunnies of every save slot, and the figurines
+= 遊戲介面：每個存檔欄位的生命值、鑰匙、火柴、鞭炮、裝備、蛋和兔子，以及小雕像
+
+Game screen: rupees and health
+= 遊戲介面：盧比和生命值
+
+Game screen: rupees, every character's level, food, materials and trophies by name, with Max crafting materials (999 each)
+= 遊戲介面：盧比、每個角色的等級、按名稱列出的食物、材料和獎盃，並可將材料加滿（各999）
+
+Game screen: rupees, heart containers, monster parts, items and their upgrades, and bottles
+= 遊戲介面：盧比、心之容器、魔物素材、道具及其強化，以及瓶子
+
+Game screen: the Green Stars and stamp of every level, and lives and coins in Wii U saves
+= 遊戲介面：每個關卡的綠星和印章，Wii U 存檔還有生命數和金幣
+
+Game screen: the Party Points you spend in the shop
+= 遊戲介面：在商店中使用的派對點數
+
+Game screen: the characters and costumes you own, and the Special Cup
+= 遊戲介面：你擁有的角色和服裝，以及特別盃
+
+A SMR_Save file from the game's save folder. Coins, Frog Coins, flower points and the party. Close the emulator first.
+= 遊戲存檔資料夾中的 SMR_Save 檔案。金幣、青蛙硬幣、花朵點數和隊伍。請先關閉模擬器。
+
+AnimalWell.sav from AppData\LocalLow\Billy Basso\Animal Well. Every slot in use has its own column. Close the game first.
+= AppData\LocalLow\Billy Basso\Animal Well 中的 AnimalWell.sav。每個使用中的欄位各占一欄。請先關閉遊戲。
+
+CoopSlot_SaveFile_0.save from AppData\LocalLow\Team17\Overcooked2\<Steam ID>. The score, stars and state of every level. The DLC files hold the expansions. Close the game first.
+= AppData\LocalLow\Team17\Overcooked2\<Steam ID> 中的 CoopSlot_SaveFile_0.save。每個關卡的得分、星星和狀態。DLC 檔案保存的是擴充內容。請先關閉遊戲。
+
+GameData.bin from the Wii U or Switch version. Green Stars and stamps of every level. Close the emulator first.
+= Wii U 版或 Switch 版的 GameData.bin。每個關卡的綠星和印章。請先關閉模擬器。
+
+ML1_001.sav to ML1_003.sav, one for each slot. Coins, the brothers, items, gear and beans. Close the emulator first.
+= ML1_001.sav 到 ML1_003.sav，每個欄位一個。金幣、兄弟二人、道具、裝備和豆子。請先關閉模擬器。
+
+One save slot (Save_0.bin to Save_2.bin). Rupees, hearts, monster parts, items and bottles. Close the emulator first.
+= 一個存檔欄位（Save_0.bin 到 Save_2.bin）。盧比、心、魔物素材、道具和瓶子。請先關閉模擬器。
+
+One save slot (bank0.bin and up) of the save folder. Close the emulator first.
+= 存檔資料夾中的一個欄位（bank0.bin 起）。請先關閉模擬器。
+
+RKB1_Slot.SAVE to RKB3_Slot.SAVE, and the _DK_ files for Donkey Kong Adventure. Coins and Power Orbs. Close the emulator first.
+= RKB1_Slot.SAVE 到 RKB3_Slot.SAVE，Donkey Kong Adventure 用的是 _DK_ 檔案。金幣和 Power Orbs。請先關閉模擬器。
+
+SHK_SaveFile0_Slot0_Slot.SAVE and the other slots. Coins and Star Bits. Close the emulator first.
+= SHK_SaveFile0_Slot0_Slot.SAVE 和其他欄位。金幣和星星碎片。請先關閉模擬器。
+
+UCSAVEFILE.DAT and the numbered files beside it. Gold, renown, everyone's level and stat bonuses, and the items you carry. Close the emulator first.
+= UCSAVEFILE.DAT 及其旁邊帶編號的檔案。金幣、名聲、所有人的等級和屬性加成，以及攜帶的物品。請先關閉模擬器。
+
+account.sav from the game's save data. The characters and costumes you own, and the Special Cup. Close the emulator first.
+= 遊戲存檔資料中的 account.sav。你擁有的角色和服裝，以及特別盃。請先關閉模擬器。
+
+buffer_save.dat from the game's save folder. The Party Points you spend in the shop. Close the emulator first.
+= 遊戲存檔資料夾中的 buffer_save.dat。在商店中使用的派對點數。請先關閉模擬器。
+
+main.bin of one save slot (slot00, file00). Rupees and health. Close the emulator first.
+= 一個存檔欄位的 main.bin（slot00、file00）。盧比和生命值。請先關閉模擬器。
+
+slot00 to slot24. Gold, every unit's level, stats and skill levels, and the convoy. Each stat stops at that character's own limit. Close the emulator first.
+= slot00 到 slot24。金錢、每個單位的等級、屬性和技能等級，以及運輸隊。每項屬性不超過該角色自身的上限。請先關閉模擬器。
+
+svdt from the game's save folder. Rupees, every character's level, food, materials and trophies. Close the emulator first.
+= 遊戲存檔資料夾中的 svdt。盧比、每個角色的等級、食物、材料和獎盃。請先關閉模擬器。

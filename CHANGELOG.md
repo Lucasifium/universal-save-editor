@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- New game: Overcooked! 2 (scores, stars and level states; the save is decrypted with your Steam ID).
+- New game: Animal Well (health, equipment, eggs, bunnies and figurines).
+- New Switch games: Fire Emblem: Three Houses, Hyrule Warriors: Age of Calamity, The Legend of Zelda: Echoes of Wisdom, Super Mario RPG, Super Mario 3D World (Wii U saves too), Super Mario Party, Mario + Rabbids Kingdom Battle and Sparks of Hope, Unicorn Overlord, and Mario Kart World on the Switch 2.
+- New 3DS games: A Link Between Worlds and Mario & Luigi: Superstar Saga + Bowser's Minions.
+- New PlayStation 2 games: Jak and Daxter: The Precursor Legacy, Jak II and Jak 3.
 - New game: Revenge of the Savage Planet (stash, bag and cash). Its saves opened on the screen of Journey to the Savage Planet before.
 - Saves of some games opened on another game's screen: Middle-earth: Shadow of Mordor on Sekiro's, Dragon Ball Z: Budokai Tenkaichi 3 on Budokai Tenkaichi 2's, Call of Duty: Black Ops Cold War on FTL's, and long lists in JSON files on Touhou Luna Nights'. They no longer do.
 - DOOM: saves of versions 1.1 and 1.2 open with their screen.

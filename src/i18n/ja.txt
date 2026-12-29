@@ -70251,3 +70251,204 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 
 {0}: bonuses
 = {0}: ボーナス
+
+Attack bonus
+= 攻撃ボーナス
+
+Defense bonus
+= 防御ボーナス
+
+HP bonus
+= HPボーナス
+
+Magic attack bonus
+= 魔法攻撃ボーナス
+
+Magic defense bonus
+= 魔法防御ボーナス
+
+Bunnies
+= ウサギ
+
+Critical rate
+= 会心率
+
+Guard rate
+= ガード率
+
+Dark Eco
+= Dark Eco
+
+Light Eco
+= Light Eco
+
+Eco
+= Eco
+
+Precursor Orbs
+= Precursor Orbs
+
+Skull Gems
+= Skull Gems
+
+Scatter Gun
+= Scatter Gun
+
+Vulcan Fury
+= Vulcan Fury
+
+Peace Maker
+= Peace Maker
+
+Power Orbs
+= Power Orbs
+
+Fire Rod
+= ファイアロッド
+
+Ice Rod
+= アイスロッド
+
+Tornado Rod
+= トルネードロッド
+
+Flying
+= 飛行
+
+Reason
+= 理学
+
+Green Stars
+= グリーンスター
+
+Stamp
+= スタンプ
+
+Special Cup
+= スペシャルカップ
+
+Health (4 per heart)
+= 体力（ハート1個につき4）
+
+Mario and Luigi
+= マリオとルイージ
+
+Monster Guts
+= 魔物のキモ
+
+Monster Horns
+= 魔物のツノ
+
+Monster Tails
+= 魔物のシッポ
+
+Most flower points
+= 最大フラワーポイント
+
+Party Points
+= パーティポイント
+
+Trophies and reports
+= トロフィーと報告書
+
+Sets every material to 999, the most the game holds. Food, trophies and reports stay as they are.
+= すべての素材をゲームの上限である999にします。食べ物、トロフィー、報告書はそのままです。
+
+This is an encrypted Overcooked! 2 save. Open it from its own folder (Overcooked2\\<Steam ID>) or enter your Steam ID (17 digits) in Tools › Decrypt with password.
+= Overcooked! 2の暗号化されたセーブです。元のフォルダー（Overcooked2\\<Steam ID>）から開くか、「ツール › パスワードで復号」にSteam ID（17桁）を入力してください。
+
+bank0.bin inside the save folder
+= セーブフォルダー内のbank0.bin
+
+Game screen: Precursor Orbs
+= ゲーム画面：Precursor Orbs
+
+Game screen: Precursor Orbs, Skull Gems, Dark Eco and Light Eco
+= ゲーム画面：Precursor Orbs、Skull Gems、Dark Eco、Light Eco
+
+Game screen: Precursor Orbs, Skull Gems, Dark Eco and the ammo of all four guns
+= ゲーム画面：Precursor Orbs、Skull Gems、Dark Eco、4種類の銃の弾薬
+
+Game screen: coins and Power Orbs, also of Donkey Kong Adventure
+= ゲーム画面：コインとPower Orbs（Donkey Kong Adventureの分も）
+
+Game screen: coins and Star Bits
+= ゲーム画面：コインとスターピース
+
+Game screen: coins, Frog Coins, flower points, and every party member's level, experience, HP, stats and stat bonuses
+= ゲーム画面：コイン、カエルコイン、フラワーポイント、仲間全員のレベル、経験値、HP、能力値、能力ボーナス
+
+Game screen: coins, each brother's HP, BP, stats, bonus points and experience, items, pants, badges, accessories and beans
+= ゲーム画面：コイン、兄弟それぞれのHP、BP、能力値、ボーナスポイント、経験値、アイテム、ズボン、バッジ、アクセサリー、豆
+
+Game screen: gold, every unit's level, HP, stats, motivation and skill levels, and the convoy with uses left; each stat stops at that character's own limit
+= ゲーム画面：所持金、各ユニットのレベル、HP、能力値、やる気、技能レベル、輸送隊の品と残り使用回数。能力値はそれぞれのキャラクターの上限まで
+
+Game screen: gold, renown, everyone's level and stat bonuses, and the items you carry
+= ゲーム画面：所持金、名声、全員のレベルと能力ボーナス、持っているアイテム
+
+Game screen: health, keys, matches, Firecrackers, equipment, eggs and bunnies of every save slot, and the figurines
+= ゲーム画面：各スロットの体力、鍵、マッチ、爆竹、装備、卵、ウサギ、それにフィギュア
+
+Game screen: rupees and health
+= ゲーム画面：ルピーと体力
+
+Game screen: rupees, every character's level, food, materials and trophies by name, with Max crafting materials (999 each)
+= ゲーム画面：ルピー、各キャラクターのレベル、食べ物、素材、トロフィーの名前つき一覧、素材を最大にするボタン（各999）
+
+Game screen: rupees, heart containers, monster parts, items and their upgrades, and bottles
+= ゲーム画面：ルピー、ハートの器、魔物の素材、アイテムとその強化、ビン
+
+Game screen: the Green Stars and stamp of every level, and lives and coins in Wii U saves
+= ゲーム画面：各コースのグリーンスターとスタンプ、Wii Uのセーブでは残り人数とコインも
+
+Game screen: the Party Points you spend in the shop
+= ゲーム画面：お店で使うパーティポイント
+
+Game screen: the characters and costumes you own, and the Special Cup
+= ゲーム画面：持っているキャラクターとコスチューム、スペシャルカップ
+
+A SMR_Save file from the game's save folder. Coins, Frog Coins, flower points and the party. Close the emulator first.
+= ゲームのセーブフォルダーにあるSMR_Saveファイルです。コイン、カエルコイン、フラワーポイント、仲間を編集できます。先にエミュレーターを閉じてください。
+
+AnimalWell.sav from AppData\LocalLow\Billy Basso\Animal Well. Every slot in use has its own column. Close the game first.
+= AppData\LocalLow\Billy Basso\Animal WellにあるAnimalWell.savです。使用中のスロットごとに列があります。先にゲームを閉じてください。
+
+CoopSlot_SaveFile_0.save from AppData\LocalLow\Team17\Overcooked2\<Steam ID>. The score, stars and state of every level. The DLC files hold the expansions. Close the game first.
+= AppData\LocalLow\Team17\Overcooked2\<Steam ID>にあるCoopSlot_SaveFile_0.saveです。各レベルのスコア、星、状態を編集できます。DLCのファイルには拡張コンテンツが入っています。先にゲームを閉じてください。
+
+GameData.bin from the Wii U or Switch version. Green Stars and stamps of every level. Close the emulator first.
+= Wii U版またはSwitch版のGameData.binです。各コースのグリーンスターとスタンプを編集できます。先にエミュレーターを閉じてください。
+
+ML1_001.sav to ML1_003.sav, one for each slot. Coins, the brothers, items, gear and beans. Close the emulator first.
+= ML1_001.savからML1_003.savまで、スロットごとに1つです。コイン、兄弟、アイテム、装備、豆を編集できます。先にエミュレーターを閉じてください。
+
+One save slot (Save_0.bin to Save_2.bin). Rupees, hearts, monster parts, items and bottles. Close the emulator first.
+= セーブスロット1つ分です（Save_0.binからSave_2.bin）。ルピー、ハート、魔物の素材、アイテム、ビンを編集できます。先にエミュレーターを閉じてください。
+
+One save slot (bank0.bin and up) of the save folder. Close the emulator first.
+= セーブフォルダー内のスロット1つ分です（bank0.bin以降）。先にエミュレーターを閉じてください。
+
+RKB1_Slot.SAVE to RKB3_Slot.SAVE, and the _DK_ files for Donkey Kong Adventure. Coins and Power Orbs. Close the emulator first.
+= RKB1_Slot.SAVEからRKB3_Slot.SAVE、Donkey Kong Adventureは_DK_のファイルです。コインとPower Orbsを編集できます。先にエミュレーターを閉じてください。
+
+SHK_SaveFile0_Slot0_Slot.SAVE and the other slots. Coins and Star Bits. Close the emulator first.
+= SHK_SaveFile0_Slot0_Slot.SAVEとほかのスロットです。コインとスターピースを編集できます。先にエミュレーターを閉じてください。
+
+UCSAVEFILE.DAT and the numbered files beside it. Gold, renown, everyone's level and stat bonuses, and the items you carry. Close the emulator first.
+= UCSAVEFILE.DATと、同じ場所にある番号つきのファイルです。所持金、名声、全員のレベルと能力ボーナス、持っているアイテムを編集できます。先にエミュレーターを閉じてください。
+
+account.sav from the game's save data. The characters and costumes you own, and the Special Cup. Close the emulator first.
+= ゲームのセーブデータにあるaccount.savです。持っているキャラクターとコスチューム、スペシャルカップを編集できます。先にエミュレーターを閉じてください。
+
+buffer_save.dat from the game's save folder. The Party Points you spend in the shop. Close the emulator first.
+= ゲームのセーブフォルダーにあるbuffer_save.datです。お店で使うパーティポイントを編集できます。先にエミュレーターを閉じてください。
+
+main.bin of one save slot (slot00, file00). Rupees and health. Close the emulator first.
+= セーブスロット1つ分のmain.binです（slot00、file00）。ルピーと体力を編集できます。先にエミュレーターを閉じてください。
+
+slot00 to slot24. Gold, every unit's level, stats and skill levels, and the convoy. Each stat stops at that character's own limit. Close the emulator first.
+= slot00からslot24です。所持金、各ユニットのレベル、能力値、技能レベル、輸送隊を編集できます。能力値はそれぞれのキャラクターの上限までです。先にエミュレーターを閉じてください。
+
+svdt from the game's save folder. Rupees, every character's level, food, materials and trophies. Close the emulator first.
+= ゲームのセーブフォルダーにあるsvdtです。ルピー、各キャラクターのレベル、食べ物、素材、トロフィーを編集できます。先にエミュレーターを閉じてください。

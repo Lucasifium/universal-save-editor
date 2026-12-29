@@ -1763,6 +1763,23 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Sonic 3 & Knuckles (Genesis, emulator saves)", "action"),
     ("Shining Force III (Saturn, emulator saves)", "strategy"),
     ("Shining the Holy Ark (Saturn, emulator saves)", "rpg"),
+    ("Hyrule Warriors: Age of Calamity (Switch)", "action"),
+    ("The Legend of Zelda: Echoes of Wisdom (Switch)", "action"),
+    ("The Legend of Zelda: A Link Between Worlds (3DS, decrypted saves)", "action"),
+    ("Mario & Luigi: Superstar Saga + Bowser's Minions (3DS, decrypted saves)", "rpg"),
+    ("Super Mario 3D World (Wii U, Switch)", "action"),
+    ("Super Mario Party (Switch)", "sports"),
+    ("Super Mario RPG (Switch)", "rpg"),
+    ("Mario + Rabbids Kingdom Battle (Switch)", "strategy"),
+    ("Mario + Rabbids Sparks of Hope (Switch)", "strategy"),
+    ("Mario Kart World (Switch 2)", "racing"),
+    ("Fire Emblem: Three Houses (Switch)", "strategy"),
+    ("Unicorn Overlord (Switch)", "strategy"),
+    ("Jak and Daxter: The Precursor Legacy (PlayStation 2)", "action"),
+    ("Jak II (PlayStation 2)", "action"),
+    ("Jak 3 (PlayStation 2)", "action"),
+    ("Animal Well", "action"),
+    ("Overcooked! 2", "action"),
 ];
 
 #[cfg(test)]
