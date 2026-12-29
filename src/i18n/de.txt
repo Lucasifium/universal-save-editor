@@ -81506,6 +81506,163 @@ Play count
 Triforce piece
 = Triforce-Fragment
 
+# src/fmt/pc/the_surge.rs
+
+autosave0.sav and its neighbours from Steam\\userdata\\<account>\\378540\\remote. Your tech scrap, and the upgrade materials you hold. Close the game first.
+= autosave0.sav und die Dateien daneben aus Steam\userdata\<account>\378540\remote. Dein Tech-Schrott und deine Verbesserungsmaterialien. Schließe zuerst das Spiel.
+
+autosave0.sav and its neighbours from Steam\\userdata\\<account>\\644830\\remote. Your tech scrap. Close the game first.
+= autosave0.sav und die Dateien daneben aus Steam\userdata\<account>\644830\remote. Dein Tech-Schrott. Schließe zuerst das Spiel.
+
+Core level
+= Kernstufe
+
+Tech scrap carried
+= Tech-Schrott bei dir
+
+Tech scrap banked
+= Tech-Schrott auf der Bank
+
+Tier 1
+= Stufe 1
+
+Tier 2
+= Stufe 2
+
+Tier 3
+= Stufe 3
+
+Tier 4
+= Stufe 4
+
+Tier 5
+= Stufe 5
+
+Tier 6
+= Stufe 6
+
+Tier 7
+= Stufe 7
+
+Tier 8
+= Stufe 8
+
+Tier 9
+= Stufe 9
+
+Tier 10
+= Stufe 10
+
+Game screen: tech scrap. Core level and upgrade materials are shown
+= Spielansicht: Tech-Schrott. Kernstufe und Verbesserungsmaterialien werden angezeigt
+
+Game screen: tech scrap. Core level is shown
+= Spielansicht: Tech-Schrott. Die Kernstufe wird angezeigt
+
+# src/fmt/pc/pvz_replanted.rs
+
+0.pb.dat from %LOCALAPPDATA%\\PopCap Games\\PvZ Replanted\\<Steam id>. Money, the Adventure level, game modes and Crazy Dave's shop. Close the game first.
+= 0.pb.dat aus %LOCALAPPDATA%\PopCap Games\PvZ Replanted\<Steam id>. Geld, das Abenteuer-Level, Spielmodi und der Laden von Crazy Dave. Schließe zuerst das Spiel.
+
+Zen Garden plants
+= Pflanzen im Zen-Garten
+
+Mini-games unlocked
+= Minispiele freigeschaltet
+
+Puzzle mode unlocked
+= Puzzlemodus freigeschaltet
+
+Survival mode unlocked
+= Überlebensmodus freigeschaltet
+
+Crazy Dave's shop
+= Laden von Crazy Dave
+
+Game screen: money, Adventure level and completions, game modes and Crazy Dave's shop
+= Spielansicht: Geld, Abenteuer-Level und Abschlüsse, Spielmodi und der Laden von Crazy Dave
+
+# src/fmt/pc/darkness2.rs
+
+CONTINUE.SAV from %APPDATA%\\DarknessII\\<Steam id>. The essence you can spend at a talent shrine. Close the game first.
+= CONTINUE.SAV aus %APPDATA%\DarknessII\<Steam id>. Die Essenz, die du an einem Talentschrein ausgeben kannst. Schließe zuerst das Spiel.
+
+Jackie
+= Jackie
+
+Essence to spend
+= Verfügbare Essenz
+
+Talents bought
+= Gekaufte Talente
+
+Darkness guns
+= Darkness-Waffen
+
+Game screen: essence to spend. Talents and ammo are shown
+= Spielansicht: verfügbare Essenz. Talente und Munition werden angezeigt
+
+# src/fmt/pc/blood_knights.rs
+
+autosave0.sav and its neighbours from Documents\\BloodKnights\\save. Your gold. Close the game first.
+= autosave0.sav und die Dateien daneben aus Documents\BloodKnights\save. Dein Gold. Schließe zuerst das Spiel.
+
+# src/fmt/onimusha2.rs
+
+data001Slot.bin in Steam\\userdata\\<account>\\3046600\\remote\\win64_save, which holds all save slots. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Money, souls and the counts of items, ammunition and gifts in every used slot. Close the game and turn Steam Cloud off for it first.
+= data001Slot.bin in Steam\userdata\<account>\3046600\remote\win64_save; darin stehen alle Speicherplätze. Der eigene Schlüssel des Spielstands öffnet ihn, und seine Prüfsumme wird beim Speichern neu berechnet; er bleibt an das Konto gebunden, das ihn erstellt hat. Geld, Seelen und die Anzahl der Gegenstände, Munition und Geschenke in jedem benutzten Speicherplatz. Zuerst das Spiel schließen und Steam Cloud dafür ausschalten.
+
+Slot 17
+= Slot 17
+
+Slot 18
+= Slot 18
+
+Slot 19
+= Slot 19
+
+Slot 20
+= Slot 20
+
+Slot 9: items
+= Speicherplatz 9: Gegenstände
+
+Slot 10: items
+= Speicherplatz 10: Gegenstände
+
+Slot 11: items
+= Speicherplatz 11: Gegenstände
+
+Slot 12: items
+= Speicherplatz 12: Gegenstände
+
+Slot 13: items
+= Speicherplatz 13: Gegenstände
+
+Slot 14: items
+= Speicherplatz 14: Gegenstände
+
+Slot 15: items
+= Speicherplatz 15: Gegenstände
+
+Slot 16: items
+= Speicherplatz 16: Gegenstände
+
+Slot 17: items
+= Speicherplatz 17: Gegenstände
+
+Slot 18: items
+= Speicherplatz 18: Gegenstände
+
+Slot 19: items
+= Speicherplatz 19: Gegenstände
+
+Slot 20: items
+= Speicherplatz 20: Gegenstände
+
+Game screen: money, souls, items, ammunition and gifts in every slot
+= Spielansicht: Geld, Seelen, Gegenstände, Munition und Geschenke in jedem Speicherplatz
+
 .300 rifle rounds
 = .300-Gewehrpatronen
 

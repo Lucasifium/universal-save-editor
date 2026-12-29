@@ -1,10 +1,11 @@
 //! Capcom RE Engine "Autostrong" saves (`DSSS` files with encryption type 3): Resident Evil 2
-//! and 3 (2019, 2020), Resident Evil 7, Resident Evil Village and Devil May Cry 5 on Steam.
+//! and 3 (2019, 2020), Resident Evil 7, Resident Evil Village, Devil May Cry 5 and the
+//! Onimusha 2 remaster on Steam.
 //!
 //! Layout and keys as documented by kvasszn's ree-save-editor (GPL-3.0,
 //! github.com/kvasszn/ree-save-editor) and mi5hmash's AutostrongSharp (MIT,
-//! github.com/mi5hmash/AutostrongSharp, whose Devil May Cry 5 profile supplies that game's
-//! expanded key, `autostrong_dmc5.bin`).
+//! github.com/mi5hmash/AutostrongSharp, whose Devil May Cry 5 and Onimusha 2 profiles supply
+//! those games' expanded keys, `autostrong_dmc5.bin` and `autostrong_onimusha2.bin`).
 //!
 //! A file is a 16-byte header ("DSSS", 2, 3, 3), "DSSSDSSS" and the owner's Steam account
 //! number (each 8 bytes, Blowfish in little-endian word order, one block on its own), the
@@ -38,6 +39,7 @@ pub static GAMES: &[Game] = &[
     Game { title: "Resident Evil 7", key: Key::Text(b"hHGb4nS653aRT29jy") },
     Game { title: "Resident Evil Village", key: Key::Text(b"j1lL1AOR31sd4HKJS90fs") },
     Game { title: "Devil May Cry 5", key: Key::Expanded(include_bytes!("autostrong_dmc5.bin")) },
+    Game { title: "Onimusha 2: Samurai's Destiny", key: Key::Expanded(include_bytes!("autostrong_onimusha2.bin")) },
 ];
 
 const HEADER: usize = 0x10;
@@ -184,12 +186,13 @@ mod tests {
     }
 
     /// "DSSSDSSS" as each game stores it at 0x10 (the same in every save of that game).
-    const MARKS: [[u8; 8]; 5] = [
+    const MARKS: [[u8; 8]; 6] = [
         [0x3e, 0x13, 0x6c, 0x28, 0xd9, 0x00, 0x87, 0x8b],
         [0x46, 0x03, 0x3f, 0xfd, 0xa7, 0x62, 0x97, 0xb4],
         [0x68, 0x59, 0xbc, 0xd6, 0x73, 0xdd, 0x94, 0x74],
         [0xbc, 0xce, 0x04, 0x9e, 0xfd, 0x2a, 0xd4, 0x9f],
         [0xfd, 0x78, 0x53, 0x2d, 0x75, 0x56, 0xff, 0xa0],
+        [0x0c, 0xb6, 0xa7, 0xc9, 0x89, 0x12, 0x30, 0x1f],
     ];
 
     #[test]
@@ -477,6 +480,9 @@ mod tests {
         assert_eq!(encrypt(&p, g).unwrap(), d);
         let doc = super::super::ree::parse_at(&p, DATA).unwrap();
         println!("{} {} values", GAMES[g].title, doc.editable.len());
+        if let Ok(o) = std::env::var("X13_DUMP") {
+            std::fs::write(o, serde_json::to_string(&doc.view).unwrap()).unwrap();
+        }
     }
 
     /// Research aid: opens AUTOSTRONG_SAVE the way the app does, names its screen, prints the
