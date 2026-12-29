@@ -77112,6 +77112,15 @@ data0001.bin and up
 data0000.bin and up
 = data0000.bin i kolejne
 
+Close the emulator first. Health is in eighths of a heart, so 24 is three hearts. Only the first file is shown. The save is kept twice in the file; both copies and the file's check are written.
+= Najpierw zamknij emulator. Zdrowie liczy się w ósmych częściach serca, więc 24 to trzy serca. Pokazywany jest tylko pierwszy plik. Zapis jest w pliku dwa razy; zapisywane są obie kopie i suma kontrolna pliku.
+
+An emulator's 8 KiB .sav save. The first file: hearts, magic, rupees, bombs and arrows, the sword, shield, tunic and the items.
+= Zapis .sav emulatora o rozmiarze 8 KiB. Pierwszy plik: serca, magia, rupie, bomby i strzały, miecz, tarcza, tunika i przedmioty.
+
+Game screen: hearts, magic, rupees, bombs, arrows and items of the first file
+= Ekran gry: serca, magia, rupie, bomby, strzały i przedmioty z pierwszego pliku
+
 Ankhs
 = Ankhy
 

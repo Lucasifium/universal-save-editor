@@ -1304,6 +1304,57 @@ pub const ORACLE_SEASONS: Spec = Spec {
     tables: &[],
 };
 
+// ------------------------------------------------------------------ A Link to the Past & Four Swords (Game Boy Advance)
+
+pub const LTTP_GBA: Spec = Spec {
+    name: "The Legend of Zelda: A Link to the Past & Four Swords",
+    tab: "Link",
+    accent: (60, 150, 70),
+    kind: Some(crate::fmt::lttp_gba::KIND),
+    markers: &["/Slot 1/Rupees"],
+    subtitle: tx("An emulator's 8 KiB .sav save. The first file: hearts, magic, rupees, bombs and arrows, the sword, shield, tunic and the items."),
+    tiles: &[(tx("Rupees"), "/Slot 1/Rupees")],
+    sections: &[
+    Section { title: tx("Slot 1"), rows: &[
+        (tx("Max health (8 per heart)"), "/Slot 1/Max health (8 per heart)"),
+        (tx("Health (8 per heart)"), "/Slot 1/Health (8 per heart)"),
+        (tx("Magic"), "/Slot 1/Magic"),
+        (tx("Rupees"), "/Slot 1/Rupees"),
+        (tx("Bombs"), "/Slot 1/Bombs"),
+        (tx("Arrows"), "/Slot 1/Arrows"),
+    ] },
+    Section { title: tx("Slot 1: items"), rows: &[
+        (tx("Sword"), "/Slot 1/Items/Sword"),
+        (tx("Shield"), "/Slot 1/Items/Shield"),
+        (tx("Tunic"), "/Slot 1/Items/Tunic"),
+        (tx("Bow"), "/Slot 1/Items/Bow"),
+        (tx("Boomerang"), "/Slot 1/Items/Boomerang"),
+        (tx("Mushroom / magic powder"), "/Slot 1/Items/Mushroom / magic powder"),
+        (tx("Gloves"), "/Slot 1/Items/Gloves"),
+        (tx("Magic mirror"), "/Slot 1/Items/Magic mirror"),
+        (tx("Hookshot"), "/Slot 1/Items/Hookshot"),
+        (tx("Fire rod"), "/Slot 1/Items/Fire rod"),
+        (tx("Ice rod"), "/Slot 1/Items/Ice rod"),
+        (tx("Bombos medallion"), "/Slot 1/Items/Bombos medallion"),
+        (tx("Ether medallion"), "/Slot 1/Items/Ether medallion"),
+        (tx("Quake medallion"), "/Slot 1/Items/Quake medallion"),
+        (tx("Lamp"), "/Slot 1/Items/Lamp"),
+        (tx("Magic hammer"), "/Slot 1/Items/Magic hammer"),
+        (tx("Bug-catching net"), "/Slot 1/Items/Bug-catching net"),
+        (tx("Book of Mudora"), "/Slot 1/Items/Book of Mudora"),
+        (tx("Cane of Somaria"), "/Slot 1/Items/Cane of Somaria"),
+        (tx("Cane of Byrna"), "/Slot 1/Items/Cane of Byrna"),
+        (tx("Magic cape"), "/Slot 1/Items/Magic cape"),
+        (tx("Pegasus boots"), "/Slot 1/Items/Pegasus boots"),
+        (tx("Zora's flippers"), "/Slot 1/Items/Zora's flippers"),
+        (tx("Moon pearl"), "/Slot 1/Items/Moon pearl"),
+        (tx("Half magic use"), "/Slot 1/Items/Half magic use"),
+    ] },
+    ],
+    lists: &[],
+    tables: &[],
+};
+
 // ------------------------------------------------------------------ Zelda: The Minish Cap (Game Boy Advance)
 
 pub const MINISH_CAP: Spec = Spec {

@@ -77078,6 +77078,15 @@ data0001.bin and up
 data0000.bin and up
 = data0000.bin 및 그 이후
 
+Close the emulator first. Health is in eighths of a heart, so 24 is three hearts. Only the first file is shown. The save is kept twice in the file; both copies and the file's check are written.
+= 먼저 에뮬레이터를 닫으세요. 체력은 하트 1/8 단위라서 24는 하트 3개입니다. 첫 번째 파일만 표시됩니다. 세이브는 파일 안에 두 번 들어 있으며, 두 사본과 파일의 체크섬이 모두 기록됩니다.
+
+An emulator's 8 KiB .sav save. The first file: hearts, magic, rupees, bombs and arrows, the sword, shield, tunic and the items.
+= 에뮬레이터의 8 KiB .sav 세이브. 첫 번째 파일: 하트, 마력, 루피, 폭탄과 화살, 검, 방패, 옷, 아이템.
+
+Game screen: hearts, magic, rupees, bombs, arrows and items of the first file
+= 게임 화면: 첫 번째 파일의 하트, 마력, 루피, 폭탄, 화살, 아이템
+
 Ankhs
 = 앙크
 

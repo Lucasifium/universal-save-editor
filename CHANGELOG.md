@@ -17,6 +17,7 @@
 - New console game: Kantai Collection Kai (supplies).
 - New console game: Kingdom Hearts HD 1.5+2.5 ReMIX on the PS4 (Kingdom Hearts and Kingdom Hearts II).
 - New console game: Hotline Miami 2: Wrong Number on the PS Vita (scenes and high scores).
+- New game: The Legend of Zelda: A Link to the Past & Four Swords for Game Boy Advance (hearts, magic, rupees, bombs, arrows and items).
 - New game: Tales from the Borderlands (Fiona's money and items, and what happened in each episode).
 - New game: The Wolf Among Us (what happened in each episode).
 - New game: Batman: The Telltale Series (what happened in each episode).
