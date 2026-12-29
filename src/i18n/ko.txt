@@ -82652,6 +82652,50 @@ save_<date>.save from TYPHOON\\USERS\\<name>\\SAVES in the game's folder. The am
 
 Demon {0}
 = 악마 {0}
+Game screen: the ghosts you have met and the key items you hold
+= 게임 화면: 만난 유령과 가진 핵심 아이템
+
+save_slot_NN.do from the Cloud folder inside the game's folder. The ghosts you have met and the key items you hold. Close the game first.
+= 게임 폴더 안 Cloud 폴더의 save_slot_NN.do입니다. 만난 유령과 가진 핵심 아이템. 먼저 게임을 종료하십시오.
+
+Pocong
+= Pocong
+
+Karasukan
+= Karasukan
+
+Dark Shade
+= Dark Shade
+
+Gore Surgeon
+= Gore Surgeon
+
+Kuntilanak
+= Kuntilanak
+
+Macan
+= Macan
+
+Tuyul
+= Tuyul
+
+Dark Linda
+= Dark Linda
+
+Buto Ijo
+= Buto Ijo
+
+Palasik
+= Palasik
+
+Pocong Pacul
+= Pocong Pacul
+
+Genderuwo
+= Genderuwo
+
+Blorong
+= Blorong
 
 Clarity
 = 명료

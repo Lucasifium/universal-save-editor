@@ -913,6 +913,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Drakensang: River of Time", "rpg"),
     ("Drakensang: The Dark Eye", "rpg"),
     ("DreamWorks Dragons Dawn of New Riders", "action"),
+    ("DreadOut 2", "action"),
     ("DREDGE", "survival"),
     ("Drug Dealer Simulator", "simulation"),
     ("Duke of Alpha Centauri", "action"),

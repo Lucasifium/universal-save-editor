@@ -82683,6 +82683,50 @@ save_<date>.save from TYPHOON\\USERS\\<name>\\SAVES in the game's folder. The am
 
 Demon {0}
 = İblis {0}
+Game screen: the ghosts you have met and the key items you hold
+= Oyun ekranı: karşılaştığınız hayaletler ve elinizdeki anahtar eşyalar
+
+save_slot_NN.do from the Cloud folder inside the game's folder. The ghosts you have met and the key items you hold. Close the game first.
+= Oyun klasöründeki Cloud klasöründen save_slot_NN.do. Karşılaştığınız hayaletler ve elinizdeki anahtar eşyalar. Önce oyunu kapatın.
+
+Pocong
+= Pocong
+
+Karasukan
+= Karasukan
+
+Dark Shade
+= Dark Shade
+
+Gore Surgeon
+= Gore Surgeon
+
+Kuntilanak
+= Kuntilanak
+
+Macan
+= Macan
+
+Tuyul
+= Tuyul
+
+Dark Linda
+= Dark Linda
+
+Buto Ijo
+= Buto Ijo
+
+Palasik
+= Palasik
+
+Pocong Pacul
+= Pocong Pacul
+
+Genderuwo
+= Genderuwo
+
+Blorong
+= Blorong
 
 Clarity
 = Berraklık
