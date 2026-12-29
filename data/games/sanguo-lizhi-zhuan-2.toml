@@ -1,0 +1,26 @@
+name = "Sanguo Lizhi Zhuan 2"
+tab = "Party"
+accent = [170, 80, 60]
+kind = "Sanguo Lizhi Zhuan 2 save"
+markers = ["/Story/Money"]
+subtitle = '''tks<slot>.sav. Money, and the party's HP and MP. Close the game first.'''
+tiles = [
+    ["Money", "/Story/Money"],
+]
+
+[[sections]]
+title = "Story"
+rows = [
+    ["Money", "/Story/Money"],
+]
+
+[[tables]]
+title = "Party"
+path = "/Party"
+cols = [
+    ["Level", "/Level"],
+    ["HP", "/HP"],
+    ["Max HP", "/Max HP"],
+    ["MP", "/MP"],
+    ["Max MP", "/Max MP"],
+]

@@ -48,6 +48,22 @@
 - Pillars of Eternity II: Deadfire: saves from early patches open.
 - FTL: Faster Than Light: runs saved by the older format open.
 - Borderlands Game of the Year Enhanced: saves open, from PC and PlayStation 4. Borderlands 2: saves from PlayStation Vita open.
+- New game: Desperados III (ammunition each hero carries).
+- New game: Valor Mortis (experience points, consumables and upgrade materials).
+- New game: Titanfall 2 (unlocked campaign missions and difficulty).
+- New game: Blasphemous 2 (Tears of Atonement and Marks of Martyrdom).
+- New game: The Callisto Protocol (credits and ammunition).
+- New game: The Riftbreaker (building materials and ammunition).
+- New game: Soulmask (technology points and unspent attribute points).
+- New game: Pathologic 2 (body condition, reputation, money and carried items).
+- New game: Tropico 6 (treasury, Swiss bank account, raid and research points).
+- New game: Nioh: Complete Edition (gold, amrita, item counts and gear levels).
+- New game: Absolum (Crystals, Primordial Seeds, Imbued Fruits and Radiance level).
+- New game: CONTROL Resonant (Source, upgrade points and materials).
+- New game: Test Drive Unlimited 2 (money, casino coupons, level points and car upgrades).
+- New game: Tactics Ogre: Reborn (Goth, union level, unit levels and loyalty, faction regard and item counts).
+- New game: Everwind (character level, item counts and gear levels).
+- New game: Need for Speed: Carbon (career cash).
 - Abiotic Factor: a new screen for money, hunger, thirst and the other needs, health, the experience of each skill and item stacks.
 - House Flipper 2: a new screen for money and statistics.
 - It Takes Two: a new screen for the best scores and wins of the minigames.
@@ -67,6 +83,7 @@
 - CloverPit: a new screen for clover tickets, spins, interest rate and run counts.
 - Kingdom Rush 6: Genesis TD: a new screen for gems, difficulty, items, the stars on each level and each hero's experience.
 - Risk of Rain Returns: a new screen for totals and records across your runs.
+- New games: Death's Gambit, GRIS, Hunting Unlimited 2011, Jaws Unleashed, Mad Riders, Magicka, Mega Man X8, Ninja Gaiden 4, One Piece: Unlimited World Red, River City Ransom: Underground, Sanguo Lizhi Zhuan 2, Sudden Strike 4, The Admin, The Walking Dead: Survival Instinct, The Wild Eight, Thea: The Awakening, Virtual City, Warhammer 40,000: Deathwatch and Xin Shenqi Chuanshuo 3.
 - New game: Revenge of the Savage Planet (stash, bag and cash). Its saves opened on the screen of Journey to the Savage Planet before.
 - New game: Metal Gear Solid V: Ground Zeroes (best scores and times of the missions).
 - Remnant 2 has its own screens: traits, materials, consumables and gear levels of every character, and what your campaign and adventure rolled.

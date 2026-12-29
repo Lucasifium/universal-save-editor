@@ -70100,6 +70100,186 @@ Hardest finished in co-op
 Game screen: which chapters are unlocked in chapter select, with the hardest difficulty finished in each
 = 游戏画面：章节选择中已解锁的章节，以及每章通关的最高难度
 
+Game screen: the cash of your career
+= 游戏界面：生涯模式的现金
+
+<profile> from Documents\\NFS Carbon\\<profile>. The cash of your career. Close the game first.
+= 来自 Documents\NFS Carbon\<profile> 的 <profile>。生涯模式的现金。请先关闭游戏。
+
+Game screen: the character's level, the number of items in every bag slot, and the level of tools, weapons and armour
+= 游戏界面：角色等级、背包每一格的物品数量，以及工具、武器和护甲的等级
+
+Player_Local.sav from %LOCALAPPDATA%\\Everwind\\Saved\\SaveGames\\<slot>. The character's level, the number of items in every bag slot, and the level of tools, weapons and armour. Close the game first.
+= 来自 %LOCALAPPDATA%\Everwind\Saved\SaveGames\<slot> 的 Player_Local.sav。角色等级、背包每一格的物品数量，以及工具、武器和护甲的等级。请先关闭游戏。
+
+Game screen: Goth, the union level, Chariot Tarot turns, the regard of every faction, the level and loyalty of each unit, and the count of consumables, magic, marks, materials, charms and equipment
+= 游戏界面：戈特、联盟等级、战车塔罗的回合数、各势力的好感、每个单位的等级和忠诚度，以及消耗品、魔法、印记、素材、护符和装备的数量
+
+GAME-<number>.SAV from Documents\\My Games\\Tactics Ogre Reborn\\Steam\\<number>. Goth, the union level, Chariot Tarot turns, the regard of every faction, the level and loyalty of each unit, and the count of consumables, magic, marks, materials, charms and equipment. Close the game first.
+= 来自 Documents\My Games\Tactics Ogre Reborn\Steam\<number> 的 GAME-<number>.SAV。戈特、联盟等级、战车塔罗的回合数、各势力的好感、每个单位的等级和忠诚度，以及消耗品、魔法、印记、素材、护符和装备的数量。请先关闭游戏。
+
+Game screen: money, casino coupons, the competition, collection, social and discovery points, and the upgrades of every car
+= 游戏界面：金钱、赌场代币券、竞赛、收藏、社交和探索点数，以及每辆车的升级
+
+DATA from Documents\\Eden Games\\Test Drive Unlimited 2\\savegame\\<profile>\\PLAYERSAVE. Money, casino coupons, the competition, collection, social and discovery points, and the upgrades of every car. Close the game first.
+= 来自 Documents\Eden Games\Test Drive Unlimited 2\savegame\<profile>\PLAYERSAVE 的 DATA。金钱、赌场代币券、竞赛、收藏、社交和探索点数，以及每辆车的升级。请先关闭游戏。
+
+Game screen: Source, upgrade and talent points, crafting materials, rare materials and charm parts
+= 游戏界面：源质、升级点和天赋点、制作材料、稀有材料和护符部件
+
+slot-<n>_<name>-persi-global from Steam\\userdata\\<account>\\3669870\\remote. Source, upgrade and talent points, crafting materials, rare materials and charm parts. Close the game first.
+= 来自 Steam\userdata\<account>\3669870\remote 的 slot-<n>_<name>-persi-global。源质、升级点和天赋点、制作材料、稀有材料和护符部件。请先关闭游戏。
+
+Game screen: the Crystals, Primordial Seeds, Imbued Fruits and Radiance level of each slot
+= 游戏界面：每个存档位的水晶、原初之种、灌注之果和光辉等级
+
+Save.bin from %LOCALAPPDATA%\\Absolum_SaveGame_Steam\\<account>. The Crystals, Primordial Seeds, Imbued Fruits and Radiance level of each slot. Close the game first.
+= 来自 %LOCALAPPDATA%\Absolum_SaveGame_Steam\<account> 的 Save.bin。每个存档位的水晶、原初之种、灌注之果和光辉等级。请先关闭游戏。
+
+Game screen: gold, amrita, the number of consumables, ammunition and smithing materials you carry or keep in the storehouse, and the level of your gear
+= 游戏界面：金钱、精华、随身或仓库中消耗品、弹药和锻造材料的数量，以及装备的等级
+
+SAVEDATA.BIN from Documents\\KoeiTecmo\\NIOH\\Savedata\\<id>\\SAVEDATA00. Gold, amrita, the number of consumables, ammunition and smithing materials you carry or keep in the storehouse, and the level of your gear. Close the game first.
+= 来自 Documents\KoeiTecmo\NIOH\Savedata\<id>\SAVEDATA00 的 SAVEDATA.BIN。金钱、精华、随身或仓库中消耗品、弹药和锻造材料的数量，以及装备的等级。请先关闭游戏。
+
+Goth
+= 戈特
+
+Union level
+= 联盟等级
+
+Chariot Tarot turns
+= 战车塔罗回合数
+
+Magic and finishers
+= 魔法与必杀技
+
+Marks
+= 印记
+
+Casino coupons
+= 赌场代币券
+
+Model number
+= 车型编号
+
+Braking
+= 制动
+
+Charm parts
+= 护符部件
+
+Source
+= 源质
+
+World level
+= 世界等级
+
+Primordial Seeds
+= 原初之种
+
+Imbued Fruits
+= 灌注之果
+
+Radiance level
+= 光辉等级
+
+Sets each crafting material you have to 999, the most the game keeps of one.
+= 将你拥有的每种制作材料设为 999，即游戏中单种材料的上限。
+
+Sets each smithing material you have to 9,999, the most the game keeps of one.
+= 将你拥有的每种锻造材料设为 9,999，即游戏中单种材料的上限。
+
+Close the game first. The save is decrypted and encrypted again for you.
+= 请先关闭游戏。存档会自动解密并重新加密。
+
+Game screen: the treasury, the Swiss bank account, raid points and research points
+= 游戏界面：国库、瑞士银行账户、突袭点数和研究点数
+
+<save name>.t6sav from %LOCALAPPDATA%\\Tropico6\\Saved\\SaveGames. The treasury, the Swiss bank account, raid points and research points. Close the game first.
+= 来自 %LOCALAPPDATA%\Tropico6\Saved\SaveGames 的 <save name>.t6sav。国库、瑞士银行账户、突袭点数和研究点数。请先关闭游戏。
+
+Game screen: the Haruspex's health, immunity, infection, hunger, thirst, fatigue, stamina and reputation, his money, and the count of every item he carries
+= 游戏界面：血祭司的生命、免疫、感染、饥饿、口渴、疲劳、体力和声望，他的金钱，以及携带的每种物品的数量
+
+Simulation.xml.gz from %USERPROFILE%\\AppData\\LocalLow\\Ice-Pick Lodge\\Pathologic 2\\Saves\\<profile>\\<save>. The Haruspex's health, immunity, infection, hunger, thirst, fatigue, stamina and reputation, his money, and the count of every item he carries. Close the game first.
+= 来自 %USERPROFILE%\AppData\LocalLow\Ice-Pick Lodge\Pathologic 2\Saves\<profile>\<save> 的 Simulation.xml.gz。血祭司的生命、免疫、感染、饥饿、口渴、疲劳、体力和声望，他的金钱，以及携带的每种物品的数量。请先关闭游戏。
+
+Game screen: each player's technology points and the unspent attribute points of the body they use, with both levels shown
+= 游戏界面：每位玩家的科技点和所用身体未使用的属性点，并显示两者的等级
+
+world.db from %LOCALAPPDATA%\\WS\\<Steam id>\\2646460\\AutoGames\\<world>. Each player's technology points and the unspent attribute points of the body they use, with both levels shown. Close the game first.
+= 来自 %LOCALAPPDATA%\WS\<Steam id>\2646460\AutoGames\<world> 的 world.db。每位玩家的科技点和所用身体未使用的属性点，并显示两者的等级。请先关闭游戏。
+
+Game screen: the stock of every building material and the ammunition, with specimens shown
+= 游戏界面：每种建筑材料的库存和弹药，并显示标本
+
+<save>.cs from Documents\\The Riftbreaker\\campaignV2. The stock of every building material and the ammunition, with specimens shown. Close the game first.
+= 来自 Documents\The Riftbreaker\campaignV2 的 <save>.cs。每种建筑材料的库存和弹药，并显示标本。请先关闭游戏。
+
+Game screen: Callisto Credits and the ammunition in every inventory slot, up to a full stack
+= 游戏界面：卡利斯托信用点，以及物品栏每一格的弹药，最多到一整叠
+
+PhxManualSave<number>.sav from %LOCALAPPDATA%\\CallistoProtocol\\Saved\\SaveGames. Callisto Credits and the ammunition in every inventory slot, up to a full stack. Close the game first.
+= 来自 %LOCALAPPDATA%\CallistoProtocol\Saved\SaveGames 的 PhxManualSave<number>.sav。卡利斯托信用点，以及物品栏每一格的弹药，最多到一整叠。请先关闭游戏。
+
+Game screen: Tears of Atonement and unspent Marks of Martyrdom, with health, fervour and flasks shown
+= 游戏界面：赎罪之泪和未使用的殉道印记，并显示生命、热忱和药瓶
+
+savegame_<slot>.bin from %USERPROFILE%\\AppData\\LocalLow\\The Game Kitchen\\Blasphemous 2\\Savegames. Tears of Atonement and unspent Marks of Martyrdom, with health, fervour and flasks shown. Close the game first.
+= 来自 %USERPROFILE%\AppData\LocalLow\The Game Kitchen\Blasphemous 2\Savegames 的 savegame_<slot>.bin。赎罪之泪和未使用的殉道印记，并显示生命、热忱和药瓶。请先关闭游戏。
+
+Game screen: the campaign missions you can pick and the campaign difficulty
+= 游戏界面：可选择的战役任务和战役难度
+
+profile.cfg from Documents\\Respawn\\Titanfall2\\profile. The campaign missions you can pick and the campaign difficulty. Close the game first.
+= 来自 Documents\Respawn\Titanfall2\profile 的 profile.cfg。可选择的战役任务和战役难度。请先关闭游戏。
+
+Game screen: your experience points, and the count of consumables and upgrade materials you carry or keep in the stash
+= 游戏界面：你的经验值，以及随身携带或存放在仓库中的消耗品和升级材料的数量
+
+Autosave<number>.sav from %LOCALAPPDATA%\\ValorMortis\\Saved\\SaveGames. Your experience points, and the count of consumables and upgrade materials you carry or keep in the stash. Close the game first.
+= 来自 %LOCALAPPDATA%\ValorMortis\Saved\SaveGames 的 Autosave<number>.sav。你的经验值，以及随身携带或存放在仓库中的消耗品和升级材料的数量。请先关闭游戏。
+
+Raid points
+= 突袭点数
+
+Infection
+= 感染
+
+Technology points earned
+= 已获得的科技点
+
+Technology points spent
+= 已使用的科技点
+
+Specimens
+= 标本
+
+Marks of Martyrdom
+= 殉道印记
+
+Bile Flasks
+= 胆汁瓶
+
+Penitent One
+= 悔罪者
+
+Game screen: the ammunition John Cooper, Doc McCoy, Hector Mendoza and Kate O'Hara carry in a saved level
+= 游戏界面：已保存关卡中约翰·库珀、麦科伊医生、赫克托·门多萨和凯特·奥哈拉携带的弹药
+
+<level><number>.save from %LOCALAPPDATA%\\Desperados III\\<user>\\gameState_00\\quickSave. The ammunition John Cooper, Doc McCoy, Hector Mendoza and Kate O'Hara carry in a saved level. Close the game first.
+= 来自 %LOCALAPPDATA%\Desperados III\<user>\gameState_00\quickSave 的 <level><number>.save。已保存关卡中约翰·库珀、麦科伊医生、赫克托·门多萨和凯特·奥哈拉携带的弹药。请先关闭游戏。
+
+Carbonium
+= 碳素
+
+Cobalt
+= 钴
+
+Ironium
+= 铁素
+
 # src/layout_check.rs
 Experience (Kaine)
 = 经验（凯妮）
@@ -71778,6 +71958,156 @@ Game screen: Originite and runs played
 
 Game screen: crystals and deaths, in total and by zone
 = 游戏界面：水晶和死亡次数（总计与分区）
+
+Game screen: the experience of each god
+= 游戏界面：每位神祇的经验值
+
+profile from <install folder>\\Thea_Data\\Saves\\<number>. The experience of each god. Close the game first.
+= <install folder>\Thea_Data\Saves\<number> 中的 profile。每位神祇的经验值。请先关闭游戏。
+
+Game screen: skill levels and how many of each item the backpack holds
+= 游戏界面：技能等级和背包中每种物品的数量
+
+Player.byte from Documents\\TheWildEight. Skill levels and how many of each item the backpack holds. Close the game first.
+= Documents\TheWildEight 中的 Player.byte。技能等级和背包中每种物品的数量。请先关闭游戏。
+
+Game screen: which Magicks each player has learned
+= 游戏界面：每位玩家学会的魔法
+
+campaign.sav from <install folder>\\SaveData. Which Magicks each player has learned. Close the game first.
+= <install folder>\SaveData 中的 campaign.sav。每位玩家学会的魔法。请先关闭游戏。
+
+PROFILE<number>.sav. Points. Close the game first.
+= PROFILE<number>.sav。点数。请先关闭游戏。
+
+A .sdb file. Points. Close the game first.
+= .sdb 文件。点数。请先关闭游戏。
+
+Game screen: experience
+= 游戏界面：经验值
+
+pc.pro from MadRiders\\out\\profiles. Experience. Close the game first.
+= MadRiders\out\profiles 中的 pc.pro。经验值。请先关闭游戏。
+
+Game screen: berries
+= 游戏界面：贝里
+
+user<slot>_save_data.bin from %LOCALAPPDATA%\\BANDAI NAMCO Entertainment\\OP Unlimited World Red\\<account>. Berries. Close the game first.
+= %LOCALAPPDATA%\BANDAI NAMCO Entertainment\OP Unlimited World Red\<account> 中的 user<slot>_save_data.bin。贝里。请先关闭游戏。
+
+Game screen: the mementos found, and whether the story is finished
+= 游戏界面：找到的纪念物，以及故事是否完成
+
+Persistent.gs from AppData\\LocalLow\\nomada studio\\GRIS\\<account>. The mementos found, and whether the story is finished. Close the game first.
+= AppData\LocalLow\nomada studio\GRIS\<account> 中的 Persistent.gs。找到的纪念物，以及故事是否完成。请先关闭游戏。
+
+Game screen: attributes, shards and talent points
+= 游戏界面：属性、碎片和天赋点
+
+player.sav, inventory.sav. Attributes, shards and talent points. Close the game first.
+= player.sav, inventory.sav。属性、碎片和天赋点。请先关闭游戏。
+
+Game screen: requisition, unopened packs, and the level and experience of each marine
+= 游戏界面：征用点、未开启的卡包，以及每名战士的等级和经验值
+
+dw_metagame.save from %LOCALAPPDATA%\\DeathwatchGame\\Saved\\SaveGames. Requisition, unopened packs, and the level and experience of each marine. Close the game first.
+= %LOCALAPPDATA%\DeathwatchGame\Saved\SaveGames 中的 dw_metagame.save。征用点、未开启的卡包，以及每名战士的等级和经验值。请先关闭游戏。
+
+Game screen: skill points and experience
+= 游戏界面：技能点和经验值
+
+PlayerSave.sav from %LOCALAPPDATA%\\TheAdmin\\Saved\\SaveGames. Skill points and experience. Close the game first.
+= %LOCALAPPDATA%\TheAdmin\Saved\SaveGames 中的 PlayerSave.sav。技能点和经验值。请先关闭游戏。
+
+Game screen: the money of each city
+= 游戏界面：每座城市的资金
+
+ProfileInfo_0.nut from %APPDATA%\\Virtual City. The money of each city. Close the game first.
+= %APPDATA%\Virtual City 中的 ProfileInfo_0.nut。每座城市的资金。请先关闭游戏。
+
+Gods
+= 神祇
+
+Kill team
+= 杀戮小队
+
+Straw Hats
+= 草帽一伙
+
+Requisition
+= 征用点
+
+Unopened packs
+= 未开启的卡包
+
+Heroic bosses killed
+= 击败的英雄级首领
+
+Phoenix Plumes
+= 凤凰羽毛
+
+Talent points spent
+= 已用天赋点
+
+Income
+= 收入
+
+Mementos
+= 纪念物
+
+Game screen: the stars of each mission
+= 游戏界面：每个任务的星级
+
+profile.savegame from AppData\\LocalLow\\Kite Games\\Sudden Strike 4\\Profile. The stars of each mission. Close the game first.
+= AppData\LocalLow\Kite Games\Sudden Strike 4\Profile 中的 profile.savegame。每个任务的星级。请先关闭游戏。
+
+Game screen: money, and the experience of each character
+= 游戏界面：金钱和每个角色的经验值
+
+savegame<slot>.sav from <install folder>\\Saves. Money, and the experience of each character. Close the game first.
+= <install folder>\Saves 中的 savegame<slot>.sav。金钱和每个角色的经验值。请先关闭游戏。
+
+Game screen: how many of each item and how much ammunition is carried
+= 游戏界面：携带的每种物品数量和弹药
+
+CAREER from <install folder>\\SavedData. How many of each item and how much ammunition is carried. Close the game first.
+= <install folder>\SavedData 中的 CAREER。携带的每种物品数量和弹药。请先关闭游戏。
+
+Game screen: NinjaCoin, weapon EXP and items
+= 游戏界面：忍者币、武器经验值和道具
+
+SlotData_<slot>.dat from %LOCALAPPDATA%\\NINJAGAIDEN4. NinjaCoin, weapon EXP and items. Close the game first.
+= %LOCALAPPDATA%\NINJAGAIDEN4 中的 SlotData_<slot>.dat。忍者币、武器经验值和道具。请先关闭游戏。
+
+Game screen: money, experience and items
+= 游戏界面：金钱、经验值和物品
+
+fs<slot>.sav. Money, experience and items. Close the game first.
+= fs<slot>.sav。金钱、经验值和物品。请先关闭游戏。
+
+Game screen: the metals of each save slot
+= 游戏界面：每个存档位的金属
+
+gamedata.wss. The metals of each save slot. Close the game first.
+= gamedata.wss。每个存档位的金属。请先关闭游戏。
+
+Game screen: money, and the party's HP and MP
+= 游戏界面：金钱、队伍的 HP 和 MP
+
+tks<slot>.sav. Money, and the party's HP and MP. Close the game first.
+= tks<slot>.sav。金钱、队伍的 HP 和 MP。请先关闭游戏。
+
+Gris
+= Gris
+
+NinjaCoin
+= NinjaCoin
+
+Sorun
+= Sorun
+
+Admin
+= 管理员
 
 <Steam id>.sav from %LOCALAPPDATA%\\Hatred\\Saved\\SaveGames. The survival score and perks. Close the game first.
 = %LOCALAPPDATA%\Hatred\Saved\SaveGames 中的 <Steam id>.sav。生存分数和特长。请先关闭游戏。

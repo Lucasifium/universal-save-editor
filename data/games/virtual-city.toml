@@ -1,0 +1,16 @@
+name = "Virtual City"
+tab = "Cities"
+accent = [70, 150, 90]
+kind = "Virtual City profiles"
+markers = ["/Cities"]
+subtitle = '''ProfileInfo_0.nut from %APPDATA%\Virtual City. The money of each city. Close the game first.'''
+tiles = []
+
+[[tables]]
+title = "Cities"
+path = "/Cities"
+cols = [
+    ["Money", "/Money"],
+    ["Population", "/Population"],
+    ["Income", "/Income"],
+]

@@ -1,0 +1,143 @@
+name = "Nioh: Complete Edition"
+tab = "Samurai"
+accent = [180, 70, 50]
+kind = "Nioh save"
+markers = ["/Character/Amrita", "/Attributes/Spirit"]
+subtitle = '''SAVEDATA.BIN from Documents\KoeiTecmo\NIOH\Savedata\<id>\SAVEDATA00. Gold, amrita, the number of consumables, ammunition and smithing materials you carry or keep in the storehouse, and the level of your gear. Close the game first.'''
+tiles = [
+    ["Gold", "/Character/Gold"],
+    ["Amrita", "/Character/Amrita"],
+    ["Level", "/Character/Level"],
+]
+
+[[sections]]
+title = "Samurai"
+rows = [
+    ["Gold", "/Character/Gold"],
+    ["Amrita", "/Character/Amrita"],
+    ["Level", "/Character/Level"],
+]
+
+[[sections]]
+title = "Attributes"
+rows = [
+    ["Body", "/Attributes/Body"],
+    ["Heart", "/Attributes/Heart"],
+    ["Stamina", "/Attributes/Stamina"],
+    ["Strength", "/Attributes/Strength"],
+    ["Skill", "/Attributes/Skill"],
+    ["Dexterity", "/Attributes/Dexterity"],
+    ["Magic", "/Attributes/Magic"],
+    ["Spirit", "/Attributes/Spirit"],
+]
+
+[[lists]]
+title = "Consumables"
+path = "/Items/Consumables"
+shape = "map"
+
+[[lists]]
+title = "Ammunition"
+path = "/Items/Ammunition"
+shape = "map"
+
+[[lists]]
+title = "Materials"
+path = "/Items/Materials"
+shape = "map"
+
+[lists.max]
+ids = [
+    "Slender Vertebra",
+    "Tamahagane",
+    "White Tiger Fur",
+    "Fox Spirit's Tail",
+    "High Quality Iron Kozane",
+    "Ingot",
+    "Highest Quality Ingot",
+    "Umbracite",
+    "Lacquer",
+    "High-Quality Tamahagane",
+    "Spider's Leg Husk",
+    "Centipede Carapace",
+    "Umi-bozu's Eyestone",
+    "High-Quality Ingot",
+    "Wood",
+    "Highest Quality Wood",
+    "Highest Quality Lacquer",
+    "Writhing Tongue",
+    "Raven Tengu Feather",
+    "Iron Kozane",
+    "Quality Ingot",
+    "Quality Leather Cord",
+    "Ogress's Claw",
+    "Highest Quality Leather Kozane",
+    "Gargantuan Tail Bone",
+    "Spirit Stone Arm",
+    "Anima Stone",
+    "Leather Cord",
+    "Spirit Iron Fragment",
+    "Red Kappa Shell",
+    "Bloodstained Blade Scraps",
+    "Highest Quality Tamahagane",
+    "Leather Kozane",
+    "High-Quality Leather Kozane",
+    "Demon's Horn",
+    "Fox Spirit's Pelt",
+    "Namahage Horn",
+    "Hank of Yokai Hair",
+    "Spirit Iron Chunk",
+    "Quality Iron Kozane",
+    "High-Quality Leather Cord",
+    "Orochi Scale",
+    "Demon Bird's Beak",
+    "High-Quality Lacquer",
+    "Bangasa Rib",
+    "Quality Tamahagane",
+    "Quality Lacquer",
+    "Highest Quality Leather Cord",
+    "Quality Leather Kozane",
+    "Divine Umbracite",
+    "Fabled Umbracite",
+    "Highest Quality Iron Kozane",
+    "Great Centipede's Fang",
+    "Nue's Claw",
+    "Divine Fragment",
+    "Kappa Shell",
+    "Quality Wood",
+    "Droplet of Decay",
+    "High-Quality Wood",
+    "Quality Umbracite",
+]
+cap = 9999
+about = "Sets each smithing material you have to 9,999, the most the game keeps of one."
+
+[[lists]]
+title = "Storehouse"
+path = "/Items/Storehouse"
+shape = "map"
+
+[[lists]]
+title = "Key items"
+path = "/Items/Key items"
+shape = "map"
+
+[[tables]]
+title = "Weapons"
+path = "/Gear/Weapons"
+cols = [["Level", "/Level"]]
+
+[[tables]]
+title = "Ranged weapons"
+path = "/Gear/Ranged weapons"
+cols = [["Level", "/Level"]]
+
+[[tables]]
+title = "Armour"
+path = "/Gear/Armour"
+cols = [["Level", "/Level"]]
+
+[[tables]]
+title = "Accessories"
+path = "/Gear/Accessories"
+cols = [["Level", "/Level"]]

@@ -1,0 +1,28 @@
+name = "Test Drive Unlimited 2"
+tab = "Driver"
+accent = [60, 150, 200]
+kind = "Test Drive Unlimited 2 save"
+markers = ["/Driver/Money"]
+subtitle = '''DATA from Documents\Eden Games\Test Drive Unlimited 2\savegame\<profile>\PLAYERSAVE. Money, casino coupons, the competition, collection, social and discovery points, and the upgrades of every car. Close the game first.'''
+tiles = [
+    ["Money", "/Driver/Money"],
+    ["Cars owned", "/Driver/Cars owned"],
+    ["Distance driven (km)", "/Driver/Distance driven (km)"],
+]
+
+[[sections]]
+title = "Driver"
+rows = [
+    ["Money", "/Driver/Money"],
+    ["Casino coupons", "/Driver/Casino coupons"],
+]
+
+[[lists]]
+title = "Points"
+path = "/Points"
+shape = "map"
+
+[[tables]]
+title = "Cars"
+path = "/Cars"
+cols = [["Model number", "/Model number"], ["Distance driven (km)", "/Distance driven (km)"], ["Acceleration", "/Acceleration"], ["Top speed", "/Top Speed"], ["Braking", "/Braking"]]
