@@ -76898,6 +76898,66 @@ Game screen: money and items
 Game screen: toilet paper and premium coins
 = 游戏界面：卫生纸和高级货币
 
+Game screen: the player's name, the campaign difficulty, and the best score and number of plays of every mission
+= 游戏界面：玩家名称、战役难度，以及每个任务的最高分和游玩次数
+
+Game screen: money, the driver's name, and the scores of every event
+= 游戏界面：金钱、车手名称和每个赛事的得分
+
+Game screen: gold, and the experience, health and attributes of the hero and every companion
+= 游戏界面：金币，以及主角和每位同伴的经验、生命值和属性
+
+Game screen: money, items, and every character's health and magic
+= 游戏界面：金钱、物品，以及每个角色的体力和魔力
+
+The player file in Documents\\Battlestations-Pacific\\save. IJN missions are the Japanese campaign, USN missions the American one. Close the game first.
+= Documents\\Battlestations-Pacific\\save 中的 player 文件。IJN 任务是日军战役，USN 任务是美军战役。请先关闭游戏。
+
+0000000N.prfl in Documents\\My Games\\Clutch\\profiles. Close the game first.
+= Documents\\My Games\\Clutch\\profiles 中的 0000000N.prfl。请先关闭游戏。
+
+slot0_<number> in Steam\\userdata\\<account>\\325600\\remote. Close the game first.
+= Steam\\userdata\\<account>\\325600\\remote 中的 slot0_<number>。请先关闭游戏。
+
+saveNN.pak in the game's save folder. The money and items of the party you are playing, and everyone's health and magic. Close the game first.
+= 游戏存档文件夹中的 saveNN.pak。可修改当前队伍的金钱和物品，以及所有人的体力和魔力。请先关闭游戏。
+
+Judgment
+= 判断
+
+Other parties
+= 其他队伍
+
+party {0}
+= 队伍 {0}
+
+Facility materials
+= 设施素材
+
+Weapon materials
+= 武器素材
+
+Weapon compatibility
+= 武器适性
+
+Dive
+= 俯冲
+
+Shadow Sprint
+= 暗影冲刺
+
+save.dat in Documents\\TecmoKoei\\Dynasty Warriors 8\\Savedata. Close the game first.
+= Documents\\TecmoKoei\\Dynasty Warriors 8\\Savedata 中的 save.dat。请先关闭游戏。
+
+Close the emulator first. Health is in eighths of a heart, so 24 is three hearts. Only the first file is shown. The save is kept twice in the file; both copies and the file's check are written.
+= 请先关闭模拟器。生命值以八分之一颗心为单位，所以 24 是三颗心。只显示第一个文件。存档在文件中保存了两份；两份副本和文件的校验和都会写入。
+
+An emulator's 8 KiB .sav save. The first file: hearts, magic, rupees, bombs and arrows, the sword, shield, tunic and the items.
+= 模拟器的 8 KiB .sav 存档。第一个文件：心、魔力、卢比、炸弹和箭、剑、盾、衣服和道具。
+
+Game screen: hearts, magic, rupees, bombs, arrows and items of the first file
+= 游戏界面：第一个文件的心、魔力、卢比、炸弹、箭和道具
+
 Ankhs
 = 安卡
 
@@ -77156,6 +77216,20 @@ Knowledge points
 Fiona
 = 菲奥娜
 
+# src/fmt/pc/naruto_storm.rs
+
+storm3.s or storm3trilogy.S from Steam\userdata\<account>\234670\remote. Your Ryo. Close the game first.
+= Steam\userdata\<account>\234670\remote 中的 storm3.s 或 storm3trilogy.S。你的两。请先关闭游戏。
+
+stormr.s from Steam\userdata\<account>\272510\remote. Your Ryo and medals. Close the game first.
+= Steam\userdata\<account>\272510\remote 中的 stormr.s。你的两和奖牌。请先关闭游戏。
+
+Game screen: Ryo
+= 游戏画面：两
+
+Game screen: Ryo and medals
+= 游戏画面：两和奖牌
+
 Pouch
 = 道具袋
 
@@ -77247,7 +77321,7 @@ Game screen: the 100 challenges
 = 游戏界面：100 个挑战
 
 Game screen: the lives and rings of each story, every upgrade, and the stories and extras unlocked
-= 游戏界面：每个故事的生命数和戒指、全部强化，以及已解锁的故事和额外内容
+= 游戏界面：每个故事的生命数和金环、全部强化，以及已解锁的故事和额外内容
 
 Game screen: the unlocked characters and the theater
 = 游戏界面：已解锁的角色和剧场
@@ -77275,6 +77349,9 @@ Member 6
 
 Member 7
 = 成员 7
+
+Gold rings
+= 金环
 
 11
 = 11
