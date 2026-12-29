@@ -480,6 +480,19 @@
 - New game: Dungeons 2 (the gold on each tile of the dungeon).
 - New game: Aragami (the results of every level, skills, scrolls and statistics).
 - New console game: FAST Racing NEO on Wii U (vehicles, leagues and the jukebox).
+- New console game: Omikron: The Nomad Soul on the Dreamcast (seteks, magic rings and attributes of every save).
+- New console game: Ready 2 Rumble Boxing on the Dreamcast (every boxer's strength, stamina, dexterity and experience).
+- New console game: One Piece: Pirate Warriors 4 on the Switch (Beli and coins).
+- New console game: Ni no Kuni: Wrath of the White Witch on the Switch (level, HP, MP and stats of the party).
+- New console game: Overcooked: Special Edition on the Switch (levels, best scores and stars).
+- New console game: Pokémon Quest on the Switch (Pokémon levels).
+- New console game: PictoQuest on the Switch (solved puzzles).
+- New console game: Rayman Legends: Definitive Edition on the Switch and Rayman Legends on the PS Vita (levels and Teensies).
+- New console game: Ratchet & Clank Collection on the PS Vita (bolts, weapons, gadgets, gold bolts; Going Commando and Up Your Arsenal saves open on their screens).
+- New console game: Pokémon Stadium and Pokémon Stadium 2 on the N64 (the Pokémon in the boxes: level, moves, EVs, IVs, friendship).
+- New console game: Rayman 2 Forever on the Game Boy Color (lives and level of each slot).
+- New console game: Pokémon Shuffle on the 3DS (coins, jewels, hearts, items, enhancements).
+- New console game: Picross 3D: Round 2 on the 3DS (puzzle states, points, errors and times).
 - New game: Hell Pie (horns, levels, challenges and teleporters to unlock).
 - New game: The Baby in Yellow (chapters and skins to unlock).
 - New game: SpaceChem (every assignment and its results).

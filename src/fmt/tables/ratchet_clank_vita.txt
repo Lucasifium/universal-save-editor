@@ -1,0 +1,104 @@
+!kind|Ratchet & Clank (PS Vita) save
+!size|b0000
+!is|0|3c150000a48200003415000000000000
+!is|10|0000000004000000
+!is|1c|0100000004000000
+!le|1b8|u8|1|1|37
+!le|1e8|u8|1|1|37
+!le|11d8|u8|1|1|40
+Status>Bolts|24|u32|0..999999999
+Status>Nanotech|254|u32|-
+Weapons>Suck Cannon>Owned|1c1|b0||1f1
+Weapons>Suck Cannon>Gold|11e1|b0
+Weapons>Bomb Glove>Owned|1c2|b0||1f2
+Weapons>Bomb Glove>Ammo|144|u32|0..40
+Weapons>Bomb Glove>Gold|11e2|b0
+Weapons>Devastator>Owned|1c3|b0||1f3
+Weapons>Devastator>Ammo|148|u32|0..20
+Weapons>Devastator>Gold|11e3|b0
+Weapons>Visibomb Gun>Owned|1c5|b0||1f5
+Weapons>Visibomb Gun>Ammo|150|u32|0..20
+Weapons>Taunter>Owned|1c6|b0||1f6
+Weapons>Blaster>Owned|1c7|b0||1f7
+Weapons>Blaster>Ammo|158|u32|0..200
+Weapons>Blaster>Gold|11e7|b0
+Weapons>Pyrocitor>Owned|1c8|b0||1f8
+Weapons>Pyrocitor>Ammo|15c|u32|0..240
+Weapons>Pyrocitor>Gold|11e8|b0
+Weapons>Mine Glove>Owned|1c9|b0||1f9
+Weapons>Mine Glove>Ammo|160|u32|0..50
+Weapons>Mine Glove>Gold|11e9|b0
+Weapons>Walloper>Owned|1ca|b0||1fa
+Weapons>Tesla Claw>Owned|1cb|b0||1fb
+Weapons>Tesla Claw>Ammo|168|u32|0..240
+Weapons>Tesla Claw>Gold|11eb|b0
+Weapons>Glove of Doom>Owned|1cc|b0||1fc
+Weapons>Glove of Doom>Ammo|16c|u32|0..10
+Weapons>Glove of Doom>Gold|11ec|b0
+Weapons>Morph-o-Ray>Owned|1cd|b0||1fd
+Weapons>Morph-o-Ray>Gold|11ed|b0
+Weapons>R.Y.N.O.>Owned|1cf|b0||1ff
+Weapons>R.Y.N.O.>Ammo|178|u32|0..50
+Weapons>Drone Device>Owned|1d0|b0||200
+Weapons>Drone Device>Ammo|17c|u32|0..10
+Weapons>Decoy Glove>Owned|1d1|b0||201
+Weapons>Decoy Glove>Ammo|180|u32|0..20
+Weapons>Decoy Glove>Gold|11f1|b0
+Gadgets>Swingshot>Owned|1c4|b0||1f4
+Gadgets>Hydrodisplacer>Owned|1ce|b0||1fe
+Gadgets>Trespasser>Owned|1d2|b0||202
+Gadgets>Metal Detector>Owned|1d3|b0||203
+Gadgets>Hologuise>Owned|1d7|b0||207
+Gadgets>Gadgetron PDA>Owned|1d8|b0||208
+Gadgets>Map-o-matic>Owned|1d9|b0||209
+Gadgets>Bolt Grabber>Owned|1da|b0||20a
+Gadgets>Persuader>Owned|1db|b0||20b
+Gadgets>Heli-Pack>Owned|1ba|b0||1ea
+Gadgets>Thruster-Pack>Owned|1bb|b0||1eb
+Gadgets>Hydro-Pack>Owned|1bc|b0||1ec
+Gadgets>Sonic Summoner>Owned|1bd|b0||1ed
+Gadgets>O2 Mask>Owned|1be|b0||1ee
+Gadgets>Pilot's Helmet>Owned|1bf|b0||1ef
+Gadgets>Magneboots>Owned|1d4|b0||204
+Gadgets>Grindboots>Owned|1d5|b0||205
+Gadgets>Hoverboard>Owned|1d6|b0||206
+Gold Bolts>Novalis, 1>Found|1180c|b0
+Gold Bolts>Novalis, 2>Found|1180d|b0
+Gold Bolts>Novalis, 3>Found|1180e|b0
+Gold Bolts>Aridia, 1>Found|19ab0|b0
+Gold Bolts>Aridia, 2>Found|19ab1|b0
+Gold Bolts>Aridia, 3>Found|19ab2|b0
+Gold Bolts>Aridia, 4>Found|19ab3|b0
+Gold Bolts>Kerwan, 1>Found|21d54|b0
+Gold Bolts>Kerwan, 2>Found|21d55|b0
+Gold Bolts>Kerwan, 3>Found|21d56|b0
+Gold Bolts>Eudora>Found|29ff8|b0
+Gold Bolts>Rilgar, 1>Found|3229c|b0
+Gold Bolts>Rilgar, 2>Found|3229d|b0
+Gold Bolts>Nebula G34, 1>Found|3a540|b0
+Gold Bolts>Nebula G34, 2>Found|3a541|b0
+Gold Bolts>Umbris, 1>Found|427e4|b0
+Gold Bolts>Umbris, 2>Found|427e5|b0
+Gold Bolts>Batalia, 1>Found|4aa88|b0
+Gold Bolts>Batalia, 2>Found|4aa89|b0
+Gold Bolts>Gaspar, 1>Found|52d2c|b0
+Gold Bolts>Gaspar, 2>Found|52d2d|b0
+Gold Bolts>Orxon, 1>Found|5afd0|b0
+Gold Bolts>Orxon, 2>Found|5afd1|b0
+Gold Bolts>Pokitaru>Found|63274|b0
+Gold Bolts>Hoven, 1>Found|6b518|b0
+Gold Bolts>Hoven, 2>Found|6b519|b0
+Gold Bolts>Gemlik Base>Found|737bc|b0
+Gold Bolts>Oltanis, 1>Found|7ba60|b0
+Gold Bolts>Oltanis, 2>Found|7ba61|b0
+Gold Bolts>Oltanis, 3>Found|7ba62|b0
+Gold Bolts>Oltanis, 4>Found|7ba63|b0
+Gold Bolts>Quartu, 1>Found|83d04|b0
+Gold Bolts>Quartu, 2>Found|83d05|b0
+Gold Bolts>Kalebo III, 1>Found|8bfa8|b0
+Gold Bolts>Kalebo III, 2>Found|8bfa9|b0
+Gold Bolts>Drek's Fleet, 1>Found|9424c|b0
+Gold Bolts>Drek's Fleet, 2>Found|9424d|b0
+Gold Bolts>Veldin (end), 1>Found|9c4f0|b0
+Gold Bolts>Veldin (end), 2>Found|9c4f1|b0
+Gold Bolts>Veldin (end), 3>Found|9c4f2|b0
