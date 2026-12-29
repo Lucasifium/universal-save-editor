@@ -1,0 +1,6 @@
+!kind|Resident Evil Survivor save
+!size|2000
+!is|4|814082718264827282688263
+!sum|u8|u8|280|1fff|1fff
+@items|0=Handgun A|1=Handgun B|2=Handgun C|3=Handgun D|4=Shotgun|5=Magnum|6=Custom Magnum|7=Rocket Launcher|8=Grenade Launcher|10=Handgun Bullets|11=Shotgun Shells
+&Items|3b4|6|50|items|0|u8|2|u16|1..99

@@ -79023,3 +79023,126 @@ Demolition Shot option
 
 Stage select
 = Выбор уровня
+
+Game screen: gold and every character's level, HP and AP
+= Экран игры: золото и уровень, HP и AP каждого персонажа
+
+Game screen: gold and every character's level and HP
+= Экран игры: золото и уровень и HP каждого персонажа
+
+Game screen: every character's level, HP and MP
+= Экран игры: уровень, HP и MP каждого персонажа
+
+Game screen: gold and every character's level, HP and MP
+= Экран игры: золото и уровень, HP и MP каждого персонажа
+
+Game screen: gold, experience, HP, MP, herbs, keys, items and equipment
+= Экран игры: золото, опыт, HP, MP, травы, ключи, предметы и снаряжение
+
+Game screen: every character's level, HP, MP, stats and items
+= Экран игры: уровень, HP, MP, характеристики и предметы каждого персонажа
+
+Game screen: money, the bank and every character's level, HP, PP and stats
+= Экран игры: деньги, счёт в банке и уровень, HP, PP и характеристики каждого персонажа
+
+Game screen: gold, level, experience, HP, MP, strength and defense
+= Экран игры: золото, уровень, опыт, HP, MP, сила и защита
+
+Game screen: both survivors' health, stamina, water and food
+= Экран игры: здоровье, выносливость, вода и еда обоих выживших
+
+Game screen: all four currencies, every character's level, experience and HP, items, weapons, alchemy, charms, and a Max crafting materials button for the ingredients
+= Экран игры: все четыре валюты, уровень, опыт и HP каждого персонажа, предметы, оружие, алхимия, амулеты и кнопка, которая доводит все ингредиенты до максимума
+
+Game screen: gems and HP
+= Экран игры: самоцветы и HP
+
+Game screen: gems, level, HP, strength, defense and luck
+= Экран игры: самоцветы, уровень, HP, сила, защита и удача
+
+Game screen: the weapons and ammunition carried
+= Экран игры: имеющиеся оружие и патроны
+
+A Super Nintendo save from an emulator or a cartridge.
+= Сохранение Super Nintendo из эмулятора или с картриджа.
+
+A NES save from an emulator or a cartridge.
+= Сохранение NES из эмулятора или с картриджа.
+
+Slot 1: ingredients
+= Слот 1: ингредиенты
+
+Slot 1: alchemy
+= Слот 1: алхимия
+
+Slot 1: charms
+= Слот 1: амулеты
+
+Slot 1: hero items
+= Слот 1: предметы героя
+
+Slot 1: prince items
+= Слот 1: предметы принца
+
+Slot 1: princess items
+= Слот 1: предметы принцессы
+
+Slot 2: ingredients
+= Слот 2: ингредиенты
+
+Slot 2: alchemy
+= Слот 2: алхимия
+
+Slot 2: charms
+= Слот 2: амулеты
+
+Slot 2: hero items
+= Слот 2: предметы героя
+
+Slot 2: prince items
+= Слот 2: предметы принца
+
+Slot 2: princess items
+= Слот 2: предметы принцессы
+
+Slot 3: ingredients
+= Слот 3: ингредиенты
+
+Slot 3: alchemy
+= Слот 3: алхимия
+
+Slot 3: charms
+= Слот 3: амулеты
+
+Slot 3: hero items
+= Слот 3: предметы героя
+
+Slot 3: prince items
+= Слот 3: предметы принца
+
+Slot 3: princess items
+= Слот 3: предметы принцессы
+
+Slot 4: ingredients
+= Слот 4: ингредиенты
+
+Slot 4: alchemy
+= Слот 4: алхимия
+
+Slot 4: charms
+= Слот 4: амулеты
+
+Koh
+= Koh
+
+Magic keys
+= Волшебные ключи
+
+Talons
+= Когти
+
+Jewels
+= Драгоценности
+
+Raises every alchemy ingredient to 99, the most the game lets you carry.
+= Доводит каждый алхимический ингредиент до 99, больше игра носить не даёт.

@@ -1,0 +1,8 @@
+!kind|Blue Dragon: Awakened Shadow save
+!size|80000
+!slots|3c00|3|1000
+!text|0|SDT
+!is|4|b03b0000
+!text|28|PCSAVE
+!ip|c|3bb8|8
+General>Gold|20|u32|0..999999

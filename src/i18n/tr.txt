@@ -79024,3 +79024,126 @@ Demolition Shot option
 
 Stage select
 = Bölüm seçimi
+
+Game screen: gold and every character's level, HP and AP
+= Oyun ekranı: altın ve her karakter için seviye, HP ve AP
+
+Game screen: gold and every character's level and HP
+= Oyun ekranı: altın ve her karakter için seviye ve HP
+
+Game screen: every character's level, HP and MP
+= Oyun ekranı: her karakter için seviye, HP ve MP
+
+Game screen: gold and every character's level, HP and MP
+= Oyun ekranı: altın ve her karakter için seviye, HP ve MP
+
+Game screen: gold, experience, HP, MP, herbs, keys, items and equipment
+= Oyun ekranı: altın, deneyim, HP, MP, otlar, anahtarlar, eşyalar ve ekipman
+
+Game screen: every character's level, HP, MP, stats and items
+= Oyun ekranı: her karakter için seviye, HP, MP, nitelikler ve eşyalar
+
+Game screen: money, the bank and every character's level, HP, PP and stats
+= Oyun ekranı: para, bankadaki para ve her karakter için seviye, HP, PP ve nitelikler
+
+Game screen: gold, level, experience, HP, MP, strength and defense
+= Oyun ekranı: altın, seviye, deneyim, HP, MP, güç ve savunma
+
+Game screen: both survivors' health, stamina, water and food
+= Oyun ekranı: hayatta kalan iki kişi için sağlık, dayanıklılık, su ve yiyecek
+
+Game screen: all four currencies, every character's level, experience and HP, items, weapons, alchemy, charms, and a Max crafting materials button for the ingredients
+= Oyun ekranı: dört para biriminin tamamı, her karakter için seviye, deneyim ve HP, eşyalar, silahlar, simya, tılsımlar ve tüm malzemeleri en üst sayıya çıkaran bir düğme
+
+Game screen: gems and HP
+= Oyun ekranı: mücevherler ve HP
+
+Game screen: gems, level, HP, strength, defense and luck
+= Oyun ekranı: mücevherler, seviye, HP, güç, savunma ve şans
+
+Game screen: the weapons and ammunition carried
+= Oyun ekranı: taşınan silahlar ve cephane
+
+A Super Nintendo save from an emulator or a cartridge.
+= Bir emülatörden veya kartuştan alınan Super Nintendo kaydı.
+
+A NES save from an emulator or a cartridge.
+= Bir emülatörden veya kartuştan alınan NES kaydı.
+
+Slot 1: ingredients
+= Slot 1: malzemeler
+
+Slot 1: alchemy
+= Slot 1: simya
+
+Slot 1: charms
+= Slot 1: tılsımlar
+
+Slot 1: hero items
+= Slot 1: kahramanın eşyaları
+
+Slot 1: prince items
+= Slot 1: prensin eşyaları
+
+Slot 1: princess items
+= Slot 1: prensesin eşyaları
+
+Slot 2: ingredients
+= Slot 2: malzemeler
+
+Slot 2: alchemy
+= Slot 2: simya
+
+Slot 2: charms
+= Slot 2: tılsımlar
+
+Slot 2: hero items
+= Slot 2: kahramanın eşyaları
+
+Slot 2: prince items
+= Slot 2: prensin eşyaları
+
+Slot 2: princess items
+= Slot 2: prensesin eşyaları
+
+Slot 3: ingredients
+= Slot 3: malzemeler
+
+Slot 3: alchemy
+= Slot 3: simya
+
+Slot 3: charms
+= Slot 3: tılsımlar
+
+Slot 3: hero items
+= Slot 3: kahramanın eşyaları
+
+Slot 3: prince items
+= Slot 3: prensin eşyaları
+
+Slot 3: princess items
+= Slot 3: prensesin eşyaları
+
+Slot 4: ingredients
+= Slot 4: malzemeler
+
+Slot 4: alchemy
+= Slot 4: simya
+
+Slot 4: charms
+= Slot 4: tılsımlar
+
+Koh
+= Koh
+
+Magic keys
+= Sihirli anahtarlar
+
+Talons
+= Pençeler
+
+Jewels
+= Mücevherler
+
+Raises every alchemy ingredient to 99, the most the game lets you carry.
+= Her simya malzemesini oyunun taşımanıza izin verdiği en yüksek sayı olan 99'a çıkarır.

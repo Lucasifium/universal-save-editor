@@ -1,0 +1,15 @@
+!kind|Breath of Fire save
+!size|2000
+!slots|a00|3
+!text|2|CAPCOM!!
+!copy|500|500
+!sum|u16|u8|2|500|0
+General>Gold|20|u24|0..9999999
+@names|2173602254=Nina|2391966155=Karn|2508557506=Bleu|36802=Bo|2307035079=Gobi|39119=Ox|2508689357=Mogu|9804242=Ryu
+%Characters|1c0|40|?e:u16|@names:0:u32|Character 1=0|Character 2=1|Character 3=2|Character 4=3|Character 5=4|Character 6=5|Character 7=6|Character 8=7
+Level|a|u8|1..99
+HP|c|u16|0..999
+Max HP|e|u16|1..999
+AP|10|u16|0..999
+Max AP|12|u16|0..999
+Experience|14|u24|-

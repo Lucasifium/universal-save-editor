@@ -79027,3 +79027,126 @@ Demolition Shot option
 
 Stage select
 = Wybór etapu
+
+Game screen: gold and every character's level, HP and AP
+= Ekran gry: złoto i poziom, HP i AP każdej postaci
+
+Game screen: gold and every character's level and HP
+= Ekran gry: złoto i poziom i HP każdej postaci
+
+Game screen: every character's level, HP and MP
+= Ekran gry: poziom, HP i MP każdej postaci
+
+Game screen: gold and every character's level, HP and MP
+= Ekran gry: złoto i poziom, HP i MP każdej postaci
+
+Game screen: gold, experience, HP, MP, herbs, keys, items and equipment
+= Ekran gry: złoto, doświadczenie, HP, MP, zioła, klucze, przedmioty i ekwipunek
+
+Game screen: every character's level, HP, MP, stats and items
+= Ekran gry: poziom, HP, MP, statystyki i przedmioty każdej postaci
+
+Game screen: money, the bank and every character's level, HP, PP and stats
+= Ekran gry: pieniądze, stan konta w banku i poziom, HP, PP i statystyki każdej postaci
+
+Game screen: gold, level, experience, HP, MP, strength and defense
+= Ekran gry: złoto, poziom, doświadczenie, HP, MP, siła i obrona
+
+Game screen: both survivors' health, stamina, water and food
+= Ekran gry: zdrowie, wytrzymałość, woda i jedzenie obojga ocalałych
+
+Game screen: all four currencies, every character's level, experience and HP, items, weapons, alchemy, charms, and a Max crafting materials button for the ingredients
+= Ekran gry: wszystkie cztery waluty, poziom, doświadczenie i HP każdej postaci, przedmioty, broń, alchemia, amulety i przycisk ustawiający wszystkie składniki na maksimum
+
+Game screen: gems and HP
+= Ekran gry: klejnoty i HP
+
+Game screen: gems, level, HP, strength, defense and luck
+= Ekran gry: klejnoty, poziom, HP, siła, obrona i szczęście
+
+Game screen: the weapons and ammunition carried
+= Ekran gry: posiadana broń i amunicja
+
+A Super Nintendo save from an emulator or a cartridge.
+= Zapis z Super Nintendo z emulatora lub kartridża.
+
+A NES save from an emulator or a cartridge.
+= Zapis z NES-a z emulatora lub kartridża.
+
+Slot 1: ingredients
+= Slot 1: składniki
+
+Slot 1: alchemy
+= Slot 1: alchemia
+
+Slot 1: charms
+= Slot 1: amulety
+
+Slot 1: hero items
+= Slot 1: przedmioty bohatera
+
+Slot 1: prince items
+= Slot 1: przedmioty księcia
+
+Slot 1: princess items
+= Slot 1: przedmioty księżniczki
+
+Slot 2: ingredients
+= Slot 2: składniki
+
+Slot 2: alchemy
+= Slot 2: alchemia
+
+Slot 2: charms
+= Slot 2: amulety
+
+Slot 2: hero items
+= Slot 2: przedmioty bohatera
+
+Slot 2: prince items
+= Slot 2: przedmioty księcia
+
+Slot 2: princess items
+= Slot 2: przedmioty księżniczki
+
+Slot 3: ingredients
+= Slot 3: składniki
+
+Slot 3: alchemy
+= Slot 3: alchemia
+
+Slot 3: charms
+= Slot 3: amulety
+
+Slot 3: hero items
+= Slot 3: przedmioty bohatera
+
+Slot 3: prince items
+= Slot 3: przedmioty księcia
+
+Slot 3: princess items
+= Slot 3: przedmioty księżniczki
+
+Slot 4: ingredients
+= Slot 4: składniki
+
+Slot 4: alchemy
+= Slot 4: alchemia
+
+Slot 4: charms
+= Slot 4: amulety
+
+Koh
+= Koh
+
+Magic keys
+= Magiczne klucze
+
+Talons
+= Szpony
+
+Jewels
+= Klejnoty
+
+Raises every alchemy ingredient to 99, the most the game lets you carry.
+= Ustawia każdy składnik alchemiczny na 99, czyli tyle, ile gra pozwala nosić.

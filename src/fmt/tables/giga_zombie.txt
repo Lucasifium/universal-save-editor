@@ -1,0 +1,13 @@
+!kind|Doraemon: The Revenge of Giga Zombie save
+!size|2000
+!slots|600|2|300
+!any|90|94
+!copy|200|200|2
+!xor|u8|u8|0|128|126
+General>Gold|110|u16|0..65535
+%Characters|90|1|?0:u8|Hero=0|Doraemon=1|Character 3=2|Character 4=3
+Level|0|u8|1..99
+%Characters|98|2|?18:u16|Hero=0|Doraemon=1|Character 3=2|Character 4=3
+HP|0|u16|0..999
+Max HP|18|u16|1..999
+%
