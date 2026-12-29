@@ -24,6 +24,7 @@
 - New game: Mega Man X4 (character, max health, armor and tanks).
 - New game: The Saboteur (contraband).
 - New game: Star Ocean: The Last Hope - 4K & Full HD Remaster (money, difficulty, every character's level, experience, stats and skill levels).
+- New game: The Grinch: Christmas Adventures (the puzzles you have solved in the main and the mirrored game).
 - New game: Vangers (beebs, luck and dominance).
 - New game: The Grinch 2: Saving Christmas (coins given to Cindy, and stars).
 - New game: Grom (health, weapon skills and items).

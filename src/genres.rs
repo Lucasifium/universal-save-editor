@@ -114,6 +114,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Clutch", "action"),
     ("Vangers", "action"),
     ("The Grinch 2: Saving Christmas", "action"),
+    ("The Grinch: Christmas Adventures", "action"),
     ("Grom", "rpg"),
     ("Unpacking", "simulation"),
     ("S.T.A.L.K.E.R.: Lost Alpha", "shooter"),

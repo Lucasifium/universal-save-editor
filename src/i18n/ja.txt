@@ -82749,6 +82749,35 @@ Race track {0}
 
 Storage chest
 = 収納箱
+Game screen: the puzzles you have solved in each game
+= ゲーム画面: 各ゲームで解いたパズル
+
+The SaveData file in the game's save folder. The puzzles you have solved in each game. Close the game first.
+= ゲームのセーブフォルダーにある SaveData ファイル。各ゲームで解いたパズル。先にゲームを終了してください。
+
+Level progression
+= レベルの進行
+
+Candy Lasso
+= キャンディ投げ縄
+
+Snowboard
+= スノーボード
+
+Heart 1
+= ハート 1
+
+Heart 2
+= ハート 2
+
+Snow Balls
+= 雪玉
+
+Sled
+= そり
+
+Mirror
+= 鏡
 
 Game screen: money, difficulty, every character's level, experience, stats and skill levels
 = ゲーム画面：お金、難易度、各キャラクターのレベル・経験値・能力値、スキルレベル
