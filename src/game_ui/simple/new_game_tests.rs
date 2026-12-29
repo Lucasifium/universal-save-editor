@@ -483,3 +483,23 @@ fn noita_lone_entities_stay_lists() {
     assert_eq!(root.pointer("/Entity/Entity/2/Entity/0/Entity/0/ItemComponent/@uses_remaining"), Some(&json!(5)));
     assert_eq!(root.pointer("/Entity/Entity/2/Entity/0/AbilityComponent/gun_config/@deck_capacity"), Some(&json!(3)));
 }
+
+#[test]
+fn door_kickers_2_keeps_a_lone_squad_and_a_lone_trooper() {
+    let squad = |name: &str, troopers: &[u32]| {
+        let inner: String = troopers.iter().map(|xp| format!("<Trooper class=\"Assault\"><Statistics xp=\"{xp}\" totalMissionsWon=\"2\"/></Trooper>")).collect();
+        format!("<Squad name=\"{name}\">{inner}</Squad>")
+    };
+    for (squads, at) in [
+        (squad("A", &[100]), "/Roster/Squad/0/Trooper/0/Statistics/@xp"),
+        (squad("A", &[100, 200]), "/Roster/Squad/0/Trooper/1/Statistics/@xp"),
+        (squad("A", &[100, 200]) + &squad("B", &[300]), "/Roster/Squad/1/Trooper/0/Statistics/@xp"),
+    ] {
+        let xml = format!("<Roster version=\"21\">{squads}</Roster>");
+        let (kind, root) = edit_and_reopen("roster.xml", xml.as_bytes(), at, json!(5000));
+        assert_eq!(screen_name(&kind, &root), Some("Door Kickers 2"));
+        assert_eq!(root.pointer(at), Some(&json!(5000)));
+        let rows = super::table_rows(&root, "/Roster/Squad/*/Trooper");
+        assert_eq!(rows, xml.matches("<Trooper ").count(), "{xml}");
+    }
+}

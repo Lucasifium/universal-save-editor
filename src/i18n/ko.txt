@@ -72148,8 +72148,8 @@ release_state.txt and the other state files from the game's dialogic saves folde
 Coins (chapter 2)
 = 코인 (2장)
 
-progressdata.json from the game's save folder. Levels finished, stars and plush toys. Close the game first.
-= 게임의 저장 폴더에 있는 progressdata.json. 완료한 레벨, 별, 봉제 인형. 먼저 게임을 종료하세요.
+progressdata.json from the game's save folder. Levels finished and plush toys. Close the game first.
+= 게임의 저장 폴더에 있는 progressdata.json. 완료한 레벨과 봉제 인형. 먼저 게임을 종료하세요.
 
 Plush toys
 = 봉제 인형
