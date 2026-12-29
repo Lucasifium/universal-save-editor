@@ -78060,6 +78060,138 @@ VFX gauge
 Max VFX gauge
 = 最大VFXゲージ
 
+Pouch
+= アイテムポーチ
+
+Nationality
+= 国籍
+
+Last Story
+= ラストストーリー
+
+Sonic's story
+= ソニック編
+
+Shadow's story
+= シャドウ編
+
+Silver's story
+= シルバー編
+
+Battle mode
+= バトルモード
+
+Audio room
+= オーディオルーム
+
+Sonic's upgrades
+= ソニックの強化
+
+Shadow's upgrades
+= シャドウの強化
+
+Silver's upgrades
+= シルバーの強化
+
+Light Dash
+= ライトダッシュ
+
+Sliding
+= スライディング
+
+Bound Jump
+= バウンドジャンプ
+
+Homing Smash
+= ホーミングスマッシュ
+
+White Gem
+= ホワイトジェム
+
+Sky Gem
+= スカイジェム
+
+Rainbow Gem
+= レインボージェム
+
+Chaos Boost level 1
+= カオスブースト レベル1
+
+Chaos Boost level 2
+= カオスブースト レベル2
+
+Chaos Boost level 3
+= カオスブースト レベル3
+
+Hold Smash
+= ホールドスマッシュ
+
+Catch All
+= キャッチオール
+
+Psychoshock
+= サイコショック
+
+Speed Up
+= スピードアップ
+
+Unlocked (15)
+= 解放済み（15）
+
+Unlocked (255)
+= 解放済み（255）
+
+Combot
+= コンボット
+
+Game screen: zenny, the pouch and the item box
+= ゲーム画面：ゼニー、アイテムポーチ、アイテムボックス
+
+Game screen: the 100 challenges
+= ゲーム画面：100個のチャレンジ
+
+Game screen: the lives and rings of each story, every upgrade, and the stories and extras unlocked
+= ゲーム画面：各ストーリーの残機とリング、すべての強化、解放したストーリーとおまけ
+
+Game screen: the unlocked characters and the theater
+= ゲーム画面：解放したキャラクターとシアター
+
+Game screen: gold, SP, the stats of Adol and everyone who joins him, and the level of every skill they know
+= ゲーム画面：ゴールド、SP、アドルと仲間全員の能力値、習得済みスキルのレベル
+
+%APPDATA%\MarathonRecomp\save, where Marathon Recompiled keeps it; a save taken off the console opens too
+= %APPDATA%\MarathonRecomp\save（Marathon Recompiledの保存先。本体から取り出したセーブも開けます）
+
+Member 2
+= メンバー2
+
+Member 3
+= メンバー3
+
+Member 4
+= メンバー4
+
+Member 5
+= メンバー5
+
+Member 6
+= メンバー6
+
+Member 7
+= メンバー7
+
+Gold rings
+= リング
+
+11
+= 11
+
+12
+= 12
+
+13
+= 13
+
 Game screen: money, level and experience, items
 = ゲーム画面：お金、レベルと経験値、アイテム
 
@@ -78080,222 +78212,6 @@ Slot 5: items
 
 Slot 6: items
 = スロット6：アイテム
-
-Drink R
-= Drink R
-
-Brass Knuckles
-= Brass Knuckles
-
-F Knife
-= F Knife
-
-S Knife
-= S Knife
-
-B Knife
-= B Knife
-
-Glass Shard
-= Glass Shard
-
-Blackjack
-= Blackjack
-
-Nail Bat
-= Nail Bat
-
-Wrench
-= Wrench
-
-Bat
-= Bat
-
-Pool Cue
-= Pool Cue
-
-Golf Club
-= Golf Club
-
-Hockey Stick
-= Hockey Stick
-
-Broom
-= Broom
-
-Board
-= Board
-
-Steel Beam
-= Steel Beam
-
-Log
-= Log
-
-Stun Rod
-= Stun Rod
-
-Claw
-= Claw
-
-Katana
-= Katana
-
-Nightstick
-= Nightstick
-
-9mm
-= 9mm
-
-Magnum
-= Magnum
-
-Spy Gun
-= Spy Gun
-
-Blue Gun
-= Blue Gun
-
-Scalpel
-= Scalpel
-
-Metal Fist
-= Metal Fist
-
-Lock Picks
-= Lock Picks
-
-Memento Ring
-= Memento Ring
-
-Photo of Man
-= Photo of Man
-
-Drugs
-= Drugs
-
-Butter
-= Butter
-
-Machine Gun Parts
-= Machine Gun Parts
-
-Crown Tablet
-= Crown Tablet
-
-Radio
-= Radio
-
-Fan
-= Fan
-
-Udon Flour
-= Udon Flour
-
-Disk
-= Disk
-
-Junk No. 1
-= Junk No. 1
-
-Junk No. 2
-= Junk No. 2
-
-Junk No. 3
-= Junk No. 3
-
-Junk No. 4
-= Junk No. 4
-
-Junk No. 5
-= Junk No. 5
-
-Junk No. 6
-= Junk No. 6
-
-Junk No. 7
-= Junk No. 7
-
-Gun Object
-= Gun Object
-
-Envelope
-= Envelope
-
-Pig Ring
-= Pig Ring
-
-Pig Ring 2
-= Pig Ring 2
-
-Credit Card
-= Credit Card
-
-Nice Perfume
-= Nice Perfume
-
-Warehouse Key
-= Warehouse Key
-
-Drugs 2
-= Drugs 2
-
-Protein (S)
-= Protein (S)
-
-Protein (L)
-= Protein (L)
-
-Medicine (S)
-= Medicine (S)
-
-Medicine (M)
-= Medicine (M)
-
-Medicine (L)
-= Medicine (L)
-
-Drink B
-= Drink B
-
-Drink G
-= Drink G
-
-Turkey
-= Turkey
-
-R Drug
-= R Drug
-
-Discount Med
-= Discount Med
-
-Pheromones
-= Pheromones
-
-C Room Key
-= C Room Key
-
-Service Key
-= Service Key
-
-Heatdown
-= Heatdown
-
-Boilermaker
-= Boilermaker
-
-Backfire
-= Backfire
-
-Draft Beer
-= Draft Beer
-
-Odd Drink
-= Odd Drink
-
-B. List
-= B. List
 
 Endless Demolition Shots
 = デモリッションショット無制限

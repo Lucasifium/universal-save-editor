@@ -147,6 +147,11 @@
 - New screen: Cozy Grove for the Switch (coins, and how many of each thing the backpack and storage hold).
 - New screen: Cruis'n Blast for the Switch (cash and nitro of each player, the experience of every car, the cars you own and the keys found on each track).
 - New screen: Doraemon Story of Seasons for the PlayStation 4 (money, stamina, the date, the things in the bag, and the affection and stress of your animals).
+- New game: Ys Seven (gold, SP, stats and skill levels).
+- New screen: Sonic the Hedgehog (2006) for the Xbox 360 and Marathon Recompiled (lives, rings, upgrades and unlocks).
+- New screen: Monster Hunter for the PlayStation 2 (zenny, the pouch and the item box).
+- New screen: Tekken 4 for the PlayStation 2 (unlocked characters and the theater).
+- New screen: MotoGP 3 for the PlayStation 2 (the 100 challenges).
 - New screen: Mortal Kombat: Deadly Alliance for the PlayStation 2 (koins, Konquest missions done, wins and losses).
 - New screen: Tactics Ogre for the PlayStation (money, every unit's level and stats).
 - New screen: Super Mario Advance 4: Super Mario Bros. 3 for the Game Boy Advance (lives, coins and items).

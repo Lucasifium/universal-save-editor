@@ -78025,6 +78025,138 @@ VFX gauge
 Max VFX gauge
 = 최대 VFX 게이지
 
+Pouch
+= 아이템 포치
+
+Nationality
+= 국적
+
+Last Story
+= 라스트 스토리
+
+Sonic's story
+= 소닉 스토리
+
+Shadow's story
+= 섀도우 스토리
+
+Silver's story
+= 실버 스토리
+
+Battle mode
+= 배틀 모드
+
+Audio room
+= 오디오 룸
+
+Sonic's upgrades
+= 소닉의 업그레이드
+
+Shadow's upgrades
+= 섀도우의 업그레이드
+
+Silver's upgrades
+= 실버의 업그레이드
+
+Light Dash
+= 라이트 대시
+
+Sliding
+= 슬라이딩
+
+Bound Jump
+= 바운드 점프
+
+Homing Smash
+= 호밍 스매시
+
+White Gem
+= 화이트 젬
+
+Sky Gem
+= 스카이 젬
+
+Rainbow Gem
+= 레인보우 젬
+
+Chaos Boost level 1
+= 카오스 부스트 레벨 1
+
+Chaos Boost level 2
+= 카오스 부스트 레벨 2
+
+Chaos Boost level 3
+= 카오스 부스트 레벨 3
+
+Hold Smash
+= 홀드 스매시
+
+Catch All
+= 캐치 올
+
+Psychoshock
+= 사이코 쇼크
+
+Speed Up
+= 스피드 업
+
+Unlocked (15)
+= 해금됨 (15)
+
+Unlocked (255)
+= 해금됨 (255)
+
+Combot
+= 콤봇
+
+Game screen: zenny, the pouch and the item box
+= 게임 화면: 제니, 아이템 포치, 아이템 박스
+
+Game screen: the 100 challenges
+= 게임 화면: 100개의 챌린지
+
+Game screen: the lives and rings of each story, every upgrade, and the stories and extras unlocked
+= 게임 화면: 각 스토리의 목숨과 링, 모든 업그레이드, 해금한 스토리와 추가 요소
+
+Game screen: the unlocked characters and the theater
+= 게임 화면: 해금한 캐릭터와 시어터
+
+Game screen: gold, SP, the stats of Adol and everyone who joins him, and the level of every skill they know
+= 게임 화면: 골드, SP, 아돌과 동료 모두의 능력치, 익힌 모든 스킬의 레벨
+
+%APPDATA%\MarathonRecomp\save, where Marathon Recompiled keeps it; a save taken off the console opens too
+= %APPDATA%\MarathonRecomp\save (Marathon Recompiled의 저장 위치, 콘솔에서 꺼낸 저장 파일도 열립니다)
+
+Member 2
+= 멤버 2
+
+Member 3
+= 멤버 3
+
+Member 4
+= 멤버 4
+
+Member 5
+= 멤버 5
+
+Member 6
+= 멤버 6
+
+Member 7
+= 멤버 7
+
+Gold rings
+= 링
+
+11
+= 11
+
+12
+= 12
+
+13
+= 13
+
 Game screen: money, level and experience, items
 = 게임 화면: 돈, 레벨과 경험치, 아이템
 
@@ -78045,222 +78177,6 @@ Slot 5: items
 
 Slot 6: items
 = 슬롯 6: 아이템
-
-Drink R
-= Drink R
-
-Brass Knuckles
-= Brass Knuckles
-
-F Knife
-= F Knife
-
-S Knife
-= S Knife
-
-B Knife
-= B Knife
-
-Glass Shard
-= Glass Shard
-
-Blackjack
-= Blackjack
-
-Nail Bat
-= Nail Bat
-
-Wrench
-= Wrench
-
-Bat
-= Bat
-
-Pool Cue
-= Pool Cue
-
-Golf Club
-= Golf Club
-
-Hockey Stick
-= Hockey Stick
-
-Broom
-= Broom
-
-Board
-= Board
-
-Steel Beam
-= Steel Beam
-
-Log
-= Log
-
-Stun Rod
-= Stun Rod
-
-Claw
-= Claw
-
-Katana
-= Katana
-
-Nightstick
-= Nightstick
-
-9mm
-= 9mm
-
-Magnum
-= Magnum
-
-Spy Gun
-= Spy Gun
-
-Blue Gun
-= Blue Gun
-
-Scalpel
-= Scalpel
-
-Metal Fist
-= Metal Fist
-
-Lock Picks
-= Lock Picks
-
-Memento Ring
-= Memento Ring
-
-Photo of Man
-= Photo of Man
-
-Drugs
-= Drugs
-
-Butter
-= Butter
-
-Machine Gun Parts
-= Machine Gun Parts
-
-Crown Tablet
-= Crown Tablet
-
-Radio
-= Radio
-
-Fan
-= Fan
-
-Udon Flour
-= Udon Flour
-
-Disk
-= Disk
-
-Junk No. 1
-= Junk No. 1
-
-Junk No. 2
-= Junk No. 2
-
-Junk No. 3
-= Junk No. 3
-
-Junk No. 4
-= Junk No. 4
-
-Junk No. 5
-= Junk No. 5
-
-Junk No. 6
-= Junk No. 6
-
-Junk No. 7
-= Junk No. 7
-
-Gun Object
-= Gun Object
-
-Envelope
-= Envelope
-
-Pig Ring
-= Pig Ring
-
-Pig Ring 2
-= Pig Ring 2
-
-Credit Card
-= Credit Card
-
-Nice Perfume
-= Nice Perfume
-
-Warehouse Key
-= Warehouse Key
-
-Drugs 2
-= Drugs 2
-
-Protein (S)
-= Protein (S)
-
-Protein (L)
-= Protein (L)
-
-Medicine (S)
-= Medicine (S)
-
-Medicine (M)
-= Medicine (M)
-
-Medicine (L)
-= Medicine (L)
-
-Drink B
-= Drink B
-
-Drink G
-= Drink G
-
-Turkey
-= Turkey
-
-R Drug
-= R Drug
-
-Discount Med
-= Discount Med
-
-Pheromones
-= Pheromones
-
-C Room Key
-= C Room Key
-
-Service Key
-= Service Key
-
-Heatdown
-= Heatdown
-
-Boilermaker
-= Boilermaker
-
-Backfire
-= Backfire
-
-Draft Beer
-= Draft Beer
-
-Odd Drink
-= Odd Drink
-
-B. List
-= B. List
 
 Endless Demolition Shots
 = 데몰리션 샷 무제한

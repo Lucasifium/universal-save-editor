@@ -1071,6 +1071,7 @@ pub mod scrap_mechanic;
 pub mod shadowgrounds;
 pub mod spaceforce;
 mod sums;
+mod ciphers;
 mod tables;
 mod text_values;
 pub mod amnesia;
@@ -1224,6 +1225,7 @@ pub mod jin_yong;
 pub mod pal3;
 pub mod dungeon_defenders;
 pub mod ys_celceta;
+pub mod ys_seven;
 pub mod dw6;
 pub mod orochiz;
 pub mod dmc2_hd;
@@ -1303,6 +1305,7 @@ const PLAIN_PC: &[Format] = &[
     (army_of_two::looks, army_of_two::parse),
     (dragon_quest6::looks, dragon_quest6::parse),
     (ys_celceta::looks, ys_celceta::parse),
+    (ys_seven::looks, ys_seven::parse),
     (dw6::looks, dw6::parse),
     (orochiz::looks, orochiz::parse),
     (dmc2_hd::looks, dmc2_hd::parse),

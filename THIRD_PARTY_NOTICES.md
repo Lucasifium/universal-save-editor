@@ -794,6 +794,7 @@ Copyright notices of the projects above whose code or tables were used:
 - GDSaveEditor (Geometry Dash icon counts): Copyright (c) 2026 Hung. Licensed under MIT.
 - ac6-save-checker (Armored Core VI save container, sections and mission list): Copyright (c) 2026 AC6 Save Checker Contributors. Licensed under MIT.
 - ac6sl2tool (Armored Core VI save key and checksums): Copyright (c) 2024 WarpZephyr. Licensed under MIT.
+- Marathon (Sonic the Hedgehog (2006) save layout): Copyright (c) 2022 HyperBE32, Copyright (c) 2022 Knuxfan24, Copyright (c) 2020 David Korth, Copyright (c) 2020 Radfordhound. Licensed under MIT.
 - melvor (Melvor Idle 2 save layout): Copyright (c) 2026 Matt Thompson (aevv). Licensed under MIT.
 - scrapmechanicSavEdit (Scrap Mechanic container layout): Copyright (c) 2026 adamvirtualspace-lab. Licensed under MIT.
 - SMSurvivalCustom (Scrap Mechanic item ids and names): Copyright (c) 2026 Namelessys. Licensed under MIT.

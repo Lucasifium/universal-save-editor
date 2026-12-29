@@ -78055,6 +78055,138 @@ VFX gauge
 Max VFX gauge
 = 最大VFX槽
 
+Pouch
+= 道具袋
+
+Nationality
+= 国籍
+
+Last Story
+= 最终故事
+
+Sonic's story
+= 索尼克篇
+
+Shadow's story
+= 夏特篇
+
+Silver's story
+= 希尔弗篇
+
+Battle mode
+= 对战模式
+
+Audio room
+= 音乐室
+
+Sonic's upgrades
+= 索尼克的强化
+
+Shadow's upgrades
+= 夏特的强化
+
+Silver's upgrades
+= 希尔弗的强化
+
+Light Dash
+= 光速冲刺
+
+Sliding
+= 滑铲
+
+Bound Jump
+= 弹跳
+
+Homing Smash
+= 追踪重击
+
+White Gem
+= 白色宝石
+
+Sky Gem
+= 天空宝石
+
+Rainbow Gem
+= 彩虹宝石
+
+Chaos Boost level 1
+= 混沌强化等级 1
+
+Chaos Boost level 2
+= 混沌强化等级 2
+
+Chaos Boost level 3
+= 混沌强化等级 3
+
+Hold Smash
+= 蓄力重击
+
+Catch All
+= 全部抓取
+
+Psychoshock
+= 念力冲击
+
+Speed Up
+= 加速
+
+Unlocked (15)
+= 已解锁（15）
+
+Unlocked (255)
+= 已解锁（255）
+
+Combot
+= Combot
+
+Game screen: zenny, the pouch and the item box
+= 游戏界面：金币、道具袋和物品箱
+
+Game screen: the 100 challenges
+= 游戏界面：100 个挑战
+
+Game screen: the lives and rings of each story, every upgrade, and the stories and extras unlocked
+= 游戏界面：每个故事的生命数和金环、全部强化，以及已解锁的故事和额外内容
+
+Game screen: the unlocked characters and the theater
+= 游戏界面：已解锁的角色和剧场
+
+Game screen: gold, SP, the stats of Adol and everyone who joins him, and the level of every skill they know
+= 游戏界面：金币、SP、阿德尔和所有同伴的属性，以及每个已学技能的等级
+
+%APPDATA%\MarathonRecomp\save, where Marathon Recompiled keeps it; a save taken off the console opens too
+= %APPDATA%\MarathonRecomp\save（Marathon Recompiled 的存档位置；从主机取出的存档也能打开）
+
+Member 2
+= 成员 2
+
+Member 3
+= 成员 3
+
+Member 4
+= 成员 4
+
+Member 5
+= 成员 5
+
+Member 6
+= 成员 6
+
+Member 7
+= 成员 7
+
+Gold rings
+= 金环
+
+11
+= 11
+
+12
+= 12
+
+13
+= 13
+
 Game screen: money, level and experience, items
 = 游戏界面：金钱、等级和经验、物品
 
@@ -78075,222 +78207,6 @@ Slot 5: items
 
 Slot 6: items
 = 存档6：物品
-
-Drink R
-= Drink R
-
-Brass Knuckles
-= Brass Knuckles
-
-F Knife
-= F Knife
-
-S Knife
-= S Knife
-
-B Knife
-= B Knife
-
-Glass Shard
-= Glass Shard
-
-Blackjack
-= Blackjack
-
-Nail Bat
-= Nail Bat
-
-Wrench
-= Wrench
-
-Bat
-= Bat
-
-Pool Cue
-= Pool Cue
-
-Golf Club
-= Golf Club
-
-Hockey Stick
-= Hockey Stick
-
-Broom
-= Broom
-
-Board
-= Board
-
-Steel Beam
-= Steel Beam
-
-Log
-= Log
-
-Stun Rod
-= Stun Rod
-
-Claw
-= Claw
-
-Katana
-= Katana
-
-Nightstick
-= Nightstick
-
-9mm
-= 9mm
-
-Magnum
-= Magnum
-
-Spy Gun
-= Spy Gun
-
-Blue Gun
-= Blue Gun
-
-Scalpel
-= Scalpel
-
-Metal Fist
-= Metal Fist
-
-Lock Picks
-= Lock Picks
-
-Memento Ring
-= Memento Ring
-
-Photo of Man
-= Photo of Man
-
-Drugs
-= Drugs
-
-Butter
-= Butter
-
-Machine Gun Parts
-= Machine Gun Parts
-
-Crown Tablet
-= Crown Tablet
-
-Radio
-= Radio
-
-Fan
-= Fan
-
-Udon Flour
-= Udon Flour
-
-Disk
-= Disk
-
-Junk No. 1
-= Junk No. 1
-
-Junk No. 2
-= Junk No. 2
-
-Junk No. 3
-= Junk No. 3
-
-Junk No. 4
-= Junk No. 4
-
-Junk No. 5
-= Junk No. 5
-
-Junk No. 6
-= Junk No. 6
-
-Junk No. 7
-= Junk No. 7
-
-Gun Object
-= Gun Object
-
-Envelope
-= Envelope
-
-Pig Ring
-= Pig Ring
-
-Pig Ring 2
-= Pig Ring 2
-
-Credit Card
-= Credit Card
-
-Nice Perfume
-= Nice Perfume
-
-Warehouse Key
-= Warehouse Key
-
-Drugs 2
-= Drugs 2
-
-Protein (S)
-= Protein (S)
-
-Protein (L)
-= Protein (L)
-
-Medicine (S)
-= Medicine (S)
-
-Medicine (M)
-= Medicine (M)
-
-Medicine (L)
-= Medicine (L)
-
-Drink B
-= Drink B
-
-Drink G
-= Drink G
-
-Turkey
-= Turkey
-
-R Drug
-= R Drug
-
-Discount Med
-= Discount Med
-
-Pheromones
-= Pheromones
-
-C Room Key
-= C Room Key
-
-Service Key
-= Service Key
-
-Heatdown
-= Heatdown
-
-Boilermaker
-= Boilermaker
-
-Backfire
-= Backfire
-
-Draft Beer
-= Draft Beer
-
-Odd Drink
-= Odd Drink
-
-B. List
-= B. List
 
 Endless Demolition Shots
 = 无限毁灭射击

@@ -78057,6 +78057,138 @@ VFX gauge
 Max VFX gauge
 = Medidor VFX máximo
 
+Pouch
+= Bolsa
+
+Nationality
+= Nacionalidad
+
+Last Story
+= Última historia
+
+Sonic's story
+= Historia de Sonic
+
+Shadow's story
+= Historia de Shadow
+
+Silver's story
+= Historia de Silver
+
+Battle mode
+= Modo batalla
+
+Audio room
+= Sala de audio
+
+Sonic's upgrades
+= Mejoras de Sonic
+
+Shadow's upgrades
+= Mejoras de Shadow
+
+Silver's upgrades
+= Mejoras de Silver
+
+Light Dash
+= Light Dash
+
+Sliding
+= Deslizamiento
+
+Bound Jump
+= Bound Jump
+
+Homing Smash
+= Homing Smash
+
+White Gem
+= Gema blanca
+
+Sky Gem
+= Gema celeste
+
+Rainbow Gem
+= Gema arcoíris
+
+Chaos Boost level 1
+= Chaos Boost nivel 1
+
+Chaos Boost level 2
+= Chaos Boost nivel 2
+
+Chaos Boost level 3
+= Chaos Boost nivel 3
+
+Hold Smash
+= Hold Smash
+
+Catch All
+= Catch All
+
+Psychoshock
+= Psychoshock
+
+Speed Up
+= Speed Up
+
+Unlocked (15)
+= Desbloqueado (15)
+
+Unlocked (255)
+= Desbloqueado (255)
+
+Combot
+= Combot
+
+Game screen: zenny, the pouch and the item box
+= Pantalla del juego: zenny, la bolsa y el baúl de objetos
+
+Game screen: the 100 challenges
+= Pantalla del juego: los 100 desafíos
+
+Game screen: the lives and rings of each story, every upgrade, and the stories and extras unlocked
+= Pantalla del juego: las vidas y los anillos de cada historia, todas las mejoras y las historias y extras desbloqueados
+
+Game screen: the unlocked characters and the theater
+= Pantalla del juego: los personajes desbloqueados y el teatro
+
+Game screen: gold, SP, the stats of Adol and everyone who joins him, and the level of every skill they know
+= Pantalla del juego: oro, SP, las estadísticas de Adol y de todos los que se le unen, y el nivel de cada habilidad que conocen
+
+%APPDATA%\MarathonRecomp\save, where Marathon Recompiled keeps it; a save taken off the console opens too
+= %APPDATA%\MarathonRecomp\save, donde lo guarda Marathon Recompiled; también se abre una partida sacada de la consola
+
+Member 2
+= Miembro 2
+
+Member 3
+= Miembro 3
+
+Member 4
+= Miembro 4
+
+Member 5
+= Miembro 5
+
+Member 6
+= Miembro 6
+
+Member 7
+= Miembro 7
+
+Gold rings
+= Anillos dorados
+
+11
+= 11
+
+12
+= 12
+
+13
+= 13
+
 Game screen: money, level and experience, items
 = Pantalla del juego: dinero, nivel y experiencia, objetos
 
@@ -78077,222 +78209,6 @@ Slot 5: items
 
 Slot 6: items
 = Partida 6: objetos
-
-Drink R
-= Drink R
-
-Brass Knuckles
-= Brass Knuckles
-
-F Knife
-= F Knife
-
-S Knife
-= S Knife
-
-B Knife
-= B Knife
-
-Glass Shard
-= Glass Shard
-
-Blackjack
-= Blackjack
-
-Nail Bat
-= Nail Bat
-
-Wrench
-= Wrench
-
-Bat
-= Bat
-
-Pool Cue
-= Pool Cue
-
-Golf Club
-= Golf Club
-
-Hockey Stick
-= Hockey Stick
-
-Broom
-= Broom
-
-Board
-= Board
-
-Steel Beam
-= Steel Beam
-
-Log
-= Log
-
-Stun Rod
-= Stun Rod
-
-Claw
-= Claw
-
-Katana
-= Katana
-
-Nightstick
-= Nightstick
-
-9mm
-= 9mm
-
-Magnum
-= Magnum
-
-Spy Gun
-= Spy Gun
-
-Blue Gun
-= Blue Gun
-
-Scalpel
-= Scalpel
-
-Metal Fist
-= Metal Fist
-
-Lock Picks
-= Lock Picks
-
-Memento Ring
-= Memento Ring
-
-Photo of Man
-= Photo of Man
-
-Drugs
-= Drugs
-
-Butter
-= Butter
-
-Machine Gun Parts
-= Machine Gun Parts
-
-Crown Tablet
-= Crown Tablet
-
-Radio
-= Radio
-
-Fan
-= Fan
-
-Udon Flour
-= Udon Flour
-
-Disk
-= Disk
-
-Junk No. 1
-= Junk No. 1
-
-Junk No. 2
-= Junk No. 2
-
-Junk No. 3
-= Junk No. 3
-
-Junk No. 4
-= Junk No. 4
-
-Junk No. 5
-= Junk No. 5
-
-Junk No. 6
-= Junk No. 6
-
-Junk No. 7
-= Junk No. 7
-
-Gun Object
-= Gun Object
-
-Envelope
-= Envelope
-
-Pig Ring
-= Pig Ring
-
-Pig Ring 2
-= Pig Ring 2
-
-Credit Card
-= Credit Card
-
-Nice Perfume
-= Nice Perfume
-
-Warehouse Key
-= Warehouse Key
-
-Drugs 2
-= Drugs 2
-
-Protein (S)
-= Protein (S)
-
-Protein (L)
-= Protein (L)
-
-Medicine (S)
-= Medicine (S)
-
-Medicine (M)
-= Medicine (M)
-
-Medicine (L)
-= Medicine (L)
-
-Drink B
-= Drink B
-
-Drink G
-= Drink G
-
-Turkey
-= Turkey
-
-R Drug
-= R Drug
-
-Discount Med
-= Discount Med
-
-Pheromones
-= Pheromones
-
-C Room Key
-= C Room Key
-
-Service Key
-= Service Key
-
-Heatdown
-= Heatdown
-
-Boilermaker
-= Boilermaker
-
-Backfire
-= Backfire
-
-Draft Beer
-= Draft Beer
-
-Odd Drink
-= Odd Drink
-
-B. List
-= B. List
 
 Endless Demolition Shots
 = Demolition Shots infinitos
