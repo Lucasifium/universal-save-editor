@@ -1,0 +1,66 @@
+name = "Darksiders II (Switch)"
+tab = "Hero"
+accent = [120, 80, 170]
+kind = "Darksiders II (Switch) save"
+markers = []
+subtitle = '''Close the emulator first.'''
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Gilt", "/Slot 1/Hero/Gilt"],
+    ["Boatman coins", "/Slot 1/Hero/Boatman coins"],
+    ["Health potions", "/Slot 1/Hero/Health potions"],
+    ["Wrath potions", "/Slot 1/Hero/Wrath potions"],
+    ["Level", "/Slot 1/Hero/Level"],
+]
+
+[[lists]]
+title = "Slot 1: Skills"
+path = "/Slot 1/Skills"
+shape = "map"
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Gilt", "/Slot 2/Hero/Gilt"],
+    ["Boatman coins", "/Slot 2/Hero/Boatman coins"],
+    ["Health potions", "/Slot 2/Hero/Health potions"],
+    ["Wrath potions", "/Slot 2/Hero/Wrath potions"],
+    ["Level", "/Slot 2/Hero/Level"],
+]
+
+[[lists]]
+title = "Slot 2: Skills"
+path = "/Slot 2/Skills"
+shape = "map"
+
+[[sections]]
+title = "Slot 3"
+rows = [
+    ["Gilt", "/Slot 3/Hero/Gilt"],
+    ["Boatman coins", "/Slot 3/Hero/Boatman coins"],
+    ["Health potions", "/Slot 3/Hero/Health potions"],
+    ["Wrath potions", "/Slot 3/Hero/Wrath potions"],
+    ["Level", "/Slot 3/Hero/Level"],
+]
+
+[[lists]]
+title = "Slot 3: Skills"
+path = "/Slot 3/Skills"
+shape = "map"
+
+[[sections]]
+title = "Slot 4"
+rows = [
+    ["Gilt", "/Slot 4/Hero/Gilt"],
+    ["Boatman coins", "/Slot 4/Hero/Boatman coins"],
+    ["Health potions", "/Slot 4/Hero/Health potions"],
+    ["Wrath potions", "/Slot 4/Hero/Wrath potions"],
+    ["Level", "/Slot 4/Hero/Level"],
+]
+
+[[lists]]
+title = "Slot 4: Skills"
+path = "/Slot 4/Skills"
+shape = "map"

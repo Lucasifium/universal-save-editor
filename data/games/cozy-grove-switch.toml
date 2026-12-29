@@ -1,0 +1,23 @@
+name = "Cozy Grove (Switch)"
+tab = "Camp"
+accent = [220, 150, 90]
+markers = ["/Player/Wallet/Currencies/cash", "/Player/Inventory/SlotDisplayOrder"]
+subtitle = '''Close the emulator first.'''
+
+[[sections]]
+title = "General"
+rows = [
+    ["Coins", "/Player/Wallet/Currencies/cash"],
+]
+
+[[tables]]
+title = "Backpack"
+path = "/Player/Inventory/SlotDisplayOrder"
+name = ["/item/configID/Value"]
+cols = [["Count", "/amount"]]
+
+[[tables]]
+title = "Storage"
+path = "/Player/Storage/SlotDisplayOrder"
+name = ["/item/configID/Value"]
+cols = [["Count", "/amount"]]

@@ -26,6 +26,20 @@
 - Hexen: saves of the first release open too.
 - The Legend of Kyrandia: Book One: the DOS game's own saves open too, with the inventory to edit.
 - Jagged Alliance 2: Unfinished Business saves open too.
+- New screen: Dragon Quest VII for the Nintendo 3DS (gold, the bank, casino tokens, mini medals, and the level, experience and stats of all six characters).
+- New screen: Dragon Quest Builders for the Switch (the builder's HP, attack and defence, and how many of each thing the bag and the chest hold).
+- New screen: Dragon Star Varnir for the PlayStation 4 (gold, madness, every character's experience and Factor Points, the bonds, and the growth, fullness and madness of the little sisters).
+- New screen: Ducati World for the Dreamcast (credits).
+- New screen: Donkey Kong Country Returns 3D for the Nintendo 3DS (bananas, Banana Coins and red balloons).
+- New screen: Donkey Kong Land for the Game Boy (the open levels, the level you are on, the boulders cleared and the play time of every slot).
+- New screen: CRYSTAR for the PlayStation 4 (essence, the level, experience and stats of all four fighters, materials and food).
+- New screen: Diablo III for the Switch and PlayStation 4 (gold, Blood Shards, crafting materials and Greater Rift Keystones, apart for normal, Hardcore and seasonal heroes).
+- New screen: Darksiders II for the Switch (gilt, health and wrath potions, and the points in every skill Death has learned, for every slot).
+- New screen: Disgaea 1 Complete for the Switch (each character's level, experience, current HP and SP, the eight stats and mana).
+- New screen: Digimon Story: Cyber Sleuth for the PS Vita (yen, party memory, the ABI, CAM and personality of the party's Digimon, and the items you own).
+- New screen: Cozy Grove for the Switch (coins, and how many of each thing the backpack and storage hold).
+- New screen: Cruis'n Blast for the Switch (cash and nitro of each player, the experience of every car, the cars you own and the keys found on each track).
+- New screen: Doraemon Story of Seasons for the PlayStation 4 (money, stamina, the date, the things in the bag, and the affection and stress of your animals).
 - New screen: Mortal Kombat: Deadly Alliance for the PlayStation 2 (koins, Konquest missions done, wins and losses).
 - New screen: Tactics Ogre for the PlayStation (money, every unit's level and stats).
 - New screen: Super Mario Advance 4: Super Mario Bros. 3 for the Game Boy Advance (lives, coins and items).

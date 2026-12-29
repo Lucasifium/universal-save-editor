@@ -6,7 +6,9 @@
 //! DigimonSaveEditor (public domain); the Digimon records and the names are facts from
 //! Digimon-Story-Cyber-Sleuth-Complete-Edition-Switch-Save-Editor.
 //!
-//! One file holds both stories, each with a party, items and money of its own.
+//! The PlayStation Vita game came first and has the first story alone, not encrypted.
+//!
+//! One file of the later versions holds both stories, each with a party, items and money of its own.
 
 use super::bytes::le32;
 use super::fields::{Builder, Checksum, Kind};
@@ -16,8 +18,11 @@ use std::collections::HashMap;
 use std::sync::LazyLock;
 
 pub const KIND: &str = "Digimon Story Cyber Sleuth save";
+/// The first game alone, on the PlayStation Vita.
+pub const KIND_VITA: &str = "Digimon Story Cyber Sleuth (Vita) save";
 const PC_SIZE: usize = 843_568;
 const SWITCH_SIZE: usize = 843_600;
+const VITA_SIZE: usize = 473_472;
 /// "@Lilimon" as a number, mixed with the program's own constant.
 const VALUE: u64 = u64::from_le_bytes(*b"@Lilimon") ^ 0x1415_9265_3589_7932;
 
@@ -79,16 +84,18 @@ struct Story {
     party: usize,
     items: usize,
     money: usize,
+    slots: usize,
 }
 
-const SLEUTH: Story = Story { name: "Cyber Sleuth", party: 0x3CA9C, items: 0x3EB30, money: 0x4B9B8 };
-const HACKER: Story = Story { name: "Hacker's Memory", party: 0x9E23C, items: 0xA02D0, money: 0xAD158 };
+const SLEUTH: Story = Story { name: "Cyber Sleuth", party: 0x3CA9C, items: 0x3EB30, money: 0x4B9B8, slots: 2_000 };
+const HACKER: Story = Story { name: "Hacker's Memory", party: 0x9E23C, items: 0xA02D0, money: 0xAD158, slots: 2_000 };
+/// Places from apollo-patches (GPL-3.0; see THIRD_PARTY_NOTICES.md).
+const VITA: Story = Story { name: "Cyber Sleuth", party: 0x31EAC, items: 0x34A30, money: 0x3EB58, slots: 1_719 };
 /// How much earlier the second story's things are in the PC version.
 const PC_LESS: usize = 16;
 
 const PARTY: usize = 11;
 const DIGIMON: usize = 0x240;
-const ITEMS: usize = 2000;
 const ITEM: usize = 24;
 #[rustfmt::skip]
 const PERSONALITIES: [(&str, u64); 8] = [
@@ -130,7 +137,7 @@ fn story(b: &mut Builder, p: &[u8], s: &Story, less: usize) {
         b.pick(&["Party", &row, "Personality"], at + 0x84, Kind::U8, &personalities);
     }
     let mut seen = vec![];
-    for at in (0..ITEMS).map(|i| s.items - less + i * ITEM) {
+    for at in (0..s.slots).map(|i| s.items - less + i * ITEM) {
         // Only things that stack: supplies, equipment and farm goods. Key items and medals stay as they are.
         let (used, kind, id) = (p[at] & 1 == 1, le32(p, at + 8), le32(p, at + 12));
         if used && kind <= 2 && (1..=99).contains(&p[at + 20]) {
@@ -141,6 +148,11 @@ fn story(b: &mut Builder, p: &[u8], s: &Story, less: usize) {
 }
 
 pub fn parse(d: &[u8]) -> Option<TreeDoc> {
+    if d.len() == VITA_SIZE && le32(d, 0) == 0x0B {
+        let mut b = Builder::new(d);
+        story(&mut b, d, &VITA, 0);
+        return (!b.is_empty()).then(|| b.finish(KIND_VITA, Checksum::None).with_note(tx("Close the emulator first.")));
+    }
     let pc = match d.len() {
         PC_SIZE => true,
         SWITCH_SIZE => false,
@@ -223,6 +235,23 @@ mod tests {
             assert_eq!(out.iter().zip(&old).filter(|(a, b)| a != b).count(), 5, "the new-item mark and everything else stay");
             crate::edit_fuzz::edits_hold("sample", &d, 10);
         }
+    }
+
+    #[test]
+    fn the_vita_game_opens_too() {
+        let mut d = vec![0u8; VITA_SIZE];
+        assert!(parse(&d).is_none());
+        put(&mut d, 0, 0x0B);
+        put(&mut d, VITA.money, 59);
+        let at = VITA.party;
+        (d[at], d[at + 0x10], d[at + 0x74], d[at + 0x84], d[at + 0xAE]) = (1, 50, 12, 3, 40);
+        let mut doc = parse(&d).unwrap();
+        assert_eq!((doc.kind_name.as_str(), doc.to_bytes().unwrap()), (KIND_VITA, d.clone()));
+        doc.set("/Stories/Cyber Sleuth/Yen", json!(9_999_999)).unwrap();
+        doc.set("/Party/Cyber Sleuth, 1/ABI", json!(200)).unwrap();
+        let again = parse(&doc.to_bytes().unwrap()).unwrap();
+        assert_eq!((&again.view["Stories"]["Cyber Sleuth"]["Yen"], &again.view["Party"]["Cyber Sleuth, 1"]["ABI"]), (&json!(9_999_999), &json!(200)));
+        crate::edit_fuzz::edits_hold("sample", &d, 10);
     }
 
     #[test]
