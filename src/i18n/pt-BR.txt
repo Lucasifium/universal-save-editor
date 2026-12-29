@@ -71692,9 +71692,6 @@ Game screen: the money of every faction
 Game screen: the general's experience and the difficulty
 = Tela do jogo: a experiência do general e a dificuldade
 
-Shrek
-= Shrek
-
 Dinars
 = Dinares
 
@@ -71926,9 +71923,6 @@ PlayerData.ttd from AppData\LocalLow\Tiny Forge Gaming\Tiny Tactics. The points,
 Game screen: the points, lives and challenges of every level
 = Tela do jogo: os pontos, as vidas e os desafios de cada fase
 
-Castle
-= Castelo
-
 Purple essence
 = Essência roxa
 
@@ -72007,9 +72001,6 @@ The backup memory of a Saturn emulator (*.bkr, *.srm). The HP, MP and experience
 Game screen: the HP, MP and experience of the party
 = Tela do jogo: HP, MP e experiência do grupo
 
-Snake
-= Snake
-
 Weapons and ammunition
 = Armas e munição
 
@@ -72051,3 +72042,6 @@ Supply 9
 
 Supply 10
 = Suprimento 10
+
+%APPDATA%\\Sword of the Stars - The Pit
+= %APPDATA%\Sword of the Stars - The Pit

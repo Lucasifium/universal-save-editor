@@ -20,7 +20,7 @@ pub const ALBERT: &str = "Albert Odyssey: Legend of Eldean save";
 pub const SNAKE: &str = "Metal Gear Solid: Snake Eater 3D save";
 
 pub fn parse(d: &[u8]) -> Option<TreeDoc> {
-    match d.len() {
+    let sized = match d.len() {
         7266 => creep_night(d),
         POP2_SIZE => prince_of_persia2(d),
         1009 => grand_theft_auto(d),
@@ -30,8 +30,9 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
         12_884 => zed(d),
         2048 => shrek_the_third(d),
         SNAKE_SIZE => snake_eater(d),
-        _ => generals_mission(d).or_else(|| kam_campaigns(d)).or_else(|| sharpshooter3(d)),
-    }
+        _ => None,
+    };
+    sized.or_else(|| generals_mission(d)).or_else(|| kam_campaigns(d)).or_else(|| sharpshooter3(d))
 }
 
 /// The text up to the first zero, when all of it is plain.
@@ -177,10 +178,10 @@ fn generals_mission(d: &[u8]) -> Option<TreeDoc> {
     if d.len() > 1024 || !d.starts_with(HEAD) || !d.ends_with(b"\x06SG_EOF") {
         return None;
     }
-    let at = 20 + size_at(d, 16)?;
+    let at = size_at(d, 16)?.checked_add(20)?;
     let chunk = d.get(at..)?.strip_prefix(CAMPAIGN)?;
     let start = d.len() - chunk.len();
-    if start + 4 + size_at(d, start)? + 7 != d.len() || *d.get(start + 4)? != 3 {
+    if size_at(d, start)?.checked_add(start + 4 + 7)? != d.len() || *d.get(start + 4)? != 3 {
         return None;
     }
     let word = |at: usize| {
@@ -217,7 +218,7 @@ fn shrek_the_third(d: &[u8]) -> Option<TreeDoc> {
             _ => {
                 if let Some(who) = name.strip_prefix("costume") {
                     b.ranged(&["Costumes", who], v, Kind::I32, 0, 9);
-                } else if let Some(i) = name.strip_prefix("chalice_").and_then(|i| i.parse::<u32>().ok()) {
+                } else if let Some(i) = name.strip_prefix("chalice_").and_then(|i| i.parse::<u32>().ok()).filter(|i| *i < 100) {
                     b.ranged(&["Chalices", &format!("Chapter {}", i + 1)], v, Kind::I32, 0, 99);
                 } else if name == "unlockables" {
                     for i in 0..25 {
@@ -524,6 +525,12 @@ mod tests {
         d.pop();
         assert!(parse(&d).is_none());
         assert!(parse(&knights()[..20]).is_none());
+        // A chapter that can't be.
+        let mut d = ogre();
+        let at = d.windows(9).position(|w| w == b"chalice_0").unwrap();
+        d.splice(at - 2..at + 9, *b"\x12\0chalice_4294967295");
+        d.truncate(2048);
+        assert!(parse(&d).unwrap().view.get("Chalices").is_none());
     }
 
     /// Runs of edits, saved and read back.

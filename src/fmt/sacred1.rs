@@ -30,7 +30,8 @@ fn part(d: &[u8], id: u32) -> Option<(usize, usize, usize)> {
 /// Where the zlib data of the hero is, and what it holds.
 fn hero(d: &[u8]) -> Option<(std::ops::Range<usize>, Vec<u8>)> {
     let (_, at, full) = part(d, HERO)?;
-    if full > 1 << 20 || d.get(at..at + 4)? != PACKED {
+    // The parts come behind the table.
+    if at < TABLE_END || full > 1 << 20 || d.get(at..)?.get(..4)? != PACKED {
         return None;
     }
     let from = at + PACKED_HEAD;
@@ -144,6 +145,13 @@ mod tests {
         assert!(parse(&save()[..0x200]).is_none());
         let mut d = save();
         d[0x100] = 0;
+        assert!(parse(&d).is_none());
+        // A hero in front of the table would push the table out of place.
+        let mut d = save();
+        let (_, at, _) = part(&d, HERO).unwrap();
+        let hero = d[at..].iter().copied().take(200).collect::<Vec<_>>();
+        d[4..4 + hero.len()].copy_from_slice(&hero);
+        put32(&mut d, 0x100 + 4, 4);
         assert!(parse(&d).is_none());
     }
 

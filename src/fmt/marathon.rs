@@ -44,7 +44,7 @@ fn player(d: &[u8]) -> Option<usize> {
     let mut at = HEAD;
     // The chunks of the first level, up to the one with no next.
     for _ in 0..200 {
-        let head = d.get(at..at + 16).filter(|_| at < end)?;
+        let head = d.get(at..)?.get(..16).filter(|_| at < end)?;
         let (next, len) = (size_be_at(head, 4)?, size_be_at(head, 8)?);
         if head[..4] == *b"plyr" {
             return (len == PLAYER && at + 16 + len <= end).then_some(at + 16);

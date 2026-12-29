@@ -71659,9 +71659,6 @@ Game screen: the money of every faction
 Game screen: the general's experience and the difficulty
 = 게임 화면: 장군의 경험치, 난이도
 
-Shrek
-= 슈렉
-
 Dinars
 = 디나르
 
@@ -71893,9 +71890,6 @@ PlayerData.ttd from AppData\LocalLow\Tiny Forge Gaming\Tiny Tactics. The points,
 Game screen: the points, lives and challenges of every level
 = 게임 화면: 모든 레벨의 포인트, 생명, 도전
 
-Castle
-= 성
-
 Purple essence
 = 보라색 정수
 
@@ -71974,9 +71968,6 @@ The backup memory of a Saturn emulator (*.bkr, *.srm). The HP, MP and experience
 Game screen: the HP, MP and experience of the party
 = 게임 화면: 파티의 HP, MP, 경험치
 
-Snake
-= 스네이크
-
 Weapons and ammunition
 = 무기와 탄약
 
@@ -72018,3 +72009,6 @@ Supply 9
 
 Supply 10
 = 의료품 10
+
+%APPDATA%\\Sword of the Stars - The Pit
+= %APPDATA%\Sword of the Stars - The Pit
