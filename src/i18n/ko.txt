@@ -70244,9 +70244,6 @@ Camp items
 NorGame.sav from the game's SaveGames folder. Currency and slime tokens. Close the game first.
 = 게임의 SaveGames 폴더에 있는 NorGame.sav. 재화와 슬라임 토큰. 먼저 게임을 종료하세요.
 
-Racer
-= 레이서
-
 Currency earned
 = 획득한 재화
 

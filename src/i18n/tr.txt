@@ -70275,9 +70275,6 @@ Camp items
 NorGame.sav from the game's SaveGames folder. Currency and slime tokens. Close the game first.
 = oyunun SaveGames klasöründeki NorGame.sav. Para birimi ve balçık jetonları. Önce oyunu kapatın.
 
-Racer
-= Yarışçı
-
 Currency earned
 = Kazanılan para
 

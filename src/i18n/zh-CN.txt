@@ -70271,9 +70271,6 @@ Camp items
 NorGame.sav from the game's SaveGames folder. Currency and slime tokens. Close the game first.
 = 游戏 SaveGames 文件夹中的 NorGame.sav。货币和粘液代币。请先关闭游戏。
 
-Racer
-= 赛车手
-
 Currency earned
 = 已获得货币
 

@@ -70278,9 +70278,6 @@ Camp items
 NorGame.sav from the game's SaveGames folder. Currency and slime tokens. Close the game first.
 = NorGame.sav z folderu SaveGames gry. Waluta i żetony szlamu. Najpierw zamknij grę.
 
-Racer
-= Zawodnik
-
 Currency earned
 = Zdobyta waluta
 

@@ -70274,9 +70274,6 @@ Camp items
 NorGame.sav from the game's SaveGames folder. Currency and slime tokens. Close the game first.
 = NorGame.sav из папки SaveGames игры. Валюта и жетоны слизи. Сначала закройте игру.
 
-Racer
-= Гонщик
-
 Currency earned
 = Заработанная валюта
 

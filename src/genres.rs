@@ -2,7 +2,7 @@
 
 /// (game name as in `games::GAMES`, genre key from `site::GENRES`).
 pub const GAME_GENRES: &[(&str, &str)] = &[
-    ("Antioma", "adventure"),
+    ("Antioma", "action"),
     ("Bus World", "simulation"),
     ("Cralon", "rpg"),
     ("Daemon X Machina: Titanic Scion", "action"),
@@ -15,7 +15,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Skyhill", "roguelike"),
     ("Super Meat Boy 3D", "action"),
     ("The Adventures of Sir Kicksalot", "rpg"),
-    ("Tormented Souls", "adventure"),
+    ("Tormented Souls", "action"),
     ("Unbox the Room", "simulation"),
     ("Yarn Guardians", "action"),
     ("18 Wheels of Steel: Convoy", "simulation"),

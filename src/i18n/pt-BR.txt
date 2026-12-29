@@ -70254,13 +70254,13 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 = {0}: bônus
 
 Save1.sav to Save3.sav and AutoSave.sav from the game's SaveGames folder. Gold, health, courage, level and experience. Close the game first.
-= Save1.sav a Save3.sav e AutoSave.sav da pasta SaveGames do jogo. Ouro, saúde, coragem, nível e experiência. Feche o jogo antes.
+= Save1.sav a Save3.sav e AutoSave.sav da pasta SaveGames do jogo. Ouro, saúde, coragem, nível e experiência. Feche o jogo primeiro.
 
 Max courage
 = Coragem máxima
 
 Auto04.sav and the other slots from the DXMTS\Saved\SaveGames folder. Money, points and item counts. Close the game first.
-= Auto04.sav e os outros slots da pasta DXMTS\Saved\SaveGames. Dinheiro, pontos e quantidades de itens. Feche o jogo antes.
+= Auto04.sav e os outros slots da pasta DXMTS\Saved\SaveGames. Dinheiro, pontos e quantidades de itens. Feche o jogo primeiro.
 
 Element release points
 = Pontos de liberação elemental
@@ -70275,10 +70275,7 @@ Camp items
 = Itens de acampamento
 
 NorGame.sav from the game's SaveGames folder. Currency and slime tokens. Close the game first.
-= NorGame.sav da pasta SaveGames do jogo. Moeda e fichas de slime. Feche o jogo antes.
-
-Racer
-= Piloto
+= NorGame.sav da pasta SaveGames do jogo. Moeda e fichas de slime. Feche o jogo primeiro.
 
 Currency earned
 = Moeda ganha
@@ -70290,10 +70287,10 @@ Slime tokens
 = Fichas de slime
 
 savefileA, savefileB and savefileC from the game's Saves folder. Items carried and run statistics. Close the game first.
-= savefileA, savefileB e savefileC da pasta Saves do jogo. Itens carregados e estatísticas da partida. Feche o jogo antes.
+= savefileA, savefileB e savefileC da pasta Saves do jogo. Itens carregados e estatísticas da partida. Feche o jogo primeiro.
 
 The .json.gz files in the ktsav folders of the game's saves folder. Health and ammunition. Close the game first.
-= Os arquivos .json.gz das pastas ktsav, dentro da pasta saves do jogo. Saúde e munição. Feche o jogo antes.
+= Os arquivos .json.gz das pastas ktsav, dentro da pasta saves do jogo. Saúde e munição. Feche o jogo primeiro.
 
 Ammo type 2
 = Munição tipo 2
@@ -70311,16 +70308,16 @@ Ammo type 6
 = Munição tipo 6
 
 The .tres save named after your character. Skill ranks. Close the game first.
-= O save .tres com o nome do seu personagem. Níveis de habilidade. Feche o jogo antes.
+= O save .tres com o nome do seu personagem. Níveis de habilidade. Feche o jogo primeiro.
 
 Db.xml from the Daedalic Entertainment GmbH\Skyhill\Savegames folder. Health, food, level and skill points. Close the game first.
-= Db.xml da pasta Daedalic Entertainment GmbH\Skyhill\Savegames. Saúde, comida, nível e pontos de habilidade. Feche o jogo antes.
+= Db.xml da pasta Daedalic Entertainment GmbH\Skyhill\Savegames. Saúde, comida, nível e pontos de habilidade. Feche o jogo primeiro.
 
 Max food
 = Comida máxima
 
 savegame1.save and the other slots from the game's save folder. Money and the levels of the active party. Close the game first.
-= savegame1.save e os outros slots da pasta de saves do jogo. Dinheiro e níveis do grupo ativo. Feche o jogo antes.
+= savegame1.save e os outros slots da pasta de saves do jogo. Dinheiro e níveis do grupo ativo. Feche o jogo primeiro.
 
 Active party
 = Grupo ativo
@@ -70329,25 +70326,25 @@ Class level
 = Nível de classe
 
 Slot1_m0.sav and its neighbours from the slot folders in the game's SaveGames folder. Gold. Close the game first.
-= Slot1_m0.sav e os arquivos vizinhos, nas pastas de slot da pasta SaveGames do jogo. Ouro. Feche o jogo antes.
+= Slot1_m0.sav e os arquivos vizinhos, nas pastas de slot da pasta SaveGames do jogo. Ouro. Feche o jogo primeiro.
 
 release_state.txt and the other state files from the game's dialogic saves folder. Health and coins. Close the game first.
-= release_state.txt e os outros slots da pasta dialogic saves do jogo. Saúde e moedas. Feche o jogo antes.
+= release_state.txt e os outros slots da pasta dialogic saves do jogo. Saúde e moedas. Feche o jogo primeiro.
 
 Coins (chapter 2)
 = Moedas (capítulo 2)
 
 progressdata.json from the game's save folder. Levels finished, stars and plush toys. Close the game first.
-= progressdata.json da pasta de saves do jogo. Níveis concluídos, estrelas e pelúcias. Feche o jogo antes.
+= progressdata.json da pasta de saves do jogo. Níveis concluídos, estrelas e pelúcias. Feche o jogo primeiro.
 
 Plush toys
 = Pelúcias
 
 Slot1.es3 from the game's save folder. Money. Close the game first.
-= Slot1.es3 da pasta de saves do jogo. Dinheiro. Feche o jogo antes.
+= Slot1.es3 da pasta de saves do jogo. Dinheiro. Feche o jogo primeiro.
 
 yg0.save and the other slots from the game's save folder. Cookies, fish and the cats' health. Close the game first.
-= yg0.save e os outros slots da pasta de saves do jogo. Biscoitos, peixes e saúde dos gatos. Feche o jogo antes.
+= yg0.save e os outros slots da pasta de saves do jogo. Biscoitos, peixes e saúde dos gatos. Feche o jogo primeiro.
 
 Health (cat 1)
 = Saúde (gato 1)
@@ -70356,13 +70353,13 @@ Health (cat 2)
 = Saúde (gato 2)
 
 saveData.sav from the game's save folder. Driver level and experience. Close the game first.
-= saveData.sav da pasta de saves do jogo. Nível e experiência do motorista. Feche o jogo antes.
+= saveData.sav da pasta de saves do jogo. Nível e experiência do motorista. Feche o jogo primeiro.
 
 roster.xml from the game's save folder. The experience of every trooper. Close the game first.
-= roster.xml da pasta de saves do jogo. A experiência de cada soldado. Feche o jogo antes.
+= roster.xml da pasta de saves do jogo. A experiência de cada soldado. Feche o jogo primeiro.
 
 SG_SaveSlotData_Slot1.sav and the other slots from the game's SaveGames folder. Each level's progress and deaths. Close the game first.
-= SG_SaveSlotData_Slot1.sav e os outros slots da pasta SaveGames do jogo. Progresso e mortes de cada nível. Feche o jogo antes.
+= SG_SaveSlotData_Slot1.sav e os outros slots da pasta SaveGames do jogo. Progresso e mortes de cada nível. Feche o jogo primeiro.
 
 Bandage
 = Bandagem

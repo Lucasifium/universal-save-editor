@@ -70276,9 +70276,6 @@ Camp items
 NorGame.sav from the game's SaveGames folder. Currency and slime tokens. Close the game first.
 = ゲームの SaveGames フォルダー内 NorGame.sav。通貨とスライムトークン。先にゲームを終了してください。
 
-Racer
-= レーサー
-
 Currency earned
 = 獲得した通貨
 

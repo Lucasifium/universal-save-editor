@@ -70275,9 +70275,6 @@ Camp items
 NorGame.sav from the game's SaveGames folder. Currency and slime tokens. Close the game first.
 = NorGame.sav dans le dossier SaveGames du jeu. Monnaie et jetons de slime. Fermez d'abord le jeu.
 
-Racer
-= Pilote
-
 Currency earned
 = Monnaie gagnée
 
@@ -70366,49 +70363,49 @@ Bandage
 = Pansement
 
 Game screen: health and coins
-= Écran du jeu : santé et pièces
+= Écran de jeu : santé et pièces
 
 Game screen: driver level and experience
-= Écran du jeu : niveau et expérience du conducteur
+= Écran de jeu : niveau et expérience du conducteur
 
 Game screen: gold, health, courage, level and experience
-= Écran du jeu : or, santé, courage, niveau et expérience
+= Écran de jeu : or, santé, courage, niveau et expérience
 
 Game screen: money, element release points, mercenary rank points and item counts
-= Écran du jeu : argent, points de libération élémentaire, points de rang de mercenaire et quantités d'objets
+= Écran de jeu : argent, points de libération élémentaire, points de rang de mercenaire et quantités d'objets
 
 Game screen: gold
-= Écran du jeu : or
+= Écran de jeu : or
 
 Game screen: the experience and missions won of every trooper
-= Écran du jeu : l'expérience et les missions gagnées de chaque soldat
+= Écran de jeu : l'expérience et les missions gagnées de chaque soldat
 
 Game screen: health and ammunition
-= Écran du jeu : santé et munitions
+= Écran de jeu : santé et munitions
 
 Game screen: currency earned and spent, and slime tokens
-= Écran du jeu : monnaie gagnée et dépensée et jetons de slime
+= Écran de jeu : monnaie gagnée et dépensée et jetons de slime
 
 Game screen: money and the levels of the active party
-= Écran du jeu : argent et niveaux de l'équipe active
+= Écran de jeu : argent et niveaux de l'équipe active
 
 Game screen: money
-= Écran du jeu : argent
+= Écran de jeu : argent
 
 Game screen: health, food, level, experience and skill points
-= Écran du jeu : santé, nourriture, niveau, expérience et points de compétence
+= Écran de jeu : santé, nourriture, niveau, expérience et points de compétence
 
 Game screen: each level's completion, bandage and deaths
-= Écran du jeu : la réussite, le pansement et les morts de chaque niveau
+= Écran de jeu : la réussite, le pansement et les morts de chaque niveau
 
 Game screen: skill ranks
-= Écran du jeu : rangs des compétences
+= Écran de jeu : rangs des compétences
 
 Game screen: the items you carry, loaded ammo and run statistics
-= Écran du jeu : les objets transportés, les munitions chargées et les statistiques
+= Écran de jeu : les objets transportés, les munitions chargées et les statistiques
 
 Game screen: levels completed, last level and plush toys
-= Écran du jeu : niveaux terminés, dernier niveau et peluches
+= Écran de jeu : niveaux terminés, dernier niveau et peluches
 
 Game screen: cookies, fish and the cats' health
-= Écran du jeu : biscuits, poissons et santé des chats
+= Écran de jeu : biscuits, poissons et santé des chats
