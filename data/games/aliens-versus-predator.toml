@@ -1,0 +1,30 @@
+name = "Aliens versus Predator"
+tab = "Player"
+accent = [70, 150, 80]
+kind = "Aliens versus Predator save"
+markers = ["/Save/Character", "/Player/Health"]
+subtitle = '''A .sav file of the 1999 game, its Gold Edition or Classic 2000. Health, armor, weapons with their ammo, and the saves you have left in the level. Close the game first.'''
+tiles = [
+    ["Character", "/Save/Character"],
+    ["Level", "/Save/Level"],
+    ["Difficulty", "/Save/Difficulty"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Health", "/Player/Health"],
+    ["Armor", "/Player/Armor"],
+    ["Field charge", "/Player/Field charge"],
+    ["Saves left", "/Save/Saves left"],
+]
+
+[[tables]]
+title = "Weapons"
+path = "/Weapons"
+cols = [
+    ["Owned", "/Owned"],
+    ["Rounds", "/Rounds"],
+    ["Magazines", "/Magazines"],
+    ["Grenades", "/Grenades"],
+]

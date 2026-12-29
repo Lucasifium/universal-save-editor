@@ -58390,9 +58390,6 @@ A saveg file from the savegame folder. Shields, energy, weapons and ammo. Close 
 
 # Duke Nukem 3D
 
-A GAME file of the Atomic Edition. Health, armor, ammo, weapons and items. Close the game first.
-= Um arquivo GAME da Atomic Edition. Vida, armadura, munição, armas e itens. Feche o jogo primeiro.
-
 # Redneck Rampage
 
 A GAME file from the game folder. Health, ammo, weapons and items. Close the game first.
@@ -81897,9 +81894,6 @@ Talents bought
 Darkness guns
 = Armas da Escuridão
 
-Game screen: essence to spend. Talents and ammo are shown
-= Tela do jogo: essência para gastar. Os talentos e a munição são exibidos
-
 # src/fmt/pc/blood_knights.rs
 
 autosave0.sav and its neighbours from Documents\\BloodKnights\\save. Your gold. Close the game first.
@@ -82000,7 +81994,6 @@ High scores 10
 Game screen: the scores in all ten high score tables
 = Tela do jogo: as pontuações das dez tabelas de recordes
 
-
 Matchsticks
 = Fósforos
 
@@ -82039,6 +82032,132 @@ Horse {0}
 
 Officer {0}
 = Oficial {0}
+
+Game screen: essence to spend and relics. Talents and ammo are shown
+= Tela do jogo: essência para gastar e relíquias. Os talentos e a munição são exibidos
+
+campaign.mlk. The money of every save slot. Close the game first.
+= campaign.mlk. O dinheiro de cada espaço de save. Feche o jogo primeiro.
+
+The files named with 32 letters and digits. Experience and the count of every item, listed by the game's own item numbers. Close the game first.
+= Os arquivos cujo nome tem 32 letras e dígitos. Experiência e a quantidade de cada item, listados pelos números do próprio jogo. Feche o jogo primeiro.
+
+save0.rsf to save9.rsf and the checkpoint files. Health, armor, cash, weapon upgrades and ammo. Weapons are listed by the game's own numbers. Restarting a level goes back to what you had when it began. Close the game first.
+= De save0.rsf a save9.rsf e os arquivos de checkpoint. Vida, armadura, dinheiro, melhorias de armas e munição. As armas aparecem com os números do próprio jogo. Reiniciar uma fase volta ao que você tinha no começo dela. Feche o jogo primeiro.
+
+FMF2_Save.sav in the folder of a save slot. Ammo, the flashlight, and the abilities and perks of the Dark Tome that are unlocked. Close the game first.
+= FMF2_Save.sav na pasta de um espaço de save. Munição, a lanterna e quais habilidades e vantagens do Dark Tome estão desbloqueadas. Feche o jogo primeiro.
+
+gamedata.save in the folder of a saved game (Doom 3, Resurrection of Evil or The Lost Mission). Armor, ammo and weapons. Close the game first.
+= gamedata.save na pasta de um jogo salvo (Doom 3, Resurrection of Evil ou The Lost Mission). Armadura, munição e armas. Feche o jogo primeiro.
+
+A .sav file of the 1999 game, its Gold Edition or Classic 2000. Health, armor, weapons with their ammo, and the saves you have left in the level. Close the game first.
+= Um arquivo .sav do jogo de 1999, da Gold Edition ou do Classic 2000. Vida, armadura, armas com a munição e quantas vezes ainda dá para salvar na fase. Feche o jogo primeiro.
+
+Prize tokens
+= Fichas de prêmio
+
+Upgrade schematics
+= Esquemas de melhoria
+
+In reserve
+= Na reserva
+
+Dark Tome tokens
+= Fichas do Dark Tome
+
+Weapon tokens
+= Fichas de armas
+
+Dark Tome abilities
+= Habilidades do Dark Tome
+
+Dark Tome perks
+= Vantagens do Dark Tome
+
+Field charge
+= Carga de campo
+
+Predator
+= Predador
+
+Alien
+= Alien
+
+Smartgun
+= Smartgun
+
+Energy pistol
+= Pistola de energia
+
+Speargun
+= Lança-arpões
+
+Shoulder cannon
+= Canhão de ombro
+
+Disc
+= Disco
+
+Medicomp
+= Medicomp
+
+Double-barreled shotgun
+= Espingarda de cano duplo
+
+Chaingun
+= Metralhadora rotativa
+
+Exotic ammo
+= Munição exótica
+
+Game screen: health, armor, weapons with their ammo, and the saves left in the level
+= Tela do jogo: vida, armadura, armas com a munição e os saves restantes na fase
+
+Game screen: the money of every save slot
+= Tela do jogo: o dinheiro de cada espaço de save
+
+Game screen: ammo, the flashlight, and the abilities and perks of the Dark Tome
+= Tela do jogo: munição, a lanterna e as habilidades e vantagens do Dark Tome
+
+Game screen: experience and the count of every item
+= Tela do jogo: experiência e a quantidade de cada item
+
+Game screen: health, armor, cash, weapon upgrades and ammo
+= Tela do jogo: vida, armadura, dinheiro, melhorias de armas e munição
+
+the game's own save folder
+= a pasta de saves do jogo
+
+files named with 32 letters and digits
+= arquivos com nomes de 32 letras e dígitos
+
+BFG 9000
+= BFG 9000
+
+Savegame1.save to Savegame9.save. The difficulty. Story flags, characters, rooms and objects are in the Tree under the game's own names. Close the game first.
+= De Savegame1.save a Savegame9.save. A dificuldade. Os marcadores da história, personagens, salas e objetos estão na Árvore com os nomes do próprio jogo. Feche o jogo primeiro.
+
+Difficulty (0 Hard, 1 Casual)
+= Dificuldade (0 difícil, 1 casual)
+
+Game screen: the difficulty. Every story flag, character, room and object opens by name in the Tree
+= Tela do jogo: a dificuldade. Cada marcador da história, personagem, sala e objeto aparece pelo nome na Árvore
+
+<name>.gk3 from the game folder. The score, who has each item, and the events that have given their points. Close the game first.
+= <name>.gk3 da pasta do jogo. A pontuação, quem tem cada item e os eventos que já deram seus pontos. Feche o jogo primeiro.
+
+Who has it
+= Quem tem
+
+Not found
+= Não encontrado
+
+Game screen: score, who has each item, and the events that gave points
+= Tela do jogo: pontuação, quem tem cada item e eventos que deram pontos
+
+save<NNN>.dsv from the game's own save folder. Items, and the state of the story under the names the game uses. Close the game first.
+= save<NNN>.dsv da pasta de saves do jogo. Os itens e o estado da história com os nomes que o jogo usa. Feche o jogo primeiro.
 
 .300 rifle rounds
 = Balas de rifle .300

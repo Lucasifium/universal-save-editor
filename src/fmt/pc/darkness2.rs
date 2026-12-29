@@ -115,7 +115,13 @@ fn number(text: &[u8], name: &str) -> Option<(Range<usize>, i64)> {
     Some((at, n))
 }
 
-/// Writes what's left to spend everywhere, and adds the same to all that was ever earned.
+/// The 0 or 1 of every relic, in the game's order.
+fn relics(text: &[u8]) -> Vec<Range<usize>> {
+    let list = between(text, 0, "\nRelicsFound={\n", b'}').unwrap_or_default();
+    list.filter(|&i| matches!(text[i], b'0' | b'1')).map(|i| i..i + 1).collect()
+}
+
+/// Writes the relics and what's left to spend everywhere, and adds the same to all that was ever earned.
 fn put(outer: &[u8], text: &[u8]) -> Vec<u8> {
     let (Some((mut d, key)), Some((_, now))) = (open(outer), number(text, TO_SPEND)) else { return outer.to_vec() };
     let mut changed = false;
@@ -123,6 +129,10 @@ fn put(outer: &[u8], text: &[u8]) -> Vec<u8> {
         let mut t = d[block.clone()].to_vec();
         let Some((at, was)) = number(&t, TO_SPEND) else { continue };
         changed |= was != now;
+        for (from, to) in relics(text).into_iter().zip(relics(&t)) {
+            changed |= text[from.clone()] != t[to.clone()];
+            t[to].copy_from_slice(&text[from]);
+        }
         t.splice(at, now.to_string().into_bytes());
         if let Some((at, earned)) = number(&t, EARNED) {
             t.splice(at, earned.saturating_add(now.saturating_sub(was)).max(0).to_string().into_bytes());
@@ -153,6 +163,9 @@ pub fn parse(outer: &[u8]) -> Result<TreeDoc, String> {
             t.show(&["Ammunition", name], n);
         }
     }
+    for (i, at) in relics(raw).into_iter().enumerate() {
+        t.tick(&["Relics", &format!("Relic {}", i + 1), "Found"], Some(at));
+    }
     Ok(t.finish(KIND))
 }
 
@@ -163,7 +176,7 @@ mod tests {
     const NAME: &str = "7C6O5N6T1I1N9U7E9.6S0A2V65728";
 
     fn settings(spend: u32, extra: &str) -> String {
-        format!("PlayerID=0\nAmmoEx={{\n    {{\n        type=/D2/Weapons/Ammo/PistolAmmo\n        amount=7\n    }}\n}}\n{extra}JACKIE={{\n    Rank=1\n    Essence=24993\n    TalentPoints={spend}\n    Talents={{\n        {{\n            Talent=/D2/Types/Talents/General/EatHeartTalent\n            Level=1\n        }}\n    }}\n}}\n")
+        format!("PlayerID=0\nAmmoEx={{\n    {{\n        type=/D2/Weapons/Ammo/PistolAmmo\n        amount=7\n    }}\n}}\n{extra}JACKIE={{\n    Rank=1\n    Essence=24993\n    TalentPoints={spend}\n    Talents={{\n        {{\n            Talent=/D2/Types/Talents/General/EatHeartTalent\n            Level=1\n        }}\n    }}\n}}\nRelicsFound={{\n    1,\n    0\n}}\n")
     }
 
     fn plain(spend: u32) -> Vec<u8> {
@@ -211,6 +224,15 @@ mod tests {
             assert_eq!(number(&out[r.clone()], TO_SPEND).unwrap().1, 30_000);
             assert_eq!(number(&out[r], EARNED).unwrap().1, 53_750);
         }
+    }
+
+    #[test]
+    fn a_relic_is_found_in_both_places() {
+        let mut t = parse(&save()).unwrap();
+        assert_eq!((&t.view["Relics"]["Relic 1"]["Found"], &t.view["Relics"]["Relic 2"]["Found"]), (&true.into(), &false.into()));
+        t.set("/Relics/Relic 2/Found", true.into()).unwrap();
+        let out = open(&t.to_bytes().unwrap()).unwrap().0;
+        assert_eq!(String::from_utf8_lossy(&out), String::from_utf8_lossy(&plain(1243)).replace("    0\n}", "    1\n}"));
     }
 
     #[test]

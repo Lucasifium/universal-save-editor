@@ -58348,9 +58348,6 @@ Ironhide - Iron Marines.reg (exported for you)
 A saveg file from the savegame folder. Shields, energy, weapons and ammo. Close the game first.
 = savegame 폴더의 saveg 파일. 실드, 에너지, 무기, 탄약. 먼저 게임을 종료하세요.
 
-A GAME file of the Atomic Edition. Health, armor, ammo, weapons and items. Close the game first.
-= Atomic Edition의 GAME 파일. 체력, 방어구, 탄약, 무기, 아이템. 먼저 게임을 종료하세요.
-
 A GAME file from the game folder. Health, ammo, weapons and items. Close the game first.
 = 게임 폴더의 GAME 파일. 체력, 탄약, 무기, 아이템. 먼저 게임을 종료하세요.
 
@@ -81864,9 +81861,6 @@ Talents bought
 Darkness guns
 = 다크니스 건
 
-Game screen: essence to spend. Talents and ammo are shown
-= 게임 화면: 사용할 수 있는 정수. 재능과 탄약은 표시만 됩니다
-
 # src/fmt/pc/blood_knights.rs
 
 autosave0.sav and its neighbours from Documents\\BloodKnights\\save. Your gold. Close the game first.
@@ -81967,7 +81961,6 @@ High scores 10
 Game screen: the scores in all ten high score tables
 = 게임 화면: 하이 스코어 표 10개의 점수
 
-
 Matchsticks
 = 성냥
 
@@ -82006,6 +81999,132 @@ Horse {0}
 
 Officer {0}
 = 무장 {0}
+
+Game screen: essence to spend and relics. Talents and ammo are shown
+= 게임 화면: 사용할 수 있는 정수와 유물. 재능과 탄약은 표시만 됩니다
+
+campaign.mlk. The money of every save slot. Close the game first.
+= campaign.mlk. 모든 저장 슬롯의 돈. 먼저 게임을 종료하세요.
+
+The files named with 32 letters and digits. Experience and the count of every item, listed by the game's own item numbers. Close the game first.
+= 이름이 32자의 영문자와 숫자로 된 파일. 경험치와 게임 자체 번호로 나열한 각 아이템의 개수. 먼저 게임을 종료하세요.
+
+save0.rsf to save9.rsf and the checkpoint files. Health, armor, cash, weapon upgrades and ammo. Weapons are listed by the game's own numbers. Restarting a level goes back to what you had when it began. Close the game first.
+= save0.rsf부터 save9.rsf까지와 체크포인트 파일. 체력, 방어구, 현금, 무기 강화, 탄약. 무기는 게임 자체 번호로 나열됩니다. 레벨을 다시 시작하면 시작할 때의 상태로 돌아갑니다. 먼저 게임을 종료하세요.
+
+FMF2_Save.sav in the folder of a save slot. Ammo, the flashlight, and the abilities and perks of the Dark Tome that are unlocked. Close the game first.
+= 저장 슬롯 폴더의 FMF2_Save.sav. 탄약, 손전등, Dark Tome에서 해금된 능력과 퍽. 먼저 게임을 종료하세요.
+
+gamedata.save in the folder of a saved game (Doom 3, Resurrection of Evil or The Lost Mission). Armor, ammo and weapons. Close the game first.
+= 저장된 게임 폴더의 gamedata.save(Doom 3, Resurrection of Evil 또는 The Lost Mission). 방어구, 탄약, 무기. 먼저 게임을 종료하세요.
+
+A .sav file of the 1999 game, its Gold Edition or Classic 2000. Health, armor, weapons with their ammo, and the saves you have left in the level. Close the game first.
+= 1999년 게임, Gold Edition 또는 Classic 2000의 .sav 파일. 체력, 방어구, 무기와 탄약, 레벨에서 남은 저장 횟수. 먼저 게임을 종료하세요.
+
+Prize tokens
+= 경품 토큰
+
+Upgrade schematics
+= 강화 설계도
+
+In reserve
+= 예비
+
+Dark Tome tokens
+= Dark Tome 토큰
+
+Weapon tokens
+= 무기 토큰
+
+Dark Tome abilities
+= Dark Tome 능력
+
+Dark Tome perks
+= Dark Tome 퍽
+
+Field charge
+= 필드 충전량
+
+Predator
+= 프레데터
+
+Alien
+= 에일리언
+
+Smartgun
+= 스마트건
+
+Energy pistol
+= 에너지 권총
+
+Speargun
+= 작살총
+
+Shoulder cannon
+= 어깨 대포
+
+Disc
+= 디스크
+
+Medicomp
+= 메디콤프
+
+Double-barreled shotgun
+= 더블 배럴 샷건
+
+Chaingun
+= 체인건
+
+Exotic ammo
+= 특수 탄약
+
+Game screen: health, armor, weapons with their ammo, and the saves left in the level
+= 게임 화면: 체력, 방어구, 무기와 탄약, 레벨에서 남은 저장 횟수
+
+Game screen: the money of every save slot
+= 게임 화면: 모든 저장 슬롯의 돈
+
+Game screen: ammo, the flashlight, and the abilities and perks of the Dark Tome
+= 게임 화면: 탄약, 손전등, Dark Tome의 능력과 퍽
+
+Game screen: experience and the count of every item
+= 게임 화면: 경험치와 각 아이템의 개수
+
+Game screen: health, armor, cash, weapon upgrades and ammo
+= 게임 화면: 체력, 방어구, 현금, 무기 강화, 탄약
+
+the game's own save folder
+= 게임의 저장 폴더
+
+files named with 32 letters and digits
+= 이름이 32자의 영문자와 숫자로 된 파일
+
+BFG 9000
+= BFG 9000
+
+Savegame1.save to Savegame9.save. The difficulty. Story flags, characters, rooms and objects are in the Tree under the game's own names. Close the game first.
+= Savegame1.save부터 Savegame9.save까지. 난이도. 스토리 플래그, 캐릭터, 방, 오브젝트는 게임 자체 이름으로 트리에 있습니다. 먼저 게임을 종료하세요.
+
+Difficulty (0 Hard, 1 Casual)
+= 난이도(0 하드, 1 캐주얼)
+
+Game screen: the difficulty. Every story flag, character, room and object opens by name in the Tree
+= 게임 화면: 난이도. 모든 스토리 플래그, 캐릭터, 방, 오브젝트가 트리에 이름으로 열립니다
+
+<name>.gk3 from the game folder. The score, who has each item, and the events that have given their points. Close the game first.
+= 게임 폴더의 <name>.gk3. 점수, 각 아이템을 가진 사람, 점수를 이미 준 사건. 먼저 게임을 종료하세요.
+
+Who has it
+= 소지자
+
+Not found
+= 찾지 못함
+
+Game screen: score, who has each item, and the events that gave points
+= 게임 화면: 점수, 각 아이템을 가진 사람, 점수를 준 사건
+
+save<NNN>.dsv from the game's own save folder. Items, and the state of the story under the names the game uses. Close the game first.
+= 게임 저장 폴더의 save<NNN>.dsv. 아이템과, 게임이 쓰는 이름으로 된 이야기 상태. 먼저 게임을 종료하세요.
 
 .300 rifle rounds
 = .300 소총탄

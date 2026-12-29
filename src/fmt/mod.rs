@@ -1257,6 +1257,9 @@ pub mod wind_fantasy3;
 pub mod lzss;
 pub mod clutch;
 pub mod battlestations_pacific;
+pub mod army_of_ruin;
+pub mod mmx_dive;
+pub mod mouse_pi;
 pub mod sword_coast;
 pub mod nba2k;
 pub mod three_kingdoms12;
@@ -2493,6 +2496,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if twp::looks(d) {
         if let Ok(t) = twp::parse(d) {
+            return Some(t);
+        }
+    }
+    if twp::looks_monkey(d) {
+        if let Ok(t) = twp::parse_monkey(d) {
             return Some(t);
         }
     }

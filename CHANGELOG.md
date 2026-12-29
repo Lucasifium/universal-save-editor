@@ -10,6 +10,21 @@
 - New game: Collapse: The Rage (health and ammo).
 - New game: El Matador (ammo).
 - New game: Devastation (ammo).
+- New game: Amber's Blood: A Carol Reed Mystery (items and the state of the story).
+- New game: Art of Murder: FBI Confidential (items and the state of the story).
+- New game: Black Circle: A Carol Reed Mystery (items and the state of the story).
+- New game: Blue Madonna: A Carol Reed Mystery (items and the state of the story).
+- New game: East Side Story: A Carol Reed Mystery (items and the state of the story).
+- New game: Gabriel Knight 3: Blood of the Sacred, Blood of the Damned (score, who has each item, and the events that gave points).
+- New game: Return to Monkey Island (the difficulty, and every story flag by name).
+- New game: Aliens versus Predator (health, armor, weapons with their ammo, and the saves left in the level).
+- New game: Army of Ruin (the money of every save slot).
+- New game: Doom 3: BFG Edition (armor, ammo and weapons).
+- New game: Forgive Me Father 2 (ammo, the flashlight, and the abilities and perks of the Dark Tome).
+- New game: Mega Man X DiVE Offline (experience and the count of every item).
+- New game: Mouse: P.I. For Hire (health, armor, cash, weapon upgrades and ammo).
+- Duke Nukem 3D: saves of version 1.3 open, those of Life's a Beach and Duke It Out in D.C. included.
+- Redneck Rampage: Rides Again saves open.
 - New game: Age of Empires and The Rise of Rome (food, wood, stone and gold of every player).
 - New game: Age of Mythology and The Titans (food, wood, gold and favor of every player).
 - New game: Papa's restaurant games (tips, tickets, rank and day in the exported save file).
@@ -56,7 +71,7 @@
 - New game: The Surge 2 (tech scrap).
 - New game: Onimusha 2: Samurai's Destiny (2025) (money, souls, items, ammunition and gifts in every slot).
 - New game: Plants vs. Zombies: Replanted (money, the Adventure level, game modes and Crazy Dave's shop).
-- New game: The Darkness II (essence).
+- New game: The Darkness II (essence and relics).
 - New game: Blood Knights (gold).
 - New game: Dark Souls II, the original release (DARKSII0000.sl2) (the same screen as Scholar of the First Sin).
 - New game: Super Mario Galaxy 2 (Switch) (for each slot the lives, Star Bits, coins, deaths, the Hungry Lumas, the Power Star gates, and every Power Star and Comet Medal by world).

@@ -58394,9 +58394,6 @@ A saveg file from the savegame folder. Shields, energy, weapons and ammo. Close 
 
 # Duke Nukem 3D
 
-A GAME file of the Atomic Edition. Health, armor, ammo, weapons and items. Close the game first.
-= Eine GAME-Datei der Atomic Edition. Gesundheit, Rüstung, Munition, Waffen und Gegenstände. Schließe zuerst das Spiel.
-
 # Redneck Rampage
 
 A GAME file from the game folder. Health, ammo, weapons and items. Close the game first.
@@ -81898,9 +81895,6 @@ Talents bought
 Darkness guns
 = Darkness-Waffen
 
-Game screen: essence to spend. Talents and ammo are shown
-= Spielansicht: verfügbare Essenz. Talente und Munition werden angezeigt
-
 # src/fmt/pc/blood_knights.rs
 
 autosave0.sav and its neighbours from Documents\\BloodKnights\\save. Your gold. Close the game first.
@@ -82001,7 +81995,6 @@ High scores 10
 Game screen: the scores in all ten high score tables
 = Spielansicht: die Punktzahlen in allen zehn Highscore-Tabellen
 
-
 Matchsticks
 = Streichhölzer
 
@@ -82040,6 +82033,132 @@ Horse {0}
 
 Officer {0}
 = Offizier {0}
+
+Game screen: essence to spend and relics. Talents and ammo are shown
+= Spielansicht: verfügbare Essenz und Relikte. Talente und Munition werden angezeigt
+
+campaign.mlk. The money of every save slot. Close the game first.
+= campaign.mlk. Das Geld jedes Speicherplatzes. Schließe zuerst das Spiel.
+
+The files named with 32 letters and digits. Experience and the count of every item, listed by the game's own item numbers. Close the game first.
+= Die Dateien, deren Name aus 32 Buchstaben und Ziffern besteht. Erfahrung und die Anzahl jedes Gegenstands, aufgelistet nach den Nummern des Spiels. Schließe zuerst das Spiel.
+
+save0.rsf to save9.rsf and the checkpoint files. Health, armor, cash, weapon upgrades and ammo. Weapons are listed by the game's own numbers. Restarting a level goes back to what you had when it began. Close the game first.
+= save0.rsf bis save9.rsf und die Checkpoint-Dateien. Gesundheit, Rüstung, Bargeld, Waffen-Upgrades und Munition. Die Waffen stehen unter den Nummern des Spiels. Ein Neustart des Levels stellt wieder her, was du zu Beginn hattest. Schließe zuerst das Spiel.
+
+FMF2_Save.sav in the folder of a save slot. Ammo, the flashlight, and the abilities and perks of the Dark Tome that are unlocked. Close the game first.
+= FMF2_Save.sav im Ordner eines Speicherplatzes. Munition, die Taschenlampe und welche Fähigkeiten und Vorteile des Dark Tome freigeschaltet sind. Schließe zuerst das Spiel.
+
+gamedata.save in the folder of a saved game (Doom 3, Resurrection of Evil or The Lost Mission). Armor, ammo and weapons. Close the game first.
+= gamedata.save im Ordner eines Spielstands (Doom 3, Resurrection of Evil oder The Lost Mission). Rüstung, Munition und Waffen. Schließe zuerst das Spiel.
+
+A .sav file of the 1999 game, its Gold Edition or Classic 2000. Health, armor, weapons with their ammo, and the saves you have left in the level. Close the game first.
+= Eine .sav-Datei des Spiels von 1999, der Gold Edition oder von Classic 2000. Gesundheit, Rüstung, Waffen mit ihrer Munition und die im Level noch übrigen Speicherungen. Schließe zuerst das Spiel.
+
+Prize tokens
+= Preismarken
+
+Upgrade schematics
+= Upgrade-Baupläne
+
+In reserve
+= In Reserve
+
+Dark Tome tokens
+= Dark-Tome-Marken
+
+Weapon tokens
+= Waffenmarken
+
+Dark Tome abilities
+= Fähigkeiten des Dark Tome
+
+Dark Tome perks
+= Vorteile des Dark Tome
+
+Field charge
+= Feldladung
+
+Predator
+= Predator
+
+Alien
+= Alien
+
+Smartgun
+= Smartgun
+
+Energy pistol
+= Energiepistole
+
+Speargun
+= Speergewehr
+
+Shoulder cannon
+= Schulterkanone
+
+Disc
+= Diskus
+
+Medicomp
+= Medicomp
+
+Double-barreled shotgun
+= Doppelläufige Schrotflinte
+
+Chaingun
+= Kettengewehr
+
+Exotic ammo
+= Exotische Munition
+
+Game screen: health, armor, weapons with their ammo, and the saves left in the level
+= Spielansicht: Gesundheit, Rüstung, Waffen mit ihrer Munition und die im Level übrigen Speicherungen
+
+Game screen: the money of every save slot
+= Spielansicht: das Geld jedes Speicherplatzes
+
+Game screen: ammo, the flashlight, and the abilities and perks of the Dark Tome
+= Spielansicht: Munition, die Taschenlampe sowie die Fähigkeiten und Vorteile des Dark Tome
+
+Game screen: experience and the count of every item
+= Spielansicht: Erfahrung und die Anzahl jedes Gegenstands
+
+Game screen: health, armor, cash, weapon upgrades and ammo
+= Spielansicht: Gesundheit, Rüstung, Bargeld, Waffen-Upgrades und Munition
+
+the game's own save folder
+= der Speicherordner des Spiels
+
+files named with 32 letters and digits
+= Dateien mit Namen aus 32 Buchstaben und Ziffern
+
+BFG 9000
+= BFG 9000
+
+Savegame1.save to Savegame9.save. The difficulty. Story flags, characters, rooms and objects are in the Tree under the game's own names. Close the game first.
+= Savegame1.save bis Savegame9.save. Der Schwierigkeitsgrad. Story-Flags, Figuren, Räume und Objekte stehen im Baum unter den Namen des Spiels. Schließe zuerst das Spiel.
+
+Difficulty (0 Hard, 1 Casual)
+= Schwierigkeit (0 schwer, 1 leicht)
+
+Game screen: the difficulty. Every story flag, character, room and object opens by name in the Tree
+= Spielansicht: der Schwierigkeitsgrad. Jedes Story-Flag, jede Figur, jeder Raum und jedes Objekt steht mit Namen im Baum
+
+<name>.gk3 from the game folder. The score, who has each item, and the events that have given their points. Close the game first.
+= <name>.gk3 aus dem Spielordner. Die Punktzahl, wer jeden Gegenstand hat und welche Ereignisse ihre Punkte schon gegeben haben. Schließe zuerst das Spiel.
+
+Who has it
+= Wer hat es
+
+Not found
+= Nicht gefunden
+
+Game screen: score, who has each item, and the events that gave points
+= Spielansicht: Punktzahl, wer jeden Gegenstand hat und Ereignisse, die Punkte gaben
+
+save<NNN>.dsv from the game's own save folder. Items, and the state of the story under the names the game uses. Close the game first.
+= save<NNN>.dsv aus dem Speicherordner des Spiels. Gegenstände und der Stand der Geschichte unter den Namen, die das Spiel benutzt. Schließe zuerst das Spiel.
 
 .300 rifle rounds
 = .300-Gewehrpatronen

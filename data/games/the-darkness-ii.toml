@@ -27,3 +27,8 @@ rows = [
     ["Gas can", "/Ammunition/Gas can"],
     ["Darkness guns", "/Ammunition/Darkness guns"],
 ]
+
+[[tables]]
+title = "Relics"
+path = "/Relics"
+cols = [["Found", "/Found"]]
