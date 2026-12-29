@@ -76941,6 +76941,216 @@ Steam\\userdata\\<id>\\35150\\remote (older installs: 35130)
 save0.dat to save2.dat (one file per slot)
 = save0.dat ile save2.dat arası (her yuva için bir dosya)
 
+save.bin from the game's save folder. Vehicles, cups and online points. Close the emulator first.
+= Oyunun kayıt klasöründeki save.bin. Araçlar, kupalar ve çevrimiçi puanlar. Önce emülatörü kapatın.
+
+Subsonic
+= Subsonic
+
+Supersonic
+= Supersonic
+
+Hypersonic
+= Hypersonic
+
+The file DictStr from the game's save folder. The skins of every fighter. Close the emulator first.
+= Oyunun kayıt klasöründeki DictStr dosyası. Her dövüşçünün görünümleri. Önce emülatörü kapatın.
+
+Skin 1
+= Görünüm 1
+
+Skin 2
+= Görünüm 2
+
+Skin 3
+= Görünüm 3
+
+Skin 4
+= Görünüm 4
+
+The decrypted game0 (one file per save). Gil, crystal points, items, atmaliths and materials.
+= Şifresi çözülmüş game0 (her kayıt için bir dosya). Gil, kristal puanları, eşyalar, atmalitler ve malzemeler.
+
+Crystal Points
+= Kristal puanları
+
+Sets every material to 99, the most the game keeps of each.
+= Her malzemeyi oyunun tuttuğu en yüksek sayı olan 99 yapar.
+
+Sets every material to 999, the most the game keeps of each.
+= Her malzemeyi oyunun tuttuğu en yüksek sayı olan 999 yapar.
+
+Atmaliths
+= Atmalitler
+
+The file progession from the game's save folder. The puzzle pieces found on every track. Close the emulator first.
+= Oyunun kayıt klasöründeki progession dosyası. Her pistte bulunan yapboz parçaları. Önce emülatörü kapatın.
+
+Puzzle piece 1
+= Yapboz parçası 1
+
+Puzzle piece 2
+= Yapboz parçası 2
+
+Puzzle piece 3
+= Yapboz parçası 3
+
+A .vms or .dci file from a Dreamcast memory card. Cash, lives, health and ammo of each saved game. Close the emulator first.
+= Dreamcast hafıza kartından bir .vms veya .dci dosyası. Her kaydın parası, canları, sağlığı ve cephanesi. Önce emülatörü kapatın.
+
+data0001.bin and the files beside it, from a decrypted save. Precious gems, open mining sites and the volumes.
+= Şifresi çözülmüş bir kayıttan data0001.bin ve yanındaki dosyalar. Değerli taşlar, açık maden sahaları ve ses düzeyleri.
+
+Mining sites
+= Maden sahaları
+
+A .vms or .dci file from a Dreamcast memory card. The player's bankroll. Close the emulator first.
+= Dreamcast hafıza kartından bir .vms veya .dci dosyası. Oyuncunun parası. Önce emülatörü kapatın.
+
+Bankroll
+= Kasa
+
+Cents
+= Sent
+
+zmha.bin from the game's save folder. Rupees, characters and materials. Close the emulator first.
+= Oyunun kayıt klasöründeki zmha.bin. Rupiler, karakterler ve malzemeler. Önce emülatörü kapatın.
+
+The decrypted zmha.bin of version 1.6 of the game. Rupees, characters and materials.
+= Oyunun 1.6 sürümünün şifresi çözülmüş zmha.bin dosyası. Rupiler, karakterler ve malzemeler.
+
+APP.BIN from the game's save folder. Rupees, characters, materials and the item cards of the adventure maps. Close the emulator first.
+= Oyunun kayıt klasöründeki APP.BIN. Rupiler, karakterler, malzemeler ve macera haritalarının eşya kartları. Önce emülatörü kapatın.
+
+Adventure Map
+= Macera haritası
+
+Master Quest Map
+= Master Quest haritası
+
+Twilight Map
+= Twilight haritası
+
+Termina Map
+= Termina haritası
+
+STATE from the save's folder. The experience points Cole can spend on powers. Close the emulator first.
+= Kaydın klasöründeki STATE. Cole'un güçlere harcayabileceği deneyim puanları. Önce emülatörü kapatın.
+
+The file SaveData from the game's save folder. Story mode, the Lost Chapter and party mode. Close the emulator first.
+= Oyunun kayıt klasöründeki SaveData dosyası. Hikâye modu, Kayıp Bölüm ve parti modu. Önce emülatörü kapatın.
+
+Beat Points
+= Beat Points
+
+Story mode completed
+= Hikâye modu tamamlandı
+
+Lost Chapter completed
+= Kayıp Bölüm tamamlandı
+
+Party mode unlocked
+= Parti modu açık
+
+data0000.bin and the files beside it, from a decrypted save. The supplies of your base.
+= Şifresi çözülmüş bir kayıttan data0000.bin ve yanındaki dosyalar. Üssünün malzemeleri.
+
+Bauxite
+= Boksit
+
+Instant construction
+= Anında inşa
+
+Instant repair
+= Anında onarım
+
+Development material
+= Geliştirme malzemesi
+
+Improvement material
+= İyileştirme malzemesi
+
+Furniture coins
+= Mobilya paraları
+
+Strategy points
+= Strateji puanları
+
+Kingdom Hearts HD 1.5+2.5 ReMIX (PlayStation 4): one save slot of the file, the same save as the PlayStation 2 Final Mix. Pick another slot from the archive's list.
+= Kingdom Hearts HD 1.5+2.5 ReMIX (PlayStation 4): dosyanın bir kayıt yuvası, PlayStation 2 Final Mix ile aynı kayıt. Başka bir yuvayı arşivin listesinden seçin.
+
+Game screen: vehicles, the cups of every league and online points
+= Oyun ekranı: araçlar, her ligin kupaları ve çevrimiçi puanlar
+
+Game screen: the four skins of every fighter
+= Oyun ekranı: her dövüşçünün dört görünümü
+
+Game screen: gil, crystal points, items, atmaliths and all 310 materials with a Max crafting materials button
+= Oyun ekranı: gil, kristal puanları, eşyalar, atmalitler ve 310 malzemenin tümü, “Üretim malzemelerini en üste çıkar” düğmesiyle
+
+Game screen: the puzzle pieces found on every track
+= Oyun ekranı: her pistte bulunan yapboz parçaları
+
+Game screen: cash, lives, health and ammo of each saved game
+= Oyun ekranı: her kaydın parası, canları, sağlığı ve cephanesi
+
+Game screen: precious gems, open mining sites and volumes
+= Oyun ekranı: değerli taşlar, açık maden sahaları ve ses düzeyleri
+
+Game screen: which scenes are unlocked, on hard as well, and the high scores
+= Oyun ekranı: açık sahneler, zorda olanlar da dahil, ve en yüksek puanlar
+
+Game screen: a player's bankroll
+= Oyun ekranı: bir oyuncunun parası
+
+Game screen: rupees, every character's level and experience, all materials with a Max crafting materials button, and the item cards of the four adventure maps
+= Oyun ekranı: rupiler, her karakterin seviyesi ve deneyimi, “Üretim malzemelerini en üste çıkar” düğmesiyle tüm malzemeler ve dört macera haritasının eşya kartları
+
+Cemu keeps it in mlc01\\usr\\save\\00050000, in a folder for the game and one for each user
+= Cemu onu mlc01\\usr\\save\\00050000 içinde, oyun için bir klasörde ve her kullanıcı için ayrı bir klasörde tutar
+
+Game screen: rupees, the level and experience of all 29 characters, and all 102 materials with a Max crafting materials button
+= Oyun ekranı: rupiler, 29 karakterin tümünün seviyesi ve deneyimi ve “Üretim malzemelerini en üste çıkar” düğmesiyle 102 malzemenin tümü
+
+Game screen: rupees, the level and experience of all 29 characters, and all 102 materials with a Max crafting materials button (saves of version 1.6)
+= Oyun ekranı: rupiler, 29 karakterin tümünün seviyesi ve deneyimi ve “Üretim malzemelerini en üste çıkar” düğmesiyle 102 malzemenin tümü (1.6 sürümünün kayıtları)
+
+Game screen: experience points to spend on powers
+= Oyun ekranı: güçlere harcanacak deneyim puanları
+
+Game screen: story mode, the Lost Chapter and party mode
+= Oyun ekranı: hikâye modu, Kayıp Bölüm ve parti modu
+
+Game screen: fuel, ammunition, steel, bauxite and the construction, repair, development and improvement materials
+= Oyun ekranı: yakıt, cephane, çelik, boksit ve inşa, onarım, geliştirme ve iyileştirme malzemeleri
+
+Game screen: munny, difficulty, magic levels, party members and the stock of every item in each save slot of Kingdom Hearts Final Mix and Kingdom Hearts II Final Mix
+= Oyun ekranı: Kingdom Hearts Final Mix ve Kingdom Hearts II Final Mix'in her kayıt yuvasında munny, zorluk, büyü seviyeleri, grup üyeleri ve her eşyanın sayısı
+
+SAVE0.DAT (every slot in one file)
+= SAVE0.DAT (tüm yuvalar tek dosyada)
+
+save.bin (title id 01009510001CA000)
+= save.bin (başlık kimliği 01009510001CA000)
+
+DictStr (title id 01002F600C684000)
+= DictStr (başlık kimliği 01002F600C684000)
+
+zmha.bin (title id 0100AE00096EA000)
+= zmha.bin (başlık kimliği 0100AE00096EA000)
+
+SaveData (title id 0100830008426000)
+= SaveData (başlık kimliği 0100830008426000)
+
+game0 and up
+= game0 ve sonrası
+
+data0001.bin and up
+= data0001.bin ve sonrası
+
+data0000.bin and up
+= data0000.bin ve sonrası
+
 Game screen: the player's name, the campaign difficulty, and the best score and number of plays of every mission
 = Oyun ekranı: oyuncunun adı, sefer zorluğu ve her görevin en iyi puanı ile oynanma sayısı
 

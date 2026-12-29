@@ -76941,6 +76941,216 @@ Steam\\userdata\\<id>\\35150\\remote (older installs: 35130)
 save0.dat to save2.dat (one file per slot)
 = save0.dat 到 save2.dat（每個存檔位一個檔案）
 
+save.bin from the game's save folder. Vehicles, cups and online points. Close the emulator first.
+= 遊戲存檔資料夾中的 save.bin。賽車、盃賽和線上積分。請先關閉模擬器。
+
+Subsonic
+= Subsonic
+
+Supersonic
+= Supersonic
+
+Hypersonic
+= Hypersonic
+
+The file DictStr from the game's save folder. The skins of every fighter. Close the emulator first.
+= 遊戲存檔資料夾中的 DictStr 檔案。每位鬥士的造型。請先關閉模擬器。
+
+Skin 1
+= 造型 1
+
+Skin 2
+= 造型 2
+
+Skin 3
+= 造型 3
+
+Skin 4
+= 造型 4
+
+The decrypted game0 (one file per save). Gil, crystal points, items, atmaliths and materials.
+= 解密後的 game0（每個存檔一個檔案）。吉爾、水晶點數、道具、幻石和素材。
+
+Crystal Points
+= 水晶點數
+
+Sets every material to 99, the most the game keeps of each.
+= 將每種素材設為 99，即遊戲允許持有的上限。
+
+Sets every material to 999, the most the game keeps of each.
+= 將每種素材設為 999，即遊戲允許持有的上限。
+
+Atmaliths
+= 幻石
+
+The file progession from the game's save folder. The puzzle pieces found on every track. Close the emulator first.
+= 遊戲存檔資料夾中的 progession 檔案。每條賽道上找到的拼圖塊。請先關閉模擬器。
+
+Puzzle piece 1
+= 拼圖塊 1
+
+Puzzle piece 2
+= 拼圖塊 2
+
+Puzzle piece 3
+= 拼圖塊 3
+
+A .vms or .dci file from a Dreamcast memory card. Cash, lives, health and ammo of each saved game. Close the emulator first.
+= Dreamcast 記憶卡中的 .vms 或 .dci 檔案。每個存檔的現金、生命數、生命值和彈藥。請先關閉模擬器。
+
+data0001.bin and the files beside it, from a decrypted save. Precious gems, open mining sites and the volumes.
+= 解密存檔中的 data0001.bin 及同目錄檔案。寶石、已開放的採礦場和音量。
+
+Mining sites
+= 採礦場
+
+A .vms or .dci file from a Dreamcast memory card. The player's bankroll. Close the emulator first.
+= Dreamcast 記憶卡中的 .vms 或 .dci 檔案。玩家的資金。請先關閉模擬器。
+
+Bankroll
+= 資金
+
+Cents
+= 美分
+
+zmha.bin from the game's save folder. Rupees, characters and materials. Close the emulator first.
+= 遊戲存檔資料夾中的 zmha.bin。盧比、角色和素材。請先關閉模擬器。
+
+The decrypted zmha.bin of version 1.6 of the game. Rupees, characters and materials.
+= 遊戲 1.6 版的解密 zmha.bin。盧比、角色和素材。
+
+APP.BIN from the game's save folder. Rupees, characters, materials and the item cards of the adventure maps. Close the emulator first.
+= 遊戲存檔資料夾中的 APP.BIN。盧比、角色、素材和冒險地圖的道具卡。請先關閉模擬器。
+
+Adventure Map
+= 冒險地圖
+
+Master Quest Map
+= 大師任務地圖
+
+Twilight Map
+= 黃昏地圖
+
+Termina Map
+= 塔爾米納地圖
+
+STATE from the save's folder. The experience points Cole can spend on powers. Close the emulator first.
+= 存檔資料夾中的 STATE。科爾可用於能力的經驗值。請先關閉模擬器。
+
+The file SaveData from the game's save folder. Story mode, the Lost Chapter and party mode. Close the emulator first.
+= 遊戲存檔資料夾中的 SaveData 檔案。故事模式、失落篇章和派對模式。請先關閉模擬器。
+
+Beat Points
+= Beat Points
+
+Story mode completed
+= 已完成故事模式
+
+Lost Chapter completed
+= 已完成失落篇章
+
+Party mode unlocked
+= 已解鎖派對模式
+
+data0000.bin and the files beside it, from a decrypted save. The supplies of your base.
+= 解密存檔中的 data0000.bin 及同目錄檔案。鎮守府的資源。
+
+Bauxite
+= 鋁土
+
+Instant construction
+= 高速建造材
+
+Instant repair
+= 高速修復材
+
+Development material
+= 開發資材
+
+Improvement material
+= 改修資材
+
+Furniture coins
+= 家具幣
+
+Strategy points
+= 戰略點數
+
+Kingdom Hearts HD 1.5+2.5 ReMIX (PlayStation 4): one save slot of the file, the same save as the PlayStation 2 Final Mix. Pick another slot from the archive's list.
+= Kingdom Hearts HD 1.5+2.5 ReMIX（PlayStation 4）：檔案中的一個存檔位，與 PlayStation 2 Final Mix 的存檔相同。從壓縮包列表中選擇其他存檔位。
+
+Game screen: vehicles, the cups of every league and online points
+= 遊戲介面：賽車、各聯賽的盃賽和線上積分
+
+Game screen: the four skins of every fighter
+= 遊戲介面：每位鬥士的四款造型
+
+Game screen: gil, crystal points, items, atmaliths and all 310 materials with a Max crafting materials button
+= 遊戲介面：吉爾、水晶點數、道具、幻石和全部 310 種素材，附「製作材料拉滿」按鈕
+
+Game screen: the puzzle pieces found on every track
+= 遊戲介面：每條賽道上找到的拼圖塊
+
+Game screen: cash, lives, health and ammo of each saved game
+= 遊戲介面：每個存檔的現金、生命數、生命值和彈藥
+
+Game screen: precious gems, open mining sites and volumes
+= 遊戲介面：寶石、已開放的採礦場和音量
+
+Game screen: which scenes are unlocked, on hard as well, and the high scores
+= 遊戲介面：已解鎖的場景（含困難模式）和最高分
+
+Game screen: a player's bankroll
+= 遊戲介面：玩家的資金
+
+Game screen: rupees, every character's level and experience, all materials with a Max crafting materials button, and the item cards of the four adventure maps
+= 遊戲介面：盧比、每個角色的等級和經驗、全部素材（附「製作材料拉滿」按鈕），以及四張冒險地圖的道具卡
+
+Cemu keeps it in mlc01\\usr\\save\\00050000, in a folder for the game and one for each user
+= Cemu 將其保存在 mlc01\\usr\\save\\00050000 下的遊戲資料夾中，每個使用者一個資料夾
+
+Game screen: rupees, the level and experience of all 29 characters, and all 102 materials with a Max crafting materials button
+= 遊戲介面：盧比、全部 29 名角色的等級和經驗，以及全部 102 種素材（附「製作材料拉滿」按鈕）
+
+Game screen: rupees, the level and experience of all 29 characters, and all 102 materials with a Max crafting materials button (saves of version 1.6)
+= 遊戲介面：盧比、全部 29 名角色的等級和經驗，以及全部 102 種素材（附「製作材料拉滿」按鈕）（1.6 版的存檔）
+
+Game screen: experience points to spend on powers
+= 遊戲介面：可用於能力的經驗值
+
+Game screen: story mode, the Lost Chapter and party mode
+= 遊戲介面：故事模式、失落篇章和派對模式
+
+Game screen: fuel, ammunition, steel, bauxite and the construction, repair, development and improvement materials
+= 遊戲介面：油、彈、鋼、鋁以及高速建造材、高速修復材、開發資材和改修資材
+
+Game screen: munny, difficulty, magic levels, party members and the stock of every item in each save slot of Kingdom Hearts Final Mix and Kingdom Hearts II Final Mix
+= 遊戲介面：《王國之心 Final Mix》和《王國之心 II Final Mix》每個存檔位的曼尼、難度、魔法等級、隊伍成員和所有道具的數量
+
+SAVE0.DAT (every slot in one file)
+= SAVE0.DAT（所有存檔位在一個檔案中）
+
+save.bin (title id 01009510001CA000)
+= save.bin（遊戲 ID 01009510001CA000）
+
+DictStr (title id 01002F600C684000)
+= DictStr（遊戲 ID 01002F600C684000）
+
+zmha.bin (title id 0100AE00096EA000)
+= zmha.bin（遊戲 ID 0100AE00096EA000）
+
+SaveData (title id 0100830008426000)
+= SaveData（遊戲 ID 0100830008426000）
+
+game0 and up
+= game0 及之後
+
+data0001.bin and up
+= data0001.bin 及之後
+
+data0000.bin and up
+= data0000.bin 及之後
+
 Game screen: the player's name, the campaign difficulty, and the best score and number of plays of every mission
 = 遊戲畫面：玩家名稱、戰役難度，以及每個任務的最高分和遊玩次數
 
