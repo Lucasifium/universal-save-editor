@@ -1,0 +1,17 @@
+name = "Blood Knights"
+tab = "Player"
+accent = [170, 40, 45]
+kind = "Blood Knights save"
+markers = ["/Player/Gold"]
+subtitle = '''autosave0.sav and its neighbours from Documents\BloodKnights\save. Your gold. Close the game first.'''
+tiles = [
+    ["Gold", "/Player/Gold"],
+    ["Level", "/Player/Level"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Gold", "/Player/Gold"],
+    ["Level", "/Player/Level"],
+]

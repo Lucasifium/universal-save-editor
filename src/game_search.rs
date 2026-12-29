@@ -82,6 +82,7 @@ const OTHER_NAMES: &[(&str, &[&str])] = &[
     ("NieR", &["ニーア"]),
     ("Nioh", &["仁王"]),
     ("No Man's Sky", &["无人深空"]),
+    ("Onimusha 2: Samurai's Destiny (2025)", &["onimusha 2 remaster"]),
     ("Oxygen Not Included", &["缺氧"]),
     ("Palworld", &["パルワールド", "幻兽帕鲁", "팰월드"]),
     ("Pathfinder: Wrath of the Righteous", &["wotr", "wrath"]),

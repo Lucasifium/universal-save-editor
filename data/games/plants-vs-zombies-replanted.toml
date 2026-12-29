@@ -1,0 +1,46 @@
+name = "Plants vs. Zombies: Replanted"
+tab = "Profile"
+accent = [120, 185, 65]
+kind = "Plants vs. Zombies: Replanted profile"
+markers = ["/Adventure", "/Shop"]
+subtitle = '''0.pb.dat from %LOCALAPPDATA%\PopCap Games\PvZ Replanted\<Steam id>. Money, the Adventure level, game modes and Crazy Dave's shop. Close the game first.'''
+tiles = [
+    ["Money ÷ 10", "/Adventure/Money (the game shows this × 10)"],
+    ["Adventure level", "/Adventure/Current level (1–50)"],
+    ["Zen Garden plants", "/Adventure/Zen Garden plants"],
+]
+
+[[sections]]
+title = "Adventure"
+rows = [
+    ["Current level (1–50)", "/Adventure/Current level (1–50)"],
+    ["Money (the game shows this × 10)", "/Adventure/Money (the game shows this × 10)"],
+    ["Times completed", "/Adventure/Times completed"],
+    ["Mini-games unlocked", "/Adventure/Mini-games unlocked"],
+    ["Puzzle mode unlocked", "/Adventure/Puzzle mode unlocked"],
+    ["Survival mode unlocked", "/Adventure/Survival mode unlocked"],
+]
+
+[[sections]]
+title = "Crazy Dave's shop"
+rows = [
+    ["Gatling Pea", "/Shop/Gatling Pea"],
+    ["Twin Sunflower", "/Shop/Twin Sunflower"],
+    ["Gloom-shroom", "/Shop/Gloom-shroom"],
+    ["Cattail", "/Shop/Cattail"],
+    ["Winter Melon", "/Shop/Winter Melon"],
+    ["Gold Magnet", "/Shop/Gold Magnet"],
+    ["Spikerock", "/Shop/Spikerock"],
+    ["Cob Cannon", "/Shop/Cob Cannon"],
+    ["Imitater", "/Shop/Imitater"],
+    ["Golden Watering Can", "/Shop/Golden Watering Can"],
+    ["Phonograph", "/Shop/Phonograph"],
+    ["Gardening Glove", "/Shop/Gardening Glove"],
+    ["Mushroom Garden", "/Shop/Mushroom Garden"],
+    ["Wheel Barrow", "/Shop/Wheel Barrow"],
+    ["Pool Cleaner", "/Shop/Pool Cleaner"],
+    ["Roof Cleaner", "/Shop/Roof Cleaner"],
+    ["Aquarium Garden", "/Shop/Aquarium Garden"],
+    ["Seed slot upgrades", "/Shop/Seed slot upgrades"],
+    ["Garden rake uses", "/Shop/Garden rake uses"],
+]

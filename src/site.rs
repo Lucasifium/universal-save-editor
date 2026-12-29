@@ -73,6 +73,7 @@ fn search_name(name: &str) -> String {
         // Remakes, told apart from the older game.
         "Secret of Mana" if name.ends_with("(2018)") => "Secret of Mana 2018".into(),
         "System Shock" if name.ends_with("(2023)") => "System Shock 2023".into(),
+        "Onimusha 2: Samurai's Destiny" if name.ends_with("(2025)") => "Onimusha 2: Samurai's Destiny 2025".into(),
         "XIII" if name.ends_with("(2020)") => "XIII 2020".into(),
         "Quake II" if name.ends_with("(2023)") => "Quake II Remastered".into(),
         // The original game, told apart from the Unity remake.
