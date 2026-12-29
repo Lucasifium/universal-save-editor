@@ -554,6 +554,7 @@ pub mod fallout12;
 pub mod fos;
 pub mod deltarune_items;
 pub mod deusex;
+pub mod deusex_ps2;
 pub mod xcom2;
 pub mod sn2;
 pub mod ff16;
@@ -3608,6 +3609,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if fallout12::looks(d) {
         if let Ok(t) = fallout12::parse(d) {
+            return Some(t);
+        }
+    }
+    if deusex_ps2::looks(d) {
+        if let Ok(t) = deusex_ps2::parse(d) {
             return Some(t);
         }
     }

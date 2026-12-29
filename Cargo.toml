@@ -34,6 +34,8 @@ num-integer = "0.1"
 base64 = "0.22"
 lz-str = "0.2"
 zip = { version = "2", default-features = false, features = ["deflate"] }
+# Packs tighter than the games do, for saves that have to keep their exact size.
+zopfli = { version = "0.8", default-features = false, features = ["std"] }
 # Minecraft Bedrock worlds keep their players in a LevelDB database (read and written in memory).
 rusty-leveldb = { version = "4", default-features = false }
 # Re-signing Ren'Py 8.1+ saves with the player's own local key (ECDSA P-256 / SHA-1).
@@ -150,6 +152,7 @@ crc32fast = { opt-level = 3 }
 adler2 = { opt-level = 3 }
 simd-adler32 = { opt-level = 3 }
 zlib-rs = { opt-level = 3 }
+zopfli = { opt-level = 3 }
 lzma-rust2 = { opt-level = 3 }
 lzma-rs = { opt-level = 3 }
 lz4_flex = { opt-level = 3 }
