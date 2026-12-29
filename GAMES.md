@@ -2364,8 +2364,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>PlayStation 4</strong> (4)</summary>
-<summary><strong>PlayStation 4</strong> (3)</summary>
+<summary><strong>PlayStation 4</strong> (6)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2379,8 +2378,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>PS Vita</strong> (7)</summary>
-<summary><strong>PS Vita</strong> (3)</summary>
+<summary><strong>PS Vita</strong> (9)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2525,8 +2523,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>Switch</strong> (76)</summary>
-<summary><strong>Switch</strong> (78)</summary>
+<summary><strong>Switch</strong> (81)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2706,8 +2703,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>3DS</strong> (15)</summary>
-<summary><strong>3DS</strong> (16)</summary>
+<summary><strong>3DS</strong> (17)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2732,8 +2728,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>Dreamcast</strong> (8)</summary>
-<summary><strong>Dreamcast</strong> (6)</summary>
+<summary><strong>Dreamcast</strong> (10)</summary>
 
 | Game | Screen |
 |---|---|
