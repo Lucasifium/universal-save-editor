@@ -1,12 +1,17 @@
 //! Divinity II: Developer's Cut (`savegameNN.dxg`): the size of the rest, a checksum, the size
 //! after the checksum, the title, a thumbnail, then the size of the zlib stream that runs to the
 //! end of the file. The hero's record is in the unpacked part.
+//!
+//! Ego Draconis (`savegameNN.dsg`), the first release, is the same with one more number in front
+//! of the hero's points, the table of stats and each stat's value.
 
 use super::bytes::size_at;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 use std::io::{Read, Write};
 
+pub const KIND: &str = "Divinity II save";
+pub const FIRST: &str = "Divinity II: Ego Draconis save";
 const MAX_BODY: u64 = 1 << 28;
 const PLAYER: &[u8] = b"\x06\0\0\0Player";
 const DRAGON: &[u8] = b"\x0c\0\0\0PlayerDragon";
@@ -54,12 +59,19 @@ fn find(d: &[u8], from: usize, within: usize, what: &[u8]) -> Option<usize> {
 
 struct Hero {
     dragon: bool,
+    /// The bytes that only Ego Draconis has in front of each part.
+    more: usize,
     points: usize,
     stats: usize,
 }
 
 /// The hero's points, and the table of stats: number, value, most and least.
 fn hero(d: &[u8]) -> Option<Hero> {
+    hero_with(d, 0).or_else(|| hero_with(d, 4))
+}
+
+fn hero_with(d: &[u8], more: usize) -> Option<Hero> {
+    let row = 16 + more;
     // The record names what it is and, right after, whose template it uses.
     let (start, dragon) = [(PLAYER, false), (DRAGON, true)].iter().find_map(|(n, dragon)| Some((memchr::memmem::find(d, &[n, PLAYER].concat())?, *dragon)))?;
     let mut at = start;
@@ -73,8 +85,8 @@ fn hero(d: &[u8]) -> Option<Hero> {
         at += 1;
     };
     let points = skills + 8 + size_at(d, skills + 4).filter(|n| *n < 10_000)? * 4;
-    let stats = find(d, points, 0x2000, &[PLAYER, &(STATS as u32).to_le_bytes()].concat())? + PLAYER.len() + 4;
-    ((0..STATS).all(|i| size_at(d, stats + 16 * i) == Some(i)) && size_at(d, stats + 16 * STATS)? <= 200).then_some(Hero { dragon, points, stats })
+    let stats = find(d, points, 0x2000, &[PLAYER, &[0; 4][..more], &(STATS as u32).to_le_bytes()].concat())? + PLAYER.len() + more + 4;
+    ((0..STATS).all(|i| size_at(d, stats + row * i) == Some(i)) && size_at(d, stats + row * STATS)? <= 200).then_some(Hero { dragon, more, points: points + more, stats })
 }
 
 pub fn looks(d: &[u8]) -> bool {
@@ -84,9 +96,10 @@ pub fn looks(d: &[u8]) -> bool {
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let body = unpack(d).ok_or("the save could not be unpacked")?;
     let h = hero(&body).ok_or("the hero was not found in this save")?;
+    let row = 16 + h.more;
     let mut b = Builder::new(&body);
     b.inside(d, pack);
-    if let Some(level) = size_at(&body, h.stats + 16 * STATS) {
+    if let Some(level) = size_at(&body, h.stats + row * STATS) {
         b.info(&["Hero", "Level"], level as u64);
     }
     for (name, at, most) in [
@@ -102,17 +115,17 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     // In dragon form the table is the dragon's, not the hero's.
     if !h.dragon {
         for (i, name) in ATTRIBUTES.iter().enumerate() {
-            b.ranged(&["Attributes", name], h.stats + 16 * (i + 1) + 4, Kind::F32Int, 1, 100);
+            b.ranged(&["Attributes", name], h.stats + row * (i + 1) + h.more + 4, Kind::F32Int, 1, 100);
         }
     }
-    Ok(b.finish("Divinity II save", Checksum::None))
+    Ok(b.finish(if h.more == 0 { KIND } else { FIRST }, Checksum::None))
 }
 
 #[cfg(test)]
 mod tests {
     use super::*;
 
-    fn record(name: &[u8]) -> Vec<u8> {
+    fn record(name: &[u8], more: usize) -> Vec<u8> {
         let mut d = [&[9; 40], name, PLAYER, &[1; 30], &[0, 0, 0, 0, 70, 0, 0, 0, 20, 0, 0, 0]].concat();
         for id in 1..=20u32 {
             d.extend([id, 1, 0, 5].iter().flat_map(|n| n.to_le_bytes()));
@@ -120,11 +133,12 @@ mod tests {
         }
         // The order of the skills, then points, experience and gold.
         d.extend([0u32, 1, 3].iter().flat_map(|n| n.to_le_bytes()));
-        d.extend([0; 9]);
+        d.extend(vec![0; 9 + more]);
         d.extend([4u32, 2, 1, u32::MAX, 0, 0, 0, 1500, 640, 33, 1].iter().flat_map(|n| n.to_le_bytes()));
-        d.extend([PLAYER, &(STATS as u32).to_le_bytes()].concat());
+        d.extend([PLAYER, &[0; 4][..more], &(STATS as u32).to_le_bytes()].concat());
         for id in 0..STATS as u32 {
             d.extend(id.to_le_bytes());
+            d.extend(&[0; 4][..more]);
             d.extend([id as f32 + 10.0, 100.0, 0.0].iter().flat_map(|n: &f32| n.to_le_bytes()));
         }
         d.extend(7u32.to_le_bytes());
@@ -133,22 +147,27 @@ mod tests {
     }
 
     fn save(name: &[u8]) -> Vec<u8> {
+        save_of(name, 0)
+    }
+
+    fn save_of(name: &[u8], more: usize) -> Vec<u8> {
         let mut outer = vec![0; 16];
         outer.extend([&[4, 0, 0, 0], &b"Hero"[..], &[200; 90], &[0; 4]].concat());
         let at = outer.len();
         // An empty stream marks where the real one goes.
         outer.extend([0x78, 0x9c]);
         outer[at - 4..at].copy_from_slice(&2u32.to_le_bytes());
-        pack(&outer, &record(name))
+        pack(&outer, &record(name, more))
     }
 
     #[test]
     fn values_change_in_place() {
-        for name in [PLAYER, DRAGON] {
-            let d = save(name);
+        for (name, more) in [(PLAYER, 0), (DRAGON, 0), (PLAYER, 4)] {
+            let d = save_of(name, more);
             assert!(looks(&d));
             let mut doc = parse(&d).unwrap();
             assert_eq!(doc.to_bytes().unwrap(), d);
+            assert_eq!(doc.kind_name, if more == 0 { KIND } else { FIRST });
             assert_eq!(doc.view["Hero"]["Level"], 7);
             assert_eq!(doc.view["Hero"]["Gold"], 640);
             assert_eq!(doc.view["Hero"]["Experience"], 1500);
@@ -185,5 +204,6 @@ mod tests {
     #[test]
     fn runs_of_edits_hold() {
         crate::edit_fuzz::edits_hold("save", &save(PLAYER), 30);
+        crate::edit_fuzz::edits_hold("save", &save_of(PLAYER, 4), 30);
     }
 }
