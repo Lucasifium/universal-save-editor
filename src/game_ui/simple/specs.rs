@@ -305,6 +305,8 @@ pub static SPECS: &[Spec] = &[
     MELEE,
     GALAXY1,
     GALAXY2,
+    GALAXY1_SWITCH,
+    GALAXY2_SWITCH,
     FZEROX,
     GOEMON1,
     GOEMON2,

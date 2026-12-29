@@ -1,0 +1,63 @@
+name = "NHL 06 (PlayStation 2)"
+tab = "Roster"
+accent = [40, 90, 150]
+kind = "NHL 06 roster"
+markers = ["/Info/Players"]
+subtitle = "The memory card file of an emulator, or one save taken from it."
+
+[[tables]]
+title = "Skaters"
+path = "/Skaters"
+name = []
+cols = [
+    ["Position", "/Position"],
+    ["Speed", "/Speed"],
+    ["Acceleration", "/Acceleration"],
+    ["Agility", "/Agility"],
+    ["Balance", "/Balance"],
+    ["Endurance", "/Endurance"],
+    ["Puck control", "/Puck control"],
+    ["Deking", "/Deking"],
+    ["Passing", "/Passing"],
+    ["Slap shot power", "/Slap shot power"],
+    ["Slap shot accuracy", "/Slap shot accuracy"],
+    ["Wrist shot power", "/Wrist shot power"],
+    ["Wrist shot accuracy", "/Wrist shot accuracy"],
+    ["Faceoffs", "/Faceoffs"],
+    ["Checking", "/Checking"],
+    ["Toughness", "/Toughness"],
+    ["Aggression", "/Aggression"],
+    ["Penalties", "/Penalties"],
+    ["Injury", "/Injury"],
+    ["Potential", "/Potential"],
+    ["Hero", "/Hero"],
+    ["Jersey number", "/Jersey number"],
+    ["Height (inches)", "/Height (inches)"],
+    ["Weight (lb)", "/Weight (lb)"],
+]
+
+[[tables]]
+title = "Goalies"
+path = "/Goalies"
+name = []
+cols = [
+    ["Speed", "/Speed"],
+    ["Agility", "/Agility"],
+    ["Endurance", "/Endurance"],
+    ["Glove side high", "/Glove side high"],
+    ["Glove side low", "/Glove side low"],
+    ["Stick side high", "/Stick side high"],
+    ["Stick side low", "/Stick side low"],
+    ["Five hole", "/Five hole"],
+    ["Breakaway", "/Breakaway"],
+    ["Rebound control", "/Rebound control"],
+    ["Shot recovery", "/Shot recovery"],
+    ["Poke check", "/Poke check"],
+    ["Passing", "/Passing"],
+    ["Intelligence", "/Intelligence"],
+    ["Toughness", "/Toughness"],
+    ["Potential", "/Potential"],
+    ["Jersey number", "/Jersey number"],
+    ["Height (inches)", "/Height (inches)"],
+    ["Weight (lb)", "/Weight (lb)"],
+]

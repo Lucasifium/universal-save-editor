@@ -81021,6 +81021,488 @@ Jewels
 Raises every alchemy ingredient to 99, the most the game lets you carry.
 = Sube cada ingrediente de alquimia a 99, el máximo que permite llevar el juego.
 
+Save 1: materials
+= Partida 1: materiales
+
+Save 1: potions
+= Partida 1: pociones
+
+Save 1: scrolls
+= Partida 1: pergaminos
+
+Save 1: characters
+= Partida 1: personajes
+
+Save 1: skills
+= Partida 1: habilidades
+
+Save 2: materials
+= Partida 2: materiales
+
+Save 2: potions
+= Partida 2: pociones
+
+Save 2: scrolls
+= Partida 2: pergaminos
+
+Save 2: characters
+= Partida 2: personajes
+
+Save 2: skills
+= Partida 2: habilidades
+
+Save 3: materials
+= Partida 3: materiales
+
+Save 3: potions
+= Partida 3: pociones
+
+Save 3: scrolls
+= Partida 3: pergaminos
+
+Save 3: characters
+= Partida 3: personajes
+
+Save 3: skills
+= Partida 3: habilidades
+
+Save 4: materials
+= Partida 4: materiales
+
+Save 4: potions
+= Partida 4: pociones
+
+Save 4: scrolls
+= Partida 4: pergaminos
+
+Save 4: characters
+= Partida 4: personajes
+
+Save 4: skills
+= Partida 4: habilidades
+
+Player 1: pockets
+= Jugador 1: bolsillos
+
+Player 2: pockets
+= Jugador 2: bolsillos
+
+Player 3: pockets
+= Jugador 3: bolsillos
+
+Player 4: pockets
+= Jugador 4: bolsillos
+
+Friendship with Player 1
+= Amistad con el jugador 1
+
+Friendship with Player 2
+= Amistad con el jugador 2
+
+Friendship with Player 3
+= Amistad con el jugador 3
+
+Friendship with Player 4
+= Amistad con el jugador 4
+
+Slot 1: vehicles
+= Ranura 1: vehículos
+
+Slot 1: scientists rescued
+= Ranura 1: científicos rescatados
+
+Slot 1: levels
+= Ranura 1: niveles
+
+Slot 1: spare equipment
+= Ranura 1: equipo de reserva
+
+Slot 2: vehicles
+= Ranura 2: vehículos
+
+Slot 2: scientists rescued
+= Ranura 2: científicos rescatados
+
+Slot 2: levels
+= Ranura 2: niveles
+
+Slot 2: spare equipment
+= Ranura 2: equipo de reserva
+
+Slot 3: vehicles
+= Ranura 3: vehículos
+
+Slot 3: scientists rescued
+= Ranura 3: científicos rescatados
+
+Slot 3: levels
+= Ranura 3: niveles
+
+Slot 4: vehicles
+= Ranura 4: vehículos
+
+Slot 4: scientists rescued
+= Ranura 4: científicos rescatados
+
+Slot 4: levels
+= Ranura 4: niveles
+
+The cartridge save (.sra) of an emulator, or its combined file (.srm).
+= La partida del cartucho (.sra) de un emulador o su archivo combinado (.srm).
+
+Tricks learned
+= Trucos aprendidos
+
+Time attack completed
+= Contrarreloj completada
+
+Trick attack completed
+= Desafío de trucos completado
+
+Board
+= Tabla
+
+Hundredths
+= Centésimas
+
+Contest
+= Concurso
+
+Crystal Lake
+= Crystal Lake
+
+Air Make
+= Air Make
+
+Crystal Peak
+= Crystal Peak
+
+Half Pipe
+= Half Pipe
+
+Golden Forest
+= Golden Forest
+
+A Controller Pak file (.mpk or .n64).
+= Un archivo de Controller Pak (.mpk o .n64).
+
+Sets every material to 99, the most the party carries of one.
+= Pone cada material a 99, lo máximo que lleva el grupo de uno.
+
+Diplomat
+= Diplomático
+
+Loremaster
+= Erudito
+
+Merchant
+= Mercader
+
+Troubadour
+= Trovador
+
+Hafted
+= Armas de mango
+
+Pole
+= Armas de asta
+
+A GameCube save (.gci) from Dolphin or a memory card.
+= Una partida de GameCube (.gci) de Dolphin o de una tarjeta de memoria.
+
+Bells
+= Bayas
+
+Tank
+= Tanque
+
+Tank HP
+= PV del tanque
+
+Tank upgrades
+= Mejoras del tanque
+
+A decrypted save file (Data0, Data1 or Data2).
+= Un archivo de partida descifrado (Data0, Data1 o Data2).
+
+Mini Medals
+= Minimedallas
+
+Mini Medals found in total
+= Minimedallas encontradas en total
+
+Mini Medals handed in
+= Minimedallas entregadas
+
+Perfectionist's Pearls
+= Perlas de perfeccionista
+
+Minikits found in each chapter
+= Minikits de cada capítulo
+
+The main.sav of a Switch save dump.
+= El main.sav de una copia de partida de Switch.
+
+HP Bananas
+= Plátanos de PV
+
+MP Candies
+= Caramelos de PM
+
+Game Tickets
+= Boletos de juego
+
+Miis rescued
+= Miis rescatados
+
+Outing Tickets
+= Boletos de excursión
+
+Miis
+= Miis
+
+Cleric
+= Clérigo
+
+Pop Star
+= Estrella del pop
+
+Imp
+= Diablillo
+
+Princess
+= Princesa
+
+Flower
+= Flor
+
+Cat
+= Gato
+
+Elf
+= Elfo
+
+Story development points
+= Puntos de desarrollo de la historia
+
+Story players
+= Jugadores de la historia
+
+Puck control
+= Control del disco
+
+Deking
+= Regates
+
+Slap shot power
+= Potencia del tiro de golpe
+
+Slap shot accuracy
+= Precisión del tiro de golpe
+
+Wrist shot power
+= Potencia del tiro de muñeca
+
+Wrist shot accuracy
+= Precisión del tiro de muñeca
+
+Faceoffs
+= Saques neutrales
+
+Checking
+= Cargas
+
+Penalties
+= Penalizaciones
+
+Goalies
+= Porteros
+
+Glove side high
+= Lado del guante, alto
+
+Glove side low
+= Lado del guante, bajo
+
+Stick side high
+= Lado del palo, alto
+
+Stick side low
+= Lado del palo, bajo
+
+Five hole
+= Entre las piernas
+
+Breakaway
+= Mano a mano
+
+Rebound control
+= Control de rebotes
+
+Shot recovery
+= Recuperación tras el tiro
+
+Poke check
+= Despeje con el palo
+
+A decrypted save file (pm4_0.bin to pm4_2.bin).
+= Un archivo de partida descifrado (de pm4_0.bin a pm4_2.bin).
+
+Album pages
+= Páginas del álbum
+
+Sticker
+= Pegatina
+
+A decrypted save file (save00.bin to save05.bin).
+= Un archivo de partida descifrado (de save00.bin a save05.bin).
+
+Skulltula Tokens
+= Símbolos de Skulltula
+
+Medallions
+= Medallones
+
+Other quest items
+= Otros objetos de misión
+
+Boss Key
+= Gran llave
+
+Game screen: match race progress, courses, tricks, and the best times, scores and contest results
+= Pantalla del juego: progreso de las carreras, pistas, trucos y los mejores tiempos, puntuaciones y resultados del concurso
+
+Game screen: gold, materials, potions and scrolls, and every character's attributes, skills and experience to spend
+= Pantalla del juego: oro, materiales, pociones y pergaminos, y los atributos, habilidades y experiencia por gastar de cada personaje
+
+Game screen: each player's Bells, savings, loan and pockets, and how much every villager likes them
+= Pantalla del juego: bayas, ahorros, préstamo y bolsillos de cada jugador, y cuánto lo aprecia cada vecino
+
+Game screen: money, the medal of every level, vehicles and rescued scientists
+= Pantalla del juego: dinero, la medalla de cada nivel, vehículos y científicos rescatados
+
+Game screen: gold, the tank's HP and its upgrades
+= Pantalla del juego: oro, los PV del tanque y sus mejoras
+
+Game screen: gold, casino tokens, Mini Medals, and every character's level, experience, HP, MP and skill points
+= Pantalla del juego: oro, fichas de casino, minimedallas, y nivel, experiencia, PV, PM y puntos de habilidad de cada personaje
+
+Game screen: studs, and the minikits found in each chapter
+= Pantalla del juego: studs y los minikits encontrados en cada capítulo
+
+Game screen: gold, bananas, candies, tickets, and every Mii's job, personality, job experience and boosts
+= Pantalla del juego: oro, plátanos, caramelos, boletos, y oficio, personalidad, experiencia de oficio y mejoras de cada Mii
+
+Game screen: development points, and the ratings, jersey number and weight of every player on both teams
+= Pantalla del juego: puntos de desarrollo, y los valores, el dorsal y el peso de cada jugador de ambos equipos
+
+Game screen: the ratings, jersey number, height and weight of every skater and goalie in a roster file
+= Pantalla del juego: los valores, el dorsal, la altura y el peso de cada patinador y portero de un archivo de plantillas
+
+Game screen: Goth, spare equipment, and every character's level, experience, HP, stats, alignment and element
+= Pantalla del juego: goth, equipo de reserva, y nivel, experiencia, PV, atributos, alineamiento y elemento de cada personaje
+
+Game screen: coins, HP, album pages, play time, and every sticker in the album
+= Pantalla del juego: monedas, PV, páginas del álbum, tiempo de juego y cada pegatina del álbum
+
+Game screen: hearts, rupees, magic, equipment, ammo and its limits, songs, medallions, and the map, compass and keys of every dungeon
+= Pantalla del juego: corazones, rupias, magia, equipo, munición y sus límites, canciones, medallones, y el mapa, la brújula y las llaves de cada mazmorra
+
+The gamesave file of a Switch save dump.
+= El archivo gamesave de una copia de partida de Switch.
+
+Drop rate
+= Tasa de botín
+
+Sync rate
+= Tasa de sincronización
+
+Mastered pins
+= Pins dominados
+
+Player.sav has the money, food and treasures, Mii.sav the residents.
+= Player.sav guarda el dinero, la comida y los tesoros; Mii.sav, los residentes.
+
+Money (hundredths)
+= Dinero (centésimas)
+
+Fountain level
+= Nivel de la fuente
+
+Wishes
+= Deseos
+
+Wishes come true
+= Deseos cumplidos
+
+Level progress (%)
+= Progreso del nivel (%)
+
+Activeness
+= Actividad
+
+Audaciousness
+= Audacia
+
+Gaiety
+= Alegría
+
+Sociability
+= Sociabilidad
+
+Common sense
+= Sentido común
+
+Game screen: yen, level, experience, difficulty, the characters' stats and how many of each mastered pin you have
+= Pantalla del juego: yenes, nivel, experiencia, dificultad, los atributos de los personajes y cuántos tienes de cada pin dominado
+
+Game screen: money, every food and treasure, and each Mii's level progress, bond, fullness and personality
+= Pantalla del juego: dinero, cada comida y tesoro, y progreso de nivel, vínculo, saciedad y personalidad de cada Mii
+
+<ROM name>.sra or .srm
+= <nombre de la ROM>.sra o .srm
+
+Player.sav and Mii.sav (title id 010051F0207B2000)
+= Player.sav y Mii.sav (title id 010051F0207B2000)
+
+gamesave (title id 01001C1009892000)
+= gamesave (title id 01001C1009892000)
+
+main.sav (title id 01003DA010E8A000)
+= main.sav (title id 01003DA010E8A000)
+
+Game screen: for each slot and for Mario and Luigi the Star Bits, deaths, the Hungry Lumas and every Power Star by portal. A ticked Power Star marks its mission as played too
+= Pantalla del juego: para cada ranura y para Mario y Luigi los bits estelares, muertes, las Lumas hambrientas y cada Power Star por portal. Una Power Star marcada también marca su misión como jugada
+
+Game screen: for each slot the lives, Star Bits, coins, deaths, the Hungry Lumas, the Power Star gates, and every Power Star and Comet Medal by world. A new Power Star marks the world map as unlocked too
+= Pantalla del juego: para cada ranura las vidas, bits estelares, monedas, muertes, las Lumas hambrientas, las puertas de Power Stars, y cada Power Star y medalla cometa por mundo. Con una Power Star nueva también se marca el mapa del mundo como desbloqueado
+
+The Switch version of Super Mario Galaxy. Per slot and for Mario and Luigi: Star Bits, deaths, the Hungry Lumas and every Power Star by portal.
+= La versión de Switch de Super Mario Galaxy. Por ranura y para Mario y Luigi: bits estelares, muertes, las Lumas hambrientas y cada Power Star por portal.
+
+The Switch version of Super Mario Galaxy 2. Per slot: lives, Star Bits, coins, deaths, the Hungry Lumas, the Power Star gates, and every Power Star and Comet Medal by world.
+= La versión de Switch de Super Mario Galaxy 2. Por ranura: vidas, bits estelares, monedas, muertes, las Lumas hambrientas, las puertas de Power Stars, y cada Power Star y medalla cometa por mundo.
+
+GameData.bin (title id 010099C022B96000)
+= GameData.bin (title id 010099C022B96000)
+
+GameData.bin (title id 0100FD8022DAA000)
+= GameData.bin (title id 0100FD8022DAA000)
+
+Game screen: rupees, keys, bombs, heart containers, equipment, and the map, compass and Triforce piece of every level
+= Pantalla del juego: rupias, llaves, bombas, contenedores de corazón, equipo, y el mapa, la brújula y el fragmento de Trifuerza de cada nivel
+
+An NES save from an emulator or a cartridge.
+= Una partida de NES de un emulador o de un cartucho.
+
+Bomb capacity
+= Capacidad de bombas
+
+Play count
+= Contador de partidas
+
+Triforce piece
+= Fragmento de Trifuerza
 Game screen: the ghosts you have met and the key items you hold
 = Pantalla del juego: los fantasmas que has encontrado y los objetos clave que llevas
 
