@@ -82685,3 +82685,19 @@ save_<date>.save from TYPHOON\\USERS\\<name>\\SAVES in the game's folder. The am
 
 Demon {0}
 = Demônio {0}
+
+# src/fmt/pc/first_light.rs
+data.save in Steam\\userdata\\<account>\\3768760\\remote\\KntSlotSaveFile-0 and its neighbours, one folder per save slot. Your instinct, the supplies your gadgets use up and the difficulty at the last checkpoint. The index.save beside it stays as it is. Close the game and turn Steam Cloud off for it first.
+= data.save em Steam\\userdata\\<account>\\3768760\\remote\\KntSlotSaveFile-0 e nas pastas ao lado, uma por espaço de salvamento. Seu instinto, os suprimentos que seus gadgets gastam e a dificuldade no último checkpoint. O index.save ao lado fica como está. Feche o jogo antes e desative o Steam Cloud para ele.
+
+Game screen: instinct, gadget supplies and difficulty at the last checkpoint
+= Tela do jogo: instinto, suprimentos de gadgets e dificuldade no último checkpoint
+
+Gadget supply 1
+= Suprimentos de gadgets 1
+
+Gadget supply 2
+= Suprimentos de gadgets 2
+
+Difficulty (0–2)
+= Dificuldade (0–2)

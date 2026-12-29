@@ -82682,3 +82682,19 @@ save_<date>.save from TYPHOON\\USERS\\<name>\\SAVES in the game's folder. The am
 
 Demon {0}
 = 仲魔 {0}
+
+# src/fmt/pc/first_light.rs
+data.save in Steam\\userdata\\<account>\\3768760\\remote\\KntSlotSaveFile-0 and its neighbours, one folder per save slot. Your instinct, the supplies your gadgets use up and the difficulty at the last checkpoint. The index.save beside it stays as it is. Close the game and turn Steam Cloud off for it first.
+= Steam\\userdata\\<account>\\3768760\\remote\\KntSlotSaveFile-0 及其旁边文件夹中的 data.save,每个存档位一个文件夹。最后一个检查点时的本能、小工具消耗的补给和难度。旁边的 index.save 保持不变。请先关闭游戏,并为它关闭 Steam 云。
+
+Game screen: instinct, gadget supplies and difficulty at the last checkpoint
+= 游戏界面:最后一个检查点时的本能、小工具补给和难度
+
+Gadget supply 1
+= 小工具补给 1
+
+Gadget supply 2
+= 小工具补给 2
+
+Difficulty (0–2)
+= 难度(0–2)

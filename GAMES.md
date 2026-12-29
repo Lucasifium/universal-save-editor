@@ -13,6 +13,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 
 | Game | Screen |
 |---|---|
+| 007 First Light | *Bond*: instinct, the two supplies gadgets use up, and the difficulty at the last checkpoint. |
 | 10 Million Pixels | *Ball*: damage, speed, recall and the other stats of each ball, from a slot's `ballStats` files. |
 | 18 Wheels of Steel: Convoy | *Driver*: money, points and totals. |
 | 18 Wheels of Steel: Haulin' and American Long Haul | *Driver*: money, police attention and deliveries until the next hire. |
