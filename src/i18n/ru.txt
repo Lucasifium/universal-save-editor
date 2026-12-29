@@ -76898,6 +76898,57 @@ Game screen: money and items
 Game screen: toilet paper and premium coins
 = Экран игры: туалетная бумага и премиум-монеты
 
+Game screen: the player's name, the campaign difficulty, and the best score and number of plays of every mission
+= Экран игры: имя игрока, сложность кампании, лучший счёт и число прохождений каждой миссии
+
+Game screen: money, the driver's name, and the scores of every event
+= Экран игры: деньги, имя водителя и очки каждого события
+
+Game screen: gold, and the experience, health and attributes of the hero and every companion
+= Экран игры: золото, а также опыт, здоровье и характеристики героя и каждого спутника
+
+Game screen: money, items, and every character's health and magic
+= Экран игры: деньги, предметы, а также здоровье и магия каждого персонажа
+
+The player file in Documents\\Battlestations-Pacific\\save. IJN missions are the Japanese campaign, USN missions the American one. Close the game first.
+= Файл player из Documents\\Battlestations-Pacific\\save. Миссии IJN относятся к японской кампании, USN к американской. Сначала закройте игру.
+
+0000000N.prfl in Documents\\My Games\\Clutch\\profiles. Close the game first.
+= 0000000N.prfl из Documents\\My Games\\Clutch\\profiles. Сначала закройте игру.
+
+slot0_<number> in Steam\\userdata\\<account>\\325600\\remote. Close the game first.
+= slot0_<number> из Steam\\userdata\\<account>\\325600\\remote. Сначала закройте игру.
+
+saveNN.pak in the game's save folder. The money and items of the party you are playing, and everyone's health and magic. Close the game first.
+= saveNN.pak из папки сохранений игры. Деньги и предметы отряда, за который вы играете, а также здоровье и магия всех персонажей. Сначала закройте игру.
+
+Judgment
+= Рассудительность
+
+Other parties
+= Другие отряды
+
+party {0}
+= отряд {0}
+
+Facility materials
+= Материалы для построек
+
+Weapon materials
+= Материалы для оружия
+
+Weapon compatibility
+= Совместимость с оружием
+
+Dive
+= Пикирование
+
+Shadow Sprint
+= Теневой рывок
+
+save.dat in Documents\\TecmoKoei\\Dynasty Warriors 8\\Savedata. Close the game first.
+= save.dat из Documents\\TecmoKoei\\Dynasty Warriors 8\\Savedata. Сначала закройте игру.
+
 Close the emulator first. Health is in eighths of a heart, so 24 is three hearts. Only the first file is shown. The save is kept twice in the file; both copies and the file's check are written.
 = Сначала закройте эмулятор. Здоровье считается в восьмых долях сердца, так что 24 — это три сердца. Показан только первый файл. Сохранение хранится в файле дважды; записываются обе копии и контрольная сумма файла.
 
