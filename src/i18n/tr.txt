@@ -47377,8 +47377,8 @@ Saves from patch 2.0 and older keep the level, street cred and attributes in a w
 Game screen: money and driver name of a career profile file (the PC game); the file's three checksums are made again on save, and the career stage is shown
 = Oyun ekranı: bir kariyer profili dosyasının (PC oyunu) parası ve sürücü adı; dosyanın üç sağlama toplamı kaydederken yeniden hesaplanır ve kariyer aşaması gösterilir
 
-A career profile of the PC game (54,966 bytes, no extension); the file's three checksums are made again on save. The career stage is shown only (0 is the intro, 1 to 5 the career, 6 after it).
-= PC oyununun bir kariyer profili (54.966 bayt, uzantısız); dosyanın üç sağlama toplamı kaydederken yeniden hesaplanır. Kariyer aşaması yalnızca gösterilir (0 giriş, 1 ile 5 arası kariyer, 6 kariyerden sonrası).
+A career profile of the PC game (54,966 bytes, no extension) or a GameCube save (.gci); the file's three checksums are made again on save. The career stage is shown only (0 is the intro, 1 to 5 the career, 6 after it).
+= PC oyununun bir kariyer profili (54.966 bayt, uzantısız) veya bir GameCube kaydı (.gci); dosyanın üç sağlama toplamı kaydederken yeniden hesaplanır. Kariyer aşaması yalnızca gösterilir (0 giriş, 1 ile 5 arası kariyer, 6 kariyerden sonrası).
 
 Driver name
 = Sürücü adı
@@ -58387,9 +58387,6 @@ A saveg file from the savegame folder. Shields, energy, weapons and ammo. Close 
 = savegame klasöründeki bir saveg dosyası. Kalkanlar, enerji, silahlar ve mühimmat. Önce oyunu kapat.
 
 # Duke Nukem 3D
-
-A GAME file of the Atomic Edition. Health, armor, ammo, weapons and items. Close the game first.
-= Atomic Edition'ın bir GAME dosyası. Sağlık, zırh, mühimmat, silahlar ve eşyalar. Önce oyunu kapat.
 
 # Redneck Rampage
 
@@ -80950,6 +80947,140 @@ systemData (title id 01007AD00013E000)
 wiiking2.sav (title id 01002DA013484000)
 = wiiking2.sav (title id 01002DA013484000)
 
+Game screen: food, wood, stone and gold of every player, in Age of Empires and The Rise of Rome
+= Oyun ekranı: Age of Empires ve The Rise of Rome'da her oyuncunun yiyeceği, odunu, taşı ve altını
+
+<save name>.gam, .gmx from <install folder>\savegame. Food, wood, stone and gold of every player, in Age of Empires and The Rise of Rome. Close the game first.
+= <oyun klasörü>\savegame içindeki <save name>.gam, .gmx. Age of Empires ve The Rise of Rome'da her oyuncunun yiyeceği, odunu, taşı ve altını. Önce oyunu kapat.
+
+Game screen: food, wood, gold and favor of every player, in Age of Mythology and The Titans
+= Oyun ekranı: Age of Mythology ve The Titans'ta her oyuncunun yiyeceği, odunu, altını ve iltimasını
+
+<save name>.sav, .svx from <install folder>\savegame. Food, wood, gold and favor of every player, in Age of Mythology and The Titans. Favor stops at the player's own limit. Close the game first.
+= <oyun klasörü>\savegame içindeki <save name>.sav, .svx. Age of Mythology ve The Titans'ta her oyuncunun yiyeceği, odunu, altını ve iltiması. İltimas, oyuncunun kendi sınırında durur. Önce oyunu kapat.
+
+Tips
+= Bahşiş
+
+Game screen: tips, tickets, points, rank and day
+= Oyun ekranı: bahşiş, biletler, puan, rütbe ve gün
+
+<name>_rank<N>.papa, the save file the game exports. Tips, tickets, rank and day in Papa's Bakeria, Cupcakeria, Donuteria, Hot Doggeria, Pancakeria, Taco Mia! and Wingeria.
+= <name>_rank<N>.papa, oyunun dışa aktardığı kayıt dosyası. Papa's Bakeria, Cupcakeria, Donuteria, Hot Doggeria, Pancakeria, Taco Mia! ve Wingeria'da bahşiş, biletler, rütbe ve gün.
+
+Game screen: money, score, rank and day
+= Oyun ekranı: para, skor, rütbe ve gün
+
+Jacksmith Save Data <N>.papa, the save file the game exports. Money, score, rank and day.
+= Jacksmith Save Data <N>.papa, oyunun dışa aktardığı kayıt dosyası. Para, skor, rütbe ve gün.
+
+Game screen: the dollars of each slot
+= Oyun ekranı: her yuvanın doları
+
+slot-<N>\slot.json from %USERPROFILE%\AppData\LocalLow\DragDropGames\MoonSweepers\MoonSessions. The slot's dollars. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\DragDropGames\MoonSweepers\MoonSessions içindeki slot-<N>\slot.json. Yuvanın doları. Önce oyunu kapat.
+A Game Boy save from an emulator or a cartridge. You can change the money and each character's HP and stats.
+= Bir emülatörden ya da kartuştan alınmış Game Boy kaydı. Değiştirilebilenler: para ve her karakterin HP'si ile özellikleri.
+
+A Game Boy save from an emulator or a cartridge. You can change the money and each character's level, HP and MP.
+= Bir emülatörden ya da kartuştan alınmış Game Boy kaydı. Değiştirilebilenler: para ve her karakterin seviyesi, HP'si ve MP'si.
+
+An NES save from an emulator or a cartridge. You can change the money and each character's level, experience and HP.
+= Bir emülatörden ya da kartuştan alınmış NES kaydı. Değiştirilebilenler: para ve her karakterin seviyesi, deneyimi ve HP'si.
+
+A saved game (.pir) from the game's save disk. You can change the gold.
+= Oyunun kayıt disketindeki bir kayıt (.pir). Altın değiştirilebilir.
+
+A saved game (CIVIL0.SVE) from the game's save disk. You can change your gold, government and advances, your rivals' gold, and the size, food, shields and buildings of your cities.
+= Oyunun kayıt disketindeki bir kayıt (CIVIL0.SVE). Değiştirilebilenler: altının, yönetim biçimin ve gelişmelerin, rakiplerinin altını ve şehirlerinin büyüklüğü, yiyeceği, kalkanları ve binaları.
+
+A saved game (save01.mm3) from the game's save disk. You can change the party's gold, gems and food, and each character's level, experience, points and attributes.
+= Oyunun kayıt disketindeki bir kayıt (save01.mm3). Değiştirilebilenler: grubun altını, mücevherleri ve yiyeceği ile her karakterin seviyesi, deneyimi, puanları ve nitelikleri.
+
+One character to a file. Copy it off the game's save disk or drawer, and put it back afterwards. You can change the experience, Hit Points, abilities and money.
+= Her dosyada bir karakter. Dosyayı oyunun kayıt disketinden ya da klasöründen kopyala, sonra yerine geri koy. Değiştirilebilenler: deneyim, can puanları, yetenek değerleri ve para.
+
+The game's save disk or drawer: an Amiga emulator keeps a save disk as an .adf image, and a game installed on a hard disk keeps its saves in its own drawer
+= Oyunun kayıt disketi ya da klasörü: bir Amiga emülatörü kayıt disketini .adf imajı olarak tutar, sabit diske kurulan bir oyun ise kayıtlarını kendi klasöründe saklar
+
+Game screen: experience, Hit Points, abilities and money of a character
+= Oyun ekranı: bir karakterin deneyimi, can puanları, yetenek değerleri ve parası
+
+Game screen: GP, and each character's HP and stats
+= Oyun ekranı: GP ve her karakterin HP'si ile özellikleri
+
+Game screen: GP, and each character's level, HP, MP and stats
+= Oyun ekranı: GP ve her karakterin seviyesi, HP'si, MP'si ve özellikleri
+
+Game screen: gold, and each character's level, experience, HP and MP
+= Oyun ekranı: altın ve her karakterin seviyesi, deneyimi, HP'si ve MP'si
+
+Game screen: gold, gems and food, and each character's level, experience, points and attributes
+= Oyun ekranı: altın, mücevher ve yiyecek ile her karakterin seviyesi, deneyimi, puanları ve nitelikleri
+
+Game screen: gold, government, advances, the rivals' gold, and the size, food, shields and buildings of your cities
+= Oyun ekranı: altın, yönetim biçimi, gelişmeler, rakiplerin altını ve şehirlerinin büyüklüğü, yiyeceği, kalkanları ve binaları
+
+Game screen: money, and each party member's level, HP and MP
+= Oyun ekranı: para ve her grup üyesinin seviyesi, HP'si ve MP'si
+
+Game screen: money, the bank, and each character's level, experience, HP, PP and stats
+= Oyun ekranı: para, banka ve her karakterin seviyesi, deneyimi, HP'si, PP'si ve özellikleri
+
+Abilities now
+= Şu anki yetenek değerleri
+
+Advances
+= Gelişmeler
+
+Cleric
+= Rahip
+
+Fight
+= Dövüş
+
+Government
+= Yönetim biçimi
+
+Magic-User
+= Büyücü
+
+Mfg. Plant
+= Üretim tesisi
+
+Palace
+= Saray
+
+Paladin
+= Paladin
+
+Research so far
+= Şimdiye kadarki araştırma
+
+Strength %
+= Güç %
+
+A GameCube save (.gci). You can change the terabytes that pay for upgrades. The game keeps them in two counts.
+= Bir GameCube kaydı (.gci). Yükseltmeleri satın aldığın terabaytları değiştirebilirsin. Oyun bunları iki ayrı sayaçta tutar.
+
+An SNES save from an emulator or a cartridge. You can change the gold and how many of each item you carry.
+= Bir emülatörden veya kartuştan alınmış SNES kaydı. Altını ve taşıdığın her eşyanın adedini değiştirebilirsin.
+
+An SNES save from an emulator or a cartridge. You can change the money and each character's experience, HP, AP and stats.
+= Bir emülatörden veya kartuştan alınmış SNES kaydı. Parayı ve her karakterin deneyimini, HP, AP ve özelliklerini değiştirebilirsin.
+
+Game screen: money, and each character's experience, HP, AP and stats
+= Oyun ekranı: para ve her karakterin deneyimi, HP, AP ve özellikleri
+
+Game screen: terabytes
+= Oyun ekranı: terabaytlar
+
+Terabytes, first count
+= Terabayt, birinci sayaç
+
+Terabytes, second count
+= Terabayt, ikinci sayaç
+
 Tasks
 = Görevler
 
@@ -81262,9 +81393,6 @@ Thrust
 Club
 = Sopa
 
-Fight
-= Dövüş
-
 Shoot
 = Atış
 
@@ -81279,6 +81407,12 @@ Anti-magic
 
 Anti-fire
 = Ateş direnci
+
+Game screen: each character's HP and BP
+= Oyun ekranı: her karakterin HP ve BP değerleri
+
+An NES save from an emulator or a cartridge. You can change each character's HP and BP.
+= Bir emülatörden ya da kartuştan alınmış NES kaydı. Değiştirilebilenler: her karakterin HP ve BP değerleri.
 
 Game screen: gold and every character's level, HP and AP
 = Oyun ekranı: altın ve her karakter için seviye, HP ve AP
@@ -81399,6 +81533,18 @@ Jewels
 
 Raises every alchemy ingredient to 99, the most the game lets you carry.
 = Her simya malzemesini oyunun taşımanıza izin verdiği en yüksek sayı olan 99'a çıkarır.
+
+Game screen: gold, HP and MP
+= Oyun ekranı: altın, HP ve MP
+
+A Game Boy save from an emulator or a cartridge. You can change the gold, HP and MP.
+= Bir emülatörden ya da kartuştan alınmış Game Boy kaydı. Değiştirilebilenler: altın, HP ve MP.
+
+Game screen: gold, items, and each character's HP, MP and stats
+= Oyun ekranı: altın, eşyalar ve her karakterin HP, MP ve özellikleri
+
+A Game Boy save of the Japanese version (Selection II) from an emulator or a cartridge. You can change the gold, the items, and each character's HP, MP and stats.
+= Bir emülatörden ya da kartuştan alınmış, Japonca sürüme (Selection II) ait Game Boy kaydı. Değiştirilebilenler: altın, eşyalar ve her karakterin HP, MP ve özellikleri.
 
 Save 1: materials
 = Kayıt 1: malzemeler
@@ -81639,9 +81785,6 @@ Outing Tickets
 
 Miis
 = Mii'ler
-
-Cleric
-= Rahip
 
 Pop Star
 = Pop Yıldızı
@@ -81976,9 +82119,6 @@ Talents bought
 Darkness guns
 = Karanlık silahları
 
-Game screen: essence to spend. Talents and ammo are shown
-= Oyun ekranı: harcanabilir öz. Yetenekler ve cephane gösterilir
-
 # src/fmt/pc/blood_knights.rs
 
 autosave0.sav and its neighbours from Documents\\BloodKnights\\save. Your gold. Close the game first.
@@ -82079,3 +82219,167 @@ High scores 10
 Game screen: the scores in all ten high score tables
 = Oyun ekranı: on yüksek skor tablosunun tümündeki skorlar
 
+Matchsticks
+= Kibritler
+
+Gold hearts
+= Altın kalpler
+
+Bubbles popped
+= Patlatılan baloncuklar
+
+Firecrackers collected
+= Toplanan havai fişekler
+
+Comic {0}
+= Çizgi roman {0}
+
+Movie {0}
+= Video {0}
+
+Photo {0}
+= Fotoğraf {0}
+
+A saved game from the game's save folder. Money, items, and the experience, health and stats of your heroes. Close the game first.
+= Oyunun kayıt klasöründen bir kayıt. Para, eşyalar ve kahramanlarının deneyimi, sağlığı ve özellikleri. Önce oyunu kapat.
+
+Prince
+= Prens
+
+Champion {0}
+= Şampiyon {0}
+
+Troop {0}
+= Birlik {0}
+
+Horse {0}
+= At {0}
+
+Officer {0}
+= Subay {0}
+
+Game screen: essence to spend and relics. Talents and ammo are shown
+= Oyun ekranı: harcanabilir öz ve kalıntılar. Yetenekler ve cephane gösterilir
+
+campaign.mlk. The money of every save slot. Close the game first.
+= campaign.mlk. Her kayıt yuvasının parası. Önce oyunu kapat.
+
+The files named with 32 letters and digits. Experience and the count of every item, listed by the game's own item numbers. Close the game first.
+= Adı 32 harf ve rakamdan oluşan dosyalar. Deneyim ve oyunun kendi numaralarıyla listelenen her eşyanın sayısı. Önce oyunu kapat.
+
+save0.rsf to save9.rsf and the checkpoint files. Health, armor, cash, weapon upgrades and ammo. Weapons are listed by the game's own numbers. Restarting a level goes back to what you had when it began. Close the game first.
+= save0.rsf ile save9.rsf arası ve kontrol noktası dosyaları. Sağlık, zırh, nakit, silah yükseltmeleri ve mühimmat. Silahlar oyunun kendi numaralarıyla listelenir. Bölümü yeniden başlatmak, başındaki duruma döndürür. Önce oyunu kapat.
+
+FMF2_Save.sav in the folder of a save slot. Ammo, the flashlight, and the abilities and perks of the Dark Tome that are unlocked. Close the game first.
+= Bir kayıt yuvasının klasöründeki FMF2_Save.sav. Mühimmat, el feneri ve Dark Tome'un açılmış yetenekleri ile avantajları. Önce oyunu kapat.
+
+gamedata.save in the folder of a saved game (Doom 3, Resurrection of Evil or The Lost Mission). Armor, ammo and weapons. Close the game first.
+= Kayıtlı bir oyunun klasöründeki gamedata.save (Doom 3, Resurrection of Evil veya The Lost Mission). Zırh, mühimmat ve silahlar. Önce oyunu kapat.
+
+A .sav file of the 1999 game, its Gold Edition or Classic 2000. Health, armor, weapons with their ammo, and the saves you have left in the level. Close the game first.
+= 1999 oyununun, Gold Edition'ın veya Classic 2000'in bir .sav dosyası. Sağlık, zırh, mühimmatıyla silahlar ve bölümde kalan kayıt hakkı. Önce oyunu kapat.
+
+Prize tokens
+= Ödül jetonları
+
+Upgrade schematics
+= Yükseltme şemaları
+
+In reserve
+= Yedekte
+
+Dark Tome tokens
+= Dark Tome jetonları
+
+Weapon tokens
+= Silah jetonları
+
+Dark Tome abilities
+= Dark Tome yetenekleri
+
+Dark Tome perks
+= Dark Tome avantajları
+
+Field charge
+= Alan şarjı
+
+Predator
+= Predator
+
+Alien
+= Alien
+
+Smartgun
+= Smartgun
+
+Energy pistol
+= Enerji tabancası
+
+Speargun
+= Zıpkın tüfeği
+
+Shoulder cannon
+= Omuz topu
+
+Disc
+= Disk
+
+Medicomp
+= Medicomp
+
+Double-barreled shotgun
+= Çift namlulu av tüfeği
+
+Chaingun
+= Zincirli makineli
+
+Exotic ammo
+= Egzotik mühimmat
+
+Game screen: health, armor, weapons with their ammo, and the saves left in the level
+= Oyun ekranı: sağlık, zırh, mühimmatıyla silahlar ve bölümde kalan kayıt hakkı
+
+Game screen: the money of every save slot
+= Oyun ekranı: her kayıt yuvasının parası
+
+Game screen: ammo, the flashlight, and the abilities and perks of the Dark Tome
+= Oyun ekranı: mühimmat, el feneri ve Dark Tome'un yetenekleri ile avantajları
+
+Game screen: experience and the count of every item
+= Oyun ekranı: deneyim ve her eşyanın sayısı
+
+Game screen: health, armor, cash, weapon upgrades and ammo
+= Oyun ekranı: sağlık, zırh, nakit, silah yükseltmeleri ve mühimmat
+
+the game's own save folder
+= oyunun kendi kayıt klasörü
+
+files named with 32 letters and digits
+= adı 32 harf ve rakamdan oluşan dosyalar
+
+BFG 9000
+= BFG 9000
+
+Savegame1.save to Savegame9.save. The difficulty. Story flags, characters, rooms and objects are in the Tree under the game's own names. Close the game first.
+= Savegame1.save ile Savegame9.save arası. Zorluk. Hikâye işaretleri, karakterler, odalar ve nesneler oyunun kendi adlarıyla Ağaç'tadır. Önce oyunu kapat.
+
+Difficulty (0 Hard, 1 Casual)
+= Zorluk (0 zor, 1 kolay)
+
+Game screen: the difficulty. Every story flag, character, room and object opens by name in the Tree
+= Oyun ekranı: zorluk. Her hikâye işareti, karakter, oda ve nesne Ağaç'ta adıyla açılır
+
+<name>.gk3 from the game folder. The score, who has each item, and the events that have given their points. Close the game first.
+= Oyun klasöründeki <name>.gk3. Puan, her eşyanın kimde olduğu ve puanını vermiş olaylar. Önce oyunu kapat.
+
+Who has it
+= Kimde
+
+Not found
+= Bulunmadı
+
+Game screen: score, who has each item, and the events that gave points
+= Oyun ekranı: puan, her eşyanın kimde olduğu ve puan veren olaylar
+
+save<NNN>.dsv from the game's own save folder. Items, and the state of the story under the names the game uses. Close the game first.
+= Oyunun kendi kayıt klasöründeki save<NNN>.dsv. Eşyalar ve oyunun kullandığı adlarla hikâyenin durumu. Önce oyunu kapat.

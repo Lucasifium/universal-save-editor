@@ -1,0 +1,12 @@
+name = "Age of Empires"
+tab = "Players"
+accent = [170, 120, 60]
+kind = "Age of Empires save"
+markers = ["/Players"]
+subtitle = '''<save name>.gam, .gmx from <install folder>\savegame. Food, wood, stone and gold of every player, in Age of Empires and The Rise of Rome. Close the game first.'''
+tiles = []
+
+[[tables]]
+title = "Players"
+path = "/Players"
+cols = [["Food", "/Food"], ["Wood", "/Wood"], ["Stone", "/Stone"], ["Gold", "/Gold"]]

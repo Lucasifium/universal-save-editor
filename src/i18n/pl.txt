@@ -47380,8 +47380,8 @@ Saves from patch 2.0 and older keep the level, street cred and attributes in a w
 Game screen: money and driver name of a career profile file (the PC game); the file's three checksums are made again on save, and the career stage is shown
 = Ekran gry: pieniądze i nazwa kierowcy z pliku profilu kariery (gra na PC); trzy sumy kontrolne pliku są liczone ponownie przy zapisie, a etap kariery jest wyświetlany
 
-A career profile of the PC game (54,966 bytes, no extension); the file's three checksums are made again on save. The career stage is shown only (0 is the intro, 1 to 5 the career, 6 after it).
-= Profil kariery z gry na PC (54 966 bajtów, bez rozszerzenia); trzy sumy kontrolne pliku są liczone ponownie przy zapisie. Etap kariery jest tylko wyświetlany (0 to intro, od 1 do 5 kariera, 6 po niej).
+A career profile of the PC game (54,966 bytes, no extension) or a GameCube save (.gci); the file's three checksums are made again on save. The career stage is shown only (0 is the intro, 1 to 5 the career, 6 after it).
+= Profil kariery z gry na PC (54 966 bajtów, bez rozszerzenia) albo zapis z GameCube (.gci); trzy sumy kontrolne pliku są liczone ponownie przy zapisie. Etap kariery jest tylko wyświetlany (0 to intro, od 1 do 5 kariera, 6 po niej).
 
 Driver name
 = Nazwa kierowcy
@@ -58352,9 +58352,6 @@ A saveg file from the savegame folder. Shields, energy, weapons and ammo. Close 
 = Plik saveg z folderu savegame. Osłony, energia, bronie i amunicja. Najpierw zamknij grę.
 
 # Duke Nukem 3D
-
-A GAME file of the Atomic Edition. Health, armor, ammo, weapons and items. Close the game first.
-= Plik GAME z Atomic Edition. Zdrowie, pancerz, amunicja, bronie i przedmioty. Najpierw zamknij grę.
 
 # Redneck Rampage
 
@@ -80953,6 +80950,95 @@ systemData (title id 01007AD00013E000)
 wiiking2.sav (title id 01002DA013484000)
 = wiiking2.sav (title id 01002DA013484000)
 
+Game screen: food, wood, stone and gold of every player, in Age of Empires and The Rise of Rome
+= Ekran gry: żywność, drewno, kamień i złoto każdego gracza, w Age of Empires i The Rise of Rome
+
+<save name>.gam, .gmx from <install folder>\savegame. Food, wood, stone and gold of every player, in Age of Empires and The Rise of Rome. Close the game first.
+= <save name>.gam, .gmx z <folder gry>\savegame. Żywność, drewno, kamień i złoto każdego gracza, w Age of Empires i The Rise of Rome. Najpierw zamknij grę.
+
+Game screen: food, wood, gold and favor of every player, in Age of Mythology and The Titans
+= Ekran gry: żywność, drewno, złoto i przychylność każdego gracza, w Age of Mythology i The Titans
+
+<save name>.sav, .svx from <install folder>\savegame. Food, wood, gold and favor of every player, in Age of Mythology and The Titans. Favor stops at the player's own limit. Close the game first.
+= <save name>.sav, .svx z <folder gry>\savegame. Żywność, drewno, złoto i przychylność każdego gracza, w Age of Mythology i The Titans. Przychylność kończy się na limicie danego gracza. Najpierw zamknij grę.
+
+Tips
+= Napiwki
+
+Game screen: tips, tickets, points, rank and day
+= Ekran gry: napiwki, bilety, punkty, ranga i dzień
+
+<name>_rank<N>.papa, the save file the game exports. Tips, tickets, rank and day in Papa's Bakeria, Cupcakeria, Donuteria, Hot Doggeria, Pancakeria, Taco Mia! and Wingeria.
+= <name>_rank<N>.papa, plik zapisu eksportowany przez grę. Napiwki, bilety, ranga i dzień w Papa's Bakeria, Cupcakeria, Donuteria, Hot Doggeria, Pancakeria, Taco Mia! i Wingeria.
+
+Game screen: money, score, rank and day
+= Ekran gry: pieniądze, wynik, ranga i dzień
+
+Jacksmith Save Data <N>.papa, the save file the game exports. Money, score, rank and day.
+= Jacksmith Save Data <N>.papa, plik zapisu eksportowany przez grę. Pieniądze, wynik, ranga i dzień.
+
+Game screen: the dollars of each slot
+= Ekran gry: dolary każdego slotu
+
+slot-<N>\slot.json from %USERPROFILE%\AppData\LocalLow\DragDropGames\MoonSweepers\MoonSessions. The slot's dollars. Close the game first.
+= slot-<N>\slot.json z %USERPROFILE%\AppData\LocalLow\DragDropGames\MoonSweepers\MoonSessions. Dolary slotu. Najpierw zamknij grę.
+A Game Boy save from an emulator or a cartridge. You can change the money and each character's HP and stats.
+= Zapis z Game Boya, z emulatora lub kartridża. Można zmienić: pieniądze oraz PŻ i statystyki każdej postaci.
+
+A Game Boy save from an emulator or a cartridge. You can change the money and each character's level, HP and MP.
+= Zapis z Game Boya, z emulatora lub kartridża. Można zmienić: pieniądze oraz poziom, PŻ i PM każdej postaci.
+
+An NES save from an emulator or a cartridge. You can change the money and each character's level, experience and HP.
+= Zapis z NES-a, z emulatora lub kartridża. Można zmienić: pieniądze oraz poziom, doświadczenie i PŻ każdej postaci.
+
+A saved game (.pir) from the game's save disk. You can change the gold.
+= Zapis gry (.pir) z dyskietki z zapisami. Można zmienić złoto.
+
+A saved game (CIVIL0.SVE) from the game's save disk. You can change your gold, government and advances, your rivals' gold, and the size, food, shields and buildings of your cities.
+= Zapis gry (CIVIL0.SVE) z dyskietki z zapisami. Można zmienić swoje złoto, ustrój i odkrycia, złoto rywali oraz wielkość, żywność, tarcze i budynki swoich miast.
+
+A saved game (save01.mm3) from the game's save disk. You can change the party's gold, gems and food, and each character's level, experience, points and attributes.
+= Zapis gry (save01.mm3) z dyskietki z zapisami. Można zmienić złoto, klejnoty i żywność drużyny oraz poziom, doświadczenie, punkty i atrybuty każdej postaci.
+
+One character to a file. Copy it off the game's save disk or drawer, and put it back afterwards. You can change the experience, Hit Points, abilities and money.
+= Jedna postać w pliku. Skopiuj go z dyskietki lub folderu z zapisami gry, a potem odłóż z powrotem. Można zmienić doświadczenie, punkty życia, cechy i pieniądze.
+
+The game's save disk or drawer: an Amiga emulator keeps a save disk as an .adf image, and a game installed on a hard disk keeps its saves in its own drawer
+= Dyskietka lub folder z zapisami gry: emulator Amigi trzyma dyskietkę z zapisami jako obraz .adf, a gra zainstalowana na dysku twardym trzyma zapisy we własnym folderze
+
+Game screen: experience, Hit Points, abilities and money of a character
+= Ekran gry: doświadczenie, punkty życia, cechy i pieniądze postaci
+
+Game screen: GP, and each character's HP and stats
+= Ekran gry: GP oraz PŻ i statystyki każdej postaci
+
+Game screen: GP, and each character's level, HP, MP and stats
+= Ekran gry: GP oraz poziom, PŻ, PM i statystyki każdej postaci
+
+Game screen: gold, and each character's level, experience, HP and MP
+= Ekran gry: złoto oraz poziom, doświadczenie, PŻ i PM każdej postaci
+
+Game screen: gold, gems and food, and each character's level, experience, points and attributes
+= Ekran gry: złoto, klejnoty i żywność oraz poziom, doświadczenie, punkty i atrybuty każdej postaci
+
+Game screen: gold, government, advances, the rivals' gold, and the size, food, shields and buildings of your cities
+= Ekran gry: złoto, ustrój, odkrycia, złoto rywali oraz wielkość, żywność, tarcze i budynki twoich miast
+
+Game screen: money, and each party member's level, HP and MP
+= Ekran gry: pieniądze oraz poziom, PŻ i PM każdego członka drużyny
+
+Game screen: money, the bank, and each character's level, experience, HP, PP and stats
+= Ekran gry: pieniądze, bank oraz poziom, doświadczenie, PŻ, PP i statystyki każdej postaci
+
+Abilities now
+= Obecne cechy
+
+Advances
+= Odkrycia
+
+Cleric
+= Kleryk
+
 Tasks
 = Zadania
 
@@ -81268,6 +81354,48 @@ Club
 Fight
 = Walka
 
+Government
+= Ustrój
+
+Magic-User
+= Mag
+
+Mfg. Plant
+= Fabryka
+
+Palace
+= Pałac
+
+Paladin
+= Paladyn
+
+Research so far
+= Dotychczasowe badania
+
+Strength %
+= Siła %
+
+A GameCube save (.gci). You can change the terabytes that pay for upgrades. The game keeps them in two counts.
+= Zapis z GameCube (.gci). Możesz zmienić terabajty, którymi płacisz za ulepszenia. Gra trzyma je w dwóch licznikach.
+
+An SNES save from an emulator or a cartridge. You can change the gold and how many of each item you carry.
+= Zapis z SNES z emulatora lub kartridża. Możesz zmienić złoto i liczbę każdego niesionego przedmiotu.
+
+An SNES save from an emulator or a cartridge. You can change the money and each character's experience, HP, AP and stats.
+= Zapis z SNES z emulatora lub kartridża. Możesz zmienić pieniądze oraz doświadczenie, PŻ, PA i statystyki każdej postaci.
+
+Game screen: money, and each character's experience, HP, AP and stats
+= Ekran gry: pieniądze oraz doświadczenie, PŻ, PA i statystyki każdej postaci
+
+Game screen: terabytes
+= Ekran gry: terabajty
+
+Terabytes, first count
+= Terabajty, pierwszy licznik
+
+Terabytes, second count
+= Terabajty, drugi licznik
+
 Shoot
 = Strzelanie
 
@@ -81282,6 +81410,12 @@ Anti-magic
 
 Anti-fire
 = Ochrona przed ogniem
+
+Game screen: each character's HP and BP
+= Ekran gry: PŻ i BP każdej postaci
+
+An NES save from an emulator or a cartridge. You can change each character's HP and BP.
+= Zapis z NES-a, z emulatora lub kartridża. Można zmienić: PŻ i BP każdej postaci.
 
 Game screen: gold and every character's level, HP and AP
 = Ekran gry: złoto i poziom, HP i AP każdej postaci
@@ -81402,6 +81536,18 @@ Jewels
 
 Raises every alchemy ingredient to 99, the most the game lets you carry.
 = Ustawia każdy składnik alchemiczny na 99, czyli tyle, ile gra pozwala nosić.
+
+Game screen: gold, HP and MP
+= Ekran gry: złoto, PŻ i PM
+
+A Game Boy save from an emulator or a cartridge. You can change the gold, HP and MP.
+= Zapis z Game Boya, z emulatora lub kartridża. Można zmienić: złoto, PŻ i PM.
+
+Game screen: gold, items, and each character's HP, MP and stats
+= Ekran gry: złoto, przedmioty oraz PŻ, PM i statystyki każdej postaci
+
+A Game Boy save of the Japanese version (Selection II) from an emulator or a cartridge. You can change the gold, the items, and each character's HP, MP and stats.
+= Zapis z Game Boya z wersji japońskiej (Selection II), z emulatora lub kartridża. Można zmienić: złoto, przedmioty oraz PŻ, PM i statystyki każdej postaci.
 
 Save 1: materials
 = Zapis 1: materiały
@@ -81642,9 +81788,6 @@ Outing Tickets
 
 Miis
 = Mii
-
-Cleric
-= Kapłan
 
 Pop Star
 = Gwiazda pop
@@ -81979,9 +82122,6 @@ Talents bought
 Darkness guns
 = Broń Ciemności
 
-Game screen: essence to spend. Talents and ammo are shown
-= Ekran gry: esencja do wydania. Talenty i amunicja są pokazane
-
 # src/fmt/pc/blood_knights.rs
 
 autosave0.sav and its neighbours from Documents\\BloodKnights\\save. Your gold. Close the game first.
@@ -82082,3 +82222,167 @@ High scores 10
 Game screen: the scores in all ten high score tables
 = Ekran gry: wyniki we wszystkich dziesięciu tabelach rekordów
 
+Matchsticks
+= Zapałki
+
+Gold hearts
+= Złote serca
+
+Bubbles popped
+= Przebite bąbelki
+
+Firecrackers collected
+= Zebrane petardy
+
+Comic {0}
+= Komiks {0}
+
+Movie {0}
+= Film {0}
+
+Photo {0}
+= Zdjęcie {0}
+
+A saved game from the game's save folder. Money, items, and the experience, health and stats of your heroes. Close the game first.
+= Zapis gry z folderu zapisów. Pieniądze, przedmioty oraz doświadczenie, zdrowie i statystyki bohaterów. Najpierw zamknij grę.
+
+Prince
+= Książę
+
+Champion {0}
+= Czempion {0}
+
+Troop {0}
+= Oddział {0}
+
+Horse {0}
+= Koń {0}
+
+Officer {0}
+= Oficer {0}
+
+Game screen: essence to spend and relics. Talents and ammo are shown
+= Ekran gry: esencja do wydania i relikwie. Talenty i amunicja są pokazane
+
+campaign.mlk. The money of every save slot. Close the game first.
+= campaign.mlk. Pieniądze każdego miejsca zapisu. Najpierw zamknij grę.
+
+The files named with 32 letters and digits. Experience and the count of every item, listed by the game's own item numbers. Close the game first.
+= Pliki o nazwach z 32 liter i cyfr. Doświadczenie i liczba każdego przedmiotu, według numerów używanych w grze. Najpierw zamknij grę.
+
+save0.rsf to save9.rsf and the checkpoint files. Health, armor, cash, weapon upgrades and ammo. Weapons are listed by the game's own numbers. Restarting a level goes back to what you had when it began. Close the game first.
+= Od save0.rsf do save9.rsf oraz pliki punktów kontrolnych. Zdrowie, pancerz, gotówka, ulepszenia broni i amunicja. Bronie są wymienione według numerów z gry. Ponowne rozpoczęcie poziomu przywraca to, co było na jego początku. Najpierw zamknij grę.
+
+FMF2_Save.sav in the folder of a save slot. Ammo, the flashlight, and the abilities and perks of the Dark Tome that are unlocked. Close the game first.
+= FMF2_Save.sav w folderze miejsca zapisu. Amunicja, latarka oraz odblokowane zdolności i atuty Dark Tome. Najpierw zamknij grę.
+
+gamedata.save in the folder of a saved game (Doom 3, Resurrection of Evil or The Lost Mission). Armor, ammo and weapons. Close the game first.
+= gamedata.save w folderze zapisanej gry (Doom 3, Resurrection of Evil lub The Lost Mission). Pancerz, amunicja i bronie. Najpierw zamknij grę.
+
+A .sav file of the 1999 game, its Gold Edition or Classic 2000. Health, armor, weapons with their ammo, and the saves you have left in the level. Close the game first.
+= Plik .sav gry z 1999 roku, jej Gold Edition lub Classic 2000. Zdrowie, pancerz, bronie z amunicją oraz zapisy pozostałe na tym poziomie. Najpierw zamknij grę.
+
+Prize tokens
+= Żetony na nagrody
+
+Upgrade schematics
+= Schematy ulepszeń
+
+In reserve
+= W zapasie
+
+Dark Tome tokens
+= Żetony Dark Tome
+
+Weapon tokens
+= Żetony broni
+
+Dark Tome abilities
+= Zdolności Dark Tome
+
+Dark Tome perks
+= Atuty Dark Tome
+
+Field charge
+= Ładunek pola
+
+Predator
+= Predator
+
+Alien
+= Obcy
+
+Smartgun
+= Smartgun
+
+Energy pistol
+= Pistolet energetyczny
+
+Speargun
+= Kusza na włócznie
+
+Shoulder cannon
+= Działko naramienne
+
+Disc
+= Dysk
+
+Medicomp
+= Medicomp
+
+Double-barreled shotgun
+= Dwururka
+
+Chaingun
+= Chaingun
+
+Exotic ammo
+= Egzotyczna amunicja
+
+Game screen: health, armor, weapons with their ammo, and the saves left in the level
+= Ekran gry: zdrowie, pancerz, bronie z amunicją i zapisy pozostałe na poziomie
+
+Game screen: the money of every save slot
+= Ekran gry: pieniądze każdego miejsca zapisu
+
+Game screen: ammo, the flashlight, and the abilities and perks of the Dark Tome
+= Ekran gry: amunicja, latarka oraz zdolności i atuty Dark Tome
+
+Game screen: experience and the count of every item
+= Ekran gry: doświadczenie i liczba każdego przedmiotu
+
+Game screen: health, armor, cash, weapon upgrades and ammo
+= Ekran gry: zdrowie, pancerz, gotówka, ulepszenia broni i amunicja
+
+the game's own save folder
+= folder zapisów gry
+
+files named with 32 letters and digits
+= pliki o nazwach z 32 liter i cyfr
+
+BFG 9000
+= BFG 9000
+
+Savegame1.save to Savegame9.save. The difficulty. Story flags, characters, rooms and objects are in the Tree under the game's own names. Close the game first.
+= Od Savegame1.save do Savegame9.save. Poziom trudności. Flagi fabuły, postacie, pomieszczenia i obiekty są w Drzewie pod nazwami z gry. Najpierw zamknij grę.
+
+Difficulty (0 Hard, 1 Casual)
+= Poziom trudności (0 trudny, 1 łatwy)
+
+Game screen: the difficulty. Every story flag, character, room and object opens by name in the Tree
+= Ekran gry: poziom trudności. Każda flaga fabuły, postać, pomieszczenie i obiekt są w Drzewie pod swoją nazwą
+
+<name>.gk3 from the game folder. The score, who has each item, and the events that have given their points. Close the game first.
+= <name>.gk3 z folderu gry. Wynik, kto ma każdy przedmiot i które wydarzenia dały już swoje punkty. Najpierw zamknij grę.
+
+Who has it
+= Kto to ma
+
+Not found
+= Nie znaleziono
+
+Game screen: score, who has each item, and the events that gave points
+= Ekran gry: wynik, kto ma każdy przedmiot i wydarzenia, które dały punkty
+
+save<NNN>.dsv from the game's own save folder. Items, and the state of the story under the names the game uses. Close the game first.
+= save<NNN>.dsv z folderu zapisów gry. Przedmioty i stan fabuły pod nazwami, których używa gra. Najpierw zamknij grę.

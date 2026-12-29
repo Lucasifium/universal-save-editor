@@ -2,6 +2,53 @@
 
 ## Unreleased
 
+- New game: Amber's Blood: A Carol Reed Mystery (items and the state of the story).
+- New game: Art of Murder: FBI Confidential (items and the state of the story).
+- New game: Black Circle: A Carol Reed Mystery (items and the state of the story).
+- New game: Blue Madonna: A Carol Reed Mystery (items and the state of the story).
+- New game: East Side Story: A Carol Reed Mystery (items and the state of the story).
+- New game: Gabriel Knight 3: Blood of the Sacred, Blood of the Damned (score, who has each item, and the events that gave points).
+- New game: Return to Monkey Island (the difficulty, and every story flag by name).
+- New game: Aliens versus Predator (health, armor, weapons with their ammo, and the saves left in the level).
+- New game: Army of Ruin (the money of every save slot).
+- New game: Doom 3: BFG Edition (armor, ammo and weapons).
+- New game: Forgive Me Father 2 (ammo, the flashlight, and the abilities and perks of the Dark Tome).
+- New game: Mega Man X DiVE Offline (experience and the count of every item).
+- New game: Mouse: P.I. For Hire (health, armor, cash, weapon upgrades and ammo).
+- Duke Nukem 3D: saves of version 1.3 open, those of Life's a Beach and Duke It Out in D.C. included.
+- Redneck Rampage: Rides Again saves open.
+- New game: Age of Empires and The Rise of Rome (food, wood, stone and gold of every player).
+- New game: Age of Mythology and The Titans (food, wood, gold and favor of every player).
+- New game: Papa's restaurant games (tips, tickets, rank and day in the exported save file).
+- New game: Jacksmith (money, score, rank and day in the exported save file).
+- New game: Moon Sweepers (dollars).
+- New game: The Sword of Hope II for the Game Boy (gold, items, and each character's HP, MP and stats).
+- New game: Great Greed for the Game Boy (gold, HP and MP).
+- New game: Lagrange Point for the NES (each character's HP and BP).
+- New game: Donkey Konga 3 for the GameCube (coins).
+- New game: Donkey Konga 2 for the GameCube (coins).
+- New game: Terminator 3: The Redemption for the GameCube (terabytes).
+- New game: Breath of Fire II for the SNES (money, and each character's experience, HP, AP and stats).
+- New game: Lufia & The Fortress of Doom for the SNES (gold and items).
+- Need for Speed: Underground 2 (career money), Sonic Adventure DX and Worms 3D saves from the GameCube now open too.
+- New game: Fire Emblem: The Binding Blade for the Game Boy Advance (money, every unit's level and stats, weapon ranks, equipment and the convoy).
+- New game: Megami Tensei Gaiden: Last Bible II for the Game Boy (money, and each party member's level, HP and MP).
+- New game: Megami Tensei Gaiden: Last Bible for the Game Boy (money, and each party member's level, HP and MP).
+- New game: Final Fantasy Legend III for the Game Boy (GP, and each character's level, HP, MP and stats).
+- New game: Final Fantasy Legend II for the Game Boy (GP, and each character's HP and stats).
+- New game: The Final Fantasy Legend for the Game Boy (GP, and each character's HP and stats).
+- New game: EarthBound Beginnings for the NES (money, the bank, and each character's level, experience, HP, PP and stats).
+- New game: Dragon Quest IV for the NES (gold, and each character's level, experience, HP and MP).
+- New game: Sid Meier's Pirates! for the Amiga (gold).
+- New game: Sid Meier's Civilization for the Amiga (gold, government, advances, and the size, food, shields and buildings of your cities).
+- New game: Might and Magic III: Isles of Terra for the Amiga (gold, gems, food, and each character's level, experience, points and attributes).
+- New game: Secret of the Silver Blades for the Amiga (experience, Hit Points, abilities and money).
+- New game: Pools of Darkness for the Amiga (experience, Hit Points, abilities and money).
+- New game: Pool of Radiance for the Amiga (experience, Hit Points, abilities and money).
+- New game: Gateway to the Savage Frontier and Treasures of the Savage Frontier for the Amiga (experience, Hit Points, abilities and money).
+- New game: The Dark Queen of Krynn for the Amiga (experience, Hit Points, abilities, gems and jewelry).
+- New game: Curse of the Azure Bonds for the Amiga (experience, Hit Points, abilities and money).
+- New game: Champions of Krynn for the Amiga (experience, Hit Points, abilities and money).
 - New game: Sega Superstars Tennis (PlayStation 2) (the scores in all ten high score tables).
 - New game: WWF WrestleMania 2000 (N64, emulator saves) (every wrestler's name and ring name, for each of the four outfits).
 - New game: WCW/nWo Revenge (N64, emulator saves) (every wrestler's name and ring name, for each of the four outfits).
@@ -16,7 +63,7 @@
 - New game: The Surge 2 (tech scrap).
 - New game: Onimusha 2: Samurai's Destiny (2025) (money, souls, items, ammunition and gifts in every slot).
 - New game: Plants vs. Zombies: Replanted (money, the Adventure level, game modes and Crazy Dave's shop).
-- New game: The Darkness II (essence).
+- New game: The Darkness II (essence and relics).
 - New game: Blood Knights (gold).
 - New game: Dark Souls II, the original release (DARKSII0000.sl2) (the same screen as Scholar of the First Sin).
 - New game: Super Mario Galaxy 2 (Switch) (for each slot the lives, Star Bits, coins, deaths, the Hungry Lumas, the Power Star gates, and every Power Star and Comet Medal by world).

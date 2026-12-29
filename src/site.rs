@@ -85,6 +85,7 @@ fn search_name(name: &str) -> String {
         "Tales of Symphonia" | "Beyond Good & Evil" | "The SpongeBob SquarePants Movie" | "LEGO Star Wars: The Video Game" | "LEGO Star Wars II: The Original Trilogy" if name.contains("GameCube") => format!("{n} GameCube"),
         "Grand Theft Auto 2" | "Star Wars Episode I: Racer" | "Tokyo Xtreme Racer" | "Tomb Raider Chronicles" | "Tony Hawk's Pro Skater 2" if name.contains("Dreamcast") => format!("{n} Dreamcast"),
         "Sushi Striker: The Way of Sushido" | "Super Mario Galaxy" | "Super Mario Galaxy 2" if name.contains("Switch") => format!("{n} Switch"),
+        "Sid Meier's Pirates!" if name.contains("Amiga") => format!("{n} Amiga"),
         "LEGO Star Wars: The Video Game" if name.contains("PlayStation") => format!("{n} PlayStation"),
         "Omikron: The Nomad Soul" if name.contains("Dreamcast") => format!("{n} Dreamcast"),
         "One Piece: Pirate Warriors 4" if name.contains("Switch") => format!("{n} Switch"),

@@ -63,6 +63,12 @@ fn word(d: &[u8]) -> &[u8] {
 
 impl<'a> File<'a> {
     pub(super) fn new(d: &'a [u8]) -> Option<Self> {
+        Self::read(d, false)
+    }
+
+    /// `spare`: the file is as long as the console's buffer, which may still hold the end of an
+    /// older and longer save.
+    pub(super) fn read(d: &'a [u8], spare: bool) -> Option<Self> {
         if !d.starts_with(b"MOIK") {
             return None;
         }
@@ -84,10 +90,14 @@ impl<'a> File<'a> {
         let mut starts: Vec<usize> = memchr::memmem::find_iter(&d[first..], MARK).map(|at| first + at).collect();
         // Every mark is the start of an object, so none of them stands inside another one.
         let told: usize = types.iter().map(|t| t.1).try_fold(0usize, |a, n| a.checked_add(n))?;
+        let end = if spare { starts.get(all).copied() } else { None }.unwrap_or(d.len());
+        if spare {
+            starts.truncate(all);
+        }
         if starts.first() != Some(&first) || starts.len() != all || told != all {
             return None;
         }
-        starts.push(d.len());
+        starts.push(end);
         Some(Self { d, texts, types, objects: starts.windows(2).map(|w| w[0] + BODY..w[1]).collect() })
     }
 

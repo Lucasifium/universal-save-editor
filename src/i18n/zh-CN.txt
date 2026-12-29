@@ -47376,8 +47376,8 @@ Saves from patch 2.0 and older keep the level, street cred and attributes in a w
 Game screen: money and driver name of a career profile file (the PC game); the file's three checksums are made again on save, and the career stage is shown
 = 游戏界面：职业生涯档案文件（PC 版）的金钱和车手名称；文件的三个校验和会在保存时重新计算，并显示生涯阶段
 
-A career profile of the PC game (54,966 bytes, no extension); the file's three checksums are made again on save. The career stage is shown only (0 is the intro, 1 to 5 the career, 6 after it).
-= PC 版的职业生涯档案（54,966 字节，无扩展名）；文件的三个校验和会在保存时重新计算。生涯阶段仅显示（0 为开场，1 到 5 为生涯，6 为生涯结束后）。
+A career profile of the PC game (54,966 bytes, no extension) or a GameCube save (.gci); the file's three checksums are made again on save. The career stage is shown only (0 is the intro, 1 to 5 the career, 6 after it).
+= PC 版的职业生涯档案（54,966 字节，无扩展名）或 GameCube 存档（.gci）；文件的三个校验和会在保存时重新计算。生涯阶段仅显示（0 为开场，1 到 5 为生涯，6 为生涯结束后）。
 
 Driver name
 = 车手名称
@@ -58348,9 +58348,6 @@ A saveg file from the savegame folder. Shields, energy, weapons and ammo. Close 
 = savegame 文件夹中的 saveg 文件。护盾、能量、武器和弹药。请先关闭游戏。
 
 # Duke Nukem 3D
-
-A GAME file of the Atomic Edition. Health, armor, ammo, weapons and items. Close the game first.
-= Atomic Edition 的 GAME 文件。生命值、护甲、弹药、武器和物品。请先关闭游戏。
 
 # Redneck Rampage
 
@@ -80949,6 +80946,140 @@ systemData (title id 01007AD00013E000)
 wiiking2.sav (title id 01002DA013484000)
 = wiiking2.sav（title id 01002DA013484000）
 
+Game screen: food, wood, stone and gold of every player, in Age of Empires and The Rise of Rome
+= 游戏界面：Age of Empires 和 The Rise of Rome 中每个玩家的食物、木材、石头和黄金
+
+<save name>.gam, .gmx from <install folder>\savegame. Food, wood, stone and gold of every player, in Age of Empires and The Rise of Rome. Close the game first.
+= <游戏安装文件夹>\savegame 中的 <save name>.gam, .gmx。Age of Empires 和 The Rise of Rome 中每个玩家的食物、木材、石头和黄金。请先关闭游戏。
+
+Game screen: food, wood, gold and favor of every player, in Age of Mythology and The Titans
+= 游戏界面：Age of Mythology 和 The Titans 中每个玩家的食物、木材、黄金和恩宠
+
+<save name>.sav, .svx from <install folder>\savegame. Food, wood, gold and favor of every player, in Age of Mythology and The Titans. Favor stops at the player's own limit. Close the game first.
+= <游戏安装文件夹>\savegame 中的 <save name>.sav, .svx。Age of Mythology 和 The Titans 中每个玩家的食物、木材、黄金和恩宠。恩宠最多到该玩家自己的上限。请先关闭游戏。
+
+Tips
+= 小费
+
+Game screen: tips, tickets, points, rank and day
+= 游戏界面：小费、门票、点数、等级和天数
+
+<name>_rank<N>.papa, the save file the game exports. Tips, tickets, rank and day in Papa's Bakeria, Cupcakeria, Donuteria, Hot Doggeria, Pancakeria, Taco Mia! and Wingeria.
+= <name>_rank<N>.papa，游戏导出的存档文件。Papa's Bakeria、Cupcakeria、Donuteria、Hot Doggeria、Pancakeria、Taco Mia! 和 Wingeria 的小费、门票、等级和天数。
+
+Game screen: money, score, rank and day
+= 游戏界面：金钱、得分、等级和天数
+
+Jacksmith Save Data <N>.papa, the save file the game exports. Money, score, rank and day.
+= Jacksmith Save Data <N>.papa，游戏导出的存档文件。金钱、得分、等级和天数。
+
+Game screen: the dollars of each slot
+= 游戏界面：每个存档位的美元
+
+slot-<N>\slot.json from %USERPROFILE%\AppData\LocalLow\DragDropGames\MoonSweepers\MoonSessions. The slot's dollars. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\DragDropGames\MoonSweepers\MoonSessions 中的 slot-<N>\slot.json。该存档位的美元。请先关闭游戏。
+A Game Boy save from an emulator or a cartridge. You can change the money and each character's HP and stats.
+= Game Boy 存档，来自模拟器或卡带。可以修改：金钱，以及每位角色的 HP 和属性。
+
+A Game Boy save from an emulator or a cartridge. You can change the money and each character's level, HP and MP.
+= Game Boy 存档，来自模拟器或卡带。可以修改：金钱，以及每位角色的等级、HP 和 MP。
+
+An NES save from an emulator or a cartridge. You can change the money and each character's level, experience and HP.
+= NES 存档，来自模拟器或卡带。可以修改：金钱，以及每位角色的等级、经验值和 HP。
+
+A saved game (.pir) from the game's save disk. You can change the gold.
+= 游戏存档盘中的存档（.pir）。可以修改金币。
+
+A saved game (CIVIL0.SVE) from the game's save disk. You can change your gold, government and advances, your rivals' gold, and the size, food, shields and buildings of your cities.
+= 游戏存档盘中的存档（CIVIL0.SVE）。可以修改你的金币、政体和科技、对手的金币，以及你的城市的规模、食物、盾牌和建筑。
+
+A saved game (save01.mm3) from the game's save disk. You can change the party's gold, gems and food, and each character's level, experience, points and attributes.
+= 游戏存档盘中的存档（save01.mm3）。可以修改队伍的金币、宝石和食物，以及每位角色的等级、经验值、点数和属性。
+
+One character to a file. Copy it off the game's save disk or drawer, and put it back afterwards. You can change the experience, Hit Points, abilities and money.
+= 每个文件一位角色。从游戏的存档盘或文件夹中复制出来，修改后再放回去。可以修改经验值、生命值、能力值和金钱。
+
+The game's save disk or drawer: an Amiga emulator keeps a save disk as an .adf image, and a game installed on a hard disk keeps its saves in its own drawer
+= 游戏的存档盘或文件夹：Amiga 模拟器把存档盘保存为 .adf 映像，安装在硬盘上的游戏把存档放在自己的文件夹里
+
+Game screen: experience, Hit Points, abilities and money of a character
+= 游戏页面：一位角色的经验值、生命值、能力值和金钱
+
+Game screen: GP, and each character's HP and stats
+= 游戏页面：GP，以及每位角色的 HP 和属性
+
+Game screen: GP, and each character's level, HP, MP and stats
+= 游戏页面：GP，以及每位角色的等级、HP、MP 和属性
+
+Game screen: gold, and each character's level, experience, HP and MP
+= 游戏页面：金币，以及每位角色的等级、经验值、HP 和 MP
+
+Game screen: gold, gems and food, and each character's level, experience, points and attributes
+= 游戏页面：金币、宝石和食物，以及每位角色的等级、经验值、点数和属性
+
+Game screen: gold, government, advances, the rivals' gold, and the size, food, shields and buildings of your cities
+= 游戏页面：金币、政体、科技、对手的金币，以及你的城市的规模、食物、盾牌和建筑
+
+Game screen: money, and each party member's level, HP and MP
+= 游戏页面：金钱，以及每位队员的等级、HP 和 MP
+
+Game screen: money, the bank, and each character's level, experience, HP, PP and stats
+= 游戏页面：金钱、银行存款，以及每位角色的等级、经验值、HP、PP 和属性
+
+Abilities now
+= 当前能力值
+
+Advances
+= 科技
+
+Cleric
+= 牧师
+
+Fight
+= 战斗
+
+Government
+= 政体
+
+Magic-User
+= 魔法师
+
+Mfg. Plant
+= 制造厂
+
+Palace
+= 宫殿
+
+Paladin
+= 圣骑士
+
+Research so far
+= 已积累的研究
+
+Strength %
+= 力量 %
+
+A GameCube save (.gci). You can change the terabytes that pay for upgrades. The game keeps them in two counts.
+= GameCube 存档（.gci）。可以修改用来购买升级的 TB 数。游戏用两个计数保存它。
+
+An SNES save from an emulator or a cartridge. You can change the gold and how many of each item you carry.
+= 来自模拟器或卡带的 SNES 存档。可以修改金币和随身携带的每种物品的数量。
+
+An SNES save from an emulator or a cartridge. You can change the money and each character's experience, HP, AP and stats.
+= 来自模拟器或卡带的 SNES 存档。可以修改金钱，以及每个角色的经验、HP、AP 和属性。
+
+Game screen: money, and each character's experience, HP, AP and stats
+= 游戏界面：金钱，以及每个角色的经验、HP、AP 和属性
+
+Game screen: terabytes
+= 游戏界面：TB 数
+
+Terabytes, first count
+= TB 数（第一个计数）
+
+Terabytes, second count
+= TB 数（第二个计数）
+
 Tasks
 = 任务
 
@@ -81261,9 +81392,6 @@ Thrust
 Club
 = 棍棒
 
-Fight
-= 搏斗
-
 Shoot
 = 射击
 
@@ -81278,6 +81406,12 @@ Anti-magic
 
 Anti-fire
 = 抗火
+
+Game screen: each character's HP and BP
+= 游戏画面：每位角色的 HP 和 BP
+
+An NES save from an emulator or a cartridge. You can change each character's HP and BP.
+= NES 存档，来自模拟器或卡带。可以修改：每位角色的 HP 和 BP。
 
 Game screen: gold and every character's level, HP and AP
 = 游戏界面：金币和每个角色的等级、HP和AP
@@ -81398,6 +81532,18 @@ Jewels
 
 Raises every alchemy ingredient to 99, the most the game lets you carry.
 = 将每种炼金材料提升到 99，即游戏允许携带的上限。
+
+Game screen: gold, HP and MP
+= 游戏画面：金币、HP 和 MP
+
+A Game Boy save from an emulator or a cartridge. You can change the gold, HP and MP.
+= Game Boy 存档，来自模拟器或卡带。可以修改：金币、HP 和 MP。
+
+Game screen: gold, items, and each character's HP, MP and stats
+= 游戏画面：金币、物品，以及每位角色的 HP、MP 和属性
+
+A Game Boy save of the Japanese version (Selection II) from an emulator or a cartridge. You can change the gold, the items, and each character's HP, MP and stats.
+= 日版（Selection II）的 Game Boy 存档，来自模拟器或卡带。可以修改：金币、物品，以及每位角色的 HP、MP 和属性。
 
 Save 1: materials
 = 存档 1: 材料
@@ -81638,9 +81784,6 @@ Outing Tickets
 
 Miis
 = Mii
-
-Cleric
-= 僧侣
 
 Pop Star
 = 偶像
@@ -81975,9 +82118,6 @@ Talents bought
 Darkness guns
 = 黑暗之枪
 
-Game screen: essence to spend. Talents and ammo are shown
-= 游戏界面：可用精华。天赋和弹药仅供查看
-
 # src/fmt/pc/blood_knights.rs
 
 autosave0.sav and its neighbours from Documents\\BloodKnights\\save. Your gold. Close the game first.
@@ -82078,3 +82218,167 @@ High scores 10
 Game screen: the scores in all ten high score tables
 = 游戏界面：全部十个最高分榜的分数
 
+Matchsticks
+= 火柴
+
+Gold hearts
+= 金心
+
+Bubbles popped
+= 戳破的泡泡
+
+Firecrackers collected
+= 收集的爆竹
+
+Comic {0}
+= 漫画 {0}
+
+Movie {0}
+= 影片 {0}
+
+Photo {0}
+= 照片 {0}
+
+A saved game from the game's save folder. Money, items, and the experience, health and stats of your heroes. Close the game first.
+= 来自游戏存档文件夹的存档。金钱、物品，以及英雄的经验、生命值和属性。请先关闭游戏。
+
+Prince
+= 王子
+
+Champion {0}
+= 勇士 {0}
+
+Troop {0}
+= 部队 {0}
+
+Horse {0}
+= 马 {0}
+
+Officer {0}
+= 武将 {0}
+
+Game screen: essence to spend and relics. Talents and ammo are shown
+= 游戏界面：可用精华和遗物。天赋和弹药仅供查看
+
+campaign.mlk. The money of every save slot. Close the game first.
+= campaign.mlk。每个存档位的金钱。请先关闭游戏。
+
+The files named with 32 letters and digits. Experience and the count of every item, listed by the game's own item numbers. Close the game first.
+= 文件名由 32 个字母和数字组成的文件。经验值，以及按游戏自身编号列出的每种物品的数量。请先关闭游戏。
+
+save0.rsf to save9.rsf and the checkpoint files. Health, armor, cash, weapon upgrades and ammo. Weapons are listed by the game's own numbers. Restarting a level goes back to what you had when it began. Close the game first.
+= save0.rsf 至 save9.rsf 以及检查点文件。生命值、护甲、现金、武器升级和弹药。武器按游戏自身的编号列出。重新开始关卡会恢复到关卡开始时的状态。请先关闭游戏。
+
+FMF2_Save.sav in the folder of a save slot. Ammo, the flashlight, and the abilities and perks of the Dark Tome that are unlocked. Close the game first.
+= 存档位文件夹中的 FMF2_Save.sav。弹药、手电筒，以及 Dark Tome 中已解锁的能力和特长。请先关闭游戏。
+
+gamedata.save in the folder of a saved game (Doom 3, Resurrection of Evil or The Lost Mission). Armor, ammo and weapons. Close the game first.
+= 存档文件夹中的 gamedata.save（Doom 3、Resurrection of Evil 或 The Lost Mission）。护甲、弹药和武器。请先关闭游戏。
+
+A .sav file of the 1999 game, its Gold Edition or Classic 2000. Health, armor, weapons with their ammo, and the saves you have left in the level. Close the game first.
+= 1999 年原版、Gold Edition 或 Classic 2000 的 .sav 文件。生命值、护甲、武器及其弹药，以及本关剩余的存档次数。请先关闭游戏。
+
+Prize tokens
+= 奖品代币
+
+Upgrade schematics
+= 升级图纸
+
+In reserve
+= 备用
+
+Dark Tome tokens
+= Dark Tome 代币
+
+Weapon tokens
+= 武器代币
+
+Dark Tome abilities
+= Dark Tome 能力
+
+Dark Tome perks
+= Dark Tome 特长
+
+Field charge
+= 力场电量
+
+Predator
+= 铁血战士
+
+Alien
+= 异形
+
+Smartgun
+= 智能机枪
+
+Energy pistol
+= 能量手枪
+
+Speargun
+= 鱼叉枪
+
+Shoulder cannon
+= 肩炮
+
+Disc
+= 飞盘
+
+Medicomp
+= 医疗包 Medicomp
+
+Double-barreled shotgun
+= 双管霰弹枪
+
+Chaingun
+= 链式机枪
+
+Exotic ammo
+= 异种弹药
+
+Game screen: health, armor, weapons with their ammo, and the saves left in the level
+= 游戏界面：生命值、护甲、武器及其弹药，以及本关剩余的存档次数
+
+Game screen: the money of every save slot
+= 游戏界面：每个存档位的金钱
+
+Game screen: ammo, the flashlight, and the abilities and perks of the Dark Tome
+= 游戏界面：弹药、手电筒，以及 Dark Tome 的能力和特长
+
+Game screen: experience and the count of every item
+= 游戏界面：经验值和每种物品的数量
+
+Game screen: health, armor, cash, weapon upgrades and ammo
+= 游戏界面：生命值、护甲、现金、武器升级和弹药
+
+the game's own save folder
+= 游戏自身的存档文件夹
+
+files named with 32 letters and digits
+= 文件名由 32 个字母和数字组成的文件
+
+BFG 9000
+= BFG 9000
+
+Savegame1.save to Savegame9.save. The difficulty. Story flags, characters, rooms and objects are in the Tree under the game's own names. Close the game first.
+= Savegame1.save 至 Savegame9.save。难度。剧情标记、角色、房间和物体以游戏自身的名称列在树中。请先关闭游戏。
+
+Difficulty (0 Hard, 1 Casual)
+= 难度（0 困难，1 休闲）
+
+Game screen: the difficulty. Every story flag, character, room and object opens by name in the Tree
+= 游戏界面：难度。所有剧情标记、角色、房间和物体都按名称显示在树中
+
+<name>.gk3 from the game folder. The score, who has each item, and the events that have given their points. Close the game first.
+= 游戏文件夹中的 <name>.gk3。分数、每件物品在谁手里，以及已经给过分的事件。请先关闭游戏。
+
+Who has it
+= 持有者
+
+Not found
+= 未找到
+
+Game screen: score, who has each item, and the events that gave points
+= 游戏界面：分数、每件物品在谁手里、给过分的事件
+
+save<NNN>.dsv from the game's own save folder. Items, and the state of the story under the names the game uses. Close the game first.
+= 游戏存档文件夹中的 save<NNN>.dsv。物品，以及以游戏内部名称列出的剧情状态。请先关闭游戏。

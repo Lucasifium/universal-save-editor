@@ -1,0 +1,16 @@
+name = "Amber's Blood: A Carol Reed Mystery"
+tab = "Inventory"
+accent = [190, 130, 50]
+kind = "Wintermute Engine save"
+markers = ["/Story/hs_bigge_tile/Value"]
+subtitle = "save<NNN>.dsv from the game's own save folder. Items, and the state of the story under the names the game uses. Close the game first."
+
+[[tables]]
+title = "Items"
+path = "/Inventory"
+cols = [["Where it is", "/Where"]]
+
+[[tables]]
+title = "Story"
+path = "/Story"
+cols = [["Value", "/Value"]]
