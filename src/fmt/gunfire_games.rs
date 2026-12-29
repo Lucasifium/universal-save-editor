@@ -1,6 +1,6 @@
 //! Saves of Gunfire Games' Unreal games: Darksiders III (`save_N.sav`) and Remnant: From the Ashes
-//! (`profile.sav`), and Alone in the Dark (2024, `save_N.sav`). A file is one archive behind a CRC-32 of everything after it: a list of objects,
-//! then the table with their names and classes, then the table with every property name, which
+//! (`profile.sav`), and Alone in the Dark (2024, `save_N.sav`). A file is one archive behind a
+//! CRC-32 of everything after it: a list of objects, then the table with their names and classes, then the table with every property name, which
 //! properties point into with two bytes. The player's own part is a smaller archive inside a
 //! property of the outer one. Every value here keeps its size, so nothing moves.
 
@@ -10,6 +10,8 @@ use super::uprops::{spaced, text, u32_at};
 use crate::tree::{unique_key, TreeDoc};
 use serde_json::{Map, Value};
 use std::rc::Rc;
+
+pub mod remnant2;
 
 pub const DARKSIDERS: &str = "Darksiders III save";
 pub const REMNANT: &str = "Remnant: From the Ashes save";
@@ -45,18 +47,22 @@ struct Archive<'a> {
 }
 
 /// An offset of eight bytes, counted from `base`.
-fn offset(d: &[u8], at: usize, base: usize) -> Option<usize> {
+fn offset(d: &[u8], at: usize, base: isize) -> Option<usize> {
     (u32_at(d, at + 4)? == 0).then_some(())?;
-    u32_at(d, at)?.checked_add(base).filter(|&o| o < d.len())
+    u32_at(d, at)?.checked_add_signed(base).filter(|&o| o < d.len())
 }
+
+/// The parts that hold a list of named numbers and not properties.
+const VARIABLES: [&str; 6] = ["GlobalVariables", "Variables", "Variable", "PersistenceKeys", "PersistanceKeys1", "PersistenceKeys1"];
 
 fn get<'a, 'b>(list: &'b [Prop<'a>], name: &str, ty: &str) -> Option<&'b Prop<'a>> {
     list.iter().find(|p| p.name == name && p.ty == ty)
 }
 
 impl<'a> Archive<'a> {
-    /// Reads the tables of the archive whose two offsets stand at `at` and are counted from `base`.
-    fn new(d: &'a [u8], at: usize, base: usize) -> Option<Self> {
+    /// Reads the tables of the archive whose two offsets stand at `at` and are counted from
+    /// `base`. `first` is the class of the first object, for files that keep it at their start.
+    fn new(d: &'a [u8], at: usize, base: isize, first: Option<&str>) -> Option<Self> {
         let mut names = vec![];
         let mut p = offset(d, at, base)?;
         let n = u32_at(d, p)?;
@@ -71,8 +77,13 @@ impl<'a> Archive<'a> {
         let n = u32_at(d, p)?;
         p += 4;
         let mut classes = vec![];
-        for _ in 0..n {
+        for i in 0..n {
             let loaded = *d.get(p)?;
+            if let Some(class) = first.filter(|_| i == 0 && loaded != 0) {
+                classes.push(class.into());
+                p += 1;
+                continue;
+            }
             let (path, mut next) = text(d, p + 1)?;
             let mut path: Rc<str> = path.into();
             if loaded == 0 {
@@ -151,7 +162,8 @@ impl<'a> Archive<'a> {
                     let (name, next) = text(d, at)?;
                     let size = u32_at(d, next)?;
                     // The list ends the component, but for four empty bytes.
-                    parts.push((name, if size == 0 { vec![] } else { self.props(next + 4)?.0 }));
+                    let list = if size == 0 || VARIABLES.contains(&name.as_str()) { vec![] } else { self.props(next + 4)?.0 };
+                    parts.push((name, list));
                     at = (next + 4).checked_add(size)?;
                 }
             }
@@ -205,15 +217,20 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 
 /// The archive a file is, with its objects read by `then`.
 fn whole<T>(d: &[u8], at: usize, then: impl FnOnce(&Archive, &[Object]) -> Option<T>) -> Option<T> {
-    let a = Archive::new(d, at, 0)?;
+    let a = Archive::new(d, at, 0, None)?;
     let objects = a.objects(at + 20, offset(d, at + 12, 0)?)?;
     then(&a, &objects)
 }
 
 /// The archive inside a property, which starts at `base` with its version.
 fn nested<T>(d: &[u8], base: usize, then: impl FnOnce(&Archive, &[Object]) -> Option<T>) -> Option<T> {
-    let a = Archive::new(d, base + 4, base)?;
-    let objects = a.objects(base + 24, offset(d, base + 16, base)?)?;
+    nested_at(d, base, 4, then)
+}
+
+/// Like `nested`, for an archive whose offsets start `head` bytes in.
+fn nested_at<T>(d: &[u8], base: usize, head: usize, then: impl FnOnce(&Archive, &[Object]) -> Option<T>) -> Option<T> {
+    let a = Archive::new(d, base + head, base as isize, None)?;
+    let objects = a.objects(base + head + 20, offset(d, base + head + 12, base as isize)?)?;
     then(&a, &objects)
 }
 
@@ -411,7 +428,8 @@ fn traits(a: &Archive, me: &Object) -> Option<Vec<(String, usize, i64)>> {
 fn remnant(d: &[u8], at: usize) -> Option<TreeDoc> {
     let mut b = Builder::new(d);
     whole(d, at, |outer, objects| {
-        let fragments = outer.rows(get(&objects.first()?.props, "AccountCurrencies", "ArrayProperty")?).unwrap_or_default();
+        // A profile that has not earned any yet has no list of them.
+        let fragments = get(&objects.first()?.props, "AccountCurrencies", "ArrayProperty").and_then(|p| outer.rows(p)).unwrap_or_default();
         let fragments = fragments.iter().find(|r| outer.class(r, "CurrencyType").is_some_and(|(_, c)| short(c) == "Resource_Special_GlowingFragment")).and_then(|r| outer.int(r, "Quantity"));
         let all = characters(objects);
         let mut used = Map::new();
@@ -498,21 +516,21 @@ mod tests {
 
     /// Builds an archive the way the game does: values, then objects, then names.
     #[derive(Default)]
-    struct Made {
+    pub(super) struct Made {
         names: Vec<String>,
         data: Vec<u8>,
     }
 
-    fn le(n: usize) -> [u8; 4] {
+    pub(super) fn le(n: usize) -> [u8; 4] {
         (n as u32).to_le_bytes()
     }
 
-    fn s(t: &str) -> Vec<u8> {
+    pub(super) fn s(t: &str) -> Vec<u8> {
         [&le(t.len() + 1)[..], t.as_bytes(), &[0]].concat()
     }
 
     impl Made {
-        fn name(&mut self, t: &str) -> [u8; 2] {
+        pub(super) fn name(&mut self, t: &str) -> [u8; 2] {
             let i = self.names.iter().position(|n| n == t).unwrap_or_else(|| {
                 self.names.push(t.into());
                 self.names.len() - 1
@@ -520,7 +538,7 @@ mod tests {
             (i as u16).to_le_bytes()
         }
 
-        fn prop(&mut self, name: &str, ty: &str, of: &str, value: &[u8]) -> Vec<u8> {
+        pub(super) fn prop(&mut self, name: &str, ty: &str, of: &str, value: &[u8]) -> Vec<u8> {
             let mut out = [self.name(name), self.name(ty)].concat();
             out.extend([le(value.len()), le(0)].concat());
             if !of.is_empty() {
@@ -534,11 +552,11 @@ mod tests {
             out
         }
 
-        fn int(&mut self, name: &str, n: usize) -> Vec<u8> {
+        pub(super) fn int(&mut self, name: &str, n: usize) -> Vec<u8> {
             self.prop(name, "IntProperty", "", &le(n))
         }
 
-        fn object(&mut self, name: &str, id: usize) -> Vec<u8> {
+        pub(super) fn object(&mut self, name: &str, id: usize) -> Vec<u8> {
             self.prop(name, "ObjectProperty", "", &le(id))
         }
 
@@ -546,7 +564,7 @@ mod tests {
             [props.concat(), self.name("None").to_vec()].concat()
         }
 
-        fn rows(&mut self, name: &str, rows: Vec<Vec<Vec<u8>>>) -> Vec<u8> {
+        pub(super) fn rows(&mut self, name: &str, rows: Vec<Vec<Vec<u8>>>) -> Vec<u8> {
             let mut out = le(rows.len()).to_vec();
             out.extend([self.name(name), self.name("StructProperty")].concat());
             out.extend([0; 8]);
@@ -558,7 +576,7 @@ mod tests {
             self.prop(name, "ArrayProperty", "StructProperty", &out)
         }
 
-        fn add(&mut self, id: usize, props: Vec<Vec<u8>>, parts: Vec<(&str, Vec<Vec<u8>>)>) {
+        pub(super) fn add(&mut self, id: usize, props: Vec<Vec<u8>>, parts: Vec<(&str, Vec<Vec<u8>>)>) {
             let list = [self.list(props), vec![0; 4]].concat();
             self.data.extend([&le(id)[..], &le(list.len()), &list, &[u8::from(!parts.is_empty())]].concat());
             if !parts.is_empty() {
@@ -570,9 +588,10 @@ mod tests {
             }
         }
 
-        /// The archive behind `head` bytes that its offsets count as well.
-        fn close(self, head: usize, classes: &[&str]) -> Vec<u8> {
-            let objects: Vec<u8> = classes.iter().flat_map(|c| [vec![1], s(c)].concat()).collect();
+        /// The archive behind `head` bytes that its offsets count as well. A class with no name is
+        /// one the file keeps elsewhere.
+        pub(super) fn close(self, head: usize, classes: &[&str]) -> Vec<u8> {
+            let objects: Vec<u8> = classes.iter().flat_map(|c| if c.is_empty() { vec![1] } else { [vec![1], s(c)].concat() }).collect();
             let at = head + 20 + self.data.len();
             let names: Vec<u8> = self.names.iter().flat_map(|n| s(n)).collect();
             let places = [le(at + 4 + objects.len()), le(0), le(1), le(at), le(0)].concat();
@@ -698,6 +717,16 @@ mod tests {
         let again = parse(&doc.to_bytes().unwrap()).unwrap();
         assert_eq!(again.view.pointer("/Characters/1 Ex Cultist/Trait rank").unwrap(), 3);
         assert_eq!(again.view.pointer("/Characters/2 Ex Cultist/Trait rank").unwrap(), 14);
+    }
+
+    #[test]
+    fn a_new_remnant_profile_has_no_currency_list() {
+        let mut m = Made::default();
+        m.add(0, vec![], vec![]);
+        let props = person(&mut m, [1, 2]);
+        m.add(1, vec![props], vec![]);
+        let d = file(REMNANT_CLASS, m, &["Profile", "One"]);
+        assert_eq!(parse(&d).unwrap().view.pointer("/Traits/Bark Skin"), Some(&2.into()));
     }
 
     #[test]

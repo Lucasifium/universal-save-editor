@@ -2,6 +2,29 @@
 
 ## Unreleased
 
+- New game: Antioma (health and coins).
+- New game: Bus World (driver level and experience).
+- New game: Cralon (gold, health, courage, level and experience).
+- New game: Daemon X Machina: Titanic Scion (money, element release points, mercenary rank points and the counts of materials, attachments, healing, camp and trap items).
+- New game: Davyria: Heroes of Eternity (Ungraved) (your gold).
+- New game: Door Kickers 2 (the experience and missions won of every trooper).
+- New game: Killing Time: Resurrected (health and the ammunition of each type).
+- New game: Nickelodeon Kart Racers 3: Slime Speedway (currency earned and spent, and slime tokens).
+- New game: Paper Sorcerer (money and the level and class level of each active character).
+- New game: Rudolph The Red Nosed Reindeer (your money).
+- New game: Skyhill (health, food, level, experience, skill points and the three stats).
+- New game: Super Meat Boy 3D (each level's light and dark completion, bandage and deaths).
+- New game: The Adventures of Sir Kicksalot (every skill's rank).
+- New game: Tormented Souls (item counts, loaded ammo, saves made and enemies killed).
+- New game: Unbox the Room (levels completed, last level and plush toys).
+- New game: Yarn Guardians (cookies, fish and the health of the cats).
+- Borderlands 3 and Tiny Tina's Wonderlands: PlayStation 4 saves open and edit.
+- Bug Fables: Switch and Xbox saves open and edit.
+- Dragon Age: Inquisition: PlayStation 4 saves open and edit.
+- Dragon Ball Xenoverse 2: decrypted PlayStation 4 saves open and edit.
+- Red Dead Redemption 2: PlayStation 4 saves open and edit.
+- Resident Evil 0 and Resident Evil HD Remaster: Switch saves open and edit.
+- Resident Evil 5 and 6: PlayStation 4 saves open and edit.
 - Grand Theft Auto V: story saves made after the August 2024 update, and those of the Enhanced version, open.
 - The Witcher 3: saves of a new character, with no skill point spent yet, open.
 - Kingdom Come: Deliverance II: saves from recent patches show Henry's money and items.
@@ -13,19 +36,62 @@
 - Pillars of Eternity II: Deadfire: saves from early patches open.
 - FTL: Faster Than Light: runs saved by the older format open.
 - Borderlands Game of the Year Enhanced: saves open, from PC and PlayStation 4. Borderlands 2: saves from PlayStation Vita open.
+- Abiotic Factor: a new screen for money, hunger, thirst and the other needs, health, the experience of each skill and item stacks.
+- House Flipper 2: a new screen for money and statistics.
+- It Takes Two: a new screen for the best scores and wins of the minigames.
+- Warhammer Survivors: a new screen for coins, total and lifetime coins.
+- Castlevania: Belmont's Curse: a new screen for level, experience, health and mana fragments and the attack and defence upgrades.
+- Shadow Fight 2: a new screen for coins, gems, level, experience and forge materials.
+- Crab Champions: a new screen for keys, account level and the attempts, wins and streaks of each difficulty.
+- Chrono Ark: a new screen for time money and the gold kept between runs.
+- HASTE: Broken Worlds: a new screen for lives, health, energy and resource of the run in progress.
+- Naruto to Boruto: Shinobi Striker: a new screen for the scrolls of each grade and your rank points.
+- ENDER MAGNOLIA: Bloom in the Mist: a new screen for level, money, rare currency and upgrade points.
+- Ace Combat 8: Wings of Theve: a new screen for MRP, score and aircraft set slots.
+- StarRupture: a new screen for data points and the level and reputation of each corporation.
+- ReStory: Chill Electronics Repairs: a new screen for the money in your wallet.
+- A Dance of Fire and Ice: a new screen for your tries on the first worlds.
+- Rhythm Doctor: a new screen for the rank of each level.
+- CloverPit: a new screen for clover tickets, spins, interest rate and run counts.
+- Kingdom Rush 6: Genesis TD: a new screen for gems, difficulty, items, the stars on each level and each hero's experience.
+- Risk of Rain Returns: a new screen for totals and records across your runs.
 - New game: Revenge of the Savage Planet (stash, bag and cash). Its saves opened on the screen of Journey to the Savage Planet before.
+- New game: Metal Gear Solid V: Ground Zeroes (best scores and times of the missions).
+- Remnant 2 has its own screens: traits, materials, consumables and gear levels of every character, and what your campaign and adventure rolled.
+- Jurassic World Evolution 2: the money of every park and the genomes can be edited.
+- Like a Dragon: Infinite Wealth and Pirate Yakuza in Hawaii have their own screen: money, party levels and bonds, Sujimon, the ship and the minigame records.
+- Ready or Not: a screen for the officers of commander mode.
+- Barotrauma: a screen for the players of a multiplayer campaign and what they carry.
+- Don't Starve Together: the world file opens with its season and every chest.
+- Medieval Dynasty (co-op versions): season, year and technology points.
 - Saves of some games opened on another game's screen: Middle-earth: Shadow of Mordor on Sekiro's, Dragon Ball Z: Budokai Tenkaichi 3 on Budokai Tenkaichi 2's, Call of Duty: Black Ops Cold War on FTL's, and long lists in JSON files on Touhou Luna Nights'. They no longer do.
 - DOOM: saves of versions 1.1 and 1.2 open with their screen.
 - Mount & Blade: With Fire & Sword: saves with companions in the party open.
 - Pokémon Diamond, Pearl, Platinum, HeartGold and SoulSilver: a save file that was written only once opens.
 - Hyperdimension Neptunia Re;Birth2: credits go up to 99,999,999.
+- Abiotic Factor: saves open again, including ones whose world data carries its own version and size.
+- Aliens: Fireteam Elite: saves from the latest version open.
+- Dark Souls: Prepare to Die Edition: more saves open, including maxed characters and names with a trailing tab.
+- Final Fantasy IX: saves made with the Memoria mod open, with gil, items and each character's stats.
+- Kena: Bridge of Spirits: saves from the first release open.
+- Mad Max: saves from the first release open.
+- Max Payne: saves from the secret finale open.
+- Ori and the Blind Forest: saves from the first release open.
+- Quarantine Zone: The Last Check: saves from the Miami map open.
+- Remnant: From the Ashes: the profile of a new character opens.
+- Terminator: Resistance: saves from the Annihilation Line expansion open.
+- The Alters: saves from the newer game version open.
+- The Witcher 2: saves without the outer container open.
+- Tomb Raider (2013): saves from the Mac version open.
+- Torchlight: saves with named town portals or shrines open.
+- Trails in the Sky, SC and the 3rd: saves from the Chinese releases open, as do early SC saves.
+- Xenonauts: Community Edition saves open.
 - Tale of Wuxia: The Pre-Sequel: money, attribute points and the inventory.
 - Xin Jianxia Chuanqi: money and the items you carry.
 - Mages of Mystralia: health, green and purple loot and the health and mana upgrades.
 - Weapon Shop Fantasy: money, storage and the stats of your staff.
 - Battlefleet Gothic: Armada: renown and the admiral's level and experience.
 - Alien Hallway: the money of each profile.
-- Ace Combat 8: Wings of Theve: MRP and total MRP on their own screen.
 - Anomalous Coffee Machine 2: coins, health and drinks.
 - Clive Barker's Hellraiser: Revival: health and max health.
 - Dog Man: Bark in Action: yarn.

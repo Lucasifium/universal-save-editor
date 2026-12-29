@@ -62,7 +62,10 @@ pub fn ff9(ui: &mut Ui, cx: &mut GameCtx) {
             let q = filter_box(ui, "ff9_items_q", tr("e.g. potion"));
             let shown: Vec<(String, String)> = items.into_iter().filter(|(n, _)| q.is_empty() || n.to_lowercase().contains(&q)).collect();
             egui::ScrollArea::vertical().show_list(ui, ("ff9_items", t), 320.0, |ui| value_rows(ui, cx, "ff9_items_grid", &shown));
-            ui.weak(tr("Up to 99 of each, including ones you don't have yet. Key items and cards are left alone."));
+            // A file that lists only what is carried has nothing to add from.
+            if rows(&format!("{base}/Items"), cx).iter().any(|(_, p)| cx.get(p).and_then(Value::as_i64) == Some(0)) {
+                ui.weak(tr("Up to 99 of each, including ones you don't have yet. Key items and cards are left alone."));
+            }
         });
     }
     let records: Vec<(String, String)> = [

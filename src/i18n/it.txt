@@ -6146,9 +6146,6 @@ user_firearms.dat, beside user_progression.dat in %LOCALAPPDATA%\\Saber\\WWZ\\cl
 A Quicksave or Autosave file: your needs, skills, bag, village storage, villagers, recipes and the world rules. Money is the Coin item in the bag. Health, stamina, food and water are kept as fractions, where 1 is 100%. Close the game first.
 = Un file Quicksave o Autosave: bisogni, abilità, borsa, magazzino del villaggio, abitanti, ricette e regole del mondo. Il denaro è l'oggetto Coin nella borsa. Salute, vigore, cibo e acqua sono memorizzati come frazioni, dove 1 è il 100%. Chiudi prima il gioco.
 
-A save from %LOCALAPPDATA%\\Medieval_Dynasty\\Saved\\SaveGames, from version 2 of the game on. Every player's needs, skills and bag, the village storage, your villagers and the world rules. Coins are in the bag. Close the game first.
-= Un salvataggio da %LOCALAPPDATA%\Medieval_Dynasty\Saved\SaveGames, dalla versione 2 del gioco in poi. Bisogni, abilità e borsa di ogni giocatore, il magazzino del villaggio, i tuoi abitanti e le regole del mondo. Le monete sono nella borsa. Chiudi prima il gioco.
-
 Add missions and grades
 = Aggiungi missioni e valutazioni
 
@@ -6226,9 +6223,6 @@ Game screen: credits, experience and tournament fame from career.cres, and the p
 
 Game screen: health, stamina, food and water, reputation, tax, the technology points, the skill levels, the bag and the village storage by name (money is the Coin item), your villagers, recipes and the world rules
 = Schermata di gioco: salute, resistenza, cibo e acqua, reputazione, tassa, i punti tecnologia, i livelli delle abilità, la borsa e il magazzino del villaggio per nome (il denaro è l'oggetto Coin), i tuoi abitanti, le ricette e le regole del mondo
-
-Game screen: the best rating, best time and times completed of every mission (LevelStats.sav), and the missions and grades that open rewards (MetaGameProfile.sav). The roster opens for Tree editing
-= Schermata di gioco: miglior punteggio, miglior tempo e completamenti di ogni missione (LevelStats.sav), e le missioni e valutazioni che sbloccano ricompense (MetaGameProfile.sav). La squadra si apre per la modifica nell'Albero
 
 Game screen: the player's and the station's money, popularity, fuel, the station's levels, stock and decorations
 = Schermata di gioco: il denaro del giocatore e della stazione, popolarità, carburante, i livelli della stazione, scorte e decorazioni
@@ -8713,9 +8707,6 @@ survival_1 (2, 3) from Documents\\Klei\\DoNotStarve\\save. Health, hunger, sanit
 
 Health, hunger, sanity and temperature, the inventory, worn backpack and every chest (add, swap or remove items, repair gear, freshen food, full stacks of crafting materials), the recipes learned, the season and the day count
 = Salute, fame, sanità mentale e temperatura, inventario, zaino indossato e tutti i bauli (aggiungere, cambiare o togliere oggetti, riparare l'equipaggiamento, rinfrescare il cibo, pile complete di materiali), ricette imparate, stagione e numero di giorni
-
-A player's own file: health, hunger, sanity, temperature and wetness, the inventory and worn backpack (add, swap or remove items, repair gear, freshen food, full stacks of crafting materials) and the recipes learned. The world file: days passed and the days into and left in the season
-= File di un giocatore: salute, fame, sanità mentale, temperatura e umidità, inventario e zaino indossato (aggiungere, cambiare o togliere oggetti, riparare l'equipaggiamento, rinfrescare il cibo, pile complete di materiali) e ricette imparate. File del mondo: giorni passati, giorni trascorsi e rimasti della stagione
 
 # src/game_ui/raft.rs
 
@@ -38922,9 +38913,6 @@ Game screen: Frank's level, PP, maximum health and skills (with buttons to learn
 Game screen: Frank's level, PP, money and the attack, speed, health, item-slot and throwing upgrades (with a button to max them), with the load screen's copy kept in step; all the file's CRC-32s are rewritten
 = Schermata di gioco: livello, PP, denaro di Frank e i potenziamenti di attacco, velocità, salute, slot oggetto e lancio (con un pulsante per portarli al massimo), con la copia della schermata di caricamento mantenuta allineata; tutti i CRC-32 del file vengono riscritti
 
-Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Base staff member (rank, skill, section, morale, proficiency, stat bonus; buttons to promote everyone to S++ and max morale), resource stockpiles with a Max crafting materials button, a button to open every Mother Base section, and the Mother Base and lifetime-statistics counters; every other variable in the save is in the Tree under the game's own variable names. The save's encryption and checksum are redone on write. Ground Zeroes saves (mgsv_gz_save_data_gl_en0/1 in Steam\userdata\<account>\311340\remote) are decrypted for the hex view, with the checksum redone on write
-= Schermata di gioco: GMP (e il portafoglio FOB), punti eroismo e demone, ogni membro dello staff della Mother Base (grado, abilità, sezione, morale, competenza, bonus statistica; pulsanti per promuovere tutti a S++ e portare il morale al massimo), scorte di risorse con un pulsante Materiali di creazione al massimo, un pulsante per aprire ogni sezione della Mother Base, e i contatori della Mother Base e delle statistiche complessive; ogni altra variabile nel salvataggio è nell'Albero con i nomi di variabile propri del gioco. La cifratura e il checksum del salvataggio vengono rifatti in scrittura. I salvataggi di Ground Zeroes (mgsv_gz_save_data_gl_en0/1 in Steam\userdata\<account>\311340\remote) vengono decifrati per la vista esadecimale, con il checksum rifatto in scrittura
-
 Game screen: Gil and play time; each character's level (shown from the experience), experience, HP, MP, enemies defeated and bonus stats; each Vision's awakening and mastery points; item quantities with a Max consumables button (99 each, key items left alone); the artifacts you hold, switched on or off. Decrypted and encrypted again with the checksum rewritten.
 = Schermata di gioco: Gil e tempo di gioco; livello (mostrato in base all'esperienza), esperienza, PV, PM, nemici sconfitti e statistiche bonus di ogni personaggio; punti di risveglio e maestria di ogni Visione; quantità degli oggetti con un pulsante Consumabili al massimo (99 ciascuno, oggetti chiave esclusi); gli artefatti che possiedi, attivati o disattivati. Decifrato e cifrato di nuovo con il checksum riscritto
 
@@ -39620,9 +39608,6 @@ OKAMI (all 30 save slots in one file)
 
 Opens as JSON (with its byte-order mark kept): the session in each slot, every value by name. Most numbers are stored as text ("4355"), so keep them in quotes
 = Si apre come JSON (con il byte-order mark conservato): la sessione in ogni slot, ogni valore per nome. La maggior parte dei numeri è memorizzata come testo (“4355”), quindi mantienili tra virgolette
-
-Opens as JSON, every value by name
-= Si apre come JSON, ogni valore per nome
 
 Opens as JSON, every value by name. The save's XOR encryption is removed and put back on save
 = Si apre come JSON, ogni valore per nome. La cifratura XOR del salvataggio viene rimossa e rimessa al salvataggio
@@ -40713,9 +40698,6 @@ GAMEDATA slot files from Documents\\KoeiTecmo\\A18\\SAVEDATA (the original 2017 
 GAMEDATA00 to GAMEDATA30 from Documents\\KoeiTecmo\\A17\\SAVEDATA (the original 2017 release). Cole and Tess exchange tickets; item qualities and recipes are left alone.
 = GAMEDATA00 – GAMEDATA30 da Documents\KoeiTecmo\A17\SAVEDATA (l'uscita originale del 2017). Cole e Tess scambiano biglietti; qualità degli oggetti e ricette non vengono toccate.
 
-Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Base staff member (rank, skill, section, morale, proficiency, stat bonus; buttons to promote everyone to S++ and max morale), resource stockpiles with a Max crafting materials button, a button to open every Mother Base section, and the Mother Base and lifetime-statistics counters; every other variable in the save is in the Tree under the game's own variable names. The save's encryption and checksum are redone on write. Ground Zeroes saves (mgsv_gz_save_data_gl_en0/1 in Steam\\userdata\\<account>\\311340\\remote) are decrypted for the hex view, with the checksum redone on write
-= Schermata di gioco: GMP (e il portafoglio FOB), punti eroismo e demone, ogni membro dello staff della Mother Base (grado, abilità, sezione, morale, competenza, bonus statistica; pulsanti per promuovere tutti a S++ e portare il morale al massimo), scorte di risorse con un pulsante Materiali di creazione al massimo, un pulsante per aprire ogni sezione della Mother Base, e i contatori della Mother Base e delle statistiche complessive; ogni altra variabile del salvataggio è nell'Albero con i nomi di variabile del gioco. La cifratura e il checksum del salvataggio vengono rifatti in scrittura. I salvataggi di Ground Zeroes (mgsv_gz_save_data_gl_en0/1 in Steam\userdata\<account>\311340\remote) vengono decifrati per la vista esadecimale, con il checksum rifatto in scrittura
-
 Only what you already have is listed, up to 99 of each.
 = È elencato solo ciò che hai già, fino a 99 per tipo.
 
@@ -41052,9 +41034,6 @@ Muerta
 
 Nublar
 = Nublar
-
-Opens as a career file: the save's zip is opened whole and its career, island and play time are shown; where the save has a career money table it is edited the same way as in the first game
-= Si apre come file di carriera: lo zip del salvataggio viene aperto per intero e vengono mostrati la carriera, l'isola e il tempo di gioco; dove il salvataggio ha una tabella del denaro della carriera, viene modificata come nel primo gioco
 
 Pena
 = Pena
@@ -41420,9 +41399,6 @@ sav.dat from AppData\\LocalLow\\Acid Wizard Studio\\Darkwood\\prof1 (one prof fo
 Workbench level
 = Livello del banco da lavoro
 
-<name>.save from Documents\\Barotrauma\\Saves\\Multiplayer. The campaign's money, levels passed, reputation with each faction, and your hired crew's experience, salary, talent points and skills. The file holds the submarine as well; it is kept as it is. Your own character is in the <name>_CharacterData.xml beside it. Close the game first.
-= <name>.save da Documents\Barotrauma\Saves\Multiplayer. Il denaro della campagna, i livelli superati, la reputazione presso ogni fazione, e esperienza, stipendio, punti talento e abilità dell'equipaggio assunto. Il file contiene anche il sottomarino, che viene lasciato com'è. Il tuo personaggio si trova in <name>_CharacterData.xml accanto ad esso. Chiudi prima il gioco.
-
 Levels passed
 = Livelli superati
 
@@ -41450,14 +41426,8 @@ Helm
 sav.dat (one prof folder per profile; the _bak copies are backups)
 = sav.dat (una cartella prof per profilo; le copie _bak sono backup)
 
-<name>.save (<name>_CharacterData.xml beside it holds your own character)
-= <name>.save (<name>_CharacterData.xml accanto ad esso contiene il tuo personaggio)
-
 Game screen: level, experience, health, stamina and lives, karma, the day and workbench level, and every item in the backpack and hotbar by name and amount. Plain JSON, read and written in place
 = Schermata di gioco: livello, esperienza, salute, resistenza e vite, karma, il giorno e il livello del banco da lavoro, e ogni oggetto nello zaino e nella barra rapida per nome e quantità. JSON semplice, letto e scritto sul posto
-
-Game screen: the campaign's money, levels passed, reputation with each faction, and the hired crew's experience, talent points, salary and skills. The .save file (a gzip bundle of the submarine and the game session) is opened and packed again with the submarine kept as it was
-= Schermata di gioco: il denaro della campagna, i livelli superati, la reputazione presso ogni fazione, e esperienza, punti talento, stipendio e abilità dell'equipaggio assunto. Il file .save (un pacchetto gzip del sottomarino e della sessione di gioco) viene aperto e reimpacchettato lasciando il sottomarino com'era
 
 Boredom
 = Noia
@@ -43827,9 +43797,6 @@ Days into the season
 
 Days left in the season
 = Giorni rimasti nella stagione
-
-The newest numbered file in Documents\\Klei\\DoNotStarveTogether\\<id>\\Cluster_N\\Master\\save\\session\\<session id>. The days passed and the days into and left in the season of the world. The caves follow the day and the season of the Master world, so edit the Master file. A player's own file (health, inventory) opens on its own screen, and the .meta file beside the save keeps the old day for the server list until the game saves again. Stop the server (or the game) first.
-= Il file numerato più recente in Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id>. I giorni passati e i giorni trascorsi e rimasti nella stagione del mondo. Le caverne seguono il giorno e la stagione del mondo Master, quindi modifica il file Master. Il file di un giocatore (salute, inventario) si apre nella sua schermata, e il file .meta accanto al salvataggio mantiene il vecchio giorno per l'elenco dei server finché il gioco non salva di nuovo. Ferma prima il server (o il gioco).
 
 # Resident Evil 2 (2019)
 Counterattacks
@@ -70008,7 +69975,6 @@ Zanthia
 Game screen: bonus points, state of puzzles and items
 = Schermata di gioco: punti bonus, stato di enigmi e oggetti
 
-
 Game screen: journal finds and murals by chapter
 = Schermata di gioco: ritrovamenti del diario e murales per capitolo
 
@@ -70253,6 +70219,150 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 {0}: bonuses
 = {0}: bonus
 
+0.sav from the save folder of StarRupture. Data points and the level and reputation of each corporation. Close the game first.
+= 0.sav da la cartella dei salvataggi di StarRupture. Punti dati e livello e reputazione di ogni corporazione. Chiudi prima il gioco.
+
+A scrolls
+= Pergamene A
+
+Aircraft set slots
+= Slot dei set di aerei
+
+Ashbite
+= Ashbite
+
+Assemblies finished
+= Montaggi completati
+
+Attack upgrades
+= Potenziamenti d'attacco
+
+B scrolls
+= Pergamene B
+
+Bad endings
+= Finali cattivi
+
+Baseball
+= Baseball
+
+Biggest multikill
+= Uccisione multipla più grande
+
+Birdstar
+= Birdstar
+
+Bolin
+= Bolin
+
+Bomb Run
+= Bomb Run
+
+Boss2
+= Boss2
+
+BuildSave_0.sav from the save folder of Belmont's Curse. Level, experience and upgrade fragments. Close the game first.
+= BuildSave_0.sav da la cartella dei salvataggi di Belmont's Curse. Livello, esperienza e frammenti di potenziamento. Chiudi prima il gioco.
+
+C scrolls
+= Pergamene C
+
+Campaign.sav from %LOCALAPPDATA%\\BANDAI NAMCO Entertainment\\ACE COMBAT 8\\Saved\\SaveGames. MRP, score and hangar slots. Close the game first.
+= Campaign.sav da %LOCALAPPDATA%\BANDAI NAMCO Entertainment\ACE COMBAT 8\Saved\SaveGames. MRP, punteggio e slot dell'hangar. Chiudi prima il gioco.
+
+CareLess
+= CareLess
+
+Classy
+= Classy
+
+Clover tickets
+= Biglietti quadrifoglio
+
+Cody wins
+= Vittorie di Cody
+
+Cody's best score
+= Record di Cody
+
+Connor
+= Connor
+
+Continence
+= Continenza
+
+Corporations
+= Corporazioni
+
+Customize_v002.sav from the save folder of Shinobi Striker. The scrolls of each grade and your rank points. Close the game first.
+= Customize_v002.sav da la cartella dei salvataggi di Shinobi Striker. Le pergamene di ogni grado e i tuoi punti grado. Chiudi prima il gioco.
+
+D scrolls
+= Pergamene D
+
+Data points
+= Punti dati
+
+Defence upgrades
+= Potenziamenti di difesa
+
+Drakkan
+= Drakkan
+
+Extra spins
+= Giri extra
+
+Forge material 1
+= Materiale da forgia 1
+
+Forge material 2
+= Materiale da forgia 2
+
+Forge material 3
+= Materiale da forgia 3
+
+GameDataFull.json from %USERPROFILE%\\AppData\\LocalLow\\Panik\\CloverPit\\SaveData\\GameData. Clover tickets, spins and run counts. Coins are kept in a packed form and stay in the Tree. Close the game first.
+= GameDataFull.json da %USERPROFILE%\AppData\LocalLow\Panik\CloverPit\SaveData\GameData. Biglietti quadrifoglio, giri e numero di partite. Le monete sono salvate in forma compatta e restano nell'Albero. Chiudi prima il gioco.
+
+GameSlot_0.sav from %LOCALAPPDATA%\\EnderMagnolia\\Saved\\SaveGames. Level and currencies. Close the game first.
+= GameSlot_0.sav da %LOCALAPPDATA%\EnderMagnolia\Saved\SaveGames. Livello e valute. Chiudi prima il gioco.
+
+Gerald
+= Gerald
+
+Good endings
+= Finali buoni
+
+Health fragments
+= Frammenti di salute
+
+Hero experience
+= Esperienza degli eroi
+
+Highest damage
+= Danno massimo
+
+Highest island
+= Isola più alta
+
+Ignus
+= Ignus
+
+Illiana
+= Illiana
+
+Intimate
+= Intimate
+
+Level 16
+= Livello 16
+
+Level 17
+= Livello 17
+
+Lofi
+= Lofi
+
 Green loot
 = Bottino verde
 
@@ -70265,6 +70375,645 @@ Mana upgrades
 MRP
 = MRP
 
+Malik
+= Malik
+
+Mana fragments
+= Frammenti di mana
+
+May wins
+= Vittorie di May
+
+May's best score
+= Record di May
+
+Most gold
+= Più oro
+
+Most purchases
+= Più acquisti
+
+Myriath
+= Myriath
+
+Oni
+= Oni
+
+OrientalInsomniac
+= OrientalInsomniac
+
+OrientalTechno
+= OrientalTechno
+
+Player_<Steam id>.sav from the PlayerData folder of a world in %LOCALAPPDATA%\\AbioticFactor\\Saved\\SaveGames. Money, needs, health, skills and item stacks. Close the game first.
+= Player_<Steam id>.sav da la cartella PlayerData di un mondo in %LOCALAPPDATA%\AbioticFactor\Saved\SaveGames. Denaro, bisogni, salute, abilità e pile di oggetti. Chiudi prima il gioco.
+
+Plunger
+= Plunger
+
+Prismatic
+= Prismatic
+
+Rare currency
+= Valuta rara
+
+Rhodes
+= Rhodes
+
+S scrolls
+= Pergamene S
+
+SVT
+= SVT
+
+Save1.sav from %USERPROFILE%\\AppData\\LocalLow\\ArkProject\\ChronoArk. Time money and the gold kept between runs. Close the game first.
+= Save1.sav da %USERPROFILE%\AppData\LocalLow\ArkProject\ChronoArk. Denaro del tempo e l'oro conservato tra una partita e l'altra. Chiudi prima il gioco.
+
+SaveData from the save folder of Warhammer Survivors. Coins. Close the game first.
+= SaveData da la cartella dei salvataggi di Warhammer Survivors. Monete. Chiudi prima il gioco.
+
+SaveData.Nuts from %LOCALAPPDATA%\\ItTakesTwo. Minigame high scores and wins. The chapter you have reached stays in the Tree. Close the game first.
+= SaveData.Nuts da %LOCALAPPDATA%\ItTakesTwo. Record e vittorie dei minigiochi. Il capitolo raggiunto resta nell'Albero. Chiudi prima il gioco.
+
+SaveSlot.sav from %LOCALAPPDATA%\\CrabChampions\\Saved\\SaveGames. Keys, account level and the wins and attempts of each difficulty. Close the game first.
+= SaveSlot.sav da %LOCALAPPDATA%\CrabChampions\Saved\SaveGames. Chiavi, livello account e vittorie e tentativi di ogni difficoltà. Chiudi prima il gioco.
+
+Saved money
+= Denaro messo da parte
+
+Smokin
+= Smokin
+
+SongOfTheSea
+= SongOfTheSea
+
+Spins left
+= Giri rimasti
+
+Stages completed
+= Livelli completati
+
+Story.slot save from the save folder of ReStory. The money in your wallet. Close the game first.
+= Story.slot da la cartella dei salvataggi di ReStory. Il denaro nel portafoglio. Chiudi prima il gioco.
+
+Tank Brothers
+= Tank Brothers
+
+Time money
+= Denaro del tempo
+
+Total MRP
+= MRP totale
+
+Tug of War
+= Tug of War
+
+Whack-A-Cody
+= Whack-A-Cody
+
+World 0
+= Mondo 0
+
+Zefira
+= Zefira
+
+data.sav from the User folder inside the game's install folder. Tries for the first worlds. Close the game first.
+= data.sav da la cartella User dell'installazione. Tentativi nei primi mondi. Chiudi prima il gioco.
+
+profile.json from the save folder of House Flipper 2. Money and statistics. Close the game first.
+= profile.json da la cartella dei salvataggi di House Flipper 2. Denaro e statistiche. Chiudi prima il gioco.
+
+save.haste from the save folder of HASTE. The health, energy and resource of the run in progress. Close the game first.
+= save.haste da la cartella dei salvataggi di HASTE. Salute, energia e risorsa della partita in corso. Chiudi prima il gioco.
+
+save.json from Steam\\userdata\\<account>\\1337520\\remote. Totals and records across your runs. Close the game first.
+= save.json da Steam\userdata\<account>\1337520\remote. Totali e record di tutte le partite. Chiudi prima il gioco.
+
+slot1.rdsave from the save folder of Rhythm Doctor. The rank of each level. Close the game first.
+= slot1.rdsave da la cartella dei salvataggi di Rhythm Doctor. Il voto di ogni livello. Chiudi prima il gioco.
+
+slot_1.lua to slot_3.lua from the save folder of Kingdom Rush 6. Gems, difficulty, items, level stars and hero experience. Close the game first.
+= slot_1.lua a slot_3.lua da la cartella dei salvataggi di Kingdom Rush 6. Gemme, difficoltà, oggetti, stelle dei livelli ed esperienza degli eroi. Chiudi prima il gioco.
+
+users.xml from the Shadow Fight 2 save folder. Coins, gems, level, experience and forge materials. Close the game first.
+= users.xml da la cartella dei salvataggi di Shadow Fight 2. Monete, gemme, livello, esperienza e materiali da forgia. Chiudi prima il gioco.
+
+Game screen: MRP, score and aircraft set slots. The packed save is unpacked and its checksum written again
+= Schermata di gioco: MRP, punteggio e slot dei set di aerei. Il salvataggio compresso viene estratto e il suo checksum riscritto
+
+Game screen: clover tickets, spins and run counts. The save's XOR encryption is removed and put back on save
+= Schermata di gioco: biglietti quadrifoglio, giri e numero di partite. La cifratura XOR viene rimossa e rimessa al salvataggio
+
+Game screen: coins, gems, level, experience and forge materials
+= Schermata di gioco: monete, gemme, livello, esperienza e materiali da forgia
+
+Game screen: data points and each corporation's level and reputation
+= Schermata di gioco: punti dati e livello e reputazione di ogni corporazione
+
+Game screen: gems, difficulty, items, level stars and hero experience
+= Schermata di gioco: gemme, difficoltà, oggetti, stelle dei livelli ed esperienza degli eroi
+
+Game screen: health, energy and resource of the run
+= Schermata di gioco: salute, energia e risorsa della partita
+
+Game screen: keys, account level and the record of each difficulty
+= Schermata di gioco: chiavi, livello account e i risultati di ogni difficoltà
+
+Game screen: level and currencies
+= Schermata di gioco: livello e valute
+
+Game screen: level, experience and upgrade fragments
+= Schermata di gioco: livello, esperienza e frammenti di potenziamento
+
+Game screen: money, needs, health, skills and item stacks
+= Schermata di gioco: denaro, bisogni, salute, abilità e pile di oggetti
+
+Game screen: scrolls and rank points
+= Schermata di gioco: pergamene e punti grado
+
+Game screen: the high scores and wins of the minigames
+= Schermata di gioco: record e vittorie dei minigiochi
+
+Game screen: the money in your wallet
+= Schermata di gioco: il denaro nel portafoglio
+
+Game screen: the rank of each level
+= Schermata di gioco: il voto di ogni livello
+
+Game screen: time money and the saved gold
+= Schermata di gioco: denaro del tempo e oro conservato
+
+Game screen: totals and records across your runs
+= Schermata di gioco: totali e record di tutte le partite
+
+Game screen: tries on the first worlds
+= Schermata di gioco: tentativi nei primi mondi
+
+Game screen: your coins
+= Schermata di gioco: le tue monete
+
+(open the file with the file browser)
+= (apri il file con il selettore di file)
+
+RhythmWeightlifter
+= RhythmWeightlifter
+
+OrientalDubstep
+= OrientalDubstep
+
+IntimateH
+= IntimateH
+
+GongXi
+= GongXi
+
+Unreachable
+= Unreachable
+
+Pomeranian
+= Pomeranian
+
+SongOfTheSeaH
+= SongOfTheSeaH
+
+BeansHopper
+= BeansHopper
+
+MeetAndTweet
+= MeetAndTweet
+
+Lounge
+= Lounge
+
+ClassyH
+= ClassyH
+
+DistantDuet
+= DistantDuet
+
+DistantDuetH
+= DistantDuetH
+
+Lesmis
+= Lesmis
+
+BlackestLuxuryCar
+= BlackestLuxuryCar
+
+Heldbeats
+= Heldbeats
+
+Unbeatable
+= Unbeatable
+
+Invisible
+= Invisible
+
+InvisibleH
+= InvisibleH
+
+Steinway
+= Steinway
+
+KnowYou
+= KnowYou
+
+Murmurs
+= Murmurs
+
+SparkLine
+= SparkLine
+
+InsomniacHard
+= InsomniacHard
+
+LuckyBreak
+= LuckyBreak
+
+Freezeshot
+= Freezeshot
+
+VividStasis
+= VividStasis
+
+FreezeshotH
+= FreezeshotH
+
+AthleteTherapy
+= AthleteTherapy
+
+StevensonsTango
+= StevensonsTango
+
+AthleteFinale
+= AthleteFinale
+
+HaileyDuet
+= HaileyDuet
+
+Beatblock
+= Beatblock
+
+EdegaRave
+= EdegaRave
+
+PaigesReckoning
+= PaigesReckoning
+
+Blurred
+= Blurred
+
+Bitterness
+= Bitterness
+
+Save1.sav to Save3.sav and AutoSave.sav from the game's SaveGames folder. Gold, health, courage, level and experience. Close the game first.
+= Da Save1.sav a Save3.sav e AutoSave.sav dalla cartella SaveGames del gioco. Oro, salute, coraggio, livello ed esperienza. Chiudi prima il gioco.
+
+Max courage
+= Coraggio massimo
+
+Auto04.sav and the other slots from the DXMTS\Saved\SaveGames folder. Money, points and item counts. Close the game first.
+= Auto04.sav e gli altri slot dalla cartella DXMTS\Saved\SaveGames. Denaro, punti e quantità di oggetti. Chiudi prima il gioco.
+
+Element release points
+= Punti rilascio elementale
+
+Mercenary rank points
+= Punti grado mercenario
+
+Healing items
+= Oggetti curativi
+
+Camp items
+= Oggetti da campo
+
+NorGame.sav from the game's SaveGames folder. Currency and slime tokens. Close the game first.
+= NorGame.sav dalla cartella SaveGames del gioco. Valuta e gettoni slime. Chiudi prima il gioco.
+
+Currency earned
+= Valuta guadagnata
+
+Currency spent
+= Valuta spesa
+
+Slime tokens
+= Gettoni slime
+
+savefileA, savefileB and savefileC from the game's Saves folder. Items carried and run statistics. Close the game first.
+= savefileA, savefileB e savefileC dalla cartella Saves del gioco. Oggetti trasportati e statistiche della partita. Chiudi prima il gioco.
+
+The .json.gz files in the ktsav folders of the game's saves folder. Health and ammunition. Close the game first.
+= I file .json.gz nelle cartelle ktsav dentro la cartella saves del gioco. Salute e munizioni. Chiudi prima il gioco.
+
+Ammo type 2
+= Munizioni tipo 2
+
+Ammo type 3
+= Munizioni tipo 3
+
+Ammo type 4
+= Munizioni tipo 4
+
+Ammo type 5
+= Munizioni tipo 5
+
+Ammo type 6
+= Munizioni tipo 6
+
+The .tres save named after your character. Skill ranks. Close the game first.
+= Il salvataggio .tres con il nome del tuo personaggio. Gradi delle abilità. Chiudi prima il gioco.
+
+Db.xml from the Daedalic Entertainment GmbH\Skyhill\Savegames folder. Health, food, level and skill points. Close the game first.
+= Db.xml dalla cartella Daedalic Entertainment GmbH\Skyhill\Savegames. Salute, cibo, livello e punti abilità. Chiudi prima il gioco.
+
+Max food
+= Cibo massimo
+
+savegame1.save and the other slots from the game's save folder. Money and the levels of the active party. Close the game first.
+= savegame1.save e gli altri slot dalla cartella dei salvataggi del gioco. Denaro e livelli del gruppo attivo. Chiudi prima il gioco.
+
+Active party
+= Gruppo attivo
+
+Class level
+= Livello di classe
+
+Slot1_m0.sav and its neighbours from the slot folders in the game's SaveGames folder. Gold. Close the game first.
+= Slot1_m0.sav e i file vicini, nelle cartelle degli slot dentro la cartella SaveGames del gioco. Oro. Chiudi prima il gioco.
+
+release_state.txt and the other state files from the game's dialogic saves folder. Health and coins. Close the game first.
+= release_state.txt e gli altri slot dalla cartella dialogic saves del gioco. Salute e monete. Chiudi prima il gioco.
+
+Coins (chapter 2)
+= Monete (capitolo 2)
+
+progressdata.json from the game's save folder. Levels finished, stars and plush toys. Close the game first.
+= progressdata.json dalla cartella dei salvataggi del gioco. Livelli completati, stelle e peluche. Chiudi prima il gioco.
+
+Plush toys
+= Peluche
+
+Slot1.es3 from the game's save folder. Money. Close the game first.
+= Slot1.es3 dalla cartella dei salvataggi del gioco. Denaro. Chiudi prima il gioco.
+
+yg0.save and the other slots from the game's save folder. Cookies, fish and the cats' health. Close the game first.
+= yg0.save e gli altri slot dalla cartella dei salvataggi del gioco. Biscotti, pesci e salute dei gatti. Chiudi prima il gioco.
+
+Health (cat 1)
+= Salute (gatto 1)
+
+Health (cat 2)
+= Salute (gatto 2)
+
+saveData.sav from the game's save folder. Driver level and experience. Close the game first.
+= saveData.sav dalla cartella dei salvataggi del gioco. Livello ed esperienza dell'autista. Chiudi prima il gioco.
+
+roster.xml from the game's save folder. The experience of every trooper. Close the game first.
+= roster.xml dalla cartella dei salvataggi del gioco. L'esperienza di ogni agente. Chiudi prima il gioco.
+
+SG_SaveSlotData_Slot1.sav and the other slots from the game's SaveGames folder. Each level's progress and deaths. Close the game first.
+= SG_SaveSlotData_Slot1.sav e gli altri slot dalla cartella SaveGames del gioco. Progressi e morti di ogni livello. Chiudi prima il gioco.
+
+Bandage
+= Benda
+
+Game screen: health and coins
+= Schermata di gioco: salute e monete
+
+Game screen: driver level and experience
+= Schermata di gioco: livello ed esperienza dell'autista
+
+Game screen: gold, health, courage, level and experience
+= Schermata di gioco: oro, salute, coraggio, livello ed esperienza
+
+Game screen: money, element release points, mercenary rank points and item counts
+= Schermata di gioco: denaro, punti rilascio elementale, punti grado mercenario e quantità di oggetti
+
+Game screen: the experience and missions won of every trooper
+= Schermata di gioco: l'esperienza e le missioni vinte di ogni agente
+
+Game screen: health and ammunition
+= Schermata di gioco: salute e munizioni
+
+Game screen: currency earned and spent, and slime tokens
+= Schermata di gioco: valuta guadagnata e spesa e gettoni slime
+
+Game screen: money and the levels of the active party
+= Schermata di gioco: denaro e livelli del gruppo attivo
+
+Game screen: health, food, level, experience and skill points
+= Schermata di gioco: salute, cibo, livello, esperienza e punti abilità
+
+Game screen: each level's completion, bandage and deaths
+= Schermata di gioco: il completamento, la benda e le morti di ogni livello
+
+Game screen: skill ranks
+= Schermata di gioco: gradi delle abilità
+
+Game screen: the items you carry, loaded ammo and run statistics
+= Schermata di gioco: gli oggetti trasportati, le munizioni caricate e le statistiche
+
+Game screen: levels completed, last level and plush toys
+= Schermata di gioco: livelli completati, ultimo livello e peluche
+
+Game screen: cookies, fish and the cats' health
+= Schermata di gioco: biscotti, pesci e salute dei gatti
+
+<name>.save from Documents\Barotrauma\Saves\Multiplayer. The campaign's money, levels passed, reputation with each faction, and your hired crew's experience, salary, talent points and skills. The file holds the submarine as well; it is kept as it is. The players of a multiplayer campaign are in the <name>_CharacterData.xml beside it, which has its own screen. Close the game first.
+= <name>.save da Documents\Barotrauma\Saves\Multiplayer. Il denaro della campagna, i livelli superati, la reputazione presso ogni fazione, e esperienza, stipendio, punti talento e abilità dell'equipaggio assunto. Il file contiene anche il sottomarino, che viene lasciato com'è. I giocatori di una campagna multigiocatore si trovano in <name>_CharacterData.xml accanto ad esso, che ha una propria schermata. Chiudi prima il gioco.
+
+<name>.save, <name>_CharacterData.xml (the players of a multiplayer campaign)
+= <name>.save, <name>_CharacterData.xml (i giocatori di una campagna multigiocatore)
+
+<name>_CharacterData.xml from Documents\Barotrauma\Saves\Multiplayer, beside the campaign's .save file. Every player's money, experience, talent points and skills, and what they carry. A skill goes up to 100, quality from 0 to 3. Close the game first.
+= <name>_CharacterData.xml da Documents\Barotrauma\Saves\Multiplayer, accanto al file .save della campagna. Denaro, esperienza, punti talento e abilità di ogni giocatore, e ciò che porta con sé. Un'abilità arriva a 100, la qualità va da 0 a 3. Chiudi prima il gioco.
+
+A player's own file: health, hunger, sanity, temperature and wetness, the inventory and worn backpack (add, swap or remove items, repair gear, freshen food, full stacks of crafting materials) and the recipes learned. The world file: the season, the days passed and left in it, and every chest
+= File di un giocatore: salute, fame, sanità mentale, temperatura e umidità, inventario e zaino indossato (aggiungere, cambiare o togliere oggetti, riparare l'equipaggiamento, rinfrescare il cibo, pile complete di materiali) e ricette imparate. File del mondo: stagione, giorni trascorsi e rimasti, e ogni baule
+
+A save from %LOCALAPPDATA%\Medieval_Dynasty\Saved\SaveGames, from version 2 of the game on. Every player's needs, skills and bag, the village storage, your villagers, the season, the technology points and the world rules. Coins are in the bag. Close the game first.
+= Un salvataggio da %LOCALAPPDATA%\Medieval_Dynasty\Saved\SaveGames, dalla versione 2 del gioco in poi. Bisogni, abilità e borsa di ogni giocatore, il magazzino del villaggio, i tuoi abitanti, la stagione, i punti tecnologia e le regole del mondo. Le monete sono nella borsa. Chiudi prima il gioco.
+
+A season you pick starts on its first day.
+= La stagione scelta comincia dal suo primo giorno.
+
+Adachi
+= Adachi
+
+Adventure items
+= Oggetti dell'avventura
+
+Adventure places and bosses
+= Luoghi e boss dell'avventura
+
+Archetype levels
+= Livelli archetipo
+
+Best time (ms)
+= Miglior tempo (ms)
+
+Boosts left
+= Boost rimasti
+
+Campaign items
+= Oggetti della campagna
+
+Campaign places and bosses
+= Luoghi e boss della campagna
+
+Can Quest, stage {0}
+= Can Quest, fase {0}
+
+Careers and sandboxes from %USERPROFILE%\Saved Games\Frontier Developments\Jurassic World Evolution 2. The money of every park you have opened and how much of each species' genome is known: 100 lets you make the species as if every fossil had been found. Close the game first.
+= Carriere e sandbox da %USERPROFILE%\Saved Games\Frontier Developments\Jurassic World Evolution 2. Il denaro di ogni parco che hai aperto e quanto si conosce del genoma di ogni specie: con 100 puoi creare la specie come se fossero stati trovati tutti i fossili. Chiudi prima il gioco.
+
+Chitose
+= Chitose
+
+CommanderSlot000.sav from %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames. The officers of your station: their trait, missions, years of service and stress. Stress runs from 0 to 1 and is only in the file for officers who have some. Close the game first.
+= CommanderSlot000.sav da %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames. Gli agenti della tua centrale: tratto, missioni, anni di servizio e stress. Lo stress va da 0 a 1 ed è nel file solo per gli agenti che ne hanno. Chiudi prima il gioco.
+
+Crazy Delivery, course {0}
+= Crazy Delivery, percorso {0}
+
+Fills Ichiban's bond with every party member as far as it goes now. The drink links and party talks stay to be seen.
+= Riempie il legame di Ichiban con ogni membro del gruppo fin dove può arrivare ora. I Drink Link e le chiacchierate di gruppo restano da vedere.
+
+Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Base staff member (rank, skill, section, morale, proficiency, stat bonus; buttons to promote everyone to S++ and max morale), resource stockpiles with a Max crafting materials button, a button to open every Mother Base section, and the Mother Base and lifetime-statistics counters; every other variable in the save is in the Tree under the game's own variable names. The save's encryption and checksum are redone on write
+= Schermata di gioco: GMP (e il portafoglio FOB), punti eroismo e demone, ogni membro dello staff della Mother Base (grado, abilità, sezione, morale, competenza, bonus statistica; pulsanti per promuovere tutti a S++ e portare il morale al massimo), scorte di risorse con un pulsante Materiali di creazione al massimo, un pulsante per aprire ogni sezione della Mother Base, e i contatori della Mother Base e delle statistiche complessive; ogni altra variabile nel salvataggio è nell'Albero con i nomi di variabile propri del gioco. La cifratura e il checksum del salvataggio vengono rifatti in scrittura
+
+Game screen: Ichiban's and Kiryu's money, everyone's level, bond and job levels, your Sujimon and the best scores of the minigames. The save is decrypted, with its checksum kept right
+= Schermata di gioco: il denaro di Ichiban e di Kiryu, livello, legame e livello del lavoro di tutti, i tuoi Sujimon e i migliori punteggi dei minigiochi. Il salvataggio viene decifrato e il checksum resta corretto
+
+Game screen: every character's traits and trait points, archetype levels, materials, consumables, and the levels of weapons, mutators and relic fragments. World files: the difficulty of the campaign and the adventure, and what each area rolled
+= Schermata di gioco: tratti e punti tratto di ogni personaggio, livelli archetipo, materiali, consumabili e i livelli di armi, mutatori e frammenti di reliquia. File dei mondi: la difficoltà di campagna e avventura, e cosa è uscito in ogni area
+
+Game screen: money, the upgrades of the Goromaru and the best scores of the minigames. The save is decrypted, with its checksum kept right
+= Schermata di gioco: denaro, i potenziamenti della Goromaru e i migliori punteggi dei minigiochi. Il salvataggio viene decifrato e il checksum resta corretto
+
+Game screen: the best rating, best time and times completed of every mission (LevelStats.sav), and the missions and grades that open rewards (MetaGameProfile.sav). Commander mode (CommanderSlot000.sav): every officer's trait, missions, years of service and stress
+= Schermata di gioco: miglior punteggio, miglior tempo e completamenti di ogni missione (LevelStats.sav), e le missioni e valutazioni che sbloccano ricompense (MetaGameProfile.sav). Modalità comandante (CommanderSlot000.sav): tratto, missioni, anni di servizio e stress di ogni agente
+
+Game screen: the best score and best time of every mission, on normal and on hard. The save's encryption and checksum are redone on write
+= Schermata di gioco: miglior punteggio e miglior tempo di ogni missione, a difficoltà normale e difficile. La cifratura e il checksum del salvataggio vengono rifatti in scrittura
+
+Game screen: the campaign's money, levels passed, reputation with each faction, and the hired crew's experience, talent points, salary and skills. The players of a multiplayer campaign: money, experience, talent points, skills and what they carry. The .save file (a gzip bundle of the submarine and the game session) is opened and packed again with the submarine kept as it was
+= Schermata di gioco: il denaro della campagna, i livelli superati, la reputazione presso ogni fazione, e esperienza, punti talento, stipendio e abilità dell'equipaggio assunto. I giocatori di una campagna multigiocatore: denaro, esperienza, punti talento, abilità e ciò che portano con sé. Il file .save (un pacchetto gzip del sottomarino e della sessione di gioco) viene aperto e reimpacchettato lasciando il sottomarino com'era
+
+Game screen: the money of every park you have opened and how much of each species' genome is known; rating, guests, appeal and profit are shown. The file's checksum is written again
+= Schermata di gioco: il denaro di ogni parco che hai aperto e quanto si conosce del genoma di ogni specie; valutazione, visitatori, attrattiva e profitto sono mostrati. Il checksum del file viene riscritto
+
+Genomes (%)
+= Genomi (%)
+
+Golf, bingo
+= Golf, bingo
+
+Golf, closest to the pin (easy)
+= Golf, più vicino alla buca (facile)
+
+Golf, closest to the pin (hard)
+= Golf, più vicino alla buca (difficile)
+
+Golf, closest to the pin (normal)
+= Golf, più vicino alla buca (normale)
+
+Goromaru
+= Goromaru
+
+Guests
+= Visitatori
+
+Ichiban
+= Ichiban
+
+Ichiban's money (¥)
+= Denaro di Ichiban (¥)
+
+Job is the level of the job a character joined with, Hero for Ichiban.
+= “Lavoro” è il livello del lavoro con cui un personaggio si è unito, Eroe per Ichiban.
+
+Joongi Han
+= Joongi Han
+
+MGSV_GZ_Save_Data_GL_EN0 and MGSV_GZ_Save_Data_GL_EN1 from Steam\userdata\<your id>\311340\remote. The best score and best time of every mission you have cleared, on normal and on hard. A time is in milliseconds: 90000 is a minute and a half. Close the game first.
+= MGSV_GZ_Save_Data_GL_EN0 e MGSV_GZ_Save_Data_GL_EN1 da Steam\userdata\<your id>\311340\remote. Il miglior punteggio e il miglior tempo di ogni missione completata, a difficoltà normale e difficile. I tempi sono in millisecondi: 90000 è un minuto e mezzo. Chiudi prima il gioco.
+
+Mad Batting, course {0}
+= Mad Batting, percorso {0}
+
+Max every bond
+= Tutti i legami al massimo
+
+Mutators
+= Mutatori
+
+Nanba
+= Nanba
+
+Parks
+= Parchi
+
+Profit
+= Profitto
+
+Raise every Sujimon to level 50
+= Porta tutti i Sujimon al livello 50
+
+Raise to 50
+= Porta a 50
+
+Rating (%)
+= Valutazione (%)
+
+Relic fragments
+= Frammenti di reliquia
+
+Reward share (%)
+= Quota ricompensa (%)
+
+Saeko
+= Saeko
+
+Season and technology
+= Stagione e tecnologia
+
+Seonhee
+= Seonhee
+
+Sets the level of every Sujimon you have caught to 50, with the experience that goes with it.
+= Porta al livello 50 ogni Sujimon che hai catturato, con l'esperienza corrispondente.
+
+Sicko Snap, course {0}
+= Sicko Snap, percorso {0}
+
+Sujimon
+= Sujimon
+
+The newest numbered file in Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id>. The season of the world, the days passed and left in it, and what every chest holds. The caves follow the day and the season of the Master world, so edit the Master file. A player's own file (health, inventory) opens on its own screen, and the .meta file beside the save keeps the old day for the server list until the game saves again. Stop the server (or the game) first.
+= Il file numerato più recente in Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id>. La stagione del mondo, i giorni trascorsi e rimasti, e il contenuto di ogni baule. Le caverne seguono il giorno e la stagione del mondo Master, quindi modifica il file Master. Il file di un giocatore (salute, inventario) si apre nella sua schermata, e il file .meta accanto al salvataggio mantiene il vecchio giorno per l'elenco dei server finché il gioco non salva di nuovo. Ferma prima il server (o il gioco).
+
+The traits of a character take {0} points at most. Lower another one first.
+= I tratti di un personaggio prendono al massimo {0} punti. Abbassane prima un altro.
+
+Tomizawa
+= Tomizawa
+
+Trait unlocked
+= Tratto sbloccato
+
+Years in SWAT
+= Anni nella SWAT
+
+Zhao
+= Zhao
+
+profile.sav from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, in the folder named after your account. With more than one character, each entry starts with the character's number. Close the game first.
+= profile.sav da %LOCALAPPDATA%\Remnant2\Saved\SaveGames, nella cartella con il nome del tuo account. Con più di un personaggio, ogni voce comincia con il numero del personaggio. Chiudi prima il gioco.
+
+save_0.sav, save_1.sav and so on from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, in the folder named after your account: one file for each character. Shows the places, bosses and items that the campaign and the adventure rolled, and the area each is in. A new difficulty counts for the world as it is, without a new roll. Close the game first.
+= save_0.sav, save_1.sav e così via da %LOCALAPPDATA%\Remnant2\Saved\SaveGames, nella cartella con il nome del tuo account: un file per personaggio. Mostra i luoghi, i boss e gli oggetti usciti nella campagna e nell'avventura, e l'area in cui si trovano. Una nuova difficoltà vale per il mondo così com'è, senza una nuova estrazione. Chiudi prima il gioco.
+
 Total MRP
 = MRP totali
 
@@ -70276,9 +71025,6 @@ Toilet paper
 
 Premium coins
 = Monete premium
-
-Game screen: money and total money
-= Schermata di gioco: denaro e denaro totale
 
 Game screen: coins, health and drinks
 = Schermata di gioco: monete, salute e bevande

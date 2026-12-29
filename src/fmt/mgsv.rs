@@ -1,7 +1,7 @@
 //! Metal Gear Solid V: The Phantom Pain (PC) saves: `TPP_GAME_DATA`, `PERSONAL_DATA`,
 //! `TPP_CONFIG_DATA` (and the Ground Zeroes / MGO names). Ground Zeroes saves
 //! (`MGSV_GZ_Save_Data_GL_EN*`, marker `gzwi`) use the same encryption and checksum but a
-//! fixed binary layout with no variable table: they are only decrypted, for the hex view.
+//! fixed binary layout with no variable table: they are decrypted here and read by `ground_zeroes`.
 //!
 //! The file is encrypted with an xorshift stream seeded from the first four bytes of the
 //! MD5 of the file's base name (`TPP_GAME_DATA` …). Decrypted, it is a 16-byte MD5 of

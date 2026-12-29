@@ -325,7 +325,7 @@ Mario Party 2	sample	public fixtures from the game-tools-collection repository
 MassEffect	sample	public fixture from the trilogy-save-editor repository
 Master of Orion II	sample	public fixture from the masteroforion2 repository
 Medieval Dynasty	sample	public saves from savegameworld.com (pc-medieval-dynasty-savegame)
-Medieval Dynasty (co-op versions)	none	no public save of these versions found; synthetic only
+Medieval Dynasty (co-op versions)	sample	public save from a save-sharing site
 Metro	sample	public saves from savegameworld.com (Metro 2033 Redux, Last Light Redux and Exodus)
 Metroid Dread	sample	public saves of every stage of the game from a format research repository
 Mewgenics	none	no public save found
@@ -1682,6 +1682,47 @@ Gears 5	sample	public save from a save-sharing site
 Gears of War 4	sample	public save from a save-sharing site
 Gears of War: E-Day	sample	public save from a save-sharing site
 Life is Strange: Before the Storm	sample	public save from a save-sharing site
+Abiotic Factor	sample	public save from a game saves repository on GitHub
+House Flipper 2	sample	public save from playground.ru
+It Takes Two	sample	public save from savegame.info
+Warhammer Survivors	sample	public save from the save search
+Castlevania: Belmont's Curse	sample	public saves from a fan site
+Shadow Fight 2	sample	public save from the save search
+Crab Champions	sample	public save from a game save repository on GitHub
+Chrono Ark	sample	public save from a save repository on GitHub
+HASTE: Broken Worlds	sample	public save from savegame.info
+Naruto to Boruto: Shinobi Striker	sample	public save from savegame.info
+ENDER MAGNOLIA: Bloom in the Mist	sample	public saves from playground.ru and GitHub
+Ace Combat 8: Wings of Theve	sample	public saves from the save search
+StarRupture	sample	public save from playground.ru
+ReStory: Chill Electronics Repairs	sample	public saves from steamah.com
+A Dance of Fire and Ice	sample	public save from the save search
+Rhythm Doctor	sample	public saves listed on speedrun.com
+CloverPit	sample	public save from the save search
+Kingdom Rush 6: Genesis TD	sample	public save from the save search
+Risk of Rain Returns	sample	public save from the save search
+Barotrauma (multiplayer characters)	sample	public files from a save-editor repository (two campaigns)
+Jurassic World Evolution 2	sample	public careers and a sandbox from save-sharing sites
+Metal Gear Solid V: Ground Zeroes	sample	public saves from savegame.pro
+Ready or Not commander mode	sample	public save from a save-sharing site
+Remnant 2	sample	public save from a save-sharing site
+Remnant 2 (worlds)	sample	public save from a save-sharing site
+Antioma	sample	public save
+Bus World	sample	public save
+Cralon	sample	public save
+Daemon X Machina: Titanic Scion	sample	public save
+Davyria: Heroes of Eternity (Ungraved)	sample	public save
+Door Kickers 2	sample	public save
+Killing Time: Resurrected	sample	public save
+Nickelodeon Kart Racers 3: Slime Speedway	sample	public save
+Paper Sorcerer	sample	public save
+Rudolph The Red Nosed Reindeer	sample	public save
+Skyhill	sample	public save
+Super Meat Boy 3D	sample	public save
+The Adventures of Sir Kicksalot	sample	public save
+Tormented Souls	sample	public save
+Unbox the Room	sample	public save
+Yarn Guardians	sample	public save
 Tale of Wuxia: The Pre-Sequel	sample	public PC save, used for local checks
 Xin Jianxia Chuanqi	sample	public PC save, used for local checks
 Mages of Mystralia	sample	public PC save, used for local checks
@@ -1700,4 +1741,3 @@ Probably Stolen: Cyberpunk Pawnshop Simulator	sample	public PC save, used for lo
 Lost Bitcoin	sample	public PC save, used for local checks
 Can 'Em All	sample	public PC save, used for local checks
 Prison Escape Simulator: Dig Out	sample	public PC save, used for local checks
-Ace Combat 8: Wings of Theve	sample	public PC save, used for local checks

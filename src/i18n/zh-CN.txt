@@ -6146,9 +6146,6 @@ user_firearms.dat, beside user_progression.dat in %LOCALAPPDATA%\\Saber\\WWZ\\cl
 A Quicksave or Autosave file: your needs, skills, bag, village storage, villagers, recipes and the world rules. Money is the Coin item in the bag. Health, stamina, food and water are kept as fractions, where 1 is 100%. Close the game first.
 = Quicksave 或 Autosave 文件：你的需求、技能、背包、村庄仓库、村民、配方和世界规则。钱是背包里的 Coin 物品。生命值、体力、食物和水以比例保存，1 表示 100%。请先关闭游戏。
 
-A save from %LOCALAPPDATA%\\Medieval_Dynasty\\Saved\\SaveGames, from version 2 of the game on. Every player's needs, skills and bag, the village storage, your villagers and the world rules. Coins are in the bag. Close the game first.
-= 来自 %LOCALAPPDATA%\Medieval_Dynasty\Saved\SaveGames 的存档，适用于游戏第 2 版及以后。每位玩家的需求、技能和背包，村庄仓库，你的村民以及世界规则。硬币在背包里。请先关闭游戏。
-
 Add missions and grades
 = 添加任务和评级
 
@@ -6226,9 +6223,6 @@ Game screen: credits, experience and tournament fame from career.cres, and the p
 
 Game screen: health, stamina, food and water, reputation, tax, the technology points, the skill levels, the bag and the village storage by name (money is the Coin item), your villagers, recipes and the world rules
 = 游戏界面：生命、耐力、食物和水、声望、税款、科技点、技能等级、按名称显示的背包和村庄仓库（钱是 Coin 物品）、你的村民、配方和世界规则
-
-Game screen: the best rating, best time and times completed of every mission (LevelStats.sav), and the missions and grades that open rewards (MetaGameProfile.sav). The roster opens for Tree editing
-= 游戏界面：每个任务的最佳评分、最佳时间和完成次数（LevelStats.sav），以及解锁奖励的任务和评级（MetaGameProfile.sav）。队员名单可在树中编辑
 
 Game screen: the player's and the station's money, popularity, fuel, the station's levels, stock and decorations
 = 游戏界面：玩家和加油站的钱、人气、燃料、加油站等级、库存和装饰
@@ -8713,9 +8707,6 @@ survival_1 (2, 3) from Documents\\Klei\\DoNotStarve\\save. Health, hunger, sanit
 
 Health, hunger, sanity and temperature, the inventory, worn backpack and every chest (add, swap or remove items, repair gear, freshen food, full stacks of crafting materials), the recipes learned, the season and the day count
 = 生命值、饥饿值、理智值和体温，物品栏、穿戴的背包和所有箱子（添加、更换或移除物品，修复装备，恢复食物新鲜度，材料堆满），已学会的配方、季节和天数
-
-A player's own file: health, hunger, sanity, temperature and wetness, the inventory and worn backpack (add, swap or remove items, repair gear, freshen food, full stacks of crafting materials) and the recipes learned. The world file: days passed and the days into and left in the season
-= 玩家文件：生命值、饥饿值、理智值、体温和潮湿度，物品栏和穿戴的背包（添加、更换或移除物品，修复装备，恢复食物新鲜度，材料堆满），以及已学会的配方。世界文件：已过天数，当前季节已过和剩余的天数
 
 # src/game_ui/raft.rs
 
@@ -38928,9 +38919,6 @@ Game screen: Frank's level, PP, maximum health and skills (with buttons to learn
 Game screen: Frank's level, PP, money and the attack, speed, health, item-slot and throwing upgrades (with a button to max them), with the load screen's copy kept in step; all the file's CRC-32s are rewritten
 = 游戏界面：Frank 的等级、PP、金钱，以及攻击、速度、生命值、物品栏位和投掷升级（带有一键拉满的按钮），读取画面中的副本会同步更新；文件中的所有 CRC-32 会重新写入
 
-Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Base staff member (rank, skill, section, morale, proficiency, stat bonus; buttons to promote everyone to S++ and max morale), resource stockpiles with a Max crafting materials button, a button to open every Mother Base section, and the Mother Base and lifetime-statistics counters; every other variable in the save is in the Tree under the game's own variable names. The save's encryption and checksum are redone on write. Ground Zeroes saves (mgsv_gz_save_data_gl_en0/1 in Steam\userdata\<account>\311340\remote) are decrypted for the hex view, with the checksum redone on write
-= 游戏界面：GMP（以及 FOB 钱包）、英雄点数和恶魔点数、Mother Base 的每位员工（等级、技能、部门、士气、熟练度、属性加成；带有将所有人晋升为 S++ 和士气拉满的按钮）、带有“制作材料拉满”按钮的资源储备、开放所有 Mother Base 部门的按钮，以及 Mother Base 和累计统计计数器；存档中的其他所有变量都以游戏自身的变量名显示在树状视图中。存档的加密和校验和会在写入时重新处理。 Ground Zeroes 存档（Steam\userdata\<account>\311340\remote 中的 mgsv_gz_save_data_gl_en0/1）会解密以供十六进制视图查看，写入时重新计算校验和。
-
 Game screen: Gil and play time; each character's level (shown from the experience), experience, HP, MP, enemies defeated and bonus stats; each Vision's awakening and mastery points; item quantities with a Max consumables button (99 each, key items left alone); the artifacts you hold, switched on or off. Decrypted and encrypted again with the checksum rewritten.
 = 游戏界面：Gil 和游戏时间；每位角色的等级（根据经验显示）、经验、HP、MP、击败的敌人数和额外属性；每个 Vision 的觉醒点数和精通点数；物品数量（带有“消耗品拉满”按钮，每种 99，关键道具不受影响）；你持有的神器，可开启或关闭。会解密并重新加密，同时重新写入校验和
 
@@ -39626,9 +39614,6 @@ OKAMI (all 30 save slots in one file)
 
 Opens as JSON (with its byte-order mark kept): the session in each slot, every value by name. Most numbers are stored as text ("4355"), so keep them in quotes
 = 以 JSON 打开（保留其字节序标记）：每个存档位中的会话，每个数值按名称列出。大多数数字以文本形式存储（"4355"），因此请保留引号
-
-Opens as JSON, every value by name
-= 以 JSON 打开，每个数值按名称列出
 
 Opens as JSON, every value by name. The save's XOR encryption is removed and put back on save
 = 以 JSON 打开，每个数值按名称列出。存档的 XOR 加密会被去除，并在保存时重新套上
@@ -40713,9 +40698,6 @@ GAMEDATA slot files from Documents\\KoeiTecmo\\A18\\SAVEDATA (the original 2017 
 GAMEDATA00 to GAMEDATA30 from Documents\\KoeiTecmo\\A17\\SAVEDATA (the original 2017 release). Cole and Tess exchange tickets; item qualities and recipes are left alone.
 = 来自 Documents\KoeiTecmo\A17\SAVEDATA 的 GAMEDATA00 至 GAMEDATA30（2017 年原版）。Cole 和 Tess 交换票券；物品品质和配方保持不变。
 
-Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Base staff member (rank, skill, section, morale, proficiency, stat bonus; buttons to promote everyone to S++ and max morale), resource stockpiles with a Max crafting materials button, a button to open every Mother Base section, and the Mother Base and lifetime-statistics counters; every other variable in the save is in the Tree under the game's own variable names. The save's encryption and checksum are redone on write. Ground Zeroes saves (mgsv_gz_save_data_gl_en0/1 in Steam\\userdata\\<account>\\311340\\remote) are decrypted for the hex view, with the checksum redone on write
-= 游戏画面：GMP（以及 FOB 钱包）、英雄值和恶魔点数、每位 Mother Base 员工（等级、技能、部门、士气、熟练度、属性加成；有按钮可将所有人晋升为 S++ 并将士气拉满）、资源储备（带“最大制作材料”按钮）、一个开启所有 Mother Base 部门的按钮，以及 Mother Base 和生涯统计计数；存档中的其他所有变量都在“树状”中，使用游戏自己的变量名。写入时会重新完成存档的加密和校验和。Ground Zeroes 存档（Steam\userdata\<account>\311340\remote 中的 mgsv_gz_save_data_gl_en0/1）会为十六进制视图解密，写入时重做校验和
-
 Only what you already have is listed, up to 99 of each.
 = 只列出你已拥有的，每种最多 99。
 
@@ -41052,9 +41034,6 @@ Muerta
 
 Nublar
 = Nublar
-
-Opens as a career file: the save's zip is opened whole and its career, island and play time are shown; where the save has a career money table it is edited the same way as in the first game
-= 作为生涯文件打开：存档的 zip 会整体打开，并显示生涯、岛屿和游戏时间；如果存档中有生涯资金表，则按第一作相同的方式编辑
 
 Pena
 = Pena
@@ -41420,9 +41399,6 @@ sav.dat from AppData\\LocalLow\\Acid Wizard Studio\\Darkwood\\prof1 (one prof fo
 Workbench level
 = 工作台等级
 
-<name>.save from Documents\\Barotrauma\\Saves\\Multiplayer. The campaign's money, levels passed, reputation with each faction, and your hired crew's experience, salary, talent points and skills. The file holds the submarine as well; it is kept as it is. Your own character is in the <name>_CharacterData.xml beside it. Close the game first.
-= Documents\Barotrauma\Saves\Multiplayer 中的 <name>.save。可编辑战役的资金、已通过的关卡数、与各阵营的声望，以及你雇用的船员的经验、薪水、天赋点和技能。文件中也包含潜艇，会原样保留。你自己的角色在旁边的 <name>_CharacterData.xml 中。请先关闭游戏。
-
 Levels passed
 = 已通过关卡
 
@@ -41450,14 +41426,8 @@ Helm
 sav.dat (one prof folder per profile; the _bak copies are backups)
 = sav.dat（每个档案一个 prof 文件夹；_bak 副本是备份）
 
-<name>.save (<name>_CharacterData.xml beside it holds your own character)
-= <name>.save（旁边的 <name>_CharacterData.xml 保存你自己的角色）
-
 Game screen: level, experience, health, stamina and lives, karma, the day and workbench level, and every item in the backpack and hotbar by name and amount. Plain JSON, read and written in place
 = 游戏界面：等级、经验、生命、体力和生命数、业力、天数和工作台等级，以及背包和快捷栏中的每件物品（名称和数量）。纯 JSON，原地读写
-
-Game screen: the campaign's money, levels passed, reputation with each faction, and the hired crew's experience, talent points, salary and skills. The .save file (a gzip bundle of the submarine and the game session) is opened and packed again with the submarine kept as it was
-= 游戏界面：战役资金、已通过的关卡数、与各阵营的声望，以及所雇船员的经验、天赋点、薪水和技能。.save 文件（包含潜艇和游戏会话的 gzip 包）会被打开并重新打包，潜艇保持原样
 
 Boredom
 = 无聊
@@ -43820,9 +43790,6 @@ Days into the season
 
 Days left in the season
 = 本季剩余天数
-
-The newest numbered file in Documents\\Klei\\DoNotStarveTogether\\<id>\\Cluster_N\\Master\\save\\session\\<session id>. The days passed and the days into and left in the season of the world. The caves follow the day and the season of the Master world, so edit the Master file. A player's own file (health, inventory) opens on its own screen, and the .meta file beside the save keeps the old day for the server list until the game saves again. Stop the server (or the game) first.
-= Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> 中编号最新的文件。世界的已过天数，以及本季已过和剩余天数。洞穴跟随 Master 世界的天数和季节，因此请编辑 Master 的文件。玩家自己的文件（生命值、物品栏）会在单独的界面中打开，存档旁的 .meta 文件会在游戏再次保存前为服务器列表保留旧的天数。请先停止服务器（或游戏）。
 
 # Resident Evil 2 (2019)
 Counterattacks
@@ -62544,7 +62511,7 @@ Air jump
 = 空中跳跃
 
 Bond
-= 连结
+= 羁绊
 
 Campus
 = 校园
@@ -69999,7 +69966,6 @@ Zanthia
 Game screen: bonus points, state of puzzles and items
 = 游戏界面：奖励点数、谜题和物品的状态
 
-
 Game screen: journal finds and murals by chapter
 = 游戏画面：各章节的日记发现和壁画
 
@@ -70244,6 +70210,150 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 {0}: bonuses
 = {0}：加成
 
+0.sav from the save folder of StarRupture. Data points and the level and reputation of each corporation. Close the game first.
+= StarRupture 的存档文件夹 中的 0.sav。数据点以及各公司的等级和声望。请先关闭游戏。
+
+A scrolls
+= A级卷轴
+
+Aircraft set slots
+= 战机组合栏位
+
+Ashbite
+= Ashbite
+
+Assemblies finished
+= 完成的组装
+
+Attack upgrades
+= 攻击强化
+
+B scrolls
+= B级卷轴
+
+Bad endings
+= 坏结局
+
+Baseball
+= Baseball
+
+Biggest multikill
+= 最大连杀
+
+Birdstar
+= Birdstar
+
+Bolin
+= Bolin
+
+Bomb Run
+= Bomb Run
+
+Boss2
+= Boss2
+
+BuildSave_0.sav from the save folder of Belmont's Curse. Level, experience and upgrade fragments. Close the game first.
+= Belmont's Curse 的存档文件夹 中的 BuildSave_0.sav。等级、经验和强化碎片。请先关闭游戏。
+
+C scrolls
+= C级卷轴
+
+Campaign.sav from %LOCALAPPDATA%\\BANDAI NAMCO Entertainment\\ACE COMBAT 8\\Saved\\SaveGames. MRP, score and hangar slots. Close the game first.
+= %LOCALAPPDATA%\BANDAI NAMCO Entertainment\ACE COMBAT 8\Saved\SaveGames 中的 Campaign.sav。MRP、分数和机库栏位。请先关闭游戏。
+
+CareLess
+= CareLess
+
+Classy
+= Classy
+
+Clover tickets
+= 幸运草票券
+
+Cody wins
+= 科迪胜场
+
+Cody's best score
+= 科迪最高分
+
+Connor
+= Connor
+
+Continence
+= 便意
+
+Corporations
+= 公司
+
+Customize_v002.sav from the save folder of Shinobi Striker. The scrolls of each grade and your rank points. Close the game first.
+= Shinobi Striker 的存档文件夹 中的 Customize_v002.sav。各品级的卷轴和段位点数。请先关闭游戏。
+
+D scrolls
+= D级卷轴
+
+Data points
+= 数据点
+
+Defence upgrades
+= 防御强化
+
+Drakkan
+= Drakkan
+
+Extra spins
+= 额外旋转
+
+Forge material 1
+= 锻造材料1
+
+Forge material 2
+= 锻造材料2
+
+Forge material 3
+= 锻造材料3
+
+GameDataFull.json from %USERPROFILE%\\AppData\\LocalLow\\Panik\\CloverPit\\SaveData\\GameData. Clover tickets, spins and run counts. Coins are kept in a packed form and stay in the Tree. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Panik\CloverPit\SaveData\GameData 中的 GameDataFull.json。幸运草票券、旋转次数和游玩次数。硬币以打包形式保存，仅在树视图中显示。请先关闭游戏。
+
+GameSlot_0.sav from %LOCALAPPDATA%\\EnderMagnolia\\Saved\\SaveGames. Level and currencies. Close the game first.
+= %LOCALAPPDATA%\EnderMagnolia\Saved\SaveGames 中的 GameSlot_0.sav。等级和货币。请先关闭游戏。
+
+Gerald
+= Gerald
+
+Good endings
+= 好结局
+
+Health fragments
+= 生命碎片
+
+Hero experience
+= 英雄经验
+
+Highest damage
+= 最高伤害
+
+Highest island
+= 最高到达岛屿
+
+Ignus
+= Ignus
+
+Illiana
+= Illiana
+
+Intimate
+= Intimate
+
+Level 16
+= 关卡16
+
+Level 17
+= 关卡17
+
+Lofi
+= Lofi
+
 Green loot
 = 绿色战利品
 
@@ -70256,6 +70366,645 @@ Mana upgrades
 MRP
 = MRP
 
+Malik
+= Malik
+
+Mana fragments
+= 魔力碎片
+
+May wins
+= 小梅胜场
+
+May's best score
+= 小梅最高分
+
+Most gold
+= 最多金币
+
+Most purchases
+= 最多购买次数
+
+Myriath
+= Myriath
+
+Oni
+= Oni
+
+OrientalInsomniac
+= OrientalInsomniac
+
+OrientalTechno
+= OrientalTechno
+
+Player_<Steam id>.sav from the PlayerData folder of a world in %LOCALAPPDATA%\\AbioticFactor\\Saved\\SaveGames. Money, needs, health, skills and item stacks. Close the game first.
+= %LOCALAPPDATA%\AbioticFactor\Saved\SaveGames 中某个世界的 PlayerData 文件夹 中的 Player_<Steam id>.sav。金钱、需求、生命、技能和物品数量。请先关闭游戏。
+
+Plunger
+= Plunger
+
+Prismatic
+= Prismatic
+
+Rare currency
+= 稀有货币
+
+Rhodes
+= Rhodes
+
+S scrolls
+= S级卷轴
+
+SVT
+= SVT
+
+Save1.sav from %USERPROFILE%\\AppData\\LocalLow\\ArkProject\\ChronoArk. Time money and the gold kept between runs. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\ArkProject\ChronoArk 中的 Save1.sav。时间货币以及跨轮保留的金币。请先关闭游戏。
+
+SaveData from the save folder of Warhammer Survivors. Coins. Close the game first.
+= Warhammer Survivors 的存档文件夹 中的 SaveData。硬币。请先关闭游戏。
+
+SaveData.Nuts from %LOCALAPPDATA%\\ItTakesTwo. Minigame high scores and wins. The chapter you have reached stays in the Tree. Close the game first.
+= %LOCALAPPDATA%\ItTakesTwo 中的 SaveData.Nuts。小游戏最高分和胜场。已到达的章节仅在树视图中。请先关闭游戏。
+
+SaveSlot.sav from %LOCALAPPDATA%\\CrabChampions\\Saved\\SaveGames. Keys, account level and the wins and attempts of each difficulty. Close the game first.
+= %LOCALAPPDATA%\CrabChampions\Saved\SaveGames 中的 SaveSlot.sav。钥匙、账号等级以及各难度的胜场和尝试次数。请先关闭游戏。
+
+Saved money
+= 存下的钱
+
+Smokin
+= Smokin
+
+SongOfTheSea
+= SongOfTheSea
+
+Spins left
+= 剩余旋转
+
+Stages completed
+= 完成关卡数
+
+Story.slot save from the save folder of ReStory. The money in your wallet. Close the game first.
+= ReStory 的存档文件夹 中的 Story.slot。钱包里的钱。请先关闭游戏。
+
+Tank Brothers
+= Tank Brothers
+
+Time money
+= 时间货币
+
+Total MRP
+= 累计MRP
+
+Tug of War
+= Tug of War
+
+Whack-A-Cody
+= Whack-A-Cody
+
+World 0
+= 世界0
+
+Zefira
+= Zefira
+
+data.sav from the User folder inside the game's install folder. Tries for the first worlds. Close the game first.
+= 游戏安装目录的 User 文件夹 中的 data.sav。前几个世界的尝试次数。请先关闭游戏。
+
+profile.json from the save folder of House Flipper 2. Money and statistics. Close the game first.
+= House Flipper 2 的存档文件夹 中的 profile.json。金钱和统计。请先关闭游戏。
+
+save.haste from the save folder of HASTE. The health, energy and resource of the run in progress. Close the game first.
+= HASTE 的存档文件夹 中的 save.haste。当前进行中这一轮的生命、能量和资源。请先关闭游戏。
+
+save.json from Steam\\userdata\\<account>\\1337520\\remote. Totals and records across your runs. Close the game first.
+= Steam\userdata\<account>\1337520\remote 中的 save.json。所有游玩的累计数据和纪录。请先关闭游戏。
+
+slot1.rdsave from the save folder of Rhythm Doctor. The rank of each level. Close the game first.
+= Rhythm Doctor 的存档文件夹 中的 slot1.rdsave。各关卡的评级。请先关闭游戏。
+
+slot_1.lua to slot_3.lua from the save folder of Kingdom Rush 6. Gems, difficulty, items, level stars and hero experience. Close the game first.
+= Kingdom Rush 6 的存档文件夹 中的 slot_1.lua 至 slot_3.lua。宝石、难度、道具、关卡星数和英雄经验。请先关闭游戏。
+
+users.xml from the Shadow Fight 2 save folder. Coins, gems, level, experience and forge materials. Close the game first.
+= Shadow Fight 2 的存档文件夹 中的 users.xml。金币、宝石、等级、经验和锻造材料。请先关闭游戏。
+
+Game screen: MRP, score and aircraft set slots. The packed save is unpacked and its checksum written again
+= 游戏画面：MRP、分数和战机组合栏位。打包的存档会被解开，校验和重新写入
+
+Game screen: clover tickets, spins and run counts. The save's XOR encryption is removed and put back on save
+= 游戏画面：幸运草票券、旋转次数和游玩次数。去除存档的 XOR 加密，保存时重新加上
+
+Game screen: coins, gems, level, experience and forge materials
+= 游戏画面：金币、宝石、等级、经验和锻造材料
+
+Game screen: data points and each corporation's level and reputation
+= 游戏画面：数据点以及各公司的等级和声望
+
+Game screen: gems, difficulty, items, level stars and hero experience
+= 游戏画面：宝石、难度、道具、关卡星数和英雄经验
+
+Game screen: health, energy and resource of the run
+= 游戏画面：本轮的生命、能量和资源
+
+Game screen: keys, account level and the record of each difficulty
+= 游戏画面：钥匙、账号等级和各难度的战绩
+
+Game screen: level and currencies
+= 游戏画面：等级和货币
+
+Game screen: level, experience and upgrade fragments
+= 游戏画面：等级、经验和强化碎片
+
+Game screen: money, needs, health, skills and item stacks
+= 游戏画面：金钱、需求、生命、技能和物品数量
+
+Game screen: scrolls and rank points
+= 游戏画面：卷轴和段位点数
+
+Game screen: the high scores and wins of the minigames
+= 游戏画面：小游戏最高分和胜场
+
+Game screen: the money in your wallet
+= 游戏画面：钱包里的钱
+
+Game screen: the rank of each level
+= 游戏画面：各关卡的评级
+
+Game screen: time money and the saved gold
+= 游戏画面：时间货币和保存的金币
+
+Game screen: totals and records across your runs
+= 游戏画面：所有游玩的累计数据和纪录
+
+Game screen: tries on the first worlds
+= 游戏画面：前几个世界的尝试次数
+
+Game screen: your coins
+= 游戏画面：你的硬币
+
+(open the file with the file browser)
+= （请用文件浏览器打开该文件）
+
+RhythmWeightlifter
+= RhythmWeightlifter
+
+OrientalDubstep
+= OrientalDubstep
+
+IntimateH
+= IntimateH
+
+GongXi
+= GongXi
+
+Unreachable
+= Unreachable
+
+Pomeranian
+= Pomeranian
+
+SongOfTheSeaH
+= SongOfTheSeaH
+
+BeansHopper
+= BeansHopper
+
+MeetAndTweet
+= MeetAndTweet
+
+Lounge
+= Lounge
+
+ClassyH
+= ClassyH
+
+DistantDuet
+= DistantDuet
+
+DistantDuetH
+= DistantDuetH
+
+Lesmis
+= Lesmis
+
+BlackestLuxuryCar
+= BlackestLuxuryCar
+
+Heldbeats
+= Heldbeats
+
+Unbeatable
+= Unbeatable
+
+Invisible
+= Invisible
+
+InvisibleH
+= InvisibleH
+
+Steinway
+= Steinway
+
+KnowYou
+= KnowYou
+
+Murmurs
+= Murmurs
+
+SparkLine
+= SparkLine
+
+InsomniacHard
+= InsomniacHard
+
+LuckyBreak
+= LuckyBreak
+
+Freezeshot
+= Freezeshot
+
+VividStasis
+= VividStasis
+
+FreezeshotH
+= FreezeshotH
+
+AthleteTherapy
+= AthleteTherapy
+
+StevensonsTango
+= StevensonsTango
+
+AthleteFinale
+= AthleteFinale
+
+HaileyDuet
+= HaileyDuet
+
+Beatblock
+= Beatblock
+
+EdegaRave
+= EdegaRave
+
+PaigesReckoning
+= PaigesReckoning
+
+Blurred
+= Blurred
+
+Bitterness
+= Bitterness
+
+Save1.sav to Save3.sav and AutoSave.sav from the game's SaveGames folder. Gold, health, courage, level and experience. Close the game first.
+= 游戏 SaveGames 文件夹中的 Save1.sav 至 Save3.sav 和 AutoSave.sav。金币、生命值、勇气、等级和经验。请先关闭游戏。
+
+Max courage
+= 勇气上限
+
+Auto04.sav and the other slots from the DXMTS\Saved\SaveGames folder. Money, points and item counts. Close the game first.
+= DXMTS\Saved\SaveGames 文件夹中的 Auto04.sav 及其他存档位。金钱、点数和物品数量。请先关闭游戏。
+
+Element release points
+= 元素释放点数
+
+Mercenary rank points
+= 佣兵等级点数
+
+Healing items
+= 回复道具
+
+Camp items
+= 营地道具
+
+NorGame.sav from the game's SaveGames folder. Currency and slime tokens. Close the game first.
+= 游戏 SaveGames 文件夹中的 NorGame.sav。货币和粘液代币。请先关闭游戏。
+
+Currency earned
+= 已获得货币
+
+Currency spent
+= 已花费货币
+
+Slime tokens
+= 粘液代币
+
+savefileA, savefileB and savefileC from the game's Saves folder. Items carried and run statistics. Close the game first.
+= 游戏 Saves 文件夹中的 savefileA、savefileB 和 savefileC。携带的物品和游戏统计。请先关闭游戏。
+
+The .json.gz files in the ktsav folders of the game's saves folder. Health and ammunition. Close the game first.
+= 游戏 saves 文件夹内各 ktsav 文件夹中的 .json.gz 文件。生命值和弹药。请先关闭游戏。
+
+Ammo type 2
+= 弹药类型 2
+
+Ammo type 3
+= 弹药类型 3
+
+Ammo type 4
+= 弹药类型 4
+
+Ammo type 5
+= 弹药类型 5
+
+Ammo type 6
+= 弹药类型 6
+
+The .tres save named after your character. Skill ranks. Close the game first.
+= 以角色命名的 .tres 存档。技能等级。请先关闭游戏。
+
+Db.xml from the Daedalic Entertainment GmbH\Skyhill\Savegames folder. Health, food, level and skill points. Close the game first.
+= Daedalic Entertainment GmbH\Skyhill\Savegames 文件夹中的 Db.xml。生命值、食物、等级和技能点。请先关闭游戏。
+
+Max food
+= 食物上限
+
+savegame1.save and the other slots from the game's save folder. Money and the levels of the active party. Close the game first.
+= 游戏存档文件夹中的 savegame1.save 及其他存档位。金钱和出战队伍的等级。请先关闭游戏。
+
+Active party
+= 出战队伍
+
+Class level
+= 职业等级
+
+Slot1_m0.sav and its neighbours from the slot folders in the game's SaveGames folder. Gold. Close the game first.
+= 游戏 SaveGames 文件夹内各存档位文件夹中的 Slot1_m0.sav 及相邻文件。金币。请先关闭游戏。
+
+release_state.txt and the other state files from the game's dialogic saves folder. Health and coins. Close the game first.
+= 游戏 dialogic saves 文件夹中的 release_state.txt 及其他存档位。生命值和硬币。请先关闭游戏。
+
+Coins (chapter 2)
+= 硬币（第 2 章）
+
+progressdata.json from the game's save folder. Levels finished, stars and plush toys. Close the game first.
+= 游戏存档文件夹中的 progressdata.json。已完成关卡、星星和毛绒玩具。请先关闭游戏。
+
+Plush toys
+= 毛绒玩具
+
+Slot1.es3 from the game's save folder. Money. Close the game first.
+= 游戏存档文件夹中的 Slot1.es3。金钱。请先关闭游戏。
+
+yg0.save and the other slots from the game's save folder. Cookies, fish and the cats' health. Close the game first.
+= 游戏存档文件夹中的 yg0.save 及其他存档位。饼干、鱼和猫咪的生命值。请先关闭游戏。
+
+Health (cat 1)
+= 生命值（猫 1）
+
+Health (cat 2)
+= 生命值（猫 2）
+
+saveData.sav from the game's save folder. Driver level and experience. Close the game first.
+= 游戏存档文件夹中的 saveData.sav。司机等级和经验。请先关闭游戏。
+
+roster.xml from the game's save folder. The experience of every trooper. Close the game first.
+= 游戏存档文件夹中的 roster.xml。每名队员的经验。请先关闭游戏。
+
+SG_SaveSlotData_Slot1.sav and the other slots from the game's SaveGames folder. Each level's progress and deaths. Close the game first.
+= 游戏 SaveGames 文件夹中的 SG_SaveSlotData_Slot1.sav 及其他存档位。每个关卡的进度和死亡次数。请先关闭游戏。
+
+Bandage
+= 绷带
+
+Game screen: health and coins
+= 游戏界面：生命值和硬币
+
+Game screen: driver level and experience
+= 游戏界面：司机等级和经验
+
+Game screen: gold, health, courage, level and experience
+= 游戏界面：金币、生命值、勇气、等级和经验
+
+Game screen: money, element release points, mercenary rank points and item counts
+= 游戏界面：金钱、元素释放点数、佣兵等级点数和物品数量
+
+Game screen: the experience and missions won of every trooper
+= 游戏界面：每名队员的经验和胜利任务数
+
+Game screen: health and ammunition
+= 游戏界面：生命值和弹药
+
+Game screen: currency earned and spent, and slime tokens
+= 游戏界面：已获得和已花费的货币以及粘液代币
+
+Game screen: money and the levels of the active party
+= 游戏界面：金钱和出战队伍的等级
+
+Game screen: health, food, level, experience and skill points
+= 游戏界面：生命值、食物、等级、经验和技能点
+
+Game screen: each level's completion, bandage and deaths
+= 游戏界面：每个关卡的通关情况、绷带和死亡次数
+
+Game screen: skill ranks
+= 游戏界面：技能等级
+
+Game screen: the items you carry, loaded ammo and run statistics
+= 游戏界面：携带的物品、已装填弹药和游戏统计
+
+Game screen: levels completed, last level and plush toys
+= 游戏界面：已完成关卡、最后关卡和毛绒玩具
+
+Game screen: cookies, fish and the cats' health
+= 游戏界面：饼干、鱼和猫咪的生命值
+
+<name>.save from Documents\Barotrauma\Saves\Multiplayer. The campaign's money, levels passed, reputation with each faction, and your hired crew's experience, salary, talent points and skills. The file holds the submarine as well; it is kept as it is. The players of a multiplayer campaign are in the <name>_CharacterData.xml beside it, which has its own screen. Close the game first.
+= Documents\Barotrauma\Saves\Multiplayer 中的 <name>.save。可编辑战役的资金、已通过的关卡数、与各阵营的声望，以及你雇用的船员的经验、薪水、天赋点和技能。文件中也包含潜艇，会原样保留。多人战役的玩家在旁边的 <name>_CharacterData.xml 中，该文件有自己的界面。请先关闭游戏。
+
+<name>.save, <name>_CharacterData.xml (the players of a multiplayer campaign)
+= <name>.save、<name>_CharacterData.xml（多人战役的玩家）
+
+<name>_CharacterData.xml from Documents\Barotrauma\Saves\Multiplayer, beside the campaign's .save file. Every player's money, experience, talent points and skills, and what they carry. A skill goes up to 100, quality from 0 to 3. Close the game first.
+= Documents\Barotrauma\Saves\Multiplayer 中的 <name>_CharacterData.xml，位于战役的 .save 文件旁边。每位玩家的金钱、经验、天赋点和技能，以及携带的物品。技能最高 100，品质为 0 到 3。请先关闭游戏。
+
+A player's own file: health, hunger, sanity, temperature and wetness, the inventory and worn backpack (add, swap or remove items, repair gear, freshen food, full stacks of crafting materials) and the recipes learned. The world file: the season, the days passed and left in it, and every chest
+= 玩家文件：生命值、饥饿值、理智值、体温和潮湿度，物品栏和穿戴的背包（添加、更换或移除物品，修复装备，恢复食物新鲜度，材料堆满），以及已学会的配方。世界文件：季节、本季已过和剩余的天数，以及每个箱子
+
+A save from %LOCALAPPDATA%\Medieval_Dynasty\Saved\SaveGames, from version 2 of the game on. Every player's needs, skills and bag, the village storage, your villagers, the season, the technology points and the world rules. Coins are in the bag. Close the game first.
+= 来自 %LOCALAPPDATA%\Medieval_Dynasty\Saved\SaveGames 的存档，适用于游戏第 2 版及以后。每位玩家的需求、技能和背包，村庄仓库，你的村民、季节、科技点数以及世界规则。硬币在背包里。请先关闭游戏。
+
+A season you pick starts on its first day.
+= 选定的季节从第一天开始。
+
+Adachi
+= 足立
+
+Adventure items
+= 冒险模式的物品
+
+Adventure places and bosses
+= 冒险模式的地点和首领
+
+Archetype levels
+= 原型等级
+
+Best time (ms)
+= 最佳用时（毫秒）
+
+Boosts left
+= 剩余加速次数
+
+Campaign items
+= 战役的物品
+
+Campaign places and bosses
+= 战役的地点和首领
+
+Can Quest, stage {0}
+= Can Quest，第 {0} 关
+
+Careers and sandboxes from %USERPROFILE%\Saved Games\Frontier Developments\Jurassic World Evolution 2. The money of every park you have opened and how much of each species' genome is known: 100 lets you make the species as if every fossil had been found. Close the game first.
+= %USERPROFILE%\Saved Games\Frontier Developments\Jurassic World Evolution 2 中的生涯和沙盒存档。你开放过的每个公园的资金，以及每个物种基因组的已知程度：达到 100 就能像找齐所有化石一样培育该物种。请先关闭游戏。
+
+Chitose
+= 千岁
+
+CommanderSlot000.sav from %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames. The officers of your station: their trait, missions, years of service and stress. Stress runs from 0 to 1 and is only in the file for officers who have some. Close the game first.
+= %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames 中的 CommanderSlot000.sav。你警局里的队员：特性、任务数、服役年数和压力。压力为 0 到 1，只有承受压力的队员才会写在文件里。请先关闭游戏。
+
+Crazy Delivery, course {0}
+= Crazy Delivery，路线 {0}
+
+Fills Ichiban's bond with every party member as far as it goes now. The drink links and party talks stay to be seen.
+= 把春日与每位同伴的羁绊提升到目前能达到的上限。羁绊剧情和队伍对话仍然可以观看。
+
+Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Base staff member (rank, skill, section, morale, proficiency, stat bonus; buttons to promote everyone to S++ and max morale), resource stockpiles with a Max crafting materials button, a button to open every Mother Base section, and the Mother Base and lifetime-statistics counters; every other variable in the save is in the Tree under the game's own variable names. The save's encryption and checksum are redone on write
+= 游戏界面：GMP（以及 FOB 钱包）、英雄点数和恶魔点数、Mother Base 的每位员工（等级、技能、部门、士气、熟练度、属性加成；带有将所有人晋升为 S++ 和士气拉满的按钮）、带有“制作材料拉满”按钮的资源储备、开放所有 Mother Base 部门的按钮，以及 Mother Base 和累计统计计数器；存档中的其他所有变量都以游戏自身的变量名显示在树状视图中。存档的加密和校验和会在写入时重新处理
+
+Game screen: Ichiban's and Kiryu's money, everyone's level, bond and job levels, your Sujimon and the best scores of the minigames. The save is decrypted, with its checksum kept right
+= 游戏界面：春日和桐生的金钱，所有人的等级、羁绊和职业等级，你的 Sujimon 以及小游戏最高分。存档会解密，校验和保持正确
+
+Game screen: every character's traits and trait points, archetype levels, materials, consumables, and the levels of weapons, mutators and relic fragments. World files: the difficulty of the campaign and the adventure, and what each area rolled
+= 游戏界面：每个角色的特质和特质点数、原型等级、材料、消耗品，以及武器、突变因子和遗物碎片的等级。世界文件：战役和冒险模式的难度，以及每个区域随机到的内容
+
+Game screen: money, the upgrades of the Goromaru and the best scores of the minigames. The save is decrypted, with its checksum kept right
+= 游戏界面：金钱、Goromaru 号的强化以及小游戏最高分。存档会解密，校验和保持正确
+
+Game screen: the best rating, best time and times completed of every mission (LevelStats.sav), and the missions and grades that open rewards (MetaGameProfile.sav). Commander mode (CommanderSlot000.sav): every officer's trait, missions, years of service and stress
+= 游戏界面：每个任务的最佳评分、最佳时间和完成次数（LevelStats.sav），以及解锁奖励的任务和评级（MetaGameProfile.sav）。指挥官模式（CommanderSlot000.sav）：每名队员的特性、任务数、服役年数和压力
+
+Game screen: the best score and best time of every mission, on normal and on hard. The save's encryption and checksum are redone on write
+= 游戏界面：每个任务在普通和困难难度下的最高分和最佳用时。存档的加密和校验和会在写入时重新处理
+
+Game screen: the campaign's money, levels passed, reputation with each faction, and the hired crew's experience, talent points, salary and skills. The players of a multiplayer campaign: money, experience, talent points, skills and what they carry. The .save file (a gzip bundle of the submarine and the game session) is opened and packed again with the submarine kept as it was
+= 游戏界面：战役资金、已通过的关卡数、与各阵营的声望，以及所雇船员的经验、天赋点、薪水和技能。多人战役的玩家：金钱、经验、天赋点、技能和携带的物品。.save 文件（包含潜艇和游戏会话的 gzip 包）会被打开并重新打包，潜艇保持原样
+
+Game screen: the money of every park you have opened and how much of each species' genome is known; rating, guests, appeal and profit are shown. The file's checksum is written again
+= 游戏界面：你开放过的每个公园的资金，以及每个物种基因组的已知程度；评分、游客、吸引力和利润仅供查看。文件的校验和会重新写入
+
+Genomes (%)
+= 基因组 (%)
+
+Golf, bingo
+= 高尔夫，宾果
+
+Golf, closest to the pin (easy)
+= 高尔夫，最近洞（简单）
+
+Golf, closest to the pin (hard)
+= 高尔夫，最近洞（困难）
+
+Golf, closest to the pin (normal)
+= 高尔夫，最近洞（普通）
+
+Goromaru
+= Goromaru
+
+Guests
+= 游客
+
+Ichiban
+= 春日
+
+Ichiban's money (¥)
+= 春日的金钱(¥)
+
+Job is the level of the job a character joined with, Hero for Ichiban.
+= “职业”是角色入队时所带职业的等级，春日的是勇者。
+
+Joongi Han
+= 韩俊基
+
+MGSV_GZ_Save_Data_GL_EN0 and MGSV_GZ_Save_Data_GL_EN1 from Steam\userdata\<your id>\311340\remote. The best score and best time of every mission you have cleared, on normal and on hard. A time is in milliseconds: 90000 is a minute and a half. Close the game first.
+= Steam\userdata\<your id>\311340\remote 中的 MGSV_GZ_Save_Data_GL_EN0 和 MGSV_GZ_Save_Data_GL_EN1。你完成过的每个任务在普通和困难难度下的最高分和最佳用时。时间以毫秒为单位：90000 就是一分半钟。请先关闭游戏。
+
+Mad Batting, course {0}
+= Mad Batting，路线 {0}
+
+Max every bond
+= 所有羁绊拉满
+
+Mutators
+= 突变因子
+
+Nanba
+= 难波
+
+Parks
+= 公园
+
+Profit
+= 利润
+
+Raise every Sujimon to level 50
+= 所有 Sujimon 升到 50 级
+
+Raise to 50
+= 升到 50
+
+Rating (%)
+= 评分 (%)
+
+Relic fragments
+= 遗物碎片
+
+Reward share (%)
+= 奖励分成 (%)
+
+Saeko
+= 纱荣子
+
+Season and technology
+= 季节与科技
+
+Seonhee
+= 成熙
+
+Sets the level of every Sujimon you have caught to 50, with the experience that goes with it.
+= 把你捕获的每只 Sujimon 设为 50 级，经验也相应调整。
+
+Sicko Snap, course {0}
+= Sicko Snap，路线 {0}
+
+Sujimon
+= Sujimon
+
+The newest numbered file in Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id>. The season of the world, the days passed and left in it, and what every chest holds. The caves follow the day and the season of the Master world, so edit the Master file. A player's own file (health, inventory) opens on its own screen, and the .meta file beside the save keeps the old day for the server list until the game saves again. Stop the server (or the game) first.
+= Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> 中编号最新的文件。世界的季节、本季已过和剩余的天数，以及每个箱子里的物品。洞穴跟随 Master 世界的天数和季节，因此请编辑 Master 的文件。玩家自己的文件（生命值、物品栏）会在单独的界面中打开，存档旁的 .meta 文件会在游戏再次保存前为服务器列表保留旧的天数。请先停止服务器（或游戏）。
+
+The traits of a character take {0} points at most. Lower another one first.
+= 一个角色的特质最多能用 {0} 点。请先降低另一项。
+
+Tomizawa
+= 富泽
+
+Trait unlocked
+= 特性已解锁
+
+Years in SWAT
+= SWAT 服役年数
+
+Zhao
+= 赵
+
+profile.sav from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, in the folder named after your account. With more than one character, each entry starts with the character's number. Close the game first.
+= %LOCALAPPDATA%\Remnant2\Saved\SaveGames 下以你的账号命名的文件夹中的 profile.sav。如果有多个角色，每个条目以角色编号开头。请先关闭游戏。
+
+save_0.sav, save_1.sav and so on from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, in the folder named after your account: one file for each character. Shows the places, bosses and items that the campaign and the adventure rolled, and the area each is in. A new difficulty counts for the world as it is, without a new roll. Close the game first.
+= %LOCALAPPDATA%\Remnant2\Saved\SaveGames 下以你的账号命名的文件夹中的 save_0.sav、save_1.sav 等，每个角色一个文件。显示战役和冒险模式随机到的地点、首领和物品，以及它们所在的区域。新的难度直接用于当前的世界，不会重新随机。请先关闭游戏。
+
 Total MRP
 = 累计 MRP
 
@@ -70267,9 +71016,6 @@ Toilet paper
 
 Premium coins
 = 高级货币
-
-Game screen: money and total money
-= 游戏界面：金钱和累计金钱
 
 Game screen: coins, health and drinks
 = 游戏界面：硬币、生命值和饮品

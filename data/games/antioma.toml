@@ -1,0 +1,14 @@
+name = "Antioma"
+tab = "Progress"
+accent = [100, 130, 110]
+kind = "Godot binary save (store_var)"
+markers = ["/variables/Items/coins_S2", "/variables/health"]
+subtitle = "release_state.txt and the other state files from the game's dialogic saves folder. Health and coins. Close the game first."
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Health", "/variables/health"],
+    ["Coins", "/variables/Items/coins"],
+    ["Coins (chapter 2)", "/variables/Items/coins_S2"],
+]
