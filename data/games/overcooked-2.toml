@@ -1,0 +1,28 @@
+name = "Overcooked! 2"
+tab = "Levels"
+accent = [230, 110, 60]
+markers = ["/=?m_What=OC2GSGD/m_Entries", "/^m_Keys=LastLevelEntered/m_Entries"]
+subtitle = "CoopSlot_SaveFile_0.save from AppData\\LocalLow\\Team17\\Overcooked2\\<Steam ID>. The score, stars and state of every level. The DLC files hold the expansions. Close the game first."
+
+[[sections]]
+title = "Progress"
+rows = [
+    ["Last level entered", "/^m_Keys=LastLevelEntered/m_Entries/m_JSON/m_Value"],
+    ["New Game Plus", "/^m_Keys=NewGamePlusEnabled/m_Entries/m_JSON/m_Value"],
+]
+
+[[tables]]
+title = "Levels"
+path = "/m_Entries"
+name = ["/m_JSON/m_Value/0"]
+cols = [
+    ["Completed", "/m_JSON/m_Value/1"],
+    ["Unlocked", "/m_JSON/m_Value/2"],
+    ["Shown on the map", "/m_JSON/m_Value/3"],
+    ["Best score", "/m_JSON/m_Value/4"],
+    ["Stars", "/m_JSON/m_Value/6"],
+    ["New Game Plus", "/m_JSON/m_Value/8"],
+]
+names = [
+    ["#", "Level {0}"],
+]

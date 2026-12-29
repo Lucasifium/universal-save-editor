@@ -72792,6 +72792,420 @@ Leaflets
 switchini.txt (title id 0100B4D012490000)
 = switchini.txt（タイトルID 0100B4D012490000）
 
+Attack bonus
+= 攻撃ボーナス
+
+Defense bonus
+= 防御ボーナス
+
+HP bonus
+= HPボーナス
+
+Magic attack bonus
+= 魔法攻撃ボーナス
+
+Magic defense bonus
+= 魔法防御ボーナス
+
+Bunnies
+= ウサギ
+
+Critical rate
+= 会心率
+
+Guard rate
+= ガード率
+
+Dark Eco
+= Dark Eco
+
+Light Eco
+= Light Eco
+
+Eco
+= Eco
+
+Precursor Orbs
+= Precursor Orbs
+
+Skull Gems
+= Skull Gems
+
+Scatter Gun
+= Scatter Gun
+
+Vulcan Fury
+= Vulcan Fury
+
+Peace Maker
+= Peace Maker
+
+Power Orbs
+= Power Orbs
+
+Fire Rod
+= ファイアロッド
+
+Ice Rod
+= アイスロッド
+
+Tornado Rod
+= トルネードロッド
+
+Flying
+= 飛行
+
+Reason
+= 理学
+
+Green Stars
+= グリーンスター
+
+Stamp
+= スタンプ
+
+Special Cup
+= スペシャルカップ
+
+Health (4 per heart)
+= 体力（ハート1個につき4）
+
+Mario and Luigi
+= マリオとルイージ
+
+Monster Guts
+= 魔物のキモ
+
+Monster Horns
+= 魔物のツノ
+
+Monster Tails
+= 魔物のシッポ
+
+Most flower points
+= 最大フラワーポイント
+
+Party Points
+= パーティポイント
+
+Trophies and reports
+= トロフィーと報告書
+
+Sets every material to 999, the most the game holds. Food, trophies and reports stay as they are.
+= すべての素材をゲームの上限である999にします。食べ物、トロフィー、報告書はそのままです。
+
+This is an encrypted Overcooked! 2 save. Open it from its own folder (Overcooked2\\<Steam ID>) or enter your Steam ID (17 digits) in Tools › Decrypt with password.
+= Overcooked! 2の暗号化されたセーブです。元のフォルダー（Overcooked2\\<Steam ID>）から開くか、「ツール › パスワードで復号」にSteam ID（17桁）を入力してください。
+
+bank0.bin inside the save folder
+= セーブフォルダー内のbank0.bin
+
+Game screen: Precursor Orbs
+= ゲーム画面：Precursor Orbs
+
+Game screen: Precursor Orbs, Skull Gems, Dark Eco and Light Eco
+= ゲーム画面：Precursor Orbs、Skull Gems、Dark Eco、Light Eco
+
+Game screen: Precursor Orbs, Skull Gems, Dark Eco and the ammo of all four guns
+= ゲーム画面：Precursor Orbs、Skull Gems、Dark Eco、4種類の銃の弾薬
+
+Game screen: coins and Power Orbs, also of Donkey Kong Adventure
+= ゲーム画面：コインとPower Orbs（Donkey Kong Adventureの分も）
+
+Game screen: coins and Star Bits
+= ゲーム画面：コインとスターピース
+
+Game screen: coins, Frog Coins, flower points, and every party member's level, experience, HP, stats and stat bonuses
+= ゲーム画面：コイン、カエルコイン、フラワーポイント、仲間全員のレベル、経験値、HP、能力値、能力ボーナス
+
+Game screen: coins, each brother's HP, BP, stats, bonus points and experience, items, pants, badges, accessories and beans
+= ゲーム画面：コイン、兄弟それぞれのHP、BP、能力値、ボーナスポイント、経験値、アイテム、ズボン、バッジ、アクセサリー、豆
+
+Game screen: gold, every unit's level, HP, stats, motivation and skill levels, and the convoy with uses left; each stat stops at that character's own limit
+= ゲーム画面：所持金、各ユニットのレベル、HP、能力値、やる気、技能レベル、輸送隊の品と残り使用回数。能力値はそれぞれのキャラクターの上限まで
+
+Game screen: gold, renown, everyone's level and stat bonuses, and the items you carry
+= ゲーム画面：所持金、名声、全員のレベルと能力ボーナス、持っているアイテム
+
+Game screen: health, keys, matches, Firecrackers, equipment, eggs and bunnies of every save slot, and the figurines
+= ゲーム画面：各スロットの体力、鍵、マッチ、爆竹、装備、卵、ウサギ、それにフィギュア
+
+Game screen: rupees and health
+= ゲーム画面：ルピーと体力
+
+Game screen: rupees, every character's level, food, materials and trophies by name, with Max crafting materials (999 each)
+= ゲーム画面：ルピー、各キャラクターのレベル、食べ物、素材、トロフィーの名前つき一覧、素材を最大にするボタン（各999）
+
+Game screen: rupees, heart containers, monster parts, items and their upgrades, and bottles
+= ゲーム画面：ルピー、ハートの器、魔物の素材、アイテムとその強化、ビン
+
+Game screen: the Green Stars and stamp of every level, and lives and coins in Wii U saves
+= ゲーム画面：各コースのグリーンスターとスタンプ、Wii Uのセーブでは残り人数とコインも
+
+Game screen: the Party Points you spend in the shop
+= ゲーム画面：お店で使うパーティポイント
+
+Game screen: the characters and costumes you own, and the Special Cup
+= ゲーム画面：持っているキャラクターとコスチューム、スペシャルカップ
+
+A SMR_Save file from the game's save folder. Coins, Frog Coins, flower points and the party. Close the emulator first.
+= ゲームのセーブフォルダーにあるSMR_Saveファイルです。コイン、カエルコイン、フラワーポイント、仲間を編集できます。先にエミュレーターを閉じてください。
+
+AnimalWell.sav from AppData\LocalLow\Billy Basso\Animal Well. Every slot in use has its own column. Close the game first.
+= AppData\LocalLow\Billy Basso\Animal WellにあるAnimalWell.savです。使用中のスロットごとに列があります。先にゲームを閉じてください。
+
+CoopSlot_SaveFile_0.save from AppData\LocalLow\Team17\Overcooked2\<Steam ID>. The score, stars and state of every level. The DLC files hold the expansions. Close the game first.
+= AppData\LocalLow\Team17\Overcooked2\<Steam ID>にあるCoopSlot_SaveFile_0.saveです。各レベルのスコア、星、状態を編集できます。DLCのファイルには拡張コンテンツが入っています。先にゲームを閉じてください。
+
+GameData.bin from the Wii U or Switch version. Green Stars and stamps of every level. Close the emulator first.
+= Wii U版またはSwitch版のGameData.binです。各コースのグリーンスターとスタンプを編集できます。先にエミュレーターを閉じてください。
+
+ML1_001.sav to ML1_003.sav, one for each slot. Coins, the brothers, items, gear and beans. Close the emulator first.
+= ML1_001.savからML1_003.savまで、スロットごとに1つです。コイン、兄弟、アイテム、装備、豆を編集できます。先にエミュレーターを閉じてください。
+
+One save slot (Save_0.bin to Save_2.bin). Rupees, hearts, monster parts, items and bottles. Close the emulator first.
+= セーブスロット1つ分です（Save_0.binからSave_2.bin）。ルピー、ハート、魔物の素材、アイテム、ビンを編集できます。先にエミュレーターを閉じてください。
+
+One save slot (bank0.bin and up) of the save folder. Close the emulator first.
+= セーブフォルダー内のスロット1つ分です（bank0.bin以降）。先にエミュレーターを閉じてください。
+
+RKB1_Slot.SAVE to RKB3_Slot.SAVE, and the _DK_ files for Donkey Kong Adventure. Coins and Power Orbs. Close the emulator first.
+= RKB1_Slot.SAVEからRKB3_Slot.SAVE、Donkey Kong Adventureは_DK_のファイルです。コインとPower Orbsを編集できます。先にエミュレーターを閉じてください。
+
+SHK_SaveFile0_Slot0_Slot.SAVE and the other slots. Coins and Star Bits. Close the emulator first.
+= SHK_SaveFile0_Slot0_Slot.SAVEとほかのスロットです。コインとスターピースを編集できます。先にエミュレーターを閉じてください。
+
+UCSAVEFILE.DAT and the numbered files beside it. Gold, renown, everyone's level and stat bonuses, and the items you carry. Close the emulator first.
+= UCSAVEFILE.DATと、同じ場所にある番号つきのファイルです。所持金、名声、全員のレベルと能力ボーナス、持っているアイテムを編集できます。先にエミュレーターを閉じてください。
+
+account.sav from the game's save data. The characters and costumes you own, and the Special Cup. Close the emulator first.
+= ゲームのセーブデータにあるaccount.savです。持っているキャラクターとコスチューム、スペシャルカップを編集できます。先にエミュレーターを閉じてください。
+
+buffer_save.dat from the game's save folder. The Party Points you spend in the shop. Close the emulator first.
+= ゲームのセーブフォルダーにあるbuffer_save.datです。お店で使うパーティポイントを編集できます。先にエミュレーターを閉じてください。
+
+main.bin of one save slot (slot00, file00). Rupees and health. Close the emulator first.
+= セーブスロット1つ分のmain.binです（slot00、file00）。ルピーと体力を編集できます。先にエミュレーターを閉じてください。
+
+slot00 to slot24. Gold, every unit's level, stats and skill levels, and the convoy. Each stat stops at that character's own limit. Close the emulator first.
+= slot00からslot24です。所持金、各ユニットのレベル、能力値、技能レベル、輸送隊を編集できます。能力値はそれぞれのキャラクターの上限までです。先にエミュレーターを閉じてください。
+
+svdt from the game's save folder. Rupees, every character's level, food, materials and trophies. Close the emulator first.
+= ゲームのセーブフォルダーにあるsvdtです。ルピー、各キャラクターのレベル、食べ物、素材、トロフィーを編集できます。先にエミュレーターを閉じてください。
+
+Game screen: raw material, Pup Drive and every item in the pack
+= ゲーム画面：シザイ、ヤルキ、持ち物のすべてのアイテム
+
+single.sav from a slot's folder. Raw material, Pup Drive and everything in the pack. Close the emulator first.
+= セーブスロットのフォルダーにある single.sav。シザイ、ヤルキ、持ち物のすべて。先にエミュレーターを閉じてください。
+
+Raw material
+= シザイ
+
+Pup Drive
+= ヤルキ
+
+Aeion
+= エイオン
+
+Maximum Aeion
+= エイオンの上限
+
+Super Missiles
+= スーパーミサイル
+
+Maximum Super Missiles
+= スーパーミサイルの上限
+
+Super Sea Snails
+= スーパーサザエ
+
+Octo Valley
+= タコツボバレー
+
+Power Eggs
+= イクラ
+
+Hero Shot
+= ヒーローシューター
+
+Ink tank
+= インクタンク
+
+Splat Bomb
+= スプラッシュボム
+
+Burst Bomb
+= クイックボム
+
+Ability 1
+= ギアパワー1
+
+Ability 2
+= ギアパワー2
+
+Ability 3
+= ギアパワー3
+
+Home loan
+= 家のローン
+
+Town hall donations
+= 役場への寄付
+
+Nook Points
+= たぬきポイント
+
+Neighbors
+= ご近所さん
+
+Adventure log
+= 冒険の書
+
+Quick save
+= 中断の書
+
+Game screen: energy, missiles, Super Missiles, Power Bombs and every ability of all three slots
+= ゲーム画面：3つのスロットのエネルギー、ミサイル、スーパーミサイル、パワーボムとすべての能力
+
+Game screen: energy, missiles, Power Bombs, security level and every ability of all three slots
+= ゲーム画面：3つのスロットのエネルギー、ミサイル、パワーボム、セキュリティレベルとすべての能力
+
+Game screen: energy, Aeion, missiles, Power Bombs and every ability
+= ゲーム画面：エネルギー、エイオン、ミサイル、パワーボムとすべての能力
+
+Game screen: Rupees and all 67 materials
+= ゲーム画面：ルピーと全67種の素材
+
+Game screen: money, level, rank, Octo Valley upgrades and gear abilities
+= ゲーム画面：おカネ、ランク、ウデマエ、タコツボバレーの強化とギアパワー
+
+Game screen: bells, Nook Points, pockets, the home loan and friendships
+= ゲーム画面：ベル、たぬきポイント、持ち物、家のローンと仲良し度
+
+Game screen: gold, mini medals, skill points and the whole bag
+= ゲーム画面：ゴールド、ちいさなメダル、スキルポイントとふくろの中身
+
+The cartridge save of the American or European game. Bells, Nook Points and pockets of every resident, the home loan and how much each neighbor likes you. Close the emulator first.
+= 米国版か欧州版のカートリッジのセーブ。住人ごとのベル、たぬきポイント、持ち物、家のローン、ご近所さんとの仲良し度。先にエミュレーターを閉じてください。
+
+The cartridge save of the DS game. Gold, mini medals, everyone's skill points to spend and what is in the bag. Close the emulator first.
+= DS版カートリッジのセーブ。ゴールド、ちいさなメダル、全員の残りスキルポイント、ふくろの中身。先にエミュレーターを閉じてください。
+
+The cartridge save of the American or European game, from an emulator or a cartridge reader. Every slot in use has its own column. Close the emulator first.
+= 米国版か欧州版のカートリッジのセーブ。エミュレーターか吸い出し機のもの。使用中のスロットごとに列があります。先にエミュレーターを閉じてください。
+
+common.bmssv in a profile folder. Energy, Aeion, missiles, Power Bombs, suits, beams and abilities. Close the emulator first.
+= profileフォルダーのcommon.bmssv。エネルギー、エイオン、ミサイル、パワーボム、スーツ、ビーム、能力。先にエミュレーターを閉じてください。
+
+The cartridge save of the Game Boy Advance game, from an emulator or a cartridge reader. Every slot in use has its own column. Close the emulator first.
+= ゲームボーイアドバンス版カートリッジのセーブ。エミュレーターか吸い出し機のもの。使用中のスロットごとに列があります。先にエミュレーターを閉じてください。
+
+save.dat from the game's save folder. Money, level, rank, Octo Valley upgrades and the abilities of your gear. Close the emulator first.
+= ゲームのセーブフォルダーのsave.dat。おカネ、ランク、ウデマエ、タコツボバレーの強化、ギアパワー。先にエミュレーターを閉じてください。
+
+SaveData.bin. Rupees and every material for new outfits. Close the emulator first.
+= SaveData.bin。ルピーと、新しい服に使うすべての素材。先にエミュレーターを閉じてください。
+
+Sets every material to 99, the most the game holds.
+= すべての素材をゲームの上限の99にします。
+
+single.sav (title id 0100B7C00933A000)
+= single.sav（タイトルID 0100B7C00933A000）
+
+common.bmssv in a profile folder
+= プロフィールフォルダー内のcommon.bmssv
+
+mlc01\\usr\\save of Cemu, or a save dump of the console
+= Cemuのmlc01\usr\save、または本体から吸い出したセーブデータ
+
+game.sav in the game's save folder. Unlocked levels, checkpoints and death counts. Close the game first.
+= ゲームのセーブフォルダーにある game.sav。解放したレベル、チェックポイント、死亡回数。先にゲームを終了してください。
+
+Unlocked checkpoint
+= 解放したチェックポイント
+
+This level
+= このレベル
+
+AutoSave.sav and QuickSave.sav. Health, armor, demon energy and ammo. Close the game first.
+= AutoSave.sav と QuickSave.sav。体力、アーマー、デーモンエネルギー、弾薬。先にゲームを終了してください。
+
+Max armor
+= 最大アーマー
+
+Demon energy
+= デーモンエネルギー
+
+save.sg in the game's Engine folder. The chapters you have reached. Close the game first.
+= ゲームの Engine フォルダーにある save.sg。到達した章。先にゲームを終了してください。
+
+Chapter progress
+= 章の進行状況
+
+The .sav files in %LOCALAPPDATA%\ColonyShipGame\Saved\SaveGames. Your character's level and experience. Close the game first.
+= %LOCALAPPDATA%\ColonyShipGame\Saved\SaveGames の .sav ファイル。キャラクターのレベルと経験値。先にゲームを終了してください。
+
+KQ3SG.1 to KQ3SG.12 in the game's folder. Score and everything Gwydion carries. Close the game first.
+= ゲームフォルダーの KQ3SG.1 から KQ3SG.12。スコアとグウィディオンの持ち物すべて。先にゲームを終了してください。
+
+BCSG.1 to BCSG.12 in the game's folder. Score and everything Taran carries. Close the game first.
+= ゲームフォルダーの BCSG.1 から BCSG.12。スコアとタランの持ち物すべて。先にゲームを終了してください。
+
+The data file of your player profile in the game's folder. Campaign progress and difficulty. Close the game first.
+= ゲームフォルダーにあるプレイヤープロフィールの data ファイル。キャンペーンの進行状況と難易度。先にゲームを終了してください。
+
+Campaign.ini in the game's System folder. The missions your career has opened. Close the game first.
+= ゲームの System フォルダーにある Campaign.ini。キャリアで解放したミッション。先にゲームを終了してください。
+
+Unlocked missions
+= 解放したミッション
+
+PP_<n>.sav in Documents\My Games\TrainSimWorld3\Saved\SaveGames. Driver, route and train experience. Close the game first.
+= Documents\My Games\TrainSimWorld3\Saved\SaveGames の PP_<n>.sav。運転士、路線、車両の経験値。先にゲームを終了してください。
+
+Routes
+= 路線
+
+Trains
+= 車両
+
+system_data.blk in Documents\My Games\Towers. Gold, crystals and skill levels of the current game. Close the game first.
+= Documents\My Games\Towers の system_data.blk。現在のゲームのゴールド、クリスタル、スキルレベル。先にゲームを終了してください。
+
+Game screen: unlocked levels, checkpoints and deaths
+= ゲーム画面: 解放したレベル、チェックポイント、死亡回数
+
+Game screen: health, armor, demon energy and ammo
+= ゲーム画面: 体力、アーマー、デーモンエネルギー、弾薬
+
+Game screen: chapter progress
+= ゲーム画面: 章の進行状況
+
+Game screen: your character's level and experience
+= ゲーム画面: キャラクターのレベルと経験値
+
+Game screen: score and everything Gwydion carries
+= ゲーム画面: スコアとグウィディオンの持ち物すべて
+
+Game screen: score and everything Taran carries
+= ゲーム画面: スコアとタランの持ち物すべて
+
+Game screen: campaign progress and difficulty
+= ゲーム画面: キャンペーンの進行状況と難易度
+
+Game screen: unlocked career missions
+= ゲーム画面: 解放したキャリアミッション
+
+Game screen: driver level and experience, and the experience of every route and train
+= ゲーム画面: 運転士のレベルと経験値、各路線と車両の経験値
+
+Game screen: money, crystals and skill levels
+= ゲーム画面: 所持金、クリスタル、スキルレベル
+
+data (in your profile folder)
+= data（プロフィールフォルダー内）
+
 The PlayStation 2 save.
 = PlayStation 2 のセーブです。
 
