@@ -2,7 +2,7 @@ name = "Stories Untold"
 tab = "Progress"
 accent = [170, 60, 60]
 kind = ".NET BinaryFormatter (SavedData)"
-markers = ["/toggleSubtitles", "/progress"]
+markers = ["/toggleSubtitles"]
 subtitle = '''How many episodes you have finished, and the subtitles. Close the game first.'''
 
 [[sections]]

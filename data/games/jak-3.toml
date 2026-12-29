@@ -1,0 +1,17 @@
+name = "Jak 3 (PlayStation 2)"
+tab = "Jak"
+accent = [190, 110, 50]
+kind = "Jak 3 save"
+markers = []
+subtitle = "One save slot (bank0.bin and up) of the save folder. Close the emulator first."
+tiles = [
+    ["Precursor Orbs", "/Status/Precursor Orbs"],
+    ["Skull Gems", "/Status/Skull Gems"],
+]
+
+[[sections]]
+title = "Eco"
+rows = [
+    ["Dark Eco", "/Status/Dark Eco"],
+    ["Light Eco", "/Status/Light Eco"],
+]
