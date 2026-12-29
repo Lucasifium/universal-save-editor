@@ -1,0 +1,15 @@
+name = "Bounty of One"
+tab = "Bank"
+accent = [210, 140, 60]
+markers = ["/ints/^keys=GoldNuggetAmountTotal/values", "/ints/^keys=GoldNuggetsSpent/values"]
+subtitle = '''gamedata.sav from %USERPROFILE%\AppData\LocalLow\OptizOnion\BountyOfOne. Gold nuggets collected and spent. Close the game first.'''
+tiles = [
+    ["Gold nuggets collected", "/ints/^keys=GoldNuggetAmountTotal/values"],
+]
+
+[[sections]]
+title = "Bank"
+rows = [
+    ["Gold nuggets collected", "/ints/^keys=GoldNuggetAmountTotal/values"],
+    ["Gold nuggets spent", "/ints/^keys=GoldNuggetsSpent/values"],
+]

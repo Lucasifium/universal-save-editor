@@ -1,0 +1,586 @@
+1	Leather Caestus
+2	Leather Caestus +1
+3	Bronze Knuckles
+4	Bronze Knuckles +1
+5	Iron Claws
+6	Iron Claws +1
+7	Cat Bagh Nakh
+8	Cat Bagh Nakh +1
+9	Baldur Claws
+10	Baldur Claws +1
+11	Katara
+12	Katara +1
+13	Tiger Bagh Nakh
+14	Tiger Bagh Nakh +1
+15	Damascus Claws
+16	Damascus Claws +1
+17	Dragon Claws
+18	Dragon Blades
+19	Jamadhar
+20	Vishnu's Katara
+21	Hellhound Claws
+22	Kerberos Claws
+23	Daedalus Knuckles
+24	Vaisravana
+25	Trueno's Scales
+26	Vainateya's Talons
+27	Huitzilopochtli's Rays
+28	Sticker
+29	Sticker +1
+30	Battle Knife
+31	Battle Knife +1
+32	Dirk
+33	Dirk +1
+34	Butcher Knife
+35	Butcher Knife +1
+36	Baldur Dagger
+37	Baldur Dagger +1
+38	Kris
+39	Kris +1
+40	Kidney Spike
+41	Kidney Spike +1
+42	Damascus Dagger
+43	Damascus Dagger +1
+44	Valiant's Dagger
+45	Brilliant Dagger
+46	Marauder Knife
+47	Predator Knife
+48	Xolotl's Canine
+49	Yama
+50	Dragon Fang
+51	Pinion Blade
+52	Assassin Blade
+53	Short Sword
+54	Short Sword +1
+55	Gladius
+56	Gladius +1
+57	Rapier
+58	Rapier +1
+59	Shamshir
+60	Shamshir +1
+61	Baldur Sword
+62	Baldur Sword +1
+63	Cutlass
+64	Cutlass +1
+65	Khora
+66	Khora +1
+67	Damascus Sword
+68	Damascus Sword +1
+69	Walloon Sword
+70	Lightning Sword
+71	Ice Blade
+72	Isberg
+73	Kukri
+74	Fandango
+75	Nifrit Sword
+76	Lombardia
+77	Kumbhira
+78	Odiferous Waster
+79	Ogre Blade
+80	Ambicion
+81	Brynhildr
+82	Daedalus Blade
+83	Oracion
+84	Fafnir's Heart
+85	Leksar's Beloved
+86	Broadsword
+87	Broadsword +1
+88	Viking Sword
+89	Viking Sword +1
+90	Zweihander
+91	Zweihander +1
+92	Baldur Blade
+93	Baldur Blade +1
+94	Bastard Sword
+95	Bastard Sword +1
+96	Claymore
+97	Claymore +1
+98	Falx
+99	Falx +1
+100	Damascus Blade
+101	Damascus Blade +1
+102	Desert Blade
+103	Gaia Blade
+104	The Headsman
+105	The Dark Headsman
+106	Rhomphaia
+107	Grasshewer Blade
+108	Notos
+109	Balmung
+110	Ishana
+111	Durandal
+112	Moon Blade
+113	Hand Axe
+114	Hand Axe +1
+115	Battle Axe
+116	Battle Axe +1
+117	Heavy Axe
+118	Heavy Axe +1
+119	Baldur Axe
+120	Baldur Axe +1
+121	Tabar Zin
+122	Tabar Zin +1
+123	Chakmak
+124	Chakmak +1
+125	Guisarme
+126	Guisarme +1
+127	Damascus Axe
+128	Damascus Axe +1
+129	Balbriggan
+130	Trovaon
+131	Dragon Axe
+132	Terre Axe
+133	Glamrock
+134	Stardust
+135	Prox
+136	Boreas
+137	Kshuparaka
+138	Shaytan's Bulova
+139	Rune Axe
+140	Bronze Spear
+141	Bronze Spear +1
+142	Xyston
+143	Xyston +1
+144	Voulge
+145	Voulge +1
+146	Baldur Spear
+147	Baldur Spear +1
+148	Scorpion
+149	Scorpion +1
+150	Trident
+151	Trident +1
+152	Bardiche
+153	Bardiche +1
+154	Damascus Spear
+155	Damascus Spear +1
+156	Poleaxe
+157	Hache
+158	Corne Licorne
+159	Holy Lance
+160	Volcaetus
+161	Ignis
+162	Zephyros
+163	Bentisca
+164	Tlaloc's Bolt
+165	Pavana
+166	Dark Spear
+167	Halt Hammer
+168	Halt Hammer +1
+169	Caldia
+170	Iron Fan
+171	Morning Star
+172	Morning Star +1
+173	Baldur Hammer
+174	Baldur Hammer +1
+175	War Hammer
+176	War Hammer +1
+177	War Maul
+178	War Maul +1
+179	Spiked Flail
+180	Spiked Flail +1
+181	Damascus Hammer
+182	Damascus Hammer +1
+183	Dragon Hammer
+184	Sanguine Hammer
+185	Yggdrasil Gnarl
+186	Glacies
+187	Aqua Hammer
+188	Vajra
+189	Sanscion
+190	Flame Flail
+191	Euros
+192	Dagda's Hammer
+193	Veritas
+194	Hisyu
+195	Superior Hisyu
+196	Wakizashi
+197	Superior Wakizashi
+198	Jitte
+199	Superior Jitte
+200	Spiritblade
+201	Superior Spiritblade
+202	Ninja Sword
+203	Superior Ninja Sword
+204	Moon Sickle
+205	Superior Moon Sickle
+206	Sai
+207	Superior Sai
+208	Muso Blade
+209	Superior Muso Blade
+210	Tigerblade
+211	Superior Tigerblade
+212	Ghostblade
+213	Superior Ghostblade
+214	Brahma
+215	Superior Brahma
+216	The Awakener
+217	Thunderfire
+218	Golok
+219	Bakasura
+220	Shimmer Sword
+221	Tachi
+222	Superior Tachi
+223	Siege Sword
+224	Sawblade
+225	Nodachi
+226	Superior Nodachi
+227	Mageblade
+228	Superior Mageblade
+229	Cane Blade
+230	Superior Cane Blade
+231	Dechevalier
+232	Superior Dechevalier
+233	Blacksteel Blade
+234	Laquersteel Blade
+235	Helm Halver
+236	Superior Helm Halver
+237	Oakblade
+238	Nene Bane
+239	Whispertouch Blade
+240	Firefly
+241	Macuahuitl
+242	Bringer of Light
+243	Asura
+244	Crescent Sword
+245	Beadbound Blade
+246	Ogresbane
+247	Sweepblade
+248	Sibyl's Staff
+249	Sibyl's Staff +1
+250	Mage Staff
+251	Mage Staff +1
+252	Baldur Mace
+253	Baldur Mace +1
+254	Exarch's Staff
+255	Exarch's Staff +1
+256	Magus Staff
+257	Magus Staff +1
+258	Damascus Mace
+259	Damascus Mace +1
+260	Staff of Restoration
+261	Staff of Purification
+262	Malitza's Staff
+263	Wand of Air
+264	Wand of Earth
+265	Wand of Lightning
+266	Wand of Water
+267	Wand of Fire
+268	Wand of Ice
+269	Ripple's Rod
+270	Sagara
+271	Sage Staff
+272	Wiseman's Staff
+273	Bullwhip
+274	Bullwhip +1
+275	Spiked Laurel
+276	Spiked Laurel +1
+277	Rose Whip
+278	Clearcrack Whip
+279	Holy Comet
+280	Blood Whip
+281	Supple Whip
+282	Cat o' Nine Tails
+283	Biblion Anatomiae
+284	Biblion Teratos
+285	Biblion Herpetou
+286	Biblion Drakontos
+287	Biblion Sacri
+288	Biblion Daemonis
+289	Biblion Spiritus
+290	Biblion Thanatos
+291	Biblion Pupparis
+292	Gran Grimoire
+293	Pandeiro
+294	Pandeiro +1
+295	Bolon
+296	Bolon +1
+297	Cavaquinho
+298	Cavaquinho +1
+299	Gerza's Atabaque
+300	Rabana's Kemenche
+301	Rabana's Tanbur
+302	Livela's Harp
+303	Gerges Blowgun
+304	Stundart Blowgun
+305	Wortdart Blowgun
+306	Frogdart Blowgun
+307	Mutedart Blowgun
+308	Petridart Blowgun
+309	Baldur Blowgun
+310	Damascus Blowgun
+311	Femakk's Blowgun
+312	Rahula
+313	Shortbow
+314	Shortbow +1
+315	Great Bow
+316	Great Bow +1
+317	Longbow
+318	Longbow +1
+319	Baldur Bow
+320	Baldur Bow +1
+321	Composite Bow
+322	Composite Bow +1
+323	Siege Bow
+324	Siege Bow +1
+325	Damascus Bow
+326	Damascus Bow +1
+327	Crescente
+328	Cupido Bow
+329	Permafrost Bow
+330	Ixquimilli's Bow
+331	Tempest Bow
+332	Garuda Bow
+333	Thunder Bow
+334	Indra's Bow
+335	Brimstone Bow
+336	Sirocco Bow
+337	Ji'ygla's Bow
+338	Pajra
+339	Centeotl's Rib
+340	Crossbow
+341	Crossbow +1
+342	Stonebow
+343	Stonebow +1
+344	Bowgun
+345	Bowgun +1
+346	Baldur Crossbow
+347	Baldur Crossbow +1
+348	Heavy Crossbow
+349	Heavy Crossbow +1
+350	Arbalest
+351	Arbalest +1
+352	Steelbow
+353	Steelbow +1
+354	Damascus Crossbow
+355	Damascus Crossbow +1
+356	Roodbow
+357	Al-iklil
+358	Keening Bowgun
+359	Daedalus Bowgun
+360	Asmak
+361	Leilah
+362	Shams
+363	Khalmid
+364	Ysaar
+365	Barad
+366	Raed
+367	Rimfire
+368	Rimfire +1
+369	Commander's Gun
+370	Commander's Gun +1
+371	Musket
+372	Musket +1
+373	Petronel
+374	Banduq-i-chaqmaqi
+375	Snub Fusil
+376	Longgun
+377	Punch
+378	Slap
+379	Rabbit Punch
+380	Bite
+381	Haymaker
+382	Rake
+383	Flog
+387	Cast Stones
+388	Throwing Dagger
+389	Sling Stone
+390	Rail Against
+391	Boulder Blow
+392	Boulder Toss
+395	Alluring Corset
+396	Alluring Boots
+397	Buckler
+398	Buckler +1
+399	Pelta
+400	Pelta +1
+401	Aspis
+402	Aspis +1
+403	Tower Shield
+404	Tower Shield +1
+405	Spiked Shield
+406	Spiked Shield +1
+407	Baldur Shield
+408	Baldur Shield +1
+409	Heater Shield
+410	Heater Shield +1
+411	Damascus Shield
+412	Damascus Shield +1
+413	Dragon Scale
+414	Ancient Dragon Scale
+415	Rozenzi Shield
+416	Dread Shield
+417	Shield of the Winds
+418	Shield of the Loam
+419	Shield of the Storm
+420	Shield of the Waves
+421	Shield of the Flames
+422	Shield of the Tundra
+423	Shield of Sages
+424	Ogre Shield
+425	Aegis
+426	Medusa Shield
+427	Circlet
+428	Circlet +1
+429	Bronze Helm
+430	Bronze Helm +1
+431	Baldur Helm
+432	Baldur Helm +1
+433	Wizard's Hat
+434	Wizard's Hat +1
+435	Damascus Helm
+436	Damascus Helm +1
+437	Holy Crown
+438	Wyrmscale Helm
+439	Glistening Helm
+440	Ogre Helm
+441	Skull Mask
+442	Fruede Helm
+443	Robe
+444	Robe +1
+445	Leather Armor
+446	Leather Armor +1
+447	Chainmail
+448	Chainmail +1
+449	Magus Robe
+450	Magus Robe +1
+451	Baldur Armor
+452	Baldur Armor +1
+453	Brigandine
+454	Brigandine +1
+455	Sorcerer's Robe
+456	Sorcerer's Robe +1
+457	Damascus Mail
+458	Damascus Mail +1
+459	Wyrmscale Armor
+460	Reeking Armor
+461	Robes of the Gale
+462	Robes of the Dust
+463	Robes of the Storm
+464	Robes of the Cataract
+465	Robes of the Inferno
+466	Robes of Black Ice
+467	Robes of Radiance
+468	Robes of Gloom
+469	Falcon Feathercoat
+470	Nathalork Rockcoat
+471	Viraat's Thundercoat
+472	Whale Whiskercoat
+473	Phoenix Flamecoat
+474	Vikrant Icecoat
+475	Aganista Lightcoat
+476	Ji'ygla's Darkcoat
+477	Falcon Mail
+478	Nathalork Mail
+479	Viraat's Mail
+480	Ur-Whale Mail
+481	Phoenix Mail
+482	Vikrant Mail
+483	Titania Mail
+484	Thanatos Armor
+485	Garb of the Sages
+486	Ogre Armor
+487	Alluring Dress
+488	Leather Gloves
+489	Leather Gloves +1
+490	Leather Sleeves
+491	Leather Sleeves +1
+492	Gauntlets
+493	Gauntlets +1
+494	Baldur Gauntlets
+495	Baldur Gauntlets +1
+496	Nomad Bracers
+497	Nomad Bracers +1
+498	Overguards
+499	Overguards +1
+500	Damascus Mitts
+501	Damascus Mitts +1
+502	Arkhiatros Mitts
+503	Mage's Mitts
+504	Wyrmscale Sleeves
+505	Musty Gauntlets
+506	Ji'ygla's Bracers
+507	Lightning Gauntlets
+508	Fire Gauntlets
+509	Luminant Gauntlets
+510	Daedalus Gauntlets
+511	Snipe Bracers
+512	Linen Slops
+513	Linen Slops +1
+514	Leather Leggings
+515	Leather Leggings +1
+516	Chain Leggings
+517	Chain Leggings +1
+518	Baldur Leggings
+519	Baldur Leggings +1
+520	Damascus Leggings
+521	Damascus Leggings +1
+522	Arkhiatros Trousers
+523	Mage Trousers
+524	Cloud Shoes
+525	Winged Boots
+526	Sidhe Shoes
+527	Sparkguard Boots
+528	Greased Boots
+529	Earthen Greaves
+530	Watery Greaves
+531	Hoarfrost Greaves
+532	Shadowed Greaves
+533	Alluring Highboots
+534	Snipe Gators
+535	Crimson Necklace
+536	Azure Necklace
+537	Warrior's Ring
+538	Warrior's Ring +1
+539	Defender's Ring
+540	Defender's Ring +1
+541	Ring of the Horde
+542	Ring of the Horde +1
+543	Ring of Vitality
+544	Ring of Vitality +1
+545	Ring of Deftness
+546	Ring of Deftness +1
+547	Ring of Alacrity
+548	Ring of Alacrity +1
+549	Ring of Evasion
+550	Ring of Evasion +1
+551	Ring of Intellect
+552	Ring of Intellect +1
+553	Ring of the Mind
+554	Ring of the Mind +1
+555	Magebane Band
+556	Magebane Band +1
+557	Band of Fortune
+558	Band of Fortune +1
+559	Beast's Earring
+560	Wasp's Earring
+561	Guardsman's Earring
+562	Swordsman's Earring
+563	Barbarian's Earring
+564	Spearman's Earring
+565	Temblor Earring
+566	Crescent Earring
+567	Sunfire Earring
+568	Saint's Earring
+569	Earring of the Snake
+570	Scrivener's Earring
+571	Canso Earring
+572	Earring of Stillness
+573	Stalker's Earring
+574	Archer's Earring
+575	Farseer's Earring
+576	Gale Choker
+577	Dust Choker
+578	Storm Choker
+579	Cataract Choker
+580	Firewyrm Choker
+581	Black Ice Choker
+582	Saint King's Choker
+583	Ghast's Choker
+584	Ring of Clouds
+585	Winged Ring
+586	Sidhe Ring
+587	Sparkguard Ring
+588	Greased Ring
+589	Reaver Ring
+590	Crest of Fire
+610	Cursed Weapon

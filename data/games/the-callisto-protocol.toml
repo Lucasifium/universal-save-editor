@@ -1,0 +1,19 @@
+name = "The Callisto Protocol"
+tab = "Inventory"
+accent = [190, 70, 60]
+kind = "The Callisto Protocol save"
+markers = ["/Wallet/Credits"]
+subtitle = '''PhxManualSave<number>.sav from %LOCALAPPDATA%\CallistoProtocol\Saved\SaveGames. Callisto Credits and the ammunition in every inventory slot, up to a full stack. Close the game first.'''
+tiles = [["Credits", "/Wallet/Credits"]]
+
+[[sections]]
+title = "Wallet"
+rows = [
+    ["Credits", "/Wallet/Credits"],
+]
+
+[[lists]]
+title = "Ammunition"
+path = "/Stacks"
+shape = "map"
+names = []

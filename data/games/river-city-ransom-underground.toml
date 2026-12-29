@@ -1,0 +1,24 @@
+name = "River City Ransom: Underground"
+tab = "Characters"
+accent = [200, 70, 60]
+kind = "River City Ransom: Underground save"
+markers = ["/Player/Money", "/Characters"]
+subtitle = '''savegame<slot>.sav from <install folder>\Saves. Money, and the experience of each character. Close the game first.'''
+tiles = [
+    ["Money", "/Player/Money"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Name", "/Player/Name"],
+    ["Money", "/Player/Money"],
+]
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+cols = [
+    ["Experience", "/Experience"],
+    ["Max health", "/Max health"],
+]

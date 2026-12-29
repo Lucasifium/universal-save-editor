@@ -1,0 +1,21 @@
+name = "Sonic the Hedgehog: Project '06"
+tab = "Lives"
+accent = [60, 110, 220]
+kind = ".NET BinaryFormatter (GameData+SaveData)"
+markers = ["/sonic/Lives", "/shadow/Lives", "/silver/Lives", "/game/ObtainedGems"]
+subtitle = '''GameData.bin, File*.bin from Sonic the Hedgehog_Data. The lives of each story. Close the game first.'''
+tiles = [
+    ["Sonic lives", "/sonic/Lives"],
+    ["Shadow lives", "/shadow/Lives"],
+    ["Silver lives", "/silver/Lives"],
+    ["Last story lives", "/last/Lives"],
+]
+
+[[sections]]
+title = "Lives"
+rows = [
+    ["Sonic lives", "/sonic/Lives"],
+    ["Shadow lives", "/shadow/Lives"],
+    ["Silver lives", "/silver/Lives"],
+    ["Last story lives", "/last/Lives"],
+]
