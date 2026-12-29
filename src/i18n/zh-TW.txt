@@ -70388,6 +70388,213 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 {0}: bonuses
 = {0}：加成
 
+AC60000.sl2 from %APPDATA%\\ArmoredCore6\\<SteamID>. COAM, loghunt points and the best rank of each replay mission. Close the game first and let Steam Cloud finish.
+= %APPDATA%\ArmoredCore6\<SteamID> 中的 AC60000.sl2。COAM、獵取日誌點數和每個可重玩任務的最佳評級。請先關閉遊戲並等待 Steam 雲端同步完成。
+
+SpSave_v2_<n>.sgd from Steam\\userdata\\<id>\\209000\\remote. Experience, level and difficulty. Close the game first and let Steam Cloud finish.
+= Steam\userdata\<id>\209000\remote 中的 SpSave_v2_<n>.sgd。經驗、等級和難度。請先關閉遊戲並等待 Steam 雲端同步完成。
+
+Saves from Saved Games\\Quantic Dream\\Detroit Become Human. A checkpoint has how the characters get along, from -100 to 100, and what has happened so far. Options.qdsav has the Extras menu and the magazines you have read. Close the game first.
+= Saved Games\Quantic Dream\Detroit Become Human 中的存檔。檢查點記錄角色之間的關係（-100 到 100）和目前發生過的事件。Options.qdsav 記錄額外內容選單和讀過的雜誌。請先關閉遊戲。
+
+Save files from Documents\\Marvel's Spider-Man 2. Skill points and tech parts. Close the game first.
+= Documents\Marvel's Spider-Man 2 中的存檔。技能點和科技零件。請先關閉遊戲。
+
+Save files from Documents\\Marvel's Spider-Man Miles Morales. Experience, skill points, activity tokens and tech parts. Close the game first.
+= Documents\Marvel's Spider-Man Miles Morales 中的存檔。經驗、技能點、活動代幣和科技零件。請先關閉遊戲。
+
+Save files from Documents\\Marvel's Spider-Man Remastered. Experience, skill points and tokens. Close the game first.
+= Documents\Marvel's Spider-Man Remastered 中的存檔。經驗、技能點和代幣。請先關閉遊戲。
+
+save_<id>.sav from %APPDATA%\\Games By Malcs\\Melvor Idle 2. Gold and other currencies, skill experience and the items in your bank. The total level follows. Close the game first.
+= %APPDATA%\Games By Malcs\Melvor Idle 2 中的 save_<id>.sav。金幣和其他貨幣、技能經驗以及銀行裡的物品。總等級會隨之調整。請先關閉遊戲。
+
+gamedata.sav from Steam\\userdata\\<id>\\241930\\remote. Level, experience, ability points and Mirian for both games in the file. Close the game first and let Steam Cloud finish.
+= Steam\userdata\<id>\241930\remote 中的 gamedata.sav。檔案中兩個遊戲的等級、經驗、能力點和米利安。請先關閉遊戲並等待 Steam 雲端同步完成。
+
+World saves from %LOCALAPPDATA%\\RSDragonwilds\\Saved\\SaveGames. What lies in chests and the custom difficulty settings. Close the game first.
+= %LOCALAPPDATA%\RSDragonwilds\Saved\SaveGames 中的世界存檔。箱子裡的物品和自訂難度設定。請先關閉遊戲。
+
+World files (.db) from %APPDATA%\\Axolot Games\\Scrap Mechanic\\User\\User_<id>\\Save. How many of each item you carry and keep in chests. Tools are left alone. Close the game first.
+= %APPDATA%\Axolot Games\Scrap Mechanic\User\User_<id>\Save 中的世界檔案（.db）。你攜帶的和箱子裡的每種物品的數量。工具保持不變。請先關閉遊戲。
+
+SaveGameData files from %LOCALAPPDATA%\\SilentHill2\\Saved\\SaveGames. Health, drinks, syringes and ammunition. You can change an amount once you have picked up at least one. Close the game first.
+= %LOCALAPPDATA%\SilentHill2\Saved\SaveGames 中的 SaveGameData 檔案。生命值、飲料、注射器和彈藥。至少撿到過一個之後才能更改數量。請先關閉遊戲。
+
+Player.sav from %LOCALAPPDATA%\\SurrounDead\\Saved\\SaveGames\\<slot>. Level, skill points, passive skills and needs. Close the game first.
+= %LOCALAPPDATA%\SurrounDead\Saved\SaveGames\<slot> 中的 Player.sav。等級、技能點、被動技能和需求。請先關閉遊戲。
+
+COAM
+= COAM
+
+Loghunt points
+= 獵取日誌點數
+
+Connor and Hank
+= 康納與漢克
+
+Kara and Alice
+= 卡菈與愛麗絲
+
+Connor: software instability
+= 康納：軟體不穩定
+
+Connor and Amanda
+= 康納與阿曼妲
+
+Kara and Luther
+= 卡菈與路德
+
+Markus and North
+= 馬庫斯與諾絲
+
+Markus and Josh
+= 馬庫斯與喬許
+
+Markus and Simon
+= 馬庫斯與賽門
+
+Markus: standing in Jericho
+= 馬庫斯：在耶利哥的聲望
+
+Public opinion
+= 公眾輿論
+
+Bonus points spent
+= 已花費的獎勵點數
+
+Picture {0}
+= 圖片 {0}
+
+Artwork
+= 原畫
+
+Artwork {0}
+= 原畫 {0}
+
+Making of
+= 製作花絮
+
+Video {0}
+= 影片 {0}
+
+Soundtrack
+= 原聲音樂
+
+Track {0}
+= 曲目 {0}
+
+Read
+= 已讀
+
+Magazine {0}
+= 雜誌 {0}
+
+Tech parts
+= 科技零件
+
+Activity tokens
+= 活動代幣
+
+Crime tokens
+= 犯罪代幣
+
+Base tokens
+= 基地代幣
+
+Backpack tokens
+= 背包代幣
+
+Landmark tokens
+= 地標代幣
+
+Research tokens
+= 研究代幣
+
+Mirian
+= 米利安
+
+Game 1
+= 遊戲 1
+
+Game 2
+= 遊戲 2
+
+No building stability
+= 無建築穩定度
+
+All building pieces unlocked
+= 已解鎖所有建築部件
+
+All crafting recipes unlocked
+= 已解鎖所有製作配方
+
+Building cost (times)
+= 建造成本（倍率）
+
+Crafting cost (times)
+= 製作成本（倍率）
+
+Processing speed (times)
+= 加工速度（倍率）
+
+Peaceful enemies
+= 敵人不主動攻擊
+
+Containers
+= 容器
+
+James
+= 詹姆斯
+
+Heavy bleeding
+= 大量出血
+
+Broken bone
+= 骨折
+
+Passive skill levels
+= 被動技能等級
+
+Passive skill experience
+= 被動技能經驗
+
+Game screen: COAM, loghunt points and the best rank of each replay mission
+= 遊戲畫面：COAM、獵取日誌點數和每個可重玩任務的最佳評級
+
+Game screen: experience, level and difficulty
+= 遊戲畫面：經驗、等級和難度
+
+Game screen: how the characters get along, what has happened in the story, the bonus points, everything in the Extras menu and the magazines you have read
+= 遊戲畫面：角色之間的關係、劇情中發生過的事件、獎勵點數、額外內容選單的全部項目和讀過的雜誌
+
+Game screen: skill points and tech parts
+= 遊戲畫面：技能點和科技零件
+
+Game screen: experience, skill points and tokens
+= 遊戲畫面：經驗、技能點和代幣
+
+Game screen: experience, skill points, activity tokens and tech parts
+= 遊戲畫面：經驗、技能點、活動代幣和科技零件
+
+Game screen: gold and the other currencies, skill experience and the items in the bank
+= 遊戲畫面：金幣和其他貨幣、技能經驗以及銀行裡的物品
+
+Game screen: level, experience, ability points and Mirian
+= 遊戲畫面：等級、經驗、能力點和米利安
+
+Game screen: what lies in the chests, and the custom difficulty settings
+= 遊戲畫面：箱子裡的物品和自訂難度設定
+
+Game screen: how many of each item you carry and keep in chests
+= 遊戲畫面：你攜帶的和箱子裡的每種物品的數量
+
+Game screen: health, health drinks, syringes, ammunition and what is loaded
+= 遊戲畫面：生命值、飲料、注射器、彈藥和已裝填的子彈
+
+Game screen: level, skill points, passive skills, health and needs
+= 遊戲畫面：等級、技能點、被動技能、生命值和需求
+
 SaveGame files from %LOCALAPPDATA%\Breathedge\Saved\SaveGames. Close the game first.
 = 位於 %LOCALAPPDATA%\Breathedge\Saved\SaveGames 的 SaveGame。請先關閉遊戲。
 

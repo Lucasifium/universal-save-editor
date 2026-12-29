@@ -1,0 +1,16 @@
+name = "Scrap Mechanic"
+tab = "Items"
+accent = [220, 150, 40]
+kind = "Scrap Mechanic world"
+markers = ["/World/Containers"]
+subtitle = '''World files (.db) from %APPDATA%\Axolot Games\Scrap Mechanic\User\User_<id>\Save. How many of each item you carry and keep in chests. Tools are left alone. Close the game first.'''
+tiles = [
+    ["Players", "/World/Players"],
+    ["Containers", "/World/Containers"],
+]
+
+[[tables]]
+title = "Items"
+path = "/Items"
+name = ["/Container", "/Item"]
+cols = [["Count", "/Count"]]
