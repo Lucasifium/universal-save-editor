@@ -1,0 +1,16 @@
+name = "A Dance of Fire and Ice"
+tab = "Player"
+accent = [220, 70, 70]
+markers = ["/dlcStoryProgress", "/useAsynchronousInput", "/globalVolume"]
+subtitle = '''data.sav from the User folder inside the game's install folder. Tries for the first worlds. Close the game first.'''
+
+[[sections]]
+title = "Attempts"
+rows = [
+    ["World 0", "/worldAttempts00"],
+    ["World 1", "/worldAttempts01"],
+    ["World 2", "/worldAttempts02"],
+    ["World 3", "/worldAttempts03"],
+    ["World 4", "/worldAttempts04"],
+    ["World 5", "/worldAttempts05"],
+]

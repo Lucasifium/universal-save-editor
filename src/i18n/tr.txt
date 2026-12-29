@@ -6146,9 +6146,6 @@ user_firearms.dat, beside user_progression.dat in %LOCALAPPDATA%\\Saber\\WWZ\\cl
 A Quicksave or Autosave file: your needs, skills, bag, village storage, villagers, recipes and the world rules. Money is the Coin item in the bag. Health, stamina, food and water are kept as fractions, where 1 is 100%. Close the game first.
 = Bir Quicksave veya Autosave dosyası: ihtiyaçlarınız, becerileriniz, çantanız, köy deposu, köylüler, tarifler ve dünya kuralları. Para, çantadaki Coin eşyasıdır. Sağlık, dayanıklılık, yiyecek ve su oran olarak saklanır; 1, %100 demektir. Önce oyunu kapatın.
 
-A save from %LOCALAPPDATA%\\Medieval_Dynasty\\Saved\\SaveGames, from version 2 of the game on. Every player's needs, skills and bag, the village storage, your villagers and the world rules. Coins are in the bag. Close the game first.
-= Oyunun 2. sürümünden itibaren %LOCALAPPDATA%\Medieval_Dynasty\Saved\SaveGames içindeki bir kayıt. Her oyuncunun ihtiyaçları, becerileri ve çantası, köy deposu, köylüleriniz ve dünya kuralları. Paralar çantadadır. Önce oyunu kapatın.
-
 Add missions and grades
 = Görev ve not ekle
 
@@ -6226,9 +6223,6 @@ Game screen: credits, experience and tournament fame from career.cres, and the p
 
 Game screen: health, stamina, food and water, reputation, tax, the technology points, the skill levels, the bag and the village storage by name (money is the Coin item), your villagers, recipes and the world rules
 = Oyun ekranı: sağlık, dayanıklılık, yiyecek ve su, itibar, vergi, teknoloji puanları, beceri seviyeleri, adlarıyla çanta ve köy deposu (para, Coin eşyasıdır), köylüleriniz, tarifler ve dünya kuralları
-
-Game screen: the best rating, best time and times completed of every mission (LevelStats.sav), and the missions and grades that open rewards (MetaGameProfile.sav). The roster opens for Tree editing
-= Oyun ekranı: her görevin en iyi puanı, en iyi süresi ve tamamlanma sayısı (LevelStats.sav) ile ödülleri açan görevler ve notlar (MetaGameProfile.sav). Kadro, Ağaç'ta düzenlenmek üzere açılır
 
 Game screen: the player's and the station's money, popularity, fuel, the station's levels, stock and decorations
 = Oyun ekranı: oyuncunun ve istasyonun parası, popülerlik, yakıt, istasyonun seviyeleri, stok ve süslemeler
@@ -8713,9 +8707,6 @@ survival_1 (2, 3) from Documents\\Klei\\DoNotStarve\\save. Health, hunger, sanit
 
 Health, hunger, sanity and temperature, the inventory, worn backpack and every chest (add, swap or remove items, repair gear, freshen food, full stacks of crafting materials), the recipes learned, the season and the day count
 = Sağlık, açlık, akıl sağlığı ve sıcaklık, envanter, takılı sırt çantası ve tüm sandıklar (eşya ekleme, değiştirme veya kaldırma, ekipman onarma, yiyecekleri tazeleme, tam malzeme yığınları), öğrenilen tarifler, mevsim ve gün sayısı
-
-A player's own file: health, hunger, sanity, temperature and wetness, the inventory and worn backpack (add, swap or remove items, repair gear, freshen food, full stacks of crafting materials) and the recipes learned. The world file: days passed and the days into and left in the season
-= Oyuncunun dosyası: sağlık, açlık, akıl sağlığı, sıcaklık ve ıslaklık, envanter ve takılı sırt çantası (eşya ekleme, değiştirme veya kaldırma, ekipman onarma, yiyecekleri tazeleme, tam malzeme yığınları) ve öğrenilen tarifler. Dünya dosyası: geçen günler ile mevsimin geçen ve kalan günleri
 
 # src/game_ui/raft.rs
 
@@ -38922,9 +38913,6 @@ Game screen: Frank's level, PP, maximum health and skills (with buttons to learn
 Game screen: Frank's level, PP, money and the attack, speed, health, item-slot and throwing upgrades (with a button to max them), with the load screen's copy kept in step; all the file's CRC-32s are rewritten
 = Oyun ekranı: Frank'in seviyesi, PP'si, parası ile saldırı, hız, sağlık, eşya slotu ve fırlatma yükseltmeleri (hepsini azamiye çıkarmak için bir düğmeyle), yükleme ekranındaki kopya uyumlu tutulur; dosyanın tüm CRC-32 değerleri yeniden yazılır
 
-Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Base staff member (rank, skill, section, morale, proficiency, stat bonus; buttons to promote everyone to S++ and max morale), resource stockpiles with a Max crafting materials button, a button to open every Mother Base section, and the Mother Base and lifetime-statistics counters; every other variable in the save is in the Tree under the game's own variable names. The save's encryption and checksum are redone on write. Ground Zeroes saves (mgsv_gz_save_data_gl_en0/1 in Steam\userdata\<account>\311340\remote) are decrypted for the hex view, with the checksum redone on write
-= Oyun ekranı: GMP (ve FOB cüzdanı), kahramanlık ve şeytan puanları, her Mother Base personeli (rütbe, yetenek, bölüm, moral, ustalık, istatistik bonusu; herkesi S++'a terfi ettirmek ve morali azamiye çıkarmak için düğmeler), Üretim malzemelerini en üste çıkar düğmesiyle kaynak stokları, her Mother Base bölümünü açmak için bir düğme ve Mother Base ile ömür boyu istatistik sayaçları; kayıttaki diğer her değişken Ağaç'ta oyunun kendi değişken adlarıyla bulunur. Kaydın şifrelemesi ve sağlama toplamı yazarken yeniden yapılır. Ground Zeroes kayıtları (Steam\userdata\<account>\311340\remote içindeki mgsv_gz_save_data_gl_en0/1) onaltılık görünüm için şifresi çözülür, sağlama toplamı yazarken yeniden yapılır
-
 Game screen: Gil and play time; each character's level (shown from the experience), experience, HP, MP, enemies defeated and bonus stats; each Vision's awakening and mastery points; item quantities with a Max consumables button (99 each, key items left alone); the artifacts you hold, switched on or off. Decrypted and encrypted again with the checksum rewritten.
 = Oyun ekranı: Gil ve oynama süresi; her karakterin seviyesi (deneyimden gösterilir), deneyimi, HP'si, MP'si, yenilen düşmanları ve bonus istatistikleri; her Vizyon'un uyanış ve ustalık puanları; Tüketilebilirleri en üste çıkar düğmesiyle eşya miktarları (her biri 99, anahtar eşyalara dokunulmaz); sahip olduğunuz artefaktlar, açık veya kapalı. Şifresi çözülür ve sağlama toplamı yeniden yazılarak yeniden şifrelenir
 
@@ -39621,9 +39609,6 @@ OKAMI (all 30 save slots in one file)
 Opens as JSON (with its byte-order mark kept): the session in each slot, every value by name. Most numbers are stored as text ("4355"), so keep them in quotes
 = JSON olarak açılır (bayt sırası işareti korunur): her yuvadaki oturum, her değer adıyla. Çoğu sayı metin olarak saklanır ("4355"), bu yüzden tırnak içinde bırakın
 
-Opens as JSON, every value by name
-= JSON olarak açılır, her değer adıyla
-
 Opens as JSON, every value by name. The save's XOR encryption is removed and put back on save
 = JSON olarak açılır, her değer adıyla. Kaydın XOR şifrelemesi çıkarılır ve kaydederken geri konur
 
@@ -39641,9 +39626,6 @@ Opens as JSON: money, the roster, stats, equipment and inventory, every value by
 
 Opens as an Unreal save: every property by name, numbers and text changed in place
 = Unreal kaydı olarak açılır: her özellik adıyla, sayılar ve metin yerinde değiştirilir
-
-Opens as an Unreal save: the packed save data is unpacked, every property shown by name in sections, numbers and text changed in place, and the save's checksum written again
-= Unreal kaydı olarak açılır: paketlenmiş kayıt verisi açılır, her özellik bölümler halinde adıyla gösterilir, sayılar ve metin yerinde değiştirilir ve kaydın sağlama toplamı yeniden yazılır
 
 Opens in the Hex view for Value search (find your stud count, then change it); the older TT Games saves are not encrypted. No dedicated screen yet
 = Değer arama için Hex görünümünde açılır (stud sayınızı bulun, sonra değiştirin). Henüz özel bir ekran yok
@@ -40713,9 +40695,6 @@ GAMEDATA slot files from Documents\\KoeiTecmo\\A18\\SAVEDATA (the original 2017 
 GAMEDATA00 to GAMEDATA30 from Documents\\KoeiTecmo\\A17\\SAVEDATA (the original 2017 release). Cole and Tess exchange tickets; item qualities and recipes are left alone.
 = Documents\KoeiTecmo\A17\SAVEDATA içinden GAMEDATA00 – GAMEDATA30 (2017'deki orijinal sürüm). Cole ve Tess bilet takas eder; eşya kaliteleri ve tarifler olduğu gibi bırakılır.
 
-Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Base staff member (rank, skill, section, morale, proficiency, stat bonus; buttons to promote everyone to S++ and max morale), resource stockpiles with a Max crafting materials button, a button to open every Mother Base section, and the Mother Base and lifetime-statistics counters; every other variable in the save is in the Tree under the game's own variable names. The save's encryption and checksum are redone on write. Ground Zeroes saves (mgsv_gz_save_data_gl_en0/1 in Steam\\userdata\\<account>\\311340\\remote) are decrypted for the hex view, with the checksum redone on write
-= Oyun ekranı: GMP (ve FOB cüzdanı), kahramanlık ve iblis puanları, her Mother Base personeli (rütbe, yetenek, bölüm, moral, ustalık, istatistik bonusu; herkesi S++'a terfi ettirmek ve morali en üste çıkarmak için düğmeler), Üretim malzemelerini en üste çıkar düğmesiyle kaynak stokları, her Mother Base bölümünü açan bir düğme, Mother Base ve ömür boyu istatistik sayaçları; kayıttaki diğer her değişken Ağaç'ta oyunun kendi değişken adlarıyla bulunur. Kaydın şifrelemesi ve sağlama toplamı yazarken yeniden yapılır. Ground Zeroes kayıtları (Steam\userdata\<account>\311340\remote içinde mgsv_gz_save_data_gl_en0/1) onaltılık görünüm için çözülür, sağlama toplamı yazarken yeniden yapılır
-
 Only what you already have is listed, up to 99 of each.
 = Yalnızca zaten sahip olduklarınız listelenir; her biri en fazla 99.
 
@@ -41052,9 +41031,6 @@ Muerta
 
 Nublar
 = Nublar
-
-Opens as a career file: the save's zip is opened whole and its career, island and play time are shown; where the save has a career money table it is edited the same way as in the first game
-= Bir kariyer dosyası olarak açılır: kaydın zip'i bütün olarak açılır ve kariyeri, adası ve oynama süresi gösterilir; kayıtta bir kariyer para tablosu varsa ilk oyundakiyle aynı şekilde düzenlenir
 
 Pena
 = Pena
@@ -41420,9 +41396,6 @@ sav.dat from AppData\\LocalLow\\Acid Wizard Studio\\Darkwood\\prof1 (one prof fo
 Workbench level
 = Çalışma tezgâhı seviyesi
 
-<name>.save from Documents\\Barotrauma\\Saves\\Multiplayer. The campaign's money, levels passed, reputation with each faction, and your hired crew's experience, salary, talent points and skills. The file holds the submarine as well; it is kept as it is. Your own character is in the <name>_CharacterData.xml beside it. Close the game first.
-= Documents\Barotrauma\Saves\Multiplayer konumundaki <name>.save. Kampanyanın parası, geçilen seviyeler, her grupla itibarınız ve işe aldığınız mürettebatın deneyimi, maaşı, yetenek puanları ve becerileri. Dosya denizaltıyı da içerir; olduğu gibi korunur. Kendi karakteriniz yanındaki <name>_CharacterData.xml dosyasındadır. Önce oyunu kapatın.
-
 Levels passed
 = Geçilen seviyeler
 
@@ -41450,14 +41423,8 @@ Helm
 sav.dat (one prof folder per profile; the _bak copies are backups)
 = sav.dat (profil başına bir prof klasörü; _bak kopyaları yedeklerdir)
 
-<name>.save (<name>_CharacterData.xml beside it holds your own character)
-= <name>.save (yanındaki <name>_CharacterData.xml kendi karakterinizi tutar)
-
 Game screen: level, experience, health, stamina and lives, karma, the day and workbench level, and every item in the backpack and hotbar by name and amount. Plain JSON, read and written in place
 = Oyun ekranı: seviye, deneyim, sağlık, dayanıklılık ve canlar, karma, gün ve çalışma tezgâhı seviyesi ile sırt çantasındaki ve hızlı erişim çubuğundaki her eşya, ada ve miktara göre. Düz JSON, yerinde okunur ve yazılır
-
-Game screen: the campaign's money, levels passed, reputation with each faction, and the hired crew's experience, talent points, salary and skills. The .save file (a gzip bundle of the submarine and the game session) is opened and packed again with the submarine kept as it was
-= Oyun ekranı: kampanyanın parası, geçilen seviyeler, her grupla itibar ve işe alınan mürettebatın deneyimi, yetenek puanları, maaşı ve becerileri. .save dosyası (denizaltının ve oyun oturumunun gzip paketi) açılır ve denizaltı olduğu gibi korunarak yeniden paketlenir
 
 Boredom
 = Can sıkıntısı
@@ -43827,9 +43794,6 @@ Days into the season
 
 Days left in the season
 = Mevsimde kalan günler
-
-The newest numbered file in Documents\\Klei\\DoNotStarveTogether\\<id>\\Cluster_N\\Master\\save\\session\\<session id>. The days passed and the days into and left in the season of the world. The caves follow the day and the season of the Master world, so edit the Master file. A player's own file (health, inventory) opens on its own screen, and the .meta file beside the save keeps the old day for the server list until the game saves again. Stop the server (or the game) first.
-= Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> içindeki en yeni numaralı dosya. Dünyanın geçen günleri ile mevsimde geçen ve kalan günler. Mağaralar Master dünyasının gününü ve mevsimini izler, bu yüzden Master dosyasını düzenleyin. Bir oyuncunun kendi dosyası (sağlık, envanter) kendi ekranında açılır ve kaydın yanındaki .meta dosyası, oyun yeniden kaydedene kadar sunucu listesi için eski günü tutar. Önce sunucuyu (veya oyunu) durdurun.
 
 # Resident Evil 2 (2019)
 Counterattacks
@@ -70006,7 +69970,6 @@ Zanthia
 Game screen: bonus points, state of puzzles and items
 = Oyun ekranı: bonus puanları, bulmacaların ve eşyaların durumu
 
-
 Game screen: journal finds and murals by chapter
 = Oyun ekranı: bölümlere göre günlük bulguları ve duvar resimleri
 
@@ -70251,6 +70214,444 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 {0}: bonuses
 = {0}: bonuslar
 
+0.sav from the save folder of StarRupture. Data points and the level and reputation of each corporation. Close the game first.
+= StarRupture kayıt klasörü içindeki 0.sav. Veri puanları ile her şirketin seviyesi ve itibarı. Önce oyunu kapatın.
+
+A scrolls
+= A tomarları
+
+Aircraft set slots
+= Uçak seti yuvaları
+
+Ashbite
+= Ashbite
+
+Assemblies finished
+= Tamamlanan montajlar
+
+Attack upgrades
+= Saldırı yükseltmeleri
+
+B scrolls
+= B tomarları
+
+Bad endings
+= Kötü sonlar
+
+Baseball
+= Baseball
+
+Biggest multikill
+= En büyük çoklu öldürme
+
+Birdstar
+= Birdstar
+
+Bolin
+= Bolin
+
+Bomb Run
+= Bomb Run
+
+Boss2
+= Boss2
+
+BuildSave_0.sav from the save folder of Belmont's Curse. Level, experience and upgrade fragments. Close the game first.
+= Belmont's Curse kayıt klasörü içindeki BuildSave_0.sav. Seviye, deneyim ve yükseltme parçaları. Önce oyunu kapatın.
+
+C scrolls
+= C tomarları
+
+Campaign.sav from %LOCALAPPDATA%\\BANDAI NAMCO Entertainment\\ACE COMBAT 8\\Saved\\SaveGames. MRP, score and hangar slots. Close the game first.
+= %LOCALAPPDATA%\BANDAI NAMCO Entertainment\ACE COMBAT 8\Saved\SaveGames içindeki Campaign.sav. MRP, skor ve hangar yuvaları. Önce oyunu kapatın.
+
+CareLess
+= CareLess
+
+Classy
+= Classy
+
+Clover tickets
+= Yonca biletleri
+
+Cody wins
+= Cody galibiyetleri
+
+Cody's best score
+= Cody'nin rekoru
+
+Connor
+= Connor
+
+Continence
+= Tuvalet ihtiyacı
+
+Corporations
+= Şirketler
+
+Customize_v002.sav from the save folder of Shinobi Striker. The scrolls of each grade and your rank points. Close the game first.
+= Shinobi Striker kayıt klasörü içindeki Customize_v002.sav. Her sınıftan tomarlar ve rütbe puanlarınız. Önce oyunu kapatın.
+
+D scrolls
+= D tomarları
+
+Data points
+= Veri puanları
+
+Defence upgrades
+= Savunma yükseltmeleri
+
+Drakkan
+= Drakkan
+
+Extra spins
+= Ek çevirmeler
+
+Forge material 1
+= Dövme malzemesi 1
+
+Forge material 2
+= Dövme malzemesi 2
+
+Forge material 3
+= Dövme malzemesi 3
+
+GameDataFull.json from %USERPROFILE%\\AppData\\LocalLow\\Panik\\CloverPit\\SaveData\\GameData. Clover tickets, spins and run counts. Coins are kept in a packed form and stay in the Tree. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Panik\CloverPit\SaveData\GameData içindeki GameDataFull.json. Yonca biletleri, çevirmeler ve oyun sayıları. Paralar paketlenmiş biçimde tutulur ve Ağaç görünümünde kalır. Önce oyunu kapatın.
+
+GameSlot_0.sav from %LOCALAPPDATA%\\EnderMagnolia\\Saved\\SaveGames. Level and currencies. Close the game first.
+= %LOCALAPPDATA%\EnderMagnolia\Saved\SaveGames içindeki GameSlot_0.sav. Seviye ve para birimleri. Önce oyunu kapatın.
+
+Gerald
+= Gerald
+
+Good endings
+= İyi sonlar
+
+Health fragments
+= Can parçaları
+
+Hero experience
+= Kahraman deneyimi
+
+Highest damage
+= En yüksek hasar
+
+Highest island
+= Ulaşılan en ileri ada
+
+Ignus
+= Ignus
+
+Illiana
+= Illiana
+
+Intimate
+= Intimate
+
+Level 16
+= Bölüm 16
+
+Level 17
+= Bölüm 17
+
+Lofi
+= Lofi
+
+MRP
+= MRP
+
+Malik
+= Malik
+
+Mana fragments
+= Mana parçaları
+
+May wins
+= May galibiyetleri
+
+May's best score
+= May'in rekoru
+
+Most gold
+= En çok altın
+
+Most purchases
+= En çok satın alma
+
+Myriath
+= Myriath
+
+Oni
+= Oni
+
+OrientalInsomniac
+= OrientalInsomniac
+
+OrientalTechno
+= OrientalTechno
+
+Player_<Steam id>.sav from the PlayerData folder of a world in %LOCALAPPDATA%\\AbioticFactor\\Saved\\SaveGames. Money, needs, health, skills and item stacks. Close the game first.
+= %LOCALAPPDATA%\AbioticFactor\Saved\SaveGames içindeki bir dünyanın PlayerData klasörü içindeki Player_<Steam id>.sav. Para, ihtiyaçlar, sağlık, yetenekler ve eşya yığınları. Önce oyunu kapatın.
+
+Plunger
+= Plunger
+
+Prismatic
+= Prismatic
+
+Rare currency
+= Nadir para birimi
+
+Rhodes
+= Rhodes
+
+S scrolls
+= S tomarları
+
+SVT
+= SVT
+
+Save1.sav from %USERPROFILE%\\AppData\\LocalLow\\ArkProject\\ChronoArk. Time money and the gold kept between runs. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\ArkProject\ChronoArk içindeki Save1.sav. Zaman parası ve oyunlar arasında saklanan altın. Önce oyunu kapatın.
+
+SaveData from the save folder of Warhammer Survivors. Coins. Close the game first.
+= Warhammer Survivors kayıt klasörü içindeki SaveData. Paralar. Önce oyunu kapatın.
+
+SaveData.Nuts from %LOCALAPPDATA%\\ItTakesTwo. Minigame high scores and wins. The chapter you have reached stays in the Tree. Close the game first.
+= %LOCALAPPDATA%\ItTakesTwo içindeki SaveData.Nuts. Mini oyun rekorları ve galibiyetleri. Ulaşılan bölüm Ağaç görünümünde kalır. Önce oyunu kapatın.
+
+SaveSlot.sav from %LOCALAPPDATA%\\CrabChampions\\Saved\\SaveGames. Keys, account level and the wins and attempts of each difficulty. Close the game first.
+= %LOCALAPPDATA%\CrabChampions\Saved\SaveGames içindeki SaveSlot.sav. Anahtarlar, hesap seviyesi ve her zorluktaki galibiyet ve denemeler. Önce oyunu kapatın.
+
+Saved money
+= Biriktirilen para
+
+Smokin
+= Smokin
+
+SongOfTheSea
+= SongOfTheSea
+
+Spins left
+= Kalan çevirmeler
+
+Stages completed
+= Tamamlanan aşamalar
+
+Story.slot save from the save folder of ReStory. The money in your wallet. Close the game first.
+= ReStory kayıt klasörü içindeki Story.slot. Cüzdanınızdaki para. Önce oyunu kapatın.
+
+Tank Brothers
+= Tank Brothers
+
+Time money
+= Zaman parası
+
+Total MRP
+= Toplam MRP
+
+Tug of War
+= Tug of War
+
+Whack-A-Cody
+= Whack-A-Cody
+
+World 0
+= Dünya 0
+
+Zefira
+= Zefira
+
+data.sav from the User folder inside the game's install folder. Tries for the first worlds. Close the game first.
+= kurulum klasöründeki User klasörü içindeki data.sav. İlk dünyalardaki denemeler. Önce oyunu kapatın.
+
+profile.json from the save folder of House Flipper 2. Money and statistics. Close the game first.
+= House Flipper 2 kayıt klasörü içindeki profile.json. Para ve istatistikler. Önce oyunu kapatın.
+
+save.haste from the save folder of HASTE. The health, energy and resource of the run in progress. Close the game first.
+= HASTE kayıt klasörü içindeki save.haste. Devam eden oyunun sağlığı, enerjisi ve kaynağı. Önce oyunu kapatın.
+
+save.json from Steam\\userdata\\<account>\\1337520\\remote. Totals and records across your runs. Close the game first.
+= Steam\userdata\<account>\1337520\remote içindeki save.json. Tüm oyunlarınızın toplamları ve rekorları. Önce oyunu kapatın.
+
+slot1.rdsave from the save folder of Rhythm Doctor. The rank of each level. Close the game first.
+= Rhythm Doctor kayıt klasörü içindeki slot1.rdsave. Her bölümün derecesi. Önce oyunu kapatın.
+
+slot_1.lua to slot_3.lua from the save folder of Kingdom Rush 6. Gems, difficulty, items, level stars and hero experience. Close the game first.
+= Kingdom Rush 6 kayıt klasörü içindeki slot_1.lua – slot_3.lua. Mücevherler, zorluk, eşyalar, bölüm yıldızları ve kahraman deneyimi. Önce oyunu kapatın.
+
+users.xml from the Shadow Fight 2 save folder. Coins, gems, level, experience and forge materials. Close the game first.
+= Shadow Fight 2 kayıt klasörü içindeki users.xml. Paralar, mücevherler, seviye, deneyim ve dövme malzemeleri. Önce oyunu kapatın.
+
+Game screen: MRP, score and aircraft set slots. The packed save is unpacked and its checksum written again
+= Oyun ekranı: MRP, skor ve uçak seti yuvaları. Paketlenmiş kayıt açılır ve sağlama toplamı yeniden yazılır
+
+Game screen: clover tickets, spins and run counts. The save's XOR encryption is removed and put back on save
+= Oyun ekranı: yonca biletleri, çevirmeler ve oyun sayıları. XOR şifrelemesi kaldırılır ve kaydederken yeniden uygulanır
+
+Game screen: coins, gems, level, experience and forge materials
+= Oyun ekranı: paralar, mücevherler, seviye, deneyim ve dövme malzemeleri
+
+Game screen: data points and each corporation's level and reputation
+= Oyun ekranı: veri puanları ile her şirketin seviyesi ve itibarı
+
+Game screen: gems, difficulty, items, level stars and hero experience
+= Oyun ekranı: mücevherler, zorluk, eşyalar, bölüm yıldızları ve kahraman deneyimi
+
+Game screen: health, energy and resource of the run
+= Oyun ekranı: oyunun sağlığı, enerjisi ve kaynağı
+
+Game screen: keys, account level and the record of each difficulty
+= Oyun ekranı: anahtarlar, hesap seviyesi ve her zorluğun karnesi
+
+Game screen: level and currencies
+= Oyun ekranı: seviye ve para birimleri
+
+Game screen: level, experience and upgrade fragments
+= Oyun ekranı: seviye, deneyim ve yükseltme parçaları
+
+Game screen: money, needs, health, skills and item stacks
+= Oyun ekranı: para, ihtiyaçlar, sağlık, yetenekler ve eşya yığınları
+
+Game screen: scrolls and rank points
+= Oyun ekranı: tomarlar ve rütbe puanları
+
+Game screen: the high scores and wins of the minigames
+= Oyun ekranı: mini oyun rekorları ve galibiyetleri
+
+Game screen: the money in your wallet
+= Oyun ekranı: cüzdanınızdaki para
+
+Game screen: the rank of each level
+= Oyun ekranı: her bölümün derecesi
+
+Game screen: time money and the saved gold
+= Oyun ekranı: zaman parası ve saklanan altın
+
+Game screen: totals and records across your runs
+= Oyun ekranı: tüm oyunların toplamları ve rekorları
+
+Game screen: tries on the first worlds
+= Oyun ekranı: ilk dünyalardaki denemeler
+
+Game screen: your coins
+= Oyun ekranı: paralarınız
+
+(open the file with the file browser)
+= (dosyayı dosya tarayıcısıyla açın)
+
+RhythmWeightlifter
+= RhythmWeightlifter
+
+OrientalDubstep
+= OrientalDubstep
+
+IntimateH
+= IntimateH
+
+GongXi
+= GongXi
+
+Unreachable
+= Unreachable
+
+Pomeranian
+= Pomeranian
+
+SongOfTheSeaH
+= SongOfTheSeaH
+
+BeansHopper
+= BeansHopper
+
+MeetAndTweet
+= MeetAndTweet
+
+Lounge
+= Lounge
+
+ClassyH
+= ClassyH
+
+DistantDuet
+= DistantDuet
+
+DistantDuetH
+= DistantDuetH
+
+Lesmis
+= Lesmis
+
+BlackestLuxuryCar
+= BlackestLuxuryCar
+
+Heldbeats
+= Heldbeats
+
+Unbeatable
+= Unbeatable
+
+Invisible
+= Invisible
+
+InvisibleH
+= InvisibleH
+
+Steinway
+= Steinway
+
+KnowYou
+= KnowYou
+
+Murmurs
+= Murmurs
+
+SparkLine
+= SparkLine
+
+InsomniacHard
+= InsomniacHard
+
+LuckyBreak
+= LuckyBreak
+
+Freezeshot
+= Freezeshot
+
+VividStasis
+= VividStasis
+
+FreezeshotH
+= FreezeshotH
+
+AthleteTherapy
+= AthleteTherapy
+
+StevensonsTango
+= StevensonsTango
+
+AthleteFinale
+= AthleteFinale
+
+HaileyDuet
+= HaileyDuet
+
+Beatblock
+= Beatblock
+
+EdegaRave
+= EdegaRave
+
+PaigesReckoning
+= PaigesReckoning
+
+Blurred
+= Blurred
+
+Bitterness
+= Bitterness
+
 Save1.sav to Save3.sav and AutoSave.sav from the game's SaveGames folder. Gold, health, courage, level and experience. Close the game first.
 = oyunun SaveGames klasöründeki Save1.sav - Save3.sav ve AutoSave.sav. Altın, can, cesaret, seviye ve deneyim. Önce oyunu kapatın.
 
@@ -70374,9 +70775,6 @@ Game screen: gold, health, courage, level and experience
 Game screen: money, element release points, mercenary rank points and item counts
 = Oyun ekranı: para, element salım puanları, paralı asker rütbe puanı ve eşya sayıları
 
-Game screen: gold
-= Oyun ekranı: altın
-
 Game screen: the experience and missions won of every trooper
 = Oyun ekranı: her askerin deneyimi ve kazandığı görevler
 
@@ -70388,9 +70786,6 @@ Game screen: currency earned and spent, and slime tokens
 
 Game screen: money and the levels of the active party
 = Oyun ekranı: para ve aktif ekibin seviyeleri
-
-Game screen: money
-= Oyun ekranı: para
 
 Game screen: health, food, level, experience and skill points
 = Oyun ekranı: can, yiyecek, seviye, deneyim ve yetenek puanları
@@ -70409,6 +70804,201 @@ Game screen: levels completed, last level and plush toys
 
 Game screen: cookies, fish and the cats' health
 = Oyun ekranı: kurabiyeler, balıklar ve kedilerin canı
+
+<name>.save from Documents\Barotrauma\Saves\Multiplayer. The campaign's money, levels passed, reputation with each faction, and your hired crew's experience, salary, talent points and skills. The file holds the submarine as well; it is kept as it is. The players of a multiplayer campaign are in the <name>_CharacterData.xml beside it, which has its own screen. Close the game first.
+= Documents\Barotrauma\Saves\Multiplayer konumundaki <name>.save. Kampanyanın parası, geçilen seviyeler, her grupla itibarınız ve işe aldığınız mürettebatın deneyimi, maaşı, yetenek puanları ve becerileri. Dosya denizaltıyı da içerir; olduğu gibi korunur. Çok oyunculu bir kampanyanın oyuncuları, kendi ekranı olan yandaki <name>_CharacterData.xml dosyasındadır. Önce oyunu kapatın.
+
+<name>.save, <name>_CharacterData.xml (the players of a multiplayer campaign)
+= <name>.save, <name>_CharacterData.xml (çok oyunculu bir kampanyanın oyuncuları)
+
+<name>_CharacterData.xml from Documents\Barotrauma\Saves\Multiplayer, beside the campaign's .save file. Every player's money, experience, talent points and skills, and what they carry. A skill goes up to 100, quality from 0 to 3. Close the game first.
+= Documents\Barotrauma\Saves\Multiplayer içinde, kampanyanın .save dosyasının yanındaki <name>_CharacterData.xml. Her oyuncunun parası, deneyimi, yetenek puanları, becerileri ve taşıdıkları. Bir beceri 100'e kadar çıkar, kalite 0 ile 3 arasındadır. Önce oyunu kapatın.
+
+A player's own file: health, hunger, sanity, temperature and wetness, the inventory and worn backpack (add, swap or remove items, repair gear, freshen food, full stacks of crafting materials) and the recipes learned. The world file: the season, the days passed and left in it, and every chest
+= Oyuncunun dosyası: sağlık, açlık, akıl sağlığı, sıcaklık ve ıslaklık, envanter ve takılı sırt çantası (eşya ekleme, değiştirme veya kaldırma, ekipman onarma, yiyecekleri tazeleme, tam malzeme yığınları) ve öğrenilen tarifler. Dünya dosyası: mevsim, mevsimin geçen ve kalan günleri ve her sandık
+
+A save from %LOCALAPPDATA%\Medieval_Dynasty\Saved\SaveGames, from version 2 of the game on. Every player's needs, skills and bag, the village storage, your villagers, the season, the technology points and the world rules. Coins are in the bag. Close the game first.
+= Oyunun 2. sürümünden itibaren %LOCALAPPDATA%\Medieval_Dynasty\Saved\SaveGames içindeki bir kayıt. Her oyuncunun ihtiyaçları, becerileri ve çantası, köy deposu, köylüleriniz, mevsim, teknoloji puanları ve dünya kuralları. Paralar çantadadır. Önce oyunu kapatın.
+
+A season you pick starts on its first day.
+= Seçtiğiniz mevsim ilk gününden başlar.
+
+Adachi
+= Adachi
+
+Adventure items
+= Macera eşyaları
+
+Adventure places and bosses
+= Macera yerleri ve patronları
+
+Archetype levels
+= Arketip seviyeleri
+
+Best time (ms)
+= En iyi süre (ms)
+
+Boosts left
+= Kalan hızlandırma
+
+Campaign items
+= Kampanya eşyaları
+
+Campaign places and bosses
+= Kampanya yerleri ve patronları
+
+Can Quest, stage {0}
+= Can Quest, aşama {0}
+
+Careers and sandboxes from %USERPROFILE%\Saved Games\Frontier Developments\Jurassic World Evolution 2. The money of every park you have opened and how much of each species' genome is known: 100 lets you make the species as if every fossil had been found. Close the game first.
+= %USERPROFILE%\Saved Games\Frontier Developments\Jurassic World Evolution 2 içindeki kariyerler ve serbest oyunlar. Açtığınız her parkın parası ve her türün genomunun ne kadarının bilindiği: 100 olunca türü, bütün fosiller bulunmuş gibi üretebilirsiniz. Önce oyunu kapatın.
+
+Chitose
+= Chitose
+
+CommanderSlot000.sav from %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames. The officers of your station: their trait, missions, years of service and stress. Stress runs from 0 to 1 and is only in the file for officers who have some. Close the game first.
+= %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames içindeki CommanderSlot000.sav. Karakolunuzdaki memurlar: özellik, görevler, hizmet yılı ve stres. Stres 0 ile 1 arasındadır ve dosyada yalnızca stresi olan memurlarda bulunur. Önce oyunu kapatın.
+
+Crazy Delivery, course {0}
+= Crazy Delivery, parkur {0}
+
+Fills Ichiban's bond with every party member as far as it goes now. The drink links and party talks stay to be seen.
+= Ichiban'ın her grup üyesiyle bağını şu an çıkabildiği yere kadar doldurur. Drink Link sahneleri ve grup sohbetleri yine izlenebilir.
+
+Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Base staff member (rank, skill, section, morale, proficiency, stat bonus; buttons to promote everyone to S++ and max morale), resource stockpiles with a Max crafting materials button, a button to open every Mother Base section, and the Mother Base and lifetime-statistics counters; every other variable in the save is in the Tree under the game's own variable names. The save's encryption and checksum are redone on write
+= Oyun ekranı: GMP (ve FOB cüzdanı), kahramanlık ve şeytan puanları, her Mother Base personeli (rütbe, yetenek, bölüm, moral, ustalık, istatistik bonusu; herkesi S++'a terfi ettirmek ve morali azamiye çıkarmak için düğmeler), Üretim malzemelerini en üste çıkar düğmesiyle kaynak stokları, her Mother Base bölümünü açmak için bir düğme ve Mother Base ile ömür boyu istatistik sayaçları; kayıttaki diğer her değişken Ağaç'ta oyunun kendi değişken adlarıyla bulunur. Kaydın şifrelemesi ve sağlama toplamı yazarken yeniden yapılır
+
+Game screen: Ichiban's and Kiryu's money, everyone's level, bond and job levels, your Sujimon and the best scores of the minigames. The save is decrypted, with its checksum kept right
+= Oyun ekranı: Ichiban'ın ve Kiryu'nun parası, herkesin seviyesi, bağı ve meslek seviyesi, Sujimon'larınız ve mini oyunların en iyi puanları. Kaydın şifresi çözülür, sağlama toplamı doğru kalır
+
+Game screen: every character's traits and trait points, archetype levels, materials, consumables, and the levels of weapons, mutators and relic fragments. World files: the difficulty of the campaign and the adventure, and what each area rolled
+= Oyun ekranı: her karakterin özellikleri ve özellik puanları, arketip seviyeleri, malzemeler, sarf malzemeleri ile silah, mutatör ve kalıntı parçalarının seviyeleri. Dünya dosyaları: kampanyanın ve maceranın zorluğu ve her bölgede ne çıktığı
+
+Game screen: money, the upgrades of the Goromaru and the best scores of the minigames. The save is decrypted, with its checksum kept right
+= Oyun ekranı: para, Goromaru'nun yükseltmeleri ve mini oyunların en iyi puanları. Kaydın şifresi çözülür, sağlama toplamı doğru kalır
+
+Game screen: the best rating, best time and times completed of every mission (LevelStats.sav), and the missions and grades that open rewards (MetaGameProfile.sav). Commander mode (CommanderSlot000.sav): every officer's trait, missions, years of service and stress
+= Oyun ekranı: her görevin en iyi puanı, en iyi süresi ve tamamlanma sayısı (LevelStats.sav) ile ödülleri açan görevler ve notlar (MetaGameProfile.sav). Komutan modu (CommanderSlot000.sav): her memurun özelliği, görevleri, hizmet yılı ve stresi
+
+Game screen: the best score and best time of every mission, on normal and on hard. The save's encryption and checksum are redone on write
+= Oyun ekranı: her görevin normal ve zor seviyedeki en iyi puanı ve en iyi süresi. Kaydın şifrelemesi ve sağlama toplamı yazarken yeniden yapılır
+
+Game screen: the campaign's money, levels passed, reputation with each faction, and the hired crew's experience, talent points, salary and skills. The players of a multiplayer campaign: money, experience, talent points, skills and what they carry. The .save file (a gzip bundle of the submarine and the game session) is opened and packed again with the submarine kept as it was
+= Oyun ekranı: kampanyanın parası, geçilen seviyeler, her grupla itibar ve işe alınan mürettebatın deneyimi, yetenek puanları, maaşı ve becerileri. Çok oyunculu kampanyanın oyuncuları: para, deneyim, yetenek puanları, beceriler ve taşıdıkları. .save dosyası (denizaltının ve oyun oturumunun gzip paketi) açılır ve denizaltı olduğu gibi korunarak yeniden paketlenir
+
+Game screen: the money of every park you have opened and how much of each species' genome is known; rating, guests, appeal and profit are shown. The file's checksum is written again
+= Oyun ekranı: açtığınız her parkın parası ve her türün genomunun ne kadarının bilindiği; puan, ziyaretçiler, çekicilik ve kâr gösterilir. Dosyanın sağlama toplamı yeniden yazılır
+
+Genomes (%)
+= Genomlar (%)
+
+Golf, bingo
+= Golf, bingo
+
+Golf, closest to the pin (easy)
+= Golf, deliğe en yakın (kolay)
+
+Golf, closest to the pin (hard)
+= Golf, deliğe en yakın (zor)
+
+Golf, closest to the pin (normal)
+= Golf, deliğe en yakın (normal)
+
+Goromaru
+= Goromaru
+
+Guests
+= Ziyaretçiler
+
+Ichiban
+= Ichiban
+
+Ichiban's money (¥)
+= Ichiban'ın parası (¥)
+
+Job is the level of the job a character joined with, Hero for Ichiban.
+= “Meslek”, karakterin gruba katıldığı mesleğin seviyesidir; Ichiban için Kahraman.
+
+Joongi Han
+= Joongi Han
+
+MGSV_GZ_Save_Data_GL_EN0 and MGSV_GZ_Save_Data_GL_EN1 from Steam\userdata\<your id>\311340\remote. The best score and best time of every mission you have cleared, on normal and on hard. A time is in milliseconds: 90000 is a minute and a half. Close the game first.
+= Steam\userdata\<your id>\311340\remote içindeki MGSV_GZ_Save_Data_GL_EN0 ve MGSV_GZ_Save_Data_GL_EN1. Tamamladığınız her görevin normal ve zor seviyedeki en iyi puanı ve en iyi süresi. Süreler milisaniyedir: 90000 bir buçuk dakikadır. Önce oyunu kapatın.
+
+Mad Batting, course {0}
+= Mad Batting, parkur {0}
+
+Max every bond
+= Tüm bağları en üste çıkar
+
+Mutators
+= Mutatörler
+
+Nanba
+= Nanba
+
+Parks
+= Parklar
+
+Profit
+= Kâr
+
+Raise every Sujimon to level 50
+= Tüm Sujimon'ları 50. seviyeye çıkar
+
+Raise to 50
+= 50'ye çıkar
+
+Rating (%)
+= Puan (%)
+
+Relic fragments
+= Kalıntı parçaları
+
+Reward share (%)
+= Ödül payı (%)
+
+Saeko
+= Saeko
+
+Season and technology
+= Mevsim ve teknoloji
+
+Seonhee
+= Seonhee
+
+Sets the level of every Sujimon you have caught to 50, with the experience that goes with it.
+= Yakaladığınız her Sujimon'u 50. seviyeye getirir, deneyimini de buna göre ayarlar.
+
+Sicko Snap, course {0}
+= Sicko Snap, parkur {0}
+
+Sujimon
+= Sujimon
+
+The newest numbered file in Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id>. The season of the world, the days passed and left in it, and what every chest holds. The caves follow the day and the season of the Master world, so edit the Master file. A player's own file (health, inventory) opens on its own screen, and the .meta file beside the save keeps the old day for the server list until the game saves again. Stop the server (or the game) first.
+= Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> içindeki en yeni numaralı dosya. Dünyanın mevsimi, mevsimin geçen ve kalan günleri ve her sandığın içindekiler. Mağaralar Master dünyasının gününü ve mevsimini izler, bu yüzden Master dosyasını düzenleyin. Bir oyuncunun kendi dosyası (sağlık, envanter) kendi ekranında açılır ve kaydın yanındaki .meta dosyası, oyun yeniden kaydedene kadar sunucu listesi için eski günü tutar. Önce sunucuyu (veya oyunu) durdurun.
+
+The traits of a character take {0} points at most. Lower another one first.
+= Bir karakterin özellikleri en çok {0} puan alır. Önce bir başkasını düşürün.
+
+Tomizawa
+= Tomizawa
+
+Trait unlocked
+= Özellik açıldı
+
+Years in SWAT
+= SWAT'taki yıllar
+
+Zhao
+= Zhao
+
+profile.sav from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, in the folder named after your account. With more than one character, each entry starts with the character's number. Close the game first.
+= %LOCALAPPDATA%\Remnant2\Saved\SaveGames içinde, hesabınızın adını taşıyan klasördeki profile.sav. Birden çok karakter varsa her satır karakterin numarasıyla başlar. Önce oyunu kapatın.
+
+save_0.sav, save_1.sav and so on from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, in the folder named after your account: one file for each character. Shows the places, bosses and items that the campaign and the adventure rolled, and the area each is in. A new difficulty counts for the world as it is, without a new roll. Close the game first.
+= %LOCALAPPDATA%\Remnant2\Saved\SaveGames içinde, hesabınızın adını taşıyan klasördeki save_0.sav, save_1.sav ve devamı: her karakter için bir dosya. Kampanyada ve macerada çıkan yerleri, patronları ve eşyaları ve her birinin bulunduğu bölgeyi gösterir. Yeni zorluk, dünya yeniden kurulmadan olduğu haliyle geçerli olur. Önce oyunu kapatın.
 
 ach.sav in the game's Local Store folder. The achievements you have, as ticks. Close the game first.
 = Oyunun Local Store klasöründeki ach.sav. Sahip olduğunuz başarımlar, işaret kutuları olarak. Önce oyunu kapatın.

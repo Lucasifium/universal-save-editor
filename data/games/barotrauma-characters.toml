@@ -1,0 +1,42 @@
+name = "Barotrauma (multiplayer characters)"
+tab = "Players"
+accent = [60, 150, 170]
+kind = "XML"
+markers = ["/CharacterData/CharacterCampaignData"]
+subtitle = '''<name>_CharacterData.xml from Documents\Barotrauma\Saves\Multiplayer, beside the campaign's .save file. Every player's money, experience, talent points and skills, and what they carry. A skill goes up to 100, quality from 0 to 3. Close the game first.'''
+
+[[tables]]
+title = "Players"
+path = "/CharacterData/CharacterCampaignData"
+name = ["/Character/@name"]
+cols = [
+    ["Money", "/Wallet/@balance"],
+    ["Reward share (%)", "/Wallet/@rewarddistribution"],
+    ["Experience points", "/Character/@experiencepoints"],
+    ["Extra talent points", "/Character/@additionaltalentpoints"],
+    ["Salary", "/Character/@salary"],
+    ["Electrical", "/Character/job/skill/=electrical/@level"],
+    ["Mechanical", "/Character/job/skill/=mechanical/@level"],
+    ["Weapons", "/Character/job/skill/=weapons/@level"],
+    ["Medical", "/Character/job/skill/=medical/@level"],
+    ["Helm", "/Character/job/skill/=helm/@level"],
+]
+
+[[tables]]
+title = "Carried items"
+path = "/CharacterData/CharacterCampaignData/*/inventory/Item"
+name = ["/@identifier"]
+cols = [
+    ["Condition (%)", "/@conditionpercentage"],
+    ["Quality", "/Quality/@QualityLevel"],
+]
+
+# The same list for a campaign with one player, whose entry then isn't a list.
+[[tables]]
+title = "Carried items"
+path = "/CharacterData/CharacterCampaignData/inventory/Item"
+name = ["/@identifier"]
+cols = [
+    ["Condition (%)", "/@conditionpercentage"],
+    ["Quality", "/Quality/@QualityLevel"],
+]

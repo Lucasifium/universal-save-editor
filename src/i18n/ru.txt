@@ -6146,9 +6146,6 @@ user_firearms.dat, beside user_progression.dat in %LOCALAPPDATA%\\Saber\\WWZ\\cl
 A Quicksave or Autosave file: your needs, skills, bag, village storage, villagers, recipes and the world rules. Money is the Coin item in the bag. Health, stamina, food and water are kept as fractions, where 1 is 100%. Close the game first.
 = Файл Quicksave или Autosave: потребности, навыки, сумка, склад деревни, жители, рецепты и правила мира. Деньги — это предмет Coin в сумке. Здоровье, выносливость, еда и вода хранятся в долях, где 1 — это 100%. Сначала закройте игру.
 
-A save from %LOCALAPPDATA%\\Medieval_Dynasty\\Saved\\SaveGames, from version 2 of the game on. Every player's needs, skills and bag, the village storage, your villagers and the world rules. Coins are in the bag. Close the game first.
-= Сохранение из %LOCALAPPDATA%\Medieval_Dynasty\Saved\SaveGames, начиная с версии игры 2. Потребности, навыки и сумка каждого игрока, склад деревни, жители и правила мира. Монеты лежат в сумке. Сначала закройте игру.
-
 Add missions and grades
 = Добавить задания и оценки
 
@@ -6226,9 +6223,6 @@ Game screen: credits, experience and tournament fame from career.cres, and the p
 
 Game screen: health, stamina, food and water, reputation, tax, the technology points, the skill levels, the bag and the village storage by name (money is the Coin item), your villagers, recipes and the world rules
 = Экран игры: здоровье, выносливость, еда и вода, репутация, налог, очки технологий, уровни навыков, сумка и склад деревни по названиям (деньги — предмет Coin), жители, рецепты и правила мира
-
-Game screen: the best rating, best time and times completed of every mission (LevelStats.sav), and the missions and grades that open rewards (MetaGameProfile.sav). The roster opens for Tree editing
-= Экран игры: лучший результат, лучшее время и число прохождений каждого задания (LevelStats.sav), а также задания и оценки, открывающие награды (MetaGameProfile.sav). Состав отряда открывается для правки в Дереве
 
 Game screen: the player's and the station's money, popularity, fuel, the station's levels, stock and decorations
 = Экран игры: деньги игрока и заправки, популярность, топливо, уровни заправки, запасы и украшения
@@ -8713,9 +8707,6 @@ survival_1 (2, 3) from Documents\\Klei\\DoNotStarve\\save. Health, hunger, sanit
 
 Health, hunger, sanity and temperature, the inventory, worn backpack and every chest (add, swap or remove items, repair gear, freshen food, full stacks of crafting materials), the recipes learned, the season and the day count
 = Здоровье, сытость, рассудок и температура, инвентарь, надетый рюкзак и все сундуки (добавление, замена и удаление предметов, починка снаряжения, свежая еда, полные стопки материалов), изученные рецепты, время года и число дней
-
-A player's own file: health, hunger, sanity, temperature and wetness, the inventory and worn backpack (add, swap or remove items, repair gear, freshen food, full stacks of crafting materials) and the recipes learned. The world file: days passed and the days into and left in the season
-= Файл игрока: здоровье, сытость, рассудок, температура и влажность, инвентарь и надетый рюкзак (добавление, замена и удаление предметов, починка снаряжения, свежая еда, полные стопки материалов), изученные рецепты. Файл мира: прошедшие дни, прошедшие и оставшиеся дни сезона
 
 # src/game_ui/raft.rs
 
@@ -38922,9 +38913,6 @@ Game screen: Frank's level, PP, maximum health and skills (with buttons to learn
 Game screen: Frank's level, PP, money and the attack, speed, health, item-slot and throwing upgrades (with a button to max them), with the load screen's copy kept in step; all the file's CRC-32s are rewritten
 = Экран игры: уровень Фрэнка, PP, деньги и улучшения атаки, скорости, здоровья, слотов предметов и метания (с кнопкой для максимума), а копия на экране загрузки синхронизируется; все CRC-32 файла переписываются
 
-Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Base staff member (rank, skill, section, morale, proficiency, stat bonus; buttons to promote everyone to S++ and max morale), resource stockpiles with a Max crafting materials button, a button to open every Mother Base section, and the Mother Base and lifetime-statistics counters; every other variable in the save is in the Tree under the game's own variable names. The save's encryption and checksum are redone on write. Ground Zeroes saves (mgsv_gz_save_data_gl_en0/1 in Steam\userdata\<account>\311340\remote) are decrypted for the hex view, with the checksum redone on write
-= Экран игры: GMP (и кошелёк FOB), очки героизма и демонов, все сотрудники Mother Base (ранг, навык, отдел, мораль, мастерство, бонус к характеристикам; кнопки «повысить всех до S++» и «максимум морали»), запасы ресурсов с кнопкой «Максимум материалов для крафта», кнопка открытия всех отделов Mother Base и счётчики Mother Base и общей статистики; все остальные переменные сохранения находятся в дереве под собственными именами переменных игры. Шифрование и контрольная сумма сохранения пересчитываются при записи. Сохранения Ground Zeroes (mgsv_gz_save_data_gl_en0/1 в Steam\userdata\<account>\311340\remote) расшифровываются для шестнадцатеричного просмотра, контрольная сумма пересчитывается при записи
-
 Game screen: Gil and play time; each character's level (shown from the experience), experience, HP, MP, enemies defeated and bonus stats; each Vision's awakening and mastery points; item quantities with a Max consumables button (99 each, key items left alone); the artifacts you hold, switched on or off. Decrypted and encrypted again with the checksum rewritten.
 = Экран игры: Gil и время игры; уровень каждого персонажа (показывается по опыту), опыт, HP, MP, побеждённые враги и бонусные характеристики; очки пробуждения и мастерства каждого Vision; количество предметов с кнопкой «Максимум расходников» (по 99, ключевые предметы не затрагиваются); имеющиеся артефакты, включённые или выключенные. Расшифровывается и снова шифруется, контрольная сумма переписывается
 
@@ -39621,9 +39609,6 @@ OKAMI (all 30 save slots in one file)
 Opens as JSON (with its byte-order mark kept): the session in each slot, every value by name. Most numbers are stored as text ("4355"), so keep them in quotes
 = Открывается как JSON (с сохранением метки порядка байтов): сессия в каждом слоте, каждое значение по имени. Большинство чисел хранится как текст ("4355"), поэтому оставляйте их в кавычках
 
-Opens as JSON, every value by name
-= Открывается как JSON, каждое значение по имени
-
 Opens as JSON, every value by name. The save's XOR encryption is removed and put back on save
 = Открывается как JSON, каждое значение по имени. XOR-шифрование сохранения снимается и накладывается обратно при сохранении
 
@@ -39641,9 +39626,6 @@ Opens as JSON: money, the roster, stats, equipment and inventory, every value by
 
 Opens as an Unreal save: every property by name, numbers and text changed in place
 = Открывается как сохранение Unreal: каждое свойство по имени, числа и текст меняются на месте
-
-Opens as an Unreal save: the packed save data is unpacked, every property shown by name in sections, numbers and text changed in place, and the save's checksum written again
-= Открывается как сохранение Unreal: упакованные данные сохранения распаковываются, каждое свойство показано по имени в разделах, числа и текст меняются на месте, а контрольная сумма сохранения записывается заново
 
 Opens in the Hex view for Value search (find your stud count, then change it); the older TT Games saves are not encrypted. No dedicated screen yet
 = Открывается в шестнадцатеричном виде для поиска значений (найдите количество своих шипов, затем измените его). Отдельного экрана пока нет
@@ -40713,9 +40695,6 @@ GAMEDATA slot files from Documents\\KoeiTecmo\\A18\\SAVEDATA (the original 2017 
 GAMEDATA00 to GAMEDATA30 from Documents\\KoeiTecmo\\A17\\SAVEDATA (the original 2017 release). Cole and Tess exchange tickets; item qualities and recipes are left alone.
 = GAMEDATA00–GAMEDATA30 из Documents\KoeiTecmo\A17\SAVEDATA (оригинальный релиз 2017 года). Cole и Tess обмениваются билетами; качества предметов и рецепты не затрагиваются.
 
-Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Base staff member (rank, skill, section, morale, proficiency, stat bonus; buttons to promote everyone to S++ and max morale), resource stockpiles with a Max crafting materials button, a button to open every Mother Base section, and the Mother Base and lifetime-statistics counters; every other variable in the save is in the Tree under the game's own variable names. The save's encryption and checksum are redone on write. Ground Zeroes saves (mgsv_gz_save_data_gl_en0/1 in Steam\\userdata\\<account>\\311340\\remote) are decrypted for the hex view, with the checksum redone on write
-= Экран игры: GMP (и кошелёк FOB), очки героизма и демона, каждый член персонала Mother Base (ранг, навык, отдел, боевой дух, квалификация, бонус к характеристике; кнопки для повышения всех до S++ и максимального боевого духа), запасы ресурсов с кнопкой «Максимум материалов для крафта», кнопка для открытия всех секций Mother Base, а также счётчики Mother Base и статистики за всё время; все остальные переменные сохранения находятся в дереве под собственными названиями переменных игры. Шифрование и контрольная сумма сохранения переделываются при записи. Сохранения Ground Zeroes (mgsv_gz_save_data_gl_en0/1 в Steam\userdata\<аккаунт>\311340\remote) расшифровываются для шестнадцатеричного просмотра, а контрольная сумма переделывается при записи
-
 Only what you already have is listed, up to 99 of each.
 = Показано только то, что уже есть, до 99 штук каждого.
 
@@ -41052,9 +41031,6 @@ Muerta
 
 Nublar
 = Nublar
-
-Opens as a career file: the save's zip is opened whole and its career, island and play time are shown; where the save has a career money table it is edited the same way as in the first game
-= Открывается как файл карьеры: zip сохранения открывается целиком, показаны его карьера, остров и время игры; если в сохранении есть таблица денег карьеры, она редактируется так же, как в первой игре
 
 Pena
 = Pena
@@ -41420,9 +41396,6 @@ sav.dat from AppData\\LocalLow\\Acid Wizard Studio\\Darkwood\\prof1 (one prof fo
 Workbench level
 = Уровень верстака
 
-<name>.save from Documents\\Barotrauma\\Saves\\Multiplayer. The campaign's money, levels passed, reputation with each faction, and your hired crew's experience, salary, talent points and skills. The file holds the submarine as well; it is kept as it is. Your own character is in the <name>_CharacterData.xml beside it. Close the game first.
-= <name>.save из Documents\Barotrauma\Saves\Multiplayer. Деньги кампании, пройденные уровни, репутация у каждой фракции, а также опыт, жалованье, очки талантов и навыки нанятого экипажа. Файл содержит и подводную лодку; она остаётся как есть. Ваш собственный персонаж находится рядом, в <name>_CharacterData.xml. Сначала закройте игру.
-
 Levels passed
 = Пройдено уровней
 
@@ -41450,14 +41423,8 @@ Helm
 sav.dat (one prof folder per profile; the _bak copies are backups)
 = sav.dat (одна папка prof на профиль; копии _bak являются резервными копиями)
 
-<name>.save (<name>_CharacterData.xml beside it holds your own character)
-= <name>.save (в <name>_CharacterData.xml рядом хранится ваш собственный персонаж)
-
 Game screen: level, experience, health, stamina and lives, karma, the day and workbench level, and every item in the backpack and hotbar by name and amount. Plain JSON, read and written in place
 = Игровой экран: уровень, опыт, здоровье, выносливость и жизни, карма, день и уровень верстака, а также все предметы в рюкзаке и на панели быстрого доступа по названию и количеству. Обычный JSON, читается и записывается на месте
-
-Game screen: the campaign's money, levels passed, reputation with each faction, and the hired crew's experience, talent points, salary and skills. The .save file (a gzip bundle of the submarine and the game session) is opened and packed again with the submarine kept as it was
-= Игровой экран: деньги кампании, пройденные уровни, репутация у каждой фракции, а также опыт, очки талантов, жалованье и навыки нанятого экипажа. Файл .save (архив gzip с подводной лодкой и игровой сессией) распаковывается и упаковывается заново, а подводная лодка остаётся как была
 
 Boredom
 = Скука
@@ -43827,9 +43794,6 @@ Days into the season
 
 Days left in the season
 = Осталось дней сезона
-
-The newest numbered file in Documents\\Klei\\DoNotStarveTogether\\<id>\\Cluster_N\\Master\\save\\session\\<session id>. The days passed and the days into and left in the season of the world. The caves follow the day and the season of the Master world, so edit the Master file. A player's own file (health, inventory) opens on its own screen, and the .meta file beside the save keeps the old day for the server list until the game saves again. Stop the server (or the game) first.
-= Самый новый пронумерованный файл в Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id>. Прошедшие дни мира, а также прошедшие и оставшиеся дни сезона. Пещеры следуют дню и времени года мира Master, поэтому редактируйте файл Master. Собственный файл игрока (здоровье, инвентарь) открывается на своём экране, а файл .meta рядом с сохранением хранит старый день для списка серверов, пока игра снова не сохранится. Сначала остановите сервер (или игру).
 
 # Resident Evil 2 (2019)
 Counterattacks
@@ -70005,7 +69969,6 @@ Zanthia
 Game screen: bonus points, state of puzzles and items
 = Экран игры: бонусные очки, состояние головоломок и предметов
 
-
 Game screen: journal finds and murals by chapter
 = Экран игры: находки и фрески по главам
 
@@ -70250,6 +70213,444 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 {0}: bonuses
 = {0}: бонусы
 
+0.sav from the save folder of StarRupture. Data points and the level and reputation of each corporation. Close the game first.
+= 0.sav из папки сохранений StarRupture. Очки данных, уровень и репутация каждой корпорации. Сначала закройте игру.
+
+A scrolls
+= Свитки A
+
+Aircraft set slots
+= Ячейки наборов самолётов
+
+Ashbite
+= Ashbite
+
+Assemblies finished
+= Завершённые сборки
+
+Attack upgrades
+= Улучшения атаки
+
+B scrolls
+= Свитки B
+
+Bad endings
+= Плохие концовки
+
+Baseball
+= Baseball
+
+Biggest multikill
+= Лучшее массовое убийство
+
+Birdstar
+= Birdstar
+
+Bolin
+= Bolin
+
+Bomb Run
+= Bomb Run
+
+Boss2
+= Boss2
+
+BuildSave_0.sav from the save folder of Belmont's Curse. Level, experience and upgrade fragments. Close the game first.
+= BuildSave_0.sav из папки сохранений Belmont's Curse. Уровень, опыт и фрагменты улучшений. Сначала закройте игру.
+
+C scrolls
+= Свитки C
+
+Campaign.sav from %LOCALAPPDATA%\\BANDAI NAMCO Entertainment\\ACE COMBAT 8\\Saved\\SaveGames. MRP, score and hangar slots. Close the game first.
+= Campaign.sav из %LOCALAPPDATA%\BANDAI NAMCO Entertainment\ACE COMBAT 8\Saved\SaveGames. MRP, счёт и места в ангаре. Сначала закройте игру.
+
+CareLess
+= CareLess
+
+Classy
+= Classy
+
+Clover tickets
+= Клеверные билеты
+
+Cody wins
+= Победы Коди
+
+Cody's best score
+= Рекорд Коди
+
+Connor
+= Connor
+
+Continence
+= Позывы
+
+Corporations
+= Корпорации
+
+Customize_v002.sav from the save folder of Shinobi Striker. The scrolls of each grade and your rank points. Close the game first.
+= Customize_v002.sav из папки сохранений Shinobi Striker. Свитки каждого ранга и ваши очки ранга. Сначала закройте игру.
+
+D scrolls
+= Свитки D
+
+Data points
+= Очки данных
+
+Defence upgrades
+= Улучшения защиты
+
+Drakkan
+= Drakkan
+
+Extra spins
+= Дополнительные вращения
+
+Forge material 1
+= Материал для ковки 1
+
+Forge material 2
+= Материал для ковки 2
+
+Forge material 3
+= Материал для ковки 3
+
+GameDataFull.json from %USERPROFILE%\\AppData\\LocalLow\\Panik\\CloverPit\\SaveData\\GameData. Clover tickets, spins and run counts. Coins are kept in a packed form and stay in the Tree. Close the game first.
+= GameDataFull.json из %USERPROFILE%\AppData\LocalLow\Panik\CloverPit\SaveData\GameData. Клеверные билеты, вращения и число забегов. Монеты хранятся в упакованном виде и остаются в дереве. Сначала закройте игру.
+
+GameSlot_0.sav from %LOCALAPPDATA%\\EnderMagnolia\\Saved\\SaveGames. Level and currencies. Close the game first.
+= GameSlot_0.sav из %LOCALAPPDATA%\EnderMagnolia\Saved\SaveGames. Уровень и валюты. Сначала закройте игру.
+
+Gerald
+= Gerald
+
+Good endings
+= Хорошие концовки
+
+Health fragments
+= Фрагменты здоровья
+
+Hero experience
+= Опыт героев
+
+Highest damage
+= Наибольший урон
+
+Highest island
+= Самый дальний остров
+
+Ignus
+= Ignus
+
+Illiana
+= Illiana
+
+Intimate
+= Intimate
+
+Level 16
+= Уровень 16
+
+Level 17
+= Уровень 17
+
+Lofi
+= Lofi
+
+MRP
+= MRP
+
+Malik
+= Malik
+
+Mana fragments
+= Фрагменты маны
+
+May wins
+= Победы Мэй
+
+May's best score
+= Рекорд Мэй
+
+Most gold
+= Больше всего золота
+
+Most purchases
+= Больше всего покупок
+
+Myriath
+= Myriath
+
+Oni
+= Oni
+
+OrientalInsomniac
+= OrientalInsomniac
+
+OrientalTechno
+= OrientalTechno
+
+Player_<Steam id>.sav from the PlayerData folder of a world in %LOCALAPPDATA%\\AbioticFactor\\Saved\\SaveGames. Money, needs, health, skills and item stacks. Close the game first.
+= Player_<Steam id>.sav из папки PlayerData мира в %LOCALAPPDATA%\AbioticFactor\Saved\SaveGames. Деньги, потребности, здоровье, навыки и стопки предметов. Сначала закройте игру.
+
+Plunger
+= Plunger
+
+Prismatic
+= Prismatic
+
+Rare currency
+= Редкая валюта
+
+Rhodes
+= Rhodes
+
+S scrolls
+= Свитки S
+
+SVT
+= SVT
+
+Save1.sav from %USERPROFILE%\\AppData\\LocalLow\\ArkProject\\ChronoArk. Time money and the gold kept between runs. Close the game first.
+= Save1.sav из %USERPROFILE%\AppData\LocalLow\ArkProject\ChronoArk. Деньги времени и золото, сохраняемое между забегами. Сначала закройте игру.
+
+SaveData from the save folder of Warhammer Survivors. Coins. Close the game first.
+= SaveData из папки сохранений Warhammer Survivors. Монеты. Сначала закройте игру.
+
+SaveData.Nuts from %LOCALAPPDATA%\\ItTakesTwo. Minigame high scores and wins. The chapter you have reached stays in the Tree. Close the game first.
+= SaveData.Nuts из %LOCALAPPDATA%\ItTakesTwo. Рекорды и победы в мини-играх. Достигнутая глава остаётся в дереве. Сначала закройте игру.
+
+SaveSlot.sav from %LOCALAPPDATA%\\CrabChampions\\Saved\\SaveGames. Keys, account level and the wins and attempts of each difficulty. Close the game first.
+= SaveSlot.sav из %LOCALAPPDATA%\CrabChampions\Saved\SaveGames. Ключи, уровень учётной записи, победы и попытки на каждой сложности. Сначала закройте игру.
+
+Saved money
+= Отложенные деньги
+
+Smokin
+= Smokin
+
+SongOfTheSea
+= SongOfTheSea
+
+Spins left
+= Осталось вращений
+
+Stages completed
+= Пройдено этапов
+
+Story.slot save from the save folder of ReStory. The money in your wallet. Close the game first.
+= Story.slot из папки сохранений ReStory. Деньги в вашем кошельке. Сначала закройте игру.
+
+Tank Brothers
+= Tank Brothers
+
+Time money
+= Деньги времени
+
+Total MRP
+= Всего MRP
+
+Tug of War
+= Tug of War
+
+Whack-A-Cody
+= Whack-A-Cody
+
+World 0
+= Мир 0
+
+Zefira
+= Zefira
+
+data.sav from the User folder inside the game's install folder. Tries for the first worlds. Close the game first.
+= data.sav из папки User в каталоге игры. Попытки в первых мирах. Сначала закройте игру.
+
+profile.json from the save folder of House Flipper 2. Money and statistics. Close the game first.
+= profile.json из папки сохранений House Flipper 2. Деньги и статистика. Сначала закройте игру.
+
+save.haste from the save folder of HASTE. The health, energy and resource of the run in progress. Close the game first.
+= save.haste из папки сохранений HASTE. Здоровье, энергия и ресурс текущего забега. Сначала закройте игру.
+
+save.json from Steam\\userdata\\<account>\\1337520\\remote. Totals and records across your runs. Close the game first.
+= save.json из Steam\userdata\<account>\1337520\remote. Итоги и рекорды всех забегов. Сначала закройте игру.
+
+slot1.rdsave from the save folder of Rhythm Doctor. The rank of each level. Close the game first.
+= slot1.rdsave из папки сохранений Rhythm Doctor. Оценка за каждый уровень. Сначала закройте игру.
+
+slot_1.lua to slot_3.lua from the save folder of Kingdom Rush 6. Gems, difficulty, items, level stars and hero experience. Close the game first.
+= slot_1.lua – slot_3.lua из папки сохранений Kingdom Rush 6. Самоцветы, сложность, предметы, звёзды уровней и опыт героев. Сначала закройте игру.
+
+users.xml from the Shadow Fight 2 save folder. Coins, gems, level, experience and forge materials. Close the game first.
+= users.xml из папки сохранений Shadow Fight 2. Монеты, самоцветы, уровень, опыт и материалы для ковки. Сначала закройте игру.
+
+Game screen: MRP, score and aircraft set slots. The packed save is unpacked and its checksum written again
+= Экран игры: MRP, счёт и ячейки наборов самолётов. Упакованное сохранение распаковывается, а его контрольная сумма записывается заново
+
+Game screen: clover tickets, spins and run counts. The save's XOR encryption is removed and put back on save
+= Экран игры: клеверные билеты, вращения и число забегов. XOR-шифрование снимается и накладывается снова при сохранении
+
+Game screen: coins, gems, level, experience and forge materials
+= Экран игры: монеты, самоцветы, уровень, опыт и материалы для ковки
+
+Game screen: data points and each corporation's level and reputation
+= Экран игры: очки данных, уровень и репутация каждой корпорации
+
+Game screen: gems, difficulty, items, level stars and hero experience
+= Экран игры: самоцветы, сложность, предметы, звёзды уровней и опыт героев
+
+Game screen: health, energy and resource of the run
+= Экран игры: здоровье, энергия и ресурс забега
+
+Game screen: keys, account level and the record of each difficulty
+= Экран игры: ключи, уровень учётной записи и результаты на каждой сложности
+
+Game screen: level and currencies
+= Экран игры: уровень и валюты
+
+Game screen: level, experience and upgrade fragments
+= Экран игры: уровень, опыт и фрагменты улучшений
+
+Game screen: money, needs, health, skills and item stacks
+= Экран игры: деньги, потребности, здоровье, навыки и стопки предметов
+
+Game screen: scrolls and rank points
+= Экран игры: свитки и очки ранга
+
+Game screen: the high scores and wins of the minigames
+= Экран игры: рекорды и победы в мини-играх
+
+Game screen: the money in your wallet
+= Экран игры: деньги в кошельке
+
+Game screen: the rank of each level
+= Экран игры: оценка за каждый уровень
+
+Game screen: time money and the saved gold
+= Экран игры: деньги времени и сохранённое золото
+
+Game screen: totals and records across your runs
+= Экран игры: итоги и рекорды всех забегов
+
+Game screen: tries on the first worlds
+= Экран игры: попытки в первых мирах
+
+Game screen: your coins
+= Экран игры: ваши монеты
+
+(open the file with the file browser)
+= (откройте файл через обозреватель файлов)
+
+RhythmWeightlifter
+= RhythmWeightlifter
+
+OrientalDubstep
+= OrientalDubstep
+
+IntimateH
+= IntimateH
+
+GongXi
+= GongXi
+
+Unreachable
+= Unreachable
+
+Pomeranian
+= Pomeranian
+
+SongOfTheSeaH
+= SongOfTheSeaH
+
+BeansHopper
+= BeansHopper
+
+MeetAndTweet
+= MeetAndTweet
+
+Lounge
+= Lounge
+
+ClassyH
+= ClassyH
+
+DistantDuet
+= DistantDuet
+
+DistantDuetH
+= DistantDuetH
+
+Lesmis
+= Lesmis
+
+BlackestLuxuryCar
+= BlackestLuxuryCar
+
+Heldbeats
+= Heldbeats
+
+Unbeatable
+= Unbeatable
+
+Invisible
+= Invisible
+
+InvisibleH
+= InvisibleH
+
+Steinway
+= Steinway
+
+KnowYou
+= KnowYou
+
+Murmurs
+= Murmurs
+
+SparkLine
+= SparkLine
+
+InsomniacHard
+= InsomniacHard
+
+LuckyBreak
+= LuckyBreak
+
+Freezeshot
+= Freezeshot
+
+VividStasis
+= VividStasis
+
+FreezeshotH
+= FreezeshotH
+
+AthleteTherapy
+= AthleteTherapy
+
+StevensonsTango
+= StevensonsTango
+
+AthleteFinale
+= AthleteFinale
+
+HaileyDuet
+= HaileyDuet
+
+Beatblock
+= Beatblock
+
+EdegaRave
+= EdegaRave
+
+PaigesReckoning
+= PaigesReckoning
+
+Blurred
+= Blurred
+
+Bitterness
+= Bitterness
+
 Save1.sav to Save3.sav and AutoSave.sav from the game's SaveGames folder. Gold, health, courage, level and experience. Close the game first.
 = Save1.sav – Save3.sav и AutoSave.sav из папки SaveGames игры. Золото, здоровье, храбрость, уровень и опыт. Сначала закройте игру.
 
@@ -70373,9 +70774,6 @@ Game screen: gold, health, courage, level and experience
 Game screen: money, element release points, mercenary rank points and item counts
 = Экран игры: деньги, очки высвобождения стихий, очки ранга наёмника и количество предметов
 
-Game screen: gold
-= Экран игры: золото
-
 Game screen: the experience and missions won of every trooper
 = Экран игры: опыт и выигранные миссии каждого бойца
 
@@ -70387,9 +70785,6 @@ Game screen: currency earned and spent, and slime tokens
 
 Game screen: money and the levels of the active party
 = Экран игры: деньги и уровни активного отряда
-
-Game screen: money
-= Экран игры: деньги
 
 Game screen: health, food, level, experience and skill points
 = Экран игры: здоровье, еда, уровень, опыт и очки навыков
@@ -70408,6 +70803,201 @@ Game screen: levels completed, last level and plush toys
 
 Game screen: cookies, fish and the cats' health
 = Экран игры: печенье, рыба и здоровье котов
+
+<name>.save from Documents\Barotrauma\Saves\Multiplayer. The campaign's money, levels passed, reputation with each faction, and your hired crew's experience, salary, talent points and skills. The file holds the submarine as well; it is kept as it is. The players of a multiplayer campaign are in the <name>_CharacterData.xml beside it, which has its own screen. Close the game first.
+= <name>.save из Documents\Barotrauma\Saves\Multiplayer. Деньги кампании, пройденные уровни, репутация у каждой фракции, а также опыт, жалованье, очки талантов и навыки нанятого экипажа. Файл содержит и подводную лодку; она остаётся как есть. Игроки сетевой кампании находятся рядом, в <name>_CharacterData.xml, у которого свой экран. Сначала закройте игру.
+
+<name>.save, <name>_CharacterData.xml (the players of a multiplayer campaign)
+= <name>.save, <name>_CharacterData.xml (игроки сетевой кампании)
+
+<name>_CharacterData.xml from Documents\Barotrauma\Saves\Multiplayer, beside the campaign's .save file. Every player's money, experience, talent points and skills, and what they carry. A skill goes up to 100, quality from 0 to 3. Close the game first.
+= <name>_CharacterData.xml из Documents\Barotrauma\Saves\Multiplayer, рядом с файлом .save кампании. Деньги, опыт, очки талантов и навыки каждого игрока и вещи при нём. Навык растёт до 100, качество от 0 до 3. Сначала закройте игру.
+
+A player's own file: health, hunger, sanity, temperature and wetness, the inventory and worn backpack (add, swap or remove items, repair gear, freshen food, full stacks of crafting materials) and the recipes learned. The world file: the season, the days passed and left in it, and every chest
+= Файл игрока: здоровье, сытость, рассудок, температура и влажность, инвентарь и надетый рюкзак (добавление, замена и удаление предметов, починка снаряжения, свежая еда, полные стопки материалов), изученные рецепты. Файл мира: время года, его прошедшие и оставшиеся дни и все сундуки
+
+A save from %LOCALAPPDATA%\Medieval_Dynasty\Saved\SaveGames, from version 2 of the game on. Every player's needs, skills and bag, the village storage, your villagers, the season, the technology points and the world rules. Coins are in the bag. Close the game first.
+= Сохранение из %LOCALAPPDATA%\Medieval_Dynasty\Saved\SaveGames, начиная с версии игры 2. Потребности, навыки и сумка каждого игрока, склад деревни, жители, время года, очки технологий и правила мира. Монеты лежат в сумке. Сначала закройте игру.
+
+A season you pick starts on its first day.
+= Выбранное время года начинается с первого дня.
+
+Adachi
+= Adachi
+
+Adventure items
+= Предметы приключения
+
+Adventure places and bosses
+= Места и боссы приключения
+
+Archetype levels
+= Уровни архетипов
+
+Best time (ms)
+= Лучшее время (мс)
+
+Boosts left
+= Осталось ускорений
+
+Campaign items
+= Предметы кампании
+
+Campaign places and bosses
+= Места и боссы кампании
+
+Can Quest, stage {0}
+= Can Quest, этап {0}
+
+Careers and sandboxes from %USERPROFILE%\Saved Games\Frontier Developments\Jurassic World Evolution 2. The money of every park you have opened and how much of each species' genome is known: 100 lets you make the species as if every fossil had been found. Close the game first.
+= Карьеры и песочницы из %USERPROFILE%\Saved Games\Frontier Developments\Jurassic World Evolution 2. Деньги каждого открытого парка и изученная доля генома каждого вида: при 100 вид можно создать так, будто найдены все окаменелости. Сначала закройте игру.
+
+Chitose
+= Chitose
+
+CommanderSlot000.sav from %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames. The officers of your station: their trait, missions, years of service and stress. Stress runs from 0 to 1 and is only in the file for officers who have some. Close the game first.
+= CommanderSlot000.sav из %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames. Бойцы вашего участка: черта, задания, годы службы и стресс. Стресс идёт от 0 до 1 и записан только у тех, у кого он есть. Сначала закройте игру.
+
+Crazy Delivery, course {0}
+= Crazy Delivery, трасса {0}
+
+Fills Ichiban's bond with every party member as far as it goes now. The drink links and party talks stay to be seen.
+= Поднимает связь Ichiban с каждым членом отряда до нынешнего предела. Сцены Drink Link и разговоры отряда можно посмотреть и дальше.
+
+Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Base staff member (rank, skill, section, morale, proficiency, stat bonus; buttons to promote everyone to S++ and max morale), resource stockpiles with a Max crafting materials button, a button to open every Mother Base section, and the Mother Base and lifetime-statistics counters; every other variable in the save is in the Tree under the game's own variable names. The save's encryption and checksum are redone on write
+= Экран игры: GMP (и кошелёк FOB), очки героизма и демонов, все сотрудники Mother Base (ранг, навык, отдел, мораль, мастерство, бонус к характеристикам; кнопки «повысить всех до S++» и «максимум морали»), запасы ресурсов с кнопкой «Максимум материалов для крафта», кнопка открытия всех отделов Mother Base и счётчики Mother Base и общей статистики; все остальные переменные сохранения находятся в дереве под собственными именами переменных игры. Шифрование и контрольная сумма сохранения пересчитываются при записи
+
+Game screen: Ichiban's and Kiryu's money, everyone's level, bond and job levels, your Sujimon and the best scores of the minigames. The save is decrypted, with its checksum kept right
+= Игровой экран: деньги Ichiban и Kiryu, уровень, связь и уровень профессии каждого, ваши Sujimon и лучшие результаты мини-игр. Сохранение расшифровывается, контрольная сумма остаётся верной
+
+Game screen: every character's traits and trait points, archetype levels, materials, consumables, and the levels of weapons, mutators and relic fragments. World files: the difficulty of the campaign and the adventure, and what each area rolled
+= Игровой экран: черты и очки черт каждого персонажа, уровни архетипов, материалы, расходники, уровни оружия, мутаторов и фрагментов реликвий. Файлы миров: сложность кампании и приключения и что выпало в каждой области
+
+Game screen: money, the upgrades of the Goromaru and the best scores of the minigames. The save is decrypted, with its checksum kept right
+= Игровой экран: деньги, улучшения корабля Goromaru и лучшие результаты мини-игр. Сохранение расшифровывается, контрольная сумма остаётся верной
+
+Game screen: the best rating, best time and times completed of every mission (LevelStats.sav), and the missions and grades that open rewards (MetaGameProfile.sav). Commander mode (CommanderSlot000.sav): every officer's trait, missions, years of service and stress
+= Экран игры: лучший результат, лучшее время и число прохождений каждого задания (LevelStats.sav), а также задания и оценки, открывающие награды (MetaGameProfile.sav). Режим командира (CommanderSlot000.sav): черта, задания, годы службы и стресс каждого бойца
+
+Game screen: the best score and best time of every mission, on normal and on hard. The save's encryption and checksum are redone on write
+= Игровой экран: лучший результат и лучшее время каждого задания на обычной и высокой сложности. Шифрование и контрольная сумма сохранения пересчитываются при записи
+
+Game screen: the campaign's money, levels passed, reputation with each faction, and the hired crew's experience, talent points, salary and skills. The players of a multiplayer campaign: money, experience, talent points, skills and what they carry. The .save file (a gzip bundle of the submarine and the game session) is opened and packed again with the submarine kept as it was
+= Игровой экран: деньги кампании, пройденные уровни, репутация у каждой фракции, а также опыт, очки талантов, жалованье и навыки нанятого экипажа. Игроки сетевой кампании: деньги, опыт, очки талантов, навыки и вещи при себе. Файл .save (архив gzip с подводной лодкой и игровой сессией) распаковывается и упаковывается заново, а подводная лодка остаётся как была
+
+Game screen: the money of every park you have opened and how much of each species' genome is known; rating, guests, appeal and profit are shown. The file's checksum is written again
+= Игровой экран: деньги каждого открытого парка и изученная доля генома каждого вида; рейтинг, гости, привлекательность и прибыль показаны. Контрольная сумма файла записывается заново
+
+Genomes (%)
+= Геномы (%)
+
+Golf, bingo
+= Гольф, бинго
+
+Golf, closest to the pin (easy)
+= Гольф, ближе к лунке (легко)
+
+Golf, closest to the pin (hard)
+= Гольф, ближе к лунке (трудно)
+
+Golf, closest to the pin (normal)
+= Гольф, ближе к лунке (обычно)
+
+Goromaru
+= Goromaru
+
+Guests
+= Гости
+
+Ichiban
+= Ichiban
+
+Ichiban's money (¥)
+= Деньги Ichiban (¥)
+
+Job is the level of the job a character joined with, Hero for Ichiban.
+= «Профессия» показывает уровень той профессии, с которой персонаж пришёл в отряд; у Ichiban это Герой.
+
+Joongi Han
+= Joongi Han
+
+MGSV_GZ_Save_Data_GL_EN0 and MGSV_GZ_Save_Data_GL_EN1 from Steam\userdata\<your id>\311340\remote. The best score and best time of every mission you have cleared, on normal and on hard. A time is in milliseconds: 90000 is a minute and a half. Close the game first.
+= MGSV_GZ_Save_Data_GL_EN0 и MGSV_GZ_Save_Data_GL_EN1 из Steam\userdata\<your id>\311340\remote. Лучший результат и лучшее время каждого пройденного задания на обычной и высокой сложности. Время указано в миллисекундах: 90000 это полторы минуты. Сначала закройте игру.
+
+Mad Batting, course {0}
+= Mad Batting, трасса {0}
+
+Max every bond
+= Все связи на максимум
+
+Mutators
+= Мутаторы
+
+Nanba
+= Nanba
+
+Parks
+= Парки
+
+Profit
+= Прибыль
+
+Raise every Sujimon to level 50
+= Поднять всех Sujimon до 50 уровня
+
+Raise to 50
+= Поднять до 50
+
+Rating (%)
+= Рейтинг (%)
+
+Relic fragments
+= Фрагменты реликвий
+
+Reward share (%)
+= Доля награды (%)
+
+Saeko
+= Saeko
+
+Season and technology
+= Время года и технологии
+
+Seonhee
+= Seonhee
+
+Sets the level of every Sujimon you have caught to 50, with the experience that goes with it.
+= Ставит каждому пойманному Sujimon уровень 50 и соответствующий опыт.
+
+Sicko Snap, course {0}
+= Sicko Snap, трасса {0}
+
+Sujimon
+= Sujimon
+
+The newest numbered file in Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id>. The season of the world, the days passed and left in it, and what every chest holds. The caves follow the day and the season of the Master world, so edit the Master file. A player's own file (health, inventory) opens on its own screen, and the .meta file beside the save keeps the old day for the server list until the game saves again. Stop the server (or the game) first.
+= Самый новый пронумерованный файл в Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id>. Время года в мире, его прошедшие и оставшиеся дни и содержимое каждого сундука. Пещеры следуют дню и времени года мира Master, поэтому редактируйте файл Master. Собственный файл игрока (здоровье, инвентарь) открывается на своём экране, а файл .meta рядом с сохранением хранит старый день для списка серверов, пока игра снова не сохранится. Сначала остановите сервер (или игру).
+
+The traits of a character take {0} points at most. Lower another one first.
+= Черты одного персонажа вмещают не больше {0} очков. Сначала понизьте другую.
+
+Tomizawa
+= Tomizawa
+
+Trait unlocked
+= Черта открыта
+
+Years in SWAT
+= Лет в SWAT
+
+Zhao
+= Zhao
+
+profile.sav from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, in the folder named after your account. With more than one character, each entry starts with the character's number. Close the game first.
+= profile.sav из %LOCALAPPDATA%\Remnant2\Saved\SaveGames, в папке с именем вашей учётной записи. Если персонажей несколько, каждая запись начинается с номера персонажа. Сначала закройте игру.
+
+save_0.sav, save_1.sav and so on from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, in the folder named after your account: one file for each character. Shows the places, bosses and items that the campaign and the adventure rolled, and the area each is in. A new difficulty counts for the world as it is, without a new roll. Close the game first.
+= save_0.sav, save_1.sav и так далее из %LOCALAPPDATA%\Remnant2\Saved\SaveGames, в папке с именем вашей учётной записи: по файлу на персонажа. Показывает места, боссов и предметы, выпавшие в кампании и приключении, и область, где они находятся. Новая сложность действует для мира как он есть, без нового броска. Сначала закройте игру.
 
 ach.sav in the game's Local Store folder. The achievements you have, as ticks. Close the game first.
 = ach.sav в папке Local Store игры. Полученные достижения в виде галочек. Сначала закройте игру.
