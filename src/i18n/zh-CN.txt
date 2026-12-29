@@ -73486,6 +73486,134 @@ Game screen: the Force points earned so far
 Game screen: the rank and how much of the game is finished
 = 游戏界面： 等级和游戏完成度
 
+<Steam id>.sav from %LOCALAPPDATA%\\Hatred\\Saved\\SaveGames. The survival score and perks. Close the game first.
+= %LOCALAPPDATA%\Hatred\Saved\SaveGames 中的 <Steam id>.sav。生存分数和特长。请先关闭游戏。
+
+A .json file from %APPDATA%\\Promotion Software GmbH\\EMERGENCY 5\\local\\campaign, also used by Emergency 2016, 2017 and 20. The score of the saved mission. Close the game first.
+= %APPDATA%\Promotion Software GmbH\EMERGENCY 5\local\campaign 中的 .json 文件，Emergency 2016、2017 和 20 也使用它。已保存任务的分数。请先关闭游戏。
+
+Autocracy
+= 专制
+
+Brawler slots
+= 斗士栏位
+
+Bureaucracy
+= 官僚主义
+
+Game screen for Emergency 5, 2016, 2017 and 20: the score of a saved mission
+= Emergency 5、2016、2017 和 20 的游戏界面：已保存任务的分数
+
+Game screen: bureaucracy, autocracy, independence and humanism
+= 游戏界面：官僚主义、专制、独立和人道主义
+
+Game screen: experience, orbs, depth, deaths and time played of each profile
+= 游戏界面：每个档案的经验、能量球、深度、死亡次数和游戏时间
+
+Game screen: kills, deaths, best combo and play time
+= 游戏界面：击杀、死亡、最高连击和游戏时间
+
+Game screen: player level, games played, MVP awards and brawler slots
+= 游戏界面：玩家等级、游戏场数、MVP 次数和斗士栏位
+
+Game screen: seeds
+= 游戏界面：种子
+
+Game screen: souls and the times the game was finished
+= 游戏界面：灵魂和通关次数
+
+Game screen: the difficulty of each slot and the best score, grade and time of every level
+= 游戏界面：每个存档位的难度，以及每一关的最高分、评级和时间
+
+Game screen: the score of every finished mission of Emergency 3 and Emergency 4
+= 游戏界面：Emergency 3 和 Emergency 4 中每个已完成任务的分数
+
+Game screen: the survival score and the two survival perks
+= 游戏界面：生存分数和两个生存特长
+
+Game screen: the veterancy of the squads kept between campaign missions
+= 游戏界面：战役任务之间保留的小队的老练度
+
+Humanism
+= 人道主义
+
+Independence
+= 独立
+
+Knight
+= 骑士
+
+MVP awards
+= MVP 次数
+
+Max depth
+= 最大深度
+
+Perk 1
+= 特长 1
+
+Perk 2
+= 特长 2
+
+RuinerSaveSlot.sav from %LOCALAPPDATA%\\Ruiner\\Saved\\SaveGames. Kills, deaths and combos. Close the game first.
+= %LOCALAPPDATA%\Ruiner\Saved\SaveGames 中的 RuinerSaveSlot.sav。击杀、死亡和连击。请先关闭游戏。
+
+SaveSlot_<n>.sav from %LOCALAPPDATA%\\Gigantosaurus\\Saved\\SaveGames. Seeds. Close the game first.
+= %LOCALAPPDATA%\Gigantosaurus\Saved\SaveGames 中的 SaveSlot_<n>.sav。种子。请先关闭游戏。
+
+The SaveData file of the game. Player level, games played and MVP awards. Close the game first.
+= 游戏的 SaveData 文件。玩家等级、游戏场数和 MVP 次数。请先关闭游戏。
+
+The game's save folder
+= 游戏的存档文件夹
+
+The savegames file from %USERPROFILE%\\AppData\\LocalLow\\SixthVowel\\ElementSpace. Your standing in the four values. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\SixthVowel\ElementSpace 中的 savegames 文件。你在四项数值上的情况。请先关闭游戏。
+
+campaignprogress.xml from the Data\\Save folder of the game. The score of every finished mission in Emergency 3 and Emergency 4. Close the game first.
+= 游戏 Data\Save 文件夹中的 campaignprogress.xml。Emergency 3 和 Emergency 4 中每个已完成任务的分数。请先关闭游戏。
+
+darkstar_<n>.sav from %LOCALAPPDATA%\\blackstar_uproject\\Saved\\SaveGames. Souls and the times the game was finished. Close the game first.
+= %LOCALAPPDATA%\blackstar_uproject\Saved\SaveGames 中的 darkstar_<n>.sav。灵魂和通关次数。请先关闭游戏。
+
+gamesave from Steam\\userdata\\<your id>\\1244950\\remote. The difficulty of each slot and the best score, grade and time of every level. Close the game first.
+= Steam\userdata\<your id>\1244950\remote 中的 gamesave。每个存档位的难度，以及每一关的最高分、评级和时间。请先关闭游戏。
+
+persistent_squads.lua from Documents\\My Games\\Company of Heroes\\Savegames. The veterancy of the squads you keep between campaign missions. Close the game first.
+= Documents\My Games\Company of Heroes\Savegames 中的 persistent_squads.lua。战役任务之间保留的小队的老练度。请先关闭游戏。
+
+session.xml from Documents\\My Games\\SteamWorld Dig. Experience, orbs, depth, deaths and time played of each profile. Close the game first.
+= Documents\My Games\SteamWorld Dig 中的 session.xml。每个档案的经验、能量球、深度、死亡次数和游戏时间。请先关闭游戏。
+
+Veterancy
+= 老兵等级
+
+Squad 1
+= 小队 1
+
+Squad 2
+= 小队 2
+
+Squad 3
+= 小队 3
+
+Spirit stones
+= 灵石
+
+Max mood
+= 心情上限
+
+Comprehension
+= 悟性
+
+The .cache files of a save, in %USERPROFILE%\AppData\LocalLow\guigugame\guigubahuang\Steam\CacheData. Open them one at a time: the screen shows on the one that holds the characters. Your cultivator is the first of them. Close the game first.
+= 存档的 .cache 文件位于 %USERPROFILE%\AppData\LocalLow\guigugame\guigubahuang\Steam\CacheData。请逐个打开：在保存角色的那个文件上会显示此界面。你的修士是其中第一个。请先关闭游戏。
+
+<name>.cache (several per save; the one with the characters)
+= <名称>.cache（每个存档有多个；选保存角色的那个）
+
+Game screen: spirit stones, health, energy and mood with their maximums, attack, defence, luck, comprehension, charm and reputation of your cultivator
+= 游戏界面：灵石、生命、精力和心情及其上限，你的修士的攻击、防御、气运、悟性、魅力和声望
 
 Corvus
 = Corvus
@@ -73693,3 +73821,6 @@ Hand axe
 
 Heavy axe
 = 重斧
+
+game.bo2 in the folder of each save
+= 每个存档文件夹中的 game.bo2
