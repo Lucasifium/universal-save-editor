@@ -1,0 +1,21 @@
+name = "Ninja Assault"
+tab = "Missions"
+accent = [150, 50, 50]
+kind = "Ninja Assault save"
+markers = []
+subtitle = '''Close the emulator first.'''
+
+[[tables]]
+title = "Unlocked"
+path = "/Unlocked"
+cols = [["Unlocked", ""]]
+
+[[tables]]
+title = "Completed"
+path = "/Completed"
+cols = [["Completed", ""]]
+
+[[tables]]
+title = "Missions"
+path = "/Missions"
+cols = [["Completed", ""]]

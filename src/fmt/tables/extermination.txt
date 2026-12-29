@@ -1,0 +1,173 @@
+!kind|Extermination save
+!size|640
+!is|5|ff
+!is|9|01
+!is|57b|01
+!le|564|u8|2|1|16
+!le|575|u8|2|1|13
+!le|587|u8|2|1|25
+!le|5c3|u8|2|1|109
+@on|0=No|1=Yes
+Dennis>Health|158|f32|0..100
+Dennis>Infection|15c|f32|0..100
+Dennis>Battery|5b2|u16|0..48
+Ammunition>Shotgun|5a8|u16|0..9999
+Ammunition>Grenade launcher|5aa|u16|0..9999
+Ammunition>Flamethrower|5ac|u16|0..99
+Ammunition>Missile launcher|5b0|u16|0..9999
+Ammunition>Machine gun|5b4|u16|0..9999
+Weapon parts>Tactical Grip Unit|564|u8|@on
+Weapon parts>Shotgun Unit|565|u8|@on
+Weapon parts>Grenade Launcher Unit|566|u8|@on
+Weapon parts>Grenade Launcher Unit AT-6|567|u8|@on
+Weapon parts>Flamethrower Unit|568|u8|@on
+Weapon parts>U.R.S. Cover|569|u8|@on
+Weapon parts>Dog Tag Receiver Unit|56a|u8|@on
+Weapon parts>Dot Sight|56b|u8|@on
+Weapon parts>Zoom Scope|56c|u8|@on
+Weapon parts>Night Vision Scope|56d|u8|@on
+Weapon parts>Delta Auto Sight|56e|u8|@on
+Weapon parts>Interceptor Unit|56f|u8|@on
+Weapon parts>Missile Launcher Unit-A|570|u8|@on
+Weapon parts>Missile Launcher Unit-B|571|u8|@on
+Weapon parts>Missile Launcher Unit-C|572|u8|@on
+Weapon parts>Full Auto Trigger Group|573|u8|@on
+Equipment>Climbing Spikes|57d|u8|@on
+Equipment>Arctic Parka|57e|u8|@on
+Equipment>Battery Pack, 6 Gauge|57f|u8|@on
+Equipment>Battery Pack, 18 Gauge|580|u8|@on
+Equipment>Battery Pack, 24 Gauge|581|u8|@on
+Items>Recovery Unit A|582|u8|0..99
+Items>Recovery Unit B|583|u8|0..99
+Items>MTS Vaccine|584|u8|0..99
+Items>Booster Type A|585|u8|0..99
+Items>Booster Type B|586|u8|0..99
+Key items>Card Key Alpha|587|u8|@on
+Key items>Card Key Beta|588|u8|@on
+Key items>Snow Truck Key|589|u8|@on
+Key items>Train Key|58a|u8|@on
+Key items>Crowbar|58b|u8|@on
+Key items>Gary's Bomb|58c|u8|@on
+Key items>Metal Tag 1|58d|u8|@on
+Key items>Metal Tag 2|58e|u8|@on
+Key items>DVD-ROM|58f|u8|@on
+Key items>Roger's Knife|590|u8|@on
+Dog tags>Tag 1|591|u8|@on
+Dog tags>Tag 2|592|u8|@on
+Dog tags>Tag 3|593|u8|@on
+Dog tags>Tag 4|594|u8|@on
+Dog tags>Tag 5|595|u8|@on
+Dog tags>Tag 6|596|u8|@on
+Dog tags>Tag 7|597|u8|@on
+Dog tags>Tag 8|598|u8|@on
+Dog tags>Tag 9|599|u8|@on
+Dog tags>Tag 10|59a|u8|@on
+Dog tags>Tag 11|59b|u8|@on
+Dog tags>Tag 12|59c|u8|@on
+Dog tags>Tag 13|59d|u8|@on
+Dog tags>Tag 14|59e|u8|@on
+Dog tags>Tag 15|59f|u8|@on
+Dennis' memos>Getting Inside the Facility|5c3|u8|@on
+Dennis' memos>Navigating Elevations and Cliffs|5c4|u8|@on
+Dennis' memos>Shortest Route to Rally Point|5c5|u8|@on
+Dennis' memos>Operating the Drawbridge|5c6|u8|@on
+Dennis' memos>Getting Into Transformer Room|5c7|u8|@on
+Dennis' memos>Rally Point Confirmed|5c8|u8|@on
+Dennis' memos>Deactivate Security Lockdown|5c9|u8|@on
+Dennis' memos>Security Lockdown Deactivated|5ca|u8|@on
+Dennis' memos>Activate Freight Elevator|5cb|u8|@on
+Dennis' memos>Way to Ground Facility Bldg. B|5cc|u8|@on
+Dennis' memos>Through Water Filtration|5cd|u8|@on
+Dennis' memos>Effects of Fuel Drum Explosion|5ce|u8|@on
+Dennis' memos>To Bldg. B from Water Filtration|5cf|u8|@on
+Dennis' memos>Mission: Destroy the Fort|5d0|u8|@on
+Dennis' memos>Mission: Destroy the Fort (Rev)|5d1|u8|@on
+Dennis' memos>Route Back to Lab Area|5d2|u8|@on
+Dennis' memos>Detonator in Lvl 1 Lab Arena|5d3|u8|@on
+Dennis' memos>Detonator in Lvl 1 Lab Armed|5d4|u8|@on
+Dennis' memos>Detonator in Lvl 2 Lab Arena|5d5|u8|@on
+Dennis' memos>Detonator in Lvl 2 Lab Armed|5d6|u8|@on
+Dennis' memos>Head Back to Infirmary|5d7|u8|@on
+Dennis' memos>Route to Power Reactor Area|5d8|u8|@on
+Dennis' memos>Route to Power Reactor|5d9|u8|@on
+Dennis' memos>Mission from Madigan|5da|u8|@on
+Dennis' memos>Rush to Power Reactor Rooftop|5db|u8|@on
+Dennis' memos>Escape from Power Reactor|5dc|u8|@on
+Dennis' memos>The Last Detonator and DVD Disc|5dd|u8|@on
+Dennis' memos>Analysis of DVD-ROM Disc|5de|u8|@on
+Dennis' memos>Route to Maximum Security Area|5df|u8|@on
+Dennis' memos>Maximum Security Area Structure|5e0|u8|@on
+Dennis' memos>Evacuation Meeting Point Memo|5e2|u8|@on
+Operation manuals>Manual: Save Terminal|5e3|u8|@on
+Operation manuals>Note: Advisory: Fuel Storage Drums|5e4|u8|@on
+Operation manuals>Usage Note: Slide Rail|5e5|u8|@on
+Operation manuals>Notice: Ammo Supply Storage|5e6|u8|@on
+Operation manuals>Manual: MTS Bed|5e7|u8|@on
+Operation manuals>Procedure: Biohazard Shutters|5e8|u8|@on
+Operation manuals>Notice: Arctic Manholes|5e9|u8|@on
+Operation manuals>Notice: Boiler Room Tools|5ea|u8|@on
+Operation manuals>Usage: Water Drainage Valve|5eb|u8|@on
+Operation manuals>Notice: Door Operation|5ec|u8|@on
+Operation manuals>Guide: Ground Facility Bldg. B|5ed|u8|@on
+Operation manuals>Notice: Air Vents|5ee|u8|@on
+Operation manuals>Usage: Climbing Spikes|5ef|u8|@on
+Operation manuals>Usage: Power Reactor Elevator|5f0|u8|@on
+Operation manuals>Usage: Power Reactor Crane|5f1|u8|@on
+Operation manuals>Device: LCAC Assault Craft|5f2|u8|@on
+Operation manuals>Manual: M-2HB Machine Gun|5f3|u8|@on
+Operation manuals>Manual: M129 Gun Turret|5f4|u8|@on
+Staff logs>Journal: George H., Observer|5f5|u8|@on
+Staff logs>Work Log: Dr. Ernie Hartmann|5f6|u8|@on
+Staff logs>Letter from Drawbridge Tech|5f7|u8|@on
+Staff logs>Last Log of Dr. Jim Jorgensen|5f9|u8|@on
+Staff logs>New Security System|5fa|u8|@on
+Staff logs>Memo: Corporal Kirkwood|5fb|u8|@on
+Staff logs>Work Log: Dr. Jim Jorgensen|5fc|u8|@on
+Staff logs>Memo: Robert Cameron|5fd|u8|@on
+Staff logs>Work Log: Michael, Engineer|5fe|u8|@on
+Staff logs>Memo: Robert C., Engineer|5ff|u8|@on
+Staff logs>Addition by George, An Observer|600|u8|@on
+Staff logs>Memo: Graham M., Engineer|601|u8|@on
+Staff logs>Letter from Sonia to Cindy|602|u8|@on
+Staff logs>Memo: Curtis A., Researcher|603|u8|@on
+Staff logs>Memo: Duane J., Researcher|604|u8|@on
+Staff logs>Last Memo by Julian H|605|u8|@on
+Staff logs>Memo by Cindy Chen|606|u8|@on
+Staff logs>Memo by Excavation Engineer|607|u8|@on
+Staff logs>Note: James B., Researcher|608|u8|@on
+Staff logs>Note by Train Mechanic|609|u8|@on
+Staff logs>Memo by Dudley|60a|u8|@on
+Classified files>Activation of Sentry Gun|60b|u8|@on
+Classified files>Card Key Directive|60d|u8|@on
+Classified files>Notice to Security Officers|60e|u8|@on
+Classified files>Security Lockdown Release|60f|u8|@on
+Classified files>Sealing Maximum Security Area|610|u8|@on
+Classified files>Fort Steward Security Manual|611|u8|@on
+Classified files>Travis' Business Card|612|u8|@on
+Classified files>Last Note from RECON Member|613|u8|@on
+Classified files>RECON Instructions 1|614|u8|@on
+Classified files>RECON Instructions 2|615|u8|@on
+Classified files>Water Filter System|616|u8|@on
+Classified files>RECON Instructions 3|617|u8|@on
+Classified files>RECON Urgent Instructions|618|u8|@on
+Classified files>Life Forms Weakpoint|619|u8|@on
+Classified files>Facility Interior Summary|61a|u8|@on
+Classified files>Database Search B|61b|u8|@on
+Classified files>Lvl 1 Lab Security Corridor|61c|u8|@on
+Classified files>SPML (Missile Launcher)|61d|u8|@on
+Classified files>Lvl 2 Lab Security Corridor|61e|u8|@on
+Classified files>Fort Stewart Power System|61f|u8|@on
+Top secret files>Operation: Cold Limit|620|u8|@on
+Top secret files>Climate in Antarctica|623|u8|@on
+Top secret files>Findings on HO213|624|u8|@on
+Top secret files>Research on HO313|625|u8|@on
+Top secret files>Travis' Note|626|u8|@on
+Top secret files>Excavation Duty Log|627|u8|@on
+Top secret files>Classified Document A|628|u8|@on
+Top secret files>HO214 Incubation Data|629|u8|@on
+Top secret files>Classified Document B|62a|u8|@on
+Top secret files>Hydraulic Observation Booth|62b|u8|@on
+Top secret files>Hydroclast Report|62c|u8|@on
+Top secret files>Classified Document C|62d|u8|@on
+Top secret files>Delivery Log|62e|u8|@on
+Top secret files>Department of Defense Orders|62f|u8|@on

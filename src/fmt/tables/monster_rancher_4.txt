@@ -1,0 +1,156 @@
+!kind|Monster Rancher 4 save
+!size|bee8
+!is|0|01000000
+!sum|u32|u8|0|bee4|bee4
+@on|0=No|1=Yes
+Ranch>Gold|4cc|u32|0..9999999
+Ranch>Total earnings|5b0|u32|0..9999999
+Monsters raised>E rank|5b6|u16|0..9999
+Monsters raised>D rank|5b8|u16|0..9999
+Monsters raised>C rank|5ba|u16|0..9999
+Monsters raised>B rank|5bc|u16|0..9999
+Monsters raised>A rank|5be|u16|0..9999
+Monsters raised>S rank|5c0|u16|0..9999
+Fame>Togle|22dc|u32|0..100
+Fame>Ryuwn|22e0|u32|0..100
+Fame>Torble|22e4|u32|0..100
+Fame>Vizley|22e8|u32|0..100
+Items>Mushroom|2344|u8|0..99
+Items>Potato|2345|u8|0..99
+Items>Carrot|2346|u8|0..99
+Items>Watermelon|2347|u8|0..99
+Items>Mango|2348|u8|0..99
+Items>Banana|2349|u8|0..99
+Items>Peach|234a|u8|0..99
+Items>Melon|234b|u8|0..99
+Items>Squid|234c|u8|0..99
+Items>Salmon|234d|u8|0..99
+Items>Fish|234e|u8|0..99
+Items>Shrimp|234f|u8|0..99
+Items>Beef|2350|u8|0..99
+Items>Pork|2351|u8|0..99
+Items>Energy Bar|2352|u8|0..99
+Items>Vitamin|2353|u8|0..99
+Items>Honey Drops|2354|u8|0..99
+Items>Chocolate|2355|u8|0..99
+Items>Honey Toast|2356|u8|0..99
+Items>Cake|2357|u8|0..99
+Items>Screws|2358|u8|0..99
+Items>Canned Fuel|2359|u8|0..99
+Items>Oily Oil|235a|u8|0..99
+Items>Troron|235b|u8|0..99
+Items>Trokatin|235c|u8|0..99
+Items>Nageel|235d|u8|0..99
+Items>Teromean|235e|u8|0..99
+Items>Baisin|235f|u8|0..99
+Items>Tapaurin|2360|u8|0..99
+Items>Larox|2361|u8|0..99
+Items>Goldoll Sword|2362|u8|0..99
+Items>White Pot|2363|u8|0..99
+Items>Nunchaku|2364|u8|0..99
+Items>Fossil|2365|u8|0..99
+Items>Mocchi Scream|2366|u8|0..99
+Items>Rose Perfume|2367|u8|0..99
+Items>Silver Coin|2368|u8|0..99
+Items>Gold Coin|2369|u8|0..99
+Items>Silver Nugget|236a|u8|0..99
+Items>Gold Nugget|236b|u8|0..99
+Items>Amethyst|236c|u8|0..99
+Items>Ruby|236d|u8|0..99
+Items>Emerald|236e|u8|0..99
+Items>Crystal Skull|236f|u8|0..99
+Items>Rose|2370|u8|0..99
+Items>Teddy Bear|2371|u8|0..99
+Items>Yarn Ball|2372|u8|0..99
+Items>Junk Toy|2373|u8|0..99
+Items>Toy Glasses|2374|u8|0..99
+Items>Battle Cards|2375|u8|0..99
+Items>Reference|2376|u8|0..99
+Items>Bone|2377|u8|0..99
+Items>Fishbone|2378|u8|0..99
+Items>Lucky Medal|2379|u8|0..99
+Items>Magic Medal|237a|u8|0..99
+Items>Intense Medal|237b|u8|0..99
+Items>Healing Medal|237c|u8|0..99
+Items>STR Stone|237e|u8|0..99
+Items>INT Stone|237f|u8|0..99
+Items>ACC Stone|2380|u8|0..99
+Items>SPD Stone|2381|u8|0..99
+Items>TGH Stone|2382|u8|0..99
+Items>LIF Stone|2383|u8|0..99
+Items>Sight Scroll|2384|u8|0..99
+Items>Dumbbells|2385|u8|0..99
+Items>Eagle Eyes|2386|u8|0..99
+Items>Tough Heart|2387|u8|0..99
+Items>Lucky Star|2388|u8|0..99
+Items>Smart Glasses|2389|u8|0..99
+Key items>Mimiccho|238a|u8|@on
+Key items>Mimiccho 2|238b|u8|@on
+Key items>Mimiccho 3|238c|u8|@on
+Key items>Document 1|238d|u8|@on
+Key items>Document 2|238e|u8|@on
+Key items>Document 3|238f|u8|@on
+Key items>Document 4|2390|u8|@on
+Key items>Document 5|2391|u8|@on
+Key items>Document 6|2392|u8|@on
+Key items>Document 7|2393|u8|@on
+Key items>Document 8|2394|u8|@on
+Key items>Document 9|2395|u8|@on
+Key items>Document 10|2396|u8|@on
+Key items>Document 11|2397|u8|@on
+Key items>Document 12|2398|u8|@on
+Key items>Document 13|2399|u8|@on
+Key items>Document 14|239a|u8|@on
+Key items>Document 15|239b|u8|@on
+Key items>Document 16|239c|u8|@on
+Key items>Document 17|239d|u8|@on
+Key items>Document 18|239e|u8|@on
+Key items>Document 19|239f|u8|@on
+Key items>Document 20|23a0|u8|@on
+Key items>Document 21|23a1|u8|@on
+Key items>Document 22|23a2|u8|@on
+Key items>Document 23|23a3|u8|@on
+Key items>Document 24|23a4|u8|@on
+Key items>Document 25|23a5|u8|@on
+Key items>Document 26|23a6|u8|@on
+Key items>Document 27|23a7|u8|@on
+Key items>Document 28|23a8|u8|@on
+Key items>Document 29|23a9|u8|@on
+Key items>Document 30|23aa|u8|@on
+Key items>Document 31|23ab|u8|@on
+Key items>Document 32|23ac|u8|@on
+Key items>Document 33|23ad|u8|@on
+Key items>Document 34|23ae|u8|@on
+Key items>Document 35|23af|u8|@on
+Key items>Document 36|23b0|u8|@on
+Key items>Document 37|23b1|u8|@on
+Key items>Document 38|23b2|u8|@on
+Key items>Document 39|23b3|u8|@on
+Key items>Document 40|23b4|u8|@on
+Key items>Document 41|23b5|u8|@on
+Key items>Document 42|23b6|u8|@on
+Key items>Document 43|23b7|u8|@on
+Key items>Document 44|23b8|u8|@on
+Key items>Document 45|23b9|u8|@on
+Key items>Document 46|23ba|u8|@on
+Key items>Document 47|23bb|u8|@on
+Key items>Document 48|23bc|u8|@on
+Key items>Document 49|23bd|u8|@on
+Key items>Document 50|23be|u8|@on
+Key items>Blue Gaia|23bf|u8|@on
+Key items>Red Gaia|23c0|u8|@on
+Key items>Green Gaia|23c1|u8|@on
+Key items>White Gaia|23c2|u8|@on
+Key items>Heal Mushroom|23c3|u8|@on
+Key items>Black Object|23c4|u8|@on
+Key items>Envelope 1|23c5|u8|@on
+Key items>Envelope 2|23c6|u8|@on
+Key items>Certificate|23c7|u8|@on
+Key items>Letter 1|23c8|u8|@on
+Key items>Letter 2|23c9|u8|@on
+Key items>Trophy|23ca|u8|@on
+Key items>Black Egg|23cb|u8|@on
+Key items>King Feather|23cc|u8|@on
+Key items>Mocchi Doll|23cd|u8|@on
+Key items>Bird Feather|23ce|u8|@on
+Key items>Pamphlet|23cf|u8|@on

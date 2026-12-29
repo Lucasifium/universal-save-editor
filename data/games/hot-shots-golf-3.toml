@@ -1,0 +1,42 @@
+name = "Hot Shots Golf 3"
+tab = "Clubhouse"
+accent = [70, 160, 90]
+kind = "Hot Shots Golf 3 save"
+markers = []
+subtitle = '''Close the emulator first.'''
+
+[[sections]]
+title = "Shop"
+rows = [
+    ["Pinch Hit Coupons", "/Shop/Pinch Hit Coupons"],
+]
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+cols = [["0 to 3 (0 is locked)", ""]]
+
+[[tables]]
+title = "Caddies"
+path = "/Caddies"
+cols = [["0 to 3 (0 is locked)", ""]]
+
+[[tables]]
+title = "Courses"
+path = "/Courses"
+cols = [["0 to 3 (0 is locked)", ""]]
+
+[[tables]]
+title = "Clubs"
+path = "/Clubs"
+cols = [["0 to 3 (0 is locked)", ""]]
+
+[[tables]]
+title = "Balls"
+path = "/Balls"
+cols = [["0 to 3 (0 is locked)", ""]]
+
+[[tables]]
+title = "Shop items"
+path = "/Shop items"
+cols = [["0 to 3 (0 is locked)", ""]]

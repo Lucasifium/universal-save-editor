@@ -1,0 +1,21 @@
+!kind|Katamari Damacy save
+!size|1ba0
+!is|4|01000000
+!le|50|u8|1|1|15
+!crc32|4|1ba0|0|e61434cd
+@on|0=No|1=Yes
+Presents>Apron|50|u8|@on
+Presents>Running Top|51|u8|@on
+Presents>Mawashi|52|u8|@on
+Presents>Cool Mask|53|u8|@on
+Presents>Chef's Hat|54|u8|@on
+Presents>Headphones|55|u8|@on
+Presents>Champion's Belt|56|u8|@on
+Presents>White Guitar|57|u8|@on
+Presents>Aloha Set|58|u8|@on
+Presents>Superhero Scarf|59|u8|@on
+Presents>Crown|5a|u8|@on
+Presents>Wig|5b|u8|@on
+Presents>Camera|5c|u8|@on
+Presents>Ducky|5d|u8|@on
+Presents>White Scarf|5e|u8|@on
