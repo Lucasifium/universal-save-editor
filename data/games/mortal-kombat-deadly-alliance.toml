@@ -1,0 +1,150 @@
+name = "Mortal Kombat: Deadly Alliance"
+tab = "Koins"
+accent = [170, 30, 30]
+kind = "Mortal Kombat: Deadly Alliance save"
+markers = []
+subtitle = '''Close the emulator first.'''
+
+[[sections]]
+title = "Slot 1: Profile"
+rows = [
+    ["Name", "/Slot 1/Profile/Name"],
+    ["Wins", "/Slot 1/Profile/Wins"],
+    ["Losses", "/Slot 1/Profile/Losses"],
+]
+
+[[tables]]
+title = "Slot 1: Koins"
+path = "/Slot 1/Koins"
+cols = [["Held", "/Held"], ["Earned", "/Earned"]]
+
+[[tables]]
+title = "Slot 1: Konquest"
+path = "/Slot 1/Konquest"
+cols = [["Missions", ""]]
+
+[[sections]]
+title = "Slot 2: Profile"
+rows = [
+    ["Name", "/Slot 2/Profile/Name"],
+    ["Wins", "/Slot 2/Profile/Wins"],
+    ["Losses", "/Slot 2/Profile/Losses"],
+]
+
+[[tables]]
+title = "Slot 2: Koins"
+path = "/Slot 2/Koins"
+cols = [["Held", "/Held"], ["Earned", "/Earned"]]
+
+[[tables]]
+title = "Slot 2: Konquest"
+path = "/Slot 2/Konquest"
+cols = [["Missions", ""]]
+
+[[sections]]
+title = "Slot 3: Profile"
+rows = [
+    ["Name", "/Slot 3/Profile/Name"],
+    ["Wins", "/Slot 3/Profile/Wins"],
+    ["Losses", "/Slot 3/Profile/Losses"],
+]
+
+[[tables]]
+title = "Slot 3: Koins"
+path = "/Slot 3/Koins"
+cols = [["Held", "/Held"], ["Earned", "/Earned"]]
+
+[[tables]]
+title = "Slot 3: Konquest"
+path = "/Slot 3/Konquest"
+cols = [["Missions", ""]]
+
+[[sections]]
+title = "Slot 4: Profile"
+rows = [
+    ["Name", "/Slot 4/Profile/Name"],
+    ["Wins", "/Slot 4/Profile/Wins"],
+    ["Losses", "/Slot 4/Profile/Losses"],
+]
+
+[[tables]]
+title = "Slot 4: Koins"
+path = "/Slot 4/Koins"
+cols = [["Held", "/Held"], ["Earned", "/Earned"]]
+
+[[tables]]
+title = "Slot 4: Konquest"
+path = "/Slot 4/Konquest"
+cols = [["Missions", ""]]
+
+[[sections]]
+title = "Slot 5: Profile"
+rows = [
+    ["Name", "/Slot 5/Profile/Name"],
+    ["Wins", "/Slot 5/Profile/Wins"],
+    ["Losses", "/Slot 5/Profile/Losses"],
+]
+
+[[tables]]
+title = "Slot 5: Koins"
+path = "/Slot 5/Koins"
+cols = [["Held", "/Held"], ["Earned", "/Earned"]]
+
+[[tables]]
+title = "Slot 5: Konquest"
+path = "/Slot 5/Konquest"
+cols = [["Missions", ""]]
+
+[[sections]]
+title = "Slot 6: Profile"
+rows = [
+    ["Name", "/Slot 6/Profile/Name"],
+    ["Wins", "/Slot 6/Profile/Wins"],
+    ["Losses", "/Slot 6/Profile/Losses"],
+]
+
+[[tables]]
+title = "Slot 6: Koins"
+path = "/Slot 6/Koins"
+cols = [["Held", "/Held"], ["Earned", "/Earned"]]
+
+[[tables]]
+title = "Slot 6: Konquest"
+path = "/Slot 6/Konquest"
+cols = [["Missions", ""]]
+
+[[sections]]
+title = "Slot 7: Profile"
+rows = [
+    ["Name", "/Slot 7/Profile/Name"],
+    ["Wins", "/Slot 7/Profile/Wins"],
+    ["Losses", "/Slot 7/Profile/Losses"],
+]
+
+[[tables]]
+title = "Slot 7: Koins"
+path = "/Slot 7/Koins"
+cols = [["Held", "/Held"], ["Earned", "/Earned"]]
+
+[[tables]]
+title = "Slot 7: Konquest"
+path = "/Slot 7/Konquest"
+cols = [["Missions", ""]]
+
+[[sections]]
+title = "Slot 8: Profile"
+rows = [
+    ["Name", "/Slot 8/Profile/Name"],
+    ["Wins", "/Slot 8/Profile/Wins"],
+    ["Losses", "/Slot 8/Profile/Losses"],
+]
+
+[[tables]]
+title = "Slot 8: Koins"
+path = "/Slot 8/Koins"
+cols = [["Held", "/Held"], ["Earned", "/Earned"]]
+
+[[tables]]
+title = "Slot 8: Konquest"
+path = "/Slot 8/Konquest"
+cols = [["Missions", ""]]

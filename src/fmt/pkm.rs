@@ -2072,7 +2072,7 @@ mod tests {
     #[test]
     fn crc_known_value() {
         // CRC-16/CCITT-FALSE check value
-        assert_eq!(crc16_ccitt(b"123456789"), 0x29B1);
+        assert_eq!(crc16_ccitt(0xFFFF, b"123456789"), 0x29B1);
     }
 
     #[test]

@@ -1,0 +1,18 @@
+name = "Airline Tycoon First Class"
+tab = "Airlines"
+accent = [60, 120, 200]
+kind = "Airline Tycoon First Class save"
+markers = ["/Airlines/1/Money"]
+subtitle = '''Game<number>.dat from the savegame folder. The money of all four airlines. Close the game first.'''
+tiles = [
+    ["Money", "/Airlines/1/Money"],
+]
+
+[[tables]]
+title = "Airlines"
+path = "/Airlines"
+name = ["/Name"]
+cols = [
+    ["Money", "/Money"],
+    ["Player", "/Player"],
+]

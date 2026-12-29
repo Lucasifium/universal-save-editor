@@ -1,0 +1,22 @@
+name = "Panzer General (1994)"
+tab = "Units"
+accent = [110, 110, 80]
+kind = "Panzer General save"
+markers = ["/Battle"]
+subtitle = '''Close the game first.'''
+
+[[sections]]
+title = "Battle"
+rows = [
+    ["Date", "/Battle/Date"],
+]
+
+[[lists]]
+title = "Axis units"
+path = "/Axis units"
+shape = "map"
+
+[[lists]]
+title = "Allied units"
+path = "/Allied units"
+shape = "map"

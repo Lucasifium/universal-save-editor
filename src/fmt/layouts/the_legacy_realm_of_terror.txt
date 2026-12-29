@@ -1,0 +1,9 @@
+Character>Dexterity|14a2|u16|1..200
+Character>Knowledge|14a4|u16|1..200
+Character>Stamina|14a6|u16|1..200
+Character>Strength|14a8|u16|1..200
+Character>Willpower|14aa|u16|1..200
+Health>Max health|148e|u16|1..32767
+Health>Health|1490|u16|1..32767
+Health>Max magic|1492|u16|1..32767
+Health>Magic|1494|u16|1..32767

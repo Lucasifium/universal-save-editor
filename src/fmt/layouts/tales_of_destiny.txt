@@ -1,0 +1,14 @@
+Party>Gald|a2c|u32|0..9999999
+Party>Lens|a3c|u32|0..9999999
+%Characters|362|ac|Stahn,Rutee,Leon,Garr,Philia,Mary,Karyl,Chelsea,Bruiser
+Level|0|u16|1..99
+Experience|2|u32|0..99999999
+HP|2e|u16|0..9999
+Max HP|2a|u16&2|1..9999
+TP|34|u16|0..999
+Max TP|30|u16&2|0..999
+Strength|36|u16|0..999
+Intellect|48|u16|0..999
+Constitution|4e|u16|0..999
+Agility|54|u16|0..999
+Luck|5a|u16|0..999

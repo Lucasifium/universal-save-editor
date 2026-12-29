@@ -10,6 +10,14 @@
 //! element by element there. Older saves name only `StructProperty`, not which struct, so the
 //! ways a struct can be written are tried until one fills the property exactly (`As`).
 
+mod bloodstained;
+mod crash4;
+mod outcast;
+#[cfg(test)]
+mod packed_tests;
+mod stray;
+mod untildawn;
+
 use super::{gvas_add as add, gvas_pal as pal};
 use crate::tree::{child, int_in, num, unique_key, Backend, Patches, TreeDoc};
 use serde_json::{Map, Value};
@@ -158,11 +166,35 @@ struct P<'a> {
     depth: usize,
     /// Byte arrays that hold a property list are read as one (`NESTED`).
     nested: bool,
+    /// The only array to do that with, when it isn't every one.
+    nested_at: Option<&'static str>,
+    /// A Bloodstained save, whose inventory and shards have layouts of their own.
+    bloodstained: bool,
+    /// The reader of the byte arrays of a game that packs its values its own way.
+    packed: Option<Packed>,
 }
 
-/// The save classes that keep whole objects as byte arrays: Alaskan Road Truckers, Dispatch and
-/// Ready or Not.
-const NESTED: &[&str] = &["ATSSaveGame", "AdHocSaveGameV2", "CommanderProfile"];
+/// The save classes that keep whole objects as byte arrays: Alaskan Road Truckers, Dispatch,
+/// Ready or Not and Bloodstained.
+const NESTED: &[&str] = &["ATSSaveGame", "AdHocSaveGameV2", "CommanderProfile", bloodstained::CLASS];
+/// Games where only this array is read that way. Stray keeps whole levels in the others, which are
+/// left alone.
+const NESTED_AT: &[(&str, &str)] = &[(stray::CLASS, stray::DATA)];
+
+/// Reads the byte array at a pointer up to its end, given its size fields and where its own count
+/// is. `None` leaves it to the ordinary reading.
+type Packed = fn(&mut P, usize, &str, &[usize], usize) -> Option<Value>;
+
+fn packed_for(class: &str) -> Option<Packed> {
+    if outcast::is(class) {
+        return Some(|p, end, ptr, sizes, count_at| ptr.ends_with(outcast::DATA).then(|| outcast::record(p, end, ptr, sizes, count_at))?);
+    }
+    match class.rsplit('.').next()? {
+        crash4::CLASS => Some(crash4::value),
+        untildawn::CLASS => Some(|p, end, ptr, sizes, _| (ptr == untildawn::DATA).then(|| untildawn::read(p, end, ptr, sizes))?),
+        _ => None,
+    }
+}
 
 #[derive(Clone, Copy, PartialEq, Eq, Debug)]
 enum Stop {
@@ -185,7 +217,7 @@ const NATIVE: &[(&str, &str, usize)] = &[
 
 impl<'a> P<'a> {
     fn new(d: &'a [u8], pos: usize, stopped: &'a std::cell::Cell<Option<Stop>>) -> Self {
-        P { d, pos, leaves: vec![], editable: Vec::new(), names: Vec::new(), full_types: false, lwc: false, no_guid: false, untyped_maps: false, stopped, pal: false, pal_early: None, passive_lists: HashMap::new(), pal_world: false, skip_next: false, drop_next: false, limit: d.len(), last_chain: Arc::new([]), dialect: Dialect::Plain, depth: 0, nested: false, spots: HashMap::new() }
+        P { d, pos, leaves: vec![], editable: Vec::new(), names: Vec::new(), full_types: false, lwc: false, no_guid: false, untyped_maps: false, stopped, pal: false, pal_early: None, passive_lists: HashMap::new(), pal_world: false, skip_next: false, drop_next: false, limit: d.len(), last_chain: Arc::new([]), dialect: Dialect::Plain, depth: 0, nested: false, nested_at: None, bloodstained: false, packed: None, spots: HashMap::new() }
     }
     fn take(&mut self, n: usize) -> Result<&[u8], String> {
         if self.stopped.get().is_some() {
@@ -1122,6 +1154,18 @@ impl<'a> P<'a> {
         self.pos = end;
         m
     }
+    /// Shows values at other pointers than where they were read.
+    fn moved(&mut self, to: &HashMap<String, String>) {
+        for (ptr, _) in self.editable.iter_mut().chain(&mut self.names) {
+            if let Some(new) = to.get(ptr) {
+                ptr.clone_from(new);
+            }
+        }
+    }
+    /// Takes values off the list of what can be changed; they are still shown.
+    fn fixed(&mut self, at: &std::collections::HashSet<String>) {
+        self.editable.retain(|(ptr, _)| !at.contains(ptr));
+    }
     fn array(&mut self, inner: &str, end: usize, ptr: &str, sizes: &[usize]) -> Result<Value, String> {
         let count_at = self.pos;
         let n = self.i32()?;
@@ -1137,14 +1181,34 @@ impl<'a> P<'a> {
         // Palworld keeps most of a world (items, buildings, bases) as long byte arrays of its own
         // format: listed byte by byte they made a big world too large to open, and a byte there
         // means nothing on its own.
-        if inner == "ByteProperty" && self.pal && n > 256 && end.checked_sub(self.pos) == Some(n) {
+        if inner == "ByteProperty" && (self.pal || self.nested_at.is_some_and(|at| at != ptr)) && n > 256 && end.checked_sub(self.pos) == Some(n) {
             self.pos = end;
             return Ok(Value::String(format!("<{n} bytes>")));
         }
-        if inner == "ByteProperty" && self.nested && end.checked_sub(self.pos) == Some(n) {
+        if inner == "ByteProperty" && (self.nested || self.nested_at == Some(ptr)) && end.checked_sub(self.pos) == Some(n) {
             if let Some(m) = self.packed_list(end, ptr, sizes, count_at) {
                 return Ok(Value::Object(m));
             }
+            if self.bloodstained && matches!(ptr, bloodstained::INVENTORY | bloodstained::SHARDS) {
+                let (at, leaves) = (self.pos, self.leaves.len());
+                let read = if ptr == bloodstained::INVENTORY { bloodstained::inventory(self, end, ptr) } else { bloodstained::shards(self, end, ptr) };
+                if read.is_ok() || self.stopped.get().is_some() {
+                    return read;
+                }
+                self.pos = at;
+                self.drop_leaves_from(leaves);
+            }
+        }
+        if let Some(read) = self.packed.filter(|_| inner == "ByteProperty" && end <= self.d.len() && end.checked_sub(self.pos) == Some(n)) {
+            let (at, leaves) = (self.pos, self.leaves.len());
+            if let Some(v) = read(self, end, ptr, sizes, count_at) {
+                return Ok(v);
+            }
+            if self.stopped.get().is_some() {
+                return Err("stopped".into());
+            }
+            self.pos = at;
+            self.drop_leaves_from(leaves);
         }
         let item = |i: usize| format!("{ptr}/{i}");
         let mut out = Vec::new();
@@ -1880,43 +1944,70 @@ pub fn parse_headed(d: &[u8]) -> Result<TreeDoc, String> {
 /// `Player.sav` of the Easy Multi Save plugin (Of Ash and Steel): the size of all that follows,
 /// where the player stands and looks, the player's property list behind its size, then the
 /// character's components (a name with every letter moved down by one, a transform, the size and
-/// the property list) and the name of the level.
+/// the property list) and the name of the level. Unreal 5 games keep doubles, and the body the
+/// player moves in a second set of the same after the first (SurrounDead).
 pub fn parse_multi_save(d: &[u8]) -> Result<TreeDoc, String> {
-    const PLACE: usize = 44;
-    const TRANSFORM: usize = 40;
+    const BODY: &str = "Body";
     let bad = || "not an Easy Multi Save player".to_string();
     if d.len() < 128 || d.len() > 1 << 26 || u32::from_le_bytes([d[0], d[1], d[2], d[3]]) as usize != d.len() - 4 {
         return Err(bad());
     }
     let stopped = std::cell::Cell::new(None);
-    let mut p = P::new(d, 4 + PLACE, &stopped);
+    // The plugin's other files are one list behind its own size (SurrounDead).
+    if u32::from_le_bytes([d[4], d[5], d[6], d[7]]) as usize == d.len() - 8 {
+        let mut p = P::new(d, 8, &stopped);
+        p.lwc = true;
+        let props = p.props("", &[0, 4], Some(d.len()))?;
+        if props.is_empty() || d.len() < p.pos || d.len() - p.pos > 4 || d[p.pos..].iter().any(|&b| b != 0) {
+            return Err(bad());
+        }
+        return Ok(document(p, props, "Easy Multi Save data".to_string(), Arc::new(d.to_vec()), None, None));
+    }
     fn part(p: &mut P, ptr: &str) -> Result<Map<String, Value>, String> {
         let at = p.pos;
         let end = usize::try_from(p.i32()?).ok().and_then(|n| p.pos.checked_add(n)).filter(|&e| e <= p.d.len());
         let end = end.ok_or("a part runs past the end")?;
         let props = p.props(ptr, &[0, at], Some(end))?;
-        // Four zeros can follow the list.
-        if end < p.pos || end - p.pos > 4 || p.d[p.pos..end].iter().any(|&b| b != 0) {
+        // Four or eight zeros can follow the list.
+        if end < p.pos || end - p.pos > 8 || p.d[p.pos..end].iter().any(|&b| b != 0) {
             return Err("unexpected data after properties".into());
         }
         p.pos = end;
         Ok(props)
     }
-    let mut view = part(&mut p, "")?;
-    for _ in 0..p.count()? {
-        let n = p.count()?;
-        let name: String = p.take(n)?.iter().map(|&b| char::from(b.wrapping_add(1))).collect();
-        if name.is_empty() || name.len() > 256 || view.contains_key(&name) {
-            return Err(bad());
+    /// A property list and the components after it.
+    fn whole(p: &mut P, ptr: &str, transform: usize) -> Result<Map<String, Value>, String> {
+        let mut view = part(p, ptr)?;
+        for _ in 0..p.count()? {
+            let n = p.count()?;
+            let name: String = p.take(n)?.iter().map(|&b| char::from(b.wrapping_add(1))).collect();
+            if name.is_empty() || name.len() > 256 || view.contains_key(&name) {
+                return Err("a component without a name of its own".into());
+            }
+            p.take(transform)?;
+            let props = part(p, &child(ptr, &name))?;
+            view.insert(name, Value::Object(props));
         }
-        p.take(TRANSFORM)?;
-        let props = part(&mut p, &child("", &name))?;
-        view.insert(name, Value::Object(props));
+        Ok(view)
+    }
+    let mut p = P::new(d, 4 + 44, &stopped);
+    let mut view = whole(&mut p, "", 40);
+    if view.is_err() {
+        p = P::new(d, 4 + 24, &stopped);
+        p.lwc = true;
+        view = whole(&mut p, "", 80);
+        if let Ok(v) = &mut view {
+            if v.contains_key(BODY) {
+                return Err(bad());
+            }
+            p.take(48)?;
+            v.insert(BODY.into(), Value::Object(whole(&mut p, &child("", BODY), 80)?));
+        }
     }
     if p.take(8)? != [0; 8] || !p.fstring()?.starts_with('/') || p.pos != d.len() {
         return Err(bad());
     }
-    Ok(document(p, view, "Easy Multi Save player".to_string(), Arc::new(d.to_vec()), None, None))
+    Ok(document(p, view?, "Easy Multi Save player".to_string(), Arc::new(d.to_vec()), None, None))
 }
 
 /// `tail_ok`: bytes after the properties (Maneater's world actors) are kept as they are.
@@ -1967,6 +2058,9 @@ fn parse_body(d: &[u8], sections: bool, stamp: usize, magic: &[u8], tail_ok: boo
     p.pal_world = class == "/Script/Pal.PalWorldSaveGame";
     let short = class.rsplit('.').next().unwrap_or(&class).to_string();
     p.nested = NESTED.contains(&short.as_str());
+    p.nested_at = NESTED_AT.iter().find(|n| n.0 == short).map(|n| n.1);
+    p.bloodstained = short == bloodstained::CLASS;
+    p.packed = packed_for(&class);
     let rule = add::rule(&short).filter(|_| !p.full_types);
     if let Some(r) = rule {
         p.spots = std::iter::once(r.list).chain(r.seen).map(|l| (l, None)).collect();
@@ -2072,9 +2166,30 @@ fn parse_body(d: &[u8], sections: bool, stamp: usize, magic: &[u8], tail_ok: boo
     }
     let raw = own.cloned().unwrap_or_else(|| Arc::new(d.to_vec()));
     let name = if short.is_empty() { "Unreal Engine save".to_string() } else { format!("Unreal Engine save ({short})") };
+    if outcast::is(&class) {
+        outcast::lift(&mut p, &mut props);
+    }
+    if short == crash4::CLASS {
+        crash4::lift(&mut p, &mut props);
+    }
     let mut doc = document(p, props, name, raw, rule, names);
+    if outcast::is(&class) {
+        outcast::finish(&mut doc);
+    }
+    if short == crash4::CLASS {
+        crash4::finish(&mut doc);
+    }
+    if short == untildawn::CLASS {
+        untildawn::finish(&mut doc);
+    }
     if short == super::trials_of_mana::CLASS {
         doc.rule(Arc::new(super::trials_of_mana::Bag));
+    }
+    if short == bloodstained::CLASS {
+        bloodstained::finish(&mut doc);
+    }
+    if short == stray::CLASS {
+        stray::finish(&mut doc);
     }
     Ok(doc)
 }

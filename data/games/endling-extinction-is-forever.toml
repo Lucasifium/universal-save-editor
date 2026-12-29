@@ -1,0 +1,22 @@
+name = "Endling: Extinction is Forever"
+tab = "Family"
+accent = [210, 110, 40]
+kind = "Endling save"
+markers = ["/Hunger of the cubs"]
+subtitle = '''ProgressionData.sav from %LOCALAPPDATA%\Endling\Saved\SaveGames. How hungry the cubs are, and the results shown at the end. Close the game first.'''
+tiles = [["Day", "/Day"], ["Hunger of the cubs", "/Hunger of the cubs"]]
+
+[[sections]]
+title = "Family"
+rows = [["Day", "/Day"], ["Hunger of the cubs", "/Hunger of the cubs"]]
+
+[[sections]]
+title = "Results"
+rows = [
+    ["Food eaten", "/Results/Food eaten"],
+    ["Scents followed", "/Results/Scents followed"],
+    ["Skills learned by the cubs", "/Results/Skills learned by the cubs"],
+    ["Shelters reached", "/Results/Shelters reached"],
+    ["Fights", "/Results/Fights"],
+    ["Traps set off", "/Results/Traps set off"],
+]

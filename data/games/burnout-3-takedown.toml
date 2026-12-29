@@ -1,0 +1,26 @@
+name = "Burnout 3: Takedown"
+tab = "Driver"
+accent = [220, 110, 30]
+kind = "Burnout 3: Takedown save"
+markers = ["/Driver/Burnout points"]
+subtitle = '''Close the emulator first.'''
+
+[[sections]]
+title = "Driver"
+rows = [
+    ["Burnout points", "/Driver/Burnout points"],
+    ["Crash damage", "/Driver/Crash damage"],
+    ["Race events", "/Driver/Race events"],
+    ["Crash events", "/Driver/Crash events"],
+    ["Playing time (seconds)", "/Driver/Playing time (seconds)"],
+]
+
+[[tables]]
+title = "World Tour"
+path = "/World Tour"
+cols = [["Medal", ""]]
+
+[[tables]]
+title = "Races"
+path = "/Races"
+cols = [["Races", ""]]

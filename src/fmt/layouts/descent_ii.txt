@@ -1,0 +1,25 @@
+Ship>Energy|16df|u16|0..200
+Ship>Shields|16e3|u16|0..200
+Ship>Lives|16e5|u8|0..255
+Ship>Level|16e6|u8|-
+Weapons>Laser|16eb|u16:0:1|0..1
+Weapons>Vulcan|16eb|u16:1:1|0..1
+Weapons>Spreadfire|16eb|u16:2:1|0..1
+Weapons>Plasma|16eb|u16:3:1|0..1
+Weapons>Fusion|16eb|u16:4:1|0..1
+Weapons>Super laser|16eb|u16:5:1|0..1
+Weapons>Gauss|16eb|u16:6:1|0..1
+Weapons>Helix|16eb|u16:7:1|0..1
+Weapons>Phoenix|16eb|u16:8:1|0..1
+Weapons>Omega|16eb|u16:9:1|0..1
+Ammunition>Vulcan rounds|16f1|u16|0..1568
+Missiles and bombs>Concussion|1703|u16|0..20
+Missiles and bombs>Homing|1705|u16|0..10
+Missiles and bombs>Proximity bomb|1707|u16|0..10
+Missiles and bombs>Smart|1709|u16|0..5
+Missiles and bombs>Mega|170b|u16|0..5
+Missiles and bombs>Flash|170d|u16|0..20
+Missiles and bombs>Guided|170f|u16|0..20
+Missiles and bombs>Smart mine|1711|u16|0..15
+Missiles and bombs>Mercury|1713|u16|0..10
+Missiles and bombs>Earthshaker|1715|u16|0..10

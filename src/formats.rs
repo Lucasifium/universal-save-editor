@@ -110,6 +110,10 @@ pub enum Layer {
     OldenEra { around: fmt::olden_era::Around },
     /// 9 Kings: JSON whose values are JSON again, kept in strings.
     NineKings,
+    /// Vampire Crawlers: the data of a file with a checksum over it.
+    VampireCrawlers(Arc<fmt::vampire_crawlers::Around>),
+    /// SIGNALIS: a text kept in the colours of a picture.
+    Signalis(Arc<fmt::signalis::Label>),
     /// Content Warning: named JSON parts joined by `|` under a version line.
     ContentWarning,
     /// Plain names and values in a small layout of their own (see `fmt::forms`).
@@ -122,6 +126,8 @@ pub enum Layer {
     Utf16 { big_endian: bool, bom: bool },
     /// Text in an older code page (its name, such as `Shift_JIS`).
     CodePage(&'static str),
+    /// Quake II (2023): the player's file inside the save's `.pak` archive.
+    QuakePak { archive: Arc<Vec<u8>> },
     /// gzip stream (magic 1F 8B).
     Gzip,
     /// Raw zlib stream.
@@ -342,10 +348,12 @@ pub enum Layer {
     /// Potion Craft `.pcsave`: base64 lines of XORed JSON, one JSON array.
     PotionCraft,
     Wreckfest,
+    /// Tale of Immortal `.cache`: gzip with a key added to every byte.
+    TaleOfImmortal,
     /// JSON with bare `Infinity` / `NaN` numbers (Unity and .NET writers).
     NonFinite,
     /// Bloodstained: Ritual of the Night: GVAS XORed with a counter key stream.
-    Bloodstained { tail: Arc<Vec<u8>> },
+    Bloodstained(Arc<fmt::bloodstained::Around>),
     /// World War Z profile files: zlib with the first four bytes XORed (key from the file name).
     Wwz { seed: u8 },
     /// PAYDAY 2 profile: XOR key stream, MD5 blocks and a typed dictionary (the decoded file is kept to rebuild the save).
@@ -553,6 +561,8 @@ impl Layer {
             Layer::Utf8Bom => "UTF-8 BOM".into(),
             Layer::LenJson => "Length-prefixed JSON".into(),
             Layer::OldenEra { .. } => "Heroes of Might and Magic: Olden Era save".into(),
+            Layer::VampireCrawlers(_) => "Vampire Crawlers checksum".into(),
+            Layer::Signalis(_) => "SIGNALIS cargo label".into(),
             Layer::NineKings => "JSON kept inside JSON (9 Kings)".into(),
             Layer::Form(form) => form.name.into(),
             Layer::ContentWarning => "Named JSON parts (Content Warning)".into(),
@@ -565,6 +575,7 @@ impl Layer {
             Layer::Utf16 { big_endian, bom } => {
                 format!("UTF-16 {}{}", if *big_endian { "BE" } else { "LE" }, if *bom { "" } else { " (no BOM)" })
             }
+            Layer::QuakePak { .. } => "Quake II save archive (game.ssv)".into(),
             Layer::Gzip => "gzip".into(),
             Layer::PaddedGzip(_) => "gzip, filled up with zeros".into(),
             Layer::Goat3 => "Goat Simulator 3 encryption and zlib".into(),
@@ -678,8 +689,9 @@ impl Layer {
             Layer::SplitFiction(_) => "Split Fiction save (flags and counters as text)".into(),
             Layer::PotionCraft => "Potion Craft save encryption".into(),
             Layer::Wreckfest => "Wreckfest block compression".into(),
+            Layer::TaleOfImmortal => "Tale of Immortal key".into(),
             Layer::NonFinite => "JSON with Infinity / NaN numbers".into(),
-            Layer::Bloodstained { .. } => "Bloodstained save obfuscation".into(),
+            Layer::Bloodstained(_) => "Bloodstained save obfuscation".into(),
             Layer::Wwz { .. } => "World War Z save encryption".into(),
             Layer::Payday2 { .. } => "PAYDAY 2 save encryption and blocks".into(),
             Layer::HyperLightDrifter { .. } => "Hyper Light Drifter header and base64".into(),
@@ -1299,6 +1311,8 @@ fn generic_unzip(data: &[u8], ctx: &mut Ctx) -> Option<(Layer, Vec<u8>)> {
         None if names.iter().any(|n| n.ends_with(HERO_ENTRY)) => names.iter().find(|n| n.ends_with(HERO_ENTRY)).cloned()?,
         // Star Wars: Zero Company keeps the campaign in one entry among several Unreal ones.
         None if names.iter().any(|n| n == fmt::zero_company::ENTRY) && fmt::zero_company::BESIDE.iter().all(|b| names.iter().any(|n| n == b)) => fmt::zero_company::ENTRY.to_string(),
+        // Blood West: the payload is binary, and the texts beside it are about the save.
+        None if fmt::bloodwest::BESIDE.iter().chain([&fmt::bloodwest::ENTRY]).all(|b| names.iter().any(|n| n == b)) => fmt::bloodwest::ENTRY.to_string(),
         // The Fall: the party is in the area it stands in, and the other areas can be as big.
         None if fmt::fall_gaia::BESIDE.iter().chain([&fmt::fall_gaia::ENTRY]).all(|b| names.iter().any(|n| n == b)) => fmt::fall_gaia::ENTRY.to_string(),
         None => {
@@ -1508,6 +1522,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
     Ok(match layer {
         Layer::RenpyZip { archive, .. } => rezip(archive, "log", &data, true)?,
         Layer::ZipEntry { archive, name } => zip_entry_close(archive, name, &data)?,
+        Layer::QuakePak { archive } => fmt::quake_pak::close(archive, &data)?,
         Layer::PdxSav { original, zip_at } => pdx_sav_wrap(original, *zip_at, &data)?,
         Layer::RenpyPersistent { signed } => {
             let mut out = compress(ZlibEncoder::new(Vec::new(), Compression::new(3)), &data)?.finish().map_err(io)?;
@@ -1523,6 +1538,8 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::Utf8Bom => [BOM, &data].concat(),
         Layer::LenJson => fmt::lenjson::pack(&data),
         Layer::OldenEra { around } => fmt::olden_era::pack(around, &data),
+        Layer::VampireCrawlers(around) => fmt::vampire_crawlers::pack(&data, around)?,
+        Layer::Signalis(label) => fmt::signalis::pack(&data, label)?,
         Layer::NineKings => fmt::nine_kings::pack(&data)?,
         Layer::Form(form) => fmt::forms::pack(form, &data)?,
         Layer::ContentWarning => fmt::content_warning::pack(&data)?,
@@ -1821,8 +1838,9 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::SplitFiction(layout) => fmt::splitfiction::pack(&data, layout)?,
         Layer::PotionCraft => fmt::potion::pack(&data)?,
         Layer::Wreckfest => fmt::wreckfest::pack(&data)?,
+        Layer::TaleOfImmortal => fmt::tale_of_immortal::pack(&data),
         Layer::NonFinite => fmt::nonfinite::pack(&data)?,
-        Layer::Bloodstained { tail } => fmt::bloodstained::pack(&data, tail),
+        Layer::Bloodstained(around) => fmt::bloodstained::pack(&data, around),
         Layer::Wwz { seed } => fmt::wwz::pack(*seed, &data)?,
         Layer::Payday2 { plain } => fmt::payday2::pack(plain, &data)?,
         Layer::HyperLightDrifter { head, json } => fmt::hld::pack(head, json, &data),
@@ -2425,6 +2443,12 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     if let Some((around, json)) = fmt::olden_era::open(data) {
         return Some((Layer::OldenEra { around }, json));
     }
+    if let Some((around, json)) = fmt::vampire_crawlers::open(data) {
+        return Some((Layer::VampireCrawlers(Arc::new(around)), json));
+    }
+    if let Some((label, json)) = fmt::signalis::open(data) {
+        return Some((Layer::Signalis(Arc::new(label)), json));
+    }
     if let Some(json) = fmt::nine_kings::open(data) {
         return Some((Layer::NineKings, json));
     }
@@ -2800,6 +2824,13 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     if let Some(v) = fmt::bloons::open(data) {
         return Some((Layer::Bloons, v));
     }
+    if let Some(v) = fmt::quake_pak::open(data) {
+        return Some((Layer::QuakePak { archive: Arc::new(data.to_vec()) }, v));
+    }
+    // The Henry Stickmin Collection: raw deflate, which nothing marks, around a row of texts.
+    if let Some(v) = fmt::zlib::inflate_up_to(data, 1 << 20).filter(|v| fmt::stickmin::read(v).is_some()) {
+        return Some((Layer::Deflate, v));
+    }
     if data.starts_with(&[0x1F, 0x8B]) {
         if let Ok(v) = gunzip(data) {
             return Some((Layer::Gzip, v));
@@ -3130,8 +3161,8 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     if let Some((plain, json)) = fmt::payday2::open(data) {
         return Some((Layer::Payday2 { plain: Arc::new(plain) }, json));
     }
-    if let Some((plain, tail)) = fmt::bloodstained::open(data) {
-        return Some((Layer::Bloodstained { tail: Arc::new(tail) }, plain));
+    if let Some((plain, around)) = fmt::bloodstained::open(data) {
+        return Some((Layer::Bloodstained(Arc::new(around)), plain));
     }
     if let Some((json, layout)) = fmt::splitfiction::open(data) {
         return Some((Layer::SplitFiction(Arc::new(layout)), json));
@@ -3144,6 +3175,9 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     }
     if let Some(plain) = fmt::wreckfest::open(data) {
         return Some((Layer::Wreckfest, plain));
+    }
+    if let Some(gzip) = fmt::tale_of_immortal::open(data) {
+        return Some((Layer::TaleOfImmortal, gzip));
     }
     if let Some(plain) = fmt::crypto::fallout_shelter_decrypt(data) {
         return Some((Layer::FalloutShelter, plain));
@@ -3161,7 +3195,9 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
         return Some((Layer::Es3 { password, iv }, plain));
     }
     if let Some((w, plain)) = fmt::keyed::open(data) {
-        ctx.hint = Some(crate::i18n::trf("{0} save: decrypted for you and encrypted again on save.", &[&w.game()]));
+        if w != fmt::keyed::Wrap::AdamsVenture {
+            ctx.hint = Some(crate::i18n::trf("{0} save: decrypted for you and encrypted again on save.", &[&w.game()]));
+        }
         return Some((Layer::Keyed(w), plain));
     }
     if let Some((k, plain)) = peel_known_xor(data, json) {

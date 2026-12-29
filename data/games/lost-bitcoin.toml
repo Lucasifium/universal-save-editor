@@ -1,0 +1,16 @@
+name = "Lost Bitcoin"
+tab = "Player"
+accent = [230, 160, 40]
+markers = ["/colossusForge", "/heapOilCredit", "/coins", "/trophiesPlaced"]
+subtitle = "Close the game first."
+tiles = [
+    ["Coins", "/coins"],
+    ["Keys", "/keys"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Coins", "/coins"],
+    ["Keys", "/keys"],
+]

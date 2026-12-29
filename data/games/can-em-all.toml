@@ -1,0 +1,17 @@
+name = "Can 'Em All"
+tab = "Factory"
+accent = [120, 170, 90]
+markers = ["/totalCans", "/unlockedPermanentUpgrades", "/upgradePoints"]
+subtitle = "Close the game first."
+tiles = [
+    ["Money", "/money"],
+    ["Upgrade points", "/upgradePoints"],
+]
+
+[[sections]]
+title = "Factory"
+rows = [
+    ["Money", "/money"],
+    ["Upgrade points", "/upgradePoints"],
+    ["Day", "/day"],
+]

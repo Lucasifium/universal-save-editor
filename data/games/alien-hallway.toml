@@ -1,0 +1,15 @@
+name = "Alien Hallway"
+tab = "Profiles"
+accent = [110, 150, 80]
+kind = ".NET BinaryFormatter (ProfileManager)"
+markers = ["/m_profiles/0/m_upgradeData", "/m_profiles/0/m_levelsStatistic", "/CurrentProfileName"]
+subtitle = "Close the game first."
+tiles = [
+    ["Money", "/m_profiles/0/Money"],
+]
+
+[[tables]]
+title = "Profiles"
+path = "/m_profiles"
+name = ["/Name"]
+cols = [["Money", "/Money"]]

@@ -1,0 +1,15 @@
+name = "Lifeslide (Switch)"
+tab = "Flight"
+accent = [120, 180, 230]
+kind = "JSON"
+markers = ["/save__save_0/valueString/matter", "/save__save_0/valueString/collectedPlaneParts"]
+subtitle = '''__PlayerPrefsPayload.json from the Save folder (title id 01003B4014204000). The matter you have to spend. Close the game first.'''
+tiles = [
+    ["Matter", "/save__save_0/valueString/matter"],
+]
+
+[[sections]]
+title = "Flight"
+rows = [
+    ["Matter", "/save__save_0/valueString/matter"],
+]

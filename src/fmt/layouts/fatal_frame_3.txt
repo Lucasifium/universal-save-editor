@@ -1,0 +1,35 @@
+@file|0=Not found|1=Unread|2=Read
+General>Points|626c|u32|1..999999
+General>Playing time: hours|6274|u32|0..999
+General>Playing time: minutes|6278|u32|0..59
+General>Playing time: seconds|627c|u32|0..59
+Items>Type-7 Film|0|u16|0..99
+Items>Type-14 Film|2|u16|0..99
+Items>Type-61 Film|4|u16|0..99
+Items>Type-90 Film|6|u16|0..99
+Items>Type-Zero Film|8|u16|0..99
+Items>Herbal Medicine|a|u16|0..99
+Items>Sacred Water|c|u16|0..99
+Items>Stone Mirror|e|u16|0..99
+Files>Legend of Song 1|233|u8|@file
+Files>Legend of Song 2|234|u8|@file
+Files>Legend of Song 3|235|u8|@file
+Files>Tattoo Folklore|236|u8|@file
+Files>Master and Snake|237|u8|@file
+Files>Rituals and Statues|238|u8|@file
+Files>Bones Found in Well|239|u8|@file
+Files>Skewered Dolls|23a|u8|@file
+Files>Many Bones Found|23b|u8|@file
+Files>Buried Mummies|23c|u8|@file
+Files>Shrine Carpenters|23d|u8|@file
+Files>Carpenters Spirited Away|23e|u8|@file
+Files>Missing in Minakami|23f|u8|@file
+Files>Land Surveyors Missing|240|u8|@file
+Files>Twin Deification|241|u8|@file
+Files>The Rope Priestess|242|u8|@file
+Files>Rescued Woman, Gone|243|u8|@file
+Files>Patient Disappears|244|u8|@file
+Files>Vanishings|245|u8|@file
+Files>Radio Transmissions|246|u8|@file
+Files>The Spirit World|247|u8|@file
+Files>The Camera Obscura|248|u8|@file

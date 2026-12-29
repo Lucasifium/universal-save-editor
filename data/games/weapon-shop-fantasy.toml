@@ -1,0 +1,22 @@
+name = "Weapon Shop Fantasy"
+tab = "Shop"
+accent = [190, 140, 60]
+kind = "SQLite database"
+markers = ["/user_data/0/money", "/user_data/0/CraftingNumber", "/stuff/0/STR_EXP", "/CraftAvailable"]
+subtitle = "Close the game first."
+tiles = [
+    ["Money", "/user_data/0/money"],
+]
+
+[[sections]]
+title = "Shop"
+rows = [
+    ["Money", "/user_data/0/money"],
+    ["Storage", "/user_data/0/storage"],
+]
+
+[[tables]]
+title = "Staff"
+path = "/stuff"
+name = ["/Name"]
+cols = [["HP", "/HP"], ["STR", "/STR"], ["DEX", "/DEX"], ["INT", "/INT"], ["VIT", "/VIT"], ["LUK", "/LUK"]]

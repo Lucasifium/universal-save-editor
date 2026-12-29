@@ -1,0 +1,30 @@
+name = "Dungeonbound"
+tab = "Heroes"
+accent = [200, 160, 60]
+markers = ["/character_level", "/character_currency", "/unlocked_character_ids"]
+subtitle = "save.json from the game's save folder. Each hero's level, experience, gold, skill points and dungeon points. Close the game first."
+
+[[lists]]
+title = "Level"
+path = "/character_level"
+shape = "map"
+
+[[lists]]
+title = "Experience"
+path = "/character_xp"
+shape = "map"
+
+[[lists]]
+title = "Gold"
+path = "/character_currency"
+shape = "map"
+
+[[lists]]
+title = "Skill points"
+path = "/character_skill_points"
+shape = "map"
+
+[[lists]]
+title = "Dungeon points"
+path = "/character_dungeon_points"
+shape = "map"

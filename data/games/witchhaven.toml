@@ -1,0 +1,35 @@
+name = "Witchhaven"
+tab = "Hero"
+accent = [130, 40, 110]
+kind = "Witchhaven save"
+markers = ["/Hero"]
+subtitle = '''Close the game first.'''
+
+[[sections]]
+title = "Hero"
+rows = [
+    ["Level", "/Hero/Level"],
+    ["Score", "/Hero/Score"],
+    ["Health", "/Hero/Health"],
+    ["Armor", "/Hero/Armor"],
+]
+
+[[lists]]
+title = "Weapons"
+path = "/Weapons"
+shape = "map"
+
+[[lists]]
+title = "Ammunition"
+path = "/Ammunition"
+shape = "map"
+
+[[lists]]
+title = "Scrolls"
+path = "/Scrolls"
+shape = "map"
+
+[[lists]]
+title = "Potions"
+path = "/Potions"
+shape = "map"

@@ -1,0 +1,49 @@
+name = "Penariums"
+tab = "Arena"
+accent = [190, 110, 50]
+markers = ["/total_currency", "/director_explained_card_selector", "/Arena_Two"]
+subtitle = '''save.sav from Steam\userdata\<account>\307590\remote. Coins and finished challenges. Close the game first.'''
+tiles = [
+    ["Coins", "/total_currency"],
+]
+
+[[sections]]
+title = "Arena"
+rows = [
+    ["Coins", "/total_currency"],
+]
+
+[[sections]]
+title = "Challenges"
+rows = [
+    ["Challenge 1", "/challenge_completed_1"],
+    ["Challenge 2", "/challenge_completed_2"],
+    ["Challenge 3", "/challenge_completed_3"],
+    ["Challenge 4", "/challenge_completed_4"],
+    ["Challenge 5", "/challenge_completed_5"],
+    ["Challenge 6", "/challenge_completed_6"],
+    ["Challenge 7", "/challenge_completed_7"],
+    ["Challenge 8", "/challenge_completed_8"],
+    ["Challenge 9", "/challenge_completed_9"],
+    ["Challenge 10", "/challenge_completed_10"],
+    ["Challenge 11", "/challenge_completed_11"],
+    ["Challenge 12", "/challenge_completed_12"],
+    ["Challenge 13", "/challenge_completed_13"],
+    ["Challenge 14", "/challenge_completed_14"],
+    ["Challenge 15", "/challenge_completed_15"],
+    ["Challenge 16", "/challenge_completed_16"],
+    ["Challenge 17", "/challenge_completed_17"],
+    ["Challenge 18", "/challenge_completed_18"],
+    ["Challenge 19", "/challenge_completed_19"],
+    ["Challenge 20", "/challenge_completed_20"],
+    ["Challenge 21", "/challenge_completed_21"],
+    ["Challenge 22", "/challenge_completed_22"],
+    ["Challenge 23", "/challenge_completed_23"],
+    ["Challenge 24", "/challenge_completed_24"],
+    ["Challenge 25", "/challenge_completed_25"],
+    ["Challenge 26", "/challenge_completed_26"],
+    ["Challenge 27", "/challenge_completed_27"],
+    ["Challenge 28", "/challenge_completed_28"],
+    ["Challenge 29", "/challenge_completed_29"],
+    ["Challenge 30", "/challenge_completed_30"],
+]

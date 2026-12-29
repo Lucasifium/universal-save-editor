@@ -1,0 +1,11 @@
+name = "Digimon Rumble Arena 2"
+tab = "Unlocks"
+accent = [230, 150, 40]
+kind = "Digimon Rumble Arena 2 save"
+markers = ["/Unlocks/Duskmon"]
+subtitle = '''Close the emulator first.'''
+
+[[tables]]
+title = "Unlocks"
+path = "/Unlocks"
+cols = [["Unlocked", ""]]

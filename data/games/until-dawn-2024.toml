@@ -1,0 +1,18 @@
+name = "Until Dawn (2024)"
+tab = "Characters"
+accent = [70, 110, 150]
+kind = "Unreal Engine save (BatesSaveGame)"
+markers = ["/GameSaveData/CharacterRelationshipData/Traits"]
+subtitle = '''SaveGame files from Documents\My Games\Bates\Saved\SaveGames. The traits of each character, and their relationships to look at. The save numbers the characters and traits instead of naming them. Close the game first.'''
+
+[[tables]]
+title = "Traits"
+path = "/GameSaveData/CharacterRelationshipData/Traits"
+name = []
+cols = [["Trait 1", "/Trait 1"], ["Trait 2", "/Trait 2"], ["Trait 3", "/Trait 3"], ["Trait 4", "/Trait 4"], ["Trait 5", "/Trait 5"], ["Trait 6", "/Trait 6"]]
+
+[[tables]]
+title = "Relationships"
+path = "/GameSaveData/CharacterRelationshipData/Relationships"
+name = []
+cols = [["Character 1", "/Character 1"], ["Character 2", "/Character 2"], ["Character 3", "/Character 3"], ["Character 4", "/Character 4"], ["Character 5", "/Character 5"], ["Character 6", "/Character 6"], ["Character 7", "/Character 7"], ["Character 8", "/Character 8"], ["Character 9", "/Character 9"], ["Character 10", "/Character 10"]]

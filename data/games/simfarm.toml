@@ -1,0 +1,12 @@
+name = "SimFarm"
+tab = "Farm"
+accent = [110, 160, 60]
+kind = "SimFarm farm"
+markers = ["/Farm"]
+subtitle = '''Close the game first.'''
+
+[[sections]]
+title = "Farm"
+rows = [
+    ["Money", "/Farm/Money"],
+]

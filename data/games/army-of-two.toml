@@ -1,0 +1,17 @@
+name = "Army of Two"
+tab = "Weapons"
+accent = [120, 110, 80]
+kind = "Army of Two save"
+markers = ["/Weapons/1/Ammo"]
+subtitle = '''SAVEGAME from the folder of the PlayStation 3 save. The ammo of each weapon. Close the game first.'''
+tiles = [
+    ["Last checkpoint", "/Save/Last checkpoint"],
+]
+
+[[tables]]
+title = "Weapons"
+path = "/Weapons"
+name = ["/Weapon"]
+cols = [
+    ["Ammo", "/Ammo"],
+]

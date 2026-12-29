@@ -169,7 +169,7 @@ impl Spec {
     pub(crate) fn matches(&self, kind: &str, root: &Value) -> bool {
         let kind_ok = match self.kind {
             Some(k) => kind == k,
-            None => kind == "JSON" || (kind == crate::fmt::cotl::KIND && self.name == COTL) || (kind == ".NET BinaryFormatter (GameSave)" && self.name == OUTER_WILDS),
+            None => kind == "JSON" || (kind == crate::fmt::cotl::KIND && self.name == COTL) || (kind == ".NET BinaryFormatter (GameSave)" && self.name == OUTER_WILDS) || (kind == "JSON (relaxed)" && self.name == "MiChangSheng"),
         };
         kind_ok
             && self.markers.iter().all(|m| root.pointer(&resolve(root, m)).is_some())
@@ -241,8 +241,10 @@ static HASH_KEYS: [&str; 2] = ["_Hash", "Hash"];
 ///   next to a `_RankPoint`. RE Engine saves keep their managers in lists whose order and
 ///   nesting differ between games, versions and saves; a field with a distinctive name is
 ///   found wherever it is.
+/// - `*.name`: on an object, the first key that ends in `.name`, for games that put the save
+///   slot's number in front of every key.
 pub fn resolve(root: &Value, p: &str) -> String {
-    if !p.contains("/@") && !p.contains("/=") && !p.contains("/**/") && !p.contains("/^") && !p.contains("/$/") && !p.contains("/$?") && !p.ends_with("/$") {
+    if !p.contains("/@") && !p.contains("/=") && !p.contains("/**/") && !p.contains("/^") && !p.contains("/$/") && !p.contains("/$?") && !p.ends_with("/$") && !p.contains("/*.") {
         return p.to_string();
     }
     if p.contains("/**/") {
@@ -294,6 +296,15 @@ fn resolve_steps(root: &Value, p: &str) -> String {
             if !holds(v, k, want) {
                 return "/\u{0}no such entry".to_string();
             }
+            i += 1;
+            continue;
+        }
+        if let Some(suffix) = seg.strip_prefix('*').filter(|s| s.starts_with('.')) {
+            let found = cur.and_then(Value::as_object).and_then(|o| o.iter().find(|(k, _)| k.ends_with(suffix)));
+            let Some((key, value)) = found else { return "/\u{0}no such entry".to_string() };
+            out.push('/');
+            out.push_str(&key.replace('~', "~0").replace('/', "~1"));
+            cur = Some(value);
             i += 1;
             continue;
         }
@@ -1945,6 +1956,32 @@ fn show_spec(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
     if s.name == "Timespinner" {
         super::dashboards::grouped(ui, cx, tr("Add items"), "/Add items", tr("Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out."));
     }
+    if s.name == "Bloodstained: Ritual of the Night" {
+        super::dashboards::grouped(ui, cx, tr("Inventory"), "/InventoryData", tr("How many of each thing Miriam has. Worn gear can't go below one. Books and key items can only be looked at."));
+        super::dashboards::grouped(ui, cx, tr("Add items"), "/Add items", tr("Set a count and save; the thing joins the bag. Only what you don't have yet is listed. Key items and books are left out."));
+    }
+    if s.name == "Vampire Crawlers" {
+        super::dashboards::grouped(ui, cx, tr("Upgrades"), "/Upgrades", tr("Each one stops at its highest level in the game."));
+        super::panel(ui, tr("Characters"), |ui| super::ff12::ticks(ui, cx, "/Crawlers", tr("Unlock all characters")));
+    }
+    if s.name == "SIGNALIS" {
+        super::dashboards::grouped(ui, cx, tr("Supplies"), "/Supplies", tr("For a weapon, the number is the rounds loaded in it. Only things that are already in the bag can be changed there; the storage takes any of them."));
+    }
+    if s.name == "Stray" {
+        super::dashboards::grouped(ui, cx, tr("Collection"), "/Collection", tr("Tick a badge or memory and save; it counts as found from then on. Memories can be ticked once you have found your first one. The five that belong to the story are left out."));
+    }
+    if s.name == "Kill It With Fire" {
+        super::dashboards::grouped(ui, cx, tr("Add items"), "/Add items", tr("Tick something and save; it counts as found from then on. Only what you haven't found yet is listed. Batteries pay for upgrades."));
+    }
+    if s.name == "The Greatest Penguin Heist of All Time" {
+        super::dashboards::grouped(ui, cx, tr("Items"), "/Items", tr("Tick an item or piece of clothing and save; it is yours from then on. The save only knows them by number."));
+    }
+    if s.name == "SuperTux" && cx.get("/Levels").is_some() {
+        super::panel(ui, tr("Levels solved"), |ui| super::ff12::ticks(ui, cx, "/Levels", tr("Mark all levels as solved")));
+    }
+    if s.name == "Totally Accurate Battle Simulator" {
+        super::dashboards::grouped(ui, cx, tr("Units"), "/Units", tr("Tick a unit and save; it is unlocked from then on. Unlocked units stay ticked."));
+    }
     if s.name == "Lies of P" {
         super::dashboards::grouped(ui, cx, tr("Add items"), "/Add items", tr("Tick an item or set a count and save; it joins your bag. Only items you don't have yet are listed. Weapons, keys and story items are left out."));
     }
@@ -2465,6 +2502,10 @@ pub(crate) mod tests {
 
     #[test]
     fn last_and_guard_steps() {
+        let slot = json!({"Avatar2_0.money": 5});
+        assert_eq!(resolve(&slot, "/*.money"), "/Avatar2_0.money");
+        assert!(slot.pointer(&resolve(&slot, "/*.exp")).is_none());
+
         let root = json!({"game": "two", "history": [{"gold": 1}, {"gold": 7}], "empty": []});
         assert_eq!(resolve(&root, "/history/$/gold"), "/history/1/gold");
         assert!(root.pointer(&resolve(&root, "/empty/$/gold")).is_none());
@@ -2854,7 +2895,7 @@ pub fn texts() -> Vec<&'static str> {
             let whole = out.split_off(from);
             out.extend(whole.iter().flat_map(|t| t.split(": ")).filter(|t| !t.contains(" of ") || t.contains('.')));
         }
-        if s.kind.is_some_and(|k| crate::fmt::layouts::LAYOUTS.iter().any(|l| l.kind == k)) {
+        if s.kind.is_some_and(|k| crate::fmt::layouts::LAYOUTS.iter().chain(crate::fmt::disc_games::LAYOUTS).any(|l| l.kind == k)) {
             let whole = out.split_off(from);
             out.extend(whole.iter().map(|t| if t.starts_with("Slot ") { t.split_once(": ").map_or(*t, |(_, rest)| rest) } else { t }));
         }

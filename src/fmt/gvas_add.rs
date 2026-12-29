@@ -332,6 +332,31 @@ const NAME_RULES: &[NameRule] = &[
         ],
     },
     NameRule {
+        class: "Kani_SaveGame",
+        lists: &[
+            ("/DiscoveredEquipment", tx("Equipment"), super::gvas_items::KILL_IT_WITH_FIRE_EQUIPMENT),
+            ("/DiscoveredUpgrades", tx("Upgrades"), super::gvas_items::KILL_IT_WITH_FIRE_UPGRADES),
+            ("/CollectedBatteries", tx("Batteries"), super::gvas_items::KILL_IT_WITH_FIRE_BATTERIES),
+        ],
+    },
+    NameRule {
+        class: "SG_GameState_C",
+        lists: &[
+            ("/UnlockedHorns", tx("Horns"), super::gvas_items::HELL_PIE_HORNS),
+            ("/UnlockedHubLevels", tx("Levels"), super::gvas_items::HELL_PIE_LEVELS),
+            ("/UnlockedChallengeLevel", tx("Challenges"), super::gvas_items::HELL_PIE_CHALLENGES),
+            ("/UnlockedTeleporter", tx("Teleporters"), super::gvas_items::HELL_PIE_TELEPORTERS),
+        ],
+    },
+    NameRule {
+        class: "DefaultSaveGame_C",
+        lists: &[
+            ("/StartedChapters", tx("Chapters started"), super::gvas_items::BABY_IN_YELLOW_CHAPTERS),
+            ("/CompetedChapters", tx("Chapters finished"), super::gvas_items::BABY_IN_YELLOW_CHAPTERS),
+            ("/UnlockedSkins", tx("Skins"), super::gvas_items::BABY_IN_YELLOW_SKINS),
+        ],
+    },
+    NameRule {
         class: "DraugenSaveGame",
         lists: &[
             ("/UnlockedJournalPages", tx("Journal pages"), super::gvas_items::DRAUGEN_PAGES),

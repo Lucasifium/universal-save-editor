@@ -1,0 +1,30 @@
+name = "Tactics Ogre (PlayStation)"
+tab = "Army"
+accent = [120, 90, 160]
+kind = "Tactics Ogre (PlayStation) save"
+markers = ["/Party/Goth"]
+subtitle = '''Close the emulator first.'''
+
+[[sections]]
+title = "Party"
+rows = [
+    ["Goth", "/Party/Goth"],
+]
+
+[[tables]]
+title = "Army"
+path = "/Army"
+cols = [
+    ["Level", "/Level"],
+    ["Experience", "/Experience"],
+    ["HP", "/HP"],
+    ["Max HP", "/Max HP"],
+    ["MP", "/MP"],
+    ["Max MP", "/Max MP"],
+    ["Strength", "/Strength"],
+    ["Vitality", "/Vitality"],
+    ["Intelligence", "/Intelligence"],
+    ["Mentality", "/Mentality"],
+    ["Agility", "/Agility"],
+    ["Dexterity", "/Dexterity"],
+]

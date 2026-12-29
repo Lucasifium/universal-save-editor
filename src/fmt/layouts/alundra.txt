@@ -1,0 +1,42 @@
+@yn|0=No|1=Yes
+General>Gilder|74c|u16|0..9999
+General>Gilded falcons|752|u16|0..50
+General>Life|744|u16|0..50
+General>Max life|746|u16|1..50
+General>Magic|748|u16|0..4
+General>Max magic|74a|u16|0..4
+General>Herbs|7e8|u8|0..9
+Gear>Bow|770|u8|@yn
+Gear>Spirit Wand|774|u8|@yn
+Gear>Legendary Sword|778|u8|@yn
+Gear>Iron Flail|77c|u8|@yn
+Gear>Steel Flail|780|u8|@yn
+Gear>Ice Wand|790|u8|@yn
+Gear>Fire Wand|798|u8|@yn
+Gear>Leather Armor|7a0|u8|@yn
+Gear>Ancient Armor|7a4|u8|@yn
+Gear>Silver Armor|7a8|u8|@yn
+Gear>Long Boots|7c0|u8|@yn
+Gear>Merman Boots|7c4|u8|@yn
+Gear>Charm Boots|7c8|u8|@yn
+Gear>Sand Cape|7d8|u8|@yn
+Gear>Bomb|7e4|u8|@yn
+Gear>Strength Elixir|7ec|u8|@yn
+Gear>Magic Elixir|7f0|u8|@yn
+Gear>Wonder Essence|7f4|u8|@yn
+Gear>Aqua Cape|7f8|u8|@yn
+Gear>Earth Scroll|804|u8|@yn
+Gear>Earth Book|808|u8|@yn
+Gear>Water Scroll|80c|u8|@yn
+Gear>Water Book|810|u8|@yn
+Gear>Fire Scroll|814|u8|@yn
+Gear>Fire Book|818|u8|@yn
+Gear>Wind Scroll|81c|u8|@yn
+Gear>Wind Book|820|u8|@yn
+Gear>Olga's Ring|824|u8|@yn
+Gear>Oak's Ring|828|u8|@yn
+Gear>Silver Armlet|82c|u8|@yn
+Gear>Nava's Charm|830|u8|@yn
+Gear>Recover Ring|834|u8|@yn
+Gear>Refresher|838|u8|@yn
+Gear>Power Glove|844|u8|@yn

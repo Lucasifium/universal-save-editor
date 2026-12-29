@@ -1,0 +1,25 @@
+@yn|0=No|1=Yes
+Keen>Lives|32|i16|1..99
+Keen>Ammo|34|u16|0..99
+Keen>Score|36|i32|0..999999
+Ship parts>Battery|0|u16|@yn
+Ship parts>Vacuum cleaner|2|u16|@yn
+Ship parts>Joystick|4|u16|@yn
+Ship parts>Whiskey|8|u16|@yn
+Items>Pogo stick|6|u16|@yn
+Finished levels>Level 1|12|u16|0..1
+Finished levels>Level 2|14|u16|0..1
+Finished levels>Level 3|16|u16|0..1
+Finished levels>Level 4|18|u16|0..1
+Finished levels>Level 5|1a|u16|0..1
+Finished levels>Level 6|1c|u16|0..1
+Finished levels>Level 7|1e|u16|0..1
+Finished levels>Level 8|20|u16|0..1
+Finished levels>Level 9|22|u16|0..1
+Finished levels>Level 10|24|u16|0..1
+Finished levels>Level 11|26|u16|0..1
+Finished levels>Level 12|28|u16|0..1
+Finished levels>Level 13|2a|u16|0..1
+Finished levels>Level 14|2c|u16|0..1
+Finished levels>Level 15|2e|u16|0..1
+Finished levels>Level 16|30|u16|0..1

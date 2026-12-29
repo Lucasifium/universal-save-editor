@@ -1,0 +1,40 @@
+name = "XEL"
+tab = "Inventory"
+accent = [70, 170, 200]
+kind = "JSON"
+markers = ["/metaData/lastSavedActiveScene", "/saveData/=?guid=Managers-Inventories-f7792-SaveInventory-42b12"]
+subtitle = '''SaveSlot<N>.savegame from %USERPROFILE%\AppData\LocalLow\Tiny Roar\XEL. Circuit boards, ammo and crafting materials you already carry. Close the game first.'''
+tiles = [
+    ["Circuit boards", "/saveData/=?guid=Managers-Inventories-f7792-SaveInventory-42b12/data/^ContentType=CircuitBoard/ContentQuantity"],
+]
+
+[[sections]]
+title = "Money and ammo"
+rows = [
+    ["Circuit boards", "/saveData/=?guid=Managers-Inventories-f7792-SaveInventory-42b12/data/^ContentType=CircuitBoard/ContentQuantity"],
+    ["Flamethrower ammo", "/saveData/=?guid=Managers-Inventories-f7792-SaveInventory-e591f/data/^ContentType=FlameThrowerAmmo/ContentQuantity"],
+    ["Snare ammo", "/saveData/=?guid=Managers-Inventories-f7792-SaveInventory-e591f/data/^ContentType=SnareAmmo/ContentQuantity"],
+]
+
+[[sections]]
+title = "Crafting materials"
+rows = [
+    ["Herbs", "/saveData/=?guid=Managers-Inventories-f7792-SaveInventory-9e6ed/data/^ContentType=CraftingHerbs01/ContentQuantity"],
+    ["Rare herbs", "/saveData/=?guid=Managers-Inventories-f7792-SaveInventory-9e6ed/data/^ContentType=CraftingHerbs02/ContentQuantity"],
+    ["Fruit", "/saveData/=?guid=Managers-Inventories-f7792-SaveInventory-9e6ed/data/^ContentType=CraftingFruit/ContentQuantity"],
+    ["Berries", "/saveData/=?guid=Managers-Inventories-f7792-SaveInventory-9e6ed/data/^ContentType=CraftingBerries/ContentQuantity"],
+    ["Mushrooms", "/saveData/=?guid=Managers-Inventories-f7792-SaveInventory-9e6ed/data/^ContentType=CraftingMushroom/ContentQuantity"],
+    ["Meat", "/saveData/=?guid=Managers-Inventories-f7792-SaveInventory-9e6ed/data/^ContentType=CraftingMeat/ContentQuantity"],
+    ["Fine meat", "/saveData/=?guid=Managers-Inventories-f7792-SaveInventory-9e6ed/data/^ContentType=CraftingMeatDeluxe/ContentQuantity"],
+    ["Oil", "/saveData/=?guid=Managers-Inventories-f7792-SaveInventory-9e6ed/data/^ContentType=CraftingOil/ContentQuantity"],
+    ["Tape", "/saveData/=?guid=Managers-Inventories-f7792-SaveInventory-9e6ed/data/^ContentType=CraftingTape/ContentQuantity"],
+    ["Cables", "/saveData/=?guid=Managers-Inventories-f7792-SaveInventory-9e6ed/data/^ContentType=CraftingCables/ContentQuantity"],
+    ["Golden cables", "/saveData/=?guid=Managers-Inventories-f7792-SaveInventory-9e6ed/data/^ContentType=CraftingCablesGolden/ContentQuantity"],
+    ["Gears", "/saveData/=?guid=Managers-Inventories-f7792-SaveInventory-9e6ed/data/^ContentType=CraftingGear/ContentQuantity"],
+    ["Clutter", "/saveData/=?guid=Managers-Inventories-f7792-SaveInventory-9e6ed/data/^ContentType=CraftingClutter/ContentQuantity"],
+    ["Cores", "/saveData/=?guid=Managers-Inventories-f7792-SaveInventory-9e6ed/data/^ContentType=CraftingCore/ContentQuantity"],
+    ["Broken cores", "/saveData/=?guid=Managers-Inventories-f7792-SaveInventory-9e6ed/data/^ContentType=CraftingCoreBroken/ContentQuantity"],
+    ["Claws", "/saveData/=?guid=Managers-Inventories-f7792-SaveInventory-9e6ed/data/^ContentType=CraftingClaw/ContentQuantity"],
+    ["Black powder", "/saveData/=?guid=Managers-Inventories-f7792-SaveInventory-9e6ed/data/^ContentType=CraftingBlackPowder/ContentQuantity"],
+    ["Microchips", "/saveData/=?guid=Managers-Inventories-f7792-SaveInventory-9e6ed/data/^ContentType=CraftingMicrochip/ContentQuantity"],
+]

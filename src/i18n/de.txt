@@ -29232,9 +29232,6 @@ yes
 (actuated)
 = (aktiviert)
 
-#
-= Nr.
-
 (open)
 = (geöffnet)
 
@@ -31984,9 +31981,6 @@ Salvage Corp.
 
 Salvatore
 = Salvatore
-
-Sam
-= Sam
 
 Sea Flower
 = Sea Flower
@@ -41547,9 +41541,6 @@ Lance
 
 Limit
 = Limit
-
-Matt
-= Matt
 
 Money before this stop
 = Geld vor diesem Halt
@@ -66048,9 +66039,6 @@ A PlayStation save (memory card, .mcs, .psx or .psv). Silver, the level, HP, MP,
 Game screen: silver, the level, HP, MP, stats, equipment and carried items of every character, and the shared bag
 = Spielansicht: Silber, Stufe, HP, MP, Werte, Ausrüstung und getragene Gegenstände aller Charaktere sowie die gemeinsame Tasche
 
-Ashley
-= Ashley
-
 DP
 = DP
 
@@ -70394,6 +70382,414 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 {0}: bonuses
 = {0}: Boni
 
+GarbageCurrency_i.sav from the game's saves folder. The garbage money you have. Close the game first.
+= GarbageCurrency_i.sav aus dem Ordner saves des Spiels. Dein Müllgeld. Schließe zuerst das Spiel.
+
+save.json from the game's save folder. Each hero's level, experience, gold, skill points and dungeon points. Close the game first.
+= save.json aus dem Speicherordner des Spiels. Stufe, Erfahrung, Gold, Fertigkeitspunkte und Dungeonpunkte jedes Helden. Schließe zuerst das Spiel.
+
+Dungeon points
+= Dungeonpunkte
+
+Courier
+= Kurier
+
+RELEASE10_mainsavedata.json from the game's save folder. Money, energy, the day, the cow's happiness and the items you carry. Close the game first.
+= RELEASE10_mainsavedata.json aus dem Speicherordner des Spiels. Geld, Energie, der Tag, das Glück der Kuh und deine Gegenstände. Schließe zuerst das Spiel.
+
+Cow happiness
+= Glück der Kuh
+
+Cow happiness level
+= Glücksstufe der Kuh
+
+shop-1.json and up from the game's StoreCareers folder. Cash (kept in cents), the shop's score and the day. Close the game first.
+= shop-1.json und folgende aus dem Ordner StoreCareers des Spiels. Bargeld (in Cent gespeichert), die Wertung des Ladens und der Tag. Schließe zuerst das Spiel.
+
+Cash (cents)
+= Bargeld (Cent)
+
+World0.sav from the game's SaveGames folder. Level, experience, health, ink points, everything you carry and the weapon levels. Close the game first.
+= World0.sav aus dem Ordner SaveGames des Spiels. Stufe, Erfahrung, Leben, Tintenpunkte, alles, was du trägst, und die Waffenstufen. Schließe zuerst das Spiel.
+
+Ink points
+= Tintenpunkte
+
+Slot0.sav from the game's SaveGames folder. Gold, hearts and the shop level. Close the game first.
+= Slot0.sav aus dem Ordner SaveGames des Spiels. Gold, Herzen und die Stufe des Ladens. Schließe zuerst das Spiel.
+
+Shop level
+= Ladenstufe
+
+The player file from the game. Money, experience and level of the first four classes. Close the game first.
+= Die Spielerdatei des Spiels. Geld, Erfahrung und Stufe der ersten vier Klassen. Schließe zuerst das Spiel.
+
+Class 1
+= Klasse 1
+
+Class 2
+= Klasse 2
+
+Class 3
+= Klasse 3
+
+Class 4
+= Klasse 4
+
+SMB1.sav, SMBLL.sav, SMBS.sav or SMBANN.sav from the saves folder. The world and level you continue from, lives, coins and score. Close the game first.
+= SMB1.sav, SMBLL.sav, SMBS.sav oder SMBANN.sav aus dem Ordner saves. Die Welt und das Level, bei denen du weiterspielst, Leben, Münzen und Punkte. Schließe zuerst das Spiel.
+
+Savegame00.sav and up from %LOCALAPPDATA%\\TombRaiderDOX\\Saved\\SaveGames. Health, medipacks, flares and shotgun shells. Close the game first.
+= Savegame00.sav und folgende aus %LOCALAPPDATA%\\TombRaiderDOX\\Saved\\SaveGames. Leben, Medipacks, Fackeln und Schrotpatronen. Schließe zuerst das Spiel.
+
+Game screen: garbage money
+= Spielansicht: Müllgeld
+
+Game screen: each hero's level, experience, gold, skill points and dungeon points
+= Spielansicht: Stufe, Erfahrung, Gold, Fertigkeits- und Dungeonpunkte jedes Helden
+
+Game screen: money, energy, the day, the cow's happiness and the items you carry
+= Spielansicht: Geld, Energie, Tag, Glück der Kuh und deine Gegenstände
+
+Game screen: the shop's cash, score and day
+= Spielansicht: Bargeld, Wertung und Tag des Ladens
+
+Game screen: level, experience, health, ink points, items and weapon levels
+= Spielansicht: Stufe, Erfahrung, Leben, Tintenpunkte, Gegenstände und Waffenstufen
+
+Game screen: gold, hearts and the shop level
+= Spielansicht: Gold, Herzen und Ladenstufe
+
+Game screen: money, experience and level of the first four classes
+= Spielansicht: Geld, Erfahrung und Stufe der ersten vier Klassen
+
+Game screen: the world and level you continue from, lives, coins and score
+= Spielansicht: Welt und Level zum Weiterspielen, Leben, Münzen und Punkte
+
+Game screen: health, medipacks, flares and shotgun shells
+= Spielansicht: Leben, Medipacks, Fackeln und Schrotpatronen
+
+the game's save folder
+= der Speicherordner des Spiels
+
+AC60000.sl2 from %APPDATA%\\ArmoredCore6\\<SteamID>. COAM, loghunt points and the best rank of each replay mission. Close the game first and let Steam Cloud finish.
+= AC60000.sl2 aus %APPDATA%\ArmoredCore6\<SteamID>. COAM, Logbuchjagd-Punkte und der beste Rang jeder wiederholbaren Mission. Schließe zuerst das Spiel und lass Steam Cloud fertig synchronisieren.
+
+SpSave_v2_<n>.sgd from Steam\\userdata\\<id>\\209000\\remote. Experience, level and difficulty. Close the game first and let Steam Cloud finish.
+= SpSave_v2_<n>.sgd aus Steam\userdata\<id>\209000\remote. Erfahrung, Stufe und Schwierigkeitsgrad. Schließe zuerst das Spiel und lass Steam Cloud fertig synchronisieren.
+
+Saves from Saved Games\\Quantic Dream\\Detroit Become Human. A checkpoint has how the characters get along, from -100 to 100, and what has happened so far. Options.qdsav has the Extras menu and the magazines you have read. Close the game first.
+= Spielstände aus Saved Games\Quantic Dream\Detroit Become Human. Ein Checkpoint enthält, wie sich die Figuren verstehen (von -100 bis 100) und was bisher passiert ist. Options.qdsav enthält das Extras-Menü und die gelesenen Magazine. Schließe zuerst das Spiel.
+
+Save files from Documents\\Marvel's Spider-Man 2. Skill points and tech parts. Close the game first.
+= Spielstände aus Documents\Marvel's Spider-Man 2. Fertigkeitspunkte und Technikteile. Schließe zuerst das Spiel.
+
+Save files from Documents\\Marvel's Spider-Man Miles Morales. Experience, skill points, activity tokens and tech parts. Close the game first.
+= Spielstände aus Documents\Marvel's Spider-Man Miles Morales. Erfahrung, Fertigkeitspunkte, Aktivitätsmarken und Technikteile. Schließe zuerst das Spiel.
+
+Save files from Documents\\Marvel's Spider-Man Remastered. Experience, skill points and tokens. Close the game first.
+= Spielstände aus Documents\Marvel's Spider-Man Remastered. Erfahrung, Fertigkeitspunkte und Marken. Schließe zuerst das Spiel.
+
+save_<id>.sav from %APPDATA%\\Games By Malcs\\Melvor Idle 2. Gold and other currencies, skill experience and the items in your bank. The total level follows. Close the game first.
+= save_<id>.sav aus %APPDATA%\Games By Malcs\Melvor Idle 2. Gold und andere Währungen, Fertigkeitserfahrung und die Gegenstände in deiner Bank. Die Gesamtstufe passt sich an. Schließe zuerst das Spiel.
+
+gamedata.sav from Steam\\userdata\\<id>\\241930\\remote. Level, experience, ability points and Mirian for both games in the file. Close the game first and let Steam Cloud finish.
+= gamedata.sav aus Steam\userdata\<id>\241930\remote. Stufe, Erfahrung, Fähigkeitspunkte und Mirian für beide Spiele in der Datei. Schließe zuerst das Spiel und lass Steam Cloud fertig synchronisieren.
+
+World saves from %LOCALAPPDATA%\\RSDragonwilds\\Saved\\SaveGames. What lies in chests and the custom difficulty settings. Close the game first.
+= Weltspielstände aus %LOCALAPPDATA%\RSDragonwilds\Saved\SaveGames. Der Inhalt der Truhen und die eigenen Schwierigkeitseinstellungen. Schließe zuerst das Spiel.
+
+World files (.db) from %APPDATA%\\Axolot Games\\Scrap Mechanic\\User\\User_<id>\\Save. How many of each item you carry and keep in chests. Tools are left alone. Close the game first.
+= Weltdateien (.db) aus %APPDATA%\Axolot Games\Scrap Mechanic\User\User_<id>\Save. Wie viele von jedem Gegenstand du trägst und in Truhen lagerst. Werkzeuge bleiben unverändert. Schließe zuerst das Spiel.
+
+SaveGameData files from %LOCALAPPDATA%\\SilentHill2\\Saved\\SaveGames. Health, drinks, syringes and ammunition. You can change an amount once you have picked up at least one. Close the game first.
+= SaveGameData-Dateien aus %LOCALAPPDATA%\SilentHill2\Saved\SaveGames. Gesundheit, Drinks, Spritzen und Munition. Eine Menge lässt sich ändern, sobald du mindestens ein Stück aufgehoben hast. Schließe zuerst das Spiel.
+
+Player.sav from %LOCALAPPDATA%\\SurrounDead\\Saved\\SaveGames\\<slot>. Level, skill points, passive skills and needs. Close the game first.
+= Player.sav aus %LOCALAPPDATA%\SurrounDead\Saved\SaveGames\<slot>. Stufe, Fertigkeitspunkte, passive Fertigkeiten und Bedürfnisse. Schließe zuerst das Spiel.
+
+COAM
+= COAM
+
+Loghunt points
+= Logbuchjagd-Punkte
+
+Connor and Hank
+= Connor und Hank
+
+Kara and Alice
+= Kara und Alice
+
+Connor: software instability
+= Connor: Softwareinstabilität
+
+Connor and Amanda
+= Connor und Amanda
+
+Kara and Luther
+= Kara und Luther
+
+Markus and North
+= Markus und North
+
+Markus and Josh
+= Markus und Josh
+
+Markus and Simon
+= Markus und Simon
+
+Markus: standing in Jericho
+= Markus: Ansehen in Jericho
+
+Public opinion
+= Öffentliche Meinung
+
+Bonus points spent
+= Ausgegebene Bonuspunkte
+
+Picture {0}
+= Bild {0}
+
+Artwork
+= Artworks
+
+Artwork {0}
+= Artwork {0}
+
+Making of
+= Making-of
+
+Video {0}
+= Video {0}
+
+Soundtrack
+= Soundtrack
+
+Track {0}
+= Titel {0}
+
+Read
+= Gelesen
+
+Magazine {0}
+= Magazin {0}
+
+Tech parts
+= Technikteile
+
+Activity tokens
+= Aktivitätsmarken
+
+Crime tokens
+= Verbrechensmarken
+
+Base tokens
+= Stützpunktmarken
+
+Backpack tokens
+= Rucksackmarken
+
+Landmark tokens
+= Wahrzeichenmarken
+
+Research tokens
+= Forschungsmarken
+
+Mirian
+= Mirian
+
+Game 1
+= Spiel 1
+
+Game 2
+= Spiel 2
+
+No building stability
+= Keine Gebäudestabilität
+
+All building pieces unlocked
+= Alle Bauteile freigeschaltet
+
+All crafting recipes unlocked
+= Alle Herstellungsrezepte freigeschaltet
+
+Building cost (times)
+= Baukosten (Faktor)
+
+Crafting cost (times)
+= Herstellungskosten (Faktor)
+
+Processing speed (times)
+= Verarbeitungstempo (Faktor)
+
+Peaceful enemies
+= Friedliche Gegner
+
+Containers
+= Behälter
+
+James
+= James
+
+Heavy bleeding
+= Starke Blutung
+
+Broken bone
+= Knochenbruch
+
+Passive skill levels
+= Stufen der passiven Fertigkeiten
+
+Passive skill experience
+= Erfahrung der passiven Fertigkeiten
+
+Game screen: COAM, loghunt points and the best rank of each replay mission
+= Spielansicht: COAM, Logbuchjagd-Punkte und der beste Rang jeder wiederholbaren Mission
+
+Game screen: experience, level and difficulty
+= Spielansicht: Erfahrung, Stufe und Schwierigkeitsgrad
+
+Game screen: how the characters get along, what has happened in the story, the bonus points, everything in the Extras menu and the magazines you have read
+= Spielansicht: wie sich die Figuren verstehen, was in der Geschichte passiert ist, die Bonuspunkte, alles im Extras-Menü und die gelesenen Magazine
+
+Game screen: skill points and tech parts
+= Spielansicht: Fertigkeitspunkte und Technikteile
+
+Game screen: experience, skill points and tokens
+= Spielansicht: Erfahrung, Fertigkeitspunkte und Marken
+
+Game screen: experience, skill points, activity tokens and tech parts
+= Spielansicht: Erfahrung, Fertigkeitspunkte, Aktivitätsmarken und Technikteile
+
+Game screen: gold and the other currencies, skill experience and the items in the bank
+= Spielansicht: Gold und die anderen Währungen, Fertigkeitserfahrung und die Gegenstände in der Bank
+
+Game screen: level, experience, ability points and Mirian
+= Spielansicht: Stufe, Erfahrung, Fähigkeitspunkte und Mirian
+
+Game screen: what lies in the chests, and the custom difficulty settings
+= Spielansicht: der Inhalt der Truhen und die eigenen Schwierigkeitseinstellungen
+
+Game screen: how many of each item you carry and keep in chests
+= Spielansicht: wie viele von jedem Gegenstand du trägst und in Truhen lagerst
+
+Game screen: health, health drinks, syringes, ammunition and what is loaded
+= Spielansicht: Gesundheit, Drinks, Spritzen, Munition und was geladen ist
+
+Game screen: level, skill points, passive skills, health and needs
+= Spielansicht: Stufe, Fertigkeitspunkte, passive Fertigkeiten, Gesundheit und Bedürfnisse
+
+SaveGame files from %LOCALAPPDATA%\Breathedge\Saved\SaveGames. Close the game first.
+= SaveGame aus %LOCALAPPDATA%\Breathedge\Saved\SaveGames. Schließe zuerst das Spiel.
+
+latest-save.dat from the game's save folder. Close the game first.
+= latest-save.dat aus dem Speicherordner des Spiels. Schließe zuerst das Spiel.
+
+The DefaultData save from the PlayStation or Switch version.
+= Die Datei DefaultData aus der PlayStation- oder Switch-Version.
+
+Kimetsu Points
+= Kimetsu-Punkte
+
+ProjectBakery_EA_SaveWorld1.sav from %LOCALAPPDATA%\ProjectBakery\Saved\SaveGames. Close the game first.
+= ProjectBakery_EA_SaveWorld1.sav aus %LOCALAPPDATA%\ProjectBakery\Saved\SaveGames. Schließe zuerst das Spiel.
+
+Slot0.sav from the game's SaveGames folder. Close the game first.
+= Slot0.sav aus dem Ordner SaveGames des Spiels. Schließe zuerst das Spiel.
+
+GameData.es3 from the game's save folder. Close the game first.
+= GameData.es3 aus dem Speicherordner des Spiels. Schließe zuerst das Spiel.
+
+Yuanbao
+= Yuanbao (Silberbarren)
+
+nsSGv1.sol from the game's Flash save folder. Close the game first.
+= nsSGv1.sol aus dem Flash-Speicherordner des Spiels. Schließe zuerst das Spiel.
+
+The OKAMI file from Steam's userdata folder, with all 30 slots. Close the game first.
+= Die Datei OKAMI aus dem userdata-Ordner von Steam mit allen 30 Spielständen. Schließe zuerst das Spiel.
+
+Praise
+= Lob
+
+Total praise
+= Lob insgesamt
+
+PlayerInventorySaveSlot.sav from %LOCALAPPDATA%\SessionGame\Saved\SaveGames. Close the game first.
+= PlayerInventorySaveSlot.sav aus %LOCALAPPDATA%\SessionGame\Saved\SaveGames. Schließe zuerst das Spiel.
+
+Skater
+= Skater
+
+Sponsors
+= Sponsoren
+
+Rockets.txt from the world's Persistent folder. A tank holds from 0 (empty) to 1 (full). Close the game first.
+= Rockets.txt aus dem Ordner Persistent der Welt. Ein Tank fasst 0 (leer) bis 1 (voll). Schließe zuerst das Spiel.
+
+The .hot save files. Close the game first.
+= Die .hot-Speicherdateien. Schließe zuerst das Spiel.
+
+Save files from the game's SaveData folder. Close the game first.
+= Speicherdateien aus dem Ordner SaveData des Spiels. Schließe zuerst das Spiel.
+
+Save0.xml from %USERPROFILE%\AppData\LocalLow\OneMoreTime\Tavern Manager Simulator. Close the game first.
+= Save0.xml aus %USERPROFILE%\AppData\LocalLow\OneMoreTime\Tavern Manager Simulator. Schließe zuerst das Spiel.
+
+SAVEDATA.BIN from Documents\KoeiTecmo\WoLong\Savedata. Close the game first.
+= SAVEDATA.BIN aus Documents\KoeiTecmo\WoLong\Savedata. Schließe zuerst das Spiel.
+
+Genuine Qi
+= Wahres Qi
+
+Accolades
+= Auszeichnungen
+
+Game screen: health, oxygen, hunger, thirst, battery and temperature
+= Spielansicht: Gesundheit, Sauerstoff, Hunger, Durst, Akku und Temperatur
+
+Game screen: coins and your high score
+= Spielansicht: Münzen und dein Highscore
+
+Game screen: Kimetsu Points and item counts, from the PlayStation and Switch versions
+= Spielansicht: Kimetsu-Punkte und Gegenstandsanzahl aus den PlayStation- und Switch-Versionen
+
+a save exported from the console
+= ein von der Konsole exportierter Spielstand
+
+Game screen: money, level, experience and the day
+= Spielansicht: Geld, Stufe, Erfahrung und der Tag
+
+Game screen: money, yuanbao, food, vegetables and meat
+= Spielansicht: Geld, Yuanbao, Nahrung, Gemüse und Fleisch
+
+the game's Flash save folder
+= Flash-Speicherordner des Spiels
+
+Game screen: money, praise, items and treasures of every save slot
+= Spielansicht: Geld, Lob, Gegenstände und Schätze jedes Spielstands
+
+Game screen: money, sponsor standing and park objects
+= Spielansicht: Geld, Sponsorenrang und Parkobjekte
+
+Game screen: the fuel in every tank of your rockets
+= Spielansicht: der Treibstoff in jedem Tank deiner Raketen
+
+Game screen: the finished story and unlock-everything switches
+= Spielansicht: die Schalter für abgeschlossene Story und alles freischalten
+
+Game screen: money, attack, defence, stamina, mood, bag counts and friendship
+= Spielansicht: Geld, Angriff, Verteidigung, Ausdauer, Stimmung, Beutelanzahl und Freundschaft
+
+Game screen: money, attribute points and item counts
+= Spielansicht: Geld, Attributpunkte und Gegenstandsanzahl
+
+Game screen: gold, debt, prestige, stock and staff experience
+= Spielansicht: Gold, Schulden, Ansehen, Vorräte und Erfahrung der Angestellten
+
+Game screen: Copper, Genuine Qi and Accolades
+= Spielansicht: Kupfer, Wahres Qi und Auszeichnungen
+
 Talent stars
 = Talentsterne
 
@@ -70464,10 +70860,10 @@ Tower stats
 = Turmwerte
 
 Ability 1
-= Fähigkeit 1
+= Effekt 1
 
 Ability 2
-= Fähigkeit 2
+= Effekt 2
 
 Casting rate
 = Zaubertempo
@@ -71858,6 +72254,54 @@ Game screen: levels completed, last level and plush toys
 Game screen: cookies, fish and the cats' health
 = Spielansicht: Kekse, Fische und die Gesundheit der Katzen
 
+The .cha character files in %APPDATA%\Secrets of Grindea\Characters. Close the game first.
+= Die .cha-Charakterdateien in %APPDATA%\Secrets of Grindea\Characters. Schließe zuerst das Spiel.
+
+Silver skill points
+= Silberne Fertigkeitspunkte
+
+Gold skill points
+= Goldene Fertigkeitspunkte
+
+Game screen: money, level, skill points and item counts
+= Spielansicht: Geld, Stufe, Fertigkeitspunkte und Gegenstandsanzahl
+
+Cultivator
+= Kultivator
+
+The Avatar files from the game's save folder. Close the game first.
+= Die Avatar-Dateien aus dem Speicherordner des Spiels. Schließe zuerst das Spiel.
+
+Spirit stones
+= Geiststeine
+
+Aptitude
+= Begabung
+
+Comprehension
+= Auffassung
+
+Divine sense
+= Geistessinn
+
+State of mind
+= Gemütsverfassung
+
+Dao points
+= Dao-Punkte
+
+Lifespan
+= Lebensspanne
+
+Game screen: spirit stones, experience, HP, aptitude, comprehension and age
+= Spielansicht: Geiststeine, Erfahrung, LP, Begabung, Auffassung und Alter
+
+GameProgress0.brp, one for each save slot. Close the game first.
+= GameProgress0.brp, eine Datei je Speicherplatz. Schließe zuerst das Spiel.
+
+Game screen: reputation in each area, unlocked characters and locked abilities
+= Spielansicht: Ruf in jedem Gebiet, freigeschaltete Charaktere und gesperrte Fähigkeiten
+
 <name>.save from Documents\Barotrauma\Saves\Multiplayer. The campaign's money, levels passed, reputation with each faction, and your hired crew's experience, salary, talent points and skills. The file holds the submarine as well; it is kept as it is. The players of a multiplayer campaign are in the <name>_CharacterData.xml beside it, which has its own screen. Close the game first.
 = <name>.save aus Dokumente\Barotrauma\Saves\Multiplayer. Geld der Kampagne, bestandene Level, Ruf bei jeder Fraktion sowie Erfahrung, Gehalt, Talentpunkte und Fertigkeiten deiner angeheuerten Crew. Die Datei enthält auch das U-Boot; es bleibt unverändert. Die Spieler einer Mehrspielerkampagne stehen in der <name>_CharacterData.xml daneben, die eine eigene Ansicht hat. Schließe zuerst das Spiel.
 
@@ -72626,6 +73070,482 @@ Ima
 Gold nuggets collected
 = Gesammelte Goldnuggets
 
+Story_Slot files from %LOCALAPPDATA%\BloodstainedRotN\Saved\SaveGames. Money, health and magic, shards, and everything in the bag. Close the game first.
+= Story_Slot-Dateien aus %LOCALAPPDATA%\BloodstainedRotN\Saved\SaveGames. Geld, Gesundheit und Magie, Splitter und alles in der Tasche. Schließe zuerst das Spiel.
+
+Extra max HP
+= Zusätzliche max. HP
+
+Extra max MP
+= Zusätzliche max. MP
+
+Extra max bullets
+= Zusätzliche max. Kugeln
+
+SaveProfile0.save from %USERPROFILE%\AppData\LocalLow\Nosebleed Interactive\Vampire Crawlers\Save. Coins, power-ups, characters and the gem slots of every card. Close the game first.
+= SaveProfile0.save aus %USERPROFILE%\AppData\LocalLow\Nosebleed Interactive\Vampire Crawlers\Save. Münzen, Power-ups, Charaktere und die Edelsteinplätze jeder Karte. Schließe zuerst das Spiel.
+
+cargo0.png and cargo1.png from SIGNALIS_Data\save\<profile> in the game folder. Health, supplies and ammunition, and the rounds in each weapon. The game keeps the save in the colors of the picture. Close the game first.
+= cargo0.png und cargo1.png aus SIGNALIS_Data\save\<profile> im Spielordner. Gesundheit, Vorräte und Munition sowie die Schüsse in jeder Waffe. Das Spiel bewahrt den Spielstand in den Farben des Bildes auf. Schließe zuerst das Spiel.
+
+Data.sav from the slot folders in %LOCALAPPDATA%\Hk_project\Saved\SaveGames. The cat's badges and B-12's memories. Close the game first.
+= Data.sav aus den Slot-Ordnern in %LOCALAPPDATA%\Hk_project\Saved\SaveGames. Die Abzeichen der Katze und die Erinnerungen von B-12. Schließe zuerst das Spiel.
+
+tabssave.tabsprogress from %USERPROFILE%\AppData\LocalLow\Landfall Games\Totally Accurate Battle Simulator\Saved. The secret and legacy units you have unlocked. Close the game first.
+= tabssave.tabsprogress aus %USERPROFILE%\AppData\LocalLow\Landfall Games\Totally Accurate Battle Simulator\Saved. Die geheimen und die Legacy-Einheiten, die du freigeschaltet hast. Schließe zuerst das Spiel.
+
+saveData.uch from %USERPROFILE%\AppData\LocalLow\Clever Endeavour Games\Ultimate Chicken Horse. The unlocked characters and levels, by their number, and your statistics. Close the game first.
+= saveData.uch aus %USERPROFILE%\AppData\LocalLow\Clever Endeavour Games\Ultimate Chicken Horse. Die freigeschalteten Charaktere und Level nach ihrer Nummer und deine Statistik. Schließe zuerst das Spiel.
+
+Online games
+= Online-Spiele
+
+Player1.json from Documents\My Games\over the hill\Saves. How far each vehicle has driven, and the areas, by their number. Close the game first.
+= Player1.json aus Documents\My Games\over the hill\Saves. Wie weit jedes Fahrzeug gefahren ist, und die Gebiete nach ihrer Nummer. Schließe zuerst das Spiel.
+
+Meters driven
+= Gefahrene Meter
+
+Vehicle {0}
+= Fahrzeug {0}
+
+Area {0}
+= Gebiet {0}
+
+How many of each thing Miriam has. Worn gear can't go below one. Books and key items can only be looked at.
+= Wie viele von jedem Gegenstand Miriam hat. Angelegte Ausrüstung kann nicht unter eins fallen. Bücher und Schlüsselgegenstände lassen sich nur ansehen.
+
+Set a count and save; the thing joins the bag. Only what you don't have yet is listed. Key items and books are left out.
+= Stelle eine Anzahl ein und speichere; der Gegenstand kommt in die Tasche. Aufgeführt ist nur, was du noch nicht hast. Schlüsselgegenstände und Bücher sind ausgelassen.
+
+Each one stops at its highest level in the game.
+= Jedes endet bei seiner höchsten Stufe im Spiel.
+
+Unlock all characters
+= Alle Charaktere freischalten
+
+For a weapon, the number is the rounds loaded in it. Only things that are already in the bag can be changed there; the storage takes any of them.
+= Bei einer Waffe ist die Zahl die geladene Munition. In der Tasche lässt sich nur ändern, was schon darin ist; das Lager nimmt alles auf.
+
+Tick a badge or memory and save; it counts as found from then on. Memories can be ticked once you have found your first one. The five that belong to the story are left out.
+= Hake ein Abzeichen oder eine Erinnerung ab und speichere; ab dann gilt sie als gefunden. Erinnerungen lassen sich abhaken, sobald du die erste gefunden hast. Die fünf, die zur Geschichte gehören, sind ausgelassen.
+
+Tick a unit and save; it is unlocked from then on. Unlocked units stay ticked.
+= Hake eine Einheit ab und speichere; ab dann ist sie freigeschaltet. Freigeschaltete Einheiten bleiben abgehakt.
+
+Scarves
+= Schals
+
+Secret units
+= Geheime Einheiten
+
+Legacy units
+= Legacy-Einheiten
+
+Carried weapons
+= Getragene Waffen
+
+Gem slots
+= Edelsteinplätze
+
+Other values
+= Weitere Werte
+
+Game screen: coins, experience, health, magic and bullets, the rank and grade of every shard, how many of each item is in the bag, and weapons, armor, food and materials to add
+= Spielansicht: Münzen, Erfahrung, Gesundheit, Magie und Kugeln, Rang und Grad jedes Splitters, wie viele von jedem Gegenstand in der Tasche sind, sowie Waffen, Rüstung, Essen und Materialien zum Hinzufügen
+
+Game screen: how far each vehicle has driven, and the areas with their time of day
+= Spielansicht: wie weit jedes Fahrzeug gefahren ist, und die Gebiete mit ihrer Tageszeit
+
+Game screen: health, the supplies and ammunition in the bag and in storage, and the rounds in each weapon. The save is read from the colors of the picture it is kept in
+= Spielansicht: Gesundheit, Vorräte und Munition in der Tasche und im Lager und die Schüsse in jeder Waffe. Der Spielstand wird aus den Farben des Bildes gelesen, in dem er steckt
+
+Game screen: the badges and memories you have found, with the ones still missing to tick
+= Spielansicht: die gefundenen Abzeichen und Erinnerungen, die fehlenden zum Abhaken
+
+Game screen: every secret and legacy unit, with the locked ones to tick
+= Spielansicht: jede geheime und jede Legacy-Einheit, die gesperrten zum Abhaken
+
+Game screen: the characters and levels you have unlocked, by their number, and your statistics
+= Spielansicht: die freigeschalteten Charaktere und Level nach ihrer Nummer und deine Statistik
+
+Game screen: coins, the level of every power-up, characters to unlock and the gem slots of every card. The checksum is updated when you save
+= Spielansicht: Münzen, die Stufe jedes Power-ups, Charaktere zum Freischalten und die Edelsteinplätze jeder Karte. Die Prüfsumme wird beim Speichern aktualisiert
+
+savefile<n>.bin. Health, cigarettes, scrap and ink, and how many of each thing is in the bag, by its number. Close the game first.
+= savefile<n>.bin. Gesundheit, Zigaretten, Schrott und Tinte, und wie viel von jedem Gegenstand in der Tasche ist, nach seiner Nummer. Schließe zuerst das Spiel.
+
+Shell shock
+= Kriegsneurose
+
+Unlimited saves
+= Unbegrenztes Speichern
+
+Results
+= Ergebnisse
+
+A .d2z file from %APPDATA%\Kalypso Media\Dungeons 2\savegames. The gold on each tile of your dungeon, by its place on the map: a treasury tile holds 100, one in the throne room 500. Close the game first.
+= Eine .d2z-Datei aus %APPDATA%\Kalypso Media\Dungeons 2\savegames. Das Gold auf jedem Feld deines Dungeons, nach seinem Platz auf der Karte: Ein Feld der Schatzkammer fasst 100, eines im Thronsaal 500. Schließe zuerst das Spiel.
+
+Gold by tile
+= Gold nach Feld
+
+A .sav file from %USERPROFILE%\AppData\LocalLow\Dionic Software\InfraSpace\saves. The colony's resources, the research and the rules of the world. Close the game first.
+= Eine .sav-Datei aus %USERPROFILE%\AppData\LocalLow\Dionic Software\InfraSpace\saves. Die Ressourcen der Kolonie, die Forschung und die Regeln der Welt. Schließe zuerst das Spiel.
+
+Concrete
+= Beton
+
+Adamantine
+= Adamantin
+
+No building costs
+= Keine Baukosten
+
+All research unlocked
+= Alle Forschungen freigeschaltet
+
+All upgrades unlocked
+= Alle Upgrades freigeschaltet
+
+All needs satisfied
+= Alle Bedürfnisse erfüllt
+
+Traffic is only visual
+= Verkehr nur zur Ansicht
+
+Trucks make round trips
+= Lkw fahren hin und zurück
+
+DefaultSlot_KIWF_01.sav from %LOCALAPPDATA%\Kani\Saved\SaveGames. The equipment, upgrades and batteries found; missing ones can be added. Close the game first.
+= DefaultSlot_KIWF_01.sav aus %LOCALAPPDATA%\Kani\Saved\SaveGames. Die gefundene Ausrüstung, Upgrades und Batterien; fehlende lassen sich hinzufügen. Schließe zuerst das Spiel.
+
+Most kills
+= Meiste Kills
+
+slot1.stsg to slot5.stsg from the save folder, or the world files of a profile in the newer versions. Lives, coins and the bonus Tux wears, and the levels solved. Close the game first.
+= slot1.stsg bis slot5.stsg aus dem Speicherordner oder die Weltdateien eines Profils in den neueren Versionen. Leben, Münzen, der Bonus, den Tux trägt, und die geschafften Level. Schließe zuerst das Spiel.
+
+Tux
+= Tux
+
+PHSaveMain.sav. Money, and the items and clothing you own, by their number. Close the game first.
+= PHSaveMain.sav. Geld sowie die Gegenstände und Kleidung, die dir gehören, nach ihrer Nummer. Schließe zuerst das Spiel.
+
+run.sav from userdata\saves in the game folder. Spirit shards, skill points and the gold, health and energy of the current run. Close the game first.
+= run.sav aus userdata\saves im Spielordner. Geistsplitter, Fertigkeitspunkte sowie Gold, Gesundheit und Energie des laufenden Durchgangs. Schließe zuerst das Spiel.
+
+Spirit shards
+= Geistsplitter
+
+Corrupted blood
+= Verdorbenes Blut
+
+Spirit shards of this run
+= Geistsplitter dieses Durchgangs
+
+Items owned
+= Eigene Gegenstände
+
+Items in the shop
+= Gegenstände im Laden
+
+Clothing owned
+= Eigene Kleidung
+
+Tick something and save; it counts as found from then on. Only what you haven't found yet is listed. Batteries pay for upgrades.
+= Hake etwas an und speichere; es gilt ab dann als gefunden. Aufgelistet ist nur, was du noch nicht gefunden hast. Mit Batterien bezahlst du Upgrades.
+
+Tick an item or piece of clothing and save; it is yours from then on. The save only knows them by number.
+= Hake einen Gegenstand oder ein Kleidungsstück an und speichere; es gehört ab dann dir. Die Datei kennt sie nur nach Nummer.
+
+Levels solved
+= Geschaffte Level
+
+Mark all levels as solved
+= Alle Level als geschafft markieren
+
+Game screen: health, cigarettes, scrap, ink, medical supplies and how many of each thing is in the bag
+= Spielansicht: Gesundheit, Zigaretten, Schrott, Tinte, medizinische Vorräte und wie viel von jedem Gegenstand in der Tasche ist
+
+Operation points
+= Einsatzpunkte
+
+Bandolier
+= Patronengurt
+
+Evilness
+= Bosheit
+
+Hunger of the cubs
+= Hunger der Welpen
+
+Scents followed
+= Verfolgte Fährten
+
+Skills learned by the cubs
+= Von den Welpen gelernte Fähigkeiten
+
+Shelters reached
+= Erreichte Unterschlüpfe
+
+Fights
+= Kämpfe
+
+Traps set off
+= Ausgelöste Fallen
+
+A user_*.json file from Documents\My Games\Xenonauts 2\Saves. The funds, the operation points, what each region thinks of you and the six stats of every soldier. Close the game first.
+= Eine Datei user_*.json aus Documents\My Games\Xenonauts 2\Saves. Das Geld, die Einsatzpunkte, was jede Region von dir hält und die sechs Werte jedes Soldaten. Schließe zuerst das Spiel.
+
+A .blood_west_save file from %USERPROFILE%\AppData\LocalLow\Hyperstrange\Blood West. Health, stamina, and how many rounds, potions and bandages are in each stack of the bag, up to a full one. Close the game first.
+= Eine .blood_west_save-Datei aus %USERPROFILE%\AppData\LocalLow\Hyperstrange\Blood West. Gesundheit, Ausdauer und wie viele Patronen, Tränke und Verbände in jedem Stapel der Tasche liegen, bis zum vollen Stapel. Schließe zuerst das Spiel.
+
+SaveGame_<n>.save from %USERPROFILE%\AppData\LocalLow\BoundingBoxSoftware\Prodeus\SaveGames. Health, armor, the ore to spend in the shop, and the moves it sells. Close the game first.
+= SaveGame_<n>.save aus %USERPROFILE%\AppData\LocalLow\BoundingBoxSoftware\Prodeus\SaveGames. Gesundheit, Rüstung, das Erz für den Laden und die Bewegungen, die er verkauft. Schließe zuerst das Spiel.
+
+A .d4 file. The gold, evilness and mana in store, up to what there is room for. Close the game first.
+= Eine .d4-Datei. Gold, Bosheit und Mana im Lager, bis zu dem, was hineinpasst. Schließe zuerst das Spiel.
+
+ProgressionData.sav from %LOCALAPPDATA%\Endling\Saved\SaveGames. How hungry the cubs are, and the results shown at the end. Close the game first.
+= ProgressionData.sav aus %LOCALAPPDATA%\Endling\Saved\SaveGames. Wie hungrig die Welpen sind und die Ergebnisse, die am Ende gezeigt werden. Schließe zuerst das Spiel.
+
+Game screen: the funds, operation points, regions and each soldier's six stats
+= Spielansicht: das Geld, die Einsatzpunkte, die Regionen und die sechs Werte jedes Soldaten
+
+Game screen: health, stamina and the stacks in the bag
+= Spielansicht: Gesundheit, Ausdauer und die Stapel in der Tasche
+
+Game screen: health, armor, ore and the moves from the shop
+= Spielansicht: Gesundheit, Rüstung, Erz und die Bewegungen aus dem Laden
+
+Game screen: the gold, evilness and mana in store
+= Spielansicht: Gold, Bosheit und Mana im Lager
+
+Game screen: how hungry the cubs are, and the results shown at the end
+= Spielansicht: wie hungrig die Welpen sind und die Ergebnisse am Ende
+
+Chapters started
+= Begonnene Kapitel
+
+Chapters finished
+= Beendete Kapitel
+
+Teleporters
+= Teleporter
+
+Assignments
+= Aufträge
+
+Cycles
+= Zyklen
+
+Symbols
+= Symbole
+
+Reactors
+= Reaktoren
+
+Best cycles
+= Beste Zyklen
+
+Best symbols
+= Beste Symbole
+
+Best reactors
+= Beste Reaktoren
+
+SG_GameState_<n>.sav from HellPie\Saved\SaveGames in the game's folder. The horns, levels, challenges and teleporters you have. You can add missing ones, not take any away. Close the game first.
+= SG_GameState_<n>.sav aus HellPie\Saved\SaveGames im Ordner des Spiels. Die Hörner, Level, Herausforderungen und Teleporter, die du hast. Fehlende lassen sich hinzufügen, aber keine wegnehmen. Schließe zuerst das Spiel.
+
+SaveGame.sav. The chapters you have started and finished, and the baby's skins. You can add missing ones, not take any away. Close the game first.
+= SaveGame.sav. Die begonnenen und beendeten Kapitel und die Skins des Babys. Fehlende lassen sich hinzufügen, aber keine wegnehmen. Schließe zuerst das Spiel.
+
+000.user from %LOCALAPPDATA%\Zachtronics Industries\SpaceChem\save. Whether each assignment is passed, and its cycles, symbols and reactors. Close the game first.
+= 000.user aus %LOCALAPPDATA%\Zachtronics Industries\SpaceChem\save. Ob jeder Auftrag bestanden ist, und seine Zyklen, Symbole und Reaktoren. Schließe zuerst das Spiel.
+
+Game screen: horns, levels, challenges and teleporters to unlock
+= Spielansicht: Hörner, Level, Herausforderungen und Teleporter zum Freischalten
+
+Game screen: chapters started and finished, and skins to unlock
+= Spielansicht: begonnene und beendete Kapitel sowie Skins zum Freischalten
+
+Game screen: every assignment, with its cycles, symbols and reactors
+= Spielansicht: jeder Auftrag mit seinen Zyklen, Symbolen und Reaktoren
+
+Vehicles unlocked
+= Freigeschaltete Fahrzeuge
+
+Leagues unlocked
+= Freigeschaltete Ligen
+
+Jukebox
+= Jukebox
+
+Online points
+= Onlinepunkte
+
+Shadows created
+= Erschaffene Schatten
+
+Shadow leaps
+= Schattensprünge
+
+Scrolls found
+= Gefundene Schriftrollen
+
+Easy levels
+= Leichte Level
+
+Normal levels
+= Normale Level
+
+Hard levels
+= Schwere Level
+
+saveData.dat. The result of every level on each difficulty, the skills learned, the scrolls and the statistics. Close the game first.
+= saveData.dat. Das Ergebnis jedes Levels auf jeder Schwierigkeit, die gelernten Fähigkeiten, die Schriftrollen und die Statistik. Schließe zuerst das Spiel.
+
+save<n>.bin from Cemu or a save dump of the console. How many vehicles and leagues are open, the jukebox and the online points. Close the game first.
+= save<n>.bin aus Cemu oder einer Sicherung der Konsole. Wie viele Fahrzeuge und Ligen offen sind, die Jukebox und die Onlinepunkte. Schließe zuerst das Spiel.
+
+Game screen: the results of every level, skills, scrolls and statistics
+= Spielansicht: die Ergebnisse jedes Levels, Fähigkeiten, Schriftrollen und Statistik
+
+Game screen: vehicles, leagues, the jukebox and online points
+= Spielansicht: Fahrzeuge, Ligen, die Jukebox und Onlinepunkte
+
+Zorkins
+= Zorkins
+
+Wumpa Fruit
+= Wumpa-Früchte
+
+N. Verted completed
+= N. Verted geschafft
+
+Flashback tape
+= Flashback-Kassette
+
+N. Sanely Perfect Relic
+= N. Sanely Perfect-Relikt
+
+Time trial relic
+= Zeitrennen-Relikt
+
+All crates
+= Alle Kisten
+
+Three deaths or fewer
+= Höchstens drei Tode
+
+Hidden gem
+= Versteckter Edelstein
+
+N. Verted gems
+= N. Verted-Edelsteine
+
+Blue helidium
+= Blaues Helidium
+
+Weapon modules
+= Waffenmodule
+
+Upgrades (0 to 2)
+= Verbesserungen (0 bis 2)
+
+Statements
+= Aufzeichnungen
+
+Potions and grenades
+= Tränke und Granaten
+
+PlayerSaveSlot files from %LOCALAPPDATA%\CrashBandicoot4\Saved\SaveGames. Lives and Wumpa Fruit, the skins, and the gems and relics of every level played. Close the game first.
+= PlayerSaveSlot-Dateien aus %LOCALAPPDATA%\CrashBandicoot4\Saved\SaveGames. Leben und Wumpa-Früchte, die Skins sowie die Edelsteine und Relikte jedes gespielten Levels. Schließe zuerst das Spiel.
+
+game.sav from steamapps\common\Troubleshooter\Release\bin\saves. The company's money, statements, crafting materials and combat supplies. Close the game first.
+= game.sav aus steamapps\common\Troubleshooter\Release\bin\saves. Geld, Aufzeichnungen, Handwerksmaterialien und Kampfvorräte der Firma. Schließe zuerst das Spiel.
+
+Game screen: money, statements, crafting materials, potions and grenades
+= Spielansicht: Geld, Aufzeichnungen, Handwerksmaterialien, Tränke und Granaten
+
+40% of the Wumpa Fruit
+= 40% der Wumpa-Früchte
+
+60% of the Wumpa Fruit
+= 60% der Wumpa-Früchte
+
+80% of the Wumpa Fruit
+= 80% der Wumpa-Früchte
+
+SaveGame files from Documents\My Games\Bates\Saved\SaveGames. The traits of each character, and their relationships to look at. The save numbers the characters and traits instead of naming them. Close the game first.
+= SaveGame-Dateien aus Documents\My Games\Bates\Saved\SaveGames. Die Eigenschaften jeder Figur und ihre Beziehungen zum Ansehen. Der Spielstand nummeriert Figuren und Eigenschaften, statt sie zu benennen. Schließe zuerst das Spiel.
+
+The .sav files in %LOCALAPPDATA%\O2\Saved\SaveGames. Green and red helidium, the level of weapon modules, skills and health. The other things you carry are shown. Close the game first.
+= Die .sav-Dateien in %LOCALAPPDATA%\O2\Saved\SaveGames. Grünes und rotes Helidium, die Stufe der Waffenmodule, Fähigkeiten und Gesundheit. Was du sonst bei dir trägst, wird angezeigt. Schließe zuerst das Spiel.
+
+Game screen: lives, Wumpa Fruit, the skins, and the gems, relics and tapes of every level
+= Spielansicht: Leben, Wumpa-Früchte, die Skins sowie Edelsteine, Relikte und Kassetten jedes Levels
+
+Game screen: green and red helidium, weapon module upgrades, skills and health
+= Spielansicht: grünes und rotes Helidium, Verbesserungen der Waffenmodule, Fähigkeiten und Gesundheit
+
+Game screen: the traits of each character, and their relationships to look at
+= Spielansicht: die Eigenschaften jeder Figur und ihre Beziehungen zum Ansehen
+
+Character 7
+= Charakter 7
+
+Character 8
+= Charakter 8
+
+Character 9
+= Charakter 9
+
+Character 10
+= Charakter 10
+
+Trait 3
+= Eigenschaft 3
+
+Trait 4
+= Eigenschaft 4
+
+Trait 5
+= Eigenschaft 5
+
+Trait 6
+= Eigenschaft 6
+
+Ashley
+= Ashley
+
+Chris
+= Chris
+
+Matt
+= Matt
+
+Sam
+= Sam
+
+Game screen: the gold on each tile of your dungeon
+= Spielansicht: das Gold auf jedem Feld deines Dungeons
+
+Game screen: concrete, steel, cars and adamantine, the points of every research, and the rules of the world
+= Spielansicht: Beton, Stahl, Autos und Adamantin, die Punkte jeder Forschung und die Regeln der Welt
+
+Game screen: the equipment, upgrades and batteries you have found, with the missing ones to add, and your best challenge results
+= Spielansicht: die gefundene Ausrüstung, Upgrades und Batterien, die fehlenden zum Hinzufügen und deine besten Ergebnisse in den Herausforderungen
+
+Game screen: lives, coins, score, the bonus Tux wears and the levels solved
+= Spielansicht: Leben, Münzen, Punktzahl, der Bonus, den Tux trägt, und die geschafften Level
+
+Game screen: money, and the items and clothing you own, by their number
+= Spielansicht: Geld sowie die Gegenstände und Kleidung, die dir gehören, nach ihrer Nummer
+
+Game screen: spirit shards, skill points, corrupted blood, and the gold, health and energy of the current run
+= Spielansicht: Geistsplitter, Fertigkeitspunkte, verdorbenes Blut sowie Gold, Gesundheit und Energie des laufenden Durchgangs
 Game screen: soul fragments and difficulty points
 = Spielansicht: Seelenfragmente und Schwierigkeitspunkte
 
@@ -72782,9 +73702,6 @@ Unrefined explosive
 Phoenix drivers
 = Phoenix-Treiber
 
-Kimetsu Points
-= Kimetsu-Punkte
-
 Amber
 = Bernstein
 
@@ -72793,9 +73710,6 @@ Leaflets
 
 switchini.txt (title id 0100B4D012490000)
 = switchini.txt (Titel-ID 0100B4D012490000)
-
-Attack bonus
-= Angriffsbonus
 
 Defense bonus
 = Verteidigungsbonus
@@ -73040,12 +73954,6 @@ Splat Bomb
 Burst Bomb
 = Insta-Bombe
 
-Ability 1
-= Effekt 1
-
-Ability 2
-= Effekt 2
-
 Ability 3
 = Effekt 3
 
@@ -73220,6 +74128,90 @@ Save 9
 Save 10
 = Spielstand 10
 
+*.sav from %APPDATA%\Sword of the Stars - The Pit. Attributes, skills, health, psi points, food and points to spend. Close the game first.
+= *.sav aus %APPDATA%\Sword of the Stars - The Pit. Attribute, Fertigkeiten, Gesundheit, Psi-Punkte, Nahrung und freie Punkte. Schließe zuerst das Spiel.
+
+Game screen: attributes, skills, health, psi points, food and points to spend
+= Spielansicht: Attribute, Fertigkeiten, Gesundheit, Psi-Punkte, Nahrung und freie Punkte
+
+Lex
+= Lex
+
+Book
+= Buch
+
+Arena
+= Arena
+
+Times defeated
+= Niederlagen
+
+Words spelled
+= Gebildete Wörter
+
+Letters used
+= Benutzte Buchstaben
+
+*.bwa from C:\ProgramData\PopCap Games. Health, unlocked extras and play statistics. Close the game first.
+= *.bwa aus C:\ProgramData\PopCap Games. Gesundheit, freigeschaltete Extras und Spielstatistik. Schließe zuerst das Spiel.
+
+Game screen: health, unlocked extras and play statistics
+= Spielansicht: Gesundheit, freigeschaltete Extras und Spielstatistik
+
+*.sgaA from Documents\AlephOne. Health, oxygen, weapons and ammunition. -1 means you don't have it. Close the game first.
+= *.sgaA aus Documents\AlephOne. Gesundheit, Sauerstoff, Waffen und Munition. -1 bedeutet, dass du es nicht hast. Schließe zuerst das Spiel.
+
+Game screen: health, oxygen, weapons and ammunition
+= Spielansicht: Gesundheit, Sauerstoff, Waffen und Munition
+
+Physical regeneration
+= Physische Regeneration
+
+Mental regeneration
+= Mentale Regeneration
+
+hero<number>.pax from <install folder>\save. Health, attributes and skills. Close the game first.
+= hero<number>.pax aus <Spielordner>\save. Gesundheit, Attribute und Fertigkeiten. Schließe zuerst das Spiel.
+
+Game screen: health, attributes and skills
+= Spielansicht: Gesundheit, Attribute und Fertigkeiten
+
+Garcia
+= Garcia
+
+White gems
+= Weiße Edelsteine
+
+Red gems
+= Rote Edelsteine
+
+AUTOSAVE0.sav from %USERPROFILE%\Saved Games\Shadows Of The Damned. Health, white and red gems and ammunition. Close the game first.
+= AUTOSAVE0.sav aus %USERPROFILE%\Saved Games\Shadows Of The Damned. Gesundheit, weiße und rote Edelsteine und Munition. Schließe zuerst das Spiel.
+
+Game screen: health, white and red gems and ammunition
+= Spielansicht: Gesundheit, weiße und rote Edelsteine und Munition
+
+*.PetroglyphEaWSave, *.PetroglyphFoCSave from %USERPROFILE%\Saved Games\Petroglyph. The money of every faction. Close the game first.
+= *.PetroglyphEaWSave, *.PetroglyphFoCSave aus %USERPROFILE%\Saved Games\Petroglyph. Das Geld jeder Fraktion. Schließe zuerst das Spiel.
+
+Game screen: the money of every faction
+= Spielansicht: das Geld jeder Fraktion
+
+*.sav from Documents\Command and Conquer Generals Data\Save. The general's experience and the difficulty. Close the game first.
+= *.sav aus Documents\Command and Conquer Generals Data\Save. Die Erfahrung des Generals und die Schwierigkeit. Schließe zuerst das Spiel.
+
+Game screen: the general's experience and the difficulty
+= Spielansicht: die Erfahrung des Generals und die Schwierigkeit
+
+Dinars
+= Dinare
+
+Parchment
+= Pergament
+
+Chalices
+= Kelche
+
 Chapter 6
 = Kapitel 6
 
@@ -73315,9 +74307,6 @@ Omega Mods
 
 The PlayStation 2 save. A gun's amount is what it is loaded with.
 = Der PlayStation-2-Spielstand. Die Anzahl bei einer Waffe ist ihre geladene Munition.
-
-Chris
-= Chris
 
 Steve
 = Steve
@@ -73603,6 +74592,2028 @@ Squad 2
 
 Squad 3
 = Trupp 3
+
+Max mood
+= Max. Stimmung
+
+The .cache files of a save, in %USERPROFILE%\AppData\LocalLow\guigugame\guigubahuang\Steam\CacheData. Open them one at a time: the screen shows on the one that holds the characters. Your cultivator is the first of them. Close the game first.
+= Die .cache-Dateien eines Spielstands, in %USERPROFILE%\AppData\LocalLow\guigugame\guigubahuang\Steam\CacheData. Öffne sie einzeln: Die Ansicht erscheint bei der Datei mit den Figuren. Dein Kultivierender ist die erste davon. Schließe zuerst das Spiel.
+
+<name>.cache (several per save; the one with the characters)
+= <Name>.cache (mehrere pro Spielstand; die mit den Figuren)
+
+Game screen: spirit stones, health, energy and mood with their maximums, attack, defence, luck, comprehension, charm and reputation of your cultivator
+= Spielansicht: Geistersteine, Gesundheit, Energie und Stimmung mit ihren Höchstwerten, Angriff, Verteidigung, Glück, Auffassungsgabe, Charme und Ansehen deines Kultivierenden
+
+Extra 1
+= Extra 1
+
+Extra 2
+= Extra 2
+
+Extra 3
+= Extra 3
+
+Extra 4
+= Extra 4
+
+Extra 5
+= Extra 5
+
+Extra 6
+= Extra 6
+
+Extra 7
+= Extra 7
+
+Extra 8
+= Extra 8
+
+Extra 9
+= Extra 9
+
+Extra 10
+= Extra 10
+
+Extra 11
+= Extra 11
+
+Extra 12
+= Extra 12
+
+Extra 13
+= Extra 13
+
+Extra 14
+= Extra 14
+
+Extra 15
+= Extra 15
+
+Extra 16
+= Extra 16
+
+Extra 17
+= Extra 17
+
+Extra 18
+= Extra 18
+
+Extra 19
+= Extra 19
+
+Extra 20
+= Extra 20
+
+Extra 21
+= Extra 21
+
+Extra 22
+= Extra 22
+
+Extra 23
+= Extra 23
+
+Extra 24
+= Extra 24
+
+Extra 25
+= Extra 25
+
+SHReK the THiRD.s3b from Activision\SHReK the THiRD. Dinars, parchment, chalices, costumes and unlocked extras. Close the game first.
+= SHReK the THiRD.s3b aus Activision\SHReK the THiRD. Dinare, Pergament, Kelche, Kostüme und freigeschaltete Extras. Schließe zuerst das Spiel.
+
+Game screen: dinars, parchment, chalices, costumes and unlocked extras
+= Spielansicht: Dinare, Pergament, Kelche, Kostüme und freigeschaltete Extras
+
+*.sav from <install folder>. Score and continues. Close the game first.
+= *.sav aus <Spielordner>. Punktestand und Fortsetzungen. Schließe zuerst das Spiel.
+
+Game screen: score and continues
+= Spielansicht: Punktestand und Fortsetzungen
+
+Minutes left
+= Restliche Minuten
+
+PRINCE.SAV from <install folder>. The minutes left in every save. Close the game first.
+= PRINCE.SAV aus <Spielordner>. Die restlichen Minuten in jedem Spielstand. Schließe zuerst das Spiel.
+
+Game screen: the minutes left in every save
+= Spielansicht: die restlichen Minuten in jedem Spielstand
+
+Gangsta Bang
+= Gangsta Bang
+
+Heist Almighty
+= Heist Almighty
+
+Mandarin Mayhem
+= Mandarin Mayhem
+
+Tequila Slammer
+= Tequila Slammer
+
+Bent Cop Blues
+= Bent Cop Blues
+
+Rasta Blasta
+= Rasta Blasta
+
+PLAYER_A.DAT from <install folder>. The scores and open episodes of every player. -1 means that the episode isn't open yet. Close the game first.
+= PLAYER_A.DAT aus <Spielordner>. Punktestände und offene Episoden jedes Spielers. -1 bedeutet, dass die Episode noch nicht offen ist. Schließe zuerst das Spiel.
+
+Game screen: the scores and open episodes of every player
+= Spielansicht: Punktestände und offene Episoden jedes Spielers
+
+Trails
+= Pfade
+
+First Edition trail
+= Pfad der ersten Ausgabe
+
+Warchest trail
+= Warchest-Pfad
+
+crusader.cfg from Documents\Stronghold Crusader. The missions won in both trails. Close the game first.
+= crusader.cfg aus Documents\Stronghold Crusader. Die gewonnenen Missionen beider Pfade. Schließe zuerst das Spiel.
+
+SAVEVARS.DAT from <install folder>\SAVE<n>. Attributes. Close the game first.
+= SAVEVARS.DAT aus <Spielordner>\SAVE<n>. Attribute. Schließe zuerst das Spiel.
+
+Game screen: attributes
+= Spielansicht: Attribute
+
+Level 18
+= Level 18
+
+Level 19
+= Level 19
+
+Level 20
+= Level 20
+
+Won levels
+= Gewonnene Level
+
+saveinfo-0 from the game's save folder. Open levels and won levels. Close the game first.
+= saveinfo-0 aus dem Speicherordner des Spiels. Offene Level und gewonnene Level. Schließe zuerst das Spiel.
+
+Game screen: open levels and won levels
+= Spielansicht: offene Level und gewonnene Level
+
+The Shattered Kingdom
+= The Shattered Kingdom
+
+The Peasants Rebellion
+= The Peasants Rebellion
+
+Other campaigns
+= Andere Kampagnen
+
+Campaigns.dat from <install folder>\Saves. The open missions of both campaigns. Close the game first.
+= Campaigns.dat aus <Spielordner>\Saves. Die offenen Missionen beider Kampagnen. Schließe zuerst das Spiel.
+
+Game screen: the open missions of both campaigns
+= Spielansicht: die offenen Missionen beider Kampagnen
+
+Last open mission
+= Letzte offene Mission
+
+*.uvx from <install folder>\SAVES. The last open mission. Close the game first.
+= *.uvx aus <Spielordner>\SAVES. Die letzte offene Mission. Schließe zuerst das Spiel.
+
+Game screen: the last open mission
+= Spielansicht: die letzte offene Mission
+
+Database.tdb from <install folder>. Open levels. Close the game first.
+= Database.tdb aus <Spielordner>. Offene Level. Schließe zuerst das Spiel.
+
+Game screen: open levels
+= Spielansicht: offene Level
+
+userdata.ngh from <install folder>. The state and rating of every episode. Close the game first.
+= userdata.ngh aus <Spielordner>. Zustand und Wertung jeder Episode. Schließe zuerst das Spiel.
+
+Game screen: the state and rating of every episode
+= Spielansicht: Zustand und Wertung jeder Episode
+
+persistentdata.bin from %APPDATA%\Sonic3AIR. Lives, continues and emeralds. Close the game first.
+= persistentdata.bin aus %APPDATA%\Sonic3AIR. Leben, Fortsetzungen und Emeralds. Schließe zuerst das Spiel.
+
+Game screen: lives, continues and emeralds
+= Spielansicht: Leben, Fortsetzungen und Emeralds
+
+srb2sav<n>.ssg from %USERPROFILE%\SRB2. Lives, score and continues. Close the game first.
+= srb2sav<n>.ssg aus %USERPROFILE%\SRB2. Leben, Punktestand und Fortsetzungen. Schließe zuerst das Spiel.
+
+Game screen: lives, score and continues
+= Spielansicht: Leben, Punktestand und Fortsetzungen
+
+Challenges won
+= Gewonnene Herausforderungen
+
+PlayerData.ttd from AppData\LocalLow\Tiny Forge Gaming\Tiny Tactics. The points, lives and challenges of every level. Close the game first.
+= PlayerData.ttd aus AppData\LocalLow\Tiny Forge Gaming\Tiny Tactics. Punkte, Leben und Herausforderungen jedes Levels. Schließe zuerst das Spiel.
+
+Game screen: the points, lives and challenges of every level
+= Spielansicht: Punkte, Leben und Herausforderungen jedes Levels
+
+Purple essence
+= Violette Essenz
+
+Shadow silk
+= Schattenseide
+
+Blood orbs
+= Blutkugeln
+
+Blood stones
+= Blutsteine
+
+Echoes of Grandeur
+= Echos der Größe
+
+Runs completed
+= Abgeschlossene Durchläufe
+
+Quest level
+= Queststufe
+
+Common runes
+= Gewöhnliche Runen
+
+Cooldown reduction
+= Abklingzeitverringerung
+
+Projectile size
+= Geschossgröße
+
+Projectile speed
+= Geschosstempo
+
+Life regeneration
+= Lebensregeneration
+
+Resource income
+= Ressourceneinkommen
+
+Experience gain
+= Erfahrungsgewinn
+
+Uncommon runes
+= Ungewöhnliche Runen
+
+Rare runes
+= Seltene Runen
+
+Legendary runes
+= Legendäre Runen
+
+prefs.dat from AppData\LocalLow. Currencies and rune levels. Close the game first.
+= prefs.dat aus AppData\LocalLow. Währungen und Runenstufen. Schließe zuerst das Spiel.
+
+Game screen: currencies and rune levels
+= Spielansicht: Währungen und Runenstufen
+
+Hoplite
+= Hoplit
+
+Ichor
+= Ichor
+
+Battle spirits
+= Kampfgeister
+
+gamedataFinal from AppData\LocalLow. Coins, ichor, battle spirits, points to spend and attributes. Close the game first.
+= gamedataFinal aus AppData\LocalLow. Münzen, Ichor, Kampfgeister, freie Punkte und Attribute. Schließe zuerst das Spiel.
+
+Game screen: coins, ichor, battle spirits, points to spend and attributes
+= Spielansicht: Münzen, Ichor, Kampfgeister, freie Punkte und Attribute
+
+The backup memory of a Saturn emulator (*.bkr, *.srm). The HP, MP and experience of the party. Close the game first.
+= Der Backup-Speicher eines Saturn-Emulators (*.bkr, *.srm). HP, MP und Erfahrung der Gruppe. Schließe zuerst das Spiel.
+
+Game screen: the HP, MP and experience of the party
+= Spielansicht: HP, MP und Erfahrung der Gruppe
+
+Weapons and ammunition
+= Waffen und Munition
+
+The decrypted save from Checkpoint, JKSM or GodMode9, or Citra's sdmc folder. Weapons, ammunition, items and medical supplies. -1 means you don't have it. Close the game first.
+= Der entschlüsselte Spielstand aus Checkpoint, JKSM oder GodMode9 oder der sdmc-Ordner von Citra. Waffen, Munition, Gegenstände und Sanitätsmaterial. -1 bedeutet, dass du es nicht hast. Schließe zuerst das Spiel.
+
+Game screen: weapons, ammunition, items and medical supplies
+= Spielansicht: Waffen, Munition, Gegenstände und Sanitätsmaterial
+
+Supply 1
+= Material 1
+
+Supply 2
+= Material 2
+
+Supply 3
+= Material 3
+
+Supply 4
+= Material 4
+
+Supply 5
+= Material 5
+
+Supply 6
+= Material 6
+
+Supply 7
+= Material 7
+
+Supply 8
+= Material 8
+
+Supply 9
+= Material 9
+
+Supply 10
+= Material 10
+
+%APPDATA%\\Sword of the Stars - The Pit
+= %APPDATA%\Sword of the Stars - The Pit
+
+Corvus
+= Corvus
+
+Kain
+= Kain
+
+Gauntlets of the Necromancer
+= Gauntlets of the Necromancer
+
+Ethereal Crossbow
+= Ethereal Crossbow
+
+Dragon Claw
+= Dragon Claw
+
+Phoenix Rod
+= Phoenix Rod
+
+Firemace
+= Firemace
+
+Ring of Invincibility
+= Ring of Invincibility
+
+Shadowsphere
+= Shadowsphere
+
+Quartz Flask
+= Quartz Flask
+
+Mystic Urn
+= Mystic Urn
+
+Time Bomb of the Ancients
+= Time Bomb of the Ancients
+
+Wings of Wrath
+= Wings of Wrath
+
+Chaos Device
+= Chaos Device
+
+Silver Shield
+= Silver Shield
+
+Enchanted Shield
+= Enchanted Shield
+
+Game screen: skills of every operative
+= Spielansicht: Fertigkeiten jedes Agenten
+
+Operatives
+= Agenten
+
+A .cmp file from the Campaigns folder. The skills of every operative. Close the game first.
+= Eine .cmp-Datei aus dem Ordner Campaigns. Die Fertigkeiten jedes Agenten. Schließe zuerst das Spiel.
+
+Demolitions
+= Sprengstoff
+
+Self Control
+= Selbstbeherrschung
+
+Observation
+= Beobachtung
+
+Game screen: health and weapon
+= Spielansicht: Gesundheit und Waffe
+
+game.bo2 from the folder of a save. Health and the weapon in hand. Close the game first.
+= game.bo2 aus dem Ordner eines Spielstands. Gesundheit und die Waffe in der Hand. Schließe zuerst das Spiel.
+
+Game screen: credits and upgrades of every saved game
+= Spielansicht: Credits und Upgrades jedes Spielstands
+
+The saved games file from the game folder. Credits and the upgrades of every saved game. Close the game first.
+= Die Datei mit den Spielständen aus dem Spielordner. Credits und Upgrades jedes Spielstands. Schließe zuerst das Spiel.
+
+Race group
+= Renngruppe
+
+Game completed
+= Spiel durchgespielt
+
+Game screen: colors found and chapters finished
+= Spielansicht: gefundene Farben und abgeschlossene Kapitel
+
+saveData.txt. The colors found and the chapters finished. Close the game first.
+= saveData.txt. Die gefundenen Farben und die abgeschlossenen Kapitel. Schließe zuerst das Spiel.
+
+Step
+= Schritt
+
+Colors
+= Farben
+
+Colors, The Jack Chapter
+= Farben, The Jack Chapter
+
+Game screen: points and unlocked levels
+= Spielansicht: Punkte und freigeschaltete Level
+
+The points of every level and which levels are open. Close the game first.
+= Die Punkte jedes Levels und welche Level offen sind. Schließe zuerst das Spiel.
+
+Game screen: score, cars, tracks and missions
+= Spielansicht: Punktzahl, Autos, Strecken und Missionen
+
+The career file from the game folder. Score, cars, tracks and missions. Close the game first.
+= Die Karrieredatei aus dem Spielordner. Punktzahl, Autos, Strecken und Missionen. Schließe zuerst das Spiel.
+
+Championships
+= Meisterschaften
+
+Game screen: skills of every soldier
+= Spielansicht: Fertigkeiten jedes Soldaten
+
+A campaign file from the game folder. The skills of every soldier. Close the game first.
+= Eine Kampagnendatei aus dem Spielordner. Die Fertigkeiten jedes Soldaten. Schließe zuerst das Spiel.
+
+Missions begun
+= Begonnene Missionen
+
+Combat points
+= Kampfpunkte
+
+Game screen: state of the story
+= Spielansicht: Stand der Geschichte
+
+The state of the story under the names the game itself uses. Close the game first.
+= Der Stand der Geschichte unter den Namen, die das Spiel selbst verwendet. Schließe zuerst das Spiel.
+
+Entries
+= Einträge
+
+Jep's health
+= Gesundheit von Jep
+
+Game screen: money, state of puzzles and items
+= Spielansicht: Geld, Stand von Rätseln und Gegenständen
+
+Days counted
+= Gezählte Tage
+
+Game screen: episodes finished
+= Spielansicht: abgeschlossene Episoden
+
+How many episodes you have finished, and the subtitles. Close the game first.
+= Wie viele Episoden du abgeschlossen hast, und die Untertitel. Schließe zuerst das Spiel.
+
+Episodes finished
+= Abgeschlossene Episoden
+
+Subtitles
+= Untertitel
+
+Game screen: level you play
+= Spielansicht: dein aktueller Level
+
+A game<number>.sav file from the game folder. The level you play. Close the game first.
+= Eine game<Nummer>.sav-Datei aus dem Spielordner. Dein aktueller Level. Schließe zuerst das Spiel.
+
+Wand crystals
+= Stabkristalle
+
+Ethereal arrows
+= Ätherische Pfeile
+
+Claw orbs
+= Klauenkugeln
+
+Hellstaff runes
+= Höllenstabrunen
+
+Flame orbs
+= Flammenkugeln
+
+Mace spheres
+= Streitkolbenkugeln
+
+Long sword
+= Langschwert
+
+Long sword 2
+= Langschwert 2
+
+Scepter
+= Zepter
+
+Heavy sword
+= Schweres Schwert
+
+Hand axe
+= Handaxt
+
+Heavy axe
+= Schwere Axt
+
+game.bo2 in the folder of each save
+= game.bo2 im Ordner jedes Spielstands
+
+Game screen: the levels you can play
+= Spielansicht: die spielbaren Level
+
+AVAutoSave from Steam\userdata\<account>\400360\remote. The levels you can play. Close the game first.
+= AVAutoSave aus Steam\userdata\<account>\400360\remote. Die spielbaren Level. Schließe zuerst das Spiel.
+
+Game screen: skill levels, and the stars, high score and progress of each area
+= Spielansicht: Fertigkeitsstufen sowie Sterne, Highscore und Fortschritt jedes Gebiets
+
+BBSaveData from %USERPROFILE%\AppData\LocalLow\co_jp_taito\BUBBLE_BOBBLE_4_FRIENDS\BBSave. Skill levels, and the stars, high score and progress of each area. Skills and stars go up to 3. Close the game first.
+= BBSaveData aus %USERPROFILE%\AppData\LocalLow\co_jp_taito\BUBBLE_BOBBLE_4_FRIENDS\BBSave. Fertigkeitsstufen sowie Sterne, Highscore und Fortschritt jedes Gebiets. Fertigkeiten und Sterne gehen bis 3. Schließe zuerst das Spiel.
+
+Game screen: points earned and the points of both sides in the conquest game
+= Spielansicht: verdiente Punkte und die Punkte beider Seiten im Eroberungsspiel
+
+<date and time>.sav from Documents\My Games\Avatar\Saved Games. Points earned and the points of both sides in the conquest game. Close the game first.
+= <date and time>.sav aus Documents\My Games\Avatar\Saved Games. Verdiente Punkte und die Punkte beider Seiten im Eroberungsspiel. Schließe zuerst das Spiel.
+
+Game screen: health and the ammunition of each weapon
+= Spielansicht: Gesundheit und die Munition jeder Waffe
+
+save<NN>.sav, autosave<NN>.sav, quicksave<NN>.sav from <install folder>\Saves. Health and the ammunition of each weapon. Close the game first.
+= save<NN>.sav, autosave<NN>.sav, quicksave<NN>.sav aus <install folder>\Saves. Gesundheit und die Munition jeder Waffe. Schließe zuerst das Spiel.
+
+Game screen: coins and finished challenges
+= Spielansicht: Münzen und abgeschlossene Herausforderungen
+
+save.sav from Steam\userdata\<account>\307590\remote. Coins and finished challenges. Close the game first.
+= save.sav aus Steam\userdata\<account>\307590\remote. Münzen und abgeschlossene Herausforderungen. Schließe zuerst das Spiel.
+
+Game screen: experience, and the unlocked levels and gold skulls of the campaign
+= Spielansicht: Erfahrung sowie die freigeschalteten Level und goldenen Schädel der Kampagne
+
+campaign.opt from %USERPROFILE%\Saved Games\SkullsOfTheShogun. Experience, and the unlocked levels and gold skulls of the campaign. Close the game first.
+= campaign.opt aus %USERPROFILE%\Saved Games\SkullsOfTheShogun. Erfahrung sowie die freigeschalteten Level und goldenen Schädel der Kampagne. Schließe zuerst das Spiel.
+
+Game screen: hidden characters, best scores, and the hit and cancel records
+= Spielansicht: versteckte Figuren, Bestwerte sowie die Treffer- und Cancel-Rekorde
+
+PROGRESS.BIN from Steam\userdata\<account>\222940\remote\KOFXIII. Hidden characters, best scores, and the hit and cancel records. Close the game first.
+= PROGRESS.BIN aus Steam\userdata\<account>\222940\remote\KOFXIII. Versteckte Figuren, Bestwerte sowie die Treffer- und Cancel-Rekorde. Schließe zuerst das Spiel.
+
+Game screen: the gods and trait cards you can pick for a new game
+= Spielansicht: die Götter und Merkmalskarten, die für ein neues Spiel wählbar sind
+
+PlayerProfile.ppsav from <install folder>\Thea2_Data\Profiles\<number>. The gods and trait cards you can pick for a new game. Close the game first.
+= PlayerProfile.ppsav aus <install folder>\Thea2_Data\Profiles\<number>. Die Götter und Merkmalskarten, die für ein neues Spiel wählbar sind. Schließe zuerst das Spiel.
+
+Game screen: Zorro Points
+= Spielansicht: Zorro-Punkte
+
+Slot<number>ZpSave.dat from %USERPROFILE%\AppData\LocalLow\BKOM Studios\Zorro The Chronicles. Zorro Points. Close the game first.
+= Slot<number>ZpSave.dat aus %USERPROFILE%\AppData\LocalLow\BKOM Studios\Zorro The Chronicles. Zorro-Punkte. Schließe zuerst das Spiel.
+
+Hidden characters
+= Versteckte Figuren
+
+Straight wins
+= Siege ohne Rundenverlust
+
+Special move hits
+= Treffer mit Spezialattacken
+
+Desperation move hits
+= Treffer mit Desperation-Attacken
+
+Desperation move finishes
+= Siege mit Desperation-Attacken
+
+EX special move hits
+= Treffer mit EX-Spezialattacken
+
+EX desperation move hits
+= Treffer mit EX-Desperation-Attacken
+
+NEOMAX hits
+= NEOMAX-Treffer
+
+NEOMAX finishes
+= NEOMAX-Siege
+
+Drive cancels
+= Drive Cancels
+
+Super cancels
+= Super Cancels
+
+HD cancels
+= HD Cancels
+
+MAX cancels
+= MAX Cancels
+
+Target actions done
+= Erfüllte Zielaktionen
+
+Trait cards
+= Merkmalskarten
+
+New points
+= Neue Punkte
+
+Gold skull 1
+= Goldener Schädel 1
+
+Gold skull 2
+= Goldener Schädel 2
+
+Gold skull 3
+= Goldener Schädel 3
+
+Challenge mode unlocked
+= Herausforderungsmodus freigeschaltet
+
+Zorro Points
+= Zorro-Punkte
+
+No. {0}
+= Nr. {0}
+
+Side {0}
+= Seite {0}
+
+Weapon {0}
+= Waffe {0}
+
+Challenge 1
+= Herausforderung 1
+
+Challenge 2
+= Herausforderung 2
+
+Challenge 3
+= Herausforderung 3
+
+Challenge 4
+= Herausforderung 4
+
+Challenge 5
+= Herausforderung 5
+
+Challenge 6
+= Herausforderung 6
+
+Challenge 7
+= Herausforderung 7
+
+Challenge 8
+= Herausforderung 8
+
+Challenge 9
+= Herausforderung 9
+
+Challenge 10
+= Herausforderung 10
+
+Challenge 11
+= Herausforderung 11
+
+Challenge 12
+= Herausforderung 12
+
+Challenge 13
+= Herausforderung 13
+
+Challenge 14
+= Herausforderung 14
+
+Challenge 15
+= Herausforderung 15
+
+Challenge 16
+= Herausforderung 16
+
+Challenge 17
+= Herausforderung 17
+
+Challenge 18
+= Herausforderung 18
+
+Challenge 19
+= Herausforderung 19
+
+Challenge 20
+= Herausforderung 20
+
+Challenge 21
+= Herausforderung 21
+
+Challenge 22
+= Herausforderung 22
+
+Challenge 23
+= Herausforderung 23
+
+Challenge 24
+= Herausforderung 24
+
+Challenge 25
+= Herausforderung 25
+
+Challenge 26
+= Herausforderung 26
+
+Challenge 27
+= Herausforderung 27
+
+Challenge 28
+= Herausforderung 28
+
+Challenge 29
+= Herausforderung 29
+
+Challenge 30
+= Herausforderung 30
+
+save0000.sav from the game's save folder. Halos, lollipops and what is equipped. Close the emulator first.
+= save0000.sav aus dem Speicherordner des Spiels. Heiligenscheine, Lutscher und die angelegte Ausrüstung. Schließe zuerst den Emulator.
+
+GameData.bin from the game's save folder. Lives, unlocked episodes, and the Super Gems, challenge and Pixel Toad of every course. Close the emulator first.
+= GameData.bin aus dem Speicherordner des Spiels. Leben, freigeschaltete Episoden sowie die Superjuwelen, die Herausforderung und der Pixel-Toad jedes Levels. Schließe zuerst den Emulator.
+
+ProfileData from the save folder on a PlayStation 2 card. Your cash. Close the emulator first.
+= ProfileData aus dem Speicherordner einer PlayStation-2-Karte. Dein Bargeld. Schließe zuerst den Emulator.
+
+The cartridge save of the American or European game, from an emulator or a cartridge reader. Gil, every clan member's level, stats and abilities, and every item. Close the emulator first.
+= Der Modulspielstand der amerikanischen oder europäischen Fassung, aus einem Emulator oder Modulleser. Gil, Stufe, Werte und Fähigkeiten jedes Clanmitglieds und alle Gegenstände. Schließe zuerst den Emulator.
+
+One save slot of the save folder on a PlayStation 2 card. Gold, casino chips and health. Close the emulator first.
+= Ein Speicherplatz aus dem Speicherordner einer PlayStation-2-Karte. Gold, Casinochips und Gesundheit. Schließe zuerst den Emulator.
+
+One save slot of the save folder on a PlayStation 2 card. Your money. Close the emulator first.
+= Ein Speicherplatz aus dem Speicherordner einer PlayStation-2-Karte. Dein Geld. Schließe zuerst den Emulator.
+
+The cartridge save of the DS game. The drivers, karts and cups you have unlocked, every cup's trophy and rank, and the rank of every mission. Close the emulator first.
+= Der Modulspielstand des DS-Spiels. Freigeschaltete Fahrer, Karts und Cups, Pokal und Rang jedes Cups und der Rang jeder Mission. Schließe zuerst den Emulator.
+
+A .gci file of a GameCube memory card, from an emulator or a memory card manager. Pokos, sprays, the Pikmin in the Onions and the ship, and equipment of every slot in use. Close the emulator first.
+= Eine .gci-Datei einer GameCube-Speicherkarte, aus einem Emulator oder einem Speicherkartenprogramm. Pokos, Sprays, die Pikmin in den Zwiebeln und im Schiff sowie die Ausrüstung jedes belegten Speicherplatzes. Schließe zuerst den Emulator.
+
+A day's save from the game's save folder. How much juice is left and how many Pikmin of each color are in the Onion. Close the emulator first.
+= Der Spielstand eines Tages aus dem Speicherordner des Spiels. Wie viel Saft übrig ist und wie viele Pikmin jeder Farbe in der Zwiebel sind. Schließe zuerst den Emulator.
+
+A .gci file of a GameCube memory card, from an emulator or a memory card manager. Fox's scarabs, health, magic and BafomDads, and Tricky's energy, of every slot in use. Close the emulator first.
+= Eine .gci-Datei einer GameCube-Speicherkarte, aus einem Emulator oder einem Speicherkartenprogramm. Skarabäen, Gesundheit, Magie und BafomDads von Fox sowie Trickys Energie in jedem belegten Speicherplatz. Schließe zuerst den Emulator.
+
+The cartridge save of the Super Nintendo game, from an emulator or a cartridge reader. The exits found and switch palaces of every slot in use. Close the emulator first.
+= Der Modulspielstand des Super-Nintendo-Spiels, aus einem Emulator oder Modulleser. Gefundene Ausgänge und Schalterpaläste jedes belegten Speicherplatzes. Schließe zuerst den Emulator.
+
+A .gci file of a GameCube memory card, or the save folder on a PlayStation 2 card. Viewtiful Points, life and VFX Power of every slot in use. Close the emulator first.
+= Eine .gci-Datei einer GameCube-Speicherkarte oder der Speicherordner einer PlayStation-2-Karte. Viewtiful-Punkte, Leben und VFX-Kraft jedes belegten Speicherplatzes. Schließe zuerst den Emulator.
+
+Slot00 (one file for each slot) from the game's save folder. Your coins. Close the emulator first.
+= Slot00 (eine Datei je Speicherplatz) aus dem Speicherordner des Spiels. Deine Münzen. Schließe zuerst den Emulator.
+
+Unlocked episodes
+= Freigeschaltete Episoden
+
+Episode 1
+= Episode 1
+
+Episode 2
+= Episode 2
+
+Episode 3
+= Episode 3
+
+Bonus episode
+= Bonusepisode
+
+Special episode
+= Spezialepisode
+
+Helmets
+= Helme
+
+Karts
+= Karts
+
+Grand Prix
+= Grand Prix
+
+Switch Palaces
+= Schalterpaläste
+
+savedata.dat from the game's save folder. Beads, and the stamp patches, flowers and wool of every level. Close the emulator first.
+= savedata.dat aus dem Speicherordner des Spiels. Perlen sowie die Stempelflicken, Blumen und die Wolle jedes Levels. Schließe zuerst den Emulator.
+
+A .vms or .dci file of a Dreamcast memory card. Your hero's stats, health and gold. Close the emulator first.
+= Eine .vms- oder .dci-Datei einer Dreamcast-Speicherkarte. Werte, Gesundheit und Gold deines Helden. Schließe zuerst den Emulator.
+
+A .vms or .dci file of a Dreamcast memory card. The money for the Item Shop. Close the emulator first.
+= Eine .vms- oder .dci-Datei einer Dreamcast-Speicherkarte. Das Geld für den Item Shop. Schließe zuerst den Emulator.
+
+The cartridge save of the Nintendo 64 game, from an emulator or a cartridge reader. Red Gems. Close the emulator first.
+= Der Modulspielstand des Nintendo-64-Spiels, aus einem Emulator oder Modulleser. Rote Edelsteine. Schließe zuerst den Emulator.
+
+VR
+= VR
+
+Midas's Testament
+= Midas's Testament
+
+<save>.vms or .dci
+= <Spielstand>.vms oder .dci
+
+BASLUS-21503GODHD000 and up inside the save folder
+= BASLUS-21503GODHD000 und höher im Speicherordner
+
+BISLPS-25505S00 and up inside the save folder
+= BISLPS-25505S00 und höher im Speicherordner
+
+ProfileData inside the save folder
+= ProfileData im Speicherordner
+
+save0000.sav and up
+= save0000.sav und höher
+
+single0.sav and up
+= single0.sav und höher
+
+All abilities
+= Alle Fähigkeiten
+
+All flowers and wool
+= Alle Blumen und Wolle
+
+All stamp patches
+= Alle Stempelflicken
+
+Beads
+= Perlen
+
+Bloody Rose Lollipop
+= Blutrosen-Lutscher
+
+Mega Bloody Rose Lollipop
+= Mega-Blutrosen-Lutscher
+
+Green Herb Lollipop
+= Grünkraut-Lutscher
+
+Mega Green Herb Lollipop
+= Mega-Grünkraut-Lutscher
+
+Purple Magic Lollipop
+= Purpurmagie-Lutscher
+
+Mega Purple Magic Lollipop
+= Mega-Purpurmagie-Lutscher
+
+Yellow Moon Lollipop
+= Gelbmond-Lutscher
+
+Mega Yellow Moon Lollipop
+= Mega-Gelbmond-Lutscher
+
+Red Hot Shot
+= Red Hot Shot
+
+Blue, bud
+= Blau, Knospe
+
+Blue, flower
+= Blau, Blüte
+
+Blue, leaf
+= Blau, Blatt
+
+Red, bud
+= Rot, Knospe
+
+Red, flower
+= Rot, Blüte
+
+Red, leaf
+= Rot, Blatt
+
+Rock, bud
+= Fels, Knospe
+
+Rock, flower
+= Fels, Blüte
+
+Rock, leaf
+= Fels, Blatt
+
+Winged, bud
+= Flügel, Knospe
+
+Winged, flower
+= Flügel, Blüte
+
+Winged, leaf
+= Flügel, Blatt
+
+Yellow, bud
+= Gelb, Knospe
+
+Yellow, flower
+= Gelb, Blüte
+
+Yellow, leaf
+= Gelb, Blatt
+
+Pikmin
+= Pikmin
+
+Pixel Toad
+= Pixel-Toad
+
+Super Gem 1
+= Superjuwel 1
+
+Super Gem 2
+= Superjuwel 2
+
+Super Gem 3
+= Superjuwel 3
+
+Casino chips
+= Casinochips
+
+Costume
+= Kostüm
+
+Energy Crystals
+= Energiekristalle
+
+Red Gems
+= Rote Edelsteine
+
+VFX Power
+= VFX-Kraft
+
+Viewtiful Points
+= Viewtiful-Punkte
+
+Weapon Attack
+= Waffenangriff
+
+Weapon Defense
+= Waffenverteidigung
+
+The cartridge save of the Game Boy Advance game, from an emulator or a cartridge reader. The Energy Crystals of every slot in use. Close the emulator first.
+= Der Modulspielstand des Game-Boy-Advance-Spiels, aus einem Emulator oder Modulleser. Die Energiekristalle jedes belegten Speicherplatzes. Schließe zuerst den Emulator.
+
+The emulator's memory card folder: Flycast keeps its cards in its data folder, and the cards' own managers save one file for each game
+= Der Speicherkartenordner des Emulators: Flycast legt seine Karten im Datenordner ab, Speicherkartenprogramme speichern je Spiel eine Datei
+
+Game screen: Energy Crystals of every slot
+= Spielansicht: Energiekristalle jedes Speicherplatzes
+
+Game screen: Red Gems
+= Spielansicht: rote Edelsteine
+
+Game screen: beads, stamp patches, flowers and wool
+= Spielansicht: Perlen, Stempelflicken, Blumen und Wolle
+
+Game screen: exits found and switch palaces of all three slots
+= Spielansicht: gefundene Ausgänge und Schalterpaläste aller drei Speicherplätze
+
+Game screen: for every slot in use the Pokos, sprays, how many Pikmin of each color you have, and equipment
+= Spielansicht: für jeden belegten Speicherplatz Pokos, Sprays, die Anzahl der Pikmin jeder Farbe und die Ausrüstung
+
+Game screen: for every slot in use the Viewtiful Points, life and VFX Power
+= Spielansicht: für jeden belegten Speicherplatz Viewtiful-Punkte, Leben und VFX-Kraft
+
+Game screen: for every slot in use the scarabs, heart containers, health, magic, BafomDads and Tricky's energy
+= Spielansicht: für jeden belegten Speicherplatz Skarabäen, Herzcontainer, Gesundheit, Magie, BafomDads und Trickys Energie
+
+Game screen: gil, every clan member's level, stats and abilities, and every item
+= Spielansicht: Gil, Stufe, Werte und Fähigkeiten jedes Clanmitglieds und alle Gegenstände
+
+Game screen: gold, casino chips and health
+= Spielansicht: Gold, Casinochips und Gesundheit
+
+Game screen: halos, lollipops, weapons, accessories and costume
+= Spielansicht: Heiligenscheine, Lutscher, Waffen, Accessoires und Kostüm
+
+Game screen: how many Pikmin of each color you have, and juice
+= Spielansicht: wie viele Pikmin jeder Farbe du hast, und Saft
+
+Game screen: lives, episodes, and the Super Gems and challenge of every course
+= Spielansicht: Leben, Episoden sowie Superjuwelen und Herausforderung jedes Levels
+
+Game screen: money for the Item Shop
+= Spielansicht: Geld für den Item Shop
+
+Game screen: unlocked drivers, karts and cups, trophies, ranks and missions
+= Spielansicht: freigeschaltete Fahrer, Karts und Cups, Pokale, Ränge und Missionen
+
+Game screen: your cash
+= Spielansicht: dein Bargeld
+
+Game screen: your hero's stats, health and gold
+= Spielansicht: Werte, Gesundheit und Gold deines Helden
+
+1.save (one file per slot) from Ubisoft Game Launcher\\savegames\\<account>\\4. Florins, and the smoke bombs, throwing knives, poison and bullets Ezio carries. Close the game first.
+= 1.save (eine Datei pro Speicherplatz) aus Ubisoft Game Launcher\\savegames\\<account>\\4. Florin sowie die Rauchbomben, Wurfmesser, Gifte und Kugeln, die Ezio bei sich trägt. Schließe zuerst das Spiel.
+
+<letters and numbers>.dat (one file per save) from %USERPROFILE%\\AppData\\LocalLow\\Baked Games\\Prison Simulator\\Data. Money, skill points and what you carry. Close the game first.
+= <Buchstaben und Ziffern>.dat (eine Datei pro Spielstand) aus %USERPROFILE%\\AppData\\LocalLow\\Baked Games\\Prison Simulator\\Data. Geld, Fertigkeitspunkte und was du bei dir trägst. Schließe zuerst das Spiel.
+
+<name>.lea from the League folder. The points of each driver. Close the game first.
+= <name>.lea aus dem Ordner League. Die Punkte jedes Fahrers. Schließe zuerst das Spiel.
+
+A .JSG file from the game's own folder. The energy left, up to 1,000,000. Close the game first.
+= Eine .JSG-Datei aus dem Ordner des Spiels. Die übrige Energie, bis 1.000.000. Schließe zuerst das Spiel.
+
+A .LBA file from the SAVE folder (the game is also called Relentless: Twinsen's Adventure). Kashes, health, magic points and clovers. Close the game first.
+= Eine .LBA-Datei aus dem Ordner SAVE (das Spiel heißt auch Relentless: Twinsen's Adventure). Kashes, Gesundheit, Magiepunkte und Kleeblätter. Schließe zuerst das Spiel.
+
+Game screen: Ezio's florins, smoke bombs, throwing knives, poison and bullets
+= Spielansicht: Ezios Florin, Rauchbomben, Wurfmesser, Gift und Kugeln
+
+Game screen: energy
+= Spielansicht: Energie
+
+Game screen: kashes, health, magic points and clovers
+= Spielansicht: Kashes, Gesundheit, Magiepunkte und Kleeblätter
+
+Game screen: money, the prison's funds, skill points and what you carry
+= Spielansicht: Geld, die Gefängniskasse, Fertigkeitspunkte und was du bei dir trägst
+
+Game screen: score
+= Spielansicht: Punkte
+
+Game screen: the money of each saved game
+= Spielansicht: das Geld jedes Spielstands
+
+Game screen: the points of each driver in a league
+= Spielansicht: die Punkte jedes Fahrers einer Liga
+
+Guard
+= Wärter
+
+Prison funds
+= Gefängniskasse
+
+SAVEGAME.DBS from the game folder, or a .SGM file of Wizardry Gold. Gold, experience, attributes and spell points. Close the game first.
+= SAVEGAME.DBS aus dem Spielordner oder eine .SGM-Datei von Wizardry Gold. Gold, Erfahrung, Attribute und Zauberpunkte. Schließe zuerst das Spiel.
+
+Save<number>.aww from the game's own folder. The score. Close the game first.
+= Save<number>.aww aus dem Ordner des Spiels. Die Punkte. Schließe zuerst das Spiel.
+
+SavefileSet_0.dat from the save_steam folder. The money of each saved game. Close the game first.
+= SavefileSet_0.dat aus dem Ordner save_steam. Das Geld jedes Spielstands. Schließe zuerst das Spiel.
+
+Score when the level began
+= Punkte zu Beginn des Levels
+
+Airlines
+= Fluglinien
+
+Game<number>.dat from the savegame folder. The money of all four airlines. Close the game first.
+= Game<number>.dat aus dem Ordner savegame. Das Geld aller vier Fluglinien. Schließe zuerst das Spiel.
+
+SAVEGAME from the folder of the PlayStation 3 save. The ammo of each weapon. Close the game first.
+= SAVEGAME aus dem Ordner des PlayStation-3-Spielstands. Die Munition jeder Waffe. Schließe zuerst das Spiel.
+
+Investigators
+= Ermittler
+
+lastTurn.data and levelStart.data. The health of each investigator. Close the game first.
+= lastTurn.data und levelStart.data. Die Gesundheit jedes Ermittlers. Schließe zuerst das Spiel.
+
+CWMD.sav. The ammo of the weapons carried. Close the game first.
+= CWMD.sav. Die Munition der mitgeführten Waffen. Schließe zuerst das Spiel.
+
+Profile_<name>_PlayerState.dpt and Profile_<name>_GroupState.dat. Health and the ammo of each weapon. Change both files the same way. Close the game first.
+= Profile_<name>_PlayerState.dpt und Profile_<name>_GroupState.dat. Gesundheit und die Munition jeder Waffe. Ändere beide Dateien auf die gleiche Weise. Schließe zuerst das Spiel.
+
+save.<number> from the saves folder. The day, the restarts and what has happened today. Close the game first.
+= save.<number> aus dem Ordner saves. Der Tag, die Neustarts und was heute geschehen ist. Schließe zuerst das Spiel.
+
+A .sav or .dsv file of the Nintendo DS game. Gold, the bank, and the experience, HP and MP of each character in every slot. Close the emulator first.
+= Eine .sav- oder .dsv-Datei des Nintendo-DS-Spiels. Gold, die Bank sowie Erfahrung, HP und MP jeder Figur in jedem Spielstand. Schließe zuerst den Emulator.
+
+Gold coins in the bank
+= Goldmünzen auf der Bank
+
+player_a.dat from GTADATA. The best score of each player in every chapter. A chapter with -1 is still closed. Close the game first.
+= player_a.dat aus GTADATA. Die beste Punktzahl jedes Spielers in jedem Kapitel. Ein Kapitel mit -1 ist noch gesperrt. Schließe zuerst das Spiel.
+
+HTICSAV<number>.HSG / doomsav<number>.dsg. Health, armor, ammo, weapons, keys and the artifacts carried. Close the game first.
+= HTICSAV<number>.HSG / doomsav<number>.dsg. Gesundheit, Rüstung, Munition, Waffen, Schlüssel und die mitgeführten Artefakte. Schließe zuerst das Spiel.
+
+CAM_, CAR_ and LOW_ saves from PlayersProfiles, also those of Sabre Squadron. The seven skills of each soldier, from 0 to 100, in the order the save keeps them. Close the game first.
+= CAM_-, CAR_- und LOW_-Spielstände aus PlayersProfiles, auch die von Sabre Squadron. Die sieben Fertigkeiten jedes Soldaten, von 0 bis 100, in der Reihenfolge des Spielstands. Schließe zuerst das Spiel.
+
+userState.hcsf. Arcade mode, Christina and the highest difficulty of each finished level. Close the game first.
+= userState.hcsf. Arcade-Modus, Christina und der höchste Schwierigkeitsgrad jedes abgeschlossenen Levels. Schließe zuerst das Spiel.
+
+savedata0_y0.dat holds the career: money, fans, cars and team. savedata0_ag.dat holds the wins and races. Close the game first.
+= savedata0_y0.dat enthält die Karriere: Geld, Fans, Autos und Team. savedata0_ag.dat enthält die Siege und Rennen. Schließe zuerst das Spiel.
+
+Money earned in all
+= Insgesamt verdientes Geld
+
+Built for
+= Gebaut für
+
+Aerodynamics
+= Aerodynamik
+
+OL_<date>.sav. The batteries for the camera and how full the one in it is. Close the game first.
+= OL_<date>.sav. Die Batterien für die Kamera und wie voll die eingelegte ist. Schließe zuerst das Spiel.
+
+Battery charge (%)
+= Batterieladung (%)
+
+Last checkpoint
+= Letzter Kontrollpunkt
+
+Save - <date>.bytes. The drachmas in the treasury. Close the game first.
+= Save - <date>.bytes. Die Drachmen in der Schatzkammer. Schließe zuerst das Spiel.
+
+Drachmas
+= Drachmen
+
+vip<number>.sav. The score. Close the game first.
+= vip<number>.sav. Die Punktzahl. Schließe zuerst das Spiel.
+
+Computer
+= Computer
+
+First meeting held
+= Erste Begegnung erfolgt
+
+Worked today
+= Heute gearbeitet
+
+Weapon ordered
+= Waffe bestellt
+
+Knife received
+= Messer erhalten
+
+Owl dead
+= Eule tot
+
+No armor
+= Keine Rüstung
+
+Elven Wand
+= Elfenstab
+
+Yellow key
+= Gelber Schlüssel
+
+Green key
+= Grüner Schlüssel
+
+Blue key
+= Blauer Schlüssel
+
+Arcade mode
+= Arcade-Modus
+
+Christina
+= Christina
+
+Game screen: money of all four airlines
+= Spielansicht: Geld aller vier Fluglinien
+
+Game screen: ammo of every weapon carried
+= Spielansicht: Munition jeder mitgeführten Waffe
+
+Game screen: health of each investigator
+= Spielansicht: Gesundheit jedes Ermittlers
+
+Game screen: ammo of the weapons carried
+= Spielansicht: Munition der mitgeführten Waffen
+
+Game screen: health and the ammo of each weapon
+= Spielansicht: Gesundheit und die Munition jeder Waffe
+
+Game screen: day, restarts and the events of the day
+= Spielansicht: Tag, Neustarts und die Ereignisse des Tages
+
+Game screen: gold, bank, and the experience, HP and MP of each character in every slot
+= Spielansicht: Gold, Bank sowie Erfahrung, HP und MP jeder Figur in jedem Spielstand
+
+Game screen: best score of each player in every chapter
+= Spielansicht: beste Punktzahl jedes Spielers in jedem Kapitel
+
+Game screen: health, armor, ammo, weapons, keys and artifacts
+= Spielansicht: Gesundheit, Rüstung, Munition, Waffen, Schlüssel und Artefakte
+
+Game screen: skills of each soldier, also in Sabre Squadron
+= Spielansicht: Fertigkeiten jedes Soldaten, auch in Sabre Squadron
+
+Game screen: arcade mode, Christina and the highest difficulty of each finished level
+= Spielansicht: Arcade-Modus, Christina und der höchste Schwierigkeitsgrad jedes abgeschlossenen Levels
+
+Game screen: career money, fans, cars and team, and the wins and races
+= Spielansicht: Karrieregeld, Fans, Autos und Team sowie die Siege und Rennen
+
+Game screen: camera batteries and how full the one in it is
+= Spielansicht: Kamerabatterien und wie voll die eingelegte ist
+
+Game screen: drachmas in the treasury
+= Spielansicht: Drachmen in der Schatzkammer
+
+save_<number>.sav. Money, and unlimited money on or off. Close the game first.
+= save_<number>.sav. Geld und unbegrenztes Geld ein oder aus. Schließe zuerst das Spiel.
+
+playerData.deq. Which of the eight levels are unlocked. Close the game first.
+= playerData.deq. Welche der acht Level freigeschaltet sind. Schließe zuerst das Spiel.
+
+savegame<number>.dat. Which levels are open and finished. Close the game first.
+= savegame<number>.dat. Welche Level offen und abgeschlossen sind. Schließe zuerst das Spiel.
+
+Last open level
+= Letztes offenes Level
+
+Next level open
+= Nächstes Level offen
+
+All cats found
+= Alle Katzen gefunden
+
+All collectibles found
+= Alle Sammelobjekte gefunden
+
+Game screen: which of the eight levels are unlocked
+= Spielansicht: welche der acht Level freigeschaltet sind
+
+Game screen: levels open and finished
+= Spielansicht: offene und abgeschlossene Level
+
+crocsworld (title id 010025200FC54000). How many levels are finished in each half, which opens the ones after them. Close the game first.
+= crocsworld (Title-ID 010025200FC54000). Wie viele Level in jeder Hälfte geschafft sind; das schaltet die folgenden frei. Schließe zuerst das Spiel.
+
+Levels finished, first set
+= Geschaffte Level, erster Teil
+
+Levels finished, second set
+= Geschaffte Level, zweiter Teil
+
+savedata.sav (title id 0100161011458000). Dragon coins, keys, ropes and potions. Close the game first.
+= savedata.sav (Title-ID 0100161011458000). Drachenmünzen, Schlüssel, Seile und Tränke. Schließe zuerst das Spiel.
+
+Dragon coins
+= Drachenmünzen
+
+Silver keys
+= Silberschlüssel
+
+Master keys
+= Generalschlüssel
+
+Rare keys
+= Seltene Schlüssel
+
+Magic ropes
+= Zauberseile
+
+GNFSaveData (title id 010098000D646000). Online ratings and each adventure world’s cleared stages. Close the game first.
+= GNFSaveData (Title-ID 010098000D646000). Online-Wertungen und die geschafften Stufen jeder Abenteuerwelt. Schließe zuerst das Spiel.
+
+Solo rating
+= Solo-Wertung
+
+Pair rating
+= Paar-Wertung
+
+Adventure worlds
+= Abenteuerwelten
+
+Stages cleared
+= Geschaffte Stufen
+
+stats.dat (title id 010010200D09A000). Lifetime totals, which count toward the unlocks. Close the game first.
+= stats.dat (Title-ID 010010200D09A000). Gesamtwerte über alle Partien, die für Freischaltungen zählen. Schließe zuerst das Spiel.
+
+Heads knocked off
+= Abgeschlagene Köpfe
+
+Projectiles deflected
+= Abgelenkte Geschosse
+
+Projectiles dodged
+= Ausgewichene Geschosse
+
+save<N>.ini (title id 010068700C70A000). Health and spirit. Close the game first.
+= save<N>.ini (Title-ID 010068700C70A000). Gesundheit und Geist. Schließe zuerst das Spiel.
+
+SAVEDATA_CLIMAX_FIGHTERS (title id 0100BDC00A664000). Each rider’s growth points and levels. Close the game first.
+= SAVEDATA_CLIMAX_FIGHTERS (Title-ID 0100BDC00A664000). Wachstumspunkte und Stufen jedes Riders. Schließe zuerst das Spiel.
+
+Defence level
+= Verteidigungsstufe
+
+Rider {0}
+= Rider {0}
+
+__PlayerPrefsPayload.json from the Save folder (title id 01003B4014204000). The matter you have to spend. Close the game first.
+= __PlayerPrefsPayload.json aus dem Ordner Save (Title-ID 01003B4014204000). Die Materie, die du ausgeben kannst. Schließe zuerst das Spiel.
+
+Matter
+= Materie
+
+global.save (title id 0100ED100BA3A000). Coins collected and the race totals that unlock parts. Close the game first.
+= global.save (Title-ID 0100ED100BA3A000). Gesammelte Münzen und die Rennwerte, die Teile freischalten. Schließe zuerst das Spiel.
+
+Courses built
+= Gebaute Strecken
+
+Boost mushrooms used
+= Benutzte Turbo-Pilze
+
+Red shell hits
+= Treffer mit roten Panzern
+
+PlayerSettingsSave (title id 0100EBE00D5B0000). Score and the stars of every championship race. Close the game first.
+= PlayerSettingsSave (Title-ID 0100EBE00D5B0000). Punktestand und die Sterne jedes Meisterschaftsrennens. Schließe zuerst das Spiel.
+
+Race 1 stars
+= Sterne Rennen 1
+
+Race 2 stars
+= Sterne Rennen 2
+
+Race 3 stars
+= Sterne Rennen 3
+
+MorphiesLaw (title id 01005DA003E6E000). Coins, experience and player level. Close the game first.
+= MorphiesLaw (Title-ID 01005DA003E6E000). Münzen, Erfahrung und Spielerstufe. Schließe zuerst das Spiel.
+
+lockdown.pro from the game's data\save folder. The missions you have finished, on normal and challenge. Close the game first.
+= lockdown.pro aus dem Ordner data\save des Spiels. Die geschafften Missionen, normal und als Herausforderung. Schließe zuerst das Spiel.
+
+Normal finished
+= Normal geschafft
+
+Challenge finished
+= Herausforderung geschafft
+
+profile.db from the game folder. Lives, score and progress of each player. Close the game first.
+= profile.db aus dem Spielordner. Leben, Punktestand und Fortschritt jedes Spielers. Schließe zuerst das Spiel.
+
+slot_<N>.sunblaze from %USERPROFILE%\AppData\LocalLow\Games From Earth\Sunblaze. Which chapters are open, deaths and finishes. Close the game first.
+= slot_<N>.sunblaze aus %USERPROFILE%\AppData\LocalLow\Games From Earth\Sunblaze. Offene Kapitel, Tode und Abschlüsse. Schließe zuerst das Spiel.
+
+Cats petted
+= Gestreichelte Katzen
+
+<Steam id>.sav from %LOCALAPPDATA%\SuperMagbot\Saved\SaveGames. Finished levels, bonus collectibles, best times and which worlds are open. Close the game first.
+= <Steam id>.sav aus %LOCALAPPDATA%\SuperMagbot\Saved\SaveGames. Geschaffte Level, Bonus-Sammelobjekte, Bestzeiten und offene Welten. Schließe zuerst das Spiel.
+
+B-side open
+= B-Seite offen
+
+Bonus found
+= Bonus gefunden
+
+Best time (1/100 s)
+= Bestzeit (1/100 s)
+
+TPIRSave.xml from %APPDATA%\LUDIA\TPIR. The first contestant's winnings and records. Close the game first.
+= TPIRSave.xml aus %APPDATA%\LUDIA\TPIR. Gewinne und Rekorde des ersten Kandidaten. Schließe zuerst das Spiel.
+
+Lifetime winnings
+= Gewinne insgesamt
+
+Best show
+= Beste Show
+
+Best season
+= Beste Staffel
+
+Shows played
+= Gespielte Shows
+
+Seasons played
+= Gespielte Staffeln
+
+SaveSlot<N>.savegame from %USERPROFILE%\AppData\LocalLow\Tiny Roar\XEL. Circuit boards, ammo and crafting materials you already carry. Close the game first.
+= SaveSlot<N>.savegame aus %USERPROFILE%\AppData\LocalLow\Tiny Roar\XEL. Platinen, Munition und Handwerksmaterial, das du schon trägst. Schließe zuerst das Spiel.
+
+Circuit boards
+= Platinen
+
+Money and ammo
+= Geld und Munition
+
+Flamethrower ammo
+= Flammenwerfer-Munition
+
+Snare ammo
+= Fallenmunition
+
+Rare herbs
+= Seltene Kräuter
+
+Mushrooms
+= Pilze
+
+Fine meat
+= Feines Fleisch
+
+Cables
+= Kabel
+
+Golden cables
+= Goldene Kabel
+
+Clutter
+= Krempel
+
+Broken cores
+= Defekte Kerne
+
+Claws
+= Klauen
+
+Black powder
+= Schwarzpulver
+
+Microchips
+= Mikrochips
+
+Game screen: circuit boards, ammo and crafting materials
+= Spielansicht: Platinen, Munition und Handwerksmaterial
+
+Game screen: open chapters, deaths and finishes
+= Spielansicht: offene Kapitel, Tode und Abschlüsse
+
+Game screen: finished levels, bonus collectibles, best times and open worlds
+= Spielansicht: geschaffte Level, Bonus-Sammelobjekte, Bestzeiten und offene Welten
+
+Game screen: finished missions and completion
+= Spielansicht: geschaffte Missionen und Fortschritt
+
+Game screen: the first contestant's winnings and records
+= Spielansicht: Gewinne und Rekorde des ersten Kandidaten
+
+Game screen: lives, score and progress of each player
+= Spielansicht: Leben, Punktestand und Fortschritt jedes Spielers
+
+Game screen: coins, experience and player level
+= Spielansicht: Münzen, Erfahrung und Spielerstufe
+
+MorphiesLaw (title id 01005DA003E6E000)
+= MorphiesLaw (title id 01005DA003E6E000)
+
+global.save (title id 0100ED100BA3A000)
+= global.save (title id 0100ED100BA3A000)
+
+Game screen: matter
+= Spielansicht: Materie
+
+Save\__PlayerPrefsPayload.json (title id 01003B4014204000)
+= Save\__PlayerPrefsPayload.json (title id 01003B4014204000)
+
+Game screen: score and championship stars
+= Spielansicht: Punktestand und Meisterschaftssterne
+
+PlayerSettingsSave (title id 0100EBE00D5B0000)
+= PlayerSettingsSave (title id 0100EBE00D5B0000)
+
+Game screen: finished levels
+= Spielansicht: geschaffte Level
+
+crocsworld (title id 010025200FC54000)
+= crocsworld (title id 010025200FC54000)
+
+Game screen: experience, rank and each rider's growth
+= Spielansicht: Erfahrung, Rang und Entwicklung jedes Riders
+
+SAVEDATA_CLIMAX_FIGHTERS (title id 0100BDC00A664000)
+= SAVEDATA_CLIMAX_FIGHTERS (title id 0100BDC00A664000)
+
+Game screen: online ratings and adventure progress
+= Spielansicht: Online-Wertungen und Abenteuerfortschritt
+
+GNFSaveData (title id 010098000D646000)
+= GNFSaveData (title id 010098000D646000)
+
+Game screen: dragon coins, keys, ropes and potions
+= Spielansicht: Drachenmünzen, Schlüssel, Seile und Tränke
+
+savedata.sav (title id 0100161011458000)
+= savedata.sav (title id 0100161011458000)
+
+Game screen: health and spirit
+= Spielansicht: Gesundheit und Geist
+
+save<N>.ini (title id 010068700C70A000)
+= save<N>.ini (title id 010068700C70A000)
+
+Game screen: lifetime totals
+= Spielansicht: Gesamtwerte
+
+stats.dat (title id 010010200D09A000)
+= stats.dat (title id 010010200D09A000)
+
+ach.sav in the game's Local Store folder. The achievements you have, as ticks. Close the game first.
+= ach.sav im Ordner Local Store des Spiels. Deine Erfolge als Häkchen. Schließe zuerst das Spiel.
+
+Bios
+= Biografien
+
+bios.sav in the game's Local Store folder. The bios you have, as ticks. Close the game first.
+= bios.sav im Ordner Local Store des Spiels. Deine Biografien als Häkchen. Schließe zuerst das Spiel.
+
+save<number>.pak.gz of the 2023 release. Health, ammo and everything carried. Close the game first.
+= save<number>.pak.gz der Ausgabe von 2023. Gesundheit, Munition und alles, was du trägst. Schließe zuerst das Spiel.
+
+Save.ini of the first Risk of Rain. The records kept across runs. Close the game first.
+= Save.ini des ersten Risk of Rain. Die Rekorde über alle Durchläufe. Schließe zuerst das Spiel.
+
+Longest run
+= Längster Durchlauf
+
+slot<n>.data of the older Steam version. Stars, upgrades and the stars on each level. Close the game first.
+= slot<n>.data der älteren Steam-Version. Sterne, Verbesserungen und die Sterne jedes Levels. Schließe zuerst das Spiel.
+
+Stars spent
+= Ausgegebene Sterne
+
+Rain of fire
+= Feuerregen
+
+Game screen: the party's levels and stats, items and equipment, and the game's variables and switches
+= Spielansicht: Stufen und Werte der Gruppe, Gegenstände und Ausrüstung sowie die Variablen und Schalter des Spiels
+
+Game screen: health, ammo, weapons and everything carried
+= Spielansicht: Gesundheit, Munition, Waffen und alles, was du trägst
+
+Game screen: the records kept across runs
+= Spielansicht: die Rekorde über alle Durchläufe
+
+Game screen: the achievements and bios you have, as ticks
+= Spielansicht: deine Erfolge und Biografien als Häkchen
+
+Gilded falcons
+= Vergoldete Falken
+
+Max magic
+= Max. Magie
+
+Lens
+= Linsen
+
+Bullets fired
+= Abgefeuerte Kugeln
+
+Black Ops
+= Black Ops
+
+Burnout points
+= Burnout-Punkte
+
+Crash damage
+= Crash-Schaden
+
+Race events
+= Rennevents
+
+Crash events
+= Crash-Events
+
+Playing time (seconds)
+= Spielzeit (Sekunden)
+
+World Tour
+= World Tour
+
+Dominator points
+= Dominator-Punkte
+
+Highest combo
+= Höchste Kombo
+
+Intelligence bonus
+= Intelligenzbonus
+
+Accuracy bonus
+= Genauigkeitsbonus
+
+Evasion bonus
+= Ausweichbonus
+
+GC points
+= GC-Punkte
+
+Ether attack
+= Ätherangriff
+
+Ether points
+= Ätherpunkte
+
+A.G.W.S. weapons
+= A.G.W.S.-Waffen
+
+A.G.W.S. ammo
+= A.G.W.S.-Munition
+
+A.G.W.S. accessories
+= A.G.W.S.-Zubehör
+
+E.S. accessories
+= E.S.-Zubehör
+
+Class points
+= Klassenpunkte
+
+Ethers
+= Äther
+
+chaos
+= chaos
+
+KOS-MOS
+= KOS-MOS
+
+Shion
+= Shion
+
+Ziggy
+= Ziggy
+
+MOMO
+= MOMO
+
+Jr.
+= Jr.
+
+Break limit
+= Break-Limit
+
+Max ink
+= Max. Tinte
+
+In the shop
+= Im Laden
+
+Level 1 max
+= Level 1 max.
+
+Level 2 max
+= Level 2 max.
+
+Level 3 max
+= Level 3 max.
+
+Level 4 max
+= Level 4 max.
+
+Fol
+= Fol
+
+I-B
+= I-B
+
+I-A
+= I-A
+
+R
+= R
+
+Mixes
+= Mischungen
+
+Two-player games
+= Spiele für zwei
+
+Minigames
+= Minispiele
+
+Microgames
+= Mikrospiele
+
+Prize money won
+= Gewonnenes Preisgeld
+
+Bonus cars
+= Bonusautos
+
+Score 1
+= Punktzahl 1
+
+Score 2
+= Punktzahl 2
+
+Score 3
+= Punktzahl 3
+
+Game screen: money, every character's level and stats, spells, weapon levels
+= Spielansicht: Geld, Level und Werte aller Figuren, Zauber, Waffenlevel
+
+Game screen: money, life and magic, gear
+= Spielansicht: Geld, Leben und Magie, Ausrüstung
+
+Game screen: money, every character's level and stats
+= Spielansicht: Geld, Level und Werte aller Figuren
+
+Game screen: unlocked missions, kills and headshots
+= Spielansicht: freigeschaltete Missionen, Kills und Kopfschüsse
+
+Game screen: points, medals and races with each car
+= Spielansicht: Punkte, Medaillen und Rennen mit jedem Auto
+
+Game screen: points and medals
+= Spielansicht: Punkte und Medaillen
+
+Game screen: money, every character's level and stats, gear, items
+= Spielansicht: Geld, Level und Werte aller Figuren, Ausrüstung, Gegenstände
+
+Game screen: money, every character's level and stats, skills, items
+= Spielansicht: Geld, Level und Werte aller Figuren, Fertigkeiten, Gegenstände
+
+Game screen: money, health and items
+= Spielansicht: Geld, Gesundheit und Gegenstände
+
+Game screen: every officer's stats and weapon experience
+= Spielansicht: Werte aller Offiziere und Waffenerfahrung
+
+Game screen: money, aircraft and special weapons
+= Spielansicht: Geld, Flugzeuge und Spezialwaffen
+
+Game screen: money, weapons and items
+= Spielansicht: Geld, Waffen und Gegenstände
+
+Game screen: characters and arenas
+= Spielansicht: Figuren und Arenen
+
+Game screen: money, every character's level and stats, skills
+= Spielansicht: Geld, Level und Werte aller Figuren, Fertigkeiten
+
+Game screen: unlocked stages, microgames and minigames, high scores
+= Spielansicht: freigeschaltete Level, Mikrospiele und Minispiele, Highscores
+
+Game screen: credits, the medal of every license test and the cars in the garage
+= Spielansicht: Credits, die Medaille jeder Lizenzprüfung und die Autos in der Garage
+
+Game screen: money, every unit's level and stats, weapon ranks, equipment, the convoy
+= Spielansicht: Geld, Level und Werte aller Einheiten, Waffenränge, Ausrüstung, der Konvoi
+
+Game screen: HP, Zenny, subchips and how many of each Battle Chip you have
+= Spielansicht: HP, Zenny, Subchips und die Anzahl jedes Battle Chips
+
+Game screen: HP, Zenny, Bug Frags, subchips and how many of each Battle Chip you have
+= Spielansicht: HP, Zenny, Bug-Fragmente, Subchips und die Anzahl jedes Battle Chips
+
+Subchips
+= Subchips
+
+Battle Chips
+= Battle Chips
+
+Regular Memory
+= Reguläre Kapazität
+
+Fight money
+= Preisgeld
+
+Master Mode
+= Meistermodus
+
+Playing time: hours
+= Spielzeit: Stunden
+
+Playing time: minutes
+= Spielzeit: Minuten
+
+Playing time: seconds
+= Spielzeit: Sekunden
+
+Game screen: money, the level, HP and chakra of the Master Mode team
+= Spielansicht: Geld, Level, HP und Chakra des Teams im Meistermodus
+
+Game screen: points, films, healing items and which files you have found
+= Spielansicht: Punkte, Filme, Heilgegenstände und welche Akten du gefunden hast
+
+Game screen: fight money
+= Spielansicht: Preisgeld
+
+Game screen: healing items and ammo
+= Spielansicht: Heilgegenstände und Munition
+
+Socks to trade in
+= Socken zum Eintauschen
+
+Socks found
+= Gefundene Socken
+
+Game screen: shiny objects, golden spatulas, socks and maximum health
+= Spielansicht: glänzende Objekte, goldene Pfannenwender, Socken und maximale Gesundheit
+
+Game screen: lives, coins and items
+= Spielansicht: Leben, Münzen und Gegenstände
+
+Game screen: money, every unit's level and stats
+= Spielansicht: Geld, Level und Werte aller Einheiten
+
+Koins
+= Koins
+
+Konquest
+= Konquest
+
+Game screen: koins, Konquest missions done, wins and losses
+= Spielansicht: Koins, abgeschlossene Konquest-Missionen, Siege und Niederlagen
+
+Chakra
+= Chakra
+
+Max chakra
+= Max. Chakra
+
+Keen
+= Keen
+
+Wet suit
+= Taucheranzug
+
+Ship parts
+= Schiffsteile
+
+Vacuum cleaner
+= Staubsauger
+
+Joystick
+= Joystick
+
+Pogo stick
+= Springstock
+
+Vulcan rounds
+= Vulcan-Munition
+
+Missiles and bombs
+= Raketen und Bomben
+
+Robot hand
+= Roboterhand
+
+Axis units
+= Einheiten der Achsenmächte
+
+Allied units
+= Einheiten der Alliierten
+
+Skipper
+= Kommandant
+
+Torpedoes
+= Torpedos
+
+Forward torpedoes
+= Torpedos vorn
+
+Aft torpedoes
+= Torpedos achtern
+
+Loaded forward tubes
+= Geladene Bugrohre
+
+Loaded aft tubes
+= Geladene Heckrohre
+
+Mystic
+= Mystik
+
+Max vitality
+= Max. Vitalität
+
+Game screen: lives, ammo, score, ship parts and finished levels
+= Spielansicht: Leben, Munition, Punkte, Schiffsteile und geschaffte Level
+
+Game screen: lives, ammo, score, wet suit and finished levels
+= Spielansicht: Leben, Munition, Punkte, Taucheranzug und geschaffte Level
+
+Game screen: attributes, skills, vitality, mana and skill points
+= Spielansicht: Attribute, Fertigkeiten, Vitalität, Mana und Fertigkeitspunkte
+
+Game screen: health, firepower and items
+= Spielansicht: Gesundheit, Feuerkraft und Gegenstände
+
+Game screen: a pilot's money
+= Spielansicht: das Geld eines Piloten
+
+Game screen: rank and medals
+= Spielansicht: Rang und Medaillen
+
+Game screen: attributes, gold, potions, arrows and magic cubes
+= Spielansicht: Attribute, Gold, Tränke, Pfeile und Zauberwürfel
+
+Game screen: torpedoes and loaded tubes
+= Spielansicht: Torpedos und geladene Rohre
+
+Game screen: attributes, health and magic
+= Spielansicht: Attribute, Gesundheit und Magie
+
+Game screen: health, armor, weapons, ammunition, scrolls and potions
+= Spielansicht: Gesundheit, Rüstung, Waffen, Munition, Schriftrollen und Tränke
+
+Game screen: energy, shields, lives, weapons and missiles
+= Spielansicht: Energie, Schilde, Leben, Waffen und Raketen
+
+Game screen: credits and reputation
+= Spielansicht: Credits und Ruf
+
+Game screen: the attributes of the Avatar and companions
+= Spielansicht: die Attribute des Avatars und der Gefährten
+
+Game screen: ammunition, medicine and armor plates
+= Spielansicht: Munition, Medizin und Panzerplatten
+
+Game screen: the strength of every unit
+= Spielansicht: die Stärke jeder Einheit
+
+Game screen: the energy of the vial
+= Spielansicht: die Energie der Phiole
+
+Green loot
+= Grüne Beute
+
+Purple loot
+= Violette Beute
+
+Mana upgrades
+= Mana-Verbesserungen
+
+Drinks
+= Getränke
+
+Toilet paper
+= Toilettenpapier
+
+Premium coins
+= Premiummünzen
+
+Game screen: coins, health and drinks
+= Spielansicht: Münzen, Gesundheit und Getränke
+
+Game screen: renown and the admiral's level
+= Spielansicht: Ansehen und die Stufe des Admirals
+
+Game screen: money and upgrade points
+= Spielansicht: Geld und Verbesserungspunkte
+
+Game screen: yarn
+= Spielansicht: Wolle
+
+Game screen: how many of each item you carry
+= Spielansicht: die Anzahl jedes getragenen Gegenstands
+
+Game screen: coins and keys
+= Spielansicht: Münzen und Schlüssel
+
+Game screen: health and loot
+= Spielansicht: Gesundheit und Beute
+
+Game screen: money, bait and items
+= Spielansicht: Geld, Köder und Gegenstände
+
+Game screen: money and favor
+= Spielansicht: Geld und Gunst
+
+Game screen: resources and the crew's experience
+= Spielansicht: Rohstoffe und die Erfahrung der Crew
+
+Game screen: money and staff stats
+= Spielansicht: Geld und Werte der Angestellten
+
+Game screen: money and items
+= Spielansicht: Geld und Gegenstände
+
+Game screen: toilet paper and premium coins
+= Spielansicht: Toilettenpapier und Premiummünzen
 
 Roster
 = Kader

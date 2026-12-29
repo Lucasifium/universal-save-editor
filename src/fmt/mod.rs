@@ -23,6 +23,7 @@ pub mod carnivores2;
 pub mod command_conquer;
 pub mod crash_nsane;
 pub mod deadpool;
+pub mod dos_games;
 pub mod ducktales;
 pub mod duke_forever;
 pub mod dune2;
@@ -34,6 +35,7 @@ pub mod ghost_master;
 pub mod gta2;
 pub mod call_of_duty;
 pub mod halo1;
+pub mod iceman;
 pub mod lost_crown;
 pub mod kaze;
 pub mod lost_planet3;
@@ -82,6 +84,7 @@ pub mod ultima123;
 pub mod ultima4;
 pub mod ultima8;
 pub mod starcraft;
+pub mod armored_core6;
 pub mod arrowhead;
 pub mod disney_infinity;
 pub mod hard_reset;
@@ -252,6 +255,7 @@ pub mod genzero_names;
 pub mod nier_replicant;
 pub mod potion;
 pub mod wolf;
+pub mod tale_of_immortal;
 pub mod wreckfest;
 pub mod deadisland;
 pub mod dontstarve;
@@ -307,6 +311,8 @@ pub mod trials_of_mana;
 pub mod triangle;
 pub mod triangle_items;
 pub mod dragonage;
+pub mod dragonwilds;
+pub mod mordor;
 pub mod gff4;
 pub mod greedfall;
 pub mod in_sound_mind;
@@ -452,14 +458,23 @@ pub mod tunic_names;
 pub mod outer_wilds_names;
 pub mod kingdom_rush_names;
 pub mod xenonauts;
+pub mod xenonauts2;
+pub mod fast_racing_neo;
+pub mod bloodwest;
+pub mod endling;
+pub mod prodeus;
 pub mod khcom;
 pub mod fe7;
+pub mod mmbn;
+pub mod tactics_ogre_ps1;
+pub mod gt3;
 pub mod fe9;
 pub mod advancewars;
 pub mod cartsave;
 pub mod castlevania;
 pub mod charlie_murder;
 pub mod classic_pc;
+pub mod disc_games;
 pub mod dune1;
 pub mod fate;
 pub mod iwd2;
@@ -475,6 +490,8 @@ pub mod ue3_json;
 pub mod classics;
 pub mod consoles;
 mod consoles_b;
+mod consoles_c;
+mod consoles_d;
 pub mod overcooked2;
 pub mod dot_heroes;
 pub mod mystery_dungeon;
@@ -628,6 +645,9 @@ pub mod wild_arms;
 pub mod vagrant_story;
 pub mod lunar_sss;
 pub mod bof3;
+pub mod okami;
+pub mod brc;
+pub mod grindea;
 pub mod legend_of_legaia;
 pub mod legend_of_dragoon;
 pub mod gow_ps2;
@@ -638,6 +658,9 @@ pub mod mgs1;
 pub mod re4;
 pub mod thps;
 pub mod silent_hill_f;
+pub mod signalis;
+pub mod tabs;
+pub mod silent_hill2;
 pub mod silenthill;
 pub mod tekken;
 pub mod dmcps2;
@@ -730,6 +753,8 @@ pub mod zero_company;
 pub mod uprops;
 pub mod samson;
 pub mod samus_returns;
+pub mod ffta;
+pub mod mkds;
 pub mod rama;
 pub mod the_ascent;
 pub mod mafia_toc;
@@ -814,6 +839,8 @@ pub mod world_in_conflict;
 pub mod red_faction;
 pub mod mdk;
 pub mod pariah;
+mod army_of_two;
+mod dragon_quest6;
 mod pc;
 pub mod moh_airborne;
 pub mod sof;
@@ -853,7 +880,17 @@ pub mod republique;
 pub mod dragon_commander;
 pub mod locomotion;
 pub mod lords_of_shadow2;
+pub mod ballance;
+pub mod bookworm;
+pub mod empire_at_war;
+pub mod marathon;
+pub mod neighbours;
 pub mod podracer;
+pub mod sacred1;
+pub mod shadows_damned;
+pub mod small_pc;
+pub mod sonic_fan;
+pub mod sots_pit;
 pub mod grimrock2;
 pub mod bloons;
 pub mod wo4;
@@ -990,6 +1027,8 @@ pub mod true_crime;
 pub mod qfg1;
 pub mod quake;
 pub mod quake2;
+pub mod quake_pak;
+pub mod stickmin;
 pub mod raven;
 pub mod rtcw;
 pub mod sof2;
@@ -1006,6 +1045,8 @@ pub mod inherit_earth;
 pub mod scummvm_adventures;
 pub mod dracula_origin;
 pub mod scrapland;
+#[cfg(not(target_arch = "wasm32"))]
+pub mod scrap_mechanic;
 pub mod shadowgrounds;
 pub mod spaceforce;
 mod sums;
@@ -1067,6 +1108,9 @@ pub mod gtade;
 pub mod gtasa;
 pub mod gta4;
 pub mod arkhamcity;
+pub mod arkham_origins;
+pub mod detroit;
+pub mod melvor2;
 pub mod deadspace2;
 pub mod bloodlines;
 pub mod witcher2;
@@ -1116,6 +1160,12 @@ pub mod terraria_world;
 pub mod tomlf;
 pub mod undertale;
 pub mod vampire;
+pub mod vampire_crawlers;
+pub mod rogue_prince;
+pub mod infraspace;
+pub mod penguin_heist;
+pub mod supertux;
+pub mod dungeons2;
 pub mod valheim;
 pub mod wasteland3;
 pub mod wasteland3_add;
@@ -1204,11 +1254,14 @@ const ADVENTURES: &[Format] = &[
     (phantasmagoria2::looks, phantasmagoria2::parse),
     (sierra_agi::looks, sierra_agi::parse),
     (sierra_sci0::looks, sierra_sci0::parse),
+    (iceman::looks, iceman::parse),
     (qfg1::looks, qfg1::parse),
 ];
 
 /// PC games whose saves are plain numbers at places of their own.
 const PLAIN_PC: &[Format] = &[
+    (army_of_two::looks, army_of_two::parse),
+    (dragon_quest6::looks, dragon_quest6::parse),
     (ys_celceta::looks, ys_celceta::parse),
     (dw6::looks, dw6::parse),
     (orochiz::looks, orochiz::parse),
@@ -1318,6 +1371,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if xenonauts2::looks(d) {
+        if let Ok(t) = xenonauts2::parse(d) {
+            return Some(t);
+        }
+    }
     if odin::looks(d) {
         if let Ok(t) = odin::parse(d) {
             return Some(t);
@@ -1332,6 +1390,9 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
         if let Ok(t) = veilguard::parse(d) {
             return Some(t);
         }
+    }
+    if let Some(t) = armored_core6::parse(d).or_else(|| mordor::parse(d)).or_else(|| silent_hill2::parse(d)) {
+        return Some(t);
     }
     if nightreign::looks(d) {
         if let Ok(t) = nightreign::parse(d) {
@@ -1443,8 +1504,23 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
-    if let Some(l) = layouts::LAYOUTS.iter().chain(classic_pc::LAYOUTS).find(|l| l.looks(d)) {
+    if let Some(l) = layouts::LAYOUTS.iter().chain(classic_pc::LAYOUTS).chain(dos_games::LAYOUTS).chain(disc_games::LAYOUTS).find(|l| l.looks(d)) {
         if let Ok(t) = l.parse(d) {
+            return Some(t);
+        }
+    }
+    if mmbn::looks(d) {
+        if let Ok(t) = mmbn::parse(d) {
+            return Some(t);
+        }
+    }
+    if tactics_ogre_ps1::looks(d) {
+        if let Ok(t) = tactics_ogre_ps1::parse(d) {
+            return Some(t);
+        }
+    }
+    if gt3::looks(d) {
+        if let Ok(t) = gt3::parse(d) {
             return Some(t);
         }
     }
@@ -1530,6 +1606,21 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if legend_of_legaia::looks_like(d) {
         if let Ok(t) = legend_of_legaia::parse(d) {
+            return Some(t);
+        }
+    }
+    if okami::looks_like(d) {
+        if let Ok(t) = okami::parse(d) {
+            return Some(t);
+        }
+    }
+    if brc::looks_like(d) {
+        if let Ok(t) = brc::parse(d) {
+            return Some(t);
+        }
+    }
+    if grindea::looks_like(d) {
+        if let Ok(t) = grindea::parse(d) {
             return Some(t);
         }
     }
@@ -1838,6 +1929,9 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
                     return Some(t);
                 }
             }
+            if let Some(t) = scrap_mechanic::parse(d) {
+                return Some(t);
+            }
             if gdt::looks(d) {
                 if let Ok(t) = gdt::parse(d) {
                     return Some(t);
@@ -1924,6 +2018,9 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
         if let Ok(t) = mdread::parse(d) {
             return Some(t);
         }
+    }
+    if let Some(t) = ffta::parse(d).or_else(|| mkds::parse(d)) {
+        return Some(t);
     }
     if let Some(t) = samus_returns::parse(d) {
         return Some(t);
@@ -2367,7 +2464,7 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
-    for (looks, parse) in [(arx::looks as fn(&[u8]) -> bool, arx::parse as fn(&[u8]) -> Result<TreeDoc, String>), (ue3_json::looks, ue3_json::parse), (iwd2::looks, iwd2::parse), (roa::looks, roa::parse), (fate::looks, fate::parse), (sword_fairy::looks, sword_fairy::parse), (serpents_gaze::looks, serpents_gaze::parse), (dune1::looks, dune1::parse), (shenmue::looks, shenmue::parse), (charlie_murder::looks, charlie_murder::parse), (turok::looks, turok::parse), (strider::looks, strider::parse), (journey::looks, journey::parse), (wonderland::looks, wonderland::parse), (dungeon_siege::looks, dungeon_siege::parse), (dungeon_siege2::looks, dungeon_siege2::parse), (divinity2::looks, divinity2::parse), (divine_divinity::looks, divine_divinity::parse), (divine_divinity::looks_inventory, divine_divinity::parse_inventory), (tomb_raider_reboot::looks, tomb_raider_reboot::parse), (darksiders2::looks, darksiders2::parse), (darksiders::looks, darksiders::parse), (bastion::looks, bastion::parse), (simpsons::looks, simpsons::parse), (wizardry8::looks, wizardry8::parse), (pirates::looks, pirates::parse), (hat_in_time::looks, hat_in_time::parse), (risen::looks, risen::parse), (risen2::looks, risen2::parse), (outer_worlds::looks, outer_worlds::parse), (fable3::looks, fable3::parse), (ruined_king::looks, ruined_king::parse), (sandrock::looks, sandrock::parse), (sudeki::looks, sudeki::parse), (arkham_asylum::looks, arkham_asylum::parse), (psychonauts::looks, psychonauts::parse), (silverfall::looks, silverfall::parse), (anachronox::looks, anachronox::parse), (far_cry2::looks, far_cry2::parse), (aquaria::looks, aquaria::parse), (galaxy_on_fire2::looks, galaxy_on_fire2::parse), (doom::looks, doom::parse), (hexen::looks, hexen::parse), (idtech4::looks, idtech4::parse), (quake::looks, quake::parse), (ittle_dew2::looks, ittle_dew2::parse), (friendly_neighborhood::looks, friendly_neighborhood::parse), (frostpunk2::looks, frostpunk2::parse), (jagged_alliance2::looks, jagged_alliance2::parse), (amid_evil::looks, amid_evil::parse), (sacred2::looks, sacred2::parse), (space_siege::looks, space_siege::parse), (lba2::looks, lba2::parse), (sinking_city::looks, sinking_city::parse), (painkiller::looks, painkiller::parse), (weird_west::looks, weird_west::parse), (lionheart::looks, lionheart::parse), (dark_sector::looks, dark_sector::parse), (forgive_me_father::looks, forgive_me_father::parse), (terminator_resistance::looks, terminator_resistance::parse), (robocop::looks, robocop::parse), (wartales::looks, wartales::parse), (cash_cleaner::looks, cash_cleaner::parse), (chasm::looks, chasm::parse), (you_are_empty::looks, you_are_empty::parse), (contractville::looks, contractville::parse), (elex::looks, elex::parse), (mindustry::looks, mindustry::parse), (remember_me::looks, remember_me::parse), (neversoft::looks, neversoft::parse), (gunslinger::looks, gunslinger::parse), (classic_unreal::looks, classic_unreal::parse), (crysis::looks, crysis::parse), (serious_sam::looks, serious_sam::parse), (theme_hospital::looks, theme_hospital::parse), (true_crime::looks, true_crime::parse), (quake2::looks, quake2::parse), (raven::looks, raven::parse), (rtcw::looks, rtcw::parse), (sof2::looks, sof2::parse), (scrapland::looks, scrapland::parse), (shadowgrounds::looks, shadowgrounds::parse), (spaceforce::looks, spaceforce::parse), (spelunky::looks, spelunky::parse), (spelunky2::looks, spelunky2::parse), (system_shock::looks, system_shock::parse), (tomb_raider::looks, tomb_raider::parse), (gunfire_games::looks as fn(&[u8]) -> bool, gunfire_games::parse as fn(&[u8]) -> Result<TreeDoc, String>), (gunfire_games::remnant2::looks, gunfire_games::remnant2::parse), (phoenix_point::looks, phoenix_point::parse), (pyre::looks as fn(&[u8]) -> bool, pyre::parse as fn(&[u8]) -> Result<TreeDoc, String>), (state_of_decay2::looks, state_of_decay2::parse), (dark_envoy::looks, dark_envoy::parse), (dark_forces2::looks, dark_forces2::parse), (carmageddon::looks, carmageddon::parse), (enslaved::looks, enslaved::parse), (men_of_valor::looks, men_of_valor::parse), (omikron::looks, omikron::parse), (descent3::looks, descent3::parse), (duke3d::looks, duke3d::parse), (shadow_warrior::looks, shadow_warrior::parse), (bioshock_player::looks, bioshock_player::parse), (dino_crisis2::looks, dino_crisis2::parse), (warcraft2_dos::looks, warcraft2_dos::parse), (friend_or_foe::looks, friend_or_foe::parse), (bolt::looks, bolt::parse), (pro_skater2::looks, pro_skater2::parse), (duke_forever::looks, duke_forever::parse), (resident_evil_4::looks, resident_evil_4::parse), (ninja_gaiden::looks, ninja_gaiden::parse), (manhunt::looks, manhunt::parse), (deadpool::looks, deadpool::parse), (renegade::looks, renegade::parse), (redemption::looks, redemption::parse), (bge::looks, bge::parse), (bladerunner::looks, bladerunner::parse), (abe::looks, abe::parse), (blood::looks, blood::parse), (thief::looks, thief::parse), (halo1::looks, halo1::parse), (call_of_duty::looks, call_of_duty::parse), (mafia1::looks, mafia1::parse), (ubertools::looks, ubertools::parse), (wizardry6::looks, wizardry6::parse), (dune2::looks, dune2::parse), (alpha_prime::looks, alpha_prime::parse), (homecoming::looks, homecoming::parse), (silenthill4::looks, silenthill4::parse), (sin::looks, sin::parse), (flatout2::looks, flatout2::parse), (godfather::looks, godfather::parse), (nfs_underground::looks, nfs_underground::parse), (binary_domain::looks, binary_domain::parse), (kingpin::looks, kingpin::parse), (heretic2::looks, heretic2::parse), (gothic_world::looks, gothic_world::parse), (miasmata::looks, miasmata::parse), (x_blades::looks, x_blades::parse), (sonic_adventure_dx::looks, sonic_adventure_dx::parse), (worms_xom::looks, worms_xom::parse), (bombshell::looks, bombshell::parse), (tomb_raider_classic::looks, tomb_raider_classic::parse), (diesel::looks, diesel::parse), (fall_gaia::looks, fall_gaia::parse), (immortal_unchained::looks, immortal_unchained::parse), (gothic3::looks, gothic3::parse), (xrg::looks, xrg::parse), (disciples3::looks, disciples3::parse), (jagged_alliance_bia::looks, jagged_alliance_bia::parse), (redguard::looks, redguard::parse), (hammerwatch::looks, hammerwatch::parse), (jagged_alliance1::looks, jagged_alliance1::parse), (argonauts::looks, argonauts::parse), (dawn_of_war2::looks, dawn_of_war2::parse), (omega_quintet::looks, omega_quintet::parse), (zanzarah::looks, zanzarah::parse), (agarest::looks, agarest::parse), (dungeon_rats::looks, dungeon_rats::parse), (krondor::looks, krondor::parse), (mechcommander2::looks, mechcommander2::parse), (nostalgaia::looks, nostalgaia::parse), (crash_nsane::looks, crash_nsane::parse), (evil_within2::looks, evil_within2::parse), (lost_planet3::looks, lost_planet3::parse), (panzers::looks, panzers::parse), (bfme::looks, bfme::parse), (ghost_master::looks, ghost_master::parse), (bureau::looks, bureau::parse), (arcanum::looks, arcanum::parse), (fear::looks, fear::parse), (worms_locks::looks, worms_locks::parse), (gta2::looks, gta2::parse), (agents_of_mayhem::looks, agents_of_mayhem::parse), (thief2014::looks, thief2014::parse), (carnivores2::looks, carnivores2::parse), (kaze::looks, kaze::parse), (ducktales::looks, ducktales::parse), (act_of_war::looks, act_of_war::parse), (annihilated_empires::looks, annihilated_empires::parse), (aoe2::looks, aoe2::parse), (cossacks::looks, cossacks::parse), (cossacks_profile::looks, cossacks_profile::parse), (starcraft_profile::looks, starcraft_profile::parse), (ground_control::looks, ground_control::parse), (red_alert3::looks, red_alert3::parse), (syndicate::looks, syndicate::parse), (viking::looks, viking::parse), (world_in_conflict::looks, world_in_conflict::parse), (red_faction::looks, red_faction::parse), (mdk::looks, mdk::parse), (pariah::looks, pariah::parse), (moh_airborne::looks, moh_airborne::parse), (sof::looks, sof::parse), (daikatana::looks, daikatana::parse), (delta_force::looks, delta_force::parse), (igi::looks, igi::parse), (xiii::looks, xiii::parse), (harvester::looks, harvester::parse), (requiem::looks, requiem::parse), (frostbite::looks, frostbite::parse), (gun_metal::looks, gun_metal::parse), (fear3::looks, fear3::parse), (wolfenstein_2009::looks, wolfenstein_2009::parse), (wolfenstein_order::looks, wolfenstein_order::parse), (nfs_carbon::looks, nfs_carbon::parse), (absolum::looks, absolum::parse), (nioh::looks, nioh::parse), (tropico6::looks, tropico6::parse), (pathologic2::looks, pathologic2::parse), (riftbreaker::looks, riftbreaker::parse), (callisto::looks, callisto::parse), (blasphemous2::looks, blasphemous2::parse), (titanfall2::looks, titanfall2::parse), (desperados3::looks, desperados3::parse), (control_resonant::looks, control_resonant::parse), (tdu2::looks, tdu2::parse), (tactics_ogre::looks, tactics_ogre::parse), (everwind::looks, everwind::parse)] {
+    for (looks, parse) in [(arx::looks as fn(&[u8]) -> bool, arx::parse as fn(&[u8]) -> Result<TreeDoc, String>), (ue3_json::looks, ue3_json::parse), (iwd2::looks, iwd2::parse), (roa::looks, roa::parse), (fate::looks, fate::parse), (sword_fairy::looks, sword_fairy::parse), (serpents_gaze::looks, serpents_gaze::parse), (dune1::looks, dune1::parse), (shenmue::looks, shenmue::parse), (charlie_murder::looks, charlie_murder::parse), (turok::looks, turok::parse), (strider::looks, strider::parse), (journey::looks, journey::parse), (wonderland::looks, wonderland::parse), (dungeon_siege::looks, dungeon_siege::parse), (dungeon_siege2::looks, dungeon_siege2::parse), (divinity2::looks, divinity2::parse), (divine_divinity::looks, divine_divinity::parse), (divine_divinity::looks_inventory, divine_divinity::parse_inventory), (tomb_raider_reboot::looks, tomb_raider_reboot::parse), (darksiders2::looks, darksiders2::parse), (darksiders::looks, darksiders::parse), (bastion::looks, bastion::parse), (simpsons::looks, simpsons::parse), (wizardry8::looks, wizardry8::parse), (pirates::looks, pirates::parse), (hat_in_time::looks, hat_in_time::parse), (risen::looks, risen::parse), (risen2::looks, risen2::parse), (outer_worlds::looks, outer_worlds::parse), (fable3::looks, fable3::parse), (ruined_king::looks, ruined_king::parse), (sandrock::looks, sandrock::parse), (sudeki::looks, sudeki::parse), (arkham_asylum::looks, arkham_asylum::parse), (psychonauts::looks, psychonauts::parse), (silverfall::looks, silverfall::parse), (anachronox::looks, anachronox::parse), (far_cry2::looks, far_cry2::parse), (aquaria::looks, aquaria::parse), (galaxy_on_fire2::looks, galaxy_on_fire2::parse), (doom::looks, doom::parse), (hexen::looks, hexen::parse), (idtech4::looks, idtech4::parse), (quake::looks, quake::parse), (ittle_dew2::looks, ittle_dew2::parse), (friendly_neighborhood::looks, friendly_neighborhood::parse), (frostpunk2::looks, frostpunk2::parse), (jagged_alliance2::looks, jagged_alliance2::parse), (amid_evil::looks, amid_evil::parse), (sacred2::looks, sacred2::parse), (space_siege::looks, space_siege::parse), (lba2::looks, lba2::parse), (sinking_city::looks, sinking_city::parse), (painkiller::looks, painkiller::parse), (weird_west::looks, weird_west::parse), (lionheart::looks, lionheart::parse), (dark_sector::looks, dark_sector::parse), (forgive_me_father::looks, forgive_me_father::parse), (terminator_resistance::looks, terminator_resistance::parse), (robocop::looks, robocop::parse), (wartales::looks, wartales::parse), (cash_cleaner::looks, cash_cleaner::parse), (chasm::looks, chasm::parse), (you_are_empty::looks, you_are_empty::parse), (contractville::looks, contractville::parse), (elex::looks, elex::parse), (mindustry::looks, mindustry::parse), (remember_me::looks, remember_me::parse), (neversoft::looks, neversoft::parse), (gunslinger::looks, gunslinger::parse), (classic_unreal::looks, classic_unreal::parse), (crysis::looks, crysis::parse), (serious_sam::looks, serious_sam::parse), (theme_hospital::looks, theme_hospital::parse), (true_crime::looks, true_crime::parse), (quake2::looks, quake2::parse), (raven::looks, raven::parse), (rtcw::looks, rtcw::parse), (sof2::looks, sof2::parse), (scrapland::looks, scrapland::parse), (shadowgrounds::looks, shadowgrounds::parse), (spaceforce::looks, spaceforce::parse), (spelunky::looks, spelunky::parse), (spelunky2::looks, spelunky2::parse), (system_shock::looks, system_shock::parse), (tomb_raider::looks, tomb_raider::parse), (gunfire_games::looks as fn(&[u8]) -> bool, gunfire_games::parse as fn(&[u8]) -> Result<TreeDoc, String>), (gunfire_games::remnant2::looks, gunfire_games::remnant2::parse), (phoenix_point::looks, phoenix_point::parse), (pyre::looks as fn(&[u8]) -> bool, pyre::parse as fn(&[u8]) -> Result<TreeDoc, String>), (state_of_decay2::looks, state_of_decay2::parse), (dark_envoy::looks, dark_envoy::parse), (dark_forces2::looks, dark_forces2::parse), (carmageddon::looks, carmageddon::parse), (enslaved::looks, enslaved::parse), (men_of_valor::looks, men_of_valor::parse), (omikron::looks, omikron::parse), (descent3::looks, descent3::parse), (duke3d::looks, duke3d::parse), (shadow_warrior::looks, shadow_warrior::parse), (bioshock_player::looks, bioshock_player::parse), (dino_crisis2::looks, dino_crisis2::parse), (warcraft2_dos::looks, warcraft2_dos::parse), (friend_or_foe::looks, friend_or_foe::parse), (bolt::looks, bolt::parse), (pro_skater2::looks, pro_skater2::parse), (duke_forever::looks, duke_forever::parse), (resident_evil_4::looks, resident_evil_4::parse), (ninja_gaiden::looks, ninja_gaiden::parse), (manhunt::looks, manhunt::parse), (deadpool::looks, deadpool::parse), (renegade::looks, renegade::parse), (redemption::looks, redemption::parse), (bge::looks, bge::parse), (bladerunner::looks, bladerunner::parse), (abe::looks, abe::parse), (blood::looks, blood::parse), (thief::looks, thief::parse), (halo1::looks, halo1::parse), (call_of_duty::looks, call_of_duty::parse), (mafia1::looks, mafia1::parse), (ubertools::looks, ubertools::parse), (wizardry6::looks, wizardry6::parse), (dune2::looks, dune2::parse), (alpha_prime::looks, alpha_prime::parse), (homecoming::looks, homecoming::parse), (silenthill4::looks, silenthill4::parse), (sin::looks, sin::parse), (flatout2::looks, flatout2::parse), (godfather::looks, godfather::parse), (nfs_underground::looks, nfs_underground::parse), (binary_domain::looks, binary_domain::parse), (kingpin::looks, kingpin::parse), (heretic2::looks, heretic2::parse), (gothic_world::looks, gothic_world::parse), (miasmata::looks, miasmata::parse), (x_blades::looks, x_blades::parse), (sonic_adventure_dx::looks, sonic_adventure_dx::parse), (worms_xom::looks, worms_xom::parse), (bombshell::looks, bombshell::parse), (tomb_raider_classic::looks, tomb_raider_classic::parse), (diesel::looks, diesel::parse), (fall_gaia::looks, fall_gaia::parse), (immortal_unchained::looks, immortal_unchained::parse), (gothic3::looks, gothic3::parse), (xrg::looks, xrg::parse), (disciples3::looks, disciples3::parse), (jagged_alliance_bia::looks, jagged_alliance_bia::parse), (redguard::looks, redguard::parse), (hammerwatch::looks, hammerwatch::parse), (jagged_alliance1::looks, jagged_alliance1::parse), (argonauts::looks, argonauts::parse), (dawn_of_war2::looks, dawn_of_war2::parse), (omega_quintet::looks, omega_quintet::parse), (zanzarah::looks, zanzarah::parse), (agarest::looks, agarest::parse), (dungeon_rats::looks, dungeon_rats::parse), (krondor::looks, krondor::parse), (mechcommander2::looks, mechcommander2::parse), (nostalgaia::looks, nostalgaia::parse), (crash_nsane::looks, crash_nsane::parse), (evil_within2::looks, evil_within2::parse), (lost_planet3::looks, lost_planet3::parse), (panzers::looks, panzers::parse), (bfme::looks, bfme::parse), (ghost_master::looks, ghost_master::parse), (bureau::looks, bureau::parse), (arcanum::looks, arcanum::parse), (fear::looks, fear::parse), (worms_locks::looks, worms_locks::parse), (gta2::looks, gta2::parse), (agents_of_mayhem::looks, agents_of_mayhem::parse), (thief2014::looks, thief2014::parse), (carnivores2::looks, carnivores2::parse), (kaze::looks, kaze::parse), (ducktales::looks, ducktales::parse), (act_of_war::looks, act_of_war::parse), (annihilated_empires::looks, annihilated_empires::parse), (aoe2::looks, aoe2::parse), (cossacks::looks, cossacks::parse), (cossacks_profile::looks, cossacks_profile::parse), (starcraft_profile::looks, starcraft_profile::parse), (ground_control::looks, ground_control::parse), (red_alert3::looks, red_alert3::parse), (syndicate::looks, syndicate::parse), (supertux::looks, supertux::parse), (penguin_heist::looks, penguin_heist::parse), (dungeons2::looks, dungeons2::parse), (bloodwest::looks, bloodwest::parse), (endling::looks, endling::parse), (prodeus::looks, prodeus::parse), (dungeons2::looks_4, dungeons2::parse_4), (fast_racing_neo::looks, fast_racing_neo::parse), (viking::looks, viking::parse), (world_in_conflict::looks, world_in_conflict::parse), (red_faction::looks, red_faction::parse), (mdk::looks, mdk::parse), (pariah::looks, pariah::parse), (moh_airborne::looks, moh_airborne::parse), (sof::looks, sof::parse), (daikatana::looks, daikatana::parse), (delta_force::looks, delta_force::parse), (igi::looks, igi::parse), (xiii::looks, xiii::parse), (harvester::looks, harvester::parse), (requiem::looks, requiem::parse), (frostbite::looks, frostbite::parse), (gun_metal::looks, gun_metal::parse), (fear3::looks, fear3::parse), (wolfenstein_2009::looks, wolfenstein_2009::parse), (wolfenstein_order::looks, wolfenstein_order::parse), (nfs_carbon::looks, nfs_carbon::parse), (absolum::looks, absolum::parse), (nioh::looks, nioh::parse), (tropico6::looks, tropico6::parse), (pathologic2::looks, pathologic2::parse), (riftbreaker::looks, riftbreaker::parse), (callisto::looks, callisto::parse), (blasphemous2::looks, blasphemous2::parse), (titanfall2::looks, titanfall2::parse), (desperados3::looks, desperados3::parse), (control_resonant::looks, control_resonant::parse), (tdu2::looks, tdu2::parse), (tactics_ogre::looks, tactics_ogre::parse), (everwind::looks, everwind::parse)] {
         if looks(d) {
             if let Ok(t) = parse(d) {
                 return Some(t);
@@ -2675,6 +2772,14 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if let Some(t) = podracer::parse(d) {
         return Some(t);
+    }
+    if let Some(t) = small_pc::parse(d) {
+        return Some(t);
+    }
+    for read in [ballance::parse, bookworm::parse, empire_at_war::parse, marathon::parse, neighbours::parse, sacred1::parse, shadows_damned::parse, sonic_fan::parse, sots_pit::parse] {
+        if let Some(t) = read(d) {
+            return Some(t);
+        }
     }
     if let Some(t) = apf::parse(d) {
         return Some(t);
@@ -3380,6 +3485,14 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if arkham_origins::looks(d) {
+        if let Ok(t) = arkham_origins::parse(d) {
+            return Some(t);
+        }
+    }
+    if let Some(t) = detroit::parse(d).or_else(|| melvor2::parse(d)).or_else(|| dragonwilds::decode(d)) {
+        return Some(t);
+    }
     if gtade::looks(d) {
         if let Some(t) = gtade::parse(d) {
             return Some(t);
@@ -3757,7 +3870,7 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
         }
         if let Ok(t) = nrbf::parse(d) {
             // GRIME keeps what the player has in one text.
-            return Some(monster_sanctuary::offer(deaths_door::offer(t)).open_texts([("/playerDataJson".to_string(), None)]));
+            return Some(monster_sanctuary::offer(deaths_door::offer(tabs::offer(t))).open_texts([("/playerDataJson".to_string(), None)]));
         }
     }
     if let Ok(t) = nbt::parse(d) {
@@ -3814,12 +3927,18 @@ pub fn parse_binary_late(d: &[u8]) -> Option<TreeDoc> {
 
 /// Is this a JSON save that one of the readers below names and checks?
 pub fn is_json_game(text: &str) -> bool {
-    suikoden::looks(text)
+    suikoden::looks(text) || vampire_crawlers::looks(text) || signalis::looks(text) || infraspace::looks(text)
 }
 
 /// A JSON save with a reader of its own. Any other JSON is shown as it is.
 pub fn parse_json_game(text: &str) -> Option<TreeDoc> {
-    suikoden::looks(text).then(|| suikoden::parse(text)).flatten()
+    match text {
+        t if suikoden::looks(t) => suikoden::parse(t),
+        t if vampire_crawlers::looks(t) => vampire_crawlers::parse(t),
+        t if signalis::looks(t) => signalis::parse(t),
+        t if infraspace::looks(t) => infraspace::parse(t),
+        _ => None,
+    }
 }
 
 /// Text formats. Ambiguous ones (YAML, TOML) are only trusted by file extension.

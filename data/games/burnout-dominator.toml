@@ -1,0 +1,17 @@
+name = "Burnout Dominator"
+tab = "Driver"
+accent = [210, 70, 40]
+kind = "Burnout Dominator save"
+markers = ["/Driver/Dominator points"]
+subtitle = '''Close the emulator first.'''
+
+[[sections]]
+title = "Driver"
+rows = [
+    ["Dominator points", "/Driver/Dominator points"],
+]
+
+[[tables]]
+title = "Events"
+path = "/Events"
+cols = [["Medal", ""]]

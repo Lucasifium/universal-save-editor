@@ -9,12 +9,14 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [universal-koei-tecmo-save-editor (where Dynasty Warriors 6 and Warriors Orochi Z keep their values, and the names of the officers and weapons)](https://github.com/Sanrenan/universal-koei-tecmo-save-editor) | DW3 Save Editor contributors | MIT |
 | [NBA 2K13 Roster Editor (where a player's height, positions, skills and ratings are in a roster)](https://github.com/Leftos/nba-2k13-roster-editor) | Lefteris Aslanoglou | Apache-2.0 |
 | [webfishing-save-editor (WEBFISHING lure, bait and clothing ids and names)](https://github.com/NotNite/webfishing-save-editor) | NotNite | MIT |
+| [OriginEdit (where Okami HD keeps each slot's money, praise, items and treasures, and its checksum)](https://github.com/Shintensu/OriginEdit) | Shintensu | MIT |
 | [Wortoles (Wartales save layout and item names)](https://github.com/geofmigliacci/wortoles) | Geoffrey Migliacci | MIT |
 | [fallout-shelter-save-editor (Fallout Shelter weapon, outfit, junk and recipe ids and names)](https://github.com/dneverson/fallout-shelter-save-editor) | dneverson | MIT |
 | [snowrunner-save-editor (SnowRunner map names and where garages, watchtowers and upgrades are kept)](https://github.com/randombits-dev/snowrunner-save-editor) | Matthew Nienow | MIT |
 | [SpaceHaven-Save-Editor (Space Haven item ids and names, and how much each storage holds)](https://github.com/xLPMG/SpaceHaven-Save-Editor) | xLPMG | GPL-3.0 |
 | [PCEdit (The Planet Crafter item ids and names)](https://github.com/Valkerran/PCEdit) | Valkerran | GPL-3.0 |
 | [Star Wars: Zero Company Save Editor (where the campaign values, gear, focus points and bonds are kept)](https://github.com/starmast/zero-company-save-editor) | Zero Company Save Editor contributors | MIT |
+| [ggse (the Tale of Immortal save key and what the character fields mean)](https://github.com/godcong/ggse) | godcong | MIT |
 | [bloons-td-5-vita (the Bloons TD 5 save checksum and byte shift)](https://github.com/reallootfury/bloons-td-5-vita) | Andy Nguyen | MIT |
 | [LastEpochBuilder (Last Epoch save and item layout notes; item, affix, unique and skill names and passive and skill tree shapes)](https://github.com/weksil/LastEpochBuilder) | Kirill Mamontov | MIT |
 | [le-save-editor (Last Epoch item layout and test vectors)](https://github.com/IgorBabayan/le-save-editor) | Igor Babayan | MIT |
@@ -322,6 +324,15 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [Ys8SaveEditor (Ys VIII item ids, names and kinds, used for `src/fmt/ys8_items.rs`)](https://github.com/hsuanpai/Ys8SaveEditor) | hsuanpai | facts only (ids and names), credited |
 | [Yggdrasil modding resource (Dragon Quest XI S item ids and names, used for `src/fmt/dq11_items.rs`)](https://sites.google.com/view/dqxi-commands) | Yggdrasil contributors | facts only (ids and names), credited |
 | [Yakuza-Like-A-Dragon-Save-Editor (Yakuza: Like a Dragon item numbers and names, party order)](https://github.com/zXIJz999/Yakuza-Like-A-Dragon-Save-Editor) | zXIJz999 | facts only (ids and names), credited |
+| [Xenosaga-2-Editor (Xenosaga Episode II item, ether and skill names, save layout)](https://github.com/TheSparda/Xenosaga-2-Editor) | Sparda (TheSparda) | MIT |
+| [burnout3-save-editor (Burnout 3: Takedown event and car names, save layout)](https://github.com/MagnusHydra/burnout3-save-editor) | MagnusHydra | MIT |
+| [okami-apclient (Okami item names and save layout)](https://github.com/Axertin/okami-apclient) | Axertin | MIT |
+| [game-tools-collection (WarioWare, Inc. save layout and names)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
+| [sh2SaveTools (how a Silent Hill 2 save is mixed and summed)](https://github.com/TheMachineAmbassador/sh2SaveTools) | TheMachineAmbassador | MIT |
+| [bfbb (what the player block of a Battle for Bikini Bottom save holds, level names and sock counts)](https://github.com/bfbbdecomp/bfbb) | bfbbdecomp | CC0-1.0 |
+| [TJ-Ritzs-GT3-Save-Editor (Gran Turismo 3: A-Spec save layout, car codes and names)](https://github.com/TJRitz/TJ-Ritzs-GT3-Save-Editor) | TJ Ritz | Zlib |
+| [fireemblem8u (Fire Emblem: The Sacred Stones order of fields, item, class and chapter numbers)](https://github.com/FireEmblemUniverse/fireemblem8u) | FireEmblemUniverse | facts only (offsets and numbers), credited |
+| [PSX-Star-Ocean-2nd-Story-Save-Format (Star Ocean: The Second Story order of fields)](https://github.com/JNiezgoski/PSX-Star-Ocean-2nd-Story-Save-Format) | JNiezgoski | facts only (offsets and numbers), credited |
 | [XBDE Save Editor (Xenoblade Chronicles: Definitive Edition layout, limits, ids and names)](https://github.com/jinghaihan/xbde-save-editor) | Jing Haihan | MIT |
 | [XC2SaveNETThingy (Xenoblade Chronicles 2 save layout: gold, drivers, item box)](https://github.com/damysteryman/XC2SaveNETThingy) | damysteryman | facts only (offsets), credited |
 | [Xenoblade Data (Xenoblade Chronicles 2 item names, limits and idea levels)](https://xenobladedata.github.io/) | xenobladedata contributors | facts only (names and numbers), credited |
@@ -429,6 +440,11 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [World-War-Z-Save-Editor (World War Z profile file key)](https://github.com/Chase-Simmons/World-War-Z-Save-Editor) | Chase-Simmons | MIT |
 | [dmcsaveeditor (Devil May Cry 1 save layout)](https://github.com/joaovitorbf/dmcsaveeditor) | joaovitorbf | MIT |
 | [Bloodstained_RotN_SaveConverter and bloodsaved (Bloodstained save obfuscation)](https://github.com/DarkMarkZX/Bloodstained_RotN_SaveConverter) | DarkMarkZX | MIT |
+| [bloodsaved (Bloodstained inventory and shard layout, item ids and names)](https://github.com/jeromydean/bloodsaved) | jeromydean | MIT |
+| [Signalis-Save-Utility (SIGNALIS: the text in the cargo pictures)](https://github.com/thoricelli/Signalis-Save-Utility) | thoricelli | MIT |
+| [inventory-crawler (Vampire Crawlers ids, names and highest levels)](https://github.com/Slydee23/inventory-crawler) | Slydee23 | MIT |
+| [infraspace-savegame-editor (InfraSpace research costs)](https://github.com/heathcliff26/infraspace-savegame-editor) | heathcliff26 | Apache-2.0 |
+| [TABS_AP_Plugin (Totally Accurate Battle Simulator unlock keys)](https://github.com/duckboycool/TABS_AP_Plugin) | duckboycool | MIT |
 | [RoboQuest-save-editor (Roboquest RQProfile.sav layout)](https://github.com/tunip3/RoboQuest-save-editor) | tunip3 | Apache-2.0 |
 | [total-war-save-parser, EsfLib and RPFM (Total War ESF layout)](https://github.com/Frodo45127/rpfm) | Frodo45127 | MIT |
 | [ysf-save-tools and ysnacci (Ys: The Oath in Felghana, Ys VI and Ys Origin cipher, and the Felghana field layout, ported)](https://github.com/geq991/ysf-save-tools) | geq991 and Luigi Auriemma | GPL-2.0-or-later |
@@ -449,6 +465,13 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [jak-project (Jak and Daxter, Jak II and Jak 3 save layout and checksum)](https://github.com/open-goal/jak-project) | OpenGOAL contributors | ISC |
 | [mf and mzm (Metroid Fusion and Metroid: Zero Mission save layout and checksum)](https://github.com/metroidret/mzm) | YohannDR and contributors | MIT |
 | [mercury-engine-data-structures (Metroid: Samus Returns value names)](https://github.com/randovania/mercury-engine-data-structures) | Henrique Gemignani Passos Lima and contributors | MIT |
+| [ffta-tool (Final Fantasy Tactics Advance save layout, checksum and names)](https://github.com/izaac/ffta-tool) | Izaac Zavaleta | MIT |
+| [mkds-re (Mario Kart DS save layout and checksum)](https://github.com/XorTroll/mkds-re) | XorTroll | MIT |
+| [ds-y-checkpoint (the checksums of Nintendo's DS save library)](https://github.com/YujiSeto/ds-y-checkpoint) | YujiSeto | MIT |
+| [Bayonetta-2-Advanced-Save-Editor (Bayonetta 2 save layout and names)](https://github.com/Lakifume/Bayonetta-2-Advanced-Save-Editor) | Lakifume | MIT |
+| [Captain-Toad-Save-Editor (Captain Toad: Treasure Tracker save layout and course names)](https://github.com/SunakazeKun/Captain-Toad-Save-Editor) | SunakazeKun | GPL-3.0 |
+| [pikmin2 (Pikmin 2 save layout)](https://github.com/projectPiki/pikmin2) | projectPiki | CC0-1.0 |
+| [SFA-Decomp (Star Fox Adventures save layout)](https://github.com/zcanann/SFA-Decomp) | zcanann | CC0-1.0 |
 | [leaflet-wild-world (Animal Crossing: Wild World save layout, checksums and names)](https://github.com/oddnebula/leaflet-wild-world) | oddnebula | MIT |
 | [Spoon-Save-Editor (Splatoon save layout and names)](https://github.com/tvyrval/Spoon-Save-Editor) | tvyrval | GPL-3.0 |
 | [ZTFH_SE (where Tri Force Heroes keeps its materials; facts only)](https://github.com/kwsch/ZTFH_SE) | Kaphotics | facts only |
@@ -549,11 +572,17 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [timestranger-nx (Digimon Story: Time Stranger save encryption, layout, and item and Digimon names)](https://github.com/cbreezy210/timestranger-nx) and [digimon-story-time-stranger-save-converter (the key of the PC save)](https://github.com/tiago-err/digimon-story-time-stranger-save-converter) | cbreezy210, Tyo | MIT |
 | [crimson-desert-save-editor (Crimson Desert save container and record layout, ported)](https://github.com/geonuz/crimson-desert-save-editor) and [crimsonatomtic (item stack sizes)](https://github.com/bbfox0703/crimsonatomtic) | geonuz, RicePaddySoftware, bbfox0703 | MIT and MPL-2.0 |
 | [fot-save-edit (Fallout Tactics save container and entity layout, ported)](https://github.com/mykola2312/fot-save-edit) | mykola2312 | GPL-3.0 |
+| [MMBNSaveEditor (Mega Man Battle Network 2, 3 and 4 field positions, sums, chip names and codes; facts only, no code)](https://github.com/vgperson/MMBNSaveEditor) | vgperson | facts only, credited |
 | [srsge (where the money and date of a Workers & Resources: Soviet Republic save are; facts only, no code)](https://github.com/henkman/srsge) | henkman | facts only |
 | [batman-arkham-knight-save-editor (Batman: Arkham Knight save layout and its Riddler collectibles, ported)](https://github.com/chocovanis/batman-arkham-knight-save-editor) | chocovanis | GPL-3.0 |
 | [dmc3-save-converter (where the PC versions of Devil May Cry 3 keep what the PlayStation 2 save holds)](https://github.com/xaM9I4uk/dmc3-save-converter) | xaM9I4uk | MIT |
 | [GDSaveEditor (how many icons of each kind Geometry Dash has)](https://github.com/hunggisagoner/GDSaveEditor) | Hung | MIT |
 | [xoreos (Neverwinter Nights 2 skill numbers; facts only, no code)](https://github.com/xoreos/xoreos) | xoreos team | GPL-3.0 |
+| [ac6-save-checker (Armored Core VI save container, sections and mission list)](https://github.com/HearHeart-Re/ac6-save-checker) | AC6 Save Checker Contributors | MIT |
+| [ac6sl2tool (Armored Core VI save key and checksums)](https://github.com/WarpZephyr/ac6sl2tool) | WarpZephyr | MIT |
+| [melvor (Melvor Idle 2 save layout)](https://github.com/aevv/melvor) | Matt Thompson (aevv) | MIT |
+| [scrapmechanicSavEdit (Scrap Mechanic container layout)](https://github.com/adamvirtualspace-lab/scrapmechanicSavEdit) | adamvirtualspace-lab | MIT |
+| [SMSurvivalCustom (Scrap Mechanic item ids and names)](https://github.com/Namelessys/SMSurvivalCustom) | Namelessys | MIT |
 | [nfsc-save-editor (Need for Speed: Carbon save layout)](https://github.com/Starladdey/nfsc-save-editor) | Starladdey | MIT |
 | [EverwindSaveEditor (Everwind save layout)](https://github.com/matziq/EverwindSaveEditor) | matziq | MIT |
 | [tor-reborn-save-editor (Tactics Ogre: Reborn save layout, and its class, item and equipment names, ported)](https://github.com/ztousignant88/tor-reborn-save-editor) | ztousignant88 | GPL-3.0 |
@@ -643,6 +672,12 @@ Copyright notices of the projects above whose code or tables were used:
 - wrench (the parts and checks of a Ratchet & Clank 2, 3 and Deadlocked save): Copyright (c) 2019-2022 chaoticgd. Licensed under GPL-3.0.
 - MDSaveEditor (Metroid Dread save layout and ability names): Copyright (c) 2021, Zach "KhaosVoid" Tommey. Licensed under BSD-3-Clause.
 - Kirby Forgotten Land Save Editor (Kirby and the Forgotten Land value names): Copyright (c) Yeet2121. Free for any use.
+- Xenosaga-2-Editor (Xenosaga Episode II item, ether and skill names, save layout): Copyright (c) 2026 Sparda (TheSparda). Licensed under MIT.
+- burnout3-save-editor (Burnout 3: Takedown event and car names, save layout): Copyright (c) 2026 MagnusHydra. Licensed under MIT.
+- okami-apclient (Okami item names and save layout): Copyright (c) 2025 okami-apclient contributors. Licensed under MIT.
+- game-tools-collection (WarioWare, Inc. save layout and names): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
+- sh2SaveTools (how a Silent Hill 2 save is mixed and summed): Copyright (c) 2022 The Machine Ambassador. Licensed under MIT.
+- TJ-Ritzs-GT3-Save-Editor (Gran Turismo 3: A-Spec save layout, car codes and names): Copyright (c) 2026 TJ Ritz. Licensed under Zlib. Altered: rewritten in Rust; only the names and codes of the cars are used.
 - game-tools-collection (Fire Emblem: The Blazing Blade save layout and names): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
 - game-tools-collection (Fire Emblem: Path of Radiance save layout and names): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
 - game-tools-collection (Final Fantasy VII and Final Fantasy IX PlayStation save layouts): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
@@ -684,6 +719,11 @@ Copyright notices of the projects above whose code or tables were used:
 - jak-project (Jak and Daxter save layout and checksum): Copyright (c) 2020-2024 OpenGOAL Team. Licensed under ISC.
 - mf and mzm (Metroid Fusion and Metroid: Zero Mission save layout and checksum): Copyright 2025 YohannDR. Licensed under MIT.
 - mercury-engine-data-structures (Metroid: Samus Returns value names): Copyright (c) 2021 Henrique Gemignani Passos Lima. Licensed under MIT.
+- ffta-tool (Final Fantasy Tactics Advance save layout, checksum and names): Copyright (c) 2026 Izaac Zavaleta. Licensed under MIT.
+- mkds-re (Mario Kart DS save layout and checksum): Copyright (c) 2023 XorTroll. Licensed under MIT.
+- ds-y-checkpoint (the checksums of Nintendo's DS save library): Copyright (c) 2026 YujiSeto. Licensed under MIT.
+- Bayonetta-2-Advanced-Save-Editor (Bayonetta 2 save layout and names): Copyright (c) 2024 Lakifume. Licensed under MIT.
+- Captain-Toad-Save-Editor (Captain Toad: Treasure Tracker save layout and course names): Copyright (c) SunakazeKun. Licensed under GPL-3.0.
 - leaflet-wild-world (Animal Crossing: Wild World save layout, checksums and names): Copyright (c) 2026 oddnebula. Licensed under MIT.
 - Spoon-Save-Editor (Splatoon save layout and names): Copyright (c) tvyrval. Licensed under GPL-3.0.
 - MLDT_SE (Mario & Luigi: Dream Team save offsets and item names): Copyright (c) 2017 Cefo14. Licensed under MIT.
@@ -736,6 +776,11 @@ Copyright notices of the projects above whose code or tables were used:
 - crimson-desert-save-editor (Crimson Desert save layout): Copyright (c) 2026 geonuz, licensed under MIT; its save container and layout files Copyright 2026 RicePaddySoftware, licensed under MPL-2.0 (https://mozilla.org/MPL/2.0/).
 - dmc3-save-converter (Devil May Cry 3 save layouts): Copyright (c) 2026 John Doe. Licensed under MIT.
 - GDSaveEditor (Geometry Dash icon counts): Copyright (c) 2026 Hung. Licensed under MIT.
+- ac6-save-checker (Armored Core VI save container, sections and mission list): Copyright (c) 2026 AC6 Save Checker Contributors. Licensed under MIT.
+- ac6sl2tool (Armored Core VI save key and checksums): Copyright (c) 2024 WarpZephyr. Licensed under MIT.
+- melvor (Melvor Idle 2 save layout): Copyright (c) 2026 Matt Thompson (aevv). Licensed under MIT.
+- scrapmechanicSavEdit (Scrap Mechanic container layout): Copyright (c) 2026 adamvirtualspace-lab. Licensed under MIT.
+- SMSurvivalCustom (Scrap Mechanic item ids and names): Copyright (c) 2026 Namelessys. Licensed under MIT.
 
 The MIT, Apache-2.0 and zlib licence texts are included below with the crates that use them.
 
@@ -760,6 +805,8 @@ The interface is set in [Nunito Sans](https://github.com/googlefonts/NunitoSans)
 | adler2 | 2.0.1 | 0BSD OR MIT OR Apache-2.0 |
 | aes | 0.8.4 | MIT OR Apache-2.0 |
 | ahash | 0.8.12 | MIT OR Apache-2.0 |
+| alloc-no-stdlib | 2.0.4 | BSD-3-Clause |
+| alloc-stdlib | 0.2.4 | BSD-3-Clause |
 | arboard | 3.6.1 | MIT OR Apache-2.0 |
 | arrayvec | 0.7.8 | MIT OR Apache-2.0 |
 | ash | 0.38.0+1.3.281 | MIT OR Apache-2.0 |
@@ -775,6 +822,7 @@ The interface is set in [Nunito Sans](https://github.com/googlefonts/NunitoSans)
 | block-buffer | 0.10.4 | MIT OR Apache-2.0 |
 | block-padding | 0.3.3 | MIT OR Apache-2.0 |
 | blowfish | 0.9.1 | MIT OR Apache-2.0 |
+| brotli-decompressor | 5.0.3 | BSD-3-Clause/MIT |
 | bson | 2.15.0 | MIT |
 | bumpalo | 3.20.3 | MIT OR Apache-2.0 |
 | bytemuck | 1.25.2 | Zlib OR Apache-2.0 OR MIT |
@@ -13626,4 +13674,21 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
 FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS
 IN THE SOFTWARE.
+```
+
+### Used by: alloc-no-stdlib 2.0.4, alloc-stdlib 0.2.4, brotli-decompressor 5.0.3
+
+```
+Copyright (c) 2016 Dropbox, Inc.
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer.
+
+2. Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution.
+
+3. Neither the name of the copyright holder nor the names of its contributors may be used to endorse or promote products derived from this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ```

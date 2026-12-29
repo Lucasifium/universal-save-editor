@@ -1,0 +1,47 @@
+name = "Mario Kart DS (DS, emulator saves)"
+tab = "Records"
+accent = [210, 60, 60]
+kind = "Mario Kart DS save"
+markers = []
+subtitle = "The cartridge save of the DS game. The drivers, karts and cups you have unlocked, every cup's trophy and rank, and the rank of every mission. Close the emulator first."
+
+[[tables]]
+title = "Drivers"
+path = "/Drivers"
+name = []
+cols = [
+    ["Unlocked", "/Unlocked"],
+]
+
+[[tables]]
+title = "Karts"
+path = "/Karts"
+name = []
+cols = [
+    ["Unlocked", "/Unlocked"],
+]
+
+[[tables]]
+title = "Cups"
+path = "/Cups"
+name = []
+cols = [
+    ["Unlocked", "/Unlocked"],
+]
+
+[[tables]]
+title = "Grand Prix"
+path = "/Results"
+name = []
+cols = [
+    ["Trophy", "/Trophy"],
+    ["Rank", "/Rank"],
+]
+
+[[tables]]
+title = "Missions"
+path = "/Missions"
+name = []
+cols = [
+    ["Rank", "/Rank"],
+]

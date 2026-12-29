@@ -1,0 +1,21 @@
+name = "TechnoMage: Return of Eternity"
+tab = "Hero"
+accent = [120, 90, 190]
+kind = "TechnoMage save"
+markers = ["/Hero"]
+subtitle = '''Close the game first.'''
+
+[[sections]]
+title = "Hero"
+rows = [
+    ["Strength", "/Hero/Strength"],
+    ["Intelligence", "/Hero/Intelligence"],
+    ["Constitution", "/Hero/Constitution"],
+    ["Mystic", "/Hero/Mystic"],
+    ["Gold", "/Hero/Gold"],
+]
+
+[[lists]]
+title = "Items"
+path = "/Items"
+shape = "map"
