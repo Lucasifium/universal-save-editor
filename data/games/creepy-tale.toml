@@ -1,0 +1,23 @@
+name = "Creepy Tale"
+tab = "Levels"
+accent = [70, 90, 80]
+kind = ".NET BinaryFormatter (SaveBase)"
+markers = ["/intData/level1", "/intData/level8", "/intData/timeOfBreak"]
+subtitle = '''playerData.deq. Which of the eight levels are unlocked. Close the game first.'''
+
+[[sections]]
+title = "Levels"
+rows = [
+    ["Level 1", "/intData/level1"],
+    ["Level 2", "/intData/level2"],
+    ["Level 3", "/intData/level3"],
+    ["Level 4", "/intData/level4"],
+    ["Level 5", "/intData/level5"],
+    ["Level 6", "/intData/level6"],
+    ["Level 7", "/intData/level7"],
+    ["Level 8", "/intData/level8"],
+]
+
+[[picks]]
+at = ["/intData/level*"]
+names = [["0", "Locked"], ["1", "Unlocked"]]

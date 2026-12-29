@@ -70387,6 +70387,93 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 {0}: bonuses
 = {0}: бонусы
 
+GarbageCurrency_i.sav from the game's saves folder. The garbage money you have. Close the game first.
+= GarbageCurrency_i.sav из папки saves игры. Ваши мусорные деньги. Сначала закройте игру.
+
+save.json from the game's save folder. Each hero's level, experience, gold, skill points and dungeon points. Close the game first.
+= save.json из папки сохранений игры. Уровень, опыт, золото, очки навыков и очки подземелий каждого героя. Сначала закройте игру.
+
+Dungeon points
+= Очки подземелий
+
+Courier
+= Курьер
+
+RELEASE10_mainsavedata.json from the game's save folder. Money, energy, the day, the cow's happiness and the items you carry. Close the game first.
+= RELEASE10_mainsavedata.json из папки сохранений игры. Деньги, энергия, день, счастье коровы и ваши предметы. Сначала закройте игру.
+
+Cow happiness
+= Счастье коровы
+
+Cow happiness level
+= Уровень счастья коровы
+
+shop-1.json and up from the game's StoreCareers folder. Cash (kept in cents), the shop's score and the day. Close the game first.
+= shop-1.json и следующие из папки StoreCareers игры. Деньги (хранятся в центах), счёт магазина и день. Сначала закройте игру.
+
+Cash (cents)
+= Деньги (в центах)
+
+World0.sav from the game's SaveGames folder. Level, experience, health, ink points, everything you carry and the weapon levels. Close the game first.
+= World0.sav из папки SaveGames игры. Уровень, опыт, здоровье, очки чернил, все ваши вещи и уровни оружия. Сначала закройте игру.
+
+Ink points
+= Очки чернил
+
+Slot0.sav from the game's SaveGames folder. Gold, hearts and the shop level. Close the game first.
+= Slot0.sav из папки SaveGames игры. Золото, сердца и уровень заведения. Сначала закройте игру.
+
+Shop level
+= Уровень заведения
+
+The player file from the game. Money, experience and level of the first four classes. Close the game first.
+= Файл игрока из игры. Деньги, опыт и уровень первых четырёх классов. Сначала закройте игру.
+
+Class 1
+= Класс 1
+
+Class 2
+= Класс 2
+
+Class 3
+= Класс 3
+
+Class 4
+= Класс 4
+
+SMB1.sav, SMBLL.sav, SMBS.sav or SMBANN.sav from the saves folder. The world and level you continue from, lives, coins and score. Close the game first.
+= SMB1.sav, SMBLL.sav, SMBS.sav или SMBANN.sav из папки saves. Мир и уровень, с которых вы продолжите, жизни, монеты и счёт. Сначала закройте игру.
+
+Savegame00.sav and up from %LOCALAPPDATA%\\TombRaiderDOX\\Saved\\SaveGames. Health, medipacks, flares and shotgun shells. Close the game first.
+= Savegame00.sav и следующие из %LOCALAPPDATA%\\TombRaiderDOX\\Saved\\SaveGames. Здоровье, аптечки, сигнальные шашки и патроны для дробовика. Сначала закройте игру.
+
+Game screen: garbage money
+= Экран игры: мусорные деньги
+
+Game screen: each hero's level, experience, gold, skill points and dungeon points
+= Экран игры: уровень, опыт, золото, очки навыков и подземелий каждого героя
+
+Game screen: money, energy, the day, the cow's happiness and the items you carry
+= Экран игры: деньги, энергия, день, счастье коровы и ваши предметы
+
+Game screen: the shop's cash, score and day
+= Экран игры: деньги, счёт и день магазина
+
+Game screen: level, experience, health, ink points, items and weapon levels
+= Экран игры: уровень, опыт, здоровье, очки чернил, предметы и уровни оружия
+
+Game screen: gold, hearts and the shop level
+= Экран игры: золото, сердца и уровень заведения
+
+Game screen: money, experience and level of the first four classes
+= Экран игры: деньги, опыт и уровень первых четырёх классов
+
+Game screen: the world and level you continue from, lives, coins and score
+= Экран игры: мир и уровень продолжения, жизни, монеты и счёт
+
+Game screen: health, medipacks, flares and shotgun shells
+= Экран игры: здоровье, аптечки, шашки и патроны для дробовика
+
 AC60000.sl2 from %APPDATA%\\ArmoredCore6\\<SteamID>. COAM, loghunt points and the best rank of each replay mission. Close the game first and let Steam Cloud finish.
 = AC60000.sl2 из %APPDATA%\ArmoredCore6\<SteamID>. COAM, очки охоты за логами и лучший ранг каждой повторяемой миссии. Сначала закройте игру и дождитесь окончания синхронизации Steam Cloud.
 
@@ -74895,12 +74982,6 @@ Silver Shield
 Enchanted Shield
 = Enchanted Shield
 
-Game screen: health, armor, ammo, weapons and artifacts
-= Экран игры: здоровье, броня, боеприпасы, оружие и артефакты
-
-A .dsg file from the game folder. Health, armor, ammo, weapons and artifacts. Close the game first.
-= Файл .dsg из папки игры. Здоровье, броня, боеприпасы, оружие и артефакты. Сначала закройте игру.
-
 Game screen: skills of every operative
 = Экран игры: навыки каждого оперативника
 
@@ -75605,3 +75686,489 @@ SavefileSet_0.dat from the save_steam folder. The money of each saved game. Clos
 
 Score when the level began
 = Счёт в начале уровня
+
+Airlines
+= Авиакомпании
+
+Game<number>.dat from the savegame folder. The money of all four airlines. Close the game first.
+= Game<number>.dat из папки savegame. Деньги всех четырёх авиакомпаний. Сначала закройте игру.
+
+SAVEGAME from the folder of the PlayStation 3 save. The ammo of each weapon. Close the game first.
+= SAVEGAME из папки сохранения PlayStation 3. Боеприпасы каждого оружия. Сначала закройте игру.
+
+Investigators
+= Сыщики
+
+lastTurn.data and levelStart.data. The health of each investigator. Close the game first.
+= lastTurn.data и levelStart.data. Здоровье каждого сыщика. Сначала закройте игру.
+
+CWMD.sav. The ammo of the weapons carried. Close the game first.
+= CWMD.sav. Боеприпасы носимого оружия. Сначала закройте игру.
+
+Profile_<name>_PlayerState.dpt and Profile_<name>_GroupState.dat. Health and the ammo of each weapon. Change both files the same way. Close the game first.
+= Profile_<name>_PlayerState.dpt и Profile_<name>_GroupState.dat. Здоровье и боеприпасы каждого оружия. Меняйте оба файла одинаково. Сначала закройте игру.
+
+save.<number> from the saves folder. The day, the restarts and what has happened today. Close the game first.
+= save.<number> из папки saves. День, перезапуски и события этого дня. Сначала закройте игру.
+
+A .sav or .dsv file of the Nintendo DS game. Gold, the bank, and the experience, HP and MP of each character in every slot. Close the emulator first.
+= Файл .sav или .dsv игры для Nintendo DS. Золото, банк, а также опыт, HP и MP каждого персонажа в каждом слоте. Сначала закройте эмулятор.
+
+Gold coins in the bank
+= Золотые монеты в банке
+
+player_a.dat from GTADATA. The best score of each player in every chapter. A chapter with -1 is still closed. Close the game first.
+= player_a.dat из GTADATA. Лучший счёт каждого игрока в каждой главе. Глава со значением -1 ещё закрыта. Сначала закройте игру.
+
+HTICSAV<number>.HSG / doomsav<number>.dsg. Health, armor, ammo, weapons, keys and the artifacts carried. Close the game first.
+= HTICSAV<number>.HSG / doomsav<number>.dsg. Здоровье, броня, боеприпасы, оружие, ключи и носимые артефакты. Сначала закройте игру.
+
+CAM_, CAR_ and LOW_ saves from PlayersProfiles, also those of Sabre Squadron. The seven skills of each soldier, from 0 to 100, in the order the save keeps them. Close the game first.
+= Сохранения CAM_, CAR_ и LOW_ из PlayersProfiles, в том числе из Sabre Squadron. Семь навыков каждого солдата, от 0 до 100, в том порядке, в каком их хранит сохранение. Сначала закройте игру.
+
+userState.hcsf. Arcade mode, Christina and the highest difficulty of each finished level. Close the game first.
+= userState.hcsf. Аркадный режим, Кристина и наивысшая сложность каждого пройденного уровня. Сначала закройте игру.
+
+savedata0_y0.dat holds the career: money, fans, cars and team. savedata0_ag.dat holds the wins and races. Close the game first.
+= В savedata0_y0.dat хранится карьера: деньги, фанаты, машины и команда. В savedata0_ag.dat хранятся победы и гонки. Сначала закройте игру.
+
+Money earned in all
+= Всего заработано денег
+
+Built for
+= Для трасс
+
+Aerodynamics
+= Аэродинамика
+
+OL_<date>.sav. The batteries for the camera and how full the one in it is. Close the game first.
+= OL_<date>.sav. Батареи для камеры и заряд вставленной. Сначала закройте игру.
+
+Battery charge (%)
+= Заряд батареи (%)
+
+Last checkpoint
+= Последняя контрольная точка
+
+Save - <date>.bytes. The drachmas in the treasury. Close the game first.
+= Save - <date>.bytes. Драхмы в казне. Сначала закройте игру.
+
+Drachmas
+= Драхмы
+
+vip<number>.sav. The score. Close the game first.
+= vip<number>.sav. Счёт. Сначала закройте игру.
+
+Computer
+= Компьютер
+
+First meeting held
+= Первая встреча состоялась
+
+Worked today
+= Сегодня работал
+
+Weapon ordered
+= Оружие заказано
+
+Knife received
+= Нож получен
+
+Owl dead
+= Сова мертва
+
+No armor
+= Без брони
+
+Elven Wand
+= Эльфийский жезл
+
+Yellow key
+= Жёлтый ключ
+
+Green key
+= Зелёный ключ
+
+Blue key
+= Синий ключ
+
+Arcade mode
+= Аркадный режим
+
+Christina
+= Кристина
+
+Game screen: money of all four airlines
+= Экран игры: деньги всех четырёх авиакомпаний
+
+Game screen: ammo of every weapon carried
+= Экран игры: боеприпасы каждого носимого оружия
+
+Game screen: health of each investigator
+= Экран игры: здоровье каждого сыщика
+
+Game screen: ammo of the weapons carried
+= Экран игры: боеприпасы носимого оружия
+
+Game screen: health and the ammo of each weapon
+= Экран игры: здоровье и боеприпасы каждого оружия
+
+Game screen: day, restarts and the events of the day
+= Экран игры: день, перезапуски и события дня
+
+Game screen: gold, bank, and the experience, HP and MP of each character in every slot
+= Экран игры: золото, банк, а также опыт, HP и MP каждого персонажа в каждом слоте
+
+Game screen: best score of each player in every chapter
+= Экран игры: лучший счёт каждого игрока в каждой главе
+
+Game screen: health, armor, ammo, weapons, keys and artifacts
+= Экран игры: здоровье, броня, боеприпасы, оружие, ключи и артефакты
+
+Game screen: skills of each soldier, also in Sabre Squadron
+= Экран игры: навыки каждого солдата, также в Sabre Squadron
+
+Game screen: arcade mode, Christina and the highest difficulty of each finished level
+= Экран игры: аркадный режим, Кристина и наивысшая сложность каждого пройденного уровня
+
+Game screen: career money, fans, cars and team, and the wins and races
+= Экран игры: деньги, фанаты, машины и команда карьеры, а также победы и гонки
+
+Game screen: camera batteries and how full the one in it is
+= Экран игры: батареи для камеры и заряд вставленной
+
+Game screen: drachmas in the treasury
+= Экран игры: драхмы в казне
+
+save_<number>.sav. Money, and unlimited money on or off. Close the game first.
+= save_<number>.sav. Деньги, а также бесконечные деньги (вкл. или выкл.). Сначала закройте игру.
+
+playerData.deq. Which of the eight levels are unlocked. Close the game first.
+= playerData.deq. Какие из восьми уровней открыты. Сначала закройте игру.
+
+savegame<number>.dat. Which levels are open and finished. Close the game first.
+= savegame<number>.dat. Какие уровни открыты и пройдены. Сначала закройте игру.
+
+Last open level
+= Последний открытый уровень
+
+Next level open
+= Следующий уровень открыт
+
+All cats found
+= Все кошки найдены
+
+All collectibles found
+= Все коллекционные предметы найдены
+
+Game screen: which of the eight levels are unlocked
+= Экран игры: какие из восьми уровней открыты
+
+Game screen: levels open and finished
+= Экран игры: открытые и пройденные уровни
+
+crocsworld (title id 010025200FC54000). How many levels are finished in each half, which opens the ones after them. Close the game first.
+= crocsworld (title id 010025200FC54000). Сколько уровней пройдено в каждой половине; от этого открываются следующие. Сначала закройте игру.
+
+Levels finished, first set
+= Пройдено уровней, первая часть
+
+Levels finished, second set
+= Пройдено уровней, вторая часть
+
+savedata.sav (title id 0100161011458000). Dragon coins, keys, ropes and potions. Close the game first.
+= savedata.sav (title id 0100161011458000). Драконьи монеты, ключи, верёвки и зелья. Сначала закройте игру.
+
+Dragon coins
+= Драконьи монеты
+
+Silver keys
+= Серебряные ключи
+
+Master keys
+= Универсальные ключи
+
+Rare keys
+= Редкие ключи
+
+Magic ropes
+= Волшебные верёвки
+
+GNFSaveData (title id 010098000D646000). Online ratings and each adventure world’s cleared stages. Close the game first.
+= GNFSaveData (title id 010098000D646000). Сетевые рейтинги и пройденные этапы каждого мира приключения. Сначала закройте игру.
+
+Solo rating
+= Одиночный рейтинг
+
+Pair rating
+= Парный рейтинг
+
+Adventure worlds
+= Миры приключения
+
+Stages cleared
+= Пройдено этапов
+
+stats.dat (title id 010010200D09A000). Lifetime totals, which count toward the unlocks. Close the game first.
+= stats.dat (title id 010010200D09A000). Общие итоги, которые учитываются при открытии наград. Сначала закройте игру.
+
+Heads knocked off
+= Сбитые головы
+
+Projectiles deflected
+= Отражённые снаряды
+
+Projectiles dodged
+= Уклонения от снарядов
+
+save<N>.ini (title id 010068700C70A000). Health and spirit. Close the game first.
+= save<N>.ini (title id 010068700C70A000). Здоровье и дух. Сначала закройте игру.
+
+SAVEDATA_CLIMAX_FIGHTERS (title id 0100BDC00A664000). Each rider’s growth points and levels. Close the game first.
+= SAVEDATA_CLIMAX_FIGHTERS (title id 0100BDC00A664000). Очки развития и уровни каждого райдера. Сначала закройте игру.
+
+Defence level
+= Уровень защиты
+
+Rider {0}
+= Райдер {0}
+
+__PlayerPrefsPayload.json from the Save folder (title id 01003B4014204000). The matter you have to spend. Close the game first.
+= __PlayerPrefsPayload.json из папки Save (title id 01003B4014204000). Материя, которую можно потратить. Сначала закройте игру.
+
+Matter
+= Материя
+
+global.save (title id 0100ED100BA3A000). Coins collected and the race totals that unlock parts. Close the game first.
+= global.save (title id 0100ED100BA3A000). Собранные монеты и итоги гонок, открывающие детали. Сначала закройте игру.
+
+Courses built
+= Построено трасс
+
+Boost mushrooms used
+= Использовано грибов ускорения
+
+Red shell hits
+= Попадания красным панцирем
+
+PlayerSettingsSave (title id 0100EBE00D5B0000). Score and the stars of every championship race. Close the game first.
+= PlayerSettingsSave (title id 0100EBE00D5B0000). Счёт и звёзды за каждую гонку чемпионата. Сначала закройте игру.
+
+Race 1 stars
+= Звёзды за гонку 1
+
+Race 2 stars
+= Звёзды за гонку 2
+
+Race 3 stars
+= Звёзды за гонку 3
+
+MorphiesLaw (title id 01005DA003E6E000). Coins, experience and player level. Close the game first.
+= MorphiesLaw (title id 01005DA003E6E000). Монеты, опыт и уровень игрока. Сначала закройте игру.
+
+lockdown.pro from the game's data\save folder. The missions you have finished, on normal and challenge. Close the game first.
+= lockdown.pro из папки data\save игры. Пройденные задания, обычные и в режиме испытания. Сначала закройте игру.
+
+Normal finished
+= Пройдено в обычном
+
+Challenge finished
+= Испытание пройдено
+
+profile.db from the game folder. Lives, score and progress of each player. Close the game first.
+= profile.db из папки игры. Жизни, счёт и прогресс каждого игрока. Сначала закройте игру.
+
+slot_<N>.sunblaze from %USERPROFILE%\AppData\LocalLow\Games From Earth\Sunblaze. Which chapters are open, deaths and finishes. Close the game first.
+= slot_<N>.sunblaze из %USERPROFILE%\AppData\LocalLow\Games From Earth\Sunblaze. Открытые главы, смерти и прохождения. Сначала закройте игру.
+
+Cats petted
+= Поглаженные коты
+
+<Steam id>.sav from %LOCALAPPDATA%\SuperMagbot\Saved\SaveGames. Finished levels, bonus collectibles, best times and which worlds are open. Close the game first.
+= <Steam id>.sav из %LOCALAPPDATA%\SuperMagbot\Saved\SaveGames. Пройденные уровни, бонусные предметы, лучшее время и открытые миры. Сначала закройте игру.
+
+B-side open
+= Сторона Б открыта
+
+Bonus found
+= Бонус найден
+
+Best time (1/100 s)
+= Лучшее время (1/100 с)
+
+TPIRSave.xml from %APPDATA%\LUDIA\TPIR. The first contestant's winnings and records. Close the game first.
+= TPIRSave.xml из %APPDATA%\LUDIA\TPIR. Выигрыши и рекорды первого участника. Сначала закройте игру.
+
+Lifetime winnings
+= Выигрыш за всё время
+
+Best show
+= Лучшее шоу
+
+Best season
+= Лучший сезон
+
+Shows played
+= Сыграно шоу
+
+Seasons played
+= Сыграно сезонов
+
+SaveSlot<N>.savegame from %USERPROFILE%\AppData\LocalLow\Tiny Roar\XEL. Circuit boards, ammo and crafting materials you already carry. Close the game first.
+= SaveSlot<N>.savegame из %USERPROFILE%\AppData\LocalLow\Tiny Roar\XEL. Платы, боеприпасы и материалы, которые уже есть. Сначала закройте игру.
+
+Circuit boards
+= Платы
+
+Money and ammo
+= Деньги и боеприпасы
+
+Flamethrower ammo
+= Топливо для огнемёта
+
+Snare ammo
+= Заряды ловушки
+
+Rare herbs
+= Редкие травы
+
+Mushrooms
+= Грибы
+
+Fine meat
+= Отборное мясо
+
+Cables
+= Кабели
+
+Golden cables
+= Золотые кабели
+
+Clutter
+= Хлам
+
+Broken cores
+= Сломанные ядра
+
+Claws
+= Когти
+
+Black powder
+= Чёрный порох
+
+Microchips
+= Микрочипы
+
+Game screen: circuit boards, ammo and crafting materials
+= Экран игры: платы, боеприпасы и материалы
+
+Game screen: open chapters, deaths and finishes
+= Экран игры: открытые главы, смерти и прохождения
+
+Game screen: finished levels, bonus collectibles, best times and open worlds
+= Экран игры: пройденные уровни, бонусы, лучшее время и открытые миры
+
+Game screen: finished missions and completion
+= Экран игры: пройденные задания и процент прохождения
+
+Game screen: the first contestant's winnings and records
+= Экран игры: выигрыши и рекорды первого участника
+
+Game screen: lives, score and progress of each player
+= Экран игры: жизни, счёт и прогресс каждого игрока
+
+Game screen: coins, experience and player level
+= Экран игры: монеты, опыт и уровень игрока
+
+MorphiesLaw (title id 01005DA003E6E000)
+= MorphiesLaw (title id 01005DA003E6E000)
+
+global.save (title id 0100ED100BA3A000)
+= global.save (title id 0100ED100BA3A000)
+
+Game screen: matter
+= Экран игры: материя
+
+Save\__PlayerPrefsPayload.json (title id 01003B4014204000)
+= Save\__PlayerPrefsPayload.json (title id 01003B4014204000)
+
+Game screen: score and championship stars
+= Экран игры: счёт и звёзды чемпионата
+
+PlayerSettingsSave (title id 0100EBE00D5B0000)
+= PlayerSettingsSave (title id 0100EBE00D5B0000)
+
+Game screen: finished levels
+= Экран игры: пройденные уровни
+
+crocsworld (title id 010025200FC54000)
+= crocsworld (title id 010025200FC54000)
+
+Game screen: experience, rank and each rider's growth
+= Экран игры: опыт, ранг и развитие каждого райдера
+
+SAVEDATA_CLIMAX_FIGHTERS (title id 0100BDC00A664000)
+= SAVEDATA_CLIMAX_FIGHTERS (title id 0100BDC00A664000)
+
+Game screen: online ratings and adventure progress
+= Экран игры: сетевые рейтинги и прогресс приключения
+
+GNFSaveData (title id 010098000D646000)
+= GNFSaveData (title id 010098000D646000)
+
+Game screen: dragon coins, keys, ropes and potions
+= Экран игры: драконьи монеты, ключи, верёвки и зелья
+
+savedata.sav (title id 0100161011458000)
+= savedata.sav (title id 0100161011458000)
+
+Game screen: health and spirit
+= Экран игры: здоровье и дух
+
+save<N>.ini (title id 010068700C70A000)
+= save<N>.ini (title id 010068700C70A000)
+
+Game screen: lifetime totals
+= Экран игры: общие итоги
+
+stats.dat (title id 010010200D09A000)
+= stats.dat (title id 010010200D09A000)
+
+ach.sav in the game's Local Store folder. The achievements you have, as ticks. Close the game first.
+= ach.sav в папке Local Store игры. Полученные достижения в виде галочек. Сначала закройте игру.
+
+Bios
+= Досье
+
+bios.sav in the game's Local Store folder. The bios you have, as ticks. Close the game first.
+= bios.sav в папке Local Store игры. Открытые досье в виде галочек. Сначала закройте игру.
+
+save<number>.pak.gz of the 2023 release. Health, ammo and everything carried. Close the game first.
+= save<number>.pak.gz из издания 2023 года. Здоровье, патроны и всё, что при вас. Сначала закройте игру.
+
+Save.ini of the first Risk of Rain. The records kept across runs. Close the game first.
+= Save.ini первой Risk of Rain. Рекорды, сохраняющиеся между забегами. Сначала закройте игру.
+
+Longest run
+= Самый долгий забег
+
+slot<n>.data of the older Steam version. Stars, upgrades and the stars on each level. Close the game first.
+= slot<n>.data старой версии из Steam. Звёзды, улучшения и звёзды на каждом уровне. Сначала закройте игру.
+
+Stars spent
+= Потраченные звёзды
+
+Rain of fire
+= Огненный дождь
+
+Game screen: the party's levels and stats, items and equipment, and the game's variables and switches
+= Экран игры: уровни и характеристики отряда, предметы и снаряжение, переменные и переключатели игры
+
+Game screen: health, ammo, weapons and everything carried
+= Экран игры: здоровье, патроны, оружие и всё, что при вас
+
+Game screen: the records kept across runs
+= Экран игры: рекорды, сохраняющиеся между забегами
+
+Game screen: the achievements and bios you have, as ticks
+= Экран игры: ваши достижения и досье в виде галочек

@@ -1,0 +1,21 @@
+name = "Mayhem Brawler"
+tab = "Progress"
+accent = [230, 80, 60]
+kind = "Mayhem Brawler save"
+markers = ["/Unlocked/Arcade mode"]
+subtitle = '''userState.hcsf. Arcade mode, Christina and the highest difficulty of each finished level. Close the game first.'''
+
+[[lists]]
+title = "Unlocked"
+path = "/Unlocked"
+shape = "map"
+
+[[tables]]
+title = "Levels finished"
+path = "/Stages"
+cols = [
+    ["Character", "/Character"],
+    ["Level", "/Level"],
+    ["Map", "/Map"],
+    ["Highest difficulty", "/Highest difficulty"],
+]

@@ -70387,6 +70387,93 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 {0}: bonuses
 = {0}：加成
 
+GarbageCurrency_i.sav from the game's saves folder. The garbage money you have. Close the game first.
+= 游戏 saves 文件夹中的 GarbageCurrency_i.sav。你拥有的垃圾货币。请先关闭游戏。
+
+save.json from the game's save folder. Each hero's level, experience, gold, skill points and dungeon points. Close the game first.
+= 游戏存档文件夹中的 save.json。每个英雄的等级、经验、金币、技能点和地下城点数。请先关闭游戏。
+
+Dungeon points
+= 地下城点数
+
+Courier
+= 送货员
+
+RELEASE10_mainsavedata.json from the game's save folder. Money, energy, the day, the cow's happiness and the items you carry. Close the game first.
+= 游戏存档文件夹中的 RELEASE10_mainsavedata.json。金钱、体力、天数、奶牛的心情和携带的物品。请先关闭游戏。
+
+Cow happiness
+= 奶牛心情
+
+Cow happiness level
+= 奶牛心情等级
+
+shop-1.json and up from the game's StoreCareers folder. Cash (kept in cents), the shop's score and the day. Close the game first.
+= 游戏 StoreCareers 文件夹中的 shop-1.json 等。现金（以美分保存）、店铺分数和天数。请先关闭游戏。
+
+Cash (cents)
+= 现金（美分）
+
+World0.sav from the game's SaveGames folder. Level, experience, health, ink points, everything you carry and the weapon levels. Close the game first.
+= 游戏 SaveGames 文件夹中的 World0.sav。等级、经验、生命值、墨水点数、携带的所有物品和武器等级。请先关闭游戏。
+
+Ink points
+= 墨水点数
+
+Slot0.sav from the game's SaveGames folder. Gold, hearts and the shop level. Close the game first.
+= 游戏 SaveGames 文件夹中的 Slot0.sav。金币、爱心和店铺等级。请先关闭游戏。
+
+Shop level
+= 店铺等级
+
+The player file from the game. Money, experience and level of the first four classes. Close the game first.
+= 游戏的玩家文件。前四个职业的金钱、经验和等级。请先关闭游戏。
+
+Class 1
+= 职业 1
+
+Class 2
+= 职业 2
+
+Class 3
+= 职业 3
+
+Class 4
+= 职业 4
+
+SMB1.sav, SMBLL.sav, SMBS.sav or SMBANN.sav from the saves folder. The world and level you continue from, lives, coins and score. Close the game first.
+= saves 文件夹中的 SMB1.sav、SMBLL.sav、SMBS.sav 或 SMBANN.sav。继续游戏的世界和关卡、生命数、金币和分数。请先关闭游戏。
+
+Savegame00.sav and up from %LOCALAPPDATA%\\TombRaiderDOX\\Saved\\SaveGames. Health, medipacks, flares and shotgun shells. Close the game first.
+= %LOCALAPPDATA%\\TombRaiderDOX\\Saved\\SaveGames 中的 Savegame00.sav 等。生命值、医疗包、照明棒和霰弹。请先关闭游戏。
+
+Game screen: garbage money
+= 游戏界面：垃圾货币
+
+Game screen: each hero's level, experience, gold, skill points and dungeon points
+= 游戏界面：每个英雄的等级、经验、金币、技能点和地下城点数
+
+Game screen: money, energy, the day, the cow's happiness and the items you carry
+= 游戏界面：金钱、体力、天数、奶牛心情和携带的物品
+
+Game screen: the shop's cash, score and day
+= 游戏界面：店铺的现金、分数和天数
+
+Game screen: level, experience, health, ink points, items and weapon levels
+= 游戏界面：等级、经验、生命值、墨水点数、物品和武器等级
+
+Game screen: gold, hearts and the shop level
+= 游戏界面：金币、爱心和店铺等级
+
+Game screen: money, experience and level of the first four classes
+= 游戏界面：前四个职业的金钱、经验和等级
+
+Game screen: the world and level you continue from, lives, coins and score
+= 游戏界面：继续游戏的世界和关卡、生命数、金币和分数
+
+Game screen: health, medipacks, flares and shotgun shells
+= 游戏界面：生命值、医疗包、照明棒和霰弹
+
 AC60000.sl2 from %APPDATA%\\ArmoredCore6\\<SteamID>. COAM, loghunt points and the best rank of each replay mission. Close the game first and let Steam Cloud finish.
 = %APPDATA%\ArmoredCore6\<SteamID> 中的 AC60000.sl2。COAM、猎取日志点数和每个可重玩任务的最佳评级。请先关闭游戏并等待 Steam 云同步完成。
 
@@ -74895,12 +74982,6 @@ Silver Shield
 Enchanted Shield
 = Enchanted Shield
 
-Game screen: health, armor, ammo, weapons and artifacts
-= 游戏界面：生命值、护甲、弹药、武器和神器
-
-A .dsg file from the game folder. Health, armor, ammo, weapons and artifacts. Close the game first.
-= 游戏文件夹中的 .dsg 文件。生命值、护甲、弹药、武器和神器。请先关闭游戏。
-
 Game screen: skills of every operative
 = 游戏界面：每名队员的技能
 
@@ -75605,3 +75686,489 @@ SavefileSet_0.dat from the save_steam folder. The money of each saved game. Clos
 
 Score when the level began
 = 关卡开始时的得分
+
+Airlines
+= 航空公司
+
+Game<number>.dat from the savegame folder. The money of all four airlines. Close the game first.
+= savegame 文件夹中的 Game<number>.dat。四家航空公司的资金。请先关闭游戏。
+
+SAVEGAME from the folder of the PlayStation 3 save. The ammo of each weapon. Close the game first.
+= PlayStation 3 存档文件夹中的 SAVEGAME。每件武器的弹药。请先关闭游戏。
+
+Investigators
+= 调查员
+
+lastTurn.data and levelStart.data. The health of each investigator. Close the game first.
+= lastTurn.data 和 levelStart.data。每位调查员的生命值。请先关闭游戏。
+
+CWMD.sav. The ammo of the weapons carried. Close the game first.
+= CWMD.sav。所带武器的弹药。请先关闭游戏。
+
+Profile_<name>_PlayerState.dpt and Profile_<name>_GroupState.dat. Health and the ammo of each weapon. Change both files the same way. Close the game first.
+= Profile_<name>_PlayerState.dpt 和 Profile_<name>_GroupState.dat。生命值和每件武器的弹药。请对两个文件做同样的修改。请先关闭游戏。
+
+save.<number> from the saves folder. The day, the restarts and what has happened today. Close the game first.
+= saves 文件夹中的 save.<number>。天数、重新开始次数和今天发生的事。请先关闭游戏。
+
+A .sav or .dsv file of the Nintendo DS game. Gold, the bank, and the experience, HP and MP of each character in every slot. Close the emulator first.
+= Nintendo DS 游戏的 .sav 或 .dsv 文件。每个存档位的金币、银行，以及每个角色的经验值、HP 和 MP。请先关闭模拟器。
+
+Gold coins in the bank
+= 银行里的金币
+
+player_a.dat from GTADATA. The best score of each player in every chapter. A chapter with -1 is still closed. Close the game first.
+= GTADATA 中的 player_a.dat。每位玩家在每一章的最高分。-1 表示该章尚未开放。请先关闭游戏。
+
+HTICSAV<number>.HSG / doomsav<number>.dsg. Health, armor, ammo, weapons, keys and the artifacts carried. Close the game first.
+= HTICSAV<number>.HSG / doomsav<number>.dsg。生命值、护甲、弹药、武器、钥匙和携带的神器。请先关闭游戏。
+
+CAM_, CAR_ and LOW_ saves from PlayersProfiles, also those of Sabre Squadron. The seven skills of each soldier, from 0 to 100, in the order the save keeps them. Close the game first.
+= PlayersProfiles 中的 CAM_、CAR_ 和 LOW_ 存档，也包括 Sabre Squadron 的存档。每名士兵的七项技能（0 到 100），按存档中的顺序排列。请先关闭游戏。
+
+userState.hcsf. Arcade mode, Christina and the highest difficulty of each finished level. Close the game first.
+= userState.hcsf。街机模式、克里斯蒂娜以及每个已完成关卡的最高难度。请先关闭游戏。
+
+savedata0_y0.dat holds the career: money, fans, cars and team. savedata0_ag.dat holds the wins and races. Close the game first.
+= savedata0_y0.dat 保存生涯：金钱、车迷、赛车和车队。savedata0_ag.dat 保存胜场和比赛数。请先关闭游戏。
+
+Money earned in all
+= 累计赚到的金钱
+
+Built for
+= 适用赛道
+
+Aerodynamics
+= 空气动力
+
+OL_<date>.sav. The batteries for the camera and how full the one in it is. Close the game first.
+= OL_<date>.sav。摄像机的电池数量和当前电池的电量。请先关闭游戏。
+
+Battery charge (%)
+= 电池电量（%）
+
+Last checkpoint
+= 最后的检查点
+
+Save - <date>.bytes. The drachmas in the treasury. Close the game first.
+= Save - <date>.bytes。国库中的德拉克马。请先关闭游戏。
+
+Drachmas
+= 德拉克马
+
+vip<number>.sav. The score. Close the game first.
+= vip<number>.sav。分数。请先关闭游戏。
+
+Computer
+= 电脑
+
+First meeting held
+= 已初次见面
+
+Worked today
+= 今天已工作
+
+Weapon ordered
+= 已订购武器
+
+Knife received
+= 已收到刀
+
+Owl dead
+= 猫头鹰已死
+
+No armor
+= 无护甲
+
+Elven Wand
+= 精灵魔杖
+
+Yellow key
+= 黄钥匙
+
+Green key
+= 绿钥匙
+
+Blue key
+= 蓝钥匙
+
+Arcade mode
+= 街机模式
+
+Christina
+= 克里斯蒂娜
+
+Game screen: money of all four airlines
+= 游戏界面：四家航空公司的资金
+
+Game screen: ammo of every weapon carried
+= 游戏界面：所带每件武器的弹药
+
+Game screen: health of each investigator
+= 游戏界面：每位调查员的生命值
+
+Game screen: ammo of the weapons carried
+= 游戏界面：所带武器的弹药
+
+Game screen: health and the ammo of each weapon
+= 游戏界面：生命值和每件武器的弹药
+
+Game screen: day, restarts and the events of the day
+= 游戏界面：天数、重新开始次数和当天的事件
+
+Game screen: gold, bank, and the experience, HP and MP of each character in every slot
+= 游戏界面：每个存档位的金币、银行，以及每个角色的经验值、HP 和 MP
+
+Game screen: best score of each player in every chapter
+= 游戏界面：每位玩家在每一章的最高分
+
+Game screen: health, armor, ammo, weapons, keys and artifacts
+= 游戏界面：生命值、护甲、弹药、武器、钥匙和神器
+
+Game screen: skills of each soldier, also in Sabre Squadron
+= 游戏界面：每名士兵的技能，也支持 Sabre Squadron
+
+Game screen: arcade mode, Christina and the highest difficulty of each finished level
+= 游戏界面：街机模式、克里斯蒂娜以及每个已完成关卡的最高难度
+
+Game screen: career money, fans, cars and team, and the wins and races
+= 游戏界面：生涯的金钱、车迷、赛车和车队，以及胜场和比赛数
+
+Game screen: camera batteries and how full the one in it is
+= 游戏界面：摄像机的电池数量和当前电池的电量
+
+Game screen: drachmas in the treasury
+= 游戏界面：国库中的德拉克马
+
+save_<number>.sav. Money, and unlimited money on or off. Close the game first.
+= save_<number>.sav。金钱，以及无限金钱的开关。请先关闭游戏。
+
+playerData.deq. Which of the eight levels are unlocked. Close the game first.
+= playerData.deq。八个关卡中哪些已解锁。请先关闭游戏。
+
+savegame<number>.dat. Which levels are open and finished. Close the game first.
+= savegame<number>.dat。哪些关卡已开放和已完成。请先关闭游戏。
+
+Last open level
+= 最后开放的关卡
+
+Next level open
+= 下一关已开放
+
+All cats found
+= 已找到所有猫
+
+All collectibles found
+= 已找到所有收集品
+
+Game screen: which of the eight levels are unlocked
+= 游戏界面：八个关卡中哪些已解锁
+
+Game screen: levels open and finished
+= 游戏界面：已开放和已完成的关卡
+
+crocsworld (title id 010025200FC54000). How many levels are finished in each half, which opens the ones after them. Close the game first.
+= crocsworld（标题 ID 010025200FC54000）。上下两部分各完成的关卡数，决定之后关卡的开放。请先关闭游戏。
+
+Levels finished, first set
+= 已完成关卡（第一部分）
+
+Levels finished, second set
+= 已完成关卡（第二部分）
+
+savedata.sav (title id 0100161011458000). Dragon coins, keys, ropes and potions. Close the game first.
+= savedata.sav（标题 ID 0100161011458000）。龙币、钥匙、绳索和药水。请先关闭游戏。
+
+Dragon coins
+= 龙币
+
+Silver keys
+= 银钥匙
+
+Master keys
+= 万能钥匙
+
+Rare keys
+= 稀有钥匙
+
+Magic ropes
+= 魔法绳索
+
+GNFSaveData (title id 010098000D646000). Online ratings and each adventure world’s cleared stages. Close the game first.
+= GNFSaveData（标题 ID 010098000D646000）。在线评分和每个冒险世界已通过的关卡。请先关闭游戏。
+
+Solo rating
+= 单人评分
+
+Pair rating
+= 双人评分
+
+Adventure worlds
+= 冒险世界
+
+Stages cleared
+= 已通过关卡
+
+stats.dat (title id 010010200D09A000). Lifetime totals, which count toward the unlocks. Close the game first.
+= stats.dat（标题 ID 010010200D09A000）。累计数据，计入解锁条件。请先关闭游戏。
+
+Heads knocked off
+= 打飞的脑袋
+
+Projectiles deflected
+= 弹开的投射物
+
+Projectiles dodged
+= 躲开的投射物
+
+save<N>.ini (title id 010068700C70A000). Health and spirit. Close the game first.
+= save<N>.ini（标题 ID 010068700C70A000）。生命与灵力。请先关闭游戏。
+
+SAVEDATA_CLIMAX_FIGHTERS (title id 0100BDC00A664000). Each rider’s growth points and levels. Close the game first.
+= SAVEDATA_CLIMAX_FIGHTERS（标题 ID 0100BDC00A664000）。每位骑士的培养点数和等级。请先关闭游戏。
+
+Defence level
+= 防御等级
+
+Rider {0}
+= 骑士 {0}
+
+__PlayerPrefsPayload.json from the Save folder (title id 01003B4014204000). The matter you have to spend. Close the game first.
+= Save 文件夹中的 __PlayerPrefsPayload.json（标题 ID 01003B4014204000）。可花费的物质。请先关闭游戏。
+
+Matter
+= 物质
+
+global.save (title id 0100ED100BA3A000). Coins collected and the race totals that unlock parts. Close the game first.
+= global.save（标题 ID 0100ED100BA3A000）。收集的硬币和解锁部件的比赛累计数据。请先关闭游戏。
+
+Courses built
+= 搭建的赛道
+
+Boost mushrooms used
+= 使用的加速蘑菇
+
+Red shell hits
+= 红龟壳命中
+
+PlayerSettingsSave (title id 0100EBE00D5B0000). Score and the stars of every championship race. Close the game first.
+= PlayerSettingsSave（标题 ID 0100EBE00D5B0000）。分数和每场锦标赛比赛的星数。请先关闭游戏。
+
+Race 1 stars
+= 比赛 1 星数
+
+Race 2 stars
+= 比赛 2 星数
+
+Race 3 stars
+= 比赛 3 星数
+
+MorphiesLaw (title id 01005DA003E6E000). Coins, experience and player level. Close the game first.
+= MorphiesLaw（标题 ID 01005DA003E6E000）。硬币、经验和玩家等级。请先关闭游戏。
+
+lockdown.pro from the game's data\save folder. The missions you have finished, on normal and challenge. Close the game first.
+= 游戏 data\save 文件夹中的 lockdown.pro。普通和挑战模式下完成的任务。请先关闭游戏。
+
+Normal finished
+= 普通模式完成
+
+Challenge finished
+= 挑战模式完成
+
+profile.db from the game folder. Lives, score and progress of each player. Close the game first.
+= 游戏文件夹中的 profile.db。每位玩家的生命数、分数和进度。请先关闭游戏。
+
+slot_<N>.sunblaze from %USERPROFILE%\AppData\LocalLow\Games From Earth\Sunblaze. Which chapters are open, deaths and finishes. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Games From Earth\Sunblaze 中的 slot_<N>.sunblaze。已开放章节、死亡次数和通关次数。请先关闭游戏。
+
+Cats petted
+= 抚摸过的猫
+
+<Steam id>.sav from %LOCALAPPDATA%\SuperMagbot\Saved\SaveGames. Finished levels, bonus collectibles, best times and which worlds are open. Close the game first.
+= %LOCALAPPDATA%\SuperMagbot\Saved\SaveGames 中的 <Steam id>.sav。已完成关卡、额外收集品、最佳时间和已开放世界。请先关闭游戏。
+
+B-side open
+= B 面已开放
+
+Bonus found
+= 已找到额外收集品
+
+Best time (1/100 s)
+= 最佳时间（1/100 秒）
+
+TPIRSave.xml from %APPDATA%\LUDIA\TPIR. The first contestant's winnings and records. Close the game first.
+= %APPDATA%\LUDIA\TPIR 中的 TPIRSave.xml。第一位选手的奖金和纪录。请先关闭游戏。
+
+Lifetime winnings
+= 累计奖金
+
+Best show
+= 单场最佳
+
+Best season
+= 单季最佳
+
+Shows played
+= 参加场次
+
+Seasons played
+= 参加赛季
+
+SaveSlot<N>.savegame from %USERPROFILE%\AppData\LocalLow\Tiny Roar\XEL. Circuit boards, ammo and crafting materials you already carry. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Tiny Roar\XEL 中的 SaveSlot<N>.savegame。已携带的电路板、弹药和制作材料。请先关闭游戏。
+
+Circuit boards
+= 电路板
+
+Money and ammo
+= 货币与弹药
+
+Flamethrower ammo
+= 喷火器弹药
+
+Snare ammo
+= 陷阱弹药
+
+Rare herbs
+= 稀有草药
+
+Mushrooms
+= 蘑菇
+
+Fine meat
+= 上等肉
+
+Cables
+= 电缆
+
+Golden cables
+= 金电缆
+
+Clutter
+= 杂物
+
+Broken cores
+= 损坏的核心
+
+Claws
+= 爪子
+
+Black powder
+= 黑火药
+
+Microchips
+= 微芯片
+
+Game screen: circuit boards, ammo and crafting materials
+= 游戏界面：电路板、弹药和制作材料
+
+Game screen: open chapters, deaths and finishes
+= 游戏界面：已开放章节、死亡和通关次数
+
+Game screen: finished levels, bonus collectibles, best times and open worlds
+= 游戏界面：已完成关卡、额外收集品、最佳时间和已开放世界
+
+Game screen: finished missions and completion
+= 游戏界面：已完成任务和完成度
+
+Game screen: the first contestant's winnings and records
+= 游戏界面：第一位选手的奖金和纪录
+
+Game screen: lives, score and progress of each player
+= 游戏界面：每位玩家的生命数、分数和进度
+
+Game screen: coins, experience and player level
+= 游戏界面：硬币、经验和玩家等级
+
+MorphiesLaw (title id 01005DA003E6E000)
+= MorphiesLaw (title id 01005DA003E6E000)
+
+global.save (title id 0100ED100BA3A000)
+= global.save (title id 0100ED100BA3A000)
+
+Game screen: matter
+= 游戏界面：物质
+
+Save\__PlayerPrefsPayload.json (title id 01003B4014204000)
+= Save\__PlayerPrefsPayload.json (title id 01003B4014204000)
+
+Game screen: score and championship stars
+= 游戏界面：分数和锦标赛星数
+
+PlayerSettingsSave (title id 0100EBE00D5B0000)
+= PlayerSettingsSave (title id 0100EBE00D5B0000)
+
+Game screen: finished levels
+= 游戏界面：已完成关卡
+
+crocsworld (title id 010025200FC54000)
+= crocsworld (title id 010025200FC54000)
+
+Game screen: experience, rank and each rider's growth
+= 游戏界面：经验、段位和每位骑士的培养
+
+SAVEDATA_CLIMAX_FIGHTERS (title id 0100BDC00A664000)
+= SAVEDATA_CLIMAX_FIGHTERS (title id 0100BDC00A664000)
+
+Game screen: online ratings and adventure progress
+= 游戏界面：在线评分和冒险进度
+
+GNFSaveData (title id 010098000D646000)
+= GNFSaveData (title id 010098000D646000)
+
+Game screen: dragon coins, keys, ropes and potions
+= 游戏界面：龙币、钥匙、绳索和药水
+
+savedata.sav (title id 0100161011458000)
+= savedata.sav (title id 0100161011458000)
+
+Game screen: health and spirit
+= 游戏界面：生命与灵力
+
+save<N>.ini (title id 010068700C70A000)
+= save<N>.ini (title id 010068700C70A000)
+
+Game screen: lifetime totals
+= 游戏界面：累计数据
+
+stats.dat (title id 010010200D09A000)
+= stats.dat (title id 010010200D09A000)
+
+ach.sav in the game's Local Store folder. The achievements you have, as ticks. Close the game first.
+= 游戏 Local Store 文件夹中的 ach.sav。以勾选框显示你已获得的成就。请先关闭游戏。
+
+Bios
+= 人物简介
+
+bios.sav in the game's Local Store folder. The bios you have, as ticks. Close the game first.
+= 游戏 Local Store 文件夹中的 bios.sav。以勾选框显示你已解锁的人物简介。请先关闭游戏。
+
+save<number>.pak.gz of the 2023 release. Health, ammo and everything carried. Close the game first.
+= 2023 年版的 save<number>.pak.gz。生命值、弹药和携带的所有物品。请先关闭游戏。
+
+Save.ini of the first Risk of Rain. The records kept across runs. Close the game first.
+= 初代 Risk of Rain 的 Save.ini。跨局保留的记录。请先关闭游戏。
+
+Longest run
+= 最长一局
+
+slot<n>.data of the older Steam version. Stars, upgrades and the stars on each level. Close the game first.
+= 旧版 Steam 版本的 slot<n>.data。星星、升级和每个关卡的星星。请先关闭游戏。
+
+Stars spent
+= 已花费的星星
+
+Rain of fire
+= 火雨
+
+Game screen: the party's levels and stats, items and equipment, and the game's variables and switches
+= 游戏界面：队伍的等级和属性、物品和装备，以及游戏的变量和开关
+
+Game screen: health, ammo, weapons and everything carried
+= 游戏界面：生命值、弹药、武器和携带的所有物品
+
+Game screen: the records kept across runs
+= 游戏界面：跨局保留的记录
+
+Game screen: the achievements and bios you have, as ticks
+= 游戏界面：以勾选框显示你的成就和人物简介

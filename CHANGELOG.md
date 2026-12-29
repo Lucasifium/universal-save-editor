@@ -2,6 +2,17 @@
 
 ## Unreleased
 
+- New game screens: Quake II (2023), The Henry Stickmin Collection (achievements and bios), Risk of Rain and Kingdom Rush's slot.data saves.
+- In Stars and Time is in the game list, and its weapons and armor show by name even without the game's folder.
+- Dumpster Gang: new game screen for the garbage money, from `GarbageCurrency_i.sav`.
+- Dungeonbound: new game screen for each hero's level, experience, gold, skill points and dungeon points.
+- Milki Delivery: new game screen for money, energy, the day, the cow's happiness and the items you carry.
+- PC Store Together: new game screen for the shop's cash, score and day.
+- Queen's Domain: new game screen for level, experience, health, ink points, items and weapon levels.
+- Rekindled: Cozy Tavern Life: new game screen for gold, hearts and the shop level.
+- Strike Force Heroes 2: new game screen for money, experience and level of the first four classes.
+- Super Mario Bros. Remastered: new game screen for the world and level you continue from, lives, coins and score.
+- Tomb Raider: The Dagger of Xian: new game screen for health, medipacks, flares and shotgun shells.
 - Bloodstained: Ritual of the Night: a new screen for coins, health and magic, the rank and grade of every shard, and the bag, with weapons, armor, food and materials to add.
 - New games: Crash Bandicoot 4: It's About Time (lives, skins, and the gems and relics of every level), Until Dawn (2024) (traits and relationships), Outcast: A New Beginning (zorkins, helidium, finds, weapon modules and skills) and Troubleshooter: Abandoned Children (money, statements, materials, potions and grenades).
 - New game: Over the Hill (the distance of each vehicle, and the areas).
@@ -49,7 +60,7 @@
 - New game: Evil Under the Sun (the state of the story).
 - New game: Ghost Recon: Desert Siege (the skills of every soldier).
 - New game: Ghost Recon: Island Thunder (the skills of every soldier).
-- New game: Heretic (health, armor, ammo, weapons and artifacts).
+- New game: Heretic (health, armor, ammo, weapons, keys and artifacts), from the original .HSG saves or the .dsg saves of Doom Legacy.
 - New game: Mercedes-Benz World Racing (score, cars, tracks and missions).
 - New game: Murder on the Orient Express (the state of the story).
 - New game: Quake II: Ground Zero (armor, ammo and weapons).
@@ -164,6 +175,7 @@
 - Red Dead Redemption 2: PlayStation 4 saves open and edit.
 - Resident Evil 0 and Resident Evil HD Remaster: Switch saves open and edit.
 - Resident Evil 5 and 6: PlayStation 4 saves open and edit.
+- New games: Airline Tycoon First Class, Army of Two (PlayStation 3), Call of Cthulhu: The Wasted Land, City Car Driving 2.0, Conspiracy: Weapons of Mass Destruction, Constantine, Creepy Tale, Dinner With an Owl, Dragon Quest VI (Nintendo DS), Grand Theft Auto: London 1969, Hidden & Dangerous 2 (with Sabre Squadron), Hidden Paws, Mayhem Brawler, NASCAR Heat 3, Outlast, Theos: Cities of Myth and V.I.P.
 - New games: 10 Million Pixels, A Juggler's Tale, BIOS, Bright Memory, Cloud Cutter, DC's Justice League: Cosmic Chaos, Deer Hunter: Reloaded, Doors: Paradox, Frontline Zed, Gemini: Heroes Reborn, Hoa, Lego Builder's Journey, Metal Garden, REZ PLZ, Serial Cleaner, Slotbound and The Long Return.
 - New game screens for Antonball Deluxe, Astrea, Clickpocalypse II, Dressmaker, Dustland Delivery, EverSiege, Godzilla: Destroy All Monsters Melee Remastered, Hoop Land, Ikenfell, Invokyr, Pokémon Gamma Emerald, Sonic Project '06, theHunter: Primal, Tidy Up Together and Tunnet, and Bounty of One's gold nuggets.
 - SpongeBob: Battle for Bikini Bottom Rehydrated: a save with no socks yet opens on the game's screen.
@@ -321,6 +333,22 @@
 - New game: Alien Hallway 2 (your money).
 - New game: Demon Slayer: The Hinokami Chronicles 2 (your Kimetsu Points).
 - New game: Garden Story (Switch) (amber and leaflets).
+- New game: XEL (circuit boards, ammo and crafting materials).
+- New game: Sunblaze (open chapters, deaths and finishes).
+- New game: Super Magbot (finished levels, bonus collectibles, best times and open worlds).
+- New game: Tom Clancy's Rainbow Six: Lockdown (finished missions and completion).
+- New game: The Price Is Right (the first contestant's winnings and records).
+- New game: Star Defender III (lives, score and progress of each player).
+- New game: Morphies Law (Switch) (coins, experience and player level).
+- New game: Mario Kart Live: Home Circuit (Switch) (coins and race totals).
+- New game: Lifeslide (Switch) (matter).
+- New game: Meow Motors (Switch) (score and championship stars).
+- New game: Croc's World 3 (Switch) (finished levels).
+- New game: Kamen Rider Climax Scramble (Switch) (experience, rank and each rider's growth).
+- New game: Goonya Fighter (Switch) (online ratings and adventure progress).
+- New game: Demon's Tier+ (Switch) (dragon coins, keys, ropes and potions).
+- New game: ITTA (Switch) (health and spirit).
+- New game: Iron Snout (Switch) (lifetime totals).
 
 ## 1.1.1
 

@@ -1,0 +1,47 @@
+name = "NASCAR Heat 3"
+tab = "Career"
+accent = [220, 60, 50]
+kind = "NASCAR Heat 3 save"
+markers = []
+subtitle = '''savedata0_y0.dat holds the career: money, fans, cars and team. savedata0_ag.dat holds the wins and races. Close the game first.'''
+tiles = [
+    ["Money", "/Driver/Money"],
+    ["Fans", "/Driver/Fans"],
+    ["Wins", "/Record/Wins"],
+]
+
+[[sections]]
+title = "Career"
+rows = [
+    ["First name", "/Driver/First name"],
+    ["Last name", "/Driver/Last name"],
+    ["Money", "/Driver/Money"],
+    ["Money earned in all", "/Driver/Money earned in all"],
+    ["Fans", "/Driver/Fans"],
+]
+
+[[sections]]
+title = "Record"
+rows = [
+    ["Wins", "/Record/Wins"],
+    ["Races", "/Record/Races"],
+]
+
+[[tables]]
+title = "Cars"
+path = "/Cars"
+cols = [
+    ["Built for", "/Built for"],
+    ["Engine", "/Engine"],
+    ["Aerodynamics", "/Aerodynamics"],
+    ["Suspension", "/Suspension"],
+]
+
+[[tables]]
+title = "Team"
+path = "/Team"
+cols = [
+    ["Engine", "/Engine"],
+    ["Aerodynamics", "/Aerodynamics"],
+    ["Suspension", "/Suspension"],
+]
