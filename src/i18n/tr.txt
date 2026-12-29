@@ -74131,3 +74131,6 @@ Game screen: ammunition, medicine and armor plates
 
 Game screen: the strength of every unit
 = Oyun ekranı: her birliğin gücü
+
+Game screen: the energy of the vial
+= Oyun ekranı: şişenin enerjisi

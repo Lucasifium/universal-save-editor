@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- New game: Aporia: Beyond the Valley (the energy of the vial).
 - New game: Codename: Iceman (score and carried items).
 - New game: Commander Keen: Invasion of the Vorticons (lives, ammo, score, ship parts and finished levels).
 - New game: Commander Keen 4: Secret of the Oracle (lives, ammo, score, wet suit and finished levels).
@@ -23,6 +24,7 @@
 - New game: CyberMage: Darklight Awakening (ammunition, medicine and armor plates).
 - New game: Panzer General (1994) (the strength of every unit).
 - Hexen: saves of the first release open too.
+- The Legend of Kyrandia: Book One: the DOS game's own saves open too, with the inventory to edit.
 - Jagged Alliance 2: Unfinished Business saves open too.
 - Company of Heroes: a screen for squad veterancy.
 - SteamWorld Dig: a screen for experience, orbs, depth and deaths.

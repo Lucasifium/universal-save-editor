@@ -74127,3 +74127,6 @@ Game screen: ammunition, medicine and armor plates
 
 Game screen: the strength of every unit
 = 游戏界面：每支部队的兵力
+
+Game screen: the energy of the vial
+= 游戏界面：小瓶的能量

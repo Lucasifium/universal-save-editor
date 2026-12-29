@@ -90,6 +90,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Antioma | *Progress*: health and coins. |
 | Antonball Deluxe | *Coins*: the coins you have to spend, from `antonball_save_data.sav`. |
 | ANTONBLAST | *Anton*: points to spend, extra health, accessories, and the stages you have cleared. |
+| Aporia: Beyond the Valley | *Player*: the energy left in the vial, with the flowers picked up shown |
 | Aquaria | *Naija*: maximum health and how many of each cooking ingredient you carry |
 | Aragami 2 | *Shadow*: money and experience of each save slot. |
 | Arcanum: Of Steamworks and Magick Obscura | *Character*: gold, experience, unspent points, fate points, alignment and the eight attributes. *Skills*: points and training in all 16 skills. *Magick*: every college and technological discipline |
@@ -1655,7 +1656,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | The Legend of Heroes: Trails of Cold Steel IV | *Party*: mira, sepith, and each character's level, HP, EP and CP. *Items*: items, weapons, clothing, accessories and quartz by name, including ones you don't have yet, and a *Max crafting materials* button. From `saveNNN.dat` and `autosaveNN.dat`. |
 | The Legend of Heroes: Trails through Daybreak | *Party*: mira, sepith, difficulty, L.G.C. alignment, and each character's experience, HP, EP and CP. *Items*: every item by name, including ones you don't have yet, with a *Max crafting materials* button. From `user.dat`. |
 | The Legend of Heroes: Trails through Daybreak II | *Party*: mira, S-Tokens, sepith, difficulty, and each character's experience, HP, EP and CP. *Items*: every item by name, including ones you don't have yet, with a *Max crafting materials* button. From `user.dat`. |
-| The Legend of Kyrandia: Book One | *Brandon*: inventory, birthstones, the item in hand and the amulet's powers, from `kyra1-cd.000` and up (ScummVM). |
+| The Legend of Kyrandia: Book One | *Brandon*: inventory, birthstones, the item in hand and the amulet's powers, from `kyra1-cd.000` and up (ScummVM). In the DOS game's own `_KYRA000.SAV` the inventory |
 | The Legend of Kyrandia: Hand of Fate | *Zanthia*: inventory, spellbook pages and the item in hand, from `kyra2-cd.000` and up (ScummVM). |
 | The Legend of Zelda: Breath of the Wild | *Player*: rupees, Mon (Kilton's currency), max hearts and stamina, Korok seeds, boss counts and play time. *Weapons*, *Bows* and *Shields*: durability and bonuses. *Armour*: upgrade stars and dye colours. *Horses*: how bonded each one is. *Champion abilities*: the uses left. *Materials* and *Arrows*: amounts by name, food included, with a Max crafting materials button at 999. Wii U or Switch `game_data.sav`, any game version. |
 | The Legend of Zelda: Tears of the Kingdom | *Player*: rupees, max hearts, max stamina, battery size, pony points, and the amounts of materials and arrows by name, with a Max crafting materials button at the game's limits (999, or 999999 for Zonaite). For each weapon, bow and shield, its durability and bonus (kind and value, with what is fused shown), and each armour piece's dye colour and upgrade (0 to 4). Switch `progress.sav`, any game version. |

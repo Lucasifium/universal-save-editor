@@ -1,6 +1,7 @@
 //! The Legend of Kyrandia (Book One) and The Hand of Fate, saved by ScummVM: `kyra1-cd.001`,
 //! `kyra2-cd.001`. A gzip stream around `WWSV`, the game's number, the version of the layout,
 //! the name of the save and a small picture, then the state of the game in big-endian numbers.
+//! The first game's own saves (`_KYRA001.SAV`) hold the same pockets at a fixed place.
 //! The order of the values is ScummVM's (`engines/kyra`, GPL-3.0, see THIRD_PARTY_NOTICES.md).
 
 use super::bytes::{i16_be_at, size_be_at, u32_be_at};
@@ -22,7 +23,22 @@ const POWERS: [(&str, usize); 3] = [("Healing", 0x56), ("Invisibility", 0x57), (
 /// Garnet to rainbowstone: the gems the four birthstones are drawn from.
 const GEMS: usize = 15;
 
+/// The game's own saves: 30 letters of name, this mark, and Brandon's ten pockets.
+const OWN_MARK: (usize, &[u8]) = (0x1E, b"MBL1%\0");
+const OWN_POCKETS: usize = 0x89;
+const OWN_LEAST: usize = 1024;
+
+fn is_own(d: &[u8]) -> bool {
+    d.len() >= OWN_LEAST
+        && d[OWN_MARK.0..].starts_with(OWN_MARK.1)
+        && d[OWN_POCKETS..OWN_POCKETS + 10].iter().all(|i| *i == 0xFF || usize::from(*i) < FIRST.len())
+}
+
 pub fn looks(d: &[u8]) -> bool {
+    is_own(d) || is_scummvm(d)
+}
+
+fn is_scummvm(d: &[u8]) -> bool {
     d.starts_with(b"WWSV") && d.get(4).is_some_and(|g| *g < 2) && u32_be_at(d, 5).is_some_and(|v| VERSIONS.contains(&v))
 }
 
@@ -49,12 +65,17 @@ fn items(names: &[&str], none: u64) -> Choices {
     Choices::new(&options)
 }
 
+fn pockets(b: &mut Builder, at: usize) {
+    let choices = items(&FIRST, 0xFF);
+    for i in 0..10 {
+        b.pick_from(&["Inventory", &(i + 1).to_string(), "Item"], at + i, Kind::U8, &choices);
+    }
+}
+
 fn first(b: &mut Builder, start: usize) -> Option<()> {
     let choices = items(&FIRST, 0xFF);
     // The first of eleven people is Brandon: room, height, facing, frame, then ten pockets.
-    for i in 0..10 {
-        b.pick_from(&["Inventory", &(i + 1).to_string(), "Item"], start + 6 + i, Kind::U8, &choices);
-    }
+    pockets(b, start + 6);
     let at = start + 11 * 24 + 2;
     b.pick_from(&["Brandon", "Item in hand"], at, Kind::U8, &choices);
     let gems: Vec<(String, u64)> = FIRST[..GEMS].iter().zip(0..).map(|(n, i)| (n.to_string(), i)).collect();
@@ -91,6 +112,11 @@ fn second(b: &mut Builder, start: usize) -> Option<()> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
+    if is_own(d) {
+        let mut b = Builder::new(d);
+        pockets(&mut b, OWN_POCKETS);
+        return Ok(b.finish(KIND_1, Checksum::None));
+    }
     let (game, start) = head(d).filter(|_| looks(d)).ok_or("not a Kyrandia save")?;
     let mut b = Builder::new(d);
     b.big_endian = true;
@@ -143,6 +169,18 @@ pub(crate) mod tests {
         d.extend([0; 8 + 30 * 7 + 72 * 19 + 86 * 20]);
         d.extend([0xFF; 10]);
         d
+    }
+
+    #[test]
+    fn the_games_own_saves_open_too() {
+        let mut d = vec![0; 1740];
+        d[OWN_MARK.0..OWN_MARK.0 + 6].copy_from_slice(OWN_MARK.1);
+        d[OWN_POCKETS..OWN_POCKETS + 10].fill(0xFF);
+        d[OWN_POCKETS + 3] = 24;
+        assert_eq!(parse(&d).unwrap().view.pointer("/Inventory/4/Item"), Some(&"Royal Chalice".into()));
+        crate::edit_fuzz::edits_hold("_KYRA001.SAV", &d, 30);
+        d[OWN_POCKETS] = 200;
+        assert!(!looks(&d));
     }
 
     #[test]

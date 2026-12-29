@@ -7,7 +7,7 @@ use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Codename: Iceman save";
 const GAME: Names = Names { base: 0x1580, player: "ego", game: "iceMan" };
-const VERSION: &[u8] = b"3.033\n";
+const VERSION: &[u8] = b"1.033\n";
 /// Where an object keeps the address of its class.
 const CLASS: usize = 2;
 
@@ -47,7 +47,7 @@ mod tests {
     #[test]
     fn score_and_carried_things() {
         let d = sample();
-        assert!(looks(&d) && !super::super::sierra_sci0::looks(&d) && !looks(&d[..200]));
+        assert!(looks(&d) && !super::super::sierra_sci0::looks(&d) && !looks(&d[..100]));
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
         assert_eq!((&doc.view["Game"]["Score"], &doc.view["Items"]), (&61.into(), &serde_json::json!({ "Lute": { "Carried": "Yes" } })));

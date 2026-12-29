@@ -74132,3 +74132,6 @@ Game screen: ammunition, medicine and armor plates
 
 Game screen: the strength of every unit
 = Pantalla del juego: la fuerza de cada unidad
+
+Game screen: the energy of the vial
+= Pantalla del juego: la energía del frasco

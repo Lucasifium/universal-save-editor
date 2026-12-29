@@ -74100,3 +74100,6 @@ Game screen: ammunition, medicine and armor plates
 
 Game screen: the strength of every unit
 = 게임 화면: 모든 부대의 병력
+
+Game screen: the energy of the vial
+= 게임 화면: 유리병의 에너지

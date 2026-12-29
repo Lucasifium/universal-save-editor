@@ -74132,3 +74132,6 @@ Game screen: ammunition, medicine and armor plates
 
 Game screen: the strength of every unit
 = ゲーム画面: 全部隊の戦力
+
+Game screen: the energy of the vial
+= ゲーム画面: 小瓶のエネルギー

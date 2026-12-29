@@ -315,6 +315,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Another Crab's Treasure", "soulslike"),
     ("Antimatter Dimensions", "roguelike"),
     ("ANTONBLAST", "action"),
+    ("Aporia: Beyond the Valley", "adventure"),
     ("Aragami 2", "action"),
     ("ARK: Survival Evolved", "survival"),
     ("Assassin's Creed (Ubisoft Connect games)", "action"),

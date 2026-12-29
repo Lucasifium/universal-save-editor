@@ -74130,3 +74130,6 @@ Game screen: ammunition, medicine and armor plates
 
 Game screen: the strength of every unit
 = Экран игры: численность каждого отряда
+
+Game screen: the energy of the vial
+= Экран игры: энергия флакона
