@@ -74383,3 +74383,213 @@ Supply 10
 
 %APPDATA%\\Sword of the Stars - The Pit
 = %APPDATA%\Sword of the Stars - The Pit
+
+Corvus
+= Corvus
+
+Kain
+= Kain
+
+Gauntlets of the Necromancer
+= Gauntlets of the Necromancer
+
+Ethereal Crossbow
+= Ethereal Crossbow
+
+Dragon Claw
+= Dragon Claw
+
+Phoenix Rod
+= Phoenix Rod
+
+Firemace
+= Firemace
+
+Ring of Invincibility
+= Ring of Invincibility
+
+Shadowsphere
+= Shadowsphere
+
+Quartz Flask
+= Quartz Flask
+
+Mystic Urn
+= Mystic Urn
+
+Time Bomb of the Ancients
+= Time Bomb of the Ancients
+
+Wings of Wrath
+= Wings of Wrath
+
+Chaos Device
+= Chaos Device
+
+Silver Shield
+= Silver Shield
+
+Enchanted Shield
+= Enchanted Shield
+
+Game screen: health, armor, ammo, weapons and artifacts
+= Oyun ekranı: sağlık, zırh, cephane, silahlar ve eserler
+
+A .dsg file from the game folder. Health, armor, ammo, weapons and artifacts. Close the game first.
+= Oyun klasöründeki bir .dsg dosyası. Sağlık, zırh, cephane, silahlar ve eserler. Önce oyunu kapatın.
+
+Game screen: skills of every operative
+= Oyun ekranı: her ajanın yetenekleri
+
+Operatives
+= Ajanlar
+
+A .cmp file from the Campaigns folder. The skills of every operative. Close the game first.
+= Campaigns klasöründeki bir .cmp dosyası. Her ajanın yetenekleri. Önce oyunu kapatın.
+
+Demolitions
+= Patlayıcılar
+
+Self Control
+= Özdenetim
+
+Observation
+= Gözlem
+
+Game screen: health and weapon
+= Oyun ekranı: sağlık ve silah
+
+game.bo2 from the folder of a save. Health and the weapon in hand. Close the game first.
+= Bir kaydın klasöründeki game.bo2. Sağlık ve eldeki silah. Önce oyunu kapatın.
+
+Game screen: credits and upgrades of every saved game
+= Oyun ekranı: her kaydın kredileri ve yükseltmeleri
+
+The saved games file from the game folder. Credits and the upgrades of every saved game. Close the game first.
+= Oyun klasöründeki kayıt dosyası. Her kaydın kredileri ve yükseltmeleri. Önce oyunu kapatın.
+
+Race group
+= Yarış grubu
+
+Game completed
+= Oyun tamamlandı
+
+Game screen: colors found and chapters finished
+= Oyun ekranı: bulunan renkler ve biten bölümler
+
+saveData.txt. The colors found and the chapters finished. Close the game first.
+= saveData.txt. Bulunan renkler ve biten bölümler. Önce oyunu kapatın.
+
+Step
+= Adım
+
+Chapters finished
+= Biten bölümler
+
+Colors
+= Renkler
+
+Colors, The Jack Chapter
+= Renkler, The Jack Chapter
+
+Game screen: points and unlocked levels
+= Oyun ekranı: puanlar ve açılan bölümler
+
+The points of every level and which levels are open. Close the game first.
+= Her bölümün puanı ve hangi bölümlerin açık olduğu. Önce oyunu kapatın.
+
+Game screen: score, cars, tracks and missions
+= Oyun ekranı: skor, arabalar, pistler ve görevler
+
+The career file from the game folder. Score, cars, tracks and missions. Close the game first.
+= Oyun klasöründeki kariyer dosyası. Skor, arabalar, pistler ve görevler. Önce oyunu kapatın.
+
+Championships
+= Şampiyonalar
+
+Game screen: skills of every soldier
+= Oyun ekranı: her askerin yetenekleri
+
+A campaign file from the game folder. The skills of every soldier. Close the game first.
+= Oyun klasöründeki bir sefer dosyası. Her askerin yetenekleri. Önce oyunu kapatın.
+
+Missions begun
+= Başlanan görevler
+
+Combat points
+= Savaş puanı
+
+Game screen: state of the story
+= Oyun ekranı: hikâyenin durumu
+
+The state of the story under the names the game itself uses. Close the game first.
+= Oyunun kendi kullandığı adlarla hikâyenin durumu. Önce oyunu kapatın.
+
+Entries
+= Girdiler
+
+Jep's health
+= Jep'in sağlığı
+
+Game screen: money, state of puzzles and items
+= Oyun ekranı: para, bulmacaların ve eşyaların durumu
+
+Days counted
+= Sayılan günler
+
+Game screen: episodes finished
+= Oyun ekranı: biten bölümler
+
+How many episodes you have finished, and the subtitles. Close the game first.
+= Kaç bölüm bitirdiğiniz ve altyazılar. Önce oyunu kapatın.
+
+Episodes finished
+= Biten bölümler
+
+Subtitles
+= Altyazılar
+
+Game screen: level you play
+= Oyun ekranı: oynadığınız bölüm
+
+A game<number>.sav file from the game folder. The level you play. Close the game first.
+= Oyun klasöründeki bir game<numara>.sav dosyası. Oynadığınız bölüm. Önce oyunu kapatın.
+
+Wand crystals
+= Asa kristalleri
+
+Ethereal arrows
+= Eterik oklar
+
+Claw orbs
+= Pençe küreleri
+
+Hellstaff runes
+= Cehennem asası rünleri
+
+Flame orbs
+= Alev küreleri
+
+Mace spheres
+= Topuz küreleri
+
+Long sword
+= Uzun kılıç
+
+Long sword 2
+= Uzun kılıç 2
+
+Scepter
+= Asa
+
+Heavy sword
+= Ağır kılıç
+
+Hand axe
+= El baltası
+
+Heavy axe
+= Ağır balta
+
+game.bo2 in the folder of each save
+= her kaydın klasöründeki game.bo2
