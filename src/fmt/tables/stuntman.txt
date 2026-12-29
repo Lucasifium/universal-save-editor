@@ -1,0 +1,57 @@
+!kind|Stuntman save
+!size|428
+!is|0|28040000
+!sum|u32|u8|8|428|4
+!le|20|u32|100|4|29
+Scenes>Hiccup With The Pickup|20|u32|0..100
+Scenes>Safe Stealin'|24|u32|0..100
+Scenes>Rozzer Bovver|28|u32|0..100
+Scenes>Fink In The Drink|2c|u32|0..100
+Scenes>Filled In|30|u32|0..100
+Scenes>Outta Town Nitro|34|u32|0..100
+Scenes>The Corkscrew|38|u32|0..100
+Scenes>Tame The Train|3c|u32|0..100
+Scenes>Office Obliteration|40|u32|0..100
+Scenes>Downtown Dash|44|u32|0..100
+Scenes>Tuk Tuk Chase|48|u32|0..100
+Scenes>Rooftop Rumble|4c|u32|0..100
+Scenes>Suspects On Snowmobiles|50|u32|0..100
+Scenes>Hunted By Microlites|54|u32|0..100
+Scenes>River Race|58|u32|0..100
+Scenes>Wake The Garrison|5c|u32|0..100
+Scenes>Panzer Attack|60|u32|0..100
+Scenes>Temple Trap|64|u32|0..100
+Scenes>Sink The U-Boat|68|u32|0..100
+Scenes>Mountain Chase|6c|u32|0..100
+Scenes>Head On|70|u32|0..100
+Scenes>Police Chase|74|u32|0..100
+Scenes>Moving Target|78|u32|0..100
+Scenes>Stop The Stealth Jet|7c|u32|0..100
+Scenes>Cannon Jump|80|u32|0..100
+Scenes>Car Dominoes|84|u32|0..100
+Scenes>Hell Drivers|88|u32|0..100
+Scenes>Monster Trucks|8c|u32|0..100
+Scenes>World Record|90|u32|0..100
+Toys>Hiccup With The Pickup|2f8|u32?2|
+Toys>Safe Stealin'|300|u32?2|
+Toys>Rozzer Bovver|304|u32?2|
+Toys>Fink In The Drink|308|u32?2|
+Toys>Filled In|30c|u32?2|
+Toys>Outta Town Nitro|310|u32?2|
+Toys>The Corkscrew|314|u32?2|
+Toys>Office Obliteration|318|u32?2|
+Toys>Downtown Dash|31c|u32?2|
+Toys>Tuk Tuk Chase|320|u32?2|
+Toys>Rooftop Rumble|324|u32?2|
+Toys>Suspects On Snowmobiles|328|u32?2|
+Toys>Hunted By Microlites|32c|u32?2|
+Toys>River Race|330|u32?2|
+Toys>Wake The Garrison|334|u32?2|
+Toys>Panzer Attack|338|u32?2|
+Toys>Temple Trap|33c|u32?2|
+Toys>Sink The U-Boat|340|u32?2|
+Toys>Mountain Chase|344|u32?2|
+Toys>Head On|348|u32?2|
+Toys>Police Chase|34c|u32?2|
+Toys>Moving Target|350|u32?2|
+Toys>Stop The Stealth Jet|354|u32?2|

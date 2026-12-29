@@ -1,0 +1,17 @@
+name = "Professor Layton and the Unwound Future (DS, emulator saves)"
+tab = "Progress"
+accent = [140, 100, 50]
+kind = "Professor Layton and the Unwound Future save"
+markers = ["/General/Puzzles solved"]
+subtitle = "A Nintendo DS save from an emulator or a cartridge. You can change picarats and hint coins."
+
+[[sections]]
+title = "General"
+rows = [
+    ["Name", "/General/Name"],
+    ["Picarats", "/General/Picarats"],
+    ["Hint coins", "/General/Hint coins"],
+    ["Hint coins found", "/General/Hint coins found"],
+    ["Puzzles found", "/General/Puzzles found"],
+    ["Puzzles solved", "/General/Puzzles solved"],
+]

@@ -1,0 +1,14 @@
+!kind|Sunny Garcia Surfing save
+!size|ba0
+!is|0|00000000
+!has|SUNNY GARCIA
+!le|4|u32|16383
+!le|8|u32|4095
+!le|c|u8|15|1|12
+!le|18|u8|63|1|12
+Unlocked>Beaches|4|u32*3fff|
+Unlocked>Characters|8|u32*fff|
+%Surfers|0|1|Sunny Garcia=0|Shane Beschen=1|Cory Lopez=2|Shea Lopez=3|Rochelle Ballard=4|Jason Collins=5|Tim Reyes=6|Nathan Carrol=7|Richo=8|Pip Springs=9|Polar Man=10|Bruno=11
+Outfits|c|u8*f|
+Boards|18|u8*3f|
+%
