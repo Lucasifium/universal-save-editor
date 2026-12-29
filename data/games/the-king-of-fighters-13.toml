@@ -1,0 +1,45 @@
+name = "The King of Fighters XIII"
+tab = "Records"
+accent = [190, 50, 40]
+kind = "The King of Fighters XIII progress"
+markers = ["/Hidden characters", "/Records/Perfect wins"]
+subtitle = '''PROGRESS.BIN from Steam\userdata\<account>\222940\remote\KOFXIII. Hidden characters, best scores, and the hit and cancel records. Close the game first.'''
+tiles = [
+    ["Perfect wins", "/Records/Perfect wins"],
+]
+
+[[tables]]
+title = "Hidden characters"
+path = "/Hidden characters"
+cols = [
+    ["Unlocked", "/Unlocked"],
+]
+
+[[sections]]
+title = "Records"
+rows = [
+    ["Perfect wins", "/Records/Perfect wins"],
+    ["Straight wins", "/Records/Straight wins"],
+    ["Special move hits", "/Records/Special move hits"],
+    ["Desperation move hits", "/Records/Desperation move hits"],
+    ["Desperation move finishes", "/Records/Desperation move finishes"],
+    ["EX special move hits", "/Records/EX special move hits"],
+    ["EX desperation move hits", "/Records/EX desperation move hits"],
+    ["NEOMAX hits", "/Records/NEOMAX hits"],
+    ["NEOMAX finishes", "/Records/NEOMAX finishes"],
+    ["Drive cancels", "/Records/Drive cancels"],
+    ["Super cancels", "/Records/Super cancels"],
+    ["HD cancels", "/Records/HD cancels"],
+    ["MAX cancels", "/Records/MAX cancels"],
+    ["Target actions done", "/Records/Target actions done"],
+]
+
+[[tables]]
+title = "Best scores"
+path = "/Best scores"
+cols = [
+    ["Score", "/Score"],
+]
+names = [
+    ["#", "No. {0}"],
+]

@@ -33,6 +33,16 @@
 - New screen: Tales of Destiny for the PlayStation (money, every character's level and stats).
 - New screen: Alundra for the PlayStation (money, life and magic, gear).
 - New screen: Suikoden II for the PlayStation (money, every character's level and stats, spells, weapon levels).
+- Adam's Venture: Origins: a screen for the levels you can play.
+- Bubble Bobble 4 Friends: a screen for skill levels and the progress of each area.
+- James Cameron's Avatar: The Game: a screen for points earned and conquest points.
+- Operation Matriarchy: a screen for health and ammunition.
+- Penariums: a screen for coins and challenges.
+- Skulls of the Shogun: a screen for experience, levels and gold skulls.
+- The King of Fighters XIII: a screen for hidden characters, best scores and records.
+- Thea 2: The Shattering: a screen for the gods and trait cards open for a new game.
+- UK Truck Simulator: a screen for money, reputation, trucks, garages and cities.
+- Zorro The Chronicles: a screen for Zorro Points.
 - New game: AGON: The Lost Sword of Toledo (the state of the story).
 - New game: AGON: The Mysterious Codex (the state of the story).
 - New game: And Then There Were None (the state of the story).

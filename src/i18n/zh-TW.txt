@@ -74393,6 +74393,225 @@ Heavy axe
 game.bo2 in the folder of each save
 = 每個存檔資料夾中的 game.bo2
 
+Game screen: the levels you can play
+= 遊戲畫面：可以遊玩的關卡
+
+AVAutoSave from Steam\userdata\<account>\400360\remote. The levels you can play. Close the game first.
+= Steam\userdata\<account>\400360\remote 中的 AVAutoSave。可以遊玩的關卡。請先關閉遊戲。
+
+Game screen: skill levels, and the stars, high score and progress of each area
+= 遊戲畫面：技能等級，以及每個區域的星星、最高分和進度
+
+BBSaveData from %USERPROFILE%\AppData\LocalLow\co_jp_taito\BUBBLE_BOBBLE_4_FRIENDS\BBSave. Skill levels, and the stars, high score and progress of each area. Skills and stars go up to 3. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\co_jp_taito\BUBBLE_BOBBLE_4_FRIENDS\BBSave 中的 BBSaveData。技能等級，以及每個區域的星星、最高分和進度。技能和星星最高為 3。請先關閉遊戲。
+
+Game screen: points earned and the points of both sides in the conquest game
+= 遊戲畫面：獲得的點數以及征服遊戲中雙方的點數
+
+<date and time>.sav from Documents\My Games\Avatar\Saved Games. Points earned and the points of both sides in the conquest game. Close the game first.
+= Documents\My Games\Avatar\Saved Games 中的 <date and time>.sav。獲得的點數以及征服遊戲中雙方的點數。請先關閉遊戲。
+
+Game screen: health and the ammunition of each weapon
+= 遊戲畫面：生命值和每件武器的彈藥
+
+save<NN>.sav, autosave<NN>.sav, quicksave<NN>.sav from <install folder>\Saves. Health and the ammunition of each weapon. Close the game first.
+= <install folder>\Saves 中的 save<NN>.sav, autosave<NN>.sav, quicksave<NN>.sav。生命值和每件武器的彈藥。請先關閉遊戲。
+
+Game screen: coins and finished challenges
+= 遊戲畫面：硬幣和已完成的挑戰
+
+save.sav from Steam\userdata\<account>\307590\remote. Coins and finished challenges. Close the game first.
+= Steam\userdata\<account>\307590\remote 中的 save.sav。硬幣和已完成的挑戰。請先關閉遊戲。
+
+Game screen: experience, and the unlocked levels and gold skulls of the campaign
+= 遊戲畫面：經驗值，以及戰役中已解鎖的關卡和金骷髏
+
+campaign.opt from %USERPROFILE%\Saved Games\SkullsOfTheShogun. Experience, and the unlocked levels and gold skulls of the campaign. Close the game first.
+= %USERPROFILE%\Saved Games\SkullsOfTheShogun 中的 campaign.opt。經驗值，以及戰役中已解鎖的關卡和金骷髏。請先關閉遊戲。
+
+Game screen: hidden characters, best scores, and the hit and cancel records
+= 遊戲畫面：隱藏角色、最佳得分，以及命中和取消紀錄
+
+PROGRESS.BIN from Steam\userdata\<account>\222940\remote\KOFXIII. Hidden characters, best scores, and the hit and cancel records. Close the game first.
+= Steam\userdata\<account>\222940\remote\KOFXIII 中的 PROGRESS.BIN。隱藏角色、最佳得分，以及命中和取消紀錄。請先關閉遊戲。
+
+Game screen: the gods and trait cards you can pick for a new game
+= 遊戲畫面：新遊戲可選的神祇和特質卡
+
+PlayerProfile.ppsav from <install folder>\Thea2_Data\Profiles\<number>. The gods and trait cards you can pick for a new game. Close the game first.
+= <install folder>\Thea2_Data\Profiles\<number> 中的 PlayerProfile.ppsav。新遊戲可選的神祇和特質卡。請先關閉遊戲。
+
+Game screen: Zorro Points
+= 遊戲畫面：蘇洛點數
+
+Slot<number>ZpSave.dat from %USERPROFILE%\AppData\LocalLow\BKOM Studios\Zorro The Chronicles. Zorro Points. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\BKOM Studios\Zorro The Chronicles 中的 Slot<number>ZpSave.dat。蘇洛點數。請先關閉遊戲。
+
+Hidden characters
+= 隱藏角色
+
+Straight wins
+= 直落獲勝次數
+
+Special move hits
+= 必殺技命中次數
+
+Desperation move hits
+= 超必殺技命中次數
+
+Desperation move finishes
+= 超必殺技終結次數
+
+EX special move hits
+= EX 必殺技命中次數
+
+EX desperation move hits
+= EX 超必殺技命中次數
+
+NEOMAX hits
+= NEOMAX 命中次數
+
+NEOMAX finishes
+= NEOMAX 終結次數
+
+Drive cancels
+= Drive 取消次數
+
+Super cancels
+= 超級取消次數
+
+HD cancels
+= HD 取消次數
+
+MAX cancels
+= MAX 取消次數
+
+Target actions done
+= 完成的目標動作
+
+Trait cards
+= 特質卡
+
+New points
+= 新點數
+
+Gold skull 1
+= 金骷髏 1
+
+Gold skull 2
+= 金骷髏 2
+
+Gold skull 3
+= 金骷髏 3
+
+Challenge mode unlocked
+= 挑戰模式已解鎖
+
+Zorro Points
+= 蘇洛點數
+
+No. {0}
+= 第 {0} 名
+
+Side {0}
+= 陣營 {0}
+
+Weapon {0}
+= 武器 {0}
+
+Area {0}
+= 區域 {0}
+
+Challenge 1
+= 挑戰 1
+
+Challenge 2
+= 挑戰 2
+
+Challenge 3
+= 挑戰 3
+
+Challenge 4
+= 挑戰 4
+
+Challenge 5
+= 挑戰 5
+
+Challenge 6
+= 挑戰 6
+
+Challenge 7
+= 挑戰 7
+
+Challenge 8
+= 挑戰 8
+
+Challenge 9
+= 挑戰 9
+
+Challenge 10
+= 挑戰 10
+
+Challenge 11
+= 挑戰 11
+
+Challenge 12
+= 挑戰 12
+
+Challenge 13
+= 挑戰 13
+
+Challenge 14
+= 挑戰 14
+
+Challenge 15
+= 挑戰 15
+
+Challenge 16
+= 挑戰 16
+
+Challenge 17
+= 挑戰 17
+
+Challenge 18
+= 挑戰 18
+
+Challenge 19
+= 挑戰 19
+
+Challenge 20
+= 挑戰 20
+
+Challenge 21
+= 挑戰 21
+
+Challenge 22
+= 挑戰 22
+
+Challenge 23
+= 挑戰 23
+
+Challenge 24
+= 挑戰 24
+
+Challenge 25
+= 挑戰 25
+
+Challenge 26
+= 挑戰 26
+
+Challenge 27
+= 挑戰 27
+
+Challenge 28
+= 挑戰 28
+
+Challenge 29
+= 挑戰 29
+
+Challenge 30
+= 挑戰 30
+
 Gilded falcons
 = 鍍金獵鷹
 
