@@ -1,0 +1,22 @@
+!kind|Sushi Striker (3DS) save
+!size|2450
+!is|0|1600000000000000
+!le|1808|u16|999|8|11
+!le|18a0|u16|999|8|4
+!le|180c|u8|1|8|11
+!le|18a4|u8|1|8|4
+Items>Searing Torch|1808|u16|0..999
+Items>Exp Charm S|1810|u16|0..999
+Items>Exp Charm M|1818|u16|0..999
+Items>Exp Charm L|1820|u16|0..999
+Items>Guardian Charm S|1828|u16|0..999
+Items>Guardian Charm M|1830|u16|0..999
+Items>Guardian Charm L|1838|u16|0..999
+Items>Skill Charm|1840|u16|0..999
+Items>Great Skill Charm|1848|u16|0..999
+Items>Canned Stamina|1850|u16|0..999
+Items>Canned Power|1858|u16|0..999
+Items>Small Renewal Bean|18a0|u16|0..999
+Items>Renewal Bean|18a8|u16|0..999
+Items>Big Renewal Bean|18b0|u16|0..999
+Items>Great Renewal Bean|18b8|u16|0..999

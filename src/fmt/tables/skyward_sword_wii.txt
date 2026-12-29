@@ -1,0 +1,41 @@
+!kind|Skyward Sword save
+!size|fbe0
+!big
+!slots|53c0|3|20
+!not|5303|u8
+!le|5302|u16|80
+!le|5306|u16|80
+!crc32|0|53bc|53bc
+!whole
+!text|0|SOUP
+Player>Rupees|a5e|u16:0:14|0..9900
+Player>Health (quarters of a heart)|5306|u16|1..80
+Player>Max health (quarters of a heart)|5302|u16|4..80
+Treasures>Hornet Larvae|a42|u16:0:7|0..99
+Treasures>Bird Feather|a42|u16:7:7|0..99
+Treasures>Tumbleweed|a40|u16:0:7|0..99
+Treasures>Lizard Tail|a40|u16:7:7|0..99
+Treasures>Eldin Ore|a3e|u16:0:7|0..99
+Treasures>Ancient Flower|a3e|u16:7:7|0..99
+Treasures>Amber Relic|a3c|u16:0:7|0..99
+Treasures>Dusk Relic|a3c|u16:7:7|0..99
+Treasures>Jelly Blob|a3a|u16:0:7|0..99
+Treasures>Monster Claw|a3a|u16:7:7|0..99
+Treasures>Monster Horn|a38|u16:0:7|0..99
+Treasures>Ornamental Skull|a38|u16:7:7|0..99
+Treasures>Evil Crystal|a36|u16:0:7|0..99
+Treasures>Blue Bird Feather|a36|u16:7:7|0..99
+Treasures>Golden Skull|a34|u16:0:7|0..99
+Treasures>Goddess Plume|a34|u16:7:7|0..99
+Bugs>Faron Grasshopper|a4e|u16:0:7|0..99
+Bugs>Woodland Rhino Beetle|a4e|u16:7:7|0..99
+Bugs>Deku Hornet|a4c|u16:0:7|0..99
+Bugs>Skyloft Mantis|a4c|u16:7:7|0..99
+Bugs>Volcanic Ladybug|a4a|u16:0:7|0..99
+Bugs>Blessed Butterfly|a4a|u16:7:7|0..99
+Bugs>Lanayru Ant|a48|u16:0:7|0..99
+Bugs>Sand Cicada|a48|u16:7:7|0..99
+Bugs>Gerudo Dragonfly|a46|u16:0:7|0..99
+Bugs>Eldin Roller|a46|u16:7:7|0..99
+Bugs>Sky Stag Beetle|a44|u16:0:7|0..99
+Bugs>Starry Firefly|a44|u16:7:7|0..99

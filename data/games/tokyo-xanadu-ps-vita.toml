@@ -1,0 +1,9 @@
+name = "Tokyo Xanadu (PS Vita)"
+tab = "Party"
+accent = [215, 60, 95]
+kind = "Tokyo Xanadu save"
+markers = ["/Party/Yen", "/Items"]
+subtitle = "Close the emulator first."
+tiles = [
+    ["Yen", "/Party/Yen"],
+]
