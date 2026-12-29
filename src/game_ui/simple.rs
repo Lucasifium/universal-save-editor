@@ -1557,6 +1557,10 @@ fn show_spec(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                         keys.sort_by_key(|k| k.parse::<u32>().unwrap_or(u32::MAX));
                         keys.into_iter().map(|k| (k.replace('~', "~0").replace('/', "~1"), k.clone())).collect()
                     }
+                    // Plain values by name (times each relic was taken), shown in a column of their own.
+                    Some(Value::Object(o)) if t.cols.iter().all(|c| c.1.is_empty()) && !o.values().any(|v| v.is_object() || v.is_array()) => {
+                        o.keys().map(|k| (crate::json_view::pointer_escape(k), k.clone())).collect()
+                    }
                     // A lone XML element (one hired crew member) is a single row.
                     Some(Value::Object(o)) if o.keys().any(|k| k.starts_with('@')) => vec![(String::new(), String::new())],
                     _ => Vec::new(),

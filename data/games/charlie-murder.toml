@@ -1,0 +1,21 @@
+name = "Charlie Murder"
+tab = "Band"
+accent = [200, 40, 60]
+kind = "Charlie Murder save"
+markers = ["/Fighters"]
+subtitle = '''Close the game first.'''
+
+[[tables]]
+title = "Fighters"
+path = "/Fighters"
+cols = [["Cash", "/Cash"], ["Followers", "/Followers"], ["Skill points", "/Skill points"], ["Level points", "/Level points"], ["Health", "/Health"]]
+
+[[tables]]
+title = "Stats"
+path = "/Fighters"
+cols = [["Strength", "/Strength"], ["Defense", "/Defense"], ["Speed", "/Speed"], ["Anar-Chi", "/Anar-Chi"]]
+
+[[tables]]
+title = "Bag"
+path = "/Bag"
+cols = [["Quantity", "/Quantity"]]

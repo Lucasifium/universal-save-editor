@@ -1,0 +1,17 @@
+name = "Mad Riders"
+tab = "Rider"
+accent = [230, 120, 40]
+kind = "Mad Riders profile"
+markers = ["/Rider/Experience"]
+subtitle = '''pc.pro from MadRiders\out\profiles. Experience. Close the game first.'''
+tiles = [
+    ["Experience", "/Rider/Experience"],
+    ["Achievements", "/Rider/Achievements"],
+]
+
+[[sections]]
+title = "Rider"
+rows = [
+    ["Experience", "/Rider/Experience"],
+    ["Achievements", "/Rider/Achievements"],
+]

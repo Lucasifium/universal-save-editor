@@ -1,0 +1,15 @@
+name = "Black The Fall"
+tab = "Progress"
+accent = [180, 50, 40]
+kind = "BSON"
+markers = ["/zoneID", "/sceneID", "/maxZoneID", "/maxSceneID"]
+subtitle = '''Close the game first.'''
+
+[[sections]]
+title = "Progress"
+rows = [
+    ["Zone", "/zoneID"],
+    ["Scene", "/sceneID"],
+    ["Last zone open", "/maxZoneID"],
+    ["Last scene open", "/maxSceneID"],
+]

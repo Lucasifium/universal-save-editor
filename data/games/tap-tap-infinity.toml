@@ -1,0 +1,42 @@
+name = "Tap Tap Infinity"
+tab = "Progress"
+accent = [230, 150, 50]
+markers = ["/HighestClearedLevel", "/ActiveInfinityTokens", "/Guardians"]
+subtitle = '''The save you export in the options, as a text file. Close the game first.'''
+tiles = [["Gold", "/CurrentGold"]]
+
+[[sections]]
+title = "Currency"
+rows = [
+    ["Gold", "/CurrentGold"],
+    ["Infinity gems", "/CurrentInfinityGems"],
+    ["Active infinity tokens", "/ActiveInfinityTokens"],
+    ["Inactive infinity tokens", "/InactiveInfinityTokens"],
+]
+
+[[sections]]
+title = "Progress"
+rows = [
+    ["Level", "/CurrentLevel"],
+    ["Highest cleared level", "/HighestClearedLevel"],
+    ["Rank", "/Rank"],
+    ["XP", "/XP"],
+]
+
+[[tables]]
+title = "Heroes"
+path = "/Heroes"
+name = ["/HeroName"]
+cols = [["Level", "/CurrentHeroLevel"], ["Hired", "/Hired"], ["Valor points", "/ValorPoints"], ["Infinity gems", "/InfinityGems"]]
+
+[[tables]]
+title = "Guardians"
+path = "/Guardians/*/Powers"
+name = ["/PowerName"]
+cols = [["Level", "/PowerLevel"]]
+
+[[tables]]
+title = "Spells"
+path = "/Spells"
+name = ["/SpellName"]
+cols = [["Level", "/SpellLevel"]]
