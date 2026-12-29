@@ -2736,6 +2736,11 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Sid Meier's Civilization (1991)", "strategy"),
     ("Star Control II", "action"),
     ("Shining Force Neo (PlayStation 2)", "rpg"),
+    ("Age of Empires", "strategy"),
+    ("Age of Mythology", "strategy"),
+    ("Jacksmith", "simulation"),
+    ("Moon Sweepers", "simulation"),
+    ("Papa's restaurant games", "simulation"),
 ];
 
 #[cfg(test)]

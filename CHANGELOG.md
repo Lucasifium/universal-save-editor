@@ -10,6 +10,11 @@
 - New game: Star Control II (the fuel and crew of your flagship).
 - New game: Shining Force Neo (PlayStation 2) (coins and energy).
 - Shin Megami Tensei: Lucifer's Call also opens saves of the Japanese Nocturne Maniax.
+- New game: Age of Empires and The Rise of Rome (food, wood, stone and gold of every player).
+- New game: Age of Mythology and The Titans (food, wood, gold and favor of every player).
+- New game: Papa's restaurant games (tips, tickets, rank and day in the exported save file).
+- New game: Jacksmith (money, score, rank and day in the exported save file).
+- New game: Moon Sweepers (dollars).
 - New game: The Sword of Hope II for the Game Boy (gold, items, and each character's HP, MP and stats).
 - New game: Great Greed for the Game Boy (gold, HP and MP).
 - New game: Lagrange Point for the NES (each character's HP and BP).
