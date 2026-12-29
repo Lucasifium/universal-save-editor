@@ -70253,3 +70253,18 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 
 {0}: bonuses
 = {0}: Boni
+
+Spirit stones
+= Geistersteine
+
+Max mood
+= Max. Stimmung
+
+Comprehension
+= Auffassungsgabe
+
+Cultivator
+= Kultivierender
+
+The .cache files of a save, in %USERPROFILE%\AppData\LocalLow\guigugame\guigubahuang\Steam\CacheData. Open them one at a time: the screen shows on the one that holds the characters. Your cultivator is the first of them. Close the game first.
+= Die .cache-Dateien eines Spielstands, in %USERPROFILE%\AppData\LocalLow\guigugame\guigubahuang\Steam\CacheData. Öffne sie einzeln: Die Ansicht erscheint bei der Datei mit den Figuren. Dein Kultivierender ist die erste davon. Schließe zuerst das Spiel.

@@ -13,6 +13,7 @@
 - Pillars of Eternity II: Deadfire: saves from early patches open.
 - FTL: Faster Than Light: runs saved by the older format open.
 - Borderlands Game of the Year Enhanced: saves open, from PC and PlayStation 4. Borderlands 2: saves from PlayStation Vita open.
+- New game: Tale of Immortal (spirit stones and your cultivator's stats).
 - New game: Revenge of the Savage Planet (stash, bag and cash). Its saves opened on the screen of Journey to the Savage Planet before.
 - Saves of some games opened on another game's screen: Middle-earth: Shadow of Mordor on Sekiro's, Dragon Ball Z: Budokai Tenkaichi 3 on Budokai Tenkaichi 2's, Call of Duty: Black Ops Cold War on FTL's, and long lists in JSON files on Touhou Luna Nights'. They no longer do.
 - DOOM: saves of versions 1.1 and 1.2 open with their screen.

@@ -70250,3 +70250,18 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 
 {0}: bonuses
 = {0}: bonuslar
+
+Spirit stones
+= Ruh taşları
+
+Max mood
+= Azami ruh hali
+
+Comprehension
+= Kavrayış
+
+Cultivator
+= Yetiştirici
+
+The .cache files of a save, in %USERPROFILE%\AppData\LocalLow\guigugame\guigubahuang\Steam\CacheData. Open them one at a time: the screen shows on the one that holds the characters. Your cultivator is the first of them. Close the game first.
+= Bir kaydın .cache dosyaları, %USERPROFILE%\AppData\LocalLow\guigugame\guigubahuang\Steam\CacheData içinde. Tek tek açın: ekran karakterleri tutan dosyada görünür. Yetiştiriciniz bunların ilkidir. Önce oyunu kapatın.

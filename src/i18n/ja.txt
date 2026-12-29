@@ -70251,3 +70251,18 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 
 {0}: bonuses
 = {0}: ボーナス
+
+Spirit stones
+= 霊石
+
+Max mood
+= 最大機嫌
+
+Comprehension
+= 悟性
+
+Cultivator
+= 修行者
+
+The .cache files of a save, in %USERPROFILE%\AppData\LocalLow\guigugame\guigubahuang\Steam\CacheData. Open them one at a time: the screen shows on the one that holds the characters. Your cultivator is the first of them. Close the game first.
+= セーブの .cache ファイルは %USERPROFILE%\AppData\LocalLow\guigugame\guigubahuang\Steam\CacheData にあります。1つずつ開いてください。キャラクターを含むファイルでこの画面が表示されます。あなたの修行者はその最初の1人です。先にゲームを閉じてください。

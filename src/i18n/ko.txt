@@ -70219,3 +70219,18 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 
 {0}: bonuses
 = {0}: 보너스
+
+Spirit stones
+= 영석
+
+Max mood
+= 최대 기분
+
+Comprehension
+= 오성
+
+Cultivator
+= 수련자
+
+The .cache files of a save, in %USERPROFILE%\AppData\LocalLow\guigugame\guigubahuang\Steam\CacheData. Open them one at a time: the screen shows on the one that holds the characters. Your cultivator is the first of them. Close the game first.
+= 세이브의 .cache 파일은 %USERPROFILE%\AppData\LocalLow\guigugame\guigubahuang\Steam\CacheData에 있습니다. 하나씩 여세요. 인물이 들어 있는 파일에서 이 화면이 나타납니다. 당신의 수련자는 그중 첫 번째입니다. 먼저 게임을 종료하세요.

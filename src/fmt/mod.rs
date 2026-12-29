@@ -245,6 +245,7 @@ pub mod genzero_names;
 pub mod nier_replicant;
 pub mod potion;
 pub mod wolf;
+pub mod tale_of_immortal;
 pub mod wreckfest;
 pub mod deadisland;
 pub mod dontstarve;
