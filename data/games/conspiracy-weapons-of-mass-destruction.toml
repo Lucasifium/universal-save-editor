@@ -1,0 +1,17 @@
+name = "Conspiracy: Weapons of Mass Destruction"
+tab = "Weapons"
+accent = [150, 130, 60]
+kind = "Conspiracy: Weapons of Mass Destruction save"
+markers = ["/Weapons/1/Ammo"]
+subtitle = '''CWMD.sav. The ammo of the weapons carried. Close the game first.'''
+tiles = [
+    ["Missions finished", "/Save/Missions finished"],
+]
+
+[[tables]]
+title = "Weapons"
+path = "/Weapons"
+name = ["/Weapon"]
+cols = [
+    ["Ammo", "/Ammo"],
+]

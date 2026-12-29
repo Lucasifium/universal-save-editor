@@ -1,0 +1,15 @@
+name = "Theos: Cities of Myth"
+tab = "City"
+accent = [200, 160, 70]
+kind = "Theos: Cities of Myth save"
+markers = ["/City/Drachmas"]
+subtitle = '''Save - <date>.bytes. The drachmas in the treasury. Close the game first.'''
+tiles = [
+    ["Drachmas", "/City/Drachmas"],
+]
+
+[[sections]]
+title = "City"
+rows = [
+    ["Drachmas", "/City/Drachmas"],
+]

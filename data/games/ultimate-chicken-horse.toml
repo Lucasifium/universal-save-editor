@@ -1,0 +1,38 @@
+name = "Ultimate Chicken Horse"
+tab = "Chicken Horse"
+accent = [230, 170, 40]
+kind = "XML"
+markers = ["/UCHSave/unlocks/charactersUnlocked", "/UCHSave/unlocks/levelsUnlocked"]
+subtitle = '''saveData.uch from %USERPROFILE%\AppData\LocalLow\Clever Endeavour Games\Ultimate Chicken Horse. The unlocked characters and levels, by their number, and your statistics. Close the game first.'''
+tiles = [
+    ["Games played", "/UCHSave/stats/gamesPlayed/totalGames"],
+    ["Jumps", "/UCHSave/stats/playerActions/jumps"],
+    ["Deaths", "/UCHSave/stats/deaths/totalDeaths"],
+]
+
+[[tables]]
+title = "Characters"
+path = "/UCHSave/unlocks/charactersUnlocked/charUnlock"
+name = ["/@character"]
+cols = [
+    ["Unlocked", "/#text"],
+]
+
+[[tables]]
+title = "Levels"
+path = "/UCHSave/unlocks/levelsUnlocked/levelUnlock"
+name = ["/@level"]
+cols = [
+    ["Unlocked", "/#text"],
+]
+
+[[sections]]
+title = "Statistics"
+rows = [
+    ["Games played", "/UCHSave/stats/gamesPlayed/totalGames"],
+    ["Online games", "/UCHSave/stats/gamesPlayed/onlineGames"],
+    ["Jumps", "/UCHSave/stats/playerActions/jumps"],
+    ["Wall jumps", "/UCHSave/stats/playerActions/wallJumps"],
+    ["Coins collected", "/UCHSave/stats/points/coinsCollected"],
+    ["Deaths", "/UCHSave/stats/deaths/totalDeaths"],
+]
