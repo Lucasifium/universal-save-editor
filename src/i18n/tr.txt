@@ -60724,8 +60724,8 @@ SaveSlot<number>.sav from %LOCALAPPDATA%\Kena\Saved\SaveGames. Crystals, Rot, he
 Game screen: crystals, Rot, health upgrades, abilities and hats
 = Oyun ekranı: kristaller, Rot, sağlık geliştirmeleri, yetenekler ve şapkalar
 
-.sav, .savc (campaign), .savh (hot seat), .savm
-= .sav, .savc (sefer), .savh (sırayla oynama), .savm
+.sav, .savc (campaign), .savh (hot seat), .savm; <name>.GM1, .GMC (campaign), .GX1, .GXC
+= .sav, .savc (sefer), .savh (sırayla oynama), .savm; <name>.GM1, .GMC (sefer), .GX1, .GXC
 
 A .sav file from the Save folder of Emperor: Rise of the Middle Kingdom. Set how much money the treasury holds. Close the game first.
 = Emperor: Rise of the Middle Kingdom'ın Save klasöründen bir .sav dosyası. Hazinede ne kadar para olacağını belirleyin. Önce oyunu kapatın.
@@ -82797,9 +82797,6 @@ Game screen: score, stars and hints
 1.tbl, 2.tbl and so on, one file for each player. Score, stars and hints. Close the game first.
 = 1.tbl, 2.tbl ve devamı, her oyuncu için bir dosya. Puan, yıldızlar ve ipuçları. Önce oyunu kapatın.
 
-Sheriff
-= Şerif
-
 Hints
 = İpuçları
 
@@ -82811,9 +82808,6 @@ GameData_Slot0v011.sav from %LOCALAPPDATA%\\CodeVein\\Saved\\SaveGames. Haze, le
 
 Haze
 = Haze
-
-Revenant
-= Revenant
 
 Game screen: gold, amber and experience
 = Oyun ekranı: altın, kehribar ve deneyim
@@ -82832,9 +82826,6 @@ Game screen: the seven skills
 
 SaveSlot_00.sav from %LOCALAPPDATA%\\CallOfCthulhu\\Saved\\SaveGames. Edward Pierce's seven skills, in percent. Close the game first.
 = %LOCALAPPDATA%\\CallOfCthulhu\\Saved\\SaveGames klasöründeki SaveSlot_00.sav. Edward Pierce'ın yedi yeteneği, yüzde olarak. Önce oyunu kapatın.
-
-Investigator
-= Dedektif
 
 Eloquence
 = Hitabet
@@ -83084,3 +83075,9 @@ Shifts
 
 A save from the original game or its expansion (.GM1, .GMC, .GX1 or .GXC), in the GAMES folder of the game. Every player's resources, heroes with their skills, armies and artifacts, and the troops in castles. Close the game first.
 = Oyunun GAMES klasöründeki, orijinal oyuna ait bir kayıt (.GM1, .GMC, .GX1 veya .GXC). Her oyuncunun kaynakları, becerileri, orduları ve artefaktlarıyla kahramanlar ve kalelerdeki birlikler. Önce oyunu kapatın.
+
+%USERPROFILE%\\AppData\\LocalLow\\Brightrock Games\\War for the Overworld
+= %USERPROFILE%\\AppData\\LocalLow\\Brightrock Games\\War for the Overworld
+
+<level>_<date> (no extension; the .meta file beside it holds its name)
+= <bölüm>_<tarih> (uzantısız; adı yanındaki .meta dosyasında yazar)

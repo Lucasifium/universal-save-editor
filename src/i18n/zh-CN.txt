@@ -60685,8 +60685,8 @@ SaveSlot<number>.sav from %LOCALAPPDATA%\Kena\Saved\SaveGames. Crystals, Rot, he
 Game screen: crystals, Rot, health upgrades, abilities and hats
 = 游戏界面：水晶、Rot、生命值升级、能力和帽子
 
-.sav, .savc (campaign), .savh (hot seat), .savm
-= .sav, .savc (战役), .savh (热座), .savm
+.sav, .savc (campaign), .savh (hot seat), .savm; <name>.GM1, .GMC (campaign), .GX1, .GXC
+= .sav, .savc (战役), .savh (热座), .savm; <name>.GM1, .GMC (战役), .GX1, .GXC
 
 A .sav file from the Save folder of Emperor: Rise of the Middle Kingdom. Set how much money the treasury holds. Close the game first.
 = Emperor: Rise of the Middle Kingdom 的 Save 文件夹中的 .sav 文件。设置国库中有多少钱。请先关闭游戏。
@@ -82796,9 +82796,6 @@ Game screen: score, stars and hints
 1.tbl, 2.tbl and so on, one file for each player. Score, stars and hints. Close the game first.
 = 1.tbl、2.tbl 等，每位玩家一个文件。分数、星星和提示。请先关闭游戏。
 
-Sheriff
-= 警长
-
 Hints
 = 提示
 
@@ -82810,9 +82807,6 @@ GameData_Slot0v011.sav from %LOCALAPPDATA%\\CodeVein\\Saved\\SaveGames. Haze, le
 
 Haze
 = Haze
-
-Revenant
-= 吸血鬼
 
 Game screen: gold, amber and experience
 = 游戏界面：金币、琥珀和经验
@@ -82831,9 +82825,6 @@ Game screen: the seven skills
 
 SaveSlot_00.sav from %LOCALAPPDATA%\\CallOfCthulhu\\Saved\\SaveGames. Edward Pierce's seven skills, in percent. Close the game first.
 = %LOCALAPPDATA%\\CallOfCthulhu\\Saved\\SaveGames 中的 SaveSlot_00.sav。爱德华·皮尔斯的七项技能（百分比）。请先关闭游戏。
-
-Investigator
-= 侦探
 
 Eloquence
 = 口才
@@ -83083,3 +83074,9 @@ Shifts
 
 A save from the original game or its expansion (.GM1, .GMC, .GX1 or .GXC), in the GAMES folder of the game. Every player's resources, heroes with their skills, armies and artifacts, and the troops in castles. Close the game first.
 = 原版游戏的存档（.GM1、.GMC、.GX1 或 .GXC），位于游戏的 GAMES 文件夹中。每位玩家的资源，英雄的技能、军队和宝物，以及城堡中的部队。请先关闭游戏。
+
+%USERPROFILE%\\AppData\\LocalLow\\Brightrock Games\\War for the Overworld
+= %USERPROFILE%\\AppData\\LocalLow\\Brightrock Games\\War for the Overworld
+
+<level>_<date> (no extension; the .meta file beside it holds its name)
+= <关卡>_<日期>（无扩展名；名称保存在旁边的 .meta 文件中）

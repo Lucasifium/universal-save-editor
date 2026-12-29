@@ -60729,8 +60729,8 @@ SaveSlot<number>.sav from %LOCALAPPDATA%\Kena\Saved\SaveGames. Crystals, Rot, he
 Game screen: crystals, Rot, health upgrades, abilities and hats
 = Schermata di gioco: cristalli, Rot, potenziamenti della salute, abilità e cappelli
 
-.sav, .savc (campaign), .savh (hot seat), .savm
-= .sav, .savc (campagna), .savh (hot seat), .savm
+.sav, .savc (campaign), .savh (hot seat), .savm; <name>.GM1, .GMC (campaign), .GX1, .GXC
+= .sav, .savc (campagna), .savh (hot seat), .savm; <name>.GM1, .GMC (campagna), .GX1, .GXC
 
 A .sav file from the Save folder of Emperor: Rise of the Middle Kingdom. Set how much money the treasury holds. Close the game first.
 = Un file .sav della cartella Save di Emperor: Rise of the Middle Kingdom. Scegli quanto denaro c'è nel tesoro. Chiudi prima il gioco.
@@ -82802,9 +82802,6 @@ Game screen: score, stars and hints
 1.tbl, 2.tbl and so on, one file for each player. Score, stars and hints. Close the game first.
 = 1.tbl, 2.tbl e così via, un file per giocatore. Punteggio, stelle e suggerimenti. Chiudi prima il gioco.
 
-Sheriff
-= Sceriffo
-
 Hints
 = Suggerimenti
 
@@ -82816,9 +82813,6 @@ GameData_Slot0v011.sav from %LOCALAPPDATA%\\CodeVein\\Saved\\SaveGames. Haze, le
 
 Haze
 = Haze
-
-Revenant
-= Redivivo
 
 Game screen: gold, amber and experience
 = Schermata di gioco: oro, ambra ed esperienza
@@ -82837,9 +82831,6 @@ Game screen: the seven skills
 
 SaveSlot_00.sav from %LOCALAPPDATA%\\CallOfCthulhu\\Saved\\SaveGames. Edward Pierce's seven skills, in percent. Close the game first.
 = SaveSlot_00.sav da %LOCALAPPDATA%\\CallOfCthulhu\\Saved\\SaveGames. Le sette abilità di Edward Pierce, in percentuale. Chiudi prima il gioco.
-
-Investigator
-= Investigatore
 
 Eloquence
 = Eloquenza
@@ -83089,3 +83080,9 @@ Shifts
 
 A save from the original game or its expansion (.GM1, .GMC, .GX1 or .GXC), in the GAMES folder of the game. Every player's resources, heroes with their skills, armies and artifacts, and the troops in castles. Close the game first.
 = Una partita salvata del gioco originale (.GM1, .GMC, .GX1 o .GXC), nella cartella GAMES del gioco. Le risorse di ogni giocatore, gli eroi con abilità, eserciti e artefatti, e le truppe nei castelli. Chiudi prima il gioco.
+
+%USERPROFILE%\\AppData\\LocalLow\\Brightrock Games\\War for the Overworld
+= %USERPROFILE%\\AppData\\LocalLow\\Brightrock Games\\War for the Overworld
+
+<level>_<date> (no extension; the .meta file beside it holds its name)
+= <livello>_<data> (senza estensione; il file .meta accanto ne contiene il nome)

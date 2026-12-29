@@ -60688,8 +60688,8 @@ SaveSlot<number>.sav from %LOCALAPPDATA%\Kena\Saved\SaveGames. Crystals, Rot, he
 Game screen: crystals, Rot, health upgrades, abilities and hats
 = Экран игры: кристаллы, Rot, улучшения здоровья, способности и шляпы
 
-.sav, .savc (campaign), .savh (hot seat), .savm
-= .sav, .savc (кампания), .savh (хотсит), .savm
+.sav, .savc (campaign), .savh (hot seat), .savm; <name>.GM1, .GMC (campaign), .GX1, .GXC
+= .sav, .savc (кампания), .savh (хотсит), .savm; <name>.GM1, .GMC (кампания), .GX1, .GXC
 
 A .sav file from the Save folder of Emperor: Rise of the Middle Kingdom. Set how much money the treasury holds. Close the game first.
 = Файл .sav из папки Save игры Emperor: Rise of the Middle Kingdom. Задайте, сколько денег в казне. Сначала закройте игру.
@@ -82796,9 +82796,6 @@ Game screen: score, stars and hints
 1.tbl, 2.tbl and so on, one file for each player. Score, stars and hints. Close the game first.
 = 1.tbl, 2.tbl и так далее, по одному файлу на игрока. Очки, звёзды и подсказки. Сначала закройте игру.
 
-Sheriff
-= Шериф
-
 Hints
 = Подсказки
 
@@ -82810,9 +82807,6 @@ GameData_Slot0v011.sav from %LOCALAPPDATA%\\CodeVein\\Saved\\SaveGames. Haze, le
 
 Haze
 = Haze
-
-Revenant
-= Ревенант
 
 Game screen: gold, amber and experience
 = Экран игры: золото, янтарь и опыт
@@ -82831,9 +82825,6 @@ Game screen: the seven skills
 
 SaveSlot_00.sav from %LOCALAPPDATA%\\CallOfCthulhu\\Saved\\SaveGames. Edward Pierce's seven skills, in percent. Close the game first.
 = SaveSlot_00.sav из папки %LOCALAPPDATA%\\CallOfCthulhu\\Saved\\SaveGames. Семь навыков Эдварда Пирса в процентах. Сначала закройте игру.
-
-Investigator
-= Сыщик
 
 Eloquence
 = Красноречие
@@ -83083,3 +83074,9 @@ Shifts
 
 A save from the original game or its expansion (.GM1, .GMC, .GX1 or .GXC), in the GAMES folder of the game. Every player's resources, heroes with their skills, armies and artifacts, and the troops in castles. Close the game first.
 = Сохранение оригинальной игры (.GM1, .GMC, .GX1 или .GXC) в папке GAMES игры. Ресурсы каждого игрока, герои с навыками, армиями и артефактами и войска в замках. Сначала закройте игру.
+
+%USERPROFILE%\\AppData\\LocalLow\\Brightrock Games\\War for the Overworld
+= %USERPROFILE%\\AppData\\LocalLow\\Brightrock Games\\War for the Overworld
+
+<level>_<date> (no extension; the .meta file beside it holds its name)
+= <уровень>_<дата> (без расширения; имя хранится в файле .meta рядом)

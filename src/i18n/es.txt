@@ -60725,8 +60725,8 @@ SaveSlot<number>.sav from %LOCALAPPDATA%\Kena\Saved\SaveGames. Crystals, Rot, he
 Game screen: crystals, Rot, health upgrades, abilities and hats
 = Pantalla del juego: cristales, Rot, mejoras de salud, habilidades y sombreros
 
-.sav, .savc (campaign), .savh (hot seat), .savm
-= .sav, .savc (campaña), .savh (turnos en el mismo equipo), .savm
+.sav, .savc (campaign), .savh (hot seat), .savm; <name>.GM1, .GMC (campaign), .GX1, .GXC
+= .sav, .savc (campaña), .savh (turnos en el mismo equipo), .savm; <name>.GM1, .GMC (campaña), .GX1, .GXC
 
 A .sav file from the Save folder of Emperor: Rise of the Middle Kingdom. Set how much money the treasury holds. Close the game first.
 = Un archivo .sav de la carpeta Save de Emperor: Rise of the Middle Kingdom. Elige cuánto dinero hay en el tesoro. Cierra primero el juego.
@@ -82798,9 +82798,6 @@ Game screen: score, stars and hints
 1.tbl, 2.tbl and so on, one file for each player. Score, stars and hints. Close the game first.
 = 1.tbl, 2.tbl, etc., un archivo por jugador. Puntuación, estrellas y pistas. Cierra primero el juego.
 
-Sheriff
-= Sheriff
-
 Hints
 = Pistas
 
@@ -82812,9 +82809,6 @@ GameData_Slot0v011.sav from %LOCALAPPDATA%\\CodeVein\\Saved\\SaveGames. Haze, le
 
 Haze
 = Haze
-
-Revenant
-= Revenant
 
 Game screen: gold, amber and experience
 = Pantalla del juego: oro, ámbar y experiencia
@@ -82833,9 +82827,6 @@ Game screen: the seven skills
 
 SaveSlot_00.sav from %LOCALAPPDATA%\\CallOfCthulhu\\Saved\\SaveGames. Edward Pierce's seven skills, in percent. Close the game first.
 = SaveSlot_00.sav de %LOCALAPPDATA%\\CallOfCthulhu\\Saved\\SaveGames. Las siete habilidades de Edward Pierce, en porcentaje. Cierra primero el juego.
-
-Investigator
-= Investigador
 
 Eloquence
 = Elocuencia
@@ -83000,13 +82991,13 @@ Game screen: score, and the stars, best score and best time of every level
 = Pantalla del juego: puntuación y las estrellas, la mejor puntuación y el mejor tiempo de cada nivel
 
 middle.dat from %APPDATA%\\AlawarEntertainment\\rionix\\RescueTeam4\\profile\\plr000. Your score, and the stars, best score and best time of every level. Three stars are the most a level gives. Close the game first.
-= middle.dat de %APPDATA%\\AlawarEntertainment\\rionix\\RescueTeam4\\profile\\plr000. Tu puntuación y las estrellas, la mejor puntuación y el mejor tiempo de cada nivel. Un nivel da tres estrellas como máximo. Cierra antes el juego.
+= middle.dat de %APPDATA%\\AlawarEntertainment\\rionix\\RescueTeam4\\profile\\plr000. Tu puntuación y las estrellas, la mejor puntuación y el mejor tiempo de cada nivel. Un nivel da tres estrellas como máximo. Cierra primero el juego.
 
 Game screen: money, rank, skill points and health
 = Pantalla del juego: dinero, rango, puntos de habilidad y salud
 
 An .xml save from Documents\\Salvation Prophecy\\Saved Games. Your money, rank, skill points and health. Close the game first.
-= Una partida .xml de Documentos\\Salvation Prophecy\\Saved Games. Tu dinero, rango, puntos de habilidad y salud. Cierra antes el juego.
+= Una partida .xml de Documentos\\Salvation Prophecy\\Saved Games. Tu dinero, rango, puntos de habilidad y salud. Cierra primero el juego.
 
 Ships destroyed
 = Naves destruidas
@@ -83015,7 +83006,7 @@ Game screen: score, and the score and grade of every recipe
 = Pantalla del juego: puntuación, y la puntuación y la nota de cada receta
 
 profiles.xml from C:\\ProgramData\\Fugazo\\Cooking Academy 2. The first profile: its score, and the score and grade of every recipe. Close the game first.
-= profiles.xml de C:\\ProgramData\\Fugazo\\Cooking Academy 2. El primer perfil: su puntuación, y la puntuación y la nota de cada receta. Cierra antes el juego.
+= profiles.xml de C:\\ProgramData\\Fugazo\\Cooking Academy 2. El primer perfil: su puntuación, y la puntuación y la nota de cada receta. Cierra primero el juego.
 
 America
 = América
@@ -83042,13 +83033,13 @@ Game screen: cash and respect points
 = Pantalla del juego: dinero y puntos de respeto
 
 A .sav profile from the savegame folder in the game's folder. The cash and respect points of your career. Close the game first.
-= Un perfil .sav de la carpeta savegame en la carpeta del juego. El dinero y los puntos de respeto de tu carrera. Cierra antes el juego.
+= Un perfil .sav de la carpeta savegame en la carpeta del juego. El dinero y los puntos de respeto de tu carrera. Cierra primero el juego.
 
 Game screen: the oil credits of both sides
 = Pantalla del juego: los créditos de petróleo de ambos bandos
 
 GAME0.SAV to GAME9.SAV from the SURVIVER or EVOLVED folder in KKNDLEVS, in the game's folder. The oil credits of both sides. Close the game first.
-= GAME0.SAV a GAME9.SAV de la carpeta SURVIVER o EVOLVED de KKNDLEVS, en la carpeta del juego. Los créditos de petróleo de ambos bandos. Cierra antes el juego.
+= GAME0.SAV a GAME9.SAV de la carpeta SURVIVER o EVOLVED de KKNDLEVS, en la carpeta del juego. Los créditos de petróleo de ambos bandos. Cierra primero el juego.
 
 Survivors' oil credits
 = Créditos de petróleo de los Survivors
@@ -83060,7 +83051,7 @@ Game screen: the campaign's victory points
 = Pantalla del juego: los puntos de victoria de la campaña
 
 A .twt save from SavedGames in the game's folder. The campaign's victory points, which pay for your fleet. Close the game first.
-= Una partida .twt de SavedGames en la carpeta del juego. Los puntos de victoria de la campaña, con los que pagas tu flota. Cierra antes el juego.
+= Una partida .twt de SavedGames en la carpeta del juego. Los puntos de victoria de la campaña, con los que pagas tu flota. Cierra primero el juego.
 
 Victory points
 = Puntos de victoria
@@ -83069,7 +83060,7 @@ Game screen: the cash of every railroad company
 = Pantalla del juego: el dinero de cada compañía ferroviaria
 
 A saved game (.GAM, or .GM2 in the Second Century, Gold and Platinum editions). The cash of every railroad company. Close the game first.
-= Una partida guardada (.GAM, o .GM2 en las ediciones Second Century, Gold y Platinum). El dinero de cada compañía ferroviaria. Cierra antes el juego.
+= Una partida guardada (.GAM, o .GM2 en las ediciones Second Century, Gold y Platinum). El dinero de cada compañía ferroviaria. Cierra primero el juego.
 
 Company cash
 = Dinero de las compañías
@@ -83078,10 +83069,16 @@ Game screen: open shifts and stars of every restaurant
 = Pantalla del juego: turnos abiertos y estrellas de cada restaurante
 
 lunchprefs.txt from %APPDATA%\\Macromedia\\Director MX 2004\\diner dash_r1a\\Prefs. Which shifts of every restaurant are open and which have their star, for every profile. Close the game first.
-= lunchprefs.txt de %APPDATA%\\Macromedia\\Director MX 2004\\diner dash_r1a\\Prefs. Qué turnos de cada restaurante están abiertos y cuáles tienen su estrella, en cada perfil. Cierra antes el juego.
+= lunchprefs.txt de %APPDATA%\\Macromedia\\Director MX 2004\\diner dash_r1a\\Prefs. Qué turnos de cada restaurante están abiertos y cuáles tienen su estrella, en cada perfil. Cierra primero el juego.
 
 Shifts
 = Turnos
 
 A save from the original game or its expansion (.GM1, .GMC, .GX1 or .GXC), in the GAMES folder of the game. Every player's resources, heroes with their skills, armies and artifacts, and the troops in castles. Close the game first.
 = Una partida guardada del juego original (.GM1, .GMC, .GX1 o .GXC), en la carpeta GAMES del juego. Los recursos de cada jugador, los héroes con sus habilidades, ejércitos y artefactos, y las tropas de los castillos. Cierra primero el juego.
+
+%USERPROFILE%\\AppData\\LocalLow\\Brightrock Games\\War for the Overworld
+= %USERPROFILE%\\AppData\\LocalLow\\Brightrock Games\\War for the Overworld
+
+<level>_<date> (no extension; the .meta file beside it holds its name)
+= <nivel>_<fecha> (sin extensión; el archivo .meta que lo acompaña guarda su nombre)

@@ -60689,8 +60689,8 @@ SaveSlot<number>.sav from %LOCALAPPDATA%\Kena\Saved\SaveGames. Crystals, Rot, he
 Game screen: crystals, Rot, health upgrades, abilities and hats
 = Ekran gry: kryształy, Rot, ulepszenia zdrowia, umiejętności i kapelusze
 
-.sav, .savc (campaign), .savh (hot seat), .savm
-= .sav, .savc (kampania), .savh (gorące krzesła), .savm
+.sav, .savc (campaign), .savh (hot seat), .savm; <name>.GM1, .GMC (campaign), .GX1, .GXC
+= .sav, .savc (kampania), .savh (gorące krzesła), .savm; <name>.GM1, .GMC (kampania), .GX1, .GXC
 
 A .sav file from the Save folder of Emperor: Rise of the Middle Kingdom. Set how much money the treasury holds. Close the game first.
 = Plik .sav z folderu Save gry Emperor: Rise of the Middle Kingdom. Ustaw, ile pieniędzy jest w skarbcu. Najpierw zamknij grę.
@@ -82800,9 +82800,6 @@ Game screen: score, stars and hints
 1.tbl, 2.tbl and so on, one file for each player. Score, stars and hints. Close the game first.
 = 1.tbl, 2.tbl i tak dalej, jeden plik na gracza. Wynik, gwiazdki i podpowiedzi. Najpierw zamknij grę.
 
-Sheriff
-= Szeryf
-
 Hints
 = Podpowiedzi
 
@@ -82814,9 +82811,6 @@ GameData_Slot0v011.sav from %LOCALAPPDATA%\\CodeVein\\Saved\\SaveGames. Haze, le
 
 Haze
 = Haze
-
-Revenant
-= Zjawa
 
 Game screen: gold, amber and experience
 = Ekran gry: złoto, bursztyn i doświadczenie
@@ -82835,9 +82829,6 @@ Game screen: the seven skills
 
 SaveSlot_00.sav from %LOCALAPPDATA%\\CallOfCthulhu\\Saved\\SaveGames. Edward Pierce's seven skills, in percent. Close the game first.
 = SaveSlot_00.sav z folderu %LOCALAPPDATA%\\CallOfCthulhu\\Saved\\SaveGames. Siedem umiejętności Edwarda Pierce'a w procentach. Najpierw zamknij grę.
-
-Investigator
-= Detektyw
 
 Eloquence
 = Elokwencja
@@ -83087,3 +83078,9 @@ Shifts
 
 A save from the original game or its expansion (.GM1, .GMC, .GX1 or .GXC), in the GAMES folder of the game. Every player's resources, heroes with their skills, armies and artifacts, and the troops in castles. Close the game first.
 = Zapis oryginalnej gry (.GM1, .GMC, .GX1 lub .GXC) w folderze GAMES gry. Surowce każdego gracza, bohaterowie z umiejętnościami, armiami i artefaktami oraz wojska w zamkach. Najpierw zamknij grę.
+
+%USERPROFILE%\\AppData\\LocalLow\\Brightrock Games\\War for the Overworld
+= %USERPROFILE%\\AppData\\LocalLow\\Brightrock Games\\War for the Overworld
+
+<level>_<date> (no extension; the .meta file beside it holds its name)
+= <poziom>_<data> (bez rozszerzenia; nazwę zawiera plik .meta obok)

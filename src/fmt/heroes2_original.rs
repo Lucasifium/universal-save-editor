@@ -227,6 +227,12 @@ mod tests {
     }
 
     #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold(KIND, &sample(false, 1), 40);
+        crate::edit_fuzz::edits_hold(KIND, &sample(true, 2), 40);
+    }
+
+    #[test]
     fn cut_files_are_refused() {
         let d = sample(false, 1);
         for n in (0..d.len()).step_by(997).chain([d.len() - 5]) {

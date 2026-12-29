@@ -49,7 +49,7 @@ mod tests {
 
     fn save(gold: i32, hash: &str) -> Vec<u8> {
         let of = |ty: &str| [&fs(ty)[..], &[0; 16]].concat();
-        let fact = |name: &str, value: Vec<u8>| {
+        let named = |name: &str, value: Vec<u8>| {
             let tag = prop("Tag", "StructProperty", &of("GameplayTag"), &[prop("TagName", "NameProperty", &[], &fs(name)), fs("None")].concat());
             [tag, value, fs("None")].concat()
         };
@@ -61,8 +61,8 @@ mod tests {
         let int = |v: i32| prop("Value", "IntProperty", &[], &v.to_le_bytes());
         let tags = prop("Value", "StructProperty", &of("GameplayTagContainer"), &[&1i32.to_le_bytes()[..], &fs("Skins.Default")].concat());
         super::super::packed_tests::file("/Script/Mayhem.MHFactSystemSecuredSave", &[
-            list("IntFacts", "MHIntFact", &[fact("Currency.Gold", int(gold)), fact("Currency.AncientSouls", int(3))]),
-            list("GameplayTagContainerFacts", "MHGameplayContainerFact", &[fact("Cosmetics", tags)]),
+            list("IntFacts", "MHIntFact", &[named("Currency.Gold", int(gold)), named("Currency.AncientSouls", int(3))]),
+            list("GameplayTagContainerFacts", "MHGameplayContainerFact", &[named("Cosmetics", tags)]),
             prop("SaveHash", "StrProperty", &[], &fs(hash)),
         ])
     }

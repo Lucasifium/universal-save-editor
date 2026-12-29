@@ -189,6 +189,11 @@ mod tests {
     }
 
     #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold(KIND, &lzf_compress(&sample()), 40);
+    }
+
+    #[test]
     fn damaged_documents_are_refused() {
         let d = sample();
         for n in 0..d.len() {
