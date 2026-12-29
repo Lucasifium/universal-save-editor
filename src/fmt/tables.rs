@@ -741,6 +741,7 @@ mod tests {
             }
             for s in d[first[0]..].chunks_mut(len).take(count) {
                 fill(&t.checks, s);
+                let only_bags = t.text.lines().all(|l| l.is_empty() || l.starts_with(['!', '@', '&']));
                 // Someone in the first record of a block that leaves out the empty ones.
                 let mut block = 0;
                 for line in t.text.lines() {
@@ -748,6 +749,10 @@ mod tests {
                         block = hex(l.split('|').nth(1)).unwrap_or(0);
                     } else if let Some(l) = line.strip_prefix('?') {
                         s[block + hex(l.split('|').next()).unwrap()] = 1;
+                    } else if let Some(l) = line.strip_prefix('&').filter(|_| only_bags) {
+                        // One of the item with the number 0.
+                        let f: Vec<&str> = l.split('|').collect();
+                        s[hex(Some(f[1])).unwrap() + hex(Some(f[7])).unwrap()] = 1;
                     }
                 }
                 t.sums.iter().for_each(|x| x.write(s, t.big, &t.skip));
