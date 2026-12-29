@@ -1,0 +1,98 @@
+name = "Mega Man Xtreme (Game Boy Color, emulator saves)"
+tab = "X"
+accent = [50, 110, 210]
+kind = "Mega Man Xtreme save"
+markers = ["/Info/Slots in use"]
+subtitle = "A Game Boy Color save from an emulator or a cartridge. You can change health, weapons with their energy, and Sub Tanks."
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Health", "/Slot 1/Health"],
+    ["Max health", "/Slot 1/Max health"],
+    ["Zero energy", "/Slot 1/Zero energy"],
+]
+
+[[tables]]
+title = "Slot 1: weapons"
+path = "/Slot 1/Weapons"
+name = []
+cols = [["Owned", "/Owned"], ["Energy", "/Energy"]]
+
+[[sections]]
+title = "Slot 1: sub tanks"
+rows = [
+    ["Tank 1", "/Slot 1/Sub Tanks/Tank 1"],
+    ["Tank 2", "/Slot 1/Sub Tanks/Tank 2"],
+    ["Tank 3", "/Slot 1/Sub Tanks/Tank 3"],
+    ["Tank 4", "/Slot 1/Sub Tanks/Tank 4"],
+]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Health", "/Slot 2/Health"],
+    ["Max health", "/Slot 2/Max health"],
+    ["Zero energy", "/Slot 2/Zero energy"],
+]
+
+[[tables]]
+title = "Slot 2: weapons"
+path = "/Slot 2/Weapons"
+name = []
+cols = [["Owned", "/Owned"], ["Energy", "/Energy"]]
+
+[[sections]]
+title = "Slot 2: sub tanks"
+rows = [
+    ["Tank 1", "/Slot 2/Sub Tanks/Tank 1"],
+    ["Tank 2", "/Slot 2/Sub Tanks/Tank 2"],
+    ["Tank 3", "/Slot 2/Sub Tanks/Tank 3"],
+    ["Tank 4", "/Slot 2/Sub Tanks/Tank 4"],
+]
+
+[[sections]]
+title = "Slot 3"
+rows = [
+    ["Health", "/Slot 3/Health"],
+    ["Max health", "/Slot 3/Max health"],
+    ["Zero energy", "/Slot 3/Zero energy"],
+]
+
+[[tables]]
+title = "Slot 3: weapons"
+path = "/Slot 3/Weapons"
+name = []
+cols = [["Owned", "/Owned"], ["Energy", "/Energy"]]
+
+[[sections]]
+title = "Slot 3: sub tanks"
+rows = [
+    ["Tank 1", "/Slot 3/Sub Tanks/Tank 1"],
+    ["Tank 2", "/Slot 3/Sub Tanks/Tank 2"],
+    ["Tank 3", "/Slot 3/Sub Tanks/Tank 3"],
+    ["Tank 4", "/Slot 3/Sub Tanks/Tank 4"],
+]
+
+[[sections]]
+title = "Slot 4"
+rows = [
+    ["Health", "/Slot 4/Health"],
+    ["Max health", "/Slot 4/Max health"],
+    ["Zero energy", "/Slot 4/Zero energy"],
+]
+
+[[tables]]
+title = "Slot 4: weapons"
+path = "/Slot 4/Weapons"
+name = []
+cols = [["Owned", "/Owned"], ["Energy", "/Energy"]]
+
+[[sections]]
+title = "Slot 4: sub tanks"
+rows = [
+    ["Tank 1", "/Slot 4/Sub Tanks/Tank 1"],
+    ["Tank 2", "/Slot 4/Sub Tanks/Tank 2"],
+    ["Tank 3", "/Slot 4/Sub Tanks/Tank 3"],
+    ["Tank 4", "/Slot 4/Sub Tanks/Tank 4"],
+]

@@ -1,0 +1,16 @@
+!kind|Mega Man Xtreme 2 save
+!size|2000
+!slots|40|4
+!text|3c|RSE
+!any|0|20
+!sum|u8|u8|0|3b|3f
+!copy|100|40
+Energy>Zero|11|u8|0..28
+Energy>Ray Claw|13|u8:0:6|0..28
+Energy>Marine Tornado|14|u8:0:6|0..28
+Energy>Tri-Thunder|15|u8:0:6|0..28
+Energy>Fire Wave|16|u8:0:6|0..28
+Energy>Strike Chain|17|u8:0:6|0..28
+Energy>Bomb Bee|18|u8:0:6|0..28
+Energy>Sonic Slicer|19|u8:0:6|0..28
+Energy>Tornado Fang|1a|u8:0:6|0..28

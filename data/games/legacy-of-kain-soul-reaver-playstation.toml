@@ -1,0 +1,39 @@
+name = "Legacy of Kain: Soul Reaver (PlayStation)"
+tab = "Raziel"
+accent = [60, 90, 150]
+kind = "Soul Reaver (PlayStation) save"
+markers = ["/Raziel/Health level", "/Glyphs"]
+subtitle = "A PlayStation save (memory card, .mcs, .psx or .psv). You can change health, glyph power, abilities and glyphs."
+
+[[sections]]
+title = "Raziel"
+rows = [
+    ["Health level", "/Raziel/Health level"],
+    ["Health pieces", "/Raziel/Health pieces"],
+    ["Glyph power", "/Raziel/Glyph power"],
+    ["Max glyph power", "/Raziel/Max glyph power"],
+]
+
+[[sections]]
+title = "Abilities"
+rows = [
+    ["Pass Through Barriers", "/Abilities/Pass Through Barriers"],
+    ["Wall Crawling", "/Abilities/Wall Crawling"],
+    ["Force Projectile", "/Abilities/Force Projectile"],
+    ["Soul Reaver", "/Abilities/Soul Reaver"],
+    ["Swim", "/Abilities/Swim"],
+    ["Constrict", "/Abilities/Constrict"],
+    ["Fire Reaver", "/Abilities/Fire Reaver"],
+]
+
+[[sections]]
+title = "Glyphs"
+rows = [
+    ["Force", "/Glyphs/Force"],
+    ["Stone", "/Glyphs/Stone"],
+    ["Sound", "/Glyphs/Sound"],
+    ["Water", "/Glyphs/Water"],
+    ["Sunlight", "/Glyphs/Sunlight"],
+    ["Fire", "/Glyphs/Fire"],
+    ["Shift", "/Glyphs/Shift"],
+]

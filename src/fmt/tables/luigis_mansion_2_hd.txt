@@ -1,0 +1,31 @@
+!kind|Luigi's Mansion 2 HD save
+!size|f44
+!is|4|7b0c2749
+!is|1e|a5ebaa3d
+!crc32|4|1a|0|a829b1e0
+!crc32|1e|f44|1a|6592ccd8
+@grades|0=Bronze|1=Silver|2=Gold
+General>Treasure|ebd|u32|0..999999|b
+General>Dark-Light level|ec9|u8|1..3
+General>Poltergust level|ecb|u8|1..3
+General>Super Poltergust|ecd|b0|
+ScareScraper>Endless Hunter|f35|b0|
+ScareScraper>Endless Rush|f36|b0|
+ScareScraper>Endless Polterpup|f37|b0|
+ScareScraper>Endless Surprise|f38|b0|
+ScareScraper>Surprise mode|f39|b0|
+%Grades|89e|1|A-1=0|A-2=1|A-3=2|A-4=3|A-5=4|A-Boss=5|A-Bonus=7|B-1=10|B-2=11|B-3=12|B-4=13|B-5=14|B-Boss=15|B-Bonus=18|C-1=20|C-2=21|C-3=22|C-4=23|C-5=24|C-Boss=25|C-Bonus=27|D-1=30|D-2=31|D-3=32|D-Boss=35|D-Bonus=38|E-1=40|E-2=41|E-3=42|E-4=43|E-5=44|E-Boss=46|E-Bonus=49|King Boo=50
+Best|0|u8|@grades
+%
+%Boos|916|1|A-1=0|A-2=1|A-3=2|A-4=3|A-5=4|B-1=10|B-2=11|B-3=12|B-4=13|B-5=14|C-1=20|C-2=21|C-3=22|C-4=23|C-5=24|D-1=30|D-2=31|D-3=32|E-1=40|E-2=41|E-3=42|E-4=43|E-5=44
+Caught|0|b0|
+%
+%Ghosts|c22|1|Greenie=12|Slammer=1|Hider=9|Sneaker=24|Creeper=6|Sister Melinda=26|Sister Belinda=27|Sister Herlinda=28|Gobber=7|Boffin=15|Strong Greenie=13|Strong Slammer=2|Strong Hider=10|Strong Sneaker=25|Strong Gobber=8|Grouchy Possessor=19|Harsh Possessor=20|Overset Possessor=21|Scornful Possessor=22|Tough Possessor=23|Boffin Elder=16|Strong Boffin=17|Gold Greenie=14|Polterpup (story)=3|Polterpups (tower)=4|Big Polterpups=5|The Brain=18
+Caught|0|u8|0..99
+%
+%Tower ghosts|d0f|1|Bomb Brothers=40|Scarab Nabber=41|Terrible Teleporter=42|Primordial Goo=43|Creeper Creator=44|Fright Knight=0|Snug Thug=1|Sleek Sneaker=2|Tether Jacket=3|Spectral Sloth=4|Blue Pimpernel=5|Sunflower=6|Pink Zinnia=7|Violet=8|Daisy=9|Melon-choly=10|Aweberry=11|Scorn=12|Fright Egg=13|Terrorange=14|Spooky Spook=15|Scars=16|Skoul=17|Jack-goo'-lantern=18|Blimp Reaper=19|Dreadonfly=20|Shadybird=21|Terrorfly=22|Blobberfly=23|Grumble Bee=24|Horrorca=25|Clown Fishy=26|Shriek Shark=27|Pondguin=28|Snapper=29|Bad-minton=30|American Footbrawl=31|Tennis Menace=32|Goolf=33|Ball Hog=34|Maligator=35|Banegal=36|Zebrawl=37|Leoprank=38|Full Moo=39
+In the vault|0|b1|
+Caught|2d|u8|0..99
+%
+%Gems|e1d|1|Gloomy Manor, gem 1=7|Gloomy Manor, gem 2=11|Gloomy Manor, gem 3=0|Gloomy Manor, gem 4=3|Gloomy Manor, gem 5=2|Gloomy Manor, gem 6=6|Gloomy Manor, gem 7=10|Gloomy Manor, gem 8=8|Gloomy Manor, gem 9=4|Gloomy Manor, gem 10=1|Gloomy Manor, gem 11=9|Gloomy Manor, gem 12=12|Gloomy Manor, gem 13=5|Haunted Towers, gem 1=20|Haunted Towers, gem 2=24|Haunted Towers, gem 3=13|Haunted Towers, gem 4=16|Haunted Towers, gem 5=15|Haunted Towers, gem 6=19|Haunted Towers, gem 7=23|Haunted Towers, gem 8=21|Haunted Towers, gem 9=17|Haunted Towers, gem 10=14|Haunted Towers, gem 11=22|Haunted Towers, gem 12=25|Haunted Towers, gem 13=18|Old Clockworks, gem 1=33|Old Clockworks, gem 2=37|Old Clockworks, gem 3=26|Old Clockworks, gem 4=29|Old Clockworks, gem 5=28|Old Clockworks, gem 6=32|Old Clockworks, gem 7=36|Old Clockworks, gem 8=34|Old Clockworks, gem 9=30|Old Clockworks, gem 10=27|Old Clockworks, gem 11=35|Old Clockworks, gem 12=38|Old Clockworks, gem 13=31|Secret Mine, gem 1=46|Secret Mine, gem 2=50|Secret Mine, gem 3=39|Secret Mine, gem 4=42|Secret Mine, gem 5=41|Secret Mine, gem 6=45|Secret Mine, gem 7=49|Secret Mine, gem 8=47|Secret Mine, gem 9=43|Secret Mine, gem 10=40|Secret Mine, gem 11=48|Secret Mine, gem 12=51|Secret Mine, gem 13=44|Treacherous Mansion, gem 1=59|Treacherous Mansion, gem 2=63|Treacherous Mansion, gem 3=52|Treacherous Mansion, gem 4=55|Treacherous Mansion, gem 5=54|Treacherous Mansion, gem 6=58|Treacherous Mansion, gem 7=62|Treacherous Mansion, gem 8=60|Treacherous Mansion, gem 9=56|Treacherous Mansion, gem 10=53|Treacherous Mansion, gem 11=61|Treacherous Mansion, gem 12=64|Treacherous Mansion, gem 13=57
+Found|0|b0|

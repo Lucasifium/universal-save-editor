@@ -475,6 +475,8 @@ pub mod prodeus;
 pub mod khcom;
 pub mod fe7;
 pub mod mmbn;
+pub mod mega_man_zero_zx;
+pub mod soul_reaver_ps1;
 pub mod tactics_ogre_ps1;
 pub mod gt3;
 pub mod fe9;
@@ -1578,6 +1580,16 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if mmbn::looks(d) {
         if let Ok(t) = mmbn::parse(d) {
+            return Some(t);
+        }
+    }
+    if mega_man_zero_zx::looks(d) {
+        if let Ok(t) = mega_man_zero_zx::parse(d) {
+            return Some(t);
+        }
+    }
+    if soul_reaver_ps1::looks(d) {
+        if let Ok(t) = soul_reaver_ps1::parse(d) {
             return Some(t);
         }
     }
