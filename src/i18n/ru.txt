@@ -73204,6 +73204,78 @@ Game screen: money, crystals and skill levels
 data (in your profile folder)
 = data (в папке профиля)
 
+SaveFile.es3. The credits held in each of the game's stored saves. Close the game first.
+= SaveFile.es3. Кредиты в каждом сохранении игры. Сначала закройте игру.
+
+Save 8
+= Сохранение 8
+
+Save 9
+= Сохранение 9
+
+Save 10
+= Сохранение 10
+
+Chapter 6
+= Глава 6
+
+Chapter 7
+= Глава 7
+
+Chapter 8
+= Глава 8
+
+Chapter 9
+= Глава 9
+
+Chapter 10
+= Глава 10
+
+Chapter 11
+= Глава 11
+
+savedata_01.dat and the other save slots. Food, water, oxygen and each family member's health and stats. Close the game first.
+= savedata_01.dat и другие слоты. Еда, вода, кислород, здоровье и характеристики каждого члена семьи. Сначала закройте игру.
+
+Desperate meat
+= Мясо на крайний случай
+
+Spider-Man
+= Человек-паук
+
+The game0.ini style save files of the 2004 PC game. Health, hero points for each chapter and collection points. Close the game first.
+= Сохранения вида game0.ini из игры для ПК 2004 года. Здоровье, очки героя в каждой главе и очки коллекции. Сначала закройте игру.
+
+Collection points
+= Очки коллекции
+
+GAMESTATE save files. Level, experience, skill points, the skill trees, and which weapons and skins are unlocked. Close the game first.
+= Файлы сохранений GAMESTATE. Уровень, опыт, очки навыков, деревья навыков, открытое оружие и облики. Сначала закройте игру.
+
+Light attacks
+= Лёгкие атаки
+
+Heavy attacks
+= Тяжёлые атаки
+
+Standard weapons
+= Обычное оружие
+
+Skins
+= Облики
+
+Game screen: the credits in each stored save
+= Экран игры: кредиты в каждом сохранении
+
+Game screen: food, water, oxygen and each family member's health and stats
+= Экран игры: еда, вода, кислород, здоровье и характеристики каждого члена семьи
+
+Game screen: health, collection points and the hero points of each chapter
+= Экран игры: здоровье, очки коллекции и очки героя в каждой главе
+
+Game screen: level, experience, skill points, skill trees, weapons and skins
+= Экран игры: уровень, опыт, очки и деревья навыков, оружие и облики
+
 The PlayStation 2 save.
 = Сохранение для PlayStation 2.
 

@@ -73206,6 +73206,78 @@ Game screen: money, crystals and skill levels
 data (in your profile folder)
 = data（プロフィールフォルダー内）
 
+SaveFile.es3. The credits held in each of the game's stored saves. Close the game first.
+= SaveFile.es3。ゲームの各セーブのクレジット。先にゲームを終了してください。
+
+Save 8
+= セーブ 8
+
+Save 9
+= セーブ 9
+
+Save 10
+= セーブ 10
+
+Chapter 6
+= チャプター 6
+
+Chapter 7
+= チャプター 7
+
+Chapter 8
+= チャプター 8
+
+Chapter 9
+= チャプター 9
+
+Chapter 10
+= チャプター 10
+
+Chapter 11
+= チャプター 11
+
+savedata_01.dat and the other save slots. Food, water, oxygen and each family member's health and stats. Close the game first.
+= savedata_01.dat と他のセーブスロット。食料、水、酸素、家族それぞれの体力と能力値。先にゲームを終了してください。
+
+Desperate meat
+= 非常用の肉
+
+Spider-Man
+= Spider-Man
+
+The game0.ini style save files of the 2004 PC game. Health, hero points for each chapter and collection points. Close the game first.
+= 2004年のPC版の game0.ini などのセーブ。体力、各チャプターのヒーローポイント、収集ポイント。先にゲームを終了してください。
+
+Collection points
+= 収集ポイント
+
+GAMESTATE save files. Level, experience, skill points, the skill trees, and which weapons and skins are unlocked. Close the game first.
+= GAMESTATE セーブファイル。レベル、経験値、スキルポイント、スキルツリー、解放済みの武器とスキン。先にゲームを終了してください。
+
+Light attacks
+= 弱攻撃
+
+Heavy attacks
+= 強攻撃
+
+Standard weapons
+= 通常武器
+
+Skins
+= スキン
+
+Game screen: the credits in each stored save
+= ゲーム画面：各セーブのクレジット
+
+Game screen: food, water, oxygen and each family member's health and stats
+= ゲーム画面：食料、水、酸素、家族それぞれの体力と能力値
+
+Game screen: health, collection points and the hero points of each chapter
+= ゲーム画面：体力、収集ポイント、各チャプターのヒーローポイント
+
+Game screen: level, experience, skill points, skill trees, weapons and skins
+= ゲーム画面：レベル、経験値、スキルポイント、スキルツリー、武器、スキン
+
 The PlayStation 2 save.
 = PlayStation 2 のセーブです。
 

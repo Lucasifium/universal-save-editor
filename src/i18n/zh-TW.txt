@@ -73202,6 +73202,78 @@ Game screen: money, crystals and skill levels
 data (in your profile folder)
 = data（位於玩家檔案資料夾）
 
+SaveFile.es3. The credits held in each of the game's stored saves. Close the game first.
+= SaveFile.es3。遊戲中每個存檔的點數。請先關閉遊戲。
+
+Save 8
+= 存檔 8
+
+Save 9
+= 存檔 9
+
+Save 10
+= 存檔 10
+
+Chapter 6
+= 第 6 章
+
+Chapter 7
+= 第 7 章
+
+Chapter 8
+= 第 8 章
+
+Chapter 9
+= 第 9 章
+
+Chapter 10
+= 第 10 章
+
+Chapter 11
+= 第 11 章
+
+savedata_01.dat and the other save slots. Food, water, oxygen and each family member's health and stats. Close the game first.
+= savedata_01.dat 和其他存檔位。食物、水、氧氣，以及每位家庭成員的生命值和屬性。請先關閉遊戲。
+
+Desperate meat
+= 應急肉
+
+Spider-Man
+= 蜘蛛人
+
+The game0.ini style save files of the 2004 PC game. Health, hero points for each chapter and collection points. Close the game first.
+= 2004 年 PC 版遊戲的 game0.ini 類存檔。生命值、各章節的英雄點數和收集點數。請先關閉遊戲。
+
+Collection points
+= 收集點數
+
+GAMESTATE save files. Level, experience, skill points, the skill trees, and which weapons and skins are unlocked. Close the game first.
+= GAMESTATE 存檔檔案。等級、經驗、技能點、技能樹，以及已解鎖的武器和外觀。請先關閉遊戲。
+
+Light attacks
+= 輕攻擊
+
+Heavy attacks
+= 重攻擊
+
+Standard weapons
+= 普通武器
+
+Skins
+= 外觀
+
+Game screen: the credits in each stored save
+= 遊戲畫面：每個存檔的點數
+
+Game screen: food, water, oxygen and each family member's health and stats
+= 遊戲畫面：食物、水、氧氣，以及每位家庭成員的生命值和屬性
+
+Game screen: health, collection points and the hero points of each chapter
+= 遊戲畫面：生命值、收集點數和各章節的英雄點數
+
+Game screen: level, experience, skill points, skill trees, weapons and skins
+= 遊戲畫面：等級、經驗、技能點、技能樹、武器和外觀
+
 The PlayStation 2 save.
 = PlayStation 2 存檔。
 

@@ -73205,6 +73205,78 @@ Game screen: money, crystals and skill levels
 data (in your profile folder)
 = data (dans votre dossier de profil)
 
+SaveFile.es3. The credits held in each of the game's stored saves. Close the game first.
+= SaveFile.es3. Les crédits de chaque sauvegarde du jeu. Fermez d'abord le jeu.
+
+Save 8
+= Sauvegarde 8
+
+Save 9
+= Sauvegarde 9
+
+Save 10
+= Sauvegarde 10
+
+Chapter 6
+= Chapitre 6
+
+Chapter 7
+= Chapitre 7
+
+Chapter 8
+= Chapitre 8
+
+Chapter 9
+= Chapitre 9
+
+Chapter 10
+= Chapitre 10
+
+Chapter 11
+= Chapitre 11
+
+savedata_01.dat and the other save slots. Food, water, oxygen and each family member's health and stats. Close the game first.
+= savedata_01.dat et les autres emplacements. Nourriture, eau, oxygène, santé et caractéristiques de chaque membre de la famille. Fermez d'abord le jeu.
+
+Desperate meat
+= Viande de dernier recours
+
+Spider-Man
+= Spider-Man
+
+The game0.ini style save files of the 2004 PC game. Health, hero points for each chapter and collection points. Close the game first.
+= Les sauvegardes du type game0.ini du jeu PC de 2004. Santé, points de héros de chaque chapitre et points de collection. Fermez d'abord le jeu.
+
+Collection points
+= Points de collection
+
+GAMESTATE save files. Level, experience, skill points, the skill trees, and which weapons and skins are unlocked. Close the game first.
+= Les sauvegardes GAMESTATE. Niveau, expérience, points de compétence, arbres de compétences, armes et apparences débloquées. Fermez d'abord le jeu.
+
+Light attacks
+= Attaques légères
+
+Heavy attacks
+= Attaques lourdes
+
+Standard weapons
+= Armes standard
+
+Skins
+= Apparences
+
+Game screen: the credits in each stored save
+= Écran de jeu : les crédits de chaque sauvegarde
+
+Game screen: food, water, oxygen and each family member's health and stats
+= Écran de jeu : nourriture, eau, oxygène, santé et caractéristiques de chaque membre de la famille
+
+Game screen: health, collection points and the hero points of each chapter
+= Écran de jeu : santé, points de collection et points de héros de chaque chapitre
+
+Game screen: level, experience, skill points, skill trees, weapons and skins
+= Écran de jeu : niveau, expérience, points et arbres de compétences, armes et apparences
+
 The PlayStation 2 save.
 = La sauvegarde PlayStation 2.
 
