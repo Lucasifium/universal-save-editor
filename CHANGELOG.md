@@ -2,6 +2,21 @@
 
 ## Unreleased
 
+- New console game: Hyrule Warriors (rupees, characters, materials and adventure map items).
+- New console game: Hyrule Warriors: Definitive Edition (rupees, characters and materials).
+- New console game: Hyrule Warriors Legends (rupees, characters and materials).
+- New console game: Final Fantasy Explorers (gil, crystal points, items, atmaliths and materials).
+- New console game: Grand Theft Auto 2 on the Dreamcast (cash, lives, health and ammo).
+- New console game: Hoyle Casino on the Dreamcast (bankroll).
+- New console game: inFAMOUS (experience points).
+- New console game: Gravity Rush 2 (precious gems and mining sites).
+- New console game: FAST RMX (vehicles, cups and online points).
+- New console game: Garfield Kart: Furious Racing on the Switch (puzzle pieces).
+- New console game: Fight of Gods (skins).
+- New console game: Just Shapes & Beats (story, Lost Chapter and party mode).
+- New console game: Kantai Collection Kai (supplies).
+- New console game: Kingdom Hearts HD 1.5+2.5 ReMIX on the PS4 (Kingdom Hearts and Kingdom Hearts II).
+- New console game: Hotline Miami 2: Wrong Number on the PS Vita (scenes and high scores).
 - New game: Battlestations: Pacific (difficulty, and the best score of every mission).
 - New game: Clutch (money).
 - New game: Sword Coast Legends (gold, and the experience, health and attributes of the hero and companions).

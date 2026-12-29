@@ -1,0 +1,6 @@
+!kind|Hoyle Casino save
+!size|1800
+!text|10|Hoyle Casino
+!is|6a2|480059004c0043004100530049004e004f00300030003000
+Player>Bankroll|8b8|u32|0..999999999
+Player>Cents|8bc|u32|0..99

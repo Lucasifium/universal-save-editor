@@ -1,0 +1,5 @@
+!kind|inFAMOUS save
+!size|8000
+!big
+!is|0|0000002e0000000344354000
+Player>Experience points|c|u32|0..99999999
