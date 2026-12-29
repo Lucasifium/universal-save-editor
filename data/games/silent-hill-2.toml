@@ -1,0 +1,33 @@
+name = "Silent Hill 2 (2024)"
+tab = "Inventory"
+accent = [150, 130, 110]
+kind = "Silent Hill 2 save"
+markers = ["/James/Health"]
+subtitle = '''SaveGameData files from %LOCALAPPDATA%\SilentHill2\Saved\SaveGames. Health, drinks, syringes and ammunition. You can change an amount once you have picked up at least one. Close the game first.'''
+tiles = [
+    ["Health", "/James/Health"],
+    ["Health drinks", "/Supplies/Health drinks"],
+    ["Syringes", "/Supplies/Syringes"],
+]
+
+[[sections]]
+title = "James"
+rows = [["Health", "/James/Health"]]
+
+[[sections]]
+title = "Supplies"
+rows = [
+    ["Health drinks", "/Supplies/Health drinks"],
+    ["Syringes", "/Supplies/Syringes"],
+    ["Handgun ammo", "/Supplies/Handgun ammo"],
+    ["Shotgun shells", "/Supplies/Shotgun shells"],
+    ["Rifle ammo", "/Supplies/Rifle ammo"],
+]
+
+[[sections]]
+title = "Loaded"
+rows = [
+    ["Pistol", "/Loaded/Pistol"],
+    ["Shotgun", "/Loaded/Shotgun"],
+    ["Rifle", "/Loaded/Rifle"],
+]

@@ -1,9 +1,0 @@
-!kind|Mega Man Zero 3 save
-!size|10000
-!slots|aaa|5
-!text|0|INTI
-!is|8|50020000
-!sum|u32|u8|10|260|4
-!copy|3ffc|260
-Lives|1c4|u8|0..9
-E-Crystals|21a|u16|0..9999|24a

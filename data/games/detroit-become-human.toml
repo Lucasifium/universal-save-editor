@@ -1,0 +1,68 @@
+name = "Detroit: Become Human"
+tab = "Story"
+accent = [60, 140, 200]
+kind = "Detroit: Become Human save"
+markers = ["/File"]
+subtitle = '''Saves from Saved Games\Quantic Dream\Detroit Become Human. A checkpoint has how the characters get along, from -100 to 100, and what has happened so far. Options.qdsav has the Extras menu and the magazines you have read. Close the game first.'''
+tiles = [
+    ["Bonus points", "/Extras/Bonus points"],
+    ["Connor and Hank", "/Relationships/Connor and Hank"],
+    ["Kara and Alice", "/Relationships/Kara and Alice"],
+]
+
+[[sections]]
+title = "Relationships"
+rows = [
+    ["Connor: software instability", "/Relationships/Connor: software instability"],
+    ["Connor and Hank", "/Relationships/Connor and Hank"],
+    ["Connor and Amanda", "/Relationships/Connor and Amanda"],
+    ["Kara and Alice", "/Relationships/Kara and Alice"],
+    ["Kara and Luther", "/Relationships/Kara and Luther"],
+    ["Markus and North", "/Relationships/Markus and North"],
+    ["Markus and Josh", "/Relationships/Markus and Josh"],
+    ["Markus and Simon", "/Relationships/Markus and Simon"],
+    ["Markus: standing in Jericho", "/Relationships/Markus: standing in Jericho"],
+    ["Public opinion", "/Relationships/Public opinion"],
+]
+
+[[sections]]
+title = "Extras"
+rows = [
+    ["Bonus points", "/Extras/Bonus points"],
+    ["Bonus points spent", "/Extras/Bonus points spent"],
+]
+
+[[tables]]
+title = "Gallery"
+path = "/Gallery"
+cols = [["State", "/State"]]
+names = [["#", "Picture {0}"]]
+
+[[tables]]
+title = "Artwork"
+path = "/Artwork"
+cols = [["State", "/State"]]
+names = [["#", "Artwork {0}"]]
+
+[[tables]]
+title = "Making of"
+path = "/Making of"
+cols = [["State", "/State"]]
+names = [["#", "Video {0}"]]
+
+[[tables]]
+title = "Soundtrack"
+path = "/Soundtrack"
+cols = [["State", "/State"]]
+names = [["#", "Track {0}"]]
+
+[[tables]]
+title = "Magazines"
+path = "/Magazines"
+cols = [["Read", "/Read"]]
+names = [["#", "Magazine {0}"]]
+
+[[lists]]
+title = "Story"
+path = "/Story"
+shape = "map"
