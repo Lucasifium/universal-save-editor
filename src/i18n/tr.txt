@@ -39612,9 +39612,6 @@ Opens as JSON (with its byte-order mark kept): the session in each slot, every v
 Opens as JSON, every value by name. The save's XOR encryption is removed and put back on save
 = JSON olarak açılır, her değer adıyla. Kaydın XOR şifrelemesi çıkarılır ve kaydederken geri konur
 
-Opens as JSON: gold nuggets, meta bonuses, achievements, characters and stats, every value by name. The save's XOR encryption is removed and put back on save
-= JSON olarak açılır: altın külçeler, meta bonuslar, başarımlar, karakterler ve istatistikler, her değer adıyla. Kaydın XOR şifrelemesi çıkarılır ve kaydederken geri konur
-
 Opens as JSON: goods in storage, reputation and impatience, hostility, the year and season, orders and hearths in Save.save; food stockpiles, machinery, artifacts and the Smoldering City level in MetaSave.save. Every value by name; the game's own backups are left alone
 = JSON olarak açılır: Save.save içinde depodaki mallar, itibar ve sabırsızlık, düşmanlık, yıl ve mevsim, siparişler ve ocaklar; MetaSave.save içinde yiyecek stokları, makineler, eserler ve Smoldering City seviyesi. Her değer adıyla; oyunun kendi yedeklerine dokunulmaz
 
@@ -70104,6 +70101,186 @@ Hardest finished in co-op
 Game screen: which chapters are unlocked in chapter select, with the hardest difficulty finished in each
 = Oyun ekranı: bölüm seçiminde hangi bölümlerin açık olduğu ve her birinde bitirilen en yüksek zorluk
 
+Game screen: the cash of your career
+= Oyun ekranı: kariyerindeki para
+
+<profile> from Documents\\NFS Carbon\\<profile>. The cash of your career. Close the game first.
+= Documents\NFS Carbon\<profile> içindeki <profile>. Kariyerindeki para. Önce oyunu kapatın.
+
+Game screen: the character's level, the number of items in every bag slot, and the level of tools, weapons and armour
+= Oyun ekranı: karakterin seviyesi, çantadaki her yuvadaki eşya sayısı ve aletlerin, silahların ve zırhın seviyesi
+
+Player_Local.sav from %LOCALAPPDATA%\\Everwind\\Saved\\SaveGames\\<slot>. The character's level, the number of items in every bag slot, and the level of tools, weapons and armour. Close the game first.
+= %LOCALAPPDATA%\Everwind\Saved\SaveGames\<slot> içindeki Player_Local.sav. Karakterin seviyesi, çantadaki her yuvadaki eşya sayısı ve aletlerin, silahların ve zırhın seviyesi. Önce oyunu kapatın.
+
+Game screen: Goth, the union level, Chariot Tarot turns, the regard of every faction, the level and loyalty of each unit, and the count of consumables, magic, marks, materials, charms and equipment
+= Oyun ekranı: Goth, birlik seviyesi, Savaş Arabası Tarotu turları, her grubun saygısı, her birimin seviyesi ve sadakati ile sarf malzemeleri, büyüler, nişanlar, malzemeler, tılsımlar ve ekipman sayısı
+
+GAME-<number>.SAV from Documents\\My Games\\Tactics Ogre Reborn\\Steam\\<number>. Goth, the union level, Chariot Tarot turns, the regard of every faction, the level and loyalty of each unit, and the count of consumables, magic, marks, materials, charms and equipment. Close the game first.
+= Documents\My Games\Tactics Ogre Reborn\Steam\<number> içindeki GAME-<number>.SAV. Goth, birlik seviyesi, Savaş Arabası Tarotu turları, her grubun saygısı, her birimin seviyesi ve sadakati ile sarf malzemeleri, büyüler, nişanlar, malzemeler, tılsımlar ve ekipman sayısı. Önce oyunu kapatın.
+
+Game screen: money, casino coupons, the competition, collection, social and discovery points, and the upgrades of every car
+= Oyun ekranı: para, kumarhane kuponları, yarışma, koleksiyon, sosyal ve keşif puanları ile her arabanın yükseltmeleri
+
+DATA from Documents\\Eden Games\\Test Drive Unlimited 2\\savegame\\<profile>\\PLAYERSAVE. Money, casino coupons, the competition, collection, social and discovery points, and the upgrades of every car. Close the game first.
+= Documents\Eden Games\Test Drive Unlimited 2\savegame\<profile>\PLAYERSAVE içindeki DATA. Para, kumarhane kuponları, yarışma, koleksiyon, sosyal ve keşif puanları ile her arabanın yükseltmeleri. Önce oyunu kapatın.
+
+Game screen: Source, upgrade and talent points, crafting materials, rare materials and charm parts
+= Oyun ekranı: Kaynak, yükseltme ve yetenek puanları, üretim malzemeleri, nadir malzemeler ve tılsım parçaları
+
+slot-<n>_<name>-persi-global from Steam\\userdata\\<account>\\3669870\\remote. Source, upgrade and talent points, crafting materials, rare materials and charm parts. Close the game first.
+= Steam\userdata\<account>\3669870\remote içindeki slot-<n>_<name>-persi-global. Kaynak, yükseltme ve yetenek puanları, üretim malzemeleri, nadir malzemeler ve tılsım parçaları. Önce oyunu kapatın.
+
+Game screen: the Crystals, Primordial Seeds, Imbued Fruits and Radiance level of each slot
+= Oyun ekranı: her yuvadaki kristaller, ilksel tohumlar, işlenmiş meyveler ve ışıltı seviyesi
+
+Save.bin from %LOCALAPPDATA%\\Absolum_SaveGame_Steam\\<account>. The Crystals, Primordial Seeds, Imbued Fruits and Radiance level of each slot. Close the game first.
+= %LOCALAPPDATA%\Absolum_SaveGame_Steam\<account> içindeki Save.bin. Her yuvadaki kristaller, ilksel tohumlar, işlenmiş meyveler ve ışıltı seviyesi. Önce oyunu kapatın.
+
+Game screen: gold, amrita, the number of consumables, ammunition and smithing materials you carry or keep in the storehouse, and the level of your gear
+= Oyun ekranı: altın, amrita, yanındaki veya depodaki sarf malzemesi, mühimmat ve demircilik malzemesi sayısı ile ekipmanının seviyesi
+
+SAVEDATA.BIN from Documents\\KoeiTecmo\\NIOH\\Savedata\\<id>\\SAVEDATA00. Gold, amrita, the number of consumables, ammunition and smithing materials you carry or keep in the storehouse, and the level of your gear. Close the game first.
+= Documents\KoeiTecmo\NIOH\Savedata\<id>\SAVEDATA00 içindeki SAVEDATA.BIN. Altın, amrita, yanındaki veya depodaki sarf malzemesi, mühimmat ve demircilik malzemesi sayısı ile ekipmanının seviyesi. Önce oyunu kapatın.
+
+Goth
+= Goth
+
+Union level
+= Birlik seviyesi
+
+Chariot Tarot turns
+= Savaş Arabası Tarotu turları
+
+Magic and finishers
+= Büyüler ve bitirici vuruşlar
+
+Marks
+= Nişanlar
+
+Casino coupons
+= Kumarhane kuponları
+
+Model number
+= Model numarası
+
+Braking
+= Frenleme
+
+Charm parts
+= Tılsım parçaları
+
+Source
+= Kaynak
+
+World level
+= Dünya seviyesi
+
+Primordial Seeds
+= İlksel tohumlar
+
+Imbued Fruits
+= İşlenmiş meyveler
+
+Radiance level
+= Işıltı seviyesi
+
+Sets each crafting material you have to 999, the most the game keeps of one.
+= Sahip olduğun her üretim malzemesini, oyunun birinden tuttuğu en yüksek sayı olan 999 yapar.
+
+Sets each smithing material you have to 9,999, the most the game keeps of one.
+= Sahip olduğun her demircilik malzemesini, oyunun birinden tuttuğu en yüksek sayı olan 9.999 yapar.
+
+Close the game first. The save is decrypted and encrypted again for you.
+= Önce oyunu kapatın. Kaydın şifresi senin için çözülür ve yeniden şifrelenir.
+
+Game screen: the treasury, the Swiss bank account, raid points and research points
+= Oyun ekranı: hazine, İsviçre banka hesabı, baskın puanları ve araştırma puanları
+
+<save name>.t6sav from %LOCALAPPDATA%\\Tropico6\\Saved\\SaveGames. The treasury, the Swiss bank account, raid points and research points. Close the game first.
+= %LOCALAPPDATA%\Tropico6\Saved\SaveGames içindeki <save name>.t6sav. Hazine, İsviçre banka hesabı, baskın puanları ve araştırma puanları. Önce oyunu kapatın.
+
+Game screen: the Haruspex's health, immunity, infection, hunger, thirst, fatigue, stamina and reputation, his money, and the count of every item he carries
+= Oyun ekranı: Haruspex'in sağlığı, bağışıklığı, enfeksiyonu, açlığı, susuzluğu, yorgunluğu, dayanıklılığı ve itibarı, parası ve taşıdığı her eşyanın sayısı
+
+Simulation.xml.gz from %USERPROFILE%\\AppData\\LocalLow\\Ice-Pick Lodge\\Pathologic 2\\Saves\\<profile>\\<save>. The Haruspex's health, immunity, infection, hunger, thirst, fatigue, stamina and reputation, his money, and the count of every item he carries. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Ice-Pick Lodge\Pathologic 2\Saves\<profile>\<save> içindeki Simulation.xml.gz. Haruspex'in sağlığı, bağışıklığı, enfeksiyonu, açlığı, susuzluğu, yorgunluğu, dayanıklılığı ve itibarı, parası ve taşıdığı her eşyanın sayısı. Önce oyunu kapatın.
+
+Game screen: each player's technology points and the unspent attribute points of the body they use, with both levels shown
+= Oyun ekranı: her oyuncunun teknoloji puanları ve kullandığı bedenin harcanmamış nitelik puanları, iki seviye de gösterilir
+
+world.db from %LOCALAPPDATA%\\WS\\<Steam id>\\2646460\\AutoGames\\<world>. Each player's technology points and the unspent attribute points of the body they use, with both levels shown. Close the game first.
+= %LOCALAPPDATA%\WS\<Steam id>\2646460\AutoGames\<world> içindeki world.db. Her oyuncunun teknoloji puanları ve kullandığı bedenin harcanmamış nitelik puanları, iki seviye de gösterilir. Önce oyunu kapatın.
+
+Game screen: the stock of every building material and the ammunition, with specimens shown
+= Oyun ekranı: her inşaat malzemesinin stoğu ve mühimmat, örnekler de gösterilir
+
+<save>.cs from Documents\\The Riftbreaker\\campaignV2. The stock of every building material and the ammunition, with specimens shown. Close the game first.
+= Documents\The Riftbreaker\campaignV2 içindeki <save>.cs. Her inşaat malzemesinin stoğu ve mühimmat, örnekler de gösterilir. Önce oyunu kapatın.
+
+Game screen: Callisto Credits and the ammunition in every inventory slot, up to a full stack
+= Oyun ekranı: Callisto kredileri ve envanterin her yuvasındaki mühimmat, dolu yığına kadar
+
+PhxManualSave<number>.sav from %LOCALAPPDATA%\\CallistoProtocol\\Saved\\SaveGames. Callisto Credits and the ammunition in every inventory slot, up to a full stack. Close the game first.
+= %LOCALAPPDATA%\CallistoProtocol\Saved\SaveGames içindeki PhxManualSave<number>.sav. Callisto kredileri ve envanterin her yuvasındaki mühimmat, dolu yığına kadar. Önce oyunu kapatın.
+
+Game screen: Tears of Atonement and unspent Marks of Martyrdom, with health, fervour and flasks shown
+= Oyun ekranı: Kefaret Gözyaşları ve harcanmamış Şehitlik İşaretleri, sağlık, şevk ve şişeler de gösterilir
+
+savegame_<slot>.bin from %USERPROFILE%\\AppData\\LocalLow\\The Game Kitchen\\Blasphemous 2\\Savegames. Tears of Atonement and unspent Marks of Martyrdom, with health, fervour and flasks shown. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\The Game Kitchen\Blasphemous 2\Savegames içindeki savegame_<slot>.bin. Kefaret Gözyaşları ve harcanmamış Şehitlik İşaretleri, sağlık, şevk ve şişeler de gösterilir. Önce oyunu kapatın.
+
+Game screen: the campaign missions you can pick and the campaign difficulty
+= Oyun ekranı: seçebileceğin senaryo görevleri ve senaryonun zorluğu
+
+profile.cfg from Documents\\Respawn\\Titanfall2\\profile. The campaign missions you can pick and the campaign difficulty. Close the game first.
+= Documents\Respawn\Titanfall2\profile içindeki profile.cfg. Seçebileceğin senaryo görevleri ve senaryonun zorluğu. Önce oyunu kapatın.
+
+Game screen: your experience points, and the count of consumables and upgrade materials you carry or keep in the stash
+= Oyun ekranı: deneyim puanların ve üzerinde ya da depoda duran sarf malzemelerinin ve yükseltme malzemelerinin sayısı
+
+Autosave<number>.sav from %LOCALAPPDATA%\\ValorMortis\\Saved\\SaveGames. Your experience points, and the count of consumables and upgrade materials you carry or keep in the stash. Close the game first.
+= %LOCALAPPDATA%\ValorMortis\Saved\SaveGames içindeki Autosave<number>.sav. Deneyim puanların ve üzerinde ya da depoda duran sarf malzemelerinin ve yükseltme malzemelerinin sayısı. Önce oyunu kapatın.
+
+Raid points
+= Baskın puanları
+
+Infection
+= Enfeksiyon
+
+Technology points earned
+= Kazanılan teknoloji puanları
+
+Technology points spent
+= Harcanan teknoloji puanları
+
+Specimens
+= Örnekler
+
+Marks of Martyrdom
+= Şehitlik İşaretleri
+
+Bile Flasks
+= Safra şişeleri
+
+Penitent One
+= Tövbekâr
+
+Game screen: the ammunition John Cooper, Doc McCoy, Hector Mendoza and Kate O'Hara carry in a saved level
+= Oyun ekranı: kayıtlı bir bölümde John Cooper, Doc McCoy, Hector Mendoza ve Kate O'Hara'nın taşıdığı cephane
+
+<level><number>.save from %LOCALAPPDATA%\\Desperados III\\<user>\\gameState_00\\quickSave. The ammunition John Cooper, Doc McCoy, Hector Mendoza and Kate O'Hara carry in a saved level. Close the game first.
+= %LOCALAPPDATA%\Desperados III\<user>\gameState_00\quickSave içindeki <level><number>.save. Kayıtlı bir bölümde John Cooper, Doc McCoy, Hector Mendoza ve Kate O'Hara'nın taşıdığı cephane. Önce oyunu kapatın.
+
+Carbonium
+= Karbonyum
+
+Cobalt
+= Kobalt
+
+Ironium
+= İronyum
+
 # src/layout_check.rs
 Experience (Kaine)
 = Deneyim (Kaine)
@@ -70213,6 +70390,267 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 
 {0}: bonuses
 = {0}: bonuslar
+
+Talent stars
+= Yetenek yıldızları
+
+Hitpoints
+= Can puanı
+
+Ranged skill
+= Menzilli beceri
+
+Melee skill
+= Yakın dövüş becerisi
+
+Melee defense
+= Yakın dövüş savunması
+
+Ranged defense
+= Menzilli savunma
+
+Medical supplies
+= Tıbbi malzeme
+
+Qi
+= Qi
+
+Inner force
+= İç güç
+
+Castles
+= Kaleler
+
+Attack bonus
+= Saldırı bonusu
+
+Growth points
+= Gelişim puanı
+
+Generals
+= Generaller
+
+A saved game from the game's save folder. Money and the party's levels, experience and health. Close the game first.
+= Oyunun kayıt klasöründen bir kayıt. Para ile grubun seviyeleri, deneyimi ve sağlığı. Önce oyunu kapat.
+
+save.dat from the Savedata folder. Officers, weapons and horses. Close the game first.
+= Savedata klasöründeki save.dat. Subaylar, silahlar ve atlar. Önce oyunu kapat.
+
+save.dat from the Savedata folder. Growth points, officers and weapons. Close the game first.
+= Savedata klasöründeki save.dat. Gelişim puanı, subaylar ve silahlar. Önce oyunu kapat.
+
+dmc2.sav from the game's save folder. The red orbs of every saved game. Close the game first.
+= Oyunun kayıt klasöründeki dmc2.sav. Her kaydın kırmızı küreleri. Önce oyunu kapat.
+
+A .TR5 save. Your money and savings, and the garrison of every castle. Close the game first.
+= Bir .TR5 kaydı. Paran ve birikimin ile her kalenin garnizonu. Önce oyunu kapat.
+
+A saved game from the game's save folder. The health, magic, strength and intelligence of every general. Close the game first.
+= Oyunun kayıt klasöründen bir kayıt. Her generalin sağlığı, büyüsü, gücü ve zekâsı. Önce oyunu kapat.
+
+A saved game from the game's save folder. The heroes' levels, experience and health, and what is in the bag. Close the game first.
+= Oyunun kayıt klasöründen bir kayıt. Kahramanların seviyeleri, deneyimi ve sağlığı ile çantadakiler. Önce oyunu kapat.
+
+A .sav from Documents\Battle Brothers\savegames. The company's crowns and supplies, and every mercenary. Close the game first.
+= Documents\Battle Brothers\savegames klasöründen bir .sav. Birliğin kronları ve malzemesi ile her paralı asker. Önce oyunu kapat.
+
+The file dummy_backend. Money and the experience of every character. Close the game first.
+= dummy_backend dosyası. Para ve her karakterin deneyimi. Önce oyunu kapat.
+
+Tower stats
+= Kule özellikleri
+
+Ability 1
+= Yetenek 1
+
+Ability 2
+= Yetenek 2
+
+Casting rate
+= Büyü hızı
+
+Hero health
+= Kahraman canı
+
+Hero speed
+= Kahraman hızı
+
+Hero damage
+= Kahraman hasarı
+
+Tower health
+= Kule canı
+
+Tower attack rate
+= Kule saldırı hızı
+
+Tower damage
+= Kule hasarı
+
+Tower range
+= Kule menzili
+
+Curing poison
+= Zehir tedavisi
+
+Hidden weapons
+= Gizli silahlar
+
+Rare weapons
+= Nadir silahlar
+
+Max inner force
+= Maks. iç güç
+
+Max qi
+= Maks. qi
+
+Politics
+= Siyaset
+
+Battle
+= Savaş
+
+Unused points
+= Kullanılmamış puanlar
+
+Unused job points
+= Kullanılmamış meslek puanları
+
+Spare rounds
+= Yedek mermi
+
+Second position
+= İkinci mevki
+
+Height (inches)
+= Boy (inç)
+
+Weight (pounds)
+= Kilo (pound)
+
+Inside shot
+= Pota altı şutu
+
+Close shot
+= Yakın şut
+
+Medium shot
+= Orta mesafe şutu
+
+Three-point shot
+= Üç sayılık şut
+
+Free throw
+= Serbest atış
+
+Layup
+= Turnike
+
+Dunk
+= Smaç
+
+Standing dunk
+= Durarak smaç
+
+Shot in traffic
+= Kalabalıkta şut
+
+Shot off the dribble
+= Top sürerken şut
+
+Post fadeaway
+= Potada geriye çekilme şutu
+
+Post hook
+= Potada çengel
+
+Ball handling
+= Top hakimiyeti
+
+Off-hand dribble
+= Zayıf elle top sürme
+
+Ball security
+= Top koruma
+
+Passing
+= Pas
+
+Low post offense
+= Alçak post hücumu
+
+Low post defense
+= Alçak post savunması
+
+On-ball defense
+= Toplu oyuncu savunması
+
+Defensive awareness
+= Savunma farkındalığı
+
+Offensive awareness
+= Hücum farkındalığı
+
+Defensive rebound
+= Savunma ribaundu
+
+Offensive rebound
+= Hücum ribaundu
+
+Consistency
+= İstikrar
+
+Emotion
+= Duygu
+
+Hustle
+= Mücadele
+
+Vertical jump
+= Dikey sıçrama
+
+Signature skill 1
+= İmza yetenek 1
+
+Signature skill 2
+= İmza yetenek 2
+
+Signature skill 3
+= İmza yetenek 3
+
+Signature skill 4
+= İmza yetenek 4
+
+Signature skill 5
+= İmza yetenek 5
+
+This file of the save holds no money, people or items. Open UnfixedData_Game, UnfixedData_TeamOur or UnfixedData_WarehouseTool.
+= Bu kayıt dosyasında para, karakter veya eşya yok. UnfixedData_Game, UnfixedData_TeamOur veya UnfixedData_WarehouseTool dosyasını açın.
+
+A roster, association or My Player save from the Saves folder. Every player's height, weight and ratings. Close the game first.
+= Saves klasöründen bir kadro, association veya My Player kaydı. Her oyuncunun boyu, kilosu ve puanları. Önce oyunu kapatın.
+
+A checkpoint file from the folder with your profile name, such as CP01_BoF. The rounds for each weapon you carry. Close the game first.
+= Profil adınızı taşıyan klasördeki bir kontrol noktası dosyası, örneğin CP01_BoF. Taşıdığınız her silahın mermileri. Önce oyunu kapatın.
+
+One file of a save folder. UnfixedData_Game has the money, UnfixedData_TeamOur the characters and UnfixedData_WarehouseTool the items. Close the game first.
+= Bir kayıt klasöründeki dosyalardan biri. UnfixedData_Game parayı, UnfixedData_TeamOur karakterleri, UnfixedData_WarehouseTool eşyaları tutar. Önce oyunu kapatın.
+
+MakeData.s12 from the EDIT folder. The officers you made. Close the game first.
+= EDIT klasöründeki MakeData.s12. Oluşturduğunuz subaylar. Önce oyunu kapatın.
+
+savegame<NN>.dsg from the Savegames folder. Gold, experience, unspent points and attributes (no attributes in a save made in dragon form). Close the game first.
+= Savegames klasöründeki savegame<NN>.dsg. Altın, deneyim, harcanmamış puanlar ve nitelikler (ejderha biçiminde yapılan bir kayıtta nitelik yoktur). Önce oyunu kapat.
+
+R1.grp, R2.grp or R3.grp from the save folder of version 2.20. Silver, the bag and the party. Close the game first.
+= 2.20 sürümünün save klasöründeki R1.grp, R2.grp veya R3.grp. Gümüş, çanta ve grup. Önce oyunu kapatın.
+
+DunDefHeroes.dun, with the heroes you play offline. Levels, experience and points. Close the game first.
+= Çevrimdışı oynadığınız kahramanların bulunduğu DunDefHeroes.dun. Seviyeler, deneyim ve puanlar. Önce oyunu kapatın.
+
+A saved game from the Savegames folder. Your gold and resources, heroes and armies. Close the game first.
+= Savegames klasöründen bir kayıt. Altının, kaynakların, kahramanların ve orduların. Önce oyunu kapat.
 
 Sprint stamina
 = Koşu dayanıklılığı
@@ -71612,6 +72050,93 @@ profile.sav from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, in the folder named af
 save_0.sav, save_1.sav and so on from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, in the folder named after your account: one file for each character. Shows the places, bosses and items that the campaign and the adventure rolled, and the area each is in. A new difficulty counts for the world as it is, without a new roll. Close the game first.
 = %LOCALAPPDATA%\Remnant2\Saved\SaveGames içinde, hesabınızın adını taşıyan klasördeki save_0.sav, save_1.sav ve devamı: her karakter için bir dosya. Kampanyada ve macerada çıkan yerleri, patronları ve eşyaları ve her birinin bulunduğu bölgeyi gösterir. Yeni zorluk, dünya yeniden kurulmadan olduğu haliyle geçerli olur. Önce oyunu kapatın.
 
+Game screen: crowns and supplies, and every mercenary's level, experience, attributes and talent stars
+= Oyun ekranı: kron ve erzak, her paralı askerin seviyesi, deneyimi, nitelikleri ve yetenek yıldızları
+
+Game screen: money, experience, life and mana
+= Oyun ekranı: para, deneyim, can ve mana
+
+Game screen: the rounds loaded and spare for each weapon you carry at a checkpoint
+= Oyun ekranı: kontrol noktasında taşıdığın her silahın şarjördeki ve yedek mermileri
+
+Game screen: the red orbs of every saved game, with play time and date
+= Oyun ekranı: her kaydın kırmızı küreleri, oynama süresi ve tarihi
+
+Game screen: each hero's level, experience, and hero and tower stat points
+= Oyun ekranı: her kahramanın seviyesi, deneyimi, kahraman ve kule puanları
+
+Game screen: every officer's level, experience and kills, the weapons with their attack bonus and element, and the horses
+= Oyun ekranı: her subayın seviyesi, deneyimi ve öldürmeleri, silahlar, saldırı bonusları ve elementleri, atlar
+
+Game screen: money, items, and the experience, HP, MP and attributes of every hero
+= Oyun ekranı: para, eşyalar ve her kahramanın deneyimi, HP, MP ve nitelikleri
+
+Game screen: money, items, and the level, experience, HP and MP of every hero
+= Oyun ekranı: para, eşyalar ve her kahramanın seviyesi, deneyimi, HP ve MP'si
+
+Game screen: silver, the bag, and the party's levels, experience, attributes and martial skills
+= Oyun ekranı: gümüş, çanta ve grubun seviyeleri, deneyimi, nitelikleri ve dövüş sanatları
+
+Game screen: the HP, MP, strength and intelligence of all 429 generals
+= Oyun ekranı: 429 generalin tamamının HP, MP, güç ve zekâsı
+
+Game screen: money and the experience of every character
+= Oyun ekranı: para ve her karakterin deneyimi
+
+Game screen: gold and resources, and each of your heroes' experience, skill points, attributes, mana and army
+= Oyun ekranı: altın ve kaynaklar, her kahramanının deneyimi, beceri puanları, nitelikleri, manası ve ordusu
+
+Game screen: every player's height, weight and ratings
+= Oyun ekranı: her oyuncunun boyu, kilosu ve puanları
+
+Game screen: every player's height, weight, ratings, position, number and signature skills
+= Oyun ekranı: her oyuncunun boyu, kilosu, puanları, mevkii, numarası ve imza yetenekleri
+
+Game screen: the leadership, war, intelligence and politics of the officers you made
+= Oyun ekranı: oluşturduğun subayların liderlik, savaş, zekâ ve siyaset değerleri
+
+Game screen: money, items, and the level, experience, HP, qi, MP and attributes of the five heroes
+= Oyun ekranı: para, eşyalar ve beş kahramanın seviyesi, deneyimi, HP, qi, MP ve nitelikleri
+
+Game screen: money, and the level, experience, HP, MP, rage and attributes of the four heroes
+= Oyun ekranı: para ve dört kahramanın seviyesi, deneyimi, HP, MP, öfke ve nitelikleri
+
+Game screen: items, and the level, experience, HP, MP and qi of the five heroes
+= Oyun ekranı: eşyalar ve beş kahramanın seviyesi, deneyimi, HP, MP ve qi'si
+
+Game screen: your money and savings, and the soldiers, food, money and equipment of 180 castles
+= Oyun ekranı: paran ve birikimin, 180 kalenin askerleri, yiyeceği, parası ve teçhizatı
+
+Game screen: growth points, every officer's level, experience and stats, and the attack bonus of every weapon
+= Oyun ekranı: gelişim puanları, her subayın seviyesi, deneyimi ve değerleri, her silahın saldırı bonusu
+
+Game screen: money, items and gems, and each character's level, experience, job level and attributes
+= Oyun ekranı: para, eşyalar ve mücevherler, her karakterin seviyesi, deneyimi, meslek seviyesi ve nitelikleri
+
+Game screen: money, and the level, experience, HP, MP and SP of the three characters
+= Oyun ekranı: para ve üç karakterin seviyesi, deneyimi, HP, MP ve SP'si
+
+Game screen: money, and the level, HP and MP of every character
+= Oyun ekranı: para ve her karakterin seviyesi, HP ve MP'si
+
+Game screen: gold, and the level, experience and HP of Adol and everyone who joins him
+= Oyun ekranı: altın, Adol'un ve ona katılan herkesin seviyesi, deneyimi ve HP'si
+
+savedata.dat, in a folder for each slot
+= savedata.dat, her yuva için ayrı bir klasörde
+
+the checkpoint files, such as CP01_BoF
+= CP01_BoF gibi kontrol noktası dosyaları
+
+the game's save folder, in the folder with your profile name
+= oyunun kayıt klasörü, profil adını taşıyan klasörün içinde
+
+the numbered saves in the save folder
+= save klasöründeki numaralı kayıtlar
+
+your .sav files
+= .sav dosyaların
+
 This commander file has a checksum from the game that the editor can't work out again, so it opens for viewing only.
 = Bu komutan dosyasında oyunun, düzenleyicinin yeniden hesaplayamadığı bir sağlama toplamı var; bu yüzden yalnızca görüntülenebilir.
 
@@ -71782,3 +72307,318 @@ Game screen: Originite and runs played
 
 Game screen: crystals and deaths, in total and by zone
 = Oyun ekranı: kristaller ve ölümler, toplam ve bölgeye göre
+
+Game screen: the experience of each god
+= Oyun ekranı: her tanrının deneyimi
+
+profile from <install folder>\\Thea_Data\\Saves\\<number>. The experience of each god. Close the game first.
+= <install folder>\Thea_Data\Saves\<number> içindeki profile. Her tanrının deneyimi. Önce oyunu kapat.
+
+Game screen: skill levels and how many of each item the backpack holds
+= Oyun ekranı: yetenek seviyeleri ve sırt çantasındaki her eşyanın sayısı
+
+Player.byte from Documents\\TheWildEight. Skill levels and how many of each item the backpack holds. Close the game first.
+= Documents\TheWildEight içindeki Player.byte. Yetenek seviyeleri ve sırt çantasındaki her eşyanın sayısı. Önce oyunu kapat.
+
+Game screen: which Magicks each player has learned
+= Oyun ekranı: her oyuncunun öğrendiği büyüler
+
+campaign.sav from <install folder>\\SaveData. Which Magicks each player has learned. Close the game first.
+= <install folder>\SaveData içindeki campaign.sav. Her oyuncunun öğrendiği büyüler. Önce oyunu kapat.
+
+PROFILE<number>.sav. Points. Close the game first.
+= PROFILE<number>.sav. Puanlar. Önce oyunu kapat.
+
+A .sdb file. Points. Close the game first.
+= Bir .sdb dosyası. Puanlar. Önce oyunu kapat.
+
+Game screen: experience
+= Oyun ekranı: deneyim
+
+pc.pro from MadRiders\\out\\profiles. Experience. Close the game first.
+= MadRiders\out\profiles içindeki pc.pro. Deneyim. Önce oyunu kapat.
+
+Game screen: berries
+= Oyun ekranı: belli
+
+user<slot>_save_data.bin from %LOCALAPPDATA%\\BANDAI NAMCO Entertainment\\OP Unlimited World Red\\<account>. Berries. Close the game first.
+= %LOCALAPPDATA%\BANDAI NAMCO Entertainment\OP Unlimited World Red\<account> içindeki user<slot>_save_data.bin. Belli. Önce oyunu kapat.
+
+Game screen: the mementos found, and whether the story is finished
+= Oyun ekranı: bulunan hatıralar ve hikâyenin bitip bitmediği
+
+Persistent.gs from AppData\\LocalLow\\nomada studio\\GRIS\\<account>. The mementos found, and whether the story is finished. Close the game first.
+= AppData\LocalLow\nomada studio\GRIS\<account> içindeki Persistent.gs. Bulunan hatıralar ve hikâyenin bitip bitmediği. Önce oyunu kapat.
+
+Game screen: attributes, shards and talent points
+= Oyun ekranı: nitelikler, parçalar ve yetenek puanları
+
+player.sav, inventory.sav. Attributes, shards and talent points. Close the game first.
+= player.sav, inventory.sav. Nitelikler, parçalar ve yetenek puanları. Önce oyunu kapat.
+
+Game screen: requisition, unopened packs, and the level and experience of each marine
+= Oyun ekranı: ikmal puanı, açılmamış paketler ve her askerin seviyesi ile deneyimi
+
+dw_metagame.save from %LOCALAPPDATA%\\DeathwatchGame\\Saved\\SaveGames. Requisition, unopened packs, and the level and experience of each marine. Close the game first.
+= %LOCALAPPDATA%\DeathwatchGame\Saved\SaveGames içindeki dw_metagame.save. Ikmal puanı, açılmamış paketler ve her askerin seviyesi ile deneyimi. Önce oyunu kapat.
+
+Game screen: skill points and experience
+= Oyun ekranı: yetenek puanları ve deneyim
+
+PlayerSave.sav from %LOCALAPPDATA%\\TheAdmin\\Saved\\SaveGames. Skill points and experience. Close the game first.
+= %LOCALAPPDATA%\TheAdmin\Saved\SaveGames içindeki PlayerSave.sav. Yetenek puanları ve deneyim. Önce oyunu kapat.
+
+Game screen: the money of each city
+= Oyun ekranı: her şehrin parası
+
+ProfileInfo_0.nut from %APPDATA%\\Virtual City. The money of each city. Close the game first.
+= %APPDATA%\Virtual City içindeki ProfileInfo_0.nut. Her şehrin parası. Önce oyunu kapat.
+
+Gods
+= Tanrılar
+
+Kill team
+= Avcı timi
+
+Straw Hats
+= Hasır Şapkalılar
+
+Requisition
+= İkmal puanı
+
+Unopened packs
+= Açılmamış paketler
+
+Heroic bosses killed
+= Öldürülen kahraman boss sayısı
+
+Phoenix Plumes
+= Anka tüyleri
+
+Talent points spent
+= Harcanan yetenek puanı
+
+Income
+= Gelir
+
+Mementos
+= Hatıralar
+
+Game screen: the stars of each mission
+= Oyun ekranı: her görevin yıldızları
+
+profile.savegame from AppData\\LocalLow\\Kite Games\\Sudden Strike 4\\Profile. The stars of each mission. Close the game first.
+= AppData\LocalLow\Kite Games\Sudden Strike 4\Profile içindeki profile.savegame. Her görevin yıldızları. Önce oyunu kapat.
+
+Game screen: money, and the experience of each character
+= Oyun ekranı: para ve her karakterin deneyimi
+
+savegame<slot>.sav from <install folder>\\Saves. Money, and the experience of each character. Close the game first.
+= <install folder>\Saves içindeki savegame<slot>.sav. Para ve her karakterin deneyimi. Önce oyunu kapat.
+
+Game screen: how many of each item and how much ammunition is carried
+= Oyun ekranı: taşınan her eşyanın sayısı ve cephane
+
+CAREER from <install folder>\\SavedData. How many of each item and how much ammunition is carried. Close the game first.
+= <install folder>\SavedData içindeki CAREER. Taşınan her eşyanın sayısı ve cephane. Önce oyunu kapat.
+
+Game screen: NinjaCoin, weapon EXP and items
+= Oyun ekranı: NinjaCoin, silah deneyimi ve eşyalar
+
+SlotData_<slot>.dat from %LOCALAPPDATA%\\NINJAGAIDEN4. NinjaCoin, weapon EXP and items. Close the game first.
+= %LOCALAPPDATA%\NINJAGAIDEN4 içindeki SlotData_<slot>.dat. NinjaCoin, silah deneyimi ve eşyalar. Önce oyunu kapat.
+
+Game screen: money, experience and items
+= Oyun ekranı: para, deneyim ve eşyalar
+
+fs<slot>.sav. Money, experience and items. Close the game first.
+= fs<slot>.sav. Para, deneyim ve eşyalar. Önce oyunu kapat.
+
+Game screen: the metals of each save slot
+= Oyun ekranı: her kayıt yuvasının metalleri
+
+gamedata.wss. The metals of each save slot. Close the game first.
+= gamedata.wss. Her kayıt yuvasının metalleri. Önce oyunu kapat.
+
+Game screen: money, and the party's HP and MP
+= Oyun ekranı: para, ekibin HP ve MP değerleri
+
+tks<slot>.sav. Money, and the party's HP and MP. Close the game first.
+= tks<slot>.sav. Para, ekibin HP ve MP değerleri. Önce oyunu kapat.
+
+Gris
+= Gris
+
+NinjaCoin
+= NinjaCoin
+
+Sorun
+= Sorun
+
+Admin
+= Yönetici
+
+antonball_save_data.sav from %LOCALAPPDATA%\Antonball_Deluxe. The coins you have to spend. Close the game first.
+= %LOCALAPPDATA%\Antonball_Deluxe konumundaki antonball_save_data.sav. Harcayabileceğin jetonlar. Önce oyunu kapat.
+
+Game screen: the coins you have to spend
+= Oyun ekranı: harcayabileceğin jetonlar
+
+SaveFile.sav from %USERPROFILE%\AppData\LocalLow\Little Leo Games\Astrea. Gold of the run and each oracle's experience. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Little Leo Games\Astrea konumundaki SaveFile.sav. Turun altını ve her kahinin deneyimi. Önce oyunu kapat.
+
+Game screen: gold of the run and each oracle's experience
+= Oyun ekranı: turun altını ve her kahinin deneyimi
+
+gamedata.sav from %USERPROFILE%\AppData\LocalLow\OptizOnion\BountyOfOne. Gold nuggets collected and spent. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\OptizOnion\BountyOfOne konumundaki gamedata.sav. Toplanan ve harcanan altın külçeleri. Önce oyunu kapat.
+
+Game screen: gold nuggets collected and spent
+= Oyun ekranı: toplanan ve harcanan altın külçeleri
+
+save* from the game's save folder. The party's gold and experience. Close the game first.
+= oyunun kayıt klasörü konumundaki save*. Ekibin altını ve deneyimi. Önce oyunu kapat.
+
+Game screen: the party's gold and experience
+= Oyun ekranı: ekibin altını ve deneyimi
+
+*.json from the game's save folder. Your gold. Close the game first.
+= oyunun kayıt klasörü konumundaki *.json. Altının. Önce oyunu kapat.
+
+Game screen: your gold
+= Oyun ekranı: altının
+
+*.json from the game's save folder. Your money. Close the game first.
+= oyunun kayıt klasörü konumundaki *.json. Paran. Önce oyunu kapat.
+
+Campaign.sav from the game's save folder. Glory and shards. Close the game first.
+= oyunun kayıt klasörü konumundaki Campaign.sav. Şan ve parçalar. Önce oyunu kapat.
+
+Game screen: glory and shards
+= Oyun ekranı: şan ve parçalar
+
+GZProSave.sav from %LOCALAPPDATA%\GZPro\Saved\SaveGames. Each monster's level, experience, wins, losses and survival score. Close the game first.
+= %LOCALAPPDATA%\GZPro\Saved\SaveGames konumundaki GZProSave.sav. Her canavarın seviyesi, deneyimi, galibiyetleri, mağlubiyetleri ve hayatta kalma puanı. Önce oyunu kapat.
+
+Game screen: each monster's level, experience, wins, losses and survival score
+= Oyun ekranı: her canavarın seviyesi, deneyimi, galibiyetleri, mağlubiyetleri ve hayatta kalma puanı
+
+*.json from the game's save folder. The coins of every team. Close the game first.
+= oyunun kayıt klasörü konumundaki *.json. Her takımın jetonları. Önce oyunu kapat.
+
+Game screen: the coins of every team
+= Oyun ekranı: her takımın jetonları
+
+save1, save2, save3 from the game's save folder. Money and the party's levels and experience. Close the game first.
+= oyunun kayıt klasörü konumundaki save1, save2, save3. Para ve ekibin seviyeleri ile deneyimi. Önce oyunu kapat.
+
+Game screen: money and the party's levels and experience
+= Oyun ekranı: para ve ekibin seviyeleri ile deneyimi
+
+*.sav from the game's save folder. The score in your bank. Close the game first.
+= oyunun kayıt klasörü konumundaki *.sav. Bankandaki puan. Önce oyunu kapat.
+
+Game screen: the score in your bank
+= Oyun ekranı: bankandaki puan
+
+Slot1.sav from the game's save folder. Your money. Close the game first.
+= oyunun kayıt klasörü konumundaki Slot1.sav. Paran. Önce oyunu kapat.
+
+GameData.bin, File*.bin from Sonic the Hedgehog_Data. The lives of each story. Close the game first.
+= Sonic the Hedgehog_Data konumundaki GameData.bin, File*.bin. Her hikâyenin canları. Önce oyunu kapat.
+
+Game screen: the lives of each story
+= Oyun ekranı: her hikâyenin canları
+
+tHPsave.sav from the game's save folder. Tokens, experience and health. Close the game first.
+= oyunun kayıt klasörü konumundaki tHPsave.sav. Jetonlar, deneyim ve sağlık. Önce oyunu kapat.
+
+Game screen: tokens, experience and health
+= Oyun ekranı: jetonlar, deneyim ve sağlık
+
+Slot1.sav from %LOCALAPPDATA%\TidyUpTogether\Saved\SaveGames. Gold, shop upgrades and clothes unlocked. Close the game first.
+= %LOCALAPPDATA%\TidyUpTogether\Saved\SaveGames konumundaki Slot1.sav. Altın, dükkân geliştirmeleri ve açılan kıyafetler. Önce oyunu kapat.
+
+Game screen: gold, shop upgrades and clothes unlocked
+= Oyun ekranı: altın, dükkân geliştirmeleri ve açılan kıyafetler
+
+*.json from %APPDATA%\tunnet. Your credits. Close the game first.
+= %APPDATA%\tunnet konumundaki *.json. Kredilerin. Önce oyunu kapat.
+
+Gold nuggets spent
+= Harcanan külçeler
+
+Legacy
+= Miras
+
+Wargear shards
+= Teçhizat parçaları
+
+Essence shards
+= Öz parçaları
+
+Total glory earned
+= Kazanılan toplam şan
+
+Best survival score
+= En iyi hayatta kalma puanı
+
+Teams
+= Takımlar
+
+Sonic lives
+= Sonic'in canları
+
+Shadow lives
+= Shadow'un canları
+
+Silver lives
+= Silver'ın canları
+
+Last story lives
+= Son hikâyenin canları
+
+Speed level
+= Hız seviyesi
+
+Capacity level
+= Kapasite seviyesi
+
+Clothes unlocked
+= Açılan kıyafetler
+
+Network
+= Ağ
+
+Moonie
+= Moonie
+
+Cellarius
+= Cellarius
+
+Hevelius
+= Hevelius
+
+Austra
+= Austra
+
+Sothis
+= Sothis
+
+Orion
+= Orion
+
+Maritte
+= Maritte
+
+Petronella
+= Petronella
+
+Pertisia
+= Pertisia
+
+Ima
+= Ima
+
+Gold nuggets collected
+= Toplanan altın külçeleri
