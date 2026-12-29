@@ -48,7 +48,7 @@ pub fn looks(d: &[u8]) -> bool {
     let mut head = vec![];
     // The start is enough: the version, then the first level's name.
     let _ = ZlibDecoder::new(d).take(4096).read_to_end(&mut head);
-    super::find_bytes(&head, b"/Game/Maps/Pasadena/").is_some()
+    [b"/Game/Maps/Pasadena/".as_slice(), b"/Game/Maps/DLC2/"].iter().any(|map| super::find_bytes(&head, map).is_some())
 }
 
 fn unpack(d: &[u8]) -> Option<Vec<u8>> {
@@ -186,6 +186,13 @@ mod tests {
         let (one, two) = backpack(&data, only(&data, "Money").unwrap()).unwrap();
         assert_eq!((u32_at(&data, one[3].1), u32_at(&data, two[3].1)), (Some(200), Some(200)));
         assert_eq!(parse(&out).unwrap().view["Rivers"]["Scrip"], 5000);
+    }
+
+    #[test]
+    fn the_expansion_is_told_by_its_maps() {
+        let pack = |map: &str| put_back(&[], &[words("4.21"), words(map), (0..=255).collect()].concat());
+        assert!(looks(&pack("/Game/Maps/DLC2/L01.L01")));
+        assert!(!looks(&pack("/Game/Maps/Elsewhere/L01.L01")));
     }
 
     #[test]

@@ -49,8 +49,13 @@ fn entry(d: &[u8]) -> Option<Entry> {
         .then(|| Entry { index, name: d[index..index + 2 + n].to_vec(), time, size })
 }
 
+/// The first releases wrote the SAVY file without the container.
+fn bare(d: &[u8]) -> bool {
+    d.starts_with(b"SAVY\x02\0\0\0\x01\0\0\0")
+}
+
 pub fn looks(d: &[u8]) -> bool {
-    entry(d).is_some()
+    entry(d).is_some() || bare(d)
 }
 
 /// LZF (liblzf's format): a control byte below 32 starts that many plus one literal bytes;
@@ -334,13 +339,15 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
         return Err("not a Witcher 2 save".into());
     }
-    let inner = unpack(d).ok_or("the save could not be unpacked")?;
+    let inner = if bare(d) { d.to_vec() } else { unpack(d).ok_or("the save could not be unpacked")? };
     if !inner.starts_with(b"SAVY") {
         return Err("the unpacked save is not a SAVY file".into());
     }
     let xp = player_value(&inner, "experience", "Int").ok_or("Geralt's experience was not found in this save")?;
     let mut b = Builder::new(&inner);
-    b.inside(d, pack);
+    if !bare(d) {
+        b.inside(d, pack);
+    }
     b.ranged(&["Geralt", "Experience"], xp, Kind::I32, 0, 99_999_999);
     if let Some(t) = player_value(&inner, "talents", "Int") {
         b.ranged(&["Geralt", "Talent points"], t, Kind::I32, 0, 999);
@@ -495,6 +502,18 @@ mod tests {
         assert_eq!(size_at(&again, q[0]), Some(5_000));
         assert_eq!(size_at(&again, q[1]), Some(5_000), "the copy changes together");
         assert_eq!(parse(&out).unwrap().view.pointer("/Geralt/Talent points"), Some(&Value::from(7)));
+    }
+
+    #[test]
+    fn a_save_without_the_container_edits_in_place() {
+        let d = savy();
+        assert!(looks(&d));
+        let mut doc = parse(&d).unwrap();
+        assert_eq!(doc.to_bytes().unwrap(), d);
+        doc.set("/Geralt/Experience", Value::from(5000)).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert_eq!(out.len(), d.len());
+        assert_eq!(parse(&out).unwrap().view.pointer("/Geralt/Experience"), Some(&Value::from(5000)));
     }
 
     #[test]

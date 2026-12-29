@@ -1,4 +1,5 @@
-//! Mad Max saves: every byte XORed with a fixed 32-byte key, a 0x33116F7F magic after an
+//! Mad Max saves: every byte XORed with a fixed 32-byte key, a 0x33116F7F magic (0x33116F7C in the
+//! first release) after an
 //! integrity value, and the payload usually written twice. Only the scrap amount is exposed.
 //! The integrity value can't be computed from scratch; like the public layout notes say, the
 //! difference between the stored value and a CRC-32 variant depends only on the file's length, so
@@ -13,6 +14,8 @@ const KEY: [u8; 32] = [
     0x75, 0xae, 0x75, 0xab, 0xab, 0x5d, 0xd5,
 ];
 const MAGIC: u32 = 0x3311_6F7F;
+/// The number the first release writes there.
+const FIRST_MAGIC: u32 = 0x3311_6F7C;
 
 fn xor(d: &[u8]) -> Vec<u8> {
     d.iter().enumerate().map(|(i, b)| b ^ KEY[i % 32]).collect()
@@ -52,7 +55,7 @@ pub fn open(data: &[u8]) -> Option<(Vec<u8>, Vec<u8>)> {
         return None;
     }
     // The magic number first, before the whole file is unscrambled.
-    if u32_at(&xor(&data[..8]), 4)? != MAGIC {
+    if !matches!(u32_at(&xor(&data[..8]), 4)?, MAGIC | FIRST_MAGIC) {
         return None;
     }
     let plain = xor(data);
@@ -114,6 +117,13 @@ mod tests {
         assert_eq!(serde_json::from_slice::<Value>(&j2).unwrap()["Mad Max scrap"], 5000);
         assert_eq!(scrap_spots(&p2).len(), 2);
         assert_eq!(u32_at(&p2, 0).unwrap() ^ crc(&p2[4..]), 0x1234_5678);
+    }
+
+    #[test]
+    fn the_first_release_opens() {
+        let mut plain = xor(&sample());
+        plain[4..8].copy_from_slice(&FIRST_MAGIC.to_le_bytes());
+        assert!(open(&xor(&plain)).is_some());
     }
 
     /// Runs of edits, those that add or remove something included, save and read back.
