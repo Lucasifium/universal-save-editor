@@ -81150,3 +81150,486 @@ Jewels
 
 Raises every alchemy ingredient to 99, the most the game lets you carry.
 = 将每种炼金材料提升到 99，即游戏允许携带的上限。
+
+Save 1: materials
+= 存档 1: 材料
+
+Save 1: potions
+= 存档 1: 药水
+
+Save 1: scrolls
+= 存档 1: 卷轴
+
+Save 1: characters
+= 存档 1: 角色
+
+Save 1: skills
+= 存档 1: 技能
+
+Save 2: materials
+= 存档 2: 材料
+
+Save 2: potions
+= 存档 2: 药水
+
+Save 2: scrolls
+= 存档 2: 卷轴
+
+Save 2: characters
+= 存档 2: 角色
+
+Save 2: skills
+= 存档 2: 技能
+
+Save 3: materials
+= 存档 3: 材料
+
+Save 3: potions
+= 存档 3: 药水
+
+Save 3: scrolls
+= 存档 3: 卷轴
+
+Save 3: characters
+= 存档 3: 角色
+
+Save 3: skills
+= 存档 3: 技能
+
+Save 4: materials
+= 存档 4: 材料
+
+Save 4: potions
+= 存档 4: 药水
+
+Save 4: scrolls
+= 存档 4: 卷轴
+
+Save 4: characters
+= 存档 4: 角色
+
+Save 4: skills
+= 存档 4: 技能
+
+Player 1: pockets
+= 玩家 1: 口袋
+
+Player 2: pockets
+= 玩家 2: 口袋
+
+Player 3: pockets
+= 玩家 3: 口袋
+
+Player 4: pockets
+= 玩家 4: 口袋
+
+Friendship with Player 1
+= 与玩家 1 的友谊
+
+Friendship with Player 2
+= 与玩家 2 的友谊
+
+Friendship with Player 3
+= 与玩家 3 的友谊
+
+Friendship with Player 4
+= 与玩家 4 的友谊
+
+Slot 1: vehicles
+= 存档位 1: 车辆
+
+Slot 1: scientists rescued
+= 存档位 1: 救出的科学家
+
+Slot 1: levels
+= 存档位 1: 关卡
+
+Slot 1: spare equipment
+= 存档位 1: 备用装备
+
+Slot 2: vehicles
+= 存档位 2: 车辆
+
+Slot 2: scientists rescued
+= 存档位 2: 救出的科学家
+
+Slot 2: levels
+= 存档位 2: 关卡
+
+Slot 2: spare equipment
+= 存档位 2: 备用装备
+
+Slot 3: vehicles
+= 存档位 3: 车辆
+
+Slot 3: scientists rescued
+= 存档位 3: 救出的科学家
+
+Slot 3: levels
+= 存档位 3: 关卡
+
+Slot 4: vehicles
+= 存档位 4: 车辆
+
+Slot 4: scientists rescued
+= 存档位 4: 救出的科学家
+
+Slot 4: levels
+= 存档位 4: 关卡
+
+The cartridge save (.sra) of an emulator, or its combined file (.srm).
+= 模拟器的卡带存档（.sra），或合并文件（.srm）。
+
+Tricks learned
+= 学会的技巧
+
+Time attack completed
+= 计时赛已完成
+
+Trick attack completed
+= 技巧赛已完成
+
+Board
+= 滑板
+
+Hundredths
+= 百分之一秒
+
+Contest
+= 比赛项目
+
+Crystal Lake
+= 水晶湖
+
+Air Make
+= Air Make
+
+Crystal Peak
+= 水晶峰
+
+Half Pipe
+= 半管
+
+Golden Forest
+= 黄金森林
+
+A Controller Pak file (.mpk or .n64).
+= Controller Pak 文件（.mpk 或 .n64）。
+
+Sets every material to 99, the most the party carries of one.
+= 把每种材料设为 99，这是队伍能携带的上限。
+
+Diplomat
+= 外交
+
+Loremaster
+= 博学
+
+Merchant
+= 经商
+
+Troubadour
+= 吟游
+
+Hafted
+= 柄武器
+
+Pole
+= 长柄武器
+
+A GameCube save (.gci) from Dolphin or a memory card.
+= 来自 Dolphin 或记忆卡的 GameCube 存档（.gci）。
+
+Bells
+= 铃钱
+
+Tank
+= 战车
+
+Tank HP
+= 战车 HP
+
+Tank upgrades
+= 战车强化
+
+A decrypted save file (Data0, Data1 or Data2).
+= 解密后的存档文件（Data0、Data1 或 Data2）。
+
+Mini Medals
+= 小奖牌
+
+Mini Medals found in total
+= 找到的小奖牌总数
+
+Mini Medals handed in
+= 交出的小奖牌
+
+Perfectionist's Pearls
+= 重锻宝珠
+
+Minikits found in each chapter
+= 各章节找到的迷你套件
+
+The main.sav of a Switch save dump.
+= 从 Switch 导出的存档中的 main.sav。
+
+HP Bananas
+= HP 香蕉
+
+MP Candies
+= MP 糖果
+
+Game Tickets
+= 游戏券
+
+Miis rescued
+= 救出的 Mii
+
+Outing Tickets
+= 出游券
+
+Miis
+= Mii
+
+Cleric
+= 僧侣
+
+Pop Star
+= 偶像
+
+Imp
+= 小恶魔
+
+Princess
+= 公主
+
+Flower
+= 花
+
+Cat
+= 猫
+
+Elf
+= 精灵
+
+Story development points
+= 剧情发展点数
+
+Story players
+= 剧情球员
+
+Puck control
+= 控球
+
+Deking
+= 假动作
+
+Slap shot power
+= 击射力量
+
+Slap shot accuracy
+= 击射准度
+
+Wrist shot power
+= 腕射力量
+
+Wrist shot accuracy
+= 腕射准度
+
+Faceoffs
+= 争球
+
+Checking
+= 身体阻截
+
+Penalties
+= 受罚
+
+Goalies
+= 守门员
+
+Glove side high
+= 手套侧上方
+
+Glove side low
+= 手套侧下方
+
+Stick side high
+= 球杆侧上方
+
+Stick side low
+= 球杆侧下方
+
+Five hole
+= 裆下
+
+Breakaway
+= 单刀
+
+Rebound control
+= 反弹球控制
+
+Shot recovery
+= 扑救后恢复
+
+Poke check
+= 戳球
+
+A decrypted save file (pm4_0.bin to pm4_2.bin).
+= 解密后的存档文件（pm4_0.bin 至 pm4_2.bin）。
+
+Album pages
+= 相册页数
+
+Sticker
+= 贴纸
+
+A decrypted save file (save00.bin to save05.bin).
+= 解密后的存档文件（save00.bin 至 save05.bin）。
+
+Skulltula Tokens
+= 黄金蜘蛛印记
+
+Medallions
+= 勋章
+
+Other quest items
+= 其他任务物品
+
+Boss Key
+= 头目钥匙
+
+Game screen: match race progress, courses, tricks, and the best times, scores and contest results
+= 游戏界面：比赛进度、赛道、技巧，以及最佳时间、分数和比赛成绩
+
+Game screen: gold, materials, potions and scrolls, and every character's attributes, skills and experience to spend
+= 游戏界面：金币、材料、药水和卷轴，以及每个角色的属性、技能和可用经验值
+
+Game screen: each player's Bells, savings, loan and pockets, and how much every villager likes them
+= 游戏界面：每位玩家的铃钱、存款、贷款和口袋，以及每位居民对其的好感
+
+Game screen: money, the medal of every level, vehicles and rescued scientists
+= 游戏界面：金钱、每个关卡的奖牌、车辆和救出的科学家
+
+Game screen: gold, the tank's HP and its upgrades
+= 游戏界面：金币、战车的 HP 和强化
+
+Game screen: gold, casino tokens, Mini Medals, and every character's level, experience, HP, MP and skill points
+= 游戏界面：金币、赌场代币、小奖牌，以及每个角色的等级、经验值、HP、MP 和技能点
+
+Game screen: studs, and the minikits found in each chapter
+= 游戏界面：积木币，以及各章节找到的迷你套件
+
+Game screen: gold, bananas, candies, tickets, and every Mii's job, personality, job experience and boosts
+= 游戏界面：金币、香蕉、糖果、券，以及每个 Mii 的职业、性格、职业经验和能力加成
+
+Game screen: development points, and the ratings, jersey number and weight of every player on both teams
+= 游戏界面：发展点数，以及两队每名球员的能力值、球衣号码和体重
+
+Game screen: the ratings, jersey number, height and weight of every skater and goalie in a roster file
+= 游戏界面：名单文件中每名球员和守门员的能力值、球衣号码、身高和体重
+
+Game screen: Goth, spare equipment, and every character's level, experience, HP, stats, alignment and element
+= 游戏界面：哥特币、备用装备，以及每个角色的等级、经验值、HP、能力值、阵营和属性
+
+Game screen: coins, HP, album pages, play time, and every sticker in the album
+= 游戏界面：金币、HP、相册页数、游戏时间，以及相册中的每张贴纸
+
+Game screen: hearts, rupees, magic, equipment, ammo and its limits, songs, medallions, and the map, compass and keys of every dungeon
+= 游戏界面：红心、卢比、魔力、装备、弹药及上限、乐曲、勋章，以及每个迷宫的地图、指南针和钥匙
+
+The gamesave file of a Switch save dump.
+= 从 Switch 导出的存档中的 gamesave 文件。
+
+Drop rate
+= 掉落率
+
+Sync rate
+= 同步率
+
+Mastered pins
+= 精通的徽章
+
+Player.sav has the money, food and treasures, Mii.sav the residents.
+= Player.sav 存有金钱、食物和宝物，Mii.sav 存有居民。
+
+Money (hundredths)
+= 金钱（百分之一单位）
+
+Fountain level
+= 喷泉等级
+
+Wishes
+= 愿望
+
+Wishes come true
+= 实现的愿望
+
+Level progress (%)
+= 等级进度（%）
+
+Activeness
+= 活跃
+
+Audaciousness
+= 大胆
+
+Gaiety
+= 开朗
+
+Sociability
+= 社交
+
+Common sense
+= 常识
+
+Game screen: yen, level, experience, difficulty, the characters' stats and how many of each mastered pin you have
+= 游戏界面：日元、等级、经验值、难度、各角色的能力值，以及每种精通徽章的数量
+
+Game screen: money, every food and treasure, and each Mii's level progress, bond, fullness and personality
+= 游戏界面：金钱、每种食物和宝物，以及每个 Mii 的等级进度、羁绊、饱腹度和性格
+
+<ROM name>.sra or .srm
+= <ROM 名称>.sra 或 .srm
+
+Player.sav and Mii.sav (title id 010051F0207B2000)
+= Player.sav 和 Mii.sav (title id 010051F0207B2000)
+
+gamesave (title id 01001C1009892000)
+= gamesave (title id 01001C1009892000)
+
+main.sav (title id 01003DA010E8A000)
+= main.sav (title id 01003DA010E8A000)
+
+Game screen: for each slot and for Mario and Luigi the Star Bits, deaths, the Hungry Lumas and every Power Star by portal. A ticked Power Star marks its mission as played too
+= 游戏界面：每个存档位中马力欧和路易吉各自的星星碎片、死亡次数、饥饿的星之精灵，以及按传送门划分的每颗能量星。勾选能量星也会将其任务标记为已玩
+
+Game screen: for each slot the lives, Star Bits, coins, deaths, the Hungry Lumas, the Power Star gates, and every Power Star and Comet Medal by world. A new Power Star marks the world map as unlocked too
+= 游戏界面：每个存档位的生命、星星碎片、金币、死亡次数、饥饿的星之精灵、能量星之门，以及按世界划分的每颗能量星和彗星奖章。获得新能量星时，世界地图也会标记为已解锁
+
+The Switch version of Super Mario Galaxy. Per slot and for Mario and Luigi: Star Bits, deaths, the Hungry Lumas and every Power Star by portal.
+= 《超级马力欧银河》的 Switch 版。每个存档位中马力欧和路易吉各自的：星星碎片、死亡次数、饥饿的星之精灵，以及按传送门划分的每颗能量星。
+
+The Switch version of Super Mario Galaxy 2. Per slot: lives, Star Bits, coins, deaths, the Hungry Lumas, the Power Star gates, and every Power Star and Comet Medal by world.
+= 《超级马力欧银河 2》的 Switch 版。每个存档位：生命、星星碎片、金币、死亡次数、饥饿的星之精灵、能量星之门，以及按世界划分的每颗能量星和彗星奖章。
+
+GameData.bin (title id 010099C022B96000)
+= GameData.bin (title id 010099C022B96000)
+
+GameData.bin (title id 0100FD8022DAA000)
+= GameData.bin (title id 0100FD8022DAA000)
+
+Game screen: rupees, keys, bombs, heart containers, equipment, and the map, compass and Triforce piece of every level
+= 游戏界面：卢比、钥匙、炸弹、心之容器、装备，以及每一关的地图、指南针和三角力量碎片
+
+An NES save from an emulator or a cartridge.
+= 来自模拟器或卡带的 NES 存档。
+
+Bomb capacity
+= 炸弹上限
+
+Play count
+= 游玩次数
+
+Triforce piece
+= 三角力量碎片

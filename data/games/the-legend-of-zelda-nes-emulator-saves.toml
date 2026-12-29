@@ -1,0 +1,93 @@
+name = "The Legend of Zelda (NES, emulator saves)"
+tab = "Link"
+accent = [60, 130, 60]
+kind = "The Legend of Zelda (NES) save"
+markers = ["/Info/Slots in use"]
+subtitle = "An NES save from an emulator or a cartridge."
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Name", "/Slot 1/Name"],
+    ["Rupees", "/Slot 1/Rupees"],
+    ["Keys", "/Slot 1/Keys"],
+    ["Bombs", "/Slot 1/Bombs"],
+    ["Bomb capacity", "/Slot 1/Bomb capacity"],
+    ["Heart containers", "/Slot 1/Heart containers"],
+    ["Quest", "/Slot 1/Quest"],
+    ["Play count", "/Slot 1/Play count"],
+]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Name", "/Slot 2/Name"],
+    ["Rupees", "/Slot 2/Rupees"],
+    ["Keys", "/Slot 2/Keys"],
+    ["Bombs", "/Slot 2/Bombs"],
+    ["Bomb capacity", "/Slot 2/Bomb capacity"],
+    ["Heart containers", "/Slot 2/Heart containers"],
+    ["Quest", "/Slot 2/Quest"],
+    ["Play count", "/Slot 2/Play count"],
+]
+
+[[sections]]
+title = "Slot 3"
+rows = [
+    ["Name", "/Slot 3/Name"],
+    ["Rupees", "/Slot 3/Rupees"],
+    ["Keys", "/Slot 3/Keys"],
+    ["Bombs", "/Slot 3/Bombs"],
+    ["Bomb capacity", "/Slot 3/Bomb capacity"],
+    ["Heart containers", "/Slot 3/Heart containers"],
+    ["Quest", "/Slot 3/Quest"],
+    ["Play count", "/Slot 3/Play count"],
+]
+
+[[tables]]
+title = "Slot 1: equipment"
+path = "/Slot 1/Equipment"
+name = []
+cols = [["Owned", ""]]
+
+[[tables]]
+title = "Slot 2: equipment"
+path = "/Slot 2/Equipment"
+name = []
+cols = [["Owned", ""]]
+
+[[tables]]
+title = "Slot 3: equipment"
+path = "/Slot 3/Equipment"
+name = []
+cols = [["Owned", ""]]
+
+[[tables]]
+title = "Slot 1: levels"
+path = "/Slot 1/Levels"
+name = []
+cols = [
+    ["Map", "/Map"],
+    ["Compass", "/Compass"],
+    ["Triforce piece", "/Triforce piece"],
+]
+
+[[tables]]
+title = "Slot 2: levels"
+path = "/Slot 2/Levels"
+name = []
+cols = [
+    ["Map", "/Map"],
+    ["Compass", "/Compass"],
+    ["Triforce piece", "/Triforce piece"],
+]
+
+[[tables]]
+title = "Slot 3: levels"
+path = "/Slot 3/Levels"
+name = []
+cols = [
+    ["Map", "/Map"],
+    ["Compass", "/Compass"],
+    ["Triforce piece", "/Triforce piece"],
+]

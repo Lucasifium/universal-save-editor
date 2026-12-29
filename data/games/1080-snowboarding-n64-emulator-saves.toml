@@ -1,0 +1,71 @@
+name = "1080° Snowboarding (N64, emulator saves)"
+tab = "Progress"
+accent = [70, 130, 190]
+kind = "1080° Snowboarding save"
+markers = ["/Contest", "/Tricks"]
+subtitle = "The cartridge save (.sra) of an emulator, or its combined file (.srm)."
+
+[[sections]]
+title = "General"
+rows = [
+    ["Progress", "/General/Progress"],
+    ["Music volume", "/General/Music volume"],
+    ["Effects volume", "/General/Effects volume"],
+    ["Voice volume", "/General/Voice volume"],
+]
+
+[[tables]]
+title = "Tricks learned"
+path = "/Tricks"
+name = []
+cols = [["Learned", ""]]
+
+[[tables]]
+title = "Courses"
+path = "/Courses"
+name = []
+cols = [
+    ["Unlocked", "/Unlocked"],
+    ["Time attack completed", "/Time attack completed"],
+    ["Trick attack completed", "/Trick attack completed"],
+]
+
+[[tables]]
+title = "Best times"
+path = "/Best times"
+name = []
+cols = [
+    ["Name", "/Name"],
+    ["Rider", "/Rider"],
+    ["Board", "/Board"],
+    ["Minutes", "/Minutes"],
+    ["Seconds", "/Seconds"],
+    ["Hundredths", "/Hundredths"],
+]
+
+[[tables]]
+title = "Best scores"
+path = "/Best scores"
+name = []
+cols = [
+    ["Name", "/Name"],
+    ["Rider", "/Rider"],
+    ["Board", "/Board"],
+    ["Score", "/Score"],
+]
+
+[[tables]]
+title = "Contest"
+path = "/Contest"
+name = []
+cols = [
+    ["Name", "/Name"],
+    ["Rider", "/Rider"],
+    ["Board", "/Board"],
+    ["Crystal Lake", "/Crystal Lake"],
+    ["Air Make", "/Air Make"],
+    ["Crystal Peak", "/Crystal Peak"],
+    ["Half Pipe", "/Half Pipe"],
+    ["Golden Forest", "/Golden Forest"],
+    ["Total", "/Total"],
+]

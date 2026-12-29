@@ -1,0 +1,23 @@
+!kind|LEGO Star Wars: The Video Game save
+!size|214
+!is|0|0005
+!le|114|u32|10|8|19
+!sum|u32|u32|0|210|210
+General>Studs|204|u32|0..4000000000
+Minikits>Negotiations|114|u32|-
+Minikits>Invasion of Naboo|11c|u32|-
+Minikits>Escape from Naboo|124|u32|-
+Minikits>Mos Espa Podrace|12c|u32|-
+Minikits>Retake Theed Palace|134|u32|-
+Minikits>Darth Maul|13c|u32|-
+Minikits>Discovery on Kamino|14c|u32|-
+Minikits>Droid Factory|154|u32|-
+Minikits>Jedi Battle|15c|u32|-
+Minikits>Gunship Cavalry|164|u32|-
+Minikits>Count Dooku|16c|u32|-
+Minikits>Battle Over Coruscant|17c|u32|-
+Minikits>Chancellor in Peril|184|u32|-
+Minikits>General Grievous|18c|u32|-
+Minikits>Defense of Kashyyyk|194|u32|-
+Minikits>Ruin of the Jedi|19c|u32|-
+Minikits>Darth Vader|1a4|u32|-
