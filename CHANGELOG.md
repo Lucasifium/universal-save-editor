@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- New game: Sega Superstars Tennis (PlayStation 2) (the scores in all ten high score tables).
+- New game: WWF WrestleMania 2000 (N64, emulator saves) (every wrestler's name and ring name, for each of the four outfits).
+- New game: WCW/nWo Revenge (N64, emulator saves) (every wrestler's name and ring name, for each of the four outfits).
 - New game: Super Mario Galaxy 2 (Switch) (for each slot the lives, Star Bits, coins, deaths, the Hungry Lumas, the Power Star gates, and every Power Star and Comet Medal by world).
 - New game: Super Mario Galaxy (Switch) (for each slot and for Mario and Luigi the Star Bits, deaths, the Hungry Lumas and every Power Star by portal).
 - New game: The Legend of Zelda (NES, emulator saves) (rupees, keys, bombs, heart containers, equipment, and the map, compass and Triforce piece of every level).
