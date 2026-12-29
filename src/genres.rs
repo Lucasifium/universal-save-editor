@@ -913,6 +913,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Resident Evil HD Remaster", "action"),
     ("Resident Evil Requiem", "action"),
     ("Resident Evil Village", "action"),
+    ("Revenge of the Savage Planet", "action"),
     ("RimWorld", "simulation"),
     ("Rise of the Tomb Raider", "action"),
     ("Risk of Rain 2", "roguelike"),

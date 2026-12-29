@@ -9,6 +9,12 @@
 - Red Dead Redemption 2: PlayStation 4 saves open and edit.
 - Resident Evil 0 and Resident Evil HD Remaster: Switch saves open and edit.
 - Resident Evil 5 and 6: PlayStation 4 saves open and edit.
+- New game: Revenge of the Savage Planet (stash, bag and cash). Its saves opened on the screen of Journey to the Savage Planet before.
+- Saves of some games opened on another game's screen: Middle-earth: Shadow of Mordor on Sekiro's, Dragon Ball Z: Budokai Tenkaichi 3 on Budokai Tenkaichi 2's, Call of Duty: Black Ops Cold War on FTL's, and long lists in JSON files on Touhou Luna Nights'. They no longer do.
+- DOOM: saves of versions 1.1 and 1.2 open with their screen.
+- Mount & Blade: With Fire & Sword: saves with companions in the party open.
+- Pokémon Diamond, Pearl, Platinum, HeartGold and SoulSilver: a save file that was written only once opens.
+- Hyperdimension Neptunia Re;Birth2: credits go up to 99,999,999.
 
 ## 1.1.1
 
