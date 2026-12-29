@@ -70454,8 +70454,8 @@ Save1.sav from %USERPROFILE%\\AppData\\LocalLow\\ArkProject\\ChronoArk. Time mon
 SaveData from the save folder of Warhammer Survivors. Coins. Close the game first.
 = SaveData da la cartella dei salvataggi di Warhammer Survivors. Monete. Chiudi prima il gioco.
 
-SaveData.Nuts from %LOCALAPPDATA%\\Nuts\\Saved\\SaveGames. Minigame high scores and wins. The chapter you have reached stays in the Tree. Close the game first.
-= SaveData.Nuts da %LOCALAPPDATA%\Nuts\Saved\SaveGames. Record e vittorie dei minigiochi. Il capitolo raggiunto resta nell'Albero. Chiudi prima il gioco.
+SaveData.Nuts from %LOCALAPPDATA%\\ItTakesTwo. Minigame high scores and wins. The chapter you have reached stays in the Tree. Close the game first.
+= SaveData.Nuts da %LOCALAPPDATA%\ItTakesTwo. Record e vittorie dei minigiochi. Il capitolo raggiunto resta nell'Albero. Chiudi prima il gioco.
 
 SaveSlot.sav from %LOCALAPPDATA%\\CrabChampions\\Saved\\SaveGames. Keys, account level and the wins and attempts of each difficulty. Close the game first.
 = SaveSlot.sav da %LOCALAPPDATA%\CrabChampions\Saved\SaveGames. Chiavi, livello account e vittorie e tentativi di ogni difficoltà. Chiudi prima il gioco.
@@ -70499,7 +70499,7 @@ World 0
 Zefira
 = Zefira
 
-data.sav from the User folder inside the game's install folder. Tries for the first worlds and the furthest tutorial reached. Close the game first.
+data.sav from the User folder inside the game's install folder. Tries for the first worlds. Close the game first.
 = data.sav da la cartella User dell'installazione. Tentativi nei primi mondi. Chiudi prima il gioco.
 
 profile.json from the save folder of House Flipper 2. Money and statistics. Close the game first.
@@ -70576,3 +70576,114 @@ Game screen: your coins
 
 (open the file with the file browser)
 = (apri il file con il selettore di file)
+
+RhythmWeightlifter
+= RhythmWeightlifter
+
+OrientalDubstep
+= OrientalDubstep
+
+IntimateH
+= IntimateH
+
+GongXi
+= GongXi
+
+Unreachable
+= Unreachable
+
+Pomeranian
+= Pomeranian
+
+SongOfTheSeaH
+= SongOfTheSeaH
+
+BeansHopper
+= BeansHopper
+
+MeetAndTweet
+= MeetAndTweet
+
+Lounge
+= Lounge
+
+ClassyH
+= ClassyH
+
+DistantDuet
+= DistantDuet
+
+DistantDuetH
+= DistantDuetH
+
+Lesmis
+= Lesmis
+
+BlackestLuxuryCar
+= BlackestLuxuryCar
+
+Heldbeats
+= Heldbeats
+
+Unbeatable
+= Unbeatable
+
+Invisible
+= Invisible
+
+InvisibleH
+= InvisibleH
+
+Steinway
+= Steinway
+
+KnowYou
+= KnowYou
+
+Murmurs
+= Murmurs
+
+SparkLine
+= SparkLine
+
+InsomniacHard
+= InsomniacHard
+
+LuckyBreak
+= LuckyBreak
+
+Freezeshot
+= Freezeshot
+
+VividStasis
+= VividStasis
+
+FreezeshotH
+= FreezeshotH
+
+AthleteTherapy
+= AthleteTherapy
+
+StevensonsTango
+= StevensonsTango
+
+AthleteFinale
+= AthleteFinale
+
+HaileyDuet
+= HaileyDuet
+
+Beatblock
+= Beatblock
+
+EdegaRave
+= EdegaRave
+
+PaigesReckoning
+= PaigesReckoning
+
+Blurred
+= Blurred
+
+Bitterness
+= Bitterness

@@ -70450,8 +70450,8 @@ Save1.sav from %USERPROFILE%\\AppData\\LocalLow\\ArkProject\\ChronoArk. Time mon
 SaveData from the save folder of Warhammer Survivors. Coins. Close the game first.
 = Warhammer Survivors のセーブフォルダー の SaveData。コイン。先にゲームを終了してください。
 
-SaveData.Nuts from %LOCALAPPDATA%\\Nuts\\Saved\\SaveGames. Minigame high scores and wins. The chapter you have reached stays in the Tree. Close the game first.
-= %LOCALAPPDATA%\Nuts\Saved\SaveGames の SaveData.Nuts。ミニゲームの最高記録と勝利数。到達した章はツリーのままです。先にゲームを終了してください。
+SaveData.Nuts from %LOCALAPPDATA%\\ItTakesTwo. Minigame high scores and wins. The chapter you have reached stays in the Tree. Close the game first.
+= %LOCALAPPDATA%\ItTakesTwo の SaveData.Nuts。ミニゲームの最高記録と勝利数。到達した章はツリーのままです。先にゲームを終了してください。
 
 SaveSlot.sav from %LOCALAPPDATA%\\CrabChampions\\Saved\\SaveGames. Keys, account level and the wins and attempts of each difficulty. Close the game first.
 = %LOCALAPPDATA%\CrabChampions\Saved\SaveGames の SaveSlot.sav。鍵、アカウントレベル、各難易度の勝利数と挑戦回数。先にゲームを終了してください。
@@ -70495,7 +70495,7 @@ World 0
 Zefira
 = Zefira
 
-data.sav from the User folder inside the game's install folder. Tries for the first worlds and the furthest tutorial reached. Close the game first.
+data.sav from the User folder inside the game's install folder. Tries for the first worlds. Close the game first.
 = インストール先の User フォルダー の data.sav。最初のワールドの挑戦回数。先にゲームを終了してください。
 
 profile.json from the save folder of House Flipper 2. Money and statistics. Close the game first.
@@ -70572,3 +70572,114 @@ Game screen: your coins
 
 (open the file with the file browser)
 = （ファイルブラウザーでファイルを開いてください）
+
+RhythmWeightlifter
+= RhythmWeightlifter
+
+OrientalDubstep
+= OrientalDubstep
+
+IntimateH
+= IntimateH
+
+GongXi
+= GongXi
+
+Unreachable
+= Unreachable
+
+Pomeranian
+= Pomeranian
+
+SongOfTheSeaH
+= SongOfTheSeaH
+
+BeansHopper
+= BeansHopper
+
+MeetAndTweet
+= MeetAndTweet
+
+Lounge
+= Lounge
+
+ClassyH
+= ClassyH
+
+DistantDuet
+= DistantDuet
+
+DistantDuetH
+= DistantDuetH
+
+Lesmis
+= Lesmis
+
+BlackestLuxuryCar
+= BlackestLuxuryCar
+
+Heldbeats
+= Heldbeats
+
+Unbeatable
+= Unbeatable
+
+Invisible
+= Invisible
+
+InvisibleH
+= InvisibleH
+
+Steinway
+= Steinway
+
+KnowYou
+= KnowYou
+
+Murmurs
+= Murmurs
+
+SparkLine
+= SparkLine
+
+InsomniacHard
+= InsomniacHard
+
+LuckyBreak
+= LuckyBreak
+
+Freezeshot
+= Freezeshot
+
+VividStasis
+= VividStasis
+
+FreezeshotH
+= FreezeshotH
+
+AthleteTherapy
+= AthleteTherapy
+
+StevensonsTango
+= StevensonsTango
+
+AthleteFinale
+= AthleteFinale
+
+HaileyDuet
+= HaileyDuet
+
+Beatblock
+= Beatblock
+
+EdegaRave
+= EdegaRave
+
+PaigesReckoning
+= PaigesReckoning
+
+Blurred
+= Blurred
+
+Bitterness
+= Bitterness

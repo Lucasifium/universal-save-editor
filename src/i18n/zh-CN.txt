@@ -70445,8 +70445,8 @@ Save1.sav from %USERPROFILE%\\AppData\\LocalLow\\ArkProject\\ChronoArk. Time mon
 SaveData from the save folder of Warhammer Survivors. Coins. Close the game first.
 = Warhammer Survivors 的存档文件夹 中的 SaveData。硬币。请先关闭游戏。
 
-SaveData.Nuts from %LOCALAPPDATA%\\Nuts\\Saved\\SaveGames. Minigame high scores and wins. The chapter you have reached stays in the Tree. Close the game first.
-= %LOCALAPPDATA%\Nuts\Saved\SaveGames 中的 SaveData.Nuts。小游戏最高分和胜场。已到达的章节仅在树视图中。请先关闭游戏。
+SaveData.Nuts from %LOCALAPPDATA%\\ItTakesTwo. Minigame high scores and wins. The chapter you have reached stays in the Tree. Close the game first.
+= %LOCALAPPDATA%\ItTakesTwo 中的 SaveData.Nuts。小游戏最高分和胜场。已到达的章节仅在树视图中。请先关闭游戏。
 
 SaveSlot.sav from %LOCALAPPDATA%\\CrabChampions\\Saved\\SaveGames. Keys, account level and the wins and attempts of each difficulty. Close the game first.
 = %LOCALAPPDATA%\CrabChampions\Saved\SaveGames 中的 SaveSlot.sav。钥匙、账号等级以及各难度的胜场和尝试次数。请先关闭游戏。
@@ -70490,7 +70490,7 @@ World 0
 Zefira
 = Zefira
 
-data.sav from the User folder inside the game's install folder. Tries for the first worlds and the furthest tutorial reached. Close the game first.
+data.sav from the User folder inside the game's install folder. Tries for the first worlds. Close the game first.
 = 游戏安装目录的 User 文件夹 中的 data.sav。前几个世界的尝试次数。请先关闭游戏。
 
 profile.json from the save folder of House Flipper 2. Money and statistics. Close the game first.
@@ -70567,3 +70567,114 @@ Game screen: your coins
 
 (open the file with the file browser)
 = （请用文件浏览器打开该文件）
+
+RhythmWeightlifter
+= RhythmWeightlifter
+
+OrientalDubstep
+= OrientalDubstep
+
+IntimateH
+= IntimateH
+
+GongXi
+= GongXi
+
+Unreachable
+= Unreachable
+
+Pomeranian
+= Pomeranian
+
+SongOfTheSeaH
+= SongOfTheSeaH
+
+BeansHopper
+= BeansHopper
+
+MeetAndTweet
+= MeetAndTweet
+
+Lounge
+= Lounge
+
+ClassyH
+= ClassyH
+
+DistantDuet
+= DistantDuet
+
+DistantDuetH
+= DistantDuetH
+
+Lesmis
+= Lesmis
+
+BlackestLuxuryCar
+= BlackestLuxuryCar
+
+Heldbeats
+= Heldbeats
+
+Unbeatable
+= Unbeatable
+
+Invisible
+= Invisible
+
+InvisibleH
+= InvisibleH
+
+Steinway
+= Steinway
+
+KnowYou
+= KnowYou
+
+Murmurs
+= Murmurs
+
+SparkLine
+= SparkLine
+
+InsomniacHard
+= InsomniacHard
+
+LuckyBreak
+= LuckyBreak
+
+Freezeshot
+= Freezeshot
+
+VividStasis
+= VividStasis
+
+FreezeshotH
+= FreezeshotH
+
+AthleteTherapy
+= AthleteTherapy
+
+StevensonsTango
+= StevensonsTango
+
+AthleteFinale
+= AthleteFinale
+
+HaileyDuet
+= HaileyDuet
+
+Beatblock
+= Beatblock
+
+EdegaRave
+= EdegaRave
+
+PaigesReckoning
+= PaigesReckoning
+
+Blurred
+= Blurred
+
+Bitterness
+= Bitterness

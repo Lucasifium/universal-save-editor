@@ -2,7 +2,7 @@ name = "A Dance of Fire and Ice"
 tab = "Player"
 accent = [220, 70, 70]
 markers = ["/dlcStoryProgress", "/useAsynchronousInput", "/globalVolume"]
-subtitle = '''data.sav from the User folder inside the game's install folder. Tries for the first worlds and the furthest tutorial reached. Close the game first.'''
+subtitle = '''data.sav from the User folder inside the game's install folder. Tries for the first worlds. Close the game first.'''
 
 [[sections]]
 title = "Attempts"

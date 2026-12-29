@@ -70418,8 +70418,8 @@ Save1.sav from %USERPROFILE%\\AppData\\LocalLow\\ArkProject\\ChronoArk. Time mon
 SaveData from the save folder of Warhammer Survivors. Coins. Close the game first.
 = Warhammer Survivors 저장 폴더의 SaveData. 코인. 먼저 게임을 종료하세요.
 
-SaveData.Nuts from %LOCALAPPDATA%\\Nuts\\Saved\\SaveGames. Minigame high scores and wins. The chapter you have reached stays in the Tree. Close the game first.
-= %LOCALAPPDATA%\Nuts\Saved\SaveGames의 SaveData.Nuts. 미니게임 최고 점수와 승리 수. 도달한 챕터는 트리에 남습니다. 먼저 게임을 종료하세요.
+SaveData.Nuts from %LOCALAPPDATA%\\ItTakesTwo. Minigame high scores and wins. The chapter you have reached stays in the Tree. Close the game first.
+= %LOCALAPPDATA%\ItTakesTwo의 SaveData.Nuts. 미니게임 최고 점수와 승리 수. 도달한 챕터는 트리에 남습니다. 먼저 게임을 종료하세요.
 
 SaveSlot.sav from %LOCALAPPDATA%\\CrabChampions\\Saved\\SaveGames. Keys, account level and the wins and attempts of each difficulty. Close the game first.
 = %LOCALAPPDATA%\CrabChampions\Saved\SaveGames의 SaveSlot.sav. 열쇠, 계정 레벨, 난이도별 승리와 도전 횟수. 먼저 게임을 종료하세요.
@@ -70463,7 +70463,7 @@ World 0
 Zefira
 = Zefira
 
-data.sav from the User folder inside the game's install folder. Tries for the first worlds and the furthest tutorial reached. Close the game first.
+data.sav from the User folder inside the game's install folder. Tries for the first worlds. Close the game first.
 = 설치 폴더의 User 폴더의 data.sav. 처음 월드의 도전 횟수. 먼저 게임을 종료하세요.
 
 profile.json from the save folder of House Flipper 2. Money and statistics. Close the game first.
@@ -70540,3 +70540,114 @@ Game screen: your coins
 
 (open the file with the file browser)
 = (파일 탐색기로 파일을 여세요)
+
+RhythmWeightlifter
+= RhythmWeightlifter
+
+OrientalDubstep
+= OrientalDubstep
+
+IntimateH
+= IntimateH
+
+GongXi
+= GongXi
+
+Unreachable
+= Unreachable
+
+Pomeranian
+= Pomeranian
+
+SongOfTheSeaH
+= SongOfTheSeaH
+
+BeansHopper
+= BeansHopper
+
+MeetAndTweet
+= MeetAndTweet
+
+Lounge
+= Lounge
+
+ClassyH
+= ClassyH
+
+DistantDuet
+= DistantDuet
+
+DistantDuetH
+= DistantDuetH
+
+Lesmis
+= Lesmis
+
+BlackestLuxuryCar
+= BlackestLuxuryCar
+
+Heldbeats
+= Heldbeats
+
+Unbeatable
+= Unbeatable
+
+Invisible
+= Invisible
+
+InvisibleH
+= InvisibleH
+
+Steinway
+= Steinway
+
+KnowYou
+= KnowYou
+
+Murmurs
+= Murmurs
+
+SparkLine
+= SparkLine
+
+InsomniacHard
+= InsomniacHard
+
+LuckyBreak
+= LuckyBreak
+
+Freezeshot
+= Freezeshot
+
+VividStasis
+= VividStasis
+
+FreezeshotH
+= FreezeshotH
+
+AthleteTherapy
+= AthleteTherapy
+
+StevensonsTango
+= StevensonsTango
+
+AthleteFinale
+= AthleteFinale
+
+HaileyDuet
+= HaileyDuet
+
+Beatblock
+= Beatblock
+
+EdegaRave
+= EdegaRave
+
+PaigesReckoning
+= PaigesReckoning
+
+Blurred
+= Blurred
+
+Bitterness
+= Bitterness
