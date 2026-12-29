@@ -13,6 +13,24 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 
 | Game | Screen |
 |---|---|
+| Bomb Rush Cyberfunk | Reputation in each area, unlocked characters and locked abilities |
+| Breathedge | Health, oxygen, hunger, thirst, battery and temperature |
+| Crossy Road | Coins and your high score |
+| Demon Slayer: The Hinokami Chronicles | Kimetsu Points and item counts, from the PlayStation and Switch versions |
+| Fast Food Simulator | Money, level, experience and the day |
+| Five Nights at Freddy's: Help Wanted 2 | Coins |
+| House of Legacy | Money, yuanbao, food, vegetables and meat |
+| MiChangSheng | Spirit stones, experience, HP, aptitude, comprehension and age |
+| NEO Scavenger | Your money |
+| Okami HD | Money, praise, items and treasures of every save slot |
+| Secrets of Grindea | Money, level, skill points and item counts |
+| Session: Skate Sim | Money, sponsor standing and park objects |
+| Spaceflight Simulator | The fuel in every tank of your rockets |
+| SUPERHOT | The finished story and unlock-everything switches |
+| Tale of Wuxia: The Pre-Sequel | Money, attribute points and item counts |
+| Tale of Wuxia | Money, attack, defence, stamina, mood, bag counts and friendship |
+| Tavern Manager Simulator | Gold, debt, prestige, stock and staff experience |
+| Wo Long: Fallen Dynasty | Copper, Genuine Qi and Accolades |
 | 10 Million Pixels | *Ball*: damage, speed, recall and the other stats of each ball, from a slot's `ballStats` files. |
 | 18 Wheels of Steel: Convoy | *Driver*: money, points and totals. |
 | 18 Wheels of Steel: Haulin' and American Long Haul | *Driver*: money, police attention and deliveries until the next hire. |

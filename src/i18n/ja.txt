@@ -70479,8 +70479,119 @@ Game screen: the world and level you continue from, lives, coins and score
 Game screen: health, medipacks, flares and shotgun shells
 = ゲーム画面：体力、メディパック、発炎筒、ショットガンの弾
 
+SaveGame files from %LOCALAPPDATA%\Breathedge\Saved\SaveGames. Close the game first.
+= %LOCALAPPDATA%\Breathedge\Saved\SaveGamesにあるSaveGame。先にゲームを閉じてください。
+
+latest-save.dat from the game's save folder. Close the game first.
+= ゲームのセーブフォルダーにあるlatest-save.dat。先にゲームを閉じてください。
+
+The DefaultData save from the PlayStation or Switch version.
+= PlayStation版またはSwitch版のDefaultDataセーブ。
+
+Kimetsu Points
+= 鬼滅ポイント
+
+ProjectBakery_EA_SaveWorld1.sav from %LOCALAPPDATA%\ProjectBakery\Saved\SaveGames. Close the game first.
+= %LOCALAPPDATA%\ProjectBakery\Saved\SaveGamesにあるProjectBakery_EA_SaveWorld1.sav。先にゲームを閉じてください。
+
+Slot0.sav from the game's SaveGames folder. Close the game first.
+= ゲームのSaveGamesフォルダーにあるSlot0.sav。先にゲームを閉じてください。
+
+GameData.es3 from the game's save folder. Close the game first.
+= ゲームのセーブフォルダーにあるGameData.es3。先にゲームを閉じてください。
+
+Yuanbao
+= 元宝
+
+nsSGv1.sol from the game's Flash save folder. Close the game first.
+= ゲームのFlashセーブフォルダーにあるnsSGv1.sol。先にゲームを閉じてください。
+
+The OKAMI file from Steam's userdata folder, with all 30 slots. Close the game first.
+= SteamのuserdataフォルダーにあるOKAMIファイル（全30スロット）。先にゲームを閉じてください。
+
+Praise
+= 幸玉
+
+Total praise
+= 幸玉の合計
+
+PlayerInventorySaveSlot.sav from %LOCALAPPDATA%\SessionGame\Saved\SaveGames. Close the game first.
+= %LOCALAPPDATA%\SessionGame\Saved\SaveGamesにあるPlayerInventorySaveSlot.sav。先にゲームを閉じてください。
+
+Skater
+= スケーター
+
+Sponsors
+= スポンサー
+
+Rockets.txt from the world's Persistent folder. A tank holds from 0 (empty) to 1 (full). Close the game first.
+= ワールドのPersistentフォルダーにあるRockets.txt。タンクは0（空）から1（満タン）です。先にゲームを閉じてください。
+
+The .hot save files. Close the game first.
+= .hotのセーブファイル。先にゲームを閉じてください。
+
+Save files from the game's SaveData folder. Close the game first.
+= ゲームのSaveDataフォルダーにあるセーブファイル。先にゲームを閉じてください。
+
+Save0.xml from %USERPROFILE%\AppData\LocalLow\OneMoreTime\Tavern Manager Simulator. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\OneMoreTime\Tavern Manager SimulatorにあるSave0.xml。先にゲームを閉じてください。
+
+SAVEDATA.BIN from Documents\KoeiTecmo\WoLong\Savedata. Close the game first.
+= Documents\KoeiTecmo\WoLong\SavedataにあるSAVEDATA.BIN。先にゲームを閉じてください。
+
+Genuine Qi
+= 真気
+
+Accolades
+= 称号点
+
+Game screen: health, oxygen, hunger, thirst, battery and temperature
+= ゲーム画面：体力、酸素、空腹、渇き、バッテリー、体温
+
+Game screen: coins and your high score
+= ゲーム画面：コインと自己ベスト
+
 the game's save folder
 = ゲームのセーブフォルダー
+
+Game screen: Kimetsu Points and item counts, from the PlayStation and Switch versions
+= ゲーム画面：鬼滅ポイントとアイテム数（PlayStation版とSwitch版）
+
+a save exported from the console
+= 本体からエクスポートしたセーブ
+
+Game screen: money, level, experience and the day
+= ゲーム画面：所持金、レベル、経験値、日数
+
+Game screen: money, yuanbao, food, vegetables and meat
+= ゲーム画面：所持金、元宝、食料、野菜、肉
+
+the game's Flash save folder
+= ゲームのFlashセーブフォルダー
+
+Game screen: money, praise, items and treasures of every save slot
+= ゲーム画面：各スロットの所持金、幸玉、道具、お宝
+
+Game screen: money, sponsor standing and park objects
+= ゲーム画面：所持金、スポンサー評価、パークオブジェクト
+
+Game screen: the fuel in every tank of your rockets
+= ゲーム画面：ロケットの各タンクの燃料
+
+Game screen: the finished story and unlock-everything switches
+= ゲーム画面：ストーリークリアと全解放のスイッチ
+
+Game screen: money, attack, defence, stamina, mood, bag counts and friendship
+= ゲーム画面：所持金、攻撃、防御、スタミナ、気分、所持品の数、好感度
+
+Game screen: money, attribute points and item counts
+= ゲーム画面：所持金、能力ポイント、アイテム数
+
+Game screen: gold, debt, prestige, stock and staff experience
+= ゲーム画面：所持金貨、借金、名声、在庫、店員の経験値
+
+Game screen: Copper, Genuine Qi and Accolades
+= ゲーム画面：銅銭、真気、称号点
 
 Talent stars
 = 才能の星
@@ -71946,6 +72057,54 @@ Game screen: levels completed, last level and plush toys
 Game screen: cookies, fish and the cats' health
 = ゲーム画面：クッキー、魚、ネコの体力
 
+The .cha character files in %APPDATA%\Secrets of Grindea\Characters. Close the game first.
+= %APPDATA%\Secrets of Grindea\Charactersにある.chaキャラクターファイル。先にゲームを閉じてください。
+
+Silver skill points
+= 銀のスキルポイント
+
+Gold skill points
+= 金のスキルポイント
+
+Game screen: money, level, skill points and item counts
+= ゲーム画面：所持金、レベル、スキルポイント、アイテム数
+
+Cultivator
+= 修士
+
+The Avatar files from the game's save folder. Close the game first.
+= ゲームのセーブフォルダーにあるAvatarファイル。先にゲームを閉じてください。
+
+Spirit stones
+= 霊石
+
+Aptitude
+= 資質
+
+Comprehension
+= 悟性
+
+Divine sense
+= 神識
+
+State of mind
+= 心境
+
+Dao points
+= 悟道点
+
+Lifespan
+= 寿元
+
+Game screen: spirit stones, experience, HP, aptitude, comprehension and age
+= ゲーム画面：霊石、経験値、HP、資質、悟性、年齢
+
+GameProgress0.brp, one for each save slot. Close the game first.
+= GameProgress0.brp（セーブスロットごとに1つ）。先にゲームを閉じてください。
+
+Game screen: reputation in each area, unlocked characters and locked abilities
+= ゲーム画面：各エリアのレピュテーション、解放済みキャラクター、ロック中の能力
+
 <name>.save from Documents\Barotrauma\Saves\Multiplayer. The campaign's money, levels passed, reputation with each faction, and your hired crew's experience, salary, talent points and skills. The file holds the submarine as well; it is kept as it is. The players of a multiplayer campaign are in the <name>_CharacterData.xml beside it, which has its own screen. Close the game first.
 = Documents\Barotrauma\Saves\Multiplayer の <name>.save。キャンペーンの所持金、クリアしたレベル数、各勢力との評判、雇った乗組員の経験値・給料・タレントポイント・スキルを編集できます。ファイルには潜水艦も含まれますが、そのまま保持されます。マルチプレイのキャンペーンのプレイヤーは隣の <name>_CharacterData.xml にあり、専用の画面で開きます。先にゲームを閉じてください。
 
@@ -72869,9 +73028,6 @@ Unrefined explosive
 
 Phoenix drivers
 = フェニックスドライバー
-
-Kimetsu Points
-= 鬼滅ポイント
 
 Amber
 = アンバー

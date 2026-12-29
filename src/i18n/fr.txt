@@ -29232,9 +29232,6 @@ yes
 (actuated)
 = (activé)
 
-#
-= N°
-
 (open)
 = (ouvert)
 
@@ -70478,8 +70475,119 @@ Game screen: the world and level you continue from, lives, coins and score
 Game screen: health, medipacks, flares and shotgun shells
 = Écran de jeu : santé, trousses de soins, fusées et cartouches
 
+SaveGame files from %LOCALAPPDATA%\Breathedge\Saved\SaveGames. Close the game first.
+= SaveGame depuis %LOCALAPPDATA%\Breathedge\Saved\SaveGames. Fermez d'abord le jeu.
+
+latest-save.dat from the game's save folder. Close the game first.
+= latest-save.dat dans le dossier de sauvegarde du jeu. Fermez d'abord le jeu.
+
+The DefaultData save from the PlayStation or Switch version.
+= La sauvegarde DefaultData de la version PlayStation ou Switch.
+
+Kimetsu Points
+= Points Kimetsu
+
+ProjectBakery_EA_SaveWorld1.sav from %LOCALAPPDATA%\ProjectBakery\Saved\SaveGames. Close the game first.
+= ProjectBakery_EA_SaveWorld1.sav depuis %LOCALAPPDATA%\ProjectBakery\Saved\SaveGames. Fermez d'abord le jeu.
+
+Slot0.sav from the game's SaveGames folder. Close the game first.
+= Slot0.sav dans le dossier SaveGames du jeu. Fermez d'abord le jeu.
+
+GameData.es3 from the game's save folder. Close the game first.
+= GameData.es3 dans le dossier de sauvegarde du jeu. Fermez d'abord le jeu.
+
+Yuanbao
+= Yuanbao
+
+nsSGv1.sol from the game's Flash save folder. Close the game first.
+= nsSGv1.sol dans le dossier de sauvegarde Flash du jeu. Fermez d'abord le jeu.
+
+The OKAMI file from Steam's userdata folder, with all 30 slots. Close the game first.
+= Le fichier OKAMI du dossier userdata de Steam, avec les 30 emplacements. Fermez d'abord le jeu.
+
+Praise
+= Louange
+
+Total praise
+= Louange totale
+
+PlayerInventorySaveSlot.sav from %LOCALAPPDATA%\SessionGame\Saved\SaveGames. Close the game first.
+= PlayerInventorySaveSlot.sav depuis %LOCALAPPDATA%\SessionGame\Saved\SaveGames. Fermez d'abord le jeu.
+
+Skater
+= Skateur
+
+Sponsors
+= Sponsors
+
+Rockets.txt from the world's Persistent folder. A tank holds from 0 (empty) to 1 (full). Close the game first.
+= Rockets.txt du dossier Persistent du monde. Un réservoir va de 0 (vide) à 1 (plein). Fermez d'abord le jeu.
+
+The .hot save files. Close the game first.
+= Les fichiers de sauvegarde .hot. Fermez d'abord le jeu.
+
+Save files from the game's SaveData folder. Close the game first.
+= Fichiers de sauvegarde du dossier SaveData du jeu. Fermez d'abord le jeu.
+
+Save0.xml from %USERPROFILE%\AppData\LocalLow\OneMoreTime\Tavern Manager Simulator. Close the game first.
+= Save0.xml depuis %USERPROFILE%\AppData\LocalLow\OneMoreTime\Tavern Manager Simulator. Fermez d'abord le jeu.
+
+SAVEDATA.BIN from Documents\KoeiTecmo\WoLong\Savedata. Close the game first.
+= SAVEDATA.BIN depuis Documents\KoeiTecmo\WoLong\Savedata. Fermez d'abord le jeu.
+
+Genuine Qi
+= Qi véritable
+
+Accolades
+= Distinctions
+
+Game screen: health, oxygen, hunger, thirst, battery and temperature
+= Écran de jeu : santé, oxygène, faim, soif, batterie et température
+
+Game screen: coins and your high score
+= Écran de jeu : pièces et votre meilleur score
+
 the game's save folder
 = le dossier de sauvegarde du jeu
+
+Game screen: Kimetsu Points and item counts, from the PlayStation and Switch versions
+= Écran de jeu : points Kimetsu et quantités d'objets, des versions PlayStation et Switch
+
+a save exported from the console
+= une sauvegarde exportée depuis la console
+
+Game screen: money, level, experience and the day
+= Écran de jeu : argent, niveau, expérience et jour
+
+Game screen: money, yuanbao, food, vegetables and meat
+= Écran de jeu : argent, yuanbao, nourriture, légumes et viande
+
+the game's Flash save folder
+= le dossier de sauvegarde Flash du jeu
+
+Game screen: money, praise, items and treasures of every save slot
+= Écran de jeu : argent, louange, objets et trésors de chaque emplacement
+
+Game screen: money, sponsor standing and park objects
+= Écran de jeu : argent, rang chez les sponsors et objets de park
+
+Game screen: the fuel in every tank of your rockets
+= Écran de jeu : le carburant de chaque réservoir de vos fusées
+
+Game screen: the finished story and unlock-everything switches
+= Écran de jeu : les options histoire terminée et tout débloqué
+
+Game screen: money, attack, defence, stamina, mood, bag counts and friendship
+= Écran de jeu : argent, attaque, défense, endurance, humeur, contenu du sac et amitié
+
+Game screen: money, attribute points and item counts
+= Écran de jeu : argent, points d'attribut et quantités d'objets
+
+Game screen: gold, debt, prestige, stock and staff experience
+= Écran de jeu : or, dette, prestige, stock et expérience du personnel
+
+Game screen: Copper, Genuine Qi and Accolades
+= Écran de jeu : cuivre, Qi véritable et distinctions
 
 Talent stars
 = Étoiles de talent
@@ -71945,6 +72053,54 @@ Game screen: levels completed, last level and plush toys
 Game screen: cookies, fish and the cats' health
 = Écran de jeu : biscuits, poissons et santé des chats
 
+The .cha character files in %APPDATA%\Secrets of Grindea\Characters. Close the game first.
+= Les fichiers de personnage .cha dans %APPDATA%\Secrets of Grindea\Characters. Fermez d'abord le jeu.
+
+Silver skill points
+= Points de compétence d'argent
+
+Gold skill points
+= Points de compétence d'or
+
+Game screen: money, level, skill points and item counts
+= Écran de jeu : argent, niveau, points de compétence et quantités d'objets
+
+Cultivator
+= Cultivateur
+
+The Avatar files from the game's save folder. Close the game first.
+= Les fichiers Avatar du dossier de sauvegarde du jeu. Fermez d'abord le jeu.
+
+Spirit stones
+= Pierres spirituelles
+
+Aptitude
+= Aptitude
+
+Comprehension
+= Compréhension
+
+Divine sense
+= Sens divin
+
+State of mind
+= État d'esprit
+
+Dao points
+= Points de Dao
+
+Lifespan
+= Espérance de vie
+
+Game screen: spirit stones, experience, HP, aptitude, comprehension and age
+= Écran de jeu : pierres spirituelles, expérience, PV, aptitude, compréhension et âge
+
+GameProgress0.brp, one for each save slot. Close the game first.
+= GameProgress0.brp, un par emplacement. Fermez d'abord le jeu.
+
+Game screen: reputation in each area, unlocked characters and locked abilities
+= Écran de jeu : réputation dans chaque zone, personnages débloqués et capacités verrouillées
+
 <name>.save from Documents\Barotrauma\Saves\Multiplayer. The campaign's money, levels passed, reputation with each faction, and your hired crew's experience, salary, talent points and skills. The file holds the submarine as well; it is kept as it is. The players of a multiplayer campaign are in the <name>_CharacterData.xml beside it, which has its own screen. Close the game first.
 = <name>.save depuis Documents\Barotrauma\Saves\Multiplayer. L'argent de la campagne, les niveaux franchis, la réputation auprès de chaque faction, ainsi que l'expérience, le salaire, les points de talent et les compétences de votre équipage recruté. Le fichier contient aussi le sous-marin ; il est conservé tel quel. Les joueurs d'une campagne multijoueur se trouvent dans le <name>_CharacterData.xml à côté, qui a son propre écran. Fermez d'abord le jeu.
 
@@ -72868,9 +73024,6 @@ Unrefined explosive
 
 Phoenix drivers
 = Pilotes Phénix
-
-Kimetsu Points
-= Points Kimetsu
 
 Amber
 = Ambre
