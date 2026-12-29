@@ -1,0 +1,39 @@
+name = "Prison Simulator"
+tab = "Guard"
+accent = [200, 120, 40]
+kind = ".NET BinaryFormatter (PlayerData)"
+markers = ["/prisonMoney", "/playerMoney", "/PrisonName"]
+subtitle = '''<letters and numbers>.dat (one file per save) from %USERPROFILE%\AppData\LocalLow\Baked Games\Prison Simulator\Data. Money, skill points and what you carry. Close the game first.'''
+tiles = [
+    ["Money", "/playerMoney"],
+    ["Prison funds", "/prisonMoney"],
+    ["Skill points", "/AvaiblePoints"],
+]
+
+[[sections]]
+title = "Guard"
+rows = [
+    ["Money", "/playerMoney"],
+    ["Prison funds", "/prisonMoney"],
+    ["Skill points", "/AvaiblePoints"],
+]
+
+[[lists]]
+title = "Inventory"
+path = "/ItemsInventory"
+shape = "map"
+names = [
+    ["onionCrisps", "Onion crisps"],
+    ["cola", "Cola"],
+    ["caramelCake", "Caramel cake"],
+    ["knifeFragment", "Knife fragment"],
+    ["driedBeef", "Dried beef"],
+    ["corrugatedChips", "Crinkle-cut chips"],
+    ["orangeade", "Orangeade"],
+    ["saltyChips", "Salty chips"],
+    ["nutChocolate", "Nut chocolate"],
+    ["orangeDrink", "Orange drink"],
+    ["murderKnife", "Murder knife"],
+    ["cookies", "Cookies"],
+    ["multivitaminJuice", "Multivitamin juice"],
+]

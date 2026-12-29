@@ -1,0 +1,17 @@
+name = "Super Mario Bros. Remastered"
+tab = "Run"
+accent = [220, 70, 60]
+markers = ["/PowerStates", "/LevelsVisited", "/ChallengeScores", "/RedCoins"]
+subtitle = 'SMB1.sav, SMBLL.sav, SMBS.sav or SMBANN.sav from the saves folder. The world and level you continue from, lives, coins and score. Close the game first.'
+tiles = [["Lives", "/Lives"], ["Score", "/Score"]]
+
+[[sections]]
+title = "Run"
+rows = [
+    ["World", "/World"],
+    ["Level", "/Level"],
+    ["Lives", "/Lives"],
+    ["Coins", "/Coins"],
+    ["Score", "/Score"],
+    ["High score", "/HighScore"],
+]

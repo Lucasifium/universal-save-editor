@@ -10,6 +10,9 @@
 //! element by element there. Older saves name only `StructProperty`, not which struct, so the
 //! ways a struct can be written are tried until one fills the property exactly (`As`).
 
+mod bloodstained;
+mod stray;
+
 use super::{gvas_add as add, gvas_pal as pal};
 use crate::tree::{child, int_in, num, unique_key, Backend, Patches, TreeDoc};
 use serde_json::{Map, Value};
@@ -158,11 +161,18 @@ struct P<'a> {
     depth: usize,
     /// Byte arrays that hold a property list are read as one (`NESTED`).
     nested: bool,
+    /// The only array to do that with, when it isn't every one.
+    nested_at: Option<&'static str>,
+    /// A Bloodstained save, whose inventory and shards have layouts of their own.
+    bloodstained: bool,
 }
 
-/// The save classes that keep whole objects as byte arrays: Alaskan Road Truckers, Dispatch and
-/// Ready or Not.
-const NESTED: &[&str] = &["ATSSaveGame", "AdHocSaveGameV2", "CommanderProfile"];
+/// The save classes that keep whole objects as byte arrays: Alaskan Road Truckers, Dispatch,
+/// Ready or Not and Bloodstained.
+const NESTED: &[&str] = &["ATSSaveGame", "AdHocSaveGameV2", "CommanderProfile", bloodstained::CLASS];
+/// Games where only this array is read that way. Stray keeps whole levels in the others, which are
+/// left alone.
+const NESTED_AT: &[(&str, &str)] = &[(stray::CLASS, stray::DATA)];
 
 #[derive(Clone, Copy, PartialEq, Eq, Debug)]
 enum Stop {
@@ -185,7 +195,7 @@ const NATIVE: &[(&str, &str, usize)] = &[
 
 impl<'a> P<'a> {
     fn new(d: &'a [u8], pos: usize, stopped: &'a std::cell::Cell<Option<Stop>>) -> Self {
-        P { d, pos, leaves: vec![], editable: Vec::new(), names: Vec::new(), full_types: false, lwc: false, no_guid: false, untyped_maps: false, stopped, pal: false, pal_early: None, passive_lists: HashMap::new(), pal_world: false, skip_next: false, drop_next: false, limit: d.len(), last_chain: Arc::new([]), dialect: Dialect::Plain, depth: 0, nested: false, spots: HashMap::new() }
+        P { d, pos, leaves: vec![], editable: Vec::new(), names: Vec::new(), full_types: false, lwc: false, no_guid: false, untyped_maps: false, stopped, pal: false, pal_early: None, passive_lists: HashMap::new(), pal_world: false, skip_next: false, drop_next: false, limit: d.len(), last_chain: Arc::new([]), dialect: Dialect::Plain, depth: 0, nested: false, nested_at: None, bloodstained: false, spots: HashMap::new() }
     }
     fn take(&mut self, n: usize) -> Result<&[u8], String> {
         if self.stopped.get().is_some() {
@@ -1137,13 +1147,22 @@ impl<'a> P<'a> {
         // Palworld keeps most of a world (items, buildings, bases) as long byte arrays of its own
         // format: listed byte by byte they made a big world too large to open, and a byte there
         // means nothing on its own.
-        if inner == "ByteProperty" && self.pal && n > 256 && end.checked_sub(self.pos) == Some(n) {
+        if inner == "ByteProperty" && (self.pal || self.nested_at.is_some_and(|at| at != ptr)) && n > 256 && end.checked_sub(self.pos) == Some(n) {
             self.pos = end;
             return Ok(Value::String(format!("<{n} bytes>")));
         }
-        if inner == "ByteProperty" && self.nested && end.checked_sub(self.pos) == Some(n) {
+        if inner == "ByteProperty" && (self.nested || self.nested_at == Some(ptr)) && end.checked_sub(self.pos) == Some(n) {
             if let Some(m) = self.packed_list(end, ptr, sizes, count_at) {
                 return Ok(Value::Object(m));
+            }
+            if self.bloodstained && matches!(ptr, bloodstained::INVENTORY | bloodstained::SHARDS) {
+                let (at, leaves) = (self.pos, self.leaves.len());
+                let read = if ptr == bloodstained::INVENTORY { bloodstained::inventory(self, end, ptr) } else { bloodstained::shards(self, end, ptr) };
+                if read.is_ok() || self.stopped.get().is_some() {
+                    return read;
+                }
+                self.pos = at;
+                self.drop_leaves_from(leaves);
             }
         }
         let item = |i: usize| format!("{ptr}/{i}");
@@ -1994,6 +2013,8 @@ fn parse_body(d: &[u8], sections: bool, stamp: usize, magic: &[u8], tail_ok: boo
     p.pal_world = class == "/Script/Pal.PalWorldSaveGame";
     let short = class.rsplit('.').next().unwrap_or(&class).to_string();
     p.nested = NESTED.contains(&short.as_str());
+    p.nested_at = NESTED_AT.iter().find(|n| n.0 == short).map(|n| n.1);
+    p.bloodstained = short == bloodstained::CLASS;
     let rule = add::rule(&short).filter(|_| !p.full_types);
     if let Some(r) = rule {
         p.spots = std::iter::once(r.list).chain(r.seen).map(|l| (l, None)).collect();
@@ -2102,6 +2123,12 @@ fn parse_body(d: &[u8], sections: bool, stamp: usize, magic: &[u8], tail_ok: boo
     let mut doc = document(p, props, name, raw, rule, names);
     if short == super::trials_of_mana::CLASS {
         doc.rule(Arc::new(super::trials_of_mana::Bag));
+    }
+    if short == bloodstained::CLASS {
+        bloodstained::finish(&mut doc);
+    }
+    if short == stray::CLASS {
+        stray::finish(&mut doc);
     }
     Ok(doc)
 }
