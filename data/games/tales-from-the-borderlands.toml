@@ -1,0 +1,31 @@
+name = "Tales from the Borderlands"
+tab = "Fiona"
+accent = [210, 140, 50]
+kind = "Tales from the Borderlands save"
+markers = ["/Story/Values listed"]
+subtitle = '''_saveslot<n>_autosave.bundle from Documents\Telltale Games\<the game>. Fiona's money, the items she carries, and what happened in each episode. Close the game first.'''
+tiles = [["Money", "/Fiona/Money"]]
+
+[[sections]]
+title = "Fiona"
+rows = [["Money", "/Fiona/Money"]]
+
+[[tables]]
+title = "Episode 1"
+path = "/Episode 1"
+cols = [["Happened", "/Happened"]]
+
+[[tables]]
+title = "Episode 2"
+path = "/Episode 2"
+cols = [["Happened", "/Happened"]]
+
+[[tables]]
+title = "Episode 3"
+path = "/Episode 3"
+cols = [["Happened", "/Happened"]]
+
+[[tables]]
+title = "Items"
+path = "/Items"
+cols = [["Carried", "/Carried"]]

@@ -76899,6 +76899,15 @@ Game screen: money and items
 Game screen: toilet paper and premium coins
 = Écran de jeu : papier toilette et pièces premium
 
+Close the emulator first. Health is in eighths of a heart, so 24 is three hearts. Only the first file is shown. The save is kept twice in the file; both copies and the file's check are written.
+= Fermez d'abord l'émulateur. La santé se compte en huitièmes de cœur, donc 24 font trois cœurs. Seul le premier fichier est affiché. La sauvegarde figure deux fois dans le fichier ; les deux copies et la somme de contrôle du fichier sont écrites.
+
+An emulator's 8 KiB .sav save. The first file: hearts, magic, rupees, bombs and arrows, the sword, shield, tunic and the items.
+= Une sauvegarde .sav de 8 Kio d'un émulateur. Le premier fichier : cœurs, magie, rubis, bombes et flèches, l'épée, le bouclier, la tunique et les objets.
+
+Game screen: hearts, magic, rupees, bombs, arrows and items of the first file
+= Écran de jeu : cœurs, magie, rubis, bombes, flèches et objets du premier fichier
+
 Ankhs
 = Ankhs
 
@@ -76982,3 +76991,177 @@ Game screen: the money and loan of every company
 
 Game screen: the resources of every player, and the experience, skills and armies of every hero
 = Écran de jeu : les ressources de chaque joueur, ainsi que l'expérience, les compétences et les armées de chaque héros
+
+Game screen: health and energy
+= Écran de jeu : santé et énergie
+
+Health and ammo of a saved game. The save numbers its kinds of ammo and does not name them. Close the game first.
+= Santé et munitions d'une partie sauvegardée. La sauvegarde numérote les types de munitions sans les nommer. Fermez d'abord le jeu.
+
+Health, armor and ammo of a saved game. The save numbers its kinds of ammo and does not name them. Close the game first.
+= Santé, armure et munitions d'une partie sauvegardée. La sauvegarde numérote les types de munitions sans les nommer. Fermez d'abord le jeu.
+
+Health and ammo of a saved game. Close the game first.
+= Santé et munitions d'une partie sauvegardée. Fermez d'abord le jeu.
+
+Health, armor and ammo of a saved game. Close the game first.
+= Santé, armure et munitions d'une partie sauvegardée. Fermez d'abord le jeu.
+
+Health and energy of a saved game. Close the game first.
+= Santé et énergie d'une partie sauvegardée. Fermez d'abord le jeu.
+
+Ammo type 1
+= Munitions type 1
+
+Ammo type 7
+= Munitions type 7
+
+Ammo type 8
+= Munitions type 8
+
+Ammo type 9
+= Munitions type 9
+
+Ammo type 10
+= Munitions type 10
+
+Ammo type 11
+= Munitions type 11
+
+Ammo type 12
+= Munitions type 12
+
+Ammo type 13
+= Munitions type 13
+
+Ammo type 14
+= Munitions type 14
+
+Ammo type 15
+= Munitions type 15
+
+Ammo type 16
+= Munitions type 16
+
+Ammo type 17
+= Munitions type 17
+
+Ammo type 18
+= Munitions type 18
+
+Ammo type 19
+= Munitions type 19
+
+Ammo type 20
+= Munitions type 20
+
+Laser cannon
+= Canon laser
+
+Bullgut
+= Bullgut
+
+Juggernaut
+= Juggernaut
+
+Shredder
+= Shredder
+
+Energy grenades
+= Grenades à énergie
+
+Kato grenades
+= Grenades Kato
+
+MAC-10
+= MAC-10
+
+TOW launcher
+= Lance-missiles TOW
+
+HK MP5SD with silencer
+= HK MP5SD avec silencieux
+
+Karabiner 98k with scope
+= Karabiner 98k avec lunette
+
+M4 with scope
+= M4 avec lunette
+
+Shotgun shells (8-round gun)
+= Cartouches de fusil à pompe (arme à 8 coups)
+
+Shotgun shells (10-round gun)
+= Cartouches de fusil à pompe (arme à 10 coups)
+
+Shotgun shells (20-round gun)
+= Cartouches de fusil à pompe (arme à 20 coups)
+
+KQ6SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= KQ6SG.000 et suivants dans le dossier du jeu. Score et objets portés. Fermez d'abord le jeu.
+
+LB2SG.000 and up in the game's folder. Items carried. Close the game first.
+= LB2SG.000 et suivants dans le dossier du jeu. Objets portés. Fermez d'abord le jeu.
+
+LSL5SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= LSL5SG.000 et suivants dans le dossier du jeu. Score et objets portés. Fermez d'abord le jeu.
+
+LSL6SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= LSL6SG.000 et suivants dans le dossier du jeu. Score et objets portés. Fermez d'abord le jeu.
+
+SQ4SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= SQ4SG.000 et suivants dans le dossier du jeu. Score et objets portés. Fermez d'abord le jeu.
+
+SQ5SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= SQ5SG.000 et suivants dans le dossier du jeu. Score et objets portés. Fermez d'abord le jeu.
+
+_saveslot<n>_autosave.bundle from Documents\\Telltale Games\\<the game>. What happened in each episode, yes or no. Close the game first.
+= _saveslot<n>_autosave.bundle dans Documents\Telltale Games\<le jeu>. Ce qui s'est passé dans chaque épisode, oui ou non. Fermez d'abord le jeu.
+
+_saveslot<n>_autosave.bundle from Documents\\Telltale Games\\<the game>. What happened in each episode, yes or no, and the items carried. Close the game first.
+= _saveslot<n>_autosave.bundle dans Documents\Telltale Games\<le jeu>. Ce qui s'est passé dans chaque épisode, oui ou non, et les objets portés. Fermez d'abord le jeu.
+
+_saveslot<n>_autosave.bundle from Documents\\Telltale Games\\<the game>. Fiona's money, the items she carries, and what happened in each episode. Close the game first.
+= _saveslot<n>_autosave.bundle dans Documents\Telltale Games\<le jeu>. L'argent de Fiona, les objets qu'elle porte et ce qui s'est passé dans chaque épisode. Fermez d'abord le jeu.
+
+Game screen: what happened in each episode
+= Écran de jeu : ce qui s'est passé dans chaque épisode
+
+Game screen: what happened in each episode, and the items carried
+= Écran de jeu : ce qui s'est passé dans chaque épisode et les objets portés
+
+Game screen: Fiona's money and items, and what happened in each episode
+= Écran de jeu : l'argent et les objets de Fiona, et ce qui s'est passé dans chaque épisode
+
+Game screen: timber, clay, metal and knowledge points of every player
+= Écran de jeu : bois, argile, métal et points de connaissance de chaque joueur
+
+<name>.txt from AppData\\LocalLow\\Wield Interactive\\The Fertile Crescent\\Saves. Timber, clay, metal and knowledge points of every player. Close the game first.
+= <name>.txt dans AppData\LocalLow\Wield Interactive\The Fertile Crescent\Saves. Bois, argile, métal et points de connaissance de chaque joueur. Fermez d'abord le jeu.
+
+Episode 4
+= Épisode 4
+
+Episode 5
+= Épisode 5
+
+Episode 7
+= Épisode 7
+
+Season One
+= Saison 1
+
+400 Days
+= 400 Days
+
+Happened
+= Arrivé
+
+Timber
+= Bois
+
+Knowledge points
+= Points de connaissance
+
+Fiona
+= Fiona

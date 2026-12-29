@@ -76868,6 +76868,15 @@ Game screen: money and items
 Game screen: toilet paper and premium coins
 = 게임 화면: 화장지와 프리미엄 코인
 
+Close the emulator first. Health is in eighths of a heart, so 24 is three hearts. Only the first file is shown. The save is kept twice in the file; both copies and the file's check are written.
+= 먼저 에뮬레이터를 닫으세요. 체력은 하트 1/8 단위라서 24는 하트 3개입니다. 첫 번째 파일만 표시됩니다. 세이브는 파일 안에 두 번 들어 있으며, 두 사본과 파일의 체크섬이 모두 기록됩니다.
+
+An emulator's 8 KiB .sav save. The first file: hearts, magic, rupees, bombs and arrows, the sword, shield, tunic and the items.
+= 에뮬레이터의 8 KiB .sav 세이브. 첫 번째 파일: 하트, 마력, 루피, 폭탄과 화살, 검, 방패, 옷, 아이템.
+
+Game screen: hearts, magic, rupees, bombs, arrows and items of the first file
+= 게임 화면: 첫 번째 파일의 하트, 마력, 루피, 폭탄, 화살, 아이템
+
 Ankhs
 = 앙크
 
@@ -76951,3 +76960,177 @@ Game screen: the money and loan of every company
 
 Game screen: the resources of every player, and the experience, skills and armies of every hero
 = 게임 화면: 모든 플레이어의 자원과 모든 영웅의 경험치, 기술, 군대
+
+Game screen: health and energy
+= 게임 화면: 체력, 에너지
+
+Health and ammo of a saved game. The save numbers its kinds of ammo and does not name them. Close the game first.
+= 저장된 게임의 체력과 탄약. 저장 파일에는 탄약 종류가 이름 없이 번호로만 들어 있습니다. 먼저 게임을 종료하세요.
+
+Health, armor and ammo of a saved game. The save numbers its kinds of ammo and does not name them. Close the game first.
+= 저장된 게임의 체력, 방어구, 탄약. 저장 파일에는 탄약 종류가 이름 없이 번호로만 들어 있습니다. 먼저 게임을 종료하세요.
+
+Health and ammo of a saved game. Close the game first.
+= 저장된 게임의 체력과 탄약. 먼저 게임을 종료하세요.
+
+Health, armor and ammo of a saved game. Close the game first.
+= 저장된 게임의 체력, 방어구, 탄약. 먼저 게임을 종료하세요.
+
+Health and energy of a saved game. Close the game first.
+= 저장된 게임의 체력과 에너지. 먼저 게임을 종료하세요.
+
+Ammo type 1
+= 탄약 종류 1
+
+Ammo type 7
+= 탄약 종류 7
+
+Ammo type 8
+= 탄약 종류 8
+
+Ammo type 9
+= 탄약 종류 9
+
+Ammo type 10
+= 탄약 종류 10
+
+Ammo type 11
+= 탄약 종류 11
+
+Ammo type 12
+= 탄약 종류 12
+
+Ammo type 13
+= 탄약 종류 13
+
+Ammo type 14
+= 탄약 종류 14
+
+Ammo type 15
+= 탄약 종류 15
+
+Ammo type 16
+= 탄약 종류 16
+
+Ammo type 17
+= 탄약 종류 17
+
+Ammo type 18
+= 탄약 종류 18
+
+Ammo type 19
+= 탄약 종류 19
+
+Ammo type 20
+= 탄약 종류 20
+
+Laser cannon
+= 레이저 캐논
+
+Bullgut
+= 불것
+
+Juggernaut
+= 저거너트
+
+Shredder
+= 슈레더
+
+Energy grenades
+= 에너지 수류탄
+
+Kato grenades
+= 카토 수류탄
+
+MAC-10
+= MAC-10
+
+TOW launcher
+= TOW 발사기
+
+HK MP5SD with silencer
+= HK MP5SD (소음기 장착)
+
+Karabiner 98k with scope
+= Karabiner 98k (조준경 장착)
+
+M4 with scope
+= M4 (조준경 장착)
+
+Shotgun shells (8-round gun)
+= 산탄총 탄약(8발 총)
+
+Shotgun shells (10-round gun)
+= 산탄총 탄약(10발 총)
+
+Shotgun shells (20-round gun)
+= 산탄총 탄약(20발 총)
+
+KQ6SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= 게임 폴더에 있는 KQ6SG.000 이후. 점수와 소지한 아이템. 먼저 게임을 종료하세요.
+
+LB2SG.000 and up in the game's folder. Items carried. Close the game first.
+= 게임 폴더에 있는 LB2SG.000 이후. 소지한 아이템. 먼저 게임을 종료하세요.
+
+LSL5SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= 게임 폴더에 있는 LSL5SG.000 이후. 점수와 소지한 아이템. 먼저 게임을 종료하세요.
+
+LSL6SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= 게임 폴더에 있는 LSL6SG.000 이후. 점수와 소지한 아이템. 먼저 게임을 종료하세요.
+
+SQ4SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= 게임 폴더에 있는 SQ4SG.000 이후. 점수와 소지한 아이템. 먼저 게임을 종료하세요.
+
+SQ5SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= 게임 폴더에 있는 SQ5SG.000 이후. 점수와 소지한 아이템. 먼저 게임을 종료하세요.
+
+_saveslot<n>_autosave.bundle from Documents\\Telltale Games\\<the game>. What happened in each episode, yes or no. Close the game first.
+= Documents\Telltale Games\<게임 이름>에 있는 _saveslot<n>_autosave.bundle. 각 에피소드에서 일어난 일(예/아니요). 먼저 게임을 종료하세요.
+
+_saveslot<n>_autosave.bundle from Documents\\Telltale Games\\<the game>. What happened in each episode, yes or no, and the items carried. Close the game first.
+= Documents\Telltale Games\<게임 이름>에 있는 _saveslot<n>_autosave.bundle. 각 에피소드에서 일어난 일(예/아니요)과 소지한 아이템. 먼저 게임을 종료하세요.
+
+_saveslot<n>_autosave.bundle from Documents\\Telltale Games\\<the game>. Fiona's money, the items she carries, and what happened in each episode. Close the game first.
+= Documents\Telltale Games\<게임 이름>에 있는 _saveslot<n>_autosave.bundle. 피오나의 돈과 소지한 아이템, 각 에피소드에서 일어난 일. 먼저 게임을 종료하세요.
+
+Game screen: what happened in each episode
+= 게임 화면: 각 에피소드에서 일어난 일
+
+Game screen: what happened in each episode, and the items carried
+= 게임 화면: 각 에피소드에서 일어난 일과 소지한 아이템
+
+Game screen: Fiona's money and items, and what happened in each episode
+= 게임 화면: 피오나의 돈과 아이템, 각 에피소드에서 일어난 일
+
+Game screen: timber, clay, metal and knowledge points of every player
+= 게임 화면: 모든 플레이어의 목재, 점토, 금속, 지식 점수
+
+<name>.txt from AppData\\LocalLow\\Wield Interactive\\The Fertile Crescent\\Saves. Timber, clay, metal and knowledge points of every player. Close the game first.
+= AppData\LocalLow\Wield Interactive\The Fertile Crescent\Saves에 있는 <name>.txt. 모든 플레이어의 목재, 점토, 금속, 지식 점수. 먼저 게임을 종료하세요.
+
+Episode 4
+= 에피소드 4
+
+Episode 5
+= 에피소드 5
+
+Episode 7
+= 에피소드 7
+
+Season One
+= 시즌 1
+
+400 Days
+= 400 Days
+
+Happened
+= 일어남
+
+Timber
+= 목재
+
+Knowledge points
+= 지식 점수
+
+Fiona
+= 피오나
