@@ -20,6 +20,8 @@ enum Kind {
     Flag,
     /// One bit of a number that is written with this many decimals.
     Bit(u32, usize),
+    /// A piece of text that is there or not; it is kept in front of `around`.
+    Piece,
 }
 
 #[derive(Clone, Debug)]
@@ -55,6 +57,11 @@ impl Backend for Text {
                 Kind::Padded(low, high, places) => format!("{:.places$}", crate::tree::int_in(v, low.into(), high.into(), "This")? as f64),
                 Kind::Tick => u8::from(v == &Value::Bool(true)).to_string(),
                 Kind::Flag => (v == &Value::Bool(true)).to_string(),
+                Kind::Piece => {
+                    let text = leaf.around.as_ref().filter(|_| v == &Value::Bool(true)).map_or("", |a| &a.0);
+                    p.add(leaf.at.start, leaf.at.end, text.as_bytes().to_vec());
+                    continue;
+                }
                 Kind::Bit(bit, places) => {
                     let at = bits.iter().position(|b| b.0 == leaf.at).unwrap_or_else(|| {
                         bits.push((leaf.at.clone(), number::<f64>(&self.raw, &leaf.at).unwrap_or_default() as u32, places));
@@ -107,8 +114,8 @@ impl Backend for Text {
             Kind::Whole(low, high) | Kind::Padded(low, high, _) => crate::tree::int_in(v, low.into(), high.into(), "This").map(|_| ()),
             Kind::Decimal(low, high, _) if v.as_f64().is_some_and(|n| (low..=high).contains(&n)) => Ok(()),
             Kind::Decimal(low, high, _) => Err(format!("must be between {low} and {high}")),
-            Kind::Tick | Kind::Flag | Kind::Bit(..) if v.is_boolean() => Ok(()),
-            Kind::Tick | Kind::Flag | Kind::Bit(..) => Err("must be on or off".into()),
+            Kind::Tick | Kind::Flag | Kind::Bit(..) | Kind::Piece if v.is_boolean() => Ok(()),
+            Kind::Tick | Kind::Flag | Kind::Bit(..) | Kind::Piece => Err("must be on or off".into()),
         }
     }
     fn clone_box(&self) -> Box<dyn Backend> {
@@ -248,6 +255,13 @@ impl<'a> TextValues<'a> {
     pub fn flag(&mut self, path: &[&str], at: Option<Range<usize>>) {
         let Some((at, on)) = at.and_then(|at| Some((at.clone(), number::<bool>(self.raw, &at)?))) else { return };
         self.edit(path, on.into(), Leaf { at, kind: Kind::Flag, count: None, around: None });
+    }
+
+    /// A box to tick for a piece of text that is in the save or not (an entry of a list of what
+    /// has been learned). It is added at `end` when the save doesn't have it.
+    pub fn piece(&mut self, path: &[&str], text: &str, end: usize) {
+        let now = memchr::memmem::find(self.raw, text.as_bytes()).map(|at| at..at + text.len());
+        self.edit(path, now.is_some().into(), Leaf { at: now.unwrap_or(end..end), kind: Kind::Piece, count: None, around: Some((text.into(), String::new())) });
     }
 
     /// The text was packed inside `file`, and `put` writes the changed text back into it.

@@ -1,0 +1,18 @@
+name = "REZ PLZ"
+tab = "Progress"
+accent = [150, 90, 180]
+kind = ".NET BinaryFormatter (ReferenceData)"
+markers = ["/levelsCompleted", "/secretsFound", "/numberOfDeaths"]
+subtitle = "saveFileOneRef.dat. Close the game first."
+tiles = [
+    ["Finished levels", "/levelsCompleted"],
+    ["Secrets", "/secretsFound"],
+]
+
+[[sections]]
+title = "Progress"
+rows = [
+    ["Finished levels", "/levelsCompleted"],
+    ["Secrets", "/secretsFound"],
+    ["Deaths", "/numberOfDeaths"],
+]

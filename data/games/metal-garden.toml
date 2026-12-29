@@ -1,0 +1,38 @@
+name = "Metal Garden"
+tab = "Player"
+accent = [120, 160, 120]
+kind = "Unreal Engine save (BP_SaveGame_C)"
+markers = ["/Latest Unlocked Chapter", "/Autosave Pistol Ammo Count", "/Autosave Medpacks"]
+subtitle = "save.sav. Close the game first."
+tiles = [
+    ["Medkits", "/Autosave Medpacks"],
+    ["Grenades", "/Autosave Grenades"],
+    ["Chapter", "/Autosave Chapter"],
+]
+
+[[sections]]
+title = "Ammo"
+rows = [
+    ["Pistol", "/Autosave Pistol Ammo Count"],
+    ["Shotgun", "/Autosave Shotgun Ammo Count"],
+    ["Sniper rifle", "/Autosave Sniper Ammo Count"],
+    ["Medkits", "/Autosave Medpacks"],
+    ["Grenades", "/Autosave Grenades"],
+]
+
+[[sections]]
+title = "Weapons"
+rows = [
+    ["Knife", "/Autosave Knife?"],
+    ["Pistol", "/Autosave Pistol?"],
+    ["Shotgun", "/Autosave Shotgun?"],
+    ["Sniper rifle", "/Autosave Sniper?"],
+    ["Thrust boots", "/Autosave Thrust Boots?"],
+]
+
+[[sections]]
+title = "Progress"
+rows = [
+    ["Chapter", "/Autosave Chapter"],
+    ["Unlocked chapters", "/Latest Unlocked Chapter"],
+]
