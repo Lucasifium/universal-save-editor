@@ -1,0 +1,27 @@
+name = "CRYSTAR"
+tab = "Fighters"
+accent = [90, 150, 200]
+kind = "CRYSTAR save"
+markers = ["/Fighters/Rei/Level", "/Bag/Essence"]
+subtitle = '''Close the emulator first.'''
+
+[[sections]]
+title = "Bag"
+rows = [
+    ["Essence", "/Bag/Essence"],
+]
+
+[[tables]]
+title = "Fighters"
+path = "/Fighters"
+cols = [["Level", "/Level"], ["Experience", "/Experience"], ["HP", "/HP"], ["SP", "/SP"], ["Physical attack", "/Physical attack"], ["Physical defense", "/Physical defense"], ["Magic attack", "/Magic attack"], ["Magic defense", "/Magic defense"], ["Luck", "/Luck"], ["Mentality", "/Mentality"]]
+
+[[lists]]
+title = "Materials"
+path = "/Materials"
+shape = "map"
+
+[[lists]]
+title = "Food"
+path = "/Food"
+shape = "map"

@@ -77488,6 +77488,234 @@ Game screen: Ryo and medals
 Game screen: JC Denton's credits, skill points and bioelectric energy
 = Tela do jogo: créditos, pontos de habilidade e energia bioelétrica de JC Denton
 
+Boulders cleared
+= Pedras removidas
+
+Factor Points
+= Pontos de fator
+
+Has a bomb
+= Tem uma bomba
+
+Item number
+= Número do item
+
+Little sisters
+= Irmãzinhas
+
+Madness (100 = 1%)
+= Loucura (100 = 1%)
+
+Paragon level
+= Nível de Excelência
+
+Red Balloons
+= Balões vermelhos
+
+World 1 east
+= Mundo 1, leste
+
+World 1 south
+= Mundo 1, sul
+
+account.dat from a save copied off the console. Normal, Hardcore and seasonal heroes share their currencies in groups of their own. Close the emulator first.
+= account.dat de um save copiado do console. Heróis normais, Hardcore e de temporada dividem as moedas em grupos próprios. Feche o emulador primeiro.
+
+Group 1
+= Grupo 1
+
+Group 2
+= Grupo 2
+
+Group 3
+= Grupo 3
+
+Group 4
+= Grupo 4
+
+Key 1
+= Chave 1
+
+Key 2
+= Chave 2
+
+Key 3
+= Chave 3
+
+0000.bin and the other numbered saves
+= 0000.bin e os outros saves numerados
+
+1-10
+= 1-10
+
+1-2
+= 1-2
+
+1-3
+= 1-3
+
+1-4
+= 1-4
+
+1-5
+= 1-5
+
+1-6
+= 1-6
+
+1-7
+= 1-7
+
+1-8
+= 1-8
+
+1-9
+= 1-9
+
+2-1
+= 2-1
+
+2-2
+= 2-2
+
+2-3
+= 2-3
+
+2-4
+= 2-4
+
+2-5
+= 2-5
+
+2-6
+= 2-6
+
+2-7
+= 2-7
+
+2-8
+= 2-8
+
+3-1
+= 3-1
+
+3-2
+= 3-2
+
+3-3
+= 3-3
+
+3-4
+= 3-4
+
+3-5
+= 3-5
+
+3-6
+= 3-6
+
+3-7
+= 3-7
+
+3-8
+= 3-8
+
+4-1
+= 4-1
+
+4-2
+= 4-2
+
+4-3
+= 4-3
+
+4-4
+= 4-4
+
+4-5
+= 4-5
+
+4-6
+= 4-6
+
+4-7
+= 4-7
+
+4-8
+= 4-8
+
+A decrypted PS4 save, or shadPS4\\user\\savedata\\1\\<CUSA id>
+= Um save de PS4 descriptografado ou shadPS4\\user\\savedata\\1\\<ID CUSA>
+
+Charlotta
+= Charlotta
+
+Faria
+= Faria
+
+Game screen: bananas, Banana Coins and red balloons
+= Tela do jogo: bananas, moedas de banana e balões vermelhos
+
+Game screen: cash and nitro of each player, the experience of every car, the cars you own and the keys found on each track
+= Tela do jogo: dinheiro e nitro de cada jogador, a experiência de cada carro, os carros que você tem e as chaves achadas em cada pista
+
+Game screen: coins, and how many of each thing the backpack and storage hold
+= Tela do jogo: moedas e a quantidade de cada coisa na mochila e no armazém
+
+Game screen: each character's level, experience, current HP and SP, the eight stats and mana
+= Tela do jogo: nível, experiência, HP e SP atuais, os oito atributos e a mana de cada personagem
+
+Game screen: essence, the level, experience and stats of all four fighters, materials and food
+= Tela do jogo: essência, nível, experiência e atributos das quatro lutadoras, materiais e comida
+
+Game screen: gilt, health and wrath potions, and the points in every skill Death has learned, for every slot
+= Tela do jogo: ouro, poções de vida e de ira e os pontos de cada habilidade que Morte aprendeu, em cada slot
+
+Game screen: gold, Blood Shards, crafting materials and Greater Rift Keystones, apart for normal, Hardcore and seasonal heroes
+= Tela do jogo: ouro, estilhaços de sangue, materiais de criação e pedras-chave de fenda maior, separados para heróis normais, Hardcore e de temporada
+
+Game screen: gold, madness, every character's experience and Factor Points, the bonds, and the growth, fullness and madness of the little sisters
+= Tela do jogo: ouro, loucura, experiência e pontos de fator de cada personagem, os laços e o crescimento, a saciedade e a loucura das irmãzinhas
+
+Game screen: gold, the bank, casino tokens, mini medals, and the level, experience and stats of all six characters
+= Tela do jogo: ouro, banco, fichas do cassino, minimedalhas e nível, experiência e atributos dos seis personagens
+
+Game screen: money, stamina, the date, the things in the bag, and the affection and stress of your animals
+= Tela do jogo: dinheiro, energia, data, as coisas na bolsa e o afeto e o estresse dos seus animais
+
+Game screen: the builder's HP, attack and defence, and how many of each thing the bag and the chest hold
+= Tela do jogo: HP, ataque e defesa do construtor e a quantidade de cada coisa na bolsa e no baú
+
+Game screen: the open levels, the level you are on, the boulders cleared and the play time of every slot
+= Tela do jogo: as fases abertas, a fase atual, as pedras removidas e o tempo de jogo de cada slot
+
+Game screen: yen, party memory, the ABI, CAM and personality of the party's Digimon, and the items you own
+= Tela do jogo: ienes, memória do grupo, ABI, CAM e personalidade dos Digimon do grupo e os itens que você tem
+
+Karikaro
+= Karikaro
+
+Laponette
+= Laponette
+
+Minessa
+= Minessa
+
+Slot 1: Skills
+= Slot 1: Habilidades
+
+Slot 2: Skills
+= Slot 2: Habilidades
+
+Slot 3: Skills
+= Slot 3: Habilidades
+
+Slot 4: Skills
+= Slot 4: Habilidades
+
+save.001 and up
+= save.001 e seguintes
+
 Pouch
 = Bolsa
 
