@@ -912,3 +912,84 @@ ww	Residents|Nook Points	2208	u16	0	65535	-
 dq	Status|Gold	2CB8	u32	0	9999999	-
 dq	Status|Gold in the bank	2CBC	u32	0	9999999	-
 dq	Status|Mini medals	2CC4	u32	0	999	-
+=ffta.item	1:Shortsword	2:Silver Sword	3:Buster Sword	4:Burglar Sword	5:Gale Sword	6:Blood Sword	7:Restorer	8:Vitanova	9:Mythril Sword	10:Victor Sword	11:Onion Sword	12:Chirijiraden	13:Laglace Sword	14:Sweep Blade	15:Shadow Blade	16:Sun Blade	17:Atmos Blade	18:Flametongue	19:Air Blade	20:Icebrand	21:Kwigon Blade	22:Ogun Blade	23:Pearl Blade	24:Paraiba Blade	25:Venus Blade	26:Materia Blade	27:Mythril Blade	28:Ebon Blade	29:Adaman Blade	30:Ayvuir Red	31:Ayvuir Blue	32:Blue Saber	33:Shamshir	34:Aqua Saber	35:Harpe	36:Manganese	37:Mythril Saber	38:Tulwar	39:Soulsaber	40:Defender	41:Apocalypse	42:Lionheart	43:Ragnarok	44:Lohengrin	45:Save the Queen	46:Arch Sword	47:Excalibur	48:Mythril Brand	49:Excalibur 2	50:Nagrarok	51:Sequence	52:Barong	53:Ancient Sword	54:Diamond Sword	55:Hardedge	56:Vigilante	57:Zankplus	58:Master Sword	59:Oblige	60:Iceprism	61:Lurebreaker	62:Samson Sword	63:Falchion	64:Predator	65:Striborg	66:El Cid Sword	67:Claymore	68:Vajra	69:Tabarise	70:Rhomphaia	71:Beastsword	72:Eclipse	73:Estreledge	74:Jack Knife	75:Kris Knife	76:Khukuri	77:Kard	78:Scramasax	79:Rondell Dagger	80:Jambiya	81:Zorlin Shape	82:Sword Breaker	83:Orichalcum	84:Cinquedea	85:Mythril Knife	86:Tonberrian	87:Tiptaptwo	88:Stinger	89:Estoc	90:Fleuret	91:Scarlette	92:Flamberge	93:Silver Rapier	94:Djinn Flyssa	95:Joyeuse	96:Mage Masher	97:Colichemarde	98:Gupti Aga	99:Madu	100:Epeprism	101:Mythril Rapier	102:Last Letter	103:Diabolique	104:Femme Fatale	105:Aerial Hole	106:Ninja Knife	107:Murasame	108:Ashura	109:Osafune	110:Petalchaser	111:Kotetsu	112:Kikuichimonji	113:Heaven's Cloud	114:Nosada	115:Masamune	116:Zanmato	117:Mythril Epee	118:Masamune 100	119:Charfire	120:Silkmoon	121:White Staff	122:Guard Staff	123:Judge Staff	124:Cure Staff	125:Pure Staff	126:Bless Staff	127:Snake Staff	128:Spring Staff	129:Garnet Staff	130:Cheer Staff	131:Nirvana Staff	132:Mythril Staff	133:Power Staff	134:Dream Watcher	135:Rod	136:Firewheel Rod	137:Thunder Rod	138:Sleet Rod	139:Terre Rod	140:Force Rod	141:Flame Rod	142:Thor Rod	143:Chill Rod	144:Stardust Rod	145:Princess Rod	146:Mythril Rod	147:Heretic Rod	148:Sapere Aude	149:Battle Mace	150:Energy Mace	151:Druid Mace	152:Sage Crosier	153:Morning Star	154:Mandragora	155:Life Crosier	156:Lotus Mace	157:Scorpion Tail	158:Zeus Mace	159:Mythril Mace	160:Cactus Stick	161:Vesper	162:Longbow	163:Char Bow	164:Thorn Bow	165:Nail Bow	166:Silver Bow	167:Artemis Bow	168:Yoichi Bow	169:Target Bow	170:Perseus Bow	171:Mythril Bow	172:Crescent Bow	173:Malbow	174:Windslash Bow	175:Ranger Bow	176:Cranequin	177:Twin Bow	178:Hunt Bow	179:Fey Bow	180:Hades Bow	181:Nike Bow	182:Master Bow	183:Max's Oathbow	184:Seventh Heaven	185:Mythril Shot	186:Marduk Bow	187:Gastra Bow	188:Arbalest	189:Javelin	190:Lava Spear	191:Gae Bolg	192:Ice Lance	193:Partisan	194:Kain's Lance	195:Trident	196:Dragon Whisker	197:Mythril Spear	198:Odin Lance	199:Beastspear	200:Bangaa Spike	201:Demon Bell	202:Glass Bell	203:War Trumpet	204:Conch Shell	205:Earth Bell	206:Black Quena	207:Satyr Flute	208:Fairy Harp	209:Aona Flute	210:Heal Chime	211:Blood Strings	212:Mythril Bell	213:Dark Fiddle	214:Fell Castanets	215:Hard Knuckles	216:Rising Sun	217:Sick Knuckles	218:Dream Claws	219:Kaiser Knuckles	220:Cat Claws	221:Survivor	222:White Fangs	223:Godhand	224:Tiger Fangs	225:Death Claws	226:Mythril Claws	227:Greaseburst	228:Magic Hands	229:Goblin Soul	230:Flan Soul	231:Bomb Soul	232:Dragon Soul	233:Lamia Soul	234:Bug Soul	235:Panther Soul	236:Malboro Soul	237:Eye Soul	238:Mythril Soul	239:Dread Soul	240:Rukavi Soul	241:Aiot Gun	242:Silver Cannon	243:Riot Gun	244:Chaos Rifle	245:Lost Gun	246:Peacemaker	247:Giot Gun	248:Longbarrel	249:Outsider	250:Mythril Gun	251:Bindsnipe	252:Calling Gun	253:Bronze Shield	254:Round Shield	255:Opal Shield	256:Ice Shield	257:Flame Shield	258:Aegis Shield	259:Genji Shield	260:Sacri Shield	261:Shijin Shield	262:Choco Shield	263:La Seraphica	264:Reverie Shield	265:Bronze Helm	266:Iron Helm	267:Opal Helm	268:Cross Helm	269:Diamond Helm	270:Genji Helm	271:Parade Helm	272:Hanya Helm	273:Bangaa Helm	274:Cachusha	275:Barette	276:Ribbon	277:Feather Cap	278:Circlet	279:Green Beret	280:Headband	281:Wizard Hat	282:Gold Hairpin	283:Thief Hat	284:Black Hat	285:White Hat	286:Acacia Hat	287:Tiara	288:Cuirass	289:Bronze Armor	290:Iron Armor	291:Platemail	292:Gold Armor	293:Diamond Armor	294:Opal Armor	295:Carabini Mail	296:Mirror Mail	297:Dragon Mail	298:Genji Armor	299:Maximillian	300:Adaman Armor	301:Materia Armor	302:Peytral	303:Leather Garb	304:Chain Plate	305:Adaman Vest	306:Survival Vest	307:Brigandine	308:Judo Uniform	309:Power Sash	310:Gaia Gear	311:Minerva Plate	312:Ninja Gear	313:Dark Gear	314:Wygar	315:Mirage Vest	316:Rubber Suit	317:Bone Plate	318:Onlyone	319:Brint Set	320:Galmia Set	321:Judge Coat	322:Temple Cloth	323:Hempen Robe	324:Silken Robe	325:Magus Robe	326:Mistle Robe	327:Blaze Robe	328:Thunder Robe	329:Flurry Robe	330:White Robe	331:Black Robe	332:Light Robe	333:Lordly Robe	334:Silver Coat	335:Red Robe	336:Sage Robe	337:Magic Robe	338:Reaper Cloak	339:Battle Boots	340:Spiked Boots	341:Dash Boots	342:Red Boots	343:Feather Boots	344:Germinas	345:Galmia Shoes	346:Fairy Shoes	347:Caligula	348:Ninja Tabi	349:Gauntlets	350:Thief Armlets	351:Bracers	352:Genji Armlets	353:Fire Mitts	354:Bone Armlets	355:Fortune Ring	356:Magic Ring	357:Angel Ring	358:Scarab	359:Ruby Earring	360:Star Armlet	361:Mindu Gem	362:Potion	363:Hi Potion	364:X Potion	365:Ether	366:Elixir	367:Antidote	368:Eye Drops	369:Echo Screen	370:Maiden Kiss	371:Soft	372:Holy Water	373:Bandage	374:Cureall	375:Phoenix Down
+=ffta.job	1:Soldier	2:Soldier	3:Paladin	4:Fighter	5:Thief	6:Ninja	7:White Mage	8:Black Mage	9:Illusionist	10:Blue Mage	11:Archer	12:Hunter	13:Warrior	14:Dragoon	15:Defender	16:Gladiator	17:White Monk	18:Bishop	19:Templar	20:White Mage	21:Black Mage	22:Time Mage	23:Illusionist	24:Alchemist	25:Beastmaster	26:Morpher	27:Sage	28:Fencer	29:Elementalist	30:Red Mage	31:White Mage	32:Summoner	33:Archer	34:Assassin	35:Sniper	36:Animist	37:Mog Knight	38:Gunner	39:Thief	40:Juggler	41:Gadgeteer	42:Black Mage	43:Time Mage
+=bay.w0	0:Love Is Blue	1:Rakshasa	2:Takemikazuchi	3:Alruna	4:Kafka	5:Chernobog	6:Chain Chomp	7:Undine	8:Salamandra	9:Tartarus	10:Sai Fung Kilgore	11:Arwing	12:Handguns	13:Scarborough Fair	14:Shuraba	15:Rodin Rings	16:Umbran Sisters
+=bay.w1	0:All 4 One	1:Rasetsu	2:Yagyu	3:Alruna	4:Samsa	5:Inferno Slayer	6:Chain Chomp	7:Rusalka	8:Agni	9:Tartarus	10:Sai Fung Kilgore	11:Arwing	12:Handguns	13:Scarborough Fair	14:Angel Slayer	15:Rodin Rings	16:Umbran Sisters
+=bay.w4	0:Unforgiven	1:Rakshasa	2:Takemikazuchi	3:Alruna	4:Kafka	5:Chernobog	6:Chain Chomp	7:Undine	8:Salamandra	9:Tartarus	10:Sai Fung Kilgore	11:Arwing	12:Handguns	13:Scarborough Fair	14:Shuraba	15:Rodin Rings	16:Umbran Sisters
+=bay.c0	0:Default	1:Bayonetta 1	5:Dress (White)	6:Dress (Pink)	13:Young Bayonetta	19:Nun Outfit	3:Witch Apprentice	2:Metal Witch	22:Umbran Gekka (Blue)	21:Umbran Gekka (White)	20:Umbran Gekka (Red)	23:Schoolgirl (Blue)	24:Schoolgirl (Yellow)	25:Schoolgirl (Red)	27:Police Cadet	26:Police Officer	29:Peach Dress	30:Daisy Dress	31:Link Suit	32:Samus Armor	28:Fox Costume	15:Peach Dress (Bayo 1)	16:Daisy Dress (Bayo 1)	17:Link Suit (Bayo 1)	18:Samus Armor (Bayo 1)
+=bay.c1	7:Default	33:Jeanne (Bayo 1)	50:Elegant Outfit	51:Uniformed	49:Uniformed (Bayo 1)	56:Cutie J	14:Young Jeanne	39:Nun Outfit	4:Witch Apprentice	34:Metal Witch	42:Umbran Gekka (Blue)	41:Umbran Gekka (White)	40:Umbran Gekka (Red)	43:Schoolgirl (Blue)	44:Schoolgirl (Yellow)	45:Schoolgirl (Red)	47:Police Cadet	46:Police Officer	52:Peach Dress	53:Daisy Dress	54:Link Suit	55:Samus Armor	48:Fox Costume	35:Peach Dress (Bayo 1)	36:Daisy Dress (Bayo 1)	37:Link Suit (Bayo 1)	38:Samus Armor (Bayo 1)
+=bay.acc	0:None	2:Infernal Communicator	3:Pulley's Butterfly	4:Selene's Light	5:Star of Dinéta	6:Evil Harvest Rosary	7:Gaze of Despair	8:Moon of Mahaa-Kalaa	9:Eternal Testimony	10:Bracelet of Time	11:Climax Brace	12:Earrings of Ruin	13:Climax Brace 2	14:Mallet of Rewards	15:Immortal Marionette
+bay	Items|Halos	A3B0	u32	0	99999999	
+bay	Items|Green Herb Lollipop	A3EC	u32	0	99	
+bay	Items|Mega Green Herb Lollipop	A3F4	u32	0	99	
+bay	Items|Purple Magic Lollipop	A3FC	u32	0	99	
+bay	Items|Mega Purple Magic Lollipop	A404	u32	0	99	
+bay	Items|Bloody Rose Lollipop	A40C	u32	0	99	
+bay	Items|Mega Bloody Rose Lollipop	A414	u32	0	99	
+bay	Items|Yellow Moon Lollipop	A41C	u32	0	99	
+bay	Items|Mega Yellow Moon Lollipop	A424	u32	0	99	
+bay	Items|Midas's Testament	A434	u32	0	99	
+bay	Items|Red Hot Shot	A444	u32	0	99	
+bay	Equipment|Accessory 1	A2F0	u32	0	0	bay.acc
+bay	Equipment|Accessory 2	A2F4	u32	0	0	bay.acc
+bay	Equipment|Accessory 3	A2F8	u32	0	0	bay.acc
+smw	Progress|Exits found	8C	u8	0	96	
+smw	Switch Palaces|Green	85	b0	0	1	
+smw	Switch Palaces|Yellow	86	b0	0	1	
+smw	Switch Palaces|Blue	87	b0	0	1	
+smw	Switch Palaces|Red	88	b0	0	1	
+pk3	Pikmin|Red, leaf	A1	u32	0	999	
+pk3	Pikmin|Red, bud	A5	u32	0	999	
+pk3	Pikmin|Red, flower	A9	u32	0	999	
+pk3	Pikmin|Yellow, leaf	B9	u32	0	999	
+pk3	Pikmin|Yellow, bud	BD	u32	0	999	
+pk3	Pikmin|Yellow, flower	C1	u32	0	999	
+pk3	Pikmin|Blue, leaf	95	u32	0	999	
+pk3	Pikmin|Blue, bud	99	u32	0	999	
+pk3	Pikmin|Blue, flower	9D	u32	0	999	
+pk3	Pikmin|Rock, leaf	D1	u32	0	999	
+pk3	Pikmin|Rock, bud	D5	u32	0	999	
+pk3	Pikmin|Rock, flower	D9	u32	0	999	
+pk3	Pikmin|Winged, leaf	C5	u32	0	999	
+pk3	Pikmin|Winged, bud	C9	u32	0	999	
+pk3	Pikmin|Winged, flower	CD	u32	0	999	
+ycw	Status|Coins	18	u32	0	9999	
+=toad	3.1.7:Plucky Pass Beginnings	4.1.7:Walleye Tumble Temple	5.1.7:Touchstone Trouble	6.1.7:Mushroom Mesa	8.1.7:Double Cherry Palace	9.1.7:Shy Guy Heights	10.1.7:Spinwheel Library	11.1.7:Mine Cart Tunnel Throwdown	12.1.7:Spinwheel Bullet Bill Base	13.1.7:The King of Pyropuff Peak	15.1.7:Piranha Creeper Cove	16.1.7:Briny Bowl Swimming Hole	17.1.7:Turnip Cannon Jungle	19.1.7:Pop-Up Prairie Town	20.1.7:Drop-Road Dash	21.1.7:Dodgy Doors at Boo Mansion	22.1.7:Blizzard on the Star Express	24.1.7:Wingo's Watchtower	29.2.7:Chute Scoot Slopes	30.2.7:Stumper Sneakaround	31.2.7:Sundown Mine Cart Rundown	32.2.7:Sinister Street Signs	34.2.7:Floaty Fun Water Park	35.2.7:Drift-Along Canyon	36.2.7:Sliding Slab Shuffle	37.2.7:Spooky Spectres at Shadow Manor	38.2.7:Draggadon's Revenge	40.2.7:Spinwheel Cog Ruins	41.2.7:Wind-Up Stairs	42.2.7:Up 'n' Down Terrace	43.2.7:Clear Pipe Puzzleplex	45.2.7:Midnight in the Wandering Woods	46.2.7:Double Cherry Spires	47.2.7:Bullet Bill's Touchy Trials	48.2.7:Spinwheel Sky Fort	50.2.7:Battle Tower Blitz	56.3.7:Rolling Inferno	57.3.7:Seesaw Sizzle	58.3.7:Beep Block Sky Plaza	59.3.7:Pickaxe Cave Plummet	61.3.7:Stumpy Springs Sanctuary	62.3.7:Biddybud Snow Stroll	63.3.7:Cagey Conkdor Caper	64.3.7:Up 'n' Down Desert	65.3.7:Mine Cart Ruins Rumble	67.3.7:Multi-Vator Mayhem	68.3.7:Flip Panel Footpath	69.3.7:Rock Block Badlands	70.3.7:Secret of the Golden Realm	72.3.7:Shy Guy Shadow Den	73.3.7:Razzle-Dazzle Slider	74.3.7:Poison Canal Cannon Run	75.3.7:Fright Train Flight	76.3.7:No Sleep at Kamek Keep	78.3.7:Retro Ramp-Up	79.3.7:Twisty-Turny Planet	80.3.7:Ghost Gallery Gambit	81.3.7:Touchstone Turmoil	82.3.7:Color Crate Carousel	83.3.7:Trick Track Hall	84.3.7:Deep Space Gyromajig	85.3.7:Magma Road Marathon	86.3.7:Scalding Scaffold Sinkhole	88.3.7:Wingo's Whackdown	93.4.10:Super Bell Hill	94.4.10:Conkdor Canyon	95.4.10:Shadow-Play Alley	96.4.10:Clear Pipe Cruise	93.4.19:Secret of the Inverted Pyramid	94.4.19:Mine Cart Cascade Crusade	95.4.19:Uptown, Downtown	96.4.19:Cookatiel's Sizzling Sprint	98.4.2:Toad Brigade to Mushroom Mesa!	99.4.2:Toad Brigade to Trick Track Hall!	100.4.2:Toad Brigade to Bullet Bill Base!	101.4.2:Toad Brigade to Kamek Keep!	103.4.2:Mummy-Me on Flip Panel Footpath	104.4.2:Mummy-Me on Drop-Road Dash	105.4.2:Mummy-Me at Pyropuff Peak	107.4.2:Episode 1 Prologue	108.4.2:Episode 2 Prologue	109.4.2:Episode 3 Prologue	111.4.2:Mummy-Me Maze Forever	113.4.0:Coins Galore	114.4.0:More Coins Galore	115.4.0:Even More Coins Galore	120.5.3:Shifty Shrine	121.5.3:Crown Capture at Mushroom Ruins	122.5.3:Boo Spotting at Darkly Cove	123.5.3:Goomba Galleon	124.5.3:Crown Capture on the Touchstone	125.5.3:Boo Spotting at Shadow Den	126.5.3:Mine Cart Scalding Scaffold	128.5.3:Cocoa Meltdown	129.5.3:Crown Capture at Up 'n' Down Terrace	130.5.3:Boo Spotting at Shy Guy Heights	131.5.3:Flip Panel Panic	132.5.3:Crown Capture at Pop-Up Prairie Town	133.5.3:Boo Spotting on the Fright Train	134.5.3:Spinning Starmaze	135.5.3:Boo Spotting at Multi-Vator Mayhem	136.5.2:Wingo's Double Trouble	138.5.3:Crown Capture in Wandering Woods	139.5.2:Chaos in the Grand Labyrinth	144.6.1:The Treasure at Mushroom Ruins	145.6.1:Walleye Tumble Temple	146.6.1:Briny Bowl Swimming Hole	147.6.1:Mine Cart Tunnel Throwdown
+pk2	Status|Pokos	834	u32	0	999999	
+pk2	Pikmin|Red, leaf	485	u32	0	999	
+pk2	Pikmin|Red, bud	489	u32	0	999	
+pk2	Pikmin|Red, flower	48D	u32	0	999	
+pk2	Pikmin|Yellow, leaf	491	u32	0	999	
+pk2	Pikmin|Yellow, bud	495	u32	0	999	
+pk2	Pikmin|Yellow, flower	499	u32	0	999	
+pk2	Pikmin|Blue, leaf	479	u32	0	999	
+pk2	Pikmin|Blue, bud	47D	u32	0	999	
+pk2	Pikmin|Blue, flower	481	u32	0	999	
+pk2	Pikmin|Purple, leaf	49D	u32	0	999	
+pk2	Pikmin|Purple, bud	4A1	u32	0	999	
+pk2	Pikmin|Purple, flower	4A5	u32	0	999	
+pk2	Pikmin|White, leaf	4A9	u32	0	999	
+pk2	Pikmin|White, bud	4AD	u32	0	999	
+pk2	Pikmin|White, flower	4B1	u32	0	999	
+pk2	Status|Ultra-spicy Sprays	7D3	u32	0	99	
+pk2	Status|Ultra-bitter Sprays	7D7	u32	0	99	
+pk2	Status|Ultra-spicy Berries	7DB	u32	0	9	
+pk2	Status|Ultra-bitter Berries	7DF	u32	0	9	
+pk2	Equipment|Brute Knuckles	3EE	b0	0	1	
+pk2	Equipment|Dream Material	3EE	b1	0	1	
+pk2	Equipment|Amplified Amplifier	3EE	b2	0	1	
+pk2	Equipment|Professional Noisemaker	3EE	b3	0	1	
+pk2	Equipment|Stellar Orb	3EE	b4	0	1	
+pk2	Equipment|Justice Alloy	3EE	b5	0	1	
+pk2	Equipment|Forged Courage	3EE	b6	0	1	
+pk2	Equipment|Repugnant Appendage	3EE	b7	0	1	
+pk2	Equipment|Prototype Detector	3ED	b0	0	1	
+pk2	Equipment|Five-man Napsack	3ED	b1	0	1	
+sfa	Status|Scarabs	14	u8	0	200	
+gh	Status|Gold	40	u32	0	999999	
+gh	Status|Casino chips	48	u32	0	999999	
+nxc	Status|Money	7C0C	u32	0	999999	
+dpl	Status|Cash	1424	u32	0	9999999	
+ps2dc	Status|Money	440	u32	0	999999	
+misch	Status|Red Gems	40	u16	0	9999	

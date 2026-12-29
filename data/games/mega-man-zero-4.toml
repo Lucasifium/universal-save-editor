@@ -1,0 +1,14 @@
+name = "Mega Man Zero 4 (GBA, emulator saves)"
+tab = "Zero"
+accent = [200, 130, 50]
+kind = "Mega Man Zero 4 save"
+markers = []
+subtitle = "The cartridge save of the Game Boy Advance game, from an emulator or a cartridge reader. The Energy Crystals of every slot in use. Close the emulator first."
+
+[[tables]]
+title = "Slots"
+path = "/Slots"
+name = []
+cols = [
+    ["Energy Crystals", "/Energy Crystals"],
+]
