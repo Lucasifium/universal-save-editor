@@ -2335,6 +2335,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Super Mario World | *Mario* (`.srm`): the exits found and the four switch palaces of every slot. |
 | Super Metroid | *Samus A / B / C* (SNES emulator `.srm` saves): energy and reserve tanks, missiles, super missiles, power bombs, play time, and the beams, suits and boots she has and has equipped. |
 | Super Punch-Out!! | The last opponent beaten, wins and losses, each circuit's score, and the best time against all sixteen boxers, for all eight slots. |
+| The Legend of Zelda: A Link to the Past & Four Swords | *Link* (GBA emulator `.sav` saves): hearts, magic, rupees, bombs and arrows, the sword, shield, tunic and the items of the first file. |
 | The Legend of Zelda: A Link to the Past | *Slots* (SNES emulator `.srm` saves): hearts, magic, rupees, bombs and arrows with their capacity upgrades, the sword, shield, tunic and every item, and the four bottles. |
 
 </details>

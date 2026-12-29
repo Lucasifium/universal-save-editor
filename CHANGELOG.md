@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- New game: The Legend of Zelda: A Link to the Past & Four Swords for Game Boy Advance (hearts, magic, rupees, bombs, arrows and items).
 - New game: Aporia: Beyond the Valley (the energy of the vial).
 - New game: Codename: Iceman (score and carried items).
 - New game: Commander Keen: Invasion of the Vorticons (lives, ammo, score, ship parts and finished levels).

@@ -76611,3 +76611,12 @@ Game screen: money and items
 
 Game screen: toilet paper and premium coins
 = Oyun ekranı: tuvalet kağıdı ve premium para
+
+Close the emulator first. Health is in eighths of a heart, so 24 is three hearts. Only the first file is shown. The save is kept twice in the file; both copies and the file's check are written.
+= Önce emülatörü kapatın. Can, kalbin sekizde biri cinsindendir; yani 24 üç kalptir. Yalnızca ilk dosya gösterilir. Kayıt dosyada iki kez bulunur; iki kopya ve dosyanın sağlama toplamı yazılır.
+
+An emulator's 8 KiB .sav save. The first file: hearts, magic, rupees, bombs and arrows, the sword, shield, tunic and the items.
+= Bir emülatörün 8 KiB'lık .sav kaydı. İlk dosya: kalpler, büyü, rupiler, bombalar ve oklar, kılıç, kalkan, tunik ve eşyalar.
+
+Game screen: hearts, magic, rupees, bombs, arrows and items of the first file
+= Oyun ekranı: ilk dosyanın kalpleri, büyüsü, rupileri, bombaları, okları ve eşyaları

@@ -76611,3 +76611,12 @@ Game screen: money and items
 
 Game screen: toilet paper and premium coins
 = 遊戲畫面：衛生紙和高級貨幣
+
+Close the emulator first. Health is in eighths of a heart, so 24 is three hearts. Only the first file is shown. The save is kept twice in the file; both copies and the file's check are written.
+= 請先關閉模擬器。生命值以八分之一顆心為單位，所以 24 是三顆心。只顯示第一個檔案。存檔在檔案中保存了兩份；兩份副本和檔案的校驗和都會寫入。
+
+An emulator's 8 KiB .sav save. The first file: hearts, magic, rupees, bombs and arrows, the sword, shield, tunic and the items.
+= 模擬器的 8 KiB .sav 存檔。第一個檔案：心、魔力、盧比、炸彈和箭、劍、盾、衣服和道具。
+
+Game screen: hearts, magic, rupees, bombs, arrows and items of the first file
+= 遊戲畫面：第一個檔案的心、魔力、盧比、炸彈、箭和道具
