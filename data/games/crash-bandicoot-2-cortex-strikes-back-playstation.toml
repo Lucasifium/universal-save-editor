@@ -1,0 +1,11 @@
+name = "Crash Bandicoot 2: Cortex Strikes Back (PlayStation)"
+tab = "Crash"
+accent = [240, 120, 40]
+kind = "Crash Bandicoot 2 save"
+markers = []
+subtitle = "The memory card file of an emulator, or one save taken from it."
+
+[[tables]]
+title = "Status"
+path = "/Status"
+cols = [["Slot 1", "/Slot 1"], ["Slot 2", "/Slot 2"], ["Slot 3", "/Slot 3"], ["Slot 4", "/Slot 4"]]

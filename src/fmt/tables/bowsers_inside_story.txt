@@ -1,0 +1,173 @@
+!kind|Mario & Luigi: Bowser's Inside Story save
+!size|40000
+!slots|fd8|2|10
+!not|10|u8
+!le|10|u8|99|1c|3
+!ip|0|5f2|5f2
+!copy|7ec|5f4
+!whole
+!text|0|MLRPG3
+General>Coins|54|u32|0..999999
+%Characters|0|1c|Mario=0|Luigi=1|Bowser=2
+Level|10|u8|1..99
+Experience|10|u32:8:24|0..9999999
+HP|c|i16|0..999
+Max HP|0|i16|0..999
+SP|e|i16|0..999
+Max SP|2|i16|0..999
+POW|4|i16|0..999
+DEF|6|i16|0..999
+SPEED|8|i16|0..999
+STACHE|a|i16|0..999
+%
+Items>Mushroom|58|u8|0..99
+Items>Super Mushroom|59|u8|0..99
+Items>Ultra Mushroom|5a|u8|0..99
+Items>Max Mushroom|5b|u8|0..99
+Items>Hot Drumstick|5c|u8|0..99
+Items>Fiery Drumstick|5d|u8|0..99
+Items>TNT Drumstick|5e|u8|0..99
+Items>Nut|5f|u8|0..99
+Items>Super Nut|60|u8|0..99
+Items>Ultra Nut|61|u8|0..99
+Items>Max Nut|62|u8|0..99
+Items>Syrup Jar|63|u8|0..99
+Items>Supersyrup Jar|64|u8|0..99
+Items>Ultrasyrup Jar|65|u8|0..99
+Items>Max Syrup Jar|66|u8|0..99
+Items>Star Candy|67|u8|0..99
+Items>1-Up Mushroom|68|u8|0..99
+Items>1-Up Deluxe|69|u8|0..99
+Items>Refreshing Herb|6a|u8|0..99
+Items>Heart Bean|6c|u8|0..99
+Items>Special Bean|6d|u8|0..99
+Items>Power Bean|6e|u8|0..99
+Items>Retry Clock|6f|u8|0..99
+Gear>Thin Wear|79|u8|0..9
+Gear>Picnic Wear|7a|u8|0..9
+Gear>Leisure Wear|7b|u8|0..9
+Gear>Fighter Wear|7c|u8|0..9
+Gear>Heart Wear|7d|u8|0..9
+Gear>Brawny Wear|7e|u8|0..9
+Gear>Grown-up Wear|7f|u8|0..9
+Gear>Koopa Wear|80|u8|0..9
+Gear>Hero Wear|81|u8|0..9
+Gear>Balm Wear|82|u8|0..9
+Gear>Muscle Wear|83|u8|0..9
+Gear>Master Wear|84|u8|0..9
+Gear>King Wear|85|u8|0..9
+Gear>Star Wear|86|u8|0..9
+Gear>D-Star Wear|87|u8|0..9
+Gear>A-OK Wear|88|u8|0..9
+Gear>Rental Wear|89|u8|0..9
+Gear>HP Socks|8a|u8|0..9
+Gear>Deluxe HP Socks|8b|u8|0..9
+Gear>SP Socks|8c|u8|0..9
+Gear>DX SP Socks|8d|u8|0..9
+Gear>Hustle Socks|8e|u8|0..9
+Gear>Coin Socks|8f|u8|0..9
+Gear>Starched Socks|90|u8|0..9
+Gear>Gumption Socks|91|u8|0..9
+Gear>Bro Socks|92|u8|0..9
+Gear>Gall Socks|93|u8|0..9
+Gear>Rugged Socks|94|u8|0..9
+Gear>EXP Socks|95|u8|0..9
+Gear>No-touch Socks|96|u8|0..9
+Gear>Nurse Socks|97|u8|0..9
+Gear>Doctor Socks|98|u8|0..9
+Gear>Special Socks|99|u8|0..9
+Gear>Surprising Socks|9a|u8|0..9
+Gear>Guardian Socks|9b|u8|0..9
+Gear>POW Gloves|9c|u8|0..9
+Gear>DX POW Gloves|9d|u8|0..9
+Gear>Mushroom Gloves|9e|u8|0..9
+Gear>Special Gloves|9f|u8|0..9
+Gear>Heavy Gloves|a0|u8|0..9
+Gear>Delicious Gloves|a1|u8|0..9
+Gear>Flower Gloves|a2|u8|0..9
+Gear>Bye-Bye Gloves|a3|u8|0..9
+Gear>Softener Gloves|a4|u8|0..9
+Gear>Item Gloves|a5|u8|0..9
+Gear>Siphon Gloves|a6|u8|0..9
+Gear>Dent Gloves|a7|u8|0..9
+Gear>POW Boots|a8|u8|0..9
+Gear>DX POW Boots|a9|u8|0..9
+Gear>Tip-Top Boots|aa|u8|0..9
+Gear>Special Boots|ab|u8|0..9
+Gear>Heavy Boots|ac|u8|0..9
+Gear>Daredevil Boots|ad|u8|0..9
+Gear>Shell Boots|ae|u8|0..9
+Gear>Dizzy Boots|af|u8|0..9
+Gear>Shroob Boots|b0|u8|0..9
+Gear>Coin Boots|b1|u8|0..9
+Gear>Siphon Boots|b2|u8|0..9
+Gear>Big Stomp Boots|b3|u8|0..9
+Gear>Happy Charm|b4|u8|0..9
+Gear>Luck Charm|b5|u8|0..9
+Gear>Thrift Charm|b6|u8|0..9
+Gear>Budget Charm|b7|u8|0..9
+Gear>Tight Belt|b8|u8|0..9
+Gear>Advice Patch|b9|u8|0..9
+Gear>Luxury Patch|ba|u8|0..9
+Gear>Heroic Patch|bb|u8|0..9
+Gear>Small Shell|bc|u8|0..9
+Gear>Big Shell|bd|u8|0..9
+Gear>Giant Shell|be|u8|0..9
+Gear>KO Shell|bf|u8|0..9
+Gear>Gold Ring|c0|u8|0..9
+Gear>Gold Crown|c1|u8|0..9
+Gear>Lazy Scarf|c2|u8|0..9
+Gear>Mushroom Stone|c3|u8|0..9
+Gear>POW Mush Jam|c4|u8|0..9
+Gear>DEF Mush Jam|c5|u8|0..9
+Gear>Treasure Specs|c6|u8|0..9
+Gear>Vengeance Cape|c7|u8|0..9
+Gear>Challenge Medal|c8|u8|0..9
+Gear>Shabby Shell|c9|u8|0..9
+Gear>Special Shell|ca|u8|0..9
+Gear>Safety Shell|cb|u8|0..9
+Gear>Judge Shell|cc|u8|0..9
+Gear>Rock Shell|cd|u8|0..9
+Gear>Armored Shell|ce|u8|0..9
+Gear>Rampage Shell|cf|u8|0..9
+Gear>Dream Shell|d0|u8|0..9
+Gear>Wicked Shell|d1|u8|0..9
+Gear>Ironclad Shell|d2|u8|0..9
+Gear>Block Ring|d3|u8|0..9
+Gear>King Shell|d4|u8|0..9
+Gear>Power Band|d5|u8|0..9
+Gear>Power Band +|d6|u8|0..9
+Gear>Minion Band|d7|u8|0..9
+Gear>Minion Band SP|d8|u8|0..9
+Gear>Iron Fist Band|d9|u8|0..9
+Gear>Vampire Band|da|u8|0..9
+Gear>Stamina Band|db|u8|0..9
+Gear>Hunter Band|dc|u8|0..9
+Gear>Lucky Band|dd|u8|0..9
+Gear>Block Band|de|u8|0..9
+Gear>Fury Band|df|u8|0..9
+Gear>Power Fangs|e0|u8|0..9
+Gear>Power Fangs X|e1|u8|0..9
+Gear>Special Fangs|e2|u8|0..9
+Gear>Special Fangs X|e3|u8|0..9
+Gear>Red-hot Fangs|e4|u8|0..9
+Gear>Burning Fangs|e5|u8|0..9
+Gear>Fury Fangs|e6|u8|0..9
+Gear>Bone Fangs|e7|u8|0..9
+Gear>Intruder Fangs|e8|u8|0..9
+Gear>Block Fangs|e9|u8|0..9
+Gear>Flashy Fangs|ea|u8|0..9
+Gear>Cheap Ring|eb|u8|0..9
+Gear>Economy Ring|ec|u8|0..9
+Gear>Heroic Ring|ed|u8|0..9
+Gear>Glutton Ring|ee|u8|0..9
+Gear>Excellent Ring|ef|u8|0..9
+Gear>Drumstick Ring|f0|u8|0..9
+Gear>Peace Ring|f1|u8|0..9
+Gear>Fill-up Ring|f2|u8|0..9
+Gear>Restore Ring|f3|u8|0..9
+Gear>Fast Cash Ring|f4|u8|0..9
+Gear>Treasure Ring|f5|u8|0..9
+Gear>Safety Ring|f6|u8|0..9
+Gear>Hard Ring|f7|u8|0..9
+Gear>Rental Shell|f8|u8|0..9

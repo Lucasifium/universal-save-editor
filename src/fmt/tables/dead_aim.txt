@@ -1,0 +1,51 @@
+!kind|Resident Evil Dead Aim save
+!size|11904
+!slots|2800|7
+!text|f4|BIOp
+!whole
+!md5|0|118f4|118f4
+@rounds|0=Empty|160=Handgun rounds|161=Shotgun rounds|162=Grenade rounds|163=Magnum rounds|164=Assault rifle rounds
+Bruce McGivern>Green herbs|150|u32|0..99
+Bruce McGivern>Herbal medicine|154|u32|0..99
+Bruce McGivern>Medicinal spray|158|u32|0..99
+Bruce McGivern>Handgun, rounds loaded|18c|u32|0..15
+Bruce McGivern>Shotgun, rounds loaded|190|u32|0..7
+Bruce McGivern>Semi-automatic handgun, rounds loaded|194|u32|0..18
+Bruce McGivern>Silencer handgun, rounds loaded|198|u32|0..8
+Bruce McGivern>Magnum, rounds loaded|19c|u32|0..7
+Bruce McGivern>Grenade launcher, rounds loaded|1a0|u32|0..6
+Bruce McGivern>Assault rifle, rounds loaded|1a4|u32|0..100
+Bruce McGivern>Ammo slot 1, kind|15c|u32|@rounds
+Bruce McGivern>Ammo slot 1, rounds|160|u32|0..100
+Bruce McGivern>Ammo slot 2, kind|164|u32|@rounds
+Bruce McGivern>Ammo slot 2, rounds|168|u32|0..100
+Bruce McGivern>Ammo slot 3, kind|16c|u32|@rounds
+Bruce McGivern>Ammo slot 3, rounds|170|u32|0..100
+Bruce McGivern>Ammo slot 4, kind|174|u32|@rounds
+Bruce McGivern>Ammo slot 4, rounds|178|u32|0..100
+Bruce McGivern>Ammo slot 5, kind|17c|u32|@rounds
+Bruce McGivern>Ammo slot 5, rounds|180|u32|0..100
+Bruce McGivern>Ammo slot 6, kind|184|u32|@rounds
+Bruce McGivern>Ammo slot 6, rounds|188|u32|0..100
+Fong Ling>Green herbs|1c4|u32|0..99
+Fong Ling>Herbal medicine|1c8|u32|0..99
+Fong Ling>Medicinal spray|1cc|u32|0..99
+Fong Ling>Handgun, rounds loaded|200|u32|0..15
+Fong Ling>Shotgun, rounds loaded|204|u32|0..7
+Fong Ling>Semi-automatic handgun, rounds loaded|208|u32|0..18
+Fong Ling>Silencer handgun, rounds loaded|20c|u32|0..8
+Fong Ling>Magnum, rounds loaded|210|u32|0..7
+Fong Ling>Grenade launcher, rounds loaded|214|u32|0..6
+Fong Ling>Assault rifle, rounds loaded|218|u32|0..100
+Fong Ling>Ammo slot 1, kind|1d0|u32|@rounds
+Fong Ling>Ammo slot 1, rounds|1d4|u32|0..100
+Fong Ling>Ammo slot 2, kind|1d8|u32|@rounds
+Fong Ling>Ammo slot 2, rounds|1dc|u32|0..100
+Fong Ling>Ammo slot 3, kind|1e0|u32|@rounds
+Fong Ling>Ammo slot 3, rounds|1e4|u32|0..100
+Fong Ling>Ammo slot 4, kind|1e8|u32|@rounds
+Fong Ling>Ammo slot 4, rounds|1ec|u32|0..100
+Fong Ling>Ammo slot 5, kind|1f0|u32|@rounds
+Fong Ling>Ammo slot 5, rounds|1f4|u32|0..100
+Fong Ling>Ammo slot 6, kind|1f8|u32|@rounds
+Fong Ling>Ammo slot 6, rounds|1fc|u32|0..100

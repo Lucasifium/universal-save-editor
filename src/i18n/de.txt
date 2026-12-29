@@ -30312,7 +30312,7 @@ Complimentary ID obtained
 = Gratis-Ausweis erhalten
 
 Controls
-= Controls
+= Steuerung
 
 Crab
 = Crab
@@ -78505,3 +78505,729 @@ Gold rings
 
 13
 = 13
+
+Game screen: credits and sorties
+= Spielansicht: Credits und Einsätze
+
+System info
+= Systeminfo
+
+Sorties
+= Einsätze
+
+Successful sorties
+= Erfolgreiche Einsätze
+
+Game screen: credits, arena rank, and sorties and arena victories
+= Spielansicht: Credits, Arenarang, Einsätze und Arenasiege
+
+Overweight cores allowed
+= Übergewichtige Cores erlaubt
+
+Arena rank
+= Arenarang
+
+Arena challenges
+= Arenakämpfe
+
+Arena victories
+= Arenasiege
+
+Game screen: zenny, party experience, the D-Counter, and the level and stats of every character
+= Spielansicht: Zenny, Gruppenerfahrung, D-Zähler, Level und Werte jeder Figur
+
+D-Counter (hundredths of a percent)
+= D-Zähler (Hundertstel Prozent)
+
+Game screen: the level of Lau Wong's swords, health, spells and defense
+= Spielansicht: Stufe der Schwerter, der Gesundheit, der Zauber und der Abwehr von Lau Wong
+
+Lau Wong
+= Lau Wong
+
+Ryuugatou level
+= Ryuugatou-Stufe
+
+Tenreiken level
+= Tenreiken-Stufe
+
+Defense level
+= Abwehrstufe
+
+Game screen: the speed, jumping, strength and stamina of every rider
+= Spielansicht: Tempo, Sprung, Kraft und Ausdauer jedes Fahrers
+
+Quick race
+= Schnelles Rennen
+
+Game screen: the lives of each slot
+= Spielansicht: Leben jedes Speicherplatzes
+
+Game screen: the notebooks, old books, photos and maps found
+= Spielansicht: gefundene Notizbücher, alte Bücher, Fotos und Karten
+
+Notebooks
+= Notizbücher
+
+Old books
+= Alte Bücher
+
+Game screen: the Phantomile stones and dolls of every vision
+= Spielansicht: Phantomile-Steine und Puppen jeder Vision
+
+Slot 1: Phantomile stones
+= Speicherplatz 1: Phantomile-Steine
+
+Slot 1: Momett dolls
+= Speicherplatz 1: Momett-Puppen
+
+Slot 2: Phantomile stones
+= Speicherplatz 2: Phantomile-Steine
+
+Slot 2: Momett dolls
+= Speicherplatz 2: Momett-Puppen
+
+Slot 3: Phantomile stones
+= Speicherplatz 3: Phantomile-Steine
+
+Slot 3: Momett dolls
+= Speicherplatz 3: Momett-Puppen
+
+Slot 4: Phantomile stones
+= Speicherplatz 4: Phantomile-Steine
+
+Slot 4: Momett dolls
+= Speicherplatz 4: Momett-Puppen
+
+Slot 5: Phantomile stones
+= Speicherplatz 5: Phantomile-Steine
+
+Slot 5: Momett dolls
+= Speicherplatz 5: Momett-Puppen
+
+Slot 6: Phantomile stones
+= Speicherplatz 6: Phantomile-Steine
+
+Slot 6: Momett dolls
+= Speicherplatz 6: Momett-Puppen
+
+Slot 7: Phantomile stones
+= Speicherplatz 7: Phantomile-Steine
+
+Slot 7: Momett dolls
+= Speicherplatz 7: Momett-Puppen
+
+Slot 8: Phantomile stones
+= Speicherplatz 8: Phantomile-Steine
+
+Slot 8: Momett dolls
+= Speicherplatz 8: Momett-Puppen
+
+Slot 9: Phantomile stones
+= Speicherplatz 9: Phantomile-Steine
+
+Slot 9: Momett dolls
+= Speicherplatz 9: Momett-Puppen
+
+Slot 10: Phantomile stones
+= Speicherplatz 10: Phantomile-Steine
+
+Slot 10: Momett dolls
+= Speicherplatz 10: Momett-Puppen
+
+Slot 11: Phantomile stones
+= Speicherplatz 11: Phantomile-Steine
+
+Slot 11: Momett dolls
+= Speicherplatz 11: Momett-Puppen
+
+Slot 12: Phantomile stones
+= Speicherplatz 12: Phantomile-Steine
+
+Slot 12: Momett dolls
+= Speicherplatz 12: Momett-Puppen
+
+Slot 13: Phantomile stones
+= Speicherplatz 13: Phantomile-Steine
+
+Slot 13: Momett dolls
+= Speicherplatz 13: Momett-Puppen
+
+Slot 14: Phantomile stones
+= Speicherplatz 14: Phantomile-Steine
+
+Slot 14: Momett dolls
+= Speicherplatz 14: Momett-Puppen
+
+Slot 15: Phantomile stones
+= Speicherplatz 15: Phantomile-Steine
+
+Slot 15: Momett dolls
+= Speicherplatz 15: Momett-Puppen
+
+Slot 16: Phantomile stones
+= Speicherplatz 16: Phantomile-Steine
+
+Slot 16: Momett dolls
+= Speicherplatz 16: Momett-Puppen
+
+Game screen: gold, items, and the level and experience of every character
+= Spielansicht: Gold, Gegenstände, Level und Erfahrung jeder Figur
+
+Game screen: metals, retry chips, and the chips of X, Zero and Axl
+= Spielansicht: Metalle, Retry-Chips und die Chips von X, Zero und Axl
+
+Metals earned in total
+= Insgesamt verdiente Metalle
+
+Retry chips
+= Retry-Chips
+
+Slot 1: Axl's chips
+= Speicherplatz 1: Chips von Axl
+
+Slot 1: X's chips
+= Speicherplatz 1: Chips von X
+
+Slot 1: Zero's chips
+= Speicherplatz 1: Chips von Zero
+
+Slot 2: Axl's chips
+= Speicherplatz 2: Chips von Axl
+
+Slot 2: X's chips
+= Speicherplatz 2: Chips von X
+
+Slot 2: Zero's chips
+= Speicherplatz 2: Chips von Zero
+
+Slot 3: Axl's chips
+= Speicherplatz 3: Chips von Axl
+
+Slot 3: X's chips
+= Speicherplatz 3: Chips von X
+
+Slot 3: Zero's chips
+= Speicherplatz 3: Chips von Zero
+
+Slot 4: Axl's chips
+= Speicherplatz 4: Chips von Axl
+
+Slot 4: X's chips
+= Speicherplatz 4: Chips von X
+
+Slot 4: Zero's chips
+= Speicherplatz 4: Chips von Zero
+
+Slot 5: Axl's chips
+= Speicherplatz 5: Chips von Axl
+
+Slot 5: X's chips
+= Speicherplatz 5: Chips von X
+
+Slot 5: Zero's chips
+= Speicherplatz 5: Chips von Zero
+
+Game screen: reward points
+= Spielansicht: Belohnungspunkte
+
+Reward points
+= Belohnungspunkte
+
+Game screen: enhancement points and items
+= Spielansicht: Verstärkungspunkte und Gegenstände
+
+Enhancement points
+= Verstärkungspunkte
+
+Souls collected in total
+= Insgesamt gesammelte Seelen
+
+Slot 5: items
+= Speicherplatz 5: Gegenstände
+
+Slot 6: items
+= Speicherplatz 6: Gegenstände
+
+Slot 7: items
+= Speicherplatz 7: Gegenstände
+
+Slot 8: items
+= Speicherplatz 8: Gegenstände
+
+Game screen: the six skills of a created fighter
+= Spielansicht: die sechs Fertigkeiten eines erstellten Kämpfers
+
+Stand punch
+= Schlag im Stand
+
+Stand kick
+= Tritt im Stand
+
+Mount pounding
+= Schläge aus der Mount
+
+Takedown
+= Takedown
+
+Submission
+= Aufgabegriff
+
+Game screen: the herbs, loaded rounds and ammunition of Bruce and Fong Ling
+= Spielansicht: Kräuter, geladene Schüsse und Munition von Bruce und Fong Ling
+
+Slot 1: Bruce McGivern
+= Speicherplatz 1: Bruce McGivern
+
+Slot 1: Fong Ling
+= Speicherplatz 1: Fong Ling
+
+Slot 2: Bruce McGivern
+= Speicherplatz 2: Bruce McGivern
+
+Slot 2: Fong Ling
+= Speicherplatz 2: Fong Ling
+
+Slot 3: Bruce McGivern
+= Speicherplatz 3: Bruce McGivern
+
+Slot 3: Fong Ling
+= Speicherplatz 3: Fong Ling
+
+Slot 4: Bruce McGivern
+= Speicherplatz 4: Bruce McGivern
+
+Slot 4: Fong Ling
+= Speicherplatz 4: Fong Ling
+
+Slot 5: Bruce McGivern
+= Speicherplatz 5: Bruce McGivern
+
+Slot 5: Fong Ling
+= Speicherplatz 5: Fong Ling
+
+Slot 6: Bruce McGivern
+= Speicherplatz 6: Bruce McGivern
+
+Slot 6: Fong Ling
+= Speicherplatz 6: Fong Ling
+
+Slot 7: Bruce McGivern
+= Speicherplatz 7: Bruce McGivern
+
+Slot 7: Fong Ling
+= Speicherplatz 7: Fong Ling
+
+Game screen: cash, items and the souls Yuri can fuse with
+= Spielansicht: Geld, Gegenstände und die Seelen, mit denen Yuri verschmelzen kann
+
+Game screen: gems, health, lock picks, light and dark gems, dragon eggs and ammo
+= Spielansicht: Edelsteine, Gesundheit, Dietriche, Licht- und Dunkelsteine, Dracheneier und Munition
+
+Gems collected in total
+= Insgesamt gesammelte Edelsteine
+
+Lock picks
+= Dietriche
+
+Light gems
+= Lichtsteine
+
+Dark gems
+= Dunkelsteine
+
+Ice missiles
+= Eisraketen
+
+Aqua bombs
+= Wasserbomben
+
+Ball lightning
+= Kugelblitze
+
+Game screen: the items, abilities and missions of Rikimaru, Ayame and Tesshu
+= Spielansicht: Gegenstände, Fähigkeiten und Missionen von Rikimaru, Ayame und Tesshu
+
+Rikimaru's items
+= Rikimarus Gegenstände
+
+Ayame's items
+= Ayames Gegenstände
+
+Tesshu's items
+= Tesshus Gegenstände
+
+Rikimaru's abilities
+= Rikimarus Fähigkeiten
+
+Ayame's abilities
+= Ayames Fähigkeiten
+
+Rikimaru's missions
+= Rikimarus Missionen
+
+Ayame's missions
+= Ayames Missionen
+
+Tesshu's missions
+= Tesshus Missionen
+
+Game screen: money and days
+= Spielansicht: Geld und Tage
+
+Game screen: the hearts found in every world
+= Spielansicht: die in jeder Welt gefundenen Herzen
+
+Game screen: money, items, and the experience of every character
+= Spielansicht: Geld, Gegenstände, Erfahrung jeder Figur
+
+Game screen: the rank, difficulty, extra levels, and the shape and paint of the Helirin
+= Spielansicht: Rang, Schwierigkeit, Zusatzlevel sowie Form und Lackierung des Helirin
+
+A Game Boy Advance save from an emulator or a cartridge.
+= Ein Game-Boy-Advance-Spielstand aus einem Emulator oder von einem Modul.
+
+Adventure difficulty
+= Schwierigkeit des Abenteuers
+
+The Last Land unlocked
+= The Last Land freigeschaltet
+
+Challenge level 11 unlocked
+= Herausforderung Level 11 freigeschaltet
+
+Helirin shape
+= Form des Helirin
+
+Helirin paint
+= Lackierung des Helirin
+
+Game screen: coins, items, gear, and the level, experience and stats of Mario, Luigi and Bowser
+= Spielansicht: Münzen, Gegenstände, Ausrüstung, Level, Erfahrung und Werte von Mario, Luigi und Bowser
+
+A Nintendo DS save from an emulator or a cartridge.
+= Ein Nintendo-DS-Spielstand aus einem Emulator oder von einem Modul.
+
+POW
+= POW
+
+STACHE
+= STACHE
+
+Slot 1: gear
+= Speicherplatz 1: Ausrüstung
+
+Slot 2: gear
+= Speicherplatz 2: Ausrüstung
+
+Game screen: tokens and lives
+= Spielansicht: Tokens und Leben
+
+Game screen: the health, armor, weapons and ammunition kept for every level
+= Spielansicht: Gesundheit, Panzerung, Waffen und Munition, die für jedes Level gespeichert sind
+
+Health and armor
+= Gesundheit und Panzerung
+
+Level 21
+= Level 21
+
+Level 22
+= Level 22
+
+Level 23
+= Level 23
+
+Game screen: lives, cookies, coins, and the comics, tracks, movies, pictures and photos that are unlocked
+= Spielansicht: Leben, Kekse, Münzen und die freigeschalteten Comics, Musikstücke, Filme, Bilder und Fotos
+
+Comics
+= Comics
+
+Soundtracks
+= Musikstücke
+
+Secret photos
+= Geheime Fotos
+
+Enemy photos
+= Gegnerfotos
+
+Stage photos
+= Levelfotos
+
+Game screen: every player's ratings, jersey number, height and weight in a roster file
+= Spielansicht: Werte, Trikotnummer, Größe und Gewicht jedes Spielers in einer Kaderdatei
+
+A roster file from an emulator's memory card. The save keeps ratings as 0 to 63.
+= Eine Kaderdatei von der Speicherkarte eines Emulators. Der Spielstand speichert Werte von 0 bis 63.
+
+Game screen: the team's development points and each player's ratings, jersey number, height and weight
+= Spielansicht: die Entwicklungspunkte des Teams sowie Werte, Trikotnummer, Größe und Gewicht jedes Spielers
+
+The memory card file of an emulator, or one save taken from it. GameCube saves (.gci) open too.
+= Die Speicherkartendatei eines Emulators oder ein einzelner Spielstand daraus. GameCube-Spielstände (.gci) lassen sich auch öffnen.
+
+Coverage
+= Deckung
+
+Game screen: health, healing items, ammunition and the numbers behind the results, for every slot
+= Spielansicht: Gesundheit, Heilgegenstände, Munition und die Zahlen hinter der Auswertung für jeden Speicherplatz
+
+Beef jerky
+= Trockenfleisch
+
+Handgun bullets
+= Pistolenkugeln
+
+Submachine gun bullets
+= Maschinenpistolenkugeln
+
+Stun gun batteries
+= Elektroschocker-Batterien
+
+Health and weapons
+= Gesundheit und Waffen
+
+Handgun bullets loaded
+= Geladene Pistolenkugeln
+
+Shotgun shells loaded
+= Geladene Schrotpatronen
+
+Submachine gun bullets loaded
+= Geladene Maschinenpistolenkugeln
+
+Stun gun battery loaded
+= Ladung im Elektroschocker
+
+Times continued
+= Fortsetzungen
+
+Enemies defeated by shooting
+= Durch Schüsse besiegte Gegner
+
+Enemies defeated by fighting
+= Im Nahkampf besiegte Gegner
+
+Total damage
+= Gesamtschaden
+
+Game screen: each agent's objective points
+= Spielansicht: die Einsatzpunkte jedes Agenten
+
+Objective points
+= Einsatzpunkte
+
+Game screen: each agent's best times, co-operative missions, challenges, weapons found and firing range medals, and the records of Combat Simulator players
+= Spielansicht: Bestzeiten, Koop-Missionen, Herausforderungen, gefundene Waffen und Schießstand-Medaillen jedes Agenten sowie die Rekorde der Spieler im Kampfsimulator
+
+The cartridge save (.eep) of an emulator, or its Controller Pak file (.mpk or .n64).
+= Der Modulspielstand (.eep) eines Emulators oder seine Controller-Pak-Datei (.mpk oder .n64).
+
+Sound volume
+= Lautstärke der Effekte
+
+Slot 1: best times in seconds
+= Speicherplatz 1: Bestzeiten in Sekunden
+
+Special Agent
+= Spezialagent
+
+Perfect Agent
+= Perfekter Agent
+
+Slot 1: co-operative missions finished
+= Speicherplatz 1: abgeschlossene Koop-Missionen
+
+Slot 1: challenges
+= Speicherplatz 1: Herausforderungen
+
+1 player
+= 1 Spieler
+
+2 players
+= 2 Spieler
+
+3 players
+= 3 Spieler
+
+4 players
+= 4 Spieler
+
+Slot 2: best times in seconds
+= Speicherplatz 2: Bestzeiten in Sekunden
+
+Slot 2: co-operative missions finished
+= Speicherplatz 2: abgeschlossene Koop-Missionen
+
+Slot 2: challenges
+= Speicherplatz 2: Herausforderungen
+
+Slot 3: best times in seconds
+= Speicherplatz 3: Bestzeiten in Sekunden
+
+Slot 3: co-operative missions finished
+= Speicherplatz 3: abgeschlossene Koop-Missionen
+
+Slot 3: challenges
+= Speicherplatz 3: Herausforderungen
+
+Slot 4: best times in seconds
+= Speicherplatz 4: Bestzeiten in Sekunden
+
+Slot 4: co-operative missions finished
+= Speicherplatz 4: abgeschlossene Koop-Missionen
+
+Slot 4: challenges
+= Speicherplatz 4: Herausforderungen
+
+Slot 4: weapons
+= Speicherplatz 4: Waffen
+
+Combat Simulator players
+= Spieler im Kampfsimulator
+
+Games won
+= Gewonnene Spiele
+
+Games lost
+= Verlorene Spiele
+
+Ammo used
+= Verbrauchte Munition
+
+Accuracy medals
+= Medaillen für Genauigkeit
+
+Headshot medals
+= Medaillen für Kopfschüsse
+
+KillMaster medals
+= KillMaster-Medaillen
+
+Survivor medals
+= Medaillen für Überlebende
+
+Game screen: the band's cash and the best score of every song on each difficulty
+= Spielansicht: das Geld der Band und die Bestpunktzahl jedes Songs auf jedem Schwierigkeitsgrad
+
+Band
+= Band
+
+Game screen: the cash of each difficulty, and the best score and stars of every song
+= Spielansicht: das Geld jedes Schwierigkeitsgrads sowie Bestpunktzahl und Sterne jedes Songs
+
+<ROM name>.eep or .mpk
+= <ROM-Name>.eep oder .mpk
+
+Game screen: the shop points
+= Spielansicht: die Shop-Punkte
+
+Shop points
+= Shop-Punkte
+
+Game screen: the bolts to spend in the lab, for each of the three slots
+= Spielansicht: die Bolzen zum Ausgeben im Labor für jeden der drei Speicherplätze
+
+Game screen: the day and how many leaf, bud and flower Pikmin of each color are in the Onions, for every slot in use
+= Spielansicht: der Tag und wie viele Pikmin jeder Farbe mit Blatt, Knospe und Blüte in den Zwiebeln sind, für jeden belegten Speicherplatz
+
+A .gci file of a GameCube memory card, from an emulator or a memory card manager. The day and the Pikmin in the Onions of every slot in use. Close the emulator first.
+= Eine .gci-Datei einer GameCube-Speicherkarte, aus einem Emulator oder einem Speicherkartenprogramm. Der Tag und die Pikmin in den Zwiebeln jedes belegten Speicherplatzes. Schließe zuerst den Emulator.
+
+Game screen: munny, heart points and the crown and Nobody symbols
+= Spielansicht: Munny, Herzpunkte und die Kronen- und Niemand-Symbole
+
+Crown symbols
+= Kronensymbole
+
+Nobody symbols
+= Niemand-Symbole
+
+Game screen: munny and Bug:Removers
+= Spielansicht: Munny und Bug:Remover
+
+Bug:Remover (red blocks)
+= Bug:Remover (rote Blöcke)
+
+Bug:Remover (yellow blocks)
+= Bug:Remover (gelbe Blöcke)
+
+Game screen: coins, stats, items, Bros. Items, clothing and badges, for each slot
+= Spielansicht: Münzen, Werte, Items, Bros.-Items, Kleidung und Orden, für jeden Speicherplatz
+
+Slot 1: Bros. Items
+= Speicherplatz 1: Bros.-Items
+
+Green Shell
+= Grüner Panzer
+
+Red Shell
+= Roter Panzer
+
+Bro. Flower
+= Bros.-Blume
+
+Ice Flower
+= Eisblume
+
+Cannonballer
+= Kanonenschuss
+
+Copy Flower
+= Kopierblume
+
+Mix Flower
+= Mixblume
+
+Slot 2: Bros. Items
+= Speicherplatz 2: Bros.-Items
+
+Slot 1: Clothing
+= Speicherplatz 1: Kleidung
+
+Slot 1: Badges
+= Speicherplatz 1: Orden
+
+Slot 2: Clothing
+= Speicherplatz 2: Kleidung
+
+Slot 2: Badges
+= Speicherplatz 2: Orden
+
+Game screen: lives and E-Crystals, for each slot
+= Spielansicht: Leben und E-Kristalle, für jeden Speicherplatz
+
+Game screen: captures, Poké Assists, conversations, high scores and the other records
+= Spielansicht: Fänge, Poké-Hilfen, Gespräche, Bestleistungen und die übrigen Rekorde
+
+Game screen: the money to spend in World Circuit
+= Spielansicht: das Geld zum Ausgeben in der World Circuit
+
+A Dreamcast memory card file (.vms or .dci), from an emulator or a memory card manager.
+= Eine Dreamcast-Speicherkartendatei (.vms oder .dci), aus einem Emulator oder einem Speicherkartenprogramm.
+
+World Circuit money
+= Geld in der World Circuit
+
+Forms
+= Formen
+
+First robot
+= Erster Roboter
+
+Game screen: the energy of the four demon forms
+= Spielansicht: die Energie der vier Dämonenformen
+
+Game screen: every upgrade of the pilot and the three robots, and the controls, in all six slots
+= Spielansicht: alle Verbesserungen des Piloten und der drei Roboter sowie die Steuerung, in allen sechs Slots
+
+SAVEGAME from the folder of the PlayStation 3 save. Your money. Close the emulator first.
+= SAVEGAME aus dem Ordner des PlayStation-3-Spielstands. Dein Geld. Schließe zuerst den Emulator.
+
+The save folder on a PlayStation 2 card. Upgrades of the pilot and the three robots in every slot, and the controls. Close the emulator first.
+= Der Speicherordner auf einer PlayStation-2-Karte. Verbesserungen des Piloten und der drei Roboter in jedem Slot sowie die Steuerung. Schließe zuerst den Emulator.
+
+The save folder on a PlayStation 2 card. The energy of Jen's four demon forms. Close the emulator first.
+= Der Speicherordner auf einer PlayStation-2-Karte. Die Energie von Jens vier Dämonenformen. Schließe zuerst den Emulator.

@@ -1,0 +1,56 @@
+!kind|Mega Man X8 PS2 save
+!size|2b08
+!slots|804|5|2f4
+!is|c5|f520
+!is|4ca|ffffffffffffffffffff
+!not|0|u32
+@yes|0=No|1=Yes
+General>Metals|1c|u32|0..9999999
+General>Metals earned in total|20|u32|-
+General>Retry chips|410|u8|0..5
+Axl's chips>Life Up|26b|u8|@yes
+Axl's chips>Life Up +1|26c|u8|@yes
+Axl's chips>Life Up +2|26d|u8|@yes
+Axl's chips>Weapon Up|26f|u8|@yes
+Axl's chips>Weapon Up +1|270|u8|@yes
+Axl's chips>Weapon Up +2|271|u8|@yes
+Axl's chips>Double Barrier|273|u8|@yes
+Axl's chips>Speedy Recovery|274|u8|@yes
+Axl's chips>Chain Combo|275|u8|@yes
+Axl's chips>Super Recover|276|u8|@yes
+Axl's chips>Spike Walker|277|u8|@yes
+Axl's chips>Shock Absorber|279|u8|@yes
+Axl's chips>Shield Armor|281|u8|@yes
+X's chips>Life Up|1db|u8|@yes
+X's chips>Life Up +1|1dc|u8|@yes
+X's chips>Life Up +2|1dd|u8|@yes
+X's chips>Weapon Up|1df|u8|@yes
+X's chips>Weapon Up +1|1e0|u8|@yes
+X's chips>Weapon Up +2|1e1|u8|@yes
+X's chips>Double Barrier|1e3|u8|@yes
+X's chips>Speedy Recovery|1e4|u8|@yes
+X's chips>Chain Combo|1e5|u8|@yes
+X's chips>Super Recover|1e6|u8|@yes
+X's chips>Spike Walker|1e7|u8|@yes
+X's chips>Weapon Converter|1e8|u8|@yes
+Zero's chips>Life Up|223|u8|@yes
+Zero's chips>Life Up +1|224|u8|@yes
+Zero's chips>Life Up +2|225|u8|@yes
+Zero's chips>Weapon Up|227|u8|@yes
+Zero's chips>Weapon Up +1|228|u8|@yes
+Zero's chips>Weapon Up +2|229|u8|@yes
+Zero's chips>Double Barrier|22b|u8|@yes
+Zero's chips>Speedy Recovery|22c|u8|@yes
+Zero's chips>Chain Combo|22d|u8|@yes
+Zero's chips>Super Recover|22e|u8|@yes
+Zero's chips>Spike Walker|22f|u8|@yes
+Zero's chips>Weapon Converter|230|u8|@yes
+Zero's chips>Shock Absorber|231|u8|@yes
+Zero's chips>Saber Skill +1|232|u8|@yes
+Zero's chips>Saber Skill +2|233|u8|@yes
+Zero's chips>D Glaive|234|u8|@yes
+Zero's chips>K Knuckle|235|u8|@yes
+Zero's chips>B Fan|236|u8|@yes
+Zero's chips>T Breaker|237|u8|@yes
+Zero's chips>X Blade|238|u8|@yes
+Zero's chips>Shield Armor|239|u8|@yes

@@ -1,0 +1,7 @@
+!kind|Mega Man 8 save
+!size|2000
+!slots|34|3|200
+!copy|9c|34
+!is|6|01010101010101010101
+!sum|u16|u8|2|34|0
+General>Bolts|1e|u8|0..40

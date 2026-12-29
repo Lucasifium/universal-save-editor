@@ -80,6 +80,7 @@ pub const GAMES: &[(&str, &str)] = &[
     ("nsmbd", more::nintendo::BROS_DELUXE),
     ("nsmbw", more::nintendo::BROS_WII),
     ("spyro", more::playstation::SPYRO),
+    ("crash2", more::playstation::CORTEX),
     ("crash3", more::playstation::WARPED),
     ("rotk", more::playstation::RETURN),
     ("tfu", more::playstation::UNLEASHED),

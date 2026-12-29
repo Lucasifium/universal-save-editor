@@ -1,0 +1,17 @@
+!kind|Cool Boarders 2001 save
+!size|2438
+!is|0|01000000000000000800000000000000
+!le|31c|u8|10|1|80
+!le|22a4|u8|10|1|80
+%Career|31c|4|Trent=0|Cool=1|Replay=2|Sasha=3|Karma=5|Lemonjello=6|Burg=7|Tex=8|Gray=9|Jeremy Jones=10|Barrett Christy=11|Tara Dakides=12|Nate Cole=13|Kevin Jones=14|Scotty Wittlake=15|Travis Parker=16|Michele Taggart=17|Jussi Oksanen=18|Todd Richards=19
+Speed|0|u8|0..10
+Jumping|1|u8|0..10
+Strength|2|u8|0..10
+Stamina|3|u8|0..10
+%
+%Quick race|22a4|4|Trent=0|Cool=1|Replay=2|Sasha=3|Karma=5|Lemonjello=6|Burg=7|Tex=8|Gray=9|Jeremy Jones=10|Barrett Christy=11|Tara Dakides=12|Nate Cole=13|Kevin Jones=14|Scotty Wittlake=15|Travis Parker=16|Michele Taggart=17|Jussi Oksanen=18|Todd Richards=19
+Speed|0|u8|0..10
+Jumping|1|u8|0..10
+Strength|2|u8|0..10
+Stamina|3|u8|0..10
+%
