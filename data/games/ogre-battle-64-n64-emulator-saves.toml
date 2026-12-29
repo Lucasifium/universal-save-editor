@@ -1,0 +1,70 @@
+name = "Ogre Battle 64 (N64, emulator saves)"
+tab = "Army"
+accent = [120, 70, 60]
+kind = "Ogre Battle 64 save"
+markers = ["/Info/Used slots"]
+subtitle = "The cartridge save (.sra) of an emulator, or its combined file (.srm)."
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Goth", "/Slot 1/Goth"],
+]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Goth", "/Slot 2/Goth"],
+]
+
+[[lists]]
+title = "Slot 1: spare equipment"
+path = "/Slot 1/Spare equipment"
+shape = "map"
+
+[[lists]]
+title = "Slot 2: spare equipment"
+path = "/Slot 2/Spare equipment"
+shape = "map"
+
+[[tables]]
+title = "Slot 1: characters"
+path = "/Slot 1/Characters"
+name = ["/Name"]
+cols = [
+    ["Class", "/Class"],
+    ["Level", "/Level"],
+    ["Experience", "/Experience"],
+    ["HP", "/HP"],
+    ["Max HP", "/Max HP"],
+    ["Strength", "/Strength"],
+    ["Vitality", "/Vitality"],
+    ["Intelligence", "/Intelligence"],
+    ["Mentality", "/Mentality"],
+    ["Agility", "/Agility"],
+    ["Dexterity", "/Dexterity"],
+    ["Alignment", "/Alignment"],
+    ["Luck", "/Luck"],
+    ["Element", "/Element"],
+]
+
+[[tables]]
+title = "Slot 2: characters"
+path = "/Slot 2/Characters"
+name = ["/Name"]
+cols = [
+    ["Class", "/Class"],
+    ["Level", "/Level"],
+    ["Experience", "/Experience"],
+    ["HP", "/HP"],
+    ["Max HP", "/Max HP"],
+    ["Strength", "/Strength"],
+    ["Vitality", "/Vitality"],
+    ["Intelligence", "/Intelligence"],
+    ["Mentality", "/Mentality"],
+    ["Agility", "/Agility"],
+    ["Dexterity", "/Dexterity"],
+    ["Alignment", "/Alignment"],
+    ["Luck", "/Luck"],
+    ["Element", "/Element"],
+]

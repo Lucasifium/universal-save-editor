@@ -1,5 +1,5 @@
-//! EA Sports saves of the early 2000s that are a "DB" table file: NFL Street and the rosters of
-//! NCAA Football 2003.
+//! EA Sports saves of the early 2000s that are a "DB" table file: NFL Street, NFL Street 2 and the
+//! rosters of NCAA Football 2003.
 //!
 //! The file starts with "DB", a format number (7 or 8), its byte order (1 is big-endian), its
 //! length at 8 and the table count at 16. Format 8 follows that with a checksum of these 20
@@ -17,6 +17,7 @@ use super::sums::crc32_msb;
 use crate::tree::TreeDoc;
 
 pub const KIND_STREET: &str = "NFL Street save";
+pub const KIND_STREET_2: &str = "NFL Street 2 save";
 pub const KIND_NCAA: &str = "NCAA Football 2003 roster";
 
 struct Field {
@@ -145,6 +146,7 @@ impl Table {
 /// Label, field, what is added to the stored number, lowest and highest.
 type Column = (&'static str, &'static str, i64, i64, i64);
 
+/// The second game keeps the first ten of these.
 const STREET: [Column; 11] = [
     ("Passing", "PPSS", 0, 0, 100),
     ("Speed", "PSPD", 0, 0, 100),
@@ -155,8 +157,8 @@ const STREET: [Column; 11] = [
     ("Tackle", "PTAK", 0, 0, 100),
     ("Coverage", "PCOV", 0, 0, 100),
     ("Jersey number", "PJEN", 0, 0, 99),
-    ("Height (inches)", "PHGT", 0, 60, 90),
     ("Weight (lb)", "PWGT", 160, 160, 415),
+    ("Height (inches)", "PHGT", 0, 60, 90),
 ];
 
 /// A roster's ratings go from 0 to 63.
@@ -201,6 +203,7 @@ const GROUPS: [(&str, std::ops::RangeInclusive<u32>, &[Column]); 8] = [
 #[derive(Clone, Copy, PartialEq)]
 enum Game {
     Street,
+    Street2,
     Ncaa,
 }
 
@@ -210,11 +213,17 @@ fn open(d: &[u8]) -> Option<(Game, usize, Db)> {
         20_480 => (Game::Street, 0),
         // The GameCube's file, with the memory card's own header.
         24_640 if d.starts_with(b"GNE") => (Game::Street, 0x880),
+        193_536 => (Game::Street2, 0),
+        196_672 if d.starts_with(b"GN7") => (Game::Street2, 0x880),
         429_088 if d.starts_with(&[0xEF, 0xBE, 0xAD, 0xDE]) => (Game::Ncaa, 4),
         _ => return None,
     };
     let db = Db::read(d, at)?;
-    let known: &[&[u8; 4]] = if game == Game::Street { &[b"CRPY", b"CHIN", b"UINF"] } else { &[b"TRMP", b"DCHT", b"PLAY"] };
+    let known: &[&[u8; 4]] = match game {
+        Game::Street => &[b"CRPY", b"CHIN", b"UINF"],
+        Game::Street2 => &[b"CRPY", b"CHIN", b"UINF", b"STPY", b"SDAT"],
+        Game::Ncaa => &[b"TRMP", b"DCHT", b"PLAY"],
+    };
     (known.iter().all(|n| db.table(n).is_some()) && db.holds(d) && whole_sum(d, at).is_none_or(|(end, sum)| d[end..] == sum)).then_some((game, at, db))
 }
 
@@ -230,7 +239,7 @@ fn whole_sum(d: &[u8], at: usize) -> Option<(usize, [u8; 4])> {
 
 fn fix(d: &mut Vec<u8>) {
     // The lengths are never edited, so the tables are where they were.
-    let at = if d.starts_with(b"DB\0") { 0 } else if d.starts_with(b"GNE") { 0x880 } else { 4 };
+    let at = if d.starts_with(b"DB\0") { 0 } else if d.starts_with(b"GN") { 0x880 } else { 4 };
     let Some(db) = Db::read(d, at) else { return };
     for t in &db.tables {
         let sum = db.sum(d, t);
@@ -248,7 +257,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let table = |n: &[u8; 4]| db.table(n).ok_or("a table is missing");
     let who = |t: &Table, i: usize| [t.text(d, i, "PFNA"), t.text(d, i, "PLNA")].join(" ").trim().to_string();
     let mut seen = vec![];
-    if game == Game::Street {
+    if game != Game::Ncaa {
         let user = table(b"UINF")?;
         if user.count > 0 {
             b.info(&["Info", "Profile"], user.text(d, 0, "PSun"));
@@ -258,14 +267,25 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             // The highest amount the game's own counter has been set to by cheat codes.
             money.number(&mut b, &["Team"], 0, ("Development points", "CIDP", 0, 0, 99_999_999)).ok_or("no points")?;
         }
-        let players = table(b"CRPY")?;
-        for i in 0..players.count {
-            let name = unique(&mut seen, &who(players, i));
-            for c in STREET {
-                players.number(&mut b, &["Players", &name], i, c).ok_or("an unknown player layout")?;
+        let second = game == Game::Street2;
+        if second {
+            let story = table(b"SDAT")?;
+            if story.count > 0 {
+                story.number(&mut b, &["Team"], 0, ("Story development points", "DEVP", 0, 0, 999_999_999)).ok_or("no story points")?;
             }
         }
-        return Ok(b.finish(KIND_STREET, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the emulator first.")));
+        let teams: &[(&str, &[u8; 4])] = if second { &[("Players", b"CRPY"), ("Story players", b"STPY")] } else { &[("Players", b"CRPY")] };
+        for (title, team) in teams {
+            let players = table(team)?;
+            seen.clear();
+            for i in 0..players.count {
+                let name = unique(&mut seen, &who(players, i));
+                for c in &STREET[..if second { 10 } else { 11 }] {
+                    players.number(&mut b, &[title, &name], i, *c).ok_or("an unknown player layout")?;
+                }
+            }
+        }
+        return Ok(b.finish(if second { KIND_STREET_2 } else { KIND_STREET }, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the emulator first.")));
     }
     let players = table(b"PLAY")?;
     let position = players.field("PPOS").and_then(|f| Some((players.place(0, f, db.big)?, f.width)))
@@ -315,7 +335,14 @@ pub(crate) fn sample(game: &str) -> Vec<u8> {
         }
         _ => {
             let t = vec![players(7, &STREET), ("UINF", 1, vec![("PSun", 96, true)]), ("CHIN", 1, vec![("CIDP", 32, false)])];
-            if game == "street" { (8, false, 0, 20_480, t) } else { (8, true, 0x880, 24_640, t) }
+            if game == "street 2" {
+                let story = [("STPY", 7, t[0].2.clone()), ("SDAT", 1, vec![("DEVP", 32, false)])];
+                (8, true, 0x880, 196_672, t.into_iter().chain(story).collect())
+            } else if game == "street" {
+                (8, false, 0, 20_480, t)
+            } else {
+                (8, true, 0x880, 24_640, t)
+            }
         }
     };
     let num = |v: usize, n: usize| -> Vec<u8> {
@@ -391,6 +418,7 @@ pub(crate) fn sample(game: &str) -> Vec<u8> {
     d[..4].copy_from_slice(match game {
         "ncaa" => &[0xEF, 0xBE, 0xAD, 0xDE],
         "street" => b"DB\0\x08",
+        "street 2" => b"GN7E",
         _ => b"GNEE",
     });
     fix(&mut d);
@@ -403,7 +431,7 @@ mod tests {
 
     #[test]
     fn reads_and_edits_every_kind() {
-        for game in ["street", "cube", "ncaa"] {
+        for game in ["street", "cube", "street 2", "ncaa"] {
             let d = sample(game);
             let mut doc = parse(&d).unwrap_or_else(|e| panic!("{game}: {e}"));
             assert_eq!(doc.to_bytes().unwrap(), d, "{game}");
@@ -424,7 +452,7 @@ mod tests {
 
     #[test]
     fn a_broken_file_is_refused() {
-        for game in ["street", "cube", "ncaa"] {
+        for game in ["street", "cube", "street 2", "ncaa"] {
             let d = sample(game);
             let at = d.windows(3).position(|w| w == b"DB\0").unwrap();
             for i in 0..200 {

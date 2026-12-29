@@ -32,7 +32,7 @@
 //!   (or combined) at the end. `!signed` adds the bytes as numbers from -128 to 127.
 //! - `!skip|284|4`: bytes that the sums above leave out.
 //! - `!placesum|u16|u8|0|2540|2540`: the sum of all numbers, each times its place (the first counts 0 times).
-//! - `!crc16arc|0|ffe|ffe|ffff`: the CRC-16 of ARC archives that starts at 0xffff, as a u16.
+//! - `!crc16arc|0|ffe|ffe|ffff`: the CRC-16 of ARC archives that starts at 0xffff, as a u16. Its own place counts as zero.
 //! - `!ip|0|13fe|13fe`: the checksum of internet packets, a u16 of the u16s before it.
 //! - `!crc16|2|9400|0`: a CRC-16 (0x1021, all bits set at the start and turned over at the end), a u16.
 //! - `!crc16r|1017|0|13618|1a88`: the CRC-16 that takes the lowest bit first (0xA001), started from
@@ -75,6 +75,11 @@ use crate::tree::TreeDoc;
 
 const TEXTS: &[&str] = &[
     include_str!("tables/activision_anthology.txt"),
+    include_str!("tables/lego_star_wars_gc.txt"),
+    include_str!("tables/lego_star_wars_ps2.txt"),
+    include_str!("tables/ocarina_of_time_3d.txt"),
+    include_str!("tables/rocket_slime.txt"),
+    include_str!("tables/sticker_star.txt"),
     include_str!("tables/airforce_delta.txt"),
     include_str!("tables/alon_dar.txt"),
     include_str!("tables/alter_echo.txt"),
@@ -160,14 +165,13 @@ const TEXTS: &[&str] = &[
     include_str!("tables/layton_unwound_future.txt"),
     include_str!("tables/legaia_2.txt"),
     include_str!("tables/lego_star_wars_2_gc.txt"),
-    include_str!("tables/lego_star_wars_gc.txt"),
+    include_str!("tables/lost_kingdoms.txt"),
+    include_str!("tables/lost_kingdoms_2.txt"),
+    include_str!("tables/lost_kingdoms_2_japan.txt"),
     include_str!("tables/looney_tunes_collector_alert.txt"),
     include_str!("tables/looney_tunes_collector_revenge.txt"),
     include_str!("tables/lost_child.txt"),
     include_str!("tables/lost_in_blue.txt"),
-    include_str!("tables/lost_kingdoms.txt"),
-    include_str!("tables/lost_kingdoms_2.txt"),
-    include_str!("tables/lost_kingdoms_2_japan.txt"),
     include_str!("tables/luigis_mansion_2.txt"),
     include_str!("tables/luigis_mansion_2_hd.txt"),
     include_str!("tables/mad_maestro.txt"),
@@ -451,7 +455,12 @@ impl Sum {
                 if negative { sum.wrapping_neg() } else { sum }
             }
             How::Places { unit } => part.chunks_exact(unit).enumerate().filter_map(|(i, b)| Some((i as u32).wrapping_mul(number(b, 0, unit, big)? as u32))).fold(0, u32::wrapping_add),
-            How::Crc16Arc { start } => crc16_arc(start, part).into(),
+            How::Crc16Arc { start } => {
+                // The checksum's own place counts as zero.
+                let own = self.at..self.at + self.size;
+                let part: Vec<u8> = part.iter().zip(self.from..).map(|(b, i)| if own.contains(&i) { 0 } else { *b }).collect();
+                u32::from(crc16_arc(start, &part))
+            }
             How::Ip => {
                 let sum = (self.from..self.to).step_by(2).filter_map(|i| number(d, i, 2, big)).sum::<u64>();
                 // Adding the carries back is the rest of a division by 65,535, with 0 only for no bytes set.

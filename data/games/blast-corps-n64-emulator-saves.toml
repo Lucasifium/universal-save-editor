@@ -1,0 +1,126 @@
+name = "Blast Corps (N64, emulator saves)"
+tab = "Progress"
+accent = [190, 110, 40]
+kind = "Blast Corps save"
+markers = ["/Info/Slots in use"]
+subtitle = "The cartridge save (.eep) of an emulator, or its Controller Pak file (.mpk or .n64)."
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Name", "/Slot 1/Name"],
+    ["Rank", "/Slot 1/Rank"],
+    ["Points", "/Slot 1/Points"],
+    ["Money", "/Slot 1/Money"],
+]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Name", "/Slot 2/Name"],
+    ["Rank", "/Slot 2/Rank"],
+    ["Points", "/Slot 2/Points"],
+    ["Money", "/Slot 2/Money"],
+]
+
+[[sections]]
+title = "Slot 3"
+rows = [
+    ["Name", "/Slot 3/Name"],
+    ["Rank", "/Slot 3/Rank"],
+    ["Points", "/Slot 3/Points"],
+    ["Money", "/Slot 3/Money"],
+]
+
+[[sections]]
+title = "Slot 4"
+rows = [
+    ["Name", "/Slot 4/Name"],
+    ["Rank", "/Slot 4/Rank"],
+    ["Points", "/Slot 4/Points"],
+    ["Money", "/Slot 4/Money"],
+]
+
+[[tables]]
+title = "Slot 1: vehicles"
+path = "/Slot 1/Vehicles"
+name = []
+cols = [["Unlocked", ""]]
+
+[[tables]]
+title = "Slot 1: scientists rescued"
+path = "/Slot 1/Scientists"
+name = []
+cols = [["Rescued", ""]]
+
+[[tables]]
+title = "Slot 2: vehicles"
+path = "/Slot 2/Vehicles"
+name = []
+cols = [["Unlocked", ""]]
+
+[[tables]]
+title = "Slot 2: scientists rescued"
+path = "/Slot 2/Scientists"
+name = []
+cols = [["Rescued", ""]]
+
+[[tables]]
+title = "Slot 3: vehicles"
+path = "/Slot 3/Vehicles"
+name = []
+cols = [["Unlocked", ""]]
+
+[[tables]]
+title = "Slot 3: scientists rescued"
+path = "/Slot 3/Scientists"
+name = []
+cols = [["Rescued", ""]]
+
+[[tables]]
+title = "Slot 4: vehicles"
+path = "/Slot 4/Vehicles"
+name = []
+cols = [["Unlocked", ""]]
+
+[[tables]]
+title = "Slot 4: scientists rescued"
+path = "/Slot 4/Scientists"
+name = []
+cols = [["Rescued", ""]]
+
+[[tables]]
+title = "Slot 1: levels"
+path = "/Slot 1/Levels"
+name = []
+cols = [
+    ["Group", "/Group"],
+    ["Medal", "/Medal"],
+]
+
+[[tables]]
+title = "Slot 2: levels"
+path = "/Slot 2/Levels"
+name = []
+cols = [
+    ["Group", "/Group"],
+    ["Medal", "/Medal"],
+]
+
+[[tables]]
+title = "Slot 3: levels"
+path = "/Slot 3/Levels"
+name = []
+cols = [
+    ["Group", "/Group"],
+    ["Medal", "/Medal"],
+]
+
+[[tables]]
+title = "Slot 4: levels"
+path = "/Slot 4/Levels"
+name = []
+cols = [
+    ["Group", "/Group"],
+    ["Medal", "/Medal"],
+]

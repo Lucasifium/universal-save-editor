@@ -81171,3 +81171,486 @@ Jewels
 
 Raises every alchemy ingredient to 99, the most the game lets you carry.
 = Доводит каждый алхимический ингредиент до 99, больше игра носить не даёт.
+
+Save 1: materials
+= Сохранение 1: материалы
+
+Save 1: potions
+= Сохранение 1: зелья
+
+Save 1: scrolls
+= Сохранение 1: свитки
+
+Save 1: characters
+= Сохранение 1: персонажи
+
+Save 1: skills
+= Сохранение 1: навыки
+
+Save 2: materials
+= Сохранение 2: материалы
+
+Save 2: potions
+= Сохранение 2: зелья
+
+Save 2: scrolls
+= Сохранение 2: свитки
+
+Save 2: characters
+= Сохранение 2: персонажи
+
+Save 2: skills
+= Сохранение 2: навыки
+
+Save 3: materials
+= Сохранение 3: материалы
+
+Save 3: potions
+= Сохранение 3: зелья
+
+Save 3: scrolls
+= Сохранение 3: свитки
+
+Save 3: characters
+= Сохранение 3: персонажи
+
+Save 3: skills
+= Сохранение 3: навыки
+
+Save 4: materials
+= Сохранение 4: материалы
+
+Save 4: potions
+= Сохранение 4: зелья
+
+Save 4: scrolls
+= Сохранение 4: свитки
+
+Save 4: characters
+= Сохранение 4: персонажи
+
+Save 4: skills
+= Сохранение 4: навыки
+
+Player 1: pockets
+= Игрок 1: карманы
+
+Player 2: pockets
+= Игрок 2: карманы
+
+Player 3: pockets
+= Игрок 3: карманы
+
+Player 4: pockets
+= Игрок 4: карманы
+
+Friendship with Player 1
+= Дружба с игроком 1
+
+Friendship with Player 2
+= Дружба с игроком 2
+
+Friendship with Player 3
+= Дружба с игроком 3
+
+Friendship with Player 4
+= Дружба с игроком 4
+
+Slot 1: vehicles
+= Слот 1: машины
+
+Slot 1: scientists rescued
+= Слот 1: спасённые учёные
+
+Slot 1: levels
+= Слот 1: уровни
+
+Slot 1: spare equipment
+= Слот 1: запасное снаряжение
+
+Slot 2: vehicles
+= Слот 2: машины
+
+Slot 2: scientists rescued
+= Слот 2: спасённые учёные
+
+Slot 2: levels
+= Слот 2: уровни
+
+Slot 2: spare equipment
+= Слот 2: запасное снаряжение
+
+Slot 3: vehicles
+= Слот 3: машины
+
+Slot 3: scientists rescued
+= Слот 3: спасённые учёные
+
+Slot 3: levels
+= Слот 3: уровни
+
+Slot 4: vehicles
+= Слот 4: машины
+
+Slot 4: scientists rescued
+= Слот 4: спасённые учёные
+
+Slot 4: levels
+= Слот 4: уровни
+
+The cartridge save (.sra) of an emulator, or its combined file (.srm).
+= Сохранение картриджа (.sra) из эмулятора или его общий файл (.srm).
+
+Tricks learned
+= Выученные трюки
+
+Time attack completed
+= Заезд на время пройден
+
+Trick attack completed
+= Испытание трюков пройдено
+
+Board
+= Доска
+
+Hundredths
+= Сотые
+
+Contest
+= Состязание
+
+Crystal Lake
+= Crystal Lake
+
+Air Make
+= Air Make
+
+Crystal Peak
+= Crystal Peak
+
+Half Pipe
+= Хафпайп
+
+Golden Forest
+= Golden Forest
+
+A Controller Pak file (.mpk or .n64).
+= Файл Controller Pak (.mpk или .n64).
+
+Sets every material to 99, the most the party carries of one.
+= Ставит каждому материалу 99: больше отряд не унесёт.
+
+Diplomat
+= Дипломат
+
+Loremaster
+= Книжник
+
+Merchant
+= Торговец
+
+Troubadour
+= Трубадур
+
+Hafted
+= Оружие с рукоятью
+
+Pole
+= Древковое оружие
+
+A GameCube save (.gci) from Dolphin or a memory card.
+= Сохранение GameCube (.gci) из Dolphin или с карты памяти.
+
+Bells
+= Колокольчики
+
+Tank
+= Танк
+
+Tank HP
+= HP танка
+
+Tank upgrades
+= Улучшения танка
+
+A decrypted save file (Data0, Data1 or Data2).
+= Расшифрованный файл сохранения (Data0, Data1 или Data2).
+
+Mini Medals
+= Мини-медали
+
+Mini Medals found in total
+= Всего найдено мини-медалей
+
+Mini Medals handed in
+= Сдано мини-медалей
+
+Perfectionist's Pearls
+= Жемчужины перфекциониста
+
+Minikits found in each chapter
+= Мини-наборы по главам
+
+The main.sav of a Switch save dump.
+= Файл main.sav из копии сохранения Switch.
+
+HP Bananas
+= Бананы HP
+
+MP Candies
+= Конфеты MP
+
+Game Tickets
+= Игровые билеты
+
+Miis rescued
+= Спасённые Mii
+
+Outing Tickets
+= Билеты на прогулку
+
+Miis
+= Mii
+
+Cleric
+= Жрец
+
+Pop Star
+= Поп-звезда
+
+Imp
+= Чертёнок
+
+Princess
+= Принцесса
+
+Flower
+= Цветок
+
+Cat
+= Кот
+
+Elf
+= Эльф
+
+Story development points
+= Очки развития в сюжете
+
+Story players
+= Игроки сюжета
+
+Puck control
+= Владение шайбой
+
+Deking
+= Финты
+
+Slap shot power
+= Сила щелчка
+
+Slap shot accuracy
+= Точность щелчка
+
+Wrist shot power
+= Сила кистевого броска
+
+Wrist shot accuracy
+= Точность кистевого броска
+
+Faceoffs
+= Вбрасывания
+
+Checking
+= Силовые приёмы
+
+Penalties
+= Штрафы
+
+Goalies
+= Вратари
+
+Glove side high
+= Сторона ловушки, верх
+
+Glove side low
+= Сторона ловушки, низ
+
+Stick side high
+= Сторона клюшки, верх
+
+Stick side low
+= Сторона клюшки, низ
+
+Five hole
+= Между щитками
+
+Breakaway
+= Выход один на один
+
+Rebound control
+= Контроль отскоков
+
+Shot recovery
+= Восстановление после броска
+
+Poke check
+= Отбор клюшкой
+
+A decrypted save file (pm4_0.bin to pm4_2.bin).
+= Расшифрованный файл сохранения (от pm4_0.bin до pm4_2.bin).
+
+Album pages
+= Страницы альбома
+
+Sticker
+= Наклейка
+
+A decrypted save file (save00.bin to save05.bin).
+= Расшифрованный файл сохранения (от save00.bin до save05.bin).
+
+Skulltula Tokens
+= Знаки Скултулы
+
+Medallions
+= Медальоны
+
+Other quest items
+= Другие предметы заданий
+
+Boss Key
+= Ключ босса
+
+Game screen: match race progress, courses, tricks, and the best times, scores and contest results
+= Экран игры: ход гонок, трассы, трюки, лучшее время, очки и результаты состязаний
+
+Game screen: gold, materials, potions and scrolls, and every character's attributes, skills and experience to spend
+= Экран игры: золото, материалы, зелья и свитки, а также характеристики, навыки и свободный опыт каждого персонажа
+
+Game screen: each player's Bells, savings, loan and pockets, and how much every villager likes them
+= Экран игры: колокольчики, сбережения, долг и карманы каждого игрока и то, как к нему относится каждый житель
+
+Game screen: money, the medal of every level, vehicles and rescued scientists
+= Экран игры: деньги, медаль каждого уровня, машины и спасённые учёные
+
+Game screen: gold, the tank's HP and its upgrades
+= Экран игры: золото, HP танка и его улучшения
+
+Game screen: gold, casino tokens, Mini Medals, and every character's level, experience, HP, MP and skill points
+= Экран игры: золото, жетоны казино, мини-медали, а также уровень, опыт, HP, MP и очки навыков каждого персонажа
+
+Game screen: studs, and the minikits found in each chapter
+= Экран игры: studs и мини-наборы, найденные в каждой главе
+
+Game screen: gold, bananas, candies, tickets, and every Mii's job, personality, job experience and boosts
+= Экран игры: золото, бананы, конфеты, билеты, а также профессия, характер, опыт профессии и прибавки каждого Mii
+
+Game screen: development points, and the ratings, jersey number and weight of every player on both teams
+= Экран игры: очки развития, а также показатели, номер и вес каждого игрока обеих команд
+
+Game screen: the ratings, jersey number, height and weight of every skater and goalie in a roster file
+= Экран игры: показатели, номер, рост и вес каждого полевого игрока и вратаря из файла составов
+
+Game screen: Goth, spare equipment, and every character's level, experience, HP, stats, alignment and element
+= Экран игры: готы, запасное снаряжение, а также уровень, опыт, HP, характеристики, мировоззрение и стихия каждого персонажа
+
+Game screen: coins, HP, album pages, play time, and every sticker in the album
+= Экран игры: монеты, HP, страницы альбома, время игры и каждая наклейка в альбоме
+
+Game screen: hearts, rupees, magic, equipment, ammo and its limits, songs, medallions, and the map, compass and keys of every dungeon
+= Экран игры: сердца, рупии, магия, снаряжение, боеприпасы и их пределы, песни, медальоны, а также карта, компас и ключи каждого подземелья
+
+The gamesave file of a Switch save dump.
+= Файл gamesave из копии сохранения Switch.
+
+Drop rate
+= Шанс добычи
+
+Sync rate
+= Синхронизация
+
+Mastered pins
+= Освоенные значки
+
+Player.sav has the money, food and treasures, Mii.sav the residents.
+= В Player.sav деньги, еда и сокровища, в Mii.sav жители.
+
+Money (hundredths)
+= Деньги (сотые доли)
+
+Fountain level
+= Уровень фонтана
+
+Wishes
+= Желания
+
+Wishes come true
+= Сбывшиеся желания
+
+Level progress (%)
+= Прогресс уровня (%)
+
+Activeness
+= Активность
+
+Audaciousness
+= Смелость
+
+Gaiety
+= Весёлость
+
+Sociability
+= Общительность
+
+Common sense
+= Здравый смысл
+
+Game screen: yen, level, experience, difficulty, the characters' stats and how many of each mastered pin you have
+= Экран игры: иены, уровень, опыт, сложность, характеристики персонажей и число каждого освоенного значка
+
+Game screen: money, every food and treasure, and each Mii's level progress, bond, fullness and personality
+= Экран игры: деньги, вся еда и сокровища, а также прогресс уровня, привязанность, сытость и характер каждого Mii
+
+<ROM name>.sra or .srm
+= <имя ROM>.sra или .srm
+
+Player.sav and Mii.sav (title id 010051F0207B2000)
+= Player.sav и Mii.sav (title id 010051F0207B2000)
+
+gamesave (title id 01001C1009892000)
+= gamesave (title id 01001C1009892000)
+
+main.sav (title id 01003DA010E8A000)
+= main.sav (title id 01003DA010E8A000)
+
+Game screen: for each slot and for Mario and Luigi the Star Bits, deaths, the Hungry Lumas and every Power Star by portal. A ticked Power Star marks its mission as played too
+= Экран игры: для каждого слота, для Марио и Луиджи звёздные осколки, смерти, Голодные Лумы и каждая Силовая звезда по порталам. Отмеченная Силовая звезда помечает и её миссию пройденной
+
+Game screen: for each slot the lives, Star Bits, coins, deaths, the Hungry Lumas, the Power Star gates, and every Power Star and Comet Medal by world. A new Power Star marks the world map as unlocked too
+= Экран игры: для каждого слота жизни, звёздные осколки, монеты, смерти, Голодные Лумы, врата Силовых звёзд, а также каждая Силовая звезда и медаль кометы по мирам. С новой Силовой звездой карта мира тоже отмечается как открытая
+
+The Switch version of Super Mario Galaxy. Per slot and for Mario and Luigi: Star Bits, deaths, the Hungry Lumas and every Power Star by portal.
+= Версия Super Mario Galaxy для Switch. Для каждого слота, для Марио и Луиджи: звёздные осколки, смерти, Голодные Лумы и каждая Силовая звезда по порталам.
+
+The Switch version of Super Mario Galaxy 2. Per slot: lives, Star Bits, coins, deaths, the Hungry Lumas, the Power Star gates, and every Power Star and Comet Medal by world.
+= Версия Super Mario Galaxy 2 для Switch. Для каждого слота: жизни, звёздные осколки, монеты, смерти, Голодные Лумы, врата Силовых звёзд, а также каждая Силовая звезда и медаль кометы по мирам.
+
+GameData.bin (title id 010099C022B96000)
+= GameData.bin (title id 010099C022B96000)
+
+GameData.bin (title id 0100FD8022DAA000)
+= GameData.bin (title id 0100FD8022DAA000)
+
+Game screen: rupees, keys, bombs, heart containers, equipment, and the map, compass and Triforce piece of every level
+= Экран игры: рупии, ключи, бомбы, контейнеры сердец, снаряжение, а также карта, компас и осколок Трифорса каждого уровня
+
+An NES save from an emulator or a cartridge.
+= Сохранение NES из эмулятора или с картриджа.
+
+Bomb capacity
+= Запас бомб
+
+Play count
+= Счётчик игр
+
+Triforce piece
+= Осколок Трифорса

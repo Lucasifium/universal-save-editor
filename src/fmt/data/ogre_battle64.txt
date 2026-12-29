@@ -1,0 +1,443 @@
+None
+Soldier
+Fighter
+Lycanthrope
+Amazon
+Knight
+Berserker
+Fencer
+Phalanx
+Beast Tamer
+Doll Master
+Ninja
+Wizard
+Archer
+Dragon Tamer
+Valkyrie
+Witch
+Sorceress
+Cleric
+Paladin
+Dragoon
+Black Knight
+Sword Master
+Cataphract
+Beast Master
+Enchanter
+Ninja Master
+Archmage
+Diana
+Dragon Master
+Freya
+Siren
+Priest
+Princess
+Centurion (Male)
+Centurion (Female)
+Angel Knight
+Seraph
+Lich
+Hawkman
+Vultan
+Raven
+Werewolf
+Vampire
+Vampire (in coffin)
+Zombie (Male)
+Zombie (Female)
+Skeleton
+Ghost
+Gorgon
+Pumpkinhead
+Faerie
+Gremlin
+Goblin
+Saturos
+Ogre
+Young Dragon
+Thunder Dragon
+Red Dragon
+Earth Dragon
+Blue Dragon
+Platinum Dragon
+Black Dragon
+Quetzalcoatl
+Flarebrass
+Ahzi Dahaka
+Hydra
+Bahamut
+Tiamat
+Wyrm
+Wyvern
+Griffin
+Opinincus
+Cockatrice
+Sphinx
+Hellhound
+Cerberus
+Giant
+Golem
+Stone Golem
+Baldr Golem
+Gladiator
+Vanguard
+General
+Gladiator (Dio)
+Warrior (Dio)
+Blaze Knight
+Rune Knight
+Lord (Destin)
+General (Debonair)
+Beast Master (Gilbert)
+Priest (Aisha)
+Warlock (Saradin)
+Grappler (Vad)
+Centurion (Europea)
+Lycanthrope (Biske day)
+Werewolf (Biske night)
+Solidblade (Ankiseth)
+Overlord (Yumil)
+Dark Prince (Amrius)
+Special Class (Prognar)
+Flail Monarch (Procus)
+Death Templar (Richard)
+Temple Cmdr (Baldwin)
+Temple Cmdr (Thamus)
+Temple Cmdr (Pruflas)
+Temple Cmdr (Amazeroth)
+Temple Cmdr (Vapula)
+Vanity (Godeslas)
+Vanity (Kerikov)
+Vanity (Count Silvis)
+Superior Knight (Xevec)
+Superior Knight (Rhade)
+Gatekeeper (Danika)
+Grappler
+Knight Templar
+Daemon
+Phalanx (Troi)
+Berserker (Asnabel)
+Cleric (Katreda)
+Archer (Liedel)
+Hawkman (Sheen)
+Siren (Meredia)
+Enchanter (Paul)
+Black Knight (Carth)
+Special Class (Hugo)
+Special Class (Frederick)
+Special Class (Odiron)
+Special Class (Mari)
+Special Class (Zeda)
+Barkeep
+Elderly Man
+Commoner (Male)
+Commoner (Female)
+Danika (Normal)
+Danika (Boss)
+Danika Tendril (Danika's Left)
+Archer (Lurud)
+Berserker (Stabil)
+Beast Tamer (Qad)
+Valkyrie (Efeminette)
+Wizard (Zhontac)
+Phalanx (Valna)
+Berserker (Makisi)
+Knight (Ariosh)
+Ninja Master (Nagate)
+Doll Master (Tuzt)
+Knight Templar (Robert)
+Archmage (Giolse)
+Priest (Ujeanne)
+Black Knight (Jeal)
+Dragon Master (Fourierre)
+Siren (Eudika)
+Saturos (Dekarabia)
+Sword Master (Kageiye)
+Knight Templar (Rugale)
+Dragoon (Diomedes)
+Gorgon (Mylmurre)
+Lich (Reucharle)
+Daemon (Frohm)
+Paladin (Vesalus)
+Danika Tendril (Danika's Right)
+Paladin (Ruolanir)
+Witch (Deneb)
+Death Bahamut (Grozz Nuy)
+
+Short Sword
+Baldr Sword
+Falchion
+Flamberge
+Fafnir
+Sum Mannus
+Notos
+Sword of Firedrake
+Laevateinn
+Glamdring
+Stone Sword
+Adamant Katana
+Ice Blade
+Nephrite Sword
+Blessed Sword
+Penitence
+Oracion
+Evil Blade
+Dainslaif
+Noish's Promise
+Knoevlfer
+Bastard Sword
+Sword of Tiamat
+Claymore
+Balmung
+Glaive of Champion
+Sigmund
+Matsukaze
+Iscandelvey
+Kagari-bi
+Gram
+Yomogi-u
+Malachite Sword
+Yu-giri
+Chaladholg
+Kusanagi
+Durandel
+Ogre Blade
+Sonic Blade
+Rapier
+Main Gauche
+Sword of Dragon Gem
+Estoc
+Peridot Sword
+Needle of Light
+Anbicion
+Clau Solace
+Francisca
+Halt Hammer
+Baldr Club
+Baldr Axe
+Euros
+Gramlock
+Flame Flail
+Axe of Wyrm
+Aqua Hammer
+Frozen Axe
+Celestial Hammer
+Evil Axe
+Bloody Cleaver
+Warhammer
+Paua Hammer
+Heavy Axe
+Mjollnir
+Boreas
+Prox
+Sanscion
+Yggdrasil
+Urdarbrunn
+Rune Axe
+Satan's Bullova
+Dagda's Hammer
+Short Spear
+Spear
+Baldr Spear
+Culnrikolnne
+Thunder Spear
+Zephyros
+Volcaetus
+Ignis
+Earth Javelin
+Osric's Spear
+Bentisca
+Holy Lance
+Lance of Longinus
+Evil Spear
+Brionac
+Leather Whip
+Rupture Rose
+Whip of Exorcism
+Scourge of Thor
+Holy Comet
+Blood Whip
+Iron Claw
+Baldr Claw
+Touelno
+Lfal
+Berserk
+Cyanic Claw
+Vajra
+Black Cat
+Short Bow
+Great Bow
+Baldr Bow
+Composite Bow
+Bow of Thunderbolt
+Conflagrant Bow
+Bow of Sandstorm
+Bow of Tundra
+Crescente
+Ytival
+Ji'ylga's Bow
+Light Mace
+Baldr Mace
+Celestial Mace
+Gambantein
+Scipplay Staff
+Arc Wand
+Hraesvelg
+Totila
+Jormungand
+Phorusgir
+Airgetlam
+Kerykeion
+Hemlock
+Scepter
+Marionette
+Fool
+Heaven's Doll
+Lia Fail
+Doll of Curse
+Gallant Doll
+Battle Fan
+Caldia
+Round Shield
+Buckler
+Electric Shield
+Flame Shield
+Terra Shield
+Ice Shield
+Starry Sky
+Kite Shield
+Tower Shield
+Large Shield
+Baldr Shield
+Dragon Shield
+Shield of Nue
+Shield of Inferno
+Crystal Guard
+Saint's Shield
+Ogre Shield
+Hallowed Shield
+Half Armor
+Cloth Armor
+Leather Armor
+Hard Leather
+Ninja's Garb
+Scale Armor
+Chain Mail
+Thunder Chain
+Flame Leather
+Terra Armor
+Ice Chain
+Saint's Garb
+Idaten's Mail
+Breast Leather
+Breastplate
+Plate Mail
+Baldr Mail
+Titania Mail
+Peregrine Mail
+Phoenix Mail
+Nathalork Mail
+Hwail Mail
+Angelic Armor
+Bloodstained Armor
+Plate Armor
+Baldr Armor
+Heavy Armor
+Dragon Armor
+Wind Armor
+Breidablick
+Rune Plate
+Ogre Armor
+Armor of Death
+Southern Cross
+Jeulnelune
+Diadora's Song
+Elem Plate
+Torn Cloth
+Robe
+Cleric's Vestment
+Magician's Robe
+Robe of the Wise
+Vestment of Wind
+Vestment of Flame
+Phoenix Robe
+Vestment of Earth
+Vestment of Water
+Cloak of Oath
+Purified Robe
+Bloodstained Robe
+Robe of Abyss
+Robe of Devus
+Old Clothing
+Plain Clothing
+Witch's Dress
+Fur Coat
+Pure-White Dress
+Feather Suit
+Heat-Tex
+Forest Tunic
+Misty Coat
+Stardust
+Spell Robe
+Tiny Clothing
+Count's Garment
+Quilted Cloth
+Royal Garb
+Iron Helm
+Bone Helm
+Armet
+Baldr Helm
+Dragon Helm
+Helm of Thunderclap
+Freude Helm
+Ogre Helm
+Helm of the Fearless
+Cross Helm
+Jelton Helm
+Leather Hat
+Bandanna
+Hachigane
+Jin-gasa
+Plumed Headband
+Pointy Hat
+Hannya Mask
+Burning Band
+Ice Bandanna
+Celestial Veil
+Red Branch
+Decoy Cap
+Spellbook
+Book of Wind
+Book of Flame
+Book of Earth
+Book of Water
+Book of Bane
+Tempest
+Annihilation
+Meteor Strike
+White Mute
+Amulet
+Ring of Eloquence
+Firecrest
+Bell of Thunder
+Fang of Firedrake
+Naga Ring
+Snow Orb
+Rosary
+Elder's Sign
+Feather of Archangel
+Ring of Branding
+Angel's Brooch
+Rai's Tear
+Runic Cape
+Glass Pumpkin
+Dream Tiara
+Royal Crown
+Bloody Emblem
+Ring of the Dead
+Valiant Mantle
+Fur-lined Mantle
+Majestic Mantle
+Blue Sash
+Tunic
+Guard Tunic
