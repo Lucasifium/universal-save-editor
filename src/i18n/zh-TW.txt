@@ -81278,33 +81278,6 @@ Jewels
 Raises every alchemy ingredient to 99, the most the game lets you carry.
 = 將每種鍊金材料提升到 99，即遊戲允許攜帶的上限。
 
-City walls
-= 城牆
-
-More buildings
-= 更多建築
-
-Mass transit
-= 大眾運輸
-
-Manufacturing plant
-= 製造廠
-
-SDI defense
-= SDI防禦
-
-Recycling center
-= 回收中心
-
-Power plant
-= 發電廠
-
-Hydro plant
-= 水力發電廠
-
-Nuclear plant
-= 核能發電廠
-
 Call sign
 = 呼號
 
@@ -81415,9 +81388,6 @@ Game screen: resource points, the skills of your pilots, and the armor of every 
 
 Game screen: money, mega bombs, shields and ship energy
 = 遊戲畫面：金錢、超級炸彈、護盾和飛船能量
-
-Game screen: your gold and that of your rivals, the difficulty, and the buildings of your cities
-= 遊戲畫面：你和對手的黃金、難度，以及你的城市建築
 
 Game screen: the fuel and crew of your flagship
 = 遊戲畫面：旗艦的燃料和船員

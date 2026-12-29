@@ -81277,33 +81277,6 @@ Jewels
 Raises every alchemy ingredient to 99, the most the game lets you carry.
 = Доводит каждый алхимический ингредиент до 99, больше игра носить не даёт.
 
-City walls
-= Городские стены
-
-More buildings
-= Другие здания
-
-Mass transit
-= Общественный транспорт
-
-Manufacturing plant
-= Производственный завод
-
-SDI defense
-= Оборона СОИ
-
-Recycling center
-= Центр переработки
-
-Power plant
-= Электростанция
-
-Hydro plant
-= Гидроэлектростанция
-
-Nuclear plant
-= Атомная станция
-
 Call sign
 = Позывной
 
@@ -81414,9 +81387,6 @@ Game screen: resource points, the skills of your pilots, and the armor of every 
 
 Game screen: money, mega bombs, shields and ship energy
 = Экран игры: деньги, мегабомбы, щиты и энергия корабля
-
-Game screen: your gold and that of your rivals, the difficulty, and the buildings of your cities
-= Экран игры: ваше золото и золото соперников, сложность и здания ваших городов
 
 Game screen: the fuel and crew of your flagship
 = Экран игры: топливо и экипаж вашего флагмана

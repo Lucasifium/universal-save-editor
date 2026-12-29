@@ -81281,33 +81281,6 @@ Jewels
 Raises every alchemy ingredient to 99, the most the game lets you carry.
 = Ustawia każdy składnik alchemiczny na 99, czyli tyle, ile gra pozwala nosić.
 
-City walls
-= Mury miejskie
-
-More buildings
-= Więcej budynków
-
-Mass transit
-= Transport publiczny
-
-Manufacturing plant
-= Zakład produkcyjny
-
-SDI defense
-= Obrona SDI
-
-Recycling center
-= Centrum recyklingu
-
-Power plant
-= Elektrownia
-
-Hydro plant
-= Elektrownia wodna
-
-Nuclear plant
-= Elektrownia jądrowa
-
 Call sign
 = Kryptonim
 
@@ -81418,9 +81391,6 @@ Game screen: resource points, the skills of your pilots, and the armor of every 
 
 Game screen: money, mega bombs, shields and ship energy
 = Ekran gry: pieniądze, megabomby, osłony i energia statku
-
-Game screen: your gold and that of your rivals, the difficulty, and the buildings of your cities
-= Ekran gry: twoje złoto i złoto rywali, poziom trudności oraz budynki w twoich miastach
 
 Game screen: the fuel and crew of your flagship
 = Ekran gry: paliwo i załoga okrętu flagowego

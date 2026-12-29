@@ -1605,7 +1605,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Shred a Billion | *Progress*: money, gold bars, level, experience and skill points. |
 | Shrek 2: The Game | *Shrek*: coins, and the level shown |
 | Shrek the Third | *Shrek*: dinars, parchment, chalices, costumes and unlocked extras. |
-| Sid Meier's Civilization (1991) | *Game*: your gold and that of your rivals, the difficulty, and the buildings of every city, from the DOS version. |
+| Sid Meier's Civilization (1991) | *Civilization*: gold, government, advances, difficulty, your rivals' gold, and the size, food, shields and buildings of your cities, from the DOS version. |
 | Sid Meier's Civilization VII | *Civilizations*: every civilization's gold and influence, with its leader and who plays it. The turn, age, speed, map size and difficulty are shown. |
 | Sid Meier's Colonization | *Nation*: gold, tax rate, crosses and difficulty, the size of the king's army, boycotts, and the goods and buildings of every colony |
 | Sid Meier's Pirates! | *Captain*: gold, months at sea and difficulty, your rank with each nation, specialists, hull and sail damage, ship upgrades, and the cities with their nation, soldiers and wealth |

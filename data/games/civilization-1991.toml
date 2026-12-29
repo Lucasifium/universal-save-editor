@@ -1,23 +1,31 @@
 name = "Sid Meier's Civilization (1991)"
-tab = "Game"
-accent = [150, 120, 60]
+tab = "Civilization"
+accent = [180, 140, 60]
 kind = "Civilization save"
-markers = ["/Game/Gold", "/Game/Civilization"]
+markers = []
 subtitle = "Close the game first."
-tiles = [
-    ["Gold", "/Game/Gold"],
-    ["Year", "/Game/Year"],
-]
 
 [[sections]]
 title = "Game"
 rows = [
     ["Leader", "/Game/Leader"],
     ["Civilization", "/Game/Civilization"],
-    ["Year", "/Game/Year"],
     ["Turn", "/Game/Turn"],
+    ["Year", "/Game/Year"],
     ["Difficulty", "/Game/Difficulty"],
     ["Gold", "/Game/Gold"],
+    ["Research so far", "/Game/Research so far"],
+    ["Government", "/Game/Government"],
+    ["Taxes", "/Game/Taxes"],
+    ["Science", "/Game/Science"],
+]
+
+[[tables]]
+title = "Advances"
+path = "/Advances"
+name = []
+cols = [
+    ["Known", "/Known"],
 ]
 
 [[tables]]
@@ -25,8 +33,8 @@ title = "Rivals"
 path = "/Rivals"
 name = []
 cols = [
-    ["Leader", "/Leader"],
     ["Gold", "/Gold"],
+    ["Government", "/Government"],
 ]
 
 [[tables]]
@@ -37,39 +45,32 @@ cols = [
     ["Size", "/Size"],
     ["Food", "/Food"],
     ["Shields", "/Shields"],
-    ["Palace", "/Palace"],
 ]
 
 [[tables]]
 title = "Buildings"
-path = "/Cities"
+path = "/Buildings"
 name = []
 cols = [
+    ["Palace", "/Palace"],
     ["Barracks", "/Barracks"],
     ["Granary", "/Granary"],
     ["Temple", "/Temple"],
     ["Marketplace", "/Marketplace"],
     ["Library", "/Library"],
     ["Courthouse", "/Courthouse"],
-    ["City walls", "/City walls"],
+    ["City Walls", "/City Walls"],
     ["Aqueduct", "/Aqueduct"],
     ["Bank", "/Bank"],
     ["Cathedral", "/Cathedral"],
-]
-
-[[tables]]
-title = "More buildings"
-path = "/Cities"
-name = []
-cols = [
     ["University", "/University"],
-    ["Mass transit", "/Mass transit"],
+    ["Mass Transit", "/Mass Transit"],
     ["Colosseum", "/Colosseum"],
     ["Factory", "/Factory"],
-    ["Manufacturing plant", "/Manufacturing plant"],
-    ["SDI defense", "/SDI defense"],
-    ["Recycling center", "/Recycling center"],
-    ["Power plant", "/Power plant"],
-    ["Hydro plant", "/Hydro plant"],
-    ["Nuclear plant", "/Nuclear plant"],
+    ["Mfg. Plant", "/Mfg. Plant"],
+    ["SDI Defense", "/SDI Defense"],
+    ["Recycling Center", "/Recycling Center"],
+    ["Power Plant", "/Power Plant"],
+    ["Hydro Plant", "/Hydro Plant"],
+    ["Nuclear Plant", "/Nuclear Plant"],
 ]

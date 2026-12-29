@@ -81278,33 +81278,6 @@ Jewels
 Raises every alchemy ingredient to 99, the most the game lets you carry.
 = Her simya malzemesini oyunun taşımanıza izin verdiği en yüksek sayı olan 99'a çıkarır.
 
-City walls
-= Şehir surları
-
-More buildings
-= Diğer binalar
-
-Mass transit
-= Toplu taşıma
-
-Manufacturing plant
-= Üretim tesisi
-
-SDI defense
-= SDI savunması
-
-Recycling center
-= Geri dönüşüm merkezi
-
-Power plant
-= Enerji santrali
-
-Hydro plant
-= Hidroelektrik santral
-
-Nuclear plant
-= Nükleer santral
-
 Call sign
 = Çağrı adı
 
@@ -81415,9 +81388,6 @@ Game screen: resource points, the skills of your pilots, and the armor of every 
 
 Game screen: money, mega bombs, shields and ship energy
 = Oyun ekranı: para, mega bombalar, kalkanlar ve gemi enerjisi
-
-Game screen: your gold and that of your rivals, the difficulty, and the buildings of your cities
-= Oyun ekranı: sizin ve rakiplerinizin altını, zorluk ve şehirlerinizdeki binalar
 
 Game screen: the fuel and crew of your flagship
 = Oyun ekranı: amiral geminizin yakıtı ve mürettebatı

@@ -81282,33 +81282,6 @@ Jewels
 Raises every alchemy ingredient to 99, the most the game lets you carry.
 = すべての錬金術の材料を、ゲームで持てる上限の99にします。
 
-City walls
-= 城壁
-
-More buildings
-= その他の建物
-
-Mass transit
-= 公共交通機関
-
-Manufacturing plant
-= 製造工場
-
-SDI defense
-= SDI防衛
-
-Recycling center
-= リサイクルセンター
-
-Power plant
-= 発電所
-
-Hydro plant
-= 水力発電所
-
-Nuclear plant
-= 原子力発電所
-
 Call sign
 = コールサイン
 
@@ -81419,9 +81392,6 @@ Game screen: resource points, the skills of your pilots, and the armor of every 
 
 Game screen: money, mega bombs, shields and ship energy
 = ゲーム画面: 資金、メガボム、シールド、機体エネルギー
-
-Game screen: your gold and that of your rivals, the difficulty, and the buildings of your cities
-= ゲーム画面: 自分とライバルのゴールド、難易度、都市の建物
 
 Game screen: the fuel and crew of your flagship
 = ゲーム画面: 旗艦の燃料と乗組員

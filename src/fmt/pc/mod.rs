@@ -17,7 +17,6 @@ mod blood_omen_2;
 mod carmageddon_2;
 mod castles2;
 mod city_car_driving2;
-mod civilization;
 mod conspiracy_wmd;
 mod constantine;
 mod cthulhu_wasted_land;
@@ -166,7 +165,6 @@ pub const READERS: &[Format] = &[
     (zorro::looks, zorro::parse),
     (blake_stone::looks, blake_stone::parse),
     (castles2::looks, castles2::parse),
-    (civilization::looks, civilization::parse),
     (mechcommander::looks, mechcommander::parse),
     (raptor::looks, raptor::parse),
     (star_control2::looks, star_control2::parse),

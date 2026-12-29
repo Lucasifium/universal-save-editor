@@ -587,7 +587,6 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [umoria (meaning of the values in a Moria save)](https://github.com/dungeons-of-moria/umoria) | Robert A. Koeneke, James E. Wilson and contributors | GPL-3.0-or-later |
 | [ModdingWiki (save layouts of Bio Menace, Kiloblaster and Castles II, read for facts)](https://moddingwiki.shikadi.net) | ModdingWiki contributors | facts only |
 | [Blake Stone: Aliens of Gold source (save layout, limits and LZHUF packing)](https://github.com/johndrinkwater/blake-stone) | JAM Productions, Apogee Software | GPL-2.0-or-later |
-| [CivOne (save layout, building order and gold limit of Civilization)](https://github.com/SWY1985/CivOne) | SWY and contributors | CC0-1.0 |
 | [The Ur-Quan Masters MegaMod (module numbers and hold sizes of Star Control II, read for facts)](https://github.com/JHGuitarFreak/UQM-MegaMod) | the Ur-Quan Masters contributors | GPL-2.0 |
 | [Raptor: Call of the Shadows source (meaning of the values in a pilot file, read for facts)](https://github.com/skynettx/dosraptor) | Scott Host, Mking Software and contributors | GPL-2.0 |
 | [mc2 (how MechCommander packet files are built, read for facts)](https://github.com/alariq/mc2) | alariq and contributors, Microsoft | GPL-3.0 |
