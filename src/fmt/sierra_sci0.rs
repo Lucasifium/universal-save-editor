@@ -37,7 +37,7 @@ const SCORE: usize = 15;
 const MAX_SCORE: usize = 16;
 
 /// Unpacks one piece and says where the next begins.
-fn unpack(d: &[u8], mut at: usize, most: usize) -> Option<(Vec<u8>, usize)> {
+pub(super) fn unpack(d: &[u8], mut at: usize, most: usize) -> Option<(Vec<u8>, usize)> {
     let mut out = vec![];
     loop {
         let byte = |n| d.get(at + n).copied();
@@ -63,7 +63,7 @@ fn unpack(d: &[u8], mut at: usize, most: usize) -> Option<(Vec<u8>, usize)> {
     }
 }
 
-fn pack(d: &[u8]) -> Vec<u8> {
+pub(super) fn pack(d: &[u8]) -> Vec<u8> {
     fn copy(out: &mut Vec<u8>, d: &[u8]) {
         match d.len() {
             0 => return,

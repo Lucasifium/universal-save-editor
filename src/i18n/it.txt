@@ -76988,6 +76988,180 @@ Game screen: the money and loan of every company
 Game screen: the resources of every player, and the experience, skills and armies of every hero
 = Schermata di gioco: le risorse di ogni giocatore, e l'esperienza, le abilità e gli eserciti di ogni eroe
 
+Game screen: health and energy
+= Schermata di gioco: salute ed energia
+
+Health and ammo of a saved game. The save numbers its kinds of ammo and does not name them. Close the game first.
+= Salute e munizioni di una partita salvata. Il salvataggio numera i tipi di munizioni ma non ne riporta il nome. Chiudi prima il gioco.
+
+Health, armor and ammo of a saved game. The save numbers its kinds of ammo and does not name them. Close the game first.
+= Salute, corazza e munizioni di una partita salvata. Il salvataggio numera i tipi di munizioni ma non ne riporta il nome. Chiudi prima il gioco.
+
+Health and ammo of a saved game. Close the game first.
+= Salute e munizioni di una partita salvata. Chiudi prima il gioco.
+
+Health, armor and ammo of a saved game. Close the game first.
+= Salute, corazza e munizioni di una partita salvata. Chiudi prima il gioco.
+
+Health and energy of a saved game. Close the game first.
+= Salute ed energia di una partita salvata. Chiudi prima il gioco.
+
+Ammo type 1
+= Munizioni tipo 1
+
+Ammo type 7
+= Munizioni tipo 7
+
+Ammo type 8
+= Munizioni tipo 8
+
+Ammo type 9
+= Munizioni tipo 9
+
+Ammo type 10
+= Munizioni tipo 10
+
+Ammo type 11
+= Munizioni tipo 11
+
+Ammo type 12
+= Munizioni tipo 12
+
+Ammo type 13
+= Munizioni tipo 13
+
+Ammo type 14
+= Munizioni tipo 14
+
+Ammo type 15
+= Munizioni tipo 15
+
+Ammo type 16
+= Munizioni tipo 16
+
+Ammo type 17
+= Munizioni tipo 17
+
+Ammo type 18
+= Munizioni tipo 18
+
+Ammo type 19
+= Munizioni tipo 19
+
+Ammo type 20
+= Munizioni tipo 20
+
+Laser cannon
+= Cannone laser
+
+Bullgut
+= Bullgut
+
+Juggernaut
+= Juggernaut
+
+Shredder
+= Shredder
+
+Energy grenades
+= Granate a energia
+
+Kato grenades
+= Granate Kato
+
+MAC-10
+= MAC-10
+
+TOW launcher
+= Lanciamissili TOW
+
+HK MP5SD with silencer
+= HK MP5SD con silenziatore
+
+Karabiner 98k with scope
+= Karabiner 98k con mirino telescopico
+
+M4 with scope
+= M4 con mirino telescopico
+
+Shotgun shells (8-round gun)
+= Cartucce da fucile (arma da 8 colpi)
+
+Shotgun shells (10-round gun)
+= Cartucce da fucile (arma da 10 colpi)
+
+Shotgun shells (20-round gun)
+= Cartucce da fucile (arma da 20 colpi)
+
+KQ6SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= KQ6SG.000 e successivi nella cartella del gioco. Punteggio e oggetti portati. Chiudi prima il gioco.
+
+LB2SG.000 and up in the game's folder. Items carried. Close the game first.
+= LB2SG.000 e successivi nella cartella del gioco. Oggetti portati. Chiudi prima il gioco.
+
+LSL5SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= LSL5SG.000 e successivi nella cartella del gioco. Punteggio e oggetti portati. Chiudi prima il gioco.
+
+LSL6SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= LSL6SG.000 e successivi nella cartella del gioco. Punteggio e oggetti portati. Chiudi prima il gioco.
+
+SQ4SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= SQ4SG.000 e successivi nella cartella del gioco. Punteggio e oggetti portati. Chiudi prima il gioco.
+
+SQ5SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= SQ5SG.000 e successivi nella cartella del gioco. Punteggio e oggetti portati. Chiudi prima il gioco.
+
+_saveslot<n>_autosave.bundle from Documents\\Telltale Games\\<the game>. What happened in each episode, yes or no. Close the game first.
+= _saveslot<n>_autosave.bundle da Documents\Telltale Games\<il gioco>. Cosa è successo in ogni episodio, sì o no. Chiudi prima il gioco.
+
+_saveslot<n>_autosave.bundle from Documents\\Telltale Games\\<the game>. What happened in each episode, yes or no, and the items carried. Close the game first.
+= _saveslot<n>_autosave.bundle da Documents\Telltale Games\<il gioco>. Cosa è successo in ogni episodio, sì o no, e gli oggetti portati. Chiudi prima il gioco.
+
+_saveslot<n>_autosave.bundle from Documents\\Telltale Games\\<the game>. Fiona's money, the items she carries, and what happened in each episode. Close the game first.
+= _saveslot<n>_autosave.bundle da Documents\Telltale Games\<il gioco>. Il denaro di Fiona, gli oggetti che porta e cosa è successo in ogni episodio. Chiudi prima il gioco.
+
+Game screen: what happened in each episode
+= Schermata di gioco: cosa è successo in ogni episodio
+
+Game screen: what happened in each episode, and the items carried
+= Schermata di gioco: cosa è successo in ogni episodio e gli oggetti portati
+
+Game screen: Fiona's money and items, and what happened in each episode
+= Schermata di gioco: denaro e oggetti di Fiona, e cosa è successo in ogni episodio
+
+Game screen: timber, clay, metal and knowledge points of every player
+= Schermata di gioco: legname, argilla, metallo e punti conoscenza di ogni giocatore
+
+<name>.txt from AppData\\LocalLow\\Wield Interactive\\The Fertile Crescent\\Saves. Timber, clay, metal and knowledge points of every player. Close the game first.
+= <name>.txt da AppData\LocalLow\Wield Interactive\The Fertile Crescent\Saves. Legname, argilla, metallo e punti conoscenza di ogni giocatore. Chiudi prima il gioco.
+
+Episode 4
+= Episodio 4
+
+Episode 5
+= Episodio 5
+
+Episode 7
+= Episodio 7
+
+Season One
+= Stagione 1
+
+400 Days
+= 400 Days
+
+Happened
+= Successo
+
+Timber
+= Legname
+
+Knowledge points
+= Punti conoscenza
+
+Fiona
+= Fiona
+
 # src/fmt/pc/naruto_storm.rs
 
 storm3.s or storm3trilogy.S from Steam\userdata\<account>\234670\remote. Your Ryo. Close the game first.
