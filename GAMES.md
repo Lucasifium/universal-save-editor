@@ -242,6 +242,10 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Bus Simulator 16 | *Company*: the company's money. |
 | Bus Simulator 18 | *Company*: money, realistic driving, and the trips of every bus. |
 | Bus World | *Driver*: driver level and experience, from `saveData.sav`. |
+| Crash Bandicoot 4: It's About Time | *Crash*: lives, Wumpa Fruit and the skins. *Levels*: every gem, the colored gems, tapes and relics of the levels you have played, with the gem totals kept right. |
+| Outcast: A New Beginning | *Cutter*: health, zorkins, helidium, plants and finds, the upgrades of each weapon module, and the skills you have learned. |
+| Troubleshooter: Abandoned Children | *Company*: money, mastery and module statements, crafting materials, potions and grenades. |
+| Until Dawn (2024) | *Friends*: the six traits of each of the eight friends, and how they feel about each other. |
 
 </details>
 

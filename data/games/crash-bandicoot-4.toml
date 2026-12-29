@@ -1,0 +1,66 @@
+name = "Crash Bandicoot 4: It's About Time"
+tab = "Crash"
+accent = [230, 120, 30]
+kind = "Unreal Engine save (TfbSaveGame)"
+markers = ["/Levels", "/Skins"]
+subtitle = '''PlayerSaveSlot files from %LOCALAPPDATA%\CrashBandicoot4\Saved\SaveGames. Lives and Wumpa Fruit, the skins, and the gems and relics of every level played. Close the game first.'''
+tiles = [["Lives", "/Player/Lives"], ["Wumpa Fruit", "/Player/Wumpa"]]
+
+[[sections]]
+title = "Player"
+rows = [["Lives", "/Player/Lives"], ["Wumpa Fruit", "/Player/Wumpa"]]
+
+[[tables]]
+title = "Levels"
+path = "/Levels"
+name = []
+cols = [
+    ["Unlocked", "/bUnlocked"],
+    ["Completed", "/bCompleted"],
+    ["N. Verted completed", "/bBizarroCompleted"],
+    ["Deaths", "/DeathCount"],
+    ["Colored gem", "/ColorGem"],
+    ["Flashback tape", "/bHasVHSFlashbackCollectible"],
+    ["N. Sanely Perfect Relic", "/bHasNSaneSkull"],
+    ["Time trial relic", "/TimeTrialRelic"],
+]
+
+[[tables]]
+title = "Gems"
+path = "/Levels"
+name = []
+cols = [
+    ["40% of the Wumpa Fruit", "/WumpaLowPct"],
+    ["60% of the Wumpa Fruit", "/WumpaMediumPct"],
+    ["80% of the Wumpa Fruit", "/WumpaHighPct"],
+    ["All crates", "/AllCrates"],
+    ["Three deaths or fewer", "/LowDeaths"],
+    ["Hidden gem", "/HiddenGem"],
+]
+
+[[tables]]
+title = "N. Verted gems"
+path = "/Levels"
+name = []
+cols = [
+    ["40% of the Wumpa Fruit", "/WumpaLowPct_Bizarro"],
+    ["60% of the Wumpa Fruit", "/WumpaMediumPct_Bizarro"],
+    ["80% of the Wumpa Fruit", "/WumpaHighPct_Bizarro"],
+    ["All crates", "/AllCrates_Bizarro"],
+    ["Three deaths or fewer", "/LowDeaths_Bizarro"],
+    ["Hidden gem", "/HiddenGem_Bizarro"],
+]
+
+[[tables]]
+title = "Skins"
+path = "/Skins"
+name = []
+cols = [["Status", ""]]
+
+[[picks]]
+at = ["/Levels/*/TimeTrialRelic"]
+names = [["0", "None"], ["1", "Sapphire"], ["2", "Gold"], ["3", "Platinum"]]
+
+[[picks]]
+at = ["/Skins/*"]
+names = [["Locked", "Locked"], ["UNLOCKED", "Unlocked"]]

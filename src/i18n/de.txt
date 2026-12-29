@@ -73337,6 +73337,108 @@ Game screen: the results of every level, skills, scrolls and statistics
 Game screen: vehicles, leagues, the jukebox and online points
 = Spielansicht: Fahrzeuge, Ligen, die Jukebox und Onlinepunkte
 
+Zorkins
+= Zorkins
+
+Wumpa Fruit
+= Wumpa-Früchte
+
+N. Verted completed
+= N. Verted geschafft
+
+Flashback tape
+= Flashback-Kassette
+
+N. Sanely Perfect Relic
+= N. Sanely Perfect-Relikt
+
+Time trial relic
+= Zeitrennen-Relikt
+
+All crates
+= Alle Kisten
+
+Three deaths or fewer
+= Höchstens drei Tode
+
+Hidden gem
+= Versteckter Edelstein
+
+N. Verted gems
+= N. Verted-Edelsteine
+
+Blue helidium
+= Blaues Helidium
+
+Weapon modules
+= Waffenmodule
+
+Upgrades (0 to 2)
+= Verbesserungen (0 bis 2)
+
+Statements
+= Aufzeichnungen
+
+Potions and grenades
+= Tränke und Granaten
+
+Honest
+= Ehrlich
+
+Charitable
+= Gütig
+
+Funny
+= Lustig
+
+Curious
+= Neugierig
+
+PlayerSaveSlot files from %LOCALAPPDATA%\CrashBandicoot4\Saved\SaveGames. Lives and Wumpa Fruit, the skins, and the gems and relics of every level played. Close the game first.
+= PlayerSaveSlot-Dateien aus %LOCALAPPDATA%\CrashBandicoot4\Saved\SaveGames. Leben und Wumpa-Früchte, die Skins sowie die Edelsteine und Relikte jedes gespielten Levels. Schließe zuerst das Spiel.
+
+The .sav files in %LOCALAPPDATA%\O2\Saved\SaveGames. Zorkins and helidium, plants and finds, the level of weapon modules, and skills. Close the game first.
+= Die .sav-Dateien in %LOCALAPPDATA%\O2\Saved\SaveGames. Zorkins und Helidium, Pflanzen und Fundstücke, die Stufe der Waffenmodule und Fähigkeiten. Schließe zuerst das Spiel.
+
+game.sav from steamapps\common\Troubleshooter\Release\bin\saves. The company's money, statements, crafting materials and combat supplies. Close the game first.
+= game.sav aus steamapps\common\Troubleshooter\Release\bin\saves. Geld, Aufzeichnungen, Handwerksmaterialien und Kampfvorräte der Firma. Schließe zuerst das Spiel.
+
+SaveGame files from Documents\My Games\Bates\Saved\SaveGames. The traits of the eight friends and how they feel about each other. Close the game first.
+= SaveGame-Dateien aus Documents\My Games\Bates\Saved\SaveGames. Die Eigenschaften der acht Freunde und wie sie zueinander stehen. Schließe zuerst das Spiel.
+
+Game screen: lives, Wumpa Fruit, the skins, and the gems, relics, tapes and deaths of every level
+= Spielansicht: Leben, Wumpa-Früchte, die Skins sowie Edelsteine, Relikte, Kassetten und Tode jedes Levels
+
+Game screen: zorkins, helidium, plants and finds, weapon module upgrades, skills and health
+= Spielansicht: Zorkins, Helidium, Pflanzen und Fundstücke, Verbesserungen der Waffenmodule, Fähigkeiten und Gesundheit
+
+Game screen: money, statements, crafting materials, potions and grenades
+= Spielansicht: Geld, Aufzeichnungen, Handwerksmaterialien, Tränke und Granaten
+
+Game screen: the traits of the eight friends and how they feel about each other
+= Spielansicht: die Eigenschaften der acht Freunde und wie sie zueinander stehen
+
+40% of the Wumpa Fruit
+= 40% der Wumpa-Früchte
+
+60% of the Wumpa Fruit
+= 60% der Wumpa-Früchte
+
+80% of the Wumpa Fruit
+= 80% der Wumpa-Früchte
+
+Mike
+= Mike
+
+Jessica
+= Jessica
+
+Emily
+= Emily
+
+Josh
+= Josh
+
 Game screen: the gold on each tile of your dungeon
 = Spielansicht: das Gold auf jedem Feld deines Dungeons
 

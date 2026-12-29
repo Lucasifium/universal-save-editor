@@ -1,0 +1,18 @@
+name = "Until Dawn (2024)"
+tab = "Friends"
+accent = [70, 110, 150]
+kind = "Unreal Engine save (BatesSaveGame)"
+markers = ["/GameSaveData/CharacterRelationshipData/Traits"]
+subtitle = '''SaveGame files from Documents\My Games\Bates\Saved\SaveGames. The traits of the eight friends and how they feel about each other. Close the game first.'''
+
+[[tables]]
+title = "Traits"
+path = "/GameSaveData/CharacterRelationshipData/Traits"
+name = []
+cols = [["Honest", "/Honest"], ["Charitable", "/Charitable"], ["Funny", "/Funny"], ["Brave", "/Brave"], ["Romantic", "/Romantic"], ["Curious", "/Curious"]]
+
+[[tables]]
+title = "Relationships"
+path = "/GameSaveData/CharacterRelationshipData/Relationships"
+name = []
+cols = [["Sam", "/Sam"], ["Mike", "/Mike"], ["Jessica", "/Jessica"], ["Emily", "/Emily"], ["Matt", "/Matt"], ["Chris", "/Chris"], ["Ashley", "/Ashley"], ["Josh", "/Josh"]]

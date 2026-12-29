@@ -73333,6 +73333,108 @@ Game screen: the results of every level, skills, scrolls and statistics
 Game screen: vehicles, leagues, the jukebox and online points
 = 游戏画面：赛车、联赛、点唱机和在线积分
 
+Zorkins
+= 佐金
+
+Wumpa Fruit
+= 维姆巴果
+
+N. Verted completed
+= 已完成 N. Verted
+
+Flashback tape
+= 回忆录像带
+
+N. Sanely Perfect Relic
+= N. Sanely Perfect 圣物
+
+Time trial relic
+= 计时赛圣物
+
+All crates
+= 全部箱子
+
+Three deaths or fewer
+= 死亡不超过三次
+
+Hidden gem
+= 隐藏宝石
+
+N. Verted gems
+= N. Verted 宝石
+
+Blue helidium
+= 蓝色氦矿
+
+Weapon modules
+= 武器模块
+
+Upgrades (0 to 2)
+= 升级（0 到 2）
+
+Statements
+= 证词
+
+Potions and grenades
+= 药水和手雷
+
+Honest
+= 诚实
+
+Charitable
+= 仁慈
+
+Funny
+= 幽默
+
+Curious
+= 好奇
+
+PlayerSaveSlot files from %LOCALAPPDATA%\CrashBandicoot4\Saved\SaveGames. Lives and Wumpa Fruit, the skins, and the gems and relics of every level played. Close the game first.
+= %LOCALAPPDATA%\CrashBandicoot4\Saved\SaveGames 中的 PlayerSaveSlot 文件。生命和维姆巴果、皮肤，以及每个玩过的关卡的宝石和圣物。请先关闭游戏。
+
+The .sav files in %LOCALAPPDATA%\O2\Saved\SaveGames. Zorkins and helidium, plants and finds, the level of weapon modules, and skills. Close the game first.
+= %LOCALAPPDATA%\O2\Saved\SaveGames 中的 .sav 文件。佐金和氦矿、植物和收集品、武器模块等级以及技能。请先关闭游戏。
+
+game.sav from steamapps\common\Troubleshooter\Release\bin\saves. The company's money, statements, crafting materials and combat supplies. Close the game first.
+= steamapps\common\Troubleshooter\Release\bin\saves 中的 game.sav。公司的资金、证词、制作材料和战斗补给。请先关闭游戏。
+
+SaveGame files from Documents\My Games\Bates\Saved\SaveGames. The traits of the eight friends and how they feel about each other. Close the game first.
+= Documents\My Games\Bates\Saved\SaveGames 中的 SaveGame 文件。八位朋友的性格特征和彼此的好感。请先关闭游戏。
+
+Game screen: lives, Wumpa Fruit, the skins, and the gems, relics, tapes and deaths of every level
+= 游戏画面：生命、维姆巴果、皮肤，以及每个关卡的宝石、圣物、录像带和死亡次数
+
+Game screen: zorkins, helidium, plants and finds, weapon module upgrades, skills and health
+= 游戏画面：佐金、氦矿、植物和收集品、武器模块升级、技能和生命值
+
+Game screen: money, statements, crafting materials, potions and grenades
+= 游戏画面：资金、证词、制作材料、药水和手雷
+
+Game screen: the traits of the eight friends and how they feel about each other
+= 游戏画面：八位朋友的性格特征和彼此的好感
+
+40% of the Wumpa Fruit
+= 40% 的维姆巴果
+
+60% of the Wumpa Fruit
+= 60% 的维姆巴果
+
+80% of the Wumpa Fruit
+= 80% 的维姆巴果
+
+Mike
+= Mike
+
+Jessica
+= Jessica
+
+Emily
+= Emily
+
+Josh
+= Josh
+
 Game screen: the gold on each tile of your dungeon
 = 游戏画面：地下城每个格子上的金币
 
