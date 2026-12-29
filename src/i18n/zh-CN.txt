@@ -76897,3 +76897,87 @@ Game screen: money and items
 
 Game screen: toilet paper and premium coins
 = 游戏界面：卫生纸和高级货币
+
+Ankhs
+= 安卡
+
+Death ray
+= 死光
+
+Fighter level
+= 战士等级
+
+Fire bombs
+= 燃烧弹
+
+Light saber
+= 光剑
+
+Mage experience
+= 法师经验
+
+Mage level
+= 法师等级
+
+Money (hundreds)
+= 金钱（百）
+
+Next extra life at
+= 下次奖励生命所需得分
+
+Nukes
+= 核弹
+
+Plasma rifle
+= 等离子步枪
+
+Rogue experience
+= 盗贼经验
+
+Rogue level
+= 盗贼等级
+
+Troop 1
+= 部队 1
+
+Troop 2
+= 部队 2
+
+Troop 3
+= 部队 3
+
+Troop 4
+= 部队 4
+
+Troop 5
+= 部队 5
+
+Game screen: gold, experience, hit points, mana and attributes
+= 游戏界面：金币、经验、生命值、法力和属性
+
+Game screen: health, bolts, nukes, potions and keys
+= 游戏界面：生命值、闪电、核弹、药水和钥匙
+
+Game screen: hit points, attributes, levels and experience of the party
+= 游戏界面：队伍的生命值、属性、等级和经验
+
+Game screen: hit points, magic, skill levels and experience of the party
+= 游戏界面：队伍的生命值、魔法、技能等级和经验
+
+Game screen: lives, gems and score
+= 游戏界面：生命数、宝石和得分
+
+Game screen: lives, health, ankhs, score and difficulty
+= 游戏界面：生命数、生命值、安卡、得分和难度
+
+Game screen: minutes left and hit points
+= 游戏界面：剩余分钟和生命值
+
+Game screen: the experience of every unit
+= 游戏界面：每支部队的经验
+
+Game screen: the money and loan of every company
+= 游戏界面：每家公司的资金和贷款
+
+Game screen: the resources of every player, and the experience, skills and armies of every hero
+= 游戏界面：每位玩家的资源，以及每位英雄的经验、技能和军队
