@@ -124,8 +124,8 @@ Pokémon Trading Card Game	sample	public fixtures from the game-tools-collection
 Quake II (2023)	sample	public saves from a public GitHub repository
 Quest 64	sample	public fixtures from the game-tools-collection repository
 Rayman 2: The Great Escape	sample	public saves from the GameFAQs archive on the Internet Archive
-Resident Evil 2 (PlayStation)	sample	public saves from the GameFAQs archive on the Internet Archive
-Resident Evil 3: Nemesis (PlayStation)	sample	public saves from the GameFAQs archive on the Internet Archive
+Resident Evil 2 (PlayStation and GameCube)	sample	public saves from the GameFAQs archive on the Internet Archive
+Resident Evil 3: Nemesis (PlayStation and GameCube)	sample	public saves from the GameFAQs archive on the Internet Archive
 Resident Evil 4 (2005)	sample	public saves from the GameFAQs archive on the Internet Archive
 Rhythm Tengoku	sample	public saves from the GameFAQs archive on the Internet Archive
 Risk of Rain	sample	public save from playground.ru
@@ -2518,6 +2518,21 @@ Beat Down: Fists of Vengeance (PlayStation 2)	sample	public saves from the GameF
 Gungrave (PlayStation 2)	sample	public saves from the GameFAQs archive on the Internet Archive
 Tomb Raider: The Angel of Darkness (PlayStation 2)	sample	public saves from the GameFAQs archive on the Internet Archive
 Half-Life (PlayStation 2)	sample	public saves from the GameFAQs archive on the Internet Archive
+Baten Kaitos: Eternal Wings and the Lost Ocean (GameCube)	sample	public saves from the GameCube save library
+Baten Kaitos Origins (GameCube)	sample	public saves from the GameCube save library
+Chibi-Robo! (GameCube)	sample	public saves from the GameCube save library
+FIFA Street (GameCube)	sample	public saves from the GameCube save library
+James Bond 007: From Russia with Love (GameCube)	sample	public saves from the GameCube save library
+LEGO Star Wars: The Video Game (GameCube)	sample	public saves from the GameCube save library
+LEGO Star Wars II: The Original Trilogy (GameCube)	sample	public saves from the GameCube save library
+Lost Kingdoms (GameCube)	sample	public saves from the GameCube save library
+Lost Kingdoms II (GameCube)	sample	public saves from the GameCube save library
+Naruto: Clash of Ninja 2 (GameCube)	sample	public saves from the GameCube save library
+P.N.03 (GameCube)	sample	public saves from the GameCube save library
+The SpongeBob SquarePants Movie (GameCube)	sample	public saves from the GameCube save library
+The Incredibles: Rise of the Underminer (GameCube)	sample	public saves from the GameCube save library
+Beyond Good & Evil (GameCube)	sample	public saves from the GameCube save library
+The Polar Express (GameCube)	sample	public saves from the GameCube save library
 Metroid II: Return of Samus (Game Boy, emulator saves)	sample	public saves from the GameFAQs archive on the Internet Archive
 Kirby 64: The Crystal Shards (N64, emulator saves)	sample	public saves from the GameFAQs archive on the Internet Archive
 Mega Man Xtreme (Game Boy Color, emulator saves)	sample	public saves from the GameFAQs archive on the Internet Archive
@@ -2547,3 +2562,4 @@ The Grinch 2: Saving Christmas	sample	public PC saves from a save-sharing site
 Grom	sample	public PC saves from a save-sharing site
 Unpacking	sample	public PC saves from a save-sharing site
 Metal Gear Solid 3: Snake Eater - Master Collection Version	sample	public PC saves from a save-sharing site
+Donkey Konga (GameCube)	sample	public saves from the GameCube save library

@@ -679,7 +679,7 @@ mod tests {
     fn made_lost_alpha(version: u16) -> Vec<u8> {
         let mut state = ammo_state(30);
         if version != LOST_ALPHA_2 {
-            state.drain(state.len() - 6..state.len() - 2);
+            state.drain(state.len() - 9..state.len() - 5);
         }
         let ammo = object_with("ammo_9x18_fmj", 7, 0, version, &state, &[0, 0, 255, 30, 0]);
         let objs = [2u32.to_le_bytes().to_vec(), object("actor", 0, 0xFFFF, version, &actor_state(70)), ammo].concat();
