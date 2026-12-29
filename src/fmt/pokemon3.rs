@@ -370,21 +370,26 @@ fn storage_seal(b: &mut [u8]) {
     b[2..4].copy_from_slice(&0xF004u16.wrapping_sub(sum).to_be_bytes());
 }
 
-/// The newest intact copy of every block.
+/// The newest copy whose 23 blocks are all intact. The game writes a copy as a whole, so blocks of
+/// the two are never mixed.
 fn storage_layout(d: &[u8]) -> Option<Layout> {
     let start = d.len().checked_sub(STORAGE).filter(|s| *s == 0 || *s == 0x40 && d.starts_with(b"GPX"))?;
-    let mut newest = [None; STORAGE_BLOCKS];
-    for i in 1..=2 * STORAGE_BLOCKS {
-        let at = start + i * STORAGE_BLOCK;
-        let b = &d[at..at + STORAGE_BLOCK];
-        let (number, written) = (be32(b, 4) as usize, be32(b, 8));
-        let sum = storage_sum(b);
-        let intact = be32(b, 0) == u32::from(sum) << 16 | u32::from(0xF004u16.wrapping_sub(sum)) && be32(b, STORAGE_BLOCK - 4) == SIGNATURE;
-        if intact && number < STORAGE_BLOCKS && newest[number].is_none_or(|(n, _)| written > n) {
-            newest[number] = Some((written, at));
+    let copy = |c: usize| {
+        let mut sec = [None; STORAGE_BLOCKS];
+        let mut written = 0;
+        for i in 0..STORAGE_BLOCKS {
+            let at = start + (1 + c * STORAGE_BLOCKS + i) * STORAGE_BLOCK;
+            let b = &d[at..at + STORAGE_BLOCK];
+            let sum = storage_sum(b);
+            if be32(b, 0) != u32::from(sum) << 16 | u32::from(0xF004u16.wrapping_sub(sum)) || be32(b, STORAGE_BLOCK - 4) != SIGNATURE {
+                return None;
+            }
+            *sec.get_mut(be32(b, 4) as usize)? = Some(at);
+            written = written.max(be32(b, 8));
         }
-    }
-    let sec = newest.iter().map(|b| b.map(|(_, at)| at)).collect::<Option<Vec<_>>>()?;
+        Some((written, sec.into_iter().collect::<Option<Vec<_>>>()?))
+    };
+    let (_, sec) = [copy(0), copy(1)].into_iter().flatten().max_by_key(|(written, _)| *written)?;
     Some(Layout { sec, game: Game::Storage, key: 0 })
 }
 
@@ -1112,6 +1117,9 @@ pub(crate) mod tests {
         let mut broken = out.clone();
         broken[0x40 + STORAGE_BLOCK + 20] ^= 1;
         assert!(parse_storage(&broken).is_some(), "the newer copy is used");
+        let mut newer = out.clone();
+        newer[l.sec[3] + 20] ^= 1;
+        assert!(storage_layout(&newer).unwrap().sec.iter().all(|&o| o < l.sec[0]), "the whole older copy is used");
         broken[l.sec[0] + 20] ^= 1;
         assert!(parse_storage(&broken).is_none());
     }
