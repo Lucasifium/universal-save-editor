@@ -1,0 +1,35 @@
+name = "Phantom Fury"
+tab = "Player"
+accent = [200, 100, 40]
+markers = ["/Player/CurrencyData/NaniteCore", "/Player/CurrencyData/PhoenixDriver", "/Player/CharacterStats/CurrentHealth"]
+subtitle = "The <name>.sav file from the save folder. Health, armor, upgrade materials and ammo. Close the game first."
+tiles = [
+    ["Health", "/Player/CharacterStats/CurrentHealth"],
+    ["Nanite cores", "/Player/CurrencyData/NaniteCore"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Health", "/Player/CharacterStats/CurrentHealth"],
+    ["Armor", "/Player/CharacterStats/CurrentArmor"],
+]
+
+[[sections]]
+title = "Currencies"
+rows = [
+    ["Nanite cores", "/Player/CurrencyData/NaniteCore"],
+    ["Scrap", "/Player/CurrencyData/Scrap"],
+    ["Rare earth", "/Player/CurrencyData/RareEarth"],
+    ["Accelerant", "/Player/CurrencyData/Accelerant"],
+    ["Unrefined explosive", "/Player/CurrencyData/UnrefinedExplosive"],
+    ["Phoenix drivers", "/Player/CurrencyData/PhoenixDriver"],
+]
+
+[[tables]]
+title = "Ammo"
+path = "/Player/Inventory/AmmoDatas"
+cols = [
+    ["Amount", "/AmmoDataAmount"],
+    ["Maximum", "/AmmoDataMax"],
+]

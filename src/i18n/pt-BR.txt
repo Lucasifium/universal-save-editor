@@ -72625,6 +72625,174 @@ Ima
 Gold nuggets collected
 = Pepitas de ouro coletadas
 
+Game screen: soul fragments and difficulty points
+= Tela do jogo: fragmentos de alma e pontos de dificuldade
+
+The Profile1.sav file from the SaveGames folder. Soul fragments and difficulty points. Close the game first.
+= O arquivo Profile1.sav da pasta SaveGames. Fragmentos de alma e pontos de dificuldade. Feche o jogo primeiro.
+
+Game screen: gold and experience
+= Tela do jogo: ouro e experiência
+
+The 0.sav file from the SaveGames folder. Gold and experience. Close the game first.
+= O arquivo 0.sav da pasta SaveGames. Ouro e experiência. Feche o jogo primeiro.
+
+Game screen: every currency you own
+= Tela do jogo: todas as moedas que você tem
+
+The SaveGame.sav file from the SaveGames folder. Every currency you own. Close the game first.
+= O arquivo SaveGame.sav da pasta SaveGames. Todas as moedas que você tem. Feche o jogo primeiro.
+
+Game screen: money and crystals
+= Tela do jogo: dinheiro e cristais
+
+The GL-0.sav file from the SaveGames folder. Money and crystals. Close the game first.
+= O arquivo GL-0.sav da pasta SaveGames. Dinheiro e cristais. Feche o jogo primeiro.
+
+Game screen: gold coins, crystals and hero levels
+= Tela do jogo: moedas de ouro, cristais e níveis dos heróis
+
+The BTDataSaveGame.sav file from the SaveGames folder. Gold coins, crystals and hero levels. Close the game first.
+= O arquivo BTDataSaveGame.sav da pasta SaveGames. Moedas de ouro, cristais e níveis dos heróis. Feche o jogo primeiro.
+
+Game screen: credits for the armory
+= Tela do jogo: créditos para o arsenal
+
+The Profile_v0_5_Release.sav file from the SaveGames folder. Credits for the armory. Close the game first.
+= O arquivo Profile_v0_5_Release.sav da pasta SaveGames. Créditos para o arsenal. Feche o jogo primeiro.
+
+Game screen: gold and crystals
+= Tela do jogo: ouro e cristais
+
+The data.game file from the save folder. Gold and crystals. Close the game first.
+= O arquivo data.game da pasta de saves. Ouro e cristais. Feche o jogo primeiro.
+
+Game screen: the money of your casino
+= Tela do jogo: o dinheiro do seu cassino
+
+The L_Design_NewMainWorld.sav file from the SaveGames folder. The money of your casino. Close the game first.
+= O arquivo L_Design_NewMainWorld.sav da pasta SaveGames. O dinheiro do seu cassino. Feche o jogo primeiro.
+
+Game screen: the credits of each player
+= Tela do jogo: os créditos de cada jogador
+
+The Slot_AutoSave.sav file from the SaveGames folder. The credits of each player. Close the game first.
+= O arquivo Slot_AutoSave.sav da pasta SaveGames. Os créditos de cada jogador. Feche o jogo primeiro.
+
+Game screen: your player level and its points
+= Tela do jogo: seu nível de jogador e os pontos dele
+
+The GAME.sav file from the SaveGames folder. Your player level and its points. Close the game first.
+= O arquivo GAME.sav da pasta SaveGames. Seu nível de jogador e os pontos dele. Feche o jogo primeiro.
+
+Game screen: the money of your store
+= Tela do jogo: o dinheiro da loja
+
+The save_1.dat file from the save folder. The money of your store. Close the game first.
+= O arquivo save_1.dat da pasta de saves. O dinheiro da loja. Feche o jogo primeiro.
+
+Game screen: skill points of the first save slot
+= Tela do jogo: os pontos de habilidade do primeiro save
+
+The SaveData.sav file from the SaveGames folder. Skill points of the first save slot. Close the game first.
+= O arquivo SaveData.sav da pasta SaveGames. Os pontos de habilidade do primeiro save. Feche o jogo primeiro.
+
+Game screen: the currency you spend between runs
+= Tela do jogo: a moeda que você gasta entre as partidas
+
+The SAVE_….sav file from the SaveGames folder. The currency you spend between runs. Close the game first.
+= O arquivo SAVE_….sav da pasta SaveGames. A moeda que você gasta entre as partidas. Feche o jogo primeiro.
+
+Game screen: coins, snacks, grenades, health and ammo
+= Tela do jogo: moedas, lanches, granadas, vida e munição
+
+The Slot1.Bundle.save file from the save folder. Coins, snacks, grenades, health and ammo. Close the game first.
+= O arquivo Slot1.Bundle.save da pasta de saves. Moedas, lanches, granadas, vida e munição. Feche o jogo primeiro.
+
+Game screen: health, armor, upgrade materials and ammo
+= Tela do jogo: vida, armadura, materiais de melhoria e munição
+
+The <name>.sav file from the save folder. Health, armor, upgrade materials and ammo. Close the game first.
+= O arquivo <name>.sav da pasta de saves. Vida, armadura, materiais de melhoria e munição. Feche o jogo primeiro.
+
+Game screen: your Hinterbucks
+= Tela do jogo: seus Hinterbucks
+
+The Inventory.hb file from the save folder. Your Hinterbucks. Close the game first.
+= O arquivo Inventory.hb da pasta de saves. Seus Hinterbucks. Feche o jogo primeiro.
+
+Game screen: lives and score of each save slot
+= Tela do jogo: vidas e pontuação de cada save
+
+The save.sav file of the game. Lives and score of each save slot. Close the game first.
+= O arquivo save.sav do jogo. Vidas e pontuação de cada save. Feche o jogo primeiro.
+
+Game screen: health, shields, healing items and score
+= Tela do jogo: vida, escudos, itens de cura e pontuação
+
+The Save.dat file of the game. Health, shields, healing items and score. Close the game first.
+= O arquivo Save.dat do jogo. Vida, escudos, itens de cura e pontuação. Feche o jogo primeiro.
+
+Game screen: your T-Coins
+= Tela do jogo: seus T-Coins
+
+The SaveData.txt file of the game. Your T-Coins. Close the game first.
+= O arquivo SaveData.txt do jogo. Seus T-Coins. Feche o jogo primeiro.
+
+The save.ini file of the game. Your money. Close the game first.
+= O arquivo save.ini do jogo. Seu dinheiro. Feche o jogo primeiro.
+
+Game screen: your Kimetsu Points
+= Tela do jogo: seus pontos Kimetsu
+
+The DefaultData file from the SaveGames folder. Your Kimetsu Points. Close the game first.
+= O arquivo DefaultData da pasta SaveGames. Seus pontos Kimetsu. Feche o jogo primeiro.
+
+Game screen: amber and leaflets
+= Tela do jogo: âmbar e folhetos
+
+The switchini.txt file of the game. Amber and leaflets. Close the game first.
+= O arquivo switchini.txt do jogo. Âmbar e folhetos. Feche o jogo primeiro.
+
+Soul fragments
+= Fragmentos de alma
+
+Difficulty points
+= Pontos de dificuldade
+
+Snacks
+= Lanches
+
+Ammo in magazine
+= Munição no carregador
+
+Nanite cores
+= Núcleos de nanitas
+
+Rare earth
+= Terras raras
+
+Accelerant
+= Acelerante
+
+Unrefined explosive
+= Explosivo bruto
+
+Phoenix drivers
+= Drivers Fênix
+
+Kimetsu Points
+= Pontos Kimetsu
+
+Amber
+= Âmbar
+
+Leaflets
+= Folhetos
+
+switchini.txt (title id 0100B4D012490000)
+= switchini.txt (ID do título 0100B4D012490000)
+
 Attack bonus
 = Bônus de ataque
 
