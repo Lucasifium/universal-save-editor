@@ -4,7 +4,7 @@
 //!
 //! The first three share one envelope: a 16-bit word checksum and a 16-bit seed, then the data
 //! XORed word by word with a linear-congruential stream (three steps per word for DW8XL and
-//! PW3, one for PW4). DW8XL has a second layer, a per-byte stream, and a last byte that holds the
+//! PW3, two for another release of DW8XL, one for PW4). DW8XL has a second layer, a per-byte stream, and a last byte that holds the
 //! plain byte sum XORed with the seed. Persona 5 Strikers XORs bytes with a 24-bit generator
 //! whose start is found from the file's known first four bytes, and keeps a byte sum at the end.
 //!
@@ -27,6 +27,8 @@ pub enum Game {
 pub struct Wrap {
     pub game: Game,
     pub seed: u32,
+    /// Generator steps per word.
+    pub steps: usize,
 }
 
 const DW8_SIZE: usize = 0xb7f49;
@@ -82,8 +84,8 @@ fn byte_sum(d: &[u8]) -> u8 {
     d.iter().fold(0u8, |a, b| a.wrapping_add(*b))
 }
 
-fn mix(s: u32) -> u32 {
-    step(step(step(s)))
+fn mix(s: u32, steps: usize) -> u32 {
+    (0..steps).fold(s, |s, _| step(s))
 }
 
 const P5S_MASK: u32 = (1 << 24) - 1;
@@ -164,30 +166,31 @@ pub fn unpack(raw: &[u8]) -> Option<(Wrap, Vec<u8>)> {
         PW3_SIZE => {
             let (ck, seed) = head(PW3_SIZE)?;
             let p = word_cipher(&raw[4..], seed, 3);
-            (word_sum(&p) == ck && p.starts_with(b"ONE PIECE: PIRATE WARRIORS 3\0")).then_some((Wrap { game: Game::Pw3, seed }, p))
+            (word_sum(&p) == ck && p.starts_with(b"ONE PIECE: PIRATE WARRIORS 3\0")).then_some((Wrap { game: Game::Pw3, seed, steps: 3 }, p))
         }
         DW8_SIZE => {
             let (ck, seed) = head(DW8_SIZE)?;
-            let inner = word_cipher(&raw[4..DW8_SIZE - 1], seed, 3);
-            if word_sum(&inner) != ck {
-                return None;
-            }
+            let open = |steps| {
+                let inner = word_cipher(&raw[4..DW8_SIZE - 1], seed, steps);
+                (word_sum(&inner) == ck).then_some((steps, inner))
+            };
+            let (steps, inner) = open(3).or_else(|| open(2))?;
             let p = byte_cipher(&inner, DW8_INNER);
-            let tail = raw[DW8_SIZE - 1] ^ (mix(seed) & 0xff) as u8;
+            let tail = raw[DW8_SIZE - 1] ^ (mix(seed, steps) & 0xff) as u8;
             (byte_sum(&p) == tail && (p.starts_with(&[0xf0, 0x02, 0x10, 0x13, 0x09]) || p.starts_with(&[0xf0, 0x27, 0x02, 0x19, 0x09])))
-                .then_some((Wrap { game: Game::Dw8xl, seed }, p))
+                .then_some((Wrap { game: Game::Dw8xl, seed, steps }, p))
         }
         PW4_SIZE => {
             let (ck, seed) = head(PW4_SIZE)?;
             let p = word_cipher(&raw[4..], seed, 1);
-            (word_sum(&p) == ck && pw4_block_ok(&p, PW4_PROFILE) && pw4_block_ok(&p, PW4_COINS)).then_some((Wrap { game: Game::Pw4, seed }, p))
+            (word_sum(&p) == ck && pw4_block_ok(&p, PW4_PROFILE) && pw4_block_ok(&p, PW4_COINS)).then_some((Wrap { game: Game::Pw4, seed, steps: 1 }, p))
         }
         P5S_SIZE => {
             let state = p5s_state(raw)?;
             let n = raw.len();
             let mut p = p5s_xor(&raw[..n - 4], state);
             p.extend_from_slice(&raw[n - 4..]);
-            (p[n - 4] == byte_sum(&p[..n - 4]) && p.starts_with(&[0x00, 0x20, 0x01, 0x20]) && p[n - 3..] == [0, 0, 0]).then_some((Wrap { game: Game::P5s, seed: state }, p))
+            (p[n - 4] == byte_sum(&p[..n - 4]) && p.starts_with(&[0x00, 0x20, 0x01, 0x20]) && p[n - 3..] == [0, 0, 0]).then_some((Wrap { game: Game::P5s, seed: state, steps: 1 }, p))
         }
         _ => None,
     }
@@ -200,22 +203,22 @@ pub fn pack(w: &Wrap, plain: &[u8]) -> Result<Vec<u8>, String> {
         Game::Pw3 => {
             let mut out = word_sum(&p).to_le_bytes().to_vec();
             out.extend_from_slice(&(w.seed as u16).to_le_bytes());
-            out.extend(word_cipher(&p, w.seed, 3));
+            out.extend(word_cipher(&p, w.seed, w.steps));
             out
         }
         Game::Dw8xl => {
             let inner = byte_cipher(&p, DW8_INNER);
             let mut out = word_sum(&inner).to_le_bytes().to_vec();
             out.extend_from_slice(&(w.seed as u16).to_le_bytes());
-            out.extend(word_cipher(&inner, w.seed, 3));
-            out.push(byte_sum(&p) ^ (mix(w.seed) & 0xff) as u8);
+            out.extend(word_cipher(&inner, w.seed, w.steps));
+            out.push(byte_sum(&p) ^ (mix(w.seed, w.steps) & 0xff) as u8);
             out
         }
         Game::Pw4 => {
             pw4_fix(&mut p);
             let mut out = word_sum(&p).to_le_bytes().to_vec();
             out.extend_from_slice(&(w.seed as u16).to_le_bytes());
-            out.extend(word_cipher(&p, w.seed, 1));
+            out.extend(word_cipher(&p, w.seed, w.steps));
             out
         }
         Game::P5s => {
@@ -320,7 +323,7 @@ mod tests {
         let mut p = vec![0u8; PW3_SIZE - 4];
         p[..29].copy_from_slice(b"ONE PIECE: PIRATE WARRIORS 3\0");
         p[0x654..0x656].copy_from_slice(&6000u16.to_le_bytes());
-        let w = Wrap { game: Game::Pw3, seed: 0x1234 };
+        let w = Wrap { game: Game::Pw3, seed: 0x1234, steps: 3 };
         let raw = pack(&w, &p).unwrap();
         let (w2, back) = unpack(&raw).unwrap();
         assert_eq!(w2, w);
@@ -335,11 +338,12 @@ mod tests {
     fn dw8_round_trip() {
         let mut p = vec![0u8; DW8_SIZE - 5];
         p[..5].copy_from_slice(&[0xf0, 0x02, 0x10, 0x13, 0x09]);
-        let w = Wrap { game: Game::Dw8xl, seed: 0x00ab };
-        let raw = pack(&w, &p).unwrap();
-        assert_eq!(raw.len(), DW8_SIZE);
-        let (_, back) = unpack(&raw).unwrap();
-        assert_eq!(back, p);
+        for steps in [3, 2] {
+            let w = Wrap { game: Game::Dw8xl, seed: 0x00ab, steps };
+            let raw = pack(&w, &p).unwrap();
+            assert_eq!(raw.len(), DW8_SIZE);
+            assert_eq!(unpack(&raw).unwrap(), (w, p.clone()));
+        }
     }
 
     #[test]
@@ -347,7 +351,7 @@ mod tests {
         let mut p = vec![0u8; P5S_SIZE];
         p[..4].copy_from_slice(&[0x00, 0x20, 0x01, 0x20]);
         p5s_fix(&mut p);
-        let w = Wrap { game: Game::P5s, seed: 0x55_1234 };
+        let w = Wrap { game: Game::P5s, seed: 0x55_1234, steps: 1 };
         let raw = pack(&w, &p).unwrap();
         assert!(p5s_state(&raw).is_some());
     }

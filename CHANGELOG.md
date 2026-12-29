@@ -2,6 +2,29 @@
 
 ## Unreleased
 
+- New game: Lara Croft and the Guardian of Light (levels, weapons, artifacts and relics).
+- New screen: Star Fox 64 for the Nintendo 64 (planets, medals and sound options).
+- New screen: Disney Epic Mickey for the Wii (e-tickets, health, paint, thinner and sketches).
+- New console game: Hyrule Warriors (rupees, characters, materials and adventure map items).
+- New console game: Hyrule Warriors: Definitive Edition (rupees, characters and materials).
+- New console game: Hyrule Warriors Legends (rupees, characters and materials).
+- New console game: Final Fantasy Explorers (gil, crystal points, items, atmaliths and materials).
+- New console game: Grand Theft Auto 2 on the Dreamcast (cash, lives, health and ammo).
+- New console game: Hoyle Casino on the Dreamcast (bankroll).
+- New console game: inFAMOUS (experience points).
+- New console game: Gravity Rush 2 (precious gems and mining sites).
+- New console game: FAST RMX (vehicles, cups and online points).
+- New console game: Garfield Kart: Furious Racing on the Switch (puzzle pieces).
+- New console game: Fight of Gods (skins).
+- New console game: Just Shapes & Beats (story, Lost Chapter and party mode).
+- New console game: Kantai Collection Kai (supplies).
+- New console game: Kingdom Hearts HD 1.5+2.5 ReMIX on the PS4 (Kingdom Hearts and Kingdom Hearts II).
+- New console game: Hotline Miami 2: Wrong Number on the PS Vita (scenes and high scores).
+- New game: Battlestations: Pacific (difficulty, and the best score of every mission).
+- New game: Clutch (money).
+- New game: Sword Coast Legends (gold, and the experience, health and attributes of the hero and companions).
+- New game: Wind Fantasy 2 aLIVE (money, items, health and magic).
+- Dynasty Warriors 8: Xtreme Legends: saves of another PC release open too.
 - New game: The Legend of Zelda: A Link to the Past & Four Swords for Game Boy Advance (hearts, magic, rupees, bombs, arrows and items).
 - New game: Tales from the Borderlands (Fiona's money and items, and what happened in each episode).
 - New game: The Wolf Among Us (what happened in each episode).
@@ -59,6 +82,8 @@
 - New screen: Lands of Lore: The Throne of Chaos (hit points, magic, skill levels and experience of the party).
 - New screen: Eye of the Beholder II: The Legend of Darkmoon (hit points, food, level, experience, attributes and alignment of every character).
 - New screen: Moria (gold, experience, hit points, mana and attributes).
+- New game: Naruto Shippuden: Ultimate Ninja Storm 3 Full Burst (Ryo).
+- New game: Naruto Shippuden: Ultimate Ninja Storm Revolution (Ryo and medals).
 - New game: Aporia: Beyond the Valley (the energy of the vial).
 - New game: Codename: Iceman (score and carried items).
 - New game: Commander Keen: Invasion of the Vorticons (lives, ammo, score, ship parts and finished levels).

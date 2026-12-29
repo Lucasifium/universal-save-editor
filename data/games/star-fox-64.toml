@@ -1,0 +1,25 @@
+name = "Star Fox 64"
+tab = "Lylat"
+accent = [60, 100, 175]
+kind = "Star Fox 64 save"
+markers = ["/Planets/Corneria/Medal"]
+subtitle = '''Medals, sound and ranking. Close the emulator first.'''
+
+[[tables]]
+title = "Planets"
+path = "/Planets"
+cols = [["Played", "/Played"], ["Cleared", "/Cleared"], ["Medal", "/Medal"], ["Expert cleared", "/Expert cleared"], ["Expert medal", "/Expert medal"]]
+
+[[sections]]
+title = "Sound"
+rows = [
+    ["Mode", "/Sound/Mode"],
+    ["Music volume", "/Sound/Music volume"],
+    ["Voice volume", "/Sound/Voice volume"],
+    ["Effects volume", "/Sound/Effects volume"],
+]
+
+[[tables]]
+title = "Ranking"
+path = "/Ranking"
+cols = [["Name", "/Name"], ["Hits", "/Hits"], ["Planets", "/Planets"], ["Lives", "/Lives"]]

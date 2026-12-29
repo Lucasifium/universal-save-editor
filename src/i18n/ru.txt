@@ -76898,6 +76898,309 @@ Game screen: money and items
 Game screen: toilet paper and premium coins
 = Экран игры: туалетная бумага и премиум-монеты
 
+Medals, sound and ranking. Close the emulator first.
+= Медали, звук и рейтинг. Сначала закройте эмулятор.
+
+save0.dat to save2.dat, one file per slot. E-tickets, health, paint, thinner and sketches. Close the emulator first.
+= От save0.dat до save2.dat, один файл на слот. E-билеты, здоровье, краска, растворитель и эскизы. Сначала закройте эмулятор.
+
+autosave.lcgolsave. Levels, weapons, artifacts and relics. What is equipped can't be taken away. Close the game first.
+= autosave.lcgolsave. Уровни, оружие, артефакты и реликвии. Экипированное нельзя отобрать. Сначала закройте игру.
+
+Game screen: the cleared planets and medals of the normal and expert games, sound options and the ranking
+= Экран игры: пройденные планеты и медали обычного и экспертного режимов, настройки звука и рейтинг
+
+Game screen: e-tickets, health, paint, thinner and sketches
+= Экран игры: e-билеты, здоровье, краска, растворитель и эскизы
+
+Game screen: levels, weapons, artifacts and relics
+= Экран игры: уровни, оружие, артефакты и реликвии
+
+Planets
+= Планеты
+
+Expert cleared
+= Пройдено (эксперт)
+
+Expert medal
+= Медаль (эксперт)
+
+Voice volume
+= Громкость голосов
+
+1st copy
+= 1-й экземпляр
+
+2nd copy
+= 2-й экземпляр
+
+Steam\\userdata\\<id>\\35150\\remote (older installs: 35130)
+= Steam\\userdata\\<id>\\35150\\remote (старые установки: 35130)
+
+save0.dat to save2.dat (one file per slot)
+= от save0.dat до save2.dat (один файл на слот)
+
+save.bin from the game's save folder. Vehicles, cups and online points. Close the emulator first.
+= save.bin из папки сохранений игры. Машины, кубки и очки онлайн-гонок. Сначала закройте эмулятор.
+
+Subsonic
+= Subsonic
+
+Supersonic
+= Supersonic
+
+Hypersonic
+= Hypersonic
+
+The file DictStr from the game's save folder. The skins of every fighter. Close the emulator first.
+= Файл DictStr из папки сохранений игры. Облики каждого бойца. Сначала закройте эмулятор.
+
+Skin 1
+= Облик 1
+
+Skin 2
+= Облик 2
+
+Skin 3
+= Облик 3
+
+Skin 4
+= Облик 4
+
+The decrypted game0 (one file per save). Gil, crystal points, items, atmaliths and materials.
+= Расшифрованный game0 (по файлу на сохранение). Гилы, очки кристаллов, предметы, атмалиты и материалы.
+
+Crystal Points
+= Очки кристаллов
+
+Sets every material to 99, the most the game keeps of each.
+= Ставит 99 каждого материала: больше игра не хранит.
+
+Sets every material to 999, the most the game keeps of each.
+= Ставит 999 каждого материала: больше игра не хранит.
+
+Atmaliths
+= Атмалиты
+
+The file progession from the game's save folder. The puzzle pieces found on every track. Close the emulator first.
+= Файл progession из папки сохранений игры. Найденные детали пазла на каждой трассе. Сначала закройте эмулятор.
+
+Puzzle piece 1
+= Деталь пазла 1
+
+Puzzle piece 2
+= Деталь пазла 2
+
+Puzzle piece 3
+= Деталь пазла 3
+
+A .vms or .dci file from a Dreamcast memory card. Cash, lives, health and ammo of each saved game. Close the emulator first.
+= Файл .vms или .dci с карты памяти Dreamcast. Деньги, жизни, здоровье и патроны каждого сохранения. Сначала закройте эмулятор.
+
+data0001.bin and the files beside it, from a decrypted save. Precious gems, open mining sites and the volumes.
+= data0001.bin и файлы рядом из расшифрованного сохранения. Драгоценные камни, открытые шахты и громкость.
+
+Mining sites
+= Шахты
+
+A .vms or .dci file from a Dreamcast memory card. The player's bankroll. Close the emulator first.
+= Файл .vms или .dci с карты памяти Dreamcast. Деньги игрока. Сначала закройте эмулятор.
+
+Bankroll
+= Банкролл
+
+Cents
+= Центы
+
+zmha.bin from the game's save folder. Rupees, characters and materials. Close the emulator first.
+= zmha.bin из папки сохранений игры. Рупии, персонажи и материалы. Сначала закройте эмулятор.
+
+The decrypted zmha.bin of version 1.6 of the game. Rupees, characters and materials.
+= Расшифрованный zmha.bin версии игры 1.6. Рупии, персонажи и материалы.
+
+APP.BIN from the game's save folder. Rupees, characters, materials and the item cards of the adventure maps. Close the emulator first.
+= APP.BIN из папки сохранений игры. Рупии, персонажи, материалы и карточки предметов карт приключений. Сначала закройте эмулятор.
+
+Adventure Map
+= Карта приключений
+
+Master Quest Map
+= Карта Master Quest
+
+Twilight Map
+= Карта Twilight
+
+Termina Map
+= Карта Термины
+
+STATE from the save's folder. The experience points Cole can spend on powers. Close the emulator first.
+= STATE из папки сохранения. Очки опыта, которые Коул может потратить на способности. Сначала закройте эмулятор.
+
+The file SaveData from the game's save folder. Story mode, the Lost Chapter and party mode. Close the emulator first.
+= Файл SaveData из папки сохранений игры. Режим истории, «Потерянная глава» и режим вечеринки. Сначала закройте эмулятор.
+
+Beat Points
+= Beat Points
+
+Story mode completed
+= Режим истории пройден
+
+Lost Chapter completed
+= «Потерянная глава» пройдена
+
+Party mode unlocked
+= Режим вечеринки открыт
+
+data0000.bin and the files beside it, from a decrypted save. The supplies of your base.
+= data0000.bin и файлы рядом из расшифрованного сохранения. Запасы вашей базы.
+
+Bauxite
+= Бокситы
+
+Instant construction
+= Мгновенная постройка
+
+Instant repair
+= Мгновенный ремонт
+
+Development material
+= Материал для разработки
+
+Improvement material
+= Материал для улучшения
+
+Furniture coins
+= Мебельные монеты
+
+Strategy points
+= Очки стратегии
+
+Kingdom Hearts HD 1.5+2.5 ReMIX (PlayStation 4): one save slot of the file, the same save as the PlayStation 2 Final Mix. Pick another slot from the archive's list.
+= Kingdom Hearts HD 1.5+2.5 ReMIX (PlayStation 4): один слот файла, то же сохранение, что и Final Mix на PlayStation 2. Другой слот выберите в списке архива.
+
+Game screen: vehicles, the cups of every league and online points
+= Экран игры: машины, кубки каждой лиги и очки онлайн-гонок
+
+Game screen: the four skins of every fighter
+= Экран игры: четыре облика каждого бойца
+
+Game screen: gil, crystal points, items, atmaliths and all 310 materials with a Max crafting materials button
+= Экран игры: гилы, очки кристаллов, предметы, атмалиты и все 310 материалов с кнопкой «Максимум материалов для крафта»
+
+Game screen: the puzzle pieces found on every track
+= Экран игры: найденные детали пазла на каждой трассе
+
+Game screen: cash, lives, health and ammo of each saved game
+= Экран игры: деньги, жизни, здоровье и патроны каждого сохранения
+
+Game screen: precious gems, open mining sites and volumes
+= Экран игры: драгоценные камни, открытые шахты и громкость
+
+Game screen: which scenes are unlocked, on hard as well, and the high scores
+= Экран игры: открытые сцены, в том числе на высокой сложности, и рекорды
+
+Game screen: a player's bankroll
+= Экран игры: деньги игрока
+
+Game screen: rupees, every character's level and experience, all materials with a Max crafting materials button, and the item cards of the four adventure maps
+= Экран игры: рупии, уровень и опыт каждого персонажа, все материалы с кнопкой «Максимум материалов для крафта» и карточки предметов четырёх карт приключений
+
+Cemu keeps it in mlc01\\usr\\save\\00050000, in a folder for the game and one for each user
+= Cemu хранит его в mlc01\\usr\\save\\00050000, в папке игры и отдельной папке для каждого пользователя
+
+Game screen: rupees, the level and experience of all 29 characters, and all 102 materials with a Max crafting materials button
+= Экран игры: рупии, уровень и опыт всех 29 персонажей и все 102 материала с кнопкой «Максимум материалов для крафта»
+
+Game screen: rupees, the level and experience of all 29 characters, and all 102 materials with a Max crafting materials button (saves of version 1.6)
+= Экран игры: рупии, уровень и опыт всех 29 персонажей и все 102 материала с кнопкой «Максимум материалов для крафта» (сохранения версии 1.6)
+
+Game screen: experience points to spend on powers
+= Экран игры: очки опыта для покупки способностей
+
+Game screen: story mode, the Lost Chapter and party mode
+= Экран игры: режим истории, «Потерянная глава» и режим вечеринки
+
+Game screen: fuel, ammunition, steel, bauxite and the construction, repair, development and improvement materials
+= Экран игры: топливо, боеприпасы, сталь, бокситы и материалы для постройки, ремонта, разработки и улучшения
+
+Game screen: munny, difficulty, magic levels, party members and the stock of every item in each save slot of Kingdom Hearts Final Mix and Kingdom Hearts II Final Mix
+= Экран игры: манни, сложность, уровни магии, члены отряда и количество каждого предмета в каждом слоте Kingdom Hearts Final Mix и Kingdom Hearts II Final Mix
+
+SAVE0.DAT (every slot in one file)
+= SAVE0.DAT (все слоты в одном файле)
+
+save.bin (title id 01009510001CA000)
+= save.bin (ID игры 01009510001CA000)
+
+DictStr (title id 01002F600C684000)
+= DictStr (ID игры 01002F600C684000)
+
+zmha.bin (title id 0100AE00096EA000)
+= zmha.bin (ID игры 0100AE00096EA000)
+
+SaveData (title id 0100830008426000)
+= SaveData (ID игры 0100830008426000)
+
+game0 and up
+= game0 и далее
+
+data0001.bin and up
+= data0001.bin и далее
+
+data0000.bin and up
+= data0000.bin и далее
+
+Game screen: the player's name, the campaign difficulty, and the best score and number of plays of every mission
+= Экран игры: имя игрока, сложность кампании, лучший счёт и число прохождений каждой миссии
+
+Game screen: money, the driver's name, and the scores of every event
+= Экран игры: деньги, имя водителя и очки каждого события
+
+Game screen: gold, and the experience, health and attributes of the hero and every companion
+= Экран игры: золото, а также опыт, здоровье и характеристики героя и каждого спутника
+
+Game screen: money, items, and every character's health and magic
+= Экран игры: деньги, предметы, а также здоровье и магия каждого персонажа
+
+The player file in Documents\\Battlestations-Pacific\\save. IJN missions are the Japanese campaign, USN missions the American one. Close the game first.
+= Файл player из Documents\\Battlestations-Pacific\\save. Миссии IJN относятся к японской кампании, USN к американской. Сначала закройте игру.
+
+0000000N.prfl in Documents\\My Games\\Clutch\\profiles. Close the game first.
+= 0000000N.prfl из Documents\\My Games\\Clutch\\profiles. Сначала закройте игру.
+
+slot0_<number> in Steam\\userdata\\<account>\\325600\\remote. Close the game first.
+= slot0_<number> из Steam\\userdata\\<account>\\325600\\remote. Сначала закройте игру.
+
+saveNN.pak in the game's save folder. The money and items of the party you are playing, and everyone's health and magic. Close the game first.
+= saveNN.pak из папки сохранений игры. Деньги и предметы отряда, за который вы играете, а также здоровье и магия всех персонажей. Сначала закройте игру.
+
+Judgment
+= Рассудительность
+
+Other parties
+= Другие отряды
+
+party {0}
+= отряд {0}
+
+Facility materials
+= Материалы для построек
+
+Weapon materials
+= Материалы для оружия
+
+Weapon compatibility
+= Совместимость с оружием
+
+Dive
+= Пикирование
+
+Shadow Sprint
+= Теневой рывок
+
+save.dat in Documents\\TecmoKoei\\Dynasty Warriors 8\\Savedata. Close the game first.
+= save.dat из Documents\\TecmoKoei\\Dynasty Warriors 8\\Savedata. Сначала закройте игру.
+
 Close the emulator first. Health is in eighths of a heart, so 24 is three hearts. Only the first file is shown. The save is kept twice in the file; both copies and the file's check are written.
 = Сначала закройте эмулятор. Здоровье считается в восьмых долях сердца, так что 24 — это три сердца. Показан только первый файл. Сохранение хранится в файле дважды; записываются обе копии и контрольная сумма файла.
 
@@ -77164,3 +77467,17 @@ Knowledge points
 
 Fiona
 = Фиона
+
+# src/fmt/pc/naruto_storm.rs
+
+storm3.s or storm3trilogy.S from Steam\userdata\<account>\234670\remote. Your Ryo. Close the game first.
+= storm3.s или storm3trilogy.S из Steam\userdata\<account>\234670\remote. Ваши рё. Сначала закройте игру.
+
+stormr.s from Steam\userdata\<account>\272510\remote. Your Ryo and medals. Close the game first.
+= stormr.s из Steam\userdata\<account>\272510\remote. Ваши рё и медали. Сначала закройте игру.
+
+Game screen: Ryo
+= Экран игры: рё
+
+Game screen: Ryo and medals
+= Экран игры: рё и медали
