@@ -70423,7 +70423,7 @@ Castles
 = 城
 
 Attack bonus
-= 攻撃力ボーナス
+= 攻撃ボーナス
 
 Growth points
 = 成長ポイント
@@ -70462,10 +70462,10 @@ Tower stats
 = タワーの能力
 
 Ability 1
-= アビリティ1
+= ギアパワー1
 
 Ability 2
-= アビリティ2
+= ギアパワー2
 
 Casting rate
 = 詠唱速度
@@ -73571,6 +73571,90 @@ Save 9
 Save 10
 = セーブ 10
 
+*.sav from %APPDATA%\Sword of the Stars - The Pit. Attributes, skills, health, psi points, food and points to spend. Close the game first.
+= %APPDATA%\Sword of the Stars - The Pit の *.sav。属性、スキル、体力、サイポイント、食料、未使用のポイント。先にゲームを終了してください。
+
+Game screen: attributes, skills, health, psi points, food and points to spend
+= ゲーム画面：属性、スキル、体力、サイポイント、食料、未使用のポイント
+
+Lex
+= レックス
+
+Book
+= ブック
+
+Arena
+= アリーナ
+
+Times defeated
+= 敗北回数
+
+Words spelled
+= 作った単語
+
+Letters used
+= 使った文字
+
+*.bwa from C:\ProgramData\PopCap Games. Health, unlocked extras and play statistics. Close the game first.
+= C:\ProgramData\PopCap Games の *.bwa。体力、解放済みのおまけ、プレイ記録。先にゲームを終了してください。
+
+Game screen: health, unlocked extras and play statistics
+= ゲーム画面：体力、解放済みのおまけ、プレイ記録
+
+*.sgaA from Documents\AlephOne. Health, oxygen, weapons and ammunition. -1 means you don't have it. Close the game first.
+= Documents\AlephOne の *.sgaA。体力、酸素、武器、弾薬。-1 は未所持を表します。先にゲームを終了してください。
+
+Game screen: health, oxygen, weapons and ammunition
+= ゲーム画面：体力、酸素、武器、弾薬
+
+Physical regeneration
+= 肉体の回復
+
+Mental regeneration
+= 精神の回復
+
+hero<number>.pax from <install folder>\save. Health, attributes and skills. Close the game first.
+= <ゲームのインストールフォルダー>\save の hero<number>.pax。体力、属性、スキル。先にゲームを終了してください。
+
+Game screen: health, attributes and skills
+= ゲーム画面：体力、属性、スキル
+
+Garcia
+= ガルシア
+
+White gems
+= 白いジェム
+
+Red gems
+= 赤いジェム
+
+AUTOSAVE0.sav from %USERPROFILE%\Saved Games\Shadows Of The Damned. Health, white and red gems and ammunition. Close the game first.
+= %USERPROFILE%\Saved Games\Shadows Of The Damned の AUTOSAVE0.sav。体力、白と赤のジェム、弾薬。先にゲームを終了してください。
+
+Game screen: health, white and red gems and ammunition
+= ゲーム画面：体力、白と赤のジェム、弾薬
+
+*.PetroglyphEaWSave, *.PetroglyphFoCSave from %USERPROFILE%\Saved Games\Petroglyph. The money of every faction. Close the game first.
+= %USERPROFILE%\Saved Games\Petroglyph の *.PetroglyphEaWSave、*.PetroglyphFoCSave。各勢力の所持金。先にゲームを終了してください。
+
+Game screen: the money of every faction
+= ゲーム画面：各勢力の所持金
+
+*.sav from Documents\Command and Conquer Generals Data\Save. The general's experience and the difficulty. Close the game first.
+= Documents\Command and Conquer Generals Data\Save の *.sav。将軍の経験値、難易度。先にゲームを終了してください。
+
+Game screen: the general's experience and the difficulty
+= ゲーム画面：将軍の経験値、難易度
+
+Dinars
+= ディナール
+
+Parchment
+= 羊皮紙
+
+Chalices
+= 聖杯
+
 Chapter 6
 = チャプター 6
 
@@ -73972,3 +74056,336 @@ The .cache files of a save, in %USERPROFILE%\AppData\LocalLow\guigugame\guigubah
 
 Game screen: spirit stones, health, energy and mood with their maximums, attack, defence, luck, comprehension, charm and reputation of your cultivator
 = ゲーム画面: 霊石、体力・エネルギー・機嫌とその最大値、攻撃、防御、幸運、悟性、魅力、名声 (あなたの修行者)
+
+Extra 1
+= おまけ 1
+
+Extra 2
+= おまけ 2
+
+Extra 3
+= おまけ 3
+
+Extra 4
+= おまけ 4
+
+Extra 5
+= おまけ 5
+
+Extra 6
+= おまけ 6
+
+Extra 7
+= おまけ 7
+
+Extra 8
+= おまけ 8
+
+Extra 9
+= おまけ 9
+
+Extra 10
+= おまけ 10
+
+Extra 11
+= おまけ 11
+
+Extra 12
+= おまけ 12
+
+Extra 13
+= おまけ 13
+
+Extra 14
+= おまけ 14
+
+Extra 15
+= おまけ 15
+
+Extra 16
+= おまけ 16
+
+Extra 17
+= おまけ 17
+
+Extra 18
+= おまけ 18
+
+Extra 19
+= おまけ 19
+
+Extra 20
+= おまけ 20
+
+Extra 21
+= おまけ 21
+
+Extra 22
+= おまけ 22
+
+Extra 23
+= おまけ 23
+
+Extra 24
+= おまけ 24
+
+Extra 25
+= おまけ 25
+
+SHReK the THiRD.s3b from Activision\SHReK the THiRD. Dinars, parchment, chalices, costumes and unlocked extras. Close the game first.
+= Activision\SHReK the THiRD の SHReK the THiRD.s3b。ディナール、羊皮紙、聖杯、衣装、解放済みのおまけ。先にゲームを終了してください。
+
+Game screen: dinars, parchment, chalices, costumes and unlocked extras
+= ゲーム画面：ディナール、羊皮紙、聖杯、衣装、解放済みのおまけ
+
+*.sav from <install folder>. Score and continues. Close the game first.
+= <ゲームのインストールフォルダー> の *.sav。スコア、コンティニュー回数。先にゲームを終了してください。
+
+Game screen: score and continues
+= ゲーム画面：スコア、コンティニュー回数
+
+Minutes left
+= 残り時間（分）
+
+PRINCE.SAV from <install folder>. The minutes left in every save. Close the game first.
+= <ゲームのインストールフォルダー> の PRINCE.SAV。各セーブの残り時間（分）。先にゲームを終了してください。
+
+Game screen: the minutes left in every save
+= ゲーム画面：各セーブの残り時間（分）
+
+Gangsta Bang
+= Gangsta Bang
+
+Heist Almighty
+= Heist Almighty
+
+Mandarin Mayhem
+= Mandarin Mayhem
+
+Tequila Slammer
+= Tequila Slammer
+
+Bent Cop Blues
+= Bent Cop Blues
+
+Rasta Blasta
+= Rasta Blasta
+
+PLAYER_A.DAT from <install folder>. The scores and open episodes of every player. -1 means that the episode isn't open yet. Close the game first.
+= <ゲームのインストールフォルダー> の PLAYER_A.DAT。各プレイヤーのスコアと開放済みエピソード。-1 はエピソードが未開放であることを表します。先にゲームを終了してください。
+
+Game screen: the scores and open episodes of every player
+= ゲーム画面：各プレイヤーのスコアと開放済みエピソード
+
+Trails
+= トレイル
+
+First Edition trail
+= 初版トレイル
+
+Warchest trail
+= Warchest トレイル
+
+crusader.cfg from Documents\Stronghold Crusader. The missions won in both trails. Close the game first.
+= Documents\Stronghold Crusader の crusader.cfg。両トレイルの勝利済みミッション数。先にゲームを終了してください。
+
+SAVEVARS.DAT from <install folder>\SAVE<n>. Attributes. Close the game first.
+= <ゲームのインストールフォルダー>\SAVE<n> の SAVEVARS.DAT。属性。先にゲームを終了してください。
+
+Game screen: attributes
+= ゲーム画面：属性
+
+Level 18
+= レベル 18
+
+Level 19
+= レベル 19
+
+Level 20
+= レベル 20
+
+Won levels
+= 勝利済みレベル
+
+saveinfo-0 from the game's save folder. Open levels and won levels. Close the game first.
+= ゲームのセーブフォルダーの saveinfo-0。開放済みレベル、勝利済みレベル。先にゲームを終了してください。
+
+Game screen: open levels and won levels
+= ゲーム画面：開放済みレベル、勝利済みレベル
+
+The Shattered Kingdom
+= The Shattered Kingdom
+
+The Peasants Rebellion
+= The Peasants Rebellion
+
+Other campaigns
+= その他のキャンペーン
+
+Campaigns.dat from <install folder>\Saves. The open missions of both campaigns. Close the game first.
+= <ゲームのインストールフォルダー>\Saves の Campaigns.dat。両キャンペーンの開放済みミッション。先にゲームを終了してください。
+
+Game screen: the open missions of both campaigns
+= ゲーム画面：両キャンペーンの開放済みミッション
+
+Last open mission
+= 開放済みの最後のミッション
+
+*.uvx from <install folder>\SAVES. The last open mission. Close the game first.
+= <ゲームのインストールフォルダー>\SAVES の *.uvx。開放済みの最後のミッション。先にゲームを終了してください。
+
+Game screen: the last open mission
+= ゲーム画面：開放済みの最後のミッション
+
+Database.tdb from <install folder>. Open levels. Close the game first.
+= <ゲームのインストールフォルダー> の Database.tdb。開放済みレベル。先にゲームを終了してください。
+
+Game screen: open levels
+= ゲーム画面：開放済みレベル
+
+userdata.ngh from <install folder>. The state and rating of every episode. Close the game first.
+= <ゲームのインストールフォルダー> の userdata.ngh。各エピソードの状態と評価。先にゲームを終了してください。
+
+Game screen: the state and rating of every episode
+= ゲーム画面：各エピソードの状態と評価
+
+persistentdata.bin from %APPDATA%\Sonic3AIR. Lives, continues and emeralds. Close the game first.
+= %APPDATA%\Sonic3AIR の persistentdata.bin。残機、コンティニュー回数、エメラルド。先にゲームを終了してください。
+
+Game screen: lives, continues and emeralds
+= ゲーム画面：残機、コンティニュー回数、エメラルド
+
+srb2sav<n>.ssg from %USERPROFILE%\SRB2. Lives, score and continues. Close the game first.
+= %USERPROFILE%\SRB2 の srb2sav<n>.ssg。残機、スコア、コンティニュー回数。先にゲームを終了してください。
+
+Game screen: lives, score and continues
+= ゲーム画面：残機、スコア、コンティニュー回数
+
+Challenges won
+= 達成したチャレンジ
+
+PlayerData.ttd from AppData\LocalLow\Tiny Forge Gaming\Tiny Tactics. The points, lives and challenges of every level. Close the game first.
+= AppData\LocalLow\Tiny Forge Gaming\Tiny Tactics の PlayerData.ttd。各レベルのポイント、ライフ、チャレンジ。先にゲームを終了してください。
+
+Game screen: the points, lives and challenges of every level
+= ゲーム画面：各レベルのポイント、ライフ、チャレンジ
+
+Purple essence
+= 紫のエッセンス
+
+Shadow silk
+= 影の絹
+
+Blood orbs
+= 血のオーブ
+
+Blood stones
+= 血の石
+
+Echoes of Grandeur
+= 栄華の残響
+
+Runs completed
+= 完了したラン
+
+Quest level
+= クエストレベル
+
+Common runes
+= コモンのルーン
+
+Cooldown reduction
+= クールダウン短縮
+
+Projectile size
+= 弾のサイズ
+
+Projectile speed
+= 弾速
+
+Life regeneration
+= 体力回復
+
+Resource income
+= 資源収入
+
+Experience gain
+= 経験値獲得量
+
+Uncommon runes
+= アンコモンのルーン
+
+Rare runes
+= レアのルーン
+
+Legendary runes
+= レジェンダリーのルーン
+
+prefs.dat from AppData\LocalLow. Currencies and rune levels. Close the game first.
+= AppData\LocalLow の prefs.dat。通貨、ルーンのレベル。先にゲームを終了してください。
+
+Game screen: currencies and rune levels
+= ゲーム画面：通貨、ルーンのレベル
+
+Hoplite
+= 重装歩兵
+
+Ichor
+= イコル
+
+Battle spirits
+= バトルスピリット
+
+gamedataFinal from AppData\LocalLow. Coins, ichor, battle spirits, points to spend and attributes. Close the game first.
+= AppData\LocalLow の gamedataFinal。コイン、イコル、バトルスピリット、未使用のポイント、属性。先にゲームを終了してください。
+
+Game screen: coins, ichor, battle spirits, points to spend and attributes
+= ゲーム画面：コイン、イコル、バトルスピリット、未使用のポイント、属性
+
+The backup memory of a Saturn emulator (*.bkr, *.srm). The HP, MP and experience of the party. Close the game first.
+= セガサターンエミュレーターのバックアップメモリ（*.bkr、*.srm）。パーティーのHP、MP、経験値。先にゲームを終了してください。
+
+Game screen: the HP, MP and experience of the party
+= ゲーム画面：パーティーのHP、MP、経験値
+
+Weapons and ammunition
+= 武器と弾薬
+
+The decrypted save from Checkpoint, JKSM or GodMode9, or Citra's sdmc folder. Weapons, ammunition, items and medical supplies. -1 means you don't have it. Close the game first.
+= Checkpoint、JKSM、GodMode9 で取得した復号済みのセーブ、または Citra の sdmc フォルダー。武器、弾薬、アイテム、医療品。-1 は未所持を表します。先にゲームを終了してください。
+
+Game screen: weapons, ammunition, items and medical supplies
+= ゲーム画面：武器、弾薬、アイテム、医療品
+
+Supply 1
+= 医療品 1
+
+Supply 2
+= 医療品 2
+
+Supply 3
+= 医療品 3
+
+Supply 4
+= 医療品 4
+
+Supply 5
+= 医療品 5
+
+Supply 6
+= 医療品 6
+
+Supply 7
+= 医療品 7
+
+Supply 8
+= 医療品 8
+
+Supply 9
+= 医療品 9
+
+Supply 10
+= 医療品 10
+
+%APPDATA%\\Sword of the Stars - The Pit
+= %APPDATA%\Sword of the Stars - The Pit
