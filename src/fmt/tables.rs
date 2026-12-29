@@ -44,9 +44,8 @@
 //! The values follow as in `layouts`: `@list|0=Off|1=On` and `Group>Name|offset|type|limits`, where
 //! a fifth part names further offsets that hold a copy. `%Characters|3b58|188|Ann=0|Bob=4` starts a
 //! block that is read once for each name, at 0x3b58 + 0x188 × its number (decimal); `%` ends it.
-//! After the 0x188, `?4` leaves out the ones whose 16 bits at 4 are zero.
-//! Two more types: `u8?2` is a yes or no where anything but 0 is a yes and 2 is what a yes writes,
 //! `?4|u32|4` right after leaves out the ones where the number at 4 is 0 or more than 4.
+//! Two more types: `u8?2` is a yes or no where anything but 0 is a yes and 2 is what a yes writes,
 //! and `u32*1ff` is a set of flags that can be emptied or filled as one.
 //! `&Items|abe0|8|500|items|0|u16|2|u16|1..99` is a bag of up to 500 (decimal) entries, 8 bytes
 //! apart: the id at 0 is named by the list `items` and the count at 2 can be 1 to 99. An entry
@@ -175,8 +174,8 @@ const TEXTS: &[&str] = &[
     include_str!("tables/stuntman.txt"),
     include_str!("tables/suikoden_3.txt"),
     include_str!("tables/suikoden_5.txt"),
-    include_str!("tables/summoner_2.txt"),
     include_str!("tables/suikoden_tactics.txt"),
+    include_str!("tables/summoner_2.txt"),
     include_str!("tables/sunny_garcia_surfing.txt"),
     include_str!("tables/super_bomberman_r.txt"),
     include_str!("tables/sushi_striker_3ds.txt"),
@@ -295,12 +294,12 @@ impl Sum {
                 return Some(Sha1::digest(part).to_vec());
             }
             How::Crc16 => u32::from(!crc16_ccitt(u16::MAX, part)),
+            How::Ccitt => crc16_ccitt(u16::MAX, part).into(),
+            // The checksum's own place counts as zero.
+            How::Crc16Low { start } => {
                 let mut part = part.to_vec();
                 part.get_mut(self.at.checked_sub(self.from)?..)?.get_mut(..2)?.fill(0);
                 u32::from(crc16_arc(start, &part))
-            // The checksum's own place counts as zero.
-            How::Ccitt => crc16_ccitt(u16::MAX, part).into(),
-            How::Crc16Low { start } => {
             }
             How::Adler => adler32(part),
             How::Crc32 { with, high_first } => with ^ if high_first { crc32_msb(0, part) } else { crc32(part) },
@@ -504,10 +503,7 @@ impl Table {
                     block.clear();
                     continue;
                 };
-                let mut names = f.peekable();
-                let there = names.next_if(|x| x.starts_with('?')).map(|x| hex(x.get(1..)).ok_or_else(bad)).transpose()?;
-                block = names.filter_map(|x| x.rsplit_once('=')).filter_map(|(who, i)| Some((format!("{name}>{who}>"), at + stride * i.parse::<usize>().ok()?))).collect();
-                block.retain(|(_, at)| there.is_none_or(|t| number(b.d, start + at + t, 2, self.big).is_some_and(|x| x != 0)));
+                block = f.filter_map(|x| x.rsplit_once('=')).filter_map(|(who, i)| Some((format!("{name}>{who}>"), at + stride * i.parse::<usize>().ok()?))).collect();
                 continue;
             }
             let (Some(path), Some(at), Some(ty)) = (f.next(), hex(f.next()), f.next()) else { return Err(bad()) };

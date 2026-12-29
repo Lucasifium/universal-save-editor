@@ -1740,7 +1740,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>T</strong> (222)</summary>
+<summary><strong>T</strong> (224)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1900,6 +1900,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Titan Quest II | *Hero*: level, level progress, the attribute points earned and spent on Might, Agility, Knowledge and Vigor, and the gold and Embers of Night carried (`<hero>_Data_Player.sav`). *Masteries*: the active, passive and mastery points still to spend (`<hero>_Data_PlayerLocal.sav`). Early Access saves. Delete `Saving.sav` after saving, or the game may load its `.bak` copy. |
 | Titanfall 2 | *Campaign*: the missions you can pick and the campaign difficulty, from `profile.cfg`. |
 | Tokyo Xanadu eX+ | *Party*: yen. *Items*: supplies, food, ingredients, materials, clothing, shoes, accessories and elements by name for the story you are playing, including ones you don't have yet. From `saveNNN.dat`. |
+| Tokyo Xtreme Racer | *Garage*: CP and the day. |
 | Tokyo Xtreme Racer (2025) | *Driver*: CP (money) and its limit, BP, garage size, the day, every car in the garage with its model, engine, distance and tuning (with a button for the best parts), and the battle records. |
 | Tom Clancy's Ghost Recon | *Soldiers*: weapon, stealth, stamina, leadership and combat points of every soldier |
 | Tom Clancy's Rainbow Six 3: Raven Shield | *Operatives*: the eight skills of every operative. Works for Athena Sword campaigns too |
@@ -1916,6 +1917,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Tomb Raider: Unfinished Business | *Lara*: medipacks, guns and their ammo |
 | Tony Hawk's American Wasteland | *Career*: cash, with the days passed shown |
 | Tony Hawk's Pro Skater 2 | *Skaters*: the cash and the ten stats of all 13 pros. The PC version |
+| Tony Hawk's Pro Skater 2 | *Skaters*: cash and skater stats. |
 | Tooth and Tail | *Campaign*: which campaign missions are marked complete. |
 | Torchlight | *Character*: difficulty (Easy to Very Hard), level, experience, gold, unspent points, the four stats, health, mana, and the potions and scrolls carried. |
 | Torchlight II | *Character*: difficulty (Casual to Elite), level, experience, fame, gold, unspent points, the four stats, health, mana and item stacks. The older 0x40 format isn't supported. |
@@ -2278,7 +2280,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>PlayStation 2</strong> (162)</summary>
+<summary><strong>PlayStation 2</strong> (167)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2354,7 +2356,6 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Jak II | *Jak* (`bank0.bin` and up in the save folder): Precursor Orbs, Skull Gems, Dark Eco and the ammo of all four guns. |
 | Jak II | *Jak* (`bank0.bin` and up in the save folder, also from the PS Vita): Precursor Orbs, Skull Gems, Dark Eco and the ammo of all four guns. |
 | James Bond 007: Agent Under Fire | *Agent*: for each used slot the current mission, every mission's high score and medal, and the gold and platinum rewards. PlayStation 2 saves open too. |
-| The King of Route 66 | *Driver* (`BASLUS-20522SYS`): your money. |
 | Kingdom Hearts (PlayStation 2) | *Sora*: munny, difficulty, magic levels, the ten party members' level, experience, HP, MP, AP, strength, defense and weapon, and the stock of every item, weapon, accessory, key item and synthesis material. A **Max crafting materials** button sets the synthesis materials to 99, the game's own limit. Original and Final Mix. |
 | Kingdom Hearts II (PlayStation 2) | *Sora*: munny, difficulty, magic levels, drive gauge, summon level, each party member's level, experience, HP, MP and bonuses, and the stock of every item, weapon, armor, accessory, key item and synthesis material. A **Max crafting materials** button sets the synthesis materials to 99, the most the stock holds. USA, Europe, Japan and Final Mix. |
 | Klonoa 2: Lunatea's Veil | *Klonoa*: the Phantomile stones and dolls of every vision. |
@@ -2424,6 +2425,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Tenchu: Wrath of Heaven | *Ninja*: the items, abilities and missions of Rikimaru, Ayame and Tesshu. |
 | The Bouncer (PlayStation 2) | *Sion Barzahd*: each slot's clear count, the Bouncer Points of Sion, Volt and Kou, their stat levels, ranks and skills, the unlocked stages, characters and costumes, and the survival mode records. The save file holds 16 slots. USA, Europe and Japan. |
 | The Incredible Hulk: Ultimate Destruction | *Status*: the smash points left to spend on moves. |
+| The King of Route 66 | *Driver* (`BASLUS-20522SYS`): your money. |
 | The Legend of Alon D'ar | *Heroes*: gold, power points, and hero stats. |
 | The Lord of the Rings: The Return of the King | *Characters*: the level of all nine characters, their experience and what they have left to spend. |
 | The Simpsons: Road Rage | *Records*: the money earned so far, which unlocks drivers and places, and the ten best scores. |
@@ -2484,7 +2486,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>PS Vita</strong> (10)</summary>
+<summary><strong>PS Vita</strong> (13)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2498,8 +2500,9 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Gravity Rush | *Kat* (`data0000.bin`): Precious Gems and the volumes. |
 | Hotline Miami 2: Wrong Number | *Scenes* (`vfs.bin`): which scenes are unlocked, on hard as well, and the high score of each. |
 | Kantai Collection Kai | *Fleet* (`data0000.bin` and up): fuel, ammunition, steel, bauxite and the four kinds of tools, with furniture coins and strategy points shown. |
-| Tokyo Xanadu | *Party* (`save<NNN>.dat`): yen, and how many you have of every item you hold. |
 | The Treasures of Montezuma 4 | *Ziggurat* (`DATA`): light rings, experience, and the level of every bonus, totem and part of the ziggurat. |
+| Tokyo Xanadu | *Party* (`save<NNN>.dat`): yen, and how many you have of every item you hold. |
+| World of Final Fantasy | *Mirages* (`gamedata`, or `gamedata0000.sav` from a PS Vita): gil, each mirage's experience and the items you own. |
 
 </details>
 
@@ -2515,7 +2518,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>SNES</strong> (14)</summary>
+<summary><strong>SNES</strong> (15)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2606,12 +2609,11 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>Wii</strong> (8)</summary>
+<summary><strong>Wii</strong> (9)</summary>
 
 | Game | Screen |
 |---|---|
 | Disney Epic Mickey | *Mickey* (`save<n>.dat`): e-tickets, health, paint, thinner and sketches, each up to what Mickey can hold. |
-| The Legend of Zelda: Skyward Sword | *Link* (`wiiking2.sav`): rupees, health, and every treasure and bug with a Max crafting materials button, for each slot. |
 | Mario Kart Wii | *Licenses* (`rksys.dat`): for each license the VR and BR ratings, races and battles won and lost, distance, the cups, and the characters and vehicles that are unlocked. |
 | Muramasa: The Demon Blade | For all five slots: the difficulty, and for Kisuke and Momohime the level, Mon, Spirit and Souls, every item, ingredient, accessory and book. Opens a decrypted `save.dat`. |
 | New Super Mario Bros. Wii | *Mario* (`wiimj2d.sav`): score, the lives, coins and power-up of each player, and the Star Coins and exits of all 77 levels. |
@@ -2619,6 +2621,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Super Mario Galaxy 2 | *Slots* (decrypted `GameData.bin`): per slot lives, Star Bits, coins, deaths, Hungry Lumas, Power Star gates, and every Power Star and Comet Medal by world. A new Power Star marks the world map unlocked. |
 | Super Paper Mario | *Party*: level, attack, HP, score and coins, arcade tokens, carried and stored items, Catch Cards, recipes and treasure maps. |
 | Super Smash Bros. Brawl | The hidden fighters, stages, modes, assist trophies, stage parts and masterpieces, all 544 trophies and 699 stickers with how many are owned, songs, movies, every square of the challenge walls, coins, Golden Hammers and the match records. Opens autosv0.bin. |
+| The Legend of Zelda: Skyward Sword | *Link* (`wiiking2.sav`): rupees, health, and every treasure and bug with a Max crafting materials button, for each slot. |
 
 </details>
 
@@ -2640,7 +2643,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>Switch</strong> (91)</summary>
+<summary><strong>Switch</strong> (102)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2688,9 +2691,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Kirby Star Allies | *Files* (`savedata.dat`): lives and Point Stars of each file, the stages opened and cleared with their Big Switches, and Dream Friends. |
 | Kirby's Dream Buffet | *Kirby*: reward points, costumes, colors and character treats. |
 | KUNAI | *Tabby* (`Save0`): the coins you spend on weapon and skill upgrades. |
-| The Legend of Zelda: Skyward Sword HD | *Link* (`wiiking2.sav`): rupees, health, and every treasure and bug with a Max crafting materials button, for each slot. |
 | Lifeslide (Switch) | *Flight*: the matter you have to spend. |
-| The Lost Child | *Party* (`MySaveData0`): money, karma, and the level, HP and MP of Hayato and Lua. |
 | Lovers in a Dangerous Spacetime | *Ship* (`SaveData`): rescued friends, ship upgrades and the current run of the first save slot. |
 | Luigi's Mansion 2 HD | *Luigi*: treasure, upgrades, mission grades, Boos, ghosts and gems. |
 | Mana Spark | *Hunter* (`SaveData.gms`): money, runes, camp level and trap levels. |
@@ -2727,13 +2728,14 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Super Monkey Ball Banana Blitz HD | *Bananas* (`user_param`): bananas, open worlds and medals. |
 | Super Monkey Ball Banana Mania | *Points* (`user_param`): the points spent in the Points Shop. |
 | Super Smash Bros. Ultimate | *Main*: fighters to unlock, gold, tickets, hammers, snacks, SP and the spirit board item counts, from Switch `system_data.bin`. |
-| The Legend of Zelda: Echoes of Wisdom | *Zelda* (`main.bin`): rupees and health. |
-| Sushi Striker: The Way of Sushido | *Items* (`backup_slot1.dat`): charms, canned food and renewal beans. |
 | Tangledeep | *Hero* (`savedGame0.xml`): money and the Job Points of every job. |
 | Teenage Mutant Ninja Turtles: Shredder's Revenge | *Characters* (`GameSave.sav`): the power level of all seven characters. |
+| The Legend of Zelda: Echoes of Wisdom | *Zelda* (`main.bin`): rupees and health. |
+| The Legend of Zelda: Skyward Sword HD | *Link* (`wiiking2.sav`): rupees, health, and every treasure and bug with a Max crafting materials button, for each slot. |
+| The Lost Child | *Party* (`MySaveData0`): money, karma, and the level, HP and MP of Hayato and Lua. |
+| The Touryst | *Player* (`save.bin`): coins and tokens. |
 | Tokyo Mirage Sessions #FE Encore | *Party* (`save_1.bin`): yen, and each character's level, HP, EP and stats. |
 | Tony Hawk's Pro Skater 1 + 2 | *Skaters* (`AlcatrazSaveSlot`): skate shop money, career experience and every skater's stat points. |
-| The Touryst | *Player* (`save.bin`): coins and tokens. |
 | Travis Strikes Again: No More Heroes | *Travis* (`MainSaveSlot`): money, experience, level, Azteca stones and UE tokens. |
 | Turnip Boy Commits Tax Evasion | *Turnip Boy* (`save.tnp`): hearts and dungeon keys. |
 | Unicorn Overlord | *Army* (`UCSAVEFILE.DAT`): gold, renown, everyone's level and stat bonuses, and the items you carry. |
@@ -2760,7 +2762,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>Game Boy</strong> (12)</summary>
+<summary><strong>Game Boy</strong> (13)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2781,7 +2783,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>GBA</strong> (38)</summary>
+<summary><strong>GBA</strong> (39)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2828,7 +2830,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>Nintendo DS</strong> (23)</summary>
+<summary><strong>Nintendo DS</strong> (24)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2860,7 +2862,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>3DS</strong> (22)</summary>
+<summary><strong>3DS</strong> (24)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2873,7 +2875,6 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Hyrule Warriors Legends | *Warriors* (`zmha.bin`, version 1.6): rupees, each character's level and experience, and every material. A **Max crafting materials** button sets them to 999. |
 | Kid Icarus: Uprising | *Hearts*: hearts, hearts offered to Palutena and Viridi, and the play statistics, from a decrypted 3DS `0x.sav`. |
 | Kirby's Blowout Blast | *Kirby*: the amiibo statues. |
-| The Legend of Zelda: Majora's Mask 3D | *Majora* (`save0.bin`): rupees, health, magic, equipment, ammunition, items, masks, songs and boss remains. |
 | Luigi's Mansion: Dark Moon | *Luigi*: treasure, upgrades, mission grades, Boos, ghosts and gems. |
 | Mario & Luigi: Dream Team | *Brothers*: coins, each brother's level, experience, HP, BP, Power, Defense, Speed and Stache, and the counts of recovery items, battle items and beans, from a decrypted 3DS save. |
 | Mario & Luigi: Paper Jam | *Bros.*: coins, and the HP, BP and experience of Mario, Luigi and Paper Mario. |
@@ -2885,6 +2886,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Sushi Striker: The Way of Sushido | *Items* (`backup_slot1.dat`): charms, canned food and renewal beans. |
 | Team Kirby Clash Deluxe | *Resources*: apple gems, the four kinds of shards and the profile's counters, from a decrypted 3DS `savedata.dat`. |
 | The Legend of Zelda: A Link Between Worlds | *Link* (`Save_0.bin` to `Save_2.bin`): rupees, heart containers, monster parts, items with their upgrades, and what each bottle holds. |
+| The Legend of Zelda: Majora's Mask 3D | *Majora* (`save0.bin`): rupees, health, magic, equipment, ammunition, items, masks, songs and boss remains. |
 | The Legend of Zelda: Tri Force Heroes | *Link* (`SaveData.bin`): Rupees and every material, with a button that sets all materials to 99. |
 | Theatrhythm Final Fantasy: Curtain Call | Both slots: Rhythmia, each of the 65 characters (unlocked, level, resets and bonus stats), items, shards, ability scrolls, Quest Medley items, and how many of every CollectaCard you hold. |
 | Yoshi's Woolly World | *Levels* (`savedata.dat`): beads, and the stamp patches, flowers and wool of every level. |
@@ -2901,7 +2903,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>Dreamcast</strong> (14)</summary>
+<summary><strong>Dreamcast</strong> (18)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2919,10 +2921,8 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Skies of Arcadia | *Party*: gold, every character's level, stats, magic and equipment, items, crew, the ship's cannons and accessories, and super moves. |
 | Time Stalkers | *Party*: gold. |
 | Tokyo Bus Guide | *Player*: EXP. |
-| Tokyo Xtreme Racer | *Garage*: CP and the day. |
 | Tokyo Xtreme Racer 2 | *Garage*: CP, the day, races, wins and losses. |
 | Tomb Raider Chronicles | *Lara*: weapons, ammunition, medipacks, flares and secrets. |
-| Tony Hawk's Pro Skater 2 | *Skaters*: cash and skater stats. |
 | Tricolore Crises | *Characters*: money, and each character's level, EXP and HP. |
 | Virtua Tennis | *Money*: the money to spend in World Circuit. |
 

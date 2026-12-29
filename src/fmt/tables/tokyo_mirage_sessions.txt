@@ -10,7 +10,8 @@
 !le|350b4|u32|99|360|7
 !le|3e458|u32|99999999
 Party>Yen|3e458|u32|0..99999999
-%Characters|350b0|360|?4|Itsuki=0|Tsubasa=1|Touma=2|Kiria=3|Eleonora=4|Mamori=5|Yashiro=6
+%Characters|350b0|360|Itsuki=0|Tsubasa=1|Touma=2|Kiria=3|Eleonora=4|Mamori=5|Yashiro=6
+?4|u16|65535
 Level|4|u32|1..99
 HP|8|u32|0..9999
 Max HP|c|u32|1..9999
