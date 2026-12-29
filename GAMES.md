@@ -2069,20 +2069,23 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>PlayStation 2</strong> (48)</summary>
+<summary><strong>PlayStation 2</strong> (55)</summary>
 
 | Game | Screen |
 |---|---|
 | .hack (PlayStation 2) | *Party*: play time, unlocked servers, each party member's class, level, experience, money, affection and stats, and the items in Elf's Haven. Works with .hack//Infection, Mutation, Outbreak and Quarantine, where each `dhdata` file is one slot. Saves can be `.psu`, `.psv` or memory card files. |
 | .hack//G.U. (PlayStation 2) | *Party*: level, experience, GP, HP, SP, attack, defense and elements for Haseo and everyone who joins the party. Works with Rebirth, Reminisce and Redemption, where each `data` file is one slot. |
 | Burnout Revenge | *Status*: the rank and how much of the game is finished. |
+| Crash Bandicoot: The Wrath of Cortex | *Crash*: lives, Wumpa fruit, and the crystals, gems and relics of every level. |
 | Crash Tag Team Racing | *Status*: coins and Power Crystals. |
 | Dark Cloud | *Adventure*: gilda, HP and defense of the six characters, the bag, the storage and the stats of every weapon. |
 | Dead or Alive 2 (PlayStation 2) | *General*: points, games played, play time and play counts, the unlocked characters and menus, each fighter's unlocked costumes and story completions, and the count of every collection item. USA, Europe and Japan. |
+| Def Jam: Fight for NY | *Status*: money and development points. |
 | Devil May Cry (PlayStation 2) | *Dante*: clear and save counts, character, difficulty, mission, maximum health, red, yellow and blue orbs, the Alastor and Ifrit skills, every mission rank, the secret missions, statistics and combo rankings. Each `SaveData-NN` file is one slot. USA, Europe, Japan and Korea. |
 | Devil May Cry 3 (PlayStation 2) | *Orbs*: red orbs, health, magic, the items carried and the level and experience of every style, for each save slot. The first release and the Special Edition both open. |
 | Dragon Ball Z: Budokai Tenkaichi 2 (PlayStation 2) | *General*: zeni, every unlockable character and form, and the count of every Z-item and Dragon Ball. USA, Europe, Japanese Sparking! NEO and Korean. |
 | Dragon Quest VIII (PlayStation 2) | *Party*: gold coins, bank vault, casino tokens, mini medals, every warp place, each party member's level, experience, HP, MP, stats and skill attributes, the bag and the battle records. USA, Europe and Japan. |
+| Fight Night Round 3 | *Status*: the career's cash. |
 | Final Fantasy X (PlayStation 2) | *Party*: gil, and every character's and aeon's stats, abilities, overdrives and equipment. All 112 item slots, the key items and the Monster Arena. USA, Europe, Japanese and International. |
 | Final Fantasy X-2 (PlayStation 2) | *Gullwings*: gil, item and accessory counts by name, dressphere counts and garment grids, and Yuna, Rikku and Paine's experience, HP / MP, stats and the abilities of every dressphere. USA, Europe, Japanese and International. |
 | Final Fantasy XII (PlayStation 2) | *Party*: gil and clan points, and each character's level, experience, license points, stats and gear. Pick gambits from lists and tick licenses. Every item, weapon, armor, accessory and piece of loot is listed by name with how many you own, and a **Max crafting materials** button sets the loot the bazaar uses. *Magicks*, *Technicks* and *Gambits* can be learned one by one or all at once. The first release and the International Zodiac Job System one. |
@@ -2099,7 +2102,9 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | James Bond 007: Agent Under Fire | *Agent*: for each used slot the current mission, every mission's high score and medal, and the gold and platinum rewards. PlayStation 2 saves open too. |
 | Kingdom Hearts (PlayStation 2) | *Sora*: munny, difficulty, magic levels, the ten party members' level, experience, HP, MP, AP, strength, defense and weapon, and the stock of every item, weapon, accessory, key item and synthesis material. A **Max crafting materials** button sets the synthesis materials to 99, the game's own limit. Original and Final Mix. |
 | Kingdom Hearts II (PlayStation 2) | *Sora*: munny, difficulty, magic levels, drive gauge, summon level, each party member's level, experience, HP, MP and bonuses, and the stock of every item, weapon, armor, accessory, key item and synthesis material. A **Max crafting materials** button sets the synthesis materials to 99, the most the stock holds. USA, Europe, Japan and Final Mix. |
+| Madden NFL 2005, 07, 08 and 09 | *Roster*: every player's ratings, age, years pro, jersey number, height and weight in a roster, franchise or own team, by position. |
 | Marvel vs. Capcom 2 | *Shop*: level, experience, points, and every character, color and stage from the shop. Dreamcast saves (`.vms`, `.dci`) open too. |
+| NCAA Football 06 and 07 | *Roster*: every player's ratings, year, jersey number, height and weight in a roster or dynasty, by position. |
 | Persona 3 (PlayStation 2) | *Protagonist*: yen, level, difficulty and the three social stats. The party's levels, stats, skills and equipment effects, the Personas you carry with their skills, every item, new weapons and armor, and Social Link ranks. Persona 3 FES works too, both The Journey and The Answer. |
 | Persona 4 (PlayStation 2) | *Protagonist*: yen, level, experience, HP, SP and the five social stats. *Personas*: the twelve slots, with level, experience, stats and skills by name. Pick a new Persona for any slot and it arrives as it starts out. *Party*: the friends' levels, HP, SP, stats and skills. *Compendium*, *Social Links* and every item by name. USA and Europe. |
 | Ratchet & Clank: Going Commando | *Ratchet*: bolts, raritanium, experience, weapons with their experience, gadgets, ship upgrades, skill points and Platinum Bolts. |
@@ -2119,8 +2124,10 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | TimeSplitters 2 | *Medals*: every profile's medals in the arcade league and the challenges. |
 | TimeSplitters: Future Perfect | *Medals*: every profile's medals in the challenges and the arcade league. |
 | Tony Hawk's Pro Skater 3 | *Skaters*: the nine stats and stat points of every skater, hidden ones included. |
+| Tony Hawk's Pro Skater 4 | *Skaters*: the money of the career, and every skater's stats and points to spend, hidden skaters included. |
 | Tony Hawk's Underground | *Skaters*: the ten stats of every skater, hidden and made ones included. |
 | Tony Hawk's Underground 2 | *Skaters*: the ten stats of every skater, hidden and made ones included. |
+| X-Men Legends II: Rise of Apocalypse | *Heroes*: the level, stats, skill points and stat points of all 18 heroes. |
 
 </details>
 

@@ -1,0 +1,15 @@
+name = "Def Jam: Fight for NY"
+tab = "Status"
+accent = [200, 60, 50]
+kind = "Def Jam: Fight for NY save"
+markers = []
+subtitle = "The PlayStation 2 save."
+tiles = [
+    ["Money", "/Status/Money/Value"],
+    ["Development points", "/Status/Development points/Value"],
+]
+
+[[tables]]
+title = "Status"
+path = "/Status"
+cols = [["Value", "/Value"]]
