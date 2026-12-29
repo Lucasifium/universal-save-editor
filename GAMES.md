@@ -2148,13 +2148,17 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>Switch</strong> (0)</summary>
-</details>
-<details>
-|---|---|
+<summary><strong>Wii U</strong> (2)</summary>
+
 | Game | Screen |
+|---|---|
 | Splatoon | *Inkling* (`save.dat`): money, level, rank, Super Sea Snails, Octo Valley upgrades and the abilities of every piece of gear you own. |
 | Super Mario 3D World | *Levels* (`GameData.bin`): the Green Stars and stamp of every level. Wii U saves open too, with lives and coins. |
+
+</details>
+
+<details>
+<summary><strong>Switch</strong> (58)</summary>
 
 | Game | Screen |
 |---|---|
