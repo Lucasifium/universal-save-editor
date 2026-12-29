@@ -1,0 +1,36 @@
+name = "DC's Justice League: Cosmic Chaos"
+tab = "Heroes"
+accent = [70, 90, 200]
+markers = ["/game/inventoryChunk/currencies", "/game/inventoryChunk/comicBookPages", "/game/levelAndLocationChunk"]
+subtitle = "PlayerPrefs (.reg). Close the game first."
+tiles = [
+    ["Coins", "/game/inventoryChunk/currencies/coin"],
+    ["Level", "/game/inventoryChunk/level"],
+    ["Experience", "/game/inventoryChunk/xp"],
+]
+
+[[sections]]
+title = "Heroes"
+rows = [
+    ["Level", "/game/inventoryChunk/level"],
+    ["Experience", "/game/inventoryChunk/xp"],
+]
+
+[[lists]]
+title = "Resources"
+path = "/game/inventoryChunk/currencies"
+shape = "map"
+names = [
+    ["coin", "Coins"],
+    ["potion", "Potions"],
+    ["comicpage", "Comic pages"],
+    ["shellcracked", "Cracked shells"],
+    ["shellpolished", "Polished shells"],
+    ["shelllarge", "Large shells"],
+    ["seaglasscracked", "Cracked sea glass"],
+    ["seaglasspolished", "Polished sea glass"],
+    ["seaglasslarge", "Large sea glass"],
+    ["pearlcracked", "Cracked pearls"],
+    ["pearlpolished", "Polished pearls"],
+    ["pearllarge", "Large pearls"],
+]

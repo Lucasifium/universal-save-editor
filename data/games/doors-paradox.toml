@@ -1,0 +1,16 @@
+name = "Doors: Paradox"
+tab = "Progress"
+accent = [160, 100, 200]
+kind = ".NET BinaryFormatter (GameData)"
+markers = ["/lastCompleteLevel", "/redGems", "/blueGems"]
+subtitle = "doorsparadoxlive.dat. Close the game first."
+tiles = [
+    ["Last finished level", "/lastCompleteLevel"],
+]
+
+[[sections]]
+title = "Progress"
+rows = [
+    ["Last finished level", "/lastCompleteLevel"],
+    ["Last unlocked scroll", "/lastUnlockedScrollId"],
+]

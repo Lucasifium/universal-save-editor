@@ -1,0 +1,19 @@
+name = "Contrast"
+tab = "Dawn"
+accent = [200, 170, 90]
+kind = "Contrast save"
+markers = ["/Luminaries/Held"]
+subtitle = '''Close the game first.'''
+
+[[sections]]
+title = "Luminaries"
+rows = [
+    ["Held", "/Luminaries/Held"],
+]
+
+[[sections]]
+title = "Abilities"
+rows = [
+    ["Smash dash", "/Abilities/Smash dash"],
+    ["Ghost dash", "/Abilities/Ghost dash"],
+]
