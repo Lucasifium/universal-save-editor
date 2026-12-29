@@ -79416,40 +79416,40 @@ Auto Combo
 = Auto Combo
 
 Slot 1: parts
-= Slot 1: Teile
+= Speicherplatz 1: Teile
 
 Slot 1: condition
-= Slot 1: Zustand
+= Speicherplatz 1: Zustand
 
 Slot 1: podracers
-= Slot 1: Podrenner
+= Speicherplatz 1: Podrenner
 
 Slot 2: parts
-= Slot 2: Teile
+= Speicherplatz 2: Teile
 
 Slot 2: condition
-= Slot 2: Zustand
+= Speicherplatz 2: Zustand
 
 Slot 2: podracers
-= Slot 2: Podrenner
+= Speicherplatz 2: Podrenner
 
 Slot 3: parts
-= Slot 3: Teile
+= Speicherplatz 3: Teile
 
 Slot 3: condition
-= Slot 3: Zustand
+= Speicherplatz 3: Zustand
 
 Slot 3: podracers
-= Slot 3: Podrenner
+= Speicherplatz 3: Podrenner
 
 Slot 4: parts
-= Slot 4: Teile
+= Speicherplatz 4: Teile
 
 Slot 4: condition
-= Slot 4: Zustand
+= Speicherplatz 4: Zustand
 
 Slot 4: podracers
-= Slot 4: Podrenner
+= Speicherplatz 4: Podrenner
 
 Game screen: money, level and experience, items
 = Spielansicht: Geld, Level und Erfahrung, Gegenstände

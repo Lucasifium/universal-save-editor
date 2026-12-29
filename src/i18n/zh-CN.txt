@@ -79412,40 +79412,40 @@ Auto Combo
 = Auto Combo
 
 Slot 1: parts
-= 槽位1：零件
+= 存档位 1：零件
 
 Slot 1: condition
-= 槽位1：状况
+= 存档位 1：状况
 
 Slot 1: podracers
-= 槽位1：飞梭赛车
+= 存档位 1：飞梭赛车
 
 Slot 2: parts
-= 槽位2：零件
+= 存档位 2：零件
 
 Slot 2: condition
-= 槽位2：状况
+= 存档位 2：状况
 
 Slot 2: podracers
-= 槽位2：飞梭赛车
+= 存档位 2：飞梭赛车
 
 Slot 3: parts
-= 槽位3：零件
+= 存档位 3：零件
 
 Slot 3: condition
-= 槽位3：状况
+= 存档位 3：状况
 
 Slot 3: podracers
-= 槽位3：飞梭赛车
+= 存档位 3：飞梭赛车
 
 Slot 4: parts
-= 槽位4：零件
+= 存档位 4：零件
 
 Slot 4: condition
-= 槽位4：状况
+= 存档位 4：状况
 
 Slot 4: podracers
-= 槽位4：飞梭赛车
+= 存档位 4：飞梭赛车
 
 Game screen: money, level and experience, items
 = 游戏界面：金钱、等级和经验、物品

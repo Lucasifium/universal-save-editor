@@ -15,6 +15,7 @@
 //!   and counted from the start of the file, is 0. A last `|u16` or `|u8` reads less.
 //! - `!copy|2000|400`: a second copy of the save's (or slot's) first 0x400 bytes, 0x2000 bytes on.
 //!   A copy that was the same before an edit is the same after it.
+//! - `!game`: played without an emulator, so the note says to close the game.
 //! - `!mask|5a`: every byte is kept combined (XOR) with 0x5a. Checks and checksums go by the bytes
 //!   in the file, values by what they stand for.
 //! - `!minus|bf`: the same for a save whose bytes are kept as 0xbf minus what they stand for.
@@ -389,6 +390,7 @@ impl Table {
                 }
                 "le" => checks.push(Check::Le { at: h(1)?, size: size(2)?, max: n(3)? as u64, stride: h(4).unwrap_or(1), count: n(5).unwrap_or(1) }),
                 "not" => checks.push(Check::Not(h(1)?, size(2)?)),
+                "game" => {}
                 "skip" => t.skip = h(1)?..h(1)? + h(2)?,
                 "whole" => whole = true,
                 name => {
@@ -641,7 +643,7 @@ fn parse(d: &[u8], parts: &Found) -> Result<TreeDoc, String> {
         }
     }
     // A masked or scrambled file gets its checksums once it is that again.
-    Ok(b.finish(main.kind, if main.mask == Mask::None && main.cipher.is_none() { Checksum::Against(fix) } else { Checksum::None }).with_note(crate::i18n::tx("Close the emulator first.")))
+    Ok(b.finish(main.kind, if main.mask == Mask::None && main.cipher.is_none() { Checksum::Against(fix) } else { Checksum::None }).with_note(if main.text.lines().any(|l| l == "!game") { crate::i18n::tx("Close the game first.") } else { crate::i18n::tx("Close the emulator first.") }))
 }
 
 /// New checksums for the slots that had a good one before.
