@@ -13,6 +13,16 @@
 - LEGO Brawls: a screen for player level and stats.
 - RUINER: a screen for kills, deaths, combos and play time.
 - Sinner: Sacrifice for Redemption: a screen for souls and times finished.
+- New screen: King's Quest III: To Heir Is Human (score and everything Gwydion carries).
+- New screen: The Black Cauldron (score and everything Taran carries).
+- New screen: Bloodhound (health, armor, demon energy and ammo).
+- New screen: Two Torn Towers (money, crystals and skill levels).
+- New screen: Train Sim World 3 (driver level and experience, and the experience of every route and train).
+- New screen: Colony Ship (your character's level and experience).
+- New screen: Bionic Bay (unlocked levels, checkpoints and deaths).
+- New screen: Perimeter (campaign progress and difficulty).
+- New screen: SWAT 4 (unlocked career missions).
+- New screen: Claire de Lune (chapter progress).
 - New game: Antioma (health and coins).
 - New game: Bus World (driver level and experience).
 - New game: Cralon (gold, health, courage, level and experience).
@@ -39,6 +49,13 @@
 - New games: 10 Million Pixels, A Juggler's Tale, BIOS, Bright Memory, Cloud Cutter, DC's Justice League: Cosmic Chaos, Deer Hunter: Reloaded, Doors: Paradox, Frontline Zed, Gemini: Heroes Reborn, Hoa, Lego Builder's Journey, Metal Garden, REZ PLZ, Serial Cleaner, Slotbound and The Long Return.
 - New game screens for Antonball Deluxe, Astrea, Clickpocalypse II, Dressmaker, Dustland Delivery, EverSiege, Godzilla: Destroy All Monsters Melee Remastered, Hoop Land, Ikenfell, Invokyr, Pokémon Gamma Emerald, Sonic Project '06, theHunter: Primal, Tidy Up Together and Tunnet, and Bounty of One's gold nuggets.
 - SpongeBob: Battle for Bikini Bottom Rehydrated: a save with no socks yet opens on the game's screen.
+- New game: Overcooked! 2 (scores, stars and level states; the save is decrypted with your Steam ID).
+- New game: Animal Well (health, equipment, eggs, bunnies and figurines).
+- New Switch games: Fire Emblem: Three Houses, Hyrule Warriors: Age of Calamity, The Legend of Zelda: Echoes of Wisdom, Super Mario RPG, Super Mario 3D World (Wii U saves too), Super Mario Party, Mario + Rabbids Kingdom Battle and Sparks of Hope, Pikmin 4, Unicorn Overlord, and Mario Kart World on the Switch 2.
+- New 3DS games: A Link Between Worlds, Tri Force Heroes, Metroid: Samus Returns and Mario & Luigi: Superstar Saga + Bowser's Minions.
+- New Game Boy Advance and DS games: Metroid Fusion, Metroid: Zero Mission, Animal Crossing: Wild World and Dragon Quest IX.
+- New Wii U game: Splatoon.
+- New PlayStation 2 games: Jak and Daxter: The Precursor Legacy, Jak II and Jak 3.
 - Grand Theft Auto V: story saves made after the August 2024 update, and those of the Enhanced version, open.
 - The Witcher 3: saves of a new character, with no skill point spent yet, open.
 - Kingdom Come: Deliverance II: saves from recent patches show Henry's money and items.
