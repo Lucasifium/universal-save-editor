@@ -70251,3 +70251,279 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 
 {0}: bonuses
 = {0}: ボーナス
+
+crocsworld (title id 010025200FC54000). How many levels are finished in each half, which opens the ones after them. Close the game first.
+= crocsworld（タイトルID 010025200FC54000）。前半と後半それぞれのクリア済みステージ数。次のステージの解放に使われます。先にゲームを終了してください。
+
+Levels finished, first set
+= クリア済みステージ（前半）
+
+Levels finished, second set
+= クリア済みステージ（後半）
+
+savedata.sav (title id 0100161011458000). Dragon coins, keys, ropes and potions. Close the game first.
+= savedata.sav（タイトルID 0100161011458000）。ドラゴンコイン、鍵、ロープ、ポーション。先にゲームを終了してください。
+
+Dragon coins
+= ドラゴンコイン
+
+Silver keys
+= 銀の鍵
+
+Master keys
+= マスターキー
+
+Rare keys
+= レアキー
+
+Magic ropes
+= 魔法のロープ
+
+GNFSaveData (title id 010098000D646000). Online ratings and each adventure world’s cleared stages. Close the game first.
+= GNFSaveData（タイトルID 010098000D646000）。オンラインレートと各アドベンチャーワールドのクリア数。先にゲームを終了してください。
+
+Solo rating
+= ソロレート
+
+Pair rating
+= ペアレート
+
+Adventure worlds
+= アドベンチャーワールド
+
+Stages cleared
+= クリア済みステージ
+
+stats.dat (title id 010010200D09A000). Lifetime totals, which count toward the unlocks. Close the game first.
+= stats.dat（タイトルID 010010200D09A000）。累計記録。解放条件に使われます。先にゲームを終了してください。
+
+Heads knocked off
+= 吹き飛ばした頭
+
+Projectiles deflected
+= 弾き返した飛び道具
+
+Projectiles dodged
+= 回避した飛び道具
+
+save<N>.ini (title id 010068700C70A000). Health and spirit. Close the game first.
+= save<N>.ini（タイトルID 010068700C70A000）。体力と霊力。先にゲームを終了してください。
+
+SAVEDATA_CLIMAX_FIGHTERS (title id 0100BDC00A664000). Each rider’s growth points and levels. Close the game first.
+= SAVEDATA_CLIMAX_FIGHTERS（タイトルID 0100BDC00A664000）。各ライダーの育成ポイントとレベル。先にゲームを終了してください。
+
+Growth points
+= 育成ポイント
+
+Defence level
+= 防御レベル
+
+Speed level
+= スピードレベル
+
+Rider {0}
+= ライダー{0}
+
+__PlayerPrefsPayload.json from the Save folder (title id 01003B4014204000). The matter you have to spend. Close the game first.
+= Saveフォルダーの __PlayerPrefsPayload.json（タイトルID 01003B4014204000）。使えるマター。先にゲームを終了してください。
+
+Matter
+= マター
+
+global.save (title id 0100ED100BA3A000). Coins collected and the race totals that unlock parts. Close the game first.
+= global.save（タイトルID 0100ED100BA3A000）。集めたコインと、パーツ解放に使われるレースの累計。先にゲームを終了してください。
+
+Courses built
+= 作成したコース
+
+Boost mushrooms used
+= 使ったキノコ
+
+Red shell hits
+= アカこうらの命中
+
+PlayerSettingsSave (title id 0100EBE00D5B0000). Score and the stars of every championship race. Close the game first.
+= PlayerSettingsSave（タイトルID 0100EBE00D5B0000）。スコアと各チャンピオンシップレースの星。先にゲームを終了してください。
+
+Championships
+= チャンピオンシップ
+
+Race 1 stars
+= レース1の星
+
+Race 2 stars
+= レース2の星
+
+Race 3 stars
+= レース3の星
+
+MorphiesLaw (title id 01005DA003E6E000). Coins, experience and player level. Close the game first.
+= MorphiesLaw（タイトルID 01005DA003E6E000）。コイン、経験値、プレイヤーレベル。先にゲームを終了してください。
+
+lockdown.pro from the game's data\save folder. The missions you have finished, on normal and challenge. Close the game first.
+= ゲームの data\save フォルダーの lockdown.pro。通常とチャレンジでクリアしたミッション。先にゲームを終了してください。
+
+Normal finished
+= 通常クリア
+
+Challenge finished
+= チャレンジクリア
+
+profile.db from the game folder. Lives, score and progress of each player. Close the game first.
+= ゲームフォルダーの profile.db。各プレイヤーの残機、スコア、進行状況。先にゲームを終了してください。
+
+slot_<N>.sunblaze from %USERPROFILE%\AppData\LocalLow\Games From Earth\Sunblaze. Which chapters are open, deaths and finishes. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Games From Earth\Sunblaze の slot_<N>.sunblaze。解放済みのチャプター、ミス数、クリア回数。先にゲームを終了してください。
+
+Cats petted
+= なでた猫
+
+<Steam id>.sav from %LOCALAPPDATA%\SuperMagbot\Saved\SaveGames. Finished levels, bonus collectibles, best times and which worlds are open. Close the game first.
+= %LOCALAPPDATA%\SuperMagbot\Saved\SaveGames の <Steam id>.sav。クリア済みステージ、ボーナス収集物、ベストタイム、解放済みワールド。先にゲームを終了してください。
+
+B-side open
+= Bサイド解放
+
+Bonus found
+= ボーナス取得
+
+Best time (1/100 s)
+= ベストタイム（1/100秒）
+
+TPIRSave.xml from %APPDATA%\LUDIA\TPIR. The first contestant's winnings and records. Close the game first.
+= %APPDATA%\LUDIA\TPIR の TPIRSave.xml。最初の出場者の獲得賞金と記録。先にゲームを終了してください。
+
+Lifetime winnings
+= 生涯獲得賞金
+
+Best show
+= 番組の最高記録
+
+Best season
+= シーズンの最高記録
+
+Shows played
+= 出演した番組
+
+Seasons played
+= 出演したシーズン
+
+SaveSlot<N>.savegame from %USERPROFILE%\AppData\LocalLow\Tiny Roar\XEL. Circuit boards, ammo and crafting materials you already carry. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Tiny Roar\XEL の SaveSlot<N>.savegame。所持している基板、弾薬、クラフト素材。先にゲームを終了してください。
+
+Circuit boards
+= 基板
+
+Money and ammo
+= お金と弾薬
+
+Flamethrower ammo
+= 火炎放射器の燃料
+
+Snare ammo
+= スネアの弾
+
+Rare herbs
+= 珍しいハーブ
+
+Mushrooms
+= キノコ
+
+Fine meat
+= 上質な肉
+
+Cables
+= ケーブル
+
+Golden cables
+= 金のケーブル
+
+Clutter
+= ガラクタ
+
+Broken cores
+= 壊れたコア
+
+Claws
+= 爪
+
+Black powder
+= 黒色火薬
+
+Microchips
+= マイクロチップ
+
+Game screen: circuit boards, ammo and crafting materials
+= ゲーム画面：基板、弾薬、クラフト素材
+
+Game screen: open chapters, deaths and finishes
+= ゲーム画面：解放済みチャプター、ミス数、クリア回数
+
+Game screen: finished levels, bonus collectibles, best times and open worlds
+= ゲーム画面：クリア済みステージ、ボーナス収集物、ベストタイム、解放済みワールド
+
+Game screen: finished missions and completion
+= ゲーム画面：クリア済みミッションと達成率
+
+Game screen: the first contestant's winnings and records
+= ゲーム画面：最初の出場者の賞金と記録
+
+Game screen: lives, score and progress of each player
+= ゲーム画面：各プレイヤーの残機、スコア、進行状況
+
+Game screen: coins, experience and player level
+= ゲーム画面：コイン、経験値、プレイヤーレベル
+
+MorphiesLaw (title id 01005DA003E6E000)
+= MorphiesLaw (title id 01005DA003E6E000)
+
+global.save (title id 0100ED100BA3A000)
+= global.save (title id 0100ED100BA3A000)
+
+Game screen: matter
+= ゲーム画面：マター
+
+Save\__PlayerPrefsPayload.json (title id 01003B4014204000)
+= Save\__PlayerPrefsPayload.json (title id 01003B4014204000)
+
+Game screen: score and championship stars
+= ゲーム画面：スコアとチャンピオンシップの星
+
+PlayerSettingsSave (title id 0100EBE00D5B0000)
+= PlayerSettingsSave (title id 0100EBE00D5B0000)
+
+Game screen: finished levels
+= ゲーム画面：クリア済みステージ
+
+crocsworld (title id 010025200FC54000)
+= crocsworld (title id 010025200FC54000)
+
+Game screen: experience, rank and each rider's growth
+= ゲーム画面：経験値、ランク、各ライダーの育成
+
+SAVEDATA_CLIMAX_FIGHTERS (title id 0100BDC00A664000)
+= SAVEDATA_CLIMAX_FIGHTERS (title id 0100BDC00A664000)
+
+Game screen: online ratings and adventure progress
+= ゲーム画面：オンラインレートとアドベンチャー進行
+
+GNFSaveData (title id 010098000D646000)
+= GNFSaveData (title id 010098000D646000)
+
+Game screen: dragon coins, keys, ropes and potions
+= ゲーム画面：ドラゴンコイン、鍵、ロープ、ポーション
+
+savedata.sav (title id 0100161011458000)
+= savedata.sav (title id 0100161011458000)
+
+Game screen: health and spirit
+= ゲーム画面：体力と霊力
+
+save<N>.ini (title id 010068700C70A000)
+= save<N>.ini (title id 010068700C70A000)
+
+Game screen: lifetime totals
+= ゲーム画面：累計記録
+
+stats.dat (title id 010010200D09A000)
+= stats.dat (title id 010010200D09A000)
