@@ -1,0 +1,128 @@
+1	Warrior
+2	Archer
+3	Wizard
+4	Cleric
+5	Rune Fencer
+6	Knight
+7	Terror Knight
+8	Berserker
+9	Swordmaster
+10	Dragoon
+11	Ninja
+12	Rogue
+13	Fusilier
+14	Beast Tamer
+15	Warlock
+16	Necromancer
+17	Lich
+18	Divine Knight
+19	Hoplite
+20	Juggernaut
+21	Patriarch
+22	Familiar
+27	Cloud Dragon
+28	Earth Dragon
+29	Thunder Dragon
+30	Flood Dragon
+31	Flame Dragon
+32	Frost Dragon
+33	Arc Dragon
+34	Dark Dragon
+35	Hydra
+36	Clay Golem
+37	Stone Golem
+38	Iron Golem
+39	Baldur Golem
+40	Gryphon
+41	Cockatrice
+42	Octopus
+43	Cyclops
+51	Lord
+52	Ranger
+53	Priest
+54	Dark Priest
+55	Princess
+56	Paladin
+57	Astromancer
+58	Vartan
+59	White Knight
+60	Shaman
+61	Wicce
+62	Songstress
+63	Buccaneer
+65	Knight Commander
+72	Death Templar
+73	Dark Bishop
+74	Assassin
+75	Death Knight
+76	Dark Lord
+78	Revenant
+81	Templar
+97	Sorcerer
+98	Fleeing Villager
+101	Vasque Survivor
+102	Hanged Man
+103	Spectre
+111	Gladiator
+112	Blood Hunter
+113	Death Eater
+114	Cenobite
+115	Cannibal
+116	Shadow Knight
+117	Dreadnought
+118	Executioner
+119	Kill Seeker
+120	Crimson Uhlan
+121	Dark Stalker
+122	Grim Reaper
+123	Sniper
+124	Iron Fist
+125	Loremaster
+126	Witch King
+129	Raven
+130	Lich King
+131	Ethereal Vision
+132	Night Crow
+133	Blood Gavial
+134	Gorgon
+135	Uruk
+136	Wight
+137	Wraith
+138	Duinshee
+139	Incubus
+140	Boogeyman
+151	Crystal Dragon
+152	Onyx Dragon
+153	Scylla
+154	Naga
+155	Damasc Golem
+156	Flesh Golem
+157	Hippogryph
+158	Phoenix
+159	Rukh
+160	Basilisk
+161	Kraken
+162	Dagon
+163	Spriggan
+164	Titan
+234	Vija
+235	Enja
+236	Maitreya
+237	Ijana
+238	Chandra
+239	Vayu
+240	Indra
+241	Rakshas
+242	Ahurama
+243	Asurama
+244	Aditi
+245	Saranga
+246	Kandyce
+247	Blackmoor
+248	Sirene
+249	Vainateya
+250	Nathalork
+251	Xolotl
+252	Tlaloc
+253	Ifrit
+254	Lygenstzel

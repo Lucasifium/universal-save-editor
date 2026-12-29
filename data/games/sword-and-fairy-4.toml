@@ -1,0 +1,32 @@
+name = "Sword and Fairy 4"
+tab = "Party"
+accent = [70, 130, 190]
+kind = "Sword and Fairy 4 save"
+markers = ["/Heroes/Yun Tianhe"]
+subtitle = '''A saved game from the game's save folder. Money and the party's levels, experience and health. Close the game first.'''
+tiles = [
+    ["Money", "/Party/Money"],
+]
+
+[[lists]]
+title = "Party"
+path = "/Party"
+shape = "map"
+
+[[tables]]
+title = "Heroes"
+path = "/Heroes"
+cols = [
+    ["Level", "/Level"],
+    ["Experience", "/Experience"],
+    ["HP", "/HP"],
+    ["Max HP", "/Max HP"],
+    ["MP", "/MP"],
+    ["Max MP", "/Max MP"],
+    ["Rage", "/Rage"],
+    ["Attack", "/Attack"],
+    ["Defense", "/Defense"],
+    ["Speed", "/Speed"],
+    ["Spirit", "/Spirit"],
+    ["Luck", "/Luck"],
+]

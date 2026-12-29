@@ -1,0 +1,18 @@
+name = "Albacete Warrior"
+tab = "Player"
+accent = [170, 80, 60]
+kind = ".NET BinaryFormatter (GameData)"
+markers = ["/data_playerScore", "/data_playerHealth", "/data_MostAdvancedLevelUnlocked"]
+subtitle = "The Save.dat file of the game. Health, shields, healing items and score. Close the game first."
+tiles = [
+    ["Score", "/data_playerScore"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Health", "/data_playerHealth"],
+    ["Shields", "/data_playerShields"],
+    ["Healing items", "/data_playerHealingItems"],
+    ["Score", "/data_playerScore"],
+]
