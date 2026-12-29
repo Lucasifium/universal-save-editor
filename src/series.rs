@@ -190,7 +190,7 @@ pub const SERIES: &[Series] = &[
     s("Terminator", &["Terminator"], &[]),
     s("Terraria", &["Terraria"], &[]),
     s("The Banner Saga", &["The Banner Saga"], &["tbs"]),
-    s("The Elder Scrolls", &["The Elder Scrolls", "Skyrim", "Enderal"], &["tes", "elder"]),
+    s("The Elder Scrolls", &["The Elder Scrolls", "An Elder Scrolls Legend", "Skyrim", "Enderal"], &["tes", "elder"]),
     s("The Last of Us", &["The Last of Us"], &["tlou"]),
     s("The Legend of Heroes: Trails", &["The Legend of Heroes", "Trails from Zero", "Trails in the Sky", "Trails to Azure"], &["trails", "kiseki", "loh", "eiyuu"]),
     s("The Legend of Zelda", &["The Legend of Zelda"], &["loz", "tloz", "zelda"]),

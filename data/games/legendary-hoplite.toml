@@ -1,0 +1,32 @@
+name = "Legendary Hoplite"
+tab = "Hoplite"
+accent = [200, 150, 70]
+kind = ".NET BinaryFormatter (GameInfo)"
+markers = ["/ichor", "/playerInfo/heroAttibute"]
+subtitle = '''gamedataFinal from AppData\LocalLow. Coins, ichor, battle spirits, points to spend and attributes. Close the game first.'''
+tiles = [
+    ["Coins", "/coin"],
+    ["Ichor", "/ichor"],
+]
+
+[[sections]]
+title = "Hoplite"
+rows = [
+    ["Coins", "/coin"],
+    ["Ichor", "/ichor"],
+    ["Battle spirits", "/battleSpirits"],
+    ["Level points", "/levelPoint"],
+    ["Free points", "/point"],
+]
+
+[[tables]]
+title = "Attributes"
+path = "/playerInfo/heroAttibute"
+name = []
+names = [["#", "Hero {0}"]]
+cols = [
+    ["Strength", "/HeroAttributeCore+strenght"],
+    ["Agility", "/HeroAttributeCore+agility"],
+    ["Endurance", "/HeroAttributeCore+endurance"],
+    ["Leadership", "/HeroAttributeCore+leadership"],
+]

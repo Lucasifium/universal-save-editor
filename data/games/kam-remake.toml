@@ -1,0 +1,18 @@
+name = "KaM Remake"
+tab = "Campaigns"
+accent = [140, 110, 60]
+kind = "KaM Remake campaigns"
+markers = []
+subtitle = '''Campaigns.dat from <install folder>\Saves. The open missions of both campaigns. Close the game first.'''
+
+[[sections]]
+title = "Campaigns"
+rows = [
+    ["The Shattered Kingdom", "/Campaigns/The Shattered Kingdom"],
+    ["The Peasants Rebellion", "/Campaigns/The Peasants Rebellion"],
+]
+
+[[lists]]
+title = "Other campaigns"
+path = "/Other campaigns"
+shape = "map"

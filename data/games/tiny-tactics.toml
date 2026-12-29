@@ -1,0 +1,17 @@
+name = "Tiny Tactics"
+tab = "Campaign"
+accent = [100, 170, 120]
+kind = ".NET BinaryFormatter (PlayerSaveData)"
+markers = ["/_selectedCampaign/CompletedLevels"]
+subtitle = '''PlayerData.ttd from AppData\LocalLow\Tiny Forge Gaming\Tiny Tactics. The points, lives and challenges of every level. Close the game first.'''
+
+[[tables]]
+title = "Levels"
+path = "/_selectedCampaign/CompletedLevels"
+name = ["/LevelName"]
+cols = [
+    ["Points", "/PointsEarned"],
+    ["Lives", "/LivesWon"],
+    ["Bonus", "/HasBonus"],
+    ["Challenges won", "/HighestChallengeCompleted"],
+]
