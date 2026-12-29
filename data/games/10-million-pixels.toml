@@ -1,0 +1,21 @@
+name = "10 Million Pixels"
+tab = "Ball"
+accent = [60, 150, 230]
+markers = ["/damage", "/recallMaxCapacity", "/piercingDamage", "/lightningRate"]
+subtitle = "ballStats_<colour>.json. Close the game first."
+tiles = [
+    ["Damage", "/damage"],
+    ["Speed", "/speedMult"],
+]
+
+[[sections]]
+title = "Ball"
+rows = [
+    ["Damage", "/damage"],
+    ["Speed", "/speedMult"],
+    ["Recall capacity", "/recallMaxCapacity"],
+    ["Recall cooldown", "/recallCooldown"],
+    ["Piercing damage", "/piercingDamage"],
+    ["Poison damage", "/poisonDamage"],
+    ["Lightning damage", "/lightningDamage"],
+]

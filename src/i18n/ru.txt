@@ -71623,6 +71623,174 @@ save_0.sav, save_1.sav and so on from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, i
 This commander file has a checksum from the game that the editor can't work out again, so it opens for viewing only.
 = В этом файле командира есть контрольная сумма игры, которую редактор не может пересчитать, поэтому его можно только просматривать.
 
+Ball
+= Шар
+
+Recall capacity
+= Вместимость возврата
+
+Recall cooldown
+= Перезарядка возврата
+
+Piercing damage
+= Проникающий урон
+
+Poison damage
+= Урон ядом
+
+Lightning damage
+= Урон молнией
+
+Unlocked chapters
+= Открытые главы
+
+Air combo
+= Воздушное комбо
+
+Extra speed
+= Повышенная скорость
+
+Damage reduction
+= Снижение урона
+
+Last finished level
+= Последний пройденный уровень
+
+Last played level
+= Последний сыгранный уровень
+
+Last unlocked scroll
+= Последний открытый свиток
+
+Levels shown
+= Показанные уровни
+
+Thrust boots
+= Реактивные ботинки
+
+Day levels finished
+= Пройдено дневных уровней
+
+Night levels finished
+= Пройдено ночных уровней
+
+Blood cleaned (%)
+= Убрано крови (%)
+
+Originite
+= Originite
+
+Crystals to spend
+= Кристаллы для трат
+
+Crystals found
+= Найдено кристаллов
+
+Hints used
+= Использовано подсказок
+
+Zones
+= Зоны
+
+ballStats_<colour>.json. Close the game first.
+= ballStats_<colour>.json. Сначала закройте игру.
+
+saveslot.sav. Close the game first.
+= saveslot.sav. Сначала закройте игру.
+
+BIOS_SG<N>.sav. Close the game first.
+= BIOS_SG<N>.sav. Сначала закройте игру.
+
+VRSave.sav. Close the game first.
+= VRSave.sav. Сначала закройте игру.
+
+CloudCutter.sav. Close the game first.
+= CloudCutter.sav. Сначала закройте игру.
+
+PlayerPrefs (.reg). Close the game first.
+= PlayerPrefs (.reg). Сначала закройте игру.
+
+PlayerState.dat. Close the game first.
+= PlayerState.dat. Сначала закройте игру.
+
+doorsparadoxlive.dat. Close the game first.
+= doorsparadoxlive.dat. Сначала закройте игру.
+
+SaveData.sav. Close the game first.
+= SaveData.sav. Сначала закройте игру.
+
+Traveler.sav. Close the game first.
+= Traveler.sav. Сначала закройте игру.
+
+PlayerProgress_BossId<N>.dat. Close the game first.
+= PlayerProgress_BossId<N>.dat. Сначала закройте игру.
+
+userdata/<account>/1544360/remote/0. Close the game first.
+= userdata/<account>/1544360/remote/0. Сначала закройте игру.
+
+save.sav. Close the game first.
+= save.sav. Сначала закройте игру.
+
+saveFileOneRef.dat. Close the game first.
+= saveFileOneRef.dat. Сначала закройте игру.
+
+data.sav. Close the game first.
+= data.sav. Сначала закройте игру.
+
+save_fallback.dat. Close the game first.
+= save_fallback.dat. Сначала закройте игру.
+
+game_data.txt. Close the game first.
+= game_data.txt. Сначала закройте игру.
+
+Game screen: each ball's damage, speed and recall
+= Экран игры: урон, скорость и возврат каждого шара
+
+Game screen: the chapter and the chapters unlocked
+= Экран игры: глава и открытые главы
+
+Game screen: level, experience and kill counts
+= Экран игры: уровень, опыт и число убийств
+
+Game screen: ammo and skills
+= Экран игры: боеприпасы и навыки
+
+Game screen: the level reached and unlocked ships
+= Экран игры: достигнутый уровень и открытые корабли
+
+Game screen: coins, crafting resources, level and experience
+= Экран игры: монеты, материалы, уровень и опыт
+
+Game screen: the last finished level and scroll
+= Экран игры: последний пройденный уровень и свиток
+
+Game screen: grenades and the area reached
+= Экран игры: гранаты и достигнутая область
+
+Game screen: health, act and chapter
+= Экран игры: здоровье, акт и глава
+
+Game screen: butterflies collected
+= Экран игры: собранные бабочки
+
+Game screen: the current level and the levels shown
+= Экран игры: текущий уровень и показанные уровни
+
+Game screen: ammo, medkits, grenades, weapons and chapters
+= Экран игры: боеприпасы, аптечки, гранаты, оружие и главы
+
+Game screen: finished levels, secrets and deaths
+= Экран игры: пройденные уровни, секреты и смерти
+
+Game screen: finished day and night levels and each level's state
+= Экран игры: пройденные дневные и ночные уровни и состояние каждого уровня
+
+Game screen: Originite and runs played
+= Экран игры: Originite и число забегов
+
+Game screen: crystals and deaths, in total and by zone
+= Экран игры: кристаллы и смерти, всего и по зонам
+
 Drinks
 = Напитки
 

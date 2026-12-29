@@ -71627,6 +71627,174 @@ save_0.sav, save_1.sav and so on from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, i
 This commander file has a checksum from the game that the editor can't work out again, so it opens for viewing only.
 = Ten plik dowódcy zawiera sumę kontrolną gry, której edytor nie potrafi obliczyć na nowo, więc można go tylko przeglądać.
 
+Ball
+= Kula
+
+Recall capacity
+= Pojemność przywołania
+
+Recall cooldown
+= Odnowienie przywołania
+
+Piercing damage
+= Obrażenia przebijające
+
+Poison damage
+= Obrażenia od trucizny
+
+Lightning damage
+= Obrażenia od błyskawic
+
+Unlocked chapters
+= Odblokowane rozdziały
+
+Air combo
+= Kombo w powietrzu
+
+Extra speed
+= Dodatkowa szybkość
+
+Damage reduction
+= Redukcja obrażeń
+
+Last finished level
+= Ostatni ukończony poziom
+
+Last played level
+= Ostatnio grany poziom
+
+Last unlocked scroll
+= Ostatni odblokowany zwój
+
+Levels shown
+= Widoczne poziomy
+
+Thrust boots
+= Buty odrzutowe
+
+Day levels finished
+= Ukończone poziomy dzienne
+
+Night levels finished
+= Ukończone poziomy nocne
+
+Blood cleaned (%)
+= Usunięta krew (%)
+
+Originite
+= Originite
+
+Crystals to spend
+= Kryształy do wydania
+
+Crystals found
+= Znalezione kryształy
+
+Hints used
+= Użyte podpowiedzi
+
+Zones
+= Strefy
+
+ballStats_<colour>.json. Close the game first.
+= ballStats_<colour>.json. Najpierw zamknij grę.
+
+saveslot.sav. Close the game first.
+= saveslot.sav. Najpierw zamknij grę.
+
+BIOS_SG<N>.sav. Close the game first.
+= BIOS_SG<N>.sav. Najpierw zamknij grę.
+
+VRSave.sav. Close the game first.
+= VRSave.sav. Najpierw zamknij grę.
+
+CloudCutter.sav. Close the game first.
+= CloudCutter.sav. Najpierw zamknij grę.
+
+PlayerPrefs (.reg). Close the game first.
+= PlayerPrefs (.reg). Najpierw zamknij grę.
+
+PlayerState.dat. Close the game first.
+= PlayerState.dat. Najpierw zamknij grę.
+
+doorsparadoxlive.dat. Close the game first.
+= doorsparadoxlive.dat. Najpierw zamknij grę.
+
+SaveData.sav. Close the game first.
+= SaveData.sav. Najpierw zamknij grę.
+
+Traveler.sav. Close the game first.
+= Traveler.sav. Najpierw zamknij grę.
+
+PlayerProgress_BossId<N>.dat. Close the game first.
+= PlayerProgress_BossId<N>.dat. Najpierw zamknij grę.
+
+userdata/<account>/1544360/remote/0. Close the game first.
+= userdata/<account>/1544360/remote/0. Najpierw zamknij grę.
+
+save.sav. Close the game first.
+= save.sav. Najpierw zamknij grę.
+
+saveFileOneRef.dat. Close the game first.
+= saveFileOneRef.dat. Najpierw zamknij grę.
+
+data.sav. Close the game first.
+= data.sav. Najpierw zamknij grę.
+
+save_fallback.dat. Close the game first.
+= save_fallback.dat. Najpierw zamknij grę.
+
+game_data.txt. Close the game first.
+= game_data.txt. Najpierw zamknij grę.
+
+Game screen: each ball's damage, speed and recall
+= Ekran gry: obrażenia, szybkość i przywoływanie każdej kuli
+
+Game screen: the chapter and the chapters unlocked
+= Ekran gry: rozdział i odblokowane rozdziały
+
+Game screen: level, experience and kill counts
+= Ekran gry: poziom, doświadczenie i liczba zabójstw
+
+Game screen: ammo and skills
+= Ekran gry: amunicja i umiejętności
+
+Game screen: the level reached and unlocked ships
+= Ekran gry: osiągnięty poziom i odblokowane statki
+
+Game screen: coins, crafting resources, level and experience
+= Ekran gry: monety, surowce do wytwarzania, poziom i doświadczenie
+
+Game screen: the last finished level and scroll
+= Ekran gry: ostatni ukończony poziom i zwój
+
+Game screen: grenades and the area reached
+= Ekran gry: granaty i osiągnięty obszar
+
+Game screen: health, act and chapter
+= Ekran gry: zdrowie, akt i rozdział
+
+Game screen: butterflies collected
+= Ekran gry: zebrane motyle
+
+Game screen: the current level and the levels shown
+= Ekran gry: bieżący poziom i widoczne poziomy
+
+Game screen: ammo, medkits, grenades, weapons and chapters
+= Ekran gry: amunicja, apteczki, granaty, broń i rozdziały
+
+Game screen: finished levels, secrets and deaths
+= Ekran gry: ukończone poziomy, sekrety i zgony
+
+Game screen: finished day and night levels and each level's state
+= Ekran gry: ukończone poziomy dzienne i nocne oraz stan każdego poziomu
+
+Game screen: Originite and runs played
+= Ekran gry: Originite i rozegrane podejścia
+
+Game screen: crystals and deaths, in total and by zone
+= Ekran gry: kryształy i zgony, łącznie i według stref
+
 Drinks
 = Napoje
 

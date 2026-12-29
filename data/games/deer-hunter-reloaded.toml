@@ -1,0 +1,19 @@
+name = "Deer Hunter: Reloaded"
+tab = "Hunter"
+accent = [130, 120, 60]
+kind = ".NET BinaryFormatter (PlayerStateSaveData)"
+markers = ["/Wallet/CurrentQuantity", "/Level/CurrentExp", "/Mastery"]
+subtitle = "PlayerState.dat. Close the game first."
+tiles = [
+    ["Money", "/Wallet/CurrentQuantity"],
+    ["Level", "/Level/Current"],
+]
+
+[[sections]]
+title = "Hunter"
+rows = [
+    ["Money", "/Wallet/CurrentQuantity"],
+    ["Total earned", "/Wallet/TotalEarned"],
+    ["Level", "/Level/Current"],
+    ["Experience", "/Level/CurrentExp"],
+]

@@ -1,0 +1,27 @@
+name = "The Long Return"
+tab = "Progress"
+accent = [90, 170, 160]
+markers = ["/currency", "/amountOfCrystalsCollectedTotal", "/zoneObjects"]
+subtitle = "game_data.txt. Close the game first."
+tiles = [
+    ["Crystals to spend", "/currency"],
+    ["Crystals found", "/amountOfCrystalsCollectedTotal"],
+]
+
+[[sections]]
+title = "Progress"
+rows = [
+    ["Crystals to spend", "/currency"],
+    ["Crystals found", "/amountOfCrystalsCollectedTotal"],
+    ["Deaths", "/deathsTotal"],
+    ["Hints used", "/hintsTotal"],
+]
+
+[[tables]]
+title = "Zones"
+path = "/zoneObjects"
+name = ["/name"]
+cols = [
+    ["Crystals found", "/amountOfCrystalsCollected"],
+    ["Deaths", "/amountOfDeaths"],
+]
