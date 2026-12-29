@@ -1,0 +1,28 @@
+!kind|Dragon Warrior save
+!size|2000
+!slots|140|3|68
+!is|1a|c8c8c8c8
+!not|17|u8
+!copy|20|20|9
+!crc16b|0|1e|1e
+@item|0=Empty|1=Torch|2=Fairy Water|3=Wings|4=Dragon's Scale|5=Fairy Flute|6=Fighter's Ring|7=Erdrick's Token|8=Gwaelin's Love|9=Cursed Belt|10=Silver Harp|11=Death Necklace|12=Stones of Sunlight|13=Staff of Rain|14=Rainbow Drop
+@weapon|0=None|1=Bamboo Pole|2=Club|3=Copper Sword|4=Hand Axe|5=Broad Sword|6=Flame Sword|7=Erdrick's Sword
+@armor|0=None|1=Clothes|2=Leather Armor|3=Chain Mail|4=Half Plate|5=Full Plate|6=Magic Armor|7=Erdrick's Armor
+@shield|0=None|1=Small Shield|2=Large Shield|3=Silver Shield
+General>Gold|2|u16|0..65535
+General>Experience|0|u16|0..65535
+General>HP|17|u8|1..255
+General>MP|18|u8|0..255
+General>Herbs|9|u8|0..6
+General>Magic keys|8|u8|0..6
+Equipment>Weapon|a|u8:5:3|@weapon
+Equipment>Armor|a|u8:2:3|@armor
+Equipment>Shield|a|u8:0:2|@shield
+Items>Item 1|4|u8:0:4|@item
+Items>Item 2|4|u8:4:4|@item
+Items>Item 3|5|u8:0:4|@item
+Items>Item 4|5|u8:4:4|@item
+Items>Item 5|6|u8:0:4|@item
+Items>Item 6|6|u8:4:4|@item
+Items>Item 7|7|u8:0:4|@item
+Items>Item 8|7|u8:4:4|@item

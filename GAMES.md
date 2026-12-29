@@ -2220,7 +2220,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 **Console games**, grouped by console (emulator, memory card and decrypted console saves):
 
 <details>
-<summary><strong>PlayStation</strong> (71)</summary>
+<summary><strong>PlayStation</strong> (73)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2228,6 +2228,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Armored Core | *Raven*: credits. |
 | Armored Core: Master of Arena | *Raven*: credits. |
 | Armored Core: Project Phantasma | *Pilot*: credits. |
+| Azure Dreams | *Koh*: money. |
 | Breath of Fire III (PlayStation) | *Party*: zenny, the level, HP, AP, stats, equipment and master of all eight characters, and the items, weapons, armor and accessories. |
 | Castlevania: Symphony of the Night | *Alucard*: level, experience, HP, MP, hearts, the four stats, gold, kills, play time, subweapon, equipped gear, every relic, form and familiar card, spells, familiar levels, warp rooms, and the count of every weapon, shield, armor, accessory and potion. Memory card saves (`.mcs`, `.psx` or `.psv`). |
 | Chrono Cross (PlayStation) | *Party*: gold, each character's HP, stats and equipment, and every inventory and element slot. USA or Japanese memory card saves. |
@@ -2272,6 +2273,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Resident Evil (PlayStation) | *Survivor*: Chris or Jill, health, poison, ink ribbons used, the eight inventory slots and all 48 item box slots with item and quantity. Director's Cut works too. |
 | Resident Evil 2 (PlayStation and GameCube) | *Survivor*: health, the inventory and all 64 item box slots with item and quantity, for Leon, Claire and the extra modes. |
 | Resident Evil 3: Nemesis (PlayStation and GameCube) | *Survivors*: health, and the inventory and 64 item box slots of Jill and Carlos with item and quantity. |
+| Resident Evil Survivor | *Items*: the weapons and ammunition carried. |
 | SaGa Frontier (PlayStation) | *SaGa*: Your credits, the HP, LP, WP, JP, stats and equipment of every character, and the items in the bag. |
 | SaGa Frontier 2 (PlayStation) | *SaGa*: Your chips, the HP, LP, WP, SP, crowns, skill levels, equipment and arts of every character, and all 64 item places. |
 | Silent Hill (PlayStation) | *Slots*: the options and unlocked endings, and for every save slot in the file the difficulty, health, save and continue counts, shooting statistics and the whole inventory with item and quantity. |
@@ -2544,10 +2546,13 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>NES</strong> (3)</summary>
+<summary><strong>NES</strong> (6)</summary>
 
 | Game | Screen |
 |---|---|
+| Doraemon: The Revenge of Giga Zombie | *Party*: gold and every character's level and HP. |
+| Dragon Warrior | *Hero*: gold, experience, HP, MP, herbs, keys, items and equipment. |
+| Dragon Warrior II | *Party*: every character's level, HP, MP, stats and items. |
 | Final Fantasy | Gil, orbs, ship and airship, items and key items, and every hero's class, level, HP, stats, weapons, armor, spells and spell charges. |
 | Kirby's Adventure | Every door, switch and cleared level, for all three slots. The completion rate follows. |
 | Zelda II: The Adventure of Link | *Link*: levels, containers, spells, items, and sword techniques. |
@@ -2555,24 +2560,31 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>SNES</strong> (15)</summary>
+<summary><strong>SNES</strong> (22)</summary>
 
 | Game | Screen |
 |---|---|
 | ActRaiser | Level, lives, HP, the angel's HP and SP, magic and scrolls, the items carried, the best score of every act, and Professional Mode. |
+| Breath of Fire | *Party*: gold and every character's level, HP and AP. |
 | Chrono Trigger (SNES, emulator `.srm` saves) | *Slots*: gold and silver points, each character's experience, tech points, HP, MP, base stats and equipment. |
 | Donkey Kong Country | Who finished each level first, every bonus room and where the Kongs stand on the map, for all three slots and both players. The completion rate is counted again. |
 | Donkey Kong Country 2 | Kremkoins, every bonus room and Hero's Coin, for all three slots and both players of a contest. The completion rate and the coin count are worked out again. |
 | Donkey Kong Country 3 | DK Coins, Bear Coins and Bonus Coins, for all three slots and both players of a contest. |
+| EarthBound | *Party*: money, the bank and every character's level, HP, PP and stats. |
 | Final Fantasy VI (SNES, emulator `.srm` saves) | *Slots*: gil, steps and play time, every party member's level, HP, MP, experience, stats, esper and equipment, and the inventory's items and quantities. |
+| Lagoon | *Hero*: gold, level, experience, HP, MP, strength and defense. |
 | Mystic Quest (SNES, emulator `.srm` saves) | *Slots*: money, and the hero's and partner's level, experience, HP and spell charges. |
+| Secret of Evermore | *Party*: all four currencies, every character's level, experience and HP, items, weapons, alchemy, charms, and a Max crafting materials button for the ingredients. |
 | Secret of Mana (SNES, emulator `.srm` saves) | *Slots*: money, each hero's level, experience, HP and MP, and weapon and spirit levels. |
+| Secret of the Stars | *Party*: gold and every character's level, HP and MP. |
+| Soul Blazer | *Hero*: gems and HP. |
 | Super Mario Kart | The cups won in 50cc, 100cc and 150cc, and the best times of all twenty tracks with their drivers. |
 | Super Mario RPG: Legend of the Seven Stars | *Slots* (SNES emulator `.srm` or `.sav` saves): coins, frog coins, flower points and Star Pieces, and every party member's level, experience, HP and stats. |
 | Super Mario World | *Mario* (`.srm`): the exits found and the four switch palaces of every slot. |
 | Super Mario World 2: Yoshi's Island | *Yoshi*: your lives, and the score of every level and whether it is finished. |
 | Super Metroid | *Samus A / B / C* (SNES emulator `.srm` saves): energy and reserve tanks, missiles, super missiles, power bombs, play time, and the beams, suits and boots she has and has equipped. |
 | Super Punch-Out!! | The last opponent beaten, wins and losses, each circuit's score, and the best time against all sixteen boxers, for all eight slots. |
+| Terranigma | *Ark*: gems, level, HP, strength, defense and luck. |
 | The Legend of Zelda: A Link to the Past | *Slots* (SNES emulator `.srm` saves): hearts, magic, rupees, bombs and arrows with their capacity upgrades, the sword, shield, tunic and every item, and the four bottles. |
 
 </details>
@@ -2893,14 +2905,16 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>Nintendo DS</strong> (28)</summary>
+<summary><strong>Nintendo DS</strong> (31)</summary>
 
 | Game | Screen |
 |---|---|
 | Animal Crossing: Wild World | *Town* (`.sav`): the wallet, savings, Nook Points and pockets of every resident, the home loan, donations and how much each neighbor likes you. American and European saves. |
+| Blue Dragon: Awakened Shadow | *Party*: gold. |
 | Castlevania: Dawn of Sorrow | *Slots* (`.sav`, DeSmuME `.dsv` or Action Replay `.duc`): difficulty, level, experience, gold, HP, MP, and the souls and gear of both equipment sets. *Souls* (up to 9 each), *Inventory* by name, abilities, warp rooms and the extra modes. |
 | Castlevania: Order of Ecclesia | *Slots* (`.sav`, DeSmuME `.dsv` or Action Replay `.duc`): level with its experience, gold, HP, MP, hearts, the glyphs of all four sets and what is worn. Every glyph and relic, the *Inventory* by name and the extra modes. |
 | Castlevania: Portrait of Ruin | *Slots* (`.sav`, DeSmuME `.dsv` or Action Replay `.duc`): level with its experience, gold, HP, MP and the gear of Jonathan and Charlotte. *Inventory* by name, every skill and relic, the points toward mastering a skill and the extra modes. |
+| Dragon Quest IV: Chapters of the Chosen | *Characters*: every character's level, HP and MP. |
 | Dragon Quest IX: Sentinels of the Starry Skies | *Party* (`.sav`): gold, the bank, mini medals, everyone's skill points to spend, and how many of each item, weapon and piece of armor the bag holds. |
 | Dragon Quest V | *Characters*: gold, casino tokens, stats, and items in the bag. |
 | Dragon Quest VI | *Party* (`.sav` or DeSmuME `.dsv`): gold, the bank, and the experience, HP and MP of each character in every slot |
@@ -2908,6 +2922,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Final Fantasy: The 4 Heroes of Light | *Party*: gil, gems and each hero's HP, experience, AP and stats. |
 | Kingdom Hearts 358/2 Days | *Status*: munny, heart points and the crown and Nobody symbols. |
 | Kingdom Hearts Re:coded | *Status*: munny and Bug:Removers. |
+| Lost in Blue | *Survivors*: both survivors' health, stamina, water and food. |
 | LostMagic | *Monsters*: the monsters' levels and experience and the items they carry. |
 | Mario & Luigi: Bowser's Inside Story | *Stats*: coins, items, gear, and the level, experience and stats of Mario, Luigi and Bowser. |
 | Mario & Luigi: Partners in Time | *Status*: coins, stats, items, Bros. Items, clothing and badges, for each slot. |

@@ -1,0 +1,19 @@
+name = "Lagoon (SNES, emulator saves)"
+tab = "Hero"
+accent = [40, 120, 130]
+kind = "Lagoon save"
+markers = ["/General/Gold"]
+subtitle = "A Super Nintendo save from an emulator or a cartridge."
+tiles = [["Gold", "/General/Gold"]]
+
+[[sections]]
+title = "General"
+rows = [
+    ["Gold", "/General/Gold"],
+    ["Level", "/General/Level"],
+    ["Experience", "/General/Experience"],
+    ["HP", "/General/HP"],
+    ["MP", "/General/MP"],
+    ["Strength", "/General/Strength"],
+    ["Defense", "/General/Defense"],
+]

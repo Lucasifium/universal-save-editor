@@ -80901,6 +80901,126 @@ Anti-magic
 Anti-fire
 = 炎防御
 
+Game screen: gold and every character's level, HP and AP
+= ゲーム画面: ゴールド、全キャラクターのレベル、HP、AP
+
+Game screen: gold and every character's level and HP
+= ゲーム画面: ゴールド、全キャラクターのレベル、HP
+
+Game screen: every character's level, HP and MP
+= ゲーム画面: 全キャラクターのレベル、HP、MP
+
+Game screen: gold and every character's level, HP and MP
+= ゲーム画面: ゴールド、全キャラクターのレベル、HP、MP
+
+Game screen: gold, experience, HP, MP, herbs, keys, items and equipment
+= ゲーム画面: ゴールド、経験値、HP、MP、やくそう、鍵、アイテム、装備
+
+Game screen: every character's level, HP, MP, stats and items
+= ゲーム画面: 全キャラクターのレベル、HP、MP、能力値、アイテム
+
+Game screen: money, the bank and every character's level, HP, PP and stats
+= ゲーム画面: お金、預金、全キャラクターのレベル、HP、PP、能力値
+
+Game screen: gold, level, experience, HP, MP, strength and defense
+= ゲーム画面: ゴールド、レベル、経験値、HP、MP、ちから、防御
+
+Game screen: both survivors' health, stamina, water and food
+= ゲーム画面: 2人の生存者の体力、スタミナ、水分、満腹度
+
+Game screen: all four currencies, every character's level, experience and HP, items, weapons, alchemy, charms, and a Max crafting materials button for the ingredients
+= ゲーム画面: 4種類の通貨、全キャラクターのレベル、経験値、HP、アイテム、武器、錬金術、お守り、すべての材料を最大にするボタン
+
+Game screen: gems and HP
+= ゲーム画面: ジェム、HP
+
+Game screen: gems, level, HP, strength, defense and luck
+= ゲーム画面: ジェム、レベル、HP、ちから、防御、運
+
+Game screen: the weapons and ammunition carried
+= ゲーム画面: 所持している武器と弾薬
+
+A Super Nintendo save from an emulator or a cartridge.
+= エミュレーターまたはカートリッジのスーパーファミコンのセーブデータ。
+
+A NES save from an emulator or a cartridge.
+= エミュレーターまたはカートリッジのファミコンのセーブデータ。
+
+Slot 1: ingredients
+= スロット 1: 材料
+
+Slot 1: alchemy
+= スロット 1: 錬金術
+
+Slot 1: charms
+= スロット 1: お守り
+
+Slot 1: hero items
+= スロット 1: 勇者のアイテム
+
+Slot 1: prince items
+= スロット 1: 王子のアイテム
+
+Slot 1: princess items
+= スロット 1: 王女のアイテム
+
+Slot 2: ingredients
+= スロット 2: 材料
+
+Slot 2: alchemy
+= スロット 2: 錬金術
+
+Slot 2: charms
+= スロット 2: お守り
+
+Slot 2: hero items
+= スロット 2: 勇者のアイテム
+
+Slot 2: prince items
+= スロット 2: 王子のアイテム
+
+Slot 2: princess items
+= スロット 2: 王女のアイテム
+
+Slot 3: ingredients
+= スロット 3: 材料
+
+Slot 3: alchemy
+= スロット 3: 錬金術
+
+Slot 3: charms
+= スロット 3: お守り
+
+Slot 3: hero items
+= スロット 3: 勇者のアイテム
+
+Slot 3: prince items
+= スロット 3: 王子のアイテム
+
+Slot 3: princess items
+= スロット 3: 王女のアイテム
+
+Slot 4: ingredients
+= スロット 4: 材料
+
+Slot 4: alchemy
+= スロット 4: 錬金術
+
+Slot 4: charms
+= スロット 4: お守り
+
+Magic keys
+= まほうのカギ
+
+Talons
+= タロン
+
+Jewels
+= ジュエル
+
+Raises every alchemy ingredient to 99, the most the game lets you carry.
+= すべての錬金術の材料を、ゲームで持てる上限の99にします。
+
 campaign.mlk. The money of every save slot. Close the game first.
 = campaign.mlk。すべてのセーブスロットの所持金。先にゲームを閉じてください。
 

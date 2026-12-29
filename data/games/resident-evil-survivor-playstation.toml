@@ -1,0 +1,12 @@
+name = "Resident Evil Survivor (PlayStation)"
+tab = "Items"
+accent = [140, 40, 40]
+kind = "Resident Evil Survivor save"
+markers = ["/Items"]
+subtitle = "The memory card file of an emulator, or one save taken from it."
+
+[[tables]]
+title = "Items"
+path = "/Items"
+name = []
+cols = [["Quantity", ""]]

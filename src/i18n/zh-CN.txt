@@ -80896,6 +80896,126 @@ Anti-magic
 Anti-fire
 = 抗火
 
+Game screen: gold and every character's level, HP and AP
+= 游戏界面：金币和每个角色的等级、HP和AP
+
+Game screen: gold and every character's level and HP
+= 游戏界面：金币和每个角色的等级和HP
+
+Game screen: every character's level, HP and MP
+= 游戏界面：每个角色的等级、HP和MP
+
+Game screen: gold and every character's level, HP and MP
+= 游戏界面：金币和每个角色的等级、HP和MP
+
+Game screen: gold, experience, HP, MP, herbs, keys, items and equipment
+= 游戏界面：金币、经验值、HP、MP、药草、钥匙、物品和装备
+
+Game screen: every character's level, HP, MP, stats and items
+= 游戏界面：每个角色的等级、HP、MP、属性和物品
+
+Game screen: money, the bank and every character's level, HP, PP and stats
+= 游戏界面：金钱、银行存款和每个角色的等级、HP、PP和属性
+
+Game screen: gold, level, experience, HP, MP, strength and defense
+= 游戏界面：金币、等级、经验值、HP、MP、力量和防御
+
+Game screen: both survivors' health, stamina, water and food
+= 游戏界面：两名幸存者的生命、耐力、水分和食物
+
+Game screen: all four currencies, every character's level, experience and HP, items, weapons, alchemy, charms, and a Max crafting materials button for the ingredients
+= 游戏界面：全部四种货币、每个角色的等级、经验值和HP、物品、武器、炼金术、护符和将所有材料设为上限的按钮
+
+Game screen: gems and HP
+= 游戏界面：宝石和HP
+
+Game screen: gems, level, HP, strength, defense and luck
+= 游戏界面：宝石、等级、HP、力量、防御和运气
+
+Game screen: the weapons and ammunition carried
+= 游戏界面：携带的武器和弹药
+
+A Super Nintendo save from an emulator or a cartridge.
+= 来自模拟器或卡带的超级任天堂存档。
+
+A NES save from an emulator or a cartridge.
+= 来自模拟器或卡带的 NES 存档。
+
+Slot 1: ingredients
+= 存档位 1: 材料
+
+Slot 1: alchemy
+= 存档位 1: 炼金术
+
+Slot 1: charms
+= 存档位 1: 护符
+
+Slot 1: hero items
+= 存档位 1: 勇者的物品
+
+Slot 1: prince items
+= 存档位 1: 王子的物品
+
+Slot 1: princess items
+= 存档位 1: 公主的物品
+
+Slot 2: ingredients
+= 存档位 2: 材料
+
+Slot 2: alchemy
+= 存档位 2: 炼金术
+
+Slot 2: charms
+= 存档位 2: 护符
+
+Slot 2: hero items
+= 存档位 2: 勇者的物品
+
+Slot 2: prince items
+= 存档位 2: 王子的物品
+
+Slot 2: princess items
+= 存档位 2: 公主的物品
+
+Slot 3: ingredients
+= 存档位 3: 材料
+
+Slot 3: alchemy
+= 存档位 3: 炼金术
+
+Slot 3: charms
+= 存档位 3: 护符
+
+Slot 3: hero items
+= 存档位 3: 勇者的物品
+
+Slot 3: prince items
+= 存档位 3: 王子的物品
+
+Slot 3: princess items
+= 存档位 3: 公主的物品
+
+Slot 4: ingredients
+= 存档位 4: 材料
+
+Slot 4: alchemy
+= 存档位 4: 炼金术
+
+Slot 4: charms
+= 存档位 4: 护符
+
+Magic keys
+= 魔法钥匙
+
+Talons
+= 爪币
+
+Jewels
+= 珠宝
+
+Raises every alchemy ingredient to 99, the most the game lets you carry.
+= 将每种炼金材料提升到 99，即游戏允许携带的上限。
+
 campaign.mlk. The money of every save slot. Close the game first.
 = campaign.mlk。每个存档位的金钱。请先关闭游戏。
 
