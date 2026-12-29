@@ -79503,6 +79503,195 @@ The save folder on a PlayStation 2 card. Upgrades of the pilot and the three rob
 The save folder on a PlayStation 2 card. The energy of Jen's four demon forms. Close the emulator first.
 = PlayStation 2のメモリーカードのセーブフォルダー。ジェンの4つの魔性フォームのエネルギーを編集できます。先にエミュレーターを閉じてください。
 
+A .vms or .dci file from a Dreamcast memory card. The party's money. Close the emulator first.
+= ドリームキャストのメモリーカードの.vmsまたは.dciファイル。パーティーの所持金を編集できます。先にエミュレーターを閉じてください。
+
+A .vms or .dci file from a Dreamcast memory card. Your driver's money. Close the emulator first.
+= ドリームキャストのメモリーカードの.vmsまたは.dciファイル。ドライバーの所持金を編集できます。先にエミュレーターを閉じてください。
+
+A .vms or .dci file from a Dreamcast memory card. The funds of your army. Close the emulator first.
+= ドリームキャストのメモリーカードの.vmsまたは.dciファイル。部隊の資金を編集できます。先にエミュレーターを閉じてください。
+
+A .vms or .dci file from a Dreamcast memory card. HP, EP, EVP and the six nutrients of your creature. Close the emulator first.
+= ドリームキャストのメモリーカードの.vmsまたは.dciファイル。生物のHP、EP、EVPと6種類の栄養素を編集できます。先にエミュレーターを閉じてください。
+
+A .vms or .dci file from a Dreamcast memory card. Truguts, pit droids, parts and podracers of up to four pilots. Close the emulator first.
+= ドリームキャストのメモリーカードの.vmsまたは.dciファイル。最大4人のパイロットのトゥルーガット、ピットドロイド、パーツ、ポッドレーサーを編集できます。先にエミュレーターを閉じてください。
+
+Game screen: Truguts, pit droids, parts and podracers of up to four pilots
+= ゲーム画面：最大4人のパイロットのトゥルーガット、ピットドロイド、パーツ、ポッドレーサー
+
+Game screen: your driver's money
+= ゲーム画面：ドライバーの所持金
+
+Game screen: funds
+= ゲーム画面：資金
+
+Game screen: your team's cash
+= ゲーム画面：チームの所持金
+
+Game screen: the gems of each file
+= ゲーム画面：各ファイルのジェム
+
+Game screen: money, lives and stats of every fighter
+= ゲーム画面：各ファイターの所持金、残機、能力値
+
+Game screen: your creature's HP, EP, EVP and nutrients
+= ゲーム画面：生物のHP、EP、EVP、栄養素
+
+Game screen: the rank and score of every stage, SOS missions and languages
+= ゲーム画面：各ステージのランクとスコア、SOSミッション、言語
+
+Game screen: rings, levels, skill points, seeds, coins and skills of Sonic, Amy, Knuckles and Tails
+= ゲーム画面：ソニック、エミー、ナックルズ、テイルスのリング、レベル、スキルポイント、種、コイン、スキル
+
+gamedata.sav from %APPDATA%\\SEGA\\SonicFrontiers\\steam\\<Steam id>. Rings, levels, skill points, seeds, coins and skills, also for Amy, Knuckles and Tails in the Final Horizon story. A save from the Switch opens too. Close the game first.
+= %APPDATA%\SEGA\SonicFrontiers\steam\<Steam ID> の gamedata.sav。リング、レベル、スキルポイント、種、コイン、スキルを編集できます。Final Horizon のエミー、ナックルズ、テイルスにも対応。Switch のセーブデータも開けます。先にゲームを閉じてください。
+
+save<n>.sav from %APPDATA%\\Wayforward\\ShantaeSiren. The gems of each file. A save from the Switch opens too. Close the game first.
+= %APPDATA%\Wayforward\ShantaeSiren の save<n>.sav。各ファイルのジェムを編集できます。Switch のセーブデータも開けます。先にゲームを閉じてください。
+
+savedata.xml from <game folder>\\savedata\\<Steam account number>. The rank and score of every stage, SOS missions and languages. Close the game first.
+= <ゲームフォルダー>\savedata\<Steam アカウント番号> の savedata.xml。各ステージのランクとスコア、SOSミッション、言語を編集できます。先にゲームを閉じてください。
+
+savegame_file00.dat, or another numbered file, from a Switch save. Money, lives and stats of every fighter. The last three go by number. Close the game first.
+= Switch のセーブデータの savegame_file00.dat、または別の番号のファイル。各ファイターの所持金、残機、能力値を編集できます。最後の3人は番号で表示されます。先にゲームを閉じてください。
+
+player.dat from the game's save folder on a PlayStation 2 memory card. Your team's cash. Close the emulator first.
+= PlayStation 2のメモリーカードにあるゲームのセーブフォルダーの player.dat。チームの所持金を編集できます。先にエミュレーターを閉じてください。
+
+player.dat in the game's save folder on a PlayStation 2 card
+= PlayStation 2のメモリーカードにあるゲームのセーブフォルダーの player.dat
+
+savegame_file00.dat (title id 0100394011C30000)
+= savegame_file00.dat (タイトルID 0100394011C30000)
+
+Nutrients
+= 栄養素
+
+Calcium
+= カルシウム
+
+SOS missions cleared
+= クリアしたSOSミッション
+
+Languages
+= 言語
+
+Stage records
+= ステージ記録
+
+Ring count
+= リングの数
+
+Ring level
+= リングレベル
+
+Red Seeds of Power
+= 力の赤い種
+
+Blue Seeds of Defense
+= 守りの青い種
+
+Purple Coins
+= 紫コイン
+
+Treasure Tokens
+= お宝トークン
+
+Gold Cards
+= 金のカード
+
+EVP
+= EVP
+
+HC
+= HC
+
+NBIO
+= NBIO
+
+Scott
+= スコット
+
+Kim
+= キム
+
+Stephen Stills
+= スティーヴン・スティルス
+
+Ramona
+= ラモーナ
+
+Cyloop
+= サイループ
+
+Quick Cyloop
+= クイックサイループ
+
+Recovery Smash
+= リカバリースマッシュ
+
+Air Trick
+= エアトリック
+
+Sonic Boom
+= ソニックブーム
+
+Loop Kick
+= ループキック
+
+Spin Slash
+= スピンスラッシュ
+
+Stomp Attack
+= スタンプアタック
+
+Homing Shot
+= ホーミングショット
+
+Cross Slash
+= クロススラッシュ
+
+Auto Combo
+= オートコンボ
+
+Slot 1: parts
+= スロット1：パーツ
+
+Slot 1: condition
+= スロット1：状態
+
+Slot 1: podracers
+= スロット1：ポッドレーサー
+
+Slot 2: parts
+= スロット2：パーツ
+
+Slot 2: condition
+= スロット2：状態
+
+Slot 2: podracers
+= スロット2：ポッドレーサー
+
+Slot 3: parts
+= スロット3：パーツ
+
+Slot 3: condition
+= スロット3：状態
+
+Slot 3: podracers
+= スロット3：ポッドレーサー
+
+Slot 4: parts
+= スロット4：パーツ
+
+Slot 4: condition
+= スロット4：状態
+
+Slot 4: podracers
+= スロット4：ポッドレーサー
+
 Game screen: the Pokédex and the high scores of both tables
 = ゲーム画面：ポケモン図鑑と両方の台のハイスコア
 
@@ -80028,6 +80217,324 @@ inventory.rage in the folder of a save (GAMES-AUTOSAVE, GAMES-RAGE_<number>)
 Game screen: the artifacts you have found, with money and upgrade levels shown
 = ゲーム画面: 見つけたアーティファクト。お金とアップグレードのレベルは表示のみ
 
+Big Renewal Bean
+= Big Renewal Bean
+
+Blue karma
+= 青のカルマ
+
+Blue tickets
+= 青チケット
+
+Blue totem
+= 青のトーテム
+
+Bonuses
+= ボーナス
+
+Canned Power
+= Canned Power
+
+Canned Stamina
+= Canned Stamina
+
+Dark blue tickets
+= 紺チケット
+
+Exp Charm L
+= Exp Charm L
+
+Exp Charm M
+= Exp Charm M
+
+Exp Charm S
+= Exp Charm S
+
+Extra time
+= 延長時間
+
+Fence
+= 柵
+
+Game screen: CP and the day
+= ゲーム画面: CPと日付
+
+Game screen: CP, the day, races, wins and losses
+= ゲーム画面: CP、日付、レース数、勝敗数
+
+Game screen: EXP
+= ゲーム画面: 経験値
+
+Game screen: Zeni, tickets and items
+= ゲーム画面: ゼニー、チケット、アイテム
+
+Game screen: charms, canned food and renewal beans
+= ゲーム画面: チャーム、缶詰、Renewal Bean
+
+Game screen: coins and tokens
+= ゲーム画面: コインとトークン
+
+Game screen: gil, each mirage's experience and the items you own
+= ゲーム画面: ギル、ミラージュごとの経験値、持っているアイテム
+
+Game screen: light rings, experience, and the level of every bonus, totem and part of the ziggurat
+= ゲーム画面: 光のリング、経験値、各ボーナス、トーテム、ジッグラトの各部分のレベル
+
+Game screen: money and the Job Points of every job
+= ゲーム画面: お金と各ジョブのジョブポイント
+
+Game screen: money, and each character's level, EXP and HP
+= ゲーム画面: お金、各キャラクターのレベル、経験値、HP
+
+Game screen: money, karma, and the level, HP and MP of Hayato and Lua
+= ゲーム画面: お金、カルマ、Hayato と Lua のレベル、HP、MP
+
+Game screen: rupees, health, and every treasure and bug with a Max crafting materials button, for each slot
+= ゲーム画面: スロットごとのルピー、体力、すべての宝物と虫（「クラフト素材を最大に」ボタン付き）
+
+Game screen: rupees, health, magic, equipment, ammunition, items, masks, songs and boss remains
+= ゲーム画面: ルピー、体力、魔力、装備、弾薬、アイテム、お面、曲、ボスの亡骸
+
+Game screen: the best scores and times of every level and of the infinite mode
+= ゲーム画面: 各レベルとエンドレスモードのベストスコアとタイム
+
+Game screen: the completed levels, and the weapons, history, letters and research you have found
+= ゲーム画面: クリアしたレベルと、見つけた武器、歴史、手紙、研究
+
+Game screen: the gold of the party
+= ゲーム画面: パーティーの所持金
+
+Game screen: the keys that unlock songs
+= ゲーム画面: 曲を解放する鍵
+
+Game screen: the power level of all seven characters
+= ゲーム画面: 7人のキャラクター全員のパワーレベル
+
+Game screen: weapons, ammunition, medipacks, flares and secrets
+= ゲーム画面: 武器、弾薬、メディパック、フレア、シークレット
+
+Game screen: yen, and each character's level, HP, EP and stats
+= ゲーム画面: 円、各キャラクターのレベル、HP、EP、ステータス
+
+Game screen: yen, and how many you have of every item you hold
+= ゲーム画面: 円と、持っている各アイテムの数
+
+Game screen: your lives, and the score of every level and whether it is finished
+= ゲーム画面: 残機、各コースの得点とクリアしたかどうか
+
+Game screen: your lives, and the score of every level you have finished
+= ゲーム画面: 残機と、クリアした各コースの得点
+
+GameSave.sav (title id 0100FE701475A000)
+= GameSave.sav (title id 0100FE701475A000)
+
+Gold tickets
+= 金チケット
+
+Grappling hooks
+= グラップリングフック
+
+Great Renewal Bean
+= Great Renewal Bean
+
+Great Skill Charm
+= Great Skill Charm
+
+Green totem
+= 緑のトーテム
+
+Guardian Charm L
+= Guardian Charm L
+
+Guardian Charm M
+= Guardian Charm M
+
+Guardian Charm S
+= Guardian Charm S
+
+Hayato
+= Hayato
+
+Health (quarters of a heart)
+= 体力（ハートの4分の1単位）
+
+Hint
+= ヒント
+
+Infinite mode
+= エンドレスモード
+
+Job Points
+= ジョブポイント
+
+Letters
+= 手紙
+
+Light rings
+= 光のリング
+
+Lua
+= Lua
+
+Max health (quarters of a heart)
+= 最大体力（ハートの4分の1単位）
+
+Mirages
+= ミラージュ
+
+MySaveData0 and up (title id 01008A000A404000)
+= MySaveData0以降 (title id 01008A000A404000)
+
+One color
+= 単色
+
+Orange totem
+= オレンジのトーテム
+
+Purple karma
+= 紫のカルマ
+
+Purple totem
+= 紫のトーテム
+
+Red karma
+= 赤のカルマ
+
+Red totem
+= 赤のトーテム
+
+Renewal Bean
+= Renewal Bean
+
+Score 1: seconds
+= スコア1: 秒
+
+Score 2: seconds
+= スコア2: 秒
+
+Score 3: seconds
+= スコア3: 秒
+
+Score 4
+= スコア4
+
+Score 4: seconds
+= スコア4: 秒
+
+Score 5
+= スコア5
+
+Score 5: seconds
+= スコア5: 秒
+
+Searing Torch
+= Searing Torch
+
+Skill Charm
+= Skill Charm
+
+Slot 1: bugs
+= スロット 1: 虫
+
+Slot 1: treasures
+= スロット 1: 宝物
+
+Slot 2: bugs
+= スロット 2: 虫
+
+Slot 2: treasures
+= スロット 2: 宝物
+
+Slot 3: bugs
+= スロット 3: 虫
+
+Slot 3: treasures
+= スロット 3: 宝物
+
+Small Renewal Bean
+= Small Renewal Bean
+
+Super mode
+= スーパーモード
+
+Totems
+= トーテム
+
+UserProfile0 (title id 010033700418A000)
+= UserProfile0 (title id 010033700418A000)
+
+Wave 1
+= ウェーブ1
+
+Wave 1: seconds
+= ウェーブ1: 秒
+
+Wave 2
+= ウェーブ2
+
+Wave 2: seconds
+= ウェーブ2: 秒
+
+Wave 3
+= ウェーブ3
+
+Wave 3: seconds
+= ウェーブ3: 秒
+
+Wave 4
+= ウェーブ4
+
+Wave 4: seconds
+= ウェーブ4: 秒
+
+Wave 5
+= ウェーブ5
+
+Wave 5: seconds
+= ウェーブ5: 秒
+
+White totem
+= 白のトーテム
+
+Wideshot ammo
+= ワイドショット弾
+
+Yellow totem
+= 黄色のトーテム
+
+Ziggurat
+= ジッグラト
+
+backup_slot1.dat (title id 0100DDD0085A4000)
+= backup_slot1.dat (title id 0100DDD0085A4000)
+
+gamedata on Switch (title id 010072000BD32000), gamedata0000.sav on PS Vita
+= Switch版は gamedata (title id 010072000BD32000)、PS Vita版は gamedata0000.sav
+
+playerprefs/intmap (title id 0100A7F002830000)
+= playerprefs/intmap (title id 0100A7F002830000)
+
+save.bin (title id 0100C3300D8C4000)
+= save.bin (title id 0100C3300D8C4000)
+
+save0.bin and up (79,384 bytes)
+= save0.bin以降（79,384 バイト）
+
+save_1.bin and up (title id 0100A9400C9C2000)
+= save_1.bin以降 (title id 0100A9400C9C2000)
+
+save_play_data.dat (title id 0100E5E00C464000)
+= save_play_data.dat (title id 0100E5E00C464000)
+
+savedGame0.xml and up (title id 010048F007ADE000)
+= savedGame0.xml以降 (title id 010048F007ADE000)
+
+systemData (title id 01007AD00013E000)
+= systemData (title id 01007AD00013E000)
+
+wiiking2.sav (title id 01002DA013484000)
+= wiiking2.sav (title id 01002DA013484000)
+
 A PlayStation 2 save, on a memory card or exported as a single file. You can change money, essence, experience, and how many you have of each item.
 = PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：お金、アマハガネのエッセンス、経験値、各アイテムの所持数。
 
@@ -80185,7 +80692,7 @@ Thrust
 = 突き
 
 Club
-= 殴打
+= こん棒
 
 Fight
 = 戦う

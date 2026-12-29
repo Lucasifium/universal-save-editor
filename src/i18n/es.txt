@@ -79500,6 +79500,195 @@ The save folder on a PlayStation 2 card. Upgrades of the pilot and the three rob
 The save folder on a PlayStation 2 card. The energy of Jen's four demon forms. Close the emulator first.
 = La carpeta de la partida en una tarjeta de PlayStation 2. La energía de las cuatro formas demoníacas de Jen. Cierra primero el emulador.
 
+A .vms or .dci file from a Dreamcast memory card. The party's money. Close the emulator first.
+= Un archivo .vms o .dci de una tarjeta de memoria de Dreamcast. El dinero del grupo. Cierra primero el emulador.
+
+A .vms or .dci file from a Dreamcast memory card. Your driver's money. Close the emulator first.
+= Un archivo .vms o .dci de una tarjeta de memoria de Dreamcast. El dinero de tu piloto. Cierra primero el emulador.
+
+A .vms or .dci file from a Dreamcast memory card. The funds of your army. Close the emulator first.
+= Un archivo .vms o .dci de una tarjeta de memoria de Dreamcast. Los fondos de tu ejército. Cierra primero el emulador.
+
+A .vms or .dci file from a Dreamcast memory card. HP, EP, EVP and the six nutrients of your creature. Close the emulator first.
+= Un archivo .vms o .dci de una tarjeta de memoria de Dreamcast. PV, EP, EVP y los seis nutrientes de tu criatura. Cierra primero el emulador.
+
+A .vms or .dci file from a Dreamcast memory card. Truguts, pit droids, parts and podracers of up to four pilots. Close the emulator first.
+= Un archivo .vms o .dci de una tarjeta de memoria de Dreamcast. Truguts, droides de boxes, piezas y vainas de carreras de hasta cuatro pilotos. Cierra primero el emulador.
+
+Game screen: Truguts, pit droids, parts and podracers of up to four pilots
+= Pantalla del juego: Truguts, droides de boxes, piezas y vainas de carreras de hasta cuatro pilotos
+
+Game screen: your driver's money
+= Pantalla del juego: el dinero de tu piloto
+
+Game screen: funds
+= Pantalla del juego: fondos
+
+Game screen: your team's cash
+= Pantalla del juego: el dinero de tu equipo
+
+Game screen: the gems of each file
+= Pantalla del juego: las gemas de cada partida
+
+Game screen: money, lives and stats of every fighter
+= Pantalla del juego: dinero, vidas y atributos de cada luchador
+
+Game screen: your creature's HP, EP, EVP and nutrients
+= Pantalla del juego: PV, EP, EVP y nutrientes de tu criatura
+
+Game screen: the rank and score of every stage, SOS missions and languages
+= Pantalla del juego: el rango y la puntuación de cada fase, las misiones SOS y los idiomas
+
+Game screen: rings, levels, skill points, seeds, coins and skills of Sonic, Amy, Knuckles and Tails
+= Pantalla del juego: anillos, niveles, puntos de habilidad, semillas, monedas y habilidades de Sonic, Amy, Knuckles y Tails
+
+gamedata.sav from %APPDATA%\\SEGA\\SonicFrontiers\\steam\\<Steam id>. Rings, levels, skill points, seeds, coins and skills, also for Amy, Knuckles and Tails in the Final Horizon story. A save from the Switch opens too. Close the game first.
+= gamedata.sav de %APPDATA%\SEGA\SonicFrontiers\steam\<ID de Steam>. Anillos, niveles, puntos de habilidad, semillas, monedas y habilidades, también de Amy, Knuckles y Tails en la historia Final Horizon. También abre partidas de Switch. Cierra primero el juego.
+
+save<n>.sav from %APPDATA%\\Wayforward\\ShantaeSiren. The gems of each file. A save from the Switch opens too. Close the game first.
+= save<n>.sav de %APPDATA%\Wayforward\ShantaeSiren. Las gemas de cada partida. También abre partidas de Switch. Cierra primero el juego.
+
+savedata.xml from <game folder>\\savedata\\<Steam account number>. The rank and score of every stage, SOS missions and languages. Close the game first.
+= savedata.xml de <carpeta del juego>\savedata\<número de cuenta de Steam>. El rango y la puntuación de cada fase, las misiones SOS y los idiomas. Cierra primero el juego.
+
+savegame_file00.dat, or another numbered file, from a Switch save. Money, lives and stats of every fighter. The last three go by number. Close the game first.
+= savegame_file00.dat, u otro archivo numerado, de una partida de Switch. Dinero, vidas y atributos de cada luchador. Los tres últimos van por número. Cierra primero el juego.
+
+player.dat from the game's save folder on a PlayStation 2 memory card. Your team's cash. Close the emulator first.
+= player.dat de la carpeta de la partida en una tarjeta de memoria de PlayStation 2. El dinero de tu equipo. Cierra primero el emulador.
+
+player.dat in the game's save folder on a PlayStation 2 card
+= player.dat en la carpeta de la partida de una tarjeta de PlayStation 2
+
+savegame_file00.dat (title id 0100394011C30000)
+= savegame_file00.dat (id. del título 0100394011C30000)
+
+Nutrients
+= Nutrientes
+
+Calcium
+= Calcio
+
+SOS missions cleared
+= Misiones SOS superadas
+
+Languages
+= Idiomas
+
+Stage records
+= Récords de fases
+
+Ring count
+= Número de anillos
+
+Ring level
+= Nivel de anillos
+
+Red Seeds of Power
+= Semillas rojas de poder
+
+Blue Seeds of Defense
+= Semillas azules de defensa
+
+Purple Coins
+= Monedas moradas
+
+Treasure Tokens
+= Fichas de tesoro
+
+Gold Cards
+= Cartas doradas
+
+EVP
+= EVP
+
+HC
+= HC
+
+NBIO
+= NBIO
+
+Scott
+= Scott
+
+Kim
+= Kim
+
+Stephen Stills
+= Stephen Stills
+
+Ramona
+= Ramona
+
+Cyloop
+= Cyloop
+
+Quick Cyloop
+= Quick Cyloop
+
+Recovery Smash
+= Recovery Smash
+
+Air Trick
+= Air Trick
+
+Sonic Boom
+= Sonic Boom
+
+Loop Kick
+= Loop Kick
+
+Spin Slash
+= Spin Slash
+
+Stomp Attack
+= Stomp Attack
+
+Homing Shot
+= Homing Shot
+
+Cross Slash
+= Cross Slash
+
+Auto Combo
+= Auto Combo
+
+Slot 1: parts
+= Ranura 1: piezas
+
+Slot 1: condition
+= Ranura 1: estado
+
+Slot 1: podracers
+= Ranura 1: vainas de carreras
+
+Slot 2: parts
+= Ranura 2: piezas
+
+Slot 2: condition
+= Ranura 2: estado
+
+Slot 2: podracers
+= Ranura 2: vainas de carreras
+
+Slot 3: parts
+= Ranura 3: piezas
+
+Slot 3: condition
+= Ranura 3: estado
+
+Slot 3: podracers
+= Ranura 3: vainas de carreras
+
+Slot 4: parts
+= Ranura 4: piezas
+
+Slot 4: condition
+= Ranura 4: estado
+
+Slot 4: podracers
+= Ranura 4: vainas de carreras
+
 Game screen: the Pokédex and the high scores of both tables
 = Pantalla del juego: la Pokédex y las puntuaciones más altas de las dos mesas
 
@@ -80025,6 +80214,324 @@ inventory.rage in the folder of a save (GAMES-AUTOSAVE, GAMES-RAGE_<number>)
 Game screen: the artifacts you have found, with money and upgrade levels shown
 = Pantalla del juego: los artefactos encontrados; se muestran el dinero y los niveles de mejora
 
+Big Renewal Bean
+= Big Renewal Bean
+
+Blue karma
+= Karma azul
+
+Blue tickets
+= Boletos azules
+
+Blue totem
+= Tótem azul
+
+Bonuses
+= Bonificaciones
+
+Canned Power
+= Canned Power
+
+Canned Stamina
+= Canned Stamina
+
+Dark blue tickets
+= Boletos azul oscuro
+
+Exp Charm L
+= Exp Charm L
+
+Exp Charm M
+= Exp Charm M
+
+Exp Charm S
+= Exp Charm S
+
+Extra time
+= Tiempo extra
+
+Fence
+= Valla
+
+Game screen: CP and the day
+= Pantalla del juego: CP y el día
+
+Game screen: CP, the day, races, wins and losses
+= Pantalla del juego: CP, el día, carreras, victorias y derrotas
+
+Game screen: EXP
+= Pantalla del juego: EXP
+
+Game screen: Zeni, tickets and items
+= Pantalla del juego: zeni, boletos y objetos
+
+Game screen: charms, canned food and renewal beans
+= Pantalla del juego: amuletos, conservas y Renewal Beans
+
+Game screen: coins and tokens
+= Pantalla del juego: monedas y fichas
+
+Game screen: gil, each mirage's experience and the items you own
+= Pantalla del juego: guiles, la experiencia de cada mirage y tus objetos
+
+Game screen: light rings, experience, and the level of every bonus, totem and part of the ziggurat
+= Pantalla del juego: anillos de luz, experiencia y el nivel de cada bonificación, tótem y parte del zigurat
+
+Game screen: money and the Job Points of every job
+= Pantalla del juego: dinero y los puntos de trabajo de cada oficio
+
+Game screen: money, and each character's level, EXP and HP
+= Pantalla del juego: dinero, y el nivel, la EXP y los PV de cada personaje
+
+Game screen: money, karma, and the level, HP and MP of Hayato and Lua
+= Pantalla del juego: dinero, karma, y el nivel, PV y PM de Hayato y Lua
+
+Game screen: rupees, health, and every treasure and bug with a Max crafting materials button, for each slot
+= Pantalla del juego: en cada ranura, rupias, salud y todos los tesoros e insectos, con un botón «Materiales de fabricación al máximo»
+
+Game screen: rupees, health, magic, equipment, ammunition, items, masks, songs and boss remains
+= Pantalla del juego: rupias, salud, magia, equipo, munición, objetos, máscaras, canciones y restos de jefes
+
+Game screen: the best scores and times of every level and of the infinite mode
+= Pantalla del juego: las mejores puntuaciones y tiempos de cada nivel y del modo infinito
+
+Game screen: the completed levels, and the weapons, history, letters and research you have found
+= Pantalla del juego: los niveles completados, y las armas, la historia, las cartas y las investigaciones que has encontrado
+
+Game screen: the gold of the party
+= Pantalla del juego: el oro del grupo
+
+Game screen: the keys that unlock songs
+= Pantalla del juego: las llaves que desbloquean canciones
+
+Game screen: the power level of all seven characters
+= Pantalla del juego: el nivel de poder de los siete personajes
+
+Game screen: weapons, ammunition, medipacks, flares and secrets
+= Pantalla del juego: armas, munición, botiquines, bengalas y secretos
+
+Game screen: yen, and each character's level, HP, EP and stats
+= Pantalla del juego: yenes, y el nivel, PV, EP y atributos de cada personaje
+
+Game screen: yen, and how many you have of every item you hold
+= Pantalla del juego: yenes, y cuántos tienes de cada objeto que llevas
+
+Game screen: your lives, and the score of every level and whether it is finished
+= Pantalla del juego: tus vidas, y la puntuación de cada nivel y si está terminado
+
+Game screen: your lives, and the score of every level you have finished
+= Pantalla del juego: tus vidas, y la puntuación de cada nivel que has terminado
+
+GameSave.sav (title id 0100FE701475A000)
+= GameSave.sav (id de título 0100FE701475A000)
+
+Gold tickets
+= Boletos dorados
+
+Grappling hooks
+= Ganchos de agarre
+
+Great Renewal Bean
+= Great Renewal Bean
+
+Great Skill Charm
+= Great Skill Charm
+
+Green totem
+= Tótem verde
+
+Guardian Charm L
+= Guardian Charm L
+
+Guardian Charm M
+= Guardian Charm M
+
+Guardian Charm S
+= Guardian Charm S
+
+Hayato
+= Hayato
+
+Health (quarters of a heart)
+= Salud (cuartos de corazón)
+
+Hint
+= Pista
+
+Infinite mode
+= Modo infinito
+
+Job Points
+= Puntos de trabajo
+
+Letters
+= Cartas
+
+Light rings
+= Anillos de luz
+
+Lua
+= Lua
+
+Max health (quarters of a heart)
+= Salud máxima (cuartos de corazón)
+
+Mirages
+= Mirages
+
+MySaveData0 and up (title id 01008A000A404000)
+= MySaveData0 y siguientes (id de título 01008A000A404000)
+
+One color
+= Un solo color
+
+Orange totem
+= Tótem naranja
+
+Purple karma
+= Karma morado
+
+Purple totem
+= Tótem morado
+
+Red karma
+= Karma rojo
+
+Red totem
+= Tótem rojo
+
+Renewal Bean
+= Renewal Bean
+
+Score 1: seconds
+= Puntuación 1: segundos
+
+Score 2: seconds
+= Puntuación 2: segundos
+
+Score 3: seconds
+= Puntuación 3: segundos
+
+Score 4
+= Puntuación 4
+
+Score 4: seconds
+= Puntuación 4: segundos
+
+Score 5
+= Puntuación 5
+
+Score 5: seconds
+= Puntuación 5: segundos
+
+Searing Torch
+= Searing Torch
+
+Skill Charm
+= Skill Charm
+
+Slot 1: bugs
+= Ranura 1: insectos
+
+Slot 1: treasures
+= Ranura 1: tesoros
+
+Slot 2: bugs
+= Ranura 2: insectos
+
+Slot 2: treasures
+= Ranura 2: tesoros
+
+Slot 3: bugs
+= Ranura 3: insectos
+
+Slot 3: treasures
+= Ranura 3: tesoros
+
+Small Renewal Bean
+= Small Renewal Bean
+
+Super mode
+= Modo súper
+
+Totems
+= Tótems
+
+UserProfile0 (title id 010033700418A000)
+= UserProfile0 (id de título 010033700418A000)
+
+Wave 1
+= Oleada 1
+
+Wave 1: seconds
+= Oleada 1: segundos
+
+Wave 2
+= Oleada 2
+
+Wave 2: seconds
+= Oleada 2: segundos
+
+Wave 3
+= Oleada 3
+
+Wave 3: seconds
+= Oleada 3: segundos
+
+Wave 4
+= Oleada 4
+
+Wave 4: seconds
+= Oleada 4: segundos
+
+Wave 5
+= Oleada 5
+
+Wave 5: seconds
+= Oleada 5: segundos
+
+White totem
+= Tótem blanco
+
+Wideshot ammo
+= Munición de disparo amplio
+
+Yellow totem
+= Tótem amarillo
+
+Ziggurat
+= Zigurat
+
+backup_slot1.dat (title id 0100DDD0085A4000)
+= backup_slot1.dat (id de título 0100DDD0085A4000)
+
+gamedata on Switch (title id 010072000BD32000), gamedata0000.sav on PS Vita
+= gamedata en Switch (id de título 010072000BD32000), gamedata0000.sav en PS Vita
+
+playerprefs/intmap (title id 0100A7F002830000)
+= playerprefs/intmap (id de título 0100A7F002830000)
+
+save.bin (title id 0100C3300D8C4000)
+= save.bin (id de título 0100C3300D8C4000)
+
+save0.bin and up (79,384 bytes)
+= save0.bin y siguientes (79.384 bytes)
+
+save_1.bin and up (title id 0100A9400C9C2000)
+= save_1.bin y siguientes (id de título 0100A9400C9C2000)
+
+save_play_data.dat (title id 0100E5E00C464000)
+= save_play_data.dat (id de título 0100E5E00C464000)
+
+savedGame0.xml and up (title id 010048F007ADE000)
+= savedGame0.xml y siguientes (id de título 010048F007ADE000)
+
+systemData (title id 01007AD00013E000)
+= systemData (id de título 01007AD00013E000)
+
+wiiking2.sav (title id 01002DA013484000)
+= wiiking2.sav (id de título 01002DA013484000)
+
 A PlayStation 2 save, on a memory card or exported as a single file. You can change money, essence, experience, and how many you have of each item.
 = Una partida de PlayStation 2, en una tarjeta de memoria o exportada como un solo archivo. Se puede cambiar: dinero, esencia, experiencia, cantidad de cada objeto.
 
@@ -80182,7 +80689,7 @@ Thrust
 = Estocada
 
 Club
-= Golpe contundente
+= Garrote
 
 Fight
 = Luchar

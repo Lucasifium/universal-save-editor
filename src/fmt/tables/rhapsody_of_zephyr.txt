@@ -1,0 +1,6 @@
+!kind|Rhapsody of Zephyr (Dreamcast) save
+!size|5000
+!is|284|bfbfbfbfbfbfbfbf
+!is|30|2c180c1d2f4a381e
+!minus|bf
+Party>Money|10b8|u32|0..177514253

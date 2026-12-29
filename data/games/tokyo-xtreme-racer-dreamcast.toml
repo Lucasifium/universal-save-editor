@@ -1,0 +1,13 @@
+name = "Tokyo Xtreme Racer (Dreamcast)"
+tab = "Garage"
+accent = [200, 120, 40]
+kind = "Tokyo Xtreme Racer save"
+markers = ["/Player/CP"]
+subtitle = "Close the emulator first."
+
+[[sections]]
+title = "Player"
+rows = [
+    ["CP", "/Player/CP"],
+    ["Day", "/Player/Day"],
+]

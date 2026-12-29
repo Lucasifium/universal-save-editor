@@ -79498,6 +79498,195 @@ The save folder on a PlayStation 2 card. Upgrades of the pilot and the three rob
 The save folder on a PlayStation 2 card. The energy of Jen's four demon forms. Close the emulator first.
 = PlayStation 2 记忆卡上的存档文件夹。可编辑 Jen 四种恶魔形态的能量。请先关闭模拟器。
 
+A .vms or .dci file from a Dreamcast memory card. The party's money. Close the emulator first.
+= Dreamcast 记忆卡的 .vms 或 .dci 文件。可编辑队伍的金钱。请先关闭模拟器。
+
+A .vms or .dci file from a Dreamcast memory card. Your driver's money. Close the emulator first.
+= Dreamcast 记忆卡的 .vms 或 .dci 文件。可编辑车手的金钱。请先关闭模拟器。
+
+A .vms or .dci file from a Dreamcast memory card. The funds of your army. Close the emulator first.
+= Dreamcast 记忆卡的 .vms 或 .dci 文件。可编辑部队的资金。请先关闭模拟器。
+
+A .vms or .dci file from a Dreamcast memory card. HP, EP, EVP and the six nutrients of your creature. Close the emulator first.
+= Dreamcast 记忆卡的 .vms 或 .dci 文件。可编辑生物的 HP、EP、EVP 和六种营养素。请先关闭模拟器。
+
+A .vms or .dci file from a Dreamcast memory card. Truguts, pit droids, parts and podracers of up to four pilots. Close the emulator first.
+= Dreamcast 记忆卡的 .vms 或 .dci 文件。可编辑最多四名车手的特鲁古特、维修机器人、零件和飞梭赛车。请先关闭模拟器。
+
+Game screen: Truguts, pit droids, parts and podracers of up to four pilots
+= 游戏界面：最多四名车手的特鲁古特、维修机器人、零件和飞梭赛车
+
+Game screen: your driver's money
+= 游戏界面：车手的金钱
+
+Game screen: funds
+= 游戏界面：资金
+
+Game screen: your team's cash
+= 游戏界面：队伍的资金
+
+Game screen: the gems of each file
+= 游戏界面：每个存档的宝石
+
+Game screen: money, lives and stats of every fighter
+= 游戏界面：每名角色的金钱、生命数和属性
+
+Game screen: your creature's HP, EP, EVP and nutrients
+= 游戏界面：生物的 HP、EP、EVP 和营养素
+
+Game screen: the rank and score of every stage, SOS missions and languages
+= 游戏界面：每个关卡的等级和分数、SOS 任务和语言
+
+Game screen: rings, levels, skill points, seeds, coins and skills of Sonic, Amy, Knuckles and Tails
+= 游戏界面：索尼克、艾咪、纳克鲁斯和塔尔斯的金环、等级、技能点、种子、硬币和技能
+
+gamedata.sav from %APPDATA%\\SEGA\\SonicFrontiers\\steam\\<Steam id>. Rings, levels, skill points, seeds, coins and skills, also for Amy, Knuckles and Tails in the Final Horizon story. A save from the Switch opens too. Close the game first.
+= %APPDATA%\SEGA\SonicFrontiers\steam\<Steam ID> 中的 gamedata.sav。可编辑金环、等级、技能点、种子、硬币和技能，也包括 Final Horizon 故事中的艾咪、纳克鲁斯和塔尔斯。也能打开 Switch 存档。请先关闭游戏。
+
+save<n>.sav from %APPDATA%\\Wayforward\\ShantaeSiren. The gems of each file. A save from the Switch opens too. Close the game first.
+= %APPDATA%\Wayforward\ShantaeSiren 中的 save<n>.sav。可编辑每个存档的宝石。也能打开 Switch 存档。请先关闭游戏。
+
+savedata.xml from <game folder>\\savedata\\<Steam account number>. The rank and score of every stage, SOS missions and languages. Close the game first.
+= <游戏文件夹>\savedata\<Steam 账号编号> 中的 savedata.xml。可编辑每个关卡的等级和分数、SOS 任务和语言。请先关闭游戏。
+
+savegame_file00.dat, or another numbered file, from a Switch save. Money, lives and stats of every fighter. The last three go by number. Close the game first.
+= Switch 存档中的 savegame_file00.dat 或其他编号的文件。可编辑每名角色的金钱、生命数和属性。最后三名以编号显示。请先关闭游戏。
+
+player.dat from the game's save folder on a PlayStation 2 memory card. Your team's cash. Close the emulator first.
+= PlayStation 2 记忆卡上游戏存档文件夹中的 player.dat。可编辑队伍的资金。请先关闭模拟器。
+
+player.dat in the game's save folder on a PlayStation 2 card
+= PlayStation 2 记忆卡上游戏存档文件夹中的 player.dat
+
+savegame_file00.dat (title id 0100394011C30000)
+= savegame_file00.dat (标题 ID 0100394011C30000)
+
+Nutrients
+= 营养素
+
+Calcium
+= 钙
+
+SOS missions cleared
+= 已完成的 SOS 任务
+
+Languages
+= 语言
+
+Stage records
+= 关卡记录
+
+Ring count
+= 金环数量
+
+Ring level
+= 金环等级
+
+Red Seeds of Power
+= 力量红种子
+
+Blue Seeds of Defense
+= 防御蓝种子
+
+Purple Coins
+= 紫色硬币
+
+Treasure Tokens
+= 宝藏代币
+
+Gold Cards
+= 金卡
+
+EVP
+= EVP
+
+HC
+= HC
+
+NBIO
+= NBIO
+
+Scott
+= Scott
+
+Kim
+= Kim
+
+Stephen Stills
+= Stephen Stills
+
+Ramona
+= Ramona
+
+Cyloop
+= Cyloop
+
+Quick Cyloop
+= Quick Cyloop
+
+Recovery Smash
+= Recovery Smash
+
+Air Trick
+= Air Trick
+
+Sonic Boom
+= Sonic Boom
+
+Loop Kick
+= Loop Kick
+
+Spin Slash
+= Spin Slash
+
+Stomp Attack
+= Stomp Attack
+
+Homing Shot
+= Homing Shot
+
+Cross Slash
+= Cross Slash
+
+Auto Combo
+= Auto Combo
+
+Slot 1: parts
+= 存档位 1：零件
+
+Slot 1: condition
+= 存档位 1：状况
+
+Slot 1: podracers
+= 存档位 1：飞梭赛车
+
+Slot 2: parts
+= 存档位 2：零件
+
+Slot 2: condition
+= 存档位 2：状况
+
+Slot 2: podracers
+= 存档位 2：飞梭赛车
+
+Slot 3: parts
+= 存档位 3：零件
+
+Slot 3: condition
+= 存档位 3：状况
+
+Slot 3: podracers
+= 存档位 3：飞梭赛车
+
+Slot 4: parts
+= 存档位 4：零件
+
+Slot 4: condition
+= 存档位 4：状况
+
+Slot 4: podracers
+= 存档位 4：飞梭赛车
+
 Game screen: the Pokédex and the high scores of both tables
 = 游戏界面：宝可梦图鉴和两张球台的最高分
 
@@ -80023,6 +80212,324 @@ inventory.rage in the folder of a save (GAMES-AUTOSAVE, GAMES-RAGE_<number>)
 Game screen: the artifacts you have found, with money and upgrade levels shown
 = 游戏界面：已找到的神器；金钱和升级等级仅供查看
 
+Big Renewal Bean
+= Big Renewal Bean
+
+Blue karma
+= 蓝色业力
+
+Blue tickets
+= 蓝色票券
+
+Blue totem
+= 蓝色图腾
+
+Bonuses
+= 奖励道具
+
+Canned Power
+= Canned Power
+
+Canned Stamina
+= Canned Stamina
+
+Dark blue tickets
+= 深蓝色票券
+
+Exp Charm L
+= Exp Charm L
+
+Exp Charm M
+= Exp Charm M
+
+Exp Charm S
+= Exp Charm S
+
+Extra time
+= 额外时间
+
+Fence
+= 围栏
+
+Game screen: CP and the day
+= 游戏界面：CP 和天数
+
+Game screen: CP, the day, races, wins and losses
+= 游戏界面：CP、天数、比赛、胜场和负场
+
+Game screen: EXP
+= 游戏界面：经验值
+
+Game screen: Zeni, tickets and items
+= 游戏界面：泽尼、票券和物品
+
+Game screen: charms, canned food and renewal beans
+= 游戏界面：护符、罐头和 Renewal Bean
+
+Game screen: coins and tokens
+= 游戏界面：硬币和代币
+
+Game screen: gil, each mirage's experience and the items you own
+= 游戏界面：金币（Gil）、每个幻象的经验值和持有的物品
+
+Game screen: light rings, experience, and the level of every bonus, totem and part of the ziggurat
+= 游戏界面：光环、经验值，以及每个奖励道具、图腾和神塔各部分的等级
+
+Game screen: money and the Job Points of every job
+= 游戏界面：金钱和每个职业的职业点数
+
+Game screen: money, and each character's level, EXP and HP
+= 游戏界面：金钱，以及每个角色的等级、经验值和 HP
+
+Game screen: money, karma, and the level, HP and MP of Hayato and Lua
+= 游戏界面：金钱、业力，以及 Hayato 和 Lua 的等级、HP 和 MP
+
+Game screen: rupees, health, and every treasure and bug with a Max crafting materials button, for each slot
+= 游戏界面：每个存档位的卢比、生命值，以及所有宝物和昆虫（带有“制作材料拉满”按钮）
+
+Game screen: rupees, health, magic, equipment, ammunition, items, masks, songs and boss remains
+= 游戏界面：卢比、生命值、魔力、装备、弹药、物品、面具、歌曲和首领遗骸
+
+Game screen: the best scores and times of every level and of the infinite mode
+= 游戏界面：每个关卡和无尽模式的最佳得分和时间
+
+Game screen: the completed levels, and the weapons, history, letters and research you have found
+= 游戏界面：已完成的关卡，以及找到的武器、历史、信件和研究
+
+Game screen: the gold of the party
+= 游戏界面：队伍的金币
+
+Game screen: the keys that unlock songs
+= 游戏界面：用于解锁歌曲的钥匙
+
+Game screen: the power level of all seven characters
+= 游戏界面：全部七名角色的力量等级
+
+Game screen: weapons, ammunition, medipacks, flares and secrets
+= 游戏界面：武器、弹药、医疗包、照明棒和秘密
+
+Game screen: yen, and each character's level, HP, EP and stats
+= 游戏界面：日元，以及每个角色的等级、HP、EP 和属性
+
+Game screen: yen, and how many you have of every item you hold
+= 游戏界面：日元，以及持有的每种物品的数量
+
+Game screen: your lives, and the score of every level and whether it is finished
+= 游戏界面：你的生命数，以及每个关卡的得分和是否已完成
+
+Game screen: your lives, and the score of every level you have finished
+= 游戏界面：你的生命数，以及每个已完成关卡的得分
+
+GameSave.sav (title id 0100FE701475A000)
+= GameSave.sav（title id 0100FE701475A000）
+
+Gold tickets
+= 金色票券
+
+Grappling hooks
+= 抓钩
+
+Great Renewal Bean
+= Great Renewal Bean
+
+Great Skill Charm
+= Great Skill Charm
+
+Green totem
+= 绿色图腾
+
+Guardian Charm L
+= Guardian Charm L
+
+Guardian Charm M
+= Guardian Charm M
+
+Guardian Charm S
+= Guardian Charm S
+
+Hayato
+= Hayato
+
+Health (quarters of a heart)
+= 生命值（四分之一颗心）
+
+Hint
+= 提示
+
+Infinite mode
+= 无尽模式
+
+Job Points
+= 职业点数
+
+Letters
+= 信件
+
+Light rings
+= 光环
+
+Lua
+= Lua
+
+Max health (quarters of a heart)
+= 最大生命值（四分之一颗心）
+
+Mirages
+= 幻象
+
+MySaveData0 and up (title id 01008A000A404000)
+= MySaveData0 及后续（title id 01008A000A404000）
+
+One color
+= 单色
+
+Orange totem
+= 橙色图腾
+
+Purple karma
+= 紫色业力
+
+Purple totem
+= 紫色图腾
+
+Red karma
+= 红色业力
+
+Red totem
+= 红色图腾
+
+Renewal Bean
+= Renewal Bean
+
+Score 1: seconds
+= 得分 1：秒
+
+Score 2: seconds
+= 得分 2：秒
+
+Score 3: seconds
+= 得分 3：秒
+
+Score 4
+= 得分 4
+
+Score 4: seconds
+= 得分 4：秒
+
+Score 5
+= 得分 5
+
+Score 5: seconds
+= 得分 5：秒
+
+Searing Torch
+= Searing Torch
+
+Skill Charm
+= Skill Charm
+
+Slot 1: bugs
+= 存档位 1: 昆虫
+
+Slot 1: treasures
+= 存档位 1: 宝物
+
+Slot 2: bugs
+= 存档位 2: 昆虫
+
+Slot 2: treasures
+= 存档位 2: 宝物
+
+Slot 3: bugs
+= 存档位 3: 昆虫
+
+Slot 3: treasures
+= 存档位 3: 宝物
+
+Small Renewal Bean
+= Small Renewal Bean
+
+Super mode
+= 超级模式
+
+Totems
+= 图腾
+
+UserProfile0 (title id 010033700418A000)
+= UserProfile0（title id 010033700418A000）
+
+Wave 1
+= 第1波
+
+Wave 1: seconds
+= 第1波：秒
+
+Wave 2
+= 第2波
+
+Wave 2: seconds
+= 第2波：秒
+
+Wave 3
+= 第3波
+
+Wave 3: seconds
+= 第3波：秒
+
+Wave 4
+= 第4波
+
+Wave 4: seconds
+= 第4波：秒
+
+Wave 5
+= 第5波
+
+Wave 5: seconds
+= 第5波：秒
+
+White totem
+= 白色图腾
+
+Wideshot ammo
+= 宽射弹药
+
+Yellow totem
+= 黄色图腾
+
+Ziggurat
+= 金字形神塔
+
+backup_slot1.dat (title id 0100DDD0085A4000)
+= backup_slot1.dat（title id 0100DDD0085A4000）
+
+gamedata on Switch (title id 010072000BD32000), gamedata0000.sav on PS Vita
+= Switch 上为 gamedata（title id 010072000BD32000），PS Vita 上为 gamedata0000.sav
+
+playerprefs/intmap (title id 0100A7F002830000)
+= playerprefs/intmap（title id 0100A7F002830000）
+
+save.bin (title id 0100C3300D8C4000)
+= save.bin（title id 0100C3300D8C4000）
+
+save0.bin and up (79,384 bytes)
+= save0.bin 及后续（79,384 字节）
+
+save_1.bin and up (title id 0100A9400C9C2000)
+= save_1.bin 及后续（title id 0100A9400C9C2000）
+
+save_play_data.dat (title id 0100E5E00C464000)
+= save_play_data.dat（title id 0100E5E00C464000）
+
+savedGame0.xml and up (title id 010048F007ADE000)
+= savedGame0.xml 及后续（title id 010048F007ADE000）
+
+systemData (title id 01007AD00013E000)
+= systemData（title id 01007AD00013E000）
+
+wiiking2.sav (title id 01002DA013484000)
+= wiiking2.sav（title id 01002DA013484000）
+
 A PlayStation 2 save, on a memory card or exported as a single file. You can change money, essence, experience, and how many you have of each item.
 = PlayStation 2 存档，可以在记忆卡中，也可以是单独导出的文件。可以修改：金钱、精华、经验值、每种物品的数量。
 
@@ -80180,7 +80687,7 @@ Thrust
 = 突刺
 
 Club
-= 棍击
+= 棍棒
 
 Fight
 = 搏斗

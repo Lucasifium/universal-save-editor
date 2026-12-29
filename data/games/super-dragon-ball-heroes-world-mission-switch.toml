@@ -1,0 +1,25 @@
+name = "Super Dragon Ball Heroes: World Mission (Switch)"
+tab = "Player"
+accent = [210, 120, 30]
+kind = "Super Dragon Ball Heroes World Mission save"
+markers = []
+subtitle = "Close the emulator first."
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Zeni", "/Player/Zeni"],
+]
+
+[[sections]]
+title = "Tickets"
+rows = [
+    ["Blue tickets", "/Tickets/Blue tickets"],
+    ["Gold tickets", "/Tickets/Gold tickets"],
+    ["Dark blue tickets", "/Tickets/Dark blue tickets"],
+]
+
+[[lists]]
+title = "Items"
+path = "/Items"
+shape = "map"

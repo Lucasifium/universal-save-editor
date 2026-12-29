@@ -15,8 +15,10 @@
 //!   and counted from the start of the file, is 0. A last `|u16` or `|u8` reads less.
 //! - `!copy|2000|400`: a second copy of the save's (or slot's) first 0x400 bytes, 0x2000 bytes on.
 //!   A copy that was the same before an edit is the same after it.
+//! - `!game`: played without an emulator, so the note says to close the game.
 //! - `!mask|5a`: every byte is kept combined (XOR) with 0x5a. Checks and checksums go by the bytes
 //!   in the file, values by what they stand for.
+//! - `!minus|bf`: the same for a save whose bytes are kept as 0xbf minus what they stand for.
 //! - `!cipher|tekken`: the save is scrambled the way `ciphers` describes, with its own checksum.
 //!   Everything below it, checks included, is about the plain save. It goes with none of the
 //!   mask, slot, copy and sum lines.
@@ -32,6 +34,8 @@
 //! - `!crc16arc|0|ffe|ffe|ffff`: the CRC-16 of ARC archives that starts at 0xffff, as a u16.
 //! - `!ip|0|13fe|13fe`: the checksum of internet packets, a u16 of the u16s before it.
 //! - `!crc16|2|9400|0`: a CRC-16 (0x1021, all bits set at the start and turned over at the end), a u16.
+//! - `!crc16r|1017|0|13618|1a88`: the CRC-16 that takes the lowest bit first (0xA001), started from
+//!   0x1017 and with its own two bytes counted as zero.
 //! - `!adler|10|11b8|0`: zlib's Adler-32, a u32.
 //! - `!crc32|20|d6b0|c`, `!md5|20|d6b0|10`: the same for these two, `!crc32n` with every bit turned
 //!   over (`!crc32|20|d6b0|c|1234` combined with 0x1234) and `!md5r` with its 16 bytes in reverse. Checksums are written in the order given.
@@ -91,6 +95,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/dead_to_rights_ps2.txt"),
     include_str!("tables/def_jam_vendetta.txt"),
     include_str!("tables/devil_kings.txt"),
+    include_str!("tables/dragon_ball_heroes.txt"),
     include_str!("tables/dragon_quest_5.txt"),
     include_str!("tables/dragonbone_staff.txt"),
     include_str!("tables/duelists_of_the_roses.txt"),
@@ -124,6 +129,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/jojo_all_star_battle.txt"),
     include_str!("tables/journey_to_jaburo.txt"),
     include_str!("tables/katamari_damacy.txt"),
+    include_str!("tables/king_of_route_66.txt"),
     include_str!("tables/kirby_64.txt"),
     include_str!("tables/kirbys_blowout_blast.txt"),
     include_str!("tables/klonoa_2.txt"),
@@ -133,9 +139,11 @@ const TEXTS: &[&str] = &[
     include_str!("tables/legaia_2.txt"),
     include_str!("tables/looney_tunes_collector_alert.txt"),
     include_str!("tables/looney_tunes_collector_revenge.txt"),
+    include_str!("tables/lost_child.txt"),
     include_str!("tables/luigis_mansion_2.txt"),
     include_str!("tables/luigis_mansion_2_hd.txt"),
     include_str!("tables/mad_maestro.txt"),
+    include_str!("tables/majoras_mask_3d.txt"),
     include_str!("tables/mario_and_luigi_paper_jam.txt"),
     include_str!("tables/maximo.txt"),
     include_str!("tables/medal_of_honor_frontline.txt"),
@@ -168,17 +176,27 @@ const TEXTS: &[&str] = &[
     include_str!("tables/partners_in_time.txt"),
     include_str!("tables/pride_fc.txt"),
     include_str!("tables/re_coded.txt"),
+    include_str!("tables/rhapsody_of_zephyr.txt"),
+    include_str!("tables/robot_wars.txt"),
     include_str!("tables/rumble_racing.txt"),
     include_str!("tables/rygar.txt"),
+    include_str!("tables/scott_pilgrim.txt"),
+    include_str!("tables/seventh_cross.txt"),
     include_str!("tables/shadow_hearts.txt"),
+    include_str!("tables/shantae_seven_sirens.txt"),
     include_str!("tables/shaun_palmer.txt"),
     include_str!("tables/shox.txt"),
     include_str!("tables/shrek_2.txt"),
+    include_str!("tables/skyward_sword_hd.txt"),
+    include_str!("tables/skyward_sword_wii.txt"),
     include_str!("tables/sly_cooper_1.txt"),
+    include_str!("tables/sly_cooper_1_vita.txt"),
     include_str!("tables/sly_cooper_2.txt"),
     include_str!("tables/sly_cooper_2_vita.txt"),
     include_str!("tables/sly_cooper_3.txt"),
     include_str!("tables/sonic_2006.txt"),
+    include_str!("tables/sonic_frontiers.txt"),
+    include_str!("tables/speed_devils.txt"),
     include_str!("tables/speed_kings.txt"),
     include_str!("tables/spyhunter.txt"),
     include_str!("tables/spyro_heros_tail.txt"),
@@ -187,7 +205,13 @@ const TEXTS: &[&str] = &[
     include_str!("tables/suikoden_3.txt"),
     include_str!("tables/suikoden_5.txt"),
     include_str!("tables/suikoden_tactics.txt"),
+    include_str!("tables/super_robot_wars_alpha.txt"),
+    include_str!("tables/sw_racer_dreamcast.txt"),
+    include_str!("tables/summoner_2.txt"),
     include_str!("tables/sunny_garcia_surfing.txt"),
+    include_str!("tables/super_bomberman_r.txt"),
+    include_str!("tables/sushi_striker_3ds.txt"),
+    include_str!("tables/sushi_striker_switch.txt"),
     include_str!("tables/syphon_filter_2.txt"),
     include_str!("tables/syphon_filter_3.txt"),
     include_str!("tables/tales_of_the_abyss.txt"),
@@ -195,7 +219,15 @@ const TEXTS: &[&str] = &[
     include_str!("tables/tenchu_wrath_of_heaven.txt"),
     include_str!("tables/test_drive_6.txt"),
     include_str!("tables/time_stalkers.txt"),
+    include_str!("tables/tobu_tobu_girl.txt"),
+    include_str!("tables/tokyo_bus_guide.txt"),
+    include_str!("tables/tokyo_mirage_sessions.txt"),
+    include_str!("tables/tokyo_xtreme_racer.txt"),
+    include_str!("tables/tokyo_xtreme_racer_2.txt"),
     include_str!("tables/tokyo_xtreme_racer_zero.txt"),
+    include_str!("tables/tomb_raider_chronicles_dreamcast.txt"),
+    include_str!("tables/tony_hawk_2_dreamcast.txt"),
+    include_str!("tables/tricolore_crises.txt"),
     include_str!("tables/vandal_hearts_2.txt"),
     include_str!("tables/vexx.txt"),
     include_str!("tables/viewtiful_joe_2_ps2.txt"),
@@ -224,7 +256,7 @@ struct Table {
     number: usize,
     /// Where each slot's own word about being in use is, how far apart they are, and its size.
     used: Option<(usize, usize, usize)>,
-    mask: u8,
+    mask: Mask,
     cipher: Option<Cipher>,
     /// How far on the second copy is, and its length.
     copy: Option<(usize, usize)>,
@@ -235,6 +267,15 @@ struct Table {
     file_sums: Vec<Sum>,
     /// Bytes no added up checksum counts.
     skip: std::ops::Range<usize>,
+}
+
+/// How the bytes of a file are kept.
+#[derive(Clone, Copy, PartialEq)]
+enum Mask {
+    None,
+    Xor(u8),
+    /// This number minus the byte.
+    Minus(u8),
 }
 
 #[derive(Clone)]
@@ -258,6 +299,7 @@ enum How {
     Crc32 { with: u32, high_first: bool },
     Sha1,
     Crc16,
+    Crc16Low { start: u16 },
     Adler,
     /// Like `Crc16`, with the bits left as they are.
     Ccitt,
@@ -299,6 +341,12 @@ impl Sum {
             }
             How::Crc16 => u32::from(!crc16_ccitt(u16::MAX, part)),
             How::Ccitt => crc16_ccitt(u16::MAX, part).into(),
+            // The checksum's own place counts as zero.
+            How::Crc16Low { start } => {
+                let mut part = part.to_vec();
+                part.get_mut(self.at.checked_sub(self.from)?..)?.get_mut(..2)?.fill(0);
+                u32::from(crc16_arc(start, &part))
+            }
             How::Adler => adler32(part),
             How::Crc32 { with, high_first } => with ^ if high_first { crc32_msb(0, part) } else { crc32(part) },
             How::Add { unit, negative, signed, plus } => {
@@ -362,7 +410,7 @@ impl Table {
 
     fn part(text: &'static str, number: usize, main: Option<&Table>) -> Option<Table> {
         // What the first part says about the whole save goes for the others too.
-        let (kind, sizes, big, mask, cipher) = main.map_or(("", vec![], false, 0, None), |m| (m.kind, m.sizes.clone(), m.big, m.mask, m.cipher));
+        let (kind, sizes, big, mask, cipher) = main.map_or(("", vec![], false, Mask::None, None), |m| (m.kind, m.sizes.clone(), m.big, m.mask, m.cipher));
         let (file_checks, file_sums) = main.map_or((vec![], vec![]), |m| (m.file_checks.clone(), m.file_sums.clone()));
         let text = if main.is_some() { text.split_once('\n')?.1 } else { text };
         let mut t = Table { kind, text, sizes, big, slots: None, number, used: None, mask, cipher, copy: None, checks: vec![], sums: vec![], skip: 0..0, file_checks, file_sums };
@@ -385,7 +433,8 @@ impl Table {
                     t.slots = Some((h(1)?, n(2)?, first));
                 }
                 "used" => t.used = Some((h(1)?, h(2)?, size(3).unwrap_or(4))),
-                "mask" => t.mask = h(1)? as u8,
+                "mask" => t.mask = Mask::Xor(h(1)? as u8),
+                "minus" => t.mask = Mask::Minus(h(1)? as u8),
                 "cipher" => t.cipher = Some(Cipher::named(f.get(1)?)?),
                 "has" => checks.push(Check::Has(f.get(1)?)),
                 "any" => checks.push(Check::Any(h(1)?, h(2)?)),
@@ -398,6 +447,7 @@ impl Table {
                 }
                 "le" => checks.push(Check::Le { at: h(1)?, size: size(2)?, max: n(3)? as u64, stride: h(4).unwrap_or(1), count: n(5).unwrap_or(1) }),
                 "not" => checks.push(Check::Not(h(1)?, size(2)?)),
+                "game" => {}
                 "skip" => t.skip = h(1)?..h(1)? + h(2)?,
                 "whole" => whole = true,
                 name => {
@@ -412,6 +462,7 @@ impl Table {
                         "ip" => Sum { optional, how: How::Ip, size: 2, from: h(1)?, to: h(2)?, at: h(3)? },
                         "crc16" => Sum { optional, how: How::Crc16, size: 2, from: h(1)?, to: h(2)?, at: h(3)? },
                         "ccitt" => Sum { optional, how: How::Ccitt, size: 2, from: h(1)?, to: end(f.get(2))?, at: end(f.get(3))? },
+                        "crc16r" => Sum { optional, how: How::Crc16Low { start: h(1)? as u16 }, size: 2, from: h(2)?, to: h(3)?, at: h(4)? },
                         "adler" => Sum { optional, how: How::Adler, size: 4, from: h(1)?, to: h(2)?, at: h(3)? },
                         "crc32" | "crc32n" | "crc32m" => {
                             let with = if name == "crc32n" { u32::MAX } else { h(4).unwrap_or(0) as u32 };
@@ -425,7 +476,7 @@ impl Table {
                 }
             }
         }
-        let alone = t.slots.is_none() && t.copy.is_none() && t.sums.is_empty() && t.mask == 0;
+        let alone = t.slots.is_none() && t.copy.is_none() && t.sums.is_empty() && t.mask == Mask::None;
         (!t.kind.is_empty() && !t.sizes.is_empty() && (t.cipher.is_none() || alone)).then_some(t)
     }
 
@@ -606,8 +657,14 @@ pub fn open(d: &[u8]) -> Option<TreeDoc> {
 }
 
 /// What the bytes of a file stand for, or the other way around.
-fn unmask(d: &[u8], mask: u8) -> Vec<u8> {
-    d.iter().map(|x| x ^ mask).collect()
+fn unmask(d: &[u8], mask: Mask) -> Vec<u8> {
+    d.iter()
+        .map(|x| match mask {
+            Mask::None => *x,
+            Mask::Xor(by) => x ^ by,
+            Mask::Minus(from) => from.wrapping_sub(*x),
+        })
+        .collect()
 }
 
 /// The table a file is read by and the parts of it in use.
@@ -617,9 +674,9 @@ fn find(d: &[u8]) -> Option<Found> {
 
 fn parse(d: &[u8], parts: &Found) -> Result<TreeDoc, String> {
     let main = parts[0].0;
-    let plain = if main.mask == 0 { main.plain(d).ok_or("bad checksum")? } else { unmask(d, main.mask).into() };
+    let plain = if main.mask == Mask::None { main.plain(d).ok_or("bad checksum")? } else { unmask(d, main.mask).into() };
     let mut b = Builder::new(&plain);
-    if main.mask != 0 {
+    if main.mask != Mask::None {
         b.inside(d, |file, plain| match find(file) {
             Some(parts) => {
                 let mut out = unmask(plain, parts[0].0.mask);
@@ -646,7 +703,7 @@ fn parse(d: &[u8], parts: &Found) -> Result<TreeDoc, String> {
         }
     }
     // A masked or scrambled file gets its checksums once it is that again.
-    Ok(b.finish(main.kind, if main.mask == 0 && main.cipher.is_none() { Checksum::Against(fix) } else { Checksum::None }).with_note(crate::i18n::tx("Close the emulator first.")))
+    Ok(b.finish(main.kind, if main.mask == Mask::None && main.cipher.is_none() { Checksum::Against(fix) } else { Checksum::None }).with_note(if main.text.lines().any(|l| l == "!game") { crate::i18n::tx("Close the game first.") } else { crate::i18n::tx("Close the emulator first.") }))
 }
 
 /// New checksums for the slots that had a good one before.

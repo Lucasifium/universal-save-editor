@@ -1,0 +1,53 @@
+!kind|Sly Cooper and the Thievius Raccoonus save
+!size|1a04
+!is|0|12000000041a0000
+!sum|u32|u8|c|1a04|8
+@shoe|0=None|1=Silver|2=Gold
+Sly>Lives|19e0|u32|0..99
+Sly>Coins|19e8|u32|0..99
+Sly>Lucky horseshoe|19e4|u32|@shoe
+%Tide of Terror|45c|78|A Stealthy Approach=0|Prowling the Grounds=1|High Class Heist=2|Into the Machine=3|A Cunning Disguise=4|The Fire Down Below=5|Treasure In the Depths=6|The Gunboat Graveyard=7|The Eye of the Storm=8
+Unlocked|0|b0|0..1
+Finished|0|b1|0..1
+%
+Vaults opened>Tide of Terror|898|u32|0..6
+Time trials beaten>Tide of Terror|89c|u32|0..6
+Clue bottles>A Stealthy Approach|4c0|u32|0..20
+Clue bottles>High Class Heist|5b0|u32|0..30
+Clue bottles>Into the Machine|628|u32|0..30
+Clue bottles>A Cunning Disguise|6a0|u32|0..30
+Clue bottles>The Fire Down Below|718|u32|0..30
+Clue bottles>The Gunboat Graveyard|808|u32|0..20
+%Sunset Snake Eyes|8a8|78|A Rocky Start=0|Muggshot's Turf=1|Boneyard Casino=2|Murray's Big Gamble=3|At the Dog Track=4|Two to Tango=5|Straight to the Top=6|Back Alley Heist=7|Last Call=8
+Unlocked|0|b0|0..1
+Finished|0|b1|0..1
+%
+Vaults opened>Sunset Snake Eyes|ce4|u32|0..5
+Time trials beaten>Sunset Snake Eyes|ce8|u32|0..5
+Clue bottles>A Rocky Start|90c|u32|0..40
+Clue bottles>Boneyard Casino|9fc|u32|0..40
+Clue bottles>Two to Tango|b64|u32|0..30
+Clue bottles>Straight to the Top|bdc|u32|0..40
+Clue bottles>Back Alley Heist|c54|u32|0..30
+%Vicious Voodoo|cf4|78|The Dread Swamp Path=0|The Swamp's Dark Center=1|The Lair of the Beast=2|A Grave Undertaking=3|Piranha Lake=4|Descent into Danger=5|A Ghastly Voyage=6|Down Home Cooking=7|A Deadly Dance=8
+Unlocked|0|b0|0..1
+Finished|0|b1|0..1
+%
+Vaults opened>Vicious Voodoo|1130|u32|0..4
+Time trials beaten>Vicious Voodoo|1134|u32|0..4
+Clue bottles>The Dread Swamp Path|d58|u32|0..20
+Clue bottles>A Grave Undertaking|ec0|u32|0..40
+Clue bottles>Descent into Danger|fb0|u32|0..40
+%Fire in the Sky|1140|78|A Perilous Ascent=0|Into the Stronghold=1|Flaming Temple of Flame=2|The Unseen Foe=3|The King of the Hill=4|Rapid Fire Assault=5|Duel By the Dragon=6|A Desperate Race=7|Flame Fu!=8
+Unlocked|0|b0|0..1
+Finished|0|b1|0..1
+%
+Vaults opened>Fire in the Sky|157c|u32|0..4
+Time trials beaten>Fire in the Sky|1580|u32|0..4
+Clue bottles>A Perilous Ascent|11a4|u32|0..30
+Clue bottles>Flaming Temple of Flame|1294|u32|0..25
+Clue bottles>The Unseen Foe|130c|u32|0..30
+Clue bottles>Duel By the Dragon|1474|u32|0..40
+%The Cold Heart of Hate|158c|78|Burning Rubber=2|A Daring Rescue=3|Bentley Comes Through=4|A Temporary Truce=5|Sinking Peril=6|A Strange Reunion=8
+Unlocked|0|b0|0..1
+%
