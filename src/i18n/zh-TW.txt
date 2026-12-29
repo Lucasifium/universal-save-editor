@@ -70370,3 +70370,57 @@ save_fallback.dat. Close the game first.
 
 game_data.txt. Close the game first.
 = game_data.txt。請先關閉遊戲。
+
+Game screen: each ball's damage, speed and recall
+= 遊戲畫面：每個小球的傷害、速度和召回
+
+Game screen: the chapter and the chapters unlocked
+= 遊戲畫面：目前章節和已解鎖章節
+
+Game screen: level, experience and kill counts
+= 遊戲畫面：等級、經驗和擊殺數
+
+Game screen: ammo and skills
+= 遊戲畫面：彈藥和技能
+
+Game screen: the level reached and unlocked ships
+= 遊戲畫面：到達的關卡和已解鎖的飛船
+
+Game screen: coins, crafting resources, level and experience
+= 遊戲畫面：金幣、製作材料、等級和經驗
+
+Game screen: money, level and experience
+= 遊戲畫面：金錢、等級和經驗
+
+Game screen: the last finished level and scroll
+= 遊戲畫面：最後完成的關卡和卷軸
+
+Game screen: grenades and the area reached
+= 遊戲畫面：手榴彈和到達的區域
+
+Game screen: health, act and chapter
+= 遊戲畫面：生命值、幕和章節
+
+Game screen: butterflies collected
+= 遊戲畫面：收集的蝴蝶
+
+Game screen: the current level and the levels shown
+= 遊戲畫面：目前關卡和顯示的關卡數
+
+Game screen: ammo, medkits, grenades, weapons and chapters
+= 遊戲畫面：彈藥、醫療包、手榴彈、武器和章節
+
+Game screen: score, and each level's stars, best score and best time
+= 遊戲畫面：分數，以及每關的星數、最高分和最佳時間
+
+Game screen: finished levels, secrets and deaths
+= 遊戲畫面：完成關卡數、秘密和死亡次數
+
+Game screen: finished day and night levels and each level's state
+= 遊戲畫面：已完成的白天與夜晚關卡以及每關狀態
+
+Game screen: Originite and runs played
+= 遊戲畫面：Originite 和遊戲局數
+
+Game screen: crystals and deaths, in total and by zone
+= 遊戲畫面：水晶和死亡次數（總計與分區）

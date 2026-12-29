@@ -70378,3 +70378,57 @@ save_fallback.dat. Close the game first.
 
 game_data.txt. Close the game first.
 = game_data.txt. Chiudi prima il gioco.
+
+Game screen: each ball's damage, speed and recall
+= Schermata di gioco: danni, velocità e richiamo di ogni pallina
+
+Game screen: the chapter and the chapters unlocked
+= Schermata di gioco: il capitolo e i capitoli sbloccati
+
+Game screen: level, experience and kill counts
+= Schermata di gioco: livello, esperienza e uccisioni
+
+Game screen: ammo and skills
+= Schermata di gioco: munizioni e abilità
+
+Game screen: the level reached and unlocked ships
+= Schermata di gioco: il livello raggiunto e le navi sbloccate
+
+Game screen: coins, crafting resources, level and experience
+= Schermata di gioco: monete, risorse per creare, livello ed esperienza
+
+Game screen: money, level and experience
+= Schermata di gioco: denaro, livello ed esperienza
+
+Game screen: the last finished level and scroll
+= Schermata di gioco: l'ultimo livello completato e l'ultima pergamena
+
+Game screen: grenades and the area reached
+= Schermata di gioco: granate e l'area raggiunta
+
+Game screen: health, act and chapter
+= Schermata di gioco: salute, atto e capitolo
+
+Game screen: butterflies collected
+= Schermata di gioco: farfalle raccolte
+
+Game screen: the current level and the levels shown
+= Schermata di gioco: il livello attuale e i livelli mostrati
+
+Game screen: ammo, medkits, grenades, weapons and chapters
+= Schermata di gioco: munizioni, kit medici, granate, armi e capitoli
+
+Game screen: score, and each level's stars, best score and best time
+= Schermata di gioco: punteggio e, per ogni livello, stelle, punteggio e tempo migliori
+
+Game screen: finished levels, secrets and deaths
+= Schermata di gioco: livelli completati, segreti e morti
+
+Game screen: finished day and night levels and each level's state
+= Schermata di gioco: livelli diurni e notturni completati e stato di ogni livello
+
+Game screen: Originite and runs played
+= Schermata di gioco: Originite e partite giocate
+
+Game screen: crystals and deaths, in total and by zone
+= Schermata di gioco: cristalli e morti, in totale e per zona

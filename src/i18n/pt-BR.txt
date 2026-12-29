@@ -70375,3 +70375,57 @@ save_fallback.dat. Close the game first.
 
 game_data.txt. Close the game first.
 = game_data.txt. Feche o jogo primeiro.
+
+Game screen: each ball's damage, speed and recall
+= Tela do jogo: dano, velocidade e retorno de cada bola
+
+Game screen: the chapter and the chapters unlocked
+= Tela do jogo: o capítulo e os capítulos desbloqueados
+
+Game screen: level, experience and kill counts
+= Tela do jogo: nível, experiência e abates
+
+Game screen: ammo and skills
+= Tela do jogo: munição e habilidades
+
+Game screen: the level reached and unlocked ships
+= Tela do jogo: o nível alcançado e as naves desbloqueadas
+
+Game screen: coins, crafting resources, level and experience
+= Tela do jogo: moedas, recursos de criação, nível e experiência
+
+Game screen: money, level and experience
+= Tela do jogo: dinheiro, nível e experiência
+
+Game screen: the last finished level and scroll
+= Tela do jogo: o último nível concluído e o último pergaminho
+
+Game screen: grenades and the area reached
+= Tela do jogo: granadas e a área alcançada
+
+Game screen: health, act and chapter
+= Tela do jogo: vida, ato e capítulo
+
+Game screen: butterflies collected
+= Tela do jogo: borboletas coletadas
+
+Game screen: the current level and the levels shown
+= Tela do jogo: o nível atual e os níveis exibidos
+
+Game screen: ammo, medkits, grenades, weapons and chapters
+= Tela do jogo: munição, kits médicos, granadas, armas e capítulos
+
+Game screen: score, and each level's stars, best score and best time
+= Tela do jogo: pontuação e as estrelas, a melhor pontuação e o melhor tempo de cada nível
+
+Game screen: finished levels, secrets and deaths
+= Tela do jogo: níveis concluídos, segredos e mortes
+
+Game screen: finished day and night levels and each level's state
+= Tela do jogo: níveis diurnos e noturnos concluídos e o estado de cada nível
+
+Game screen: Originite and runs played
+= Tela do jogo: Originite e partidas jogadas
+
+Game screen: crystals and deaths, in total and by zone
+= Tela do jogo: cristais e mortes, no total e por zona

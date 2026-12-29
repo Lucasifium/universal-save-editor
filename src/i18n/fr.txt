@@ -70373,3 +70373,57 @@ save_fallback.dat. Close the game first.
 
 game_data.txt. Close the game first.
 = game_data.txt. Fermez d'abord le jeu.
+
+Game screen: each ball's damage, speed and recall
+= Écran de jeu : dégâts, vitesse et rappel de chaque balle
+
+Game screen: the chapter and the chapters unlocked
+= Écran de jeu : le chapitre et les chapitres débloqués
+
+Game screen: level, experience and kill counts
+= Écran de jeu : niveau, expérience et nombre d'ennemis tués
+
+Game screen: ammo and skills
+= Écran de jeu : munitions et compétences
+
+Game screen: the level reached and unlocked ships
+= Écran de jeu : le niveau atteint et les vaisseaux débloqués
+
+Game screen: coins, crafting resources, level and experience
+= Écran de jeu : pièces, ressources de fabrication, niveau et expérience
+
+Game screen: money, level and experience
+= Écran de jeu : argent, niveau et expérience
+
+Game screen: the last finished level and scroll
+= Écran de jeu : le dernier niveau terminé et le dernier parchemin
+
+Game screen: grenades and the area reached
+= Écran de jeu : grenades et zone atteinte
+
+Game screen: health, act and chapter
+= Écran de jeu : santé, acte et chapitre
+
+Game screen: butterflies collected
+= Écran de jeu : papillons ramassés
+
+Game screen: the current level and the levels shown
+= Écran de jeu : le niveau actuel et les niveaux affichés
+
+Game screen: ammo, medkits, grenades, weapons and chapters
+= Écran de jeu : munitions, trousses de soin, grenades, armes et chapitres
+
+Game screen: score, and each level's stars, best score and best time
+= Écran de jeu : score, puis étoiles, meilleur score et meilleur temps de chaque niveau
+
+Game screen: finished levels, secrets and deaths
+= Écran de jeu : niveaux terminés, secrets et morts
+
+Game screen: finished day and night levels and each level's state
+= Écran de jeu : niveaux de jour et de nuit terminés et état de chaque niveau
+
+Game screen: Originite and runs played
+= Écran de jeu : Originite et parties jouées
+
+Game screen: crystals and deaths, in total and by zone
+= Écran de jeu : cristaux et morts, au total et par zone

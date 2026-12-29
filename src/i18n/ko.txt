@@ -70342,3 +70342,57 @@ save_fallback.dat. Close the game first.
 
 game_data.txt. Close the game first.
 = game_data.txt. 먼저 게임을 종료하세요.
+
+Game screen: each ball's damage, speed and recall
+= 게임 화면: 각 공의 피해, 속도, 회수
+
+Game screen: the chapter and the chapters unlocked
+= 게임 화면: 현재 챕터와 해금한 챕터
+
+Game screen: level, experience and kill counts
+= 게임 화면: 레벨, 경험치, 처치 수
+
+Game screen: ammo and skills
+= 게임 화면: 탄약과 기술
+
+Game screen: the level reached and unlocked ships
+= 게임 화면: 도달한 레벨과 해금한 기체
+
+Game screen: coins, crafting resources, level and experience
+= 게임 화면: 코인, 제작 재료, 레벨, 경험치
+
+Game screen: money, level and experience
+= 게임 화면: 돈, 레벨, 경험치
+
+Game screen: the last finished level and scroll
+= 게임 화면: 마지막으로 완료한 레벨과 두루마리
+
+Game screen: grenades and the area reached
+= 게임 화면: 수류탄과 도달한 지역
+
+Game screen: health, act and chapter
+= 게임 화면: 체력, 막, 챕터
+
+Game screen: butterflies collected
+= 게임 화면: 모은 나비
+
+Game screen: the current level and the levels shown
+= 게임 화면: 현재 레벨과 표시된 레벨
+
+Game screen: ammo, medkits, grenades, weapons and chapters
+= 게임 화면: 탄약, 구급상자, 수류탄, 무기, 챕터
+
+Game screen: score, and each level's stars, best score and best time
+= 게임 화면: 점수와 각 레벨의 별, 최고 점수, 최고 기록
+
+Game screen: finished levels, secrets and deaths
+= 게임 화면: 완료한 레벨, 비밀, 사망 횟수
+
+Game screen: finished day and night levels and each level's state
+= 게임 화면: 완료한 낮·밤 레벨과 각 레벨의 상태
+
+Game screen: Originite and runs played
+= 게임 화면: Originite와 플레이한 횟수
+
+Game screen: crystals and deaths, in total and by zone
+= 게임 화면: 수정과 사망 횟수(합계 및 구역별)

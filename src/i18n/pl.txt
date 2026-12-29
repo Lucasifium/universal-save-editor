@@ -70376,3 +70376,57 @@ save_fallback.dat. Close the game first.
 
 game_data.txt. Close the game first.
 = game_data.txt. Najpierw zamknij grę.
+
+Game screen: each ball's damage, speed and recall
+= Ekran gry: obrażenia, szybkość i przywoływanie każdej kuli
+
+Game screen: the chapter and the chapters unlocked
+= Ekran gry: rozdział i odblokowane rozdziały
+
+Game screen: level, experience and kill counts
+= Ekran gry: poziom, doświadczenie i liczba zabójstw
+
+Game screen: ammo and skills
+= Ekran gry: amunicja i umiejętności
+
+Game screen: the level reached and unlocked ships
+= Ekran gry: osiągnięty poziom i odblokowane statki
+
+Game screen: coins, crafting resources, level and experience
+= Ekran gry: monety, surowce do wytwarzania, poziom i doświadczenie
+
+Game screen: money, level and experience
+= Ekran gry: pieniądze, poziom i doświadczenie
+
+Game screen: the last finished level and scroll
+= Ekran gry: ostatni ukończony poziom i zwój
+
+Game screen: grenades and the area reached
+= Ekran gry: granaty i osiągnięty obszar
+
+Game screen: health, act and chapter
+= Ekran gry: zdrowie, akt i rozdział
+
+Game screen: butterflies collected
+= Ekran gry: zebrane motyle
+
+Game screen: the current level and the levels shown
+= Ekran gry: bieżący poziom i widoczne poziomy
+
+Game screen: ammo, medkits, grenades, weapons and chapters
+= Ekran gry: amunicja, apteczki, granaty, broń i rozdziały
+
+Game screen: score, and each level's stars, best score and best time
+= Ekran gry: wynik oraz gwiazdki, najlepszy wynik i czas każdego poziomu
+
+Game screen: finished levels, secrets and deaths
+= Ekran gry: ukończone poziomy, sekrety i zgony
+
+Game screen: finished day and night levels and each level's state
+= Ekran gry: ukończone poziomy dzienne i nocne oraz stan każdego poziomu
+
+Game screen: Originite and runs played
+= Ekran gry: Originite i rozegrane podejścia
+
+Game screen: crystals and deaths, in total and by zone
+= Ekran gry: kryształy i zgony, łącznie i według stref

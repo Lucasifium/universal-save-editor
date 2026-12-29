@@ -70374,3 +70374,57 @@ save_fallback.dat. Close the game first.
 
 game_data.txt. Close the game first.
 = game_data.txt。先にゲームを閉じてください。
+
+Game screen: each ball's damage, speed and recall
+= ゲーム画面：各ボールのダメージ、速度、回収
+
+Game screen: the chapter and the chapters unlocked
+= ゲーム画面：現在の章と解放済みの章
+
+Game screen: level, experience and kill counts
+= ゲーム画面：レベル、経験値、撃破数
+
+Game screen: ammo and skills
+= ゲーム画面：弾薬とスキル
+
+Game screen: the level reached and unlocked ships
+= ゲーム画面：到達レベルと解放済みの機体
+
+Game screen: coins, crafting resources, level and experience
+= ゲーム画面：コイン、クラフト素材、レベル、経験値
+
+Game screen: money, level and experience
+= ゲーム画面：所持金、レベル、経験値
+
+Game screen: the last finished level and scroll
+= ゲーム画面：最後にクリアしたレベルと巻物
+
+Game screen: grenades and the area reached
+= ゲーム画面：グレネードと到達エリア
+
+Game screen: health, act and chapter
+= ゲーム画面：体力、幕、章
+
+Game screen: butterflies collected
+= ゲーム画面：集めた蝶
+
+Game screen: the current level and the levels shown
+= ゲーム画面：現在のレベルと表示中のレベル数
+
+Game screen: ammo, medkits, grenades, weapons and chapters
+= ゲーム画面：弾薬、回復キット、グレネード、武器、章
+
+Game screen: score, and each level's stars, best score and best time
+= ゲーム画面：スコアと、各レベルの星、最高スコア、ベストタイム
+
+Game screen: finished levels, secrets and deaths
+= ゲーム画面：クリア数、隠し要素、死亡回数
+
+Game screen: finished day and night levels and each level's state
+= ゲーム画面：クリアした昼と夜のレベル数と各レベルの状態
+
+Game screen: Originite and runs played
+= ゲーム画面：Originiteとプレイ回数
+
+Game screen: crystals and deaths, in total and by zone
+= ゲーム画面：クリスタルと死亡回数（合計とゾーン別）

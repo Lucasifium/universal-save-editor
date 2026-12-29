@@ -70376,3 +70376,57 @@ save_fallback.dat. Close the game first.
 
 game_data.txt. Close the game first.
 = game_data.txt. Schließe zuerst das Spiel.
+
+Game screen: each ball's damage, speed and recall
+= Spielansicht: Schaden, Tempo und Rückruf jeder Kugel
+
+Game screen: the chapter and the chapters unlocked
+= Spielansicht: das Kapitel und die freigeschalteten Kapitel
+
+Game screen: level, experience and kill counts
+= Spielansicht: Stufe, Erfahrung und Abschüsse
+
+Game screen: ammo and skills
+= Spielansicht: Munition und Fähigkeiten
+
+Game screen: the level reached and unlocked ships
+= Spielansicht: das erreichte Level und freigeschaltete Schiffe
+
+Game screen: coins, crafting resources, level and experience
+= Spielansicht: Münzen, Handwerksmaterial, Stufe und Erfahrung
+
+Game screen: money, level and experience
+= Spielansicht: Geld, Stufe und Erfahrung
+
+Game screen: the last finished level and scroll
+= Spielansicht: das zuletzt abgeschlossene Level und die letzte Schriftrolle
+
+Game screen: grenades and the area reached
+= Spielansicht: Granaten und das erreichte Gebiet
+
+Game screen: health, act and chapter
+= Spielansicht: Gesundheit, Akt und Kapitel
+
+Game screen: butterflies collected
+= Spielansicht: gesammelte Schmetterlinge
+
+Game screen: the current level and the levels shown
+= Spielansicht: das aktuelle Level und die angezeigten Level
+
+Game screen: ammo, medkits, grenades, weapons and chapters
+= Spielansicht: Munition, Medikits, Granaten, Waffen und Kapitel
+
+Game screen: score, and each level's stars, best score and best time
+= Spielansicht: Punktzahl sowie Sterne, Bestwertung und Bestzeit jedes Levels
+
+Game screen: finished levels, secrets and deaths
+= Spielansicht: abgeschlossene Level, Geheimnisse und Tode
+
+Game screen: finished day and night levels and each level's state
+= Spielansicht: abgeschlossene Tages- und Nachtlevel und der Stand jedes Levels
+
+Game screen: Originite and runs played
+= Spielansicht: Originite und gespielte Durchläufe
+
+Game screen: crystals and deaths, in total and by zone
+= Spielansicht: Kristalle und Tode, insgesamt und je Zone

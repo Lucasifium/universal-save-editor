@@ -70372,3 +70372,57 @@ save_fallback.dat. Close the game first.
 
 game_data.txt. Close the game first.
 = game_data.txt. Сначала закройте игру.
+
+Game screen: each ball's damage, speed and recall
+= Экран игры: урон, скорость и возврат каждого шара
+
+Game screen: the chapter and the chapters unlocked
+= Экран игры: глава и открытые главы
+
+Game screen: level, experience and kill counts
+= Экран игры: уровень, опыт и число убийств
+
+Game screen: ammo and skills
+= Экран игры: боеприпасы и навыки
+
+Game screen: the level reached and unlocked ships
+= Экран игры: достигнутый уровень и открытые корабли
+
+Game screen: coins, crafting resources, level and experience
+= Экран игры: монеты, материалы, уровень и опыт
+
+Game screen: money, level and experience
+= Экран игры: деньги, уровень и опыт
+
+Game screen: the last finished level and scroll
+= Экран игры: последний пройденный уровень и свиток
+
+Game screen: grenades and the area reached
+= Экран игры: гранаты и достигнутая область
+
+Game screen: health, act and chapter
+= Экран игры: здоровье, акт и глава
+
+Game screen: butterflies collected
+= Экран игры: собранные бабочки
+
+Game screen: the current level and the levels shown
+= Экран игры: текущий уровень и показанные уровни
+
+Game screen: ammo, medkits, grenades, weapons and chapters
+= Экран игры: боеприпасы, аптечки, гранаты, оружие и главы
+
+Game screen: score, and each level's stars, best score and best time
+= Экран игры: счёт, а также звёзды, рекорд и лучшее время каждого уровня
+
+Game screen: finished levels, secrets and deaths
+= Экран игры: пройденные уровни, секреты и смерти
+
+Game screen: finished day and night levels and each level's state
+= Экран игры: пройденные дневные и ночные уровни и состояние каждого уровня
+
+Game screen: Originite and runs played
+= Экран игры: Originite и число забегов
+
+Game screen: crystals and deaths, in total and by zone
+= Экран игры: кристаллы и смерти, всего и по зонам

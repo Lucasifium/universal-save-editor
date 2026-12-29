@@ -70373,3 +70373,57 @@ save_fallback.dat. Close the game first.
 
 game_data.txt. Close the game first.
 = game_data.txt. Önce oyunu kapatın.
+
+Game screen: each ball's damage, speed and recall
+= Oyun ekranı: her topun hasarı, hızı ve geri çağrılması
+
+Game screen: the chapter and the chapters unlocked
+= Oyun ekranı: bölüm ve açılan bölümler
+
+Game screen: level, experience and kill counts
+= Oyun ekranı: seviye, deneyim ve öldürme sayıları
+
+Game screen: ammo and skills
+= Oyun ekranı: cephane ve yetenekler
+
+Game screen: the level reached and unlocked ships
+= Oyun ekranı: ulaşılan seviye ve açılan gemiler
+
+Game screen: coins, crafting resources, level and experience
+= Oyun ekranı: jetonlar, üretim kaynakları, seviye ve deneyim
+
+Game screen: money, level and experience
+= Oyun ekranı: para, seviye ve deneyim
+
+Game screen: the last finished level and scroll
+= Oyun ekranı: son bitirilen seviye ve parşömen
+
+Game screen: grenades and the area reached
+= Oyun ekranı: el bombaları ve ulaşılan bölge
+
+Game screen: health, act and chapter
+= Oyun ekranı: sağlık, perde ve bölüm
+
+Game screen: butterflies collected
+= Oyun ekranı: toplanan kelebekler
+
+Game screen: the current level and the levels shown
+= Oyun ekranı: geçerli seviye ve gösterilen seviyeler
+
+Game screen: ammo, medkits, grenades, weapons and chapters
+= Oyun ekranı: cephane, sağlık kitleri, el bombaları, silahlar ve bölümler
+
+Game screen: score, and each level's stars, best score and best time
+= Oyun ekranı: puan ve her seviyenin yıldızları, en iyi puanı ve en iyi süresi
+
+Game screen: finished levels, secrets and deaths
+= Oyun ekranı: bitirilen seviyeler, sırlar ve ölümler
+
+Game screen: finished day and night levels and each level's state
+= Oyun ekranı: bitirilen gündüz ve gece seviyeleri ve her seviyenin durumu
+
+Game screen: Originite and runs played
+= Oyun ekranı: Originite ve oynanan turlar
+
+Game screen: crystals and deaths, in total and by zone
+= Oyun ekranı: kristaller ve ölümler, toplam ve bölgeye göre

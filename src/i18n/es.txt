@@ -70374,3 +70374,57 @@ save_fallback.dat. Close the game first.
 
 game_data.txt. Close the game first.
 = game_data.txt. Cierra primero el juego.
+
+Game screen: each ball's damage, speed and recall
+= Pantalla del juego: daño, velocidad y recuperación de cada bola
+
+Game screen: the chapter and the chapters unlocked
+= Pantalla del juego: el capítulo y los capítulos desbloqueados
+
+Game screen: level, experience and kill counts
+= Pantalla del juego: nivel, experiencia y bajas
+
+Game screen: ammo and skills
+= Pantalla del juego: munición y habilidades
+
+Game screen: the level reached and unlocked ships
+= Pantalla del juego: el nivel alcanzado y las naves desbloqueadas
+
+Game screen: coins, crafting resources, level and experience
+= Pantalla del juego: monedas, recursos de fabricación, nivel y experiencia
+
+Game screen: money, level and experience
+= Pantalla del juego: dinero, nivel y experiencia
+
+Game screen: the last finished level and scroll
+= Pantalla del juego: el último nivel completado y el último pergamino
+
+Game screen: grenades and the area reached
+= Pantalla del juego: granadas y la zona alcanzada
+
+Game screen: health, act and chapter
+= Pantalla del juego: salud, acto y capítulo
+
+Game screen: butterflies collected
+= Pantalla del juego: mariposas recogidas
+
+Game screen: the current level and the levels shown
+= Pantalla del juego: el nivel actual y los niveles mostrados
+
+Game screen: ammo, medkits, grenades, weapons and chapters
+= Pantalla del juego: munición, botiquines, granadas, armas y capítulos
+
+Game screen: score, and each level's stars, best score and best time
+= Pantalla del juego: puntuación y las estrellas, mejor puntuación y mejor tiempo de cada nivel
+
+Game screen: finished levels, secrets and deaths
+= Pantalla del juego: niveles completados, secretos y muertes
+
+Game screen: finished day and night levels and each level's state
+= Pantalla del juego: niveles de día y noche completados y el estado de cada nivel
+
+Game screen: Originite and runs played
+= Pantalla del juego: Originite y partidas jugadas
+
+Game screen: crystals and deaths, in total and by zone
+= Pantalla del juego: cristales y muertes, en total y por zona
