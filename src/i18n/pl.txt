@@ -81969,3 +81969,42 @@ High scores 10
 Game screen: the scores in all ten high score tables
 = Ekran gry: wyniki we wszystkich dziesięciu tabelach rekordów
 
+
+Matchsticks
+= Zapałki
+
+Gold hearts
+= Złote serca
+
+Bubbles popped
+= Przebite bąbelki
+
+Firecrackers collected
+= Zebrane petardy
+
+Comic {0}
+= Komiks {0}
+
+Movie {0}
+= Film {0}
+
+Photo {0}
+= Zdjęcie {0}
+
+A saved game from the game's save folder. Money, items, and the experience, health and stats of your heroes. Close the game first.
+= Zapis gry z folderu zapisów. Pieniądze, przedmioty oraz doświadczenie, zdrowie i statystyki bohaterów. Najpierw zamknij grę.
+
+Prince
+= Książę
+
+Champion {0}
+= Czempion {0}
+
+Troop {0}
+= Oddział {0}
+
+Horse {0}
+= Koń {0}
+
+Officer {0}
+= Oficer {0}

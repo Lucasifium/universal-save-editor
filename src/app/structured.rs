@@ -207,7 +207,7 @@ impl App {
         // "Harmony of Dissonance: " on every tab says nothing and pushes them onto a second row.
         let shared = shared_start(list.iter().map(|s| s.title.as_str()));
         for s in list.iter().filter(|_| !paged) {
-            if tab(ui, &s.title[shared..], on_game && s.title == open, s.edited, "") {
+            if tab(ui, &tab_name(&s.title, shared, crate::i18n::current().code), on_game && s.title == open, s.edited, "") {
                 pick = Some(Some(s.title.clone()));
             }
         }
@@ -589,9 +589,30 @@ fn shared_start<'a>(mut titles: impl Iterator<Item = &'a str> + Clone) -> usize 
     end.filter(|_| titles.nth(1).is_some()).unwrap_or(0)
 }
 
+/// The title as its tab shows it. What is left after the shared words starts a label of its own
+/// ("Slot 1: characters" becomes "Characters").
+fn tab_name<'a>(title: &'a str, shared: usize, lang: &str) -> std::borrow::Cow<'a, str> {
+    let rest = &title[shared..];
+    let mut chars = rest.chars();
+    match chars.next() {
+        Some(c) if shared > 0 && c.is_lowercase() => {
+            let first = if c == 'i' && lang == "tr" { "İ".to_string() } else { c.to_uppercase().collect() };
+            (first + chars.as_str()).into()
+        }
+        _ => rest.into(),
+    }
+}
+
 #[cfg(test)]
 mod tests {
-    use super::shared_start;
+    use super::{shared_start, tab_name};
+
+    #[test]
+    fn a_shortened_tab_starts_with_a_capital() {
+        assert_eq!(tab_name("Slot 1: hero items", 8, "en"), "Hero items");
+        assert_eq!(tab_name("1: items", 3, "tr"), "İtems");
+        assert_eq!(tab_name("items", 0, "en"), "items");
+    }
 
     #[test]
     fn tabs_leave_out_the_words_they_share() {

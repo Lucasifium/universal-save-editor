@@ -81935,3 +81935,42 @@ High scores 10
 Game screen: the scores in all ten high score tables
 = 게임 화면: 하이 스코어 표 10개의 점수
 
+
+Matchsticks
+= 성냥
+
+Gold hearts
+= 황금 하트
+
+Bubbles popped
+= 터뜨린 거품
+
+Firecrackers collected
+= 모은 폭죽
+
+Comic {0}
+= 만화 {0}
+
+Movie {0}
+= 영상 {0}
+
+Photo {0}
+= 사진 {0}
+
+A saved game from the game's save folder. Money, items, and the experience, health and stats of your heroes. Close the game first.
+= 게임 저장 폴더의 저장 파일입니다. 돈, 아이템, 영웅의 경험치, 체력, 능력치를 바꿉니다. 먼저 게임을 종료하세요.
+
+Prince
+= 왕자
+
+Champion {0}
+= 챔피언 {0}
+
+Troop {0}
+= 부대 {0}
+
+Horse {0}
+= 말 {0}
+
+Officer {0}
+= 무장 {0}
