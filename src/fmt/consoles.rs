@@ -241,11 +241,13 @@ fn big(d: &[u8]) -> bool {
     d.len() == 0x800C
 }
 
+/// The length of the file, then the number of the game: Captain Toad: Treasure Tracker shares the
+/// rest of the layout.
 fn world_slots(d: &[u8]) -> Vec<(String, usize)> {
     let sum = |b: [u8; 4]| has(d, 0, &b);
     let good = match d.len() {
-        0x800C => has(d, 8, &[0, 0, 0x80, 0xC]) && sum(crc32(&d[4..]).to_be_bytes()),
-        0x1_000C => has(d, 8, &[0xC, 0, 1, 0]) && sum(crc32(&d[4..]).to_le_bytes()),
+        0x800C => has(d, 8, &[0, 0, 0x80, 0xC, 0, 0, 0, 8]) && sum(crc32(&d[4..]).to_be_bytes()),
+        0x1_000C => has(d, 8, &[0xC, 0, 1, 0, 0x15, 0, 0, 0]) && sum(crc32(&d[4..]).to_le_bytes()),
         _ => false,
     };
     if good { vec![(String::new(), if big(d) { 0xD8 } else { 0xE0 })] } else { vec![] }
@@ -515,7 +517,7 @@ mod tests {
             }
             "aw" => put(&mut d, 0, &[&[9][..], &[0; 23], &[0xE8, 7]].concat()),
             "ml1" => d[0] = 10,
-            "sm3" => put(&mut d, 8, &[0, 0, 0x80, 0xC]),
+            "sm3" => put(&mut d, 8, &[0, 0, 0x80, 0xC, 0, 0, 0, 8]),
             "mkw" => {
                 put(&mut d, 0, &[4, 3, 2, 1]);
                 for list in [DRIVERS, SEEN, MASK] {

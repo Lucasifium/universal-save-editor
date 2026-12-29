@@ -24,7 +24,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>A</strong> (83)</summary>
+<summary><strong>A</strong> (84)</summary>
 
 | Game | Screen |
 |---|---|
