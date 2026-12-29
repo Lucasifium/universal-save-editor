@@ -1,0 +1,21 @@
+name = "Krater"
+tab = "Party"
+accent = [200, 110, 50]
+kind = "Krater save"
+markers = ["/Party/Money"]
+subtitle = '''The file dummy_backend. Money and the experience of every character. Close the game first.'''
+tiles = [
+    ["Money", "/Party/Money"],
+]
+
+[[lists]]
+title = "Party"
+path = "/Party"
+shape = "map"
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+cols = [
+    ["Experience", "/Experience"],
+]

@@ -1129,6 +1129,29 @@ pub mod yaml;
 pub mod bl4;
 pub mod bl4_serial;
 pub mod x4;
+pub mod heroes7;
+pub mod xuan_yuan4;
+pub mod hells_highway;
+pub mod wind_fantasy3;
+pub mod nba2k;
+pub mod three_kingdoms12;
+pub mod jin_yong;
+pub mod pal3;
+pub mod dungeon_defenders;
+pub mod ys_celceta;
+pub mod dw6;
+pub mod orochiz;
+pub mod dmc2_hd;
+pub mod taikou5;
+pub mod three_kingdoms3;
+pub mod pal4;
+pub mod pal5q;
+pub mod xuan_yuan;
+pub mod blade_sword;
+pub mod gujian;
+pub mod battle_brothers;
+pub mod krater;
+pub mod fantasy_sango5;
 pub mod txr_names;
 
 use crate::tree::TreeDoc;
@@ -1174,6 +1197,33 @@ const ADVENTURES: &[Format] = &[
     (sierra_agi::looks, sierra_agi::parse),
     (sierra_sci0::looks, sierra_sci0::parse),
     (qfg1::looks, qfg1::parse),
+];
+
+/// PC games whose saves are plain numbers at places of their own.
+const PLAIN_PC: &[Format] = &[
+    (ys_celceta::looks, ys_celceta::parse),
+    (dw6::looks, dw6::parse),
+    (orochiz::looks, orochiz::parse),
+    (dmc2_hd::looks, dmc2_hd::parse),
+    (taikou5::looks, taikou5::parse),
+    (three_kingdoms3::looks, three_kingdoms3::parse),
+    (pal4::looks, pal4::parse),
+    (pal5q::looks, pal5q::parse),
+    (xuan_yuan::looks, xuan_yuan::parse),
+    (blade_sword::looks, blade_sword::parse),
+    (gujian::looks, gujian::parse),
+    (battle_brothers::looks, battle_brothers::parse),
+    (krater::looks, krater::parse),
+    (fantasy_sango5::looks, fantasy_sango5::parse),
+    (xuan_yuan4::looks, xuan_yuan4::parse),
+    (hells_highway::looks, hells_highway::parse),
+    (wind_fantasy3::looks, wind_fantasy3::parse),
+    (nba2k::looks, nba2k::parse),
+    (three_kingdoms12::looks, three_kingdoms12::parse),
+    (jin_yong::looks, jin_yong::parse),
+    (pal3::looks, pal3::parse),
+    (dungeon_defenders::looks, dungeon_defenders::parse),
+    (heroes7::looks, heroes7::parse),
 ];
 
 /// Strategy games, space sims and role-playing games of the nineties and after.
@@ -2313,7 +2363,7 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             }
         }
     }
-    for (looks, parse) in CLASSICS.into_iter().chain(ADVENTURES.iter().copied()).chain(pc::READERS.iter().copied()) {
+    for (looks, parse) in CLASSICS.into_iter().chain(ADVENTURES.iter().chain(PLAIN_PC).copied()).chain(pc::READERS.iter().copied()) {
         if looks(d) {
             if let Ok(t) = parse(d) {
                 return Some(t);

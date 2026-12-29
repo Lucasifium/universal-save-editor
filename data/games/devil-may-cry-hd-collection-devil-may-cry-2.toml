@@ -1,0 +1,15 @@
+name = "Devil May Cry HD Collection (Devil May Cry 2)"
+tab = "Saves"
+accent = [170, 40, 50]
+kind = "Devil May Cry 2 save"
+markers = ["/Saves"]
+subtitle = '''dmc2.sav from the game's save folder. The red orbs of every saved game. Close the game first.'''
+
+[[tables]]
+title = "Saves"
+path = "/Saves"
+cols = [
+    ["Red orbs", "/Red orbs"],
+    ["Play time", "/Play time"],
+    ["Saved on", "/Saved on"],
+]
