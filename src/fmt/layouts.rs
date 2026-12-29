@@ -6,13 +6,15 @@
 //!
 //! A layout file has three kinds of lines:
 //! - `@name|0=Off|1=On`: a list of named values.
-//! - `#Slot|stride|count`: the lines below repeat for each slot (`#` alone ends that).
+//! - `#Slot|stride|count` (or `#Saves>Slot`, slots kept in a group): the lines below repeat for each slot (`#` alone ends that).
 //! - `Group>Name|offset|type|limits`: a value. The offset is hexadecimal and counts from the slot.
 //!   After `=` it counts from the start of the save, wherever the values start.
 //!   Types are u8 to u32, i16 and i32, `b3` (one bit), `n3` (one bit, 0 = yes), `w17` and `v17` (the same
 //!   in a 32-bit number) and `u8:4:2` (two
 //!   bits from bit 4). A `+1` after the type is added to the stored number. `u16/6` is a count
-//!   kept as so many parts to one and shown in whole ones (six pellets to a shell). Limits are `0..99`, or `@name` for a list.
+//!   kept as so many parts to one and shown in whole ones (six pellets to a shell). `i32/10` is an
+//!   amount kept in tenths. `t14` is a text of 14 bytes, shown only. Limits are `0..99`, `@name` for a list, or
+//!   `-` for a value that is only shown.
 
 use std::borrow::Cow;
 use std::collections::HashMap;
@@ -24,27 +26,28 @@ use crate::tree::TreeDoc;
 
 pub struct Layout {
     pub kind: &'static str,
-    text: &'static str,
+    pub(super) text: &'static str,
     /// The save, when the file is this game's.
-    open: fn(&[u8]) -> Option<Open>,
+    pub(super) open: fn(&[u8]) -> Option<Open>,
     /// Puts the values back into the file, when `open` had to take them out of it.
-    put: Option<Wrap>,
+    pub(super) put: Option<Wrap>,
     /// Whether the slot that starts here is in use.
-    used: fn(&[u8]) -> bool,
-    checksum: Checksum,
-    note: &'static str,
+    pub(super) used: fn(&[u8]) -> bool,
+    pub(super) checksum: Checksum,
+    /// What the screen says; empty for a game played in an emulator.
+    pub(super) note: &'static str,
 }
 
-struct Open<'a> {
-    data: Cow<'a, [u8]>,
+pub(super) struct Open<'a> {
+    pub(super) data: Cow<'a, [u8]>,
     /// Where the values start.
-    base: isize,
-    big_endian: bool,
+    pub(super) base: isize,
+    pub(super) big_endian: bool,
     /// Values this version of the game doesn't have.
-    without: &'static [&'static str],
+    pub(super) without: &'static [&'static str],
 }
 
-fn plain(data: &[u8], base: isize, big_endian: bool) -> Option<Open<'_>> {
+pub(super) fn plain(data: &[u8], base: isize, big_endian: bool) -> Option<Open<'_>> {
     Some(Open { data: Cow::Borrowed(data), base, big_endian, without: &[] })
 }
 
@@ -122,7 +125,7 @@ fn hex(s: Option<&str>) -> Option<usize> {
 }
 
 fn value(b: &mut Builder, slot: Option<&str>, path: &str, at: usize, ty: &str, limits: &str, lists: &HashMap<&str, Vec<(String, u64)>>) -> Result<(), String> {
-    let mut p: Vec<&str> = slot.into_iter().collect();
+    let mut p: Vec<&str> = slot.iter().flat_map(|s| s.split('>')).collect();
     p.extend(path.split('>'));
     let bad = || format!("bad layout type: {path} {ty} {limits}");
     if let Some(bit) = ty.strip_prefix(['b', 'n']) {
@@ -141,6 +144,18 @@ fn value(b: &mut Builder, slot: Option<&str>, path: &str, at: usize, ty: &str, l
         b.ranged(&p, at, Kind::WholesU16(one.parse().map_err(|_| bad())?), lo, hi);
         return Ok(());
     }
+    if let Some(n) = ty.strip_prefix('t') {
+        let n: usize = n.parse().map_err(|_| bad())?;
+        if let Some(t) = b.d.get(at..at + n) {
+            let end = t.iter().position(|c| *c < b' ').unwrap_or(n);
+            b.info(&p, String::from_utf8_lossy(&t[..end]).trim_end());
+        }
+        return Ok(());
+    }
+    if ty == "i32/10" {
+        b.field(&p, at, Kind::TenthsI32);
+        return Ok(());
+    }
     let (ty, add) = ty.split_once('+').map_or((ty, 0), |(t, a)| (t, a.parse().unwrap_or(0)));
     let mut it = ty.split(':');
     let kind = match it.next() {
@@ -151,6 +166,12 @@ fn value(b: &mut Builder, slot: Option<&str>, path: &str, at: usize, ty: &str, l
         Some("i32") => Kind::I32,
         _ => return Err(bad()),
     };
+    if limits == "-" {
+        if let Some(v) = super::fields::read(b.d, at, kind, b.big_endian) {
+            b.info(&p, v);
+        }
+        return Ok(());
+    }
     let bits: Option<(u32, u32)> = it.next().and_then(|s| s.parse().ok()).zip(it.next().and_then(|s| s.parse().ok()));
     if let Some(name) = limits.strip_prefix('@') {
         let list = lists.get(name).ok_or_else(bad)?;
@@ -173,7 +194,7 @@ fn sum8(d: &[u8]) -> u32 {
     d.iter().fold(0, |a, &b| a.wrapping_add(u32::from(b)))
 }
 
-fn always(_: &[u8]) -> bool {
+pub(super) fn always(_: &[u8]) -> bool {
     true
 }
 

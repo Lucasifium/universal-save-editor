@@ -1,0 +1,28 @@
+name = "Dune (1992)"
+tab = "Arrakis"
+accent = [210, 130, 50]
+kind = "Dune save"
+markers = ["/Stock/Spice (tens of kg)"]
+subtitle = '''Close the game first.'''
+tiles = [["Spice (tens of kg)", "/Stock/Spice (tens of kg)"]]
+
+[[sections]]
+title = "Stock"
+rows = [
+    ["Spice (tens of kg)", "/Stock/Spice (tens of kg)"],
+]
+
+[[tables]]
+title = "Troops"
+path = "/Troops"
+cols = [["Motivation", "/Motivation"], ["Spice skill", "/Spice skill"], ["Military skill", "/Military skill"], ["Ecology skill", "/Ecology skill"], ["People (tens)", "/People (tens)"]]
+
+[[tables]]
+title = "Troop equipment"
+path = "/Troops"
+cols = [["Harvesters", "/Harvesters"], ["Ornithopters", "/Ornithopters"], ["Krys knives", "/Krys knives"], ["Laser guns", "/Laser guns"], ["Weirding modules", "/Weirding modules"], ["Atomics", "/Atomics"], ["Bulbs", "/Bulbs"]]
+
+[[tables]]
+title = "Places"
+path = "/Places"
+cols = [["Harvesters", "/Harvesters"], ["Ornithopters", "/Ornithopters"], ["Krys knives", "/Krys knives"], ["Laser guns", "/Laser guns"], ["Weirding modules", "/Weirding modules"], ["Atomics", "/Atomics"], ["Bulbs", "/Bulbs"], ["Water", "/Water"], ["Spice field", "/Spice field"], ["Spice density", "/Spice density"]]
