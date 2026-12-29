@@ -76965,6 +76965,57 @@ Game screen: health, max health and Whimsical Stars, and each weapon's type, lev
 Game screen: gold, every character's level, stats, magic and equipment, items, crew, the ship's cannons and accessories, and super moves
 = 遊戲畫面：金幣，每名角色的等級、能力值、魔法和裝備，物品、船員、飛船的火砲和配件，以及必殺技
 
+Game screen: the player's name, the campaign difficulty, and the best score and number of plays of every mission
+= 遊戲畫面：玩家名稱、戰役難度，以及每個任務的最高分和遊玩次數
+
+Game screen: money, the driver's name, and the scores of every event
+= 遊戲畫面：金錢、車手名稱和每個賽事的得分
+
+Game screen: gold, and the experience, health and attributes of the hero and every companion
+= 遊戲畫面：金幣，以及主角和每位同伴的經驗、生命值和屬性
+
+Game screen: money, items, and every character's health and magic
+= 遊戲畫面：金錢、物品，以及每個角色的體力和魔力
+
+The player file in Documents\\Battlestations-Pacific\\save. IJN missions are the Japanese campaign, USN missions the American one. Close the game first.
+= Documents\\Battlestations-Pacific\\save 中的 player 檔案。IJN 任務是日軍戰役，USN 任務是美軍戰役。請先關閉遊戲。
+
+0000000N.prfl in Documents\\My Games\\Clutch\\profiles. Close the game first.
+= Documents\\My Games\\Clutch\\profiles 中的 0000000N.prfl。請先關閉遊戲。
+
+slot0_<number> in Steam\\userdata\\<account>\\325600\\remote. Close the game first.
+= Steam\\userdata\\<account>\\325600\\remote 中的 slot0_<number>。請先關閉遊戲。
+
+saveNN.pak in the game's save folder. The money and items of the party you are playing, and everyone's health and magic. Close the game first.
+= 遊戲存檔資料夾中的 saveNN.pak。可修改目前隊伍的金錢和物品，以及所有人的體力和魔力。請先關閉遊戲。
+
+Judgment
+= 判斷
+
+Other parties
+= 其他隊伍
+
+party {0}
+= 隊伍 {0}
+
+Facility materials
+= 設施素材
+
+Weapon materials
+= 武器素材
+
+Weapon compatibility
+= 武器適性
+
+Dive
+= 俯衝
+
+Shadow Sprint
+= 暗影衝刺
+
+save.dat in Documents\\TecmoKoei\\Dynasty Warriors 8\\Savedata. Close the game first.
+= Documents\\TecmoKoei\\Dynasty Warriors 8\\Savedata 中的 save.dat。請先關閉遊戲。
+
 Close the emulator first. Health is in eighths of a heart, so 24 is three hearts. Only the first file is shown. The save is kept twice in the file; both copies and the file's check are written.
 = 請先關閉模擬器。生命值以八分之一顆心為單位，所以 24 是三顆心。只顯示第一個檔案。存檔在檔案中保存了兩份；兩份副本和檔案的校驗和都會寫入。
 
@@ -77237,3 +77288,17 @@ Knowledge points
 
 Fiona
 = 菲歐娜
+
+# src/fmt/pc/naruto_storm.rs
+
+storm3.s or storm3trilogy.S from Steam\userdata\<account>\234670\remote. Your Ryo. Close the game first.
+= Steam\userdata\<account>\234670\remote 中的 storm3.s 或 storm3trilogy.S。你的兩。請先關閉遊戲。
+
+stormr.s from Steam\userdata\<account>\272510\remote. Your Ryo and medals. Close the game first.
+= Steam\userdata\<account>\272510\remote 中的 stormr.s。你的兩和獎牌。請先關閉遊戲。
+
+Game screen: Ryo
+= 遊戲畫面：兩
+
+Game screen: Ryo and medals
+= 遊戲畫面：兩和獎牌

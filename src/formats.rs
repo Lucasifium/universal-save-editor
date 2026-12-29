@@ -350,6 +350,12 @@ pub enum Layer {
     Wreckfest,
     /// Tale of Immortal `.cache`: gzip with a key added to every byte.
     TaleOfImmortal,
+    /// Clutch: Lua text in a zlib stream with two scrambled bytes.
+    Clutch(fmt::clutch::Packed),
+    /// Battlestations: Pacific: Lua text in pieces of zlib data.
+    BattlestationsPacific(fmt::battlestations_pacific::Packed),
+    /// Sword Coast Legends: JSON XORed with a repeating key.
+    SwordCoast,
     /// JSON with bare `Infinity` / `NaN` numbers (Unity and .NET writers).
     NonFinite,
     /// Bloodstained: Ritual of the Night: GVAS XORed with a counter key stream.
@@ -692,6 +698,9 @@ impl Layer {
             Layer::PotionCraft => "Potion Craft save encryption".into(),
             Layer::Wreckfest => "Wreckfest block compression".into(),
             Layer::TaleOfImmortal => "Tale of Immortal key".into(),
+            Layer::Clutch(_) => "Clutch profile (zlib)".into(),
+            Layer::BattlestationsPacific(_) => "Battlestations: Pacific save (zlib)".into(),
+            Layer::SwordCoast => "Sword Coast Legends key".into(),
             Layer::NonFinite => "JSON with Infinity / NaN numbers".into(),
             Layer::Bloodstained(_) => "Bloodstained save obfuscation".into(),
             Layer::Wwz { .. } => "World War Z save encryption".into(),
@@ -1842,6 +1851,9 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::PotionCraft => fmt::potion::pack(&data)?,
         Layer::Wreckfest => fmt::wreckfest::pack(&data)?,
         Layer::TaleOfImmortal => fmt::tale_of_immortal::pack(&data),
+        Layer::Clutch(p) => fmt::clutch::close(p, &data),
+        Layer::BattlestationsPacific(p) => fmt::battlestations_pacific::close(p, &data),
+        Layer::SwordCoast => fmt::sword_coast::pack(&data),
         Layer::NonFinite => fmt::nonfinite::pack(&data)?,
         Layer::Bloodstained(around) => fmt::bloodstained::pack(&data, around),
         Layer::Wwz { seed } => fmt::wwz::pack(*seed, &data)?,
@@ -3185,6 +3197,15 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     }
     if let Some(gzip) = fmt::tale_of_immortal::open(data) {
         return Some((Layer::TaleOfImmortal, gzip));
+    }
+    if let Some((p, text)) = fmt::clutch::open(data) {
+        return Some((Layer::Clutch(p), text));
+    }
+    if let Some((p, text)) = fmt::battlestations_pacific::open(data) {
+        return Some((Layer::BattlestationsPacific(p), text));
+    }
+    if let Some(json) = fmt::sword_coast::open(data) {
+        return Some((Layer::SwordCoast, json));
     }
     if let Some(plain) = fmt::crypto::fallout_shelter_decrypt(data) {
         return Some((Layer::FalloutShelter, plain));

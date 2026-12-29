@@ -2,6 +2,10 @@
 
 /// (game name as in `games::GAMES`, genre key from `site::GENRES`).
 pub const GAME_GENRES: &[(&str, &str)] = &[
+    ("Battlestations: Pacific", "strategy"),
+    ("Clutch", "action"),
+    ("Sword Coast Legends", "rpg"),
+    ("Wind Fantasy 2 aLIVE", "rpg"),
     ("Codename: Iceman", "action"),
     ("Commander Keen: Invasion of the Vorticons", "action"),
     ("Commander Keen 4: Secret of the Oracle", "action"),
@@ -243,6 +247,8 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("ReStory: Chill Electronics Repairs", "simulation"),
     ("StarRupture", "survival"),
     ("ENDER MAGNOLIA: Bloom in the Mist", "action"),
+    ("Naruto Shippuden: Ultimate Ninja Storm 3 Full Burst", "action"),
+    ("Naruto Shippuden: Ultimate Ninja Storm Revolution", "action"),
     ("Naruto to Boruto: Shinobi Striker", "action"),
     ("HASTE: Broken Worlds", "action"),
     ("Chrono Ark", "rpg"),
