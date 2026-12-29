@@ -22,6 +22,9 @@ fn shifts(d: &[u8]) -> Option<Vec<(String, [usize; 2])>> {
     let (mut names, mut out) = (vec![], vec![]);
     while let Some(stages) = find(&d[at..end], b": [#stages: [") {
         let name = d[at..at + stages].strip_suffix(b"\"").and_then(|x| x.rsplit(|&b| b == b'"').next())?;
+        if name.len() > 64 || names.len() == 64 {
+            return None;
+        }
         let name = unique(&mut names, &String::from_utf8_lossy(name));
         at += stages;
         for (mark, place) in PLACES {
@@ -37,6 +40,9 @@ fn shifts(d: &[u8]) -> Option<Vec<(String, [usize; 2])>> {
                     }
                 }
                 n += 1;
+                if n > 10 {
+                    return None;
+                }
                 out.push((format!("{name}: {place} {n}"), digits));
                 at = close + 1;
                 if d[at..end].starts_with(b", ") {
