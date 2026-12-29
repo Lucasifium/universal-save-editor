@@ -11,14 +11,23 @@ pub const KIND: &str = "Dragon Ball Z: Budokai Tenkaichi 2 (PlayStation 2) save"
 
 const LEN: usize = 0x4000;
 const ITEMS: usize = 0x1f30;
+/// The items and characters, each a flag and a count.
+const SLOTS: usize = 0x22f;
 
 fn sum(d: &[u8]) -> u64 {
     let s: u32 = d[8..LEN].chunks(2).map(|w| u16::from_le_bytes([w[0], w[1]]) as u32).sum();
     ((s & 0xff) as u64) << 32 | (s >> 8 & 0xff) as u64
 }
 
+/// Budokai Tenkaichi 3 keeps a file of the same size with the same checksum, but other numbers
+/// where the obtained flags of this game's items are, and records right behind the checksum.
 pub fn looks(d: &[u8]) -> bool {
-    d.len() == LEN && u64::from_le_bytes(d[..8].try_into().unwrap()) == sum(d) && d[0x283c + 3] == 0 && d[8..].iter().any(|b| *b != 0)
+    d.len() == LEN
+        && u64::from_le_bytes(d[..8].try_into().unwrap()) == sum(d)
+        && d[0x283c + 3] == 0
+        && d[8..0x40].iter().all(|b| *b == 0)
+        && d[0x40..].iter().any(|b| *b != 0)
+        && d[ITEMS..ITEMS + SLOTS * 4].chunks_exact(4).all(|i| i[0] < 16 && i[1] == 0)
 }
 
 struct Item {
@@ -102,6 +111,21 @@ mod tests {
         let s = sum(&d);
         d[..8].copy_from_slice(&s.to_le_bytes());
         d
+    }
+
+    #[test]
+    fn the_next_games_save_is_refused() {
+        let mut d = sample();
+        d[ITEMS + 0x80..ITEMS + 0x82].copy_from_slice(&15_000u16.to_le_bytes());
+        let s = sum(&d);
+        d[..8].copy_from_slice(&s.to_le_bytes());
+        assert!(!looks(&d));
+        // A new save of it has no items yet.
+        d[ITEMS..].fill(0);
+        d[8] = 1;
+        let s = sum(&d);
+        d[..8].copy_from_slice(&s.to_le_bytes());
+        assert!(!looks(&d));
     }
 
     #[test]

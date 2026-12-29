@@ -34415,6 +34415,9 @@ Stash
 PlayerSave_N.sav from %LOCALAPPDATA%\\Towers\\Saved\\SaveGames\\<id>. The resources in the stash and the items in the bag. Close the game first.
 = %LOCALAPPDATA%\Towers\Saved\SaveGames\<id>의 PlayerSave_N.sav입니다. 보관함의 자원과 가방의 아이템을 편집합니다. 먼저 게임을 종료하세요.
 
+PlayerSave_N.sav from %LOCALAPPDATA%\\RevengeOfTheSavagePlanet\\Saved\\SaveGames. The resources in the stash and the items in the bag. Close the game first.
+= %LOCALAPPDATA%\RevengeOfTheSavagePlanet\Saved\SaveGames의 PlayerSave_N.sav입니다. 보관함의 자원과 가방의 아이템을 편집합니다. 먼저 게임을 종료하세요.
+
 systemdata.sav from %LOCALAPPDATA%\\BANDAI NAMCO Entertainment\\My Hero Ones Justice\\Saved\\SaveGames\\<id>. Cash. Close the game first.
 = %LOCALAPPDATA%\BANDAI NAMCO Entertainment\My Hero Ones Justice\Saved\SaveGames\<id>의 systemdata.sav입니다. 현금을 편집합니다. 먼저 게임을 종료하세요.
 
@@ -39497,6 +39500,9 @@ Game screen: the squad's experience, each trooper's experience, kills, injuries 
 
 Game screen: the stash resources (carbon, silicon, aluminium, alien alloy), the bag's items and the completion percentage
 = 게임 화면: 창고 자원(탄소, 실리콘, 알루미늄, 외계 합금), 가방의 아이템, 완료 비율
+
+Game screen: the stash resources (cash, carbon, silicon, aluminium), the bag's items and the completion percentage
+= 게임 화면: 창고 자원(돈, 탄소, 실리콘, 알루미늄), 가방의 아이템, 완료 비율
 
 Game screen: the stud counter (the save's checksum is rewritten)
 = 게임 화면: 스터드 카운터(세이브의 체크섬이 다시 기록됨)

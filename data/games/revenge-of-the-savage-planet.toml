@@ -1,0 +1,33 @@
+name = "Revenge of the Savage Planet"
+tab = "Stash"
+accent = [230, 90, 130]
+kind = "Unreal Engine save (TowersPlayerSaveGame)"
+markers = ["/SaveGameData/HomeSaveData", "/SaveGameData/LootStashInventoryItems"]
+subtitle = 'PlayerSave_N.sav from %LOCALAPPDATA%\RevengeOfTheSavagePlanet\Saved\SaveGames. The resources in the stash and the items in the bag. Close the game first.'
+
+[[sections]]
+title = "Progress"
+rows = [
+    ["Completion (%)", "/SaveGameData/PlayerStats/TotalCompletion"],
+]
+
+[[lists]]
+title = "Stash"
+path = "/SaveGameData/LootStashInventoryItems"
+shape = "array"
+id_key = "LootId"
+qty_keys = ["AmountInInventory"]
+names = [
+    ["Base_Cash", "Cash"],
+    ["Base_Carbon", "Carbon"],
+    ["Base_Silicon", "Silicon"],
+    ["Base_Aluminium", "Aluminium"],
+    ["Collectible_Fruit", "Fruit"],
+]
+
+[[lists]]
+title = "Bag"
+path = "/SaveGameData/LootBagInventoryItems"
+shape = "array"
+id_key = "LootId"
+qty_keys = ["AmountInInventory"]
