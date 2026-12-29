@@ -77868,3 +77868,84 @@ Shop points
 
 Game screen: the bolts to spend in the lab, for each of the three slots
 = 游戏界面：三个存档位各自可在实验室使用的螺栓
+
+Game screen: the day and how many leaf, bud and flower Pikmin of each color are in the Onions, for every slot in use
+= 游戏界面：每个已用存档位的天数，以及洋葱中各颜色的叶、花苞和花皮克敏数量
+
+A .gci file of a GameCube memory card, from an emulator or a memory card manager. The day and the Pikmin in the Onions of every slot in use. Close the emulator first.
+= GameCube 记忆卡的 .gci 文件，来自模拟器或记忆卡管理工具。可编辑每个已用存档位的天数和洋葱中的皮克敏。请先关闭模拟器。
+
+Game screen: munny, heart points and the crown and Nobody symbols
+= 游戏界面：金钱、心之点数，以及王冠和无名的徽记
+
+Crown symbols
+= 王冠徽记
+
+Nobody symbols
+= 无名徽记
+
+Game screen: munny and Bug:Removers
+= 游戏界面：金钱和 Bug:Remover
+
+Bug:Remover (red blocks)
+= Bug:Remover（红色方块）
+
+Bug:Remover (yellow blocks)
+= Bug:Remover（黄色方块）
+
+Game screen: coins, stats, items, Bros. Items, clothing and badges, for each slot
+= 游戏界面：每个存档位的金币、属性、道具、兄弟道具、服装和徽章
+
+Slot 1: Bros. Items
+= 存档位 1: 兄弟道具
+
+Green Shell
+= 绿龟壳
+
+Red Shell
+= 红龟壳
+
+Bro. Flower
+= 兄弟花
+
+Ice Flower
+= 冰花
+
+Cannonballer
+= 大炮
+
+Copy Flower
+= 复制花
+
+Mix Flower
+= 混合花
+
+Slot 2: Bros. Items
+= 存档位 2: 兄弟道具
+
+Slot 1: Clothing
+= 存档位 1: 服装
+
+Slot 1: Badges
+= 存档位 1: 徽章
+
+Slot 2: Clothing
+= 存档位 2: 服装
+
+Slot 2: Badges
+= 存档位 2: 徽章
+
+Game screen: lives and E-Crystals, for each slot
+= 游戏界面：每个存档位的残机数和能量水晶
+
+Game screen: captures, Poké Assists, conversations, high scores and the other records
+= 游戏界面：捕获、宝可援助、对话、最高分等各项记录
+
+Game screen: the money to spend in World Circuit
+= 游戏界面：世界巡回赛中可花费的金钱
+
+A Dreamcast memory card file (.vms or .dci), from an emulator or a memory card manager.
+= Dreamcast 记忆卡文件（.vms 或 .dci），来自模拟器或记忆卡管理工具。
+
+World Circuit money
+= 世界巡回赛金钱

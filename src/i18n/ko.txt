@@ -77838,3 +77838,84 @@ Shop points
 
 Game screen: the bolts to spend in the lab, for each of the three slots
 = 게임 화면: 세 슬롯 각각의 연구소에서 쓰는 볼트
+
+Game screen: the day and how many leaf, bud and flower Pikmin of each color are in the Onions, for every slot in use
+= 게임 화면: 사용 중인 각 슬롯의 날짜와 어니언에 있는 색깔별 잎, 꽃봉오리, 꽃 피크민 수
+
+A .gci file of a GameCube memory card, from an emulator or a memory card manager. The day and the Pikmin in the Onions of every slot in use. Close the emulator first.
+= 게임큐브 메모리 카드의 .gci 파일(에뮬레이터나 카드 관리 프로그램에서 가져온 것). 사용 중인 각 슬롯의 날짜와 어니언의 피크민을 편집합니다. 먼저 에뮬레이터를 종료하십시오.
+
+Game screen: munny, heart points and the crown and Nobody symbols
+= 게임 화면: 머니, 하트 포인트, 왕관과 노바디 심볼
+
+Crown symbols
+= 왕관 심볼
+
+Nobody symbols
+= 노바디 심볼
+
+Game screen: munny and Bug:Removers
+= 게임 화면: 머니와 버그 리무버
+
+Bug:Remover (red blocks)
+= 버그 리무버(빨간 블록)
+
+Bug:Remover (yellow blocks)
+= 버그 리무버(노란 블록)
+
+Game screen: coins, stats, items, Bros. Items, clothing and badges, for each slot
+= 게임 화면: 각 슬롯의 코인, 능력치, 아이템, 브라더스 아이템, 옷, 배지
+
+Slot 1: Bros. Items
+= 슬롯 1: 브라더스 아이템
+
+Green Shell
+= 초록 등껍질
+
+Red Shell
+= 빨간 등껍질
+
+Bro. Flower
+= 브라더스 플라워
+
+Ice Flower
+= 아이스 플라워
+
+Cannonballer
+= 캐논볼
+
+Copy Flower
+= 카피 플라워
+
+Mix Flower
+= 믹스 플라워
+
+Slot 2: Bros. Items
+= 슬롯 2: 브라더스 아이템
+
+Slot 1: Clothing
+= 슬롯 1: 옷
+
+Slot 1: Badges
+= 슬롯 1: 배지
+
+Slot 2: Clothing
+= 슬롯 2: 옷
+
+Slot 2: Badges
+= 슬롯 2: 배지
+
+Game screen: lives and E-Crystals, for each slot
+= 게임 화면: 각 슬롯의 목숨과 E-크리스털
+
+Game screen: captures, Poké Assists, conversations, high scores and the other records
+= 게임 화면: 캡처, 포켓어시스트, 대화, 최고 점수 등의 기록
+
+Game screen: the money to spend in World Circuit
+= 게임 화면: 월드 서킷에서 쓸 돈
+
+A Dreamcast memory card file (.vms or .dci), from an emulator or a memory card manager.
+= 에뮬레이터나 카드 관리 프로그램에서 가져온 드림캐스트 메모리 카드 파일(.vms 또는 .dci).
+
+World Circuit money
+= 월드 서킷 소지금

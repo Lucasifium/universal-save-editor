@@ -17,19 +17,25 @@
 - New game: Fatal Frame II: Crimson Butterfly (PlayStation 2) (the notebooks, old books, photos and maps found).
 - New game: Guitar Hero (PlayStation 2) (the cash of each difficulty, and the best score and stars of every song).
 - New game: Guitar Hero II (PlayStation 2) (the band's cash and the best score of every song on each difficulty).
+- New game: Kingdom Hearts 358/2 Days (DS, emulator saves) (munny, heart points and the crown and Nobody symbols).
+- New game: Kingdom Hearts Re:coded (DS, emulator saves) (munny and Bug:Removers).
 - New game: Klonoa 2: Lunatea's Veil (PlayStation 2) (the Phantomile stones and dolls of every vision).
 - New game: Kurukuru Kururin (GBA, emulator saves) (the rank, difficulty, extra levels, and the shape and paint of the Helirin).
 - New game: Legaia 2: Duel Saga (PlayStation 2) (gold, items, and the level and experience of every character).
 - New game: Mario & Luigi: Bowser's Inside Story (DS, emulator saves) (coins, items, gear, and the level, experience and stats of Mario, Luigi and Bowser).
+- New game: Mario & Luigi: Partners in Time (DS, emulator saves) (coins, stats, items, Bros. Items, clothing and badges, for each slot).
 - New game: Mega Man 8 (PlayStation) (the bolts to spend in the lab, for each of the three slots).
 - New game: Mega Man X8 (PlayStation 2) (metals, retry chips, and the chips of X, Zero and Axl).
+- New game: Mega Man ZX Advent (DS, emulator saves) (lives and E-Crystals, for each slot).
 - New game: Naruto: Ultimate Ninja 2 (PlayStation 2) (Ryo).
 - New game: NBA Street Vol. 2 (PlayStation 2) (reward points).
 - New game: NCAA Football 2003 (PlayStation 2) (every player's ratings, jersey number, height and weight in a roster file).
 - New game: NFL Street (PlayStation 2) (the team's development points and each player's ratings, jersey number, height and weight).
 - New game: Onimusha: Warlords (PlayStation 2) (enhancement points and items).
 - New game: Pac-Man World 2 (PlayStation 2) (tokens and lives).
+- New game: Pikmin (GameCube saves) (the day and the leaf, bud and flower Pikmin of each color in the Onions).
 - New game: Perfect Dark (N64, emulator saves) (each agent's best times, co-operative missions, challenges, weapons found and firing range medals, and the records of Combat Simulator players).
+- New game: Pokémon Ranger (DS, emulator saves) (captures, Poké Assists, conversations, high scores and the other records).
 - New game: Pride FC: Fighting Championships (PlayStation 2) (the six skills of a created fighter).
 - New game: Resident Evil: Dead Aim (PlayStation 2) (the herbs, loaded rounds and ammunition of Bruce and Fong Ling).
 - New game: Shadow Hearts (PlayStation 2) (cash, items and the souls Yuri can fuse with).
@@ -42,6 +48,7 @@
 - New game: Tenchu: Wrath of Heaven (PlayStation 2) (the items, abilities and missions of Rikimaru, Ayame and Tesshu).
 - New game: Tokyo Xtreme Racer: Zero (PlayStation 2) (money and days).
 - New game: Vexx (PlayStation 2) (the hearts found in every world).
+- New game: Virtua Tennis (Dreamcast) (the money to spend in World Circuit).
 - New game: Wild Arms 5 (PlayStation 2) (money, items, and the experience of every character).
 - New game: Wind Fantasy 2 aLIVE (money, items, health and magic).
 - Dynasty Warriors 8: Xtreme Legends: saves of another PC release open too.

@@ -77873,3 +77873,84 @@ Shop points
 
 Game screen: the bolts to spend in the lab, for each of the three slots
 = ゲーム画面：3つのスロットそれぞれの、ラボで使うネジ
+
+Game screen: the day and how many leaf, bud and flower Pikmin of each color are in the Onions, for every slot in use
+= ゲーム画面：使用中の各スロットの日数と、オニヨンにいる各色の葉・つぼみ・花のピクミンの数
+
+A .gci file of a GameCube memory card, from an emulator or a memory card manager. The day and the Pikmin in the Onions of every slot in use. Close the emulator first.
+= ゲームキューブのメモリーカードの.gciファイル（エミュレーターまたはカード管理ソフトのもの）。使用中の各スロットの日数と、オニヨンにいるピクミンを編集できます。先にエミュレーターを閉じてください。
+
+Game screen: munny, heart points and the crown and Nobody symbols
+= ゲーム画面：マニー、ハートポイント、クラウンとノーバディのシンボル
+
+Crown symbols
+= クラウンシンボル
+
+Nobody symbols
+= ノーバディシンボル
+
+Game screen: munny and Bug:Removers
+= ゲーム画面：マニーとバグ・リムーバー
+
+Bug:Remover (red blocks)
+= バグ・リムーバー（赤ブロック）
+
+Bug:Remover (yellow blocks)
+= バグ・リムーバー（黄ブロック）
+
+Game screen: coins, stats, items, Bros. Items, clothing and badges, for each slot
+= ゲーム画面：各スロットのコイン、ステータス、アイテム、ブラザーアイテム、ズボン、バッジ
+
+Slot 1: Bros. Items
+= スロット 1: ブラザーアイテム
+
+Green Shell
+= ミドリこうら
+
+Red Shell
+= アカこうら
+
+Bro. Flower
+= ブラザーフラワー
+
+Ice Flower
+= アイスフラワー
+
+Cannonballer
+= キャノンボール
+
+Copy Flower
+= コピーフラワー
+
+Mix Flower
+= ミックスフラワー
+
+Slot 2: Bros. Items
+= スロット 2: ブラザーアイテム
+
+Slot 1: Clothing
+= スロット 1: ズボン
+
+Slot 1: Badges
+= スロット 1: バッジ
+
+Slot 2: Clothing
+= スロット 2: ズボン
+
+Slot 2: Badges
+= スロット 2: バッジ
+
+Game screen: lives and E-Crystals, for each slot
+= ゲーム画面：各スロットの残機とエネルゲン水晶
+
+Game screen: captures, Poké Assists, conversations, high scores and the other records
+= ゲーム画面：キャプチャ、ポケアシスト、会話、ハイスコアなどの記録
+
+Game screen: the money to spend in World Circuit
+= ゲーム画面：ワールドサーキットで使えるお金
+
+A Dreamcast memory card file (.vms or .dci), from an emulator or a memory card manager.
+= ドリームキャストのメモリーカードのファイル（.vmsまたは.dci、エミュレーターまたはカード管理ソフトのもの）。
+
+World Circuit money
+= ワールドサーキットの所持金

@@ -215,11 +215,17 @@ fn open(d: &[u8]) -> Option<(Game, usize, Db)> {
     };
     let db = Db::read(d, at)?;
     let known: &[&[u8; 4]] = if game == Game::Street { &[b"CRPY", b"CHIN", b"UINF"] } else { &[b"TRMP", b"DCHT", b"PLAY"] };
-    (known.iter().all(|n| db.table(n).is_some()) && db.holds(d)).then_some((game, at, db))
+    (known.iter().all(|n| db.table(n).is_some()) && db.holds(d) && whole_sum(d, at).is_none_or(|(end, sum)| d[end..] == sum)).then_some((game, at, db))
 }
 
 pub fn looks(d: &[u8]) -> bool {
     open(d).is_some()
+}
+
+/// Format 7 ends with one more checksum, of everything before it.
+fn whole_sum(d: &[u8], at: usize) -> Option<(usize, [u8; 4])> {
+    let end = d.len().checked_sub(4).filter(|end| *end > at && d[at + 3] == 7)?;
+    Some((end, crc32_msb(u32::MAX, &d[at..end]).to_le_bytes()))
 }
 
 fn fix(d: &mut Vec<u8>) {
@@ -230,10 +236,7 @@ fn fix(d: &mut Vec<u8>) {
         let sum = db.sum(d, t);
         d[t.summed.end..t.summed.end + 4].copy_from_slice(&sum);
     }
-    // Format 7 ends with one more, of everything before it.
-    if d[at + 3] == 7 {
-        let end = d.len() - 4;
-        let sum = crc32_msb(u32::MAX, &d[at..end]).to_le_bytes();
+    if let Some((end, sum)) = whole_sum(d, at) {
         d[end..].copy_from_slice(&sum);
     }
 }
@@ -265,7 +268,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         return Ok(b.finish(KIND_STREET, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the emulator first.")));
     }
     let players = table(b"PLAY")?;
-    let position = players.field("PPOS").and_then(|f| Some((players.place(0, f, db.big)?, f.width))).ok_or("no positions")?;
+    let position = players.field("PPOS").and_then(|f| Some((players.place(0, f, db.big)?, f.width)))
+        .filter(|((_, shift), width)| *shift < 32 && (1..32).contains(width))
+        .ok_or("no positions")?;
     let code = |i: usize| {
         let ((at, shift), width) = position;
         super::bytes::le32(d, at + i * players.length) >> shift & ((1 << width) - 1)

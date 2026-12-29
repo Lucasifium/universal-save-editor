@@ -328,6 +328,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [burnout3-save-editor (Burnout 3: Takedown event and car names, save layout)](https://github.com/MagnusHydra/burnout3-save-editor) | MagnusHydra | MIT |
 | [okami-apclient (Okami item names and save layout)](https://github.com/Axertin/okami-apclient) | Axertin | MIT |
 | [game-tools-collection (WarioWare, Inc. save layout and names)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
+| [pikmin (layout and checksum of a Pikmin save)](https://github.com/projectPiki/pikmin) | projectPiki | CC0-1.0 |
 | [silent-hill-3-decomp (how a Silent Hill 3 save is scrambled and summed, and what its parts are)](https://github.com/HUNK2/silent-hill-3-decomp) | HUNK2 | MIT |
 | [PDSaveEditor (layout and checksums of Perfect Dark saves)](https://github.com/MaikelChan/PDSaveEditor) | MaikelChan | MIT |
 | [sh2SaveTools (how a Silent Hill 2 save is mixed and summed)](https://github.com/TheMachineAmbassador/sh2SaveTools) | TheMachineAmbassador | MIT |

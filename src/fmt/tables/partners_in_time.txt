@@ -1,0 +1,114 @@
+!kind|Mario & Luigi: Partners in Time save
+!size|2000
+!size|40000
+!slots|7e8|2|20
+!not|3b0|u16
+!le|3bc|u8|99|14|4
+!ip|0|7e6|7e6
+!copy|fd0|7e8
+!whole
+!text|0|MLRPG2
+General>Coins|400|u32|0..999999
+%Characters|3b0|14|Mario=0|Luigi=1|Baby Mario=2|Baby Luigi=3
+Level|c|u8|1..99
+Experience|c|u32:8:24|0..9999999
+HP|a|i16|0..999
+Max HP|0|i16|0..999
+POW|2|i16|0..999
+DEF|4|i16|0..999
+SPEED|6|i16|0..999
+STACHE|8|i16|0..999
+%
+Items>Mushroom|404|u8|0..99
+Items>Super Mushroom|405|u8|0..99
+Items>Ultra Mushroom|406|u8|0..99
+Items>Max Mushroom|407|u8|0..99
+Items>Mushroom Drop|408|u8|0..99
+Items>Super Drop|409|u8|0..99
+Items>Ultra Drop|40a|u8|0..99
+Items>1-Up Mushroom|40b|u8|0..99
+Items>1-Up Super|40c|u8|0..99
+Items>Refreshing Herb|40d|u8|0..99
+Items>Red Pepper|40e|u8|0..99
+Items>Green Pepper|40f|u8|0..99
+Items>Blue Pepper|410|u8|0..99
+Bros. Items>Green Shell|414|u8|0..99
+Bros. Items>Red Shell|415|u8|0..99
+Bros. Items>Bro. Flower|416|u8|0..99
+Bros. Items>Ice Flower|417|u8|0..99
+Bros. Items>Cannonballer|41a|u8|0..99
+Bros. Items>Trampoline|41b|u8|0..99
+Bros. Items>Copy Flower|41c|u8|0..99
+Bros. Items>Mix Flower|41d|u8|0..99
+Clothing>Wafer Slacks|425|u8|0..9
+Clothing>Patched Slacks|426|u8|0..9
+Clothing>Wild Trousers|427|u8|0..9
+Clothing>Branded Slacks|428|u8|0..9
+Clothing>Puffy Trousers|429|u8|0..9
+Clothing>Shell Slacks|42a|u8|0..9
+Clothing>Adult Trousers|42b|u8|0..9
+Clothing>Muscle Slacks|42c|u8|0..9
+Clothing>Svelte Slacks|42d|u8|0..9
+Clothing>Block Trousers|42e|u8|0..9
+Clothing>Shroom Slacks|42f|u8|0..9
+Clothing>Star Trousers|430|u8|0..9
+Clothing>Para Slacks|431|u8|0..9
+Clothing>Royal Trousers|432|u8|0..9
+Clothing>Space Trousers|433|u8|0..9
+Clothing>Supreme Slacks|434|u8|0..9
+Clothing>Silky Pants|435|u8|0..9
+Clothing>Starchy Jeans|436|u8|0..9
+Clothing>Unarmed Jeans|437|u8|0..9
+Clothing>Preferred Pants|438|u8|0..9
+Clothing>Heart Pants|439|u8|0..9
+Clothing>Egg Pants|43a|u8|0..9
+Clothing>Secret Jeans|43b|u8|0..9
+Clothing>Thrilling Pants|43c|u8|0..9
+Clothing>Tissue Pants|43d|u8|0..9
+Clothing>Golden Pants|43e|u8|0..9
+Clothing>Mushroom Jeans|43f|u8|0..9
+Clothing>Stardust Pants|440|u8|0..9
+Clothing>Stache Jeans|441|u8|0..9
+Clothing>Royal Pants|442|u8|0..9
+Clothing>Rocket Jeans|443|u8|0..9
+Clothing>100 Point Pants|444|u8|0..9
+Badges>Training Badge|457|u8|0..9
+Badges>Easy Badge|458|u8|0..9
+Badges>Pep Badge|459|u8|0..9
+Badges>Salvage Badge|45a|u8|0..9
+Badges>Wallet Badge|45b|u8|0..9
+Badges>Coin Badge|45c|u8|0..9
+Badges>EXP Badge|45d|u8|0..9
+Badges>Shroom Badge|45e|u8|0..9
+Badges>Big-DEF Badge|45f|u8|0..9
+Badges>Big-POW Badge|460|u8|0..9
+Badges>Cure Badge|461|u8|0..9
+Badges>Drain Badge|462|u8|0..9
+Badges>Counter Badge|463|u8|0..9
+Badges>Lucky Badge|464|u8|0..9
+Badges>Cash-Back Badge|465|u8|0..9
+Badges>Shroom Badge A|466|u8|0..9
+Badges>Cure Badge A|467|u8|0..9
+Badges>Drain Badge A|468|u8|0..9
+Badges>Dire-Free Badge|469|u8|0..9
+Badges>Dire-POW Badge|46a|u8|0..9
+Badges>DEF-Peak Badge|46b|u8|0..9
+Badges>POW-Peak Badge|46c|u8|0..9
+Badges>Coin Badge A|46d|u8|0..9
+Badges>EXP Badge A|46e|u8|0..9
+Badges>Salvage Badge A|46f|u8|0..9
+Badges>1-Chance Badge A|470|u8|0..9
+Badges>Stomp Badge|471|u8|0..9
+Badges>Pummel Badge|472|u8|0..9
+Badges>Risk Badge|473|u8|0..9
+Badges>Treasure Badge|474|u8|0..9
+Badges>Safety Badge|475|u8|0..9
+Badges>Rough Badge|476|u8|0..9
+Badges>Ulti-Free Badge|477|u8|0..9
+Badges>Dynamic Badge|478|u8|0..9
+Badges>Item-Fan Badge|479|u8|0..9
+Badges>Hit-POW Badge|47a|u8|0..9
+Badges>Hit-Free Badge|47b|u8|0..9
+Badges>Dynamic Badge A|47c|u8|0..9
+Badges>Simple Badge|47d|u8|0..9
+Badges>Lucky Badge A|47e|u8|0..9

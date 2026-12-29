@@ -77869,3 +77869,84 @@ Shop points
 
 Game screen: the bolts to spend in the lab, for each of the three slots
 = Oyun ekranı: üç yuvanın her biri için laboratuvarda harcanacak cıvatalar
+
+Game screen: the day and how many leaf, bud and flower Pikmin of each color are in the Onions, for every slot in use
+= Oyun ekranı: kullanılan her yuva için gün ve Soğanlardaki her renkten yapraklı, tomurcuklu ve çiçekli Pikmin sayısı
+
+A .gci file of a GameCube memory card, from an emulator or a memory card manager. The day and the Pikmin in the Onions of every slot in use. Close the emulator first.
+= Bir emülatörden veya hafıza kartı yöneticisinden GameCube hafıza kartının .gci dosyası. Kullanılan her yuvadaki gün ve Soğanlardaki Pikminler. Önce emülatörü kapatın.
+
+Game screen: munny, heart points and the crown and Nobody symbols
+= Oyun ekranı: munny, kalp puanları ile taç ve Hiçkimse simgeleri
+
+Crown symbols
+= Taç simgeleri
+
+Nobody symbols
+= Hiçkimse simgeleri
+
+Game screen: munny and Bug:Removers
+= Oyun ekranı: munny ve Bug:Remover
+
+Bug:Remover (red blocks)
+= Bug:Remover (kırmızı bloklar)
+
+Bug:Remover (yellow blocks)
+= Bug:Remover (sarı bloklar)
+
+Game screen: coins, stats, items, Bros. Items, clothing and badges, for each slot
+= Oyun ekranı: her yuva için paralar, özellikler, eşyalar, Bros. eşyaları, giysiler ve rozetler
+
+Slot 1: Bros. Items
+= Slot 1: Bros. eşyaları
+
+Green Shell
+= Yeşil kabuk
+
+Red Shell
+= Kırmızı kabuk
+
+Bro. Flower
+= Bros. çiçeği
+
+Ice Flower
+= Buz çiçeği
+
+Cannonballer
+= Top
+
+Copy Flower
+= Kopya çiçeği
+
+Mix Flower
+= Karışım çiçeği
+
+Slot 2: Bros. Items
+= Slot 2: Bros. eşyaları
+
+Slot 1: Clothing
+= Slot 1: Giysiler
+
+Slot 1: Badges
+= Slot 1: Rozetler
+
+Slot 2: Clothing
+= Slot 2: Giysiler
+
+Slot 2: Badges
+= Slot 2: Rozetler
+
+Game screen: lives and E-Crystals, for each slot
+= Oyun ekranı: her yuva için canlar ve E-Crystal'lar
+
+Game screen: captures, Poké Assists, conversations, high scores and the other records
+= Oyun ekranı: yakalamalar, Poké Assist'ler, konuşmalar, en yüksek puanlar ve diğer rekorlar
+
+Game screen: the money to spend in World Circuit
+= Oyun ekranı: World Circuit'te harcanacak para
+
+A Dreamcast memory card file (.vms or .dci), from an emulator or a memory card manager.
+= Bir emülatörden veya hafıza kartı yöneticisinden Dreamcast hafıza kartı dosyası (.vms veya .dci).
+
+World Circuit money
+= World Circuit parası

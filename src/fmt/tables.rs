@@ -26,7 +26,7 @@
 //! - `!ip|0|13fe|13fe`: the checksum of internet packets, a u16 of the u16s before it.
 //! - `!crc32|20|d6b0|c`, `!md5|20|d6b0|10`: the same for these two, `!crc32n` with every bit turned
 //!   over (`!crc32|20|d6b0|c|1234` combined with 0x1234) and `!md5r` with its 16 bytes in reverse. Checksums are written in the order given.
-//!   `!crc32m` takes the highest bit first and starts from 0.
+//!   `!crc32m` takes the highest bit first and starts from 0. `!sha1|38|1ce4|24` is a SHA-1.
 //! - `!whole`: the checks and checksums below this line are of the whole file, not of each slot.
 //!   The checksums are written after those of the slots.
 //!
@@ -55,6 +55,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/bujingai.txt"),
     include_str!("tables/cool_boarders_2001.txt"),
     include_str!("tables/dark_cloud_2.txt"),
+    include_str!("tables/days_358.txt"),
     include_str!("tables/ddr_supernova.txt"),
     include_str!("tables/dead_aim.txt"),
     include_str!("tables/dead_to_rights_gc.txt"),
@@ -84,7 +85,9 @@ const TEXTS: &[&str] = &[
     include_str!("tables/onimusha_2.txt"),
     include_str!("tables/onimusha_warlords.txt"),
     include_str!("tables/pac_man_world_2.txt"),
+    include_str!("tables/partners_in_time.txt"),
     include_str!("tables/pride_fc.txt"),
+    include_str!("tables/re_coded.txt"),
     include_str!("tables/shadow_hearts.txt"),
     include_str!("tables/spyhunter.txt"),
     include_str!("tables/spyro_heros_tail.txt"),
@@ -97,7 +100,9 @@ const TEXTS: &[&str] = &[
     include_str!("tables/tenchu_wrath_of_heaven.txt"),
     include_str!("tables/tokyo_xtreme_racer_zero.txt"),
     include_str!("tables/vexx.txt"),
+    include_str!("tables/virtua_tennis.txt"),
     include_str!("tables/wild_arms_5.txt"),
+    include_str!("tables/zx_advent.txt"),
 ];
 
 struct Table {
@@ -136,6 +141,7 @@ enum How {
     /// The u16s added up with every carry added back in, and each bit turned over.
     Ip,
     Crc32 { with: u32, high_first: bool },
+    Sha1,
     Md5 { reversed: bool },
 }
 
@@ -165,6 +171,10 @@ impl Sum {
                     b.reverse();
                 }
                 return Some(b);
+            }
+            How::Sha1 => {
+                use sha1::{Digest, Sha1};
+                return Some(Sha1::digest(part).to_vec());
             }
             How::Crc32 { with, high_first } => with ^ if high_first { crc32_msb(0, part) } else { crc32(part) },
             How::Add { unit, negative, plus } => {
@@ -260,6 +270,7 @@ impl Table {
                             Sum { how: How::Crc32 { with, high_first: name == "crc32m" }, size: 4, from: h(1)?, to: h(2)?, at: h(3)? }
                         }
                         "md5" | "md5r" => Sum { how: How::Md5 { reversed: name == "md5r" }, size: 16, from: h(1)?, to: h(2)?, at: h(3)? },
+                        "sha1" => Sum { how: How::Sha1, size: 20, from: h(1)?, to: h(2)?, at: h(3)? },
                         _ => return None,
                     };
                     if whole { &mut t.file_sums } else { &mut t.sums }.push(sum);

@@ -77870,3 +77870,84 @@ Shop points
 
 Game screen: the bolts to spend in the lab, for each of the three slots
 = Pantalla del juego: los tornillos para gastar en el laboratorio, en cada una de las tres ranuras
+
+Game screen: the day and how many leaf, bud and flower Pikmin of each color are in the Onions, for every slot in use
+= Pantalla del juego: el día y cuántos Pikmin de cada color con hoja, capullo y flor hay en las cebollas, en cada ranura en uso
+
+A .gci file of a GameCube memory card, from an emulator or a memory card manager. The day and the Pikmin in the Onions of every slot in use. Close the emulator first.
+= Un archivo .gci de una tarjeta de memoria de GameCube, de un emulador o un gestor de tarjetas. El día y los Pikmin de las cebollas de cada ranura en uso. Cierra primero el emulador.
+
+Game screen: munny, heart points and the crown and Nobody symbols
+= Pantalla del juego: platines, puntos de corazón y los símbolos de corona y de Incorpóreo
+
+Crown symbols
+= Símbolos de corona
+
+Nobody symbols
+= Símbolos de Incorpóreo
+
+Game screen: munny and Bug:Removers
+= Pantalla del juego: platines y Bug:Remover
+
+Bug:Remover (red blocks)
+= Bug:Remover (bloques rojos)
+
+Bug:Remover (yellow blocks)
+= Bug:Remover (bloques amarillos)
+
+Game screen: coins, stats, items, Bros. Items, clothing and badges, for each slot
+= Pantalla del juego: monedas, atributos, objetos, objetos Bros., ropa y medallas, en cada ranura
+
+Slot 1: Bros. Items
+= Ranura 1: Objetos Bros.
+
+Green Shell
+= Caparazón verde
+
+Red Shell
+= Caparazón rojo
+
+Bro. Flower
+= Flor Bros.
+
+Ice Flower
+= Flor de hielo
+
+Cannonballer
+= Bala de cañón
+
+Copy Flower
+= Flor copia
+
+Mix Flower
+= Flor mezcla
+
+Slot 2: Bros. Items
+= Ranura 2: Objetos Bros.
+
+Slot 1: Clothing
+= Ranura 1: Ropa
+
+Slot 1: Badges
+= Ranura 1: Medallas
+
+Slot 2: Clothing
+= Ranura 2: Ropa
+
+Slot 2: Badges
+= Ranura 2: Medallas
+
+Game screen: lives and E-Crystals, for each slot
+= Pantalla del juego: vidas y E-Crystals, en cada ranura
+
+Game screen: captures, Poké Assists, conversations, high scores and the other records
+= Pantalla del juego: capturas, Poké Ayudas, conversaciones, mejores puntuaciones y los demás récords
+
+Game screen: the money to spend in World Circuit
+= Pantalla del juego: el dinero para gastar en World Circuit
+
+A Dreamcast memory card file (.vms or .dci), from an emulator or a memory card manager.
+= Un archivo de tarjeta de memoria de Dreamcast (.vms o .dci), de un emulador o un gestor de tarjetas.
+
+World Circuit money
+= Dinero de World Circuit

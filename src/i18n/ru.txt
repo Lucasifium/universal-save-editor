@@ -77868,3 +77868,84 @@ Shop points
 
 Game screen: the bolts to spend in the lab, for each of the three slots
 = Экран игры: болты для лаборатории в каждом из трёх слотов
+
+Game screen: the day and how many leaf, bud and flower Pikmin of each color are in the Onions, for every slot in use
+= Экран игры: день и число пикминов каждого цвета с листом, бутоном и цветком в луковицах, для каждого занятого слота
+
+A .gci file of a GameCube memory card, from an emulator or a memory card manager. The day and the Pikmin in the Onions of every slot in use. Close the emulator first.
+= Файл .gci с карты памяти GameCube, из эмулятора или программы для карт памяти. День и пикмины в луковицах каждого занятого слота. Сначала закройте эмулятор.
+
+Game screen: munny, heart points and the crown and Nobody symbols
+= Экран игры: манни, очки сердец и символы короны и Никого
+
+Crown symbols
+= Символы короны
+
+Nobody symbols
+= Символы Никого
+
+Game screen: munny and Bug:Removers
+= Экран игры: манни и Bug:Remover
+
+Bug:Remover (red blocks)
+= Bug:Remover (красные блоки)
+
+Bug:Remover (yellow blocks)
+= Bug:Remover (жёлтые блоки)
+
+Game screen: coins, stats, items, Bros. Items, clothing and badges, for each slot
+= Экран игры: монеты, параметры, предметы, предметы Bros., одежда и значки, для каждого слота
+
+Slot 1: Bros. Items
+= Слот 1: Предметы Bros.
+
+Green Shell
+= Зелёный панцирь
+
+Red Shell
+= Красный панцирь
+
+Bro. Flower
+= Цветок Bros.
+
+Ice Flower
+= Ледяной цветок
+
+Cannonballer
+= Пушка
+
+Copy Flower
+= Цветок-копия
+
+Mix Flower
+= Цветок-смесь
+
+Slot 2: Bros. Items
+= Слот 2: Предметы Bros.
+
+Slot 1: Clothing
+= Слот 1: Одежда
+
+Slot 1: Badges
+= Слот 1: Значки
+
+Slot 2: Clothing
+= Слот 2: Одежда
+
+Slot 2: Badges
+= Слот 2: Значки
+
+Game screen: lives and E-Crystals, for each slot
+= Экран игры: жизни и E-Crystals, для каждого слота
+
+Game screen: captures, Poké Assists, conversations, high scores and the other records
+= Экран игры: поимки, помощь покемонов, разговоры, рекорды очков и прочие достижения
+
+Game screen: the money to spend in World Circuit
+= Экран игры: деньги для трат в World Circuit
+
+A Dreamcast memory card file (.vms or .dci), from an emulator or a memory card manager.
+= Файл карты памяти Dreamcast (.vms или .dci), из эмулятора или программы для карт памяти.
+
+World Circuit money
+= Деньги в World Circuit

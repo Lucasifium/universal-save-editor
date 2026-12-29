@@ -8,6 +8,7 @@
 
 use super::bytes::le32;
 use super::fields::{Builder, Checksum, Kind};
+use super::mpk;
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Perfect Dark save";
@@ -253,18 +254,34 @@ fn put(file: &[u8], new: &[u8]) -> Vec<u8> {
     out
 }
 
-pub fn looks(d: &[u8]) -> bool {
-    SIZES.contains(&d.len()) && header(d, 0) && !files(d).is_empty()
+fn is_dark(code: &[u8; 4]) -> bool {
+    code.starts_with(b"NPD")
 }
 
-pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    if !looks(d) {
-        return Err("not a Perfect Dark save with an agent".into());
+/// The game's files: the save itself, or its note on a Controller Pak.
+fn open(d: &[u8]) -> Option<Vec<u8>> {
+    let row = if SIZES.contains(&d.len()) { d.to_vec() } else { mpk::take(d, is_dark, false)?.1 };
+    (row.len() >= HEAD && header(&row, 0) && !files(&row).is_empty()).then_some(row)
+}
+
+fn put_back(outer: &[u8], new: &[u8]) -> Vec<u8> {
+    match open(outer) {
+        Some(row) if row.len() == outer.len() => put(&row, new),
+        Some(row) => mpk::put(outer, &put(&row, new), is_dark, false),
+        None => vec![],
     }
+}
+
+pub fn looks(d: &[u8]) -> bool {
+    open(d).is_some()
+}
+
+pub fn parse(save: &[u8]) -> Result<TreeDoc, String> {
+    let d = &open(save).ok_or("not a Perfect Dark save with an agent")?;
     let files = files(d);
     let inner = numbers(d, &files);
     let mut b = Builder::new(&inner);
-    b.inside(d, put);
+    b.inside(save, put_back);
     let (mut at, mut agents, mut players) = (0, 0, 0);
     for f in &files {
         let name: String = d[f.body..f.body + 10].iter().take_while(|c| **c != 0).map(|c| char::from(*c)).collect();
@@ -345,6 +362,17 @@ mod tests {
         let mut bad = new;
         bad[96 + 20] ^= 1;
         assert_eq!(files(&bad).len(), 1);
+    }
+
+    #[test]
+    fn a_pak_keeps_its_other_notes() {
+        let pak = mpk::build(&[(*b"NSFE", vec![7; 256]), (*b"NPDE", sample())]);
+        let mut doc = parse(&pak).unwrap();
+        assert_eq!(doc.to_bytes().unwrap(), pak);
+        doc.set("/Slot 1/Best times/The Duel/Agent", 77.into()).unwrap();
+        let new = doc.to_bytes().unwrap();
+        assert_eq!(mpk::take(&new, |c| c == b"NSFE", false), mpk::take(&pak, |c| c == b"NSFE", false));
+        assert_eq!(parse(&new).unwrap().view["Slot 1"]["Best times"]["The Duel"]["Agent"], 77);
     }
 
     #[test]

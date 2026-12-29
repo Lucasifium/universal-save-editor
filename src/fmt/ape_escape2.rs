@@ -93,7 +93,8 @@ fn put(file: &[u8], new: &[u8]) -> Vec<u8> {
     }
     body.extend(&t[done..]);
     if body.len() > TEXT.len() {
-        return out;
+        // No room left: an empty file is turned down as an error.
+        return Vec::new();
     }
     body.resize(TEXT.len(), 0);
     for i in PLACES {
