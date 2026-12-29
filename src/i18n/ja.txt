@@ -77172,3 +77172,545 @@ Stop the racers
 
 Stop the bomber
 = 爆弾魔を止めろ
+
+save.bin from the game's save folder. Vehicles, cups and online points. Close the emulator first.
+= ゲームのセーブフォルダーにある save.bin。マシン、カップ、オンラインポイント。先にエミュレーターを閉じてください。
+
+Subsonic
+= サブソニック
+
+Supersonic
+= スーパーソニック
+
+Hypersonic
+= ハイパーソニック
+
+The file DictStr from the game's save folder. The skins of every fighter. Close the emulator first.
+= ゲームのセーブフォルダーにある DictStr ファイル。各ファイターのスキン。先にエミュレーターを閉じてください。
+
+Skin 1
+= スキン1
+
+Skin 2
+= スキン2
+
+Skin 3
+= スキン3
+
+Skin 4
+= スキン4
+
+The decrypted game0 (one file per save). Gil, crystal points, items, atmaliths and materials.
+= 復号した game0（セーブごとに1ファイル）。ギル、クリスタルポイント、アイテム、アトマライト、素材。
+
+Crystal Points
+= クリスタルポイント
+
+Sets every material to 99, the most the game keeps of each.
+= すべての素材を、ゲームで持てる上限の99にします。
+
+Sets every material to 999, the most the game keeps of each.
+= すべての素材を、ゲームで持てる上限の999にします。
+
+Atmaliths
+= アトマライト
+
+The file progession from the game's save folder. The puzzle pieces found on every track. Close the emulator first.
+= ゲームのセーブフォルダーにある progession ファイル。各コースで見つけたパズルのピース。先にエミュレーターを閉じてください。
+
+Puzzle piece 1
+= パズルのピース1
+
+Puzzle piece 2
+= パズルのピース2
+
+Puzzle piece 3
+= パズルのピース3
+
+A .vms or .dci file from a Dreamcast memory card. Cash, lives, health and ammo of each saved game. Close the emulator first.
+= ドリームキャストのメモリーカードから取り出した .vms か .dci ファイル。各セーブの所持金、残機、体力、弾薬。先にエミュレーターを閉じてください。
+
+data0001.bin and the files beside it, from a decrypted save. Precious gems, open mining sites and the volumes.
+= 復号したセーブの data0001.bin と並んでいるファイル。プレシャスジェム、開放した採掘場、音量。
+
+Mining sites
+= 採掘場
+
+A .vms or .dci file from a Dreamcast memory card. The player's bankroll. Close the emulator first.
+= ドリームキャストのメモリーカードから取り出した .vms か .dci ファイル。プレイヤーの手持ち資金。先にエミュレーターを閉じてください。
+
+Bankroll
+= 手持ち資金
+
+Cents
+= セント
+
+zmha.bin from the game's save folder. Rupees, characters and materials. Close the emulator first.
+= ゲームのセーブフォルダーにある zmha.bin。ルピー、キャラクター、素材。先にエミュレーターを閉じてください。
+
+The decrypted zmha.bin of version 1.6 of the game. Rupees, characters and materials.
+= ゲームのバージョン1.6の復号した zmha.bin。ルピー、キャラクター、素材。
+
+APP.BIN from the game's save folder. Rupees, characters, materials and the item cards of the adventure maps. Close the emulator first.
+= ゲームのセーブフォルダーにある APP.BIN。ルピー、キャラクター、素材、アドベンチャーマップのアイテムカード。先にエミュレーターを閉じてください。
+
+Adventure Map
+= アドベンチャーマップ
+
+Master Quest Map
+= マスタークエストマップ
+
+Twilight Map
+= トワイライトマップ
+
+Termina Map
+= タルミナマップ
+
+STATE from the save's folder. The experience points Cole can spend on powers. Close the emulator first.
+= セーブのフォルダーにある STATE。コールが能力に使える経験値。先にエミュレーターを閉じてください。
+
+The file SaveData from the game's save folder. Story mode, the Lost Chapter and party mode. Close the emulator first.
+= ゲームのセーブフォルダーにある SaveData ファイル。ストーリーモード、ロストチャプター、パーティーモード。先にエミュレーターを閉じてください。
+
+Beat Points
+= ビートポイント
+
+Story mode completed
+= ストーリーモードクリア
+
+Lost Chapter completed
+= ロストチャプタークリア
+
+Party mode unlocked
+= パーティーモード解放
+
+data0000.bin and the files beside it, from a decrypted save. The supplies of your base.
+= 復号したセーブの data0000.bin と並んでいるファイル。鎮守府の資源と資材。
+
+Bauxite
+= ボーキサイト
+
+Instant construction
+= 高速建造材
+
+Instant repair
+= 高速修復材
+
+Development material
+= 開発資材
+
+Improvement material
+= 改修資材
+
+Furniture coins
+= 家具コイン
+
+Strategy points
+= 戦略ポイント
+
+Kingdom Hearts HD 1.5+2.5 ReMIX (PlayStation 4): one save slot of the file, the same save as the PlayStation 2 Final Mix. Pick another slot from the archive's list.
+= Kingdom Hearts HD 1.5+2.5 ReMIX（PlayStation 4）：ファイル内のセーブスロット1つで、PlayStation 2 のファイナル ミックスと同じセーブです。別のスロットはアーカイブの一覧から選びます。
+
+Game screen: vehicles, the cups of every league and online points
+= ゲーム画面：マシン、各リーグのカップ、オンラインポイント
+
+Game screen: the four skins of every fighter
+= ゲーム画面：各ファイターの4つのスキン
+
+Game screen: gil, crystal points, items, atmaliths and all 310 materials with a Max crafting materials button
+= ゲーム画面：ギル、クリスタルポイント、アイテム、アトマライト、全310種の素材（「クラフト素材を最大に」ボタン付き）
+
+Game screen: the puzzle pieces found on every track
+= ゲーム画面：各コースで見つけたパズルのピース
+
+Game screen: cash, lives, health and ammo of each saved game
+= ゲーム画面：各セーブの所持金、残機、体力、弾薬
+
+Game screen: precious gems, open mining sites and volumes
+= ゲーム画面：プレシャスジェム、開放した採掘場、音量
+
+Game screen: which scenes are unlocked, on hard as well, and the high scores
+= ゲーム画面：解放したシーン（ハードを含む）とハイスコア
+
+Game screen: a player's bankroll
+= ゲーム画面：プレイヤーの手持ち資金
+
+Game screen: rupees, every character's level and experience, all materials with a Max crafting materials button, and the item cards of the four adventure maps
+= ゲーム画面：ルピー、各キャラクターのレベルと経験値、全素材（「クラフト素材を最大に」ボタン付き）、4つのアドベンチャーマップのアイテムカード
+
+Cemu keeps it in mlc01\\usr\\save\\00050000, in a folder for the game and one for each user
+= Cemu では mlc01\\usr\\save\\00050000 の、ゲームごと、ユーザーごとのフォルダーにあります
+
+Game screen: rupees, the level and experience of all 29 characters, and all 102 materials with a Max crafting materials button
+= ゲーム画面：ルピー、全29キャラクターのレベルと経験値、全102種の素材（「クラフト素材を最大に」ボタン付き）
+
+Game screen: rupees, the level and experience of all 29 characters, and all 102 materials with a Max crafting materials button (saves of version 1.6)
+= ゲーム画面：ルピー、全29キャラクターのレベルと経験値、全102種の素材（「クラフト素材を最大に」ボタン付き）（バージョン1.6のセーブ）
+
+Game screen: experience points to spend on powers
+= ゲーム画面：能力に使う経験値
+
+Game screen: story mode, the Lost Chapter and party mode
+= ゲーム画面：ストーリーモード、ロストチャプター、パーティーモード
+
+Game screen: fuel, ammunition, steel, bauxite and the construction, repair, development and improvement materials
+= ゲーム画面：燃料、弾薬、鋼材、ボーキサイト、高速建造材、高速修復材、開発資材、改修資材
+
+Game screen: munny, difficulty, magic levels, party members and the stock of every item in each save slot of Kingdom Hearts Final Mix and Kingdom Hearts II Final Mix
+= ゲーム画面：キングダム ハーツ ファイナル ミックスとキングダム ハーツII ファイナル ミックスの各セーブスロットのマニー、難易度、魔法レベル、パーティメンバー、全アイテムの所持数
+
+SAVE0.DAT (every slot in one file)
+= SAVE0.DAT（全スロットが1つのファイル）
+
+save.bin (title id 01009510001CA000)
+= save.bin（タイトルID 01009510001CA000）
+
+DictStr (title id 01002F600C684000)
+= DictStr（タイトルID 01002F600C684000）
+
+zmha.bin (title id 0100AE00096EA000)
+= zmha.bin（タイトルID 0100AE00096EA000）
+
+SaveData (title id 0100830008426000)
+= SaveData（タイトルID 0100830008426000）
+
+game0 and up
+= game0以降
+
+data0001.bin and up
+= data0001.bin以降
+
+data0000.bin and up
+= data0000.bin以降
+
+Game screen: the player's name, the campaign difficulty, and the best score and number of plays of every mission
+= ゲーム画面：プレイヤーの名前、キャンペーンの難易度、各ミッションのベストスコアとプレイ回数
+
+Game screen: money, the driver's name, and the scores of every event
+= ゲーム画面：お金、ドライバーの名前、各イベントのスコア
+
+Game screen: gold, and the experience, health and attributes of the hero and every companion
+= ゲーム画面：ゴールド、主人公と仲間全員の経験値、体力、能力値
+
+Game screen: money, items, and every character's health and magic
+= ゲーム画面：お金、アイテム、各キャラクターの体力と魔力
+
+The player file in Documents\\Battlestations-Pacific\\save. IJN missions are the Japanese campaign, USN missions the American one. Close the game first.
+= Documents\\Battlestations-Pacific\\saveにあるplayerファイル。IJNは日本軍、USNはアメリカ軍のキャンペーンのミッションです。先にゲームを閉じてください。
+
+0000000N.prfl in Documents\\My Games\\Clutch\\profiles. Close the game first.
+= Documents\\My Games\\Clutch\\profilesにある0000000N.prfl。先にゲームを閉じてください。
+
+slot0_<number> in Steam\\userdata\\<account>\\325600\\remote. Close the game first.
+= Steam\\userdata\\<account>\\325600\\remoteにあるslot0_<number>。先にゲームを閉じてください。
+
+saveNN.pak in the game's save folder. The money and items of the party you are playing, and everyone's health and magic. Close the game first.
+= ゲームのセーブフォルダーにあるsaveNN.pak。プレイ中のパーティのお金とアイテム、全員の体力と魔力を変更できます。先にゲームを閉じてください。
+
+Judgment
+= 判断力
+
+Other parties
+= ほかのパーティ
+
+party {0}
+= パーティ{0}
+
+Facility materials
+= 施設素材
+
+Weapon materials
+= 武器素材
+
+Weapon compatibility
+= 武器適性
+
+Dive
+= ダイブ
+
+Shadow Sprint
+= シャドウスプリント
+
+save.dat in Documents\\TecmoKoei\\Dynasty Warriors 8\\Savedata. Close the game first.
+= Documents\\TecmoKoei\\Dynasty Warriors 8\\Savedataにあるsave.dat。先にゲームを閉じてください。
+
+Close the emulator first. Health is in eighths of a heart, so 24 is three hearts. Only the first file is shown. The save is kept twice in the file; both copies and the file's check are written.
+= 先にエミュレーターを閉じてください。体力はハート1/8単位なので、24でハート3つです。表示されるのは最初のファイルだけです。セーブはファイル内に2つあり、両方のコピーとファイルのチェックサムが書き込まれます。
+
+An emulator's 8 KiB .sav save. The first file: hearts, magic, rupees, bombs and arrows, the sword, shield, tunic and the items.
+= エミュレーターの8 KiBの.savセーブ。最初のファイル：ハート、魔力、ルピー、バクダンと矢、剣、盾、服、アイテム。
+
+Game screen: hearts, magic, rupees, bombs, arrows and items of the first file
+= ゲーム画面：最初のファイルのハート、魔力、ルピー、バクダン、矢、アイテム
+
+Ankhs
+= アンク
+
+Death ray
+= デスレイ
+
+Fighter level
+= ファイターのレベル
+
+Fire bombs
+= 火炎弾
+
+Light saber
+= ライトセーバー
+
+Mage experience
+= メイジの経験値
+
+Mage level
+= メイジのレベル
+
+Money (hundreds)
+= お金（百単位）
+
+Next extra life at
+= 次の残機追加スコア
+
+Nukes
+= 核爆弾
+
+Plasma rifle
+= プラズマライフル
+
+Rogue experience
+= ローグの経験値
+
+Rogue level
+= ローグのレベル
+
+Troop 1
+= 部隊1
+
+Troop 2
+= 部隊2
+
+Troop 3
+= 部隊3
+
+Troop 4
+= 部隊4
+
+Troop 5
+= 部隊5
+
+Game screen: gold, experience, hit points, mana and attributes
+= ゲーム画面: 金、経験値、ヒットポイント、マナ、能力値
+
+Game screen: health, bolts, nukes, potions and keys
+= ゲーム画面: 体力、ボルト、核爆弾、ポーション、鍵
+
+Game screen: hit points, attributes, levels and experience of the party
+= ゲーム画面: パーティのヒットポイント、能力値、レベル、経験値
+
+Game screen: hit points, magic, skill levels and experience of the party
+= ゲーム画面: パーティのヒットポイント、魔法、スキルレベル、経験値
+
+Game screen: lives, gems and score
+= ゲーム画面: 残機、宝石、スコア
+
+Game screen: lives, health, ankhs, score and difficulty
+= ゲーム画面: 残機、体力、アンク、スコア、難易度
+
+Game screen: minutes left and hit points
+= ゲーム画面: 残り時間とヒットポイント
+
+Game screen: the experience of every unit
+= ゲーム画面: 各ユニットの経験値
+
+Game screen: the money and loan of every company
+= ゲーム画面: 各会社の所持金と借入金
+
+Game screen: the resources of every player, and the experience, skills and armies of every hero
+= ゲーム画面: 各プレイヤーの資源、各ヒーローの経験値、スキル、軍隊
+
+Game screen: health and energy
+= ゲーム画面: 体力、エネルギー
+
+Health and ammo of a saved game. The save numbers its kinds of ammo and does not name them. Close the game first.
+= セーブデータの体力と弾薬。セーブデータでは弾薬の種類は番号だけで、名前はありません。先にゲームを終了してください。
+
+Health, armor and ammo of a saved game. The save numbers its kinds of ammo and does not name them. Close the game first.
+= セーブデータの体力、アーマー、弾薬。セーブデータでは弾薬の種類は番号だけで、名前はありません。先にゲームを終了してください。
+
+Health and ammo of a saved game. Close the game first.
+= セーブデータの体力と弾薬。先にゲームを終了してください。
+
+Health, armor and ammo of a saved game. Close the game first.
+= セーブデータの体力、アーマー、弾薬。先にゲームを終了してください。
+
+Health and energy of a saved game. Close the game first.
+= セーブデータの体力とエネルギー。先にゲームを終了してください。
+
+Ammo type 1
+= 弾薬タイプ1
+
+Ammo type 7
+= 弾薬タイプ7
+
+Ammo type 8
+= 弾薬タイプ8
+
+Ammo type 9
+= 弾薬タイプ9
+
+Ammo type 10
+= 弾薬タイプ10
+
+Ammo type 11
+= 弾薬タイプ11
+
+Ammo type 12
+= 弾薬タイプ12
+
+Ammo type 13
+= 弾薬タイプ13
+
+Ammo type 14
+= 弾薬タイプ14
+
+Ammo type 15
+= 弾薬タイプ15
+
+Ammo type 16
+= 弾薬タイプ16
+
+Ammo type 17
+= 弾薬タイプ17
+
+Ammo type 18
+= 弾薬タイプ18
+
+Ammo type 19
+= 弾薬タイプ19
+
+Ammo type 20
+= 弾薬タイプ20
+
+Laser cannon
+= レーザーキャノン
+
+Bullgut
+= ブルガット
+
+Juggernaut
+= ジャガーノート
+
+Shredder
+= シュレッダー
+
+Energy grenades
+= エネルギーグレネード
+
+Kato grenades
+= カトーグレネード
+
+MAC-10
+= MAC-10
+
+TOW launcher
+= TOWランチャー
+
+HK MP5SD with silencer
+= HK MP5SD（サイレンサー付き）
+
+Karabiner 98k with scope
+= Karabiner 98k（スコープ付き）
+
+M4 with scope
+= M4（スコープ付き）
+
+Shotgun shells (8-round gun)
+= ショットガンの弾（8発の銃）
+
+Shotgun shells (10-round gun)
+= ショットガンの弾（10発の銃）
+
+Shotgun shells (20-round gun)
+= ショットガンの弾（20発の銃）
+
+KQ6SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= ゲーム本体のフォルダーにある KQ6SG.000 以降。スコアと所持アイテム。先にゲームを終了してください。
+
+LB2SG.000 and up in the game's folder. Items carried. Close the game first.
+= ゲーム本体のフォルダーにある LB2SG.000 以降。所持アイテム。先にゲームを終了してください。
+
+LSL5SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= ゲーム本体のフォルダーにある LSL5SG.000 以降。スコアと所持アイテム。先にゲームを終了してください。
+
+LSL6SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= ゲーム本体のフォルダーにある LSL6SG.000 以降。スコアと所持アイテム。先にゲームを終了してください。
+
+SQ4SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= ゲーム本体のフォルダーにある SQ4SG.000 以降。スコアと所持アイテム。先にゲームを終了してください。
+
+SQ5SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= ゲーム本体のフォルダーにある SQ5SG.000 以降。スコアと所持アイテム。先にゲームを終了してください。
+
+_saveslot<n>_autosave.bundle from Documents\\Telltale Games\\<the game>. What happened in each episode, yes or no. Close the game first.
+= Documents\Telltale Games\<ゲーム名> にある _saveslot<n>_autosave.bundle。各エピソードで起きたこと（はい・いいえ）。先にゲームを終了してください。
+
+_saveslot<n>_autosave.bundle from Documents\\Telltale Games\\<the game>. What happened in each episode, yes or no, and the items carried. Close the game first.
+= Documents\Telltale Games\<ゲーム名> にある _saveslot<n>_autosave.bundle。各エピソードで起きたこと（はい・いいえ）と所持アイテム。先にゲームを終了してください。
+
+_saveslot<n>_autosave.bundle from Documents\\Telltale Games\\<the game>. Fiona's money, the items she carries, and what happened in each episode. Close the game first.
+= Documents\Telltale Games\<ゲーム名> にある _saveslot<n>_autosave.bundle。フィオナの所持金と所持アイテム、各エピソードで起きたこと。先にゲームを終了してください。
+
+Game screen: what happened in each episode
+= ゲーム画面：各エピソードで起きたこと
+
+Game screen: what happened in each episode, and the items carried
+= ゲーム画面：各エピソードで起きたことと所持アイテム
+
+Game screen: Fiona's money and items, and what happened in each episode
+= ゲーム画面：フィオナの所持金とアイテム、各エピソードで起きたこと
+
+Game screen: timber, clay, metal and knowledge points of every player
+= ゲーム画面：各プレイヤーの木材、粘土、金属、知識ポイント
+
+<name>.txt from AppData\\LocalLow\\Wield Interactive\\The Fertile Crescent\\Saves. Timber, clay, metal and knowledge points of every player. Close the game first.
+= AppData\LocalLow\Wield Interactive\The Fertile Crescent\Saves にある <name>.txt。各プレイヤーの木材、粘土、金属、知識ポイント。先にゲームを終了してください。
+
+Episode 4
+= エピソード4
+
+Episode 5
+= エピソード5
+
+Episode 7
+= エピソード7
+
+Season One
+= シーズン1
+
+400 Days
+= 400 Days
+
+Happened
+= 起きた
+
+Timber
+= 木材
+
+Knowledge points
+= 知識ポイント
+
+Fiona
+= フィオナ
+
+# src/fmt/pc/naruto_storm.rs
+
+storm3.s or storm3trilogy.S from Steam\userdata\<account>\234670\remote. Your Ryo. Close the game first.
+= Steam\userdata\<account>\234670\remote の storm3.s または storm3trilogy.S。所持金（両）。先にゲームを終了してください。
+
+stormr.s from Steam\userdata\<account>\272510\remote. Your Ryo and medals. Close the game first.
+= Steam\userdata\<account>\272510\remote の stormr.s。所持金（両）とメダル。先にゲームを終了してください。
+
+Game screen: Ryo
+= ゲーム画面: 両
+
+Game screen: Ryo and medals
+= ゲーム画面: 両とメダル

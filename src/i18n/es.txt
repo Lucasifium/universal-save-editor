@@ -77169,3 +77169,545 @@ Stop the racers
 
 Stop the bomber
 = Detén al terrorista
+
+save.bin from the game's save folder. Vehicles, cups and online points. Close the emulator first.
+= save.bin de la carpeta de partidas del juego. Vehículos, copas y puntos en línea. Cierra primero el emulador.
+
+Subsonic
+= Subsonic
+
+Supersonic
+= Supersonic
+
+Hypersonic
+= Hypersonic
+
+The file DictStr from the game's save folder. The skins of every fighter. Close the emulator first.
+= El archivo DictStr de la carpeta de partidas del juego. Los aspectos de cada luchador. Cierra primero el emulador.
+
+Skin 1
+= Aspecto 1
+
+Skin 2
+= Aspecto 2
+
+Skin 3
+= Aspecto 3
+
+Skin 4
+= Aspecto 4
+
+The decrypted game0 (one file per save). Gil, crystal points, items, atmaliths and materials.
+= El game0 descifrado (un archivo por partida). Guiles, puntos de cristal, objetos, atmalitas y materiales.
+
+Crystal Points
+= Puntos de cristal
+
+Sets every material to 99, the most the game keeps of each.
+= Pone todos los materiales a 99, el máximo que guarda el juego de cada uno.
+
+Sets every material to 999, the most the game keeps of each.
+= Pone todos los materiales a 999, el máximo que guarda el juego de cada uno.
+
+Atmaliths
+= Atmalitas
+
+The file progession from the game's save folder. The puzzle pieces found on every track. Close the emulator first.
+= El archivo progession de la carpeta de partidas del juego. Las piezas de puzle encontradas en cada circuito. Cierra primero el emulador.
+
+Puzzle piece 1
+= Pieza de puzle 1
+
+Puzzle piece 2
+= Pieza de puzle 2
+
+Puzzle piece 3
+= Pieza de puzle 3
+
+A .vms or .dci file from a Dreamcast memory card. Cash, lives, health and ammo of each saved game. Close the emulator first.
+= Un archivo .vms o .dci de una tarjeta de memoria de Dreamcast. Dinero, vidas, salud y munición de cada partida. Cierra primero el emulador.
+
+data0001.bin and the files beside it, from a decrypted save. Precious gems, open mining sites and the volumes.
+= data0001.bin y los archivos que lo acompañan, de una partida descifrada. Gemas preciosas, minas abiertas y los volúmenes.
+
+Mining sites
+= Minas
+
+A .vms or .dci file from a Dreamcast memory card. The player's bankroll. Close the emulator first.
+= Un archivo .vms o .dci de una tarjeta de memoria de Dreamcast. El dinero del jugador. Cierra primero el emulador.
+
+Bankroll
+= Fondos
+
+Cents
+= Centavos
+
+zmha.bin from the game's save folder. Rupees, characters and materials. Close the emulator first.
+= zmha.bin de la carpeta de partidas del juego. Rupias, personajes y materiales. Cierra primero el emulador.
+
+The decrypted zmha.bin of version 1.6 of the game. Rupees, characters and materials.
+= El zmha.bin descifrado de la versión 1.6 del juego. Rupias, personajes y materiales.
+
+APP.BIN from the game's save folder. Rupees, characters, materials and the item cards of the adventure maps. Close the emulator first.
+= APP.BIN de la carpeta de partidas del juego. Rupias, personajes, materiales y las cartas de objeto de los mapas de aventura. Cierra primero el emulador.
+
+Adventure Map
+= Mapa de aventura
+
+Master Quest Map
+= Mapa Master Quest
+
+Twilight Map
+= Mapa Twilight
+
+Termina Map
+= Mapa de Términa
+
+STATE from the save's folder. The experience points Cole can spend on powers. Close the emulator first.
+= STATE de la carpeta de la partida. Los puntos de experiencia que Cole puede gastar en poderes. Cierra primero el emulador.
+
+The file SaveData from the game's save folder. Story mode, the Lost Chapter and party mode. Close the emulator first.
+= El archivo SaveData de la carpeta de partidas del juego. El modo historia, el capítulo perdido y el modo fiesta. Cierra primero el emulador.
+
+Beat Points
+= Beat Points
+
+Story mode completed
+= Modo historia completado
+
+Lost Chapter completed
+= Capítulo perdido completado
+
+Party mode unlocked
+= Modo fiesta desbloqueado
+
+data0000.bin and the files beside it, from a decrypted save. The supplies of your base.
+= data0000.bin y los archivos que lo acompañan, de una partida descifrada. Los suministros de tu base.
+
+Bauxite
+= Bauxita
+
+Instant construction
+= Construcción instantánea
+
+Instant repair
+= Reparación instantánea
+
+Development material
+= Material de desarrollo
+
+Improvement material
+= Material de mejora
+
+Furniture coins
+= Monedas de muebles
+
+Strategy points
+= Puntos de estrategia
+
+Kingdom Hearts HD 1.5+2.5 ReMIX (PlayStation 4): one save slot of the file, the same save as the PlayStation 2 Final Mix. Pick another slot from the archive's list.
+= Kingdom Hearts HD 1.5+2.5 ReMIX (PlayStation 4): una ranura del archivo, la misma partida que Final Mix de PlayStation 2. Elige otra ranura en la lista del paquete.
+
+Game screen: vehicles, the cups of every league and online points
+= Pantalla del juego: vehículos, las copas de cada liga y puntos en línea
+
+Game screen: the four skins of every fighter
+= Pantalla del juego: los cuatro aspectos de cada luchador
+
+Game screen: gil, crystal points, items, atmaliths and all 310 materials with a Max crafting materials button
+= Pantalla del juego: guiles, puntos de cristal, objetos, atmalitas y los 310 materiales, con un botón de materiales de fabricación al máximo
+
+Game screen: the puzzle pieces found on every track
+= Pantalla del juego: las piezas de puzle encontradas en cada circuito
+
+Game screen: cash, lives, health and ammo of each saved game
+= Pantalla del juego: dinero, vidas, salud y munición de cada partida
+
+Game screen: precious gems, open mining sites and volumes
+= Pantalla del juego: gemas preciosas, minas abiertas y volúmenes
+
+Game screen: which scenes are unlocked, on hard as well, and the high scores
+= Pantalla del juego: qué escenas están desbloqueadas, también en difícil, y las mejores puntuaciones
+
+Game screen: a player's bankroll
+= Pantalla del juego: el dinero de un jugador
+
+Game screen: rupees, every character's level and experience, all materials with a Max crafting materials button, and the item cards of the four adventure maps
+= Pantalla del juego: rupias, nivel y experiencia de cada personaje, todos los materiales con un botón de materiales de fabricación al máximo y las cartas de objeto de los cuatro mapas de aventura
+
+Cemu keeps it in mlc01\\usr\\save\\00050000, in a folder for the game and one for each user
+= Cemu la guarda en mlc01\\usr\\save\\00050000, en una carpeta para el juego y otra para cada usuario
+
+Game screen: rupees, the level and experience of all 29 characters, and all 102 materials with a Max crafting materials button
+= Pantalla del juego: rupias, nivel y experiencia de los 29 personajes y los 102 materiales con un botón de materiales de fabricación al máximo
+
+Game screen: rupees, the level and experience of all 29 characters, and all 102 materials with a Max crafting materials button (saves of version 1.6)
+= Pantalla del juego: rupias, nivel y experiencia de los 29 personajes y los 102 materiales con un botón de materiales de fabricación al máximo (partidas de la versión 1.6)
+
+Game screen: experience points to spend on powers
+= Pantalla del juego: puntos de experiencia para gastar en poderes
+
+Game screen: story mode, the Lost Chapter and party mode
+= Pantalla del juego: el modo historia, el capítulo perdido y el modo fiesta
+
+Game screen: fuel, ammunition, steel, bauxite and the construction, repair, development and improvement materials
+= Pantalla del juego: combustible, munición, acero, bauxita y los materiales de construcción, reparación, desarrollo y mejora
+
+Game screen: munny, difficulty, magic levels, party members and the stock of every item in each save slot of Kingdom Hearts Final Mix and Kingdom Hearts II Final Mix
+= Pantalla del juego: platines, dificultad, niveles de magia, miembros del grupo y la cantidad de cada objeto en cada ranura de Kingdom Hearts Final Mix y Kingdom Hearts II Final Mix
+
+SAVE0.DAT (every slot in one file)
+= SAVE0.DAT (todas las ranuras en un archivo)
+
+save.bin (title id 01009510001CA000)
+= save.bin (ID de título 01009510001CA000)
+
+DictStr (title id 01002F600C684000)
+= DictStr (ID de título 01002F600C684000)
+
+zmha.bin (title id 0100AE00096EA000)
+= zmha.bin (ID de título 0100AE00096EA000)
+
+SaveData (title id 0100830008426000)
+= SaveData (ID de título 0100830008426000)
+
+game0 and up
+= game0 y siguientes
+
+data0001.bin and up
+= data0001.bin y siguientes
+
+data0000.bin and up
+= data0000.bin y siguientes
+
+Game screen: the player's name, the campaign difficulty, and the best score and number of plays of every mission
+= Pantalla del juego: el nombre del jugador, la dificultad de la campaña y la mejor puntuación y las partidas de cada misión
+
+Game screen: money, the driver's name, and the scores of every event
+= Pantalla del juego: dinero, el nombre del conductor y las puntuaciones de cada evento
+
+Game screen: gold, and the experience, health and attributes of the hero and every companion
+= Pantalla del juego: oro, y la experiencia, la salud y los atributos del héroe y de cada compañero
+
+Game screen: money, items, and every character's health and magic
+= Pantalla del juego: dinero, objetos y la salud y la magia de cada personaje
+
+The player file in Documents\\Battlestations-Pacific\\save. IJN missions are the Japanese campaign, USN missions the American one. Close the game first.
+= El archivo player de Documents\\Battlestations-Pacific\\save. Las misiones IJN son la campaña japonesa y las USN, la estadounidense. Cierra primero el juego.
+
+0000000N.prfl in Documents\\My Games\\Clutch\\profiles. Close the game first.
+= 0000000N.prfl en Documents\\My Games\\Clutch\\profiles. Cierra primero el juego.
+
+slot0_<number> in Steam\\userdata\\<account>\\325600\\remote. Close the game first.
+= slot0_<number> en Steam\\userdata\\<account>\\325600\\remote. Cierra primero el juego.
+
+saveNN.pak in the game's save folder. The money and items of the party you are playing, and everyone's health and magic. Close the game first.
+= saveNN.pak en la carpeta de partidas del juego. El dinero y los objetos del grupo con el que juegas, y la salud y la magia de todos. Cierra primero el juego.
+
+Judgment
+= Juicio
+
+Other parties
+= Otros grupos
+
+party {0}
+= grupo {0}
+
+Facility materials
+= Materiales de instalaciones
+
+Weapon materials
+= Materiales de armas
+
+Weapon compatibility
+= Compatibilidad con armas
+
+Dive
+= Picado
+
+Shadow Sprint
+= Carrera sombría
+
+save.dat in Documents\\TecmoKoei\\Dynasty Warriors 8\\Savedata. Close the game first.
+= save.dat en Documents\\TecmoKoei\\Dynasty Warriors 8\\Savedata. Cierra primero el juego.
+
+Close the emulator first. Health is in eighths of a heart, so 24 is three hearts. Only the first file is shown. The save is kept twice in the file; both copies and the file's check are written.
+= Cierra primero el emulador. La salud va en octavos de corazón, así que 24 son tres corazones. Solo se muestra el primer archivo. La partida está dos veces en el archivo; se escriben ambas copias y la suma de control del archivo.
+
+An emulator's 8 KiB .sav save. The first file: hearts, magic, rupees, bombs and arrows, the sword, shield, tunic and the items.
+= Una partida .sav de 8 KiB de un emulador. El primer archivo: corazones, magia, rupias, bombas y flechas, la espada, el escudo, la túnica y los objetos.
+
+Game screen: hearts, magic, rupees, bombs, arrows and items of the first file
+= Pantalla del juego: corazones, magia, rupias, bombas, flechas y objetos del primer archivo
+
+Ankhs
+= Anjs
+
+Death ray
+= Rayo de la muerte
+
+Fighter level
+= Nivel de guerrero
+
+Fire bombs
+= Bombas incendiarias
+
+Light saber
+= Sable de luz
+
+Mage experience
+= Experiencia de mago
+
+Mage level
+= Nivel de mago
+
+Money (hundreds)
+= Dinero (en cientos)
+
+Next extra life at
+= Próxima vida extra a los
+
+Nukes
+= Bombas nucleares
+
+Plasma rifle
+= Rifle de plasma
+
+Rogue experience
+= Experiencia de pícaro
+
+Rogue level
+= Nivel de pícaro
+
+Troop 1
+= Tropa 1
+
+Troop 2
+= Tropa 2
+
+Troop 3
+= Tropa 3
+
+Troop 4
+= Tropa 4
+
+Troop 5
+= Tropa 5
+
+Game screen: gold, experience, hit points, mana and attributes
+= Pantalla del juego: oro, experiencia, puntos de vida, maná y atributos
+
+Game screen: health, bolts, nukes, potions and keys
+= Pantalla del juego: salud, rayos, bombas nucleares, pociones y llaves
+
+Game screen: hit points, attributes, levels and experience of the party
+= Pantalla del juego: puntos de vida, atributos, niveles y experiencia del grupo
+
+Game screen: hit points, magic, skill levels and experience of the party
+= Pantalla del juego: puntos de vida, magia, niveles de habilidad y experiencia del grupo
+
+Game screen: lives, gems and score
+= Pantalla del juego: vidas, gemas y puntuación
+
+Game screen: lives, health, ankhs, score and difficulty
+= Pantalla del juego: vidas, salud, anjs, puntuación y dificultad
+
+Game screen: minutes left and hit points
+= Pantalla del juego: minutos restantes y puntos de vida
+
+Game screen: the experience of every unit
+= Pantalla del juego: la experiencia de cada unidad
+
+Game screen: the money and loan of every company
+= Pantalla del juego: el dinero y el préstamo de cada empresa
+
+Game screen: the resources of every player, and the experience, skills and armies of every hero
+= Pantalla del juego: los recursos de cada jugador, y la experiencia, las habilidades y los ejércitos de cada héroe
+
+Game screen: health and energy
+= Pantalla del juego: salud y energía
+
+Health and ammo of a saved game. The save numbers its kinds of ammo and does not name them. Close the game first.
+= Salud y munición de una partida guardada. La partida numera los tipos de munición, pero no los nombra. Cierra primero el juego.
+
+Health, armor and ammo of a saved game. The save numbers its kinds of ammo and does not name them. Close the game first.
+= Salud, armadura y munición de una partida guardada. La partida numera los tipos de munición, pero no los nombra. Cierra primero el juego.
+
+Health and ammo of a saved game. Close the game first.
+= Salud y munición de una partida guardada. Cierra primero el juego.
+
+Health, armor and ammo of a saved game. Close the game first.
+= Salud, armadura y munición de una partida guardada. Cierra primero el juego.
+
+Health and energy of a saved game. Close the game first.
+= Salud y energía de una partida guardada. Cierra primero el juego.
+
+Ammo type 1
+= Munición tipo 1
+
+Ammo type 7
+= Munición tipo 7
+
+Ammo type 8
+= Munición tipo 8
+
+Ammo type 9
+= Munición tipo 9
+
+Ammo type 10
+= Munición tipo 10
+
+Ammo type 11
+= Munición tipo 11
+
+Ammo type 12
+= Munición tipo 12
+
+Ammo type 13
+= Munición tipo 13
+
+Ammo type 14
+= Munición tipo 14
+
+Ammo type 15
+= Munición tipo 15
+
+Ammo type 16
+= Munición tipo 16
+
+Ammo type 17
+= Munición tipo 17
+
+Ammo type 18
+= Munición tipo 18
+
+Ammo type 19
+= Munición tipo 19
+
+Ammo type 20
+= Munición tipo 20
+
+Laser cannon
+= Cañón láser
+
+Bullgut
+= Bullgut
+
+Juggernaut
+= Juggernaut
+
+Shredder
+= Trituradora
+
+Energy grenades
+= Granadas de energía
+
+Kato grenades
+= Granadas Kato
+
+MAC-10
+= MAC-10
+
+TOW launcher
+= Lanzamisiles TOW
+
+HK MP5SD with silencer
+= HK MP5SD con silenciador
+
+Karabiner 98k with scope
+= Karabiner 98k con mira telescópica
+
+M4 with scope
+= M4 con mira telescópica
+
+Shotgun shells (8-round gun)
+= Cartuchos de escopeta (arma de 8 disparos)
+
+Shotgun shells (10-round gun)
+= Cartuchos de escopeta (arma de 10 disparos)
+
+Shotgun shells (20-round gun)
+= Cartuchos de escopeta (arma de 20 disparos)
+
+KQ6SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= KQ6SG.000 y siguientes en la carpeta del juego. Puntuación y objetos que llevas. Cierra primero el juego.
+
+LB2SG.000 and up in the game's folder. Items carried. Close the game first.
+= LB2SG.000 y siguientes en la carpeta del juego. Objetos que llevas. Cierra primero el juego.
+
+LSL5SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= LSL5SG.000 y siguientes en la carpeta del juego. Puntuación y objetos que llevas. Cierra primero el juego.
+
+LSL6SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= LSL6SG.000 y siguientes en la carpeta del juego. Puntuación y objetos que llevas. Cierra primero el juego.
+
+SQ4SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= SQ4SG.000 y siguientes en la carpeta del juego. Puntuación y objetos que llevas. Cierra primero el juego.
+
+SQ5SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= SQ5SG.000 y siguientes en la carpeta del juego. Puntuación y objetos que llevas. Cierra primero el juego.
+
+_saveslot<n>_autosave.bundle from Documents\\Telltale Games\\<the game>. What happened in each episode, yes or no. Close the game first.
+= _saveslot<n>_autosave.bundle de Documents\Telltale Games\<el juego>. Lo que pasó en cada episodio, sí o no. Cierra primero el juego.
+
+_saveslot<n>_autosave.bundle from Documents\\Telltale Games\\<the game>. What happened in each episode, yes or no, and the items carried. Close the game first.
+= _saveslot<n>_autosave.bundle de Documents\Telltale Games\<el juego>. Lo que pasó en cada episodio, sí o no, y los objetos que llevas. Cierra primero el juego.
+
+_saveslot<n>_autosave.bundle from Documents\\Telltale Games\\<the game>. Fiona's money, the items she carries, and what happened in each episode. Close the game first.
+= _saveslot<n>_autosave.bundle de Documents\Telltale Games\<el juego>. El dinero de Fiona, los objetos que lleva y lo que pasó en cada episodio. Cierra primero el juego.
+
+Game screen: what happened in each episode
+= Pantalla del juego: lo que pasó en cada episodio
+
+Game screen: what happened in each episode, and the items carried
+= Pantalla del juego: lo que pasó en cada episodio y los objetos que llevas
+
+Game screen: Fiona's money and items, and what happened in each episode
+= Pantalla del juego: el dinero y los objetos de Fiona, y lo que pasó en cada episodio
+
+Game screen: timber, clay, metal and knowledge points of every player
+= Pantalla del juego: madera, arcilla, metal y puntos de conocimiento de cada jugador
+
+<name>.txt from AppData\\LocalLow\\Wield Interactive\\The Fertile Crescent\\Saves. Timber, clay, metal and knowledge points of every player. Close the game first.
+= <name>.txt de AppData\LocalLow\Wield Interactive\The Fertile Crescent\Saves. Madera, arcilla, metal y puntos de conocimiento de cada jugador. Cierra primero el juego.
+
+Episode 4
+= Episodio 4
+
+Episode 5
+= Episodio 5
+
+Episode 7
+= Episodio 7
+
+Season One
+= Primera temporada
+
+400 Days
+= 400 Days
+
+Happened
+= Ocurrió
+
+Timber
+= Madera
+
+Knowledge points
+= Puntos de conocimiento
+
+Fiona
+= Fiona
+
+# src/fmt/pc/naruto_storm.rs
+
+storm3.s or storm3trilogy.S from Steam\userdata\<account>\234670\remote. Your Ryo. Close the game first.
+= storm3.s o storm3trilogy.S de Steam\userdata\<account>\234670\remote. Tus ryo. Cierra primero el juego.
+
+stormr.s from Steam\userdata\<account>\272510\remote. Your Ryo and medals. Close the game first.
+= stormr.s de Steam\userdata\<account>\272510\remote. Tus ryo y medallas. Cierra primero el juego.
+
+Game screen: Ryo
+= Pantalla del juego: ryo
+
+Game screen: Ryo and medals
+= Pantalla del juego: ryo y medallas

@@ -1,0 +1,16 @@
+name = "Leisure Suit Larry 5: Passionate Patti Does a Little Undercover Work"
+tab = "Larry"
+accent = [170, 70, 110]
+kind = "Leisure Suit Larry 5 save"
+markers = ["/Game/Room"]
+subtitle = '''LSL5SG.000 and up in the game's folder. Score and items carried. Close the game first.'''
+tiles = [["Score", "/Game/Score"]]
+
+[[sections]]
+title = "Game"
+rows = [["Score", "/Game/Score"], ["Highest score", "/Game/Highest score"], ["Room", "/Game/Room"]]
+
+[[tables]]
+title = "Items"
+path = "/Items"
+cols = [["Carried", "/Carried"]]

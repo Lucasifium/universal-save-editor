@@ -1,0 +1,2 @@
+Game>Score|0|u32|0..999999
+Game>Level|4|u16|-

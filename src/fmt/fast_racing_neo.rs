@@ -1,5 +1,5 @@
 //! FAST Racing NEO (Wii U, `save<n>.bin`): `sSavedata` and JSON, with zeros up to the size the
-//! game sets aside.
+//! game sets aside. FAST RMX (Switch, `save.bin`) is the same game with more vehicles and cups.
 
 use super::text_values::{between, TextValues};
 use crate::i18n::tx;
@@ -9,6 +9,42 @@ pub const KIND: &str = "FAST Racing NEO save";
 const HEAD: &[u8] = b"sSavedata{\n\"unlockedVehicles\":";
 const VEHICLES: i64 = 10;
 const LEAGUES: i64 = 3;
+
+pub const RMX_KIND: &str = "FAST RMX save";
+const RMX_HEAD: &[u8] = b"sSavedata\0{\n\"version\":";
+const RMX_VEHICLES: i64 = 15;
+const RMX_LEAGUES: [&str; 3] = [tx("Subsonic"), tx("Supersonic"), tx("Hypersonic")];
+
+pub fn looks_rmx(d: &[u8]) -> bool {
+    d.starts_with(RMX_HEAD)
+}
+
+pub fn parse_rmx(d: &[u8]) -> Result<TreeDoc, String> {
+    let raw = text(d);
+    let mut t = TextValues::new(raw);
+    // Without zeros behind the text, the file is as long as the text.
+    if raw.len() < d.len() {
+        t.inside(d, put);
+    }
+    t.whole(&[tx("Vehicles unlocked")], between(raw, 0, "\n\"unlockedVehicles\":", b','), 1, RMX_VEHICLES);
+    t.whole(&[tx("Online points")], between(raw, 0, "\n\"onlinePoints\":", b'\n'), 0, 999_999);
+    let starts: Vec<usize> = memchr::memmem::find_iter(raw, b"\"cupSaveInfo\":").collect();
+    for (i, league) in RMX_LEAGUES.into_iter().enumerate() {
+        let Some(&from) = starts.get(i) else { break };
+        let end = starts.get(i + 1).copied().unwrap_or(raw.len());
+        // A cup has its name first. The vehicles further on have no `unlocked`.
+        for at in memchr::memmem::find_iter(&raw[from..end], b"\n\"name\":\"") {
+            let Some(name) = between(raw, from + at, "\"name\":\"", b'"') else { break };
+            let next = b"\",\n\"unlocked\":";
+            if raw.get(name.end..name.end + next.len()) != Some(next) {
+                continue;
+            }
+            let Ok(cup) = std::str::from_utf8(&raw[name.clone()]) else { continue };
+            t.tick(&[league, cup, tx("Unlocked")], between(raw, name.end, "\"unlocked\":", b','));
+        }
+    }
+    Ok(t.finish(RMX_KIND).with_note(tx("Close the game first.")))
+}
 
 pub fn looks(d: &[u8]) -> bool {
     d.starts_with(HEAD) && d.ends_with(b"\0")
@@ -63,6 +99,30 @@ mod tests {
         let out = t.to_bytes().unwrap();
         assert_eq!(out.len(), d.len());
         assert_eq!(parse(&out).unwrap().view, json!({"Vehicles unlocked": 10, "Leagues unlocked": 1, "Jukebox": true, "Online points": 0}));
+    }
+
+    fn rmx() -> Vec<u8> {
+        let cup = |name: &str| format!("{{\n\"name\":\"{name}\",\n\"unlocked\":0,\n\"unlockedFromStart\":0,\n\"bestRank\":0,\n\"levelSaveInfo\":[{{\n\"vehicleName\":\"Cebra\"\n}}\n]\n}}\n");
+        let league = format!("{{\n\"cupSaveInfo\":[{},{}],\n\"played\":0,\n\"unlocked\":1\n}}\n", cup("Silicon"), cup("Thorium"));
+        let mut d = b"sSavedata\0".to_vec();
+        d.extend(format!("{{\n\"version\":30,\n\"unlockedVehicles\":9,\n\"leagues\":[{league},{league},{league}],\n\"vehicleSaveInfo\":[{{\n\"name\":\"Cebra\",\n\"used\":0\n}}\n],\n\"camView\":1,\n\"onlinePoints\":487\n}}").bytes());
+        d.resize(4096, 0);
+        d
+    }
+
+    #[test]
+    fn rmx_cups_unlock() {
+        let d = rmx();
+        assert!(looks_rmx(&d) && !looks(&d));
+        let mut t = parse_rmx(&d).unwrap();
+        assert_eq!(t.view["Hypersonic"], json!({"Silicon": {"Unlocked": false}, "Thorium": {"Unlocked": false}}));
+        assert_eq!((&t.view["Vehicles unlocked"], &t.view["Online points"]), (&json!(9), &json!(487)));
+        t.set("/Supersonic/Thorium/Unlocked", true.into()).unwrap();
+        t.set("/Vehicles unlocked", 15.into()).unwrap();
+        let out = t.to_bytes().unwrap();
+        assert_eq!((out.len(), parse_rmx(&out).unwrap().view), (d.len(), t.view.clone()));
+        crate::edit_fuzz::edits_hold("save.bin", &d, 60);
+        crate::edit_fuzz::edits_hold("save.bin", text(&d), 60);
     }
 
     #[test]

@@ -1,0 +1,14 @@
+name = "Fight of Gods (Switch)"
+tab = "Skins"
+accent = [200, 150, 60]
+kind = "Fight of Gods save"
+markers = []
+subtitle = "The file DictStr from the game's save folder. The skins of every fighter. Close the emulator first."
+tiles = [
+]
+
+[[tables]]
+title = "Skins"
+path = "/Skins"
+name = []
+cols = [["Skin 1", "/Skin 1"], ["Skin 2", "/Skin 2"], ["Skin 3", "/Skin 3"], ["Skin 4", "/Skin 4"]]

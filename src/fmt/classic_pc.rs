@@ -25,7 +25,7 @@ pub const FRONTIER: &str = "Frontier: Elite II save";
 pub const TYRIAN: &str = "Tyrian saves";
 pub const STONEKEEP: &str = "Stonekeep save";
 
-const CLOSE: &str = tx("Close the game first.");
+pub(super) const CLOSE: &str = tx("Close the game first.");
 
 pub const LAYOUTS: &[Layout] = &[
     Layout { kind: X_WING, text: include_str!("layouts/x_wing.txt"), open: x_wing_open, put: None, used: always, checksum: Checksum::None, note: CLOSE },

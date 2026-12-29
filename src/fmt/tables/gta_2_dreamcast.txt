@@ -1,0 +1,21 @@
+!kind|Grand Theft Auto 2 (Dreamcast) save
+!size|bc00
+!slots|2754|4|1d50
+!text|0|data\
+!text|8|.gmp
+!text|21|.sty
+!text|3a|.scr
+Player>Cash|64|u32|0..999999999
+Player>Lives|d4|u8|1..99
+Player>Health|6c|u8|1..100
+Ammo>Pistol|ba|u8|0..99
+Ammo>Machine gun|bb|u8|0..99
+Ammo>Rocket launcher|bc|u8|0..99
+Ammo>Electro gun|bd|u8|0..99
+Ammo>Molotov cocktails|be|u8|0..99
+Ammo>Grenades|bf|u8|0..99
+Ammo>Shotgun|c0|u8|0..99
+Ammo>Electro baton|c1|u8|0..99
+Ammo>Flamethrower|c2|u8|0..99
+Ammo>Silenced machine gun|c3|u8|0..99
+Ammo>Dual pistols|c4|u8|0..99

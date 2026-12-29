@@ -1,0 +1,16 @@
+name = "Space Quest IV: Roger Wilco and the Time Rippers"
+tab = "Roger"
+accent = [60, 90, 150]
+kind = "Space Quest IV save"
+markers = ["/Game/Room"]
+subtitle = '''SQ4SG.000 and up in the game's folder. Score and items carried. Close the game first.'''
+tiles = [["Score", "/Game/Score"]]
+
+[[sections]]
+title = "Game"
+rows = [["Score", "/Game/Score"], ["Highest score", "/Game/Highest score"], ["Room", "/Game/Room"]]
+
+[[tables]]
+title = "Items"
+path = "/Items"
+cols = [["Carried", "/Carried"]]
