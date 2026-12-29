@@ -4381,6 +4381,8 @@ pub fn companion_files(path: &std::path::Path, bytes: &[u8]) -> Vec<(std::path::
     out.extend(fmt::nms::companions(path, bytes));
     // Fable III: *_checksumsave.bin beside the hero file holds the size of the whole save.
     out.extend(fmt::fable3::companions(path, bytes));
+    // Everwind: the .sav.meta beside a save holds its CRC-32.
+    out.extend(fmt::everwind::companions(path, bytes));
     // Stardew Valley: SaveGameInfo beside the farm save is the Load menu's summary.
     out.extend(fmt::xml::info::companions(path, bytes));
     out

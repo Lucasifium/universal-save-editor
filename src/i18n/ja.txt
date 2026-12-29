@@ -70142,6 +70142,186 @@ Hardest finished in co-op
 Game screen: which chapters are unlocked in chapter select, with the hardest difficulty finished in each
 = ゲーム画面: チャプターセレクトで解放されているチャプターと、それぞれでクリアした最高難易度
 
+Game screen: the cash of your career
+= ゲーム画面: キャリアの所持金
+
+<profile> from Documents\\NFS Carbon\\<profile>. The cash of your career. Close the game first.
+= Documents\NFS Carbon\<profile> の <profile>。キャリアの所持金。先にゲームを終了してください。
+
+Game screen: the character's level, the number of items in every bag slot, and the level of tools, weapons and armour
+= ゲーム画面: キャラクターのレベル、バッグの各枠のアイテム数、道具・武器・防具のレベル
+
+Player_Local.sav from %LOCALAPPDATA%\\Everwind\\Saved\\SaveGames\\<slot>. The character's level, the number of items in every bag slot, and the level of tools, weapons and armour. Close the game first.
+= %LOCALAPPDATA%\Everwind\Saved\SaveGames\<slot> の Player_Local.sav。キャラクターのレベル、バッグの各枠のアイテム数、道具・武器・防具のレベル。先にゲームを終了してください。
+
+Game screen: Goth, the union level, Chariot Tarot turns, the regard of every faction, the level and loyalty of each unit, and the count of consumables, magic, marks, materials, charms and equipment
+= ゲーム画面: ゴート、ユニオンレベル、チャリオットタロットのターン数、各勢力の評価、各ユニットのレベルと忠誠度、消耗品・魔法・証・素材・チャーム・装備の数
+
+GAME-<number>.SAV from Documents\\My Games\\Tactics Ogre Reborn\\Steam\\<number>. Goth, the union level, Chariot Tarot turns, the regard of every faction, the level and loyalty of each unit, and the count of consumables, magic, marks, materials, charms and equipment. Close the game first.
+= Documents\My Games\Tactics Ogre Reborn\Steam\<number> の GAME-<number>.SAV。ゴート、ユニオンレベル、チャリオットタロットのターン数、各勢力の評価、各ユニットのレベルと忠誠度、消耗品・魔法・証・素材・チャーム・装備の数。先にゲームを終了してください。
+
+Game screen: money, casino coupons, the competition, collection, social and discovery points, and the upgrades of every car
+= ゲーム画面: お金、カジノクーポン、競技・収集・交流・発見のポイント、各車のアップグレード
+
+DATA from Documents\\Eden Games\\Test Drive Unlimited 2\\savegame\\<profile>\\PLAYERSAVE. Money, casino coupons, the competition, collection, social and discovery points, and the upgrades of every car. Close the game first.
+= Documents\Eden Games\Test Drive Unlimited 2\savegame\<profile>\PLAYERSAVE の DATA。お金、カジノクーポン、競技・収集・交流・発見のポイント、各車のアップグレード。先にゲームを終了してください。
+
+Game screen: Source, upgrade and talent points, crafting materials, rare materials and charm parts
+= ゲーム画面: ソース、強化ポイントとタレントポイント、クラフト素材、レア素材、チャームのパーツ
+
+slot-<n>_<name>-persi-global from Steam\\userdata\\<account>\\3669870\\remote. Source, upgrade and talent points, crafting materials, rare materials and charm parts. Close the game first.
+= Steam\userdata\<account>\3669870\remote の slot-<n>_<name>-persi-global。ソース、強化ポイントとタレントポイント、クラフト素材、レア素材、チャームのパーツ。先にゲームを終了してください。
+
+Game screen: the Crystals, Primordial Seeds, Imbued Fruits and Radiance level of each slot
+= ゲーム画面: 各スロットのクリスタル、原初の種、宿りの果実、輝きのレベル
+
+Save.bin from %LOCALAPPDATA%\\Absolum_SaveGame_Steam\\<account>. The Crystals, Primordial Seeds, Imbued Fruits and Radiance level of each slot. Close the game first.
+= %LOCALAPPDATA%\Absolum_SaveGame_Steam\<account> の Save.bin。各スロットのクリスタル、原初の種、宿りの果実、輝きのレベル。先にゲームを終了してください。
+
+Game screen: gold, amrita, the number of consumables, ammunition and smithing materials you carry or keep in the storehouse, and the level of your gear
+= ゲーム画面: お金、アムリタ、所持または蔵にある消耗品・弾薬・鍛造素材の数、装備のレベル
+
+SAVEDATA.BIN from Documents\\KoeiTecmo\\NIOH\\Savedata\\<id>\\SAVEDATA00. Gold, amrita, the number of consumables, ammunition and smithing materials you carry or keep in the storehouse, and the level of your gear. Close the game first.
+= Documents\KoeiTecmo\NIOH\Savedata\<id>\SAVEDATA00 の SAVEDATA.BIN。お金、アムリタ、所持または蔵にある消耗品・弾薬・鍛造素材の数、装備のレベル。先にゲームを終了してください。
+
+Goth
+= ゴート
+
+Union level
+= ユニオンレベル
+
+Chariot Tarot turns
+= チャリオットタロットのターン数
+
+Magic and finishers
+= 魔法と必殺技
+
+Marks
+= 証
+
+Casino coupons
+= カジノクーポン
+
+Model number
+= モデル番号
+
+Braking
+= ブレーキ
+
+Charm parts
+= チャームのパーツ
+
+Source
+= ソース
+
+World level
+= ワールドレベル
+
+Primordial Seeds
+= 原初の種
+
+Imbued Fruits
+= 宿りの果実
+
+Radiance level
+= 輝きのレベル
+
+Sets each crafting material you have to 999, the most the game keeps of one.
+= 所持しているクラフト素材をそれぞれ、ゲームで持てる上限の999にします。
+
+Sets each smithing material you have to 9,999, the most the game keeps of one.
+= 所持している鍛造素材をそれぞれ、ゲームで持てる上限の9,999にします。
+
+Close the game first. The save is decrypted and encrypted again for you.
+= 先にゲームを終了してください。セーブデータの復号と再暗号化は自動で行われます。
+
+Game screen: the treasury, the Swiss bank account, raid points and research points
+= ゲーム画面: 国庫、スイス銀行口座、襲撃ポイント、研究ポイント
+
+<save name>.t6sav from %LOCALAPPDATA%\\Tropico6\\Saved\\SaveGames. The treasury, the Swiss bank account, raid points and research points. Close the game first.
+= %LOCALAPPDATA%\Tropico6\Saved\SaveGames の <save name>.t6sav。国庫、スイス銀行口座、襲撃ポイント、研究ポイント。先にゲームを終了してください。
+
+Game screen: the Haruspex's health, immunity, infection, hunger, thirst, fatigue, stamina and reputation, his money, and the count of every item he carries
+= ゲーム画面: ハルスペクスの体力、免疫、感染、空腹、渇き、疲労、スタミナ、評判、所持金、持っている各アイテムの数
+
+Simulation.xml.gz from %USERPROFILE%\\AppData\\LocalLow\\Ice-Pick Lodge\\Pathologic 2\\Saves\\<profile>\\<save>. The Haruspex's health, immunity, infection, hunger, thirst, fatigue, stamina and reputation, his money, and the count of every item he carries. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Ice-Pick Lodge\Pathologic 2\Saves\<profile>\<save> の Simulation.xml.gz。ハルスペクスの体力、免疫、感染、空腹、渇き、疲労、スタミナ、評判、所持金、持っている各アイテムの数。先にゲームを終了してください。
+
+Game screen: each player's technology points and the unspent attribute points of the body they use, with both levels shown
+= ゲーム画面: 各プレイヤーの技術ポイントと、使用中の体の未使用の能力ポイント。両方のレベルも表示
+
+world.db from %LOCALAPPDATA%\\WS\\<Steam id>\\2646460\\AutoGames\\<world>. Each player's technology points and the unspent attribute points of the body they use, with both levels shown. Close the game first.
+= %LOCALAPPDATA%\WS\<Steam id>\2646460\AutoGames\<world> の world.db。各プレイヤーの技術ポイントと、使用中の体の未使用の能力ポイント。両方のレベルも表示。先にゲームを終了してください。
+
+Game screen: the stock of every building material and the ammunition, with specimens shown
+= ゲーム画面: すべての建築資材と弾薬の在庫。標本も表示
+
+<save>.cs from Documents\\The Riftbreaker\\campaignV2. The stock of every building material and the ammunition, with specimens shown. Close the game first.
+= Documents\The Riftbreaker\campaignV2 の <save>.cs。すべての建築資材と弾薬の在庫。標本も表示。先にゲームを終了してください。
+
+Game screen: Callisto Credits and the ammunition in every inventory slot, up to a full stack
+= ゲーム画面: カリスト・クレジットと、インベントリ各枠の弾薬（最大スタックまで）
+
+PhxManualSave<number>.sav from %LOCALAPPDATA%\\CallistoProtocol\\Saved\\SaveGames. Callisto Credits and the ammunition in every inventory slot, up to a full stack. Close the game first.
+= %LOCALAPPDATA%\CallistoProtocol\Saved\SaveGames の PhxManualSave<number>.sav。カリスト・クレジットと、インベントリ各枠の弾薬（最大スタックまで）。先にゲームを終了してください。
+
+Game screen: Tears of Atonement and unspent Marks of Martyrdom, with health, fervour and flasks shown
+= ゲーム画面: 贖罪の涙と未使用の殉教の印。体力、熱情、フラスコも表示
+
+savegame_<slot>.bin from %USERPROFILE%\\AppData\\LocalLow\\The Game Kitchen\\Blasphemous 2\\Savegames. Tears of Atonement and unspent Marks of Martyrdom, with health, fervour and flasks shown. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\The Game Kitchen\Blasphemous 2\Savegames の savegame_<slot>.bin。贖罪の涙と未使用の殉教の印。体力、熱情、フラスコも表示。先にゲームを終了してください。
+
+Game screen: the campaign missions you can pick and the campaign difficulty
+= ゲーム画面: 選べるキャンペーンミッションとキャンペーンの難易度
+
+profile.cfg from Documents\\Respawn\\Titanfall2\\profile. The campaign missions you can pick and the campaign difficulty. Close the game first.
+= Documents\Respawn\Titanfall2\profile の profile.cfg。選べるキャンペーンミッションとキャンペーンの難易度。先にゲームを終了してください。
+
+Game screen: your experience points, and the count of consumables and upgrade materials you carry or keep in the stash
+= ゲーム画面: 経験値と、所持中または保管中の消耗品と強化素材の数
+
+Autosave<number>.sav from %LOCALAPPDATA%\\ValorMortis\\Saved\\SaveGames. Your experience points, and the count of consumables and upgrade materials you carry or keep in the stash. Close the game first.
+= %LOCALAPPDATA%\ValorMortis\Saved\SaveGames の Autosave<number>.sav。経験値と、所持中または保管中の消耗品と強化素材の数。先にゲームを終了してください。
+
+Raid points
+= 襲撃ポイント
+
+Infection
+= 感染
+
+Technology points earned
+= 獲得した技術ポイント
+
+Technology points spent
+= 使用した技術ポイント
+
+Specimens
+= 標本
+
+Marks of Martyrdom
+= 殉教の印
+
+Bile Flasks
+= 胆汁のフラスコ
+
+Penitent One
+= 悔悟者
+
+Game screen: the ammunition John Cooper, Doc McCoy, Hector Mendoza and Kate O'Hara carry in a saved level
+= ゲーム画面: セーブしたレベルでジョン・クーパー、ドク・マッコイ、ヘクター・メンドーサ、ケイト・オハラが持っている弾薬
+
+<level><number>.save from %LOCALAPPDATA%\\Desperados III\\<user>\\gameState_00\\quickSave. The ammunition John Cooper, Doc McCoy, Hector Mendoza and Kate O'Hara carry in a saved level. Close the game first.
+= %LOCALAPPDATA%\Desperados III\<user>\gameState_00\quickSave の <level><number>.save。セーブしたレベルでジョン・クーパー、ドク・マッコイ、ヘクター・メンドーサ、ケイト・オハラが持っている弾薬。先にゲームを終了してください。
+
+Carbonium
+= カーボニウム
+
+Cobalt
+= コバルト
+
+Ironium
+= アイロニウム
+
 # src/layout_check.rs
 Experience (Kaine)
 = 経験値（カイネ）

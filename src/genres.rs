@@ -1763,6 +1763,22 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Sonic 3 & Knuckles (Genesis, emulator saves)", "action"),
     ("Shining Force III (Saturn, emulator saves)", "strategy"),
     ("Shining the Holy Ark (Saturn, emulator saves)", "rpg"),
+    ("Need for Speed: Carbon", "action"),
+    ("Everwind", "survival"),
+    ("Tactics Ogre: Reborn", "strategy"),
+    ("Test Drive Unlimited 2", "action"),
+    ("CONTROL Resonant", "action"),
+    ("Absolum", "roguelike"),
+    ("Nioh: Complete Edition", "soulslike"),
+    ("Tropico 6", "strategy"),
+    ("Pathologic 2", "survival"),
+    ("Soulmask", "survival"),
+    ("The Riftbreaker", "survival"),
+    ("The Callisto Protocol", "shooter"),
+    ("Blasphemous 2", "soulslike"),
+    ("Titanfall 2", "shooter"),
+    ("Valor Mortis", "soulslike"),
+    ("Desperados III", "strategy"),
 ];
 
 #[cfg(test)]

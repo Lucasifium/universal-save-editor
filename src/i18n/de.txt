@@ -70144,6 +70144,186 @@ Hardest finished in co-op
 Game screen: which chapters are unlocked in chapter select, with the hardest difficulty finished in each
 = Spielansicht: welche Kapitel in der Kapitelauswahl freigeschaltet sind, mit dem höchsten abgeschlossenen Schwierigkeitsgrad in jedem
 
+Game screen: the cash of your career
+= Spielansicht: das Geld deiner Karriere
+
+<profile> from Documents\\NFS Carbon\\<profile>. The cash of your career. Close the game first.
+= <profile> aus Documents\NFS Carbon\<profile>. Das Geld deiner Karriere. Schließe zuerst das Spiel.
+
+Game screen: the character's level, the number of items in every bag slot, and the level of tools, weapons and armour
+= Spielansicht: die Stufe der Figur, die Anzahl der Gegenstände in jedem Taschenplatz und die Stufe von Werkzeugen, Waffen und Rüstung
+
+Player_Local.sav from %LOCALAPPDATA%\\Everwind\\Saved\\SaveGames\\<slot>. The character's level, the number of items in every bag slot, and the level of tools, weapons and armour. Close the game first.
+= Player_Local.sav aus %LOCALAPPDATA%\Everwind\Saved\SaveGames\<slot>. Die Stufe der Figur, die Anzahl der Gegenstände in jedem Taschenplatz und die Stufe von Werkzeugen, Waffen und Rüstung. Schließe zuerst das Spiel.
+
+Game screen: Goth, the union level, Chariot Tarot turns, the regard of every faction, the level and loyalty of each unit, and the count of consumables, magic, marks, materials, charms and equipment
+= Spielansicht: Goth, die Unionsstufe, Züge des Wagen-Tarots, das Ansehen bei jeder Fraktion, Stufe und Loyalität jeder Einheit und die Anzahl der Verbrauchsgüter, Zauber, Insignien, Materialien, Talismane und Ausrüstung
+
+GAME-<number>.SAV from Documents\\My Games\\Tactics Ogre Reborn\\Steam\\<number>. Goth, the union level, Chariot Tarot turns, the regard of every faction, the level and loyalty of each unit, and the count of consumables, magic, marks, materials, charms and equipment. Close the game first.
+= GAME-<number>.SAV aus Documents\My Games\Tactics Ogre Reborn\Steam\<number>. Goth, die Unionsstufe, Züge des Wagen-Tarots, das Ansehen bei jeder Fraktion, Stufe und Loyalität jeder Einheit und die Anzahl der Verbrauchsgüter, Zauber, Insignien, Materialien, Talismane und Ausrüstung. Schließe zuerst das Spiel.
+
+Game screen: money, casino coupons, the competition, collection, social and discovery points, and the upgrades of every car
+= Spielansicht: Geld, Casino-Coupons, die Punkte für Wettbewerb, Sammlung, Kontakte und Entdeckung und die Upgrades jedes Autos
+
+DATA from Documents\\Eden Games\\Test Drive Unlimited 2\\savegame\\<profile>\\PLAYERSAVE. Money, casino coupons, the competition, collection, social and discovery points, and the upgrades of every car. Close the game first.
+= DATA aus Documents\Eden Games\Test Drive Unlimited 2\savegame\<profile>\PLAYERSAVE. Geld, Casino-Coupons, die Punkte für Wettbewerb, Sammlung, Kontakte und Entdeckung und die Upgrades jedes Autos. Schließe zuerst das Spiel.
+
+Game screen: Source, upgrade and talent points, crafting materials, rare materials and charm parts
+= Spielansicht: Quelle, Upgrade- und Talentpunkte, Handwerksmaterialien, seltene Materialien und Talismanteile
+
+slot-<n>_<name>-persi-global from Steam\\userdata\\<account>\\3669870\\remote. Source, upgrade and talent points, crafting materials, rare materials and charm parts. Close the game first.
+= slot-<n>_<name>-persi-global aus Steam\userdata\<account>\3669870\remote. Quelle, Upgrade- und Talentpunkte, Handwerksmaterialien, seltene Materialien und Talismanteile. Schließe zuerst das Spiel.
+
+Game screen: the Crystals, Primordial Seeds, Imbued Fruits and Radiance level of each slot
+= Spielansicht: die Kristalle, Ursamen, erfüllten Früchte und die Strahlkraftstufe jedes Slots
+
+Save.bin from %LOCALAPPDATA%\\Absolum_SaveGame_Steam\\<account>. The Crystals, Primordial Seeds, Imbued Fruits and Radiance level of each slot. Close the game first.
+= Save.bin aus %LOCALAPPDATA%\Absolum_SaveGame_Steam\<account>. Die Kristalle, Ursamen, erfüllten Früchte und die Strahlkraftstufe jedes Slots. Schließe zuerst das Spiel.
+
+Game screen: gold, amrita, the number of consumables, ammunition and smithing materials you carry or keep in the storehouse, and the level of your gear
+= Spielansicht: Gold, Amrita, die Anzahl der Verbrauchsgüter, Munition und Schmiedematerialien, die du bei dir trägst oder im Lagerhaus hast, und die Stufe deiner Ausrüstung
+
+SAVEDATA.BIN from Documents\\KoeiTecmo\\NIOH\\Savedata\\<id>\\SAVEDATA00. Gold, amrita, the number of consumables, ammunition and smithing materials you carry or keep in the storehouse, and the level of your gear. Close the game first.
+= SAVEDATA.BIN aus Documents\KoeiTecmo\NIOH\Savedata\<id>\SAVEDATA00. Gold, Amrita, die Anzahl der Verbrauchsgüter, Munition und Schmiedematerialien, die du bei dir trägst oder im Lagerhaus hast, und die Stufe deiner Ausrüstung. Schließe zuerst das Spiel.
+
+Goth
+= Goth
+
+Union level
+= Unionsstufe
+
+Chariot Tarot turns
+= Züge des Wagen-Tarots
+
+Magic and finishers
+= Zauber und Finisher
+
+Marks
+= Insignien
+
+Casino coupons
+= Casino-Coupons
+
+Model number
+= Modellnummer
+
+Braking
+= Bremsen
+
+Charm parts
+= Talismanteile
+
+Source
+= Quelle
+
+World level
+= Weltstufe
+
+Primordial Seeds
+= Ursamen
+
+Imbued Fruits
+= Erfüllte Früchte
+
+Radiance level
+= Strahlkraftstufe
+
+Sets each crafting material you have to 999, the most the game keeps of one.
+= Setzt jedes Handwerksmaterial, das du hast, auf 999, das Höchste, was das Spiel von einem behält.
+
+Sets each smithing material you have to 9,999, the most the game keeps of one.
+= Setzt jedes Schmiedematerial, das du hast, auf 9.999, das Höchste, was das Spiel von einem behält.
+
+Close the game first. The save is decrypted and encrypted again for you.
+= Schließe zuerst das Spiel. Der Spielstand wird für dich entschlüsselt und wieder verschlüsselt.
+
+Game screen: the treasury, the Swiss bank account, raid points and research points
+= Spielansicht: die Staatskasse, das Schweizer Bankkonto, Überfallpunkte und Forschungspunkte
+
+<save name>.t6sav from %LOCALAPPDATA%\\Tropico6\\Saved\\SaveGames. The treasury, the Swiss bank account, raid points and research points. Close the game first.
+= <save name>.t6sav aus %LOCALAPPDATA%\Tropico6\Saved\SaveGames. Die Staatskasse, das Schweizer Bankkonto, Überfallpunkte und Forschungspunkte. Schließe zuerst das Spiel.
+
+Game screen: the Haruspex's health, immunity, infection, hunger, thirst, fatigue, stamina and reputation, his money, and the count of every item he carries
+= Spielansicht: Gesundheit, Immunität, Infektion, Hunger, Durst, Müdigkeit, Ausdauer und Ruf des Haruspex, sein Geld und die Anzahl jedes Gegenstands, den er trägt
+
+Simulation.xml.gz from %USERPROFILE%\\AppData\\LocalLow\\Ice-Pick Lodge\\Pathologic 2\\Saves\\<profile>\\<save>. The Haruspex's health, immunity, infection, hunger, thirst, fatigue, stamina and reputation, his money, and the count of every item he carries. Close the game first.
+= Simulation.xml.gz aus %USERPROFILE%\AppData\LocalLow\Ice-Pick Lodge\Pathologic 2\Saves\<profile>\<save>. Gesundheit, Immunität, Infektion, Hunger, Durst, Müdigkeit, Ausdauer und Ruf des Haruspex, sein Geld und die Anzahl jedes Gegenstands, den er trägt. Schließe zuerst das Spiel.
+
+Game screen: each player's technology points and the unspent attribute points of the body they use, with both levels shown
+= Spielansicht: die Technologiepunkte jedes Spielers und die freien Attributpunkte des Körpers, den er benutzt, dazu die Stufen beider
+
+world.db from %LOCALAPPDATA%\\WS\\<Steam id>\\2646460\\AutoGames\\<world>. Each player's technology points and the unspent attribute points of the body they use, with both levels shown. Close the game first.
+= world.db aus %LOCALAPPDATA%\WS\<Steam id>\2646460\AutoGames\<world>. Die Technologiepunkte jedes Spielers und die freien Attributpunkte des Körpers, den er benutzt, dazu die Stufen beider. Schließe zuerst das Spiel.
+
+Game screen: the stock of every building material and the ammunition, with specimens shown
+= Spielansicht: der Vorrat an jedem Baumaterial und die Munition, dazu werden die Proben angezeigt
+
+<save>.cs from Documents\\The Riftbreaker\\campaignV2. The stock of every building material and the ammunition, with specimens shown. Close the game first.
+= <save>.cs aus Documents\The Riftbreaker\campaignV2. Der Vorrat an jedem Baumaterial und die Munition, dazu werden die Proben angezeigt. Schließe zuerst das Spiel.
+
+Game screen: Callisto Credits and the ammunition in every inventory slot, up to a full stack
+= Spielansicht: Callisto-Credits und die Munition in jedem Inventarplatz bis zum vollen Stapel
+
+PhxManualSave<number>.sav from %LOCALAPPDATA%\\CallistoProtocol\\Saved\\SaveGames. Callisto Credits and the ammunition in every inventory slot, up to a full stack. Close the game first.
+= PhxManualSave<number>.sav aus %LOCALAPPDATA%\CallistoProtocol\Saved\SaveGames. Callisto-Credits und die Munition in jedem Inventarplatz bis zum vollen Stapel. Schließe zuerst das Spiel.
+
+Game screen: Tears of Atonement and unspent Marks of Martyrdom, with health, fervour and flasks shown
+= Spielansicht: Tränen der Buße und nicht ausgegebene Male des Martyriums, dazu Gesundheit, Inbrunst und Fläschchen
+
+savegame_<slot>.bin from %USERPROFILE%\\AppData\\LocalLow\\The Game Kitchen\\Blasphemous 2\\Savegames. Tears of Atonement and unspent Marks of Martyrdom, with health, fervour and flasks shown. Close the game first.
+= savegame_<slot>.bin aus %USERPROFILE%\AppData\LocalLow\The Game Kitchen\Blasphemous 2\Savegames. Tränen der Buße und nicht ausgegebene Male des Martyriums, dazu Gesundheit, Inbrunst und Fläschchen. Schließe zuerst das Spiel.
+
+Game screen: the campaign missions you can pick and the campaign difficulty
+= Spielansicht: die wählbaren Missionen der Kampagne und ihr Schwierigkeitsgrad
+
+profile.cfg from Documents\\Respawn\\Titanfall2\\profile. The campaign missions you can pick and the campaign difficulty. Close the game first.
+= profile.cfg aus Documents\Respawn\Titanfall2\profile. Die wählbaren Missionen der Kampagne und ihr Schwierigkeitsgrad. Schließe zuerst das Spiel.
+
+Game screen: your experience points, and the count of consumables and upgrade materials you carry or keep in the stash
+= Spielansicht: deine Erfahrungspunkte und die Anzahl der Verbrauchsgüter und Aufwertungsmaterialien, die du trägst oder im Lager hast
+
+Autosave<number>.sav from %LOCALAPPDATA%\\ValorMortis\\Saved\\SaveGames. Your experience points, and the count of consumables and upgrade materials you carry or keep in the stash. Close the game first.
+= Autosave<number>.sav aus %LOCALAPPDATA%\ValorMortis\Saved\SaveGames. Deine Erfahrungspunkte und die Anzahl der Verbrauchsgüter und Aufwertungsmaterialien, die du trägst oder im Lager hast. Schließe zuerst das Spiel.
+
+Raid points
+= Überfallpunkte
+
+Infection
+= Infektion
+
+Technology points earned
+= Verdiente Technologiepunkte
+
+Technology points spent
+= Ausgegebene Technologiepunkte
+
+Specimens
+= Proben
+
+Marks of Martyrdom
+= Male des Martyriums
+
+Bile Flasks
+= Gallenfläschchen
+
+Penitent One
+= Der Büßer
+
+Game screen: the ammunition John Cooper, Doc McCoy, Hector Mendoza and Kate O'Hara carry in a saved level
+= Spielansicht: die Munition, die John Cooper, Doc McCoy, Hector Mendoza und Kate O'Hara in einem gespeicherten Level bei sich haben
+
+<level><number>.save from %LOCALAPPDATA%\\Desperados III\\<user>\\gameState_00\\quickSave. The ammunition John Cooper, Doc McCoy, Hector Mendoza and Kate O'Hara carry in a saved level. Close the game first.
+= <level><number>.save aus %LOCALAPPDATA%\Desperados III\<user>\gameState_00\quickSave. Die Munition, die John Cooper, Doc McCoy, Hector Mendoza und Kate O'Hara in einem gespeicherten Level bei sich haben. Schließe zuerst das Spiel.
+
+Carbonium
+= Carbonium
+
+Cobalt
+= Kobalt
+
+Ironium
+= Ironium
+
 # src/layout_check.rs
 Experience (Kaine)
 = Erfahrung (Kaine)

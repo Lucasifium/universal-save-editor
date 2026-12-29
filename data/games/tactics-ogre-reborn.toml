@@ -1,0 +1,145 @@
+name = "Tactics Ogre: Reborn"
+tab = "Army"
+accent = [170, 140, 80]
+kind = "Tactics Ogre: Reborn save"
+markers = ["/Order/Goth"]
+subtitle = '''GAME-<number>.SAV from Documents\My Games\Tactics Ogre Reborn\Steam\<number>. Goth, the union level, Chariot Tarot turns, the regard of every faction, the level and loyalty of each unit, and the count of consumables, magic, marks, materials, charms and equipment. Close the game first.'''
+tiles = [
+    ["Goth", "/Order/Goth"],
+    ["Union level", "/Order/Union level"],
+    ["Units", "/Order/Units"],
+]
+
+[[sections]]
+title = "Army"
+rows = [
+    ["Goth", "/Order/Goth"],
+    ["Union level", "/Order/Union level"],
+    ["Chariot Tarot turns", "/Order/Chariot Tarot turns"],
+]
+
+[[tables]]
+title = "Units"
+path = "/Units"
+cols = [["Class", "/Class"], ["Level", "/Level"], ["Loyalty", "/Loyalty"]]
+
+[[lists]]
+title = "Reputation"
+path = "/Reputation"
+shape = "map"
+
+[[lists]]
+title = "Consumables"
+path = "/Consumables"
+shape = "map"
+
+[[lists]]
+title = "Materials"
+path = "/Materials"
+shape = "map"
+
+[lists.max]
+ids = [
+    "Inferior Ore",
+    "Iron Sand",
+    "Copper Ore",
+    "Tin Ore",
+    "Graphite",
+    "Iron Ore",
+    "Silver Ore",
+    "Baldur Ore",
+    "Gold Ore",
+    "Platinum Ore",
+    "Saltpeter",
+    "Sulfur",
+    "Limestone",
+    "Skyiron",
+    "Gemstones",
+    "Krystallos Ore",
+    "Bronze Ingot",
+    "Iron Ingot",
+    "Silver Ingot",
+    "Baldur Ingot",
+    "Steel Ingot",
+    "Hagane Steel",
+    "Wootz Steel",
+    "Golden Ingot",
+    "Platinum Ingot",
+    "Fiery Gems",
+    "Verdant Gems",
+    "Regal Gems",
+    "White Gems",
+    "Black Gems",
+    "Air Krystallos",
+    "Earth Krystallos",
+    "Lightning Krystallos",
+    "Water Krystallos",
+    "Fire Krystallos",
+    "Ice Krystallos",
+    "Light Krystallos",
+    "Dark Krystallos",
+    "Toneriwood",
+    "Birnewood",
+    "Ananawood",
+    "Baobawood",
+    "Beasthide",
+    "Tannin",
+    "Leather",
+    "Parchment",
+    "Ink",
+    "Gold Leaf",
+    "Water",
+    "Log",
+    "Bundle of Herbs",
+    "Herbal Extract",
+    "Nightshade",
+    "Nightshade Extract",
+    "Fruit",
+    "Spirits",
+    "Hempen Thread",
+    "Woolen Thread",
+    "Cotton Thread",
+    "Silken Thread",
+    "Silver Thread",
+    "Golden Thread",
+    "Linen",
+    "Pincord",
+    "Flannel",
+    "Velvet",
+    "Satin",
+    "Blackpowder",
+    "Beast Horn",
+    "Beast Fang",
+    "Beast Claw",
+    "Wyrm Fang",
+    "Wyrm Claw",
+    "Wyrm Scale",
+    "Wyrm Horn",
+    "Wyrm Whisker",
+    "Wyrm Thighbone",
+    "Tooth & Claw",
+    "Unicorn Horn",
+    "Enchanted Feather",
+]
+cap = 999
+about = "Sets each crafting material you have to 999, the most the game keeps of one."
+
+[[lists]]
+title = "Charms"
+path = "/Charms"
+shape = "map"
+
+[[lists]]
+title = "Magic and finishers"
+path = "/Magic and finishers"
+shape = "map"
+
+[[lists]]
+title = "Marks"
+path = "/Marks"
+shape = "map"
+
+[[lists]]
+title = "Equipment"
+path = "/Equipment"
+shape = "map"

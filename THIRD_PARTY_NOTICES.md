@@ -532,6 +532,15 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [dmc3-save-converter (where the PC versions of Devil May Cry 3 keep what the PlayStation 2 save holds)](https://github.com/xaM9I4uk/dmc3-save-converter) | xaM9I4uk | MIT |
 | [GDSaveEditor (how many icons of each kind Geometry Dash has)](https://github.com/hunggisagoner/GDSaveEditor) | Hung | MIT |
 | [xoreos (Neverwinter Nights 2 skill numbers; facts only, no code)](https://github.com/xoreos/xoreos) | xoreos team | GPL-3.0 |
+| [nfsc-save-editor (Need for Speed: Carbon save layout)](https://github.com/Starladdey/nfsc-save-editor) | Starladdey | MIT |
+| [EverwindSaveEditor (Everwind save layout)](https://github.com/matziq/EverwindSaveEditor) | matziq | MIT |
+| [tor-reborn-save-editor (Tactics Ogre: Reborn save layout, and its class, item and equipment names, ported)](https://github.com/ztousignant88/tor-reborn-save-editor) | ztousignant88 | GPL-3.0 |
+| [Gibbed.Reborn (Tactics Ogre: Reborn class, item and equipment names)](https://github.com/gibbed/Gibbed.Reborn) | Rick (gibbed) | zlib |
+| [TropicoAdvisor (Tropico 6 save layout)](https://github.com/NabilBennai/TropicoAdvisor) | Nabil Bennaï | MIT |
+| [tdu2savedecryptor (Test Drive Unlimited 2 save encryption, ported)](https://github.com/Sivenesis/tdu2savedecryptor) | Sivenesis | MIT |
+| [control-resonant-save-editor (CONTROL Resonant save layout and item names)](https://github.com/tgbender/control-resonant-save-editor) | tgbender | MIT |
+| [game-data-absolum (names of the values in Absolum saves)](https://github.com/VdustR/game-data-absolum) | VdustR | MIT |
+| [Nioh-Save-Editor (Nioh save layout, item names and stack limits)](https://github.com/lousuan/Nioh-Save-Editor) | lousuan | MIT |
 
 Copyright notices of the projects above whose code or tables were used:
 

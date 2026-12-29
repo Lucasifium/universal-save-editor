@@ -1,0 +1,69 @@
+name = "Valor Mortis"
+tab = "Character"
+accent = [180, 80, 70]
+kind = "Unreal Engine save (MTSaveGame)"
+markers = ["/PlayerData/AttributeData/ExpPoints", "/InventoryData/InventoryItems"]
+subtitle = '''Autosave<number>.sav from %LOCALAPPDATA%\ValorMortis\Saved\SaveGames. Your experience points, and the count of consumables and upgrade materials you carry or keep in the stash. Close the game first.'''
+tiles = [
+    ["Level", "/PlayerData/AttributeData/PlayerCharacterLevel"],
+    ["Experience points", "/PlayerData/AttributeData/ExpPoints"],
+]
+
+[[sections]]
+title = "Character"
+rows = [
+    ["Experience points", "/PlayerData/AttributeData/ExpPoints"],
+]
+
+[[lists]]
+title = "Inventory"
+path = "/InventoryData/InventoryItems"
+shape = "map"
+names = [
+    ["Items.Consumable.AmmoPack.Small", "Small Ammo Pack"],
+    ["Items.Consumable.AmmoPack.Special", "Special Ammo Pack"],
+    ["Items.Consumable.Catalyst.C1", "Catalyst 1"],
+    ["Items.Consumable.Catalyst.C10", "Catalyst 10"],
+    ["Items.Consumable.Catalyst.C2", "Catalyst 2"],
+    ["Items.Consumable.Catalyst.C3", "Catalyst 3"],
+    ["Items.Consumable.Catalyst.C4", "Catalyst 4"],
+    ["Items.Consumable.Catalyst.C5", "Catalyst 5"],
+    ["Items.Consumable.Catalyst.C6", "Catalyst 6"],
+    ["Items.Consumable.Catalyst.C7", "Catalyst 7"],
+    ["Items.Consumable.Catalyst.C8", "Catalyst 8"],
+    ["Items.Consumable.Catalyst.C9", "Catalyst 9"],
+    ["Items.Consumable.Coating.Flaming", "Flaming Coating"],
+    ["Items.Consumable.Coating.Sharp", "Sharp Coating"],
+    ["Items.Consumable.Coating.Stasis", "Stasis Coating"],
+    ["Items.Consumable.Grenade.Oil", "Oil Grenade"],
+    ["Items.Consumable.Grenade.Regular", "Regular Grenade"],
+    ["Items.Consumable.NephtoglobinFlask.Small", "Small Nephtoglobin Flask"],
+    ["Items.Consumable.PistolBoost.Concussing", "Concussing Pistol Boost"],
+    ["Items.Consumable.PistolBoost.Flaming", "Flaming Pistol Boost"],
+    ["Items.Consumable.PistolBoost.Precise", "Precise Pistol Boost"],
+    ["Items.Consumable.PistolBoost.Stasis", "Stasis Pistol Boost"],
+    ["Items.Consumable.Potion.Bubble", "Bubble Potion"],
+    ["Items.Consumable.Potion.Cleansing", "Cleansing Potion"],
+    ["Items.Consumable.Potion.Deathmark", "Deathmark Potion"],
+    ["Items.Consumable.Potion.Stamina", "Stamina Potion"],
+    ["Items.Materials.HealingFlask.Amount", "Healing Flask Upgrade (count)"],
+    ["Items.Materials.HealingFlask.Power", "Healing Flask Upgrade (power)"],
+    ["Items.Materials.Melee.Advanced", "Advanced Melee Weapon Material"],
+    ["Items.Materials.Melee.Basic", "Basic Melee Weapon Material"],
+    ["Items.Materials.Melee.Legendary", "Legendary Melee Weapon Material"],
+    ["Items.Materials.Melee.Rare", "Rare Melee Weapon Material"],
+    ["Items.Materials.Ranged.Advanced", "Advanced Ranged Weapon Material"],
+    ["Items.Materials.Ranged.Basic", "Basic Ranged Weapon Material"],
+    ["Items.Materials.Ranged.Legendary", "Legendary Ranged Weapon Material"],
+    ["Items.Materials.Ranged.Rare", "Rare Ranged Weapon Material"],
+    ["Items.Materials.Spells.Advanced", "Advanced Ability Material"],
+    ["Items.Materials.Spells.Basic", "Basic Ability Material"],
+    ["Items.Materials.Spells.Legendary", "Legendary Ability Material"],
+    ["Items.Materials.Spells.Rare", "Rare Ability Material"],
+]
+
+[[lists]]
+title = "Stash"
+path = "/InventoryData/StashItems"
+shape = "map"
+names_from = "Inventory"
