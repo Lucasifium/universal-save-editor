@@ -1,0 +1,24 @@
+name = "Cloud Cutter"
+tab = "Progress"
+accent = [80, 140, 210]
+kind = "Unreal Engine save (TRSaveGameData)"
+markers = ["/SaveData/LastFinishedLevel", "/SaveData/GarageData/AvailableShips"]
+subtitle = "CloudCutter.sav. Close the game first."
+tiles = [
+    ["Last finished level", "/SaveData/LastFinishedLevel"],
+]
+
+[[sections]]
+title = "Progress"
+rows = [
+    ["Last finished level", "/SaveData/LastFinishedLevel"],
+    ["Last played level", "/SaveData/LastPlayedLevel"],
+]
+
+[[tables]]
+title = "Ships"
+path = "/SaveData/GarageData/AvailableShips"
+name = ["/ShipSpec/PawnClass"]
+cols = [
+    ["Unlocked", "/UnLocked"],
+]

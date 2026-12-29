@@ -71612,6 +71612,174 @@ save_0.sav, save_1.sav and so on from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, i
 This commander file has a checksum from the game that the editor can't work out again, so it opens for viewing only.
 = 此指揮官檔案帶有遊戲的總和檢查碼，編輯器無法重新計算，因此只能檢視。
 
+Ball
+= 小球
+
+Recall capacity
+= 召回容量
+
+Recall cooldown
+= 召回冷卻
+
+Piercing damage
+= 穿刺傷害
+
+Poison damage
+= 中毒傷害
+
+Lightning damage
+= 閃電傷害
+
+Unlocked chapters
+= 已解鎖章節
+
+Air combo
+= 空中連擊
+
+Extra speed
+= 速度提升
+
+Damage reduction
+= 減傷
+
+Last finished level
+= 最後完成的關卡
+
+Last played level
+= 最後遊玩的關卡
+
+Last unlocked scroll
+= 最後解鎖的卷軸
+
+Levels shown
+= 顯示的關卡數
+
+Thrust boots
+= 推進靴
+
+Day levels finished
+= 已完成的白天關卡
+
+Night levels finished
+= 已完成的夜晚關卡
+
+Blood cleaned (%)
+= 清理的血跡（%）
+
+Originite
+= Originite
+
+Crystals to spend
+= 可花費的水晶
+
+Crystals found
+= 找到的水晶
+
+Hints used
+= 使用的提示
+
+Zones
+= 區域
+
+ballStats_<colour>.json. Close the game first.
+= ballStats_<colour>.json。請先關閉遊戲。
+
+saveslot.sav. Close the game first.
+= saveslot.sav。請先關閉遊戲。
+
+BIOS_SG<N>.sav. Close the game first.
+= BIOS_SG<N>.sav。請先關閉遊戲。
+
+VRSave.sav. Close the game first.
+= VRSave.sav。請先關閉遊戲。
+
+CloudCutter.sav. Close the game first.
+= CloudCutter.sav。請先關閉遊戲。
+
+PlayerPrefs (.reg). Close the game first.
+= PlayerPrefs (.reg)。請先關閉遊戲。
+
+PlayerState.dat. Close the game first.
+= PlayerState.dat。請先關閉遊戲。
+
+doorsparadoxlive.dat. Close the game first.
+= doorsparadoxlive.dat。請先關閉遊戲。
+
+SaveData.sav. Close the game first.
+= SaveData.sav。請先關閉遊戲。
+
+Traveler.sav. Close the game first.
+= Traveler.sav。請先關閉遊戲。
+
+PlayerProgress_BossId<N>.dat. Close the game first.
+= PlayerProgress_BossId<N>.dat。請先關閉遊戲。
+
+userdata/<account>/1544360/remote/0. Close the game first.
+= userdata/<account>/1544360/remote/0。請先關閉遊戲。
+
+save.sav. Close the game first.
+= save.sav。請先關閉遊戲。
+
+saveFileOneRef.dat. Close the game first.
+= saveFileOneRef.dat。請先關閉遊戲。
+
+data.sav. Close the game first.
+= data.sav。請先關閉遊戲。
+
+save_fallback.dat. Close the game first.
+= save_fallback.dat。請先關閉遊戲。
+
+game_data.txt. Close the game first.
+= game_data.txt。請先關閉遊戲。
+
+Game screen: each ball's damage, speed and recall
+= 遊戲畫面：每個小球的傷害、速度和召回
+
+Game screen: the chapter and the chapters unlocked
+= 遊戲畫面：目前章節和已解鎖章節
+
+Game screen: level, experience and kill counts
+= 遊戲畫面：等級、經驗和擊殺數
+
+Game screen: ammo and skills
+= 遊戲畫面：彈藥和技能
+
+Game screen: the level reached and unlocked ships
+= 遊戲畫面：到達的關卡和已解鎖的飛船
+
+Game screen: coins, crafting resources, level and experience
+= 遊戲畫面：金幣、製作材料、等級和經驗
+
+Game screen: the last finished level and scroll
+= 遊戲畫面：最後完成的關卡和卷軸
+
+Game screen: grenades and the area reached
+= 遊戲畫面：手榴彈和到達的區域
+
+Game screen: health, act and chapter
+= 遊戲畫面：生命值、幕和章節
+
+Game screen: butterflies collected
+= 遊戲畫面：收集的蝴蝶
+
+Game screen: the current level and the levels shown
+= 遊戲畫面：目前關卡和顯示的關卡數
+
+Game screen: ammo, medkits, grenades, weapons and chapters
+= 遊戲畫面：彈藥、醫療包、手榴彈、武器和章節
+
+Game screen: finished levels, secrets and deaths
+= 遊戲畫面：完成關卡數、秘密和死亡次數
+
+Game screen: finished day and night levels and each level's state
+= 遊戲畫面：已完成的白天與夜晚關卡以及每關狀態
+
+Game screen: Originite and runs played
+= 遊戲畫面：Originite 和遊戲局數
+
+Game screen: crystals and deaths, in total and by zone
+= 遊戲畫面：水晶和死亡次數（總計與分區）
+
 The PlayStation 2 save.
 = PlayStation 2 存檔。
 

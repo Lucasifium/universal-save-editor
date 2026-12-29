@@ -71620,6 +71620,174 @@ save_0.sav, save_1.sav and so on from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, i
 This commander file has a checksum from the game that the editor can't work out again, so it opens for viewing only.
 = Questo file del comandante contiene un checksum del gioco che l'editor non può ricalcolare, quindi si può solo visualizzare.
 
+Ball
+= Pallina
+
+Recall capacity
+= Capacità di richiamo
+
+Recall cooldown
+= Ricarica del richiamo
+
+Piercing damage
+= Danni perforanti
+
+Poison damage
+= Danni da veleno
+
+Lightning damage
+= Danni da fulmine
+
+Unlocked chapters
+= Capitoli sbloccati
+
+Air combo
+= Combo aerea
+
+Extra speed
+= Velocità extra
+
+Damage reduction
+= Riduzione dei danni
+
+Last finished level
+= Ultimo livello completato
+
+Last played level
+= Ultimo livello giocato
+
+Last unlocked scroll
+= Ultima pergamena sbloccata
+
+Levels shown
+= Livelli mostrati
+
+Thrust boots
+= Stivali a propulsione
+
+Day levels finished
+= Livelli diurni completati
+
+Night levels finished
+= Livelli notturni completati
+
+Blood cleaned (%)
+= Sangue pulito (%)
+
+Originite
+= Originite
+
+Crystals to spend
+= Cristalli da spendere
+
+Crystals found
+= Cristalli trovati
+
+Hints used
+= Suggerimenti usati
+
+Zones
+= Zone
+
+ballStats_<colour>.json. Close the game first.
+= ballStats_<colour>.json. Chiudi prima il gioco.
+
+saveslot.sav. Close the game first.
+= saveslot.sav. Chiudi prima il gioco.
+
+BIOS_SG<N>.sav. Close the game first.
+= BIOS_SG<N>.sav. Chiudi prima il gioco.
+
+VRSave.sav. Close the game first.
+= VRSave.sav. Chiudi prima il gioco.
+
+CloudCutter.sav. Close the game first.
+= CloudCutter.sav. Chiudi prima il gioco.
+
+PlayerPrefs (.reg). Close the game first.
+= PlayerPrefs (.reg). Chiudi prima il gioco.
+
+PlayerState.dat. Close the game first.
+= PlayerState.dat. Chiudi prima il gioco.
+
+doorsparadoxlive.dat. Close the game first.
+= doorsparadoxlive.dat. Chiudi prima il gioco.
+
+SaveData.sav. Close the game first.
+= SaveData.sav. Chiudi prima il gioco.
+
+Traveler.sav. Close the game first.
+= Traveler.sav. Chiudi prima il gioco.
+
+PlayerProgress_BossId<N>.dat. Close the game first.
+= PlayerProgress_BossId<N>.dat. Chiudi prima il gioco.
+
+userdata/<account>/1544360/remote/0. Close the game first.
+= userdata/<account>/1544360/remote/0. Chiudi prima il gioco.
+
+save.sav. Close the game first.
+= save.sav. Chiudi prima il gioco.
+
+saveFileOneRef.dat. Close the game first.
+= saveFileOneRef.dat. Chiudi prima il gioco.
+
+data.sav. Close the game first.
+= data.sav. Chiudi prima il gioco.
+
+save_fallback.dat. Close the game first.
+= save_fallback.dat. Chiudi prima il gioco.
+
+game_data.txt. Close the game first.
+= game_data.txt. Chiudi prima il gioco.
+
+Game screen: each ball's damage, speed and recall
+= Schermata di gioco: danni, velocità e richiamo di ogni pallina
+
+Game screen: the chapter and the chapters unlocked
+= Schermata di gioco: il capitolo e i capitoli sbloccati
+
+Game screen: level, experience and kill counts
+= Schermata di gioco: livello, esperienza e uccisioni
+
+Game screen: ammo and skills
+= Schermata di gioco: munizioni e abilità
+
+Game screen: the level reached and unlocked ships
+= Schermata di gioco: il livello raggiunto e le navi sbloccate
+
+Game screen: coins, crafting resources, level and experience
+= Schermata di gioco: monete, risorse per creare, livello ed esperienza
+
+Game screen: the last finished level and scroll
+= Schermata di gioco: l'ultimo livello completato e l'ultima pergamena
+
+Game screen: grenades and the area reached
+= Schermata di gioco: granate e l'area raggiunta
+
+Game screen: health, act and chapter
+= Schermata di gioco: salute, atto e capitolo
+
+Game screen: butterflies collected
+= Schermata di gioco: farfalle raccolte
+
+Game screen: the current level and the levels shown
+= Schermata di gioco: il livello attuale e i livelli mostrati
+
+Game screen: ammo, medkits, grenades, weapons and chapters
+= Schermata di gioco: munizioni, kit medici, granate, armi e capitoli
+
+Game screen: finished levels, secrets and deaths
+= Schermata di gioco: livelli completati, segreti e morti
+
+Game screen: finished day and night levels and each level's state
+= Schermata di gioco: livelli diurni e notturni completati e stato di ogni livello
+
+Game screen: Originite and runs played
+= Schermata di gioco: Originite e partite giocate
+
+Game screen: crystals and deaths, in total and by zone
+= Schermata di gioco: cristalli e morti, in totale e per zona
+
 The PlayStation 2 save.
 = Il salvataggio per PlayStation 2.
 

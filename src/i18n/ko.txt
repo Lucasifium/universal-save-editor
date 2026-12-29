@@ -71584,6 +71584,174 @@ save_0.sav, save_1.sav and so on from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, i
 This commander file has a checksum from the game that the editor can't work out again, so it opens for viewing only.
 = 이 지휘관 파일에는 편집기가 다시 계산할 수 없는 게임의 체크섬이 들어 있어 보기만 할 수 있습니다.
 
+Ball
+= 공
+
+Recall capacity
+= 회수 용량
+
+Recall cooldown
+= 회수 재사용 대기시간
+
+Piercing damage
+= 관통 피해
+
+Poison damage
+= 독 피해
+
+Lightning damage
+= 번개 피해
+
+Unlocked chapters
+= 해금한 챕터
+
+Air combo
+= 공중 콤보
+
+Extra speed
+= 속도 증가
+
+Damage reduction
+= 피해 감소
+
+Last finished level
+= 마지막으로 완료한 레벨
+
+Last played level
+= 마지막으로 플레이한 레벨
+
+Last unlocked scroll
+= 마지막으로 해금한 두루마리
+
+Levels shown
+= 표시된 레벨
+
+Thrust boots
+= 추진 부츠
+
+Day levels finished
+= 완료한 낮 레벨
+
+Night levels finished
+= 완료한 밤 레벨
+
+Blood cleaned (%)
+= 청소한 피(%)
+
+Originite
+= Originite
+
+Crystals to spend
+= 사용 가능한 수정
+
+Crystals found
+= 찾은 수정
+
+Hints used
+= 사용한 힌트
+
+Zones
+= 구역
+
+ballStats_<colour>.json. Close the game first.
+= ballStats_<colour>.json. 먼저 게임을 종료하세요.
+
+saveslot.sav. Close the game first.
+= saveslot.sav. 먼저 게임을 종료하세요.
+
+BIOS_SG<N>.sav. Close the game first.
+= BIOS_SG<N>.sav. 먼저 게임을 종료하세요.
+
+VRSave.sav. Close the game first.
+= VRSave.sav. 먼저 게임을 종료하세요.
+
+CloudCutter.sav. Close the game first.
+= CloudCutter.sav. 먼저 게임을 종료하세요.
+
+PlayerPrefs (.reg). Close the game first.
+= PlayerPrefs (.reg). 먼저 게임을 종료하세요.
+
+PlayerState.dat. Close the game first.
+= PlayerState.dat. 먼저 게임을 종료하세요.
+
+doorsparadoxlive.dat. Close the game first.
+= doorsparadoxlive.dat. 먼저 게임을 종료하세요.
+
+SaveData.sav. Close the game first.
+= SaveData.sav. 먼저 게임을 종료하세요.
+
+Traveler.sav. Close the game first.
+= Traveler.sav. 먼저 게임을 종료하세요.
+
+PlayerProgress_BossId<N>.dat. Close the game first.
+= PlayerProgress_BossId<N>.dat. 먼저 게임을 종료하세요.
+
+userdata/<account>/1544360/remote/0. Close the game first.
+= userdata/<account>/1544360/remote/0. 먼저 게임을 종료하세요.
+
+save.sav. Close the game first.
+= save.sav. 먼저 게임을 종료하세요.
+
+saveFileOneRef.dat. Close the game first.
+= saveFileOneRef.dat. 먼저 게임을 종료하세요.
+
+data.sav. Close the game first.
+= data.sav. 먼저 게임을 종료하세요.
+
+save_fallback.dat. Close the game first.
+= save_fallback.dat. 먼저 게임을 종료하세요.
+
+game_data.txt. Close the game first.
+= game_data.txt. 먼저 게임을 종료하세요.
+
+Game screen: each ball's damage, speed and recall
+= 게임 화면: 각 공의 피해, 속도, 회수
+
+Game screen: the chapter and the chapters unlocked
+= 게임 화면: 현재 챕터와 해금한 챕터
+
+Game screen: level, experience and kill counts
+= 게임 화면: 레벨, 경험치, 처치 수
+
+Game screen: ammo and skills
+= 게임 화면: 탄약과 기술
+
+Game screen: the level reached and unlocked ships
+= 게임 화면: 도달한 레벨과 해금한 기체
+
+Game screen: coins, crafting resources, level and experience
+= 게임 화면: 코인, 제작 재료, 레벨, 경험치
+
+Game screen: the last finished level and scroll
+= 게임 화면: 마지막으로 완료한 레벨과 두루마리
+
+Game screen: grenades and the area reached
+= 게임 화면: 수류탄과 도달한 지역
+
+Game screen: health, act and chapter
+= 게임 화면: 체력, 막, 챕터
+
+Game screen: butterflies collected
+= 게임 화면: 모은 나비
+
+Game screen: the current level and the levels shown
+= 게임 화면: 현재 레벨과 표시된 레벨
+
+Game screen: ammo, medkits, grenades, weapons and chapters
+= 게임 화면: 탄약, 구급상자, 수류탄, 무기, 챕터
+
+Game screen: finished levels, secrets and deaths
+= 게임 화면: 완료한 레벨, 비밀, 사망 횟수
+
+Game screen: finished day and night levels and each level's state
+= 게임 화면: 완료한 낮·밤 레벨과 각 레벨의 상태
+
+Game screen: Originite and runs played
+= 게임 화면: Originite와 플레이한 횟수
+
+Game screen: crystals and deaths, in total and by zone
+= 게임 화면: 수정과 사망 횟수(합계 및 구역별)
+
 The PlayStation 2 save.
 = PlayStation 2 세이브입니다.
 
