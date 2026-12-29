@@ -18,7 +18,8 @@
 //! - `!mask|5a`: every byte is kept combined (XOR) with 0x5a. Checks and checksums go by the bytes
 //!   in the file, values by what they stand for.
 //! - `!cipher|tekken`: the save is scrambled the way `ciphers` describes, with its own checksum.
-//!   Everything below it, checks included, is about the plain save.
+//!   Everything below it, checks included, is about the plain save. It goes with none of the
+//!   mask, slot, copy and sum lines.
 //! - `!any|4|80`: something from 4 to 0x80 isn't zero.
 //! - `!text|0|AC04` and `!is|0|00ff0100`: what must be at an offset.
 //! - `!le|1008|u32|99|8|40`: 40 (decimal) numbers, 8 bytes apart, that must be at most 99 (decimal).
@@ -213,7 +214,8 @@ impl Table {
                 _ => return None,
             }
         }
-        (!t.kind.is_empty() && !t.sizes.is_empty()).then_some(t)
+        let alone = t.slots.is_none() && t.copy.is_none() && t.sums.is_empty() && t.mask == 0;
+        (!t.kind.is_empty() && !t.sizes.is_empty() && (t.cipher.is_none() || alone)).then_some(t)
     }
 
     /// Whether the save (or one slot) is this game's, not counting its checksum.
