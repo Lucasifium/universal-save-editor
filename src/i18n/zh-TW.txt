@@ -70458,10 +70458,10 @@ Tower stats
 = 防禦塔屬性
 
 Ability 1
-= 技能 1
+= 裝備能力1
 
 Ability 2
-= 技能 2
+= 裝備能力2
 
 Casting rate
 = 施法速度
@@ -72788,9 +72788,6 @@ Leaflets
 switchini.txt (title id 0100B4D012490000)
 = switchini.txt（遊戲 ID 0100B4D012490000）
 
-Attack bonus
-= 攻擊加成
-
 Defense bonus
 = 防禦加成
 
@@ -73034,12 +73031,6 @@ Splat Bomb
 Burst Bomb
 = 快速炸彈
 
-Ability 1
-= 裝備能力1
-
-Ability 2
-= 裝備能力2
-
 Ability 3
 = 裝備能力3
 
@@ -73213,6 +73204,90 @@ Save 9
 
 Save 10
 = 存檔 10
+
+*.sav from %APPDATA%\Sword of the Stars - The Pit. Attributes, skills, health, psi points, food and points to spend. Close the game first.
+= %APPDATA%\Sword of the Stars - The Pit 中的 *.sav。屬性、技能、生命值、靈能點數、食物和可用點數。請先關閉遊戲。
+
+Game screen: attributes, skills, health, psi points, food and points to spend
+= 遊戲畫面：屬性、技能、生命值、靈能點數、食物和可用點數
+
+Lex
+= 萊克斯
+
+Book
+= 書
+
+Arena
+= 競技場
+
+Times defeated
+= 戰敗次數
+
+Words spelled
+= 拼出的單字
+
+Letters used
+= 使用的字母
+
+*.bwa from C:\ProgramData\PopCap Games. Health, unlocked extras and play statistics. Close the game first.
+= C:\ProgramData\PopCap Games 中的 *.bwa。生命值、已解鎖的額外內容和遊戲統計。請先關閉遊戲。
+
+Game screen: health, unlocked extras and play statistics
+= 遊戲畫面：生命值、已解鎖的額外內容和遊戲統計
+
+*.sgaA from Documents\AlephOne. Health, oxygen, weapons and ammunition. -1 means you don't have it. Close the game first.
+= Documents\AlephOne 中的 *.sgaA。生命值、氧氣、武器和彈藥。-1 表示你沒有該物品。請先關閉遊戲。
+
+Game screen: health, oxygen, weapons and ammunition
+= 遊戲畫面：生命值、氧氣、武器和彈藥
+
+Physical regeneration
+= 體力恢復
+
+Mental regeneration
+= 精神恢復
+
+hero<number>.pax from <install folder>\save. Health, attributes and skills. Close the game first.
+= <遊戲安裝資料夾>\save 中的 hero<number>.pax。生命值、屬性和技能。請先關閉遊戲。
+
+Game screen: health, attributes and skills
+= 遊戲畫面：生命值、屬性和技能
+
+Garcia
+= 加西亞
+
+White gems
+= 白色寶石
+
+Red gems
+= 紅色寶石
+
+AUTOSAVE0.sav from %USERPROFILE%\Saved Games\Shadows Of The Damned. Health, white and red gems and ammunition. Close the game first.
+= %USERPROFILE%\Saved Games\Shadows Of The Damned 中的 AUTOSAVE0.sav。生命值、白色和紅色寶石和彈藥。請先關閉遊戲。
+
+Game screen: health, white and red gems and ammunition
+= 遊戲畫面：生命值、白色和紅色寶石和彈藥
+
+*.PetroglyphEaWSave, *.PetroglyphFoCSave from %USERPROFILE%\Saved Games\Petroglyph. The money of every faction. Close the game first.
+= %USERPROFILE%\Saved Games\Petroglyph 中的 *.PetroglyphEaWSave, *.PetroglyphFoCSave。每個陣營的金錢。請先關閉遊戲。
+
+Game screen: the money of every faction
+= 遊戲畫面：每個陣營的金錢
+
+*.sav from Documents\Command and Conquer Generals Data\Save. The general's experience and the difficulty. Close the game first.
+= Documents\Command and Conquer Generals Data\Save 中的 *.sav。將軍的經驗和難度。請先關閉遊戲。
+
+Game screen: the general's experience and the difficulty
+= 遊戲畫面：將軍的經驗和難度
+
+Dinars
+= 第納爾
+
+Parchment
+= 羊皮紙
+
+Chalices
+= 聖杯
 
 Chapter 6
 = 第 6 章
@@ -73615,6 +73690,339 @@ The .cache files of a save, in %USERPROFILE%\AppData\LocalLow\guigugame\guigubah
 
 Game screen: spirit stones, health, energy and mood with their maximums, attack, defence, luck, comprehension, charm and reputation of your cultivator
 = 遊戲畫面：靈石、生命、精力和心情及其上限，你的修士的攻擊、防禦、氣運、悟性、魅力和聲望
+
+Extra 1
+= 額外內容 1
+
+Extra 2
+= 額外內容 2
+
+Extra 3
+= 額外內容 3
+
+Extra 4
+= 額外內容 4
+
+Extra 5
+= 額外內容 5
+
+Extra 6
+= 額外內容 6
+
+Extra 7
+= 額外內容 7
+
+Extra 8
+= 額外內容 8
+
+Extra 9
+= 額外內容 9
+
+Extra 10
+= 額外內容 10
+
+Extra 11
+= 額外內容 11
+
+Extra 12
+= 額外內容 12
+
+Extra 13
+= 額外內容 13
+
+Extra 14
+= 額外內容 14
+
+Extra 15
+= 額外內容 15
+
+Extra 16
+= 額外內容 16
+
+Extra 17
+= 額外內容 17
+
+Extra 18
+= 額外內容 18
+
+Extra 19
+= 額外內容 19
+
+Extra 20
+= 額外內容 20
+
+Extra 21
+= 額外內容 21
+
+Extra 22
+= 額外內容 22
+
+Extra 23
+= 額外內容 23
+
+Extra 24
+= 額外內容 24
+
+Extra 25
+= 額外內容 25
+
+SHReK the THiRD.s3b from Activision\SHReK the THiRD. Dinars, parchment, chalices, costumes and unlocked extras. Close the game first.
+= Activision\SHReK the THiRD 中的 SHReK the THiRD.s3b。第納爾、羊皮紙、聖杯、服裝和已解鎖的額外內容。請先關閉遊戲。
+
+Game screen: dinars, parchment, chalices, costumes and unlocked extras
+= 遊戲畫面：第納爾、羊皮紙、聖杯、服裝和已解鎖的額外內容
+
+*.sav from <install folder>. Score and continues. Close the game first.
+= <遊戲安裝資料夾> 中的 *.sav。得分和繼續次數。請先關閉遊戲。
+
+Game screen: score and continues
+= 遊戲畫面：得分和繼續次數
+
+Minutes left
+= 剩餘分鐘
+
+PRINCE.SAV from <install folder>. The minutes left in every save. Close the game first.
+= <遊戲安裝資料夾> 中的 PRINCE.SAV。每個存檔的剩餘分鐘數。請先關閉遊戲。
+
+Game screen: the minutes left in every save
+= 遊戲畫面：每個存檔的剩餘分鐘數
+
+Gangsta Bang
+= Gangsta Bang
+
+Heist Almighty
+= Heist Almighty
+
+Mandarin Mayhem
+= Mandarin Mayhem
+
+Tequila Slammer
+= Tequila Slammer
+
+Bent Cop Blues
+= Bent Cop Blues
+
+Rasta Blasta
+= Rasta Blasta
+
+PLAYER_A.DAT from <install folder>. The scores and open episodes of every player. -1 means that the episode isn't open yet. Close the game first.
+= <遊戲安裝資料夾> 中的 PLAYER_A.DAT。每位玩家的得分和已開放的章節。-1 表示該章節尚未開放。請先關閉遊戲。
+
+Game screen: the scores and open episodes of every player
+= 遊戲畫面：每位玩家的得分和已開放的章節
+
+Trails
+= 征途
+
+First Edition trail
+= 初版征途
+
+Warchest trail
+= Warchest 征途
+
+crusader.cfg from Documents\Stronghold Crusader. The missions won in both trails. Close the game first.
+= Documents\Stronghold Crusader 中的 crusader.cfg。兩條征途中已獲勝的任務。請先關閉遊戲。
+
+SAVEVARS.DAT from <install folder>\SAVE<n>. Attributes. Close the game first.
+= <遊戲安裝資料夾>\SAVE<n> 中的 SAVEVARS.DAT。屬性。請先關閉遊戲。
+
+Game screen: attributes
+= 遊戲畫面：屬性
+
+Level 18
+= 關卡 18
+
+Level 19
+= 關卡 19
+
+Level 20
+= 關卡 20
+
+Won levels
+= 已獲勝的關卡
+
+saveinfo-0 from the game's save folder. Open levels and won levels. Close the game first.
+= 遊戲存檔資料夾中的 saveinfo-0。已開放的關卡和已獲勝的關卡。請先關閉遊戲。
+
+Game screen: open levels and won levels
+= 遊戲畫面：已開放的關卡和已獲勝的關卡
+
+The Shattered Kingdom
+= The Shattered Kingdom
+
+The Peasants Rebellion
+= The Peasants Rebellion
+
+Other campaigns
+= 其他戰役
+
+Campaigns.dat from <install folder>\Saves. The open missions of both campaigns. Close the game first.
+= <遊戲安裝資料夾>\Saves 中的 Campaigns.dat。兩個戰役中已開放的任務。請先關閉遊戲。
+
+Game screen: the open missions of both campaigns
+= 遊戲畫面：兩個戰役中已開放的任務
+
+Last open mission
+= 最後一個已開放的任務
+
+*.uvx from <install folder>\SAVES. The last open mission. Close the game first.
+= <遊戲安裝資料夾>\SAVES 中的 *.uvx。最後一個已開放的任務。請先關閉遊戲。
+
+Game screen: the last open mission
+= 遊戲畫面：最後一個已開放的任務
+
+Database.tdb from <install folder>. Open levels. Close the game first.
+= <遊戲安裝資料夾> 中的 Database.tdb。已開放的關卡。請先關閉遊戲。
+
+Game screen: open levels
+= 遊戲畫面：已開放的關卡
+
+userdata.ngh from <install folder>. The state and rating of every episode. Close the game first.
+= <遊戲安裝資料夾> 中的 userdata.ngh。每一集的狀態和評分。請先關閉遊戲。
+
+Game screen: the state and rating of every episode
+= 遊戲畫面：每一集的狀態和評分
+
+persistentdata.bin from %APPDATA%\Sonic3AIR. Lives, continues and emeralds. Close the game first.
+= %APPDATA%\Sonic3AIR 中的 persistentdata.bin。生命數、繼續次數和綠寶石。請先關閉遊戲。
+
+Game screen: lives, continues and emeralds
+= 遊戲畫面：生命數、繼續次數和綠寶石
+
+srb2sav<n>.ssg from %USERPROFILE%\SRB2. Lives, score and continues. Close the game first.
+= %USERPROFILE%\SRB2 中的 srb2sav<n>.ssg。生命數、得分和繼續次數。請先關閉遊戲。
+
+Game screen: lives, score and continues
+= 遊戲畫面：生命數、得分和繼續次數
+
+Challenges won
+= 完成的挑戰
+
+PlayerData.ttd from AppData\LocalLow\Tiny Forge Gaming\Tiny Tactics. The points, lives and challenges of every level. Close the game first.
+= AppData\LocalLow\Tiny Forge Gaming\Tiny Tactics 中的 PlayerData.ttd。每一關的點數、生命和挑戰。請先關閉遊戲。
+
+Game screen: the points, lives and challenges of every level
+= 遊戲畫面：每一關的點數、生命和挑戰
+
+Purple essence
+= 紫色精華
+
+Shadow silk
+= 暗影絲綢
+
+Blood orbs
+= 血球
+
+Blood stones
+= 血石
+
+Echoes of Grandeur
+= 輝煌迴響
+
+Runs completed
+= 完成的輪數
+
+Quest level
+= 任務等級
+
+Common runes
+= 普通符文
+
+Cooldown reduction
+= 冷卻縮減
+
+Projectile size
+= 投射物大小
+
+Projectile speed
+= 投射物速度
+
+Life regeneration
+= 生命恢復
+
+Resource income
+= 資源收入
+
+Experience gain
+= 經驗獲取
+
+Uncommon runes
+= 罕見符文
+
+Rare runes
+= 稀有符文
+
+Legendary runes
+= 傳奇符文
+
+prefs.dat from AppData\LocalLow. Currencies and rune levels. Close the game first.
+= AppData\LocalLow 中的 prefs.dat。貨幣和符文等級。請先關閉遊戲。
+
+Game screen: currencies and rune levels
+= 遊戲畫面：貨幣和符文等級
+
+Hoplite
+= 重裝步兵
+
+Ichor
+= 靈液
+
+Battle spirits
+= 戰魂
+
+gamedataFinal from AppData\LocalLow. Coins, ichor, battle spirits, points to spend and attributes. Close the game first.
+= AppData\LocalLow 中的 gamedataFinal。金幣、靈液、戰魂、可用點數和屬性。請先關閉遊戲。
+
+Game screen: coins, ichor, battle spirits, points to spend and attributes
+= 遊戲畫面：金幣、靈液、戰魂、可用點數和屬性
+
+The backup memory of a Saturn emulator (*.bkr, *.srm). The HP, MP and experience of the party. Close the game first.
+= 土星模擬器的備份記憶體（*.bkr、*.srm）。隊伍的生命、MP 和經驗。請先關閉遊戲。
+
+Game screen: the HP, MP and experience of the party
+= 遊戲畫面：隊伍的生命、MP 和經驗
+
+Weapons and ammunition
+= 武器和彈藥
+
+The decrypted save from Checkpoint, JKSM or GodMode9, or Citra's sdmc folder. Weapons, ammunition, items and medical supplies. -1 means you don't have it. Close the game first.
+= 透過 Checkpoint、JKSM 或 GodMode9 匯出的已解密存檔，或 Citra 的 sdmc 資料夾。武器、彈藥、物品和醫療用品。-1 表示你沒有該物品。請先關閉遊戲。
+
+Game screen: weapons, ammunition, items and medical supplies
+= 遊戲畫面：武器、彈藥、物品和醫療用品
+
+Supply 1
+= 醫療用品 1
+
+Supply 2
+= 醫療用品 2
+
+Supply 3
+= 醫療用品 3
+
+Supply 4
+= 醫療用品 4
+
+Supply 5
+= 醫療用品 5
+
+Supply 6
+= 醫療用品 6
+
+Supply 7
+= 醫療用品 7
+
+Supply 8
+= 醫療用品 8
+
+Supply 9
+= 醫療用品 9
+
+Supply 10
+= 醫療用品 10
+
+%APPDATA%\\Sword of the Stars - The Pit
+= %APPDATA%\Sword of the Stars - The Pit
 
 Corvus
 = Corvus
