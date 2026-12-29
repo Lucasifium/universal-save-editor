@@ -11,6 +11,22 @@
 - Strike Force Heroes 2: new game screen for money, experience and level of the first four classes.
 - Super Mario Bros. Remastered: new game screen for the world and level you continue from, lives, coins and score.
 - Tomb Raider: The Dagger of Xian: new game screen for health, medipacks, flares and shotgun shells.
+- New game: Antioma (health and coins).
+- New game: Bus World (driver level and experience).
+- New game: Cralon (gold, health, courage, level and experience).
+- New game: Daemon X Machina: Titanic Scion (money, element release points, mercenary rank points and the counts of materials, attachments, healing, camp and trap items).
+- New game: Davyria: Heroes of Eternity (Ungraved) (your gold).
+- New game: Door Kickers 2 (the experience and missions won of every trooper).
+- New game: Killing Time: Resurrected (health and the ammunition of each type).
+- New game: Nickelodeon Kart Racers 3: Slime Speedway (currency earned and spent, and slime tokens).
+- New game: Paper Sorcerer (money and the level and class level of each active character).
+- New game: Rudolph The Red Nosed Reindeer (your money).
+- New game: Skyhill (health, food, level, experience, skill points and the three stats).
+- New game: Super Meat Boy 3D (each level's light and dark completion, bandage and deaths).
+- New game: The Adventures of Sir Kicksalot (every skill's rank).
+- New game: Tormented Souls (item counts, loaded ammo, saves made and enemies killed).
+- New game: Unbox the Room (levels completed, last level and plush toys).
+- New game: Yarn Guardians (cookies, fish and the health of the cats).
 - Borderlands 3 and Tiny Tina's Wonderlands: PlayStation 4 saves open and edit.
 - Bug Fables: Switch and Xbox saves open and edit.
 - Dragon Age: Inquisition: PlayStation 4 saves open and edit.
@@ -30,6 +46,14 @@
 - FTL: Faster Than Light: runs saved by the older format open.
 - Borderlands Game of the Year Enhanced: saves open, from PC and PlayStation 4. Borderlands 2: saves from PlayStation Vita open.
 - New game: Revenge of the Savage Planet (stash, bag and cash). Its saves opened on the screen of Journey to the Savage Planet before.
+- New game: Metal Gear Solid V: Ground Zeroes (best scores and times of the missions).
+- Remnant 2 has its own screens: traits, materials, consumables and gear levels of every character, and what your campaign and adventure rolled.
+- Jurassic World Evolution 2: the money of every park and the genomes can be edited.
+- Like a Dragon: Infinite Wealth and Pirate Yakuza in Hawaii have their own screen: money, party levels and bonds, Sujimon, the ship and the minigame records.
+- Ready or Not: a screen for the officers of commander mode.
+- Barotrauma: a screen for the players of a multiplayer campaign and what they carry.
+- Don't Starve Together: the world file opens with its season and every chest.
+- Medieval Dynasty (co-op versions): season, year and technology points.
 - Saves of some games opened on another game's screen: Middle-earth: Shadow of Mordor on Sekiro's, Dragon Ball Z: Budokai Tenkaichi 3 on Budokai Tenkaichi 2's, Call of Duty: Black Ops Cold War on FTL's, and long lists in JSON files on Touhou Luna Nights'. They no longer do.
 - DOOM: saves of versions 1.1 and 1.2 open with their screen.
 - Mount & Blade: With Fire & Sword: saves with companions in the party open.
