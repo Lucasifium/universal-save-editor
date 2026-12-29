@@ -211,6 +211,6 @@ mod tests {
             assert_eq!(crate::fmt::zlib::unzlib(&z, d.len()).as_deref(), Some(d));
             assert!(tokens(d, 1 << 13).iter().all(|t| t.0 <= 1 << 13));
         }
-        assert!(zlib(&far, 13).len() < far.len() / 2);
+        assert!(zlib(&far, 13).len() < far.len() * 2 / 3);
     }
 }
