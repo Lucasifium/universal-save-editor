@@ -73487,6 +73487,117 @@ Game screen: the Force points earned so far
 Game screen: the rank and how much of the game is finished
 = 遊戲畫面： 等級和遊戲完成度
 
+<Steam id>.sav from %LOCALAPPDATA%\\Hatred\\Saved\\SaveGames. The survival score and perks. Close the game first.
+= %LOCALAPPDATA%\Hatred\Saved\SaveGames 中的 <Steam id>.sav。生存分數和特長。請先關閉遊戲。
+
+A .json file from %APPDATA%\\Promotion Software GmbH\\EMERGENCY 5\\local\\campaign, also used by Emergency 2016, 2017 and 20. The score of the saved mission. Close the game first.
+= %APPDATA%\Promotion Software GmbH\EMERGENCY 5\local\campaign 中的 .json 檔案，Emergency 2016、2017 和 20 也使用它。已儲存任務的分數。請先關閉遊戲。
+
+Autocracy
+= 專制
+
+Brawler slots
+= 鬥士欄位
+
+Bureaucracy
+= 官僚主義
+
+Game screen for Emergency 5, 2016, 2017 and 20: the score of a saved mission
+= Emergency 5、2016、2017 和 20 的遊戲畫面：已儲存任務的分數
+
+Game screen: bureaucracy, autocracy, independence and humanism
+= 遊戲畫面：官僚主義、專制、獨立和人道主義
+
+Game screen: experience, orbs, depth, deaths and time played of each profile
+= 遊戲畫面：每個檔案的經驗、能量球、深度、死亡次數和遊戲時間
+
+Game screen: kills, deaths, best combo and play time
+= 遊戲畫面：擊殺、死亡、最高連擊和遊戲時間
+
+Game screen: player level, games played, MVP awards and brawler slots
+= 遊戲畫面：玩家等級、遊戲場數、MVP 次數和鬥士欄位
+
+Game screen: seeds
+= 遊戲畫面：種子
+
+Game screen: souls and the times the game was finished
+= 遊戲畫面：靈魂和通關次數
+
+Game screen: the difficulty of each slot and the best score, grade and time of every level
+= 遊戲畫面：每個存檔欄的難度，以及每一關的最高分、評級和時間
+
+Game screen: the score of every finished mission of Emergency 3 and Emergency 4
+= 遊戲畫面：Emergency 3 和 Emergency 4 中每個已完成任務的分數
+
+Game screen: the survival score and the two survival perks
+= 遊戲畫面：生存分數和兩個生存特長
+
+Game screen: the veterancy of the squads kept between campaign missions
+= 遊戲畫面：戰役任務之間保留的小隊的老練度
+
+Humanism
+= 人道主義
+
+Independence
+= 獨立
+
+Knight
+= 騎士
+
+MVP awards
+= MVP 次數
+
+Max depth
+= 最大深度
+
+Perk 1
+= 特長 1
+
+Perk 2
+= 特長 2
+
+RuinerSaveSlot.sav from %LOCALAPPDATA%\\Ruiner\\Saved\\SaveGames. Kills, deaths and combos. Close the game first.
+= %LOCALAPPDATA%\Ruiner\Saved\SaveGames 中的 RuinerSaveSlot.sav。擊殺、死亡和連擊。請先關閉遊戲。
+
+SaveSlot_<n>.sav from %LOCALAPPDATA%\\Gigantosaurus\\Saved\\SaveGames. Seeds. Close the game first.
+= %LOCALAPPDATA%\Gigantosaurus\Saved\SaveGames 中的 SaveSlot_<n>.sav。種子。請先關閉遊戲。
+
+The SaveData file of the game. Player level, games played and MVP awards. Close the game first.
+= 遊戲的 SaveData 檔案。玩家等級、遊戲場數和 MVP 次數。請先關閉遊戲。
+
+The game's save folder
+= 遊戲的存檔資料夾
+
+The savegames file from %USERPROFILE%\\AppData\\LocalLow\\SixthVowel\\ElementSpace. Your standing in the four values. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\SixthVowel\ElementSpace 中的 savegames 檔案。你在四項數值上的情況。請先關閉遊戲。
+
+campaignprogress.xml from the Data\\Save folder of the game. The score of every finished mission in Emergency 3 and Emergency 4. Close the game first.
+= 遊戲 Data\Save 資料夾中的 campaignprogress.xml。Emergency 3 和 Emergency 4 中每個已完成任務的分數。請先關閉遊戲。
+
+darkstar_<n>.sav from %LOCALAPPDATA%\\blackstar_uproject\\Saved\\SaveGames. Souls and the times the game was finished. Close the game first.
+= %LOCALAPPDATA%\blackstar_uproject\Saved\SaveGames 中的 darkstar_<n>.sav。靈魂和通關次數。請先關閉遊戲。
+
+gamesave from Steam\\userdata\\<your id>\\1244950\\remote. The difficulty of each slot and the best score, grade and time of every level. Close the game first.
+= Steam\userdata\<your id>\1244950\remote 中的 gamesave。每個存檔欄的難度，以及每一關的最高分、評級和時間。請先關閉遊戲。
+
+persistent_squads.lua from Documents\\My Games\\Company of Heroes\\Savegames. The veterancy of the squads you keep between campaign missions. Close the game first.
+= Documents\My Games\Company of Heroes\Savegames 中的 persistent_squads.lua。戰役任務之間保留的小隊的老練度。請先關閉遊戲。
+
+session.xml from Documents\\My Games\\SteamWorld Dig. Experience, orbs, depth, deaths and time played of each profile. Close the game first.
+= Documents\My Games\SteamWorld Dig 中的 session.xml。每個檔案的經驗、能量球、深度、死亡次數和遊戲時間。請先關閉遊戲。
+
+Veterancy
+= 老兵等級
+
+Squad 1
+= 小隊 1
+
+Squad 2
+= 小隊 2
+
+Squad 3
+= 小隊 3
+
 Spirit stones
 = 靈石
 

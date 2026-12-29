@@ -73491,6 +73491,117 @@ Game screen: the Force points earned so far
 Game screen: the rank and how much of the game is finished
 = Pantalla del juego: el rango y cuánto del juego está completado
 
+<Steam id>.sav from %LOCALAPPDATA%\\Hatred\\Saved\\SaveGames. The survival score and perks. Close the game first.
+= <Steam id>.sav en %LOCALAPPDATA%\Hatred\Saved\SaveGames. La puntuación de supervivencia y las ventajas. Cierra primero el juego.
+
+A .json file from %APPDATA%\\Promotion Software GmbH\\EMERGENCY 5\\local\\campaign, also used by Emergency 2016, 2017 and 20. The score of the saved mission. Close the game first.
+= Un archivo .json en %APPDATA%\Promotion Software GmbH\EMERGENCY 5\local\campaign, que también usan Emergency 2016, 2017 y 20. La puntuación de la misión guardada. Cierra primero el juego.
+
+Autocracy
+= Autocracia
+
+Brawler slots
+= Ranuras de luchador
+
+Bureaucracy
+= Burocracia
+
+Game screen for Emergency 5, 2016, 2017 and 20: the score of a saved mission
+= Pantalla del juego para Emergency 5, 2016, 2017 y 20: la puntuación de una misión guardada
+
+Game screen: bureaucracy, autocracy, independence and humanism
+= Pantalla del juego: burocracia, autocracia, independencia y humanismo
+
+Game screen: experience, orbs, depth, deaths and time played of each profile
+= Pantalla del juego: experiencia, orbes, profundidad, muertes y tiempo jugado de cada perfil
+
+Game screen: kills, deaths, best combo and play time
+= Pantalla del juego: bajas, muertes, mejor combo y tiempo de juego
+
+Game screen: player level, games played, MVP awards and brawler slots
+= Pantalla del juego: nivel del jugador, partidas jugadas, premios MVP y ranuras de luchador
+
+Game screen: seeds
+= Pantalla del juego: semillas
+
+Game screen: souls and the times the game was finished
+= Pantalla del juego: las almas y las veces que se ha terminado el juego
+
+Game screen: the difficulty of each slot and the best score, grade and time of every level
+= Pantalla del juego: la dificultad de cada ranura y la mejor puntuación, nota y tiempo de cada nivel
+
+Game screen: the score of every finished mission of Emergency 3 and Emergency 4
+= Pantalla del juego: la puntuación de cada misión terminada de Emergency 3 y Emergency 4
+
+Game screen: the survival score and the two survival perks
+= Pantalla del juego: la puntuación de supervivencia y las dos ventajas de supervivencia
+
+Game screen: the veterancy of the squads kept between campaign missions
+= Pantalla del juego: la veteranía de las escuadras que se conservan entre misiones de campaña
+
+Humanism
+= Humanismo
+
+Independence
+= Independencia
+
+Knight
+= Caballero
+
+MVP awards
+= Premios MVP
+
+Max depth
+= Profundidad máxima
+
+Perk 1
+= Ventaja 1
+
+Perk 2
+= Ventaja 2
+
+RuinerSaveSlot.sav from %LOCALAPPDATA%\\Ruiner\\Saved\\SaveGames. Kills, deaths and combos. Close the game first.
+= RuinerSaveSlot.sav en %LOCALAPPDATA%\Ruiner\Saved\SaveGames. Bajas, muertes y combos. Cierra primero el juego.
+
+SaveSlot_<n>.sav from %LOCALAPPDATA%\\Gigantosaurus\\Saved\\SaveGames. Seeds. Close the game first.
+= SaveSlot_<n>.sav en %LOCALAPPDATA%\Gigantosaurus\Saved\SaveGames. Semillas. Cierra primero el juego.
+
+The SaveData file of the game. Player level, games played and MVP awards. Close the game first.
+= El archivo SaveData del juego. Nivel del jugador, partidas jugadas y premios MVP. Cierra primero el juego.
+
+The game's save folder
+= La carpeta de guardado del juego
+
+The savegames file from %USERPROFILE%\\AppData\\LocalLow\\SixthVowel\\ElementSpace. Your standing in the four values. Close the game first.
+= El archivo savegames en %USERPROFILE%\AppData\LocalLow\SixthVowel\ElementSpace. Tu posición en los cuatro valores. Cierra primero el juego.
+
+campaignprogress.xml from the Data\\Save folder of the game. The score of every finished mission in Emergency 3 and Emergency 4. Close the game first.
+= campaignprogress.xml en la carpeta Data\Save del juego. La puntuación de cada misión terminada de Emergency 3 y Emergency 4. Cierra primero el juego.
+
+darkstar_<n>.sav from %LOCALAPPDATA%\\blackstar_uproject\\Saved\\SaveGames. Souls and the times the game was finished. Close the game first.
+= darkstar_<n>.sav en %LOCALAPPDATA%\blackstar_uproject\Saved\SaveGames. Las almas y las veces que se ha terminado el juego. Cierra primero el juego.
+
+gamesave from Steam\\userdata\\<your id>\\1244950\\remote. The difficulty of each slot and the best score, grade and time of every level. Close the game first.
+= gamesave en Steam\userdata\<your id>\1244950\remote. La dificultad de cada ranura y la mejor puntuación, nota y tiempo de cada nivel. Cierra primero el juego.
+
+persistent_squads.lua from Documents\\My Games\\Company of Heroes\\Savegames. The veterancy of the squads you keep between campaign missions. Close the game first.
+= persistent_squads.lua en Documents\My Games\Company of Heroes\Savegames. La veteranía de las escuadras que se conservan entre misiones de campaña. Cierra primero el juego.
+
+session.xml from Documents\\My Games\\SteamWorld Dig. Experience, orbs, depth, deaths and time played of each profile. Close the game first.
+= session.xml en Documents\My Games\SteamWorld Dig. Experiencia, orbes, profundidad, muertes y tiempo jugado de cada perfil. Cierra primero el juego.
+
+Veterancy
+= Veteranía
+
+Squad 1
+= Escuadrón 1
+
+Squad 2
+= Escuadrón 2
+
+Squad 3
+= Escuadrón 3
+
 Spirit stones
 = Piedras espirituales
 
