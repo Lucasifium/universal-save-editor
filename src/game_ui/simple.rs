@@ -514,6 +514,11 @@ fn nested_rows(root: &Value, path: &str) -> Option<(String, Vec<String>)> {
     Some((base.to_string(), rows))
 }
 
+#[cfg(test)]
+pub(crate) fn table_rows(root: &Value, path: &str) -> usize {
+    nested_rows(root, path).map_or(0, |(_, rows)| rows.len())
+}
+
 /// The objects in an array or an object, each with its pointer step.
 fn children(v: &Value) -> Vec<(String, &Value)> {
     match v {
@@ -2895,7 +2900,7 @@ pub fn texts() -> Vec<&'static str> {
             let whole = out.split_off(from);
             out.extend(whole.iter().flat_map(|t| t.split(": ")).filter(|t| !t.contains(" of ") || t.contains('.')));
         }
-        if s.name == "MediEvil II" || s.kind.is_some_and(|k| crate::fmt::layouts::LAYOUTS.iter().chain(crate::fmt::disc_games::LAYOUTS).chain(crate::fmt::console_saves::LAYOUTS).any(|l| l.kind == k)) {
+        if s.name == "MediEvil II" || s.kind.is_some_and(|k| crate::fmt::layouts::LAYOUTS.iter().chain(crate::fmt::disc_games::LAYOUTS).chain(crate::fmt::console_layouts::LAYOUTS).chain(crate::fmt::console_saves::LAYOUTS).any(|l| l.kind == k)) {
             let whole = out.split_off(from);
             out.extend(whole.iter().map(|t| if t.starts_with("Slot ") { t.split_once(": ").map_or(*t, |(_, rest)| rest) } else { t }));
         }

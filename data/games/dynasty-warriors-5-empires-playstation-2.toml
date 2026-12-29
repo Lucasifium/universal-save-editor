@@ -1,0 +1,20 @@
+name = "Dynasty Warriors 5: Empires (PlayStation 2)"
+tab = "Items"
+accent = [150, 60, 40]
+kind = "Dynasty Warriors 5: Empires save"
+markers = ["/Created officers", "/Items/Peacock Amulet"]
+subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change items and stats of the officers you created."
+tiles = [
+]
+
+[[tables]]
+title = "Items"
+path = "/Items"
+name = []
+cols = [["Level", ""]]
+
+[[tables]]
+title = "Created officers"
+path = "/Created officers"
+name = []
+cols = [["Name", "/Name"], ["Life", "/Life"], ["Musou", "/Musou"], ["Attack", "/Attack"], ["Defense", "/Defense"]]

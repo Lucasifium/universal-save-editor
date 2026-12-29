@@ -4,7 +4,7 @@
 
 use std::sync::Arc;
 
-use super::{bugfables, dai, mea};
+use super::{bugfables, dai, deusex_ps2, mea};
 
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub enum Wrap {
@@ -15,6 +15,8 @@ pub enum Wrap {
     /// Dragon Age: Inquisition on PlayStation: the data block of the PC file on its own
     /// (the header block is kept in a separate file).
     InquisitionBody,
+    /// Deus Ex on the PlayStation 2: every map visited, each packed; this is the map JC is on.
+    DeusExMap(deusex_ps2::Map),
 }
 
 pub struct Opened {
@@ -112,8 +114,13 @@ fn inquisition(d: &[u8]) -> Option<Opened> {
     dai::parse(&inner).is_ok().then_some(Opened { wrap: Wrap::InquisitionBody, inner, entries: vec![] })
 }
 
+fn deus_ex(d: &[u8]) -> Option<Opened> {
+    let (map, inner) = deusex_ps2::unpack(d)?;
+    Some(Opened { wrap: Wrap::DeusExMap(map), inner, entries: vec![] })
+}
+
 pub fn open(d: &[u8], pick: Option<&str>) -> Option<Opened> {
-    inquisition(d).or_else(|| bug_xbox(d, pick)).or_else(|| bug_switch(d))
+    deus_ex(d).or_else(|| inquisition(d)).or_else(|| bug_xbox(d, pick)).or_else(|| bug_switch(d))
 }
 
 impl Wrap {
@@ -122,6 +129,7 @@ impl Wrap {
             Wrap::BugFablesSwitch { .. } => "Bug Fables save (Switch)".into(),
             Wrap::BugFablesXbox { slot, .. } => format!("Bug Fables save (Xbox, {})", slot_name(*slot)),
             Wrap::InquisitionBody => "Dragon Age: Inquisition save data (PlayStation)".into(),
+            Wrap::DeusExMap(map) => format!("Deus Ex: The Conspiracy map ({})", map.name),
         }
     }
 
@@ -155,6 +163,7 @@ impl Wrap {
                 let (_, (at, len)) = mea::blocks(inner).ok_or("not a Dragon Age: Inquisition save")?;
                 Ok(inner[at..at + len].to_vec())
             }
+            Wrap::DeusExMap(map) => map.pack(inner),
         }
     }
 }

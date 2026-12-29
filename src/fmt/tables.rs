@@ -17,14 +17,21 @@
 //!   A copy that was the same before an edit is the same after it.
 //! - `!mask|5a`: every byte is kept combined (XOR) with 0x5a. Checks and checksums go by the bytes
 //!   in the file, values by what they stand for.
+//! - `!cipher|tekken`: the save is scrambled the way `ciphers` describes, with its own checksum.
+//!   Everything below it, checks included, is about the plain save. It goes with none of the
+//!   mask, slot, copy and sum lines.
+//! - `!any|4|80`: something from 4 to 0x80 isn't zero.
 //! - `!text|0|AC04` and `!is|0|00ff0100`: what must be at an offset.
 //! - `!le|1008|u32|99|8|40`: 40 (decimal) numbers, 8 bytes apart, that must be at most 99 (decimal).
 //! - `!sum|u32|u8|10|4b10|c`: the sum of all bytes from 0x10 to 0x4b10, kept as a u32 at 0xc. `!negsum`
 //!   makes the total zero instead, `!xor` combines without adding, and a last `|1234` is added
-//!   (or combined) at the end. Bytes can be `i8` as well, for bytes above 0x7f that count as negative.
+//!   (or combined) at the end. `!signed` adds the bytes as numbers from -128 to 127.
+//! - `!skip|284|4`: bytes that the sums above leave out.
 //! - `!placesum|u16|u8|0|2540|2540`: the sum of all numbers, each times its place (the first counts 0 times).
-//! - `!crc16|0|ffe|ffe|ffff`: the CRC-16 of ARC archives that starts at 0xffff, as a u16.
+//! - `!crc16arc|0|ffe|ffe|ffff`: the CRC-16 of ARC archives that starts at 0xffff, as a u16.
 //! - `!ip|0|13fe|13fe`: the checksum of internet packets, a u16 of the u16s before it.
+//! - `!crc16|2|9400|0`: a CRC-16 (0x1021, all bits set at the start and turned over at the end), a u16.
+//! - `!adler|10|11b8|0`: zlib's Adler-32, a u32.
 //! - `!crc32|20|d6b0|c`, `!md5|20|d6b0|10`: the same for these two, `!crc32n` with every bit turned
 //!   over (`!crc32|20|d6b0|c|1234` combined with 0x1234) and `!md5r` with its 16 bytes in reverse. Checksums are written in the order given.
 //! - `!crc32?|…`: with a `?` after its name, a checksum that some saves go without. It is made again only
@@ -35,54 +42,94 @@
 //! block that is read once for each name, at 0x3b58 + 0x188 × its number (decimal); `%` ends it.
 //! `&Items|abe0|8|500|items|0|u16|2|u16|1..99` is a bag of up to 500 (decimal) entries, 8 bytes
 //! apart: the id at 0 is named by the list `items` and the count at 2 can be 1 to 99. An entry
-//! with no name in the list or no count is left out. A last `|1` says that the counts are 1 byte
-//! apart when they are in a list of their own.
+//! with no name in the list or no count is left out. With `#` for a list, items are named after
+//! their id. A last `|1` says that the counts are 1 byte apart when they are in a list of their own.
 
+use std::borrow::Cow;
 use std::collections::HashMap;
 
+use super::ciphers::Cipher;
 use super::fields::{Builder, Checksum};
 use super::layouts::{hex, value, Lists};
-use super::sums::{crc16_arc, crc32};
+use super::sums::{adler32, crc16_arc, crc16_ccitt, crc32};
 use crate::tree::TreeDoc;
 
 const TEXTS: &[&str] = &[
+    include_str!("tables/airforce_delta.txt"),
+    include_str!("tables/armored_core_project_phantasma.txt"),
+    include_str!("tables/battlestar_galactica.txt"),
+    include_str!("tables/blue_stinger.txt"),
+    include_str!("tables/champions_of_norrath.txt"),
     include_str!("tables/dark_cloud_2.txt"),
     include_str!("tables/dead_to_rights_gc.txt"),
     include_str!("tables/dead_to_rights_ps2.txt"),
     include_str!("tables/def_jam_vendetta.txt"),
     include_str!("tables/dragon_quest_5.txt"),
     include_str!("tables/duelists_of_the_roses.txt"),
+    include_str!("tables/dynasty_warriors_3_xl.txt"),
+    include_str!("tables/dynasty_warriors_4_xl.txt"),
+    include_str!("tables/dynasty_warriors_5_empires.txt"),
+    include_str!("tables/dynasty_warriors_5_xl.txt"),
+    include_str!("tables/dynasty_warriors_5_xl_japan.txt"),
     include_str!("tables/extermination.txt"),
     include_str!("tables/final_fantasy_1_and_2.txt"),
     include_str!("tables/final_fantasy_4_advance.txt"),
+    include_str!("tables/final_fantasy_explorers.txt"),
     include_str!("tables/four_heroes_of_light.txt"),
     include_str!("tables/front_mission_4.txt"),
     include_str!("tables/futurama_extras.txt"),
     include_str!("tables/gitaroo_man.txt"),
+    include_str!("tables/grandia_3.txt"),
+    include_str!("tables/gta_2_dreamcast.txt"),
     include_str!("tables/harvest_moon_fomt.txt"),
     include_str!("tables/herdy_gerdy.txt"),
     include_str!("tables/hot_shots_golf_3.txt"),
+    include_str!("tables/hoyle_casino.txt"),
+    include_str!("tables/hyrule_warriors.txt"),
+    include_str!("tables/hyrule_warriors_definitive.txt"),
+    include_str!("tables/hyrule_warriors_legends.txt"),
+    include_str!("tables/infamous.txt"),
     include_str!("tables/jojo_all_star_battle.txt"),
     include_str!("tables/journey_to_jaburo.txt"),
     include_str!("tables/katamari_damacy.txt"),
     include_str!("tables/maximo.txt"),
     include_str!("tables/medal_of_honor_frontline.txt"),
+    include_str!("tables/medal_of_honor_underground.txt"),
+    include_str!("tables/medievil.txt"),
     include_str!("tables/medievil_2.txt"),
     include_str!("tables/mega_man_battle_network.txt"),
     include_str!("tables/mega_man_x_command_mission_gc.txt"),
     include_str!("tables/mega_man_x_command_mission_ps2.txt"),
     include_str!("tables/mega_man_zx.txt"),
     include_str!("tables/mike_tyson_boxing.txt"),
+    include_str!("tables/monster_hunter_ps2.txt"),
     include_str!("tables/monster_rancher_4.txt"),
+    include_str!("tables/motogp_3.txt"),
     include_str!("tables/onimusha_2.txt"),
     include_str!("tables/rumble_racing.txt"),
+    include_str!("tables/rygar.txt"),
     include_str!("tables/shrek_2.txt"),
+    include_str!("tables/sly_cooper_1.txt"),
+    include_str!("tables/sly_cooper_2.txt"),
+    include_str!("tables/sly_cooper_2_vita.txt"),
+    include_str!("tables/sly_cooper_3.txt"),
+    include_str!("tables/sonic_2006.txt"),
     include_str!("tables/suikoden_3.txt"),
     include_str!("tables/suikoden_5.txt"),
     include_str!("tables/suikoden_tactics.txt"),
     include_str!("tables/tales_of_the_abyss.txt"),
+    include_str!("tables/tekken_4.txt"),
+    include_str!("tables/time_stalkers.txt"),
     include_str!("tables/vandal_hearts_2.txt"),
+    include_str!("tables/viewtiful_joe_2_ps2.txt"),
+    include_str!("tables/way_of_the_samurai_2.txt"),
+    include_str!("tables/wild_arms_alter_code_f.txt"),
+    include_str!("tables/zone_of_the_enders.txt"),
 ];
+
+/// Choices in the tables that no screen has a word for.
+#[cfg(test)]
+const CHOICES: [&str; 2] = [crate::i18n::tx("Unlocked (15)"), crate::i18n::tx("Unlocked (255)")];
 
 struct Table {
     kind: &'static str,
@@ -96,26 +143,30 @@ struct Table {
     /// Where each slot's own word about being in use is, and how far apart they are.
     used: Option<(usize, usize)>,
     mask: u8,
+    cipher: Option<Cipher>,
     /// How far on the second copy is, and its length.
     copy: Option<(usize, usize)>,
     checks: Vec<Check>,
     sums: Vec<Sum>,
+    /// Bytes no added up checksum counts.
+    skip: std::ops::Range<usize>,
 }
 
 enum Check {
     Is(usize, Vec<u8>),
+    Any(usize, usize),
     Le { at: usize, size: usize, max: u64, stride: usize, count: usize },
 }
 
 enum How {
-    Add { unit: usize, negative: bool, plus: u32 },
-    /// Bytes from 0x80 up are negative numbers.
-    AddSigned { plus: u32 },
+    Add { unit: usize, negative: bool, signed: bool, plus: u32 },
     Places { unit: usize },
     Xor { unit: usize, plus: u32 },
-    Crc16 { start: u16 },
+    Crc16Arc { start: u16 },
     /// The u16s added up with every carry added back in, and each bit turned over.
     Ip,
+    Crc16,
+    Adler,
     Crc32 { with: u32 },
     Md5 { reversed: bool },
 }
@@ -137,7 +188,7 @@ fn number(d: &[u8], at: usize, size: usize, big: bool) -> Option<u64> {
 }
 
 impl Sum {
-    fn bytes(&self, d: &[u8], big: bool) -> Option<Vec<u8>> {
+    fn bytes(&self, d: &[u8], big: bool, skip: &std::ops::Range<usize>) -> Option<Vec<u8>> {
         let part = d.get(self.from..self.to)?;
         let n = match self.how {
             How::Md5 { reversed } => {
@@ -148,19 +199,19 @@ impl Sum {
                 }
                 return Some(b);
             }
+            How::Crc16 => u32::from(!crc16_ccitt(u16::MAX, part)),
+            How::Adler => adler32(part),
             How::Crc32 { with } => crc32(part) ^ with,
-            How::Add { unit, negative, plus } => {
+            How::Add { unit, negative, signed, plus } => {
                 // The checksum's own place counts as zero.
                 let own = self.at..self.at + self.size;
-                let sum = (self.from..self.to).step_by(unit).filter(|i| !own.contains(i)).filter_map(|i| number(d, i, unit, big)).fold(plus, |a, x| a.wrapping_add(x as u32));
+                let worth = |x: u64| if signed { x as u8 as i8 as u32 } else { x as u32 };
+                let counted = (self.from..self.to).step_by(unit).filter(|i| !own.contains(i) && !skip.contains(i));
+                let sum = counted.filter_map(|i| number(d, i, unit, big)).fold(plus, |a, x| a.wrapping_add(worth(x)));
                 if negative { sum.wrapping_neg() } else { sum }
             }
-            How::AddSigned { plus } => {
-                let own = self.at..self.at + self.size;
-                (self.from..self.to).filter(|i| !own.contains(i)).fold(plus, |a, i| a.wrapping_add(d[i] as i8 as u32))
-            }
             How::Places { unit } => part.chunks_exact(unit).enumerate().filter_map(|(i, b)| Some((i as u32).wrapping_mul(number(b, 0, unit, big)? as u32))).fold(0, u32::wrapping_add),
-            How::Crc16 { start } => crc16_arc(start, part).into(),
+            How::Crc16Arc { start } => crc16_arc(start, part).into(),
             How::Ip => {
                 let sum = (self.from..self.to).step_by(2).filter_map(|i| number(d, i, 2, big)).sum::<u64>();
                 // Adding the carries back is the rest of a division by 65,535, with 0 only for no bytes set.
@@ -194,9 +245,9 @@ impl Table {
 
     fn part(text: &'static str, number: usize, main: Option<&Table>) -> Option<Table> {
         // What the first part says about the whole save goes for the others too.
-        let (kind, sizes, big, mask) = main.map_or(("", vec![], false, 0), |m| (m.kind, m.sizes.clone(), m.big, m.mask));
+        let (kind, sizes, big, mask, cipher) = main.map_or(("", vec![], false, 0, None), |m| (m.kind, m.sizes.clone(), m.big, m.mask, m.cipher));
         let text = if main.is_some() { text.split_once('\n')?.1 } else { text };
-        let mut t = Table { kind, text, sizes, big, slots: None, number, used: None, mask, copy: None, checks: vec![], sums: vec![] };
+        let mut t = Table { kind, text, sizes, big, slots: None, number, used: None, mask, cipher, copy: None, checks: vec![], sums: vec![], skip: 0..0 };
         for line in text.lines().filter_map(|l| l.strip_prefix('!')) {
             let f: Vec<&'static str> = line.split('|').collect();
             let h = |i: usize| hex(f.get(i).copied());
@@ -213,6 +264,8 @@ impl Table {
                 }
                 "used" => t.used = Some((h(1)?, h(2)?)),
                 "mask" => t.mask = h(1)? as u8,
+                "cipher" => t.cipher = Some(Cipher::named(f.get(1)?)?),
+                "any" => t.checks.push(Check::Any(h(1)?, h(2)?)),
                 "copy" => t.copy = Some((h(1)?, h(2)?)),
                 "text" => t.checks.push(Check::Is(h(1)?, f.get(2)?.as_bytes().to_vec())),
                 "is" => {
@@ -221,36 +274,45 @@ impl Table {
                     t.checks.push(Check::Is(h(1)?, bytes));
                 }
                 "le" => t.checks.push(Check::Le { at: h(1)?, size: size(2)?, max: n(3)? as u64, stride: h(4).unwrap_or(1), count: n(5).unwrap_or(1) }),
-                "sum" if f.get(2) == Some(&"i8") => {
-                    let how = How::AddSigned { plus: h(6).unwrap_or(0) as u32 };
+                "skip" => t.skip = h(1)?..h(1)? + h(2)?,
+                "sum" | "negsum" | "xor" | "signed" => {
+                    let (unit, plus) = (size(2)?, h(6).unwrap_or(0) as u32);
+                    let how = if name == "xor" { How::Xor { unit, plus } } else { How::Add { unit, plus, negative: name == "negsum", signed: name == "signed" } };
                     t.sums.push(Sum { optional, how, size: size(1)?, from: h(3)?, to: h(4)?, at: h(5)? });
                 }
                 "placesum" => t.sums.push(Sum { optional, how: How::Places { unit: size(2)? }, size: size(1)?, from: h(3)?, to: h(4)?, at: h(5)? }),
-                "crc16" => t.sums.push(Sum { optional, how: How::Crc16 { start: h(4).unwrap_or(0) as u16 }, size: 2, from: h(1)?, to: h(2)?, at: h(3)? }),
-                "sum" | "negsum" | "xor" => {
-                    let (unit, plus) = (size(2)?, h(6).unwrap_or(0) as u32);
-                    let how = if name == "xor" { How::Xor { unit, plus } } else { How::Add { unit, plus, negative: name == "negsum" } };
-                    t.sums.push(Sum { optional, how, size: size(1)?, from: h(3)?, to: h(4)?, at: h(5)? });
-                }
+                "crc16arc" => t.sums.push(Sum { optional, how: How::Crc16Arc { start: h(4).unwrap_or(0) as u16 }, size: 2, from: h(1)?, to: h(2)?, at: h(3)? }),
                 "ip" => t.sums.push(Sum { optional, how: How::Ip, size: 2, from: h(1)?, to: h(2)?, at: h(3)? }),
+                "crc16" => t.sums.push(Sum { optional, how: How::Crc16, size: 2, from: h(1)?, to: h(2)?, at: h(3)? }),
+                "adler" => t.sums.push(Sum { optional, how: How::Adler, size: 4, from: h(1)?, to: h(2)?, at: h(3)? }),
                 "crc32" | "crc32n" => t.sums.push(Sum { optional, how: How::Crc32 { with: if name == "crc32n" { u32::MAX } else { h(4).unwrap_or(0) as u32 } }, size: 4, from: h(1)?, to: h(2)?, at: h(3)? }),
                 "md5" | "md5r" => t.sums.push(Sum { optional, how: How::Md5 { reversed: name == "md5r" }, size: 16, from: h(1)?, to: h(2)?, at: h(3)? }),
                 _ => return None,
             }
         }
-        (!t.kind.is_empty() && !t.sizes.is_empty()).then_some(t)
+        let alone = t.slots.is_none() && t.copy.is_none() && t.sums.is_empty() && t.mask == 0;
+        (!t.kind.is_empty() && !t.sizes.is_empty() && (t.cipher.is_none() || alone)).then_some(t)
     }
 
     /// Whether the save (or one slot) is this game's, not counting its checksum.
     fn known(&self, s: &[u8]) -> bool {
         self.checks.iter().all(|c| match c {
             Check::Is(at, b) => s.get(*at..at + b.len()) == Some(b),
+            Check::Any(from, to) => s.get(*from..*to).is_some_and(|b| b.iter().any(|x| *x != 0)),
             Check::Le { at, size, max, stride, count } => (0..*count).all(|i| number(s, at + i * stride, *size, self.big).is_some_and(|x| x <= *max)),
         })
     }
 
     fn whole(&self, s: &[u8]) -> bool {
-        self.known(s) && self.sums.iter().all(|x| x.optional || x.bytes(s, self.big).is_some_and(|b| s.get(x.at..x.at + b.len()) == Some(&b[..])))
+        self.known(s) && self.sums.iter().all(|x| x.optional || x.bytes(s, self.big, &self.skip).is_some_and(|b| s.get(x.at..x.at + b.len()) == Some(&b[..])))
+    }
+
+    /// The save as the values are read from it, unless a scrambled one's own checksum is wrong.
+    fn plain<'a>(&self, d: &'a [u8]) -> Option<Cow<'a, [u8]>> {
+        match self.cipher {
+            Some(c) => c.open(d).map(Cow::Owned),
+            None => Some(Cow::Borrowed(d)),
+        }
     }
 
     /// Where the slots in use start, with their number.
@@ -259,7 +321,7 @@ impl Table {
             return vec![];
         }
         match &self.slots {
-            None if self.whole(d) => vec![(1, 0)],
+            None if self.plain(d).is_some_and(|d| self.whole(&d)) => vec![(1, 0)],
             None => vec![],
             Some((stride, count, first)) => {
                 let found = |at: &usize| -> Vec<(usize, usize)> {
@@ -318,15 +380,20 @@ impl Table {
         let f: Vec<&str> = line.split('|').collect();
         let [name, at, stride, count, list, id_at, id_type, n_at, n_type, limits, ref apart @ ..] = f[..] else { return None };
         let (at, stride, count) = (hex(Some(at))?, hex(Some(stride))?, count.parse::<usize>().ok()?);
-        let (id_at, n_at, list) = (hex(Some(id_at))?, hex(Some(n_at))?, lists.get(list)?);
+        let (id_at, n_at) = (hex(Some(id_at))?, hex(Some(n_at))?);
+        let list = if list == "#" { None } else { Some(lists.get(list)?) };
         let apart = apart.first().map_or(Some(stride), |x| hex(Some(x)))?;
         let mut seen = vec![];
         for (o, n_at) in (0..count).map(|i| (start + at + i * stride, start + at + n_at + i * apart)) {
             let raw = |at: usize, ty: &str| number(b.d, at, width(ty)?, self.big);
             let (Some(id), Some(n)) = (raw(o + id_at, id_type), raw(n_at, n_type)) else { break };
-            let Some((item, _)) = list.iter().find(|x| x.1 == id).filter(|_| n > 0) else { continue };
+            let item = match list {
+                Some(l) => l.iter().find(|x| x.1 == id).map(|x| x.0.clone()),
+                None => (id > 0).then(|| format!("Item {id}")), // i18n-ok
+            };
+            let Some(item) = item.filter(|_| n > 0) else { continue };
             // The same item twice gets a number.
-            let item = super::fields::unique(&mut seen, item);
+            let item = super::fields::unique(&mut seen, &item);
             value(b, slot, &format!("{name}>{item}"), n_at, n_type, limits, lists).ok()?;
         }
         Some(())
@@ -373,7 +440,7 @@ fn find(d: &[u8]) -> Option<Found> {
 
 fn parse(d: &[u8], parts: &Found) -> Result<TreeDoc, String> {
     let main = parts[0].0;
-    let plain = if main.mask == 0 { std::borrow::Cow::Borrowed(d) } else { unmask(d, main.mask).into() };
+    let plain = if main.mask == 0 { main.plain(d).ok_or("bad checksum")? } else { unmask(d, main.mask).into() };
     let mut b = Builder::new(&plain);
     if main.mask != 0 {
         b.inside(d, |file, plain| match find(file) {
@@ -382,6 +449,12 @@ fn parse(d: &[u8], parts: &Found) -> Result<TreeDoc, String> {
                 fix(&mut out, file);
                 out
             }
+            None => file.to_vec(),
+        });
+    }
+    if main.cipher.is_some() {
+        b.inside(d, |file, plain| match find(file).and_then(|parts| parts[0].0.cipher) {
+            Some(c) => c.close(plain),
             None => file.to_vec(),
         });
     }
@@ -395,8 +468,8 @@ fn parse(d: &[u8], parts: &Found) -> Result<TreeDoc, String> {
             t.values(&mut b, slot.as_deref(), start)?;
         }
     }
-    // A masked file gets its checksums once it is masked again.
-    Ok(b.finish(main.kind, if main.mask == 0 { Checksum::Against(fix) } else { Checksum::None }).with_note(crate::i18n::tx("Close the emulator first.")))
+    // A masked or scrambled file gets its checksums once it is that again.
+    Ok(b.finish(main.kind, if main.mask == 0 && main.cipher.is_none() { Checksum::Against(fix) } else { Checksum::None }).with_note(crate::i18n::tx("Close the emulator first.")))
 }
 
 /// New checksums for the slots that had a good one before.
@@ -406,10 +479,10 @@ fn fix(d: &mut Vec<u8>, before: &[u8]) {
         for (_, at) in starts {
             let s = &mut d[at..at + len];
             for x in &t.sums {
-                if x.optional && before.get(at..at + len).is_some_and(|s| x.bytes(s, t.big).as_deref() != s.get(x.at..x.at + x.size)) {
+                if x.optional && before.get(at..at + len).is_some_and(|s| x.bytes(s, t.big, &t.skip).as_deref() != s.get(x.at..x.at + x.size)) {
                     continue;
                 }
-                if let Some(b) = x.bytes(s, t.big) {
+                if let Some(b) = x.bytes(s, t.big, &t.skip) {
                     s[x.at..x.at + b.len()].copy_from_slice(&b);
                 }
             }
@@ -436,25 +509,28 @@ mod tests {
             }
             for s in d[first[0]..].chunks_mut(len).take(count) {
                 for c in &t.checks {
-                    if let Check::Is(at, b) = c {
-                        s[*at..at + b.len()].copy_from_slice(b);
+                    match c {
+                        Check::Is(at, b) => s[*at..at + b.len()].copy_from_slice(b),
+                        Check::Any(_, to) => s[*to - 1] = 1,
+                        Check::Le { .. } => {}
                     }
                 }
                 for x in &t.sums {
-                    let b = x.bytes(s, t.big).unwrap();
+                    let b = x.bytes(s, t.big, &t.skip).unwrap();
                     s[x.at..x.at + b.len()].copy_from_slice(&b);
                 }
             }
         }
-        d
+        parts[0].cipher.map_or(d.clone(), |c| c.close(&d))
     }
 
     #[test]
     fn every_table_opens_edits_and_saves() {
         assert_eq!(all().len(), TEXTS.len());
+        assert!(CHOICES.iter().all(|c| TEXTS.iter().any(|t| t.contains(c))));
         for t in all() {
             let (d, kind) = (blank(t), t[0].kind);
-            parse(&d, &found(t, &d).unwrap()).unwrap();
+            parse(&d, &found(t, &d).unwrap_or_else(|| panic!("{kind}"))).unwrap();
             let doc = open(&d).unwrap_or_else(|| panic!("{kind}"));
             assert_eq!((doc.kind_name.as_str(), doc.to_bytes().unwrap()), (kind, d.clone()));
             // An empty file of the same length is nobody's save, though its sum is right.

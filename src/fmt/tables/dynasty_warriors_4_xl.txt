@@ -1,0 +1,37 @@
+!kind|Dynasty Warriors 4: Xtreme Legends save
+!size|8510
+!is|8|0000200000000000000040000000080000000000
+!sum|u32|u8|4|8510|0
+Gold>Gold|1ea8|u32|0..9999999
+Bodyguards>Unit 1|566|u16|0..9999
+Bodyguards>Unit 2|5c6|u16|0..9999
+Bodyguards>Unit 3|626|u16|0..9999
+Bodyguards>Unit 4|686|u16|0..9999
+%Officers|b9|18|Zhao Yun=0|Guan Yu=1|Zhang Fei=2|Xiahou Dun=3|Dian Wei=4|Xu Zhu=5|Zhou Yu=6|Lu Xun=7|Taishi Ci=8|Diao Chan=9|Zhuge Liang=10|Cao Cao=11|Lu Bu=12|Sun Shang Xiang=13|Liu Bei=14|Sun Jian=15|Sun Quan=16|Dong Zhuo=17|Yuan Shao=18|Ma Chao=19|Huang Zhong=20|Xiahou Yuan=21|Zhang Liao=22|Sima Yi=23|Lu Meng=24|Gan Ning=25|Jiang Wei=26|Zhang Jiao=27|Xu Huang=28|Zhang He=29|Zhen Ji=30|Huang Gai=31|Sun Ce=32|Wei Yan=33|Pang Tong=34|Meng Huo=35|Zhu Rong=36|Da Qiao=37|Xiao Qiao=38|Cao Ren=39|Zhou Tai=40|Yue Ying=41
+Life|0|u8|1..240
+Musou|1|u8|0..240
+Attack|2|u8|0..150
+Defense|3|u8|0..210
+Points|f|u32|0..99999
+%Weapons|798|2|Zhao Yun=0|Guan Yu=1|Zhang Fei=2|Xiahou Dun=3|Dian Wei=4|Xu Zhu=5|Zhou Yu=6|Lu Xun=7|Taishi Ci=8|Diao Chan=9|Zhuge Liang=10|Cao Cao=11|Lu Bu=12|Sun Shang Xiang=13|Liu Bei=14|Sun Jian=15|Sun Quan=16|Dong Zhuo=17|Yuan Shao=18|Ma Chao=19|Huang Zhong=20|Xiahou Yuan=21|Zhang Liao=22|Sima Yi=23|Lu Meng=24|Gan Ning=25|Jiang Wei=26|Zhang Jiao=27|Xu Huang=28|Zhang He=29|Zhen Ji=30|Huang Gai=31|Sun Ce=32|Wei Yan=33|Pang Tong=34|Meng Huo=35|Zhu Rong=36|Da Qiao=37|Xiao Qiao=38|Cao Ren=39|Zhou Tai=40|Yue Ying=41
+Experience|0|u16|0..50000
+%
+Items>Peacock Urn|7f6|u8+1|1..20
+Items>Dragon Amulet|7f7|u8+1|1..20
+Items>Tiger Amulet|7f8|u8+1|1..20
+Items>Tortoise Amulet|7f9|u8+1|1..20
+Items>Speed Scroll|7fa|u8+1|1..20
+Items>Wing Boots|7fb|u8+1|1..20
+Items>Huang's Bow|7fc|u8+1|1..20
+Items>Nanman Armor|7fd|u8+1|1..20
+Items>Horned Helm|7fe|u8+1|1..20
+Items>Cavalry Armor|7ff|u8+1|1..20
+Items>Seven Star Sash|800|u8+1|1..20
+Items>Elixir|801|u8+1|1..20
+Items>Herbal Remedy|802|u8+1|1..20
+Items>Fire Orb|803|u8+1|1..4
+Items>Lightning Orb|804|u8+1|1..4
+Items>Vorpal Orb|805|u8+1|1..4
+Items>Ice Orb|806|u8+1|1..4
+Items>Blast Orb|807|u8+1|1..4
+Items>Poison Orb|808|u8+1|1..4

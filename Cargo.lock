@@ -4365,6 +4365,7 @@ dependencies = [
  "winit",
  "winresource",
  "zip",
+ "zopfli",
  "zstd",
 ]
 

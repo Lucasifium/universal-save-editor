@@ -143,7 +143,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [Universal Save Editor by DanCarrillo11 (Red Dead Redemption 2 PC save layout, checksum, structure and script-global locations, item names, compendium flags and adding satchel stacks, ported)](https://github.com/DanCarrillo11/UniversalSaveEditor) | DanCarrillo11 | GPL-3.0 |
 | [rdr3_discoveries by femga (Red Dead Redemption 2 compendium texture, challenge and weapon names, facts only)](https://github.com/femga/rdr3_discoveries) | femga | facts only (no licence) |
 | [RDR Save Crypto (Red Dead Redemption and Red Dead Redemption 2 save keys)](https://github.com/Dxian998/RDR-Save-Crypto) | Dxian998 | MIT |
-| [apollo-patches (Red Dead Redemption money, honor and fame positions)](https://github.com/bucanero/apollo-patches) | bucanero and contributors | GPL-3.0 |
+| [apollo-patches (Red Dead Redemption money, honor and fame positions; inFAMOUS experience points)](https://github.com/bucanero/apollo-patches) | bucanero and contributors | GPL-3.0 |
 | [CodeX.Games.RDR1 (Red Dead Redemption item names, used to recognise item hashes)](https://github.com/Foxxyyy/CodeX.Games.RDR1) | Foxxyyy | facts only (names), credited |
 | [NVForever save notes (Fallout 3 / New Vegas `.fos` layout; facts only, no code)](https://github.com/LootJunkieAzza/NVForever) | LootJunkieAzza | facts only (file layouts, ids and names), credited |
 | [xEdit save definitions (Fallout 3 / New Vegas inventory extra data; facts only, no code)](https://github.com/TES5Edit/TES5Edit) | the xEdit team | facts only (file layouts, ids and names), credited |
@@ -341,7 +341,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [Xenoblade Data (Xenoblade Chronicles 3 item, gem, class and character names, class points)](https://xenobladedata.github.io/) | xenobladedata contributors | facts only (names and numbers), credited |
 | [recordkeeper (Xenoblade Chronicles 3 save layout: play time, gold, characters, classes, gem levels and item slots)](https://github.com/roccodev/recordkeeper) | RoccoDev | LGPL-3.0 (library); combined here under GPL-3.0 |
 | [MLDT_SE (Mario & Luigi: Dream Team save offsets and item names)](https://github.com/Cefo14/MLDT_SE) | Cefo14 | MIT |
-| [savegame-editors (Super Smash Bros. Ultimate, Mario Kart 7, Super Kirby Clash, Age of Calamity, Echoes of Wisdom and Super Mario 3D World save offsets; Mario Kart 7 checksum; Breath of the Wild value hashes, item ids, English names (datamined by MrCheeze) and stack limits; Tears of the Kingdom value hashes, item ids, English names (compiled by Echocolat, Exincracci, HylianLZ, Karlos007 and tingod) and stack limits)](https://github.com/marcrobledo/savegame-editors) | Marc Robledo | MIT |
+| [savegame-editors (Super Smash Bros. Ultimate, Mario Kart 7, Super Kirby Clash, Age of Calamity, Hyrule Warriors, Final Fantasy Explorers, Echoes of Wisdom and Super Mario 3D World save offsets; Hyrule Warriors and Final Fantasy Explorers item names; Mario Kart 7 checksum; Breath of the Wild value hashes, item ids, English names (datamined by MrCheeze) and stack limits; Tears of the Kingdom value hashes, item ids, English names (compiled by Echocolat, Exincracci, HylianLZ, Karlos007 and tingod) and stack limits)](https://github.com/marcrobledo/savegame-editors) | Marc Robledo | MIT |
 | [game-tools-collection (PlayStation save layouts, ids and names: Castlevania: Symphony of the Night, Final Fantasy VIII, Final Fantasy Tactics, Chrono Cross, Resident Evil, Crash Bandicoot, Crash Team Racing, Gran Turismo (including garage car and colour names), Kingdom Hearts, Kingdom Hearts II, .hack / Infection, Mutation, Outbreak and Quarantine, Devil May Cry, Dragon Quest VIII, Grandia II, The Bouncer, Dead or Alive 2, Dragon Ball Z: Budokai Tenkaichi 2, Shin Megami Tensei: Lucifer's Call, Grandia, Kagero: Deception II, Rayman, Silent Hill, Tekken, Tekken 2, Tekken 3, Tony Hawk's Skateboarding)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
 | [octopath-save-editor (Octopath Traveler save paths and property names)](https://github.com/AppleBoiy/octopath-save-editor) | AppleBoiy | facts only (file layouts, ids and names), credited |
 | [Darkest Dungeon 2 save editor (save files and value names)](https://github.com/Hyena68/Darkest-Dungeon-SAVE-EDITOR) | Hyena68 | facts only (file layouts, ids and names), credited |
@@ -468,6 +468,8 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [mf and mzm (Metroid Fusion and Metroid: Zero Mission save layout and checksum)](https://github.com/metroidret/mzm) | YohannDR and contributors | MIT |
 | [mercury-engine-data-structures (Metroid: Samus Returns value names)](https://github.com/randovania/mercury-engine-data-structures) | Henrique Gemignani Passos Lima and contributors | MIT |
 | [ffta-tool (Final Fantasy Tactics Advance save layout, checksum and names)](https://github.com/izaac/ffta-tool) | Izaac Zavaleta | MIT |
+| [ffta2-tool (Final Fantasy Tactics A2 save layout, encryption, checksum and names)](https://github.com/izaac/ffta2-tool) | Izaac Zavaleta | MIT |
+| [ffcc-gci (Final Fantasy Crystal Chronicles save layout, encryption, checksum and names)](https://github.com/ailequal/ffcc-gci) | Elia Pari | MIT |
 | [mkds-re (Mario Kart DS save layout and checksum)](https://github.com/XorTroll/mkds-re) | XorTroll | MIT |
 | [ds-y-checkpoint (the checksums of Nintendo's DS save library)](https://github.com/YujiSeto/ds-y-checkpoint) | YujiSeto | MIT |
 | [Bayonetta-2-Advanced-Save-Editor (Bayonetta 2 save layout and names)](https://github.com/Lakifume/Bayonetta-2-Advanced-Save-Editor) | Lakifume | MIT |
@@ -478,8 +480,13 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [Spoon-Save-Editor (Splatoon save layout and names)](https://github.com/tvyrval/Spoon-Save-Editor) | tvyrval | GPL-3.0 |
 | [ZTFH_SE (where Tri Force Heroes keeps its materials; facts only)](https://github.com/kwsch/ZTFH_SE) | Kaphotics | facts only |
 | [DQIX editor (Dragon Quest IX offsets and item numbers; facts only)](https://github.com/DQIX/editor) | DQIX editor contributors | facts only |
-| [EdiZon configs (where Super Mario Party keeps its Party Points; facts only)](https://github.com/WerWolv/EdiZon_CheatsConfigsAndScripts) | WerWolv and contributors | facts only |
+| [HWL-SaveEditor (Hyrule Warriors Legends save layout and limits; facts only, no code)](https://github.com/nedron92/HWL-SaveEditor) | nedron92 | facts only |
+| [EdiZon configs (where Super Mario Party keeps its Party Points and Hyrule Warriors: Definitive Edition its materials; facts only)](https://github.com/WerWolv/EdiZon_CheatsConfigsAndScripts) | WerWolv and contributors | facts only |
 | [BravelyDefault2 (Bravely Default II save layout and property names)](https://github.com/turtle-insect/BravelyDefault2) | turtle-insect | GPL-3.0 |
+| [DQ7 (Dragon Quest VII 3DS checksum, field positions and limits)](https://github.com/turtle-insect/DQ7) | turtle-insect | GPL-3.0 |
+| [DQB1 (Dragon Quest Builders field positions and limits)](https://github.com/turtle-insect/DQB1) | turtle-insect | GPL-3.0 |
+| [apollo-patches (field positions, limits and names of CRYSTAR, Dragon Star Varnir and Digimon Story: Cyber Sleuth for the PS Vita)](https://github.com/bucanero/apollo-patches) | bucanero and contributors | GPL-3.0-or-later |
+| [game-tools-collection (Donkey Kong Land save layout, names and sum)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
 | [GameSaveEditor (Trails in the Sky, SC, the 3rd and Trails of Cold Steel save offsets and item names)](https://github.com/Stormwave/SaveEditor) | Andrew Cornforth, Stormwave and contributors | GPL-3.0 |
 | [Universal Koei Tecmo Save Editor (Warriors Orochi 1, 3 Ultimate and 4, Samurai Warriors 2, 4-II and 5, Dynasty Warriors 7 XL and Warriors All-Stars envelopes, key derivation and field offsets, and the Atelier Sophie/Firis layouts, ported)](https://github.com/Sanrenan/Universal-Koei-Tecmo-Save-Editor) | Sanrenan | MIT |
 | [nier_replicant (save layout)](https://github.com/dskrypa/nier_replicant) | dskrypa | MIT |
@@ -720,6 +727,8 @@ Copyright notices of the projects above whose code or tables were used:
 - animalwellsave (Animal Well save layout and names): Copyright (c) 2024 Christopher J. Kucera. Licensed under GPL-3.0.
 - MLSS_SE (Superstar Saga 3DS save layout): Copyright (c) 2018 Cefo14. Licensed under MIT.
 - ML1 and UnicornOverlord (Superstar Saga 3DS items, Unicorn Overlord save layout): Copyright (c) turtle-insect. Licensed under GPL-3.0.
+- DQ7 and DQB1 (Dragon Quest VII and Dragon Quest Builders save layouts): Copyright (c) turtle-insect. Licensed under GPL-3.0.
+- game-tools-collection (Donkey Kong Land save layout, names and sum): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
 - uo-save-editor (Unicorn Overlord levels, ids and field positions): Copyright (c) 2026 Neliphew. Licensed under MIT.
 - mario-kart-world-save-editor (Mario Kart World character and costume ids): Copyright (c) 2026 Ca1nM. Licensed under MIT.
 - OC2SaveDecryption (Overcooked! 2 save encryption, ported): Copyright (c) WTassoux. Licensed under Apache-2.0.
@@ -727,6 +736,8 @@ Copyright notices of the projects above whose code or tables were used:
 - mf and mzm (Metroid Fusion and Metroid: Zero Mission save layout and checksum): Copyright 2025 YohannDR. Licensed under MIT.
 - mercury-engine-data-structures (Metroid: Samus Returns value names): Copyright (c) 2021 Henrique Gemignani Passos Lima. Licensed under MIT.
 - ffta-tool (Final Fantasy Tactics Advance save layout, checksum and names): Copyright (c) 2026 Izaac Zavaleta. Licensed under MIT.
+- ffta2-tool (Final Fantasy Tactics A2 save layout, encryption, checksum and names): Copyright (c) 2026 Izaac Zavaleta. Licensed under MIT.
+- ffcc-gci (Final Fantasy Crystal Chronicles save layout, encryption, checksum and names): Copyright (c) 2026 Elia Pari. Licensed under MIT.
 - mkds-re (Mario Kart DS save layout and checksum): Copyright (c) 2023 XorTroll. Licensed under MIT.
 - ds-y-checkpoint (the checksums of Nintendo's DS save library): Copyright (c) 2026 YujiSeto. Licensed under MIT.
 - Bayonetta-2-Advanced-Save-Editor (Bayonetta 2 save layout and names): Copyright (c) 2024 Lakifume. Licensed under MIT.
@@ -734,7 +745,7 @@ Copyright notices of the projects above whose code or tables were used:
 - leaflet-wild-world (Animal Crossing: Wild World save layout, checksums and names): Copyright (c) 2026 oddnebula. Licensed under MIT.
 - Spoon-Save-Editor (Splatoon save layout and names): Copyright (c) tvyrval. Licensed under GPL-3.0.
 - MLDT_SE (Mario & Luigi: Dream Team save offsets and item names): Copyright (c) 2017 Cefo14. Licensed under MIT.
-- savegame-editors (Super Smash Bros. Ultimate, Mario Kart 7, Super Kirby Clash save offsets; Breath of the Wild and Tears of the Kingdom hashes, item ids and names): Copyright (c) 2017-2023 Marc Robledo. Licensed under MIT.
+- savegame-editors (Super Smash Bros. Ultimate, Mario Kart 7, Super Kirby Clash, Hyrule Warriors and Final Fantasy Explorers save offsets and names; Breath of the Wild and Tears of the Kingdom hashes, item ids and names): Copyright (c) 2017-2023 Marc Robledo. Licensed under MIT.
 - game-tools-collection (PlayStation save layouts, ids and names: Castlevania: Symphony of the Night, Final Fantasy VIII, Final Fantasy Tactics, Chrono Cross, Resident Evil, Crash Bandicoot, Crash Team Racing, Gran Turismo (including garage car and colour names), Kingdom Hearts, Kingdom Hearts II, .hack / Infection, Mutation, Outbreak and Quarantine, Devil May Cry, Dragon Quest VIII, Grandia II, The Bouncer, Dead or Alive 2, Dragon Ball Z: Budokai Tenkaichi 2, Shin Megami Tensei: Lucifer's Call, Grandia, Kagero: Deception II, Rayman, Silent Hill, Tekken, Tekken 2, Tekken 3, Tony Hawk's Skateboarding): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
 - LSLib (Larian LSPK package, LSF resource and Osiris story layouts, ported): Copyright (c) Norbyte. Licensed under MIT.
 - enshrouded-game-editor (Enshrouded character file layout): Copyright (c) 2026 SergeiRomanovi4. Licensed under MIT.
@@ -785,6 +796,7 @@ Copyright notices of the projects above whose code or tables were used:
 - GDSaveEditor (Geometry Dash icon counts): Copyright (c) 2026 Hung. Licensed under MIT.
 - ac6-save-checker (Armored Core VI save container, sections and mission list): Copyright (c) 2026 AC6 Save Checker Contributors. Licensed under MIT.
 - ac6sl2tool (Armored Core VI save key and checksums): Copyright (c) 2024 WarpZephyr. Licensed under MIT.
+- Marathon (Sonic the Hedgehog (2006) save layout): Copyright (c) 2022 HyperBE32, Copyright (c) 2022 Knuxfan24, Copyright (c) 2020 David Korth, Copyright (c) 2020 Radfordhound. Licensed under MIT.
 - melvor (Melvor Idle 2 save layout): Copyright (c) 2026 Matt Thompson (aevv). Licensed under MIT.
 - scrapmechanicSavEdit (Scrap Mechanic container layout): Copyright (c) 2026 adamvirtualspace-lab. Licensed under MIT.
 - SMSurvivalCustom (Scrap Mechanic item ids and names): Copyright (c) 2026 Namelessys. Licensed under MIT.

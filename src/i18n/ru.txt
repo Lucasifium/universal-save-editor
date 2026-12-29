@@ -72178,8 +72178,8 @@ release_state.txt and the other state files from the game's dialogic saves folde
 Coins (chapter 2)
 = Монеты (глава 2)
 
-progressdata.json from the game's save folder. Levels finished, stars and plush toys. Close the game first.
-= progressdata.json из папки сохранений игры. Пройденные уровни, звёзды и плюшевые игрушки. Сначала закройте игру.
+progressdata.json from the game's save folder. Levels finished and plush toys. Close the game first.
+= progressdata.json из папки сохранений игры. Пройденные уровни и плюшевые игрушки. Сначала закройте игру.
 
 Plush toys
 = Плюшевые игрушки
@@ -76898,6 +76898,384 @@ Game screen: money and items
 Game screen: toilet paper and premium coins
 = Экран игры: туалетная бумага и премиум-монеты
 
+A save from an emulator or a dump of your own console.
+= Сохранение из эмулятора или снятое с вашей собственной консоли.
+
+Extra stage 1 unlocked
+= Дополнительный уровень 1 открыт
+
+Extra stage 2 unlocked
+= Дополнительный уровень 2 открыт
+
+99Vidas mode unlocked
+= Режим 99Vidas открыт
+
+Punch combo
+= Комбо кулаками
+
+Kick combo
+= Комбо ногами
+
+Punch blitz
+= Шквал кулаков
+
+Kick blitz
+= Шквал ударов ногами
+
+A Dreamcast memory card save (.vms or .dci). You can change the money.
+= Сохранение с карты памяти Dreamcast (.vms или .dci). Можно изменить деньги.
+
+A save taken off the console unlocked. Items are shown by their number, and only those you own are listed.
+= Сохранение, снятое с консоли без шифрования. Предметы показаны по номерам, и в списке только те, что у вас есть.
+
+A save taken off the console unlocked. The level follows the experience and is only shown.
+= Сохранение, снятое с консоли без шифрования. Уровень зависит от опыта и только показывается.
+
+A save taken off the console unlocked. You can change the Cole.
+= Сохранение, снятое с консоли без шифрования. Можно изменить число коулов.
+
+A decrypted profile1.dat. Weapons fill the slots from Weapon 1 with no gaps.
+= Расшифрованный profile1.dat. Оружие занимает ячейки начиная с первой, без пропусков.
+
+A Dreamcast memory card save (.vms or .dci). An item set to 0 leaves the bag, and any other item can be added.
+= Сохранение с карты памяти Dreamcast (.vms или .dci). Предмет с числом 0 исчезает из сумки, а любой другой можно добавить.
+
+Game screen: the stars and the favorite mark of every minigame
+= Экран игры: звёзды и отметка избранного для каждой мини-игры
+
+Game screen: XP, every character's unlock and attack upgrades, the unlocked stages, and the lives and continues of the run in progress
+= Экран игры: опыт, открытие и улучшения атак каждого персонажа, открытые уровни, а также жизни и продолжения текущего прохождения
+
+Game screen: funds and the quantity of every item you own
+= Экран игры: средства и количество каждого имеющегося предмета
+
+Game screen: Cole, and each character's experience, stats and friendship
+= Экран игры: коулы, а также опыт, характеристики и дружба каждого персонажа
+
+Game screen: Cole
+= Экран игры: коулы
+
+Game screen: Cole, and each character's experience and stats
+= Экран игры: коулы, а также опыт и характеристики каждого персонажа
+
+Game screen: health, max health and Whimsical Stars, and each weapon's type, level, energy and ammo
+= Экран игры: здоровье, максимум здоровья и Whimsical Stars, а также тип, уровень, энергия и боеприпасы каждого оружия
+
+Game screen: gold, every character's level, stats, magic and equipment, items, crew, the ship's cannons and accessories, and super moves
+= Экран игры: золото, уровень, характеристики, магия и снаряжение каждого персонажа, предметы, экипаж, пушки и аксессуары корабля и суперприёмы
+
+Medals, sound and ranking. Close the emulator first.
+= Медали, звук и рейтинг. Сначала закройте эмулятор.
+
+save0.dat to save2.dat, one file per slot. E-tickets, health, paint, thinner and sketches. Close the emulator first.
+= От save0.dat до save2.dat, один файл на слот. E-билеты, здоровье, краска, растворитель и эскизы. Сначала закройте эмулятор.
+
+autosave.lcgolsave. Levels, weapons, artifacts and relics. What is equipped can't be taken away. Close the game first.
+= autosave.lcgolsave. Уровни, оружие, артефакты и реликвии. Экипированное нельзя отобрать. Сначала закройте игру.
+
+Game screen: the cleared planets and medals of the normal and expert games, sound options and the ranking
+= Экран игры: пройденные планеты и медали обычного и экспертного режимов, настройки звука и рейтинг
+
+Game screen: e-tickets, health, paint, thinner and sketches
+= Экран игры: e-билеты, здоровье, краска, растворитель и эскизы
+
+Game screen: levels, weapons, artifacts and relics
+= Экран игры: уровни, оружие, артефакты и реликвии
+
+Planets
+= Планеты
+
+Expert cleared
+= Пройдено (эксперт)
+
+Expert medal
+= Медаль (эксперт)
+
+Voice volume
+= Громкость голосов
+
+1st copy
+= 1-й экземпляр
+
+2nd copy
+= 2-й экземпляр
+
+Steam\\userdata\\<id>\\35150\\remote (older installs: 35130)
+= Steam\\userdata\\<id>\\35150\\remote (старые установки: 35130)
+
+save0.dat to save2.dat (one file per slot)
+= от save0.dat до save2.dat (один файл на слот)
+
+save.bin from the game's save folder. Vehicles, cups and online points. Close the emulator first.
+= save.bin из папки сохранений игры. Машины, кубки и очки онлайн-гонок. Сначала закройте эмулятор.
+
+Subsonic
+= Subsonic
+
+Supersonic
+= Supersonic
+
+Hypersonic
+= Hypersonic
+
+The file DictStr from the game's save folder. The skins of every fighter. Close the emulator first.
+= Файл DictStr из папки сохранений игры. Облики каждого бойца. Сначала закройте эмулятор.
+
+Skin 1
+= Облик 1
+
+Skin 2
+= Облик 2
+
+Skin 3
+= Облик 3
+
+Skin 4
+= Облик 4
+
+The decrypted game0 (one file per save). Gil, crystal points, items, atmaliths and materials.
+= Расшифрованный game0 (по файлу на сохранение). Гилы, очки кристаллов, предметы, атмалиты и материалы.
+
+Crystal Points
+= Очки кристаллов
+
+Sets every material to 99, the most the game keeps of each.
+= Ставит 99 каждого материала: больше игра не хранит.
+
+Sets every material to 999, the most the game keeps of each.
+= Ставит 999 каждого материала: больше игра не хранит.
+
+Atmaliths
+= Атмалиты
+
+The file progession from the game's save folder. The puzzle pieces found on every track. Close the emulator first.
+= Файл progession из папки сохранений игры. Найденные детали пазла на каждой трассе. Сначала закройте эмулятор.
+
+Puzzle piece 1
+= Деталь пазла 1
+
+Puzzle piece 2
+= Деталь пазла 2
+
+Puzzle piece 3
+= Деталь пазла 3
+
+A .vms or .dci file from a Dreamcast memory card. Cash, lives, health and ammo of each saved game. Close the emulator first.
+= Файл .vms или .dci с карты памяти Dreamcast. Деньги, жизни, здоровье и патроны каждого сохранения. Сначала закройте эмулятор.
+
+data0001.bin and the files beside it, from a decrypted save. Precious gems, open mining sites and the volumes.
+= data0001.bin и файлы рядом из расшифрованного сохранения. Драгоценные камни, открытые шахты и громкость.
+
+Mining sites
+= Шахты
+
+A .vms or .dci file from a Dreamcast memory card. The player's bankroll. Close the emulator first.
+= Файл .vms или .dci с карты памяти Dreamcast. Деньги игрока. Сначала закройте эмулятор.
+
+Bankroll
+= Банкролл
+
+Cents
+= Центы
+
+zmha.bin from the game's save folder. Rupees, characters and materials. Close the emulator first.
+= zmha.bin из папки сохранений игры. Рупии, персонажи и материалы. Сначала закройте эмулятор.
+
+The decrypted zmha.bin of version 1.6 of the game. Rupees, characters and materials.
+= Расшифрованный zmha.bin версии игры 1.6. Рупии, персонажи и материалы.
+
+APP.BIN from the game's save folder. Rupees, characters, materials and the item cards of the adventure maps. Close the emulator first.
+= APP.BIN из папки сохранений игры. Рупии, персонажи, материалы и карточки предметов карт приключений. Сначала закройте эмулятор.
+
+Adventure Map
+= Карта приключений
+
+Master Quest Map
+= Карта Master Quest
+
+Twilight Map
+= Карта Twilight
+
+Termina Map
+= Карта Термины
+
+STATE from the save's folder. The experience points Cole can spend on powers. Close the emulator first.
+= STATE из папки сохранения. Очки опыта, которые Коул может потратить на способности. Сначала закройте эмулятор.
+
+The file SaveData from the game's save folder. Story mode, the Lost Chapter and party mode. Close the emulator first.
+= Файл SaveData из папки сохранений игры. Режим истории, «Потерянная глава» и режим вечеринки. Сначала закройте эмулятор.
+
+Beat Points
+= Beat Points
+
+Story mode completed
+= Режим истории пройден
+
+Lost Chapter completed
+= «Потерянная глава» пройдена
+
+Party mode unlocked
+= Режим вечеринки открыт
+
+data0000.bin and the files beside it, from a decrypted save. The supplies of your base.
+= data0000.bin и файлы рядом из расшифрованного сохранения. Запасы вашей базы.
+
+Bauxite
+= Бокситы
+
+Instant construction
+= Мгновенная постройка
+
+Instant repair
+= Мгновенный ремонт
+
+Development material
+= Материал для разработки
+
+Improvement material
+= Материал для улучшения
+
+Furniture coins
+= Мебельные монеты
+
+Strategy points
+= Очки стратегии
+
+Kingdom Hearts HD 1.5+2.5 ReMIX (PlayStation 4): one save slot of the file, the same save as the PlayStation 2 Final Mix. Pick another slot from the archive's list.
+= Kingdom Hearts HD 1.5+2.5 ReMIX (PlayStation 4): один слот файла, то же сохранение, что и Final Mix на PlayStation 2. Другой слот выберите в списке архива.
+
+Game screen: vehicles, the cups of every league and online points
+= Экран игры: машины, кубки каждой лиги и очки онлайн-гонок
+
+Game screen: the four skins of every fighter
+= Экран игры: четыре облика каждого бойца
+
+Game screen: gil, crystal points, items, atmaliths and all 310 materials with a Max crafting materials button
+= Экран игры: гилы, очки кристаллов, предметы, атмалиты и все 310 материалов с кнопкой «Максимум материалов для крафта»
+
+Game screen: the puzzle pieces found on every track
+= Экран игры: найденные детали пазла на каждой трассе
+
+Game screen: cash, lives, health and ammo of each saved game
+= Экран игры: деньги, жизни, здоровье и патроны каждого сохранения
+
+Game screen: precious gems, open mining sites and volumes
+= Экран игры: драгоценные камни, открытые шахты и громкость
+
+Game screen: which scenes are unlocked, on hard as well, and the high scores
+= Экран игры: открытые сцены, в том числе на высокой сложности, и рекорды
+
+Game screen: a player's bankroll
+= Экран игры: деньги игрока
+
+Game screen: rupees, every character's level and experience, all materials with a Max crafting materials button, and the item cards of the four adventure maps
+= Экран игры: рупии, уровень и опыт каждого персонажа, все материалы с кнопкой «Максимум материалов для крафта» и карточки предметов четырёх карт приключений
+
+Cemu keeps it in mlc01\\usr\\save\\00050000, in a folder for the game and one for each user
+= Cemu хранит его в mlc01\\usr\\save\\00050000, в папке игры и отдельной папке для каждого пользователя
+
+Game screen: rupees, the level and experience of all 29 characters, and all 102 materials with a Max crafting materials button
+= Экран игры: рупии, уровень и опыт всех 29 персонажей и все 102 материала с кнопкой «Максимум материалов для крафта»
+
+Game screen: rupees, the level and experience of all 29 characters, and all 102 materials with a Max crafting materials button (saves of version 1.6)
+= Экран игры: рупии, уровень и опыт всех 29 персонажей и все 102 материала с кнопкой «Максимум материалов для крафта» (сохранения версии 1.6)
+
+Game screen: experience points to spend on powers
+= Экран игры: очки опыта для покупки способностей
+
+Game screen: story mode, the Lost Chapter and party mode
+= Экран игры: режим истории, «Потерянная глава» и режим вечеринки
+
+Game screen: fuel, ammunition, steel, bauxite and the construction, repair, development and improvement materials
+= Экран игры: топливо, боеприпасы, сталь, бокситы и материалы для постройки, ремонта, разработки и улучшения
+
+Game screen: munny, difficulty, magic levels, party members and the stock of every item in each save slot of Kingdom Hearts Final Mix and Kingdom Hearts II Final Mix
+= Экран игры: манни, сложность, уровни магии, члены отряда и количество каждого предмета в каждом слоте Kingdom Hearts Final Mix и Kingdom Hearts II Final Mix
+
+SAVE0.DAT (every slot in one file)
+= SAVE0.DAT (все слоты в одном файле)
+
+save.bin (title id 01009510001CA000)
+= save.bin (ID игры 01009510001CA000)
+
+DictStr (title id 01002F600C684000)
+= DictStr (ID игры 01002F600C684000)
+
+zmha.bin (title id 0100AE00096EA000)
+= zmha.bin (ID игры 0100AE00096EA000)
+
+SaveData (title id 0100830008426000)
+= SaveData (ID игры 0100830008426000)
+
+game0 and up
+= game0 и далее
+
+data0001.bin and up
+= data0001.bin и далее
+
+data0000.bin and up
+= data0000.bin и далее
+
+Game screen: the player's name, the campaign difficulty, and the best score and number of plays of every mission
+= Экран игры: имя игрока, сложность кампании, лучший счёт и число прохождений каждой миссии
+
+Game screen: money, the driver's name, and the scores of every event
+= Экран игры: деньги, имя водителя и очки каждого события
+
+Game screen: gold, and the experience, health and attributes of the hero and every companion
+= Экран игры: золото, а также опыт, здоровье и характеристики героя и каждого спутника
+
+Game screen: money, items, and every character's health and magic
+= Экран игры: деньги, предметы, а также здоровье и магия каждого персонажа
+
+The player file in Documents\\Battlestations-Pacific\\save. IJN missions are the Japanese campaign, USN missions the American one. Close the game first.
+= Файл player из Documents\\Battlestations-Pacific\\save. Миссии IJN относятся к японской кампании, USN к американской. Сначала закройте игру.
+
+0000000N.prfl in Documents\\My Games\\Clutch\\profiles. Close the game first.
+= 0000000N.prfl из Documents\\My Games\\Clutch\\profiles. Сначала закройте игру.
+
+slot0_<number> in Steam\\userdata\\<account>\\325600\\remote. Close the game first.
+= slot0_<number> из Steam\\userdata\\<account>\\325600\\remote. Сначала закройте игру.
+
+saveNN.pak in the game's save folder. The money and items of the party you are playing, and everyone's health and magic. Close the game first.
+= saveNN.pak из папки сохранений игры. Деньги и предметы отряда, за который вы играете, а также здоровье и магия всех персонажей. Сначала закройте игру.
+
+Judgment
+= Рассудительность
+
+Other parties
+= Другие отряды
+
+party {0}
+= отряд {0}
+
+Facility materials
+= Материалы для построек
+
+Weapon materials
+= Материалы для оружия
+
+Weapon compatibility
+= Совместимость с оружием
+
+Dive
+= Пикирование
+
+Shadow Sprint
+= Теневой рывок
+
+save.dat in Documents\\TecmoKoei\\Dynasty Warriors 8\\Savedata. Close the game first.
+= save.dat из Documents\\TecmoKoei\\Dynasty Warriors 8\\Savedata. Сначала закройте игру.
+
+Close the emulator first. Health is in eighths of a heart, so 24 is three hearts. Only the first file is shown. The save is kept twice in the file; both copies and the file's check are written.
+= Сначала закройте эмулятор. Здоровье считается в восьмых долях сердца, так что 24 — это три сердца. Показан только первый файл. Сохранение хранится в файле дважды; записываются обе копии и контрольная сумма файла.
+
+An emulator's 8 KiB .sav save. The first file: hearts, magic, rupees, bombs and arrows, the sword, shield, tunic and the items.
+= Сохранение .sav эмулятора размером 8 КиБ. Первый файл: сердца, магия, рупии, бомбы и стрелы, меч, щит, туника и предметы.
+
+Game screen: hearts, magic, rupees, bombs, arrows and items of the first file
+= Экран игры: сердца, магия, рупии, бомбы, стрелы и предметы первого файла
+
 Ankhs
 = Анкхи
 
@@ -77224,3 +77602,902 @@ Defense IV
 
 Speed IV
 = IV скорости
+
+The capsules have the names that the save gives them.
+= Капсулы названы так, как в самом сохранении.
+
+Game screen: each slot's health and which data capsules you have collected
+= Экран игры: здоровье в каждом слоте и собранные капсулы данных
+
+Game screen: health and energy
+= Экран игры: здоровье и энергия
+
+Health and ammo of a saved game. The save numbers its kinds of ammo and does not name them. Close the game first.
+= Здоровье и боеприпасы из сохранённой игры. Виды боеприпасов в сохранении обозначены номерами, без названий. Сначала закройте игру.
+
+Health, armor and ammo of a saved game. The save numbers its kinds of ammo and does not name them. Close the game first.
+= Здоровье, броня и боеприпасы из сохранённой игры. Виды боеприпасов в сохранении обозначены номерами, без названий. Сначала закройте игру.
+
+Health and ammo of a saved game. Close the game first.
+= Здоровье и боеприпасы из сохранённой игры. Сначала закройте игру.
+
+Health, armor and ammo of a saved game. Close the game first.
+= Здоровье, броня и боеприпасы из сохранённой игры. Сначала закройте игру.
+
+Health and energy of a saved game. Close the game first.
+= Здоровье и энергия из сохранённой игры. Сначала закройте игру.
+
+Ammo type 1
+= Боеприпасы, тип 1
+
+Ammo type 7
+= Боеприпасы, тип 7
+
+Ammo type 8
+= Боеприпасы, тип 8
+
+Ammo type 9
+= Боеприпасы, тип 9
+
+Ammo type 10
+= Боеприпасы, тип 10
+
+Ammo type 11
+= Боеприпасы, тип 11
+
+Ammo type 12
+= Боеприпасы, тип 12
+
+Ammo type 13
+= Боеприпасы, тип 13
+
+Ammo type 14
+= Боеприпасы, тип 14
+
+Ammo type 15
+= Боеприпасы, тип 15
+
+Ammo type 16
+= Боеприпасы, тип 16
+
+Ammo type 17
+= Боеприпасы, тип 17
+
+Ammo type 18
+= Боеприпасы, тип 18
+
+Ammo type 19
+= Боеприпасы, тип 19
+
+Ammo type 20
+= Боеприпасы, тип 20
+
+Laser cannon
+= Лазерная пушка
+
+Bullgut
+= Bullgut
+
+Juggernaut
+= Джаггернаут
+
+Shredder
+= Шреддер
+
+Energy grenades
+= Энергетические гранаты
+
+Kato grenades
+= Гранаты Като
+
+MAC-10
+= MAC-10
+
+TOW launcher
+= Пусковая установка TOW
+
+HK MP5SD with silencer
+= HK MP5SD с глушителем
+
+Karabiner 98k with scope
+= Karabiner 98k с оптическим прицелом
+
+M4 with scope
+= M4 с оптическим прицелом
+
+Shotgun shells (8-round gun)
+= Патроны для дробовика (оружие на 8 патронов)
+
+Shotgun shells (10-round gun)
+= Патроны для дробовика (оружие на 10 патронов)
+
+Shotgun shells (20-round gun)
+= Патроны для дробовика (оружие на 20 патронов)
+
+KQ6SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= KQ6SG.000 и далее в папке самой игры. Счёт и предметы при себе. Сначала закройте игру.
+
+LB2SG.000 and up in the game's folder. Items carried. Close the game first.
+= LB2SG.000 и далее в папке самой игры. Предметы при себе. Сначала закройте игру.
+
+LSL5SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= LSL5SG.000 и далее в папке самой игры. Счёт и предметы при себе. Сначала закройте игру.
+
+LSL6SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= LSL6SG.000 и далее в папке самой игры. Счёт и предметы при себе. Сначала закройте игру.
+
+SQ4SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= SQ4SG.000 и далее в папке самой игры. Счёт и предметы при себе. Сначала закройте игру.
+
+SQ5SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= SQ5SG.000 и далее в папке самой игры. Счёт и предметы при себе. Сначала закройте игру.
+
+_saveslot<n>_autosave.bundle from Documents\\Telltale Games\\<the game>. What happened in each episode, yes or no. Close the game first.
+= _saveslot<n>_autosave.bundle из Documents\Telltale Games\<игра>. Что произошло в каждом эпизоде: да или нет. Сначала закройте игру.
+
+_saveslot<n>_autosave.bundle from Documents\\Telltale Games\\<the game>. What happened in each episode, yes or no, and the items carried. Close the game first.
+= _saveslot<n>_autosave.bundle из Documents\Telltale Games\<игра>. Что произошло в каждом эпизоде: да или нет, и предметы при себе. Сначала закройте игру.
+
+_saveslot<n>_autosave.bundle from Documents\\Telltale Games\\<the game>. Fiona's money, the items she carries, and what happened in each episode. Close the game first.
+= _saveslot<n>_autosave.bundle из Documents\Telltale Games\<игра>. Деньги Фионы, предметы при ней и что произошло в каждом эпизоде. Сначала закройте игру.
+
+Game screen: what happened in each episode
+= Экран игры: что произошло в каждом эпизоде
+
+Game screen: what happened in each episode, and the items carried
+= Экран игры: что произошло в каждом эпизоде и предметы при себе
+
+Game screen: Fiona's money and items, and what happened in each episode
+= Экран игры: деньги и предметы Фионы и что произошло в каждом эпизоде
+
+Game screen: timber, clay, metal and knowledge points of every player
+= Экран игры: древесина, глина, металл и очки знаний каждого игрока
+
+<name>.txt from AppData\\LocalLow\\Wield Interactive\\The Fertile Crescent\\Saves. Timber, clay, metal and knowledge points of every player. Close the game first.
+= <name>.txt из AppData\LocalLow\Wield Interactive\The Fertile Crescent\Saves. Древесина, глина, металл и очки знаний каждого игрока. Сначала закройте игру.
+
+Episode 4
+= Эпизод 4
+
+Episode 5
+= Эпизод 5
+
+Episode 7
+= Эпизод 7
+
+Season One
+= Первый сезон
+
+400 Days
+= 400 Days
+
+Happened
+= Произошло
+
+Timber
+= Древесина
+
+Knowledge points
+= Очки знаний
+
+Fiona
+= Фиона
+
+# src/fmt/pc/naruto_storm.rs
+
+storm3.s or storm3trilogy.S from Steam\userdata\<account>\234670\remote. Your Ryo. Close the game first.
+= storm3.s или storm3trilogy.S из Steam\userdata\<account>\234670\remote. Ваши рё. Сначала закройте игру.
+
+stormr.s from Steam\userdata\<account>\272510\remote. Your Ryo and medals. Close the game first.
+= stormr.s из Steam\userdata\<account>\272510\remote. Ваши рё и медали. Сначала закройте игру.
+
+Game screen: Ryo
+= Экран игры: рё
+
+Game screen: Ryo and medals
+= Экран игры: рё и медали
+
+Game screen: JC Denton's credits, skill points and bioelectric energy
+= Экран игры: кредиты, очки навыков и биоэлектрическая энергия JC Denton
+
+Boulders cleared
+= Убранные валуны
+
+Factor Points
+= Очки фактора
+
+Has a bomb
+= Есть бомба
+
+Item number
+= Номер предмета
+
+Little sisters
+= Младшие сёстры
+
+Madness (100 = 1%)
+= Безумие (100 = 1%)
+
+Paragon level
+= Уровень парагона
+
+Red Balloons
+= Красные шары
+
+World 1 east
+= Мир 1, восток
+
+World 1 south
+= Мир 1, юг
+
+account.dat from a save copied off the console. Normal, Hardcore and seasonal heroes share their currencies in groups of their own. Close the emulator first.
+= account.dat из сохранения, скопированного с консоли. У обычных, героических и сезонных персонажей общая валюта в своих группах. Сначала закройте эмулятор.
+
+Group 1
+= Группа 1
+
+Group 2
+= Группа 2
+
+Group 3
+= Группа 3
+
+Group 4
+= Группа 4
+
+Key 1
+= Ключ 1
+
+Key 2
+= Ключ 2
+
+Key 3
+= Ключ 3
+
+0000.bin and the other numbered saves
+= 0000.bin и остальные сохранения с номерами
+
+1-10
+= 1-10
+
+1-2
+= 1-2
+
+1-3
+= 1-3
+
+1-4
+= 1-4
+
+1-5
+= 1-5
+
+1-6
+= 1-6
+
+1-7
+= 1-7
+
+1-8
+= 1-8
+
+1-9
+= 1-9
+
+2-1
+= 2-1
+
+2-2
+= 2-2
+
+2-3
+= 2-3
+
+2-4
+= 2-4
+
+2-5
+= 2-5
+
+2-6
+= 2-6
+
+2-7
+= 2-7
+
+2-8
+= 2-8
+
+3-1
+= 3-1
+
+3-2
+= 3-2
+
+3-3
+= 3-3
+
+3-4
+= 3-4
+
+3-5
+= 3-5
+
+3-6
+= 3-6
+
+3-7
+= 3-7
+
+3-8
+= 3-8
+
+4-1
+= 4-1
+
+4-2
+= 4-2
+
+4-3
+= 4-3
+
+4-4
+= 4-4
+
+4-5
+= 4-5
+
+4-6
+= 4-6
+
+4-7
+= 4-7
+
+4-8
+= 4-8
+
+A decrypted PS4 save, or shadPS4\\user\\savedata\\1\\<CUSA id>
+= Расшифрованное сохранение PS4 или shadPS4\\user\\savedata\\1\\<CUSA ID>
+
+Charlotta
+= Charlotta
+
+Faria
+= Faria
+
+Game screen: bananas, Banana Coins and red balloons
+= Экран игры: бананы, банановые монеты и красные шары
+
+Game screen: cash and nitro of each player, the experience of every car, the cars you own and the keys found on each track
+= Экран игры: деньги и нитро каждого игрока, опыт каждой машины, ваши машины и ключи, найденные на каждой трассе
+
+Game screen: coins, and how many of each thing the backpack and storage hold
+= Экран игры: монеты и количество каждой вещи в рюкзаке и хранилище
+
+Game screen: each character's level, experience, current HP and SP, the eight stats and mana
+= Экран игры: уровень, опыт, текущие HP и SP, восемь характеристик и мана каждого персонажа
+
+Game screen: essence, the level, experience and stats of all four fighters, materials and food
+= Экран игры: эссенция, уровень, опыт и характеристики всех четырёх бойцов, материалы и еда
+
+Game screen: gilt, health and wrath potions, and the points in every skill Death has learned, for every slot
+= Экран игры: золото, зелья здоровья и гнева и очки каждого навыка, изученного Смертью, для каждого слота
+
+Game screen: gold, Blood Shards, crafting materials and Greater Rift Keystones, apart for normal, Hardcore and seasonal heroes
+= Экран игры: золото, кровавые осколки, материалы для ремесла и ключи великих порталов, отдельно для обычных, героических и сезонных персонажей
+
+Game screen: gold, madness, every character's experience and Factor Points, the bonds, and the growth, fullness and madness of the little sisters
+= Экран игры: золото, безумие, опыт и очки фактора каждого персонажа, узы, а также рост, сытость и безумие младших сестёр
+
+Game screen: gold, the bank, casino tokens, mini medals, and the level, experience and stats of all six characters
+= Экран игры: золото, банк, фишки казино, мини-медали, а также уровень, опыт и характеристики всех шести персонажей
+
+Game screen: money, stamina, the date, the things in the bag, and the affection and stress of your animals
+= Экран игры: деньги, выносливость, дата, вещи в сумке, а также привязанность и стресс животных
+
+Game screen: the builder's HP, attack and defence, and how many of each thing the bag and the chest hold
+= Экран игры: HP, атака и защита строителя и количество каждой вещи в сумке и сундуке
+
+Game screen: the open levels, the level you are on, the boulders cleared and the play time of every slot
+= Экран игры: открытые уровни, текущий уровень, убранные валуны и время игры каждого слота
+
+Game screen: yen, party memory, the ABI, CAM and personality of the party's Digimon, and the items you own
+= Экран игры: иены, память группы, ABI, CAM и характер дигимонов в группе и ваши предметы
+
+Karikaro
+= Karikaro
+
+Laponette
+= Laponette
+
+Minessa
+= Minessa
+
+Slot 1: Skills
+= Слот 1: Навыки
+
+Slot 2: Skills
+= Слот 2: Навыки
+
+Slot 3: Skills
+= Слот 3: Навыки
+
+Slot 4: Skills
+= Слот 4: Навыки
+
+save.001 and up
+= save.001 и далее
+
+A PlayStation 2 roster, franchise or own team.
+= Состав, франшиза или своя команда с PlayStation 2.
+
+A PlayStation 2 roster or dynasty. The save keeps ratings from 0 to 31.
+= Состав или династия с PlayStation 2. Оценки в сохранении идут от 0 до 31.
+
+Throw accuracy
+= Точность паса
+
+Years pro
+= Лет в профессионалах
+
+Jersey number
+= Игровой номер
+
+Kick return
+= Возврат удара
+
+Kickers and punters
+= Кикеры и пантеры
+
+The PlayStation 2 save of a career. Hidden skaters are listed too.
+= Сохранение карьеры с PlayStation 2. Скрытые скейтеры тоже в списке.
+
+Strike
+= Удар
+
+Game screen: lives, Wumpa fruit, and the crystals, gems and relics of every level
+= Экран игры: жизни, фрукты вумпа, а также кристаллы, самоцветы и реликвии каждого уровня
+
+Game screen: the career's cash
+= Экран игры: деньги карьеры
+
+Game screen: every player's ratings, age, years pro, jersey number, height and weight in a roster, franchise or own team
+= Экран игры: оценки, возраст, годы в профессионалах, номер, рост и вес каждого игрока в составе, франшизе или своей команде
+
+Game screen: every player's ratings, year, jersey number, height and weight in a roster or dynasty
+= Экран игры: оценки, курс, номер, рост и вес каждого игрока в составе или династии
+
+Game screen: the money of the career, and every skater's stats and points to spend, hidden skaters included
+= Экран игры: деньги карьеры, характеристики и свободные очки каждого скейтера, включая скрытых
+
+Game screen: the level, stats, skill points and stat points of all 18 heroes
+= Экран игры: уровень, характеристики, очки навыков и очки характеристик всех 18 героев
+
+Weight (lb)
+= Вес (фунты)
+
+Game screen: items
+= Экран игры: предметы
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change items.
+= Сохранение PlayStation 2 на карте памяти или в отдельном файле. Можно изменить: предметы.
+
+Game screen: every officer's stats and points, weapon experience, items, gold, bodyguard points
+= Экран игры: характеристики и очки каждого офицера, опыт оружия, предметы, золото, очки телохранителей
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change every officer's stats and points, weapon experience, items, gold, bodyguard points.
+= Сохранение PlayStation 2 на карте памяти или в отдельном файле. Можно изменить: характеристики и очки каждого офицера, опыт оружия, предметы, золото, очки телохранителей.
+
+Game screen: items and stats of the officers you created
+= Экран игры: предметы, характеристики созданных офицеров
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change items and stats of the officers you created.
+= Сохранение PlayStation 2 на карте памяти или в отдельном файле. Можно изменить: предметы, характеристики созданных офицеров.
+
+Game screen: every officer's stats and points, items
+= Экран игры: характеристики и очки каждого офицера, предметы
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change every officer's stats and points, items.
+= Сохранение PlayStation 2 на карте памяти или в отдельном файле. Можно изменить: характеристики и очки каждого офицера, предметы.
+
+Game screen: money, samurai points, weapon stats, and items
+= Экран игры: деньги, очки самурая, характеристики оружия, предметы
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change money, samurai points, weapon stats, and items.
+= Сохранение PlayStation 2 на карте памяти или в отдельном файле. Можно изменить: деньги, очки самурая, характеристики оружия, предметы.
+
+Game screen: life and stats, tablets and scrolls
+= Экран игры: жизнь и характеристики, таблички и свитки
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change life and stats, tablets and scrolls.
+= Сохранение PlayStation 2 на карте памяти или в отдельном файле. Можно изменить: жизнь и характеристики, таблички и свитки.
+
+Game screen: gold, health, weapons and shields
+= Экран игры: золото, здоровье, оружие и щиты
+
+A PlayStation save, on a memory card or exported as a single file. You can change gold, health, weapons and shields.
+= Сохранение PlayStation на карте памяти или в отдельном файле. Можно изменить: золото, здоровье, оружие и щиты.
+
+Game screen: lives, coins, levels, clue bottles, vaults and time trials
+= Экран игры: жизни, монеты, уровни, бутылки с подсказками, сейфы и гонки на время
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change lives, coins, levels, clue bottles, vaults and time trials.
+= Сохранение PlayStation 2 на карте памяти или в отдельном файле. Можно изменить: жизни, монеты, уровни, бутылки с подсказками, сейфы и гонки на время.
+
+Game screen: coins, health and gadget power
+= Экран игры: монеты, здоровье и заряд устройств
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change coins, health and gadget power.
+= Сохранение PlayStation 2 на карте памяти или в отдельном файле. Можно изменить: монеты, здоровье и заряд устройств.
+
+Game screen: coins and challenges
+= Экран игры: монеты, испытания
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change coins and challenges.
+= Сохранение PlayStation 2 на карте памяти или в отдельном файле. Можно изменить: монеты, испытания.
+
+Game screen: gella, every character's level, experience, HP and MP, items
+= Экран игры: гелла, уровень, опыт, HP и MP каждого персонажа, предметы
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change gella, every character's level, experience, HP and MP, items.
+= Сохранение PlayStation 2 на карте памяти или в отдельном файле. Можно изменить: гелла, уровень, опыт, HP и MP каждого персонажа, предметы.
+
+Game screen: levels and mission ratings
+= Экран игры: уровни, оценки заданий
+
+A PlayStation save, on a memory card or exported as a single file. You can change levels and mission ratings.
+= Сохранение PlayStation на карте памяти или в отдельном файле. Можно изменить: уровни, оценки заданий.
+
+A PlayStation save, on a memory card or exported as a single file. You can change credits.
+= Сохранение PlayStation на карте памяти или в отдельном файле. Можно изменить: кредиты.
+
+Game screen: extras, cheats, and unlockables
+= Экран игры: дополнительные материалы, читы, открываемое содержимое
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change extras, cheats, and unlockables.
+= Сохранение PlayStation 2 на карте памяти или в отдельном файле. Можно изменить: дополнительные материалы, читы, открываемое содержимое.
+
+Game screen: money, every character's level, experience and stats, items, equipment, magic, mana eggs, skills, skill books
+= Экран игры: деньги, уровень, опыт и характеристики каждого персонажа, предметы, снаряжение, магия, яйца маны, навыки, книги навыков
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change money, every character's level, experience and stats, items, equipment, magic, mana eggs, skills, skill books.
+= Сохранение PlayStation 2 на карте памяти или в отдельном файле. Можно изменить: деньги, уровень, опыт и характеристики каждого персонажа, предметы, снаряжение, магия, яйца маны, навыки, книги навыков.
+
+Game screen: ammo of every sub-weapon and enemies defeated
+= Экран игры: боезапас всего дополнительного оружия, побеждённые враги
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change ammo of every sub-weapon and enemies defeated.
+= Сохранение PlayStation 2 на карте памяти или в отдельном файле. Можно изменить: боезапас всего дополнительного оружия, побеждённые враги.
+
+Game screen: gil, clan points, the clan's talents, every unit's level and stats, equipment
+= Экран игры: гилы, очки клана, таланты клана, уровень и характеристики каждого бойца, снаряжение
+
+The cartridge save, from an emulator. You can change gil, clan points, the clan's talents, every unit's level and stats, equipment.
+= Сохранение картриджа из эмулятора. Можно изменить: гилы, очки клана, таланты клана, уровень и характеристики каждого бойца, снаряжение.
+
+Game screen: gil, artifacts, materials, food, and designs
+= Экран игры: гилы, артефакты, материалы, еда, чертежи
+
+A GameCube save (.gci). You can change gil, artifacts, materials, food, and designs.
+= Сохранение GameCube (.gci). Можно изменить: гилы, артефакты, материалы, еда, чертежи.
+
+Game screen: money left to spend, the Crushing difficulty, ammo, and grenades
+= Экран игры: доступные деньги, сложность «Сокрушительная», патроны, гранаты
+
+USR-DATA from the save folder, as RPCS3 keeps it. You can change money left to spend, the Crushing difficulty, ammo, and grenades.
+= USR-DATA из папки сохранения, как его хранит RPCS3. Можно изменить: доступные деньги, сложность «Сокрушительная», патроны, гранаты.
+
+A Dreamcast save (.vms or .dci). You can change gold.
+= Сохранение Dreamcast (.vms или .dci). Можно изменить: золото.
+
+Game screen: health and VFX gauge, V-Boomerangs and bombs
+= Экран игры: здоровье и шкала VFX, V-бумеранги и бомбы
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change health and VFX gauge, V-Boomerangs and bombs.
+= Сохранение PlayStation 2 на карте памяти или в отдельном файле. Можно изменить: здоровье и шкала VFX, V-бумеранги и бомбы.
+
+Game screen: gold, attribute points, strength, intelligence, dexterity and stamina, health and mana
+= Экран игры: золото, очки характеристик, сила, интеллект, ловкость и выносливость, здоровье и мана
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change gold, attribute points, strength, intelligence, dexterity and stamina, health and mana.
+= Сохранение PlayStation 2 на карте памяти или в отдельном файле. Можно изменить: золото, очки характеристик, сила, интеллект, ловкость и выносливость, здоровье и мана.
+
+Bodyguards
+= Телохранители
+
+Created officers
+= Созданные офицеры
+
+Icol
+= Икол
+
+Max icol
+= Макс. икол
+
+Slide
+= Подкат
+
+Charging dash
+= Рывок с ударом
+
+Tablets and scrolls
+= Таблички и свитки
+
+Health in life bottles
+= Здоровье в сосудах жизни
+
+Room in life bottles
+= Объём сосудов жизни
+
+Weapons and shields
+= Оружие и щиты
+
+Lucky horseshoe
+= Счастливая подкова
+
+Time trials beaten
+= Пройденные гонки на время
+
+Clue bottles
+= Бутылки с подсказками
+
+Tide of Terror
+= Tide of Terror
+
+Sunset Snake Eyes
+= Sunset Snake Eyes
+
+Vicious Voodoo
+= Vicious Voodoo
+
+Fire in the Sky
+= Fire in the Sky
+
+The Cold Heart of Hate
+= The Cold Heart of Hate
+
+Gadget power
+= Заряд устройств
+
+Films
+= Ролики
+
+Models
+= Модели
+
+Renders
+= Рендеры
+
+Concept art
+= Концепт-арт
+
+Series links
+= Связи с сериалом
+
+Outtakes
+= Неудачные дубли
+
+Invincibility
+= Неуязвимость
+
+Full missiles
+= Полный запас ракет
+
+Wingman options
+= Настройки ведомых
+
+Unlockables
+= Открываемое содержимое
+
+Mana eggs
+= Яйца маны
+
+Skill books
+= Книги навыков
+
+INI
+= INI
+
+Special EXP
+= Опыт спецприёма
+
+Magic EXP
+= Опыт магии
+
+Skill EXP
+= Опыт навыка
+
+Special, magic and skill levels
+= Уровни спецприёмов, магии и навыков
+
+Jehuty
+= Джехути
+
+Current sub-weapon
+= Текущее дополнительное оружие
+
+Teamwork
+= Слаженность
+
+Slot 1: artifacts
+= Слот 1: артефакты
+
+Slot 1: designs
+= Слот 1: чертежи
+
+Slot 2: artifacts
+= Слот 2: артефакты
+
+Slot 2: designs
+= Слот 2: чертежи
+
+Slot 3: artifacts
+= Слот 3: артефакты
+
+Slot 3: designs
+= Слот 3: чертежи
+
+Slot 4: artifacts
+= Слот 4: артефакты
+
+Slot 4: designs
+= Слот 4: чертежи
+
+Crushing difficulty
+= Сложность «Сокрушительная»
+
+In hand
+= В руках
+
+Ammo of the weapon on the left
+= Патроны оружия слева
+
+Ammo of the weapon on the right
+= Патроны оружия справа
+
+Joe
+= Joe
+
+V-Boomerangs
+= V-бумеранги
+
+Take 2
+= Take 2
+
+VFX gauge
+= Шкала VFX
+
+Max VFX gauge
+= Макс. шкала VFX
+
+Pouch
+= Сумка
+
+Nationality
+= Национальность
+
+Last Story
+= Последняя история
+
+Sonic's story
+= История Соника
+
+Shadow's story
+= История Шэдоу
+
+Silver's story
+= История Сильвера
+
+Battle mode
+= Режим битвы
+
+Audio room
+= Аудиозал
+
+Sonic's upgrades
+= Улучшения Соника
+
+Shadow's upgrades
+= Улучшения Шэдоу
+
+Silver's upgrades
+= Улучшения Сильвера
+
+Light Dash
+= Light Dash
+
+Sliding
+= Скольжение
+
+Bound Jump
+= Bound Jump
+
+Homing Smash
+= Homing Smash
+
+White Gem
+= Белый самоцвет
+
+Sky Gem
+= Небесный самоцвет
+
+Rainbow Gem
+= Радужный самоцвет
+
+Chaos Boost level 1
+= Chaos Boost, уровень 1
+
+Chaos Boost level 2
+= Chaos Boost, уровень 2
+
+Chaos Boost level 3
+= Chaos Boost, уровень 3
+
+Hold Smash
+= Hold Smash
+
+Catch All
+= Catch All
+
+Psychoshock
+= Psychoshock
+
+Speed Up
+= Speed Up
+
+Unlocked (15)
+= Открыто (15)
+
+Unlocked (255)
+= Открыто (255)
+
+Combot
+= Комбот
+
+Game screen: zenny, the pouch and the item box
+= Экран игры: зенни, сумка и сундук с предметами
+
+Game screen: the 100 challenges
+= Экран игры: 100 испытаний
+
+Game screen: the lives and rings of each story, every upgrade, and the stories and extras unlocked
+= Экран игры: жизни и кольца каждой истории, все улучшения, открытые истории и дополнения
+
+Game screen: the unlocked characters and the theater
+= Экран игры: открытые персонажи и театр
+
+Game screen: gold, SP, the stats of Adol and everyone who joins him, and the level of every skill they know
+= Экран игры: золото, SP, характеристики Адола и всех его спутников, а также уровень каждого изученного навыка
+
+%APPDATA%\MarathonRecomp\save, where Marathon Recompiled keeps it; a save taken off the console opens too
+= %APPDATA%\MarathonRecomp\save, где его хранит Marathon Recompiled; сохранение с консоли тоже открывается
+
+Member 2
+= Участник 2
+
+Member 3
+= Участник 3
+
+Member 4
+= Участник 4
+
+Member 5
+= Участник 5
+
+Member 6
+= Участник 6
+
+Member 7
+= Участник 7
+
+Gold rings
+= Золотые кольца
+
+11
+= 11
+
+12
+= 12
+
+13
+= 13

@@ -1,0 +1,20 @@
+name = "Diablo III (Switch, PlayStation 4)"
+tab = "Currencies"
+accent = [170, 60, 40]
+kind = "Diablo III (console) save"
+markers = ["/Currencies/Gold"]
+subtitle = '''account.dat from a save copied off the console. Normal, Hardcore and seasonal heroes share their currencies in groups of their own. Close the emulator first.'''
+
+[[tables]]
+title = "Currencies"
+path = "/Currencies"
+cols = [["Group 1", "/Group 1"], ["Group 2", "/Group 2"], ["Group 3", "/Group 3"], ["Group 4", "/Group 4"]]
+
+[[sections]]
+title = "Paragon level"
+rows = [
+    ["Group 1", "/Paragon level/Group 1"],
+    ["Group 2", "/Paragon level/Group 2"],
+    ["Group 3", "/Paragon level/Group 3"],
+    ["Group 4", "/Paragon level/Group 4"],
+]

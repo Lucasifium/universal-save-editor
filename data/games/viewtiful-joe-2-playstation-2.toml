@@ -1,0 +1,24 @@
+name = "Viewtiful Joe 2 (PlayStation 2)"
+tab = "Joe"
+accent = [190, 50, 50]
+kind = "Viewtiful Joe 2 save"
+markers = ["/Slot 1/Joe/V-Boomerangs"]
+subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change health and VFX gauge, V-Boomerangs and bombs."
+tiles = [
+    ["V-Boomerangs", "/Slot 1/Joe/V-Boomerangs"],
+    ["Bombs", "/Slot 1/Joe/Bombs"],
+]
+
+[[sections]]
+title = "Joe"
+rows = [
+    ["V-Boomerangs", "/Slot 1/Joe/V-Boomerangs"],
+    ["Bombs", "/Slot 1/Joe/Bombs"],
+    ["Take 2", "/Slot 1/Joe/Take 2"],
+    ["Health", "/Slot 1/Joe/Health"],
+    ["Max health", "/Slot 1/Joe/Max health"],
+    ["VFX gauge", "/Slot 1/Joe/VFX gauge"],
+    ["Max VFX gauge", "/Slot 1/Joe/Max VFX gauge"],
+    ["Lives", "/Slot 1/Joe/Lives"],
+    ["V-Points", "/Slot 1/Joe/V-Points"],
+]

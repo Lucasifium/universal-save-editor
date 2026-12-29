@@ -2,7 +2,7 @@
 !size|1000
 !is|0|c0000000
 !le|4|u32|1|8|24
-!crc16|0|ffe|ffe|ffff
+!crc16arc|0|ffe|ffe|ffff
 @on|0=No|1=Yes
 Gallery>Glagnar's Human Rinds|4|u32|@on
 Gallery>Tri-Curious|c|u32|@on

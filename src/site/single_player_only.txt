@@ -41,6 +41,7 @@ Antimatter Dimensions
 ANTONBLAST
 Aquaria
 Arcanum: Of Steamworks and Magick Obscura
+Armored Core: Project Phantasma (PlayStation)
 Arx Fatalis
 Ash of Gods: Redemption
 Asterigos: Curse of the Stars
@@ -74,6 +75,7 @@ Batman: Arkham City
 Batman: Arkham Origins
 Battle Mages
 Battle Princess Madelyn
+Battlestar Galactica (PlayStation 2)
 Bayonetta
 Behind the Frame: The Finest Scenery
 Bayonetta 2 (Switch, Wii U)
@@ -144,6 +146,7 @@ Castlevania: Symphony of the Night (PlayStation)
 Cat Goes Fishing
 Cave Story+
 Celeste
+Champions of Norrath (PlayStation 2)
 Chaos Domain
 Chef: A Restaurant Tycoon Game
 Chernobylite
@@ -224,6 +227,7 @@ Destroy All Humans! 2 - Reprobed
 Detroit: Become Human
 Deus Ex: Human Revolution
 Deus Ex: Mankind Divided
+Deus Ex: The Conspiracy (PlayStation 2)
 Devil May Cry (PlayStation 2)
 Devil May Cry 3 (PlayStation 2)
 Devil May Cry 5
@@ -271,8 +275,12 @@ DuckTales: Remastered
 Duke of Alpha Centauri
 Dune (1992)
 Dynasty Warriors 3: Complete Edition Remastered
+Dynasty Warriors 3: Xtreme Legends (PlayStation 2)
 Dynasty Warriors 4 (PlayStation 2)
 Dynasty Warriors 4 Hyper
+Dynasty Warriors 4: Xtreme Legends (PlayStation 2)
+Dynasty Warriors 5: Empires (PlayStation 2)
+Dynasty Warriors 5: Xtreme Legends (PlayStation 2)
 Earthlock
 Duke Nukem Forever
 Dune II: The Building of a Dynasty
@@ -325,6 +333,7 @@ FEZ
 Filthy Lucre
 Final Fantasy (NES, emulator saves)
 Final Fantasy (PlayStation)
+Final Fantasy Crystal Chronicles (GameCube)
 Final Fantasy I & II: Dawn of Souls (GBA, emulator saves)
 Final Fantasy II (PlayStation)
 Final Fantasy IV Advance (GBA, emulator saves)
@@ -333,6 +342,7 @@ Final Fantasy IX (PlayStation)
 Final Fantasy Pixel Remaster (I-VI)
 Final Fantasy Resonance
 Final Fantasy Tactics (PlayStation)
+Final Fantasy Tactics A2: Grimoire of the Rift (DS, emulator saves)
 Final Fantasy Tactics Advance (GBA, emulator saves)
 Final Fantasy V (PlayStation)
 Final Fantasy VI (PlayStation)
@@ -415,6 +425,7 @@ Grand Theft Auto: Vice City - The Definitive Edition
 Grandia (PlayStation)
 Grandia HD Remaster
 Grandia II (PlayStation 2)
+Grandia III (PlayStation 2)
 Graveyard Keeper
 Gravity Circuit
 GreedFall
@@ -612,6 +623,8 @@ MechWarrior 5: Mercenaries
 Medal of Honor Frontline (GameCube)
 Medal of Honor: Allied Assault
 MediEvil II (PlayStation)
+Medal of Honor: Underground (PlayStation)
+MediEvil (PlayStation)
 Mega Man Battle Network (GBA, emulator saves)
 Mega Man Battle Network 2 (GBA, emulator saves)
 Mega Man Battle Network 3 (GBA, emulator saves)
@@ -830,6 +843,7 @@ Ruined King: A League of Legends Story
 Rumble Racing (PlayStation 2)
 Rune Classic
 Rune Factory 4 Special
+Rygar: The Legendary Adventure (PlayStation 2)
 République
 S.T.A.L.K.E.R.: Call of Pripyat
 S.T.A.L.K.E.R.: Clear Sky
@@ -886,6 +900,9 @@ Slay the Spire
 Sleeping Dogs: Definitive Edition
 Slime Rancher
 Slime Rancher 2
+Sly 2: Band of Thieves (PlayStation 2)
+Sly 3: Honor Among Thieves (PlayStation 2)
+Sly Cooper and the Thievius Raccoonus (PlayStation 2)
 Solasta: Crown of the Magister
 Solatorobo: Red the Hunter (Nintendo DS, emulator saves)
 Soleil (Genesis, emulator saves)
@@ -980,6 +997,7 @@ Tavern Master
 Tekken (PlayStation)
 Tekken 2 (PlayStation)
 Tekken 3 (PlayStation)
+Tekken 4 (PlayStation 2)
 Tekken 5 (PlayStation 2)
 Terminator Salvation
 Terminator: Resistance
@@ -1065,6 +1083,7 @@ This Is the Police
 This Is the Police 2
 Thymesia
 Timberborn
+Time Stalkers (Dreamcast)
 Tomb Raider (1996)
 Tomb Raider I-III Remastered
 Tomb Raider II
@@ -1109,6 +1128,7 @@ Ultima VIII: Pagan
 Ultimate Custom Night
 UFO: Extraterrestrials
 ULTRAKILL
+Uncharted 2: Among Thieves (PS3, emulator saves)
 Underrail
 Undertale
 Undertale Yellow
@@ -1121,6 +1141,7 @@ Vampire: The Masquerade - Bloodlines 2
 Vampire: The Masquerade - Redemption
 Vampyr
 Vandal Hearts II (PlayStation)
+Viewtiful Joe 2 (PlayStation 2)
 Virus: The Game
 Viewtiful Joe (GameCube and PlayStation 2)
 Void Bastards
@@ -1138,6 +1159,7 @@ WarioWare, Inc.: Mega Microgame$! (GBA, emulator saves)
 Warriors All-Stars
 Warriors Orochi
 Wasteland 2
+Way of the Samurai 2 (PlayStation 2)
 Way of the Samurai 4
 Weird West
 West of Loathing
@@ -1145,6 +1167,7 @@ while True: learn()
 Wild Arms (PlayStation)
 Wild Arms 2 (PlayStation)
 Wild Arms 4 (PlayStation 2)
+Wild Arms Alter Code: F (PlayStation 2)
 Wildcat Gun Machine
 Windbound
 Wizard of Legend
@@ -1235,7 +1258,7 @@ Ratchet & Clank: Going Commando (PlayStation 2)
 The Simpsons: Road Rage (PlayStation 2)
 The Incredible Hulk: Ultimate Destruction (PlayStation 2)
 Crash Tag Team Racing (PlayStation 2)
-Resident Evil Code: Veronica X (PlayStation 2)
+Resident Evil Code: Veronica X (PlayStation 2 and Dreamcast)
 TimeSplitters 2 (PlayStation 2)
 Kirby & The Amazing Mirror (GBA, emulator saves)
 Kirby: Nightmare in Dream Land (GBA, emulator saves)
@@ -1246,3 +1269,50 @@ New Super Mario Bros. Wii (Wii)
 Crash Bandicoot: Warped (PlayStation)
 Spyro the Dragon (PlayStation)
 Gravity Rush (PS Vita)
+Skies of Arcadia (Dreamcast)
+Blue Stinger (Dreamcast)
+AirForce Delta (Dreamcast)
+Atelier Totori (PS Vita, PlayStation 4)
+Atelier Meruru (PS Vita, PlayStation 4)
+Atelier Rorona (PS Vita, PlayStation 4)
+Atelier Ayesha Plus (PS Vita)
+Atelier Escha & Logy Plus (PS Vita)
+Battle Chasers: Nightwar (Switch)
+Cave Story 3D (3DS, decrypted saves)
+99Vidas (Switch)
+30-in-1 Game Collection: Vol. 2 (Switch)
+Aeon Flux (PlayStation 2)
+MotoGP 3 (PlayStation 2)
+Sonic the Hedgehog (2006) (Xbox 360)
+Ys Seven
+Hyrule Warriors (Wii U)
+Hyrule Warriors: Definitive Edition (Switch)
+Hyrule Warriors Legends (3DS, decrypted saves)
+Final Fantasy Explorers (3DS, decrypted saves)
+Grand Theft Auto 2 (Dreamcast)
+Hoyle Casino (Dreamcast)
+inFAMOUS (PS3, emulator saves)
+Gravity Rush 2 (PS4, decrypted saves)
+FAST RMX (Switch)
+Garfield Kart: Furious Racing (Switch)
+Fight of Gods (Switch)
+Just Shapes & Beats (Switch)
+Kantai Collection Kai (PS Vita)
+Kingdom Hearts HD 1.5+2.5 ReMIX (PS4, decrypted saves)
+Hotline Miami 2: Wrong Number (PS Vita)
+Dragon Quest VII (3DS, decrypted saves)
+Dragon Quest Builders (Switch)
+Dragon Star Varnir (PS4, decrypted saves)
+Ducati World (Dreamcast)
+Donkey Kong Country Returns 3D (3DS, decrypted saves)
+Donkey Kong Land (Game Boy, emulator saves)
+CRYSTAR (PS4, decrypted saves)
+Diablo III (Switch and PS4, decrypted saves)
+Darksiders II: Deathinitive Edition (Switch)
+Disgaea 1 Complete (Switch)
+Digimon Story: Cyber Sleuth (PS Vita)
+Cozy Grove (Switch)
+Cruis'n Blast (Switch)
+Doraemon Story of Seasons (PS4, decrypted saves)
+Crash Bandicoot: The Wrath of Cortex (PlayStation 2)
+Zone of the Enders (PlayStation 2)

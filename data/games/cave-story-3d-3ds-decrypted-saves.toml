@@ -1,0 +1,23 @@
+name = "Cave Story 3D (3DS, decrypted saves)"
+tab = "Player"
+accent = [200, 60, 50]
+kind = "Cave Story 3D save"
+markers = ["/Profile/Health"]
+subtitle = "A decrypted profile1.dat. Weapons fill the slots from Weapon 1 with no gaps."
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Health", "/Profile/Health"],
+    ["Max health", "/Profile/Max health"],
+    ["Whimsical stars", "/Profile/Whimsical stars"],
+    ["Stage number", "/Profile/Stage number"],
+    ["Equipment", "/Profile/Equipment"],
+    ["Items", "/Profile/Items"],
+]
+
+[[tables]]
+title = "Weapons"
+path = "/Profile/Weapons"
+name = []
+cols = [["Type", "/Type"], ["Level", "/Level"], ["Energy", "/Energy"], ["Ammo", "/Ammo"], ["Max ammo (0 = unlimited)", "/Max ammo (0 = unlimited)"]]

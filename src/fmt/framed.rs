@@ -29,6 +29,10 @@
 //! - CONSCRIPT: GameMaker's hexadecimal text of a list that holds one text, which is JSON.
 //! - InfraSpace: lines with the version, the map and the date, then JSON.
 //! - Xenonauts 2: see `xenonauts2`.
+//! - Cruis'n Blast: the version as a text, then a text with JSON and zeros up to a fixed file size.
+//! - Doraemon Story of Seasons: JSON with its size in front.
+//! - Cozy Grove on Switch: a list of the game's settings whose last one is JSON in Base64, with its
+//!   size in front and zeros up to a fixed file size.
 //! - Minecraft Dungeons on Switch: JSON with the end of a longer, older save left after it.
 
 use super::bytes::size_at;
@@ -93,6 +97,11 @@ pub enum Frame {
     Pathless(Arc<Vec<u8>>),
     /// The file size.
     PaddedText(usize),
+    /// The version in front of the text, and the file size.
+    VersionedText(Arc<Vec<u8>>, usize),
+    SizedJson,
+    /// Everything up to the JSON's size, and the file size.
+    SettingJson(Arc<Vec<u8>>, usize),
     /// The whole file, and where the file that was opened sits in it.
     SwitchBlob { file: Arc<Vec<u8>>, at: usize, len: usize },
     /// The whole file, and where the save's list of bytes sits in it.
@@ -137,6 +146,9 @@ impl Frame {
             Frame::Pathless(_) => "The Pathless save (SHA-1, zlib)",
             Frame::Plague(_) => "Base64 LZF",
             Frame::PaddedText(_) => "Text with its length, padded to a fixed size",
+            Frame::VersionedText(..) => "Text with its length, padded to a fixed size",
+            Frame::SizedJson => "JSON with its size in front",
+            Frame::SettingJson(..) => "Base64 JSON among the game's settings",
             Frame::SwitchBlob { .. } => "Switch save file holding the game's files",
             Frame::JsonLeftover(_) => "JSON with old bytes after it",
             Frame::FileList { .. } => "Switch save file holding the game's files",
@@ -153,6 +165,15 @@ pub fn open(d: &[u8]) -> Option<(Frame, Vec<u8>)> {
         return Some(found);
     }
     match d {
+        [4, b'0'..=b'9', b'.', ..] => {
+            let (Frame::PaddedText(size), text) = padded_text(&d[5..])? else { return None };
+            Some((Frame::VersionedText(Arc::new(d[..5].to_vec()), size + 5), text))
+        }
+        [_, _, _, _, b'{', b'"', b'm', b'P', b'l', b'a', b'y', b'e', b'r', b'"', ..] => {
+            let text = &d[4..];
+            (size_at(d, 0)? == text.len() && text.ends_with(b"}") && std::str::from_utf8(text).is_ok()).then(|| (Frame::SizedJson, text.to_vec()))
+        }
+        [0, _, _, 0, 0, 0, _, 0, _, b'C', b'G', b'_', ..] => setting_json(d),
         [b'{', b'"', b'b', b'o', b'n', b'u', b's', b'_', ..] => json_leftover(d),
         [b'{', b'"', b'v', b'e', b'r', b's', b'i', b'o', b'n', b'"', b':', ..] => match super::xenonauts2::open(d) {
             Some((front, world, rest)) => Some((Frame::Xenonauts2(Arc::new((front, rest))), world)),
@@ -210,6 +231,25 @@ pub fn pack(f: &Frame, d: &[u8]) -> Result<Vec<u8>, String> {
             out.extend_from_slice(d);
             // At least one zero stays after the text, which is how the file is told apart.
             if out.len() >= *size {
+                return Err("The save no longer fits in its file.".into());
+            }
+            out.resize(*size, 0);
+            Ok(out)
+        }
+        Frame::VersionedText(version, size) => {
+            let text = pack(&Frame::PaddedText(size.saturating_sub(version.len())), d)?;
+            Ok([&version[..], &text].concat())
+        }
+        Frame::SizedJson => {
+            let size = u32::try_from(d.len()).map_err(|_| "The save is too big")?;
+            Ok([&size.to_le_bytes()[..], d].concat())
+        }
+        Frame::SettingJson(front, size) => {
+            use base64::Engine;
+            let text = base64::engine::general_purpose::STANDARD.encode(d);
+            let long = u32::try_from(SETTING_JSON.len() + text.len()).map_err(|_| "The save is too big")?;
+            let mut out = [&front[..], &long.to_le_bytes(), SETTING_JSON, text.as_bytes()].concat();
+            if out.len() > *size {
                 return Err("The save no longer fits in its file.".into());
             }
             out.resize(*size, 0);
@@ -457,6 +497,19 @@ fn gamemaker_text(d: &[u8]) -> Option<Vec<u8>> {
     let text = list.strip_prefix(&GAMEMAKER_LIST)?;
     let json = text.get(4..).filter(|t| size_at(text, 0) == Some(t.len()))?;
     (json.starts_with(b"{\"") || json.starts_with(b"[{\"")).then(|| json.to_vec())
+}
+
+/// What Cozy Grove writes in front of the Base64 text.
+const SETTING_JSON: &[u8] = b"35x,";
+
+fn setting_json(d: &[u8]) -> Option<(Frame, Vec<u8>)> {
+    use base64::Engine;
+    let at = d.get(..d.len().min(4096))?.windows(SETTING_JSON.len()).position(|w| w == SETTING_JSON)?;
+    let front = at.checked_sub(4)?;
+    let end = at.checked_add(size_at(d, front)?)?;
+    let text = d.get(at + SETTING_JSON.len()..end)?;
+    let json = base64::engine::general_purpose::STANDARD.decode(text).ok()?;
+    (json.starts_with(b"{") && d[end..].iter().all(|&b| b == 0)).then(|| (Frame::SettingJson(Arc::new(d[..front].to_vec()), d.len()), json))
 }
 
 /// JSON, or a Base64 .NET message, written as one string in a file filled up with zeros.
@@ -844,6 +897,26 @@ fn drop_key_quotes(d: &[u8]) -> Vec<u8> {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn json_behind_a_version_a_size_or_the_settings() {
+        let json = br#"{"mPlayer":{"mMoney":100}}"#;
+        let sized = [&(json.len() as u32).to_le_bytes()[..], json].concat();
+        let mut versioned = [b"\x040.41", &[json.len() as u8][..], json].concat();
+        versioned.resize(100, 0);
+        let mut settings = b"\0\xAD\x01\0\0\0\x08\0\x03CG_ab`\0\0\x0035x,".to_vec();
+        settings[14] = 40;
+        settings.extend(b"eyJtUGxheWVyIjp7Im1Nb25leSI6MTAwfX0=");
+        settings.resize(100, 0);
+        for d in [&sized, &versioned, &settings] {
+            let (f, inner) = round(d);
+            assert_eq!((&inner[..], &pack(&f, &inner).unwrap()), (&json[..], d));
+            let more = pack(&f, br#"{"mPlayer":{"mMoney":9999999}}"#).unwrap();
+            assert_eq!(open(&more), Some((f, br#"{"mPlayer":{"mMoney":9999999}}"#.to_vec())));
+        }
+        assert!(pack(&open(&settings).unwrap().0, &[b' '; 200]).is_err());
+        assert!(open(&sized[..sized.len() - 1]).is_none_or(|(f, _)| f != Frame::SizedJson));
+    }
 
     fn round(d: &[u8]) -> (Frame, Vec<u8>) {
         let (f, inner) = open(d).expect("opens");

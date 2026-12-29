@@ -1,0 +1,15 @@
+name = "Garfield Kart: Furious Racing (Switch)"
+tab = "Tracks"
+accent = [240, 140, 30]
+kind = "Garfield Kart: Furious Racing save"
+markers = []
+subtitle = "The file progession from the game's save folder. The puzzle pieces found on every track. Close the emulator first."
+tiles = [
+    ["Coins", "/Garage/Coins"],
+]
+
+[[tables]]
+title = "Tracks"
+path = "/Tracks"
+name = []
+cols = [["Puzzle piece 1", "/Puzzle piece 1"], ["Puzzle piece 2", "/Puzzle piece 2"], ["Puzzle piece 3", "/Puzzle piece 3"]]

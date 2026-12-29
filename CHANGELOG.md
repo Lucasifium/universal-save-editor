@@ -2,6 +2,92 @@
 
 ## Unreleased
 
+- New game: Lara Croft and the Guardian of Light (levels, weapons, artifacts and relics).
+- New game: Dynasty Warriors 3: Xtreme Legends for the PlayStation 2 (items).
+- New game: Dynasty Warriors 4: Xtreme Legends for the PlayStation 2 (every officer's stats and points, weapon experience, items, gold, bodyguard points).
+- New game: Dynasty Warriors 5: Empires for the PlayStation 2 (items and stats of the officers you created).
+- New game: Dynasty Warriors 5: Xtreme Legends for the PlayStation 2 (every officer's stats and points, items).
+- New game: Way of the Samurai 2 for the PlayStation 2 (money, samurai points, weapon stats and items).
+- New game: Rygar: The Legendary Adventure for the PlayStation 2 (life and stats, tablets and scrolls).
+- New game: MediEvil for the PlayStation (gold, health, weapons and shields).
+- New game: Sly Cooper and the Thievius Raccoonus for the PlayStation 2 (lives, coins, levels, clue bottles, vaults and time trials).
+- New game: Sly 2: Band of Thieves for the PlayStation 2 (coins, health and gadget power).
+- New game: Sly 3: Honor Among Thieves for the PlayStation 2 (coins and challenges).
+- New game: Wild Arms Alter Code: F for the PlayStation 2 (gella, every character's level, experience, HP and MP, items).
+- New game: Medal of Honor: Underground for the PlayStation (levels and mission ratings).
+- New game: Armored Core: Project Phantasma for the PlayStation (credits).
+- New game: Battlestar Galactica for the PlayStation 2 (extras, cheats and unlockables).
+- New game: Grandia III for the PlayStation 2 (money, every character's level, experience and stats, items, equipment, magic, mana eggs, skills, skill books).
+- New game: Zone of the Enders for the PlayStation 2 (ammo of every sub-weapon and enemies defeated).
+- New game: Final Fantasy Tactics A2: Grimoire of the Rift for the Nintendo DS (gil, clan points, the clan's talents, every unit's level and stats, equipment).
+- New game: Final Fantasy Crystal Chronicles for the GameCube (gil, artifacts, materials, food and designs).
+- New game: Uncharted 2: Among Thieves for the PlayStation 3 (money left to spend, the Crushing difficulty, ammo and grenades).
+- New game: Time Stalkers for the Dreamcast (gold).
+- New game: Viewtiful Joe 2 for the PlayStation 2 (health and VFX gauge, V-Boomerangs and bombs).
+- New game: Champions of Norrath for the PlayStation 2 (gold, attribute points, strength, intelligence, dexterity and stamina, health and mana).
+- New screen: Star Fox 64 for the Nintendo 64 (planets, medals and sound options).
+- New screen: Disney Epic Mickey for the Wii (e-tickets, health, paint, thinner and sketches).
+- New console game: Hyrule Warriors (rupees, characters, materials and adventure map items).
+- New console game: Hyrule Warriors: Definitive Edition (rupees, characters and materials).
+- New console game: Hyrule Warriors Legends (rupees, characters and materials).
+- New console game: Final Fantasy Explorers (gil, crystal points, items, atmaliths and materials).
+- New console game: Grand Theft Auto 2 on the Dreamcast (cash, lives, health and ammo).
+- New console game: Hoyle Casino on the Dreamcast (bankroll).
+- New console game: inFAMOUS (experience points).
+- New console game: Gravity Rush 2 (precious gems and mining sites).
+- New console game: FAST RMX (vehicles, cups and online points).
+- New console game: Garfield Kart: Furious Racing on the Switch (puzzle pieces).
+- New console game: Fight of Gods (skins).
+- New console game: Just Shapes & Beats (story, Lost Chapter and party mode).
+- New console game: Kantai Collection Kai (supplies).
+- New console game: Kingdom Hearts HD 1.5+2.5 ReMIX on the PS4 (Kingdom Hearts and Kingdom Hearts II).
+- New console game: Hotline Miami 2: Wrong Number on the PS Vita (scenes and high scores).
+- New game: Battlestations: Pacific (difficulty, and the best score of every mission).
+- New game: Clutch (money).
+- New game: Sword Coast Legends (gold, and the experience, health and attributes of the hero and companions).
+- New game: Wind Fantasy 2 aLIVE (money, items, health and magic).
+- Dynasty Warriors 8: Xtreme Legends: saves of another PC release open too.
+- New game: The Legend of Zelda: A Link to the Past & Four Swords for Game Boy Advance (hearts, magic, rupees, bombs, arrows and items).
+- New game: Tales from the Borderlands (Fiona's money and items, and what happened in each episode).
+- New game: The Wolf Among Us (what happened in each episode).
+- New game: Batman: The Telltale Series (what happened in each episode).
+- New game: Minecraft: Story Mode (what happened in each episode).
+- New game: Minecraft: Story Mode - Season Two (what happened in each episode).
+- New game: The Walking Dead: Season Two (what happened in each episode, and the items carried).
+- New game: TFC: The Fertile Crescent (timber, clay, metal and knowledge points of every player).
+- New game: King's Quest VI: Heir Today, Gone Tomorrow (score and items carried).
+- New game: Laura Bow in The Dagger of Amon Ra (items carried).
+- New game: Leisure Suit Larry 5: Passionate Patti Does a Little Undercover Work (score and items carried).
+- New game: Leisure Suit Larry 6: Shape Up or Slip Out! (score and items carried).
+- New game: Space Quest IV: Roger Wilco and the Time Rippers (score and items carried).
+- New game: Space Quest V: The Next Mutation (score and items carried).
+- Gabriel Knight: Sins of the Fathers: saves of the first 1993 release open too.
+- New game: Aliens versus Predator 2 (health, armor and ammo).
+- New game: Aliens versus Predator 2: Primal Hunt (health, armor and ammo).
+- New game: Armed Forces Corp. (health and ammo).
+- New game: Army Ranger: Mogadishu (health and ammo).
+- New game: Battlestrike: Shadow of Stalingrad (health and ammo).
+- New game: CTU: Marine Sharpshooter (health and ammo).
+- New game: Code of Honor 2: Conspiracy Island (health and ammo).
+- New game: Contract J.A.C.K. (health, armor and ammo).
+- New game: Die Hard: Nakatomi Plaza (health and ammo).
+- New game: Elite Forces: Navy SEALs (health and ammo).
+- New game: Elite Forces: Navy SEALs - Weapons of Mass Destruction (health and ammo).
+- New game: Marine Sharpshooter II: Jungle Warfare (health and ammo).
+- New game: Mob Enforcer (health, armor and ammo).
+- New game: NINA: Agent Chronicles (health, armor and ammo).
+- New game: No One Lives Forever (health, armor and ammo).
+- New game: No One Lives Forever 2: A Spy in H.A.R.M.'s Way (health, armor and ammo).
+- New game: Operation Thunderstorm (health and ammo).
+- New game: Shogo: Mobile Armor Division (health, armor and ammo).
+- New game: TRON 2.0 (health and energy).
+- New game: Terrorist Takedown 2: US Navy SEALs (health and ammo).
+- New game: Terrorist Takedown 3 (health and ammo).
+- New game: The Royal Marines Commando (health and ammo).
+- New game: Vietnam 2: Special Assignment (health, armor and ammo).
+- New game: Vietnam: Black Ops (health and ammo).
+- New game: Wolfschanze 2 (health and ammo).
+- New game: World War II Sniper: Call to Victory (health and ammo).
 - Quake II RTX saves open in the Quake II screen.
 - Eye of the Beholder saves open after the party has been put in another order.
 - New screen: Pokémon Conquest for the Nintendo DS (every warrior's Pokémon: species, link experience and IVs).
@@ -39,6 +125,8 @@
 - New screen: Lands of Lore: The Throne of Chaos (hit points, magic, skill levels and experience of the party).
 - New screen: Eye of the Beholder II: The Legend of Darkmoon (hit points, food, level, experience, attributes and alignment of every character).
 - New screen: Moria (gold, experience, hit points, mana and attributes).
+- New game: Naruto Shippuden: Ultimate Ninja Storm 3 Full Burst (Ryo).
+- New game: Naruto Shippuden: Ultimate Ninja Storm Revolution (Ryo and medals).
 - New game: Aporia: Beyond the Valley (the energy of the vial).
 - New game: Codename: Iceman (score and carried items).
 - New game: Commander Keen: Invasion of the Vorticons (lives, ammo, score, ship parts and finished levels).
@@ -63,6 +151,41 @@
 - Hexen: saves of the first release open too.
 - The Legend of Kyrandia: Book One: the DOS game's own saves open too, with the inventory to edit.
 - Jagged Alliance 2: Unfinished Business saves open too.
+- New screen: Skies of Arcadia for the Dreamcast (gold, stats, magic, equipment, items, crew and the ship).
+- New screen: Blue Stinger for the Dreamcast (money).
+- New screen: AirForce Delta for the Dreamcast (money).
+- New screen: Atelier Totori for the PS Vita and PlayStation 4 (Cole, and each character's experience, stats and friendship).
+- New screen: Atelier Meruru for the PS Vita and PlayStation 4 (Cole, and each character's experience, stats and friendship).
+- New screen: Atelier Rorona for the PS Vita and PlayStation 4 (Cole, and each character's experience and stats).
+- New screen: Atelier Ayesha Plus for the PS Vita (Cole, and each character's experience, stats and friendship).
+- New screen: Atelier Escha & Logy Plus for the PS Vita (Cole).
+- New screen: A.O.T.: Wings of Freedom for the PS Vita (funds and items).
+- New screen: Battle Chasers: Nightwar for the Switch (gold).
+- New screen: Cave Story 3D for the 3DS (health, Whimsical Stars and weapons).
+- .hack: saves with more than 9,999,999 GP open too.
+- Resident Evil Code: Veronica X: the Dreamcast version's saves open too.
+- New screen: 99Vidas for the Switch (XP, characters and their upgrades, stages, lives and continues).
+- New screen: 30-in-1 Game Collection: Vol. 2 for the Switch (stars and favorites).
+- New screen: Aeon Flux for the PlayStation 2 (health and data capsules).
+- New screen: Dragon Quest VII for the Nintendo 3DS (gold, the bank, casino tokens, mini medals, and the level, experience and stats of all six characters).
+- New screen: Dragon Quest Builders for the Switch (the builder's HP, attack and defence, and how many of each thing the bag and the chest hold).
+- New screen: Dragon Star Varnir for the PlayStation 4 (gold, madness, every character's experience and Factor Points, the bonds, and the growth, fullness and madness of the little sisters).
+- New screen: Ducati World for the Dreamcast (credits).
+- New screen: Donkey Kong Country Returns 3D for the Nintendo 3DS (bananas, Banana Coins and red balloons).
+- New screen: Donkey Kong Land for the Game Boy (the open levels, the level you are on, the boulders cleared and the play time of every slot).
+- New screen: CRYSTAR for the PlayStation 4 (essence, the level, experience and stats of all four fighters, materials and food).
+- New screen: Diablo III for the Switch and PlayStation 4 (gold, Blood Shards, crafting materials and Greater Rift Keystones, apart for normal, Hardcore and seasonal heroes).
+- New screen: Darksiders II: Deathinitive Edition for the Switch (gilt, health and wrath potions, and the points in every skill Death has learned, for every slot).
+- New screen: Disgaea 1 Complete for the Switch (each character's level, experience, current HP and SP, the eight stats and mana).
+- New screen: Digimon Story: Cyber Sleuth for the PS Vita (yen, party memory, the ABI, CAM and personality of the party's Digimon, and the items you own).
+- New screen: Cozy Grove for the Switch (coins, and how many of each thing the backpack and storage hold).
+- New screen: Cruis'n Blast for the Switch (cash and nitro of each player, the experience of every car, the cars you own and the keys found on each track).
+- New screen: Doraemon Story of Seasons for the PlayStation 4 (money, stamina, the date, the things in the bag, and the affection and stress of your animals).
+- New game: Ys Seven (gold, SP, stats and skill levels).
+- New screen: Sonic the Hedgehog (2006) for the Xbox 360 and Marathon Recompiled (lives, rings, upgrades and unlocks).
+- New screen: Monster Hunter for the PlayStation 2 (zenny, the pouch and the item box).
+- New screen: Tekken 4 for the PlayStation 2 (unlocked characters and the theater).
+- New screen: MotoGP 3 for the PlayStation 2 (the 100 challenges).
 - New screen: Mortal Kombat: Deadly Alliance for the PlayStation 2 (koins, Konquest missions done, wins and losses).
 - New screen: Tactics Ogre for the PlayStation (money, every unit's level and stats).
 - New screen: Super Mario Advance 4: Super Mario Bros. 3 for the Game Boy Advance (lives, coins and items).
@@ -90,6 +213,7 @@
 - New screen: Tales of Legendia for the PlayStation 2 (money, every character's level and stats).
 - New screen: Burnout Dominator for the PlayStation 2 (points and medals).
 - New screen: Burnout 3: Takedown for the PlayStation 2 (points, medals and races with each car).
+- New screen: Deus Ex: The Conspiracy for the PlayStation 2 (credits, skill points and bioelectric energy).
 - New screen: Black for the PlayStation 2 (unlocked missions, kills and headshots).
 - New screen: Tales of Destiny for the PlayStation (money, every character's level and stats).
 - New screen: Alundra for the PlayStation (money, life and magic, gear).
@@ -203,9 +327,16 @@
 - Sinner: Sacrifice for Redemption: a screen for souls and times finished.
 - New games: America's 10 Most Wanted, Assassin's Creed II, FlatOut, Little Big Adventure, Mad Trax, Neon Inferno, Prison Simulator, The Journeyman Project and Wizardry: Crusaders of the Dark Savant (with Wizardry Gold).
 - New game: Between the Stars (credits).
+- New game: Crash Bandicoot: The Wrath of Cortex for the PlayStation 2 (lives, fruit, crystals, gems and relics).
+- New game: Def Jam: Fight for NY for the PlayStation 2 (money and development points).
+- New game: Fight Night Round 3 for the PlayStation 2 (cash).
+- New game: Madden NFL 2005 to 09 for the PlayStation 2 (player ratings).
+- New game: NCAA Football 06 and 07 for the PlayStation 2 (player ratings).
 - New game: Sheltered (supplies and family stats).
 - New game: Spider-Man 2 (2004) (health and hero points).
 - New game: The Darkest Tales (experience, skills and unlocks).
+- New game: Tony Hawk's Pro Skater 4 for the PlayStation 2 (cash, stats and points to spend).
+- New game: X-Men Legends II: Rise of Apocalypse for the PlayStation 2 (levels, stats and points of all heroes).
 - New screen: King's Quest III: To Heir Is Human (score and everything Gwydion carries).
 - New screen: The Black Cauldron (score and everything Taran carries).
 - New screen: Bloodhound (health, armor, demon energy and ammo).

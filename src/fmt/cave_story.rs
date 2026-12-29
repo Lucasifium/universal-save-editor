@@ -1,6 +1,7 @@
 //! Cave Story `Profile.dat`: the freeware release keeps one 0x604-byte profile; Cave Story+
 //! (PC) keeps three 0x620-byte slots at the start of a 0x20020-byte file (the rest holds
-//! settings and records and is left alone). Nothing is checksummed.
+//! settings and records and is left alone). Cave Story 3D (`profile1.dat`...) keeps the freeware's
+//! profile in a file of 0x628 bytes, with the date behind it. Nothing is checksummed.
 //!
 //! Profile layout as read by doukutsu-rs (MIT, `src/game/profile.rs`): magic "Do041220",
 //! stage 0x08, max health (u16) 0x1C, Whimsical Stars 0x1E, health 0x20, current weapon 0x24,
@@ -14,8 +15,10 @@ use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Cave Story save";
 pub const PLUS_KIND: &str = "Cave Story+ save";
+pub const THREE_D_KIND: &str = "Cave Story 3D save";
 const MAGIC: &[u8] = b"Do041220";
 const FREEWARE: usize = 0x604;
+const THREE_D: usize = 0x628;
 const PLUS: usize = 0x20020;
 const SLOT: usize = 0x620;
 
@@ -39,7 +42,7 @@ const EQUIPMENT: [&str; 9] =
 
 fn slots(d: &[u8]) -> Vec<usize> {
     match d.len() {
-        FREEWARE => vec![0],
+        FREEWARE | THREE_D => vec![0],
         PLUS => (0..3).map(|i| i * SLOT).filter(|&o| d[o..o + 8] == *MAGIC).collect(),
         _ => vec![],
     }
@@ -94,7 +97,11 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.ranged(&p("Ammo"), at + 16, Kind::U32, 0, 999);
         }
     }
-    Ok(b.finish(if plus { PLUS_KIND } else { KIND }, Checksum::None).with_note(
+    Ok(b.finish(match d.len() {
+        PLUS => PLUS_KIND,
+        THREE_D => THREE_D_KIND,
+        _ => KIND,
+    }, Checksum::None).with_note(
         crate::i18n::tx("Close the game first. Weapons fill the slots from Weapon 1 with no gaps: to add one, pick its type in the first empty slot and set Level to 1."),
     ))
 }
@@ -147,6 +154,13 @@ mod tests {
         let doc = parse(&f).unwrap();
         assert_eq!(doc.view.pointer("/Profile/Health"), Some(&Value::from(3)));
         assert!(doc.view.pointer("/Profile/Difficulty").is_none());
+
+        let mut three = [&profile()[..], b"\0\0\0\0\0\0\0\0"].concat();
+        three[0x604..0x60E].copy_from_slice(b"04/12/2014");
+        let mut doc = parse(&three).unwrap();
+        doc.set("/Profile/Health", Value::from(40)).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert_eq!((out.len(), out[0x20], &out[0x604..]), (THREE_D, 40, &three[0x604..]));
 
         let mut spur = f.clone();
         spur[0x38] = 13;

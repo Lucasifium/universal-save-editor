@@ -183,8 +183,10 @@ const FUTURAMA_TEXT: usize = 0x44;
 const FUTURAMA_LINES: [&str; 7] = ["Lives=", "Health=", "Ammo=0|", "Ammo=1|", "Ammo=2|", "Ammo=3|", "Ammo=4|"];
 
 fn futurama_text(d: &[u8]) -> Option<&str> {
-    let ok = d.len() == FUTURAMA_LEN && d[FUTURAMA_TEXT..].starts_with(b"Level=Level") && le16(d, FUTURAMA_LEN - 2) == crc16_arc(0xFFFF, &d[..FUTURAMA_LEN - 2]);
-    let text = d.get(FUTURAMA_TEXT..FUTURAMA_TEXT.checked_add(le32(d, FUTURAMA_TEXT - 4) as usize)?).filter(|_| ok)?;
+    if d.len() != FUTURAMA_LEN || !d[FUTURAMA_TEXT..].starts_with(b"Level=Level") || le16(d, FUTURAMA_LEN - 2) != crc16_arc(0xFFFF, &d[..FUTURAMA_LEN - 2]) {
+        return None;
+    }
+    let text = d.get(FUTURAMA_TEXT..FUTURAMA_TEXT.checked_add(le32(d, FUTURAMA_TEXT - 4) as usize)?)?;
     std::str::from_utf8(text).ok()
 }
 
@@ -288,6 +290,15 @@ mod tests {
             }
         }
         d
+    }
+
+    #[test]
+    fn short_files_are_refused() {
+        for head in [&b"TADG\x01\0\0\0\x14\0\0\0\0\0\0\0RDEL\0\0\0\0\0\0\0\0"[..], &[1; 32], &[0; 32]] {
+            for n in 0..head.len() {
+                assert!(LAYOUTS.iter().chain(crate::fmt::disc_games::LAYOUTS).all(|l| !l.looks(&head[..n])), "{n}");
+            }
+        }
     }
 
     #[test]

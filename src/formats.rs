@@ -350,6 +350,12 @@ pub enum Layer {
     Wreckfest,
     /// Tale of Immortal `.cache`: gzip with a key added to every byte.
     TaleOfImmortal,
+    /// Clutch: Lua text in a zlib stream with two scrambled bytes.
+    Clutch(fmt::clutch::Packed),
+    /// Battlestations: Pacific: Lua text in pieces of zlib data.
+    BattlestationsPacific(fmt::battlestations_pacific::Packed),
+    /// Sword Coast Legends: JSON XORed with a repeating key.
+    SwordCoast,
     /// JSON with bare `Infinity` / `NaN` numbers (Unity and .NET writers).
     NonFinite,
     /// Bloodstained: Ritual of the Night: GVAS XORed with a counter key stream.
@@ -360,6 +366,8 @@ pub enum Layer {
     Payday2 { plain: Arc<Vec<u8>> },
     /// Hyper Light Drifter: hex header, then base64 of a JSON text with a trailing NUL.
     HyperLightDrifter { head: Arc<Vec<u8>>, json: Arc<Vec<u8>> },
+    /// 99Vidas: base64 of JSON with 44 taken off every character. The file as it was read.
+    NinetyNineVidas(Arc<Vec<u8>>),
     /// Don't Starve: `KLEI     1D`, base64, a 16-byte header and a zlib stream of Lua text.
     DontStarve,
     /// Geometry Dash `.dat`: XOR 11, URL-safe base64, gzip; the original file is kept for its gzip header.
@@ -690,11 +698,15 @@ impl Layer {
             Layer::PotionCraft => "Potion Craft save encryption".into(),
             Layer::Wreckfest => "Wreckfest block compression".into(),
             Layer::TaleOfImmortal => "Tale of Immortal key".into(),
+            Layer::Clutch(_) => "Clutch profile (zlib)".into(),
+            Layer::BattlestationsPacific(_) => "Battlestations: Pacific save (zlib)".into(),
+            Layer::SwordCoast => "Sword Coast Legends key".into(),
             Layer::NonFinite => "JSON with Infinity / NaN numbers".into(),
             Layer::Bloodstained(_) => "Bloodstained save obfuscation".into(),
             Layer::Wwz { .. } => "World War Z save encryption".into(),
             Layer::Payday2 { .. } => "PAYDAY 2 save encryption and blocks".into(),
             Layer::HyperLightDrifter { .. } => "Hyper Light Drifter header and base64".into(),
+            Layer::NinetyNineVidas(_) => "99Vidas scrambled text".into(),
             Layer::DontStarve => "Don't Starve save (base64, zlib)".into(),
             Layer::GeometryDash { .. } => "Geometry Dash save (XOR, base64, gzip)".into(),
             Layer::CrossCode { .. } => "CrossCode save encryption".into(),
@@ -1055,7 +1067,9 @@ fn decode_here(raw: &[u8], opts: &Options) -> Decoded {
     // collection's own codes decrypt or unpack them.
     if let Some(path) = &opts.path {
         let path = path.to_string_lossy();
-        if let Some(o) = crate::apollo::console::open(&path, raw) {
+        // Diablo III's account file has a reader that takes the packing off itself.
+        let patch = if fmt::diablo3::looks(raw) { None } else { crate::apollo::console::open(&path, raw) };
+        if let Some(o) = patch {
             ctx.hint = Some(if o.plain[..] == raw[..] {
                 crate::i18n::trf("{0} ({1}) save: its checksums are written again on save, with the codes from its Apollo patch file.", &[&o.title, &o.platform])
             } else if o.var.is_some() {
@@ -1695,7 +1709,10 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
             let c = fmt::ff16::chunk(png).ok_or("the save's picture has lost its save data")?;
             png_replace(png, &fmt::ff16::CHUNK, &fmt::ff16::repack_chunk(c, *entry, &data)?)?
         }
-        Layer::KhPng { png, entry, .. } => png_replace(png, &fmt::khpng::CHUNK, &fmt::khpng::repack(png, *entry, &data)?)?,
+        Layer::KhPng { png, entry, .. } => {
+            let archive = fmt::khpng::repack(png, *entry, &data)?;
+            if fmt::khpng::is_console(png) { archive } else { png_replace(png, &fmt::khpng::CHUNK, &archive)? }
+        }
         Layer::PngChunk { png, chunk } => png_replace(png, chunk, &compress(ZlibEncoder::new(Vec::new(), Compression::default()), &data)?.finish().map_err(io)?)?,
         Layer::FileBundle { files, name } => {
             let mut out = Vec::new();
@@ -1839,11 +1856,15 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::PotionCraft => fmt::potion::pack(&data)?,
         Layer::Wreckfest => fmt::wreckfest::pack(&data)?,
         Layer::TaleOfImmortal => fmt::tale_of_immortal::pack(&data),
+        Layer::Clutch(p) => fmt::clutch::close(p, &data),
+        Layer::BattlestationsPacific(p) => fmt::battlestations_pacific::close(p, &data),
+        Layer::SwordCoast => fmt::sword_coast::pack(&data),
         Layer::NonFinite => fmt::nonfinite::pack(&data)?,
         Layer::Bloodstained(around) => fmt::bloodstained::pack(&data, around),
         Layer::Wwz { seed } => fmt::wwz::pack(*seed, &data)?,
         Layer::Payday2 { plain } => fmt::payday2::pack(plain, &data)?,
         Layer::HyperLightDrifter { head, json } => fmt::hld::pack(head, json, &data),
+        Layer::NinetyNineVidas(original) => fmt::ninety_nine_vidas::pack(original, &data)?,
         Layer::DontStarve => fmt::dontstarve::pack(&data),
         Layer::GeometryDash { original } => fmt::geometrydash::pack(&data, original)?,
         Layer::CrossCode { original } => fmt::crosscode::pack(&data, original)?,
@@ -2166,8 +2187,8 @@ fn first_known<T>(saves: &[T], read: impl Fn(&T) -> Vec<u8>) -> Option<&T> {
 }
 
 fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)> {
-    // The reader unpacks the file and packs it again on its own.
-    if fmt::dark_envoy::looks(data) {
+    // These readers unpack the file and pack it again on their own.
+    if fmt::dark_envoy::looks(data) || fmt::diablo3::looks(data) || fmt::console_layouts::unpacks(data) {
         return None;
     }
     if let Some(o) = fmt::console_wrap::open(data, ctx.opts.zip_entry.as_deref()) {
@@ -3158,6 +3179,9 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     if let Some((head, json)) = fmt::hld::open(data) {
         return Some((Layer::HyperLightDrifter { head: Arc::new(head), json: Arc::new(json.clone()) }, json));
     }
+    if let Some(json) = fmt::ninety_nine_vidas::open(data) {
+        return Some((Layer::NinetyNineVidas(Arc::new(data.to_vec())), json));
+    }
     if let Some((plain, json)) = fmt::payday2::open(data) {
         return Some((Layer::Payday2 { plain: Arc::new(plain) }, json));
     }
@@ -3178,6 +3202,15 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     }
     if let Some(gzip) = fmt::tale_of_immortal::open(data) {
         return Some((Layer::TaleOfImmortal, gzip));
+    }
+    if let Some((p, text)) = fmt::clutch::open(data) {
+        return Some((Layer::Clutch(p), text));
+    }
+    if let Some((p, text)) = fmt::battlestations_pacific::open(data) {
+        return Some((Layer::BattlestationsPacific(p), text));
+    }
+    if let Some(json) = fmt::sword_coast::open(data) {
+        return Some((Layer::SwordCoast, json));
     }
     if let Some(plain) = fmt::crypto::fallout_shelter_decrypt(data) {
         return Some((Layer::FalloutShelter, plain));
@@ -3210,7 +3243,9 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
                 if names.len() > 1 {
                     ctx.zip_entries = names;
                 }
-                ctx.hint = Some(if fmt::khbbs::looks(&plain) {
+                ctx.hint = Some(if fmt::khpng::is_console(data) {
+                    tx("Kingdom Hearts HD 1.5+2.5 ReMIX (PlayStation 4): one save slot of the file, the same save as the PlayStation 2 Final Mix. Pick another slot from the archive's list.").into()
+                } else if fmt::khbbs::looks(&plain) {
                     tx("Kingdom Hearts HD 1.5+2.5 ReMIX (PC): one save slot of the file. Close the game first; pick another slot from the archive's list.").into()
                 } else {
                     tx("Kingdom Hearts HD 1.5+2.5 ReMIX (PC): one save slot of the file, the same save as the PlayStation 2 Final Mix. Close the game first; pick another slot from the archive's list.").into()

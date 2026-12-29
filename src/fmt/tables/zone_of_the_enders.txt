@@ -1,0 +1,18 @@
+!kind|Zone of the Enders save
+!size|d000
+!is|58|6b1f719f
+@weapons|1=Javelin|2=Geyser|3=Bounder|4=Phalanx|5=Halberd|6=Comet|7=Gauntlet|8=Sniper|9=Decoy|10=Mummy
+Jehuty>Current sub-weapon|2a|u16|@weapons
+Jehuty>Enemies defeated|46|u16|0..9999
+Jehuty>Times saved|48|u16|-
+Jehuty>Continues|4a|u16|-
+Ammo>Javelin|2e|u16|0..999
+Ammo>Geyser|30|u16|0..999
+Ammo>Bounder|32|u16|0..999
+Ammo>Phalanx|34|u16|-
+Ammo>Halberd|36|u16|0..999
+Ammo>Comet|38|u16|0..999
+Ammo>Gauntlet|3a|u16|0..999
+Ammo>Sniper|3c|u16|0..999
+Ammo>Decoy|3e|u16|0..999
+Ammo>Mummy|40|u16|0..999

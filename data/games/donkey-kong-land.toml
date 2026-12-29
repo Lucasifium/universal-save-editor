@@ -1,0 +1,174 @@
+name = "Donkey Kong Land"
+tab = "Levels"
+accent = [120, 140, 60]
+kind = "Donkey Kong Land save"
+markers = []
+subtitle = '''Close the emulator first.'''
+
+[[sections]]
+title = "Slot 1: General"
+rows = [
+    ["Current level", "/Slot 1/General/Current level"],
+    ["Furthest level", "/Slot 1/General/Furthest level"],
+    ["Hours played", "/Slot 1/General/Hours played"],
+    ["Minutes played", "/Slot 1/General/Minutes played"],
+    ["Has a bomb", "/Slot 1/General/Has a bomb"],
+]
+
+[[sections]]
+title = "Slot 1: Boulders cleared"
+rows = [
+    ["World 1 south", "/Slot 1/Boulders/World 1 south"],
+    ["World 1 east", "/Slot 1/Boulders/World 1 east"],
+    ["World 2", "/Slot 1/Boulders/World 2"],
+]
+
+[[sections]]
+title = "Slot 1: Open levels"
+rows = [
+    ["1-2", "/Slot 1/Open levels/1-2"],
+    ["1-3", "/Slot 1/Open levels/1-3"],
+    ["1-4", "/Slot 1/Open levels/1-4"],
+    ["1-5", "/Slot 1/Open levels/1-5"],
+    ["1-6", "/Slot 1/Open levels/1-6"],
+    ["1-7", "/Slot 1/Open levels/1-7"],
+    ["1-8", "/Slot 1/Open levels/1-8"],
+    ["1-9", "/Slot 1/Open levels/1-9"],
+    ["1-10", "/Slot 1/Open levels/1-10"],
+    ["2-1", "/Slot 1/Open levels/2-1"],
+    ["2-2", "/Slot 1/Open levels/2-2"],
+    ["2-3", "/Slot 1/Open levels/2-3"],
+    ["2-4", "/Slot 1/Open levels/2-4"],
+    ["2-5", "/Slot 1/Open levels/2-5"],
+    ["2-6", "/Slot 1/Open levels/2-6"],
+    ["2-7", "/Slot 1/Open levels/2-7"],
+    ["2-8", "/Slot 1/Open levels/2-8"],
+    ["3-1", "/Slot 1/Open levels/3-1"],
+    ["3-2", "/Slot 1/Open levels/3-2"],
+    ["3-3", "/Slot 1/Open levels/3-3"],
+    ["3-4", "/Slot 1/Open levels/3-4"],
+    ["3-5", "/Slot 1/Open levels/3-5"],
+    ["3-6", "/Slot 1/Open levels/3-6"],
+    ["3-7", "/Slot 1/Open levels/3-7"],
+    ["3-8", "/Slot 1/Open levels/3-8"],
+    ["4-1", "/Slot 1/Open levels/4-1"],
+    ["4-2", "/Slot 1/Open levels/4-2"],
+    ["4-3", "/Slot 1/Open levels/4-3"],
+    ["4-4", "/Slot 1/Open levels/4-4"],
+    ["4-5", "/Slot 1/Open levels/4-5"],
+    ["4-6", "/Slot 1/Open levels/4-6"],
+    ["4-7", "/Slot 1/Open levels/4-7"],
+    ["4-8", "/Slot 1/Open levels/4-8"],
+]
+
+[[sections]]
+title = "Slot 2: General"
+rows = [
+    ["Current level", "/Slot 2/General/Current level"],
+    ["Furthest level", "/Slot 2/General/Furthest level"],
+    ["Hours played", "/Slot 2/General/Hours played"],
+    ["Minutes played", "/Slot 2/General/Minutes played"],
+    ["Has a bomb", "/Slot 2/General/Has a bomb"],
+]
+
+[[sections]]
+title = "Slot 2: Boulders cleared"
+rows = [
+    ["World 1 south", "/Slot 2/Boulders/World 1 south"],
+    ["World 1 east", "/Slot 2/Boulders/World 1 east"],
+    ["World 2", "/Slot 2/Boulders/World 2"],
+]
+
+[[sections]]
+title = "Slot 2: Open levels"
+rows = [
+    ["1-2", "/Slot 2/Open levels/1-2"],
+    ["1-3", "/Slot 2/Open levels/1-3"],
+    ["1-4", "/Slot 2/Open levels/1-4"],
+    ["1-5", "/Slot 2/Open levels/1-5"],
+    ["1-6", "/Slot 2/Open levels/1-6"],
+    ["1-7", "/Slot 2/Open levels/1-7"],
+    ["1-8", "/Slot 2/Open levels/1-8"],
+    ["1-9", "/Slot 2/Open levels/1-9"],
+    ["1-10", "/Slot 2/Open levels/1-10"],
+    ["2-1", "/Slot 2/Open levels/2-1"],
+    ["2-2", "/Slot 2/Open levels/2-2"],
+    ["2-3", "/Slot 2/Open levels/2-3"],
+    ["2-4", "/Slot 2/Open levels/2-4"],
+    ["2-5", "/Slot 2/Open levels/2-5"],
+    ["2-6", "/Slot 2/Open levels/2-6"],
+    ["2-7", "/Slot 2/Open levels/2-7"],
+    ["2-8", "/Slot 2/Open levels/2-8"],
+    ["3-1", "/Slot 2/Open levels/3-1"],
+    ["3-2", "/Slot 2/Open levels/3-2"],
+    ["3-3", "/Slot 2/Open levels/3-3"],
+    ["3-4", "/Slot 2/Open levels/3-4"],
+    ["3-5", "/Slot 2/Open levels/3-5"],
+    ["3-6", "/Slot 2/Open levels/3-6"],
+    ["3-7", "/Slot 2/Open levels/3-7"],
+    ["3-8", "/Slot 2/Open levels/3-8"],
+    ["4-1", "/Slot 2/Open levels/4-1"],
+    ["4-2", "/Slot 2/Open levels/4-2"],
+    ["4-3", "/Slot 2/Open levels/4-3"],
+    ["4-4", "/Slot 2/Open levels/4-4"],
+    ["4-5", "/Slot 2/Open levels/4-5"],
+    ["4-6", "/Slot 2/Open levels/4-6"],
+    ["4-7", "/Slot 2/Open levels/4-7"],
+    ["4-8", "/Slot 2/Open levels/4-8"],
+]
+
+[[sections]]
+title = "Slot 3: General"
+rows = [
+    ["Current level", "/Slot 3/General/Current level"],
+    ["Furthest level", "/Slot 3/General/Furthest level"],
+    ["Hours played", "/Slot 3/General/Hours played"],
+    ["Minutes played", "/Slot 3/General/Minutes played"],
+    ["Has a bomb", "/Slot 3/General/Has a bomb"],
+]
+
+[[sections]]
+title = "Slot 3: Boulders cleared"
+rows = [
+    ["World 1 south", "/Slot 3/Boulders/World 1 south"],
+    ["World 1 east", "/Slot 3/Boulders/World 1 east"],
+    ["World 2", "/Slot 3/Boulders/World 2"],
+]
+
+[[sections]]
+title = "Slot 3: Open levels"
+rows = [
+    ["1-2", "/Slot 3/Open levels/1-2"],
+    ["1-3", "/Slot 3/Open levels/1-3"],
+    ["1-4", "/Slot 3/Open levels/1-4"],
+    ["1-5", "/Slot 3/Open levels/1-5"],
+    ["1-6", "/Slot 3/Open levels/1-6"],
+    ["1-7", "/Slot 3/Open levels/1-7"],
+    ["1-8", "/Slot 3/Open levels/1-8"],
+    ["1-9", "/Slot 3/Open levels/1-9"],
+    ["1-10", "/Slot 3/Open levels/1-10"],
+    ["2-1", "/Slot 3/Open levels/2-1"],
+    ["2-2", "/Slot 3/Open levels/2-2"],
+    ["2-3", "/Slot 3/Open levels/2-3"],
+    ["2-4", "/Slot 3/Open levels/2-4"],
+    ["2-5", "/Slot 3/Open levels/2-5"],
+    ["2-6", "/Slot 3/Open levels/2-6"],
+    ["2-7", "/Slot 3/Open levels/2-7"],
+    ["2-8", "/Slot 3/Open levels/2-8"],
+    ["3-1", "/Slot 3/Open levels/3-1"],
+    ["3-2", "/Slot 3/Open levels/3-2"],
+    ["3-3", "/Slot 3/Open levels/3-3"],
+    ["3-4", "/Slot 3/Open levels/3-4"],
+    ["3-5", "/Slot 3/Open levels/3-5"],
+    ["3-6", "/Slot 3/Open levels/3-6"],
+    ["3-7", "/Slot 3/Open levels/3-7"],
+    ["3-8", "/Slot 3/Open levels/3-8"],
+    ["4-1", "/Slot 3/Open levels/4-1"],
+    ["4-2", "/Slot 3/Open levels/4-2"],
+    ["4-3", "/Slot 3/Open levels/4-3"],
+    ["4-4", "/Slot 3/Open levels/4-4"],
+    ["4-5", "/Slot 3/Open levels/4-5"],
+    ["4-6", "/Slot 3/Open levels/4-6"],
+    ["4-7", "/Slot 3/Open levels/4-7"],
+    ["4-8", "/Slot 3/Open levels/4-8"],
+]

@@ -536,7 +536,7 @@ fn sponge_open(d: &[u8]) -> Option<Open<'_>> {
 /// A save of the engine this game shares with Scooby-Doo! Night of 100 Frights, told apart by the
 /// number at 24.
 pub(super) fn tadg_open(d: &[u8], game: u32) -> Option<Open<'_>> {
-    let ok = d.starts_with(b"TADG\x01\0\0\0") && d.get(16..20) == Some(b"RDEL") && le32(d, 8) as usize == d.len() && le32(d, 24) == game && le32(d, 12) == sponge_sum(d);
+    let ok = d.len() >= 28 && d.starts_with(b"TADG\x01\0\0\0") && d.get(16..20) == Some(b"RDEL") && le32(d, 8) as usize == d.len() && le32(d, 24) == game && le32(d, 12) == sponge_sum(d);
     let at = sponge_player(d).filter(|_| ok)?;
     plain(d, at as isize, false)
 }

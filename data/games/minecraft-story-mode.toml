@@ -1,0 +1,31 @@
+name = "Minecraft: Story Mode"
+tab = "Jesse"
+accent = [90, 150, 70]
+kind = "Minecraft: Story Mode save"
+markers = ["/Story/Values listed"]
+subtitle = '''_saveslot<n>_autosave.bundle from Documents\Telltale Games\<the game>. What happened in each episode, yes or no. Close the game first.'''
+
+[[tables]]
+title = "Episode 1"
+path = "/Episode 1"
+cols = [["Happened", "/Happened"]]
+
+[[tables]]
+title = "Episode 3"
+path = "/Episode 3"
+cols = [["Happened", "/Happened"]]
+
+[[tables]]
+title = "Episode 4"
+path = "/Episode 4"
+cols = [["Happened", "/Happened"]]
+
+[[tables]]
+title = "Episode 5"
+path = "/Episode 5"
+cols = [["Happened", "/Happened"]]
+
+[[tables]]
+title = "Episode 7"
+path = "/Episode 7"
+cols = [["Happened", "/Happened"]]

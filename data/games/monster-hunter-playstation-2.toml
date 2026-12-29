@@ -1,0 +1,28 @@
+name = "Monster Hunter (PlayStation 2)"
+tab = "Hunter"
+accent = [170, 90, 50]
+kind = "Monster Hunter save"
+markers = ["/Hunter/Zenny"]
+subtitle = "Close the emulator first."
+tiles = [
+    ["Zenny", "/Hunter/Zenny"],
+]
+
+[[sections]]
+title = "Hunter"
+rows = [
+    ["Name", "/Hunter/Name"],
+    ["Zenny", "/Hunter/Zenny"],
+]
+
+[[tables]]
+title = "Pouch"
+path = "/Pouch"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Item box"
+path = "/Item box"
+name = []
+cols = [["Quantity", ""]]

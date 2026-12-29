@@ -1,0 +1,12 @@
+name = "Ducati World"
+tab = "Career"
+accent = [200, 40, 40]
+kind = "Ducati World save"
+markers = ["/Career/Credits"]
+subtitle = '''Close the emulator first.'''
+
+[[sections]]
+title = "Career"
+rows = [
+    ["Credits", "/Career/Credits"],
+]

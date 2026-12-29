@@ -1,0 +1,14 @@
+name = "Donkey Kong Country Returns 3D"
+tab = "Items"
+accent = [190, 120, 50]
+kind = "Donkey Kong Country Returns 3D save"
+markers = ["/Items/Banana Coins"]
+subtitle = '''Close the emulator first.'''
+
+[[sections]]
+title = "Items"
+rows = [
+    ["Bananas", "/Items/Bananas"],
+    ["Banana Coins", "/Items/Banana Coins"],
+    ["Red Balloons", "/Items/Red Balloons"],
+]
