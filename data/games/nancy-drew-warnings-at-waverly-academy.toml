@@ -1,0 +1,11 @@
+name = "Nancy Drew: Warnings at Waverly Academy"
+tab = "Puzzles"
+accent = [60, 130, 130]
+kind = "Nancy Drew save"
+markers = ["/Game/=?Title=Warnings at Waverly Academy"]
+subtitle = '''The saves in the game's own folder in Documents. Which puzzles are solved. Close the game first.'''
+
+[[tables]]
+title = "Puzzles"
+path = "/Puzzles"
+cols = [["Solved", "/Solved"]]
