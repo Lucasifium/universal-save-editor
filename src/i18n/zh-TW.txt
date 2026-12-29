@@ -72179,8 +72179,8 @@ release_state.txt and the other state files from the game's dialogic saves folde
 Coins (chapter 2)
 = 硬幣（第 2 章）
 
-progressdata.json from the game's save folder. Levels finished, stars and plush toys. Close the game first.
-= 遊戲存檔資料夾中的 progressdata.json。已完成關卡、星星和絨毛玩具。請先關閉遊戲。
+progressdata.json from the game's save folder. Levels finished and plush toys. Close the game first.
+= 遊戲存檔資料夾中的 progressdata.json。已完成關卡和絨毛玩具。請先關閉遊戲。
 
 Plush toys
 = 絨毛玩具

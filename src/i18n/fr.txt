@@ -72179,8 +72179,8 @@ release_state.txt and the other state files from the game's dialogic saves folde
 Coins (chapter 2)
 = Pièces (chapitre 2)
 
-progressdata.json from the game's save folder. Levels finished, stars and plush toys. Close the game first.
-= progressdata.json dans le dossier de sauvegarde du jeu. Niveaux terminés, étoiles et peluches. Fermez d'abord le jeu.
+progressdata.json from the game's save folder. Levels finished and plush toys. Close the game first.
+= progressdata.json dans le dossier de sauvegarde du jeu. Niveaux terminés et peluches. Fermez d'abord le jeu.
 
 Plush toys
 = Peluches
