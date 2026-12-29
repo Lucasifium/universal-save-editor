@@ -15,6 +15,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [SpaceHaven-Save-Editor (Space Haven item ids and names, and how much each storage holds)](https://github.com/xLPMG/SpaceHaven-Save-Editor) | xLPMG | GPL-3.0 |
 | [PCEdit (The Planet Crafter item ids and names)](https://github.com/Valkerran/PCEdit) | Valkerran | GPL-3.0 |
 | [Star Wars: Zero Company Save Editor (where the campaign values, gear, focus points and bonds are kept)](https://github.com/starmast/zero-company-save-editor) | Zero Company Save Editor contributors | MIT |
+| [ggse (the Tale of Immortal save key and what the character fields mean)](https://github.com/godcong/ggse) | godcong | MIT |
 | [bloons-td-5-vita (the Bloons TD 5 save checksum and byte shift)](https://github.com/reallootfury/bloons-td-5-vita) | Andy Nguyen | MIT |
 | [LastEpochBuilder (Last Epoch save and item layout notes; item, affix, unique and skill names and passive and skill tree shapes)](https://github.com/weksil/LastEpochBuilder) | Kirill Mamontov | MIT |
 | [le-save-editor (Last Epoch item layout and test vectors)](https://github.com/IgorBabayan/le-save-editor) | Igor Babayan | MIT |
