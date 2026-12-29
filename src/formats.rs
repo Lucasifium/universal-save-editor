@@ -122,6 +122,9 @@ pub enum Layer {
     CharXor { key: u32, tail: Vec<u8> },
     /// JSON text followed by NUL bytes (SnowRunner's `CompleteSave.cfg` ends in one).
     NulPadded(usize),
+    /// JSON text written over a longer one, the end of which still follows it (The Treasures of
+    /// Montezuma 4). Holds the file as it was.
+    WrittenOver(Arc<Vec<u8>>),
     /// UTF-16 text (converted to UTF-8 for editing), with or without a byte-order mark.
     Utf16 { big_endian: bool, bom: bool },
     /// Text in an older code page (its name, such as `Shift_JIS`).
@@ -585,6 +588,7 @@ impl Layer {
             Layer::JsonByPath { .. } => "JSON lines (one object per node path)".into(),
             Layer::Base64Values { .. } => "One base64 value per line".into(),
             Layer::NulPadded(_) => "JSON followed by a NUL byte".into(),
+            Layer::WrittenOver(_) => "JSON followed by the end of an older save".into(),
             Layer::CodePage(name) => format!("{name} text"),
             Layer::Utf16 { big_endian, bom } => {
                 format!("UTF-16 {}{}", if *big_endian { "BE" } else { "LE" }, if *bom { "" } else { " (no BOM)" })
@@ -1571,6 +1575,10 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::JsonByPath { ends_with_newline } => json_by_path_close(&data, *ends_with_newline)?,
         Layer::Base64Values { crlf } => base64_values_close(&data, *crlf)?,
         Layer::NulPadded(n) => [data, vec![0u8; *n]].concat(),
+        Layer::WrittenOver(old) => {
+            let rest = old.get(data.len()..).unwrap_or_default();
+            [&data, rest].concat()
+        }
         Layer::CodePage(name) => {
             let text = std::str::from_utf8(&data).map_err(|e| e.to_string())?;
             let page = encoding_rs::Encoding::for_label(name.as_bytes()).ok_or("unknown code page")?;
@@ -2200,7 +2208,7 @@ fn first_known<T>(saves: &[T], read: impl Fn(&T) -> Vec<u8>) -> Option<&T> {
 
 fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)> {
     // These readers unpack the file and pack it again on their own.
-    if fmt::dark_envoy::looks(data) || fmt::diablo3::looks(data) || fmt::console_layouts::unpacks(data) {
+    if fmt::dark_envoy::looks(data) || fmt::diablo3::looks(data) || fmt::console_layouts::unpacks(data) || fmt::xanadu::unpacks(data) {
         return None;
     }
     if let Some(o) = fmt::console_wrap::open(data, ctx.opts.zip_entry.as_deref()) {
@@ -2505,6 +2513,13 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
         let body = &data[..end];
         if matches!(body.first(), Some(b'{' | b'[')) && std::str::from_utf8(body).is_ok_and(|t| parse_json(t.trim()).is_some()) {
             return Some((Layer::NulPadded(data.len() - end), body.to_vec()));
+        }
+        if data.starts_with(b"{\"achievement\":") {
+            let mut first = serde_json::Deserializer::from_slice(body).into_iter::<serde_json::Value>();
+            let whole = matches!(first.next(), Some(Ok(v)) if v.get("zigguratLevel").is_some());
+            if whole && first.byte_offset() < body.len() {
+                return Some((Layer::WrittenOver(Arc::new(data.to_vec())), body[..first.byte_offset()].to_vec()));
+            }
         }
     }
     if fmt::sol::looks(data) {
@@ -4727,6 +4742,18 @@ mod second_look_tests {
         b[20 + 100] ^= 0x11;
         body[100] ^= 0x11;
         assert_eq!(encode(&d.layers, &Content::Binary(b)).unwrap(), make(&body));
+    }
+
+    #[test]
+    fn json_over_a_longer_one_keeps_what_follows() {
+        let old = [br#"{"achievement":[],"zigguratLevel":3,"light_rings":100}.5,"end":1}"#.as_slice(), &[0; 40]].concat();
+        let opened = decode_with(&old, &Options::default());
+        let Content::Json { mut value, layout } = opened.content else { panic!("not opened") };
+        assert_eq!(value["light_rings"], 100);
+        value["light_rings"] = 99999.into();
+        let new = encode(&opened.layers, &Content::Json { value, layout }).unwrap();
+        assert_eq!((new.len(), &new[new.len() - 48..]), (old.len(), &old[old.len() - 48..]));
+        assert!(new.starts_with(br#"{"achievement":[],"zigguratLevel":3,"light_rings":99999}"#));
     }
 
     #[test]

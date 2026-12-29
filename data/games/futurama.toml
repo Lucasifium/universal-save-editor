@@ -1,0 +1,23 @@
+name = "Futurama"
+tab = "Progress"
+accent = [80, 180, 190]
+kind = "Futurama save"
+markers = []
+subtitle = '''Close the emulator first.'''
+
+[[sections]]
+title = "Progress"
+rows = [
+    ["Lives", "/Progress/Lives"],
+    ["Health", "/Progress/Health"],
+]
+
+[[tables]]
+title = "Ammunition"
+path = "/Ammunition"
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Gallery"
+path = "/Gallery"
+cols = [["Unlocked", ""]]

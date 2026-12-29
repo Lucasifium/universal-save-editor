@@ -1,0 +1,17 @@
+!kind|The Lost Child save
+!size|100000
+!is|0|06000000
+!le|10|u32|99999999
+!not|146d4|u32
+!le|146d4|u32|99
+!le|1497b|u32|99
+Party>Money|10|u32|0..99999999
+Party>Blue karma|4|u32|0..99999999
+Party>Purple karma|8|u32|0..99999999
+Party>Red karma|c|u32|0..99999999
+Hayato>Level|146d4|u32|1..99
+Hayato>HP|146d8|u32|1..9999
+Hayato>MP|146dc|u32|0..9999
+Lua>Level|1497b|u32|1..99
+Lua>HP|1497f|u32|1..9999
+Lua>MP|14983|u32|0..9999

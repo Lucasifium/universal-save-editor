@@ -1,0 +1,37 @@
+name = "Tomb Raider Chronicles (Dreamcast)"
+tab = "Lara"
+accent = [150, 110, 60]
+kind = "Tomb Raider Chronicles (Dreamcast) save"
+markers = []
+subtitle = "Close the emulator first."
+tiles = [
+    ["Level", "/Info/Level"],
+]
+
+[[sections]]
+title = "Lara"
+rows = [
+    ["Small medipacks", "/Lara/Small medipacks"],
+    ["Large medipacks", "/Lara/Large medipacks"],
+    ["Flares", "/Lara/Flares"],
+    ["Secrets found", "/Lara/Secrets found"],
+]
+
+[[sections]]
+title = "Weapons"
+rows = [
+    ["Uzis", "/Weapons/Uzis"],
+    ["Shotgun", "/Weapons/Shotgun"],
+    ["Revolver", "/Weapons/Revolver"],
+]
+
+[[sections]]
+title = "Ammo"
+rows = [
+    ["Uzi ammo", "/Ammo/Uzi ammo"],
+    ["Revolver ammo", "/Ammo/Revolver ammo"],
+    ["Shotgun ammo", "/Ammo/Shotgun ammo"],
+    ["Wideshot ammo", "/Ammo/Wideshot ammo"],
+    ["HK ammo", "/Ammo/HK ammo"],
+    ["Grappling hooks", "/Ammo/Grappling hooks"],
+]

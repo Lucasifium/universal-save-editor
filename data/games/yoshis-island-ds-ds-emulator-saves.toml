@@ -1,0 +1,94 @@
+name = "Yoshi's Island DS (DS, emulator saves)"
+tab = "Yoshi"
+accent = [80, 170, 70]
+kind = "Yoshi's Island DS save"
+markers = ["/Player/Lives"]
+subtitle = "Close the emulator first."
+tiles = [
+    ["Lives", "/Player/Lives"],
+]
+
+[[lists]]
+title = "World 1"
+path = "/World 1"
+shape = "map"
+names = [
+    ["Level 1", "Level 1"],
+    ["Level 2", "Level 2"],
+    ["Level 3", "Level 3"],
+    ["Level 4", "Level 4"],
+    ["Level 5", "Level 5"],
+    ["Level 6", "Level 6"],
+    ["Level 7", "Level 7"],
+    ["Level 8", "Level 8"],
+    ["Extra level", "Extra level"],
+    ["Secret level", "Secret level"],
+]
+
+[[lists]]
+title = "World 2"
+path = "/World 2"
+shape = "map"
+names = [
+    ["Level 1", "Level 1"],
+    ["Level 2", "Level 2"],
+    ["Level 3", "Level 3"],
+    ["Level 4", "Level 4"],
+    ["Level 5", "Level 5"],
+    ["Level 6", "Level 6"],
+    ["Level 7", "Level 7"],
+    ["Level 8", "Level 8"],
+    ["Extra level", "Extra level"],
+    ["Secret level", "Secret level"],
+]
+
+[[lists]]
+title = "World 3"
+path = "/World 3"
+shape = "map"
+names = [
+    ["Level 1", "Level 1"],
+    ["Level 2", "Level 2"],
+    ["Level 3", "Level 3"],
+    ["Level 4", "Level 4"],
+    ["Level 5", "Level 5"],
+    ["Level 6", "Level 6"],
+    ["Level 7", "Level 7"],
+    ["Level 8", "Level 8"],
+    ["Extra level", "Extra level"],
+    ["Secret level", "Secret level"],
+]
+
+[[lists]]
+title = "World 4"
+path = "/World 4"
+shape = "map"
+names = [
+    ["Level 1", "Level 1"],
+    ["Level 2", "Level 2"],
+    ["Level 3", "Level 3"],
+    ["Level 4", "Level 4"],
+    ["Level 5", "Level 5"],
+    ["Level 6", "Level 6"],
+    ["Level 7", "Level 7"],
+    ["Level 8", "Level 8"],
+    ["Extra level", "Extra level"],
+    ["Secret level", "Secret level"],
+]
+
+[[lists]]
+title = "World 5"
+path = "/World 5"
+shape = "map"
+names = [
+    ["Level 1", "Level 1"],
+    ["Level 2", "Level 2"],
+    ["Level 3", "Level 3"],
+    ["Level 4", "Level 4"],
+    ["Level 5", "Level 5"],
+    ["Level 6", "Level 6"],
+    ["Level 7", "Level 7"],
+    ["Level 8", "Level 8"],
+    ["Extra level", "Extra level"],
+    ["Secret level", "Secret level"],
+]

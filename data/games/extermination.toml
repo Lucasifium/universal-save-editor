@@ -1,0 +1,69 @@
+name = "Extermination"
+tab = "Dennis"
+accent = [120, 150, 170]
+kind = "Extermination save"
+markers = ["/Dennis/Infection"]
+subtitle = '''Close the emulator first.'''
+
+[[sections]]
+title = "Dennis"
+rows = [
+    ["Health", "/Dennis/Health"],
+    ["Infection", "/Dennis/Infection"],
+    ["Battery", "/Dennis/Battery"],
+]
+
+[[tables]]
+title = "Ammunition"
+path = "/Ammunition"
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Items"
+path = "/Items"
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Weapon parts"
+path = "/Weapon parts"
+cols = [["Owned", ""]]
+
+[[tables]]
+title = "Equipment"
+path = "/Equipment"
+cols = [["Owned", ""]]
+
+[[tables]]
+title = "Key items"
+path = "/Key items"
+cols = [["Owned", ""]]
+
+[[tables]]
+title = "Dog tags"
+path = "/Dog tags"
+cols = [["Found", ""]]
+
+[[tables]]
+title = "Dennis' memos"
+path = "/Dennis' memos"
+cols = [["Found", ""]]
+
+[[tables]]
+title = "Operation manuals"
+path = "/Operation manuals"
+cols = [["Found", ""]]
+
+[[tables]]
+title = "Staff logs"
+path = "/Staff logs"
+cols = [["Found", ""]]
+
+[[tables]]
+title = "Classified files"
+path = "/Classified files"
+cols = [["Found", ""]]
+
+[[tables]]
+title = "Top secret files"
+path = "/Top secret files"
+cols = [["Found", ""]]

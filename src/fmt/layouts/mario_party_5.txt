@@ -1,0 +1,224 @@
+#Slot|145e|3
+Statistics>Name|18|t16|-
+Statistics>Total stars|a|u16|0..10000
+Statistics>4-Player points|428|u32|0..999
+Statistics>1-vs-3 points|42c|u32|0..999
+Statistics>2-vs-2 points|430|u32|0..999
+Statistics>Battle points|434|u32|0..999
+Boards>Toy Dream|134|u16|0..99
+Boards>Rainbow Dream|136|u16|0..99
+Boards>Pirate Dream|138|u16|0..99
+Boards>Undersea Dream|13a|u16|0..99
+Boards>Future Dream|13c|u16|0..99
+Boards>Sweet Dream|13e|u16|0..99
+Boards>Bowser Nightmare|140|u16|0..99
+Board records>Toy Dream: Mario>Times played|6c|u16|0..99
+Board records>Toy Dream: Mario>Most stars|148|u16|0..999
+Board records>Toy Dream: Mario>Most coins|210|u16|0..999
+Board records>Toy Dream: Luigi>Times played|6e|u16|0..99
+Board records>Toy Dream: Luigi>Most stars|14a|u16|0..999
+Board records>Toy Dream: Luigi>Most coins|212|u16|0..999
+Board records>Toy Dream: Peach>Times played|70|u16|0..99
+Board records>Toy Dream: Peach>Most stars|14c|u16|0..999
+Board records>Toy Dream: Peach>Most coins|214|u16|0..999
+Board records>Toy Dream: Yoshi>Times played|72|u16|0..99
+Board records>Toy Dream: Yoshi>Most stars|14e|u16|0..999
+Board records>Toy Dream: Yoshi>Most coins|216|u16|0..999
+Board records>Toy Dream: Wario>Times played|74|u16|0..99
+Board records>Toy Dream: Wario>Most stars|150|u16|0..999
+Board records>Toy Dream: Wario>Most coins|218|u16|0..999
+Board records>Toy Dream: Daisy>Times played|76|u16|0..99
+Board records>Toy Dream: Daisy>Most stars|152|u16|0..999
+Board records>Toy Dream: Daisy>Most coins|21a|u16|0..999
+Board records>Toy Dream: Waluigi>Times played|78|u16|0..99
+Board records>Toy Dream: Waluigi>Most stars|154|u16|0..999
+Board records>Toy Dream: Waluigi>Most coins|21c|u16|0..999
+Board records>Toy Dream: Toad>Times played|7a|u16|0..99
+Board records>Toy Dream: Toad>Most stars|156|u16|0..999
+Board records>Toy Dream: Toad>Most coins|21e|u16|0..999
+Board records>Toy Dream: Boo>Times played|7c|u16|0..99
+Board records>Toy Dream: Boo>Most stars|158|u16|0..999
+Board records>Toy Dream: Boo>Most coins|220|u16|0..999
+Board records>Toy Dream: Koopa Kid>Times played|7e|u16|0..99
+Board records>Toy Dream: Koopa Kid>Most stars|15a|u16|0..999
+Board records>Toy Dream: Koopa Kid>Most coins|222|u16|0..999
+Board records>Rainbow Dream: Mario>Times played|80|u16|0..99
+Board records>Rainbow Dream: Mario>Most stars|15c|u16|0..999
+Board records>Rainbow Dream: Mario>Most coins|224|u16|0..999
+Board records>Rainbow Dream: Luigi>Times played|82|u16|0..99
+Board records>Rainbow Dream: Luigi>Most stars|15e|u16|0..999
+Board records>Rainbow Dream: Luigi>Most coins|226|u16|0..999
+Board records>Rainbow Dream: Peach>Times played|84|u16|0..99
+Board records>Rainbow Dream: Peach>Most stars|160|u16|0..999
+Board records>Rainbow Dream: Peach>Most coins|228|u16|0..999
+Board records>Rainbow Dream: Yoshi>Times played|86|u16|0..99
+Board records>Rainbow Dream: Yoshi>Most stars|162|u16|0..999
+Board records>Rainbow Dream: Yoshi>Most coins|22a|u16|0..999
+Board records>Rainbow Dream: Wario>Times played|88|u16|0..99
+Board records>Rainbow Dream: Wario>Most stars|164|u16|0..999
+Board records>Rainbow Dream: Wario>Most coins|22c|u16|0..999
+Board records>Rainbow Dream: Daisy>Times played|8a|u16|0..99
+Board records>Rainbow Dream: Daisy>Most stars|166|u16|0..999
+Board records>Rainbow Dream: Daisy>Most coins|22e|u16|0..999
+Board records>Rainbow Dream: Waluigi>Times played|8c|u16|0..99
+Board records>Rainbow Dream: Waluigi>Most stars|168|u16|0..999
+Board records>Rainbow Dream: Waluigi>Most coins|230|u16|0..999
+Board records>Rainbow Dream: Toad>Times played|8e|u16|0..99
+Board records>Rainbow Dream: Toad>Most stars|16a|u16|0..999
+Board records>Rainbow Dream: Toad>Most coins|232|u16|0..999
+Board records>Rainbow Dream: Boo>Times played|90|u16|0..99
+Board records>Rainbow Dream: Boo>Most stars|16c|u16|0..999
+Board records>Rainbow Dream: Boo>Most coins|234|u16|0..999
+Board records>Rainbow Dream: Koopa Kid>Times played|92|u16|0..99
+Board records>Rainbow Dream: Koopa Kid>Most stars|16e|u16|0..999
+Board records>Rainbow Dream: Koopa Kid>Most coins|236|u16|0..999
+Board records>Pirate Dream: Mario>Times played|94|u16|0..99
+Board records>Pirate Dream: Mario>Most stars|170|u16|0..999
+Board records>Pirate Dream: Mario>Most coins|238|u16|0..999
+Board records>Pirate Dream: Luigi>Times played|96|u16|0..99
+Board records>Pirate Dream: Luigi>Most stars|172|u16|0..999
+Board records>Pirate Dream: Luigi>Most coins|23a|u16|0..999
+Board records>Pirate Dream: Peach>Times played|98|u16|0..99
+Board records>Pirate Dream: Peach>Most stars|174|u16|0..999
+Board records>Pirate Dream: Peach>Most coins|23c|u16|0..999
+Board records>Pirate Dream: Yoshi>Times played|9a|u16|0..99
+Board records>Pirate Dream: Yoshi>Most stars|176|u16|0..999
+Board records>Pirate Dream: Yoshi>Most coins|23e|u16|0..999
+Board records>Pirate Dream: Wario>Times played|9c|u16|0..99
+Board records>Pirate Dream: Wario>Most stars|178|u16|0..999
+Board records>Pirate Dream: Wario>Most coins|240|u16|0..999
+Board records>Pirate Dream: Daisy>Times played|9e|u16|0..99
+Board records>Pirate Dream: Daisy>Most stars|17a|u16|0..999
+Board records>Pirate Dream: Daisy>Most coins|242|u16|0..999
+Board records>Pirate Dream: Waluigi>Times played|a0|u16|0..99
+Board records>Pirate Dream: Waluigi>Most stars|17c|u16|0..999
+Board records>Pirate Dream: Waluigi>Most coins|244|u16|0..999
+Board records>Pirate Dream: Toad>Times played|a2|u16|0..99
+Board records>Pirate Dream: Toad>Most stars|17e|u16|0..999
+Board records>Pirate Dream: Toad>Most coins|246|u16|0..999
+Board records>Pirate Dream: Boo>Times played|a4|u16|0..99
+Board records>Pirate Dream: Boo>Most stars|180|u16|0..999
+Board records>Pirate Dream: Boo>Most coins|248|u16|0..999
+Board records>Pirate Dream: Koopa Kid>Times played|a6|u16|0..99
+Board records>Pirate Dream: Koopa Kid>Most stars|182|u16|0..999
+Board records>Pirate Dream: Koopa Kid>Most coins|24a|u16|0..999
+Board records>Undersea Dream: Mario>Times played|a8|u16|0..99
+Board records>Undersea Dream: Mario>Most stars|184|u16|0..999
+Board records>Undersea Dream: Mario>Most coins|24c|u16|0..999
+Board records>Undersea Dream: Luigi>Times played|aa|u16|0..99
+Board records>Undersea Dream: Luigi>Most stars|186|u16|0..999
+Board records>Undersea Dream: Luigi>Most coins|24e|u16|0..999
+Board records>Undersea Dream: Peach>Times played|ac|u16|0..99
+Board records>Undersea Dream: Peach>Most stars|188|u16|0..999
+Board records>Undersea Dream: Peach>Most coins|250|u16|0..999
+Board records>Undersea Dream: Yoshi>Times played|ae|u16|0..99
+Board records>Undersea Dream: Yoshi>Most stars|18a|u16|0..999
+Board records>Undersea Dream: Yoshi>Most coins|252|u16|0..999
+Board records>Undersea Dream: Wario>Times played|b0|u16|0..99
+Board records>Undersea Dream: Wario>Most stars|18c|u16|0..999
+Board records>Undersea Dream: Wario>Most coins|254|u16|0..999
+Board records>Undersea Dream: Daisy>Times played|b2|u16|0..99
+Board records>Undersea Dream: Daisy>Most stars|18e|u16|0..999
+Board records>Undersea Dream: Daisy>Most coins|256|u16|0..999
+Board records>Undersea Dream: Waluigi>Times played|b4|u16|0..99
+Board records>Undersea Dream: Waluigi>Most stars|190|u16|0..999
+Board records>Undersea Dream: Waluigi>Most coins|258|u16|0..999
+Board records>Undersea Dream: Toad>Times played|b6|u16|0..99
+Board records>Undersea Dream: Toad>Most stars|192|u16|0..999
+Board records>Undersea Dream: Toad>Most coins|25a|u16|0..999
+Board records>Undersea Dream: Boo>Times played|b8|u16|0..99
+Board records>Undersea Dream: Boo>Most stars|194|u16|0..999
+Board records>Undersea Dream: Boo>Most coins|25c|u16|0..999
+Board records>Undersea Dream: Koopa Kid>Times played|ba|u16|0..99
+Board records>Undersea Dream: Koopa Kid>Most stars|196|u16|0..999
+Board records>Undersea Dream: Koopa Kid>Most coins|25e|u16|0..999
+Board records>Future Dream: Mario>Times played|bc|u16|0..99
+Board records>Future Dream: Mario>Most stars|198|u16|0..999
+Board records>Future Dream: Mario>Most coins|260|u16|0..999
+Board records>Future Dream: Luigi>Times played|be|u16|0..99
+Board records>Future Dream: Luigi>Most stars|19a|u16|0..999
+Board records>Future Dream: Luigi>Most coins|262|u16|0..999
+Board records>Future Dream: Peach>Times played|c0|u16|0..99
+Board records>Future Dream: Peach>Most stars|19c|u16|0..999
+Board records>Future Dream: Peach>Most coins|264|u16|0..999
+Board records>Future Dream: Yoshi>Times played|c2|u16|0..99
+Board records>Future Dream: Yoshi>Most stars|19e|u16|0..999
+Board records>Future Dream: Yoshi>Most coins|266|u16|0..999
+Board records>Future Dream: Wario>Times played|c4|u16|0..99
+Board records>Future Dream: Wario>Most stars|1a0|u16|0..999
+Board records>Future Dream: Wario>Most coins|268|u16|0..999
+Board records>Future Dream: Daisy>Times played|c6|u16|0..99
+Board records>Future Dream: Daisy>Most stars|1a2|u16|0..999
+Board records>Future Dream: Daisy>Most coins|26a|u16|0..999
+Board records>Future Dream: Waluigi>Times played|c8|u16|0..99
+Board records>Future Dream: Waluigi>Most stars|1a4|u16|0..999
+Board records>Future Dream: Waluigi>Most coins|26c|u16|0..999
+Board records>Future Dream: Toad>Times played|ca|u16|0..99
+Board records>Future Dream: Toad>Most stars|1a6|u16|0..999
+Board records>Future Dream: Toad>Most coins|26e|u16|0..999
+Board records>Future Dream: Boo>Times played|cc|u16|0..99
+Board records>Future Dream: Boo>Most stars|1a8|u16|0..999
+Board records>Future Dream: Boo>Most coins|270|u16|0..999
+Board records>Future Dream: Koopa Kid>Times played|ce|u16|0..99
+Board records>Future Dream: Koopa Kid>Most stars|1aa|u16|0..999
+Board records>Future Dream: Koopa Kid>Most coins|272|u16|0..999
+Board records>Sweet Dream: Mario>Times played|d0|u16|0..99
+Board records>Sweet Dream: Mario>Most stars|1ac|u16|0..999
+Board records>Sweet Dream: Mario>Most coins|274|u16|0..999
+Board records>Sweet Dream: Luigi>Times played|d2|u16|0..99
+Board records>Sweet Dream: Luigi>Most stars|1ae|u16|0..999
+Board records>Sweet Dream: Luigi>Most coins|276|u16|0..999
+Board records>Sweet Dream: Peach>Times played|d4|u16|0..99
+Board records>Sweet Dream: Peach>Most stars|1b0|u16|0..999
+Board records>Sweet Dream: Peach>Most coins|278|u16|0..999
+Board records>Sweet Dream: Yoshi>Times played|d6|u16|0..99
+Board records>Sweet Dream: Yoshi>Most stars|1b2|u16|0..999
+Board records>Sweet Dream: Yoshi>Most coins|27a|u16|0..999
+Board records>Sweet Dream: Wario>Times played|d8|u16|0..99
+Board records>Sweet Dream: Wario>Most stars|1b4|u16|0..999
+Board records>Sweet Dream: Wario>Most coins|27c|u16|0..999
+Board records>Sweet Dream: Daisy>Times played|da|u16|0..99
+Board records>Sweet Dream: Daisy>Most stars|1b6|u16|0..999
+Board records>Sweet Dream: Daisy>Most coins|27e|u16|0..999
+Board records>Sweet Dream: Waluigi>Times played|dc|u16|0..99
+Board records>Sweet Dream: Waluigi>Most stars|1b8|u16|0..999
+Board records>Sweet Dream: Waluigi>Most coins|280|u16|0..999
+Board records>Sweet Dream: Toad>Times played|de|u16|0..99
+Board records>Sweet Dream: Toad>Most stars|1ba|u16|0..999
+Board records>Sweet Dream: Toad>Most coins|282|u16|0..999
+Board records>Sweet Dream: Boo>Times played|e0|u16|0..99
+Board records>Sweet Dream: Boo>Most stars|1bc|u16|0..999
+Board records>Sweet Dream: Boo>Most coins|284|u16|0..999
+Board records>Sweet Dream: Koopa Kid>Times played|e2|u16|0..99
+Board records>Sweet Dream: Koopa Kid>Most stars|1be|u16|0..999
+Board records>Sweet Dream: Koopa Kid>Most coins|286|u16|0..999
+Board records>Bowser Nightmare: Mario>Times played|e4|u16|0..99
+Board records>Bowser Nightmare: Mario>Most stars|1c0|u16|0..999
+Board records>Bowser Nightmare: Mario>Most coins|288|u16|0..999
+Board records>Bowser Nightmare: Luigi>Times played|e6|u16|0..99
+Board records>Bowser Nightmare: Luigi>Most stars|1c2|u16|0..999
+Board records>Bowser Nightmare: Luigi>Most coins|28a|u16|0..999
+Board records>Bowser Nightmare: Peach>Times played|e8|u16|0..99
+Board records>Bowser Nightmare: Peach>Most stars|1c4|u16|0..999
+Board records>Bowser Nightmare: Peach>Most coins|28c|u16|0..999
+Board records>Bowser Nightmare: Yoshi>Times played|ea|u16|0..99
+Board records>Bowser Nightmare: Yoshi>Most stars|1c6|u16|0..999
+Board records>Bowser Nightmare: Yoshi>Most coins|28e|u16|0..999
+Board records>Bowser Nightmare: Wario>Times played|ec|u16|0..99
+Board records>Bowser Nightmare: Wario>Most stars|1c8|u16|0..999
+Board records>Bowser Nightmare: Wario>Most coins|290|u16|0..999
+Board records>Bowser Nightmare: Daisy>Times played|ee|u16|0..99
+Board records>Bowser Nightmare: Daisy>Most stars|1ca|u16|0..999
+Board records>Bowser Nightmare: Daisy>Most coins|292|u16|0..999
+Board records>Bowser Nightmare: Waluigi>Times played|f0|u16|0..99
+Board records>Bowser Nightmare: Waluigi>Most stars|1cc|u16|0..999
+Board records>Bowser Nightmare: Waluigi>Most coins|294|u16|0..999
+Board records>Bowser Nightmare: Toad>Times played|f2|u16|0..99
+Board records>Bowser Nightmare: Toad>Most stars|1ce|u16|0..999
+Board records>Bowser Nightmare: Toad>Most coins|296|u16|0..999
+Board records>Bowser Nightmare: Boo>Times played|f4|u16|0..99
+Board records>Bowser Nightmare: Boo>Most stars|1d0|u16|0..999
+Board records>Bowser Nightmare: Boo>Most coins|298|u16|0..999
+Board records>Bowser Nightmare: Koopa Kid>Times played|f6|u16|0..99
+Board records>Bowser Nightmare: Koopa Kid>Most stars|1d2|u16|0..999
+Board records>Bowser Nightmare: Koopa Kid>Most coins|29a|u16|0..999

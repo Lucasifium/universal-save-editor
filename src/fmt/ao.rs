@@ -36,6 +36,9 @@ pub const SIZE: usize = 0x2643C;
 pub const CLE_SIZE: usize = 0x27448;
 const ZERO_SIZE: usize = 0x25FE8;
 const ZERO_KAI: usize = 0x26FF0;
+/// The Switch release of Zero no Kiseki KAI has 0x678 more bytes in front and isn't encrypted.
+const ZERO_SWITCH: usize = ZERO_KAI + SWITCH_FRONT;
+const SWITCH_FRONT: usize = 0x678;
 /// The highest level in Trails from Zero and the experience it takes.
 const ZERO_LEVEL: i64 = 50;
 const ZERO_EXPERIENCE: i64 = 36_190;
@@ -59,7 +62,7 @@ fn sums(d: &[u8]) -> (u32, u32) {
 }
 
 pub fn fix_sums(d: &mut Vec<u8>) {
-    if [SIZE, ZERO_SIZE].contains(&d.len()) {
+    if [SIZE, ZERO_SIZE, ZERO_SWITCH].contains(&d.len()) {
         let (a, b) = sums(d);
         let n = d.len();
         d[n - 8..n - 4].copy_from_slice(&a.to_le_bytes());
@@ -73,7 +76,7 @@ pub fn looks(d: &[u8]) -> bool {
     if n == ZERO_KAI {
         return (0..4).all(|i| (1..=ZERO_LEVEL).contains(&d[0x94 + i * 52 + 8].into()) && d[0x94 + i * 52 + 9] == 0);
     }
-    [SIZE, ZERO_SIZE].contains(&n) && {
+    [SIZE, ZERO_SIZE, ZERO_SWITCH].contains(&n) && {
         let (a, b) = sums(d);
         d[n - 8..n - 4] == a.to_le_bytes() && d[n - 4..] == b.to_le_bytes()
     }
@@ -196,6 +199,7 @@ fn put_points(d: &mut [u8], n: &str) -> Result<(), String> {
     let (at, ranks) = match d.len() {
         SIZE => (POINTS, &RANKS),
         ZERO_KAI => (ZERO_POINTS + ZERO_LATER, &ZERO_RANKS),
+        ZERO_SWITCH => (ZERO_POINTS + ZERO_LATER + SWITCH_FRONT, &ZERO_RANKS),
         _ => (ZERO_POINTS, &ZERO_RANKS),
     };
     let n: u32 = n.parse().map_err(|_| "This value is out of range")?;
@@ -280,7 +284,11 @@ fn character(b: &mut Builder, name: &str, at: usize, level: i64, experience: i64
 }
 
 fn parse_zero(d: &[u8]) -> TreeDoc {
-    let (first, later) = if d.len() == ZERO_KAI { (0x94, ZERO_LATER) } else { (0x98, 0) };
+    let (first, later) = match d.len() {
+        ZERO_KAI => (0x94, ZERO_LATER),
+        ZERO_SWITCH => (0x94 + SWITCH_FRONT, ZERO_LATER + SWITCH_FRONT),
+        _ => (0x98, 0),
+    };
     let mut b = Builder::new(d);
     // 384 is what a game with every request done has.
     party(&mut b, d, ZERO_POINTS + later, 0x1EF91 + later, 384);
@@ -402,9 +410,7 @@ mod tests {
 
     #[test]
     fn zero_in_both_releases() {
-        for size in [ZERO_SIZE, ZERO_KAI] {
-            let kai = size == ZERO_KAI;
-            let (first, later) = if kai { (0x94, 0x1008) } else { (0x98, 0) };
+        for (size, first, later) in [(ZERO_SIZE, 0x98, 0), (ZERO_KAI, 0x94, 0x1008), (ZERO_SWITCH, SWITCH_FRONT + 0x94, SWITCH_FRONT + 0x1008)] {
             let mut d = vec![0u8; size];
             for i in 0..4 {
                 d[first + i * 52 + 8] = 12;
@@ -412,7 +418,11 @@ mod tests {
             d[0x1AF59 + later] = 70;
             d[size - 1] = 9;
             fix_sums(&mut d);
-            let file = if kai { cle_pack(&d, &d).unwrap() } else { zstd_pack(&d).unwrap() };
+            let file = match size {
+                ZERO_KAI => cle_pack(&d, &d).unwrap(),
+                ZERO_SIZE => zstd_pack(&d).unwrap(),
+                _ => d.clone(),
+            };
             let opened = crate::formats::decode_with(&file, &crate::formats::Options::default());
             let crate::formats::Content::Tree(mut t) = opened.content else { panic!("not opened") };
             assert_eq!((t.kind_name.as_str(), t.view["Bonding"]["Elie"].as_u64()), (ZERO, Some(70)));
@@ -421,7 +431,7 @@ mod tests {
             t.set("/Characters/Randy/Level", 50.into()).unwrap();
             assert!(t.set("/Characters/Randy/Level", 51.into()).is_err());
             let out = t.to_bytes().unwrap();
-            assert_eq!((out[0x19BB8 + later], out[first + 3 * 52 + 8], out[size - 1] == 9), (77, 50, kai));
+            assert_eq!((out[0x19BB8 + later], out[first + 3 * 52 + 8], out[size - 1] == 9), (77, 50, size == ZERO_KAI));
             assert!(looks(&out));
             d[first + 8] = 0;
             assert!(!looks(&d));

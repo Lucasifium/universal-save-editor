@@ -1,0 +1,10 @@
+!kind|Tokyo Xtreme Racer 2 save
+!size|5000
+!is|30|184729140531294c2407
+!is|60|00f000f0
+Player>CP|9a8|u32|0..9999999
+Player>Day|9a6|u16|-
+Record>Races|9ac|u32|-
+Record>Wins|9b0|u32|-
+Record>Losses|9b4|u32|-
+Record>Draws|9b8|u32|-

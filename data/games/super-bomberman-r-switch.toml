@@ -1,0 +1,12 @@
+name = "Super Bomberman R (Switch)"
+tab = "Player"
+accent = [60, 120, 200]
+kind = "Super Bomberman R save"
+markers = []
+subtitle = "Close the emulator first."
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Coins", "/Player/Coins"],
+]

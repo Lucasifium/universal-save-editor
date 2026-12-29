@@ -1,0 +1,11 @@
+name = "Katamari Damacy (PlayStation 2)"
+tab = "Presents"
+accent = [230, 110, 150]
+kind = "Katamari Damacy save"
+markers = []
+subtitle = '''Close the emulator first.'''
+
+[[tables]]
+title = "Presents"
+path = "/Presents"
+cols = [["Found", ""]]
