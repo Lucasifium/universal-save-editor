@@ -1,0 +1,9 @@
+!kind|Baten Kaitos Origins save
+!size|c040
+!big
+!text|0|GK4
+!sum|u32|u8|40|c03c|c03c
+Party>TP|7d20|u32|0..999999
+Characters>Sagi>Experience|7b24|u32|0..999999
+Characters>Milly>Experience|7c18|u32|0..999999
+Characters>Guillo>Experience|7d0c|u32|0..999999

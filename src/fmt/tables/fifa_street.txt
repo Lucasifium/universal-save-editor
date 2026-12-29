@@ -1,0 +1,11 @@
+!kind|FIFA Street (GameCube) save
+!size|8040
+!big
+!text|0|GF8
+!text|2090|MC02
+!is|2098|0000000800004715
+!mc02|20ac|20b4|20a0
+!mc02|20b4|67c9|20a4
+!mc02|2090|20a8|20a8
+Player>SB Points|2d09|u32|0..1000000
+Player>Reputation|2d0d|u32|0..999999

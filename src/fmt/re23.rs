@@ -1,22 +1,50 @@
 //! Resident Evil 2 and Resident Evil 3: Nemesis for the PlayStation (Biohazard 2 and Last Escape in
 //! Japan): one 8 KiB block per save, without a checksum.
 //!
+//! The GameCube versions keep the same block, without its picture and title, at the end of a .gci
+//! file, with its numbers big-endian and a sum of the bytes behind it.
+//!
 //! Every item is four bytes: what it is, how many (255 never runs out), how it is drawn, and zero.
 //! Resident Evil 2 draws its big weapons over two inventory slots, marked 1 and 2, or 3 in the item
 //! box. Resident Evil 3 keeps the colour of the number there.
 //!
 //! Item numbers after the lists on almarsguides.com.
 
-use super::bytes::le16;
+use super::bytes::{be16_or_0 as be16, be32, le16};
 use super::fields::{Builder, Checksum, Kind};
 use super::ps1::{is_save, title};
+use super::sums::bytes_sum;
 use serde_json::Value;
 use crate::tree::{ItemFirst, TreeDoc};
 use std::sync::Arc;
 
-pub const RE2: &str = "Resident Evil 2 (PlayStation) save";
-pub const RE3: &str = "Resident Evil 3: Nemesis (PlayStation) save";
+pub const RE2: &str = "Resident Evil 2 (PlayStation and GameCube) save";
+pub const RE3: &str = "Resident Evil 3: Nemesis (PlayStation and GameCube) save";
 const BOX: usize = 64;
+
+/// A .gci file, its header included: the title, the block and the sum of everything before it.
+const GCI: usize = 0x2040;
+const GC_TITLE: usize = 0x40;
+const GC_BLOCK: usize = 0x1640;
+const GC_SUM: usize = GCI - 4;
+
+/// The block in a GameCube save.
+fn gamecube<'a>(d: &'a [u8], id: &[u8]) -> Option<&'a [u8]> {
+    (d.len() == GCI && d.starts_with(id) && d[GC_BLOCK..].starts_with(b"SC") && bytes_sum(&d[GC_TITLE..GC_SUM]) == be32(d, GC_SUM)).then(|| &d[GC_BLOCK..GC_SUM])
+}
+
+fn into_gamecube(file: &[u8], block: &[u8]) -> Vec<u8> {
+    let mut out = file.to_vec();
+    out[GC_BLOCK..GC_SUM].copy_from_slice(block);
+    let sum = bytes_sum(&out[GC_TITLE..GC_SUM]);
+    out[GC_SUM..].copy_from_slice(&sum.to_be_bytes());
+    out
+}
+
+fn gamecube_title(d: &[u8]) -> String {
+    let t = String::from_utf8_lossy(&d[GC_TITLE..GC_TITLE + 0x20]);
+    t.trim_end_matches('\0').split_whitespace().collect::<Vec<_>>().join(" ")
+}
 
 fn starts(d: &[u8], names: [&str; 2]) -> bool {
     is_save(d, 1) && names.iter().any(|n| title(d).starts_with(n))
@@ -37,16 +65,34 @@ const BOX_2: usize = 0x5C4;
 const BIG: [u8; 5] = [0x0E, 0x0F, 0x10, 0x11, 0x12];
 
 pub fn looks_2(d: &[u8]) -> bool {
-    starts(d, ["RE2", "BIO2"]) && (1..=400).contains(&le16(d, HEALTH_2)) && d[BAG_2..BOX_2 + 4 * BOX].chunks(4).all(|x| x[0] <= 0x66 && x[2] <= 3 && x[3] == 0)
+    match gamecube(d, b"GHA") {
+        Some(d) => like_2(d, be16(d, HEALTH_2)),
+        None => starts(d, ["RE2", "BIO2"]) && like_2(d, le16(d, HEALTH_2)),
+    }
+}
+
+fn like_2(d: &[u8], health: u16) -> bool {
+    (1..=400).contains(&health) && d[BAG_2..BOX_2 + 4 * BOX].chunks(4).all(|x| x[0] <= 0x66 && x[2] <= 3 && x[3] == 0)
 }
 
 pub fn parse_2(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks_2(d) {
         return Err("not a Resident Evil 2 save".into());
     }
+    let file = d;
+    let block = gamecube(d, b"GHA");
+    let d = block.unwrap_or(d);
     let mut b = Builder::new(d);
-    b.info(&["Info", "Save title"], title(d));
-    b.ranged(&["General", "Health"], HEALTH_2, Kind::U16, 1, i64::from(le16(d, HEALTH_2).max(200)));
+    let health = if block.is_some() {
+        b.big_endian = true;
+        b.inside(file, into_gamecube);
+        b.info(&["Info", "Save title"], gamecube_title(file));
+        be16(d, HEALTH_2)
+    } else {
+        b.info(&["Info", "Save title"], title(d));
+        le16(d, HEALTH_2)
+    };
+    b.ranged(&["General", "Health"], HEALTH_2, Kind::U16, 1, i64::from(health.max(200)));
     let items = picks(ITEMS_2, &BIG);
     // The side pack and the personal item keep an item, so that their slots stay.
     let kept: Vec<_> = items.iter().filter(|(_, id)| *id != 0).cloned().collect();
@@ -127,8 +173,14 @@ const SLOTS_3: usize = 10;
 const COUNT_3: usize = 0x12A;
 
 pub fn looks_3(d: &[u8]) -> bool {
-    starts(d, ["RE3", "BIO3"])
-        && (1..=200).contains(&le16(d, HEALTH_3))
+    match gamecube(d, b"GLE") {
+        Some(d) => like_3(d, be16(d, HEALTH_3)),
+        None => starts(d, ["RE3", "BIO3"]) && like_3(d, le16(d, HEALTH_3)),
+    }
+}
+
+fn like_3(d: &[u8], health: u16) -> bool {
+    (1..=200).contains(&health)
         && BAGS_3.iter().all(|(_, at)| [8, 10].contains(&d[at + COUNT_3]) && d[*at..at + 4 * (SLOTS_3 + BOX)].chunks(4).all(|x| x[0] <= 0x85))
 }
 
@@ -136,8 +188,17 @@ pub fn parse_3(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks_3(d) {
         return Err("not a Resident Evil 3 save".into());
     }
+    let file = d;
+    let block = gamecube(d, b"GLE");
+    let d = block.unwrap_or(d);
     let mut b = Builder::new(d);
-    b.info(&["Info", "Save title"], title(d));
+    if block.is_some() {
+        b.big_endian = true;
+        b.inside(file, into_gamecube);
+        b.info(&["Info", "Save title"], gamecube_title(file));
+    } else {
+        b.info(&["Info", "Save title"], title(d));
+    }
     b.ranged(&["General", "Health"], HEALTH_3, Kind::U16, 1, 200);
     let items = picks(ITEMS_3, &[]);
     let mut were = vec![];
@@ -153,17 +214,19 @@ pub fn parse_3(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     b.becomes(move |view| settled(view, &were));
-    let mut doc = b.finish(RE3, Checksum::Touched(fix_3));
+    let mut doc = b.finish(RE3, Checksum::Touched(if block.is_some() { fix_3::<3> } else { fix_3::<2> }));
     doc.rule(slots());
     Ok(doc.with_note(crate::i18n::tx("Close the emulator first. A quantity of 255 never runs out.")))
 }
 
-fn fix_3(d: &mut Vec<u8>, touched: &[usize]) {
+/// `COLOUR` is where an item keeps how its number is drawn: the GameCube has those two bytes the
+/// other way around.
+fn fix_3<const COLOUR: usize>(d: &mut Vec<u8>, touched: &[usize]) {
     for (_, bag) in BAGS_3 {
         for o in (bag..bag + 4 * (SLOTS_3 + BOX)).step_by(4) {
             if settle(d, o, touched) {
-                d[o + 2] = number_colour(d[o]);
-                d[o + 3] = 0;
+                d[o + 2..o + 4].fill(0);
+                d[o + COLOUR] = number_colour(d[o]);
             }
         }
     }
@@ -436,6 +499,45 @@ mod tests {
         let out = saved(&doc, parse_2);
         assert_eq!(out[BAG_2..BAG_2 + 12], [0x0F, 255, 1, 0, 0x0F, 255, 2, 0, 0, 0, 0, 0]);
         assert_eq!(out[BOX_2 + 16..BOX_2 + 20], [0x23, 1, 0, 0]);
+    }
+
+    /// The block of a PlayStation save as the GameCube keeps it.
+    fn gci(id: &[u8], block: &[u8]) -> Vec<u8> {
+        let mut d = vec![0u8; GCI];
+        d[..3].copy_from_slice(id);
+        d[GC_TITLE..GC_TITLE + 14].copy_from_slice(b"RESIDENT EVIL ");
+        into_gamecube(&d, &block[..GC_SUM - GC_BLOCK])
+    }
+
+    #[test]
+    fn gamecube_saves() {
+        let mut d = blank("");
+        d[HEALTH_2 + 1] = 129;
+        let d = gci(b"GHA", &d);
+        assert!(looks_2(&d) && !looks_3(&d));
+        let mut doc = parse_2(&d).unwrap();
+        assert_eq!(doc.to_bytes().unwrap(), d);
+        doc.set("/General/Health", 200.into()).unwrap();
+        doc.set("/Item box/Slot 5/Item", "First Aid Spray".into()).unwrap();
+        let out = saved(&doc, parse_2);
+        assert_eq!(out[GC_BLOCK + HEALTH_2..][..2], [0, 200]);
+        assert_eq!(out[GC_BLOCK + BOX_2 + 16..][..4], [0x23, 1, 0, 0]);
+        assert_eq!(be32(&out, GC_SUM), bytes_sum(&out[GC_TITLE..GC_SUM]));
+
+        let mut d = blank("");
+        d[HEALTH_3 + 1] = 200;
+        for (_, bag) in BAGS_3 {
+            d[bag + COUNT_3] = 8;
+        }
+        let d = gci(b"GLE", &d);
+        assert!(looks_3(&d) && !looks_2(&d));
+        let mut doc = parse_3(&d).unwrap();
+        doc.set("/Carlos/Inventory/Slot 2/Item", "Freeze Rounds".into()).unwrap();
+        let out = saved(&doc, parse_3);
+        assert_eq!(out[GC_BLOCK + BAGS_3[1].1 + 4..][..4], [0x1B, 1, 0, 13]);
+        let mut bad = out.clone();
+        bad[GC_BLOCK + 0x100] ^= 1;
+        assert!(!looks_3(&bad));
     }
 
     #[test]

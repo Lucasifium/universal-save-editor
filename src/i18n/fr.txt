@@ -63962,11 +63962,11 @@ An emulator's Controller Pak file (.mpk) of the Nintendo 64 game. Current level,
 A GameCube .gci or PlayStation 2 save. Current mission, the high score and medal of every mission, and the gold and platinum rewards of each save slot.
 = Une sauvegarde GameCube (.gci) ou PlayStation 2. Mission en cours, meilleur score et médaille de chaque mission, et récompenses d'or et de platine de chaque emplacement.
 
-A PlayStation save (memory card, .mcs, .psx or .psv) of either disc. Health, the inventory and all 64 item box slots with item and quantity.
-= Une sauvegarde PlayStation (carte mémoire, .mcs, .psx ou .psv) de l'un des deux disques. Santé, inventaire et les 64 emplacements du coffre, avec objet et quantité.
+A PlayStation save (memory card, .mcs, .psx or .psv) of either disc, or a GameCube save (.gci). Health, the inventory and all 64 item box slots with item and quantity.
+= Une sauvegarde PlayStation (carte mémoire, .mcs, .psx ou .psv) de l'un des deux disques, ou une sauvegarde GameCube (.gci). Santé, inventaire et les 64 emplacements du coffre, avec objet et quantité.
 
-A PlayStation save (memory card, .mcs, .psx or .psv). Health, and the inventory and 64 item box slots of Jill and Carlos with item and quantity.
-= Une sauvegarde PlayStation (carte mémoire, .mcs, .psx ou .psv). Santé, inventaire et 64 emplacements de coffre de Jill et de Carlos, avec objet et quantité.
+A PlayStation save (memory card, .mcs, .psx or .psv), or a GameCube save (.gci). Health, and the inventory and 64 item box slots of Jill and Carlos with item and quantity.
+= Une sauvegarde PlayStation (carte mémoire, .mcs, .psx ou .psv), ou une sauvegarde GameCube (.gci). Santé, inventaire et 64 emplacements de coffre de Jill et de Carlos, avec objet et quantité.
 
 Close the emulator first. A quantity of 255 never runs out.
 = Fermez d'abord l'émulateur. Une quantité de 255 ne s'épuise jamais.
@@ -79499,6 +79499,195 @@ The save folder on a PlayStation 2 card. Upgrades of the pilot and the three rob
 The save folder on a PlayStation 2 card. The energy of Jen's four demon forms. Close the emulator first.
 = Le dossier de sauvegarde d'une carte PlayStation 2. L'énergie des quatre formes démoniaques de Jen. Fermez d'abord l'émulateur.
 
+A .vms or .dci file from a Dreamcast memory card. The party's money. Close the emulator first.
+= Un fichier .vms ou .dci d'une carte mémoire Dreamcast. L'argent du groupe. Fermez d'abord l'émulateur.
+
+A .vms or .dci file from a Dreamcast memory card. Your driver's money. Close the emulator first.
+= Un fichier .vms ou .dci d'une carte mémoire Dreamcast. L'argent de votre pilote. Fermez d'abord l'émulateur.
+
+A .vms or .dci file from a Dreamcast memory card. The funds of your army. Close the emulator first.
+= Un fichier .vms ou .dci d'une carte mémoire Dreamcast. Les fonds de votre armée. Fermez d'abord l'émulateur.
+
+A .vms or .dci file from a Dreamcast memory card. HP, EP, EVP and the six nutrients of your creature. Close the emulator first.
+= Un fichier .vms ou .dci d'une carte mémoire Dreamcast. PV, EP, EVP et les six nutriments de votre créature. Fermez d'abord l'émulateur.
+
+A .vms or .dci file from a Dreamcast memory card. Truguts, pit droids, parts and podracers of up to four pilots. Close the emulator first.
+= Un fichier .vms ou .dci d'une carte mémoire Dreamcast. Truguts, droïdes mécaniciens, pièces et modules de course de quatre pilotes au plus. Fermez d'abord l'émulateur.
+
+Game screen: Truguts, pit droids, parts and podracers of up to four pilots
+= Écran de jeu : Truguts, droïdes mécaniciens, pièces et modules de course de quatre pilotes au plus
+
+Game screen: your driver's money
+= Écran de jeu : l'argent de votre pilote
+
+Game screen: funds
+= Écran de jeu : fonds
+
+Game screen: your team's cash
+= Écran de jeu : l'argent de votre équipe
+
+Game screen: the gems of each file
+= Écran de jeu : les gemmes de chaque partie
+
+Game screen: money, lives and stats of every fighter
+= Écran de jeu : argent, vies et statistiques de chaque combattant
+
+Game screen: your creature's HP, EP, EVP and nutrients
+= Écran de jeu : PV, EP, EVP et nutriments de votre créature
+
+Game screen: the rank and score of every stage, SOS missions and languages
+= Écran de jeu : le rang et le score de chaque niveau, les missions SOS et les langues
+
+Game screen: rings, levels, skill points, seeds, coins and skills of Sonic, Amy, Knuckles and Tails
+= Écran de jeu : anneaux, niveaux, points de compétence, graines, pièces et compétences de Sonic, Amy, Knuckles et Tails
+
+gamedata.sav from %APPDATA%\\SEGA\\SonicFrontiers\\steam\\<Steam id>. Rings, levels, skill points, seeds, coins and skills, also for Amy, Knuckles and Tails in the Final Horizon story. A save from the Switch opens too. Close the game first.
+= gamedata.sav de %APPDATA%\SEGA\SonicFrontiers\steam\<ID Steam>. Anneaux, niveaux, points de compétence, graines, pièces et compétences, aussi pour Amy, Knuckles et Tails dans l'histoire Final Horizon. Une sauvegarde de la Switch s'ouvre aussi. Fermez d'abord le jeu.
+
+save<n>.sav from %APPDATA%\\Wayforward\\ShantaeSiren. The gems of each file. A save from the Switch opens too. Close the game first.
+= save<n>.sav de %APPDATA%\Wayforward\ShantaeSiren. Les gemmes de chaque partie. Une sauvegarde de la Switch s'ouvre aussi. Fermez d'abord le jeu.
+
+savedata.xml from <game folder>\\savedata\\<Steam account number>. The rank and score of every stage, SOS missions and languages. Close the game first.
+= savedata.xml de <dossier du jeu>\savedata\<numéro de compte Steam>. Le rang et le score de chaque niveau, les missions SOS et les langues. Fermez d'abord le jeu.
+
+savegame_file00.dat, or another numbered file, from a Switch save. Money, lives and stats of every fighter. The last three go by number. Close the game first.
+= savegame_file00.dat, ou un autre fichier numéroté, d'une sauvegarde Switch. Argent, vies et statistiques de chaque combattant. Les trois derniers portent un numéro. Fermez d'abord le jeu.
+
+player.dat from the game's save folder on a PlayStation 2 memory card. Your team's cash. Close the emulator first.
+= player.dat du dossier de sauvegarde du jeu sur une carte mémoire PlayStation 2. L'argent de votre équipe. Fermez d'abord l'émulateur.
+
+player.dat in the game's save folder on a PlayStation 2 card
+= player.dat dans le dossier de sauvegarde du jeu sur une carte PlayStation 2
+
+savegame_file00.dat (title id 0100394011C30000)
+= savegame_file00.dat (ID du titre 0100394011C30000)
+
+Nutrients
+= Nutriments
+
+Calcium
+= Calcium
+
+SOS missions cleared
+= Missions SOS réussies
+
+Languages
+= Langues
+
+Stage records
+= Records des niveaux
+
+Ring count
+= Nombre d'anneaux
+
+Ring level
+= Niveau d'anneaux
+
+Red Seeds of Power
+= Graines rouges de puissance
+
+Blue Seeds of Defense
+= Graines bleues de défense
+
+Purple Coins
+= Pièces violettes
+
+Treasure Tokens
+= Jetons de trésor
+
+Gold Cards
+= Cartes dorées
+
+EVP
+= EVP
+
+HC
+= HC
+
+NBIO
+= NBIO
+
+Scott
+= Scott
+
+Kim
+= Kim
+
+Stephen Stills
+= Stephen Stills
+
+Ramona
+= Ramona
+
+Cyloop
+= Cyloop
+
+Quick Cyloop
+= Quick Cyloop
+
+Recovery Smash
+= Recovery Smash
+
+Air Trick
+= Air Trick
+
+Sonic Boom
+= Sonic Boom
+
+Loop Kick
+= Loop Kick
+
+Spin Slash
+= Spin Slash
+
+Stomp Attack
+= Stomp Attack
+
+Homing Shot
+= Homing Shot
+
+Cross Slash
+= Cross Slash
+
+Auto Combo
+= Auto Combo
+
+Slot 1: parts
+= Emplacement 1 : pièces
+
+Slot 1: condition
+= Emplacement 1 : condition
+
+Slot 1: podracers
+= Emplacement 1 : modules de course
+
+Slot 2: parts
+= Emplacement 2 : pièces
+
+Slot 2: condition
+= Emplacement 2 : condition
+
+Slot 2: podracers
+= Emplacement 2 : modules de course
+
+Slot 3: parts
+= Emplacement 3 : pièces
+
+Slot 3: condition
+= Emplacement 3 : condition
+
+Slot 3: podracers
+= Emplacement 3 : modules de course
+
+Slot 4: parts
+= Emplacement 4 : pièces
+
+Slot 4: condition
+= Emplacement 4 : condition
+
+Slot 4: podracers
+= Emplacement 4 : modules de course
+
 Game screen: the Pokédex and the high scores of both tables
 = Écran de jeu : le Pokédex et les meilleurs scores des deux tables
 
@@ -79591,6 +79780,192 @@ Demolition Shot option
 
 Stage select
 = Choix du niveau
+
+A GameCube save (.gci). You can change money and the level, HP and stats of all six characters.
+= Une sauvegarde GameCube (.gci). Modifiable : argent, niveau, PV et caractéristiques des six personnages.
+
+Game screen: money and the level, HP and stats of all six characters
+= Écran de jeu : argent, niveau, PV et caractéristiques des six personnages
+
+Deck class
+= Classe du deck
+
+A GameCube save (.gci). You can change the party's TP and the experience of every character.
+= Une sauvegarde GameCube (.gci). Modifiable : TP de l'équipe, expérience de chaque personnage.
+
+Game screen: the party's TP and the experience of every character
+= Écran de jeu : TP de l'équipe, expérience de chaque personnage
+
+A GameCube save (.gci). You can change money, Happy Points, and battery.
+= Une sauvegarde GameCube (.gci). Modifiable : argent, Happy Points, batterie.
+
+Game screen: money, Happy Points, and battery
+= Écran de jeu : argent, Happy Points, batterie
+
+Happy Points
+= Happy Points
+
+Max battery
+= Batterie max.
+
+A GameCube save (.gci). You can change SB Points and reputation.
+= Une sauvegarde GameCube (.gci). Modifiable : SB Points, réputation.
+
+Game screen: SB Points and reputation
+= Écran de jeu : SB Points, réputation
+
+SB Points
+= SB Points
+
+A GameCube save (.gci). You can change skill points.
+= Une sauvegarde GameCube (.gci). Modifiable : points de compétence.
+
+A GameCube save (.gci). You can change studs and the minikits of every chapter.
+= Une sauvegarde GameCube (.gci). Modifiable : studs, minikits de chaque chapitre.
+
+Game screen: studs and the minikits of every chapter
+= Écran de jeu : studs, minikits de chaque chapitre
+
+Slot 1: Episode I
+= Emplacement 1 : Épisode I
+
+Slot 1: Episode II
+= Emplacement 1 : Épisode II
+
+Slot 1: Episode III
+= Emplacement 1 : Épisode III
+
+Slot 2: Episode I
+= Emplacement 2 : Épisode I
+
+Slot 2: Episode II
+= Emplacement 2 : Épisode II
+
+Slot 2: Episode III
+= Emplacement 2 : Épisode III
+
+Slot 3: Episode I
+= Emplacement 3 : Épisode I
+
+Slot 3: Episode II
+= Emplacement 3 : Épisode II
+
+Slot 3: Episode III
+= Emplacement 3 : Épisode III
+
+A GameCube save (.gci). You can change studs, finished chapters, minikits, gold bricks, and red bricks.
+= Une sauvegarde GameCube (.gci). Modifiable : studs, chapitres terminés, minikits, briques dorées, briques rouges.
+
+Game screen: studs, finished chapters, minikits, gold bricks, and red bricks
+= Écran de jeu : studs, chapitres terminés, minikits, briques dorées, briques rouges
+
+Episode IV
+= Épisode IV
+
+Story unlocked
+= Histoire débloquée
+
+Story done
+= Histoire terminée
+
+Free play unlocked
+= Jeu libre débloqué
+
+Free play done
+= Jeu libre terminé
+
+Gold brick
+= Brique dorée
+
+Episode V
+= Épisode V
+
+Episode VI
+= Épisode VI
+
+A GameCube save (.gci). You can change how many of each card you own.
+= Une sauvegarde GameCube (.gci). Modifiable : nombre d'exemplaires de chaque carte.
+
+Game screen: how many of each card you own
+= Écran de jeu : nombre d'exemplaires de chaque carte
+
+A GameCube save (.gci). You can change the skill in each element and how many of each card you own.
+= Une sauvegarde GameCube (.gci). Modifiable : compétence dans chaque élément, nombre d'exemplaires de chaque carte.
+
+Game screen: the skill in each element and how many of each card you own
+= Écran de jeu : compétence dans chaque élément, nombre d'exemplaires de chaque carte
+
+A GameCube save (.gci). You can change money.
+= Une sauvegarde GameCube (.gci). Modifiable : argent.
+
+A GameCube save (.gci). You can change points, continues, and suits.
+= Une sauvegarde GameCube (.gci). Modifiable : points, continuations, combinaisons.
+
+Game screen: points, continues, and suits
+= Écran de jeu : points, continuations, combinaisons
+
+Slot 1: suits
+= Emplacement 1 : combinaisons
+
+Slot 2: suits
+= Emplacement 2 : combinaisons
+
+Slot 3: suits
+= Emplacement 3 : combinaisons
+
+Slot 4: suits
+= Emplacement 4 : combinaisons
+
+Slot 5: suits
+= Emplacement 5 : combinaisons
+
+A GameCube save (.gci). You can change Manliness points and SpongeBob's and Patrick's upgrades.
+= Une sauvegarde GameCube (.gci). Modifiable : points de virilité, améliorations de Bob l'éponge et Patrick.
+
+Game screen: Manliness points and SpongeBob's and Patrick's upgrades
+= Écran de jeu : points de virilité, améliorations de Bob l'éponge et Patrick
+
+Manliness points
+= Points de virilité
+
+SpongeBob
+= Bob l'éponge
+
+Upgrade 1
+= Amélioration 1
+
+Upgrade 2
+= Amélioration 2
+
+Upgrade 3
+= Amélioration 3
+
+Upgrade 4
+= Amélioration 4
+
+Patrick
+= Patrick
+
+A GameCube save (.gci). You can change the experience, super moves and upgrades of both heroes.
+= Une sauvegarde GameCube (.gci). Modifiable : expérience, super attaques et améliorations des deux héros.
+
+Game screen: the experience, super moves and upgrades of both heroes
+= Écran de jeu : expérience, super attaques et améliorations des deux héros
+
+Upgrade 5
+= Amélioration 5
+
+shared_card_1.mcd, <save>.mcs (one save per card slot), <game>.gci
+= shared_card_1.mcd, <save>.mcs (une sauvegarde par emplacement de carte), <game>.gci
+
+A GameCube save (.gci). You can change units.
+= Une sauvegarde GameCube (.gci). Modifiable : unités.
+
+A GameCube save (.gci). You can change coins and lives.
+= Une sauvegarde GameCube (.gci). Modifiable : pièces et vies.
+
+Game screen: coins and lives
+= Écran de jeu : pièces et vies
 
 1-Ups
 = 1-Ups
@@ -80023,6 +80398,12 @@ inventory.rage in the folder of a save (GAMES-AUTOSAVE, GAMES-RAGE_<number>)
 
 Game screen: the artifacts you have found, with money and upgrade levels shown
 = Écran de jeu : les artefacts trouvés ; l'argent et les niveaux d'amélioration sont affichés
+
+A GameCube save (.gci). You can change coins.
+= Une sauvegarde GameCube (.gci). Modifiable : pièces.
+
+Game screen: every Pokémon in the boxes: level, nature, held item, moves, friendship, IVs and EVs
+= Écran de jeu : chaque Pokémon des boîtes : niveau, nature, objet tenu, capacités, bonheur, IV et EV
 
 Big Renewal Bean
 = Big Renewal Bean
