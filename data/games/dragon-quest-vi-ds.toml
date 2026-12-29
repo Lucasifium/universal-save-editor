@@ -1,0 +1,60 @@
+name = "Dragon Quest VI"
+tab = "Party"
+accent = [60, 90, 190]
+kind = "Dragon Quest VI save"
+markers = []
+subtitle = '''A .sav or .dsv file of the Nintendo DS game. Gold, the bank, and the experience, HP and MP of each character in every slot. Close the emulator first.'''
+
+[[sections]]
+title = "Save slot 1"
+rows = [
+    ["Gold coins", "/Slot 1/Party/Gold coins"],
+    ["Gold coins in the bank", "/Slot 1/Party/Gold coins in the bank"],
+]
+
+[[tables]]
+title = "Characters, save slot 1"
+path = "/Slot 1/Characters"
+cols = [
+    ["Experience", "/Experience"],
+    ["HP", "/HP"],
+    ["Highest HP", "/Highest HP"],
+    ["MP", "/MP"],
+    ["Highest MP", "/Highest MP"],
+]
+
+[[sections]]
+title = "Save slot 2"
+rows = [
+    ["Gold coins", "/Slot 2/Party/Gold coins"],
+    ["Gold coins in the bank", "/Slot 2/Party/Gold coins in the bank"],
+]
+
+[[tables]]
+title = "Characters, save slot 2"
+path = "/Slot 2/Characters"
+cols = [
+    ["Experience", "/Experience"],
+    ["HP", "/HP"],
+    ["Highest HP", "/Highest HP"],
+    ["MP", "/MP"],
+    ["Highest MP", "/Highest MP"],
+]
+
+[[sections]]
+title = "Save slot 3"
+rows = [
+    ["Gold coins", "/Slot 3/Party/Gold coins"],
+    ["Gold coins in the bank", "/Slot 3/Party/Gold coins in the bank"],
+]
+
+[[tables]]
+title = "Characters, save slot 3"
+path = "/Slot 3/Characters"
+cols = [
+    ["Experience", "/Experience"],
+    ["HP", "/HP"],
+    ["Highest HP", "/Highest HP"],
+    ["MP", "/MP"],
+    ["Highest MP", "/Highest MP"],
+]

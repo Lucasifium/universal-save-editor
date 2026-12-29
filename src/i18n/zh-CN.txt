@@ -74793,12 +74793,6 @@ Silver Shield
 Enchanted Shield
 = Enchanted Shield
 
-Game screen: health, armor, ammo, weapons and artifacts
-= 游戏界面：生命值、护甲、弹药、武器和神器
-
-A .dsg file from the game folder. Health, armor, ammo, weapons and artifacts. Close the game first.
-= 游戏文件夹中的 .dsg 文件。生命值、护甲、弹药、武器和神器。请先关闭游戏。
-
 Game screen: skills of every operative
 = 游戏界面：每名队员的技能
 
@@ -75503,6 +75497,186 @@ SavefileSet_0.dat from the save_steam folder. The money of each saved game. Clos
 
 Score when the level began
 = 关卡开始时的得分
+
+Airlines
+= 航空公司
+
+Game<number>.dat from the savegame folder. The money of all four airlines. Close the game first.
+= savegame 文件夹中的 Game<number>.dat。四家航空公司的资金。请先关闭游戏。
+
+SAVEGAME from the folder of the PlayStation 3 save. The ammo of each weapon. Close the game first.
+= PlayStation 3 存档文件夹中的 SAVEGAME。每件武器的弹药。请先关闭游戏。
+
+Investigators
+= 调查员
+
+lastTurn.data and levelStart.data. The health of each investigator. Close the game first.
+= lastTurn.data 和 levelStart.data。每位调查员的生命值。请先关闭游戏。
+
+CWMD.sav. The ammo of the weapons carried. Close the game first.
+= CWMD.sav。所带武器的弹药。请先关闭游戏。
+
+Profile_<name>_PlayerState.dpt and Profile_<name>_GroupState.dat. Health and the ammo of each weapon. Change both files the same way. Close the game first.
+= Profile_<name>_PlayerState.dpt 和 Profile_<name>_GroupState.dat。生命值和每件武器的弹药。请对两个文件做同样的修改。请先关闭游戏。
+
+save.<number> from the saves folder. The day, the restarts and what has happened today. Close the game first.
+= saves 文件夹中的 save.<number>。天数、重新开始次数和今天发生的事。请先关闭游戏。
+
+A .sav or .dsv file of the Nintendo DS game. Gold, the bank, and the experience, HP and MP of each character in every slot. Close the emulator first.
+= Nintendo DS 游戏的 .sav 或 .dsv 文件。每个存档位的金币、银行，以及每个角色的经验值、HP 和 MP。请先关闭模拟器。
+
+Gold coins in the bank
+= 银行里的金币
+
+player_a.dat from GTADATA. The best score of each player in every chapter. A chapter with -1 is still closed. Close the game first.
+= GTADATA 中的 player_a.dat。每位玩家在每一章的最高分。-1 表示该章尚未开放。请先关闭游戏。
+
+HTICSAV<number>.HSG / doomsav<number>.dsg. Health, armor, ammo, weapons, keys and the artifacts carried. Close the game first.
+= HTICSAV<number>.HSG / doomsav<number>.dsg。生命值、护甲、弹药、武器、钥匙和携带的神器。请先关闭游戏。
+
+CAM_, CAR_ and LOW_ saves from PlayersProfiles, also those of Sabre Squadron. The seven skills of each soldier, from 0 to 100, in the order the save keeps them. Close the game first.
+= PlayersProfiles 中的 CAM_、CAR_ 和 LOW_ 存档，也包括 Sabre Squadron 的存档。每名士兵的七项技能（0 到 100），按存档中的顺序排列。请先关闭游戏。
+
+userState.hcsf. Arcade mode, Christina and the highest difficulty of each finished level. Close the game first.
+= userState.hcsf。街机模式、克里斯蒂娜以及每个已完成关卡的最高难度。请先关闭游戏。
+
+savedata0_y0.dat holds the career: money, fans, cars and team. savedata0_ag.dat holds the wins and races. Close the game first.
+= savedata0_y0.dat 保存生涯：金钱、车迷、赛车和车队。savedata0_ag.dat 保存胜场和比赛数。请先关闭游戏。
+
+Money earned in all
+= 累计赚到的金钱
+
+Built for
+= 适用赛道
+
+Aerodynamics
+= 空气动力
+
+OL_<date>.sav. The batteries for the camera and how full the one in it is. Close the game first.
+= OL_<date>.sav。摄像机的电池数量和当前电池的电量。请先关闭游戏。
+
+Battery charge (%)
+= 电池电量（%）
+
+Last checkpoint
+= 最后的检查点
+
+Save - <date>.bytes. The drachmas in the treasury. Close the game first.
+= Save - <date>.bytes。国库中的德拉克马。请先关闭游戏。
+
+Drachmas
+= 德拉克马
+
+vip<number>.sav. The score. Close the game first.
+= vip<number>.sav。分数。请先关闭游戏。
+
+Computer
+= 电脑
+
+First meeting held
+= 已初次见面
+
+Worked today
+= 今天已工作
+
+Weapon ordered
+= 已订购武器
+
+Knife received
+= 已收到刀
+
+Owl dead
+= 猫头鹰已死
+
+No armor
+= 无护甲
+
+Elven Wand
+= 精灵魔杖
+
+Yellow key
+= 黄钥匙
+
+Green key
+= 绿钥匙
+
+Blue key
+= 蓝钥匙
+
+Arcade mode
+= 街机模式
+
+Christina
+= 克里斯蒂娜
+
+Game screen: money of all four airlines
+= 游戏界面：四家航空公司的资金
+
+Game screen: ammo of every weapon carried
+= 游戏界面：所带每件武器的弹药
+
+Game screen: health of each investigator
+= 游戏界面：每位调查员的生命值
+
+Game screen: ammo of the weapons carried
+= 游戏界面：所带武器的弹药
+
+Game screen: health and the ammo of each weapon
+= 游戏界面：生命值和每件武器的弹药
+
+Game screen: day, restarts and the events of the day
+= 游戏界面：天数、重新开始次数和当天的事件
+
+Game screen: gold, bank, and the experience, HP and MP of each character in every slot
+= 游戏界面：每个存档位的金币、银行，以及每个角色的经验值、HP 和 MP
+
+Game screen: best score of each player in every chapter
+= 游戏界面：每位玩家在每一章的最高分
+
+Game screen: health, armor, ammo, weapons, keys and artifacts
+= 游戏界面：生命值、护甲、弹药、武器、钥匙和神器
+
+Game screen: skills of each soldier, also in Sabre Squadron
+= 游戏界面：每名士兵的技能，也支持 Sabre Squadron
+
+Game screen: arcade mode, Christina and the highest difficulty of each finished level
+= 游戏界面：街机模式、克里斯蒂娜以及每个已完成关卡的最高难度
+
+Game screen: career money, fans, cars and team, and the wins and races
+= 游戏界面：生涯的金钱、车迷、赛车和车队，以及胜场和比赛数
+
+Game screen: camera batteries and how full the one in it is
+= 游戏界面：摄像机的电池数量和当前电池的电量
+
+Game screen: drachmas in the treasury
+= 游戏界面：国库中的德拉克马
+
+save_<number>.sav. Money, and unlimited money on or off. Close the game first.
+= save_<number>.sav。金钱，以及无限金钱的开关。请先关闭游戏。
+
+playerData.deq. Which of the eight levels are unlocked. Close the game first.
+= playerData.deq。八个关卡中哪些已解锁。请先关闭游戏。
+
+savegame<number>.dat. Which levels are open and finished. Close the game first.
+= savegame<number>.dat。哪些关卡已开放和已完成。请先关闭游戏。
+
+Last open level
+= 最后开放的关卡
+
+Next level open
+= 下一关已开放
+
+All cats found
+= 已找到所有猫
+
+All collectibles found
+= 已找到所有收集品
+
+Game screen: which of the eight levels are unlocked
+= 游戏界面：八个关卡中哪些已解锁
+
+Game screen: levels open and finished
+= 游戏界面：已开放和已完成的关卡
 
 Keen
 = Keen

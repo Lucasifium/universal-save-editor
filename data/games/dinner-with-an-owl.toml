@@ -1,0 +1,22 @@
+name = "Dinner With an Owl"
+tab = "Story"
+accent = [130, 90, 60]
+kind = "Dinner With an Owl save"
+markers = ["/Story/Day"]
+subtitle = '''save.<number> from the saves folder. The day, the restarts and what has happened today. Close the game first.'''
+tiles = [
+    ["Day", "/Story/Day"],
+    ["Restarts", "/Story/Restarts"],
+]
+
+[[sections]]
+title = "Story"
+rows = [
+    ["Day", "/Story/Day"],
+    ["Restarts", "/Story/Restarts"],
+]
+
+[[lists]]
+title = "Events"
+path = "/Events"
+shape = "map"

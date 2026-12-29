@@ -833,6 +833,8 @@ pub mod world_in_conflict;
 pub mod red_faction;
 pub mod mdk;
 pub mod pariah;
+mod army_of_two;
+mod dragon_quest6;
 mod pc;
 pub mod moh_airborne;
 pub mod sof;
@@ -1251,6 +1253,8 @@ const ADVENTURES: &[Format] = &[
 
 /// PC games whose saves are plain numbers at places of their own.
 const PLAIN_PC: &[Format] = &[
+    (army_of_two::looks, army_of_two::parse),
+    (dragon_quest6::looks, dragon_quest6::parse),
     (ys_celceta::looks, ys_celceta::parse),
     (dw6::looks, dw6::parse),
     (orochiz::looks, orochiz::parse),

@@ -74763,12 +74763,6 @@ Silver Shield
 Enchanted Shield
 = Enchanted Shield
 
-Game screen: health, armor, ammo, weapons and artifacts
-= 게임 화면: 체력, 방어구, 탄약, 무기, 유물
-
-A .dsg file from the game folder. Health, armor, ammo, weapons and artifacts. Close the game first.
-= 게임 폴더의 .dsg 파일. 체력, 방어구, 탄약, 무기, 유물. 먼저 게임을 종료하세요.
-
 Game screen: skills of every operative
 = 게임 화면: 모든 대원의 스킬
 
@@ -75473,6 +75467,186 @@ SavefileSet_0.dat from the save_steam folder. The money of each saved game. Clos
 
 Score when the level began
 = 레벨 시작 시 점수
+
+Airlines
+= 항공사
+
+Game<number>.dat from the savegame folder. The money of all four airlines. Close the game first.
+= savegame 폴더의 Game<number>.dat. 네 항공사 모두의 돈. 먼저 게임을 종료하세요.
+
+SAVEGAME from the folder of the PlayStation 3 save. The ammo of each weapon. Close the game first.
+= PlayStation 3 세이브 폴더의 SAVEGAME. 각 무기의 탄약. 먼저 게임을 종료하세요.
+
+Investigators
+= 조사관
+
+lastTurn.data and levelStart.data. The health of each investigator. Close the game first.
+= lastTurn.data와 levelStart.data. 각 조사관의 체력. 먼저 게임을 종료하세요.
+
+CWMD.sav. The ammo of the weapons carried. Close the game first.
+= CWMD.sav. 가지고 있는 무기의 탄약. 먼저 게임을 종료하세요.
+
+Profile_<name>_PlayerState.dpt and Profile_<name>_GroupState.dat. Health and the ammo of each weapon. Change both files the same way. Close the game first.
+= Profile_<name>_PlayerState.dpt와 Profile_<name>_GroupState.dat. 체력과 각 무기의 탄약. 두 파일을 똑같이 바꾸세요. 먼저 게임을 종료하세요.
+
+save.<number> from the saves folder. The day, the restarts and what has happened today. Close the game first.
+= saves 폴더의 save.<number>. 날짜, 다시 시작한 횟수, 오늘 있었던 일. 먼저 게임을 종료하세요.
+
+A .sav or .dsv file of the Nintendo DS game. Gold, the bank, and the experience, HP and MP of each character in every slot. Close the emulator first.
+= 닌텐도 DS 게임의 .sav 또는 .dsv 파일. 각 슬롯의 골드, 은행, 각 캐릭터의 경험치, HP, MP. 먼저 에뮬레이터를 종료하십시오.
+
+Gold coins in the bank
+= 은행에 맡긴 금화
+
+player_a.dat from GTADATA. The best score of each player in every chapter. A chapter with -1 is still closed. Close the game first.
+= GTADATA의 player_a.dat. 각 플레이어의 장별 최고 점수. -1인 장은 아직 닫혀 있습니다. 먼저 게임을 종료하세요.
+
+HTICSAV<number>.HSG / doomsav<number>.dsg. Health, armor, ammo, weapons, keys and the artifacts carried. Close the game first.
+= HTICSAV<number>.HSG / doomsav<number>.dsg. 체력, 방어구, 탄약, 무기, 열쇠와 가지고 있는 아티팩트. 먼저 게임을 종료하세요.
+
+CAM_, CAR_ and LOW_ saves from PlayersProfiles, also those of Sabre Squadron. The seven skills of each soldier, from 0 to 100, in the order the save keeps them. Close the game first.
+= PlayersProfiles의 CAM_, CAR_, LOW_ 세이브. Sabre Squadron의 세이브도 됩니다. 각 병사의 일곱 스킬(0~100)을 세이브에 저장된 순서대로 보여 줍니다. 먼저 게임을 종료하세요.
+
+userState.hcsf. Arcade mode, Christina and the highest difficulty of each finished level. Close the game first.
+= userState.hcsf. 아케이드 모드, 크리스티나, 완료한 각 레벨의 최고 난이도. 먼저 게임을 종료하세요.
+
+savedata0_y0.dat holds the career: money, fans, cars and team. savedata0_ag.dat holds the wins and races. Close the game first.
+= savedata0_y0.dat에는 커리어(돈, 팬, 차, 팀)가, savedata0_ag.dat에는 승리와 레이스 수가 있습니다. 먼저 게임을 종료하세요.
+
+Money earned in all
+= 지금까지 번 돈
+
+Built for
+= 용도
+
+Aerodynamics
+= 공기역학
+
+OL_<date>.sav. The batteries for the camera and how full the one in it is. Close the game first.
+= OL_<date>.sav. 카메라 배터리 수와 끼워진 배터리의 잔량. 먼저 게임을 종료하세요.
+
+Battery charge (%)
+= 배터리 잔량(%)
+
+Last checkpoint
+= 마지막 체크포인트
+
+Save - <date>.bytes. The drachmas in the treasury. Close the game first.
+= Save - <date>.bytes. 금고에 있는 드라크마. 먼저 게임을 종료하세요.
+
+Drachmas
+= 드라크마
+
+vip<number>.sav. The score. Close the game first.
+= vip<number>.sav. 점수. 먼저 게임을 종료하세요.
+
+Computer
+= 컴퓨터
+
+First meeting held
+= 첫 만남을 가짐
+
+Worked today
+= 오늘 일함
+
+Weapon ordered
+= 무기 주문함
+
+Knife received
+= 칼을 받음
+
+Owl dead
+= 올빼미 사망
+
+No armor
+= 방어구 없음
+
+Elven Wand
+= 엘프 지팡이
+
+Yellow key
+= 노란 열쇠
+
+Green key
+= 초록 열쇠
+
+Blue key
+= 파란 열쇠
+
+Arcade mode
+= 아케이드 모드
+
+Christina
+= 크리스티나
+
+Game screen: money of all four airlines
+= 게임 화면: 네 항공사 모두의 돈
+
+Game screen: ammo of every weapon carried
+= 게임 화면: 가지고 있는 모든 무기의 탄약
+
+Game screen: health of each investigator
+= 게임 화면: 각 조사관의 체력
+
+Game screen: ammo of the weapons carried
+= 게임 화면: 가지고 있는 무기의 탄약
+
+Game screen: health and the ammo of each weapon
+= 게임 화면: 체력과 각 무기의 탄약
+
+Game screen: day, restarts and the events of the day
+= 게임 화면: 날짜, 다시 시작한 횟수, 그날의 일
+
+Game screen: gold, bank, and the experience, HP and MP of each character in every slot
+= 게임 화면: 각 슬롯의 골드, 은행, 각 캐릭터의 경험치, HP, MP
+
+Game screen: best score of each player in every chapter
+= 게임 화면: 각 플레이어의 장별 최고 점수
+
+Game screen: health, armor, ammo, weapons, keys and artifacts
+= 게임 화면: 체력, 방어구, 탄약, 무기, 열쇠와 아티팩트
+
+Game screen: skills of each soldier, also in Sabre Squadron
+= 게임 화면: 각 병사의 스킬, Sabre Squadron도 포함
+
+Game screen: arcade mode, Christina and the highest difficulty of each finished level
+= 게임 화면: 아케이드 모드, 크리스티나, 완료한 각 레벨의 최고 난이도
+
+Game screen: career money, fans, cars and team, and the wins and races
+= 게임 화면: 커리어의 돈, 팬, 차, 팀과 승리 및 레이스 수
+
+Game screen: camera batteries and how full the one in it is
+= 게임 화면: 카메라 배터리 수와 끼워진 배터리의 잔량
+
+Game screen: drachmas in the treasury
+= 게임 화면: 금고에 있는 드라크마
+
+save_<number>.sav. Money, and unlimited money on or off. Close the game first.
+= save_<number>.sav. 돈, 그리고 무제한 돈 켜기/끄기. 먼저 게임을 종료하세요.
+
+playerData.deq. Which of the eight levels are unlocked. Close the game first.
+= playerData.deq. 여덟 레벨 중 잠금 해제된 레벨. 먼저 게임을 종료하세요.
+
+savegame<number>.dat. Which levels are open and finished. Close the game first.
+= savegame<number>.dat. 열린 레벨과 완료한 레벨. 먼저 게임을 종료하세요.
+
+Last open level
+= 마지막으로 열린 레벨
+
+Next level open
+= 다음 레벨 열림
+
+All cats found
+= 모든 고양이 발견
+
+All collectibles found
+= 모든 수집품 발견
+
+Game screen: which of the eight levels are unlocked
+= 게임 화면: 여덟 레벨 중 잠금 해제된 레벨
+
+Game screen: levels open and finished
+= 게임 화면: 열린 레벨과 완료한 레벨
 
 Keen
 = Keen
