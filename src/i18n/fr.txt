@@ -81027,13 +81027,13 @@ A .dsc file from the game's Save folder. The ammo you carry. Close the game firs
 = Un fichier .dsc du dossier Save du jeu. Les munitions que vous portez. Fermez d'abord le jeu.
 
 A PlayStation 2 save, on a memory card or exported as a single file. You can change Macca, the party's HP, MP and stats, items, and ammo.
-= Une sauvegarde PlayStation 2, sur une carte mémoire ou exportée dans un seul fichier. Modifiable : maccas, PV, PM et caractéristiques du groupe, objets, munitions.
+= Une sauvegarde PlayStation 2, sur une carte mémoire ou exportée dans un seul fichier. Modifiable : maccas, PV, PM et caractéristiques du groupe, objets, munitions.
 
 A PlayStation 2 save, on a memory card or exported as a single file. You can change Raidou's HP and MAG, and the HP and MP of his demons.
-= Une sauvegarde PlayStation 2, sur une carte mémoire ou exportée dans un seul fichier. Modifiable : PV et MAG de Raidou, PV et PM de ses démons.
+= Une sauvegarde PlayStation 2, sur une carte mémoire ou exportée dans un seul fichier. Modifiable : PV et MAG de Raidou, PV et PM de ses démons.
 
 A PlayStation 2 save, on a memory card or exported as a single file. You can change weapons and accessories.
-= Une sauvegarde PlayStation 2, sur une carte mémoire ou exportée dans un seul fichier. Modifiable : armes, accessoires.
+= Une sauvegarde PlayStation 2, sur une carte mémoire ou exportée dans un seul fichier. Modifiable : armes, accessoires.
 
 A picture (.jpg) from saveGame\\profile.<name> in the game's folder, with the save inside. Health and ammo. Close the game first.
 = Une image (.jpg) de saveGame\\profile.<name>, dans le dossier du jeu, qui contient la sauvegarde. Santé et munitions. Fermez d'abord le jeu.
@@ -81045,13 +81045,13 @@ Demons
 = Démons
 
 Game screen: Macca, the party's HP, MP and stats, items, and ammo
-= Écran de jeu : maccas, PV, PM et caractéristiques du groupe, objets, munitions
+= Écran de jeu : maccas, PV, PM et caractéristiques du groupe, objets, munitions
 
 Game screen: Raidou's HP and MAG, and the HP and MP of his demons
-= Écran de jeu : PV et MAG de Raidou, PV et PM de ses démons
+= Écran de jeu : PV et MAG de Raidou, PV et PM de ses démons
 
 Game screen: weapons and accessories
-= Écran de jeu : armes, accessoires
+= Écran de jeu : armes, accessoires
 
 Large health kits
 = Grandes trousses de soins
