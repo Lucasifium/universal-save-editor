@@ -1,0 +1,42 @@
+name = "WWF WrestleMania 2000 (N64, emulator saves)"
+tab = "Wrestlers"
+accent = [60, 90, 170]
+kind = "WWF WrestleMania 2000 save"
+markers = ["/Outfit 1"]
+subtitle = "The cartridge save (.sra) of an emulator, or its combined file (.srm)."
+
+[[tables]]
+title = "Outfit 1"
+path = "/Outfit 1"
+name = []
+cols = [
+    ["Name", "/Name"],
+    ["Ring name", "/Ring name"],
+]
+
+[[tables]]
+title = "Outfit 2"
+path = "/Outfit 2"
+name = []
+cols = [
+    ["Name", "/Name"],
+    ["Ring name", "/Ring name"],
+]
+
+[[tables]]
+title = "Outfit 3"
+path = "/Outfit 3"
+name = []
+cols = [
+    ["Name", "/Name"],
+    ["Ring name", "/Ring name"],
+]
+
+[[tables]]
+title = "Outfit 4"
+path = "/Outfit 4"
+name = []
+cols = [
+    ["Name", "/Name"],
+    ["Ring name", "/Ring name"],
+]

@@ -81813,6 +81813,45 @@ Slot 20: items
 Game screen: money, souls, items, ammunition and gifts in every slot
 = 遊戲畫面：每個存檔位的金錢、靈魂、物品、彈藥和禮物
 
+Ring name
+= 擂台名
+
+Game screen: every wrestler's name and ring name, for each of the four outfits
+= 遊戲畫面：每位摔角手在四套服裝下的名字和擂台名
+
+High scores 1
+= 最高分 1
+
+High scores 2
+= 最高分 2
+
+High scores 3
+= 最高分 3
+
+High scores 4
+= 最高分 4
+
+High scores 5
+= 最高分 5
+
+High scores 6
+= 最高分 6
+
+High scores 7
+= 最高分 7
+
+High scores 8
+= 最高分 8
+
+High scores 9
+= 最高分 9
+
+High scores 10
+= 最高分 10
+
+Game screen: the scores in all ten high score tables
+= 遊戲畫面：全部十個最高分榜的分數
+
 .300 rifle rounds
 = .300步槍彈
 

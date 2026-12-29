@@ -2,6 +2,9 @@
 
 /// (game name as in `games::GAMES`, genre key from `site::GENRES`).
 pub const GAME_GENRES: &[(&str, &str)] = &[
+    ("Sega Superstars Tennis (PlayStation 2)", "simulation"),
+    ("WWF WrestleMania 2000 (N64, emulator saves)", "action"),
+    ("WCW/nWo Revenge (N64, emulator saves)", "action"),
     ("The Legend of Zelda (NES, emulator saves)", "action"),
     ("Tomodachi Life: Living the Dream (Switch)", "simulation"),
     ("The World Ends with You: Final Remix (Switch)", "rpg"),

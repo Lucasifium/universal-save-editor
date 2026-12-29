@@ -81814,6 +81814,45 @@ Slot 20: items
 Game screen: money, souls, items, ammunition and gifts in every slot
 = Pantalla del juego: dinero, almas, objetos, munición y regalos de cada ranura
 
+Ring name
+= Nombre de ring
+
+Game screen: every wrestler's name and ring name, for each of the four outfits
+= Pantalla del juego: nombre y nombre de ring de cada luchador, para cada uno de los cuatro trajes
+
+High scores 1
+= Récords de puntuación 1
+
+High scores 2
+= Récords de puntuación 2
+
+High scores 3
+= Récords de puntuación 3
+
+High scores 4
+= Récords de puntuación 4
+
+High scores 5
+= Récords de puntuación 5
+
+High scores 6
+= Récords de puntuación 6
+
+High scores 7
+= Récords de puntuación 7
+
+High scores 8
+= Récords de puntuación 8
+
+High scores 9
+= Récords de puntuación 9
+
+High scores 10
+= Récords de puntuación 10
+
+Game screen: the scores in all ten high score tables
+= Pantalla del juego: las puntuaciones de las diez tablas de récords
+
 .300 rifle rounds
 = Balas de rifle .300
 
