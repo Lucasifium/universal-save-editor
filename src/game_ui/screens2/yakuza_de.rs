@@ -3,6 +3,11 @@
 use super::*;
 
 pub fn yakuza_de(ui: &mut Ui, cx: &mut GameCtx) {
+    if crate::game_ui::infinite_wealth::is_wealth(cx.root) || crate::game_ui::infinite_wealth::is_pirate(cx.root) {
+        crate::game_ui::infinite_wealth::show(ui, cx);
+        ui.weak(tr("The save's checksum is updated when you save."));
+        return;
+    }
     let accent = Color32::from_rgb(210, 160, 40);
     let y6 = cx.get("/base/m_title").is_none() && cx.get("/mg_spearfishing").is_some();
     let title = cx.text("/base/m_title").unwrap_or_else(|| if y6 { "Yakuza 6: The Song of Life".into() } else { "Yakuza".into() });
