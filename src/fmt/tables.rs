@@ -30,6 +30,8 @@
 //! - `!skip|284|4`: bytes that the sums above leave out.
 //! - `!ip|0|13fe|13fe`: the checksum of internet packets, a u16 of the u16s before it.
 //! - `!crc16|2|9400|0`: a CRC-16 (0x1021, all bits set at the start and turned over at the end), a u16.
+//! - `!crc16r|1017|0|13618|1a88`: the CRC-16 that takes the lowest bit first (0xA001), started from
+//!   0x1017 and with its own two bytes counted as zero.
 //! - `!adler|10|11b8|0`: zlib's Adler-32, a u32.
 //! - `!crc32|20|d6b0|c`, `!md5|20|d6b0|10`: the same for these two, `!crc32n` with every bit turned
 //!   over (`!crc32|20|d6b0|c|1234` combined with 0x1234) and `!md5r` with its 16 bytes in reverse. Checksums are written in the order given.
@@ -40,6 +42,7 @@
 //! The values follow as in `layouts`: `@list|0=Off|1=On` and `Group>Name|offset|type|limits`, where
 //! a fifth part names further offsets that hold a copy. `%Characters|3b58|188|Ann=0|Bob=4` starts a
 //! block that is read once for each name, at 0x3b58 + 0x188 × its number (decimal); `%` ends it.
+//! After the 0x188, `?4` leaves out the ones whose 16 bits at 4 are zero.
 //! `&Items|abe0|8|500|items|0|u16|2|u16|1..99` is a bag of up to 500 (decimal) entries, 8 bytes
 //! apart: the id at 0 is named by the list `items` and the count at 2 can be 1 to 99. An entry
 //! with no name in the list or no count is left out. With `#` for a list, items are named after
@@ -51,7 +54,7 @@ use std::collections::HashMap;
 use super::ciphers::Cipher;
 use super::fields::{Builder, Checksum};
 use super::layouts::{hex, value, Lists};
-use super::sums::{adler32, crc16_ccitt, crc32, crc32_msb};
+use super::sums::{adler32, crc16_arc, crc16_ccitt, crc32, crc32_msb};
 use crate::tree::TreeDoc;
 
 const TEXTS: &[&str] = &[
@@ -75,6 +78,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/dead_to_rights_gc.txt"),
     include_str!("tables/dead_to_rights_ps2.txt"),
     include_str!("tables/def_jam_vendetta.txt"),
+    include_str!("tables/dragon_ball_heroes.txt"),
     include_str!("tables/dragon_quest_5.txt"),
     include_str!("tables/duelists_of_the_roses.txt"),
     include_str!("tables/dynasty_warriors_3_xl.txt"),
@@ -96,10 +100,13 @@ const TEXTS: &[&str] = &[
     include_str!("tables/hyrule_warriors_definitive.txt"),
     include_str!("tables/hyrule_warriors_legends.txt"),
     include_str!("tables/infamous.txt"),
+    include_str!("tables/king_of_route_66.txt"),
     include_str!("tables/klonoa_2.txt"),
     include_str!("tables/kurukuru_kururin_a.txt"),
     include_str!("tables/kurukuru_kururin_b.txt"),
     include_str!("tables/legaia_2.txt"),
+    include_str!("tables/lost_child.txt"),
+    include_str!("tables/majoras_mask_3d.txt"),
     include_str!("tables/medal_of_honor_frontline.txt"),
     include_str!("tables/medal_of_honor_underground.txt"),
     include_str!("tables/medievil.txt"),
@@ -121,7 +128,10 @@ const TEXTS: &[&str] = &[
     include_str!("tables/re_coded.txt"),
     include_str!("tables/rygar.txt"),
     include_str!("tables/shadow_hearts.txt"),
+    include_str!("tables/skyward_sword_hd.txt"),
+    include_str!("tables/skyward_sword_wii.txt"),
     include_str!("tables/sly_cooper_1.txt"),
+    include_str!("tables/sly_cooper_1_vita.txt"),
     include_str!("tables/sly_cooper_2.txt"),
     include_str!("tables/sly_cooper_2_vita.txt"),
     include_str!("tables/sly_cooper_3.txt"),
@@ -130,14 +140,26 @@ const TEXTS: &[&str] = &[
     include_str!("tables/spyro_heros_tail.txt"),
     include_str!("tables/suikoden_3.txt"),
     include_str!("tables/suikoden_5.txt"),
+    include_str!("tables/summoner_2.txt"),
     include_str!("tables/suikoden_tactics.txt"),
+    include_str!("tables/super_bomberman_r.txt"),
+    include_str!("tables/sushi_striker_3ds.txt"),
+    include_str!("tables/sushi_striker_switch.txt"),
     include_str!("tables/syphon_filter_2.txt"),
     include_str!("tables/syphon_filter_3.txt"),
     include_str!("tables/tales_of_the_abyss.txt"),
     include_str!("tables/tekken_4.txt"),
     include_str!("tables/tenchu_wrath_of_heaven.txt"),
     include_str!("tables/time_stalkers.txt"),
+    include_str!("tables/tobu_tobu_girl.txt"),
+    include_str!("tables/tokyo_bus_guide.txt"),
+    include_str!("tables/tokyo_mirage_sessions.txt"),
+    include_str!("tables/tokyo_xtreme_racer.txt"),
+    include_str!("tables/tokyo_xtreme_racer_2.txt"),
     include_str!("tables/tokyo_xtreme_racer_zero.txt"),
+    include_str!("tables/tomb_raider_chronicles_dreamcast.txt"),
+    include_str!("tables/tony_hawk_2_dreamcast.txt"),
+    include_str!("tables/tricolore_crises.txt"),
     include_str!("tables/vexx.txt"),
     include_str!("tables/viewtiful_joe_2_ps2.txt"),
     include_str!("tables/virtua_tennis.txt"),
@@ -194,6 +216,7 @@ enum How {
     Crc32 { with: u32, high_first: bool },
     Sha1,
     Crc16,
+    Crc16Low { start: u16 },
     Adler,
     Md5 { reversed: bool },
 }
@@ -230,6 +253,12 @@ impl Sum {
                 return Some(Sha1::digest(part).to_vec());
             }
             How::Crc16 => u32::from(!crc16_ccitt(u16::MAX, part)),
+            // The checksum's own place counts as zero.
+            How::Crc16Low { start } => {
+                let mut part = part.to_vec();
+                part.get_mut(self.at.checked_sub(self.from)?..)?.get_mut(..2)?.fill(0);
+                u32::from(crc16_arc(start, &part))
+            }
             How::Adler => adler32(part),
             How::Crc32 { with, high_first } => with ^ if high_first { crc32_msb(0, part) } else { crc32(part) },
             How::Add { unit, negative, signed, plus } => {
@@ -326,6 +355,7 @@ impl Table {
                         }
                         "ip" => Sum { how: How::Ip, size: 2, from: h(1)?, to: h(2)?, at: h(3)? },
                         "crc16" => Sum { how: How::Crc16, size: 2, from: h(1)?, to: h(2)?, at: h(3)? },
+                        "crc16r" => Sum { how: How::Crc16Low { start: h(1)? as u16 }, size: 2, from: h(2)?, to: h(3)?, at: h(4)? },
                         "adler" => Sum { how: How::Adler, size: 4, from: h(1)?, to: h(2)?, at: h(3)? },
                         "crc32" | "crc32n" | "crc32m" => {
                             let with = if name == "crc32n" { u32::MAX } else { h(4).unwrap_or(0) as u32 };
@@ -407,7 +437,10 @@ impl Table {
                     block.clear();
                     continue;
                 };
-                block = f.filter_map(|x| x.rsplit_once('=')).filter_map(|(who, i)| Some((format!("{name}>{who}>"), at + stride * i.parse::<usize>().ok()?))).collect();
+                let mut names = f.peekable();
+                let there = names.next_if(|x| x.starts_with('?')).map(|x| hex(x.get(1..)).ok_or_else(bad)).transpose()?;
+                block = names.filter_map(|x| x.rsplit_once('=')).filter_map(|(who, i)| Some((format!("{name}>{who}>"), at + stride * i.parse::<usize>().ok()?))).collect();
+                block.retain(|(_, at)| there.is_none_or(|t| number(b.d, start + at + t, 2, self.big).is_some_and(|x| x != 0)));
                 continue;
             }
             let (Some(path), Some(at), Some(ty)) = (f.next(), hex(f.next()), f.next()) else { return Err(bad()) };

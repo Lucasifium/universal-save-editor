@@ -1,0 +1,11 @@
+!kind|Tricolore Crises save
+!size|2000
+!is|10|838a8352838d815b838b834e83898343
+!is|324|83578383836a8358
+Party>Money|834|u32|0..999999
+%Characters|324|90|Janis=0|Lanan=1|Anemea=2
+Level|28|u16|1..99
+EXP|18|u32|0..999999
+HP|10|u32|0..999
+Max HP|14|u32|1..999
+%

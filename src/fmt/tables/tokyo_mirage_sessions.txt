@@ -1,0 +1,26 @@
+!kind|Tokyo Mirage Sessions save
+!size|535c0
+!is|350b0|0100
+!is|35410|0200
+!is|35770|0300
+!is|35ad0|0400
+!is|35e30|0500
+!is|36190|0600
+!is|364f0|0700
+!le|350b4|u32|99|360|7
+!le|3e458|u32|99999999
+Party>Yen|3e458|u32|0..99999999
+%Characters|350b0|360|?4|Itsuki=0|Tsubasa=1|Touma=2|Kiria=3|Eleonora=4|Mamori=5|Yashiro=6
+Level|4|u32|1..99
+HP|8|u32|0..9999
+Max HP|c|u32|1..9999
+EP|10|u32|0..999
+Max EP|14|u32|0..999
+Strength|26|u16|0..255
+Magic|28|u16|0..255
+Skill|2a|u16|0..255
+Speed|2c|u16|0..255
+Defense|2e|u16|0..255
+Resistance|30|u16|0..255
+Luck|32|u16|0..255
+%

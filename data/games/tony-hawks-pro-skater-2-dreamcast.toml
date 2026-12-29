@@ -1,0 +1,12 @@
+name = "Tony Hawk's Pro Skater 2 (Dreamcast)"
+tab = "Skaters"
+accent = [170, 60, 50]
+kind = "Tony Hawk's Pro Skater 2 (Dreamcast) career"
+markers = []
+subtitle = "Close the emulator first."
+
+[[tables]]
+title = "Skaters"
+path = "/Skaters"
+name = []
+cols = [["Cash", "/Cash"], ["Air", "/Air"], ["Hangtime", "/Hangtime"], ["Ollie", "/Ollie"], ["Speed", "/Speed"], ["Spins", "/Spins"], ["Landing", "/Landing"], ["Switch stance", "/Switch stance"], ["Rail balance", "/Rail balance"], ["Lip balance", "/Lip balance"], ["Manuals", "/Manuals"]]

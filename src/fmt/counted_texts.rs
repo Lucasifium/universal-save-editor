@@ -16,7 +16,7 @@ pub const SHAPES: &str = "Just Shapes & Beats save";
 pub const KANTAI: &str = "Kantai Collection Kai save";
 
 /// The text behind a length written seven bits to a byte.
-fn counted(d: &[u8]) -> Option<Range<usize>> {
+pub(super) fn counted(d: &[u8]) -> Option<Range<usize>> {
     let mut n = 0;
     for (i, b) in d.iter().take(4).enumerate() {
         n |= usize::from(b & 0x7F) << (7 * i);
