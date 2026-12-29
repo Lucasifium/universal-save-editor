@@ -1,0 +1,24 @@
+name = "Syphon Filter 3 (PlayStation)"
+tab = "Missions"
+accent = [120, 60, 60]
+kind = "Syphon Filter 3 save"
+markers = ["/Health and armor/Level 1/Health", "/Weapons/9mm/Level 1"]
+subtitle = "The memory card file of an emulator, or one save taken from it."
+
+[[tables]]
+title = "Health and armor"
+path = "/Health and armor"
+name = []
+cols = [["Health", "/Health"], ["Armor", "/Armor"]]
+
+[[tables]]
+title = "Weapons"
+path = "/Weapons"
+name = []
+cols = [["Level 1", "/Level 1"], ["Level 2", "/Level 2"], ["Level 3", "/Level 3"], ["Level 4", "/Level 4"], ["Level 5", "/Level 5"], ["Level 6", "/Level 6"], ["Level 7", "/Level 7"], ["Level 8", "/Level 8"], ["Level 9", "/Level 9"], ["Level 10", "/Level 10"], ["Level 11", "/Level 11"], ["Level 12", "/Level 12"], ["Level 13", "/Level 13"], ["Level 14", "/Level 14"], ["Level 15", "/Level 15"], ["Level 16", "/Level 16"], ["Level 17", "/Level 17"], ["Level 18", "/Level 18"], ["Level 19", "/Level 19"]]
+
+[[tables]]
+title = "Ammunition"
+path = "/Ammunition"
+name = []
+cols = [["Level 1", "/Level 1"], ["Level 2", "/Level 2"], ["Level 3", "/Level 3"], ["Level 4", "/Level 4"], ["Level 5", "/Level 5"], ["Level 6", "/Level 6"], ["Level 7", "/Level 7"], ["Level 8", "/Level 8"], ["Level 9", "/Level 9"], ["Level 10", "/Level 10"], ["Level 11", "/Level 11"], ["Level 12", "/Level 12"], ["Level 13", "/Level 13"], ["Level 14", "/Level 14"], ["Level 15", "/Level 15"], ["Level 16", "/Level 16"], ["Level 17", "/Level 17"], ["Level 18", "/Level 18"], ["Level 19", "/Level 19"]]

@@ -1,0 +1,16 @@
+name = "Bujingai: The Forsaken City (PlayStation 2)"
+tab = "Lau Wong"
+accent = [160, 60, 50]
+kind = "Bujingai save"
+markers = ["/Lau Wong/Ryuugatou level"]
+subtitle = "The memory card file of an emulator, or one save taken from it."
+
+[[sections]]
+title = "Lau Wong"
+rows = [
+    ["Ryuugatou level", "/Lau Wong/Ryuugatou level"],
+    ["Tenreiken level", "/Lau Wong/Tenreiken level"],
+    ["Health level", "/Lau Wong/Health level"],
+    ["Spell level", "/Lau Wong/Spell level"],
+    ["Defense level", "/Lau Wong/Defense level"],
+]

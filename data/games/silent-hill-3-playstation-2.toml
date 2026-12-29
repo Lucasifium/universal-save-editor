@@ -1,0 +1,47 @@
+name = "Silent Hill 3 (PlayStation 2)"
+tab = "Items"
+accent = [150, 60, 50]
+kind = "Silent Hill 3 (PlayStation 2) save"
+markers = ["/Info/Slots in use"]
+subtitle = "The memory card file of an emulator, or one save taken from it."
+
+[[tables]]
+title = "Supplies"
+path = "/Supplies"
+name = []
+cols = [
+    ["Health drinks", "/Health drinks"],
+    ["First aid kits", "/First aid kits"],
+    ["Ampoules", "/Ampoules"],
+    ["Beef jerky", "/Beef jerky"],
+    ["Handgun bullets", "/Handgun bullets"],
+    ["Shotgun shells", "/Shotgun shells"],
+    ["Submachine gun bullets", "/Submachine gun bullets"],
+    ["Stun gun batteries", "/Stun gun batteries"],
+]
+
+[[tables]]
+title = "Health and weapons"
+path = "/Health and weapons"
+name = []
+cols = [
+    ["Health", "/Health"],
+    ["Handgun bullets loaded", "/Handgun bullets loaded"],
+    ["Shotgun shells loaded", "/Shotgun shells loaded"],
+    ["Submachine gun bullets loaded", "/Submachine gun bullets loaded"],
+    ["Stun gun battery loaded", "/Stun gun battery loaded"],
+]
+
+[[tables]]
+title = "Record"
+path = "/Record"
+name = []
+cols = [
+    ["Times saved", "/Times saved"],
+    ["Times continued", "/Times continued"],
+    ["Items picked up", "/Items picked up"],
+    ["Enemies defeated by shooting", "/Enemies defeated by shooting"],
+    ["Enemies defeated by fighting", "/Enemies defeated by fighting"],
+    ["Play time (seconds)", "/Play time (seconds)"],
+    ["Total damage", "/Total damage"],
+]

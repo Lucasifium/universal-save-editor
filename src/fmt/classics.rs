@@ -27,6 +27,7 @@ pub const GAMES: &[(&str, &str)] = &[
     ("sa3", SONIC3),
     ("kirby", KIRBY),
     ("soa", SKIES),
+    ("soad", SKIES_DC),
     ("re0", RE0),
     ("wl2", WARIO2),
     ("wl1", WARIO1),
@@ -79,6 +80,7 @@ pub const GAMES: &[(&str, &str)] = &[
     ("nsmbd", more::nintendo::BROS_DELUXE),
     ("nsmbw", more::nintendo::BROS_WII),
     ("spyro", more::playstation::SPYRO),
+    ("crash2", more::playstation::CORTEX),
     ("crash3", more::playstation::WARPED),
     ("rotk", more::playstation::RETURN),
     ("tfu", more::playstation::UNLEASHED),
@@ -99,6 +101,7 @@ pub const SONIC2: &str = "Sonic Advance 2 save";
 pub const SONIC3: &str = "Sonic Advance 3 save";
 pub const KIRBY: &str = "Kirby's Adventure save";
 pub const SKIES: &str = "Skies of Arcadia Legends save";
+pub const SKIES_DC: &str = "Skies of Arcadia save";
 pub const RE0: &str = "Resident Evil Zero save";
 pub const WARIO2: &str = "Wario Land II save";
 pub const WARIO1: &str = "Wario Land: Super Mario Land 3 save";
@@ -346,6 +349,8 @@ fn slots(key: &str, d: &[u8]) -> Vec<(String, usize)> {
         "wl3" => one((small && has(d, 0x380, b"war3") && d.len() > 0x795).then_some(0)),
         "wl4" if d.len() >= 0x8000 && d.len() <= 0x20000 && (has(d, 0xC, b"AGBWarioLand") || has(d, 0xC, b"WARIOLANDNIPPON")) => (0..2).filter(|s| d[s * 0x400 + 0x100] != 0).map(|s| (name(s), s * 0x400)).collect(),
         "soa" => one((has(d, 0, b"GEA") && has(d, 4, b"8P") && d.len() == 0x6040).then_some(0)),
+        // Behind the header and the icon of a Dreamcast save.
+        "soad" => one((has(d, SKIES_DC_AT, b"ARES VER.") && d.len() >= SKIES_DC_AT + 0x3200).then_some(SKIES_DC_AT)),
         "re0" => one([(b"GBZP08", 0), (b"GBZE08", 4), (b"GBZJ08", 0x204)].into_iter().find(|r| has(d, 0, r.0) && d.len() == 0x12040).map(|r| 0usize.wrapping_sub(r.1))),
         "ssbb" => one((d.len() == 0xC680 && has(d, 4, &[0, 0, 0xC6, 0x60]) && has(d, 0xC67C, &super::crc32(&d[..0xC67C]).to_be_bytes())).then_some(0)),
         "dkr" if [0x200, 0x800, 0x48800].contains(&d.len()) => {
@@ -391,12 +396,16 @@ fn slots(key: &str, d: &[u8]) -> Vec<(String, usize)> {
     }
 }
 
-/// Skies of Arcadia Legends keeps its party one after the other, 92 bytes each.
+/// Where the values of a Dreamcast save of Skies of Arcadia start. They lie as in Legends from
+/// 0x1480 on, with the numbers in little-endian order.
+const SKIES_DC_AT: usize = 0x280;
+
+/// Both games keep their party one after the other, 92 bytes each.
 const CREW: &[&str] = &["Vyse", "Aika", "Fina", "Drachma", "Enrique", "Gilder"];
 
 /// The columns of a group: the save slots, or the party where the values are a character's.
 fn columns(key: &str, group: &str, d: &[u8], slots: &[(String, usize)]) -> Vec<(String, usize)> {
-    if key == "soa" && ["Characters", "Magic", "Equipment"].contains(&group) {
+    if matches!(key, "soa" | "soad") && ["Characters", "Magic", "Equipment"].contains(&group) {
         return CREW.iter().enumerate().map(|(i, name)| (name.to_string(), slots[0].1 + i * 0x5C)).collect();
     }
     if key == "dkr" && group == "Unlocks" {
@@ -408,10 +417,15 @@ fn columns(key: &str, group: &str, d: &[u8], slots: &[(String, usize)]) -> Vec<(
     more::columns(key, group, d, slots).unwrap_or_else(|| slots.to_vec())
 }
 
-/// Where an item lies in a bag of Skies of Arcadia Legends (id and count, then a spare byte; an
-/// empty place is all FF), or the first empty place when `id` is 0xFFFF.
-fn in_bag(d: &[u8], at: usize, places: usize, id: u16) -> Option<usize> {
-    (0..places).map(|i| at + i * 4).find(|&p| has(d, p, &id.to_be_bytes()))
+/// Where an item lies in a bag of Skies of Arcadia (id and count, then a spare byte; an empty
+/// place has the id 0xFFFF), or the first empty place when `id` is 0xFFFF.
+fn in_bag(d: &[u8], at: usize, places: usize, id: [u8; 2]) -> Option<usize> {
+    (0..places).map(|i| at + i * 4).find(|&p| has(d, p, &id))
+}
+
+/// An item's id as the bag has it: `invl` rows are the Dreamcast's.
+fn bag_id(id: u16, little: bool) -> [u8; 2] {
+    if little { id.to_le_bytes() } else { id.to_be_bytes() }
 }
 
 /// The game a save belongs to, with its name and its slots in use.
@@ -464,9 +478,10 @@ fn read_save(d: &[u8], outer: Option<(&[u8], super::fields::Wrap)>) -> Option<Tr
             };
             // The base is behind the file's start where a region's save begins earlier.
             let at = base.wrapping_add(more::discs::offset(key, r.at, d));
-            if r.kind == "inv" {
-                let n = in_bag(d, at, r.step, r.lo as u16).map_or(0, |p| i64::from(d[p + 2]));
-                b.count(&path, n, 0, r.hi.max(n), format!("bag:{at}:{}:{}", r.step, r.lo));
+            if let "inv" | "invl" = r.kind {
+                let little = r.kind == "invl";
+                let n = in_bag(d, at, r.step, bag_id(r.lo as u16, little)).map_or(0, |p| i64::from(d[p + 2]));
+                b.count(&path, n, 0, r.hi.max(n), format!("{}:{at}:{}:{}", if little { "bagl" } else { "bag" }, r.step, r.lo));
                 continue;
             }
             if more::value(&mut b, r, &path, at, *base, d) {
@@ -641,10 +656,11 @@ fn post(d: &mut Vec<u8>, changes: &[(Arc<str>, String)]) -> Result<(), String> {
             continue;
         }
         match kind {
-            "bag" => {
+            "bag" | "bagl" => {
                 let (Some(places), Some(id)) = (number(), number()) else { continue };
                 let n: u8 = value.parse().map_err(|_| "this must be a whole number")?;
-                match (in_bag(d, at, places, id as u16), n) {
+                let id = bag_id(id as u16, kind == "bagl");
+                match (in_bag(d, at, places, id), n) {
                     (None, 0) => {}
                     // The items after it move up, as the game keeps no gaps.
                     (Some(p), 0) => {
@@ -654,8 +670,8 @@ fn post(d: &mut Vec<u8>, changes: &[(Arc<str>, String)]) -> Result<(), String> {
                     }
                     (Some(p), n) => d[p + 2] = n,
                     (None, n) => {
-                        let p = in_bag(d, at, places, 0xFFFF).ok_or("There is no room left in this bag.")?;
-                        put(d, p, &[(id >> 8) as u8, id as u8, n, 0xFF]);
+                        let p = in_bag(d, at, places, [0xFF; 2]).ok_or("There is no room left in this bag.")?;
+                        put(d, p, &[id[0], id[1], n, 0xFF]);
                     }
                 }
             }
@@ -770,6 +786,7 @@ fn seal(d: &mut [u8], key: &str, bases: &[usize]) {
                 let sum = (0x1480..0x467C).step_by(4).fold(0, |x, i| x ^ le32_or_0(d, i));
                 put(d, 0x467C, &sum.to_le_bytes());
             }
+            "soad" => d[at + 0x31FC] = d[at..at + 0x31FC].iter().fold(0, |x, b| x ^ b),
             "re0" => {
                 // The list of saves shows the difficulty from a copy in the header.
                 d[0x47] = d[at.wrapping_add(0x16AF)];
@@ -902,6 +919,11 @@ mod tests {
                 d.resize(0x6040, 0);
                 put(&mut d, 0, b"GEAE8P");
                 d[0x17E4..0x1FDC].fill(0xFF);
+            }
+            "soad" => {
+                d.resize(SKIES_DC_AT + 0x3380, 0);
+                put(&mut d, SKIES_DC_AT, b"ARES VER.  1.00");
+                d[SKIES_DC_AT + 0x364..SKIES_DC_AT + 0xB5C].fill(0xFF);
             }
             "re0" => {
                 d.resize(0x12040, 0);

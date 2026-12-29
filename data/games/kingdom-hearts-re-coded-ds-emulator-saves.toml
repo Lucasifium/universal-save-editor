@@ -1,0 +1,38 @@
+name = "Kingdom Hearts Re:coded (DS, emulator saves)"
+tab = "Status"
+accent = [60, 130, 190]
+kind = "Kingdom Hearts Re:coded save"
+markers = ["/Info/Slots in use"]
+subtitle = "A Nintendo DS save from an emulator or a cartridge."
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Munny", "/Slot 1/General/Munny"],
+    ["Bug:Remover (red blocks)", "/Slot 1/General/Bug:Remover (red blocks)"],
+    ["Bug:Remover (yellow blocks)", "/Slot 1/General/Bug:Remover (yellow blocks)"],
+]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Munny", "/Slot 2/General/Munny"],
+    ["Bug:Remover (red blocks)", "/Slot 2/General/Bug:Remover (red blocks)"],
+    ["Bug:Remover (yellow blocks)", "/Slot 2/General/Bug:Remover (yellow blocks)"],
+]
+
+[[sections]]
+title = "Slot 3"
+rows = [
+    ["Munny", "/Slot 3/General/Munny"],
+    ["Bug:Remover (red blocks)", "/Slot 3/General/Bug:Remover (red blocks)"],
+    ["Bug:Remover (yellow blocks)", "/Slot 3/General/Bug:Remover (yellow blocks)"],
+]
+
+[[sections]]
+title = "Slot 4"
+rows = [
+    ["Munny", "/Slot 4/General/Munny"],
+    ["Bug:Remover (red blocks)", "/Slot 4/General/Bug:Remover (red blocks)"],
+    ["Bug:Remover (yellow blocks)", "/Slot 4/General/Bug:Remover (yellow blocks)"],
+]

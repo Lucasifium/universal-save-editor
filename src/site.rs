@@ -80,7 +80,7 @@ fn search_name(name: &str) -> String {
         "Devil May Cry HD Collection" if name.ends_with("2)") => "Devil May Cry 2".into(),
         "Final Fantasy III" => "Final Fantasy III 3D Remake".into(),
         "Final Fantasy" | "Final Fantasy VI" | "Final Fantasy VII" | "Final Fantasy IX" | "Chrono Trigger" | "Legend of Mana" if name.contains("PlayStation") => format!("{n} PlayStation"),
-        "Devil May Cry 3" | "God of War" | "Resident Evil 2" | "Resident Evil 4" | "Tomb Raider II" | "Silent Hill 2" | "Grand Theft Auto III" | "Grand Theft Auto: Vice City" if name.contains("PlayStation") => format!("{n} PlayStation"),
+        "Devil May Cry 3" | "Mega Man X8" | "God of War" | "Resident Evil 2" | "Resident Evil 4" | "Tomb Raider II" | "Silent Hill 2" | "Grand Theft Auto III" | "Grand Theft Auto: Vice City" if name.contains("PlayStation") => format!("{n} PlayStation"),
         "Grand Theft Auto 2" if name.contains("Dreamcast") => format!("{n} Dreamcast"),
         "Tales of Symphonia" if name.contains("GameCube") => format!("{n} GameCube"),
         // A second entry for the same game's other save folder, or a game with the name of another, gets a page name of its own.

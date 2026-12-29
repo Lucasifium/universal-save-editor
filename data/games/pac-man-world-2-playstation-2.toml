@@ -1,0 +1,17 @@
+name = "Pac-Man World 2 (PlayStation 2)"
+tab = "Pac-Man"
+accent = [230, 190, 40]
+kind = "Pac-Man World 2 save"
+markers = ["/General/Tokens"]
+subtitle = "The memory card file of an emulator, or one save taken from it."
+tiles = [
+    ["Tokens", "/General/Tokens"],
+]
+
+[[sections]]
+title = "General"
+rows = [
+    ["Tokens", "/General/Tokens"],
+    ["Lives", "/General/Lives"],
+    ["Score", "/General/Score"],
+]

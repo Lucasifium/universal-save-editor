@@ -1,0 +1,4 @@
+!kind|Virtua Tennis save
+!size|400
+!text|0|VIRTUATENNIS_DAT
+General>World Circuit money|368|u32|0..9999999
