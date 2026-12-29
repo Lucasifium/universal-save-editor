@@ -30,6 +30,8 @@ Amnesia: The Dark Descent
 Anachronox
 Ancestors: The Humankind Odyssey
 Animal Crossing: New Horizons (Switch)
+Animal Crossing: Wild World (DS, emulator saves)
+Animal Well
 Anno 1404
 Anno 2070
 Antimatter Dimensions
@@ -235,6 +237,7 @@ Dragon Age: Origins (and Awakening)
 Dragon Age: The Veilguard
 Dragon Ball Z: Budokai Tenkaichi 2 (PlayStation 2)
 Dragon Quest V (DS, emulator saves)
+Dragon Quest IX: Sentinels of the Starry Skies (DS, emulator saves)
 Dragon Quest VIII (PlayStation 2)
 Dragon Quest XI S: Echoes of an Elusive Age
 Dragon Warrior VII (PlayStation)
@@ -316,6 +319,7 @@ Final Fantasy XIII
 Fire Emblem Engage (Switch)
 Fire Emblem: Path of Radiance (GameCube saves)
 Fire Emblem: The Blazing Blade (GBA, emulator saves)
+Fire Emblem: Three Houses (Switch)
 Five Nights at Freddy's
 Five Nights at Freddy's 2
 Five Nights at Freddy's 3
@@ -425,6 +429,7 @@ Hyper Light Drifter
 Hyperdimension Neptunia Re;Birth1
 Hyperdimension Neptunia Re;Birth2
 Hyperdimension Neptunia Re;Birth3
+Hyrule Warriors: Age of Calamity (Switch)
 Icewind Dale (2000)
 Idle Slayer
 Immortal: Unchained
@@ -439,6 +444,9 @@ Jade Empire: Special Edition
 Jagged Alliance 2
 Jagged Alliance: Back in Action
 Jagged Alliance: Crossfire
+Jak 3 (PlayStation 2)
+Jak and Daxter: The Precursor Legacy (PlayStation 2)
+Jak II (PlayStation 2)
 Jet Kave Adventure
 Jitsu Squad
 John Deere: American Farmer
@@ -534,6 +542,7 @@ Magicraft
 Maneater
 Manhunt (2003)
 Mario & Luigi: Dream Team (3DS, decrypted saves)
+Mario & Luigi: Superstar Saga + Bowser's Minions (3DS, decrypted saves)
 Mario Party (N64, emulator saves)
 Mario Party 2 (N64, emulator saves)
 Mars: War Logs
@@ -567,6 +576,9 @@ Metro 2033 Redux
 Metro Exodus
 Metro: Last Light Redux
 Metroid Dread (Switch)
+Metroid Fusion (GBA, emulator saves)
+Metroid: Samus Returns (3DS, decrypted saves)
+Metroid: Zero Mission (GBA, emulator saves)
 Mewgenics
 Miasma Chronicles
 Miasmata
@@ -664,6 +676,7 @@ Pharaoh
 Phoenix Point
 Phoenix Wright: Ace Attorney Trilogy
 PIGFACE
+Pikmin 4 (Switch)
 Pillars of Eternity
 Pirates of the Caribbean
 Pizza Tower
@@ -807,6 +820,7 @@ Spaceland
 Spaceforce: Rogue Universe
 Spider-Man: Friend or Foe
 Spiritfarer
+Splatoon (Wii U)
 SpongeBob SquarePants: The Cosmic Shake
 Spore
 Spyro Reignited Trilogy
@@ -848,6 +862,7 @@ Super Mario Galaxy (Wii, decrypted GameData.bin)
 Super Mario Galaxy 2 (Wii, decrypted GameData.bin)
 Super Mario Kart (SNES, emulator saves)
 Super Mario Odyssey (Switch)
+Super Mario RPG (Switch)
 Super Mario RPG: Legend of the Seven Stars (SNES, emulator saves)
 Super Mario Sunshine (GameCube saves)
 Super Metroid (SNES, emulator saves)
@@ -905,8 +920,10 @@ The Legend of Heroes: Trails of Cold Steel
 The Legend of Heroes: Trails of Cold Steel II
 The Legend of Heroes: Trails of Cold Steel III
 The Legend of Heroes: Trails of Cold Steel IV
+The Legend of Zelda: A Link Between Worlds (3DS, decrypted saves)
 The Legend of Zelda: A Link to the Past (SNES, emulator saves)
 The Legend of Zelda: Breath of the Wild
+The Legend of Zelda: Echoes of Wisdom (Switch)
 The Legend of Zelda: Link's Awakening (Game Boy and Game Boy Color, emulator saves)
 The Legend of Zelda: Majora's Mask (N64 and GameCube saves)
 The Legend of Zelda: Ocarina of Time (N64 and GameCube saves)
@@ -915,6 +932,7 @@ The Legend of Zelda: Oracle of Seasons (Game Boy Color, emulator saves)
 The Legend of Zelda: Tears of the Kingdom
 The Legend of Zelda: The Minish Cap (Game Boy Advance, emulator saves)
 The Legend of Zelda: The Wind Waker (GameCube saves)
+The Legend of Zelda: Tri Force Heroes (3DS, decrypted saves)
 The Legend of Zelda: Twilight Princess (GameCube saves)
 The LEGO NINJAGO Movie Video Game
 The Long Dark
@@ -990,6 +1008,7 @@ ULTRAKILL
 Underrail
 Undertale
 Undertale Yellow
+Unicorn Overlord (Switch)
 Vagrant Story (PlayStation)
 Vampire Survivors
 Vampire: The Masquerade - Bloodlines
@@ -1094,3 +1113,19 @@ Razed (Switch)
 Samurai Jack: Battle Through Time (Switch)
 Turnip Boy Commits Tax Evasion (Switch)
 VVVVVV
+New Super Mario Bros. (Nintendo DS)
+Ratchet & Clank: Going Commando (PlayStation 2)
+The Simpsons: Road Rage (PlayStation 2)
+The Incredible Hulk: Ultimate Destruction (PlayStation 2)
+Crash Tag Team Racing (PlayStation 2)
+Resident Evil Code: Veronica X (PlayStation 2)
+TimeSplitters 2 (PlayStation 2)
+Kirby & The Amazing Mirror (GBA, emulator saves)
+Kirby: Nightmare in Dream Land (GBA, emulator saves)
+Metroid Prime (GameCube saves)
+New Super Mario Bros. U (Wii U)
+New Super Mario Bros. U Deluxe (Switch)
+New Super Mario Bros. Wii (Wii)
+Crash Bandicoot: Warped (PlayStation)
+Spyro the Dragon (PlayStation)
+Gravity Rush (PS Vita)

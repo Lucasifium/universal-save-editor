@@ -2,39 +2,93 @@
 
 ## Unreleased
 
+- Company of Heroes: a screen for squad veterancy.
+- SteamWorld Dig: a screen for experience, orbs, depth and deaths.
+- Battletoads: a screen for difficulty and the score, grade and time of each level.
+- Element Space: a screen for the four faction values.
+- Emergency 3 and 4: a screen for mission scores.
+- Emergency 5: a screen for the score of a saved mission, also for Emergency 2016, 2017 and 20.
+- Gigantosaurus: The Game: a screen for seeds.
+- Hatred: a screen for the survival score and perks.
+- LEGO Brawls: a screen for player level and stats.
+- RUINER: a screen for kills, deaths, combos and play time.
+- Sinner: Sacrifice for Redemption: a screen for souls and times finished.
+- New game: Between the Stars (credits).
+- New game: Sheltered (supplies and family stats).
+- New game: Spider-Man 2 (2004) (health and hero points).
+- New game: The Darkest Tales (experience, skills and unlocks).
+- New screen: King's Quest III: To Heir Is Human (score and everything Gwydion carries).
+- New screen: The Black Cauldron (score and everything Taran carries).
+- New screen: Bloodhound (health, armor, demon energy and ammo).
+- New screen: Two Torn Towers (money, crystals and skill levels).
+- New screen: Train Sim World 3 (driver level and experience, and the experience of every route and train).
+- New screen: Colony Ship (your character's level and experience).
+- New screen: Bionic Bay (unlocked levels, checkpoints and deaths).
+- New screen: Perimeter (campaign progress and difficulty).
+- New screen: SWAT 4 (unlocked career missions).
+- New screen: Claire de Lune (chapter progress).
 - New game: Antioma (health and coins).
+- New game: Burnout Revenge for the PlayStation 2 (rank and completion).
 - New game: Bus World (driver level and experience).
 - New game: Cralon (gold, health, courage, level and experience).
+- New game: Crash Bandicoot: Warped for the PlayStation (lives, super powers and crystals).
+- New game: Crash Tag Team Racing for the PlayStation 2 (coins and Power Crystals).
 - New game: Daemon X Machina: Titanic Scion (money, element release points, mercenary rank points and the counts of materials, attachments, healing, camp and trap items).
-- New game: Dark Cloud 2 (PlayStation 2) (gilda and level and stats of the equipped weapons).
+- New game: Dark Cloud 2 for the PlayStation 2 (gilda and level and stats of the equipped weapons).
 - New game: Davyria: Heroes of Eternity (Ungraved) (your gold).
-- New game: Dead to Rights (PlayStation 2 and GameCube) (chapters, movies, and minigames).
-- New game: Def Jam Vendetta (PlayStation 2) (money, unlocked fighters, and stages).
+- New game: Dead to Rights for the PlayStation 2 and GameCube (chapters, movies and minigames).
+- New game: Def Jam Vendetta for the PlayStation 2 (money, unlocked fighters and stages).
 - New game: Door Kickers 2 (the experience and missions won of every trooper).
-- New game: Dragon Quest V (DS, emulator saves) (gold, casino tokens, stats, and items in the bag).
-- New game: Final Fantasy I & II: Dawn of Souls (GBA, emulator saves) (gil and stats).
-- New game: Final Fantasy IV Advance (GBA, emulator saves) (gil and HP and MP).
-- New game: Front Mission 4 (PlayStation 2) (funds and experience points of every pilot).
-- New game: Gitaroo Man (PlayStation 2) (movies).
-- New game: Harvest Moon: Friends of Mineral Town (GBA, emulator saves) (gold, lumber, and rucksack size).
+- New game: Dragon Quest V for the Nintendo DS (gold, casino tokens, stats and items in the bag).
+- New game: Final Fantasy I & II: Dawn of Souls for the GBA (gil and stats).
+- New game: Final Fantasy IV Advance for the GBA (gil and HP and MP).
+- New game: Front Mission 4 for the PlayStation 2 (funds and experience points of every pilot).
+- New game: Gitaroo Man for the PlayStation 2 (movies).
+- New game: Harvest Moon: Friends of Mineral Town for the GBA (gold, lumber and rucksack size).
 - New game: Killing Time: Resurrected (health and the ammunition of each type).
-- New game: Medal of Honor Frontline (GameCube) (movies).
-- New game: Mega Man Battle Network (GBA, emulator saves) (Zenny, HP, and buster upgrades).
-- New game: Mega Man X: Command Mission (PlayStation 2 and GameCube) (Zenny and Force Metal energy).
-- New game: Mega Man Zero 3 (GBA, emulator saves) (lives and E-Crystals).
-- New game: Mega Man ZX (DS, emulator saves) (lives and E-Crystals).
+- New game: Medal of Honor Frontline for the GameCube (movies).
+- New game: Mega Man Battle Network for the GBA (Zenny, HP and buster upgrades).
+- New game: Mega Man X: Command Mission for the PlayStation 2 and GameCube (Zenny and Force Metal energy).
+- New game: Mega Man Zero 3 for the GBA (lives and E-Crystals).
+- New game: Mega Man ZX for the Nintendo DS (lives and E-Crystals).
+- New game: Gravity Rush for the PS Vita (Precious Gems and the volumes).
+- New game: Killing Time: Resurrected (health and the ammunition of each type).
+- New game: Kirby & The Amazing Mirror for the GBA (vitality, mirror shards, spray paint, music and big chests).
+- New game: Kirby: Nightmare in Dream Land for the GBA (completion, stages and switches).
+- New game: Mario Kart Wii (the ratings, records, cups, characters and vehicles of each license).
+- New game: Mega Man Battle Network 5 for the GBA (Zenny and Bug Frags).
+- New game: Mega Man Battle Network 6 for the GBA (Zenny and Bug Frags).
+- New game: Metroid Prime for the GameCube saves (health, ammunition, energy tanks, equipment and artifacts).
+- New game: New Super Mario Bros. for the Nintendo DS (lives, coins, score and Star Coins).
+- New game: New Super Mario Bros. U Deluxe for the Switch (lives, stored items and Star Coins).
+- New game: New Super Mario Bros. U for the Wii U (lives, stored items and Star Coins).
+- New game: New Super Mario Bros. Wii for the Wii (score, lives, coins, power-ups, Star Coins and exits).
 - New game: Nickelodeon Kart Racers 3: Slime Speedway (currency earned and spent, and slime tokens).
-- New game: Onimusha 2: Samurai's Destiny (PlayStation 2) (gold, items, ammunition, and gifts).
+- New game: Onimusha 2: Samurai's Destiny for the PlayStation 2 (gold, items, ammunition and gifts).
 - New game: Paper Sorcerer (money and the level and class level of each active character).
+- New game: Ratchet & Clank: Going Commando for the PlayStation 2 (bolts, raritanium, weapons, gadgets, ship upgrades, skill points and Platinum Bolts).
+- New game: Ratchet & Clank: Up Your Arsenal for the PlayStation 2 (bolts, weapons, gadgets, skill points and Titanium Bolts).
+- New game: Ratchet: Deadlocked for the PlayStation 2 (bolts, Dread Points, medals, weapon levels, mods and skill points).
+- New game: Resident Evil Code: Veronica X for the PlayStation 2 (health, inventories and the item box).
 - New game: Rudolph The Red Nosed Reindeer (your money).
-- New game: Shenmue (Dreamcast) (money, tokens, moves and capsule toys).
+- New game: Shenmue for the Dreamcast (money, tokens, moves and capsule toys).
 - New game: Skyhill (health, food, level, experience, skill points and the three stats).
-- New game: Suikoden III (PlayStation 2) (potch, level and experience of every character, skill points, and stats).
-- New game: Suikoden Tactics (PlayStation 2) (potch, skill points, experience of every character, stats, rune levels, and items in the bag).
-- New game: Suikoden V (PlayStation 2) (potch, party SP, level and experience of every character, HP, and skill ranks).
+- New game: Suikoden III for the PlayStation 2 (potch, level and experience of every character, skill points and stats).
+- New game: Suikoden Tactics for the PlayStation 2 (potch, skill points, experience of every character, stats, rune levels and items in the bag).
+- New game: Suikoden V for the PlayStation 2 (potch, party SP, level and experience of every character, HP and skill ranks).
+- New game: Spyro the Dragon for the PlayStation (gems, dragons and eggs of every level).
+- New game: Star Wars: The Force Unleashed for the PlayStation 2 (Force points).
 - New game: Super Meat Boy 3D (each level's light and dark completion, bandage and deaths).
-- New game: Tales of the Abyss (PlayStation 2) (Gald, level and experience of every character, HP and TP, and items).
+- New game: Tales of the Abyss for the PlayStation 2 (Gald, level and experience of every character, HP and TP and items).
 - New game: The Adventures of Sir Kicksalot (every skill's rank).
+- New game: The Incredible Hulk: Ultimate Destruction for the PlayStation 2 (smash points).
+- New game: The Lord of the Rings: The Return of the King for the PlayStation 2 (levels and experience of all nine characters).
+- New game: The Simpsons: Road Rage for the PlayStation 2 (money and the ten best scores).
+- New game: TimeSplitters 2 for the PlayStation 2 (the medals of every profile).
+- New game: TimeSplitters: Future Perfect for the PlayStation 2 (the medals of every profile).
+- New game: Tony Hawk's Pro Skater 3 for the PlayStation 2 (stats and stat points of every skater).
+- New game: Tony Hawk's Underground 2 for the PlayStation 2 (the stats of every skater).
+- New game: Tony Hawk's Underground for the PlayStation 2 (the stats of every skater).
 - New game: Tormented Souls (item counts, loaded ammo, saves made and enemies killed).
 - New game: Unbox the Room (levels completed, last level and plush toys).
 - New game: Yarn Guardians (cookies, fish and the health of the cats).
@@ -48,6 +102,13 @@
 - New games: 10 Million Pixels, A Juggler's Tale, BIOS, Bright Memory, Cloud Cutter, DC's Justice League: Cosmic Chaos, Deer Hunter: Reloaded, Doors: Paradox, Frontline Zed, Gemini: Heroes Reborn, Hoa, Lego Builder's Journey, Metal Garden, REZ PLZ, Serial Cleaner, Slotbound and The Long Return.
 - New game screens for Antonball Deluxe, Astrea, Clickpocalypse II, Dressmaker, Dustland Delivery, EverSiege, Godzilla: Destroy All Monsters Melee Remastered, Hoop Land, Ikenfell, Invokyr, Pokémon Gamma Emerald, Sonic Project '06, theHunter: Primal, Tidy Up Together and Tunnet, and Bounty of One's gold nuggets.
 - SpongeBob: Battle for Bikini Bottom Rehydrated: a save with no socks yet opens on the game's screen.
+- New game: Overcooked! 2 (scores, stars and level states; the save is decrypted with your Steam ID).
+- New game: Animal Well (health, equipment, eggs, bunnies and figurines).
+- New Switch games: Fire Emblem: Three Houses, Hyrule Warriors: Age of Calamity, The Legend of Zelda: Echoes of Wisdom, Super Mario RPG, Super Mario 3D World (Wii U saves too), Super Mario Party, Mario + Rabbids Kingdom Battle and Sparks of Hope, Pikmin 4, Unicorn Overlord, and Mario Kart World on the Switch 2.
+- New 3DS games: A Link Between Worlds, Tri Force Heroes, Metroid: Samus Returns and Mario & Luigi: Superstar Saga + Bowser's Minions.
+- New Game Boy Advance and DS games: Metroid Fusion, Metroid: Zero Mission, Animal Crossing: Wild World and Dragon Quest IX.
+- New Wii U game: Splatoon.
+- New PlayStation 2 games: Jak and Daxter: The Precursor Legacy, Jak II and Jak 3.
 - Grand Theft Auto V: story saves made after the August 2024 update, and those of the Enhanced version, open.
 - The Witcher 3: saves of a new character, with no skill point spent yet, open.
 - Kingdom Come: Deliverance II: saves from recent patches show Henry's money and items.
@@ -131,7 +192,29 @@
 - Torchlight: saves with named town portals or shrines open.
 - Trails in the Sky, SC and the 3rd: saves from the Chinese releases open, as do early SC saves.
 - Xenonauts: Community Edition saves open.
-- New game: Yu-Gi-Oh! The Duelists of the Roses (PlayStation 2) (duel locations and wins and losses).
+- New game: Yu-Gi-Oh! The Duelists of the Roses for the PlayStation 2 (duel locations and wins and losses).
+- New game: Abyssus (soul fragments and difficulty points).
+- New game: Astro Looter: Survivor (gold and experience).
+- New game: Grind Survivors (every currency you own).
+- New game: Greedland (money and crystals).
+- New game: R.I.P. - Reincarnation Insurance Program (gold coins, crystals and hero levels).
+- New game: Let Them Come Onslaught (credits for the armory).
+- New game: Slyders (gold and crystals).
+- New game: The House Always Wins (the money of your casino).
+- New game: Storage Hunter Simulator (the credits of each player).
+- New game: Tetris Effect (your player level and its points).
+- New game: Wild West Supermarket Simulator (the money of your store).
+- New game: Wanted: Dead (skill points of the first save slot).
+- New game: Hordes of Hunger (the currency you spend between runs).
+- New game: Twisted Tower (coins, snacks, grenades, health and ammo).
+- New game: Phantom Fury (health, armor, upgrade materials and ammo).
+- New game: Dungeons of Hinterberg (your Hinterbucks).
+- New game: Sonic Triple Trouble 16-Bit (lives and score of each save slot).
+- New game: Albacete Warrior (health, shields, healing items and score).
+- New game: Toy Shire (your T-Coins).
+- New game: Alien Hallway 2 (your money).
+- New game: Demon Slayer: The Hinokami Chronicles 2 (your Kimetsu Points).
+- New game: Garden Story (Switch) (amber and leaflets).
 
 ## 1.1.1
 

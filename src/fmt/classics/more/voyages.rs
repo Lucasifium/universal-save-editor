@@ -39,7 +39,7 @@ pub fn slots(key: &str, d: &[u8]) -> Vec<(String, usize)> {
         "s3k" if d.len() <= 0x10000 => one(SONIC_BLOCKS.iter().any(|b| !sonic_slots(d, b).is_empty())),
         "soleil" if d.len() <= 0x10000 => (0..4).map(|s| (name(s), s * 0x800)).filter(|&(_, at)| has(d, at + 2, b"RAGN") && has(d, at + 0xAA, &soleil_sum(d, at))).collect(),
         "top" => one(d.len() == 0x2000 && ps1::is_save(d, 1) && le32_or_0(d, 0x1FFC) != 0 && has(d, 0x5FC, &phantasia_sum(d, 0x400, 0x5FC)) && has(d, 0x1FFC, &phantasia_sum(d, 0, 0x1FFC))),
-        _ => vec![],
+        _ => library::slots(key, d),
     }
 }
 
@@ -134,7 +134,7 @@ pub fn columns(key: &str, group: &str, d: &[u8], slots: &[(String, usize)]) -> O
         ("s3k", _) => sonic_slots(d, SONIC_BLOCKS.iter().find(|b| b.group == group)?),
         // The last two of the eight aren't the player's.
         ("top", "Party" | "Gear") => (0..8).filter_map(|i| Some((PARTY.get(usize::from(le16_or_0(d, 0x600 + i * HERO)).checked_sub(1)?)?.to_string(), i * HERO))).collect(),
-        _ => return None,
+        _ => return library::columns(key, group, d),
     })
 }
 
@@ -143,7 +143,7 @@ const HERO: usize = 0xA0;
 
 /// Where a value of these games is shown, when not under its row and column.
 pub fn place<'a>(key: &str, group: &'a str, name: &'a str, column: &'a str) -> Option<[&'a str; 3]> {
-    (group == "Fixed" && key.starts_with("cv")).then_some(["Status", name, column])
+    (group == "Fixed" && key.starts_with("cv")).then_some(["Status", name, column]).or_else(|| library::place(key, group, name))
 }
 
 /// Where the list of saves of Tales of Phantasia keeps its copy of a hero's value.
@@ -206,7 +206,7 @@ pub fn value(b: &mut Builder, r: &Row, path: &[&str], at: usize, d: &[u8]) -> bo
         "mastery" if raw <= 100 || raw == 0xFF => b.count(path, i64::from(raw.min(100)), r.lo, r.hi, format!("mastery:{at}")),
         "mastery" => b.info(path, raw),
         "stock" => b.count(path, i64::from(raw), 0, r.hi.max(i64::from(raw)), format!("stock:{at}:{}", r.lo)),
-        _ => return false,
+        _ => return library::value(b, r, path, at, d),
     }
     true
 }
@@ -264,7 +264,7 @@ pub fn change(d: &mut [u8], kind: &str, at: usize, id: Option<usize>, value: &st
             d[at] = n as u8;
             Ok(())
         }),
-        _ => return None,
+        _ => return library::change(d, kind, at, value),
     })
 }
 
@@ -392,13 +392,16 @@ pub fn seal_of(key: &str) -> Option<Checksum> {
             let sum = phantasia_sum(d, 0, 0x1FFC);
             put(d, 0x1FFC, &sum);
         },
-        _ => return None,
+        _ => return library::seal_of(key),
     }))
 }
 
 /// A small save of a game with one slot in use, for the tests of the parent modules.
 #[cfg(test)]
 pub fn sample(key: &str) -> Vec<u8> {
+    if library::seal_of(key).is_some() {
+        return library::sample(key);
+    }
     let (mut d, touched) = match key {
         "cve" | "cvu" => (vec![0; 0x900], 0x260),
         "cvj" => (b"KCEK Format 1209".iter().copied().chain([0; 0x1F0]).collect(), 0x60),

@@ -1,0 +1,14 @@
+name = "Bionic Bay"
+tab = "Progress"
+accent = [40, 150, 160]
+markers = ["/unlockedCpIndex", "/levelRetryTimes", "/clearLevelsWithOneTry"]
+subtitle = '''game.sav in the game's save folder. Unlocked levels, checkpoints and death counts. Close the game first.'''
+tiles = [["Unlocked levels", "/unlockedLevels"]]
+
+[[sections]]
+title = "Progress"
+rows = [["Level", "/level"], ["Checkpoint", "/cpIndex"], ["Unlocked levels", "/unlockedLevels"], ["Unlocked checkpoint", "/unlockedCpIndex"]]
+
+[[sections]]
+title = "Deaths"
+rows = [["This level", "/levelRetryTimes"], ["Total", "/totalRetryTimes"]]
