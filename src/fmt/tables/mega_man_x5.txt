@@ -1,0 +1,14 @@
+!kind|Mega Man X5 save
+!size|2000
+!slots|158|8|200
+!le|0|u8|1
+!any|46|47
+!sum|u32|u8|0|154|154|55
+!whole
+!is|4|826c828582878281828d8281828e82778254
+@tanks|0=None|240=All
+Max health (X)|46|u8|32..64
+Max health (Zero)|47|u8|32..64
+Max weapon energy (X)|48|u8|48..64
+Max weapon energy (Zero)|49|u8|48..64
+Tanks|f1|u8|@tanks

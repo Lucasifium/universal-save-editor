@@ -1,0 +1,62 @@
+name = "Mega Man Xtreme 2 (Game Boy Color, emulator saves)"
+tab = "X"
+accent = [50, 110, 210]
+kind = "Mega Man Xtreme 2 save"
+markers = ["/Info/Slots in use"]
+subtitle = "A Game Boy Color save from an emulator or a cartridge. You can change the energy of every weapon."
+
+[[sections]]
+title = "Slot 1: energy"
+rows = [
+    ["Zero", "/Slot 1/Energy/Zero"],
+    ["Ray Claw", "/Slot 1/Energy/Ray Claw"],
+    ["Marine Tornado", "/Slot 1/Energy/Marine Tornado"],
+    ["Tri-Thunder", "/Slot 1/Energy/Tri-Thunder"],
+    ["Fire Wave", "/Slot 1/Energy/Fire Wave"],
+    ["Strike Chain", "/Slot 1/Energy/Strike Chain"],
+    ["Bomb Bee", "/Slot 1/Energy/Bomb Bee"],
+    ["Sonic Slicer", "/Slot 1/Energy/Sonic Slicer"],
+    ["Tornado Fang", "/Slot 1/Energy/Tornado Fang"],
+]
+
+[[sections]]
+title = "Slot 2: energy"
+rows = [
+    ["Zero", "/Slot 2/Energy/Zero"],
+    ["Ray Claw", "/Slot 2/Energy/Ray Claw"],
+    ["Marine Tornado", "/Slot 2/Energy/Marine Tornado"],
+    ["Tri-Thunder", "/Slot 2/Energy/Tri-Thunder"],
+    ["Fire Wave", "/Slot 2/Energy/Fire Wave"],
+    ["Strike Chain", "/Slot 2/Energy/Strike Chain"],
+    ["Bomb Bee", "/Slot 2/Energy/Bomb Bee"],
+    ["Sonic Slicer", "/Slot 2/Energy/Sonic Slicer"],
+    ["Tornado Fang", "/Slot 2/Energy/Tornado Fang"],
+]
+
+[[sections]]
+title = "Slot 3: energy"
+rows = [
+    ["Zero", "/Slot 3/Energy/Zero"],
+    ["Ray Claw", "/Slot 3/Energy/Ray Claw"],
+    ["Marine Tornado", "/Slot 3/Energy/Marine Tornado"],
+    ["Tri-Thunder", "/Slot 3/Energy/Tri-Thunder"],
+    ["Fire Wave", "/Slot 3/Energy/Fire Wave"],
+    ["Strike Chain", "/Slot 3/Energy/Strike Chain"],
+    ["Bomb Bee", "/Slot 3/Energy/Bomb Bee"],
+    ["Sonic Slicer", "/Slot 3/Energy/Sonic Slicer"],
+    ["Tornado Fang", "/Slot 3/Energy/Tornado Fang"],
+]
+
+[[sections]]
+title = "Slot 4: energy"
+rows = [
+    ["Zero", "/Slot 4/Energy/Zero"],
+    ["Ray Claw", "/Slot 4/Energy/Ray Claw"],
+    ["Marine Tornado", "/Slot 4/Energy/Marine Tornado"],
+    ["Tri-Thunder", "/Slot 4/Energy/Tri-Thunder"],
+    ["Fire Wave", "/Slot 4/Energy/Fire Wave"],
+    ["Strike Chain", "/Slot 4/Energy/Strike Chain"],
+    ["Bomb Bee", "/Slot 4/Energy/Bomb Bee"],
+    ["Sonic Slicer", "/Slot 4/Energy/Sonic Slicer"],
+    ["Tornado Fang", "/Slot 4/Energy/Tornado Fang"],
+]

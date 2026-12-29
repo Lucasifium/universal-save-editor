@@ -1,0 +1,18 @@
+!kind|Metroid II save
+!size|2000
+!slots|40|3
+!is|0|0123456789abcdef
+@beams|0=Power Beam|1=Ice Beam|2=Wave Beam|3=Spazer|4=Plasma Beam
+Energy|20|c16|0..99
+Energy tanks|1f|u8|0..5
+Missiles|24|c16|0..250
+Max missiles|22|c16|0..250
+Metroids left|29|c8|-
+Beam|1e|u8|@beams
+Items>Bombs|1d|b0|
+Items>High Jump Boots|1d|b1|
+Items>Screw Attack|1d|b2|
+Items>Space Jump|1d|b3|
+Items>Spring Ball|1d|b4|
+Items>Spider Ball|1d|b5|
+Items>Varia Suit|1d|b6|

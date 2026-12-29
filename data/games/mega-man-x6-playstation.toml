@@ -1,0 +1,94 @@
+name = "Mega Man X6 (PlayStation)"
+tab = "X"
+accent = [40, 100, 200]
+kind = "Mega Man X6 save"
+markers = ["/Info/Slots in use"]
+subtitle = "A PlayStation save (memory card, .mcs, .psx or .psv). You can change max health, weapon energy and Nightmare Souls of X and Zero."
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Max health (X)", "/Slot 1/Max health (X)"],
+    ["Max health (Zero)", "/Slot 1/Max health (Zero)"],
+    ["Max weapon energy (X)", "/Slot 1/Max weapon energy (X)"],
+    ["Max weapon energy (Zero)", "/Slot 1/Max weapon energy (Zero)"],
+    ["Nightmare Souls (X)", "/Slot 1/Nightmare Souls (X)"],
+    ["Nightmare Souls (Zero)", "/Slot 1/Nightmare Souls (Zero)"],
+]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Max health (X)", "/Slot 2/Max health (X)"],
+    ["Max health (Zero)", "/Slot 2/Max health (Zero)"],
+    ["Max weapon energy (X)", "/Slot 2/Max weapon energy (X)"],
+    ["Max weapon energy (Zero)", "/Slot 2/Max weapon energy (Zero)"],
+    ["Nightmare Souls (X)", "/Slot 2/Nightmare Souls (X)"],
+    ["Nightmare Souls (Zero)", "/Slot 2/Nightmare Souls (Zero)"],
+]
+
+[[sections]]
+title = "Slot 3"
+rows = [
+    ["Max health (X)", "/Slot 3/Max health (X)"],
+    ["Max health (Zero)", "/Slot 3/Max health (Zero)"],
+    ["Max weapon energy (X)", "/Slot 3/Max weapon energy (X)"],
+    ["Max weapon energy (Zero)", "/Slot 3/Max weapon energy (Zero)"],
+    ["Nightmare Souls (X)", "/Slot 3/Nightmare Souls (X)"],
+    ["Nightmare Souls (Zero)", "/Slot 3/Nightmare Souls (Zero)"],
+]
+
+[[sections]]
+title = "Slot 4"
+rows = [
+    ["Max health (X)", "/Slot 4/Max health (X)"],
+    ["Max health (Zero)", "/Slot 4/Max health (Zero)"],
+    ["Max weapon energy (X)", "/Slot 4/Max weapon energy (X)"],
+    ["Max weapon energy (Zero)", "/Slot 4/Max weapon energy (Zero)"],
+    ["Nightmare Souls (X)", "/Slot 4/Nightmare Souls (X)"],
+    ["Nightmare Souls (Zero)", "/Slot 4/Nightmare Souls (Zero)"],
+]
+
+[[sections]]
+title = "Slot 5"
+rows = [
+    ["Max health (X)", "/Slot 5/Max health (X)"],
+    ["Max health (Zero)", "/Slot 5/Max health (Zero)"],
+    ["Max weapon energy (X)", "/Slot 5/Max weapon energy (X)"],
+    ["Max weapon energy (Zero)", "/Slot 5/Max weapon energy (Zero)"],
+    ["Nightmare Souls (X)", "/Slot 5/Nightmare Souls (X)"],
+    ["Nightmare Souls (Zero)", "/Slot 5/Nightmare Souls (Zero)"],
+]
+
+[[sections]]
+title = "Slot 6"
+rows = [
+    ["Max health (X)", "/Slot 6/Max health (X)"],
+    ["Max health (Zero)", "/Slot 6/Max health (Zero)"],
+    ["Max weapon energy (X)", "/Slot 6/Max weapon energy (X)"],
+    ["Max weapon energy (Zero)", "/Slot 6/Max weapon energy (Zero)"],
+    ["Nightmare Souls (X)", "/Slot 6/Nightmare Souls (X)"],
+    ["Nightmare Souls (Zero)", "/Slot 6/Nightmare Souls (Zero)"],
+]
+
+[[sections]]
+title = "Slot 7"
+rows = [
+    ["Max health (X)", "/Slot 7/Max health (X)"],
+    ["Max health (Zero)", "/Slot 7/Max health (Zero)"],
+    ["Max weapon energy (X)", "/Slot 7/Max weapon energy (X)"],
+    ["Max weapon energy (Zero)", "/Slot 7/Max weapon energy (Zero)"],
+    ["Nightmare Souls (X)", "/Slot 7/Nightmare Souls (X)"],
+    ["Nightmare Souls (Zero)", "/Slot 7/Nightmare Souls (Zero)"],
+]
+
+[[sections]]
+title = "Slot 8"
+rows = [
+    ["Max health (X)", "/Slot 8/Max health (X)"],
+    ["Max health (Zero)", "/Slot 8/Max health (Zero)"],
+    ["Max weapon energy (X)", "/Slot 8/Max weapon energy (X)"],
+    ["Max weapon energy (Zero)", "/Slot 8/Max weapon energy (Zero)"],
+    ["Nightmare Souls (X)", "/Slot 8/Nightmare Souls (X)"],
+    ["Nightmare Souls (Zero)", "/Slot 8/Nightmare Souls (Zero)"],
+]
