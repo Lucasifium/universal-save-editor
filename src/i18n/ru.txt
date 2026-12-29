@@ -47377,8 +47377,8 @@ Saves from patch 2.0 and older keep the level, street cred and attributes in a w
 Game screen: money and driver name of a career profile file (the PC game); the file's three checksums are made again on save, and the career stage is shown
 = Экран игры: деньги и имя гонщика из файла профиля карьеры (игра для ПК); три контрольные суммы файла пересчитываются при сохранении, этап карьеры показывается
 
-A career profile of the PC game (54,966 bytes, no extension); the file's three checksums are made again on save. The career stage is shown only (0 is the intro, 1 to 5 the career, 6 after it).
-= Профиль карьеры из игры для ПК (54 966 байт, без расширения); три контрольные суммы файла пересчитываются при сохранении. Этап карьеры только показывается (0 — вступление, от 1 до 5 — карьера, 6 — после неё).
+A career profile of the PC game (54,966 bytes, no extension) or a GameCube save (.gci); the file's three checksums are made again on save. The career stage is shown only (0 is the intro, 1 to 5 the career, 6 after it).
+= Профиль карьеры из игры для ПК (54 966 байт, без расширения) или сохранение GameCube (.gci); три контрольные суммы файла пересчитываются при сохранении. Этап карьеры только показывается (0 — вступление, от 1 до 5 — карьера, 6 — после неё).
 
 Driver name
 = Имя гонщика
@@ -63961,11 +63961,11 @@ An emulator's Controller Pak file (.mpk) of the Nintendo 64 game. Current level,
 A GameCube .gci or PlayStation 2 save. Current mission, the high score and medal of every mission, and the gold and platinum rewards of each save slot.
 = Сохранение GameCube (.gci) или PlayStation 2. Текущая миссия, лучший счёт и медаль каждой миссии, золотые и платиновые награды каждого слота.
 
-A PlayStation save (memory card, .mcs, .psx or .psv) of either disc. Health, the inventory and all 64 item box slots with item and quantity.
-= Сохранение PlayStation (карта памяти, .mcs, .psx или .psv) с любого из двух дисков. Здоровье, инвентарь и все 64 ячейки сундука с предметом и количеством.
+A PlayStation save (memory card, .mcs, .psx or .psv) of either disc, or a GameCube save (.gci). Health, the inventory and all 64 item box slots with item and quantity.
+= Сохранение PlayStation (карта памяти, .mcs, .psx или .psv) с любого из двух дисков либо сохранение GameCube (.gci). Здоровье, инвентарь и все 64 ячейки сундука с предметом и количеством.
 
-A PlayStation save (memory card, .mcs, .psx or .psv). Health, and the inventory and 64 item box slots of Jill and Carlos with item and quantity.
-= Сохранение PlayStation (карта памяти, .mcs, .psx или .psv). Здоровье, а также инвентарь и 64 ячейки сундука Джилл и Карлоса с предметом и количеством.
+A PlayStation save (memory card, .mcs, .psx or .psv), or a GameCube save (.gci). Health, and the inventory and 64 item box slots of Jill and Carlos with item and quantity.
+= Сохранение PlayStation (карта памяти, .mcs, .psx или .psv) либо сохранение GameCube (.gci). Здоровье, а также инвентарь и 64 ячейки сундука Джилл и Карлоса с предметом и количеством.
 
 Close the emulator first. A quantity of 255 never runs out.
 = Сначала закройте эмулятор. Количество 255 никогда не заканчивается.
@@ -79498,6 +79498,195 @@ The save folder on a PlayStation 2 card. Upgrades of the pilot and the three rob
 The save folder on a PlayStation 2 card. The energy of Jen's four demon forms. Close the emulator first.
 = Папка сохранения на карте PlayStation 2. Энергия четырёх демонических форм Джен. Сначала закройте эмулятор.
 
+A .vms or .dci file from a Dreamcast memory card. The party's money. Close the emulator first.
+= Файл .vms или .dci с карты памяти Dreamcast. Деньги отряда. Сначала закройте эмулятор.
+
+A .vms or .dci file from a Dreamcast memory card. Your driver's money. Close the emulator first.
+= Файл .vms или .dci с карты памяти Dreamcast. Деньги вашего гонщика. Сначала закройте эмулятор.
+
+A .vms or .dci file from a Dreamcast memory card. The funds of your army. Close the emulator first.
+= Файл .vms или .dci с карты памяти Dreamcast. Средства вашей армии. Сначала закройте эмулятор.
+
+A .vms or .dci file from a Dreamcast memory card. HP, EP, EVP and the six nutrients of your creature. Close the emulator first.
+= Файл .vms или .dci с карты памяти Dreamcast. HP, EP, EVP и шесть питательных веществ вашего существа. Сначала закройте эмулятор.
+
+A .vms or .dci file from a Dreamcast memory card. Truguts, pit droids, parts and podracers of up to four pilots. Close the emulator first.
+= Файл .vms или .dci с карты памяти Dreamcast. Трагуты, дроиды-механики, детали и гоночные поды до четырёх пилотов. Сначала закройте эмулятор.
+
+Game screen: Truguts, pit droids, parts and podracers of up to four pilots
+= Экран игры: трагуты, дроиды-механики, детали и гоночные поды до четырёх пилотов
+
+Game screen: your driver's money
+= Экран игры: деньги вашего гонщика
+
+Game screen: funds
+= Экран игры: средства
+
+Game screen: your team's cash
+= Экран игры: деньги вашей команды
+
+Game screen: the gems of each file
+= Экран игры: самоцветы в каждом сохранении
+
+Game screen: money, lives and stats of every fighter
+= Экран игры: деньги, жизни и характеристики каждого бойца
+
+Game screen: your creature's HP, EP, EVP and nutrients
+= Экран игры: HP, EP, EVP и питательные вещества вашего существа
+
+Game screen: the rank and score of every stage, SOS missions and languages
+= Экран игры: ранг и счёт каждого уровня, миссии SOS и языки
+
+Game screen: rings, levels, skill points, seeds, coins and skills of Sonic, Amy, Knuckles and Tails
+= Экран игры: кольца, уровни, очки навыков, семена, монеты и навыки Соника, Эми, Наклза и Тейлза
+
+gamedata.sav from %APPDATA%\\SEGA\\SonicFrontiers\\steam\\<Steam id>. Rings, levels, skill points, seeds, coins and skills, also for Amy, Knuckles and Tails in the Final Horizon story. A save from the Switch opens too. Close the game first.
+= gamedata.sav из %APPDATA%\SEGA\SonicFrontiers\steam\<Steam ID>. Кольца, уровни, очки навыков, семена, монеты и навыки, в том числе Эми, Наклза и Тейлза в истории Final Horizon. Сохранение со Switch тоже открывается. Сначала закройте игру.
+
+save<n>.sav from %APPDATA%\\Wayforward\\ShantaeSiren. The gems of each file. A save from the Switch opens too. Close the game first.
+= save<n>.sav из %APPDATA%\Wayforward\ShantaeSiren. Самоцветы в каждом сохранении. Сохранение со Switch тоже открывается. Сначала закройте игру.
+
+savedata.xml from <game folder>\\savedata\\<Steam account number>. The rank and score of every stage, SOS missions and languages. Close the game first.
+= savedata.xml из <папка игры>\savedata\<номер аккаунта Steam>. Ранг и счёт каждого уровня, миссии SOS и языки. Сначала закройте игру.
+
+savegame_file00.dat, or another numbered file, from a Switch save. Money, lives and stats of every fighter. The last three go by number. Close the game first.
+= savegame_file00.dat или другой нумерованный файл из сохранения Switch. Деньги, жизни и характеристики каждого бойца. Последние трое идут под номерами. Сначала закройте игру.
+
+player.dat from the game's save folder on a PlayStation 2 memory card. Your team's cash. Close the emulator first.
+= player.dat из папки сохранения игры на карте памяти PlayStation 2. Деньги вашей команды. Сначала закройте эмулятор.
+
+player.dat in the game's save folder on a PlayStation 2 card
+= player.dat в папке сохранения игры на карте PlayStation 2
+
+savegame_file00.dat (title id 0100394011C30000)
+= savegame_file00.dat (ID игры 0100394011C30000)
+
+Nutrients
+= Питательные вещества
+
+Calcium
+= Кальций
+
+SOS missions cleared
+= Пройдено миссий SOS
+
+Languages
+= Языки
+
+Stage records
+= Рекорды уровней
+
+Ring count
+= Количество колец
+
+Ring level
+= Уровень колец
+
+Red Seeds of Power
+= Красные семена силы
+
+Blue Seeds of Defense
+= Синие семена защиты
+
+Purple Coins
+= Фиолетовые монеты
+
+Treasure Tokens
+= Жетоны сокровищ
+
+Gold Cards
+= Золотые карты
+
+EVP
+= EVP
+
+HC
+= HC
+
+NBIO
+= NBIO
+
+Scott
+= Scott
+
+Kim
+= Kim
+
+Stephen Stills
+= Stephen Stills
+
+Ramona
+= Ramona
+
+Cyloop
+= Cyloop
+
+Quick Cyloop
+= Quick Cyloop
+
+Recovery Smash
+= Recovery Smash
+
+Air Trick
+= Air Trick
+
+Sonic Boom
+= Sonic Boom
+
+Loop Kick
+= Loop Kick
+
+Spin Slash
+= Spin Slash
+
+Stomp Attack
+= Stomp Attack
+
+Homing Shot
+= Homing Shot
+
+Cross Slash
+= Cross Slash
+
+Auto Combo
+= Auto Combo
+
+Slot 1: parts
+= Слот 1: детали
+
+Slot 1: condition
+= Слот 1: состояние
+
+Slot 1: podracers
+= Слот 1: гоночные поды
+
+Slot 2: parts
+= Слот 2: детали
+
+Slot 2: condition
+= Слот 2: состояние
+
+Slot 2: podracers
+= Слот 2: гоночные поды
+
+Slot 3: parts
+= Слот 3: детали
+
+Slot 3: condition
+= Слот 3: состояние
+
+Slot 3: podracers
+= Слот 3: гоночные поды
+
+Slot 4: parts
+= Слот 4: детали
+
+Slot 4: condition
+= Слот 4: состояние
+
+Slot 4: podracers
+= Слот 4: гоночные поды
+
 Game screen: the Pokédex and the high scores of both tables
 = Экран игры: Покедекс и рекорды обоих столов
 
@@ -79590,6 +79779,192 @@ Demolition Shot option
 
 Stage select
 = Выбор уровня
+
+A GameCube save (.gci). You can change money and the level, HP and stats of all six characters.
+= Сохранение GameCube (.gci). Можно изменить: деньги, уровень, HP и характеристики всех шести персонажей.
+
+Game screen: money and the level, HP and stats of all six characters
+= Экран игры: деньги, уровень, HP и характеристики всех шести персонажей
+
+Deck class
+= Класс колоды
+
+A GameCube save (.gci). You can change the party's TP and the experience of every character.
+= Сохранение GameCube (.gci). Можно изменить: TP отряда, опыт каждого персонажа.
+
+Game screen: the party's TP and the experience of every character
+= Экран игры: TP отряда, опыт каждого персонажа
+
+A GameCube save (.gci). You can change money, Happy Points, and battery.
+= Сохранение GameCube (.gci). Можно изменить: деньги, Happy Points, батарея.
+
+Game screen: money, Happy Points, and battery
+= Экран игры: деньги, Happy Points, батарея
+
+Happy Points
+= Happy Points
+
+Max battery
+= Макс. заряд
+
+A GameCube save (.gci). You can change SB Points and reputation.
+= Сохранение GameCube (.gci). Можно изменить: SB Points, репутация.
+
+Game screen: SB Points and reputation
+= Экран игры: SB Points, репутация
+
+SB Points
+= SB Points
+
+A GameCube save (.gci). You can change skill points.
+= Сохранение GameCube (.gci). Можно изменить: очки навыков.
+
+A GameCube save (.gci). You can change studs and the minikits of every chapter.
+= Сохранение GameCube (.gci). Можно изменить: studs, мини-наборы каждой главы.
+
+Game screen: studs and the minikits of every chapter
+= Экран игры: studs, мини-наборы каждой главы
+
+Slot 1: Episode I
+= Слот 1: Эпизод I
+
+Slot 1: Episode II
+= Слот 1: Эпизод II
+
+Slot 1: Episode III
+= Слот 1: Эпизод III
+
+Slot 2: Episode I
+= Слот 2: Эпизод I
+
+Slot 2: Episode II
+= Слот 2: Эпизод II
+
+Slot 2: Episode III
+= Слот 2: Эпизод III
+
+Slot 3: Episode I
+= Слот 3: Эпизод I
+
+Slot 3: Episode II
+= Слот 3: Эпизод II
+
+Slot 3: Episode III
+= Слот 3: Эпизод III
+
+A GameCube save (.gci). You can change studs, finished chapters, minikits, gold bricks, and red bricks.
+= Сохранение GameCube (.gci). Можно изменить: studs, пройденные главы, мини-наборы, золотые кубики, красные кубики.
+
+Game screen: studs, finished chapters, minikits, gold bricks, and red bricks
+= Экран игры: studs, пройденные главы, мини-наборы, золотые кубики, красные кубики
+
+Episode IV
+= Эпизод IV
+
+Story unlocked
+= Сюжет открыт
+
+Story done
+= Сюжет пройден
+
+Free play unlocked
+= Свободная игра открыта
+
+Free play done
+= Свободная игра пройдена
+
+Gold brick
+= Золотой кубик
+
+Episode V
+= Эпизод V
+
+Episode VI
+= Эпизод VI
+
+A GameCube save (.gci). You can change how many of each card you own.
+= Сохранение GameCube (.gci). Можно изменить: количество каждой карты.
+
+Game screen: how many of each card you own
+= Экран игры: количество каждой карты
+
+A GameCube save (.gci). You can change the skill in each element and how many of each card you own.
+= Сохранение GameCube (.gci). Можно изменить: навык каждой стихии, количество каждой карты.
+
+Game screen: the skill in each element and how many of each card you own
+= Экран игры: навык каждой стихии, количество каждой карты
+
+A GameCube save (.gci). You can change money.
+= Сохранение GameCube (.gci). Можно изменить: деньги.
+
+A GameCube save (.gci). You can change points, continues, and suits.
+= Сохранение GameCube (.gci). Можно изменить: очки, продолжения, костюмы.
+
+Game screen: points, continues, and suits
+= Экран игры: очки, продолжения, костюмы
+
+Slot 1: suits
+= Слот 1: костюмы
+
+Slot 2: suits
+= Слот 2: костюмы
+
+Slot 3: suits
+= Слот 3: костюмы
+
+Slot 4: suits
+= Слот 4: костюмы
+
+Slot 5: suits
+= Слот 5: костюмы
+
+A GameCube save (.gci). You can change Manliness points and SpongeBob's and Patrick's upgrades.
+= Сохранение GameCube (.gci). Можно изменить: очки мужественности, улучшения Губки Боба и Патрика.
+
+Game screen: Manliness points and SpongeBob's and Patrick's upgrades
+= Экран игры: очки мужественности, улучшения Губки Боба и Патрика
+
+Manliness points
+= Очки мужественности
+
+SpongeBob
+= Губка Боб
+
+Upgrade 1
+= Улучшение 1
+
+Upgrade 2
+= Улучшение 2
+
+Upgrade 3
+= Улучшение 3
+
+Upgrade 4
+= Улучшение 4
+
+Patrick
+= Патрик
+
+A GameCube save (.gci). You can change the experience, super moves and upgrades of both heroes.
+= Сохранение GameCube (.gci). Можно изменить: опыт, суперприёмы и улучшения обоих героев.
+
+Game screen: the experience, super moves and upgrades of both heroes
+= Экран игры: опыт, суперприёмы и улучшения обоих героев
+
+Upgrade 5
+= Улучшение 5
+
+shared_card_1.mcd, <save>.mcs (one save per card slot), <game>.gci
+= shared_card_1.mcd, <save>.mcs (одно сохранение на слот карты), <game>.gci
+
+A GameCube save (.gci). You can change units.
+= Сохранение GameCube (.gci). Можно изменить: единицы.
+
+A GameCube save (.gci). You can change coins and lives.
+= Сохранение GameCube (.gci). Можно изменить: монеты и жизни.
+
+Game screen: coins and lives
+= Экран игры: монеты и жизни
 
 1-Ups
 = 1-Up
@@ -80023,6 +80398,12 @@ inventory.rage in the folder of a save (GAMES-AUTOSAVE, GAMES-RAGE_<number>)
 Game screen: the artifacts you have found, with money and upgrade levels shown
 = Экран игры: найденные артефакты; деньги и уровни улучшений только показываются
 
+A GameCube save (.gci). You can change coins.
+= Сохранение GameCube (.gci). Можно изменить: монеты.
+
+Game screen: every Pokémon in the boxes: level, nature, held item, moves, friendship, IVs and EVs
+= Экран игры: все покемоны в боксах: уровень, характер, удерживаемый предмет, атаки, дружба, IV и EV
+
 Big Renewal Bean
 = Big Renewal Bean
 
@@ -80421,3 +80802,24 @@ Research so far
 
 Strength %
 = Сила %
+
+A GameCube save (.gci). You can change the terabytes that pay for upgrades. The game keeps them in two counts.
+= Сохранение GameCube (.gci). Можно изменить терабайты, которыми оплачиваются улучшения. Игра хранит их в двух счётчиках.
+
+An SNES save from an emulator or a cartridge. You can change the gold and how many of each item you carry.
+= Сохранение SNES из эмулятора или с картриджа. Можно изменить золото и количество каждого предмета, который вы несёте.
+
+An SNES save from an emulator or a cartridge. You can change the money and each character's experience, HP, AP and stats.
+= Сохранение SNES из эмулятора или с картриджа. Можно изменить деньги, а также опыт, HP, AP и характеристики каждого персонажа.
+
+Game screen: money, and each character's experience, HP, AP and stats
+= Экран игры: деньги, а также опыт, HP, AP и характеристики каждого персонажа
+
+Game screen: terabytes
+= Экран игры: терабайты
+
+Terabytes, first count
+= Терабайты, первый счётчик
+
+Terabytes, second count
+= Терабайты, второй счётчик

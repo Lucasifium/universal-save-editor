@@ -1,0 +1,30 @@
+name = "The Incredibles: Rise of the Underminer (GameCube)"
+tab = "Upgrades"
+accent = [190, 50, 40]
+kind = "The Incredibles: Rise of the Underminer save"
+markers = ["/Hero 1/Experience"]
+subtitle = "A GameCube save (.gci). You can change the experience, super moves and upgrades of both heroes."
+
+[[sections]]
+title = "Hero 1"
+rows = [
+    ["Experience", "/Hero 1/Experience"],
+    ["Super moves", "/Hero 1/Super moves"],
+    ["Upgrade 1", "/Hero 1/Upgrade 1"],
+    ["Upgrade 2", "/Hero 1/Upgrade 2"],
+    ["Upgrade 3", "/Hero 1/Upgrade 3"],
+    ["Upgrade 4", "/Hero 1/Upgrade 4"],
+    ["Upgrade 5", "/Hero 1/Upgrade 5"],
+]
+
+[[sections]]
+title = "Hero 2"
+rows = [
+    ["Experience", "/Hero 2/Experience"],
+    ["Super moves", "/Hero 2/Super moves"],
+    ["Upgrade 1", "/Hero 2/Upgrade 1"],
+    ["Upgrade 2", "/Hero 2/Upgrade 2"],
+    ["Upgrade 3", "/Hero 2/Upgrade 3"],
+    ["Upgrade 4", "/Hero 2/Upgrade 4"],
+    ["Upgrade 5", "/Hero 2/Upgrade 5"],
+]

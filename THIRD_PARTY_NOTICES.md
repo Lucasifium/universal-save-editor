@@ -145,6 +145,8 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [Universal Save Editor by DanCarrillo11 (Red Dead Redemption 2 PC save layout, checksum, structure and script-global locations, item names, compendium flags and adding satchel stacks, ported)](https://github.com/DanCarrillo11/UniversalSaveEditor) | DanCarrillo11 | GPL-3.0 |
 | [rdr3_discoveries by femga (Red Dead Redemption 2 compendium texture, challenge and weapon names, facts only)](https://github.com/femga/rdr3_discoveries) | femga | facts only (no licence) |
 | [RDR Save Crypto (Red Dead Redemption and Red Dead Redemption 2 save keys)](https://github.com/Dxian998/RDR-Save-Crypto) | Dxian998 | MIT |
+| [sonic-frontiers-devtools (names of the Sonic Frontiers save fields, facts only, no code)](https://github.com/angryzor/sonic-frontiers-devtools) | angryzor | facts only (file layout), credited |
+| [apollo-patches (order of the fighters in the Scott Pilgrim vs. The World save, facts only)](https://github.com/bucanero/apollo-patches) | bucanero and the code authors it credits | facts only (file layout), credited |
 | [apollo-patches (Red Dead Redemption money, honor and fame positions; inFAMOUS experience points)](https://github.com/bucanero/apollo-patches) | bucanero and contributors | GPL-3.0 |
 | [CodeX.Games.RDR1 (Red Dead Redemption item names, used to recognise item hashes)](https://github.com/Foxxyyy/CodeX.Games.RDR1) | Foxxyyy | facts only (names), credited |
 | [NVForever save notes (Fallout 3 / New Vegas `.fos` layout; facts only, no code)](https://github.com/LootJunkieAzza/NVForever) | LootJunkieAzza | facts only (file layouts, ids and names), credited |
@@ -341,6 +343,9 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [fireemblem8u (Fire Emblem: The Sacred Stones order of fields, item, class and chapter numbers)](https://github.com/FireEmblemUniverse/fireemblem8u) | FireEmblemUniverse | facts only (offsets and numbers), credited |
 | [fireemblem6j (Fire Emblem: The Binding Blade order of fields, item, class and chapter numbers)](https://github.com/FireEmblemUniverse/fireemblem6j) | FireEmblemUniverse | facts only (offsets and numbers), credited |
 | [CivOne (Sid Meier's Civilization save layout)](https://github.com/SWY1985/CivOne) | SWY1985 | CC0 1.0 |
+| [Super Famicom Development Wiki (Lufia & The Fortress of Doom save layout, checksum and item numbers)](https://wiki.superfamicom.org/lufia-and-the-fortress-of-doom) | Vegetaman | facts only (offsets and numbers), credited |
+| [Dolphin (addresses in its list of Action Replay codes)](https://github.com/dolphin-emu/dolphin) | Dolphin Emulator Project | facts only (offsets), credited |
+| [Almar's Guides (addresses in its Breath of Fire II Action Replay codes)](https://almarsguides.com/) | Almar | facts only (offsets), credited |
 | [coab (Curse of the Azure Bonds order of the fields of a character)](https://github.com/simeonpilgrim/coab) | Simeon Pilgrim | facts only (offsets), credited |
 | [libretro-database (cheat addresses of NES and Game Boy role-playing games)](https://github.com/libretro/libretro-database) | libretro | MIT |
 | [PSX-Star-Ocean-2nd-Story-Save-Format (Star Ocean: The Second Story order of fields)](https://github.com/JNiezgoski/PSX-Star-Ocean-2nd-Story-Save-Format) | JNiezgoski | facts only (offsets and numbers), credited |

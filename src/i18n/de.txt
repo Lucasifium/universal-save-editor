@@ -47379,8 +47379,8 @@ Saves from patch 2.0 and older keep the level, street cred and attributes in a w
 Game screen: money and driver name of a career profile file (the PC game); the file's three checksums are made again on save, and the career stage is shown
 = Spielansicht: Geld und Fahrername einer Karriere-Profildatei (PC-Spiel); die drei Prüfsummen der Datei werden beim Speichern neu berechnet, die Karrierestufe wird angezeigt
 
-A career profile of the PC game (54,966 bytes, no extension); the file's three checksums are made again on save. The career stage is shown only (0 is the intro, 1 to 5 the career, 6 after it).
-= Ein Karriereprofil des PC-Spiels (54.966 Bytes, ohne Endung); die drei Prüfsummen der Datei werden beim Speichern neu berechnet. Die Karrierestufe wird nur angezeigt (0 ist das Intro, 1 bis 5 die Karriere, 6 danach).
+A career profile of the PC game (54,966 bytes, no extension) or a GameCube save (.gci); the file's three checksums are made again on save. The career stage is shown only (0 is the intro, 1 to 5 the career, 6 after it).
+= Ein Karriereprofil des PC-Spiels (54.966 Bytes, ohne Endung) oder ein GameCube-Spielstand (.gci); die drei Prüfsummen der Datei werden beim Speichern neu berechnet. Die Karrierestufe wird nur angezeigt (0 ist das Intro, 1 bis 5 die Karriere, 6 danach).
 
 Driver name
 = Fahrername
@@ -63965,11 +63965,11 @@ An emulator's Controller Pak file (.mpk) of the Nintendo 64 game. Current level,
 A GameCube .gci or PlayStation 2 save. Current mission, the high score and medal of every mission, and the gold and platinum rewards of each save slot.
 = Ein GameCube-Spielstand (.gci) oder ein Spielstand der PlayStation 2. Aktuelle Mission, Bestpunktzahl und Medaille jeder Mission sowie die Gold- und Platinbelohnungen jedes Speicherplatzes.
 
-A PlayStation save (memory card, .mcs, .psx or .psv) of either disc. Health, the inventory and all 64 item box slots with item and quantity.
-= Ein PlayStation-Spielstand (Memory Card, .mcs, .psx oder .psv) von einer der beiden Discs. Gesundheit, das Inventar und alle 64 Plätze der Gegenstandskiste mit Gegenstand und Anzahl.
+A PlayStation save (memory card, .mcs, .psx or .psv) of either disc, or a GameCube save (.gci). Health, the inventory and all 64 item box slots with item and quantity.
+= Ein PlayStation-Spielstand (Memory Card, .mcs, .psx oder .psv) von einer der beiden Discs, oder ein GameCube-Spielstand (.gci). Gesundheit, das Inventar und alle 64 Plätze der Gegenstandskiste mit Gegenstand und Anzahl.
 
-A PlayStation save (memory card, .mcs, .psx or .psv). Health, and the inventory and 64 item box slots of Jill and Carlos with item and quantity.
-= Ein PlayStation-Spielstand (Memory Card, .mcs, .psx oder .psv). Gesundheit sowie Inventar und 64 Kistenplätze von Jill und Carlos mit Gegenstand und Anzahl.
+A PlayStation save (memory card, .mcs, .psx or .psv), or a GameCube save (.gci). Health, and the inventory and 64 item box slots of Jill and Carlos with item and quantity.
+= Ein PlayStation-Spielstand (Memory Card, .mcs, .psx oder .psv), oder ein GameCube-Spielstand (.gci). Gesundheit sowie Inventar und 64 Kistenplätze von Jill und Carlos mit Gegenstand und Anzahl.
 
 Close the emulator first. A quantity of 255 never runs out.
 = Schließe zuerst den Emulator. Eine Anzahl von 255 geht nie aus.
@@ -79502,6 +79502,195 @@ The save folder on a PlayStation 2 card. Upgrades of the pilot and the three rob
 The save folder on a PlayStation 2 card. The energy of Jen's four demon forms. Close the emulator first.
 = Der Speicherordner auf einer PlayStation-2-Karte. Die Energie von Jens vier Dämonenformen. Schließe zuerst den Emulator.
 
+A .vms or .dci file from a Dreamcast memory card. The party's money. Close the emulator first.
+= Eine .vms- oder .dci-Datei von einer Dreamcast-Speicherkarte. Das Geld der Gruppe. Schließe zuerst den Emulator.
+
+A .vms or .dci file from a Dreamcast memory card. Your driver's money. Close the emulator first.
+= Eine .vms- oder .dci-Datei von einer Dreamcast-Speicherkarte. Das Geld deines Fahrers. Schließe zuerst den Emulator.
+
+A .vms or .dci file from a Dreamcast memory card. The funds of your army. Close the emulator first.
+= Eine .vms- oder .dci-Datei von einer Dreamcast-Speicherkarte. Die Mittel deiner Truppe. Schließe zuerst den Emulator.
+
+A .vms or .dci file from a Dreamcast memory card. HP, EP, EVP and the six nutrients of your creature. Close the emulator first.
+= Eine .vms- oder .dci-Datei von einer Dreamcast-Speicherkarte. HP, EP, EVP und die sechs Nährstoffe deiner Kreatur. Schließe zuerst den Emulator.
+
+A .vms or .dci file from a Dreamcast memory card. Truguts, pit droids, parts and podracers of up to four pilots. Close the emulator first.
+= Eine .vms- oder .dci-Datei von einer Dreamcast-Speicherkarte. Truguts, Boxendroiden, Teile und Podrenner von bis zu vier Piloten. Schließe zuerst den Emulator.
+
+Game screen: Truguts, pit droids, parts and podracers of up to four pilots
+= Spielansicht: Truguts, Boxendroiden, Teile und Podrenner von bis zu vier Piloten
+
+Game screen: your driver's money
+= Spielansicht: das Geld deines Fahrers
+
+Game screen: funds
+= Spielansicht: Mittel
+
+Game screen: your team's cash
+= Spielansicht: das Geld deines Teams
+
+Game screen: the gems of each file
+= Spielansicht: die Edelsteine jedes Spielstands
+
+Game screen: money, lives and stats of every fighter
+= Spielansicht: Geld, Leben und Werte jedes Kämpfers
+
+Game screen: your creature's HP, EP, EVP and nutrients
+= Spielansicht: HP, EP, EVP und Nährstoffe deiner Kreatur
+
+Game screen: the rank and score of every stage, SOS missions and languages
+= Spielansicht: Rang und Punktzahl jedes Abschnitts, SOS-Missionen und Sprachen
+
+Game screen: rings, levels, skill points, seeds, coins and skills of Sonic, Amy, Knuckles and Tails
+= Spielansicht: Ringe, Stufen, Fertigkeitspunkte, Samen, Münzen und Fertigkeiten von Sonic, Amy, Knuckles und Tails
+
+gamedata.sav from %APPDATA%\\SEGA\\SonicFrontiers\\steam\\<Steam id>. Rings, levels, skill points, seeds, coins and skills, also for Amy, Knuckles and Tails in the Final Horizon story. A save from the Switch opens too. Close the game first.
+= gamedata.sav aus %APPDATA%\SEGA\SonicFrontiers\steam\<Steam-ID>. Ringe, Stufen, Fertigkeitspunkte, Samen, Münzen und Fertigkeiten, auch für Amy, Knuckles und Tails in der Geschichte Final Horizon. Ein Spielstand von der Switch lässt sich auch öffnen. Schließe zuerst das Spiel.
+
+save<n>.sav from %APPDATA%\\Wayforward\\ShantaeSiren. The gems of each file. A save from the Switch opens too. Close the game first.
+= save<n>.sav aus %APPDATA%\Wayforward\ShantaeSiren. Die Edelsteine jedes Spielstands. Ein Spielstand von der Switch lässt sich auch öffnen. Schließe zuerst das Spiel.
+
+savedata.xml from <game folder>\\savedata\\<Steam account number>. The rank and score of every stage, SOS missions and languages. Close the game first.
+= savedata.xml aus <Spielordner>\savedata\<Steam-Kontonummer>. Rang und Punktzahl jedes Abschnitts, SOS-Missionen und Sprachen. Schließe zuerst das Spiel.
+
+savegame_file00.dat, or another numbered file, from a Switch save. Money, lives and stats of every fighter. The last three go by number. Close the game first.
+= savegame_file00.dat oder eine andere nummerierte Datei aus einem Switch-Spielstand. Geld, Leben und Werte jedes Kämpfers. Die letzten drei sind nummeriert. Schließe zuerst das Spiel.
+
+player.dat from the game's save folder on a PlayStation 2 memory card. Your team's cash. Close the emulator first.
+= player.dat aus dem Speicherordner des Spiels auf einer PlayStation-2-Speicherkarte. Das Geld deines Teams. Schließe zuerst den Emulator.
+
+player.dat in the game's save folder on a PlayStation 2 card
+= player.dat im Speicherordner des Spiels auf einer PlayStation-2-Karte
+
+savegame_file00.dat (title id 0100394011C30000)
+= savegame_file00.dat (Titel-ID 0100394011C30000)
+
+Nutrients
+= Nährstoffe
+
+Calcium
+= Kalzium
+
+SOS missions cleared
+= Abgeschlossene SOS-Missionen
+
+Languages
+= Sprachen
+
+Stage records
+= Abschnittsrekorde
+
+Ring count
+= Anzahl der Ringe
+
+Ring level
+= Ringstufe
+
+Red Seeds of Power
+= Rote Samen der Kraft
+
+Blue Seeds of Defense
+= Blaue Samen der Verteidigung
+
+Purple Coins
+= Lila Münzen
+
+Treasure Tokens
+= Schatzmarken
+
+Gold Cards
+= Goldkarten
+
+EVP
+= EVP
+
+HC
+= HC
+
+NBIO
+= NBIO
+
+Scott
+= Scott
+
+Kim
+= Kim
+
+Stephen Stills
+= Stephen Stills
+
+Ramona
+= Ramona
+
+Cyloop
+= Cyloop
+
+Quick Cyloop
+= Quick Cyloop
+
+Recovery Smash
+= Recovery Smash
+
+Air Trick
+= Air Trick
+
+Sonic Boom
+= Sonic Boom
+
+Loop Kick
+= Loop Kick
+
+Spin Slash
+= Spin Slash
+
+Stomp Attack
+= Stomp Attack
+
+Homing Shot
+= Homing Shot
+
+Cross Slash
+= Cross Slash
+
+Auto Combo
+= Auto Combo
+
+Slot 1: parts
+= Speicherplatz 1: Teile
+
+Slot 1: condition
+= Speicherplatz 1: Zustand
+
+Slot 1: podracers
+= Speicherplatz 1: Podrenner
+
+Slot 2: parts
+= Speicherplatz 2: Teile
+
+Slot 2: condition
+= Speicherplatz 2: Zustand
+
+Slot 2: podracers
+= Speicherplatz 2: Podrenner
+
+Slot 3: parts
+= Speicherplatz 3: Teile
+
+Slot 3: condition
+= Speicherplatz 3: Zustand
+
+Slot 3: podracers
+= Speicherplatz 3: Podrenner
+
+Slot 4: parts
+= Speicherplatz 4: Teile
+
+Slot 4: condition
+= Speicherplatz 4: Zustand
+
+Slot 4: podracers
+= Speicherplatz 4: Podrenner
+
 Game screen: the Pokédex and the high scores of both tables
 = Spielansicht: Pokédex und Bestpunkte beider Tische
 
@@ -79594,6 +79783,192 @@ Demolition Shot option
 
 Stage select
 = Levelauswahl
+
+A GameCube save (.gci). You can change money and the level, HP and stats of all six characters.
+= Ein GameCube-Spielstand (.gci). Änderbar sind: Geld, Level, HP und Werte aller sechs Charaktere.
+
+Game screen: money and the level, HP and stats of all six characters
+= Spielansicht: Geld, Level, HP und Werte aller sechs Charaktere
+
+Deck class
+= Deckklasse
+
+A GameCube save (.gci). You can change the party's TP and the experience of every character.
+= Ein GameCube-Spielstand (.gci). Änderbar sind: TP der Gruppe, Erfahrung aller Charaktere.
+
+Game screen: the party's TP and the experience of every character
+= Spielansicht: TP der Gruppe, Erfahrung aller Charaktere
+
+A GameCube save (.gci). You can change money, Happy Points, and battery.
+= Ein GameCube-Spielstand (.gci). Änderbar sind: Geld, Happy Points, Batterie.
+
+Game screen: money, Happy Points, and battery
+= Spielansicht: Geld, Happy Points, Batterie
+
+Happy Points
+= Happy Points
+
+Max battery
+= Max. Batterie
+
+A GameCube save (.gci). You can change SB Points and reputation.
+= Ein GameCube-Spielstand (.gci). Änderbar sind: SB Points, Ruf.
+
+Game screen: SB Points and reputation
+= Spielansicht: SB Points, Ruf
+
+SB Points
+= SB Points
+
+A GameCube save (.gci). You can change skill points.
+= Ein GameCube-Spielstand (.gci). Änderbar sind: Fertigkeitspunkte.
+
+A GameCube save (.gci). You can change studs and the minikits of every chapter.
+= Ein GameCube-Spielstand (.gci). Änderbar sind: Studs, Minikits aller Kapitel.
+
+Game screen: studs and the minikits of every chapter
+= Spielansicht: Studs, Minikits aller Kapitel
+
+Slot 1: Episode I
+= Slot 1: Episode I
+
+Slot 1: Episode II
+= Slot 1: Episode II
+
+Slot 1: Episode III
+= Slot 1: Episode III
+
+Slot 2: Episode I
+= Slot 2: Episode I
+
+Slot 2: Episode II
+= Slot 2: Episode II
+
+Slot 2: Episode III
+= Slot 2: Episode III
+
+Slot 3: Episode I
+= Slot 3: Episode I
+
+Slot 3: Episode II
+= Slot 3: Episode II
+
+Slot 3: Episode III
+= Slot 3: Episode III
+
+A GameCube save (.gci). You can change studs, finished chapters, minikits, gold bricks, and red bricks.
+= Ein GameCube-Spielstand (.gci). Änderbar sind: Studs, abgeschlossene Kapitel, Minikits, goldene Steine, rote Steine.
+
+Game screen: studs, finished chapters, minikits, gold bricks, and red bricks
+= Spielansicht: Studs, abgeschlossene Kapitel, Minikits, goldene Steine, rote Steine
+
+Episode IV
+= Episode IV
+
+Story unlocked
+= Geschichte frei
+
+Story done
+= Geschichte geschafft
+
+Free play unlocked
+= Freies Spiel frei
+
+Free play done
+= Freies Spiel geschafft
+
+Gold brick
+= Goldener Stein
+
+Episode V
+= Episode V
+
+Episode VI
+= Episode VI
+
+A GameCube save (.gci). You can change how many of each card you own.
+= Ein GameCube-Spielstand (.gci). Änderbar sind: Anzahl jeder Karte.
+
+Game screen: how many of each card you own
+= Spielansicht: Anzahl jeder Karte
+
+A GameCube save (.gci). You can change the skill in each element and how many of each card you own.
+= Ein GameCube-Spielstand (.gci). Änderbar sind: Fertigkeit in jedem Element, Anzahl jeder Karte.
+
+Game screen: the skill in each element and how many of each card you own
+= Spielansicht: Fertigkeit in jedem Element, Anzahl jeder Karte
+
+A GameCube save (.gci). You can change money.
+= Ein GameCube-Spielstand (.gci). Änderbar sind: Geld.
+
+A GameCube save (.gci). You can change points, continues, and suits.
+= Ein GameCube-Spielstand (.gci). Änderbar sind: Punkte, Fortsetzungen, Anzüge.
+
+Game screen: points, continues, and suits
+= Spielansicht: Punkte, Fortsetzungen, Anzüge
+
+Slot 1: suits
+= Slot 1: Anzüge
+
+Slot 2: suits
+= Slot 2: Anzüge
+
+Slot 3: suits
+= Slot 3: Anzüge
+
+Slot 4: suits
+= Slot 4: Anzüge
+
+Slot 5: suits
+= Slot 5: Anzüge
+
+A GameCube save (.gci). You can change Manliness points and SpongeBob's and Patrick's upgrades.
+= Ein GameCube-Spielstand (.gci). Änderbar sind: Männlichkeitspunkte, Verbesserungen von SpongeBob und Patrick.
+
+Game screen: Manliness points and SpongeBob's and Patrick's upgrades
+= Spielansicht: Männlichkeitspunkte, Verbesserungen von SpongeBob und Patrick
+
+Manliness points
+= Männlichkeitspunkte
+
+SpongeBob
+= SpongeBob
+
+Upgrade 1
+= Verbesserung 1
+
+Upgrade 2
+= Verbesserung 2
+
+Upgrade 3
+= Verbesserung 3
+
+Upgrade 4
+= Verbesserung 4
+
+Patrick
+= Patrick
+
+A GameCube save (.gci). You can change the experience, super moves and upgrades of both heroes.
+= Ein GameCube-Spielstand (.gci). Änderbar sind: Erfahrung, Superangriffe und Verbesserungen beider Helden.
+
+Game screen: the experience, super moves and upgrades of both heroes
+= Spielansicht: Erfahrung, Superangriffe und Verbesserungen beider Helden
+
+Upgrade 5
+= Verbesserung 5
+
+shared_card_1.mcd, <save>.mcs (one save per card slot), <game>.gci
+= shared_card_1.mcd, <save>.mcs (ein Spielstand pro Kartenslot), <game>.gci
+
+A GameCube save (.gci). You can change units.
+= Ein GameCube-Spielstand (.gci). Änderbar sind: Einheiten.
+
+A GameCube save (.gci). You can change coins and lives.
+= Ein GameCube-Spielstand (.gci). Änderbar sind: Münzen und Leben.
+
+Game screen: coins and lives
+= Spielansicht: Münzen und Leben
 
 1-Ups
 = 1-Ups
@@ -80027,6 +80402,12 @@ inventory.rage in the folder of a save (GAMES-AUTOSAVE, GAMES-RAGE_<number>)
 Game screen: the artifacts you have found, with money and upgrade levels shown
 = Spielansicht: die gefundenen Artefakte; Geld und Upgrade-Stufen werden angezeigt
 
+A GameCube save (.gci). You can change coins.
+= Ein GameCube-Spielstand (.gci). Änderbar sind: Münzen.
+
+Game screen: every Pokémon in the boxes: level, nature, held item, moves, friendship, IVs and EVs
+= Spielansicht: jedes Pokémon in den Boxen: Level, Wesen, getragenes Item, Attacken, Freundschaft, DV und EV
+
 Big Renewal Bean
 = Big Renewal Bean
 
@@ -80425,3 +80806,24 @@ Research so far
 
 Strength %
 = Stärke %
+
+A GameCube save (.gci). You can change the terabytes that pay for upgrades. The game keeps them in two counts.
+= Ein GameCube-Spielstand (.gci). Änderbar sind die Terabytes, mit denen du Upgrades bezahlst. Das Spiel führt sie in zwei Zählern.
+
+An SNES save from an emulator or a cartridge. You can change the gold and how many of each item you carry.
+= Ein SNES-Spielstand aus einem Emulator oder von einem Modul. Änderbar sind das Gold und die Anzahl jedes Gegenstands, den du trägst.
+
+An SNES save from an emulator or a cartridge. You can change the money and each character's experience, HP, AP and stats.
+= Ein SNES-Spielstand aus einem Emulator oder von einem Modul. Änderbar sind das Geld sowie Erfahrung, TP, AP und Werte jeder Figur.
+
+Game screen: money, and each character's experience, HP, AP and stats
+= Spielansicht: Geld sowie Erfahrung, TP, AP und Werte jeder Figur
+
+Game screen: terabytes
+= Spielansicht: Terabytes
+
+Terabytes, first count
+= Terabytes, erster Zähler
+
+Terabytes, second count
+= Terabytes, zweiter Zähler

@@ -566,7 +566,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Dynasty Warriors 4 Hyper | *Officers*: the difficulty, each officer's playable flag, life, Musou, attack, defense, experience and weapon experience, and the level of every item (or whether you own it). |
 | Dynasty Warriors 6 | *Officers*: which of the 41 officers can be played, their level, experience and kills, every weapon with its attack bonus and element, and the horses. `save.dat` |
 | Dynasty Warriors 7: Xtreme Legends Definitive Edition | *Army*: gold and each officer's health, attack, defense, power, speed and skill points. |
-| Dynasty Warriors 8: Xtreme Legends Complete Edition | *Resources*: gold, gems, facility and weapon materials. *Officers*: each of the 82 officers' attack, defence and health, and the four weapon-compatibility star ratings. |
+| Dynasty Warriors 8: Xtreme Legends Complete Edition | *Resources*: gold, gems, facility and weapon materials. *Officers*: each of the 82 officers' attack, defence and health, and the four weapon-compatibility star ratings. PS Vita saves open too. |
 | DYSMANTLE | *Survivor*: level, experience, skills to pick, hit points, and how much of every material is in storage, by name. |
 | Dyson Sphere Program | *Factory*: soil pile, and the amount of every stack in your inventory and in every depot, up to a full stack. Add any item to a free inventory slot by name, and fill your ores, ingots and components with **Max crafting materials**. Opens `.dsv` saves from version 0.9.27 on. |
 
@@ -1222,7 +1222,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Need for Speed: Carbon | *Career*: cash. |
 | Need for Speed: Most Wanted (2005) | *Driver*: money, bounty and offenses from a PC or PlayStation 2 profile. On PC also every car's bounty, heat level, upgrades and Junkman parts (with a button for the best parts) and the reward markers. |
 | Need for Speed: Underground | *Driver*: money, with what was earned and spent shown |
-| Need for Speed: Underground 2 | *Driver*: money and driver name of a career profile (54,966 bytes, PC). The career stage is shown. Opens by its layout, wherever the file is kept. |
+| Need for Speed: Underground 2 | *Driver*: money and driver name of a career profile (54,966 bytes, PC). The career stage is shown. Opens by its layout, wherever the file is kept. GameCube saves (`.gci`) open too. |
 | Neighbours back From Hell | *Woody*: best coins, best score, and times played, solved and perfected for every episode. |
 | Neighbours From Hell | *Episodes*: the state and rating of every episode. |
 | NEO Scavenger | Your money |
@@ -1513,7 +1513,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>S</strong> (219)</summary>
+<summary><strong>S</strong> (222)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1521,10 +1521,10 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Sable | *Belongings*: Cuts, and everything you carry with how many. |
 | Sacred | *Hero*: health, attributes and skills. |
 | Sacred 2: Fallen Angel | *Hero*: gold, the attribute and skill points left to spend, all six attributes and every skill up to the hero's level |
-| Saints Row (2022) | *Player*: cash, experience, perks and weapon skins, from a `.sf_pc` file. |
+| Saints Row (2022) | *Player*: cash, experience, perks and weapon skins, from a `.sf_pc` file. Decrypted PS4 saves open too. |
 | Saints Row 2 | *Boss*: cash, from a `.bbsave` file. |
 | Saints Row IV | *President*: cash (the game keeps it in cents), data clusters, respect level and respect, from `sr4save_N.sr4s_pc`. |
-| Saints Row: The Third (and Remastered) | *Boss*: cash and the crib stash (the game keeps them in cents), respect level and respect, stunt jumps, barnstorms and difficulty, from `sr3save_NN.sr3s_pc`. |
+| Saints Row: The Third (and Remastered) | *Boss*: cash and the crib stash (the game keeps them in cents), respect level and respect, stunt jumps, barnstorms and difficulty, from `sr3save_NN.sr3s_pc`. Switch saves (`.sr3s_nx64`) open too. |
 | Saloon Simulator | *Saloon*: money, ice, the bottles behind the bar, spices, the size of the storage room, and everything bought for the saloon. |
 | Salt and Sanctuary | *Character*: level, salt, gold, kills, deaths, sanctuary rests, corruption, the playthrough number, your creed, and your standing and devotion with each creed, from `datN.slv`. Items and the skill tree can't be changed. |
 | Samson: A Tyndalston Story | *Samson*: money, debt, unspent skill points, painkillers, health and adrenaline, from `SaveGame.sav`. The debt can't be cleared completely, because paying it off is part of the story. |
@@ -1559,6 +1559,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Shadowrun: Dragonfall - Director's Cut | *Latest point*: the scene, your runner and their nuyen. *Attribute points*: the points put into Body, Quickness, Strength, Charisma, Intelligence and Willpower, from 0 to 8. *Earlier points*: the same for every point the game can go back to. From `<save id>.sav`. |
 | Shadowrun: Hong Kong | *Latest point*: the scene, your runner and their nuyen. *Attribute points*: the points put into Body, Quickness, Strength, Charisma, Intelligence and Willpower, from 0 to 8. *Earlier points*: the same for every point the game can go back to. From `<save id>.sav`. |
 | Shadows of the Damned: Hella Remastered | *Garcia*: health, white and red gems and ammunition. |
+| Shantae and the Seven Sirens | *Shantae*: the gems of each file. Switch saves open too. |
 | Shape of Dreams | *Traveler*: stardust, spent stardust, completed reveries, preferred traveler and difficulty, from `r_profile<id>.json`. Mastery level, mastery points and the record of every traveler, from `r_stats<id>.json`. |
 | Sheltered | *Shelter*: rations, meat, water and oxygen, and each family member's health and five stats. |
 | Shenmue I | *Ryo*: money, tokens, the training of each move and throw, and capsule toys. |
@@ -1614,7 +1615,9 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Solitairica | *Profile*: Wildstones, which buy new decks and upgrades. |
 | Sonic 3 A.I.R. | *Saves*: lives, continues and emeralds. |
 | Sonic Adventure 2 | *Progress* (`SONIC2B__S01`): lives, rings, the three stories, upgrades, kart racing, and the rank, best score, time and rings of every mission. *Chao garden* (`SONIC2B__ALF`): races, and every Chao's type, garden, stats, looks, animal parts, medals and lessons. |
-| Sonic Adventure DX | *Save*: rings for the black market, every character's lives and whether their story is open, and the upgrades they found |
+| Sonic Adventure DX | *Save*: rings for the black market, every character's lives and whether their story is open, and the upgrades they found. GameCube saves (`.gci`) open too. |
+| Sonic Forces | *Stages*: the rank and score of every stage, SOS missions cleared, and the voice and text languages. |
+| Sonic Frontiers | *Sonic*: rings, ring, speed, attack and defense levels, skill points, seeds, Purple Coins, Treasure Tokens, Gold Cards and skills, and the same for Amy, Knuckles and Tails in the Final Horizon story. Switch saves open too. |
 | Sonic Mania | *Slots*: all eight Mania Mode and three Encore Mode slots (state, character, zone, lives, score, each Chaos Emerald, continues, next special stage), Debug Mode and the other Mania Mode options, and the 32 Blue Spheres medallions. |
 | Sonic Robo Blast 2 | *Save*: lives, score and continues. |
 | Sonic the Hedgehog: Project '06 | *Lives*: the lives of each story, from `GameData.bin` or a slot file. |
@@ -1854,7 +1857,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | The Rogue Prince of Persia | *Prince*: spirit shards, skill points, corrupted blood, and the gold, health and energy of the current run. |
 | The Royal Marines Commando | *Player*: health. *Ammo*: every kind the save lists. |
 | The Secrets of Da Vinci: The Forbidden Manuscript | *Story*: bonus points, and the state of puzzles and items under the names the game uses |
-| The Simpsons: Hit & Run | *Springfield*: coins, all 49 collector cards and the outfits of each level, with the missions, races, wasps and gags you have done |
+| The Simpsons: Hit & Run | *Springfield*: coins, all 49 collector cards and the outfits of each level, with the missions, races, wasps and gags you have done. GameCube saves (`.gci`) open too. |
 | The Sims (2000), The Sims Legacy Collection | One tab per family: funds (up to 9,999,999) and family friends, and for every Sim in the family the seven skills and six personality traits (0–1000, 100 per point on the game's bars) and job performance. Townies and visitors are on the *Values* tab with Advanced on. Open `Neighborhood.iff`. Sims carry their file name (`user00012`). |
 | The Sims 2 (incl. Legacy and Ultimate Collection) | One tab per family: funds, and for every Sim the seven skills and five personality traits (0–1000, 100 per point), job performance and aspiration score. Townies and the default families are on the *Values* tab with Advanced on. Open `N001_Neighborhood.package`. Sims carry their id, not their name. |
 | The Sims 3 | One tab per household, the most-played first: funds (up to 99,999,999), and for every Sim their lifetime reward points, lifetime happiness, celebrity level and points, job and school performance, needs (with a **Fill every need** button) and skills of every age group, including toddler, child and expansion skills, each up to its own highest level (with a **Max every skill** button). The supernatural type is shown but can't be changed. Open `<world>_0x….nhd` inside the town's `.sims3` folder in `Documents\Electronic Arts\The Sims 3\Saves`. The file grows when saved. |
@@ -2108,7 +2111,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | World War II Sniper: Call to Victory | *Player*: health. *Ammo*: every kind the save lists. |
 | World War Z (and Aftermath) | *Survivor*: currency, coins, account level, classes with their skills and prestige, weapons, outfits and rewards, from `user_progression.dat`. *Weapons*: weapon levels, from `user_firearms.dat`. |
 | WorldBox - God Simulator | *World*: every unit's level, experience, health, hunger and ruler stats (diplomacy, intelligence, stewardship, warfare) and traits, the world laws and ages, and every village's stored resources, from `map.wbox`. |
-| Worms 3D | *Weapons*, *Maps*, *Challenges*, *Game styles*, *Voices* and *Wormapedia*: unlock or lock each one |
+| Worms 3D | *Weapons*, *Maps*, *Challenges*, *Game styles*, *Voices* and *Wormapedia*: unlock or lock each one. GameCube saves (`.gci`) open too. |
 | Worms 4 Mayhem | *Shop*: coins, and every weapon, map, hat, voice and other item of the shop |
 | Worms Forts: Under Siege | *Weapons*, *Missions*, *Maps*, *Hats*, *Flags*, *Gravestones*, *Game styles*, *Voices* and *Fortapedia*: unlock or lock each one |
 | Worms Revolution | *Team*: credits earned and spent, and kills, deaths, damage, wins and more for every worm. |
@@ -2253,8 +2256,8 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Persona 2: Eternal Punishment (PlayStation) | *Persona*: Your money, casino tokens, the level, HP, SP, stats and equipment of the party, and the count of every tarot card and item. |
 | Rayman (PlayStation) | *Rayman*: continues, lives, health, the powers, and every level's unlock and Electoon cages. The level totals and completion rate follow your edits. |
 | Resident Evil (PlayStation) | *Survivor*: Chris or Jill, health, poison, ink ribbons used, the eight inventory slots and all 48 item box slots with item and quantity. Director's Cut works too. |
-| Resident Evil 2 (PlayStation) | *Survivor*: health, the inventory and all 64 item box slots with item and quantity, for Leon, Claire and the extra modes. |
-| Resident Evil 3: Nemesis (PlayStation) | *Survivors*: health, and the inventory and 64 item box slots of Jill and Carlos with item and quantity. |
+| Resident Evil 2 (PlayStation and GameCube) | *Survivor*: health, the inventory and all 64 item box slots with item and quantity, for Leon, Claire and the extra modes. |
+| Resident Evil 3: Nemesis (PlayStation and GameCube) | *Survivors*: health, and the inventory and 64 item box slots of Jill and Carlos with item and quantity. |
 | SaGa Frontier (PlayStation) | *SaGa*: Your credits, the HP, LP, WP, JP, stats and equipment of every character, and the items in the bag. |
 | SaGa Frontier 2 (PlayStation) | *SaGa*: Your chips, the HP, LP, WP, SP, crowns, skill levels, equipment and arts of every character, and all 64 item places. |
 | Silent Hill (PlayStation) | *Slots*: the options and unlocked endings, and for every save slot in the file the difficulty, health, save and continue counts, shooting statistics and the whole inventory with item and quantity. |
@@ -2282,7 +2285,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>PlayStation 2</strong> (180)</summary>
+<summary><strong>PlayStation 2</strong> (181)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2404,6 +2407,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Resident Evil Code: Veronica X | *Health*: the health of Claire, Chris, Steve and Wesker, what each of them carries and what is in the item box. |
 | Resident Evil: Dead Aim | *Survivors*: the herbs, loaded rounds and ammunition of Bruce and Fong Ling. |
 | Robot Alchemic Drive | *Upgrades*: every upgrade of the pilot and the three robots in all six slots, and the controls. |
+| Robot Wars: Arenas of Destruction | *Team*: your team's cash. |
 | Rogue Galaxy | *Party*: zehn, hunter points, and the level, HP, AP and stats of all eight party members. |
 | Rumble Racing | *Unlocks*: unlocked cars, tracks and cups. |
 | Rygar: The Legendary Adventure | *Status*: life and stats, tablets and scrolls. |
@@ -2540,6 +2544,8 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 
 | Game | Screen |
 |---|---|
+| Breath of Fire II | *Party*: money, and each character's experience, HP, AP and stats. |
+| Lufia & The Fortress of Doom | *Party*: gold and items. |
 | ActRaiser | Level, lives, HP, the angel's HP and SP, magic and scrolls, the items carried, the best score of every act, and Professional Mode. |
 | Chrono Trigger (SNES, emulator `.srm` saves) | *Slots*: gold and silver points, each character's experience, tech points, HP, MP, base stats and equipment. |
 | Donkey Kong Country | Who finished each level first, every bonus room and where the Kongs stand on the map, for all three slots and both players. The completion rate is counted again. |
@@ -2593,37 +2599,60 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>GameCube</strong> (28)</summary>
+<summary><strong>GameCube</strong> (48)</summary>
 
 | Game | Screen |
 |---|---|
+| Donkey Konga 3 | *Coins*: coins. |
+| Donkey Konga 2 | *Coins*: coins. |
+| Terminator 3: The Redemption | *Terabytes*: terabytes. |
+| Baten Kaitos Origins | *Party*: the party's TP and the experience of every character. |
+| Baten Kaitos: Eternal Wings and the Lost Ocean | *Party*: money and the level, HP and stats of all six characters. |
+| Beyond Good & Evil (GameCube) | *Units*: units. |
+| Chibi-Robo! | *Chibi-Robo*: money, Happy Points, and battery. |
 | Dead to Rights | *Movies*: chapters, movies, and minigames. |
+| Donkey Konga | *Coins*: coins. |
+| FIFA Street | *Player*: SB Points and reputation. |
 | Final Fantasy Crystal Chronicles | *Characters*: gil, artifacts, materials, food, and designs. |
 | Fire Emblem: Path of Radiance | *Army* (GameCube `.gci` saves): each slot's funds, bonus experience and fixed level-ups, every character's level, experience, battle record, stat gains, weapon experience and equipment, and the convoy. |
 | James Bond 007: Agent Under Fire | *Agent*: for each used slot the current mission, every mission's high score and medal, and the gold and platinum rewards. PlayStation 2 saves open too. |
+| James Bond 007: From Russia with Love | *Bond*: skill points. |
+| LEGO Star Wars II: The Original Trilogy (GameCube) | *Chapters*: studs, finished chapters, minikits, gold bricks, and red bricks. |
+| LEGO Star Wars: The Video Game (GameCube) | *Minikits*: studs and the minikits of every chapter. |
+| Lost Kingdoms | *Cards*: how many of each card you own. |
+| Lost Kingdoms II | *Cards*: the skill in each element and how many of each card you own. |
 | Luigi's Mansion | *Luigi* (GameCube `.gci` saves): per slot the treasures, medals, Mario's items, gallery, boos, portrait ghosts and every mansion room's flags, plus the options. |
 | Mario Party 4 | *Statistics*: total stars, board records, wins of every character and presents. |
 | Mario Party 5 | *Statistics*: total stars, Super Duel points and the board records of every character in all three files. |
 | Medal of Honor Frontline | *Movies*: movies. |
 | Mega Man X: Command Mission | *Zenny*: Zenny and Force Metal energy. |
 | Metroid Prime | *Samus*: health, missiles, power bombs and energy tanks, the beams, visors, suits and other equipment, the twelve artifacts and hard mode of each slot. |
+| Naruto: Clash of Ninja 2 | *Money*: money. |
+| P.N.03 | *Points*: points, continues, and suits. |
 | Paper Mario: The Thousand-Year Door | *Slots* (GameCube `.gci` saves of the NTSC and PAL discs): coins, Shine Sprites, Star Pieces, Mario's level, Star Points, HP, FP, BP and Star Power. |
 | Pikmin | *Pikmin* (GameCube `.gci` saves): per slot the day and the leaf, bud and flower Pikmin of each color in the Onions. |
 | Pikmin 2 | *Pikmin* (GameCube `.gci` saves): per slot the Pokos, sprays and berries, leaf, bud and flower Pikmin of all five colors, and the ship's equipment. |
+| Pokémon Box Ruby & Sapphire | *Trainer* (GameCube `.gci` saves): every Pokémon in the 25 boxes: level, nature, held item, moves, friendship, IVs and EVs. |
 | Pokémon Colosseum | *Trainer* (GameCube `.gci` saves): money, Poké Coupons, the bag, and every Pokémon in the party and the PC: level, moves, held item, friendship, IVs, EVs and a Shadow Pokémon's heart gauge. |
 | Pokémon XD: Gale of Darkness | *Trainer* (GameCube `.gci` saves): money, Poké Coupons, the bag, Battle CDs, and every Pokémon in the party and the PC: level, moves, held item, friendship, IVs, EVs and a Shadow Pokémon's heart gauge. |
+| Resident Evil 2 (PlayStation and GameCube) | *Survivor*: health, the inventory and all 64 item box slots with item and quantity, for Leon, Claire and the extra modes. |
+| Resident Evil 3: Nemesis (PlayStation and GameCube) | *Survivors*: health, and the inventory and 64 item box slots of Jill and Carlos with item and quantity. |
 | Resident Evil 4 | *Leon*: pesetas, the health of Leon and Ashley, the level of every weapon up to what the merchant offers, and the count of ammo and treasures. GameCube saves (`.gci`) open too. |
 | Resident Evil Zero | Rebecca's and Billy's health, outfits, items and ammo, the difficulty, unlocked extras, maps and files. |
 | Skies of Arcadia Legends | Gold, the level, stats, spells, magic ranks, super moves and equipment of all six characters, the ship's cannons and accessories, the crew, discoveries, Cupil, and how many you carry of every item, weapon and ship part. Items you don't have can be added. |
 | Sonic Adventure 2: Battle | *Progress*: lives, rings, the three stories, upgrades, kart racing, and the rank, best score, time and rings of every mission. *Chao garden*: races, and every Chao's type, garden, stats, looks, animal parts, medals and lessons. |
 | SoulCalibur II | *SoulCalibur*: the modes, characters, costumes, stages, gallery and weapons unlocked, and the gold and experience of Weapon Master mode. PlayStation 2 saves open too. |
+| SpongeBob SquarePants: Battle for Bikini Bottom | *General*: shiny objects, golden spatulas, socks and maximum health. |
 | Star Fox Adventures | *Fox* (GameCube `.gci` saves): per slot the scarabs, heart containers, health, magic, BafomDads and Tricky's energy. |
 | Super Mario Sunshine | *Mario* (GameCube `.gci` saves): per file lives, nozzles, Yoshi and, for each area, shine sprites, blue coins, events and scores. The shine sprite total follows your edits. |
 | Super Smash Bros. Melee | *Player* (GameCube `.gci` saves): the coins and the unlocked challengers, stages and modes. Trophies and records are left out. |
+| The Incredibles: Rise of the Underminer | *Upgrades*: the experience, super moves and upgrades of both heroes. |
 | The Legend of Zelda: Majora's Mask | *Majora* (N64 `.fla` or `.srm` and GameCube `.gci` saves): per slot rupees and wallet, health, heart pieces, magic, double defense, the sword, shield, quiver and bomb bag with all ammunition, every item, mask, song and boss remains, each temple's stray fairies, keys, map, compass and boss key, and the owl statues. The Bombers' Notebook and other events are in the Tree. |
 | The Legend of Zelda: Ocarina of Time | *Link* (N64 `.sra` or `.srm` and GameCube `.gci` saves): per file health, magic, rupees, equipment, every item with ammunition and upgrades, songs, medallions, stones and each dungeon's map, compass and boss key. All other flags are in the Tree. |
 | The Legend of Zelda: The Wind Waker | *Link* (GameCube `.gci` saves): per slot health, magic, rupees, equipment, items, bags, quantities, figurines, dungeon items, songs and events. The sword, shield and bracelet flags follow your choice. |
 | The Legend of Zelda: Twilight Princess | *Slots* (GameCube `.gci` saves): per slot hearts, rupees and wallet, equipment, items, bottles, bomb bags, arrows, seeds and the Tears of Light. The owned flags follow your sword, shield and tunic. |
+| The Polar Express | *Coins*: coins and lives. |
+| The SpongeBob SquarePants Movie (GameCube) | *Upgrades*: Manliness points and SpongeBob's and Patrick's upgrades. |
 | Viewtiful Joe | *Joe* (GameCube `.gci` and PlayStation 2 saves): per slot the Viewtiful Points, life and VFX Power. |
 
 </details>
@@ -2663,7 +2692,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>Switch</strong> (102)</summary>
+<summary><strong>Switch</strong> (103)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2736,6 +2765,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Poi: Explorer Edition | *Explorer* (`poi_save`): coins, tools and totals of all three save slots. |
 | Razed | *Runner* (`PlayerGameState_`): abilities, totals and finished levels. |
 | Samurai Jack: Battle Through Time | *Jack* (`SaveData`): money, skill points, health and energy of the first save slot. |
+| Scott Pilgrim vs. The World: The Game (Switch) | *Fighters*: money, lives, strength, defense, speed and willpower of every fighter. |
 | Skul: The Hero Slayer | *Skul* (`gruntRushSaveFile`): Dark Quartz, the people rescued and play counts. |
 | Snake Pass | *Levels* (`SnakeSave1`): open and finished levels and Snake Vision. |
 | Super Bomberman R | *Player* (`systemData`): coins. |
@@ -2936,7 +2966,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>Dreamcast</strong> (18)</summary>
+<summary><strong>Dreamcast</strong> (23)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2950,8 +2980,13 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Metropolis Street Racer | *Career*: chapters unlocked. |
 | Power Stone 2 | *Shop* (`.vms`, `.dci`): the money for the Item Shop. |
 | Resident Evil Code: Veronica X | *Health*: the health of Claire, Chris, Steve and Wesker, what each of them carries and what is in the item box. |
+| Rhapsody of Zephyr (Dreamcast) | *Party* (`.vms`, `.dci`): the party's money. |
+| Seventh Cross: Evolution (Dreamcast) | *Creature* (`.vms`, `.dci`): HP, EP, EVP and the six nutrients of your creature. |
 | Shenmue | *Ryo*: money, tokens, moves and capsule toys. |
 | Skies of Arcadia | *Party*: gold, every character's level, stats, magic and equipment, items, crew, the ship's cannons and accessories, and super moves. |
+| Speed Devils (Dreamcast) | *Driver* (`.vms`, `.dci`): your driver's money. |
+| Star Wars Episode I: Racer (Dreamcast) | *Pilots* (`.vms`, `.dci`): Truguts, pit droids, parts and their condition, and podracers of up to four pilots. |
+| Super Robot Wars Alpha (Dreamcast) | *Army* (`.vms`, `.dci`): the funds of your army. |
 | Time Stalkers | *Party*: gold. |
 | Tokyo Bus Guide | *Player*: EXP. |
 | Tokyo Xtreme Racer 2 | *Garage*: CP, the day, races, wins and losses. |

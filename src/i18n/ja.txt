@@ -47447,8 +47447,8 @@ Saves from patch 2.0 and older keep the level, street cred and attributes in a w
 Game screen: money and driver name of a career profile file (the PC game); the file's three checksums are made again on save, and the career stage is shown
 = ゲーム画面: キャリアプロファイルファイル(PC版)の所持金とドライバー名。ファイルの3つのチェックサムは保存時に再計算され、キャリアの段階が表示されます
 
-A career profile of the PC game (54,966 bytes, no extension); the file's three checksums are made again on save. The career stage is shown only (0 is the intro, 1 to 5 the career, 6 after it).
-= PC版のキャリアプロファイル(54,966バイト、拡張子なし)。ファイルの3つのチェックサムは保存時に再計算されます。キャリアの段階は表示のみです(0はイントロ、1～5はキャリア、6はその後)。
+A career profile of the PC game (54,966 bytes, no extension) or a GameCube save (.gci); the file's three checksums are made again on save. The career stage is shown only (0 is the intro, 1 to 5 the career, 6 after it).
+= PC版のキャリアプロファイル(54,966バイト、拡張子なし)またはGameCubeのセーブ(.gci)。ファイルの3つのチェックサムは保存時に再計算されます。キャリアの段階は表示のみです(0はイントロ、1～5はキャリア、6はその後)。
 
 Driver name
 = ドライバー名
@@ -63963,11 +63963,11 @@ An emulator's Controller Pak file (.mpk) of the Nintendo 64 game. Current level,
 A GameCube .gci or PlayStation 2 save. Current mission, the high score and medal of every mission, and the gold and platinum rewards of each save slot.
 = ゲームキューブ(.gci)またはPlayStation 2のセーブ。セーブスロットごとの現在のミッション、各ミッションのハイスコアとメダル、ゴールドとプラチナの報酬を編集できます。
 
-A PlayStation save (memory card, .mcs, .psx or .psv) of either disc. Health, the inventory and all 64 item box slots with item and quantity.
-= PlayStationのセーブ(メモリーカード、.mcs、.psx、.psv)。どちらのディスクにも対応。体力、所持品、アイテムボックス64枠のアイテムと個数を編集できます。
+A PlayStation save (memory card, .mcs, .psx or .psv) of either disc, or a GameCube save (.gci). Health, the inventory and all 64 item box slots with item and quantity.
+= PlayStationのセーブ(メモリーカード、.mcs、.psx、.psv)またはゲームキューブのセーブ(.gci)。どちらのディスクにも対応。体力、所持品、アイテムボックス64枠のアイテムと個数を編集できます。
 
-A PlayStation save (memory card, .mcs, .psx or .psv). Health, and the inventory and 64 item box slots of Jill and Carlos with item and quantity.
-= PlayStationのセーブ(メモリーカード、.mcs、.psx、.psv)。体力と、ジルとカルロスそれぞれの所持品とアイテムボックス64枠のアイテムと個数を編集できます。
+A PlayStation save (memory card, .mcs, .psx or .psv), or a GameCube save (.gci). Health, and the inventory and 64 item box slots of Jill and Carlos with item and quantity.
+= PlayStationのセーブ(メモリーカード、.mcs、.psx、.psv)またはゲームキューブのセーブ(.gci)。体力と、ジルとカルロスそれぞれの所持品とアイテムボックス64枠のアイテムと個数を編集できます。
 
 Close the emulator first. A quantity of 255 never runs out.
 = 先にエミュレーターを閉じてください。個数255は使っても減りません。
@@ -79503,6 +79503,195 @@ The save folder on a PlayStation 2 card. Upgrades of the pilot and the three rob
 The save folder on a PlayStation 2 card. The energy of Jen's four demon forms. Close the emulator first.
 = PlayStation 2のメモリーカードのセーブフォルダー。ジェンの4つの魔性フォームのエネルギーを編集できます。先にエミュレーターを閉じてください。
 
+A .vms or .dci file from a Dreamcast memory card. The party's money. Close the emulator first.
+= ドリームキャストのメモリーカードの.vmsまたは.dciファイル。パーティーの所持金を編集できます。先にエミュレーターを閉じてください。
+
+A .vms or .dci file from a Dreamcast memory card. Your driver's money. Close the emulator first.
+= ドリームキャストのメモリーカードの.vmsまたは.dciファイル。ドライバーの所持金を編集できます。先にエミュレーターを閉じてください。
+
+A .vms or .dci file from a Dreamcast memory card. The funds of your army. Close the emulator first.
+= ドリームキャストのメモリーカードの.vmsまたは.dciファイル。部隊の資金を編集できます。先にエミュレーターを閉じてください。
+
+A .vms or .dci file from a Dreamcast memory card. HP, EP, EVP and the six nutrients of your creature. Close the emulator first.
+= ドリームキャストのメモリーカードの.vmsまたは.dciファイル。生物のHP、EP、EVPと6種類の栄養素を編集できます。先にエミュレーターを閉じてください。
+
+A .vms or .dci file from a Dreamcast memory card. Truguts, pit droids, parts and podracers of up to four pilots. Close the emulator first.
+= ドリームキャストのメモリーカードの.vmsまたは.dciファイル。最大4人のパイロットのトゥルーガット、ピットドロイド、パーツ、ポッドレーサーを編集できます。先にエミュレーターを閉じてください。
+
+Game screen: Truguts, pit droids, parts and podracers of up to four pilots
+= ゲーム画面：最大4人のパイロットのトゥルーガット、ピットドロイド、パーツ、ポッドレーサー
+
+Game screen: your driver's money
+= ゲーム画面：ドライバーの所持金
+
+Game screen: funds
+= ゲーム画面：資金
+
+Game screen: your team's cash
+= ゲーム画面：チームの所持金
+
+Game screen: the gems of each file
+= ゲーム画面：各ファイルのジェム
+
+Game screen: money, lives and stats of every fighter
+= ゲーム画面：各ファイターの所持金、残機、能力値
+
+Game screen: your creature's HP, EP, EVP and nutrients
+= ゲーム画面：生物のHP、EP、EVP、栄養素
+
+Game screen: the rank and score of every stage, SOS missions and languages
+= ゲーム画面：各ステージのランクとスコア、SOSミッション、言語
+
+Game screen: rings, levels, skill points, seeds, coins and skills of Sonic, Amy, Knuckles and Tails
+= ゲーム画面：ソニック、エミー、ナックルズ、テイルスのリング、レベル、スキルポイント、種、コイン、スキル
+
+gamedata.sav from %APPDATA%\\SEGA\\SonicFrontiers\\steam\\<Steam id>. Rings, levels, skill points, seeds, coins and skills, also for Amy, Knuckles and Tails in the Final Horizon story. A save from the Switch opens too. Close the game first.
+= %APPDATA%\SEGA\SonicFrontiers\steam\<Steam ID> の gamedata.sav。リング、レベル、スキルポイント、種、コイン、スキルを編集できます。Final Horizon のエミー、ナックルズ、テイルスにも対応。Switch のセーブデータも開けます。先にゲームを閉じてください。
+
+save<n>.sav from %APPDATA%\\Wayforward\\ShantaeSiren. The gems of each file. A save from the Switch opens too. Close the game first.
+= %APPDATA%\Wayforward\ShantaeSiren の save<n>.sav。各ファイルのジェムを編集できます。Switch のセーブデータも開けます。先にゲームを閉じてください。
+
+savedata.xml from <game folder>\\savedata\\<Steam account number>. The rank and score of every stage, SOS missions and languages. Close the game first.
+= <ゲームフォルダー>\savedata\<Steam アカウント番号> の savedata.xml。各ステージのランクとスコア、SOSミッション、言語を編集できます。先にゲームを閉じてください。
+
+savegame_file00.dat, or another numbered file, from a Switch save. Money, lives and stats of every fighter. The last three go by number. Close the game first.
+= Switch のセーブデータの savegame_file00.dat、または別の番号のファイル。各ファイターの所持金、残機、能力値を編集できます。最後の3人は番号で表示されます。先にゲームを閉じてください。
+
+player.dat from the game's save folder on a PlayStation 2 memory card. Your team's cash. Close the emulator first.
+= PlayStation 2のメモリーカードにあるゲームのセーブフォルダーの player.dat。チームの所持金を編集できます。先にエミュレーターを閉じてください。
+
+player.dat in the game's save folder on a PlayStation 2 card
+= PlayStation 2のメモリーカードにあるゲームのセーブフォルダーの player.dat
+
+savegame_file00.dat (title id 0100394011C30000)
+= savegame_file00.dat (タイトルID 0100394011C30000)
+
+Nutrients
+= 栄養素
+
+Calcium
+= カルシウム
+
+SOS missions cleared
+= クリアしたSOSミッション
+
+Languages
+= 言語
+
+Stage records
+= ステージ記録
+
+Ring count
+= リングの数
+
+Ring level
+= リングレベル
+
+Red Seeds of Power
+= 力の赤い種
+
+Blue Seeds of Defense
+= 守りの青い種
+
+Purple Coins
+= 紫コイン
+
+Treasure Tokens
+= お宝トークン
+
+Gold Cards
+= 金のカード
+
+EVP
+= EVP
+
+HC
+= HC
+
+NBIO
+= NBIO
+
+Scott
+= スコット
+
+Kim
+= キム
+
+Stephen Stills
+= スティーヴン・スティルス
+
+Ramona
+= ラモーナ
+
+Cyloop
+= サイループ
+
+Quick Cyloop
+= クイックサイループ
+
+Recovery Smash
+= リカバリースマッシュ
+
+Air Trick
+= エアトリック
+
+Sonic Boom
+= ソニックブーム
+
+Loop Kick
+= ループキック
+
+Spin Slash
+= スピンスラッシュ
+
+Stomp Attack
+= スタンプアタック
+
+Homing Shot
+= ホーミングショット
+
+Cross Slash
+= クロススラッシュ
+
+Auto Combo
+= オートコンボ
+
+Slot 1: parts
+= スロット1：パーツ
+
+Slot 1: condition
+= スロット1：状態
+
+Slot 1: podracers
+= スロット1：ポッドレーサー
+
+Slot 2: parts
+= スロット2：パーツ
+
+Slot 2: condition
+= スロット2：状態
+
+Slot 2: podracers
+= スロット2：ポッドレーサー
+
+Slot 3: parts
+= スロット3：パーツ
+
+Slot 3: condition
+= スロット3：状態
+
+Slot 3: podracers
+= スロット3：ポッドレーサー
+
+Slot 4: parts
+= スロット4：パーツ
+
+Slot 4: condition
+= スロット4：状態
+
+Slot 4: podracers
+= スロット4：ポッドレーサー
+
 Game screen: the Pokédex and the high scores of both tables
 = ゲーム画面：ポケモン図鑑と両方の台のハイスコア
 
@@ -79595,6 +79784,192 @@ Demolition Shot option
 
 Stage select
 = ステージセレクト
+
+A GameCube save (.gci). You can change money and the level, HP and stats of all six characters.
+= ゲームキューブのセーブデータ（.gci）。変更できる項目：お金、6人のキャラクターのレベル、HP、能力値。
+
+Game screen: money and the level, HP and stats of all six characters
+= ゲーム画面：お金、6人のキャラクターのレベル、HP、能力値
+
+Deck class
+= デッキクラス
+
+A GameCube save (.gci). You can change the party's TP and the experience of every character.
+= ゲームキューブのセーブデータ（.gci）。変更できる項目：パーティのTP、全キャラクターの経験値。
+
+Game screen: the party's TP and the experience of every character
+= ゲーム画面：パーティのTP、全キャラクターの経験値
+
+A GameCube save (.gci). You can change money, Happy Points, and battery.
+= ゲームキューブのセーブデータ（.gci）。変更できる項目：お金、ハッピーポイント、バッテリー。
+
+Game screen: money, Happy Points, and battery
+= ゲーム画面：お金、ハッピーポイント、バッテリー
+
+Happy Points
+= ハッピーポイント
+
+Max battery
+= 最大バッテリー
+
+A GameCube save (.gci). You can change SB Points and reputation.
+= ゲームキューブのセーブデータ（.gci）。変更できる項目：SBポイント、評判。
+
+Game screen: SB Points and reputation
+= ゲーム画面：SBポイント、評判
+
+SB Points
+= SBポイント
+
+A GameCube save (.gci). You can change skill points.
+= ゲームキューブのセーブデータ（.gci）。変更できる項目：スキルポイント。
+
+A GameCube save (.gci). You can change studs and the minikits of every chapter.
+= ゲームキューブのセーブデータ（.gci）。変更できる項目：スタッド、各チャプターのミニキット。
+
+Game screen: studs and the minikits of every chapter
+= ゲーム画面：スタッド、各チャプターのミニキット
+
+Slot 1: Episode I
+= スロット1：エピソードI
+
+Slot 1: Episode II
+= スロット1：エピソードII
+
+Slot 1: Episode III
+= スロット1：エピソードIII
+
+Slot 2: Episode I
+= スロット2：エピソードI
+
+Slot 2: Episode II
+= スロット2：エピソードII
+
+Slot 2: Episode III
+= スロット2：エピソードIII
+
+Slot 3: Episode I
+= スロット3：エピソードI
+
+Slot 3: Episode II
+= スロット3：エピソードII
+
+Slot 3: Episode III
+= スロット3：エピソードIII
+
+A GameCube save (.gci). You can change studs, finished chapters, minikits, gold bricks, and red bricks.
+= ゲームキューブのセーブデータ（.gci）。変更できる項目：スタッド、クリア済みチャプター、ミニキット、ゴールドブロック、レッドブロック。
+
+Game screen: studs, finished chapters, minikits, gold bricks, and red bricks
+= ゲーム画面：スタッド、クリア済みチャプター、ミニキット、ゴールドブロック、レッドブロック
+
+Episode IV
+= エピソードIV
+
+Story unlocked
+= ストーリー解放
+
+Story done
+= ストーリークリア
+
+Free play unlocked
+= フリープレイ解放
+
+Free play done
+= フリープレイクリア
+
+Gold brick
+= ゴールドブロック
+
+Episode V
+= エピソードV
+
+Episode VI
+= エピソードVI
+
+A GameCube save (.gci). You can change how many of each card you own.
+= ゲームキューブのセーブデータ（.gci）。変更できる項目：各カードの枚数。
+
+Game screen: how many of each card you own
+= ゲーム画面：各カードの枚数
+
+A GameCube save (.gci). You can change the skill in each element and how many of each card you own.
+= ゲームキューブのセーブデータ（.gci）。変更できる項目：各属性のスキル、各カードの枚数。
+
+Game screen: the skill in each element and how many of each card you own
+= ゲーム画面：各属性のスキル、各カードの枚数
+
+A GameCube save (.gci). You can change money.
+= ゲームキューブのセーブデータ（.gci）。変更できる項目：お金。
+
+A GameCube save (.gci). You can change points, continues, and suits.
+= ゲームキューブのセーブデータ（.gci）。変更できる項目：ポイント、コンティニュー回数、スーツ。
+
+Game screen: points, continues, and suits
+= ゲーム画面：ポイント、コンティニュー回数、スーツ
+
+Slot 1: suits
+= スロット1：スーツ
+
+Slot 2: suits
+= スロット2：スーツ
+
+Slot 3: suits
+= スロット3：スーツ
+
+Slot 4: suits
+= スロット4：スーツ
+
+Slot 5: suits
+= スロット5：スーツ
+
+A GameCube save (.gci). You can change Manliness points and SpongeBob's and Patrick's upgrades.
+= ゲームキューブのセーブデータ（.gci）。変更できる項目：男らしさポイント、スポンジ・ボブとパトリックの強化。
+
+Game screen: Manliness points and SpongeBob's and Patrick's upgrades
+= ゲーム画面：男らしさポイント、スポンジ・ボブとパトリックの強化
+
+Manliness points
+= 男らしさポイント
+
+SpongeBob
+= スポンジ・ボブ
+
+Upgrade 1
+= 強化1
+
+Upgrade 2
+= 強化2
+
+Upgrade 3
+= 強化3
+
+Upgrade 4
+= 強化4
+
+Patrick
+= パトリック
+
+A GameCube save (.gci). You can change the experience, super moves and upgrades of both heroes.
+= ゲームキューブのセーブデータ（.gci）。変更できる項目：ヒーロー2人の経験値、必殺技、強化。
+
+Game screen: the experience, super moves and upgrades of both heroes
+= ゲーム画面：ヒーロー2人の経験値、必殺技、強化
+
+Upgrade 5
+= 強化5
+
+shared_card_1.mcd, <save>.mcs (one save per card slot), <game>.gci
+= shared_card_1.mcd、<save>.mcs (カードスロットごとに 1 つのセーブ)、<game>.gci
+
+A GameCube save (.gci). You can change units.
+= ゲームキューブのセーブデータ（.gci）。変更できる項目：ユニット。
+
+A GameCube save (.gci). You can change coins and lives.
+= ゲームキューブのセーブデータ（.gci）。変更できる項目：コインと残機。
+
+Game screen: coins and lives
+= ゲーム画面：コインと残機
 
 1-Ups
 = 1UP
@@ -80028,6 +80403,12 @@ inventory.rage in the folder of a save (GAMES-AUTOSAVE, GAMES-RAGE_<number>)
 Game screen: the artifacts you have found, with money and upgrade levels shown
 = ゲーム画面: 見つけたアーティファクト。お金とアップグレードのレベルは表示のみ
 
+A GameCube save (.gci). You can change coins.
+= ゲームキューブのセーブデータ（.gci）。変更できる項目：コイン。
+
+Game screen: every Pokémon in the boxes: level, nature, held item, moves, friendship, IVs and EVs
+= ゲーム画面: ボックスのすべてのポケモン: レベル、せいかく、もちもの、わざ、なかよし度、個体値、努力値
+
 Big Renewal Bean
 = Big Renewal Bean
 
@@ -80426,3 +80807,24 @@ Research so far
 
 Strength %
 = 筋力 %
+
+A GameCube save (.gci). You can change the terabytes that pay for upgrades. The game keeps them in two counts.
+= GameCubeのセーブ(.gci)です。強化に使うテラバイトを変更できます。ゲームは2つの数で記録しています。
+
+An SNES save from an emulator or a cartridge. You can change the gold and how many of each item you carry.
+= エミュレーターまたはカートリッジのSNESのセーブです。ゴールドと、持っているアイテムの個数を変更できます。
+
+An SNES save from an emulator or a cartridge. You can change the money and each character's experience, HP, AP and stats.
+= エミュレーターまたはカートリッジのSNESのセーブです。お金と、各キャラクターの経験値、HP、AP、能力値を変更できます。
+
+Game screen: money, and each character's experience, HP, AP and stats
+= ゲーム画面: お金と、各キャラクターの経験値、HP、AP、能力値
+
+Game screen: terabytes
+= ゲーム画面: テラバイト
+
+Terabytes, first count
+= テラバイト(1つ目)
+
+Terabytes, second count
+= テラバイト(2つ目)

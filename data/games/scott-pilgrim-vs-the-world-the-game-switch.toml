@@ -1,0 +1,84 @@
+name = "Scott Pilgrim vs. The World: The Game (Switch)"
+tab = "Fighters"
+accent = [220, 70, 60]
+kind = "Scott Pilgrim vs. The World: The Game (Nintendo Switch) save"
+markers = []
+subtitle = '''savegame_file00.dat, or another numbered file, from a Switch save. Money, lives and stats of every fighter. The last three go by number. Close the game first.'''
+tiles = []
+
+[[sections]]
+title = "Scott"
+rows = [
+    ["Money", "/Characters/Scott/Money"],
+    ["Lives", "/Characters/Scott/Lives"],
+    ["Defense", "/Characters/Scott/Defense"],
+    ["Speed", "/Characters/Scott/Speed"],
+    ["Willpower", "/Characters/Scott/Willpower"],
+    ["Strength", "/Characters/Scott/Strength"],
+]
+
+[[sections]]
+title = "Kim"
+rows = [
+    ["Money", "/Characters/Kim/Money"],
+    ["Lives", "/Characters/Kim/Lives"],
+    ["Defense", "/Characters/Kim/Defense"],
+    ["Speed", "/Characters/Kim/Speed"],
+    ["Willpower", "/Characters/Kim/Willpower"],
+    ["Strength", "/Characters/Kim/Strength"],
+]
+
+[[sections]]
+title = "Stephen Stills"
+rows = [
+    ["Money", "/Characters/Stephen Stills/Money"],
+    ["Lives", "/Characters/Stephen Stills/Lives"],
+    ["Defense", "/Characters/Stephen Stills/Defense"],
+    ["Speed", "/Characters/Stephen Stills/Speed"],
+    ["Willpower", "/Characters/Stephen Stills/Willpower"],
+    ["Strength", "/Characters/Stephen Stills/Strength"],
+]
+
+[[sections]]
+title = "Ramona"
+rows = [
+    ["Money", "/Characters/Ramona/Money"],
+    ["Lives", "/Characters/Ramona/Lives"],
+    ["Defense", "/Characters/Ramona/Defense"],
+    ["Speed", "/Characters/Ramona/Speed"],
+    ["Willpower", "/Characters/Ramona/Willpower"],
+    ["Strength", "/Characters/Ramona/Strength"],
+]
+
+[[sections]]
+title = "Character 5"
+rows = [
+    ["Money", "/Characters/Character 5/Money"],
+    ["Lives", "/Characters/Character 5/Lives"],
+    ["Defense", "/Characters/Character 5/Defense"],
+    ["Speed", "/Characters/Character 5/Speed"],
+    ["Willpower", "/Characters/Character 5/Willpower"],
+    ["Strength", "/Characters/Character 5/Strength"],
+]
+
+[[sections]]
+title = "Character 6"
+rows = [
+    ["Money", "/Characters/Character 6/Money"],
+    ["Lives", "/Characters/Character 6/Lives"],
+    ["Defense", "/Characters/Character 6/Defense"],
+    ["Speed", "/Characters/Character 6/Speed"],
+    ["Willpower", "/Characters/Character 6/Willpower"],
+    ["Strength", "/Characters/Character 6/Strength"],
+]
+
+[[sections]]
+title = "Character 7"
+rows = [
+    ["Money", "/Characters/Character 7/Money"],
+    ["Lives", "/Characters/Character 7/Lives"],
+    ["Defense", "/Characters/Character 7/Defense"],
+    ["Speed", "/Characters/Character 7/Speed"],
+    ["Willpower", "/Characters/Character 7/Willpower"],
+    ["Strength", "/Characters/Character 7/Strength"],
+]

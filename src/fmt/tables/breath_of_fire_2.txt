@@ -1,0 +1,19 @@
+!kind|Breath of Fire II save
+!size|2000
+!slots|aa0|3
+!text|2|SAN!BOF2
+!sum|u16|u16|2|aa0|0
+General>Money|4a|u24|0..999999
+%Characters|1e0|40|1=0|2=1|3=2|4=3|5=4|6=5|7=6|8=7|9=8
+Level|7|u8|-
+Experience|2e|u24|0..9999999
+HP|8|u16|0..999
+Max HP|a|u16|1..999
+AP|c|u16|0..999
+Max AP|e|u16|0..999
+Strength|11|u8|0..255
+Stamina|12|u8|0..255
+Agility|13|u16|0..999
+Wisdom|28|u8|0..255
+Luck|29|u8|0..255
+%

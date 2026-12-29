@@ -47376,8 +47376,8 @@ Saves from patch 2.0 and older keep the level, street cred and attributes in a w
 Game screen: money and driver name of a career profile file (the PC game); the file's three checksums are made again on save, and the career stage is shown
 = 游戏界面：职业生涯档案文件（PC 版）的金钱和车手名称；文件的三个校验和会在保存时重新计算，并显示生涯阶段
 
-A career profile of the PC game (54,966 bytes, no extension); the file's three checksums are made again on save. The career stage is shown only (0 is the intro, 1 to 5 the career, 6 after it).
-= PC 版的职业生涯档案（54,966 字节，无扩展名）；文件的三个校验和会在保存时重新计算。生涯阶段仅显示（0 为开场，1 到 5 为生涯，6 为生涯结束后）。
+A career profile of the PC game (54,966 bytes, no extension) or a GameCube save (.gci); the file's three checksums are made again on save. The career stage is shown only (0 is the intro, 1 to 5 the career, 6 after it).
+= PC 版的职业生涯档案（54,966 字节，无扩展名）或 GameCube 存档（.gci）；文件的三个校验和会在保存时重新计算。生涯阶段仅显示（0 为开场，1 到 5 为生涯，6 为生涯结束后）。
 
 Driver name
 = 车手名称
@@ -63961,11 +63961,11 @@ An emulator's Controller Pak file (.mpk) of the Nintendo 64 game. Current level,
 A GameCube .gci or PlayStation 2 save. Current mission, the high score and medal of every mission, and the gold and platinum rewards of each save slot.
 = GameCube(.gci)或 PlayStation 2 存档。包括每个存档位的当前任务、各任务的最高分和奖牌,以及黄金和白金奖励。
 
-A PlayStation save (memory card, .mcs, .psx or .psv) of either disc. Health, the inventory and all 64 item box slots with item and quantity.
-= 任一光盘的 PlayStation 存档(记忆卡、.mcs、.psx 或 .psv)。包括生命值、物品栏,以及道具箱全部 64 格的物品和数量。
+A PlayStation save (memory card, .mcs, .psx or .psv) of either disc, or a GameCube save (.gci). Health, the inventory and all 64 item box slots with item and quantity.
+= 任一光盘的 PlayStation 存档(记忆卡、.mcs、.psx 或 .psv)或 GameCube 存档(.gci)。包括生命值、物品栏,以及道具箱全部 64 格的物品和数量。
 
-A PlayStation save (memory card, .mcs, .psx or .psv). Health, and the inventory and 64 item box slots of Jill and Carlos with item and quantity.
-= PlayStation 存档(记忆卡、.mcs、.psx 或 .psv)。包括生命值,以及吉尔和卡洛斯各自的物品栏和 64 格道具箱的物品和数量。
+A PlayStation save (memory card, .mcs, .psx or .psv), or a GameCube save (.gci). Health, and the inventory and 64 item box slots of Jill and Carlos with item and quantity.
+= PlayStation 存档(记忆卡、.mcs、.psx 或 .psv)或 GameCube 存档(.gci)。包括生命值,以及吉尔和卡洛斯各自的物品栏和 64 格道具箱的物品和数量。
 
 Close the emulator first. A quantity of 255 never runs out.
 = 请先关闭模拟器。数量为 255 时永远不会用完。
@@ -79498,6 +79498,195 @@ The save folder on a PlayStation 2 card. Upgrades of the pilot and the three rob
 The save folder on a PlayStation 2 card. The energy of Jen's four demon forms. Close the emulator first.
 = PlayStation 2 记忆卡上的存档文件夹。可编辑 Jen 四种恶魔形态的能量。请先关闭模拟器。
 
+A .vms or .dci file from a Dreamcast memory card. The party's money. Close the emulator first.
+= Dreamcast 记忆卡的 .vms 或 .dci 文件。可编辑队伍的金钱。请先关闭模拟器。
+
+A .vms or .dci file from a Dreamcast memory card. Your driver's money. Close the emulator first.
+= Dreamcast 记忆卡的 .vms 或 .dci 文件。可编辑车手的金钱。请先关闭模拟器。
+
+A .vms or .dci file from a Dreamcast memory card. The funds of your army. Close the emulator first.
+= Dreamcast 记忆卡的 .vms 或 .dci 文件。可编辑部队的资金。请先关闭模拟器。
+
+A .vms or .dci file from a Dreamcast memory card. HP, EP, EVP and the six nutrients of your creature. Close the emulator first.
+= Dreamcast 记忆卡的 .vms 或 .dci 文件。可编辑生物的 HP、EP、EVP 和六种营养素。请先关闭模拟器。
+
+A .vms or .dci file from a Dreamcast memory card. Truguts, pit droids, parts and podracers of up to four pilots. Close the emulator first.
+= Dreamcast 记忆卡的 .vms 或 .dci 文件。可编辑最多四名车手的特鲁古特、维修机器人、零件和飞梭赛车。请先关闭模拟器。
+
+Game screen: Truguts, pit droids, parts and podracers of up to four pilots
+= 游戏界面：最多四名车手的特鲁古特、维修机器人、零件和飞梭赛车
+
+Game screen: your driver's money
+= 游戏界面：车手的金钱
+
+Game screen: funds
+= 游戏界面：资金
+
+Game screen: your team's cash
+= 游戏界面：队伍的资金
+
+Game screen: the gems of each file
+= 游戏界面：每个存档的宝石
+
+Game screen: money, lives and stats of every fighter
+= 游戏界面：每名角色的金钱、生命数和属性
+
+Game screen: your creature's HP, EP, EVP and nutrients
+= 游戏界面：生物的 HP、EP、EVP 和营养素
+
+Game screen: the rank and score of every stage, SOS missions and languages
+= 游戏界面：每个关卡的等级和分数、SOS 任务和语言
+
+Game screen: rings, levels, skill points, seeds, coins and skills of Sonic, Amy, Knuckles and Tails
+= 游戏界面：索尼克、艾咪、纳克鲁斯和塔尔斯的金环、等级、技能点、种子、硬币和技能
+
+gamedata.sav from %APPDATA%\\SEGA\\SonicFrontiers\\steam\\<Steam id>. Rings, levels, skill points, seeds, coins and skills, also for Amy, Knuckles and Tails in the Final Horizon story. A save from the Switch opens too. Close the game first.
+= %APPDATA%\SEGA\SonicFrontiers\steam\<Steam ID> 中的 gamedata.sav。可编辑金环、等级、技能点、种子、硬币和技能，也包括 Final Horizon 故事中的艾咪、纳克鲁斯和塔尔斯。也能打开 Switch 存档。请先关闭游戏。
+
+save<n>.sav from %APPDATA%\\Wayforward\\ShantaeSiren. The gems of each file. A save from the Switch opens too. Close the game first.
+= %APPDATA%\Wayforward\ShantaeSiren 中的 save<n>.sav。可编辑每个存档的宝石。也能打开 Switch 存档。请先关闭游戏。
+
+savedata.xml from <game folder>\\savedata\\<Steam account number>. The rank and score of every stage, SOS missions and languages. Close the game first.
+= <游戏文件夹>\savedata\<Steam 账号编号> 中的 savedata.xml。可编辑每个关卡的等级和分数、SOS 任务和语言。请先关闭游戏。
+
+savegame_file00.dat, or another numbered file, from a Switch save. Money, lives and stats of every fighter. The last three go by number. Close the game first.
+= Switch 存档中的 savegame_file00.dat 或其他编号的文件。可编辑每名角色的金钱、生命数和属性。最后三名以编号显示。请先关闭游戏。
+
+player.dat from the game's save folder on a PlayStation 2 memory card. Your team's cash. Close the emulator first.
+= PlayStation 2 记忆卡上游戏存档文件夹中的 player.dat。可编辑队伍的资金。请先关闭模拟器。
+
+player.dat in the game's save folder on a PlayStation 2 card
+= PlayStation 2 记忆卡上游戏存档文件夹中的 player.dat
+
+savegame_file00.dat (title id 0100394011C30000)
+= savegame_file00.dat (标题 ID 0100394011C30000)
+
+Nutrients
+= 营养素
+
+Calcium
+= 钙
+
+SOS missions cleared
+= 已完成的 SOS 任务
+
+Languages
+= 语言
+
+Stage records
+= 关卡记录
+
+Ring count
+= 金环数量
+
+Ring level
+= 金环等级
+
+Red Seeds of Power
+= 力量红种子
+
+Blue Seeds of Defense
+= 防御蓝种子
+
+Purple Coins
+= 紫色硬币
+
+Treasure Tokens
+= 宝藏代币
+
+Gold Cards
+= 金卡
+
+EVP
+= EVP
+
+HC
+= HC
+
+NBIO
+= NBIO
+
+Scott
+= Scott
+
+Kim
+= Kim
+
+Stephen Stills
+= Stephen Stills
+
+Ramona
+= Ramona
+
+Cyloop
+= Cyloop
+
+Quick Cyloop
+= Quick Cyloop
+
+Recovery Smash
+= Recovery Smash
+
+Air Trick
+= Air Trick
+
+Sonic Boom
+= Sonic Boom
+
+Loop Kick
+= Loop Kick
+
+Spin Slash
+= Spin Slash
+
+Stomp Attack
+= Stomp Attack
+
+Homing Shot
+= Homing Shot
+
+Cross Slash
+= Cross Slash
+
+Auto Combo
+= Auto Combo
+
+Slot 1: parts
+= 存档位 1：零件
+
+Slot 1: condition
+= 存档位 1：状况
+
+Slot 1: podracers
+= 存档位 1：飞梭赛车
+
+Slot 2: parts
+= 存档位 2：零件
+
+Slot 2: condition
+= 存档位 2：状况
+
+Slot 2: podracers
+= 存档位 2：飞梭赛车
+
+Slot 3: parts
+= 存档位 3：零件
+
+Slot 3: condition
+= 存档位 3：状况
+
+Slot 3: podracers
+= 存档位 3：飞梭赛车
+
+Slot 4: parts
+= 存档位 4：零件
+
+Slot 4: condition
+= 存档位 4：状况
+
+Slot 4: podracers
+= 存档位 4：飞梭赛车
+
 Game screen: the Pokédex and the high scores of both tables
 = 游戏界面：宝可梦图鉴和两张球台的最高分
 
@@ -79590,6 +79779,192 @@ Demolition Shot option
 
 Stage select
 = 关卡选择
+
+A GameCube save (.gci). You can change money and the level, HP and stats of all six characters.
+= GameCube 存档（.gci）。可以修改：金钱、六名角色的等级、生命和属性。
+
+Game screen: money and the level, HP and stats of all six characters
+= 游戏界面：金钱、六名角色的等级、生命和属性
+
+Deck class
+= 卡组等级
+
+A GameCube save (.gci). You can change the party's TP and the experience of every character.
+= GameCube 存档（.gci）。可以修改：队伍的 TP、每名角色的经验值。
+
+Game screen: the party's TP and the experience of every character
+= 游戏界面：队伍的 TP、每名角色的经验值
+
+A GameCube save (.gci). You can change money, Happy Points, and battery.
+= GameCube 存档（.gci）。可以修改：金钱、Happy Points、电量。
+
+Game screen: money, Happy Points, and battery
+= 游戏界面：金钱、Happy Points、电量
+
+Happy Points
+= Happy Points
+
+Max battery
+= 最大电量
+
+A GameCube save (.gci). You can change SB Points and reputation.
+= GameCube 存档（.gci）。可以修改：SB Points、声望。
+
+Game screen: SB Points and reputation
+= 游戏界面：SB Points、声望
+
+SB Points
+= SB Points
+
+A GameCube save (.gci). You can change skill points.
+= GameCube 存档（.gci）。可以修改：技能点。
+
+A GameCube save (.gci). You can change studs and the minikits of every chapter.
+= GameCube 存档（.gci）。可以修改：Studs、每章的迷你套件。
+
+Game screen: studs and the minikits of every chapter
+= 游戏界面：Studs、每章的迷你套件
+
+Slot 1: Episode I
+= 槽位1：第I部
+
+Slot 1: Episode II
+= 槽位1：第II部
+
+Slot 1: Episode III
+= 槽位1：第III部
+
+Slot 2: Episode I
+= 槽位2：第I部
+
+Slot 2: Episode II
+= 槽位2：第II部
+
+Slot 2: Episode III
+= 槽位2：第III部
+
+Slot 3: Episode I
+= 槽位3：第I部
+
+Slot 3: Episode II
+= 槽位3：第II部
+
+Slot 3: Episode III
+= 槽位3：第III部
+
+A GameCube save (.gci). You can change studs, finished chapters, minikits, gold bricks, and red bricks.
+= GameCube 存档（.gci）。可以修改：Studs、已完成的章节、迷你套件、金砖、红砖。
+
+Game screen: studs, finished chapters, minikits, gold bricks, and red bricks
+= 游戏界面：Studs、已完成的章节、迷你套件、金砖、红砖
+
+Episode IV
+= 第IV部
+
+Story unlocked
+= 剧情已解锁
+
+Story done
+= 剧情已完成
+
+Free play unlocked
+= 自由模式已解锁
+
+Free play done
+= 自由模式已完成
+
+Gold brick
+= 金砖
+
+Episode V
+= 第V部
+
+Episode VI
+= 第VI部
+
+A GameCube save (.gci). You can change how many of each card you own.
+= GameCube 存档（.gci）。可以修改：每张卡牌的数量。
+
+Game screen: how many of each card you own
+= 游戏界面：每张卡牌的数量
+
+A GameCube save (.gci). You can change the skill in each element and how many of each card you own.
+= GameCube 存档（.gci）。可以修改：各元素的技能、每张卡牌的数量。
+
+Game screen: the skill in each element and how many of each card you own
+= 游戏界面：各元素的技能、每张卡牌的数量
+
+A GameCube save (.gci). You can change money.
+= GameCube 存档（.gci）。可以修改：金钱。
+
+A GameCube save (.gci). You can change points, continues, and suits.
+= GameCube 存档（.gci）。可以修改：点数、继续次数、防护服。
+
+Game screen: points, continues, and suits
+= 游戏界面：点数、继续次数、防护服
+
+Slot 1: suits
+= 槽位1：防护服
+
+Slot 2: suits
+= 槽位2：防护服
+
+Slot 3: suits
+= 槽位3：防护服
+
+Slot 4: suits
+= 槽位4：防护服
+
+Slot 5: suits
+= 槽位5：防护服
+
+A GameCube save (.gci). You can change Manliness points and SpongeBob's and Patrick's upgrades.
+= GameCube 存档（.gci）。可以修改：男子气概点数、海绵宝宝和派大星的升级。
+
+Game screen: Manliness points and SpongeBob's and Patrick's upgrades
+= 游戏界面：男子气概点数、海绵宝宝和派大星的升级
+
+Manliness points
+= 男子气概点数
+
+SpongeBob
+= 海绵宝宝
+
+Upgrade 1
+= 升级 1
+
+Upgrade 2
+= 升级 2
+
+Upgrade 3
+= 升级 3
+
+Upgrade 4
+= 升级 4
+
+Patrick
+= 派大星
+
+A GameCube save (.gci). You can change the experience, super moves and upgrades of both heroes.
+= GameCube 存档（.gci）。可以修改：两位英雄的经验值、超级招式和升级。
+
+Game screen: the experience, super moves and upgrades of both heroes
+= 游戏界面：两位英雄的经验值、超级招式和升级
+
+Upgrade 5
+= 升级 5
+
+shared_card_1.mcd, <save>.mcs (one save per card slot), <game>.gci
+= shared_card_1.mcd、<save>.mcs（每个存储卡槽一个存档）、<game>.gci
+
+A GameCube save (.gci). You can change units.
+= GameCube 存档（.gci）。可以修改：货币。
+
+A GameCube save (.gci). You can change coins and lives.
+= GameCube 存档（.gci）。可以修改：硬币和生命数。
+
+Game screen: coins and lives
+= 游戏界面：硬币和生命数
 
 1-Ups
 = 1UP
@@ -80023,6 +80398,12 @@ inventory.rage in the folder of a save (GAMES-AUTOSAVE, GAMES-RAGE_<number>)
 Game screen: the artifacts you have found, with money and upgrade levels shown
 = 游戏界面：已找到的神器；金钱和升级等级仅供查看
 
+A GameCube save (.gci). You can change coins.
+= GameCube 存档（.gci）。可以修改：硬币。
+
+Game screen: every Pokémon in the boxes: level, nature, held item, moves, friendship, IVs and EVs
+= 游戏界面：盒子里的每只宝可梦：等级、性格、携带物品、招式、亲密度、个体值和努力值
+
 Big Renewal Bean
 = Big Renewal Bean
 
@@ -80421,3 +80802,24 @@ Research so far
 
 Strength %
 = 力量 %
+
+A GameCube save (.gci). You can change the terabytes that pay for upgrades. The game keeps them in two counts.
+= GameCube 存档（.gci）。可以修改用来购买升级的 TB 数。游戏用两个计数保存它。
+
+An SNES save from an emulator or a cartridge. You can change the gold and how many of each item you carry.
+= 来自模拟器或卡带的 SNES 存档。可以修改金币和随身携带的每种物品的数量。
+
+An SNES save from an emulator or a cartridge. You can change the money and each character's experience, HP, AP and stats.
+= 来自模拟器或卡带的 SNES 存档。可以修改金钱，以及每个角色的经验、HP、AP 和属性。
+
+Game screen: money, and each character's experience, HP, AP and stats
+= 游戏界面：金钱，以及每个角色的经验、HP、AP 和属性
+
+Game screen: terabytes
+= 游戏界面：TB 数
+
+Terabytes, first count
+= TB 数（第一个计数）
+
+Terabytes, second count
+= TB 数（第二个计数）

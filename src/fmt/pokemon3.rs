@@ -11,7 +11,7 @@ use super::pkm::english_species;
 use super::pkm::index_of;
 use super::pkm::name_of;
 use super::pkm::STATS;
-use super::bytes::le32;
+use super::bytes::{be32, le32};
 use super::pkm_dex::STATES;
 use crate::tree::{int_in, Backend, TreeDoc};
 use serde_json::{Map, Value};
@@ -211,6 +211,8 @@ pub enum Game {
     RubySapphire,
     Emerald,
     FireRedLeafGreen,
+    /// Pokémon Box Ruby & Sapphire on the GameCube, which only stores Pokémon.
+    Storage,
 }
 
 impl Game {
@@ -219,6 +221,7 @@ impl Game {
             Game::RubySapphire => "Pokémon Ruby / Sapphire",
             Game::Emerald => "Pokémon Emerald",
             Game::FireRedLeafGreen => "Pokémon FireRed / LeafGreen",
+            Game::Storage => STORAGE_KIND,
         }
     }
 }
@@ -229,7 +232,7 @@ pub(super) const KANTO_BADGES: [&str; 8] = ["Boulder", "Cascade", "Thunder", "Ra
 #[derive(Clone, Debug)]
 struct Layout {
     /// File offset of each section id in the current block.
-    sec: [usize; 14],
+    sec: Vec<usize>,
     game: Game,
     key: u32,
 }
@@ -237,7 +240,9 @@ struct Layout {
 impl Layout {
     /// File offset of a logical address (section * 0x1000 + offset, or PC + offset).
     fn at(&self, addr: usize) -> usize {
-        if addr >= PC {
+        if self.game == Game::Storage {
+            self.sec[addr / STORAGE_DATA] + 12 + addr % STORAGE_DATA
+        } else if addr >= PC {
             let p = addr - PC;
             self.sec[5 + p / DATA] + p % DATA
         } else {
@@ -261,7 +266,7 @@ impl Layout {
         let [a, b] = match self.game {
             Game::RubySapphire => [0x938, 0x3A8C],
             Game::Emerald => [0x988, 0x3B24],
-            Game::FireRedLeafGreen => [0x5F8, 0x3A18],
+            Game::FireRedLeafGreen | Game::Storage => [0x5F8, 0x3A18],
         };
         let byte = (species - 1) / 8;
         match list {
@@ -333,11 +338,84 @@ fn layout(d: &[u8]) -> Option<Layout> {
         return None;
     };
     let key = match game {
-        Game::RubySapphire => 0,
+        Game::RubySapphire | Game::Storage => 0,
         Game::Emerald => game_code,
         Game::FireRedLeafGreen => le32(d, s0 + 0xF20),
     };
-    Some(Layout { sec, game, key })
+    Some(Layout { sec: sec.to_vec(), game, key })
+}
+
+// ------------------------------------------------------------------ Pokémon Box Ruby & Sapphire
+
+pub const STORAGE_KIND: &str = "Pokémon Box Ruby & Sapphire";
+/// The save after the header of a `.gci`: a block of its own, then two copies of 23 blocks. A block
+/// starts with two checks, its number and how often it was written (all big-endian), and ends with
+/// the signature the Game Boy Advance games use too. Layout from PKHeX (GPL-3.0), SAV3RSBox.
+const STORAGE: usize = 0x7_6000;
+const STORAGE_BLOCK: usize = 0x2000;
+const STORAGE_BLOCKS: usize = 23;
+const STORAGE_DATA: usize = STORAGE_BLOCK - 16;
+/// 25 boxes of 60 Pokémon, each followed by four bytes more, and then the names of the boxes.
+const STORAGE_BOXES: usize = 25;
+const STORAGE_SLOTS: usize = 60;
+const STORAGE_MON: usize = 84;
+
+fn storage_sum(b: &[u8]) -> u16 {
+    b[4..STORAGE_BLOCK - 4].chunks_exact(2).fold(0, |a, w| a.wrapping_add(u16::from_be_bytes([w[0], w[1]])))
+}
+
+fn storage_seal(b: &mut [u8]) {
+    let sum = storage_sum(b);
+    b[..2].copy_from_slice(&sum.to_be_bytes());
+    b[2..4].copy_from_slice(&0xF004u16.wrapping_sub(sum).to_be_bytes());
+}
+
+/// The newest copy whose 23 blocks are all intact. The game writes a copy as a whole, so blocks of
+/// the two are never mixed.
+fn storage_layout(d: &[u8]) -> Option<Layout> {
+    let start = d.len().checked_sub(STORAGE).filter(|s| *s == 0 || *s == 0x40 && d.starts_with(b"GPX"))?;
+    let copy = |c: usize| {
+        let mut sec = [None; STORAGE_BLOCKS];
+        let mut written = 0;
+        for i in 0..STORAGE_BLOCKS {
+            let at = start + (1 + c * STORAGE_BLOCKS + i) * STORAGE_BLOCK;
+            let b = &d[at..at + STORAGE_BLOCK];
+            let sum = storage_sum(b);
+            if be32(b, 0) != u32::from(sum) << 16 | u32::from(0xF004u16.wrapping_sub(sum)) || be32(b, STORAGE_BLOCK - 4) != SIGNATURE {
+                return None;
+            }
+            *sec.get_mut(be32(b, 4) as usize)? = Some(at);
+            written = written.max(be32(b, 8));
+        }
+        Some((written, sec.into_iter().collect::<Option<Vec<_>>>()?))
+    };
+    let (_, sec) = [copy(0), copy(1)].into_iter().flatten().max_by_key(|(written, _)| *written)?;
+    Some(Layout { sec, game: Game::Storage, key: 0 })
+}
+
+pub fn parse_storage(d: &[u8]) -> Option<TreeDoc> {
+    let l = storage_layout(d)?;
+    let mut b = Builder::default();
+    let mut boxes = Map::new();
+    for bx in 0..STORAGE_BOXES {
+        let key = format!("Box {}", bx + 1);
+        let bp = format!("/PC boxes/{key}");
+        let mut slots = Map::new();
+        let addr = 8 + STORAGE_BOXES * STORAGE_SLOTS * STORAGE_MON + bx * 9;
+        if let Some(name) = decode_text(&l.read(d, addr, 9)).filter(|n| !n.is_empty()) {
+            b.add(&mut slots, &bp, "Box name", Value::from(name), Some(Field::Text { addr, len: 8 }));
+        }
+        for slot in 0..STORAGE_SLOTS {
+            let key = format!("Slot {}", slot + 1);
+            let addr = 8 + (bx * STORAGE_SLOTS + slot) * STORAGE_MON;
+            if let Some(v) = mon_view(&mut b, &l, d, addr, false, &format!("{bp}/{key}")) {
+                slots.insert(key, v);
+            }
+        }
+        boxes.insert(key, Value::Object(slots));
+    }
+    let backend = Gen3Backend { raw: d.to_vec(), layout: l, fields: b.fields, mons: b.mons };
+    Some(TreeDoc::new(serde_json::json!({ "PC boxes": boxes }), b.editable, STORAGE_KIND, Box::new(backend)).with_note(crate::i18n::tx("Close the emulator first.")))
 }
 
 // ------------------------------------------------------------------ fields
@@ -660,6 +738,10 @@ impl Backend for Gen3Backend {
             md.seal();
             l.write(&mut out, self.mons[mon].addr, &md.head);
         }
+        if l.game == Game::Storage {
+            l.sec.iter().for_each(|&o| storage_seal(&mut out[o..o + STORAGE_BLOCK]));
+            return Ok(out);
+        }
         // Fresh checksums for the edited copy of the game.
         for (id, &o) in l.sec.iter().enumerate() {
             let sum = checksum(&out[o..], SIZES[id]);
@@ -900,7 +982,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let (flags, first, names): (usize, usize, [&str; 8]) = match l.game {
         Game::RubySapphire => (0x1220, 0x807, HOENN_BADGES),
         Game::Emerald => (0x1270, 0x867, HOENN_BADGES),
-        Game::FireRedLeafGreen => (0xEE0, 0x820, KANTO_BADGES),
+        Game::FireRedLeafGreen | Game::Storage => (0xEE0, 0x820, KANTO_BADGES),
     };
     let mut badges = Map::new();
     for (i, n) in names.iter().enumerate() {
@@ -929,7 +1011,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let pockets: &[(&str, usize, usize, bool)] = match l.game {
         Game::RubySapphire => &[("Items", 0x560, 20, true), ("Key items", 0x5B0, 20, true), ("Poké Balls", 0x600, 16, true), ("TMs & HMs", 0x640, 64, true), ("Berries", 0x740, 46, true), ("PC items", 0x498, 50, false)],
         Game::Emerald => &[("Items", 0x560, 30, true), ("Key items", 0x5D8, 30, true), ("Poké Balls", 0x650, 16, true), ("TMs & HMs", 0x690, 64, true), ("Berries", 0x790, 46, true), ("PC items", 0x498, 50, false)],
-        Game::FireRedLeafGreen => &[("Items", 0x310, 42, true), ("Key items", 0x3B8, 30, true), ("Poké Balls", 0x430, 13, true), ("TMs & HMs", 0x464, 58, true), ("Berries", 0x54C, 43, true), ("PC items", 0x298, 30, false)],
+        Game::FireRedLeafGreen | Game::Storage => &[("Items", 0x310, 42, true), ("Key items", 0x3B8, 30, true), ("Poké Balls", 0x430, 13, true), ("TMs & HMs", 0x464, 58, true), ("Berries", 0x54C, 43, true), ("PC items", 0x298, 30, false)],
     };
     let mut bag = Map::new();
     for &(title, off, count, xor) in pockets {
@@ -995,6 +1077,52 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 #[cfg(test)]
 pub(crate) mod tests {
     use super::*;
+
+    #[test]
+    fn a_gamecube_box_is_edited_in_its_newest_blocks() {
+        let mut d = vec![0u8; 0x40 + STORAGE];
+        d[..6].copy_from_slice(b"GPXE01");
+        for i in 1..=2 * STORAGE_BLOCKS {
+            let b = &mut d[0x40 + i * STORAGE_BLOCK..][..STORAGE_BLOCK];
+            b[4..8].copy_from_slice(&(((i - 1) % STORAGE_BLOCKS) as u32).to_be_bytes());
+            b[8..12].copy_from_slice(&(((i - 1) / STORAGE_BLOCKS) as u32).to_be_bytes());
+            b[STORAGE_BLOCK - 4..].copy_from_slice(&SIGNATURE.to_be_bytes());
+            storage_seal(b);
+        }
+        let l = storage_layout(&d).unwrap();
+        // The Pokémon in this slot starts in one block and goes on in the next.
+        let slot = (STORAGE_DATA - 8) / STORAGE_MON;
+        let mut mon = MonData { head: vec![0; 80], data: [0; 48] };
+        mon.head[..8].copy_from_slice(&[1, 2, 3, 4, 5, 6, 7, 8]);
+        mon.head[8] = 0xFF;
+        mon.set(G, 0, 2, 25);
+        mon.set(G, 4, 4, 125);
+        mon.seal();
+        l.write(&mut d, 8 + slot * STORAGE_MON, &mon.head);
+        l.sec.iter().for_each(|&o| storage_seal(&mut d[o..o + STORAGE_BLOCK]));
+
+        let mut doc = crate::fmt::parse_binary(&d).unwrap();
+        assert_eq!(doc.kind_name, STORAGE_KIND);
+        assert_eq!(doc.to_bytes().unwrap(), d);
+        let at = format!("/PC boxes/Box {}/Slot {}", slot / STORAGE_SLOTS + 1, slot % STORAGE_SLOTS + 1);
+        assert_eq!(doc.view.pointer(&format!("{at}/Species")).unwrap(), "Pikachu");
+        doc.set(&format!("{at}/Level"), 50.into()).unwrap();
+        doc.set(&format!("{at}/IVs/Speed"), 31.into()).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert_eq!(out[..l.sec[0]], d[..l.sec[0]]);
+        let again = parse_storage(&out).unwrap();
+        assert_eq!(again.view.pointer(&format!("{at}/Experience")).unwrap(), 125_000);
+        assert_eq!(again.view.pointer(&format!("{at}/IVs/Speed")).unwrap(), 31);
+        assert!(parse_storage(&out[..out.len() - 1]).is_none());
+        let mut broken = out.clone();
+        broken[0x40 + STORAGE_BLOCK + 20] ^= 1;
+        assert!(parse_storage(&broken).is_some(), "the newer copy is used");
+        let mut newer = out.clone();
+        newer[l.sec[3] + 20] ^= 1;
+        assert!(storage_layout(&newer).unwrap().sec.iter().all(|&o| o < l.sec[0]), "the whole older copy is used");
+        broken[l.sec[0] + 20] ^= 1;
+        assert!(parse_storage(&broken).is_none());
+    }
 
     #[test]
     fn tables_line_up() {
