@@ -1,0 +1,45 @@
+name = "Heretic"
+tab = "Corvus"
+accent = [120, 60, 140]
+kind = "Heretic save"
+markers = ["/Corvus/Health"]
+subtitle = '''A .dsg file from the game folder. Health, armor, ammo, weapons and artifacts. Close the game first.'''
+tiles = [
+    ["Episode", "/Save/Episode"],
+    ["Map", "/Save/Map"],
+    ["Kills", "/Save/Kills"],
+]
+
+[[sections]]
+title = "Corvus"
+rows = [
+    ["Health", "/Corvus/Health"],
+    ["Armor", "/Corvus/Armor"],
+    ["Armor type", "/Corvus/Armor type"],
+]
+
+[[sections]]
+title = "Saved game"
+rows = [
+    ["Title", "/Save/Title"],
+    ["Episode", "/Save/Episode"],
+    ["Map", "/Save/Map"],
+    ["Kills", "/Save/Kills"],
+    ["Items", "/Save/Items"],
+    ["Secrets", "/Save/Secrets"],
+]
+
+[[tables]]
+title = "Weapons"
+path = "/Weapons"
+cols = [["Owned", "/Owned"]]
+
+[[lists]]
+title = "Ammo"
+path = "/Ammo"
+shape = "map"
+
+[[lists]]
+title = "Artifacts"
+path = "/Artifacts"
+shape = "map"

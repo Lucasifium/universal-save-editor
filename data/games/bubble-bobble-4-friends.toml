@@ -1,0 +1,45 @@
+name = "Bubble Bobble 4 Friends"
+tab = "Areas"
+accent = [60, 170, 110]
+markers = ["/skillLevels", "/areaStats/0/starNum", "/originalHiScore"]
+subtitle = '''BBSaveData from %USERPROFILE%\AppData\LocalLow\co_jp_taito\BUBBLE_BOBBLE_4_FRIENDS\BBSave. Skill levels, and the stars, high score and progress of each area. Skills and stars go up to 3. Close the game first.'''
+tiles = [
+    ["High score", "/originalHiScore"],
+]
+
+[[sections]]
+title = "General"
+rows = [
+    ["High score", "/originalHiScore"],
+    ["Challenge mode unlocked", "/isChallengeOpen"],
+]
+
+[[sections]]
+title = "Skills"
+rows = [
+    ["Skill 1", "/skillLevels/1"],
+    ["Skill 2", "/skillLevels/2"],
+    ["Skill 3", "/skillLevels/3"],
+    ["Skill 4", "/skillLevels/4"],
+    ["Skill 5", "/skillLevels/5"],
+]
+
+[[tables]]
+title = "Areas"
+path = "/areaStats"
+name = ["/areaID"]
+only = ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10"]
+cols = [
+    ["Unlocked", "/isOpened"],
+    ["Cleared", "/isClear"],
+    ["Completed", "/isCompleted"],
+    ["Stars", "/starNum"],
+    ["High score", "/hiscore"],
+]
+names = [
+    ["#", "Area {0}"],
+]
+
+[[picks]]
+at = ["/skillLevels/*", "/areaStats/*/starNum"]
+names = [["0", "0"], ["1", "1"], ["2", "2"], ["3", "3"]]

@@ -74182,6 +74182,435 @@ Supply 10
 %APPDATA%\\Sword of the Stars - The Pit
 = %APPDATA%\Sword of the Stars - The Pit
 
+Corvus
+= Corvus
+
+Kain
+= Kain
+
+Gauntlets of the Necromancer
+= Gauntlets of the Necromancer
+
+Ethereal Crossbow
+= Ethereal Crossbow
+
+Dragon Claw
+= Dragon Claw
+
+Phoenix Rod
+= Phoenix Rod
+
+Firemace
+= Firemace
+
+Ring of Invincibility
+= Ring of Invincibility
+
+Shadowsphere
+= Shadowsphere
+
+Quartz Flask
+= Quartz Flask
+
+Mystic Urn
+= Mystic Urn
+
+Time Bomb of the Ancients
+= Time Bomb of the Ancients
+
+Wings of Wrath
+= Wings of Wrath
+
+Chaos Device
+= Chaos Device
+
+Silver Shield
+= Silver Shield
+
+Enchanted Shield
+= Enchanted Shield
+
+Game screen: health, armor, ammo, weapons and artifacts
+= Экран игры: здоровье, броня, боеприпасы, оружие и артефакты
+
+A .dsg file from the game folder. Health, armor, ammo, weapons and artifacts. Close the game first.
+= Файл .dsg из папки игры. Здоровье, броня, боеприпасы, оружие и артефакты. Сначала закройте игру.
+
+Game screen: skills of every operative
+= Экран игры: навыки каждого оперативника
+
+Operatives
+= Оперативники
+
+A .cmp file from the Campaigns folder. The skills of every operative. Close the game first.
+= Файл .cmp из папки Campaigns. Навыки каждого оперативника. Сначала закройте игру.
+
+Demolitions
+= Подрывное дело
+
+Self Control
+= Самоконтроль
+
+Observation
+= Наблюдательность
+
+Game screen: health and weapon
+= Экран игры: здоровье и оружие
+
+game.bo2 from the folder of a save. Health and the weapon in hand. Close the game first.
+= game.bo2 из папки сохранения. Здоровье и оружие в руках. Сначала закройте игру.
+
+Game screen: credits and upgrades of every saved game
+= Экран игры: кредиты и улучшения каждого сохранения
+
+The saved games file from the game folder. Credits and the upgrades of every saved game. Close the game first.
+= Файл сохранений из папки игры. Кредиты и улучшения каждого сохранения. Сначала закройте игру.
+
+Race group
+= Группа гонок
+
+Game completed
+= Игра пройдена
+
+Game screen: colors found and chapters finished
+= Экран игры: найденные цвета и пройденные главы
+
+saveData.txt. The colors found and the chapters finished. Close the game first.
+= saveData.txt. Найденные цвета и пройденные главы. Сначала закройте игру.
+
+Step
+= Шаг
+
+Chapters finished
+= Пройдено глав
+
+Colors
+= Цвета
+
+Colors, The Jack Chapter
+= Цвета, The Jack Chapter
+
+Game screen: points and unlocked levels
+= Экран игры: очки и открытые уровни
+
+The points of every level and which levels are open. Close the game first.
+= Очки каждого уровня и какие уровни открыты. Сначала закройте игру.
+
+Game screen: score, cars, tracks and missions
+= Экран игры: счёт, машины, трассы и миссии
+
+The career file from the game folder. Score, cars, tracks and missions. Close the game first.
+= Файл карьеры из папки игры. Счёт, машины, трассы и миссии. Сначала закройте игру.
+
+Championships
+= Чемпионаты
+
+Game screen: skills of every soldier
+= Экран игры: навыки каждого солдата
+
+A campaign file from the game folder. The skills of every soldier. Close the game first.
+= Файл кампании из папки игры. Навыки каждого солдата. Сначала закройте игру.
+
+Missions begun
+= Начато миссий
+
+Combat points
+= Боевые очки
+
+Game screen: state of the story
+= Экран игры: состояние сюжета
+
+The state of the story under the names the game itself uses. Close the game first.
+= Состояние сюжета под именами, которые использует сама игра. Сначала закройте игру.
+
+Entries
+= Записи
+
+Jep's health
+= Здоровье Джепа
+
+Game screen: money, state of puzzles and items
+= Экран игры: деньги, состояние головоломок и предметов
+
+Days counted
+= Сосчитано дней
+
+Game screen: episodes finished
+= Экран игры: пройденные эпизоды
+
+How many episodes you have finished, and the subtitles. Close the game first.
+= Сколько эпизодов пройдено, и субтитры. Сначала закройте игру.
+
+Episodes finished
+= Пройдено эпизодов
+
+Subtitles
+= Субтитры
+
+Game screen: level you play
+= Экран игры: текущий уровень
+
+A game<number>.sav file from the game folder. The level you play. Close the game first.
+= Файл game<номер>.sav из папки игры. Текущий уровень. Сначала закройте игру.
+
+Wand crystals
+= Кристаллы жезла
+
+Ethereal arrows
+= Эфирные стрелы
+
+Claw orbs
+= Сферы когтя
+
+Hellstaff runes
+= Руны адского посоха
+
+Flame orbs
+= Сферы пламени
+
+Mace spheres
+= Шары булавы
+
+Long sword
+= Длинный меч
+
+Long sword 2
+= Длинный меч 2
+
+Scepter
+= Скипетр
+
+Heavy sword
+= Тяжёлый меч
+
+Hand axe
+= Топорик
+
+Heavy axe
+= Тяжёлый топор
+
+game.bo2 in the folder of each save
+= game.bo2 в папке каждого сохранения
+
+Game screen: the levels you can play
+= Экран игры: уровни, в которые можно играть
+
+AVAutoSave from Steam\userdata\<account>\400360\remote. The levels you can play. Close the game first.
+= AVAutoSave из Steam\userdata\<account>\400360\remote. Уровни, в которые можно играть. Сначала закройте игру.
+
+Game screen: skill levels, and the stars, high score and progress of each area
+= Экран игры: уровни навыков, а также звёзды, рекорд и прогресс каждой области
+
+BBSaveData from %USERPROFILE%\AppData\LocalLow\co_jp_taito\BUBBLE_BOBBLE_4_FRIENDS\BBSave. Skill levels, and the stars, high score and progress of each area. Skills and stars go up to 3. Close the game first.
+= BBSaveData из %USERPROFILE%\AppData\LocalLow\co_jp_taito\BUBBLE_BOBBLE_4_FRIENDS\BBSave. Уровни навыков, а также звёзды, рекорд и прогресс каждой области. Навыки и звёзды — не больше 3. Сначала закройте игру.
+
+Game screen: points earned and the points of both sides in the conquest game
+= Экран игры: заработанные очки и очки обеих сторон в игре на завоевание
+
+<date and time>.sav from Documents\My Games\Avatar\Saved Games. Points earned and the points of both sides in the conquest game. Close the game first.
+= <date and time>.sav из Documents\My Games\Avatar\Saved Games. Заработанные очки и очки обеих сторон в игре на завоевание. Сначала закройте игру.
+
+Game screen: health and the ammunition of each weapon
+= Экран игры: здоровье и патроны каждого оружия
+
+save<NN>.sav, autosave<NN>.sav, quicksave<NN>.sav from <install folder>\Saves. Health and the ammunition of each weapon. Close the game first.
+= save<NN>.sav, autosave<NN>.sav, quicksave<NN>.sav из <install folder>\Saves. Здоровье и патроны каждого оружия. Сначала закройте игру.
+
+Game screen: coins and finished challenges
+= Экран игры: монеты и пройденные испытания
+
+save.sav from Steam\userdata\<account>\307590\remote. Coins and finished challenges. Close the game first.
+= save.sav из Steam\userdata\<account>\307590\remote. Монеты и пройденные испытания. Сначала закройте игру.
+
+Game screen: experience, and the unlocked levels and gold skulls of the campaign
+= Экран игры: опыт, а также открытые уровни и золотые черепа кампании
+
+campaign.opt from %USERPROFILE%\Saved Games\SkullsOfTheShogun. Experience, and the unlocked levels and gold skulls of the campaign. Close the game first.
+= campaign.opt из %USERPROFILE%\Saved Games\SkullsOfTheShogun. Опыт, а также открытые уровни и золотые черепа кампании. Сначала закройте игру.
+
+Game screen: hidden characters, best scores, and the hit and cancel records
+= Экран игры: скрытые персонажи, лучшие результаты и рекорды ударов и отмен
+
+PROGRESS.BIN from Steam\userdata\<account>\222940\remote\KOFXIII. Hidden characters, best scores, and the hit and cancel records. Close the game first.
+= PROGRESS.BIN из Steam\userdata\<account>\222940\remote\KOFXIII. Скрытые персонажи, лучшие результаты и рекорды ударов и отмен. Сначала закройте игру.
+
+Game screen: the gods and trait cards you can pick for a new game
+= Экран игры: боги и карты черт, доступные для новой игры
+
+PlayerProfile.ppsav from <install folder>\Thea2_Data\Profiles\<number>. The gods and trait cards you can pick for a new game. Close the game first.
+= PlayerProfile.ppsav из <install folder>\Thea2_Data\Profiles\<number>. Боги и карты черт, доступные для новой игры. Сначала закройте игру.
+
+Game screen: Zorro Points
+= Экран игры: очки Зорро
+
+Slot<number>ZpSave.dat from %USERPROFILE%\AppData\LocalLow\BKOM Studios\Zorro The Chronicles. Zorro Points. Close the game first.
+= Slot<number>ZpSave.dat из %USERPROFILE%\AppData\LocalLow\BKOM Studios\Zorro The Chronicles. Очки Зорро. Сначала закройте игру.
+
+Hidden characters
+= Скрытые персонажи
+
+Straight wins
+= Победы без проигранных раундов
+
+Special move hits
+= Попадания спецприёмами
+
+Desperation move hits
+= Попадания отчаянными приёмами
+
+Desperation move finishes
+= Победы отчаянным приёмом
+
+EX special move hits
+= Попадания спецприёмами EX
+
+EX desperation move hits
+= Попадания отчаянными приёмами EX
+
+NEOMAX hits
+= Попадания NEOMAX
+
+NEOMAX finishes
+= Победы NEOMAX
+
+Drive cancels
+= Отмены Drive Cancel
+
+Super cancels
+= Отмены Super Cancel
+
+HD cancels
+= Отмены HD Cancel
+
+MAX cancels
+= Отмены MAX Cancel
+
+Target actions done
+= Выполненные целевые действия
+
+Trait cards
+= Карты черт
+
+New points
+= Новые очки
+
+Gold skull 1
+= Золотой череп 1
+
+Gold skull 2
+= Золотой череп 2
+
+Gold skull 3
+= Золотой череп 3
+
+Challenge mode unlocked
+= Режим испытания открыт
+
+Zorro Points
+= Очки Зорро
+
+No. {0}
+= № {0}
+
+Side {0}
+= Сторона {0}
+
+Weapon {0}
+= Оружие {0}
+
+Area {0}
+= Область {0}
+
+Challenge 1
+= Испытание 1
+
+Challenge 2
+= Испытание 2
+
+Challenge 3
+= Испытание 3
+
+Challenge 4
+= Испытание 4
+
+Challenge 5
+= Испытание 5
+
+Challenge 6
+= Испытание 6
+
+Challenge 7
+= Испытание 7
+
+Challenge 8
+= Испытание 8
+
+Challenge 9
+= Испытание 9
+
+Challenge 10
+= Испытание 10
+
+Challenge 11
+= Испытание 11
+
+Challenge 12
+= Испытание 12
+
+Challenge 13
+= Испытание 13
+
+Challenge 14
+= Испытание 14
+
+Challenge 15
+= Испытание 15
+
+Challenge 16
+= Испытание 16
+
+Challenge 17
+= Испытание 17
+
+Challenge 18
+= Испытание 18
+
+Challenge 19
+= Испытание 19
+
+Challenge 20
+= Испытание 20
+
+Challenge 21
+= Испытание 21
+
+Challenge 22
+= Испытание 22
+
+Challenge 23
+= Испытание 23
+
+Challenge 24
+= Испытание 24
+
+Challenge 25
+= Испытание 25
+
+Challenge 26
+= Испытание 26
+
+Challenge 27
+= Испытание 27
+
+Challenge 28
+= Испытание 28
+
+Challenge 29
+= Испытание 29
+
+Challenge 30
+= Испытание 30
+
 crocsworld (title id 010025200FC54000). How many levels are finished in each half, which opens the ones after them. Close the game first.
 = crocsworld (title id 010025200FC54000). Сколько уровней пройдено в каждой половине; от этого открываются следующие. Сначала закройте игру.
 
@@ -74268,9 +74697,6 @@ Red shell hits
 
 PlayerSettingsSave (title id 0100EBE00D5B0000). Score and the stars of every championship race. Close the game first.
 = PlayerSettingsSave (title id 0100EBE00D5B0000). Счёт и звёзды за каждую гонку чемпионата. Сначала закройте игру.
-
-Championships
-= Чемпионаты
 
 Race 1 stars
 = Звёзды за гонку 1

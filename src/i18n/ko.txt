@@ -74152,6 +74152,435 @@ Supply 10
 %APPDATA%\\Sword of the Stars - The Pit
 = %APPDATA%\Sword of the Stars - The Pit
 
+Corvus
+= Corvus
+
+Kain
+= Kain
+
+Gauntlets of the Necromancer
+= Gauntlets of the Necromancer
+
+Ethereal Crossbow
+= Ethereal Crossbow
+
+Dragon Claw
+= Dragon Claw
+
+Phoenix Rod
+= Phoenix Rod
+
+Firemace
+= Firemace
+
+Ring of Invincibility
+= Ring of Invincibility
+
+Shadowsphere
+= Shadowsphere
+
+Quartz Flask
+= Quartz Flask
+
+Mystic Urn
+= Mystic Urn
+
+Time Bomb of the Ancients
+= Time Bomb of the Ancients
+
+Wings of Wrath
+= Wings of Wrath
+
+Chaos Device
+= Chaos Device
+
+Silver Shield
+= Silver Shield
+
+Enchanted Shield
+= Enchanted Shield
+
+Game screen: health, armor, ammo, weapons and artifacts
+= 게임 화면: 체력, 방어구, 탄약, 무기, 유물
+
+A .dsg file from the game folder. Health, armor, ammo, weapons and artifacts. Close the game first.
+= 게임 폴더의 .dsg 파일. 체력, 방어구, 탄약, 무기, 유물. 먼저 게임을 종료하세요.
+
+Game screen: skills of every operative
+= 게임 화면: 모든 대원의 스킬
+
+Operatives
+= 대원
+
+A .cmp file from the Campaigns folder. The skills of every operative. Close the game first.
+= Campaigns 폴더의 .cmp 파일. 모든 대원의 스킬. 먼저 게임을 종료하세요.
+
+Demolitions
+= 폭파
+
+Self Control
+= 자제력
+
+Observation
+= 관찰
+
+Game screen: health and weapon
+= 게임 화면: 체력과 무기
+
+game.bo2 from the folder of a save. Health and the weapon in hand. Close the game first.
+= 세이브 폴더의 game.bo2. 체력과 손에 든 무기. 먼저 게임을 종료하세요.
+
+Game screen: credits and upgrades of every saved game
+= 게임 화면: 모든 세이브의 크레딧과 업그레이드
+
+The saved games file from the game folder. Credits and the upgrades of every saved game. Close the game first.
+= 게임 폴더의 세이브 파일. 모든 세이브의 크레딧과 업그레이드. 먼저 게임을 종료하세요.
+
+Race group
+= 레이스 그룹
+
+Game completed
+= 게임 완료
+
+Game screen: colors found and chapters finished
+= 게임 화면: 찾은 색과 완료한 챕터
+
+saveData.txt. The colors found and the chapters finished. Close the game first.
+= saveData.txt. 찾은 색과 완료한 챕터. 먼저 게임을 종료하세요.
+
+Step
+= 단계
+
+Chapters finished
+= 완료한 챕터
+
+Colors
+= 색
+
+Colors, The Jack Chapter
+= 색, The Jack Chapter
+
+Game screen: points and unlocked levels
+= 게임 화면: 점수와 해금한 레벨
+
+The points of every level and which levels are open. Close the game first.
+= 각 레벨의 점수와 열린 레벨. 먼저 게임을 종료하세요.
+
+Game screen: score, cars, tracks and missions
+= 게임 화면: 점수, 자동차, 트랙, 임무
+
+The career file from the game folder. Score, cars, tracks and missions. Close the game first.
+= 게임 폴더의 커리어 파일. 점수, 자동차, 트랙, 임무. 먼저 게임을 종료하세요.
+
+Championships
+= 챔피언십
+
+Game screen: skills of every soldier
+= 게임 화면: 모든 병사의 스킬
+
+A campaign file from the game folder. The skills of every soldier. Close the game first.
+= 게임 폴더의 캠페인 파일. 모든 병사의 스킬. 먼저 게임을 종료하세요.
+
+Missions begun
+= 시작한 임무
+
+Combat points
+= 전투 점수
+
+Game screen: state of the story
+= 게임 화면: 스토리 상태
+
+The state of the story under the names the game itself uses. Close the game first.
+= 게임이 직접 쓰는 이름으로 된 스토리 상태. 먼저 게임을 종료하세요.
+
+Entries
+= 항목
+
+Jep's health
+= 젭의 체력
+
+Game screen: money, state of puzzles and items
+= 게임 화면: 돈, 퍼즐과 아이템 상태
+
+Days counted
+= 센 날짜 수
+
+Game screen: episodes finished
+= 게임 화면: 완료한 에피소드
+
+How many episodes you have finished, and the subtitles. Close the game first.
+= 완료한 에피소드 수와 자막. 먼저 게임을 종료하세요.
+
+Episodes finished
+= 완료한 에피소드
+
+Subtitles
+= 자막
+
+Game screen: level you play
+= 게임 화면: 플레이 중인 레벨
+
+A game<number>.sav file from the game folder. The level you play. Close the game first.
+= 게임 폴더의 game<번호>.sav 파일. 플레이 중인 레벨. 먼저 게임을 종료하세요.
+
+Wand crystals
+= 지팡이 수정
+
+Ethereal arrows
+= 에테르 화살
+
+Claw orbs
+= 발톱 구슬
+
+Hellstaff runes
+= 지옥 지팡이 룬
+
+Flame orbs
+= 화염 구슬
+
+Mace spheres
+= 철퇴 구체
+
+Long sword
+= 롱소드
+
+Long sword 2
+= 롱소드 2
+
+Scepter
+= 홀
+
+Heavy sword
+= 대형 검
+
+Hand axe
+= 손도끼
+
+Heavy axe
+= 대형 도끼
+
+game.bo2 in the folder of each save
+= 각 세이브 폴더의 game.bo2
+
+Game screen: the levels you can play
+= 게임 화면: 플레이할 수 있는 레벨
+
+AVAutoSave from Steam\userdata\<account>\400360\remote. The levels you can play. Close the game first.
+= Steam\userdata\<account>\400360\remote의 AVAutoSave. 플레이할 수 있는 레벨. 먼저 게임을 종료하세요.
+
+Game screen: skill levels, and the stars, high score and progress of each area
+= 게임 화면: 스킬 레벨과 각 구역의 별, 최고 점수, 진행 상황
+
+BBSaveData from %USERPROFILE%\AppData\LocalLow\co_jp_taito\BUBBLE_BOBBLE_4_FRIENDS\BBSave. Skill levels, and the stars, high score and progress of each area. Skills and stars go up to 3. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\co_jp_taito\BUBBLE_BOBBLE_4_FRIENDS\BBSave의 BBSaveData. 스킬 레벨과 각 구역의 별, 최고 점수, 진행 상황. 스킬과 별은 3까지입니다. 먼저 게임을 종료하세요.
+
+Game screen: points earned and the points of both sides in the conquest game
+= 게임 화면: 획득한 포인트와 정복 게임에서 양 진영의 포인트
+
+<date and time>.sav from Documents\My Games\Avatar\Saved Games. Points earned and the points of both sides in the conquest game. Close the game first.
+= Documents\My Games\Avatar\Saved Games의 <date and time>.sav. 획득한 포인트와 정복 게임에서 양 진영의 포인트. 먼저 게임을 종료하세요.
+
+Game screen: health and the ammunition of each weapon
+= 게임 화면: 체력과 각 무기의 탄약
+
+save<NN>.sav, autosave<NN>.sav, quicksave<NN>.sav from <install folder>\Saves. Health and the ammunition of each weapon. Close the game first.
+= <install folder>\Saves의 save<NN>.sav, autosave<NN>.sav, quicksave<NN>.sav. 체력과 각 무기의 탄약. 먼저 게임을 종료하세요.
+
+Game screen: coins and finished challenges
+= 게임 화면: 코인과 완료한 도전
+
+save.sav from Steam\userdata\<account>\307590\remote. Coins and finished challenges. Close the game first.
+= Steam\userdata\<account>\307590\remote의 save.sav. 코인과 완료한 도전. 먼저 게임을 종료하세요.
+
+Game screen: experience, and the unlocked levels and gold skulls of the campaign
+= 게임 화면: 경험치와 캠페인의 해금된 레벨 및 황금 해골
+
+campaign.opt from %USERPROFILE%\Saved Games\SkullsOfTheShogun. Experience, and the unlocked levels and gold skulls of the campaign. Close the game first.
+= %USERPROFILE%\Saved Games\SkullsOfTheShogun의 campaign.opt. 경험치와 캠페인의 해금된 레벨 및 황금 해골. 먼저 게임을 종료하세요.
+
+Game screen: hidden characters, best scores, and the hit and cancel records
+= 게임 화면: 숨겨진 캐릭터, 최고 점수, 히트와 캔슬 기록
+
+PROGRESS.BIN from Steam\userdata\<account>\222940\remote\KOFXIII. Hidden characters, best scores, and the hit and cancel records. Close the game first.
+= Steam\userdata\<account>\222940\remote\KOFXIII의 PROGRESS.BIN. 숨겨진 캐릭터, 최고 점수, 히트와 캔슬 기록. 먼저 게임을 종료하세요.
+
+Game screen: the gods and trait cards you can pick for a new game
+= 게임 화면: 새 게임에서 고를 수 있는 신과 특성 카드
+
+PlayerProfile.ppsav from <install folder>\Thea2_Data\Profiles\<number>. The gods and trait cards you can pick for a new game. Close the game first.
+= <install folder>\Thea2_Data\Profiles\<number>의 PlayerProfile.ppsav. 새 게임에서 고를 수 있는 신과 특성 카드. 먼저 게임을 종료하세요.
+
+Game screen: Zorro Points
+= 게임 화면: 조로 포인트
+
+Slot<number>ZpSave.dat from %USERPROFILE%\AppData\LocalLow\BKOM Studios\Zorro The Chronicles. Zorro Points. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\BKOM Studios\Zorro The Chronicles의 Slot<number>ZpSave.dat. 조로 포인트. 먼저 게임을 종료하세요.
+
+Hidden characters
+= 숨겨진 캐릭터
+
+Straight wins
+= 스트레이트 승리
+
+Special move hits
+= 필살기 히트 수
+
+Desperation move hits
+= 초필살기 히트 수
+
+Desperation move finishes
+= 초필살기 피니시 수
+
+EX special move hits
+= EX 필살기 히트 수
+
+EX desperation move hits
+= EX 초필살기 히트 수
+
+NEOMAX hits
+= NEOMAX 히트 수
+
+NEOMAX finishes
+= NEOMAX 피니시 수
+
+Drive cancels
+= 드라이브 캔슬 수
+
+Super cancels
+= 슈퍼 캔슬 수
+
+HD cancels
+= HD 캔슬 수
+
+MAX cancels
+= MAX 캔슬 수
+
+Target actions done
+= 타깃 액션 성공 수
+
+Trait cards
+= 특성 카드
+
+New points
+= 새 포인트
+
+Gold skull 1
+= 황금 해골 1
+
+Gold skull 2
+= 황금 해골 2
+
+Gold skull 3
+= 황금 해골 3
+
+Challenge mode unlocked
+= 도전 모드 해금됨
+
+Zorro Points
+= 조로 포인트
+
+No. {0}
+= {0}위
+
+Side {0}
+= 진영 {0}
+
+Weapon {0}
+= 무기 {0}
+
+Area {0}
+= 구역 {0}
+
+Challenge 1
+= 도전 1
+
+Challenge 2
+= 도전 2
+
+Challenge 3
+= 도전 3
+
+Challenge 4
+= 도전 4
+
+Challenge 5
+= 도전 5
+
+Challenge 6
+= 도전 6
+
+Challenge 7
+= 도전 7
+
+Challenge 8
+= 도전 8
+
+Challenge 9
+= 도전 9
+
+Challenge 10
+= 도전 10
+
+Challenge 11
+= 도전 11
+
+Challenge 12
+= 도전 12
+
+Challenge 13
+= 도전 13
+
+Challenge 14
+= 도전 14
+
+Challenge 15
+= 도전 15
+
+Challenge 16
+= 도전 16
+
+Challenge 17
+= 도전 17
+
+Challenge 18
+= 도전 18
+
+Challenge 19
+= 도전 19
+
+Challenge 20
+= 도전 20
+
+Challenge 21
+= 도전 21
+
+Challenge 22
+= 도전 22
+
+Challenge 23
+= 도전 23
+
+Challenge 24
+= 도전 24
+
+Challenge 25
+= 도전 25
+
+Challenge 26
+= 도전 26
+
+Challenge 27
+= 도전 27
+
+Challenge 28
+= 도전 28
+
+Challenge 29
+= 도전 29
+
+Challenge 30
+= 도전 30
+
 crocsworld (title id 010025200FC54000). How many levels are finished in each half, which opens the ones after them. Close the game first.
 = crocsworld (타이틀 ID 010025200FC54000). 각 절반에서 클리어한 레벨 수이며, 이에 따라 다음 레벨이 열립니다. 먼저 게임을 종료하세요.
 
@@ -74238,9 +74667,6 @@ Red shell hits
 
 PlayerSettingsSave (title id 0100EBE00D5B0000). Score and the stars of every championship race. Close the game first.
 = PlayerSettingsSave (타이틀 ID 0100EBE00D5B0000). 점수와 챔피언십 레이스별 별. 먼저 게임을 종료하세요.
-
-Championships
-= 챔피언십
 
 Race 1 stars
 = 레이스 1 별

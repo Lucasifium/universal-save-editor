@@ -74185,6 +74185,435 @@ Supply 10
 %APPDATA%\\Sword of the Stars - The Pit
 = %APPDATA%\Sword of the Stars - The Pit
 
+Corvus
+= Corvus
+
+Kain
+= Kain
+
+Gauntlets of the Necromancer
+= Gauntlets of the Necromancer
+
+Ethereal Crossbow
+= Ethereal Crossbow
+
+Dragon Claw
+= Dragon Claw
+
+Phoenix Rod
+= Phoenix Rod
+
+Firemace
+= Firemace
+
+Ring of Invincibility
+= Ring of Invincibility
+
+Shadowsphere
+= Shadowsphere
+
+Quartz Flask
+= Quartz Flask
+
+Mystic Urn
+= Mystic Urn
+
+Time Bomb of the Ancients
+= Time Bomb of the Ancients
+
+Wings of Wrath
+= Wings of Wrath
+
+Chaos Device
+= Chaos Device
+
+Silver Shield
+= Silver Shield
+
+Enchanted Shield
+= Enchanted Shield
+
+Game screen: health, armor, ammo, weapons and artifacts
+= Tela do jogo: vida, armadura, munição, armas e artefatos
+
+A .dsg file from the game folder. Health, armor, ammo, weapons and artifacts. Close the game first.
+= Um arquivo .dsg da pasta do jogo. Vida, armadura, munição, armas e artefatos. Feche o jogo primeiro.
+
+Game screen: skills of every operative
+= Tela do jogo: habilidades de cada agente
+
+Operatives
+= Agentes
+
+A .cmp file from the Campaigns folder. The skills of every operative. Close the game first.
+= Um arquivo .cmp da pasta Campaigns. As habilidades de cada agente. Feche o jogo primeiro.
+
+Demolitions
+= Demolição
+
+Self Control
+= Autocontrole
+
+Observation
+= Observação
+
+Game screen: health and weapon
+= Tela do jogo: vida e arma
+
+game.bo2 from the folder of a save. Health and the weapon in hand. Close the game first.
+= game.bo2 da pasta de um save. A vida e a arma na mão. Feche o jogo primeiro.
+
+Game screen: credits and upgrades of every saved game
+= Tela do jogo: créditos e melhorias de cada save
+
+The saved games file from the game folder. Credits and the upgrades of every saved game. Close the game first.
+= O arquivo de saves da pasta do jogo. Os créditos e as melhorias de cada save. Feche o jogo primeiro.
+
+Race group
+= Grupo de corridas
+
+Game completed
+= Jogo concluído
+
+Game screen: colors found and chapters finished
+= Tela do jogo: cores encontradas e capítulos concluídos
+
+saveData.txt. The colors found and the chapters finished. Close the game first.
+= saveData.txt. As cores encontradas e os capítulos concluídos. Feche o jogo primeiro.
+
+Step
+= Etapa
+
+Chapters finished
+= Capítulos concluídos
+
+Colors
+= Cores
+
+Colors, The Jack Chapter
+= Cores, The Jack Chapter
+
+Game screen: points and unlocked levels
+= Tela do jogo: pontos e fases liberadas
+
+The points of every level and which levels are open. Close the game first.
+= Os pontos de cada fase e quais fases estão abertas. Feche o jogo primeiro.
+
+Game screen: score, cars, tracks and missions
+= Tela do jogo: pontuação, carros, pistas e missões
+
+The career file from the game folder. Score, cars, tracks and missions. Close the game first.
+= O arquivo da carreira da pasta do jogo. Pontuação, carros, pistas e missões. Feche o jogo primeiro.
+
+Championships
+= Campeonatos
+
+Game screen: skills of every soldier
+= Tela do jogo: habilidades de cada soldado
+
+A campaign file from the game folder. The skills of every soldier. Close the game first.
+= Um arquivo de campanha da pasta do jogo. As habilidades de cada soldado. Feche o jogo primeiro.
+
+Missions begun
+= Missões iniciadas
+
+Combat points
+= Pontos de combate
+
+Game screen: state of the story
+= Tela do jogo: estado da história
+
+The state of the story under the names the game itself uses. Close the game first.
+= O estado da história com os nomes que o próprio jogo usa. Feche o jogo primeiro.
+
+Entries
+= Entradas
+
+Jep's health
+= Vida do Jep
+
+Game screen: money, state of puzzles and items
+= Tela do jogo: dinheiro, estado dos quebra-cabeças e itens
+
+Days counted
+= Dias contados
+
+Game screen: episodes finished
+= Tela do jogo: episódios concluídos
+
+How many episodes you have finished, and the subtitles. Close the game first.
+= Quantos episódios você concluiu, e as legendas. Feche o jogo primeiro.
+
+Episodes finished
+= Episódios concluídos
+
+Subtitles
+= Legendas
+
+Game screen: level you play
+= Tela do jogo: fase em que você está
+
+A game<number>.sav file from the game folder. The level you play. Close the game first.
+= Um arquivo game<número>.sav da pasta do jogo. A fase em que você está. Feche o jogo primeiro.
+
+Wand crystals
+= Cristais da varinha
+
+Ethereal arrows
+= Flechas etéreas
+
+Claw orbs
+= Orbes da garra
+
+Hellstaff runes
+= Runas do cajado infernal
+
+Flame orbs
+= Orbes de chama
+
+Mace spheres
+= Esferas da maça
+
+Long sword
+= Espada longa
+
+Long sword 2
+= Espada longa 2
+
+Scepter
+= Cetro
+
+Heavy sword
+= Espada pesada
+
+Hand axe
+= Machadinha
+
+Heavy axe
+= Machado pesado
+
+game.bo2 in the folder of each save
+= game.bo2 na pasta de cada save
+
+Game screen: the levels you can play
+= Tela do jogo: as fases que você pode jogar
+
+AVAutoSave from Steam\userdata\<account>\400360\remote. The levels you can play. Close the game first.
+= AVAutoSave de Steam\userdata\<account>\400360\remote. As fases que você pode jogar. Feche o jogo primeiro.
+
+Game screen: skill levels, and the stars, high score and progress of each area
+= Tela do jogo: níveis de habilidade, e as estrelas, a maior pontuação e o progresso de cada área
+
+BBSaveData from %USERPROFILE%\AppData\LocalLow\co_jp_taito\BUBBLE_BOBBLE_4_FRIENDS\BBSave. Skill levels, and the stars, high score and progress of each area. Skills and stars go up to 3. Close the game first.
+= BBSaveData de %USERPROFILE%\AppData\LocalLow\co_jp_taito\BUBBLE_BOBBLE_4_FRIENDS\BBSave. Níveis de habilidade, e as estrelas, a maior pontuação e o progresso de cada área. Habilidades e estrelas vão até 3. Feche o jogo primeiro.
+
+Game screen: points earned and the points of both sides in the conquest game
+= Tela do jogo: pontos ganhos e os pontos dos dois lados no jogo de conquista
+
+<date and time>.sav from Documents\My Games\Avatar\Saved Games. Points earned and the points of both sides in the conquest game. Close the game first.
+= <date and time>.sav de Documents\My Games\Avatar\Saved Games. Pontos ganhos e os pontos dos dois lados no jogo de conquista. Feche o jogo primeiro.
+
+Game screen: health and the ammunition of each weapon
+= Tela do jogo: vida e a munição de cada arma
+
+save<NN>.sav, autosave<NN>.sav, quicksave<NN>.sav from <install folder>\Saves. Health and the ammunition of each weapon. Close the game first.
+= save<NN>.sav, autosave<NN>.sav, quicksave<NN>.sav de <install folder>\Saves. Vida e a munição de cada arma. Feche o jogo primeiro.
+
+Game screen: coins and finished challenges
+= Tela do jogo: moedas e desafios concluídos
+
+save.sav from Steam\userdata\<account>\307590\remote. Coins and finished challenges. Close the game first.
+= save.sav de Steam\userdata\<account>\307590\remote. Moedas e desafios concluídos. Feche o jogo primeiro.
+
+Game screen: experience, and the unlocked levels and gold skulls of the campaign
+= Tela do jogo: experiência, e as fases desbloqueadas e as caveiras de ouro da campanha
+
+campaign.opt from %USERPROFILE%\Saved Games\SkullsOfTheShogun. Experience, and the unlocked levels and gold skulls of the campaign. Close the game first.
+= campaign.opt de %USERPROFILE%\Saved Games\SkullsOfTheShogun. Experiência, e as fases desbloqueadas e as caveiras de ouro da campanha. Feche o jogo primeiro.
+
+Game screen: hidden characters, best scores, and the hit and cancel records
+= Tela do jogo: personagens ocultos, melhores pontuações e os recordes de golpes e cancelamentos
+
+PROGRESS.BIN from Steam\userdata\<account>\222940\remote\KOFXIII. Hidden characters, best scores, and the hit and cancel records. Close the game first.
+= PROGRESS.BIN de Steam\userdata\<account>\222940\remote\KOFXIII. Personagens ocultos, melhores pontuações e os recordes de golpes e cancelamentos. Feche o jogo primeiro.
+
+Game screen: the gods and trait cards you can pick for a new game
+= Tela do jogo: os deuses e as cartas de traço que você pode escolher em um novo jogo
+
+PlayerProfile.ppsav from <install folder>\Thea2_Data\Profiles\<number>. The gods and trait cards you can pick for a new game. Close the game first.
+= PlayerProfile.ppsav de <install folder>\Thea2_Data\Profiles\<number>. Os deuses e as cartas de traço que você pode escolher em um novo jogo. Feche o jogo primeiro.
+
+Game screen: Zorro Points
+= Tela do jogo: pontos Zorro
+
+Slot<number>ZpSave.dat from %USERPROFILE%\AppData\LocalLow\BKOM Studios\Zorro The Chronicles. Zorro Points. Close the game first.
+= Slot<number>ZpSave.dat de %USERPROFILE%\AppData\LocalLow\BKOM Studios\Zorro The Chronicles. Pontos Zorro. Feche o jogo primeiro.
+
+Hidden characters
+= Personagens ocultos
+
+Straight wins
+= Vitórias sem perder rounds
+
+Special move hits
+= Acertos com golpes especiais
+
+Desperation move hits
+= Acertos com golpes desesperados
+
+Desperation move finishes
+= Finalizações com golpes desesperados
+
+EX special move hits
+= Acertos com golpes especiais EX
+
+EX desperation move hits
+= Acertos com golpes desesperados EX
+
+NEOMAX hits
+= Acertos NEOMAX
+
+NEOMAX finishes
+= Finalizações NEOMAX
+
+Drive cancels
+= Drive Cancels
+
+Super cancels
+= Super Cancels
+
+HD cancels
+= HD Cancels
+
+MAX cancels
+= MAX Cancels
+
+Target actions done
+= Ações-alvo cumpridas
+
+Trait cards
+= Cartas de traço
+
+New points
+= Novos pontos
+
+Gold skull 1
+= Caveira de ouro 1
+
+Gold skull 2
+= Caveira de ouro 2
+
+Gold skull 3
+= Caveira de ouro 3
+
+Challenge mode unlocked
+= Modo desafio desbloqueado
+
+Zorro Points
+= Pontos Zorro
+
+No. {0}
+= Nº {0}
+
+Side {0}
+= Lado {0}
+
+Weapon {0}
+= Arma {0}
+
+Area {0}
+= Área {0}
+
+Challenge 1
+= Desafio 1
+
+Challenge 2
+= Desafio 2
+
+Challenge 3
+= Desafio 3
+
+Challenge 4
+= Desafio 4
+
+Challenge 5
+= Desafio 5
+
+Challenge 6
+= Desafio 6
+
+Challenge 7
+= Desafio 7
+
+Challenge 8
+= Desafio 8
+
+Challenge 9
+= Desafio 9
+
+Challenge 10
+= Desafio 10
+
+Challenge 11
+= Desafio 11
+
+Challenge 12
+= Desafio 12
+
+Challenge 13
+= Desafio 13
+
+Challenge 14
+= Desafio 14
+
+Challenge 15
+= Desafio 15
+
+Challenge 16
+= Desafio 16
+
+Challenge 17
+= Desafio 17
+
+Challenge 18
+= Desafio 18
+
+Challenge 19
+= Desafio 19
+
+Challenge 20
+= Desafio 20
+
+Challenge 21
+= Desafio 21
+
+Challenge 22
+= Desafio 22
+
+Challenge 23
+= Desafio 23
+
+Challenge 24
+= Desafio 24
+
+Challenge 25
+= Desafio 25
+
+Challenge 26
+= Desafio 26
+
+Challenge 27
+= Desafio 27
+
+Challenge 28
+= Desafio 28
+
+Challenge 29
+= Desafio 29
+
+Challenge 30
+= Desafio 30
+
 crocsworld (title id 010025200FC54000). How many levels are finished in each half, which opens the ones after them. Close the game first.
 = crocsworld (title id 010025200FC54000). Quantas fases foram concluídas em cada metade, o que abre as seguintes. Feche o jogo primeiro.
 
@@ -74271,9 +74700,6 @@ Red shell hits
 
 PlayerSettingsSave (title id 0100EBE00D5B0000). Score and the stars of every championship race. Close the game first.
 = PlayerSettingsSave (title id 0100EBE00D5B0000). Pontuação e estrelas de cada corrida de campeonato. Feche o jogo primeiro.
-
-Championships
-= Campeonatos
 
 Race 1 stars
 = Estrelas da corrida 1

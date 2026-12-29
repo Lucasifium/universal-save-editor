@@ -1,0 +1,26 @@
+name = "Behind the Frame: The Finest Scenery"
+tab = "Story"
+accent = [210, 150, 90]
+kind = "Behind the Frame save"
+markers = ["/Story/Chapters finished"]
+subtitle = '''saveData.txt. The colors found and the chapters finished. Close the game first.'''
+tiles = [
+    ["Chapter", "/Story/Chapter"],
+    ["Step", "/Story/Step"],
+]
+
+[[sections]]
+title = "Story"
+rows = [
+    ["Chapters finished", "/Story/Chapters finished"],
+]
+
+[[tables]]
+title = "Colors"
+path = "/Colors"
+cols = [["Found", "/Found"]]
+
+[[tables]]
+title = "Colors, The Jack Chapter"
+path = "/Colors, The Jack Chapter"
+cols = [["Found", "/Found"]]
