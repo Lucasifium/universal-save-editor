@@ -75732,9 +75732,6 @@ VR
 Midas's Testament
 = Midas's Testament
 
-<save>.vms or .dci
-= <sauvegarde>.vms ou .dci
-
 BASLUS-21503GODHD000 and up inside the save folder
 = BASLUS-21503GODHD000 et suivants dans le dossier de sauvegarde
 
@@ -76598,9 +76595,6 @@ Mixes
 
 Two-player games
 = Jeux à deux
-
-Minigames
-= Mini-jeux
 
 Microgames
 = Micro-jeux

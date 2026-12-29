@@ -75732,9 +75732,6 @@ VR
 Midas's Testament
 = Midas's Testament
 
-<save>.vms or .dci
-= <kayıt>.vms veya .dci
-
 BASLUS-21503GODHD000 and up inside the save folder
 = Kayıt klasöründeki BASLUS-21503GODHD000 ve sonrası
 
@@ -76598,9 +76595,6 @@ Mixes
 
 Two-player games
 = İki kişilik oyunlar
-
-Minigames
-= Mini oyunlar
 
 Microgames
 = Mikro oyunlar
