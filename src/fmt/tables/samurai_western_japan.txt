@@ -1,0 +1,27 @@
+!kind|Samurai Western save
+!size|10c8
+!is|4|06000000
+!is|9|ff0100
+!signed|u32|u8|4|10c8|0
+Weapons>Torakaton|510|u8?1
+Weapons>Makiwoari|511|u8?1
+Weapons>Hyokki Yoko|512|u8?1
+Weapons>Metsu Ryuoto|513|u8?1
+Weapons>Nodachi|514|u8?1
+Weapons>Gekokujo|515|u8?1
+Weapons>Trident|516|u8?1
+Weapons>Amatsuyu|517|u8?1
+Weapons>Hadarayuki|518|u8?1
+Weapons>Oni Dankon|519|u8?1
+Weapons>Daihan'nya|51a|u8?1
+Weapons>Akitsu|51b|u8?1
+Weapons>Scissor 61|51c|u8?1
+Weapons>Shibuki|51d|u8?1
+Weapons>Hyokka Ryoran|51e|u8?1
+Weapons>Sobusho|51f|u8?1
+Weapons>Shinbutsu-goshiue|520|u8?1
+Weapons>Scythe|521|u8?1
+Weapons>Murasame|522|u8?1
+Weapons>Un'en|523|u8?1
+Weapons>Tokefuji|524|u8?1
+Weapons>Jumangoku|525|u8?1

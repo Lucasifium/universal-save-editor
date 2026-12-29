@@ -78770,6 +78770,233 @@ Gold rings
 13
 = 13
 
+A .vms or .dci file from a Dreamcast memory card. Seteks, magic rings and character attributes of every save on it.
+= Dreamcast 記憶卡上的 .vms 或 .dci 檔案。其中每個存檔的塞特克、魔法戒指與角色屬性。
+
+A .vms or .dci file of a championship save from a Dreamcast memory card. Strength, stamina, dexterity and experience of every boxer (1,000 at most), with the prize money shown.
+= Dreamcast 記憶卡上錦標賽存檔的 .vms 或 .dci 檔案。每名拳擊手的力量、耐力、敏捷與經驗（最多 1,000），並顯示獎金。
+
+A decrypted SAVEDATA from Checkpoint or JKSM. Each puzzle's state with its points, errors and time, and the difficulty, background and music of every save slot.
+= 用 Checkpoint 或 JKSM 解密的 SAVEDATA。每個謎題的狀態及其點數、失誤與時間，以及每個存檔槽的難度、背景和音樂。
+
+A decrypted savedata.bin from Checkpoint or JKSM. Coins, jewels, hearts, items and enhancements.
+= 用 Checkpoint 或 JKSM 解密的 savedata.bin。金幣、寶石、愛心、道具與強化。
+
+Awesomeness level
+= 厲害等級
+
+Background
+= 背景
+
+Boxers
+= 拳擊手
+
+Bronze cups
+= 銅杯
+
+CampaignSave0 (or a DLC campaign save) from the game's save folder. Whether each level is done and its stars, with the best score shown. Close the emulator first.
+= 遊戲存檔資料夾中的 CampaignSave0（或 DLC 戰役存檔）。每個關卡是否完成及其星星，並顯示最高分。請先關閉模擬器。
+
+CampaignSave0 (title id 01009B900401E000)
+= CampaignSave0（遊戲 ID 01009B900401E000）
+
+Championship
+= 錦標賽
+
+Diamond cups
+= 鑽石杯
+
+EV Attack
+= 努力值 攻擊
+
+EV Defense
+= 努力值 防禦
+
+EV HP
+= 努力值 HP
+
+EV Special
+= 努力值 特殊
+
+EV Speed
+= 努力值 速度
+
+Errors
+= 失誤
+
+Escalation Battle level
+= 升級關卡等級
+
+Game screen: Beli and the quantity of every coin you own
+= 遊戲介面：貝利與擁有的每種硬幣數量
+
+Game screen: bolts, weapons with their ammo, gadgets and gold bolts of Ratchet & Clank. Going Commando and Up Your Arsenal saves open on their own screens
+= 遊戲介面：《拉捷特與克拉克》的螺栓、武器與彈藥、道具和金螺栓。Going Commando 與 Up Your Arsenal 的存檔在各自的介面開啟
+
+Game screen: coins, jewels, hearts, items and enhancements
+= 遊戲介面：金幣、寶石、愛心、道具與強化
+
+Game screen: each Pokémon's level, with PM Tickets, battery charges and ingredients shown. Decrypted and encrypted again on save
+= 遊戲介面：每隻寶可夢的等級，並顯示PM券、電池電量和食材。儲存時解密並重新加密
+
+Game screen: each character's level, HP, MP and six stats, with the play time and place shown
+= 遊戲介面：每個角色的等級、HP、MP和六項能力，並顯示遊戲時間與地點
+
+Game screen: lives and the level reached in each save slot, with lums and cages shown
+= 遊戲介面：每個存檔槽的生命數與到達的關卡，並顯示光精靈與籠子
+
+Game screen: seteks, magic rings and character attributes of every save on the card
+= 遊戲介面：記憶卡上每個存檔的塞特克、魔法戒指與角色屬性
+
+Game screen: strength, stamina, dexterity and experience of every boxer, with the prize money shown
+= 遊戲介面：每名拳擊手的力量、耐力、敏捷與經驗，並顯示獎金
+
+Game screen: the Pokémon in the game's boxes, with level, moves, EVs, IVs and friendship
+= 遊戲介面：遊戲盒子中的寶可夢，含等級、招式、努力值、個體值與親密度
+
+Game screen: the state, points, errors and time of every puzzle, and each slot's difficulty, background and music
+= 遊戲介面：每個謎題的狀態、點數、失誤與時間，以及每個槽位的難度、背景和音樂
+
+Game screen: whether each level is done and its stars, with the best score shown
+= 遊戲介面：每個關卡是否完成及其星星，並顯示最高分
+
+Game screen: which levels are done and which Teensies are freed, with lums and cups shown
+= 遊戲介面：哪些關卡已完成、哪些Teensy已救出，並顯示光精靈與獎盃
+
+Game screen: which puzzles are solved, with gold, extra hearts and mistakes shown
+= 遊戲介面：哪些謎題已解開，並顯示金幣、額外愛心與錯誤次數
+
+Gold Bolts
+= 金螺栓
+
+IV Attack
+= 個體值 攻擊
+
+IV Defense
+= 個體值 防禦
+
+IV Special
+= 個體值 特殊
+
+IV Speed
+= 個體值 速度
+
+Jewels
+= 寶石
+
+Lums
+= 光精靈
+
+Mistakes
+= 錯誤次數
+
+Nanotech
+= 奈米科技
+
+PM Tickets
+= PM券
+
+RC1_SAVEDATA_1.bin and the like, taken off the console with VitaShell or from Vita3K. Bolts, weapons with their ammo, gadgets and gold bolts. Going Commando and Up Your Arsenal saves of the collection open on their own screens.
+= 用 VitaShell 從主機取出或來自 Vita3K 的 RC1_SAVEDATA_1.bin 等檔案。螺栓、武器與彈藥、道具和金螺栓。合集中 Going Commando 與 Up Your Arsenal 的存檔在各自的介面開啟。
+
+RC1_SAVEDATA_1.bin and up
+= RC1_SAVEDATA_1.bin 及之後
+
+RaymanSave_0.bin, taken off the console with VitaShell or from Vita3K. Which levels are done and which Teensies are freed in each, with the lums and cups shown. Close the emulator first.
+= 用 VitaShell 從主機取出或來自 Vita3K 的 RaymanSave_0.bin。哪些關卡已完成、每關救出了哪些Teensy，並顯示光精靈與獎盃。請先關閉模擬器。
+
+Room for Pokémon
+= 寶可夢空位
+
+Room for Power Stones
+= 能量石空位
+
+Slot 1: puzzles
+= 槽位1：謎題
+
+Slot 1: skill puzzles
+= 槽位1：技巧謎題
+
+Slot 2: puzzles
+= 槽位2：謎題
+
+Slot 2: skill puzzles
+= 槽位2：技巧謎題
+
+Slot 3: puzzles
+= 槽位3：謎題
+
+Slot 3: skill puzzles
+= 槽位3：技巧謎題
+
+SlotData0 (title id 010089C00DA6A000)
+= SlotData0（遊戲 ID 010089C00DA6A000）
+
+SlotData0 from the game's save folder. Beli and every coin you already own. Close the emulator first.
+= 遊戲存檔資料夾中的 SlotData0。貝利與已擁有的每種硬幣。請先關閉模擬器。
+
+Teensies freed
+= 救出的Teensy
+
+Teensy 1
+= Teensy 1
+
+Teensy 10
+= Teensy 10
+
+Teensy 2
+= Teensy 2
+
+Teensy 3
+= Teensy 3
+
+Teensy 4
+= Teensy 4
+
+Teensy 5
+= Teensy 5
+
+Teensy 6
+= Teensy 6
+
+Teensy 7
+= Teensy 7
+
+Teensy 8
+= Teensy 8
+
+Teensy 9
+= Teensy 9
+
+The .fla or .srm file of the game from the emulator's save folder. The Pokémon kept in the game's boxes: level, moves, EVs, IVs and friendship. Close the emulator first.
+= 模擬器存檔資料夾中該遊戲的 .fla 或 .srm 檔案。遊戲盒子中的寶可夢：等級、招式、努力值、個體值與親密度。請先關閉模擬器。
+
+The .sav or .srm file of the game from the emulator's save folder. Lives and the level reached in each save slot, with the lums and cages found. Close the emulator first.
+= 模擬器存檔資料夾中該遊戲的 .sav 或 .srm 檔案。每個存檔槽的生命數與到達的關卡，以及找到的光精靈與籠子。請先關閉模擬器。
+
+The user file from the game's save folder. Each Pokémon's level (100 at most), with PM Tickets, battery charges and ingredients shown. Decrypted and encrypted again on save. Close the emulator first.
+= 遊戲存檔資料夾中的 user 檔案。每隻寶可夢的等級（最多 100），並顯示PM券、電池電量和食材。儲存時解密並重新加密。請先關閉模擬器。
+
+ninokuni.sav or ninokuni01.sav from the game's save folder. Each character's level, HP, MP and six stats. Close the emulator first.
+= 遊戲存檔資料夾中的 ninokuni.sav 或 ninokuni01.sav。每個角色的等級、HP、MP和六項能力。請先關閉模擬器。
+
+ninokuni.sav, ninokuni01.sav, … (title id 0100E5600D446000)
+= ninokuni.sav, ninokuni01.sav, …（遊戲 ID 0100E5600D446000）
+
+saveData (title id 010043B00E1CE000)
+= saveData（遊戲 ID 010043B00E1CE000）
+
+saveData from the game's save folder. Which puzzles are solved, with your gold, extra hearts and mistakes shown. Close the emulator first.
+= 遊戲存檔資料夾中的 saveData。哪些謎題已解開，並顯示金幣、額外愛心與錯誤次數。請先關閉模擬器。
+
+slot-000.sav (title id 01005FF002E2A000)
+= slot-000.sav（遊戲 ID 01005FF002E2A000）
+
+slot-000.sav from the game's save folder. Which levels are done and which Teensies are freed in each, with the lums and cups shown. Close the emulator first.
+= 遊戲存檔資料夾中的 slot-000.sav。哪些關卡已完成、每關救出了哪些Teensy，並顯示光精靈與獎盃。請先關閉模擬器。
+
+user (title id 01005D100807A000)
+= user（遊戲 ID 01005D100807A000）
 Game screen: credits and sorties
 = 遊戲畫面：資金和出擊次數
 
@@ -82156,6 +82383,66 @@ Game screen: score, who has each item, and the events that gave points
 
 save<NNN>.dsv from the game's own save folder. Items, and the state of the story under the names the game uses. Close the game first.
 = 遊戲存檔資料夾中的 save<NNN>.dsv。物品，以及以遊戲內部名稱列出的劇情狀態。請先關閉遊戲。
+
+.300 rifle rounds
+= .300步槍彈
+
+A .dsc file from the game's Save folder. The ammo you carry. Close the game first.
+= 來自遊戲 Save 資料夾的 .dsc 檔案。你攜帶的彈藥。請先關閉遊戲。
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change Macca, the party's HP, MP and stats, items, and ammo.
+= PlayStation 2 存檔，可以在記憶卡中，也可以是單獨匯出的檔案。可以修改：魔貨、隊伍的HP、MP和屬性、物品、彈藥。
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change Raidou's HP and MAG, and the HP and MP of his demons.
+= PlayStation 2 存檔，可以在記憶卡中，也可以是單獨匯出的檔案。可以修改：雷道的HP和MAG、仲魔的HP和MP。
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change weapons and accessories.
+= PlayStation 2 存檔，可以在記憶卡中，也可以是單獨匯出的檔案。可以修改：武器、飾品。
+
+A picture (.jpg) from saveGame\\profile.<name> in the game's folder, with the save inside. Health and ammo. Close the game first.
+= 遊戲資料夾內 saveGame\\profile.<name> 中的圖片（.jpg），存檔就在其中。生命值和彈藥。請先關閉遊戲。
+
+AK ammo
+= AK彈藥
+
+Game screen: Macca, the party's HP, MP and stats, items, and ammo
+= 遊戲畫面：魔貨、隊伍的HP、MP和屬性、物品、彈藥
+
+Game screen: Raidou's HP and MAG, and the HP and MP of his demons
+= 遊戲畫面：雷道的HP和MAG、仲魔的HP和MP
+
+Game screen: weapons and accessories
+= 遊戲畫面：武器、飾品
+
+Large health kits
+= 大型急救包
+
+Laser cartridges
+= 雷射彈匣
+
+Max MAG
+= 最大MAG
+
+Medium health kits
+= 中型急救包
+
+Raidou
+= 雷道
+
+Rat drones
+= 老鼠無人機
+
+Small health kits
+= 小型急救包
+
+Thunder ammo
+= Thunder彈藥
+
+save_<date>.save from TYPHOON\\USERS\\<name>\\SAVES in the game's folder. The ammo you carry. Close the game first.
+= 遊戲資料夾內 TYPHOON\\USERS\\<name>\\SAVES 中的 save_<date>.save。你攜帶的彈藥。請先關閉遊戲。
+
+Demon {0}
+= 仲魔 {0}
 Game screen: the ghosts you have met and the key items you hold
 = 遊戲畫面：遇到過的幽靈和持有的關鍵物品
 

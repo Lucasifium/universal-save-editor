@@ -1,0 +1,20 @@
+name = "Ready 2 Rumble Boxing (Dreamcast)"
+tab = "Boxers"
+accent = [200, 40, 40]
+kind = "Ready 2 Rumble Boxing save"
+markers = ["/Boxers"]
+subtitle = "A .vms or .dci file of a championship save from a Dreamcast memory card. Strength, stamina, dexterity and experience of every boxer (1,000 at most), with the prize money shown."
+tiles = [
+    ["Money", "/Championship/Money"],
+]
+
+[[sections]]
+title = "Championship"
+rows = [
+    ["Money", "/Championship/Money"],
+]
+
+[[tables]]
+title = "Boxers"
+path = "/Boxers"
+cols = [["Strength", "/Strength"], ["Stamina", "/Stamina"], ["Dexterity", "/Dexterity"], ["Experience", "/Experience"]]

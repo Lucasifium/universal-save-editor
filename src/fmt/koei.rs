@@ -43,6 +43,7 @@ const DW8_INNER: u32 = 0x1310_0200;
 pub const KIND_DW8: &str = "Dynasty Warriors 8: Xtreme Legends save";
 pub const KIND_PW3: &str = "One Piece: Pirate Warriors 3 save";
 pub const KIND_PW4: &str = "One Piece: Pirate Warriors 4 save";
+pub const KIND_PW4_NX: &str = "One Piece: Pirate Warriors 4 (Switch) save";
 pub const KIND_P5S: &str = "Persona 5 Strikers save";
 
 fn word_sum(d: &[u8]) -> u16 {
@@ -133,6 +134,15 @@ fn p5s_state(raw: &[u8]) -> Option<u32> {
 // ---- Pirate Warriors 4 object blocks
 const PW4_PROFILE: (usize, usize) = (0x6B3C, 0x106DC);
 const PW4_COINS: (usize, usize) = (0xB8908, 0x19480);
+/// The Switch keeps the save as it is, and starts it this much further in.
+const PW4_NX_SIZE: usize = 0x27101C;
+const PW4_NX_LESS: usize = 0x5FC;
+
+/// Where the profile and the coins are in the plain save of this length.
+fn pw4_blocks(len: usize) -> [(usize, usize); 2] {
+    let less = if len == PW4_NX_SIZE { PW4_NX_LESS } else { 0 };
+    [PW4_PROFILE, PW4_COINS].map(|(head, size)| (head - less, size))
+}
 const PW4_COIN_STRIDE: usize = 0x30;
 const PW4_COIN_COUNT: usize = 400;
 
@@ -145,7 +155,7 @@ fn pw4_sum(d: &[u8], (head, size): (usize, usize)) -> u32 {
 }
 
 fn pw4_fix(d: &mut Vec<u8>) {
-    for blk in [PW4_PROFILE, PW4_COINS] {
+    for blk in pw4_blocks(d.len()) {
         if d.len() >= blk.0 + blk.1 {
             let c = pw4_sum(d, blk);
             d[blk.0..blk.0 + 4].copy_from_slice(&c.to_le_bytes());
@@ -237,7 +247,7 @@ pub fn pack(w: &Wrap, plain: &[u8]) -> Result<Vec<u8>, String> {
 pub fn looks(d: &[u8]) -> bool {
     (d.len() == PW3_SIZE - 4 && d.starts_with(b"ONE PIECE: PIRATE WARRIORS 3\0"))
         || ([DW8_PLAIN, DW8_VITA].contains(&d.len()) && (d.starts_with(&[0xf0, 0x02, 0x10, 0x13, 0x09]) || d.starts_with(&[0xf0, 0x27, 0x02, 0x19, 0x09])))
-        || (d.len() == PW4_SIZE - 4 && pw4_block_ok(d, PW4_PROFILE) && pw4_block_ok(d, PW4_COINS))
+        || ([PW4_SIZE - 4, PW4_NX_SIZE].contains(&d.len()) && pw4_blocks(d.len()).iter().all(|b| le32_or_0(d, b.0 + 4) != 0 && pw4_block_ok(d, *b)))
         || (d.len() == P5S_SIZE && d.starts_with(&[0x00, 0x20, 0x01, 0x20]) && d[d.len() - 4] == byte_sum(&d[..d.len() - 4]))
 }
 
@@ -300,16 +310,18 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
         return Ok(b.finish(KIND_PW3, Checksum::None).with_note(crate::i18n::tr("Each character's health, attack, defence, special bars and skill slots (a level-up may reset the stats).")));
     }
-    if d.len() == PW4_SIZE - 4 {
-        b.ranged(&["Beli"], PW4_PROFILE.0 + 0x80 + 4, Kind::U32, 0, 999_999_999);
-        let body = PW4_COINS.0 + 0x80;
+    if d.len() == PW4_SIZE - 4 || d.len() == PW4_NX_SIZE {
+        let [profile, coins] = pw4_blocks(d.len());
+        b.ranged(&["Beli"], profile.0 + 0x80 + 4, Kind::U32, 0, 999_999_999);
+        let body = coins.0 + 0x80;
         for id in 0..PW4_COIN_COUNT {
             let at = body + id * PW4_COIN_STRIDE;
             if le32_or_0(d, at) != 0 && d[at + 12] & 1 != 0 {
                 b.ranged(&["Coins (quantity by coin id)", &format!("Coin {id:03}")], at + 8, Kind::U32, 0, 999);
             }
         }
-        return Ok(b.finish(KIND_PW4, Checksum::Custom(pw4_fix)).with_note(crate::i18n::tr("Beli and the quantity of every coin you already own (by coin id). The object checksums are updated when you save.")));
+        let kind = if d.len() == PW4_NX_SIZE { KIND_PW4_NX } else { KIND_PW4 };
+        return Ok(b.finish(kind, Checksum::Custom(pw4_fix)).with_note(crate::i18n::tr("Beli and the quantity of every coin you already own (by coin id). The object checksums are updated when you save.")));
     }
     if d.len() == P5S_SIZE {
         return super::p5s::parse(d);
