@@ -31,6 +31,8 @@ pub const CONTRACTS: &str = "Sniper Ghost Warrior Contracts progress";
 pub const CONTRACTS2: &str = "Sniper Ghost Warrior Contracts 2 progress";
 pub const MISSION: &str = "Sniper Ghost Warrior Contracts mission";
 
+pub const APORIA: &str = "Aporia save";
+
 pub const TRAILER: usize = 64;
 pub const BROKEN: &str = "the sizes in the last 64 bytes no longer fit the data";
 /// The set number that says the real one follows as a u16.
@@ -526,7 +528,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let screen = Screen::new(doc);
     let root = screen.doc.root();
     let find = |path| screen.doc.path(root, path);
-    if let Some(global) = find("GlobalData/Weapons") {
+    if let Some(vial) = find("GameTokens/GlobalTokens").and_then(|t| token(&screen.doc, t, VIAL)) {
+        aporia(screen, vial)
+    } else if let Some(global) = find("GlobalData/Weapons") {
         progress(screen, global)
     } else if let Some(ammo) = find("SlimSave/Player/Inventory/Ammo") {
         mission(screen, ammo)
@@ -536,6 +540,27 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         None
     }
     .ok_or_else(|| "nothing here has a screen".into())
+}
+
+// ---------------------------------------------------------------- Aporia: Beyond the Valley
+
+/// What is left in the vial, out of 100.
+const VIAL: &str = "AporiaVariables.Usables.VialJuiceLevel";
+const FLOWERS: &str = "AporiaVariables.TimeSystem.TotalFlowersPickedUp";
+
+fn token(doc: &Doc, tokens: usize, name: &str) -> Option<usize> {
+    doc.children(tokens).into_iter().find(|&n| doc.word(n, "name") == Some(name))
+}
+
+/// The game keeps everything of its own among the named values of the engine.
+fn aporia(mut s: Screen, vial: usize) -> Option<TreeDoc> {
+    let mut me = Map::new();
+    s.put(&mut me, "/Player", "Energy", (vial, "v"), Kind::Real, 100.0);
+    let flowers = s.doc.path(s.doc.root(), "GameTokens/GlobalTokens").and_then(|t| token(&s.doc, t, FLOWERS));
+    if let Some(n) = flowers {
+        me.insert("Flowers".into(), plain(s.doc.number(n, "v")));
+    }
+    me.contains_key("Energy").then(|| s.finish(json!({"Player": me}), APORIA))
 }
 
 /// A code of the game with its words set apart. Short forms such as EMP keep their capitals.
@@ -1080,6 +1105,27 @@ mod tests {
             }
             assert_eq!(*parse(&again.to_bytes().unwrap()).unwrap().view, expected);
         }
+    }
+
+    #[test]
+    fn the_vial_of_aporia_is_filled() {
+        let d = build(
+            &[
+                ("Token", 0, 0, &[("name", 0, &[0, 0]), ("tag", 21, &[]), ("v", 9, &[95])]),
+                ("Token", 0, 0, &[("name", 0, &[1, 0]), ("tag", 20, &[]), ("v", 24, &[])]),
+                ("GlobalTokens", 2, 0, &[]),
+                ("GameTokens", 1, 0, &[]),
+                ("SaveGame", 1, 0, &[]),
+            ],
+            &[VIAL, FLOWERS],
+            false,
+        );
+        let mut t = parse(&d).unwrap();
+        assert_eq!(t.kind_name, APORIA);
+        assert_eq!(t.view, json!({"Player": {"Energy": 95, "Flowers": 5}}));
+        t.set("/Player/Energy", 100.into()).unwrap();
+        assert_eq!(parse(&t.to_bytes().unwrap()).unwrap().view["Player"], json!({"Energy": 100, "Flowers": 5}));
+        crate::edit_fuzz::edits_hold("aporia", &d, 30);
     }
 
     #[test]

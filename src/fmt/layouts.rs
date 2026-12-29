@@ -213,6 +213,12 @@ pub(super) fn value(b: &mut Builder, slot: Option<&str>, path: &str, at: usize, 
         return Ok(());
     }
     if ty == "i32/10" {
+        if limits == "-" {
+            if let Some(v) = super::fields::read(b.d, at, Kind::TenthsI32, b.big_endian) {
+                b.info(&p, v);
+            }
+            return Ok(());
+        }
         b.field(&p, at, Kind::TenthsI32);
         return Ok(());
     }
@@ -230,7 +236,7 @@ pub(super) fn value(b: &mut Builder, slot: Option<&str>, path: &str, at: usize, 
     };
     if limits == "-" {
         if let Some(v) = super::fields::read(b.d, at, kind, b.big_endian) {
-            b.info(&p, v);
+            b.info(&p, v.as_i64().map_or(v, |n| (n + add).into()));
         }
         return Ok(());
     }

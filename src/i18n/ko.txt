@@ -73683,6 +73683,108 @@ Game screen: the results of every level, skills, scrolls and statistics
 Game screen: vehicles, leagues, the jukebox and online points
 = 게임 화면: 차량, 리그, 주크박스, 온라인 점수
 
+Zorkins
+= 조킨
+
+Wumpa Fruit
+= 움파 열매
+
+N. Verted completed
+= N. Verted 완료
+
+Flashback tape
+= 플래시백 테이프
+
+N. Sanely Perfect Relic
+= N. Sanely Perfect 유물
+
+Time trial relic
+= 타임 트라이얼 유물
+
+All crates
+= 모든 상자
+
+Three deaths or fewer
+= 사망 3회 이하
+
+Hidden gem
+= 숨겨진 보석
+
+N. Verted gems
+= N. Verted 보석
+
+Blue helidium
+= 파란 헬리듐
+
+Weapon modules
+= 무기 모듈
+
+Upgrades (0 to 2)
+= 강화 (0~2)
+
+Statements
+= 진술서
+
+Potions and grenades
+= 물약과 수류탄
+
+Honest
+= 정직
+
+Charitable
+= 자비
+
+Funny
+= 유머
+
+Curious
+= 호기심
+
+PlayerSaveSlot files from %LOCALAPPDATA%\CrashBandicoot4\Saved\SaveGames. Lives and Wumpa Fruit, the skins, and the gems and relics of every level played. Close the game first.
+= %LOCALAPPDATA%\CrashBandicoot4\Saved\SaveGames의 PlayerSaveSlot 파일입니다. 목숨과 움파 열매, 스킨, 플레이한 레벨별 보석과 유물이 있습니다. 먼저 게임을 종료하세요.
+
+The .sav files in %LOCALAPPDATA%\O2\Saved\SaveGames. Zorkins and helidium, plants and finds, the level of weapon modules, and skills. Close the game first.
+= %LOCALAPPDATA%\O2\Saved\SaveGames의 .sav 파일입니다. 조킨과 헬리듐, 식물과 습득물, 무기 모듈 레벨, 기술이 있습니다. 먼저 게임을 종료하세요.
+
+game.sav from steamapps\common\Troubleshooter\Release\bin\saves. The company's money, statements, crafting materials and combat supplies. Close the game first.
+= steamapps\common\Troubleshooter\Release\bin\saves의 game.sav입니다. 회사의 돈, 진술서, 제작 재료, 전투 소모품이 있습니다. 먼저 게임을 종료하세요.
+
+SaveGame files from Documents\My Games\Bates\Saved\SaveGames. The traits of the eight friends and how they feel about each other. Close the game first.
+= Documents\My Games\Bates\Saved\SaveGames의 SaveGame 파일입니다. 여덟 친구의 성격과 서로에 대한 감정이 있습니다. 먼저 게임을 종료하세요.
+
+Game screen: lives, Wumpa Fruit, the skins, and the gems, relics, tapes and deaths of every level
+= 게임 화면: 목숨, 움파 열매, 스킨, 레벨별 보석, 유물, 테이프, 사망 횟수
+
+Game screen: zorkins, helidium, plants and finds, weapon module upgrades, skills and health
+= 게임 화면: 조킨, 헬리듐, 식물과 습득물, 무기 모듈 강화, 기술, 체력
+
+Game screen: money, statements, crafting materials, potions and grenades
+= 게임 화면: 돈, 진술서, 제작 재료, 물약, 수류탄
+
+Game screen: the traits of the eight friends and how they feel about each other
+= 게임 화면: 여덟 친구의 성격과 서로에 대한 감정
+
+40% of the Wumpa Fruit
+= 움파 열매 40%
+
+60% of the Wumpa Fruit
+= 움파 열매 60%
+
+80% of the Wumpa Fruit
+= 움파 열매 80%
+
+Mike
+= Mike
+
+Jessica
+= Jessica
+
+Emily
+= Emily
+
+Josh
+= Josh
+
 Game screen: the gold on each tile of your dungeon
 = 게임 화면: 던전의 각 칸에 있는 금화
 
@@ -76609,3 +76711,108 @@ Chakra
 
 Max chakra
 = 최대 차크라
+
+Keen
+= Keen
+
+Wet suit
+= 잠수복
+
+Ship parts
+= 우주선 부품
+
+Vacuum cleaner
+= 진공청소기
+
+Joystick
+= 조이스틱
+
+Pogo stick
+= 스카이콩콩
+
+Vulcan rounds
+= 발칸 탄약
+
+Missiles and bombs
+= 미사일과 폭탄
+
+Robot hand
+= 로봇 손
+
+Axis units
+= 추축국 부대
+
+Allied units
+= 연합국 부대
+
+Skipper
+= 함장
+
+Torpedoes
+= 어뢰
+
+Forward torpedoes
+= 함수 어뢰
+
+Aft torpedoes
+= 함미 어뢰
+
+Loaded forward tubes
+= 장전된 함수 발사관
+
+Loaded aft tubes
+= 장전된 함미 발사관
+
+Mystic
+= 신비
+
+Max vitality
+= 최대 활력
+
+Game screen: lives, ammo, score, ship parts and finished levels
+= 게임 화면: 생명, 탄약, 점수, 우주선 부품, 완료한 레벨
+
+Game screen: lives, ammo, score, wet suit and finished levels
+= 게임 화면: 생명, 탄약, 점수, 잠수복, 완료한 레벨
+
+Game screen: attributes, skills, vitality, mana and skill points
+= 게임 화면: 능력치, 기술, 활력, 마나, 기술 포인트
+
+Game screen: health, firepower and items
+= 게임 화면: 체력, 화력, 아이템
+
+Game screen: a pilot's money
+= 게임 화면: 조종사의 돈
+
+Game screen: rank and medals
+= 게임 화면: 계급과 훈장
+
+Game screen: attributes, gold, potions, arrows and magic cubes
+= 게임 화면: 능력치, 골드, 포션, 화살, 마법 큐브
+
+Game screen: torpedoes and loaded tubes
+= 게임 화면: 어뢰와 장전된 발사관
+
+Game screen: attributes, health and magic
+= 게임 화면: 능력치, 체력, 마력
+
+Game screen: health, armor, weapons, ammunition, scrolls and potions
+= 게임 화면: 체력, 방어구, 무기, 탄약, 두루마리, 포션
+
+Game screen: energy, shields, lives, weapons and missiles
+= 게임 화면: 에너지, 보호막, 생명, 무기, 미사일
+
+Game screen: credits and reputation
+= 게임 화면: 크레딧과 평판
+
+Game screen: the attributes of the Avatar and companions
+= 게임 화면: 아바타와 동료의 능력치
+
+Game screen: ammunition, medicine and armor plates
+= 게임 화면: 탄약, 약, 장갑판
+
+Game screen: the strength of every unit
+= 게임 화면: 모든 부대의 병력
+
+Game screen: the energy of the vial
+= 게임 화면: 유리병의 에너지

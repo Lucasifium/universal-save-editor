@@ -1,0 +1,37 @@
+Hero>Level|14d|i32|-
+Hero>Score|151|i32|0..99999999
+Hero>Health|155|i32|1..200
+Hero>Armor|15d|i32|0..300
+Weapons>Fist|41|i32|0..1
+Weapons>Dagger|45|i32|0..1
+Weapons>Short sword|49|i32|0..1
+Weapons>Morningstar|4d|i32|0..1
+Weapons>Broadsword|51|i32|0..1
+Weapons>Battle axe|55|i32|0..1
+Weapons>Bow|59|i32|0..1
+Weapons>Pike axe|5d|i32|0..1
+Weapons>Two-handed sword|61|i32|0..1
+Weapons>Halberd|65|i32|0..1
+Ammunition>Fist|69|i32|0..100
+Ammunition>Dagger|6d|i32|0..100
+Ammunition>Short sword|71|i32|0..100
+Ammunition>Morningstar|75|i32|0..100
+Ammunition>Broadsword|79|i32|0..100
+Ammunition>Battle axe|7d|i32|0..100
+Ammunition>Bow|81|i32|0..100
+Ammunition>Pike axe|85|i32|0..100
+Ammunition>Two-handed sword|89|i32|0..100
+Ammunition>Halberd|8d|i32|0..100
+Scrolls>Scare|91|i32|0..10
+Scrolls>Night vision|95|i32|0..10
+Scrolls>Freeze|99|i32|0..10
+Scrolls>Magic arrow|9d|i32|0..10
+Scrolls>Open door|a1|i32|0..10
+Scrolls>Fly|a5|i32|0..10
+Scrolls>Fireball|a9|i32|0..10
+Scrolls>Nuke|ad|i32|0..10
+Potions>Health|139|i32|0..10
+Potions>Strength|13d|i32|0..10
+Potions>Cure poison|141|i32|0..10
+Potions>Resist fire|145|i32|0..10
+Potions>Invisibility|149|i32|0..10

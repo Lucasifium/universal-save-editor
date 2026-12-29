@@ -1,0 +1,37 @@
+name = "Star Wars: Rogue Squadron 3D"
+tab = "Pilot"
+accent = [200, 110, 40]
+kind = "Rogue Squadron 3D pilot"
+markers = ["/Pilot"]
+subtitle = '''Close the game first.'''
+
+[[sections]]
+title = "Pilot"
+rows = [
+    ["Name", "/Pilot/Name"],
+    ["Rank", "/Pilot/Rank"],
+]
+
+[[sections]]
+title = "Medals"
+rows = [
+    ["Mission 1", "/Medals/Mission 1"],
+    ["Mission 2", "/Medals/Mission 2"],
+    ["Mission 3", "/Medals/Mission 3"],
+    ["Mission 4", "/Medals/Mission 4"],
+    ["Mission 5", "/Medals/Mission 5"],
+    ["Mission 6", "/Medals/Mission 6"],
+    ["Mission 7", "/Medals/Mission 7"],
+    ["Mission 8", "/Medals/Mission 8"],
+    ["Mission 9", "/Medals/Mission 9"],
+    ["Mission 10", "/Medals/Mission 10"],
+    ["Mission 11", "/Medals/Mission 11"],
+    ["Mission 12", "/Medals/Mission 12"],
+    ["Mission 13", "/Medals/Mission 13"],
+    ["Mission 14", "/Medals/Mission 14"],
+    ["Mission 15", "/Medals/Mission 15"],
+    ["Mission 16", "/Medals/Mission 16"],
+    ["Mission 17", "/Medals/Mission 17"],
+    ["Mission 18", "/Medals/Mission 18"],
+    ["Mission 19", "/Medals/Mission 19"],
+]

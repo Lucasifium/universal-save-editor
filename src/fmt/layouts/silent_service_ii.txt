@@ -1,0 +1,13 @@
+Boat>Skipper|1a|t16
+Torpedoes>Forward torpedoes|128|u16|0..99
+Torpedoes>Aft torpedoes|12e|u16|0..99
+Loaded forward tubes>Tube 1|5f8|u16|0..1
+Loaded forward tubes>Tube 2|5fa|u16|0..1
+Loaded forward tubes>Tube 3|5fc|u16|0..1
+Loaded forward tubes>Tube 4|5fe|u16|0..1
+Loaded forward tubes>Tube 5|600|u16|0..1
+Loaded forward tubes>Tube 6|602|u16|0..1
+Loaded aft tubes>Tube 1|604|u16|0..1
+Loaded aft tubes>Tube 2|606|u16|0..1
+Loaded aft tubes>Tube 3|608|u16|0..1
+Loaded aft tubes>Tube 4|60a|u16|0..1

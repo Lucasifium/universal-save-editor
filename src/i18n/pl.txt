@@ -73717,6 +73717,108 @@ Game screen: the results of every level, skills, scrolls and statistics
 Game screen: vehicles, leagues, the jukebox and online points
 = Ekran gry: pojazdy, ligi, szafa grająca i punkty online
 
+Zorkins
+= Zorkiny
+
+Wumpa Fruit
+= Owoce Wumpa
+
+N. Verted completed
+= Ukończony N. Verted
+
+Flashback tape
+= Taśma ze wspomnieniem
+
+N. Sanely Perfect Relic
+= Relikt N. Sanely Perfect
+
+Time trial relic
+= Relikt za próbę czasową
+
+All crates
+= Wszystkie skrzynie
+
+Three deaths or fewer
+= Najwyżej trzy śmierci
+
+Hidden gem
+= Ukryty klejnot
+
+N. Verted gems
+= Klejnoty N. Verted
+
+Blue helidium
+= Niebieski helidium
+
+Weapon modules
+= Moduły broni
+
+Upgrades (0 to 2)
+= Ulepszenia (0 do 2)
+
+Statements
+= Oświadczenia
+
+Potions and grenades
+= Mikstury i granaty
+
+Honest
+= Uczciwość
+
+Charitable
+= Życzliwość
+
+Funny
+= Humor
+
+Curious
+= Ciekawość
+
+PlayerSaveSlot files from %LOCALAPPDATA%\CrashBandicoot4\Saved\SaveGames. Lives and Wumpa Fruit, the skins, and the gems and relics of every level played. Close the game first.
+= Pliki PlayerSaveSlot z %LOCALAPPDATA%\CrashBandicoot4\Saved\SaveGames. Życia i owoce Wumpa, skórki oraz klejnoty i relikty każdego rozegranego poziomu. Najpierw zamknij grę.
+
+The .sav files in %LOCALAPPDATA%\O2\Saved\SaveGames. Zorkins and helidium, plants and finds, the level of weapon modules, and skills. Close the game first.
+= Pliki .sav z %LOCALAPPDATA%\O2\Saved\SaveGames. Zorkiny i helidium, rośliny i znaleziska, poziom modułów broni oraz umiejętności. Najpierw zamknij grę.
+
+game.sav from steamapps\common\Troubleshooter\Release\bin\saves. The company's money, statements, crafting materials and combat supplies. Close the game first.
+= game.sav z steamapps\common\Troubleshooter\Release\bin\saves. Pieniądze, oświadczenia, materiały rzemieślnicze i zapasy bojowe firmy. Najpierw zamknij grę.
+
+SaveGame files from Documents\My Games\Bates\Saved\SaveGames. The traits of the eight friends and how they feel about each other. Close the game first.
+= Pliki SaveGame z Documents\My Games\Bates\Saved\SaveGames. Cechy ośmiorga przyjaciół i to, co do siebie czują. Najpierw zamknij grę.
+
+Game screen: lives, Wumpa Fruit, the skins, and the gems, relics, tapes and deaths of every level
+= Ekran gry: życia, owoce Wumpa, skórki oraz klejnoty, relikty, taśmy i śmierci na każdym poziomie
+
+Game screen: zorkins, helidium, plants and finds, weapon module upgrades, skills and health
+= Ekran gry: zorkiny, helidium, rośliny i znaleziska, ulepszenia modułów broni, umiejętności i zdrowie
+
+Game screen: money, statements, crafting materials, potions and grenades
+= Ekran gry: pieniądze, oświadczenia, materiały rzemieślnicze, mikstury i granaty
+
+Game screen: the traits of the eight friends and how they feel about each other
+= Ekran gry: cechy ośmiorga przyjaciół i to, co do siebie czują
+
+40% of the Wumpa Fruit
+= 40% owoców Wumpa
+
+60% of the Wumpa Fruit
+= 60% owoców Wumpa
+
+80% of the Wumpa Fruit
+= 80% owoców Wumpa
+
+Mike
+= Mike
+
+Jessica
+= Jessica
+
+Emily
+= Emily
+
+Josh
+= Josh
+
 Game screen: the gold on each tile of your dungeon
 = Ekran gry: złoto na każdym polu twojego lochu
 
@@ -76643,3 +76745,108 @@ Chakra
 
 Max chakra
 = Maks. czakra
+
+Keen
+= Keen
+
+Wet suit
+= Strój nurka
+
+Ship parts
+= Części statku
+
+Vacuum cleaner
+= Odkurzacz
+
+Joystick
+= Joystick
+
+Pogo stick
+= Pogo
+
+Vulcan rounds
+= Amunicja Vulcan
+
+Missiles and bombs
+= Rakiety i bomby
+
+Robot hand
+= Ręka robota
+
+Axis units
+= Jednostki Osi
+
+Allied units
+= Jednostki aliantów
+
+Skipper
+= Dowódca
+
+Torpedoes
+= Torpedy
+
+Forward torpedoes
+= Torpedy dziobowe
+
+Aft torpedoes
+= Torpedy rufowe
+
+Loaded forward tubes
+= Załadowane wyrzutnie dziobowe
+
+Loaded aft tubes
+= Załadowane wyrzutnie rufowe
+
+Mystic
+= Mistyka
+
+Max vitality
+= Maks. witalność
+
+Game screen: lives, ammo, score, ship parts and finished levels
+= Ekran gry: życia, amunicja, wynik, części statku i ukończone poziomy
+
+Game screen: lives, ammo, score, wet suit and finished levels
+= Ekran gry: życia, amunicja, wynik, strój nurka i ukończone poziomy
+
+Game screen: attributes, skills, vitality, mana and skill points
+= Ekran gry: atrybuty, umiejętności, witalność, mana i punkty umiejętności
+
+Game screen: health, firepower and items
+= Ekran gry: zdrowie, siła ognia i przedmioty
+
+Game screen: a pilot's money
+= Ekran gry: pieniądze pilota
+
+Game screen: rank and medals
+= Ekran gry: stopień i medale
+
+Game screen: attributes, gold, potions, arrows and magic cubes
+= Ekran gry: atrybuty, złoto, mikstury, strzały i magiczne kostki
+
+Game screen: torpedoes and loaded tubes
+= Ekran gry: torpedy i załadowane wyrzutnie
+
+Game screen: attributes, health and magic
+= Ekran gry: atrybuty, zdrowie i magia
+
+Game screen: health, armor, weapons, ammunition, scrolls and potions
+= Ekran gry: zdrowie, pancerz, bronie, amunicja, zwoje i mikstury
+
+Game screen: energy, shields, lives, weapons and missiles
+= Ekran gry: energia, tarcze, życia, bronie i rakiety
+
+Game screen: credits and reputation
+= Ekran gry: kredyty i reputacja
+
+Game screen: the attributes of the Avatar and companions
+= Ekran gry: atrybuty Avatara i towarzyszy
+
+Game screen: ammunition, medicine and armor plates
+= Ekran gry: amunicja, lekarstwa i płyty pancerza
+
+Game screen: the strength of every unit
+= Ekran gry: siła każdej jednostki
+
+Game screen: the energy of the vial
+= Ekran gry: energia fiolki

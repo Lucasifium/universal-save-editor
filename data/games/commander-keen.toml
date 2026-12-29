@@ -1,0 +1,34 @@
+name = "Commander Keen: Invasion of the Vorticons"
+tab = "Keen"
+accent = [70, 150, 90]
+kind = "Commander Keen save"
+markers = ["/Keen"]
+subtitle = '''Close the game first.'''
+
+[[sections]]
+title = "Keen"
+rows = [
+    ["Lives", "/Keen/Lives"],
+    ["Ammo", "/Keen/Ammo"],
+    ["Score", "/Keen/Score"],
+]
+
+[[sections]]
+title = "Ship parts"
+rows = [
+    ["Battery", "/Ship parts/Battery"],
+    ["Vacuum cleaner", "/Ship parts/Vacuum cleaner"],
+    ["Joystick", "/Ship parts/Joystick"],
+    ["Whiskey", "/Ship parts/Whiskey"],
+]
+
+[[sections]]
+title = "Items"
+rows = [
+    ["Pogo stick", "/Items/Pogo stick"],
+]
+
+[[lists]]
+title = "Finished levels"
+path = "/Finished levels"
+shape = "map"

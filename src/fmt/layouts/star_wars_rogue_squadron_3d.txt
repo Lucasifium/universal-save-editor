@@ -1,0 +1,23 @@
+@rank|0=Trainee|1=Cadet|2=Ensign|3=Officer|4=Lieutenant|5=Flight Leader|6=Captain|7=Squad Leader|8=Gold Leader|9=Major|10=Commander|11=Colonel|12=General|13=Line Admiral|14=Fleet Admiral|15=Supreme Allied Commander
+@medal|0=None|1=Bronze|2=Silver|3=Gold
+Pilot>Name|4|t16
+Pilot>Rank|31|u8|@rank
+Medals>Mission 1|53|u8:0:2|@medal
+Medals>Mission 2|53|u8:2:2|@medal
+Medals>Mission 3|53|u8:4:2|@medal
+Medals>Mission 4|53|u8:6:2|@medal
+Medals>Mission 5|54|u8:0:2|@medal
+Medals>Mission 6|54|u8:2:2|@medal
+Medals>Mission 7|54|u8:4:2|@medal
+Medals>Mission 8|54|u8:6:2|@medal
+Medals>Mission 9|55|u8:0:2|@medal
+Medals>Mission 10|55|u8:2:2|@medal
+Medals>Mission 11|55|u8:4:2|@medal
+Medals>Mission 12|55|u8:6:2|@medal
+Medals>Mission 13|56|u8:0:2|@medal
+Medals>Mission 14|56|u8:2:2|@medal
+Medals>Mission 15|56|u8:4:2|@medal
+Medals>Mission 16|56|u8:6:2|@medal
+Medals>Mission 17|57|u8:0:2|@medal
+Medals>Mission 18|57|u8:2:2|@medal
+Medals>Mission 19|57|u8:4:2|@medal

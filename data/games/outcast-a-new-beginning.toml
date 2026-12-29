@@ -1,0 +1,29 @@
+name = "Outcast: A New Beginning"
+tab = "Cutter"
+accent = [200, 120, 50]
+kind = "Unreal Engine save (SaveSlot)"
+markers = ["/Supplies", "/Skills", "/ObjectsRecord"]
+subtitle = '''The .sav files in %LOCALAPPDATA%\O2\Saved\SaveGames. Zorkins and helidium, plants and finds, the level of weapon modules, and skills. Close the game first.'''
+tiles = [["Zorkins", "/Supplies/Zorkins"], ["Blue helidium", "/Supplies/Blue helidium"]]
+
+[[sections]]
+title = "Health"
+rows = [["Health", "/Health/LastLifeAmount"]]
+
+[[tables]]
+title = "Supplies"
+path = "/Supplies"
+name = []
+cols = [["Carried", ""]]
+
+[[tables]]
+title = "Weapon modules"
+path = "/Modules"
+name = []
+cols = [["Upgrades (0 to 2)", "/Level"]]
+
+[[tables]]
+title = "Skills"
+path = "/Skills"
+name = []
+cols = [["Learned", ""]]

@@ -1,0 +1,11 @@
+name = "Ultima VII Part Two: Serpent Isle"
+tab = "Party"
+accent = [60, 130, 90]
+kind = "Ultima VII: Serpent Isle save"
+markers = ["/Party"]
+subtitle = '''Close the game first.'''
+
+[[tables]]
+title = "Party"
+path = "/Party"
+cols = [["Strength", "/Strength"], ["Dexterity", "/Dexterity"], ["Intelligence", "/Intelligence"], ["Combat", "/Combat"], ["Experience", "/Experience"]]

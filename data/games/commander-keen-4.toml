@@ -1,0 +1,26 @@
+name = "Commander Keen 4: Secret of the Oracle"
+tab = "Keen"
+accent = [60, 150, 130]
+kind = "Commander Keen 4 save"
+markers = ["/Keen"]
+subtitle = '''Close the game first.'''
+
+[[sections]]
+title = "Keen"
+rows = [
+    ["Lives", "/Keen/Lives"],
+    ["Ammo", "/Keen/Ammo"],
+    ["Score", "/Keen/Score"],
+    ["Difficulty", "/Keen/Difficulty"],
+]
+
+[[sections]]
+title = "Items"
+rows = [
+    ["Wet suit", "/Items/Wet suit"],
+]
+
+[[lists]]
+title = "Finished levels"
+path = "/Finished levels"
+shape = "map"

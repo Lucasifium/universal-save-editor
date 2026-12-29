@@ -22,13 +22,25 @@ const EVENT: usize = 28;
 /// From the start of the laptop's part.
 const BALANCE: usize = 104;
 
+/// Unfinished Business numbers its versions apart, and its laptop's part is laid out in a way of
+/// its own: the balance there follows 40 bytes that are all 0xFF.
+const UNFINISHED_BUSINESS: usize = 1016;
+const BEFORE_BALANCE: [u8; 40] = [0xFF; 40];
+/// Tiny amounts would read like the empty places after other lists.
+const UNFINISHED_BUSINESS_LEAST: i64 = 1000;
+
 const MONEY_MOST: i64 = 10_000_000;
 
 /// Where the laptop keeps the balance.
 fn balance(d: &[u8]) -> Option<usize> {
     let version = size_at(d, 0)?;
-    if !(80..=110).contains(&version) || !d[4..].starts_with(b"Build ") || d.get(HOUR)? > &23 || d.get(MINUTE)? > &59 {
+    if !(80..=110).contains(&version) && version != UNFINISHED_BUSINESS || !d[4..].starts_with(b"Build ") || d.get(HOUR)? > &23 || d.get(MINUTE)? > &59 {
         return None;
+    }
+    if version == UNFINISHED_BUSINESS {
+        size_at(d, HEADER_BALANCE).filter(|money| *money > 0)?;
+        let wanted = [&BEFORE_BALANCE[..], d.get(HEADER_BALANCE..HEADER_BALANCE + 4)?].concat();
+        return Some(EVENTS + memchr::memmem::find(d.get(EVENTS..)?, &wanted)? + BEFORE_BALANCE.len());
     }
     let events = size_at(d, EVENTS).filter(|n| *n < 10_000)?;
     let at = EVENTS + 4 + events * EVENT + BALANCE;
@@ -48,7 +60,9 @@ fn finances(d: &[u8], from: usize, now: &[u8]) -> Option<usize> {
             && records[6..10] != [0; 4]
             && records.chunks_exact(14).map(time).is_sorted()
     };
-    let mut found = memchr::memmem::find_iter(d.get(from..)?, now).map(|at| from + at).filter(fits);
+    // No money at all is four zeros, which can start inside the size, so every place is tried.
+    let first = *now.first()?;
+    let mut found = memchr::memchr_iter(first, d.get(from..)?).map(|at| from + at).filter(|at| d[*at..].starts_with(now)).filter(fits);
     found.next().filter(|_| found.next().is_none())
 }
 
@@ -66,7 +80,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     b.info(&["Save", "Day"], size_at(d, DAY).unwrap_or_default());
     b.info(&["Save", "Time"], format!("{:02}:{:02}", d[HOUR], d[MINUTE]));
     b.info(&["Team", "Mercenaries"], d[MERCS]);
-    b.ranged(&["Team", "Money"], at, Kind::I32, 0, MONEY_MOST);
+    let least = if size_at(d, 0) == Some(UNFINISHED_BUSINESS) { UNFINISHED_BUSINESS_LEAST } else { 0 };
+    b.ranged(&["Team", "Money"], at, Kind::I32, least, MONEY_MOST);
     b.mirror(&["Team", "Money"], HEADER_BALANCE);
     if let Some(third) = finances(d, at + 4, &d[at..at + 4]) {
         b.mirror(&["Team", "Money"], third);
@@ -106,6 +121,24 @@ mod tests {
     }
 
     #[test]
+    fn unfinished_business_money() {
+        let mut d = vec![0; 100_001];
+        d[..4].copy_from_slice(&1016u32.to_le_bytes());
+        d[4..18].copy_from_slice(b"Build 00.11.02");
+        d[45_000 - 40..45_000].fill(0xFF);
+        for i in [HEADER_BALANCE, 45_000] {
+            d[i..i + 4].copy_from_slice(&45_000u32.to_le_bytes());
+        }
+        let mut doc = parse(&d).unwrap();
+        doc.set("/Team/Money", 70_000.into()).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert_eq!([HEADER_BALANCE, 45_000].map(|i| size_at(&out, i)), [Some(70_000); 2]);
+        assert!(doc.set("/Team/Money", 0.into()).is_err());
+        d[HEADER_BALANCE] += 1;
+        assert!(!looks(&d));
+    }
+
+    #[test]
     fn money_reaches_the_finances_file() {
         let mut d = vec![0; 100_001];
         d[0] = 95;
@@ -123,6 +156,11 @@ mod tests {
         for i in [HEADER_BALANCE, at, third] {
             assert_eq!(size_at(&out, i), Some(70_000));
         }
+        // From nothing back to some money, the file is still found.
+        doc.set("/Team/Money", 0.into()).unwrap();
+        let mut broke = parse(&doc.to_bytes().unwrap()).unwrap();
+        broke.set("/Team/Money", 5000.into()).unwrap();
+        assert_eq!(size_at(&broke.to_bytes().unwrap(), third), Some(5000));
         // The record of the payment stays as it was, and the file is still found.
         assert_eq!(size_at(&out, third + 4 + 10), Some(45_000));
         assert_eq!(finances(&out, at + 4, &70_000u32.to_le_bytes()), Some(third));

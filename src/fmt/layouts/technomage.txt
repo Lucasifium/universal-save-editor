@@ -1,0 +1,20 @@
+Hero>Strength|73ad|u8|1..40
+Hero>Intelligence|73ae|u8|1..40
+Hero>Constitution|73af|u8|1..40
+Hero>Mystic|73b0|u8|1..40
+Hero>Gold|4be0|u32|0..999999
+Items>Arrows|4b80|u32|0..99
+Items>Fire arrows|4b84|u32|0..99
+Items>Water arrows|4b88|u32|0..99
+Items>Small healing potion|4b8c|u32|0..99
+Items>Large healing potion|4b90|u32|0..99
+Items>Small combined potion|4b94|u32|0..99
+Items>Large combined potion|4b98|u32|0..99
+Items>Small mana potion|4b9c|u32|0..99
+Items>Large mana potion|4ba0|u32|0..99
+Items>Anti-venom herb|4ba4|u32|0..99
+Items>Anti-venom potion|4ba8|u32|0..99
+Items>Magic cube (strength)|4bac|u32|0..99
+Items>Magic cube (intelligence)|4bb0|u32|0..99
+Items>Magic cube (constitution)|4bb4|u32|0..99
+Items>Magic cube (mystic)|4bb8|u32|0..99

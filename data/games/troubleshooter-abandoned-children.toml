@@ -1,0 +1,78 @@
+name = "Troubleshooter: Abandoned Children"
+tab = "Company"
+accent = [60, 130, 190]
+kind = "SQLite database"
+markers = ["/company/0/Vill", "/masteryMaster/0/masterName"]
+subtitle = '''game.sav from steamapps\common\Troubleshooter\Release\bin\saves. The company's money, statements, crafting materials and combat supplies. Close the game first.'''
+tiles = [["Money", "/company/0/Vill"]]
+
+[[sections]]
+title = "Company"
+rows = [["Money", "/company/0/Vill"]]
+
+[[tables]]
+title = "Statements"
+path = "/item"
+name = ["/itemType"]
+cols = [["Owned", "/itemCount"]]
+only = ["Statement_Mastery", "Statement_Module"]
+names = [
+    ["Statement_Mastery", "Mastery statements"],
+    ["Statement_Module", "Module statements"],
+]
+
+[[tables]]
+title = "Crafting materials"
+path = "/item"
+name = ["/itemType"]
+cols = [["Owned", "/itemCount"]]
+only = ["Bone_Beast", "Bone_Broken", "Bone_Draky", "Bone_Draky_Epic", "Bone_Draky_Rare", "Bone_EvilMonster", "Bone_Monster", "Bone_SavageBeast", "Cable_Coaxial", "Cable_Fiberoptic", "Cable_Insulated", "Claw_Beast", "Claw_Broken", "Claw_EvilMonster", "Claw_Monster", "Claw_SavageBeast", "Conductor_Perfect", "Conductor_Semi", "Conductor_Super", "Crystal_Earth_01", "Crystal_Earth_02", "Crystal_Earth_03", "Crystal_Earth_04", "Crystal_Earth_05", "Crystal_Fire_01", "Crystal_Fire_02", "Crystal_Fire_03", "Crystal_Fire_04", "Crystal_Fire_05", "Crystal_Ice_01", "Crystal_Ice_02", "Crystal_Ice_03", "Crystal_Ice_04", "Crystal_Ice_05", "Crystal_Lightning_01", "Crystal_Lightning_02", "Crystal_Lightning_03", "Crystal_Lightning_04", "Crystal_Lightning_05", "Crystal_Spirit_01", "Crystal_Spirit_02", "Crystal_Spirit_03", "Crystal_Spirit_04", "Crystal_Spirit_05", "Crystal_Water_01", "Crystal_Water_02", "Crystal_Water_03", "Crystal_Water_04", "Crystal_Water_05", "Crystal_Wind_01", "Crystal_Wind_02", "Crystal_Wind_03", "Crystal_Wind_04", "Crystal_Wind_05", "Extractor_Epic", "Extractor_Legend", "Extractor_Rare", "Extractor_Uncommon", "Fang_Beast", "Fang_Broken", "Fang_Monster", "Fang_SavageBeast", "FiberReinforced", "FiberReinforced_Epic", "FiberReinforced_Rare", "FiberReinforced_Uncomon", "FiberYasha", "Jewel_Black", "Jewel_Black_Broken", "Jewel_DrakyHeart_Broken", "Jewel_DrakyHeart_Shine", "Jewel_FiveColor", "Jewel_FiveColor_Broken", "Jewel_FiveColor_Perfect", "Jewel_Red", "Jewel_Red_Broken", "Jewel_Red_Perfect", "Jewel_Red_Shine", "Jewel_White", "Jewel_White_Broken", "Jewel_White_Perfect", "Jewel_White_Shine", "Jewel_Yellow", "Jewel_Yellow_Perfect", "MetalPart", "MetalPart_Rare", "MetalPart_Uncomon", "Ore_BlackIronFragment", "PsionicStone_FlameCore", "PsionicStone_FlameCrystal", "PsionicStone_FlameDust", "PsionicStone_FlameElement", "PsionicStone_FlameFragment", "PsionicStone_FlashCore", "PsionicStone_FlashCrystal", "PsionicStone_FlashDust", "PsionicStone_FlashElement", "PsionicStone_FlashFragment", "PsionicStone_FrostCore", "PsionicStone_FrostCrystal", "PsionicStone_FrostDust", "PsionicStone_FrostElement", "PsionicStone_FrostFragment", "PsionicStone_MistCore", "PsionicStone_MistCrystal", "PsionicStone_MistDust", "PsionicStone_MistElement", "PsionicStone_MistFragment", "PsionicStone_StormCore", "PsionicStone_StormCrystal", "PsionicStone_StormDust", "PsionicStone_StormElement", "PsionicStone_StormFragment", "PsionicStone_VerdureCore", "PsionicStone_VerdureCrystal", "PsionicStone_VerdureDust", "PsionicStone_VerdureElement", "PsionicStone_VerdureFragment", "Scale_Draky", "Scale_Draky_Epic", "Scale_Draky_Legend", "Scale_Draky_Rare", "Skin_Beast", "Skin_BlackIron", "Skin_Dorori", "Skin_Draky", "Skin_Draky_Epic", "Skin_Draky_Rare", "Skin_Ice", "Skin_Ice_Epic", "Skin_Lightning", "Skin_Lightning_Epic", "Skin_Neguri", "Skin_Neguri_Legend", "Skin_Neguri_Rare", "Skin_Neguri_Uncommon", "Skin_SavageBeast", "Skin_Yasha", "Skin_Yasha_Epic", "Skin_Yasha_Rare"]
+names = [
+    ["FiberReinforced", "Fiber Reinforced"],
+    ["FiberReinforced_Epic", "Fiber Reinforced Epic"],
+    ["FiberReinforced_Rare", "Fiber Reinforced Rare"],
+    ["FiberReinforced_Uncomon", "Fiber Reinforced Uncommon"],
+    ["FiberYasha", "Fiber Yasha"],
+    ["MetalPart", "Metal Part"],
+    ["MetalPart_Rare", "Metal Part Rare"],
+    ["MetalPart_Uncomon", "Metal Part Uncommon"],
+    ["PsionicStone_FlameCore", "Psionic Stone Flame Core"],
+    ["PsionicStone_FlameCrystal", "Psionic Stone Flame Crystal"],
+    ["PsionicStone_FlameDust", "Psionic Stone Flame Dust"],
+    ["PsionicStone_FlameElement", "Psionic Stone Flame Element"],
+    ["PsionicStone_FlameFragment", "Psionic Stone Flame Fragment"],
+    ["PsionicStone_FlashCore", "Psionic Stone Flash Core"],
+    ["PsionicStone_FlashCrystal", "Psionic Stone Flash Crystal"],
+    ["PsionicStone_FlashDust", "Psionic Stone Flash Dust"],
+    ["PsionicStone_FlashElement", "Psionic Stone Flash Element"],
+    ["PsionicStone_FlashFragment", "Psionic Stone Flash Fragment"],
+    ["PsionicStone_FrostCore", "Psionic Stone Frost Core"],
+    ["PsionicStone_FrostCrystal", "Psionic Stone Frost Crystal"],
+    ["PsionicStone_FrostDust", "Psionic Stone Frost Dust"],
+    ["PsionicStone_FrostElement", "Psionic Stone Frost Element"],
+    ["PsionicStone_FrostFragment", "Psionic Stone Frost Fragment"],
+    ["PsionicStone_MistCore", "Psionic Stone Mist Core"],
+    ["PsionicStone_MistCrystal", "Psionic Stone Mist Crystal"],
+    ["PsionicStone_MistDust", "Psionic Stone Mist Dust"],
+    ["PsionicStone_MistElement", "Psionic Stone Mist Element"],
+    ["PsionicStone_MistFragment", "Psionic Stone Mist Fragment"],
+    ["PsionicStone_StormCore", "Psionic Stone Storm Core"],
+    ["PsionicStone_StormCrystal", "Psionic Stone Storm Crystal"],
+    ["PsionicStone_StormDust", "Psionic Stone Storm Dust"],
+    ["PsionicStone_StormElement", "Psionic Stone Storm Element"],
+    ["PsionicStone_StormFragment", "Psionic Stone Storm Fragment"],
+    ["PsionicStone_VerdureCore", "Psionic Stone Verdure Core"],
+    ["PsionicStone_VerdureCrystal", "Psionic Stone Verdure Crystal"],
+    ["PsionicStone_VerdureDust", "Psionic Stone Verdure Dust"],
+    ["PsionicStone_VerdureElement", "Psionic Stone Verdure Element"],
+    ["PsionicStone_VerdureFragment", "Psionic Stone Verdure Fragment"],
+    ["*", "words"],
+]
+
+[[tables]]
+title = "Potions and grenades"
+path = "/item"
+name = ["/itemType"]
+cols = [["Owned", "/itemCount"]]
+only = ["Grenade_FlashBang", "Grenade_Frag", "Grenade_Freezing", "Grenade_Gas", "Grenade_Incendiary", "Grenade_Smoke", "Grenade_WindPressure", "Pocket_Oil_Rare", "Pocket_Oil_Uncommon", "Pocket_Poison", "Pocket_Poison2", "Pocket_Poison2_Big", "Pocket_Poison2_Small", "Pocket_Poison_Big", "Pocket_Poison_Small", "Potion_Brave", "Potion_Concentration_Strong", "Potion_Cost", "Potion_Cost_Uncommon", "Potion_Faith", "Potion_HP_Epic", "Potion_HP_Legend", "Potion_HP_Rare", "Potion_HP_Uncommon"]
+names = [["*", "words"]]
