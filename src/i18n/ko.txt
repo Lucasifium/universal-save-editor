@@ -78955,6 +78955,45 @@ The save folder on a PlayStation 2 card. Upgrades of the pilot and the three rob
 The save folder on a PlayStation 2 card. The energy of Jen's four demon forms. Close the emulator first.
 = PlayStation 2 메모리 카드의 저장 폴더. 젠의 네 가지 악마 형태의 에너지를 편집합니다. 먼저 에뮬레이터를 종료하십시오.
 
+Game screen: money, level and experience, items
+= 게임 화면: 돈, 레벨과 경험치, 아이템
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change money, level and experience, items.
+= PlayStation 2 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: 돈, 레벨과 경험치, 아이템.
+
+Game screen: options and extras
+= 게임 화면: 옵션, 특전
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change options and extras.
+= PlayStation 2 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: 옵션, 특전.
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change money.
+= PlayStation 2 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: 돈.
+
+Game screen: health and armor, flashlight, ammo
+= 게임 화면: 체력과 방어구, 손전등, 탄약
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change health and armor, flashlight, ammo.
+= PlayStation 2 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: 체력과 방어구, 손전등, 탄약.
+
+Endless Demolition Shots
+= 데몰리션 샷 무제한
+
+Rapid fire
+= 연사
+
+Low camera
+= 낮은 카메라
+
+Slow motion option
+= 슬로 모션 옵션
+
+Demolition Shot option
+= 데몰리션 샷 옵션
+
+Stage select
+= 스테이지 선택
+
 Snake
 = 스네이크
 

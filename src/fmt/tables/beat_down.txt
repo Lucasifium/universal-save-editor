@@ -1,0 +1,96 @@
+!kind|Beat Down save
+!size|148434
+!slots|36a78|6|564
+!used|2cc|84|u16
+!is|36a74|0100
+!le|4c|u16|99
+!le|40|u32|99999999
+!ip|0|36a76|36a76
+Fighter>Money|40|u32|0..99999999
+Fighter>Level|4c|u16|1..99
+Fighter>Experience|48|u32|0..99
+Items>Drink R|36092|u16|0..99
+Items>Heal|36094|u16|0..99
+Items>Cash|36098|u16|0..99
+Items>Brass Knuckles|3609a|u16|0..99
+Items>F Knife|360a2|u16|0..99
+Items>S Knife|360a4|u16|0..99
+Items>B Knife|360a6|u16|0..99
+Items>Glass Shard|360a8|u16|0..99
+Items>Blackjack|360aa|u16|0..99
+Items>Nail Bat|360ac|u16|0..99
+Items>Wrench|360ae|u16|0..99
+Items>Pan|360b0|u16|0..99
+Items>Bat|360b2|u16|0..99
+Items>Pool Cue|360b4|u16|0..99
+Items>Golf Club|360b6|u16|0..99
+Items>Hockey Stick|360b8|u16|0..99
+Items>Broom|360ba|u16|0..99
+Items>Pipe|360bc|u16|0..99
+Items>Board|360be|u16|0..99
+Items>Crowbar|360c2|u16|0..99
+Items>Steel Beam|360c4|u16|0..99
+Items>Log|360c6|u16|0..99
+Items>Crate|360c8|u16|0..99
+Items>Concrete|360ca|u16|0..99
+Items>Drum|360cc|u16|0..99
+Items>Stun Rod|360ce|u16|0..99
+Items>Claw|360d0|u16|0..99
+Items>Katana|360d2|u16|0..99
+Items>Nightstick|360d4|u16|0..99
+Items>9mm|360d6|u16|0..99
+Items>Revolver|360d8|u16|0..99
+Items>Magnum|360dc|u16|0..99
+Items>Spy Gun|360de|u16|0..99
+Items>Bottle|360e0|u16|0..99
+Items>Blue Gun|360e2|u16|0..99
+Items>Scalpel|360ea|u16|0..99
+Items>Metal Fist|360ee|u16|0..99
+Items>Shotgun|360f0|u16|0..99
+Items>Lock Picks|360f2|u16|0..99
+Items>Memento Ring|360f4|u16|0..99
+Items>Photo of Man|360f6|u16|0..99
+Items>Drugs|36106|u16|0..99
+Items>Butter|36108|u16|0..99
+Items>Machine Gun Parts|3610a|u16|0..99
+Items>Crown Tablet|3610c|u16|0..99
+Items>Radio|3610e|u16|0..99
+Items>Fan|36110|u16|0..99
+Items>Udon Flour|36112|u16|0..99
+Items>Disk|36114|u16|0..99
+Items>Junk No. 1|36116|u16|0..99
+Items>Junk No. 2|36118|u16|0..99
+Items>Junk No. 3|3611a|u16|0..99
+Items>Junk No. 4|3611c|u16|0..99
+Items>Junk No. 5|3611e|u16|0..99
+Items>Junk No. 6|36120|u16|0..99
+Items>Junk No. 7|36122|u16|0..99
+Items>Gun Object|36134|u16|0..99
+Items>Envelope|36136|u16|0..99
+Items>Pig Ring|36138|u16|0..99
+Items>Pig Ring 2|3613a|u16|0..99
+Items>Credit Card|3613c|u16|0..99
+Items>Nice Perfume|36140|u16|0..99
+Items>Warehouse Key|36142|u16|0..99
+Items>Drugs 2|36144|u16|0..99
+Items>Protein (S)|36146|u16|0..99
+Items>Protein (L)|36148|u16|0..99
+Items>Medicine (S)|3614a|u16|0..99
+Items>Medicine (M)|3614c|u16|0..99
+Items>Medicine (L)|3614e|u16|0..99
+Items>Drink B|36150|u16|0..99
+Items>Drink G|36152|u16|0..99
+Items>Turkey|36154|u16|0..99
+Items>R Drug|36158|u16|0..99
+Items>Discount Med|3615c|u16|0..99
+Items>Pheromones|3615e|u16|0..99
+Items>Small Bomb|36160|u16|0..99
+Items>TNT|36162|u16|0..99
+Items>C Room Key|36164|u16|0..99
+Items>Service Key|36166|u16|0..99
+Items>Heatdown|36168|u16|0..99
+Items>Boilermaker|3616a|u16|0..99
+Items>Backfire|3616c|u16|0..99
+Items>Draft Beer|3616e|u16|0..99
+Items>Odd Drink|36170|u16|0..99
+Items>B. List|36172|u16|0..99
