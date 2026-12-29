@@ -78129,3 +78129,135 @@ VFX gauge
 
 Max VFX gauge
 = Barra VFX máxima
+
+Pouch
+= Bolsa
+
+Nationality
+= Nacionalidade
+
+Last Story
+= Última história
+
+Sonic's story
+= História do Sonic
+
+Shadow's story
+= História do Shadow
+
+Silver's story
+= História do Silver
+
+Battle mode
+= Modo batalha
+
+Audio room
+= Sala de áudio
+
+Sonic's upgrades
+= Melhorias do Sonic
+
+Shadow's upgrades
+= Melhorias do Shadow
+
+Silver's upgrades
+= Melhorias do Silver
+
+Light Dash
+= Light Dash
+
+Sliding
+= Deslizamento
+
+Bound Jump
+= Bound Jump
+
+Homing Smash
+= Homing Smash
+
+White Gem
+= Gema branca
+
+Sky Gem
+= Gema celeste
+
+Rainbow Gem
+= Gema arco-íris
+
+Chaos Boost level 1
+= Chaos Boost nível 1
+
+Chaos Boost level 2
+= Chaos Boost nível 2
+
+Chaos Boost level 3
+= Chaos Boost nível 3
+
+Hold Smash
+= Hold Smash
+
+Catch All
+= Catch All
+
+Psychoshock
+= Psychoshock
+
+Speed Up
+= Speed Up
+
+Unlocked (15)
+= Desbloqueado (15)
+
+Unlocked (255)
+= Desbloqueado (255)
+
+Combot
+= Combot
+
+Game screen: zenny, the pouch and the item box
+= Tela do jogo: zenny, a bolsa e o baú de itens
+
+Game screen: the 100 challenges
+= Tela do jogo: os 100 desafios
+
+Game screen: the lives and rings of each story, every upgrade, and the stories and extras unlocked
+= Tela do jogo: as vidas e os anéis de cada história, todas as melhorias e as histórias e extras desbloqueados
+
+Game screen: the unlocked characters and the theater
+= Tela do jogo: os personagens desbloqueados e o teatro
+
+Game screen: gold, SP, the stats of Adol and everyone who joins him, and the level of every skill they know
+= Tela do jogo: ouro, SP, os atributos de Adol e de todos que se juntam a ele, e o nível de cada habilidade aprendida
+
+%APPDATA%\MarathonRecomp\save, where Marathon Recompiled keeps it; a save taken off the console opens too
+= %APPDATA%\MarathonRecomp\save, onde o Marathon Recompiled o guarda; um save tirado do console também abre
+
+Member 2
+= Membro 2
+
+Member 3
+= Membro 3
+
+Member 4
+= Membro 4
+
+Member 5
+= Membro 5
+
+Member 6
+= Membro 6
+
+Member 7
+= Membro 7
+
+Gold rings
+= Anéis dourados
+
+11
+= 11
+
+12
+= 12
+
+13
+= 13

@@ -78127,3 +78127,135 @@ VFX gauge
 
 Max VFX gauge
 = Azami VFX göstergesi
+
+Pouch
+= Kese
+
+Nationality
+= Uyruk
+
+Last Story
+= Son hikâye
+
+Sonic's story
+= Sonic'in hikâyesi
+
+Shadow's story
+= Shadow'un hikâyesi
+
+Silver's story
+= Silver'ın hikâyesi
+
+Battle mode
+= Savaş modu
+
+Audio room
+= Müzik odası
+
+Sonic's upgrades
+= Sonic'in geliştirmeleri
+
+Shadow's upgrades
+= Shadow'un geliştirmeleri
+
+Silver's upgrades
+= Silver'ın geliştirmeleri
+
+Light Dash
+= Light Dash
+
+Sliding
+= Kayma
+
+Bound Jump
+= Bound Jump
+
+Homing Smash
+= Homing Smash
+
+White Gem
+= Beyaz mücevher
+
+Sky Gem
+= Gök mücevheri
+
+Rainbow Gem
+= Gökkuşağı mücevheri
+
+Chaos Boost level 1
+= Chaos Boost seviye 1
+
+Chaos Boost level 2
+= Chaos Boost seviye 2
+
+Chaos Boost level 3
+= Chaos Boost seviye 3
+
+Hold Smash
+= Hold Smash
+
+Catch All
+= Catch All
+
+Psychoshock
+= Psychoshock
+
+Speed Up
+= Speed Up
+
+Unlocked (15)
+= Açık (15)
+
+Unlocked (255)
+= Açık (255)
+
+Combot
+= Combot
+
+Game screen: zenny, the pouch and the item box
+= Oyun ekranı: zenny, kese ve eşya sandığı
+
+Game screen: the 100 challenges
+= Oyun ekranı: 100 meydan okuma
+
+Game screen: the lives and rings of each story, every upgrade, and the stories and extras unlocked
+= Oyun ekranı: her hikâyenin canları ve halkaları, tüm geliştirmeler, açılan hikâyeler ve ekstralar
+
+Game screen: the unlocked characters and the theater
+= Oyun ekranı: açılan karakterler ve tiyatro
+
+Game screen: gold, SP, the stats of Adol and everyone who joins him, and the level of every skill they know
+= Oyun ekranı: altın, SP, Adol ile ona katılan herkesin değerleri ve bildikleri her yeteneğin seviyesi
+
+%APPDATA%\MarathonRecomp\save, where Marathon Recompiled keeps it; a save taken off the console opens too
+= %APPDATA%\MarathonRecomp\save, Marathon Recompiled burada tutar; konsoldan alınan kayıt da açılır
+
+Member 2
+= Üye 2
+
+Member 3
+= Üye 3
+
+Member 4
+= Üye 4
+
+Member 5
+= Üye 5
+
+Member 6
+= Üye 6
+
+Member 7
+= Üye 7
+
+Gold rings
+= Altın halkalar
+
+11
+= 11
+
+12
+= 12
+
+13
+= 13

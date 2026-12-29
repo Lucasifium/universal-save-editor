@@ -1,0 +1,82 @@
+name = "Sonic the Hedgehog (2006) (Xbox 360)"
+tab = "Stories"
+accent = [40, 100, 210]
+kind = "Sonic the Hedgehog 2006 save"
+markers = ["/Stories/Sonic's story/Lives"]
+subtitle = "Close the game first."
+tiles = [
+    ["Gold rings", "/Stories/Sonic's story/Rings"],
+    ["Lives", "/Stories/Sonic's story/Lives"],
+]
+
+[[sections]]
+title = "Sonic's story"
+rows = [
+    ["Lives", "/Stories/Sonic's story/Lives"],
+    ["Gold rings", "/Stories/Sonic's story/Rings"],
+]
+
+[[sections]]
+title = "Shadow's story"
+rows = [
+    ["Lives", "/Stories/Shadow's story/Lives"],
+    ["Gold rings", "/Stories/Shadow's story/Rings"],
+]
+
+[[sections]]
+title = "Silver's story"
+rows = [
+    ["Lives", "/Stories/Silver's story/Lives"],
+    ["Gold rings", "/Stories/Silver's story/Rings"],
+]
+
+[[sections]]
+title = "Last Story"
+rows = [
+    ["Lives", "/Stories/Last Story/Lives"],
+]
+
+[[sections]]
+title = "Unlocks"
+rows = [
+    ["Shadow's story", "/Unlocks/Shadow's story"],
+    ["Silver's story", "/Unlocks/Silver's story"],
+    ["Battle mode", "/Unlocks/Battle mode"],
+    ["Audio room", "/Unlocks/Audio room"],
+]
+
+[[sections]]
+title = "Sonic's upgrades"
+rows = [
+    ["Light Dash", "/Sonic's upgrades/Light Dash"],
+    ["Sliding", "/Sonic's upgrades/Sliding"],
+    ["Bound Jump", "/Sonic's upgrades/Bound Jump"],
+    ["Homing Smash", "/Sonic's upgrades/Homing Smash"],
+    ["Green Gem", "/Sonic's upgrades/Green Gem"],
+    ["Red Gem", "/Sonic's upgrades/Red Gem"],
+    ["Blue Gem", "/Sonic's upgrades/Blue Gem"],
+    ["White Gem", "/Sonic's upgrades/White Gem"],
+    ["Sky Gem", "/Sonic's upgrades/Sky Gem"],
+    ["Yellow Gem", "/Sonic's upgrades/Yellow Gem"],
+    ["Purple Gem", "/Sonic's upgrades/Purple Gem"],
+    ["Rainbow Gem", "/Sonic's upgrades/Rainbow Gem"],
+]
+
+[[sections]]
+title = "Shadow's upgrades"
+rows = [
+    ["Light Dash", "/Shadow's upgrades/Light Dash"],
+    ["Chaos Boost level 1", "/Shadow's upgrades/Chaos Boost level 1"],
+    ["Chaos Boost level 2", "/Shadow's upgrades/Chaos Boost level 2"],
+    ["Chaos Boost level 3", "/Shadow's upgrades/Chaos Boost level 3"],
+]
+
+[[sections]]
+title = "Silver's upgrades"
+rows = [
+    ["Hold Smash", "/Silver's upgrades/Hold Smash"],
+    ["Catch All", "/Silver's upgrades/Catch All"],
+    ["Teleport", "/Silver's upgrades/Teleport"],
+    ["Psychoshock", "/Silver's upgrades/Psychoshock"],
+    ["Speed Up", "/Silver's upgrades/Speed Up"],
+]

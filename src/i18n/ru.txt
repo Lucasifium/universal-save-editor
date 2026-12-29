@@ -78126,3 +78126,135 @@ VFX gauge
 
 Max VFX gauge
 = Макс. шкала VFX
+
+Pouch
+= Сумка
+
+Nationality
+= Национальность
+
+Last Story
+= Последняя история
+
+Sonic's story
+= История Соника
+
+Shadow's story
+= История Шэдоу
+
+Silver's story
+= История Сильвера
+
+Battle mode
+= Режим битвы
+
+Audio room
+= Аудиозал
+
+Sonic's upgrades
+= Улучшения Соника
+
+Shadow's upgrades
+= Улучшения Шэдоу
+
+Silver's upgrades
+= Улучшения Сильвера
+
+Light Dash
+= Light Dash
+
+Sliding
+= Скольжение
+
+Bound Jump
+= Bound Jump
+
+Homing Smash
+= Homing Smash
+
+White Gem
+= Белый самоцвет
+
+Sky Gem
+= Небесный самоцвет
+
+Rainbow Gem
+= Радужный самоцвет
+
+Chaos Boost level 1
+= Chaos Boost, уровень 1
+
+Chaos Boost level 2
+= Chaos Boost, уровень 2
+
+Chaos Boost level 3
+= Chaos Boost, уровень 3
+
+Hold Smash
+= Hold Smash
+
+Catch All
+= Catch All
+
+Psychoshock
+= Psychoshock
+
+Speed Up
+= Speed Up
+
+Unlocked (15)
+= Открыто (15)
+
+Unlocked (255)
+= Открыто (255)
+
+Combot
+= Комбот
+
+Game screen: zenny, the pouch and the item box
+= Экран игры: зенни, сумка и сундук с предметами
+
+Game screen: the 100 challenges
+= Экран игры: 100 испытаний
+
+Game screen: the lives and rings of each story, every upgrade, and the stories and extras unlocked
+= Экран игры: жизни и кольца каждой истории, все улучшения, открытые истории и дополнения
+
+Game screen: the unlocked characters and the theater
+= Экран игры: открытые персонажи и театр
+
+Game screen: gold, SP, the stats of Adol and everyone who joins him, and the level of every skill they know
+= Экран игры: золото, SP, характеристики Адола и всех его спутников, а также уровень каждого изученного навыка
+
+%APPDATA%\MarathonRecomp\save, where Marathon Recompiled keeps it; a save taken off the console opens too
+= %APPDATA%\MarathonRecomp\save, где его хранит Marathon Recompiled; сохранение с консоли тоже открывается
+
+Member 2
+= Участник 2
+
+Member 3
+= Участник 3
+
+Member 4
+= Участник 4
+
+Member 5
+= Участник 5
+
+Member 6
+= Участник 6
+
+Member 7
+= Участник 7
+
+Gold rings
+= Золотые кольца
+
+11
+= 11
+
+12
+= 12
+
+13
+= 13
