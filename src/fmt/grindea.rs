@@ -70,6 +70,10 @@ fn walk(d: &[u8]) -> Option<Places> {
     c.skip(6)?; // colours and sex
     let name = c.text()?;
     let count = c.u32()? as usize;
+    // Far more than a bag holds; a larger number is not a save.
+    if count > 10_000 {
+        return None;
+    }
     let first = c.at;
     c.skip_list(count, 12)?;
     let items = (0..count).map(|i| first + i * 12).collect();

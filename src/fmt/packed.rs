@@ -201,6 +201,10 @@ impl Packed {
         }
         let packed = pack(plain, part.codec)?;
         let end = part.at + part.packed;
+        let padded = self.padded();
+        if padded && part.at + packed.len() > d.len() {
+            return Err(crate::i18n::tr("there is more data after this part and nothing the editor knows says where it starts, so a changed file wouldn't load").to_string());
+        }
         let mut head = d.to_vec();
         let mut taken = vec![];
         let areas = self.plain_areas();
@@ -216,14 +220,18 @@ impl Packed {
         // Then what the header says about the rest: where later parts start, and the file's size.
         let shift = |v: usize| v + packed.len() - part.packed;
         let mut later: Vec<usize> = self.parts[self.chosen + 1..].iter().map(|p| p.at).collect();
-        later.extend([end, d.len()]);
+        later.push(end);
+        // A padded file keeps its length.
+        if !padded {
+            later.push(d.len());
+        }
         for v in later {
             for f in self.fields(v, &areas[..1], &mut taken, &[0]) {
                 f.write(&mut head, shift(v))?;
             }
         }
         // A size of everything after itself, or after the header.
-        for at in (0..areas[0].1.saturating_sub(3)).take(64) {
+        for at in (0..areas[0].1.saturating_sub(3)).take(if padded { 0 } else { 64 }) {
             if taken.iter().any(|f| at < f.at + f.width && f.at < at + 4) {
                 continue;
             }
@@ -245,7 +253,11 @@ impl Packed {
         }
         let mut out = head[..part.at].to_vec();
         out.extend(&packed);
-        out.extend(&head[end..]);
+        if padded {
+            out.resize(d.len(), 0);
+        } else {
+            out.extend(&head[end..]);
+        }
         // Checksums after the part move along with the end of the file.
         let sums: Vec<Sum> = self.sums.iter().map(|s| Sum { at: if s.at >= end { shift(s.at) } else { s.at }, ..*s }).collect();
         sumfind::fix_all(&sums, &mut out)?;
@@ -315,8 +327,21 @@ impl Packed {
             return Some(Locked::Hash);
         }
         let last = part.at + part.packed == d.len();
-        let sized = !self.fields(part.packed, &[areas[self.chosen]], &mut vec![], &[0, 4]).is_empty();
-        (!last && !sized).then_some(Locked::Layout)
+        (!last && !self.sized() && !self.padded()).then_some(Locked::Layout)
+    }
+
+    /// Whether the header says how long the chosen part is.
+    fn sized(&self) -> bool {
+        let areas = self.plain_areas();
+        !self.fields(self.parts[self.chosen].packed, &[areas[self.chosen]], &mut vec![], &[0, 4]).is_empty()
+    }
+
+    /// A save slot of a fixed size: the last part, with no length written anywhere and
+    /// nothing but zeros after it. A changed file is padded back to the same size.
+    fn padded(&self) -> bool {
+        let part = &self.parts[self.chosen];
+        let tail = &self.original[part.at + part.packed..];
+        self.chosen + 1 == self.parts.len() && tail.len() >= 16 && tail.iter().all(|b| *b == 0) && !self.sized()
     }
 }
 
@@ -410,6 +435,21 @@ mod tests {
             new.extend(b"more");
             assert_eq!(p.close(&new).unwrap(), sample(&new, tail));
         }
+    }
+
+    #[test]
+    fn a_fixed_size_slot_keeps_its_size() {
+        let old = plain(5000);
+        let mut d = vec![2];
+        d.extend(pack(&old, Codec::Gzip).unwrap());
+        d.resize(65536, 0);
+        let (p, got) = open(&d, None).unwrap();
+        assert_eq!((got.as_slice(), p.locked), (&old[..], None));
+        let mut new = old.clone();
+        new[100..140].copy_from_slice(&[7; 40]);
+        let out = p.close(&new).unwrap();
+        assert_eq!(out.len(), d.len());
+        assert_eq!(open(&out, None).unwrap().1, new);
     }
 
     #[test]

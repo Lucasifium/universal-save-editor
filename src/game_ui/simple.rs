@@ -168,7 +168,7 @@ impl Spec {
     pub(crate) fn matches(&self, kind: &str, root: &Value) -> bool {
         let kind_ok = match self.kind {
             Some(k) => kind == k,
-            None => kind == "JSON" || (kind == crate::fmt::cotl::KIND && self.name == COTL) || (kind == ".NET BinaryFormatter (GameSave)" && self.name == OUTER_WILDS),
+            None => kind == "JSON" || (kind == crate::fmt::cotl::KIND && self.name == COTL) || (kind == ".NET BinaryFormatter (GameSave)" && self.name == OUTER_WILDS) || (kind == "JSON (relaxed)" && self.name == "MiChangSheng"),
         };
         kind_ok
             && self.markers.iter().all(|m| root.pointer(&resolve(root, m)).is_some())

@@ -2,11 +2,14 @@
 
 ## Unreleased
 
+- New game: Secrets of Grindea (money, level, skill points and item counts).
+- New game: MiChangSheng (spirit stones, experience, HP, aptitude and lifespan).
+- New game: Bomb Rush Cyberfunk (reputation in each area, unlocked characters and locked abilities).
 - New game: Spaceflight Simulator (the fuel in every rocket tank).
 - New game: Wo Long: Fallen Dynasty (Copper, Genuine Qi and Accolades).
 - New game: Session: Skate Sim (money, sponsor standing and park objects).
 - New game: Tavern Manager Simulator (gold, debt, prestige, stock and staff experience).
-- New game: Five Nights at Freddy's: Help Wanted 2 (finished story and unlock-everything switches).
+- New game: Five Nights at Freddy's: Help Wanted 2 (coins).
 - New game: Breathedge (health, oxygen, hunger, thirst, battery and temperature).
 - New game: Crossy Road (coins and high score).
 - New game: SUPERHOT (the finished story and unlock switches).
@@ -14,7 +17,7 @@
 - New game: Demon Slayer: The Hinokami Chronicles, PlayStation and Switch saves (Kimetsu Points and items).
 - New game: Okami HD (money, praise, items and treasures of every slot).
 - New game: Fast Food Simulator (money, level, experience and the day).
-- New game: NEO Scavenger (money, attribute points and items).
+- New game: NEO Scavenger (money).
 - New game: House of Legacy (money, yuanbao and food).
 - New game: Antioma (health and coins).
 - New game: Bus World (driver level and experience).

@@ -128,7 +128,7 @@ fn walk(d: &[u8]) -> Option<Places> {
 }
 
 pub fn looks_like(d: &[u8]) -> bool {
-    walk(d).is_some_and(|p| !p.stages.is_empty() && p.stages.iter().all(|(s, _)| STAGES.iter().any(|(k, _)| k == s)))
+    walk(d).is_some_and(|p| p.stages.iter().any(|(s, _)| s == "hideout") && p.stages.iter().any(|(s, _)| s == "square"))
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
@@ -163,7 +163,7 @@ mod tests {
         d.extend(s.bytes());
     }
 
-    /// One stage with one collectable, one character.
+    /// Two stages, one with a collectable, and one character.
     fn save() -> Vec<u8> {
         let mut d = Vec::new();
         d.extend(1u32.to_le_bytes());
@@ -172,7 +172,10 @@ mod tests {
             text(&mut d, s);
         }
         d.extend([0; 9 + 1 + 8 + 4 + 4]);
-        d.extend(1u32.to_le_bytes());
+        d.extend(2u32.to_le_bytes());
+        d.extend(2u32.to_le_bytes());
+        text(&mut d, "square");
+        d.extend([0; 4 + 1 + 4 + 4 + 3 + 4 + 24]);
         d.extend(3u32.to_le_bytes());
         text(&mut d, "hideout");
         d.extend(25u32.to_le_bytes());
@@ -202,7 +205,7 @@ mod tests {
         let out = doc.to_bytes().unwrap();
         assert!(looks_like(&out));
         let p = walk(&out).unwrap();
-        assert_eq!((out[p.stages[0].1], out[p.characters[0].1]), (90, 1));
+        assert_eq!((out[p.stages[1].1], out[p.characters[0].1]), (90, 1));
         crate::edit_fuzz::edits_hold("BRC", &out, 64);
         assert!(!looks_like(&d[..40]));
     }

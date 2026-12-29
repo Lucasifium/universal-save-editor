@@ -70247,9 +70247,6 @@ nsSGv1.sol from the game's Flash save folder. Close the game first.
 The OKAMI file from Steam's userdata folder, with all 30 slots. Close the game first.
 = Le fichier OKAMI du dossier userdata de Steam, avec les 30 emplacements. Fermez d'abord le jeu.
 
-Amaterasu
-= Amaterasu
-
 Praise
 = Louange
 
@@ -70287,52 +70284,52 @@ Accolades
 = Distinctions
 
 Game screen: health, oxygen, hunger, thirst, battery and temperature
-= Écran de jeu : santé, oxygène, faim, soif, batterie et température
+= Écran de jeu : santé, oxygène, faim, soif, batterie et température
 
 Game screen: coins and your high score
-= Écran de jeu : pièces et votre meilleur score
+= Écran de jeu : pièces et votre meilleur score
 
 the game's save folder
 = le dossier de sauvegarde du jeu
 
 Game screen: Kimetsu Points and item counts, from the PlayStation and Switch versions
-= Écran de jeu : points Kimetsu et quantités d'objets, des versions PlayStation et Switch
+= Écran de jeu : points Kimetsu et quantités d'objets, des versions PlayStation et Switch
 
 a save exported from the console
 = une sauvegarde exportée depuis la console
 
 Game screen: money, level, experience and the day
-= Écran de jeu : argent, niveau, expérience et jour
+= Écran de jeu : argent, niveau, expérience et jour
 
 Game screen: money, yuanbao, food, vegetables and meat
-= Écran de jeu : argent, yuanbao, nourriture, légumes et viande
+= Écran de jeu : argent, yuanbao, nourriture, légumes et viande
 
 the game's Flash save folder
 = le dossier de sauvegarde Flash du jeu
 
 Game screen: money, praise, items and treasures of every save slot
-= Écran de jeu : argent, louange, objets et trésors de chaque emplacement
+= Écran de jeu : argent, louange, objets et trésors de chaque emplacement
 
 Game screen: money, sponsor standing and park objects
-= Écran de jeu : argent, rang chez les sponsors et objets de park
+= Écran de jeu : argent, rang chez les sponsors et objets de park
 
 Game screen: the fuel in every tank of your rockets
-= Écran de jeu : le carburant de chaque réservoir de vos fusées
+= Écran de jeu : le carburant de chaque réservoir de vos fusées
 
 Game screen: the finished story and unlock-everything switches
-= Écran de jeu : les options histoire terminée et tout débloqué
+= Écran de jeu : les options histoire terminée et tout débloqué
 
 Game screen: money, attack, defence, stamina, mood, bag counts and friendship
-= Écran de jeu : argent, attaque, défense, endurance, humeur, contenu du sac et amitié
+= Écran de jeu : argent, attaque, défense, endurance, humeur, contenu du sac et amitié
 
 Game screen: money, attribute points and item counts
-= Écran de jeu : argent, points d'attribut et quantités d'objets
+= Écran de jeu : argent, points d'attribut et quantités d'objets
 
 Game screen: gold, debt, prestige, stock and staff experience
-= Écran de jeu : or, dette, prestige, stock et expérience du personnel
+= Écran de jeu : or, dette, prestige, stock et expérience du personnel
 
 Game screen: Copper, Genuine Qi and Accolades
-= Écran de jeu : cuivre, Qi véritable et distinctions
+= Écran de jeu : cuivre, Qi véritable et distinctions
 
 Save1.sav to Save3.sav and AutoSave.sav from the game's SaveGames folder. Gold, health, courage, level and experience. Close the game first.
 = Save1.sav à Save3.sav et AutoSave.sav dans le dossier SaveGames du jeu. Or, santé, courage, niveau et expérience. Fermez d'abord le jeu.
@@ -70497,7 +70494,7 @@ Gold skill points
 = Points de compétence d'or
 
 Game screen: money, level, skill points and item counts
-= Écran de jeu : argent, niveau, points de compétence et quantités d'objets
+= Écran de jeu : argent, niveau, points de compétence et quantités d'objets
 
 Cultivator
 = Cultivateur
@@ -70527,7 +70524,7 @@ Lifespan
 = Espérance de vie
 
 Game screen: spirit stones, experience, HP, aptitude, comprehension and age
-= Écran de jeu : pierres spirituelles, expérience, PV, aptitude, compréhension et âge
+= Écran de jeu : pierres spirituelles, expérience, PV, aptitude, compréhension et âge
 
 GameProgress0.brp, one for each save slot. Close the game first.
 = GameProgress0.brp, un par emplacement. Fermez d'abord le jeu.
@@ -70536,7 +70533,7 @@ Locks
 = Verrous
 
 Game screen: reputation in each area, unlocked characters and locked abilities
-= Écran de jeu : réputation dans chaque zone, personnages débloqués et capacités verrouillées
+= Écran de jeu : réputation dans chaque zone, personnages débloqués et capacités verrouillées
 
 <name>.save from Documents\Barotrauma\Saves\Multiplayer. The campaign's money, levels passed, reputation with each faction, and your hired crew's experience, salary, talent points and skills. The file holds the submarine as well; it is kept as it is. The players of a multiplayer campaign are in the <name>_CharacterData.xml beside it, which has its own screen. Close the game first.
 = <name>.save depuis Documents\Barotrauma\Saves\Multiplayer. L'argent de la campagne, les niveaux franchis, la réputation auprès de chaque faction, ainsi que l'expérience, le salaire, les points de talent et les compétences de votre équipage recruté. Le fichier contient aussi le sous-marin ; il est conservé tel quel. Les joueurs d'une campagne multijoueur se trouvent dans le <name>_CharacterData.xml à côté, qui a son propre écran. Fermez d'abord le jeu.
