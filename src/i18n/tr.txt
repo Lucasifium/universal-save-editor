@@ -78985,3 +78985,219 @@ The save folder on a PlayStation 2 card. Upgrades of the pilot and the three rob
 
 The save folder on a PlayStation 2 card. The energy of Jen's four demon forms. Close the emulator first.
 = PlayStation 2 kartındaki kayıt klasörü. Jen'in dört iblis formunun enerjisi. Önce emülatörü kapatın.
+
+A .vms or .dci file from a Dreamcast memory card. The party's money. Close the emulator first.
+= Dreamcast hafıza kartının .vms veya .dci dosyası. Grubun parası. Önce emülatörü kapatın.
+
+A .vms or .dci file from a Dreamcast memory card. Your driver's money. Close the emulator first.
+= Dreamcast hafıza kartının .vms veya .dci dosyası. Sürücünüzün parası. Önce emülatörü kapatın.
+
+A .vms or .dci file from a Dreamcast memory card. The funds of your army. Close the emulator first.
+= Dreamcast hafıza kartının .vms veya .dci dosyası. Ordunuzun fonları. Önce emülatörü kapatın.
+
+A .vms or .dci file from a Dreamcast memory card. HP, EP, EVP and the six nutrients of your creature. Close the emulator first.
+= Dreamcast hafıza kartının .vms veya .dci dosyası. Yaratığınızın HP, EP, EVP değerleri ve altı besini. Önce emülatörü kapatın.
+
+A .vms or .dci file from a Dreamcast memory card. Truguts, pit droids, parts and podracers of up to four pilots. Close the emulator first.
+= Dreamcast hafıza kartının .vms veya .dci dosyası. En fazla dört pilotun Trugut'ları, pit droidleri, parçaları ve pod yarışçıları. Önce emülatörü kapatın.
+
+Game screen: Truguts, pit droids, parts and podracers of up to four pilots
+= Oyun ekranı: en fazla dört pilotun Trugut'ları, pit droidleri, parçaları ve pod yarışçıları
+
+Game screen: your driver's money
+= Oyun ekranı: sürücünüzün parası
+
+Game screen: funds
+= Oyun ekranı: fonlar
+
+Game screen: your team's cash
+= Oyun ekranı: takımınızın parası
+
+Game screen: the gems of each file
+= Oyun ekranı: her kaydın mücevherleri
+
+Game screen: money, lives and stats of every fighter
+= Oyun ekranı: her dövüşçünün parası, canları ve özellikleri
+
+Game screen: your creature's HP, EP, EVP and nutrients
+= Oyun ekranı: yaratığınızın HP, EP, EVP değerleri ve besinleri
+
+Game screen: the rank and score of every stage, SOS missions and languages
+= Oyun ekranı: her bölümün rütbesi ve skoru, SOS görevleri ve diller
+
+Game screen: rings, levels, skill points, seeds, coins and skills of Sonic, Amy, Knuckles and Tails
+= Oyun ekranı: Sonic, Amy, Knuckles ve Tails'in halkaları, seviyeleri, yetenek puanları, tohumları, paraları ve yetenekleri
+
+gamedata.sav from %APPDATA%\\SEGA\\SonicFrontiers\\steam\\<Steam id>. Rings, levels, skill points, seeds, coins and skills, also for Amy, Knuckles and Tails in the Final Horizon story. A save from the Switch opens too. Close the game first.
+= %APPDATA%\SEGA\SonicFrontiers\steam\<Steam kimliği> içindeki gamedata.sav. Halkalar, seviyeler, yetenek puanları, tohumlar, paralar ve yetenekler; Final Horizon hikâyesindeki Amy, Knuckles ve Tails için de. Switch kaydı da açılır. Önce oyunu kapatın.
+
+save<n>.sav from %APPDATA%\\Wayforward\\ShantaeSiren. The gems of each file. A save from the Switch opens too. Close the game first.
+= %APPDATA%\Wayforward\ShantaeSiren içindeki save<n>.sav. Her kaydın mücevherleri. Switch kaydı da açılır. Önce oyunu kapatın.
+
+savedata.xml from <game folder>\\savedata\\<Steam account number>. The rank and score of every stage, SOS missions and languages. Close the game first.
+= <oyun klasörü>\savedata\<Steam hesap numarası> içindeki savedata.xml. Her bölümün rütbesi ve skoru, SOS görevleri ve diller. Önce oyunu kapatın.
+
+savegame_file00.dat, or another numbered file, from a Switch save. Money, lives and stats of every fighter. The last three go by number. Close the game first.
+= Switch kaydından savegame_file00.dat ya da numaralı başka bir dosya. Her dövüşçünün parası, canları ve özellikleri. Son üçü numarayla gösterilir. Önce oyunu kapatın.
+
+player.dat from the game's save folder on a PlayStation 2 memory card. Your team's cash. Close the emulator first.
+= PlayStation 2 hafıza kartındaki oyun kayıt klasöründen player.dat. Takımınızın parası. Önce emülatörü kapatın.
+
+player.dat in the game's save folder on a PlayStation 2 card
+= PlayStation 2 kartındaki oyun kayıt klasöründe player.dat
+
+savegame_file00.dat (title id 0100394011C30000)
+= savegame_file00.dat (başlık kimliği 0100394011C30000)
+
+Nutrients
+= Besinler
+
+Calcium
+= Kalsiyum
+
+SOS missions cleared
+= Tamamlanan SOS görevleri
+
+Languages
+= Diller
+
+Stage records
+= Bölüm rekorları
+
+English
+= İngilizce
+
+French
+= Fransızca
+
+Italian
+= İtalyanca
+
+German
+= Almanca
+
+Spanish
+= İspanyolca
+
+Polish
+= Lehçe
+
+Russian
+= Rusça
+
+Ring count
+= Halka sayısı
+
+Ring level
+= Halka seviyesi
+
+Attack level
+= Saldırı seviyesi
+
+Red Seeds of Power
+= Kırmızı güç tohumları
+
+Blue Seeds of Defense
+= Mavi savunma tohumları
+
+Purple Coins
+= Mor paralar
+
+Treasure Tokens
+= Hazine jetonları
+
+Gold Cards
+= Altın kartlar
+
+EVP
+= EVP
+
+HC
+= HC
+
+NBIO
+= NBIO
+
+Scott
+= Scott
+
+Kim
+= Kim
+
+Stephen Stills
+= Stephen Stills
+
+Ramona
+= Ramona
+
+Shantae
+= Shantae
+
+Cyloop
+= Cyloop
+
+Quick Cyloop
+= Quick Cyloop
+
+Recovery Smash
+= Recovery Smash
+
+Air Trick
+= Air Trick
+
+Sonic Boom
+= Sonic Boom
+
+Loop Kick
+= Loop Kick
+
+Spin Slash
+= Spin Slash
+
+Stomp Attack
+= Stomp Attack
+
+Homing Shot
+= Homing Shot
+
+Cross Slash
+= Cross Slash
+
+Auto Combo
+= Auto Combo
+
+Slot 1: parts
+= Slot 1: parçalar
+
+Slot 1: condition
+= Slot 1: kondisyon
+
+Slot 1: podracers
+= Slot 1: pod yarışçıları
+
+Slot 2: parts
+= Slot 2: parçalar
+
+Slot 2: condition
+= Slot 2: kondisyon
+
+Slot 2: podracers
+= Slot 2: pod yarışçıları
+
+Slot 3: parts
+= Slot 3: parçalar
+
+Slot 3: condition
+= Slot 3: kondisyon
+
+Slot 3: podracers
+= Slot 3: pod yarışçıları
+
+Slot 4: parts
+= Slot 4: parçalar
+
+Slot 4: condition
+= Slot 4: kondisyon
+
+Slot 4: podracers
+= Slot 4: pod yarışçıları

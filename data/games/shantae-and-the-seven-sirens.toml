@@ -1,0 +1,25 @@
+name = "Shantae and the Seven Sirens"
+tab = "Shantae"
+accent = [150, 60, 170]
+kind = "Shantae and the Seven Sirens save"
+markers = []
+subtitle = '''save<n>.sav from %APPDATA%\Wayforward\ShantaeSiren. The gems of each file. A save from the Switch opens too. Close the game first.'''
+tiles = []
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Gems", "/Slot 1/Shantae/Gems"],
+]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Gems", "/Slot 2/Shantae/Gems"],
+]
+
+[[sections]]
+title = "Slot 3"
+rows = [
+    ["Gems", "/Slot 3/Shantae/Gems"],
+]

@@ -1,0 +1,12 @@
+!kind|Scott Pilgrim vs. The World: The Game (Nintendo Switch) save
+!size|5b4
+!is|0|19000000
+!is|290|0100000000050000d0020000
+%Characters|29c|70|Scott=0|Kim=1|Stephen Stills=2|Ramona=3|Character 5=4|Character 6=5|Character 7=6
+Money|40|f32|0..10000
+Lives|44|u32|0..9
+Defense|c|f32|0..100
+Speed|10|f32|0..100
+Willpower|14|f32|0..100
+Strength|18|f32|0..100
+%

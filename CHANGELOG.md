@@ -2,6 +2,16 @@
 
 ## Unreleased
 
+- New game: Rhapsody of Zephyr (Dreamcast) (money).
+- New game: Robot Wars: Arenas of Destruction (PlayStation 2) (your team's cash).
+- New game: Scott Pilgrim vs. The World: The Game (Switch) (money, lives and stats of every fighter).
+- New game: Seventh Cross: Evolution (Dreamcast) (your creature's HP, EP, EVP and nutrients).
+- New game: Shantae and the Seven Sirens (the gems of each file).
+- New game: Sonic Forces (the rank and score of every stage, SOS missions and languages).
+- New game: Sonic Frontiers (rings, levels, skill points, seeds, coins and skills, also for Amy, Knuckles and Tails).
+- New game: Speed Devils (Dreamcast) (your driver's money).
+- New game: Star Wars Episode I: Racer (Dreamcast) (Truguts, pit droids, parts and podracers of up to four pilots).
+- New game: Super Robot Wars Alpha (Dreamcast) (funds).
 - New game: Ape Escape 2 (PlayStation 2) (lives, cookies, coins, and the comics, tracks, movies, pictures and photos that are unlocked).
 - New game: Armored Core (PlayStation) (credits).
 - New game: Armored Core 2 (PlayStation 2) (credits, arena rank, and sorties and arena victories).

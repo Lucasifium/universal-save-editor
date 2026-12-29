@@ -1512,7 +1512,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>S</strong> (218)</summary>
+<summary><strong>S</strong> (221)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1558,6 +1558,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Shadowrun: Dragonfall - Director's Cut | *Latest point*: the scene, your runner and their nuyen. *Attribute points*: the points put into Body, Quickness, Strength, Charisma, Intelligence and Willpower, from 0 to 8. *Earlier points*: the same for every point the game can go back to. From `<save id>.sav`. |
 | Shadowrun: Hong Kong | *Latest point*: the scene, your runner and their nuyen. *Attribute points*: the points put into Body, Quickness, Strength, Charisma, Intelligence and Willpower, from 0 to 8. *Earlier points*: the same for every point the game can go back to. From `<save id>.sav`. |
 | Shadows of the Damned: Hella Remastered | *Garcia*: health, white and red gems and ammunition. |
+| Shantae and the Seven Sirens | *Shantae*: the gems of each file. Switch saves open too. |
 | Shape of Dreams | *Traveler*: stardust, spent stardust, completed reveries, preferred traveler and difficulty, from `r_profile<id>.json`. Mastery level, mastery points and the record of every traveler, from `r_stats<id>.json`. |
 | Sheltered | *Shelter*: rations, meat, water and oxygen, and each family member's health and five stats. |
 | Shenmue I | *Ryo*: money, tokens, the training of each move and throw, and capsule toys. |
@@ -1614,6 +1615,8 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Sonic 3 A.I.R. | *Saves*: lives, continues and emeralds. |
 | Sonic Adventure 2 | *Progress* (`SONIC2B__S01`): lives, rings, the three stories, upgrades, kart racing, and the rank, best score, time and rings of every mission. *Chao garden* (`SONIC2B__ALF`): races, and every Chao's type, garden, stats, looks, animal parts, medals and lessons. |
 | Sonic Adventure DX | *Save*: rings for the black market, every character's lives and whether their story is open, and the upgrades they found |
+| Sonic Forces | *Stages*: the rank and score of every stage, SOS missions cleared, and the voice and text languages. |
+| Sonic Frontiers | *Sonic*: rings, ring, speed, attack and defense levels, skill points, seeds, Purple Coins, Treasure Tokens, Gold Cards and skills, and the same for Amy, Knuckles and Tails in the Final Horizon story. Switch saves open too. |
 | Sonic Mania | *Slots*: all eight Mania Mode and three Encore Mode slots (state, character, zone, lives, score, each Chaos Emerald, continues, next special stage), Debug Mode and the other Mania Mode options, and the 32 Blue Spheres medallions. |
 | Sonic Robo Blast 2 | *Save*: lives, score and continues. |
 | Sonic the Hedgehog: Project '06 | *Lives*: the lives of each story, from `GameData.bin` or a slot file. |
@@ -2271,7 +2274,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>PlayStation 2</strong> (141)</summary>
+<summary><strong>PlayStation 2</strong> (142)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2369,6 +2372,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Resident Evil Code: Veronica X | *Health*: the health of Claire, Chris, Steve and Wesker, what each of them carries and what is in the item box. |
 | Resident Evil: Dead Aim | *Survivors*: the herbs, loaded rounds and ammunition of Bruce and Fong Ling. |
 | Robot Alchemic Drive | *Upgrades*: every upgrade of the pilot and the three robots in all six slots, and the controls. |
+| Robot Wars: Arenas of Destruction | *Team*: your team's cash. |
 | Rogue Galaxy | *Party*: zehn, hunter points, and the level, HP, AP and stats of all eight party members. |
 | Rygar: The Legendary Adventure | *Status*: life and stats, tablets and scrolls. |
 | Shadow Hearts | *Items*: cash, items and the souls Yuri can fuse with. |
@@ -2600,7 +2604,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>Switch</strong> (87)</summary>
+<summary><strong>Switch</strong> (88)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2669,6 +2673,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Poi: Explorer Edition | *Explorer* (`poi_save`): coins, tools and totals of all three save slots. |
 | Razed | *Runner* (`PlayerGameState_`): abilities, totals and finished levels. |
 | Samurai Jack: Battle Through Time | *Jack* (`SaveData`): money, skill points, health and energy of the first save slot. |
+| Scott Pilgrim vs. The World: The Game (Switch) | *Fighters*: money, lives, strength, defense, speed and willpower of every fighter. |
 | Skul: The Hero Slayer | *Skul* (`gruntRushSaveFile`): Dark Quartz, the people rescued and play counts. |
 | Snake Pass | *Levels* (`SnakeSave1`): open and finished levels and Snake Vision. |
 | Super Mario 3D World | *Levels* (`GameData.bin`): the Green Stars and stamp of every level. Wii U saves open too, with lives and coins. |
@@ -2831,7 +2836,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>Dreamcast</strong> (13)</summary>
+<summary><strong>Dreamcast</strong> (18)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2844,8 +2849,13 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Marvel vs. Capcom 2 | *Shop*: level, experience, points, and every character, color and stage from the shop. Dreamcast saves (`.vms`, `.dci`) open too. |
 | Power Stone 2 | *Shop* (`.vms`, `.dci`): the money for the Item Shop. |
 | Resident Evil Code: Veronica X | *Health*: the health of Claire, Chris, Steve and Wesker, what each of them carries and what is in the item box. |
+| Rhapsody of Zephyr (Dreamcast) | *Party* (`.vms`, `.dci`): the party's money. |
+| Seventh Cross: Evolution (Dreamcast) | *Creature* (`.vms`, `.dci`): HP, EP, EVP and the six nutrients of your creature. |
 | Shenmue | *Ryo*: money, tokens, moves and capsule toys. |
 | Skies of Arcadia | *Party*: gold, every character's level, stats, magic and equipment, items, crew, the ship's cannons and accessories, and super moves. |
+| Speed Devils (Dreamcast) | *Driver* (`.vms`, `.dci`): your driver's money. |
+| Star Wars Episode I: Racer (Dreamcast) | *Pilots* (`.vms`, `.dci`): Truguts, pit droids, parts and their condition, and podracers of up to four pilots. |
+| Super Robot Wars Alpha (Dreamcast) | *Army* (`.vms`, `.dci`): the funds of your army. |
 | Time Stalkers | *Party*: gold. |
 | Virtua Tennis | *Money*: the money to spend in World Circuit. |
 

@@ -78989,3 +78989,219 @@ The save folder on a PlayStation 2 card. Upgrades of the pilot and the three rob
 
 The save folder on a PlayStation 2 card. The energy of Jen's four demon forms. Close the emulator first.
 = PlayStation 2のメモリーカードのセーブフォルダー。ジェンの4つの魔性フォームのエネルギーを編集できます。先にエミュレーターを閉じてください。
+
+A .vms or .dci file from a Dreamcast memory card. The party's money. Close the emulator first.
+= ドリームキャストのメモリーカードの.vmsまたは.dciファイル。パーティーの所持金を編集できます。先にエミュレーターを閉じてください。
+
+A .vms or .dci file from a Dreamcast memory card. Your driver's money. Close the emulator first.
+= ドリームキャストのメモリーカードの.vmsまたは.dciファイル。ドライバーの所持金を編集できます。先にエミュレーターを閉じてください。
+
+A .vms or .dci file from a Dreamcast memory card. The funds of your army. Close the emulator first.
+= ドリームキャストのメモリーカードの.vmsまたは.dciファイル。部隊の資金を編集できます。先にエミュレーターを閉じてください。
+
+A .vms or .dci file from a Dreamcast memory card. HP, EP, EVP and the six nutrients of your creature. Close the emulator first.
+= ドリームキャストのメモリーカードの.vmsまたは.dciファイル。生物のHP、EP、EVPと6種類の栄養素を編集できます。先にエミュレーターを閉じてください。
+
+A .vms or .dci file from a Dreamcast memory card. Truguts, pit droids, parts and podracers of up to four pilots. Close the emulator first.
+= ドリームキャストのメモリーカードの.vmsまたは.dciファイル。最大4人のパイロットのトゥルーガット、ピットドロイド、パーツ、ポッドレーサーを編集できます。先にエミュレーターを閉じてください。
+
+Game screen: Truguts, pit droids, parts and podracers of up to four pilots
+= ゲーム画面：最大4人のパイロットのトゥルーガット、ピットドロイド、パーツ、ポッドレーサー
+
+Game screen: your driver's money
+= ゲーム画面：ドライバーの所持金
+
+Game screen: funds
+= ゲーム画面：資金
+
+Game screen: your team's cash
+= ゲーム画面：チームの所持金
+
+Game screen: the gems of each file
+= ゲーム画面：各ファイルのジェム
+
+Game screen: money, lives and stats of every fighter
+= ゲーム画面：各ファイターの所持金、残機、能力値
+
+Game screen: your creature's HP, EP, EVP and nutrients
+= ゲーム画面：生物のHP、EP、EVP、栄養素
+
+Game screen: the rank and score of every stage, SOS missions and languages
+= ゲーム画面：各ステージのランクとスコア、SOSミッション、言語
+
+Game screen: rings, levels, skill points, seeds, coins and skills of Sonic, Amy, Knuckles and Tails
+= ゲーム画面：ソニック、エミー、ナックルズ、テイルスのリング、レベル、スキルポイント、種、コイン、スキル
+
+gamedata.sav from %APPDATA%\\SEGA\\SonicFrontiers\\steam\\<Steam id>. Rings, levels, skill points, seeds, coins and skills, also for Amy, Knuckles and Tails in the Final Horizon story. A save from the Switch opens too. Close the game first.
+= %APPDATA%\SEGA\SonicFrontiers\steam\<Steam ID> の gamedata.sav。リング、レベル、スキルポイント、種、コイン、スキルを編集できます。Final Horizon のエミー、ナックルズ、テイルスにも対応。Switch のセーブデータも開けます。先にゲームを閉じてください。
+
+save<n>.sav from %APPDATA%\\Wayforward\\ShantaeSiren. The gems of each file. A save from the Switch opens too. Close the game first.
+= %APPDATA%\Wayforward\ShantaeSiren の save<n>.sav。各ファイルのジェムを編集できます。Switch のセーブデータも開けます。先にゲームを閉じてください。
+
+savedata.xml from <game folder>\\savedata\\<Steam account number>. The rank and score of every stage, SOS missions and languages. Close the game first.
+= <ゲームフォルダー>\savedata\<Steam アカウント番号> の savedata.xml。各ステージのランクとスコア、SOSミッション、言語を編集できます。先にゲームを閉じてください。
+
+savegame_file00.dat, or another numbered file, from a Switch save. Money, lives and stats of every fighter. The last three go by number. Close the game first.
+= Switch のセーブデータの savegame_file00.dat、または別の番号のファイル。各ファイターの所持金、残機、能力値を編集できます。最後の3人は番号で表示されます。先にゲームを閉じてください。
+
+player.dat from the game's save folder on a PlayStation 2 memory card. Your team's cash. Close the emulator first.
+= PlayStation 2のメモリーカードにあるゲームのセーブフォルダーの player.dat。チームの所持金を編集できます。先にエミュレーターを閉じてください。
+
+player.dat in the game's save folder on a PlayStation 2 card
+= PlayStation 2のメモリーカードにあるゲームのセーブフォルダーの player.dat
+
+savegame_file00.dat (title id 0100394011C30000)
+= savegame_file00.dat (タイトルID 0100394011C30000)
+
+Nutrients
+= 栄養素
+
+Calcium
+= カルシウム
+
+SOS missions cleared
+= クリアしたSOSミッション
+
+Languages
+= 言語
+
+Stage records
+= ステージ記録
+
+English
+= 英語
+
+French
+= フランス語
+
+Italian
+= イタリア語
+
+German
+= ドイツ語
+
+Spanish
+= スペイン語
+
+Polish
+= ポーランド語
+
+Russian
+= ロシア語
+
+Ring count
+= リングの数
+
+Ring level
+= リングレベル
+
+Attack level
+= 攻撃レベル
+
+Red Seeds of Power
+= 力の赤い種
+
+Blue Seeds of Defense
+= 守りの青い種
+
+Purple Coins
+= 紫コイン
+
+Treasure Tokens
+= お宝トークン
+
+Gold Cards
+= 金のカード
+
+EVP
+= EVP
+
+HC
+= HC
+
+NBIO
+= NBIO
+
+Scott
+= スコット
+
+Kim
+= キム
+
+Stephen Stills
+= スティーヴン・スティルス
+
+Ramona
+= ラモーナ
+
+Shantae
+= シャンティ
+
+Cyloop
+= サイループ
+
+Quick Cyloop
+= クイックサイループ
+
+Recovery Smash
+= リカバリースマッシュ
+
+Air Trick
+= エアトリック
+
+Sonic Boom
+= ソニックブーム
+
+Loop Kick
+= ループキック
+
+Spin Slash
+= スピンスラッシュ
+
+Stomp Attack
+= スタンプアタック
+
+Homing Shot
+= ホーミングショット
+
+Cross Slash
+= クロススラッシュ
+
+Auto Combo
+= オートコンボ
+
+Slot 1: parts
+= スロット1：パーツ
+
+Slot 1: condition
+= スロット1：状態
+
+Slot 1: podracers
+= スロット1：ポッドレーサー
+
+Slot 2: parts
+= スロット2：パーツ
+
+Slot 2: condition
+= スロット2：状態
+
+Slot 2: podracers
+= スロット2：ポッドレーサー
+
+Slot 3: parts
+= スロット3：パーツ
+
+Slot 3: condition
+= スロット3：状態
+
+Slot 3: podracers
+= スロット3：ポッドレーサー
+
+Slot 4: parts
+= スロット4：パーツ
+
+Slot 4: condition
+= スロット4：状態
+
+Slot 4: podracers
+= スロット4：ポッドレーサー

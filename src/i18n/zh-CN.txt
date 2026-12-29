@@ -78984,3 +78984,219 @@ The save folder on a PlayStation 2 card. Upgrades of the pilot and the three rob
 
 The save folder on a PlayStation 2 card. The energy of Jen's four demon forms. Close the emulator first.
 = PlayStation 2 记忆卡上的存档文件夹。可编辑 Jen 四种恶魔形态的能量。请先关闭模拟器。
+
+A .vms or .dci file from a Dreamcast memory card. The party's money. Close the emulator first.
+= Dreamcast 记忆卡的 .vms 或 .dci 文件。可编辑队伍的金钱。请先关闭模拟器。
+
+A .vms or .dci file from a Dreamcast memory card. Your driver's money. Close the emulator first.
+= Dreamcast 记忆卡的 .vms 或 .dci 文件。可编辑车手的金钱。请先关闭模拟器。
+
+A .vms or .dci file from a Dreamcast memory card. The funds of your army. Close the emulator first.
+= Dreamcast 记忆卡的 .vms 或 .dci 文件。可编辑部队的资金。请先关闭模拟器。
+
+A .vms or .dci file from a Dreamcast memory card. HP, EP, EVP and the six nutrients of your creature. Close the emulator first.
+= Dreamcast 记忆卡的 .vms 或 .dci 文件。可编辑生物的 HP、EP、EVP 和六种营养素。请先关闭模拟器。
+
+A .vms or .dci file from a Dreamcast memory card. Truguts, pit droids, parts and podracers of up to four pilots. Close the emulator first.
+= Dreamcast 记忆卡的 .vms 或 .dci 文件。可编辑最多四名车手的特鲁古特、维修机器人、零件和飞梭赛车。请先关闭模拟器。
+
+Game screen: Truguts, pit droids, parts and podracers of up to four pilots
+= 游戏界面：最多四名车手的特鲁古特、维修机器人、零件和飞梭赛车
+
+Game screen: your driver's money
+= 游戏界面：车手的金钱
+
+Game screen: funds
+= 游戏界面：资金
+
+Game screen: your team's cash
+= 游戏界面：队伍的资金
+
+Game screen: the gems of each file
+= 游戏界面：每个存档的宝石
+
+Game screen: money, lives and stats of every fighter
+= 游戏界面：每名角色的金钱、生命数和属性
+
+Game screen: your creature's HP, EP, EVP and nutrients
+= 游戏界面：生物的 HP、EP、EVP 和营养素
+
+Game screen: the rank and score of every stage, SOS missions and languages
+= 游戏界面：每个关卡的等级和分数、SOS 任务和语言
+
+Game screen: rings, levels, skill points, seeds, coins and skills of Sonic, Amy, Knuckles and Tails
+= 游戏界面：索尼克、艾咪、纳克鲁斯和塔尔斯的金环、等级、技能点、种子、硬币和技能
+
+gamedata.sav from %APPDATA%\\SEGA\\SonicFrontiers\\steam\\<Steam id>. Rings, levels, skill points, seeds, coins and skills, also for Amy, Knuckles and Tails in the Final Horizon story. A save from the Switch opens too. Close the game first.
+= %APPDATA%\SEGA\SonicFrontiers\steam\<Steam ID> 中的 gamedata.sav。可编辑金环、等级、技能点、种子、硬币和技能，也包括 Final Horizon 故事中的艾咪、纳克鲁斯和塔尔斯。也能打开 Switch 存档。请先关闭游戏。
+
+save<n>.sav from %APPDATA%\\Wayforward\\ShantaeSiren. The gems of each file. A save from the Switch opens too. Close the game first.
+= %APPDATA%\Wayforward\ShantaeSiren 中的 save<n>.sav。可编辑每个存档的宝石。也能打开 Switch 存档。请先关闭游戏。
+
+savedata.xml from <game folder>\\savedata\\<Steam account number>. The rank and score of every stage, SOS missions and languages. Close the game first.
+= <游戏文件夹>\savedata\<Steam 账号编号> 中的 savedata.xml。可编辑每个关卡的等级和分数、SOS 任务和语言。请先关闭游戏。
+
+savegame_file00.dat, or another numbered file, from a Switch save. Money, lives and stats of every fighter. The last three go by number. Close the game first.
+= Switch 存档中的 savegame_file00.dat 或其他编号的文件。可编辑每名角色的金钱、生命数和属性。最后三名以编号显示。请先关闭游戏。
+
+player.dat from the game's save folder on a PlayStation 2 memory card. Your team's cash. Close the emulator first.
+= PlayStation 2 记忆卡上游戏存档文件夹中的 player.dat。可编辑队伍的资金。请先关闭模拟器。
+
+player.dat in the game's save folder on a PlayStation 2 card
+= PlayStation 2 记忆卡上游戏存档文件夹中的 player.dat
+
+savegame_file00.dat (title id 0100394011C30000)
+= savegame_file00.dat (标题 ID 0100394011C30000)
+
+Nutrients
+= 营养素
+
+Calcium
+= 钙
+
+SOS missions cleared
+= 已完成的 SOS 任务
+
+Languages
+= 语言
+
+Stage records
+= 关卡记录
+
+English
+= 英语
+
+French
+= 法语
+
+Italian
+= 意大利语
+
+German
+= 德语
+
+Spanish
+= 西班牙语
+
+Polish
+= 波兰语
+
+Russian
+= 俄语
+
+Ring count
+= 金环数量
+
+Ring level
+= 金环等级
+
+Attack level
+= 攻击等级
+
+Red Seeds of Power
+= 力量红种子
+
+Blue Seeds of Defense
+= 防御蓝种子
+
+Purple Coins
+= 紫色硬币
+
+Treasure Tokens
+= 宝藏代币
+
+Gold Cards
+= 金卡
+
+EVP
+= EVP
+
+HC
+= HC
+
+NBIO
+= NBIO
+
+Scott
+= Scott
+
+Kim
+= Kim
+
+Stephen Stills
+= Stephen Stills
+
+Ramona
+= Ramona
+
+Shantae
+= Shantae
+
+Cyloop
+= Cyloop
+
+Quick Cyloop
+= Quick Cyloop
+
+Recovery Smash
+= Recovery Smash
+
+Air Trick
+= Air Trick
+
+Sonic Boom
+= Sonic Boom
+
+Loop Kick
+= Loop Kick
+
+Spin Slash
+= Spin Slash
+
+Stomp Attack
+= Stomp Attack
+
+Homing Shot
+= Homing Shot
+
+Cross Slash
+= Cross Slash
+
+Auto Combo
+= Auto Combo
+
+Slot 1: parts
+= 槽位1：零件
+
+Slot 1: condition
+= 槽位1：状况
+
+Slot 1: podracers
+= 槽位1：飞梭赛车
+
+Slot 2: parts
+= 槽位2：零件
+
+Slot 2: condition
+= 槽位2：状况
+
+Slot 2: podracers
+= 槽位2：飞梭赛车
+
+Slot 3: parts
+= 槽位3：零件
+
+Slot 3: condition
+= 槽位3：状况
+
+Slot 3: podracers
+= 槽位3：飞梭赛车
+
+Slot 4: parts
+= 槽位4：零件
+
+Slot 4: condition
+= 槽位4：状况
+
+Slot 4: podracers
+= 槽位4：飞梭赛车

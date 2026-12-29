@@ -1,0 +1,12 @@
+!kind|Seventh Cross: Evolution (Dreamcast) save
+!size|15800
+!text|1440|SeventhCross
+Creature>HP|1616|u16|1..999
+Creature>EP|1618|u16|0..999
+Creature>EVP|1624|u16|0..9999
+Nutrients>Water|1638|u16|0..9999
+Nutrients>Protein|163a|u16|0..9999
+Nutrients>Calcium|163c|u16|0..9999
+Nutrients>Fiber|163e|u16|0..9999
+Nutrients>HC|1640|u16|0..9999
+Nutrients>NBIO|1642|u16|0..9999

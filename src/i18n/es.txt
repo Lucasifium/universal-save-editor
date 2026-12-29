@@ -78986,3 +78986,219 @@ The save folder on a PlayStation 2 card. Upgrades of the pilot and the three rob
 
 The save folder on a PlayStation 2 card. The energy of Jen's four demon forms. Close the emulator first.
 = La carpeta de la partida en una tarjeta de PlayStation 2. La energía de las cuatro formas demoníacas de Jen. Cierra primero el emulador.
+
+A .vms or .dci file from a Dreamcast memory card. The party's money. Close the emulator first.
+= Un archivo .vms o .dci de una tarjeta de memoria de Dreamcast. El dinero del grupo. Cierra primero el emulador.
+
+A .vms or .dci file from a Dreamcast memory card. Your driver's money. Close the emulator first.
+= Un archivo .vms o .dci de una tarjeta de memoria de Dreamcast. El dinero de tu piloto. Cierra primero el emulador.
+
+A .vms or .dci file from a Dreamcast memory card. The funds of your army. Close the emulator first.
+= Un archivo .vms o .dci de una tarjeta de memoria de Dreamcast. Los fondos de tu ejército. Cierra primero el emulador.
+
+A .vms or .dci file from a Dreamcast memory card. HP, EP, EVP and the six nutrients of your creature. Close the emulator first.
+= Un archivo .vms o .dci de una tarjeta de memoria de Dreamcast. PV, EP, EVP y los seis nutrientes de tu criatura. Cierra primero el emulador.
+
+A .vms or .dci file from a Dreamcast memory card. Truguts, pit droids, parts and podracers of up to four pilots. Close the emulator first.
+= Un archivo .vms o .dci de una tarjeta de memoria de Dreamcast. Truguts, droides de boxes, piezas y vainas de carreras de hasta cuatro pilotos. Cierra primero el emulador.
+
+Game screen: Truguts, pit droids, parts and podracers of up to four pilots
+= Pantalla del juego: Truguts, droides de boxes, piezas y vainas de carreras de hasta cuatro pilotos
+
+Game screen: your driver's money
+= Pantalla del juego: el dinero de tu piloto
+
+Game screen: funds
+= Pantalla del juego: fondos
+
+Game screen: your team's cash
+= Pantalla del juego: el dinero de tu equipo
+
+Game screen: the gems of each file
+= Pantalla del juego: las gemas de cada partida
+
+Game screen: money, lives and stats of every fighter
+= Pantalla del juego: dinero, vidas y atributos de cada luchador
+
+Game screen: your creature's HP, EP, EVP and nutrients
+= Pantalla del juego: PV, EP, EVP y nutrientes de tu criatura
+
+Game screen: the rank and score of every stage, SOS missions and languages
+= Pantalla del juego: el rango y la puntuación de cada fase, las misiones SOS y los idiomas
+
+Game screen: rings, levels, skill points, seeds, coins and skills of Sonic, Amy, Knuckles and Tails
+= Pantalla del juego: anillos, niveles, puntos de habilidad, semillas, monedas y habilidades de Sonic, Amy, Knuckles y Tails
+
+gamedata.sav from %APPDATA%\\SEGA\\SonicFrontiers\\steam\\<Steam id>. Rings, levels, skill points, seeds, coins and skills, also for Amy, Knuckles and Tails in the Final Horizon story. A save from the Switch opens too. Close the game first.
+= gamedata.sav de %APPDATA%\SEGA\SonicFrontiers\steam\<ID de Steam>. Anillos, niveles, puntos de habilidad, semillas, monedas y habilidades, también de Amy, Knuckles y Tails en la historia Final Horizon. También abre partidas de Switch. Cierra primero el juego.
+
+save<n>.sav from %APPDATA%\\Wayforward\\ShantaeSiren. The gems of each file. A save from the Switch opens too. Close the game first.
+= save<n>.sav de %APPDATA%\Wayforward\ShantaeSiren. Las gemas de cada partida. También abre partidas de Switch. Cierra primero el juego.
+
+savedata.xml from <game folder>\\savedata\\<Steam account number>. The rank and score of every stage, SOS missions and languages. Close the game first.
+= savedata.xml de <carpeta del juego>\savedata\<número de cuenta de Steam>. El rango y la puntuación de cada fase, las misiones SOS y los idiomas. Cierra primero el juego.
+
+savegame_file00.dat, or another numbered file, from a Switch save. Money, lives and stats of every fighter. The last three go by number. Close the game first.
+= savegame_file00.dat, u otro archivo numerado, de una partida de Switch. Dinero, vidas y atributos de cada luchador. Los tres últimos van por número. Cierra primero el juego.
+
+player.dat from the game's save folder on a PlayStation 2 memory card. Your team's cash. Close the emulator first.
+= player.dat de la carpeta de la partida en una tarjeta de memoria de PlayStation 2. El dinero de tu equipo. Cierra primero el emulador.
+
+player.dat in the game's save folder on a PlayStation 2 card
+= player.dat en la carpeta de la partida de una tarjeta de PlayStation 2
+
+savegame_file00.dat (title id 0100394011C30000)
+= savegame_file00.dat (id. del título 0100394011C30000)
+
+Nutrients
+= Nutrientes
+
+Calcium
+= Calcio
+
+SOS missions cleared
+= Misiones SOS superadas
+
+Languages
+= Idiomas
+
+Stage records
+= Récords de fases
+
+English
+= Inglés
+
+French
+= Francés
+
+Italian
+= Italiano
+
+German
+= Alemán
+
+Spanish
+= Español
+
+Polish
+= Polaco
+
+Russian
+= Ruso
+
+Ring count
+= Número de anillos
+
+Ring level
+= Nivel de anillos
+
+Attack level
+= Nivel de ataque
+
+Red Seeds of Power
+= Semillas rojas de poder
+
+Blue Seeds of Defense
+= Semillas azules de defensa
+
+Purple Coins
+= Monedas moradas
+
+Treasure Tokens
+= Fichas de tesoro
+
+Gold Cards
+= Cartas doradas
+
+EVP
+= EVP
+
+HC
+= HC
+
+NBIO
+= NBIO
+
+Scott
+= Scott
+
+Kim
+= Kim
+
+Stephen Stills
+= Stephen Stills
+
+Ramona
+= Ramona
+
+Shantae
+= Shantae
+
+Cyloop
+= Cyloop
+
+Quick Cyloop
+= Quick Cyloop
+
+Recovery Smash
+= Recovery Smash
+
+Air Trick
+= Air Trick
+
+Sonic Boom
+= Sonic Boom
+
+Loop Kick
+= Loop Kick
+
+Spin Slash
+= Spin Slash
+
+Stomp Attack
+= Stomp Attack
+
+Homing Shot
+= Homing Shot
+
+Cross Slash
+= Cross Slash
+
+Auto Combo
+= Auto Combo
+
+Slot 1: parts
+= Ranura 1: piezas
+
+Slot 1: condition
+= Ranura 1: estado
+
+Slot 1: podracers
+= Ranura 1: vainas de carreras
+
+Slot 2: parts
+= Ranura 2: piezas
+
+Slot 2: condition
+= Ranura 2: estado
+
+Slot 2: podracers
+= Ranura 2: vainas de carreras
+
+Slot 3: parts
+= Ranura 3: piezas
+
+Slot 3: condition
+= Ranura 3: estado
+
+Slot 3: podracers
+= Ranura 3: vainas de carreras
+
+Slot 4: parts
+= Ranura 4: piezas
+
+Slot 4: condition
+= Ranura 4: estado
+
+Slot 4: podracers
+= Ranura 4: vainas de carreras

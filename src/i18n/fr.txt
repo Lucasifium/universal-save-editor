@@ -78985,3 +78985,219 @@ The save folder on a PlayStation 2 card. Upgrades of the pilot and the three rob
 
 The save folder on a PlayStation 2 card. The energy of Jen's four demon forms. Close the emulator first.
 = Le dossier de sauvegarde d'une carte PlayStation 2. L'énergie des quatre formes démoniaques de Jen. Fermez d'abord l'émulateur.
+
+A .vms or .dci file from a Dreamcast memory card. The party's money. Close the emulator first.
+= Un fichier .vms ou .dci d'une carte mémoire Dreamcast. L'argent du groupe. Fermez d'abord l'émulateur.
+
+A .vms or .dci file from a Dreamcast memory card. Your driver's money. Close the emulator first.
+= Un fichier .vms ou .dci d'une carte mémoire Dreamcast. L'argent de votre pilote. Fermez d'abord l'émulateur.
+
+A .vms or .dci file from a Dreamcast memory card. The funds of your army. Close the emulator first.
+= Un fichier .vms ou .dci d'une carte mémoire Dreamcast. Les fonds de votre armée. Fermez d'abord l'émulateur.
+
+A .vms or .dci file from a Dreamcast memory card. HP, EP, EVP and the six nutrients of your creature. Close the emulator first.
+= Un fichier .vms ou .dci d'une carte mémoire Dreamcast. PV, EP, EVP et les six nutriments de votre créature. Fermez d'abord l'émulateur.
+
+A .vms or .dci file from a Dreamcast memory card. Truguts, pit droids, parts and podracers of up to four pilots. Close the emulator first.
+= Un fichier .vms ou .dci d'une carte mémoire Dreamcast. Truguts, droïdes mécaniciens, pièces et modules de course de quatre pilotes au plus. Fermez d'abord l'émulateur.
+
+Game screen: Truguts, pit droids, parts and podracers of up to four pilots
+= Écran de jeu : Truguts, droïdes mécaniciens, pièces et modules de course de quatre pilotes au plus
+
+Game screen: your driver's money
+= Écran de jeu : l'argent de votre pilote
+
+Game screen: funds
+= Écran de jeu : fonds
+
+Game screen: your team's cash
+= Écran de jeu : l'argent de votre équipe
+
+Game screen: the gems of each file
+= Écran de jeu : les gemmes de chaque partie
+
+Game screen: money, lives and stats of every fighter
+= Écran de jeu : argent, vies et statistiques de chaque combattant
+
+Game screen: your creature's HP, EP, EVP and nutrients
+= Écran de jeu : PV, EP, EVP et nutriments de votre créature
+
+Game screen: the rank and score of every stage, SOS missions and languages
+= Écran de jeu : le rang et le score de chaque niveau, les missions SOS et les langues
+
+Game screen: rings, levels, skill points, seeds, coins and skills of Sonic, Amy, Knuckles and Tails
+= Écran de jeu : anneaux, niveaux, points de compétence, graines, pièces et compétences de Sonic, Amy, Knuckles et Tails
+
+gamedata.sav from %APPDATA%\\SEGA\\SonicFrontiers\\steam\\<Steam id>. Rings, levels, skill points, seeds, coins and skills, also for Amy, Knuckles and Tails in the Final Horizon story. A save from the Switch opens too. Close the game first.
+= gamedata.sav de %APPDATA%\SEGA\SonicFrontiers\steam\<ID Steam>. Anneaux, niveaux, points de compétence, graines, pièces et compétences, aussi pour Amy, Knuckles et Tails dans l'histoire Final Horizon. Une sauvegarde de la Switch s'ouvre aussi. Fermez d'abord le jeu.
+
+save<n>.sav from %APPDATA%\\Wayforward\\ShantaeSiren. The gems of each file. A save from the Switch opens too. Close the game first.
+= save<n>.sav de %APPDATA%\Wayforward\ShantaeSiren. Les gemmes de chaque partie. Une sauvegarde de la Switch s'ouvre aussi. Fermez d'abord le jeu.
+
+savedata.xml from <game folder>\\savedata\\<Steam account number>. The rank and score of every stage, SOS missions and languages. Close the game first.
+= savedata.xml de <dossier du jeu>\savedata\<numéro de compte Steam>. Le rang et le score de chaque niveau, les missions SOS et les langues. Fermez d'abord le jeu.
+
+savegame_file00.dat, or another numbered file, from a Switch save. Money, lives and stats of every fighter. The last three go by number. Close the game first.
+= savegame_file00.dat, ou un autre fichier numéroté, d'une sauvegarde Switch. Argent, vies et statistiques de chaque combattant. Les trois derniers portent un numéro. Fermez d'abord le jeu.
+
+player.dat from the game's save folder on a PlayStation 2 memory card. Your team's cash. Close the emulator first.
+= player.dat du dossier de sauvegarde du jeu sur une carte mémoire PlayStation 2. L'argent de votre équipe. Fermez d'abord l'émulateur.
+
+player.dat in the game's save folder on a PlayStation 2 card
+= player.dat dans le dossier de sauvegarde du jeu sur une carte PlayStation 2
+
+savegame_file00.dat (title id 0100394011C30000)
+= savegame_file00.dat (ID du titre 0100394011C30000)
+
+Nutrients
+= Nutriments
+
+Calcium
+= Calcium
+
+SOS missions cleared
+= Missions SOS réussies
+
+Languages
+= Langues
+
+Stage records
+= Records des niveaux
+
+English
+= Anglais
+
+French
+= Français
+
+Italian
+= Italien
+
+German
+= Allemand
+
+Spanish
+= Espagnol
+
+Polish
+= Polonais
+
+Russian
+= Russe
+
+Ring count
+= Nombre d'anneaux
+
+Ring level
+= Niveau d'anneaux
+
+Attack level
+= Niveau d'attaque
+
+Red Seeds of Power
+= Graines rouges de puissance
+
+Blue Seeds of Defense
+= Graines bleues de défense
+
+Purple Coins
+= Pièces violettes
+
+Treasure Tokens
+= Jetons de trésor
+
+Gold Cards
+= Cartes dorées
+
+EVP
+= EVP
+
+HC
+= HC
+
+NBIO
+= NBIO
+
+Scott
+= Scott
+
+Kim
+= Kim
+
+Stephen Stills
+= Stephen Stills
+
+Ramona
+= Ramona
+
+Shantae
+= Shantae
+
+Cyloop
+= Cyloop
+
+Quick Cyloop
+= Quick Cyloop
+
+Recovery Smash
+= Recovery Smash
+
+Air Trick
+= Air Trick
+
+Sonic Boom
+= Sonic Boom
+
+Loop Kick
+= Loop Kick
+
+Spin Slash
+= Spin Slash
+
+Stomp Attack
+= Stomp Attack
+
+Homing Shot
+= Homing Shot
+
+Cross Slash
+= Cross Slash
+
+Auto Combo
+= Auto Combo
+
+Slot 1: parts
+= Emplacement 1 : pièces
+
+Slot 1: condition
+= Emplacement 1 : condition
+
+Slot 1: podracers
+= Emplacement 1 : modules de course
+
+Slot 2: parts
+= Emplacement 2 : pièces
+
+Slot 2: condition
+= Emplacement 2 : condition
+
+Slot 2: podracers
+= Emplacement 2 : modules de course
+
+Slot 3: parts
+= Emplacement 3 : pièces
+
+Slot 3: condition
+= Emplacement 3 : condition
+
+Slot 3: podracers
+= Emplacement 3 : modules de course
+
+Slot 4: parts
+= Emplacement 4 : pièces
+
+Slot 4: condition
+= Emplacement 4 : condition
+
+Slot 4: podracers
+= Emplacement 4 : modules de course

@@ -78988,3 +78988,219 @@ The save folder on a PlayStation 2 card. Upgrades of the pilot and the three rob
 
 The save folder on a PlayStation 2 card. The energy of Jen's four demon forms. Close the emulator first.
 = Folder zapisu na karcie PlayStation 2. Energia czterech demonicznych form Jen. Najpierw zamknij emulator.
+
+A .vms or .dci file from a Dreamcast memory card. The party's money. Close the emulator first.
+= Plik .vms lub .dci z karty pamięci Dreamcast. Pieniądze drużyny. Najpierw zamknij emulator.
+
+A .vms or .dci file from a Dreamcast memory card. Your driver's money. Close the emulator first.
+= Plik .vms lub .dci z karty pamięci Dreamcast. Pieniądze twojego kierowcy. Najpierw zamknij emulator.
+
+A .vms or .dci file from a Dreamcast memory card. The funds of your army. Close the emulator first.
+= Plik .vms lub .dci z karty pamięci Dreamcast. Fundusze twojej armii. Najpierw zamknij emulator.
+
+A .vms or .dci file from a Dreamcast memory card. HP, EP, EVP and the six nutrients of your creature. Close the emulator first.
+= Plik .vms lub .dci z karty pamięci Dreamcast. HP, EP, EVP i sześć składników odżywczych twojego stworzenia. Najpierw zamknij emulator.
+
+A .vms or .dci file from a Dreamcast memory card. Truguts, pit droids, parts and podracers of up to four pilots. Close the emulator first.
+= Plik .vms lub .dci z karty pamięci Dreamcast. Truguty, droidy serwisowe, części i ścigacze maksymalnie czterech pilotów. Najpierw zamknij emulator.
+
+Game screen: Truguts, pit droids, parts and podracers of up to four pilots
+= Ekran gry: truguty, droidy serwisowe, części i ścigacze maksymalnie czterech pilotów
+
+Game screen: your driver's money
+= Ekran gry: pieniądze twojego kierowcy
+
+Game screen: funds
+= Ekran gry: fundusze
+
+Game screen: your team's cash
+= Ekran gry: pieniądze twojej drużyny
+
+Game screen: the gems of each file
+= Ekran gry: klejnoty w każdym zapisie
+
+Game screen: money, lives and stats of every fighter
+= Ekran gry: pieniądze, życia i statystyki każdego wojownika
+
+Game screen: your creature's HP, EP, EVP and nutrients
+= Ekran gry: HP, EP, EVP i składniki odżywcze twojego stworzenia
+
+Game screen: the rank and score of every stage, SOS missions and languages
+= Ekran gry: ranga i wynik każdego poziomu, misje SOS i języki
+
+Game screen: rings, levels, skill points, seeds, coins and skills of Sonic, Amy, Knuckles and Tails
+= Ekran gry: pierścienie, poziomy, punkty umiejętności, nasiona, monety i umiejętności Sonica, Amy, Knucklesa i Tailsa
+
+gamedata.sav from %APPDATA%\\SEGA\\SonicFrontiers\\steam\\<Steam id>. Rings, levels, skill points, seeds, coins and skills, also for Amy, Knuckles and Tails in the Final Horizon story. A save from the Switch opens too. Close the game first.
+= gamedata.sav z %APPDATA%\SEGA\SonicFrontiers\steam\<ID Steam>. Pierścienie, poziomy, punkty umiejętności, nasiona, monety i umiejętności, także Amy, Knucklesa i Tailsa w historii Final Horizon. Otwiera też zapis ze Switcha. Najpierw zamknij grę.
+
+save<n>.sav from %APPDATA%\\Wayforward\\ShantaeSiren. The gems of each file. A save from the Switch opens too. Close the game first.
+= save<n>.sav z %APPDATA%\Wayforward\ShantaeSiren. Klejnoty w każdym zapisie. Otwiera też zapis ze Switcha. Najpierw zamknij grę.
+
+savedata.xml from <game folder>\\savedata\\<Steam account number>. The rank and score of every stage, SOS missions and languages. Close the game first.
+= savedata.xml z <folder gry>\savedata\<numer konta Steam>. Ranga i wynik każdego poziomu, misje SOS i języki. Najpierw zamknij grę.
+
+savegame_file00.dat, or another numbered file, from a Switch save. Money, lives and stats of every fighter. The last three go by number. Close the game first.
+= savegame_file00.dat lub inny numerowany plik z zapisu Switcha. Pieniądze, życia i statystyki każdego wojownika. Trzej ostatni mają numery. Najpierw zamknij grę.
+
+player.dat from the game's save folder on a PlayStation 2 memory card. Your team's cash. Close the emulator first.
+= player.dat z folderu zapisu gry na karcie pamięci PlayStation 2. Pieniądze twojej drużyny. Najpierw zamknij emulator.
+
+player.dat in the game's save folder on a PlayStation 2 card
+= player.dat w folderze zapisu gry na karcie PlayStation 2
+
+savegame_file00.dat (title id 0100394011C30000)
+= savegame_file00.dat (ID tytułu 0100394011C30000)
+
+Nutrients
+= Składniki odżywcze
+
+Calcium
+= Wapń
+
+SOS missions cleared
+= Ukończone misje SOS
+
+Languages
+= Języki
+
+Stage records
+= Rekordy poziomów
+
+English
+= Angielski
+
+French
+= Francuski
+
+Italian
+= Włoski
+
+German
+= Niemiecki
+
+Spanish
+= Hiszpański
+
+Polish
+= Polski
+
+Russian
+= Rosyjski
+
+Ring count
+= Liczba pierścieni
+
+Ring level
+= Poziom pierścieni
+
+Attack level
+= Poziom ataku
+
+Red Seeds of Power
+= Czerwone nasiona mocy
+
+Blue Seeds of Defense
+= Niebieskie nasiona obrony
+
+Purple Coins
+= Fioletowe monety
+
+Treasure Tokens
+= Żetony skarbów
+
+Gold Cards
+= Złote karty
+
+EVP
+= EVP
+
+HC
+= HC
+
+NBIO
+= NBIO
+
+Scott
+= Scott
+
+Kim
+= Kim
+
+Stephen Stills
+= Stephen Stills
+
+Ramona
+= Ramona
+
+Shantae
+= Shantae
+
+Cyloop
+= Cyloop
+
+Quick Cyloop
+= Quick Cyloop
+
+Recovery Smash
+= Recovery Smash
+
+Air Trick
+= Air Trick
+
+Sonic Boom
+= Sonic Boom
+
+Loop Kick
+= Loop Kick
+
+Spin Slash
+= Spin Slash
+
+Stomp Attack
+= Stomp Attack
+
+Homing Shot
+= Homing Shot
+
+Cross Slash
+= Cross Slash
+
+Auto Combo
+= Auto Combo
+
+Slot 1: parts
+= Slot 1: części
+
+Slot 1: condition
+= Slot 1: kondycja
+
+Slot 1: podracers
+= Slot 1: ścigacze
+
+Slot 2: parts
+= Slot 2: części
+
+Slot 2: condition
+= Slot 2: kondycja
+
+Slot 2: podracers
+= Slot 2: ścigacze
+
+Slot 3: parts
+= Slot 3: części
+
+Slot 3: condition
+= Slot 3: kondycja
+
+Slot 3: podracers
+= Slot 3: ścigacze
+
+Slot 4: parts
+= Slot 4: części
+
+Slot 4: condition
+= Slot 4: kondycja
+
+Slot 4: podracers
+= Slot 4: ścigacze
