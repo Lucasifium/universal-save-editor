@@ -1707,7 +1707,10 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
             let c = fmt::ff16::chunk(png).ok_or("the save's picture has lost its save data")?;
             png_replace(png, &fmt::ff16::CHUNK, &fmt::ff16::repack_chunk(c, *entry, &data)?)?
         }
-        Layer::KhPng { png, entry, .. } => png_replace(png, &fmt::khpng::CHUNK, &fmt::khpng::repack(png, *entry, &data)?)?,
+        Layer::KhPng { png, entry, .. } => {
+            let archive = fmt::khpng::repack(png, *entry, &data)?;
+            if fmt::khpng::is_console(png) { archive } else { png_replace(png, &fmt::khpng::CHUNK, &archive)? }
+        }
         Layer::PngChunk { png, chunk } => png_replace(png, chunk, &compress(ZlibEncoder::new(Vec::new(), Compression::default()), &data)?.finish().map_err(io)?)?,
         Layer::FileBundle { files, name } => {
             let mut out = Vec::new();
@@ -3238,7 +3241,9 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
                 if names.len() > 1 {
                     ctx.zip_entries = names;
                 }
-                ctx.hint = Some(if fmt::khbbs::looks(&plain) {
+                ctx.hint = Some(if fmt::khpng::is_console(data) {
+                    tx("Kingdom Hearts HD 1.5+2.5 ReMIX (PlayStation 4): one save slot of the file, the same save as the PlayStation 2 Final Mix. Pick another slot from the archive's list.").into()
+                } else if fmt::khbbs::looks(&plain) {
                     tx("Kingdom Hearts HD 1.5+2.5 ReMIX (PC): one save slot of the file. Close the game first; pick another slot from the archive's list.").into()
                 } else {
                     tx("Kingdom Hearts HD 1.5+2.5 ReMIX (PC): one save slot of the file, the same save as the PlayStation 2 Final Mix. Close the game first; pick another slot from the archive's list.").into()

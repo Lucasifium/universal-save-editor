@@ -1,0 +1,110 @@
+!kind|Hyrule Warriors: Definitive Edition save
+!size|3d8e4
+!is|0|00261015
+Player>Rupees|2b8|u32|0..9999999
+Materials>Metal Plate|1afe|u16|0..999
+Materials>Monster Tooth|1b00|u16|0..999
+Materials>Old Rag|1b02|u16|0..999
+Materials>Soldier's Uniform|1b04|u16|0..999
+Materials>Rock|1b06|u16|0..999
+Materials>Aeralfos Leather|1b08|u16|0..999
+Materials>Fiery Aeralfos Leather|1b0a|u16|0..999
+Materials>Gibdo Bandage|1b0c|u16|0..999
+Materials>ReDead Bandage|1b0e|u16|0..999
+Materials>Lizalfos Scale|1b10|u16|0..999
+Materials>Dinolfos Fang|1b12|u16|0..999
+Materials>Moblin Flank|1b14|u16|0..999
+Materials>Shield-Moblin Helmet|1b16|u16|0..999
+Materials>Piece of Darknut Armor|1b18|u16|0..999
+Materials>Stalmaster Wrist Bone|1b1a|u16|0..999
+Materials>Big Poe Necklace|1b1c|u16|0..999
+Materials>Essence of Icy Big Poe|1b1e|u16|0..999
+Materials>Hylian Captain Gauntlet|1b20|u16|0..999
+Materials>Goron Armor Breastplate|1b22|u16|0..999
+Materials>Ganon's Mane|1b24|u16|0..999
+Materials>King Dodongo's Claws|1b26|u16|0..999
+Materials>Gohma's Acid|1b28|u16|0..999
+Materials>Manhandla's Toxic Dust|1b2a|u16|0..999
+Materials>Argorok's Embers|1b2c|u16|0..999
+Materials>The Imprisoned's Scales|1b2e|u16|0..999
+Materials>Cia's Bracelet|1b30|u16|0..999
+Materials>Volga's Helmet|1b32|u16|0..999
+Materials>Wizzro's Robe|1b34|u16|0..999
+Materials>Link's Boots|1b36|u16|0..999
+Materials>Lana's Hair Clip|1b38|u16|0..999
+Materials>Zelda's Brooch|1b3a|u16|0..999
+Materials>Impa's Hair Band|1b3c|u16|0..999
+Materials>Ganondorf's Gauntlet|1b3e|u16|0..999
+Materials>Sheik's Kunai|1b40|u16|0..999
+Materials>Darunia's Spikes|1b42|u16|0..999
+Materials>Ruto's Earrings|1b44|u16|0..999
+Materials>Agitha's Basket|1b46|u16|0..999
+Materials>Midna's Hair|1b48|u16|0..999
+Materials>Fi's Heels|1b4a|u16|0..999
+Materials>Ghirahim's Sash|1b4c|u16|0..999
+Materials>Zant's Magic Gem|1b4e|u16|0..999
+Materials>Round Aeralfos Shield|1b50|u16|0..999
+Materials>Fiery Aeralfos Wing|1b52|u16|0..999
+Materials>Heavy Gibdo Sword|1b54|u16|0..999
+Materials>ReDead Knight Ashes|1b56|u16|0..999
+Materials>Lizalfos Gauntlet|1b58|u16|0..999
+Materials>Dinolfos Arm Guard|1b5a|u16|0..999
+Materials>Moblin Spear|1b5c|u16|0..999
+Materials>Metal Moblin Shield|1b5e|u16|0..999
+Materials>Large Darknut Sword|1b60|u16|0..999
+Materials>Stalmaster's Skull|1b62|u16|0..999
+Materials>Big Poe's Lantern|1b64|u16|0..999
+Materials>Icy Big Poe's Talisman|1b66|u16|0..999
+Materials>Holy Hylian Shield|1b68|u16|0..999
+Materials>Thick Goron Helmet|1b6a|u16|0..999
+Materials>Ganon's Fang|1b6c|u16|0..999
+Materials>King Dodongo's Crystal|1b6e|u16|0..999
+Materials>Gohma's Lens|1b70|u16|0..999
+Materials>Manhandla's Sapling|1b72|u16|0..999
+Materials>Argorok's Stone|1b74|u16|0..999
+Materials>The Imprisoned's Pillar|1b76|u16|0..999
+Materials>Cia's Staff|1b78|u16|0..999
+Materials>Volga's Dragon Spear|1b7a|u16|0..999
+Materials>Wizzro's Ring|1b7c|u16|0..999
+Materials>Link's Scarf|1b7e|u16|0..999
+Materials>Lana's Cloak|1b80|u16|0..999
+Materials>Zelda's Tiara|1b82|u16|0..999
+Materials>Impa's Breastplate|1b84|u16|0..999
+Materials>Ganondorf's Jewel|1b86|u16|0..999
+Materials>Sheik's Turban|1b88|u16|0..999
+Materials>Darunia's Bracelet|1b8a|u16|0..999
+Materials>Ruto's Scale|1b8c|u16|0..999
+Materials>Agitha's Pendant|1b8e|u16|0..999
+Materials>Midna's Fused Shadow|1b90|u16|0..999
+Materials>Fi's Crystal|1b92|u16|0..999
+Materials>Ghirahim's Cape|1b94|u16|0..999
+Materials>Zant's Helmet|1b96|u16|0..999
+Materials>Big Blin Hide|1b98|u16|0..999
+Materials>Stone Blin Buckler|1b9a|u16|0..999
+Materials>Monster Horn|1b9c|u16|0..999
+Materials>Big Blin Club|1b9e|u16|0..999
+Materials>Stone Blin Helmet|1ba0|u16|0..999
+Materials>Helmaroc Plume|1ba2|u16|0..999
+Materials>Phantom Ganon's Cape|1ba4|u16|0..999
+Materials>Twili Midna's Hairpin|1ba6|u16|0..999
+Materials>Young Link's Belt|1ba8|u16|0..999
+Materials>Tingle's Map|1baa|u16|0..999
+Materials>Linkle's Boots|1bac|u16|0..999
+Materials>Skull Kid's Hat|1bae|u16|0..999
+Materials>Pirate's Charm|1bb0|u16|0..999
+Materials>Tetra's Sandals|1bb2|u16|0..999
+Materials>King Daphnes's Robe|1bb4|u16|0..999
+Materials>Helmaroc King's Mask|1bb6|u16|0..999
+Materials>Phantom Ganon's Sword|1bb8|u16|0..999
+Materials>Twili Midna's Robe|1bba|u16|0..999
+Materials>Keaton Mask|1bbc|u16|0..999
+Materials>Tingle's Watch|1bbe|u16|0..999
+Materials>Linkle's Compass|1bc0|u16|0..999
+Materials>Majora's Mask|1bc2|u16|0..999
+Materials>Island Outfit|1bc4|u16|0..999
+Materials>Tetra's Bandana|1bc6|u16|0..999
+Materials>King Daphnes's Crown|1bc8|u16|0..999
+%Characters|33074|30|Link=0|Zelda=1|Sheik=2|Impa=3|Ganondorf=4|Darunia=5|Ruto=6|Agitha=7|Midna=8|Fi=9|Ghirahim=10|Zant=11|Lana=12|Cia=13|Volga=14|Wizzro=15|Twili Midna=16|Young Link=17|Tingle=18|Linkle=21|Skull Kid=22|Toon Link=23|Tetra=24|King Daphnes=25|Medli=26|Marin=27|Toon Zelda=28|Ravio=29|Yuga=30
+Level|20|u8+1|1..255
+Experience|18|u32|0..12842457
+Attack|12|u16|-

@@ -76970,6 +76970,258 @@ Game screen: health, max health and Whimsical Stars, and each weapon's type, lev
 Game screen: gold, every character's level, stats, magic and equipment, items, crew, the ship's cannons and accessories, and super moves
 = Schermata di gioco: oro, livello, statistiche, magia ed equipaggiamento di ogni personaggio, oggetti, equipaggio, cannoni e accessori della nave, e supermosse
 
+Medals, sound and ranking. Close the emulator first.
+= Medaglie, audio e classifica. Chiudi prima l'emulatore.
+
+save0.dat to save2.dat, one file per slot. E-tickets, health, paint, thinner and sketches. Close the emulator first.
+= Da save0.dat a save2.dat, un file per slot. E-ticket, salute, vernice, solvente e schizzi. Chiudi prima l'emulatore.
+
+autosave.lcgolsave. Levels, weapons, artifacts and relics. What is equipped can't be taken away. Close the game first.
+= autosave.lcgolsave. Livelli, armi, artefatti e reliquie. Ciò che è equipaggiato non si può togliere. Chiudi prima il gioco.
+
+Game screen: the cleared planets and medals of the normal and expert games, sound options and the ranking
+= Schermata di gioco: i pianeti completati e le medaglie delle modalità normale ed esperto, le opzioni audio e la classifica
+
+Game screen: e-tickets, health, paint, thinner and sketches
+= Schermata di gioco: e-ticket, salute, vernice, solvente e schizzi
+
+Game screen: levels, weapons, artifacts and relics
+= Schermata di gioco: livelli, armi, artefatti e reliquie
+
+Planets
+= Pianeti
+
+Expert cleared
+= Completato da esperto
+
+Expert medal
+= Medaglia da esperto
+
+Voice volume
+= Volume delle voci
+
+1st copy
+= 1ª copia
+
+2nd copy
+= 2ª copia
+
+Steam\\userdata\\<id>\\35150\\remote (older installs: 35130)
+= Steam\\userdata\\<id>\\35150\\remote (installazioni più vecchie: 35130)
+
+save0.dat to save2.dat (one file per slot)
+= da save0.dat a save2.dat (un file per slot)
+
+save.bin from the game's save folder. Vehicles, cups and online points. Close the emulator first.
+= save.bin dalla cartella dei salvataggi del gioco. Veicoli, coppe e punti online. Chiudi prima l'emulatore.
+
+Subsonic
+= Subsonic
+
+Supersonic
+= Supersonic
+
+Hypersonic
+= Hypersonic
+
+The file DictStr from the game's save folder. The skins of every fighter. Close the emulator first.
+= Il file DictStr dalla cartella dei salvataggi del gioco. I costumi di ogni lottatore. Chiudi prima l'emulatore.
+
+Skin 1
+= Costume 1
+
+Skin 2
+= Costume 2
+
+Skin 3
+= Costume 3
+
+Skin 4
+= Costume 4
+
+The decrypted game0 (one file per save). Gil, crystal points, items, atmaliths and materials.
+= Il game0 decifrato (un file per salvataggio). Guil, punti cristallo, oggetti, atmaliti e materiali.
+
+Crystal Points
+= Punti cristallo
+
+Sets every material to 99, the most the game keeps of each.
+= Porta ogni materiale a 99, il massimo che il gioco conserva.
+
+Sets every material to 999, the most the game keeps of each.
+= Porta ogni materiale a 999, il massimo che il gioco conserva.
+
+Atmaliths
+= Atmaliti
+
+The file progession from the game's save folder. The puzzle pieces found on every track. Close the emulator first.
+= Il file progession dalla cartella dei salvataggi del gioco. I pezzi di puzzle trovati su ogni tracciato. Chiudi prima l'emulatore.
+
+Puzzle piece 1
+= Pezzo di puzzle 1
+
+Puzzle piece 2
+= Pezzo di puzzle 2
+
+Puzzle piece 3
+= Pezzo di puzzle 3
+
+A .vms or .dci file from a Dreamcast memory card. Cash, lives, health and ammo of each saved game. Close the emulator first.
+= Un file .vms o .dci da una memory card Dreamcast. Soldi, vite, salute e munizioni di ogni partita. Chiudi prima l'emulatore.
+
+data0001.bin and the files beside it, from a decrypted save. Precious gems, open mining sites and the volumes.
+= data0001.bin e i file accanto, da un salvataggio decifrato. Gemme preziose, miniere aperte e volumi.
+
+Mining sites
+= Miniere
+
+A .vms or .dci file from a Dreamcast memory card. The player's bankroll. Close the emulator first.
+= Un file .vms o .dci da una memory card Dreamcast. I soldi del giocatore. Chiudi prima l'emulatore.
+
+Bankroll
+= Fondo cassa
+
+Cents
+= Centesimi
+
+zmha.bin from the game's save folder. Rupees, characters and materials. Close the emulator first.
+= zmha.bin dalla cartella dei salvataggi del gioco. Rupie, personaggi e materiali. Chiudi prima l'emulatore.
+
+The decrypted zmha.bin of version 1.6 of the game. Rupees, characters and materials.
+= Lo zmha.bin decifrato della versione 1.6 del gioco. Rupie, personaggi e materiali.
+
+APP.BIN from the game's save folder. Rupees, characters, materials and the item cards of the adventure maps. Close the emulator first.
+= APP.BIN dalla cartella dei salvataggi del gioco. Rupie, personaggi, materiali e le carte oggetto delle mappe avventura. Chiudi prima l'emulatore.
+
+Adventure Map
+= Mappa avventura
+
+Master Quest Map
+= Mappa Master Quest
+
+Twilight Map
+= Mappa Twilight
+
+Termina Map
+= Mappa di Termina
+
+STATE from the save's folder. The experience points Cole can spend on powers. Close the emulator first.
+= STATE dalla cartella del salvataggio. I punti esperienza che Cole può spendere in poteri. Chiudi prima l'emulatore.
+
+The file SaveData from the game's save folder. Story mode, the Lost Chapter and party mode. Close the emulator first.
+= Il file SaveData dalla cartella dei salvataggi del gioco. La modalità storia, il capitolo perduto e la modalità festa. Chiudi prima l'emulatore.
+
+Beat Points
+= Beat Points
+
+Story mode completed
+= Modalità storia completata
+
+Lost Chapter completed
+= Capitolo perduto completato
+
+Party mode unlocked
+= Modalità festa sbloccata
+
+data0000.bin and the files beside it, from a decrypted save. The supplies of your base.
+= data0000.bin e i file accanto, da un salvataggio decifrato. Le scorte della tua base.
+
+Bauxite
+= Bauxite
+
+Instant construction
+= Costruzione istantanea
+
+Instant repair
+= Riparazione istantanea
+
+Development material
+= Materiale di sviluppo
+
+Improvement material
+= Materiale di miglioramento
+
+Furniture coins
+= Monete per i mobili
+
+Strategy points
+= Punti strategia
+
+Kingdom Hearts HD 1.5+2.5 ReMIX (PlayStation 4): one save slot of the file, the same save as the PlayStation 2 Final Mix. Pick another slot from the archive's list.
+= Kingdom Hearts HD 1.5+2.5 ReMIX (PlayStation 4): uno slot del file, lo stesso salvataggio del Final Mix per PlayStation 2. Scegli un altro slot dall'elenco dell'archivio.
+
+Game screen: vehicles, the cups of every league and online points
+= Schermata di gioco: veicoli, coppe di ogni lega e punti online
+
+Game screen: the four skins of every fighter
+= Schermata di gioco: i quattro costumi di ogni lottatore
+
+Game screen: gil, crystal points, items, atmaliths and all 310 materials with a Max crafting materials button
+= Schermata di gioco: guil, punti cristallo, oggetti, atmaliti e tutti i 310 materiali, con un pulsante Materiali di creazione al massimo
+
+Game screen: the puzzle pieces found on every track
+= Schermata di gioco: i pezzi di puzzle trovati su ogni tracciato
+
+Game screen: cash, lives, health and ammo of each saved game
+= Schermata di gioco: soldi, vite, salute e munizioni di ogni partita
+
+Game screen: precious gems, open mining sites and volumes
+= Schermata di gioco: gemme preziose, miniere aperte e volumi
+
+Game screen: which scenes are unlocked, on hard as well, and the high scores
+= Schermata di gioco: le scene sbloccate, anche a difficile, e i punteggi migliori
+
+Game screen: a player's bankroll
+= Schermata di gioco: i soldi di un giocatore
+
+Game screen: rupees, every character's level and experience, all materials with a Max crafting materials button, and the item cards of the four adventure maps
+= Schermata di gioco: rupie, livello ed esperienza di ogni personaggio, tutti i materiali con un pulsante Materiali di creazione al massimo e le carte oggetto delle quattro mappe avventura
+
+Cemu keeps it in mlc01\\usr\\save\\00050000, in a folder for the game and one for each user
+= Cemu lo tiene in mlc01\\usr\\save\\00050000, in una cartella per il gioco e una per ogni utente
+
+Game screen: rupees, the level and experience of all 29 characters, and all 102 materials with a Max crafting materials button
+= Schermata di gioco: rupie, livello ed esperienza di tutti i 29 personaggi e tutti i 102 materiali con un pulsante Materiali di creazione al massimo
+
+Game screen: rupees, the level and experience of all 29 characters, and all 102 materials with a Max crafting materials button (saves of version 1.6)
+= Schermata di gioco: rupie, livello ed esperienza di tutti i 29 personaggi e tutti i 102 materiali con un pulsante Materiali di creazione al massimo (salvataggi della versione 1.6)
+
+Game screen: experience points to spend on powers
+= Schermata di gioco: punti esperienza da spendere in poteri
+
+Game screen: story mode, the Lost Chapter and party mode
+= Schermata di gioco: la modalità storia, il capitolo perduto e la modalità festa
+
+Game screen: fuel, ammunition, steel, bauxite and the construction, repair, development and improvement materials
+= Schermata di gioco: carburante, munizioni, acciaio, bauxite e i materiali di costruzione, riparazione, sviluppo e miglioramento
+
+Game screen: munny, difficulty, magic levels, party members and the stock of every item in each save slot of Kingdom Hearts Final Mix and Kingdom Hearts II Final Mix
+= Schermata di gioco: munny, difficoltà, livelli di magia, membri del gruppo e quantità di ogni oggetto in ogni slot di Kingdom Hearts Final Mix e Kingdom Hearts II Final Mix
+
+SAVE0.DAT (every slot in one file)
+= SAVE0.DAT (tutti gli slot in un file)
+
+save.bin (title id 01009510001CA000)
+= save.bin (ID titolo 01009510001CA000)
+
+DictStr (title id 01002F600C684000)
+= DictStr (ID titolo 01002F600C684000)
+
+zmha.bin (title id 0100AE00096EA000)
+= zmha.bin (ID titolo 0100AE00096EA000)
+
+SaveData (title id 0100830008426000)
+= SaveData (ID titolo 0100830008426000)
+
+game0 and up
+= game0 e successivi
+
+data0001.bin and up
+= data0001.bin e successivi
+
+data0000.bin and up
+= data0000.bin e successivi
+
 Game screen: the player's name, the campaign difficulty, and the best score and number of plays of every mission
 = Schermata di gioco: il nome del giocatore, la difficoltà della campagna, il punteggio migliore e il numero di partite di ogni missione
 
