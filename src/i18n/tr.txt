@@ -72829,3 +72829,171 @@ Ima
 
 Gold nuggets collected
 = Toplanan altın külçeleri
+
+Game screen: soul fragments and difficulty points
+= Oyun ekranı: ruh parçaları ve zorluk puanları
+
+The Profile1.sav file from the SaveGames folder. Soul fragments and difficulty points. Close the game first.
+= SaveGames klasöründeki Profile1.sav dosyası. Ruh parçaları ve zorluk puanları. Önce oyunu kapatın.
+
+Game screen: gold and experience
+= Oyun ekranı: altın ve deneyim
+
+The 0.sav file from the SaveGames folder. Gold and experience. Close the game first.
+= SaveGames klasöründeki 0.sav dosyası. Altın ve deneyim. Önce oyunu kapatın.
+
+Game screen: every currency you own
+= Oyun ekranı: sahip olduğunuz tüm para birimleri
+
+The SaveGame.sav file from the SaveGames folder. Every currency you own. Close the game first.
+= SaveGames klasöründeki SaveGame.sav dosyası. Sahip olduğunuz tüm para birimleri. Önce oyunu kapatın.
+
+Game screen: money and crystals
+= Oyun ekranı: para ve kristaller
+
+The GL-0.sav file from the SaveGames folder. Money and crystals. Close the game first.
+= SaveGames klasöründeki GL-0.sav dosyası. Para ve kristaller. Önce oyunu kapatın.
+
+Game screen: gold coins, crystals and hero levels
+= Oyun ekranı: altın paralar, kristaller ve kahraman seviyeleri
+
+The BTDataSaveGame.sav file from the SaveGames folder. Gold coins, crystals and hero levels. Close the game first.
+= SaveGames klasöründeki BTDataSaveGame.sav dosyası. Altın paralar, kristaller ve kahraman seviyeleri. Önce oyunu kapatın.
+
+Game screen: credits for the armory
+= Oyun ekranı: cephanelik kredileri
+
+The Profile_v0_5_Release.sav file from the SaveGames folder. Credits for the armory. Close the game first.
+= SaveGames klasöründeki Profile_v0_5_Release.sav dosyası. Cephanelik kredileri. Önce oyunu kapatın.
+
+Game screen: gold and crystals
+= Oyun ekranı: altın ve kristaller
+
+The data.game file from the save folder. Gold and crystals. Close the game first.
+= Kayıt klasöründeki data.game dosyası. Altın ve kristaller. Önce oyunu kapatın.
+
+Game screen: the money of your casino
+= Oyun ekranı: kumarhanenizin parası
+
+The L_Design_NewMainWorld.sav file from the SaveGames folder. The money of your casino. Close the game first.
+= SaveGames klasöründeki L_Design_NewMainWorld.sav dosyası. Kumarhanenizin parası. Önce oyunu kapatın.
+
+Game screen: the credits of each player
+= Oyun ekranı: her oyuncunun kredisi
+
+The Slot_AutoSave.sav file from the SaveGames folder. The credits of each player. Close the game first.
+= SaveGames klasöründeki Slot_AutoSave.sav dosyası. Her oyuncunun kredisi. Önce oyunu kapatın.
+
+Game screen: your player level and its points
+= Oyun ekranı: oyuncu seviyeniz ve puanları
+
+The GAME.sav file from the SaveGames folder. Your player level and its points. Close the game first.
+= SaveGames klasöründeki GAME.sav dosyası. Oyuncu seviyeniz ve puanları. Önce oyunu kapatın.
+
+Game screen: the money of your store
+= Oyun ekranı: dükkânın parası
+
+The save_1.dat file from the save folder. The money of your store. Close the game first.
+= Kayıt klasöründeki save_1.dat dosyası. Dükkânın parası. Önce oyunu kapatın.
+
+Game screen: skill points of the first save slot
+= Oyun ekranı: ilk kayıt yuvasının yetenek puanları
+
+The SaveData.sav file from the SaveGames folder. Skill points of the first save slot. Close the game first.
+= SaveGames klasöründeki SaveData.sav dosyası. Ilk kayıt yuvasının yetenek puanları. Önce oyunu kapatın.
+
+Game screen: the currency you spend between runs
+= Oyun ekranı: turlar arasında harcadığınız para
+
+The SAVE_….sav file from the SaveGames folder. The currency you spend between runs. Close the game first.
+= SaveGames klasöründeki SAVE_….sav dosyası. Turlar arasında harcadığınız para. Önce oyunu kapatın.
+
+Game screen: coins, snacks, grenades, health and ammo
+= Oyun ekranı: jetonlar, atıştırmalıklar, bombalar, can ve mermi
+
+The Slot1.Bundle.save file from the save folder. Coins, snacks, grenades, health and ammo. Close the game first.
+= Kayıt klasöründeki Slot1.Bundle.save dosyası. Jetonlar, atıştırmalıklar, bombalar, can ve mermi. Önce oyunu kapatın.
+
+Game screen: health, armor, upgrade materials and ammo
+= Oyun ekranı: can, zırh, yükseltme malzemeleri ve mermi
+
+The <name>.sav file from the save folder. Health, armor, upgrade materials and ammo. Close the game first.
+= Kayıt klasöründeki <name>.sav dosyası. Can, zırh, yükseltme malzemeleri ve mermi. Önce oyunu kapatın.
+
+Game screen: your Hinterbucks
+= Oyun ekranı: Hinterbucks miktarınız
+
+The Inventory.hb file from the save folder. Your Hinterbucks. Close the game first.
+= Kayıt klasöründeki Inventory.hb dosyası. Hinterbucks miktarınız. Önce oyunu kapatın.
+
+Game screen: lives and score of each save slot
+= Oyun ekranı: her kayıt yuvasının can ve puanı
+
+The save.sav file of the game. Lives and score of each save slot. Close the game first.
+= Oyunun save.sav dosyası. Her kayıt yuvasının can ve puanı. Önce oyunu kapatın.
+
+Game screen: health, shields, healing items and score
+= Oyun ekranı: can, kalkanlar, iyileştirme eşyaları ve puan
+
+The Save.dat file of the game. Health, shields, healing items and score. Close the game first.
+= Oyunun Save.dat dosyası. Can, kalkanlar, iyileştirme eşyaları ve puan. Önce oyunu kapatın.
+
+Game screen: your T-Coins
+= Oyun ekranı: T-Coin miktarınız
+
+The SaveData.txt file of the game. Your T-Coins. Close the game first.
+= Oyunun SaveData.txt dosyası. T-Coin miktarınız. Önce oyunu kapatın.
+
+The save.ini file of the game. Your money. Close the game first.
+= Oyunun save.ini dosyası. Paranız. Önce oyunu kapatın.
+
+Game screen: your Kimetsu Points
+= Oyun ekranı: Kimetsu puanlarınız
+
+The DefaultData file from the SaveGames folder. Your Kimetsu Points. Close the game first.
+= SaveGames klasöründeki DefaultData dosyası. Kimetsu puanlarınız. Önce oyunu kapatın.
+
+Game screen: amber and leaflets
+= Oyun ekranı: kehribar ve yaprakçıklar
+
+The switchini.txt file of the game. Amber and leaflets. Close the game first.
+= Oyunun switchini.txt dosyası. Kehribar ve yaprakçıklar. Önce oyunu kapatın.
+
+Soul fragments
+= Ruh parçaları
+
+Difficulty points
+= Zorluk puanları
+
+Snacks
+= Atıştırmalıklar
+
+Ammo in magazine
+= Şarjördeki mermi
+
+Nanite cores
+= Nanit çekirdekleri
+
+Rare earth
+= Nadir toprak
+
+Accelerant
+= Hızlandırıcı
+
+Unrefined explosive
+= Ham patlayıcı
+
+Phoenix drivers
+= Anka sürücüleri
+
+Kimetsu Points
+= Kimetsu puanları
+
+Amber
+= Kehribar
+
+Leaflets
+= Yaprakçıklar
+
+switchini.txt (title id 0100B4D012490000)
+= switchini.txt (başlık kimliği 0100B4D012490000)

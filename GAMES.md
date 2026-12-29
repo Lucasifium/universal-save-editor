@@ -21,6 +21,28 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | 9 Kings | *Kings*: every king's experience and whether it is unlocked, which challenges are open, and the quest and multiplayer modes, from `9KingsSettings.json`. |
 | 9 Monkeys of Shaolin | *Upgrades*: the upgrade points of both players. |
 | 9 Years of Shadows | *Europa*: money, health and magic upgrades, notes, armor and moves. |
+| Abyssus | *Profile*: soul fragments and difficulty points, from `Profile1.sav`. |
+| Albacete Warrior | *Player*: health, shields, healing items and score, from `Save.dat`. |
+| Alien Hallway 2 | *Profile*: your money, from `save.ini`. |
+| Astro Looter: Survivor | *Profile*: gold and experience, from `0.sav`. |
+| Demon Slayer: The Hinokami Chronicles 2 | *Profile*: your Kimetsu Points, from `DefaultData`. |
+| Dungeons of Hinterberg | *Inventory*: your Hinterbucks, from `Inventory.hb`. |
+| Greedland | *Items*: money and crystals, from `GL-0.sav`. |
+| Grind Survivors | *Profile*: every currency you own, from `SaveGame.sav`. |
+| Hordes of Hunger | *Profile*: the currency you spend between runs, from `SAVE_….sav`. |
+| Let Them Come Onslaught | *Profile*: credits for the armory, from `Profile_v0_5_Release.sav`. |
+| Phantom Fury | *Player*: health, armor, upgrade materials and ammo, from `<name>.sav`. |
+| R.I.P. - Reincarnation Insurance Program | *Profile*: gold coins, crystals and hero levels, from `BTDataSaveGame.sav`. |
+| Slyders | *Profile*: gold and crystals, from `data.game`. |
+| Sonic Triple Trouble 16-Bit | *Player*: lives and score of each save slot, from `save.sav`. |
+| Storage Hunter Simulator | *Profile*: the credits of each player, from `Slot_AutoSave.sav`. |
+| Tetris Effect | *Player*: your player level and its points, from `GAME.sav`. |
+| The House Always Wins | *Casino*: the money of your casino, from `L_Design_NewMainWorld.sav`. |
+| Toy Shire | *Player*: your T-Coins, from `SaveData.txt`. |
+| Twisted Tower | *Player*: coins, snacks, grenades, health and ammo, from `Slot1.Bundle.save`. |
+| Wanted: Dead | *Skills*: skill points of the first save slot, from `SaveData.sav`. |
+| Wild West Supermarket Simulator | *Store*: the money of your store, from `save_1.dat`. |
+| Garden Story (Switch) | *Player*: amber and leaflets, from `switchini.txt`. |
 
 </details>
 

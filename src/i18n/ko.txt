@@ -72798,3 +72798,171 @@ Ima
 
 Gold nuggets collected
 = 모은 금덩이
+
+Game screen: soul fragments and difficulty points
+= 게임 화면: 영혼 파편과 난이도 포인트
+
+The Profile1.sav file from the SaveGames folder. Soul fragments and difficulty points. Close the game first.
+= SaveGames 폴더의 Profile1.sav 파일. 영혼 파편과 난이도 포인트. 먼저 게임을 종료하세요.
+
+Game screen: gold and experience
+= 게임 화면: 골드와 경험치
+
+The 0.sav file from the SaveGames folder. Gold and experience. Close the game first.
+= SaveGames 폴더의 0.sav 파일. 골드와 경험치. 먼저 게임을 종료하세요.
+
+Game screen: every currency you own
+= 게임 화면: 보유한 모든 재화
+
+The SaveGame.sav file from the SaveGames folder. Every currency you own. Close the game first.
+= SaveGames 폴더의 SaveGame.sav 파일. 보유한 모든 재화. 먼저 게임을 종료하세요.
+
+Game screen: money and crystals
+= 게임 화면: 돈과 크리스탈
+
+The GL-0.sav file from the SaveGames folder. Money and crystals. Close the game first.
+= SaveGames 폴더의 GL-0.sav 파일. 돈과 크리스탈. 먼저 게임을 종료하세요.
+
+Game screen: gold coins, crystals and hero levels
+= 게임 화면: 금화, 크리스탈, 영웅 레벨
+
+The BTDataSaveGame.sav file from the SaveGames folder. Gold coins, crystals and hero levels. Close the game first.
+= SaveGames 폴더의 BTDataSaveGame.sav 파일. 금화, 크리스탈, 영웅 레벨. 먼저 게임을 종료하세요.
+
+Game screen: credits for the armory
+= 게임 화면: 무기고에서 쓰는 크레딧
+
+The Profile_v0_5_Release.sav file from the SaveGames folder. Credits for the armory. Close the game first.
+= SaveGames 폴더의 Profile_v0_5_Release.sav 파일. 무기고에서 쓰는 크레딧. 먼저 게임을 종료하세요.
+
+Game screen: gold and crystals
+= 게임 화면: 골드와 크리스탈
+
+The data.game file from the save folder. Gold and crystals. Close the game first.
+= 세이브 폴더의 data.game 파일. 골드와 크리스탈. 먼저 게임을 종료하세요.
+
+Game screen: the money of your casino
+= 게임 화면: 카지노의 자금
+
+The L_Design_NewMainWorld.sav file from the SaveGames folder. The money of your casino. Close the game first.
+= SaveGames 폴더의 L_Design_NewMainWorld.sav 파일. 카지노의 자금. 먼저 게임을 종료하세요.
+
+Game screen: the credits of each player
+= 게임 화면: 플레이어별 크레딧
+
+The Slot_AutoSave.sav file from the SaveGames folder. The credits of each player. Close the game first.
+= SaveGames 폴더의 Slot_AutoSave.sav 파일. 플레이어별 크레딧. 먼저 게임을 종료하세요.
+
+Game screen: your player level and its points
+= 게임 화면: 플레이어 레벨과 그 포인트
+
+The GAME.sav file from the SaveGames folder. Your player level and its points. Close the game first.
+= SaveGames 폴더의 GAME.sav 파일. 플레이어 레벨과 그 포인트. 먼저 게임을 종료하세요.
+
+Game screen: the money of your store
+= 게임 화면: 가게의 자금
+
+The save_1.dat file from the save folder. The money of your store. Close the game first.
+= 세이브 폴더의 save_1.dat 파일. 가게의 자금. 먼저 게임을 종료하세요.
+
+Game screen: skill points of the first save slot
+= 게임 화면: 첫 번째 세이브 슬롯의 스킬 포인트
+
+The SaveData.sav file from the SaveGames folder. Skill points of the first save slot. Close the game first.
+= SaveGames 폴더의 SaveData.sav 파일. 첫 번째 세이브 슬롯의 스킬 포인트. 먼저 게임을 종료하세요.
+
+Game screen: the currency you spend between runs
+= 게임 화면: 도전 사이에 쓰는 재화
+
+The SAVE_….sav file from the SaveGames folder. The currency you spend between runs. Close the game first.
+= SaveGames 폴더의 SAVE_….sav 파일. 도전 사이에 쓰는 재화. 먼저 게임을 종료하세요.
+
+Game screen: coins, snacks, grenades, health and ammo
+= 게임 화면: 코인, 간식, 수류탄, 체력, 탄약
+
+The Slot1.Bundle.save file from the save folder. Coins, snacks, grenades, health and ammo. Close the game first.
+= 세이브 폴더의 Slot1.Bundle.save 파일. 코인, 간식, 수류탄, 체력, 탄약. 먼저 게임을 종료하세요.
+
+Game screen: health, armor, upgrade materials and ammo
+= 게임 화면: 체력, 방어구, 강화 재료, 탄약
+
+The <name>.sav file from the save folder. Health, armor, upgrade materials and ammo. Close the game first.
+= 세이브 폴더의 <name>.sav 파일. 체력, 방어구, 강화 재료, 탄약. 먼저 게임을 종료하세요.
+
+Game screen: your Hinterbucks
+= 게임 화면: 보유한 Hinterbucks
+
+The Inventory.hb file from the save folder. Your Hinterbucks. Close the game first.
+= 세이브 폴더의 Inventory.hb 파일. 보유한 Hinterbucks. 먼저 게임을 종료하세요.
+
+Game screen: lives and score of each save slot
+= 게임 화면: 세이브 슬롯별 목숨과 점수
+
+The save.sav file of the game. Lives and score of each save slot. Close the game first.
+= 게임의 save.sav 파일. 세이브 슬롯별 목숨과 점수. 먼저 게임을 종료하세요.
+
+Game screen: health, shields, healing items and score
+= 게임 화면: 체력, 방패, 회복 아이템, 점수
+
+The Save.dat file of the game. Health, shields, healing items and score. Close the game first.
+= 게임의 Save.dat 파일. 체력, 방패, 회복 아이템, 점수. 먼저 게임을 종료하세요.
+
+Game screen: your T-Coins
+= 게임 화면: 보유한 T-Coin
+
+The SaveData.txt file of the game. Your T-Coins. Close the game first.
+= 게임의 SaveData.txt 파일. 보유한 T-Coin. 먼저 게임을 종료하세요.
+
+The save.ini file of the game. Your money. Close the game first.
+= 게임의 save.ini 파일. 보유한 돈. 먼저 게임을 종료하세요.
+
+Game screen: your Kimetsu Points
+= 게임 화면: 보유한 귀멸 포인트
+
+The DefaultData file from the SaveGames folder. Your Kimetsu Points. Close the game first.
+= SaveGames 폴더의 DefaultData 파일. 보유한 귀멸 포인트. 먼저 게임을 종료하세요.
+
+Game screen: amber and leaflets
+= 게임 화면: 호박석과 리플렛
+
+The switchini.txt file of the game. Amber and leaflets. Close the game first.
+= 게임의 switchini.txt 파일. 호박석과 리플렛. 먼저 게임을 종료하세요.
+
+Soul fragments
+= 영혼 파편
+
+Difficulty points
+= 난이도 포인트
+
+Snacks
+= 간식
+
+Ammo in magazine
+= 탄창의 탄약
+
+Nanite cores
+= 나나이트 코어
+
+Rare earth
+= 희토류
+
+Accelerant
+= 촉진제
+
+Unrefined explosive
+= 미정제 폭약
+
+Phoenix drivers
+= 피닉스 드라이버
+
+Kimetsu Points
+= 귀멸 포인트
+
+Amber
+= 호박석
+
+Leaflets
+= 리플렛
+
+switchini.txt (title id 0100B4D012490000)
+= switchini.txt (타이틀 ID 0100B4D012490000)

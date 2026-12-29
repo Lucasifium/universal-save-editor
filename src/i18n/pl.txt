@@ -72832,3 +72832,171 @@ Ima
 
 Gold nuggets collected
 = Zebrane samorodki
+
+Game screen: soul fragments and difficulty points
+= Ekran gry: odłamki dusz i punkty trudności
+
+The Profile1.sav file from the SaveGames folder. Soul fragments and difficulty points. Close the game first.
+= Plik Profile1.sav z folderu SaveGames. Odłamki dusz i punkty trudności. Najpierw zamknij grę.
+
+Game screen: gold and experience
+= Ekran gry: złoto i doświadczenie
+
+The 0.sav file from the SaveGames folder. Gold and experience. Close the game first.
+= Plik 0.sav z folderu SaveGames. Złoto i doświadczenie. Najpierw zamknij grę.
+
+Game screen: every currency you own
+= Ekran gry: wszystkie posiadane waluty
+
+The SaveGame.sav file from the SaveGames folder. Every currency you own. Close the game first.
+= Plik SaveGame.sav z folderu SaveGames. Wszystkie posiadane waluty. Najpierw zamknij grę.
+
+Game screen: money and crystals
+= Ekran gry: pieniądze i kryształy
+
+The GL-0.sav file from the SaveGames folder. Money and crystals. Close the game first.
+= Plik GL-0.sav z folderu SaveGames. Pieniądze i kryształy. Najpierw zamknij grę.
+
+Game screen: gold coins, crystals and hero levels
+= Ekran gry: złote monety, kryształy i poziomy bohaterów
+
+The BTDataSaveGame.sav file from the SaveGames folder. Gold coins, crystals and hero levels. Close the game first.
+= Plik BTDataSaveGame.sav z folderu SaveGames. Złote monety, kryształy i poziomy bohaterów. Najpierw zamknij grę.
+
+Game screen: credits for the armory
+= Ekran gry: kredyty do zbrojowni
+
+The Profile_v0_5_Release.sav file from the SaveGames folder. Credits for the armory. Close the game first.
+= Plik Profile_v0_5_Release.sav z folderu SaveGames. Kredyty do zbrojowni. Najpierw zamknij grę.
+
+Game screen: gold and crystals
+= Ekran gry: złoto i kryształy
+
+The data.game file from the save folder. Gold and crystals. Close the game first.
+= Plik data.game z folderu zapisów. Złoto i kryształy. Najpierw zamknij grę.
+
+Game screen: the money of your casino
+= Ekran gry: pieniądze twojego kasyna
+
+The L_Design_NewMainWorld.sav file from the SaveGames folder. The money of your casino. Close the game first.
+= Plik L_Design_NewMainWorld.sav z folderu SaveGames. Pieniądze twojego kasyna. Najpierw zamknij grę.
+
+Game screen: the credits of each player
+= Ekran gry: kredyty każdego gracza
+
+The Slot_AutoSave.sav file from the SaveGames folder. The credits of each player. Close the game first.
+= Plik Slot_AutoSave.sav z folderu SaveGames. Kredyty każdego gracza. Najpierw zamknij grę.
+
+Game screen: your player level and its points
+= Ekran gry: poziom gracza i jego punkty
+
+The GAME.sav file from the SaveGames folder. Your player level and its points. Close the game first.
+= Plik GAME.sav z folderu SaveGames. Poziom gracza i jego punkty. Najpierw zamknij grę.
+
+Game screen: the money of your store
+= Ekran gry: pieniądze sklepu
+
+The save_1.dat file from the save folder. The money of your store. Close the game first.
+= Plik save_1.dat z folderu zapisów. Pieniądze sklepu. Najpierw zamknij grę.
+
+Game screen: skill points of the first save slot
+= Ekran gry: punkty umiejętności z pierwszego zapisu
+
+The SaveData.sav file from the SaveGames folder. Skill points of the first save slot. Close the game first.
+= Plik SaveData.sav z folderu SaveGames. Punkty umiejętności z pierwszego zapisu. Najpierw zamknij grę.
+
+Game screen: the currency you spend between runs
+= Ekran gry: waluta wydawana między podejściami
+
+The SAVE_….sav file from the SaveGames folder. The currency you spend between runs. Close the game first.
+= Plik SAVE_….sav z folderu SaveGames. Waluta wydawana między podejściami. Najpierw zamknij grę.
+
+Game screen: coins, snacks, grenades, health and ammo
+= Ekran gry: monety, przekąski, granaty, zdrowie i amunicja
+
+The Slot1.Bundle.save file from the save folder. Coins, snacks, grenades, health and ammo. Close the game first.
+= Plik Slot1.Bundle.save z folderu zapisów. Monety, przekąski, granaty, zdrowie i amunicja. Najpierw zamknij grę.
+
+Game screen: health, armor, upgrade materials and ammo
+= Ekran gry: zdrowie, pancerz, materiały do ulepszeń i amunicja
+
+The <name>.sav file from the save folder. Health, armor, upgrade materials and ammo. Close the game first.
+= Plik <name>.sav z folderu zapisów. Zdrowie, pancerz, materiały do ulepszeń i amunicja. Najpierw zamknij grę.
+
+Game screen: your Hinterbucks
+= Ekran gry: twoje Hinterbucks
+
+The Inventory.hb file from the save folder. Your Hinterbucks. Close the game first.
+= Plik Inventory.hb z folderu zapisów. Twoje Hinterbucks. Najpierw zamknij grę.
+
+Game screen: lives and score of each save slot
+= Ekran gry: życia i wynik każdego zapisu
+
+The save.sav file of the game. Lives and score of each save slot. Close the game first.
+= Plik save.sav gry. Życia i wynik każdego zapisu. Najpierw zamknij grę.
+
+Game screen: health, shields, healing items and score
+= Ekran gry: zdrowie, tarcze, przedmioty leczące i wynik
+
+The Save.dat file of the game. Health, shields, healing items and score. Close the game first.
+= Plik Save.dat gry. Zdrowie, tarcze, przedmioty leczące i wynik. Najpierw zamknij grę.
+
+Game screen: your T-Coins
+= Ekran gry: twoje T-Coiny
+
+The SaveData.txt file of the game. Your T-Coins. Close the game first.
+= Plik SaveData.txt gry. Twoje T-Coiny. Najpierw zamknij grę.
+
+The save.ini file of the game. Your money. Close the game first.
+= Plik save.ini gry. Twoje pieniądze. Najpierw zamknij grę.
+
+Game screen: your Kimetsu Points
+= Ekran gry: twoje punkty Kimetsu
+
+The DefaultData file from the SaveGames folder. Your Kimetsu Points. Close the game first.
+= Plik DefaultData z folderu SaveGames. Twoje punkty Kimetsu. Najpierw zamknij grę.
+
+Game screen: amber and leaflets
+= Ekran gry: bursztyny i listki
+
+The switchini.txt file of the game. Amber and leaflets. Close the game first.
+= Plik switchini.txt gry. Bursztyny i listki. Najpierw zamknij grę.
+
+Soul fragments
+= Odłamki dusz
+
+Difficulty points
+= Punkty trudności
+
+Snacks
+= Przekąski
+
+Ammo in magazine
+= Amunicja w magazynku
+
+Nanite cores
+= Rdzenie nanitów
+
+Rare earth
+= Metale ziem rzadkich
+
+Accelerant
+= Przyspieszacz
+
+Unrefined explosive
+= Nierafinowany materiał wybuchowy
+
+Phoenix drivers
+= Sterowniki Feniksa
+
+Kimetsu Points
+= Punkty Kimetsu
+
+Amber
+= Bursztyny
+
+Leaflets
+= Listki
+
+switchini.txt (title id 0100B4D012490000)
+= switchini.txt (ID tytułu 0100B4D012490000)

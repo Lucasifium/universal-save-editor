@@ -72830,3 +72830,171 @@ Ima
 
 Gold nuggets collected
 = 集めた金塊
+
+Game screen: soul fragments and difficulty points
+= ゲーム画面: ソウルの欠片と難易度ポイント
+
+The Profile1.sav file from the SaveGames folder. Soul fragments and difficulty points. Close the game first.
+= SaveGames フォルダーの Profile1.sav ファイル。ソウルの欠片と難易度ポイント。先にゲームを終了してください。
+
+Game screen: gold and experience
+= ゲーム画面: ゴールドと経験値
+
+The 0.sav file from the SaveGames folder. Gold and experience. Close the game first.
+= SaveGames フォルダーの 0.sav ファイル。ゴールドと経験値。先にゲームを終了してください。
+
+Game screen: every currency you own
+= ゲーム画面: 所持しているすべての通貨
+
+The SaveGame.sav file from the SaveGames folder. Every currency you own. Close the game first.
+= SaveGames フォルダーの SaveGame.sav ファイル。所持しているすべての通貨。先にゲームを終了してください。
+
+Game screen: money and crystals
+= ゲーム画面: お金とクリスタル
+
+The GL-0.sav file from the SaveGames folder. Money and crystals. Close the game first.
+= SaveGames フォルダーの GL-0.sav ファイル。お金とクリスタル。先にゲームを終了してください。
+
+Game screen: gold coins, crystals and hero levels
+= ゲーム画面: 金貨、クリスタル、ヒーローのレベル
+
+The BTDataSaveGame.sav file from the SaveGames folder. Gold coins, crystals and hero levels. Close the game first.
+= SaveGames フォルダーの BTDataSaveGame.sav ファイル。金貨、クリスタル、ヒーローのレベル。先にゲームを終了してください。
+
+Game screen: credits for the armory
+= ゲーム画面: 武器庫で使うクレジット
+
+The Profile_v0_5_Release.sav file from the SaveGames folder. Credits for the armory. Close the game first.
+= SaveGames フォルダーの Profile_v0_5_Release.sav ファイル。武器庫で使うクレジット。先にゲームを終了してください。
+
+Game screen: gold and crystals
+= ゲーム画面: ゴールドとクリスタル
+
+The data.game file from the save folder. Gold and crystals. Close the game first.
+= セーブフォルダーの data.game ファイル。ゴールドとクリスタル。先にゲームを終了してください。
+
+Game screen: the money of your casino
+= ゲーム画面: カジノの資金
+
+The L_Design_NewMainWorld.sav file from the SaveGames folder. The money of your casino. Close the game first.
+= SaveGames フォルダーの L_Design_NewMainWorld.sav ファイル。カジノの資金。先にゲームを終了してください。
+
+Game screen: the credits of each player
+= ゲーム画面: 各プレイヤーのクレジット
+
+The Slot_AutoSave.sav file from the SaveGames folder. The credits of each player. Close the game first.
+= SaveGames フォルダーの Slot_AutoSave.sav ファイル。各プレイヤーのクレジット。先にゲームを終了してください。
+
+Game screen: your player level and its points
+= ゲーム画面: プレイヤーレベルとそのポイント
+
+The GAME.sav file from the SaveGames folder. Your player level and its points. Close the game first.
+= SaveGames フォルダーの GAME.sav ファイル。プレイヤーレベルとそのポイント。先にゲームを終了してください。
+
+Game screen: the money of your store
+= ゲーム画面: 店の資金
+
+The save_1.dat file from the save folder. The money of your store. Close the game first.
+= セーブフォルダーの save_1.dat ファイル。店の資金。先にゲームを終了してください。
+
+Game screen: skill points of the first save slot
+= ゲーム画面: 最初のセーブスロットのスキルポイント
+
+The SaveData.sav file from the SaveGames folder. Skill points of the first save slot. Close the game first.
+= SaveGames フォルダーの SaveData.sav ファイル。最初のセーブスロットのスキルポイント。先にゲームを終了してください。
+
+Game screen: the currency you spend between runs
+= ゲーム画面: 挑戦の合間に使う通貨
+
+The SAVE_….sav file from the SaveGames folder. The currency you spend between runs. Close the game first.
+= SaveGames フォルダーの SAVE_….sav ファイル。挑戦の合間に使う通貨。先にゲームを終了してください。
+
+Game screen: coins, snacks, grenades, health and ammo
+= ゲーム画面: コイン、スナック、グレネード、体力、弾薬
+
+The Slot1.Bundle.save file from the save folder. Coins, snacks, grenades, health and ammo. Close the game first.
+= セーブフォルダーの Slot1.Bundle.save ファイル。コイン、スナック、グレネード、体力、弾薬。先にゲームを終了してください。
+
+Game screen: health, armor, upgrade materials and ammo
+= ゲーム画面: 体力、アーマー、強化素材、弾薬
+
+The <name>.sav file from the save folder. Health, armor, upgrade materials and ammo. Close the game first.
+= セーブフォルダーの <name>.sav ファイル。体力、アーマー、強化素材、弾薬。先にゲームを終了してください。
+
+Game screen: your Hinterbucks
+= ゲーム画面: Hinterbucks
+
+The Inventory.hb file from the save folder. Your Hinterbucks. Close the game first.
+= セーブフォルダーの Inventory.hb ファイル。Hinterbucks。先にゲームを終了してください。
+
+Game screen: lives and score of each save slot
+= ゲーム画面: 各セーブスロットの残機とスコア
+
+The save.sav file of the game. Lives and score of each save slot. Close the game first.
+= ゲームの save.sav ファイル。各セーブスロットの残機とスコア。先にゲームを終了してください。
+
+Game screen: health, shields, healing items and score
+= ゲーム画面: 体力、シールド、回復アイテム、スコア
+
+The Save.dat file of the game. Health, shields, healing items and score. Close the game first.
+= ゲームの Save.dat ファイル。体力、シールド、回復アイテム、スコア。先にゲームを終了してください。
+
+Game screen: your T-Coins
+= ゲーム画面: T-Coin
+
+The SaveData.txt file of the game. Your T-Coins. Close the game first.
+= ゲームの SaveData.txt ファイル。T-Coin。先にゲームを終了してください。
+
+The save.ini file of the game. Your money. Close the game first.
+= ゲームの save.ini ファイル。所持金。先にゲームを終了してください。
+
+Game screen: your Kimetsu Points
+= ゲーム画面: 鬼滅ポイント
+
+The DefaultData file from the SaveGames folder. Your Kimetsu Points. Close the game first.
+= SaveGames フォルダーの DefaultData ファイル。鬼滅ポイント。先にゲームを終了してください。
+
+Game screen: amber and leaflets
+= ゲーム画面: アンバーとリーフレット
+
+The switchini.txt file of the game. Amber and leaflets. Close the game first.
+= ゲームの switchini.txt ファイル。アンバーとリーフレット。先にゲームを終了してください。
+
+Soul fragments
+= ソウルの欠片
+
+Difficulty points
+= 難易度ポイント
+
+Snacks
+= スナック
+
+Ammo in magazine
+= マガジン内の弾薬
+
+Nanite cores
+= ナナイトコア
+
+Rare earth
+= レアアース
+
+Accelerant
+= 促進剤
+
+Unrefined explosive
+= 未精製爆薬
+
+Phoenix drivers
+= フェニックスドライバー
+
+Kimetsu Points
+= 鬼滅ポイント
+
+Amber
+= アンバー
+
+Leaflets
+= リーフレット
+
+switchini.txt (title id 0100B4D012490000)
+= switchini.txt（タイトルID 0100B4D012490000）
