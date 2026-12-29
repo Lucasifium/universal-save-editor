@@ -9,7 +9,7 @@ The games below open on a screen of their own (the first tab: *Character*, *Trai
 undo and checksums as everywhere else, and the *Values* and *Tree* tabs still show everything.
 
 <details>
-<summary><strong>#</strong> (9)</summary>
+<summary><strong>#</strong> (10)</summary>
 
 | Game | Screen |
 |---|---|

@@ -6,13 +6,14 @@
 //! check differs by the same bits as their CRC-32. So an edit keeps the length, and the fraction of the
 //! checkpoint's time is set to bring the CRC-32 back to what it was. That way the index stays right.
 
-use super::super::bytes::{le32_or_0, u32_at};
+use super::super::bytes::u32_at;
 use super::super::fields::{Builder, Checksum, Kind};
 use super::super::sums::crc32;
 use super::super::zlib::{unzlib_up_to, zlib};
 use super::ODD;
 use crate::tree::TreeDoc;
 use std::cell::Cell;
+use std::rc::Rc;
 
 const KIND: &str = "007 First Light checkpoint";
 const BIGGEST: usize = 32 << 20;
@@ -84,15 +85,15 @@ fn unpack(d: &[u8]) -> Option<([u8; 8], Vec<u8>)> {
 }
 
 enum Type {
-    Struct(String, Vec<usize>),
+    Struct(Rc<str>, Vec<usize>),
     List(usize),
-    Plain(String),
+    Plain(Rc<str>),
 }
 
 enum Item {
     /// Where a decimal is.
     Number(usize),
-    Text(String),
+    Text(Rc<str>),
     List(Vec<Item>),
     Other,
 }
@@ -100,7 +101,7 @@ enum Item {
 impl Item {
     fn text(&self) -> Option<&str> {
         match self {
-            Item::Text(s) => Some(s),
+            Item::Text(s) => Some(&**s),
             _ => None,
         }
     }
@@ -118,8 +119,10 @@ impl Item {
 struct Reader<'a> {
     d: &'a [u8],
     at: Cell<usize>,
-    texts: Vec<String>,
+    texts: Vec<Rc<str>>,
     types: Vec<Type>,
+    /// How many more values may be read: types can nest values that take up no bytes.
+    left: usize,
 }
 
 impl Reader<'_> {
@@ -138,14 +141,14 @@ impl Reader<'_> {
         Some(self.d[self.skip(1)?])
     }
 
-    fn text(&mut self) -> Option<String> {
+    fn text(&mut self) -> Option<Rc<str>> {
         let n = self.u32()?;
         if n >> 31 == 0 {
             return self.texts.get(n as usize).cloned();
         }
         let n = (n & 0x7FFF_FFFF) as usize;
         let at = self.skip(n)?;
-        let s = String::from_utf8_lossy(&self.d[at..at + n]).into_owned();
+        let s: Rc<str> = String::from_utf8_lossy(&self.d[at..at + n]).into();
         self.texts.push(s.clone());
         Some(s)
     }
@@ -181,10 +184,11 @@ impl Reader<'_> {
         if deep > 64 {
             return None;
         }
+        self.left = self.left.checked_sub(1)?;
         match self.types.get(kind)? {
             Type::Struct(name, parts) => {
                 let parts = parts.clone();
-                if name == "ZDynamicObject" {
+                if &**name == "ZDynamicObject" {
                     return self.item(*parts.first()?, deep + 1);
                 }
                 parts.into_iter().map(|p| self.item(p, deep + 1)).collect::<Option<_>>().map(Item::List)
@@ -202,7 +206,7 @@ impl Reader<'_> {
                 }
                 Some(Item::List(all))
             }
-            Type::Plain(name) => match name.as_str() {
+            Type::Plain(name) => match &**name {
                 "ZVariant" => {
                     let kind = self.kind(0)?;
                     self.item(kind, deep + 1)
@@ -232,7 +236,7 @@ fn slot(d: &[u8]) -> Option<Slot> {
     if !d.starts_with(START) {
         return None;
     }
-    let mut r = Reader { d, at: Cell::new(4), texts: vec![], types: vec![] };
+    let mut r = Reader { d, at: Cell::new(4), texts: vec![], types: vec![], left: 2 * d.len() + 64 };
     let kind = r.kind(0)?;
     let all = r.item(kind, 0)?;
     if r.at.get() != d.len() {
@@ -312,6 +316,7 @@ pub fn parse(outer: &[u8]) -> Result<TreeDoc, String> {
 
 #[cfg(test)]
 mod tests {
+    use super::super::super::bytes::le32_or_0;
     use super::*;
 
     /// Writes trees the way the game does, with the names it has seen by number.
