@@ -81957,9 +81957,6 @@ Difficulty (0 Hard, 1 Casual)
 Game screen: the difficulty. Every story flag, character, room and object opens by name in the Tree
 = 遊戲畫面：難度。所有劇情標記、角色、房間和物件都依名稱顯示在樹中
 
-Gas cans
-= 汽油罐
-
 <name>.gk3 from the game folder. The score, who has each item, and the events that have given their points. Close the game first.
 = 遊戲資料夾中的 <name>.gk3。分數、每件物品在誰手裡，以及已經給過分的事件。請先關閉遊戲。
 

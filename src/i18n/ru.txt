@@ -81956,9 +81956,6 @@ Difficulty (0 Hard, 1 Casual)
 Game screen: the difficulty. Every story flag, character, room and object opens by name in the Tree
 = Экран игры: сложность. Все сюжетные флаги, персонажи, комнаты и объекты открываются по именам в дереве
 
-Gas cans
-= Канистры с бензином
-
 <name>.gk3 from the game folder. The score, who has each item, and the events that have given their points. Close the game first.
 = <name>.gk3 из папки игры. Счёт, у кого какой предмет и какие события уже принесли очки. Сначала закройте игру.
 

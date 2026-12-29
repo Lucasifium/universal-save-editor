@@ -81926,9 +81926,6 @@ Difficulty (0 Hard, 1 Casual)
 Game screen: the difficulty. Every story flag, character, room and object opens by name in the Tree
 = 게임 화면: 난이도. 모든 스토리 플래그, 캐릭터, 방, 오브젝트가 트리에 이름으로 열립니다
 
-Gas cans
-= 휘발유 통
-
 <name>.gk3 from the game folder. The score, who has each item, and the events that have given their points. Close the game first.
 = 게임 폴더의 <name>.gk3. 점수, 각 아이템을 가진 사람, 점수를 이미 준 사건. 먼저 게임을 종료하세요.
 

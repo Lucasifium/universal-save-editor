@@ -81960,9 +81960,6 @@ Difficulty (0 Hard, 1 Casual)
 Game screen: the difficulty. Every story flag, character, room and object opens by name in the Tree
 = Spielansicht: der Schwierigkeitsgrad. Jedes Story-Flag, jede Figur, jeder Raum und jedes Objekt steht mit Namen im Baum
 
-Gas cans
-= Benzinkanister
-
 <name>.gk3 from the game folder. The score, who has each item, and the events that have given their points. Close the game first.
 = <name>.gk3 aus dem Spielordner. Die Punktzahl, wer jeden Gegenstand hat und welche Ereignisse ihre Punkte schon gegeben haben. Schließe zuerst das Spiel.
 

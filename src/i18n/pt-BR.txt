@@ -81959,9 +81959,6 @@ Difficulty (0 Hard, 1 Casual)
 Game screen: the difficulty. Every story flag, character, room and object opens by name in the Tree
 = Tela do jogo: a dificuldade. Cada marcador da história, personagem, sala e objeto aparece pelo nome na Árvore
 
-Gas cans
-= Galões de gasolina
-
 <name>.gk3 from the game folder. The score, who has each item, and the events that have given their points. Close the game first.
 = <name>.gk3 da pasta do jogo. A pontuação, quem tem cada item e os eventos que já deram seus pontos. Feche o jogo primeiro.
 

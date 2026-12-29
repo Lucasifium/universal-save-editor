@@ -81847,7 +81847,7 @@ Game screen: the scores in all ten high score tables
 = Écran de jeu : les scores des dix tableaux des meilleurs scores
 
 Game screen: essence to spend and relics. Talents and ammo are shown
-= Écran de jeu : essence à dépenser et reliques. Les talents et les munitions sont affichés
+= Écran de jeu : essence à dépenser et reliques. Les talents et les munitions sont affichés
 
 campaign.mlk. The money of every save slot. Close the game first.
 = campaign.mlk. L'argent de chaque emplacement de sauvegarde. Fermez d'abord le jeu.
@@ -81956,9 +81956,6 @@ Difficulty (0 Hard, 1 Casual)
 
 Game screen: the difficulty. Every story flag, character, room and object opens by name in the Tree
 = Écran de jeu : la difficulté. Chaque marqueur de l'histoire, personnage, lieu et objet s'ouvre par son nom dans l'Arbre
-
-Gas cans
-= Bidons d'essence
 
 <name>.gk3 from the game folder. The score, who has each item, and the events that have given their points. Close the game first.
 = <name>.gk3 dans le dossier du jeu. Le score, qui a chaque objet et les événements qui ont déjà donné leurs points. Fermez d'abord le jeu.

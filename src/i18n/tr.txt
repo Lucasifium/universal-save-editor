@@ -81957,9 +81957,6 @@ Difficulty (0 Hard, 1 Casual)
 Game screen: the difficulty. Every story flag, character, room and object opens by name in the Tree
 = Oyun ekranı: zorluk. Her hikâye işareti, karakter, oda ve nesne Ağaç'ta adıyla açılır
 
-Gas cans
-= Benzin bidonları
-
 <name>.gk3 from the game folder. The score, who has each item, and the events that have given their points. Close the game first.
 = Oyun klasöründeki <name>.gk3. Puan, her eşyanın kimde olduğu ve puanını vermiş olaylar. Önce oyunu kapat.
 

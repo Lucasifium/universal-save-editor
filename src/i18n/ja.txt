@@ -81961,9 +81961,6 @@ Difficulty (0 Hard, 1 Casual)
 Game screen: the difficulty. Every story flag, character, room and object opens by name in the Tree
 = ゲーム画面: 難易度。ストーリーフラグ、キャラクター、部屋、オブジェクトはツリーで名前付きで開きます
 
-Gas cans
-= ガソリン缶
-
 <name>.gk3 from the game folder. The score, who has each item, and the events that have given their points. Close the game first.
 = ゲームフォルダーの <name>.gk3。スコア、各アイテムの持ち主、得点済みの出来事。先にゲームを閉じてください。
 
