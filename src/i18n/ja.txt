@@ -72183,8 +72183,8 @@ release_state.txt and the other state files from the game's dialogic saves folde
 Coins (chapter 2)
 = コイン（第2章）
 
-progressdata.json from the game's save folder. Levels finished, stars and plush toys. Close the game first.
-= ゲームのセーブフォルダー内 progressdata.json。クリアしたレベル、星、ぬいぐるみ。先にゲームを終了してください。
+progressdata.json from the game's save folder. Levels finished and plush toys. Close the game first.
+= ゲームのセーブフォルダー内 progressdata.json。クリアしたレベルとぬいぐるみ。先にゲームを終了してください。
 
 Plush toys
 = ぬいぐるみ
@@ -76902,6 +76902,48 @@ Game screen: money and items
 
 Game screen: toilet paper and premium coins
 = ゲーム画面：トイレットペーパーとプレミアムコイン
+
+Medals, sound and ranking. Close the emulator first.
+= メダル、サウンド、ランキング。先にエミュレーターを閉じてください。
+
+save0.dat to save2.dat, one file per slot. E-tickets, health, paint, thinner and sketches. Close the emulator first.
+= save0.dat から save2.dat まで、スロットごとに1ファイル。Eチケット、体力、ペイント、うすめ液、スケッチ。先にエミュレーターを閉じてください。
+
+autosave.lcgolsave. Levels, weapons, artifacts and relics. What is equipped can't be taken away. Close the game first.
+= autosave.lcgolsave。レベル、武器、アーティファクト、レリック。装備中のものは外せません。先にゲームを閉じてください。
+
+Game screen: the cleared planets and medals of the normal and expert games, sound options and the ranking
+= ゲーム画面: 通常とエキスパートのクリア済みの惑星とメダル、サウンド設定、ランキング
+
+Game screen: e-tickets, health, paint, thinner and sketches
+= ゲーム画面: Eチケット、体力、ペイント、うすめ液、スケッチ
+
+Game screen: levels, weapons, artifacts and relics
+= ゲーム画面: レベル、武器、アーティファクト、レリック
+
+Planets
+= 惑星
+
+Expert cleared
+= エキスパートのクリア
+
+Expert medal
+= エキスパートのメダル
+
+Voice volume
+= ボイスの音量
+
+1st copy
+= 1個目
+
+2nd copy
+= 2個目
+
+Steam\\userdata\\<id>\\35150\\remote (older installs: 35130)
+= Steam\\userdata\\<id>\\35150\\remote (古いインストール: 35130)
+
+save0.dat to save2.dat (one file per slot)
+= save0.dat から save2.dat（スロットごとに1ファイル）
 
 save.bin from the game's save folder. Vehicles, cups and online points. Close the emulator first.
 = ゲームのセーブフォルダーにある save.bin。マシン、カップ、オンラインポイント。先にエミュレーターを閉じてください。
