@@ -410,7 +410,7 @@ pub fn parse_storage(d: &[u8]) -> Option<TreeDoc> {
         boxes.insert(key, Value::Object(slots));
     }
     let backend = Gen3Backend { raw: d.to_vec(), layout: l, fields: b.fields, mons: b.mons };
-    Some(TreeDoc::new(serde_json::json!({ "PC boxes": boxes }), b.editable, STORAGE_KIND, Box::new(backend)))
+    Some(TreeDoc::new(serde_json::json!({ "PC boxes": boxes }), b.editable, STORAGE_KIND, Box::new(backend)).with_note(crate::i18n::tx("Close the emulator first.")))
 }
 
 // ------------------------------------------------------------------ fields

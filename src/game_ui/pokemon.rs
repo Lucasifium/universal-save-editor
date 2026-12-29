@@ -121,7 +121,7 @@ fn pc_boxes(ui: &mut Ui, cx: &mut GameCtx) {
                 .collect();
             let id = format!("pk_box_sel_{t}");
             let sel = selection(ui, &id);
-            if let Some(i) = cell_grid(ui, &cells, 6, sel, ACCENT) {
+            if let Some(i) = cell_grid(ui, &cells, if slots.len() > 30 { 12 } else { 6 }, sel, ACCENT) {
                 select(ui, &id, if sel == Some(i) { None } else { Some(i) });
             }
             match selection(ui, &id).filter(|&i| i < slots.len()) {

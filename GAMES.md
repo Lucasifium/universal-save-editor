@@ -2580,8 +2580,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>GameCube</strong> (46)</summary>
-<summary><strong>GameCube</strong> (28)</summary>
+<summary><strong>GameCube</strong> (48)</summary>
 
 | Game | Screen |
 |---|---|
