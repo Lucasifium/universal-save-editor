@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- New game: The Legend of Zelda: A Link to the Past & Four Swords for Game Boy Advance (hearts, magic, rupees, bombs, arrows and items).
 - New game: Tales from the Borderlands (Fiona's money and items, and what happened in each episode).
 - New game: The Wolf Among Us (what happened in each episode).
 - New game: Batman: The Telltale Series (what happened in each episode).
@@ -58,6 +59,8 @@
 - New screen: Lands of Lore: The Throne of Chaos (hit points, magic, skill levels and experience of the party).
 - New screen: Eye of the Beholder II: The Legend of Darkmoon (hit points, food, level, experience, attributes and alignment of every character).
 - New screen: Moria (gold, experience, hit points, mana and attributes).
+- New game: Naruto Shippuden: Ultimate Ninja Storm 3 Full Burst (Ryo).
+- New game: Naruto Shippuden: Ultimate Ninja Storm Revolution (Ryo and medals).
 - New game: Aporia: Beyond the Valley (the energy of the vial).
 - New game: Codename: Iceman (score and carried items).
 - New game: Commander Keen: Invasion of the Vorticons (lives, ammo, score, ship parts and finished levels).

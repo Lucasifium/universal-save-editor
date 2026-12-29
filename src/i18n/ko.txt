@@ -76868,6 +76868,15 @@ Game screen: money and items
 Game screen: toilet paper and premium coins
 = 게임 화면: 화장지와 프리미엄 코인
 
+Close the emulator first. Health is in eighths of a heart, so 24 is three hearts. Only the first file is shown. The save is kept twice in the file; both copies and the file's check are written.
+= 먼저 에뮬레이터를 닫으세요. 체력은 하트 1/8 단위라서 24는 하트 3개입니다. 첫 번째 파일만 표시됩니다. 세이브는 파일 안에 두 번 들어 있으며, 두 사본과 파일의 체크섬이 모두 기록됩니다.
+
+An emulator's 8 KiB .sav save. The first file: hearts, magic, rupees, bombs and arrows, the sword, shield, tunic and the items.
+= 에뮬레이터의 8 KiB .sav 세이브. 첫 번째 파일: 하트, 마력, 루피, 폭탄과 화살, 검, 방패, 옷, 아이템.
+
+Game screen: hearts, magic, rupees, bombs, arrows and items of the first file
+= 게임 화면: 첫 번째 파일의 하트, 마력, 루피, 폭탄, 화살, 아이템
+
 Ankhs
 = 앙크
 
@@ -77125,6 +77134,20 @@ Knowledge points
 
 Fiona
 = 피오나
+
+# src/fmt/pc/naruto_storm.rs
+
+storm3.s or storm3trilogy.S from Steam\userdata\<account>\234670\remote. Your Ryo. Close the game first.
+= Steam\userdata\<account>\234670\remote의 storm3.s 또는 storm3trilogy.S. 료. 먼저 게임을 종료하세요.
+
+stormr.s from Steam\userdata\<account>\272510\remote. Your Ryo and medals. Close the game first.
+= Steam\userdata\<account>\272510\remote의 stormr.s. 료와 메달. 먼저 게임을 종료하세요.
+
+Game screen: Ryo
+= 게임 화면: 료
+
+Game screen: Ryo and medals
+= 게임 화면: 료와 메달
 
 Boulders cleared
 = 치운 바위
