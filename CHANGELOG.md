@@ -2,25 +2,7 @@
 
 ## Unreleased
 
-- New console game: Hyrule Warriors (rupees, characters, materials and adventure map items).
-- New console game: Hyrule Warriors: Definitive Edition (rupees, characters and materials).
-- New console game: Hyrule Warriors Legends (rupees, characters and materials).
-- New console game: Final Fantasy Explorers (gil, crystal points, items, atmaliths and materials).
-- New console game: Grand Theft Auto 2 on the Dreamcast (cash, lives, health and ammo).
-- New console game: Hoyle Casino on the Dreamcast (bankroll).
-- New console game: inFAMOUS (experience points).
-- New console game: Gravity Rush 2 (precious gems and mining sites).
-- New console game: FAST RMX (vehicles, cups and online points).
-- New console game: Garfield Kart: Furious Racing on the Switch (puzzle pieces).
-- New console game: Fight of Gods (skins).
-- New console game: Just Shapes & Beats (story, Lost Chapter and party mode).
-- New console game: Kantai Collection Kai (supplies).
-- New console game: Kingdom Hearts HD 1.5+2.5 ReMIX on the PS4 (Kingdom Hearts and Kingdom Hearts II).
-- New console game: Hotline Miami 2: Wrong Number on the PS Vita (scenes and high scores).
-- New game: Battlestations: Pacific (difficulty, and the best score of every mission).
-- New game: Clutch (money).
-- New game: Sword Coast Legends (gold, and the experience, health and attributes of the hero and companions).
-- New game: Wind Fantasy 2 aLIVE (money, items, health and magic).
+- New game: Lara Croft and the Guardian of Light (levels, weapons, artifacts and relics).
 - New game: Dynasty Warriors 3: Xtreme Legends for the PlayStation 2 (items).
 - New game: Dynasty Warriors 4: Xtreme Legends for the PlayStation 2 (every officer's stats and points, weapon experience, items, gold, bodyguard points).
 - New game: Dynasty Warriors 5: Empires for the PlayStation 2 (items and stats of the officers you created).
@@ -43,6 +25,27 @@
 - New game: Time Stalkers for the Dreamcast (gold).
 - New game: Viewtiful Joe 2 for the PlayStation 2 (health and VFX gauge, V-Boomerangs and bombs).
 - New game: Champions of Norrath for the PlayStation 2 (gold, attribute points, strength, intelligence, dexterity and stamina, health and mana).
+- New screen: Star Fox 64 for the Nintendo 64 (planets, medals and sound options).
+- New screen: Disney Epic Mickey for the Wii (e-tickets, health, paint, thinner and sketches).
+- New console game: Hyrule Warriors (rupees, characters, materials and adventure map items).
+- New console game: Hyrule Warriors: Definitive Edition (rupees, characters and materials).
+- New console game: Hyrule Warriors Legends (rupees, characters and materials).
+- New console game: Final Fantasy Explorers (gil, crystal points, items, atmaliths and materials).
+- New console game: Grand Theft Auto 2 on the Dreamcast (cash, lives, health and ammo).
+- New console game: Hoyle Casino on the Dreamcast (bankroll).
+- New console game: inFAMOUS (experience points).
+- New console game: Gravity Rush 2 (precious gems and mining sites).
+- New console game: FAST RMX (vehicles, cups and online points).
+- New console game: Garfield Kart: Furious Racing on the Switch (puzzle pieces).
+- New console game: Fight of Gods (skins).
+- New console game: Just Shapes & Beats (story, Lost Chapter and party mode).
+- New console game: Kantai Collection Kai (supplies).
+- New console game: Kingdom Hearts HD 1.5+2.5 ReMIX on the PS4 (Kingdom Hearts and Kingdom Hearts II).
+- New console game: Hotline Miami 2: Wrong Number on the PS Vita (scenes and high scores).
+- New game: Battlestations: Pacific (difficulty, and the best score of every mission).
+- New game: Clutch (money).
+- New game: Sword Coast Legends (gold, and the experience, health and attributes of the hero and companions).
+- New game: Wind Fantasy 2 aLIVE (money, items, health and magic).
 - Dynasty Warriors 8: Xtreme Legends: saves of another PC release open too.
 - New game: The Legend of Zelda: A Link to the Past & Four Swords for Game Boy Advance (hearts, magic, rupees, bombs, arrows and items).
 - New game: Tales from the Borderlands (Fiona's money and items, and what happened in each episode).
