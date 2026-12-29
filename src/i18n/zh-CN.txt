@@ -78787,9 +78787,6 @@ Awesomeness level
 Background
 = 背景
 
-Boxers
-= 拳击手
-
 Bronze cups
 = 铜杯
 
@@ -78798,9 +78795,6 @@ CampaignSave0 (or a DLC campaign save) from the game's save folder. Whether each
 
 CampaignSave0 (title id 01009B900401E000)
 = CampaignSave0（游戏 ID 01009B900401E000）
-
-Championship
-= 锦标赛
 
 Diamond cups
 = 钻石杯
@@ -81658,9 +81652,6 @@ Magic keys
 
 Talons
 = 爪币
-
-Jewels
-= 珠宝
 
 Raises every alchemy ingredient to 99, the most the game lets you carry.
 = 将每种炼金材料提升到 99，即游戏允许携带的上限。

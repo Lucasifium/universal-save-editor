@@ -78790,9 +78790,6 @@ Awesomeness level
 Background
 = Fundo
 
-Boxers
-= Boxeadores
-
 Bronze cups
 = Taças de bronze
 
@@ -78801,9 +78798,6 @@ CampaignSave0 (or a DLC campaign save) from the game's save folder. Whether each
 
 CampaignSave0 (title id 01009B900401E000)
 = CampaignSave0 (ID do título 01009B900401E000)
-
-Championship
-= Campeonato
 
 Diamond cups
 = Taças de diamante
@@ -81661,9 +81655,6 @@ Magic keys
 
 Talons
 = Garras
-
-Jewels
-= Joias
 
 Raises every alchemy ingredient to 99, the most the game lets you carry.
 = Leva cada ingrediente de alquimia a 99, o máximo que o jogo permite carregar.

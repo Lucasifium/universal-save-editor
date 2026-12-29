@@ -78787,9 +78787,6 @@ Awesomeness level
 Background
 = Фон
 
-Boxers
-= Боксёры
-
 Bronze cups
 = Бронзовые кубки
 
@@ -78798,9 +78795,6 @@ CampaignSave0 (or a DLC campaign save) from the game's save folder. Whether each
 
 CampaignSave0 (title id 01009B900401E000)
 = CampaignSave0 (ID игры 01009B900401E000)
-
-Championship
-= Чемпионат
 
 Diamond cups
 = Алмазные кубки
@@ -81658,9 +81652,6 @@ Magic keys
 
 Talons
 = Когти
-
-Jewels
-= Драгоценности
 
 Raises every alchemy ingredient to 99, the most the game lets you carry.
 = Доводит каждый алхимический ингредиент до 99, больше игра носить не даёт.

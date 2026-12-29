@@ -78788,9 +78788,6 @@ Awesomeness level
 Background
 = Arka plan
 
-Boxers
-= Boksörler
-
 Bronze cups
 = Bronz kupalar
 
@@ -78799,9 +78796,6 @@ CampaignSave0 (or a DLC campaign save) from the game's save folder. Whether each
 
 CampaignSave0 (title id 01009B900401E000)
 = CampaignSave0 (başlık kimliği 01009B900401E000)
-
-Championship
-= Şampiyona
 
 Diamond cups
 = Elmas kupalar
@@ -81659,9 +81653,6 @@ Magic keys
 
 Talons
 = Pençeler
-
-Jewels
-= Mücevherler
 
 Raises every alchemy ingredient to 99, the most the game lets you carry.
 = Her simya malzemesini oyunun taşımanıza izin verdiği en yüksek sayı olan 99'a çıkarır.

@@ -78792,9 +78792,6 @@ Awesomeness level
 Background
 = 背景
 
-Boxers
-= ボクサー
-
 Bronze cups
 = ブロンズカップ
 
@@ -78803,9 +78800,6 @@ CampaignSave0 (or a DLC campaign save) from the game's save folder. Whether each
 
 CampaignSave0 (title id 01009B900401E000)
 = CampaignSave0（タイトルID 01009B900401E000）
-
-Championship
-= チャンピオンシップ
 
 Diamond cups
 = ダイヤモンドカップ
@@ -81663,9 +81657,6 @@ Magic keys
 
 Talons
 = タロン
-
-Jewels
-= ジュエル
 
 Raises every alchemy ingredient to 99, the most the game lets you carry.
 = すべての錬金術の材料を、ゲームで持てる上限の99にします。
