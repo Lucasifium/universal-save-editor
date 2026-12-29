@@ -1,0 +1,18 @@
+name = "Albert Odyssey: Legend of Eldean"
+tab = "Party"
+accent = [90, 130, 190]
+kind = "Albert Odyssey: Legend of Eldean save"
+markers = ["/Party/Pike"]
+subtitle = '''The backup memory of a Saturn emulator (*.bkr, *.srm). The HP, MP and experience of the party. Close the game first.'''
+
+[[tables]]
+title = "Party"
+path = "/Party"
+name = []
+cols = [
+    ["HP", "/HP"],
+    ["Max HP", "/Most HP"],
+    ["MP", "/MP"],
+    ["Max MP", "/Most MP"],
+    ["Experience", "/Experience"],
+]

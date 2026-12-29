@@ -1,0 +1,31 @@
+name = "Metal Gear Solid: Snake Eater 3D"
+tab = "Snake"
+accent = [100, 120, 70]
+kind = "Metal Gear Solid: Snake Eater 3D save"
+markers = ["/Medical supplies"]
+subtitle = '''The decrypted save from Checkpoint, JKSM or GodMode9, or Citra's sdmc folder. Weapons, ammunition, items and medical supplies. -1 means you don't have it. Close the game first.'''
+
+[[lists]]
+title = "Weapons and ammunition"
+path = "/Weapons"
+shape = "map"
+
+[[lists]]
+title = "Items"
+path = "/Items"
+shape = "map"
+
+[[sections]]
+title = "Medical supplies"
+rows = [
+    ["Supply 1", "/Medical supplies/Supply 1"],
+    ["Supply 2", "/Medical supplies/Supply 2"],
+    ["Supply 3", "/Medical supplies/Supply 3"],
+    ["Supply 4", "/Medical supplies/Supply 4"],
+    ["Supply 5", "/Medical supplies/Supply 5"],
+    ["Supply 6", "/Medical supplies/Supply 6"],
+    ["Supply 7", "/Medical supplies/Supply 7"],
+    ["Supply 8", "/Medical supplies/Supply 8"],
+    ["Supply 9", "/Medical supplies/Supply 9"],
+    ["Supply 10", "/Medical supplies/Supply 10"],
+]

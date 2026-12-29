@@ -1,0 +1,14 @@
+name = "Crash Tag Team Racing"
+tab = "Status"
+accent = [230, 130, 40]
+kind = "Crash Tag Team Racing save"
+markers = []
+subtitle = "The PlayStation 2 save."
+tiles = [
+    ["Coins", "/Status/Coins/Value"],
+]
+
+[[tables]]
+title = "Status"
+path = "/Status"
+cols = [["Value", "/Value"]]

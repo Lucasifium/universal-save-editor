@@ -1,0 +1,16 @@
+name = "Tony Hawk's Underground 2"
+tab = "Skaters"
+accent = [60, 130, 190]
+kind = "Tony Hawk's Underground 2 save"
+markers = []
+subtitle = "The PlayStation 2 save. Hidden skaters and the ones you made are listed too."
+
+[[tables]]
+title = "Stats"
+path = "/Skaters"
+cols = [["Air", "/Air"], ["Run", "/Run"], ["Ollie", "/Ollie"], ["Speed", "/Speed"], ["Spin", "/Spin"], ["Switch", "/Switch"], ["Flip speed", "/Flip speed"]]
+
+[[tables]]
+title = "Balance"
+path = "/Skaters"
+cols = [["Rail balance", "/Rail balance"], ["Lip balance", "/Lip balance"], ["Manual balance", "/Manual balance"]]

@@ -1,0 +1,11 @@
+name = "The Lord of the Rings: The Return of the King"
+tab = "Characters"
+accent = [170, 140, 70]
+kind = "The Lord of the Rings: The Return of the King save"
+markers = []
+subtitle = "The PlayStation 2 save."
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+cols = [["Level", "/Level"], ["Experience", "/Experience"], ["Left to spend", "/Left to spend"]]

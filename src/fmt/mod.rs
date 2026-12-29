@@ -252,6 +252,7 @@ pub mod genzero_names;
 pub mod nier_replicant;
 pub mod potion;
 pub mod wolf;
+pub mod tale_of_immortal;
 pub mod wreckfest;
 pub mod deadisland;
 pub mod dontstarve;
@@ -779,6 +780,9 @@ pub mod cloudpunk;
 pub mod tc_savepoint;
 pub mod chernobylite;
 pub mod depth_hunter2;
+pub mod gravity_rush;
+pub mod metroid_prime;
+pub mod underground;
 pub mod super_luckys_tale;
 pub mod named_values;
 pub mod nine_years_of_shadows;
@@ -851,7 +855,17 @@ pub mod republique;
 pub mod dragon_commander;
 pub mod locomotion;
 pub mod lords_of_shadow2;
+pub mod ballance;
+pub mod bookworm;
+pub mod empire_at_war;
+pub mod marathon;
+pub mod neighbours;
 pub mod podracer;
+pub mod sacred1;
+pub mod shadows_damned;
+pub mod small_pc;
+pub mod sonic_fan;
+pub mod sots_pit;
 pub mod grimrock2;
 pub mod bloons;
 pub mod wo4;
@@ -2545,6 +2559,21 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if gravity_rush::looks(d) {
+        if let Ok(t) = gravity_rush::parse(d) {
+            return Some(t);
+        }
+    }
+    if metroid_prime::looks(d) {
+        if let Ok(t) = metroid_prime::parse(d) {
+            return Some(t);
+        }
+    }
+    if underground::looks(d) {
+        if let Ok(t) = underground::parse(d) {
+            return Some(t);
+        }
+    }
     if super_luckys_tale::looks(d) {
         if let Ok(t) = super_luckys_tale::parse(d) {
             return Some(t);
@@ -2654,6 +2683,14 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if let Some(t) = podracer::parse(d) {
         return Some(t);
+    }
+    if let Some(t) = small_pc::parse(d) {
+        return Some(t);
+    }
+    for read in [ballance::parse, bookworm::parse, empire_at_war::parse, marathon::parse, neighbours::parse, sacred1::parse, shadows_damned::parse, sonic_fan::parse, sots_pit::parse] {
+        if let Some(t) = read(d) {
+            return Some(t);
+        }
     }
     if let Some(t) = apf::parse(d) {
         return Some(t);
