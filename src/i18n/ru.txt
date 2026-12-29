@@ -39906,8 +39906,8 @@ Common places emulators and games keep save files:
 Common places games keep save files on this PC:
 = Типичные места, где игры хранят файлы сохранений на этом ПК:
 
-{0} games, {1} of them with a screen of their own: Elden Ring, Baldur's Gate, Mass Effect, Final Fantasy, Stardew Valley, Terraria, Cyberpunk 2077 and many more · Pokémon Gen I–III (emulator saves) · {2}
-= Игр: {0}, из них со своим экраном: {1} — Elden Ring, Baldur's Gate, Mass Effect, Final Fantasy, Stardew Valley, Terraria, Cyberpunk 2077 и многие другие · Pokémon Gen I–III (сохранения эмуляторов) · {2}
+Supports {0}+ PC games and {1}+ console games, {2} of them with a screen of their own: Elden Ring, Baldur's Gate, Mass Effect, Final Fantasy, Stardew Valley, Terraria, Cyberpunk 2077 and many more · Pokémon Gen I–III (emulator saves) · {3}
+= Поддерживается: игр для ПК {0}+, консольных игр {1}+, из них со своим экраном: {2} — Elden Ring, Baldur's Gate, Mass Effect, Final Fantasy, Stardew Valley, Terraria, Cyberpunk 2077 и многие другие · Pokémon Gen I–III (сохранения эмуляторов) · {3}
 
 the full list is on the website
 = полный список — на сайте
@@ -70213,6 +70213,609 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 {0}: bonuses
 = {0}: бонусы
 
+Sprint stamina
+= Выносливость при беге
+
+Breath-holding stamina
+= Выносливость при задержке дыхания
+
+Primary weapon durability
+= Прочность основного оружия
+
+Contact grenades
+= Контактные гранаты
+
+Handguns
+= Короткоствольное оружие
+
+Last zone open
+= Последняя открытая зона
+
+Last scene open
+= Последняя открытая сцена
+
+Drones destroyed
+= Уничтожено дронов
+
+Anar-Chi
+= Anar-Chi
+
+Luminaries
+= Светочи
+
+Held
+= В наличии
+
+Smash dash
+= Рывок-таран
+
+Ghost dash
+= Призрачный рывок
+
+Spice (tens of kg)
+= Пряность (десятки кг)
+
+Spice skill
+= Навык добычи пряности
+
+Military skill
+= Военный навык
+
+Ecology skill
+= Навык экологии
+
+People (tens)
+= Люди (десятки)
+
+Troop equipment
+= Снаряжение отрядов
+
+Harvesters
+= Комбайны
+
+Ornithopters
+= Орнитоптеры
+
+Krys knives
+= Крис-ножи
+
+Laser guns
+= Лазерные ружья
+
+Weirding modules
+= Модули чудес
+
+Atomics
+= Атомное оружие
+
+Bulbs
+= Луковицы
+
+Spice field
+= Поле пряности
+
+Spice density
+= Плотность пряности
+
+A save of the Amiga or Atari ST version, or of GLFrontier. Close the game first.
+= Сохранение версии для Amiga или Atari ST либо GLFrontier. Сначала закройте игру.
+
+Federal points
+= Очки Федерации
+
+Imperial points
+= Очки Империи
+
+Registration
+= Регистрационный номер
+
+Drive
+= Двигатель
+
+Free cargo space
+= Свободное место в трюме
+
+Laser Cooling Booster
+= Усилитель охлаждения лазера
+
+Auto Refueller
+= Автозаправщик
+
+Military Cameras
+= Военные камеры
+
+ECM System
+= Система РЭП
+
+Fuel Scoop
+= Топливозаборник
+
+Autopilot
+= Автопилот
+
+Radar Mapper
+= Радарный картограф
+
+Naval ECM System
+= Флотская система РЭП
+
+Hyperspace Cloud Analyser
+= Анализатор гиперпространственных облаков
+
+Fighter Launch Device
+= Устройство запуска истребителей
+
+Energy Bomb
+= Энергетическая бомба
+
+Escape Capsule
+= Спасательная капсула
+
+Energy Booster Unit
+= Усилитель энергии
+
+Cargo Scoop Conversion
+= Переделка в грузозаборник
+
+Atmospheric Shielding
+= Атмосферная защита
+
+Animal empathy
+= Дружба с животными
+
+Bluff
+= Блеф
+
+Disable device
+= Обезвреживание устройств
+
+Knowledge (arcana)
+= Знание (тайная магия)
+
+Move silently
+= Бесшумное передвижение
+
+Open lock
+= Взлом замков
+
+Use magic device
+= Использование магических устройств
+
+Wilderness lore
+= Знание природы
+
+Cogs collected
+= Собрано шестерёнок
+
+Blocks collected
+= Собрано блоков
+
+Blocks built
+= Построено блоков
+
+Blue crates smashed
+= Разбито синих ящиков
+
+Cogs
+= Шестерёнки
+
+Time trial unlocked
+= Гонка на время открыта
+
+Pickups
+= Подобрано предметов
+
+Extra sectors
+= Дополнительные секторы
+
+Neighborhood skill points
+= Очки навыков района
+
+Rewire kits
+= Наборы для перенастройки
+
+Remnants and relics
+= Останки и реликвии
+
+Hand moves
+= Удары руками
+
+Leg moves
+= Удары ногами
+
+Throws
+= Броски
+
+Capsule toys
+= Игрушки из капсул
+
+Tour of duty score
+= Очки за кампанию
+
+Corellian Cross
+= Corellian Cross
+
+Mantooine Medallion
+= Mantooine Medallion
+
+Star of Alderaan
+= Star of Alderaan
+
+Pilot Proving Ground
+= Полигон пилотов
+
+Tours of duty
+= Кампании
+
+Historical missions
+= Исторические миссии
+
+Tour missions
+= Миссии кампании
+
+Hiryu
+= Hiryu
+
+Close the browser first.
+= Сначала закройте браузер.
+
+The save you export in the options, as a text file. Close the game first.
+= Сохранение, экспортированное в настройках, в текстовом файле. Сначала закройте игру.
+
+Infinity gems
+= Камни бесконечности
+
+Active infinity tokens
+= Активные жетоны бесконечности
+
+Inactive infinity tokens
+= Неактивные жетоны бесконечности
+
+Highest cleared level
+= Высший пройденный уровень
+
+Valor points
+= Очки доблести
+
+Stars found
+= Найдено звёзд
+
+Story objects found
+= Найдено сюжетных предметов
+
+Jump force
+= Сила прыжка
+
+Turok
+= Turok
+
+Life force
+= Жизненная сила
+
+Tek arrows
+= Тек-стрелы
+
+Explosive shells
+= Разрывные патроны
+
+Tek bow
+= Тек-лук
+
+Front weapon power
+= Мощность переднего оружия
+
+Rear weapon power
+= Мощность заднего оружия
+
+Game screen: health, ammo, grenades, skills and unlocked weapons
+= Экран игры: здоровье, боеприпасы, гранаты, навыки и открытое оружие
+
+Game screen: the scene you go on from and the chapters that are open
+= Экран игры: сцена, с которой игра продолжится, и открытые главы
+
+Game screen: credits, weapon upgrades, mission stars and scores
+= Экран игры: кредиты, улучшения оружия, звёзды и очки за миссии
+
+Game screen: cash, followers, skill points and stats of each fighter, and the bag
+= Экран игры: деньги, подписчики, очки навыков и характеристики каждого бойца, а также сумка
+
+Game screen: luminaries and Dawn's abilities
+= Экран игры: светочи и способности Дон
+
+Game screen: spice, Fremen troops and the equipment in every place
+= Экран игры: пряность, отряды фрименов и снаряжение в каждом месте
+
+Game screen: money, kills, the ship, its fuel and equipment
+= Экран игры: деньги, сбитые корабли, свой корабль, его топливо и оборудование
+
+The savs folder of GLFrontier
+= Папка savs программы GLFrontier
+
+Game screen: party gold, reputation, and each character's experience, hit points, abilities and skills
+= Экран игры: золото и репутация отряда, а также опыт, очки здоровья, характеристики и навыки каждого персонажа
+
+Game screen: cogs, deaths and time trials of each level
+= Экран игры: шестерёнки, смерти и гонки на время каждого уровня
+
+Game screen: lives and score
+= Экран игры: жизни и очки
+
+Game screen: the extra sectors that are open, with best times
+= Экран игры: открытые дополнительные секторы и лучшее время
+
+Game screen: experience, support, medkits, lockpicks, rewire kits, weapons and gear
+= Экран игры: опыт, поддержка, аптечки, отмычки, наборы для перенастройки, оружие и снаряжение
+
+Game screen: money, tokens, moves and capsule toys
+= Экран игры: деньги, жетоны, приёмы и игрушки из капсул
+
+Game screen: rank, medals, training levels and scores, and tour of duty missions
+= Экран игры: звание, медали, уровни и очки тренировок, миссии кампаний
+
+Game screen: health, difficulty and Hiryu's moves
+= Экран игры: здоровье, сложность и приёмы Хирю
+
+Game screen: unlocked fighters
+= Экран игры: открытые бойцы
+
+Game screen: gold, tokens, gems, heroes, guardians and spells
+= Экран игры: золото, жетоны, камни, герои, стражи и заклинания
+
+The save the game exports in its options
+= Сохранение, которое игра экспортирует в настройках
+
+Game screen: stars and jump height
+= Экран игры: звёзды и высота прыжка
+
+Game screen: lives, life force, ammunition and weapons
+= Экран игры: жизни, жизненная сила, боеприпасы и оружие
+
+Game screen: cash, weapon power and difficulty of every save
+= Экран игры: деньги, мощность оружия и сложность каждого сохранения
+
+Game screen: gold and lumber
+= Экран игры: золото и древесина
+
+Club and mace
+= Дубина и булава
+
+Shield battle
+= Бой со щитом
+
+Attack magic
+= Магия атаки
+
+Defense magic
+= Магия защиты
+
+Charm magic
+= Магия чар
+
+Money (hellers)
+= Деньги (геллеры)
+
+Max life points
+= Макс. очки жизни
+
+Astral points
+= Астральные очки
+
+Max astral points
+= Макс. астральные очки
+
+Negative attributes
+= Отрицательные качества
+
+Superstition
+= Суеверие
+
+Acrophobia
+= Боязнь высоты
+
+Claustrophobia
+= Клаустрофобия
+
+Avarice
+= Алчность
+
+Necrophobia
+= Боязнь мертвецов
+
+Curiosity
+= Любопытство
+
+Violent temper
+= Вспыльчивость
+
+Cutting weapons
+= Рубящее оружие
+
+Pointed weapons
+= Колющее оружие
+
+Pole arms
+= Древковое оружие
+
+Thrown weapons
+= Метательное оружие
+
+Physical control
+= Владение телом
+
+Self control
+= Самообладание
+
+Hiding
+= Прятаться
+
+Carousing
+= Пьянство
+
+Converting
+= Обращение в веру
+
+Seduction
+= Обольщение
+
+Lying
+= Ложь
+
+Appraising
+= Оценка
+
+Binding
+= Связывание
+
+Orientation
+= Ориентирование
+
+Herb lore
+= Знание трав
+
+Ancient tongues
+= Древние языки
+
+Geography
+= География
+
+History
+= История
+
+Rituals
+= Ритуалы
+
+Read and write
+= Чтение и письмо
+
+Tongues
+= Языки
+
+Craft
+= Ремесло
+
+Train animals
+= Дрессировка
+
+Cheating
+= Шулерство
+
+Treat disease
+= Лечение болезней
+
+Locks
+= Замки
+
+Danger sense
+= Чувство опасности
+
+Game screen: each character's money, life points, attributes and skills
+= Экран игры: деньги, очки жизни, характеристики и навыки каждого персонажа
+
+Game screen: gold, fame, attributes, skills and unspent points
+= Экран игры: золото, слава, характеристики, навыки и свободные очки
+
+Game screen: money, the characters and the bag
+= Экран игры: деньги, персонажи и сумка
+
+Game screen: Drake's attributes, hit points and skills
+= Экран игры: характеристики, очки здоровья и навыки Дрейка
+
+Weapon use
+= Владение оружием
+
+Detect magic
+= Обнаружение магии
+
+Trigger
+= Активация
+
+Dazzle
+= Ослепление
+
+Zap
+= Zap
+
+Calm
+= Успокоение
+
+Flame dart
+= Огненный дротик
+
+Fetch
+= Притягивание
+
+Food rations
+= Пайки еды
+
+Magic mushrooms
+= Волшебные грибы
+
+Mana potions
+= Зелья маны
+
+Vigor potions
+= Зелья бодрости
+
+Times
+= Количество раз
+
+Blessings
+= Благословения
+
+Callings
+= Призвания
+
+Boss kills while blessed
+= Боссы, побеждённые под благословением
+
+Game screen: the hero's attributes, skills, spells, money and items
+= Экран игры: характеристики, навыки, заклинания, деньги и предметы героя
+
+Game screen: runs, aspects, weapons, seeds, blessings, relics and boss kills
+= Экран игры: забеги, аспекты, оружие, семена, благословения, реликвии и побеждённые боссы
+
+Robe
+= Мантия
+
+Scarf length
+= Длина шарфа
+
+Journeys
+= Путешествия
+
+Symbol
+= Символ
+
+Journeys completed
+= Завершённые путешествия
+
+Symbols found
+= Найденные символы
+
+Symbol 1
+= Символ 1
+
+Symbol 2
+= Символ 2
+
+Symbol 3
+= Символ 3
+
+Symbol 4
+= Символ 4
+
+Game screen: robe, scarf length, symbols found and journeys completed
+= Экран игры: мантия, длина шарфа, найденные символы и завершённые путешествия
+
+Close the game first. The values before this adventure come back when you leave it unfinished.
+= Сначала закройте игру. Если бросить приключение, вернутся значения, которые были до него.
+
+Before this adventure
+= До этого приключения
+
+Game screen: coins, stars, score and the size of the bag
+= Экран игры: монеты, звёзды, счёт и размер сумки
+
 Opens with every value of the progress file by name: stars, scores and challenges of each level, unlocked parts and sandboxes
 = Открывает каждое значение файла прогресса по имени: звёзды, очки и испытания каждого уровня, открытые детали и песочницы
 
@@ -70864,8 +71467,8 @@ Careers and sandboxes from %USERPROFILE%\Saved Games\Frontier Developments\Juras
 Chitose
 = Chitose
 
-CommanderSlot000.sav from %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames. The officers of your station: their trait, missions, years of service and stress. Stress runs from 0 to 1 and is only in the file for officers who have some. Close the game first.
-= CommanderSlot000.sav из %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames. Бойцы вашего участка: черта, задания, годы службы и стресс. Стресс идёт от 0 до 1 и записан только у тех, у кого он есть. Сначала закройте игру.
+CommanderSlot000.sav from %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames. The officers of your station: their trait, missions, years of service and stress. Stress runs from 0 to 1 and is only in the file for officers who have some. A file with the game's checksum in it opens for viewing only. Close the game first.
+= CommanderSlot000.sav из %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames. Бойцы вашего участка: черта, задания, годы службы и стресс. Стресс идёт от 0 до 1 и записан только у тех, у кого он есть. Файл с контрольной суммой игры можно только просматривать. Сначала закройте игру.
 
 Crazy Delivery, course {0}
 = Crazy Delivery, трасса {0}
@@ -70885,8 +71488,8 @@ Game screen: every character's traits and trait points, archetype levels, materi
 Game screen: money, the upgrades of the Goromaru and the best scores of the minigames. The save is decrypted, with its checksum kept right
 = Игровой экран: деньги, улучшения корабля Goromaru и лучшие результаты мини-игр. Сохранение расшифровывается, контрольная сумма остаётся верной
 
-Game screen: the best rating, best time and times completed of every mission (LevelStats.sav), and the missions and grades that open rewards (MetaGameProfile.sav). Commander mode (CommanderSlot000.sav): every officer's trait, missions, years of service and stress
-= Экран игры: лучший результат, лучшее время и число прохождений каждого задания (LevelStats.sav), а также задания и оценки, открывающие награды (MetaGameProfile.sav). Режим командира (CommanderSlot000.sav): черта, задания, годы службы и стресс каждого бойца
+Game screen: the best rating, best time and times completed of every mission (LevelStats.sav), and the missions and grades that open rewards (MetaGameProfile.sav). Commander mode (CommanderSlot000.sav): every officer's trait, missions, years of service and stress (a file with the game's checksum in it can only be viewed)
+= Экран игры: лучший результат, лучшее время и число прохождений каждого задания (LevelStats.sav), а также задания и оценки, открывающие награды (MetaGameProfile.sav). Режим командира (CommanderSlot000.sav): черта, задания, годы службы и стресс каждого бойца (файл с контрольной суммой игры можно только просматривать)
 
 Game screen: the best score and best time of every mission, on normal and on hard. The save's encryption and checksum are redone on write
 = Игровой экран: лучший результат и лучшее время каждого задания на обычной и высокой сложности. Шифрование и контрольная сумма сохранения пересчитываются при записи
@@ -71007,6 +71610,9 @@ profile.sav from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, in the folder named af
 
 save_0.sav, save_1.sav and so on from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, in the folder named after your account: one file for each character. Shows the places, bosses and items that the campaign and the adventure rolled, and the area each is in. A new difficulty counts for the world as it is, without a new roll. Close the game first.
 = save_0.sav, save_1.sav и так далее из %LOCALAPPDATA%\Remnant2\Saved\SaveGames, в папке с именем вашей учётной записи: по файлу на персонажа. Показывает места, боссов и предметы, выпавшие в кампании и приключении, и область, где они находятся. Новая сложность действует для мира как он есть, без нового броска. Сначала закройте игру.
+
+This commander file has a checksum from the game that the editor can't work out again, so it opens for viewing only.
+= В этом файле командира есть контрольная сумма игры, которую редактор не может пересчитать, поэтому его можно только просматривать.
 
 Game screen: soul fragments and difficulty points
 = Экран игры: осколки душ и очки сложности

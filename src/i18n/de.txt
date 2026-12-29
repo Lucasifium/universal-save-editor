@@ -39912,8 +39912,8 @@ Common places emulators and games keep save files:
 Common places games keep save files on this PC:
 = Übliche Orte für Spielstände auf diesem PC:
 
-{0} games, {1} of them with a screen of their own: Elden Ring, Baldur's Gate, Mass Effect, Final Fantasy, Stardew Valley, Terraria, Cyberpunk 2077 and many more · Pokémon Gen I–III (emulator saves) · {2}
-= {0} Spiele, {1} davon mit eigener Ansicht: Elden Ring, Baldur's Gate, Mass Effect, Final Fantasy, Stardew Valley, Terraria, Cyberpunk 2077 und viele mehr · Pokémon Gen. I–III (Emulator-Spielstände) · {2}
+Supports {0}+ PC games and {1}+ console games, {2} of them with a screen of their own: Elden Ring, Baldur's Gate, Mass Effect, Final Fantasy, Stardew Valley, Terraria, Cyberpunk 2077 and many more · Pokémon Gen I–III (emulator saves) · {3}
+= Unterstützt {0}+ PC-Spiele und {1}+ Konsolenspiele, {2} davon mit eigener Ansicht: Elden Ring, Baldur's Gate, Mass Effect, Final Fantasy, Stardew Valley, Terraria, Cyberpunk 2077 und viele mehr · Pokémon Gen. I–III (Emulator-Spielstände) · {3}
 
 the full list is on the website
 = die vollständige Liste steht auf der Website
@@ -70217,6 +70217,609 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 {0}: bonuses
 = {0}: Boni
 
+Sprint stamina
+= Sprint-Ausdauer
+
+Breath-holding stamina
+= Ausdauer beim Luftanhalten
+
+Primary weapon durability
+= Haltbarkeit der Hauptwaffe
+
+Contact grenades
+= Aufschlaggranaten
+
+Handguns
+= Handfeuerwaffen
+
+Last zone open
+= Letzte offene Zone
+
+Last scene open
+= Letzte offene Szene
+
+Drones destroyed
+= Zerstörte Drohnen
+
+Anar-Chi
+= Anar-Chi
+
+Luminaries
+= Luminarien
+
+Held
+= In Besitz
+
+Smash dash
+= Rammsprint
+
+Ghost dash
+= Geistersprint
+
+Spice (tens of kg)
+= Spice (je 10 kg)
+
+Spice skill
+= Können: Spice
+
+Military skill
+= Können: Militär
+
+Ecology skill
+= Können: Ökologie
+
+People (tens)
+= Personen (Zehner)
+
+Troop equipment
+= Ausrüstung der Truppen
+
+Harvesters
+= Erntemaschinen
+
+Ornithopters
+= Ornithopter
+
+Krys knives
+= Krysmesser
+
+Laser guns
+= Lasergewehre
+
+Weirding modules
+= Weirding-Module
+
+Atomics
+= Atomwaffen
+
+Bulbs
+= Pflanzen
+
+Spice field
+= Spicefeld
+
+Spice density
+= Spicedichte
+
+A save of the Amiga or Atari ST version, or of GLFrontier. Close the game first.
+= Ein Spielstand der Amiga- oder Atari-ST-Version oder von GLFrontier. Schließe zuerst das Spiel.
+
+Federal points
+= Punkte der Föderation
+
+Imperial points
+= Punkte des Imperiums
+
+Registration
+= Kennung
+
+Drive
+= Antrieb
+
+Free cargo space
+= Freier Frachtraum
+
+Laser Cooling Booster
+= Laserkühlung
+
+Auto Refueller
+= Automatische Betankung
+
+Military Cameras
+= Militärkameras
+
+ECM System
+= ECM-System
+
+Fuel Scoop
+= Treibstoffsammler
+
+Autopilot
+= Autopilot
+
+Radar Mapper
+= Radarkartierer
+
+Naval ECM System
+= Marine-ECM-System
+
+Hyperspace Cloud Analyser
+= Hyperraumwolken-Analysator
+
+Fighter Launch Device
+= Jägerstartvorrichtung
+
+Energy Bomb
+= Energiebombe
+
+Escape Capsule
+= Rettungskapsel
+
+Energy Booster Unit
+= Energieverstärker
+
+Cargo Scoop Conversion
+= Frachtsammler-Umbau
+
+Atmospheric Shielding
+= Atmosphärenschild
+
+Animal empathy
+= Tierempathie
+
+Bluff
+= Bluffen
+
+Disable device
+= Mechanismus ausschalten
+
+Knowledge (arcana)
+= Wissen (Arkanes)
+
+Move silently
+= Leise bewegen
+
+Open lock
+= Schlösser öffnen
+
+Use magic device
+= Magischen Gegenstand benutzen
+
+Wilderness lore
+= Wildniskunde
+
+Cogs collected
+= Gesammelte Zahnräder
+
+Blocks collected
+= Gesammelte Blöcke
+
+Blocks built
+= Gebaute Blöcke
+
+Blue crates smashed
+= Zerschlagene blaue Kisten
+
+Cogs
+= Zahnräder
+
+Time trial unlocked
+= Zeitrennen offen
+
+Pickups
+= Aufgehobene Objekte
+
+Extra sectors
+= Zusatzsektoren
+
+Neighborhood skill points
+= Viertel-Fertigkeitspunkte
+
+Rewire kits
+= Verkabelungssets
+
+Remnants and relics
+= Überreste und Relikte
+
+Hand moves
+= Handtechniken
+
+Leg moves
+= Beintechniken
+
+Throws
+= Wurftechniken
+
+Capsule toys
+= Kapselspielzeug
+
+Tour of duty score
+= Punkte im Einsatz
+
+Corellian Cross
+= Corellian Cross
+
+Mantooine Medallion
+= Mantooine Medallion
+
+Star of Alderaan
+= Star of Alderaan
+
+Pilot Proving Ground
+= Pilotentestgelände
+
+Tours of duty
+= Einsätze
+
+Historical missions
+= Historische Missionen
+
+Tour missions
+= Einsatzmissionen
+
+Hiryu
+= Hiryu
+
+Close the browser first.
+= Schließe zuerst den Browser.
+
+The save you export in the options, as a text file. Close the game first.
+= Der in den Optionen exportierte Spielstand als Textdatei. Schließe zuerst das Spiel.
+
+Infinity gems
+= Infinity-Edelsteine
+
+Active infinity tokens
+= Aktive Infinity-Marken
+
+Inactive infinity tokens
+= Inaktive Infinity-Marken
+
+Highest cleared level
+= Höchste geschaffte Stufe
+
+Valor points
+= Tapferkeitspunkte
+
+Stars found
+= Gefundene Sterne
+
+Story objects found
+= Gefundene Erinnerungsstücke
+
+Jump force
+= Sprungkraft
+
+Turok
+= Turok
+
+Life force
+= Lebenskraft
+
+Tek arrows
+= Tek-Pfeile
+
+Explosive shells
+= Explosivpatronen
+
+Tek bow
+= Tek-Bogen
+
+Front weapon power
+= Stärke der Frontwaffe
+
+Rear weapon power
+= Stärke der Heckwaffe
+
+Game screen: health, ammo, grenades, skills and unlocked weapons
+= Spielansicht: Gesundheit, Munition, Granaten, Fertigkeiten und freigeschaltete Waffen
+
+Game screen: the scene you go on from and the chapters that are open
+= Spielansicht: die Szene, in der es weitergeht, und die offenen Kapitel
+
+Game screen: credits, weapon upgrades, mission stars and scores
+= Spielansicht: Credits, Waffenverbesserungen, Sterne und Punkte der Missionen
+
+Game screen: cash, followers, skill points and stats of each fighter, and the bag
+= Spielansicht: Geld, Follower, Fertigkeitspunkte und Werte jedes Kämpfers sowie die Tasche
+
+Game screen: luminaries and Dawn's abilities
+= Spielansicht: Luminarien und Dawns Fähigkeiten
+
+Game screen: spice, Fremen troops and the equipment in every place
+= Spielansicht: Spice, Fremen-Truppen und die Ausrüstung an jedem Ort
+
+Game screen: money, kills, the ship, its fuel and equipment
+= Spielansicht: Geld, Abschüsse, das Schiff, sein Treibstoff und seine Ausrüstung
+
+The savs folder of GLFrontier
+= Der Ordner savs von GLFrontier
+
+Game screen: party gold, reputation, and each character's experience, hit points, abilities and skills
+= Spielansicht: Gold und Ruf der Gruppe sowie Erfahrung, Trefferpunkte, Attribute und Fertigkeiten jedes Charakters
+
+Game screen: cogs, deaths and time trials of each level
+= Spielansicht: Zahnräder, Tode und Zeitrennen jedes Levels
+
+Game screen: lives and score
+= Spielansicht: Leben und Punkte
+
+Game screen: the extra sectors that are open, with best times
+= Spielansicht: die offenen Zusatzsektoren mit Bestzeiten
+
+Game screen: experience, support, medkits, lockpicks, rewire kits, weapons and gear
+= Spielansicht: Erfahrung, Unterstützung, Medikits, Dietriche, Verkabelungssets, Waffen und Ausrüstung
+
+Game screen: money, tokens, moves and capsule toys
+= Spielansicht: Geld, Marken, Techniken und Kapselspielzeug
+
+Game screen: rank, medals, training levels and scores, and tour of duty missions
+= Spielansicht: Rang, Orden, Trainingsstufen und Punkte sowie die Einsatzmissionen
+
+Game screen: health, difficulty and Hiryu's moves
+= Spielansicht: Gesundheit, Schwierigkeit und Hiryus Techniken
+
+Game screen: unlocked fighters
+= Spielansicht: freigeschaltete Kämpfer
+
+Game screen: gold, tokens, gems, heroes, guardians and spells
+= Spielansicht: Gold, Marken, Edelsteine, Helden, Wächter und Zauber
+
+The save the game exports in its options
+= Der Spielstand, den das Spiel in den Optionen exportiert
+
+Game screen: stars and jump height
+= Spielansicht: Sterne und Sprunghöhe
+
+Game screen: lives, life force, ammunition and weapons
+= Spielansicht: Leben, Lebenskraft, Munition und Waffen
+
+Game screen: cash, weapon power and difficulty of every save
+= Spielansicht: Geld, Waffenstärke und Schwierigkeit jedes Spielstands
+
+Game screen: gold and lumber
+= Spielansicht: Gold und Holz
+
+Club and mace
+= Keule und Streitkolben
+
+Shield battle
+= Schildkampf
+
+Attack magic
+= Angriffsmagie
+
+Defense magic
+= Verteidigungsmagie
+
+Charm magic
+= Bannmagie
+
+Money (hellers)
+= Geld (Heller)
+
+Max life points
+= Max. Lebenspunkte
+
+Astral points
+= Astralpunkte
+
+Max astral points
+= Max. Astralpunkte
+
+Negative attributes
+= Schlechte Eigenschaften
+
+Superstition
+= Aberglaube
+
+Acrophobia
+= Höhenangst
+
+Claustrophobia
+= Raumangst
+
+Avarice
+= Goldgier
+
+Necrophobia
+= Totenangst
+
+Curiosity
+= Neugier
+
+Violent temper
+= Jähzorn
+
+Cutting weapons
+= Hiebwaffen
+
+Pointed weapons
+= Stichwaffen
+
+Pole arms
+= Stangenwaffen
+
+Thrown weapons
+= Wurfwaffen
+
+Physical control
+= Körperbeherrschung
+
+Self control
+= Selbstbeherrschung
+
+Hiding
+= Verstecken
+
+Carousing
+= Zechen
+
+Converting
+= Bekehren
+
+Seduction
+= Betören
+
+Lying
+= Lügen
+
+Appraising
+= Schätzen
+
+Binding
+= Fesseln
+
+Orientation
+= Orientierung
+
+Herb lore
+= Pflanzenkunde
+
+Ancient tongues
+= Alte Sprachen
+
+Geography
+= Geografie
+
+History
+= Geschichte
+
+Rituals
+= Rituale
+
+Read and write
+= Lesen und Schreiben
+
+Tongues
+= Sprachen
+
+Craft
+= Handwerk
+
+Train animals
+= Abrichten
+
+Cheating
+= Falschspiel
+
+Treat disease
+= Heilen Krankheit
+
+Locks
+= Schlösser
+
+Danger sense
+= Gefahrensinn
+
+Game screen: each character's money, life points, attributes and skills
+= Spielansicht: Geld, Lebenspunkte, Eigenschaften und Talente jeder Figur
+
+Game screen: gold, fame, attributes, skills and unspent points
+= Spielansicht: Gold, Ruhm, Attribute, Fertigkeiten und freie Punkte
+
+Game screen: money, the characters and the bag
+= Spielansicht: Geld, die Figuren und der Beutel
+
+Game screen: Drake's attributes, hit points and skills
+= Spielansicht: Drakes Attribute, Trefferpunkte und Fertigkeiten
+
+Weapon use
+= Waffengebrauch
+
+Detect magic
+= Magie entdecken
+
+Trigger
+= Auslösen
+
+Dazzle
+= Blenden
+
+Zap
+= Zap
+
+Calm
+= Beruhigen
+
+Flame dart
+= Flammenpfeil
+
+Fetch
+= Holen
+
+Food rations
+= Essensrationen
+
+Magic mushrooms
+= Magische Pilze
+
+Mana potions
+= Manatränke
+
+Vigor potions
+= Ausdauertränke
+
+Times
+= Anzahl
+
+Blessings
+= Segen
+
+Callings
+= Berufungen
+
+Boss kills while blessed
+= Bosse besiegt mit Segen
+
+Game screen: the hero's attributes, skills, spells, money and items
+= Spielansicht: Attribute, Fertigkeiten, Zauber, Geld und Gegenstände des Helden
+
+Game screen: runs, aspects, weapons, seeds, blessings, relics and boss kills
+= Spielansicht: Durchläufe, Aspekte, Waffen, Samen, Segen, Relikte und besiegte Bosse
+
+Robe
+= Gewand
+
+Scarf length
+= Schallänge
+
+Journeys
+= Reisen
+
+Symbol
+= Symbol
+
+Journeys completed
+= Abgeschlossene Reisen
+
+Symbols found
+= Gefundene Symbole
+
+Symbol 1
+= Symbol 1
+
+Symbol 2
+= Symbol 2
+
+Symbol 3
+= Symbol 3
+
+Symbol 4
+= Symbol 4
+
+Game screen: robe, scarf length, symbols found and journeys completed
+= Spielansicht: Gewand, Schallänge, gefundene Symbole und abgeschlossene Reisen
+
+Close the game first. The values before this adventure come back when you leave it unfinished.
+= Schließe zuerst das Spiel. Die Werte vor diesem Abenteuer kommen zurück, wenn du es abbrichst.
+
+Before this adventure
+= Vor diesem Abenteuer
+
+Game screen: coins, stars, score and the size of the bag
+= Spielansicht: Münzen, Sterne, Punkte und die Größe der Tasche
+
 Opens with every value of the progress file by name: stars, scores and challenges of each level, unlocked parts and sandboxes
 = Öffnet jeden Wert der Fortschrittsdatei mit Namen: Sterne, Punkte und Herausforderungen jedes Levels, freigeschaltete Teile und Sandkästen
 
@@ -70868,8 +71471,8 @@ Careers and sandboxes from %USERPROFILE%\Saved Games\Frontier Developments\Juras
 Chitose
 = Chitose
 
-CommanderSlot000.sav from %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames. The officers of your station: their trait, missions, years of service and stress. Stress runs from 0 to 1 and is only in the file for officers who have some. Close the game first.
-= CommanderSlot000.sav aus %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames. Die Beamten deiner Wache: Eigenschaft, Missionen, Dienstjahre und Stress. Stress geht von 0 bis 1 und steht nur bei Beamten in der Datei, die welchen haben. Schließe zuerst das Spiel.
+CommanderSlot000.sav from %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames. The officers of your station: their trait, missions, years of service and stress. Stress runs from 0 to 1 and is only in the file for officers who have some. A file with the game's checksum in it opens for viewing only. Close the game first.
+= CommanderSlot000.sav aus %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames. Die Beamten deiner Wache: Eigenschaft, Missionen, Dienstjahre und Stress. Stress geht von 0 bis 1 und steht nur bei Beamten in der Datei, die welchen haben. Eine Datei mit der Prüfsumme des Spiels lässt sich nur ansehen. Schließe zuerst das Spiel.
 
 Crazy Delivery, course {0}
 = Crazy Delivery, Strecke {0}
@@ -70889,8 +71492,8 @@ Game screen: every character's traits and trait points, archetype levels, materi
 Game screen: money, the upgrades of the Goromaru and the best scores of the minigames. The save is decrypted, with its checksum kept right
 = Spielansicht: Geld, die Ausbauten der Goromaru und die Bestwerte der Minispiele. Der Spielstand wird entschlüsselt, seine Prüfsumme bleibt richtig
 
-Game screen: the best rating, best time and times completed of every mission (LevelStats.sav), and the missions and grades that open rewards (MetaGameProfile.sav). Commander mode (CommanderSlot000.sav): every officer's trait, missions, years of service and stress
-= Spielansicht: beste Wertung, Bestzeit und Abschlüsse jeder Mission (LevelStats.sav) sowie die Missionen und Bewertungen, die Belohnungen freischalten (MetaGameProfile.sav). Kommandantenmodus (CommanderSlot000.sav): Eigenschaft, Missionen, Dienstjahre und Stress jedes Beamten
+Game screen: the best rating, best time and times completed of every mission (LevelStats.sav), and the missions and grades that open rewards (MetaGameProfile.sav). Commander mode (CommanderSlot000.sav): every officer's trait, missions, years of service and stress (a file with the game's checksum in it can only be viewed)
+= Spielansicht: beste Wertung, Bestzeit und Abschlüsse jeder Mission (LevelStats.sav) sowie die Missionen und Bewertungen, die Belohnungen freischalten (MetaGameProfile.sav). Kommandantenmodus (CommanderSlot000.sav): Eigenschaft, Missionen, Dienstjahre und Stress jedes Beamten (eine Datei mit der Prüfsumme des Spiels lässt sich nur ansehen)
 
 Game screen: the best score and best time of every mission, on normal and on hard. The save's encryption and checksum are redone on write
 = Spielansicht: Bestwert und Bestzeit jeder Mission, auf Normal und auf Schwer. Verschlüsselung und Prüfsumme des Spielstands werden beim Schreiben neu erzeugt
@@ -71011,6 +71614,9 @@ profile.sav from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, in the folder named af
 
 save_0.sav, save_1.sav and so on from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, in the folder named after your account: one file for each character. Shows the places, bosses and items that the campaign and the adventure rolled, and the area each is in. A new difficulty counts for the world as it is, without a new roll. Close the game first.
 = save_0.sav, save_1.sav und so weiter aus %LOCALAPPDATA%\Remnant2\Saved\SaveGames, im Ordner mit dem Namen deines Kontos: eine Datei pro Spielfigur. Zeigt die Orte, Bosse und Gegenstände, die Kampagne und Abenteuer ausgewürfelt haben, und das Gebiet, in dem sie liegen. Eine neue Schwierigkeit gilt für die Welt, wie sie ist, ohne neuen Wurf. Schließe zuerst das Spiel.
+
+This commander file has a checksum from the game that the editor can't work out again, so it opens for viewing only.
+= Diese Kommandantendatei enthält eine Prüfsumme des Spiels, die der Editor nicht neu berechnen kann. Sie lässt sich daher nur ansehen.
 
 Game screen: soul fragments and difficulty points
 = Spielansicht: Seelenfragmente und Schwierigkeitspunkte

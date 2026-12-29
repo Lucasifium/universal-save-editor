@@ -1,0 +1,31 @@
+name = "Stonekeep"
+tab = "Drake"
+accent = [130, 130, 140]
+kind = "Stonekeep save"
+markers = ["/Drake"]
+subtitle = '''Close the game first.'''
+
+[[sections]]
+title = "Drake"
+rows = [
+    ["Strength", "/Drake/Strength"],
+    ["Agility", "/Drake/Agility"],
+    ["Health", "/Drake/Health"],
+    ["Hit points", "/Drake/Hit points"],
+    ["Max hit points", "/Drake/Max hit points"],
+]
+
+[[sections]]
+title = "Skills"
+rows = [
+    ["Missile", "/Skills/Missile"],
+    ["Axe", "/Skills/Axe"],
+    ["Brawling", "/Skills/Brawling"],
+    ["Dagger", "/Skills/Dagger"],
+    ["Hammer", "/Skills/Hammer"],
+    ["Polearm", "/Skills/Polearm"],
+    ["Sword", "/Skills/Sword"],
+    ["Shield", "/Skills/Shield"],
+    ["Stealth", "/Skills/Stealth"],
+    ["Magic", "/Skills/Magic"],
+]

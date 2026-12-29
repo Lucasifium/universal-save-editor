@@ -1,0 +1,3 @@
+Game>Lives|0|i16|1..99
+Game>Score|6|i32|0..9999999
+Game>Level|2|i16|-

@@ -1,10 +1,10 @@
 # Texts of the translated website pages (src/site/lang.rs). English line, "= " translation, blank line.
 
-Free offline save editor for PC and console games: change money, items and stats in the saves of {0}+ games. Nothing is uploaded, and every save is backed up first.
-= 免费的离线 PC 和主机游戏存档编辑器：可修改 {0}+款游戏存档中的金钱、物品和属性。不会上传任何内容，每次保存前都会先备份。
+Free offline save editor: change money, items and stats in the saves of {0}+ PC games and {1}+ console games. Nothing is uploaded, and every save is backed up first.
+= 免费的离线存档编辑器：可修改 {0}+ 款 PC 游戏和 {1}+ 款主机游戏存档中的金钱、物品和属性。不会上传任何内容，每次保存前都会先备份。
 
-Free offline save editor for {0}+ games | Universal Save Editor
-= 免费离线存档编辑器，支持 {0}+款游戏 | Universal Save Editor
+Free offline save editor for {0}+ PC games and {1}+ console games | Universal Save Editor
+= 免费离线存档编辑器，支持 {0}+ 款 PC 游戏和 {1}+ 款主机游戏 | Universal Save Editor
 
 The {0} screen in Universal Save Editor, with a save open
 = Universal Save Editor 中已打开存档的 {0} 界面
@@ -24,8 +24,8 @@ Can I use edited saves online?
 Does it cost anything?
 = 需要付费吗？
 
-Free offline save editor for {0}+ games
-= 免费离线存档编辑器，支持 {0}+款游戏
+Free offline save editor for {0}+ PC games and {1}+ console games
+= 免费离线存档编辑器，支持 {0}+ 款 PC 游戏和 {1}+ 款主机游戏
 
 Offline
 = 离线
@@ -54,8 +54,8 @@ How the save manager works
 What is a save editor?
 = 什么是存档编辑器？
 
-A save editor opens the file a game writes when you save and lets you change what is stored in it: money, experience, items, stats, unlocks. Games keep their saves in many formats, often compressed, encrypted or guarded by a checksum, so each one needs its own handling. Universal Save Editor does that for {0}+ games in one program and writes the file back the way the game expects it.
-= 存档编辑器会打开游戏保存时写出的文件，让你修改其中存储的内容：金钱、经验、物品、属性、解锁项。游戏的存档格式多种多样，往往经过压缩、加密或带有校验和保护，所以每款游戏都需要单独处理。Universal Save Editor 用一个程序为 {0}+款游戏完成这些工作，并按游戏期望的方式把文件写回去。
+A save editor opens the file a game writes when you save and lets you change what is stored in it: money, experience, items, stats, unlocks. Games keep their saves in many formats, often compressed, encrypted or guarded by a checksum, so each one needs its own handling. Universal Save Editor does that for {0}+ PC games and {1}+ console games in one program and writes the file back the way the game expects it.
+= 存档编辑器会打开游戏保存时写出的文件，让你修改其中存储的内容：金钱、经验、物品、属性、解锁项。游戏的存档格式多种多样，往往经过压缩、加密或带有校验和保护，所以每款游戏都需要单独处理。Universal Save Editor 用一个程序为 {0}+ 款 PC 游戏和 {1}+ 款主机游戏完成这些工作，并按游戏期望的方式把文件写回去。
 
 How to edit a save file
 = 如何编辑存档文件
@@ -81,8 +81,8 @@ Popular games
 Game screen
 = 游戏专属界面
 
-See all {0} supported games (English)
-= 查看全部 {0} 款支持的游戏（英文）
+See all {0}+ PC games and {1}+ console games (English)
+= 查看全部 {0}+ 款 PC 游戏和 {1}+ 款主机游戏（英文）
 
 No game on the list? The editor can still open saves of games that aren't listed: try it, or <a href="{0}">ask for the game</a>.
 = 列表里没有你的游戏？编辑器也可能打开未列出游戏的存档：试一试，或者<a href="{0}">提出添加这款游戏</a>。
@@ -135,8 +135,8 @@ Source code on GitHub
 Code signing policy
 = 代码签名政策
 
-Universal Save Editor: free, offline save editor for {0}+ games
-= Universal Save Editor：支持 {0}+款游戏的免费离线存档编辑器
+Universal Save Editor: free, offline save editor for {0}+ PC games and {1}+ console games
+= Universal Save Editor：支持 {0}+ 款 PC 游戏和 {1}+ 款主机游戏的免费离线存档编辑器
 
 Download for Windows
 = 下载 Windows 版

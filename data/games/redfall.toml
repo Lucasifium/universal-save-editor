@@ -1,0 +1,34 @@
+name = "Redfall"
+tab = "Character"
+accent = [190, 40, 40]
+kind = "Unreal Engine save (ArkCharacterSaveGame)"
+markers = ["/HostData/SoftCurrency", "/HostData/InventoryData"]
+subtitle = '''Close the game first.'''
+tiles = [["Support", "/HostData/SoftCurrency"]]
+
+[[sections]]
+title = "Character"
+rows = [
+    ["Experience", "/HostData/XP"],
+    ["Support", "/HostData/SoftCurrency"],
+    ["Neighborhood skill points", "/HostData/NeighborhoodSkillPoints"],
+]
+
+[[sections]]
+title = "Supplies"
+rows = [
+    ["Medkits", "/HostData/InventoryData/Inventory/NumHealthKitSupplies"],
+    ["Lockpicks", "/HostData/InventoryData/Inventory/NumLockpicks"],
+    ["Rewire kits", "/HostData/InventoryData/Inventory/NumRewireKits"],
+]
+
+[[tables]]
+title = "Weapons"
+path = "/HostData/InventoryData/Inventory/WeaponItems"
+name = ["/Data/WeaponClass"]
+cols = [["Level", "/Data/Level"], ["Rarity", "/Data/Rarity"], ["Rounds loaded", "/Data/CurrentAmountOfAmmoInClip"]]
+
+[[tables]]
+title = "Remnants and relics"
+path = "/HostData/InventoryData/Inventory/ArmorItems"
+cols = [["Level", "/Data/Level"], ["Rarity", "/Data/Rarity"]]
