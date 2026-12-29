@@ -51,6 +51,7 @@
 use std::borrow::Cow;
 use std::collections::HashMap;
 
+use super::ciphers::Cipher;
 use super::fields::{Builder, Checksum, Kind};
 use super::layouts::{hex, value, Lists};
 use super::sums::{adler32, crc16_ccitt, crc32, crc32_msb};
@@ -128,6 +129,10 @@ const TEXTS: &[&str] = &[
     include_str!("tables/zelda_ii.txt"),
     include_str!("tables/zone_of_the_enders.txt"),
 ];
+
+/// Choices in the tables that no screen has a word for.
+#[cfg(test)]
+const CHOICES: [&str; 2] = [crate::i18n::tx("Unlocked (15)"), crate::i18n::tx("Unlocked (255)")];
 
 struct Table {
     kind: &'static str,
