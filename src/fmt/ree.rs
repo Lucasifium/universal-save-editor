@@ -432,7 +432,8 @@ pub fn parse_at(d: &[u8], start: usize) -> Result<TreeDoc, String> {
     doc(d, read_from(d, start, 0, false)?)
 }
 
-fn doc(d: &[u8], (view, leaves, editable, _): Parsed) -> Result<TreeDoc, String> {
+fn doc(d: &[u8], (mut view, leaves, mut editable, _): Parsed) -> Result<TreeDoc, String> {
+    let held = super::onimusha2::add_slots(&mut view, &mut editable);
     let backend = ReeBackend { data: std::sync::Arc::new(d.to_vec()), leaves };
     let mut doc = TreeDoc::new(view, editable, "RE Engine save", Box::new(backend)).with_note(
         crate::i18n::tx("Fields whose names aren't known yet show as #hash. Numbers, ticks and choices can be edited; \
@@ -441,6 +442,9 @@ fn doc(d: &[u8], (view, leaves, editable, _): Parsed) -> Result<TreeDoc, String>
     limit_mhrise(&mut doc);
     limit_mhwilds(&mut doc);
     limit_mhstories3(&mut doc);
+    for (pointers, lo, hi) in held {
+        doc.limit(&pointers, lo, hi);
+    }
     Ok(doc)
 }
 

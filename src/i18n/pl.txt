@@ -81658,3 +81658,160 @@ Play count
 
 Triforce piece
 = Fragment Triforce
+
+# src/fmt/pc/the_surge.rs
+
+autosave0.sav and its neighbours from Steam\\userdata\\<account>\\378540\\remote. Your tech scrap, and the upgrade materials you hold. Close the game first.
+= autosave0.sav i sąsiednie pliki z Steam\userdata\<account>\378540\remote. Twój technozłom i posiadane materiały ulepszeń. Najpierw zamknij grę.
+
+autosave0.sav and its neighbours from Steam\\userdata\\<account>\\644830\\remote. Your tech scrap. Close the game first.
+= autosave0.sav i sąsiednie pliki z Steam\userdata\<account>\644830\remote. Twój technozłom. Najpierw zamknij grę.
+
+Core level
+= Poziom rdzenia
+
+Tech scrap carried
+= Technozłom przy sobie
+
+Tech scrap banked
+= Technozłom w banku
+
+Tier 1
+= Poziom 1
+
+Tier 2
+= Poziom 2
+
+Tier 3
+= Poziom 3
+
+Tier 4
+= Poziom 4
+
+Tier 5
+= Poziom 5
+
+Tier 6
+= Poziom 6
+
+Tier 7
+= Poziom 7
+
+Tier 8
+= Poziom 8
+
+Tier 9
+= Poziom 9
+
+Tier 10
+= Poziom 10
+
+Game screen: tech scrap. Core level and upgrade materials are shown
+= Ekran gry: technozłom. Poziom rdzenia i materiały ulepszeń są pokazane
+
+Game screen: tech scrap. Core level is shown
+= Ekran gry: technozłom. Poziom rdzenia jest pokazany
+
+# src/fmt/pc/pvz_replanted.rs
+
+0.pb.dat from %LOCALAPPDATA%\\PopCap Games\\PvZ Replanted\\<Steam id>. Money, the Adventure level, game modes and Crazy Dave's shop. Close the game first.
+= 0.pb.dat z %LOCALAPPDATA%\PopCap Games\PvZ Replanted\<Steam id>. Pieniądze, poziom Przygody, tryby gry i sklep Crazy Dave’a. Najpierw zamknij grę.
+
+Zen Garden plants
+= Rośliny w ogrodzie zen
+
+Mini-games unlocked
+= Minigry odblokowane
+
+Puzzle mode unlocked
+= Tryb łamigłówek odblokowany
+
+Survival mode unlocked
+= Tryb przetrwania odblokowany
+
+Crazy Dave's shop
+= Sklep Crazy Dave’a
+
+Game screen: money, Adventure level and completions, game modes and Crazy Dave's shop
+= Ekran gry: pieniądze, poziom i ukończenia Przygody, tryby gry i sklep Crazy Dave’a
+
+# src/fmt/pc/darkness2.rs
+
+CONTINUE.SAV from %APPDATA%\\DarknessII\\<Steam id>. The essence you can spend at a talent shrine. Close the game first.
+= CONTINUE.SAV z %APPDATA%\DarknessII\<Steam id>. Esencja, którą możesz wydać przy ołtarzu talentów. Najpierw zamknij grę.
+
+Jackie
+= Jackie
+
+Essence to spend
+= Esencja do wydania
+
+Talents bought
+= Kupione talenty
+
+Darkness guns
+= Broń Ciemności
+
+Game screen: essence to spend. Talents and ammo are shown
+= Ekran gry: esencja do wydania. Talenty i amunicja są pokazane
+
+# src/fmt/pc/blood_knights.rs
+
+autosave0.sav and its neighbours from Documents\\BloodKnights\\save. Your gold. Close the game first.
+= autosave0.sav i sąsiednie pliki z Documents\BloodKnights\save. Twoje złoto. Najpierw zamknij grę.
+
+# src/fmt/onimusha2.rs
+
+data001Slot.bin in Steam\\userdata\\<account>\\3046600\\remote\\win64_save, which holds all save slots. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Money, souls and the counts of items, ammunition and gifts in every used slot. Close the game and turn Steam Cloud off for it first.
+= data001Slot.bin w Steam\userdata\<account>\3046600\remote\win64_save, z wszystkimi slotami. Zapis otwiera jego własny klucz, a suma kontrolna jest liczona na nowo przy zapisie; pozostaje przypisany do konta, które go utworzyło. Pieniądze, dusze oraz liczba przedmiotów, amunicji i prezentów w każdym używanym slocie. Najpierw zamknij grę i wyłącz dla niej Steam Cloud.
+
+Slot 17
+= Slot 17
+
+Slot 18
+= Slot 18
+
+Slot 19
+= Slot 19
+
+Slot 20
+= Slot 20
+
+Slot 9: items
+= Slot 9: przedmioty
+
+Slot 10: items
+= Slot 10: przedmioty
+
+Slot 11: items
+= Slot 11: przedmioty
+
+Slot 12: items
+= Slot 12: przedmioty
+
+Slot 13: items
+= Slot 13: przedmioty
+
+Slot 14: items
+= Slot 14: przedmioty
+
+Slot 15: items
+= Slot 15: przedmioty
+
+Slot 16: items
+= Slot 16: przedmioty
+
+Slot 17: items
+= Slot 17: przedmioty
+
+Slot 18: items
+= Slot 18: przedmioty
+
+Slot 19: items
+= Slot 19: przedmioty
+
+Slot 20: items
+= Slot 20: przedmioty
+
+Game screen: money, souls, items, ammunition and gifts in every slot
+= Ekran gry: pieniądze, dusze, przedmioty, amunicja i prezenty w każdym slocie

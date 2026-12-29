@@ -9,6 +9,13 @@
 - New game: Shin Megami Tensei IV for the 3DS (Macca, App Points, and the stats and skills of Flynn and his demons).
 - New game: Pro Evolution Soccer 6 (the option file: every player's abilities, age and height).
 - New games: 22 more Nancy Drew games, from The Final Scene to Sea of Darkness (solved puzzles; money, tasks and phone where the game has them).
+- New game: The Surge (tech scrap).
+- New game: The Surge 2 (tech scrap).
+- New game: Onimusha 2: Samurai's Destiny (2025) (money, souls, items, ammunition and gifts in every slot).
+- New game: Plants vs. Zombies: Replanted (money, the Adventure level, game modes and Crazy Dave's shop).
+- New game: The Darkness II (essence).
+- New game: Blood Knights (gold).
+- New game: Dark Souls II, the original release (DARKSII0000.sl2) (the same screen as Scholar of the First Sin).
 - New game: Super Mario Galaxy 2 (Switch) (for each slot the lives, Star Bits, coins, deaths, the Hungry Lumas, the Power Star gates, and every Power Star and Comet Medal by world).
 - New game: Super Mario Galaxy (Switch) (for each slot and for Mario and Luigi the Star Bits, deaths, the Hungry Lumas and every Power Star by portal).
 - New game: The Legend of Zelda (NES, emulator saves) (rupees, keys, bombs, heart containers, equipment, and the map, compass and Triforce piece of every level).
