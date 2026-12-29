@@ -1,0 +1,1171 @@
+0 Apple
+1 Carrot
+2 Vegetable Juice
+3 Berries
+4 Health Potion
+5 Speed Pet Food
+6 Mana Pet Food
+7 Defense Pet Food
+8 Damage Pet Food
+9 Butterfly Summoner
+10 Spring Charm
+11 Snowflake Charm
+12 Fae Charm
+13 Ghost Charm
+14 Card Album
+15 Phase Re Sequencer
+16 Potion Single
+17 Potion Duo
+18 Potion Trio
+19 Potion Single DISPLAY
+20 Spider Charm
+21 Butterfly Pheromones
+22 Rain Maker
+23 Lood Trinket
+24 Laser Wings Good
+25 Laser Wings Evil
+26 Card Summoner
+27 Goddess Rays
+28 Potion Solo Slot One
+29 Potion Solo Slot Two
+30 Potion Solo Slot Three
+250 Potion Type Health
+251 Potion Type Crit
+252 Potion Type Damage
+253 Potion Type Spirit
+254 Potion Type Arrow
+255 Potion Type Speed
+256 Potion Type Chicken
+257 Potion Type LOCKED
+258 Potion Type Wealth
+259 Potion Type Loot
+260 Potion Type EMPTY
+261 Potion Type UNKNOWN
+262 Potion Type Health DISABLED
+263 Potion Type Lightning
+264 Potion Type Health ZHAMLA
+300 First Item
+301 Super Potion Attack
+302 Super Potion Speed
+303 Super Potion Energy
+304 Super Potion Lightning
+305 Super Potion Placeholder1
+306 Super Potion Placeholder2
+307 Super Potion Placeholder3
+308 Super Potion Placeholder4
+309 Super Potion Last
+1000 Furniture Carpet Master HQ Blue
+1001 Furniture Carpet Master HQ Red
+1002 Furniture Carpet Master HQ Green
+1003 Furniture Carpet Flying Fortress Hole With Glass
+1004 Furniture Carpet Halloween Modular
+1005 Furniture Carpet Halloween Big
+1006 Furniture Carpet Seasonne
+1007 Furniture Carpet Mt Bloom
+1008 Furniture Carpet Tai Ming
+1009 Furniture Carpet Red Giga Slime Carpet
+1010 Furniture Carpet Desertuno Red
+1011 Furniture Carpet Desertuno Green
+1012 Furniture Carpet Desertuno Orange
+1013 Furniture Carpet Desertuno Purple
+1014 Furniture Carpet Desertidos Red
+1015 Furniture Carpet Desertidos Green
+1016 Furniture Carpet Desertidos Orange
+1017 Furniture Carpet Desertidos Purple
+1500 Furniture Table Basic Long Black
+1501 Furniture Table Basic Long White
+1502 Furniture Table Basic Long Wood
+1503 Furniture Table Basic Short Wood
+1504 Furniture Table Basic Short Black
+1505 Furniture Table Basic Round Dark OBSOLETE
+1506 Furniture Table Basic Round White OBSOLETE
+1507 Furniture Table Basic Round Wood OBSOLETE
+1508 Furniture Table Basic Big Wood
+1509 Furniture Table Bedside Halloween
+1510 Furniture Table Bedside Flying Fortress
+1511 Furniture Table Bedside Temple Of Seasons
+1512 Furniture Table Bedside White
+1513 Furniture Table Bedside Seasonne
+1514 Furniture Table Long Temple Of Seasons
+1515 Furniture Table Big Temple Of Seasons
+1516 Furniture Table Big Flying Fortress
+1517 Furniture Table Big White OBSOLETE
+1518 Furniture Table Long White OBSOLETE
+1519 Furniture Table Round White OBSOLETE
+1520 Furniture Table Long Flying Fortress
+1521 Furniture Table Big Seasonne
+1522 Furniture Table Long Seasonne
+1523 Furniture Table Long Halloween
+1524 Furniture Table Big Halloween
+1525 Furniture Table Bedside Tai Ming
+1526 Furniture Table Bedside Mt Bloom
+1527 Furniture Table Long Tai Ming
+1528 Furniture Table Long Mt Bloom
+1529 Furniture Table Big Tai Ming
+1530 Furniture Table Big Mt Bloom
+1531 Furniture Table Basic Big Black
+1532 Furniture Table Basic Big White
+1533 Furniture Table Bedside Desert
+1534 Furniture Table Big Desert
+1535 Furniture Table Long Desert
+1536 Furniture Table Long Ship
+1537 Furniture Table Bedside Ship
+1538 Furniture Table Big Ship
+1970 Furniture Table Funstack Gold OBSOLETE
+1971 Furniture Table Funstack Silver OBSOLETE
+2000 Furniture Chair Basic Dark
+2001 Furniture Chair Basic White
+2002 Furniture Chair Basic Wood
+2003 Furniture Chair Bench Dark
+2004 Furniture Chair Bench White
+2005 Furniture Chair Bench Wood
+2006 Furniture Chair Couch Red
+2007 Furniture Chair Couch Green
+2008 Furniture Chair Couch Blue
+2009 Furniture Chair Couch Dark
+2010 Furniture Chair Couch White
+2011 Furniture Chair Stool Dark
+2012 Furniture Chair Stool White
+2013 Furniture Chair Stool Wood
+2014 Furniture Chair Basic Halloween
+2015 Furniture Chair Bench Halloween
+2016 Furniture Chair Stool Seasonne
+2017 Furniture Chair Bench Seasonne
+2018 Furniture Chair Stool Flying Fortress
+2019 Furniture Chair Bench Flying Fortress
+2020 Furniture Chair Stool Temple Of Seasons
+2021 Furniture Chair Bench Temple Of Seasons
+2022 Furniture Chair Stool Mt Bloom
+2023 Furniture Chair Bench Mt Bloom
+2024 Furniture Chair Stool Tai Ming
+2025 Furniture Chair Bench Tai Ming
+2026 Furniture Chair Slime Bean Bag
+2027 Furniture Chair Stool Desert
+2028 Furniture Chair Bench Desert
+2029 Furniture Chair Chair Ship
+2030 Furniture Chair Bench Ship
+3000 Furniture Decoration Bonsai
+3001 Furniture Decoration Candle Stick
+3002 Furniture Decoration Papers
+3003 Furniture Decoration Book Green
+3004 Furniture Decoration Book Red
+3005 Furniture Decoration Book Pile OBSOLETE
+3006 Furniture Decoration Sakura Bonsai
+3007 Furniture Decoration Cloth Small Seasonne OBSOLETE
+3008 Furniture Decoration Present Pile
+3009 Furniture Decoration Cave Pick
+3010 Furniture Decoration Cave Figurine
+3011 Furniture Decoration Tai Ming Bottle
+3012 Furniture Decoration Sword Stand
+3013 Furniture Decoration Knife
+3014 Furniture Decoration Cloth Small Tai Ming OBSOLETE
+3015 Furniture Decoration Jar Tai Ming
+3016 Furniture Decoration Card In Glass
+3017 Furniture Decoration Flying Fortress Floor Details
+3018 Furniture Decoration Phase Plate
+3019 Furniture Decoration Cat Food Bowl
+3020 Furniture Decoration Fake Card Album
+3021 Furniture Decoration Skull And Bones
+3022 Furniture Decoration Small Bone
+3023 Furniture Decoration Big Bone
+3024 Furniture Decoration Haunted Bucket
+3025 Furniture Decoration Spider
+3026 Furniture Decoration Lizard
+3027 Furniture Decoration Fond Memories
+3500 Furniture Decoration Lamp Crystal
+3501 Furniture Decoration Lamp Lantern
+3502 Furniture Decoration Lamp Lava
+3503 Furniture Decoration Lamp Candles
+3504 Furniture Decoration Lamp Flying Fortress Crystal
+3600 Furniture Decoration Plant Green
+3601 Furniture Decoration Plant Purple
+3602 Furniture Decoration Plant Purple Small
+3603 Furniture Decoration Plant Seasonne Flowers
+3604 Furniture Decoration Weapon Display Standing1 H
+3605 Furniture Decoration Weapon Display Standing2 H
+3606 Furniture Decoration Desert Carrots
+3607 Furniture Decoration Desert Bag
+3608 Furniture Decoration Desert Lamp
+3609 Furniture Decoration Desert Grindea Figurine
+3610 Furniture Decoration Desert Modelship
+3611 Furniture Decoration Decorative Skull
+3612 Furniture Decoration Balloon Classic Single
+3613 Furniture Decoration Balloon Classic Cluster
+3614 Furniture Decoration Balloon Slime
+3615 Furniture Decoration Balloon Rabby
+3616 Furniture Decoration Balloon Promotional
+3617 Furniture Decoration Ambience Box
+3618 Furniture Decoration Completed Plant One Hand Weapon Plant Empty
+3619 Furniture Decoration Record Player
+3620 Furniture Decoration Arcade Challenge Trophy F01
+3621 Furniture Decoration Arcade Challenge Trophy F02
+3622 Furniture Decoration Arcade Challenge Trophy F03
+3623 Furniture Decoration Arcade Challenge Trophy F04
+3624 Furniture Decoration Arcade Challenge Trophy F05
+3625 Furniture Decoration Arcade Challenge Trophy F06
+3626 Furniture Decoration Arcade Challenge Trophy F07
+3627 Furniture Decoration Arcade Challenge Trophy F08
+3628 Furniture Decoration Arcade Challenge Trophy F09
+3629 Furniture Decoration Arcade Challenge Trophy F10
+3630 Furniture Decoration Hat Display
+3631 Furniture Decorations Small Aquarium
+4000 Furniture Wall Decor Painting Flowers
+4001 Furniture Wall Decor Painting Flying Fortress
+4002 Furniture Wall Decor Painting Sky
+4003 Furniture Wall Decor Painting Temple Of Seasons
+4004 Furniture Wall Decor Painting Lost Ship
+4200 Furniture Wall Decor Window Short Blue
+4201 Furniture Wall Decor Window Short Green
+4202 Furniture Wall Decor Window Short Red
+4203 Furniture Wall Decor Window Temple Of Seasons
+4204 Furniture Wall Decor Window Halloween
+4205 Furniture Wall Decor Window Flying Fortress
+4206 Furniture Wall Decor Window Seasonne
+4207 Furniture Wall Decor Window Mt Bloom
+4208 Furniture Wall Decor Window Tai Ming
+4209 Furniture Wall Decor Window Desert
+4260 Furniture Wall Decor Banner Blue
+4261 Furniture Wall Decor Banner Blue Thin
+4262 Furniture Wall Decor Banner Green
+4263 Furniture Wall Decor Banner Green Thin
+4264 Furniture Wall Decor Banner Red
+4265 Furniture Wall Decor Banner Red Thin
+4266 Furniture Wall Decor Banner Collector
+4267 Furniture Wall Decor Banner Desert Style
+4300 Furniture Wall Decor Decor Clock
+4301 Furniture Wall Decor Decor Red Fish
+4302 Furniture Wall Decor Decor Lamp Candle
+4303 Furniture Wall Decor Decor Lamp Oil
+4304 Furniture Wall Decor Decor Lamp Torch
+4305 Furniture Wall Decor Decor Collector Emblem
+4306 Furniture Wall Decor Decor Collector Emblem Dark
+4307 Furniture Wall Decor Decor Season Emblem
+4308 Furniture Wall Decor Decor Flying Fortress Lamps
+4309 Furniture Wall Decor Decor Flying Fortress Giant Screen
+4310 Furniture Wall Decor Decor Flying Fortress Small Screen
+4311 Furniture Wall Decor Decor Flying Fortress Medium Screen
+4312 Furniture Wall Decor Decor Seasonne Sock
+4313 Furniture Wall Decor Decor Temple Of Seasons Vines
+4314 Furniture Wall Decor Decor Seasonne Garland
+4315 Furniture Wall Decor Decor Cave Crystal Small
+4316 Furniture Wall Decor Decor Cave Crystal Big
+4317 Furniture Wall Decor Decor Cave Vines
+4318 Furniture Wall Decor Decor Mirror
+4319 Furniture Wall Decor Decor Tai Ming Spears
+4320 Furniture Wall Decor Decor Tai Ming Sky Painting
+4321 Furniture Wall Decor Decor Tai Ming Flower Painting Small
+4322 Furniture Wall Decor Decor Tai Ming Moon Painting
+4323 Furniture Wall Decor Decor Tai Ming Wall Decor
+4324 Furniture Wall Decor Decor Tai Ming Lantern
+4325 Furniture Wall Decor Decor Tai Ming Sword Big
+4326 Furniture Wall Decor Decor Tai Ming Sword Medium
+4327 Furniture Wall Decor Decor Tai Ming Flower Painting Square
+4328 Furniture Wall Decor Decor Tai Ming Flower Painting Medium
+4329 Furniture Wall Decor Decor Tai Ming Mountain Painting
+4330 Furniture Wall Decor Decor Tai Ming Wallflower
+4331 Furniture Wall Decor Decor Weapon Display Hanging
+4332 Furniture Wall Decor Decor Toy Train
+4333 Furniture Wall Decor Decor Photo Painting Smashing Giga
+4334 Furniture Wall Decor Decor Photo Painting Boar Kill White Rabby
+4335 Furniture Wall Decor Decor Photo Painting Pumpkin Mixer
+4336 Furniture Wall Decor Decor Desert Poster
+4337 Furniture Wall Decor Decor Puzzle Counter
+4338 Furniture Wall Decor Decor Dead Fish
+4339 Furniture Wall Decor Decor Haunted Bag
+4340 Furniture Wall Decor Decor Wall Spider
+4341 Furniture Wall Decor Decor Haunted Vines
+4342 Furniture Wall Decor Decor Small Ship Shelf
+4343 Furniture Wall Decor Decor Big Ship Shelf
+4344 Furniture Wall Decor Decor Ship Window
+4345 Furniture Wall Decor Decor Haunted Painting
+5000 Furniture Big Stuff Beer Barrel
+5001 Furniture Big Stuff Book Case Dark
+5002 Furniture Big Stuff Book Case White
+5003 Furniture Big Stuff Book Case Wood
+5004 Furniture Big Stuff Candle Stick
+5005 Furniture Big Stuff Fireplace
+5006 Furniture Big Stuff Plant Big
+5007 Furniture Big Stuff Plant Small
+5008 Furniture Big Stuff Shelf Dark OBSOLETE
+5009 Furniture Big Stuff Shelf White OBSOLETE
+5010 Furniture Big Stuff Shelf Wood OBSOLETE
+5011 Furniture Big Stuff Water Thingy Temple Of Seasons
+5012 Furniture Big Stuff Bush Temple Of Seasons
+5013 Furniture Big Stuff Triple Bush Temple Of Seasons
+5014 Furniture Big Stuff Fae Statue
+5015 Furniture Big Stuff Pumpkin
+5016 Furniture Big Stuff Flying Broom
+5017 Furniture Big Stuff Cauldron
+5018 Furniture Big Stuff Big Crystal Flying Fortress
+5019 Furniture Big Stuff Crystal Pillar Flying Fortress
+5020 Furniture Big Stuff Christmas Tree
+5021 Furniture Big Stuff Season Orb
+5022 Furniture Big Stuff Flying Fortress Wisp
+5023 Furniture Big Stuff Huge Mushroom Blue
+5024 Furniture Big Stuff Huge Mushroom Purple
+5025 Furniture Big Stuff Medium Mushroom Blue
+5026 Furniture Big Stuff Medium Mushroom Purple
+5027 Furniture Big Stuff Small Mushroom Blue OBSOLETE
+5028 Furniture Big Stuff Small Mushroom Purple OBSOLETE
+5029 Furniture Big Stuff Cave Plant Small
+5030 Furniture Big Stuff Cave Plant Big
+5031 Furniture Big Stuff Cave Plant Thin
+5032 Furniture Big Stuff Fluffy Feathers
+5033 Furniture Big Stuff Cave Spear
+5034 Furniture Big Stuff Cave Bag
+5035 Furniture Big Stuff Cave Huge Crystal
+5036 Furniture Big Stuff Cave Rock
+5037 Furniture Big Stuff Cave Statue
+5038 Furniture Big Stuff Tai Ming Boxes
+5039 Furniture Big Stuff Tai Ming Box Thin
+5040 Furniture Big Stuff Tai Ming Book Case
+5041 Furniture Big Stuff Tai Ming Bottle Shelf
+5042 Furniture Big Stuff Tai Ming Flower Box
+5043 Furniture Big Stuff Tai Ming Flower Crate
+5044 Furniture Big Stuff Tai Ming Weapon Stand
+5045 Furniture Big Stuff Flying Fortress Hole
+5200 Furniture Big Stuff Un Grown Plant Bloomo
+5201 Furniture Big Stuff Un Grown Plant Halloweed
+5202 Furniture Big Stuff Un Grown Plant Moss
+5203 Furniture Big Stuff Un Grown Plant Poison Flower
+5204 Furniture Big Stuff Un Grown Plant Power Flower
+5205 Furniture Big Stuff Un Grown Plant Mother Plant
+5206 Furniture Small Stuff Un Grown Plant Cactus
+5207 Furniture Small Stuff Un Grown Plant Super Salad
+5208 Furniture Small Stuff Un Grown Plant Tomato
+5209 Furniture Small Stuff Un Grown Plant Lettuce
+5210 Furniture Small Stuff Un Grown Plant Carrot
+5211 Furniture Small Stuff Un Grown Plant Onion
+5212 Furniture Small Stuff Un Grown Plant Jumpkin
+5213 Furniture Small Stuff Un Grown Plant One Hand Weapon Plant
+5230 Furniture Big Stuff Completed Plant Bloomo
+5231 Furniture Big Stuff Completed Plant Halloweed
+5232 Furniture Big Stuff Completed Plant Moss
+5233 Furniture Big Stuff Completed Plant Poison Flower
+5234 Furniture Big Stuff Completed Plant Power Flower
+5235 Furniture Big Stuff Completed Plant Mother Plant
+5236 Furniture Small Stuff Completed Plant Cactus
+5237 Furniture Small Stuff Completed Plant Super Salad
+5238 Furniture Small Stuff Completed Plant Tomato
+5239 Furniture Small Stuff Completed Plant Lettuce
+5240 Furniture Small Stuff Completed Plant Carrot
+5241 Furniture Small Stuff Completed Plant Onion
+5242 Furniture Small Stuff Completed Plant Jumpkin
+5243 Furniture Small Stuff Completed Plant One Hand Weapon Plant
+5260 Furniture Big Stuff Tree Mossy Elm
+5261 Furniture Big Stuff Tree Autumn Oak
+5262 Furniture Big Stuff Tree Summer Oak
+5263 Furniture Big Stuff Tree Scary Oak
+5264 Furniture Big Stuff Tree Cherry Tree
+5265 Furniture Big Stuff Tree Season Tree
+5266 Furniture Big Stuff Tree Big Birch
+5267 Furniture Big Stuff Tree Dry Tree
+5300 Furniture Big Stuff Bed White
+5301 Furniture Big Stuff Bed Black
+5302 Furniture Big Stuff Bed Wood
+5303 Furniture Big Stuff Bed Halloween
+5304 Furniture Big Stuff Bed Seasonne
+5305 Furniture Big Stuff Bed Flying Fortress
+5306 Furniture Big Stuff Bed Tai Ming
+5307 Furniture Big Stuff Bed Cave
+5308 Furniture Big Stuff Bed Temple Of Seasons
+5309 Furniture Big Stuff Ancient Statue
+5310 Furniture Big Stuff Palm
+5311 Furniture Big Stuff Exquisite Plant
+5312 Furniture Big Stuff Dead Plant
+5313 Furniture Big Stuff Crate Of Dirt
+5314 Furniture Big Stuff Watering Can
+5315 Furniture Big Stuff Desert Bed
+5316 Furniture Big Stuff Desert Bookcase
+5317 Furniture Big Stuff Large Gray Jar
+5318 Furniture Big Stuff Large Blue Jar
+5319 Furniture Big Stuff Large Beige Jar
+5320 Furniture Big Stuff Large Brown Jar
+5321 Furniture Big Stuff Large Green Jar
+5322 Furniture Big Stuff Cutout Chicken
+5323 Furniture Big Stuff Cutout Wedding Pair
+5324 Furniture Big Stuff Cutout Snowbacca
+5325 Furniture Big Stuff Ghost Bed
+5326 Furniture Big Stuff Cannon
+5327 Furniture Big Stuff Cannon Ball Pile
+5328 Furniture Big Stuff Haunted Bookcase
+5329 Furniture Big Stuff Haunted Ghost Bag
+5330 Furniture Big Stuff Grindea Statue Big
+5331 Furniture Big Stuff Grindea Statue Small
+5332 Furniture Big Stuff Anvil
+5333 Furniture Big Stuff Medium Aquarium
+5334 Furniture Big Stuff Big Aquarium
+5335 Furniture Big Stuff Huge Aquarium
+7000 Furniture Wall Type00
+7001 Furniture Wall Type01
+7002 Furniture Wall Type02
+7003 Furniture Wall Type03 Halloween
+7004 Furniture Wall Type04 Flying Fortress
+7005 Furniture Wall Type05 Seasonne
+7006 Furniture Wall Type06 Temple Of Seasons Autumn
+7007 Furniture Wall Type07 Mt Bloom
+7008 Furniture Wall Type08 Tai Ming
+7009 Furniture Wall Type09 Temple Of Seasons Summer
+7010 Furniture Wall Type10 Temple Of Seasons Winter
+7011 Furniture Wall Type11 Green Flowers
+7012 Furniture Wall Type12 Desert
+7013 Furniture Wall Type13 Lost Ship
+7200 Furniture Floor Type00
+7201 Furniture Floor Type01
+7202 Furniture Floor Type02
+7203 Furniture Floor Type03 Halloween
+7204 Furniture Floor Type04 Flying Fortress
+7205 Furniture Floor Type05 Seasonne
+7206 Furniture Floor Type06 Temple Of Seasons Autumn
+7207 Furniture Floor Type07 Mt Bloom
+7208 Furniture Floor Type08 Tai Ming
+7209 Furniture Floor Type09 Temple Of Seasons Summer
+7210 Furniture Floor Type10 Temple Of Seasons Winter
+7211 Furniture Floor Type11 Desert
+7212 Furniture Floor Type12 Lost Ship
+10000 Sticky Mucus
+10001 Branch
+10002 Trunk
+10003 Steel
+10004 Micky Sucus
+10005 Honey
+10006 Fur
+10007 Stinger
+10008 Stick
+10009 Button
+10010 Ectoplasm
+10011 Fabric
+10012 Hay
+10013 Lantern
+10014 Petal Blue
+10015 Petal Purple
+10016 Pollen
+10017 Pumpkin Meat
+10018 Pumpkin Seeds
+10019 Root
+10020 Sheet
+10021 Bag Lol
+10022 Tusk
+10023 Tough Skin
+10024 Crystal Crumbs
+10025 Power Core
+10026 Metal Piece
+10027 Turkey
+10028 Pecko Doll
+10029 Pecko Feather
+10030 Guardian Crystal
+10031 Chicken Plushie
+10032 Basic Jar Shard
+10033 Cyber Jar Shard
+10034 Emitter Matrix
+10035 Slime Cube
+10036 Gift Box Consumable
+10037 Icicle
+10038 Orange
+10039 Pinecone
+10040 Candy Cane
+10041 Icy Goo
+10042 Yeti Doll
+10043 Yeti Fur
+10044 Season Armor Scrap
+10045 Season Broken Greave
+10046 Season Shield Piece
+10047 Season Emblem Autumn
+10048 Season Emblem Summer
+10049 Season Emblem Winter
+10050 Season Magical Seasoning
+10051 Season Season Shard
+10052 Mt Bloom Large Crystal
+10053 Mt Bloom Larva Ball
+10054 Mt Bloom Larva Acid
+10055 Mt Bloom Cave Moss
+10056 Mt Bloom Small Mushroom
+10057 Mt Bloom Silk
+10058 Mt Bloom Spinsect Leg
+10059 Mt Bloom Spinsect Carapace Part
+10060 Mt Bloom Mushroom Spores
+10061 Red Emitter Matrix
+10062 Phase Resequencer Part1
+10063 Phase Resequencer Part2
+10064 Phase Resequencer Part3
+10065 Tai Ming Ancient Rocks
+10066 Bamboo
+10067 UNUSED
+10068 Tai Ming Dandelion
+10069 Tai Ming Dirt
+10070 Tai Ming Fabric Of Time
+10071 Tai Ming Moss Flower
+10072 Tai Ming Lettuce
+10073 Tai Ming Magical Core
+10074 Tai Ming Monkey Fur
+10075 Tai Ming Worm Teeth
+10076 Tai Ming Worm Thorn
+10077 Tai Ming Porcelain Shard
+10078 Tai Ming Worn Soldier Doll
+10079 Tai Ming Sword Piece
+10080 Tai Ming Miki Plushie
+10081 Tai Ming Banana
+10082 Crit Pet Food
+10083 Mt Bloom Magma Spore
+10084 Desert Beak
+10085 Desert Cactus Flesh
+10086 Desert Cactus Flower
+10087 Desert Cactus Needle
+10088 Desert Orange
+10089 Desert Orange Goo
+10090 Desert Quill
+10091 Desert Fine Sand
+10092 Desert Coarse Sand
+10093 Desert Onion
+10094 Desert Tomato
+10095 Desert Recipe Page
+10096 Ghost Ship Bone
+10097 Ghost Ship Warrior Cloth
+10098 Ghost Ship Wizard Cloth
+10099 Ghost Ship Hauntie Purple Ectoplasm
+10100 Ghost Ship Hauntie Fabric
+10101 Ghost Ship Hauntie Twilight Core
+10102 Ghost Ship Crabby Shell Piece
+10103 Red Slime Cube
+10104 Red Goo
+10105 Heart Of Seasons
+10106 Power Flower Seed
+10107 Bloomo Seed
+10108 Halloweed Seed
+10109 Moss Seed
+10110 Poison Flower Seed
+10111 Mother Plant Seed
+10112 Cactus Seed
+10113 Super Salad Seed
+10114 Tomato Seed
+10115 Lettuce Seed
+10116 Carrot Seed
+10117 Onion Seed
+10118 Jumpkin Seed
+10119 One Handed Weapon Seed
+10120 Diamond
+10498 UNKNOWN
+10499 INVISIBLE
+10500 Furniture Flying Fortress Painting OBSOLETE
+10501 Furniture Lamp Crystal OBSOLETE
+10502 Furniture Lamp Lantern OBSOLETE
+10503 Furniture Lamp Green Slime OBSOLETE
+10504 Furniture Giga Slime Beanbag OBSOLETE
+10505 Furniture Fireplace OBSOLETE
+10506 Furniture Clock01 OBSOLETE
+10507 Furniture Plant01 OBSOLETE
+10508 Furniture Slime Carpet OBSOLETE
+10509 Furniture Beer Barrel OBSOLETE
+10510 Furniture Fish Display OBSOLETE
+10511 Furniture Christmas Tree OBSOLETE
+10512 Furniture Season Temple Painting OBSOLETE
+10513 Furniture Cat Screen
+10514 Furniture Bonsai OBSOLETE
+10515 Furniture Tai Ming Lantern OBSOLETE
+10516 Furniture Wall Planks OBSOLETE
+11000 Fish Fishie
+11001 Fish Fishie Green
+11002 Fish Clam
+11003 Fish Crabby
+11004 Fish Dead Fish
+11005 Fish Eel
+11006 Fish Eel Display
+11007 Fish Fatty
+11008 Fish Fatty Display
+11009 Fish Mes
+11010 Fish Moray
+11011 Fish Moray Display
+11012 Fish Octopus
+11013 Fish Octopus Display
+11014 Fish Salmon
+11015 Fish Sea Horse
+11016 Fish Shrimp
+11017 Fish Squid
+11018 Fish Starfish
+11019 Fish Stingray
+11020 Fish Stingray Display
+11021 Fish Ghostfish
+11022 Fish Zombiefish
+11023 Fish Vampirefish
+11024 Fish Franken Fish
+11025 Fish Franken Fish Display
+11026 Fish Red Fatty Token
+11027 Fish Red Fatty
+11028 Fish Red Fatty Display
+11029 Fish Fishstick
+11030 Fish Icefish
+11031 Fish Penguish
+11032 Fish Penguish Display
+11033 Fish Snow Fish
+11034 Fish Yetish
+11035 Fish Yetish Display
+11036 Fish Rockfish
+11037 Fish Anglerfish
+11038 Fish Anglerfish Display
+11039 Fish Crystalfish
+11040 Fish Goldfish
+11041 Fish Mossfish
+11042 Fish Bottle
+11043 Fish Sand Shark
+11044 Fish Cactish
+11045 Fish LASTFISH
+18000 Card
+19000 Coin Small Silver
+19001 Coin Big Silver
+19002 Coin Small Gold
+19003 Coin Big Gold
+19100 Orb Health Medium
+20000 Shield Wooden Shield
+20001 Shield Test Shield
+20002 Shield Barrel
+20003 Shield Crystal
+20004 Shield Iron
+20005 Shield Wisp
+20006 Shield Winters Guard
+20007 Shield Gift Box Shield
+20008 Shield Mushroom Shield
+20009 Shield Polished
+20010 Shield Shiidu
+20011 Shield Thorn Worm Shield
+20012 Shield Super Crystal
+20013 Shield Camera Shield
+20014 Shield Solem Shield
+20015 Shield Calculator Shield
+20016 Shield Robust Shield
+20017 Shield Crab Shield
+20018 Shield Promo
+20019 Shield Promo Locked
+20020 Shield Cog Shield
+20021 Shield Book Shield
+20022 Shield Sun Shield
+20023 Shield Golden Shield
+30000 Hat Strawboater
+30001 Hat Baby Devil Horns
+30002 Hat Halo
+30003 Hat Slime Hat
+30004 Hat Apple Hat
+30005 Hat Pumpkin Mask
+30006 Hat Bandana
+30007 Hat Can
+30008 Hat Guard Hat
+30009 Hat Keps
+30010 Hat Mossa
+30011 Hat Rosett Blue
+30012 Hat Rosett Green
+30013 Hat Rosett Pink
+30014 Hat Rosett Red
+30015 Hat Garland Blue Petals
+30016 Hat Garland Purple Petals
+30017 Hat Ushanka
+30018 Hat Chicken Hat
+30019 Hat Chimney
+30020 Hat Archers Apple
+30021 Hat Crown
+30022 Hat Eggshell
+30023 Hat Fish
+30024 Hat Pope Hat
+30025 Hat Witch Hat
+30026 Hat Phaseface
+30027 Hat Leather Cap
+30028 Hat Iron Cap
+30029 Hat Brawler Helmet
+30030 Hat Goblin Hat
+30031 Hat Slime Hat Blue
+30032 Hat Paperbag
+30033 Hat Earmuffs
+30034 Hat Cat Ears
+30035 Hat Turban
+30036 Hat Chef Hat
+30037 Hat Valkyrie Hat Neutral
+30038 Hat Slime Hat Red
+30039 Hat Season Knight Summer
+30040 Hat Season Knight Winter
+30041 Hat Season Knight Autumn
+30042 Hat Season Mage Summer
+30043 Hat Season Mage Winter
+30044 Hat Season Mage Autumn
+30045 Hat Santa Hat
+30046 Hat Red Slime King Hat
+30047 Hat Boar Hat
+30048 Hat Pecko Hat
+30049 Hat Snowbacca Hat
+30050 Hat Hood Of Darkness
+30051 Hat Bunny Ears
+30052 Hat Beret
+30053 Hat Horned Cap
+30054 Hat Crystal
+30055 Hat Crystal Multi
+30056 Hat Mushroom
+30057 Hat Mushroom Multi
+30058 Hat Angler Fish
+30059 Hat Helmet
+30060 Hat Ornate Helmet
+30061 Hat Statue Mask
+30062 Hat Banana Hat
+30063 Hat Side Bow Red
+30064 Hat Side Bow Green
+30065 Hat Side Bow Purple
+30066 Hat Side Bow Blue
+30067 Hat Fancy Hat
+30068 Hat Big Bandana
+30069 Hat Power Flower
+30070 Hat Wormy
+30071 Hat Dojo Headbelt White
+30072 Hat Dojo Headbelt Yellow
+30073 Hat Dojo Headbelt Blue
+30074 Hat Dojo Headbelt Purple
+30075 Hat Dojo Headbelt Brown
+30076 Hat Dojo Headbelt Black
+30077 Hat Dojo Headbelt Red
+30078 Hat Fae Wings Summer
+30079 Hat Fae Wings Autumn
+30080 Hat Fae Wings Spring
+30081 Hat Fae Wings Winter
+30082 Hat Sailor Hat
+30083 Hat Slime Hat Orange
+30084 Hat Barrel Hat
+30085 Hat Fez
+30086 Hat Jester Hat
+30087 Hat Pan
+30088 Hat Pyramid
+30089 Hat Partyhat Blue
+30090 Hat Partyhat Red
+30091 Hat Partyhat Green
+30092 Hat Crab Helm
+30093 Hat Pirate Hat
+30094 Hat Robotic Ears
+30095 Hat Promo
+30096 Hat Promo Locked
+30097 Hat Arena Hat
+30098 Hat Thorn Mane
+30099 Hat Antlers
+30100 Hat Skull Mask
+30101 Hat Solem Mask
+30102 Hat Zhamla Crown
+30103 Hat Flower Pot
+30104 Hat Kiwi
+30105 Hat Fertilizer
+30106 Hat Chest
+30107 Hat Ivy Hood
+30108 Hat Zhamla Face
+30109 Hat Top Hat
+40000 Facegear Blindfold
+40001 Facegear Glasses
+40002 Facegear Beard
+40003 Facegear Cigarr
+40004 Facegear Masque
+40005 Facegear Scream Mask
+40006 Facegear Scar
+40007 Facegear Eyebrows Angry
+40008 Facegear Fancy Beard
+40009 Facegear Ski Goggles
+40010 Facegear Santa Beard
+40011 Facegear Spinsect Feelers
+40012 Facegear Gas Mask
+40013 Facegear Noh Mask
+40014 Facegear Oni Mask
+40015 Facegear Monkey Ears
+40016 Facegear Blindfold White
+40017 Facegear Hybrid Glasses
+40018 Facegear Spectral Blindfold
+40019 Facegear Promo
+40020 Facegear Promo Locked
+40021 Facegear Eye Mask
+40022 Facegear Funny Mask
+40023 Facegear Bookish Glasses
+50000 One Handed Wooden Sword
+50001 One Handed Carrot Sword
+50002 One Handed Morningstar
+50003 One Handed Iron Sword
+50004 One Handed Stinger
+50005 One Handed Rod
+50006 One Handed Ruby Rod
+50007 One Handed Steel Sword
+50008 One Handed Laser Sword
+50009 One Handed Red Flower Whip
+50010 One Handed Toy Wand
+50011 One Handed Autumn Sword
+50012 One Handed Pickaxe
+50013 One Handed Red Laser Sword
+50014 One Handed Scimitar
+50015 One Handed Ancient Fan
+50016 One Handed Bamboo Sword
+50017 One Handed Marino Rapier
+50018 One Handed Eggstra Delicious Recipes
+50019 One Handed The Quill
+50020 One Handed Mace
+50021 One Handed Warlock Rod
+50022 One Handed Best Of Eggstra Delicious Recipes
+50023 One Handed Crab Claw
+50024 One Handed Skeleton Hand
+50025 One Handed Wooden Leg
+50026 One Handed Empty Bottle
+50027 One Handed Promo
+50028 One Handed Promo Locked
+50029 One Handed Ugras Scroll
+50030 One Handed Plant Blade
+60000 Two Handed Claymore
+60001 Two Handed Stick
+60002 Two Handed Lantern
+60003 Two Handed Club
+60004 Two Handed Spiked Club
+60005 Two Handed Great Axe
+60006 Two Handed Lumber Axe
+60007 Two Handed Slime Hammer
+60008 Two Handed Winter Spear
+60009 Two Handed Summer Hammer
+60010 Two Handed Birch Branch
+60011 Two Handed Icicle
+60012 Two Handed Staff
+60013 Two Handed Mushroom
+60014 Two Handed Broadsword
+60015 Two Handed Angels Thirst
+60016 Two Handed Blade Of Echoes
+60017 Two Handed Cactus Club
+60018 Two Handed Curved Spear
+60019 Two Handed Giant Scimitar
+60020 Two Handed Laser Claymore
+60021 Two Handed Bug Net
+60022 Two Handed Promo
+60023 Two Handed Red Slime Hammer
+60024 Two Handed Promo Locked
+60025 Two Handed Slime Staff
+70000 Bow Wooden Bow
+70001 Bow Level2
+70002 Bow Level3
+70003 Bow Level4
+70004 Bow Level5
+70005 Bow Level6
+70200 Bow Arrows
+80000 Accessory Rabbits Foot
+80001 Accessory Scarf
+80002 Accessory Voodoo Doll
+80003 Accessory Amulet01 Blue
+80004 Accessory Amulet01 Red
+80005 Accessory Amulet01 Yellow
+80006 Accessory Ring01 Yellow
+80007 Accessory Ring01 Blue
+80008 Accessory Ring01 Red
+80009 Accessory Slime Ring
+80010 Accessory Plasma Bracelet
+80011 Accessory Missile Control Unit
+80012 Accessory Gloves
+80013 Accessory Earrings Of Balance
+80014 Accessory Ice Crystal Pendant
+80015 Accessory Larva Armband
+80016 Accessory Lightning Glove
+80017 Accessory Ring02 Yellow
+80018 Accessory Ring02 Blue
+80019 Accessory Ring02 Red
+80020 Accessory Butterfly Brooch
+80021 Accessory Ribbon Brooch Red
+80022 Accessory Ribbon Brooch Green
+80023 Accessory Ribbon Brooch Blue
+80024 Accessory Ancient Pendant
+80025 Accessory Magic Battery
+80026 Accessory Camera Lens
+80027 Accessory Lucky Number Seven
+80028 Accessory Golden Earrings
+80029 Accessory Captain Bones Head
+80030 Accessory Skull Ring
+80031 Accessory Restless Spirit
+80032 Accessory Kobes Tag
+80033 Accessory Endasils Mystery Cube
+80034 Accessory Golden Three
+80035 Accessory Triskele
+80036 Accessory Eazsuns Ring
+80037 Accessory Triple A
+90000 Armor Shawl
+90001 Armor Adventure Shirt
+90002 Armor Vest
+90003 Armor Shirt
+90004 Armor Knitted Shirt
+90005 Armor Brawler Plate
+90006 Armor Slime Armor
+90007 Armor Adventure Vest
+90008 Armor Chain Mail
+90009 Armor Goblin Jacket
+90010 Armor Armor Of Autumn
+90011 Armor Apprentice Robe
+90012 Armor Robe Of Energy
+90013 Armor Robe Of Focus
+90014 Armor Spinsect Armor
+90015 Armor Lab Coat
+90016 Armor Purple Kimono
+90017 Armor Red Kimono
+90018 Armor Breastplate
+90019 Armor Worn Crop Top
+90020 Armor Barbarian Strap
+90021 Armor Fighting Vest
+90022 Armor Wizard Armor
+90023 Armor Warrior Armor
+90024 Armor Crabby Armor
+90025 Armor Daisy Armor
+90026 Armor Ninja Suit
+100000 Shoes Mountain Boots
+100001 Shoes Sandals
+100002 Shoes Bird Feet
+100003 Shoes Socks
+100004 Shoes Goblin Shoes
+100005 Shoes Phaseman Boots
+100006 Shoes Summer Greaves
+100007 Shoes Rollerblades
+100008 Shoes Crystal Pumps
+100009 Shoes Sturdy Boots
+100010 Shoes Geta
+100011 Shoes Tai Ming Shoes
+100012 Shoes Fancy Sandals
+100013 Shoes Very Ordinary Shoes
+100014 Shoes Boots Of Bloodthirst
+100015 Shoes Mushroom Slippers
+160000 Hairdo Def
+160001 Hairdo Ron
+160002 Hairdo Random
+160003 Hairdo Ful
+160004 Hairdo Trist
+160005 Hairdo Struts
+160006 Hairdo Saiya
+160007 Hairdo Afro
+160008 Hairdo Samurai
+160009 Hairdo Long01
+160010 Hairdo Mohawk
+160011 Hairdo Baldie
+160012 Hairdo Curly
+160013 Hairdo Braid
+160014 Hairdo Halfcut
+160015 Hairdo Munk
+160016 Hairdo Snedd
+160017 Hairdo Snoddas
+160018 Hairdo Tail
+160019 Hairdo Tofsar
+160020 Hairdo Long Short
+160500 Hairdo Sephina
+160501 Hairdo Ponytail
+160502 Hairdo Buns
+160503 Hairdo Fem G
+160504 Hairdo Quistis
+160505 Hairdo Short01
+160506 Hairdo Short02
+160507 Hairdo Sidetails
+160508 Hairdo Buns02
+160509 Hairdo Buns02 Single
+160510 Hairdo Short03
+160511 Hairdo Baldie Fem
+170000 Special Pickup Digging Token
+170001 Teleport Device
+170002 Teleport Plate
+170003 Slime Ring
+170004 Carrot Sword Pickup
+170005 Coin Purse A
+170006 One Arrow
+170007 Some Arrows
+170008 Carpenter Hammer
+170009 Stonecutter Materials
+170010 Giant Slime Essence
+170011 Bloomo Seed
+170012 Fatfish Token
+170013 Eternal Flame
+170014 Ghastly Veil
+170015 Last Straw
+170016 Root Of Evil
+170017 Seed Of Doubt
+170018 Grinch Present A
+170019 Grinch Present B
+170020 Grinch Present C
+170021 Grinch Present D
+170022 Royal Jelly
+170023 Baking Soda
+170024 Caveling Relic01
+170025 Caveling Relic02
+170026 Caveling Relic03
+170027 Lurifix Reward01
+170028 Lurifix Reward02
+170029 Lurifix Reward03
+170030 Timekeeper Crown
+170031 Chicken
+170032 Thousand Year Ale
+170033 Tai Ming Bottle
+170034 Emblem Of Valor
+170035 Emblem Of Loyalty
+170036 Emblem Of Faith
+170037 Zhamlas Crown Untainted
+170038 Angels Thirst Pickup
+170039 Rabby Display
+170040 Talent Orb Pickup
+170041 Chest Icon Flying Fortress
+170042 Silver Skill Point Pickup
+170043 Gold Skill Point Pickup
+170044 Spawn Pin
+170045 Red Slime Cube Token
+170046 Slime Staff Display
+170047 Good Weapon Casino Display
+170048 Good Armor Casino Display
+170049 Good Accessory Casino Display
+170050 Arcade Mode Lightning Pot Unlock
+170051 Arcade Mode Pin Shelf Unlock
+170052 Essence In Final Chest
+171000 Arcadia Blessings Three Talents
+171001 Arcadia Blessings Gold Skill Point
+171002 Arcadia Blessings Level
+171003 Arcadia Blessings Tons Of Gold
+171004 Arcadia Blessings Heal
+171005 Arcadia Blessings Lood Gold
+172000 Chaos Mode Upgrade HP Up
+172001 Chaos Mode Upgrade ATK Up
+172002 Chaos Mode Upgrade CSPD Up
+172003 Chaos Mode Upgrade EP Reg Up
+172004 Chaos Mode Upgrade Max EP Up
+172005 Chaos Mode Upgrade Talent Points
+172006 Chaos Mode Upgrade Last Droppable Generic
+173000 Chaos Mode Upgrade Spell Start
+175999 Chaos Mode Upgrade Spell End
+180000 Key Item Fishing Rod
+180001 Key Item Golden Carrot
+180002 Key Item Juicy Apple
+180003 Key Item Candy Cane
+180004 Key Item Quiver
+180005 Key Item Key
+180006 Key Item FF Amulet
+180007 Key Item Roguelike Essence
+180008 Key Item ST Gauntlet
+180009 Key Item Santa Cookie
+180010 Key Item Mini Santa Truffles
+180011 Key Item Gift Band
+180012 Key Item Fried Eel
+180013 Key Item Gift Band Display
+180014 Key Item Bee Taming Flower
+180015 Key Item Lots Of Honey
+180016 Key Item Caveling Key
+180017 Key Item Caveling Flute
+180018 Key Item Steves Fathers Pickaxe
+180019 Key Item Crystal Chisel
+180020 Key Item Tai Ming Residence Key
+180021 Key Item Miki Ball
+180022 Key Item Miki Ball Cursed
+180023 Key Item Puzzle World Monkey Key
+180024 Key Item Zhamla Crown
+180025 Key Item Zhamla Braazlet
+180026 Key Item Zhamla Sword
+180027 Key Item Player Home Key
+180028 Key Item Lumber
+180029 Key Item Timeshift Crystal
+180030 Key Item Cursed Red Apple
+180031 Key Item White Carrot
+180032 Key Item Life Insurance Step1
+180033 Key Item Life Insurance Step2
+180034 Key Item Life Insurance Step3
+180035 Key Item Life Insurance Step4
+180036 Key Item Camera
+180037 Key Item Bird Feed Sack
+180038 Key Item Translation Tome
+180039 Key Item Red Sun Ruby
+180040 Key Item Penn Autograph
+180041 Key Item Vegetable Taming Item
+180042 Key Item Knots Hat
+180043 Key Item Kingweed Root
+180044 Key Item Statue Hair Ornament
+180045 Key Item Katarina Sunscreen
+180046 Key Item Mallet Ice Cream
+180047 Key Item Cat Locket
+180048 Key Item Finder Stuff Plate Shard
+180049 Key Item Finder Stuff Comb
+180050 Key Item Finder Stuff Fork
+180051 Key Item Ghost Ship Key
+180052 Key Item Gunpowder
+180053 Key Item Sheet Music
+180054 Key Item Bouncer T Shirt
+180055 Key Item Barback Cleaning Rag
+180056 Key Item Psychosis Obsession
+180057 Key Item Psychosis Expectations
+180058 Key Item Psychosis Deceit
+180059 Key Item Twi Sight
+180060 Key Item Dr Boris Book
+180061 Key Item Diva Mirror
+180062 Key Item Tannies Ticket
+180063 Key Item Brules Head
+180064 Key Item Aged Rum
+180065 Key Item Fertilizer
+180066 Key Item Big Butterfly Blue
+180067 Key Item Big Butterfly Red
+180068 Key Item Big Butterfly Green
+180069 Key Item Big Butterfly Pink
+180070 Key Item Big Butterfly Magenta
+180071 Key Item Big Butterfly Purple
+180072 Key Item Big Butterfly Yellow
+180073 Key Item Big Butterfly Teal
+180074 Key Item Gilded Flasks
+180075 Key Item Eacorn
+180076 Key Item Super Salad Leaf
+180077 Key Item Desert Rose
+180078 Key Item Generic Ice Cream
+180079 Key Item Devious Toaster
+180080 Key Item Leafcifer
+180081 Key Item Ghost Trap
+180082 Key Item Ghost Trap Pine
+180083 Key Item Charlottes Letter
+180084 Key Item Charlottes Pendant
+180085 Key Item Catalyst Of Mortality
+180086 Key Item Catalyst Of Power
+180087 Key Item Catalyst Of Awakening
+180088 Key Item Penn Wryte Finale Love
+180089 Key Item Penn Wryte Finale Power
+180090 Key Item Penn Wryte Finale Duty
+180091 Key Item Casino Chest Key
+180092 Key Item Roguelike Golden Essence
+180093 Key Item Rileys Guitar
+180094 Key Item Manas Shawl
+180095 Key Item Kailans ID
+180096 Key Item Potion Enhancer Duration Nigredo
+180097 Key Item Potion Enhancer Cooldown Albedo
+180098 Key Item Potion Enhancer Effect Rubedo
+180099 Key Item Enhanced Bow String
+181000 Egg Chicken
+181001 Egg Mini Chicken
+181002 Egg Fluffy Feathers
+181003 Egg Health Lood
+181004 Egg Talent Lood
+181005 Egg Golden Lood
+181006 Egg Treasure Lood
+181007 Egg Pin Lood
+190000 Icon Phase Shape Orb
+190001 Icon Phase Shape Cube
+190002 Icon Phase Shape Heart
+190003 Icon Phase Shape Star
+200000 Treasure Map Special Trial Player01
+200001 Treasure Map Tai Ming Tessens Map
+201000 Treasure Map 001
+201001 Treasure Map 002
+201002 Treasure Map 003
+201003 Treasure Map 004
+201004 Treasure Map 005
+201005 Treasure Map 006
+201006 Treasure Map 007
+201007 Treasure Map 008
+201008 Treasure Map 009 Fertilizer
+201009 Treasure Map 010 Ugras
+201010 Treasure Map 011
+201011 Treasure Map 012
+201012 Treasure Map 013
+201013 Treasure Map 014
+201014 Treasure Map 015
+201015 Treasure Map 016
+209999 Treasure Map Last
+300000 Rogue Like Arcadia Reward Tavern Tent
+300001 Rogue Like Arcadia Reward Roads
+300002 Rogue Like Arcadia Reward Well
+300003 Rogue Like Arcadia Reward Farm Field
+300004 Rogue Like Arcadia Reward Notice Board
+300005 Rogue Like Arcadia Reward Startington Houses
+300006 Rogue Like Arcadia Reward Chicken Coop
+300007 Rogue Like Arcadia Reward Grindea Renewed
+300008 Rogue Like Arcadia Reward Paved Roads
+300009 Rogue Like Arcadia Reward Better Farms And Flowers
+300010 Rogue Like Arcadia Reward Street Lights
+300011 Rogue Like Arcadia Reward Fountain
+300012 Rogue Like Arcadia Reward Evergrind Houses
+300013 Rogue Like Arcadia Reward Statue Obtained
+300014 Rogue Like Arcadia Reward Intro Cutscene Watched
+300015 Rogue Like Arcadia Reward Bloomo Found
+300016 Rogue Like Arcadia Reward NPC Robin Hood
+300017 Rogue Like Arcadia Reward NPC Papa Guard
+300018 Rogue Like Arcadia Reward Pidgys Birds

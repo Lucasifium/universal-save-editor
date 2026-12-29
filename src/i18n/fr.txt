@@ -29232,9 +29232,6 @@ yes
 (actuated)
 = (activé)
 
-#
-= N°
-
 (open)
 = (ouvert)
 
@@ -70391,6 +70388,120 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 {0}: bonuses
 = {0} : bonus
 
+SaveGame files from %LOCALAPPDATA%\Breathedge\Saved\SaveGames. Close the game first.
+= SaveGame depuis %LOCALAPPDATA%\Breathedge\Saved\SaveGames. Fermez d'abord le jeu.
+
+latest-save.dat from the game's save folder. Close the game first.
+= latest-save.dat dans le dossier de sauvegarde du jeu. Fermez d'abord le jeu.
+
+The DefaultData save from the PlayStation or Switch version.
+= La sauvegarde DefaultData de la version PlayStation ou Switch.
+
+Kimetsu Points
+= Points Kimetsu
+
+ProjectBakery_EA_SaveWorld1.sav from %LOCALAPPDATA%\ProjectBakery\Saved\SaveGames. Close the game first.
+= ProjectBakery_EA_SaveWorld1.sav depuis %LOCALAPPDATA%\ProjectBakery\Saved\SaveGames. Fermez d'abord le jeu.
+
+Slot0.sav from the game's SaveGames folder. Close the game first.
+= Slot0.sav dans le dossier SaveGames du jeu. Fermez d'abord le jeu.
+
+GameData.es3 from the game's save folder. Close the game first.
+= GameData.es3 dans le dossier de sauvegarde du jeu. Fermez d'abord le jeu.
+
+Yuanbao
+= Yuanbao
+
+nsSGv1.sol from the game's Flash save folder. Close the game first.
+= nsSGv1.sol dans le dossier de sauvegarde Flash du jeu. Fermez d'abord le jeu.
+
+The OKAMI file from Steam's userdata folder, with all 30 slots. Close the game first.
+= Le fichier OKAMI du dossier userdata de Steam, avec les 30 emplacements. Fermez d'abord le jeu.
+
+Praise
+= Louange
+
+Total praise
+= Louange totale
+
+PlayerInventorySaveSlot.sav from %LOCALAPPDATA%\SessionGame\Saved\SaveGames. Close the game first.
+= PlayerInventorySaveSlot.sav depuis %LOCALAPPDATA%\SessionGame\Saved\SaveGames. Fermez d'abord le jeu.
+
+Skater
+= Skateur
+
+Sponsors
+= Sponsors
+
+Rockets.txt from the world's Persistent folder. A tank holds from 0 (empty) to 1 (full). Close the game first.
+= Rockets.txt du dossier Persistent du monde. Un réservoir va de 0 (vide) à 1 (plein). Fermez d'abord le jeu.
+
+The .hot save files. Close the game first.
+= Les fichiers de sauvegarde .hot. Fermez d'abord le jeu.
+
+Save files from the game's SaveData folder. Close the game first.
+= Fichiers de sauvegarde du dossier SaveData du jeu. Fermez d'abord le jeu.
+
+Save0.xml from %USERPROFILE%\AppData\LocalLow\OneMoreTime\Tavern Manager Simulator. Close the game first.
+= Save0.xml depuis %USERPROFILE%\AppData\LocalLow\OneMoreTime\Tavern Manager Simulator. Fermez d'abord le jeu.
+
+SAVEDATA.BIN from Documents\KoeiTecmo\WoLong\Savedata. Close the game first.
+= SAVEDATA.BIN depuis Documents\KoeiTecmo\WoLong\Savedata. Fermez d'abord le jeu.
+
+Genuine Qi
+= Qi véritable
+
+Accolades
+= Distinctions
+
+Game screen: health, oxygen, hunger, thirst, battery and temperature
+= Écran de jeu : santé, oxygène, faim, soif, batterie et température
+
+Game screen: coins and your high score
+= Écran de jeu : pièces et votre meilleur score
+
+the game's save folder
+= le dossier de sauvegarde du jeu
+
+Game screen: Kimetsu Points and item counts, from the PlayStation and Switch versions
+= Écran de jeu : points Kimetsu et quantités d'objets, des versions PlayStation et Switch
+
+a save exported from the console
+= une sauvegarde exportée depuis la console
+
+Game screen: money, level, experience and the day
+= Écran de jeu : argent, niveau, expérience et jour
+
+Game screen: money, yuanbao, food, vegetables and meat
+= Écran de jeu : argent, yuanbao, nourriture, légumes et viande
+
+the game's Flash save folder
+= le dossier de sauvegarde Flash du jeu
+
+Game screen: money, praise, items and treasures of every save slot
+= Écran de jeu : argent, louange, objets et trésors de chaque emplacement
+
+Game screen: money, sponsor standing and park objects
+= Écran de jeu : argent, rang chez les sponsors et objets de park
+
+Game screen: the fuel in every tank of your rockets
+= Écran de jeu : le carburant de chaque réservoir de vos fusées
+
+Game screen: the finished story and unlock-everything switches
+= Écran de jeu : les options histoire terminée et tout débloqué
+
+Game screen: money, attack, defence, stamina, mood, bag counts and friendship
+= Écran de jeu : argent, attaque, défense, endurance, humeur, contenu du sac et amitié
+
+Game screen: money, attribute points and item counts
+= Écran de jeu : argent, points d'attribut et quantités d'objets
+
+Game screen: gold, debt, prestige, stock and staff experience
+= Écran de jeu : or, dette, prestige, stock et expérience du personnel
+
+Game screen: Copper, Genuine Qi and Accolades
+= Écran de jeu : cuivre, Qi véritable et distinctions
+
 Talent stars
 = Étoiles de talent
 
@@ -70461,10 +70572,10 @@ Tower stats
 = Statistiques des tours
 
 Ability 1
-= Capacité 1
+= Bonus 1
 
 Ability 2
-= Capacité 2
+= Bonus 2
 
 Casting rate
 = Vitesse d'incantation
@@ -71855,6 +71966,54 @@ Game screen: levels completed, last level and plush toys
 Game screen: cookies, fish and the cats' health
 = Écran de jeu : biscuits, poissons et santé des chats
 
+The .cha character files in %APPDATA%\Secrets of Grindea\Characters. Close the game first.
+= Les fichiers de personnage .cha dans %APPDATA%\Secrets of Grindea\Characters. Fermez d'abord le jeu.
+
+Silver skill points
+= Points de compétence d'argent
+
+Gold skill points
+= Points de compétence d'or
+
+Game screen: money, level, skill points and item counts
+= Écran de jeu : argent, niveau, points de compétence et quantités d'objets
+
+Cultivator
+= Cultivateur
+
+The Avatar files from the game's save folder. Close the game first.
+= Les fichiers Avatar du dossier de sauvegarde du jeu. Fermez d'abord le jeu.
+
+Spirit stones
+= Pierres spirituelles
+
+Aptitude
+= Aptitude
+
+Comprehension
+= Compréhension
+
+Divine sense
+= Sens divin
+
+State of mind
+= État d'esprit
+
+Dao points
+= Points de Dao
+
+Lifespan
+= Espérance de vie
+
+Game screen: spirit stones, experience, HP, aptitude, comprehension and age
+= Écran de jeu : pierres spirituelles, expérience, PV, aptitude, compréhension et âge
+
+GameProgress0.brp, one for each save slot. Close the game first.
+= GameProgress0.brp, un par emplacement. Fermez d'abord le jeu.
+
+Game screen: reputation in each area, unlocked characters and locked abilities
+= Écran de jeu : réputation dans chaque zone, personnages débloqués et capacités verrouillées
+
 <name>.save from Documents\Barotrauma\Saves\Multiplayer. The campaign's money, levels passed, reputation with each faction, and your hired crew's experience, salary, talent points and skills. The file holds the submarine as well; it is kept as it is. The players of a multiplayer campaign are in the <name>_CharacterData.xml beside it, which has its own screen. Close the game first.
 = <name>.save depuis Documents\Barotrauma\Saves\Multiplayer. L'argent de la campagne, les niveaux franchis, la réputation auprès de chaque faction, ainsi que l'expérience, le salaire, les points de talent et les compétences de votre équipage recruté. Le fichier contient aussi le sous-marin ; il est conservé tel quel. Les joueurs d'une campagne multijoueur se trouvent dans le <name>_CharacterData.xml à côté, qui a son propre écran. Fermez d'abord le jeu.
 
@@ -72779,9 +72938,6 @@ Unrefined explosive
 Phoenix drivers
 = Pilotes Phénix
 
-Kimetsu Points
-= Points Kimetsu
-
 Amber
 = Ambre
 
@@ -72790,9 +72946,6 @@ Leaflets
 
 switchini.txt (title id 0100B4D012490000)
 = switchini.txt (ID du titre 0100B4D012490000)
-
-Attack bonus
-= Bonus d'attaque
 
 Defense bonus
 = Bonus de défense
@@ -73037,12 +73190,6 @@ Splat Bomb
 Burst Bomb
 = Bombe ballon
 
-Ability 1
-= Bonus 1
-
-Ability 2
-= Bonus 2
-
 Ability 3
 = Bonus 3
 
@@ -73216,6 +73363,90 @@ Save 9
 
 Save 10
 = Sauvegarde 10
+
+*.sav from %APPDATA%\Sword of the Stars - The Pit. Attributes, skills, health, psi points, food and points to spend. Close the game first.
+= *.sav dans %APPDATA%\Sword of the Stars - The Pit. Attributs, compétences, santé, points psi, nourriture et points à dépenser. Fermez d'abord le jeu.
+
+Game screen: attributes, skills, health, psi points, food and points to spend
+= Écran de jeu : attributs, compétences, santé, points psi, nourriture et points à dépenser
+
+Lex
+= Lex
+
+Book
+= Livre
+
+Arena
+= Arène
+
+Times defeated
+= Défaites
+
+Words spelled
+= Mots formés
+
+Letters used
+= Lettres utilisées
+
+*.bwa from C:\ProgramData\PopCap Games. Health, unlocked extras and play statistics. Close the game first.
+= *.bwa dans C:\ProgramData\PopCap Games. Santé, bonus débloqués et statistiques de jeu. Fermez d'abord le jeu.
+
+Game screen: health, unlocked extras and play statistics
+= Écran de jeu : santé, bonus débloqués et statistiques de jeu
+
+*.sgaA from Documents\AlephOne. Health, oxygen, weapons and ammunition. -1 means you don't have it. Close the game first.
+= *.sgaA dans Documents\AlephOne. Santé, oxygène, armes et munitions. -1 signifie que vous ne l'avez pas. Fermez d'abord le jeu.
+
+Game screen: health, oxygen, weapons and ammunition
+= Écran de jeu : santé, oxygène, armes et munitions
+
+Physical regeneration
+= Régénération physique
+
+Mental regeneration
+= Régénération mentale
+
+hero<number>.pax from <install folder>\save. Health, attributes and skills. Close the game first.
+= hero<number>.pax dans <dossier du jeu>\save. Santé, attributs et compétences. Fermez d'abord le jeu.
+
+Game screen: health, attributes and skills
+= Écran de jeu : santé, attributs et compétences
+
+Garcia
+= Garcia
+
+White gems
+= Gemmes blanches
+
+Red gems
+= Gemmes rouges
+
+AUTOSAVE0.sav from %USERPROFILE%\Saved Games\Shadows Of The Damned. Health, white and red gems and ammunition. Close the game first.
+= AUTOSAVE0.sav dans %USERPROFILE%\Saved Games\Shadows Of The Damned. Santé, gemmes blanches et rouges et munitions. Fermez d'abord le jeu.
+
+Game screen: health, white and red gems and ammunition
+= Écran de jeu : santé, gemmes blanches et rouges et munitions
+
+*.PetroglyphEaWSave, *.PetroglyphFoCSave from %USERPROFILE%\Saved Games\Petroglyph. The money of every faction. Close the game first.
+= *.PetroglyphEaWSave, *.PetroglyphFoCSave dans %USERPROFILE%\Saved Games\Petroglyph. L'argent de chaque faction. Fermez d'abord le jeu.
+
+Game screen: the money of every faction
+= Écran de jeu : l'argent de chaque faction
+
+*.sav from Documents\Command and Conquer Generals Data\Save. The general's experience and the difficulty. Close the game first.
+= *.sav dans Documents\Command and Conquer Generals Data\Save. L'expérience du général et la difficulté. Fermez d'abord le jeu.
+
+Game screen: the general's experience and the difficulty
+= Écran de jeu : l'expérience du général et la difficulté
+
+Dinars
+= Dinars
+
+Parchment
+= Parchemins
+
+Chalices
+= Calices
 
 Chapter 6
 = Chapitre 6
@@ -73618,6 +73849,339 @@ The .cache files of a save, in %USERPROFILE%\AppData\LocalLow\guigugame\guigubah
 
 Game screen: spirit stones, health, energy and mood with their maximums, attack, defence, luck, comprehension, charm and reputation of your cultivator
 = Écran de jeu : pierres spirituelles, santé, énergie et humeur avec leurs maximums, attaque, défense, chance, compréhension, charme et réputation de votre cultivateur
+
+Extra 1
+= Bonus 1
+
+Extra 2
+= Bonus 2
+
+Extra 3
+= Bonus 3
+
+Extra 4
+= Bonus 4
+
+Extra 5
+= Bonus 5
+
+Extra 6
+= Bonus 6
+
+Extra 7
+= Bonus 7
+
+Extra 8
+= Bonus 8
+
+Extra 9
+= Bonus 9
+
+Extra 10
+= Bonus 10
+
+Extra 11
+= Bonus 11
+
+Extra 12
+= Bonus 12
+
+Extra 13
+= Bonus 13
+
+Extra 14
+= Bonus 14
+
+Extra 15
+= Bonus 15
+
+Extra 16
+= Bonus 16
+
+Extra 17
+= Bonus 17
+
+Extra 18
+= Bonus 18
+
+Extra 19
+= Bonus 19
+
+Extra 20
+= Bonus 20
+
+Extra 21
+= Bonus 21
+
+Extra 22
+= Bonus 22
+
+Extra 23
+= Bonus 23
+
+Extra 24
+= Bonus 24
+
+Extra 25
+= Bonus 25
+
+SHReK the THiRD.s3b from Activision\SHReK the THiRD. Dinars, parchment, chalices, costumes and unlocked extras. Close the game first.
+= SHReK the THiRD.s3b dans Activision\SHReK the THiRD. Dinars, parchemins, calices, costumes et bonus débloqués. Fermez d'abord le jeu.
+
+Game screen: dinars, parchment, chalices, costumes and unlocked extras
+= Écran de jeu : dinars, parchemins, calices, costumes et bonus débloqués
+
+*.sav from <install folder>. Score and continues. Close the game first.
+= *.sav dans <dossier du jeu>. Score et continuations. Fermez d'abord le jeu.
+
+Game screen: score and continues
+= Écran de jeu : score et continuations
+
+Minutes left
+= Minutes restantes
+
+PRINCE.SAV from <install folder>. The minutes left in every save. Close the game first.
+= PRINCE.SAV dans <dossier du jeu>. Les minutes restantes de chaque sauvegarde. Fermez d'abord le jeu.
+
+Game screen: the minutes left in every save
+= Écran de jeu : les minutes restantes de chaque sauvegarde
+
+Gangsta Bang
+= Gangsta Bang
+
+Heist Almighty
+= Heist Almighty
+
+Mandarin Mayhem
+= Mandarin Mayhem
+
+Tequila Slammer
+= Tequila Slammer
+
+Bent Cop Blues
+= Bent Cop Blues
+
+Rasta Blasta
+= Rasta Blasta
+
+PLAYER_A.DAT from <install folder>. The scores and open episodes of every player. -1 means that the episode isn't open yet. Close the game first.
+= PLAYER_A.DAT dans <dossier du jeu>. Les scores et les épisodes ouverts de chaque joueur. -1 signifie que l'épisode n'est pas encore ouvert. Fermez d'abord le jeu.
+
+Game screen: the scores and open episodes of every player
+= Écran de jeu : les scores et les épisodes ouverts de chaque joueur
+
+Trails
+= Pistes
+
+First Edition trail
+= Piste de la première édition
+
+Warchest trail
+= Piste Warchest
+
+crusader.cfg from Documents\Stronghold Crusader. The missions won in both trails. Close the game first.
+= crusader.cfg dans Documents\Stronghold Crusader. Les missions gagnées des deux pistes. Fermez d'abord le jeu.
+
+SAVEVARS.DAT from <install folder>\SAVE<n>. Attributes. Close the game first.
+= SAVEVARS.DAT dans <dossier du jeu>\SAVE<n>. Attributs. Fermez d'abord le jeu.
+
+Game screen: attributes
+= Écran de jeu : attributs
+
+Level 18
+= Niveau 18
+
+Level 19
+= Niveau 19
+
+Level 20
+= Niveau 20
+
+Won levels
+= Niveaux gagnés
+
+saveinfo-0 from the game's save folder. Open levels and won levels. Close the game first.
+= saveinfo-0 dans le dossier de sauvegarde du jeu. Niveaux ouverts et niveaux gagnés. Fermez d'abord le jeu.
+
+Game screen: open levels and won levels
+= Écran de jeu : niveaux ouverts et niveaux gagnés
+
+The Shattered Kingdom
+= The Shattered Kingdom
+
+The Peasants Rebellion
+= The Peasants Rebellion
+
+Other campaigns
+= Autres campagnes
+
+Campaigns.dat from <install folder>\Saves. The open missions of both campaigns. Close the game first.
+= Campaigns.dat dans <dossier du jeu>\Saves. Les missions ouvertes des deux campagnes. Fermez d'abord le jeu.
+
+Game screen: the open missions of both campaigns
+= Écran de jeu : les missions ouvertes des deux campagnes
+
+Last open mission
+= Dernière mission ouverte
+
+*.uvx from <install folder>\SAVES. The last open mission. Close the game first.
+= *.uvx dans <dossier du jeu>\SAVES. La dernière mission ouverte. Fermez d'abord le jeu.
+
+Game screen: the last open mission
+= Écran de jeu : la dernière mission ouverte
+
+Database.tdb from <install folder>. Open levels. Close the game first.
+= Database.tdb dans <dossier du jeu>. Niveaux ouverts. Fermez d'abord le jeu.
+
+Game screen: open levels
+= Écran de jeu : niveaux ouverts
+
+userdata.ngh from <install folder>. The state and rating of every episode. Close the game first.
+= userdata.ngh dans <dossier du jeu>. L'état et la note de chaque épisode. Fermez d'abord le jeu.
+
+Game screen: the state and rating of every episode
+= Écran de jeu : l'état et la note de chaque épisode
+
+persistentdata.bin from %APPDATA%\Sonic3AIR. Lives, continues and emeralds. Close the game first.
+= persistentdata.bin dans %APPDATA%\Sonic3AIR. Vies, continuations et émeraudes. Fermez d'abord le jeu.
+
+Game screen: lives, continues and emeralds
+= Écran de jeu : vies, continuations et émeraudes
+
+srb2sav<n>.ssg from %USERPROFILE%\SRB2. Lives, score and continues. Close the game first.
+= srb2sav<n>.ssg dans %USERPROFILE%\SRB2. Vies, score et continuations. Fermez d'abord le jeu.
+
+Game screen: lives, score and continues
+= Écran de jeu : vies, score et continuations
+
+Challenges won
+= Défis réussis
+
+PlayerData.ttd from AppData\LocalLow\Tiny Forge Gaming\Tiny Tactics. The points, lives and challenges of every level. Close the game first.
+= PlayerData.ttd dans AppData\LocalLow\Tiny Forge Gaming\Tiny Tactics. Les points, les vies et les défis de chaque niveau. Fermez d'abord le jeu.
+
+Game screen: the points, lives and challenges of every level
+= Écran de jeu : les points, les vies et les défis de chaque niveau
+
+Purple essence
+= Essence violette
+
+Shadow silk
+= Soie d'ombre
+
+Blood orbs
+= Orbes de sang
+
+Blood stones
+= Pierres de sang
+
+Echoes of Grandeur
+= Échos de grandeur
+
+Runs completed
+= Parties terminées
+
+Quest level
+= Niveau de quête
+
+Common runes
+= Runes communes
+
+Cooldown reduction
+= Réduction de recharge
+
+Projectile size
+= Taille des projectiles
+
+Projectile speed
+= Vitesse des projectiles
+
+Life regeneration
+= Régénération de vie
+
+Resource income
+= Gain de ressources
+
+Experience gain
+= Gain d'expérience
+
+Uncommon runes
+= Runes peu communes
+
+Rare runes
+= Runes rares
+
+Legendary runes
+= Runes légendaires
+
+prefs.dat from AppData\LocalLow. Currencies and rune levels. Close the game first.
+= prefs.dat dans AppData\LocalLow. Monnaies et niveaux des runes. Fermez d'abord le jeu.
+
+Game screen: currencies and rune levels
+= Écran de jeu : monnaies et niveaux des runes
+
+Hoplite
+= Hoplite
+
+Ichor
+= Ichor
+
+Battle spirits
+= Esprits de bataille
+
+gamedataFinal from AppData\LocalLow. Coins, ichor, battle spirits, points to spend and attributes. Close the game first.
+= gamedataFinal dans AppData\LocalLow. Pièces, ichor, esprits de bataille, points à dépenser et attributs. Fermez d'abord le jeu.
+
+Game screen: coins, ichor, battle spirits, points to spend and attributes
+= Écran de jeu : pièces, ichor, esprits de bataille, points à dépenser et attributs
+
+The backup memory of a Saturn emulator (*.bkr, *.srm). The HP, MP and experience of the party. Close the game first.
+= La mémoire de sauvegarde d'un émulateur Saturn (*.bkr, *.srm). Les PV, PM et l'expérience du groupe. Fermez d'abord le jeu.
+
+Game screen: the HP, MP and experience of the party
+= Écran de jeu : les PV, PM et l'expérience du groupe
+
+Weapons and ammunition
+= Armes et munitions
+
+The decrypted save from Checkpoint, JKSM or GodMode9, or Citra's sdmc folder. Weapons, ammunition, items and medical supplies. -1 means you don't have it. Close the game first.
+= La sauvegarde déchiffrée depuis Checkpoint, JKSM ou GodMode9, ou le dossier sdmc de Citra. Armes, munitions, objets et matériel médical. -1 signifie que vous ne l'avez pas. Fermez d'abord le jeu.
+
+Game screen: weapons, ammunition, items and medical supplies
+= Écran de jeu : armes, munitions, objets et matériel médical
+
+Supply 1
+= Matériel 1
+
+Supply 2
+= Matériel 2
+
+Supply 3
+= Matériel 3
+
+Supply 4
+= Matériel 4
+
+Supply 5
+= Matériel 5
+
+Supply 6
+= Matériel 6
+
+Supply 7
+= Matériel 7
+
+Supply 8
+= Matériel 8
+
+Supply 9
+= Matériel 9
+
+Supply 10
+= Matériel 10
+
+%APPDATA%\\Sword of the Stars - The Pit
+= %APPDATA%\Sword of the Stars - The Pit
 
 1.save (one file per slot) from Ubisoft Game Launcher\\savegames\\<account>\\4. Florins, and the smoke bombs, throwing knives, poison and bullets Ezio carries. Close the game first.
 = 1.save (un fichier par emplacement) du dossier Ubisoft Game Launcher\\savegames\\<account>\\4. Les florins, ainsi que les bombes fumigènes, couteaux de lancer, poisons et balles que porte Ezio. Fermez d'abord le jeu.
