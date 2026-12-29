@@ -1,0 +1,28 @@
+name = "Skulls of the Shogun"
+tab = "Campaign"
+accent = [170, 60, 50]
+kind = "Skulls of the Shogun campaign"
+markers = ["/General/Experience"]
+subtitle = '''campaign.opt from %USERPROFILE%\Saved Games\SkullsOfTheShogun. Experience, and the unlocked levels and gold skulls of the campaign. Close the game first.'''
+tiles = [
+    ["Experience", "/General/Experience"],
+]
+
+[[sections]]
+title = "General"
+rows = [
+    ["Experience", "/General/Experience"],
+]
+
+[[tables]]
+title = "Levels"
+path = "/Levels"
+cols = [
+    ["Unlocked", "/Unlocked"],
+    ["Gold skull 1", "/Gold skull 1"],
+    ["Gold skull 2", "/Gold skull 2"],
+    ["Gold skull 3", "/Gold skull 3"],
+]
+names = [
+    ["#", "Level {0}"],
+]

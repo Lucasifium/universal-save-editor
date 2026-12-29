@@ -1,0 +1,27 @@
+name = "Operation Matriarchy"
+tab = "Player"
+accent = [110, 120, 90]
+kind = "Operation Matriarchy save"
+markers = ["/Player/Health"]
+subtitle = '''save<NN>.sav, autosave<NN>.sav, quicksave<NN>.sav from <install folder>\Saves. Health and the ammunition of each weapon. Close the game first.'''
+tiles = [
+    ["Health", "/Player/Health"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Level", "/Player/Level"],
+    ["Health", "/Player/Health"],
+]
+
+[[tables]]
+title = "Weapons"
+path = "/Weapons"
+cols = [
+    ["Ammunition", "/Ammunition"],
+    ["Holds", "/Holds"],
+]
+names = [
+    ["#", "Weapon {0}"],
+]
