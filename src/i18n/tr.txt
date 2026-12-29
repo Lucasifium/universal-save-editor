@@ -82727,3 +82727,33 @@ Genderuwo
 
 Blorong
 = Blorong
+
+Game screen: the puzzles you have solved in each game
+= Oyun ekranı: her oyunda çözdüğünüz bulmacalar
+
+The SaveData file in the game's save folder. The puzzles you have solved in each game. Close the game first.
+= Oyunun kayıt klasöründeki SaveData dosyası. Her oyunda çözdüğünüz bulmacalar. Önce oyunu kapatın.
+
+Level progression
+= Bölüm ilerlemesi
+
+Candy Lasso
+= Şeker kement
+
+Snowboard
+= Snowboard
+
+Heart 1
+= Kalp 1
+
+Heart 2
+= Kalp 2
+
+Snow Balls
+= Kar topları
+
+Sled
+= Kızak
+
+Mirror
+= Ayna

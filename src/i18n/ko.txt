@@ -82696,3 +82696,33 @@ Genderuwo
 
 Blorong
 = Blorong
+
+Game screen: the puzzles you have solved in each game
+= 게임 화면: 각 게임에서 푼 퍼즐
+
+The SaveData file in the game's save folder. The puzzles you have solved in each game. Close the game first.
+= 게임 저장 폴더의 SaveData 파일입니다. 각 게임에서 푼 퍼즐. 먼저 게임을 종료하십시오.
+
+Level progression
+= 레벨 진행
+
+Candy Lasso
+= 사탕 올가미
+
+Snowboard
+= 스노보드
+
+Heart 1
+= 하트 1
+
+Heart 2
+= 하트 2
+
+Snow Balls
+= 눈덩이
+
+Sled
+= 썰매
+
+Mirror
+= 거울

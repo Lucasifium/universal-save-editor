@@ -82732,3 +82732,33 @@ Genderuwo
 
 Blorong
 = Blorong
+
+Game screen: the puzzles you have solved in each game
+= Schermata di gioco: i puzzle che hai risolto in ogni partita
+
+The SaveData file in the game's save folder. The puzzles you have solved in each game. Close the game first.
+= Il file SaveData nella cartella dei salvataggi del gioco. I puzzle che hai risolto in ogni partita. Chiudi prima il gioco.
+
+Level progression
+= Progressione dei livelli
+
+Candy Lasso
+= Lazo di caramella
+
+Snowboard
+= Snowboard
+
+Heart 1
+= Cuore 1
+
+Heart 2
+= Cuore 2
+
+Snow Balls
+= Palle di neve
+
+Sled
+= Slitta
+
+Mirror
+= Specchio
