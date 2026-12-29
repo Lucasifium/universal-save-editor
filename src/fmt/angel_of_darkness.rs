@@ -146,12 +146,13 @@ fn packed(d: &[u8]) -> Option<&[u8]> {
 
 fn put_back(outer: &[u8], inner: &[u8]) -> Vec<u8> {
     let new = pack(inner);
-    let mut out = outer.to_vec();
-    // The money is read-only in a file with no room to spare.
-    if new.len() <= FILE - 4 {
-        out[..new.len()].copy_from_slice(&new);
-        out[FILE - 4..].copy_from_slice(&(new.len() as u32).to_le_bytes());
+    // Nothing is saved when it doesn't fit.
+    if new.len() > FILE - 4 {
+        return vec![];
     }
+    let mut out = outer.to_vec();
+    out[..new.len()].copy_from_slice(&new);
+    out[FILE - 4..].copy_from_slice(&(new.len() as u32).to_le_bytes());
     out
 }
 
