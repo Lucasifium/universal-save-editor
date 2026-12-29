@@ -72787,9 +72787,6 @@ Leaflets
 switchini.txt (title id 0100B4D012490000)
 = switchini.txt（游戏 ID 0100B4D012490000）
 
-Attack bonus
-= 攻击加成
-
 Defense bonus
 = 防御加成
 
@@ -73033,12 +73030,6 @@ Splat Bomb
 Burst Bomb
 = 快速炸弹
 
-Ability 1
-= 装备能力1
-
-Ability 2
-= 装备能力2
-
 Ability 3
 = 装备能力3
 
@@ -73113,6 +73104,165 @@ common.bmssv in a profile folder
 
 mlc01\\usr\\save of Cemu, or a save dump of the console
 = Cemu 的 mlc01\usr\save，或从主机导出的存档
+
+game.sav in the game's save folder. Unlocked levels, checkpoints and death counts. Close the game first.
+= 游戏存档文件夹中的 game.sav。已解锁的关卡、检查点和死亡次数。请先关闭游戏。
+
+Unlocked checkpoint
+= 已解锁的检查点
+
+This level
+= 本关
+
+AutoSave.sav and QuickSave.sav. Health, armor, demon energy and ammo. Close the game first.
+= AutoSave.sav 和 QuickSave.sav。生命值、护甲、恶魔能量和弹药。请先关闭游戏。
+
+Max armor
+= 最大护甲
+
+Demon energy
+= 恶魔能量
+
+save.sg in the game's Engine folder. The chapters you have reached. Close the game first.
+= 游戏 Engine 文件夹中的 save.sg。已到达的章节。请先关闭游戏。
+
+Chapter progress
+= 章节进度
+
+The .sav files in %LOCALAPPDATA%\ColonyShipGame\Saved\SaveGames. Your character's level and experience. Close the game first.
+= %LOCALAPPDATA%\ColonyShipGame\Saved\SaveGames 中的 .sav 文件。角色的等级和经验。请先关闭游戏。
+
+KQ3SG.1 to KQ3SG.12 in the game's folder. Score and everything Gwydion carries. Close the game first.
+= 游戏文件夹中的 KQ3SG.1 到 KQ3SG.12。分数和 Gwydion 携带的所有物品。请先关闭游戏。
+
+BCSG.1 to BCSG.12 in the game's folder. Score and everything Taran carries. Close the game first.
+= 游戏文件夹中的 BCSG.1 到 BCSG.12。分数和 Taran 携带的所有物品。请先关闭游戏。
+
+The data file of your player profile in the game's folder. Campaign progress and difficulty. Close the game first.
+= 游戏文件夹中玩家档案的 data 文件。战役进度和难度。请先关闭游戏。
+
+Campaign.ini in the game's System folder. The missions your career has opened. Close the game first.
+= 游戏 System 文件夹中的 Campaign.ini。生涯中已开放的任务。请先关闭游戏。
+
+Unlocked missions
+= 已解锁任务
+
+PP_<n>.sav in Documents\My Games\TrainSimWorld3\Saved\SaveGames. Driver, route and train experience. Close the game first.
+= Documents\My Games\TrainSimWorld3\Saved\SaveGames 中的 PP_<n>.sav。司机、线路和列车经验。请先关闭游戏。
+
+Routes
+= 线路
+
+Trains
+= 列车
+
+system_data.blk in Documents\My Games\Towers. Gold, crystals and skill levels of the current game. Close the game first.
+= Documents\My Games\Towers 中的 system_data.blk。当前游戏的金币、水晶和技能等级。请先关闭游戏。
+
+Game screen: unlocked levels, checkpoints and deaths
+= 游戏界面：已解锁关卡、检查点和死亡次数
+
+Game screen: health, armor, demon energy and ammo
+= 游戏界面：生命值、护甲、恶魔能量和弹药
+
+Game screen: chapter progress
+= 游戏界面：章节进度
+
+Game screen: your character's level and experience
+= 游戏界面：角色的等级和经验
+
+Game screen: score and everything Gwydion carries
+= 游戏界面：分数和 Gwydion 携带的所有物品
+
+Game screen: score and everything Taran carries
+= 游戏界面：分数和 Taran 携带的所有物品
+
+Game screen: campaign progress and difficulty
+= 游戏界面：战役进度和难度
+
+Game screen: unlocked career missions
+= 游戏界面：已解锁的生涯任务
+
+Game screen: driver level and experience, and the experience of every route and train
+= 游戏界面：司机等级和经验，以及每条线路和每辆列车的经验
+
+Game screen: money, crystals and skill levels
+= 游戏界面：金钱、水晶和技能等级
+
+data (in your profile folder)
+= data（位于玩家档案文件夹）
+
+SaveFile.es3. The credits held in each of the game's stored saves. Close the game first.
+= SaveFile.es3。游戏中每个存档的点数。请先关闭游戏。
+
+Save 8
+= 存档 8
+
+Save 9
+= 存档 9
+
+Save 10
+= 存档 10
+
+Chapter 6
+= 第 6 章
+
+Chapter 7
+= 第 7 章
+
+Chapter 8
+= 第 8 章
+
+Chapter 9
+= 第 9 章
+
+Chapter 10
+= 第 10 章
+
+Chapter 11
+= 第 11 章
+
+savedata_01.dat and the other save slots. Food, water, oxygen and each family member's health and stats. Close the game first.
+= savedata_01.dat 和其他存档位。食物、水、氧气，以及每位家庭成员的生命值和属性。请先关闭游戏。
+
+Desperate meat
+= 应急肉
+
+Spider-Man
+= 蜘蛛侠
+
+The game0.ini style save files of the 2004 PC game. Health, hero points for each chapter and collection points. Close the game first.
+= 2004 年 PC 版游戏的 game0.ini 类存档。生命值、各章节的英雄点数和收集点数。请先关闭游戏。
+
+Collection points
+= 收集点数
+
+GAMESTATE save files. Level, experience, skill points, the skill trees, and which weapons and skins are unlocked. Close the game first.
+= GAMESTATE 存档文件。等级、经验、技能点、技能树，以及已解锁的武器和外观。请先关闭游戏。
+
+Light attacks
+= 轻攻击
+
+Heavy attacks
+= 重攻击
+
+Standard weapons
+= 普通武器
+
+Skins
+= 外观
+
+Game screen: the credits in each stored save
+= 游戏界面：每个存档的点数
+
+Game screen: food, water, oxygen and each family member's health and stats
+= 游戏界面：食物、水、氧气，以及每位家庭成员的生命值和属性
+
+Game screen: health, collection points and the hero points of each chapter
+= 游戏界面：生命值、收集点数和各章节的英雄点数
+
+Game screen: level, experience, skill points, skill trees, weapons and skins
+= 游戏界面：等级、经验、技能点、技能树、武器和外观
 
 save0000.sav from the game's save folder. Halos, lollipops and what is equipped. Close the emulator first.
 = 游戏存档文件夹中的 save0000.sav。可编辑光环、棒棒糖和已装备的物品。请先关闭模拟器。

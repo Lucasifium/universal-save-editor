@@ -72792,9 +72792,6 @@ Leaflets
 switchini.txt (title id 0100B4D012490000)
 = switchini.txt（タイトルID 0100B4D012490000）
 
-Attack bonus
-= 攻撃ボーナス
-
 Defense bonus
 = 防御ボーナス
 
@@ -73038,12 +73035,6 @@ Splat Bomb
 Burst Bomb
 = クイックボム
 
-Ability 1
-= ギアパワー1
-
-Ability 2
-= ギアパワー2
-
 Ability 3
 = ギアパワー3
 
@@ -73118,6 +73109,165 @@ common.bmssv in a profile folder
 
 mlc01\\usr\\save of Cemu, or a save dump of the console
 = Cemuのmlc01\usr\save、または本体から吸い出したセーブデータ
+
+game.sav in the game's save folder. Unlocked levels, checkpoints and death counts. Close the game first.
+= ゲームのセーブフォルダーにある game.sav。解放したレベル、チェックポイント、死亡回数。先にゲームを終了してください。
+
+Unlocked checkpoint
+= 解放したチェックポイント
+
+This level
+= このレベル
+
+AutoSave.sav and QuickSave.sav. Health, armor, demon energy and ammo. Close the game first.
+= AutoSave.sav と QuickSave.sav。体力、アーマー、デーモンエネルギー、弾薬。先にゲームを終了してください。
+
+Max armor
+= 最大アーマー
+
+Demon energy
+= デーモンエネルギー
+
+save.sg in the game's Engine folder. The chapters you have reached. Close the game first.
+= ゲームの Engine フォルダーにある save.sg。到達した章。先にゲームを終了してください。
+
+Chapter progress
+= 章の進行状況
+
+The .sav files in %LOCALAPPDATA%\ColonyShipGame\Saved\SaveGames. Your character's level and experience. Close the game first.
+= %LOCALAPPDATA%\ColonyShipGame\Saved\SaveGames の .sav ファイル。キャラクターのレベルと経験値。先にゲームを終了してください。
+
+KQ3SG.1 to KQ3SG.12 in the game's folder. Score and everything Gwydion carries. Close the game first.
+= ゲームフォルダーの KQ3SG.1 から KQ3SG.12。スコアとグウィディオンの持ち物すべて。先にゲームを終了してください。
+
+BCSG.1 to BCSG.12 in the game's folder. Score and everything Taran carries. Close the game first.
+= ゲームフォルダーの BCSG.1 から BCSG.12。スコアとタランの持ち物すべて。先にゲームを終了してください。
+
+The data file of your player profile in the game's folder. Campaign progress and difficulty. Close the game first.
+= ゲームフォルダーにあるプレイヤープロフィールの data ファイル。キャンペーンの進行状況と難易度。先にゲームを終了してください。
+
+Campaign.ini in the game's System folder. The missions your career has opened. Close the game first.
+= ゲームの System フォルダーにある Campaign.ini。キャリアで解放したミッション。先にゲームを終了してください。
+
+Unlocked missions
+= 解放したミッション
+
+PP_<n>.sav in Documents\My Games\TrainSimWorld3\Saved\SaveGames. Driver, route and train experience. Close the game first.
+= Documents\My Games\TrainSimWorld3\Saved\SaveGames の PP_<n>.sav。運転士、路線、車両の経験値。先にゲームを終了してください。
+
+Routes
+= 路線
+
+Trains
+= 車両
+
+system_data.blk in Documents\My Games\Towers. Gold, crystals and skill levels of the current game. Close the game first.
+= Documents\My Games\Towers の system_data.blk。現在のゲームのゴールド、クリスタル、スキルレベル。先にゲームを終了してください。
+
+Game screen: unlocked levels, checkpoints and deaths
+= ゲーム画面: 解放したレベル、チェックポイント、死亡回数
+
+Game screen: health, armor, demon energy and ammo
+= ゲーム画面: 体力、アーマー、デーモンエネルギー、弾薬
+
+Game screen: chapter progress
+= ゲーム画面: 章の進行状況
+
+Game screen: your character's level and experience
+= ゲーム画面: キャラクターのレベルと経験値
+
+Game screen: score and everything Gwydion carries
+= ゲーム画面: スコアとグウィディオンの持ち物すべて
+
+Game screen: score and everything Taran carries
+= ゲーム画面: スコアとタランの持ち物すべて
+
+Game screen: campaign progress and difficulty
+= ゲーム画面: キャンペーンの進行状況と難易度
+
+Game screen: unlocked career missions
+= ゲーム画面: 解放したキャリアミッション
+
+Game screen: driver level and experience, and the experience of every route and train
+= ゲーム画面: 運転士のレベルと経験値、各路線と車両の経験値
+
+Game screen: money, crystals and skill levels
+= ゲーム画面: 所持金、クリスタル、スキルレベル
+
+data (in your profile folder)
+= data（プロフィールフォルダー内）
+
+SaveFile.es3. The credits held in each of the game's stored saves. Close the game first.
+= SaveFile.es3。ゲームの各セーブのクレジット。先にゲームを終了してください。
+
+Save 8
+= セーブ 8
+
+Save 9
+= セーブ 9
+
+Save 10
+= セーブ 10
+
+Chapter 6
+= チャプター 6
+
+Chapter 7
+= チャプター 7
+
+Chapter 8
+= チャプター 8
+
+Chapter 9
+= チャプター 9
+
+Chapter 10
+= チャプター 10
+
+Chapter 11
+= チャプター 11
+
+savedata_01.dat and the other save slots. Food, water, oxygen and each family member's health and stats. Close the game first.
+= savedata_01.dat と他のセーブスロット。食料、水、酸素、家族それぞれの体力と能力値。先にゲームを終了してください。
+
+Desperate meat
+= 非常用の肉
+
+Spider-Man
+= Spider-Man
+
+The game0.ini style save files of the 2004 PC game. Health, hero points for each chapter and collection points. Close the game first.
+= 2004年のPC版の game0.ini などのセーブ。体力、各チャプターのヒーローポイント、収集ポイント。先にゲームを終了してください。
+
+Collection points
+= 収集ポイント
+
+GAMESTATE save files. Level, experience, skill points, the skill trees, and which weapons and skins are unlocked. Close the game first.
+= GAMESTATE セーブファイル。レベル、経験値、スキルポイント、スキルツリー、解放済みの武器とスキン。先にゲームを終了してください。
+
+Light attacks
+= 弱攻撃
+
+Heavy attacks
+= 強攻撃
+
+Standard weapons
+= 通常武器
+
+Skins
+= スキン
+
+Game screen: the credits in each stored save
+= ゲーム画面：各セーブのクレジット
+
+Game screen: food, water, oxygen and each family member's health and stats
+= ゲーム画面：食料、水、酸素、家族それぞれの体力と能力値
+
+Game screen: health, collection points and the hero points of each chapter
+= ゲーム画面：体力、収集ポイント、各チャプターのヒーローポイント
+
+Game screen: level, experience, skill points, skill trees, weapons and skins
+= ゲーム画面：レベル、経験値、スキルポイント、スキルツリー、武器、スキン
 
 save0000.sav from the game's save folder. Halos, lollipops and what is equipped. Close the emulator first.
 = ゲームのセーブフォルダーにあるsave0000.sav。ヘイロウ、キャンディー、装備中のものを編集できます。先にエミュレーターを閉じてください。

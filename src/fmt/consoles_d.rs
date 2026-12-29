@@ -287,7 +287,11 @@ fn seal_missions(d: &mut Vec<u8>, old: &[u8], game: usize) {
         for (to, byte) in halves(4, turned).into_iter().zip(sum.to_le_bytes()) {
             d[at + to] = byte;
         }
-        d.copy_within(at..at + c.size, at + c.slots * c.size);
+        // Some saves have no copy yet; the game makes it.
+        let copy = at + c.slots * c.size;
+        if old[copy..copy + 8] != [0; 8] {
+            d.copy_within(at..at + c.size, copy);
+        }
     }
 }
 
@@ -466,6 +470,7 @@ pub(super) fn sample(key: &str) -> Vec<u8> {
         put(&mut d, 8, &c.used.to_le_bytes());
         put(&mut d, c.crystals, &[0x2C, 1]);
         put(&mut d, 4, &[0x2D]);
+        d.copy_within(..c.size, c.slots * c.size);
         if game == 4 {
             d.chunks_exact_mut(8).for_each(<[u8]>::reverse);
         }

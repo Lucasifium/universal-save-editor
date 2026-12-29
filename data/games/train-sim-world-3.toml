@@ -1,0 +1,21 @@
+name = "Train Sim World 3"
+tab = "Driver"
+accent = [200, 90, 40]
+kind = "Unreal Engine save (PlayerProfile)"
+markers = ["/DriverExperiencePoints/XP", "/RouteExperiencePoints", "/RailVehicleExperiencePoints"]
+subtitle = '''PP_<n>.sav in Documents\My Games\TrainSimWorld3\Saved\SaveGames. Driver, route and train experience. Close the game first.'''
+tiles = [["Level", "/DriverExperiencePoints/Level"], ["XP", "/DriverExperiencePoints/XP"]]
+
+[[sections]]
+title = "Driver"
+rows = [["Level", "/DriverExperiencePoints/Level"], ["XP", "/DriverExperiencePoints/XP"]]
+
+[[tables]]
+title = "Routes"
+path = "/RouteExperiencePoints"
+cols = [["Level", "/Level"], ["XP", "/XP"]]
+
+[[tables]]
+title = "Trains"
+path = "/RailVehicleExperiencePoints"
+cols = [["Level", "/Level"], ["XP", "/XP"]]

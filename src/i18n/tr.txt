@@ -72791,9 +72791,6 @@ Leaflets
 switchini.txt (title id 0100B4D012490000)
 = switchini.txt (başlık kimliği 0100B4D012490000)
 
-Attack bonus
-= Saldırı bonusu
-
 Defense bonus
 = Savunma bonusu
 
@@ -73037,12 +73034,6 @@ Splat Bomb
 Burst Bomb
 = Burst Bomb
 
-Ability 1
-= Yetenek 1
-
-Ability 2
-= Yetenek 2
-
 Ability 3
 = Yetenek 3
 
@@ -73117,6 +73108,165 @@ common.bmssv in a profile folder
 
 mlc01\\usr\\save of Cemu, or a save dump of the console
 = Cemu'nun mlc01\usr\save klasörü veya konsoldan alınmış bir kayıt dökümü
+
+game.sav in the game's save folder. Unlocked levels, checkpoints and death counts. Close the game first.
+= Oyunun kayıt klasöründeki game.sav. Açılan bölümler, kontrol noktaları ve ölüm sayıları. Önce oyunu kapatın.
+
+Unlocked checkpoint
+= Açılan kontrol noktası
+
+This level
+= Bu bölüm
+
+AutoSave.sav and QuickSave.sav. Health, armor, demon energy and ammo. Close the game first.
+= AutoSave.sav ve QuickSave.sav. Can, zırh, iblis enerjisi ve cephane. Önce oyunu kapatın.
+
+Max armor
+= Azami zırh
+
+Demon energy
+= İblis enerjisi
+
+save.sg in the game's Engine folder. The chapters you have reached. Close the game first.
+= Oyunun Engine klasöründeki save.sg. Ulaştığınız bölümler. Önce oyunu kapatın.
+
+Chapter progress
+= Bölüm ilerlemesi
+
+The .sav files in %LOCALAPPDATA%\ColonyShipGame\Saved\SaveGames. Your character's level and experience. Close the game first.
+= %LOCALAPPDATA%\ColonyShipGame\Saved\SaveGames içindeki .sav dosyaları. Karakterinizin seviyesi ve tecrübesi. Önce oyunu kapatın.
+
+KQ3SG.1 to KQ3SG.12 in the game's folder. Score and everything Gwydion carries. Close the game first.
+= Oyun klasöründeki KQ3SG.1 ile KQ3SG.12 arası. Puan ve Gwydion adlı kahramanın taşıdığı her şey. Önce oyunu kapatın.
+
+BCSG.1 to BCSG.12 in the game's folder. Score and everything Taran carries. Close the game first.
+= Oyun klasöründeki BCSG.1 ile BCSG.12 arası. Puan ve Taran adlı kahramanın taşıdığı her şey. Önce oyunu kapatın.
+
+The data file of your player profile in the game's folder. Campaign progress and difficulty. Close the game first.
+= Oyun klasöründeki oyuncu profilinizin data dosyası. Sefer ilerlemesi ve zorluk. Önce oyunu kapatın.
+
+Campaign.ini in the game's System folder. The missions your career has opened. Close the game first.
+= Oyunun System klasöründeki Campaign.ini. Kariyerinizde açılan görevler. Önce oyunu kapatın.
+
+Unlocked missions
+= Açılan görevler
+
+PP_<n>.sav in Documents\My Games\TrainSimWorld3\Saved\SaveGames. Driver, route and train experience. Close the game first.
+= Documents\My Games\TrainSimWorld3\Saved\SaveGames içindeki PP_<n>.sav. Makinist, hat ve tren tecrübesi. Önce oyunu kapatın.
+
+Routes
+= Hatlar
+
+Trains
+= Trenler
+
+system_data.blk in Documents\My Games\Towers. Gold, crystals and skill levels of the current game. Close the game first.
+= Documents\My Games\Towers içindeki system_data.blk. Geçerli oyunun altını, kristalleri ve yetenek seviyeleri. Önce oyunu kapatın.
+
+Game screen: unlocked levels, checkpoints and deaths
+= Oyun ekranı: açılan bölümler, kontrol noktaları ve ölümler
+
+Game screen: health, armor, demon energy and ammo
+= Oyun ekranı: can, zırh, iblis enerjisi ve cephane
+
+Game screen: chapter progress
+= Oyun ekranı: bölüm ilerlemesi
+
+Game screen: your character's level and experience
+= Oyun ekranı: karakterinizin seviyesi ve tecrübesi
+
+Game screen: score and everything Gwydion carries
+= Oyun ekranı: puan ve Gwydion adlı kahramanın taşıdığı her şey
+
+Game screen: score and everything Taran carries
+= Oyun ekranı: puan ve Taran adlı kahramanın taşıdığı her şey
+
+Game screen: campaign progress and difficulty
+= Oyun ekranı: sefer ilerlemesi ve zorluk
+
+Game screen: unlocked career missions
+= Oyun ekranı: açılan kariyer görevleri
+
+Game screen: driver level and experience, and the experience of every route and train
+= Oyun ekranı: makinist seviyesi ve tecrübesi ile her hat ve trenin tecrübesi
+
+Game screen: money, crystals and skill levels
+= Oyun ekranı: para, kristaller ve yetenek seviyeleri
+
+data (in your profile folder)
+= data (profil klasörünüzde)
+
+SaveFile.es3. The credits held in each of the game's stored saves. Close the game first.
+= SaveFile.es3. Oyunun her kaydındaki krediler. Önce oyunu kapatın.
+
+Save 8
+= Kayıt 8
+
+Save 9
+= Kayıt 9
+
+Save 10
+= Kayıt 10
+
+Chapter 6
+= Bölüm 6
+
+Chapter 7
+= Bölüm 7
+
+Chapter 8
+= Bölüm 8
+
+Chapter 9
+= Bölüm 9
+
+Chapter 10
+= Bölüm 10
+
+Chapter 11
+= Bölüm 11
+
+savedata_01.dat and the other save slots. Food, water, oxygen and each family member's health and stats. Close the game first.
+= savedata_01.dat ve diğer kayıt yuvaları. Yiyecek, su, oksijen ve her aile üyesinin sağlığı ile nitelikleri. Önce oyunu kapatın.
+
+Desperate meat
+= Çaresizlik eti
+
+Spider-Man
+= Spider-Man
+
+The game0.ini style save files of the 2004 PC game. Health, hero points for each chapter and collection points. Close the game first.
+= 2004 PC oyununun game0.ini türü kayıtları. Sağlık, her bölümün kahraman puanları ve koleksiyon puanları. Önce oyunu kapatın.
+
+Collection points
+= Koleksiyon puanı
+
+GAMESTATE save files. Level, experience, skill points, the skill trees, and which weapons and skins are unlocked. Close the game first.
+= GAMESTATE kayıt dosyaları. Seviye, deneyim, beceri puanları, beceri ağaçları ve açılmış silahlarla görünümler. Önce oyunu kapatın.
+
+Light attacks
+= Hafif saldırılar
+
+Heavy attacks
+= Ağır saldırılar
+
+Standard weapons
+= Standart silahlar
+
+Skins
+= Görünümler
+
+Game screen: the credits in each stored save
+= Oyun ekranı: her kayıttaki krediler
+
+Game screen: food, water, oxygen and each family member's health and stats
+= Oyun ekranı: yiyecek, su, oksijen ve her aile üyesinin sağlığı ile nitelikleri
+
+Game screen: health, collection points and the hero points of each chapter
+= Oyun ekranı: sağlık, koleksiyon puanı ve her bölümün kahraman puanları
+
+Game screen: level, experience, skill points, skill trees, weapons and skins
+= Oyun ekranı: seviye, deneyim, beceri puanları, beceri ağaçları, silahlar ve görünümler
 
 save0000.sav from the game's save folder. Halos, lollipops and what is equipped. Close the emulator first.
 = Oyunun kayıt klasöründeki save0000.sav. Haleler, lolipoplar ve takılı ekipman. Önce emülatörü kapatın.

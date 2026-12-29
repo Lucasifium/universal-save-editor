@@ -72794,9 +72794,6 @@ Leaflets
 switchini.txt (title id 0100B4D012490000)
 = switchini.txt (Titel-ID 0100B4D012490000)
 
-Attack bonus
-= Angriffsbonus
-
 Defense bonus
 = Verteidigungsbonus
 
@@ -73040,12 +73037,6 @@ Splat Bomb
 Burst Bomb
 = Insta-Bombe
 
-Ability 1
-= Effekt 1
-
-Ability 2
-= Effekt 2
-
 Ability 3
 = Effekt 3
 
@@ -73120,6 +73111,165 @@ common.bmssv in a profile folder
 
 mlc01\\usr\\save of Cemu, or a save dump of the console
 = mlc01\usr\save von Cemu oder ein Spielstand-Dump der Konsole
+
+game.sav in the game's save folder. Unlocked levels, checkpoints and death counts. Close the game first.
+= game.sav im Speicherordner des Spiels. Freigeschaltete Level, Kontrollpunkte und Tode. Schließe zuerst das Spiel.
+
+Unlocked checkpoint
+= Freigeschalteter Kontrollpunkt
+
+This level
+= Dieses Level
+
+AutoSave.sav and QuickSave.sav. Health, armor, demon energy and ammo. Close the game first.
+= AutoSave.sav und QuickSave.sav. Gesundheit, Rüstung, Dämonenenergie und Munition. Schließe zuerst das Spiel.
+
+Max armor
+= Maximale Rüstung
+
+Demon energy
+= Dämonenenergie
+
+save.sg in the game's Engine folder. The chapters you have reached. Close the game first.
+= save.sg im Engine-Ordner des Spiels. Die erreichten Kapitel. Schließe zuerst das Spiel.
+
+Chapter progress
+= Kapitelfortschritt
+
+The .sav files in %LOCALAPPDATA%\ColonyShipGame\Saved\SaveGames. Your character's level and experience. Close the game first.
+= Die .sav-Dateien in %LOCALAPPDATA%\ColonyShipGame\Saved\SaveGames. Stufe und Erfahrung deiner Figur. Schließe zuerst das Spiel.
+
+KQ3SG.1 to KQ3SG.12 in the game's folder. Score and everything Gwydion carries. Close the game first.
+= KQ3SG.1 bis KQ3SG.12 im Spielordner. Punktzahl und alles, was Gwydion bei sich trägt. Schließe zuerst das Spiel.
+
+BCSG.1 to BCSG.12 in the game's folder. Score and everything Taran carries. Close the game first.
+= BCSG.1 bis BCSG.12 im Spielordner. Punktzahl und alles, was Taran bei sich trägt. Schließe zuerst das Spiel.
+
+The data file of your player profile in the game's folder. Campaign progress and difficulty. Close the game first.
+= Die Datei data deines Spielerprofils im Spielordner. Kampagnenfortschritt und Schwierigkeit. Schließe zuerst das Spiel.
+
+Campaign.ini in the game's System folder. The missions your career has opened. Close the game first.
+= Campaign.ini im System-Ordner des Spiels. Die in deiner Karriere freigeschalteten Missionen. Schließe zuerst das Spiel.
+
+Unlocked missions
+= Freigeschaltete Missionen
+
+PP_<n>.sav in Documents\My Games\TrainSimWorld3\Saved\SaveGames. Driver, route and train experience. Close the game first.
+= PP_<n>.sav in Documents\My Games\TrainSimWorld3\Saved\SaveGames. Erfahrung von Lokführer, Strecken und Zügen. Schließe zuerst das Spiel.
+
+Routes
+= Strecken
+
+Trains
+= Züge
+
+system_data.blk in Documents\My Games\Towers. Gold, crystals and skill levels of the current game. Close the game first.
+= system_data.blk in Documents\My Games\Towers. Gold, Kristalle und Fertigkeitsstufen des laufenden Spiels. Schließe zuerst das Spiel.
+
+Game screen: unlocked levels, checkpoints and deaths
+= Spielansicht: freigeschaltete Level, Kontrollpunkte und Tode
+
+Game screen: health, armor, demon energy and ammo
+= Spielansicht: Gesundheit, Rüstung, Dämonenenergie und Munition
+
+Game screen: chapter progress
+= Spielansicht: Kapitelfortschritt
+
+Game screen: your character's level and experience
+= Spielansicht: Stufe und Erfahrung deiner Figur
+
+Game screen: score and everything Gwydion carries
+= Spielansicht: Punktzahl und alles, was Gwydion bei sich trägt
+
+Game screen: score and everything Taran carries
+= Spielansicht: Punktzahl und alles, was Taran bei sich trägt
+
+Game screen: campaign progress and difficulty
+= Spielansicht: Kampagnenfortschritt und Schwierigkeit
+
+Game screen: unlocked career missions
+= Spielansicht: freigeschaltete Karrieremissionen
+
+Game screen: driver level and experience, and the experience of every route and train
+= Spielansicht: Stufe und Erfahrung des Lokführers und die Erfahrung jeder Strecke und jedes Zugs
+
+Game screen: money, crystals and skill levels
+= Spielansicht: Geld, Kristalle und Fertigkeitsstufen
+
+data (in your profile folder)
+= data (im Profilordner)
+
+SaveFile.es3. The credits held in each of the game's stored saves. Close the game first.
+= SaveFile.es3. Die Credits in jedem Spielstand des Spiels. Schließe zuerst das Spiel.
+
+Save 8
+= Spielstand 8
+
+Save 9
+= Spielstand 9
+
+Save 10
+= Spielstand 10
+
+Chapter 6
+= Kapitel 6
+
+Chapter 7
+= Kapitel 7
+
+Chapter 8
+= Kapitel 8
+
+Chapter 9
+= Kapitel 9
+
+Chapter 10
+= Kapitel 10
+
+Chapter 11
+= Kapitel 11
+
+savedata_01.dat and the other save slots. Food, water, oxygen and each family member's health and stats. Close the game first.
+= savedata_01.dat und die anderen Speicherplätze. Essen, Wasser, Sauerstoff sowie Gesundheit und Werte jedes Familienmitglieds. Schließe zuerst das Spiel.
+
+Desperate meat
+= Notfallfleisch
+
+Spider-Man
+= Spider-Man
+
+The game0.ini style save files of the 2004 PC game. Health, hero points for each chapter and collection points. Close the game first.
+= Spielstände wie game0.ini aus dem PC-Spiel von 2004. Gesundheit, Heldenpunkte jedes Kapitels und Sammelpunkte. Schließe zuerst das Spiel.
+
+Collection points
+= Sammelpunkte
+
+GAMESTATE save files. Level, experience, skill points, the skill trees, and which weapons and skins are unlocked. Close the game first.
+= GAMESTATE-Speicherdateien. Stufe, Erfahrung, Fertigkeitspunkte, Fertigkeitsbäume sowie freigeschaltete Waffen und Skins. Schließe zuerst das Spiel.
+
+Light attacks
+= Leichte Angriffe
+
+Heavy attacks
+= Schwere Angriffe
+
+Standard weapons
+= Standardwaffen
+
+Skins
+= Skins
+
+Game screen: the credits in each stored save
+= Spielansicht: die Credits in jedem Spielstand
+
+Game screen: food, water, oxygen and each family member's health and stats
+= Spielansicht: Essen, Wasser, Sauerstoff sowie Gesundheit und Werte jedes Familienmitglieds
+
+Game screen: health, collection points and the hero points of each chapter
+= Spielansicht: Gesundheit, Sammelpunkte und die Heldenpunkte jedes Kapitels
+
+Game screen: level, experience, skill points, skill trees, weapons and skins
+= Spielansicht: Stufe, Erfahrung, Fertigkeitspunkte, Fertigkeitsbäume, Waffen und Skins
 
 save0000.sav from the game's save folder. Halos, lollipops and what is equipped. Close the emulator first.
 = save0000.sav aus dem Speicherordner des Spiels. Heiligenscheine, Lutscher und die angelegte Ausrüstung. Schließe zuerst den Emulator.
