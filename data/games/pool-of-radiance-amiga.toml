@@ -1,0 +1,49 @@
+name = "Pool of Radiance (Amiga)"
+tab = "Character"
+accent = [190, 150, 60]
+kind = "Pool of Radiance character"
+markers = []
+subtitle = "One character to a file. Copy it off the game's save disk or drawer, and put it back afterwards. You can change the experience, Hit Points, abilities and money."
+
+[[sections]]
+title = "Character"
+rows = [
+    ["Name", "/Character/Name"],
+    ["Race", "/Character/Race"],
+    ["Class", "/Character/Class"],
+    ["Age", "/Character/Age"],
+    ["Experience", "/Character/Experience"],
+    ["HP", "/Character/HP"],
+    ["Max HP", "/Character/Max HP"],
+]
+
+[[sections]]
+title = "Levels"
+rows = [
+    ["Fighter", "/Levels/Fighter"],
+    ["Thief", "/Levels/Thief"],
+]
+
+[[sections]]
+title = "Abilities"
+rows = [
+    ["Strength", "/Abilities/Strength"],
+    ["Intelligence", "/Abilities/Intelligence"],
+    ["Wisdom", "/Abilities/Wisdom"],
+    ["Dexterity", "/Abilities/Dexterity"],
+    ["Constitution", "/Abilities/Constitution"],
+    ["Charisma", "/Abilities/Charisma"],
+    ["Strength %", "/Abilities/Strength %"],
+]
+
+[[sections]]
+title = "Money"
+rows = [
+    ["Copper", "/Money/Copper"],
+    ["Silver", "/Money/Silver"],
+    ["Electrum", "/Money/Electrum"],
+    ["Gold", "/Money/Gold"],
+    ["Platinum", "/Money/Platinum"],
+    ["Gems", "/Money/Gems"],
+    ["Jewelry", "/Money/Jewelry"],
+]

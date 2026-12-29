@@ -47,7 +47,7 @@
 //!   where it was right.
 //!   `!crc16b` is a CRC-16 that goes from the last byte to the first, and `!evermore` the checksum of
 //!   Secret of Evermore. `!crc32m` takes the highest bit first and starts from 0. `!sha1|38|1ce4|24` is a SHA-1.
-//!   `!ccitt` is `!crc16` without the turning over. These two and the CRC-32s can count the end and
+//!   `!ccitt` is `!crc16` without the turning over, and a last `|3a3a` starts it from there. These two and the CRC-32s can count the end and
 //!   the checksum's place from the end of the save: `-4`, or `-0` for the end itself.
 //! - `!whole`: the checks and checksums below this line are of the whole file, not of each slot.
 //!   The checksums are written after those of the slots.
@@ -75,11 +75,6 @@ use crate::tree::TreeDoc;
 
 const TEXTS: &[&str] = &[
     include_str!("tables/activision_anthology.txt"),
-    include_str!("tables/lego_star_wars_gc.txt"),
-    include_str!("tables/lego_star_wars_ps2.txt"),
-    include_str!("tables/ocarina_of_time_3d.txt"),
-    include_str!("tables/rocket_slime.txt"),
-    include_str!("tables/sticker_star.txt"),
     include_str!("tables/airforce_delta.txt"),
     include_str!("tables/alon_dar.txt"),
     include_str!("tables/alter_echo.txt"),
@@ -99,6 +94,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/bounty_hunter.txt"),
     include_str!("tables/bowsers_inside_story.txt"),
     include_str!("tables/breath_of_fire.txt"),
+    include_str!("tables/breath_of_fire_2.txt"),
     include_str!("tables/breath_of_fire_dragon_quarter.txt"),
     include_str!("tables/bujingai.txt"),
     include_str!("tables/cabelas_big_game_hunter.txt"),
@@ -114,8 +110,11 @@ const TEXTS: &[&str] = &[
     include_str!("tables/def_jam_vendetta.txt"),
     include_str!("tables/devil_kings.txt"),
     include_str!("tables/donkey_konga.txt"),
+    include_str!("tables/donkey_konga_2.txt"),
+    include_str!("tables/donkey_konga_3.txt"),
     include_str!("tables/dragon_ball_heroes.txt"),
     include_str!("tables/dragon_quest_4.txt"),
+    include_str!("tables/dragon_quest_4_nes.txt"),
     include_str!("tables/dragon_quest_5.txt"),
     include_str!("tables/dragon_warrior.txt"),
     include_str!("tables/dragon_warrior_2.txt"),
@@ -127,6 +126,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/dynasty_warriors_5_xl.txt"),
     include_str!("tables/dynasty_warriors_5_xl_japan.txt"),
     include_str!("tables/earthbound.txt"),
+    include_str!("tables/earthbound_beginnings.txt"),
     include_str!("tables/extermination.txt"),
     include_str!("tables/fatal_frame_2.txt"),
     include_str!("tables/fifa_street.txt"),
@@ -142,6 +142,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/gitaroo_man.txt"),
     include_str!("tables/global_defence_force.txt"),
     include_str!("tables/grandia_3.txt"),
+    include_str!("tables/great_greed.txt"),
     include_str!("tables/gta_2_dreamcast.txt"),
     include_str!("tables/gungrave.txt"),
     include_str!("tables/harvest_moon_fomt.txt"),
@@ -162,16 +163,22 @@ const TEXTS: &[&str] = &[
     include_str!("tables/kurukuru_kururin_a.txt"),
     include_str!("tables/kurukuru_kururin_b.txt"),
     include_str!("tables/lagoon.txt"),
+    include_str!("tables/lagrange_point.txt"),
+    include_str!("tables/last_bible.txt"),
+    include_str!("tables/last_bible_2.txt"),
     include_str!("tables/layton_unwound_future.txt"),
     include_str!("tables/legaia_2.txt"),
     include_str!("tables/lego_star_wars_2_gc.txt"),
-    include_str!("tables/lost_kingdoms.txt"),
-    include_str!("tables/lost_kingdoms_2.txt"),
-    include_str!("tables/lost_kingdoms_2_japan.txt"),
+    include_str!("tables/lego_star_wars_gc.txt"),
+    include_str!("tables/lego_star_wars_ps2.txt"),
     include_str!("tables/looney_tunes_collector_alert.txt"),
     include_str!("tables/looney_tunes_collector_revenge.txt"),
     include_str!("tables/lost_child.txt"),
     include_str!("tables/lost_in_blue.txt"),
+    include_str!("tables/lost_kingdoms.txt"),
+    include_str!("tables/lost_kingdoms_2.txt"),
+    include_str!("tables/lost_kingdoms_2_japan.txt"),
+    include_str!("tables/lufia_1.txt"),
     include_str!("tables/luigis_mansion_2.txt"),
     include_str!("tables/luigis_mansion_2_hd.txt"),
     include_str!("tables/mad_maestro.txt"),
@@ -203,6 +210,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/naruto_clash_of_ninja_2.txt"),
     include_str!("tables/naruto_un2.txt"),
     include_str!("tables/nba_street_vol_2.txt"),
+    include_str!("tables/ocarina_of_time_3d.txt"),
     include_str!("tables/onimusha_2.txt"),
     include_str!("tables/onimusha_warlords.txt"),
     include_str!("tables/pac_man_world_2.txt"),
@@ -214,8 +222,12 @@ const TEXTS: &[&str] = &[
     include_str!("tables/resident_evil_survivor.txt"),
     include_str!("tables/rhapsody_of_zephyr.txt"),
     include_str!("tables/robot_wars.txt"),
+    include_str!("tables/rocket_slime.txt"),
     include_str!("tables/rumble_racing.txt"),
     include_str!("tables/rygar.txt"),
+    include_str!("tables/saga_1.txt"),
+    include_str!("tables/saga_2.txt"),
+    include_str!("tables/saga_3.txt"),
     include_str!("tables/scott_pilgrim.txt"),
     include_str!("tables/secret_of_evermore.txt"),
     include_str!("tables/secret_of_the_stars.txt"),
@@ -240,6 +252,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/spyhunter.txt"),
     include_str!("tables/spyro_heros_tail.txt"),
     include_str!("tables/state_of_emergency.txt"),
+    include_str!("tables/sticker_star.txt"),
     include_str!("tables/stuntman.txt"),
     include_str!("tables/suikoden_3.txt"),
     include_str!("tables/suikoden_5.txt"),
@@ -251,11 +264,13 @@ const TEXTS: &[&str] = &[
     include_str!("tables/sushi_striker_3ds.txt"),
     include_str!("tables/sushi_striker_switch.txt"),
     include_str!("tables/sw_racer_dreamcast.txt"),
+    include_str!("tables/sword_of_hope_2.txt"),
     include_str!("tables/syphon_filter_2.txt"),
     include_str!("tables/syphon_filter_3.txt"),
     include_str!("tables/tales_of_the_abyss.txt"),
     include_str!("tables/tekken_4.txt"),
     include_str!("tables/tenchu_wrath_of_heaven.txt"),
+    include_str!("tables/terminator_3_redemption.txt"),
     include_str!("tables/terranigma.txt"),
     include_str!("tables/test_drive_6.txt"),
     include_str!("tables/time_stalkers.txt"),
@@ -347,7 +362,7 @@ enum How {
     /// Started from 0 and turned over, with the checksum's own place as zero.
     Crc32Zero,
     /// Like `Crc16`, with the bits left as they are.
-    Ccitt,
+    Ccitt { start: u16 },
     Md5 { reversed: bool },
 }
 
@@ -423,7 +438,7 @@ impl Sum {
                 return Some(Sha1::digest(part).to_vec());
             }
             How::Crc16 => u32::from(!crc16_ccitt(u16::MAX, part)),
-            How::Ccitt => crc16_ccitt(u16::MAX, part).into(),
+            How::Ccitt { start } => crc16_ccitt(start, part).into(),
             // The checksum's own place counts as zero.
             How::Crc16Low { start } => {
                 let mut part = part.to_vec();
@@ -565,7 +580,7 @@ impl Table {
                         "crc16arc" => Sum { optional, how: How::Crc16Arc { start: h(4).unwrap_or(0) as u16 }, size: 2, from: h(1)?, to: h(2)?, at: h(3)? },
                         "ip" => Sum { optional, how: How::Ip, size: 2, from: h(1)?, to: h(2)?, at: h(3)? },
                         "crc16" => Sum { optional, how: How::Crc16, size: 2, from: h(1)?, to: h(2)?, at: h(3)? },
-                        "ccitt" => Sum { optional, how: How::Ccitt, size: 2, from: h(1)?, to: end(f.get(2))?, at: end(f.get(3))? },
+                        "ccitt" => Sum { optional, how: How::Ccitt { start: h(4).unwrap_or(0xffff) as u16 }, size: 2, from: h(1)?, to: end(f.get(2))?, at: end(f.get(3))? },
                         "crc16r" => Sum { optional, how: How::Crc16Low { start: h(1)? as u16 }, size: 2, from: h(2)?, to: h(3)?, at: h(4)? },
                         "adler" => Sum { optional, how: How::Adler, size: 4, from: h(1)?, to: h(2)?, at: h(3)? },
                         "crc16b" => Sum { optional, how: How::Crc16Back, size: 2, from: h(1)?, to: h(2)?, at: h(3)? },
@@ -728,6 +743,7 @@ fn flags(b: &mut Builder, slot: Option<&str>, path: &str, at: usize, ty: &str, b
     let kind = |t: &str| Some(match width(t)? {
         1 => Kind::U8,
         2 => Kind::U16,
+        3 => Kind::U24,
         _ => Kind::U32,
     });
     let p: Vec<&str> = slot.into_iter().chain(path.split('>')).collect();
@@ -752,6 +768,7 @@ fn width(ty: &str) -> Option<usize> {
     match ty {
         "u8" => Some(1),
         "u16" => Some(2),
+        "u24" => Some(3),
         "u32" => Some(4),
         _ => None,
     }

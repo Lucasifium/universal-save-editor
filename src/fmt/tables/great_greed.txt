@@ -1,0 +1,16 @@
+!kind|Great Greed save
+!size|2000
+!slots|7f0|3|40
+!not|8|u16
+!le|6|u16|999|2|2
+!le|a|u16|999|2|2
+!le|14|u24|999999|1|1
+!sum|u16|u8|0|6e0|6e0
+General>Gold|14|u24|0..999999
+General>HP|6|u16|0..999
+General>Max HP|8|u16|1..999
+General>MP|a|u16|0..999
+General>Max MP|c|u16|0..999
+General>Strength|a1|u16|-
+General>Defense|a3|u16|-
+General>Speed|a5|u16|-

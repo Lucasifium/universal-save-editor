@@ -1,0 +1,27 @@
+!kind|EarthBound Beginnings save
+!size|2000
+!slots|300|3|1700
+!is|3|e9
+!le|2|u8|178
+!le|50|u8|99
+!not|50|u8
+!not|43|u16
+!negsum|u16|u16|0|300|0
+General>Money|10|u16|0..65535
+General>Bank|12|u24|0..9999999
+%Characters|40|40|Ninten=0|Ana=1|Lloyd=2|Teddy=3|Pippi=4|EVE=5|Flying Man=6
+?10|u8|99
+Level|10|u8|1..99
+Experience|11|u24|0..9999999
+HP|14|u16|0..999
+Max HP|3|u16|1..999
+PP|16|u16|0..999
+Max PP|5|u16|0..999
+Offense|7|u16|0..999
+Defense|9|u16|0..999
+Fight|b|u8|0..255
+Speed|c|u8|0..255
+Wisdom|d|u8|0..255
+Strength|e|u8|0..255
+Force|f|u8|0..255
+%

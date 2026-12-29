@@ -1,0 +1,62 @@
+name = "The Sword of Hope II (Game Boy, emulator saves)"
+tab = "Party"
+accent = [80, 130, 90]
+kind = "Sword of Hope II save"
+markers = ["/Info/Slots in use"]
+subtitle = "A Game Boy save of the Japanese version (Selection II) from an emulator or a cartridge. You can change the gold, the items, and each character's HP, MP and stats."
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Gold", "/Slot 1/General/Gold"],
+]
+
+[[tables]]
+title = "Slot 1: characters"
+path = "/Slot 1/Characters"
+name = []
+cols = [
+    ["HP", "/HP"],
+    ["Max HP", "/Max HP"],
+    ["MP", "/MP"],
+    ["Max MP", "/Max MP"],
+    ["Strength", "/Strength"],
+    ["Agility", "/Agility"],
+    ["Defense", "/Defense"],
+]
+
+[[tables]]
+title = "Slot 1: items"
+path = "/Slot 1/Items"
+name = []
+cols = [
+    ["Quantity", ""],
+]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Gold", "/Slot 2/General/Gold"],
+]
+
+[[tables]]
+title = "Slot 2: characters"
+path = "/Slot 2/Characters"
+name = []
+cols = [
+    ["HP", "/HP"],
+    ["Max HP", "/Max HP"],
+    ["MP", "/MP"],
+    ["Max MP", "/Max MP"],
+    ["Strength", "/Strength"],
+    ["Agility", "/Agility"],
+    ["Defense", "/Defense"],
+]
+
+[[tables]]
+title = "Slot 2: items"
+path = "/Slot 2/Items"
+name = []
+cols = [
+    ["Quantity", ""],
+]
