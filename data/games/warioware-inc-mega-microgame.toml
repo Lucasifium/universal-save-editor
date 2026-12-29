@@ -1,0 +1,31 @@
+name = "WarioWare, Inc.: Mega Microgame$!"
+tab = "Games"
+accent = [230, 170, 30]
+kind = "WarioWare, Inc. save"
+markers = []
+subtitle = '''Close the emulator first.'''
+
+[[tables]]
+title = "Stages"
+path = "/Stages"
+cols = [["State", "/State"], ["Score 1", "/Score 1"], ["Score 2", "/Score 2"], ["Score 3", "/Score 3"]]
+
+[[tables]]
+title = "Mixes"
+path = "/Mixes"
+cols = [["State", "/State"], ["Score 1", "/Score 1"], ["Score 2", "/Score 2"], ["Score 3", "/Score 3"]]
+
+[[tables]]
+title = "Two-player games"
+path = "/Two-player games"
+cols = [["State", ""]]
+
+[[tables]]
+title = "Minigames"
+path = "/Minigames"
+cols = [["State", "/State"], ["High score", "/High score"]]
+
+[[tables]]
+title = "Microgames"
+path = "/Microgames"
+cols = [["State", "/State"], ["High score", "/High score"]]

@@ -82,7 +82,7 @@ fn materia_options() -> Vec<(String, u64)> {
 }
 
 fn crc(b: &[u8]) -> u16 {
-    !super::crc16_ccitt(b)
+    !super::crc16_ccitt(0xFFFF, b)
 }
 
 /// Where each slot in use starts.

@@ -1,0 +1,96 @@
+name = "Black"
+tab = "Missions"
+accent = [120, 120, 120]
+kind = "Black save"
+markers = []
+subtitle = '''Close the emulator first.'''
+
+[[sections]]
+title = "Slot 1: Totals"
+rows = [
+    ["Name", "/Slot 1/Totals/Name"],
+    ["Enemies killed", "/Slot 1/Totals/Enemies killed"],
+    ["Headshots", "/Slot 1/Totals/Headshots"],
+    ["Bullets fired", "/Slot 1/Totals/Bullets fired"],
+    ["Play time (seconds)", "/Slot 1/Totals/Play time (seconds)"],
+]
+
+[[tables]]
+title = "Slot 1: Easy"
+path = "/Slot 1/Easy"
+cols = [["Unlocked", "/Unlocked"], ["Enemies killed", "/Enemies killed"], ["Headshots", "/Headshots"], ["Time (seconds)", "/Time (seconds)"]]
+
+[[tables]]
+title = "Slot 1: Normal"
+path = "/Slot 1/Normal"
+cols = [["Unlocked", "/Unlocked"], ["Enemies killed", "/Enemies killed"], ["Headshots", "/Headshots"], ["Time (seconds)", "/Time (seconds)"]]
+
+[[tables]]
+title = "Slot 1: Hard"
+path = "/Slot 1/Hard"
+cols = [["Unlocked", "/Unlocked"], ["Enemies killed", "/Enemies killed"], ["Headshots", "/Headshots"], ["Time (seconds)", "/Time (seconds)"]]
+
+[[tables]]
+title = "Slot 1: Black Ops"
+path = "/Slot 1/Black Ops"
+cols = [["Unlocked", "/Unlocked"], ["Enemies killed", "/Enemies killed"], ["Headshots", "/Headshots"], ["Time (seconds)", "/Time (seconds)"]]
+
+[[sections]]
+title = "Slot 2: Totals"
+rows = [
+    ["Name", "/Slot 2/Totals/Name"],
+    ["Enemies killed", "/Slot 2/Totals/Enemies killed"],
+    ["Headshots", "/Slot 2/Totals/Headshots"],
+    ["Bullets fired", "/Slot 2/Totals/Bullets fired"],
+    ["Play time (seconds)", "/Slot 2/Totals/Play time (seconds)"],
+]
+
+[[tables]]
+title = "Slot 2: Easy"
+path = "/Slot 2/Easy"
+cols = [["Unlocked", "/Unlocked"], ["Enemies killed", "/Enemies killed"], ["Headshots", "/Headshots"], ["Time (seconds)", "/Time (seconds)"]]
+
+[[tables]]
+title = "Slot 2: Normal"
+path = "/Slot 2/Normal"
+cols = [["Unlocked", "/Unlocked"], ["Enemies killed", "/Enemies killed"], ["Headshots", "/Headshots"], ["Time (seconds)", "/Time (seconds)"]]
+
+[[tables]]
+title = "Slot 2: Hard"
+path = "/Slot 2/Hard"
+cols = [["Unlocked", "/Unlocked"], ["Enemies killed", "/Enemies killed"], ["Headshots", "/Headshots"], ["Time (seconds)", "/Time (seconds)"]]
+
+[[tables]]
+title = "Slot 2: Black Ops"
+path = "/Slot 2/Black Ops"
+cols = [["Unlocked", "/Unlocked"], ["Enemies killed", "/Enemies killed"], ["Headshots", "/Headshots"], ["Time (seconds)", "/Time (seconds)"]]
+
+[[sections]]
+title = "Slot 3: Totals"
+rows = [
+    ["Name", "/Slot 3/Totals/Name"],
+    ["Enemies killed", "/Slot 3/Totals/Enemies killed"],
+    ["Headshots", "/Slot 3/Totals/Headshots"],
+    ["Bullets fired", "/Slot 3/Totals/Bullets fired"],
+    ["Play time (seconds)", "/Slot 3/Totals/Play time (seconds)"],
+]
+
+[[tables]]
+title = "Slot 3: Easy"
+path = "/Slot 3/Easy"
+cols = [["Unlocked", "/Unlocked"], ["Enemies killed", "/Enemies killed"], ["Headshots", "/Headshots"], ["Time (seconds)", "/Time (seconds)"]]
+
+[[tables]]
+title = "Slot 3: Normal"
+path = "/Slot 3/Normal"
+cols = [["Unlocked", "/Unlocked"], ["Enemies killed", "/Enemies killed"], ["Headshots", "/Headshots"], ["Time (seconds)", "/Time (seconds)"]]
+
+[[tables]]
+title = "Slot 3: Hard"
+path = "/Slot 3/Hard"
+cols = [["Unlocked", "/Unlocked"], ["Enemies killed", "/Enemies killed"], ["Headshots", "/Headshots"], ["Time (seconds)", "/Time (seconds)"]]
+
+[[tables]]
+title = "Slot 3: Black Ops"
+path = "/Slot 3/Black Ops"
+cols = [["Unlocked", "/Unlocked"], ["Enemies killed", "/Enemies killed"], ["Headshots", "/Headshots"], ["Time (seconds)", "/Time (seconds)"]]

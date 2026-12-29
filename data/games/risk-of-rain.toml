@@ -1,0 +1,24 @@
+name = "Risk of Rain"
+tab = "Records"
+accent = [60, 140, 160]
+kind = "INI / config"
+markers = ["/Record/record_bosses", "/Record/item_number_unlocked", "/Achievement"]
+subtitle = '''Save.ini of the first Risk of Rain. The records kept across runs. Close the game first.'''
+tiles = [
+    ["Highest level", "/Record/record_level"],
+    ["Kills", "/Record/record_kills"],
+    ["Gold", "/Record/record_gold"],
+]
+
+[[sections]]
+title = "Records"
+rows = [
+    ["Highest level", "/Record/record_level"],
+    ["Longest run", "/Record/record_time"],
+    ["Kills", "/Record/record_kills"],
+    ["Bosses", "/Record/record_bosses"],
+    ["Items", "/Record/record_item"],
+    ["Gold", "/Record/record_gold"],
+    ["Chests", "/Record/record_chest"],
+    ["Points", "/Record/record_points"],
+]

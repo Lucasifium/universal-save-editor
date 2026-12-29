@@ -75764,3 +75764,585 @@ Game screen: which of the eight levels are unlocked
 
 Game screen: levels open and finished
 = 游戏界面：已开放和已完成的关卡
+
+crocsworld (title id 010025200FC54000). How many levels are finished in each half, which opens the ones after them. Close the game first.
+= crocsworld（标题 ID 010025200FC54000）。上下两部分各完成的关卡数，决定之后关卡的开放。请先关闭游戏。
+
+Levels finished, first set
+= 已完成关卡（第一部分）
+
+Levels finished, second set
+= 已完成关卡（第二部分）
+
+savedata.sav (title id 0100161011458000). Dragon coins, keys, ropes and potions. Close the game first.
+= savedata.sav（标题 ID 0100161011458000）。龙币、钥匙、绳索和药水。请先关闭游戏。
+
+Dragon coins
+= 龙币
+
+Silver keys
+= 银钥匙
+
+Master keys
+= 万能钥匙
+
+Rare keys
+= 稀有钥匙
+
+Magic ropes
+= 魔法绳索
+
+GNFSaveData (title id 010098000D646000). Online ratings and each adventure world’s cleared stages. Close the game first.
+= GNFSaveData（标题 ID 010098000D646000）。在线评分和每个冒险世界已通过的关卡。请先关闭游戏。
+
+Solo rating
+= 单人评分
+
+Pair rating
+= 双人评分
+
+Adventure worlds
+= 冒险世界
+
+Stages cleared
+= 已通过关卡
+
+stats.dat (title id 010010200D09A000). Lifetime totals, which count toward the unlocks. Close the game first.
+= stats.dat（标题 ID 010010200D09A000）。累计数据，计入解锁条件。请先关闭游戏。
+
+Heads knocked off
+= 打飞的脑袋
+
+Projectiles deflected
+= 弹开的投射物
+
+Projectiles dodged
+= 躲开的投射物
+
+save<N>.ini (title id 010068700C70A000). Health and spirit. Close the game first.
+= save<N>.ini（标题 ID 010068700C70A000）。生命与灵力。请先关闭游戏。
+
+SAVEDATA_CLIMAX_FIGHTERS (title id 0100BDC00A664000). Each rider’s growth points and levels. Close the game first.
+= SAVEDATA_CLIMAX_FIGHTERS（标题 ID 0100BDC00A664000）。每位骑士的培养点数和等级。请先关闭游戏。
+
+Defence level
+= 防御等级
+
+Rider {0}
+= 骑士 {0}
+
+__PlayerPrefsPayload.json from the Save folder (title id 01003B4014204000). The matter you have to spend. Close the game first.
+= Save 文件夹中的 __PlayerPrefsPayload.json（标题 ID 01003B4014204000）。可花费的物质。请先关闭游戏。
+
+Matter
+= 物质
+
+global.save (title id 0100ED100BA3A000). Coins collected and the race totals that unlock parts. Close the game first.
+= global.save（标题 ID 0100ED100BA3A000）。收集的硬币和解锁部件的比赛累计数据。请先关闭游戏。
+
+Courses built
+= 搭建的赛道
+
+Boost mushrooms used
+= 使用的加速蘑菇
+
+Red shell hits
+= 红龟壳命中
+
+PlayerSettingsSave (title id 0100EBE00D5B0000). Score and the stars of every championship race. Close the game first.
+= PlayerSettingsSave（标题 ID 0100EBE00D5B0000）。分数和每场锦标赛比赛的星数。请先关闭游戏。
+
+Race 1 stars
+= 比赛 1 星数
+
+Race 2 stars
+= 比赛 2 星数
+
+Race 3 stars
+= 比赛 3 星数
+
+MorphiesLaw (title id 01005DA003E6E000). Coins, experience and player level. Close the game first.
+= MorphiesLaw（标题 ID 01005DA003E6E000）。硬币、经验和玩家等级。请先关闭游戏。
+
+lockdown.pro from the game's data\save folder. The missions you have finished, on normal and challenge. Close the game first.
+= 游戏 data\save 文件夹中的 lockdown.pro。普通和挑战模式下完成的任务。请先关闭游戏。
+
+Normal finished
+= 普通模式完成
+
+Challenge finished
+= 挑战模式完成
+
+profile.db from the game folder. Lives, score and progress of each player. Close the game first.
+= 游戏文件夹中的 profile.db。每位玩家的生命数、分数和进度。请先关闭游戏。
+
+slot_<N>.sunblaze from %USERPROFILE%\AppData\LocalLow\Games From Earth\Sunblaze. Which chapters are open, deaths and finishes. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Games From Earth\Sunblaze 中的 slot_<N>.sunblaze。已开放章节、死亡次数和通关次数。请先关闭游戏。
+
+Cats petted
+= 抚摸过的猫
+
+<Steam id>.sav from %LOCALAPPDATA%\SuperMagbot\Saved\SaveGames. Finished levels, bonus collectibles, best times and which worlds are open. Close the game first.
+= %LOCALAPPDATA%\SuperMagbot\Saved\SaveGames 中的 <Steam id>.sav。已完成关卡、额外收集品、最佳时间和已开放世界。请先关闭游戏。
+
+B-side open
+= B 面已开放
+
+Bonus found
+= 已找到额外收集品
+
+Best time (1/100 s)
+= 最佳时间（1/100 秒）
+
+TPIRSave.xml from %APPDATA%\LUDIA\TPIR. The first contestant's winnings and records. Close the game first.
+= %APPDATA%\LUDIA\TPIR 中的 TPIRSave.xml。第一位选手的奖金和纪录。请先关闭游戏。
+
+Lifetime winnings
+= 累计奖金
+
+Best show
+= 单场最佳
+
+Best season
+= 单季最佳
+
+Shows played
+= 参加场次
+
+Seasons played
+= 参加赛季
+
+SaveSlot<N>.savegame from %USERPROFILE%\AppData\LocalLow\Tiny Roar\XEL. Circuit boards, ammo and crafting materials you already carry. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Tiny Roar\XEL 中的 SaveSlot<N>.savegame。已携带的电路板、弹药和制作材料。请先关闭游戏。
+
+Circuit boards
+= 电路板
+
+Money and ammo
+= 货币与弹药
+
+Flamethrower ammo
+= 喷火器弹药
+
+Snare ammo
+= 陷阱弹药
+
+Rare herbs
+= 稀有草药
+
+Mushrooms
+= 蘑菇
+
+Fine meat
+= 上等肉
+
+Cables
+= 电缆
+
+Golden cables
+= 金电缆
+
+Clutter
+= 杂物
+
+Broken cores
+= 损坏的核心
+
+Claws
+= 爪子
+
+Black powder
+= 黑火药
+
+Microchips
+= 微芯片
+
+Game screen: circuit boards, ammo and crafting materials
+= 游戏界面：电路板、弹药和制作材料
+
+Game screen: open chapters, deaths and finishes
+= 游戏界面：已开放章节、死亡和通关次数
+
+Game screen: finished levels, bonus collectibles, best times and open worlds
+= 游戏界面：已完成关卡、额外收集品、最佳时间和已开放世界
+
+Game screen: finished missions and completion
+= 游戏界面：已完成任务和完成度
+
+Game screen: the first contestant's winnings and records
+= 游戏界面：第一位选手的奖金和纪录
+
+Game screen: lives, score and progress of each player
+= 游戏界面：每位玩家的生命数、分数和进度
+
+Game screen: coins, experience and player level
+= 游戏界面：硬币、经验和玩家等级
+
+MorphiesLaw (title id 01005DA003E6E000)
+= MorphiesLaw (title id 01005DA003E6E000)
+
+global.save (title id 0100ED100BA3A000)
+= global.save (title id 0100ED100BA3A000)
+
+Game screen: matter
+= 游戏界面：物质
+
+Save\__PlayerPrefsPayload.json (title id 01003B4014204000)
+= Save\__PlayerPrefsPayload.json (title id 01003B4014204000)
+
+Game screen: score and championship stars
+= 游戏界面：分数和锦标赛星数
+
+PlayerSettingsSave (title id 0100EBE00D5B0000)
+= PlayerSettingsSave (title id 0100EBE00D5B0000)
+
+Game screen: finished levels
+= 游戏界面：已完成关卡
+
+crocsworld (title id 010025200FC54000)
+= crocsworld (title id 010025200FC54000)
+
+Game screen: experience, rank and each rider's growth
+= 游戏界面：经验、段位和每位骑士的培养
+
+SAVEDATA_CLIMAX_FIGHTERS (title id 0100BDC00A664000)
+= SAVEDATA_CLIMAX_FIGHTERS (title id 0100BDC00A664000)
+
+Game screen: online ratings and adventure progress
+= 游戏界面：在线评分和冒险进度
+
+GNFSaveData (title id 010098000D646000)
+= GNFSaveData (title id 010098000D646000)
+
+Game screen: dragon coins, keys, ropes and potions
+= 游戏界面：龙币、钥匙、绳索和药水
+
+savedata.sav (title id 0100161011458000)
+= savedata.sav (title id 0100161011458000)
+
+Game screen: health and spirit
+= 游戏界面：生命与灵力
+
+save<N>.ini (title id 010068700C70A000)
+= save<N>.ini (title id 010068700C70A000)
+
+Game screen: lifetime totals
+= 游戏界面：累计数据
+
+stats.dat (title id 010010200D09A000)
+= stats.dat (title id 010010200D09A000)
+
+ach.sav in the game's Local Store folder. The achievements you have, as ticks. Close the game first.
+= 游戏 Local Store 文件夹中的 ach.sav。以勾选框显示你已获得的成就。请先关闭游戏。
+
+Bios
+= 人物简介
+
+bios.sav in the game's Local Store folder. The bios you have, as ticks. Close the game first.
+= 游戏 Local Store 文件夹中的 bios.sav。以勾选框显示你已解锁的人物简介。请先关闭游戏。
+
+save<number>.pak.gz of the 2023 release. Health, ammo and everything carried. Close the game first.
+= 2023 年版的 save<number>.pak.gz。生命值、弹药和携带的所有物品。请先关闭游戏。
+
+Save.ini of the first Risk of Rain. The records kept across runs. Close the game first.
+= 初代 Risk of Rain 的 Save.ini。跨局保留的记录。请先关闭游戏。
+
+Longest run
+= 最长一局
+
+slot<n>.data of the older Steam version. Stars, upgrades and the stars on each level. Close the game first.
+= 旧版 Steam 版本的 slot<n>.data。星星、升级和每个关卡的星星。请先关闭游戏。
+
+Stars spent
+= 已花费的星星
+
+Rain of fire
+= 火雨
+
+Game screen: the party's levels and stats, items and equipment, and the game's variables and switches
+= 游戏界面：队伍的等级和属性、物品和装备，以及游戏的变量和开关
+
+Game screen: health, ammo, weapons and everything carried
+= 游戏界面：生命值、弹药、武器和携带的所有物品
+
+Game screen: the records kept across runs
+= 游戏界面：跨局保留的记录
+
+Game screen: the achievements and bios you have, as ticks
+= 游戏界面：以勾选框显示你的成就和人物简介
+
+Gilded falcons
+= 镀金猎鹰
+
+Max magic
+= 最大魔力
+
+Lens
+= 晶石
+
+Bullets fired
+= 发射子弹数
+
+Black Ops
+= Black Ops
+
+Burnout points
+= Burnout 点数
+
+Crash damage
+= 撞车损失
+
+Race events
+= 竞速赛事
+
+Crash events
+= 撞车赛事
+
+Playing time (seconds)
+= 游戏时间（秒）
+
+World Tour
+= World Tour
+
+Dominator points
+= Dominator 点数
+
+Highest combo
+= 最高连击
+
+Intelligence bonus
+= 智力加成
+
+Accuracy bonus
+= 命中加成
+
+Evasion bonus
+= 闪避加成
+
+GC points
+= GC 点数
+
+Ether attack
+= 以太攻击
+
+Ether points
+= 以太点数
+
+A.G.W.S. weapons
+= A.G.W.S. 武器
+
+A.G.W.S. ammo
+= A.G.W.S. 弹药
+
+A.G.W.S. accessories
+= A.G.W.S. 饰品
+
+E.S. accessories
+= E.S. 饰品
+
+Class points
+= 职业点数
+
+Ethers
+= 以太技能
+
+chaos
+= chaos
+
+KOS-MOS
+= KOS-MOS
+
+Shion
+= Shion
+
+Ziggy
+= Ziggy
+
+MOMO
+= MOMO
+
+Jr.
+= Jr.
+
+Break limit
+= Break 上限
+
+Max ink
+= 最大墨量
+
+In the shop
+= 商店有售
+
+Level 1 max
+= 1 级上限
+
+Level 2 max
+= 2 级上限
+
+Level 3 max
+= 3 级上限
+
+Level 4 max
+= 4 级上限
+
+Fol
+= Fol
+
+I-B
+= I-B
+
+I-A
+= I-A
+
+R
+= R
+
+Mixes
+= 混合关卡
+
+Two-player games
+= 双人游戏
+
+Minigames
+= 小游戏
+
+Microgames
+= 微游戏
+
+Prize money won
+= 获得的奖金
+
+Bonus cars
+= 奖励车辆
+
+Score 1
+= 得分 1
+
+Score 2
+= 得分 2
+
+Score 3
+= 得分 3
+
+Game screen: money, every character's level and stats, spells, weapon levels
+= 游戏界面：金钱、每个角色的等级和属性、法术、武器等级
+
+Game screen: money, life and magic, gear
+= 游戏界面：金钱、生命和魔力、装备
+
+Game screen: money, every character's level and stats
+= 游戏界面：金钱、每个角色的等级和属性
+
+Game screen: unlocked missions, kills and headshots
+= 游戏界面：已解锁的任务、击杀数和爆头数
+
+Game screen: points, medals and races with each car
+= 游戏界面：点数、奖牌和每辆车的比赛次数
+
+Game screen: points and medals
+= 游戏界面：点数和奖牌
+
+Game screen: money, every character's level and stats, gear, items
+= 游戏界面：金钱、每个角色的等级和属性、装备、物品
+
+Game screen: money, every character's level and stats, skills, items
+= 游戏界面：金钱、每个角色的等级和属性、技能、物品
+
+Game screen: money, health and items
+= 游戏界面：金钱、生命值和物品
+
+Game screen: every officer's stats and weapon experience
+= 游戏界面：每名武将的属性和武器经验
+
+Game screen: money, aircraft and special weapons
+= 游戏界面：金钱、飞机和特殊武器
+
+Game screen: money, weapons and items
+= 游戏界面：金钱、武器和物品
+
+Game screen: characters and arenas
+= 游戏界面：角色和竞技场
+
+Game screen: money, every character's level and stats, skills
+= 游戏界面：金钱、每个角色的等级和属性、技能
+
+Game screen: unlocked stages, microgames and minigames, high scores
+= 游戏界面：已解锁的关卡、微游戏和小游戏、最高分
+
+Game screen: credits, the medal of every license test and the cars in the garage
+= 游戏界面：金钱、每项驾照测试的奖牌和车库里的汽车
+
+Game screen: money, every unit's level and stats, weapon ranks, equipment, the convoy
+= 游戏界面：金钱、每个单位的等级和属性、武器熟练度、装备、运输队
+
+Game screen: HP, Zenny, subchips and how many of each Battle Chip you have
+= 游戏界面：HP、金币、副芯片和每种战斗芯片的数量
+
+Game screen: HP, Zenny, Bug Frags, subchips and how many of each Battle Chip you have
+= 游戏界面：HP、金币、漏洞碎片、副芯片和每种战斗芯片的数量
+
+Subchips
+= 副芯片
+
+Battle Chips
+= 战斗芯片
+
+Regular Memory
+= 常规容量
+
+Fight money
+= 格斗奖金
+
+Master Mode
+= 大师模式
+
+Playing time: hours
+= 游戏时间：小时
+
+Playing time: minutes
+= 游戏时间：分钟
+
+Playing time: seconds
+= 游戏时间：秒
+
+Game screen: money, the level, HP and chakra of the Master Mode team
+= 游戏界面：金钱、大师模式队伍的等级、HP 和查克拉
+
+Game screen: points, films, healing items and which files you have found
+= 游戏界面：点数、胶卷、恢复道具和找到的文件
+
+Game screen: fight money
+= 游戏界面：格斗奖金
+
+Game screen: healing items and ammo
+= 游戏界面：恢复道具和弹药
+
+Socks to trade in
+= 可交换的袜子
+
+Socks found
+= 找到的袜子
+
+Game screen: shiny objects, golden spatulas, socks and maximum health
+= 游戏界面：闪亮物品、金锅铲、袜子和最大生命值
+
+Game screen: lives, coins and items
+= 游戏界面：生命数、金币和物品
+
+Game screen: money, every unit's level and stats
+= 游戏界面：金钱、每个单位的等级和属性
+
+Koins
+= Koins
+
+Konquest
+= Konquest
+
+Game screen: koins, Konquest missions done, wins and losses
+= 游戏界面：Koins、已完成的 Konquest 任务、胜负场次
+
+Chakra
+= 查克拉
+
+Max chakra
+= 最大查克拉
