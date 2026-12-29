@@ -1,0 +1,17 @@
+name = "Battlestrike: Shadow of Stalingrad"
+tab = "Player"
+accent = [110, 120, 80]
+kind = "Battlestrike: Shadow of Stalingrad save"
+markers = ["/Player/Health"]
+subtitle = '''Health and ammo of a saved game. Close the game first.'''
+tiles = [["Health", "/Player/Health"]]
+
+[[lists]]
+title = "Player"
+path = "/Player"
+shape = "map"
+
+[[lists]]
+title = "Ammo"
+path = "/Ammo"
+shape = "map"

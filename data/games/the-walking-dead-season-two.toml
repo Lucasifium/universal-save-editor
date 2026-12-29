@@ -1,0 +1,41 @@
+name = "The Walking Dead: Season Two"
+tab = "Clementine"
+accent = [140, 60, 50]
+kind = "The Walking Dead: Season Two save"
+markers = ["/Story/Values listed"]
+subtitle = '''_saveslot<n>_autosave.bundle from Documents\Telltale Games\<the game>. What happened in each episode, yes or no, and the items carried. Close the game first.'''
+
+[[tables]]
+title = "Season One"
+path = "/Season One"
+cols = [["Happened", "/Happened"]]
+
+[[tables]]
+title = "400 Days"
+path = "/400 Days"
+cols = [["Happened", "/Happened"]]
+
+[[tables]]
+title = "Episode 1"
+path = "/Episode 1"
+cols = [["Happened", "/Happened"]]
+
+[[tables]]
+title = "Episode 2"
+path = "/Episode 2"
+cols = [["Happened", "/Happened"]]
+
+[[tables]]
+title = "Episode 3"
+path = "/Episode 3"
+cols = [["Happened", "/Happened"]]
+
+[[tables]]
+title = "Episode 4"
+path = "/Episode 4"
+cols = [["Happened", "/Happened"]]
+
+[[tables]]
+title = "Items"
+path = "/Items"
+cols = [["Carried", "/Carried"]]

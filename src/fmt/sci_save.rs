@@ -21,8 +21,8 @@ const GONE: u64 = 0xFFFF;
 /// One game's version of the layout.
 struct Game {
     kind: &'static str,
-    /// How the unpacked file starts.
-    start: &'static [u8],
+    /// How the unpacked file starts, in each release.
+    start: &'static [&'static [u8]],
     /// Length of the header in front of every block.
     head: usize,
     /// Words in an item, and the one that says who has it.
@@ -39,7 +39,7 @@ struct Game {
 const GAMES: [Game; 2] = [
     Game {
         kind: GK1,
-        start: &[0x14, 0, 0, 0, 0, 0],
+        start: &[&[0x14, 0, 0, 0, 0, 0], &[0x12, 0, 0, 0, 0, 0]],
         head: 12,
         item: (78, 73),
         people: &[("GKEgo", "Carried")],
@@ -50,7 +50,7 @@ const GAMES: [Game; 2] = [
     },
     Game {
         kind: GK2,
-        start: b"\x15\0\0\x001.1\0",
+        start: &[b"\x15\0\0\x001.1\0"],
         head: 14,
         item: (84, 75),
         people: &[("GabeEgo", "Gabriel"), ("GraceEgo", "Grace")],
@@ -255,7 +255,7 @@ fn blocks(d: &[u8], start: usize, head: usize) -> Vec<(u16, usize, usize)> {
 
 fn game(d: &[u8]) -> Option<&'static Game> {
     let (first, _) = unpack_some(d.get(..64)?, 24)?;
-    GAMES.iter().find(|g| first.starts_with(g.start))
+    GAMES.iter().find(|g| g.start.iter().any(|s| first.starts_with(s)))
 }
 
 pub fn looks(d: &[u8]) -> bool {
@@ -479,7 +479,7 @@ pub(crate) mod tests {
     /// A small Gabriel Knight 2 save: enough blocks for a run, two people and two items.
     pub fn sample() -> Vec<u8> {
         let game = &GAMES[1];
-        let mut d = game.start.to_vec();
+        let mut d = game.start[0].to_vec();
         d.resize(58, 0xFF);
         let mut block = |handle: u16, data: &[u8]| {
             d.extend(handle.to_le_bytes());
