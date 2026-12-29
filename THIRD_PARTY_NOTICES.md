@@ -328,6 +328,9 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [burnout3-save-editor (Burnout 3: Takedown event and car names, save layout)](https://github.com/MagnusHydra/burnout3-save-editor) | MagnusHydra | MIT |
 | [okami-apclient (Okami item names and save layout)](https://github.com/Axertin/okami-apclient) | Axertin | MIT |
 | [game-tools-collection (WarioWare, Inc. save layout and names)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
+| [pikmin (layout and checksum of a Pikmin save)](https://github.com/projectPiki/pikmin) | projectPiki | CC0-1.0 |
+| [silent-hill-3-decomp (how a Silent Hill 3 save is scrambled and summed, and what its parts are)](https://github.com/HUNK2/silent-hill-3-decomp) | HUNK2 | MIT |
+| [PDSaveEditor (layout and checksums of Perfect Dark saves)](https://github.com/MaikelChan/PDSaveEditor) | MaikelChan | MIT |
 | [sh2SaveTools (how a Silent Hill 2 save is mixed and summed)](https://github.com/TheMachineAmbassador/sh2SaveTools) | TheMachineAmbassador | MIT |
 | [bfbb (what the player block of a Battle for Bikini Bottom save holds, level names and sock counts)](https://github.com/bfbbdecomp/bfbb) | bfbbdecomp | CC0-1.0 |
 | [TJ-Ritzs-GT3-Save-Editor (Gran Turismo 3: A-Spec save layout, car codes and names)](https://github.com/TJRitz/TJ-Ritzs-GT3-Save-Editor) | TJ Ritz | Zlib |
@@ -694,6 +697,8 @@ Copyright notices of the projects above whose code or tables were used:
 - burnout3-save-editor (Burnout 3: Takedown event and car names, save layout): Copyright (c) 2026 MagnusHydra. Licensed under MIT.
 - okami-apclient (Okami item names and save layout): Copyright (c) 2025 okami-apclient contributors. Licensed under MIT.
 - game-tools-collection (WarioWare, Inc. save layout and names): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
+- silent-hill-3-decomp (how a Silent Hill 3 save is scrambled and summed, and what its parts are): Copyright (c) 2026 HUNK2. Licensed under MIT.
+- PDSaveEditor (layout and checksums of Perfect Dark saves): Copyright (c) 2024 MaikelChan. Licensed under MIT.
 - sh2SaveTools (how a Silent Hill 2 save is mixed and summed): Copyright (c) 2022 The Machine Ambassador. Licensed under MIT.
 - TJ-Ritzs-GT3-Save-Editor (Gran Turismo 3: A-Spec save layout, car codes and names): Copyright (c) 2026 TJ Ritz. Licensed under Zlib. Altered: rewritten in Rust; only the names and codes of the cars are used.
 - game-tools-collection (Fire Emblem: The Blazing Blade save layout and names): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
@@ -751,6 +756,8 @@ Copyright notices of the projects above whose code or tables were used:
 - MLDT_SE (Mario & Luigi: Dream Team save offsets and item names): Copyright (c) 2017 Cefo14. Licensed under MIT.
 - savegame-editors (Super Smash Bros. Ultimate, Mario Kart 7, Super Kirby Clash, Hyrule Warriors and Final Fantasy Explorers save offsets and names; Breath of the Wild and Tears of the Kingdom hashes, item ids and names): Copyright (c) 2017-2023 Marc Robledo. Licensed under MIT.
 - game-tools-collection (PlayStation save layouts, ids and names: Castlevania: Symphony of the Night, Final Fantasy VIII, Final Fantasy Tactics, Chrono Cross, Resident Evil, Crash Bandicoot, Crash Team Racing, Gran Turismo (including garage car and colour names), Kingdom Hearts, Kingdom Hearts II, .hack / Infection, Mutation, Outbreak and Quarantine, Devil May Cry, Dragon Quest VIII, Grandia II, The Bouncer, Dead or Alive 2, Dragon Ball Z: Budokai Tenkaichi 2, Shin Megami Tensei: Lucifer's Call, Grandia, Kagero: Deception II, Rayman, Silent Hill, Tekken, Tekken 2, Tekken 3, Tony Hawk's Skateboarding): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
+| [game-tools-collection (Kurukuru Kururin save layout and names)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
+| [Cheatoglobin (Mario & Luigi: Bowser's Inside Story save layout, names and limits)](https://github.com/MnL-Modding/Cheatoglobin) | MnL-Modding | GPL-3.0 |
 - LSLib (Larian LSPK package, LSF resource and Osiris story layouts, ported): Copyright (c) Norbyte. Licensed under MIT.
 - enshrouded-game-editor (Enshrouded character file layout): Copyright (c) 2026 SergeiRomanovi4. Licensed under MIT.
 - Enshrouded-Save-Editor (Enshrouded item and skill names, ids and stack sizes): Copyright (c) 2026 Nicolas Ferreira. Licensed under MIT.
@@ -803,6 +810,9 @@ Copyright notices of the projects above whose code or tables were used:
 - Marathon (Sonic the Hedgehog (2006) save layout): Copyright (c) 2022 HyperBE32, Copyright (c) 2022 Knuxfan24, Copyright (c) 2020 David Korth, Copyright (c) 2020 Radfordhound. Licensed under MIT.
 - melvor (Melvor Idle 2 save layout): Copyright (c) 2026 Matt Thompson (aevv). Licensed under MIT.
 - scrapmechanicSavEdit (Scrap Mechanic container layout): Copyright (c) 2026 adamvirtualspace-lab. Licensed under MIT.
+- MGS-Master-Collection-Save-Decrypter (how Metal Gear Solid 2 and 3 saves are scrambled, and places of values in them): Copyright (c) 2023 mwoerner77. Licensed under MIT.
+- spm-headers (Super Paper Mario save layout): Copyright (c) 2022 Seeky. Licensed under MIT.
+- spm-decomp (Super Paper Mario names and limits): by SeekyCt and contributors. Licensed under CC0.
 - SMSurvivalCustom (Scrap Mechanic item ids and names): Copyright (c) 2026 Namelessys. Licensed under MIT.
 - Rayman Control Panel (Rayman 2 Forever and Rayman Legends save layouts): Copyright (c) 2019 RayCarrot. Licensed under MIT.
 - BinarySerializer.UbiArt (Rayman Legends save record order): Copyright (c) 2021 BinarySerializer. Licensed under MIT.

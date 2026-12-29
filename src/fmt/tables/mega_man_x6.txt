@@ -1,0 +1,14 @@
+!kind|Mega Man X6 save
+!size|2000
+!slots|3bc|8|200
+!le|0|u8|1
+!any|36|37
+!sum|u32|u8|0|3b8|3b8|55
+!whole
+!is|4|826c828582878281828d8281828e82778255
+Max health (X)|36|u8|32..64
+Max health (Zero)|37|u8|32..64
+Max weapon energy (X)|38|u8|48..64
+Max weapon energy (Zero)|39|u8|48..64
+Nightmare Souls (X)|b8|u16|0..9999
+Nightmare Souls (Zero)|ba|u16|0..9999

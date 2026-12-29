@@ -1,0 +1,9 @@
+!kind|Kingdom Hearts Re:coded save
+!size|40000
+!size|10000
+!slots|3c00|4
+!text|0|KHRECODEKHRECODE
+!sha1|38|3798|24
+General>Munny|2908|u32|0..999999
+General>Bug:Remover (red blocks)|2a70|u8|0..99
+General>Bug:Remover (yellow blocks)|2a71|u8|0..99

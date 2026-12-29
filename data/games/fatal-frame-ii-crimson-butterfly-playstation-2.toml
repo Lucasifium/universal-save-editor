@@ -1,0 +1,36 @@
+name = "Fatal Frame II: Crimson Butterfly (PlayStation 2)"
+tab = "Files"
+accent = [120, 50, 60]
+kind = "Fatal Frame II save"
+markers = ["/Notebooks/Bound Diary 1", "/Scraps/Final Letter"]
+subtitle = "The memory card file of an emulator, or one save taken from it."
+
+[[tables]]
+title = "Notebooks"
+path = "/Notebooks"
+name = []
+cols = [["Unlocked", ""]]
+
+[[tables]]
+title = "Scraps"
+path = "/Scraps"
+name = []
+cols = [["Unlocked", ""]]
+
+[[tables]]
+title = "Old books"
+path = "/Old books"
+name = []
+cols = [["Unlocked", ""]]
+
+[[tables]]
+title = "Photos"
+path = "/Photos"
+name = []
+cols = [["Unlocked", ""]]
+
+[[tables]]
+title = "Maps"
+path = "/Maps"
+name = []
+cols = [["Unlocked", ""]]

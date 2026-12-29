@@ -1,0 +1,18 @@
+name = "Kingdom Hearts 358/2 Days (DS, emulator saves)"
+tab = "Status"
+accent = [70, 80, 150]
+kind = "Kingdom Hearts 358/2 Days save"
+markers = ["/General/Munny"]
+subtitle = "A Nintendo DS save from an emulator or a cartridge."
+tiles = [
+    ["Munny", "/General/Munny"],
+]
+
+[[sections]]
+title = "General"
+rows = [
+    ["Munny", "/General/Munny"],
+    ["Heart points", "/General/Heart points"],
+    ["Crown symbols", "/General/Crown symbols"],
+    ["Nobody symbols", "/General/Nobody symbols"],
+]

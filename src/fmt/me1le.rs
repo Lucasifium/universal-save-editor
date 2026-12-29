@@ -54,9 +54,9 @@ fn item_names() -> &'static HashMap<(i32, i32), String> {
 
 pub fn looks(d: &[u8]) -> bool {
     d.len() > 1024 && d[..4] == 50i32.to_le_bytes() && {
-        // Character id: a short text right after the version.
+        // Character id: a short text right after the version, never an empty one.
         let n = i32::from_le_bytes(d[4..8].try_into().unwrap());
-        (-200..200).contains(&n) && n != 0
+        (-200..200).contains(&n) && n != 0 && d[8..10] != [0, 0]
     }
 }
 

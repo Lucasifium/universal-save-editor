@@ -2,6 +2,46 @@
 
 ## Unreleased
 
+- New screen: Super Paper Mario for the Wii (level, coins, items, Catch Cards, recipes and treasure maps).
+- New screen: Guitar Hero III: Legends of Rock for the PlayStation 2 (bonus songs).
+- New screen: Metal Gear Solid 2 and Metal Gear Solid 3 for the PlayStation 2 (ammunition, items and statistics).
+- New game: SteamWorld Dig 2 (artifacts).
+- New game: RAGE (dollars and ammunition).
+- New game: Mega Man 11 for the Switch (Bolts, 1-Ups, tanks and support items).
+- New game: Kirby's Dream Buffet for the Switch (reward points, costumes, colors and character treats).
+- New game: Luigi's Mansion 2 HD for the Switch (treasure, upgrades, mission grades, Boos, ghosts and gems).
+- New game: Luigi's Mansion: Dark Moon (Luigi's Mansion 2) for the 3DS (treasure, upgrades, mission grades, Boos, ghosts and gems).
+- New game: Mega Man Zero/ZX Legacy Collection for the Switch (the Energy Crystals in every save of Mega Man Zero, Zero 3 and Zero 4).
+- New game: Looney Tunes Collector: Martian Revenge! for the Game Boy Color (gold, Martian Ammo and Life Atoms).
+- New game: Looney Tunes Collector: Martian Alert! for the Game Boy Color (gold and items).
+- New game: Kirby's Blowout Blast for the 3DS (the amiibo statues).
+- New game: Mario & Luigi: Paper Jam for the 3DS (coins, and the HP, BP and experience of Mario, Luigi and Paper Mario).
+- New game: Legacy of Kain: Soul Reaver for the PlayStation (health, glyph power, abilities and glyphs).
+- New game: Metropolis Street Racer for the Dreamcast (chapters unlocked).
+- New game: Mega Man X6 for the PlayStation (max health, weapon energy and Nightmare Souls of X and Zero).
+- New game: Mega Man X5 for the PlayStation (max health and weapon energy of X and Zero, and tanks).
+- New game: Mega Man X4 for the PlayStation (the character, max health, armor and tanks).
+- New game: Mega Man Xtreme 2 for the Game Boy Color (the energy of every weapon).
+- New game: Mega Man Xtreme for the Game Boy Color (health, weapons with their energy, and Sub Tanks).
+- New game: Kirby 64: The Crystal Shards for the Nintendo 64 (the crystal shards of every stage).
+- New game: Metroid II: Return of Samus for the Game Boy (energy, missiles, the beam and every item).
+- New game: Ape Escape 2 (PlayStation 2) (lives, cookies, coins, and the comics, tracks, movies, pictures and photos that are unlocked).
+- New game: Armored Core (PlayStation) (credits).
+- New game: Armored Core 2 (PlayStation 2) (credits, arena rank, and sorties and arena victories).
+- New game: Armored Core 2: Another Age (PlayStation 2) (credits and sorties).
+- New game: Armored Core: Master of Arena (PlayStation) (credits).
+- New game: Breath of Fire: Dragon Quarter (PlayStation 2) (zenny, party experience, the D-Counter, and the level and stats of every character).
+- New game: Bujingai: The Forsaken City (PlayStation 2) (the level of Lau Wong's swords, health, spells and defense).
+- New game: Cool Boarders 2001 (PlayStation 2) (the speed, jumping, strength and stamina of every rider).
+- New game: Crash Bandicoot 2: Cortex Strikes Back (PlayStation) (the lives of each slot).
+- New game: Dance Dance Revolution SuperNOVA (PlayStation 2) (the shop points).
+- New game: Fatal Frame II: Crimson Butterfly (PlayStation 2) (the notebooks, old books, photos and maps found).
+- New game: Guitar Hero (PlayStation 2) (the cash of each difficulty, and the best score and stars of every song).
+- New game: Guitar Hero II (PlayStation 2) (the band's cash and the best score of every song on each difficulty).
+- New game: Kingdom Hearts 358/2 Days (DS, emulator saves) (munny, heart points and the crown and Nobody symbols).
+- New game: Kingdom Hearts Re:coded (DS, emulator saves) (munny and Bug:Removers).
+- New game: Klonoa 2: Lunatea's Veil (PlayStation 2) (the Phantomile stones and dolls of every vision).
+- New game: Kurukuru Kururin (GBA, emulator saves) (the rank, difficulty, extra levels, and the shape and paint of the Helirin).
 - New game: Lara Croft and the Guardian of Light (levels, weapons, artifacts and relics).
 - New game: Dynasty Warriors 3: Xtreme Legends for the PlayStation 2 (items).
 - New game: Dynasty Warriors 4: Xtreme Legends for the PlayStation 2 (every officer's stats and points, weapon experience, items, gold, bodyguard points).
@@ -25,6 +65,10 @@
 - New game: Time Stalkers for the Dreamcast (gold).
 - New game: Viewtiful Joe 2 for the PlayStation 2 (health and VFX gauge, V-Boomerangs and bombs).
 - New game: Champions of Norrath for the PlayStation 2 (gold, attribute points, strength, intelligence, dexterity and stamina, health and mana).
+- New game: Beat Down: Fists of Vengeance for the PlayStation 2 (money, level and experience, items).
+- New game: Gungrave for the PlayStation 2 (options and extras).
+- New game: Tomb Raider: The Angel of Darkness for the PlayStation 2 (money).
+- New game: Half-Life for the PlayStation 2 (health and armor, flashlight, ammo).
 - New screen: Star Fox 64 for the Nintendo 64 (planets, medals and sound options).
 - New screen: Disney Epic Mickey for the Wii (e-tickets, health, paint, thinner and sketches).
 - New console game: Hyrule Warriors (rupees, characters, materials and adventure map items).
@@ -44,7 +88,35 @@
 - New console game: Hotline Miami 2: Wrong Number on the PS Vita (scenes and high scores).
 - New game: Battlestations: Pacific (difficulty, and the best score of every mission).
 - New game: Clutch (money).
+- New game: Legaia 2: Duel Saga (PlayStation 2) (gold, items, and the level and experience of every character).
+- New game: Mario & Luigi: Bowser's Inside Story (DS, emulator saves) (coins, items, gear, and the level, experience and stats of Mario, Luigi and Bowser).
+- New game: Mario & Luigi: Partners in Time (DS, emulator saves) (coins, stats, items, Bros. Items, clothing and badges, for each slot).
+- New game: Mega Man 8 (PlayStation) (the bolts to spend in the lab, for each of the three slots).
+- New game: Mega Man X8 (PlayStation 2) (metals, retry chips, and the chips of X, Zero and Axl).
+- New game: Mega Man ZX Advent (DS, emulator saves) (lives and E-Crystals, for each slot).
+- New game: Naruto: Ultimate Ninja 2 (PlayStation 2) (Ryo).
+- New game: NBA Street Vol. 2 (PlayStation 2) (reward points).
+- New game: NCAA Football 2003 (PlayStation 2) (every player's ratings, jersey number, height and weight in a roster file).
+- New game: NFL Street (PlayStation 2) (the team's development points and each player's ratings, jersey number, height and weight).
+- New game: Onimusha: Warlords (PlayStation 2) (enhancement points and items).
+- New game: Pac-Man World 2 (PlayStation 2) (tokens and lives).
+- New game: Perfect Dark (N64, emulator saves) (each agent's best times, co-operative missions, challenges, weapons found and firing range medals, and the records of Combat Simulator players).
+- New game: Pikmin (GameCube saves) (the day and the leaf, bud and flower Pikmin of each color in the Onions).
+- New game: Pokémon Ranger (DS, emulator saves) (captures, Poké Assists, conversations, high scores and the other records).
+- New game: Pride FC: Fighting Championships (PlayStation 2) (the six skills of a created fighter).
+- New game: Resident Evil: Dead Aim (PlayStation 2) (the herbs, loaded rounds and ammunition of Bruce and Fong Ling).
+- New game: Shadow Hearts (PlayStation 2) (cash, items and the souls Yuri can fuse with).
+- New game: Silent Hill 3 (PlayStation 2) (health, healing items, ammunition and the numbers behind the results, for every slot).
+- New game: SpyHunter (PlayStation 2) (each agent's objective points).
+- New game: Spyro: A Hero's Tail (PlayStation 2) (gems, health, lock picks, light and dark gems, dragon eggs and ammo).
 - New game: Sword Coast Legends (gold, and the experience, health and attributes of the hero and companions).
+- New game: Syphon Filter 2 (PlayStation) (the health, armor, weapons and ammunition kept for every level).
+- New game: Syphon Filter 3 (PlayStation) (the health, armor, weapons and ammunition kept for every level).
+- New game: Tenchu: Wrath of Heaven (PlayStation 2) (the items, abilities and missions of Rikimaru, Ayame and Tesshu).
+- New game: Tokyo Xtreme Racer: Zero (PlayStation 2) (money and days).
+- New game: Vexx (PlayStation 2) (the hearts found in every world).
+- New game: Virtua Tennis (Dreamcast) (the money to spend in World Circuit).
+- New game: Wild Arms 5 (PlayStation 2) (money, items, and the experience of every character).
 - New game: Wind Fantasy 2 aLIVE (money, items, health and magic).
 - Dynasty Warriors 8: Xtreme Legends: saves of another PC release open too.
 - New game: The Legend of Zelda: A Link to the Past & Four Swords for Game Boy Advance (hearts, magic, rupees, bombs, arrows and items).
@@ -130,6 +202,22 @@
 - Hexen: saves of the first release open too.
 - The Legend of Kyrandia: Book One: the DOS game's own saves open too, with the inventory to edit.
 - Jagged Alliance 2: Unfinished Business saves open too.
+- New screen: Skies of Arcadia for the Dreamcast (gold, stats, magic, equipment, items, crew and the ship).
+- New screen: Blue Stinger for the Dreamcast (money).
+- New screen: AirForce Delta for the Dreamcast (money).
+- New screen: Atelier Totori for the PS Vita and PlayStation 4 (Cole, and each character's experience, stats and friendship).
+- New screen: Atelier Meruru for the PS Vita and PlayStation 4 (Cole, and each character's experience, stats and friendship).
+- New screen: Atelier Rorona for the PS Vita and PlayStation 4 (Cole, and each character's experience and stats).
+- New screen: Atelier Ayesha Plus for the PS Vita (Cole, and each character's experience, stats and friendship).
+- New screen: Atelier Escha & Logy Plus for the PS Vita (Cole).
+- New screen: A.O.T.: Wings of Freedom for the PS Vita (funds and items).
+- New screen: Battle Chasers: Nightwar for the Switch (gold).
+- New screen: Cave Story 3D for the 3DS (health, Whimsical Stars and weapons).
+- .hack: saves with more than 9,999,999 GP open too.
+- Resident Evil Code: Veronica X: the Dreamcast version's saves open too.
+- New screen: 99Vidas for the Switch (XP, characters and their upgrades, stages, lives and continues).
+- New screen: 30-in-1 Game Collection: Vol. 2 for the Switch (stars and favorites).
+- New screen: Aeon Flux for the PlayStation 2 (health and data capsules).
 - New screen: Dragon Quest VII for the Nintendo 3DS (gold, the bank, casino tokens, mini medals, and the level, experience and stats of all six characters).
 - New screen: Dragon Quest Builders for the Switch (the builder's HP, attack and defence, and how many of each thing the bag and the chest hold).
 - New screen: Dragon Star Varnir for the PlayStation 4 (gold, madness, every character's experience and Factor Points, the bonds, and the growth, fullness and madness of the little sisters).
@@ -380,6 +468,9 @@
 - New game: The Lord of the Rings: The Return of the King for the PlayStation 2 (levels and experience of all nine characters).
 - New game: The Simpsons: Road Rage for the PlayStation 2 (money and the ten best scores).
 - New game: TimeSplitters 2 for the PlayStation 2 (the medals of every profile).
+- New game: Army of Two: The 40th Day for the PlayStation 3 (money).
+- New game: Primal for the PlayStation 2 (the energy of the four demon forms).
+- New game: Robot Alchemic Drive for the PlayStation 2 (every upgrade of the pilot and the robots).
 - New game: TimeSplitters: Future Perfect for the PlayStation 2 (the medals of every profile).
 - New game: Tony Hawk's Pro Skater 3 for the PlayStation 2 (stats and stat points of every skater).
 - New game: Tony Hawk's Underground 2 for the PlayStation 2 (the stats of every skater).

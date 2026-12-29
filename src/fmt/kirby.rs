@@ -1,9 +1,9 @@
-//! Kirby Star Allies and Kirby and the Forgotten Land (Switch).
+//! Kirby Star Allies, Kirby and the Forgotten Land and Kirby's Dream Buffet (Switch).
 //!
-//! Both games write MessagePack that describes itself: every node is a map with numbered keys,
+//! All three write MessagePack that describes itself: every node is a map with numbered keys,
 //! 1 its name, 4 its value, 7 a list of nodes or values and 8 values by name. Numbers always
 //! take five bytes. A block may be followed by the end of a longer, older one. Star Allies keeps
-//! its three files in one `savedata.dat`, Forgotten Land has `file0` to `file2`. Stage and
+//! its three files in one `savedata.dat`, Forgotten Land has `file0` to `file2` and Dream Buffet has one `file`. Stage and
 //! ability names follow the EdiZon configs and Yeet2121's Forgotten Land editor.
 
 use super::fields::{Builder, Checksum, Kind};
@@ -13,6 +13,7 @@ use std::ops::Range;
 use std::sync::{Arc, OnceLock};
 
 pub const FORGOTTEN_LAND: &str = "Kirby and the Forgotten Land save";
+pub const DREAM_BUFFET: &str = "Kirby's Dream Buffet save";
 pub const STAR_ALLIES: &str = "Kirby Star Allies save";
 const DATA: &str = include_str!("data/kirby.tsv");
 const START: &[u8] = b"\x83\xA4meta";
@@ -163,13 +164,17 @@ fn forgotten_land(d: &[u8]) -> Option<Item> {
     block(d, 0, "\"Balloon15\"::BackupFile").filter(|r| r.number_at("Player/PointStarCount").is_some())
 }
 
+fn dream_buffet(d: &[u8]) -> Option<Item> {
+    block(d, 0, "\"Breakfast\"::BackupFile").filter(|r| r.number_at("Reward/RewardPoint").is_some())
+}
+
 /// The used files of a Star Allies save, counted from 0.
 fn star_allies(d: &[u8]) -> Vec<(usize, Item)> {
     (0..3).filter_map(|i| Some((i, block(d, FIRST + i * ROOM, "\"Eclair\"::BackupFile")?))).collect()
 }
 
 pub fn looks(d: &[u8]) -> bool {
-    d.starts_with(START) && (forgotten_land(d).is_some() || !star_allies(d).is_empty())
+    d.starts_with(START) && (forgotten_land(d).is_some() || dream_buffet(d).is_some() || !star_allies(d).is_empty())
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
@@ -178,6 +183,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     if let Some(root) = forgotten_land(d) {
         return Ok(land(d, &root));
+    }
+    if let Some(root) = dream_buffet(d) {
+        return Ok(buffet(d, &root));
     }
     let files = star_allies(d);
     if files.is_empty() {
@@ -229,6 +237,25 @@ fn allies(d: &[u8], files: &[(usize, Item)]) -> TreeDoc {
         }
     }
     b.finish(STAR_ALLIES, Checksum::None).with_note(tx("Close the game or emulator first. Names show in English."))
+}
+
+/// The rewards of Dream Buffet are kept by name: a number whose last bit says it's unlocked, or
+/// for the character treats how many there are, 0 or 1.
+fn buffet(d: &[u8], root: &Item) -> TreeDoc {
+    let mut b = Builder::new(d);
+    b.big_endian = true;
+    number(&mut b, &["Kirby", "Reward points"], root.number_at("Reward/RewardPoint"), 99_999);
+    for (group, node, count) in [("Costumes", "PcSkin", ""), ("Colors", "Color", ""), ("Character Treats", "Sweet", "Count")] {
+        let Some(Held::Map(all)) = root.down(&format!("Reward/{node}")).and_then(|n| n.key(8)).map(|i| &i.held) else { continue };
+        for (name, held) in all {
+            let held = if count.is_empty() { Some(held) } else { held.down(count).and_then(|c| c.key(4)) };
+            let (Some(name), Some(n)) = (name.text().filter(|n| *n != "None"), held) else { continue };
+            if matches!(n.held, Held::Number) && n.at.len() == 5 && (0..=3).contains(&n.number) {
+                b.tick(&[group, &split_words(name), "Unlocked"], n.at.start + 1, Kind::U32, 0);
+            }
+        }
+    }
+    b.finish(DREAM_BUFFET, Checksum::None).with_note(tx("Close the game or emulator first. Names show in English."))
 }
 
 /// The hidden Waddle Dees and the missions of a stage: the values, and how many count.
@@ -401,6 +428,19 @@ mod tests {
             let base = rows("B").map(|r| r[1]).filter(|b| a[1].ends_with(b)).min_by_key(|b| b.len()).unwrap();
             assert!(rows("B").filter(|r| r[1].ends_with(base)).count() >= 2, "{base}");
         }
+    }
+
+    #[test]
+    fn dream_buffet_rewards() {
+        let d = b"\x83\xA4meta\x80\xA6header\x81\xA6dataId\xB7\"Breakfast\"::BackupFile\xA4root\x81\x07\x91\x82\x01\xA6Reward\x07\x93\x82\x01\xABRewardPoint\x04\xD2\0\0\x03\xE8\x82\x01\xA6PcSkin\x08\x82\xA4None\xCE\0\0\0\x01\xA8MetaKing\xCE\0\0\0\0\x82\x01\xA5Sweet\x08\x81\xA5Kirby\x81\x07\x91\x82\x01\xA5Count\x04\xD2\0\0\0\x01";
+        let mut doc = parse(d).unwrap();
+        assert_eq!((doc.kind_name.as_str(), doc.to_bytes().unwrap()), (DREAM_BUFFET, d.to_vec()));
+        assert_eq!(doc.view["Costumes"], serde_json::json!({"Meta King": {"Unlocked": false}}));
+        assert_eq!((&doc.view["Kirby"]["Reward points"], &doc.view["Character Treats"]["Kirby"]["Unlocked"]), (&1000.into(), &true.into()));
+        doc.set("/Costumes/Meta King/Unlocked", true.into()).unwrap();
+        let new = doc.to_bytes().unwrap();
+        assert_eq!(new.iter().zip(d).filter(|(a, b)| a != b).count(), 1);
+        assert_eq!(parse(&new).unwrap().view["Costumes"]["Meta King"]["Unlocked"], true);
     }
 
     #[test]

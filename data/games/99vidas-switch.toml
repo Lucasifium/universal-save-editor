@@ -1,0 +1,28 @@
+name = "99Vidas (Switch)"
+tab = "Progress"
+accent = [230, 80, 60]
+markers = ["/amountXP", "/characterUpgradesList", "/gameMode99VidasUnlocked"]
+subtitle = "A save from an emulator or a dump of your own console."
+
+[[sections]]
+title = "Progress"
+rows = [
+    ["XP", "/amountXP"],
+    ["Extra stage 1 unlocked", "/levelEx1Unlocked"],
+    ["Extra stage 2 unlocked", "/levelEx2Unlocked"],
+    ["99Vidas mode unlocked", "/gameMode99VidasUnlocked"],
+]
+
+[[sections]]
+title = "Run in progress"
+rows = [
+    ["Lives", "/continueData/remainingLives"],
+    ["Continues", "/continueData/remainingContinues"],
+]
+
+[[tables]]
+title = "Characters"
+path = "/characterUpgradesList"
+name = ["/characterID"]
+cols = [["Unlocked", "/isUnlocked"], ["Campaign finished", "/didCompletedCampaign"], ["Punch combo", "/comboPunch"], ["Kick combo", "/comboKick"], ["Punch blitz", "/blitzPunch"], ["Kick blitz", "/blitzKick"]]
+names = [["#", "Character {0}"]]

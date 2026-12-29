@@ -1,0 +1,155 @@
+!kind|Shadow Hearts save
+!size|2000
+!is|221|3f404142434445464748494a
+!sum|u32|u8|0|1ffc|1ffc
+!le|280|u8|64
+!le|1ce|u8|1|1|20
+!le|ce|u8|99|1|128
+@yn|0=No|1=Yes
+General>Cash|8|u32|0..9999999
+Items>Bandanna|ce|u8|0..99
+Items>Leather Cap|cf|u8|0..99
+Items>Studded Cap|d0|u8|0..99
+Items>Face Guard|d1|u8|0..99
+Items>Headgear|d2|u8|0..99
+Items>Circlet|d3|u8|0..99
+Items>Comet Mask|d4|u8|0..99
+Items>Seven-eyed Mask|d5|u8|0..99
+Items>Leather Belt|d6|u8|0..99
+Items>Casual Belt|d7|u8|0..99
+Items>Western Belt|d8|u8|0..99
+Items>Metal Belt|d9|u8|0..99
+Items>Charming Pareo|da|u8|0..99
+Items>Loin Guard|db|u8|0..99
+Items>Belt of Power|dc|u8|0..99
+Items>Belt of Thor|dd|u8|0..99
+Items>Shell Bracelet|de|u8|0..99
+Items>Bone Bracelet|df|u8|0..99
+Items>Rosewood Bracelet|e0|u8|0..99
+Items>Bell Bracelet|e1|u8|0..99
+Items>Mirror Bracelet|e2|u8|0..99
+Items>Zodiac Bracelet|e3|u8|0..99
+Items>Cosmic Bracelet|e4|u8|0..99
+Items>Spikes|e5|u8|0..99
+Items>Pocket Watch|e6|u8|0..99
+Items>Will Power|e7|u8|0..99
+Items>Leonardo's Bear|e8|u8|0..99
+Items>Crucifix|e9|u8|0..99
+Items>Moonstone Ring|ea|u8|0..99
+Items>Obsidian Ring|eb|u8|0..99
+Items>Amber Ring|ec|u8|0..99
+Items>Pearl Ring|ed|u8|0..99
+Items>Carnelian Ring|ee|u8|0..99
+Items>Lazurite Ring|ef|u8|0..99
+Items>Crystal Ring|f0|u8|0..99
+Items>Diamond Ring|f1|u8|0..99
+Items>Star Brooch|f2|u8|0..99
+Items>Anne's Cross|f3|u8|0..99
+Items>Voodoo Doll|f4|u8|0..99
+Items>Weird Bottle|f5|u8|0..99
+Items>Huge Jug|f6|u8|0..99
+Items>Small Jug|f7|u8|0..99
+Items>Jade Lariat|f8|u8|0..99
+Items>Coral Lariat|f9|u8|0..99
+Items>Mind's Eye|fa|u8|0..99
+Items>Flash Badge|fb|u8|0..99
+Items>Iron Clogs|fc|u8|0..99
+Items>Brigand Earrings|fd|u8|0..99
+Items>Pirate Earrings|fe|u8|0..99
+Items>Thief Earrings|ff|u8|0..99
+Items>Demon Earrings|100|u8|0..99
+Items>Warlock Earrings|101|u8|0..99
+Items>Monk Earrings|102|u8|0..99
+Items>Berserker Earrings|103|u8|0..99
+Items>Oracle Earrings|104|u8|0..99
+Items>Angel Earrings|105|u8|0..99
+Items>Priest Earrings|106|u8|0..99
+Items>Flare Brooch|107|u8|0..99
+Items>Cotton Underpants|108|u8|0..99
+Items>Black Silk Pants|109|u8|0..99
+Items>Demon Ward Necklace|10a|u8|0..99
+Items>Warning Device|10b|u8|0..99
+Items>Pedometer|10c|u8|0..99
+Items>Accelerator|10d|u8|0..99
+Items>Thera Leaf|10f|u8|0..99
+Items>Thera Seed|110|u8|0..99
+Items>Thera Root|111|u8|0..99
+Items>Thera Extract|112|u8|0..99
+Items>Mana Leaf|113|u8|0..99
+Items>Mana Seed|114|u8|0..99
+Items>Mana Root|115|u8|0..99
+Items>Mana Extract|116|u8|0..99
+Items>Pure Leaf|117|u8|0..99
+Items>Pure Seed|118|u8|0..99
+Items>Pure Root|119|u8|0..99
+Items>Pure Extract|11a|u8|0..99
+Items>Talisman of Luck|11b|u8|0..99
+Items>Talisman of Mercy|11c|u8|0..99
+Items>Talisman of Wisdom|11d|u8|0..99
+Items>Talisman of Purity|11e|u8|0..99
+Items>Talisman of Power|11f|u8|0..99
+Items>Mermaid's Tear|120|u8|0..99
+Items>Holy Mother Bust|121|u8|0..99
+Items>Angel's Feather|122|u8|0..99
+Items>Faerie's Sigh|123|u8|0..99
+Items>Imp's Fang|124|u8|0..99
+Items>Phoenix Tail|125|u8|0..99
+Items>Soul Benediction|126|u8|0..99
+Items>Tea of the Healer|127|u8|0..99
+Items>Tea of the Sage|128|u8|0..99
+Items>Tea of the Holy One|129|u8|0..99
+Items>Fruit of Yggdrasil|12a|u8|0..99
+Items>Witch's Broth|12b|u8|0..99
+Items>Priest's Wine|12c|u8|0..99
+Items>Alchemist's Water|12d|u8|0..99
+Items>Eye of Ouroboros|12e|u8|0..99
+Items>Bronze Arrowhead|12f|u8|0..99
+Items>Bronze Dagger|130|u8|0..99
+Items>Silver Hourglass|131|u8|0..99
+Items>Gold Hourglass|132|u8|0..99
+Items>White Tiger Hair|133|u8|0..99
+Items>Blue Dragon Horn|134|u8|0..99
+Items>Black Tortoise Fang|135|u8|0..99
+Items>Red Phoenix Talon|136|u8|0..99
+Items>Star Swallow|137|u8|0..99
+Items>Moon Swallow|138|u8|0..99
+Items>Kirin Scale|139|u8|0..99
+Items>Monkey Paw|13a|u8|0..99
+Items>Silver Hand|13b|u8|0..99
+Items>Key to Success|13c|u8|0..99
+Items>Dice of Caesar|13d|u8|0..99
+Items>Third Key|13e|u8|0..99
+Items>Fifth Key|13f|u8|0..99
+Items>Seventh Key|140|u8|0..99
+Items>Seal of Life|141|u8|0..99
+Items>Seal of Aura|142|u8|0..99
+Items>Seal of the Soul|143|u8|0..99
+Items>Seal of Strength|144|u8|0..99
+Items>Seal of Vitality|145|u8|0..99
+Items>Seal of Speed|146|u8|0..99
+Items>Seal of Wisdom|147|u8|0..99
+Items>Seal of Force|148|u8|0..99
+Items>Seal of Luck|149|u8|0..99
+Items>Lottery Ticket|14a|u8|0..99
+Items>Tissues|14b|u8|0..99
+Items>Tent|14d|u8|0..99
+Souls>Raging Tiger|1ce|u8|@yn
+Souls>Mad Bull|1cf|u8|@yn
+Souls>Lobo|1d0|u8|@yn
+Souls>Man Dragon|1d1|u8|@yn
+Souls>Dragner|1d2|u8|@yn
+Souls>Egil|1d3|u8|@yn
+Souls>Inferno|1d4|u8|@yn
+Souls>Ifrit|1d5|u8|@yn
+Souls>Forron|1d6|u8|@yn
+Souls>Tornado|1d7|u8|@yn
+Souls>Icarus|1d8|u8|@yn
+Souls>Seravi|1d9|u8|@yn
+Souls>Heaven's Fiend|1da|u8|@yn
+Souls>Baldo|1db|u8|@yn
+Souls>Sandalphon|1dc|u8|@yn
+Souls>Death Emperor|1dd|u8|@yn
+Souls>Charon|1de|u8|@yn
+Souls>Czernobog|1df|u8|@yn
+Souls>Amon|1e0|u8|@yn
+Souls>Seraphic Radiance|1e1|u8|@yn

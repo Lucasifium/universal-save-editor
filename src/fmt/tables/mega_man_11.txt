@@ -1,0 +1,16 @@
+!kind|Mega Man 11 save
+!size|2a90
+!slots|548|8|50
+!is|4|0c00000038050000
+!any|10|18
+!whole
+!is|0|00000000140000004000000000000000
+Items>Bolts|20|u32|0..999999
+Items>1-Ups|1d0|u8|0..9
+Items>Energy Tanks|1d8|u8|0..6
+Items>Weapon Tanks|1e8|u8|0..6
+Items>Mystery Tanks|1e0|u8|0..1
+Items>Super Guard|200|u8|0..1
+Items>Pierce Protector|1f8|u8|0..3
+Items>Eddie Call|210|u8|0..3
+Items>Beat Call|218|u8|0..3

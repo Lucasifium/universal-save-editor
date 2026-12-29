@@ -1,5 +1,5 @@
-//! Gun and Tony Hawk's American Wasteland saves. Both hold two lists of the engine's script values:
-//! a short one for the load screen, then everything else. A value's name is kept as its CRC-32 and
+//! Gun, Tony Hawk's American Wasteland and Guitar Hero III saves. All hold two lists of the engine's
+//! script values: a short one for the load screen, then everything else. A value's name is kept as its CRC-32 and
 //! a whole number takes only as many bytes as it needs, so every number is widened for editing and
 //! packed again on save. The rest of the file, which never changes its size, is filled with "i".
 
@@ -9,10 +9,31 @@ use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Gun save";
 pub const KIND_THAW: &str = "Tony Hawk's American Wasteland save";
-const HEAD: usize = 20;
+pub const KIND_GH3: &str = "Guitar Hero III (PlayStation 2) save";
 /// The version of the file, by game.
 const GUN: u32 = 62;
 const THAW: u32 = 61;
+const GUITAR_HERO: u32 = 54;
+
+/// What stands before the values. The version ends it.
+#[derive(Clone, Copy, PartialEq)]
+struct Head {
+    len: usize,
+    /// Where the size of everything before the filling is.
+    size: usize,
+}
+
+const HEAD: Head = Head { len: 20, size: 12 };
+/// Two empty words more.
+const HEAD_GH3: Head = Head { len: 28, size: 20 };
+
+fn head(d: &[u8]) -> Option<Head> {
+    match u32_at(d, 16)? {
+        GUN | THAW => Some(HEAD),
+        0 if u32_at(d, 24)? == GUITAR_HERO && u32_at(d, 12)? == 0 => Some(HEAD_GH3),
+        _ => None,
+    }
+}
 /// Saves nest their values seven deep at most.
 const MAX_DEPTH: u8 = 32;
 
@@ -27,13 +48,14 @@ fn id(name: &str) -> u32 {
 
 /// The size of everything before the filling.
 fn used(d: &[u8]) -> Option<usize> {
-    let n = u32_at(d, 12)? as usize;
-    let list = HEAD.checked_add(u32_at(d, 8)? as usize)?;
-    (list <= n && n <= d.len() && u32_at(d, 4)? == crc(&[&d[HEAD..list]])).then_some(n)
+    let head = head(d)?;
+    let n = u32_at(d, head.size)? as usize;
+    let list = head.len.checked_add(u32_at(d, 8)? as usize)?;
+    (list <= n && n <= d.len() && u32_at(d, 4)? == crc(&[&d[head.len..list]])).then_some(n)
 }
 
 pub fn looks(d: &[u8]) -> bool {
-    matches!(u32_at(d, 16), Some(GUN | THAW)) && used(d).is_some()
+    used(d).is_some()
 }
 
 /// Copies a list of values, either widening every whole number or packing it again.
@@ -45,11 +67,13 @@ struct Copy<'a> {
     /// The names down to the value being read, and where each widened number went.
     path: Vec<u32>,
     found: Vec<(Vec<u32>, usize)>,
+    /// The same for each text.
+    texts: Vec<(Vec<u32>, usize)>,
 }
 
 impl<'a> Copy<'a> {
-    fn new(d: &'a [u8], widen: bool) -> Self {
-        Copy { d, at: HEAD, out: d[..HEAD.min(d.len())].to_vec(), widen, path: vec![], found: vec![] }
+    fn new(d: &'a [u8], head: Head, widen: bool) -> Self {
+        Copy { d, at: head.len, out: d[..head.len.min(d.len())].to_vec(), widen, path: vec![], found: vec![], texts: vec![] }
     }
 
     fn take(&mut self, n: usize) -> Option<&'a [u8]> {
@@ -92,6 +116,9 @@ impl<'a> Copy<'a> {
             } else {
                 self.out.push(tag);
                 self.out.extend(name);
+                if kind == 3 {
+                    self.texts.push((self.path.clone(), self.out.len()));
+                }
                 self.value(kind, depth)?;
             }
             self.path.pop();
@@ -161,20 +188,20 @@ fn smallest(n: i32) -> u8 {
     }
 }
 
-/// Every number and where it is.
+/// Every number, or every text, and where it is.
 type Found = Vec<(Vec<u32>, usize)>;
 
 /// The save with its numbers widened.
-fn widen(d: &[u8]) -> Option<(Vec<u8>, Found)> {
-    let n = used(d)?;
-    let mut c = Copy::new(&d[..n], true);
+fn widen(d: &[u8]) -> Option<(Vec<u8>, Found, Found)> {
+    let (n, head) = (used(d)?, head(d)?);
+    let mut c = Copy::new(&d[..n], head, true);
     c.list(MAX_DEPTH)?;
-    if c.at != HEAD + u32_at(d, 8)? as usize {
+    if c.at != head.len + u32_at(d, 8)? as usize {
         return None;
     }
     c.found.clear();
     c.list(MAX_DEPTH)?;
-    (c.at == n).then_some((c.out, c.found))
+    (c.at == n).then_some((c.out, c.found, c.texts))
 }
 
 /// The save with these widened numbers packed again: the original bytes when nothing changed.
@@ -182,8 +209,9 @@ fn put_back(original: &[u8], wide: &[u8]) -> Vec<u8> {
     if widen(original).is_some_and(|w| w.0 == wide) {
         return original.to_vec();
     }
-    let mut c = Copy::new(wide, false);
-    if wide.len() < HEAD || c.list(MAX_DEPTH).is_none() {
+    let Some(head) = head(original) else { return vec![] };
+    let mut c = Copy::new(wide, head, false);
+    if wide.len() < head.len || c.list(MAX_DEPTH).is_none() {
         return vec![];
     }
     let list = c.out.len();
@@ -192,9 +220,9 @@ fn put_back(original: &[u8], wide: &[u8]) -> Vec<u8> {
     }
     let mut out = c.out;
     let n = out.len();
-    out[8..12].copy_from_slice(&((list - HEAD) as u32).to_le_bytes());
-    out[12..16].copy_from_slice(&(n as u32).to_le_bytes());
-    let sum = crc(&[&out[HEAD..list]]);
+    out[8..12].copy_from_slice(&((list - head.len) as u32).to_le_bytes());
+    out[head.size..head.size + 4].copy_from_slice(&(n as u32).to_le_bytes());
+    let sum = crc(&[&out[head.len..list]]);
     out[4..8].copy_from_slice(&sum.to_le_bytes());
     let sum = crc(&[&[0; 4], &out[4..]]);
     out[..4].copy_from_slice(&sum.to_le_bytes());
@@ -207,20 +235,26 @@ fn put_back(original: &[u8], wide: &[u8]) -> Vec<u8> {
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
-        return Err("not a Gun or Tony Hawk's American Wasteland save".into());
+        return Err("not a Gun, Tony Hawk's American Wasteland or Guitar Hero III save".into());
     }
     if used(d).and_then(|n| Some(u32_at(d, 0)? == crc(&[&[0; 4], &d[4..n]]))) != Some(true) {
         return Err("the save is damaged: its checksum doesn't match".into());
     }
-    let (wide, found) = widen(d).ok_or("the save's values could not be read")?;
+    let (wide, found, texts) = widen(d).ok_or("the save's values could not be read")?;
     let at = |path: &[&str]| {
         let path: Vec<u32> = path.iter().map(|x| id(x)).collect();
         found.iter().find(|f| f.0 == path).map(|f| f.1)
     };
     let mut b = Builder::new(&wide);
-    let gun = u32_at(d, 16) == Some(GUN);
-    if gun {
+    let kind = match u32_at(d, 16) {
+        Some(GUN) => KIND,
+        Some(THAW) => KIND_THAW,
+        _ => KIND_GH3,
+    };
+    if kind == KIND {
         cole(&mut b, &wide, &found, at);
+    } else if kind == KIND_GH3 {
+        guitar_hero(&mut b, &wide, &found, &texts);
     } else if let Some(cash) = at(&["globalinfo", "career", "cashmoney"]) {
         b.ranged(&["Career", "Cash"], cash, Kind::I32, 0, 9_999_999);
         if let Some(days) = at(&["globalinfo", "career", "dayspassed"]) {
@@ -231,7 +265,62 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         return Err("the save has no career in it yet".into());
     }
     b.inside(d, put_back);
-    Ok(b.finish(if gun { KIND } else { KIND_THAW }, Checksum::None))
+    let doc = b.finish(kind, Checksum::None);
+    Ok(if kind == KIND_GH3 { doc.with_note(crate::i18n::tx("Close the emulator first.")) } else { doc })
+}
+
+/// The songs of the store, and the one the game gives for finishing the career.
+const SONGS: [(&str, &str); 24] = [
+    ("avalancha", "Avalancha"),
+    ("cantbesaved", "Can't Be Saved"),
+    ("closer", "Closer"),
+    ("dontholdback", "Don't Hold Back"),
+    ("downndirty", "Down 'N Dirty"),
+    ("fcpremix", "F.C.P.R.E.M.I.X."),
+    ("generationrock", "Generation Rock"),
+    ("gothatfar", "Go That Far"),
+    ("hierkommtalex", "Hier Kommt Alex"),
+    ("imintheband", "I'm in the Band"),
+    ("impulse", "Impulse"),
+    ("inlove", "In Love"),
+    ("mauvaisgarcon", "Mauvais Garçon"),
+    ("metalheavylady", "Metal Heavy Lady"),
+    ("minuscelsius", "Minus Celsius"),
+    ("mycurse", "My Curse"),
+    ("nothingformehere", "Nothing for Me Here"),
+    ("prayeroftherefugee", "Prayer of the Refugee"),
+    ("radiosong", "Radio Song"),
+    ("ruby", "Ruby"),
+    ("shebangsadrum", "She Bangs the Drums"),
+    ("takethislife", "Take This Life"),
+    ("thewayitends", "The Way It Ends"),
+    ("thrufireandflames", "Through the Fire and Flames"),
+];
+
+/// Guitar Hero III keeps everything in one group whose name is unknown.
+const PROGRESS: u32 = 0x5169_1862;
+
+fn guitar_hero(b: &mut Builder, wide: &[u8], found: &Found, texts: &Found) {
+    let number = |path: [u32; 3]| found.iter().find(|f| f.0 == path).map(|f| f.1);
+    for (key, title) in SONGS {
+        if let Some(at) = number([PROGRESS, id(key), id("unlocked")]) {
+            b.pick(&["Bonus songs", title, "Owned"], at, Kind::U32, &[("No".into(), 0), ("Yes".into(), 1)]);
+        }
+    }
+    let mut seen = vec![];
+    for (path, at) in texts {
+        // No card holds this many bands.
+        if seen.len() == 64 {
+            break;
+        }
+        let [PROGRESS, band, name] = path[..] else { continue };
+        let Some(cash) = number([PROGRESS, band, id("cash")]).filter(|_| name == id("name")) else { continue };
+        let text: String = wide[*at..].iter().take_while(|c| **c != 0).map(|c| char::from(*c)).collect();
+        if !text.is_empty() {
+            let text = super::fields::unique(&mut seen, &text);
+            b.info(&["Bands", &text], super::fields::read(wide, cash, Kind::I32, false).unwrap_or_default());
+        }
+    }
 }
 
 /// The hero of Gun. What he carries is kept twice: as it was at the last checkpoint and at the start of the mission.
@@ -283,7 +372,7 @@ mod tests {
 
     fn synthetic(version: u32, body: &[Vec<u8>]) -> Vec<u8> {
         let head = [&[0x83, 0x2B][..], b"Player\0", &[0]].concat();
-        let n = (HEAD + head.len() + body.concat().len() + 1) as u32;
+        let n = (20 + head.len() + body.concat().len() + 1) as u32;
         let mut d = [[0; 8].to_vec(), (head.len() as u32).to_le_bytes().to_vec(), n.to_le_bytes().to_vec(), version.to_le_bytes().to_vec(), head.clone(), body.concat(), vec![0]].concat();
         let sum = crc(&[&head]);
         d[4..8].copy_from_slice(&sum.to_le_bytes());
@@ -313,9 +402,34 @@ mod tests {
         assert_eq!(out.len(), d.len());
         let back = parse(&out).unwrap();
         assert_eq!((&back.view["Colton"]["Cash"], &back.view["Skills"]["Health"], &back.view["Ammunition"]["Rifle rounds"]), (&1_000_000.into(), &0.into(), &90.into()));
-        let (wide, found) = widen(&out).unwrap();
+        let (wide, found, _) = widen(&out).unwrap();
         let rifles: Vec<_> = found.iter().filter(|f| f.0.last() == Some(&id("rifle"))).map(|f| u32_at(&wide, f.1)).collect();
         assert_eq!(rifles, [Some(90), Some(90)]);
+    }
+
+    fn guitar_hero_save() -> Vec<u8> {
+        let song = |key: &str, on| list(id(key), &[number(id("unlocked"), on)]);
+        let name = [&[3][..], &id("name").to_le_bytes(), b"Player\0"].concat();
+        let band = list(7, &[number(id("cash"), 13_840), name]);
+        let d = synthetic(0, &[list(PROGRESS, &[song("ruby", 0), band, song("closer", 1)])]);
+        let used = u32_at(&d, 12).unwrap() as usize;
+        let head = [&d[..12], &[0; 8], &(used as u32 + 8).to_le_bytes(), &GUITAR_HERO.to_le_bytes()].concat();
+        let mut d = [&head, &d[20..]].concat();
+        let sum = crc(&[&[0; 4], &d[4..used + 8]]);
+        d[..4].copy_from_slice(&sum.to_le_bytes());
+        d
+    }
+
+    #[test]
+    fn guitar_hero_opens_its_songs() {
+        let d = guitar_hero_save();
+        let mut t = parse(&d).unwrap();
+        assert_eq!((t.kind_name.as_str(), t.to_bytes().unwrap()), (KIND_GH3, d.clone()));
+        assert_eq!((&t.view["Bonus songs"]["Ruby"]["Owned"], &t.view["Bonus songs"]["Closer"]["Owned"], &t.view["Bands"]["Player"]), (&"No".into(), &"Yes".into(), &13_840.into()));
+        t.set("/Bonus songs/Ruby/Owned", Value::from("Yes")).unwrap();
+        let out = t.to_bytes().unwrap();
+        assert_eq!((out.len(), &parse(&out).unwrap().view["Bonus songs"]["Ruby"]["Owned"]), (d.len(), &"Yes".into()));
+        crate::edit_fuzz::edits_hold("gh3", &d, 20);
     }
 
     #[test]

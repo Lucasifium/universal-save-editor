@@ -1,0 +1,6 @@
+!kind|Metropolis Street Racer save
+!size|8800
+!text|30|MSR
+!is|280|0484000005000000
+Kudos|30c|f32|-
+Chapters unlocked|320|u32|0..24

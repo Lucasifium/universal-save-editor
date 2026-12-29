@@ -201,6 +201,13 @@ fn veronica_sum(d: &[u8]) -> u32 {
     d[..VERONICA_SIZE - 4].iter().map(|b| u32::from(*b)).sum()
 }
 
+/// Where the Dreamcast game keeps the same data, behind the header and the icon.
+const VERONICA_DC_AT: usize = 0x800;
+
+fn veronica_dreamcast(d: &[u8]) -> bool {
+    d.len() == 0x1200 && ["RECV", "BIO_"].iter().any(|t| d.starts_with(t.as_bytes())) && has(d, 6, b"_GAMEDATA") && d[VERONICA_DC_AT] == 10
+}
+
 /// How long a TimeSplitters save and one profile in it are.
 struct Splitters {
     size: usize,
@@ -237,6 +244,7 @@ pub fn slots(key: &str, d: &[u8]) -> Vec<(String, usize)> {
         }
         "hulk" => one(d.len() == HULK_SIZE && d[..4] == HULK_VERSION && blocks_good(d)),
         "cttr" => one(d.len() == TAG_TEAM_SIZE && blocks_good(d)),
+        "cvx" if veronica_dreamcast(d) => vec![("Value".to_string(), VERONICA_DC_AT)],
         "cvx" => one(d.len() == VERONICA_SIZE && d.starts_with(&[10, 0, 0, 0]) && veronica_sum(d) > 10 && has(d, VERONICA_SIZE - 4, &veronica_sum(d).to_le_bytes())),
         "ts2" | "tsfp" => match splitters(key) {
             // Up to four profiles, their names in front.
@@ -343,7 +351,8 @@ pub fn seal_of(key: &str) -> Option<Checksum> {
                 put(c, at, &sum);
             }
         }),
-        "cvx" => Checksum::Touched(|d, _| {
+        // The Dreamcast's own check of the file is made again when it is closed.
+        "cvx" => Checksum::Touched(|d, _| if !veronica_dreamcast(d) {
             let sum = veronica_sum(d);
             put(d, VERONICA_SIZE - 4, &sum.to_le_bytes());
         }),

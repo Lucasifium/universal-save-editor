@@ -538,7 +538,7 @@ pub fn detect(kind: &str, root: &Value) -> Option<Game> {
         "Sekiro character" => Game::Sekiro,
         "Terraria player" => Game::Terraria,
         "Terraria world" => Game::TerrariaWorld,
-        k if k.starts_with("Pok\u{00E9}mon") && ![crate::fmt::classics::PTCG, crate::fmt::classics::more::SNAP, crate::fmt::pokemon_gc::COLOSSEUM, crate::fmt::pokemon_gc::XD, crate::fmt::pokemon_stadium::KIND_1, crate::fmt::pokemon_stadium::KIND_2, crate::fmt::pokemon_quest::KIND, "Pok\u{00E9}mon Shuffle save"].contains(&k) => Game::Pokemon,
+        k if k.starts_with("Pok\u{00E9}mon") && ![crate::fmt::classics::PTCG, crate::fmt::classics::more::SNAP, crate::fmt::pokemon_gc::COLOSSEUM, crate::fmt::pokemon_gc::XD, crate::fmt::pokemon_stadium::KIND_1, crate::fmt::pokemon_stadium::KIND_2, crate::fmt::pokemon_quest::KIND, "Pok\u{00E9}mon Shuffle save", crate::fmt::pokemon_ranger::KIND].contains(&k) => Game::Pokemon,
         crate::fmt::essentials::KIND if crate::fmt::essentials::is_infinite_fusion(root) => Game::InfiniteFusion,
         crate::fmt::essentials::KIND | crate::fmt::essentials_classic::KIND => Game::Essentials,
         "Fallout 1 save" | "Fallout 2 save" => Game::Fallout12,

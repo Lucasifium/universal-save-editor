@@ -366,6 +366,8 @@ pub enum Layer {
     Payday2 { plain: Arc<Vec<u8>> },
     /// Hyper Light Drifter: hex header, then base64 of a JSON text with a trailing NUL.
     HyperLightDrifter { head: Arc<Vec<u8>>, json: Arc<Vec<u8>> },
+    /// 99Vidas: base64 of JSON with 44 taken off every character. The file as it was read.
+    NinetyNineVidas(Arc<Vec<u8>>),
     /// Don't Starve: `KLEI     1D`, base64, a 16-byte header and a zlib stream of Lua text.
     DontStarve,
     /// Geometry Dash `.dat`: XOR 11, URL-safe base64, gzip; the original file is kept for its gzip header.
@@ -704,6 +706,7 @@ impl Layer {
             Layer::Wwz { .. } => "World War Z save encryption".into(),
             Layer::Payday2 { .. } => "PAYDAY 2 save encryption and blocks".into(),
             Layer::HyperLightDrifter { .. } => "Hyper Light Drifter header and base64".into(),
+            Layer::NinetyNineVidas(_) => "99Vidas scrambled text".into(),
             Layer::DontStarve => "Don't Starve save (base64, zlib)".into(),
             Layer::GeometryDash { .. } => "Geometry Dash save (XOR, base64, gzip)".into(),
             Layer::CrossCode { .. } => "CrossCode save encryption".into(),
@@ -1861,6 +1864,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::Wwz { seed } => fmt::wwz::pack(*seed, &data)?,
         Layer::Payday2 { plain } => fmt::payday2::pack(plain, &data)?,
         Layer::HyperLightDrifter { head, json } => fmt::hld::pack(head, json, &data),
+        Layer::NinetyNineVidas(original) => fmt::ninety_nine_vidas::pack(original, &data)?,
         Layer::DontStarve => fmt::dontstarve::pack(&data),
         Layer::GeometryDash { original } => fmt::geometrydash::pack(&data, original)?,
         Layer::CrossCode { original } => fmt::crosscode::pack(&data, original)?,
@@ -3174,6 +3178,9 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     }
     if let Some((head, json)) = fmt::hld::open(data) {
         return Some((Layer::HyperLightDrifter { head: Arc::new(head), json: Arc::new(json.clone()) }, json));
+    }
+    if let Some(json) = fmt::ninety_nine_vidas::open(data) {
+        return Some((Layer::NinetyNineVidas(Arc::new(data.to_vec())), json));
     }
     if let Some((plain, json)) = fmt::payday2::open(data) {
         return Some((Layer::Payday2 { plain: Arc::new(plain) }, json));

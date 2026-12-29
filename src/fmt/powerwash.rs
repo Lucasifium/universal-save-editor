@@ -49,7 +49,7 @@ pub fn looks(d: &[u8]) -> bool {
 
 pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     let plain = unpack(d)?;
-    let whole = rmpv::decode::read_value(&mut &plain[..]).ok()?;
+    let whole = super::msgpack::read(&mut &plain[..]).ok()?;
     let career = whole.as_array()?.get(1)?.as_array()?.first()?.as_array()?;
     let [M::Integer(_), M::Integer(stars), M::F32(money), M::Map(jobs), ..] = &career[..] else { return None };
     if whole[0].as_i64().is_none() || !(0.0..=1e7).contains(money) {

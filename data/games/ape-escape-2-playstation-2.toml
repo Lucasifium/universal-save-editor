@@ -1,0 +1,59 @@
+name = "Ape Escape 2 (PlayStation 2)"
+tab = "Collection"
+accent = [220, 150, 40]
+kind = "Ape Escape 2 save"
+markers = ["/General/Coins", "/Comics"]
+subtitle = "The memory card file of an emulator, or one save taken from it."
+tiles = [
+    ["Coins", "/General/Coins"],
+]
+
+[[sections]]
+title = "General"
+rows = [
+    ["Lives", "/General/Lives"],
+    ["Cookies", "/General/Cookies"],
+    ["Coins", "/General/Coins"],
+]
+
+[[tables]]
+title = "Comics"
+path = "/Comics"
+name = []
+cols = [["Unlocked", ""]]
+
+[[tables]]
+title = "Soundtracks"
+path = "/Soundtracks"
+name = []
+cols = [["Unlocked", ""]]
+
+[[tables]]
+title = "Movies"
+path = "/Movies"
+name = []
+cols = [["Unlocked", ""]]
+
+[[tables]]
+title = "Concept art"
+path = "/Concept art"
+name = []
+cols = [["Unlocked", ""]]
+
+[[tables]]
+title = "Secret photos"
+path = "/Secret photos"
+name = []
+cols = [["Unlocked", ""]]
+
+[[tables]]
+title = "Enemy photos"
+path = "/Enemy photos"
+name = []
+cols = [["Unlocked", ""]]
+
+[[tables]]
+title = "Stage photos"
+path = "/Stage photos"
+name = []
+cols = [["Unlocked", ""]]

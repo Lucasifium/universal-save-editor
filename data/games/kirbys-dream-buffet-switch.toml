@@ -1,0 +1,28 @@
+name = "Kirby's Dream Buffet (Switch)"
+tab = "Kirby"
+accent = [220, 110, 160]
+kind = "Kirby's Dream Buffet save"
+markers = []
+subtitle = "A Switch save from an emulator or a dump (file). You can change reward points, costumes, colors and character treats."
+
+[[sections]]
+title = "Rewards"
+rows = [["Reward points", "/Kirby/Reward points"]]
+
+[[tables]]
+title = "Costumes"
+path = "/Costumes"
+name = []
+cols = [["Unlocked", "/Unlocked"]]
+
+[[tables]]
+title = "Colors"
+path = "/Colors"
+name = []
+cols = [["Unlocked", "/Unlocked"]]
+
+[[tables]]
+title = "Character Treats"
+path = "/Character Treats"
+name = []
+cols = [["Unlocked", "/Unlocked"]]
