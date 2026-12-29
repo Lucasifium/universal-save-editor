@@ -1,4 +1,4 @@
-!kind|Dragon Quest IV save
+!kind|Dragon Quest IV (NES) save
 !size|2000
 !slots|2f0|2|2ef
 !le|7|u8|99|1e|8
