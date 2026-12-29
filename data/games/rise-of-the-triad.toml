@@ -1,0 +1,22 @@
+name = "Rise of the Triad: Dark War"
+tab = "Game"
+accent = [170, 50, 50]
+kind = "Rise of the Triad save"
+markers = ["/Player/Ankhs"]
+subtitle = '''Close the game first.'''
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Lives", "/Player/Lives"],
+    ["Health", "/Player/Health"],
+    ["Ankhs", "/Player/Ankhs"],
+]
+
+[[sections]]
+title = "Game"
+rows = [
+    ["Save name", "/Game/Save name"],
+    ["Difficulty", "/Game/Difficulty"],
+    ["Score", "/Game/Score"],
+]

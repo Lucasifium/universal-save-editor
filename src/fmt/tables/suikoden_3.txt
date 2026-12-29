@@ -1,0 +1,24 @@
+!kind|Suikoden III save
+!size|d010
+!negsum|u32|u32|0|d010|0
+!is|4|66000000
+!is|378c|4801
+!is|4420|4901
+!is|4768|4a01
+!is|4d6c|4b01
+Party>Potch|3210|u32|0..999999
+%Characters|33ac|8c|Hugo=0|Chris=1|Geddoe=2|Lucia=3|Fred=4|Rico=5|Viki=6|Fubar=7|Sgt. Joe=8|Lulu=9|Aila=10|Roland=11|Lilly=12|Reed=13|Samus=14|Ace=15|Leo=16|Beecham=17|Percival=18|Borus=19|Queen=20|Jacques=21|Joker=22|Duke=23|Gau=24|Elaine=25|Nicolas=26|Thomas=27|Cecile=28|Futch=29|Bright=30|Dupa=31|Shiba=32|Bazba=33|Sasarai=34|Franz=35|Ruby=36|Ayame=37|Salome=38|Watari=39|Melville=40|Alanis=41|Wilder=42|Rhett=43|Nash=44|Belle=45|Mel=46|Koroku=47|Juan=48|Guillaume=49|Piccolo=50|Mua=51|Yuiri=52|Yumi=53|Jimba=54|Gadget Z=55|Luc=56|Yuber=57|Sarah=58|Nei=59|Toppo=60|Shaban=61|Hallec=62|Kenji=63|Twaikin=64|Augustine=65|Landis=66|Sanaey=67|Sharon=68|Viki 2=69|Edge=70|Wan Fu=71|Estella=72|Rody=73|Emily=74
+Level|40|u32|1..99
+Experience|0|u32|0..999
+Skill points|4|u32|0..9999
+HP|30|u16|0..999
+Max HP|32|u16|1..999
+%
+%Stats|33ac|8c|Hugo=0|Chris=1|Geddoe=2|Lucia=3|Fred=4|Rico=5|Viki=6|Fubar=7|Sgt. Joe=8|Lulu=9|Aila=10|Roland=11|Lilly=12|Reed=13|Samus=14|Ace=15|Leo=16|Beecham=17|Percival=18|Borus=19|Queen=20|Jacques=21|Joker=22|Duke=23|Gau=24|Elaine=25|Nicolas=26|Thomas=27|Cecile=28|Futch=29|Bright=30|Dupa=31|Shiba=32|Bazba=33|Sasarai=34|Franz=35|Ruby=36|Ayame=37|Salome=38|Watari=39|Melville=40|Alanis=41|Wilder=42|Rhett=43|Nash=44|Belle=45|Mel=46|Koroku=47|Juan=48|Guillaume=49|Piccolo=50|Mua=51|Yuiri=52|Yumi=53|Jimba=54|Gadget Z=55|Luc=56|Yuber=57|Sarah=58|Nei=59|Toppo=60|Shaban=61|Hallec=62|Kenji=63|Twaikin=64|Augustine=65|Landis=66|Sanaey=67|Sharon=68|Viki 2=69|Edge=70|Wan Fu=71|Estella=72|Rody=73|Emily=74
+Power|20|u16|0..255
+Skill|22|u16|0..255
+Magic|24|u16|0..255
+Repel|26|u16|0..255
+Speed|2c|u16|0..255
+Luck|2e|u16|0..255
+%

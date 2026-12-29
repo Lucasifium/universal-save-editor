@@ -1,0 +1,19 @@
+name = "Front Mission 4 (PlayStation 2)"
+tab = "Pilots"
+accent = [90, 110, 70]
+kind = "Front Mission 4 save"
+markers = ["/Funds/Durandal", "/Pilots/Elsa"]
+subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change funds and experience points of every pilot."
+
+[[sections]]
+title = "Funds"
+rows = [
+    ["Durandal's funds", "/Funds/Durandal"],
+    ["Darril's funds", "/Funds/Darril"],
+]
+
+[[tables]]
+title = "Pilots"
+path = "/Pilots"
+name = []
+cols = [["EP", "/EP"]]

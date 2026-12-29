@@ -1,0 +1,33 @@
+!kind|Dead to Rights save
+!size|14040
+!big
+!text|0|GDR
+!text|5890|dtrsav01
+!sum|u32|u8|5888|14040|5884
+Chapters>Slot 1|58cc|u32|0..15
+Movies>Slot 1>Trailer|58d0|w0|
+Movies>Slot 1>Title Sequence|58d4|w0|
+Movies>Slot 1>Last Call|58d8|w0|
+Movies>Slot 1>Catching Blatz|58dc|w0|
+Movies>Slot 1>Old Sparky|58e0|w0|
+Movies>Slot 1>On The Loose|58e4|w0|
+Movies>Slot 1>A Late Goodbye|58e8|w0|
+Movies>Slot 1>Call To Eve|58ec|w0|
+Movies>Slot 1>Rooftop Escape|58f0|w0|
+Movies>Slot 1>Meeting Fohook|58f4|w0|
+Movies>Slot 1>The Revelation|58f8|w0|
+Movies>Slot 1>Meeting The Mayor|58fc|w0|
+Movies>Slot 1>Dick's Locker|5900|w0|
+Movies>Slot 1>The Hand-off|5904|w0|
+Movies>Slot 1>The Last Straw|5908|w0|
+Movies>Slot 1>Enter The Twins|590c|w0|
+Movies>Slot 1>Chasing The Plane|5910|w0|
+Movies>Slot 1>Waterman's Deal|5914|w0|
+Movies>Slot 1>The End|5918|w0|
+Minigames>Slot 1>Lockpicking|591c|w0|
+Minigames>Slot 1>Hildy Dancing|5920|w0|
+Minigames>Slot 1>Speedbag|5924|w0|
+Minigames>Slot 1>Weightlifting|5928|w0|
+Minigames>Slot 1>Arm Wrestling|592c|w0|
+Minigames>Slot 1>Bomb Disarming|5930|w0|
+Minigames>Slot 1>Drowning|5934|w0|

@@ -1,0 +1,25 @@
+name = "Curse of the Catacombs"
+tab = "Game"
+accent = [110, 80, 160]
+kind = "Curse of the Catacombs save"
+markers = ["/Game/Bolts", "/Keys"]
+subtitle = '''Close the game first.'''
+
+[[sections]]
+title = "Game"
+rows = [
+    ["Health", "/Game/Health"],
+    ["Bolts", "/Game/Bolts"],
+    ["Nukes", "/Game/Nukes"],
+    ["Potions", "/Game/Potions"],
+    ["Level", "/Game/Level"],
+]
+
+[[sections]]
+title = "Keys"
+rows = [
+    ["Red", "/Keys/Red"],
+    ["Yellow", "/Keys/Yellow"],
+    ["Green", "/Keys/Green"],
+    ["Blue", "/Keys/Blue"],
+]

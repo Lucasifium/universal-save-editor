@@ -1,0 +1,28 @@
+name = "Lands of Lore: The Throne of Chaos"
+tab = "Party"
+accent = [80, 120, 90]
+kind = "Lands of Lore save"
+markers = ["/Characters", "/Skills"]
+subtitle = '''Close the game first.'''
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+cols = [
+    ["Hit points", "/Hit points"],
+    ["Max hit points", "/Max hit points"],
+    ["Magic", "/Magic"],
+    ["Max magic", "/Max magic"],
+]
+
+[[tables]]
+title = "Skills"
+path = "/Skills"
+cols = [
+    ["Fighter level", "/Fighter level"],
+    ["Fighter experience", "/Fighter experience"],
+    ["Rogue level", "/Rogue level"],
+    ["Rogue experience", "/Rogue experience"],
+    ["Mage level", "/Mage level"],
+    ["Mage experience", "/Mage experience"],
+]

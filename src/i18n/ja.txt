@@ -72906,6 +72906,204 @@ Sorun
 Admin
 = 管理者
 
+Game screen: potch, party SP, level and experience of every character, HP, and skill ranks
+= ゲーム画面：ポッチ、パーティーSP、全キャラクターのレベルと経験値、HP、スキルランク
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change potch, party SP, level and experience of every character, HP, and skill ranks.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：ポッチ、パーティーSP、全キャラクターのレベルと経験値、HP、スキルランク。
+
+MP 1
+= MP 1
+
+MP 2
+= MP 2
+
+MP 3
+= MP 3
+
+MP 4
+= MP 4
+
+Max MP 1
+= 最大MP 1
+
+Max MP 2
+= 最大MP 2
+
+Max MP 3
+= 最大MP 3
+
+Max MP 4
+= 最大MP 4
+
+Party SP
+= パーティーSP
+
+Skill ranks
+= スキルランク
+
+Game screen: potch, skill points, experience of every character, stats, rune levels, and items in the bag
+= ゲーム画面：ポッチ、スキルポイント、全キャラクターの経験値、能力値、紋章レベル、持ち物の数
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change potch, skill points, experience of every character, stats, rune levels, and items in the bag.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：ポッチ、スキルポイント、全キャラクターの経験値、能力値、紋章レベル、持ち物の数。
+
+Game screen: Gald, level and experience of every character, HP and TP, and items
+= ゲーム画面：ガルド、全キャラクターのレベルと経験値、HPとTP、アイテム
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change Gald, level and experience of every character, HP and TP, and items.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：ガルド、全キャラクターのレベルと経験値、HPとTP、アイテム。
+
+Game screen: gold, items, ammunition, and gifts
+= ゲーム画面：ゴールド、アイテム、弾薬と矢、贈り物
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change gold, items, ammunition, and gifts.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：ゴールド、アイテム、弾薬と矢、贈り物。
+
+Game screen: funds and experience points of every pilot
+= ゲーム画面：資金、全パイロットの経験値
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change funds and experience points of every pilot.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：資金、全パイロットの経験値。
+
+Darril's funds
+= ダリルの資金
+
+Durandal's funds
+= デュランダルの資金
+
+Game screen: chapters, movies, and minigames
+= ゲーム画面：チャプター、ムービー、ミニゲーム
+
+A PlayStation 2 save, on a memory card or exported as a single file, or a GameCube save (.gci). You can change chapters, movies, and minigames.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）、またはゲームキューブのセーブデータ（.gci）。変更できる項目：チャプター、ムービー、ミニゲーム。
+
+Minigames
+= ミニゲーム
+
+Game screen: duel locations and wins and losses
+= ゲーム画面：決闘の場所、勝敗数
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change duel locations and wins and losses.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：決闘の場所、勝敗数。
+
+Locations
+= 場所
+
+Game screen: money, unlocked fighters, and stages
+= ゲーム画面：お金、使用できるファイター、ステージ
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change money, unlocked fighters, and stages.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：お金、使用できるファイター、ステージ。
+
+Game screen: Zenny, HP, and buster upgrades
+= ゲーム画面：ゼニー、HP、バスターの強化
+
+A Game Boy Advance save from an emulator or a cartridge. You can change Zenny, HP, and buster upgrades.
+= ゲームボーイアドバンスのセーブデータ（エミュレーター、またはカートリッジから取り出したもの）。変更できる項目：ゼニー、HP、バスターの強化。
+
+Buster attack
+= バスターアタック
+
+Buster charge
+= バスターチャージ
+
+Buster speed
+= バスターラピッド
+
+Game screen: movies
+= ゲーム画面：ムービー
+
+A GameCube save (.gci). You can change movies.
+= ゲームキューブのセーブデータ（.gci）。変更できる項目：ムービー。
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change movies.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：ムービー。
+
+Game screen: gilda and level and stats of the equipped weapons
+= ゲーム画面：ギルダ、装備中の武器のレベルと性能
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change gilda and level and stats of the equipped weapons.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：ギルダ、装備中の武器のレベルと性能。
+
+Chill
+= 冷気
+
+Cyclone
+= サイクロン
+
+Durable
+= 耐久
+
+Exorcism
+= 退魔
+
+Smash
+= 破壊
+
+Synthesis points
+= 合成ポイント
+
+Game screen: lives and E-Crystals
+= ゲーム画面：残機、Eクリスタル
+
+E-Crystals
+= Eクリスタル
+
+A Nintendo DS save from an emulator or a cartridge. You can change lives and E-Crystals.
+= ニンテンドーDSのセーブデータ（エミュレーター、またはカートリッジから取り出したもの）。変更できる項目：残機、Eクリスタル。
+
+Game screen: gold, casino tokens, stats, and items in the bag
+= ゲーム画面：ゴールド、カジノコイン、能力値、持ち物の数
+
+A Nintendo DS save from an emulator or a cartridge. You can change gold, casino tokens, stats, and items in the bag.
+= ニンテンドーDSのセーブデータ（エミュレーター、またはカートリッジから取り出したもの）。変更できる項目：ゴールド、カジノコイン、能力値、持ち物の数。
+
+Game screen: gil and stats
+= ゲーム画面：ギル、能力値
+
+A Game Boy Advance save from an emulator or a cartridge. You can change gil and stats.
+= ゲームボーイアドバンスのセーブデータ（エミュレーター、またはカートリッジから取り出したもの）。変更できる項目：ギル、能力値。
+
+Game screen: gil and HP and MP
+= ゲーム画面：ギル、HPとMP
+
+A Game Boy Advance save from an emulator or a cartridge. You can change gil and HP and MP.
+= ゲームボーイアドバンスのセーブデータ（エミュレーター、またはカートリッジから取り出したもの）。変更できる項目：ギル、HPとMP。
+
+Game screen: gold, lumber, and rucksack size
+= ゲーム画面：ゴールド、木材、リュックの大きさ
+
+A Game Boy Advance save from an emulator or a cartridge. You can change gold, lumber, and rucksack size.
+= ゲームボーイアドバンスのセーブデータ（エミュレーター、またはカートリッジから取り出したもの）。変更できる項目：ゴールド、木材、リュックの大きさ。
+
+Rucksack slots
+= リュックの枠
+
+Game screen: Zenny and Force Metal energy
+= ゲーム画面：ゼニー、フォースメタルエナジー
+
+A PlayStation 2 save, on a memory card or exported as a single file, or a GameCube save (.gci). You can change Zenny and Force Metal energy.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）、またはゲームキューブのセーブデータ（.gci）。変更できる項目：ゼニー、フォースメタルエナジー。
+
+Force Metal energy
+= フォースメタルエナジー
+
+Repel
+= 見切り
+
+Game screen: potch, level and experience of every character, skill points, and stats
+= ゲーム画面：ポッチ、全キャラクターのレベルと経験値、スキルポイント、能力値
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change potch, level and experience of every character, skill points, and stats.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：ポッチ、全キャラクターのレベルと経験値、スキルポイント、能力値。
+
+A Dreamcast save, exported from a memory card as a .vms or .dci file. You can change money, tokens, moves and capsule toys.
+= ドリームキャストのセーブデータ（メモリーカードから .vms か .dci で書き出したファイル）。変更できる項目：所持金、トークン、技、ガチャガチャ。
+
+A save copied off a Dreamcast memory card (VMU): VMU tools and save sites keep each one as a .vms or a .dci file
+= ドリームキャストのメモリーカード（ビジュアルメモリ）からコピーしたセーブデータ。ビジュアルメモリ用ツールやセーブデータサイトでは .vms か .dci のファイルになっています
+
 antonball_save_data.sav from %LOCALAPPDATA%\Antonball_Deluxe. The coins you have to spend. Close the game first.
 = %LOCALAPPDATA%\Antonball_Deluxeの antonball_save_data.sav。使えるコイン。先にゲームを終了してください。
 
@@ -73071,6 +73269,101 @@ Ima
 Gold nuggets collected
 = 集めた金塊
 
+<save>.vms or .dci
+= <save>.vms または .dci
+
+Final Fantasy: Slot 1
+= Final Fantasy: スロット 1
+
+Final Fantasy: Slot 1: characters
+= Final Fantasy: スロット 1: キャラクター
+
+Final Fantasy: Slot 2
+= Final Fantasy: スロット 2
+
+Final Fantasy: Slot 2: characters
+= Final Fantasy: スロット 2: キャラクター
+
+Final Fantasy: Slot 3
+= Final Fantasy: スロット 3
+
+Final Fantasy: Slot 3: characters
+= Final Fantasy: スロット 3: キャラクター
+
+Final Fantasy II: Slot 1
+= Final Fantasy II: スロット 1
+
+Final Fantasy II: Slot 1: characters
+= Final Fantasy II: スロット 1: キャラクター
+
+Final Fantasy II: Slot 2
+= Final Fantasy II: スロット 2
+
+Final Fantasy II: Slot 2: characters
+= Final Fantasy II: スロット 2: キャラクター
+
+Final Fantasy II: Slot 3
+= Final Fantasy II: スロット 3
+
+Final Fantasy II: Slot 3: characters
+= Final Fantasy II: スロット 3: キャラクター
+
+Slot 1: Hand moves
+= スロット 1: 手技
+
+Slot 1: Leg moves
+= スロット 1: 足技
+
+Slot 1: Throws
+= スロット 1: 投げ技
+
+Slot 1: Capsule toys
+= スロット 1: ガチャガチャ
+
+Slot 2: Hand moves
+= スロット 2: 手技
+
+Slot 2: Leg moves
+= スロット 2: 足技
+
+Slot 2: Throws
+= スロット 2: 投げ技
+
+Slot 2: Capsule toys
+= スロット 2: ガチャガチャ
+
+Slot 3: Hand moves
+= スロット 3: 手技
+
+Slot 3: Leg moves
+= スロット 3: 足技
+
+Slot 3: Throws
+= スロット 3: 投げ技
+
+Slot 3: Capsule toys
+= スロット 3: ガチャガチャ
+
+Slot 4: Hand moves
+= スロット 4: 手技
+
+Slot 4: Leg moves
+= スロット 4: 足技
+
+Slot 4: Throws
+= スロット 4: 投げ技
+
+Slot 4: Capsule toys
+= スロット 4: ガチャガチャ
+
+Slot 4: characters
+= スロット 4: キャラクター
+
+Slot 4: items
+= スロット 4: アイテム
+
+the save folder on a PlayStation 2 card, or <game>.gci
+= PlayStation 2メモリーカード内のセーブフォルダー、または<game>.gci
 Story_Slot files from %LOCALAPPDATA%\BloodstainedRotN\Saved\SaveGames. Money, health and magic, shards, and everything in the bag. Close the game first.
 = %LOCALAPPDATA%\BloodstainedRotN\Saved\SaveGames の Story_Slot ファイル。所持金、体力と魔力、シャード、バッグの中身すべて。先にゲームを終了してください。
 
@@ -73464,11 +73757,11 @@ Potions and grenades
 PlayerSaveSlot files from %LOCALAPPDATA%\CrashBandicoot4\Saved\SaveGames. Lives and Wumpa Fruit, the skins, and the gems and relics of every level played. Close the game first.
 = %LOCALAPPDATA%\CrashBandicoot4\Saved\SaveGames の PlayerSaveSlot ファイル。残機とウンパフルーツ、スキン、プレイした各レベルのダイヤとレリック。先にゲームを終了してください。
 
-game.sav from steamapps\common\Troubleshooter\Release\bin\saves. The company's money, statements, crafting materials and combat supplies. Close the game first.
-= steamapps\common\Troubleshooter\Release\bin\saves の game.sav。会社の所持金、記録文書、クラフト素材、戦闘用の消耗品。先にゲームを終了してください。
+game.sav from steamapps\common\Troubleshooter\Release\bin\saves. The company's money. Statements, crafting materials and combat supplies are shown. Close the game first.
+= steamapps\common\Troubleshooter\Release\bin\saves の game.sav。会社の所持金。記録文書、クラフト素材、戦闘用の消耗品は表示のみです。先にゲームを終了してください。
 
-Game screen: money, statements, crafting materials, potions and grenades
-= ゲーム画面：所持金、記録文書、クラフト素材、ポーション、グレネード
+Game screen: money, with statements, crafting materials, potions and grenades to look at
+= ゲーム画面：所持金と、表示のみの記録文書、クラフト素材、ポーション、グレネード
 
 40% of the Wumpa Fruit
 = ウンパフルーツ 40%
@@ -73479,8 +73772,8 @@ Game screen: money, statements, crafting materials, potions and grenades
 80% of the Wumpa Fruit
 = ウンパフルーツ 80%
 
-SaveGame files from Documents\My Games\Bates\Saved\SaveGames. The traits of each character, and their relationships to look at. The save numbers the characters and traits instead of naming them. Close the game first.
-= Documents\My Games\Bates\Saved\SaveGames の SaveGame ファイル。各キャラクターの性格と、表示のみの関係。セーブデータではキャラクターと性格が名前ではなく番号で保存されています。先にゲームを終了してください。
+SaveGame files from Documents\My Games\Bates\Saved\SaveGames. Clues and collectibles you have found. The traits and relationships of each character are shown. The save numbers the characters and traits instead of naming them. Close the game first.
+= Documents\My Games\Bates\Saved\SaveGames の SaveGame ファイル。見つけた手がかりと収集品。各キャラクターの性格と関係は表示のみです。セーブデータではキャラクターと性格が名前ではなく番号で保存されています。先にゲームを終了してください。
 
 The .sav files in %LOCALAPPDATA%\O2\Saved\SaveGames. Green and red helidium, the level of weapon modules, skills and health. The other things you carry are shown. Close the game first.
 = %LOCALAPPDATA%\O2\Saved\SaveGames の .sav ファイル。緑と赤のヘリジウム、武器モジュールのレベル、スキル、体力。そのほかの持ち物は表示のみです。先にゲームを終了してください。
@@ -73491,8 +73784,8 @@ Game screen: lives, Wumpa Fruit, the skins, and the gems, relics and tapes of ev
 Game screen: green and red helidium, weapon module upgrades, skills and health
 = ゲーム画面：緑と赤のヘリジウム、武器モジュールの強化、スキル、体力
 
-Game screen: the traits of each character, and their relationships to look at
-= ゲーム画面：各キャラクターの性格と、表示のみの関係
+Game screen: clues and collectibles, with the traits and relationships of each character to look at
+= ゲーム画面：手がかりと収集品、表示のみの各キャラクターの性格と関係
 
 Character 7
 = キャラクター 7
@@ -75443,9 +75736,6 @@ VR
 Midas's Testament
 = Midas's Testament
 
-<save>.vms or .dci
-= <セーブ>.vms または .dci
-
 BASLUS-21503GODHD000 and up inside the save folder
 = セーブフォルダー内のBASLUS-21503GODHD000以降
 
@@ -76310,9 +76600,6 @@ Mixes
 Two-player games
 = 2人用ゲーム
 
-Minigames
-= ミニゲーム
-
 Microgames
 = プチゲーム
 
@@ -76615,6 +76902,90 @@ Game screen: money and items
 
 Game screen: toilet paper and premium coins
 = ゲーム画面：トイレットペーパーとプレミアムコイン
+
+Ankhs
+= アンク
+
+Death ray
+= デスレイ
+
+Fighter level
+= ファイターのレベル
+
+Fire bombs
+= 火炎弾
+
+Light saber
+= ライトセーバー
+
+Mage experience
+= メイジの経験値
+
+Mage level
+= メイジのレベル
+
+Money (hundreds)
+= お金（百単位）
+
+Next extra life at
+= 次の残機追加スコア
+
+Nukes
+= 核爆弾
+
+Plasma rifle
+= プラズマライフル
+
+Rogue experience
+= ローグの経験値
+
+Rogue level
+= ローグのレベル
+
+Troop 1
+= 部隊1
+
+Troop 2
+= 部隊2
+
+Troop 3
+= 部隊3
+
+Troop 4
+= 部隊4
+
+Troop 5
+= 部隊5
+
+Game screen: gold, experience, hit points, mana and attributes
+= ゲーム画面: 金、経験値、ヒットポイント、マナ、能力値
+
+Game screen: health, bolts, nukes, potions and keys
+= ゲーム画面: 体力、ボルト、核爆弾、ポーション、鍵
+
+Game screen: hit points, attributes, levels and experience of the party
+= ゲーム画面: パーティのヒットポイント、能力値、レベル、経験値
+
+Game screen: hit points, magic, skill levels and experience of the party
+= ゲーム画面: パーティのヒットポイント、魔法、スキルレベル、経験値
+
+Game screen: lives, gems and score
+= ゲーム画面: 残機、宝石、スコア
+
+Game screen: lives, health, ankhs, score and difficulty
+= ゲーム画面: 残機、体力、アンク、スコア、難易度
+
+Game screen: minutes left and hit points
+= ゲーム画面: 残り時間とヒットポイント
+
+Game screen: the experience of every unit
+= ゲーム画面: 各ユニットの経験値
+
+Game screen: the money and loan of every company
+= ゲーム画面: 各会社の所持金と借入金
+
+Game screen: the resources of every player, and the experience, skills and armies of every hero
+= ゲーム画面: 各プレイヤーの資源、各ヒーローの経験値、スキル、軍隊
 
 # src/fmt/pc/naruto_storm.rs
 

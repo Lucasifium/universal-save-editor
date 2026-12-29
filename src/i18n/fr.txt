@@ -72902,6 +72902,204 @@ Sorun
 Admin
 = Administrateur
 
+Game screen: potch, party SP, level and experience of every character, HP, and skill ranks
+= Écran de jeu : potch, PC du groupe, niveau et expérience de chaque personnage, PV, rangs de compétence
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change potch, party SP, level and experience of every character, HP, and skill ranks.
+= Une sauvegarde PlayStation 2, sur une carte mémoire ou exportée dans un seul fichier. Modifiable : potch, PC du groupe, niveau et expérience de chaque personnage, PV, rangs de compétence.
+
+MP 1
+= PM 1
+
+MP 2
+= PM 2
+
+MP 3
+= PM 3
+
+MP 4
+= PM 4
+
+Max MP 1
+= PM max. 1
+
+Max MP 2
+= PM max. 2
+
+Max MP 3
+= PM max. 3
+
+Max MP 4
+= PM max. 4
+
+Party SP
+= PC du groupe
+
+Skill ranks
+= Rangs de compétence
+
+Game screen: potch, skill points, experience of every character, stats, rune levels, and items in the bag
+= Écran de jeu : potch, points de compétence, expérience de chaque personnage, caractéristiques, niveaux de rune, objets du sac
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change potch, skill points, experience of every character, stats, rune levels, and items in the bag.
+= Une sauvegarde PlayStation 2, sur une carte mémoire ou exportée dans un seul fichier. Modifiable : potch, points de compétence, expérience de chaque personnage, caractéristiques, niveaux de rune, objets du sac.
+
+Game screen: Gald, level and experience of every character, HP and TP, and items
+= Écran de jeu : Gald, niveau et expérience de chaque personnage, PV et TP, objets
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change Gald, level and experience of every character, HP and TP, and items.
+= Une sauvegarde PlayStation 2, sur une carte mémoire ou exportée dans un seul fichier. Modifiable : Gald, niveau et expérience de chaque personnage, PV et TP, objets.
+
+Game screen: gold, items, ammunition, and gifts
+= Écran de jeu : or, objets, munitions, cadeaux
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change gold, items, ammunition, and gifts.
+= Une sauvegarde PlayStation 2, sur une carte mémoire ou exportée dans un seul fichier. Modifiable : or, objets, munitions, cadeaux.
+
+Game screen: funds and experience points of every pilot
+= Écran de jeu : fonds, points d'expérience de chaque pilote
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change funds and experience points of every pilot.
+= Une sauvegarde PlayStation 2, sur une carte mémoire ou exportée dans un seul fichier. Modifiable : fonds, points d'expérience de chaque pilote.
+
+Darril's funds
+= Fonds de Darril
+
+Durandal's funds
+= Fonds de Durandal
+
+Game screen: chapters, movies, and minigames
+= Écran de jeu : chapitres, vidéos, mini-jeux
+
+A PlayStation 2 save, on a memory card or exported as a single file, or a GameCube save (.gci). You can change chapters, movies, and minigames.
+= Une sauvegarde PlayStation 2, sur une carte mémoire ou exportée dans un seul fichier, ou une sauvegarde GameCube (.gci). Modifiable : chapitres, vidéos, mini-jeux.
+
+Minigames
+= Mini-jeux
+
+Game screen: duel locations and wins and losses
+= Écran de jeu : lieux de duel, victoires et défaites
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change duel locations and wins and losses.
+= Une sauvegarde PlayStation 2, sur une carte mémoire ou exportée dans un seul fichier. Modifiable : lieux de duel, victoires et défaites.
+
+Locations
+= Lieux
+
+Game screen: money, unlocked fighters, and stages
+= Écran de jeu : argent, combattants débloqués, arènes
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change money, unlocked fighters, and stages.
+= Une sauvegarde PlayStation 2, sur une carte mémoire ou exportée dans un seul fichier. Modifiable : argent, combattants débloqués, arènes.
+
+Game screen: Zenny, HP, and buster upgrades
+= Écran de jeu : Zenny, PV, améliorations du buster
+
+A Game Boy Advance save from an emulator or a cartridge. You can change Zenny, HP, and buster upgrades.
+= Une sauvegarde Game Boy Advance venant d'un émulateur ou d'une cartouche. Modifiable : Zenny, PV, améliorations du buster.
+
+Buster attack
+= Attaque du buster
+
+Buster charge
+= Charge du buster
+
+Buster speed
+= Vitesse du buster
+
+Game screen: movies
+= Écran de jeu : vidéos
+
+A GameCube save (.gci). You can change movies.
+= Une sauvegarde GameCube (.gci). Modifiable : vidéos.
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change movies.
+= Une sauvegarde PlayStation 2, sur une carte mémoire ou exportée dans un seul fichier. Modifiable : vidéos.
+
+Game screen: gilda and level and stats of the equipped weapons
+= Écran de jeu : gilda, niveau et caractéristiques des armes équipées
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change gilda and level and stats of the equipped weapons.
+= Une sauvegarde PlayStation 2, sur une carte mémoire ou exportée dans un seul fichier. Modifiable : gilda, niveau et caractéristiques des armes équipées.
+
+Chill
+= Froid
+
+Cyclone
+= Cyclone
+
+Durable
+= Résistance
+
+Exorcism
+= Exorcisme
+
+Smash
+= Fracas
+
+Synthesis points
+= Points de synthèse
+
+Game screen: lives and E-Crystals
+= Écran de jeu : vies, E-Crystals
+
+E-Crystals
+= E-Crystals
+
+A Nintendo DS save from an emulator or a cartridge. You can change lives and E-Crystals.
+= Une sauvegarde Nintendo DS venant d'un émulateur ou d'une cartouche. Modifiable : vies, E-Crystals.
+
+Game screen: gold, casino tokens, stats, and items in the bag
+= Écran de jeu : or, jetons de casino, caractéristiques, objets du sac
+
+A Nintendo DS save from an emulator or a cartridge. You can change gold, casino tokens, stats, and items in the bag.
+= Une sauvegarde Nintendo DS venant d'un émulateur ou d'une cartouche. Modifiable : or, jetons de casino, caractéristiques, objets du sac.
+
+Game screen: gil and stats
+= Écran de jeu : Gils, caractéristiques
+
+A Game Boy Advance save from an emulator or a cartridge. You can change gil and stats.
+= Une sauvegarde Game Boy Advance venant d'un émulateur ou d'une cartouche. Modifiable : Gils, caractéristiques.
+
+Game screen: gil and HP and MP
+= Écran de jeu : Gils, PV et PM
+
+A Game Boy Advance save from an emulator or a cartridge. You can change gil and HP and MP.
+= Une sauvegarde Game Boy Advance venant d'un émulateur ou d'une cartouche. Modifiable : Gils, PV et PM.
+
+Game screen: gold, lumber, and rucksack size
+= Écran de jeu : or, bois, taille du sac à dos
+
+A Game Boy Advance save from an emulator or a cartridge. You can change gold, lumber, and rucksack size.
+= Une sauvegarde Game Boy Advance venant d'un émulateur ou d'une cartouche. Modifiable : or, bois, taille du sac à dos.
+
+Rucksack slots
+= Places du sac à dos
+
+Game screen: Zenny and Force Metal energy
+= Écran de jeu : Zenny, énergie Force Metal
+
+A PlayStation 2 save, on a memory card or exported as a single file, or a GameCube save (.gci). You can change Zenny and Force Metal energy.
+= Une sauvegarde PlayStation 2, sur une carte mémoire ou exportée dans un seul fichier, ou une sauvegarde GameCube (.gci). Modifiable : Zenny, énergie Force Metal.
+
+Force Metal energy
+= Énergie Force Metal
+
+Repel
+= Riposte
+
+Game screen: potch, level and experience of every character, skill points, and stats
+= Écran de jeu : potch, niveau et expérience de chaque personnage, points de compétence, caractéristiques
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change potch, level and experience of every character, skill points, and stats.
+= Une sauvegarde PlayStation 2, sur une carte mémoire ou exportée dans un seul fichier. Modifiable : potch, niveau et expérience de chaque personnage, points de compétence, caractéristiques.
+
+A Dreamcast save, exported from a memory card as a .vms or .dci file. You can change money, tokens, moves and capsule toys.
+= Une sauvegarde Dreamcast, exportée d'une carte mémoire dans un fichier .vms ou .dci. Modifiable : argent, jetons, techniques et jouets en capsule.
+
+A save copied off a Dreamcast memory card (VMU): VMU tools and save sites keep each one as a .vms or a .dci file
+= Une sauvegarde copiée depuis une carte mémoire Dreamcast (VMU) : les outils VMU et les sites de sauvegardes en font un fichier .vms ou .dci
+
 antonball_save_data.sav from %LOCALAPPDATA%\Antonball_Deluxe. The coins you have to spend. Close the game first.
 = antonball_save_data.sav dans %LOCALAPPDATA%\Antonball_Deluxe. Les pièces à dépenser. Fermez d'abord le jeu.
 
@@ -73067,6 +73265,101 @@ Ima
 Gold nuggets collected
 = Pépites d'or ramassées
 
+<save>.vms or .dci
+= <save>.vms ou .dci
+
+Final Fantasy: Slot 1
+= Final Fantasy : Emplacement 1
+
+Final Fantasy: Slot 1: characters
+= Final Fantasy : Emplacement 1 : personnages
+
+Final Fantasy: Slot 2
+= Final Fantasy : Emplacement 2
+
+Final Fantasy: Slot 2: characters
+= Final Fantasy : Emplacement 2 : personnages
+
+Final Fantasy: Slot 3
+= Final Fantasy : Emplacement 3
+
+Final Fantasy: Slot 3: characters
+= Final Fantasy : Emplacement 3 : personnages
+
+Final Fantasy II: Slot 1
+= Final Fantasy II : Emplacement 1
+
+Final Fantasy II: Slot 1: characters
+= Final Fantasy II : Emplacement 1 : personnages
+
+Final Fantasy II: Slot 2
+= Final Fantasy II : Emplacement 2
+
+Final Fantasy II: Slot 2: characters
+= Final Fantasy II : Emplacement 2 : personnages
+
+Final Fantasy II: Slot 3
+= Final Fantasy II : Emplacement 3
+
+Final Fantasy II: Slot 3: characters
+= Final Fantasy II : Emplacement 3 : personnages
+
+Slot 1: Hand moves
+= Emplacement 1 : Techniques de main
+
+Slot 1: Leg moves
+= Emplacement 1 : Techniques de jambe
+
+Slot 1: Throws
+= Emplacement 1 : Projections
+
+Slot 1: Capsule toys
+= Emplacement 1 : Jouets en capsule
+
+Slot 2: Hand moves
+= Emplacement 2 : Techniques de main
+
+Slot 2: Leg moves
+= Emplacement 2 : Techniques de jambe
+
+Slot 2: Throws
+= Emplacement 2 : Projections
+
+Slot 2: Capsule toys
+= Emplacement 2 : Jouets en capsule
+
+Slot 3: Hand moves
+= Emplacement 3 : Techniques de main
+
+Slot 3: Leg moves
+= Emplacement 3 : Techniques de jambe
+
+Slot 3: Throws
+= Emplacement 3 : Projections
+
+Slot 3: Capsule toys
+= Emplacement 3 : Jouets en capsule
+
+Slot 4: Hand moves
+= Emplacement 4 : Techniques de main
+
+Slot 4: Leg moves
+= Emplacement 4 : Techniques de jambe
+
+Slot 4: Throws
+= Emplacement 4 : Projections
+
+Slot 4: Capsule toys
+= Emplacement 4 : Jouets en capsule
+
+Slot 4: characters
+= Emplacement 4 : personnages
+
+Slot 4: items
+= Emplacement 4 : objets
+
+the save folder on a PlayStation 2 card, or <game>.gci
+= le dossier de sauvegarde sur une carte PlayStation 2 ou <game>.gci
 Story_Slot files from %LOCALAPPDATA%\BloodstainedRotN\Saved\SaveGames. Money, health and magic, shards, and everything in the bag. Close the game first.
 = Fichiers Story_Slot dans %LOCALAPPDATA%\BloodstainedRotN\Saved\SaveGames. L'argent, la santé et la magie, les éclats et tout le contenu du sac. Fermez d'abord le jeu.
 
@@ -73460,11 +73753,11 @@ Potions and grenades
 PlayerSaveSlot files from %LOCALAPPDATA%\CrashBandicoot4\Saved\SaveGames. Lives and Wumpa Fruit, the skins, and the gems and relics of every level played. Close the game first.
 = Fichiers PlayerSaveSlot de %LOCALAPPDATA%\CrashBandicoot4\Saved\SaveGames. Les vies et les fruits Wumpa, les tenues, et les gemmes et reliques de chaque niveau joué. Fermez d'abord le jeu.
 
-game.sav from steamapps\common\Troubleshooter\Release\bin\saves. The company's money, statements, crafting materials and combat supplies. Close the game first.
-= game.sav de steamapps\common\Troubleshooter\Release\bin\saves. L'argent, les déclarations, les matériaux d'artisanat et les fournitures de combat de la compagnie. Fermez d'abord le jeu.
+game.sav from steamapps\common\Troubleshooter\Release\bin\saves. The company's money. Statements, crafting materials and combat supplies are shown. Close the game first.
+= game.sav de steamapps\common\Troubleshooter\Release\bin\saves. L'argent de la compagnie. Les déclarations, les matériaux d'artisanat et les fournitures de combat sont affichés. Fermez d'abord le jeu.
 
-Game screen: money, statements, crafting materials, potions and grenades
-= Écran de jeu : l'argent, les déclarations, les matériaux d'artisanat, les potions et les grenades
+Game screen: money, with statements, crafting materials, potions and grenades to look at
+= Écran de jeu : l'argent, avec les déclarations, les matériaux d'artisanat, les potions et les grenades à consulter
 
 40% of the Wumpa Fruit
 = 40 % des fruits Wumpa
@@ -73475,8 +73768,8 @@ Game screen: money, statements, crafting materials, potions and grenades
 80% of the Wumpa Fruit
 = 80 % des fruits Wumpa
 
-SaveGame files from Documents\My Games\Bates\Saved\SaveGames. The traits of each character, and their relationships to look at. The save numbers the characters and traits instead of naming them. Close the game first.
-= Fichiers SaveGame de Documents\My Games\Bates\Saved\SaveGames. Les traits de chaque personnage, et leurs relations à consulter. La sauvegarde numérote les personnages et les traits au lieu de les nommer. Fermez d'abord le jeu.
+SaveGame files from Documents\My Games\Bates\Saved\SaveGames. Clues and collectibles you have found. The traits and relationships of each character are shown. The save numbers the characters and traits instead of naming them. Close the game first.
+= Fichiers SaveGame de Documents\My Games\Bates\Saved\SaveGames. Les indices et les objets de collection trouvés. Les traits et les relations de chaque personnage sont affichés. La sauvegarde numérote les personnages et les traits au lieu de les nommer. Fermez d'abord le jeu.
 
 The .sav files in %LOCALAPPDATA%\O2\Saved\SaveGames. Green and red helidium, the level of weapon modules, skills and health. The other things you carry are shown. Close the game first.
 = Les fichiers .sav de %LOCALAPPDATA%\O2\Saved\SaveGames. L'hélidium vert et rouge, le niveau des modules d'arme, les compétences et la santé. Le reste de ce que vous portez est affiché. Fermez d'abord le jeu.
@@ -73487,8 +73780,8 @@ Game screen: lives, Wumpa Fruit, the skins, and the gems, relics and tapes of ev
 Game screen: green and red helidium, weapon module upgrades, skills and health
 = Écran de jeu : l'hélidium vert et rouge, les améliorations des modules d'arme, les compétences et la santé
 
-Game screen: the traits of each character, and their relationships to look at
-= Écran de jeu : les traits de chaque personnage, et leurs relations à consulter
+Game screen: clues and collectibles, with the traits and relationships of each character to look at
+= Écran de jeu : les indices et les objets de collection, avec les traits et les relations de chaque personnage à consulter
 
 Character 7
 = Personnage 7
@@ -75439,9 +75732,6 @@ VR
 Midas's Testament
 = Midas's Testament
 
-<save>.vms or .dci
-= <sauvegarde>.vms ou .dci
-
 BASLUS-21503GODHD000 and up inside the save folder
 = BASLUS-21503GODHD000 et suivants dans le dossier de sauvegarde
 
@@ -76306,9 +76596,6 @@ Mixes
 Two-player games
 = Jeux à deux
 
-Minigames
-= Mini-jeux
-
 Microgames
 = Micro-jeux
 
@@ -76611,6 +76898,90 @@ Game screen: money and items
 
 Game screen: toilet paper and premium coins
 = Écran de jeu : papier toilette et pièces premium
+
+Ankhs
+= Ankhs
+
+Death ray
+= Rayon de la mort
+
+Fighter level
+= Niveau de guerrier
+
+Fire bombs
+= Bombes incendiaires
+
+Light saber
+= Sabre laser
+
+Mage experience
+= Expérience de mage
+
+Mage level
+= Niveau de mage
+
+Money (hundreds)
+= Argent (en centaines)
+
+Next extra life at
+= Prochaine vie bonus à
+
+Nukes
+= Bombes nucléaires
+
+Plasma rifle
+= Fusil à plasma
+
+Rogue experience
+= Expérience de voleur
+
+Rogue level
+= Niveau de voleur
+
+Troop 1
+= Troupe 1
+
+Troop 2
+= Troupe 2
+
+Troop 3
+= Troupe 3
+
+Troop 4
+= Troupe 4
+
+Troop 5
+= Troupe 5
+
+Game screen: gold, experience, hit points, mana and attributes
+= Écran de jeu : or, expérience, points de vie, mana et attributs
+
+Game screen: health, bolts, nukes, potions and keys
+= Écran de jeu : santé, éclairs, bombes nucléaires, potions et clés
+
+Game screen: hit points, attributes, levels and experience of the party
+= Écran de jeu : points de vie, attributs, niveaux et expérience du groupe
+
+Game screen: hit points, magic, skill levels and experience of the party
+= Écran de jeu : points de vie, magie, niveaux de compétence et expérience du groupe
+
+Game screen: lives, gems and score
+= Écran de jeu : vies, gemmes et score
+
+Game screen: lives, health, ankhs, score and difficulty
+= Écran de jeu : vies, santé, ankhs, score et difficulté
+
+Game screen: minutes left and hit points
+= Écran de jeu : minutes restantes et points de vie
+
+Game screen: the experience of every unit
+= Écran de jeu : l'expérience de chaque unité
+
+Game screen: the money and loan of every company
+= Écran de jeu : l'argent et l'emprunt de chaque compagnie
+
+Game screen: the resources of every player, and the experience, skills and armies of every hero
+= Écran de jeu : les ressources de chaque joueur, ainsi que l'expérience, les compétences et les armées de chaque héros
 
 # src/fmt/pc/naruto_storm.rs
 

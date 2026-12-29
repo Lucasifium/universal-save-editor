@@ -1,0 +1,31 @@
+name = "Moria"
+tab = "Character"
+accent = [120, 100, 80]
+kind = "Moria save"
+markers = ["/Character/Gold", "/Stats/Wisdom"]
+subtitle = '''Close the game first.'''
+
+[[sections]]
+title = "Character"
+rows = [
+    ["Name", "/Character/Name"],
+    ["Race", "/Character/Race"],
+    ["Class", "/Character/Class"],
+    ["Title", "/Character/Title"],
+    ["Level", "/Character/Level"],
+    ["Experience", "/Character/Experience"],
+    ["Gold", "/Character/Gold"],
+    ["Hit points", "/Character/Hit points"],
+    ["Mana", "/Character/Mana"],
+]
+
+[[sections]]
+title = "Attributes"
+rows = [
+    ["Strength", "/Stats/Strength"],
+    ["Intelligence", "/Stats/Intelligence"],
+    ["Wisdom", "/Stats/Wisdom"],
+    ["Dexterity", "/Stats/Dexterity"],
+    ["Constitution", "/Stats/Constitution"],
+    ["Charisma", "/Stats/Charisma"],
+]

@@ -1,0 +1,76 @@
+name = "Dead to Rights (PlayStation 2 and GameCube)"
+tab = "Movies"
+accent = [130, 60, 40]
+kind = "Dead to Rights save"
+markers = ["/Chapters/Slot 1", "/Minigames/Slot 1"]
+subtitle = "A PlayStation 2 save, on a memory card or exported as a single file, or a GameCube save (.gci). You can change chapters, movies, and minigames."
+
+[[sections]]
+title = "Chapters"
+rows = [
+    ["Slot 1", "/Chapters/Slot 1"],
+    ["Slot 2", "/Chapters/Slot 2"],
+    ["Slot 3", "/Chapters/Slot 3"],
+    ["Slot 4", "/Chapters/Slot 4"],
+    ["Slot 5", "/Chapters/Slot 5"],
+]
+
+[[tables]]
+title = "Movies"
+path = "/Movies/Slot 1"
+name = []
+cols = [["Unlocked", ""]]
+
+[[tables]]
+title = "Minigames"
+path = "/Minigames/Slot 1"
+name = []
+cols = [["Unlocked", ""]]
+
+[[tables]]
+title = "Movies"
+path = "/Movies/Slot 2"
+name = []
+cols = [["Unlocked", ""]]
+
+[[tables]]
+title = "Minigames"
+path = "/Minigames/Slot 2"
+name = []
+cols = [["Unlocked", ""]]
+
+[[tables]]
+title = "Movies"
+path = "/Movies/Slot 3"
+name = []
+cols = [["Unlocked", ""]]
+
+[[tables]]
+title = "Minigames"
+path = "/Minigames/Slot 3"
+name = []
+cols = [["Unlocked", ""]]
+
+[[tables]]
+title = "Movies"
+path = "/Movies/Slot 4"
+name = []
+cols = [["Unlocked", ""]]
+
+[[tables]]
+title = "Minigames"
+path = "/Minigames/Slot 4"
+name = []
+cols = [["Unlocked", ""]]
+
+[[tables]]
+title = "Movies"
+path = "/Movies/Slot 5"
+name = []
+cols = [["Unlocked", ""]]
+
+[[tables]]
+title = "Minigames"
+path = "/Minigames/Slot 5"
+name = []
+cols = [["Unlocked", ""]]

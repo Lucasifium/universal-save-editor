@@ -1,0 +1,12 @@
+name = "Medal of Honor Frontline (GameCube)"
+tab = "Movies"
+accent = [100, 100, 70]
+kind = "Medal of Honor Frontline save"
+markers = ["/Movies/Bit-Chat"]
+subtitle = "A GameCube save (.gci). You can change movies."
+
+[[tables]]
+title = "Movies"
+path = "/Movies"
+name = []
+cols = [["Unlocked", ""]]

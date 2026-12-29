@@ -1,0 +1,90 @@
+name = "Dragon Quest V (DS, emulator saves)"
+tab = "Characters"
+accent = [60, 120, 60]
+kind = "Dragon Quest V save"
+markers = ["/Info/Slots in use"]
+subtitle = "A Nintendo DS save from an emulator or a cartridge. You can change gold, casino tokens, stats, and items in the bag."
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Gold", "/Slot 1/General/Gold"],
+    ["Bank", "/Slot 1/General/Bank"],
+    ["Casino tokens", "/Slot 1/General/Casino tokens"],
+    ["Mini medals", "/Slot 1/General/Mini medals"],
+]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Gold", "/Slot 2/General/Gold"],
+    ["Bank", "/Slot 2/General/Bank"],
+    ["Casino tokens", "/Slot 2/General/Casino tokens"],
+    ["Mini medals", "/Slot 2/General/Mini medals"],
+]
+
+[[sections]]
+title = "Slot 3"
+rows = [
+    ["Gold", "/Slot 3/General/Gold"],
+    ["Bank", "/Slot 3/General/Bank"],
+    ["Casino tokens", "/Slot 3/General/Casino tokens"],
+    ["Mini medals", "/Slot 3/General/Mini medals"],
+]
+
+[[sections]]
+title = "Slot 4"
+rows = [
+    ["Gold", "/Slot 4/General/Gold"],
+    ["Bank", "/Slot 4/General/Bank"],
+    ["Casino tokens", "/Slot 4/General/Casino tokens"],
+    ["Mini medals", "/Slot 4/General/Mini medals"],
+]
+
+[[tables]]
+title = "Slot 1: characters"
+path = "/Slot 1/Characters"
+name = []
+cols = [["HP", "/HP"], ["Max HP", "/Max HP"], ["MP", "/MP"], ["Max MP", "/Max MP"], ["Strength", "/Strength"], ["Resilience", "/Resilience"], ["Agility", "/Agility"], ["Wisdom", "/Wisdom"], ["Luck", "/Luck"]]
+
+[[tables]]
+title = "Slot 1: items"
+path = "/Slot 1/Items"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 2: characters"
+path = "/Slot 2/Characters"
+name = []
+cols = [["HP", "/HP"], ["Max HP", "/Max HP"], ["MP", "/MP"], ["Max MP", "/Max MP"], ["Strength", "/Strength"], ["Resilience", "/Resilience"], ["Agility", "/Agility"], ["Wisdom", "/Wisdom"], ["Luck", "/Luck"]]
+
+[[tables]]
+title = "Slot 2: items"
+path = "/Slot 2/Items"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 3: characters"
+path = "/Slot 3/Characters"
+name = []
+cols = [["HP", "/HP"], ["Max HP", "/Max HP"], ["MP", "/MP"], ["Max MP", "/Max MP"], ["Strength", "/Strength"], ["Resilience", "/Resilience"], ["Agility", "/Agility"], ["Wisdom", "/Wisdom"], ["Luck", "/Luck"]]
+
+[[tables]]
+title = "Slot 3: items"
+path = "/Slot 3/Items"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 4: characters"
+path = "/Slot 4/Characters"
+name = []
+cols = [["HP", "/HP"], ["Max HP", "/Max HP"], ["MP", "/MP"], ["Max MP", "/Max MP"], ["Strength", "/Strength"], ["Resilience", "/Resilience"], ["Agility", "/Agility"], ["Wisdom", "/Wisdom"], ["Luck", "/Luck"]]
+
+[[tables]]
+title = "Slot 4: items"
+path = "/Slot 4/Items"
+name = []
+cols = [["Quantity", ""]]
