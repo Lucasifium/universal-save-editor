@@ -1,0 +1,13 @@
+name = "Azure Dreams (PlayStation)"
+tab = "Koh"
+accent = [70, 120, 190]
+kind = "Azure Dreams save"
+markers = ["/General/Money"]
+subtitle = "The memory card file of an emulator, or one save taken from it."
+tiles = [["Money", "/General/Money"]]
+
+[[sections]]
+title = "General"
+rows = [
+    ["Money", "/General/Money"],
+]

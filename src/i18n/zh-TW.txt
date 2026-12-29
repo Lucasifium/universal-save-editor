@@ -80900,6 +80900,126 @@ Anti-magic
 Anti-fire
 = 抗火
 
+Game screen: gold and every character's level, HP and AP
+= 遊戲畫面：金幣和每個角色的等級、HP和AP
+
+Game screen: gold and every character's level and HP
+= 遊戲畫面：金幣和每個角色的等級和HP
+
+Game screen: every character's level, HP and MP
+= 遊戲畫面：每個角色的等級、HP和MP
+
+Game screen: gold and every character's level, HP and MP
+= 遊戲畫面：金幣和每個角色的等級、HP和MP
+
+Game screen: gold, experience, HP, MP, herbs, keys, items and equipment
+= 遊戲畫面：金幣、經驗值、HP、MP、藥草、鑰匙、物品和裝備
+
+Game screen: every character's level, HP, MP, stats and items
+= 遊戲畫面：每個角色的等級、HP、MP、屬性和物品
+
+Game screen: money, the bank and every character's level, HP, PP and stats
+= 遊戲畫面：金錢、銀行存款和每個角色的等級、HP、PP和屬性
+
+Game screen: gold, level, experience, HP, MP, strength and defense
+= 遊戲畫面：金幣、等級、經驗值、HP、MP、力量和防禦
+
+Game screen: both survivors' health, stamina, water and food
+= 遊戲畫面：兩名倖存者的生命、耐力、水分和食物
+
+Game screen: all four currencies, every character's level, experience and HP, items, weapons, alchemy, charms, and a Max crafting materials button for the ingredients
+= 遊戲畫面：全部四種貨幣、每個角色的等級、經驗值和HP、物品、武器、鍊金術、護符和將所有材料設為上限的按鈕
+
+Game screen: gems and HP
+= 遊戲畫面：寶石和HP
+
+Game screen: gems, level, HP, strength, defense and luck
+= 遊戲畫面：寶石、等級、HP、力量、防禦和運氣
+
+Game screen: the weapons and ammunition carried
+= 遊戲畫面：攜帶的武器和彈藥
+
+A Super Nintendo save from an emulator or a cartridge.
+= 來自模擬器或卡帶的超級任天堂存檔。
+
+A NES save from an emulator or a cartridge.
+= 來自模擬器或卡帶的 NES 存檔。
+
+Slot 1: ingredients
+= 存檔位 1: 材料
+
+Slot 1: alchemy
+= 存檔位 1: 鍊金術
+
+Slot 1: charms
+= 存檔位 1: 護符
+
+Slot 1: hero items
+= 存檔位 1: 勇者的物品
+
+Slot 1: prince items
+= 存檔位 1: 王子的物品
+
+Slot 1: princess items
+= 存檔位 1: 公主的物品
+
+Slot 2: ingredients
+= 存檔位 2: 材料
+
+Slot 2: alchemy
+= 存檔位 2: 鍊金術
+
+Slot 2: charms
+= 存檔位 2: 護符
+
+Slot 2: hero items
+= 存檔位 2: 勇者的物品
+
+Slot 2: prince items
+= 存檔位 2: 王子的物品
+
+Slot 2: princess items
+= 存檔位 2: 公主的物品
+
+Slot 3: ingredients
+= 存檔位 3: 材料
+
+Slot 3: alchemy
+= 存檔位 3: 鍊金術
+
+Slot 3: charms
+= 存檔位 3: 護符
+
+Slot 3: hero items
+= 存檔位 3: 勇者的物品
+
+Slot 3: prince items
+= 存檔位 3: 王子的物品
+
+Slot 3: princess items
+= 存檔位 3: 公主的物品
+
+Slot 4: ingredients
+= 存檔位 4: 材料
+
+Slot 4: alchemy
+= 存檔位 4: 鍊金術
+
+Slot 4: charms
+= 存檔位 4: 護符
+
+Magic keys
+= 魔法鑰匙
+
+Talons
+= 爪幣
+
+Jewels
+= 珠寶
+
+Raises every alchemy ingredient to 99, the most the game lets you carry.
+= 將每種鍊金材料提升到 99，即遊戲允許攜帶的上限。
+
 # src/fmt/pc/the_surge.rs
 
 autosave0.sav and its neighbours from Steam\\userdata\\<account>\\378540\\remote. Your tech scrap, and the upgrade materials you hold. Close the game first.

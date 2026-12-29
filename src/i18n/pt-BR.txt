@@ -80902,6 +80902,126 @@ Anti-magic
 Anti-fire
 = Antifogo
 
+Game screen: gold and every character's level, HP and AP
+= Tela do jogo: ouro e nível, HP e AP de cada personagem
+
+Game screen: gold and every character's level and HP
+= Tela do jogo: ouro e nível e HP de cada personagem
+
+Game screen: every character's level, HP and MP
+= Tela do jogo: nível, HP e MP de cada personagem
+
+Game screen: gold and every character's level, HP and MP
+= Tela do jogo: ouro e nível, HP e MP de cada personagem
+
+Game screen: gold, experience, HP, MP, herbs, keys, items and equipment
+= Tela do jogo: ouro, experiência, HP, MP, ervas, chaves, itens e equipamento
+
+Game screen: every character's level, HP, MP, stats and items
+= Tela do jogo: nível, HP, MP, atributos e itens de cada personagem
+
+Game screen: money, the bank and every character's level, HP, PP and stats
+= Tela do jogo: dinheiro, saldo no banco e nível, HP, PP e atributos de cada personagem
+
+Game screen: gold, level, experience, HP, MP, strength and defense
+= Tela do jogo: ouro, nível, experiência, HP, MP, força e defesa
+
+Game screen: both survivors' health, stamina, water and food
+= Tela do jogo: saúde, vigor, água e comida dos dois sobreviventes
+
+Game screen: all four currencies, every character's level, experience and HP, items, weapons, alchemy, charms, and a Max crafting materials button for the ingredients
+= Tela do jogo: as quatro moedas, nível, experiência e HP de cada personagem, itens, armas, alquimia, amuletos e um botão que leva todos os ingredientes ao máximo
+
+Game screen: gems and HP
+= Tela do jogo: gemas e HP
+
+Game screen: gems, level, HP, strength, defense and luck
+= Tela do jogo: gemas, nível, HP, força, defesa e sorte
+
+Game screen: the weapons and ammunition carried
+= Tela do jogo: as armas e a munição carregadas
+
+A Super Nintendo save from an emulator or a cartridge.
+= Um save de Super Nintendo de um emulador ou cartucho.
+
+A NES save from an emulator or a cartridge.
+= Um save de NES de um emulador ou cartucho.
+
+Slot 1: ingredients
+= Slot 1: ingredientes
+
+Slot 1: alchemy
+= Slot 1: alquimia
+
+Slot 1: charms
+= Slot 1: amuletos
+
+Slot 1: hero items
+= Slot 1: itens do herói
+
+Slot 1: prince items
+= Slot 1: itens do príncipe
+
+Slot 1: princess items
+= Slot 1: itens da princesa
+
+Slot 2: ingredients
+= Slot 2: ingredientes
+
+Slot 2: alchemy
+= Slot 2: alquimia
+
+Slot 2: charms
+= Slot 2: amuletos
+
+Slot 2: hero items
+= Slot 2: itens do herói
+
+Slot 2: prince items
+= Slot 2: itens do príncipe
+
+Slot 2: princess items
+= Slot 2: itens da princesa
+
+Slot 3: ingredients
+= Slot 3: ingredientes
+
+Slot 3: alchemy
+= Slot 3: alquimia
+
+Slot 3: charms
+= Slot 3: amuletos
+
+Slot 3: hero items
+= Slot 3: itens do herói
+
+Slot 3: prince items
+= Slot 3: itens do príncipe
+
+Slot 3: princess items
+= Slot 3: itens da princesa
+
+Slot 4: ingredients
+= Slot 4: ingredientes
+
+Slot 4: alchemy
+= Slot 4: alquimia
+
+Slot 4: charms
+= Slot 4: amuletos
+
+Magic keys
+= Chaves mágicas
+
+Talons
+= Garras
+
+Jewels
+= Joias
+
+Raises every alchemy ingredient to 99, the most the game lets you carry.
+= Leva cada ingrediente de alquimia a 99, o máximo que o jogo permite carregar.
+
 # src/fmt/pc/the_surge.rs
 
 autosave0.sav and its neighbours from Steam\\userdata\\<account>\\378540\\remote. Your tech scrap, and the upgrade materials you hold. Close the game first.
