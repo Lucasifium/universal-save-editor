@@ -1,0 +1,16 @@
+name = "Art of Murder: FBI Confidential"
+tab = "Inventory"
+accent = [120, 60, 60]
+kind = "Wintermute Engine save"
+markers = ["/Story/count_kula/Value"]
+subtitle = "save<NNN>.dsv from the game's own save folder. Items, and the state of the story under the names the game uses. Close the game first."
+
+[[tables]]
+title = "Items"
+path = "/Inventory"
+cols = [["Where it is", "/Where"]]
+
+[[tables]]
+title = "Story"
+path = "/Story"
+cols = [["Value", "/Value"]]

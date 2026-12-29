@@ -1,0 +1,20 @@
+name = "One Piece: Pirate Warriors 4 (Switch)"
+tab = "Pirates"
+accent = [225, 60, 45]
+kind = "One Piece: Pirate Warriors 4 (Switch) save"
+markers = ["/Beli"]
+subtitle = "SlotData0 from the game's save folder. Beli and every coin you already own. Close the emulator first."
+tiles = [
+    ["Beli", "/Beli"],
+]
+
+[[sections]]
+title = "Crew"
+rows = [
+    ["Beli", "/Beli"],
+]
+
+[[lists]]
+title = "Coins"
+path = "/Coins (quantity by coin id)"
+shape = "map"

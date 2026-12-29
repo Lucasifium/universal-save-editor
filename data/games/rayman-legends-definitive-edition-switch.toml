@@ -1,0 +1,28 @@
+name = "Rayman Legends: Definitive Edition (Switch)"
+tab = "Levels"
+accent = [70, 150, 70]
+kind = "Rayman Legends: Definitive Edition save"
+markers = ["/Rayman/Lums"]
+subtitle = "slot-000.sav from the game's save folder. Which levels are done and which Teensies are freed in each, with the lums and cups shown. Close the emulator first."
+tiles = [
+    ["Lums", "/Rayman/Lums"],
+    ["Teensies freed", "/Rayman/Teensies freed"],
+    ["Awesomeness level", "/Rayman/Awesomeness level"],
+]
+
+[[sections]]
+title = "Rayman"
+rows = [
+    ["Lums", "/Rayman/Lums"],
+    ["Awesomeness level", "/Rayman/Awesomeness level"],
+    ["Teensies freed", "/Rayman/Teensies freed"],
+    ["Diamond cups", "/Rayman/Diamond cups"],
+    ["Gold cups", "/Rayman/Gold cups"],
+    ["Silver cups", "/Rayman/Silver cups"],
+    ["Bronze cups", "/Rayman/Bronze cups"],
+]
+
+[[tables]]
+title = "Levels"
+path = "/Levels"
+cols = [["Completed", "/Completed"], ["Teensy 1", "/Teensy 1"], ["Teensy 2", "/Teensy 2"], ["Teensy 3", "/Teensy 3"], ["Teensy 4", "/Teensy 4"], ["Teensy 5", "/Teensy 5"], ["Teensy 6", "/Teensy 6"], ["Teensy 7", "/Teensy 7"], ["Teensy 8", "/Teensy 8"], ["Teensy 9", "/Teensy 9"], ["Teensy 10", "/Teensy 10"]]

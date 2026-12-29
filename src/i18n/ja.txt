@@ -10850,7 +10850,7 @@ Gunslinger
 = Gunslinger
 
 Healer
-= Healer
+= 治療師
 
 Healing charge
 = 回復チャージ
@@ -13716,8 +13716,8 @@ Close the game first. Salt and gold are what you carry.
 datN.slv in the game's savedata folder (one file per character). Salt and gold are what the character carries. Devotion runs from 0 to 7, and -1 means you left that creed.
 = ゲームの savedata フォルダー内の datN.slv（キャラクターごとに 1 ファイル）。塩とゴールドはキャラクターの所持分です。信仰度は 0～7 で、-1 はその信条を捨てたことを表します。
 
-<name>.sav (Shadow of Chernobyl, Clear Sky) or <name>.scop (Call of Pripyat) from the game's savedgames folder. Money, rank and reputation, how many supplies and ammo boxes you carry, and how worn your weapons and suits are. Close the game first.
-= ゲームの savedgames フォルダーの <name>.sav（Shadow of Chernobyl、Clear Sky）または <name>.scop（Call of Pripyat）。所持金・ランク・評判、物資と弾薬箱の数、武器とスーツの傷み具合。先にゲームを終了してください。
+<name>.sav (Shadow of Chernobyl, Lost Alpha, Clear Sky) or <name>.scop (Call of Pripyat) from the game's savedgames folder. Money, rank and reputation, how many supplies and ammo boxes you carry, and how worn your weapons and suits are. Close the game first.
+= ゲームの savedgames フォルダーの <name>.sav（Shadow of Chernobyl、Lost Alpha、Clear Sky）または <name>.scop（Call of Pripyat）。所持金・ランク・評判、物資と弾薬箱の数、武器とスーツの傷み具合。先にゲームを終了してください。
 
 Close the game first. New supplies and ammo boxes go into the backpack, and what you wear or have in a slot stays.
 = 先にゲームを終了してください。追加した物資と弾薬箱はバックパックに入り、装備中やスロット内の物はそのままです。
@@ -35480,8 +35480,8 @@ Story progress
 A PlayStation 2 save: the game's save file of the save folder (.psu, .psv or a memory card), Budokai Tenkaichi 2 or Sparking! NEO. Your zeni, every character and form you can unlock, and the count of every Z-item and Dragon Ball.
 = PlayStation 2のセーブデータ：セーブフォルダ内のゲームのセーブファイル（.psu、.psv、またはメモリーカード）。ドラゴンボールZ Sparking! NEO／Budokai Tenkaichi 2に対応。所持ゼニ、解放できるすべてのキャラクターと形態、各Zアイテムとドラゴンボールの個数を編集できます。
 
-A PlayStation 2 save: the game's save file of the save folder (.psu, .psv or a memory card), USA or Europe release. Macca and the playthrough cycle, the protagonist's and each demon's level, experience, HP, MP, stats and skills, the stock of every item and gem, and the special items.
-= PlayStation 2のセーブデータ：セーブフォルダ内のゲームのセーブファイル（.psu、.psv、またはメモリーカード）、北米版・欧州版に対応。マッカと周回数、主人公と各悪魔のレベル・経験値・HP・MP・能力値・スキル、各アイテムと宝石の所持数、特殊アイテムを編集できます。
+A PlayStation 2 save: the game's save file of the save folder (.psu, .psv or a memory card), USA, Europe or Japanese Maniax release. Macca and the playthrough cycle, the protagonist's and each demon's level, experience, HP, MP, stats and skills, the stock of every item and gem, and the special items.
+= PlayStation 2のセーブデータ：セーブフォルダ内のゲームのセーブファイル（.psu、.psv、またはメモリーカード）、北米版・欧州版・日本のマニアクス版に対応。マッカと周回数、主人公と各悪魔のレベル・経験値・HP・MP・能力値・スキル、各アイテムと宝石の所持数、特殊アイテムを編集できます。
 
 A PlayStation 2 save: the game's save file of the save folder (.psu, .psv or a memory card), with up to 16 slots. Each slot's clear count, the Bouncer Points of Sion, Volt and Kou, their stat levels and skills, the unlocked stages, characters and costumes, and the survival mode records.
 = PlayStation 2のセーブデータ：セーブフォルダ内のゲームのセーブファイル（.psu、.psv、またはメモリーカード）。最大16スロット。各スロットのクリア回数、シオン・ボルト・コウのバウンサーポイント、能力レベルとスキル、解放済みのステージ・キャラクター・コスチューム、サバイバルモードの記録を編集できます。
@@ -35594,8 +35594,8 @@ Close the emulator first. The game keeps no checksum. A skill is learned by each
 Close the emulator first. The save file holds 16 slots; only the used ones are listed. The game ranks each fighter from the Bouncer Points spent on stats and skills, so the rank and the points spent are written again when you change a stat or a skill; each changed slot's checksum is written again too.
 = 先にエミュレーターを閉じてください。セーブファイルには16スロットがあり、使用中のものだけが表示されます。ゲームは能力とスキルに使ったバウンサーポイントで各キャラクターのランクを決めるため、能力やスキルを変更するとランクと使用済みポイントが書き直されます。変更したスロットのチェックサムも再計算されます。
 
-Close the emulator first. This reads the USA and European saves; the game keeps no checksum. A demon's own identity, its resistances and the magatama are not edited here; item stocks are capped at 99.
-= 先にエミュレーターを閉じてください。北米版と欧州版のセーブに対応し、このゲームにチェックサムはありません。悪魔自体の種類、耐性、マガタマはここでは編集できません。アイテムの所持数は99が上限です。
+Close the emulator first. This reads the USA and European saves and the Japanese Maniax edition; the game keeps no checksum. A demon's own identity, its resistances and the magatama are not edited here; item stocks are capped at 99.
+= 先にエミュレーターを閉じてください。北米版、欧州版、日本のマニアクス版のセーブに対応し、このゲームにチェックサムはありません。悪魔自体の種類、耐性、マガタマはここでは編集できません。アイテムの所持数は99が上限です。
 
 Collection menu
 = コレクションメニュー
@@ -38934,8 +38934,8 @@ Game screen: Kiryu's money, the hostess club's money and his experience. The sav
 Game screen: Lunar coins, coins collected and play time of a profile XML. Unlocks and logbook lists are in the Tree
 = ゲーム画面: プロフィール XML の Lunar coins、集めたコイン、プレイ時間。アンロックとログブックのリストはツリーにあります
 
-Game screen: Macca and the playthrough cycle, the protagonist's and each demon's level, experience, HP, MP, stats and skills, the stock of every item and gem, and the special items. USA and Europe saves
-= ゲーム画面: Macca と周回数、主人公と各悪魔のレベル、経験値、HP、MP、ステータス、スキル、すべてのアイテムと宝石のストック、特殊アイテム。米国版と欧州版のセーブに対応
+Game screen: Macca and the playthrough cycle, the protagonist's and each demon's level, experience, HP, MP, stats and skills, the stock of every item and gem, and the special items. USA, Europe and Japanese Maniax saves
+= ゲーム画面: Macca と周回数、主人公と各悪魔のレベル、経験値、HP、MP、ステータス、スキル、すべてのアイテムと宝石のストック、特殊アイテム。米国版、欧州版、日本のマニアクス版のセーブに対応
 
 Game screen: Raw Whalebone, runes, and bolts, bullets, grenades, spring razors and stun mines (each up to what the player can carry), plus the map and how many bonecharm traits are learned, for Dishonored 2. checkpoint.dat is unpacked and packed again with its check value on save; game.details opens as values (chapter, chaos level…)
 = ゲーム画面: Raw Whalebone、ルーン、ボルト、弾丸、グレネード、スプリングレイザー、スタンマイン (それぞれプレイヤーの携行上限まで)、さらにマップと習得済みのボーンチャームの特性数。checkpoint.dat は展開し、保存時にチェック値とともに再び圧縮します。game.details は値として開きます (チャプター、カオスレベルなど)
@@ -58391,9 +58391,6 @@ A saveg file from the savegame folder. Shields, energy, weapons and ammo. Close 
 = savegame フォルダーの saveg ファイル。シールド、エネルギー、武器、弾薬。先にゲームを閉じてください。
 
 # Duke Nukem 3D
-
-A GAME file of the Atomic Edition. Health, armor, ammo, weapons and items. Close the game first.
-= Atomic Edition の GAME ファイル。体力、アーマー、弾薬、武器、アイテム。先にゲームを閉じてください。
 
 # Redneck Rampage
 
@@ -78777,6 +78774,227 @@ Gold rings
 13
 = 13
 
+A .vms or .dci file from a Dreamcast memory card. Seteks, magic rings and character attributes of every save on it.
+= ドリームキャストのメモリーカードの .vms または .dci ファイル。中の各セーブのセテク、魔法の指輪、キャラクター能力。
+
+A .vms or .dci file of a championship save from a Dreamcast memory card. Strength, stamina, dexterity and experience of every boxer (1,000 at most), with the prize money shown.
+= ドリームキャストのメモリーカードにあるチャンピオンシップのセーブ（.vms または .dci）。各ボクサーの力、スタミナ、器用さ、経験（最大1,000）。賞金も表示。
+
+A decrypted SAVEDATA from Checkpoint or JKSM. Each puzzle's state with its points, errors and time, and the difficulty, background and music of every save slot.
+= Checkpoint または JKSM で復号した SAVEDATA。各パズルの状態とポイント、ミス、時間、各スロットの難易度、背景、音楽。
+
+A decrypted savedata.bin from Checkpoint or JKSM. Coins, jewels, hearts, items and enhancements.
+= Checkpoint または JKSM で復号した savedata.bin。コイン、ジュエル、ハート、アイテム、強化。
+
+Awesomeness level
+= すごさレベル
+
+Background
+= 背景
+
+Bronze cups
+= ブロンズカップ
+
+CampaignSave0 (or a DLC campaign save) from the game's save folder. Whether each level is done and its stars, with the best score shown. Close the emulator first.
+= ゲームのセーブフォルダーの CampaignSave0（または DLC のキャンペーンセーブ）。各レベルのクリア状況と星。ベストスコアも表示。先にエミュレーターを閉じてください。
+
+CampaignSave0 (title id 01009B900401E000)
+= CampaignSave0（タイトルID 01009B900401E000）
+
+Diamond cups
+= ダイヤモンドカップ
+
+EV Attack
+= 努力値 こうげき
+
+EV Defense
+= 努力値 ぼうぎょ
+
+EV HP
+= 努力値 HP
+
+EV Special
+= 努力値 とくしゅ
+
+EV Speed
+= 努力値 すばやさ
+
+Errors
+= ミス
+
+Escalation Battle level
+= レベルアップステージのレベル
+
+Game screen: Beli and the quantity of every coin you own
+= ゲーム画面：ベリーと持っている各コインの数
+
+Game screen: bolts, weapons with their ammo, gadgets and gold bolts of Ratchet & Clank. Going Commando and Up Your Arsenal saves open on their own screens
+= ゲーム画面：ラチェット&クランクのボルト、武器と弾薬、ガジェット、ゴールドボルト。Going CommandoとUp Your Arsenalのセーブはそれぞれの画面で開きます
+
+Game screen: coins, jewels, hearts, items and enhancements
+= ゲーム画面：コイン、ジュエル、ハート、アイテム、強化
+
+Game screen: each Pokémon's level, with PM Tickets, battery charges and ingredients shown. Decrypted and encrypted again on save
+= ゲーム画面：各ポケモンのレベル。PMチケット、電池の残り、食材も表示。保存時に復号して再び暗号化します
+
+Game screen: each character's level, HP, MP and six stats, with the play time and place shown
+= ゲーム画面：各キャラクターのレベル、HP、MP、6つの能力値。プレイ時間と場所も表示
+
+Game screen: lives and the level reached in each save slot, with lums and cages shown
+= ゲーム画面：各スロットの残機と到達レベル。ルムとケージも表示
+
+Game screen: seteks, magic rings and character attributes of every save on the card
+= ゲーム画面：カード上の各セーブのセテク、魔法の指輪、キャラクター能力
+
+Game screen: strength, stamina, dexterity and experience of every boxer, with the prize money shown
+= ゲーム画面：各ボクサーの力、スタミナ、器用さ、経験。賞金も表示
+
+Game screen: the Pokémon in the game's boxes, with level, moves, EVs, IVs and friendship
+= ゲーム画面：ゲームのボックス内のポケモン。レベル、わざ、努力値、個体値、なつき度
+
+Game screen: the state, points, errors and time of every puzzle, and each slot's difficulty, background and music
+= ゲーム画面：各パズルの状態、ポイント、ミス、時間と、各スロットの難易度、背景、音楽
+
+Game screen: whether each level is done and its stars, with the best score shown
+= ゲーム画面：各レベルのクリア状況と星。ベストスコアも表示
+
+Game screen: which levels are done and which Teensies are freed, with lums and cups shown
+= ゲーム画面：クリアしたレベルと救出したTeensy。ルムとカップも表示
+
+Game screen: which puzzles are solved, with gold, extra hearts and mistakes shown
+= ゲーム画面：解いたパズル。ゴールド、追加ハート、まちがいも表示
+
+Gold Bolts
+= ゴールドボルト
+
+IV Attack
+= 個体値 こうげき
+
+IV Defense
+= 個体値 ぼうぎょ
+
+IV Special
+= 個体値 とくしゅ
+
+IV Speed
+= 個体値 すばやさ
+
+Jewels
+= ジュエル
+
+Lums
+= ルム
+
+Mistakes
+= まちがい
+
+Nanotech
+= ナノテク
+
+PM Tickets
+= PMチケット
+
+RC1_SAVEDATA_1.bin and the like, taken off the console with VitaShell or from Vita3K. Bolts, weapons with their ammo, gadgets and gold bolts. Going Commando and Up Your Arsenal saves of the collection open on their own screens.
+= VitaShell で本体から取り出すか Vita3K にある RC1_SAVEDATA_1.bin など。ボルト、武器と弾薬、ガジェット、ゴールドボルト。コレクションの Going Commando と Up Your Arsenal のセーブはそれぞれの画面で開きます。
+
+RC1_SAVEDATA_1.bin and up
+= RC1_SAVEDATA_1.bin 以降
+
+RaymanSave_0.bin, taken off the console with VitaShell or from Vita3K. Which levels are done and which Teensies are freed in each, with the lums and cups shown. Close the emulator first.
+= VitaShell で本体から取り出すか Vita3K にある RaymanSave_0.bin。クリアしたレベルと各レベルで救出したTeensy。ルムとカップも表示。先にエミュレーターを閉じてください。
+
+Room for Pokémon
+= ポケモンの枠
+
+Room for Power Stones
+= パワーストーンの枠
+
+Slot 1: puzzles
+= スロット1：パズル
+
+Slot 1: skill puzzles
+= スロット1：スキルパズル
+
+Slot 2: puzzles
+= スロット2：パズル
+
+Slot 2: skill puzzles
+= スロット2：スキルパズル
+
+Slot 3: puzzles
+= スロット3：パズル
+
+Slot 3: skill puzzles
+= スロット3：スキルパズル
+
+SlotData0 (title id 010089C00DA6A000)
+= SlotData0（タイトルID 010089C00DA6A000）
+
+SlotData0 from the game's save folder. Beli and every coin you already own. Close the emulator first.
+= ゲームのセーブフォルダーの SlotData0。ベリーと持っている各コイン。先にエミュレーターを閉じてください。
+
+Teensies freed
+= 救出したTeensy
+
+Teensy 1
+= Teensy 1
+
+Teensy 10
+= Teensy 10
+
+Teensy 2
+= Teensy 2
+
+Teensy 3
+= Teensy 3
+
+Teensy 4
+= Teensy 4
+
+Teensy 5
+= Teensy 5
+
+Teensy 6
+= Teensy 6
+
+Teensy 7
+= Teensy 7
+
+Teensy 8
+= Teensy 8
+
+Teensy 9
+= Teensy 9
+
+The .fla or .srm file of the game from the emulator's save folder. The Pokémon kept in the game's boxes: level, moves, EVs, IVs and friendship. Close the emulator first.
+= エミュレーターのセーブフォルダーにあるゲームの .fla または .srm ファイル。ゲームのボックスにいるポケモン：レベル、わざ、努力値、個体値、なつき度。先にエミュレーターを閉じてください。
+
+The .sav or .srm file of the game from the emulator's save folder. Lives and the level reached in each save slot, with the lums and cages found. Close the emulator first.
+= エミュレーターのセーブフォルダーにあるゲームの .sav または .srm ファイル。各スロットの残機と到達レベル、見つけたルムとケージ。先にエミュレーターを閉じてください。
+
+The user file from the game's save folder. Each Pokémon's level (100 at most), with PM Tickets, battery charges and ingredients shown. Decrypted and encrypted again on save. Close the emulator first.
+= ゲームのセーブフォルダーの user ファイル。各ポケモンのレベル（最大100）。PMチケット、電池の残り、食材も表示。保存時に復号して再び暗号化します。先にエミュレーターを閉じてください。
+
+ninokuni.sav or ninokuni01.sav from the game's save folder. Each character's level, HP, MP and six stats. Close the emulator first.
+= ゲームのセーブフォルダーの ninokuni.sav または ninokuni01.sav。各キャラクターのレベル、HP、MP、6つの能力値。先にエミュレーターを閉じてください。
+
+ninokuni.sav, ninokuni01.sav, … (title id 0100E5600D446000)
+= ninokuni.sav, ninokuni01.sav, …（タイトルID 0100E5600D446000）
+
+saveData (title id 010043B00E1CE000)
+= saveData（タイトルID 010043B00E1CE000）
+
+saveData from the game's save folder. Which puzzles are solved, with your gold, extra hearts and mistakes shown. Close the emulator first.
+= ゲームのセーブフォルダーの saveData。解いたパズル。ゴールド、追加ハート、まちがいも表示。先にエミュレーターを閉じてください。
+
+slot-000.sav (title id 01005FF002E2A000)
+= slot-000.sav（タイトルID 01005FF002E2A000）
+
+slot-000.sav from the game's save folder. Which levels are done and which Teensies are freed in each, with the lums and cups shown. Close the emulator first.
+= ゲームのセーブフォルダーの slot-000.sav。クリアしたレベルと各レベルで救出したTeensy。ルムとカップも表示。先にエミュレーターを閉じてください。
+
+user (title id 01005D100807A000)
+= user（タイトルID 01005D100807A000）
 Game screen: credits and sorties
 = ゲーム画面：クレジット、出撃数
 
@@ -80727,6 +80945,138 @@ systemData (title id 01007AD00013E000)
 wiiking2.sav (title id 01002DA013484000)
 = wiiking2.sav (title id 01002DA013484000)
 
+Vanger
+= ヴァンガー
+
+saveNN.dat in the game's savegame folder. Close the game first.
+= ゲームのsavegameフォルダーにあるsaveNN.dat。先にゲームを終了してください。
+
+Beebs
+= ビーブ
+
+Dominance
+= 支配力
+
+Vangers destroyed
+= 倒したヴァンガー
+
+The SaveData file in the game's save folder. Close the game first.
+= ゲームのセーブフォルダーにあるSaveDataファイル。先にゲームを終了してください。
+
+Coins given to Cindy
+= シンディにあげたコイン
+
+saveN.bin or autosave.bin in the game's saves folder. Close the game first.
+= ゲームのsavesフォルダーにあるsaveN.binまたはautosave.bin。先にゲームを終了してください。
+
+Mauser pistol
+= モーゼル拳銃
+
+MP40
+= MP40
+
+Blunderbuss
+= ラッパ銃
+
+Small grenade
+= 小型手榴弾
+
+Panzerfaust
+= パンツァーファウスト
+
+Mine detector
+= 地雷探知機
+
+Dorje
+= ドルジェ
+
+main.sav in AppData\LocalLow\Witch Beam\Unpacking. Close the game first.
+= AppData\LocalLow\Witch Beam\Unpackingにあるmain.sav。先にゲームを終了してください。
+
+The file starting with _ in one of the STE folders the game keeps, a folder for each save. Close the game first.
+= ゲームのSTEフォルダー(セーブごとに1つ)にある、_で始まるファイル。先にゲームを終了してください。
+
+Game screen: health, weapon skills and items of every hero in the party
+= ゲーム画面：パーティーの各ヒーローの体力、武器スキル、アイテム
+
+Game screen: coins given to Cindy in every slot, and the stars of every level
+= ゲーム画面：各スロットでシンディにあげたコインと、各レベルの星
+
+Game screen: the stickers you have earned
+= ゲーム画面：獲得したステッカー
+
+Game screen: beebs, luck and dominance
+= ゲーム画面：ビーブ、運、支配力
+
+Sticker 1
+= ステッカー1
+
+Sticker 2
+= ステッカー2
+
+Sticker 3
+= ステッカー3
+
+Sticker 4
+= ステッカー4
+
+Sticker 5
+= ステッカー5
+
+Sticker 6
+= ステッカー6
+
+Sticker 7
+= ステッカー7
+
+Sticker 8
+= ステッカー8
+
+Sticker 9
+= ステッカー9
+
+Sticker 10
+= ステッカー10
+
+Sticker 11
+= ステッカー11
+
+Sticker 12
+= ステッカー12
+
+Sticker 13
+= ステッカー13
+
+Sticker 14
+= ステッカー14
+
+Sticker 15
+= ステッカー15
+
+Sticker 16
+= ステッカー16
+
+Sticker 17
+= ステッカー17
+
+Sticker 18
+= ステッカー18
+
+Sticker 19
+= ステッカー19
+
+Sticker 20
+= ステッカー20
+
+Sticker 21
+= ステッカー21
+
+Sticker 22
+= ステッカー22
+
+Sticker 23
+= ステッカー23
+
 Game screen: food, wood, stone and gold of every player, in Age of Empires and The Rise of Rome
 = ゲーム画面：全プレイヤーの食料・木・石・金（Age of Empires と The Rise of Rome）
 
@@ -81308,11 +81658,125 @@ Magic keys
 Talons
 = タロン
 
-Jewels
-= ジュエル
-
 Raises every alchemy ingredient to 99, the most the game lets you carry.
 = すべての錬金術の材料を、ゲームで持てる上限の99にします。
+
+Call sign
+= コールサイン
+
+Waves flown
+= 出撃したウェーブ
+
+Flagship
+= 旗艦
+
+Close the game first. Fuel and crew go up to what the ship has room for.
+= 先にゲームを閉じてください。燃料と乗組員は船に積める分まで増やせます。
+
+Ship name
+= 船の名前
+
+Crew pods
+= 乗組員モジュール
+
+Fuel tanks
+= 燃料タンク
+
+High-efficiency fuel systems
+= 高効率燃料システム
+
+Your house
+= 自分の家
+
+Plots
+= 陰謀
+
+In the church
+= 教会に属している
+
+Infantry
+= 歩兵
+
+Knights
+= 騎士
+
+Ballistae
+= バリスタ
+
+Catapults
+= カタパルト
+
+Siege towers
+= 攻城塔
+
+Territories
+= 領地
+
+Castle built (%)
+= 城の完成度 (%)
+
+Close the game first. Armor goes up to what each 'Mech or vehicle was built with.
+= 先にゲームを閉じてください。装甲は各メックや車両の製造時の値まで上げられます。
+
+Resource points
+= リソースポイント
+
+Armor of the 'Mechs
+= メックの装甲
+
+Center torso
+= 胴中央
+
+Left torso
+= 左胴
+
+Right torso
+= 右胴
+
+Rear center torso
+= 胴中央後部
+
+Rear left torso
+= 左胴後部
+
+Rear right torso
+= 右胴後部
+
+Armor of the vehicles
+= 車両の装甲
+
+Front
+= 前面
+
+Left side
+= 左側面
+
+Right side
+= 右側面
+
+Rear
+= 後面
+
+The memory card file of an emulator, or one save taken from it. You can change coins and energy.
+= エミュレーターのメモリーカードファイル、またはそこから取り出したセーブ1件です。コインとエネルギーを変更できます。
+
+Game screen: lives, health, ammo and weapons
+= ゲーム画面: 残機、体力、弾薬、武器
+
+Game screen: food, timber, iron and gold, the difficulty, and your relations with the other houses
+= ゲーム画面: 食料、木材、鉄、金、難易度、ほかの家との関係
+
+Game screen: resource points, the skills of your pilots, and the armor of every 'Mech and vehicle
+= ゲーム画面: リソースポイント、パイロットの技能、すべてのメックと車両の装甲
+
+Game screen: money, mega bombs, shields and ship energy
+= ゲーム画面: 資金、メガボム、シールド、機体エネルギー
+
+Game screen: the fuel and crew of your flagship
+= ゲーム画面: 旗艦の燃料と乗組員
+
+Game screen: coins and energy
+= ゲーム画面: コインとエネルギー
 
 Game screen: gold, HP and MP
 = ゲーム画面：ゴールド、HP、MP
@@ -81899,9 +82363,6 @@ Talents bought
 Darkness guns
 = ダークネスガン
 
-Game screen: essence to spend. Talents and ammo are shown
-= ゲーム画面: 使えるエッセンス。タレントと弾薬は表示のみ
-
 # src/fmt/pc/blood_knights.rs
 
 autosave0.sav and its neighbours from Documents\\BloodKnights\\save. Your gold. Close the game first.
@@ -82002,7 +82463,6 @@ High scores 10
 Game screen: the scores in all ten high score tables
 = ゲーム画面:全10種類のハイスコア表のスコア
 
-
 Matchsticks
 = マッチ
 
@@ -82041,6 +82501,254 @@ Horse {0}
 
 Officer {0}
 = 武将{0}
+
+Game screen: essence to spend and relics. Talents and ammo are shown
+= ゲーム画面: 使えるエッセンスとレリック。タレントと弾薬は表示のみ
+
+campaign.mlk. The money of every save slot. Close the game first.
+= campaign.mlk。すべてのセーブスロットの所持金。先にゲームを閉じてください。
+
+The files named with 32 letters and digits. Experience and the count of every item, listed by the game's own item numbers. Close the game first.
+= 32 文字の英数字の名前が付いたファイル。経験値と、ゲーム内の番号で並ぶ各アイテムの数。先にゲームを閉じてください。
+
+save0.rsf to save9.rsf and the checkpoint files. Health, armor, cash, weapon upgrades and ammo. Weapons are listed by the game's own numbers. Restarting a level goes back to what you had when it began. Close the game first.
+= save0.rsf から save9.rsf とチェックポイントのファイル。体力、アーマー、現金、武器の強化、弾薬。武器はゲーム内の番号で並びます。レベルをやり直すと、開始時の持ち物に戻ります。先にゲームを閉じてください。
+
+FMF2_Save.sav in the folder of a save slot. Ammo, the flashlight, and the abilities and perks of the Dark Tome that are unlocked. Close the game first.
+= セーブスロットのフォルダーにある FMF2_Save.sav。弾薬、懐中電灯、Dark Tome で解放済みのアビリティとパーク。先にゲームを閉じてください。
+
+gamedata.save in the folder of a saved game (Doom 3, Resurrection of Evil or The Lost Mission). Armor, ammo and weapons. Close the game first.
+= セーブデータのフォルダーにある gamedata.save（Doom 3、Resurrection of Evil、The Lost Mission）。アーマー、弾薬、武器。先にゲームを閉じてください。
+
+A .sav file of the 1999 game, its Gold Edition or Classic 2000. Health, armor, weapons with their ammo, and the saves you have left in the level. Close the game first.
+= 1999 年版、Gold Edition、Classic 2000 の .sav ファイル。体力、アーマー、武器とその弾薬、レベル内の残りセーブ回数。先にゲームを閉じてください。
+
+Prize tokens
+= 景品トークン
+
+Upgrade schematics
+= 強化用の設計図
+
+In reserve
+= 予備
+
+Dark Tome tokens
+= Dark Tome のトークン
+
+Weapon tokens
+= 武器トークン
+
+Dark Tome abilities
+= Dark Tome のアビリティ
+
+Dark Tome perks
+= Dark Tome のパーク
+
+Field charge
+= フィールドチャージ
+
+Predator
+= プレデター
+
+Alien
+= エイリアン
+
+Smartgun
+= スマートガン
+
+Energy pistol
+= エネルギーピストル
+
+Speargun
+= スピアガン
+
+Shoulder cannon
+= ショルダーキャノン
+
+Disc
+= ディスク
+
+Medicomp
+= メディコンプ
+
+Double-barreled shotgun
+= ダブルバレルショットガン
+
+Chaingun
+= チェーンガン
+
+Exotic ammo
+= エキゾチック弾
+
+Game screen: health, armor, weapons with their ammo, and the saves left in the level
+= ゲーム画面: 体力、アーマー、武器とその弾薬、レベル内の残りセーブ回数
+
+Game screen: the money of every save slot
+= ゲーム画面: すべてのセーブスロットの所持金
+
+Game screen: ammo, the flashlight, and the abilities and perks of the Dark Tome
+= ゲーム画面: 弾薬、懐中電灯、Dark Tome のアビリティとパーク
+
+Game screen: experience and the count of every item
+= ゲーム画面: 経験値と各アイテムの数
+
+Game screen: health, armor, cash, weapon upgrades and ammo
+= ゲーム画面: 体力、アーマー、現金、武器の強化、弾薬
+
+the game's own save folder
+= ゲームのセーブフォルダー
+
+files named with 32 letters and digits
+= 32 文字の英数字の名前が付いたファイル
+
+BFG 9000
+= BFG 9000
+
+Savegame1.save to Savegame9.save. The difficulty. Story flags, characters, rooms and objects are in the Tree under the game's own names. Close the game first.
+= Savegame1.save から Savegame9.save。難易度。ストーリーフラグ、キャラクター、部屋、オブジェクトはゲーム内の名前でツリーにあります。先にゲームを閉じてください。
+
+Difficulty (0 Hard, 1 Casual)
+= 難易度（0 ハード、1 カジュアル）
+
+Game screen: the difficulty. Every story flag, character, room and object opens by name in the Tree
+= ゲーム画面: 難易度。ストーリーフラグ、キャラクター、部屋、オブジェクトはツリーで名前付きで開きます
+
+<name>.gk3 from the game folder. The score, who has each item, and the events that have given their points. Close the game first.
+= ゲームフォルダーの <name>.gk3。スコア、各アイテムの持ち主、得点済みの出来事。先にゲームを閉じてください。
+
+Who has it
+= 持ち主
+
+Not found
+= 未発見
+
+Game screen: score, who has each item, and the events that gave points
+= ゲーム画面: スコア、各アイテムの持ち主、得点になった出来事
+
+save<NNN>.dsv from the game's own save folder. Items, and the state of the story under the names the game uses. Close the game first.
+= ゲームのセーブフォルダーにある save<NNN>.dsv。アイテムと、ゲーム内部の名前で並ぶ物語の状態。先にゲームを閉じてください。
+
+.300 rifle rounds
+= .300ライフル弾
+
+A .dsc file from the game's Save folder. The ammo you carry. Close the game first.
+= ゲームのSaveフォルダーにある.dscファイル。所持している弾薬。先にゲームを閉じてください。
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change Macca, the party's HP, MP and stats, items, and ammo.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：マッカ、仲間のHP・MP・能力値、アイテム、弾薬。
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change Raidou's HP and MAG, and the HP and MP of his demons.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：ライドウのHPとMAG、仲魔のHPとMP。
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change weapons and accessories.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：武器、アクセサリー。
+
+A picture (.jpg) from saveGame\\profile.<name> in the game's folder, with the save inside. Health and ammo. Close the game first.
+= ゲームのフォルダー内のsaveGame\\profile.<name>にある画像（.jpg）。中にセーブデータが入っています。体力、弾薬。先にゲームを閉じてください。
+
+AK ammo
+= AKの弾薬
+
+Game screen: Macca, the party's HP, MP and stats, items, and ammo
+= ゲーム画面：マッカ、仲間のHP・MP・能力値、アイテム、弾薬
+
+Game screen: Raidou's HP and MAG, and the HP and MP of his demons
+= ゲーム画面：ライドウのHPとMAG、仲魔のHPとMP
+
+Game screen: weapons and accessories
+= ゲーム画面：武器、アクセサリー
+
+Large health kits
+= 大型回復キット
+
+Laser cartridges
+= レーザーカートリッジ
+
+Max MAG
+= 最大MAG
+
+Medium health kits
+= 中型回復キット
+
+Raidou
+= ライドウ
+
+Rat drones
+= ネズミ型ドローン
+
+Small health kits
+= 小型回復キット
+
+Thunder ammo
+= Thunderの弾薬
+
+save_<date>.save from TYPHOON\\USERS\\<name>\\SAVES in the game's folder. The ammo you carry. Close the game first.
+= ゲームのフォルダー内のTYPHOON\\USERS\\<name>\\SAVESにあるsave_<date>.save。所持している弾薬。先にゲームを閉じてください。
+
+Demon {0}
+= 仲魔{0}
+Game screen: the ghosts you have met and the key items you hold
+= ゲーム画面: 出会ったオバケと手持ちの大事なもの
+
+save_slot_NN.do from the Cloud folder inside the game's folder. The ghosts you have met and the key items you hold. Close the game first.
+= ゲームのフォルダー内の Cloud フォルダーにある save_slot_NN.do。出会ったオバケと手持ちの大事なもの。先にゲームを終了してください。
+
+Pocong
+= Pocong
+
+Karasukan
+= Karasukan
+
+Dark Shade
+= Dark Shade
+
+Gore Surgeon
+= Gore Surgeon
+
+Kuntilanak
+= Kuntilanak
+
+Macan
+= Macan
+
+Tuyul
+= Tuyul
+
+Dark Linda
+= Dark Linda
+
+Buto Ijo
+= Buto Ijo
+
+Palasik
+= Palasik
+
+Pocong Pacul
+= Pocong Pacul
+
+Genderuwo
+= Genderuwo
+
+Blorong
+= Blorong
+
+Clarity
+= 明晰
+
+Curing
+= 治癒
+
+Restore
+= 回復
+
+Missile launcher
+= ミサイルランチャー
+
+Race track {0}
+= コース{0}
+
+Storage chest
+= 収納箱
 
 Game screen: money, difficulty, every character's level, experience, stats and skill levels
 = ゲーム画面：お金、難易度、各キャラクターのレベル・経験値・能力値、スキルレベル

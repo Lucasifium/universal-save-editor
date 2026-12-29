@@ -12,6 +12,7 @@ use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Sid Meier's Civilization save";
+const DOS_KIND: &str = "Civilization save";
 const LEN: usize = 37_856;
 const CIVS: usize = 8;
 const GOLD: usize = 0x138;
@@ -129,7 +130,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.tick(&["Buildings", &name, building], at, Kind::U32, i as u32);
         }
     }
-    Ok(b.finish(KIND, Checksum::Against(count_advances)))
+    Ok(b.finish(if big { KIND } else { DOS_KIND }, Checksum::Against(count_advances)))
 }
 
 /// Moves the number of advances along with the ones that were ticked or taken out.

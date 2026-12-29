@@ -1,0 +1,38 @@
+name = "Grom"
+tab = "Heroes"
+accent = [150, 60, 50]
+kind = "Grom save"
+markers = []
+subtitle = '''saveN.bin or autosave.bin in the game's saves folder. Close the game first.'''
+
+[[tables]]
+title = "Heroes"
+path = "/Heroes"
+cols = [
+    ["Health", "/Health"],
+    ["Most health", "/Most health"],
+    ["Gold", "/Gold"],
+]
+
+[[tables]]
+title = "Weapon skills"
+path = "/Weapon skills"
+cols = [
+    ["Rifle", "/Rifle"],
+    ["Mauser pistol", "/Mauser pistol"],
+    ["MP40", "/MP40"],
+    ["Blunderbuss", "/Blunderbuss"],
+    ["Sawn-off shotgun", "/Sawn-off shotgun"],
+    ["Sword", "/Sword"],
+    ["Knife", "/Knife"],
+    ["Grenade", "/Grenade"],
+    ["Small grenade", "/Small grenade"],
+    ["Panzerfaust", "/Panzerfaust"],
+    ["Mine detector", "/Mine detector"],
+    ["Dorje", "/Dorje"],
+]
+
+[[lists]]
+title = "Items"
+path = "/Items"
+shape = "map"
