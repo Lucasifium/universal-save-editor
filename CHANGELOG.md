@@ -12,6 +12,23 @@
 - Thea 2: The Shattering: a screen for the gods and trait cards open for a new game.
 - UK Truck Simulator: a screen for money, reputation, trucks, garages and cities.
 - Zorro The Chronicles: a screen for Zorro Points.
+- New game: Secrets of Grindea (money, level, skill points and item counts).
+- New game: MiChangSheng (spirit stones, experience, HP, aptitude and lifespan).
+- New game: Bomb Rush Cyberfunk (reputation in each area, unlocked characters and locked abilities).
+- New game: Spaceflight Simulator (the fuel in every rocket tank).
+- New game: Wo Long: Fallen Dynasty (Copper, Genuine Qi and Accolades).
+- New game: Session: Skate Sim (money, sponsor standing and park objects).
+- New game: Tavern Manager Simulator (gold, debt, prestige, stock and staff experience).
+- New game: Five Nights at Freddy's: Help Wanted 2 (coins).
+- New game: Breathedge (health, oxygen, hunger, thirst, battery and temperature).
+- New game: Crossy Road (coins and high score).
+- New game: SUPERHOT (the finished story and unlock switches).
+- New game: Tale of Wuxia and Tale of Wuxia: The Pre-Sequel (money, stats and items).
+- New game: Demon Slayer: The Hinokami Chronicles, PlayStation and Switch saves (Kimetsu Points and items).
+- New game: Okami HD (money, praise, items and treasures of every slot).
+- New game: Fast Food Simulator (money, level, experience and the day).
+- New game: NEO Scavenger (money).
+- New game: House of Legacy (money, yuanbao and food).
 - Company of Heroes: a screen for squad veterancy.
 - SteamWorld Dig: a screen for experience, orbs, depth and deaths.
 - Battletoads: a screen for difficulty and the score, grade and time of each level.

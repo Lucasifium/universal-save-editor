@@ -1,0 +1,26 @@
+name = "Bomb Rush Cyberfunk"
+tab = "Crew"
+accent = [240, 90, 160]
+kind = "Bomb Rush Cyberfunk save"
+markers = ["/Reputation"]
+subtitle = '''GameProgress0.brp, one for each save slot. Close the game first.'''
+tiles = [
+]
+
+[[tables]]
+title = "Reputation"
+path = "/Reputation"
+name = []
+cols = [["Reputation", "/Reputation"]]
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+name = []
+cols = [["Unlocked", "/Unlocked"]]
+
+[[tables]]
+title = "Locks"
+path = "/Locks"
+name = []
+cols = [["Locked", "/Locked"]]
