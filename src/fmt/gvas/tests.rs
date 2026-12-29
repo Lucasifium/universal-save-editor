@@ -1495,3 +1495,28 @@ fn a_size_ahead_of_the_properties_follows_edits() {
         assert_eq!(*super::parse(&out).unwrap().view, *t.view);
     }
 }
+
+/// Ready or Not's commander file: one with the game's checksum is only shown.
+#[test]
+fn a_commander_file_with_a_checksum_is_only_shown() {
+    let file = |sum: Option<i32>| {
+        let mut d = header("/Script/ReadyOrNot.CommanderProfile");
+        d.extend(prop("Campaign", "ObjectProperty", &[], &fs("/Game/CD_ReadyOrNot"), false));
+        d.extend(prop("Missions", "IntProperty", &[], &3i32.to_le_bytes(), false));
+        if let Some(n) = sum {
+            d.extend(prop("GameChecksum", "IntProperty", &[], &n.to_le_bytes(), false));
+        }
+        d.extend(fs("None"));
+        d.extend(0i32.to_le_bytes());
+        d
+    };
+    let mut open = parse(&file(None)).unwrap();
+    assert!(open.note.is_none());
+    open.set("/Missions", json!(4)).unwrap();
+    let d = file(Some(-1));
+    let mut locked = parse(&d).unwrap();
+    assert!(locked.editable.is_empty() && locked.note.is_some());
+    assert!(locked.read_only_reason("/Missions").contains("checksum"));
+    let _ = locked.set("/Missions", json!(4));
+    assert_eq!(locked.to_bytes().unwrap(), d);
+}

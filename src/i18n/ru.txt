@@ -71071,8 +71071,8 @@ Careers and sandboxes from %USERPROFILE%\Saved Games\Frontier Developments\Juras
 Chitose
 = Chitose
 
-CommanderSlot000.sav from %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames. The officers of your station: their trait, missions, years of service and stress. Stress runs from 0 to 1 and is only in the file for officers who have some. Close the game first.
-= CommanderSlot000.sav из %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames. Бойцы вашего участка: черта, задания, годы службы и стресс. Стресс идёт от 0 до 1 и записан только у тех, у кого он есть. Сначала закройте игру.
+CommanderSlot000.sav from %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames. The officers of your station: their trait, missions, years of service and stress. Stress runs from 0 to 1 and is only in the file for officers who have some. A file with the game's checksum in it opens for viewing only. Close the game first.
+= CommanderSlot000.sav из %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames. Бойцы вашего участка: черта, задания, годы службы и стресс. Стресс идёт от 0 до 1 и записан только у тех, у кого он есть. Файл с контрольной суммой игры можно только просматривать. Сначала закройте игру.
 
 Crazy Delivery, course {0}
 = Crazy Delivery, трасса {0}
@@ -71092,8 +71092,8 @@ Game screen: every character's traits and trait points, archetype levels, materi
 Game screen: money, the upgrades of the Goromaru and the best scores of the minigames. The save is decrypted, with its checksum kept right
 = Игровой экран: деньги, улучшения корабля Goromaru и лучшие результаты мини-игр. Сохранение расшифровывается, контрольная сумма остаётся верной
 
-Game screen: the best rating, best time and times completed of every mission (LevelStats.sav), and the missions and grades that open rewards (MetaGameProfile.sav). Commander mode (CommanderSlot000.sav): every officer's trait, missions, years of service and stress
-= Экран игры: лучший результат, лучшее время и число прохождений каждого задания (LevelStats.sav), а также задания и оценки, открывающие награды (MetaGameProfile.sav). Режим командира (CommanderSlot000.sav): черта, задания, годы службы и стресс каждого бойца
+Game screen: the best rating, best time and times completed of every mission (LevelStats.sav), and the missions and grades that open rewards (MetaGameProfile.sav). Commander mode (CommanderSlot000.sav): every officer's trait, missions, years of service and stress (a file with the game's checksum in it can only be viewed)
+= Экран игры: лучший результат, лучшее время и число прохождений каждого задания (LevelStats.sav), а также задания и оценки, открывающие награды (MetaGameProfile.sav). Режим командира (CommanderSlot000.sav): черта, задания, годы службы и стресс каждого бойца (файл с контрольной суммой игры можно только просматривать)
 
 Game screen: the best score and best time of every mission, on normal and on hard. The save's encryption and checksum are redone on write
 = Игровой экран: лучший результат и лучшее время каждого задания на обычной и высокой сложности. Шифрование и контрольная сумма сохранения пересчитываются при записи
@@ -71214,3 +71214,6 @@ profile.sav from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, in the folder named af
 
 save_0.sav, save_1.sav and so on from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, in the folder named after your account: one file for each character. Shows the places, bosses and items that the campaign and the adventure rolled, and the area each is in. A new difficulty counts for the world as it is, without a new roll. Close the game first.
 = save_0.sav, save_1.sav и так далее из %LOCALAPPDATA%\Remnant2\Saved\SaveGames, в папке с именем вашей учётной записи: по файлу на персонажа. Показывает места, боссов и предметы, выпавшие в кампании и приключении, и область, где они находятся. Новая сложность действует для мира как он есть, без нового броска. Сначала закройте игру.
+
+This commander file has a checksum from the game that the editor can't work out again, so it opens for viewing only.
+= В этом файле командира есть контрольная сумма игры, которую редактор не может пересчитать, поэтому его можно только просматривать.
