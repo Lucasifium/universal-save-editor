@@ -7,6 +7,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | What | By | Licence |
 |---|---|---|
 | [webfishing-save-editor (WEBFISHING lure, bait and clothing ids and names)](https://github.com/NotNite/webfishing-save-editor) | NotNite | MIT |
+| [OriginEdit (where Okami HD keeps each slot's money, praise, items and treasures, and its checksum)](https://github.com/Shintensu/OriginEdit) | Shintensu | MIT |
 | [Wortoles (Wartales save layout and item names)](https://github.com/geofmigliacci/wortoles) | Geoffrey Migliacci | MIT |
 | [fallout-shelter-save-editor (Fallout Shelter weapon, outfit, junk and recipe ids and names)](https://github.com/dneverson/fallout-shelter-save-editor) | dneverson | MIT |
 | [snowrunner-save-editor (SnowRunner map names and where garages, watchtowers and upgrades are kept)](https://github.com/randombits-dev/snowrunner-save-editor) | Matthew Nienow | MIT |

@@ -602,6 +602,7 @@ pub mod wild_arms;
 pub mod vagrant_story;
 pub mod lunar_sss;
 pub mod bof3;
+pub mod okami;
 pub mod legend_of_legaia;
 pub mod legend_of_dragoon;
 pub mod gow_ps2;
@@ -1435,6 +1436,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if legend_of_legaia::looks_like(d) {
         if let Ok(t) = legend_of_legaia::parse(d) {
+            return Some(t);
+        }
+    }
+    if okami::looks_like(d) {
+        if let Ok(t) = okami::parse(d) {
             return Some(t);
         }
     }

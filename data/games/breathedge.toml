@@ -1,0 +1,21 @@
+name = "Breathedge"
+tab = "Survivor"
+accent = [60, 130, 170]
+kind = "Unreal Engine save (BP_GameData_C)"
+markers = ["/CharacterStats/HP_Current_2_2C9FE47D415B8617AED8FE83D0E30974", "/CharacterStats/Oxygen_Current_6_BD2F6A564D5217BF0A5864BBF5322DD5"]
+subtitle = '''SaveGame files from %LOCALAPPDATA%\Breathedge\Saved\SaveGames. Close the game first.'''
+tiles = [
+    ["Health", "/CharacterStats/HP_Current_2_2C9FE47D415B8617AED8FE83D0E30974"],
+    ["Oxygen", "/CharacterStats/Oxygen_Current_6_BD2F6A564D5217BF0A5864BBF5322DD5"],
+]
+
+[[sections]]
+title = "Survivor"
+rows = [
+    ["Health", "/CharacterStats/HP_Current_2_2C9FE47D415B8617AED8FE83D0E30974"],
+    ["Oxygen", "/CharacterStats/Oxygen_Current_6_BD2F6A564D5217BF0A5864BBF5322DD5"],
+    ["Hunger", "/CharacterStats/Hunger_Current_10_D4A09F834125D201DCDF97A9D3D6709A"],
+    ["Thirst", "/CharacterStats/Thirst_Current_14_7A54B594490A58A01868BB917BBB31CB"],
+    ["Battery", "/CharacterStats/Battery_Current_23_B475E4814625B3247CB69FAF3AEB63F5"],
+    ["Temperature", "/CharacterStats/Temperature_Current_25_2CE909884B6CD6BE8E40AFADF5AF41D6"],
+]

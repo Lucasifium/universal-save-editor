@@ -70253,3 +70253,120 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 
 {0}: bonuses
 = {0}: premie
+
+SaveGame files from %LOCALAPPDATA%\Breathedge\Saved\SaveGames. Close the game first.
+= SaveGame z %LOCALAPPDATA%\Breathedge\Saved\SaveGames. Najpierw zamknij grę.
+
+latest-save.dat from the game's save folder. Close the game first.
+= latest-save.dat z folderu zapisów gry. Najpierw zamknij grę.
+
+The DefaultData save from the PlayStation or Switch version.
+= Zapis DefaultData z wersji na PlayStation lub Switcha.
+
+Kimetsu Points
+= Punkty Kimetsu
+
+ProjectBakery_EA_SaveWorld1.sav from %LOCALAPPDATA%\ProjectBakery\Saved\SaveGames. Close the game first.
+= ProjectBakery_EA_SaveWorld1.sav z %LOCALAPPDATA%\ProjectBakery\Saved\SaveGames. Najpierw zamknij grę.
+
+Slot0.sav from the game's SaveGames folder. Close the game first.
+= Slot0.sav z folderu SaveGames gry. Najpierw zamknij grę.
+
+GameData.es3 from the game's save folder. Close the game first.
+= GameData.es3 z folderu zapisów gry. Najpierw zamknij grę.
+
+Yuanbao
+= Yuanbao
+
+nsSGv1.sol from the game's Flash save folder. Close the game first.
+= nsSGv1.sol z folderu zapisów Flash gry. Najpierw zamknij grę.
+
+The OKAMI file from Steam's userdata folder, with all 30 slots. Close the game first.
+= Plik OKAMI z folderu userdata Steama ze wszystkimi 30 slotami. Najpierw zamknij grę.
+
+Amaterasu
+= Amaterasu
+
+Praise
+= Pochwały
+
+Total praise
+= Łączne pochwały
+
+PlayerInventorySaveSlot.sav from %LOCALAPPDATA%\SessionGame\Saved\SaveGames. Close the game first.
+= PlayerInventorySaveSlot.sav z %LOCALAPPDATA%\SessionGame\Saved\SaveGames. Najpierw zamknij grę.
+
+Skater
+= Skater
+
+Sponsors
+= Sponsorzy
+
+Rockets.txt from the world's Persistent folder. A tank holds from 0 (empty) to 1 (full). Close the game first.
+= Rockets.txt z folderu Persistent świata. Zbiornik mieści od 0 (pusty) do 1 (pełny). Najpierw zamknij grę.
+
+The .hot save files. Close the game first.
+= Pliki zapisu .hot. Najpierw zamknij grę.
+
+Save files from the game's SaveData folder. Close the game first.
+= Pliki zapisu z folderu SaveData gry. Najpierw zamknij grę.
+
+Save0.xml from %USERPROFILE%\AppData\LocalLow\OneMoreTime\Tavern Manager Simulator. Close the game first.
+= Save0.xml z %USERPROFILE%\AppData\LocalLow\OneMoreTime\Tavern Manager Simulator. Najpierw zamknij grę.
+
+SAVEDATA.BIN from Documents\KoeiTecmo\WoLong\Savedata. Close the game first.
+= SAVEDATA.BIN z Documents\KoeiTecmo\WoLong\Savedata. Najpierw zamknij grę.
+
+Genuine Qi
+= Prawdziwe Qi
+
+Accolades
+= Zaszczyty
+
+Game screen: health, oxygen, hunger, thirst, battery and temperature
+= Ekran gry: zdrowie, tlen, głód, pragnienie, bateria i temperatura
+
+Game screen: coins and your high score
+= Ekran gry: monety i twój rekord
+
+the game's save folder
+= folder zapisów gry
+
+Game screen: Kimetsu Points and item counts, from the PlayStation and Switch versions
+= Ekran gry: punkty Kimetsu i liczby przedmiotów z wersji na PlayStation i Switcha
+
+a save exported from the console
+= zapis wyeksportowany z konsoli
+
+Game screen: money, level, experience and the day
+= Ekran gry: pieniądze, poziom, doświadczenie i dzień
+
+Game screen: money, yuanbao, food, vegetables and meat
+= Ekran gry: pieniądze, yuanbao, żywność, warzywa i mięso
+
+the game's Flash save folder
+= folder zapisów Flash gry
+
+Game screen: money, praise, items and treasures of every save slot
+= Ekran gry: pieniądze, pochwały, przedmioty i skarby każdego slotu
+
+Game screen: money, sponsor standing and park objects
+= Ekran gry: pieniądze, pozycja u sponsorów i obiekty parku
+
+Game screen: the fuel in every tank of your rockets
+= Ekran gry: paliwo w każdym zbiorniku twoich rakiet
+
+Game screen: the finished story and unlock-everything switches
+= Ekran gry: przełączniki ukończonej fabuły i odblokowania wszystkiego
+
+Game screen: money, attack, defence, stamina, mood, bag counts and friendship
+= Ekran gry: pieniądze, atak, obrona, wytrzymałość, nastrój, liczby w torbie i przyjaźń
+
+Game screen: money, attribute points and item counts
+= Ekran gry: pieniądze, punkty atrybutów i liczby przedmiotów
+
+Game screen: gold, debt, prestige, stock and staff experience
+= Ekran gry: złoto, dług, prestiż, zapasy i doświadczenie personelu
+
+Game screen: Copper, Genuine Qi and Accolades
+= Ekran gry: miedź, Prawdziwe Qi i zaszczyty

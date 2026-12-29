@@ -2,6 +2,20 @@
 
 ## Unreleased
 
+- New game: Spaceflight Simulator (the fuel in every rocket tank).
+- New game: Wo Long: Fallen Dynasty (Copper, Genuine Qi and Accolades).
+- New game: Session: Skate Sim (money, sponsor standing and park objects).
+- New game: Tavern Manager Simulator (gold, debt, prestige, stock and staff experience).
+- New game: Five Nights at Freddy's: Help Wanted 2 (finished story and unlock-everything switches).
+- New game: Breathedge (health, oxygen, hunger, thirst, battery and temperature).
+- New game: Crossy Road (coins and high score).
+- New game: SUPERHOT (the finished story and unlock switches).
+- New game: Tale of Wuxia and Tale of Wuxia: The Pre-Sequel (money, stats and items).
+- New game: Demon Slayer: The Hinokami Chronicles, PlayStation and Switch saves (Kimetsu Points and items).
+- New game: Okami HD (money, praise, items and treasures of every slot).
+- New game: Fast Food Simulator (money, level, experience and the day).
+- New game: NEO Scavenger (money, attribute points and items).
+- New game: House of Legacy (money, yuanbao and food).
 - New game: Revenge of the Savage Planet (stash, bag and cash). Its saves opened on the screen of Journey to the Savage Planet before.
 - Saves of some games opened on another game's screen: Middle-earth: Shadow of Mordor on Sekiro's, Dragon Ball Z: Budokai Tenkaichi 3 on Budokai Tenkaichi 2's, Call of Duty: Black Ops Cold War on FTL's, and long lists in JSON files on Touhou Luna Nights'. They no longer do.
 - DOOM: saves of versions 1.1 and 1.2 open with their screen.

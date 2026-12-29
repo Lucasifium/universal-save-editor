@@ -70249,3 +70249,120 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 
 {0}: bonuses
 = {0}: бонусы
+
+SaveGame files from %LOCALAPPDATA%\Breathedge\Saved\SaveGames. Close the game first.
+= SaveGame из %LOCALAPPDATA%\Breathedge\Saved\SaveGames. Сначала закройте игру.
+
+latest-save.dat from the game's save folder. Close the game first.
+= latest-save.dat из папки сохранений игры. Сначала закройте игру.
+
+The DefaultData save from the PlayStation or Switch version.
+= Сохранение DefaultData из версии для PlayStation или Switch.
+
+Kimetsu Points
+= Очки Кимэцу
+
+ProjectBakery_EA_SaveWorld1.sav from %LOCALAPPDATA%\ProjectBakery\Saved\SaveGames. Close the game first.
+= ProjectBakery_EA_SaveWorld1.sav из %LOCALAPPDATA%\ProjectBakery\Saved\SaveGames. Сначала закройте игру.
+
+Slot0.sav from the game's SaveGames folder. Close the game first.
+= Slot0.sav из папки SaveGames игры. Сначала закройте игру.
+
+GameData.es3 from the game's save folder. Close the game first.
+= GameData.es3 из папки сохранений игры. Сначала закройте игру.
+
+Yuanbao
+= Юаньбао
+
+nsSGv1.sol from the game's Flash save folder. Close the game first.
+= nsSGv1.sol из папки сохранений Flash игры. Сначала закройте игру.
+
+The OKAMI file from Steam's userdata folder, with all 30 slots. Close the game first.
+= Файл OKAMI из папки userdata Steam со всеми 30 слотами. Сначала закройте игру.
+
+Amaterasu
+= Аматэрасу
+
+Praise
+= Хвала
+
+Total praise
+= Всего хвалы
+
+PlayerInventorySaveSlot.sav from %LOCALAPPDATA%\SessionGame\Saved\SaveGames. Close the game first.
+= PlayerInventorySaveSlot.sav из %LOCALAPPDATA%\SessionGame\Saved\SaveGames. Сначала закройте игру.
+
+Skater
+= Скейтер
+
+Sponsors
+= Спонсоры
+
+Rockets.txt from the world's Persistent folder. A tank holds from 0 (empty) to 1 (full). Close the game first.
+= Rockets.txt из папки Persistent мира. Уровень бака от 0 (пустой) до 1 (полный). Сначала закройте игру.
+
+The .hot save files. Close the game first.
+= Файлы сохранений .hot. Сначала закройте игру.
+
+Save files from the game's SaveData folder. Close the game first.
+= Файлы сохранений из папки SaveData игры. Сначала закройте игру.
+
+Save0.xml from %USERPROFILE%\AppData\LocalLow\OneMoreTime\Tavern Manager Simulator. Close the game first.
+= Save0.xml из %USERPROFILE%\AppData\LocalLow\OneMoreTime\Tavern Manager Simulator. Сначала закройте игру.
+
+SAVEDATA.BIN from Documents\KoeiTecmo\WoLong\Savedata. Close the game first.
+= SAVEDATA.BIN из Documents\KoeiTecmo\WoLong\Savedata. Сначала закройте игру.
+
+Genuine Qi
+= Истинная ци
+
+Accolades
+= Почести
+
+Game screen: health, oxygen, hunger, thirst, battery and temperature
+= Экран игры: здоровье, кислород, голод, жажда, заряд и температура
+
+Game screen: coins and your high score
+= Экран игры: монеты и ваш рекорд
+
+the game's save folder
+= папка сохранений игры
+
+Game screen: Kimetsu Points and item counts, from the PlayStation and Switch versions
+= Экран игры: очки Кимэцу и количество предметов из версий для PlayStation и Switch
+
+a save exported from the console
+= сохранение, экспортированное с консоли
+
+Game screen: money, level, experience and the day
+= Экран игры: деньги, уровень, опыт и день
+
+Game screen: money, yuanbao, food, vegetables and meat
+= Экран игры: деньги, юаньбао, еда, овощи и мясо
+
+the game's Flash save folder
+= папка сохранений Flash игры
+
+Game screen: money, praise, items and treasures of every save slot
+= Экран игры: деньги, хвала, предметы и сокровища каждого слота
+
+Game screen: money, sponsor standing and park objects
+= Экран игры: деньги, статус у спонсоров и объекты парка
+
+Game screen: the fuel in every tank of your rockets
+= Экран игры: топливо в каждом баке ваших ракет
+
+Game screen: the finished story and unlock-everything switches
+= Экран игры: переключатели пройденного сюжета и открытия всего
+
+Game screen: money, attack, defence, stamina, mood, bag counts and friendship
+= Экран игры: деньги, атака, защита, выносливость, настроение, количество в сумке и дружба
+
+Game screen: money, attribute points and item counts
+= Экран игры: деньги, очки характеристик и количество предметов
+
+Game screen: gold, debt, prestige, stock and staff experience
+= Экран игры: золото, долг, престиж, запасы и опыт персонала
+
+Game screen: Copper, Genuine Qi and Accolades
+= Экран игры: медь, истинная ци и почести
