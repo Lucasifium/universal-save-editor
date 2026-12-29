@@ -1,0 +1,140 @@
+!kind|Hyrule Warriors save
+!size|300000
+!big
+!is|0|15010500
+Player>Rupees|14c|u32|0..9999999
+Materials>Metal Plate|13d2c|u16|0..999
+Materials>Monster Tooth|13d2e|u16|0..999
+Materials>Old Rag|13d30|u16|0..999
+Materials>Soldier's Uniform|13d32|u16|0..999
+Materials>Rock|13d34|u16|0..999
+Materials>Aeralfos Leather|13d36|u16|0..999
+Materials>Fiery Aeralfos Leather|13d38|u16|0..999
+Materials>Gibdo Bandage|13d3a|u16|0..999
+Materials>ReDead Bandage|13d3c|u16|0..999
+Materials>Lizalfos Scale|13d3e|u16|0..999
+Materials>Dinolfos Fang|13d40|u16|0..999
+Materials>Moblin Flank|13d42|u16|0..999
+Materials>Shield-Moblin Helmet|13d44|u16|0..999
+Materials>Piece of Darknut Armor|13d46|u16|0..999
+Materials>Stalmaster Wrist Bone|13d48|u16|0..999
+Materials>Big Poe Necklace|13d4a|u16|0..999
+Materials>Essence of Icy Big Poe|13d4c|u16|0..999
+Materials>Hylian Captain Gauntlet|13d4e|u16|0..999
+Materials>Goron Armor Breastplate|13d50|u16|0..999
+Materials>Ganon's Mane|13d52|u16|0..999
+Materials>King Dodongo's Claws|13d54|u16|0..999
+Materials>Gohma's Acid|13d56|u16|0..999
+Materials>Manhandla's Toxic Dust|13d58|u16|0..999
+Materials>Argorok's Embers|13d5a|u16|0..999
+Materials>The Imprisoned's Scales|13d5c|u16|0..999
+Materials>Cia's Bracelet|13d5e|u16|0..999
+Materials>Volga's Helmet|13d60|u16|0..999
+Materials>Wizzro's Robe|13d62|u16|0..999
+Materials>Link's Boots|13d64|u16|0..999
+Materials>Lana's Hair Clip|13d66|u16|0..999
+Materials>Zelda's Brooch|13d68|u16|0..999
+Materials>Impa's Hair Band|13d6a|u16|0..999
+Materials>Ganondorf's Gauntlet|13d6c|u16|0..999
+Materials>Sheik's Kunai|13d6e|u16|0..999
+Materials>Darunia's Spikes|13d70|u16|0..999
+Materials>Ruto's Earrings|13d72|u16|0..999
+Materials>Agitha's Basket|13d74|u16|0..999
+Materials>Midna's Hair|13d76|u16|0..999
+Materials>Fi's Heels|13d78|u16|0..999
+Materials>Ghirahim's Sash|13d7a|u16|0..999
+Materials>Zant's Magic Gem|13d7c|u16|0..999
+Materials>Round Aeralfos Shield|13d7e|u16|0..999
+Materials>Fiery Aeralfos Wing|13d80|u16|0..999
+Materials>Heavy Gibdo Sword|13d82|u16|0..999
+Materials>ReDead Knight Ashes|13d84|u16|0..999
+Materials>Lizalfos Gauntlet|13d86|u16|0..999
+Materials>Dinolfos Arm Guard|13d88|u16|0..999
+Materials>Moblin Spear|13d8a|u16|0..999
+Materials>Metal Moblin Shield|13d8c|u16|0..999
+Materials>Large Darknut Sword|13d8e|u16|0..999
+Materials>Stalmaster's Skull|13d90|u16|0..999
+Materials>Big Poe's Lantern|13d92|u16|0..999
+Materials>Icy Big Poe's Talisman|13d94|u16|0..999
+Materials>Holy Hylian Shield|13d96|u16|0..999
+Materials>Thick Goron Helmet|13d98|u16|0..999
+Materials>Ganon's Fang|13d9a|u16|0..999
+Materials>King Dodongo's Crystal|13d9c|u16|0..999
+Materials>Gohma's Lens|13d9e|u16|0..999
+Materials>Manhandla's Sapling|13da0|u16|0..999
+Materials>Argorok's Stone|13da2|u16|0..999
+Materials>The Imprisoned's Pillar|13da4|u16|0..999
+Materials>Cia's Staff|13da6|u16|0..999
+Materials>Volga's Dragon Spear|13da8|u16|0..999
+Materials>Wizzro's Ring|13daa|u16|0..999
+Materials>Link's Scarf|13dac|u16|0..999
+Materials>Lana's Cloak|13dae|u16|0..999
+Materials>Zelda's Tiara|13db0|u16|0..999
+Materials>Impa's Breastplate|13db2|u16|0..999
+Materials>Ganondorf's Jewel|13db4|u16|0..999
+Materials>Sheik's Turban|13db6|u16|0..999
+Materials>Darunia's Bracelet|13db8|u16|0..999
+Materials>Ruto's Scale|13dba|u16|0..999
+Materials>Agitha's Pendant|13dbc|u16|0..999
+Materials>Midna's Fused Shadow|13dbe|u16|0..999
+Materials>Fi's Crystal|13dc0|u16|0..999
+Materials>Ghirahim's Cape|13dc2|u16|0..999
+Materials>Zant's Helmet|13dc4|u16|0..999
+%Characters|8c184|38|Link=0|Zelda=1|Sheik=2|Impa=3|Ganondorf=4|Darunia=5|Ruto=6|Agitha=7|Midna=8|Fi=9|Ghirahim=10|Zant=11|Lana=13
+Level|7|u8+1|1..255
+Experience|8|u32|0..12842457
+Attack|0|u16|-
+%
+%Characters|8cb24|38|Cia=0|Volga=1|Wizzro=2|Twili Midna=3|Young Link=4|Tingle=5|Linkle=8|Skull Kid=9|Toon Link=10|Tetra=11|King Daphnes=12|Medli=13|Marin=14|Toon Zelda=15|Ravio=16|Yuga=17
+Level|7|u8+1|1..255
+Experience|8|u32|0..12842457
+Attack|0|u16|-
+%
+Adventure Map>Compass|141e8|u8|0..5
+Adventure Map>Bombs|141e9|u8|0..5
+Adventure Map>Candle|141ea|u8|0..5
+Adventure Map>Ladder|141eb|u8|0..5
+Adventure Map>Power Bracelet|141ec|u8|0..5
+Adventure Map>Water Bombs|141ed|u8|0..5
+Adventure Map>Digging Mitts|141ee|u8|0..5
+Adventure Map>Ice Arrow|141ef|u8|0..5
+Adventure Map>Raft|141f0|u8|0..5
+Adventure Map>Hookshot|141f1|u8|0..5
+Adventure Map>Recorder|141f2|u8|0..5
+Adventure Map>Goddess's Harp|141f3|u8|0..5
+Master Quest Map>Compass|19240|u8|0..5
+Master Quest Map>Bombs|19241|u8|0..5
+Master Quest Map>Candle|19242|u8|0..5
+Master Quest Map>Ladder|19243|u8|0..5
+Master Quest Map>Power Bracelet|19244|u8|0..5
+Master Quest Map>Water Bombs|19245|u8|0..5
+Master Quest Map>Digging Mitts|19246|u8|0..5
+Master Quest Map>Ice Arrow|19247|u8|0..5
+Master Quest Map>Raft|19248|u8|0..5
+Master Quest Map>Hookshot|19249|u8|0..5
+Master Quest Map>Recorder|1924a|u8|0..5
+Master Quest Map>Goddess's Harp|1924b|u8|0..5
+Twilight Map>Compass|1ba6c|u8|0..5
+Twilight Map>Bombs|1ba6d|u8|0..5
+Twilight Map>Water Bombs|1ba71|u8|0..5
+Twilight Map>Digging Mitts|1ba72|u8|0..5
+Twilight Map>Lantern|1ba78|u8|0..5
+Twilight Map>Jar|1ba79|u8|0..5
+Twilight Map>Fishing Rod|1ba7a|u8|0..5
+Twilight Map>Clawshot|1ba7b|u8|0..5
+Twilight Map>Spinner|1ba7c|u8|0..5
+Twilight Map>Ooccoo|1ba7d|u8|0..5
+Twilight Map>Tears of Light|1ba7e|u8|0..5
+Twilight Map>Tears of Twilight|1ba7f|u8|0..5
+Termina Map>Compass|1e298|u8|0..5
+Termina Map>Bombs|1e299|u8|0..5
+Termina Map>Ice Arrow|1e29f|u8|0..5
+Termina Map>Song of Time|1e2ac|u8|0..5
+Termina Map>Inverted Song of Time|1e2ad|u8|0..5
+Termina Map>Deku Stick|1e2ae|u8|0..5
+Termina Map>Deku Mask|1e2af|u8|0..5
+Termina Map>Goron Mask|1e2b0|u8|0..5
+Termina Map>Zora Mask|1e2b1|u8|0..5
+Termina Map>Mask of Truth|1e2b2|u8|0..5
+Termina Map>Majora's Mask|1e2b3|u8|0..5
+Termina Map>Giant Summon|1e2b4|u8|0..5

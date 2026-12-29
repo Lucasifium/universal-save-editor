@@ -1,0 +1,29 @@
+name = "Lara Croft and the Guardian of Light"
+tab = "Lara"
+accent = [170, 110, 50]
+kind = "Lara Croft and the Guardian of Light save"
+markers = ["/Weapons/Handgun/Owned"]
+subtitle = '''autosave.lcgolsave. Levels, weapons, artifacts and relics. What is equipped can't be taken away. Close the game first.'''
+tiles = [
+    ["Total score", "/Game/Total score"],
+]
+
+[[tables]]
+title = "Levels"
+path = "/Levels"
+cols = [["State", "/State"], ["Best score", "/Best score"]]
+
+[[tables]]
+title = "Weapons"
+path = "/Weapons"
+cols = [["Owned", "/Owned"]]
+
+[[tables]]
+title = "Artifacts"
+path = "/Artifacts"
+cols = [["1st copy", "/1st copy"], ["2nd copy", "/2nd copy"]]
+
+[[tables]]
+title = "Relics"
+path = "/Relics"
+cols = [["Owned", "/Owned"]]
