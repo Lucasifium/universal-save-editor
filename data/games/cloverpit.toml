@@ -1,0 +1,27 @@
+name = "CloverPit"
+tab = "Player"
+accent = [90, 170, 70]
+kind = "JSON"
+markers = ["/gameplayData/cloverTickets", "/runsDone", "/deathsDone"]
+subtitle = '''GameDataFull.json from %USERPROFILE%\AppData\LocalLow\Panik\CloverPit\SaveData\GameData. Clover tickets, spins and run counts. Coins are kept in a packed form and stay in the Tree. Close the game first.'''
+tiles = [
+    ["Clover tickets", "/gameplayData/cloverTickets"],
+]
+
+[[sections]]
+title = "Run"
+rows = [
+    ["Clover tickets", "/gameplayData/cloverTickets"],
+    ["Spins left", "/gameplayData/spinsLeft"],
+    ["Extra spins", "/gameplayData/extraSpins"],
+    ["Interest rate", "/gameplayData/interestRate"],
+]
+
+[[sections]]
+title = "Totals"
+rows = [
+    ["Runs", "/runsDone"],
+    ["Deaths", "/deathsDone"],
+    ["Good endings", "/goodEndingCounter"],
+    ["Bad endings", "/badEndingCounter"],
+]

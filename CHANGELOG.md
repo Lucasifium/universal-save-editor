@@ -52,6 +52,25 @@
 - New game: Tactics Ogre: Reborn (Goth, union level, unit levels and loyalty, faction regard and item counts).
 - New game: Everwind (character level, item counts and gear levels).
 - New game: Need for Speed: Carbon (career cash).
+- Abiotic Factor: a new screen for money, hunger, thirst and the other needs, health, the experience of each skill and item stacks.
+- House Flipper 2: a new screen for money and statistics.
+- It Takes Two: a new screen for the best scores and wins of the minigames.
+- Warhammer Survivors: a new screen for coins, total and lifetime coins.
+- Castlevania: Belmont's Curse: a new screen for level, experience, health and mana fragments and the attack and defence upgrades.
+- Shadow Fight 2: a new screen for coins, gems, level, experience and forge materials.
+- Crab Champions: a new screen for keys, account level and the attempts, wins and streaks of each difficulty.
+- Chrono Ark: a new screen for time money and the gold kept between runs.
+- HASTE: Broken Worlds: a new screen for lives, health, energy and resource of the run in progress.
+- Naruto to Boruto: Shinobi Striker: a new screen for the scrolls of each grade and your rank points.
+- ENDER MAGNOLIA: Bloom in the Mist: a new screen for level, money, rare currency and upgrade points.
+- Ace Combat 8: Wings of Theve: a new screen for MRP, score and aircraft set slots.
+- StarRupture: a new screen for data points and the level and reputation of each corporation.
+- ReStory: Chill Electronics Repairs: a new screen for the money in your wallet.
+- A Dance of Fire and Ice: a new screen for your tries on the first worlds.
+- Rhythm Doctor: a new screen for the rank of each level.
+- CloverPit: a new screen for clover tickets, spins, interest rate and run counts.
+- Kingdom Rush 6: Genesis TD: a new screen for gems, difficulty, items, the stars on each level and each hero's experience.
+- Risk of Rain Returns: a new screen for totals and records across your runs.
 - New game: Revenge of the Savage Planet (stash, bag and cash). Its saves opened on the screen of Journey to the Savage Planet before.
 - New game: Metal Gear Solid V: Ground Zeroes (best scores and times of the missions).
 - Remnant 2 has its own screens: traits, materials, consumables and gear levels of every character, and what your campaign and adventure rolled.
