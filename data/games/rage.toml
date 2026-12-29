@@ -1,0 +1,27 @@
+name = "RAGE"
+tab = "Supplies"
+accent = [190, 120, 50]
+kind = "RAGE save"
+markers = []
+subtitle = '''inventory.rage in the folder of a save. Close the game first.'''
+tiles = [
+    ["Dollars", "/Money/Dollars"],
+    ["Race certificates", "/Money/Race certificates"],
+]
+
+[[sections]]
+title = "Money"
+rows = [
+    ["Dollars", "/Money/Dollars"],
+    ["Race certificates", "/Money/Race certificates"],
+]
+
+[[lists]]
+title = "Ammo"
+path = "/Ammo"
+shape = "map"
+
+[[lists]]
+title = "Ingredients"
+path = "/Ingredients"
+shape = "map"

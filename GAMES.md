@@ -1409,7 +1409,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>R</strong> (95)</summary>
+<summary><strong>R</strong> (96)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1417,6 +1417,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | R.I.P. - Reincarnation Insurance Program | *Profile*: gold coins, crystals and hero levels, from `BTDataSaveGame.sav`. |
 | Rad Rodgers | *Rad*: ammo, extra lives, gems, totals, and the gems and secrets found in every level. |
 | Raft | *World*: the day, time played, time of day, weather and radio tower flag of a world `.rgd`, the game mode (Normal, Easy, Peaceful, Hardcore), and the stacks in every storage box with a Max crafting materials button. Free slots of the storage boxes can be filled with items by name, and the recipes of the research table can be learned one at a time or all at once. A second *Player* screen opens `RGD_Users.rgd` (in the `Player` folder): health, hunger and thirst, and the hotbar and inventory by item name in every world. Its **Max crafting materials** button fills the plain materials you carry (planks, palm leaves, scrap, plastic, rope, stone and the like) to the stack size of 20, and leaves tools, food and blueprints alone. |
+| RAGE | *Supplies*: dollars and the ammunition for every weapon; ingredients and race certificates are shown. |
 | Rain World | *Campaigns*: each slugcat's cycle, food, karma, passages, echoes and reputation with every creature in every region, and the unlocked arenas, creatures and safari regions, from `sav`. The 2018 plain-text `sav.txt` isn't read. |
 | Rally Mechanic Simulator | *Workshop*: money, level, experience and fame. |
 | Rambo: The Video Game | *Rambo*: skill points, rank and experience. |
@@ -1512,7 +1513,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>S</strong> (218)</summary>
+<summary><strong>S</strong> (219)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1676,6 +1677,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Startup Panic | *Company*: cash, trait points, contract points, and the tech, aesthetics, usability and marketing skill, motivation and salary of every employee. |
 | State of Decay 2 | *Resources*: influence, food, medicine, ammo, materials, fuel and parts up to 6,000, and prestige up to 9,999. *Survivors*: the four main skills from 0 to 7 and zombies killed, with fatigue, sickness, trauma and injury you can bring down. *Specializations* from 0 to 7. *Storage*: ammo, medicine, throwables and other stacks. *Vehicles*: fuel, engine, bodywork and fuel tank in percent. From `SaveGameN.sav`, or `SaveUser.sav` for the Legacy Pool. |
 | SteamWorld Dig | *Profiles*: experience, orbs, depth, deaths and time played. |
+| SteamWorld Dig 2 | *Artifacts*: which artifacts you have found; money and upgrade levels are shown. |
 | SteamWorld Heist | *Ship*: water, inventory size and each crew member's experience. |
 | Steel Rats | *Bikers*: junk, and which of the four riders are unlocked |
 | Steel Seed | *Zoe*: Glitch, gadget ammo and energy. |
@@ -2277,7 +2279,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>PlayStation 2</strong> (145)</summary>
+<summary><strong>PlayStation 2</strong> (148)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2339,6 +2341,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Grandia III | *Party*: money, every character's level, experience and stats, items, equipment, magic, mana eggs, skills, skill books. |
 | Guitar Hero | *Career*: the cash of each difficulty, and the best score and stars of every song. |
 | Guitar Hero II | *Career*: the band's cash and the best score of every song on each difficulty. |
+| Guitar Hero III: Legends of Rock | *Songs*: the 24 bonus songs you can buy; the cash of every band is shown. |
 | Gungrave | *Extras*: options and extras. |
 | Half-Life | *Player*: health and armor, flashlight, ammo. |
 | Jak 3 | *Jak* (`bank0.bin` and up in the save folder): Precursor Orbs, Skull Gems, Dark Eco and Light Eco. |
@@ -2352,6 +2355,8 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Madden NFL 2005 to 09 | *Roster*: every player's ratings, age, years pro, jersey number, height and weight in a roster, franchise or own team, by position. |
 | Marvel vs. Capcom 2 | *Shop*: level, experience, points, and every character, color and stage from the shop. Dreamcast saves (`.vms`, `.dci`) open too. |
 | Mega Man X: Command Mission | *Zenny*: Zenny and Force Metal energy. |
+| Metal Gear Solid 2 | *Gear*: ammunition, items and equipment of Snake and Raiden, up to what each can carry, and the statistics. |
+| Metal Gear Solid 3 | *Weapons*: ammunition for every weapon you own, up to what Snake can carry, and the statistics. |
 | Monster Hunter | *Hunter*: zenny, the pouch and the item box. |
 | Mortal Kombat: Deadly Alliance | *Koins*: koins, Konquest missions done, wins and losses. |
 | MotoGP 3 | *Challenges*: the 100 challenges. |
@@ -2589,7 +2594,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>Wii</strong> (7)</summary>
+<summary><strong>Wii</strong> (8)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2599,6 +2604,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | New Super Mario Bros. Wii | *Mario* (`wiimj2d.sav`): score, the lives, coins and power-up of each player, and the Star Coins and exits of all 77 levels. |
 | Super Mario Galaxy | *Slots* (decrypted `GameData.bin`): per slot and for Mario and Luigi the Star Bits, deaths, Hungry Lumas and every Power Star by portal. |
 | Super Mario Galaxy 2 | *Slots* (decrypted `GameData.bin`): per slot lives, Star Bits, coins, deaths, Hungry Lumas, Power Star gates, and every Power Star and Comet Medal by world. A new Power Star marks the world map unlocked. |
+| Super Paper Mario | *Party*: level, attack, HP, score and coins, arcade tokens, carried and stored items, Catch Cards, recipes and treasure maps. |
 | Super Smash Bros. Brawl | The hidden fighters, stages, modes, assist trophies, stage parts and masterpieces, all 544 trophies and 699 stickers with how many are owned, songs, movies, every square of the challenge walls, coins, Golden Hammers and the match records. Opens autosv0.bin. |
 
 </details>

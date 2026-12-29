@@ -34,7 +34,7 @@
 //! - `!adler|10|11b8|0`: zlib's Adler-32, a u32.
 //! - `!crc32|20|d6b0|c`, `!md5|20|d6b0|10`: the same for these two, `!crc32n` with every bit turned
 //!   over (`!crc32|20|d6b0|c|1234` combined with 0x1234) and `!md5r` with its 16 bytes in reverse. Checksums are written in the order given.
-//!   `!crc16b` is a CRC-16 that goes from the last byte to the first, and `!evermore` the sum of the
+//!   `!crc16b` is a CRC-16 that goes from the last byte to the first, and `!evermore` the checksum of
 //!   Secret of Evermore. `!crc32m` takes the highest bit first and starts from 0. `!sha1|38|1ce4|24` is a SHA-1.
 //! - `!whole`: the checks and checksums below this line are of the whole file, not of each slot.
 //!   The checksums are written after those of the slots.

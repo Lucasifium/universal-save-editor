@@ -79385,6 +79385,78 @@ Zero energy
 amiibo statues
 = amiibo heykelleri
 
+Snake
+= Snake
+
+Raiden
+= Raiden
+
+Alerts
+= Alarmlar
+
+Serious injuries
+= Ağır yaralanmalar
+
+Meals eaten
+= Yenen öğünler
+
+Life medicine used
+= Kullanılan yaşam ilacı
+
+Bonus songs
+= Bonus şarkılar
+
+Catch Cards
+= Yakalama kartları
+
+Album
+= Kart albümü
+
+Treasure maps
+= Hazine haritaları
+
+Arcade tokens
+= Atari salonu jetonları
+
+Longest jump combo
+= En uzun zıplama kombosu
+
+Longest stylish combo
+= En uzun gösterişli kombo
+
+Race certificates
+= Yarış sertifikaları
+
+inventory.rage in the folder of a save. Close the game first.
+= Bir kaydın klasöründeki inventory.rage. Önce oyunu kapatın.
+
+savegame_00<number>.dat. Close the game first.
+= savegame_00<number>.dat. Önce oyunu kapatın.
+
+Game screen: the bonus songs you own, with the cash of every band shown
+= Oyun ekranı: sahip olduğunuz bonus şarkılar; her grubun parası gösterilir
+
+Game screen: ammunition, items and equipment of Snake and Raiden, up to what each can carry, and the statistics
+= Oyun ekranı: Snake ve Raiden'ın cephanesi, eşyaları ve ekipmanı (her birinin taşıyabildiği kadar) ve istatistikler
+
+Game screen: ammunition for every weapon you own, up to what Snake can carry, and the statistics
+= Oyun ekranı: sahip olduğunuz her silahın cephanesi (Snake'in taşıyabildiği kadar) ve istatistikler
+
+Game screen: level, attack, HP, score and coins, arcade tokens, carried and stored items, Catch Cards, recipes and treasure maps
+= Oyun ekranı: seviye, saldırı, HP, puan ve paralar, atari salonu jetonları, taşınan ve depolanan eşyalar, yakalama kartları, tarifler ve hazine haritaları
+
+R8PE\\data\\wiimario00 to wiimario03 (R8PP and R8PJ for the European and Japanese disc)
+= R8PE\\data\\wiimario00 ile wiimario03 arası (Avrupa ve Japonya diskleri için R8PP ve R8PJ)
+
+Game screen: dollars and the ammunition for every weapon, with ingredients and race certificates shown
+= Oyun ekranı: dolar ve her silahın cephanesi; malzemeler ve yarış sertifikaları gösterilir
+
+inventory.rage in the folder of a save (GAMES-AUTOSAVE, GAMES-RAGE_<number>)
+= Bir kaydın klasöründeki inventory.rage (GAMES-AUTOSAVE, GAMES-RAGE_<number>)
+
+Game screen: the artifacts you have found, with money and upgrade levels shown
+= Oyun ekranı: bulunan eserler; para ve yükseltme seviyeleri gösterilir
+
 Game screen: gold and every character's level, HP and AP
 = Oyun ekranı: altın ve her karakter için seviye, HP ve AP
 

@@ -79389,6 +79389,78 @@ Zero energy
 amiibo statues
 = amiiboの像
 
+Snake
+= スネーク
+
+Raiden
+= 雷電
+
+Alerts
+= 危険フェイズ回数
+
+Serious injuries
+= 重傷
+
+Meals eaten
+= 食事回数
+
+Life medicine used
+= LIFE回復薬の使用回数
+
+Bonus songs
+= ボーナス曲
+
+Catch Cards
+= キャッチカード
+
+Album
+= カードアルバム
+
+Treasure maps
+= 宝の地図
+
+Arcade tokens
+= ゲームセンターのメダル
+
+Longest jump combo
+= 最長ジャンプコンボ
+
+Longest stylish combo
+= 最長アクションコンボ
+
+Race certificates
+= レース証明書
+
+inventory.rage in the folder of a save. Close the game first.
+= 各セーブのフォルダーにある inventory.rage。先にゲームを終了してください。
+
+savegame_00<number>.dat. Close the game first.
+= savegame_00<number>.dat。先にゲームを終了してください。
+
+Game screen: the bonus songs you own, with the cash of every band shown
+= ゲーム画面: 持っているボーナス曲。各バンドの所持金は表示のみ
+
+Game screen: ammunition, items and equipment of Snake and Raiden, up to what each can carry, and the statistics
+= ゲーム画面: スネークと雷電の弾薬、アイテム、装備（それぞれの所持上限まで）と統計
+
+Game screen: ammunition for every weapon you own, up to what Snake can carry, and the statistics
+= ゲーム画面: 持っている武器ごとの弾薬（スネークの所持上限まで）と統計
+
+Game screen: level, attack, HP, score and coins, arcade tokens, carried and stored items, Catch Cards, recipes and treasure maps
+= ゲーム画面: レベル、攻撃力、HP、スコア、コイン、ゲームセンターのメダル、持ち物と預けたアイテム、キャッチカード、レシピ、宝の地図
+
+R8PE\\data\\wiimario00 to wiimario03 (R8PP and R8PJ for the European and Japanese disc)
+= R8PE\\data\\wiimario00 ～ wiimario03（ヨーロッパ版は R8PP、日本版は R8PJ）
+
+Game screen: dollars and the ammunition for every weapon, with ingredients and race certificates shown
+= ゲーム画面: ドルと各武器の弾薬。材料とレース証明書は表示のみ
+
+inventory.rage in the folder of a save (GAMES-AUTOSAVE, GAMES-RAGE_<number>)
+= 各セーブのフォルダー（GAMES-AUTOSAVE、GAMES-RAGE_<number>）にある inventory.rage
+
+Game screen: the artifacts you have found, with money and upgrade levels shown
+= ゲーム画面: 見つけたアーティファクト。お金とアップグレードのレベルは表示のみ
+
 Game screen: gold and every character's level, HP and AP
 = ゲーム画面: ゴールド、全キャラクターのレベル、HP、AP
 

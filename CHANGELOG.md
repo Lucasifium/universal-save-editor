@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- New screen: Super Paper Mario for the Wii (level, coins, items, Catch Cards, recipes and treasure maps).
+- New screen: Guitar Hero III: Legends of Rock for the PlayStation 2 (bonus songs).
+- New screen: Metal Gear Solid 2 and Metal Gear Solid 3 for the PlayStation 2 (ammunition, items and statistics).
+- New game: SteamWorld Dig 2 (artifacts).
+- New game: RAGE (dollars and ammunition).
 - New game: Mega Man 11 for the Switch (Bolts, 1-Ups, tanks and support items).
 - New game: Kirby's Dream Buffet for the Switch (reward points, costumes, colors and character treats).
 - New game: Luigi's Mansion 2 HD for the Switch (treasure, upgrades, mission grades, Boos, ghosts and gems).
