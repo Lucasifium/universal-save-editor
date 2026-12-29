@@ -13716,8 +13716,8 @@ Close the game first. Salt and gold are what you carry.
 datN.slv in the game's savedata folder (one file per character). Salt and gold are what the character carries. Devotion runs from 0 to 7, and -1 means you left that creed.
 = Oyunun savedata klasöründeki datN.slv (karakter başına bir dosya). Tuz ve altın karakterin taşıdıklarıdır. Bağlılık 0 ile 7 arasındadır, -1 o inancı terk ettiğin anlamına gelir.
 
-<name>.sav (Shadow of Chernobyl, Clear Sky) or <name>.scop (Call of Pripyat) from the game's savedgames folder. Money, rank and reputation, how many supplies and ammo boxes you carry, and how worn your weapons and suits are. Close the game first.
-= Oyunun savedgames klasöründeki <name>.sav (Shadow of Chernobyl, Clear Sky) ya da <name>.scop (Call of Pripyat). Para, rütbe ve itibar, taşıdığın malzeme ve cephane kutusu sayısı, silahların ve giysilerin yıpranması. Önce oyunu kapat.
+<name>.sav (Shadow of Chernobyl, Lost Alpha, Clear Sky) or <name>.scop (Call of Pripyat) from the game's savedgames folder. Money, rank and reputation, how many supplies and ammo boxes you carry, and how worn your weapons and suits are. Close the game first.
+= Oyunun savedgames klasöründeki <name>.sav (Shadow of Chernobyl, Lost Alpha, Clear Sky) ya da <name>.scop (Call of Pripyat). Para, rütbe ve itibar, taşıdığın malzeme ve cephane kutusu sayısı, silahların ve giysilerin yıpranması. Önce oyunu kapat.
 
 Close the game first. New supplies and ammo boxes go into the backpack, and what you wear or have in a slot stays.
 = Önce oyunu kapat. Yeni malzemeler ve cephane kutuları sırt çantasına gider, giydiklerin ve yuvadaki eşyalar yerinde kalır.
@@ -80530,3 +80530,135 @@ systemData (title id 01007AD00013E000)
 
 wiiking2.sav (title id 01002DA013484000)
 = wiiking2.sav (title id 01002DA013484000)
+
+Vanger
+= Vanger
+
+saveNN.dat in the game's savegame folder. Close the game first.
+= Oyunun savegame klasöründeki saveNN.dat. Önce oyunu kapatın.
+
+Beebs
+= Beebs
+
+Dominance
+= Hakimiyet
+
+Vangers destroyed
+= Yok edilen Vangerlar
+
+The SaveData file in the game's save folder. Close the game first.
+= Oyunun kayıt klasöründeki SaveData dosyası. Önce oyunu kapatın.
+
+Coins given to Cindy
+= Cindy'ye verilen paralar
+
+saveN.bin or autosave.bin in the game's saves folder. Close the game first.
+= Oyunun saves klasöründeki saveN.bin veya autosave.bin. Önce oyunu kapatın.
+
+Mauser pistol
+= Mauser tabanca
+
+MP40
+= MP40
+
+Blunderbuss
+= Alaybozan
+
+Small grenade
+= Küçük el bombası
+
+Panzerfaust
+= Panzerfaust
+
+Mine detector
+= Mayın dedektörü
+
+Dorje
+= Dorje
+
+main.sav in AppData\LocalLow\Witch Beam\Unpacking. Close the game first.
+= AppData\LocalLow\Witch Beam\Unpacking içindeki main.sav. Önce oyunu kapatın.
+
+The file starting with _ in one of the STE folders the game keeps, a folder for each save. Close the game first.
+= Oyunun STE klasörlerinden birindeki, _ ile başlayan dosya; her kaydın kendi klasörü vardır. Önce oyunu kapatın.
+
+Game screen: health, weapon skills and items of every hero in the party
+= Oyun ekranı: gruptaki her kahramanın sağlığı, silah becerileri ve eşyaları
+
+Game screen: coins given to Cindy in every slot, and the stars of every level
+= Oyun ekranı: her yuvada Cindy'ye verilen paralar ve her bölümün yıldızları
+
+Game screen: the stickers you have earned
+= Oyun ekranı: kazandığın çıkartmalar
+
+Game screen: beebs, luck and dominance
+= Oyun ekranı: beebs, şans ve hakimiyet
+
+Sticker 1
+= Çıkartma 1
+
+Sticker 2
+= Çıkartma 2
+
+Sticker 3
+= Çıkartma 3
+
+Sticker 4
+= Çıkartma 4
+
+Sticker 5
+= Çıkartma 5
+
+Sticker 6
+= Çıkartma 6
+
+Sticker 7
+= Çıkartma 7
+
+Sticker 8
+= Çıkartma 8
+
+Sticker 9
+= Çıkartma 9
+
+Sticker 10
+= Çıkartma 10
+
+Sticker 11
+= Çıkartma 11
+
+Sticker 12
+= Çıkartma 12
+
+Sticker 13
+= Çıkartma 13
+
+Sticker 14
+= Çıkartma 14
+
+Sticker 15
+= Çıkartma 15
+
+Sticker 16
+= Çıkartma 16
+
+Sticker 17
+= Çıkartma 17
+
+Sticker 18
+= Çıkartma 18
+
+Sticker 19
+= Çıkartma 19
+
+Sticker 20
+= Çıkartma 20
+
+Sticker 21
+= Çıkartma 21
+
+Sticker 22
+= Çıkartma 22
+
+Sticker 23
+= Çıkartma 23

@@ -13716,8 +13716,8 @@ Close the game first. Salt and gold are what you carry.
 datN.slv in the game's savedata folder (one file per character). Salt and gold are what the character carries. Devotion runs from 0 to 7, and -1 means you left that creed.
 = datN.slv w folderze savedata gry (jeden plik na postać). Sól i złoto to to, co postać ma przy sobie. Oddanie wynosi od 0 do 7, a -1 oznacza, że porzucono to wyznanie.
 
-<name>.sav (Shadow of Chernobyl, Clear Sky) or <name>.scop (Call of Pripyat) from the game's savedgames folder. Money, rank and reputation, how many supplies and ammo boxes you carry, and how worn your weapons and suits are. Close the game first.
-= <name>.sav (Shadow of Chernobyl, Clear Sky) lub <name>.scop (Call of Pripyat) z folderu savedgames gry. Pieniądze, ranga i reputacja, liczba noszonych zapasów i pudełek amunicji oraz zużycie broni i kombinezonów. Najpierw zamknij grę.
+<name>.sav (Shadow of Chernobyl, Lost Alpha, Clear Sky) or <name>.scop (Call of Pripyat) from the game's savedgames folder. Money, rank and reputation, how many supplies and ammo boxes you carry, and how worn your weapons and suits are. Close the game first.
+= <name>.sav (Shadow of Chernobyl, Lost Alpha, Clear Sky) lub <name>.scop (Call of Pripyat) z folderu savedgames gry. Pieniądze, ranga i reputacja, liczba noszonych zapasów i pudełek amunicji oraz zużycie broni i kombinezonów. Najpierw zamknij grę.
 
 Close the game first. New supplies and ammo boxes go into the backpack, and what you wear or have in a slot stays.
 = Najpierw zamknij grę. Nowe zapasy i pudełka amunicji trafiają do plecaka, a to, co masz na sobie lub w slocie, zostaje.
@@ -80533,3 +80533,135 @@ systemData (title id 01007AD00013E000)
 
 wiiking2.sav (title id 01002DA013484000)
 = wiiking2.sav (title id 01002DA013484000)
+
+Vanger
+= Vanger
+
+saveNN.dat in the game's savegame folder. Close the game first.
+= saveNN.dat w folderze savegame gry. Najpierw zamknij grę.
+
+Beebs
+= Beebsy
+
+Dominance
+= Dominacja
+
+Vangers destroyed
+= Zniszczeni vangerzy
+
+The SaveData file in the game's save folder. Close the game first.
+= Plik SaveData w folderze zapisów gry. Najpierw zamknij grę.
+
+Coins given to Cindy
+= Monety oddane Cindy
+
+saveN.bin or autosave.bin in the game's saves folder. Close the game first.
+= saveN.bin lub autosave.bin w folderze saves gry. Najpierw zamknij grę.
+
+Mauser pistol
+= Pistolet Mauser
+
+MP40
+= MP40
+
+Blunderbuss
+= Garłacz
+
+Small grenade
+= Mały granat
+
+Panzerfaust
+= Panzerfaust
+
+Mine detector
+= Wykrywacz min
+
+Dorje
+= Dordże
+
+main.sav in AppData\LocalLow\Witch Beam\Unpacking. Close the game first.
+= main.sav w AppData\LocalLow\Witch Beam\Unpacking. Najpierw zamknij grę.
+
+The file starting with _ in one of the STE folders the game keeps, a folder for each save. Close the game first.
+= Plik zaczynający się od _ w jednym z folderów STE gry; każdy zapis ma własny folder. Najpierw zamknij grę.
+
+Game screen: health, weapon skills and items of every hero in the party
+= Ekran gry: zdrowie, umiejętności broni i przedmioty każdego bohatera drużyny
+
+Game screen: coins given to Cindy in every slot, and the stars of every level
+= Ekran gry: monety oddane Cindy w każdym slocie i gwiazdki każdego poziomu
+
+Game screen: the stickers you have earned
+= Ekran gry: zdobyte naklejki
+
+Game screen: beebs, luck and dominance
+= Ekran gry: beebsy, szczęście i dominacja
+
+Sticker 1
+= Naklejka 1
+
+Sticker 2
+= Naklejka 2
+
+Sticker 3
+= Naklejka 3
+
+Sticker 4
+= Naklejka 4
+
+Sticker 5
+= Naklejka 5
+
+Sticker 6
+= Naklejka 6
+
+Sticker 7
+= Naklejka 7
+
+Sticker 8
+= Naklejka 8
+
+Sticker 9
+= Naklejka 9
+
+Sticker 10
+= Naklejka 10
+
+Sticker 11
+= Naklejka 11
+
+Sticker 12
+= Naklejka 12
+
+Sticker 13
+= Naklejka 13
+
+Sticker 14
+= Naklejka 14
+
+Sticker 15
+= Naklejka 15
+
+Sticker 16
+= Naklejka 16
+
+Sticker 17
+= Naklejka 17
+
+Sticker 18
+= Naklejka 18
+
+Sticker 19
+= Naklejka 19
+
+Sticker 20
+= Naklejka 20
+
+Sticker 21
+= Naklejka 21
+
+Sticker 22
+= Naklejka 22
+
+Sticker 23
+= Naklejka 23

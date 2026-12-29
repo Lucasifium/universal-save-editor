@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+- New game: Vangers (beebs, luck and dominance).
+- New game: The Grinch 2: Saving Christmas (coins given to Cindy, and stars).
+- New game: Grom (health, weapon skills and items).
+- New game: Unpacking (stickers).
+- New game: Metal Gear Solid 3: Snake Eater in the Master Collection (ammunition and statistics).
+- New game: S.T.A.L.K.E.R.: Lost Alpha (money, supplies, ammo, and the condition of weapons and suits).
 - New game: Rhapsody of Zephyr (Dreamcast) (money).
 - New game: Robot Wars: Arenas of Destruction (PlayStation 2) (your team's cash).
 - New game: Scott Pilgrim vs. The World: The Game (Switch) (money, lives and stats of every fighter).

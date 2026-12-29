@@ -1,6 +1,6 @@
-//! S.T.A.L.K.E.R.: Shadow of Chernobyl, Clear Sky and Call of Pripyat saves (`.sav`, `.scop`).
+//! S.T.A.L.K.E.R.: Shadow of Chernobyl, Lost Alpha, Clear Sky and Call of Pripyat saves (`.sav`, `.scop`).
 //!
-//! The file is `FF FF FF FF`, a container version (3 = SoC, 5 = CS, 6 = CoP), the unpacked size,
+//! The file is `FF FF FF FF`, a container version (3 = SoC and Lost Alpha, 5 = CS, 6 = CoP), the unpacked size,
 //! then one LZO1X stream. Unpacked, it is a run of chunks (`u32 type, u32 size, data`): chunk 0 holds
 //! the ALife version, chunk 5 the game time and chunk 2 the server objects, each a spawn packet and an
 //! update packet. The actor is the object named `actor`; its spawn STATE holds the money after the
@@ -16,9 +16,13 @@ pub const KIND: &str = "S.T.A.L.K.E.R. save";
 
 const MAX_UNPACKED: usize = 256 << 20;
 
+/// Objects of the later release of Lost Alpha: laid out like those of Call of Pripyat.
+const LOST_ALPHA_2: u16 = 121;
+
 /// (container version, ALife version, actor spawn versions, game name) of the original games.
 const FORMATS: &[(u32, u32, &[u16], &str)] = &[
     (3, 3, &[118], "Shadow of Chernobyl"),
+    (3, 3, &[119, LOST_ALPHA_2], "Lost Alpha"),
     (5, 5, &[122, 123, 124], "Clear Sky"),
     (6, 6, &[128], "Call of Pripyat"),
 ];
@@ -130,7 +134,7 @@ fn spawn(p: &[u8], base: usize) -> Option<Object> {
     if version < 112 {
         return None;
     }
-    if version > 120 {
+    if version > LOST_ALPHA_2 {
         r.skip(2)?;
     }
     r.skip(2)?;
@@ -247,12 +251,12 @@ fn is_ammo(o: &Object) -> bool {
 }
 
 /// Where an ammo box keeps its round count: after the visual part of its state, four bytes, and
-/// (from version 124 on) a list of strings. The UPDATE packet repeats the count in its last two bytes.
+/// (from version 124 on, and in the later Lost Alpha) a list of strings. The UPDATE packet repeats the count in its last two bytes.
 fn ammo_count_at(raw: &[u8], o: &Object) -> Option<usize> {
     let mut r = Rd { d: raw.get(o.state..o.state + o.state_len)?, p: 0 };
     visual(&mut r, o.version)?;
     r.skip(4)?;
-    if o.version > 123 {
+    if o.version > 123 || o.version == LOST_ALPHA_2 {
         for _ in 0..r.u32()?.min(10_000) {
             r.sz()?;
         }
@@ -288,9 +292,9 @@ fn place(raw: &[u8], o: &Object) -> Option<(u8, usize)> {
     (1..=3).contains(&kind).then_some((kind, at))
 }
 
-/// Call of Pripyat keeps the place in two bytes, the older games in one.
+/// Call of Pripyat and the later Lost Alpha keep the place in two bytes, the older games in one.
 fn packed_place(o: &Object) -> bool {
-    o.version >= 128
+    o.version >= 128 || o.version == LOST_ALPHA_2
 }
 
 fn in_a_slot(raw: &[u8], o: &Object) -> bool {
@@ -409,8 +413,10 @@ fn condition(raw: &[u8], o: &Object) -> Option<Condition> {
     let at = o.state + r.p;
     let c = r.f32().filter(|c| (0.0..=1.0).contains(c))?;
     let close = |x: f32| (x - c).abs() <= 1.0 / 255.0 + 1e-6;
-    let update: Vec<usize> = [3, 4].iter().filter(|i| **i < o.update.len()).map(|i| o.update.start + i).filter(|p| close(f32::from(raw[*p]) / 255.0)).collect();
-    let client = if o.client.len() >= 3 {
+    // The later Lost Alpha has the byte sooner and leaves the client data without a condition.
+    let lost_alpha = o.version == LOST_ALPHA_2;
+    let update: Vec<usize> = (if lost_alpha { &[2][..] } else { &[3, 4] }).iter().filter(|i| **i < o.update.len()).map(|i| o.update.start + i).filter(|p| close(f32::from(raw[*p]) / 255.0)).collect();
+    let client = if o.client.len() >= 3 && !lost_alpha {
         let p = place(raw, o)?.1 + if packed_place(o) { 2 } else { 1 };
         let b = raw.get(p..p + 4).filter(|_| p + 4 <= o.client.end)?;
         Some(p).filter(|_| close(f32::from_le_bytes([b[0], b[1], b[2], b[3]])))?.into()
@@ -430,7 +436,6 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         return Err(bad());
     }
     let alife = u32::from_le_bytes(raw[aat..aat + 4].try_into().map_err(|_| bad())?);
-    let (_, _, actor_versions, game) = *FORMATS.iter().find(|f| f.0 == cv && f.1 == alife).ok_or_else(bad)?;
     let (_, tn) = only(&ch, 5).ok_or_else(bad)?;
     if tn < 16 {
         return Err(bad());
@@ -439,9 +444,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let objs = objects(&raw, oat, on).ok_or_else(bad)?;
     let mut actors = objs.iter().filter(|o| o.name.eq_ignore_ascii_case("actor"));
     let a = actors.next().ok_or_else(bad)?;
-    if actors.next().is_some() || !actor_versions.contains(&a.version) {
+    if actors.next().is_some() {
         return Err(bad());
     }
+    let game = FORMATS.iter().find(|f| f.0 == cv && f.1 == alife && f.2.contains(&a.version)).ok_or_else(bad)?.3;
     let st = actor(&raw, a).ok_or_else(bad)?;
 
     let mut b = Builder::new(&raw);
@@ -530,7 +536,7 @@ mod tests {
         s.extend([0xFF, 0xFF]);
         s.extend(0x20u16.to_le_bytes());
         s.extend(version.to_le_bytes());
-        s.extend([0u8; 4]); // game type, script version
+        s.resize(s.len() + if version > LOST_ALPHA_2 { 4 } else { 2 }, 0); // game type, script version
         s.extend(0u16.to_le_bytes()); // client data
         s.extend([0u8; 2]); // spawn id
         s.extend(((state.len() + 2) as u16).to_le_bytes());
@@ -667,6 +673,29 @@ mod tests {
         s.extend(b"Player\0");
         s.extend([0u8; 2]);
         s
+    }
+
+    /// A save of Lost Alpha with the actor alone.
+    fn made_lost_alpha(version: u16) -> Vec<u8> {
+        let mut state = ammo_state(30);
+        if version != LOST_ALPHA_2 {
+            state.drain(state.len() - 6..state.len() - 2);
+        }
+        let ammo = object_with("ammo_9x18_fmj", 7, 0, version, &state, &[0, 0, 255, 30, 0]);
+        let objs = [2u32.to_le_bytes().to_vec(), object("actor", 0, 0xFFFF, version, &actor_state(70)), ammo].concat();
+        let raw = [chunk(0, &3u32.to_le_bytes()), chunk(5, &[0u8; 16]), chunk(2, &objs)].concat();
+        [&[0xFF; 4][..], &3u32.to_le_bytes(), &(raw.len() as u32).to_le_bytes(), &lzokay_native::compress(&raw).unwrap()].concat()
+    }
+
+    #[test]
+    fn both_releases_of_lost_alpha_open() {
+        for version in [119, 121] {
+            let mut doc = parse(&made_lost_alpha(version)).unwrap();
+            assert_eq!(doc.view["Actor"]["Game"], "Lost Alpha");
+            assert_eq!(doc.view["Rounds"]["ammo_9x18_fmj (box 7)"], 30);
+            doc.set("/Actor/Money", 5000.into()).unwrap();
+            assert_eq!(parse(&doc.to_bytes().unwrap()).unwrap().view["Actor"]["Money"], 5000);
+        }
     }
 
     fn made(money: u32) -> Vec<u8> {

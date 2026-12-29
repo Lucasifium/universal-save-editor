@@ -13716,8 +13716,8 @@ Close the game first. Salt and gold are what you carry.
 datN.slv in the game's savedata folder (one file per character). Salt and gold are what the character carries. Devotion runs from 0 to 7, and -1 means you left that creed.
 = 게임의 savedata 폴더에 있는 datN.slv입니다(캐릭터당 파일 하나). 소금과 골드는 캐릭터가 소지한 양입니다. 헌신도는 0에서 7까지이며, -1은 그 신조를 떠났다는 뜻입니다.
 
-<name>.sav (Shadow of Chernobyl, Clear Sky) or <name>.scop (Call of Pripyat) from the game's savedgames folder. Money, rank and reputation, how many supplies and ammo boxes you carry, and how worn your weapons and suits are. Close the game first.
-= 게임의 savedgames 폴더에 있는 <name>.sav(Shadow of Chernobyl, Clear Sky) 또는 <name>.scop(Call of Pripyat). 소지금, 계급, 평판, 가지고 있는 보급품과 탄약 상자 수, 무기와 방호복의 마모 상태입니다. 먼저 게임을 종료하세요.
+<name>.sav (Shadow of Chernobyl, Lost Alpha, Clear Sky) or <name>.scop (Call of Pripyat) from the game's savedgames folder. Money, rank and reputation, how many supplies and ammo boxes you carry, and how worn your weapons and suits are. Close the game first.
+= 게임의 savedgames 폴더에 있는 <name>.sav(Shadow of Chernobyl, Lost Alpha, Clear Sky) 또는 <name>.scop(Call of Pripyat). 소지금, 계급, 평판, 가지고 있는 보급품과 탄약 상자 수, 무기와 방호복의 마모 상태입니다. 먼저 게임을 종료하세요.
 
 Close the game first. New supplies and ammo boxes go into the backpack, and what you wear or have in a slot stays.
 = 먼저 게임을 종료하세요. 새 보급품과 탄약 상자는 배낭에 들어가고, 착용 중이거나 슬롯에 있는 것은 그대로 남습니다.
@@ -80499,3 +80499,135 @@ systemData (title id 01007AD00013E000)
 
 wiiking2.sav (title id 01002DA013484000)
 = wiiking2.sav (title id 01002DA013484000)
+
+Vanger
+= 뱅거
+
+saveNN.dat in the game's savegame folder. Close the game first.
+= 게임의 savegame 폴더에 있는 saveNN.dat. 먼저 게임을 종료하세요.
+
+Beebs
+= 비브
+
+Dominance
+= 지배력
+
+Vangers destroyed
+= 파괴한 뱅거
+
+The SaveData file in the game's save folder. Close the game first.
+= 게임의 세이브 폴더에 있는 SaveData 파일. 먼저 게임을 종료하세요.
+
+Coins given to Cindy
+= 신디에게 준 코인
+
+saveN.bin or autosave.bin in the game's saves folder. Close the game first.
+= 게임의 saves 폴더에 있는 saveN.bin 또는 autosave.bin. 먼저 게임을 종료하세요.
+
+Mauser pistol
+= 마우저 권총
+
+MP40
+= MP40
+
+Blunderbuss
+= 나팔총
+
+Small grenade
+= 소형 수류탄
+
+Panzerfaust
+= 판처파우스트
+
+Mine detector
+= 지뢰 탐지기
+
+Dorje
+= 도르제
+
+main.sav in AppData\LocalLow\Witch Beam\Unpacking. Close the game first.
+= AppData\LocalLow\Witch Beam\Unpacking에 있는 main.sav. 먼저 게임을 종료하세요.
+
+The file starting with _ in one of the STE folders the game keeps, a folder for each save. Close the game first.
+= 게임의 STE 폴더(세이브마다 하나) 안에 있는 _로 시작하는 파일. 먼저 게임을 종료하세요.
+
+Game screen: health, weapon skills and items of every hero in the party
+= 게임 화면: 파티 영웅별 체력, 무기 기술, 아이템
+
+Game screen: coins given to Cindy in every slot, and the stars of every level
+= 게임 화면: 슬롯별로 신디에게 준 코인과 레벨별 별
+
+Game screen: the stickers you have earned
+= 게임 화면: 획득한 스티커
+
+Game screen: beebs, luck and dominance
+= 게임 화면: 비브, 행운, 지배력
+
+Sticker 1
+= 스티커 1
+
+Sticker 2
+= 스티커 2
+
+Sticker 3
+= 스티커 3
+
+Sticker 4
+= 스티커 4
+
+Sticker 5
+= 스티커 5
+
+Sticker 6
+= 스티커 6
+
+Sticker 7
+= 스티커 7
+
+Sticker 8
+= 스티커 8
+
+Sticker 9
+= 스티커 9
+
+Sticker 10
+= 스티커 10
+
+Sticker 11
+= 스티커 11
+
+Sticker 12
+= 스티커 12
+
+Sticker 13
+= 스티커 13
+
+Sticker 14
+= 스티커 14
+
+Sticker 15
+= 스티커 15
+
+Sticker 16
+= 스티커 16
+
+Sticker 17
+= 스티커 17
+
+Sticker 18
+= 스티커 18
+
+Sticker 19
+= 스티커 19
+
+Sticker 20
+= 스티커 20
+
+Sticker 21
+= 스티커 21
+
+Sticker 22
+= 스티커 22
+
+Sticker 23
+= 스티커 23
