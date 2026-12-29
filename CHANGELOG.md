@@ -11,6 +11,13 @@
 - Strike Force Heroes 2: new game screen for money, experience and level of the first four classes.
 - Super Mario Bros. Remastered: new game screen for the world and level you continue from, lives, coins and score.
 - Tomb Raider: The Dagger of Xian: new game screen for health, medipacks, flares and shotgun shells.
+- Borderlands 3 and Tiny Tina's Wonderlands: PlayStation 4 saves open and edit.
+- Bug Fables: Switch and Xbox saves open and edit.
+- Dragon Age: Inquisition: PlayStation 4 saves open and edit.
+- Dragon Ball Xenoverse 2: decrypted PlayStation 4 saves open and edit.
+- Red Dead Redemption 2: PlayStation 4 saves open and edit.
+- Resident Evil 0 and Resident Evil HD Remaster: Switch saves open and edit.
+- Resident Evil 5 and 6: PlayStation 4 saves open and edit.
 - Grand Theft Auto V: story saves made after the August 2024 update, and those of the Enhanced version, open.
 - The Witcher 3: saves of a new character, with no skill point spent yet, open.
 - Kingdom Come: Deliverance II: saves from recent patches show Henry's money and items.
