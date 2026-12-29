@@ -81079,3 +81079,6 @@ Thunder ammo
 
 save_<date>.save from TYPHOON\\USERS\\<name>\\SAVES in the game's folder. The ammo you carry. Close the game first.
 = Oyun klasöründeki TYPHOON\\USERS\\<name>\\SAVES içinden save_<date>.save. Taşıdığınız cephane. Önce oyunu kapatın.
+
+Demon {0}
+= İblis {0}

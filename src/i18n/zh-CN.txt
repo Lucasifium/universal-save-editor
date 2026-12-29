@@ -81078,3 +81078,6 @@ Thunder ammo
 
 save_<date>.save from TYPHOON\\USERS\\<name>\\SAVES in the game's folder. The ammo you carry. Close the game first.
 = 游戏文件夹内 TYPHOON\\USERS\\<name>\\SAVES 中的 save_<date>.save。你携带的弹药。请先关闭游戏。
+
+Demon {0}
+= 仲魔 {0}

@@ -81081,3 +81081,6 @@ Thunder ammo
 
 save_<date>.save from TYPHOON\\USERS\\<name>\\SAVES in the game's folder. The ammo you carry. Close the game first.
 = save_<date>.save de TYPHOON\\USERS\\<name>\\SAVES, na pasta do jogo. A munição que você carrega. Feche o jogo primeiro.
+
+Demon {0}
+= Demônio {0}
