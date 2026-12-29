@@ -7,6 +7,7 @@ use std::sync::Arc;
 
 mod airline_tycoon;
 mod auryn_quest;
+mod avatar;
 mod awe_adventures;
 mod behind_the_frame;
 mod blood_omen_2;
@@ -26,6 +27,7 @@ mod heretic;
 mod hidden_dangerous2;
 mod hunting_unlimited;
 mod jaws_unleashed;
+mod king_of_fighters_13;
 mod mad_riders;
 mod magicka;
 mod mayhem_brawler;
@@ -33,13 +35,16 @@ mod mega_man_x8;
 mod nascar_heat3;
 mod ninja_gaiden_4;
 mod one_piece_uwr;
+mod operation_matriarchy;
 mod outlast;
 mod raven_shield;
 mod river_city_ransom;
 mod sanguo_lizhi_zhuan_2;
+mod skulls_of_the_shogun;
 mod story_flags;
 mod sudden_strike_4;
 mod thea;
+mod thea_2;
 mod theos;
 mod vip;
 mod virtual_city;
@@ -48,10 +53,12 @@ mod walking_dead_si;
 mod wild_eight;
 mod world_racing;
 mod xin_shenqi_3;
+mod zorro;
 
 pub const READERS: &[Format] = &[
     (airline_tycoon::looks, airline_tycoon::parse),
     (auryn_quest::looks, auryn_quest::parse),
+    (avatar::looks, avatar::parse),
     (awe_adventures::looks, awe_adventures::parse),
     (behind_the_frame::looks, behind_the_frame::parse),
     (blood_omen_2::looks, blood_omen_2::parse),
@@ -71,6 +78,7 @@ pub const READERS: &[Format] = &[
     (hidden_dangerous2::looks, hidden_dangerous2::parse),
     (hunting_unlimited::looks, hunting_unlimited::parse),
     (jaws_unleashed::looks, jaws_unleashed::parse),
+    (king_of_fighters_13::looks, king_of_fighters_13::parse),
     (mad_riders::looks, mad_riders::parse),
     (magicka::looks, magicka::parse),
     (mayhem_brawler::looks, mayhem_brawler::parse),
@@ -78,13 +86,16 @@ pub const READERS: &[Format] = &[
     (nascar_heat3::looks, nascar_heat3::parse),
     (ninja_gaiden_4::looks, ninja_gaiden_4::parse),
     (one_piece_uwr::looks, one_piece_uwr::parse),
+    (operation_matriarchy::looks, operation_matriarchy::parse),
     (outlast::looks, outlast::parse),
     (raven_shield::looks, raven_shield::parse),
     (river_city_ransom::looks, river_city_ransom::parse),
     (sanguo_lizhi_zhuan_2::looks, sanguo_lizhi_zhuan_2::parse),
+    (skulls_of_the_shogun::looks, skulls_of_the_shogun::parse),
     (story_flags::looks, story_flags::parse),
     (sudden_strike_4::looks, sudden_strike_4::parse),
     (thea::looks, thea::parse),
+    (thea_2::looks, thea_2::parse),
     (theos::looks, theos::parse),
     (vip::looks, vip::parse),
     (virtual_city::looks, virtual_city::parse),
@@ -93,6 +104,7 @@ pub const READERS: &[Format] = &[
     (wild_eight::looks, wild_eight::parse),
     (world_racing::looks, world_racing::parse),
     (xin_shenqi_3::looks, xin_shenqi_3::parse),
+    (zorro::looks, zorro::parse),
 ];
 
 const ODD: &str = "This save has a layout that is not known yet.";
