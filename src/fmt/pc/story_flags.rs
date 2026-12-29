@@ -1,0 +1,173 @@
+//! Adventure games that keep the story as a plain list of named flags: AGON (The Lost Sword of
+//! Toledo, behind a picture), The Mystery of the Mummy and The Moment of Silence (records of
+//! fixed size, the value as text). The names are the games' own.
+
+use super::super::bytes::f32_at;
+use super::super::fields::{unique, Builder, Checksum, Kind};
+use super::{Walk, ODD};
+use crate::tree::TreeDoc;
+use std::sync::Arc;
+
+const AGON: &str = "AGON save";
+const MUMMY: &str = "The Mystery of the Mummy save";
+const SILENCE: &str = "The Moment of Silence save";
+const MOST: i64 = 99;
+
+/// The first flag of AGON, and how many there are at most.
+const AGON_FIRST: &[u8] = b"\x0b\0map_church\0";
+const MANY: u32 = 2000;
+
+const SILENCE_START: &[u8] = b"MOS\0The Moment of Silence Savegame\0";
+const SILENCE_FIRST: usize = 0x8A4;
+const SILENCE_STEP: usize = 240;
+const NAME: usize = 64;
+
+fn word(name: &str) -> bool {
+    !name.is_empty() && name.bytes().all(|c| c.is_ascii_graphic())
+}
+
+fn agon(d: &[u8]) -> Option<Vec<(&str, usize)>> {
+    d.starts_with(b"SAV1").then_some(())?;
+    let mut w = Walk { d, at: memchr::memmem::find(d, AGON_FIRST)?.checked_sub(4)? };
+    let count = w.u32().filter(|n| *n <= MANY)?;
+    let mut out = vec![];
+    for _ in 0..count {
+        let n = u16::from_le_bytes(w.take(2)?.try_into().ok()?);
+        let name = w.utf8(n.into())?.strip_suffix('\0').filter(|n| word(n))?;
+        out.push((name, w.at));
+        w.take(4)?;
+    }
+    Some(out)
+}
+
+fn mummy(d: &[u8]) -> Option<Vec<(&str, usize)>> {
+    let mut w = Walk::new(d);
+    (w.take(4)? == b"SH02").then_some(())?;
+    w.take(8)?;
+    // The player and the slot, then the date.
+    w.long_text()?;
+    w.long_text()?;
+    w.take(24)?;
+    let count = w.u32().filter(|n| (1..=MANY).contains(n))?;
+    let mut out = vec![];
+    for _ in 0..count {
+        let name = w.long_text().filter(|n| word(n))?;
+        out.push((name, w.at));
+        w.take(4)?;
+    }
+    Some(out)
+}
+
+/// Text in a field with zeros behind it.
+fn field(d: &[u8], at: usize) -> Option<&str> {
+    let part = d.get(at..at + NAME)?;
+    std::str::from_utf8(&part[..memchr::memchr(0, part)?]).ok()
+}
+
+/// The flags that are true or false.
+fn silence(d: &[u8]) -> Option<Vec<(&str, usize)>> {
+    d.starts_with(SILENCE_START).then_some(())?;
+    let mut out = vec![];
+    for at in (SILENCE_FIRST..).step_by(SILENCE_STEP) {
+        match (field(d, at)?, field(d, at + NAME)?) {
+            (name, "true" | "false") if word(name) => out.push((name, at + NAME)),
+            (name, _) if word(name) => {}
+            _ => break,
+        }
+    }
+    (!out.is_empty()).then_some(out)
+}
+
+pub fn looks(d: &[u8]) -> bool {
+    agon(d).or_else(|| mummy(d)).or_else(|| silence(d)).is_some()
+}
+
+fn post(d: &mut Vec<u8>, changes: &[(Arc<str>, String)]) -> Result<(), String> {
+    for (tag, now) in changes {
+        let at: usize = tag.parse().map_err(|_| ODD)?;
+        let text = d.get_mut(at..at + 6).ok_or(ODD)?;
+        text.copy_from_slice(if now == "true" { b"true\0\0" } else { b"false\0" });
+    }
+    Ok(())
+}
+
+pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
+    let mut b = Builder::new(d);
+    let mut seen = vec![];
+    if let Some(all) = silence(d) {
+        b.info(&["Entries"], all.len());
+        for (name, at) in all {
+            b.choose_at(&["Story", &unique(&mut seen, name), "Value"], d[at] == b't', at.to_string());
+        }
+        return Ok(b.finish_with(SILENCE, Checksum::None, Some(post)));
+    }
+    let (kind, number, all) = match agon(d) {
+        Some(all) => (AGON, Kind::I32, all),
+        None => (MUMMY, Kind::F32Int, mummy(d).ok_or(ODD)?),
+    };
+    b.info(&["Entries"], all.len());
+    for (name, at) in all {
+        let now = match number {
+            Kind::I32 => super::super::bytes::i32_at(d, at).map_or(-1.0, |n| n as f32),
+            _ => f32_at(d, at).unwrap_or(-1.0),
+        };
+        // Places and the like have other numbers.
+        if now.fract() == 0.0 && (0.0..=MOST as f32).contains(&now) {
+            b.ranged(&["Story", &unique(&mut seen, name), "Value"], at, number, 0, MOST);
+        }
+    }
+    Ok(b.finish(kind, Checksum::None))
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    fn samples() -> [(&'static str, Vec<u8>); 3] {
+        let mut a = b"SAV1\x09\0level_03\0picture".to_vec();
+        a.extend(3u32.to_le_bytes());
+        for (name, v) in [("map_church", 0i32), ("mb_level", 3), ("barrel", -2)] {
+            a.extend((name.len() as u16 + 1).to_le_bytes());
+            a.extend([name.as_bytes(), b"\0", &v.to_le_bytes()].concat());
+        }
+        a.extend([0, 0, 0, 0, 0xFE, 0xFF]);
+        let text = |s: &str| [&(s.len() as u32).to_le_bytes()[..], s.as_bytes()].concat();
+        let mut m = [&b"SH02\0-C\0\0\0\xc0\x3f"[..], &text("User0"), &text("Slot0"), &[7; 24], &[2, 0, 0, 0]].concat();
+        for (name, v) in [("LOADMODE", 0f32), ("SAFE_STATUS", 1.0)] {
+            m.extend([&text(name)[..], &v.to_le_bytes()].concat());
+        }
+        m.extend([0xFF; 20]);
+        let mut s = SILENCE_START.to_vec();
+        s.resize(SILENCE_FIRST + 4 * SILENCE_STEP, 0);
+        for (i, (name, v)) in [("bIstNacht", "false"), ("___input", ""), ("b01ZippoTaken", "true")].into_iter().enumerate() {
+            let at = SILENCE_FIRST + i * SILENCE_STEP;
+            s[at..at + name.len()].copy_from_slice(name.as_bytes());
+            s[at + NAME..at + NAME + v.len()].copy_from_slice(v.as_bytes());
+        }
+        [(AGON, a), (MUMMY, m), (SILENCE, s)]
+    }
+
+    #[test]
+    fn the_story_changes() {
+        let edits = [("mb_level", serde_json::json!(2)), ("SAFE_STATUS", 0.into()), ("bIstNacht", true.into())];
+        for ((kind, d), (name, to)) in samples().into_iter().zip(edits) {
+            assert!(looks(&d), "{kind}");
+            let mut doc = parse(&d).unwrap();
+            assert_eq!((doc.kind_name.as_str(), doc.to_bytes().unwrap()), (kind, d.clone()));
+            assert_eq!(doc.view["Story"].as_object().unwrap().len(), 2, "{kind}");
+            doc.set(&format!("/Story/{name}/Value"), to).unwrap();
+            let out = doc.to_bytes().unwrap();
+            assert_eq!((parse(&out).unwrap().view, out.len()), (doc.view, d.len()));
+            for n in 0..d.len() {
+                looks(&d[..n]);
+            }
+        }
+    }
+
+    #[test]
+    fn runs_of_edits_hold() {
+        for (_, d) in samples() {
+            crate::edit_fuzz::edits_hold("agon.sav", &d, 20);
+        }
+    }
+}
