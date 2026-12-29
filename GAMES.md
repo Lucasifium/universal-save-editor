@@ -149,7 +149,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>B</strong> (106)</summary>
+<summary><strong>B</strong> (105)</summary>
 
 | Game | Screen |
 |---|---|
@@ -197,7 +197,6 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Berkley Bass Tournament Tycoon | *Character*: skill points. |
 | Between the Stars | *Credits*: the credits in each stored save, from `SaveFile.es3`. |
 | Beyond Good & Evil | *Player*: units |
-| Beyond Good & Evil (GameCube) | *Units*: units. |
 | Big Ambitions | *Player*: money, energy, hunger, happiness and the day, from a `.hsg` save. |
 | Big Hops | *Hop*: coins, flowers, dark bits, health and trinkets. |
 | Binary Domain | *Dan*: credits |
@@ -990,7 +989,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>L</strong> (69)</summary>
+<summary><strong>L</strong> (67)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1022,13 +1021,11 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | LEGO Marvel's Avengers | *Studs*: the stud wallet. The game keeps it in several places, and all of them are written. |
 | LEGO Pirates of the Caribbean | *Studs*: the stud wallet. The save keeps five copies of it, and all are written. |
 | LEGO Star Wars II: The Original Trilogy | *Studs*: the stud counter, in `savegame.bin`. |
-| LEGO Star Wars II: The Original Trilogy (GameCube) | *Chapters*: studs, finished chapters, minikits, gold bricks, and red bricks. |
 | LEGO Star Wars III: The Clone Wars | *Studs*: the stud wallet. |
 | LEGO Star Wars: The Complete Saga | *Studs*: the stud counter. *Chapters*: open, story finished, True Jedi, minikits and red brick for all 36. Characters and vehicles, extras, bounty hunter missions and bonus levels can be ticked, and the gold brick total follows. |
 | LEGO Star Wars: The Force Awakens | *Studs*: the stud wallet. The game keeps it in several places, and all of them are written. |
 | LEGO Star Wars: The Skywalker Saga | *Studs*: the stud wallet, from `COLLECTABLES.BLOB` in a `SLOTn` folder. The game saves it twice, and both copies are written. |
 | LEGO Star Wars: The Video Game | *Studs*: the stud counter, in `LSW.BIN`. The copy in `CODE.BIN` follows. |
-| LEGO Star Wars: The Video Game (GameCube) | *Minikits*: studs and the minikits of every chapter. |
 | LEGO The Hobbit | *Studs*: the stud wallet. The game keeps it in several places, and all of them are written. |
 | LEGO The Incredibles | *Studs*: the stud wallet. The game keeps it in several places, and all of them are written. |
 | LEGO The Lord of the Rings | *Studs*: the stud wallet. |
@@ -1743,7 +1740,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>T</strong> (225)</summary>
+<summary><strong>T</strong> (224)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1866,7 +1863,6 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | The Smurfs 2: The Prisoner of the Green Stone | *Saves*: essence, green crystals and health in each of the three slots. |
 | The Spell Brigade | *Progress*: gold, every upgrade's level and the rank of every wizard. |
 | The SpongeBob SquarePants Movie | *Story*: the state of the story under the names the game itself uses |
-| The SpongeBob SquarePants Movie (GameCube) | *Upgrades*: Manliness points and SpongeBob's and Patrick's upgrades. |
 | The Sum of All Fears | *Soldiers*: weapon, stealth, stamina, leadership and combat points of every soldier |
 | The Technomancer | *Hero*: serum, experience of the hero and the companions, potions and crafting parts. |
 | The Tenants | *Landlord*: money, level, experience, skill points, tenants housed, which leases, bank offers, storage sizes, helpers, gifts, services and sabotage are unlocked, and the needs of each tenant. |
@@ -2595,12 +2591,13 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>GameCube</strong> (44)</summary>
+<summary><strong>GameCube</strong> (48)</summary>
 
 | Game | Screen |
 |---|---|
 | Baten Kaitos Origins | *Party*: the party's TP and the experience of every character. |
 | Baten Kaitos: Eternal Wings and the Lost Ocean | *Party*: money and the level, HP and stats of all six characters. |
+| Beyond Good & Evil (GameCube) | *Units*: units. |
 | Chibi-Robo! | *Chibi-Robo*: money, Happy Points, and battery. |
 | Dead to Rights | *Movies*: chapters, movies, and minigames. |
 | Donkey Konga | *Coins*: coins. |
@@ -2609,6 +2606,8 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Fire Emblem: Path of Radiance | *Army* (GameCube `.gci` saves): each slot's funds, bonus experience and fixed level-ups, every character's level, experience, battle record, stat gains, weapon experience and equipment, and the convoy. |
 | James Bond 007: Agent Under Fire | *Agent*: for each used slot the current mission, every mission's high score and medal, and the gold and platinum rewards. PlayStation 2 saves open too. |
 | James Bond 007: From Russia with Love | *Bond*: skill points. |
+| LEGO Star Wars II: The Original Trilogy (GameCube) | *Chapters*: studs, finished chapters, minikits, gold bricks, and red bricks. |
+| LEGO Star Wars: The Video Game (GameCube) | *Minikits*: studs and the minikits of every chapter. |
 | Lost Kingdoms | *Cards*: how many of each card you own. |
 | Lost Kingdoms II | *Cards*: the skill in each element and how many of each card you own. |
 | Luigi's Mansion | *Luigi* (GameCube `.gci` saves): per slot the treasures, medals, Mario's items, gallery, boos, portrait ghosts and every mansion room's flags, plus the options. |
@@ -2642,6 +2641,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | The Legend of Zelda: The Wind Waker | *Link* (GameCube `.gci` saves): per slot health, magic, rupees, equipment, items, bags, quantities, figurines, dungeon items, songs and events. The sword, shield and bracelet flags follow your choice. |
 | The Legend of Zelda: Twilight Princess | *Slots* (GameCube `.gci` saves): per slot hearts, rupees and wallet, equipment, items, bottles, bomb bags, arrows, seeds and the Tears of Light. The owned flags follow your sword, shield and tunic. |
 | The Polar Express | *Coins*: coins and lives. |
+| The SpongeBob SquarePants Movie (GameCube) | *Upgrades*: Manliness points and SpongeBob's and Patrick's upgrades. |
 | Viewtiful Joe | *Joe* (GameCube `.gci` and PlayStation 2 saves): per slot the Viewtiful Points, life and VFX Power. |
 
 </details>
