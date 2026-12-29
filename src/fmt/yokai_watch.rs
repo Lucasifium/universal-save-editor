@@ -9,7 +9,7 @@
 //! yws1-editor-for-android, YokaiWatch1-Archipelago and yo-docs (all MIT, see
 //! THIRD_PARTY_NOTICES.md).
 
-use super::bytes::{put32, size_at, u32_at};
+use super::bytes::{size_at, u32_at};
 use super::sums::crc32;
 use super::fields::{unique, Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
@@ -184,6 +184,7 @@ fn read(d: &[u8], outer: &[u8]) -> Option<TreeDoc> {
 #[cfg(test)]
 pub(crate) mod tests {
     use super::*;
+    use crate::fmt::bytes::put32;
 
     fn piece(kind: u8, body: &[u8]) -> Vec<u8> {
         let mut out = vec![0xFE, 0xFF, 0, 0];
