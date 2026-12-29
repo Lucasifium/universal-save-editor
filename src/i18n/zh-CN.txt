@@ -74218,17 +74218,11 @@ Game screen: gold, bank, and the experience, HP and MP of each character in ever
 Game screen: best score of each player in every chapter
 = 游戏界面：每位玩家在每一章的最高分
 
-<game folder>\\GTADATA\\uk
-= <游戏文件夹>\GTADATA\uk
-
 Game screen: health, armor, ammo, weapons, keys and artifacts
 = 游戏界面：生命值、护甲、弹药、武器、钥匙和神器
 
 Game screen: skills of each soldier, also in Sabre Squadron
 = 游戏界面：每名士兵的技能，也支持 Sabre Squadron
-
-<game folder>\\PlayersProfiles\\<name>
-= <游戏文件夹>\PlayersProfiles\<名称>
 
 Game screen: arcade mode, Christina and the highest difficulty of each finished level
 = 游戏界面：街机模式、克里斯蒂娜以及每个已完成关卡的最高难度

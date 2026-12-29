@@ -74191,17 +74191,11 @@ Game screen: gold, bank, and the experience, HP and MP of each character in ever
 Game screen: best score of each player in every chapter
 = 게임 화면: 각 플레이어의 장별 최고 점수
 
-<game folder>\\GTADATA\\uk
-= <게임 폴더>\GTADATA\uk
-
 Game screen: health, armor, ammo, weapons, keys and artifacts
 = 게임 화면: 체력, 방어구, 탄약, 무기, 열쇠와 아티팩트
 
 Game screen: skills of each soldier, also in Sabre Squadron
 = 게임 화면: 각 병사의 스킬, Sabre Squadron도 포함
-
-<game folder>\\PlayersProfiles\\<name>
-= <게임 폴더>\PlayersProfiles\<이름>
 
 Game screen: arcade mode, Christina and the highest difficulty of each finished level
 = 게임 화면: 아케이드 모드, 크리스티나, 완료한 각 레벨의 최고 난이도

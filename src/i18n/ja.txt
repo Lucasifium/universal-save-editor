@@ -74223,17 +74223,11 @@ Game screen: gold, bank, and the experience, HP and MP of each character in ever
 Game screen: best score of each player in every chapter
 = ゲーム画面: 各プレイヤーの章ごとの最高スコア
 
-<game folder>\\GTADATA\\uk
-= <ゲームのフォルダー>\GTADATA\uk
-
 Game screen: health, armor, ammo, weapons, keys and artifacts
 = ゲーム画面: 体力、アーマー、弾薬、武器、鍵、アーティファクト
 
 Game screen: skills of each soldier, also in Sabre Squadron
 = ゲーム画面: 各兵士のスキル（Sabre Squadron も対応）
-
-<game folder>\\PlayersProfiles\\<name>
-= <ゲームのフォルダー>\PlayersProfiles\<名前>
 
 Game screen: arcade mode, Christina and the highest difficulty of each finished level
 = ゲーム画面: アーケードモード、クリスティーナ、クリアした各レベルの最高難易度

@@ -74225,17 +74225,11 @@ Game screen: gold, bank, and the experience, HP and MP of each character in ever
 Game screen: best score of each player in every chapter
 = Spielansicht: beste Punktzahl jedes Spielers in jedem Kapitel
 
-<game folder>\\GTADATA\\uk
-= <Spielordner>\GTADATA\uk
-
 Game screen: health, armor, ammo, weapons, keys and artifacts
 = Spielansicht: Gesundheit, Rüstung, Munition, Waffen, Schlüssel und Artefakte
 
 Game screen: skills of each soldier, also in Sabre Squadron
 = Spielansicht: Fertigkeiten jedes Soldaten, auch in Sabre Squadron
-
-<game folder>\\PlayersProfiles\\<name>
-= <Spielordner>\PlayersProfiles\<Name>
 
 Game screen: arcade mode, Christina and the highest difficulty of each finished level
 = Spielansicht: Arcade-Modus, Christina und der höchste Schwierigkeitsgrad jedes abgeschlossenen Levels
