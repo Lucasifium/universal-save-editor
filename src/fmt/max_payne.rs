@@ -205,7 +205,8 @@ fn read(d: &[u8], weapons: &[Weapon]) -> Option<Save> {
 fn items(d: &[u8], list: &Block, weapons: &[Weapon]) -> Option<Vec<Item>> {
     let (_, at) = number(d, list.at + HEAD)?;
     let (n, at) = number(d, at)?;
-    if n as usize != weapons.len() {
+    // The last level of the first game lists one more, which has no name and stays as it is.
+    if n as usize != weapons.len() && (weapons.len() != FIRST.len() || n as usize != FIRST.len() + 1) {
         return None;
     }
     let all = blocks(d, at, list.end, weapons.len());
@@ -357,6 +358,15 @@ mod tests {
         let (first, level) = (block(&out, 0, out.len()).unwrap(), block(&out, block(&out, 0, out.len()).unwrap().end, out.len()).unwrap());
         assert_eq!(blocks(&out, first.at, out.len(), 9).last().unwrap().end, out.len());
         assert_eq!(level.end, out.len() - HEAD - 2);
+    }
+
+    #[test]
+    fn a_list_with_one_more_entry_opens() {
+        let longer: Vec<Weapon> = FIRST.iter().copied().chain([(&[""][..], 0)]).collect();
+        let d = save(0x30, &longer, &AMMO);
+        let mut t = parse(&d).unwrap();
+        t.set("/Weapons/Ingram/Ammo", Value::from(5)).unwrap();
+        assert_eq!(parse(&t.to_bytes().unwrap()).unwrap().view.pointer("/Weapons/Ingram/Ammo"), Some(&Value::from(5)));
     }
 
     #[test]
