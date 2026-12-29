@@ -1,0 +1,24 @@
+name = "Sword and Fairy 5 Prequel"
+tab = "Party"
+accent = [90, 140, 120]
+kind = "Sword and Fairy 5 Prequel save"
+markers = ["/Heroes/Xiahou Jinxuan"]
+subtitle = '''A saved game from the game's save folder. The heroes' levels, experience and health, and what is in the bag. Close the game first.'''
+
+[[lists]]
+title = "Items"
+path = "/Items"
+shape = "map"
+
+[[tables]]
+title = "Heroes"
+path = "/Heroes"
+cols = [
+    ["Level", "/Level"],
+    ["Experience", "/Experience"],
+    ["HP", "/HP"],
+    ["Max HP", "/Max HP"],
+    ["MP", "/MP"],
+    ["Max MP", "/Max MP"],
+    ["Qi", "/Qi"],
+]

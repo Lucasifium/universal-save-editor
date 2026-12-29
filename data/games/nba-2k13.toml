@@ -1,0 +1,82 @@
+name = "NBA 2K13"
+tab = "Roster"
+accent = [190, 60, 50]
+kind = "NBA 2K13 roster"
+markers = ["/Players"]
+subtitle = '''A roster, association or My Player save from the Saves folder. Every player's height, weight and ratings. Close the game first.'''
+
+[[tables]]
+title = "Players"
+path = "/Players"
+cols = [
+    ["Position", "/Position"],
+    ["Second position", "/Second position"],
+    ["Number", "/Number"],
+    ["Signature skill 1", "/Signature skill 1"],
+    ["Signature skill 2", "/Signature skill 2"],
+    ["Signature skill 3", "/Signature skill 3"],
+    ["Signature skill 4", "/Signature skill 4"],
+    ["Signature skill 5", "/Signature skill 5"],
+]
+
+[[tables]]
+title = "Shooting"
+path = "/Players"
+cols = [
+    ["Inside shot", "/Inside shot"],
+    ["Close shot", "/Close shot"],
+    ["Medium shot", "/Medium shot"],
+    ["Three-point shot", "/Three-point shot"],
+    ["Free throw", "/Free throw"],
+    ["Layup", "/Layup"],
+    ["Dunk", "/Dunk"],
+    ["Standing dunk", "/Standing dunk"],
+    ["Shot in traffic", "/Shot in traffic"],
+    ["Shot off the dribble", "/Shot off the dribble"],
+    ["Post fadeaway", "/Post fadeaway"],
+    ["Post hook", "/Post hook"],
+]
+
+[[tables]]
+title = "Skills"
+path = "/Players"
+cols = [
+    ["Ball handling", "/Ball handling"],
+    ["Off-hand dribble", "/Off-hand dribble"],
+    ["Ball security", "/Ball security"],
+    ["Passing", "/Passing"],
+    ["Low post offense", "/Low post offense"],
+    ["Hands", "/Hands"],
+    ["Offensive awareness", "/Offensive awareness"],
+    ["Offensive rebound", "/Offensive rebound"],
+    ["Consistency", "/Consistency"],
+    ["Potential", "/Potential"],
+]
+
+[[tables]]
+title = "Defense"
+path = "/Players"
+cols = [
+    ["Low post defense", "/Low post defense"],
+    ["On-ball defense", "/On-ball defense"],
+    ["Defensive awareness", "/Defensive awareness"],
+    ["Defensive rebound", "/Defensive rebound"],
+    ["Block", "/Block"],
+    ["Steal", "/Steal"],
+]
+
+[[tables]]
+title = "Physical"
+path = "/Players"
+cols = [
+    ["Height (inches)", "/Height (inches)"],
+    ["Weight (pounds)", "/Weight (pounds)"],
+    ["Speed", "/Speed"],
+    ["Quickness", "/Quickness"],
+    ["Strength", "/Strength"],
+    ["Vertical jump", "/Vertical jump"],
+    ["Stamina", "/Stamina"],
+    ["Durability", "/Durability"],
+    ["Hustle", "/Hustle"],
+    ["Emotion", "/Emotion"],
+]

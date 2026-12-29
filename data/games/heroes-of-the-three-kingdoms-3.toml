@@ -1,0 +1,18 @@
+name = "Heroes of the Three Kingdoms 3"
+tab = "Generals"
+accent = [150, 70, 40]
+kind = "Heroes of the Three Kingdoms 3 save"
+markers = ["/Generals"]
+subtitle = '''A saved game from the game's save folder. The health, magic, strength and intelligence of every general. Close the game first.'''
+
+[[tables]]
+title = "Generals"
+path = "/Generals"
+cols = [
+    ["HP", "/HP"],
+    ["Max HP", "/Max HP"],
+    ["MP", "/MP"],
+    ["Max MP", "/Max MP"],
+    ["Strength", "/Strength"],
+    ["Intelligence", "/Intelligence"],
+]
