@@ -18,6 +18,13 @@
 - New game: Tormented Souls (item counts, loaded ammo, saves made and enemies killed).
 - New game: Unbox the Room (levels completed, last level and plush toys).
 - New game: Yarn Guardians (cookies, fish and the health of the cats).
+- Borderlands 3 and Tiny Tina's Wonderlands: PlayStation 4 saves open and edit.
+- Bug Fables: Switch and Xbox saves open and edit.
+- Dragon Age: Inquisition: PlayStation 4 saves open and edit.
+- Dragon Ball Xenoverse 2: decrypted PlayStation 4 saves open and edit.
+- Red Dead Redemption 2: PlayStation 4 saves open and edit.
+- Resident Evil 0 and Resident Evil HD Remaster: Switch saves open and edit.
+- Resident Evil 5 and 6: PlayStation 4 saves open and edit.
 - Grand Theft Auto V: story saves made after the August 2024 update, and those of the Enhanced version, open.
 - The Witcher 3: saves of a new character, with no skill point spent yet, open.
 - Kingdom Come: Deliverance II: saves from recent patches show Henry's money and items.
@@ -35,6 +42,23 @@
 - Mount & Blade: With Fire & Sword: saves with companions in the party open.
 - Pokémon Diamond, Pearl, Platinum, HeartGold and SoulSilver: a save file that was written only once opens.
 - Hyperdimension Neptunia Re;Birth2: credits go up to 99,999,999.
+- Abiotic Factor: saves open again, including ones whose world data carries its own version and size.
+- Aliens: Fireteam Elite: saves from the latest version open.
+- Dark Souls: Prepare to Die Edition: more saves open, including maxed characters and names with a trailing tab.
+- Final Fantasy IX: saves made with the Memoria mod open, with gil, items and each character's stats.
+- Kena: Bridge of Spirits: saves from the first release open.
+- Mad Max: saves from the first release open.
+- Max Payne: saves from the secret finale open.
+- Ori and the Blind Forest: saves from the first release open.
+- Quarantine Zone: The Last Check: saves from the Miami map open.
+- Remnant: From the Ashes: the profile of a new character opens.
+- Terminator: Resistance: saves from the Annihilation Line expansion open.
+- The Alters: saves from the newer game version open.
+- The Witcher 2: saves without the outer container open.
+- Tomb Raider (2013): saves from the Mac version open.
+- Torchlight: saves with named town portals or shrines open.
+- Trails in the Sky, SC and the 3rd: saves from the Chinese releases open, as do early SC saves.
+- Xenonauts: Community Edition saves open.
 
 ## 1.1.1
 

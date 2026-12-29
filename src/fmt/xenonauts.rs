@@ -21,6 +21,10 @@ use super::bytes::{i32_at, u32_at};
 pub const KIND: &str = "Xenonauts save";
 
 const MAGIC: &[u8] = b"onex\x00\x01\x00\x00";
+/// The Community Edition's version word. Its soldiers start at their own marker and have no
+/// `SoldierFlags` string.
+const CE_MAGIC: &[u8] = b"onex\x02\x01\x00\x00";
+const CE_SOLDIER: &[u8] = b"MARK\x07\x00\x00\x00Soldier";
 const FLAGS_TAG: &[u8] = b"\x0c\x00\x00\x00SoldierFlags";
 const ORG_TAG: &[u8] = b"\x09\x00\x00\x00Xenonauts";
 
@@ -54,7 +58,7 @@ fn string_before(d: &[u8], end: usize) -> Option<(String, usize)> {
 
 /// Header: save name, game date, real date, then the funds word.
 fn header(d: &[u8]) -> Option<([String; 3], usize)> {
-    if !d.starts_with(MAGIC) {
+    if !d.starts_with(MAGIC) && !d.starts_with(CE_MAGIC) {
         return None;
     }
     let (name, p) = string_at(d, 8, 260)?;
@@ -119,39 +123,50 @@ struct Soldier {
     stats: [i32; 12],
 }
 
-fn soldiers(d: &[u8]) -> Vec<Soldier> {
-    let mut out = vec![];
-    let mut from = 0;
-    while let Some(i) = crate::fmt::find_bytes(&d[from..], FLAGS_TAG) {
-        let tag = from + i;
-        from = tag + FLAGS_TAG.len();
-        let Some(s) = (|| {
-            let p = tag + FLAGS_TAG.len();
-            if *d.get(p)? > 1 {
-                return None;
-            }
-            let (flag, p) = string_at(d, p + 1, 48)?;
-            if flag.is_empty() || !flag.bytes().all(|c| c.is_ascii_alphanumeric() || c == b'_') {
-                return None;
-            }
-            let mut stats = [0i32; 12];
-            for (k, s) in stats.iter_mut().enumerate() {
-                *s = i32_at(d, p + 4 * k)?;
-                if !(0..=STAT_MAX as i32).contains(s) {
-                    return None;
-                }
-            }
-            // Backwards from the tag: a number, the portrait, the name, the nationality.
-            let (portrait, at) = string_before(d, tag.checked_sub(4)?)?;
-            let (name, at) = string_before(d, at)?;
-            let (nationality, _) = string_before(d, at)?;
-            (!portrait.is_empty() && !name.is_empty()).then_some(Soldier { name, nationality, flag, stats_at: p, stats })
-        })() else {
-            continue;
-        };
-        out.push(s);
+/// The flag's name at `p` and the twelve stats behind it.
+fn flag_and_stats(d: &[u8], p: usize) -> Option<(String, usize, [i32; 12])> {
+    let (flag, p) = string_at(d, p, 48)?;
+    if flag.is_empty() || !flag.bytes().all(|c| c.is_ascii_alphanumeric() || c == b'_') {
+        return None;
     }
-    out
+    let mut stats = [0i32; 12];
+    for (k, s) in stats.iter_mut().enumerate() {
+        *s = i32_at(d, p + 4 * k)?;
+        if !(0..=STAT_MAX as i32).contains(s) {
+            return None;
+        }
+    }
+    Some((flag, p, stats))
+}
+
+/// A soldier around the `SoldierFlags` string at `tag`: the flag follows a byte, and the
+/// nationality, name, portrait and a number come before.
+fn soldier(d: &[u8], tag: usize) -> Option<Soldier> {
+    let p = tag + FLAGS_TAG.len();
+    if *d.get(p)? > 1 {
+        return None;
+    }
+    let (flag, stats_at, stats) = flag_and_stats(d, p + 1)?;
+    let (portrait, at) = string_before(d, tag.checked_sub(4)?)?;
+    let (name, at) = string_before(d, at)?;
+    let (nationality, _) = string_before(d, at)?;
+    (!portrait.is_empty() && !name.is_empty()).then_some(Soldier { name, nationality, flag, stats_at, stats })
+}
+
+/// The same in the Community Edition, read forwards: a number, nationality, name, portrait,
+/// another number, then the flag.
+fn ce_soldier(d: &[u8], tag: usize) -> Option<Soldier> {
+    let p = tag + CE_SOLDIER.len() + 4;
+    let (nationality, p) = string_at(d, p, 48)?;
+    let (name, p) = string_at(d, p, 48)?;
+    let (portrait, p) = string_at(d, p, 48)?;
+    let (flag, stats_at, stats) = flag_and_stats(d, p + 4)?;
+    (!portrait.is_empty() && !name.is_empty()).then_some(Soldier { name, nationality, flag, stats_at, stats })
+}
+
+fn soldiers(d: &[u8]) -> Vec<Soldier> {
+    let (tag, read): (&[u8], fn(&[u8], usize) -> Option<Soldier>) = if d.starts_with(CE_MAGIC) { (CE_SOLDIER, ce_soldier) } else { (FLAGS_TAG, soldier) };
+    memchr::memmem::find_iter(d, tag).filter_map(|at| read(d, at)).collect()
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
@@ -264,6 +279,30 @@ pub(crate) mod tests {
     }
 
     #[test]
+    fn community_edition_soldiers() {
+        let mut raw = CE_MAGIC.to_vec();
+        raw.extend_from_slice(&sample()[MAGIC.len()..]);
+        let at = crate::fmt::find_bytes(&raw, ORG_TAG).unwrap();
+        let org = raw.split_off(at);
+        raw.extend_from_slice(CE_SOLDIER);
+        n(&mut raw, 1);
+        for text in ["German", "Player Three", "nor"] {
+            s(&mut raw, text);
+        }
+        n(&mut raw, 8);
+        s(&mut raw, "eastgermany");
+        for v in [50, 44, 39, 49, 38, 41, 50, 44, 39, 49, 38, 41] {
+            n(&mut raw, v);
+        }
+        raw.extend(org);
+        let mut doc = parse(&raw).unwrap();
+        assert_eq!(doc.view.pointer("/Soldiers/0/Name"), Some(&json!("Player Three")));
+        assert_eq!(doc.view.pointer("/Soldiers/1"), None);
+        doc.set("/Soldiers/0/Bravery", json!(70)).unwrap();
+        assert_eq!(parse(&doc.to_bytes().unwrap()).unwrap().view.pointer("/Soldiers/0/Bravery"), Some(&json!(70)));
+    }
+
+    #[test]
     fn funds_stay_read_only_without_the_organisation_record() {
         let mut raw = sample();
         let at = crate::fmt::find_bytes(&raw, ORG_TAG).unwrap();
@@ -278,7 +317,7 @@ pub(crate) mod tests {
         assert!(!looks(b"onex\x00\x01\x00\x00garbage"));
         assert!(!looks(b"something else entirely, not a save"));
         let mut raw = sample();
-        raw[4] = 2;
+        raw[4] = 3;
         assert!(!looks(&raw));
     }
 
