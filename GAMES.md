@@ -129,7 +129,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>B</strong> (97)</summary>
+<summary><strong>B</strong> (90)</summary>
 
 | Game | Screen |
 |---|---|
@@ -161,13 +161,6 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Battlefield Hardline | *Campaign*: how often each mission was finished on each difficulty, from `PROFSAVE_CPY`. |
 | Battlefield V | *Campaign*: the finished chapters of each war story, from `PROFSAVE`. |
 | Battlefield: Bad Company 2 | *Campaign*: how often each mission was finished on each difficulty, kills, deaths and score, from `GameSettings.bin`. |
-| Battletoads | *Levels*: the difficulty of each slot and the best score, grade and time of every level. |
-| Battletoads | *Levels*: the difficulty of each slot and the best score, grade and time of every level. |
-| Battletoads | *Levels*: the difficulty of each slot and the best score, grade and time of every level. |
-| Battletoads | *Levels*: the difficulty of each slot and the best score, grade and time of every level. |
-| Battletoads | *Levels*: the difficulty of each slot and the best score, grade and time of every level. |
-| Battletoads | *Levels*: the difficulty of each slot and the best score, grade and time of every level. |
-| Battletoads | *Levels*: the difficulty of each slot and the best score, grade and time of every level. |
 | Battletoads | *Levels*: the difficulty of each slot and the best score, grade and time of every level. |
 | Bayonetta | *Bayonetta*: halos and how many of each item you carry (up to 99), from `data00` and the other data files. |
 | BeamNG.drive | *Career*: career money, BeamXP and every skill, and your reputation with each business, from `career/playerAttributes.json` of a save slot. Vehicles open by name in the Tree. |
@@ -234,7 +227,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>C</strong> (120)</summary>
+<summary><strong>C</strong> (113)</summary>
 
 | Game | Screen |
 |---|---|
@@ -315,13 +308,6 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Command & Conquer: Tiberian Sun | *Sides*: credits of every side. |
 | Command & Conquer: Yuri's Revenge | *Sides*: credits of every side. |
 | Commandos: Origins | *Missions*: the best time and the feats of every mission you have finished, from `StatTrackingGlobal.sav`. |
-| Company of Heroes | *Squads*: the veterancy of the squads you keep between missions. |
-| Company of Heroes | *Squads*: the veterancy of the squads you keep between missions. |
-| Company of Heroes | *Squads*: the veterancy of the squads you keep between missions. |
-| Company of Heroes | *Squads*: the veterancy of the squads you keep between missions. |
-| Company of Heroes | *Squads*: the veterancy of the squads you keep between missions. |
-| Company of Heroes | *Squads*: the veterancy of the squads you keep between missions. |
-| Company of Heroes | *Squads*: the veterancy of the squads you keep between missions. |
 | Company of Heroes | *Squads*: the veterancy of the squads you keep between missions. |
 | Constance | *Constance*: glimmer, lightstones, erasers and health. |
 | Content Warning | *Crew*: money, the day, the day of the current quota and the score towards it, from `Save0.bin`, `Save1.bin` or `Save2.bin`. |
@@ -517,7 +503,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>E</strong> (64)</summary>
+<summary><strong>E</strong> (43)</summary>
 
 | Game | Screen |
 |---|---|
@@ -530,30 +516,9 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Elden Ring | Name, class and level, currency, attribute bars (level follows), HP / FP / Stamina meters, and runes to the next level. Inventory grids, with a search box across every list, for items, key items, storage, weapons (level and affinity), armor and talismans. You can add, swap and remove goods, weapons, armor, talismans and Ashes of War, and each quantity stops at the most the game lets you carry or store. A *Max upgrade materials* button sets every Smithing Stone, Somber Smithing Stone and Glovewort to 999, and a **Max crafting materials** button fills the cookbook materials you carry or store (meat, bones, flowers, mushrooms, butterflies, stones…) to 999 and leaves key items alone. You can also change the character name and the Scadutree and Revered Spirit Ash blessing levels, and the New Game+ cycle is shown. You can tick Sites of Grace, bosses, cookbooks, whetblades, map fragments, summoning pools and colosseums (base game and Shadow of the Erdtree), tick gestures as unlocked, and pick the memorised spell for each memory slot from the spells the character carries. Tick the bell bearings handed to the Twin Maiden Husks, DLC included. An *Equipment* panel changes what is worn: the six hand slots, arrows and bolts, armor and talismans, from what the character carries. Fit an Ash of War you own on any weapon that takes it. A *Flasks and Great Rune* panel sets how the flask charges are shared, the flask level, the two Crystal Tears in the Wondrous Physick, the equipped Great Rune and the number of Talisman Pouches. Summoning pools are named by area because the game gives them no names. Pre-order and unused gestures are left alone. |
 | Elden Ring Nightreign | *Characters*: Murks and Sigs of every character in `NR0000.sl2`. A *Relics* panel lists each character's relics with their effects and curses, and changes them only to combinations the game itself makes: every effect rolls in its slot's pool, deep effects keep their curse, and clashing effects are refused. A random relic can also take another colour of the same relic. A *Relic vessels* panel puts relics in and takes them out of each hero's vessels, only into slots they fit. Edited saves can get an account banned online (Easy Anti-Cheat), so edit only for offline play. |
 | Element Space | *Factions*: bureaucracy, autocracy, independence and humanism. |
-| Element Space | *Factions*: bureaucracy, autocracy, independence and humanism. |
-| Element Space | *Factions*: bureaucracy, autocracy, independence and humanism. |
-| Element Space | *Factions*: bureaucracy, autocracy, independence and humanism. |
-| Element Space | *Factions*: bureaucracy, autocracy, independence and humanism. |
-| Element Space | *Factions*: bureaucracy, autocracy, independence and humanism. |
-| Element Space | *Factions*: bureaucracy, autocracy, independence and humanism. |
-| Element Space | *Factions*: bureaucracy, autocracy, independence and humanism. |
 | ELEX | *Jax*: Elexit, experience, attribute and learning points, Cold and the five attributes. |
 | ELEX II | *Jax*: Elexit, experience, attribute and learning points, Cold and the five attributes. |
 | Emergency 3 and 4 | *Campaign*: the score of every finished mission. |
-| Emergency 3 and 4 | *Campaign*: the score of every finished mission. |
-| Emergency 3 and 4 | *Campaign*: the score of every finished mission. |
-| Emergency 3 and 4 | *Campaign*: the score of every finished mission. |
-| Emergency 3 and 4 | *Campaign*: the score of every finished mission. |
-| Emergency 3 and 4 | *Campaign*: the score of every finished mission. |
-| Emergency 3 and 4 | *Campaign*: the score of every finished mission. |
-| Emergency 3 and 4 | *Campaign*: the score of every finished mission. |
-| Emergency 5 | *Mission*: the score of a saved mission, also for Emergency 2016, 2017 and 20. |
-| Emergency 5 | *Mission*: the score of a saved mission, also for Emergency 2016, 2017 and 20. |
-| Emergency 5 | *Mission*: the score of a saved mission, also for Emergency 2016, 2017 and 20. |
-| Emergency 5 | *Mission*: the score of a saved mission, also for Emergency 2016, 2017 and 20. |
-| Emergency 5 | *Mission*: the score of a saved mission, also for Emergency 2016, 2017 and 20. |
-| Emergency 5 | *Mission*: the score of a saved mission, also for Emergency 2016, 2017 and 20. |
-| Emergency 5 | *Mission*: the score of a saved mission, also for Emergency 2016, 2017 and 20. |
 | Emergency 5 | *Mission*: the score of a saved mission, also for Emergency 2016, 2017 and 20. |
 | Emperor: Rise of the Middle Kingdom | *City*: the treasury |
 | Empire: Total War | *Nation*: every nation's treasury, the men and experience of your units, and your research points. |
@@ -669,7 +634,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>G</strong> (76)</summary>
+<summary><strong>G</strong> (69)</summary>
 
 | Game | Screen |
 |---|---|
@@ -699,13 +664,6 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Ghost of Tsushima Director's Cut | *Jin Sakai*: supplies, flowers, Ghost Flowers, bamboo, yew wood, wax wood, iron, steel, gold, linen, leather, silk and predator hides, with a **Max crafting materials** button, and technique points to spend. The legend earned on Tsushima and Iki Island is shown. Charms, gear levels and the difficulty can't be edited yet. |
 | Ghostrunner | *Levels*: the best deaths and times of every level and part, which abilities are unlocked, and the equipped sword. *Add items*: swords, artifacts and audio logs. |
 | Ghostrunner 2 | *Progress*: data, shards, and the best and last deaths and times of every level. |
-| Gigantosaurus: The Game | *Explorer*: seeds. |
-| Gigantosaurus: The Game | *Explorer*: seeds. |
-| Gigantosaurus: The Game | *Explorer*: seeds. |
-| Gigantosaurus: The Game | *Explorer*: seeds. |
-| Gigantosaurus: The Game | *Explorer*: seeds. |
-| Gigantosaurus: The Game | *Explorer*: seeds. |
-| Gigantosaurus: The Game | *Explorer*: seeds. |
 | Gigantosaurus: The Game | *Explorer*: seeds. |
 | Gladiator Guild Manager | *Guild*: gold, wood, iron, stone, mana crystals and loan. |
 | Gloomhaven | *Party*: each mercenary's gold, experience, level and perk points, the prosperity, reputation and party gold. |
@@ -753,7 +711,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>H</strong> (76)</summary>
+<summary><strong>H</strong> (69)</summary>
 
 | Game | Screen |
 |---|---|
@@ -774,13 +732,6 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Harry Potter and the Prisoner of Azkaban | *Player*: Bertie Bott's Beans, Pumpkin Pasties and Cauldron Cakes |
 | Harvester | *Items*: the things Steve carries, from `SAVE.<N>`. |
 | HASTE: Broken Worlds | *Runner*: lives, health, energy and resource of the run in progress, from `save.haste`. |
-| Hatred | *Survival*: the survival score and perks. |
-| Hatred | *Survival*: the survival score and perks. |
-| Hatred | *Survival*: the survival score and perks. |
-| Hatred | *Survival*: the survival score and perks. |
-| Hatred | *Survival*: the survival score and perks. |
-| Hatred | *Survival*: the survival score and perks. |
-| Hatred | *Survival*: the survival score and perks. |
 | Hatred | *Survival*: the survival score and perks. |
 | Haven Park | *Progress*: level, experience, skill points, and the energy, fullness and happiness of every visitor. |
 | Headlander | *Player*: upgrade points and experience. |
@@ -941,7 +892,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>L</strong> (66)</summary>
+<summary><strong>L</strong> (59)</summary>
 
 | Game | Screen |
 |---|---|
@@ -955,13 +906,6 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | LEGO Batman 3: Beyond Gotham | *Studs*: the stud wallet. The game keeps it in several places, and all of them are written. |
 | LEGO Batman: Legacy of the Dark Knight | *Studs*: studs, WayneTech Chips and play time. Collectibles are in the Tree. |
 | LEGO Batman: The Videogame | *Studs*: the stud counter. |
-| LEGO Brawls | *Player*: level, games played, MVP awards and brawler slots. |
-| LEGO Brawls | *Player*: level, games played, MVP awards and brawler slots. |
-| LEGO Brawls | *Player*: level, games played, MVP awards and brawler slots. |
-| LEGO Brawls | *Player*: level, games played, MVP awards and brawler slots. |
-| LEGO Brawls | *Player*: level, games played, MVP awards and brawler slots. |
-| LEGO Brawls | *Player*: level, games played, MVP awards and brawler slots. |
-| LEGO Brawls | *Player*: level, games played, MVP awards and brawler slots. |
 | LEGO Brawls | *Player*: level, games played, MVP awards and brawler slots. |
 | Lego Builder's Journey | *Progress*: the current level and how many levels are shown. |
 | LEGO City Undercover | *Studs*: the stud wallet. |
@@ -1315,7 +1259,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>R</strong> (97)</summary>
+<summary><strong>R</strong> (90)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1403,13 +1347,6 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Rudolph The Red Nosed Reindeer | *Money*: your money. |
 | Ruined King: A League of Legends Story | *Party*: gold, shadow coins, crafting materials, consumables and fish |
 | RUINER | *Run*: kills, deaths, best combo and play time. |
-| RUINER | *Run*: kills, deaths, best combo and play time. |
-| RUINER | *Run*: kills, deaths, best combo and play time. |
-| RUINER | *Run*: kills, deaths, best combo and play time. |
-| RUINER | *Run*: kills, deaths, best combo and play time. |
-| RUINER | *Run*: kills, deaths, best combo and play time. |
-| RUINER | *Run*: kills, deaths, best combo and play time. |
-| RUINER | *Run*: kills, deaths, best combo and play time. |
 | Runbow | *Adventure*: the medals of the adventure and of the space adventure. |
 | Rune Classic | *Ragnar*: health and rune power. Saves from the original Rune open too |
 | Rune Factory 4 Special (PC, extracted Switch) | *Farmer*: money, HP and RP, strength, intelligence and vitality, order points, tourists, and lumber, material stone and fertilizer with a *Max crafting materials* button. |
@@ -1420,7 +1357,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>S</strong> (198)</summary>
+<summary><strong>S</strong> (184)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1486,13 +1423,6 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | SimCity 4 | *City*: the city's funds. Its mayor and population are shown. |
 | SiN | *Blade*: health, armor and ammo up to what you can carry, in SiN and Wages of Sin |
 | Single Player Tarkov (SPT) | *Character*: level, experience, skills, trader standing and loyalty, health, and the roubles, dollars and euros stacks in the stash. *Hideout*: the level of every station except the stash. |
-| Sinner: Sacrifice for Redemption | *Knight*: souls and the times the game was finished. |
-| Sinner: Sacrifice for Redemption | *Knight*: souls and the times the game was finished. |
-| Sinner: Sacrifice for Redemption | *Knight*: souls and the times the game was finished. |
-| Sinner: Sacrifice for Redemption | *Knight*: souls and the times the game was finished. |
-| Sinner: Sacrifice for Redemption | *Knight*: souls and the times the game was finished. |
-| Sinner: Sacrifice for Redemption | *Knight*: souls and the times the game was finished. |
-| Sinner: Sacrifice for Redemption | *Knight*: souls and the times the game was finished. |
 | Sinner: Sacrifice for Redemption | *Knight*: souls and the times the game was finished. |
 | Ski-E-O! Ski Resort Tycoon | *Resort*: money, ticket price, experience, and the wage of the people you can hire. |
 | Skyhill | *Survivor*: health, food, level, experience, skill points and the three stats, from `Db.xml`. |
@@ -1569,13 +1499,6 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Startup Panic | *Company*: cash, trait points, contract points, and the tech, aesthetics, usability and marketing skill, motivation and salary of every employee. |
 | State of Decay 2 | *Resources*: influence, food, medicine, ammo, materials, fuel and parts up to 6,000, and prestige up to 9,999. *Survivors*: the four main skills from 0 to 7 and zombies killed, with fatigue, sickness, trauma and injury you can bring down. *Specializations* from 0 to 7. *Storage*: ammo, medicine, throwables and other stacks. *Vehicles*: fuel, engine, bodywork and fuel tank in percent. From `SaveGameN.sav`, or `SaveUser.sav` for the Legacy Pool. |
 | SteamWorld Dig | *Profiles*: experience, orbs, depth, deaths and time played. |
-| SteamWorld Dig | *Profiles*: experience, orbs, depth, deaths and time played. |
-| SteamWorld Dig | *Profiles*: experience, orbs, depth, deaths and time played. |
-| SteamWorld Dig | *Profiles*: experience, orbs, depth, deaths and time played. |
-| SteamWorld Dig | *Profiles*: experience, orbs, depth, deaths and time played. |
-| SteamWorld Dig | *Profiles*: experience, orbs, depth, deaths and time played. |
-| SteamWorld Dig | *Profiles*: experience, orbs, depth, deaths and time played. |
-| SteamWorld Dig | *Profiles*: experience, orbs, depth, deaths and time played. |
 | SteamWorld Heist | *Ship*: water, inventory size and each crew member's experience. |
 | Steel Rats | *Bikers*: junk, and which of the four riders are unlocked |
 | Steel Seed | *Zoe*: Glitch, gadget ammo and energy. |
@@ -1626,7 +1549,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>T</strong> (186)</summary>
+<summary><strong>T</strong> (187)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1634,6 +1557,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Tactics Ogre: Reborn | *Army*: Goth, the union level, Chariot Tarot turns, the regard of every faction, the level and loyalty of each unit, and the count of consumables, magic, marks, materials, charms and equipment. |
 | Taikou Risshiden V | *Hero*: your money and savings. *Castles*: the soldiers, food, money, morale, training, guns, horses and cannons of 180 castles. `.TR5` |
 | Tails of Iron | *Redgi*: health and maximum health, arrows, bolts, spears and bullets, and which weapon and ammunition types are unlocked. |
+| Tale of Immortal | *Cultivator*: spirit stones, health, energy and mood with their maximums, attack, defence, luck, comprehension, charm and reputation, from the save's `.cache` file that holds the characters. |
 | Tales of Symphonia | *Party*: gald (written in both places the game keeps it), grade points, the records, all nine characters (level, experience, HP, TP, strength, attack, defense, luck, accuracy, evasion, intelligence, overlimit, affection) and every item up to 20. |
 | Tales of Vesperia: Definitive Edition | *Party*: gald (also in the save list) and play time. *Characters*: level, experience, HP, TP, attack, magic attack, defense, magic defense, agility and luck of all nine characters. *Items*, *Food* and *Synthesis materials*: how many of each the party carries, by name, 0 to 99, including ones not yet held. |
 | Tap Tap Infinity | *Progress*: gold, infinity tokens and gems, the levels of heroes, guardians and spells, from an exported save. |
