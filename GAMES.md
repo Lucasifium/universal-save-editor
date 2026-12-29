@@ -1736,7 +1736,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>T</strong> (223)</summary>
+<summary><strong>T</strong> (222)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1830,7 +1830,6 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | The Legend of Heroes: Trails through Daybreak II | *Party*: mira, S-Tokens, sepith, difficulty, and each character's experience, HP, EP and CP. *Items*: every item by name, including ones you don't have yet, with a *Max crafting materials* button. From `user.dat`. |
 | The Legend of Kyrandia: Book One | *Brandon*: inventory, birthstones, the item in hand and the amulet's powers, from `kyra1-cd.000` and up (ScummVM). In the DOS game's own `_KYRA000.SAV` the inventory |
 | The Legend of Kyrandia: Hand of Fate | *Zanthia*: inventory, spellbook pages and the item in hand, from `kyra2-cd.000` and up (ScummVM). |
-| The Legend of Zelda: A Link to the Past & Four Swords | *Link* (GBA emulator `.sav` saves): hearts, magic, rupees, bombs and arrows, the sword, shield, tunic and the items of the first file. |
 | The Legend of Zelda: Breath of the Wild | *Player*: rupees, Mon (Kilton's currency), max hearts and stamina, Korok seeds, boss counts and play time. *Weapons*, *Bows* and *Shields*: durability and bonuses. *Armour*: upgrade stars and dye colours. *Horses*: how bonded each one is. *Champion abilities*: the uses left. *Materials* and *Arrows*: amounts by name, food included, with a Max crafting materials button at 999. Wii U or Switch `game_data.sav`, any game version. |
 | The Legend of Zelda: Tears of the Kingdom | *Player*: rupees, max hearts, max stamina, battery size, pony points, and the amounts of materials and arrows by name, with a Max crafting materials button at the game's limits (999, or 999999 for Zonaite). For each weapon, bow and shield, its durability and bonus (kind and value, with what is fused shown), and each armour piece's dye colour and upgrade (0 to 4). Switch `progress.sav`, any game version. |
 | The LEGO NINJAGO Movie Video Game | *Studs*: the stud wallet. The game keeps it in several places, and all of them are written. |
@@ -2353,30 +2352,35 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>PlayStation 3</strong> (2)</summary>
+<summary><strong>PlayStation 3</strong> (3)</summary>
 
 | Game | Screen |
 |---|---|
 | 3D Dot Game Heroes | Gold, hearts and magic, the shield, bomb bag and quiver, bombs, arrows, potions and other items, your tools, every sword with its length, width, strength and other traits, the inns and villages to warp to, and the bestiary. |
 | Army of Two | *Weapons*: ammo of every weapon carried, with the checkpoint shown |
+| inFAMOUS | *Cole* (`STATE`): the experience points to spend on powers. |
 
 </details>
 
 <details>
-<summary><strong>PlayStation 4</strong> (1)</summary>
+<summary><strong>PlayStation 4</strong> (3)</summary>
 
 | Game | Screen |
 |---|---|
 | Bloodborne | *Hunter*: blood echoes, insight, level, the six attributes and the level of each weapon, which opens its gem slots at +1, +3 and +6. Consumables, hunter tools and materials can be added to your inventory and storage or changed. Health and stamina are shown only. Opens a decrypted PS4 save or a shadPS4 save. A save with an attribute above 99, or without its appearance block, doesn't open. Changing a save on a PlayStation Network profile you play online with can get the account banned. |
+| Gravity Rush 2 | *Kat* (`data0001.bin` and up): precious gems, the open mining sites and the volumes. |
+| Kingdom Hearts HD 1.5+2.5 ReMIX | *Sora*: the same screens as Kingdom Hearts and Kingdom Hearts II on the PlayStation 2, for each save slot in `SAVE0.DAT`. |
 
 </details>
 
 <details>
-<summary><strong>PS Vita</strong> (1)</summary>
+<summary><strong>PS Vita</strong> (3)</summary>
 
 | Game | Screen |
 |---|---|
 | Gravity Rush | *Kat* (`data0000.bin`): Precious Gems and the volumes. |
+| Hotline Miami 2: Wrong Number | *Scenes* (`vfs.bin`): which scenes are unlocked, on hard as well, and the high score of each. |
+| Kantai Collection Kai | *Fleet* (`data0000.bin` and up): fuel, ammunition, steel, bauxite and the four kinds of tools, with furniture coins and strategy points shown. |
 
 </details>
 
@@ -2490,13 +2494,14 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>Wii U</strong> (8)</summary>
+<summary><strong>Wii U</strong> (9)</summary>
 
 | Game | Screen |
 |---|---|
 | Bayonetta 2 | *Bayonetta* (`save0000.sav` and up): halos, lollipops, and the weapons, accessories and costume in use. |
 | Captain Toad: Treasure Tracker | *Courses* (`GameData.bin`): lives, unlocked episodes, and the Super Gems, challenge and Pixel Toad of every course. |
 | FAST Racing NEO | *Garage* (`save<n>.bin`): vehicles, leagues, the jukebox and online points. |
+| Hyrule Warriors | *Warriors* (`APP.BIN`): rupees, each character's level and experience, the item cards of the adventure maps, and every material. A **Max crafting materials** button sets them to 999. |
 | New Super Mario Bros. U | *Mario* (`rp_savedata.dat`): lives, the stored items and the Star Coins of each slot, those of New Super Luigi U included. |
 | Pikmin 3 | *Pikmin* (`single0.sav` and up): leaf, bud and flower Pikmin of all five colors, and the juice left. Wii U and Deluxe saves. |
 | Splatoon | *Inkling* (`save.dat`): money, level, rank, Super Sea Snails, Octo Valley upgrades and the abilities of every piece of gear you own. |
@@ -2506,7 +2511,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>Switch</strong> (73)</summary>
+<summary><strong>Switch</strong> (78)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2524,17 +2529,22 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Demon's Tier+ (Switch) | *Hero*: dragon coins, keys, magic ropes and potions. |
 | Donkey Kong Country: Tropical Freeze | *Items* (`save.bin`): Banana Coins, red, blue and green balloons, Squawks, Crash Guards, Heart Boosts, Banana Juice and the three Kong barrels. |
 | Donut County | *Story* (`savegame`): your place in the story, the Trashopedia and the finished tasks. |
+| FAST RMX | *Racing* (`save.bin`): how many vehicles are unlocked, the cups of the three leagues and online points. |
+| Fight of Gods | *Skins* (`DictStr`): the four skins of every fighter. |
 | Fire Emblem Engage | *Army* (`Auto` and `Manual` files): money, bond fragments, difficulty and mode, every character's class, level, experience, skill points, stats, inherited skills and equipment, the convoy, items, ingots with a Max crafting materials button, Emblem bonds, supports and bond rings. |
 | Fire Emblem: Three Houses | *Units* (`slot00` and up): gold, every unit's level, HP, stats, motivation and skill levels, and the convoy with the uses left. Each stat stops at that character's own limit. |
 | Garden Story (Switch) | *Player*: amber and leaflets, from `switchini.txt`. |
+| Garfield Kart: Furious Racing | *Tracks* (`progession`): the puzzle pieces found on every track, with the coins shown. |
 | Goblin Sword | *Hero* (`gs_data`): gems, crowns and the treasures found. |
 | Good Job! | *Office* (`SaveFile`): switches that open every floor, level and costume. |
 | Goonya Fighter (Switch) | *Records*: solo and pair ratings and the stages cleared in each adventure world. |
 | Hungry Shark World | *Sharks* (`HSWSaveData`): coins earned, open maps and the level of every shark. |
 | Hyrule Warriors: Age of Calamity | *Party* (`svdt`): rupees, every character's level, food, materials and trophies by name, with a Max crafting materials button. |
+| Hyrule Warriors: Definitive Edition | *Warriors* (`zmha.bin`): rupees, each character's level and experience, and every material. A **Max crafting materials** button sets them to 999. |
 | Iron Snout (Switch) | *Records*: kills, best combo, deaths and other lifetime totals. |
 | ITTA (Switch) | *Itta*: health and spirit. |
 | John Wick Hex | *John* (`metagame.sav`): coins, health, focus and ammunition. |
+| Just Shapes & Beats | *Progress* (`SaveData`): story mode and the Lost Chapter completed, and party mode unlocked, with the Beat Points shown. |
 | Kamen Rider Climax Scramble (Switch) | *Riders*: experience, rank, and each rider's unlock, growth points and levels. |
 | Kirby and the Forgotten Land | *Kirby* (`file0` to `file2`): Star Coins, Rare Stones, the stages cleared with their hidden Waddle Dees and missions, Copy Abilities and figures. |
 | Kirby Star Allies | *Files* (`savedata.dat`): lives and Point Stars of each file, the stages opened and cleared with their Big Switches, and Dream Friends. |
@@ -2610,7 +2620,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>GBA</strong> (36)</summary>
+<summary><strong>GBA</strong> (37)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2647,6 +2657,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Sonic Advance 2 | Unlocked characters and modes, each character's Chaos Emeralds, versus records and the rings for the Tiny Chao Garden. |
 | Sonic Advance 3 | Cleared acts and medals, the Chao of every zone, special keys, unlocked characters and extras, and versus records. |
 | Super Mario Advance 4: Super Mario Bros. 3 | *Mario*: lives, coins and items. |
+| The Legend of Zelda: A Link to the Past & Four Swords | *Link* (GBA emulator `.sav` saves): hearts, magic, rupees, bombs and arrows, the sword, shield, tunic and the items of the first file. |
 | The Legend of Zelda: The Minish Cap | *Slots* (GBA emulator `.sav` and Wii U virtual console saves): per slot health, heart pieces, rupees and wallet, bombs and arrows with their bags, items, bottles, quest items, tiger scrolls and dungeon keys, and the options. |
 | Wario Land 4 | Money, medals, minigame scores, difficulty, and the jewel pieces, CD and Keyzer of every level, for both slots. |
 | WarioWare, Inc.: Mega Microgame$! | *Games*: unlocked stages, microgames and minigames, high scores. |
@@ -2677,12 +2688,14 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>3DS</strong> (14)</summary>
+<summary><strong>3DS</strong> (16)</summary>
 
 | Game | Screen |
 |---|---|
 | Animal Crossing: New Leaf | *Town* (`garden.dat`, or `garden_plus.dat` after the Welcome amiibo update): each resident's Bells, medals, MEOW Coupons and every item in their pockets, island box, dressers and secret storage, turnip prices, native fruit and the villagers. From a decrypted 3DS save. |
 | Captain Toad: Treasure Tracker | *Courses* (`GameData.bin`): lives, unlocked episodes, and the Super Gems, challenge and Pixel Toad of every course. |
+| Final Fantasy Explorers | *Explorer* (`game0` and up): gil, crystal points, items, atmaliths and every material. A **Max crafting materials** button sets them to 99. |
+| Hyrule Warriors Legends | *Warriors* (`zmha.bin`, version 1.6): rupees, each character's level and experience, and every material. A **Max crafting materials** button sets them to 999. |
 | Kid Icarus: Uprising | *Hearts*: hearts, hearts offered to Palutena and Viridi, and the play statistics, from a decrypted 3DS `0x.sav`. |
 | Mario & Luigi: Dream Team | *Brothers*: coins, each brother's level, experience, HP, BP, Power, Defense, Speed and Stache, and the counts of recovery items, battle items and beans, from a decrypted 3DS save. |
 | Mario & Luigi: Superstar Saga + Bowser's Minions | *Brothers* (`ML1_001.sav` to `ML1_003.sav`): coins, each brother's HP, BP, stats, bonus points and experience, items, pants, badges, accessories and beans. |
@@ -2699,11 +2712,13 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>Dreamcast</strong> (4)</summary>
+<summary><strong>Dreamcast</strong> (6)</summary>
 
 | Game | Screen |
 |---|---|
 | Gauntlet Legends | *Hero* (`.vms`, `.dci`): strength, speed, armor, magic, health and gold, up to each hero's own limits. |
+| Grand Theft Auto 2 (Dreamcast) | *Player* (`.vms`, `.dci`): cash, lives, health and the ammo of every weapon, for each saved game. |
+| Hoyle Casino | *Casino* (`.vms`, `.dci`): the player's bankroll. |
 | Marvel vs. Capcom 2 | *Shop*: level, experience, points, and every character, color and stage from the shop. Dreamcast saves (`.vms`, `.dci`) open too. |
 | Power Stone 2 | *Shop* (`.vms`, `.dci`): the money for the Item Shop. |
 | Shenmue | *Ryo*: money, tokens, moves and capsule toys. |
