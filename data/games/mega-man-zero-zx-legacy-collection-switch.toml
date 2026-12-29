@@ -1,0 +1,24 @@
+name = "Mega Man Zero/ZX Legacy Collection (Switch)"
+tab = "Zero"
+accent = [70, 150, 110]
+kind = "Mega Man Zero/ZX Legacy Collection save"
+markers = []
+subtitle = "A Switch save from an emulator or a dump (data.bin). You can change the Energy Crystals in every save of Mega Man Zero, Zero 3 and Zero 4."
+
+[[tables]]
+title = "Mega Man Zero"
+path = "/Mega Man Zero"
+name = []
+cols = [["Energy Crystals", "/Energy Crystals"]]
+
+[[tables]]
+title = "Mega Man Zero 3"
+path = "/Mega Man Zero 3"
+name = []
+cols = [["Energy Crystals", "/Energy Crystals"]]
+
+[[tables]]
+title = "Mega Man Zero 4"
+path = "/Mega Man Zero 4"
+name = []
+cols = [["Energy Crystals", "/Energy Crystals"]]

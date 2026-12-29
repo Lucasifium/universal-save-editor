@@ -1,0 +1,31 @@
+!kind|Mega Man Xtreme save
+!size|2000
+!slots|40|4
+!text|3c|USA
+!any|1e|1f
+!sum|u8|u8|0|3c|3f
+!copy|100|40
+@got|0=No|124=Yes
+Health|1d|u8|1..32
+Max health|1e|u8|16..32
+Zero energy|10|u8|0..28
+Weapons>Shotgun Ice>Owned|1|u8|@got
+Weapons>Shotgun Ice>Energy|0|u8|0..28
+Weapons>Electric Spark>Owned|3|u8|@got
+Weapons>Electric Spark>Energy|2|u8|0..28
+Weapons>Rolling Shield>Owned|5|u8|@got
+Weapons>Rolling Shield>Energy|4|u8|0..28
+Weapons>Storm Tornado>Owned|7|u8|@got
+Weapons>Storm Tornado>Energy|6|u8|0..28
+Weapons>Speed Burner>Owned|9|u8|@got
+Weapons>Speed Burner>Energy|8|u8|0..28
+Weapons>Silk Shot>Owned|b|u8|@got
+Weapons>Silk Shot>Energy|a|u8|0..28
+Weapons>Magnet Mine>Owned|d|u8|@got
+Weapons>Magnet Mine>Energy|c|u8|0..28
+Weapons>Spin Wheel>Owned|f|u8|@got
+Weapons>Spin Wheel>Energy|e|u8|0..28
+Sub Tanks>Tank 1|20|b7|
+Sub Tanks>Tank 2|21|b7|
+Sub Tanks>Tank 3|22|b7|
+Sub Tanks>Tank 4|23|b7|

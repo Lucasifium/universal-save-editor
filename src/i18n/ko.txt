@@ -79185,3 +79185,435 @@ Demolition Shot option
 
 Stage select
 = 스테이지 선택
+
+1-Ups
+= 1-Up
+
+A Dreamcast save (.vms or .dci). You can change chapters unlocked.
+= 드림캐스트 세이브(.vms 또는 .dci). 바꿀 수 있는 값: 해금된 챕터.
+
+A Game Boy Color save from an emulator or a cartridge. You can change gold and items.
+= 게임보이 컬러 세이브(에뮬레이터 또는 카트리지에서 꺼낸 파일). 바꿀 수 있는 값: 골드와 아이템.
+
+A Game Boy Color save from an emulator or a cartridge. You can change gold, Martian Ammo and Life Atoms.
+= 게임보이 컬러 세이브(에뮬레이터 또는 카트리지에서 꺼낸 파일). 바꿀 수 있는 값: 골드, 화성 탄약, 생명 원자.
+
+A Game Boy Color save from an emulator or a cartridge. You can change health, weapons with their energy, and Sub Tanks.
+= 게임보이 컬러 세이브(에뮬레이터 또는 카트리지에서 꺼낸 파일). 바꿀 수 있는 값: 체력, 무기와 에너지, 서브 탱크.
+
+A Game Boy Color save from an emulator or a cartridge. You can change the energy of every weapon.
+= 게임보이 컬러 세이브(에뮬레이터 또는 카트리지에서 꺼낸 파일). 바꿀 수 있는 값: 모든 무기의 에너지.
+
+A Game Boy save from an emulator or a cartridge. You can change energy, missiles, the beam and every item.
+= 게임보이 세이브(에뮬레이터 또는 카트리지에서 꺼낸 파일). 바꿀 수 있는 값: 에너지, 미사일, 빔, 모든 아이템.
+
+A Nintendo 64 save from an emulator or a cartridge. You can change the crystal shards of every stage.
+= 닌텐도 64 세이브(에뮬레이터 또는 카트리지에서 꺼낸 파일). 바꿀 수 있는 값: 모든 스테이지의 크리스털 조각.
+
+A PlayStation save (memory card, .mcs, .psx or .psv). You can change health, glyph power, abilities and glyphs.
+= PlayStation 세이브(메모리 카드, .mcs, .psx 또는 .psv). 바꿀 수 있는 값: 체력, 글리프 파워, 능력, 글리프.
+
+A PlayStation save (memory card, .mcs, .psx or .psv). You can change max health and weapon energy of X and Zero, and tanks.
+= PlayStation 세이브(메모리 카드, .mcs, .psx 또는 .psv). 바꿀 수 있는 값: 엑스와 제로의 최대 체력과 무기 에너지, 탱크.
+
+A PlayStation save (memory card, .mcs, .psx or .psv). You can change max health, weapon energy and Nightmare Souls of X and Zero.
+= PlayStation 세이브(메모리 카드, .mcs, .psx 또는 .psv). 바꿀 수 있는 값: 엑스와 제로의 최대 체력, 무기 에너지, 나이트메어 소울.
+
+A PlayStation save (memory card, .mcs, .psx or .psv). You can change the character, max health, armor and tanks.
+= PlayStation 세이브(메모리 카드, .mcs, .psx 또는 .psv). 바꿀 수 있는 값: 캐릭터, 최대 체력, 아머, 탱크.
+
+A Switch save from an emulator or a dump (GAMEDATA.bin). You can change Bolts, 1-Ups, tanks and support items.
+= 에뮬레이터 또는 덤프한 Switch 세이브(GAMEDATA.bin). 바꿀 수 있는 값: 볼트, 1-Up, 탱크, 지원 아이템.
+
+A Switch save from an emulator or a dump (data.bin). You can change the Energy Crystals in every save of Mega Man Zero, Zero 3 and Zero 4.
+= 에뮬레이터 또는 덤프한 Switch 세이브(data.bin). 바꿀 수 있는 값: 록맨 제로, 제로 3, 제로 4의 모든 세이브에 있는 에너지 크리스털.
+
+A Switch save from an emulator or a dump (file). You can change reward points, costumes, colors and character treats.
+= 에뮬레이터 또는 덤프한 Switch 세이브(file). 바꿀 수 있는 값: 보상 포인트, 의상, 색상, 캐릭터 과자.
+
+A Switch save from an emulator or a dump (profile1.txt). You can change treasure, upgrades, mission grades, Boos, ghosts and gems.
+= 에뮬레이터 또는 덤프한 Switch 세이브(profile1.txt). 바꿀 수 있는 값: 보물, 강화, 미션 등급, 부끄부끄, 유령, 보석.
+
+A decrypted 3DS save (ML_001.sav or ML_002.sav). You can change coins, and the HP, BP and experience of Mario, Luigi and Paper Mario.
+= 복호화된 3DS 세이브(ML_001.sav 또는 ML_002.sav). 바꿀 수 있는 값: 코인, 마리오·루이지·페이퍼 마리오의 HP, BP, 경험치.
+
+A decrypted 3DS save (profile1.sav). You can change treasure, upgrades, mission grades, Boos, ghosts and gems.
+= 복호화된 3DS 세이브(profile1.sav). 바꿀 수 있는 값: 보물, 강화, 미션 등급, 부끄부끄, 유령, 보석.
+
+A decrypted 3DS save (savedata.dat). You can change the amiibo statues.
+= 복호화된 3DS 세이브(savedata.dat). 바꿀 수 있는 값: amiibo 조각상.
+
+Beat Call
+= Beat Call
+
+Best
+= 최고
+
+Bomb Bee
+= Bomb Bee
+
+Bros.
+= Bros.
+
+Character Treats
+= 캐릭터 과자
+
+Completion (percent)
+= 완료율 (퍼센트)
+
+Constrict
+= 조이기
+
+Dark-Light level
+= 다크라이트 레벨
+
+Eddie Call
+= Eddie Call
+
+Endless Hunter
+= 무한: 헌터
+
+Endless Polterpup
+= 무한: 유령 강아지
+
+Endless Rush
+= 무한: 러시
+
+Endless Surprise
+= 무한: 깜짝
+
+Energy Tanks
+= 에너지 탱크
+
+Energy tanks
+= 에너지 탱크
+
+Fire Reaver
+= 파이어 리버
+
+Fire Wave
+= Fire Wave
+
+Force Projectile
+= 포스 탄환
+
+Game screen: Bolts, 1-Ups, tanks and support items
+= 게임 화면: 볼트, 1-Up, 탱크, 지원 아이템
+
+Game screen: chapters unlocked
+= 게임 화면: 해금된 챕터
+
+Game screen: coins, and the HP, BP and experience of Mario, Luigi and Paper Mario
+= 게임 화면: 코인, 마리오·루이지·페이퍼 마리오의 HP, BP, 경험치
+
+Game screen: energy, missiles, the beam and every item
+= 게임 화면: 에너지, 미사일, 빔, 모든 아이템
+
+Game screen: gold and items
+= 게임 화면: 골드와 아이템
+
+Game screen: gold, Martian Ammo and Life Atoms
+= 게임 화면: 골드, 화성 탄약, 생명 원자
+
+Game screen: health, glyph power, abilities and glyphs
+= 게임 화면: 체력, 글리프 파워, 능력, 글리프
+
+Game screen: health, weapons with their energy, and Sub Tanks
+= 게임 화면: 체력, 무기와 에너지, 서브 탱크
+
+Game screen: max health and weapon energy of X and Zero, and tanks
+= 게임 화면: 엑스와 제로의 최대 체력과 무기 에너지, 탱크
+
+Game screen: max health, weapon energy and Nightmare Souls of X and Zero
+= 게임 화면: 엑스와 제로의 최대 체력, 무기 에너지, 나이트메어 소울
+
+Game screen: reward points, costumes, colors and character treats
+= 게임 화면: 보상 포인트, 의상, 색상, 캐릭터 과자
+
+Game screen: the Energy Crystals in every save of Mega Man Zero, Zero 3 and Zero 4
+= 게임 화면: 록맨 제로, 제로 3, 제로 4의 모든 세이브에 있는 에너지 크리스털
+
+Game screen: the amiibo statues
+= 게임 화면: amiibo 조각상
+
+Game screen: the character, max health, armor and tanks
+= 게임 화면: 캐릭터, 최대 체력, 아머, 탱크
+
+Game screen: the crystal shards of every stage
+= 게임 화면: 모든 스테이지의 크리스털 조각
+
+Game screen: the energy of every weapon
+= 게임 화면: 모든 무기의 에너지
+
+Game screen: treasure, upgrades, mission grades, Boos, ghosts and gems
+= 게임 화면: 보물, 강화, 미션 등급, 부끄부끄, 유령, 보석
+
+Ghosts
+= 유령
+
+Glyph power
+= 글리프 파워
+
+Glyphs
+= 글리프
+
+Health pieces
+= 체력 조각
+
+High Jump Boots
+= 하이 점프 부츠
+
+In the vault
+= 금고에 있음
+
+Item counts
+= 아이템 개수
+
+Marine Tornado
+= Marine Tornado
+
+Max glyph power
+= 최대 글리프 파워
+
+Max health (X)
+= 최대 체력 (엑스)
+
+Max health (Zero)
+= 최대 체력 (제로)
+
+Max missiles
+= 최대 미사일
+
+Max weapon energy (X)
+= 최대 무기 에너지 (엑스)
+
+Max weapon energy (Zero)
+= 최대 무기 에너지 (제로)
+
+Mega Man Zero
+= 록맨 제로
+
+Mega Man Zero 3
+= 록맨 제로 3
+
+Mega Man Zero 4
+= 록맨 제로 4
+
+Metroids left
+= 남은 메트로이드
+
+Mystery Tanks
+= 미스터리 탱크
+
+Nightmare Souls (X)
+= 나이트메어 소울 (엑스)
+
+Nightmare Souls (Zero)
+= 나이트메어 소울 (제로)
+
+Pass Through Barriers
+= 장벽 통과
+
+Pierce Protector
+= Pierce Protector
+
+Poltergust level
+= 유령싹싹 레벨
+
+Ray Claw
+= Ray Claw
+
+Raziel
+= 라지엘
+
+ScareScraper
+= 공포의 탑
+
+Screw Attack
+= 스크류 어택
+
+Shard 1
+= 조각 1
+
+Shard 2
+= 조각 2
+
+Shard 3
+= 조각 3
+
+Slot 1: crystal shards
+= 슬롯 1: 크리스털 조각
+
+Slot 1: energy
+= 슬롯 1: 에너지
+
+Slot 1: sub tanks
+= 슬롯 1: 서브 탱크
+
+Slot 2: crystal shards
+= 슬롯 2: 크리스털 조각
+
+Slot 2: energy
+= 슬롯 2: 에너지
+
+Slot 2: sub tanks
+= 슬롯 2: 서브 탱크
+
+Slot 3: crystal shards
+= 슬롯 3: 크리스털 조각
+
+Slot 3: energy
+= 슬롯 3: 에너지
+
+Slot 3: sub tanks
+= 슬롯 3: 서브 탱크
+
+Slot 4: energy
+= 슬롯 4: 에너지
+
+Slot 4: sub tanks
+= 슬롯 4: 서브 탱크
+
+Sonic Slicer
+= Sonic Slicer
+
+Soul Reaver
+= 소울 리버
+
+Space Jump
+= 스페이스 점프
+
+Spider Ball
+= 스파이더 볼
+
+Spring Ball
+= 스프링 볼
+
+Statue 1
+= 조각상 1
+
+Statue 2
+= 조각상 2
+
+Statue 3
+= 조각상 3
+
+Statue 4
+= 조각상 4
+
+Statue 5
+= 조각상 5
+
+Strike Chain
+= Strike Chain
+
+Sunlight
+= 햇빛
+
+Super Guard
+= Super Guard
+
+Super Poltergust
+= 슈퍼 유령싹싹
+
+Surprise mode
+= 깜짝 모드
+
+Tornado Fang
+= Tornado Fang
+
+Tower ghosts
+= 탑의 유령
+
+Tri-Thunder
+= Tri-Thunder
+
+Varia Suit
+= 바리아 슈트
+
+Wall Crawling
+= 벽 타기
+
+Weapon Tanks
+= 무기 탱크
+
+Zero
+= 제로
+
+Zero energy
+= 제로 에너지
+
+amiibo statues
+= amiibo 조각상
+
+Snake
+= 스네이크
+
+Raiden
+= 라이덴
+
+Alerts
+= 경보
+
+Serious injuries
+= 중상
+
+Meals eaten
+= 먹은 식사
+
+Life medicine used
+= 사용한 라이프 회복약
+
+Bonus songs
+= 보너스 곡
+
+Catch Cards
+= 캐치 카드
+
+Album
+= 카드 앨범
+
+Treasure maps
+= 보물 지도
+
+Arcade tokens
+= 오락실 토큰
+
+Longest jump combo
+= 최장 점프 콤보
+
+Longest stylish combo
+= 최장 스타일 콤보
+
+Race certificates
+= 레이스 증명서
+
+inventory.rage in the folder of a save. Close the game first.
+= 각 세이브 폴더에 있는 inventory.rage. 먼저 게임을 종료하세요.
+
+savegame_00<number>.dat. Close the game first.
+= savegame_00<number>.dat. 먼저 게임을 종료하세요.
+
+Game screen: the bonus songs you own, with the cash of every band shown
+= 게임 화면: 가지고 있는 보너스 곡. 밴드마다의 돈은 표시만 됩니다
+
+Game screen: ammunition, items and equipment of Snake and Raiden, up to what each can carry, and the statistics
+= 게임 화면: 스네이크와 라이덴의 탄약, 아이템, 장비(각자 들 수 있는 만큼)와 통계
+
+Game screen: ammunition for every weapon you own, up to what Snake can carry, and the statistics
+= 게임 화면: 가진 무기마다의 탄약(스네이크가 들 수 있는 만큼)과 통계
+
+Game screen: level, attack, HP, score and coins, arcade tokens, carried and stored items, Catch Cards, recipes and treasure maps
+= 게임 화면: 레벨, 공격력, HP, 점수와 코인, 오락실 토큰, 가지고 있거나 맡긴 아이템, 캐치 카드, 레시피, 보물 지도
+
+R8PE\\data\\wiimario00 to wiimario03 (R8PP and R8PJ for the European and Japanese disc)
+= R8PE\\data\\wiimario00부터 wiimario03까지(유럽판은 R8PP, 일본판은 R8PJ)
+
+Game screen: dollars and the ammunition for every weapon, with ingredients and race certificates shown
+= 게임 화면: 달러와 무기마다의 탄약. 재료와 레이스 증명서는 표시만 됩니다
+
+inventory.rage in the folder of a save (GAMES-AUTOSAVE, GAMES-RAGE_<number>)
+= 각 세이브 폴더(GAMES-AUTOSAVE, GAMES-RAGE_<number>)에 있는 inventory.rage
+
+Game screen: the artifacts you have found, with money and upgrade levels shown
+= 게임 화면: 찾은 유물. 돈과 업그레이드 레벨은 표시만 됩니다

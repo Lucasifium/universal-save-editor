@@ -1,0 +1,75 @@
+name = "Metroid II: Return of Samus (Game Boy, emulator saves)"
+tab = "Samus"
+accent = [200, 110, 40]
+kind = "Metroid II save"
+markers = ["/Info/Slots in use"]
+subtitle = "A Game Boy save from an emulator or a cartridge. You can change energy, missiles, the beam and every item."
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Energy", "/Slot 1/Energy"],
+    ["Energy tanks", "/Slot 1/Energy tanks"],
+    ["Missiles", "/Slot 1/Missiles"],
+    ["Max missiles", "/Slot 1/Max missiles"],
+    ["Metroids left", "/Slot 1/Metroids left"],
+    ["Beam", "/Slot 1/Beam"],
+]
+
+[[sections]]
+title = "Slot 1: items"
+rows = [
+    ["Bombs", "/Slot 1/Items/Bombs"],
+    ["High Jump Boots", "/Slot 1/Items/High Jump Boots"],
+    ["Screw Attack", "/Slot 1/Items/Screw Attack"],
+    ["Space Jump", "/Slot 1/Items/Space Jump"],
+    ["Spring Ball", "/Slot 1/Items/Spring Ball"],
+    ["Spider Ball", "/Slot 1/Items/Spider Ball"],
+    ["Varia Suit", "/Slot 1/Items/Varia Suit"],
+]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Energy", "/Slot 2/Energy"],
+    ["Energy tanks", "/Slot 2/Energy tanks"],
+    ["Missiles", "/Slot 2/Missiles"],
+    ["Max missiles", "/Slot 2/Max missiles"],
+    ["Metroids left", "/Slot 2/Metroids left"],
+    ["Beam", "/Slot 2/Beam"],
+]
+
+[[sections]]
+title = "Slot 2: items"
+rows = [
+    ["Bombs", "/Slot 2/Items/Bombs"],
+    ["High Jump Boots", "/Slot 2/Items/High Jump Boots"],
+    ["Screw Attack", "/Slot 2/Items/Screw Attack"],
+    ["Space Jump", "/Slot 2/Items/Space Jump"],
+    ["Spring Ball", "/Slot 2/Items/Spring Ball"],
+    ["Spider Ball", "/Slot 2/Items/Spider Ball"],
+    ["Varia Suit", "/Slot 2/Items/Varia Suit"],
+]
+
+[[sections]]
+title = "Slot 3"
+rows = [
+    ["Energy", "/Slot 3/Energy"],
+    ["Energy tanks", "/Slot 3/Energy tanks"],
+    ["Missiles", "/Slot 3/Missiles"],
+    ["Max missiles", "/Slot 3/Max missiles"],
+    ["Metroids left", "/Slot 3/Metroids left"],
+    ["Beam", "/Slot 3/Beam"],
+]
+
+[[sections]]
+title = "Slot 3: items"
+rows = [
+    ["Bombs", "/Slot 3/Items/Bombs"],
+    ["High Jump Boots", "/Slot 3/Items/High Jump Boots"],
+    ["Screw Attack", "/Slot 3/Items/Screw Attack"],
+    ["Space Jump", "/Slot 3/Items/Space Jump"],
+    ["Spring Ball", "/Slot 3/Items/Spring Ball"],
+    ["Spider Ball", "/Slot 3/Items/Spider Ball"],
+    ["Varia Suit", "/Slot 3/Items/Varia Suit"],
+]

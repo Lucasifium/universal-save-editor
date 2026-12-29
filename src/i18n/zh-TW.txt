@@ -79216,3 +79216,435 @@ Demolition Shot option
 
 Stage select
 = 關卡選擇
+
+1-Ups
+= 1UP
+
+A Dreamcast save (.vms or .dci). You can change chapters unlocked.
+= Dreamcast 存檔（.vms 或 .dci）。可以修改：已解鎖的章節。
+
+A Game Boy Color save from an emulator or a cartridge. You can change gold and items.
+= Game Boy Color 存檔，來自模擬器或卡帶。可以修改：金幣和物品。
+
+A Game Boy Color save from an emulator or a cartridge. You can change gold, Martian Ammo and Life Atoms.
+= Game Boy Color 存檔，來自模擬器或卡帶。可以修改：金幣、火星彈藥和生命原子。
+
+A Game Boy Color save from an emulator or a cartridge. You can change health, weapons with their energy, and Sub Tanks.
+= Game Boy Color 存檔，來自模擬器或卡帶。可以修改：生命、武器及其能量、副能量罐。
+
+A Game Boy Color save from an emulator or a cartridge. You can change the energy of every weapon.
+= Game Boy Color 存檔，來自模擬器或卡帶。可以修改：每件武器的能量。
+
+A Game Boy save from an emulator or a cartridge. You can change energy, missiles, the beam and every item.
+= Game Boy 存檔，來自模擬器或卡帶。可以修改：能量、飛彈、光束和所有道具。
+
+A Nintendo 64 save from an emulator or a cartridge. You can change the crystal shards of every stage.
+= Nintendo 64 存檔，來自模擬器或卡帶。可以修改：每個關卡的水晶碎片。
+
+A PlayStation save (memory card, .mcs, .psx or .psv). You can change health, glyph power, abilities and glyphs.
+= PlayStation 存檔（記憶卡、.mcs、.psx 或 .psv）。可以修改：生命、符文能量、能力和符文。
+
+A PlayStation save (memory card, .mcs, .psx or .psv). You can change max health and weapon energy of X and Zero, and tanks.
+= PlayStation 存檔（記憶卡、.mcs、.psx 或 .psv）。可以修改：艾克斯和傑洛的最大生命與武器能量、能量罐。
+
+A PlayStation save (memory card, .mcs, .psx or .psv). You can change max health, weapon energy and Nightmare Souls of X and Zero.
+= PlayStation 存檔（記憶卡、.mcs、.psx 或 .psv）。可以修改：艾克斯和傑洛的最大生命、武器能量和惡夢之魂。
+
+A PlayStation save (memory card, .mcs, .psx or .psv). You can change the character, max health, armor and tanks.
+= PlayStation 存檔（記憶卡、.mcs、.psx 或 .psv）。可以修改：角色、最大生命、裝甲和能量罐。
+
+A Switch save from an emulator or a dump (GAMEDATA.bin). You can change Bolts, 1-Ups, tanks and support items.
+= 來自模擬器或匯出的 Switch 存檔（GAMEDATA.bin）。可以修改：螺絲、1UP、能量罐和輔助道具。
+
+A Switch save from an emulator or a dump (data.bin). You can change the Energy Crystals in every save of Mega Man Zero, Zero 3 and Zero 4.
+= 來自模擬器或匯出的 Switch 存檔（data.bin）。可以修改：洛克人Zero、Zero 3和Zero 4每個存檔的能量水晶。
+
+A Switch save from an emulator or a dump (file). You can change reward points, costumes, colors and character treats.
+= 來自模擬器或匯出的 Switch 存檔（file）。可以修改：獎勵點數、服裝、顏色和角色甜點。
+
+A Switch save from an emulator or a dump (profile1.txt). You can change treasure, upgrades, mission grades, Boos, ghosts and gems.
+= 來自模擬器或匯出的 Switch 存檔（profile1.txt）。可以修改：財寶、升級、任務評價、害羞幽靈、幽靈和寶石。
+
+A decrypted 3DS save (ML_001.sav or ML_002.sav). You can change coins, and the HP, BP and experience of Mario, Luigi and Paper Mario.
+= 已解密的 3DS 存檔（ML_001.sav 或 ML_002.sav）。可以修改：金幣、瑪利歐、路易吉和紙片瑪利歐的HP、BP與經驗。
+
+A decrypted 3DS save (profile1.sav). You can change treasure, upgrades, mission grades, Boos, ghosts and gems.
+= 已解密的 3DS 存檔（profile1.sav）。可以修改：財寶、升級、任務評價、害羞幽靈、幽靈和寶石。
+
+A decrypted 3DS save (savedata.dat). You can change the amiibo statues.
+= 已解密的 3DS 存檔（savedata.dat）。可以修改：amiibo 雕像。
+
+Beat Call
+= Beat Call
+
+Best
+= 最佳
+
+Bomb Bee
+= Bomb Bee
+
+Bros.
+= Bros.
+
+Character Treats
+= 角色甜點
+
+Completion (percent)
+= 完成度（百分比）
+
+Constrict
+= 束縛
+
+Dark-Light level
+= 暗光燈等級
+
+Eddie Call
+= Eddie Call
+
+Endless Hunter
+= 無盡：狩獵
+
+Endless Polterpup
+= 無盡：幽靈狗
+
+Endless Rush
+= 無盡：衝刺
+
+Endless Surprise
+= 無盡：驚喜
+
+Energy Tanks
+= 能量罐
+
+Energy tanks
+= 能量罐
+
+Fire Reaver
+= 火焰掠奪者
+
+Fire Wave
+= Fire Wave
+
+Force Projectile
+= 原力彈
+
+Game screen: Bolts, 1-Ups, tanks and support items
+= 遊戲畫面：螺絲、1UP、能量罐和輔助道具
+
+Game screen: chapters unlocked
+= 遊戲畫面：已解鎖的章節
+
+Game screen: coins, and the HP, BP and experience of Mario, Luigi and Paper Mario
+= 遊戲畫面：金幣、瑪利歐、路易吉和紙片瑪利歐的HP、BP與經驗
+
+Game screen: energy, missiles, the beam and every item
+= 遊戲畫面：能量、飛彈、光束和所有道具
+
+Game screen: gold and items
+= 遊戲畫面：金幣和物品
+
+Game screen: gold, Martian Ammo and Life Atoms
+= 遊戲畫面：金幣、火星彈藥和生命原子
+
+Game screen: health, glyph power, abilities and glyphs
+= 遊戲畫面：生命、符文能量、能力和符文
+
+Game screen: health, weapons with their energy, and Sub Tanks
+= 遊戲畫面：生命、武器及其能量、副能量罐
+
+Game screen: max health and weapon energy of X and Zero, and tanks
+= 遊戲畫面：艾克斯和傑洛的最大生命與武器能量、能量罐
+
+Game screen: max health, weapon energy and Nightmare Souls of X and Zero
+= 遊戲畫面：艾克斯和傑洛的最大生命、武器能量和惡夢之魂
+
+Game screen: reward points, costumes, colors and character treats
+= 遊戲畫面：獎勵點數、服裝、顏色和角色甜點
+
+Game screen: the Energy Crystals in every save of Mega Man Zero, Zero 3 and Zero 4
+= 遊戲畫面：洛克人Zero、Zero 3和Zero 4每個存檔的能量水晶
+
+Game screen: the amiibo statues
+= 遊戲畫面：amiibo 雕像
+
+Game screen: the character, max health, armor and tanks
+= 遊戲畫面：角色、最大生命、裝甲和能量罐
+
+Game screen: the crystal shards of every stage
+= 遊戲畫面：每個關卡的水晶碎片
+
+Game screen: the energy of every weapon
+= 遊戲畫面：每件武器的能量
+
+Game screen: treasure, upgrades, mission grades, Boos, ghosts and gems
+= 遊戲畫面：財寶、升級、任務評價、害羞幽靈、幽靈和寶石
+
+Ghosts
+= 幽靈
+
+Glyph power
+= 符文能量
+
+Glyphs
+= 符文
+
+Health pieces
+= 生命碎片
+
+High Jump Boots
+= 高跳靴
+
+In the vault
+= 已收入庫房
+
+Item counts
+= 物品數量
+
+Marine Tornado
+= Marine Tornado
+
+Max glyph power
+= 最大符文能量
+
+Max health (X)
+= 最大生命（艾克斯）
+
+Max health (Zero)
+= 最大生命（傑洛）
+
+Max missiles
+= 飛彈上限
+
+Max weapon energy (X)
+= 最大武器能量（艾克斯）
+
+Max weapon energy (Zero)
+= 最大武器能量（傑洛）
+
+Mega Man Zero
+= 洛克人Zero
+
+Mega Man Zero 3
+= 洛克人Zero 3
+
+Mega Man Zero 4
+= 洛克人Zero 4
+
+Metroids left
+= 剩餘的密特羅德
+
+Mystery Tanks
+= 神秘罐
+
+Nightmare Souls (X)
+= 惡夢之魂（艾克斯）
+
+Nightmare Souls (Zero)
+= 惡夢之魂（傑洛）
+
+Pass Through Barriers
+= 穿越屏障
+
+Pierce Protector
+= Pierce Protector
+
+Poltergust level
+= 鬼怪吸塵器等級
+
+Ray Claw
+= Ray Claw
+
+Raziel
+= 拉齊爾
+
+ScareScraper
+= 恐怖塔
+
+Screw Attack
+= 螺旋攻擊
+
+Shard 1
+= 碎片 1
+
+Shard 2
+= 碎片 2
+
+Shard 3
+= 碎片 3
+
+Slot 1: crystal shards
+= 存檔位 1: 水晶碎片
+
+Slot 1: energy
+= 存檔位 1: 能量
+
+Slot 1: sub tanks
+= 存檔位 1: 副能量罐
+
+Slot 2: crystal shards
+= 存檔位 2: 水晶碎片
+
+Slot 2: energy
+= 存檔位 2: 能量
+
+Slot 2: sub tanks
+= 存檔位 2: 副能量罐
+
+Slot 3: crystal shards
+= 存檔位 3: 水晶碎片
+
+Slot 3: energy
+= 存檔位 3: 能量
+
+Slot 3: sub tanks
+= 存檔位 3: 副能量罐
+
+Slot 4: energy
+= 存檔位 4: 能量
+
+Slot 4: sub tanks
+= 存檔位 4: 副能量罐
+
+Sonic Slicer
+= Sonic Slicer
+
+Soul Reaver
+= 噬魂者
+
+Space Jump
+= 太空跳躍
+
+Spider Ball
+= 蜘蛛球
+
+Spring Ball
+= 彈簧球
+
+Statue 1
+= 雕像 1
+
+Statue 2
+= 雕像 2
+
+Statue 3
+= 雕像 3
+
+Statue 4
+= 雕像 4
+
+Statue 5
+= 雕像 5
+
+Strike Chain
+= Strike Chain
+
+Sunlight
+= 陽光
+
+Super Guard
+= Super Guard
+
+Super Poltergust
+= 超級鬼怪吸塵器
+
+Surprise mode
+= 驚喜模式
+
+Tornado Fang
+= Tornado Fang
+
+Tower ghosts
+= 高塔幽靈
+
+Tri-Thunder
+= Tri-Thunder
+
+Varia Suit
+= 隔熱服
+
+Wall Crawling
+= 攀爬牆壁
+
+Weapon Tanks
+= 武器罐
+
+Zero
+= 傑洛
+
+Zero energy
+= 傑洛的能量
+
+amiibo statues
+= amiibo 雕像
+
+Snake
+= Snake
+
+Raiden
+= 雷電
+
+Alerts
+= 警報次數
+
+Serious injuries
+= 重傷次數
+
+Meals eaten
+= 進食次數
+
+Life medicine used
+= 生命藥使用次數
+
+Bonus songs
+= 獎勵歌曲
+
+Catch Cards
+= 捕捉卡片
+
+Album
+= 卡片圖鑑
+
+Treasure maps
+= 藏寶圖
+
+Arcade tokens
+= 街機代幣
+
+Longest jump combo
+= 最長跳躍連擊
+
+Longest stylish combo
+= 最長花式連擊
+
+Race certificates
+= 競速證書
+
+inventory.rage in the folder of a save. Close the game first.
+= 存檔資料夾中的 inventory.rage。請先關閉遊戲。
+
+savegame_00<number>.dat. Close the game first.
+= savegame_00<number>.dat。請先關閉遊戲。
+
+Game screen: the bonus songs you own, with the cash of every band shown
+= 遊戲畫面：已擁有的獎勵歌曲；各樂團的現金僅供查看
+
+Game screen: ammunition, items and equipment of Snake and Raiden, up to what each can carry, and the statistics
+= 遊戲畫面：Snake 和雷電的彈藥、道具和裝備（以各自攜帶上限為準），以及統計資料
+
+Game screen: ammunition for every weapon you own, up to what Snake can carry, and the statistics
+= 遊戲畫面：每件已擁有武器的彈藥（以 Snake 的攜帶上限為準），以及統計資料
+
+Game screen: level, attack, HP, score and coins, arcade tokens, carried and stored items, Catch Cards, recipes and treasure maps
+= 遊戲畫面：等級、攻擊、HP、分數和金幣、街機代幣、攜帶和寄放的道具、捕捉卡片、食譜和藏寶圖
+
+R8PE\\data\\wiimario00 to wiimario03 (R8PP and R8PJ for the European and Japanese disc)
+= R8PE\\data\\wiimario00 至 wiimario03（歐版為 R8PP，日版為 R8PJ）
+
+Game screen: dollars and the ammunition for every weapon, with ingredients and race certificates shown
+= 遊戲畫面：美元和每件武器的彈藥；材料和競速證書僅供查看
+
+inventory.rage in the folder of a save (GAMES-AUTOSAVE, GAMES-RAGE_<number>)
+= 存檔資料夾（GAMES-AUTOSAVE、GAMES-RAGE_<number>）中的 inventory.rage
+
+Game screen: the artifacts you have found, with money and upgrade levels shown
+= 遊戲畫面：已找到的神器；金錢和升級等級僅供查看
