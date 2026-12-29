@@ -78739,6 +78739,233 @@ Gold rings
 13
 = 13
 
+A .vms or .dci file from a Dreamcast memory card. Seteks, magic rings and character attributes of every save on it.
+= 드림캐스트 메모리 카드의 .vms 또는 .dci 파일. 안에 있는 세이브별 세텍, 마법 반지, 캐릭터 능력치.
+
+A .vms or .dci file of a championship save from a Dreamcast memory card. Strength, stamina, dexterity and experience of every boxer (1,000 at most), with the prize money shown.
+= 드림캐스트 메모리 카드의 챔피언십 세이브(.vms 또는 .dci). 복서별 힘, 스태미나, 민첩, 경험(최대 1,000). 상금도 표시합니다.
+
+A decrypted SAVEDATA from Checkpoint or JKSM. Each puzzle's state with its points, errors and time, and the difficulty, background and music of every save slot.
+= Checkpoint 또는 JKSM으로 복호화한 SAVEDATA. 퍼즐별 상태와 포인트, 실수, 시간, 슬롯별 난이도, 배경, 음악.
+
+A decrypted savedata.bin from Checkpoint or JKSM. Coins, jewels, hearts, items and enhancements.
+= Checkpoint 또는 JKSM으로 복호화한 savedata.bin. 코인, 주얼, 하트, 아이템, 강화.
+
+Awesomeness level
+= 어썸 레벨
+
+Background
+= 배경
+
+Boxers
+= 복서
+
+Bronze cups
+= 브론즈 컵
+
+CampaignSave0 (or a DLC campaign save) from the game's save folder. Whether each level is done and its stars, with the best score shown. Close the emulator first.
+= 게임 저장 폴더의 CampaignSave0(또는 DLC 캠페인 세이브). 레벨별 클리어 여부와 별. 최고 점수도 표시합니다. 먼저 에뮬레이터를 종료하십시오.
+
+CampaignSave0 (title id 01009B900401E000)
+= CampaignSave0 (타이틀 ID 01009B900401E000)
+
+Championship
+= 챔피언십
+
+Diamond cups
+= 다이아몬드 컵
+
+EV Attack
+= 노력치 공격
+
+EV Defense
+= 노력치 방어
+
+EV HP
+= 노력치 HP
+
+EV Special
+= 노력치 특수
+
+EV Speed
+= 노력치 스피드
+
+Errors
+= 실수
+
+Escalation Battle level
+= 레벨업 스테이지 레벨
+
+Game screen: Beli and the quantity of every coin you own
+= 게임 화면: 베리와 가진 코인별 개수
+
+Game screen: bolts, weapons with their ammo, gadgets and gold bolts of Ratchet & Clank. Going Commando and Up Your Arsenal saves open on their own screens
+= 게임 화면: 라쳇 & 클랭크의 볼트, 무기와 탄약, 가젯, 골드 볼트. Going Commando와 Up Your Arsenal 세이브는 각자의 화면에서 열립니다
+
+Game screen: coins, jewels, hearts, items and enhancements
+= 게임 화면: 코인, 주얼, 하트, 아이템, 강화
+
+Game screen: each Pokémon's level, with PM Tickets, battery charges and ingredients shown. Decrypted and encrypted again on save
+= 게임 화면: 포켓몬별 레벨. PM티켓, 배터리 충전, 재료도 표시합니다. 저장할 때 복호화 후 다시 암호화합니다
+
+Game screen: each character's level, HP, MP and six stats, with the play time and place shown
+= 게임 화면: 캐릭터별 레벨, HP, MP와 능력치 6가지. 플레이 시간과 장소도 표시
+
+Game screen: lives and the level reached in each save slot, with lums and cages shown
+= 게임 화면: 슬롯별 목숨과 도달한 레벨. 럼과 우리도 표시
+
+Game screen: seteks, magic rings and character attributes of every save on the card
+= 게임 화면: 카드에 있는 세이브별 세텍, 마법 반지, 캐릭터 능력치
+
+Game screen: strength, stamina, dexterity and experience of every boxer, with the prize money shown
+= 게임 화면: 복서별 힘, 스태미나, 민첩, 경험. 상금도 표시
+
+Game screen: the Pokémon in the game's boxes, with level, moves, EVs, IVs and friendship
+= 게임 화면: 게임 박스의 포켓몬. 레벨, 기술, 노력치, 개체값, 친밀도
+
+Game screen: the state, points, errors and time of every puzzle, and each slot's difficulty, background and music
+= 게임 화면: 퍼즐별 상태, 포인트, 실수, 시간과 슬롯별 난이도, 배경, 음악
+
+Game screen: whether each level is done and its stars, with the best score shown
+= 게임 화면: 레벨별 클리어 여부와 별. 최고 점수도 표시
+
+Game screen: which levels are done and which Teensies are freed, with lums and cups shown
+= 게임 화면: 클리어한 레벨과 구출한 Teensy. 럼과 컵도 표시
+
+Game screen: which puzzles are solved, with gold, extra hearts and mistakes shown
+= 게임 화면: 푼 퍼즐. 골드, 추가 하트, 실수 횟수도 표시
+
+Gold Bolts
+= 골드 볼트
+
+IV Attack
+= 개체값 공격
+
+IV Defense
+= 개체값 방어
+
+IV Special
+= 개체값 특수
+
+IV Speed
+= 개체값 스피드
+
+Jewels
+= 주얼
+
+Lums
+= 럼
+
+Mistakes
+= 실수 횟수
+
+Nanotech
+= 나노테크
+
+PM Tickets
+= PM티켓
+
+RC1_SAVEDATA_1.bin and the like, taken off the console with VitaShell or from Vita3K. Bolts, weapons with their ammo, gadgets and gold bolts. Going Commando and Up Your Arsenal saves of the collection open on their own screens.
+= VitaShell로 본체에서 꺼내거나 Vita3K에 있는 RC1_SAVEDATA_1.bin 등. 볼트, 무기와 탄약, 가젯, 골드 볼트. 컬렉션의 Going Commando와 Up Your Arsenal 세이브는 각자의 화면에서 열립니다.
+
+RC1_SAVEDATA_1.bin and up
+= RC1_SAVEDATA_1.bin 이후
+
+RaymanSave_0.bin, taken off the console with VitaShell or from Vita3K. Which levels are done and which Teensies are freed in each, with the lums and cups shown. Close the emulator first.
+= VitaShell로 본체에서 꺼내거나 Vita3K에 있는 RaymanSave_0.bin. 클리어한 레벨과 레벨마다 구출한 Teensy. 럼과 컵도 표시합니다. 먼저 에뮬레이터를 종료하십시오.
+
+Room for Pokémon
+= 포켓몬 칸
+
+Room for Power Stones
+= 파워 스톤 칸
+
+Slot 1: puzzles
+= 슬롯 1: 퍼즐
+
+Slot 1: skill puzzles
+= 슬롯 1: 스킬 퍼즐
+
+Slot 2: puzzles
+= 슬롯 2: 퍼즐
+
+Slot 2: skill puzzles
+= 슬롯 2: 스킬 퍼즐
+
+Slot 3: puzzles
+= 슬롯 3: 퍼즐
+
+Slot 3: skill puzzles
+= 슬롯 3: 스킬 퍼즐
+
+SlotData0 (title id 010089C00DA6A000)
+= SlotData0 (타이틀 ID 010089C00DA6A000)
+
+SlotData0 from the game's save folder. Beli and every coin you already own. Close the emulator first.
+= 게임 저장 폴더의 SlotData0. 베리와 이미 가진 코인. 먼저 에뮬레이터를 종료하십시오.
+
+Teensies freed
+= 구출한 Teensy
+
+Teensy 1
+= Teensy 1
+
+Teensy 10
+= Teensy 10
+
+Teensy 2
+= Teensy 2
+
+Teensy 3
+= Teensy 3
+
+Teensy 4
+= Teensy 4
+
+Teensy 5
+= Teensy 5
+
+Teensy 6
+= Teensy 6
+
+Teensy 7
+= Teensy 7
+
+Teensy 8
+= Teensy 8
+
+Teensy 9
+= Teensy 9
+
+The .fla or .srm file of the game from the emulator's save folder. The Pokémon kept in the game's boxes: level, moves, EVs, IVs and friendship. Close the emulator first.
+= 에뮬레이터 저장 폴더에 있는 게임의 .fla 또는 .srm 파일. 게임 박스에 있는 포켓몬: 레벨, 기술, 노력치, 개체값, 친밀도. 먼저 에뮬레이터를 종료하십시오.
+
+The .sav or .srm file of the game from the emulator's save folder. Lives and the level reached in each save slot, with the lums and cages found. Close the emulator first.
+= 에뮬레이터 저장 폴더에 있는 게임의 .sav 또는 .srm 파일. 슬롯별 목숨과 도달한 레벨, 찾은 럼과 우리. 먼저 에뮬레이터를 종료하십시오.
+
+The user file from the game's save folder. Each Pokémon's level (100 at most), with PM Tickets, battery charges and ingredients shown. Decrypted and encrypted again on save. Close the emulator first.
+= 게임 저장 폴더의 user 파일. 포켓몬별 레벨(최대 100). PM티켓, 배터리 충전, 재료도 표시합니다. 저장할 때 복호화 후 다시 암호화합니다. 먼저 에뮬레이터를 종료하십시오.
+
+ninokuni.sav or ninokuni01.sav from the game's save folder. Each character's level, HP, MP and six stats. Close the emulator first.
+= 게임 저장 폴더의 ninokuni.sav 또는 ninokuni01.sav. 캐릭터별 레벨, HP, MP와 능력치 6가지. 먼저 에뮬레이터를 종료하십시오.
+
+ninokuni.sav, ninokuni01.sav, … (title id 0100E5600D446000)
+= ninokuni.sav, ninokuni01.sav, … (타이틀 ID 0100E5600D446000)
+
+saveData (title id 010043B00E1CE000)
+= saveData (타이틀 ID 010043B00E1CE000)
+
+saveData from the game's save folder. Which puzzles are solved, with your gold, extra hearts and mistakes shown. Close the emulator first.
+= 게임 저장 폴더의 saveData. 푼 퍼즐. 골드, 추가 하트, 실수 횟수도 표시합니다. 먼저 에뮬레이터를 종료하십시오.
+
+slot-000.sav (title id 01005FF002E2A000)
+= slot-000.sav (타이틀 ID 01005FF002E2A000)
+
+slot-000.sav from the game's save folder. Which levels are done and which Teensies are freed in each, with the lums and cups shown. Close the emulator first.
+= 게임 저장 폴더의 slot-000.sav. 클리어한 레벨과 레벨마다 구출한 Teensy. 럼과 컵도 표시합니다. 먼저 에뮬레이터를 종료하십시오.
+
+user (title id 01005D100807A000)
+= user (타이틀 ID 01005D100807A000)
 Game screen: credits and sorties
 = 게임 화면: 크레딧과 출격 횟수
 

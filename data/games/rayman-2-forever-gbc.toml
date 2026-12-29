@@ -1,0 +1,11 @@
+name = "Rayman 2 Forever (Game Boy Color, emulator saves)"
+tab = "Saves"
+accent = [120, 90, 200]
+kind = "Rayman 2 Forever save"
+markers = ["/Saves"]
+subtitle = "The .sav or .srm file of the game from the emulator's save folder. Lives and the level reached in each save slot, with the lums and cages found. Close the emulator first."
+
+[[tables]]
+title = "Save slots"
+path = "/Saves"
+cols = [["Lives", "/Lives"], ["Level", "/Level"], ["Lums", "/Lums"], ["Cages", "/Cages"]]

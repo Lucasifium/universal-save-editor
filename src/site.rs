@@ -87,6 +87,8 @@ fn search_name(name: &str) -> String {
         "Sushi Striker: The Way of Sushido" | "Super Mario Galaxy" | "Super Mario Galaxy 2" if name.contains("Switch") => format!("{n} Switch"),
         "Sid Meier's Pirates!" | "Sid Meier's Civilization" if name.contains("Amiga") => format!("{n} Amiga"),
         "LEGO Star Wars: The Video Game" if name.contains("PlayStation") => format!("{n} PlayStation"),
+        "Omikron: The Nomad Soul" if name.contains("Dreamcast") => format!("{n} Dreamcast"),
+        "One Piece: Pirate Warriors 4" if name.contains("Switch") => format!("{n} Switch"),
         // A second entry for the same game's other save folder, or a game with the name of another, gets a page name of its own.
         _ if [" (account)", " (skills)", " (2006)", " (1996)", " (2007)"].iter().any(|end| name.ends_with(end)) => format!("{n} {}", name.rsplit('(').next().unwrap_or("").trim_end_matches(')')),
         _ => n.to_string(),

@@ -78773,6 +78773,233 @@ Gold rings
 13
 = 13
 
+A .vms or .dci file from a Dreamcast memory card. Seteks, magic rings and character attributes of every save on it.
+= Plik .vms lub .dci z karty pamięci Dreamcasta. Seteki, magiczne pierścienie i cechy postaci każdego zapisu na niej.
+
+A .vms or .dci file of a championship save from a Dreamcast memory card. Strength, stamina, dexterity and experience of every boxer (1,000 at most), with the prize money shown.
+= Plik .vms lub .dci zapisu mistrzostw z karty pamięci Dreamcasta. Siła, wytrzymałość, zręczność i doświadczenie każdego boksera (najwyżej 1000); nagrody pieniężne są widoczne.
+
+A decrypted SAVEDATA from Checkpoint or JKSM. Each puzzle's state with its points, errors and time, and the difficulty, background and music of every save slot.
+= Odszyfrowany SAVEDATA z Checkpoint lub JKSM. Stan każdej łamigłówki z punktami, błędami i czasem oraz poziom trudności, tło i muzyka każdego slotu.
+
+A decrypted savedata.bin from Checkpoint or JKSM. Coins, jewels, hearts, items and enhancements.
+= Odszyfrowany savedata.bin z Checkpoint lub JKSM. Monety, klejnoty, serca, przedmioty i ulepszenia.
+
+Awesomeness level
+= Poziom wspaniałości
+
+Background
+= Tło
+
+Boxers
+= Bokserzy
+
+Bronze cups
+= Puchary brązowe
+
+CampaignSave0 (or a DLC campaign save) from the game's save folder. Whether each level is done and its stars, with the best score shown. Close the emulator first.
+= CampaignSave0 (lub zapis kampanii z DLC) z folderu zapisów gry. Czy każdy poziom jest ukończony i jego gwiazdy; najlepszy wynik jest widoczny. Najpierw zamknij emulator.
+
+CampaignSave0 (title id 01009B900401E000)
+= CampaignSave0 (ID tytułu 01009B900401E000)
+
+Championship
+= Mistrzostwa
+
+Diamond cups
+= Puchary diamentowe
+
+EV Attack
+= EV Atak
+
+EV Defense
+= EV Obrona
+
+EV HP
+= EV PŻ
+
+EV Special
+= EV Specjalny
+
+EV Speed
+= EV Szybkość
+
+Errors
+= Błędy
+
+Escalation Battle level
+= Poziom Walki eskalacyjnej
+
+Game screen: Beli and the quantity of every coin you own
+= Ekran gry: berry i liczba każdej posiadanej monety
+
+Game screen: bolts, weapons with their ammo, gadgets and gold bolts of Ratchet & Clank. Going Commando and Up Your Arsenal saves open on their own screens
+= Ekran gry: śruby, bronie z amunicją, gadżety i złote śruby z Ratchet & Clank. Zapisy Going Commando i Up Your Arsenal otwierają się na własnych ekranach
+
+Game screen: coins, jewels, hearts, items and enhancements
+= Ekran gry: monety, klejnoty, serca, przedmioty i ulepszenia
+
+Game screen: each Pokémon's level, with PM Tickets, battery charges and ingredients shown. Decrypted and encrypted again on save
+= Ekran gry: poziom każdego Pokémona; bilety PM, ładunki baterii i składniki są widoczne. Odszyfrowywane i szyfrowane ponownie przy zapisie
+
+Game screen: each character's level, HP, MP and six stats, with the play time and place shown
+= Ekran gry: poziom, PŻ, PM i sześć statystyk każdej postaci; czas gry i miejsce są widoczne
+
+Game screen: lives and the level reached in each save slot, with lums and cages shown
+= Ekran gry: życia i osiągnięty poziom w każdym slocie; lumy i klatki są widoczne
+
+Game screen: seteks, magic rings and character attributes of every save on the card
+= Ekran gry: seteki, magiczne pierścienie i cechy postaci każdego zapisu na karcie
+
+Game screen: strength, stamina, dexterity and experience of every boxer, with the prize money shown
+= Ekran gry: siła, wytrzymałość, zręczność i doświadczenie każdego boksera; nagrody pieniężne są widoczne
+
+Game screen: the Pokémon in the game's boxes, with level, moves, EVs, IVs and friendship
+= Ekran gry: Pokémony w pudełkach gry z poziomem, ruchami, EV, IV i przyjaźnią
+
+Game screen: the state, points, errors and time of every puzzle, and each slot's difficulty, background and music
+= Ekran gry: stan, punkty, błędy i czas każdej łamigłówki oraz poziom trudności, tło i muzyka każdego slotu
+
+Game screen: whether each level is done and its stars, with the best score shown
+= Ekran gry: czy każdy poziom jest ukończony i jego gwiazdy; najlepszy wynik jest widoczny
+
+Game screen: which levels are done and which Teensies are freed, with lums and cups shown
+= Ekran gry: które poziomy są ukończone i które Teensy uwolnione; lumy i puchary są widoczne
+
+Game screen: which puzzles are solved, with gold, extra hearts and mistakes shown
+= Ekran gry: które łamigłówki są rozwiązane; złoto, dodatkowe serca i pomyłki są widoczne
+
+Gold Bolts
+= Złote śruby
+
+IV Attack
+= IV Atak
+
+IV Defense
+= IV Obrona
+
+IV Special
+= IV Specjalny
+
+IV Speed
+= IV Szybkość
+
+Jewels
+= Klejnoty
+
+Lums
+= Lumy
+
+Mistakes
+= Pomyłki
+
+Nanotech
+= Nanotechnologia
+
+PM Tickets
+= Bilety PM
+
+RC1_SAVEDATA_1.bin and the like, taken off the console with VitaShell or from Vita3K. Bolts, weapons with their ammo, gadgets and gold bolts. Going Commando and Up Your Arsenal saves of the collection open on their own screens.
+= RC1_SAVEDATA_1.bin i podobne, zgrane z konsoli przez VitaShell lub z Vita3K. Śruby, bronie z amunicją, gadżety i złote śruby. Zapisy Going Commando i Up Your Arsenal z kolekcji otwierają się na własnych ekranach.
+
+RC1_SAVEDATA_1.bin and up
+= RC1_SAVEDATA_1.bin i kolejne
+
+RaymanSave_0.bin, taken off the console with VitaShell or from Vita3K. Which levels are done and which Teensies are freed in each, with the lums and cups shown. Close the emulator first.
+= RaymanSave_0.bin, zgrany z konsoli przez VitaShell lub z Vita3K. Które poziomy są ukończone i które Teensy w każdym uwolnione; lumy i puchary są widoczne. Najpierw zamknij emulator.
+
+Room for Pokémon
+= Miejsce na Pokémony
+
+Room for Power Stones
+= Miejsce na Kamienie mocy
+
+Slot 1: puzzles
+= Slot 1: łamigłówki
+
+Slot 1: skill puzzles
+= Slot 1: łamigłówki umiejętności
+
+Slot 2: puzzles
+= Slot 2: łamigłówki
+
+Slot 2: skill puzzles
+= Slot 2: łamigłówki umiejętności
+
+Slot 3: puzzles
+= Slot 3: łamigłówki
+
+Slot 3: skill puzzles
+= Slot 3: łamigłówki umiejętności
+
+SlotData0 (title id 010089C00DA6A000)
+= SlotData0 (ID tytułu 010089C00DA6A000)
+
+SlotData0 from the game's save folder. Beli and every coin you already own. Close the emulator first.
+= SlotData0 z folderu zapisów gry. Berry i każda posiadana już moneta. Najpierw zamknij emulator.
+
+Teensies freed
+= Uwolnione Teensy
+
+Teensy 1
+= Teensy 1
+
+Teensy 10
+= Teensy 10
+
+Teensy 2
+= Teensy 2
+
+Teensy 3
+= Teensy 3
+
+Teensy 4
+= Teensy 4
+
+Teensy 5
+= Teensy 5
+
+Teensy 6
+= Teensy 6
+
+Teensy 7
+= Teensy 7
+
+Teensy 8
+= Teensy 8
+
+Teensy 9
+= Teensy 9
+
+The .fla or .srm file of the game from the emulator's save folder. The Pokémon kept in the game's boxes: level, moves, EVs, IVs and friendship. Close the emulator first.
+= Plik .fla lub .srm gry z folderu zapisów emulatora. Pokémony trzymane w pudełkach gry: poziom, ruchy, EV, IV i przyjaźń. Najpierw zamknij emulator.
+
+The .sav or .srm file of the game from the emulator's save folder. Lives and the level reached in each save slot, with the lums and cages found. Close the emulator first.
+= Plik .sav lub .srm gry z folderu zapisów emulatora. Życia i osiągnięty poziom w każdym slocie, ze znalezionymi lumami i klatkami. Najpierw zamknij emulator.
+
+The user file from the game's save folder. Each Pokémon's level (100 at most), with PM Tickets, battery charges and ingredients shown. Decrypted and encrypted again on save. Close the emulator first.
+= Plik user z folderu zapisów gry. Poziom każdego Pokémona (najwyżej 100); bilety PM, ładunki baterii i składniki są widoczne. Odszyfrowywany i szyfrowany ponownie przy zapisie. Najpierw zamknij emulator.
+
+ninokuni.sav or ninokuni01.sav from the game's save folder. Each character's level, HP, MP and six stats. Close the emulator first.
+= ninokuni.sav lub ninokuni01.sav z folderu zapisów gry. Poziom, PŻ, PM i sześć statystyk każdej postaci. Najpierw zamknij emulator.
+
+ninokuni.sav, ninokuni01.sav, … (title id 0100E5600D446000)
+= ninokuni.sav, ninokuni01.sav, … (ID tytułu 0100E5600D446000)
+
+saveData (title id 010043B00E1CE000)
+= saveData (ID tytułu 010043B00E1CE000)
+
+saveData from the game's save folder. Which puzzles are solved, with your gold, extra hearts and mistakes shown. Close the emulator first.
+= saveData z folderu zapisów gry. Które łamigłówki są rozwiązane; twoje złoto, dodatkowe serca i pomyłki są widoczne. Najpierw zamknij emulator.
+
+slot-000.sav (title id 01005FF002E2A000)
+= slot-000.sav (ID tytułu 01005FF002E2A000)
+
+slot-000.sav from the game's save folder. Which levels are done and which Teensies are freed in each, with the lums and cups shown. Close the emulator first.
+= slot-000.sav z folderu zapisów gry. Które poziomy są ukończone i które Teensy w każdym uwolnione; lumy i puchary są widoczne. Najpierw zamknij emulator.
+
+user (title id 01005D100807A000)
+= user (ID tytułu 01005D100807A000)
 Game screen: credits and sorties
 = Ekran gry: kredyty i wyprawy
 

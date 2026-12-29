@@ -1,0 +1,60 @@
+name = "Picross 3D: Round 2 (3DS, decrypted saves)"
+tab = "Puzzles"
+accent = [90, 140, 210]
+kind = "Picross 3D: Round 2 save"
+markers = ["/Info/Slots in use"]
+subtitle = "A decrypted SAVEDATA from Checkpoint or JKSM. Each puzzle's state with its points, errors and time, and the difficulty, background and music of every save slot."
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Difficulty", "/Slot 1/Settings/Difficulty"],
+    ["Background", "/Slot 1/Settings/Background"],
+    ["Music", "/Slot 1/Settings/Music"],
+]
+
+[[tables]]
+title = "Slot 1: puzzles"
+path = "/Slot 1/Puzzles"
+cols = [["Status", "/Status"], ["Points", "/Points"], ["Errors", "/Errors"], ["Seconds", "/Seconds"]]
+
+[[tables]]
+title = "Slot 1: skill puzzles"
+path = "/Slot 1/Skill puzzles"
+cols = [["Status", "/Status"]]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Difficulty", "/Slot 2/Settings/Difficulty"],
+    ["Background", "/Slot 2/Settings/Background"],
+    ["Music", "/Slot 2/Settings/Music"],
+]
+
+[[tables]]
+title = "Slot 2: puzzles"
+path = "/Slot 2/Puzzles"
+cols = [["Status", "/Status"], ["Points", "/Points"], ["Errors", "/Errors"], ["Seconds", "/Seconds"]]
+
+[[tables]]
+title = "Slot 2: skill puzzles"
+path = "/Slot 2/Skill puzzles"
+cols = [["Status", "/Status"]]
+
+[[sections]]
+title = "Slot 3"
+rows = [
+    ["Difficulty", "/Slot 3/Settings/Difficulty"],
+    ["Background", "/Slot 3/Settings/Background"],
+    ["Music", "/Slot 3/Settings/Music"],
+]
+
+[[tables]]
+title = "Slot 3: puzzles"
+path = "/Slot 3/Puzzles"
+cols = [["Status", "/Status"], ["Points", "/Points"], ["Errors", "/Errors"], ["Seconds", "/Seconds"]]
+
+[[tables]]
+title = "Slot 3: skill puzzles"
+path = "/Slot 3/Skill puzzles"
+cols = [["Status", "/Status"]]
