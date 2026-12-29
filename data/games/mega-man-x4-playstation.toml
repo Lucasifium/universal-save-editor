@@ -11,7 +11,7 @@ rows = [
     ["Character", "/Slot 1/Character"],
     ["Max health", "/Slot 1/Max health"],
     ["Armor", "/Slot 1/Armor"],
-    ["Tanks", "/Slot 1/Tanks"],
+    ["Energy tanks", "/Slot 1/Energy tanks"],
 ]
 
 [[sections]]
@@ -20,7 +20,7 @@ rows = [
     ["Character", "/Slot 2/Character"],
     ["Max health", "/Slot 2/Max health"],
     ["Armor", "/Slot 2/Armor"],
-    ["Tanks", "/Slot 2/Tanks"],
+    ["Energy tanks", "/Slot 2/Energy tanks"],
 ]
 
 [[sections]]
@@ -29,5 +29,5 @@ rows = [
     ["Character", "/Slot 3/Character"],
     ["Max health", "/Slot 3/Max health"],
     ["Armor", "/Slot 3/Armor"],
-    ["Tanks", "/Slot 3/Tanks"],
+    ["Energy tanks", "/Slot 3/Energy tanks"],
 ]

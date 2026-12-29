@@ -82042,3 +82042,213 @@ Horse {0}
 
 Officer {0}
 = Ufficiale {0}
+
+Game screen: money, difficulty, every character's level, experience, stats and skill levels
+= Schermata di gioco: denaro, difficoltà, livello, esperienza e statistiche di ogni personaggio, livelli delle abilità
+
+You can change the money, difficulty, every character's level, experience, stats and skill levels.
+= Modificabili: denaro, difficoltà, livello, esperienza e statistiche di ogni personaggio, livelli delle abilità.
+
+Arena money
+= Denaro dell’arena
+
+Game screen: contraband
+= Schermata di gioco: contrabbando
+
+You can change the contraband.
+= Modificabili: contrabbando.
+
+Contraband
+= Contrabbando
+
+Game screen: character, max health, armor and tanks
+= Schermata di gioco: personaggio, salute massima, armatura, serbatoi
+
+You can change the character, max health, armor and tanks.
+= Modificabili: personaggio, salute massima, armatura, serbatoi.
+
+Game screen: rings
+= Schermata di gioco: anelli
+
+You can change the rings.
+= Modificabili: anelli.
+
+Game screen: money, level, stats and ninja tools
+= Schermata di gioco: denaro, livello, statistiche, attrezzi ninja
+
+You can change the money, level, stats and ninja tools.
+= Modificabili: denaro, livello, statistiche, attrezzi ninja.
+
+Zankoku
+= Zankoku
+
+You can change the money.
+= Modificabili: denaro.
+
+Game screen: helmets, figurines and postcards
+= Schermata di gioco: elmi, statuine, cartoline
+
+You can change the helmets, figurines and postcards.
+= Modificabili: elmi, statuine, cartoline.
+
+Postcards
+= Cartoline
+
+Game screen: every character's level, experience, stats, mana and aptitudes
+= Schermata di gioco: livello, esperienza e statistiche di ogni personaggio, mana, attitudini
+
+You can change every character's level, experience, stats, mana and aptitudes.
+= Modificabili: livello, esperienza e statistiche di ogni personaggio, mana, attitudini.
+
+Stored levels
+= Livelli accumulati
+
+Aptitudes
+= Attitudini
+
+Game screen: hero's level, attribute points, skill points and aura
+= Schermata di gioco: livello dell’eroe, punti attributo, punti abilità, aura
+
+You can change the hero's level, attribute points, skill points and aura.
+= Modificabili: livello dell’eroe, punti attributo, punti abilità, aura.
+
+Game screen: Force spheres, concept art and cinematics
+= Schermata di gioco: sfere della Forza, bozzetti, filmati
+
+You can change the Force spheres, concept art and cinematics.
+= Modificabili: sfere della Forza, bozzetti, filmati.
+
+Sith Master difficulty
+= Difficoltà Maestro Sith
+
+Force combos
+= Combo della Forza
+
+Force talents
+= Talenti della Forza
+
+Cinematics
+= Filmati
+
+Game screen: chapter progress and every level
+= Schermata di gioco: progressi nei capitoli, tutti i livelli
+
+You can change the chapter progress and every level.
+= Modificabili: progressi nei capitoli, tutti i livelli.
+
+Light levels beaten
+= Livelli chiari superati
+
+Dark levels beaten
+= Livelli oscuri superati
+
+Warp zone levels beaten
+= Livelli delle warp zone superati
+
+Warp zones found
+= Warp zone trovate
+
+Light levels
+= Livelli chiari
+
+Dark levels
+= Livelli oscuri
+
+Not beaten
+= Non superato
+
+Beaten, no A+
+= Superato, senza A+
+
+Beaten with A+
+= Superato con A+
+
+Beaten, warp zone found
+= Superato, warp zone trovata
+
+Beaten with A+, warp zone found
+= Superato con A+, warp zone trovata
+
+Edge
+= Edge
+
+Reimi
+= Reimi
+
+Faize
+= Faize
+
+Lymle
+= Lymle
+
+Bacchus
+= Bacchus
+
+Meracle
+= Meracle
+
+Sarah
+= Sarah
+
+Myuria
+= Myuria
+
+Arumat
+= Arumat
+
+You can change the health.
+= Modificabili: salute.
+
+You can change the health and ammunition.
+= Modificabili: salute, munizioni.
+
+Health after coming back from the dead
+= Salute dopo il ritorno dalla morte
+
+.38 Special rounds
+= Proiettili .38 Special
+
+Winchester rounds
+= Proiettili Winchester
+
+Gatling gun rounds
+= Proiettili Gatling
+
+Colt rounds
+= Proiettili Colt
+
+Game screen: level reached
+= Schermata di gioco: livello raggiunto
+
+You can change the level reached.
+= Modificabili: livello raggiunto.
+
+Game screen: cheats and unlocks
+= Schermata di gioco: trucchi e sbloccabili
+
+You can change the cheats and unlocks.
+= Modificabili: trucchi e sbloccabili.
+
+All missions
+= Tutte le missioni
+
+All weapons
+= Tutte le armi
+
+All vehicles
+= Tutti i veicoli
+
+Cheat menu
+= Menu dei trucchi
+
+Game screen: health, lamp oil and ammunition
+= Schermata di gioco: salute, olio per lampada, munizioni
+
+You can change the health, lamp oil and ammunition.
+= Modificabili: salute, olio per lampada, munizioni.
+
+Pistol ammunition
+= Munizioni della pistola
+
+GRD
+= GRD

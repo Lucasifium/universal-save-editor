@@ -885,7 +885,7 @@ mod primal;
 mod robot_alchemic_drive;
 mod small_window;
 mod dragon_quest6;
-mod pc;
+pub mod pc;
 pub mod moh_airborne;
 pub mod sof;
 pub mod daikatana;

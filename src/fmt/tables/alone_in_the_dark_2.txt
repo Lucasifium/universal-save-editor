@@ -1,0 +1,6 @@
+!kind|Alone in the Dark 2 save
+!size|8fa0
+!mask|35
+!game
+!is|0|0000001400000fb4000012b4000012d4000068b200006c78
+General>Health|68c4|u16|1..200

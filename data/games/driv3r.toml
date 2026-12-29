@@ -1,0 +1,18 @@
+name = "Driv3r"
+tab = "Unlocks"
+accent = [190, 140, 40]
+kind = "Driv3r save"
+markers = ["/General/Cheat menu"]
+subtitle = "You can change the cheats and unlocks."
+
+[[sections]]
+title = "Unlocks"
+rows = [
+    ["Cheat menu", "/General/Cheat menu"],
+    ["All missions", "/General/All missions"],
+    ["All vehicles", "/General/All vehicles"],
+    ["All weapons", "/General/All weapons"],
+    ["Unlimited ammo", "/General/Unlimited ammo"],
+    ["Invincibility", "/General/Invincibility"],
+    ["Immunity", "/General/Immunity"],
+]

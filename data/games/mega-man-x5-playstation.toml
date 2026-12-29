@@ -12,7 +12,7 @@ rows = [
     ["Max health (Zero)", "/Slot 1/Max health (Zero)"],
     ["Max weapon energy (X)", "/Slot 1/Max weapon energy (X)"],
     ["Max weapon energy (Zero)", "/Slot 1/Max weapon energy (Zero)"],
-    ["Tanks", "/Slot 1/Tanks"],
+    ["Energy tanks", "/Slot 1/Energy tanks"],
 ]
 
 [[sections]]
@@ -22,7 +22,7 @@ rows = [
     ["Max health (Zero)", "/Slot 2/Max health (Zero)"],
     ["Max weapon energy (X)", "/Slot 2/Max weapon energy (X)"],
     ["Max weapon energy (Zero)", "/Slot 2/Max weapon energy (Zero)"],
-    ["Tanks", "/Slot 2/Tanks"],
+    ["Energy tanks", "/Slot 2/Energy tanks"],
 ]
 
 [[sections]]
@@ -32,7 +32,7 @@ rows = [
     ["Max health (Zero)", "/Slot 3/Max health (Zero)"],
     ["Max weapon energy (X)", "/Slot 3/Max weapon energy (X)"],
     ["Max weapon energy (Zero)", "/Slot 3/Max weapon energy (Zero)"],
-    ["Tanks", "/Slot 3/Tanks"],
+    ["Energy tanks", "/Slot 3/Energy tanks"],
 ]
 
 [[sections]]
@@ -42,7 +42,7 @@ rows = [
     ["Max health (Zero)", "/Slot 4/Max health (Zero)"],
     ["Max weapon energy (X)", "/Slot 4/Max weapon energy (X)"],
     ["Max weapon energy (Zero)", "/Slot 4/Max weapon energy (Zero)"],
-    ["Tanks", "/Slot 4/Tanks"],
+    ["Energy tanks", "/Slot 4/Energy tanks"],
 ]
 
 [[sections]]
@@ -52,7 +52,7 @@ rows = [
     ["Max health (Zero)", "/Slot 5/Max health (Zero)"],
     ["Max weapon energy (X)", "/Slot 5/Max weapon energy (X)"],
     ["Max weapon energy (Zero)", "/Slot 5/Max weapon energy (Zero)"],
-    ["Tanks", "/Slot 5/Tanks"],
+    ["Energy tanks", "/Slot 5/Energy tanks"],
 ]
 
 [[sections]]
@@ -62,7 +62,7 @@ rows = [
     ["Max health (Zero)", "/Slot 6/Max health (Zero)"],
     ["Max weapon energy (X)", "/Slot 6/Max weapon energy (X)"],
     ["Max weapon energy (Zero)", "/Slot 6/Max weapon energy (Zero)"],
-    ["Tanks", "/Slot 6/Tanks"],
+    ["Energy tanks", "/Slot 6/Energy tanks"],
 ]
 
 [[sections]]
@@ -72,7 +72,7 @@ rows = [
     ["Max health (Zero)", "/Slot 7/Max health (Zero)"],
     ["Max weapon energy (X)", "/Slot 7/Max weapon energy (X)"],
     ["Max weapon energy (Zero)", "/Slot 7/Max weapon energy (Zero)"],
-    ["Tanks", "/Slot 7/Tanks"],
+    ["Energy tanks", "/Slot 7/Energy tanks"],
 ]
 
 [[sections]]
@@ -82,5 +82,5 @@ rows = [
     ["Max health (Zero)", "/Slot 8/Max health (Zero)"],
     ["Max weapon energy (X)", "/Slot 8/Max weapon energy (X)"],
     ["Max weapon energy (Zero)", "/Slot 8/Max weapon energy (Zero)"],
-    ["Tanks", "/Slot 8/Tanks"],
+    ["Energy tanks", "/Slot 8/Energy tanks"],
 ]

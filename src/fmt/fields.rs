@@ -110,8 +110,9 @@ pub struct Leaf {
     pub also: Vec<usize>,
     /// Copies kept as another type (e.g. a float copy of a whole number), written too.
     pub also_as: Vec<(usize, Kind)>,
-    /// Copies kept as the value minus an amount (a base value under a bonus), written too.
-    pub also_less: Vec<(usize, i64)>,
+    /// Copies kept as the value minus an amount (a base value under a bonus), or as one part of so
+    /// many of it, written too.
+    pub also_less: Vec<(usize, i64, i64)>,
     /// For a pick list: the raw value each name stands for (instead of 0, 1, 2…).
     pub values: Option<Arc<Vec<u64>>>,
     /// A choice with no bytes of its own (see `Builder::option`): its tag and chosen name are
@@ -412,7 +413,7 @@ fn mask(l: &Leaf) -> Vec<u8> {
 fn places(l: &Leaf) -> Vec<(usize, Vec<u8>)> {
     let mut out: Vec<(usize, Vec<u8>)> = std::iter::once(l.at).chain(l.also.iter().copied()).map(|at| (at, mask(l))).collect();
     out.extend(l.also_as.iter().map(|&(at, kind)| (at, vec![0xFF; kind.size()])));
-    out.extend(l.also_less.iter().map(|&(at, _)| (at, vec![0xFF; l.kind.size()])));
+    out.extend(l.also_less.iter().map(|&(at, ..)| (at, vec![0xFF; l.kind.size()])));
     out
 }
 
@@ -424,7 +425,7 @@ fn writes(l: &Leaf, v: &Value) -> Result<Vec<(usize, Vec<u8>)>, String> {
         let copy = Leaf { at, kind, also: vec![], also_as: vec![], also_less: vec![], bits: None, ..l.clone() };
         out.push((at, encode(&copy, v)?));
     }
-    for &(at, less) in &l.also_less {
+    for &(at, less, parts) in &l.also_less {
         // An amount in parts keeps its bonus in the same parts.
         if let (Kind::PartsI32(_), &[a, b, c, d]) = (l.kind, bytes.as_slice()) {
             let read = if l.big_endian { i32::from_be_bytes } else { i32::from_le_bytes };
@@ -436,7 +437,7 @@ fn writes(l: &Leaf, v: &Value) -> Result<Vec<(usize, Vec<u8>)>, String> {
         let n = if l.kind == Kind::F32 {
             Value::from(v.as_f64().ok_or("This value must be a number")? - less as f64)
         } else {
-            Value::from(v.as_i64().ok_or("This value must be a whole number")?.checked_sub(less).ok_or("This value is out of range")?)
+            Value::from((v.as_i64().ok_or("This value must be a whole number")? / parts).checked_sub(less).ok_or("This value is out of range")?)
         };
         out.push((at, encode(&copy, &n)?));
     }
@@ -925,10 +926,15 @@ impl<'a> Builder<'a> {
     /// Writes the value last added at `path` to `at` as well, less `less` (a base value the
     /// game keeps under a bonus), in the same type. For `PartsI32`, `less` is in parts.
     pub fn mirror_less(&mut self, path: &[&str], at: usize, less: i64) {
+        self.mirror_part(path, at, less, 1);
+    }
+
+    /// The same for a whole number that is divided by `parts` first.
+    pub fn mirror_part(&mut self, path: &[&str], at: usize, less: i64, parts: i64) {
         let ptr: String = path.iter().map(|k| format!("/{}", esc(k))).collect();
         if let Some(&id) = self.editable.get(&ptr) {
             if at + self.leaves[id].kind.size() <= self.d.len() && self.leaves[id].bits.is_none() && self.leaves[id].names.is_none() {
-                self.leaves[id].also_less.push((at, less));
+                self.leaves[id].also_less.push((at, less, parts));
             }
         }
     }

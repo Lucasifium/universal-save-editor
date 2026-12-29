@@ -82036,3 +82036,213 @@ Horse {0}
 
 Officer {0}
 = Офицер {0}
+
+Game screen: money, difficulty, every character's level, experience, stats and skill levels
+= Экран игры: деньги, сложность, уровень, опыт и характеристики каждого персонажа, уровни навыков
+
+You can change the money, difficulty, every character's level, experience, stats and skill levels.
+= Можно изменить: деньги, сложность, уровень, опыт и характеристики каждого персонажа, уровни навыков.
+
+Arena money
+= Деньги арены
+
+Game screen: contraband
+= Экран игры: контрабанда
+
+You can change the contraband.
+= Можно изменить: контрабанда.
+
+Contraband
+= Контрабанда
+
+Game screen: character, max health, armor and tanks
+= Экран игры: персонаж, максимальное здоровье, броня, баки
+
+You can change the character, max health, armor and tanks.
+= Можно изменить: персонаж, максимальное здоровье, броня, баки.
+
+Game screen: rings
+= Экран игры: кольца
+
+You can change the rings.
+= Можно изменить: кольца.
+
+Game screen: money, level, stats and ninja tools
+= Экран игры: деньги, уровень, характеристики, инструменты ниндзя
+
+You can change the money, level, stats and ninja tools.
+= Можно изменить: деньги, уровень, характеристики, инструменты ниндзя.
+
+Zankoku
+= Дзанкоку
+
+You can change the money.
+= Можно изменить: деньги.
+
+Game screen: helmets, figurines and postcards
+= Экран игры: шлемы, фигурки, открытки
+
+You can change the helmets, figurines and postcards.
+= Можно изменить: шлемы, фигурки, открытки.
+
+Postcards
+= Открытки
+
+Game screen: every character's level, experience, stats, mana and aptitudes
+= Экран игры: уровень, опыт и характеристики каждого персонажа, мана, способности
+
+You can change every character's level, experience, stats, mana and aptitudes.
+= Можно изменить: уровень, опыт и характеристики каждого персонажа, мана, способности.
+
+Stored levels
+= Накопленные уровни
+
+Aptitudes
+= Способности
+
+Game screen: hero's level, attribute points, skill points and aura
+= Экран игры: уровень героя, очки характеристик, очки навыков, аура
+
+You can change the hero's level, attribute points, skill points and aura.
+= Можно изменить: уровень героя, очки характеристик, очки навыков, аура.
+
+Game screen: Force spheres, concept art and cinematics
+= Экран игры: сферы Силы, концепт-арты, ролики
+
+You can change the Force spheres, concept art and cinematics.
+= Можно изменить: сферы Силы, концепт-арты, ролики.
+
+Sith Master difficulty
+= Сложность «Мастер-ситх»
+
+Force combos
+= Комбо Силы
+
+Force talents
+= Таланты Силы
+
+Cinematics
+= Ролики
+
+Game screen: chapter progress and every level
+= Экран игры: прогресс по главам, все уровни
+
+You can change the chapter progress and every level.
+= Можно изменить: прогресс по главам, все уровни.
+
+Light levels beaten
+= Пройдено светлых уровней
+
+Dark levels beaten
+= Пройдено тёмных уровней
+
+Warp zone levels beaten
+= Пройдено уровней варп-зон
+
+Warp zones found
+= Найдено варп-зон
+
+Light levels
+= Светлые уровни
+
+Dark levels
+= Тёмные уровни
+
+Not beaten
+= Не пройден
+
+Beaten, no A+
+= Пройден, без A+
+
+Beaten with A+
+= Пройден на A+
+
+Beaten, warp zone found
+= Пройден, варп-зона найдена
+
+Beaten with A+, warp zone found
+= Пройден на A+, варп-зона найдена
+
+Edge
+= Edge
+
+Reimi
+= Reimi
+
+Faize
+= Faize
+
+Lymle
+= Lymle
+
+Bacchus
+= Bacchus
+
+Meracle
+= Meracle
+
+Sarah
+= Sarah
+
+Myuria
+= Myuria
+
+Arumat
+= Arumat
+
+You can change the health.
+= Можно изменить: здоровье.
+
+You can change the health and ammunition.
+= Можно изменить: здоровье, боеприпасы.
+
+Health after coming back from the dead
+= Здоровье после возвращения из мёртвых
+
+.38 Special rounds
+= Патроны .38 Special
+
+Winchester rounds
+= Патроны для винчестера
+
+Gatling gun rounds
+= Патроны для Гатлинга
+
+Colt rounds
+= Патроны для кольта
+
+Game screen: level reached
+= Экран игры: достигнутый уровень
+
+You can change the level reached.
+= Можно изменить: достигнутый уровень.
+
+Game screen: cheats and unlocks
+= Экран игры: читы и открытия
+
+You can change the cheats and unlocks.
+= Можно изменить: читы и открытия.
+
+All missions
+= Все задания
+
+All weapons
+= Всё оружие
+
+All vehicles
+= Все машины
+
+Cheat menu
+= Меню читов
+
+Game screen: health, lamp oil and ammunition
+= Экран игры: здоровье, масло для лампы, боеприпасы
+
+You can change the health, lamp oil and ammunition.
+= Можно изменить: здоровье, масло для лампы, боеприпасы.
+
+Pistol ammunition
+= Патроны для пистолета
+
+GRD
+= GRD

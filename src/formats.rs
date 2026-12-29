@@ -2962,7 +2962,7 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
         return Some((Layer::Rgg(w), p));
     }
     // The level the player is in has a reader of its own; anything else is unpacked in place.
-    if fmt::rgmh::looks(data) && !fmt::bioshock_player::opens(data) && !fmt::red_alert3::looks(data) && !fmt::world_in_conflict::looks(data) {
+    if fmt::rgmh::looks(data) && !fmt::pc::two_worlds_2::looks(data) && !fmt::bioshock_player::opens(data) && !fmt::red_alert3::looks(data) && !fmt::world_in_conflict::looks(data) {
         if let Some((blocks, p)) = fmt::rgmh::unpack(data) {
             return Some((Layer::Rgmh { original: Arc::new(data.to_vec()), blocks: Arc::new(blocks) }, p));
         }

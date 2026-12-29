@@ -1,0 +1,12 @@
+name = "Unleashed Recompiled"
+tab = "Player"
+accent = [30, 90, 200]
+kind = "Unleashed Recompiled save"
+markers = ["/General/Rings"]
+subtitle = "You can change the rings."
+
+[[sections]]
+title = "General"
+rows = [
+    ["Rings", "/General/Rings"],
+]

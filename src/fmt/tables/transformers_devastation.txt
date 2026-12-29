@@ -1,0 +1,5 @@
+!kind|Transformers: Devastation save
+!size|1d988
+!game
+!is|4|01001001
+General>Money|660|u32|0..999999999

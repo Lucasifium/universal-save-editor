@@ -1,0 +1,12 @@
+name = "The Saboteur"
+tab = "Player"
+accent = [170, 40, 40]
+kind = "The Saboteur save"
+markers = ["/General/Contraband"]
+subtitle = "You can change the contraband."
+
+[[sections]]
+title = "General"
+rows = [
+    ["Contraband", "/General/Contraband"],
+]

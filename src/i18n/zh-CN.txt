@@ -82036,3 +82036,213 @@ Horse {0}
 
 Officer {0}
 = 武将 {0}
+
+Game screen: money, difficulty, every character's level, experience, stats and skill levels
+= 游戏界面：金钱、难度、每个角色的等级、经验和属性、技能等级
+
+You can change the money, difficulty, every character's level, experience, stats and skill levels.
+= 可以修改：金钱、难度、每个角色的等级、经验和属性、技能等级。
+
+Arena money
+= 竞技场金钱
+
+Game screen: contraband
+= 游戏界面：走私品
+
+You can change the contraband.
+= 可以修改：走私品。
+
+Contraband
+= 走私品
+
+Game screen: character, max health, armor and tanks
+= 游戏界面：角色、最大生命值、装甲、能量罐
+
+You can change the character, max health, armor and tanks.
+= 可以修改：角色、最大生命值、装甲、能量罐。
+
+Game screen: rings
+= 游戏界面：金环
+
+You can change the rings.
+= 可以修改：金环。
+
+Game screen: money, level, stats and ninja tools
+= 游戏界面：金钱、等级、属性、忍具
+
+You can change the money, level, stats and ninja tools.
+= 可以修改：金钱、等级、属性、忍具。
+
+Zankoku
+= 残虐
+
+You can change the money.
+= 可以修改：金钱。
+
+Game screen: helmets, figurines and postcards
+= 游戏界面：头盔、手办、明信片
+
+You can change the helmets, figurines and postcards.
+= 可以修改：头盔、手办、明信片。
+
+Postcards
+= 明信片
+
+Game screen: every character's level, experience, stats, mana and aptitudes
+= 游戏界面：每个角色的等级、经验和属性、玛那、素质
+
+You can change every character's level, experience, stats, mana and aptitudes.
+= 可以修改：每个角色的等级、经验和属性、玛那、素质。
+
+Stored levels
+= 累积等级
+
+Aptitudes
+= 素质
+
+Game screen: hero's level, attribute points, skill points and aura
+= 游戏界面：主角等级、属性点、技能点、灵气币
+
+You can change the hero's level, attribute points, skill points and aura.
+= 可以修改：主角等级、属性点、技能点、灵气币。
+
+Game screen: Force spheres, concept art and cinematics
+= 游戏界面：原力球、概念图、过场动画
+
+You can change the Force spheres, concept art and cinematics.
+= 可以修改：原力球、概念图、过场动画。
+
+Sith Master difficulty
+= 西斯大师难度
+
+Force combos
+= 原力连招
+
+Force talents
+= 原力天赋
+
+Cinematics
+= 过场动画
+
+Game screen: chapter progress and every level
+= 游戏界面：章节进度、所有关卡
+
+You can change the chapter progress and every level.
+= 可以修改：章节进度、所有关卡。
+
+Light levels beaten
+= 已通过光明关卡
+
+Dark levels beaten
+= 已通过黑暗关卡
+
+Warp zone levels beaten
+= 已通过传送区关卡
+
+Warp zones found
+= 已找到的传送区
+
+Light levels
+= 光明关卡
+
+Dark levels
+= 黑暗关卡
+
+Not beaten
+= 未通过
+
+Beaten, no A+
+= 已通过，无 A+
+
+Beaten with A+
+= 以 A+ 通过
+
+Beaten, warp zone found
+= 已通过，已找到传送区
+
+Beaten with A+, warp zone found
+= 以 A+ 通过，已找到传送区
+
+Edge
+= Edge
+
+Reimi
+= Reimi
+
+Faize
+= Faize
+
+Lymle
+= Lymle
+
+Bacchus
+= Bacchus
+
+Meracle
+= Meracle
+
+Sarah
+= Sarah
+
+Myuria
+= Myuria
+
+Arumat
+= Arumat
+
+You can change the health.
+= 可以修改：生命值。
+
+You can change the health and ammunition.
+= 可以修改：生命值、弹药。
+
+Health after coming back from the dead
+= 复活后的生命值
+
+.38 Special rounds
+= .38 特种弹
+
+Winchester rounds
+= 温彻斯特子弹
+
+Gatling gun rounds
+= 加特林子弹
+
+Colt rounds
+= 柯尔特子弹
+
+Game screen: level reached
+= 游戏界面：已达到的关卡
+
+You can change the level reached.
+= 可以修改：已达到的关卡。
+
+Game screen: cheats and unlocks
+= 游戏界面：作弊项与解锁内容
+
+You can change the cheats and unlocks.
+= 可以修改：作弊项与解锁内容。
+
+All missions
+= 所有任务
+
+All weapons
+= 所有武器
+
+All vehicles
+= 所有车辆
+
+Cheat menu
+= 作弊菜单
+
+Game screen: health, lamp oil and ammunition
+= 游戏界面：生命值、灯油、弹药
+
+You can change the health, lamp oil and ammunition.
+= 可以修改：生命值、灯油、弹药。
+
+Pistol ammunition
+= 手枪弹药
+
+GRD
+= GRD

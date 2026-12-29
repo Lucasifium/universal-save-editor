@@ -19,6 +19,11 @@ pub(super) enum Cipher {
     /// there twice, the second time with its halves swapped. Plain, the 0x100 bytes come first and
     /// what the unused halves hold after them. The word at 0xfe is the sum of the bytes before it.
     Saga,
+    /// Star Ocean: The Last Hope. Each byte has one of eight numbers added to it and is then
+    /// combined (XOR) with another of them. The plain save says at 8 how long it is.
+    StarOcean,
+    /// Disgaea 5. The halves of every byte are swapped and turned over in part.
+    Disgaea5,
 }
 
 /// What 0x5963 looks like in the upper half of Monster Hunter's checksum.
@@ -27,6 +32,8 @@ const MH_MARK: u32 = 0x5963 << 16;
 const GP_TABLE: usize = 8;
 const GP_BLOCKS: usize = 80;
 
+const STAR_OCEAN: [u8; 8] = [0xe0, 0xba, 0x27, 0x54, 0x6c, 0x83, 0xad, 0x14];
+
 impl Cipher {
     pub(super) fn named(name: &str) -> Option<Self> {
         match name {
@@ -34,6 +41,8 @@ impl Cipher {
             "tekken" => Some(Self::Tekken),
             "motogp" => Some(Self::MotoGp),
             "saga" => Some(Self::Saga),
+            "star ocean" => Some(Self::StarOcean),
+            "disgaea 5" => Some(Self::Disgaea5),
             _ => None,
         }
     }
@@ -67,6 +76,16 @@ impl Cipher {
                 }
                 (le16(&p, 0xfe) == saga_sum(&p)).then_some(p)
             }
+            Self::StarOcean => {
+                for (i, b) in p.iter_mut().enumerate() {
+                    *b = (*b ^ STAR_OCEAN[i % 8]).wrapping_sub(STAR_OCEAN[7 - i % 8]);
+                }
+                (p.len() >= 12 && le32(&p, 8) as usize == p.len()).then_some(p)
+            }
+            Self::Disgaea5 => {
+                p.iter_mut().for_each(|b| *b = b.rotate_left(4) ^ 0x0f);
+                p.starts_with(b"NIS_DISGAEA5_").then_some(p)
+            }
         }
     }
 
@@ -98,6 +117,12 @@ impl Cipher {
                     w[1] = b.rotate_left(4) ^ unused << 4;
                 }
             }
+            Self::StarOcean => {
+                for (i, b) in d.iter_mut().enumerate() {
+                    *b = b.wrapping_add(STAR_OCEAN[7 - i % 8]) ^ STAR_OCEAN[i % 8];
+                }
+            }
+            Self::Disgaea5 => d.iter_mut().for_each(|b| *b = (*b ^ 0x0f).rotate_left(4)),
             _ => {}
         }
         d
@@ -200,5 +225,22 @@ mod tests {
         assert_eq!(Cipher::MotoGp.open(&out), Some(d));
         assert_eq!(Cipher::MotoGp.open(&out[1..]), None);
         assert_eq!(Cipher::MotoGp.open(&out[..40]), None);
+    }
+
+    #[test]
+    fn star_ocean_and_disgaea_5_come_back() {
+        let mut ocean: Vec<u8> = (0..400u32).map(|i| (i * i / 7) as u8).collect();
+        put32(&mut ocean, 8, 400);
+        let out = Cipher::StarOcean.close(&ocean);
+        assert_eq!(out[..2], [(ocean[0] + 0x14) ^ 0xe0, ocean[1].wrapping_add(0xad) ^ 0xba]);
+        assert_eq!(Cipher::StarOcean.open(&out), Some(ocean));
+        assert_eq!(Cipher::StarOcean.open(&out[..399]), None);
+        assert_eq!(Cipher::StarOcean.open(&[]), None);
+
+        let plain = b"NIS_DISGAEA5_and the rest".to_vec();
+        let out = Cipher::Disgaea5.close(&plain);
+        assert_eq!(out[0], 0x14);
+        assert_eq!(Cipher::Disgaea5.open(&out), Some(plain.clone()));
+        assert_eq!(Cipher::Disgaea5.open(&plain), None);
     }
 }

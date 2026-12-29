@@ -82006,3 +82006,213 @@ Horse {0}
 
 Officer {0}
 = 무장 {0}
+
+Game screen: money, difficulty, every character's level, experience, stats and skill levels
+= 게임 화면: 돈, 난이도, 각 캐릭터의 레벨, 경험치, 능력치, 스킬 레벨
+
+You can change the money, difficulty, every character's level, experience, stats and skill levels.
+= 바꿀 수 있는 값: 돈, 난이도, 각 캐릭터의 레벨, 경험치, 능력치, 스킬 레벨.
+
+Arena money
+= 투기장 돈
+
+Game screen: contraband
+= 게임 화면: 밀수품
+
+You can change the contraband.
+= 바꿀 수 있는 값: 밀수품.
+
+Contraband
+= 밀수품
+
+Game screen: character, max health, armor and tanks
+= 게임 화면: 캐릭터, 최대 체력, 아머, 탱크
+
+You can change the character, max health, armor and tanks.
+= 바꿀 수 있는 값: 캐릭터, 최대 체력, 아머, 탱크.
+
+Game screen: rings
+= 게임 화면: 링
+
+You can change the rings.
+= 바꿀 수 있는 값: 링.
+
+Game screen: money, level, stats and ninja tools
+= 게임 화면: 돈, 레벨, 능력치, 닌자 도구
+
+You can change the money, level, stats and ninja tools.
+= 바꿀 수 있는 값: 돈, 레벨, 능력치, 닌자 도구.
+
+Zankoku
+= 잔학
+
+You can change the money.
+= 바꿀 수 있는 값: 돈.
+
+Game screen: helmets, figurines and postcards
+= 게임 화면: 헬멧, 피규어, 엽서
+
+You can change the helmets, figurines and postcards.
+= 바꿀 수 있는 값: 헬멧, 피규어, 엽서.
+
+Postcards
+= 엽서
+
+Game screen: every character's level, experience, stats, mana and aptitudes
+= 게임 화면: 각 캐릭터의 레벨, 경험치, 능력치, 마나, 적성
+
+You can change every character's level, experience, stats, mana and aptitudes.
+= 바꿀 수 있는 값: 각 캐릭터의 레벨, 경험치, 능력치, 마나, 적성.
+
+Stored levels
+= 누적 레벨
+
+Aptitudes
+= 적성
+
+Game screen: hero's level, attribute points, skill points and aura
+= 게임 화면: 주인공의 레벨, 능력치 포인트, 스킬 포인트, 아우라
+
+You can change the hero's level, attribute points, skill points and aura.
+= 바꿀 수 있는 값: 주인공의 레벨, 능력치 포인트, 스킬 포인트, 아우라.
+
+Game screen: Force spheres, concept art and cinematics
+= 게임 화면: 포스 구체, 콘셉트 아트, 시네마틱
+
+You can change the Force spheres, concept art and cinematics.
+= 바꿀 수 있는 값: 포스 구체, 콘셉트 아트, 시네마틱.
+
+Sith Master difficulty
+= 난이도 시스 마스터
+
+Force combos
+= 포스 콤보
+
+Force talents
+= 포스 재능
+
+Cinematics
+= 시네마틱
+
+Game screen: chapter progress and every level
+= 게임 화면: 챕터 진행도, 모든 레벨
+
+You can change the chapter progress and every level.
+= 바꿀 수 있는 값: 챕터 진행도, 모든 레벨.
+
+Light levels beaten
+= 빛 레벨 클리어
+
+Dark levels beaten
+= 어둠 레벨 클리어
+
+Warp zone levels beaten
+= 워프 존 레벨 클리어
+
+Warp zones found
+= 찾은 워프 존
+
+Light levels
+= 빛 레벨
+
+Dark levels
+= 어둠 레벨
+
+Not beaten
+= 미클리어
+
+Beaten, no A+
+= 클리어, A+ 없음
+
+Beaten with A+
+= A+로 클리어
+
+Beaten, warp zone found
+= 클리어, 워프 존 발견
+
+Beaten with A+, warp zone found
+= A+로 클리어, 워프 존 발견
+
+Edge
+= Edge
+
+Reimi
+= Reimi
+
+Faize
+= Faize
+
+Lymle
+= Lymle
+
+Bacchus
+= Bacchus
+
+Meracle
+= Meracle
+
+Sarah
+= Sarah
+
+Myuria
+= Myuria
+
+Arumat
+= Arumat
+
+You can change the health.
+= 바꿀 수 있는 값: 체력.
+
+You can change the health and ammunition.
+= 바꿀 수 있는 값: 체력, 탄약.
+
+Health after coming back from the dead
+= 부활 후 체력
+
+.38 Special rounds
+= .38 스페셜 탄약
+
+Winchester rounds
+= 윈체스터 탄약
+
+Gatling gun rounds
+= 개틀링 탄약
+
+Colt rounds
+= 콜트 탄약
+
+Game screen: level reached
+= 게임 화면: 도달한 레벨
+
+You can change the level reached.
+= 바꿀 수 있는 값: 도달한 레벨.
+
+Game screen: cheats and unlocks
+= 게임 화면: 치트와 잠금 해제
+
+You can change the cheats and unlocks.
+= 바꿀 수 있는 값: 치트와 잠금 해제.
+
+All missions
+= 모든 임무
+
+All weapons
+= 모든 무기
+
+All vehicles
+= 모든 차량
+
+Cheat menu
+= 치트 메뉴
+
+Game screen: health, lamp oil and ammunition
+= 게임 화면: 체력, 램프 기름, 탄약
+
+You can change the health, lamp oil and ammunition.
+= 바꿀 수 있는 값: 체력, 램프 기름, 탄약.
+
+Pistol ammunition
+= 권총 탄약
+
+GRD
+= GRD

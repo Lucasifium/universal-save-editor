@@ -1,0 +1,16 @@
+name = "Two Worlds II"
+tab = "Hero"
+accent = [150, 110, 50]
+kind = "Two Worlds II save"
+markers = ["/Hero/Aura"]
+subtitle = "You can change the hero's level, attribute points, skill points and aura."
+
+[[sections]]
+title = "Hero"
+rows = [
+    ["Level", "/Hero/Level"],
+    ["Experience", "/Hero/Experience"],
+    ["Attribute points", "/Hero/Attribute points"],
+    ["Skill points", "/Hero/Skill points"],
+    ["Aura", "/Hero/Aura"],
+]

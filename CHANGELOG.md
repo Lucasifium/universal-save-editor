@@ -2,6 +2,28 @@
 
 ## Unreleased
 
+- New game: Rogue Trooper (health).
+- New game: Reunion (money).
+- New game: Alone in the Dark (1992) (health, lamp oil and ammunition).
+- New game: MechWarrior (1989) (money).
+- New game: Grand Prix Manager (money).
+- New game: Driv3r (cheats and unlocks).
+- New game: Desperados: Wanted Dead or Alive (level reached).
+- New game: Alone in the Dark 3 (health and ammunition).
+- New game: Alone in the Dark 2 (health).
+- New game: Caesar II (money).
+- New game: Super Meat Boy (chapter progress and every level).
+- New game: Star Wars: The Force Unleashed on PC (Force spheres, concept art and cinematics).
+- New game: Two Worlds II (hero's level, attribute points, skill points and aura).
+- New game: Disgaea 5 Complete (every character's level, experience, stats, mana and aptitudes).
+- New game: Asterix & Obelix XXL 2 (helmets, figurines and postcards).
+- New game: Transformers: Devastation (money).
+- New game: The Legend of Korra (money).
+- New game: Shinobido 2: Revenge of Zen (PS Vita) (money, level, stats and ninja tools).
+- New game: Unleashed Recompiled (rings).
+- New game: Mega Man X4 (character, max health, armor and tanks).
+- New game: The Saboteur (contraband).
+- New game: Star Ocean: The Last Hope - 4K & Full HD Remaster (money, difficulty, every character's level, experience, stats and skill levels).
 - New game: Age of Empires and The Rise of Rome (food, wood, stone and gold of every player).
 - New game: Age of Mythology and The Titans (food, wood, gold and favor of every player).
 - New game: Papa's restaurant games (tips, tickets, rank and day in the exported save file).

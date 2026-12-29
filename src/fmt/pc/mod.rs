@@ -71,6 +71,7 @@ mod thea;
 mod thea_2;
 mod theos;
 mod transport_tycoon;
+pub mod two_worlds_2;
 mod vip;
 mod virtual_city;
 mod virus_the_game;
@@ -148,6 +149,7 @@ pub const READERS: &[Format] = &[
     (thea_2::looks, thea_2::parse),
     (theos::looks, theos::parse),
     (transport_tycoon::looks, transport_tycoon::parse),
+    (two_worlds_2::looks, two_worlds_2::parse),
     (vip::looks, vip::parse),
     (virtual_city::looks, virtual_city::parse),
     (virus_the_game::looks, virus_the_game::parse),

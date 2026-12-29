@@ -82040,3 +82040,213 @@ Horse {0}
 
 Officer {0}
 = Oficer {0}
+
+Game screen: money, difficulty, every character's level, experience, stats and skill levels
+= Ekran gry: pieniądze, poziom trudności, poziom, doświadczenie i statystyki każdej postaci, poziomy umiejętności
+
+You can change the money, difficulty, every character's level, experience, stats and skill levels.
+= Można zmienić: pieniądze, poziom trudności, poziom, doświadczenie i statystyki każdej postaci, poziomy umiejętności.
+
+Arena money
+= Pieniądze z areny
+
+Game screen: contraband
+= Ekran gry: kontrabanda
+
+You can change the contraband.
+= Można zmienić: kontrabanda.
+
+Contraband
+= Kontrabanda
+
+Game screen: character, max health, armor and tanks
+= Ekran gry: postać, maksymalne zdrowie, pancerz, zbiorniki
+
+You can change the character, max health, armor and tanks.
+= Można zmienić: postać, maksymalne zdrowie, pancerz, zbiorniki.
+
+Game screen: rings
+= Ekran gry: pierścienie
+
+You can change the rings.
+= Można zmienić: pierścienie.
+
+Game screen: money, level, stats and ninja tools
+= Ekran gry: pieniądze, poziom, statystyki, narzędzia ninja
+
+You can change the money, level, stats and ninja tools.
+= Można zmienić: pieniądze, poziom, statystyki, narzędzia ninja.
+
+Zankoku
+= Zankoku
+
+You can change the money.
+= Można zmienić: pieniądze.
+
+Game screen: helmets, figurines and postcards
+= Ekran gry: hełmy, figurki, pocztówki
+
+You can change the helmets, figurines and postcards.
+= Można zmienić: hełmy, figurki, pocztówki.
+
+Postcards
+= Pocztówki
+
+Game screen: every character's level, experience, stats, mana and aptitudes
+= Ekran gry: poziom, doświadczenie i statystyki każdej postaci, mana, uzdolnienia
+
+You can change every character's level, experience, stats, mana and aptitudes.
+= Można zmienić: poziom, doświadczenie i statystyki każdej postaci, mana, uzdolnienia.
+
+Stored levels
+= Zgromadzone poziomy
+
+Aptitudes
+= Uzdolnienia
+
+Game screen: hero's level, attribute points, skill points and aura
+= Ekran gry: poziom bohatera, punkty atrybutów, punkty umiejętności, aura
+
+You can change the hero's level, attribute points, skill points and aura.
+= Można zmienić: poziom bohatera, punkty atrybutów, punkty umiejętności, aura.
+
+Game screen: Force spheres, concept art and cinematics
+= Ekran gry: sfery Mocy, szkice koncepcyjne, przerywniki filmowe
+
+You can change the Force spheres, concept art and cinematics.
+= Można zmienić: sfery Mocy, szkice koncepcyjne, przerywniki filmowe.
+
+Sith Master difficulty
+= Poziom trudności Mistrz Sithów
+
+Force combos
+= Kombinacje Mocy
+
+Force talents
+= Talenty Mocy
+
+Cinematics
+= Przerywniki filmowe
+
+Game screen: chapter progress and every level
+= Ekran gry: postęp w rozdziałach, wszystkie poziomy
+
+You can change the chapter progress and every level.
+= Można zmienić: postęp w rozdziałach, wszystkie poziomy.
+
+Light levels beaten
+= Ukończone jasne poziomy
+
+Dark levels beaten
+= Ukończone mroczne poziomy
+
+Warp zone levels beaten
+= Ukończone poziomy stref warp
+
+Warp zones found
+= Znalezione strefy warp
+
+Light levels
+= Jasne poziomy
+
+Dark levels
+= Mroczne poziomy
+
+Not beaten
+= Nieukończony
+
+Beaten, no A+
+= Ukończony, bez A+
+
+Beaten with A+
+= Ukończony na A+
+
+Beaten, warp zone found
+= Ukończony, strefa warp znaleziona
+
+Beaten with A+, warp zone found
+= Ukończony na A+, strefa warp znaleziona
+
+Edge
+= Edge
+
+Reimi
+= Reimi
+
+Faize
+= Faize
+
+Lymle
+= Lymle
+
+Bacchus
+= Bacchus
+
+Meracle
+= Meracle
+
+Sarah
+= Sarah
+
+Myuria
+= Myuria
+
+Arumat
+= Arumat
+
+You can change the health.
+= Można zmienić: zdrowie.
+
+You can change the health and ammunition.
+= Można zmienić: zdrowie, amunicja.
+
+Health after coming back from the dead
+= Zdrowie po powrocie z martwych
+
+.38 Special rounds
+= Naboje .38 Special
+
+Winchester rounds
+= Naboje do winchestera
+
+Gatling gun rounds
+= Naboje do Gatlinga
+
+Colt rounds
+= Naboje do colta
+
+Game screen: level reached
+= Ekran gry: osiągnięty poziom
+
+You can change the level reached.
+= Można zmienić: osiągnięty poziom.
+
+Game screen: cheats and unlocks
+= Ekran gry: kody i odblokowania
+
+You can change the cheats and unlocks.
+= Można zmienić: kody i odblokowania.
+
+All missions
+= Wszystkie misje
+
+All weapons
+= Wszystkie bronie
+
+All vehicles
+= Wszystkie pojazdy
+
+Cheat menu
+= Menu kodów
+
+Game screen: health, lamp oil and ammunition
+= Ekran gry: zdrowie, olej do lampy, amunicja
+
+You can change the health, lamp oil and ammunition.
+= Można zmienić: zdrowie, olej do lampy, amunicja.
+
+Pistol ammunition
+= Amunicja do pistoletu
+
+GRD
+= GRD

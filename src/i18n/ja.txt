@@ -82041,3 +82041,213 @@ Horse {0}
 
 Officer {0}
 = 武将{0}
+
+Game screen: money, difficulty, every character's level, experience, stats and skill levels
+= ゲーム画面：お金、難易度、各キャラクターのレベル・経験値・能力値、スキルレベル
+
+You can change the money, difficulty, every character's level, experience, stats and skill levels.
+= 変更できる項目：お金、難易度、各キャラクターのレベル・経験値・能力値、スキルレベル。
+
+Arena money
+= 闘技場のお金
+
+Game screen: contraband
+= ゲーム画面：密輸品
+
+You can change the contraband.
+= 変更できる項目：密輸品。
+
+Contraband
+= 密輸品
+
+Game screen: character, max health, armor and tanks
+= ゲーム画面：キャラクター、最大体力、アーマー、タンク
+
+You can change the character, max health, armor and tanks.
+= 変更できる項目：キャラクター、最大体力、アーマー、タンク。
+
+Game screen: rings
+= ゲーム画面：リング
+
+You can change the rings.
+= 変更できる項目：リング。
+
+Game screen: money, level, stats and ninja tools
+= ゲーム画面：お金、レベル、能力値、忍具
+
+You can change the money, level, stats and ninja tools.
+= 変更できる項目：お金、レベル、能力値、忍具。
+
+Zankoku
+= 残虐
+
+You can change the money.
+= 変更できる項目：お金。
+
+Game screen: helmets, figurines and postcards
+= ゲーム画面：ヘルメット、フィギュア、ポストカード
+
+You can change the helmets, figurines and postcards.
+= 変更できる項目：ヘルメット、フィギュア、ポストカード。
+
+Postcards
+= ポストカード
+
+Game screen: every character's level, experience, stats, mana and aptitudes
+= ゲーム画面：各キャラクターのレベル・経験値・能力値、マナ、適性
+
+You can change every character's level, experience, stats, mana and aptitudes.
+= 変更できる項目：各キャラクターのレベル・経験値・能力値、マナ、適性。
+
+Stored levels
+= 転生レベルの累計
+
+Aptitudes
+= 適性
+
+Game screen: hero's level, attribute points, skill points and aura
+= ゲーム画面：主人公のレベル、能力値ポイント、スキルポイント、オーラ
+
+You can change the hero's level, attribute points, skill points and aura.
+= 変更できる項目：主人公のレベル、能力値ポイント、スキルポイント、オーラ。
+
+Game screen: Force spheres, concept art and cinematics
+= ゲーム画面：フォーススフィア、イラスト、ムービー
+
+You can change the Force spheres, concept art and cinematics.
+= 変更できる項目：フォーススフィア、イラスト、ムービー。
+
+Sith Master difficulty
+= 難易度「シスマスター」
+
+Force combos
+= フォースコンボ
+
+Force talents
+= フォースタレント
+
+Cinematics
+= ムービー
+
+Game screen: chapter progress and every level
+= ゲーム画面：章の進行状況、全レベル
+
+You can change the chapter progress and every level.
+= 変更できる項目：章の進行状況、全レベル。
+
+Light levels beaten
+= ライトレベルのクリア数
+
+Dark levels beaten
+= ダークレベルのクリア数
+
+Warp zone levels beaten
+= ワープゾーンのクリア数
+
+Warp zones found
+= 見つけたワープゾーン
+
+Light levels
+= ライトレベル
+
+Dark levels
+= ダークレベル
+
+Not beaten
+= 未クリア
+
+Beaten, no A+
+= クリア、A+なし
+
+Beaten with A+
+= A+でクリア
+
+Beaten, warp zone found
+= クリア、ワープゾーン発見
+
+Beaten with A+, warp zone found
+= A+でクリア、ワープゾーン発見
+
+Edge
+= Edge
+
+Reimi
+= Reimi
+
+Faize
+= Faize
+
+Lymle
+= Lymle
+
+Bacchus
+= Bacchus
+
+Meracle
+= Meracle
+
+Sarah
+= Sarah
+
+Myuria
+= Myuria
+
+Arumat
+= Arumat
+
+You can change the health.
+= 変更できる項目：体力。
+
+You can change the health and ammunition.
+= 変更できる項目：体力、弾薬。
+
+Health after coming back from the dead
+= 復活後の体力
+
+.38 Special rounds
+= .38スペシャル弾
+
+Winchester rounds
+= ウィンチェスター弾
+
+Gatling gun rounds
+= ガトリング弾
+
+Colt rounds
+= コルト弾
+
+Game screen: level reached
+= ゲーム画面：到達レベル
+
+You can change the level reached.
+= 変更できる項目：到達レベル。
+
+Game screen: cheats and unlocks
+= ゲーム画面：チートと解放項目
+
+You can change the cheats and unlocks.
+= 変更できる項目：チートと解放項目。
+
+All missions
+= 全ミッション
+
+All weapons
+= 全武器
+
+All vehicles
+= 全車両
+
+Cheat menu
+= チートメニュー
+
+Game screen: health, lamp oil and ammunition
+= ゲーム画面：体力、ランプの油、弾薬
+
+You can change the health, lamp oil and ammunition.
+= 変更できる項目：体力、ランプの油、弾薬。
+
+Pistol ammunition
+= 拳銃の弾
+
+GRD
+= GRD

@@ -82037,3 +82037,213 @@ Horse {0}
 
 Officer {0}
 = 武將 {0}
+
+Game screen: money, difficulty, every character's level, experience, stats and skill levels
+= 遊戲畫面：金錢、難度、每個角色的等級、經驗和屬性、技能等級
+
+You can change the money, difficulty, every character's level, experience, stats and skill levels.
+= 可以修改：金錢、難度、每個角色的等級、經驗和屬性、技能等級。
+
+Arena money
+= 競技場金錢
+
+Game screen: contraband
+= 遊戲畫面：走私品
+
+You can change the contraband.
+= 可以修改：走私品。
+
+Contraband
+= 走私品
+
+Game screen: character, max health, armor and tanks
+= 遊戲畫面：角色、最大生命值、裝甲、能量罐
+
+You can change the character, max health, armor and tanks.
+= 可以修改：角色、最大生命值、裝甲、能量罐。
+
+Game screen: rings
+= 遊戲畫面：金環
+
+You can change the rings.
+= 可以修改：金環。
+
+Game screen: money, level, stats and ninja tools
+= 遊戲畫面：金錢、等級、屬性、忍具
+
+You can change the money, level, stats and ninja tools.
+= 可以修改：金錢、等級、屬性、忍具。
+
+Zankoku
+= 殘虐
+
+You can change the money.
+= 可以修改：金錢。
+
+Game screen: helmets, figurines and postcards
+= 遊戲畫面：頭盔、模型人偶、明信片
+
+You can change the helmets, figurines and postcards.
+= 可以修改：頭盔、模型人偶、明信片。
+
+Postcards
+= 明信片
+
+Game screen: every character's level, experience, stats, mana and aptitudes
+= 遊戲畫面：每個角色的等級、經驗和屬性、瑪那、素質
+
+You can change every character's level, experience, stats, mana and aptitudes.
+= 可以修改：每個角色的等級、經驗和屬性、瑪那、素質。
+
+Stored levels
+= 累積等級
+
+Aptitudes
+= 素質
+
+Game screen: hero's level, attribute points, skill points and aura
+= 遊戲畫面：主角等級、屬性點、技能點、靈氣幣
+
+You can change the hero's level, attribute points, skill points and aura.
+= 可以修改：主角等級、屬性點、技能點、靈氣幣。
+
+Game screen: Force spheres, concept art and cinematics
+= 遊戲畫面：原力球、概念圖、過場動畫
+
+You can change the Force spheres, concept art and cinematics.
+= 可以修改：原力球、概念圖、過場動畫。
+
+Sith Master difficulty
+= 西斯大師難度
+
+Force combos
+= 原力連招
+
+Force talents
+= 原力天賦
+
+Cinematics
+= 過場動畫
+
+Game screen: chapter progress and every level
+= 遊戲畫面：章節進度、所有關卡
+
+You can change the chapter progress and every level.
+= 可以修改：章節進度、所有關卡。
+
+Light levels beaten
+= 已通過光明關卡
+
+Dark levels beaten
+= 已通過黑暗關卡
+
+Warp zone levels beaten
+= 已通過傳送區關卡
+
+Warp zones found
+= 已找到的傳送區
+
+Light levels
+= 光明關卡
+
+Dark levels
+= 黑暗關卡
+
+Not beaten
+= 未通過
+
+Beaten, no A+
+= 已通過，無 A+
+
+Beaten with A+
+= 以 A+ 通過
+
+Beaten, warp zone found
+= 已通過，已找到傳送區
+
+Beaten with A+, warp zone found
+= 以 A+ 通過，已找到傳送區
+
+Edge
+= Edge
+
+Reimi
+= Reimi
+
+Faize
+= Faize
+
+Lymle
+= Lymle
+
+Bacchus
+= Bacchus
+
+Meracle
+= Meracle
+
+Sarah
+= Sarah
+
+Myuria
+= Myuria
+
+Arumat
+= Arumat
+
+You can change the health.
+= 可以修改：生命值。
+
+You can change the health and ammunition.
+= 可以修改：生命值、彈藥。
+
+Health after coming back from the dead
+= 復活後的生命值
+
+.38 Special rounds
+= .38 特種彈
+
+Winchester rounds
+= 溫徹斯特子彈
+
+Gatling gun rounds
+= 加特林子彈
+
+Colt rounds
+= 柯爾特子彈
+
+Game screen: level reached
+= 遊戲畫面：已達到的關卡
+
+You can change the level reached.
+= 可以修改：已達到的關卡。
+
+Game screen: cheats and unlocks
+= 遊戲畫面：作弊項與解鎖內容
+
+You can change the cheats and unlocks.
+= 可以修改：作弊項與解鎖內容。
+
+All missions
+= 所有任務
+
+All weapons
+= 所有武器
+
+All vehicles
+= 所有車輛
+
+Cheat menu
+= 作弊選單
+
+Game screen: health, lamp oil and ammunition
+= 遊戲畫面：生命值、燈油、彈藥
+
+You can change the health, lamp oil and ammunition.
+= 可以修改：生命值、燈油、彈藥。
+
+Pistol ammunition
+= 手槍彈藥
+
+GRD
+= GRD

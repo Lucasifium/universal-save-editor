@@ -82040,3 +82040,213 @@ Horse {0}
 
 Officer {0}
 = Offizier {0}
+
+Game screen: money, difficulty, every character's level, experience, stats and skill levels
+= Spielansicht: Geld, Schwierigkeit, Stufe, Erfahrung und Werte jeder Figur, Fertigkeitsstufen
+
+You can change the money, difficulty, every character's level, experience, stats and skill levels.
+= Änderbar sind: Geld, Schwierigkeit, Stufe, Erfahrung und Werte jeder Figur, Fertigkeitsstufen.
+
+Arena money
+= Arena-Geld
+
+Game screen: contraband
+= Spielansicht: Schmuggelware
+
+You can change the contraband.
+= Änderbar sind: Schmuggelware.
+
+Contraband
+= Schmuggelware
+
+Game screen: character, max health, armor and tanks
+= Spielansicht: Figur, maximale Gesundheit, Rüstung, Tanks
+
+You can change the character, max health, armor and tanks.
+= Änderbar sind: Figur, maximale Gesundheit, Rüstung, Tanks.
+
+Game screen: rings
+= Spielansicht: Ringe
+
+You can change the rings.
+= Änderbar sind: Ringe.
+
+Game screen: money, level, stats and ninja tools
+= Spielansicht: Geld, Stufe, Werte, Ninja-Werkzeuge
+
+You can change the money, level, stats and ninja tools.
+= Änderbar sind: Geld, Stufe, Werte, Ninja-Werkzeuge.
+
+Zankoku
+= Zankoku
+
+You can change the money.
+= Änderbar sind: Geld.
+
+Game screen: helmets, figurines and postcards
+= Spielansicht: Helme, Figuren, Postkarten
+
+You can change the helmets, figurines and postcards.
+= Änderbar sind: Helme, Figuren, Postkarten.
+
+Postcards
+= Postkarten
+
+Game screen: every character's level, experience, stats, mana and aptitudes
+= Spielansicht: Stufe, Erfahrung und Werte jeder Figur, Mana, Eignungen
+
+You can change every character's level, experience, stats, mana and aptitudes.
+= Änderbar sind: Stufe, Erfahrung und Werte jeder Figur, Mana, Eignungen.
+
+Stored levels
+= Gespeicherte Stufen
+
+Aptitudes
+= Eignungen
+
+Game screen: hero's level, attribute points, skill points and aura
+= Spielansicht: Stufe des Helden, Attributpunkte, Fertigkeitspunkte, Aura
+
+You can change the hero's level, attribute points, skill points and aura.
+= Änderbar sind: Stufe des Helden, Attributpunkte, Fertigkeitspunkte, Aura.
+
+Game screen: Force spheres, concept art and cinematics
+= Spielansicht: Macht-Sphären, Konzeptzeichnungen, Filmsequenzen
+
+You can change the Force spheres, concept art and cinematics.
+= Änderbar sind: Macht-Sphären, Konzeptzeichnungen, Filmsequenzen.
+
+Sith Master difficulty
+= Schwierigkeit „Sith-Meister“
+
+Force combos
+= Macht-Kombos
+
+Force talents
+= Macht-Talente
+
+Cinematics
+= Filmsequenzen
+
+Game screen: chapter progress and every level
+= Spielansicht: Kapitelfortschritt, alle Level
+
+You can change the chapter progress and every level.
+= Änderbar sind: Kapitelfortschritt, alle Level.
+
+Light levels beaten
+= Helle Level geschafft
+
+Dark levels beaten
+= Dunkle Level geschafft
+
+Warp zone levels beaten
+= Warpzonen-Level geschafft
+
+Warp zones found
+= Gefundene Warpzonen
+
+Light levels
+= Helle Level
+
+Dark levels
+= Dunkle Level
+
+Not beaten
+= Nicht geschafft
+
+Beaten, no A+
+= Geschafft, kein A+
+
+Beaten with A+
+= Mit A+ geschafft
+
+Beaten, warp zone found
+= Geschafft, Warpzone gefunden
+
+Beaten with A+, warp zone found
+= Mit A+ geschafft, Warpzone gefunden
+
+Edge
+= Edge
+
+Reimi
+= Reimi
+
+Faize
+= Faize
+
+Lymle
+= Lymle
+
+Bacchus
+= Bacchus
+
+Meracle
+= Meracle
+
+Sarah
+= Sarah
+
+Myuria
+= Myuria
+
+Arumat
+= Arumat
+
+You can change the health.
+= Änderbar sind: Gesundheit.
+
+You can change the health and ammunition.
+= Änderbar sind: Gesundheit, Munition.
+
+Health after coming back from the dead
+= Gesundheit nach der Rückkehr von den Toten
+
+.38 Special rounds
+= Patronen .38 Special
+
+Winchester rounds
+= Winchester-Patronen
+
+Gatling gun rounds
+= Gatling-Patronen
+
+Colt rounds
+= Colt-Patronen
+
+Game screen: level reached
+= Spielansicht: erreichtes Level
+
+You can change the level reached.
+= Änderbar sind: erreichtes Level.
+
+Game screen: cheats and unlocks
+= Spielansicht: Cheats und Freischaltungen
+
+You can change the cheats and unlocks.
+= Änderbar sind: Cheats und Freischaltungen.
+
+All missions
+= Alle Missionen
+
+All weapons
+= Alle Waffen
+
+All vehicles
+= Alle Fahrzeuge
+
+Cheat menu
+= Cheat-Menü
+
+Game screen: health, lamp oil and ammunition
+= Spielansicht: Gesundheit, Lampenöl, Munition
+
+You can change the health, lamp oil and ammunition.
+= Änderbar sind: Gesundheit, Lampenöl, Munition.
+
+Pistol ammunition
+= Pistolenmunition
+
+GRD
+= GRD

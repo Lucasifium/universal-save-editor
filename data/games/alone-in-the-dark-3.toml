@@ -1,0 +1,23 @@
+name = "Alone in the Dark 3"
+tab = "Character"
+accent = [150, 90, 50]
+kind = "Alone in the Dark 3 save"
+markers = ["/General/Colt rounds"]
+subtitle = "You can change the health and ammunition."
+
+[[sections]]
+title = "Health"
+rows = [
+    ["Health", "/General/Health"],
+    ["Health after coming back from the dead", "/General/Health after coming back from the dead"],
+]
+
+[[sections]]
+title = "Ammunition"
+rows = [
+    [".38 Special rounds", "/General/.38 Special rounds"],
+    ["Winchester rounds", "/General/Winchester rounds"],
+    ["Shotgun shells", "/General/Shotgun shells"],
+    ["Gatling gun rounds", "/General/Gatling gun rounds"],
+    ["Colt rounds", "/General/Colt rounds"],
+]

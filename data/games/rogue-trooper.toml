@@ -1,0 +1,12 @@
+name = "Rogue Trooper"
+tab = "Character"
+accent = [70, 100, 160]
+kind = "Rogue Trooper save"
+markers = ["/General/Health"]
+subtitle = "You can change the health."
+
+[[sections]]
+title = "General"
+rows = [
+    ["Health", "/General/Health"],
+]

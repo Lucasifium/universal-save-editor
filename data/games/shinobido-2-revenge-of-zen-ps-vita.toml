@@ -1,0 +1,26 @@
+name = "Shinobido 2: Revenge of Zen (PS Vita)"
+tab = "Player"
+accent = [120, 40, 60]
+kind = "Shinobido 2 save"
+markers = ["/General/Zankoku"]
+subtitle = "You can change the money, level, stats and ninja tools."
+
+[[sections]]
+title = "General"
+rows = [
+    ["Money", "/General/Money"],
+    ["Level", "/General/Level"],
+    ["SP", "/General/SP"],
+    ["Stamina", "/General/Stamina"],
+    ["Attack", "/General/Attack"],
+    ["Defense", "/General/Defense"],
+    ["Zankoku", "/General/Zankoku"],
+]
+
+[[tables]]
+title = "Tools"
+path = "/Tools"
+name = []
+cols = [
+    ["Quantity", "/Quantity"],
+]

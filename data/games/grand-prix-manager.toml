@@ -1,0 +1,12 @@
+name = "Grand Prix Manager"
+tab = "Team"
+accent = [180, 40, 40]
+kind = "Grand Prix Manager save"
+markers = ["/General/Money"]
+subtitle = "You can change the money."
+
+[[sections]]
+title = "General"
+rows = [
+    ["Money", "/General/Money"],
+]

@@ -82037,3 +82037,213 @@ Horse {0}
 
 Officer {0}
 = Subay {0}
+
+Game screen: money, difficulty, every character's level, experience, stats and skill levels
+= Oyun ekranı: para, zorluk, her karakterin seviyesi, deneyimi ve özellikleri, yetenek seviyeleri
+
+You can change the money, difficulty, every character's level, experience, stats and skill levels.
+= Değiştirilebilenler: para, zorluk, her karakterin seviyesi, deneyimi ve özellikleri, yetenek seviyeleri.
+
+Arena money
+= Arena parası
+
+Game screen: contraband
+= Oyun ekranı: kaçak mal
+
+You can change the contraband.
+= Değiştirilebilenler: kaçak mal.
+
+Contraband
+= Kaçak mal
+
+Game screen: character, max health, armor and tanks
+= Oyun ekranı: karakter, azami sağlık, zırh, tanklar
+
+You can change the character, max health, armor and tanks.
+= Değiştirilebilenler: karakter, azami sağlık, zırh, tanklar.
+
+Game screen: rings
+= Oyun ekranı: halkalar
+
+You can change the rings.
+= Değiştirilebilenler: halkalar.
+
+Game screen: money, level, stats and ninja tools
+= Oyun ekranı: para, seviye, özellikler, ninja aletleri
+
+You can change the money, level, stats and ninja tools.
+= Değiştirilebilenler: para, seviye, özellikler, ninja aletleri.
+
+Zankoku
+= Zankoku
+
+You can change the money.
+= Değiştirilebilenler: para.
+
+Game screen: helmets, figurines and postcards
+= Oyun ekranı: miğferler, figürler, kartpostallar
+
+You can change the helmets, figurines and postcards.
+= Değiştirilebilenler: miğferler, figürler, kartpostallar.
+
+Postcards
+= Kartpostallar
+
+Game screen: every character's level, experience, stats, mana and aptitudes
+= Oyun ekranı: her karakterin seviyesi, deneyimi ve özellikleri, mana, yatkınlıklar
+
+You can change every character's level, experience, stats, mana and aptitudes.
+= Değiştirilebilenler: her karakterin seviyesi, deneyimi ve özellikleri, mana, yatkınlıklar.
+
+Stored levels
+= Biriken seviyeler
+
+Aptitudes
+= Yatkınlıklar
+
+Game screen: hero's level, attribute points, skill points and aura
+= Oyun ekranı: kahramanın seviyesi, özellik puanları, yetenek puanları, aura
+
+You can change the hero's level, attribute points, skill points and aura.
+= Değiştirilebilenler: kahramanın seviyesi, özellik puanları, yetenek puanları, aura.
+
+Game screen: Force spheres, concept art and cinematics
+= Oyun ekranı: Güç küreleri, konsept çizimler, ara sahneler
+
+You can change the Force spheres, concept art and cinematics.
+= Değiştirilebilenler: Güç küreleri, konsept çizimler, ara sahneler.
+
+Sith Master difficulty
+= Sith Ustası zorluğu
+
+Force combos
+= Güç komboları
+
+Force talents
+= Güç yetenekleri
+
+Cinematics
+= Ara sahneler
+
+Game screen: chapter progress and every level
+= Oyun ekranı: bölüm ilerlemesi, tüm seviyeler
+
+You can change the chapter progress and every level.
+= Değiştirilebilenler: bölüm ilerlemesi, tüm seviyeler.
+
+Light levels beaten
+= Geçilen aydınlık seviyeler
+
+Dark levels beaten
+= Geçilen karanlık seviyeler
+
+Warp zone levels beaten
+= Geçilen warp bölgesi seviyeleri
+
+Warp zones found
+= Bulunan warp bölgeleri
+
+Light levels
+= Aydınlık seviyeler
+
+Dark levels
+= Karanlık seviyeler
+
+Not beaten
+= Geçilmedi
+
+Beaten, no A+
+= Geçildi, A+ yok
+
+Beaten with A+
+= A+ ile geçildi
+
+Beaten, warp zone found
+= Geçildi, warp bölgesi bulundu
+
+Beaten with A+, warp zone found
+= A+ ile geçildi, warp bölgesi bulundu
+
+Edge
+= Edge
+
+Reimi
+= Reimi
+
+Faize
+= Faize
+
+Lymle
+= Lymle
+
+Bacchus
+= Bacchus
+
+Meracle
+= Meracle
+
+Sarah
+= Sarah
+
+Myuria
+= Myuria
+
+Arumat
+= Arumat
+
+You can change the health.
+= Değiştirilebilenler: sağlık.
+
+You can change the health and ammunition.
+= Değiştirilebilenler: sağlık, cephane.
+
+Health after coming back from the dead
+= Ölümden dönünce sağlık
+
+.38 Special rounds
+= .38 Special mermisi
+
+Winchester rounds
+= Winchester mermisi
+
+Gatling gun rounds
+= Gatling mermisi
+
+Colt rounds
+= Colt mermisi
+
+Game screen: level reached
+= Oyun ekranı: ulaşılan seviye
+
+You can change the level reached.
+= Değiştirilebilenler: ulaşılan seviye.
+
+Game screen: cheats and unlocks
+= Oyun ekranı: hileler ve açılanlar
+
+You can change the cheats and unlocks.
+= Değiştirilebilenler: hileler ve açılanlar.
+
+All missions
+= Tüm görevler
+
+All weapons
+= Tüm silahlar
+
+All vehicles
+= Tüm araçlar
+
+Cheat menu
+= Hile menüsü
+
+Game screen: health, lamp oil and ammunition
+= Oyun ekranı: sağlık, lamba yağı, cephane
+
+You can change the health, lamp oil and ammunition.
+= Değiştirilebilenler: sağlık, lamba yağı, cephane.
+
+Pistol ammunition
+= Tabanca cephanesi
+
+GRD
+= GRD

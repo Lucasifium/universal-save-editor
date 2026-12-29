@@ -11,4 +11,4 @@ Max health (X)|46|u8|32..64
 Max health (Zero)|47|u8|32..64
 Max weapon energy (X)|48|u8|48..64
 Max weapon energy (Zero)|49|u8|48..64
-Tanks|f1|u8|@tanks
+Energy tanks|f1|u8|@tanks

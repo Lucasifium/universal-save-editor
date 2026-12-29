@@ -1118,6 +1118,27 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Medal of Honor: Warfighter | *Campaign*: kills, headshots and the door breaching tools, from `PROF_SAVE_body`. |
 | Medieval Dynasty | *Settler*: health, stamina, food and water, reputation, tax, the four technology point pools, the six skills with their unspent points, and the bag and village storage by item name. Money is the Coin item. *Villagers*: affection, mood and skills. Recipes can be unlocked all at once, and the world rules (days per season, unlimited needs and more) changed. Saves of the co-op versions have a screen of their own, with every player's needs, skills and bag, the storage, the villagers, the season, the technology points and the rules. |
 | Mega Man X8 | *Slots*: the metals of each save slot, with its play time and date |
+| Rogue Trooper | *Character*: health. |
+| Reunion | *Colony*: money. |
+| Alone in the Dark (1992) | *Character*: health, lamp oil and ammunition. |
+| MechWarrior (1989) | *Company*: money. |
+| Grand Prix Manager | *Team*: money. |
+| Driv3r | *Unlocks*: cheats and unlocks. |
+| Desperados: Wanted Dead or Alive | *Progress*: level reached. |
+| Alone in the Dark 3 | *Character*: health and ammunition. |
+| Alone in the Dark 2 | *Character*: health. |
+| Caesar II | *City*: money. |
+| Super Meat Boy | *Levels*: chapter progress and every level. |
+| Star Wars: The Force Unleashed | *Force*: Force spheres, concept art and cinematics. |
+| Two Worlds II | *Hero*: hero's level, attribute points, skill points and aura. |
+| Disgaea 5 Complete | *Party*: every character's level, experience, stats, mana and aptitudes. |
+| Asterix & Obelix XXL 2 | *Collection*: helmets, figurines and postcards. |
+| Transformers: Devastation | *Player*: money. |
+| The Legend of Korra | *Player*: money. |
+| Unleashed Recompiled | *Player*: rings. |
+| Mega Man X4 | *Slots*: character, max health, armor and tanks. |
+| The Saboteur | *Player*: contraband. |
+| Star Ocean: The Last Hope - 4K & Full HD Remaster | *Party*: money, difficulty, every character's level, experience, stats and skill levels. |
 | Megabonk | *Progress*: silver, gold, shop upgrades, every character's XP and runs, and a tick for each character, weapon, tome, item and skin you can unlock. *Statistics*: the totals in `stats.json`. |
 | Megadimension Neptunia VII | *Party*: credits, and each character's level, experience, HP and SP. |
 | Megadimension Neptunia VIIR | *Party*: credits, and each character's level, experience, HP and SP. |
@@ -3023,6 +3044,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Shin Megami Tensei IV | *Party*: Macca, App Points, and Flynn's and each demon's HP, MP, stats and skills. |
 | Super Kirby Clash | *Resources*: apple gems and the red, blue, yellow and rare shards, from a decrypted 3DS `savedata.dat`. |
 | Sushi Striker: The Way of Sushido | *Items* (`backup_slot1.dat`): charms, canned food and renewal beans. |
+| Shinobido 2: Revenge of Zen (PS Vita) | *Player*: money, level, stats and ninja tools. |
 | Team Kirby Clash Deluxe | *Resources*: apple gems, the four kinds of shards and the profile's counters, from a decrypted 3DS `savedata.dat`. |
 | The Legend of Zelda: A Link Between Worlds | *Link* (`Save_0.bin` to `Save_2.bin`): rupees, heart containers, monster parts, items with their upgrades, and what each bottle holds. |
 | The Legend of Zelda: Majora's Mask 3D | *Majora* (`save0.bin`): rupees, health, magic, equipment, ammunition, items, masks, songs and boss remains. |

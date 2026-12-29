@@ -1,0 +1,5 @@
+!kind|The Legend of Korra save
+!size|1eb0
+!game
+!is|8e0|2744530001001001
+General>Money|900|u32|0..9999999

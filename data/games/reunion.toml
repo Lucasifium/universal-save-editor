@@ -1,0 +1,12 @@
+name = "Reunion"
+tab = "Colony"
+accent = [90, 110, 170]
+kind = "Reunion save"
+markers = ["/General/Money"]
+subtitle = "You can change the money."
+
+[[sections]]
+title = "General"
+rows = [
+    ["Money", "/General/Money"],
+]

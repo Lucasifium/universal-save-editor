@@ -1,0 +1,290 @@
+!kind|Star Ocean: The Last Hope save
+!size|6bc30
+!cipher|star ocean
+!game
+!is|8|30bc0600
+!le|12e0|u16|255|510|9
+!le|11c|u32|3
+@difficulty|0=Earth|1=Galaxy|2=Universe|3=Chaos
+General>Fol|124|u32|0..999999999
+General>Party SP|130|u32|0..99999
+General>Arena money|120|u32|0..99999
+General>Difficulty|11c|u32|@difficulty
+%Characters|12e0|510|Edge=0|Reimi=1|Faize=2|Lymle=3|Bacchus=4|Meracle=5|Sarah=6|Myuria=7|Arumat=8
+Level|0|u16|1..255
+Experience|4|u32|0..999999999
+SP|8|u16|0..9999
+CP|a|u16|0..9999
+HP|c|u32|0..99999
+Max HP|14|u32|1..99999|3c4
+MP|10|u32|0..99999
+Max MP|18|u32|0..99999|3c8
+Attack|1c|u16|0..9999
+Defense|1e|u16|0..9999
+Hit|20|u16|0..9999
+GRD|22|u16|0..9999
+Intelligence|24|u16|0..9999
+%
+Skills>Edge>Smithery|1588|u16|0..10
+Skills>Edge>Anthropology|1598|u16|0..10
+Skills>Edge>Appetite|15aa|u16|0..10
+Skills>Edge>Chain Combos|15b0|u16|0..10
+Skills>Edge>Sprinting|15b6|u16|0..1
+Skills>Edge>Pickpocketing|15be|u16|0..10
+Skills>Edge>ATK Boost|15c6|u16|0..10
+Skills>Edge>HP Boost|15ca|u16|0..10
+Skills>Edge>MP Boost|15cc|u16|0..10
+Skills>Edge>Critical Hit|15d2|u16|0..10
+Skills>Edge>No Guard|15d4|u16|0..10
+Skills>Edge>First Aid|15d6|u16|0..10
+Skills>Edge>Auto Healing|15d8|u16|0..10
+Skills>Edge>Stun|15da|u16|0..10
+Skills>Edge>Fury Boost|15de|u16|0..10
+Skills>Edge>Taunt|15e6|u16|0..1
+Skills>Edge>Berserk|15e8|u16|0..10
+Skills>Edge>Convert|15ee|u16|0..10
+Skills>Edge>Radiant Lancer|1616|u16|0..10
+Skills>Edge>Aurora Rings|161a|u16|0..10
+Skills>Edge>Healing|162a|u16|0..10
+Skills>Edge>Faerie Star|1632|u16|0..10
+Skills>Edge>Cure Condition|1636|u16|0..1
+Skills>Edge>Silence|1648|u16|0..10
+Skills>Edge>Symbolic Weapon|164c|u16|0..10
+Skills>Edge>Rising Blade|1650|u16|0..10
+Skills>Edge>Stampede Slash|1652|u16|0..10
+Skills>Edge>Aura Spark|1654|u16|0..10
+Skills>Edge>Mystic Cross|1656|u16|0..10
+Skills>Edge>Cyclone Blade|1658|u16|0..10
+Skills>Edge>Celestial Sword|165a|u16|0..10
+Skills>Edge>Raging Strike|165c|u16|0..10
+Skills>Edge>Scintillant Stream|165e|u16|0..10
+Skills>Reimi>Cooking|1a9a|u16|0..10
+Skills>Reimi>Botany|1aaa|u16|0..10
+Skills>Reimi>Chain Combos|1ac0|u16|0..10
+Skills>Reimi>Harvesting|1ac2|u16|0..10
+Skills>Reimi>ATK Boost|1ad6|u16|0..10
+Skills>Reimi>HP Boost|1ada|u16|0..10
+Skills>Reimi>MP Boost|1adc|u16|0..10
+Skills>Reimi>Energy Shield|1ae0|u16|0..10
+Skills>Reimi>Critical Hit|1ae2|u16|0..10
+Skills>Reimi>First Aid|1ae6|u16|0..10
+Skills>Reimi>Auto Healing|1ae8|u16|0..10
+Skills>Reimi>Fury Boost|1aee|u16|0..10
+Skills>Reimi>Rage|1af2|u16|0..10
+Skills>Reimi>Taunt|1af6|u16|0..1
+Skills>Reimi>Berserk|1af8|u16|0..10
+Skills>Reimi>Focus|1afa|u16|0..10
+Skills>Reimi>Rising Blade|1b60|u16|0..10
+Skills>Reimi>Stampede Slash|1b62|u16|0..10
+Skills>Reimi>Aura Spark|1b64|u16|0..10
+Skills>Reimi>Mystic Cross|1b66|u16|0..10
+Skills>Reimi>Cyclone Blade|1b68|u16|0..10
+Skills>Reimi>Celestial Sword|1b6a|u16|0..10
+Skills>Reimi>Raging Strike|1b6c|u16|0..10
+Skills>Reimi>Scintillant Stream|1b6e|u16|0..10
+Skills>Faize>Alchemy|1fac|u16|0..10
+Skills>Faize>Entomology|1fbc|u16|0..10
+Skills>Faize>Chain Combos|1fd0|u16|0..10
+Skills>Faize>HP Boost|1fea|u16|0..10
+Skills>Faize>First Aid|1ff6|u16|0..10
+Skills>Faize>Auto Healing|1ff8|u16|0..10
+Skills>Faize>Stun|1ffa|u16|0..10
+Skills>Faize>Pride|1ffc|u16|0..10
+Skills>Faize>Fury Boost|1ffe|u16|0..10
+Skills>Faize>Scan Enemy|200c|u16|0..1
+Skills>Faize>Convert|200e|u16|0..10
+Skills>Faize>Hide|2012|u16|0..1
+Skills>Faize>Mindflare|2014|u16|0..10
+Skills>Faize>Earth Glaive|2016|u16|0..10
+Skills>Faize>Stone Rain|2018|u16|0..10
+Skills>Faize>Ice Needles|201c|u16|0..10
+Skills>Faize>Deep Freeze|201e|u16|0..10
+Skills>Faize>Shadow Needles|203e|u16|0..10
+Skills>Faize>Vampiric Blade|2042|u16|0..10
+Skills>Faize>Antidote|2054|u16|0..1
+Skills>Faize>Enlighten|205e|u16|0..10
+Skills>Lymle>Artistry|24be|u16|0..10
+Skills>Lymle>Parapsychology|24ce|u16|0..10
+Skills>Lymle>Treasure Sense|24d8|u16|0..1
+Skills>Lymle>Chain Combos|24e0|u16|0..10
+Skills>Lymle>Charge|24f4|u16|0..10
+Skills>Lymle>INT Boost|24f8|u16|0..10
+Skills>Lymle>HP Boost|24fa|u16|0..10
+Skills>Lymle>MP Boost|24fc|u16|0..10
+Skills>Lymle>Fast Cast|24fe|u16|0..10
+Skills>Lymle>Energy Shield|2500|u16|0..10
+Skills>Lymle>First Aid|2506|u16|0..10
+Skills>Lymle>Auto Healing|2508|u16|0..10
+Skills>Lymle>Fury Boost|250e|u16|0..10
+Skills>Lymle>Elusion|2510|u16|0..10
+Skills>Lymle>Rage|2512|u16|0..10
+Skills>Lymle>Hide|2522|u16|0..1
+Skills>Lymle>Mindflare|2524|u16|0..10
+Skills>Lymle>Fire Bolt|2532|u16|0..10
+Skills>Lymle>Explosion|2534|u16|0..10
+Skills>Lymle>Volcanic Burst|2536|u16|0..10
+Skills>Lymle>Wind Blade|2538|u16|0..10
+Skills>Lymle>Tornado|253a|u16|0..10
+Skills>Lymle>Lightning Blast|2540|u16|0..10
+Skills>Lymle>Thunder Flare|2542|u16|0..10
+Skills>Lymle>Healing|255a|u16|0..10
+Skills>Lymle>Faerie Healing|255e|u16|0..10
+Skills>Lymle>Faerie Star|2562|u16|0..10
+Skills>Lymle>Reflection|2574|u16|0..10
+Skills>Lymle>Silence|2578|u16|0..10
+Skills>Lymle>Void|257a|u16|0..10
+Skills>Lymle>Rising Blade|2580|u16|0..10
+Skills>Lymle>Stampede Slash|2582|u16|0..10
+Skills>Lymle>Aura Spark|2584|u16|0..10
+Skills>Lymle>Mystic Cross|2586|u16|0..10
+Skills>Lymle>Cyclone Blade|2588|u16|0..10
+Skills>Bacchus>Engineering|29d0|u16|0..10
+Skills>Bacchus>Robotics|29e0|u16|0..10
+Skills>Bacchus>Trap Evasion|29ee|u16|0..10
+Skills>Bacchus>Chain Combos|29f0|u16|0..10
+Skills>Bacchus>Mining|29f4|u16|0..10
+Skills>Bacchus>Stealth|29fc|u16|0..10
+Skills>Bacchus>ATK Boost|2a06|u16|0..10
+Skills>Bacchus>HP Boost|2a0a|u16|0..10
+Skills>Bacchus>MP Boost|2a0c|u16|0..10
+Skills>Bacchus>No Guard|2a14|u16|0..10
+Skills>Bacchus>First Aid|2a16|u16|0..10
+Skills>Bacchus>Auto Healing|2a18|u16|0..10
+Skills>Bacchus>Fury Boost|2a1e|u16|0..10
+Skills>Bacchus>Taunt|2a26|u16|0..1
+Skills>Bacchus>Berserk|2a28|u16|0..10
+Skills>Bacchus>Scan Enemy|2a2c|u16|0..1
+Skills>Bacchus>Convert|2a2e|u16|0..10
+Skills>Bacchus>Emergency Repairs|2a30|u16|0..10
+Skills>Bacchus>Rising Blade|2a90|u16|0..10
+Skills>Bacchus>Stampede Slash|2a92|u16|0..10
+Skills>Bacchus>Aura Spark|2a94|u16|0..10
+Skills>Bacchus>Mystic Cross|2a96|u16|0..10
+Skills>Bacchus>Cyclone Blade|2a98|u16|0..10
+Skills>Bacchus>Celestial Sword|2a9a|u16|0..10
+Skills>Bacchus>Scintillant Stream|2a9e|u16|0..10
+Skills>Meracle>Crafting|2ee2|u16|0..10
+Skills>Meracle>Ornithology|2ef2|u16|0..10
+Skills>Meracle>Appetite|2efa|u16|0..10
+Skills>Meracle>Chain Combos|2f00|u16|0..10
+Skills>Meracle>Ocarina|2f10|u16|0..1
+Skills>Meracle>ATK Boost|2f16|u16|0..10
+Skills>Meracle>HP Boost|2f1a|u16|0..10
+Skills>Meracle>MP Boost|2f1c|u16|0..10
+Skills>Meracle>Critical Hit|2f22|u16|0..10
+Skills>Meracle>No Guard|2f24|u16|0..10
+Skills>Meracle>First Aid|2f26|u16|0..10
+Skills>Meracle>Auto Healing|2f28|u16|0..10
+Skills>Meracle>Stun|2f2a|u16|0..10
+Skills>Meracle>Fury Boost|2f2e|u16|0..10
+Skills>Meracle>Steal|2f34|u16|0..10
+Skills>Meracle>Taunt|2f36|u16|0..1
+Skills>Meracle>Berserk|2f38|u16|0..10
+Skills>Meracle>Focus|2f3a|u16|0..10
+Skills>Meracle>Rising Blade|2fa0|u16|0..10
+Skills>Meracle>Stampede Slash|2fa2|u16|0..10
+Skills>Meracle>Aura Spark|2fa4|u16|0..10
+Skills>Meracle>Mystic Cross|2fa6|u16|0..10
+Skills>Meracle>Cyclone Blade|2fa8|u16|0..10
+Skills>Meracle>Celestial Sword|2faa|u16|0..10
+Skills>Meracle>Raging Strike|2fac|u16|0..10
+Skills>Sarah>Synthesis|33f6|u16|0..1
+Skills>Sarah>Zoology|3406|u16|0..10
+Skills>Sarah>Chain Combos|3410|u16|0..10
+Skills>Sarah>Augury|341a|u16|0..10
+Skills>Sarah>Bunny Call|3422|u16|0..1
+Skills>Sarah>INT Boost|3428|u16|0..10
+Skills>Sarah>HP Boost|342a|u16|0..10
+Skills>Sarah>MP Boost|342c|u16|0..10
+Skills>Sarah>Energy Shield|3430|u16|0..10
+Skills>Sarah>First Aid|3436|u16|0..10
+Skills>Sarah>Auto Healing|3438|u16|0..10
+Skills>Sarah>Fury Boost|343e|u16|0..10
+Skills>Sarah>Elusion|3440|u16|0..10
+Skills>Sarah>Focus|344a|u16|0..10
+Skills>Sarah>Hide|3452|u16|0..1
+Skills>Sarah>Mindflare|3454|u16|0..10
+Skills>Sarah>Wind Blade|3468|u16|0..10
+Skills>Sarah>Tornado|346a|u16|0..10
+Skills>Sarah>Blast Hurricane|346c|u16|0..10
+Skills>Sarah>Lightning Blast|3470|u16|0..10
+Skills>Sarah>Thunder Flare|3472|u16|0..10
+Skills>Sarah>Radiant Lancer|3476|u16|0..10
+Skills>Sarah>Aurora Rings|347a|u16|0..10
+Skills>Sarah>Sunflare|347c|u16|0..10
+Skills>Sarah>Healing|348a|u16|0..10
+Skills>Sarah>Ex Healing|348c|u16|0..10
+Skills>Sarah>Faerie Healing|348e|u16|0..10
+Skills>Sarah>Faerie Light|3490|u16|0..10
+Skills>Sarah>Faerie Star|3492|u16|0..10
+Skills>Sarah>Cure Condition|3496|u16|0..1
+Skills>Sarah>Restoration|3498|u16|0..10
+Skills>Sarah>Resurrection|349a|u16|0..1
+Skills>Sarah>Enhance|349c|u16|0..10
+Skills>Sarah>Angel Feather|34a0|u16|0..10
+Skills>Sarah>Enshelter|34a2|u16|0..10
+Skills>Sarah>Sacred Pain|34a6|u16|0..10
+Skills>Myuria>Compounding|3904|u16|0..10
+Skills>Myuria>Demonology|3914|u16|0..10
+Skills>Myuria>Haggling|391c|u16|0..10
+Skills>Myuria>Chain Combos|3920|u16|0..10
+Skills>Myuria>INT Boost|3938|u16|0..10
+Skills>Myuria>HP Boost|393a|u16|0..10
+Skills>Myuria>MP Boost|393c|u16|0..10
+Skills>Myuria>Fast Cast|393e|u16|0..10
+Skills>Myuria>Energy Shield|3940|u16|0..10
+Skills>Myuria>First Aid|3946|u16|0..10
+Skills>Myuria>Auto Healing|3948|u16|0..10
+Skills>Myuria>Pride|394c|u16|0..10
+Skills>Myuria>Fury Boost|394e|u16|0..10
+Skills>Myuria>Rage|3952|u16|0..10
+Skills>Myuria>Steal|3954|u16|0..10
+Skills>Myuria>Convert|395e|u16|0..10
+Skills>Myuria>Hide|3962|u16|0..1
+Skills>Myuria>Mindflare|3964|u16|0..10
+Skills>Myuria>Ice Needles|396c|u16|0..10
+Skills>Myuria>Deep Freeze|396e|u16|0..10
+Skills>Myuria>Arctic Impact|3970|u16|0..10
+Skills>Myuria>Lightning Blast|3980|u16|0..10
+Skills>Myuria>Thunder Flare|3982|u16|0..10
+Skills>Myuria>Plasma Cyclone|3984|u16|0..10
+Skills>Myuria>Shadow Needles|398e|u16|0..10
+Skills>Myuria>Dark Devourer|3990|u16|0..10
+Skills>Myuria>Divine Wave|3994|u16|0..10
+Skills>Myuria>Extinction|3996|u16|0..10
+Skills>Myuria>Healing|399a|u16|0..10
+Skills>Myuria>Faerie Healing|399e|u16|0..10
+Skills>Myuria>Faerie Star|39a2|u16|0..10
+Skills>Myuria>Restoration|39a8|u16|0..10
+Skills>Myuria>Enlighten|39ae|u16|0..10
+Skills>Myuria>Reflection|39b4|u16|0..10
+Skills>Myuria>Void|39ba|u16|0..10
+Skills>Arumat>Alchemy|3e0c|u16|0..10
+Skills>Arumat>Entomology|3e1c|u16|0..10
+Skills>Arumat>Chain Combos|3e30|u16|0..10
+Skills>Arumat>Duplication|3e38|u16|0..10
+Skills>Arumat>ATK Boost|3e46|u16|0..10
+Skills>Arumat>HP Boost|3e4a|u16|0..10
+Skills>Arumat>MP Boost|3e4c|u16|0..10
+Skills>Arumat>Critical Hit|3e52|u16|0..10
+Skills>Arumat>No Guard|3e54|u16|0..10
+Skills>Arumat>First Aid|3e56|u16|0..10
+Skills>Arumat>Auto Healing|3e58|u16|0..10
+Skills>Arumat>Stun|3e5a|u16|0..10
+Skills>Arumat>Pride|3e5c|u16|0..10
+Skills>Arumat>Fury Boost|3e5e|u16|0..10
+Skills>Arumat>Taunt|3e66|u16|0..1
+Skills>Arumat>Berserk|3e68|u16|0..10
+Skills>Arumat>Scan Enemy|3e6c|u16|0..1
+Skills>Arumat>Convert|3e6e|u16|0..10
+Skills>Arumat>Earth Glaive|3e76|u16|0..10
+Skills>Arumat>Stone Rain|3e78|u16|0..10
+Skills>Arumat>Terra Hammer|3e7a|u16|0..10
+Skills>Arumat>Fire Bolt|3e82|u16|0..10
+Skills>Arumat>Explosion|3e84|u16|0..10
+Skills>Arumat>Rising Blade|3ed0|u16|0..10
+Skills>Arumat>Stampede Slash|3ed2|u16|0..10
+Skills>Arumat>Aura Spark|3ed4|u16|0..10
+Skills>Arumat>Cyclone Blade|3ed8|u16|0..10
+Skills>Arumat>Celestial Sword|3eda|u16|0..10
+Skills>Arumat>Raging Strike|3edc|u16|0..10

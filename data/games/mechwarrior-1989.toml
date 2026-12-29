@@ -1,0 +1,12 @@
+name = "MechWarrior (1989)"
+tab = "Company"
+accent = [60, 110, 150]
+kind = "MechWarrior (1989) save"
+markers = ["/General/Money"]
+subtitle = "You can change the money."
+
+[[sections]]
+title = "General"
+rows = [
+    ["Money", "/General/Money"],
+]

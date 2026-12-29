@@ -1,0 +1,12 @@
+name = "Transformers: Devastation"
+tab = "Player"
+accent = [190, 60, 40]
+kind = "Transformers: Devastation save"
+markers = ["/General/Money"]
+subtitle = "You can change the money."
+
+[[sections]]
+title = "General"
+rows = [
+    ["Money", "/General/Money"],
+]

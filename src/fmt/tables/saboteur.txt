@@ -1,0 +1,7 @@
+!kind|The Saboteur save
+!size|26ff8
+!game
+!is|4|30000000f86f0200
+!text|858|10VS
+!crc32m|4|26ff8|0|3c000512
+General>Contraband|864|f32|0..773617
