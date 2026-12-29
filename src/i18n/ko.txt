@@ -72105,3 +72105,9 @@ Game screen: potch, level and experience of every character, skill points, and s
 
 A PlayStation 2 save, on a memory card or exported as a single file. You can change potch, level and experience of every character, skill points, and stats.
 = PlayStation 2 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: 포치, 모든 캐릭터의 레벨과 경험치, 스킬 포인트, 능력치.
+
+A Dreamcast save, exported from a memory card as a .vms or .dci file. You can change money, tokens, moves and capsule toys.
+= 드림캐스트 세이브(메모리 카드에서 .vms 또는 .dci 파일로 내보낸 것). 바꿀 수 있는 값: 돈, 토큰, 기술, 캡슐 장난감.
+
+A save copied off a Dreamcast memory card (VMU): VMU tools and save sites keep each one as a .vms or a .dci file
+= 드림캐스트 메모리 카드(VMU)에서 복사한 세이브: VMU 도구와 세이브 사이트에서는 .vms 또는 .dci 파일로 보관합니다

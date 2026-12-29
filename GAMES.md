@@ -2179,11 +2179,12 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>Dreamcast</strong> (1)</summary>
+<summary><strong>Dreamcast</strong> (2)</summary>
 
 | Game | Screen |
 |---|---|
 | Marvel vs. Capcom 2 | *Shop*: level, experience, points, and every character, color and stage from the shop. Dreamcast saves (`.vms`, `.dci`) open too. |
+| Shenmue | *Ryo*: money, tokens, moves and capsule toys. |
 
 </details>
 

@@ -27,6 +27,7 @@
 - New game: Onimusha 2: Samurai's Destiny (PlayStation 2) (gold, items, ammunition, and gifts).
 - New game: Paper Sorcerer (money and the level and class level of each active character).
 - New game: Rudolph The Red Nosed Reindeer (your money).
+- New game: Shenmue (Dreamcast) (money, tokens, moves and capsule toys).
 - New game: Skyhill (health, food, level, experience, skill points and the three stats).
 - New game: Suikoden III (PlayStation 2) (potch, level and experience of every character, skill points, and stats).
 - New game: Suikoden Tactics (PlayStation 2) (potch, skill points, experience of every character, stats, rune levels, and items in the bag).

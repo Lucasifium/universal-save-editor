@@ -32,6 +32,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Onimusha 2: Samurai's Destiny (PlayStation 2)", "action"),
     ("REZ PLZ", "action"),
     ("Serial Cleaner", "action"),
+    ("Shenmue (Dreamcast)", "action"),
     ("Slotbound", "roguelike"),
     ("Suikoden III (PlayStation 2)", "rpg"),
     ("Suikoden Tactics (PlayStation 2)", "rpg"),

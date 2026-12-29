@@ -72136,3 +72136,9 @@ Game screen: potch, level and experience of every character, skill points, and s
 
 A PlayStation 2 save, on a memory card or exported as a single file. You can change potch, level and experience of every character, skill points, and stats.
 = Bir PlayStation 2 kaydı, hafıza kartında ya da tek dosya olarak dışa aktarılmış. Değiştirilebilenler: potch, her karakterin seviyesi ve deneyimi, yetenek puanları, özellikler.
+
+A Dreamcast save, exported from a memory card as a .vms or .dci file. You can change money, tokens, moves and capsule toys.
+= Bir Dreamcast kaydı, hafıza kartından .vms veya .dci dosyası olarak dışa aktarılmış. Değiştirilebilenler: para, jetonlar, teknikler ve kapsül oyuncakları.
+
+A save copied off a Dreamcast memory card (VMU): VMU tools and save sites keep each one as a .vms or a .dci file
+= Dreamcast hafıza kartından (VMU) kopyalanan bir kayıt: VMU araçları ve kayıt siteleri her birini .vms veya .dci dosyası olarak tutar

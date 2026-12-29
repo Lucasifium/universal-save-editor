@@ -72132,3 +72132,9 @@ Game screen: potch, level and experience of every character, skill points, and s
 
 A PlayStation 2 save, on a memory card or exported as a single file. You can change potch, level and experience of every character, skill points, and stats.
 = PlayStation 2 存档，可以在记忆卡中，也可以是单独导出的文件。可以修改：波奇、每名角色的等级和经验、技能点、属性。
+
+A Dreamcast save, exported from a memory card as a .vms or .dci file. You can change money, tokens, moves and capsule toys.
+= Dreamcast 存档，从记忆卡导出为 .vms 或 .dci 文件。可以修改：金钱、代币、招式和扭蛋玩具。
+
+A save copied off a Dreamcast memory card (VMU): VMU tools and save sites keep each one as a .vms or a .dci file
+= 从 Dreamcast 记忆卡（VMU）复制出来的存档：VMU 工具和存档网站都把它保存为 .vms 或 .dci 文件

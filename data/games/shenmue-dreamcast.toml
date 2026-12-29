@@ -1,0 +1,130 @@
+name = "Shenmue (Dreamcast)"
+tab = "Ryo"
+accent = [180, 60, 50]
+kind = "Shenmue save (Dreamcast)"
+markers = ["/Info/Slots in use"]
+subtitle = "A Dreamcast save, exported from a memory card as a .vms or .dci file. You can change money, tokens, moves and capsule toys."
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Money", "/Slot 1/Ryo/Money"],
+    ["Tokens", "/Slot 1/Ryo/Tokens"],
+]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Money", "/Slot 2/Ryo/Money"],
+    ["Tokens", "/Slot 2/Ryo/Tokens"],
+]
+
+[[sections]]
+title = "Slot 3"
+rows = [
+    ["Money", "/Slot 3/Ryo/Money"],
+    ["Tokens", "/Slot 3/Ryo/Tokens"],
+]
+
+[[sections]]
+title = "Slot 4"
+rows = [
+    ["Money", "/Slot 4/Ryo/Money"],
+    ["Tokens", "/Slot 4/Ryo/Tokens"],
+]
+
+[[tables]]
+title = "Slot 1: Hand moves"
+path = "/Slot 1/Hand moves"
+name = []
+cols = [["Training", ""]]
+
+[[tables]]
+title = "Slot 1: Leg moves"
+path = "/Slot 1/Leg moves"
+name = []
+cols = [["Training", ""]]
+
+[[tables]]
+title = "Slot 1: Throws"
+path = "/Slot 1/Throws"
+name = []
+cols = [["Training", ""]]
+
+[[tables]]
+title = "Slot 1: Capsule toys"
+path = "/Slot 1/Capsule toys"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 2: Hand moves"
+path = "/Slot 2/Hand moves"
+name = []
+cols = [["Training", ""]]
+
+[[tables]]
+title = "Slot 2: Leg moves"
+path = "/Slot 2/Leg moves"
+name = []
+cols = [["Training", ""]]
+
+[[tables]]
+title = "Slot 2: Throws"
+path = "/Slot 2/Throws"
+name = []
+cols = [["Training", ""]]
+
+[[tables]]
+title = "Slot 2: Capsule toys"
+path = "/Slot 2/Capsule toys"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 3: Hand moves"
+path = "/Slot 3/Hand moves"
+name = []
+cols = [["Training", ""]]
+
+[[tables]]
+title = "Slot 3: Leg moves"
+path = "/Slot 3/Leg moves"
+name = []
+cols = [["Training", ""]]
+
+[[tables]]
+title = "Slot 3: Throws"
+path = "/Slot 3/Throws"
+name = []
+cols = [["Training", ""]]
+
+[[tables]]
+title = "Slot 3: Capsule toys"
+path = "/Slot 3/Capsule toys"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 4: Hand moves"
+path = "/Slot 4/Hand moves"
+name = []
+cols = [["Training", ""]]
+
+[[tables]]
+title = "Slot 4: Leg moves"
+path = "/Slot 4/Leg moves"
+name = []
+cols = [["Training", ""]]
+
+[[tables]]
+title = "Slot 4: Throws"
+path = "/Slot 4/Throws"
+name = []
+cols = [["Training", ""]]
+
+[[tables]]
+title = "Slot 4: Capsule toys"
+path = "/Slot 4/Capsule toys"
+name = []
+cols = [["Quantity", ""]]
