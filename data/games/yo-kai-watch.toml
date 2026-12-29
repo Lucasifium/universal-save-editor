@@ -1,0 +1,30 @@
+name = "Yo-kai Watch (3DS, decrypted saves)"
+tab = "Yo-kai"
+accent = [200, 70, 60]
+kind = "Yo-kai Watch save"
+markers = []
+subtitle = "game1.yw to game3.yw from a decrypted 3DS save. Money, the level of each Yo-kai, and how many of each item and piece of equipment you have. Close the emulator first."
+tiles = [
+    ["Money", "/Game/Money"],
+]
+
+[[tables]]
+title = "Yo-kai"
+path = "/Yo-kai"
+cols = [
+    ["Level", "/Level"],
+]
+
+[[tables]]
+title = "Items"
+path = "/Items"
+cols = [
+    ["Count", "/Count"],
+]
+
+[[tables]]
+title = "Equipment"
+path = "/Equipment"
+cols = [
+    ["Count", "/Count"],
+]

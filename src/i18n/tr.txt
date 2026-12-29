@@ -80950,6 +80950,159 @@ systemData (title id 01007AD00013E000)
 wiiking2.sav (title id 01002DA013484000)
 = wiiking2.sav (title id 01002DA013484000)
 
+Tasks
+= Görevler
+
+The saves in the game's own folder in Documents. Which puzzles are solved, with the play time shown. Close the game first.
+= Belgeler'de oyunun kendi klasöründeki kayıtlar. Çözülen bulmacalar; oynama süresi de görünür. Önce oyunu kapatın.
+
+The saves in the game's own folder in Documents. Which puzzles are solved. Close the game first.
+= Belgeler'de oyunun kendi klasöründeki kayıtlar. Çözülen bulmacalar. Önce oyunu kapatın.
+
+Game screen: which puzzles are solved
+= Oyun ekranı: çözülen bulmacalar
+
+The saves in the game's own folder in Documents. Your money and which puzzles are solved. Close the game first.
+= Belgeler'de oyunun kendi klasöründeki kayıtlar. Paranız ve çözülen bulmacalar. Önce oyunu kapatın.
+
+Game screen: your money and which puzzles are solved
+= Oyun ekranı: paranız ve çözülen bulmacalar
+
+The saves in the game's own folder in Documents. Which puzzles are solved and the list of tasks. Close the game first.
+= Belgeler'de oyunun kendi klasöründeki kayıtlar. Çözülen bulmacalar ve görev listesi. Önce oyunu kapatın.
+
+Game screen: which puzzles are solved and the list of tasks
+= Oyun ekranı: çözülen bulmacalar ve görev listesi
+
+The saves in the game's own folder in Documents. What your phone can do and the list of tasks. Close the game first.
+= Belgeler'de oyunun kendi klasöründeki kayıtlar. Telefonunuzun yapabildikleri ve görev listesi. Önce oyunu kapatın.
+
+Game screen: what your phone can do and the list of tasks
+= Oyun ekranı: telefonunuzun yapabildikleri ve görev listesi
+
+The saves in the game's own folder in Documents. Your money, what your phone can do and the list of tasks. Close the game first.
+= Belgeler'de oyunun kendi klasöründeki kayıtlar. Paranız, telefonunuzun yapabildikleri ve görev listesi. Önce oyunu kapatın.
+
+Game screen: your money, what your phone can do and the list of tasks
+= Oyun ekranı: paranız, telefonunuzun yapabildikleri ve görev listesi
+
+%USERPROFILE%\Documents\Ransom of the Seven Ships
+= %USERPROFILE%\Documents\Ransom of the Seven Ships
+
+%USERPROFILE%\Documents\Secret of the Scarlet Hand
+= %USERPROFILE%\Documents\Secret of the Scarlet Hand
+
+%USERPROFILE%\Documents\Shadow at the Water's Edge
+= %USERPROFILE%\Documents\Shadow at the Water's Edge
+
+%USERPROFILE%\Documents\Tomb of the Lost Queen
+= %USERPROFILE%\Documents\Tomb of the Lost Queen
+
+%USERPROFILE%\Documents\Trail of the Twister
+= %USERPROFILE%\Documents\Trail of the Twister
+
+Weak foot accuracy
+= Zayıf ayak isabeti
+
+Weak foot frequency
+= Zayıf ayak sıklığı
+
+Dribble accuracy
+= Top sürme isabeti
+
+Dribble speed
+= Top sürme hızı
+
+Short pass accuracy
+= Kısa pas isabeti
+
+Short pass speed
+= Kısa pas hızı
+
+Long pass accuracy
+= Uzun pas isabeti
+
+Long pass speed
+= Uzun pas hızı
+
+Shot accuracy
+= Şut isabeti
+
+Shot power
+= Şut gücü
+
+Shot technique
+= Şut tekniği
+
+Free kick accuracy
+= Serbest vuruş isabeti
+
+Swerve
+= Falso
+
+Heading
+= Kafa vuruşu
+
+Goalkeeping
+= Kalecilik
+
+Defense and mentality
+= Savunma ve mentalite
+
+KONAMI-WIN32PES6OPT in Documents\KONAMI\Pro Evolution Soccer 6\save\folder1. Every player's abilities, age and height. Close the game first.
+= Belgeler\KONAMI\Pro Evolution Soccer 6\save\folder1 içindeki KONAMI-WIN32PES6OPT. Her oyuncunun yetenekleri, yaşı ve boyu. Önce oyunu kapatın.
+
+Game screen: every player's abilities, age and height
+= Oyun ekranı: her oyuncunun yetenekleri, yaşı ve boyu
+
+Hero's skills
+= Kahramanın becerileri
+
+Demons
+= İblisler
+
+Demons' skills
+= İblislerin becerileri
+
+App Points
+= Uygulama puanı
+
+sdds4game1.sav and sdds4game2.sav from a decrypted 3DS save. Macca, App Points, and Flynn's and each demon's HP, MP, stats and skills. Close the emulator first.
+= Şifresi çözülmüş 3DS kaydından sdds4game1.sav ve sdds4game2.sav. Macca, uygulama puanı ve Flynn ile her iblisin HP, MP, nitelik ve becerileri. Önce emülatörü kapatın.
+
+Game screen: Macca, App Points, and Flynn's and each demon's HP, MP, stats and skills
+= Oyun ekranı: Macca, uygulama puanı ve Flynn ile her iblisin HP, MP, nitelik ve becerileri
+
+Yo-kai
+= Yo-kai
+
+game1.yw to game3.yw from a decrypted 3DS save. Money, the level of each Yo-kai, and how many of each item and piece of equipment you have. Close the emulator first.
+= Şifresi çözülmüş 3DS kaydındaki game1.yw ile game3.yw arası dosyalar. Para, her Yo-kai'nin seviyesi, eşya ve ekipman sayıları. Önce emülatörü kapatın.
+
+game1.yw to game3.yw from a decrypted 3DS save of version 1.0. Money, the level of each Yo-kai, and how many of each item and piece of equipment you have. Close the emulator first.
+= Şifresi çözülmüş 1.0 sürümü 3DS kaydındaki game1.yw ile game3.yw arası dosyalar. Para, her Yo-kai'nin seviyesi, eşya ve ekipman sayıları. Önce emülatörü kapatın.
+
+Game screen: money, the level of each Yo-kai, and items and equipment
+= Oyun ekranı: para, her Yo-kai'nin seviyesi, eşyalar ve ekipman
+
+Rooms
+= Odalar
+
+Gold in treasure rooms
+= Hazine odalarındaki altın
+
+A .SAV file from the game's SAVE folder, or from Deeper Dungeons. Your gold, and the rooms, spells, traps and doors you can use in this level. Close the game first.
+= Oyunun SAVE klasöründen veya Deeper Dungeons'tan bir .SAV dosyası. Altınınız ve bu bölümde kullanabildiğiniz odalar, büyüler, tuzaklar ve kapılar. Önce oyunu kapatın.
+
+Game screen: gold, and the rooms, spells, traps and doors you can use
+= Oyun ekranı: altın ve kullanabildiğiniz odalar, büyüler, tuzaklar ve kapılar
+
+Game screen: money and the level, HP and stats of all six characters of the first game
+= Oyun ekranı: ilk oyunun parası ile altı karakterinin seviyesi, canı ve özellikleri
+
+data1, data2 and so on in Batenkaitos1\Batenkaitos_Data\sd\py. You can change money and the level, HP and stats of all six characters of the first game.
+= Batenkaitos1\Batenkaitos_Data\sd\py içindeki data1, data2 vb. Değiştirebileceklerin: ilk oyunun parası ile altı karakterinin seviyesi, canı ve özellikleri.
+
 A PlayStation 2 save, on a memory card or exported as a single file. You can change money, essence, experience, and the quantity in each item slot.
 = Bir PlayStation 2 kaydı, hafıza kartında ya da tek dosya olarak dışa aktarılmış. Değiştirilebilenler: para, öz, deneyim, her eşya yuvasındaki miktar.
 
@@ -81886,3 +82039,43 @@ Slot 20: items
 
 Game screen: money, souls, items, ammunition and gifts in every slot
 = Oyun ekranı: her slottaki para, ruhlar, eşyalar, cephane ve hediyeler
+
+Ring name
+= Ring adı
+
+Game screen: every wrestler's name and ring name, for each of the four outfits
+= Oyun ekranı: dört kıyafetin her biri için her güreşçinin adı ve ring adı
+
+High scores 1
+= Yüksek skorlar 1
+
+High scores 2
+= Yüksek skorlar 2
+
+High scores 3
+= Yüksek skorlar 3
+
+High scores 4
+= Yüksek skorlar 4
+
+High scores 5
+= Yüksek skorlar 5
+
+High scores 6
+= Yüksek skorlar 6
+
+High scores 7
+= Yüksek skorlar 7
+
+High scores 8
+= Yüksek skorlar 8
+
+High scores 9
+= Yüksek skorlar 9
+
+High scores 10
+= Yüksek skorlar 10
+
+Game screen: the scores in all ten high score tables
+= Oyun ekranı: on yüksek skor tablosunun tümündeki skorlar
+

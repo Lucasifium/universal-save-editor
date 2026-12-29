@@ -80953,6 +80953,159 @@ systemData (title id 01007AD00013E000)
 wiiking2.sav (title id 01002DA013484000)
 = wiiking2.sav (title id 01002DA013484000)
 
+Tasks
+= Zadania
+
+The saves in the game's own folder in Documents. Which puzzles are solved, with the play time shown. Close the game first.
+= Zapisy z folderu gry w Dokumentach. Rozwiązane zagadki, z podglądem czasu gry. Najpierw zamknij grę.
+
+The saves in the game's own folder in Documents. Which puzzles are solved. Close the game first.
+= Zapisy z folderu gry w Dokumentach. Rozwiązane zagadki. Najpierw zamknij grę.
+
+Game screen: which puzzles are solved
+= Ekran gry: rozwiązane zagadki
+
+The saves in the game's own folder in Documents. Your money and which puzzles are solved. Close the game first.
+= Zapisy z folderu gry w Dokumentach. Twoje pieniądze i rozwiązane zagadki. Najpierw zamknij grę.
+
+Game screen: your money and which puzzles are solved
+= Ekran gry: Twoje pieniądze i rozwiązane zagadki
+
+The saves in the game's own folder in Documents. Which puzzles are solved and the list of tasks. Close the game first.
+= Zapisy z folderu gry w Dokumentach. Rozwiązane zagadki i lista zadań. Najpierw zamknij grę.
+
+Game screen: which puzzles are solved and the list of tasks
+= Ekran gry: rozwiązane zagadki i lista zadań
+
+The saves in the game's own folder in Documents. What your phone can do and the list of tasks. Close the game first.
+= Zapisy z folderu gry w Dokumentach. Funkcje telefonu i lista zadań. Najpierw zamknij grę.
+
+Game screen: what your phone can do and the list of tasks
+= Ekran gry: funkcje telefonu i lista zadań
+
+The saves in the game's own folder in Documents. Your money, what your phone can do and the list of tasks. Close the game first.
+= Zapisy z folderu gry w Dokumentach. Twoje pieniądze, funkcje telefonu i lista zadań. Najpierw zamknij grę.
+
+Game screen: your money, what your phone can do and the list of tasks
+= Ekran gry: Twoje pieniądze, funkcje telefonu i lista zadań
+
+%USERPROFILE%\Documents\Ransom of the Seven Ships
+= %USERPROFILE%\Documents\Ransom of the Seven Ships
+
+%USERPROFILE%\Documents\Secret of the Scarlet Hand
+= %USERPROFILE%\Documents\Secret of the Scarlet Hand
+
+%USERPROFILE%\Documents\Shadow at the Water's Edge
+= %USERPROFILE%\Documents\Shadow at the Water's Edge
+
+%USERPROFILE%\Documents\Tomb of the Lost Queen
+= %USERPROFILE%\Documents\Tomb of the Lost Queen
+
+%USERPROFILE%\Documents\Trail of the Twister
+= %USERPROFILE%\Documents\Trail of the Twister
+
+Weak foot accuracy
+= Celność słabszej nogi
+
+Weak foot frequency
+= Częstość użycia słabszej nogi
+
+Dribble accuracy
+= Dokładność dryblingu
+
+Dribble speed
+= Szybkość dryblingu
+
+Short pass accuracy
+= Dokładność krótkich podań
+
+Short pass speed
+= Szybkość krótkich podań
+
+Long pass accuracy
+= Dokładność długich podań
+
+Long pass speed
+= Szybkość długich podań
+
+Shot accuracy
+= Celność strzałów
+
+Shot power
+= Siła strzałów
+
+Shot technique
+= Technika strzałów
+
+Free kick accuracy
+= Celność rzutów wolnych
+
+Swerve
+= Podkręcenie
+
+Heading
+= Gra głową
+
+Goalkeeping
+= Gra w bramce
+
+Defense and mentality
+= Obrona i mentalność
+
+KONAMI-WIN32PES6OPT in Documents\KONAMI\Pro Evolution Soccer 6\save\folder1. Every player's abilities, age and height. Close the game first.
+= KONAMI-WIN32PES6OPT w Dokumenty\KONAMI\Pro Evolution Soccer 6\save\folder1. Umiejętności, wiek i wzrost każdego zawodnika. Najpierw zamknij grę.
+
+Game screen: every player's abilities, age and height
+= Ekran gry: umiejętności, wiek i wzrost każdego zawodnika
+
+Hero's skills
+= Umiejętności bohatera
+
+Demons
+= Demony
+
+Demons' skills
+= Umiejętności demonów
+
+App Points
+= Punkty aplikacji
+
+sdds4game1.sav and sdds4game2.sav from a decrypted 3DS save. Macca, App Points, and Flynn's and each demon's HP, MP, stats and skills. Close the emulator first.
+= sdds4game1.sav i sdds4game2.sav z odszyfrowanego zapisu 3DS. Macca, punkty aplikacji oraz PŻ, PM, statystyki i umiejętności Flynna i każdego demona. Najpierw zamknij emulator.
+
+Game screen: Macca, App Points, and Flynn's and each demon's HP, MP, stats and skills
+= Ekran gry: Macca, punkty aplikacji oraz PŻ, PM, statystyki i umiejętności Flynna i każdego demona
+
+Yo-kai
+= Yo-kai
+
+game1.yw to game3.yw from a decrypted 3DS save. Money, the level of each Yo-kai, and how many of each item and piece of equipment you have. Close the emulator first.
+= game1.yw do game3.yw z odszyfrowanego zapisu 3DS. Pieniądze, poziom każdego Yo-kai oraz liczba przedmiotów i wyposażenia. Najpierw zamknij emulator.
+
+game1.yw to game3.yw from a decrypted 3DS save of version 1.0. Money, the level of each Yo-kai, and how many of each item and piece of equipment you have. Close the emulator first.
+= game1.yw do game3.yw z odszyfrowanego zapisu 3DS wersji 1.0. Pieniądze, poziom każdego Yo-kai oraz liczba przedmiotów i wyposażenia. Najpierw zamknij emulator.
+
+Game screen: money, the level of each Yo-kai, and items and equipment
+= Ekran gry: pieniądze, poziom każdego Yo-kai, przedmioty i wyposażenie
+
+Rooms
+= Pomieszczenia
+
+Gold in treasure rooms
+= Złoto w skarbcach
+
+A .SAV file from the game's SAVE folder, or from Deeper Dungeons. Your gold, and the rooms, spells, traps and doors you can use in this level. Close the game first.
+= Plik .SAV z folderu SAVE gry lub z Deeper Dungeons. Twoje złoto oraz pomieszczenia, zaklęcia, pułapki i drzwi dostępne na tym poziomie. Najpierw zamknij grę.
+
+Game screen: gold, and the rooms, spells, traps and doors you can use
+= Ekran gry: złoto oraz dostępne pomieszczenia, zaklęcia, pułapki i drzwi
+
+Game screen: money and the level, HP and stats of all six characters of the first game
+= Ekran gry: pieniądze oraz poziom, PŻ i statystyki wszystkich sześciu postaci z pierwszej gry
+
+data1, data2 and so on in Batenkaitos1\Batenkaitos_Data\sd\py. You can change money and the level, HP and stats of all six characters of the first game.
+= data1, data2 itd. w Batenkaitos1\Batenkaitos_Data\sd\py. Możesz zmienić: pieniądze oraz poziom, PŻ i statystyki wszystkich sześciu postaci z pierwszej gry.
+
 A PlayStation 2 save, on a memory card or exported as a single file. You can change money, essence, experience, and the quantity in each item slot.
 = Zapis z PlayStation 2, na karcie pamięci lub wyeksportowany jako osobny plik. Można zmienić: pieniądze, esencja, doświadczenie, liczba sztuk w każdym polu przedmiotów.
 
@@ -81889,3 +82042,43 @@ Slot 20: items
 
 Game screen: money, souls, items, ammunition and gifts in every slot
 = Ekran gry: pieniądze, dusze, przedmioty, amunicja i prezenty w każdym slocie
+
+Ring name
+= Pseudonim ringowy
+
+Game screen: every wrestler's name and ring name, for each of the four outfits
+= Ekran gry: nazwisko i pseudonim ringowy każdego zapaśnika, dla każdego z czterech strojów
+
+High scores 1
+= Najlepsze wyniki 1
+
+High scores 2
+= Najlepsze wyniki 2
+
+High scores 3
+= Najlepsze wyniki 3
+
+High scores 4
+= Najlepsze wyniki 4
+
+High scores 5
+= Najlepsze wyniki 5
+
+High scores 6
+= Najlepsze wyniki 6
+
+High scores 7
+= Najlepsze wyniki 7
+
+High scores 8
+= Najlepsze wyniki 8
+
+High scores 9
+= Najlepsze wyniki 9
+
+High scores 10
+= Najlepsze wyniki 10
+
+Game screen: the scores in all ten high score tables
+= Ekran gry: wyniki we wszystkich dziesięciu tabelach rekordów
+
