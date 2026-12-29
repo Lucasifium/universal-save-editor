@@ -160,23 +160,34 @@ const COTL: &str = "Cult of the Lamb";
 /// Kept as JSON by some versions and packed by others, with the same names in both.
 const OUTER_WILDS: &str = "Outer Wilds";
 
+/// Games that keep their saves the way an older one does: the older game's name, and a place only
+/// the newer game's saves have.
+const NEWER_GAME: [(&str, &str); 1] = [("Journey to the Savage Planet", "/SaveGameData/HomeSaveData")];
+
 impl Spec {
     pub(crate) fn matches(&self, kind: &str, root: &Value) -> bool {
         let kind_ok = match self.kind {
             Some(k) => kind == k,
             None => kind == "JSON" || (kind == crate::fmt::cotl::KIND && self.name == COTL) || (kind == ".NET BinaryFormatter (GameSave)" && self.name == OUTER_WILDS),
         };
-        kind_ok && self.markers.iter().all(|m| root.pointer(&resolve(root, m)).is_some())
+        kind_ok
+            && self.markers.iter().all(|m| root.pointer(&resolve(root, m)).is_some())
+            && !NEWER_GAME.iter().any(|(older, place)| self.name == *older && root.pointer(place).is_some())
     }
+}
+
+/// Touhou Luna Nights: 1,000 lines of numbers and text, with the time of the save on line 107.
+/// Any other long list has those places too.
+fn is_luna_nights(root: &Value) -> bool {
+    let time = |v: &Value| v.as_str().is_some_and(|t| t.contains(':'));
+    root.as_array().is_some_and(|a| a.len() == 1000 && time(&a[107]) && a.iter().all(|v| v.is_number() || v.is_string()))
 }
 
 /// Index of the spec that recognises this save.
 pub fn detect(kind: &str, root: &Value) -> Option<u16> {
     // Places in a list ("/118") say less than names do, so a game known only by those comes last.
     let numbered = |s: &Spec| s.markers.iter().all(|m| m.bytes().all(|b| b == b'/' || b.is_ascii_digit()));
-    // Those places hold numbers and text; a list of records is another game's.
-    let plain = |s: &Spec| s.markers.iter().all(|m| root.pointer(m).is_some_and(|v| !v.is_object()));
-    let find = |last: bool| all().iter().position(|s| numbered(s) == last && s.matches(kind, root) && (!last || plain(s)));
+    let find = |last: bool| all().iter().position(|s| numbered(s) == last && s.matches(kind, root) && (!last || s.markers.is_empty() || is_luna_nights(root)));
     find(false).or_else(|| find(true)).map(|i| i as u16)
 }
 
@@ -2108,6 +2119,31 @@ pub(crate) mod tests {
     }
 
     #[test]
+    fn a_long_list_is_not_touhou_luna_nights() {
+        let mut lines = vec![json!(1); 1000];
+        assert_eq!(detect("JSON", &json!(vec![5; 200])), None);
+        assert_eq!(detect("JSON", &json!(lines)), None);
+        lines[107] = json!("02:54 07/03/2019");
+        assert_eq!(detect("JSON", &json!(lines)).map(game_name), Some("Touhou Luna Nights"));
+        lines[3] = json!({"id": 1});
+        assert_eq!(detect("JSON", &json!(lines)), None);
+    }
+
+    #[test]
+    fn the_second_savage_planet_game_has_its_own_screen() {
+        let kind = "Unreal Engine save (TowersPlayerSaveGame)";
+        let mut save = json!({"SaveGameData": {"LootStashInventoryItems": [{"LootId": "Base_Carbon", "AmountInInventory": 5}]}});
+        assert_eq!(detect(kind, &save).map(game_name), Some("Journey to the Savage Planet"));
+        save["SaveGameData"]["HomeSaveData"] = json!({});
+        let found = detect(kind, &save).unwrap();
+        assert_eq!(game_name(found), "Revenge of the Savage Planet");
+        assert!(others(kind, &save, found).is_empty());
+        // Nothing found yet: still not the first game's.
+        save["SaveGameData"].as_object_mut().unwrap().remove("LootStashInventoryItems");
+        assert_eq!(detect(kind, &save), None);
+    }
+
+    #[test]
     fn farming_simulator_17_is_not_taken_by_the_later_games() {
         // A 2017 careerSavegame.xml also has a map id and play time, as the 2019+ ones do.
         let fs17 = json!({"careerSavegame": {"settings": {"mapId": "Map01"}, "statistics": {"money": 1, "loan": 2, "playTime": 3}}});
@@ -2136,6 +2172,11 @@ pub(crate) mod tests {
 
     /// A made-up save with every value of the spec in it.
     pub(crate) fn synthetic(s: &Spec) -> Value {
+        if s.name == "Touhou Luna Nights" {
+            let mut lines = vec![json!(1); 1000];
+            lines[107] = json!("02:54 07/03/2019");
+            return Value::Array(lines);
+        }
         let mut root = json!({});
         for m in s.markers {
             put(&mut root, m, json!(5));

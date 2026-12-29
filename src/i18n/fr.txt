@@ -24214,8 +24214,8 @@ savegameN.sav in the Steam remote folder. The save has no checksum; close the ga
 sr3save_NN.sr3s_pc. Cash is kept in cents.
 = sr3save_NN.sr3s_pc. L'argent liquide est stocké en centimes .
 
-sr4save_N.sr4s_pc. Cash is kept in cents.
-= sr4save_N.sr4s_pc. L'argent liquide est stocké en centimes .
+sr4save_N.sr4s_pc / sr3save_NN.sr3s_pc. Cash is kept in cents.
+= sr4save_N.sr4s_pc / sr3save_NN.sr3s_pc. L'argent liquide est stocké en centimes .
 
 thp_player_profile_adf in your Saves folder (each slot folder keeps its own copy). Close the game first; skill points already spent are stored per skill tree and are not shown.
 = thp_player_profile_adf dans votre dossier Saves (chaque dossier d'emplacement garde sa propre copie). Fermez d'abord le jeu ; les points de compétence déjà dépensés sont stockés par arbre de compétences et ne sont pas affichés.
@@ -34421,6 +34421,9 @@ Stash
 PlayerSave_N.sav from %LOCALAPPDATA%\\Towers\\Saved\\SaveGames\\<id>. The resources in the stash and the items in the bag. Close the game first.
 = PlayerSave_N.sav depuis %LOCALAPPDATA%\Towers\Saved\SaveGames\<id>. Les ressources de la réserve et les objets du sac. Fermez d'abord le jeu.
 
+PlayerSave_N.sav from %LOCALAPPDATA%\\RevengeOfTheSavagePlanet\\Saved\\SaveGames. The resources in the stash and the items in the bag. Close the game first.
+= PlayerSave_N.sav depuis %LOCALAPPDATA%\RevengeOfTheSavagePlanet\Saved\SaveGames. Les ressources de la réserve et les objets du sac. Fermez d'abord le jeu.
+
 systemdata.sav from %LOCALAPPDATA%\\BANDAI NAMCO Entertainment\\My Hero Ones Justice\\Saved\\SaveGames\\<id>. Cash. Close the game first.
 = systemdata.sav depuis %LOCALAPPDATA%\BANDAI NAMCO Entertainment\My Hero Ones Justice\Saved\SaveGames\<id>. Argent. Fermez d'abord le jeu.
 
@@ -38754,8 +38757,8 @@ the file is being saved
 <slot>.dat (and .hh)
 = <slot>.dat (et .hh)
 
-<world>.wld (Terraria 1.4 or later)
-= <world>.wld (Terraria 1.4 ou ultérieur)
+<world>.wld (Terraria 1.3.5 or later)
+= <world>.wld (Terraria 1.3.5 ou ultérieur)
 
 <world>_0x….nhd (one per saved town)
 = <world>_0x….nhd (un par ville sauvegardée)
@@ -39503,6 +39506,9 @@ Game screen: the squad's experience, each trooper's experience, kills, injuries 
 
 Game screen: the stash resources (carbon, silicon, aluminium, alien alloy), the bag's items and the completion percentage
 = Écran de jeu : ressources de la réserve (carbone, silicium, aluminium, alliage extraterrestre), objets du sac et pourcentage de complétion
+
+Game screen: the stash resources (cash, carbon, silicon, aluminium), the bag's items and the completion percentage
+= Écran de jeu : ressources de la réserve (argent, carbone, silicium, aluminium), objets du sac et pourcentage de complétion
 
 Game screen: the stud counter (the save's checksum is rewritten)
 = Écran de jeu : compteur de studs (la somme de contrôle de la sauvegarde est réécrite)

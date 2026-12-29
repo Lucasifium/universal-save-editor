@@ -353,9 +353,11 @@ fn slots(key: &str, d: &[u8]) -> Vec<(String, usize)> {
         "sa2" => one(newest(d, b"MGGE", 10)),
         "sa3" => one(newest(d, b"LNTG", 16)),
         "kirby" if d.len() == 0x2000 => {
-            // Nothing marks the file, so every slot in use must check out. Later releases start 18 bytes on.
+            // Nothing marks the file, so every slot in use must check out, and hold more than its count
+            // of doors: in a block of another console's card 01 01 01 passes for one. Later releases
+            // start 18 bytes on.
             let used = |shift: usize| (0..3).map(move |s| (s, shift + s * 0x4C)).filter(|&(_, at)| d[at + 0x1905] != 0).collect::<Vec<_>>();
-            let good = |at: usize| has(d, at + 0x1903, &kirby_sum(d, at));
+            let good = |at: usize| has(d, at + 0x1903, &kirby_sum(d, at)) && d[at + 0x1906..at + 0x1929].iter().any(|b| *b != 0);
             [0, 0x12].map(used).into_iter().find(|u| !u.is_empty() && u.iter().all(|&(_, at)| good(at))).unwrap_or_default().into_iter().map(|(s, at)| (name(s), at)).collect()
         }
         _ => more::slots(key, d),
@@ -815,6 +817,18 @@ mod tests {
     use super::*;
 
     #[test]
+    fn three_ones_are_not_a_kirby_file() {
+        let mut d = vec![0; 0x2000];
+        let at = 0x12;
+        put(&mut d, at + 0x1903, &[1, 1, 1]);
+        assert!(slots("kirby", &d).is_empty(), "a block of another console's card");
+        d[at + 0x190D] = 1;
+        let sum = kirby_sum(&d, at);
+        put(&mut d, at + 0x1903, &sum);
+        assert_eq!(slots("kirby", &d).len(), 1);
+    }
+
+    #[test]
     fn the_twin_of_a_sonic_rush_copy_changes_with_it() {
         let mut d = vec![0; 0x2000];
         put(&mut d, 0, b"sonic_rush_");
@@ -904,7 +918,11 @@ mod tests {
                 d[0xB] = 1;
                 put(&mut d, 0xC0, &[0x0E, 0x0D, 0x0D]);
             }
-            _ => put(&mut d, 0x1903, &[1, 1, 1]),
+            _ => {
+                // Every slot of a real file has these six bytes.
+                put(&mut d, 0x1922, &[2, 0x66, 0, 0, 2, 0x66]);
+                put(&mut d, 0x1903, &[0xD1, 1, 1]);
+            }
         }
         if key == "dkc2" || key == "dkc3" {
             let (sum, from, to) = if key == "dkc2" { (8, 0xE, 0x2B0) } else { (0x62, 0x68, 0x2EB) };
