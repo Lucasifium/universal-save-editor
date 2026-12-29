@@ -1,11 +1,13 @@
-//! Saves of the Wintermute Engine (Barrow Hill: The Dark Path, `save<NNN>.tdps`; Art of Murder: FBI
-//! Confidential and the Carol Reed games, `save<NNN>.dsv`). Newer versions put a picture for the
-//! Windows Games Explorer in front, behind the mark `RGMH`. A short header is followed by one zlib stream: a table of the engine's classes with the numbers of their
+//! Saves of the Wintermute Engine: Barrow Hill: The Dark Path (`save<NNN>.tdps`), Art of Murder:
+//! FBI Confidential and the Carol Reed games (`save<NNN>.dsv`). The engine's short header is
+//! followed by one zlib stream: a table of the engine's classes with the numbers of their
 //! objects, then every object in turn. The script variables are objects of their own, and the one
 //! that holds all global variables names each of them. The order of the fields comes from the
 //! ScummVM project's Wintermute engine (GPL-3.0-or-later).
+//!
+//! Some versions put the mark `RGMH` and a picture for the Windows Games Explorer in front.
 
-use super::bytes::{i32_at, size_at, u32_at};
+use super::bytes::{size_at, u32_at};
 use super::carried;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
@@ -20,8 +22,6 @@ const MOST: usize = 64 << 20;
 const FIRST: [&[u8]; 2] = [b"\x08\0\0\0CAdGame\0", b"\x09\0\0\0CBFontTT\0"];
 /// A constant of the engine that only the list of global variables holds.
 const CONSTANT: &str = "DI_DOWN";
-/// The engine's constants: directions and how texts are set.
-const CONSTANTS: [&str; 3] = ["DI_", "TAL_", "VAL_"];
 
 pub fn looks(d: &[u8]) -> bool {
     header(d).is_some()
@@ -76,9 +76,10 @@ impl<'a> Objects<'a> {
             classes.insert(name, (class, objects));
             at = end.checked_add(8)?.checked_add(objects.checked_mul(4)?)?;
         }
-        // The number of objects, then the class and number of the first one. That is the game when
-        // its class is the first.
-        let game = game.map_or_else(|| d.get(at + 4..at + 12).map(<[u8]>::to_vec), Some)?;
+        // The number of objects, then the class and number of the first one. With `CAdGame` at the
+        // head of the table that is the game itself.
+        let head = d.get(at..at.checked_add(12)?)?;
+        let game = game.unwrap_or_else(|| head[4..].to_vec());
         classes.contains_key("CScValue").then_some(Self { d, game: game.try_into().ok()?, classes, start: at + 12 })
     }
 
@@ -153,12 +154,11 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let global = variables.values().find(|v| v.holds.iter().any(|h| h.0 == CONSTANT)).ok_or("the story was not found in this save")?;
     let mut b = Builder::new(&inner);
     for (name, id) in &global.holds {
-        let Some(v) = variables.get(id).filter(|_| !CONSTANTS.iter().any(|c| name.starts_with(c))) else { continue };
+        // Constants of the engine and settings of the game are in capitals.
+        let Some(v) = variables.get(id).filter(|_| name.bytes().any(|c| c.is_ascii_lowercase())) else { continue };
         match v.kind {
             2 => {
-                let whole = v.at + 9;
-                let now = i64::from(i32_at(&inner, whole).unwrap_or(0));
-                b.ranged(&["Story", name, "Value"], whole, Kind::I32, now.min(0), now.max(999));
+                b.field(&["Story", name, "Value"], v.at + 9, Kind::I32);
             }
             3 => {
                 b.tick(&["Story", name, "Value"], v.at, Kind::U8, 0);
@@ -286,6 +286,17 @@ pub(crate) mod tests {
         doc.set("/Inventory/torch/Where", carried::AWAY.into()).unwrap();
         let out = parse(&doc.to_bytes().unwrap()).unwrap();
         assert_eq!(out.view, doc.view);
+    }
+
+    #[test]
+    fn a_damaged_table_is_refused() {
+        let own = build(true);
+        let at = header(&own).unwrap();
+        let mut d = super::super::zlib::unzlib_up_to(&own[at + HEAD..], MOST).unwrap();
+        let count = memchr::memmem::find(&d, b"CAdGame\0").unwrap() + 12;
+        super::super::bytes::put32(&mut d, count, u32::MAX);
+        assert!(Objects::read(&d).is_none());
+        assert!(Objects::read(&d[..count + 8]).is_none());
     }
 
     #[test]
