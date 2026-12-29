@@ -1,0 +1,65 @@
+name = "Shrek the Third"
+tab = "Shrek"
+accent = [110, 160, 60]
+kind = "Shrek the Third save"
+markers = ["/Dinars"]
+subtitle = '''SHReK the THiRD.s3b from Activision\SHReK the THiRD. Dinars, parchment, chalices, costumes and unlocked extras. Close the game first.'''
+tiles = [
+    ["Dinars", "/Dinars"],
+    ["Parchment", "/Parchment"],
+]
+
+[[sections]]
+title = "Treasure"
+rows = [
+    ["Dinars", "/Dinars"],
+    ["Parchment", "/Parchment"],
+]
+
+[[sections]]
+title = "Chalices"
+rows = [
+    ["Chapter 1", "/Chalices/Chapter 1"],
+    ["Chapter 2", "/Chalices/Chapter 2"],
+    ["Chapter 3", "/Chalices/Chapter 3"],
+    ["Chapter 4", "/Chalices/Chapter 4"],
+    ["Chapter 5", "/Chalices/Chapter 5"],
+    ["Chapter 6", "/Chalices/Chapter 6"],
+    ["Chapter 7", "/Chalices/Chapter 7"],
+    ["Chapter 8", "/Chalices/Chapter 8"],
+]
+
+[[lists]]
+title = "Costumes"
+path = "/Costumes"
+shape = "map"
+
+[[sections]]
+title = "Unlocked"
+rows = [
+    ["Extra 1", "/Unlocked/Extra 1"],
+    ["Extra 2", "/Unlocked/Extra 2"],
+    ["Extra 3", "/Unlocked/Extra 3"],
+    ["Extra 4", "/Unlocked/Extra 4"],
+    ["Extra 5", "/Unlocked/Extra 5"],
+    ["Extra 6", "/Unlocked/Extra 6"],
+    ["Extra 7", "/Unlocked/Extra 7"],
+    ["Extra 8", "/Unlocked/Extra 8"],
+    ["Extra 9", "/Unlocked/Extra 9"],
+    ["Extra 10", "/Unlocked/Extra 10"],
+    ["Extra 11", "/Unlocked/Extra 11"],
+    ["Extra 12", "/Unlocked/Extra 12"],
+    ["Extra 13", "/Unlocked/Extra 13"],
+    ["Extra 14", "/Unlocked/Extra 14"],
+    ["Extra 15", "/Unlocked/Extra 15"],
+    ["Extra 16", "/Unlocked/Extra 16"],
+    ["Extra 17", "/Unlocked/Extra 17"],
+    ["Extra 18", "/Unlocked/Extra 18"],
+    ["Extra 19", "/Unlocked/Extra 19"],
+    ["Extra 20", "/Unlocked/Extra 20"],
+    ["Extra 21", "/Unlocked/Extra 21"],
+    ["Extra 22", "/Unlocked/Extra 22"],
+    ["Extra 23", "/Unlocked/Extra 23"],
+    ["Extra 24", "/Unlocked/Extra 24"],
+    ["Extra 25", "/Unlocked/Extra 25"],
+]

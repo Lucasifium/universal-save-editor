@@ -70671,10 +70671,10 @@ Tower stats
 = Turmwerte
 
 Ability 1
-= Fähigkeit 1
+= Effekt 1
 
 Ability 2
-= Fähigkeit 2
+= Effekt 2
 
 Casting rate
 = Zaubertempo
@@ -73001,9 +73001,6 @@ Leaflets
 switchini.txt (title id 0100B4D012490000)
 = switchini.txt (Titel-ID 0100B4D012490000)
 
-Attack bonus
-= Angriffsbonus
-
 Defense bonus
 = Verteidigungsbonus
 
@@ -73247,12 +73244,6 @@ Splat Bomb
 Burst Bomb
 = Insta-Bombe
 
-Ability 1
-= Effekt 1
-
-Ability 2
-= Effekt 2
-
 Ability 3
 = Effekt 3
 
@@ -73426,6 +73417,90 @@ Save 9
 
 Save 10
 = Spielstand 10
+
+*.sav from %APPDATA%\Sword of the Stars - The Pit. Attributes, skills, health, psi points, food and points to spend. Close the game first.
+= *.sav aus %APPDATA%\Sword of the Stars - The Pit. Attribute, Fertigkeiten, Gesundheit, Psi-Punkte, Nahrung und freie Punkte. Schließe zuerst das Spiel.
+
+Game screen: attributes, skills, health, psi points, food and points to spend
+= Spielansicht: Attribute, Fertigkeiten, Gesundheit, Psi-Punkte, Nahrung und freie Punkte
+
+Lex
+= Lex
+
+Book
+= Buch
+
+Arena
+= Arena
+
+Times defeated
+= Niederlagen
+
+Words spelled
+= Gebildete Wörter
+
+Letters used
+= Benutzte Buchstaben
+
+*.bwa from C:\ProgramData\PopCap Games. Health, unlocked extras and play statistics. Close the game first.
+= *.bwa aus C:\ProgramData\PopCap Games. Gesundheit, freigeschaltete Extras und Spielstatistik. Schließe zuerst das Spiel.
+
+Game screen: health, unlocked extras and play statistics
+= Spielansicht: Gesundheit, freigeschaltete Extras und Spielstatistik
+
+*.sgaA from Documents\AlephOne. Health, oxygen, weapons and ammunition. -1 means you don't have it. Close the game first.
+= *.sgaA aus Documents\AlephOne. Gesundheit, Sauerstoff, Waffen und Munition. -1 bedeutet, dass du es nicht hast. Schließe zuerst das Spiel.
+
+Game screen: health, oxygen, weapons and ammunition
+= Spielansicht: Gesundheit, Sauerstoff, Waffen und Munition
+
+Physical regeneration
+= Physische Regeneration
+
+Mental regeneration
+= Mentale Regeneration
+
+hero<number>.pax from <install folder>\save. Health, attributes and skills. Close the game first.
+= hero<number>.pax aus <Spielordner>\save. Gesundheit, Attribute und Fertigkeiten. Schließe zuerst das Spiel.
+
+Game screen: health, attributes and skills
+= Spielansicht: Gesundheit, Attribute und Fertigkeiten
+
+Garcia
+= Garcia
+
+White gems
+= Weiße Edelsteine
+
+Red gems
+= Rote Edelsteine
+
+AUTOSAVE0.sav from %USERPROFILE%\Saved Games\Shadows Of The Damned. Health, white and red gems and ammunition. Close the game first.
+= AUTOSAVE0.sav aus %USERPROFILE%\Saved Games\Shadows Of The Damned. Gesundheit, weiße und rote Edelsteine und Munition. Schließe zuerst das Spiel.
+
+Game screen: health, white and red gems and ammunition
+= Spielansicht: Gesundheit, weiße und rote Edelsteine und Munition
+
+*.PetroglyphEaWSave, *.PetroglyphFoCSave from %USERPROFILE%\Saved Games\Petroglyph. The money of every faction. Close the game first.
+= *.PetroglyphEaWSave, *.PetroglyphFoCSave aus %USERPROFILE%\Saved Games\Petroglyph. Das Geld jeder Fraktion. Schließe zuerst das Spiel.
+
+Game screen: the money of every faction
+= Spielansicht: das Geld jeder Fraktion
+
+*.sav from Documents\Command and Conquer Generals Data\Save. The general's experience and the difficulty. Close the game first.
+= *.sav aus Documents\Command and Conquer Generals Data\Save. Die Erfahrung des Generals und die Schwierigkeit. Schließe zuerst das Spiel.
+
+Game screen: the general's experience and the difficulty
+= Spielansicht: die Erfahrung des Generals und die Schwierigkeit
+
+Dinars
+= Dinare
+
+Parchment
+= Pergament
+
+Chalices
+= Kelche
 
 Chapter 6
 = Kapitel 6
@@ -73828,3 +73903,336 @@ The .cache files of a save, in %USERPROFILE%\AppData\LocalLow\guigugame\guigubah
 
 Game screen: spirit stones, health, energy and mood with their maximums, attack, defence, luck, comprehension, charm and reputation of your cultivator
 = Spielansicht: Geistersteine, Gesundheit, Energie und Stimmung mit ihren Höchstwerten, Angriff, Verteidigung, Glück, Auffassungsgabe, Charme und Ansehen deines Kultivierenden
+
+Extra 1
+= Extra 1
+
+Extra 2
+= Extra 2
+
+Extra 3
+= Extra 3
+
+Extra 4
+= Extra 4
+
+Extra 5
+= Extra 5
+
+Extra 6
+= Extra 6
+
+Extra 7
+= Extra 7
+
+Extra 8
+= Extra 8
+
+Extra 9
+= Extra 9
+
+Extra 10
+= Extra 10
+
+Extra 11
+= Extra 11
+
+Extra 12
+= Extra 12
+
+Extra 13
+= Extra 13
+
+Extra 14
+= Extra 14
+
+Extra 15
+= Extra 15
+
+Extra 16
+= Extra 16
+
+Extra 17
+= Extra 17
+
+Extra 18
+= Extra 18
+
+Extra 19
+= Extra 19
+
+Extra 20
+= Extra 20
+
+Extra 21
+= Extra 21
+
+Extra 22
+= Extra 22
+
+Extra 23
+= Extra 23
+
+Extra 24
+= Extra 24
+
+Extra 25
+= Extra 25
+
+SHReK the THiRD.s3b from Activision\SHReK the THiRD. Dinars, parchment, chalices, costumes and unlocked extras. Close the game first.
+= SHReK the THiRD.s3b aus Activision\SHReK the THiRD. Dinare, Pergament, Kelche, Kostüme und freigeschaltete Extras. Schließe zuerst das Spiel.
+
+Game screen: dinars, parchment, chalices, costumes and unlocked extras
+= Spielansicht: Dinare, Pergament, Kelche, Kostüme und freigeschaltete Extras
+
+*.sav from <install folder>. Score and continues. Close the game first.
+= *.sav aus <Spielordner>. Punktestand und Fortsetzungen. Schließe zuerst das Spiel.
+
+Game screen: score and continues
+= Spielansicht: Punktestand und Fortsetzungen
+
+Minutes left
+= Restliche Minuten
+
+PRINCE.SAV from <install folder>. The minutes left in every save. Close the game first.
+= PRINCE.SAV aus <Spielordner>. Die restlichen Minuten in jedem Spielstand. Schließe zuerst das Spiel.
+
+Game screen: the minutes left in every save
+= Spielansicht: die restlichen Minuten in jedem Spielstand
+
+Gangsta Bang
+= Gangsta Bang
+
+Heist Almighty
+= Heist Almighty
+
+Mandarin Mayhem
+= Mandarin Mayhem
+
+Tequila Slammer
+= Tequila Slammer
+
+Bent Cop Blues
+= Bent Cop Blues
+
+Rasta Blasta
+= Rasta Blasta
+
+PLAYER_A.DAT from <install folder>. The scores and open episodes of every player. -1 means that the episode isn't open yet. Close the game first.
+= PLAYER_A.DAT aus <Spielordner>. Punktestände und offene Episoden jedes Spielers. -1 bedeutet, dass die Episode noch nicht offen ist. Schließe zuerst das Spiel.
+
+Game screen: the scores and open episodes of every player
+= Spielansicht: Punktestände und offene Episoden jedes Spielers
+
+Trails
+= Pfade
+
+First Edition trail
+= Pfad der ersten Ausgabe
+
+Warchest trail
+= Warchest-Pfad
+
+crusader.cfg from Documents\Stronghold Crusader. The missions won in both trails. Close the game first.
+= crusader.cfg aus Documents\Stronghold Crusader. Die gewonnenen Missionen beider Pfade. Schließe zuerst das Spiel.
+
+SAVEVARS.DAT from <install folder>\SAVE<n>. Attributes. Close the game first.
+= SAVEVARS.DAT aus <Spielordner>\SAVE<n>. Attribute. Schließe zuerst das Spiel.
+
+Game screen: attributes
+= Spielansicht: Attribute
+
+Level 18
+= Level 18
+
+Level 19
+= Level 19
+
+Level 20
+= Level 20
+
+Won levels
+= Gewonnene Level
+
+saveinfo-0 from the game's save folder. Open levels and won levels. Close the game first.
+= saveinfo-0 aus dem Speicherordner des Spiels. Offene Level und gewonnene Level. Schließe zuerst das Spiel.
+
+Game screen: open levels and won levels
+= Spielansicht: offene Level und gewonnene Level
+
+The Shattered Kingdom
+= The Shattered Kingdom
+
+The Peasants Rebellion
+= The Peasants Rebellion
+
+Other campaigns
+= Andere Kampagnen
+
+Campaigns.dat from <install folder>\Saves. The open missions of both campaigns. Close the game first.
+= Campaigns.dat aus <Spielordner>\Saves. Die offenen Missionen beider Kampagnen. Schließe zuerst das Spiel.
+
+Game screen: the open missions of both campaigns
+= Spielansicht: die offenen Missionen beider Kampagnen
+
+Last open mission
+= Letzte offene Mission
+
+*.uvx from <install folder>\SAVES. The last open mission. Close the game first.
+= *.uvx aus <Spielordner>\SAVES. Die letzte offene Mission. Schließe zuerst das Spiel.
+
+Game screen: the last open mission
+= Spielansicht: die letzte offene Mission
+
+Database.tdb from <install folder>. Open levels. Close the game first.
+= Database.tdb aus <Spielordner>. Offene Level. Schließe zuerst das Spiel.
+
+Game screen: open levels
+= Spielansicht: offene Level
+
+userdata.ngh from <install folder>. The state and rating of every episode. Close the game first.
+= userdata.ngh aus <Spielordner>. Zustand und Wertung jeder Episode. Schließe zuerst das Spiel.
+
+Game screen: the state and rating of every episode
+= Spielansicht: Zustand und Wertung jeder Episode
+
+persistentdata.bin from %APPDATA%\Sonic3AIR. Lives, continues and emeralds. Close the game first.
+= persistentdata.bin aus %APPDATA%\Sonic3AIR. Leben, Fortsetzungen und Emeralds. Schließe zuerst das Spiel.
+
+Game screen: lives, continues and emeralds
+= Spielansicht: Leben, Fortsetzungen und Emeralds
+
+srb2sav<n>.ssg from %USERPROFILE%\SRB2. Lives, score and continues. Close the game first.
+= srb2sav<n>.ssg aus %USERPROFILE%\SRB2. Leben, Punktestand und Fortsetzungen. Schließe zuerst das Spiel.
+
+Game screen: lives, score and continues
+= Spielansicht: Leben, Punktestand und Fortsetzungen
+
+Challenges won
+= Gewonnene Herausforderungen
+
+PlayerData.ttd from AppData\LocalLow\Tiny Forge Gaming\Tiny Tactics. The points, lives and challenges of every level. Close the game first.
+= PlayerData.ttd aus AppData\LocalLow\Tiny Forge Gaming\Tiny Tactics. Punkte, Leben und Herausforderungen jedes Levels. Schließe zuerst das Spiel.
+
+Game screen: the points, lives and challenges of every level
+= Spielansicht: Punkte, Leben und Herausforderungen jedes Levels
+
+Purple essence
+= Violette Essenz
+
+Shadow silk
+= Schattenseide
+
+Blood orbs
+= Blutkugeln
+
+Blood stones
+= Blutsteine
+
+Echoes of Grandeur
+= Echos der Größe
+
+Runs completed
+= Abgeschlossene Durchläufe
+
+Quest level
+= Queststufe
+
+Common runes
+= Gewöhnliche Runen
+
+Cooldown reduction
+= Abklingzeitverringerung
+
+Projectile size
+= Geschossgröße
+
+Projectile speed
+= Geschosstempo
+
+Life regeneration
+= Lebensregeneration
+
+Resource income
+= Ressourceneinkommen
+
+Experience gain
+= Erfahrungsgewinn
+
+Uncommon runes
+= Ungewöhnliche Runen
+
+Rare runes
+= Seltene Runen
+
+Legendary runes
+= Legendäre Runen
+
+prefs.dat from AppData\LocalLow. Currencies and rune levels. Close the game first.
+= prefs.dat aus AppData\LocalLow. Währungen und Runenstufen. Schließe zuerst das Spiel.
+
+Game screen: currencies and rune levels
+= Spielansicht: Währungen und Runenstufen
+
+Hoplite
+= Hoplit
+
+Ichor
+= Ichor
+
+Battle spirits
+= Kampfgeister
+
+gamedataFinal from AppData\LocalLow. Coins, ichor, battle spirits, points to spend and attributes. Close the game first.
+= gamedataFinal aus AppData\LocalLow. Münzen, Ichor, Kampfgeister, freie Punkte und Attribute. Schließe zuerst das Spiel.
+
+Game screen: coins, ichor, battle spirits, points to spend and attributes
+= Spielansicht: Münzen, Ichor, Kampfgeister, freie Punkte und Attribute
+
+The backup memory of a Saturn emulator (*.bkr, *.srm). The HP, MP and experience of the party. Close the game first.
+= Der Backup-Speicher eines Saturn-Emulators (*.bkr, *.srm). HP, MP und Erfahrung der Gruppe. Schließe zuerst das Spiel.
+
+Game screen: the HP, MP and experience of the party
+= Spielansicht: HP, MP und Erfahrung der Gruppe
+
+Weapons and ammunition
+= Waffen und Munition
+
+The decrypted save from Checkpoint, JKSM or GodMode9, or Citra's sdmc folder. Weapons, ammunition, items and medical supplies. -1 means you don't have it. Close the game first.
+= Der entschlüsselte Spielstand aus Checkpoint, JKSM oder GodMode9 oder der sdmc-Ordner von Citra. Waffen, Munition, Gegenstände und Sanitätsmaterial. -1 bedeutet, dass du es nicht hast. Schließe zuerst das Spiel.
+
+Game screen: weapons, ammunition, items and medical supplies
+= Spielansicht: Waffen, Munition, Gegenstände und Sanitätsmaterial
+
+Supply 1
+= Material 1
+
+Supply 2
+= Material 2
+
+Supply 3
+= Material 3
+
+Supply 4
+= Material 4
+
+Supply 5
+= Material 5
+
+Supply 6
+= Material 6
+
+Supply 7
+= Material 7
+
+Supply 8
+= Material 8
+
+Supply 9
+= Material 9
+
+Supply 10
+= Material 10
+
+%APPDATA%\\Sword of the Stars - The Pit
+= %APPDATA%\Sword of the Stars - The Pit
