@@ -1,0 +1,29 @@
+!kind|MediEvil II save
+!size|2000
+!slots|5c8|5|20c
+!used|7c0|5c8
+!sum|u32|u8|4|5c8|0
+@have|65535=No|0=Yes
+@one|65535=No|1=Yes
+Dan>Health|c0|u16|0..300|330
+Dan>Gold|148|u16|0..9999|3b8
+Dan>Antidote|1dc|u16|0..4100|44c
+Ammunition and shields>Broad sword power|f4|i16|-1..4096|364
+Ammunition and shields>Pistol|100|i16|-1..200|370
+Ammunition and shields>Crossbow|108|i16|-1..200|378
+Ammunition and shields>Flaming crossbow|10c|i16|-1..200|37c
+Ammunition and shields>Gatling gun|114|i16|-1..999|384
+Ammunition and shields>Lightning|11c|i16|-1..4096|38c
+Ammunition and shields>Blunderbuss|124|i16|-1..200|394
+Ammunition and shields>Bombs|128|i16|-1..30|398
+Ammunition and shields>Drumsticks|12c|i16|-1..100|39c
+Ammunition and shields>Copper shield|134|i16|-1..150|3a4
+Ammunition and shields>Silver shield|138|i16|-1..250|3a8
+Ammunition and shields>Gold shield|13c|i16|-1..400|3ac
+Ammunition and shields>Gold armour|140|i16|-1..500|3b0
+Weapons>Small sword|f0|u16|@have|360
+Weapons>Magic sword|f8|u16|@have|368
+Weapons>Cane stick|fc|u16|@have|36c
+Weapons>Hammer|104|u16|@one|374
+Weapons>Axe|110|u16|@one|380
+Weapons>Torch|130|u16|@one|3a0

@@ -1,0 +1,33 @@
+name = "Monster Rancher 4"
+tab = "Ranch"
+accent = [120, 170, 80]
+kind = "Monster Rancher 4 save"
+markers = []
+subtitle = '''Close the emulator first.'''
+
+[[sections]]
+title = "Ranch"
+rows = [
+    ["Gold", "/Ranch/Gold"],
+    ["Total earnings", "/Ranch/Total earnings"],
+]
+
+[[tables]]
+title = "Fame"
+path = "/Fame"
+cols = [["Fame", ""]]
+
+[[tables]]
+title = "Monsters raised"
+path = "/Monsters raised"
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Items"
+path = "/Items"
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Key items"
+path = "/Key items"
+cols = [["Owned", ""]]

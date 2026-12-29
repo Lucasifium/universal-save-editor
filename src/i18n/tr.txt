@@ -77631,6 +77631,249 @@ Game screen: the money and loan of every company
 Game screen: the resources of every player, and the experience, skills and armies of every hero
 = Oyun ekranı: her oyuncunun kaynakları ve her kahramanın deneyimi, becerileri ve orduları
 
+Dennis
+= Dennis
+
+Game screen: health, ammunition, weapon parts, items and documents
+= Oyun ekranı: sağlık, cephane, silah parçaları, eşyalar ve belgeler
+
+Dog tags
+= Künyeler
+
+Dennis' memos
+= Dennis'in notları
+
+Operation manuals
+= Kullanım kılavuzları
+
+Staff logs
+= Personel kayıtları
+
+Classified files
+= Gizli dosyalar
+
+Top secret files
+= Çok gizli dosyalar
+
+Ranch
+= Çiftlik
+
+Game screen: gold, fame, items and the monsters raised to each rank
+= Oyun ekranı: altın, ün, eşyalar ve her kademeye yetiştirilen canavarlar
+
+Monsters raised
+= Yetiştirilen canavarlar
+
+Game screen: completed chapters and missions and unlocked weapons
+= Oyun ekranı: tamamlanan bölümler ve görevler ile açılan silahlar
+
+Game screen: unlocked cars, tracks and cups
+= Oyun ekranı: açılan arabalar, pistler ve kupalar
+
+Game screen: unlocked levels, upgrades and snapshots
+= Oyun ekranı: açılan bölümler, yükseltmeler ve anlık fotoğraflar
+
+Shrek's Swamp
+= Shrek'in bataklığı
+
+Spooky Forest
+= Ürkütücü orman
+
+Far Far Away
+= Çok Çok Uzak
+
+Ogre Killer
+= Dev avcısı
+
+Walking the Path
+= Yolda
+
+Jack and Jill's Farm
+= Jack ve Jill'in çiftliği
+
+Fairy Godmother's
+= Peri Anne'nin yeri
+
+Prison Break
+= Hapishaneden kaçış
+
+The Mines
+= Madenler
+
+Final Fight
+= Son dövüş
+
+Game screen: characters, caddies, courses, clubs, balls and shop items
+= Oyun ekranı: karakterler, caddie'ler, sahalar, sopalar, toplar ve mağaza ürünleri
+
+Pinch Hit Coupons
+= Pinch Hit kuponları
+
+0 to 3 (0 is locked)
+= 0-3 (0 kilitli)
+
+Caddies
+= Caddie'ler
+
+Game screen: abilities and unlocked levels
+= Oyun ekranı: yetenekler ve açılan bölümler
+
+Maximo
+= Maximo
+
+Game screen: lives, koins, spirits, keys, armor, shield and sword
+= Oyun ekranı: canlar, koin'ler, ruhlar, anahtarlar, zırh, kalkan ve kılıç
+
+Red keys
+= Kırmızı anahtarlar
+
+Death coins
+= Ölüm sikkeleri
+
+Boxers
+= Boxer
+
+Shield energy
+= Kalkan enerjisi
+
+Sword power
+= Kılıç gücü
+
+Sword energy
+= Kılıç enerjisi
+
+Game screen: lives, health, ammunition and the gallery
+= Oyun ekranı: canlar, sağlık, cephane ve galeri
+
+Game screen: unlocked levels, movies and mobile suits
+= Oyun ekranı: açılan bölümler, filmler ve mobile suit'ler
+
+Mobile suits
+= Mobile suit'ler
+
+Presents
+= Hediyeler
+
+Game screen: presents found
+= Oyun ekranı: bulunan hediyeler
+
+Game screen: health, gold, weapons, ammunition and shields
+= Oyun ekranı: sağlık, altın, silahlar, cephane ve kalkanlar
+
+Antidote
+= Panzehir
+
+Quantity (-1 is none)
+= Miktar (-1 yok demek)
+
+Game screen: machines, classes, cleared circuits and options
+= Oyun ekranı: makineler, sınıflar, tamamlanan pistler ve seçenekler
+
+Extra machines
+= Ek makineler
+
+Jet Vermilion
+= Jet Vermilion
+
+Queen class
+= Queen sınıfı
+
+Championship
+= Şampiyona
+
+Spare machines
+= Yedek makineler
+
+Controller
+= Kumanda
+
+Cleared circuits
+= Tamamlanan pistler
+
+Pawn
+= Pawn
+
+Bishop
+= Bishop
+
+Queen
+= Queen
+
+Game screen: gold and three characters
+= Oyun ekranı: altın ve üç karakter
+
+Ammunition and shields
+= Cephane ve kalkanlar
+
+Game screen: high scores and MINIMARIO cards
+= Oyun ekranı: en yüksek skorlar ve MINIMARIO kartları
+
+MINIMARIO cards
+= MINIMARIO kartları
+
+Game screen: the monsters' levels and experience and the items they carry
+= Oyun ekranı: canavarların seviyesi, deneyimi ve taşıdıkları eşyalar
+
+Game screen: gil, gems and each hero's HP, experience, AP and stats
+= Oyun ekranı: gil, mücevherler ve her kahramanın canı, deneyimi, AP'si ve özellikleri
+
+Multiplayer points
+= Çok oyunculu puanları
+
+AP (100 each)
+= AP (her biri 100)
+
+Max AP (100 each)
+= En yüksek AP (her biri 100)
+
+Game screen: gold and who is in the party
+= Oyun ekranı: altın ve grupta kimlerin olduğu
+
+Game screen: the earnings and bank account of the four custom boxers
+= Oyun ekranı: oluşturulan dört boksörün kazancı ve banka hesabı
+
+Earnings
+= Kazanç
+
+Game screen: Scooby Snacks, bubble gum, soap and monster tokens
+= Oyun ekranı: Scooby Snack, balonlu sakız, sabun ve canavar jetonları
+
+Scooby Snacks
+= Scooby Snack
+
+Bubble gum
+= Balonlu sakız
+
+Bubble gum limit
+= Balonlu sakız sınırı
+
+Soap
+= Sabun
+
+Soap limit
+= Sabun sınırı
+
+Monster tokens
+= Canavar jetonları
+
+Game screen: every warrior's Pokémon: species, link experience and IVs
+= Oyun ekranı: her savaşçının Pokémonları: tür, bağ deneyimi ve IV'ler
+
+Link experience
+= Bağ deneyimi
+
+HP IV
+= HP IV'si
+
+Attack IV
+= Saldırı IV'si
+
+Defense IV
+= Savunma IV'si
+
+Speed IV
+= Hız IV'si
+
 The capsules have the names that the save gives them.
 = Kapsüller, kaydın onlara verdiği adlarla gösterilir.
 
@@ -79255,6 +79498,60 @@ The save folder on a PlayStation 2 card. Upgrades of the pilot and the three rob
 
 The save folder on a PlayStation 2 card. The energy of Jen's four demon forms. Close the emulator first.
 = PlayStation 2 kartındaki kayıt klasörü. Jen'in dört iblis formunun enerjisi. Önce emülatörü kapatın.
+
+Game screen: the Pokédex and the high scores of both tables
+= Oyun ekranı: Pokédex ve iki masanın yüksek puanları
+
+Hundreds of millions
+= Yüz milyonlar
+
+Game screen: medals and high scores of every game, perfects, reading material and drum kits
+= Oyun ekranı: her oyunun madalyaları ve yüksek puanları, kusursuzlar, okuma metinleri ve davul setleri
+
+Perfects
+= Kusursuzlar
+
+Achieved
+= Başarıldı
+
+Reading material
+= Okuma metinleri
+
+Drum kits
+= Davul setleri
+
+Endless games
+= Sonsuz oyunlar
+
+Game screen: total stars, board records, wins of every character and presents
+= Oyun ekranı: toplam yıldız, tahta rekorları, her karakterin galibiyetleri ve hediyeler
+
+Total stars
+= Toplam yıldız
+
+Most stars
+= En çok yıldız
+
+Most coins
+= En çok jeton
+
+Game screen: total stars, Super Duel points and the board records of every character in all three files
+= Oyun ekranı: üç kayıttaki toplam yıldız, Super Duel puanları ve her karakterin tahta rekorları
+
+4-Player points
+= 4 kişilik puanlar
+
+1-vs-3 points
+= 1'e 3 puanları
+
+2-vs-2 points
+= 2'ye 2 puanları
+
+Battle points
+= Savaş puanları
+
+Board records
+= Tahta rekorları
 
 Game screen: money, level and experience, items
 = Oyun ekranı: para, seviye ve deneyim, eşyalar

@@ -1,0 +1,238 @@
+@dex|0=Unseen|1=Seen|2=Shared|3=Seen and shared|4=Caught
+High scores>Ruby: 1>Hundreds of millions|f4|u32|0..9999999
+High scores>Ruby: 1>Points|f8|u32|0..99999999
+High scores>Ruby: 2>Hundreds of millions|10c|u32|0..9999999
+High scores>Ruby: 2>Points|110|u32|0..99999999
+High scores>Ruby: 3>Hundreds of millions|124|u32|0..9999999
+High scores>Ruby: 3>Points|128|u32|0..99999999
+High scores>Ruby: 4>Hundreds of millions|13c|u32|0..9999999
+High scores>Ruby: 4>Points|140|u32|0..99999999
+High scores>Ruby: 5>Hundreds of millions|154|u32|0..9999999
+High scores>Ruby: 5>Points|158|u32|0..99999999
+High scores>Ruby: 6>Hundreds of millions|16c|u32|0..9999999
+High scores>Ruby: 6>Points|170|u32|0..99999999
+High scores>Ruby: 7>Hundreds of millions|184|u32|0..9999999
+High scores>Ruby: 7>Points|188|u32|0..99999999
+High scores>Ruby: 8>Hundreds of millions|19c|u32|0..9999999
+High scores>Ruby: 8>Points|1a0|u32|0..99999999
+High scores>Sapphire: 1>Hundreds of millions|1b4|u32|0..9999999
+High scores>Sapphire: 1>Points|1b8|u32|0..99999999
+High scores>Sapphire: 2>Hundreds of millions|1cc|u32|0..9999999
+High scores>Sapphire: 2>Points|1d0|u32|0..99999999
+High scores>Sapphire: 3>Hundreds of millions|1e4|u32|0..9999999
+High scores>Sapphire: 3>Points|1e8|u32|0..99999999
+High scores>Sapphire: 4>Hundreds of millions|1fc|u32|0..9999999
+High scores>Sapphire: 4>Points|200|u32|0..99999999
+High scores>Sapphire: 5>Hundreds of millions|214|u32|0..9999999
+High scores>Sapphire: 5>Points|218|u32|0..99999999
+High scores>Sapphire: 6>Hundreds of millions|22c|u32|0..9999999
+High scores>Sapphire: 6>Points|230|u32|0..99999999
+High scores>Sapphire: 7>Hundreds of millions|244|u32|0..9999999
+High scores>Sapphire: 7>Points|248|u32|0..99999999
+High scores>Sapphire: 8>Hundreds of millions|25c|u32|0..9999999
+High scores>Sapphire: 8>Points|260|u32|0..99999999
+Pokédex>Treecko|0|u8|@dex
+Pokédex>Grovyle|1|u8|@dex
+Pokédex>Sceptile|2|u8|@dex
+Pokédex>Torchic|3|u8|@dex
+Pokédex>Combusken|4|u8|@dex
+Pokédex>Blaziken|5|u8|@dex
+Pokédex>Mudkip|6|u8|@dex
+Pokédex>Marshtomp|7|u8|@dex
+Pokédex>Swampert|8|u8|@dex
+Pokédex>Poochyena|9|u8|@dex
+Pokédex>Mightyena|a|u8|@dex
+Pokédex>Zigzagoon|b|u8|@dex
+Pokédex>Linoone|c|u8|@dex
+Pokédex>Wurmple|d|u8|@dex
+Pokédex>Silcoon|e|u8|@dex
+Pokédex>Beautifly|f|u8|@dex
+Pokédex>Cascoon|10|u8|@dex
+Pokédex>Dustox|11|u8|@dex
+Pokédex>Lotad|12|u8|@dex
+Pokédex>Lombre|13|u8|@dex
+Pokédex>Ludicolo|14|u8|@dex
+Pokédex>Seedot|15|u8|@dex
+Pokédex>Nuzleaf|16|u8|@dex
+Pokédex>Shiftry|17|u8|@dex
+Pokédex>Taillow|18|u8|@dex
+Pokédex>Swellow|19|u8|@dex
+Pokédex>Wingull|1a|u8|@dex
+Pokédex>Pelipper|1b|u8|@dex
+Pokédex>Ralts|1c|u8|@dex
+Pokédex>Kirlia|1d|u8|@dex
+Pokédex>Gardevoir|1e|u8|@dex
+Pokédex>Surskit|1f|u8|@dex
+Pokédex>Masquerain|20|u8|@dex
+Pokédex>Shroomish|21|u8|@dex
+Pokédex>Breloom|22|u8|@dex
+Pokédex>Slakoth|23|u8|@dex
+Pokédex>Vigoroth|24|u8|@dex
+Pokédex>Slaking|25|u8|@dex
+Pokédex>Abra|26|u8|@dex
+Pokédex>Kadabra|27|u8|@dex
+Pokédex>Alakazam|28|u8|@dex
+Pokédex>Nincada|29|u8|@dex
+Pokédex>Ninjask|2a|u8|@dex
+Pokédex>Shedinja|2b|u8|@dex
+Pokédex>Whismur|2c|u8|@dex
+Pokédex>Loudred|2d|u8|@dex
+Pokédex>Exploud|2e|u8|@dex
+Pokédex>Makuhita|2f|u8|@dex
+Pokédex>Hariyama|30|u8|@dex
+Pokédex>Goldeen|31|u8|@dex
+Pokédex>Seaking|32|u8|@dex
+Pokédex>Magikarp|33|u8|@dex
+Pokédex>Gyarados|34|u8|@dex
+Pokédex>Azurill|35|u8|@dex
+Pokédex>Marill|36|u8|@dex
+Pokédex>Azumarill|37|u8|@dex
+Pokédex>Geodude|38|u8|@dex
+Pokédex>Graveler|39|u8|@dex
+Pokédex>Golem|3a|u8|@dex
+Pokédex>Nosepass|3b|u8|@dex
+Pokédex>Skitty|3c|u8|@dex
+Pokédex>Delcatty|3d|u8|@dex
+Pokédex>Zubat|3e|u8|@dex
+Pokédex>Golbat|3f|u8|@dex
+Pokédex>Crobat|40|u8|@dex
+Pokédex>Tentacool|41|u8|@dex
+Pokédex>Tentacruel|42|u8|@dex
+Pokédex>Sableye|43|u8|@dex
+Pokédex>Mawile|44|u8|@dex
+Pokédex>Aron|45|u8|@dex
+Pokédex>Lairon|46|u8|@dex
+Pokédex>Aggron|47|u8|@dex
+Pokédex>Machop|48|u8|@dex
+Pokédex>Machoke|49|u8|@dex
+Pokédex>Machamp|4a|u8|@dex
+Pokédex>Meditite|4b|u8|@dex
+Pokédex>Medicham|4c|u8|@dex
+Pokédex>Electrike|4d|u8|@dex
+Pokédex>Manectric|4e|u8|@dex
+Pokédex>Plusle|4f|u8|@dex
+Pokédex>Minun|50|u8|@dex
+Pokédex>Magnemite|51|u8|@dex
+Pokédex>Magneton|52|u8|@dex
+Pokédex>Voltorb|53|u8|@dex
+Pokédex>Electrode|54|u8|@dex
+Pokédex>Volbeat|55|u8|@dex
+Pokédex>Illumise|56|u8|@dex
+Pokédex>Oddish|57|u8|@dex
+Pokédex>Gloom|58|u8|@dex
+Pokédex>Vileplume|59|u8|@dex
+Pokédex>Bellossom|5a|u8|@dex
+Pokédex>Doduo|5b|u8|@dex
+Pokédex>Dodrio|5c|u8|@dex
+Pokédex>Roselia|5d|u8|@dex
+Pokédex>Gulpin|5e|u8|@dex
+Pokédex>Swalot|5f|u8|@dex
+Pokédex>Carvanha|60|u8|@dex
+Pokédex>Sharpedo|61|u8|@dex
+Pokédex>Wailmer|62|u8|@dex
+Pokédex>Wailord|63|u8|@dex
+Pokédex>Numel|64|u8|@dex
+Pokédex>Camerupt|65|u8|@dex
+Pokédex>Slugma|66|u8|@dex
+Pokédex>Magcargo|67|u8|@dex
+Pokédex>Torkoal|68|u8|@dex
+Pokédex>Grimer|69|u8|@dex
+Pokédex>Muk|6a|u8|@dex
+Pokédex>Koffing|6b|u8|@dex
+Pokédex>Weezing|6c|u8|@dex
+Pokédex>Spoink|6d|u8|@dex
+Pokédex>Grumpig|6e|u8|@dex
+Pokédex>Sandshrew|6f|u8|@dex
+Pokédex>Sandslash|70|u8|@dex
+Pokédex>Spinda|71|u8|@dex
+Pokédex>Skarmory|72|u8|@dex
+Pokédex>Trapinch|73|u8|@dex
+Pokédex>Vibrava|74|u8|@dex
+Pokédex>Flygon|75|u8|@dex
+Pokédex>Cacnea|76|u8|@dex
+Pokédex>Cacturne|77|u8|@dex
+Pokédex>Swablu|78|u8|@dex
+Pokédex>Altaria|79|u8|@dex
+Pokédex>Zangoose|7a|u8|@dex
+Pokédex>Seviper|7b|u8|@dex
+Pokédex>Lunatone|7c|u8|@dex
+Pokédex>Solrock|7d|u8|@dex
+Pokédex>Barboach|7e|u8|@dex
+Pokédex>Whiscash|7f|u8|@dex
+Pokédex>Corphish|80|u8|@dex
+Pokédex>Crawdaunt|81|u8|@dex
+Pokédex>Baltoy|82|u8|@dex
+Pokédex>Claydol|83|u8|@dex
+Pokédex>Lileep|84|u8|@dex
+Pokédex>Cradily|85|u8|@dex
+Pokédex>Anorith|86|u8|@dex
+Pokédex>Armaldo|87|u8|@dex
+Pokédex>Igglybuff|88|u8|@dex
+Pokédex>Jigglypuff|89|u8|@dex
+Pokédex>Wigglytuff|8a|u8|@dex
+Pokédex>Feebas|8b|u8|@dex
+Pokédex>Milotic|8c|u8|@dex
+Pokédex>Castform|8d|u8|@dex
+Pokédex>Staryu|8e|u8|@dex
+Pokédex>Starmie|8f|u8|@dex
+Pokédex>Kecleon|90|u8|@dex
+Pokédex>Shuppet|91|u8|@dex
+Pokédex>Banette|92|u8|@dex
+Pokédex>Duskull|93|u8|@dex
+Pokédex>Dusclops|94|u8|@dex
+Pokédex>Tropius|95|u8|@dex
+Pokédex>Chimecho|96|u8|@dex
+Pokédex>Absol|97|u8|@dex
+Pokédex>Vulpix|98|u8|@dex
+Pokédex>Ninetales|99|u8|@dex
+Pokédex>Pichu|9a|u8|@dex
+Pokédex>Pikachu|9b|u8|@dex
+Pokédex>Raichu|9c|u8|@dex
+Pokédex>Psyduck|9d|u8|@dex
+Pokédex>Golduck|9e|u8|@dex
+Pokédex>Wynaut|9f|u8|@dex
+Pokédex>Wobbuffet|a0|u8|@dex
+Pokédex>Natu|a1|u8|@dex
+Pokédex>Xatu|a2|u8|@dex
+Pokédex>Girafarig|a3|u8|@dex
+Pokédex>Phanpy|a4|u8|@dex
+Pokédex>Donphan|a5|u8|@dex
+Pokédex>Pinsir|a6|u8|@dex
+Pokédex>Heracross|a7|u8|@dex
+Pokédex>Rhyhorn|a8|u8|@dex
+Pokédex>Rhydon|a9|u8|@dex
+Pokédex>Snorunt|aa|u8|@dex
+Pokédex>Glalie|ab|u8|@dex
+Pokédex>Spheal|ac|u8|@dex
+Pokédex>Sealeo|ad|u8|@dex
+Pokédex>Walrein|ae|u8|@dex
+Pokédex>Clamperl|af|u8|@dex
+Pokédex>Huntail|b0|u8|@dex
+Pokédex>Gorebyss|b1|u8|@dex
+Pokédex>Relicanth|b2|u8|@dex
+Pokédex>Corsola|b3|u8|@dex
+Pokédex>Chinchou|b4|u8|@dex
+Pokédex>Lanturn|b5|u8|@dex
+Pokédex>Luvdisc|b6|u8|@dex
+Pokédex>Horsea|b7|u8|@dex
+Pokédex>Seadra|b8|u8|@dex
+Pokédex>Kingdra|b9|u8|@dex
+Pokédex>Bagon|ba|u8|@dex
+Pokédex>Shelgon|bb|u8|@dex
+Pokédex>Salamence|bc|u8|@dex
+Pokédex>Beldum|bd|u8|@dex
+Pokédex>Metang|be|u8|@dex
+Pokédex>Metagross|bf|u8|@dex
+Pokédex>Regirock|c0|u8|@dex
+Pokédex>Regice|c1|u8|@dex
+Pokédex>Registeel|c2|u8|@dex
+Pokédex>Latias|c3|u8|@dex
+Pokédex>Latios|c4|u8|@dex
+Pokédex>Kyogre|c5|u8|@dex
+Pokédex>Groudon|c6|u8|@dex
+Pokédex>Rayquaza|c7|u8|@dex
+Pokédex>Jirachi|c8|u8|@dex
+Pokédex>Chikorita|c9|u8|@dex
+Pokédex>Cyndaquil|ca|u8|@dex
+Pokédex>Totodile|cb|u8|@dex
+Pokédex>Aerodactyl|cc|u8|@dex

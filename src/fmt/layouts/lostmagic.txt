@@ -1,0 +1,10 @@
+@item|0=None|1=Life Bracelet|2=Gale Shoes|3=Demon Horn|4=Wind Shield|5=Hunter Eye|6=Angel Coat|7=Iron Shield|8=Dragon Scale
+#Slot|2a0|3
+%Monsters|e8|6|Monster 1,Monster 2,Monster 3,Monster 4,Monster 5,Monster 6,Monster 7,Monster 8,Monster 9,Monster 10,Monster 11,Monster 12,Monster 13,Monster 14,Monster 15,Monster 16,Monster 17,Monster 18,Monster 19,Monster 20,Monster 21,Monster 22,Monster 23,Monster 24,Monster 25,Monster 26,Monster 27,Monster 28,Monster 29,Monster 30,Monster 31,Monster 32,Monster 33,Monster 34,Monster 35,Monster 36,Monster 37,Monster 38,Monster 39,Monster 40,Monster 41,Monster 42,Monster 43,Monster 44,Monster 45,Monster 46,Monster 47,Monster 48,Monster 49,Monster 50,Monster 51,Monster 52,Monster 53,Monster 54,Monster 55,Monster 56,Monster 57,Monster 58,Monster 59,Monster 60,Monster 61,Monster 62,Monster 63,Monster 64|0
+Level|1|u8|1..50
+Experience|2|u16|0..9999
+%
+%Items>Item|26e|3|10
+Kind|0|u8|@item
+Level|1|u8|0..5
+%
