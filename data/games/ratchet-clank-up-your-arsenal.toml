@@ -1,0 +1,34 @@
+name = "Ratchet & Clank: Up Your Arsenal"
+tab = "Status"
+accent = [200, 60, 60]
+kind = "Ratchet & Clank: Up Your Arsenal save"
+markers = []
+subtitle = "Also sold as Ratchet & Clank 3."
+tiles = [
+    ["Bolts", "/Status/Bolts/Value"],
+]
+
+[[tables]]
+title = "Status"
+path = "/Status"
+cols = [["Value", "/Value"]]
+
+[[tables]]
+title = "Weapons"
+path = "/Weapons"
+cols = [["Owned", "/Owned"], ["Experience", "/Experience"]]
+
+[[tables]]
+title = "Gadgets"
+path = "/Gadgets"
+cols = [["Owned", "/Value"]]
+
+[[tables]]
+title = "Skill points"
+path = "/Skill points"
+cols = [["Owned", "/Value"]]
+
+[[tables]]
+title = "Titanium Bolts"
+path = "/Titanium Bolts"
+cols = [["Owned", "/Value"]]

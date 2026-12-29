@@ -73278,6 +73278,219 @@ Game screen: health, collection points and the hero points of each chapter
 Game screen: level, experience, skill points, skill trees, weapons and skins
 = ゲーム画面：レベル、経験値、スキルポイント、スキルツリー、武器、スキン
 
+The PlayStation 2 save.
+= PlayStation 2 のセーブです。
+
+rksys.dat, as an emulator keeps it.
+= エミュレーターが保存する rksys.dat です。
+
+The .sav file of an emulator or flash cart.
+= エミュレーターまたはフラッシュカートの .sav ファイルです。
+
+Also sold as Ratchet & Clank 2: Locked and Loaded.
+= Ratchet & Clank 2: Locked and Loaded の名前でも発売されました。
+
+Also sold as Ratchet & Clank 3.
+= Ratchet & Clank 3 の名前でも発売されました。
+
+Also sold as Ratchet: Gladiator.
+= Ratchet: Gladiator の名前でも発売されました。
+
+Platinum Bolts
+= プラチナボルト
+
+Titanium Bolts
+= チタンボルト
+
+Dread Points
+= ドレッドポイント
+
+Alpha Mods
+= アルファモッド
+
+Omega Mods
+= オメガモッド
+
+The PlayStation 2 save. A gun's amount is what it is loaded with.
+= PlayStation 2 のセーブです。銃の数は装填されている弾数です。
+
+Chris
+= クリス
+
+Steve
+= スティーブ
+
+Wesker
+= ウェスカー
+
+Smash Points
+= スマッシュポイント
+
+The PlayStation 2 save. Medals unlock characters and modes.
+= PlayStation 2 のセーブです。メダルでキャラクターとモードが解放されます。
+
+Arcade league
+= アーケードリーグ
+
+The PlayStation 2 save. Hidden skaters and the ones you made are listed too.
+= PlayStation 2 のセーブです。隠しスケーターと自作のスケーターも表示されます。
+
+Flip speed
+= フリップ速度
+
+Manual balance
+= マニュアルバランス
+
+<game id> save folder
+= <game id> のセーブフォルダー
+
+RMCE\data\rksys.dat (RMCP or RMCJ for the other regions)
+= RMCE\data\rksys.dat（他の地域は RMCP または RMCJ）
+
+Game screen: coins and Power Crystals
+= ゲーム画面：コインとパワークリスタル
+
+Game screen: for each license the VR and BR ratings, races and battles won and lost, distance, coins, the cups with their ranks, and the characters and vehicles that are unlocked. Opens the emulator's rksys.dat
+= ゲーム画面：ライセンスごとの VR と BR、レースとバトルの勝敗数、走行距離、コイン、カップとランク、解放済みのキャラクターとマシン。エミュレーターの rksys.dat を開きます
+
+Game screen: for each of the three slots lives, coins, score and the Star Coins left to spend
+= ゲーム画面：3 つのスロットそれぞれの残機、コイン、スコア、使えるスターコイン
+
+Game screen: bolts, raritanium, health experience, weapons with their experience, gadgets, ship upgrades, skill points and Platinum Bolts
+= ゲーム画面：ボルト、レアリタニウム、体力の経験値、武器とその経験値、ガジェット、宇宙船の強化、スキルポイント、プラチナボルト
+
+Game screen: bolts, experience, weapons with their experience, gadgets, skill points and Titanium Bolts
+= ゲーム画面：ボルト、経験値、武器とその経験値、ガジェット、スキルポイント、チタンボルト
+
+Game screen: bolts, Dread Points, medals, weapon levels, Alpha and Omega Mods and skill points
+= ゲーム画面：ボルト、ドレッドポイント、メダル、武器レベル、アルファとオメガのモッド、スキルポイント
+
+Game screen: the health of Claire, Chris, Steve and Wesker, what each of them carries and what is in the item box
+= ゲーム画面：クレア、クリス、スティーブ、ウェスカーの体力と所持品、アイテムボックスの中身
+
+Game screen: the smash points left to spend on moves
+= ゲーム画面：技の購入に使えるスマッシュポイント
+
+Game screen: the money earned so far, which unlocks drivers and places, and the ten best scores
+= ゲーム画面：ドライバーや場所の解放につながる獲得金額と、上位 10 件のスコア
+
+Game screen: every profile's medals in the arcade league and the challenges, which unlock characters and modes
+= ゲーム画面：各プロフィールのアーケードリーグとチャレンジのメダル。キャラクターとモードの解放につながります
+
+Game screen: the ten stats of every skater, hidden and made ones included
+= ゲーム画面：隠しキャラと自作を含む全スケーターの 10 種類の能力値
+
+Extra Game
+= エキストラゲーム
+
+Extra Game switches
+= エキストラゲームのスイッチ
+
+Mirror Shards
+= かがみのかけら
+
+Spray paint
+= スプレー
+
+Big chests
+= おおきなたからばこ
+
+Bug Frags
+= バグのかけら
+
+The .gci file of a memory card.
+= メモリーカードの .gci ファイルです。
+
+rp_savedata.dat. Slots 4 to 6 belong to New Super Luigi U.
+= rp_savedata.dat です。スロット 4 から 6 は New Super Luigi U のものです。
+
+wiimj2d.sav, as an emulator keeps it.
+= エミュレーターが保存する wiimj2d.sav です。
+
+Normal exits
+= 通常ゴール
+
+Secret exits
+= 隠しゴール
+
+The Cemu emulator's folder
+= Cemu エミュレーターのフォルダー
+
+SMNE\data\wiimj2d.sav (SMNP or SMNJ for the other regions)
+= SMNE\data\wiimj2d.sav（他の地域は SMNP または SMNJ）
+
+Game screen: vitality, the mirror shards, spray paint, music and big chests of each slot
+= ゲーム画面：スロットごとの体力、かがみのかけら、スプレー、音楽、おおきなたからばこ
+
+Game screen: completion, and the stages and switches of the main game and the Extra Game in each slot
+= ゲーム画面：スロットごとの達成率と、本編とエキストラゲームのステージとスイッチ
+
+Game screen: Zenny and Bug Frags, in Team ProtoMan and Team Colonel
+= ゲーム画面：ゼニーとバグのかけら(チーム オブ ブルース、チーム オブ カーネル)
+
+Game screen: Zenny and Bug Frags, in Cybeast Gregar and Cybeast Falzar
+= ゲーム画面：ゼニーとバグのかけら(電脳獣グレイガ、電脳獣ファルザー)
+
+Game screen: health, missiles, power bombs and energy tanks, the beams, visors, suits and other equipment, the twelve artifacts and hard mode of each slot
+= ゲーム画面：スロットごとのエネルギー、ミサイル、パワーボム、エネルギータンク、ビーム、バイザー、スーツなどの装備、12 個のアーティファクト、ハードモード
+
+Game screen: lives, the stored items and the Star Coins of each slot, those of New Super Luigi U included
+= ゲーム画面：スロットごとの残機、ストックアイテム、スターコイン(New Super Luigi U を含む)
+
+Game screen: score, and the lives, coins and power-up of each player, with the Star Coins and exits of all 77 levels
+= ゲーム画面：スコア、各プレイヤーの残機、コイン、パワーアップ、全 77 コースのスターコインとゴール
+
+The memory card file of an emulator, or one save taken from it.
+= エミュレーターのメモリーカードファイル、またはそこから取り出したセーブです。
+
+Super Powers
+= スーパーパワー
+
+data0000.bin and the files beside it, taken off the console unlocked.
+= data0000.bin と同じ場所のファイルです。本体から復号して取り出したものに対応します。
+
+Precious Gems
+= プレシャスジェム
+
+Dragons freed
+= 助けたドラゴン
+
+Dragon eggs
+= ドラゴンのたまご
+
+Game screen: lives, the super powers and the crystals of each slot
+= ゲーム画面：スロットごとの残機、スーパーパワー、パワーストーン
+
+Game screen: the gems, freed dragons and dragon eggs of every level
+= ゲーム画面：ステージごとの宝石、助けたドラゴン、ドラゴンのたまご
+
+Game screen: Precious Gems and the volumes
+= ゲーム画面：プレシャスジェムと音量
+
+The Vita3K emulator's folder, or the save taken off the console unlocked with VitaShell
+= Vita3K エミュレーターのフォルダー、または VitaShell で本体から復号して取り出したセーブ
+
+Hang time
+= ハングタイム
+
+The PlayStation 2 save with the options and the pros. Hidden skaters are listed too.
+= オプションとプロの入った PlayStation 2 のセーブです。隠しスケーターも一覧に出ます。
+
+Game screen: the nine stats and stat points of every skater, hidden ones included
+= ゲーム画面：隠しキャラを含む全スケーターの 9 つの能力値とステータスポイント
+
+Left to spend
+= 未使用分
+
+Game screen: the level of all nine characters, their experience and what they have left to spend
+= ゲーム画面： 9人のキャラクターのレベル、経験値と未使用の経験値
+
+Game screen: the Force points earned so far
+= ゲーム画面： これまでに獲得したフォースポイント
+
+Game screen: the rank and how much of the game is finished
+= ゲーム画面： ランクとゲームの達成率
+
 <Steam id>.sav from %LOCALAPPDATA%\\Hatred\\Saved\\SaveGames. The survival score and perks. Close the game first.
 = %LOCALAPPDATA%\Hatred\Saved\SaveGames の <Steam id>.sav。サバイバルのスコアとパーク。先にゲームを終了してください。
 
