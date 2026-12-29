@@ -14,4 +14,4 @@ rows = [
 [[tables]]
 title = "Aircraft"
 path = "/Aircraft"
-cols = [["Owned", "/Owned"], ["In the shop", "/In the shop"], ["Weapon 3", "/Weapon 3"], ["Weapon 1", "/Weapon 1"], ["Weapon 2", "/Weapon 2"]]
+cols = [["Owned", "/Owned"], ["In the shop", "/In the shop"], ["Weapon 1", "/Weapon 1"], ["Weapon 2", "/Weapon 2"], ["Weapon 3", "/Weapon 3"]]
