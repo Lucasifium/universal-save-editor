@@ -7,7 +7,7 @@
 use super::{Kind, P};
 use crate::tree::{child, unique_key, Rules, TreeDoc};
 use serde_json::{Map, Value};
-use std::collections::HashMap;
+use std::collections::{HashMap, HashSet};
 use std::sync::Arc;
 
 pub const CLASS: &str = "SaveSlot";
@@ -17,39 +17,40 @@ const RECORDS: &str = "ObjectsRecord";
 const ITEMS: &str = "Items";
 const PLAYER: &str = "/Script/O2.MainCharacterSaveData";
 
-/// What can be changed among the carried things: class, name, the most of it. Quest items, gear
-/// and upgrades are left out.
-const SUPPLIES: &[(&str, &str, i64)] = &[
-    ("Fillable_Zorkin", "Zorkins", 99_999),
-    ("Helidium_Green", "Green helidium", CARRIED),
-    ("Helidium_Red", "Red helidium", CARRIED),
-    ("Helidium_Blue", "Blue helidium", 9_999),
-    ("Helidium_Purple", "Purple helidium", 9_999),
-    ("UseItem_ElueePlant", "Eluee plant", 99),
-    ("UseItem_GandhaPlant", "Gandha plant", 99),
-    ("UseItem_KaPlant", "Ka plant", 99),
-    ("UseItem_FaePlant", "Fae plant", 99),
-    ("ModulePart_BP", "Module parts", 99),
-    ("Common_KrakitEgg_Stockable", "Krakit egg", 99),
-    ("Common_KrakitFireEgg_Stockable", "Krakit fire egg", 99),
-    ("Common_KrakitMembrane_Stockable", "Krakit membrane", 99),
-    ("Sappa_KrakitGland_Stockable", "Krakit gland", 99),
-    ("Common_ZeedogScale_Stockable", "Zeedog scale", 99),
-    ("Common_GamorScale_Stockable", "Gamor scale", 99),
-    ("Bidaa_GamorMeat_Stockable", "Gamor meat", 99),
-    ("Palana_KamenaiTalon_Stockable", "Kamenai talon", 99),
-    ("NakbeeStinger_Stockable", "Nakbee stinger", 99),
-    ("BlueHelidiumFlower_BP", "Blue helidium flower", 99),
-    ("ShiningStone_BP", "Shining stone", 99),
-    ("BirdEgg_BP", "Bird egg", 99),
-    ("FossilizedInsect_BP", "Fossilized insect", 99),
-    ("GoldenMushroom_BP", "Golden mushroom", 99),
-    ("AncientStatuette_BP", "Ancient statuette", 99),
-    ("TalanStatuette_BP", "Talan statuette", 99),
-    ("VentilopeStatuette_BP", "Ventilope statuette", 99),
+/// The carried things that are shown: class and name. Quest items, gear and upgrades are left out.
+const SUPPLIES: &[(&str, &str)] = &[
+    ("Fillable_Zorkin", "Zorkins"),
+    ("Helidium_Green", "Green helidium"),
+    ("Helidium_Red", "Red helidium"),
+    ("Helidium_Blue", "Blue helidium"),
+    ("Helidium_Purple", "Purple helidium"),
+    ("UseItem_ElueePlant", "Eluee plant"),
+    ("UseItem_GandhaPlant", "Gandha plant"),
+    ("UseItem_KaPlant", "Ka plant"),
+    ("UseItem_FaePlant", "Fae plant"),
+    ("ModulePart_BP", "Module parts"),
+    ("Common_KrakitEgg_Stockable", "Krakit egg"),
+    ("Common_KrakitFireEgg_Stockable", "Krakit fire egg"),
+    ("Common_KrakitMembrane_Stockable", "Krakit membrane"),
+    ("Sappa_KrakitGland_Stockable", "Krakit gland"),
+    ("Common_ZeedogScale_Stockable", "Zeedog scale"),
+    ("Common_GamorScale_Stockable", "Gamor scale"),
+    ("Bidaa_GamorMeat_Stockable", "Gamor meat"),
+    ("Palana_KamenaiTalon_Stockable", "Kamenai talon"),
+    ("NakbeeStinger_Stockable", "Nakbee stinger"),
+    ("BlueHelidiumFlower_BP", "Blue helidium flower"),
+    ("ShiningStone_BP", "Shining stone"),
+    ("BirdEgg_BP", "Bird egg"),
+    ("FossilizedInsect_BP", "Fossilized insect"),
+    ("GoldenMushroom_BP", "Golden mushroom"),
+    ("AncientStatuette_BP", "Ancient statuette"),
+    ("TalanStatuette_BP", "Talan statuette"),
+    ("VentilopeStatuette_BP", "Ventilope statuette"),
 ];
-/// Green and red helidium: 200, and 100 more for each of the first two upgrades.
-const CARRIED: i64 = -1;
+/// The bag has a known limit for these two: 200, and 100 more for each of the first two upgrades.
+/// The other counts are only shown.
+const LIMITED: [&str; 2] = ["Green helidium", "Red helidium"];
+/// A module has three levels, counted from 0.
 const BEST_MODULE: i64 = 2;
 
 /// The skills that can be bought. The jetpack, the shield and gliding come with the story.
@@ -169,7 +170,7 @@ fn items(p: &mut P, end: usize, ptr: &str, sizes: &[usize]) -> Result<Value, Str
 /// Lists what is carried, the modules and the skills by name.
 pub(super) fn lift(p: &mut P, props: &mut Map<String, Value>) {
     let Some(records) = props.get(RECORDS).and_then(Value::as_array) else { return };
-    let mut to = HashMap::new();
+    let (mut to, mut fixed) = (HashMap::new(), HashSet::new());
     let (mut supplies, mut modules, mut skills, mut health) = (Map::new(), Map::new(), Map::new(), Map::new());
     for (i, r) in records.iter().enumerate() {
         let Some(data) = r.get(&DATA[1..]).and_then(Value::as_object) else { continue };
@@ -177,10 +178,13 @@ pub(super) fn lift(p: &mut P, props: &mut Map<String, Value>) {
         for (k, item) in data.get(ITEMS).and_then(Value::as_array).into_iter().flatten().enumerate() {
             let at = child(&child(&at, ITEMS), &k.to_string());
             let id = short(item["Class"].as_str().unwrap_or(""));
-            if let Some((_, name, _)) = SUPPLIES.iter().find(|s| s.0 == id) {
+            if let Some((_, name)) = SUPPLIES.iter().find(|s| s.0 == id) {
                 // A second pile of the same thing stays where it is.
                 if !supplies.contains_key(*name) {
                     to.insert(child(&at, "Count"), child("/Supplies", name));
+                    if !LIMITED.contains(name) {
+                        fixed.insert(child("/Supplies", name));
+                    }
                     supplies.insert(name.to_string(), item["Count"].clone());
                 }
             } else if let (Some(name), Some(level)) = (module(id), item.get("level")) {
@@ -207,6 +211,7 @@ pub(super) fn lift(p: &mut P, props: &mut Map<String, Value>) {
         }
     }
     p.moved(&to);
+    p.fixed(&fixed);
     // Shown once: a value that moved is taken out of its record.
     for old in to.keys() {
         if let Some((parent, key)) = old.rsplit_once('/') {
@@ -247,11 +252,10 @@ impl Rules for Steps {
 }
 
 pub(super) fn finish(doc: &mut TreeDoc) {
-    let have = doc.view.get("Supplies").and_then(Value::as_object).cloned().unwrap_or_default();
-    for (name, v) in &have {
-        let Some(&(_, _, most)) = SUPPLIES.iter().find(|s| s.1 == name) else { continue };
-        let most = if most == CARRIED { bag(doc.view.get(RECORDS), name) } else { most };
-        doc.limit(&[child("/Supplies", name)], 0, most.max(v.as_i64().unwrap_or(0)));
+    for name in LIMITED {
+        let at = child("/Supplies", name);
+        let have = doc.view.pointer(&at).and_then(Value::as_i64).unwrap_or(0);
+        doc.limit(&[at], 0, bag(doc.view.get(RECORDS), name).max(have));
     }
     let modules: Vec<String> = doc.view.get("Modules").and_then(Value::as_object).into_iter().flat_map(|m| m.keys()).map(|k| child(&child("/Modules", k), "Level")).collect();
     doc.limit(&modules, 0, BEST_MODULE);

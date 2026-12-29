@@ -31982,9 +31982,6 @@ Salvage Corp.
 Salvatore
 = Salvatore
 
-Sam
-= Sam
-
 Sea Flower
 = Sea Flower
 
@@ -41544,9 +41541,6 @@ Lance
 
 Limit
 = Limit
-
-Matt
-= Matt
 
 Money before this stop
 = Geld vor diesem Halt
@@ -66045,9 +66039,6 @@ A PlayStation save (memory card, .mcs, .psx or .psv). Silver, the level, HP, MP,
 Game screen: silver, the level, HP, MP, stats, equipment and carried items of every character, and the shared bag
 = Spielansicht: Silber, Stufe, HP, MP, Werte, Ausrüstung und getragene Gegenstände aller Charaktere sowie die gemeinsame Tasche
 
-Ashley
-= Ashley
-
 DP
 = DP
 
@@ -73469,41 +73460,14 @@ Statements
 Potions and grenades
 = Tränke und Granaten
 
-Honest
-= Ehrlich
-
-Charitable
-= Gütig
-
-Funny
-= Lustig
-
-Curious
-= Neugierig
-
 PlayerSaveSlot files from %LOCALAPPDATA%\CrashBandicoot4\Saved\SaveGames. Lives and Wumpa Fruit, the skins, and the gems and relics of every level played. Close the game first.
 = PlayerSaveSlot-Dateien aus %LOCALAPPDATA%\CrashBandicoot4\Saved\SaveGames. Leben und Wumpa-Früchte, die Skins sowie die Edelsteine und Relikte jedes gespielten Levels. Schließe zuerst das Spiel.
-
-The .sav files in %LOCALAPPDATA%\O2\Saved\SaveGames. Zorkins and helidium, plants and finds, the level of weapon modules, and skills. Close the game first.
-= Die .sav-Dateien in %LOCALAPPDATA%\O2\Saved\SaveGames. Zorkins und Helidium, Pflanzen und Fundstücke, die Stufe der Waffenmodule und Fähigkeiten. Schließe zuerst das Spiel.
 
 game.sav from steamapps\common\Troubleshooter\Release\bin\saves. The company's money, statements, crafting materials and combat supplies. Close the game first.
 = game.sav aus steamapps\common\Troubleshooter\Release\bin\saves. Geld, Aufzeichnungen, Handwerksmaterialien und Kampfvorräte der Firma. Schließe zuerst das Spiel.
 
-SaveGame files from Documents\My Games\Bates\Saved\SaveGames. The traits of the eight friends and how they feel about each other. Close the game first.
-= SaveGame-Dateien aus Documents\My Games\Bates\Saved\SaveGames. Die Eigenschaften der acht Freunde und wie sie zueinander stehen. Schließe zuerst das Spiel.
-
-Game screen: lives, Wumpa Fruit, the skins, and the gems, relics, tapes and deaths of every level
-= Spielansicht: Leben, Wumpa-Früchte, die Skins sowie Edelsteine, Relikte, Kassetten und Tode jedes Levels
-
-Game screen: zorkins, helidium, plants and finds, weapon module upgrades, skills and health
-= Spielansicht: Zorkins, Helidium, Pflanzen und Fundstücke, Verbesserungen der Waffenmodule, Fähigkeiten und Gesundheit
-
 Game screen: money, statements, crafting materials, potions and grenades
 = Spielansicht: Geld, Aufzeichnungen, Handwerksmaterialien, Tränke und Granaten
-
-Game screen: the traits of the eight friends and how they feel about each other
-= Spielansicht: die Eigenschaften der acht Freunde und wie sie zueinander stehen
 
 40% of the Wumpa Fruit
 = 40% der Wumpa-Früchte
@@ -73514,17 +73478,56 @@ Game screen: the traits of the eight friends and how they feel about each other
 80% of the Wumpa Fruit
 = 80% der Wumpa-Früchte
 
-Mike
-= Mike
+SaveGame files from Documents\My Games\Bates\Saved\SaveGames. The traits of each character, and their relationships to look at. The save numbers the characters and traits instead of naming them. Close the game first.
+= SaveGame-Dateien aus Documents\My Games\Bates\Saved\SaveGames. Die Eigenschaften jeder Figur und ihre Beziehungen zum Ansehen. Der Spielstand nummeriert Figuren und Eigenschaften, statt sie zu benennen. Schließe zuerst das Spiel.
 
-Jessica
-= Jessica
+The .sav files in %LOCALAPPDATA%\O2\Saved\SaveGames. Green and red helidium, the level of weapon modules, skills and health. The other things you carry are shown. Close the game first.
+= Die .sav-Dateien in %LOCALAPPDATA%\O2\Saved\SaveGames. Grünes und rotes Helidium, die Stufe der Waffenmodule, Fähigkeiten und Gesundheit. Was du sonst bei dir trägst, wird angezeigt. Schließe zuerst das Spiel.
 
-Emily
-= Emily
+Game screen: lives, Wumpa Fruit, the skins, and the gems, relics and tapes of every level
+= Spielansicht: Leben, Wumpa-Früchte, die Skins sowie Edelsteine, Relikte und Kassetten jedes Levels
 
-Josh
-= Josh
+Game screen: green and red helidium, weapon module upgrades, skills and health
+= Spielansicht: grünes und rotes Helidium, Verbesserungen der Waffenmodule, Fähigkeiten und Gesundheit
+
+Game screen: the traits of each character, and their relationships to look at
+= Spielansicht: die Eigenschaften jeder Figur und ihre Beziehungen zum Ansehen
+
+Character 7
+= Charakter 7
+
+Character 8
+= Charakter 8
+
+Character 9
+= Charakter 9
+
+Character 10
+= Charakter 10
+
+Trait 3
+= Eigenschaft 3
+
+Trait 4
+= Eigenschaft 4
+
+Trait 5
+= Eigenschaft 5
+
+Trait 6
+= Eigenschaft 6
+
+Ashley
+= Ashley
+
+Chris
+= Chris
+
+Matt
+= Matt
+
+Sam
+= Sam
 
 Game screen: the gold on each tile of your dungeon
 = Spielansicht: das Gold auf jedem Feld deines Dungeons
@@ -74304,9 +74307,6 @@ Omega Mods
 
 The PlayStation 2 save. A gun's amount is what it is loaded with.
 = Der PlayStation-2-Spielstand. Die Anzahl bei einer Waffe ist ihre geladene Munition.
-
-Chris
-= Chris
 
 Steve
 = Steve
