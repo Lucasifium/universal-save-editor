@@ -142,6 +142,8 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [Universal Save Editor by DanCarrillo11 (Red Dead Redemption 2 PC save layout, checksum, structure and script-global locations, item names, compendium flags and adding satchel stacks, ported)](https://github.com/DanCarrillo11/UniversalSaveEditor) | DanCarrillo11 | GPL-3.0 |
 | [rdr3_discoveries by femga (Red Dead Redemption 2 compendium texture, challenge and weapon names, facts only)](https://github.com/femga/rdr3_discoveries) | femga | facts only (no licence) |
 | [RDR Save Crypto (Red Dead Redemption and Red Dead Redemption 2 save keys)](https://github.com/Dxian998/RDR-Save-Crypto) | Dxian998 | MIT |
+| [sonic-frontiers-devtools (names of the Sonic Frontiers save fields, facts only, no code)](https://github.com/angryzor/sonic-frontiers-devtools) | angryzor | facts only (file layout), credited |
+| [apollo-patches (order of the fighters in the Scott Pilgrim vs. The World save, facts only)](https://github.com/bucanero/apollo-patches) | bucanero and the code authors it credits | facts only (file layout), credited |
 | [apollo-patches (Red Dead Redemption money, honor and fame positions; inFAMOUS experience points)](https://github.com/bucanero/apollo-patches) | bucanero and contributors | GPL-3.0 |
 | [CodeX.Games.RDR1 (Red Dead Redemption item names, used to recognise item hashes)](https://github.com/Foxxyyy/CodeX.Games.RDR1) | Foxxyyy | facts only (names), credited |
 | [NVForever save notes (Fallout 3 / New Vegas `.fos` layout; facts only, no code)](https://github.com/LootJunkieAzza/NVForever) | LootJunkieAzza | facts only (file layouts, ids and names), credited |
