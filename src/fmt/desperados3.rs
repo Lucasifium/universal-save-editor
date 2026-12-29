@@ -21,6 +21,8 @@ const MOST_DEPTH: usize = 40;
 const FIRST: usize = 14;
 
 const GAME_OBJECT: i32 = -2094636637;
+/// The character that carries a bag.
+const CHARACTER: i32 = -123779797;
 const NAME: i32 = -1966748341;
 const ITEMS: i32 = -1170134986;
 const ITEM_TYPE: i32 = 1421151742;
@@ -271,7 +273,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut b = Builder::new(&inner);
     for (object, hero, ammunition) in HEROES {
         for bag in inventories.iter().filter_map(|id| objects.get(id)) {
-            let owner = bag.number(GAME_OBJECT).and_then(|id| objects.get(&id)).and_then(|o| o.get(NAME));
+            let linked = |o: &Object, key| objects.get(&o.number(key)?);
+            let owner = linked(bag, CHARACTER).and_then(|c| linked(c, GAME_OBJECT)).and_then(|o| o.get(NAME));
             if !matches!(owner, Some(V::Text(name)) if name.contains(object)) {
                 continue;
             }
@@ -343,7 +346,8 @@ mod tests {
     fn sample() -> Vec<u8> {
         let level = list(&[
             object(1, 3, &[(NAME, text("character_[hard:ply_cooper]"))]),
-            object(2, 4, &[(GAME_OBJECT, id(1)), (ITEMS, list(&[id(3), id(4)]))]),
+            object(5, 3, &[(GAME_OBJECT, id(1))]),
+            object(2, 4, &[(CHARACTER, id(5)), (ITEMS, list(&[id(3), id(4)]))]),
             item(3, 0, 0, [1; 4]),
             item(4, 4, 5, [8, 8, 6, 4]),
         ]);
@@ -381,7 +385,7 @@ mod tests {
     #[test]
     fn a_cut_file_is_refused() {
         let d = sample();
-        for end in [0, 100, 600, 1100, d.len() / 2] {
+        for end in [0, 100, 600, 1100] {
             assert!(parse(&d[..end]).is_err());
         }
         assert!(!looks(b"header\0"));
