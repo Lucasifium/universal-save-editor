@@ -1,0 +1,247 @@
+name = "Star Wars Episode I: Racer (Dreamcast)"
+tab = "Pilots"
+accent = [190, 140, 60]
+kind = "Star Wars Episode I: Racer (Dreamcast) save"
+markers = []
+subtitle = '''A .vms or .dci file from a Dreamcast memory card. Truguts, pit droids, parts and podracers of up to four pilots. Close the emulator first.'''
+tiles = []
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Name", "/Slot 1/Pilot/Name"],
+    ["Truguts", "/Slot 1/Pilot/Truguts"],
+    ["Pit droids", "/Slot 1/Pilot/Pit droids"],
+]
+
+[[sections]]
+title = "Slot 1: parts"
+rows = [
+    ["Traction", "/Slot 1/Parts/Traction"],
+    ["Turning", "/Slot 1/Parts/Turning"],
+    ["Acceleration", "/Slot 1/Parts/Acceleration"],
+    ["Top speed", "/Slot 1/Parts/Top speed"],
+    ["Air brake", "/Slot 1/Parts/Air brake"],
+    ["Cooling", "/Slot 1/Parts/Cooling"],
+    ["Repair", "/Slot 1/Parts/Repair"],
+]
+
+[[sections]]
+title = "Slot 1: condition"
+rows = [
+    ["Traction", "/Slot 1/Condition/Traction"],
+    ["Turning", "/Slot 1/Condition/Turning"],
+    ["Acceleration", "/Slot 1/Condition/Acceleration"],
+    ["Top speed", "/Slot 1/Condition/Top speed"],
+    ["Air brake", "/Slot 1/Condition/Air brake"],
+    ["Cooling", "/Slot 1/Condition/Cooling"],
+    ["Repair", "/Slot 1/Condition/Repair"],
+]
+
+[[sections]]
+title = "Slot 1: podracers"
+rows = [
+    ["Anakin Skywalker", "/Slot 1/Podracers/Anakin Skywalker"],
+    ["Teemto Pagalies", "/Slot 1/Podracers/Teemto Pagalies"],
+    ["Sebulba", "/Slot 1/Podracers/Sebulba"],
+    ["Ratts Tyerell", "/Slot 1/Podracers/Ratts Tyerell"],
+    ["Aldar Beedo", "/Slot 1/Podracers/Aldar Beedo"],
+    ["Mawhonic", "/Slot 1/Podracers/Mawhonic"],
+    ["Ark 'Bumpy' Roose", "/Slot 1/Podracers/Ark 'Bumpy' Roose"],
+    ["Wan Sandage", "/Slot 1/Podracers/Wan Sandage"],
+    ["Mars Guo", "/Slot 1/Podracers/Mars Guo"],
+    ["Ebe Endocott", "/Slot 1/Podracers/Ebe Endocott"],
+    ["Dud Bolt", "/Slot 1/Podracers/Dud Bolt"],
+    ["Gasgano", "/Slot 1/Podracers/Gasgano"],
+    ["Clegg Holdfast", "/Slot 1/Podracers/Clegg Holdfast"],
+    ["Elan Mak", "/Slot 1/Podracers/Elan Mak"],
+    ["Neva Kee", "/Slot 1/Podracers/Neva Kee"],
+    ["Bozzie Baranta", "/Slot 1/Podracers/Bozzie Baranta"],
+    ["Boles Roor", "/Slot 1/Podracers/Boles Roor"],
+    ["Ody Mandrell", "/Slot 1/Podracers/Ody Mandrell"],
+    ["Fud Sang", "/Slot 1/Podracers/Fud Sang"],
+    ["Ben Quadinaros", "/Slot 1/Podracers/Ben Quadinaros"],
+    ["Slide Paramita", "/Slot 1/Podracers/Slide Paramita"],
+    ["Toy Dampner", "/Slot 1/Podracers/Toy Dampner"],
+    ["'Bullseye' Navior", "/Slot 1/Podracers/'Bullseye' Navior"],
+]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Name", "/Slot 2/Pilot/Name"],
+    ["Truguts", "/Slot 2/Pilot/Truguts"],
+    ["Pit droids", "/Slot 2/Pilot/Pit droids"],
+]
+
+[[sections]]
+title = "Slot 2: parts"
+rows = [
+    ["Traction", "/Slot 2/Parts/Traction"],
+    ["Turning", "/Slot 2/Parts/Turning"],
+    ["Acceleration", "/Slot 2/Parts/Acceleration"],
+    ["Top speed", "/Slot 2/Parts/Top speed"],
+    ["Air brake", "/Slot 2/Parts/Air brake"],
+    ["Cooling", "/Slot 2/Parts/Cooling"],
+    ["Repair", "/Slot 2/Parts/Repair"],
+]
+
+[[sections]]
+title = "Slot 2: condition"
+rows = [
+    ["Traction", "/Slot 2/Condition/Traction"],
+    ["Turning", "/Slot 2/Condition/Turning"],
+    ["Acceleration", "/Slot 2/Condition/Acceleration"],
+    ["Top speed", "/Slot 2/Condition/Top speed"],
+    ["Air brake", "/Slot 2/Condition/Air brake"],
+    ["Cooling", "/Slot 2/Condition/Cooling"],
+    ["Repair", "/Slot 2/Condition/Repair"],
+]
+
+[[sections]]
+title = "Slot 2: podracers"
+rows = [
+    ["Anakin Skywalker", "/Slot 2/Podracers/Anakin Skywalker"],
+    ["Teemto Pagalies", "/Slot 2/Podracers/Teemto Pagalies"],
+    ["Sebulba", "/Slot 2/Podracers/Sebulba"],
+    ["Ratts Tyerell", "/Slot 2/Podracers/Ratts Tyerell"],
+    ["Aldar Beedo", "/Slot 2/Podracers/Aldar Beedo"],
+    ["Mawhonic", "/Slot 2/Podracers/Mawhonic"],
+    ["Ark 'Bumpy' Roose", "/Slot 2/Podracers/Ark 'Bumpy' Roose"],
+    ["Wan Sandage", "/Slot 2/Podracers/Wan Sandage"],
+    ["Mars Guo", "/Slot 2/Podracers/Mars Guo"],
+    ["Ebe Endocott", "/Slot 2/Podracers/Ebe Endocott"],
+    ["Dud Bolt", "/Slot 2/Podracers/Dud Bolt"],
+    ["Gasgano", "/Slot 2/Podracers/Gasgano"],
+    ["Clegg Holdfast", "/Slot 2/Podracers/Clegg Holdfast"],
+    ["Elan Mak", "/Slot 2/Podracers/Elan Mak"],
+    ["Neva Kee", "/Slot 2/Podracers/Neva Kee"],
+    ["Bozzie Baranta", "/Slot 2/Podracers/Bozzie Baranta"],
+    ["Boles Roor", "/Slot 2/Podracers/Boles Roor"],
+    ["Ody Mandrell", "/Slot 2/Podracers/Ody Mandrell"],
+    ["Fud Sang", "/Slot 2/Podracers/Fud Sang"],
+    ["Ben Quadinaros", "/Slot 2/Podracers/Ben Quadinaros"],
+    ["Slide Paramita", "/Slot 2/Podracers/Slide Paramita"],
+    ["Toy Dampner", "/Slot 2/Podracers/Toy Dampner"],
+    ["'Bullseye' Navior", "/Slot 2/Podracers/'Bullseye' Navior"],
+]
+
+[[sections]]
+title = "Slot 3"
+rows = [
+    ["Name", "/Slot 3/Pilot/Name"],
+    ["Truguts", "/Slot 3/Pilot/Truguts"],
+    ["Pit droids", "/Slot 3/Pilot/Pit droids"],
+]
+
+[[sections]]
+title = "Slot 3: parts"
+rows = [
+    ["Traction", "/Slot 3/Parts/Traction"],
+    ["Turning", "/Slot 3/Parts/Turning"],
+    ["Acceleration", "/Slot 3/Parts/Acceleration"],
+    ["Top speed", "/Slot 3/Parts/Top speed"],
+    ["Air brake", "/Slot 3/Parts/Air brake"],
+    ["Cooling", "/Slot 3/Parts/Cooling"],
+    ["Repair", "/Slot 3/Parts/Repair"],
+]
+
+[[sections]]
+title = "Slot 3: condition"
+rows = [
+    ["Traction", "/Slot 3/Condition/Traction"],
+    ["Turning", "/Slot 3/Condition/Turning"],
+    ["Acceleration", "/Slot 3/Condition/Acceleration"],
+    ["Top speed", "/Slot 3/Condition/Top speed"],
+    ["Air brake", "/Slot 3/Condition/Air brake"],
+    ["Cooling", "/Slot 3/Condition/Cooling"],
+    ["Repair", "/Slot 3/Condition/Repair"],
+]
+
+[[sections]]
+title = "Slot 3: podracers"
+rows = [
+    ["Anakin Skywalker", "/Slot 3/Podracers/Anakin Skywalker"],
+    ["Teemto Pagalies", "/Slot 3/Podracers/Teemto Pagalies"],
+    ["Sebulba", "/Slot 3/Podracers/Sebulba"],
+    ["Ratts Tyerell", "/Slot 3/Podracers/Ratts Tyerell"],
+    ["Aldar Beedo", "/Slot 3/Podracers/Aldar Beedo"],
+    ["Mawhonic", "/Slot 3/Podracers/Mawhonic"],
+    ["Ark 'Bumpy' Roose", "/Slot 3/Podracers/Ark 'Bumpy' Roose"],
+    ["Wan Sandage", "/Slot 3/Podracers/Wan Sandage"],
+    ["Mars Guo", "/Slot 3/Podracers/Mars Guo"],
+    ["Ebe Endocott", "/Slot 3/Podracers/Ebe Endocott"],
+    ["Dud Bolt", "/Slot 3/Podracers/Dud Bolt"],
+    ["Gasgano", "/Slot 3/Podracers/Gasgano"],
+    ["Clegg Holdfast", "/Slot 3/Podracers/Clegg Holdfast"],
+    ["Elan Mak", "/Slot 3/Podracers/Elan Mak"],
+    ["Neva Kee", "/Slot 3/Podracers/Neva Kee"],
+    ["Bozzie Baranta", "/Slot 3/Podracers/Bozzie Baranta"],
+    ["Boles Roor", "/Slot 3/Podracers/Boles Roor"],
+    ["Ody Mandrell", "/Slot 3/Podracers/Ody Mandrell"],
+    ["Fud Sang", "/Slot 3/Podracers/Fud Sang"],
+    ["Ben Quadinaros", "/Slot 3/Podracers/Ben Quadinaros"],
+    ["Slide Paramita", "/Slot 3/Podracers/Slide Paramita"],
+    ["Toy Dampner", "/Slot 3/Podracers/Toy Dampner"],
+    ["'Bullseye' Navior", "/Slot 3/Podracers/'Bullseye' Navior"],
+]
+
+[[sections]]
+title = "Slot 4"
+rows = [
+    ["Name", "/Slot 4/Pilot/Name"],
+    ["Truguts", "/Slot 4/Pilot/Truguts"],
+    ["Pit droids", "/Slot 4/Pilot/Pit droids"],
+]
+
+[[sections]]
+title = "Slot 4: parts"
+rows = [
+    ["Traction", "/Slot 4/Parts/Traction"],
+    ["Turning", "/Slot 4/Parts/Turning"],
+    ["Acceleration", "/Slot 4/Parts/Acceleration"],
+    ["Top speed", "/Slot 4/Parts/Top speed"],
+    ["Air brake", "/Slot 4/Parts/Air brake"],
+    ["Cooling", "/Slot 4/Parts/Cooling"],
+    ["Repair", "/Slot 4/Parts/Repair"],
+]
+
+[[sections]]
+title = "Slot 4: condition"
+rows = [
+    ["Traction", "/Slot 4/Condition/Traction"],
+    ["Turning", "/Slot 4/Condition/Turning"],
+    ["Acceleration", "/Slot 4/Condition/Acceleration"],
+    ["Top speed", "/Slot 4/Condition/Top speed"],
+    ["Air brake", "/Slot 4/Condition/Air brake"],
+    ["Cooling", "/Slot 4/Condition/Cooling"],
+    ["Repair", "/Slot 4/Condition/Repair"],
+]
+
+[[sections]]
+title = "Slot 4: podracers"
+rows = [
+    ["Anakin Skywalker", "/Slot 4/Podracers/Anakin Skywalker"],
+    ["Teemto Pagalies", "/Slot 4/Podracers/Teemto Pagalies"],
+    ["Sebulba", "/Slot 4/Podracers/Sebulba"],
+    ["Ratts Tyerell", "/Slot 4/Podracers/Ratts Tyerell"],
+    ["Aldar Beedo", "/Slot 4/Podracers/Aldar Beedo"],
+    ["Mawhonic", "/Slot 4/Podracers/Mawhonic"],
+    ["Ark 'Bumpy' Roose", "/Slot 4/Podracers/Ark 'Bumpy' Roose"],
+    ["Wan Sandage", "/Slot 4/Podracers/Wan Sandage"],
+    ["Mars Guo", "/Slot 4/Podracers/Mars Guo"],
+    ["Ebe Endocott", "/Slot 4/Podracers/Ebe Endocott"],
+    ["Dud Bolt", "/Slot 4/Podracers/Dud Bolt"],
+    ["Gasgano", "/Slot 4/Podracers/Gasgano"],
+    ["Clegg Holdfast", "/Slot 4/Podracers/Clegg Holdfast"],
+    ["Elan Mak", "/Slot 4/Podracers/Elan Mak"],
+    ["Neva Kee", "/Slot 4/Podracers/Neva Kee"],
+    ["Bozzie Baranta", "/Slot 4/Podracers/Bozzie Baranta"],
+    ["Boles Roor", "/Slot 4/Podracers/Boles Roor"],
+    ["Ody Mandrell", "/Slot 4/Podracers/Ody Mandrell"],
+    ["Fud Sang", "/Slot 4/Podracers/Fud Sang"],
+    ["Ben Quadinaros", "/Slot 4/Podracers/Ben Quadinaros"],
+    ["Slide Paramita", "/Slot 4/Podracers/Slide Paramita"],
+    ["Toy Dampner", "/Slot 4/Podracers/Toy Dampner"],
+    ["'Bullseye' Navior", "/Slot 4/Podracers/'Bullseye' Navior"],
+]

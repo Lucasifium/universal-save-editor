@@ -81,7 +81,7 @@ fn search_name(name: &str) -> String {
         "Final Fantasy III" => "Final Fantasy III 3D Remake".into(),
         "Final Fantasy" | "Final Fantasy VI" | "Final Fantasy VII" | "Final Fantasy IX" | "Chrono Trigger" | "Legend of Mana" if name.contains("PlayStation") => format!("{n} PlayStation"),
         "Devil May Cry 3" | "Mega Man X8" | "God of War" | "Resident Evil 2" | "Resident Evil 4" | "Tomb Raider II" | "Silent Hill 2" | "Grand Theft Auto III" | "Grand Theft Auto: Vice City" if name.contains("PlayStation") => format!("{n} PlayStation"),
-        "Grand Theft Auto 2" | "Tokyo Xtreme Racer" | "Tomb Raider Chronicles" | "Tony Hawk's Pro Skater 2" if name.contains("Dreamcast") => format!("{n} Dreamcast"),
+        "Grand Theft Auto 2" | "Star Wars Episode I: Racer" | "Tokyo Xtreme Racer" | "Tomb Raider Chronicles" | "Tony Hawk's Pro Skater 2" if name.contains("Dreamcast") => format!("{n} Dreamcast"),
         "Sushi Striker: The Way of Sushido" if name.contains("Switch") => format!("{n} Switch"),
         "Omikron: The Nomad Soul" if name.contains("Dreamcast") => format!("{n} Dreamcast"),
         "One Piece: Pirate Warriors 4" if name.contains("Switch") => format!("{n} Switch"),

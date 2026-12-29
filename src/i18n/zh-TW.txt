@@ -79726,6 +79726,195 @@ The save folder on a PlayStation 2 card. Upgrades of the pilot and the three rob
 The save folder on a PlayStation 2 card. The energy of Jen's four demon forms. Close the emulator first.
 = PlayStation 2 記憶卡上的存檔資料夾。可編輯 Jen 四種惡魔形態的能量。請先關閉模擬器。
 
+A .vms or .dci file from a Dreamcast memory card. The party's money. Close the emulator first.
+= Dreamcast 記憶卡的 .vms 或 .dci 檔案。可編輯隊伍的金錢。請先關閉模擬器。
+
+A .vms or .dci file from a Dreamcast memory card. Your driver's money. Close the emulator first.
+= Dreamcast 記憶卡的 .vms 或 .dci 檔案。可編輯車手的金錢。請先關閉模擬器。
+
+A .vms or .dci file from a Dreamcast memory card. The funds of your army. Close the emulator first.
+= Dreamcast 記憶卡的 .vms 或 .dci 檔案。可編輯部隊的資金。請先關閉模擬器。
+
+A .vms or .dci file from a Dreamcast memory card. HP, EP, EVP and the six nutrients of your creature. Close the emulator first.
+= Dreamcast 記憶卡的 .vms 或 .dci 檔案。可編輯生物的 HP、EP、EVP 和六種營養素。請先關閉模擬器。
+
+A .vms or .dci file from a Dreamcast memory card. Truguts, pit droids, parts and podracers of up to four pilots. Close the emulator first.
+= Dreamcast 記憶卡的 .vms 或 .dci 檔案。可編輯最多四名車手的特魯古特、維修機器人、零件和飛梭賽車。請先關閉模擬器。
+
+Game screen: Truguts, pit droids, parts and podracers of up to four pilots
+= 遊戲畫面：最多四名車手的特魯古特、維修機器人、零件和飛梭賽車
+
+Game screen: your driver's money
+= 遊戲畫面：車手的金錢
+
+Game screen: funds
+= 遊戲畫面：資金
+
+Game screen: your team's cash
+= 遊戲畫面：隊伍的資金
+
+Game screen: the gems of each file
+= 遊戲畫面：每個存檔的寶石
+
+Game screen: money, lives and stats of every fighter
+= 遊戲畫面：每名角色的金錢、生命數和屬性
+
+Game screen: your creature's HP, EP, EVP and nutrients
+= 遊戲畫面：生物的 HP、EP、EVP 和營養素
+
+Game screen: the rank and score of every stage, SOS missions and languages
+= 遊戲畫面：每個關卡的等級和分數、SOS 任務和語言
+
+Game screen: rings, levels, skill points, seeds, coins and skills of Sonic, Amy, Knuckles and Tails
+= 遊戲畫面：索尼克、艾咪、納克魯斯和塔爾斯的金環、等級、技能點、種子、硬幣和技能
+
+gamedata.sav from %APPDATA%\\SEGA\\SonicFrontiers\\steam\\<Steam id>. Rings, levels, skill points, seeds, coins and skills, also for Amy, Knuckles and Tails in the Final Horizon story. A save from the Switch opens too. Close the game first.
+= %APPDATA%\SEGA\SonicFrontiers\steam\<Steam ID> 中的 gamedata.sav。可編輯金環、等級、技能點、種子、硬幣和技能，也包括 Final Horizon 故事中的艾咪、納克魯斯和塔爾斯。也能開啟 Switch 存檔。請先關閉遊戲。
+
+save<n>.sav from %APPDATA%\\Wayforward\\ShantaeSiren. The gems of each file. A save from the Switch opens too. Close the game first.
+= %APPDATA%\Wayforward\ShantaeSiren 中的 save<n>.sav。可編輯每個存檔的寶石。也能開啟 Switch 存檔。請先關閉遊戲。
+
+savedata.xml from <game folder>\\savedata\\<Steam account number>. The rank and score of every stage, SOS missions and languages. Close the game first.
+= <遊戲資料夾>\savedata\<Steam 帳號編號> 中的 savedata.xml。可編輯每個關卡的等級和分數、SOS 任務和語言。請先關閉遊戲。
+
+savegame_file00.dat, or another numbered file, from a Switch save. Money, lives and stats of every fighter. The last three go by number. Close the game first.
+= Switch 存檔中的 savegame_file00.dat 或其他編號的檔案。可編輯每名角色的金錢、生命數和屬性。最後三名以編號顯示。請先關閉遊戲。
+
+player.dat from the game's save folder on a PlayStation 2 memory card. Your team's cash. Close the emulator first.
+= PlayStation 2 記憶卡上遊戲存檔資料夾中的 player.dat。可編輯隊伍的資金。請先關閉模擬器。
+
+player.dat in the game's save folder on a PlayStation 2 card
+= PlayStation 2 記憶卡上遊戲存檔資料夾中的 player.dat
+
+savegame_file00.dat (title id 0100394011C30000)
+= savegame_file00.dat (標題 ID 0100394011C30000)
+
+Nutrients
+= 營養素
+
+Calcium
+= 鈣
+
+SOS missions cleared
+= 已完成的 SOS 任務
+
+Languages
+= 語言
+
+Stage records
+= 關卡記錄
+
+Ring count
+= 金環數量
+
+Ring level
+= 金環等級
+
+Red Seeds of Power
+= 力量紅種子
+
+Blue Seeds of Defense
+= 防禦藍種子
+
+Purple Coins
+= 紫色硬幣
+
+Treasure Tokens
+= 寶藏代幣
+
+Gold Cards
+= 金卡
+
+EVP
+= EVP
+
+HC
+= HC
+
+NBIO
+= NBIO
+
+Scott
+= Scott
+
+Kim
+= Kim
+
+Stephen Stills
+= Stephen Stills
+
+Ramona
+= Ramona
+
+Cyloop
+= Cyloop
+
+Quick Cyloop
+= Quick Cyloop
+
+Recovery Smash
+= Recovery Smash
+
+Air Trick
+= Air Trick
+
+Sonic Boom
+= Sonic Boom
+
+Loop Kick
+= Loop Kick
+
+Spin Slash
+= Spin Slash
+
+Stomp Attack
+= Stomp Attack
+
+Homing Shot
+= Homing Shot
+
+Cross Slash
+= Cross Slash
+
+Auto Combo
+= Auto Combo
+
+Slot 1: parts
+= 存檔位 1：零件
+
+Slot 1: condition
+= 存檔位 1：狀況
+
+Slot 1: podracers
+= 存檔位 1：飛梭賽車
+
+Slot 2: parts
+= 存檔位 2：零件
+
+Slot 2: condition
+= 存檔位 2：狀況
+
+Slot 2: podracers
+= 存檔位 2：飛梭賽車
+
+Slot 3: parts
+= 存檔位 3：零件
+
+Slot 3: condition
+= 存檔位 3：狀況
+
+Slot 3: podracers
+= 存檔位 3：飛梭賽車
+
+Slot 4: parts
+= 存檔位 4：零件
+
+Slot 4: condition
+= 存檔位 4：狀況
+
+Slot 4: podracers
+= 存檔位 4：飛梭賽車
+
 Game screen: the Pokédex and the high scores of both tables
 = 遊戲畫面：寶可夢圖鑑和兩張球檯的最高分
 

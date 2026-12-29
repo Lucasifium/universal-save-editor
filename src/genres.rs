@@ -2,6 +2,16 @@
 
 /// (game name as in `games::GAMES`, genre key from `site::GENRES`).
 pub const GAME_GENRES: &[(&str, &str)] = &[
+    ("Sonic Frontiers", "action"),
+    ("Sonic Forces", "action"),
+    ("Shantae and the Seven Sirens", "action"),
+    ("Scott Pilgrim vs. The World: The Game (Switch)", "action"),
+    ("Robot Wars: Arenas of Destruction (PlayStation 2)", "action"),
+    ("Seventh Cross: Evolution (Dreamcast)", "rpg"),
+    ("Speed Devils (Dreamcast)", "simulation"),
+    ("Super Robot Wars Alpha (Dreamcast)", "strategy"),
+    ("Rhapsody of Zephyr (Dreamcast)", "rpg"),
+    ("Star Wars Episode I: Racer (Dreamcast)", "simulation"),
     ("Mario Party 5 (GameCube)", "action"),
     ("Mario Party 4 (GameCube)", "action"),
     ("Rhythm Tengoku (GBA, emulator saves)", "action"),

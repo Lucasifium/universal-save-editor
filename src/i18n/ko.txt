@@ -79695,6 +79695,195 @@ The save folder on a PlayStation 2 card. Upgrades of the pilot and the three rob
 The save folder on a PlayStation 2 card. The energy of Jen's four demon forms. Close the emulator first.
 = PlayStation 2 메모리 카드의 저장 폴더. 젠의 네 가지 악마 형태의 에너지를 편집합니다. 먼저 에뮬레이터를 종료하십시오.
 
+A .vms or .dci file from a Dreamcast memory card. The party's money. Close the emulator first.
+= 드림캐스트 메모리 카드의 .vms 또는 .dci 파일. 파티의 돈을 편집합니다. 먼저 에뮬레이터를 종료하십시오.
+
+A .vms or .dci file from a Dreamcast memory card. Your driver's money. Close the emulator first.
+= 드림캐스트 메모리 카드의 .vms 또는 .dci 파일. 드라이버의 돈을 편집합니다. 먼저 에뮬레이터를 종료하십시오.
+
+A .vms or .dci file from a Dreamcast memory card. The funds of your army. Close the emulator first.
+= 드림캐스트 메모리 카드의 .vms 또는 .dci 파일. 부대의 자금을 편집합니다. 먼저 에뮬레이터를 종료하십시오.
+
+A .vms or .dci file from a Dreamcast memory card. HP, EP, EVP and the six nutrients of your creature. Close the emulator first.
+= 드림캐스트 메모리 카드의 .vms 또는 .dci 파일. 생물의 HP, EP, EVP와 여섯 가지 영양소를 편집합니다. 먼저 에뮬레이터를 종료하십시오.
+
+A .vms or .dci file from a Dreamcast memory card. Truguts, pit droids, parts and podracers of up to four pilots. Close the emulator first.
+= 드림캐스트 메모리 카드의 .vms 또는 .dci 파일. 최대 네 명의 파일럿의 트루구트, 피트 드로이드, 부품, 포드레이서를 편집합니다. 먼저 에뮬레이터를 종료하십시오.
+
+Game screen: Truguts, pit droids, parts and podracers of up to four pilots
+= 게임 화면: 최대 네 명의 파일럿의 트루구트, 피트 드로이드, 부품, 포드레이서
+
+Game screen: your driver's money
+= 게임 화면: 드라이버의 돈
+
+Game screen: funds
+= 게임 화면: 자금
+
+Game screen: your team's cash
+= 게임 화면: 팀의 돈
+
+Game screen: the gems of each file
+= 게임 화면: 각 파일의 보석
+
+Game screen: money, lives and stats of every fighter
+= 게임 화면: 각 캐릭터의 돈, 목숨, 능력치
+
+Game screen: your creature's HP, EP, EVP and nutrients
+= 게임 화면: 생물의 HP, EP, EVP, 영양소
+
+Game screen: the rank and score of every stage, SOS missions and languages
+= 게임 화면: 각 스테이지의 랭크와 점수, SOS 미션, 언어
+
+Game screen: rings, levels, skill points, seeds, coins and skills of Sonic, Amy, Knuckles and Tails
+= 게임 화면: 소닉, 에이미, 너클즈, 테일즈의 링, 레벨, 스킬 포인트, 씨앗, 코인, 스킬
+
+gamedata.sav from %APPDATA%\\SEGA\\SonicFrontiers\\steam\\<Steam id>. Rings, levels, skill points, seeds, coins and skills, also for Amy, Knuckles and Tails in the Final Horizon story. A save from the Switch opens too. Close the game first.
+= %APPDATA%\SEGA\SonicFrontiers\steam\<Steam ID>의 gamedata.sav. 링, 레벨, 스킬 포인트, 씨앗, 코인, 스킬을 편집하며 Final Horizon 스토리의 에이미, 너클즈, 테일즈도 편집합니다. Switch 세이브도 열립니다. 먼저 게임을 종료하세요.
+
+save<n>.sav from %APPDATA%\\Wayforward\\ShantaeSiren. The gems of each file. A save from the Switch opens too. Close the game first.
+= %APPDATA%\Wayforward\ShantaeSiren의 save<n>.sav. 각 파일의 보석을 편집합니다. Switch 세이브도 열립니다. 먼저 게임을 종료하세요.
+
+savedata.xml from <game folder>\\savedata\\<Steam account number>. The rank and score of every stage, SOS missions and languages. Close the game first.
+= <게임 폴더>\savedata\<Steam 계정 번호>의 savedata.xml. 각 스테이지의 랭크와 점수, SOS 미션, 언어를 편집합니다. 먼저 게임을 종료하세요.
+
+savegame_file00.dat, or another numbered file, from a Switch save. Money, lives and stats of every fighter. The last three go by number. Close the game first.
+= Switch 세이브의 savegame_file00.dat 또는 다른 번호의 파일. 각 캐릭터의 돈, 목숨, 능력치를 편집합니다. 마지막 세 명은 번호로 표시됩니다. 먼저 게임을 종료하세요.
+
+player.dat from the game's save folder on a PlayStation 2 memory card. Your team's cash. Close the emulator first.
+= PlayStation 2 메모리 카드의 게임 저장 폴더에 있는 player.dat. 팀의 돈을 편집합니다. 먼저 에뮬레이터를 종료하십시오.
+
+player.dat in the game's save folder on a PlayStation 2 card
+= PlayStation 2 메모리 카드의 게임 저장 폴더에 있는 player.dat
+
+savegame_file00.dat (title id 0100394011C30000)
+= savegame_file00.dat (타이틀 ID 0100394011C30000)
+
+Nutrients
+= 영양소
+
+Calcium
+= 칼슘
+
+SOS missions cleared
+= 클리어한 SOS 미션
+
+Languages
+= 언어
+
+Stage records
+= 스테이지 기록
+
+Ring count
+= 링 개수
+
+Ring level
+= 링 레벨
+
+Red Seeds of Power
+= 힘의 붉은 씨앗
+
+Blue Seeds of Defense
+= 방어의 푸른 씨앗
+
+Purple Coins
+= 보라색 코인
+
+Treasure Tokens
+= 보물 토큰
+
+Gold Cards
+= 골드 카드
+
+EVP
+= EVP
+
+HC
+= HC
+
+NBIO
+= NBIO
+
+Scott
+= 스콧
+
+Kim
+= 킴
+
+Stephen Stills
+= 스티븐 스틸스
+
+Ramona
+= 라모나
+
+Cyloop
+= Cyloop
+
+Quick Cyloop
+= Quick Cyloop
+
+Recovery Smash
+= Recovery Smash
+
+Air Trick
+= Air Trick
+
+Sonic Boom
+= Sonic Boom
+
+Loop Kick
+= Loop Kick
+
+Spin Slash
+= Spin Slash
+
+Stomp Attack
+= Stomp Attack
+
+Homing Shot
+= Homing Shot
+
+Cross Slash
+= Cross Slash
+
+Auto Combo
+= Auto Combo
+
+Slot 1: parts
+= 슬롯 1: 부품
+
+Slot 1: condition
+= 슬롯 1: 컨디션
+
+Slot 1: podracers
+= 슬롯 1: 포드레이서
+
+Slot 2: parts
+= 슬롯 2: 부품
+
+Slot 2: condition
+= 슬롯 2: 컨디션
+
+Slot 2: podracers
+= 슬롯 2: 포드레이서
+
+Slot 3: parts
+= 슬롯 3: 부품
+
+Slot 3: condition
+= 슬롯 3: 컨디션
+
+Slot 3: podracers
+= 슬롯 3: 포드레이서
+
+Slot 4: parts
+= 슬롯 4: 부품
+
+Slot 4: condition
+= 슬롯 4: 컨디션
+
+Slot 4: podracers
+= 슬롯 4: 포드레이서
+
 Game screen: the Pokédex and the high scores of both tables
 = 게임 화면: 포켓몬 도감과 두 테이블의 최고 점수
 
