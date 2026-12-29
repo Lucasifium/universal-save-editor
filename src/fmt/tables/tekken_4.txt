@@ -1,0 +1,14 @@
+!kind|Tekken 4 save
+!size|c400
+!cipher|tekken
+!is|1|00c400
+@char|0=Locked|3=Unlocked|15=Unlocked (15)|255=Unlocked (255)
+@theater|0=Locked|1=Unlocked
+Characters>Bryan|71|u8|@char
+Characters>Combot|77|u8|@char
+Characters>Heihachi|74|u8|@char
+Characters>Jin|70|u8|@char
+Characters>Julia|6f|u8|@char
+Characters>Kuma|72|u8|@char
+Characters>Lei|67|u8|@char
+Extras>Theater|7a|u8|@theater

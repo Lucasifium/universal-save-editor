@@ -1,0 +1,16 @@
+name = "Crash Bandicoot: The Wrath of Cortex"
+tab = "Crash"
+accent = [240, 120, 40]
+kind = "Crash Bandicoot: The Wrath of Cortex save"
+markers = []
+subtitle = "The PlayStation 2 save."
+
+[[tables]]
+title = "Status"
+path = "/Status"
+cols = [["Value", "/Value"]]
+
+[[tables]]
+title = "Levels"
+path = "/Levels"
+cols = [["Crystal", "/Crystal"], ["Clear gem", "/Clear gem"], ["Second gem", "/Second gem"], ["Colored gem", "/Colored gem"], ["Relic", "/Relic"]]

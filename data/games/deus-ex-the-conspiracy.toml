@@ -1,0 +1,16 @@
+name = "Deus Ex: The Conspiracy"
+tab = "JC Denton"
+accent = [214, 160, 60]
+kind = "Deus Ex: The Conspiracy save"
+markers = []
+subtitle = "The PlayStation 2 save."
+
+[[sections]]
+title = "JC Denton"
+rows = [
+    ["Credits", "/JC Denton/Credits"],
+    ["Skill points", "/JC Denton/Skill points"],
+    ["Skill points earned", "/JC Denton/Skill points earned"],
+    ["Bioelectric energy", "/JC Denton/Bioelectric energy"],
+    ["Health", "/JC Denton/Health"],
+]

@@ -1,0 +1,15 @@
+name = "Armored Core: Project Phantasma (PlayStation)"
+tab = "Pilot"
+accent = [70, 100, 130]
+kind = "Armored Core: Project Phantasma save"
+markers = ["/Pilot/Credits"]
+subtitle = "A PlayStation save, on a memory card or exported as a single file. You can change credits."
+tiles = [
+    ["Credits", "/Pilot/Credits"],
+]
+
+[[sections]]
+title = "Pilot"
+rows = [
+    ["Credits", "/Pilot/Credits"],
+]

@@ -1,0 +1,24 @@
+name = "Tekken 4 (PlayStation 2)"
+tab = "Unlocks"
+accent = [60, 90, 160]
+kind = "Tekken 4 save"
+markers = ["/Extras/Theater"]
+subtitle = "Close the emulator first."
+
+[[sections]]
+title = "Characters"
+rows = [
+    ["Bryan", "/Characters/Bryan"],
+    ["Combot", "/Characters/Combot"],
+    ["Heihachi", "/Characters/Heihachi"],
+    ["Jin", "/Characters/Jin"],
+    ["Julia", "/Characters/Julia"],
+    ["Kuma", "/Characters/Kuma"],
+    ["Lei", "/Characters/Lei"],
+]
+
+[[sections]]
+title = "Extras"
+rows = [
+    ["Theater", "/Extras/Theater"],
+]

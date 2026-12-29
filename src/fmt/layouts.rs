@@ -13,7 +13,7 @@
 //!   first few empty ones after the last in use stay.
 //! - `Group>Name|offset|type|limits`: a value. The offset is hexadecimal and counts from the slot.
 //!   After `=` it counts from the start of the save, wherever the values start.
-//!   Types are u8 to u32, i16 and i32, `b3` (one bit), `n3` (one bit, 0 = yes), `w17` and `v17` (the same
+//!   Types are u8 to u64, i16 and i32, `b3` (one bit), `n3` (one bit, 0 = yes), `w17` and `v17` (the same
 //!   in a 32-bit number) and `u8:4:2` (two
 //!   bits from bit 4). A `+1` after the type is added to the stored number. `u16/6` is a count
 //!   kept as so many parts to one and shown in whole ones (six pellets to a shell). `i32/10` is an
@@ -229,6 +229,7 @@ pub(super) fn value(b: &mut Builder, slot: Option<&str>, path: &str, at: usize, 
         Some("u8") => Kind::U8,
         Some("u16") => Kind::U16,
         Some("u32") => Kind::U32,
+        Some("u64") => Kind::U64,
         Some("i16") => Kind::I16,
         Some("i32") => Kind::I32,
         Some("f32") => Kind::F32,
