@@ -73120,3 +73120,90 @@ common.bmssv in a profile folder
 
 mlc01\\usr\\save of Cemu, or a save dump of the console
 = mlc01\usr\save w Cemu albo zrzut zapisu z konsoli
+
+game.sav in the game's save folder. Unlocked levels, checkpoints and death counts. Close the game first.
+= game.sav w folderze zapisów gry. Odblokowane poziomy, punkty kontrolne i liczba śmierci. Najpierw zamknij grę.
+
+Unlocked checkpoint
+= Odblokowany punkt kontrolny
+
+This level
+= Ten poziom
+
+AutoSave.sav and QuickSave.sav. Health, armor, demon energy and ammo. Close the game first.
+= AutoSave.sav i QuickSave.sav. Zdrowie, pancerz, energia demona i amunicja. Najpierw zamknij grę.
+
+Max armor
+= Maks. pancerz
+
+Demon energy
+= Energia demona
+
+save.sg in the game's Engine folder. The chapters you have reached. Close the game first.
+= save.sg w folderze Engine gry. Osiągnięte rozdziały. Najpierw zamknij grę.
+
+Chapter progress
+= Postęp rozdziałów
+
+The .sav files in %LOCALAPPDATA%\ColonyShipGame\Saved\SaveGames. Your character's level and experience. Close the game first.
+= Pliki .sav w %LOCALAPPDATA%\ColonyShipGame\Saved\SaveGames. Poziom i doświadczenie twojej postaci. Najpierw zamknij grę.
+
+KQ3SG.1 to KQ3SG.12 in the game's folder. Score and everything Gwydion carries. Close the game first.
+= Od KQ3SG.1 do KQ3SG.12 w folderze gry. Wynik i wszystko, co nosi Gwydion. Najpierw zamknij grę.
+
+BCSG.1 to BCSG.12 in the game's folder. Score and everything Taran carries. Close the game first.
+= Od BCSG.1 do BCSG.12 w folderze gry. Wynik i wszystko, co nosi Taran. Najpierw zamknij grę.
+
+The data file of your player profile in the game's folder. Campaign progress and difficulty. Close the game first.
+= Plik data profilu gracza w folderze gry. Postęp kampanii i poziom trudności. Najpierw zamknij grę.
+
+Campaign.ini in the game's System folder. The missions your career has opened. Close the game first.
+= Campaign.ini w folderze System gry. Misje otwarte w karierze. Najpierw zamknij grę.
+
+Unlocked missions
+= Odblokowane misje
+
+PP_<n>.sav in Documents\My Games\TrainSimWorld3\Saved\SaveGames. Driver, route and train experience. Close the game first.
+= PP_<n>.sav w Documents\My Games\TrainSimWorld3\Saved\SaveGames. Doświadczenie maszynisty, tras i pociągów. Najpierw zamknij grę.
+
+Routes
+= Trasy
+
+Trains
+= Pociągi
+
+system_data.blk in Documents\My Games\Towers. Gold, crystals and skill levels of the current game. Close the game first.
+= system_data.blk w Documents\My Games\Towers. Złoto, kryształy i poziomy umiejętności w bieżącej grze. Najpierw zamknij grę.
+
+Game screen: unlocked levels, checkpoints and deaths
+= Ekran gry: odblokowane poziomy, punkty kontrolne i śmierci
+
+Game screen: health, armor, demon energy and ammo
+= Ekran gry: zdrowie, pancerz, energia demona i amunicja
+
+Game screen: chapter progress
+= Ekran gry: postęp rozdziałów
+
+Game screen: your character's level and experience
+= Ekran gry: poziom i doświadczenie twojej postaci
+
+Game screen: score and everything Gwydion carries
+= Ekran gry: wynik i wszystko, co nosi Gwydion
+
+Game screen: score and everything Taran carries
+= Ekran gry: wynik i wszystko, co nosi Taran
+
+Game screen: campaign progress and difficulty
+= Ekran gry: postęp kampanii i poziom trudności
+
+Game screen: unlocked career missions
+= Ekran gry: odblokowane misje kariery
+
+Game screen: driver level and experience, and the experience of every route and train
+= Ekran gry: poziom i doświadczenie maszynisty oraz doświadczenie każdej trasy i pociągu
+
+Game screen: money, crystals and skill levels
+= Ekran gry: pieniądze, kryształy i poziomy umiejętności
+
+data (in your profile folder)
+= data (w folderze profilu)

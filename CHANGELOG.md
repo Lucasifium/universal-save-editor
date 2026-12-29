@@ -2,6 +2,16 @@
 
 ## Unreleased
 
+- New screen: King's Quest III: To Heir Is Human (score and everything Gwydion carries).
+- New screen: The Black Cauldron (score and everything Taran carries).
+- New screen: Bloodhound (health, armor, demon energy and ammo).
+- New screen: Two Torn Towers (money, crystals and skill levels).
+- New screen: Train Sim World 3 (driver level and experience, and the experience of every route and train).
+- New screen: Colony Ship (your character's level and experience).
+- New screen: Bionic Bay (unlocked levels, checkpoints and deaths).
+- New screen: Perimeter (campaign progress and difficulty).
+- New screen: SWAT 4 (unlocked career missions).
+- New screen: Claire de Lune (chapter progress).
 - New game: Antioma (health and coins).
 - New game: Bus World (driver level and experience).
 - New game: Cralon (gold, health, courage, level and experience).

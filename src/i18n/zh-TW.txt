@@ -73114,3 +73114,90 @@ common.bmssv in a profile folder
 
 mlc01\\usr\\save of Cemu, or a save dump of the console
 = Cemu 的 mlc01\usr\save，或從主機匯出的存檔
+
+game.sav in the game's save folder. Unlocked levels, checkpoints and death counts. Close the game first.
+= 遊戲存檔資料夾中的 game.sav。已解鎖的關卡、檢查點和死亡次數。請先關閉遊戲。
+
+Unlocked checkpoint
+= 已解鎖的檢查點
+
+This level
+= 本關
+
+AutoSave.sav and QuickSave.sav. Health, armor, demon energy and ammo. Close the game first.
+= AutoSave.sav 和 QuickSave.sav。生命值、護甲、惡魔能量和彈藥。請先關閉遊戲。
+
+Max armor
+= 最大護甲
+
+Demon energy
+= 惡魔能量
+
+save.sg in the game's Engine folder. The chapters you have reached. Close the game first.
+= 遊戲 Engine 資料夾中的 save.sg。已到達的章節。請先關閉遊戲。
+
+Chapter progress
+= 章節進度
+
+The .sav files in %LOCALAPPDATA%\ColonyShipGame\Saved\SaveGames. Your character's level and experience. Close the game first.
+= %LOCALAPPDATA%\ColonyShipGame\Saved\SaveGames 中的 .sav 檔案。角色的等級和經驗。請先關閉遊戲。
+
+KQ3SG.1 to KQ3SG.12 in the game's folder. Score and everything Gwydion carries. Close the game first.
+= 遊戲資料夾中的 KQ3SG.1 到 KQ3SG.12。分數和 Gwydion 攜帶的所有物品。請先關閉遊戲。
+
+BCSG.1 to BCSG.12 in the game's folder. Score and everything Taran carries. Close the game first.
+= 遊戲資料夾中的 BCSG.1 到 BCSG.12。分數和 Taran 攜帶的所有物品。請先關閉遊戲。
+
+The data file of your player profile in the game's folder. Campaign progress and difficulty. Close the game first.
+= 遊戲資料夾中玩家檔案的 data 檔案。戰役進度和難度。請先關閉遊戲。
+
+Campaign.ini in the game's System folder. The missions your career has opened. Close the game first.
+= 遊戲 System 資料夾中的 Campaign.ini。生涯中已開放的任務。請先關閉遊戲。
+
+Unlocked missions
+= 已解鎖任務
+
+PP_<n>.sav in Documents\My Games\TrainSimWorld3\Saved\SaveGames. Driver, route and train experience. Close the game first.
+= Documents\My Games\TrainSimWorld3\Saved\SaveGames 中的 PP_<n>.sav。司機、路線和列車經驗。請先關閉遊戲。
+
+Routes
+= 路線
+
+Trains
+= 列車
+
+system_data.blk in Documents\My Games\Towers. Gold, crystals and skill levels of the current game. Close the game first.
+= Documents\My Games\Towers 中的 system_data.blk。目前遊戲的金幣、水晶和技能等級。請先關閉遊戲。
+
+Game screen: unlocked levels, checkpoints and deaths
+= 遊戲畫面：已解鎖關卡、檢查點和死亡次數
+
+Game screen: health, armor, demon energy and ammo
+= 遊戲畫面：生命值、護甲、惡魔能量和彈藥
+
+Game screen: chapter progress
+= 遊戲畫面：章節進度
+
+Game screen: your character's level and experience
+= 遊戲畫面：角色的等級和經驗
+
+Game screen: score and everything Gwydion carries
+= 遊戲畫面：分數和 Gwydion 攜帶的所有物品
+
+Game screen: score and everything Taran carries
+= 遊戲畫面：分數和 Taran 攜帶的所有物品
+
+Game screen: campaign progress and difficulty
+= 遊戲畫面：戰役進度和難度
+
+Game screen: unlocked career missions
+= 遊戲畫面：已解鎖的生涯任務
+
+Game screen: driver level and experience, and the experience of every route and train
+= 遊戲畫面：司機等級和經驗，以及每條路線和每輛列車的經驗
+
+Game screen: money, crystals and skill levels
+= 遊戲畫面：金錢、水晶和技能等級
+
+data (in your profile folder)
+= data（位於玩家檔案資料夾）

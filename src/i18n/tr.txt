@@ -73117,3 +73117,90 @@ common.bmssv in a profile folder
 
 mlc01\\usr\\save of Cemu, or a save dump of the console
 = Cemu'nun mlc01\usr\save klasörü veya konsoldan alınmış bir kayıt dökümü
+
+game.sav in the game's save folder. Unlocked levels, checkpoints and death counts. Close the game first.
+= Oyunun kayıt klasöründeki game.sav. Açılan bölümler, kontrol noktaları ve ölüm sayıları. Önce oyunu kapatın.
+
+Unlocked checkpoint
+= Açılan kontrol noktası
+
+This level
+= Bu bölüm
+
+AutoSave.sav and QuickSave.sav. Health, armor, demon energy and ammo. Close the game first.
+= AutoSave.sav ve QuickSave.sav. Can, zırh, iblis enerjisi ve cephane. Önce oyunu kapatın.
+
+Max armor
+= Azami zırh
+
+Demon energy
+= İblis enerjisi
+
+save.sg in the game's Engine folder. The chapters you have reached. Close the game first.
+= Oyunun Engine klasöründeki save.sg. Ulaştığınız bölümler. Önce oyunu kapatın.
+
+Chapter progress
+= Bölüm ilerlemesi
+
+The .sav files in %LOCALAPPDATA%\ColonyShipGame\Saved\SaveGames. Your character's level and experience. Close the game first.
+= %LOCALAPPDATA%\ColonyShipGame\Saved\SaveGames içindeki .sav dosyaları. Karakterinizin seviyesi ve tecrübesi. Önce oyunu kapatın.
+
+KQ3SG.1 to KQ3SG.12 in the game's folder. Score and everything Gwydion carries. Close the game first.
+= Oyun klasöründeki KQ3SG.1 ile KQ3SG.12 arası. Puan ve Gwydion adlı kahramanın taşıdığı her şey. Önce oyunu kapatın.
+
+BCSG.1 to BCSG.12 in the game's folder. Score and everything Taran carries. Close the game first.
+= Oyun klasöründeki BCSG.1 ile BCSG.12 arası. Puan ve Taran adlı kahramanın taşıdığı her şey. Önce oyunu kapatın.
+
+The data file of your player profile in the game's folder. Campaign progress and difficulty. Close the game first.
+= Oyun klasöründeki oyuncu profilinizin data dosyası. Sefer ilerlemesi ve zorluk. Önce oyunu kapatın.
+
+Campaign.ini in the game's System folder. The missions your career has opened. Close the game first.
+= Oyunun System klasöründeki Campaign.ini. Kariyerinizde açılan görevler. Önce oyunu kapatın.
+
+Unlocked missions
+= Açılan görevler
+
+PP_<n>.sav in Documents\My Games\TrainSimWorld3\Saved\SaveGames. Driver, route and train experience. Close the game first.
+= Documents\My Games\TrainSimWorld3\Saved\SaveGames içindeki PP_<n>.sav. Makinist, hat ve tren tecrübesi. Önce oyunu kapatın.
+
+Routes
+= Hatlar
+
+Trains
+= Trenler
+
+system_data.blk in Documents\My Games\Towers. Gold, crystals and skill levels of the current game. Close the game first.
+= Documents\My Games\Towers içindeki system_data.blk. Geçerli oyunun altını, kristalleri ve yetenek seviyeleri. Önce oyunu kapatın.
+
+Game screen: unlocked levels, checkpoints and deaths
+= Oyun ekranı: açılan bölümler, kontrol noktaları ve ölümler
+
+Game screen: health, armor, demon energy and ammo
+= Oyun ekranı: can, zırh, iblis enerjisi ve cephane
+
+Game screen: chapter progress
+= Oyun ekranı: bölüm ilerlemesi
+
+Game screen: your character's level and experience
+= Oyun ekranı: karakterinizin seviyesi ve tecrübesi
+
+Game screen: score and everything Gwydion carries
+= Oyun ekranı: puan ve Gwydion adlı kahramanın taşıdığı her şey
+
+Game screen: score and everything Taran carries
+= Oyun ekranı: puan ve Taran adlı kahramanın taşıdığı her şey
+
+Game screen: campaign progress and difficulty
+= Oyun ekranı: sefer ilerlemesi ve zorluk
+
+Game screen: unlocked career missions
+= Oyun ekranı: açılan kariyer görevleri
+
+Game screen: driver level and experience, and the experience of every route and train
+= Oyun ekranı: makinist seviyesi ve tecrübesi ile her hat ve trenin tecrübesi
+
+Game screen: money, crystals and skill levels
+= Oyun ekranı: para, kristaller ve yetenek seviyeleri
+
+data (in your profile folder)
+= data (profil klasörünüzde)

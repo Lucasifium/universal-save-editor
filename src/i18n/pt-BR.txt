@@ -73119,3 +73119,90 @@ common.bmssv in a profile folder
 
 mlc01\\usr\\save of Cemu, or a save dump of the console
 = mlc01\usr\save do Cemu ou uma cópia do save do console
+
+game.sav in the game's save folder. Unlocked levels, checkpoints and death counts. Close the game first.
+= game.sav na pasta de saves do jogo. Fases liberadas, checkpoints e mortes. Feche o jogo primeiro.
+
+Unlocked checkpoint
+= Checkpoint liberado
+
+This level
+= Esta fase
+
+AutoSave.sav and QuickSave.sav. Health, armor, demon energy and ammo. Close the game first.
+= AutoSave.sav e QuickSave.sav. Vida, armadura, energia demoníaca e munição. Feche o jogo primeiro.
+
+Max armor
+= Armadura máxima
+
+Demon energy
+= Energia demoníaca
+
+save.sg in the game's Engine folder. The chapters you have reached. Close the game first.
+= save.sg na pasta Engine do jogo. Os capítulos alcançados. Feche o jogo primeiro.
+
+Chapter progress
+= Progresso dos capítulos
+
+The .sav files in %LOCALAPPDATA%\ColonyShipGame\Saved\SaveGames. Your character's level and experience. Close the game first.
+= Os arquivos .sav em %LOCALAPPDATA%\ColonyShipGame\Saved\SaveGames. Nível e experiência do seu personagem. Feche o jogo primeiro.
+
+KQ3SG.1 to KQ3SG.12 in the game's folder. Score and everything Gwydion carries. Close the game first.
+= De KQ3SG.1 a KQ3SG.12 na pasta do jogo. Pontuação e tudo o que Gwydion carrega. Feche o jogo primeiro.
+
+BCSG.1 to BCSG.12 in the game's folder. Score and everything Taran carries. Close the game first.
+= De BCSG.1 a BCSG.12 na pasta do jogo. Pontuação e tudo o que Taran carrega. Feche o jogo primeiro.
+
+The data file of your player profile in the game's folder. Campaign progress and difficulty. Close the game first.
+= O arquivo data do seu perfil de jogador na pasta do jogo. Progresso da campanha e dificuldade. Feche o jogo primeiro.
+
+Campaign.ini in the game's System folder. The missions your career has opened. Close the game first.
+= Campaign.ini na pasta System do jogo. As missões abertas na sua carreira. Feche o jogo primeiro.
+
+Unlocked missions
+= Missões liberadas
+
+PP_<n>.sav in Documents\My Games\TrainSimWorld3\Saved\SaveGames. Driver, route and train experience. Close the game first.
+= PP_<n>.sav em Documents\My Games\TrainSimWorld3\Saved\SaveGames. Experiência do maquinista, das rotas e dos trens. Feche o jogo primeiro.
+
+Routes
+= Rotas
+
+Trains
+= Trens
+
+system_data.blk in Documents\My Games\Towers. Gold, crystals and skill levels of the current game. Close the game first.
+= system_data.blk em Documents\My Games\Towers. Ouro, cristais e níveis de habilidade do jogo atual. Feche o jogo primeiro.
+
+Game screen: unlocked levels, checkpoints and deaths
+= Tela do jogo: fases liberadas, checkpoints e mortes
+
+Game screen: health, armor, demon energy and ammo
+= Tela do jogo: vida, armadura, energia demoníaca e munição
+
+Game screen: chapter progress
+= Tela do jogo: progresso dos capítulos
+
+Game screen: your character's level and experience
+= Tela do jogo: nível e experiência do seu personagem
+
+Game screen: score and everything Gwydion carries
+= Tela do jogo: pontuação e tudo o que Gwydion carrega
+
+Game screen: score and everything Taran carries
+= Tela do jogo: pontuação e tudo o que Taran carrega
+
+Game screen: campaign progress and difficulty
+= Tela do jogo: progresso da campanha e dificuldade
+
+Game screen: unlocked career missions
+= Tela do jogo: missões de carreira liberadas
+
+Game screen: driver level and experience, and the experience of every route and train
+= Tela do jogo: nível e experiência do maquinista e a experiência de cada rota e trem
+
+Game screen: money, crystals and skill levels
+= Tela do jogo: dinheiro, cristais e níveis de habilidade
+
+data (in your profile folder)
+= data (na pasta do perfil)

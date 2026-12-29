@@ -1,0 +1,11 @@
+name = "Perimeter"
+tab = "Campaign"
+accent = [80, 140, 90]
+kind = "INI / config"
+markers = ["/General/lastMissionNumber", "/General/difficulty", "/General/name"]
+subtitle = '''The data file of your player profile in the game's folder. Campaign progress and difficulty. Close the game first.'''
+tiles = [["Missions passed", "/General/lastMissionNumber"]]
+
+[[sections]]
+title = "Campaign"
+rows = [["Missions passed", "/General/lastMissionNumber"], ["Difficulty", "/General/difficulty"]]

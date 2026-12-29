@@ -73086,3 +73086,90 @@ common.bmssv in a profile folder
 
 mlc01\\usr\\save of Cemu, or a save dump of the console
 = Cemu의 mlc01\usr\save 또는 콘솔에서 추출한 세이브
+
+game.sav in the game's save folder. Unlocked levels, checkpoints and death counts. Close the game first.
+= 게임 저장 폴더의 game.sav. 해금한 레벨, 체크포인트, 사망 횟수. 먼저 게임을 종료하세요.
+
+Unlocked checkpoint
+= 해금한 체크포인트
+
+This level
+= 이 레벨
+
+AutoSave.sav and QuickSave.sav. Health, armor, demon energy and ammo. Close the game first.
+= AutoSave.sav와 QuickSave.sav. 체력, 방어구, 악마 에너지, 탄약. 먼저 게임을 종료하세요.
+
+Max armor
+= 최대 방어구
+
+Demon energy
+= 악마 에너지
+
+save.sg in the game's Engine folder. The chapters you have reached. Close the game first.
+= 게임의 Engine 폴더에 있는 save.sg. 도달한 챕터. 먼저 게임을 종료하세요.
+
+Chapter progress
+= 챕터 진행도
+
+The .sav files in %LOCALAPPDATA%\ColonyShipGame\Saved\SaveGames. Your character's level and experience. Close the game first.
+= %LOCALAPPDATA%\ColonyShipGame\Saved\SaveGames의 .sav 파일. 캐릭터의 레벨과 경험치. 먼저 게임을 종료하세요.
+
+KQ3SG.1 to KQ3SG.12 in the game's folder. Score and everything Gwydion carries. Close the game first.
+= 게임 폴더의 KQ3SG.1부터 KQ3SG.12까지. 점수와 귀디온의 모든 소지품. 먼저 게임을 종료하세요.
+
+BCSG.1 to BCSG.12 in the game's folder. Score and everything Taran carries. Close the game first.
+= 게임 폴더의 BCSG.1부터 BCSG.12까지. 점수와 타란의 모든 소지품. 먼저 게임을 종료하세요.
+
+The data file of your player profile in the game's folder. Campaign progress and difficulty. Close the game first.
+= 게임 폴더에 있는 플레이어 프로필의 data 파일. 캠페인 진행도와 난이도. 먼저 게임을 종료하세요.
+
+Campaign.ini in the game's System folder. The missions your career has opened. Close the game first.
+= 게임의 System 폴더에 있는 Campaign.ini. 커리어에서 열린 임무. 먼저 게임을 종료하세요.
+
+Unlocked missions
+= 해금한 임무
+
+PP_<n>.sav in Documents\My Games\TrainSimWorld3\Saved\SaveGames. Driver, route and train experience. Close the game first.
+= Documents\My Games\TrainSimWorld3\Saved\SaveGames의 PP_<n>.sav. 기관사, 노선, 열차 경험치. 먼저 게임을 종료하세요.
+
+Routes
+= 노선
+
+Trains
+= 열차
+
+system_data.blk in Documents\My Games\Towers. Gold, crystals and skill levels of the current game. Close the game first.
+= Documents\My Games\Towers의 system_data.blk. 현재 게임의 골드, 크리스털, 기술 레벨. 먼저 게임을 종료하세요.
+
+Game screen: unlocked levels, checkpoints and deaths
+= 게임 화면: 해금한 레벨, 체크포인트, 사망 횟수
+
+Game screen: health, armor, demon energy and ammo
+= 게임 화면: 체력, 방어구, 악마 에너지, 탄약
+
+Game screen: chapter progress
+= 게임 화면: 챕터 진행도
+
+Game screen: your character's level and experience
+= 게임 화면: 캐릭터의 레벨과 경험치
+
+Game screen: score and everything Gwydion carries
+= 게임 화면: 점수와 귀디온의 모든 소지품
+
+Game screen: score and everything Taran carries
+= 게임 화면: 점수와 타란의 모든 소지품
+
+Game screen: campaign progress and difficulty
+= 게임 화면: 캠페인 진행도와 난이도
+
+Game screen: unlocked career missions
+= 게임 화면: 해금한 커리어 임무
+
+Game screen: driver level and experience, and the experience of every route and train
+= 게임 화면: 기관사 레벨과 경험치, 모든 노선과 열차의 경험치
+
+Game screen: money, crystals and skill levels
+= 게임 화면: 돈, 크리스털, 기술 레벨
+
+data (in your profile folder)
+= data (프로필 폴더 안)

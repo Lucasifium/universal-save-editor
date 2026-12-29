@@ -1,0 +1,20 @@
+name = "Two Torn Towers"
+tab = "Hero"
+accent = [150, 120, 80]
+kind = "INI / config"
+markers = ["/money:i", "/select_hero:t", "/total_coins_on_location:i"]
+subtitle = '''system_data.blk in Documents\My Games\Towers. Gold, crystals and skill levels of the current game. Close the game first.'''
+tiles = [["Money", "/money:i"], ["Crystals", "/crystals:i"]]
+
+[[sections]]
+title = "Hero"
+rows = [["Money", "/money:i"], ["Crystals", "/crystals:i"]]
+
+[[sections]]
+title = "Skills"
+rows = [
+    ["Healing", "/healSkill:i"],
+    ["Shield", "/shieldSkill:i"],
+    ["Attack", "/attackSkill:i"],
+    ["Minigun", "/minigunSkill:i"],
+]

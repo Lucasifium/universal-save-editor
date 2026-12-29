@@ -73116,3 +73116,90 @@ common.bmssv in a profile folder
 
 mlc01\\usr\\save of Cemu, or a save dump of the console
 = mlc01\usr\save в Cemu или дамп сохранения с консоли
+
+game.sav in the game's save folder. Unlocked levels, checkpoints and death counts. Close the game first.
+= game.sav в папке сохранений игры. Открытые уровни, контрольные точки и число смертей. Сначала закройте игру.
+
+Unlocked checkpoint
+= Открытая контрольная точка
+
+This level
+= Этот уровень
+
+AutoSave.sav and QuickSave.sav. Health, armor, demon energy and ammo. Close the game first.
+= AutoSave.sav и QuickSave.sav. Здоровье, броня, демоническая энергия и патроны. Сначала закройте игру.
+
+Max armor
+= Макс. броня
+
+Demon energy
+= Демоническая энергия
+
+save.sg in the game's Engine folder. The chapters you have reached. Close the game first.
+= save.sg в папке Engine игры. Достигнутые главы. Сначала закройте игру.
+
+Chapter progress
+= Прогресс по главам
+
+The .sav files in %LOCALAPPDATA%\ColonyShipGame\Saved\SaveGames. Your character's level and experience. Close the game first.
+= Файлы .sav в %LOCALAPPDATA%\ColonyShipGame\Saved\SaveGames. Уровень и опыт вашего персонажа. Сначала закройте игру.
+
+KQ3SG.1 to KQ3SG.12 in the game's folder. Score and everything Gwydion carries. Close the game first.
+= Файлы с KQ3SG.1 по KQ3SG.12 в папке игры. Счёт и всё, что несёт Гвидион. Сначала закройте игру.
+
+BCSG.1 to BCSG.12 in the game's folder. Score and everything Taran carries. Close the game first.
+= Файлы с BCSG.1 по BCSG.12 в папке игры. Счёт и всё, что несёт Таран. Сначала закройте игру.
+
+The data file of your player profile in the game's folder. Campaign progress and difficulty. Close the game first.
+= Файл data профиля игрока в папке игры. Прогресс кампании и сложность. Сначала закройте игру.
+
+Campaign.ini in the game's System folder. The missions your career has opened. Close the game first.
+= Campaign.ini в папке System игры. Открытые в карьере задания. Сначала закройте игру.
+
+Unlocked missions
+= Открытые задания
+
+PP_<n>.sav in Documents\My Games\TrainSimWorld3\Saved\SaveGames. Driver, route and train experience. Close the game first.
+= PP_<n>.sav в Documents\My Games\TrainSimWorld3\Saved\SaveGames. Опыт машиниста, маршрутов и поездов. Сначала закройте игру.
+
+Routes
+= Маршруты
+
+Trains
+= Поезда
+
+system_data.blk in Documents\My Games\Towers. Gold, crystals and skill levels of the current game. Close the game first.
+= system_data.blk в Documents\My Games\Towers. Золото, кристаллы и уровни навыков текущей игры. Сначала закройте игру.
+
+Game screen: unlocked levels, checkpoints and deaths
+= Экран игры: открытые уровни, контрольные точки и смерти
+
+Game screen: health, armor, demon energy and ammo
+= Экран игры: здоровье, броня, демоническая энергия и патроны
+
+Game screen: chapter progress
+= Экран игры: прогресс по главам
+
+Game screen: your character's level and experience
+= Экран игры: уровень и опыт вашего персонажа
+
+Game screen: score and everything Gwydion carries
+= Экран игры: счёт и всё, что несёт Гвидион
+
+Game screen: score and everything Taran carries
+= Экран игры: счёт и всё, что несёт Таран
+
+Game screen: campaign progress and difficulty
+= Экран игры: прогресс кампании и сложность
+
+Game screen: unlocked career missions
+= Экран игры: открытые задания карьеры
+
+Game screen: driver level and experience, and the experience of every route and train
+= Экран игры: уровень и опыт машиниста, опыт каждого маршрута и поезда
+
+Game screen: money, crystals and skill levels
+= Экран игры: деньги, кристаллы и уровни навыков
+
+data (in your profile folder)
+= data (в папке профиля)
