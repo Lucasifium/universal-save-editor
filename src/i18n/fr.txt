@@ -76915,13 +76915,13 @@ autosave.lcgolsave. Levels, weapons, artifacts and relics. What is equipped can'
 = autosave.lcgolsave. Niveaux, armes, artefacts et reliques. Ce qui est équipé ne peut pas être retiré. Fermez d'abord le jeu.
 
 Game screen: the cleared planets and medals of the normal and expert games, sound options and the ranking
-= Écran de jeu : les planètes terminées et les médailles des modes normal et expert, les options de son et le classement
+= Écran de jeu : les planètes terminées et les médailles des modes normal et expert, les options de son et le classement
 
 Game screen: e-tickets, health, paint, thinner and sketches
-= Écran de jeu : e-tickets, santé, peinture, dissolvant et croquis
+= Écran de jeu : e-tickets, santé, peinture, dissolvant et croquis
 
 Game screen: levels, weapons, artifacts and relics
-= Écran de jeu : niveaux, armes, artefacts et reliques
+= Écran de jeu : niveaux, armes, artefacts et reliques
 
 Planets
 = Planètes
@@ -76935,9 +76935,6 @@ Expert medal
 Voice volume
 = Volume des voix
 
-Lylat
-= Lylat
-
 1st copy
 = 1er exemplaire
 
@@ -76945,7 +76942,7 @@ Lylat
 = 2e exemplaire
 
 Steam\\userdata\\<id>\\35150\\remote (older installs: 35130)
-= Steam\\userdata\\<id>\\35150\\remote (anciennes installations : 35130)
+= Steam\\userdata\\<id>\\35150\\remote (anciennes installations : 35130)
 
 save0.dat to save2.dat (one file per slot)
 = save0.dat à save2.dat (un fichier par emplacement)
