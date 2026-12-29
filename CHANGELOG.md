@@ -7,6 +7,34 @@
 - New game: Papa's restaurant games (tips, tickets, rank and day in the exported save file).
 - New game: Jacksmith (money, score, rank and day in the exported save file).
 - New game: Moon Sweepers (dollars).
+- New game: Pokémon Box Ruby & Sapphire (GameCube): every Pokémon in the boxes.
+- New game: Donkey Konga (GameCube) (coins).
+- New game: The Polar Express (GameCube) (coins and lives).
+- New game: Beyond Good & Evil (GameCube) (units).
+- New game: The Incredibles: Rise of the Underminer (GameCube) (the experience, super moves and upgrades of both heroes).
+- New game: The SpongeBob SquarePants Movie (GameCube) (Manliness points and SpongeBob's and Patrick's upgrades).
+- Resident Evil 2, Resident Evil 3: Nemesis, The Simpsons: Hit & Run and SpongeBob SquarePants: Battle for Bikini Bottom also open GameCube saves (.gci).
+- New game: P.N.03 (GameCube) (points, continues, and suits).
+- New game: Naruto: Clash of Ninja 2 (GameCube) (money).
+- New game: Lost Kingdoms II (GameCube) (the skill in each element and how many of each card you own).
+- New game: Lost Kingdoms (GameCube) (how many of each card you own).
+- New game: LEGO Star Wars II: The Original Trilogy (GameCube) (studs, finished chapters, minikits, gold bricks, and red bricks).
+- New game: LEGO Star Wars: The Video Game (GameCube) (studs and the minikits of every chapter).
+- New game: James Bond 007: From Russia with Love (GameCube) (skill points).
+- New game: FIFA Street (GameCube) (SB Points and reputation).
+- New game: Chibi-Robo! (GameCube) (money, Happy Points, and battery).
+- New game: Baten Kaitos Origins (GameCube) (the party's TP and the experience of every character).
+- New game: Baten Kaitos: Eternal Wings and the Lost Ocean (GameCube) (money and the level, HP and stats of all six characters).
+- New game: Rhapsody of Zephyr (Dreamcast) (money).
+- New game: Robot Wars: Arenas of Destruction (PlayStation 2) (your team's cash).
+- New game: Scott Pilgrim vs. The World: The Game (Switch) (money, lives and stats of every fighter).
+- New game: Seventh Cross: Evolution (Dreamcast) (your creature's HP, EP, EVP and nutrients).
+- New game: Shantae and the Seven Sirens (the gems of each file).
+- New game: Sonic Forces (the rank and score of every stage, SOS missions and languages).
+- New game: Sonic Frontiers (rings, levels, skill points, seeds, coins and skills, also for Amy, Knuckles and Tails).
+- New game: Speed Devils (Dreamcast) (your driver's money).
+- New game: Star Wars Episode I: Racer (Dreamcast) (Truguts, pit droids, parts and podracers of up to four pilots).
+- New game: Super Robot Wars Alpha (Dreamcast) (funds).
 - New screen: Super Paper Mario for the Wii (level, coins, items, Catch Cards, recipes and treasure maps).
 - New screen: Guitar Hero III: Legends of Rock for the PlayStation 2 (bonus songs).
 - New screen: Metal Gear Solid 2 and Metal Gear Solid 3 for the PlayStation 2 (ammunition, items and statistics).
@@ -128,6 +156,9 @@
 - New game: Wild Arms 5 (PlayStation 2) (money, items, and the experience of every character).
 - New game: Wind Fantasy 2 aLIVE (money, items, health and magic).
 - Dynasty Warriors 8: Xtreme Legends: saves of another PC release open too.
+- Dynasty Warriors 8: Xtreme Legends: decrypted PS Vita saves open too.
+- Saints Row: The Third: Switch saves open too.
+- Saints Row (2022): decrypted PS4 saves open too.
 - New game: The Legend of Zelda: A Link to the Past & Four Swords for Game Boy Advance (hearts, magic, rupees, bombs, arrows and items).
 - New game: Tales from the Borderlands (Fiona's money and items, and what happened in each episode).
 - New game: The Wolf Among Us (what happened in each episode).

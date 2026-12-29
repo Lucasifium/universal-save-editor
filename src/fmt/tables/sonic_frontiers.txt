@@ -1,0 +1,37 @@
+!kind|Sonic Frontiers save
+!game
+!size|a83d0
+!text|0|EVAS
+!is|5|01
+Sonic>Ring count|80|u16|0..999
+Sonic>Ring level|82|u8+1|1..99
+Sonic>Speed level|83|u8+1|1..99
+Sonic>Attack level|ac|u8+1|1..99
+Sonic>Defense level|ad|u8+1|1..99
+Sonic>Skill points|d0|u16|0..999
+Sonic>Red Seeds of Power|b0|u32|0..999
+Sonic>Blue Seeds of Defense|b4|u32|0..999
+Sonic>Purple Coins|b8|u16|0..999
+Sonic>Treasure Tokens|ba|u16|0..999
+Sonic>Gold Cards|bc|u16|0..999
+Skills>Cyloop|86|b0
+Skills>Quick Cyloop|88|b0
+Skills>Recovery Smash|8b|b0
+Skills>Air Trick|8c|b0
+Skills>Sonic Boom|8d|b0
+Skills>Loop Kick|8f|b0
+Skills>Spin Slash|90|b0
+Skills>Stomp Attack|91|b0
+Skills>Homing Shot|92|b0
+Skills>Cross Slash|93|b0
+Skills>Auto Combo|94|b0
+%Friends|e6a0|60|Amy=0|Knuckles=1|Tails=2
+Ring count|0|u16|0..999
+Ring level|2|u8+1|1..99
+Speed level|3|u8+1|1..99
+Attack level|2c|u8+1|1..99
+Defense level|2d|u8+1|1..99
+Skill points|50|u16|0..999
+Red Seeds of Power|30|u32|0..999
+Blue Seeds of Defense|34|u32|0..999
+%

@@ -492,6 +492,7 @@ pub mod classic_pc;
 pub mod console_saves;
 pub mod disc_games;
 pub mod console_layouts;
+pub mod gdat;
 pub mod crystar;
 pub mod diablo3;
 pub mod dune1;
@@ -1579,7 +1580,7 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
-    if let Some(l) = layouts::LAYOUTS.iter().chain(classic_pc::LAYOUTS).chain(dos_games::LAYOUTS).chain(disc_games::LAYOUTS).chain(small_dos::LAYOUTS).chain(console_layouts::LAYOUTS).chain(console_saves::LAYOUTS).chain(nintendo_saves::LAYOUTS).find(|l| l.looks(d)) {
+    if let Some(l) = layouts::LAYOUTS.iter().chain(classic_pc::LAYOUTS).chain(dos_games::LAYOUTS).chain(disc_games::LAYOUTS).chain(small_dos::LAYOUTS).chain(console_layouts::LAYOUTS).chain(console_saves::LAYOUTS).chain(nintendo_saves::LAYOUTS).chain(gdat::LAYOUTS).find(|l| l.looks(d)) {
         if let Ok(t) = l.parse(d) {
             return Some(t);
         }
@@ -2147,6 +2148,9 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
         if let Ok(t) = pkm_nds::parse(d) {
             return Some(t);
         }
+    }
+    if let Some(t) = pokemon3::parse_storage(d) {
+        return Some(t);
     }
     if pokemon3::looks(d) {
         if let Ok(t) = pokemon3::parse(d) {

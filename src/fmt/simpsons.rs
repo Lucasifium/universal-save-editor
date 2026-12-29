@@ -1,7 +1,12 @@
 //! The Simpsons: Hit & Run saves (`Save1` to `Save8`): a 16-byte header, a flag, then the player's
 //! record with one block for each of the seven levels. Nothing moves and there is no checksum.
+//!
+//! The GameCube version keeps the same record at 0x2084 of its .gci file, with big-endian numbers, and
+//! ends in a CRC-32 (highest bit first) of everything behind the file's header.
 
+use super::bytes::be32;
 use super::fields::{Builder, Checksum, Kind};
+use super::sums::crc32_msb;
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "The Simpsons: Hit & Run save";
@@ -29,6 +34,16 @@ const MOST_COINS: i64 = 999_999;
 /// The card gallery, the last seven bytes: one per level, one bit per card.
 const GALLERY: usize = SIZE - 7;
 
+/// The GameCube's file, its header, and where the record is in it.
+const GCI: usize = 0x4040;
+const GCI_HEADER: usize = 0x40;
+const RECORD: usize = 0x2084;
+
+fn gamecube(d: &[u8]) -> Option<&[u8]> {
+    let end = GCI - 4;
+    (d.len() == GCI && d.starts_with(b"GHQ") && crc32_msb(u32::MAX, &d[GCI_HEADER..end]) == be32(d, end)).then(|| &d[RECORD..RECORD + SIZE])
+}
+
 struct Level {
     name: &'static str,
     cards: [&'static str; 7],
@@ -55,7 +70,8 @@ const NAMES: [Level; 7] = [
 ];
 
 fn int(d: &[u8], at: usize) -> i64 {
-    d.get(at..at + 4).map_or(0, |b| i32::from_le_bytes([b[0], b[1], b[2], b[3]]).into())
+    let big = d.starts_with(&1978u16.to_be_bytes());
+    d.get(at..at + 4).map_or(0, |b| if big { i32::from_be_bytes([b[0], b[1], b[2], b[3]]) } else { i32::from_le_bytes([b[0], b[1], b[2], b[3]]) }.into())
 }
 
 fn card(level: usize, i: usize) -> usize {
@@ -68,14 +84,25 @@ fn flags() -> impl Iterator<Item = usize> {
 }
 
 pub fn looks(d: &[u8]) -> bool {
-    d.len() == SIZE && d.starts_with(&MAGIC) && int(d, 12) == SIZE as i64 && flags().all(|at| d[at] < 2)
+    match gamecube(d) {
+        Some(d) => d.starts_with(&1978u16.to_be_bytes()) && sound(d),
+        None => d.starts_with(&MAGIC) && sound(d),
+    }
+}
+
+fn sound(d: &[u8]) -> bool {
+    d.len() == SIZE && int(d, 12) == SIZE as i64 && flags().all(|at| d[at] < 2)
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
         return Err("not a The Simpsons: Hit & Run save".into());
     }
+    let file = d;
+    let record = gamecube(d);
+    let d = record.unwrap_or(d);
     let mut b = Builder::new(d);
+    b.big_endian = record.is_some();
     b.ranged(&["Progress", "Coins"], COINS, Kind::I32, 0, MOST_COINS.max(int(d, COINS)));
     for (shown, at) in [("Current level", 0), ("Furthest level", 8)] {
         b.info(&["Progress", shown], int(d, PROGRESS + at) + 1);
@@ -103,8 +130,17 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             }
         }
     }
-    b.inside(d, put);
+    b.inside(file, if record.is_some() { put_gamecube } else { put });
     Ok(b.finish(KIND, Checksum::None))
+}
+
+fn put_gamecube(file: &[u8], new: &[u8]) -> Vec<u8> {
+    let mut out = file.to_vec();
+    out[RECORD..RECORD + SIZE].copy_from_slice(&put(&file[RECORD..RECORD + SIZE], new));
+    let end = GCI - 4;
+    let sum = crc32_msb(u32::MAX, &out[GCI_HEADER..end]);
+    out[end..].copy_from_slice(&sum.to_be_bytes());
+    out
 }
 
 /// The save with what follows from the flags that changed: a card's name and its bit in the card
@@ -129,7 +165,8 @@ fn put(old: &[u8], new: &[u8]) -> Vec<u8> {
         let outfits = base + BOUGHT + 3..base + BOUGHT + 6;
         if new[outfits.clone()] != old[outfits.clone()] {
             let bought = new[outfits].iter().filter(|&&b| b == 1).count() as i32;
-            out[base + OUTFITS_BOUGHT..][..4].copy_from_slice(&bought.to_le_bytes());
+            let bought = if out.starts_with(&MAGIC) { bought.to_le_bytes() } else { bought.to_be_bytes() };
+            out[base + OUTFITS_BOUGHT..][..4].copy_from_slice(&bought);
         }
     }
     out
@@ -179,6 +216,32 @@ mod tests {
         doc.set("/Cards/AM Radio Toy/Collected", false.into()).unwrap();
         doc.set("/Outfits/Homer: Evil/Bought", false.into()).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
+    }
+
+    #[test]
+    fn gamecube_save() {
+        let mut block = sample();
+        block[..2].reverse();
+        for at in [12, COINS] {
+            block[at..at + 4].reverse();
+        }
+        let mut file = vec![0; GCI];
+        file[..3].copy_from_slice(b"GHQ");
+        file[RECORD..RECORD + SIZE].copy_from_slice(&block);
+        let d = put_gamecube(&file, &block);
+        assert!(looks(&d));
+        let mut doc = parse(&d).unwrap();
+        assert_eq!(doc.to_bytes().unwrap(), d);
+        assert_eq!(doc.view["Progress"]["Coins"], 250);
+        doc.set("/Progress/Coins", 5000.into()).unwrap();
+        doc.set("/Outfits/Homer: Evil/Bought", true.into()).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert!(looks(&out) && doc.agrees_with(&parse(&out).unwrap()));
+        assert_eq!(be32(&out, RECORD + COINS), 5000);
+        assert_eq!(be32(&out, RECORD + LEVELS + 6 * LEVEL + OUTFITS_BOUGHT), 1);
+        let mut bad = d.clone();
+        bad[0x3000] ^= 1;
+        assert!(!looks(&bad));
     }
 
     #[test]

@@ -277,12 +277,12 @@ pub const RE1: Spec = Spec {
 };
 
 pub const RESIDENT_EVIL_2_PS1: Spec = Spec {
-    name: "Resident Evil 2 (PlayStation)",
+    name: "Resident Evil 2 (PlayStation and GameCube)",
     tab: "Survivor",
     accent: (150, 40, 40),
     kind: Some(crate::fmt::re23::RE2),
     markers: &["/General/Health"],
-    subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv) of either disc. Health, the inventory and all 64 item box slots with item and quantity."),
+    subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv) of either disc, or a GameCube save (.gci). Health, the inventory and all 64 item box slots with item and quantity."),
     tiles: &[(tx("Health"), "/General/Health")],
     sections: &[
         Section { title: tx("General"), rows: &[
@@ -297,12 +297,12 @@ pub const RESIDENT_EVIL_2_PS1: Spec = Spec {
 };
 
 pub const RESIDENT_EVIL_3_PS1: Spec = Spec {
-    name: "Resident Evil 3: Nemesis (PlayStation)",
+    name: "Resident Evil 3: Nemesis (PlayStation and GameCube)",
     tab: "Survivors",
     accent: (150, 40, 40),
     kind: Some(crate::fmt::re23::RE3),
     markers: &["/General/Health"],
-    subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv). Health, and the inventory and 64 item box slots of Jill and Carlos with item and quantity."),
+    subtitle: tx("A PlayStation save (memory card, .mcs, .psx or .psv), or a GameCube save (.gci). Health, and the inventory and 64 item box slots of Jill and Carlos with item and quantity."),
     tiles: &[(tx("Health"), "/General/Health")],
     sections: &[
         Section { title: tx("General"), rows: &[

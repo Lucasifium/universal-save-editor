@@ -63962,11 +63962,11 @@ An emulator's Controller Pak file (.mpk) of the Nintendo 64 game. Current level,
 A GameCube .gci or PlayStation 2 save. Current mission, the high score and medal of every mission, and the gold and platinum rewards of each save slot.
 = GameCube(.gci)或 PlayStation 2 存檔。包括每個存檔位的目前任務、各任務的最高分和獎牌,以及黃金和白金獎勵。
 
-A PlayStation save (memory card, .mcs, .psx or .psv) of either disc. Health, the inventory and all 64 item box slots with item and quantity.
-= 任一光碟的 PlayStation 存檔(記憶卡、.mcs、.psx 或 .psv)。包括生命值、物品欄,以及道具箱全部 64 格的物品和數量。
+A PlayStation save (memory card, .mcs, .psx or .psv) of either disc, or a GameCube save (.gci). Health, the inventory and all 64 item box slots with item and quantity.
+= 任一光碟的 PlayStation 存檔(記憶卡、.mcs、.psx 或 .psv)或 GameCube 存檔(.gci)。包括生命值、物品欄,以及道具箱全部 64 格的物品和數量。
 
-A PlayStation save (memory card, .mcs, .psx or .psv). Health, and the inventory and 64 item box slots of Jill and Carlos with item and quantity.
-= PlayStation 存檔(記憶卡、.mcs、.psx 或 .psv)。包括生命值,以及吉兒和卡洛斯各自的物品欄和 64 格道具箱的物品和數量。
+A PlayStation save (memory card, .mcs, .psx or .psv), or a GameCube save (.gci). Health, and the inventory and 64 item box slots of Jill and Carlos with item and quantity.
+= PlayStation 存檔(記憶卡、.mcs、.psx 或 .psv)或 GameCube 存檔(.gci)。包括生命值,以及吉兒和卡洛斯各自的物品欄和 64 格道具箱的物品和數量。
 
 Close the emulator first. A quantity of 255 never runs out.
 = 請先關閉模擬器。數量為 255 時永遠不會用完。
@@ -79499,6 +79499,195 @@ The save folder on a PlayStation 2 card. Upgrades of the pilot and the three rob
 The save folder on a PlayStation 2 card. The energy of Jen's four demon forms. Close the emulator first.
 = PlayStation 2 記憶卡上的存檔資料夾。可編輯 Jen 四種惡魔形態的能量。請先關閉模擬器。
 
+A .vms or .dci file from a Dreamcast memory card. The party's money. Close the emulator first.
+= Dreamcast 記憶卡的 .vms 或 .dci 檔案。可編輯隊伍的金錢。請先關閉模擬器。
+
+A .vms or .dci file from a Dreamcast memory card. Your driver's money. Close the emulator first.
+= Dreamcast 記憶卡的 .vms 或 .dci 檔案。可編輯車手的金錢。請先關閉模擬器。
+
+A .vms or .dci file from a Dreamcast memory card. The funds of your army. Close the emulator first.
+= Dreamcast 記憶卡的 .vms 或 .dci 檔案。可編輯部隊的資金。請先關閉模擬器。
+
+A .vms or .dci file from a Dreamcast memory card. HP, EP, EVP and the six nutrients of your creature. Close the emulator first.
+= Dreamcast 記憶卡的 .vms 或 .dci 檔案。可編輯生物的 HP、EP、EVP 和六種營養素。請先關閉模擬器。
+
+A .vms or .dci file from a Dreamcast memory card. Truguts, pit droids, parts and podracers of up to four pilots. Close the emulator first.
+= Dreamcast 記憶卡的 .vms 或 .dci 檔案。可編輯最多四名車手的特魯古特、維修機器人、零件和飛梭賽車。請先關閉模擬器。
+
+Game screen: Truguts, pit droids, parts and podracers of up to four pilots
+= 遊戲畫面：最多四名車手的特魯古特、維修機器人、零件和飛梭賽車
+
+Game screen: your driver's money
+= 遊戲畫面：車手的金錢
+
+Game screen: funds
+= 遊戲畫面：資金
+
+Game screen: your team's cash
+= 遊戲畫面：隊伍的資金
+
+Game screen: the gems of each file
+= 遊戲畫面：每個存檔的寶石
+
+Game screen: money, lives and stats of every fighter
+= 遊戲畫面：每名角色的金錢、生命數和屬性
+
+Game screen: your creature's HP, EP, EVP and nutrients
+= 遊戲畫面：生物的 HP、EP、EVP 和營養素
+
+Game screen: the rank and score of every stage, SOS missions and languages
+= 遊戲畫面：每個關卡的等級和分數、SOS 任務和語言
+
+Game screen: rings, levels, skill points, seeds, coins and skills of Sonic, Amy, Knuckles and Tails
+= 遊戲畫面：索尼克、艾咪、納克魯斯和塔爾斯的金環、等級、技能點、種子、硬幣和技能
+
+gamedata.sav from %APPDATA%\\SEGA\\SonicFrontiers\\steam\\<Steam id>. Rings, levels, skill points, seeds, coins and skills, also for Amy, Knuckles and Tails in the Final Horizon story. A save from the Switch opens too. Close the game first.
+= %APPDATA%\SEGA\SonicFrontiers\steam\<Steam ID> 中的 gamedata.sav。可編輯金環、等級、技能點、種子、硬幣和技能，也包括 Final Horizon 故事中的艾咪、納克魯斯和塔爾斯。也能開啟 Switch 存檔。請先關閉遊戲。
+
+save<n>.sav from %APPDATA%\\Wayforward\\ShantaeSiren. The gems of each file. A save from the Switch opens too. Close the game first.
+= %APPDATA%\Wayforward\ShantaeSiren 中的 save<n>.sav。可編輯每個存檔的寶石。也能開啟 Switch 存檔。請先關閉遊戲。
+
+savedata.xml from <game folder>\\savedata\\<Steam account number>. The rank and score of every stage, SOS missions and languages. Close the game first.
+= <遊戲資料夾>\savedata\<Steam 帳號編號> 中的 savedata.xml。可編輯每個關卡的等級和分數、SOS 任務和語言。請先關閉遊戲。
+
+savegame_file00.dat, or another numbered file, from a Switch save. Money, lives and stats of every fighter. The last three go by number. Close the game first.
+= Switch 存檔中的 savegame_file00.dat 或其他編號的檔案。可編輯每名角色的金錢、生命數和屬性。最後三名以編號顯示。請先關閉遊戲。
+
+player.dat from the game's save folder on a PlayStation 2 memory card. Your team's cash. Close the emulator first.
+= PlayStation 2 記憶卡上遊戲存檔資料夾中的 player.dat。可編輯隊伍的資金。請先關閉模擬器。
+
+player.dat in the game's save folder on a PlayStation 2 card
+= PlayStation 2 記憶卡上遊戲存檔資料夾中的 player.dat
+
+savegame_file00.dat (title id 0100394011C30000)
+= savegame_file00.dat (標題 ID 0100394011C30000)
+
+Nutrients
+= 營養素
+
+Calcium
+= 鈣
+
+SOS missions cleared
+= 已完成的 SOS 任務
+
+Languages
+= 語言
+
+Stage records
+= 關卡記錄
+
+Ring count
+= 金環數量
+
+Ring level
+= 金環等級
+
+Red Seeds of Power
+= 力量紅種子
+
+Blue Seeds of Defense
+= 防禦藍種子
+
+Purple Coins
+= 紫色硬幣
+
+Treasure Tokens
+= 寶藏代幣
+
+Gold Cards
+= 金卡
+
+EVP
+= EVP
+
+HC
+= HC
+
+NBIO
+= NBIO
+
+Scott
+= Scott
+
+Kim
+= Kim
+
+Stephen Stills
+= Stephen Stills
+
+Ramona
+= Ramona
+
+Cyloop
+= Cyloop
+
+Quick Cyloop
+= Quick Cyloop
+
+Recovery Smash
+= Recovery Smash
+
+Air Trick
+= Air Trick
+
+Sonic Boom
+= Sonic Boom
+
+Loop Kick
+= Loop Kick
+
+Spin Slash
+= Spin Slash
+
+Stomp Attack
+= Stomp Attack
+
+Homing Shot
+= Homing Shot
+
+Cross Slash
+= Cross Slash
+
+Auto Combo
+= Auto Combo
+
+Slot 1: parts
+= 存檔位 1：零件
+
+Slot 1: condition
+= 存檔位 1：狀況
+
+Slot 1: podracers
+= 存檔位 1：飛梭賽車
+
+Slot 2: parts
+= 存檔位 2：零件
+
+Slot 2: condition
+= 存檔位 2：狀況
+
+Slot 2: podracers
+= 存檔位 2：飛梭賽車
+
+Slot 3: parts
+= 存檔位 3：零件
+
+Slot 3: condition
+= 存檔位 3：狀況
+
+Slot 3: podracers
+= 存檔位 3：飛梭賽車
+
+Slot 4: parts
+= 存檔位 4：零件
+
+Slot 4: condition
+= 存檔位 4：狀況
+
+Slot 4: podracers
+= 存檔位 4：飛梭賽車
+
 Game screen: the Pokédex and the high scores of both tables
 = 遊戲畫面：寶可夢圖鑑和兩張球檯的最高分
 
@@ -79591,6 +79780,192 @@ Demolition Shot option
 
 Stage select
 = 關卡選擇
+
+A GameCube save (.gci). You can change money and the level, HP and stats of all six characters.
+= GameCube 存檔（.gci）。可以修改：金錢、六名角色的等級、生命和屬性。
+
+Game screen: money and the level, HP and stats of all six characters
+= 遊戲畫面：金錢、六名角色的等級、生命和屬性
+
+Deck class
+= 牌組等級
+
+A GameCube save (.gci). You can change the party's TP and the experience of every character.
+= GameCube 存檔（.gci）。可以修改：隊伍的 TP、每名角色的經驗值。
+
+Game screen: the party's TP and the experience of every character
+= 遊戲畫面：隊伍的 TP、每名角色的經驗值
+
+A GameCube save (.gci). You can change money, Happy Points, and battery.
+= GameCube 存檔（.gci）。可以修改：金錢、Happy Points、電量。
+
+Game screen: money, Happy Points, and battery
+= 遊戲畫面：金錢、Happy Points、電量
+
+Happy Points
+= Happy Points
+
+Max battery
+= 最大電量
+
+A GameCube save (.gci). You can change SB Points and reputation.
+= GameCube 存檔（.gci）。可以修改：SB Points、聲望。
+
+Game screen: SB Points and reputation
+= 遊戲畫面：SB Points、聲望
+
+SB Points
+= SB Points
+
+A GameCube save (.gci). You can change skill points.
+= GameCube 存檔（.gci）。可以修改：技能點。
+
+A GameCube save (.gci). You can change studs and the minikits of every chapter.
+= GameCube 存檔（.gci）。可以修改：Studs、每章的迷你套件。
+
+Game screen: studs and the minikits of every chapter
+= 遊戲畫面：Studs、每章的迷你套件
+
+Slot 1: Episode I
+= 槽位1：第I部
+
+Slot 1: Episode II
+= 槽位1：第II部
+
+Slot 1: Episode III
+= 槽位1：第III部
+
+Slot 2: Episode I
+= 槽位2：第I部
+
+Slot 2: Episode II
+= 槽位2：第II部
+
+Slot 2: Episode III
+= 槽位2：第III部
+
+Slot 3: Episode I
+= 槽位3：第I部
+
+Slot 3: Episode II
+= 槽位3：第II部
+
+Slot 3: Episode III
+= 槽位3：第III部
+
+A GameCube save (.gci). You can change studs, finished chapters, minikits, gold bricks, and red bricks.
+= GameCube 存檔（.gci）。可以修改：Studs、已完成的章節、迷你套件、金磚、紅磚。
+
+Game screen: studs, finished chapters, minikits, gold bricks, and red bricks
+= 遊戲畫面：Studs、已完成的章節、迷你套件、金磚、紅磚
+
+Episode IV
+= 第IV部
+
+Story unlocked
+= 劇情已解鎖
+
+Story done
+= 劇情已完成
+
+Free play unlocked
+= 自由模式已解鎖
+
+Free play done
+= 自由模式已完成
+
+Gold brick
+= 金磚
+
+Episode V
+= 第V部
+
+Episode VI
+= 第VI部
+
+A GameCube save (.gci). You can change how many of each card you own.
+= GameCube 存檔（.gci）。可以修改：每張卡牌的數量。
+
+Game screen: how many of each card you own
+= 遊戲畫面：每張卡牌的數量
+
+A GameCube save (.gci). You can change the skill in each element and how many of each card you own.
+= GameCube 存檔（.gci）。可以修改：各元素的技能、每張卡牌的數量。
+
+Game screen: the skill in each element and how many of each card you own
+= 遊戲畫面：各元素的技能、每張卡牌的數量
+
+A GameCube save (.gci). You can change money.
+= GameCube 存檔（.gci）。可以修改：金錢。
+
+A GameCube save (.gci). You can change points, continues, and suits.
+= GameCube 存檔（.gci）。可以修改：點數、繼續次數、防護衣。
+
+Game screen: points, continues, and suits
+= 遊戲畫面：點數、繼續次數、防護衣
+
+Slot 1: suits
+= 槽位1：防護衣
+
+Slot 2: suits
+= 槽位2：防護衣
+
+Slot 3: suits
+= 槽位3：防護衣
+
+Slot 4: suits
+= 槽位4：防護衣
+
+Slot 5: suits
+= 槽位5：防護衣
+
+A GameCube save (.gci). You can change Manliness points and SpongeBob's and Patrick's upgrades.
+= GameCube 存檔（.gci）。可以修改：男子氣概點數、海綿寶寶和派大星的升級。
+
+Game screen: Manliness points and SpongeBob's and Patrick's upgrades
+= 遊戲畫面：男子氣概點數、海綿寶寶和派大星的升級
+
+Manliness points
+= 男子氣概點數
+
+SpongeBob
+= 海綿寶寶
+
+Upgrade 1
+= 升級 1
+
+Upgrade 2
+= 升級 2
+
+Upgrade 3
+= 升級 3
+
+Upgrade 4
+= 升級 4
+
+Patrick
+= 派大星
+
+A GameCube save (.gci). You can change the experience, super moves and upgrades of both heroes.
+= GameCube 存檔（.gci）。可以修改：兩位英雄的經驗值、超級招式和升級。
+
+Game screen: the experience, super moves and upgrades of both heroes
+= 遊戲畫面：兩位英雄的經驗值、超級招式和升級
+
+Upgrade 5
+= 升級 5
+
+shared_card_1.mcd, <save>.mcs (one save per card slot), <game>.gci
+= shared_card_1.mcd、<save>.mcs（每個儲存卡槽一個存檔）、<game>.gci
+
+A GameCube save (.gci). You can change units.
+= GameCube 存檔（.gci）。可以修改：貨幣。
+
+A GameCube save (.gci). You can change coins and lives.
+= GameCube 存檔（.gci）。可以修改：硬幣和生命數。
+
+Game screen: coins and lives
+= 遊戲畫面：硬幣和生命數
 
 1-Ups
 = 1UP
@@ -80023,6 +80398,12 @@ inventory.rage in the folder of a save (GAMES-AUTOSAVE, GAMES-RAGE_<number>)
 
 Game screen: the artifacts you have found, with money and upgrade levels shown
 = 遊戲畫面：已找到的神器；金錢和升級等級僅供查看
+
+A GameCube save (.gci). You can change coins.
+= GameCube 存檔（.gci）。可以修改：硬幣。
+
+Game screen: every Pokémon in the boxes: level, nature, held item, moves, friendship, IVs and EVs
+= 遊戲畫面：盒子裡的每隻寶可夢：等級、性格、攜帶物品、招式、親密度、個體值和努力值
 
 Big Renewal Bean
 = Big Renewal Bean

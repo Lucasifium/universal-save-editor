@@ -1,0 +1,16 @@
+name = "FIFA Street (GameCube)"
+tab = "Player"
+accent = [60, 140, 80]
+kind = "FIFA Street (GameCube) save"
+markers = ["/Player/SB Points"]
+subtitle = "A GameCube save (.gci). You can change SB Points and reputation."
+tiles = [
+    ["SB Points", "/Player/SB Points"],
+]
+
+[[sections]]
+title = "General"
+rows = [
+    ["SB Points", "/Player/SB Points"],
+    ["Reputation", "/Player/Reputation"],
+]
