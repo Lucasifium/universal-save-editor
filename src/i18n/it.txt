@@ -10850,7 +10850,7 @@ Gunslinger
 = Gunslinger
 
 Healer
-= Healer
+= Guaritore
 
 Healing charge
 = Carica di cura
@@ -18434,7 +18434,7 @@ Encyclopedia
 = Enciclopedia
 
 Endurance
-= Resistenza
+= Tempra
 
 Enemies
 = Nemici
@@ -82688,6 +82688,68 @@ save_<date>.save from TYPHOON\\USERS\\<name>\\SAVES in the game's folder. The am
 
 Demon {0}
 = Demone {0}
+Game screen: the ghosts you have met and the key items you hold
+= Schermata di gioco: i fantasmi che hai incontrato e gli oggetti chiave che possiedi
+
+save_slot_NN.do from the Cloud folder inside the game's folder. The ghosts you have met and the key items you hold. Close the game first.
+= save_slot_NN.do dalla cartella Cloud nella cartella del gioco. I fantasmi che hai incontrato e gli oggetti chiave che possiedi. Chiudi prima il gioco.
+
+Pocong
+= Pocong
+
+Karasukan
+= Karasukan
+
+Dark Shade
+= Dark Shade
+
+Gore Surgeon
+= Gore Surgeon
+
+Kuntilanak
+= Kuntilanak
+
+Macan
+= Macan
+
+Tuyul
+= Tuyul
+
+Dark Linda
+= Dark Linda
+
+Buto Ijo
+= Buto Ijo
+
+Palasik
+= Palasik
+
+Pocong Pacul
+= Pocong Pacul
+
+Genderuwo
+= Genderuwo
+
+Blorong
+= Blorong
+
+Clarity
+= Lucidità
+
+Curing
+= Guarigione
+
+Restore
+= Ripristino
+
+Missile launcher
+= Lanciamissili
+
+Race track {0}
+= Circuito {0}
+
+Storage chest
+= Forziere
 
 # src/fmt/pc/first_light.rs
 data.save in Steam\\userdata\\<account>\\3768760\\remote\\KntSlotSaveFile-0 and its neighbours, one folder per save slot. Your instinct, the supplies your gadgets use up and the difficulty at the last checkpoint. The index.save beside it stays as it is. Close the game and turn Steam Cloud off for it first.

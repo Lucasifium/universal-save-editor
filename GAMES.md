@@ -421,7 +421,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>D</strong> (163)</summary>
+<summary><strong>D</strong> (164)</summary>
 
 | Game | Screen |
 |---|---|
@@ -556,6 +556,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Drakensang: River of Time | *Heroes*: each hero's level, adventure points (earned and to spend), life, endurance, astral energy, the eight attributes and every talent, with the party slot to tell your party from the cutscene copies, in `savegame.dsa`. |
 | Drakensang: The Dark Eye | *Heroes*: each hero's level, adventure points (earned and to spend), life, endurance, astral energy, the eight attributes and every talent, with the party slot to tell your party from the cutscene copies, in `savegame.dsa`. |
 | Draugen | *Journal*: journal pages and map drawings, from `SaveGame.sav`. |
+| DreadOut 2 | *Ghosts*: tick the ghosts you have met, and see the chapter and the key items you hold. |
 | DreamWorks Dragons Dawn of New Riders | *Scribbler*: extra hearts, resources, and the axe, hammer and sword levels. |
 | DREDGE | *Angler*: funds, hull tier, sanity and the catch counts (rod, nets, crabs, aberrations, relics), from `dredge-save0.bin`. |
 | Dressmaker | *Shop*: your gold. |

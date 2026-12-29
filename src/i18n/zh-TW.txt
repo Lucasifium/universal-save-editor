@@ -10850,7 +10850,7 @@ Gunslinger
 = Gunslinger
 
 Healer
-= Healer
+= 治療者
 
 Healing charge
 = 治療充能
@@ -18402,7 +18402,7 @@ Encyclopedia
 = 百科全書
 
 Endurance
-= 耐力
+= 體魄
 
 Enemies
 = 敵人
@@ -82683,6 +82683,68 @@ save_<date>.save from TYPHOON\\USERS\\<name>\\SAVES in the game's folder. The am
 
 Demon {0}
 = 仲魔 {0}
+Game screen: the ghosts you have met and the key items you hold
+= 遊戲畫面：遇到過的幽靈和持有的關鍵物品
+
+save_slot_NN.do from the Cloud folder inside the game's folder. The ghosts you have met and the key items you hold. Close the game first.
+= 遊戲資料夾中 Cloud 資料夾裡的 save_slot_NN.do。遇到過的幽靈和持有的關鍵物品。請先關閉遊戲。
+
+Pocong
+= Pocong
+
+Karasukan
+= Karasukan
+
+Dark Shade
+= Dark Shade
+
+Gore Surgeon
+= Gore Surgeon
+
+Kuntilanak
+= Kuntilanak
+
+Macan
+= Macan
+
+Tuyul
+= Tuyul
+
+Dark Linda
+= Dark Linda
+
+Buto Ijo
+= Buto Ijo
+
+Palasik
+= Palasik
+
+Pocong Pacul
+= Pocong Pacul
+
+Genderuwo
+= Genderuwo
+
+Blorong
+= Blorong
+
+Clarity
+= 清明
+
+Curing
+= 治癒
+
+Restore
+= 恢復
+
+Missile launcher
+= 飛彈發射器
+
+Race track {0}
+= 賽道 {0}
+
+Storage chest
+= 儲物箱
 
 # src/fmt/pc/first_light.rs
 data.save in Steam\\userdata\\<account>\\3768760\\remote\\KntSlotSaveFile-0 and its neighbours, one folder per save slot. Your instinct, the supplies your gadgets use up and the difficulty at the last checkpoint. The index.save beside it stays as it is. Close the game and turn Steam Cloud off for it first.

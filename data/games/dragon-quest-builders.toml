@@ -23,7 +23,7 @@ names = [
 ]
 
 [[tables]]
-title = "Chest"
+title = "Storage chest"
 path = "/Chest"
 cols = [["Item number", "/Item number"], ["Count", "/Count"]]
 names = [

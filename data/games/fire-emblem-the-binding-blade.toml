@@ -36,10 +36,10 @@ title = "Weapon experience"
 path = "/Weapon experience"
 cols = [
     ["Sword", "/Sword"],
-    ["Lance", "/Lance"],
+    ["Lances", "/Lance"],
     ["Axe", "/Axe"],
     ["Bow", "/Bow"],
-    ["Staff", "/Staff"],
+    ["Staves", "/Staff"],
     ["Anima", "/Anima"],
     ["Light", "/Light"],
     ["Dark", "/Dark"],

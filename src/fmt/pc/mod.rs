@@ -25,6 +25,7 @@ mod deaths_gambit;
 mod deathwatch;
 mod dinner_with_an_owl;
 mod doom_legacy;
+mod dreadout2;
 mod fantasy_general;
 mod first_light;
 mod flatout;
@@ -110,6 +111,7 @@ pub const READERS: &[Format] = &[
     (deaths_gambit::looks, deaths_gambit::parse),
     (deathwatch::looks, deathwatch::parse),
     (dinner_with_an_owl::looks, dinner_with_an_owl::parse),
+    (dreadout2::looks, dreadout2::parse),
     (doom_legacy::looks, doom_legacy::parse),
     (fantasy_general::looks, fantasy_general::parse),
     (flatout::looks, flatout::parse),

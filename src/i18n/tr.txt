@@ -10850,7 +10850,7 @@ Gunslinger
 = Gunslinger
 
 Healer
-= Healer
+= Şifacı
 
 Healing charge
 = İyileştirme yükü
@@ -18434,7 +18434,7 @@ Encyclopedia
 = Ansiklopedi
 
 Endurance
-= Dayanıklılık
+= Direnç
 
 Enemies
 = Düşmanlar
@@ -82683,6 +82683,68 @@ save_<date>.save from TYPHOON\\USERS\\<name>\\SAVES in the game's folder. The am
 
 Demon {0}
 = İblis {0}
+Game screen: the ghosts you have met and the key items you hold
+= Oyun ekranı: karşılaştığınız hayaletler ve elinizdeki anahtar eşyalar
+
+save_slot_NN.do from the Cloud folder inside the game's folder. The ghosts you have met and the key items you hold. Close the game first.
+= Oyun klasöründeki Cloud klasöründen save_slot_NN.do. Karşılaştığınız hayaletler ve elinizdeki anahtar eşyalar. Önce oyunu kapatın.
+
+Pocong
+= Pocong
+
+Karasukan
+= Karasukan
+
+Dark Shade
+= Dark Shade
+
+Gore Surgeon
+= Gore Surgeon
+
+Kuntilanak
+= Kuntilanak
+
+Macan
+= Macan
+
+Tuyul
+= Tuyul
+
+Dark Linda
+= Dark Linda
+
+Buto Ijo
+= Buto Ijo
+
+Palasik
+= Palasik
+
+Pocong Pacul
+= Pocong Pacul
+
+Genderuwo
+= Genderuwo
+
+Blorong
+= Blorong
+
+Clarity
+= Berraklık
+
+Curing
+= Şifa
+
+Restore
+= Yenileme
+
+Missile launcher
+= Füze rampası
+
+Race track {0}
+= Pist {0}
+
+Storage chest
+= Sandık
 
 # src/fmt/pc/first_light.rs
 data.save in Steam\\userdata\\<account>\\3768760\\remote\\KntSlotSaveFile-0 and its neighbours, one folder per save slot. Your instinct, the supplies your gadgets use up and the difficulty at the last checkpoint. The index.save beside it stays as it is. Close the game and turn Steam Cloud off for it first.
