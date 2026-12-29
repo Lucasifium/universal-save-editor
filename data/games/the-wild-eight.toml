@@ -1,0 +1,21 @@
+name = "The Wild Eight"
+tab = "Survivor"
+accent = [90, 140, 180]
+kind = "The Wild Eight player"
+markers = ["/Skills"]
+subtitle = '''Player.byte from Documents\TheWildEight. Skill levels and how many of each item the backpack holds. Close the game first.'''
+tiles = []
+
+[[tables]]
+title = "Skills"
+path = "/Skills"
+cols = [
+    ["Level", "/Level"],
+]
+
+[[tables]]
+title = "Backpack"
+path = "/Backpack"
+cols = [
+    ["Count", "/Count"],
+]

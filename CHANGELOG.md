@@ -28,6 +28,7 @@
 - New game: Paper Sorcerer (money and the level and class level of each active character).
 - New game: Rudolph The Red Nosed Reindeer (your money).
 - New game: Skyhill (health, food, level, experience, skill points and the three stats).
+- New game: Suikoden III (PlayStation 2) (potch, level and experience of every character, skill points, and stats).
 - New game: Suikoden Tactics (PlayStation 2) (potch, skill points, experience of every character, stats, rune levels, and items in the bag).
 - New game: Suikoden V (PlayStation 2) (potch, party SP, level and experience of every character, HP, and skill ranks).
 - New game: Super Meat Boy 3D (each level's light and dark completion, bandage and deaths).
@@ -44,6 +45,7 @@
 - Red Dead Redemption 2: PlayStation 4 saves open and edit.
 - Resident Evil 0 and Resident Evil HD Remaster: Switch saves open and edit.
 - Resident Evil 5 and 6: PlayStation 4 saves open and edit.
+- New games: 10 Million Pixels, A Juggler's Tale, BIOS, Bright Memory, Cloud Cutter, DC's Justice League: Cosmic Chaos, Deer Hunter: Reloaded, Doors: Paradox, Frontline Zed, Gemini: Heroes Reborn, Hoa, Lego Builder's Journey, Metal Garden, REZ PLZ, Serial Cleaner, Slotbound and The Long Return.
 - Grand Theft Auto V: story saves made after the August 2024 update, and those of the Enhanced version, open.
 - The Witcher 3: saves of a new character, with no skill point spent yet, open.
 - Kingdom Come: Deliverance II: saves from recent patches show Henry's money and items.
@@ -74,6 +76,7 @@
 - CloverPit: a new screen for clover tickets, spins, interest rate and run counts.
 - Kingdom Rush 6: Genesis TD: a new screen for gems, difficulty, items, the stars on each level and each hero's experience.
 - Risk of Rain Returns: a new screen for totals and records across your runs.
+- New games: Death's Gambit, GRIS, Hunting Unlimited 2011, Jaws Unleashed, Mad Riders, Magicka, Mega Man X8, Ninja Gaiden 4, One Piece: Unlimited World Red, River City Ransom: Underground, Sanguo Lizhi Zhuan 2, Sudden Strike 4, The Admin, The Walking Dead: Survival Instinct, The Wild Eight, Thea: The Awakening, Virtual City, Warhammer 40,000: Deathwatch and Xin Shenqi Chuanshuo 3.
 - New game: Revenge of the Savage Planet (stash, bag and cash). Its saves opened on the screen of Journey to the Savage Planet before.
 - New game: Metal Gear Solid V: Ground Zeroes (best scores and times of the missions).
 - Remnant 2 has its own screens: traits, materials, consumables and gear levels of every character, and what your campaign and adventure rolled.

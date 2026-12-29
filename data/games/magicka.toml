@@ -1,0 +1,26 @@
+name = "Magicka"
+tab = "Magicks"
+accent = [160, 60, 60]
+kind = "Magicka campaign"
+markers = ["/Magicks"]
+subtitle = '''campaign.sav from <install folder>\SaveData. Which Magicks each player has learned. Close the game first.'''
+tiles = []
+
+[[tables]]
+title = "Players"
+path = "/Players"
+cols = [
+    ["Name", "/Name"],
+    ["Staff", "/Staff"],
+    ["Weapon", "/Weapon"],
+]
+
+[[tables]]
+title = "Magicks"
+path = "/Magicks"
+cols = [
+    ["Player 1", "/Player 1"],
+    ["Player 2", "/Player 2"],
+    ["Player 3", "/Player 3"],
+    ["Player 4", "/Player 4"],
+]

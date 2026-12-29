@@ -1,0 +1,15 @@
+name = "Hunting Unlimited 2011"
+tab = "Hunter"
+accent = [110, 130, 60]
+kind = "Hunting Unlimited 2011 save"
+markers = ["/Hunter/Points"]
+subtitle = '''A .sdb file. Points. Close the game first.'''
+tiles = [
+    ["Points", "/Hunter/Points"],
+]
+
+[[sections]]
+title = "Hunter"
+rows = [
+    ["Points", "/Hunter/Points"],
+]
