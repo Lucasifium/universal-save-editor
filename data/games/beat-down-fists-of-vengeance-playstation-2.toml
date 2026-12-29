@@ -88,18 +88,3 @@ title = "Slot 6: items"
 path = "/Slot 6/Items"
 name = []
 cols = [["Quantity", ""]]
-    ["Money", "/Fighter/Money"],
-    ["Level", "/Fighter/Level"],
-[[sections]]
-title = "Fighter"
-rows = [
-    ["Money", "/Fighter/Money"],
-    ["Level", "/Fighter/Level"],
-    ["Experience", "/Fighter/Experience"],
-]
-
-[[tables]]
-title = "Items"
-path = "/Items"
-name = []
-cols = [["Quantity", ""]]
