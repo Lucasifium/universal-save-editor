@@ -70387,6 +70387,213 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 {0}: bonuses
 = {0}：加成
 
+AC60000.sl2 from %APPDATA%\\ArmoredCore6\\<SteamID>. COAM, loghunt points and the best rank of each replay mission. Close the game first and let Steam Cloud finish.
+= %APPDATA%\ArmoredCore6\<SteamID> 中的 AC60000.sl2。COAM、猎取日志点数和每个可重玩任务的最佳评级。请先关闭游戏并等待 Steam 云同步完成。
+
+SpSave_v2_<n>.sgd from Steam\\userdata\\<id>\\209000\\remote. Experience, level and difficulty. Close the game first and let Steam Cloud finish.
+= Steam\userdata\<id>\209000\remote 中的 SpSave_v2_<n>.sgd。经验、等级和难度。请先关闭游戏并等待 Steam 云同步完成。
+
+Saves from Saved Games\\Quantic Dream\\Detroit Become Human. A checkpoint has how the characters get along, from -100 to 100, and what has happened so far. Options.qdsav has the Extras menu and the magazines you have read. Close the game first.
+= Saved Games\Quantic Dream\Detroit Become Human 中的存档。检查点记录角色之间的关系（-100 到 100）和目前发生过的事件。Options.qdsav 记录额外内容菜单和读过的杂志。请先关闭游戏。
+
+Save files from Documents\\Marvel's Spider-Man 2. Skill points and tech parts. Close the game first.
+= Documents\Marvel's Spider-Man 2 中的存档。技能点和科技零件。请先关闭游戏。
+
+Save files from Documents\\Marvel's Spider-Man Miles Morales. Experience, skill points, activity tokens and tech parts. Close the game first.
+= Documents\Marvel's Spider-Man Miles Morales 中的存档。经验、技能点、活动代币和科技零件。请先关闭游戏。
+
+Save files from Documents\\Marvel's Spider-Man Remastered. Experience, skill points and tokens. Close the game first.
+= Documents\Marvel's Spider-Man Remastered 中的存档。经验、技能点和代币。请先关闭游戏。
+
+save_<id>.sav from %APPDATA%\\Games By Malcs\\Melvor Idle 2. Gold and other currencies, skill experience and the items in your bank. The total level follows. Close the game first.
+= %APPDATA%\Games By Malcs\Melvor Idle 2 中的 save_<id>.sav。金币和其他货币、技能经验以及银行里的物品。总等级会随之调整。请先关闭游戏。
+
+gamedata.sav from Steam\\userdata\\<id>\\241930\\remote. Level, experience, ability points and Mirian for both games in the file. Close the game first and let Steam Cloud finish.
+= Steam\userdata\<id>\241930\remote 中的 gamedata.sav。文件中两个游戏的等级、经验、能力点和米利安。请先关闭游戏并等待 Steam 云同步完成。
+
+World saves from %LOCALAPPDATA%\\RSDragonwilds\\Saved\\SaveGames. What lies in chests and the custom difficulty settings. Close the game first.
+= %LOCALAPPDATA%\RSDragonwilds\Saved\SaveGames 中的世界存档。箱子里的物品和自定义难度设置。请先关闭游戏。
+
+World files (.db) from %APPDATA%\\Axolot Games\\Scrap Mechanic\\User\\User_<id>\\Save. How many of each item you carry and keep in chests. Tools are left alone. Close the game first.
+= %APPDATA%\Axolot Games\Scrap Mechanic\User\User_<id>\Save 中的世界文件（.db）。你携带的和箱子里的每种物品的数量。工具保持不变。请先关闭游戏。
+
+SaveGameData files from %LOCALAPPDATA%\\SilentHill2\\Saved\\SaveGames. Health, drinks, syringes and ammunition. You can change an amount once you have picked up at least one. Close the game first.
+= %LOCALAPPDATA%\SilentHill2\Saved\SaveGames 中的 SaveGameData 文件。生命值、饮料、注射器和弹药。至少捡到过一个之后才能更改数量。请先关闭游戏。
+
+Player.sav from %LOCALAPPDATA%\\SurrounDead\\Saved\\SaveGames\\<slot>. Level, skill points, passive skills and needs. Close the game first.
+= %LOCALAPPDATA%\SurrounDead\Saved\SaveGames\<slot> 中的 Player.sav。等级、技能点、被动技能和需求。请先关闭游戏。
+
+COAM
+= COAM
+
+Loghunt points
+= 猎取日志点数
+
+Connor and Hank
+= 康纳与汉克
+
+Kara and Alice
+= 卡拉与爱丽丝
+
+Connor: software instability
+= 康纳：软件不稳定
+
+Connor and Amanda
+= 康纳与阿曼达
+
+Kara and Luther
+= 卡拉与卢瑟
+
+Markus and North
+= 马库斯与诺丝
+
+Markus and Josh
+= 马库斯与乔许
+
+Markus and Simon
+= 马库斯与赛门
+
+Markus: standing in Jericho
+= 马库斯：在耶利哥的声望
+
+Public opinion
+= 公众舆论
+
+Bonus points spent
+= 已花费的奖励点数
+
+Picture {0}
+= 图片 {0}
+
+Artwork
+= 原画
+
+Artwork {0}
+= 原画 {0}
+
+Making of
+= 制作花絮
+
+Video {0}
+= 视频 {0}
+
+Soundtrack
+= 原声音乐
+
+Track {0}
+= 曲目 {0}
+
+Read
+= 已读
+
+Magazine {0}
+= 杂志 {0}
+
+Tech parts
+= 科技零件
+
+Activity tokens
+= 活动代币
+
+Crime tokens
+= 犯罪代币
+
+Base tokens
+= 基地代币
+
+Backpack tokens
+= 背包代币
+
+Landmark tokens
+= 地标代币
+
+Research tokens
+= 研究代币
+
+Mirian
+= 米利安
+
+Game 1
+= 游戏 1
+
+Game 2
+= 游戏 2
+
+No building stability
+= 无建筑稳定性
+
+All building pieces unlocked
+= 已解锁所有建筑部件
+
+All crafting recipes unlocked
+= 已解锁所有制作配方
+
+Building cost (times)
+= 建造成本（倍率）
+
+Crafting cost (times)
+= 制作成本（倍率）
+
+Processing speed (times)
+= 加工速度（倍率）
+
+Peaceful enemies
+= 敌人不主动攻击
+
+Containers
+= 容器
+
+James
+= 詹姆斯
+
+Heavy bleeding
+= 大量出血
+
+Broken bone
+= 骨折
+
+Passive skill levels
+= 被动技能等级
+
+Passive skill experience
+= 被动技能经验
+
+Game screen: COAM, loghunt points and the best rank of each replay mission
+= 游戏界面：COAM、猎取日志点数和每个可重玩任务的最佳评级
+
+Game screen: experience, level and difficulty
+= 游戏界面：经验、等级和难度
+
+Game screen: how the characters get along, what has happened in the story, the bonus points, everything in the Extras menu and the magazines you have read
+= 游戏界面：角色之间的关系、剧情中发生过的事件、奖励点数、额外内容菜单的全部项目和读过的杂志
+
+Game screen: skill points and tech parts
+= 游戏界面：技能点和科技零件
+
+Game screen: experience, skill points and tokens
+= 游戏界面：经验、技能点和代币
+
+Game screen: experience, skill points, activity tokens and tech parts
+= 游戏界面：经验、技能点、活动代币和科技零件
+
+Game screen: gold and the other currencies, skill experience and the items in the bank
+= 游戏界面：金币和其他货币、技能经验以及银行里的物品
+
+Game screen: level, experience, ability points and Mirian
+= 游戏界面：等级、经验、能力点和米利安
+
+Game screen: what lies in the chests, and the custom difficulty settings
+= 游戏界面：箱子里的物品和自定义难度设置
+
+Game screen: how many of each item you carry and keep in chests
+= 游戏界面：你携带的和箱子里的每种物品的数量
+
+Game screen: health, health drinks, syringes, ammunition and what is loaded
+= 游戏界面：生命值、饮料、注射器、弹药和已装填的子弹
+
+Game screen: level, skill points, passive skills, health and needs
+= 游戏界面：等级、技能点、被动技能、生命值和需求
+
 SaveGame files from %LOCALAPPDATA%\Breathedge\Saved\SaveGames. Close the game first.
 = 位于 %LOCALAPPDATA%\Breathedge\Saved\SaveGames 的 SaveGame。请先关闭游戏。
 
@@ -73831,14 +74038,8 @@ Squad 2
 Squad 3
 = 小队 3
 
-Spirit stones
-= 灵石
-
 Max mood
 = 心情上限
-
-Comprehension
-= 悟性
 
 The .cache files of a save, in %USERPROFILE%\AppData\LocalLow\guigugame\guigubahuang\Steam\CacheData. Open them one at a time: the screen shows on the one that holds the characters. Your cultivator is the first of them. Close the game first.
 = 存档的 .cache 文件位于 %USERPROFILE%\AppData\LocalLow\guigugame\guigubahuang\Steam\CacheData。请逐个打开：在保存角色的那个文件上会显示此界面。你的修士是其中第一个。请先关闭游戏。
@@ -74610,6 +74811,288 @@ Challenge 29
 
 Challenge 30
 = 挑战 30
+
+save0000.sav from the game's save folder. Halos, lollipops and what is equipped. Close the emulator first.
+= 游戏存档文件夹中的 save0000.sav。可编辑光环、棒棒糖和已装备的物品。请先关闭模拟器。
+
+GameData.bin from the game's save folder. Lives, unlocked episodes, and the Super Gems, challenge and Pixel Toad of every course. Close the emulator first.
+= 游戏存档文件夹中的 GameData.bin。可编辑生命数、已解锁的章节，以及每个关卡的超级宝石、挑战和像素奇诺比奥。请先关闭模拟器。
+
+ProfileData from the save folder on a PlayStation 2 card. Your cash. Close the emulator first.
+= PlayStation 2 记忆卡存档文件夹中的 ProfileData。可编辑现金。请先关闭模拟器。
+
+The cartridge save of the American or European game, from an emulator or a cartridge reader. Gil, every clan member's level, stats and abilities, and every item. Close the emulator first.
+= 美版或欧版游戏的卡带存档，来自模拟器或卡带读取器。可编辑吉尔、每位团员的等级、属性和能力，以及所有道具。请先关闭模拟器。
+
+One save slot of the save folder on a PlayStation 2 card. Gold, casino chips and health. Close the emulator first.
+= PlayStation 2 记忆卡存档文件夹中的一个存档位。可编辑金币、赌场筹码和生命值。请先关闭模拟器。
+
+One save slot of the save folder on a PlayStation 2 card. Your money. Close the emulator first.
+= PlayStation 2 记忆卡存档文件夹中的一个存档位。可编辑金钱。请先关闭模拟器。
+
+The cartridge save of the DS game. The drivers, karts and cups you have unlocked, every cup's trophy and rank, and the rank of every mission. Close the emulator first.
+= DS 游戏的卡带存档。可编辑已解锁的车手、赛车和杯赛，每个杯赛的奖杯和评级，以及每个任务的评级。请先关闭模拟器。
+
+A .gci file of a GameCube memory card, from an emulator or a memory card manager. Pokos, sprays, the Pikmin in the Onions and the ship, and equipment of every slot in use. Close the emulator first.
+= GameCube 记忆卡的 .gci 文件，来自模拟器或记忆卡管理工具。可编辑每个已用存档位的 Poko、喷雾、洋葱和飞船中的皮克敏，以及装备。请先关闭模拟器。
+
+A day's save from the game's save folder. How much juice is left and how many Pikmin of each color are in the Onion. Close the emulator first.
+= 游戏存档文件夹中某一天的存档。可编辑剩余果汁量和洋葱中各颜色皮克敏的数量。请先关闭模拟器。
+
+A .gci file of a GameCube memory card, from an emulator or a memory card manager. Fox's scarabs, health, magic and BafomDads, and Tricky's energy, of every slot in use. Close the emulator first.
+= GameCube 记忆卡的 .gci 文件，来自模拟器或记忆卡管理工具。可编辑每个已用存档位中 Fox 的圣甲虫、生命值、魔力和 BafomDad，以及 Tricky 的能量。请先关闭模拟器。
+
+The cartridge save of the Super Nintendo game, from an emulator or a cartridge reader. The exits found and switch palaces of every slot in use. Close the emulator first.
+= 超级任天堂游戏的卡带存档，来自模拟器或卡带读取器。可编辑每个已用存档位的已找到出口数和开关宫殿。请先关闭模拟器。
+
+A .gci file of a GameCube memory card, or the save folder on a PlayStation 2 card. Viewtiful Points, life and VFX Power of every slot in use. Close the emulator first.
+= GameCube 记忆卡的 .gci 文件，或 PlayStation 2 记忆卡上的存档文件夹。可编辑每个已用存档位的 Viewtiful 点数、生命和 VFX 能量。请先关闭模拟器。
+
+Slot00 (one file for each slot) from the game's save folder. Your coins. Close the emulator first.
+= 游戏存档文件夹中的 Slot00（每个存档位一个文件）。可编辑金币。请先关闭模拟器。
+
+Unlocked episodes
+= 已解锁的章节
+
+Episode 1
+= 第 1 章
+
+Episode 2
+= 第 2 章
+
+Episode 3
+= 第 3 章
+
+Bonus episode
+= 奖励章节
+
+Special episode
+= 特别章节
+
+Helmets
+= 头盔
+
+Karts
+= 赛车
+
+Grand Prix
+= 大奖赛
+
+Switch Palaces
+= 开关宫殿
+
+savedata.dat from the game's save folder. Beads, and the stamp patches, flowers and wool of every level. Close the emulator first.
+= 游戏存档文件夹中的 savedata.dat。可编辑珠子，以及每个关卡的印章布贴、花朵和毛线。请先关闭模拟器。
+
+A .vms or .dci file of a Dreamcast memory card. Your hero's stats, health and gold. Close the emulator first.
+= Dreamcast 记忆卡的 .vms 或 .dci 文件。可编辑英雄的属性、生命值和金币。请先关闭模拟器。
+
+A .vms or .dci file of a Dreamcast memory card. The money for the Item Shop. Close the emulator first.
+= Dreamcast 记忆卡的 .vms 或 .dci 文件。可编辑道具商店用的钱。请先关闭模拟器。
+
+The cartridge save of the Nintendo 64 game, from an emulator or a cartridge reader. Red Gems. Close the emulator first.
+= 任天堂 64 游戏的卡带存档，来自模拟器或卡带读取器。可编辑红宝石。请先关闭模拟器。
+
+VR
+= VR
+
+Midas's Testament
+= Midas's Testament
+
+<save>.vms or .dci
+= <存档>.vms 或 .dci
+
+BASLUS-21503GODHD000 and up inside the save folder
+= 存档文件夹中的 BASLUS-21503GODHD000 及之后的文件
+
+BISLPS-25505S00 and up inside the save folder
+= 存档文件夹中的 BISLPS-25505S00 及之后的文件
+
+ProfileData inside the save folder
+= 存档文件夹中的 ProfileData
+
+save0000.sav and up
+= save0000.sav 及之后
+
+single0.sav and up
+= single0.sav 及之后
+
+All abilities
+= 所有能力
+
+All flowers and wool
+= 所有花朵和毛线
+
+All stamp patches
+= 所有印章布贴
+
+Beads
+= 珠子
+
+Bloody Rose Lollipop
+= 血玫瑰棒棒糖
+
+Mega Bloody Rose Lollipop
+= 超级血玫瑰棒棒糖
+
+Green Herb Lollipop
+= 绿草药棒棒糖
+
+Mega Green Herb Lollipop
+= 超级绿草药棒棒糖
+
+Purple Magic Lollipop
+= 紫魔法棒棒糖
+
+Mega Purple Magic Lollipop
+= 超级紫魔法棒棒糖
+
+Yellow Moon Lollipop
+= 黄月棒棒糖
+
+Mega Yellow Moon Lollipop
+= 超级黄月棒棒糖
+
+Red Hot Shot
+= Red Hot Shot
+
+Blue, bud
+= 蓝，花苞
+
+Blue, flower
+= 蓝，花
+
+Blue, leaf
+= 蓝，叶
+
+Red, bud
+= 红，花苞
+
+Red, flower
+= 红，花
+
+Red, leaf
+= 红，叶
+
+Rock, bud
+= 岩石，花苞
+
+Rock, flower
+= 岩石，花
+
+Rock, leaf
+= 岩石，叶
+
+Winged, bud
+= 羽翅，花苞
+
+Winged, flower
+= 羽翅，花
+
+Winged, leaf
+= 羽翅，叶
+
+Yellow, bud
+= 黄，花苞
+
+Yellow, flower
+= 黄，花
+
+Yellow, leaf
+= 黄，叶
+
+Pikmin
+= 皮克敏
+
+Pixel Toad
+= 像素奇诺比奥
+
+Super Gem 1
+= 超级宝石 1
+
+Super Gem 2
+= 超级宝石 2
+
+Super Gem 3
+= 超级宝石 3
+
+Casino chips
+= 赌场筹码
+
+Costume
+= 服装
+
+Energy Crystals
+= 能量水晶
+
+Red Gems
+= 红宝石
+
+VFX Power
+= VFX 能量
+
+Viewtiful Points
+= Viewtiful 点数
+
+Weapon Attack
+= 武器攻击力
+
+Weapon Defense
+= 武器防御力
+
+The cartridge save of the Game Boy Advance game, from an emulator or a cartridge reader. The Energy Crystals of every slot in use. Close the emulator first.
+= Game Boy Advance 游戏的卡带存档，来自模拟器或卡带读取器。可编辑每个已用存档位的能量水晶。请先关闭模拟器。
+
+The emulator's memory card folder: Flycast keeps its cards in its data folder, and the cards' own managers save one file for each game
+= 模拟器的记忆卡文件夹：Flycast 把记忆卡放在它的数据文件夹中，记忆卡管理工具则为每个游戏保存一个文件
+
+Game screen: Energy Crystals of every slot
+= 游戏界面：每个存档位的能量水晶
+
+Game screen: Red Gems
+= 游戏界面：红宝石
+
+Game screen: beads, stamp patches, flowers and wool
+= 游戏界面：珠子、印章布贴、花朵和毛线
+
+Game screen: exits found and switch palaces of all three slots
+= 游戏界面：三个存档位的已找到出口数和开关宫殿
+
+Game screen: for every slot in use the Pokos, sprays, how many Pikmin of each color you have, and equipment
+= 游戏界面：每个已用存档位的 Poko、喷雾、各颜色皮克敏的数量和装备
+
+Game screen: for every slot in use the Viewtiful Points, life and VFX Power
+= 游戏界面：每个已用存档位的 Viewtiful 点数、生命和 VFX 能量
+
+Game screen: for every slot in use the scarabs, heart containers, health, magic, BafomDads and Tricky's energy
+= 游戏界面：每个已用存档位的圣甲虫、心之容器、生命值、魔力、BafomDad 和 Tricky 的能量
+
+Game screen: gil, every clan member's level, stats and abilities, and every item
+= 游戏界面：吉尔、每位团员的等级、属性和能力，以及所有道具
+
+Game screen: gold, casino chips and health
+= 游戏界面：金币、赌场筹码和生命值
+
+Game screen: halos, lollipops, weapons, accessories and costume
+= 游戏界面：光环、棒棒糖、武器、饰品和服装
+
+Game screen: how many Pikmin of each color you have, and juice
+= 游戏界面：各颜色皮克敏的数量和果汁
+
+Game screen: lives, episodes, and the Super Gems and challenge of every course
+= 游戏界面：生命数、章节，以及每个关卡的超级宝石和挑战
+
+Game screen: money for the Item Shop
+= 游戏界面：道具商店用的钱
+
+Game screen: unlocked drivers, karts and cups, trophies, ranks and missions
+= 游戏界面：已解锁的车手、赛车和杯赛，奖杯、评级和任务
+
+Game screen: your cash
+= 游戏界面：你的现金
+
+Game screen: your hero's stats, health and gold
+= 游戏界面：英雄的属性、生命值和金币
 
 crocsworld (title id 010025200FC54000). How many levels are finished in each half, which opens the ones after them. Close the game first.
 = crocsworld（标题 ID 010025200FC54000）。上下两部分各完成的关卡数，决定之后关卡的开放。请先关闭游戏。

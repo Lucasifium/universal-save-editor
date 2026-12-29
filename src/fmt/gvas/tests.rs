@@ -38,6 +38,36 @@ fn easy_multi_save_player() {
     }
 }
 
+/// Unreal 5: places in doubles, and a second set for the body the player moves.
+#[test]
+fn easy_multi_save_player_and_body() {
+    let ints = |list: &[(&str, i32)]| {
+        let mut v: Vec<u8> = list.iter().flat_map(|(n, x)| prop(n, "IntProperty", &[], &x.to_le_bytes(), false)).collect();
+        v.extend(fs("None"));
+        v
+    };
+    let sized = |v: Vec<u8>| [&(v.len() as u32).to_le_bytes()[..], &v].concat();
+    let part = |name: &str, v: Vec<u8>| [sized(name.as_bytes().to_vec()), vec![9; 80], sized(v)].concat();
+    let one = 1u32.to_le_bytes().to_vec();
+    let body = [
+        vec![5; 24], sized([ints(&[("Money", 7)]), vec![0; 8]].concat()), one.clone(), part("Kdudk", ints(&[("Current", 3)])),
+        vec![6; 48], sized(ints(&[("Look", 1)])), one, part("Gd`ksg", ints(&[("Now", 80)])),
+        vec![0; 8], fs("/Game/Levels/World"),
+    ]
+    .concat();
+    let d = sized(body);
+    let mut t = parse_multi_save(&d).unwrap();
+    assert_eq!((&t.view["Level"]["Current"], &t.view["Body"]["Look"], &t.view["Body"]["Health"]["Now"]), (&json!(3), &json!(1), &json!(80)));
+    assert_eq!(t.to_bytes().unwrap(), d);
+    t.set("/Body/Health/Now", json!(100)).unwrap();
+    let back = parse_multi_save(&t.to_bytes().unwrap()).unwrap();
+    assert_eq!((&back.view["Body"]["Health"]["Now"], &back.view["Money"]), (&json!(100), &json!(7)));
+    // The other files are one list behind its own size.
+    let list = sized(sized(ints(&[("Slots", 4), ("Days", 12), ("Hours", 5), ("Minutes", 30)])));
+    let t = parse_multi_save(&list).unwrap();
+    assert_eq!((t.to_bytes().unwrap(), &t.view["Days"]), (list, &json!(12)));
+}
+
 /// Doubling this length wraps to nothing where a size has 32 bits, as it does in a browser.
 #[test]
 fn a_text_length_too_big_to_double_is_refused() {

@@ -2460,13 +2460,13 @@ fn pages_state_the_current_game_count() {
     pages.push(("save-manager/".into(), page("t", "d", "save-manager/", &save_manager_body(), "{}")));
     let (pc, console) = crate::games::shown_counts();
     for (path, html) in &pages {
-        // Every "N+" big enough to be a game count is the rounded count of the catalog ("590+").
+        // Every "N+" big enough to be a game count is a rounded count of the catalog ("590+").
         let b = html.as_bytes();
         for (i, _) in html.match_indices('+') {
             let start = b[..i].iter().rposition(|c| !c.is_ascii_digit()).map_or(0, |k| k + 1);
             let n: usize = html[start..i].parse().unwrap_or(0);
             if n >= 300 {
-                assert_eq!(n, pc, "{path}: states an old game count near {:?}", &html[start.saturating_sub(40)..i + 1]);
+                assert!(n == pc || n == console, "{path}: states an old game count near {:?}", &html[start.saturating_sub(40)..i + 1]);
             }
         }
         let alt = html.split("og:image:alt\" content=\"").nth(1).and_then(|s| s.split('"').next()).unwrap_or("");
