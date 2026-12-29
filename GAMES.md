@@ -26,7 +26,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>A</strong> (96)</summary>
+<summary><strong>A</strong> (100)</summary>
 
 | Game | Screen |
 |---|---|
@@ -134,7 +134,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>B</strong> (91)</summary>
+<summary><strong>B</strong> (93)</summary>
 
 | Game | Screen |
 |---|---|
@@ -235,7 +235,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>C</strong> (114)</summary>
+<summary><strong>C</strong> (116)</summary>
 
 | Game | Screen |
 |---|---|
@@ -359,7 +359,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>D</strong> (146)</summary>
+<summary><strong>D</strong> (147)</summary>
 
 | Game | Screen |
 |---|---|
@@ -427,8 +427,8 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Depth Hunter 2: Deep Dive | *Diver*: coins, gold coins and experience. |
 | Descent 3 | *Ship*: shields, energy, score, weapons and ammo, with the level shown |
 | Desperados III | *Ammunition*: the ammunition John Cooper, Doc McCoy, Hector Mendoza and Kate O'Hara carry in a saved level. |
-| Destroy All Humans! (2020) | Crypto's DNA, the currency for weapon, saucer and ability upgrades. |
 | Destination: Treasure Island | *Story*: the state of puzzles and items under the names the game uses |
+| Destroy All Humans! (2020) | Crypto's DNA, the currency for weapon, saucer and ability upgrades. |
 | Destroy All Humans! 2 - Reprobed | *Crypto*: DNA and FuroTech Cells, both spent on upgrades |
 | Deus Ex (2000) | JC Denton: credits, skill points, bioelectric energy, health per body part, ammo, medkits and other item counts, and skill and augmentation levels. Values the game left out can't be set. |
 | Deus Ex: Mankind Divided | *Adam*: credits, Praxis kits, crafting parts and each ammo stack, with total experience and progress to the next Praxis kit shown. Close the game and turn Steam Cloud off for it first, or Steam may bring the old save back. |
@@ -514,7 +514,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>E</strong> (43)</summary>
+<summary><strong>E</strong> (44)</summary>
 
 | Game | Screen |
 |---|---|
@@ -646,7 +646,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>G</strong> (70)</summary>
+<summary><strong>G</strong> (72)</summary>
 
 | Game | Screen |
 |---|---|
@@ -726,7 +726,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>H</strong> (69)</summary>
+<summary><strong>H</strong> (70)</summary>
 
 | Game | Screen |
 |---|---|
@@ -977,7 +977,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>M</strong> (105)</summary>
+<summary><strong>M</strong> (107)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1265,7 +1265,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>Q</strong> (6)</summary>
+<summary><strong>Q</strong> (8)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1281,7 +1281,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>R</strong> (89)</summary>
+<summary><strong>R</strong> (90)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1379,7 +1379,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>S</strong> (188)</summary>
+<summary><strong>S</strong> (190)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1577,7 +1577,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>T</strong> (188)</summary>
+<summary><strong>T</strong> (195)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1810,7 +1810,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>V</strong> (19)</summary>
+<summary><strong>V</strong> (21)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1839,7 +1839,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>W</strong> (63)</summary>
+<summary><strong>W</strong> (65)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1971,7 +1971,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>Z</strong> (7)</summary>
+<summary><strong>Z</strong> (8)</summary>
 
 | Game | Screen |
 |---|---|
