@@ -8,6 +8,9 @@
 - New game: Unpacking (stickers).
 - New game: Metal Gear Solid 3: Snake Eater in the Master Collection (ammunition and statistics).
 - New game: S.T.A.L.K.E.R.: Lost Alpha (money, supplies, ammo, and the condition of weapons and suits).
+- New game: Sega Superstars Tennis (PlayStation 2) (the scores in all ten high score tables).
+- New game: WWF WrestleMania 2000 (N64, emulator saves) (every wrestler's name and ring name, for each of the four outfits).
+- New game: WCW/nWo Revenge (N64, emulator saves) (every wrestler's name and ring name, for each of the four outfits).
 - New game: Baten Kaitos I & II HD Remaster (money and the level, HP and stats of all six characters of the first game).
 - New game: Dungeon Keeper, with Deeper Dungeons (gold, and the rooms, spells, traps and doors you can use).
 - New game: Yo-kai Watch 2 for the 3DS (money, the level of each Yo-kai, items and equipment).
