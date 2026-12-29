@@ -80727,3 +80727,160 @@ systemData (title id 01007AD00013E000)
 
 wiiking2.sav (title id 01002DA013484000)
 = wiiking2.sav (title id 01002DA013484000)
+
+# src/fmt/pc/the_surge.rs
+
+autosave0.sav and its neighbours from Steam\\userdata\\<account>\\378540\\remote. Your tech scrap, and the upgrade materials you hold. Close the game first.
+= autosave0.sav e i file accanto, da Steam\userdata\<account>\378540\remote. I tuoi rottami tecnologici e i materiali di potenziamento che possiedi. Chiudi prima il gioco.
+
+autosave0.sav and its neighbours from Steam\\userdata\\<account>\\644830\\remote. Your tech scrap. Close the game first.
+= autosave0.sav e i file accanto, da Steam\userdata\<account>\644830\remote. I tuoi rottami tecnologici. Chiudi prima il gioco.
+
+Core level
+= Livello del nucleo
+
+Tech scrap carried
+= Rottami tecnologici addosso
+
+Tech scrap banked
+= Rottami tecnologici depositati
+
+Tier 1
+= Livello 1
+
+Tier 2
+= Livello 2
+
+Tier 3
+= Livello 3
+
+Tier 4
+= Livello 4
+
+Tier 5
+= Livello 5
+
+Tier 6
+= Livello 6
+
+Tier 7
+= Livello 7
+
+Tier 8
+= Livello 8
+
+Tier 9
+= Livello 9
+
+Tier 10
+= Livello 10
+
+Game screen: tech scrap. Core level and upgrade materials are shown
+= Schermata di gioco: rottami tecnologici. Il livello del nucleo e i materiali di potenziamento sono mostrati
+
+Game screen: tech scrap. Core level is shown
+= Schermata di gioco: rottami tecnologici. Il livello del nucleo è mostrato
+
+# src/fmt/pc/pvz_replanted.rs
+
+0.pb.dat from %LOCALAPPDATA%\\PopCap Games\\PvZ Replanted\\<Steam id>. Money, the Adventure level, game modes and Crazy Dave's shop. Close the game first.
+= 0.pb.dat da %LOCALAPPDATA%\PopCap Games\PvZ Replanted\<Steam id>. Denaro, livello Avventura, modalità di gioco e negozio di Crazy Dave. Chiudi prima il gioco.
+
+Zen Garden plants
+= Piante del giardino zen
+
+Mini-games unlocked
+= Minigiochi sbloccati
+
+Puzzle mode unlocked
+= Modalità Puzzle sbloccata
+
+Survival mode unlocked
+= Modalità Sopravvivenza sbloccata
+
+Crazy Dave's shop
+= Negozio di Crazy Dave
+
+Game screen: money, Adventure level and completions, game modes and Crazy Dave's shop
+= Schermata di gioco: denaro, livello e completamenti di Avventura, modalità di gioco e negozio di Crazy Dave
+
+# src/fmt/pc/darkness2.rs
+
+CONTINUE.SAV from %APPDATA%\\DarknessII\\<Steam id>. The essence you can spend at a talent shrine. Close the game first.
+= CONTINUE.SAV da %APPDATA%\DarknessII\<Steam id>. L'essenza che puoi spendere in un altare dei talenti. Chiudi prima il gioco.
+
+Jackie
+= Jackie
+
+Essence to spend
+= Essenza da spendere
+
+Talents bought
+= Talenti acquistati
+
+Darkness guns
+= Armi dell'Oscurità
+
+Game screen: essence to spend. Talents and ammo are shown
+= Schermata di gioco: essenza da spendere. Talenti e munizioni sono mostrati
+
+# src/fmt/pc/blood_knights.rs
+
+autosave0.sav and its neighbours from Documents\\BloodKnights\\save. Your gold. Close the game first.
+= autosave0.sav e i file accanto, da Documents\BloodKnights\save. Il tuo oro. Chiudi prima il gioco.
+
+# src/fmt/onimusha2.rs
+
+data001Slot.bin in Steam\\userdata\\<account>\\3046600\\remote\\win64_save, which holds all save slots. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Money, souls and the counts of items, ammunition and gifts in every used slot. Close the game and turn Steam Cloud off for it first.
+= data001Slot.bin in Steam\userdata\<account>\3046600\remote\win64_save, che contiene tutti gli slot. La chiave propria del salvataggio lo apre e il suo checksum viene rifatto al salvataggio; resta legato all'account che l'ha creato. Denaro, anime e quantità di oggetti, munizioni e regali di ogni slot usato. Chiudi prima il gioco e disattiva Steam Cloud per esso.
+
+Slot 17
+= Slot 17
+
+Slot 18
+= Slot 18
+
+Slot 19
+= Slot 19
+
+Slot 20
+= Slot 20
+
+Slot 9: items
+= Slot 9: oggetti
+
+Slot 10: items
+= Slot 10: oggetti
+
+Slot 11: items
+= Slot 11: oggetti
+
+Slot 12: items
+= Slot 12: oggetti
+
+Slot 13: items
+= Slot 13: oggetti
+
+Slot 14: items
+= Slot 14: oggetti
+
+Slot 15: items
+= Slot 15: oggetti
+
+Slot 16: items
+= Slot 16: oggetti
+
+Slot 17: items
+= Slot 17: oggetti
+
+Slot 18: items
+= Slot 18: oggetti
+
+Slot 19: items
+= Slot 19: oggetti
+
+Slot 20: items
+= Slot 20: oggetti
+
+Game screen: money, souls, items, ammunition and gifts in every slot
+= Schermata di gioco: denaro, anime, oggetti, munizioni e regali di ogni slot

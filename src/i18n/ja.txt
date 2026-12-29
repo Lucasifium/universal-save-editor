@@ -80726,3 +80726,160 @@ systemData (title id 01007AD00013E000)
 
 wiiking2.sav (title id 01002DA013484000)
 = wiiking2.sav (title id 01002DA013484000)
+
+# src/fmt/pc/the_surge.rs
+
+autosave0.sav and its neighbours from Steam\\userdata\\<account>\\378540\\remote. Your tech scrap, and the upgrade materials you hold. Close the game first.
+= Steam\userdata\<account>\378540\remote の autosave0.sav と隣のファイル。テックスクラップと、所持している強化素材。先にゲームを閉じてください。
+
+autosave0.sav and its neighbours from Steam\\userdata\\<account>\\644830\\remote. Your tech scrap. Close the game first.
+= Steam\userdata\<account>\644830\remote の autosave0.sav と隣のファイル。テックスクラップ。先にゲームを閉じてください。
+
+Core level
+= コアレベル
+
+Tech scrap carried
+= 所持テックスクラップ
+
+Tech scrap banked
+= 預けたテックスクラップ
+
+Tier 1
+= ランク1
+
+Tier 2
+= ランク2
+
+Tier 3
+= ランク3
+
+Tier 4
+= ランク4
+
+Tier 5
+= ランク5
+
+Tier 6
+= ランク6
+
+Tier 7
+= ランク7
+
+Tier 8
+= ランク8
+
+Tier 9
+= ランク9
+
+Tier 10
+= ランク10
+
+Game screen: tech scrap. Core level and upgrade materials are shown
+= ゲーム画面: テックスクラップ。コアレベルと強化素材は表示のみ
+
+Game screen: tech scrap. Core level is shown
+= ゲーム画面: テックスクラップ。コアレベルは表示のみ
+
+# src/fmt/pc/pvz_replanted.rs
+
+0.pb.dat from %LOCALAPPDATA%\\PopCap Games\\PvZ Replanted\\<Steam id>. Money, the Adventure level, game modes and Crazy Dave's shop. Close the game first.
+= %LOCALAPPDATA%\PopCap Games\PvZ Replanted\<Steam id> の 0.pb.dat。お金、アドベンチャーのレベル、ゲームモード、Crazy Dave の店。先にゲームを閉じてください。
+
+Zen Garden plants
+= 禅ガーデンの植物
+
+Mini-games unlocked
+= ミニゲーム解放
+
+Puzzle mode unlocked
+= パズルモード解放
+
+Survival mode unlocked
+= サバイバルモード解放
+
+Crazy Dave's shop
+= Crazy Dave の店
+
+Game screen: money, Adventure level and completions, game modes and Crazy Dave's shop
+= ゲーム画面: お金、アドベンチャーのレベルとクリア回数、ゲームモード、Crazy Dave の店
+
+# src/fmt/pc/darkness2.rs
+
+CONTINUE.SAV from %APPDATA%\\DarknessII\\<Steam id>. The essence you can spend at a talent shrine. Close the game first.
+= %APPDATA%\DarknessII\<Steam id> の CONTINUE.SAV。タレントの祭壇で使えるエッセンス。先にゲームを閉じてください。
+
+Jackie
+= Jackie
+
+Essence to spend
+= 使えるエッセンス
+
+Talents bought
+= 購入したタレント
+
+Darkness guns
+= ダークネスガン
+
+Game screen: essence to spend. Talents and ammo are shown
+= ゲーム画面: 使えるエッセンス。タレントと弾薬は表示のみ
+
+# src/fmt/pc/blood_knights.rs
+
+autosave0.sav and its neighbours from Documents\\BloodKnights\\save. Your gold. Close the game first.
+= Documents\BloodKnights\save の autosave0.sav と隣のファイル。ゴールド。先にゲームを閉じてください。
+
+# src/fmt/onimusha2.rs
+
+data001Slot.bin in Steam\\userdata\\<account>\\3046600\\remote\\win64_save, which holds all save slots. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Money, souls and the counts of items, ammunition and gifts in every used slot. Close the game and turn Steam Cloud off for it first.
+= Steam\userdata\<account>\3046600\remote\win64_save の data001Slot.bin。すべてのスロットが入っています。セーブ自身の鍵で開き、保存時にチェックサムを作り直します。作成したアカウントに結び付いたままです。使用中の各スロットのお金、ソウル、アイテム・弾薬・ギフトの数。先にゲームを閉じ、このゲームの Steam クラウドをオフにしてください。
+
+Slot 17
+= スロット17
+
+Slot 18
+= スロット18
+
+Slot 19
+= スロット19
+
+Slot 20
+= スロット20
+
+Slot 9: items
+= スロット 9: アイテム
+
+Slot 10: items
+= スロット 10: アイテム
+
+Slot 11: items
+= スロット 11: アイテム
+
+Slot 12: items
+= スロット 12: アイテム
+
+Slot 13: items
+= スロット 13: アイテム
+
+Slot 14: items
+= スロット 14: アイテム
+
+Slot 15: items
+= スロット 15: アイテム
+
+Slot 16: items
+= スロット 16: アイテム
+
+Slot 17: items
+= スロット 17: アイテム
+
+Slot 18: items
+= スロット 18: アイテム
+
+Slot 19: items
+= スロット 19: アイテム
+
+Slot 20: items
+= スロット 20: アイテム
+
+Game screen: money, souls, items, ammunition and gifts in every slot
+= ゲーム画面: 全スロットのお金、ソウル、アイテム、弾薬、ギフト

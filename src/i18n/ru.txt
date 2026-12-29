@@ -80721,3 +80721,160 @@ systemData (title id 01007AD00013E000)
 
 wiiking2.sav (title id 01002DA013484000)
 = wiiking2.sav (title id 01002DA013484000)
+
+# src/fmt/pc/the_surge.rs
+
+autosave0.sav and its neighbours from Steam\\userdata\\<account>\\378540\\remote. Your tech scrap, and the upgrade materials you hold. Close the game first.
+= autosave0.sav и соседние файлы из Steam\userdata\<account>\378540\remote. Ваш технолом и имеющиеся материалы для улучшения. Сначала закройте игру.
+
+autosave0.sav and its neighbours from Steam\\userdata\\<account>\\644830\\remote. Your tech scrap. Close the game first.
+= autosave0.sav и соседние файлы из Steam\userdata\<account>\644830\remote. Ваш технолом. Сначала закройте игру.
+
+Core level
+= Уровень ядра
+
+Tech scrap carried
+= Технолом с собой
+
+Tech scrap banked
+= Технолом в банке
+
+Tier 1
+= Уровень 1
+
+Tier 2
+= Уровень 2
+
+Tier 3
+= Уровень 3
+
+Tier 4
+= Уровень 4
+
+Tier 5
+= Уровень 5
+
+Tier 6
+= Уровень 6
+
+Tier 7
+= Уровень 7
+
+Tier 8
+= Уровень 8
+
+Tier 9
+= Уровень 9
+
+Tier 10
+= Уровень 10
+
+Game screen: tech scrap. Core level and upgrade materials are shown
+= Экран игры: технолом. Уровень ядра и материалы для улучшения показаны
+
+Game screen: tech scrap. Core level is shown
+= Экран игры: технолом. Уровень ядра показан
+
+# src/fmt/pc/pvz_replanted.rs
+
+0.pb.dat from %LOCALAPPDATA%\\PopCap Games\\PvZ Replanted\\<Steam id>. Money, the Adventure level, game modes and Crazy Dave's shop. Close the game first.
+= 0.pb.dat из %LOCALAPPDATA%\PopCap Games\PvZ Replanted\<Steam id>. Деньги, уровень приключения, режимы игры и магазин Crazy Dave. Сначала закройте игру.
+
+Zen Garden plants
+= Растения в дзен-саду
+
+Mini-games unlocked
+= Мини-игры открыты
+
+Puzzle mode unlocked
+= Режим головоломок открыт
+
+Survival mode unlocked
+= Режим выживания открыт
+
+Crazy Dave's shop
+= Магазин Crazy Dave
+
+Game screen: money, Adventure level and completions, game modes and Crazy Dave's shop
+= Экран игры: деньги, уровень и прохождения приключения, режимы игры и магазин Crazy Dave
+
+# src/fmt/pc/darkness2.rs
+
+CONTINUE.SAV from %APPDATA%\\DarknessII\\<Steam id>. The essence you can spend at a talent shrine. Close the game first.
+= CONTINUE.SAV из %APPDATA%\DarknessII\<Steam id>. Эссенция, которую можно потратить у алтаря талантов. Сначала закройте игру.
+
+Jackie
+= Jackie
+
+Essence to spend
+= Доступная эссенция
+
+Talents bought
+= Купленные таланты
+
+Darkness guns
+= Оружие Тьмы
+
+Game screen: essence to spend. Talents and ammo are shown
+= Экран игры: доступная эссенция. Таланты и патроны показаны
+
+# src/fmt/pc/blood_knights.rs
+
+autosave0.sav and its neighbours from Documents\\BloodKnights\\save. Your gold. Close the game first.
+= autosave0.sav и соседние файлы из Documents\BloodKnights\save. Ваше золото. Сначала закройте игру.
+
+# src/fmt/onimusha2.rs
+
+data001Slot.bin in Steam\\userdata\\<account>\\3046600\\remote\\win64_save, which holds all save slots. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Money, souls and the counts of items, ammunition and gifts in every used slot. Close the game and turn Steam Cloud off for it first.
+= data001Slot.bin в Steam\userdata\<account>\3046600\remote\win64_save, где лежат все слоты. Сохранение открывается собственным ключом, а его контрольная сумма пересчитывается при записи; оно остаётся привязанным к создавшему его аккаунту. Деньги, души и количество предметов, боеприпасов и подарков в каждом занятом слоте. Сначала закройте игру и отключите для неё Steam Cloud.
+
+Slot 17
+= Слот 17
+
+Slot 18
+= Слот 18
+
+Slot 19
+= Слот 19
+
+Slot 20
+= Слот 20
+
+Slot 9: items
+= Слот 9: предметы
+
+Slot 10: items
+= Слот 10: предметы
+
+Slot 11: items
+= Слот 11: предметы
+
+Slot 12: items
+= Слот 12: предметы
+
+Slot 13: items
+= Слот 13: предметы
+
+Slot 14: items
+= Слот 14: предметы
+
+Slot 15: items
+= Слот 15: предметы
+
+Slot 16: items
+= Слот 16: предметы
+
+Slot 17: items
+= Слот 17: предметы
+
+Slot 18: items
+= Слот 18: предметы
+
+Slot 19: items
+= Слот 19: предметы
+
+Slot 20: items
+= Слот 20: предметы
+
+Game screen: money, souls, items, ammunition and gifts in every slot
+= Экран игры: деньги, души, предметы, боеприпасы и подарки в каждом слоте

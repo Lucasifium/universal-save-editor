@@ -402,6 +402,7 @@ pub mod pdx_player;
 pub mod rise_of_industry;
 pub mod rimworld;
 pub(crate) mod oni;
+pub mod onimusha2;
 pub mod oni_map;
 pub mod owlcat;
 pub mod re_requiem;

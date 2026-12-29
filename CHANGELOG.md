@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+- New game: The Surge (tech scrap).
+- New game: The Surge 2 (tech scrap).
+- New game: Onimusha 2: Samurai's Destiny (2025) (money, souls, items, ammunition and gifts in every slot).
+- New game: Plants vs. Zombies: Replanted (money, the Adventure level, game modes and Crazy Dave's shop).
+- New game: The Darkness II (essence).
+- New game: Blood Knights (gold).
+- New game: Dark Souls II, the original release (DARKSII0000.sl2) (the same screen as Scholar of the First Sin).
 - New game: Pokémon Box Ruby & Sapphire (GameCube): every Pokémon in the boxes.
 - New game: Donkey Konga (GameCube) (coins).
 - New game: The Polar Express (GameCube) (coins and lives).

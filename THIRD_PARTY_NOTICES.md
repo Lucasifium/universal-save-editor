@@ -46,7 +46,9 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [mhrise-save-editor (Monster Hunter Rise "Citrus" save layer and its curve table, ported)](https://github.com/ChevalGrand/mhrise-save-editor) | ChevalGrand | MIT |
 | [KatanaSaveDataResigner (Koei Tecmo Nioh, Wo Long, Fatal Frame II and Stranger of Paradise encryption and checksums, ported; its test files used for checks only)](https://github.com/mi5hmash/KatanaSaveDataResigner) | Michał Gębicki | MIT |
 | [LimebrellaSharp (Resident Evil 4 "Lime" save layer, ported)](https://github.com/mi5hmash/LimebrellaSharp) | Michał Gębicki | MIT |
-| [AutostrongSharp ("Autostrong" save layer; the Devil May Cry 5 key from its game profile, ported; public Devil May Cry 5 sample save from savegame.pro used for checks only, not included)](https://github.com/mi5hmash/AutostrongSharp) | Michał Gębicki | MIT |
+| [BinderTool (the key of the original Dark Souls II saves)](https://github.com/Atvaark/BinderTool) | Atvaark | MIT |
+| [pvz-replanted-save (Plants vs. Zombies: Replanted profile layout, ported)](https://github.com/rh33t/pvz-replanted-save) | rh33t | MIT |
+| [AutostrongSharp ("Autostrong" save layer; the Devil May Cry 5 and Onimusha 2 keys from its game profiles, ported; public Devil May Cry 5 sample save from savegame.pro used for checks only, not included)](https://github.com/mi5hmash/AutostrongSharp) | Michał Gębicki | MIT |
 | [oni-save-parser (Oxygen Not Included save layout)](https://github.com/RoboPhred/oni-save-parser) | RoboPhred | MIT |
 | [liblcf (RPG Maker 2000 and 2003 save and database chunk numbers)](https://github.com/EasyRPG/liblcf) | liblcf authors | MIT |
 | [Gibbed.MassEffect2 / Gibbed.MassEffect3 (Mass Effect save layout)](https://github.com/gibbed/Gibbed.MassEffect3) | Rick (gibbed) | Zlib |
@@ -640,7 +642,9 @@ Copyright notices of the projects above whose code or tables were used:
 - ER-Save-Editor (Elden Ring item names): ClayAmore. Licensed under Apache-2.0.
 - elden-ring-weapon-calculator (weapon upgrade levels and affinities): Copyright (c) 2022 Tom Clark <tom@tclark.io>. Licensed under MIT.
 - MandarinJuice (encrypted save layer, ported): Copyright (c) 2026 Michał Gębicki. Licensed under MIT.
-- AutostrongSharp ("Autostrong" save layer and the Devil May Cry 5 key, ported): Copyright (c) 2026 Michał Gębicki. Licensed under MIT.
+- BinderTool (Dark Souls II save key): Copyright (c) 2015 Atvaark. Licensed under MIT.
+- pvz-replanted-save (Plants vs. Zombies: Replanted profile layout, ported): Copyright (c) 2026 rh33t. Licensed under MIT.
+- AutostrongSharp ("Autostrong" save layer and the Devil May Cry 5 and Onimusha 2 keys, ported): Copyright (c) 2026 Michał Gębicki. Licensed under MIT.
 - ree-save-editor (RE Engine "Autostrong" keys and layout, ported): kvasszn. Licensed under GPL-3.0.
 - FFModdingWPF (Final Fantasy XIII item and ability tables): Copyright (c) 2023 Bartz24. Licensed under MIT.
 - oni-save-parser (Oxygen Not Included save layout): Copyright (c) 2018 RoboPhred. Licensed under MIT.
