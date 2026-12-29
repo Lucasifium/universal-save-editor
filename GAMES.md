@@ -26,7 +26,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>A</strong> (100)</summary>
+<summary><strong>A</strong> (101)</summary>
 
 | Game | Screen |
 |---|---|
@@ -44,6 +44,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | ABZÛ | *Collectibles*: the 19 shells, 12 meditation statues and 20 hidden pools, none or all of each, and whether the game is finished, from `ABZU.sav`. |
 | Ace Combat 8: Wings of Theve | *Pilot*: MRP, score and aircraft set slots, from `Campaign.sav`. |
 | Act of War: Direct Action | *Campaign*: your money, from `<save name>.sav`. |
+| Adam's Venture: Origins | *Levels*: which levels can be played. |
 | Adrenalin: Extreme Show | *Driver*: the money a new game starts with. |
 | Afterimage | *Renee*: coins, health, mana, attack, defense, potions, ingredients, food and trade goods. |
 | Agarest: Generations of War | *Party*: gold, TP, EP, and each character's level, experience, HP and stats. |
@@ -155,7 +156,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>B</strong> (95)</summary>
+<summary><strong>B</strong> (96)</summary>
 
 | Game | Screen |
 |---|---|
@@ -249,6 +250,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Brotato | *Run*: characters, items and weapons unlocked by name, the highest Danger level of each character on each map, and the career records, from `save_v3.json`. With a run in progress, also its materials, level, HP, wave and stats. |
 | Brothers in Arms: Hell's Highway | *Weapons*: the rounds loaded and spare for each weapon you carry at a checkpoint. |
 | Brütal Legend | *Campaign*: fire tributes and the difficulty. |
+| Bubble Bobble 4 Friends | *Areas*: skill levels, and the stars, high score and progress of each area. |
 | Bug Fables: The Everlasting Sapling | *Team Snakemouth*: berries, rank, experience, TP, MP and play time, the HP, attack and defense of Vi, Kabbu and Leif, the items you carry and store, key items, medals, recipes and discoveries, in `save0.dat` to `save2.dat` (PC, Switch and Xbox). |
 | Bus Flipper: Renovator Simulator | *Workshop*: money, level and experience. |
 | Bus Simulator 16 | *Company*: the company's money. |
@@ -867,7 +869,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>J</strong> (20)</summary>
+<summary><strong>J</strong> (21)</summary>
 
 | Game | Screen |
 |---|---|
@@ -876,6 +878,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Jagged Alliance 2 | *Team*: money, with the day, the time and the number of mercenaries shown. Wildfire and Unfinished Business saves open too |
 | Jagged Alliance: Back in Action | *Team*: money, and the level, experience, attributes and skills of your team and of every other mercenary. |
 | Jagged Alliance: Crossfire | *Team*: money, and the level, experience, attributes and skills of your team and of every other mercenary. |
+| James Cameron's Avatar: The Game | *Player*: points earned and the points of both sides in the conquest game. |
 | Jaws Unleashed | *Shark*: points, and how many levels are finished |
 | JDM: Japanese Drift Master | *Garage*: money, reputation and your driving records. |
 | Jet Kave Adventure | *Kave*: money, slingshot ammo, and the level of the jetpack, sack, health, weapon and slingshot. |
@@ -1179,7 +1182,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>O</strong> (30)</summary>
+<summary><strong>O</strong> (31)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1202,6 +1205,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | ONINAKI | The Watcher's level, health, experience, souls and healing charges, the record, and every daemon's rank and soul count. |
 | OpenTTD | *Companies*: each company's money, loan and maximum loan, for savegame versions up to 207. |
 | OpenXcom (X-COM: UFO Defense) | *Base*: funds, months and days passed, difficulty, the scientists and engineers not assigned to a project, every soldier's rank, missions, kills and stats, and the stores of the first three bases, from an OpenXcom or OpenXcom Extended `.sav`. |
+| Operation Matriarchy | *Player*: health and the ammunition of each weapon. |
 | Orcs Must Die! Deathtrap | *Profile*: skulls, gold skulls and rift points kept for the next mission. |
 | Ori and the Blind Forest | *Ori*: level, experience, ability points, life and energy cells, keystones, mapstones and deaths, and every skill and ability-tree upgrade to tick on or off, in Definitive Edition and original saves (`saveFile0.sav` and the others). The load menu's copy of life and energy follows. |
 | Ori and the Will of the Wisps | *Ori*: Spirit Light, Gorlek Ore, Keystones, health, energy, shard slots and the difficulty, plus every ability and spirit shard by name. |
@@ -1217,7 +1221,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>P</strong> (71)</summary>
+<summary><strong>P</strong> (72)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1238,6 +1242,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | PAYDAY: The Heist | *Crew*: the level of all four skill trees, money earned, kills and headshots with every weapon, and heists started and completed |
 | PC Building Simulator | *Builder*: cash, kudos, rent and the utility bill, from the career `.binary` save. Clean and fix every part you own in one click. |
 | Peglin | *Classes*: the classes you can play and the highest Cruciball level each has beaten. *Orbs* and *Relics*: tick any of them by name to unlock it. The totals of all runs, from `Save_0.data`. |
+| Penariums | *Arena*: coins and finished challenges. |
 | Penumbra: Black Plague | *Player*: health, flashlight battery, flare time while a flare is lit, and how many painkillers, batteries, flares and other supplies you carry |
 | Penumbra: Overture | *Player*: health, flashlight battery, flare time while a flare is lit, and how many painkillers, batteries, flares and other supplies you carry |
 | Penumbra: Requiem | *Player*: health, flashlight battery, flare time while a flare is lit, and how many painkillers, flares and other supplies you carry |
@@ -1410,7 +1415,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>S</strong> (194)</summary>
+<summary><strong>S</strong> (195)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1482,6 +1487,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Single Player Tarkov (SPT) | *Character*: level, experience, skills, trader standing and loyalty, health, and the roubles, dollars and euros stacks in the stash. *Hideout*: the level of every station except the stash. |
 | Sinner: Sacrifice for Redemption | *Knight*: souls and the times the game was finished. |
 | Ski-E-O! Ski Resort Tycoon | *Resort*: money, ticket price, experience, and the wage of the people you can hire. |
+| Skulls of the Shogun | *Campaign*: experience, unlocked levels and gold skulls. |
 | Skyhill | *Survivor*: health, food, level, experience, skill points and the three stats, from `Db.xml`. |
 | Skyrim, Fallout 4 | Character header, game time and every statistic. Skyrim (original, Special and Anniversary Edition): gold and how many of each carried item, in tabs for materials, ingredients, potions and food, arrows and bolts (about 700 named, the rest by item number, with quest items shown only). The character's real level, in the character itself and the header. New items added by name under Add items (base-game potions, food, ingredients, materials, arrows and bolts the character doesn't carry yet). The 18 skill levels (15 to 100), offered when they add up with the Skill Increases statistic. Every perk of the 18 skill trees by name, which can be raised to its top rank without perk points. The character's own health, magicka, stamina and carry weight, the dragon souls to spend, and a Spells panel by school that lists the game's spells and lets the character learn new ones. Fallout 4: bottle caps and every carried item by name in tabs for junk, ammo, weapons, aid, misc, holotapes and keys (about 1,450 named across the game and its add-ons, the rest by item number). The count of plain stacks can be changed, while items with mods, condition or a name of their own, keys and holotapes are shown only. Base-game junk, ammo and aid items the character doesn't carry can be added by name. S.P.E.C.I.A.L. (1 to 100) and the character's level, offered when the stored experience matches the level. The experience follows a level change, and no perk points are given. A Perks panel with the rank of each base-game perk, bobblehead and companion perk and the issues read of each magazine. Each perk of the S.P.E.C.I.A.L. chart can be raised to its top rank, without perk points, and the issue count of magazines whose issues all raise one perk can be changed. Names written on a non-Latin Windows can be shown in the right text encoding (Central European, Greek, Turkish, Japanese, Chinese, Korean and more) without changing the save. |
 | Slay the Spire | Gold, HP, energy, cards drawn, orb slots, ascension level, floor, act, shop removal cost and the three Heart keys. Cards, relics and potions are picked by name: add, swap or remove one, or upgrade the whole deck at once. The preferences folder's `STSData*` files (highest Ascension unlocked, wins, losses, streaks, floors, play time) and `STSUnlockProgress` (each character's unlock level and progress) open too. |
@@ -1612,7 +1618,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>T</strong> (198)</summary>
+<summary><strong>T</strong> (200)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1678,6 +1684,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | The Hong Kong Massacre | *Progress*: points, unlocked levels and the upgrades of all four weapons. |
 | The House Always Wins | *Casino*: the money of your casino, from `L_Design_NewMainWorld.sav`. |
 | The Journeyman Project 2: Buried in Time | *Agent 5*: inventory, oxygen, and the deeds that count for the score, from `<name>.sav`. |
+| The King of Fighters XIII | *Records*: hidden characters, best scores, and the hit and cancel records. |
 | The Last Hero of Nostalgaia | *Hero*: Memory, stats, and the count of each item you carry. |
 | The Last of Us Part I | *Characters*: health, supplements, parts, crafting materials, ready-made items, ammunition and the rounds loaded in each weapon for Joel and Ellie, from `USR-DATA`. |
 | The Last of Us Part II | *Characters*: health, supplements, parts, crafting materials, ready-made items, ammunition and the rounds loaded in each weapon for Ellie and Abby, from `USR-DATA`. |
@@ -1732,6 +1739,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | The Witcher 2: Assassins of Kings | *Geralt*: experience, unspent talent points and Orens, plus an *Inventory* list of every stackable item by name with its count. Other items are listed, not editable. From `ManualSave_N.sav`, `AutoSave_N.sav` or `QuickSave.sav`. |
 | The Witcher 3 | *Geralt*: crowns, level, unspent skill points and experience; the condition of every weapon and armour piece, with *Repair all items*; the count of every item he carries, *Max crafting materials* (100 each), and ingredients, runes, glyphs, dyes and food to add by name; the Gwent collection, with the missing cards to add; and a *Story* panel of about 3,000 quest facts by quest type and area (choices made, who lived, who ruled, romances). |
 | The Witcher: Enhanced Edition | *Geralt*: orens, experience, the bronze, silver and gold talents left to spend, and toxicity. *Ingredients*: how many of each you carry, up to a stack of 50, with a Max crafting materials button. *Food*: up to 10. *Potions* and *Other items* are shown only. From `<save name>.TheWitcherSave`. |
+| Thea 2: The Shattering | *Gods*: the gods and trait cards you can pick for a new game. |
 | Thea: The Awakening | *Gods*: the experience of each god |
 | theHunter: Call of the Wild | *Hunter*: cash, level, XP and the skill and perk points of the profile (`thp_player_profile_adf`). *Reserve*: every animal of a reserve with its weight, trophy score and medal, up to diamonds and Great Ones, and a button that clears the hunting pressure (`animal_population_*`). The game has no crafting materials. |
 | theHunter: Primal | *Hunter*: tokens, experience and health, from `tHPsave.sav`. |
@@ -1818,13 +1826,14 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>U</strong> (22)</summary>
+<summary><strong>U</strong> (23)</summary>
 
 | Game | Screen |
 |---|---|
 | UFO: Aftermath | *Soldiers*: stats and experience of every soldier, and the items in storage. |
 | UFO: Aftershock | *Base*: resources, the items in storage and the experience of every soldier. |
 | UFO: Extraterrestrials | *Campaign*: money, staff, soldiers' attributes and the stores of each base. |
+| UK Truck Simulator | The same screen as Euro Truck Simulator 2: money, reputation points, the truck's odometer and fuel, garages and visited cities. |
 | Ultima I: The First Age of Darkness | *Character*: race, class, hit points, coin, experience, food, attributes, gems, and every weapon, armor and spell by name |
 | Ultima II: The Revenge of the Enchantress | *Character*: race, class, hit points, gold, experience, food, attributes, torches, keys and tools, and every weapon, armor, spell and item by name |
 | Ultima III: Exodus | *Characters*: class, race, status, hit points, experience, attributes, gold, food, torches, gems, keys and powders, and every weapon and armor by name |
@@ -2010,7 +2019,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>Z</strong> (8)</summary>
+<summary><strong>Z</strong> (9)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2022,6 +2031,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Zombie Panic in Wonderland DX | *Story run*: lives, credits and ammo of the story run in progress. |
 | Zombie Shooter | *Player*: money, experience and level-ups to spend. |
 | Zombotron | *Player*: level, experience, stats, coins and ammo for each save slot. |
+| Zorro The Chronicles | *Zorro*: Zorro Points. |
 
 </details>
 

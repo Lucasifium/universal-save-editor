@@ -74392,6 +74392,225 @@ Heavy axe
 game.bo2 in the folder of each save
 = 每个存档文件夹中的 game.bo2
 
+Game screen: the levels you can play
+= 游戏界面：可以游玩的关卡
+
+AVAutoSave from Steam\userdata\<account>\400360\remote. The levels you can play. Close the game first.
+= Steam\userdata\<account>\400360\remote 中的 AVAutoSave。可以游玩的关卡。请先关闭游戏。
+
+Game screen: skill levels, and the stars, high score and progress of each area
+= 游戏界面：技能等级，以及每个区域的星星、最高分和进度
+
+BBSaveData from %USERPROFILE%\AppData\LocalLow\co_jp_taito\BUBBLE_BOBBLE_4_FRIENDS\BBSave. Skill levels, and the stars, high score and progress of each area. Skills and stars go up to 3. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\co_jp_taito\BUBBLE_BOBBLE_4_FRIENDS\BBSave 中的 BBSaveData。技能等级，以及每个区域的星星、最高分和进度。技能和星星最高为 3。请先关闭游戏。
+
+Game screen: points earned and the points of both sides in the conquest game
+= 游戏界面：获得的点数以及征服游戏中双方的点数
+
+<date and time>.sav from Documents\My Games\Avatar\Saved Games. Points earned and the points of both sides in the conquest game. Close the game first.
+= Documents\My Games\Avatar\Saved Games 中的 <date and time>.sav。获得的点数以及征服游戏中双方的点数。请先关闭游戏。
+
+Game screen: health and the ammunition of each weapon
+= 游戏界面：生命值和每件武器的弹药
+
+save<NN>.sav, autosave<NN>.sav, quicksave<NN>.sav from <install folder>\Saves. Health and the ammunition of each weapon. Close the game first.
+= <install folder>\Saves 中的 save<NN>.sav, autosave<NN>.sav, quicksave<NN>.sav。生命值和每件武器的弹药。请先关闭游戏。
+
+Game screen: coins and finished challenges
+= 游戏界面：硬币和已完成的挑战
+
+save.sav from Steam\userdata\<account>\307590\remote. Coins and finished challenges. Close the game first.
+= Steam\userdata\<account>\307590\remote 中的 save.sav。硬币和已完成的挑战。请先关闭游戏。
+
+Game screen: experience, and the unlocked levels and gold skulls of the campaign
+= 游戏界面：经验值，以及战役中已解锁的关卡和金骷髅
+
+campaign.opt from %USERPROFILE%\Saved Games\SkullsOfTheShogun. Experience, and the unlocked levels and gold skulls of the campaign. Close the game first.
+= %USERPROFILE%\Saved Games\SkullsOfTheShogun 中的 campaign.opt。经验值，以及战役中已解锁的关卡和金骷髅。请先关闭游戏。
+
+Game screen: hidden characters, best scores, and the hit and cancel records
+= 游戏界面：隐藏角色、最佳得分，以及命中和取消记录
+
+PROGRESS.BIN from Steam\userdata\<account>\222940\remote\KOFXIII. Hidden characters, best scores, and the hit and cancel records. Close the game first.
+= Steam\userdata\<account>\222940\remote\KOFXIII 中的 PROGRESS.BIN。隐藏角色、最佳得分，以及命中和取消记录。请先关闭游戏。
+
+Game screen: the gods and trait cards you can pick for a new game
+= 游戏界面：新游戏可选的神祇和特质卡
+
+PlayerProfile.ppsav from <install folder>\Thea2_Data\Profiles\<number>. The gods and trait cards you can pick for a new game. Close the game first.
+= <install folder>\Thea2_Data\Profiles\<number> 中的 PlayerProfile.ppsav。新游戏可选的神祇和特质卡。请先关闭游戏。
+
+Game screen: Zorro Points
+= 游戏界面：佐罗点数
+
+Slot<number>ZpSave.dat from %USERPROFILE%\AppData\LocalLow\BKOM Studios\Zorro The Chronicles. Zorro Points. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\BKOM Studios\Zorro The Chronicles 中的 Slot<number>ZpSave.dat。佐罗点数。请先关闭游戏。
+
+Hidden characters
+= 隐藏角色
+
+Straight wins
+= 直落获胜次数
+
+Special move hits
+= 必杀技命中次数
+
+Desperation move hits
+= 超必杀技命中次数
+
+Desperation move finishes
+= 超必杀技终结次数
+
+EX special move hits
+= EX 必杀技命中次数
+
+EX desperation move hits
+= EX 超必杀技命中次数
+
+NEOMAX hits
+= NEOMAX 命中次数
+
+NEOMAX finishes
+= NEOMAX 终结次数
+
+Drive cancels
+= Drive 取消次数
+
+Super cancels
+= 超级取消次数
+
+HD cancels
+= HD 取消次数
+
+MAX cancels
+= MAX 取消次数
+
+Target actions done
+= 完成的目标动作
+
+Trait cards
+= 特质卡
+
+New points
+= 新点数
+
+Gold skull 1
+= 金骷髅 1
+
+Gold skull 2
+= 金骷髅 2
+
+Gold skull 3
+= 金骷髅 3
+
+Challenge mode unlocked
+= 挑战模式已解锁
+
+Zorro Points
+= 佐罗点数
+
+No. {0}
+= 第 {0} 名
+
+Side {0}
+= 阵营 {0}
+
+Weapon {0}
+= 武器 {0}
+
+Area {0}
+= 区域 {0}
+
+Challenge 1
+= 挑战 1
+
+Challenge 2
+= 挑战 2
+
+Challenge 3
+= 挑战 3
+
+Challenge 4
+= 挑战 4
+
+Challenge 5
+= 挑战 5
+
+Challenge 6
+= 挑战 6
+
+Challenge 7
+= 挑战 7
+
+Challenge 8
+= 挑战 8
+
+Challenge 9
+= 挑战 9
+
+Challenge 10
+= 挑战 10
+
+Challenge 11
+= 挑战 11
+
+Challenge 12
+= 挑战 12
+
+Challenge 13
+= 挑战 13
+
+Challenge 14
+= 挑战 14
+
+Challenge 15
+= 挑战 15
+
+Challenge 16
+= 挑战 16
+
+Challenge 17
+= 挑战 17
+
+Challenge 18
+= 挑战 18
+
+Challenge 19
+= 挑战 19
+
+Challenge 20
+= 挑战 20
+
+Challenge 21
+= 挑战 21
+
+Challenge 22
+= 挑战 22
+
+Challenge 23
+= 挑战 23
+
+Challenge 24
+= 挑战 24
+
+Challenge 25
+= 挑战 25
+
+Challenge 26
+= 挑战 26
+
+Challenge 27
+= 挑战 27
+
+Challenge 28
+= 挑战 28
+
+Challenge 29
+= 挑战 29
+
+Challenge 30
+= 挑战 30
+
 Keen
 = Keen
 
