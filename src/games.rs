@@ -2968,6 +2968,7 @@ mod tests {
     /// The screens whose name in `tests/screen-samples.tsv` is a code name: the words that appear in
     /// the name of the catalog entry that holds their saves.
     const SCREEN_ALIASES: &[(&str, &[&str])] = &[
+        ("XEL", &["XEL"]),
         ("FEZ", &["FEZ"]),
         ("MDK", &["MDK"]),
         ("Bethesda", &["Skyrim", "Fallout 3", "Fallout 4", "Fallout: New Vegas", "Oblivion", "Morrowind"]),

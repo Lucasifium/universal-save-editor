@@ -70602,7 +70602,7 @@ Rare keys
 Magic ropes
 = Cordes magiques
 
-GNFSaveData (title id 010098000D646000). Online ratings and each adventure world's cleared stages. Close the game first.
+GNFSaveData (title id 010098000D646000). Online ratings and each adventure world’s cleared stages. Close the game first.
 = GNFSaveData (title id 010098000D646000). Cotes en ligne et niveaux terminés de chaque monde de l'aventure. Fermez d'abord le jeu.
 
 Solo rating
@@ -70632,7 +70632,7 @@ Projectiles dodged
 save<N>.ini (title id 010068700C70A000). Health and spirit. Close the game first.
 = save<N>.ini (title id 010068700C70A000). Santé et esprit. Fermez d'abord le jeu.
 
-SAVEDATA_CLIMAX_FIGHTERS (title id 0100BDC00A664000). Each rider's growth points and levels. Close the game first.
+SAVEDATA_CLIMAX_FIGHTERS (title id 0100BDC00A664000). Each rider’s growth points and levels. Close the game first.
 = SAVEDATA_CLIMAX_FIGHTERS (title id 0100BDC00A664000). Points de progression et niveaux de chaque Rider. Fermez d'abord le jeu.
 
 Growth points
