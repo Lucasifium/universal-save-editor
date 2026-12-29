@@ -1,0 +1,13 @@
+name = "The Touryst (Switch)"
+tab = "Player"
+accent = [40, 150, 170]
+kind = "The Touryst save"
+markers = []
+subtitle = "Close the emulator first."
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Coins", "/Player/Coins"],
+    ["Tokens", "/Player/Tokens"],
+]

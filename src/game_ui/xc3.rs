@@ -116,7 +116,7 @@ pub fn birth_by_sleep(ui: &mut Ui, cx: &mut GameCtx) {
 /// The games whose bag `trails` shows.
 pub fn has_trails_bag(kind: &str) -> bool {
     use crate::fmt::{ao, falcom, falcom_cs, reverie, sky, trails, xanadu};
-    trails::KINDS.contains(&kind) || sky::KINDS.contains(&kind) || [ao::KIND, reverie::KIND, xanadu::KIND, falcom::KIND_CS1, falcom_cs::KIND_CS2, falcom_cs::KIND_CS3, falcom_cs::KIND_CS4].contains(&kind)
+    trails::KINDS.contains(&kind) || sky::KINDS.contains(&kind) || [ao::KIND, reverie::KIND, xanadu::KIND, xanadu::VITA, falcom::KIND_CS1, falcom_cs::KIND_CS2, falcom_cs::KIND_CS3, falcom_cs::KIND_CS4].contains(&kind)
 }
 
 /// The Trails games: the bag with a tab for each kind of item.

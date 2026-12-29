@@ -1,0 +1,19 @@
+!kind|Tony Hawk's Pro Skater 2 (Dreamcast) career
+!size|2200
+!text|10|TONY HAWKS PRO SKATER 2
+!is|480|5343
+!is|680|00280700
+!le|6b4|u8|10|e4|13
+%Skaters|684|e4|Tony Hawk=0|Bob Burnquist=1|Steve Caballero=2|Kareem Campbell=3|Rune Glifberg=4|Eric Koston=5|Bucky Lasek=6|Rodney Mullen=7|Chad Muska=8|Andrew Reynolds=9|Geoff Rowley=10|Elissa Steamer=11|Jamie Thomas=12
+Cash|8|i32|0..500000
+Air|30|u8|0..10
+Hangtime|31|u8|0..10
+Ollie|32|u8|0..10
+Speed|33|u8|0..10
+Spins|34|u8|0..10
+Landing|35|u8|0..10
+Switch stance|36|u8|0..10
+Rail balance|37|u8|0..10
+Lip balance|38|u8|0..10
+Manuals|39|u8|0..10
+%

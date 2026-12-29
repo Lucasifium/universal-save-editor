@@ -80254,3 +80254,321 @@ inventory.rage in the folder of a save (GAMES-AUTOSAVE, GAMES-RAGE_<number>)
 
 Game screen: the artifacts you have found, with money and upgrade levels shown
 = ゲーム画面: 見つけたアーティファクト。お金とアップグレードのレベルは表示のみ
+
+Big Renewal Bean
+= Big Renewal Bean
+
+Blue karma
+= 青のカルマ
+
+Blue tickets
+= 青チケット
+
+Blue totem
+= 青のトーテム
+
+Bonuses
+= ボーナス
+
+Canned Power
+= Canned Power
+
+Canned Stamina
+= Canned Stamina
+
+Dark blue tickets
+= 紺チケット
+
+Exp Charm L
+= Exp Charm L
+
+Exp Charm M
+= Exp Charm M
+
+Exp Charm S
+= Exp Charm S
+
+Extra time
+= 延長時間
+
+Fence
+= 柵
+
+Game screen: CP and the day
+= ゲーム画面: CPと日付
+
+Game screen: CP, the day, races, wins and losses
+= ゲーム画面: CP、日付、レース数、勝敗数
+
+Game screen: EXP
+= ゲーム画面: 経験値
+
+Game screen: Zeni, tickets and items
+= ゲーム画面: ゼニー、チケット、アイテム
+
+Game screen: charms, canned food and renewal beans
+= ゲーム画面: チャーム、缶詰、Renewal Bean
+
+Game screen: coins and tokens
+= ゲーム画面: コインとトークン
+
+Game screen: gil, each mirage's experience and the items you own
+= ゲーム画面: ギル、ミラージュごとの経験値、持っているアイテム
+
+Game screen: light rings, experience, and the level of every bonus, totem and part of the ziggurat
+= ゲーム画面: 光のリング、経験値、各ボーナス、トーテム、ジッグラトの各部分のレベル
+
+Game screen: money and the Job Points of every job
+= ゲーム画面: お金と各ジョブのジョブポイント
+
+Game screen: money, and each character's level, EXP and HP
+= ゲーム画面: お金、各キャラクターのレベル、経験値、HP
+
+Game screen: money, karma, and the level, HP and MP of Hayato and Lua
+= ゲーム画面: お金、カルマ、Hayato と Lua のレベル、HP、MP
+
+Game screen: rupees, health, and every treasure and bug with a Max crafting materials button, for each slot
+= ゲーム画面: スロットごとのルピー、体力、すべての宝物と虫（「クラフト素材を最大に」ボタン付き）
+
+Game screen: rupees, health, magic, equipment, ammunition, items, masks, songs and boss remains
+= ゲーム画面: ルピー、体力、魔力、装備、弾薬、アイテム、お面、曲、ボスの亡骸
+
+Game screen: the best scores and times of every level and of the infinite mode
+= ゲーム画面: 各レベルとエンドレスモードのベストスコアとタイム
+
+Game screen: the completed levels, and the weapons, history, letters and research you have found
+= ゲーム画面: クリアしたレベルと、見つけた武器、歴史、手紙、研究
+
+Game screen: the gold of the party
+= ゲーム画面: パーティーの所持金
+
+Game screen: the keys that unlock songs
+= ゲーム画面: 曲を解放する鍵
+
+Game screen: the power level of all seven characters
+= ゲーム画面: 7人のキャラクター全員のパワーレベル
+
+Game screen: weapons, ammunition, medipacks, flares and secrets
+= ゲーム画面: 武器、弾薬、メディパック、フレア、シークレット
+
+Game screen: yen, and each character's level, HP, EP and stats
+= ゲーム画面: 円、各キャラクターのレベル、HP、EP、ステータス
+
+Game screen: yen, and how many you have of every item you hold
+= ゲーム画面: 円と、持っている各アイテムの数
+
+Game screen: your lives, and the score of every level and whether it is finished
+= ゲーム画面: 残機、各コースの得点とクリアしたかどうか
+
+Game screen: your lives, and the score of every level you have finished
+= ゲーム画面: 残機と、クリアした各コースの得点
+
+GameSave.sav (title id 0100FE701475A000)
+= GameSave.sav (title id 0100FE701475A000)
+
+Gold tickets
+= 金チケット
+
+Grappling hooks
+= グラップリングフック
+
+Great Renewal Bean
+= Great Renewal Bean
+
+Great Skill Charm
+= Great Skill Charm
+
+Green totem
+= 緑のトーテム
+
+Guardian Charm L
+= Guardian Charm L
+
+Guardian Charm M
+= Guardian Charm M
+
+Guardian Charm S
+= Guardian Charm S
+
+Hayato
+= Hayato
+
+Health (quarters of a heart)
+= 体力（ハートの4分の1単位）
+
+Hint
+= ヒント
+
+Infinite mode
+= エンドレスモード
+
+Job Points
+= ジョブポイント
+
+Letters
+= 手紙
+
+Light rings
+= 光のリング
+
+Lua
+= Lua
+
+Max health (quarters of a heart)
+= 最大体力（ハートの4分の1単位）
+
+Mirages
+= ミラージュ
+
+MySaveData0 and up (title id 01008A000A404000)
+= MySaveData0以降 (title id 01008A000A404000)
+
+One color
+= 単色
+
+Orange totem
+= オレンジのトーテム
+
+Purple karma
+= 紫のカルマ
+
+Purple totem
+= 紫のトーテム
+
+Red karma
+= 赤のカルマ
+
+Red totem
+= 赤のトーテム
+
+Renewal Bean
+= Renewal Bean
+
+Score 1: seconds
+= スコア1: 秒
+
+Score 2: seconds
+= スコア2: 秒
+
+Score 3: seconds
+= スコア3: 秒
+
+Score 4
+= スコア4
+
+Score 4: seconds
+= スコア4: 秒
+
+Score 5
+= スコア5
+
+Score 5: seconds
+= スコア5: 秒
+
+Searing Torch
+= Searing Torch
+
+Skill Charm
+= Skill Charm
+
+Slot 1: bugs
+= スロット 1: 虫
+
+Slot 1: treasures
+= スロット 1: 宝物
+
+Slot 2: bugs
+= スロット 2: 虫
+
+Slot 2: treasures
+= スロット 2: 宝物
+
+Slot 3: bugs
+= スロット 3: 虫
+
+Slot 3: treasures
+= スロット 3: 宝物
+
+Small Renewal Bean
+= Small Renewal Bean
+
+Super mode
+= スーパーモード
+
+Totems
+= トーテム
+
+UserProfile0 (title id 010033700418A000)
+= UserProfile0 (title id 010033700418A000)
+
+Wave 1
+= ウェーブ1
+
+Wave 1: seconds
+= ウェーブ1: 秒
+
+Wave 2
+= ウェーブ2
+
+Wave 2: seconds
+= ウェーブ2: 秒
+
+Wave 3
+= ウェーブ3
+
+Wave 3: seconds
+= ウェーブ3: 秒
+
+Wave 4
+= ウェーブ4
+
+Wave 4: seconds
+= ウェーブ4: 秒
+
+Wave 5
+= ウェーブ5
+
+Wave 5: seconds
+= ウェーブ5: 秒
+
+White totem
+= 白のトーテム
+
+Wideshot ammo
+= ワイドショット弾
+
+Yellow totem
+= 黄色のトーテム
+
+Ziggurat
+= ジッグラト
+
+backup_slot1.dat (title id 0100DDD0085A4000)
+= backup_slot1.dat (title id 0100DDD0085A4000)
+
+gamedata on Switch (title id 010072000BD32000), gamedata0000.sav on PS Vita
+= Switch版は gamedata (title id 010072000BD32000)、PS Vita版は gamedata0000.sav
+
+playerprefs/intmap (title id 0100A7F002830000)
+= playerprefs/intmap (title id 0100A7F002830000)
+
+save.bin (title id 0100C3300D8C4000)
+= save.bin (title id 0100C3300D8C4000)
+
+save0.bin and up (79,384 bytes)
+= save0.bin以降（79,384 バイト）
+
+save_1.bin and up (title id 0100A9400C9C2000)
+= save_1.bin以降 (title id 0100A9400C9C2000)
+
+save_play_data.dat (title id 0100E5E00C464000)
+= save_play_data.dat (title id 0100E5E00C464000)
+
+savedGame0.xml and up (title id 010048F007ADE000)
+= savedGame0.xml以降 (title id 010048F007ADE000)
+
+systemData (title id 01007AD00013E000)
+= systemData (title id 01007AD00013E000)
+
+wiiking2.sav (title id 01002DA013484000)
+= wiiking2.sav (title id 01002DA013484000)

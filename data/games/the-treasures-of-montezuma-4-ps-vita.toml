@@ -1,0 +1,43 @@
+name = "The Treasures of Montezuma 4 (PS Vita)"
+tab = "Ziggurat"
+accent = [200, 130, 40]
+markers = ["/light_rings", "/zigguratLevel"]
+subtitle = "Close the emulator first."
+tiles = [
+    ["Light rings", "/light_rings"],
+    ["Experience", "/experience"],
+]
+
+[[sections]]
+title = "Ziggurat"
+rows = [
+    ["Ziggurat", "/zigguratLevel"],
+    ["Aura", "/auraLevel"],
+    ["Decorations", "/decorationsLevel"],
+    ["Fence", "/fenceLevel"],
+]
+
+[[sections]]
+title = "Bonuses"
+rows = [
+    ["Crystals", "/progress/bonuses/crystals/current_level"],
+    ["Dynamite", "/progress/bonuses/dynamite/current_level"],
+    ["Extra time", "/progress/bonuses/extratime/current_level"],
+    ["Hint", "/progress/bonuses/hint/current_level"],
+    ["Lightning", "/progress/bonuses/lightning/current_level"],
+    ["Multiplier", "/progress/bonuses/multiplier/current_level"],
+    ["One color", "/progress/bonuses/onecolor/current_level"],
+    ["Super mode", "/progress/bonuses/supermode/current_level"],
+]
+
+[[sections]]
+title = "Totems"
+rows = [
+    ["Blue totem", "/progress/totems/blue/current_level"],
+    ["Green totem", "/progress/totems/green/current_level"],
+    ["Orange totem", "/progress/totems/orange/current_level"],
+    ["Purple totem", "/progress/totems/purple/current_level"],
+    ["Red totem", "/progress/totems/red/current_level"],
+    ["White totem", "/progress/totems/white/current_level"],
+    ["Yellow totem", "/progress/totems/yellow/current_level"],
+]

@@ -80251,3 +80251,321 @@ inventory.rage in the folder of a save (GAMES-AUTOSAVE, GAMES-RAGE_<number>)
 
 Game screen: the artifacts you have found, with money and upgrade levels shown
 = Pantalla del juego: los artefactos encontrados; se muestran el dinero y los niveles de mejora
+
+Big Renewal Bean
+= Big Renewal Bean
+
+Blue karma
+= Karma azul
+
+Blue tickets
+= Boletos azules
+
+Blue totem
+= Tótem azul
+
+Bonuses
+= Bonificaciones
+
+Canned Power
+= Canned Power
+
+Canned Stamina
+= Canned Stamina
+
+Dark blue tickets
+= Boletos azul oscuro
+
+Exp Charm L
+= Exp Charm L
+
+Exp Charm M
+= Exp Charm M
+
+Exp Charm S
+= Exp Charm S
+
+Extra time
+= Tiempo extra
+
+Fence
+= Valla
+
+Game screen: CP and the day
+= Pantalla del juego: CP y el día
+
+Game screen: CP, the day, races, wins and losses
+= Pantalla del juego: CP, el día, carreras, victorias y derrotas
+
+Game screen: EXP
+= Pantalla del juego: EXP
+
+Game screen: Zeni, tickets and items
+= Pantalla del juego: zeni, boletos y objetos
+
+Game screen: charms, canned food and renewal beans
+= Pantalla del juego: amuletos, conservas y Renewal Beans
+
+Game screen: coins and tokens
+= Pantalla del juego: monedas y fichas
+
+Game screen: gil, each mirage's experience and the items you own
+= Pantalla del juego: guiles, la experiencia de cada mirage y tus objetos
+
+Game screen: light rings, experience, and the level of every bonus, totem and part of the ziggurat
+= Pantalla del juego: anillos de luz, experiencia y el nivel de cada bonificación, tótem y parte del zigurat
+
+Game screen: money and the Job Points of every job
+= Pantalla del juego: dinero y los puntos de trabajo de cada oficio
+
+Game screen: money, and each character's level, EXP and HP
+= Pantalla del juego: dinero, y el nivel, la EXP y los PV de cada personaje
+
+Game screen: money, karma, and the level, HP and MP of Hayato and Lua
+= Pantalla del juego: dinero, karma, y el nivel, PV y PM de Hayato y Lua
+
+Game screen: rupees, health, and every treasure and bug with a Max crafting materials button, for each slot
+= Pantalla del juego: en cada ranura, rupias, salud y todos los tesoros e insectos, con un botón «Materiales de fabricación al máximo»
+
+Game screen: rupees, health, magic, equipment, ammunition, items, masks, songs and boss remains
+= Pantalla del juego: rupias, salud, magia, equipo, munición, objetos, máscaras, canciones y restos de jefes
+
+Game screen: the best scores and times of every level and of the infinite mode
+= Pantalla del juego: las mejores puntuaciones y tiempos de cada nivel y del modo infinito
+
+Game screen: the completed levels, and the weapons, history, letters and research you have found
+= Pantalla del juego: los niveles completados, y las armas, la historia, las cartas y las investigaciones que has encontrado
+
+Game screen: the gold of the party
+= Pantalla del juego: el oro del grupo
+
+Game screen: the keys that unlock songs
+= Pantalla del juego: las llaves que desbloquean canciones
+
+Game screen: the power level of all seven characters
+= Pantalla del juego: el nivel de poder de los siete personajes
+
+Game screen: weapons, ammunition, medipacks, flares and secrets
+= Pantalla del juego: armas, munición, botiquines, bengalas y secretos
+
+Game screen: yen, and each character's level, HP, EP and stats
+= Pantalla del juego: yenes, y el nivel, PV, EP y atributos de cada personaje
+
+Game screen: yen, and how many you have of every item you hold
+= Pantalla del juego: yenes, y cuántos tienes de cada objeto que llevas
+
+Game screen: your lives, and the score of every level and whether it is finished
+= Pantalla del juego: tus vidas, y la puntuación de cada nivel y si está terminado
+
+Game screen: your lives, and the score of every level you have finished
+= Pantalla del juego: tus vidas, y la puntuación de cada nivel que has terminado
+
+GameSave.sav (title id 0100FE701475A000)
+= GameSave.sav (id de título 0100FE701475A000)
+
+Gold tickets
+= Boletos dorados
+
+Grappling hooks
+= Ganchos de agarre
+
+Great Renewal Bean
+= Great Renewal Bean
+
+Great Skill Charm
+= Great Skill Charm
+
+Green totem
+= Tótem verde
+
+Guardian Charm L
+= Guardian Charm L
+
+Guardian Charm M
+= Guardian Charm M
+
+Guardian Charm S
+= Guardian Charm S
+
+Hayato
+= Hayato
+
+Health (quarters of a heart)
+= Salud (cuartos de corazón)
+
+Hint
+= Pista
+
+Infinite mode
+= Modo infinito
+
+Job Points
+= Puntos de trabajo
+
+Letters
+= Cartas
+
+Light rings
+= Anillos de luz
+
+Lua
+= Lua
+
+Max health (quarters of a heart)
+= Salud máxima (cuartos de corazón)
+
+Mirages
+= Mirages
+
+MySaveData0 and up (title id 01008A000A404000)
+= MySaveData0 y siguientes (id de título 01008A000A404000)
+
+One color
+= Un solo color
+
+Orange totem
+= Tótem naranja
+
+Purple karma
+= Karma morado
+
+Purple totem
+= Tótem morado
+
+Red karma
+= Karma rojo
+
+Red totem
+= Tótem rojo
+
+Renewal Bean
+= Renewal Bean
+
+Score 1: seconds
+= Puntuación 1: segundos
+
+Score 2: seconds
+= Puntuación 2: segundos
+
+Score 3: seconds
+= Puntuación 3: segundos
+
+Score 4
+= Puntuación 4
+
+Score 4: seconds
+= Puntuación 4: segundos
+
+Score 5
+= Puntuación 5
+
+Score 5: seconds
+= Puntuación 5: segundos
+
+Searing Torch
+= Searing Torch
+
+Skill Charm
+= Skill Charm
+
+Slot 1: bugs
+= Ranura 1: insectos
+
+Slot 1: treasures
+= Ranura 1: tesoros
+
+Slot 2: bugs
+= Ranura 2: insectos
+
+Slot 2: treasures
+= Ranura 2: tesoros
+
+Slot 3: bugs
+= Ranura 3: insectos
+
+Slot 3: treasures
+= Ranura 3: tesoros
+
+Small Renewal Bean
+= Small Renewal Bean
+
+Super mode
+= Modo súper
+
+Totems
+= Tótems
+
+UserProfile0 (title id 010033700418A000)
+= UserProfile0 (id de título 010033700418A000)
+
+Wave 1
+= Oleada 1
+
+Wave 1: seconds
+= Oleada 1: segundos
+
+Wave 2
+= Oleada 2
+
+Wave 2: seconds
+= Oleada 2: segundos
+
+Wave 3
+= Oleada 3
+
+Wave 3: seconds
+= Oleada 3: segundos
+
+Wave 4
+= Oleada 4
+
+Wave 4: seconds
+= Oleada 4: segundos
+
+Wave 5
+= Oleada 5
+
+Wave 5: seconds
+= Oleada 5: segundos
+
+White totem
+= Tótem blanco
+
+Wideshot ammo
+= Munición de disparo amplio
+
+Yellow totem
+= Tótem amarillo
+
+Ziggurat
+= Zigurat
+
+backup_slot1.dat (title id 0100DDD0085A4000)
+= backup_slot1.dat (id de título 0100DDD0085A4000)
+
+gamedata on Switch (title id 010072000BD32000), gamedata0000.sav on PS Vita
+= gamedata en Switch (id de título 010072000BD32000), gamedata0000.sav en PS Vita
+
+playerprefs/intmap (title id 0100A7F002830000)
+= playerprefs/intmap (id de título 0100A7F002830000)
+
+save.bin (title id 0100C3300D8C4000)
+= save.bin (id de título 0100C3300D8C4000)
+
+save0.bin and up (79,384 bytes)
+= save0.bin y siguientes (79.384 bytes)
+
+save_1.bin and up (title id 0100A9400C9C2000)
+= save_1.bin y siguientes (id de título 0100A9400C9C2000)
+
+save_play_data.dat (title id 0100E5E00C464000)
+= save_play_data.dat (id de título 0100E5E00C464000)
+
+savedGame0.xml and up (title id 010048F007ADE000)
+= savedGame0.xml y siguientes (id de título 010048F007ADE000)
+
+systemData (title id 01007AD00013E000)
+= systemData (id de título 01007AD00013E000)
+
+wiiking2.sav (title id 01002DA013484000)
+= wiiking2.sav (id de título 01002DA013484000)
