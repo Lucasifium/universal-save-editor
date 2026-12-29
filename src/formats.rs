@@ -211,7 +211,7 @@ pub enum Layer {
     /// `version: 0` line, after which the JSON is XORed with the game's key). The header is kept.
     Header { head: Arc<Vec<u8>>, key: &'static str, label: &'static str },
     /// Dark Souls: Prepare to Die Edition character slot, shown in the Remastered layout.
-    Ptde,
+    Ptde { tail: Arc<Vec<u8>> },
     /// Clicker Heroes (Steam): a fixed text key, then the JSON raw-deflated and written as base64.
     /// The save's text is zlib when true (current versions), bare deflate when false.
     ClickerHeroes(bool),
@@ -240,7 +240,7 @@ pub enum Layer {
     Pbz(Arc<fmt::pbz::Layout>),
     /// Red Dead Redemption (PC, PS4, Switch): AES records with a CRC-32.
     Rdr1,
-    /// Red Dead Redemption 2 (PC): AES `RSAV` data with a checksum per frame.
+    /// Red Dead Redemption 2 (PC and PS4): AES `RSAV` data with a checksum per frame.
     Rdr2,
     /// Grand Theft Auto V story save (AES, checksum).
     Gta5,
@@ -356,8 +356,8 @@ pub enum Layer {
     CrossCode { original: Arc<Vec<u8>> },
     /// Mad Max: XOR key, integrity value kept by carrying its difference; the decoded file is kept to rebuild the save.
     MadMax { plain: Arc<Vec<u8>> },
-    /// Every byte one less than the real one (Aliens: Fireteam Elite).
-    Shifted,
+    /// Every byte one less than the real one, or XOR 0x42 (Aliens: Fireteam Elite).
+    Shifted { xor: bool },
     /// Cookie Clicker save text (base64): the decoded text and how it was wrapped are kept to patch values back.
     CookieClicker { wrap: fmt::cookieclicker::Wrap, plain: Arc<Vec<u8>> },
     /// Hotline Miami: the file bundle holding `saves.dat`; the original is kept for every other byte.
@@ -466,6 +466,8 @@ pub enum Layer {
     SaturnImage { kind: fmt::saturn::Image, image: Arc<Vec<u8>>, save: fmt::saturn::Save },
     /// FANTASIAN Neo Dimension `root.json`: one encrypted record of it.
     Fantasian { original: Arc<Vec<u8>>, record: fmt::fantasian::Record },
+    /// What a console puts around a save the editor knows from the PC (see `fmt::console_wrap`).
+    Console(fmt::console_wrap::Wrap),
     /// Kingdom Hearts III (PC): AES under the owner's account id, a CRC and an MD5.
     Kh3 { account: String },
     /// DeSmuME `.dsv`: the footer after the raw DS save, kept as it is.
@@ -569,7 +571,7 @@ impl Layer {
             Layer::Evas => "EVAS envelope (CRC-32 written again)".into(),
             Layer::Ddda => "Dragon's Dogma: Dark Arisen packing (header and checksum written again)".into(),
             Layer::Header { label, .. } => (*label).into(),
-            Layer::Ptde => "Dark Souls: Prepare to Die Edition slot".into(),
+            Layer::Ptde { .. } => "Dark Souls: Prepare to Die Edition slot".into(),
             Layer::ClickerHeroes(_) => "Clicker Heroes save (base64, deflate)".into(),
             Layer::SizedZlib => "zlib with a size header".into(),
             Layer::SaveZlib => "SAVE header with zlib".into(),
@@ -677,7 +679,7 @@ impl Layer {
             Layer::GeometryDash { .. } => "Geometry Dash save (XOR, base64, gzip)".into(),
             Layer::CrossCode { .. } => "CrossCode save encryption".into(),
             Layer::MadMax { .. } => "Mad Max save encryption".into(),
-            Layer::Shifted => "Every byte one less (Aliens: Fireteam Elite)".into(),
+            Layer::Shifted { .. } => "Scrambled text (Aliens: Fireteam Elite)".into(),
             Layer::CookieClicker { .. } => "Cookie Clicker save text (base64)".into(),
             Layer::HotlineMiami { .. } => "Hotline Miami save bundle".into(),
             Layer::LooseJson => "JSON with bare values (Inscryption)".into(),
@@ -730,6 +732,7 @@ impl Layer {
             Layer::Saturn { kind, name, .. } => format!("{} ({name})", kind.label()),
             Layer::SaturnImage { kind, save, .. } => format!("{} ({})", kind.label(), save.name),
             Layer::Fantasian { record, .. } => format!("FANTASIAN Neo Dimension save ({})", record.name),
+            Layer::Console(w) => w.name(),
             Layer::Kh3 { .. } => "Kingdom Hearts III save encryption".into(),
             Layer::Dsv { .. } => "DeSmuME save (.dsv footer)".into(),
             Layer::Duc { .. } => "Action Replay save (.duc header)".into(),
@@ -1614,7 +1617,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
             js_escape(&s).into_bytes()
         }
         Layer::Xor(k) => data.iter().map(|b| b ^ k).collect(),
-        Layer::Ptde => fmt::fromsoft::ptde_unpad(&data)?,
+        Layer::Ptde { tail } => fmt::fromsoft::ptde_unpad(&data, tail)?,
         Layer::ClickerHeroes(zlib) => {
             let zipped = if *zlib {
                 compress(ZlibEncoder::new(Vec::new(), Compression::default()), &data)?.finish().map_err(io)?
@@ -1796,7 +1799,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::GeometryDash { original } => fmt::geometrydash::pack(&data, original)?,
         Layer::CrossCode { original } => fmt::crosscode::pack(&data, original)?,
         Layer::MadMax { plain } => fmt::madmax::pack(plain, &data)?,
-        Layer::Shifted => fmt::shifted::pack(&data),
+        Layer::Shifted { xor } => fmt::shifted::pack(&data, *xor),
         Layer::CookieClicker { wrap, plain } => fmt::cookieclicker::pack(wrap, plain, &data),
         Layer::HotlineMiami { original } => fmt::hotlinemiami::pack(original, &data)?,
         Layer::LooseJson => fmt::looseson::pack(&data),
@@ -1867,6 +1870,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         }
         Layer::Dsv { footer } => [&data[..], footer].concat(),
         Layer::Duc { header } => [header, &data[..]].concat(),
+        Layer::Console(w) => w.close(&data)?,
         Layer::Kh3 { account } => fmt::kh3::close(account, &data)?,
         Layer::Fantasian { original, record } => fmt::fantasian::close(original, record, &data)?,
         Layer::Saturn { kind, original, .. } => fmt::saturn::save(*kind, original, &data)?,
@@ -2116,6 +2120,12 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     if fmt::dark_envoy::looks(data) {
         return None;
     }
+    if let Some(o) = fmt::console_wrap::open(data, ctx.opts.zip_entry.as_deref()) {
+        if !o.entries.is_empty() {
+            ctx.zip_entries = o.entries;
+        }
+        return Some((Layer::Console(o.wrap), o.inner));
+    }
     if let Some((s, p)) = fmt::cotl::unseal(data) {
         return Some((Layer::CotlSeal(s), p));
     }
@@ -2215,8 +2225,8 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
             return Some((Layer::Prey(p), inner));
         }
     }
-    if let Some(padded) = fmt::fromsoft::ptde_pad(data) {
-        return Some((Layer::Ptde, padded));
+    if let Some((padded, tail)) = fmt::fromsoft::ptde_pad(data) {
+        return Some((Layer::Ptde { tail: Arc::new(tail) }, padded));
     }
     for (zlib, key) in [(false, CLICKER_KEYS[0]), (true, CLICKER_KEYS[1])] {
         let zipped = data.strip_prefix(key.as_bytes()).and_then(|body| STANDARD.decode(body.trim_ascii()).ok());
@@ -3056,8 +3066,8 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     if let Some((wrap, plain, json)) = fmt::cookieclicker::open(data) {
         return Some((Layer::CookieClicker { wrap, plain: Arc::new(plain) }, json));
     }
-    if let Some(plain) = fmt::shifted::open(data) {
-        return Some((Layer::Shifted, plain));
+    if let Some((plain, xor)) = fmt::shifted::open(data) {
+        return Some((Layer::Shifted { xor }, plain));
     }
     if let Some(plain) = fmt::looseson::open(data, || json.is_json()) {
         return Some((Layer::LooseJson, plain));
