@@ -336,7 +336,7 @@ fn carried(ui: &mut Ui, cx: &mut GameCtx, l: &Layout, db: Option<&Db>, title: &s
     let mut want: Option<Map<String, Value>> = None;
 
     let low: Vec<i64> = ids.iter().copied().filter(|i| kind == Kind::Item && db.is_some_and(|d| d.ordinary(*i)) && held[&i.to_string()].as_i64().is_some_and(|n| n < STACK)).collect();
-    if kind == Kind::Item && open && db.is_some() {
+    if kind == Kind::Item && open && db.is_some_and(|d| !d.items.is_empty()) {
         let tip = tr("Raises the healing and other ordinary items the party already carries to 99 each. Key items are left alone.");
         if quick_action(ui, tr("Carried items to 99"), tip, !low.is_empty(), tr("Every ordinary item the party carries is at 99 already.")) {
             let mut all = held.clone();

@@ -70441,13 +70441,13 @@ Rain of fire
 = Feuerregen
 
 Game screen: the party's levels and stats, items and equipment, and the game's variables and switches
-= Spielbildschirm: Stufen und Werte der Gruppe, Gegenstände und Ausrüstung sowie die Variablen und Schalter des Spiels
+= Spielansicht: Stufen und Werte der Gruppe, Gegenstände und Ausrüstung sowie die Variablen und Schalter des Spiels
 
 Game screen: health, ammo, weapons and everything carried
-= Spielbildschirm: Gesundheit, Munition, Waffen und alles, was du trägst
+= Spielansicht: Gesundheit, Munition, Waffen und alles, was du trägst
 
 Game screen: the records kept across runs
-= Spielbildschirm: die Rekorde über alle Durchläufe
+= Spielansicht: die Rekorde über alle Durchläufe
 
 Game screen: the achievements and bios you have, as ticks
-= Spielbildschirm: deine Erfolge und Biografien als Häkchen
+= Spielansicht: deine Erfolge und Biografien als Häkchen
