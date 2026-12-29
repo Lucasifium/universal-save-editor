@@ -22,9 +22,9 @@
 //! names, and new items, need the Native module's lists (`warband_names`); in other modules
 //! the screen names them by number and only items already owned can be copied.
 //!
-//! With Fire & Sword (`sg00.sav`, game version 1143) writes the same record list with three
-//! differences: each party has one more number, only the player's own stack goes without extra
-//! data, and every troop has gold and an inventory, not just heroes.
+//! With Fire & Sword (`sg00.sav`, game version 1143) writes the same record list with two
+//! differences: each party has one more number, and every troop has gold and an inventory, not
+//! just heroes.
 //!
 //! The first Mount & Blade (game versions 1003 and 1011) is the oldest form: eight notes of a
 //! shorter shape instead of sixteen, no info pages or troop classes, less in each party, and
@@ -382,10 +382,9 @@ fn walk(d: &[u8], game: Game) -> Option<Save> {
         let start = end + 8 * n;
         let (troops, items) = walk_tail(d, start, game)?;
         let hero = |id: i32| usize::try_from(id).ok().and_then(|i| troops.get(i)).is_some_and(|t| t.flags & TF_HERO != 0);
-        let extra = |i: usize, id: i32| if game == Game::Fire { i > 0 } else { !hero(id) };
         let mut at = end;
         for (i, st) in stacks.iter_mut().enumerate() {
-            st.upgradeable = extra(i, st.id).then_some(at + 4);
+            st.upgradeable = (!hero(st.id)).then_some(at + 4);
             at += if st.upgradeable.is_none() { 0 } else if i < 32 { 136 } else { 8 };
         }
         (at == start).then(|| Save { version, name: name.clone(), player: player.clone(), stacks: std::mem::take(&mut stacks), troops, items, game })
@@ -731,10 +730,6 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let (mut troops, mut prisoners) = (vec![], vec![]);
     for st in &s.stacks {
         let Some(upgradeable) = st.upgradeable else { continue };
-        // With Fire & Sword keeps extra data for companions too; they are in their own list.
-        if s.game == Game::Fire && usize::try_from(st.id).ok().and_then(|i| s.troops.get(i)).is_some_and(|t| t.flags & TF_HERO != 0) {
-            continue;
-        }
         let prisoner = st.flags & PMF_PRISONER != 0;
         let (list, base) = if prisoner { (&mut prisoners, "Prisoners") } else { (&mut troops, "Troops") };
         let base = format!("/{base}/{}", list.len());
@@ -822,7 +817,7 @@ pub(crate) mod tests {
     }
 
     fn made_up(game: Game) -> Vec<u8> {
-        let (fire, first) = (game == Game::Fire, game == Game::First);
+        let first = game == Game::First;
         let companions = if first { FIRST_COMPANION_2008 } else { FIRST_COMPANION };
         let mut w = W(b"WRDR".to_vec());
         w.i(match game {
@@ -857,7 +852,7 @@ pub(crate) mod tests {
         w.z(5).s("").z(32).z(if first { 12 + 1 + 4 + 4 } else { 4 + 12 + 20 + 4 + 4 + 1 + 4 + 4 }).notes(game).slots(1);
         w.i(0);
         // Extra data for the two regular stacks (index < 32: with 32 face codes).
-        w.z(if fire { 8 + 128 } else { 0 }).z(4).i(5).z(128).z(8 + 128);
+        w.z(4).i(5).z(128).z(8 + 128);
         w.i(1).i(1).i(1).i(0).s("battle").z(48);
         w.i(210);
         for t in 0..210usize {
@@ -1009,6 +1004,19 @@ pub(crate) mod tests {
         assert_eq!(parse(&out).unwrap().view.pointer("/Player/Gold"), Some(&json!(100_000)));
         assert_eq!(i32_at(&out, read(&out).unwrap().stacks[2].upgradeable.unwrap()), 4);
         crate::edit_fuzz::edits_hold("sg00.sav", &raw, 20);
+    }
+
+    #[test]
+    fn companions_of_with_fire_and_sword_have_no_extra_data() {
+        let mut raw = made_up(Game::Fire);
+        let s = read(&raw).unwrap();
+        raw[s.troops[7].points - 12] |= TF_HERO as u8;
+        assert!(read(&raw).is_none(), "the extra data no longer agrees with the troops");
+        let at = s.stacks[2].upgradeable.unwrap() - 4;
+        raw.drain(at..at + 136);
+        let s = read(&raw).unwrap();
+        assert_eq!((s.stacks[2].upgradeable, s.stacks[3].upgradeable), (None, Some(at + 4)));
+        assert_eq!(parse(&raw).unwrap().to_bytes().unwrap(), raw);
     }
 
     #[test]

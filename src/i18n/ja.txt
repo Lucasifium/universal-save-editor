@@ -34418,6 +34418,9 @@ Stash
 PlayerSave_N.sav from %LOCALAPPDATA%\\Towers\\Saved\\SaveGames\\<id>. The resources in the stash and the items in the bag. Close the game first.
 = %LOCALAPPDATA%\Towers\Saved\SaveGames\<id> の PlayerSave_N.sav。保管庫の資源とバッグの所持品。先にゲームを終了してください。
 
+PlayerSave_N.sav from %LOCALAPPDATA%\\RevengeOfTheSavagePlanet\\Saved\\SaveGames. The resources in the stash and the items in the bag. Close the game first.
+= %LOCALAPPDATA%\RevengeOfTheSavagePlanet\Saved\SaveGames の PlayerSave_N.sav。保管庫の資源とバッグの所持品。先にゲームを終了してください。
+
 systemdata.sav from %LOCALAPPDATA%\\BANDAI NAMCO Entertainment\\My Hero Ones Justice\\Saved\\SaveGames\\<id>. Cash. Close the game first.
 = %LOCALAPPDATA%\BANDAI NAMCO Entertainment\My Hero Ones Justice\Saved\SaveGames\<id> の systemdata.sav。所持金。先にゲームを終了してください。
 
@@ -39503,6 +39506,9 @@ Game screen: the squad's experience, each trooper's experience, kills, injuries 
 
 Game screen: the stash resources (carbon, silicon, aluminium, alien alloy), the bag's items and the completion percentage
 = ゲーム画面: 保管庫の資源 (炭素、シリコン、アルミニウム、エイリアン合金)、バッグのアイテム、達成率
+
+Game screen: the stash resources (cash, carbon, silicon, aluminium), the bag's items and the completion percentage
+= ゲーム画面: 保管庫の資源 (お金、炭素、シリコン、アルミニウム)、バッグのアイテム、達成率
 
 Game screen: the stud counter (the save's checksum is rewritten)
 = ゲーム画面: スタッドカウンター (セーブのチェックサムは書き直されます)

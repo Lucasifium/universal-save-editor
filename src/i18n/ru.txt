@@ -34415,6 +34415,9 @@ Stash
 PlayerSave_N.sav from %LOCALAPPDATA%\\Towers\\Saved\\SaveGames\\<id>. The resources in the stash and the items in the bag. Close the game first.
 = PlayerSave_N.sav из %LOCALAPPDATA%\Towers\Saved\SaveGames\<id>. Ресурсы в хранилище и предметы в сумке. Сначала закройте игру.
 
+PlayerSave_N.sav from %LOCALAPPDATA%\\RevengeOfTheSavagePlanet\\Saved\\SaveGames. The resources in the stash and the items in the bag. Close the game first.
+= PlayerSave_N.sav из %LOCALAPPDATA%\RevengeOfTheSavagePlanet\Saved\SaveGames. Ресурсы в хранилище и предметы в сумке. Сначала закройте игру.
+
 systemdata.sav from %LOCALAPPDATA%\\BANDAI NAMCO Entertainment\\My Hero Ones Justice\\Saved\\SaveGames\\<id>. Cash. Close the game first.
 = systemdata.sav из %LOCALAPPDATA%\BANDAI NAMCO Entertainment\My Hero Ones Justice\Saved\SaveGames\<id>. Наличные. Сначала закройте игру.
 
@@ -39497,6 +39500,9 @@ Game screen: the squad's experience, each trooper's experience, kills, injuries 
 
 Game screen: the stash resources (carbon, silicon, aluminium, alien alloy), the bag's items and the completion percentage
 = Экран игры: ресурсы в хранилище (углерод, кремний, алюминий, чужеродный сплав), предметы в сумке и процент прохождения
+
+Game screen: the stash resources (cash, carbon, silicon, aluminium), the bag's items and the completion percentage
+= Экран игры: ресурсы в хранилище (деньги, углерод, кремний, алюминий), предметы в сумке и процент прохождения
 
 Game screen: the stud counter (the save's checksum is rewritten)
 = Экран игры: счётчик шипов (контрольная сумма сохранения перезаписывается)

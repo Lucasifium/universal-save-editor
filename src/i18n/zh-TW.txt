@@ -34412,6 +34412,9 @@ Stash
 PlayerSave_N.sav from %LOCALAPPDATA%\\Towers\\Saved\\SaveGames\\<id>. The resources in the stash and the items in the bag. Close the game first.
 = 來自 %LOCALAPPDATA%\Towers\Saved\SaveGames\<id> 的 PlayerSave_N.sav。儲藏庫中的資源和背包中的物品。請先關閉遊戲。
 
+PlayerSave_N.sav from %LOCALAPPDATA%\\RevengeOfTheSavagePlanet\\Saved\\SaveGames. The resources in the stash and the items in the bag. Close the game first.
+= 來自 %LOCALAPPDATA%\RevengeOfTheSavagePlanet\Saved\SaveGames 的 PlayerSave_N.sav。儲藏庫中的資源和背包中的物品。請先關閉遊戲。
+
 systemdata.sav from %LOCALAPPDATA%\\BANDAI NAMCO Entertainment\\My Hero Ones Justice\\Saved\\SaveGames\\<id>. Cash. Close the game first.
 = 來自 %LOCALAPPDATA%\BANDAI NAMCO Entertainment\My Hero Ones Justice\Saved\SaveGames\<id> 的 systemdata.sav。現金。請先關閉遊戲。
 
@@ -39497,6 +39500,9 @@ Game screen: the squad's experience, each trooper's experience, kills, injuries 
 
 Game screen: the stash resources (carbon, silicon, aluminium, alien alloy), the bag's items and the completion percentage
 = 遊戲畫面：倉庫資源（碳、矽、鋁、外星合金）、背包物品和完成百分比
+
+Game screen: the stash resources (cash, carbon, silicon, aluminium), the bag's items and the completion percentage
+= 遊戲畫面：倉庫資源（現金、碳、矽、鋁）、背包物品和完成百分比
 
 Game screen: the stud counter (the save's checksum is rewritten)
 = 遊戲畫面：studs 計數器（存檔的總和檢查碼會重新寫入）

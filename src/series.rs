@@ -161,6 +161,7 @@ pub const SERIES: &[Series] = &[
     s("Rune", &["Rune Classic", "Rune II"], &[]),
     s("S.T.A.L.K.E.R.", &["S.T.A.L.K.E.R."], &[]),
     s("Saints Row", &["Saints Row"], &["sr"]),
+    s("Savage Planet", &["Journey to the Savage Planet", "Revenge of the Savage Planet"], &[]),
     s("Serious Sam", &["Serious Sam"], &["ss"]),
     s("Shadow Warrior", &["Shadow Warrior"], &["sw"]),
     s("Shadowrun", &["Shadowrun"], &["sr"]),

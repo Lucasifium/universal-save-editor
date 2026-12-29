@@ -77,7 +77,10 @@ pub fn open(d: &[u8]) -> Option<(Packed, Vec<u8>)> {
     }
     // The header has the sizes that `cry_binary` needs to read the data.
     if super::cry_binary::fits(header, &out) {
+        let at = out.len();
         out.extend_from_slice(header);
+        // Saving works the sum out again, so it isn't shown as part of the data.
+        out[at + 4..at + 20].fill(0);
     }
     Some((Packed { header: header.to_vec(), original: Arc::new(out.clone()), file: Arc::new(d.to_vec()) }, out))
 }
@@ -135,6 +138,26 @@ mod tests {
         let mut z = [0u8; 6];
         rc4(&mut z);
         assert_eq!(&z[..], &ks[1024..]);
+    }
+
+    /// Data whose sizes are in the header keeps an edit as it was made, with nothing else moved.
+    #[test]
+    fn an_edit_reads_back_as_it_was_made() {
+        // One node of two bytes, and four empty tables of one offset and one byte.
+        let data = vec![0u8; 5 + 5 + 5 + 4 + 2];
+        let mut header = vec![0u8; 64];
+        header[..4].copy_from_slice(b"1XBP");
+        for (i, n) in [1u32, 1, 1, 1, 1, 1, 1, 1, 2, 1].into_iter().enumerate() {
+            header[20 + 4 * i..24 + 4 * i].copy_from_slice(&n.to_le_bytes());
+        }
+        assert!(super::super::cry_binary::fits(&header, &data));
+        let raw = pack(&header, &data).unwrap();
+        let (packed, mut open_data) = open(&raw).unwrap();
+        assert_eq!(open_data.len(), data.len() + 64);
+        assert_eq!(close(&packed, &open_data).unwrap(), raw);
+        open_data[3] = 9;
+        let out = close(&packed, &open_data).unwrap();
+        assert_eq!(open(&out).unwrap().1, open_data);
     }
 
     #[test]

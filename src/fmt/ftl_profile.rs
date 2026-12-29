@@ -120,6 +120,10 @@ fn read(d: &[u8]) -> Option<(Profile, [String; 5])> {
         r.text()?; // race
         r.flag()?; // male
     }
+    // The crew records end the file: a mostly empty file of another game goes on behind them.
+    if d.len() - r.at > 64 {
+        return None;
+    }
     let p = Profile { head: d[..8].try_into().ok()?, earned, ships, tail: d[tail..].to_vec(), counters, records };
     Some((p, who))
 }
@@ -289,6 +293,14 @@ pub(crate) mod tests {
             int(&mut o, 0);
         }
         o
+    }
+
+    #[test]
+    fn a_mostly_empty_file_that_starts_with_a_nine_is_refused() {
+        let mut d = vec![0; 40_960];
+        d[0] = 9;
+        d[136] = 1;
+        assert!(read(&d).is_none());
     }
 
     #[test]

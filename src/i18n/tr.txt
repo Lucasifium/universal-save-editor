@@ -34415,6 +34415,9 @@ Stash
 PlayerSave_N.sav from %LOCALAPPDATA%\\Towers\\Saved\\SaveGames\\<id>. The resources in the stash and the items in the bag. Close the game first.
 = %LOCALAPPDATA%\Towers\Saved\SaveGames\<id> içindeki PlayerSave_N.sav. Depodaki kaynaklar ve çantadaki eşyalar. Önce oyunu kapatın.
 
+PlayerSave_N.sav from %LOCALAPPDATA%\\RevengeOfTheSavagePlanet\\Saved\\SaveGames. The resources in the stash and the items in the bag. Close the game first.
+= %LOCALAPPDATA%\RevengeOfTheSavagePlanet\Saved\SaveGames içindeki PlayerSave_N.sav. Depodaki kaynaklar ve çantadaki eşyalar. Önce oyunu kapatın.
+
 systemdata.sav from %LOCALAPPDATA%\\BANDAI NAMCO Entertainment\\My Hero Ones Justice\\Saved\\SaveGames\\<id>. Cash. Close the game first.
 = %LOCALAPPDATA%\BANDAI NAMCO Entertainment\My Hero Ones Justice\Saved\SaveGames\<id> içindeki systemdata.sav. Nakit. Önce oyunu kapatın.
 
@@ -39497,6 +39500,9 @@ Game screen: the squad's experience, each trooper's experience, kills, injuries 
 
 Game screen: the stash resources (carbon, silicon, aluminium, alien alloy), the bag's items and the completion percentage
 = Oyun ekranı: depo kaynakları (karbon, silikon, alüminyum, uzaylı alaşımı), çantadaki eşyalar ve tamamlanma yüzdesi
+
+Game screen: the stash resources (cash, carbon, silicon, aluminium), the bag's items and the completion percentage
+= Oyun ekranı: depo kaynakları (para, karbon, silikon, alüminyum), çantadaki eşyalar ve tamamlanma yüzdesi
 
 Game screen: the stud counter (the save's checksum is rewritten)
 = Oyun ekranı: stud sayacı (kaydın sağlama toplamı yeniden yazılır)

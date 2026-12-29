@@ -34421,6 +34421,9 @@ Stash
 PlayerSave_N.sav from %LOCALAPPDATA%\\Towers\\Saved\\SaveGames\\<id>. The resources in the stash and the items in the bag. Close the game first.
 = PlayerSave_N.sav de %LOCALAPPDATA%\Towers\Saved\SaveGames\<id>. Los recursos del alijo y los objetos de la bolsa. Cierra primero el juego.
 
+PlayerSave_N.sav from %LOCALAPPDATA%\\RevengeOfTheSavagePlanet\\Saved\\SaveGames. The resources in the stash and the items in the bag. Close the game first.
+= PlayerSave_N.sav de %LOCALAPPDATA%\RevengeOfTheSavagePlanet\Saved\SaveGames. Los recursos del alijo y los objetos de la bolsa. Cierra primero el juego.
+
 systemdata.sav from %LOCALAPPDATA%\\BANDAI NAMCO Entertainment\\My Hero Ones Justice\\Saved\\SaveGames\\<id>. Cash. Close the game first.
 = systemdata.sav de %LOCALAPPDATA%\BANDAI NAMCO Entertainment\My Hero Ones Justice\Saved\SaveGames\<id>. Dinero. Cierra primero el juego.
 
@@ -39506,6 +39509,9 @@ Game screen: the squad's experience, each trooper's experience, kills, injuries 
 
 Game screen: the stash resources (carbon, silicon, aluminium, alien alloy), the bag's items and the completion percentage
 = Pantalla del juego: los recursos del alijo (carbono, silicio, aluminio, aleación alienígena), los objetos de la bolsa y el porcentaje de completado
+
+Game screen: the stash resources (cash, carbon, silicon, aluminium), the bag's items and the completion percentage
+= Pantalla del juego: los recursos del alijo (dinero, carbono, silicio, aluminio), los objetos de la bolsa y el porcentaje de completado
 
 Game screen: the stud counter (the save's checksum is rewritten)
 = Pantalla del juego: el contador de studs (se reescribe la suma de comprobación de la partida)
