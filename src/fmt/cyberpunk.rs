@@ -536,7 +536,7 @@ pub mod tests {
         assert_eq!(super::save_version(&header(193)), Some(193));
         let opts = Options::default();
         let view = |v: u32, old: bool| match decode_with(&synthetic_with(&header(v), old, false), &opts).content {
-            Content::Tree(t) => t.view.clone(),
+            Content::Tree(t) => serde_json::Value::clone(&t.view),
             _ => serde_json::Value::Null,
         };
         let want = view(224, false);
@@ -546,7 +546,7 @@ pub mod tests {
             let raw = synthetic_with(&header(v), true, stored);
             let d = decode_with(&raw, &opts);
             let Content::Tree(t) = &d.content else { panic!("a version {v} save must open") };
-            assert_eq!(t.view, want, "{v}");
+            assert_eq!(*t.view, want, "{v}");
             let mut t = (**t).clone();
             t.set("/V/Eurodollars", 999.into()).unwrap();
             let out = encode(&d.layers, &Content::Tree(Box::new(t.clone()))).unwrap();
