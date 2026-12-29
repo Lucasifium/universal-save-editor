@@ -81001,3 +81001,9 @@ Anti-magic
 
 Anti-fire
 = Feuerschutz
+
+Game screen: each character's HP and BP
+= Spielansicht: TP und BP jeder Figur
+
+An NES save from an emulator or a cartridge. You can change each character's HP and BP.
+= Ein NES-Spielstand aus einem Emulator oder von einem Modul. Änderbar sind: TP und BP jeder Figur.

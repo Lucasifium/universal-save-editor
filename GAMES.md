@@ -2534,6 +2534,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 
 | Game | Screen |
 |---|---|
+| Lagrange Point | *Party*: each character's HP and BP. |
 | EarthBound Beginnings | *Party*: money, the bank, and each character's level, experience, HP, PP and stats. |
 | Dragon Quest IV | *Party*: gold, and each character's level, experience, HP and MP. |
 | Final Fantasy | Gil, orbs, ship and airship, items and key items, and every hero's class, level, HP, stats, weapons, armor, spells and spell charges. |

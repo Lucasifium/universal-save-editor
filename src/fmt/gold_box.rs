@@ -211,7 +211,7 @@ impl Game {
             let l = &d[at..at + names.len()];
             l.iter().all(|x| *x <= 40) && l.iter().any(|x| *x > 0)
         });
-        named && stats && percent && (1..=999).contains(&most) && left <= most && kind && levels && (10..5000).contains(&be16(d, self.age)) && be32(d, self.exp) < 100_000_000
+        named && stats && percent && (1..=999).contains(&most) && left <= 999 && kind && levels && (10..5000).contains(&be16(d, self.age)) && be32(d, self.exp) < 100_000_000
     }
 }
 
@@ -232,7 +232,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let class = usize::from(d[at]);
         b.info(&["Character", "Class"], if g.kind == KRYNN && class == KNIGHT { "Knight" } else { CLASSES[class] });
     }
-    b.ranged(&["Character", "Age"], g.age, Kind::U16, 1, 999);
+    b.ranged(&["Character", "Age"], g.age, Kind::U16, 10, 999);
     b.ranged(&["Character", "Experience"], g.exp, Kind::U32, 0, 99_999_999);
     b.ranged(&["Character", "HP"], g.hp_now.0, wide(g.hp_now.1), 0, 255);
     b.ranged(&["Character", "Max HP"], g.hp.0, wide(g.hp.1), 1, 255);

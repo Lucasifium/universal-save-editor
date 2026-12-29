@@ -80998,3 +80998,9 @@ Anti-magic
 
 Anti-fire
 = Antifeu
+
+Game screen: each character's HP and BP
+= Écran de jeu : PV et BP de chaque personnage
+
+An NES save from an emulator or a cartridge. You can change each character's HP and BP.
+= Une sauvegarde NES venant d'un émulateur ou d'une cartouche. Modifiable : les PV et les BP de chaque personnage.

@@ -81002,3 +81002,9 @@ Anti-magic
 
 Anti-fire
 = 炎防御
+
+Game screen: each character's HP and BP
+= ゲーム画面：各キャラクターのHPとBP
+
+An NES save from an emulator or a cartridge. You can change each character's HP and BP.
+= ファミコンのセーブデータ（エミュレーター、またはカートリッジから取り出したもの）。変更できる項目：各キャラクターのHPとBP。

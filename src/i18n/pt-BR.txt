@@ -81000,3 +81000,9 @@ Anti-magic
 
 Anti-fire
 = Antifogo
+
+Game screen: each character's HP and BP
+= Tela do jogo: HP e BP de cada personagem
+
+An NES save from an emulator or a cartridge. You can change each character's HP and BP.
+= Um save de NES de um emulador ou cartucho. Dá para alterar: o HP e o BP de cada personagem.

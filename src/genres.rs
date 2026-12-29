@@ -2,6 +2,7 @@
 
 /// (game name as in `games::GAMES`, genre key from `site::GENRES`).
 pub const GAME_GENRES: &[(&str, &str)] = &[
+    ("Lagrange Point (NES, emulator saves)", "rpg"),
     ("Donkey Konga 3 (GameCube)", "action"),
     ("Donkey Konga 2 (GameCube)", "action"),
     ("Terminator 3: The Redemption (GameCube)", "action"),

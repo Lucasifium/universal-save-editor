@@ -345,7 +345,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [CivOne (Sid Meier's Civilization save layout)](https://github.com/SWY1985/CivOne) | SWY1985 | CC0 1.0 |
 | [Super Famicom Development Wiki (Lufia & The Fortress of Doom save layout, checksum and item numbers)](https://wiki.superfamicom.org/lufia-and-the-fortress-of-doom) | Vegetaman | facts only (offsets and numbers), credited |
 | [Dolphin (addresses in its list of Action Replay codes)](https://github.com/dolphin-emu/dolphin) | Dolphin Emulator Project | facts only (offsets), credited |
-| [Almar's Guides (addresses in its Breath of Fire II Action Replay codes)](https://almarsguides.com/) | Almar | facts only (offsets), credited |
+| [Almar's Guides (addresses in its Breath of Fire II and Lagrange Point Action Replay codes)](https://almarsguides.com/) | Almar | facts only (offsets), credited |
 | [coab (Curse of the Azure Bonds order of the fields of a character)](https://github.com/simeonpilgrim/coab) | Simeon Pilgrim | facts only (offsets), credited |
 | [libretro-database (cheat addresses of NES and Game Boy role-playing games)](https://github.com/libretro/libretro-database) | libretro | MIT |
 | [PSX-Star-Ocean-2nd-Story-Save-Format (Star Ocean: The Second Story order of fields)](https://github.com/JNiezgoski/PSX-Star-Ocean-2nd-Story-Save-Format) | JNiezgoski | facts only (offsets and numbers), credited |

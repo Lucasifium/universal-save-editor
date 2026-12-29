@@ -80997,3 +80997,9 @@ Anti-magic
 
 Anti-fire
 = Защита от огня
+
+Game screen: each character's HP and BP
+= Экран игры: HP и BP каждого персонажа
+
+An NES save from an emulator or a cartridge. You can change each character's HP and BP.
+= Сохранение NES из эмулятора или с картриджа. Можно изменить: HP и BP каждого персонажа.

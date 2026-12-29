@@ -65,5 +65,6 @@ mod tests {
         let out = doc.to_bytes().unwrap();
         assert_eq!(parse(&out).unwrap().view.pointer("/Pirate/Gold").unwrap(), 12_340);
         assert!(!looks(b"mPir"));
+        crate::edit_fuzz::edits_hold("captain.pir", &d, 20);
     }
 }

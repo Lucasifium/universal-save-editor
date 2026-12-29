@@ -80998,3 +80998,9 @@ Anti-magic
 
 Anti-fire
 = 抗火
+
+Game screen: each character's HP and BP
+= 遊戲畫面：每位角色的 HP 和 BP
+
+An NES save from an emulator or a cartridge. You can change each character's HP and BP.
+= NES 存檔，來自模擬器或卡帶。可以修改：每位角色的 HP 和 BP。

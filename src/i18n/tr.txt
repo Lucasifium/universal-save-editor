@@ -80998,3 +80998,9 @@ Anti-magic
 
 Anti-fire
 = Ateş direnci
+
+Game screen: each character's HP and BP
+= Oyun ekranı: her karakterin HP ve BP değerleri
+
+An NES save from an emulator or a cartridge. You can change each character's HP and BP.
+= Bir emülatörden ya da kartuştan alınmış NES kaydı. Değiştirilebilenler: her karakterin HP ve BP değerleri.

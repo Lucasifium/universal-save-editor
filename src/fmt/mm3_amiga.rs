@@ -119,5 +119,6 @@ mod tests {
         let mut other = d.clone();
         other[2] = 9;
         assert!(!looks(&other));
+        crate::edit_fuzz::edits_hold("save01.mm3", &d, 20);
     }
 }

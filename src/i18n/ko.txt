@@ -80967,3 +80967,9 @@ Anti-magic
 
 Anti-fire
 = 화염 저항
+
+Game screen: each character's HP and BP
+= 게임 화면: 각 캐릭터의 HP와 BP
+
+An NES save from an emulator or a cartridge. You can change each character's HP and BP.
+= NES 세이브(에뮬레이터 또는 카트리지에서 꺼낸 파일). 바꿀 수 있는 값: 각 캐릭터의 HP와 BP.

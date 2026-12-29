@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- New game: Lagrange Point for the NES (each character's HP and BP).
 - New game: Donkey Konga 3 for the GameCube (coins).
 - New game: Donkey Konga 2 for the GameCube (coins).
 - New game: Terminator 3: The Redemption for the GameCube (terabytes).
