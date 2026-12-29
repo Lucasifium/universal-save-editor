@@ -32,7 +32,7 @@
 //!   (or combined) at the end. `!signed` adds the bytes as numbers from -128 to 127.
 //! - `!skip|284|4`: bytes that the sums above leave out.
 //! - `!placesum|u16|u8|0|2540|2540`: the sum of all numbers, each times its place (the first counts 0 times).
-//! - `!crc16arc|0|ffe|ffe|ffff`: the CRC-16 of ARC archives that starts at 0xffff, as a u16.
+//! - `!crc16arc|0|ffe|ffe|ffff`: the CRC-16 of ARC archives that starts at 0xffff, as a u16. Its own place counts as zero.
 //! - `!ip|0|13fe|13fe`: the checksum of internet packets, a u16 of the u16s before it.
 //! - `!crc16|2|9400|0`: a CRC-16 (0x1021, all bits set at the start and turned over at the end), a u16.
 //! - `!crc16r|1017|0|13618|1a88`: the CRC-16 that takes the lowest bit first (0xA001), started from
@@ -169,6 +169,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/legaia_2.txt"),
     include_str!("tables/lego_star_wars_2_gc.txt"),
     include_str!("tables/lego_star_wars_gc.txt"),
+    include_str!("tables/lego_star_wars_ps2.txt"),
     include_str!("tables/looney_tunes_collector_alert.txt"),
     include_str!("tables/looney_tunes_collector_revenge.txt"),
     include_str!("tables/lost_child.txt"),
@@ -208,6 +209,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/naruto_clash_of_ninja_2.txt"),
     include_str!("tables/naruto_un2.txt"),
     include_str!("tables/nba_street_vol_2.txt"),
+    include_str!("tables/ocarina_of_time_3d.txt"),
     include_str!("tables/onimusha_2.txt"),
     include_str!("tables/onimusha_warlords.txt"),
     include_str!("tables/pac_man_world_2.txt"),
@@ -219,6 +221,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/resident_evil_survivor.txt"),
     include_str!("tables/rhapsody_of_zephyr.txt"),
     include_str!("tables/robot_wars.txt"),
+    include_str!("tables/rocket_slime.txt"),
     include_str!("tables/rumble_racing.txt"),
     include_str!("tables/rygar.txt"),
     include_str!("tables/saga_1.txt"),
@@ -248,6 +251,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/spyhunter.txt"),
     include_str!("tables/spyro_heros_tail.txt"),
     include_str!("tables/state_of_emergency.txt"),
+    include_str!("tables/sticker_star.txt"),
     include_str!("tables/stuntman.txt"),
     include_str!("tables/suikoden_3.txt"),
     include_str!("tables/suikoden_5.txt"),
@@ -465,7 +469,12 @@ impl Sum {
                 if negative { sum.wrapping_neg() } else { sum }
             }
             How::Places { unit } => part.chunks_exact(unit).enumerate().filter_map(|(i, b)| Some((i as u32).wrapping_mul(number(b, 0, unit, big)? as u32))).fold(0, u32::wrapping_add),
-            How::Crc16Arc { start } => crc16_arc(start, part).into(),
+            How::Crc16Arc { start } => {
+                // The checksum's own place counts as zero.
+                let own = self.at..self.at + self.size;
+                let part: Vec<u8> = part.iter().zip(self.from..).map(|(b, i)| if own.contains(&i) { 0 } else { *b }).collect();
+                u32::from(crc16_arc(start, &part))
+            }
             How::Ip => {
                 let sum = (self.from..self.to).step_by(2).filter_map(|i| number(d, i, 2, big)).sum::<u64>();
                 // Adding the carries back is the rest of a division by 65,535, with 0 only for no bytes set.

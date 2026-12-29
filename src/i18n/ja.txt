@@ -81140,3 +81140,483 @@ Game screen: gold, items, and each character's HP, MP and stats
 
 A Game Boy save of the Japanese version (Selection II) from an emulator or a cartridge. You can change the gold, the items, and each character's HP, MP and stats.
 = 日本版（Selection II）のゲームボーイのセーブデータ（エミュレーター、またはカートリッジから取り出したもの）。変更できる項目：ゴールド、アイテム、各キャラクターのHP、MP、能力値。
+
+Save 1: materials
+= セーブ 1: 素材
+
+Save 1: potions
+= セーブ 1: 薬
+
+Save 1: scrolls
+= セーブ 1: 巻物
+
+Save 1: characters
+= セーブ 1: キャラクター
+
+Save 1: skills
+= セーブ 1: スキル
+
+Save 2: materials
+= セーブ 2: 素材
+
+Save 2: potions
+= セーブ 2: 薬
+
+Save 2: scrolls
+= セーブ 2: 巻物
+
+Save 2: characters
+= セーブ 2: キャラクター
+
+Save 2: skills
+= セーブ 2: スキル
+
+Save 3: materials
+= セーブ 3: 素材
+
+Save 3: potions
+= セーブ 3: 薬
+
+Save 3: scrolls
+= セーブ 3: 巻物
+
+Save 3: characters
+= セーブ 3: キャラクター
+
+Save 3: skills
+= セーブ 3: スキル
+
+Save 4: materials
+= セーブ 4: 素材
+
+Save 4: potions
+= セーブ 4: 薬
+
+Save 4: scrolls
+= セーブ 4: 巻物
+
+Save 4: characters
+= セーブ 4: キャラクター
+
+Save 4: skills
+= セーブ 4: スキル
+
+Player 1: pockets
+= プレイヤー 1: もちもの
+
+Player 2: pockets
+= プレイヤー 2: もちもの
+
+Player 3: pockets
+= プレイヤー 3: もちもの
+
+Player 4: pockets
+= プレイヤー 4: もちもの
+
+Friendship with Player 1
+= プレイヤー 1との仲の良さ
+
+Friendship with Player 2
+= プレイヤー 2との仲の良さ
+
+Friendship with Player 3
+= プレイヤー 3との仲の良さ
+
+Friendship with Player 4
+= プレイヤー 4との仲の良さ
+
+Slot 1: vehicles
+= スロット 1: 乗り物
+
+Slot 1: scientists rescued
+= スロット 1: 救出した科学者
+
+Slot 1: levels
+= スロット 1: ステージ
+
+Slot 1: spare equipment
+= スロット 1: 予備の装備
+
+Slot 2: vehicles
+= スロット 2: 乗り物
+
+Slot 2: scientists rescued
+= スロット 2: 救出した科学者
+
+Slot 2: levels
+= スロット 2: ステージ
+
+Slot 2: spare equipment
+= スロット 2: 予備の装備
+
+Slot 3: vehicles
+= スロット 3: 乗り物
+
+Slot 3: scientists rescued
+= スロット 3: 救出した科学者
+
+Slot 3: levels
+= スロット 3: ステージ
+
+Slot 4: vehicles
+= スロット 4: 乗り物
+
+Slot 4: scientists rescued
+= スロット 4: 救出した科学者
+
+Slot 4: levels
+= スロット 4: ステージ
+
+The cartridge save (.sra) of an emulator, or its combined file (.srm).
+= エミュレーターのカートリッジセーブ（.sra）、またはまとめたファイル（.srm）。
+
+Tricks learned
+= 覚えたトリック
+
+Time attack completed
+= タイムアタック達成
+
+Trick attack completed
+= トリックアタック達成
+
+Board
+= ボード
+
+Hundredths
+= 1/100秒
+
+Contest
+= コンテスト
+
+Crystal Lake
+= クリスタルレイク
+
+Air Make
+= エアメイク
+
+Crystal Peak
+= クリスタルピーク
+
+Half Pipe
+= ハーフパイプ
+
+Golden Forest
+= ゴールデンフォレスト
+
+A Controller Pak file (.mpk or .n64).
+= コントローラパックのファイル（.mpkまたは.n64）。
+
+Sets every material to 99, the most the party carries of one.
+= すべての素材を、パーティが持てる上限の99にします。
+
+Diplomat
+= 外交
+
+Loremaster
+= 学識
+
+Merchant
+= 商売
+
+Troubadour
+= 吟遊
+
+Hafted
+= 柄付き武器
+
+Pole
+= 長柄武器
+
+A GameCube save (.gci) from Dolphin or a memory card.
+= Dolphinまたはメモリーカードのゲームキューブのセーブ（.gci）。
+
+Bells
+= ベル
+
+Tank
+= 戦車
+
+Tank HP
+= 戦車のHP
+
+Tank upgrades
+= 戦車の強化
+
+A decrypted save file (Data0, Data1 or Data2).
+= 復号済みのセーブファイル（Data0、Data1、Data2）。
+
+Mini Medals
+= ちいさなメダル
+
+Mini Medals found in total
+= 見つけたちいさなメダルの合計
+
+Mini Medals handed in
+= 渡したちいさなメダル
+
+Perfectionist's Pearls
+= うちなおしの宝珠
+
+Minikits found in each chapter
+= 各チャプターで見つけたミニキット
+
+The main.sav of a Switch save dump.
+= Switchから取り出したセーブのmain.sav。
+
+HP Bananas
+= HPバナナ
+
+MP Candies
+= MPキャンディ
+
+Game Tickets
+= ゲームチケット
+
+Miis rescued
+= 助けたMii
+
+Outing Tickets
+= おでかけチケット
+
+Miis
+= Mii
+
+Pop Star
+= アイドル
+
+Imp
+= 小悪魔
+
+Princess
+= 姫
+
+Flower
+= 花
+
+Cat
+= ネコ
+
+Elf
+= エルフ
+
+Story development points
+= ストーリーの育成ポイント
+
+Story players
+= ストーリーの選手
+
+Puck control
+= パックコントロール
+
+Deking
+= フェイント
+
+Slap shot power
+= スラップショットの強さ
+
+Slap shot accuracy
+= スラップショットの正確さ
+
+Wrist shot power
+= リストショットの強さ
+
+Wrist shot accuracy
+= リストショットの正確さ
+
+Faceoffs
+= フェイスオフ
+
+Checking
+= チェッキング
+
+Penalties
+= ペナルティ
+
+Goalies
+= ゴールキーパー
+
+Glove side high
+= グラブ側の上
+
+Glove side low
+= グラブ側の下
+
+Stick side high
+= スティック側の上
+
+Stick side low
+= スティック側の下
+
+Five hole
+= 股下
+
+Breakaway
+= ブレイクアウェイ
+
+Rebound control
+= リバウンド処理
+
+Shot recovery
+= シュート後の立て直し
+
+Poke check
+= ポークチェック
+
+A decrypted save file (pm4_0.bin to pm4_2.bin).
+= 復号済みのセーブファイル（pm4_0.binからpm4_2.bin）。
+
+Album pages
+= アルバムのページ数
+
+Sticker
+= シール
+
+A decrypted save file (save00.bin to save05.bin).
+= 復号済みのセーブファイル（save00.binからsave05.bin）。
+
+Skulltula Tokens
+= 黄金のスタルチュラのしるし
+
+Medallions
+= メダル（賢者）
+
+Other quest items
+= その他のクエストアイテム
+
+Boss Key
+= ボス部屋のカギ
+
+Game screen: match race progress, courses, tricks, and the best times, scores and contest results
+= ゲーム画面:マッチレースの進み具合、コース、トリック、最高タイムとスコア、コンテストの結果
+
+Game screen: gold, materials, potions and scrolls, and every character's attributes, skills and experience to spend
+= ゲーム画面:ゴールド、素材、薬、巻物、各キャラクターの能力値とスキル、使える経験値
+
+Game screen: each player's Bells, savings, loan and pockets, and how much every villager likes them
+= ゲーム画面:各プレイヤーのベル、貯金、ローン、もちもの、住民それぞれとの仲の良さ
+
+Game screen: money, the medal of every level, vehicles and rescued scientists
+= ゲーム画面:お金、各ステージのメダル、乗り物、救出した科学者
+
+Game screen: gold, the tank's HP and its upgrades
+= ゲーム画面:ゴールド、戦車のHPと強化
+
+Game screen: gold, casino tokens, Mini Medals, and every character's level, experience, HP, MP and skill points
+= ゲーム画面:ゴールド、カジノコイン、ちいさなメダル、各キャラクターのレベル、経験値、HP、MP、スキルポイント
+
+Game screen: studs, and the minikits found in each chapter
+= ゲーム画面:スタッドと、各チャプターで見つけたミニキット
+
+Game screen: gold, bananas, candies, tickets, and every Mii's job, personality, job experience and boosts
+= ゲーム画面:ゴールド、バナナ、キャンディ、チケット、各Miiの職業、性格、職業の経験値、能力アップ
+
+Game screen: development points, and the ratings, jersey number and weight of every player on both teams
+= ゲーム画面:育成ポイント、両チームの全選手の能力値、背番号、体重
+
+Game screen: the ratings, jersey number, height and weight of every skater and goalie in a roster file
+= ゲーム画面:選手名簿ファイルの全スケーターとゴールキーパーの能力値、背番号、身長、体重
+
+Game screen: Goth, spare equipment, and every character's level, experience, HP, stats, alignment and element
+= ゲーム画面:ゴート、予備の装備、各キャラクターのレベル、経験値、HP、能力値、アライメント、属性
+
+Game screen: coins, HP, album pages, play time, and every sticker in the album
+= ゲーム画面:コイン、HP、アルバムのページ数、プレイ時間、アルバムのすべてのシール
+
+Game screen: hearts, rupees, magic, equipment, ammo and its limits, songs, medallions, and the map, compass and keys of every dungeon
+= ゲーム画面:ハート、ルピー、魔力、装備、弾の数と上限、歌、メダル、各ダンジョンのマップ、コンパス、カギ
+
+The gamesave file of a Switch save dump.
+= Switchから取り出したセーブのgamesaveファイル。
+
+Drop rate
+= ドロップ率
+
+Sync rate
+= シンクロ率
+
+Mastered pins
+= マスターしたバッジ
+
+Player.sav has the money, food and treasures, Mii.sav the residents.
+= Player.savにはお金、食べ物、宝物が、Mii.savには住人が入っています。
+
+Money (hundredths)
+= お金（1/100単位）
+
+Fountain level
+= 噴水のレベル
+
+Wishes
+= 願いごと
+
+Wishes come true
+= かなった願いごと
+
+Level progress (%)
+= レベルの進み具合（%）
+
+Activeness
+= 活発さ
+
+Audaciousness
+= 大胆さ
+
+Gaiety
+= 陽気さ
+
+Sociability
+= 社交性
+
+Common sense
+= 常識
+
+Game screen: yen, level, experience, difficulty, the characters' stats and how many of each mastered pin you have
+= ゲーム画面:お金、レベル、経験値、難易度、各キャラクターの能力値、マスターしたバッジそれぞれの数
+
+Game screen: money, every food and treasure, and each Mii's level progress, bond, fullness and personality
+= ゲーム画面:お金、すべての食べ物と宝物、各Miiのレベルの進み具合、絆、満腹度、性格
+
+<ROM name>.sra or .srm
+= <ROM名>.sra または .srm
+
+Player.sav and Mii.sav (title id 010051F0207B2000)
+= Player.sav と Mii.sav (title id 010051F0207B2000)
+
+gamesave (title id 01001C1009892000)
+= gamesave (title id 01001C1009892000)
+
+main.sav (title id 01003DA010E8A000)
+= main.sav (title id 01003DA010E8A000)
+
+Game screen: for each slot and for Mario and Luigi the Star Bits, deaths, the Hungry Lumas and every Power Star by portal. A ticked Power Star marks its mission as played too
+= ゲーム画面：スロットごと、マリオとルイージごとのスターピース、死亡回数、はらぺこチコ、ポータルごとのパワースター。パワースターにチェックを入れると、そのミッションもプレイ済みになります
+
+Game screen: for each slot the lives, Star Bits, coins, deaths, the Hungry Lumas, the Power Star gates, and every Power Star and Comet Medal by world. A new Power Star marks the world map as unlocked too
+= ゲーム画面：スロットごとの残機、スターピース、コイン、死亡回数、はらぺこチコ、パワースターゲート、ワールドごとのパワースターとコメットメダル。パワースターを増やすと、ワールドマップも解放済みになります
+
+The Switch version of Super Mario Galaxy. Per slot and for Mario and Luigi: Star Bits, deaths, the Hungry Lumas and every Power Star by portal.
+= Switch 版の Super Mario Galaxy。スロットごと、マリオとルイージごとに、スターピース、死亡回数、はらぺこチコ、ポータルごとのパワースター。
+
+The Switch version of Super Mario Galaxy 2. Per slot: lives, Star Bits, coins, deaths, the Hungry Lumas, the Power Star gates, and every Power Star and Comet Medal by world.
+= Switch 版の Super Mario Galaxy 2。スロットごとに、残機、スターピース、コイン、死亡回数、はらぺこチコ、パワースターゲート、ワールドごとのパワースターとコメットメダル。
+
+GameData.bin (title id 010099C022B96000)
+= GameData.bin (title id 010099C022B96000)
+
+GameData.bin (title id 0100FD8022DAA000)
+= GameData.bin (title id 0100FD8022DAA000)
+
+Game screen: rupees, keys, bombs, heart containers, equipment, and the map, compass and Triforce piece of every level
+= ゲーム画面：ルピー、カギ、バクダン、ハートの器、装備、各レベルのマップ、コンパス、トライフォースのかけら
+
+An NES save from an emulator or a cartridge.
+= エミュレーターまたはカートリッジの NES セーブ。
+
+Bomb capacity
+= バクダンの最大数
+
+Play count
+= プレイ回数
+
+Triforce piece
+= トライフォースのかけら

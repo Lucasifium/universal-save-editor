@@ -81105,3 +81105,483 @@ Game screen: gold, items, and each character's HP, MP and stats
 
 A Game Boy save of the Japanese version (Selection II) from an emulator or a cartridge. You can change the gold, the items, and each character's HP, MP and stats.
 = 일본판(Selection II) 게임보이 세이브(에뮬레이터 또는 카트리지에서 꺼낸 파일). 바꿀 수 있는 값: 골드, 아이템, 각 캐릭터의 HP, MP와 능력치.
+
+Save 1: materials
+= 저장 1: 재료
+
+Save 1: potions
+= 저장 1: 물약
+
+Save 1: scrolls
+= 저장 1: 두루마리
+
+Save 1: characters
+= 저장 1: 캐릭터
+
+Save 1: skills
+= 저장 1: 스킬
+
+Save 2: materials
+= 저장 2: 재료
+
+Save 2: potions
+= 저장 2: 물약
+
+Save 2: scrolls
+= 저장 2: 두루마리
+
+Save 2: characters
+= 저장 2: 캐릭터
+
+Save 2: skills
+= 저장 2: 스킬
+
+Save 3: materials
+= 저장 3: 재료
+
+Save 3: potions
+= 저장 3: 물약
+
+Save 3: scrolls
+= 저장 3: 두루마리
+
+Save 3: characters
+= 저장 3: 캐릭터
+
+Save 3: skills
+= 저장 3: 스킬
+
+Save 4: materials
+= 저장 4: 재료
+
+Save 4: potions
+= 저장 4: 물약
+
+Save 4: scrolls
+= 저장 4: 두루마리
+
+Save 4: characters
+= 저장 4: 캐릭터
+
+Save 4: skills
+= 저장 4: 스킬
+
+Player 1: pockets
+= 플레이어 1: 주머니
+
+Player 2: pockets
+= 플레이어 2: 주머니
+
+Player 3: pockets
+= 플레이어 3: 주머니
+
+Player 4: pockets
+= 플레이어 4: 주머니
+
+Friendship with Player 1
+= 플레이어 1와의 친밀도
+
+Friendship with Player 2
+= 플레이어 2와의 친밀도
+
+Friendship with Player 3
+= 플레이어 3와의 친밀도
+
+Friendship with Player 4
+= 플레이어 4와의 친밀도
+
+Slot 1: vehicles
+= 슬롯 1: 차량
+
+Slot 1: scientists rescued
+= 슬롯 1: 구조한 과학자
+
+Slot 1: levels
+= 슬롯 1: 레벨
+
+Slot 1: spare equipment
+= 슬롯 1: 예비 장비
+
+Slot 2: vehicles
+= 슬롯 2: 차량
+
+Slot 2: scientists rescued
+= 슬롯 2: 구조한 과학자
+
+Slot 2: levels
+= 슬롯 2: 레벨
+
+Slot 2: spare equipment
+= 슬롯 2: 예비 장비
+
+Slot 3: vehicles
+= 슬롯 3: 차량
+
+Slot 3: scientists rescued
+= 슬롯 3: 구조한 과학자
+
+Slot 3: levels
+= 슬롯 3: 레벨
+
+Slot 4: vehicles
+= 슬롯 4: 차량
+
+Slot 4: scientists rescued
+= 슬롯 4: 구조한 과학자
+
+Slot 4: levels
+= 슬롯 4: 레벨
+
+The cartridge save (.sra) of an emulator, or its combined file (.srm).
+= 에뮬레이터의 카트리지 세이브(.sra) 또는 통합 파일(.srm).
+
+Tricks learned
+= 배운 트릭
+
+Time attack completed
+= 타임 어택 완료
+
+Trick attack completed
+= 트릭 어택 완료
+
+Board
+= 보드
+
+Hundredths
+= 1/100초
+
+Contest
+= 콘테스트
+
+Crystal Lake
+= 크리스털 레이크
+
+Air Make
+= 에어 메이크
+
+Crystal Peak
+= 크리스털 피크
+
+Half Pipe
+= 하프파이프
+
+Golden Forest
+= 골든 포레스트
+
+A Controller Pak file (.mpk or .n64).
+= 컨트롤러 팩 파일(.mpk 또는 .n64).
+
+Sets every material to 99, the most the party carries of one.
+= 모든 재료를 파티가 지닐 수 있는 최대치인 99로 맞춥니다.
+
+Diplomat
+= 외교
+
+Loremaster
+= 학식
+
+Merchant
+= 상술
+
+Troubadour
+= 음유
+
+Hafted
+= 자루 무기
+
+Pole
+= 장대 무기
+
+A GameCube save (.gci) from Dolphin or a memory card.
+= Dolphin 또는 메모리 카드의 게임큐브 세이브(.gci).
+
+Bells
+= 벨
+
+Tank
+= 전차
+
+Tank HP
+= 전차 HP
+
+Tank upgrades
+= 전차 강화
+
+A decrypted save file (Data0, Data1 or Data2).
+= 복호화된 세이브 파일(Data0, Data1 또는 Data2).
+
+Mini Medals
+= 작은 메달
+
+Mini Medals found in total
+= 찾은 작은 메달 합계
+
+Mini Medals handed in
+= 건넨 작은 메달
+
+Perfectionist's Pearls
+= 다시 단련 보주
+
+Minikits found in each chapter
+= 챕터별로 찾은 미니 키트
+
+The main.sav of a Switch save dump.
+= Switch 세이브 덤프의 main.sav.
+
+HP Bananas
+= HP 바나나
+
+MP Candies
+= MP 사탕
+
+Game Tickets
+= 게임 티켓
+
+Miis rescued
+= 구한 Mii
+
+Outing Tickets
+= 나들이 티켓
+
+Miis
+= Mii
+
+Pop Star
+= 아이돌
+
+Imp
+= 꼬마 악마
+
+Princess
+= 공주
+
+Flower
+= 꽃
+
+Cat
+= 고양이
+
+Elf
+= 엘프
+
+Story development points
+= 스토리 육성 포인트
+
+Story players
+= 스토리 선수
+
+Puck control
+= 퍽 컨트롤
+
+Deking
+= 페인트
+
+Slap shot power
+= 슬랩샷 파워
+
+Slap shot accuracy
+= 슬랩샷 정확도
+
+Wrist shot power
+= 리스트샷 파워
+
+Wrist shot accuracy
+= 리스트샷 정확도
+
+Faceoffs
+= 페이스오프
+
+Checking
+= 보디체크
+
+Penalties
+= 페널티
+
+Goalies
+= 골리
+
+Glove side high
+= 글러브 쪽 위
+
+Glove side low
+= 글러브 쪽 아래
+
+Stick side high
+= 스틱 쪽 위
+
+Stick side low
+= 스틱 쪽 아래
+
+Five hole
+= 다리 사이
+
+Breakaway
+= 브레이크어웨이
+
+Rebound control
+= 리바운드 처리
+
+Shot recovery
+= 슛 이후 회복
+
+Poke check
+= 포크 체크
+
+A decrypted save file (pm4_0.bin to pm4_2.bin).
+= 복호화된 세이브 파일(pm4_0.bin ~ pm4_2.bin).
+
+Album pages
+= 앨범 쪽수
+
+Sticker
+= 스티커
+
+A decrypted save file (save00.bin to save05.bin).
+= 복호화된 세이브 파일(save00.bin ~ save05.bin).
+
+Skulltula Tokens
+= 황금 스컬츌라의 증표
+
+Medallions
+= 메달리온
+
+Other quest items
+= 기타 퀘스트 아이템
+
+Boss Key
+= 보스 방 열쇠
+
+Game screen: match race progress, courses, tricks, and the best times, scores and contest results
+= 게임 화면: 매치 레이스 진행도, 코스, 트릭, 최고 기록과 점수, 콘테스트 결과
+
+Game screen: gold, materials, potions and scrolls, and every character's attributes, skills and experience to spend
+= 게임 화면: 골드, 재료, 물약, 두루마리, 각 캐릭터의 능력치와 스킬, 쓸 수 있는 경험치
+
+Game screen: each player's Bells, savings, loan and pockets, and how much every villager likes them
+= 게임 화면: 각 플레이어의 벨, 저금, 대출, 주머니, 주민마다의 친밀도
+
+Game screen: money, the medal of every level, vehicles and rescued scientists
+= 게임 화면: 돈, 각 레벨의 메달, 차량, 구조한 과학자
+
+Game screen: gold, the tank's HP and its upgrades
+= 게임 화면: 골드, 전차의 HP와 강화
+
+Game screen: gold, casino tokens, Mini Medals, and every character's level, experience, HP, MP and skill points
+= 게임 화면: 골드, 카지노 토큰, 작은 메달, 각 캐릭터의 레벨, 경험치, HP, MP, 스킬 포인트
+
+Game screen: studs, and the minikits found in each chapter
+= 게임 화면: 스터드와 챕터별로 찾은 미니 키트
+
+Game screen: gold, bananas, candies, tickets, and every Mii's job, personality, job experience and boosts
+= 게임 화면: 골드, 바나나, 사탕, 티켓, 각 Mii의 직업, 성격, 직업 경험치, 능력 보너스
+
+Game screen: development points, and the ratings, jersey number and weight of every player on both teams
+= 게임 화면: 육성 포인트, 두 팀 모든 선수의 능력치, 등번호, 몸무게
+
+Game screen: the ratings, jersey number, height and weight of every skater and goalie in a roster file
+= 게임 화면: 선수 명단 파일에 있는 모든 스케이터와 골리의 능력치, 등번호, 키, 몸무게
+
+Game screen: Goth, spare equipment, and every character's level, experience, HP, stats, alignment and element
+= 게임 화면: 고트, 예비 장비, 각 캐릭터의 레벨, 경험치, HP, 능력치, 성향, 속성
+
+Game screen: coins, HP, album pages, play time, and every sticker in the album
+= 게임 화면: 코인, HP, 앨범 쪽수, 플레이 시간, 앨범의 모든 스티커
+
+Game screen: hearts, rupees, magic, equipment, ammo and its limits, songs, medallions, and the map, compass and keys of every dungeon
+= 게임 화면: 하트, 루피, 마력, 장비, 탄약과 한도, 노래, 메달리온, 각 던전의 지도, 나침반, 열쇠
+
+The gamesave file of a Switch save dump.
+= Switch 세이브 덤프의 gamesave 파일.
+
+Drop rate
+= 드롭률
+
+Sync rate
+= 싱크로율
+
+Mastered pins
+= 마스터한 배지
+
+Player.sav has the money, food and treasures, Mii.sav the residents.
+= Player.sav에는 돈, 음식, 보물이, Mii.sav에는 주민이 들어 있습니다.
+
+Money (hundredths)
+= 돈(1/100 단위)
+
+Fountain level
+= 분수 레벨
+
+Wishes
+= 소원
+
+Wishes come true
+= 이루어진 소원
+
+Level progress (%)
+= 레벨 진행도(%)
+
+Activeness
+= 활발함
+
+Audaciousness
+= 대담함
+
+Gaiety
+= 쾌활함
+
+Sociability
+= 사교성
+
+Common sense
+= 상식
+
+Game screen: yen, level, experience, difficulty, the characters' stats and how many of each mastered pin you have
+= 게임 화면: 엔, 레벨, 경험치, 난이도, 캐릭터 능력치, 마스터한 배지마다 가진 개수
+
+Game screen: money, every food and treasure, and each Mii's level progress, bond, fullness and personality
+= 게임 화면: 돈, 모든 음식과 보물, 각 Mii의 레벨 진행도, 유대, 포만감, 성격
+
+<ROM name>.sra or .srm
+= <ROM 이름>.sra 또는 .srm
+
+Player.sav and Mii.sav (title id 010051F0207B2000)
+= Player.sav 및 Mii.sav (title id 010051F0207B2000)
+
+gamesave (title id 01001C1009892000)
+= gamesave (title id 01001C1009892000)
+
+main.sav (title id 01003DA010E8A000)
+= main.sav (title id 01003DA010E8A000)
+
+Game screen: for each slot and for Mario and Luigi the Star Bits, deaths, the Hungry Lumas and every Power Star by portal. A ticked Power Star marks its mission as played too
+= 게임 화면: 슬롯별, 마리오와 루이지별 스타 조각, 사망 횟수, 배고픈 치코, 포털별 파워 스타. 체크한 파워 스타는 해당 미션도 플레이한 것으로 표시합니다
+
+Game screen: for each slot the lives, Star Bits, coins, deaths, the Hungry Lumas, the Power Star gates, and every Power Star and Comet Medal by world. A new Power Star marks the world map as unlocked too
+= 게임 화면: 슬롯별 목숨, 스타 조각, 코인, 사망 횟수, 배고픈 치코, 파워 스타 문, 월드별 파워 스타와 코멧 메달. 새 파워 스타를 넣으면 월드맵도 해금된 것으로 표시됩니다
+
+The Switch version of Super Mario Galaxy. Per slot and for Mario and Luigi: Star Bits, deaths, the Hungry Lumas and every Power Star by portal.
+= 슈퍼 마리오 갤럭시의 Switch 버전. 슬롯별, 마리오와 루이지별로 스타 조각, 사망 횟수, 배고픈 치코, 포털별 파워 스타.
+
+The Switch version of Super Mario Galaxy 2. Per slot: lives, Star Bits, coins, deaths, the Hungry Lumas, the Power Star gates, and every Power Star and Comet Medal by world.
+= 슈퍼 마리오 갤럭시 2의 Switch 버전. 슬롯별로 목숨, 스타 조각, 코인, 사망 횟수, 배고픈 치코, 파워 스타 문, 월드별 파워 스타와 코멧 메달.
+
+GameData.bin (title id 010099C022B96000)
+= GameData.bin (title id 010099C022B96000)
+
+GameData.bin (title id 0100FD8022DAA000)
+= GameData.bin (title id 0100FD8022DAA000)
+
+Game screen: rupees, keys, bombs, heart containers, equipment, and the map, compass and Triforce piece of every level
+= 게임 화면: 루피, 열쇠, 폭탄, 하트 그릇, 장비, 각 레벨의 지도, 나침반, 트라이포스 조각
+
+An NES save from an emulator or a cartridge.
+= 에뮬레이터 또는 카트리지의 NES 세이브.
+
+Bomb capacity
+= 폭탄 최대 개수
+
+Play count
+= 플레이 횟수
+
+Triforce piece
+= 트라이포스 조각

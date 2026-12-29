@@ -1,0 +1,45 @@
+name = "Tomodachi Life: Living the Dream (Switch)"
+tab = "Island"
+accent = [240, 160, 60]
+kind = "Tomodachi Life: Living the Dream save"
+markers = ["/Info/File"]
+subtitle = "Player.sav has the money, food and treasures, Mii.sav the residents."
+tiles = [
+    ["Island", "/Island/Name"],
+    ["Money (hundredths)", "/Island/Money (hundredths)"],
+]
+
+[[sections]]
+title = "Island"
+rows = [
+    ["Money (hundredths)", "/Island/Money (hundredths)"],
+    ["Fountain level", "/Island/Fountain level"],
+    ["Wishes", "/Island/Wishes"],
+    ["Wishes come true", "/Island/Wishes come true"],
+]
+
+[[lists]]
+title = "Food"
+path = "/Food"
+shape = "map"
+
+[[lists]]
+title = "Treasures"
+path = "/Treasures"
+shape = "map"
+
+[[tables]]
+title = "Miis"
+path = "/Miis"
+name = []
+cols = [
+    ["Level", "/Level"],
+    ["Level progress (%)", "/Level progress (%)"],
+    ["Bond", "/Bond"],
+    ["Fullness", "/Fullness"],
+    ["Activeness", "/Activeness"],
+    ["Audaciousness", "/Audaciousness"],
+    ["Gaiety", "/Gaiety"],
+    ["Sociability", "/Sociability"],
+    ["Common sense", "/Common sense"],
+]

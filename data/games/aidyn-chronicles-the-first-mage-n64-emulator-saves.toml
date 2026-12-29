@@ -1,0 +1,259 @@
+name = "Aidyn Chronicles: The First Mage (N64, emulator saves)"
+tab = "Party"
+accent = [110, 80, 160]
+kind = "Aidyn Chronicles save"
+markers = ["/Info/Saved games"]
+subtitle = "A Controller Pak file (.mpk or .n64)."
+
+[[sections]]
+title = "Gold"
+rows = [
+    ["Save 1", "/Save 1/General/Gold"],
+    ["Save 2", "/Save 2/General/Gold"],
+    ["Save 3", "/Save 3/General/Gold"],
+    ["Save 4", "/Save 4/General/Gold"],
+]
+
+[[lists]]
+title = "Save 1: materials"
+path = "/Save 1/Materials"
+shape = "map"
+
+[lists.max]
+ids = ["Spice", "Herb", "Gemstone", "Hellhound Hide", "Darkenbat Hide", "Beast Hide", "Chitin"]
+cap = 99
+label = "Max crafting materials"
+about = "Sets every material to 99, the most the party carries of one."
+
+[[lists]]
+title = "Save 1: potions"
+path = "/Save 1/Potions"
+shape = "map"
+
+[[lists]]
+title = "Save 1: scrolls"
+path = "/Save 1/Scrolls"
+shape = "map"
+
+[[lists]]
+title = "Save 2: materials"
+path = "/Save 2/Materials"
+shape = "map"
+
+[lists.max]
+ids = ["Spice", "Herb", "Gemstone", "Hellhound Hide", "Darkenbat Hide", "Beast Hide", "Chitin"]
+cap = 99
+label = "Max crafting materials"
+about = "Sets every material to 99, the most the party carries of one."
+
+[[lists]]
+title = "Save 2: potions"
+path = "/Save 2/Potions"
+shape = "map"
+
+[[lists]]
+title = "Save 2: scrolls"
+path = "/Save 2/Scrolls"
+shape = "map"
+
+[[lists]]
+title = "Save 3: materials"
+path = "/Save 3/Materials"
+shape = "map"
+
+[lists.max]
+ids = ["Spice", "Herb", "Gemstone", "Hellhound Hide", "Darkenbat Hide", "Beast Hide", "Chitin"]
+cap = 99
+label = "Max crafting materials"
+about = "Sets every material to 99, the most the party carries of one."
+
+[[lists]]
+title = "Save 3: potions"
+path = "/Save 3/Potions"
+shape = "map"
+
+[[lists]]
+title = "Save 3: scrolls"
+path = "/Save 3/Scrolls"
+shape = "map"
+
+[[lists]]
+title = "Save 4: materials"
+path = "/Save 4/Materials"
+shape = "map"
+
+[lists.max]
+ids = ["Spice", "Herb", "Gemstone", "Hellhound Hide", "Darkenbat Hide", "Beast Hide", "Chitin"]
+cap = 99
+label = "Max crafting materials"
+about = "Sets every material to 99, the most the party carries of one."
+
+[[lists]]
+title = "Save 4: potions"
+path = "/Save 4/Potions"
+shape = "map"
+
+[[lists]]
+title = "Save 4: scrolls"
+path = "/Save 4/Scrolls"
+shape = "map"
+
+[[tables]]
+title = "Save 1: characters"
+path = "/Save 1/Characters"
+name = []
+cols = [
+    ["Level", "/Level"],
+    ["Experience to spend", "/Experience to spend"],
+    ["Stamina", "/Stamina"],
+    ["Endurance", "/Endurance"],
+    ["Willpower", "/Willpower"],
+    ["Intelligence", "/Intelligence"],
+    ["Strength", "/Strength"],
+    ["Dexterity", "/Dexterity"],
+]
+
+[[tables]]
+title = "Save 1: skills"
+path = "/Save 1/Skills"
+name = []
+cols = [
+    ["Alchemist", "/Alchemist"],
+    ["Diplomat", "/Diplomat"],
+    ["Healer", "/Healer"],
+    ["Loremaster", "/Loremaster"],
+    ["Mechanic", "/Mechanic"],
+    ["Merchant", "/Merchant"],
+    ["Ranger", "/Ranger"],
+    ["Stealth", "/Stealth"],
+    ["Thief", "/Thief"],
+    ["Troubadour", "/Troubadour"],
+    ["Warrior", "/Warrior"],
+    ["Wizard", "/Wizard"],
+    ["Hafted", "/Hafted"],
+    ["Missile", "/Missile"],
+    ["Pole", "/Pole"],
+    ["Sword", "/Sword"],
+    ["Thrown", "/Thrown"],
+    ["Shield", "/Shield"],
+]
+
+[[tables]]
+title = "Save 2: characters"
+path = "/Save 2/Characters"
+name = []
+cols = [
+    ["Level", "/Level"],
+    ["Experience to spend", "/Experience to spend"],
+    ["Stamina", "/Stamina"],
+    ["Endurance", "/Endurance"],
+    ["Willpower", "/Willpower"],
+    ["Intelligence", "/Intelligence"],
+    ["Strength", "/Strength"],
+    ["Dexterity", "/Dexterity"],
+]
+
+[[tables]]
+title = "Save 2: skills"
+path = "/Save 2/Skills"
+name = []
+cols = [
+    ["Alchemist", "/Alchemist"],
+    ["Diplomat", "/Diplomat"],
+    ["Healer", "/Healer"],
+    ["Loremaster", "/Loremaster"],
+    ["Mechanic", "/Mechanic"],
+    ["Merchant", "/Merchant"],
+    ["Ranger", "/Ranger"],
+    ["Stealth", "/Stealth"],
+    ["Thief", "/Thief"],
+    ["Troubadour", "/Troubadour"],
+    ["Warrior", "/Warrior"],
+    ["Wizard", "/Wizard"],
+    ["Hafted", "/Hafted"],
+    ["Missile", "/Missile"],
+    ["Pole", "/Pole"],
+    ["Sword", "/Sword"],
+    ["Thrown", "/Thrown"],
+    ["Shield", "/Shield"],
+]
+
+[[tables]]
+title = "Save 3: characters"
+path = "/Save 3/Characters"
+name = []
+cols = [
+    ["Level", "/Level"],
+    ["Experience to spend", "/Experience to spend"],
+    ["Stamina", "/Stamina"],
+    ["Endurance", "/Endurance"],
+    ["Willpower", "/Willpower"],
+    ["Intelligence", "/Intelligence"],
+    ["Strength", "/Strength"],
+    ["Dexterity", "/Dexterity"],
+]
+
+[[tables]]
+title = "Save 3: skills"
+path = "/Save 3/Skills"
+name = []
+cols = [
+    ["Alchemist", "/Alchemist"],
+    ["Diplomat", "/Diplomat"],
+    ["Healer", "/Healer"],
+    ["Loremaster", "/Loremaster"],
+    ["Mechanic", "/Mechanic"],
+    ["Merchant", "/Merchant"],
+    ["Ranger", "/Ranger"],
+    ["Stealth", "/Stealth"],
+    ["Thief", "/Thief"],
+    ["Troubadour", "/Troubadour"],
+    ["Warrior", "/Warrior"],
+    ["Wizard", "/Wizard"],
+    ["Hafted", "/Hafted"],
+    ["Missile", "/Missile"],
+    ["Pole", "/Pole"],
+    ["Sword", "/Sword"],
+    ["Thrown", "/Thrown"],
+    ["Shield", "/Shield"],
+]
+
+[[tables]]
+title = "Save 4: characters"
+path = "/Save 4/Characters"
+name = []
+cols = [
+    ["Level", "/Level"],
+    ["Experience to spend", "/Experience to spend"],
+    ["Stamina", "/Stamina"],
+    ["Endurance", "/Endurance"],
+    ["Willpower", "/Willpower"],
+    ["Intelligence", "/Intelligence"],
+    ["Strength", "/Strength"],
+    ["Dexterity", "/Dexterity"],
+]
+
+[[tables]]
+title = "Save 4: skills"
+path = "/Save 4/Skills"
+name = []
+cols = [
+    ["Alchemist", "/Alchemist"],
+    ["Diplomat", "/Diplomat"],
+    ["Healer", "/Healer"],
+    ["Loremaster", "/Loremaster"],
+    ["Mechanic", "/Mechanic"],
+    ["Merchant", "/Merchant"],
+    ["Ranger", "/Ranger"],
+    ["Stealth", "/Stealth"],
+    ["Thief", "/Thief"],
+    ["Troubadour", "/Troubadour"],
+    ["Warrior", "/Warrior"],
+    ["Wizard", "/Wizard"],
+    ["Hafted", "/Hafted"],
+    ["Missile", "/Missile"],
+    ["Pole", "/Pole"],
+    ["Sword", "/Sword"],
+    ["Thrown", "/Thrown"],
+    ["Shield", "/Shield"],
+]
