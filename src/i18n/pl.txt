@@ -76910,3 +76910,261 @@ An emulator's 8 KiB .sav save. The first file: hearts, magic, rupees, bombs and 
 
 Game screen: hearts, magic, rupees, bombs, arrows and items of the first file
 = Ekran gry: serca, magia, rupie, bomby, strzały i przedmioty z pierwszego pliku
+
+Ankhs
+= Ankhy
+
+Death ray
+= Promień śmierci
+
+Fighter level
+= Poziom Fighter
+
+Fire bombs
+= Bomby zapalające
+
+Light saber
+= Miecz świetlny
+
+Mage experience
+= Doświadczenie Mage
+
+Mage level
+= Poziom Mage
+
+Money (hundreds)
+= Pieniądze (w setkach)
+
+Next extra life at
+= Następne życie przy
+
+Nukes
+= Bomby atomowe
+
+Plasma rifle
+= Karabin plazmowy
+
+Rogue experience
+= Doświadczenie Rogue
+
+Rogue level
+= Poziom Rogue
+
+Troop 1
+= Oddział 1
+
+Troop 2
+= Oddział 2
+
+Troop 3
+= Oddział 3
+
+Troop 4
+= Oddział 4
+
+Troop 5
+= Oddział 5
+
+Game screen: gold, experience, hit points, mana and attributes
+= Ekran gry: złoto, doświadczenie, punkty życia, mana i atrybuty
+
+Game screen: health, bolts, nukes, potions and keys
+= Ekran gry: zdrowie, pociski, bomby atomowe, mikstury i klucze
+
+Game screen: hit points, attributes, levels and experience of the party
+= Ekran gry: punkty życia, atrybuty, poziomy i doświadczenie drużyny
+
+Game screen: hit points, magic, skill levels and experience of the party
+= Ekran gry: punkty życia, magia, poziomy umiejętności i doświadczenie drużyny
+
+Game screen: lives, gems and score
+= Ekran gry: życia, klejnoty i wynik
+
+Game screen: lives, health, ankhs, score and difficulty
+= Ekran gry: życia, zdrowie, ankhy, wynik i poziom trudności
+
+Game screen: minutes left and hit points
+= Ekran gry: pozostałe minuty i punkty życia
+
+Game screen: the experience of every unit
+= Ekran gry: doświadczenie każdej jednostki
+
+Game screen: the money and loan of every company
+= Ekran gry: pieniądze i pożyczka każdej firmy
+
+Game screen: the resources of every player, and the experience, skills and armies of every hero
+= Ekran gry: zasoby każdego gracza oraz doświadczenie, umiejętności i armie każdego bohatera
+
+Game screen: health and energy
+= Ekran gry: zdrowie i energia
+
+Health and ammo of a saved game. The save numbers its kinds of ammo and does not name them. Close the game first.
+= Zdrowie i amunicja z zapisanej gry. Zapis numeruje rodzaje amunicji, ale ich nie nazywa. Najpierw zamknij grę.
+
+Health, armor and ammo of a saved game. The save numbers its kinds of ammo and does not name them. Close the game first.
+= Zdrowie, pancerz i amunicja z zapisanej gry. Zapis numeruje rodzaje amunicji, ale ich nie nazywa. Najpierw zamknij grę.
+
+Health and ammo of a saved game. Close the game first.
+= Zdrowie i amunicja z zapisanej gry. Najpierw zamknij grę.
+
+Health, armor and ammo of a saved game. Close the game first.
+= Zdrowie, pancerz i amunicja z zapisanej gry. Najpierw zamknij grę.
+
+Health and energy of a saved game. Close the game first.
+= Zdrowie i energia z zapisanej gry. Najpierw zamknij grę.
+
+Ammo type 1
+= Amunicja typu 1
+
+Ammo type 7
+= Amunicja typu 7
+
+Ammo type 8
+= Amunicja typu 8
+
+Ammo type 9
+= Amunicja typu 9
+
+Ammo type 10
+= Amunicja typu 10
+
+Ammo type 11
+= Amunicja typu 11
+
+Ammo type 12
+= Amunicja typu 12
+
+Ammo type 13
+= Amunicja typu 13
+
+Ammo type 14
+= Amunicja typu 14
+
+Ammo type 15
+= Amunicja typu 15
+
+Ammo type 16
+= Amunicja typu 16
+
+Ammo type 17
+= Amunicja typu 17
+
+Ammo type 18
+= Amunicja typu 18
+
+Ammo type 19
+= Amunicja typu 19
+
+Ammo type 20
+= Amunicja typu 20
+
+Laser cannon
+= Działo laserowe
+
+Bullgut
+= Bullgut
+
+Juggernaut
+= Juggernaut
+
+Shredder
+= Shredder
+
+Energy grenades
+= Granaty energetyczne
+
+Kato grenades
+= Granaty Kato
+
+MAC-10
+= MAC-10
+
+TOW launcher
+= Wyrzutnia TOW
+
+HK MP5SD with silencer
+= HK MP5SD z tłumikiem
+
+Karabiner 98k with scope
+= Karabiner 98k z lunetą
+
+M4 with scope
+= M4 z lunetą
+
+Shotgun shells (8-round gun)
+= Naboje do strzelby (broń na 8 nabojów)
+
+Shotgun shells (10-round gun)
+= Naboje do strzelby (broń na 10 nabojów)
+
+Shotgun shells (20-round gun)
+= Naboje do strzelby (broń na 20 nabojów)
+
+KQ6SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= KQ6SG.000 i kolejne w folderze gry. Wynik i przedmioty przy sobie. Najpierw zamknij grę.
+
+LB2SG.000 and up in the game's folder. Items carried. Close the game first.
+= LB2SG.000 i kolejne w folderze gry. Przedmioty przy sobie. Najpierw zamknij grę.
+
+LSL5SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= LSL5SG.000 i kolejne w folderze gry. Wynik i przedmioty przy sobie. Najpierw zamknij grę.
+
+LSL6SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= LSL6SG.000 i kolejne w folderze gry. Wynik i przedmioty przy sobie. Najpierw zamknij grę.
+
+SQ4SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= SQ4SG.000 i kolejne w folderze gry. Wynik i przedmioty przy sobie. Najpierw zamknij grę.
+
+SQ5SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= SQ5SG.000 i kolejne w folderze gry. Wynik i przedmioty przy sobie. Najpierw zamknij grę.
+
+_saveslot<n>_autosave.bundle from Documents\\Telltale Games\\<the game>. What happened in each episode, yes or no. Close the game first.
+= _saveslot<n>_autosave.bundle z Documents\Telltale Games\<gra>. Co się wydarzyło w każdym epizodzie, tak lub nie. Najpierw zamknij grę.
+
+_saveslot<n>_autosave.bundle from Documents\\Telltale Games\\<the game>. What happened in each episode, yes or no, and the items carried. Close the game first.
+= _saveslot<n>_autosave.bundle z Documents\Telltale Games\<gra>. Co się wydarzyło w każdym epizodzie, tak lub nie, oraz przedmioty przy sobie. Najpierw zamknij grę.
+
+_saveslot<n>_autosave.bundle from Documents\\Telltale Games\\<the game>. Fiona's money, the items she carries, and what happened in each episode. Close the game first.
+= _saveslot<n>_autosave.bundle z Documents\Telltale Games\<gra>. Pieniądze Fiony, przedmioty przy sobie i to, co się wydarzyło w każdym epizodzie. Najpierw zamknij grę.
+
+Game screen: what happened in each episode
+= Ekran gry: co się wydarzyło w każdym epizodzie
+
+Game screen: what happened in each episode, and the items carried
+= Ekran gry: co się wydarzyło w każdym epizodzie i przedmioty przy sobie
+
+Game screen: Fiona's money and items, and what happened in each episode
+= Ekran gry: pieniądze i przedmioty Fiony oraz to, co się wydarzyło w każdym epizodzie
+
+Game screen: timber, clay, metal and knowledge points of every player
+= Ekran gry: drewno, glina, metal i punkty wiedzy każdego gracza
+
+<name>.txt from AppData\\LocalLow\\Wield Interactive\\The Fertile Crescent\\Saves. Timber, clay, metal and knowledge points of every player. Close the game first.
+= <name>.txt z AppData\LocalLow\Wield Interactive\The Fertile Crescent\Saves. Drewno, glina, metal i punkty wiedzy każdego gracza. Najpierw zamknij grę.
+
+Episode 4
+= Epizod 4
+
+Episode 5
+= Epizod 5
+
+Episode 7
+= Epizod 7
+
+Season One
+= Sezon 1
+
+400 Days
+= 400 Days
+
+Happened
+= Wydarzyło się
+
+Timber
+= Drewno
+
+Knowledge points
+= Punkty wiedzy
+
+Fiona
+= Fiona
