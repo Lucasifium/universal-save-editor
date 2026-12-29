@@ -1068,7 +1068,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>M</strong> (123)</summary>
+<summary><strong>M</strong> (122)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1114,7 +1114,6 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Medal of Honor: Pacific Assault | *Player*: American and Japanese ammo, from `<level>.sav`. |
 | Medal of Honor: Warfighter | *Campaign*: kills, headshots and the door breaching tools, from `PROF_SAVE_body`. |
 | Medieval Dynasty | *Settler*: health, stamina, food and water, reputation, tax, the four technology point pools, the six skills with their unspent points, and the bag and village storage by item name. Money is the Coin item. *Villagers*: affection, mood and skills. Recipes can be unlocked all at once, and the world rules (days per season, unlimited needs and more) changed. Saves of the co-op versions have a screen of their own, with every player's needs, skills and bag, the storage, the villagers, the season, the technology points and the rules. |
-| Mega Man X8 | *Chips*: metals, retry chips, and the chips of X, Zero and Axl. |
 | Mega Man X8 | *Slots*: the metals of each save slot, with its play time and date |
 | Megabonk | *Progress*: silver, gold, shop upgrades, every character's XP and runs, and a tick for each character, weapon, tome, item and skin you can unlock. *Statistics*: the totals in `stats.json`. |
 | Megadimension Neptunia VII | *Party*: credits, and each character's level, experience, HP and SP. |
@@ -1772,7 +1771,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>T</strong> (227)</summary>
+<summary><strong>T</strong> (226)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1952,7 +1951,6 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Tomb Raider: Unfinished Business | *Lara*: medipacks, guns and their ammo |
 | Tony Hawk's American Wasteland | *Career*: cash, with the days passed shown |
 | Tony Hawk's Pro Skater 2 | *Skaters*: the cash and the ten stats of all 13 pros. The PC version |
-| Tony Hawk's Pro Skater 2 | *Skaters*: cash and skater stats. |
 | Tooth and Tail | *Campaign*: which campaign missions are marked complete. |
 | Torchlight | *Character*: difficulty (Easy to Very Hard), level, experience, gold, unspent points, the four stats, health, mana, and the potions and scrolls carried. |
 | Torchlight II | *Character*: difficulty (Casual to Elite), level, experience, fame, gold, unspent points, the four stats, health, mana and item stacks. The older 0x40 format isn't supported. |
@@ -2319,7 +2317,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>PlayStation 2</strong> (189)</summary>
+<summary><strong>PlayStation 2</strong> (187)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2395,11 +2393,8 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Herdy Gerdy | *Levels*: abilities and unlocked levels. |
 | Heroes of Might and Magic: Quest for the DragonBone Staff | *Hero*: gold, leadership, army, and spells. |
 | Hot Shots Golf 3 | *Clubhouse*: characters, caddies, courses, clubs, balls and shop items. |
-| Jak 3 | *Jak* (`bank0.bin` and up in the save folder): Precursor Orbs, Skull Gems, Dark Eco and Light Eco. |
 | Jak 3 | *Jak* (`bank0.bin` and up in the save folder, also from the PS Vita): Precursor Orbs, Skull Gems, Dark Eco and Light Eco. |
-| Jak and Daxter: The Precursor Legacy | *Jak* (`bank0.bin` and up in the save folder): Precursor Orbs. |
 | Jak and Daxter: The Precursor Legacy | *Jak* (`bank0.bin` and up in the save folder, also from the PS Vita): Precursor Orbs. |
-| Jak II | *Jak* (`bank0.bin` and up in the save folder): Precursor Orbs, Skull Gems, Dark Eco and the ammo of all four guns. |
 | Jak II | *Jak* (`bank0.bin` and up in the save folder, also from the PS Vita): Precursor Orbs, Skull Gems, Dark Eco and the ammo of all four guns. |
 | James Bond 007: Agent Under Fire | *Agent*: for each used slot the current mission, every mission's high score and medal, and the gold and platinum rewards. PlayStation 2 saves open too. |
 | Katamari Damacy | *Presents*: presents found. |
@@ -2412,6 +2407,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Madden NFL 2005 to 09 | *Roster*: every player's ratings, age, years pro, jersey number, height and weight in a roster, franchise or own team, by position. |
 | Marvel vs. Capcom 2 | *Shop*: level, experience, points, and every character, color and stage from the shop. Dreamcast saves (`.vms`, `.dci`) open too. |
 | Maximo: Ghosts to Glory | *Maximo*: lives, koins, spirits, keys, armor, shield and sword. |
+| Mega Man X8 (PlayStation 2) | *Chips*: metals, retry chips, and the chips of X, Zero and Axl. |
 | Mega Man X: Command Mission | *Zenny*: Zenny and Force Metal energy. |
 | Metal Gear Solid 2 | *Gear*: ammunition, items and equipment of Snake and Raiden, up to what each can carry, and the statistics. |
 | Metal Gear Solid 3 | *Weapons*: ammunition for every weapon you own, up to what Snake can carry, and the statistics. |
@@ -3028,7 +3024,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>Dreamcast</strong> (23)</summary>
+<summary><strong>Dreamcast</strong> (24)</summary>
 
 | Game | Screen |
 |---|---|
@@ -3053,6 +3049,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Tokyo Bus Guide | *Player*: EXP. |
 | Tokyo Xtreme Racer 2 | *Garage*: CP, the day, races, wins and losses. |
 | Tomb Raider Chronicles | *Lara*: weapons, ammunition, medipacks, flares and secrets. |
+| Tony Hawk's Pro Skater 2 (Dreamcast) | *Skaters*: cash and skater stats. |
 | Tricolore Crises | *Characters*: money, and each character's level, EXP and HP. |
 | Virtua Tennis | *Money*: the money to spend in World Circuit. |
 
