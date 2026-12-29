@@ -1,0 +1,14 @@
+name = "ReStory: Chill Electronics Repairs"
+tab = "Shop"
+accent = [90, 160, 170]
+markers = ["/GameplayState/CommonContainer/Wallet/Restory.Gameplay.Inventory.Wallet/MoneyInWallet"]
+subtitle = '''Story.slot save from the save folder of ReStory. The money in your wallet. Close the game first.'''
+tiles = [
+    ["Money", "/GameplayState/CommonContainer/Wallet/Restory.Gameplay.Inventory.Wallet/MoneyInWallet"],
+]
+
+[[sections]]
+title = "Wallet"
+rows = [
+    ["Money", "/GameplayState/CommonContainer/Wallet/Restory.Gameplay.Inventory.Wallet/MoneyInWallet"],
+]

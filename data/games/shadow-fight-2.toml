@@ -1,0 +1,27 @@
+name = "Shadow Fight 2"
+tab = "Shadow"
+accent = [120, 60, 160]
+kind = "XML"
+markers = ["/Root/Warriors/Warrior/@Money", "/Root/Warriors/Warrior/@Bonus", "/Root/Warriors/Warrior/Currencies/@ForgeMaterial1"]
+subtitle = '''users.xml from the Shadow Fight 2 save folder. Coins, gems, level, experience and forge materials. Close the game first.'''
+tiles = [
+    ["Coins", "/Root/Warriors/Warrior/@Money"],
+    ["Gems", "/Root/Warriors/Warrior/@Bonus"],
+]
+
+[[sections]]
+title = "Warrior"
+rows = [
+    ["Coins", "/Root/Warriors/Warrior/@Money"],
+    ["Gems", "/Root/Warriors/Warrior/@Bonus"],
+    ["Level", "/Root/Warriors/Warrior/@Level"],
+    ["Experience", "/Root/Warriors/Warrior/@Experience"],
+]
+
+[[sections]]
+title = "Materials"
+rows = [
+    ["Forge material 1", "/Root/Warriors/Warrior/Currencies/@ForgeMaterial1"],
+    ["Forge material 2", "/Root/Warriors/Warrior/Currencies/@ForgeMaterial2"],
+    ["Forge material 3", "/Root/Warriors/Warrior/Currencies/@ForgeMaterial3"],
+]

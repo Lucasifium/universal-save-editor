@@ -1,0 +1,118 @@
+Blessing.AttackSpeed|Reflective Grace
+Blessing.BaseFireDmg|Inextinguishable
+Blessing.BlightConversion|Mark of the Magnolia
+Blessing.Burning|Burning
+Blessing.ChanceHoT|Daydreams
+Blessing.ComboDamage|Ancient Techniques
+Blessing.CritBleed|Faith Made Flesh
+Blessing.CritDamageMultiplier|Finesse
+Blessing.CritMultLuck|Oneiromancy
+Blessing.ExtraBlood|Litany of Mercy
+Blessing.FathersFavor|By Ancient Decree
+Blessing.GetDebuffInflictRot|Pollinator
+Blessing.IncreasedDebuffDuration|Shared Visions
+Blessing.IncresedBuffDuration|Inner Calm
+Blessing.IntOnBossKill|Primordial Crown
+Blessing.LastComboDamage|Elegance of a Feeble Mind
+Blessing.Parry|Reflective Defense
+Blessing.PhysicalBaseDmg|Narcissus
+Blessing.PrimaryBleed|A Single Rose
+Blessing.RandomDmgConversion|Dreamwalking
+Blessing.RelicCharges|Mirras Many Arms
+Blessing.RelicTeamFireDmg|Camaraderie
+Blessing.RelicUseBlightBlob|Fertilizer
+Blessing.RotAttack|Moldy Stingers
+Blessing.SanguineConversion|Blood Magic
+Blessing.SanguineSwords|Sanguine Swords
+Blessing.SecondaryCharge|Catoptromancy
+Blessing.SummonDamage|Qareen
+Blessing.SummonEye|Gold Eaters
+Blessing.TeamHeal|Symbiosis
+Class.Caster|Aspect of the Dreamer
+Class.Dunes|Aspect of the Dunes
+Class.Newborn|Aspect of the Feeble
+Class.Plague|Aspect of the Plague
+Class.Pygmy|Aspect of the Shriveled Lord
+Class.Quick|Aspect of the Keen
+Class.Seedling|Aspect of the Seedling
+Class.Serpent|Aspect of the Serpent
+Class.Stronk|Aspect of the Bold
+Class.Summoner|Aspect of the Summoner
+Class.Support|Aspect of the Support
+Class.Tanky|Aspect of the Oak
+Class.Trickster|Aspect of the Trickster
+Class.WellRounded|Aspect of the Magnolia
+Curse.GlitchBoy|The Planeshifter
+Curse.HordeCaller|Dreamcallers
+Curse.Jester|The Jester
+Curse.MujicasShadow|Mujica's Shadow
+Item.Aoe|Eyes Wide Open
+Item.BasicCrit|Splendid Ocotillo
+Item.BleedLifeSteal|Matriarch's Dream
+Item.BleedStrongHit|Blood blossom
+Item.BlockEnergyOverTime|Willow Wall
+Item.BlockNextHitDmg|Birdsfoot Trefoil
+Item.DoubleStats|Protea
+Item.EssenceBlast|Nécailles
+Item.ExtraBlight|Titan Arum
+Item.Finesse|Guiding Stars
+Item.Immolation|Flame Wreath
+Item.ReflectiveImage|Reflective Image
+Item.ScalingPhysicalDamage|Burgeoning Sequoia
+Item.SecondaryBleed|Church Daggers
+Item.Slasher|Spitseed
+Item.SpecialFireDmg|Forbidden Knowledge
+Item.UnstableBuildup|Red Tulipan
+Item.Wildfire|Flame Petals
+Mushroom.AdrenalineBound|Extraversion
+Mushroom.AttributeConversion|Mental Reconstruction
+Mushroom.AvatarOfCinder|Cinderform
+Mushroom.BurningHunger|Burning Hunger
+Mushroom.CalculatedRisk|Calculated Risk
+Mushroom.ComboFinishFocus|Telic
+Mushroom.Dexterity|Finger-Focused Technique
+Mushroom.DotFocus_Bleed|Coagulopathy
+Mushroom.DotFocus_Burn|Aetherkindle
+Mushroom.DotFocus_Rot|Erwinia
+Mushroom.EarthenMight|Earthen Might
+Mushroom.FatRoll|Relaxed Urgency
+Mushroom.FoolhardySlash|Reckless
+Mushroom.GlassCardio|Glass Cardio
+Mushroom.HeedlessStab|Sadistic
+Mushroom.Hubris|Hubris
+Mushroom.InnerTenacity|Inner Tenacity
+Mushroom.RampantGrowth|Rampant Growth
+Mushroom.Reknitting|Reknitting
+Mushroom.RendingWounds|Heartbroken
+Mushroom.SaelsWhim|Cold-blooded
+Mushroom.SelfCentered|Self Centered
+Mushroom.Specialty|Niched
+Mushroom.SpeedFreak|Galesworn
+Mushroom.SturdyDwarfleaf|Statuesque
+Utility.AoeHeal|Aeonic Flower
+Utility.DamageBanner|Magnolian Effigy
+Utility.Feast|Gluttonous Feast
+Utility.GreaterLightningBolt|Greater Lightning Bolt
+Utility.Grow|Growth
+Utility.PlagueSpreader|Plague Spreader
+Utility.ShriveledNightmare|Shriveled Nightmare
+Utility.SlayersMark|Slayer's Mark
+Utility.Sparkball|Serpent Ring
+Utility.StaggeringTenacity|Staggering Physique
+Utility.StrengthenSoul|Strengthen Soul
+Utility.SummonPygmy|Summon Helper
+Utility.Taunt|Cower
+Utility.Unrestrained|Unrestrained
+Utility.Unstoppable|Figurine of the Vanguard
+Weapon.BerserkerBlade|Vali's Cinderblade
+Weapon.BlacksmithsHammer|Gatekeeper's Warhammer
+Weapon.BladeOfTheBlindHost|Blade of the Blind Host
+Weapon.BroadSword|Malvo's Toothpick
+Weapon.Daggers|Sacrificial Daggers
+Weapon.EpeeDeFillet|Oathbound Rapier
+Weapon.KnightSword|Knight Sword
+Weapon.Longdao|Wanderer's Curved Sword
+Weapon.RottenBranch|Hallowed Branch
+Weapon.SwordAndBoard|Magnolian Thorn and Petal
+Weapon.Weaponmancer|Typhlotic Pair
+Weapon.WindGreatsword|Galesworn Greatsword

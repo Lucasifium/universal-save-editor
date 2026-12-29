@@ -1,0 +1,24 @@
+name = "Risk of Rain Returns"
+tab = "Survivor"
+accent = [90, 140, 210]
+markers = ["/challenge/unlock_engineer", "/stats/total_boss_kills", "/flags"]
+subtitle = '''save.json from Steam\userdata\<account>\1337520\remote. Totals and records across your runs. Close the game first.'''
+
+[[sections]]
+title = "Totals"
+rows = [
+    ["Boss kills", "/stats/total_boss_kills"],
+    ["Kills", "/stats/total_kills"],
+    ["Deaths", "/stats/total_deaths"],
+    ["Gold collected", "/stats/total_total_gold"],
+]
+
+[[sections]]
+title = "Records"
+rows = [
+    ["Most gold", "/stats/record_total_gold"],
+    ["Most purchases", "/stats/record_total_purchases"],
+    ["Stages completed", "/stats/record_stages_completed"],
+    ["Biggest multikill", "/stats/record_max_multikill"],
+    ["Highest damage", "/stats/record_max_damage"],
+]

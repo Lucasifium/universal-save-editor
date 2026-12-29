@@ -2,11 +2,11 @@
 <component type="desktop-application">
   <id>io.github.Lucasifium.UniversalSaveEditor</id>
   <name>Universal Save Editor</name>
-  <summary>Free, offline save editor and save manager for PC games</summary>
+  <summary>Free, offline save editor and save manager for PC and console games</summary>
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>GPL-3.0-or-later</project_license>
   <description>
-    <p>Opens and edits save files from hundreds of PC games, with a dedicated screen for the most popular ones and a values and hex editor for the rest. It keeps a backup before every save, can restore any earlier version, and works fully offline.</p>
+    <p>Opens and edits save files from more than 1,500 PC games and 200 console games, with a dedicated screen for the most popular ones and a values and hex editor for the rest. It keeps a backup before every save, can restore any earlier version, and works fully offline.</p>
   </description>
   <launchable type="desktop-id">io.github.Lucasifium.UniversalSaveEditor.desktop</launchable>
   <url type="homepage">https://universalsaveeditor.com/</url>

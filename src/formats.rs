@@ -180,6 +180,8 @@ pub enum Layer {
     /// Star Wars Jedi: Fallen Order: the zlib-packed actor records behind the GVAS header.
     JediFo(fmt::jedi::Packed),
     Xz,
+    /// LZMA in the old `.lzma` form, which starts with the unpacked size (Tap Tap Infinity).
+    Lzma { dict: u32 },
     Bzip2,
     /// Euro / American Truck Simulator "ScsC" file: zlib data under AES-256-CBC. Written back
     /// as the plain text the game also reads.
@@ -331,6 +333,8 @@ pub enum Layer {
     FalloutShelter,
     /// Axiom Verge (Steam) saves: AES-128-CBC XML with the game's fixed key.
     AxiomVerge,
+    /// Bad Piggies: which of its passwords the file uses.
+    BadPiggies(u8),
     /// This War of Mine: a zlib stream with a CRC-32; the bytes in front of it.
     ThisWarOfMine([u8; 12]),
     /// Split Fiction `SaveData.Split`: text flags and counters shown as booleans and numbers.
@@ -595,6 +599,7 @@ impl Layer {
             Layer::GreedFall(_) => "GreedFall save (header, gzip and preview)".into(),
             Layer::JediFo(_) => "Jedi: Fallen Order actor records (zlib)".into(),
             Layer::Xz => "xz".into(),
+            Layer::Lzma { .. } => "LZMA".into(),
             Layer::Mgsv { .. } => "Metal Gear Solid V save encryption".into(),
             Layer::Scsc => "ScsC (truck simulator save, written back as plain text)".into(),
             Layer::Bzip2 => "bzip2".into(),
@@ -666,6 +671,7 @@ impl Layer {
             Layer::HollowKnight => "Hollow Knight encryption".into(),
             Layer::FalloutShelter => "Fallout Shelter save encryption".into(),
             Layer::AxiomVerge => "Axiom Verge save encryption".into(),
+            Layer::BadPiggies(_) => "Bad Piggies save encryption".into(),
             Layer::ThisWarOfMine(_) => "This War of Mine save (zlib, CRC-32)".into(),
             Layer::SplitFiction(_) => "Split Fiction save (flags and counters as text)".into(),
             Layer::PotionCraft => "Potion Craft save encryption".into(),
@@ -954,6 +960,26 @@ fn second_look(content: &Content, wanted: Option<&str>) -> Option<(Layer, Vec<u8
         return Some((Layer::Packed(Arc::new(p)), inner));
     }
     fmt::xorguess::open(bytes, readable).map(|(k, plain)| (Layer::XorFound(k), plain))
+}
+
+/// The `.lzma` form: how it is packed, the size of its window, the unpacked size, the stream.
+fn lzma_open(d: &[u8]) -> Option<(u32, Vec<u8>)> {
+    let (dict, size) = (fmt::bytes::u32_at(d, 1)?, fmt::bytes::u64_at(d, 5)?);
+    let likely = d[0] == 0x5D && dict.is_power_of_two() && (1 << 12..=1 << 26).contains(&dict) && (1..1 << 28).contains(&size) && d.get(13) == Some(&0);
+    if !likely {
+        return None;
+    }
+    let mut out = vec![];
+    let r = lzma_rust2::LzmaReader::new_mem_limit(d, u32::MAX, None).ok()?;
+    r.take(size + 1).read_to_end(&mut out).ok()?;
+    (out.len() as u64 == size).then_some((dict, out))
+}
+
+fn lzma_close(d: &[u8], dict_size: u32) -> std::io::Result<Vec<u8>> {
+    let options = lzma_rust2::LzmaOptions { dict_size, ..Default::default() };
+    let mut w = lzma_rust2::LzmaWriter::new_use_header(vec![], &options, Some(d.len() as u64))?;
+    w.write_all(d)?;
+    w.finish()
 }
 
 /// Base64 of any data, when the text is long enough to be sure of it and encodes back to the
@@ -1590,6 +1616,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
             lzma_rs::xz_compress(&mut &data[..], &mut out).map_err(io)?;
             out
         }
+        Layer::Lzma { dict } => lzma_close(&data, *dict).map_err(io)?,
         Layer::Bzip2 => compress(bzip2::write::BzEncoder::new(Vec::new(), bzip2::Compression::default()), &data)?
             .finish()
             .map_err(io)?,
@@ -1786,6 +1813,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::HollowKnight => fmt::crypto::hollow_knight_encrypt(&data),
         Layer::FalloutShelter => fmt::crypto::fallout_shelter_encrypt(&data),
         Layer::AxiomVerge => fmt::crypto::axiom_verge_encrypt(&data),
+        Layer::BadPiggies(which) => fmt::crypto::bad_piggies_encrypt(*which, &data)?,
         Layer::ThisWarOfMine(head) => fmt::twom::pack(head, &data)?,
         Layer::SplitFiction(layout) => fmt::splitfiction::pack(&data, layout)?,
         Layer::PotionCraft => fmt::potion::pack(&data)?,
@@ -2813,6 +2841,9 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
             return Some((Layer::Xz, v));
         }
     }
+    if let Some((dict, v)) = lzma_open(data) {
+        return Some((Layer::Lzma { dict }, v));
+    }
     if data.len() > 10 && data.starts_with(b"BZh") && (b'1'..=b'9').contains(&data[3]) {
         let mut v = Vec::new();
         if bzip2::read::BzDecoder::new(data).read_to_end(&mut v).is_ok() {
@@ -3107,6 +3138,9 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     }
     if let Some(plain) = fmt::crypto::axiom_verge_decrypt(data) {
         return Some((Layer::AxiomVerge, plain));
+    }
+    if let Some((which, plain)) = fmt::crypto::bad_piggies_decrypt(data) {
+        return Some((Layer::BadPiggies(which), plain));
     }
     if let Some((head, plain)) = fmt::twom::open(data) {
         return Some((Layer::ThisWarOfMine(head), plain));
