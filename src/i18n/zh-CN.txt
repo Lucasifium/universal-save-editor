@@ -39618,9 +39618,6 @@ Opens as JSON (with its byte-order mark kept): the session in each slot, every v
 Opens as JSON, every value by name. The save's XOR encryption is removed and put back on save
 = 以 JSON 打开，每个数值按名称列出。存档的 XOR 加密会被去除，并在保存时重新套上
 
-Opens as JSON: gold nuggets, meta bonuses, achievements, characters and stats, every value by name. The save's XOR encryption is removed and put back on save
-= 以 JSON 打开：gold nuggets、meta bonuses、成就、角色和属性，每个数值按名称列出。存档的 XOR 加密会被去除，并在保存时重新套上
-
 Opens as JSON: goods in storage, reputation and impatience, hostility, the year and season, orders and hearths in Save.save; food stockpiles, machinery, artifacts and the Smoldering City level in MetaSave.save. Every value by name; the game's own backups are left alone
 = 以 JSON 打开：Save.save 中的仓库货物、声望和 impatience、敌意、年份和季节、订单和 hearth；MetaSave.save 中的食物储备、机械、神器和 Smoldering City 等级。每个数值按名称列出；游戏自身的备份不受影响
 
@@ -72108,3 +72105,168 @@ Sorun
 
 Admin
 = 管理员
+
+antonball_save_data.sav from %LOCALAPPDATA%\Antonball_Deluxe. The coins you have to spend. Close the game first.
+= %LOCALAPPDATA%\Antonball_Deluxe中的 antonball_save_data.sav。可花费的金币。请先关闭游戏。
+
+Game screen: the coins you have to spend
+= 游戏界面：可花费的金币
+
+SaveFile.sav from %USERPROFILE%\AppData\LocalLow\Little Leo Games\Astrea. Gold of the run and each oracle's experience. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Little Leo Games\Astrea中的 SaveFile.sav。本局金币和各神谕者的经验。请先关闭游戏。
+
+Game screen: gold of the run and each oracle's experience
+= 游戏界面：本局金币和各神谕者的经验
+
+gamedata.sav from %USERPROFILE%\AppData\LocalLow\OptizOnion\BountyOfOne. Gold nuggets collected and spent. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\OptizOnion\BountyOfOne中的 gamedata.sav。收集和花费的金块。请先关闭游戏。
+
+Game screen: gold nuggets collected and spent
+= 游戏界面：收集和花费的金块
+
+save* from the game's save folder. The party's gold and experience. Close the game first.
+= 游戏的存档文件夹中的 save*。队伍的金币和经验。请先关闭游戏。
+
+Game screen: the party's gold and experience
+= 游戏界面：队伍的金币和经验
+
+*.json from the game's save folder. Your gold. Close the game first.
+= 游戏的存档文件夹中的 *.json。你的金币。请先关闭游戏。
+
+Game screen: your gold
+= 游戏界面：你的金币
+
+*.json from the game's save folder. Your money. Close the game first.
+= 游戏的存档文件夹中的 *.json。你的金钱。请先关闭游戏。
+
+Campaign.sav from the game's save folder. Glory and shards. Close the game first.
+= 游戏的存档文件夹中的 Campaign.sav。荣耀和碎片。请先关闭游戏。
+
+Game screen: glory and shards
+= 游戏界面：荣耀和碎片
+
+GZProSave.sav from %LOCALAPPDATA%\GZPro\Saved\SaveGames. Each monster's level, experience, wins, losses and survival score. Close the game first.
+= %LOCALAPPDATA%\GZPro\Saved\SaveGames中的 GZProSave.sav。各怪兽的等级、经验、胜负和生存得分。请先关闭游戏。
+
+Game screen: each monster's level, experience, wins, losses and survival score
+= 游戏界面：各怪兽的等级、经验、胜负和生存得分
+
+*.json from the game's save folder. The coins of every team. Close the game first.
+= 游戏的存档文件夹中的 *.json。各球队的金币。请先关闭游戏。
+
+Game screen: the coins of every team
+= 游戏界面：各球队的金币
+
+save1, save2, save3 from the game's save folder. Money and the party's levels and experience. Close the game first.
+= 游戏的存档文件夹中的 save1, save2, save3。金钱以及队伍的等级和经验。请先关闭游戏。
+
+Game screen: money and the party's levels and experience
+= 游戏界面：金钱以及队伍的等级和经验
+
+*.sav from the game's save folder. The score in your bank. Close the game first.
+= 游戏的存档文件夹中的 *.sav。银行中的分数。请先关闭游戏。
+
+Game screen: the score in your bank
+= 游戏界面：银行中的分数
+
+Slot1.sav from the game's save folder. Your money. Close the game first.
+= 游戏的存档文件夹中的 Slot1.sav。你的金钱。请先关闭游戏。
+
+GameData.bin, File*.bin from Sonic the Hedgehog_Data. The lives of each story. Close the game first.
+= Sonic the Hedgehog_Data中的 GameData.bin, File*.bin。各篇章的生命数。请先关闭游戏。
+
+Game screen: the lives of each story
+= 游戏界面：各篇章的生命数
+
+tHPsave.sav from the game's save folder. Tokens, experience and health. Close the game first.
+= 游戏的存档文件夹中的 tHPsave.sav。代币、经验和生命值。请先关闭游戏。
+
+Game screen: tokens, experience and health
+= 游戏界面：代币、经验和生命值
+
+Slot1.sav from %LOCALAPPDATA%\TidyUpTogether\Saved\SaveGames. Gold, shop upgrades and clothes unlocked. Close the game first.
+= %LOCALAPPDATA%\TidyUpTogether\Saved\SaveGames中的 Slot1.sav。金币、商店升级和已解锁的服装。请先关闭游戏。
+
+Game screen: gold, shop upgrades and clothes unlocked
+= 游戏界面：金币、商店升级和已解锁的服装
+
+*.json from %APPDATA%\tunnet. Your credits. Close the game first.
+= %APPDATA%\tunnet中的 *.json。你的点数。请先关闭游戏。
+
+Gold nuggets spent
+= 已花费金块
+
+Legacy
+= 传承
+
+Wargear shards
+= 战备碎片
+
+Essence shards
+= 精华碎片
+
+Total glory earned
+= 累计获得的荣耀
+
+Best survival score
+= 最高生存得分
+
+Teams
+= 球队
+
+Sonic lives
+= 索尼克生命数
+
+Shadow lives
+= 夏特生命数
+
+Silver lives
+= 希尔弗生命数
+
+Last story lives
+= 最终篇生命数
+
+Speed level
+= 速度等级
+
+Capacity level
+= 容量等级
+
+Clothes unlocked
+= 已解锁服装
+
+Network
+= 网络
+
+Moonie
+= Moonie
+
+Cellarius
+= Cellarius
+
+Hevelius
+= Hevelius
+
+Austra
+= Austra
+
+Sothis
+= Sothis
+
+Orion
+= Orion
+
+Maritte
+= Maritte
+
+Petronella
+= Petronella
+
+Pertisia
+= Pertisia
+
+Ima
+= Ima
+
+Gold nuggets collected
+= 已收集金块

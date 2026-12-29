@@ -39612,9 +39612,6 @@ Opens as JSON (with its byte-order mark kept): the session in each slot, every v
 Opens as JSON, every value by name. The save's XOR encryption is removed and put back on save
 = Открывается как JSON, каждое значение по имени. XOR-шифрование сохранения снимается и накладывается обратно при сохранении
 
-Opens as JSON: gold nuggets, meta bonuses, achievements, characters and stats, every value by name. The save's XOR encryption is removed and put back on save
-= Открывается как JSON: золотые самородки, мета-бонусы, достижения, персонажи и статистика, каждое значение по имени. XOR-шифрование сохранения снимается и накладывается обратно при сохранении
-
 Opens as JSON: goods in storage, reputation and impatience, hostility, the year and season, orders and hearths in Save.save; food stockpiles, machinery, artifacts and the Smoldering City level in MetaSave.save. Every value by name; the game's own backups are left alone
 = Открывается как JSON: товары на складе, репутация и нетерпение, враждебность, год и сезон, заказы и очаги в Save.save; запасы еды, механизмы, артефакты и уровень Smoldering City в MetaSave.save. Каждое значение по имени; собственные резервные копии игры не затрагиваются
 
@@ -72111,3 +72108,168 @@ Sorun
 
 Admin
 = Администратор
+
+antonball_save_data.sav from %LOCALAPPDATA%\Antonball_Deluxe. The coins you have to spend. Close the game first.
+= antonball_save_data.sav из %LOCALAPPDATA%\Antonball_Deluxe. Монеты, которые можно потратить. Сначала закройте игру.
+
+Game screen: the coins you have to spend
+= Экран игры: монеты, которые можно потратить
+
+SaveFile.sav from %USERPROFILE%\AppData\LocalLow\Little Leo Games\Astrea. Gold of the run and each oracle's experience. Close the game first.
+= SaveFile.sav из %USERPROFILE%\AppData\LocalLow\Little Leo Games\Astrea. Золото забега и опыт каждого оракула. Сначала закройте игру.
+
+Game screen: gold of the run and each oracle's experience
+= Экран игры: золото забега и опыт каждого оракула
+
+gamedata.sav from %USERPROFILE%\AppData\LocalLow\OptizOnion\BountyOfOne. Gold nuggets collected and spent. Close the game first.
+= gamedata.sav из %USERPROFILE%\AppData\LocalLow\OptizOnion\BountyOfOne. Собранные и потраченные самородки. Сначала закройте игру.
+
+Game screen: gold nuggets collected and spent
+= Экран игры: собранные и потраченные самородки
+
+save* from the game's save folder. The party's gold and experience. Close the game first.
+= save* из папки сохранений игры. Золото и опыт отряда. Сначала закройте игру.
+
+Game screen: the party's gold and experience
+= Экран игры: золото и опыт отряда
+
+*.json from the game's save folder. Your gold. Close the game first.
+= *.json из папки сохранений игры. Ваше золото. Сначала закройте игру.
+
+Game screen: your gold
+= Экран игры: ваше золото
+
+*.json from the game's save folder. Your money. Close the game first.
+= *.json из папки сохранений игры. Ваши деньги. Сначала закройте игру.
+
+Campaign.sav from the game's save folder. Glory and shards. Close the game first.
+= Campaign.sav из папки сохранений игры. Слава и осколки. Сначала закройте игру.
+
+Game screen: glory and shards
+= Экран игры: слава и осколки
+
+GZProSave.sav from %LOCALAPPDATA%\GZPro\Saved\SaveGames. Each monster's level, experience, wins, losses and survival score. Close the game first.
+= GZProSave.sav из %LOCALAPPDATA%\GZPro\Saved\SaveGames. Уровень, опыт, победы, поражения и счёт выживания каждого монстра. Сначала закройте игру.
+
+Game screen: each monster's level, experience, wins, losses and survival score
+= Экран игры: уровень, опыт, победы, поражения и счёт выживания каждого монстра
+
+*.json from the game's save folder. The coins of every team. Close the game first.
+= *.json из папки сохранений игры. Монеты каждой команды. Сначала закройте игру.
+
+Game screen: the coins of every team
+= Экран игры: монеты каждой команды
+
+save1, save2, save3 from the game's save folder. Money and the party's levels and experience. Close the game first.
+= save1, save2, save3 из папки сохранений игры. Деньги, уровни и опыт отряда. Сначала закройте игру.
+
+Game screen: money and the party's levels and experience
+= Экран игры: деньги, уровни и опыт отряда
+
+*.sav from the game's save folder. The score in your bank. Close the game first.
+= *.sav из папки сохранений игры. Очки в вашем банке. Сначала закройте игру.
+
+Game screen: the score in your bank
+= Экран игры: очки в вашем банке
+
+Slot1.sav from the game's save folder. Your money. Close the game first.
+= Slot1.sav из папки сохранений игры. Ваши деньги. Сначала закройте игру.
+
+GameData.bin, File*.bin from Sonic the Hedgehog_Data. The lives of each story. Close the game first.
+= GameData.bin, File*.bin из Sonic the Hedgehog_Data. Жизни в каждой истории. Сначала закройте игру.
+
+Game screen: the lives of each story
+= Экран игры: жизни в каждой истории
+
+tHPsave.sav from the game's save folder. Tokens, experience and health. Close the game first.
+= tHPsave.sav из папки сохранений игры. Жетоны, опыт и здоровье. Сначала закройте игру.
+
+Game screen: tokens, experience and health
+= Экран игры: жетоны, опыт и здоровье
+
+Slot1.sav from %LOCALAPPDATA%\TidyUpTogether\Saved\SaveGames. Gold, shop upgrades and clothes unlocked. Close the game first.
+= Slot1.sav из %LOCALAPPDATA%\TidyUpTogether\Saved\SaveGames. Золото, улучшения магазина и открытая одежда. Сначала закройте игру.
+
+Game screen: gold, shop upgrades and clothes unlocked
+= Экран игры: золото, улучшения магазина и открытая одежда
+
+*.json from %APPDATA%\tunnet. Your credits. Close the game first.
+= *.json из %APPDATA%\tunnet. Ваши кредиты. Сначала закройте игру.
+
+Gold nuggets spent
+= Потрачено самородков
+
+Legacy
+= Наследие
+
+Wargear shards
+= Осколки снаряжения
+
+Essence shards
+= Осколки эссенции
+
+Total glory earned
+= Всего получено славы
+
+Best survival score
+= Лучший счёт выживания
+
+Teams
+= Команды
+
+Sonic lives
+= Жизни Соника
+
+Shadow lives
+= Жизни Шэдоу
+
+Silver lives
+= Жизни Сильвера
+
+Last story lives
+= Жизни в последней истории
+
+Speed level
+= Уровень скорости
+
+Capacity level
+= Уровень вместимости
+
+Clothes unlocked
+= Открытая одежда
+
+Network
+= Сеть
+
+Moonie
+= Moonie
+
+Cellarius
+= Cellarius
+
+Hevelius
+= Hevelius
+
+Austra
+= Austra
+
+Sothis
+= Sothis
+
+Orion
+= Orion
+
+Maritte
+= Maritte
+
+Petronella
+= Petronella
+
+Pertisia
+= Pertisia
+
+Ima
+= Ima
+
+Gold nuggets collected
+= Собрано самородков

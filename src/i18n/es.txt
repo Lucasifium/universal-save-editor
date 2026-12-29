@@ -39621,9 +39621,6 @@ Opens as JSON (with its byte-order mark kept): the session in each slot, every v
 Opens as JSON, every value by name. The save's XOR encryption is removed and put back on save
 = Se abre como JSON, cada valor por nombre. El cifrado XOR de la partida se quita y se vuelve a poner al guardar
 
-Opens as JSON: gold nuggets, meta bonuses, achievements, characters and stats, every value by name. The save's XOR encryption is removed and put back on save
-= Se abre como JSON: pepitas de oro, bonificaciones meta, logros, personajes y estadísticas, cada valor por nombre. El cifrado XOR de la partida se quita y se vuelve a poner al guardar
-
 Opens as JSON: goods in storage, reputation and impatience, hostility, the year and season, orders and hearths in Save.save; food stockpiles, machinery, artifacts and the Smoldering City level in MetaSave.save. Every value by name; the game's own backups are left alone
 = Se abre como JSON: mercancías almacenadas, reputación e impaciencia, hostilidad, el año y la estación, pedidos y hogares en Save.save; reservas de comida, maquinaria, artefactos y el nivel de Smoldering City en MetaSave.save. Cada valor por nombre; las copias de seguridad del propio juego se dejan intactas
 
@@ -72113,3 +72110,168 @@ Sorun
 
 Admin
 = Administrador
+
+antonball_save_data.sav from %LOCALAPPDATA%\Antonball_Deluxe. The coins you have to spend. Close the game first.
+= antonball_save_data.sav de %LOCALAPPDATA%\Antonball_Deluxe. Las monedas que puedes gastar. Cierra primero el juego.
+
+Game screen: the coins you have to spend
+= Pantalla del juego: las monedas que puedes gastar
+
+SaveFile.sav from %USERPROFILE%\AppData\LocalLow\Little Leo Games\Astrea. Gold of the run and each oracle's experience. Close the game first.
+= SaveFile.sav de %USERPROFILE%\AppData\LocalLow\Little Leo Games\Astrea. Oro de la partida y experiencia de cada oráculo. Cierra primero el juego.
+
+Game screen: gold of the run and each oracle's experience
+= Pantalla del juego: oro de la partida y experiencia de cada oráculo
+
+gamedata.sav from %USERPROFILE%\AppData\LocalLow\OptizOnion\BountyOfOne. Gold nuggets collected and spent. Close the game first.
+= gamedata.sav de %USERPROFILE%\AppData\LocalLow\OptizOnion\BountyOfOne. Pepitas de oro recogidas y gastadas. Cierra primero el juego.
+
+Game screen: gold nuggets collected and spent
+= Pantalla del juego: pepitas de oro recogidas y gastadas
+
+save* from the game's save folder. The party's gold and experience. Close the game first.
+= save* de la carpeta de partidas del juego. Oro y experiencia del grupo. Cierra primero el juego.
+
+Game screen: the party's gold and experience
+= Pantalla del juego: oro y experiencia del grupo
+
+*.json from the game's save folder. Your gold. Close the game first.
+= *.json de la carpeta de partidas del juego. Tu oro. Cierra primero el juego.
+
+Game screen: your gold
+= Pantalla del juego: tu oro
+
+*.json from the game's save folder. Your money. Close the game first.
+= *.json de la carpeta de partidas del juego. Tu dinero. Cierra primero el juego.
+
+Campaign.sav from the game's save folder. Glory and shards. Close the game first.
+= Campaign.sav de la carpeta de partidas del juego. Gloria y fragmentos. Cierra primero el juego.
+
+Game screen: glory and shards
+= Pantalla del juego: gloria y fragmentos
+
+GZProSave.sav from %LOCALAPPDATA%\GZPro\Saved\SaveGames. Each monster's level, experience, wins, losses and survival score. Close the game first.
+= GZProSave.sav de %LOCALAPPDATA%\GZPro\Saved\SaveGames. Nivel, experiencia, victorias, derrotas y puntuación de supervivencia de cada monstruo. Cierra primero el juego.
+
+Game screen: each monster's level, experience, wins, losses and survival score
+= Pantalla del juego: nivel, experiencia, victorias, derrotas y puntuación de supervivencia de cada monstruo
+
+*.json from the game's save folder. The coins of every team. Close the game first.
+= *.json de la carpeta de partidas del juego. Las monedas de cada equipo. Cierra primero el juego.
+
+Game screen: the coins of every team
+= Pantalla del juego: las monedas de cada equipo
+
+save1, save2, save3 from the game's save folder. Money and the party's levels and experience. Close the game first.
+= save1, save2, save3 de la carpeta de partidas del juego. Dinero y niveles y experiencia del grupo. Cierra primero el juego.
+
+Game screen: money and the party's levels and experience
+= Pantalla del juego: dinero y niveles y experiencia del grupo
+
+*.sav from the game's save folder. The score in your bank. Close the game first.
+= *.sav de la carpeta de partidas del juego. Los puntos de tu banco. Cierra primero el juego.
+
+Game screen: the score in your bank
+= Pantalla del juego: los puntos de tu banco
+
+Slot1.sav from the game's save folder. Your money. Close the game first.
+= Slot1.sav de la carpeta de partidas del juego. Tu dinero. Cierra primero el juego.
+
+GameData.bin, File*.bin from Sonic the Hedgehog_Data. The lives of each story. Close the game first.
+= GameData.bin, File*.bin de Sonic the Hedgehog_Data. Las vidas de cada historia. Cierra primero el juego.
+
+Game screen: the lives of each story
+= Pantalla del juego: las vidas de cada historia
+
+tHPsave.sav from the game's save folder. Tokens, experience and health. Close the game first.
+= tHPsave.sav de la carpeta de partidas del juego. Fichas, experiencia y salud. Cierra primero el juego.
+
+Game screen: tokens, experience and health
+= Pantalla del juego: fichas, experiencia y salud
+
+Slot1.sav from %LOCALAPPDATA%\TidyUpTogether\Saved\SaveGames. Gold, shop upgrades and clothes unlocked. Close the game first.
+= Slot1.sav de %LOCALAPPDATA%\TidyUpTogether\Saved\SaveGames. Oro, mejoras de la tienda y ropa desbloqueada. Cierra primero el juego.
+
+Game screen: gold, shop upgrades and clothes unlocked
+= Pantalla del juego: oro, mejoras de la tienda y ropa desbloqueada
+
+*.json from %APPDATA%\tunnet. Your credits. Close the game first.
+= *.json de %APPDATA%\tunnet. Tus créditos. Cierra primero el juego.
+
+Gold nuggets spent
+= Pepitas de oro gastadas
+
+Legacy
+= Legado
+
+Wargear shards
+= Fragmentos de equipo
+
+Essence shards
+= Fragmentos de esencia
+
+Total glory earned
+= Gloria total obtenida
+
+Best survival score
+= Mejor puntuación de supervivencia
+
+Teams
+= Equipos
+
+Sonic lives
+= Vidas de Sonic
+
+Shadow lives
+= Vidas de Shadow
+
+Silver lives
+= Vidas de Silver
+
+Last story lives
+= Vidas en la historia final
+
+Speed level
+= Nivel de velocidad
+
+Capacity level
+= Nivel de capacidad
+
+Clothes unlocked
+= Ropa desbloqueada
+
+Network
+= Red
+
+Moonie
+= Moonie
+
+Cellarius
+= Cellarius
+
+Hevelius
+= Hevelius
+
+Austra
+= Austra
+
+Sothis
+= Sothis
+
+Orion
+= Orion
+
+Maritte
+= Maritte
+
+Petronella
+= Petronella
+
+Pertisia
+= Pertisia
+
+Ima
+= Ima
+
+Gold nuggets collected
+= Pepitas de oro recogidas

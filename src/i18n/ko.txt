@@ -39612,9 +39612,6 @@ Opens as JSON (with its byte-order mark kept): the session in each slot, every v
 Opens as JSON, every value by name. The save's XOR encryption is removed and put back on save
 = JSON으로 열림, 이름이 있는 모든 값. 세이브의 XOR 암호화는 제거했다가 저장할 때 다시 적용됩니다
 
-Opens as JSON: gold nuggets, meta bonuses, achievements, characters and stats, every value by name. The save's XOR encryption is removed and put back on save
-= JSON으로 열림: 골드 너깃, 메타 보너스, 업적, 캐릭터, 통계와 이름이 있는 모든 값. 세이브의 XOR 암호화는 제거했다가 저장할 때 다시 적용됩니다
-
 Opens as JSON: goods in storage, reputation and impatience, hostility, the year and season, orders and hearths in Save.save; food stockpiles, machinery, artifacts and the Smoldering City level in MetaSave.save. Every value by name; the game's own backups are left alone
 = JSON으로 열림: Save.save의 보관 중인 물품, 평판과 조급함, 적대감, 연도와 계절, 주문, 화로, MetaSave.save의 식량 비축량, 기계, 유물, Smoldering City 레벨. 이름이 있는 모든 값. 게임 자체의 백업은 건드리지 않습니다
 
@@ -72081,3 +72078,168 @@ Sorun
 
 Admin
 = 관리자
+
+antonball_save_data.sav from %LOCALAPPDATA%\Antonball_Deluxe. The coins you have to spend. Close the game first.
+= %LOCALAPPDATA%\Antonball_Deluxe의 antonball_save_data.sav. 사용할 수 있는 코인. 먼저 게임을 종료하세요.
+
+Game screen: the coins you have to spend
+= 게임 화면: 사용할 수 있는 코인
+
+SaveFile.sav from %USERPROFILE%\AppData\LocalLow\Little Leo Games\Astrea. Gold of the run and each oracle's experience. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Little Leo Games\Astrea의 SaveFile.sav. 현재 진행의 골드와 각 오라클의 경험치. 먼저 게임을 종료하세요.
+
+Game screen: gold of the run and each oracle's experience
+= 게임 화면: 현재 진행의 골드와 각 오라클의 경험치
+
+gamedata.sav from %USERPROFILE%\AppData\LocalLow\OptizOnion\BountyOfOne. Gold nuggets collected and spent. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\OptizOnion\BountyOfOne의 gamedata.sav. 모은 금덩이와 사용한 금덩이. 먼저 게임을 종료하세요.
+
+Game screen: gold nuggets collected and spent
+= 게임 화면: 모은 금덩이와 사용한 금덩이
+
+save* from the game's save folder. The party's gold and experience. Close the game first.
+= 게임 저장 폴더의 save*. 파티의 골드와 경험치. 먼저 게임을 종료하세요.
+
+Game screen: the party's gold and experience
+= 게임 화면: 파티의 골드와 경험치
+
+*.json from the game's save folder. Your gold. Close the game first.
+= 게임 저장 폴더의 *.json. 보유 골드. 먼저 게임을 종료하세요.
+
+Game screen: your gold
+= 게임 화면: 보유 골드
+
+*.json from the game's save folder. Your money. Close the game first.
+= 게임 저장 폴더의 *.json. 보유 금액. 먼저 게임을 종료하세요.
+
+Campaign.sav from the game's save folder. Glory and shards. Close the game first.
+= 게임 저장 폴더의 Campaign.sav. 영광과 파편. 먼저 게임을 종료하세요.
+
+Game screen: glory and shards
+= 게임 화면: 영광과 파편
+
+GZProSave.sav from %LOCALAPPDATA%\GZPro\Saved\SaveGames. Each monster's level, experience, wins, losses and survival score. Close the game first.
+= %LOCALAPPDATA%\GZPro\Saved\SaveGames의 GZProSave.sav. 각 괴수의 레벨, 경험치, 승패, 서바이벌 점수. 먼저 게임을 종료하세요.
+
+Game screen: each monster's level, experience, wins, losses and survival score
+= 게임 화면: 각 괴수의 레벨, 경험치, 승패, 서바이벌 점수
+
+*.json from the game's save folder. The coins of every team. Close the game first.
+= 게임 저장 폴더의 *.json. 모든 팀의 코인. 먼저 게임을 종료하세요.
+
+Game screen: the coins of every team
+= 게임 화면: 모든 팀의 코인
+
+save1, save2, save3 from the game's save folder. Money and the party's levels and experience. Close the game first.
+= 게임 저장 폴더의 save1, save2, save3. 소지금과 파티의 레벨, 경험치. 먼저 게임을 종료하세요.
+
+Game screen: money and the party's levels and experience
+= 게임 화면: 소지금과 파티의 레벨, 경험치
+
+*.sav from the game's save folder. The score in your bank. Close the game first.
+= 게임 저장 폴더의 *.sav. 은행에 모은 점수. 먼저 게임을 종료하세요.
+
+Game screen: the score in your bank
+= 게임 화면: 은행에 모은 점수
+
+Slot1.sav from the game's save folder. Your money. Close the game first.
+= 게임 저장 폴더의 Slot1.sav. 보유 금액. 먼저 게임을 종료하세요.
+
+GameData.bin, File*.bin from Sonic the Hedgehog_Data. The lives of each story. Close the game first.
+= Sonic the Hedgehog_Data의 GameData.bin, File*.bin. 각 스토리의 목숨. 먼저 게임을 종료하세요.
+
+Game screen: the lives of each story
+= 게임 화면: 각 스토리의 목숨
+
+tHPsave.sav from the game's save folder. Tokens, experience and health. Close the game first.
+= 게임 저장 폴더의 tHPsave.sav. 토큰, 경험치, 체력. 먼저 게임을 종료하세요.
+
+Game screen: tokens, experience and health
+= 게임 화면: 토큰, 경험치, 체력
+
+Slot1.sav from %LOCALAPPDATA%\TidyUpTogether\Saved\SaveGames. Gold, shop upgrades and clothes unlocked. Close the game first.
+= %LOCALAPPDATA%\TidyUpTogether\Saved\SaveGames의 Slot1.sav. 골드, 상점 업그레이드, 해금한 옷. 먼저 게임을 종료하세요.
+
+Game screen: gold, shop upgrades and clothes unlocked
+= 게임 화면: 골드, 상점 업그레이드, 해금한 옷
+
+*.json from %APPDATA%\tunnet. Your credits. Close the game first.
+= %APPDATA%\tunnet의 *.json. 보유 크레딧. 먼저 게임을 종료하세요.
+
+Gold nuggets spent
+= 사용한 금덩이
+
+Legacy
+= 유산
+
+Wargear shards
+= 장비 파편
+
+Essence shards
+= 정수 파편
+
+Total glory earned
+= 누적 영광
+
+Best survival score
+= 서바이벌 최고 점수
+
+Teams
+= 팀
+
+Sonic lives
+= 소닉의 목숨
+
+Shadow lives
+= 섀도우의 목숨
+
+Silver lives
+= 실버의 목숨
+
+Last story lives
+= 라스트 스토리 목숨
+
+Speed level
+= 속도 레벨
+
+Capacity level
+= 용량 레벨
+
+Clothes unlocked
+= 해금한 옷
+
+Network
+= 네트워크
+
+Moonie
+= Moonie
+
+Cellarius
+= Cellarius
+
+Hevelius
+= Hevelius
+
+Austra
+= Austra
+
+Sothis
+= Sothis
+
+Orion
+= Orion
+
+Maritte
+= Maritte
+
+Petronella
+= Petronella
+
+Pertisia
+= Pertisia
+
+Ima
+= Ima
+
+Gold nuggets collected
+= 모은 금덩이

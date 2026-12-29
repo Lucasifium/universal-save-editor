@@ -39618,9 +39618,6 @@ Opens as JSON (with its byte-order mark kept): the session in each slot, every v
 Opens as JSON, every value by name. The save's XOR encryption is removed and put back on save
 = JSON として開きます。すべての値が名前付きで表示されます。セーブの XOR 暗号化は取り除かれ、保存時に元に戻されます
 
-Opens as JSON: gold nuggets, meta bonuses, achievements, characters and stats, every value by name. The save's XOR encryption is removed and put back on save
-= JSON として開きます: ゴールドナゲット、メタボーナス、実績、キャラクターとステータス。すべての値が名前付きで表示されます。セーブの XOR 暗号化は取り除かれ、保存時に元に戻されます
-
 Opens as JSON: goods in storage, reputation and impatience, hostility, the year and season, orders and hearths in Save.save; food stockpiles, machinery, artifacts and the Smoldering City level in MetaSave.save. Every value by name; the game's own backups are left alone
 = JSON として開きます: Save.save の保管中の物資、評判と焦り、敵意、年と季節、注文、炉、および MetaSave.save の食料の備蓄、機械、アーティファクト、Smoldering City のレベル。すべての値が名前付きで表示されます。ゲーム自身のバックアップには手を加えません
 
@@ -72113,3 +72110,168 @@ Sorun
 
 Admin
 = 管理者
+
+antonball_save_data.sav from %LOCALAPPDATA%\Antonball_Deluxe. The coins you have to spend. Close the game first.
+= %LOCALAPPDATA%\Antonball_Deluxeの antonball_save_data.sav。使えるコイン。先にゲームを終了してください。
+
+Game screen: the coins you have to spend
+= ゲーム画面：使えるコイン
+
+SaveFile.sav from %USERPROFILE%\AppData\LocalLow\Little Leo Games\Astrea. Gold of the run and each oracle's experience. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Little Leo Games\Astreaの SaveFile.sav。ランの所持金と各オラクルの経験値。先にゲームを終了してください。
+
+Game screen: gold of the run and each oracle's experience
+= ゲーム画面：ランの所持金と各オラクルの経験値
+
+gamedata.sav from %USERPROFILE%\AppData\LocalLow\OptizOnion\BountyOfOne. Gold nuggets collected and spent. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\OptizOnion\BountyOfOneの gamedata.sav。集めた金塊と使った金塊。先にゲームを終了してください。
+
+Game screen: gold nuggets collected and spent
+= ゲーム画面：集めた金塊と使った金塊
+
+save* from the game's save folder. The party's gold and experience. Close the game first.
+= ゲームのセーブフォルダーの save*。パーティーの所持金と経験値。先にゲームを終了してください。
+
+Game screen: the party's gold and experience
+= ゲーム画面：パーティーの所持金と経験値
+
+*.json from the game's save folder. Your gold. Close the game first.
+= ゲームのセーブフォルダーの *.json。所持金。先にゲームを終了してください。
+
+Game screen: your gold
+= ゲーム画面：所持金
+
+*.json from the game's save folder. Your money. Close the game first.
+= ゲームのセーブフォルダーの *.json。所持金。先にゲームを終了してください。
+
+Campaign.sav from the game's save folder. Glory and shards. Close the game first.
+= ゲームのセーブフォルダーの Campaign.sav。栄光と欠片。先にゲームを終了してください。
+
+Game screen: glory and shards
+= ゲーム画面：栄光と欠片
+
+GZProSave.sav from %LOCALAPPDATA%\GZPro\Saved\SaveGames. Each monster's level, experience, wins, losses and survival score. Close the game first.
+= %LOCALAPPDATA%\GZPro\Saved\SaveGamesの GZProSave.sav。各怪獣のレベル、経験値、勝敗、サバイバルスコア。先にゲームを終了してください。
+
+Game screen: each monster's level, experience, wins, losses and survival score
+= ゲーム画面：各怪獣のレベル、経験値、勝敗、サバイバルスコア
+
+*.json from the game's save folder. The coins of every team. Close the game first.
+= ゲームのセーブフォルダーの *.json。各チームのコイン。先にゲームを終了してください。
+
+Game screen: the coins of every team
+= ゲーム画面：各チームのコイン
+
+save1, save2, save3 from the game's save folder. Money and the party's levels and experience. Close the game first.
+= ゲームのセーブフォルダーの save1, save2, save3。所持金とパーティーのレベル、経験値。先にゲームを終了してください。
+
+Game screen: money and the party's levels and experience
+= ゲーム画面：所持金とパーティーのレベル、経験値
+
+*.sav from the game's save folder. The score in your bank. Close the game first.
+= ゲームのセーブフォルダーの *.sav。バンクのスコア。先にゲームを終了してください。
+
+Game screen: the score in your bank
+= ゲーム画面：バンクのスコア
+
+Slot1.sav from the game's save folder. Your money. Close the game first.
+= ゲームのセーブフォルダーの Slot1.sav。所持金。先にゲームを終了してください。
+
+GameData.bin, File*.bin from Sonic the Hedgehog_Data. The lives of each story. Close the game first.
+= Sonic the Hedgehog_Dataの GameData.bin, File*.bin。各ストーリーの残機。先にゲームを終了してください。
+
+Game screen: the lives of each story
+= ゲーム画面：各ストーリーの残機
+
+tHPsave.sav from the game's save folder. Tokens, experience and health. Close the game first.
+= ゲームのセーブフォルダーの tHPsave.sav。トークン、経験値、体力。先にゲームを終了してください。
+
+Game screen: tokens, experience and health
+= ゲーム画面：トークン、経験値、体力
+
+Slot1.sav from %LOCALAPPDATA%\TidyUpTogether\Saved\SaveGames. Gold, shop upgrades and clothes unlocked. Close the game first.
+= %LOCALAPPDATA%\TidyUpTogether\Saved\SaveGamesの Slot1.sav。所持金、店の強化、解放した服。先にゲームを終了してください。
+
+Game screen: gold, shop upgrades and clothes unlocked
+= ゲーム画面：所持金、店の強化、解放した服
+
+*.json from %APPDATA%\tunnet. Your credits. Close the game first.
+= %APPDATA%\tunnetの *.json。クレジット。先にゲームを終了してください。
+
+Gold nuggets spent
+= 使った金塊
+
+Legacy
+= レガシー
+
+Wargear shards
+= 装備の欠片
+
+Essence shards
+= エッセンスの欠片
+
+Total glory earned
+= 獲得した栄光の合計
+
+Best survival score
+= サバイバル最高スコア
+
+Teams
+= チーム
+
+Sonic lives
+= ソニックの残機
+
+Shadow lives
+= シャドウの残機
+
+Silver lives
+= シルバーの残機
+
+Last story lives
+= ラストストーリーの残機
+
+Speed level
+= スピードレベル
+
+Capacity level
+= 容量レベル
+
+Clothes unlocked
+= 解放した服
+
+Network
+= ネットワーク
+
+Moonie
+= Moonie
+
+Cellarius
+= Cellarius
+
+Hevelius
+= Hevelius
+
+Austra
+= Austra
+
+Sothis
+= Sothis
+
+Orion
+= Orion
+
+Maritte
+= Maritte
+
+Petronella
+= Petronella
+
+Pertisia
+= Pertisia
+
+Ima
+= Ima
+
+Gold nuggets collected
+= 集めた金塊

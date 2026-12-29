@@ -1,0 +1,15 @@
+name = "Invokyr"
+tab = "Bank"
+accent = [130, 80, 170]
+kind = "MessagePack"
+markers = ["/bank/currentTotalScore", "/shop/boardOffersSeed"]
+subtitle = '''*.sav from the game's save folder. The score in your bank. Close the game first.'''
+tiles = [
+    ["Score", "/bank/currentTotalScore"],
+]
+
+[[sections]]
+title = "Bank"
+rows = [
+    ["Score", "/bank/currentTotalScore"],
+]
