@@ -1,0 +1,36 @@
+name = "Dynasty Warriors 6"
+tab = "Officers"
+accent = [170, 60, 50]
+kind = "Dynasty Warriors 6 save"
+markers = ["/Officers/Lu Bu"]
+subtitle = '''save.dat from the Savedata folder. Officers, weapons and horses. Close the game first.'''
+
+[[tables]]
+title = "Officers"
+path = "/Officers"
+cols = [
+    ["Playable", "/Playable"],
+    ["Level", "/Level"],
+    ["Experience", "/Experience"],
+    ["Kills", "/Kills"],
+]
+
+[[tables]]
+title = "Weapons"
+path = "/Weapons"
+cols = [
+    ["Weapon", "/Weapon"],
+    ["Attack bonus", "/Attack bonus"],
+    ["Element", "/Element"],
+]
+
+[[tables]]
+title = "Horses"
+path = "/Horses"
+cols = [
+    ["Element", "/Element"],
+    ["Speed", "/Speed"],
+    ["Attack", "/Attack"],
+    ["Jump", "/Jump"],
+    ["Destruction", "/Destruction"],
+]

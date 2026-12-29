@@ -1,0 +1,40 @@
+name = "Might & Magic Heroes VII"
+tab = "Heroes"
+accent = [150, 110, 50]
+kind = "Might & Magic Heroes VII save"
+markers = ["/Resources/Gold", "/Resources/Starsilver"]
+subtitle = '''A saved game from the Savegames folder. Your gold and resources, heroes and armies. Close the game first.'''
+tiles = [
+    ["Map", "/Game/Map"],
+    ["Gold", "/Resources/Gold"],
+]
+
+[[lists]]
+title = "Resources"
+path = "/Resources"
+shape = "map"
+
+[[lists]]
+title = "Armies"
+path = "/Armies"
+shape = "map"
+
+[[tables]]
+title = "Heroes"
+path = "/Heroes"
+cols = [
+    ["Level", "/Level"],
+    ["Experience", "/Experience"],
+    ["Skill points", "/Skill points"],
+    ["Mana", "/Mana"],
+]
+
+[[tables]]
+title = "Attributes"
+path = "/Heroes"
+cols = [
+    ["Attack", "/Attack"],
+    ["Defense", "/Defense"],
+    ["Magic", "/Magic"],
+    ["Spirit", "/Spirit"],
+]

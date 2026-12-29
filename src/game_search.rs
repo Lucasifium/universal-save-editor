@@ -594,7 +594,7 @@ mod tests {
 
     #[test]
     fn a_wrong_number_or_nonsense_finds_nothing() {
-        for q in ["ff99", "zzqqxx", "elden ring 7", "???", "xy"] {
+        for q in ["ff99", "zzqqxx", "elden ring 7", "???", "qj"] {
             assert_eq!(search(q).games, Vec::<usize>::new(), "{q:?} found {:?}", top(q));
         }
         assert_eq!(search("  ").games.len(), GAMES.len());
