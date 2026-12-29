@@ -1,0 +1,24 @@
+name = "Activision Anthology (PlayStation 2)"
+tab = "Extras"
+accent = [170, 90, 40]
+kind = "Activision Anthology save"
+markers = ["/Modes"]
+subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change game modes, commercials, and patches."
+
+[[tables]]
+title = "Game modes"
+path = "/Modes"
+name = []
+cols = [["Unlocked", ""]]
+
+[[tables]]
+title = "Commercials"
+path = "/Commercials"
+name = []
+cols = [["Unlocked", ""]]
+
+[[tables]]
+title = "Patches"
+path = "/Patches"
+name = []
+cols = [["Unlocked", ""]]

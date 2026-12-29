@@ -1,0 +1,19 @@
+name = "Sunny Garcia Surfing (PlayStation 2)"
+tab = "Surfers"
+accent = [40, 120, 150]
+kind = "Sunny Garcia Surfing save"
+markers = ["/Unlocked/Beaches"]
+subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change surfers, beaches, boards, and outfits."
+
+[[sections]]
+title = "Unlocked"
+rows = [
+    ["Characters", "/Unlocked/Characters"],
+    ["Beaches", "/Unlocked/Beaches"],
+]
+
+[[tables]]
+title = "Surfers"
+path = "/Surfers"
+name = []
+cols = [["Boards", "/Boards"], ["Outfits", "/Outfits"]]
