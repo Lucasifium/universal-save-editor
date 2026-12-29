@@ -15,6 +15,7 @@ pub enum Field {
     /// Names with the number each stands for in the file.
     Pick(Arc<Vec<String>>, Arc<Vec<i64>>),
     Text(usize),
+    Flag,
     /// Any value of the same type.
     Same,
 }
@@ -72,6 +73,8 @@ impl Backend for JsonBackend {
             (Field::Pick(..), _) => Err("pick one from the list".into()),
             (Field::Text(max), Value::String(s)) if !s.is_empty() && s.chars().count() <= *max => Ok(()),
             (Field::Text(max), _) => Err(format!("must be 1 to {max} letters")),
+            (Field::Flag, Value::Bool(_)) => Ok(()),
+            (Field::Flag, _) => Err("must be on/off".into()),
             (Field::Same, _) => {
                 let Target::At(p) = target else { return Ok(()) };
                 let same = |a: &Value, b: &Value| match (a, b) {
