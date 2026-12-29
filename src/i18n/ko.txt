@@ -79993,6 +79993,324 @@ inventory.rage in the folder of a save (GAMES-AUTOSAVE, GAMES-RAGE_<number>)
 Game screen: the artifacts you have found, with money and upgrade levels shown
 = 게임 화면: 찾은 유물. 돈과 업그레이드 레벨은 표시만 됩니다
 
+Big Renewal Bean
+= Big Renewal Bean
+
+Blue karma
+= 파란 카르마
+
+Blue tickets
+= 파란 티켓
+
+Blue totem
+= 파란 토템
+
+Bonuses
+= 보너스
+
+Canned Power
+= Canned Power
+
+Canned Stamina
+= Canned Stamina
+
+Dark blue tickets
+= 남색 티켓
+
+Exp Charm L
+= Exp Charm L
+
+Exp Charm M
+= Exp Charm M
+
+Exp Charm S
+= Exp Charm S
+
+Extra time
+= 추가 시간
+
+Fence
+= 울타리
+
+Game screen: CP and the day
+= 게임 화면: CP와 날짜
+
+Game screen: CP, the day, races, wins and losses
+= 게임 화면: CP, 날짜, 레이스, 승리와 패배
+
+Game screen: EXP
+= 게임 화면: 경험치
+
+Game screen: Zeni, tickets and items
+= 게임 화면: 제니, 티켓, 아이템
+
+Game screen: charms, canned food and renewal beans
+= 게임 화면: 부적, 통조림, Renewal Bean
+
+Game screen: coins and tokens
+= 게임 화면: 코인과 토큰
+
+Game screen: gil, each mirage's experience and the items you own
+= 게임 화면: 길, 각 미라주의 경험치, 보유 아이템
+
+Game screen: light rings, experience, and the level of every bonus, totem and part of the ziggurat
+= 게임 화면: 빛의 고리, 경험치, 각 보너스와 토템, 지구라트 각 부분의 레벨
+
+Game screen: money and the Job Points of every job
+= 게임 화면: 돈과 모든 직업의 직업 포인트
+
+Game screen: money, and each character's level, EXP and HP
+= 게임 화면: 돈과 각 캐릭터의 레벨, 경험치, HP
+
+Game screen: money, karma, and the level, HP and MP of Hayato and Lua
+= 게임 화면: 돈, 카르마, Hayato와 Lua의 레벨, HP, MP
+
+Game screen: rupees, health, and every treasure and bug with a Max crafting materials button, for each slot
+= 게임 화면: 슬롯별 루피, 체력, 모든 보물과 곤충('제작 재료 최대로' 버튼 포함)
+
+Game screen: rupees, health, magic, equipment, ammunition, items, masks, songs and boss remains
+= 게임 화면: 루피, 체력, 마력, 장비, 탄약, 아이템, 가면, 노래, 보스의 유해
+
+Game screen: the best scores and times of every level and of the infinite mode
+= 게임 화면: 모든 레벨과 무한 모드의 최고 점수와 시간
+
+Game screen: the completed levels, and the weapons, history, letters and research you have found
+= 게임 화면: 완료한 레벨과 발견한 무기, 역사, 편지, 연구
+
+Game screen: the gold of the party
+= 게임 화면: 파티의 골드
+
+Game screen: the keys that unlock songs
+= 게임 화면: 곡을 해금하는 열쇠
+
+Game screen: the power level of all seven characters
+= 게임 화면: 일곱 캐릭터 모두의 파워 레벨
+
+Game screen: weapons, ammunition, medipacks, flares and secrets
+= 게임 화면: 무기, 탄약, 구급상자, 조명탄, 비밀
+
+Game screen: yen, and each character's level, HP, EP and stats
+= 게임 화면: 엔과 각 캐릭터의 레벨, HP, EP, 능력치
+
+Game screen: yen, and how many you have of every item you hold
+= 게임 화면: 엔과 보유한 각 아이템의 개수
+
+Game screen: your lives, and the score of every level and whether it is finished
+= 게임 화면: 목숨, 각 레벨의 점수와 클리어 여부
+
+Game screen: your lives, and the score of every level you have finished
+= 게임 화면: 목숨과 클리어한 각 레벨의 점수
+
+GameSave.sav (title id 0100FE701475A000)
+= GameSave.sav (title id 0100FE701475A000)
+
+Gold tickets
+= 금색 티켓
+
+Grappling hooks
+= 갈고리 총알
+
+Great Renewal Bean
+= Great Renewal Bean
+
+Great Skill Charm
+= Great Skill Charm
+
+Green totem
+= 초록 토템
+
+Guardian Charm L
+= Guardian Charm L
+
+Guardian Charm M
+= Guardian Charm M
+
+Guardian Charm S
+= Guardian Charm S
+
+Hayato
+= Hayato
+
+Health (quarters of a heart)
+= 체력(하트 4분의 1 단위)
+
+Hint
+= 힌트
+
+Infinite mode
+= 무한 모드
+
+Job Points
+= 직업 포인트
+
+Letters
+= 편지
+
+Light rings
+= 빛의 고리
+
+Lua
+= Lua
+
+Max health (quarters of a heart)
+= 최대 체력(하트 4분의 1 단위)
+
+Mirages
+= 미라주
+
+MySaveData0 and up (title id 01008A000A404000)
+= MySaveData0 이후 (title id 01008A000A404000)
+
+One color
+= 단색
+
+Orange totem
+= 주황 토템
+
+Purple karma
+= 보라 카르마
+
+Purple totem
+= 보라 토템
+
+Red karma
+= 빨간 카르마
+
+Red totem
+= 빨간 토템
+
+Renewal Bean
+= Renewal Bean
+
+Score 1: seconds
+= 점수 1: 초
+
+Score 2: seconds
+= 점수 2: 초
+
+Score 3: seconds
+= 점수 3: 초
+
+Score 4
+= 점수 4
+
+Score 4: seconds
+= 점수 4: 초
+
+Score 5
+= 점수 5
+
+Score 5: seconds
+= 점수 5: 초
+
+Searing Torch
+= Searing Torch
+
+Skill Charm
+= Skill Charm
+
+Slot 1: bugs
+= 슬롯 1: 곤충
+
+Slot 1: treasures
+= 슬롯 1: 보물
+
+Slot 2: bugs
+= 슬롯 2: 곤충
+
+Slot 2: treasures
+= 슬롯 2: 보물
+
+Slot 3: bugs
+= 슬롯 3: 곤충
+
+Slot 3: treasures
+= 슬롯 3: 보물
+
+Small Renewal Bean
+= Small Renewal Bean
+
+Super mode
+= 슈퍼 모드
+
+Totems
+= 토템
+
+UserProfile0 (title id 010033700418A000)
+= UserProfile0 (title id 010033700418A000)
+
+Wave 1
+= 웨이브 1
+
+Wave 1: seconds
+= 웨이브 1: 초
+
+Wave 2
+= 웨이브 2
+
+Wave 2: seconds
+= 웨이브 2: 초
+
+Wave 3
+= 웨이브 3
+
+Wave 3: seconds
+= 웨이브 3: 초
+
+Wave 4
+= 웨이브 4
+
+Wave 4: seconds
+= 웨이브 4: 초
+
+Wave 5
+= 웨이브 5
+
+Wave 5: seconds
+= 웨이브 5: 초
+
+White totem
+= 하얀 토템
+
+Wideshot ammo
+= 와이드샷 탄약
+
+Yellow totem
+= 노란 토템
+
+Ziggurat
+= 지구라트
+
+backup_slot1.dat (title id 0100DDD0085A4000)
+= backup_slot1.dat (title id 0100DDD0085A4000)
+
+gamedata on Switch (title id 010072000BD32000), gamedata0000.sav on PS Vita
+= Switch에서는 gamedata (title id 010072000BD32000), PS Vita에서는 gamedata0000.sav
+
+playerprefs/intmap (title id 0100A7F002830000)
+= playerprefs/intmap (title id 0100A7F002830000)
+
+save.bin (title id 0100C3300D8C4000)
+= save.bin (title id 0100C3300D8C4000)
+
+save0.bin and up (79,384 bytes)
+= save0.bin 이후 (79,384 바이트)
+
+save_1.bin and up (title id 0100A9400C9C2000)
+= save_1.bin 이후 (title id 0100A9400C9C2000)
+
+save_play_data.dat (title id 0100E5E00C464000)
+= save_play_data.dat (title id 0100E5E00C464000)
+
+savedGame0.xml and up (title id 010048F007ADE000)
+= savedGame0.xml 이후 (title id 010048F007ADE000)
+
+systemData (title id 01007AD00013E000)
+= systemData (title id 01007AD00013E000)
+
+wiiking2.sav (title id 01002DA013484000)
+= wiiking2.sav (title id 01002DA013484000)
+
 Game screen: gold and every character's level, HP and AP
 = 게임 화면: 골드, 모든 캐릭터의 레벨, HP, AP
 

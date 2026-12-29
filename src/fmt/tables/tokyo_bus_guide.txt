@@ -1,0 +1,4 @@
+!kind|Tokyo Bus Guide save
+!size|600
+!is|10|938c8b9e836f835888c493e08140
+Player>EXP|310|u32|0..99999

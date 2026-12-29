@@ -1,0 +1,9 @@
+name = "The King of Route 66 (PlayStation 2)"
+tab = "Driver"
+accent = [190, 60, 50]
+kind = "The King of Route 66 save"
+markers = ["/Player/Money"]
+subtitle = "Close the emulator first."
+tiles = [
+    ["Money", "/Player/Money"],
+]

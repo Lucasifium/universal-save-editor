@@ -33,6 +33,8 @@
 //! - `!crc16arc|0|ffe|ffe|ffff`: the CRC-16 of ARC archives that starts at 0xffff, as a u16.
 //! - `!ip|0|13fe|13fe`: the checksum of internet packets, a u16 of the u16s before it.
 //! - `!crc16|2|9400|0`: a CRC-16 (0x1021, all bits set at the start and turned over at the end), a u16.
+//! - `!crc16r|1017|0|13618|1a88`: the CRC-16 that takes the lowest bit first (0xA001), started from
+//!   0x1017 and with its own two bytes counted as zero.
 //! - `!adler|10|11b8|0`: zlib's Adler-32, a u32.
 //! - `!crc32|20|d6b0|c`, `!md5|20|d6b0|10`: the same for these two, `!crc32n` with every bit turned
 //!   over (`!crc32|20|d6b0|c|1234` combined with 0x1234) and `!md5r` with its 16 bytes in reverse. Checksums are written in the order given.
@@ -96,6 +98,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/dead_to_rights_gc.txt"),
     include_str!("tables/dead_to_rights_ps2.txt"),
     include_str!("tables/def_jam_vendetta.txt"),
+    include_str!("tables/dragon_ball_heroes.txt"),
     include_str!("tables/dragon_quest_4.txt"),
     include_str!("tables/dragon_quest_5.txt"),
     include_str!("tables/dragon_warrior.txt"),
@@ -132,6 +135,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/jojo_all_star_battle.txt"),
     include_str!("tables/journey_to_jaburo.txt"),
     include_str!("tables/katamari_damacy.txt"),
+    include_str!("tables/king_of_route_66.txt"),
     include_str!("tables/kirby_64.txt"),
     include_str!("tables/kirbys_blowout_blast.txt"),
     include_str!("tables/klonoa_2.txt"),
@@ -142,10 +146,12 @@ const TEXTS: &[&str] = &[
     include_str!("tables/legaia_2.txt"),
     include_str!("tables/looney_tunes_collector_alert.txt"),
     include_str!("tables/looney_tunes_collector_revenge.txt"),
+    include_str!("tables/lost_child.txt"),
     include_str!("tables/lost_in_blue.txt"),
     include_str!("tables/luigis_mansion_2.txt"),
     include_str!("tables/luigis_mansion_2_hd.txt"),
     include_str!("tables/mad_maestro.txt"),
+    include_str!("tables/majoras_mask_3d.txt"),
     include_str!("tables/mario_and_luigi_paper_jam.txt"),
     include_str!("tables/maximo.txt"),
     include_str!("tables/medal_of_honor_frontline.txt"),
@@ -187,7 +193,10 @@ const TEXTS: &[&str] = &[
     include_str!("tables/shaun_palmer.txt"),
     include_str!("tables/shox.txt"),
     include_str!("tables/shrek_2.txt"),
+    include_str!("tables/skyward_sword_hd.txt"),
+    include_str!("tables/skyward_sword_wii.txt"),
     include_str!("tables/sly_cooper_1.txt"),
+    include_str!("tables/sly_cooper_1_vita.txt"),
     include_str!("tables/sly_cooper_2.txt"),
     include_str!("tables/sly_cooper_2_vita.txt"),
     include_str!("tables/sly_cooper_3.txt"),
@@ -201,7 +210,11 @@ const TEXTS: &[&str] = &[
     include_str!("tables/suikoden_3.txt"),
     include_str!("tables/suikoden_5.txt"),
     include_str!("tables/suikoden_tactics.txt"),
+    include_str!("tables/summoner_2.txt"),
     include_str!("tables/sunny_garcia_surfing.txt"),
+    include_str!("tables/super_bomberman_r.txt"),
+    include_str!("tables/sushi_striker_3ds.txt"),
+    include_str!("tables/sushi_striker_switch.txt"),
     include_str!("tables/syphon_filter_2.txt"),
     include_str!("tables/syphon_filter_3.txt"),
     include_str!("tables/tales_of_the_abyss.txt"),
@@ -210,7 +223,15 @@ const TEXTS: &[&str] = &[
     include_str!("tables/terranigma.txt"),
     include_str!("tables/test_drive_6.txt"),
     include_str!("tables/time_stalkers.txt"),
+    include_str!("tables/tobu_tobu_girl.txt"),
+    include_str!("tables/tokyo_bus_guide.txt"),
+    include_str!("tables/tokyo_mirage_sessions.txt"),
+    include_str!("tables/tokyo_xtreme_racer.txt"),
+    include_str!("tables/tokyo_xtreme_racer_2.txt"),
     include_str!("tables/tokyo_xtreme_racer_zero.txt"),
+    include_str!("tables/tomb_raider_chronicles_dreamcast.txt"),
+    include_str!("tables/tony_hawk_2_dreamcast.txt"),
+    include_str!("tables/tricolore_crises.txt"),
     include_str!("tables/vandal_hearts_2.txt"),
     include_str!("tables/vexx.txt"),
     include_str!("tables/viewtiful_joe_2_ps2.txt"),
@@ -272,6 +293,7 @@ enum How {
     Crc32 { with: u32, high_first: bool },
     Sha1,
     Crc16,
+    Crc16Low { start: u16 },
     Adler,
     /// From the last byte to the first, and starting from their number.
     Crc16Back,
@@ -354,6 +376,12 @@ impl Sum {
             }
             How::Crc16 => u32::from(!crc16_ccitt(u16::MAX, part)),
             How::Ccitt => crc16_ccitt(u16::MAX, part).into(),
+            // The checksum's own place counts as zero.
+            How::Crc16Low { start } => {
+                let mut part = part.to_vec();
+                part.get_mut(self.at.checked_sub(self.from)?..)?.get_mut(..2)?.fill(0);
+                u32::from(crc16_arc(start, &part))
+            }
             How::Adler => adler32(part),
             How::Crc16Back => {
                 let start = (part.len() as u16 - 1) & 0xFF;
@@ -473,6 +501,7 @@ impl Table {
                         "ip" => Sum { optional, how: How::Ip, size: 2, from: h(1)?, to: h(2)?, at: h(3)? },
                         "crc16" => Sum { optional, how: How::Crc16, size: 2, from: h(1)?, to: h(2)?, at: h(3)? },
                         "ccitt" => Sum { optional, how: How::Ccitt, size: 2, from: h(1)?, to: end(f.get(2))?, at: end(f.get(3))? },
+                        "crc16r" => Sum { optional, how: How::Crc16Low { start: h(1)? as u16 }, size: 2, from: h(2)?, to: h(3)?, at: h(4)? },
                         "adler" => Sum { optional, how: How::Adler, size: 4, from: h(1)?, to: h(2)?, at: h(3)? },
                         "crc16b" => Sum { optional, how: How::Crc16Back, size: 2, from: h(1)?, to: h(2)?, at: h(3)? },
                         "evermore" => Sum { optional, how: How::Evermore, size: 2, from: h(1)?, to: h(2)?, at: h(3)? },

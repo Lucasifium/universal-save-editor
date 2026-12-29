@@ -1,0 +1,22 @@
+!kind|Tomb Raider Chronicles (Dreamcast) save
+!size|2600
+!text|10|Tomb Raider Chronicles Save
+!not|878|u8
+!le|878|u8|14
+!le|861|u8|36
+@gun|0=No|9=Yes|13=With laser sight
+@shotgun|0=No|9=Normal ammo|17=Wideshot ammo
+Info>Level|680|t28|-
+Lara>Small medipacks|81d|u16|0..9999
+Lara>Large medipacks|81f|u16|0..9999
+Lara>Flares|821|u16|0..9999
+Lara>Secrets found|861|u8|0..36
+Weapons>Uzis|7f9|u8|@gun
+Weapons>Shotgun|7fa|u8|@shotgun
+Weapons>Revolver|7fd|u8|@gun
+Ammo>Uzi ammo|825|u16|0..9999
+Ammo>Revolver ammo|827|u16|0..9999
+Ammo>Shotgun ammo|829|u16|0..9999
+Ammo>Wideshot ammo|82b|u16|0..9999
+Ammo>HK ammo|82d|u16|0..9999
+Ammo>Grappling hooks|82f|u16|0..9999

@@ -340,7 +340,8 @@ fn slots(key: &str, d: &[u8]) -> Vec<(String, usize)> {
     let small = (0x800..=0x8000).contains(&d.len());
     match key {
         "ll" => {
-            let step = awakening_step(d).filter(|_| small);
+            // Some emulators add a clock at the end, which the game doesn't have.
+            let step = awakening_step(d).filter(|_| (0x800..=0x8100).contains(&d.len()));
             step.map_or(vec![], |step| (0..3).filter(|s| d[0x45F + s * step] != 0 && d[0x460 + s * step] <= 20).map(|s| (name(s), s * step)).collect())
         }
         "dkc" if small => (0..6).filter(|s| has(d, s * 0x154 + 0xC, b"ARER")).map(|s| (pair(s / 2, s % 2), s * 0x154)).collect(),
@@ -1147,8 +1148,8 @@ mod tests {
     /// A row of a common kind is always there, whatever its value.
     #[test]
     fn no_row_goes_missing() {
-        // The DX version of Link's Awakening keeps its slots further apart.
-        let mut dx = vec![0; 0x2000];
+        // The DX version of Link's Awakening keeps its slots further apart. This one has an emulator's clock at the end.
+        let mut dx = vec![0; 0x8030];
         for s in 0..3 {
             put(&mut dx, 0x100 + s * 0x3AD, &[1, 3, 5, 7, 9]);
         }

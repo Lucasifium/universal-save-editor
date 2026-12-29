@@ -1,0 +1,6 @@
+!kind|Tokyo Xtreme Racer save
+!size|1e00
+!text|0|Game File
+!is|60|ffffffffeefeddfdccfcbbfb
+Player>CP|684|u32|0..9999999
+Player>Day|688|u32|-

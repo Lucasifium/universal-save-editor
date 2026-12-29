@@ -1,0 +1,12 @@
+name = "Tokyo Bus Guide (Dreamcast)"
+tab = "Player"
+accent = [60, 130, 170]
+kind = "Tokyo Bus Guide save"
+markers = []
+subtitle = "Close the emulator first."
+
+[[sections]]
+title = "Player"
+rows = [
+    ["EXP", "/Player/EXP"],
+]
