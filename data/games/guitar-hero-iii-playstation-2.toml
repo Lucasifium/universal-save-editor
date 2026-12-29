@@ -1,4 +1,4 @@
-name = "Guitar Hero III (PlayStation 2)"
+name = "Guitar Hero III: Legends of Rock (PlayStation 2)"
 tab = "Songs"
 accent = [200, 120, 40]
 kind = "Guitar Hero III (PlayStation 2) save"
@@ -8,7 +8,7 @@ subtitle = '''Close the emulator first.'''
 [[tables]]
 title = "Bonus songs"
 path = "/Bonus songs"
-name = []
+name = "Guitar Hero III: Legends of Rock (PlayStation 2)"
 cols = [["Owned", "/Owned"]]
 
 [[lists]]
