@@ -76908,3 +76908,69 @@ Game screen: money and items
 
 Game screen: toilet paper and premium coins
 = ゲーム画面：トイレットペーパーとプレミアムコイン
+
+A save from an emulator or a dump of your own console.
+= エミュレーターのセーブ、または自分の本体から取り出したセーブです。
+
+Extra stage 1 unlocked
+= エクストラステージ1解放済み
+
+Extra stage 2 unlocked
+= エクストラステージ2解放済み
+
+99Vidas mode unlocked
+= 99Vidasモード解放済み
+
+Punch combo
+= パンチコンボ
+
+Kick combo
+= キックコンボ
+
+Punch blitz
+= パンチブリッツ
+
+Kick blitz
+= キックブリッツ
+
+A Dreamcast memory card save (.vms or .dci). You can change the money.
+= ドリームキャストのメモリーカードのセーブ（.vms または .dci）です。所持金を変更できます。
+
+A save taken off the console unlocked. Items are shown by their number, and only those you own are listed.
+= 本体から復号して取り出したセーブです。アイテムは番号で表示され、持っているものだけが並びます。
+
+A save taken off the console unlocked. The level follows the experience and is only shown.
+= 本体から復号して取り出したセーブです。レベルは経験値で決まるため、表示のみです。
+
+A save taken off the console unlocked. You can change the Cole.
+= 本体から復号して取り出したセーブです。コールを変更できます。
+
+A decrypted profile1.dat. Weapons fill the slots from Weapon 1 with no gaps.
+= 復号済みの profile1.dat です。武器は武器1から順に、間を空けずに入ります。
+
+A Dreamcast memory card save (.vms or .dci). An item set to 0 leaves the bag, and any other item can be added.
+= ドリームキャストのメモリーカードのセーブ（.vms または .dci）です。0にしたアイテムは持ち物から消え、ほかのアイテムを追加できます。
+
+Game screen: the stars and the favorite mark of every minigame
+= ゲーム画面：各ミニゲームの星とお気に入り
+
+Game screen: XP, every character's unlock and attack upgrades, the unlocked stages, and the lives and continues of the run in progress
+= ゲーム画面：XP、各キャラクターの解放と攻撃強化、解放済みステージ、進行中のプレイの残機とコンティニュー
+
+Game screen: funds and the quantity of every item you own
+= ゲーム画面：資金と、持っている各アイテムの数
+
+Game screen: Cole, and each character's experience, stats and friendship
+= ゲーム画面：コールと、各キャラクターの経験値・能力値・友好度
+
+Game screen: Cole
+= ゲーム画面：コール
+
+Game screen: Cole, and each character's experience and stats
+= ゲーム画面：コールと、各キャラクターの経験値・能力値
+
+Game screen: health, max health and Whimsical Stars, and each weapon's type, level, energy and ammo
+= ゲーム画面：体力、最大体力、Whimsical Star と、各武器の種類・レベル・エネルギー・弾数
+
+Game screen: gold, every character's level, stats, magic and equipment, items, crew, the ship's cannons and accessories, and super moves
+= ゲーム画面：ゴールド、各キャラクターのレベル・能力値・魔法・装備、アイテム、乗組員、船の砲とアクセサリー、必殺技

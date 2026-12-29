@@ -76904,3 +76904,69 @@ Game screen: money and items
 
 Game screen: toilet paper and premium coins
 = 遊戲畫面：衛生紙和高級貨幣
+
+A save from an emulator or a dump of your own console.
+= 來自模擬器或從自己的主機匯出的存檔。
+
+Extra stage 1 unlocked
+= 額外關卡 1 已解鎖
+
+Extra stage 2 unlocked
+= 額外關卡 2 已解鎖
+
+99Vidas mode unlocked
+= 99Vidas 模式已解鎖
+
+Punch combo
+= 拳擊連招
+
+Kick combo
+= 踢擊連招
+
+Punch blitz
+= 拳擊突襲
+
+Kick blitz
+= 踢擊突襲
+
+A Dreamcast memory card save (.vms or .dci). You can change the money.
+= Dreamcast 記憶卡存檔（.vms 或 .dci）。可以更改金錢。
+
+A save taken off the console unlocked. Items are shown by their number, and only those you own are listed.
+= 從主機解密取出的存檔。物品按編號顯示，只列出已擁有的物品。
+
+A save taken off the console unlocked. The level follows the experience and is only shown.
+= 從主機解密取出的存檔。等級由經驗值決定，僅供顯示。
+
+A save taken off the console unlocked. You can change the Cole.
+= 從主機解密取出的存檔。可以更改柯爾。
+
+A decrypted profile1.dat. Weapons fill the slots from Weapon 1 with no gaps.
+= 已解密的 profile1.dat。武器從武器 1 開始依次填滿欄位，中間不留空。
+
+A Dreamcast memory card save (.vms or .dci). An item set to 0 leaves the bag, and any other item can be added.
+= Dreamcast 記憶卡存檔（.vms 或 .dci）。數量設為 0 的物品會從背包移除，也可以加入其他任何物品。
+
+Game screen: the stars and the favorite mark of every minigame
+= 遊戲畫面：每個小遊戲的星星和最愛標記
+
+Game screen: XP, every character's unlock and attack upgrades, the unlocked stages, and the lives and continues of the run in progress
+= 遊戲畫面：經驗值、每個角色的解鎖和攻擊升級、已解鎖的關卡，以及目前流程的命數和接關次數
+
+Game screen: funds and the quantity of every item you own
+= 遊戲畫面：資金和每種已擁有物品的數量
+
+Game screen: Cole, and each character's experience, stats and friendship
+= 遊戲畫面：柯爾，以及每個角色的經驗值、能力值和友好度
+
+Game screen: Cole
+= 遊戲畫面：柯爾
+
+Game screen: Cole, and each character's experience and stats
+= 遊戲畫面：柯爾，以及每個角色的經驗值和能力值
+
+Game screen: health, max health and Whimsical Stars, and each weapon's type, level, energy and ammo
+= 遊戲畫面：生命值、最大生命值和 Whimsical Star，以及每件武器的種類、等級、能量和彈藥
+
+Game screen: gold, every character's level, stats, magic and equipment, items, crew, the ship's cannons and accessories, and super moves
+= 遊戲畫面：金幣，每名角色的等級、能力值、魔法和裝備，物品、船員、飛船的火砲和配件，以及必殺技

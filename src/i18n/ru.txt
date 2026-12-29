@@ -76903,3 +76903,69 @@ Game screen: money and items
 
 Game screen: toilet paper and premium coins
 = Экран игры: туалетная бумага и премиум-монеты
+
+A save from an emulator or a dump of your own console.
+= Сохранение из эмулятора или снятое с вашей собственной консоли.
+
+Extra stage 1 unlocked
+= Дополнительный уровень 1 открыт
+
+Extra stage 2 unlocked
+= Дополнительный уровень 2 открыт
+
+99Vidas mode unlocked
+= Режим 99Vidas открыт
+
+Punch combo
+= Комбо кулаками
+
+Kick combo
+= Комбо ногами
+
+Punch blitz
+= Шквал кулаков
+
+Kick blitz
+= Шквал ударов ногами
+
+A Dreamcast memory card save (.vms or .dci). You can change the money.
+= Сохранение с карты памяти Dreamcast (.vms или .dci). Можно изменить деньги.
+
+A save taken off the console unlocked. Items are shown by their number, and only those you own are listed.
+= Сохранение, снятое с консоли без шифрования. Предметы показаны по номерам, и в списке только те, что у вас есть.
+
+A save taken off the console unlocked. The level follows the experience and is only shown.
+= Сохранение, снятое с консоли без шифрования. Уровень зависит от опыта и только показывается.
+
+A save taken off the console unlocked. You can change the Cole.
+= Сохранение, снятое с консоли без шифрования. Можно изменить число коулов.
+
+A decrypted profile1.dat. Weapons fill the slots from Weapon 1 with no gaps.
+= Расшифрованный profile1.dat. Оружие занимает ячейки начиная с первой, без пропусков.
+
+A Dreamcast memory card save (.vms or .dci). An item set to 0 leaves the bag, and any other item can be added.
+= Сохранение с карты памяти Dreamcast (.vms или .dci). Предмет с числом 0 исчезает из сумки, а любой другой можно добавить.
+
+Game screen: the stars and the favorite mark of every minigame
+= Экран игры: звёзды и отметка избранного для каждой мини-игры
+
+Game screen: XP, every character's unlock and attack upgrades, the unlocked stages, and the lives and continues of the run in progress
+= Экран игры: опыт, открытие и улучшения атак каждого персонажа, открытые уровни, а также жизни и продолжения текущего прохождения
+
+Game screen: funds and the quantity of every item you own
+= Экран игры: средства и количество каждого имеющегося предмета
+
+Game screen: Cole, and each character's experience, stats and friendship
+= Экран игры: коулы, а также опыт, характеристики и дружба каждого персонажа
+
+Game screen: Cole
+= Экран игры: коулы
+
+Game screen: Cole, and each character's experience and stats
+= Экран игры: коулы, а также опыт и характеристики каждого персонажа
+
+Game screen: health, max health and Whimsical Stars, and each weapon's type, level, energy and ammo
+= Экран игры: здоровье, максимум здоровья и Whimsical Stars, а также тип, уровень, энергия и боеприпасы каждого оружия
+
+Game screen: gold, every character's level, stats, magic and equipment, items, crew, the ship's cannons and accessories, and super moves
+= Экран игры: золото, уровень, характеристики, магия и снаряжение каждого персонажа, предметы, экипаж, пушки и аксессуары корабля и суперприёмы

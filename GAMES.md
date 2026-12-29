@@ -2315,6 +2315,16 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 
 | Game | Screen |
 |---|---|
+| Atelier Totori | *Cole*: Cole, and each character's experience, stats and friendship. |
+| Atelier Meruru | *Cole*: Cole, and each character's experience, stats and friendship. |
+| Atelier Rorona | *Cole*: Cole, and each character's experience and stats. |
+| Atelier Ayesha Plus | *Cole*: Cole, and each character's experience, stats and friendship. |
+| Atelier Escha & Logy Plus | *Cole*: Cole. |
+| A.O.T.: Wings of Freedom | *Resources*: funds and the quantity of every item you own. |
+| Battle Chasers: Nightwar | *Party*: gold. |
+| Cave Story 3D | *Player*: health, max health and Whimsical Stars, and each weapon's type, level, energy and ammo. Equipment and items are listed. |
+| 99Vidas | *Progress*: XP, every character's unlock and attack upgrades, the unlocked stages, and the lives and continues of the run in progress. |
+| 30-in-1 Game Collection: Vol. 2 | *Minigames*: the stars and the favorite mark of every minigame. |
 | Gravity Rush | *Kat* (`data0000.bin`): Precious Gems and the volumes. |
 
 </details>
@@ -2645,6 +2655,9 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Gauntlet Legends | *Hero* (`.vms`, `.dci`): strength, speed, armor, magic, health and gold, up to each hero's own limits. |
 | Marvel vs. Capcom 2 | *Shop*: level, experience, points, and every character, color and stage from the shop. Dreamcast saves (`.vms`, `.dci`) open too. |
 | Power Stone 2 | *Shop* (`.vms`, `.dci`): the money for the Item Shop. |
+| Skies of Arcadia | *Party*: gold, every character's level, stats, magic and equipment, items, crew, the ship's cannons and accessories, and super moves. |
+| Blue Stinger | *Player*: money. |
+| AirForce Delta | *Pilot*: money. |
 | Shenmue | *Ryo*: money, tokens, moves and capsule toys. |
 
 </details>

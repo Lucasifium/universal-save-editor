@@ -26,6 +26,21 @@
 - Hexen: saves of the first release open too.
 - The Legend of Kyrandia: Book One: the DOS game's own saves open too, with the inventory to edit.
 - Jagged Alliance 2: Unfinished Business saves open too.
+- New screen: Skies of Arcadia for the Dreamcast (gold, stats, magic, equipment, items, crew and the ship).
+- New screen: Blue Stinger for the Dreamcast (money).
+- New screen: AirForce Delta for the Dreamcast (money).
+- New screen: Atelier Totori for the PS Vita and PlayStation 4 (Cole, and each character's experience, stats and friendship).
+- New screen: Atelier Meruru for the PS Vita and PlayStation 4 (Cole, and each character's experience, stats and friendship).
+- New screen: Atelier Rorona for the PS Vita and PlayStation 4 (Cole, and each character's experience and stats).
+- New screen: Atelier Ayesha Plus for the PS Vita (Cole, and each character's experience, stats and friendship).
+- New screen: Atelier Escha & Logy Plus for the PS Vita (Cole).
+- New screen: A.O.T.: Wings of Freedom for the PS Vita (funds and items).
+- New screen: Battle Chasers: Nightwar for the Switch (gold).
+- New screen: Cave Story 3D for the 3DS (health, Whimsical Stars and weapons).
+- .hack: saves with more than 9,999,999 GP open too.
+- Resident Evil Code: Veronica X: the Dreamcast version's saves open too.
+- New screen: 99Vidas for the Switch (XP, characters and their upgrades, stages, lives and continues).
+- New screen: 30-in-1 Game Collection: Vol. 2 for the Switch (stars and favorites).
 - New screen: Mortal Kombat: Deadly Alliance for the PlayStation 2 (koins, Konquest missions done, wins and losses).
 - New screen: Tactics Ogre for the PlayStation (money, every unit's level and stats).
 - New screen: Super Mario Advance 4: Super Mario Bros. 3 for the Game Boy Advance (lives, coins and items).

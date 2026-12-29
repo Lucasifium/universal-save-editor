@@ -23,7 +23,7 @@ pub fn looks(d: &[u8]) -> bool {
     let u16s = |at: usize| u16::from_le_bytes([d[at], d[at + 1]]);
     (0..3).all(|c| {
         let o = c * STRIDE;
-        (1..=99).contains(&u16s(PARTY + o)) && u32::from_le_bytes(d[PARTY + o + 6..PARTY + o + 10].try_into().unwrap()) <= 9_999_999
+        (1..=99).contains(&u16s(PARTY + o)) && u32::from_le_bytes(d[PARTY + o + 6..PARTY + o + 10].try_into().unwrap()) <= 99_999_999
     })
 }
 

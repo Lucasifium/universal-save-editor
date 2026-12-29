@@ -274,6 +274,36 @@ pub const SKIES: Spec = Spec {
     ],
 };
 
+pub const SKIES_DC: Spec = Spec {
+    name: "Skies of Arcadia",
+    tab: "Party",
+    accent: (50, 120, 170),
+    kind: Some(crate::fmt::classics::SKIES_DC),
+    markers: &[],
+    subtitle: "A Dreamcast memory card save (.vms or .dci). An item set to 0 leaves the bag, and any other item can be added.",
+    tiles: &[],
+    sections: &[
+        Section { title: "Status", rows: &[("Gold", "/Status/Gold/Value"), ("Cupil's form", "/Status/Cupil's form/Value"), ("Chams given", "/Status/Chams given/Value"), ("Abirik Chams given", "/Status/Abirik Chams given/Value"), ("Battles won", "/Status/Battles won/Value"), ("Times fled", "/Status/Times fled/Value"), ("Enemies defeated", "/Status/Enemies defeated/Value"), ("Fish caught", "/Status/Fish caught/Value"), ("Value of fish caught", "/Status/Value of fish caught/Value")] },
+        Section { title: "Ship", rows: &[("Cannon 1", "/Ship/Cannon 1/Value"), ("Cannon 2", "/Ship/Cannon 2/Value"), ("Cannon 3", "/Ship/Cannon 3/Value"), ("Cannon 4", "/Ship/Cannon 4/Value"), ("Cannon 5", "/Ship/Cannon 5/Value"), ("Accessory 1", "/Ship/Accessory 1/Value"), ("Accessory 2", "/Ship/Accessory 2/Value"), ("Accessory 3", "/Ship/Accessory 3/Value")] },
+    ],
+    lists: &[],
+    tables: &[
+        Table { title: "Characters", path: "/Characters", name: &[], only: &[], names: &[], cols: &[("Vyse", "/Vyse"), ("Aika", "/Aika"), ("Fina", "/Fina"), ("Drachma", "/Drachma"), ("Enrique", "/Enrique"), ("Gilder", "/Gilder")] },
+        Table { title: "Super moves", path: "/Super moves", name: &[], only: &[], names: &[], cols: &[("Learned", "/Value")] },
+        Table { title: "Magic", path: "/Magic", name: &[], only: &[], names: &[], cols: &[("Vyse", "/Vyse"), ("Aika", "/Aika"), ("Fina", "/Fina"), ("Drachma", "/Drachma"), ("Enrique", "/Enrique"), ("Gilder", "/Gilder")] },
+        Table { title: "Equipment", path: "/Equipment", name: &[], only: &[], names: &[], cols: &[("Vyse", "/Vyse"), ("Aika", "/Aika"), ("Fina", "/Fina"), ("Drachma", "/Drachma"), ("Enrique", "/Enrique"), ("Gilder", "/Gilder")] },
+        Table { title: "Crew", path: "/Crew", name: &[], only: &[], names: &[], cols: &[("Recruited", "/Value")] },
+        Table { title: "Weapons", path: "/Weapons", name: &[], only: &[], names: &[], cols: &[("Carried", "/Value")] },
+        Table { title: "Armor", path: "/Armor", name: &[], only: &[], names: &[], cols: &[("Carried", "/Value")] },
+        Table { title: "Accessories", path: "/Accessories", name: &[], only: &[], names: &[], cols: &[("Carried", "/Value")] },
+        Table { title: "Items", path: "/Items", name: &[], only: &[], names: &[], cols: &[("Carried", "/Value")] },
+        Table { title: "Key items", path: "/Key items", name: &[], only: &[], names: &[], cols: &[("Carried", "/Value")] },
+        Table { title: "Ship items", path: "/Ship items", name: &[], only: &[], names: &[], cols: &[("Carried", "/Value")] },
+        Table { title: "Ship weapons", path: "/Ship weapons", name: &[], only: &[], names: &[], cols: &[("Carried", "/Value")] },
+        Table { title: "Ship accessories", path: "/Ship accessories", name: &[], only: &[], names: &[], cols: &[("Carried", "/Value")] },
+    ],
+};
+
 pub const RE0: Spec = Spec {
     name: "Resident Evil Zero",
     tab: "Inventory",

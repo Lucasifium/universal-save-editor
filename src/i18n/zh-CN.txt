@@ -76903,3 +76903,69 @@ Game screen: money and items
 
 Game screen: toilet paper and premium coins
 = 游戏界面：卫生纸和高级货币
+
+A save from an emulator or a dump of your own console.
+= 来自模拟器或从自己的主机导出的存档。
+
+Extra stage 1 unlocked
+= 额外关卡 1 已解锁
+
+Extra stage 2 unlocked
+= 额外关卡 2 已解锁
+
+99Vidas mode unlocked
+= 99Vidas 模式已解锁
+
+Punch combo
+= 拳击连招
+
+Kick combo
+= 踢击连招
+
+Punch blitz
+= 拳击突袭
+
+Kick blitz
+= 踢击突袭
+
+A Dreamcast memory card save (.vms or .dci). You can change the money.
+= Dreamcast 记忆卡存档（.vms 或 .dci）。可以更改金钱。
+
+A save taken off the console unlocked. Items are shown by their number, and only those you own are listed.
+= 从主机解密取出的存档。物品按编号显示，只列出已拥有的物品。
+
+A save taken off the console unlocked. The level follows the experience and is only shown.
+= 从主机解密取出的存档。等级由经验值决定，仅供显示。
+
+A save taken off the console unlocked. You can change the Cole.
+= 从主机解密取出的存档。可以更改柯尔。
+
+A decrypted profile1.dat. Weapons fill the slots from Weapon 1 with no gaps.
+= 已解密的 profile1.dat。武器从武器 1 开始依次填满栏位，中间不留空。
+
+A Dreamcast memory card save (.vms or .dci). An item set to 0 leaves the bag, and any other item can be added.
+= Dreamcast 记忆卡存档（.vms 或 .dci）。数量设为 0 的物品会从背包移除，也可以添加其他任何物品。
+
+Game screen: the stars and the favorite mark of every minigame
+= 游戏界面：每个小游戏的星星和收藏标记
+
+Game screen: XP, every character's unlock and attack upgrades, the unlocked stages, and the lives and continues of the run in progress
+= 游戏界面：经验值、每个角色的解锁和攻击升级、已解锁的关卡，以及当前流程的命数和续关次数
+
+Game screen: funds and the quantity of every item you own
+= 游戏界面：资金和每种已拥有物品的数量
+
+Game screen: Cole, and each character's experience, stats and friendship
+= 游戏界面：柯尔，以及每个角色的经验值、属性和友好度
+
+Game screen: Cole
+= 游戏界面：柯尔
+
+Game screen: Cole, and each character's experience and stats
+= 游戏界面：柯尔，以及每个角色的经验值和属性
+
+Game screen: health, max health and Whimsical Stars, and each weapon's type, level, energy and ammo
+= 游戏界面：生命值、最大生命值和 Whimsical Star，以及每件武器的种类、等级、能量和弹药
+
+Game screen: gold, every character's level, stats, magic and equipment, items, crew, the ship's cannons and accessories, and super moves
+= 游戏界面：金币，每名角色的等级、属性、魔法和装备，物品、船员、飞船的火炮和配件，以及必杀技

@@ -192,6 +192,7 @@ pub static SPECS: &[Spec] = &[
     SONIC3,
     KIRBY,
     SKIES,
+    SKIES_DC,
     RE0,
     BRAWL,
     PARTY1,
