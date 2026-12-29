@@ -108,7 +108,9 @@ fn containers(d: &[u8]) -> Vec<(&str, usize)> {
         let Some(name) = text_before(d, p).and_then(|t| class(t, RESOURCE)) else { continue };
         // The name of the object, a number, the size of the rest, no properties, a number.
         let Some((_, rest)) = text(d, p + CONTAINER.len()) else { continue };
-        let Some(("None", end)) = text(d, rest + 8) else { continue };
+        // The newer engine writes one more byte, a zero, ahead of the properties.
+        let skip = if matches!(text(d, rest + 8), Some(("None", _))) { 8 } else { 9 };
+        let Some(("None", end)) = text(d, rest + skip) else { continue };
         let [stored, held] = [end + 4, end + 16];
         // Energy is counted by the base itself.
         if name == "EnergyDumy" || [stored, held].iter().any(|n| d.get(*n..n + 8) != Some(NUMBER)) {
@@ -191,10 +193,15 @@ mod tests {
     }
 
     fn sample() -> Vec<u8> {
+        made(&[])
+    }
+
+    /// `more`: what comes ahead of a container's properties besides the size.
+    fn made(more: &[u8]) -> Vec<u8> {
         let number = |v: i32| [NUMBER, &v.to_le_bytes()].concat();
         let container = |id: &str, v: i32| {
             let path = name(&format!("/Game/Resources/{RESOURCE}{id}.{RESOURCE}{id}_C"));
-            [path, vec![0; 4], CONTAINER.to_vec(), name("P9ResourceContainer_1"), vec![0; 4], 37u32.to_le_bytes().to_vec(), name("None"), vec![0; 4], number(v), number(2)].concat()
+            [path, vec![0; 4], CONTAINER.to_vec(), name("P9ResourceContainer_1"), vec![0; 4], 37u32.to_le_bytes().to_vec(), more.to_vec(), name("None"), vec![0; 4], number(v), number(2)].concat()
         };
         let stack = |id: &str, v: i32| {
             let count = [name("Count"), name("IntProperty"), 4u64.to_le_bytes().to_vec(), vec![0], v.to_le_bytes().to_vec()].concat();
@@ -239,6 +246,11 @@ mod tests {
         t.set("/Items/Radiation filter", json!(12)).unwrap();
         let back = parse(&t.to_bytes().unwrap()).unwrap();
         assert_eq!(*back.view, json!({"Resources": {"Enriched metals": 400}, "Items": {"Radiation filter": 12}}));
+    }
+
+    #[test]
+    fn saves_of_the_newer_engine_are_read() {
+        assert_eq!(parse(&made(&[0])).unwrap().view["Resources"]["Enriched metals"], 113);
     }
 
     #[test]

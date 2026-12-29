@@ -411,7 +411,8 @@ fn traits(a: &Archive, me: &Object) -> Option<Vec<(String, usize, i64)>> {
 fn remnant(d: &[u8], at: usize) -> Option<TreeDoc> {
     let mut b = Builder::new(d);
     whole(d, at, |outer, objects| {
-        let fragments = outer.rows(get(&objects.first()?.props, "AccountCurrencies", "ArrayProperty")?).unwrap_or_default();
+        // A profile that has not earned any yet has no list of them.
+        let fragments = get(&objects.first()?.props, "AccountCurrencies", "ArrayProperty").and_then(|p| outer.rows(p)).unwrap_or_default();
         let fragments = fragments.iter().find(|r| outer.class(r, "CurrencyType").is_some_and(|(_, c)| short(c) == "Resource_Special_GlowingFragment")).and_then(|r| outer.int(r, "Quantity"));
         let all = characters(objects);
         let mut used = Map::new();
@@ -698,6 +699,16 @@ mod tests {
         let again = parse(&doc.to_bytes().unwrap()).unwrap();
         assert_eq!(again.view.pointer("/Characters/1 Ex Cultist/Trait rank").unwrap(), 3);
         assert_eq!(again.view.pointer("/Characters/2 Ex Cultist/Trait rank").unwrap(), 14);
+    }
+
+    #[test]
+    fn a_new_remnant_profile_has_no_currency_list() {
+        let mut m = Made::default();
+        m.add(0, vec![], vec![]);
+        let props = person(&mut m, [1, 2]);
+        m.add(1, vec![props], vec![]);
+        let d = file(REMNANT_CLASS, m, &["Profile", "One"]);
+        assert_eq!(parse(&d).unwrap().view.pointer("/Traits/Bark Skin"), Some(&2.into()));
     }
 
     #[test]

@@ -24229,8 +24229,8 @@ savegameN.sav in the Steam remote folder. The save has no checksum; close the ga
 sr3save_NN.sr3s_pc. Cash is kept in cents.
 = sr3save_NN.sr3s_pc. O dinheiro é guardado em centavos.
 
-sr4save_N.sr4s_pc. Cash is kept in cents.
-= sr4save_N.sr4s_pc. O dinheiro é guardado em centavos.
+sr4save_N.sr4s_pc / sr3save_NN.sr3s_pc. Cash is kept in cents.
+= sr4save_N.sr4s_pc / sr3save_NN.sr3s_pc. O dinheiro é guardado em centavos.
 
 thp_player_profile_adf in your Saves folder (each slot folder keeps its own copy). Close the game first; skill points already spent are stored per skill tree and are not shown.
 = thp_player_profile_adf na sua pasta Saves (cada pasta de slot guarda sua própria cópia). Feche o jogo primeiro; os pontos de habilidade já gastos são guardados por árvore de habilidades e não são exibidos.
@@ -29240,9 +29240,6 @@ yes
 
 (actuated)
 = (acionado)
-
-#
-= Nº
 
 (open)
 = (aberto)
@@ -38760,8 +38757,8 @@ the file is being saved
 <slot>.dat (and .hh)
 = <slot>.dat (e .hh)
 
-<world>.wld (Terraria 1.4 or later)
-= <world>.wld (Terraria 1.4 ou posterior)
+<world>.wld (Terraria 1.3.5 or later)
+= <world>.wld (Terraria 1.3.5 ou posterior)
 
 <world>_0x….nhd (one per saved town)
 = <world>_0x….nhd (um por cidade salva)
@@ -70369,3 +70366,207 @@ Game screen: gold, debt, prestige, stock and staff experience
 
 Game screen: Copper, Genuine Qi and Accolades
 = Tela do jogo: cobre, Qi genuíno e honrarias
+
+Save1.sav to Save3.sav and AutoSave.sav from the game's SaveGames folder. Gold, health, courage, level and experience. Close the game first.
+= Save1.sav a Save3.sav e AutoSave.sav da pasta SaveGames do jogo. Ouro, saúde, coragem, nível e experiência. Feche o jogo primeiro.
+
+Max courage
+= Coragem máxima
+
+Auto04.sav and the other slots from the DXMTS\Saved\SaveGames folder. Money, points and item counts. Close the game first.
+= Auto04.sav e os outros slots da pasta DXMTS\Saved\SaveGames. Dinheiro, pontos e quantidades de itens. Feche o jogo primeiro.
+
+Element release points
+= Pontos de liberação elemental
+
+Mercenary rank points
+= Pontos de patente de mercenário
+
+Healing items
+= Itens de cura
+
+Camp items
+= Itens de acampamento
+
+NorGame.sav from the game's SaveGames folder. Currency and slime tokens. Close the game first.
+= NorGame.sav da pasta SaveGames do jogo. Moeda e fichas de slime. Feche o jogo primeiro.
+
+Currency earned
+= Moeda ganha
+
+Currency spent
+= Moeda gasta
+
+Slime tokens
+= Fichas de slime
+
+savefileA, savefileB and savefileC from the game's Saves folder. Items carried and run statistics. Close the game first.
+= savefileA, savefileB e savefileC da pasta Saves do jogo. Itens carregados e estatísticas da partida. Feche o jogo primeiro.
+
+The .json.gz files in the ktsav folders of the game's saves folder. Health and ammunition. Close the game first.
+= Os arquivos .json.gz das pastas ktsav, dentro da pasta saves do jogo. Saúde e munição. Feche o jogo primeiro.
+
+Ammo type 2
+= Munição tipo 2
+
+Ammo type 3
+= Munição tipo 3
+
+Ammo type 4
+= Munição tipo 4
+
+Ammo type 5
+= Munição tipo 5
+
+Ammo type 6
+= Munição tipo 6
+
+The .tres save named after your character. Skill ranks. Close the game first.
+= O save .tres com o nome do seu personagem. Níveis de habilidade. Feche o jogo primeiro.
+
+Db.xml from the Daedalic Entertainment GmbH\Skyhill\Savegames folder. Health, food, level and skill points. Close the game first.
+= Db.xml da pasta Daedalic Entertainment GmbH\Skyhill\Savegames. Saúde, comida, nível e pontos de habilidade. Feche o jogo primeiro.
+
+Max food
+= Comida máxima
+
+savegame1.save and the other slots from the game's save folder. Money and the levels of the active party. Close the game first.
+= savegame1.save e os outros slots da pasta de saves do jogo. Dinheiro e níveis do grupo ativo. Feche o jogo primeiro.
+
+Active party
+= Grupo ativo
+
+Class level
+= Nível de classe
+
+Slot1_m0.sav and its neighbours from the slot folders in the game's SaveGames folder. Gold. Close the game first.
+= Slot1_m0.sav e os arquivos vizinhos, nas pastas de slot da pasta SaveGames do jogo. Ouro. Feche o jogo primeiro.
+
+release_state.txt and the other state files from the game's dialogic saves folder. Health and coins. Close the game first.
+= release_state.txt e os outros slots da pasta dialogic saves do jogo. Saúde e moedas. Feche o jogo primeiro.
+
+Coins (chapter 2)
+= Moedas (capítulo 2)
+
+progressdata.json from the game's save folder. Levels finished, stars and plush toys. Close the game first.
+= progressdata.json da pasta de saves do jogo. Níveis concluídos, estrelas e pelúcias. Feche o jogo primeiro.
+
+Plush toys
+= Pelúcias
+
+Slot1.es3 from the game's save folder. Money. Close the game first.
+= Slot1.es3 da pasta de saves do jogo. Dinheiro. Feche o jogo primeiro.
+
+yg0.save and the other slots from the game's save folder. Cookies, fish and the cats' health. Close the game first.
+= yg0.save e os outros slots da pasta de saves do jogo. Biscoitos, peixes e saúde dos gatos. Feche o jogo primeiro.
+
+Health (cat 1)
+= Saúde (gato 1)
+
+Health (cat 2)
+= Saúde (gato 2)
+
+saveData.sav from the game's save folder. Driver level and experience. Close the game first.
+= saveData.sav da pasta de saves do jogo. Nível e experiência do motorista. Feche o jogo primeiro.
+
+roster.xml from the game's save folder. The experience of every trooper. Close the game first.
+= roster.xml da pasta de saves do jogo. A experiência de cada soldado. Feche o jogo primeiro.
+
+SG_SaveSlotData_Slot1.sav and the other slots from the game's SaveGames folder. Each level's progress and deaths. Close the game first.
+= SG_SaveSlotData_Slot1.sav e os outros slots da pasta SaveGames do jogo. Progresso e mortes de cada nível. Feche o jogo primeiro.
+
+Bandage
+= Bandagem
+
+Game screen: health and coins
+= Tela do jogo: saúde e moedas
+
+Game screen: driver level and experience
+= Tela do jogo: nível e experiência do motorista
+
+Game screen: gold, health, courage, level and experience
+= Tela do jogo: ouro, saúde, coragem, nível e experiência
+
+Game screen: money, element release points, mercenary rank points and item counts
+= Tela do jogo: dinheiro, pontos de liberação elemental, pontos de patente de mercenário e quantidades de itens
+
+Game screen: the experience and missions won of every trooper
+= Tela do jogo: a experiência e as missões vencidas de cada soldado
+
+Game screen: health and ammunition
+= Tela do jogo: saúde e munição
+
+Game screen: currency earned and spent, and slime tokens
+= Tela do jogo: moeda ganha e gasta e fichas de slime
+
+Game screen: money and the levels of the active party
+= Tela do jogo: dinheiro e níveis do grupo ativo
+
+Game screen: health, food, level, experience and skill points
+= Tela do jogo: saúde, comida, nível, experiência e pontos de habilidade
+
+Game screen: each level's completion, bandage and deaths
+= Tela do jogo: a conclusão, a bandagem e as mortes de cada nível
+
+Game screen: skill ranks
+= Tela do jogo: níveis de habilidade
+
+Game screen: the items you carry, loaded ammo and run statistics
+= Tela do jogo: os itens carregados, a munição carregada e as estatísticas
+
+Game screen: levels completed, last level and plush toys
+= Tela do jogo: níveis concluídos, último nível e pelúcias
+
+Game screen: cookies, fish and the cats' health
+= Tela do jogo: biscoitos, peixes e saúde dos gatos
+
+The .cha character files in %APPDATA%\Secrets of Grindea\Characters. Close the game first.
+= Os arquivos de personagem .cha em %APPDATA%\Secrets of Grindea\Characters. Feche o jogo primeiro.
+
+Silver skill points
+= Pontos de habilidade de prata
+
+Gold skill points
+= Pontos de habilidade de ouro
+
+Game screen: money, level, skill points and item counts
+= Tela do jogo: dinheiro, nível, pontos de habilidade e quantidades de itens
+
+Cultivator
+= Cultivador
+
+The Avatar files from the game's save folder. Close the game first.
+= Os arquivos Avatar da pasta de saves do jogo. Feche o jogo primeiro.
+
+Spirit stones
+= Pedras espirituais
+
+Aptitude
+= Aptidão
+
+Comprehension
+= Compreensão
+
+Divine sense
+= Sentido divino
+
+State of mind
+= Estado de espírito
+
+Dao points
+= Pontos de Dao
+
+Lifespan
+= Tempo de vida
+
+Game screen: spirit stones, experience, HP, aptitude, comprehension and age
+= Tela do jogo: pedras espirituais, experiência, PV, aptidão, compreensão e idade
+
+GameProgress0.brp, one for each save slot. Close the game first.
+= GameProgress0.brp, um para cada slot. Feche o jogo primeiro.
+
+Locks
+= Bloqueios
+
+Game screen: reputation in each area, unlocked characters and locked abilities
+= Tela do jogo: reputação em cada área, personagens desbloqueados e habilidades bloqueadas

@@ -257,6 +257,7 @@ pub mod rainworld;
 pub mod madden;
 pub mod madmax;
 pub mod bugfables;
+pub mod console_wrap;
 pub mod cookieclicker;
 pub mod avowed;
 pub mod constance;
@@ -527,6 +528,7 @@ pub mod ff7_tables;
 pub mod ff7r;
 mod ff7r_items;
 pub mod ff9;
+pub mod ff9_memoria;
 pub mod ff9_tables;
 pub mod sgd;
 pub mod dl1;
@@ -603,6 +605,8 @@ pub mod vagrant_story;
 pub mod lunar_sss;
 pub mod bof3;
 pub mod okami;
+pub mod brc;
+pub mod grindea;
 pub mod legend_of_legaia;
 pub mod legend_of_dragoon;
 pub mod gow_ps2;
@@ -1441,6 +1445,16 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if okami::looks_like(d) {
         if let Ok(t) = okami::parse(d) {
+            return Some(t);
+        }
+    }
+    if brc::looks_like(d) {
+        if let Ok(t) = brc::parse(d) {
+            return Some(t);
+        }
+    }
+    if grindea::looks_like(d) {
+        if let Ok(t) = grindea::parse(d) {
             return Some(t);
         }
     }
@@ -3175,6 +3189,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if ff9::looks_ps(d) {
         if let Ok(t) = ff9::parse_ps(d) {
+            return Some(t);
+        }
+    }
+    if ff9_memoria::looks(d) {
+        if let Ok(t) = ff9_memoria::parse(d) {
             return Some(t);
         }
     }

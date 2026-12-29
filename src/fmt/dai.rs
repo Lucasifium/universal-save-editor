@@ -327,6 +327,12 @@ fn walk(d: &[u8]) -> Result<Walk, String> {
     }
     q.p = manager_end;
     let caches_end = q.frame(24)?;
+    // Saves from an older version of the game keep the party another way: leave it out then.
+    let members = party(d, &mut q, caches_end).unwrap_or_default();
+    Ok(Walk { numbers, stacks, members, room })
+}
+
+fn party(d: &[u8], q: &mut Bits, end: usize) -> Result<Vec<Member>, String> {
     let mut members = vec![];
     for _ in 0..q.u(16)? {
         let id = q.u(32)? as u32;
@@ -335,10 +341,10 @@ fn walk(d: &[u8]) -> Result<Walk, String> {
         q.skip(len.saturating_mul(8))?;
         members.push(member(d, id, start, q.p));
     }
-    if q.p != caches_end {
+    if q.p != end {
         return Err("the party isn't the length it says".into());
     }
-    Ok(Walk { numbers, stacks, members, room })
+    Ok(members)
 }
 
 /// Reads one item's record up to its count: its version, and the stack when it is one.
@@ -622,6 +628,15 @@ pub(crate) mod tests {
         }
     }
 
+    /// The inventory stays editable when only the party can't be read.
+    #[test]
+    fn an_older_party_layout_is_left_out() {
+        let d = synthetic_with(true);
+        let doc = parse(&d).unwrap();
+        assert!(doc.view.pointer(&format!("/{PARTY}")).is_none());
+        assert!(doc.view.pointer("/Inventory").is_some() || doc.view.to_string().contains("Iron"));
+    }
+
     fn id_of(name: &str) -> u32 {
         item_kinds().iter().find(|k| k.name == name).unwrap().id
     }
@@ -657,6 +672,11 @@ pub(crate) mod tests {
     }
 
     pub(crate) fn synthetic() -> Vec<u8> {
+        synthetic_with(false)
+    }
+
+    /// `old_party`: the party section as an older version of the game wrote it.
+    fn synthetic_with(old_party: bool) -> Vec<u8> {
         let mut w = W::default();
         w.u(64, SAVE_MAGIC);
         w.u(1 + 64, 0);
@@ -727,6 +747,9 @@ pub(crate) mod tests {
                         caches.u(32, id);
                         caches.u(32, blob.len() as u64);
                         blob.iter().for_each(|b| caches.u(8, u64::from(*b)));
+                    }
+                    if old_party {
+                        caches = W(vec![true; 90]);
                     }
                     part.framed(24, caches);
                 }

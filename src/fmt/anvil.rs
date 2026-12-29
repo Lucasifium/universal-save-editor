@@ -2,7 +2,8 @@
 //!
 //! ```text
 //! wrapper   Ubisoft Connect header (u32 0x224 / 0x204 / 0x24, u32 0, …), a crack "CDX" header,
-//!           0x208 zero bytes, or nothing (Brotherhood's own .SAV files)
+//!           0x208 zero bytes, or nothing (Brotherhood's own .SAV files, and saves of the later
+//!           games kept outside Ubisoft Connect)
 //! body      XORed from the body start to the end of the file: byte i ^= K[(fileLength - i) % len K]
 //!           K is MD5 of the account id (Unity and later), a fixed key (Liberation HD, Black Flag,
 //!           Rogue), the account name (Revelations) or nothing (Brotherhood). The key is found from
@@ -276,10 +277,8 @@ fn body_offset(d: &[u8]) -> Option<usize> {
     if d.len() > 0x220 && d[..0x208].iter().all(|&b| b == 0) {
         return Some(0x208);
     }
-    if first == 0x16 && d.get(4..8)? == MAGIC {
-        return Some(0);
-    }
-    None
+    // No wrapper: the first block has to check out, scrambled or not.
+    solve(d, 0).map(|_| 0)
 }
 
 /// Offset of the first container inside the body, by body version.
@@ -640,11 +639,13 @@ struct Save {
     cdx: bool,
 }
 
-fn identify(version: u32, cver: u16, key: &[u8]) -> Option<Ac> {
+fn identify(version: u32, cver: u16, key: &[u8], off: usize) -> Option<Ac> {
     Some(match version {
         0x16 if key.is_empty() => Ac::Brotherhood,
         0x16 => Ac::Revelations,
         0x21 if key == KEY_BLACK_FLAG => Ac::LiberationHd,
+        // Outside Ubisoft Connect it isn't scrambled either.
+        0x21 if key.is_empty() && off == 0 => Ac::LiberationHd,
         0x21 => Ac::Ac3r,
         0x23 => Ac::BlackFlag,
         0x24 => Ac::Rogue,
@@ -668,7 +669,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     let first = first_container(version)?;
     let conts = containers(&body, first)?;
     let cver = u16::from_le_bytes([body[first + 8], body[first + 9]]);
-    let game = identify(version, cver, &key)?;
+    let game = identify(version, cver, &key, off)?;
     let cdx = d.starts_with(b"CDX\0") && u32_at(d, 8) == Some(body.len() as u32);
 
     let mut leaves_out: Vec<Leaf> = vec![];
@@ -1158,6 +1159,31 @@ mod tests {
             .collect();
         assert_eq!(moneys, [5_000_000, 5_000_000, 55]);
         assert_eq!(s.windows(4).filter(|w| *w == 0xDEAD_BEEFu32.to_le_bytes()).count(), 2);
+    }
+
+    #[test]
+    fn a_save_without_a_wrapper_opens() {
+        let wrapped = black_flag();
+        for key in [&KEY_BLACK_FLAG[..], b"another account!"] {
+            let mut body = wrapped[0x208..].to_vec();
+            xor(&mut body, 0x208, wrapped.len(), &KEY_BLACK_FLAG);
+            let n = body.len();
+            xor(&mut body, 0, n, key);
+            assert!(looks(&body));
+            let mut doc = parse(&body).expect("parsed");
+            assert_eq!(doc.kind_name, KIND_BLACK_FLAG);
+            assert_eq!(doc.to_bytes().unwrap(), body);
+            doc.set("/Money/Money", Value::from(5_000_000)).unwrap();
+            let back = parse(&doc.to_bytes().unwrap()).expect("edited save opens");
+            assert_eq!(back.view, doc.view);
+        }
+        // Liberation HD isn't scrambled there.
+        let mut body = wrapped[0x208..].to_vec();
+        xor(&mut body, 0x208, wrapped.len(), &KEY_BLACK_FLAG);
+        body[0] = 0x21;
+        // Its blocks start at the same place as Black Flag's.
+        assert_eq!(parse(&body).expect("parsed").kind_name, KIND_LIBERATION);
+        assert!(!looks(&[0xAC; 4096]) && !looks(&wrapped[1..]));
     }
 
     fn back_save(d: &[u8]) -> Save {
