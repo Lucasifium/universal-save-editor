@@ -70250,3 +70250,42 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 
 {0}: bonuses
 = {0}: bonuslar
+
+ach.sav in the game's Local Store folder. The achievements you have, as ticks. Close the game first.
+= Oyunun Local Store klasöründeki ach.sav. Sahip olduğunuz başarımlar, işaret kutuları olarak. Önce oyunu kapatın.
+
+Bios
+= Biyografiler
+
+bios.sav in the game's Local Store folder. The bios you have, as ticks. Close the game first.
+= Oyunun Local Store klasöründeki bios.sav. Sahip olduğunuz biyografiler, işaret kutuları olarak. Önce oyunu kapatın.
+
+save<number>.pak.gz of the 2023 release. Health, ammo and everything carried. Close the game first.
+= 2023 sürümünün save<number>.pak.gz dosyası. Can, cephane ve taşınan her şey. Önce oyunu kapatın.
+
+Save.ini of the first Risk of Rain. The records kept across runs. Close the game first.
+= İlk Risk of Rain'in Save.ini dosyası. Oyunlar arasında saklanan rekorlar. Önce oyunu kapatın.
+
+Longest run
+= En uzun oyun
+
+slot<n>.data of the older Steam version. Stars, upgrades and the stars on each level. Close the game first.
+= Eski Steam sürümünün slot<n>.data dosyası. Yıldızlar, geliştirmeler ve her bölümdeki yıldızlar. Önce oyunu kapatın.
+
+Stars spent
+= Harcanan yıldız
+
+Rain of fire
+= Ateş yağmuru
+
+Game screen: the party's levels and stats, items and equipment, and the game's variables and switches
+= Oyun ekranı: ekibin seviyeleri ve istatistikleri, eşyalar ve ekipman, oyunun değişkenleri ve anahtarları
+
+Game screen: health, ammo, weapons and everything carried
+= Oyun ekranı: can, cephane, silahlar ve taşınan her şey
+
+Game screen: the records kept across runs
+= Oyun ekranı: oyunlar arasında saklanan rekorlar
+
+Game screen: the achievements and bios you have, as ticks
+= Oyun ekranı: sahip olduğunuz başarımlar ve biyografiler, işaret kutuları olarak

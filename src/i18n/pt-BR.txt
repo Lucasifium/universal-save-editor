@@ -70252,3 +70252,42 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 
 {0}: bonuses
 = {0}: bônus
+
+ach.sav in the game's Local Store folder. The achievements you have, as ticks. Close the game first.
+= ach.sav na pasta Local Store do jogo. As conquistas que você tem, como caixas de marcação. Feche o jogo antes.
+
+Bios
+= Biografias
+
+bios.sav in the game's Local Store folder. The bios you have, as ticks. Close the game first.
+= bios.sav na pasta Local Store do jogo. As biografias que você tem, como caixas de marcação. Feche o jogo antes.
+
+save<number>.pak.gz of the 2023 release. Health, ammo and everything carried. Close the game first.
+= save<number>.pak.gz da edição de 2023. Vida, munição e tudo o que você carrega. Feche o jogo antes.
+
+Save.ini of the first Risk of Rain. The records kept across runs. Close the game first.
+= Save.ini do primeiro Risk of Rain. Os recordes mantidos entre partidas. Feche o jogo antes.
+
+Longest run
+= Partida mais longa
+
+slot<n>.data of the older Steam version. Stars, upgrades and the stars on each level. Close the game first.
+= slot<n>.data da versão antiga da Steam. Estrelas, melhorias e as estrelas de cada fase. Feche o jogo antes.
+
+Stars spent
+= Estrelas gastas
+
+Rain of fire
+= Chuva de fogo
+
+Game screen: the party's levels and stats, items and equipment, and the game's variables and switches
+= Tela do jogo: níveis e atributos do grupo, itens e equipamento, e as variáveis e interruptores do jogo
+
+Game screen: health, ammo, weapons and everything carried
+= Tela do jogo: vida, munição, armas e tudo o que você carrega
+
+Game screen: the records kept across runs
+= Tela do jogo: os recordes mantidos entre partidas
+
+Game screen: the achievements and bios you have, as ticks
+= Tela do jogo: suas conquistas e biografias, como caixas de marcação

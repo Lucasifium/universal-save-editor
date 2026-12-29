@@ -25,7 +25,8 @@ impl PartialEq for Form {
 
 impl Eq for Form {}
 
-pub static FORMS: [Form; 3] = [
+pub static FORMS: [Form; 4] = [
+    Form { name: "Counted texts (The Henry Stickmin Collection)", read: super::stickmin::read, write: super::stickmin::write },
     Form { name: "Counted text pairs (World of Goo)", read: goo_read, write: goo_write },
     Form { name: "Base64 names and values (Garfield Kart)", read: kart_read, write: kart_write },
     Form { name: "SimpleJSON data", read: simple_read, write: simple_write },

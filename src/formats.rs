@@ -122,6 +122,8 @@ pub enum Layer {
     Utf16 { big_endian: bool, bom: bool },
     /// Text in an older code page (its name, such as `Shift_JIS`).
     CodePage(&'static str),
+    /// Quake II (2023): the player's file inside the save's `.pak` archive.
+    QuakePak { archive: Arc<Vec<u8>> },
     /// gzip stream (magic 1F 8B).
     Gzip,
     /// Raw zlib stream.
@@ -557,6 +559,7 @@ impl Layer {
             Layer::Utf16 { big_endian, bom } => {
                 format!("UTF-16 {}{}", if *big_endian { "BE" } else { "LE" }, if *bom { "" } else { " (no BOM)" })
             }
+            Layer::QuakePak { .. } => "Quake II save archive (game.ssv)".into(),
             Layer::Gzip => "gzip".into(),
             Layer::PaddedGzip(_) => "gzip, filled up with zeros".into(),
             Layer::Goat3 => "Goat Simulator 3 encryption and zlib".into(),
@@ -1476,6 +1479,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
     Ok(match layer {
         Layer::RenpyZip { archive, .. } => rezip(archive, "log", &data, true)?,
         Layer::ZipEntry { archive, name } => zip_entry_close(archive, name, &data)?,
+        Layer::QuakePak { archive } => fmt::quake_pak::close(archive, &data)?,
         Layer::PdxSav { original, zip_at } => pdx_sav_wrap(original, *zip_at, &data)?,
         Layer::RenpyPersistent { signed } => {
             let mut out = compress(ZlibEncoder::new(Vec::new(), Compression::new(3)), &data)?.finish().map_err(io)?;
@@ -2746,6 +2750,13 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     }
     if let Some(v) = fmt::bloons::open(data) {
         return Some((Layer::Bloons, v));
+    }
+    if let Some(v) = fmt::quake_pak::open(data) {
+        return Some((Layer::QuakePak { archive: Arc::new(data.to_vec()) }, v));
+    }
+    // The Henry Stickmin Collection: raw deflate, which nothing marks, around a row of texts.
+    if let Some(v) = fmt::zlib::inflate_up_to(data, 1 << 20).filter(|v| fmt::stickmin::read(v).is_some()) {
+        return Some((Layer::Deflate, v));
     }
     if data.starts_with(&[0x1F, 0x8B]) {
         if let Ok(v) = gunzip(data) {

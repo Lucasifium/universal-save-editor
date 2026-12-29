@@ -25,6 +25,7 @@ Golden Axe Warrior	sample	public fixtures from the game-tools-collection reposit
 Gran Turismo 2	sample	public saves from the GameFAQs archive on the Internet Archive
 Harvest Moon: Back to Nature	sample	public saves from the GameFAQs archive on the Internet Archive
 James Bond 007: Agent Under Fire	sample	public saves from the GameFAQs archive on the Internet Archive
+Kingdom Rush (slot.data)	sample	public save from 3dmgame.com
 Konami Krazy Racers	sample	public saves from the GameFAQs archive on the Internet Archive
 Legend of Legaia	sample	public saves from the GameFAQs archive on the Internet Archive
 Legend of Mana (PlayStation)	sample	public saves from the GameFAQs archive on the Internet Archive
@@ -44,11 +45,13 @@ One Piece: Pirate Warriors 4	sample	public save from a save-sharing site
 Phantasy Star	sample	public fixtures from the game-tools-collection repository
 Pokémon Snap	sample	public fixtures from the game-tools-collection repository
 Pokémon Trading Card Game	sample	public fixtures from the game-tools-collection repository
+Quake II (2023)	sample	public saves from a public GitHub repository
 Quest 64	sample	public fixtures from the game-tools-collection repository
 Rayman 2: The Great Escape	sample	public saves from the GameFAQs archive on the Internet Archive
 Resident Evil 2 (PlayStation)	sample	public saves from the GameFAQs archive on the Internet Archive
 Resident Evil 3: Nemesis (PlayStation)	sample	public saves from the GameFAQs archive on the Internet Archive
 Resident Evil 4 (2005)	sample	public saves from the GameFAQs archive on the Internet Archive
+Risk of Rain	sample	public save from playground.ru
 Rogue Galaxy	sample	public saves from the GameFAQs archive on the Internet Archive
 SaGa Frontier	sample	public saves from the GameFAQs archive on the Internet Archive
 SaGa Frontier 2	sample	public saves from the GameFAQs archive on the Internet Archive
@@ -547,6 +550,8 @@ The Elder Scrolls IV: Oblivion	sample	public saves from a save-sharing site
 The Elder Scrolls IV: Oblivion Remastered	none	public saves exist, but their data is Oodle-compressed and could not be opened without the library; synthetic saves only
 The Evil Within	sample	public save from a save-sharing site
 The Forest	sample	public save from a save-sharing site
+The Henry Stickmin Collection	sample	public 100% save from the Internet Archive
+The Henry Stickmin Collection (bios)	sample	public 100% save from the Internet Archive
 The Last Remnant	sample	public save from the Game-Saves repository (original PC release)
 Suikoden I HD Remaster	sample	public saves from sui-hd-savedata
 Suikoden II HD Remaster	sample	public saves from sui-hd-savedata

@@ -70253,3 +70253,42 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 
 {0}: bonuses
 = {0}: Boni
+
+ach.sav in the game's Local Store folder. The achievements you have, as ticks. Close the game first.
+= ach.sav im Ordner Local Store des Spiels. Deine Erfolge als Häkchen. Schließe zuerst das Spiel.
+
+Bios
+= Biografien
+
+bios.sav in the game's Local Store folder. The bios you have, as ticks. Close the game first.
+= bios.sav im Ordner Local Store des Spiels. Deine Biografien als Häkchen. Schließe zuerst das Spiel.
+
+save<number>.pak.gz of the 2023 release. Health, ammo and everything carried. Close the game first.
+= save<number>.pak.gz der Ausgabe von 2023. Gesundheit, Munition und alles, was du trägst. Schließe zuerst das Spiel.
+
+Save.ini of the first Risk of Rain. The records kept across runs. Close the game first.
+= Save.ini des ersten Risk of Rain. Die Rekorde über alle Durchläufe. Schließe zuerst das Spiel.
+
+Longest run
+= Längster Durchlauf
+
+slot<n>.data of the older Steam version. Stars, upgrades and the stars on each level. Close the game first.
+= slot<n>.data der älteren Steam-Version. Sterne, Verbesserungen und die Sterne jedes Levels. Schließe zuerst das Spiel.
+
+Stars spent
+= Ausgegebene Sterne
+
+Rain of fire
+= Feuerregen
+
+Game screen: the party's levels and stats, items and equipment, and the game's variables and switches
+= Spielbildschirm: Stufen und Werte der Gruppe, Gegenstände und Ausrüstung sowie die Variablen und Schalter des Spiels
+
+Game screen: health, ammo, weapons and everything carried
+= Spielbildschirm: Gesundheit, Munition, Waffen und alles, was du trägst
+
+Game screen: the records kept across runs
+= Spielbildschirm: die Rekorde über alle Durchläufe
+
+Game screen: the achievements and bios you have, as ticks
+= Spielbildschirm: deine Erfolge und Biografien als Häkchen

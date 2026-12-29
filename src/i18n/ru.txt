@@ -70249,3 +70249,42 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 
 {0}: bonuses
 = {0}: бонусы
+
+ach.sav in the game's Local Store folder. The achievements you have, as ticks. Close the game first.
+= ach.sav в папке Local Store игры. Полученные достижения в виде галочек. Сначала закройте игру.
+
+Bios
+= Досье
+
+bios.sav in the game's Local Store folder. The bios you have, as ticks. Close the game first.
+= bios.sav в папке Local Store игры. Открытые досье в виде галочек. Сначала закройте игру.
+
+save<number>.pak.gz of the 2023 release. Health, ammo and everything carried. Close the game first.
+= save<number>.pak.gz из издания 2023 года. Здоровье, патроны и всё, что при вас. Сначала закройте игру.
+
+Save.ini of the first Risk of Rain. The records kept across runs. Close the game first.
+= Save.ini первой Risk of Rain. Рекорды, сохраняющиеся между забегами. Сначала закройте игру.
+
+Longest run
+= Самый долгий забег
+
+slot<n>.data of the older Steam version. Stars, upgrades and the stars on each level. Close the game first.
+= slot<n>.data старой версии из Steam. Звёзды, улучшения и звёзды на каждом уровне. Сначала закройте игру.
+
+Stars spent
+= Потраченные звёзды
+
+Rain of fire
+= Огненный дождь
+
+Game screen: the party's levels and stats, items and equipment, and the game's variables and switches
+= Экран игры: уровни и характеристики отряда, предметы и снаряжение, переменные и переключатели игры
+
+Game screen: health, ammo, weapons and everything carried
+= Экран игры: здоровье, патроны, оружие и всё, что при вас
+
+Game screen: the records kept across runs
+= Экран игры: рекорды, сохраняющиеся между забегами
+
+Game screen: the achievements and bios you have, as ticks
+= Экран игры: ваши достижения и досье в виде галочек

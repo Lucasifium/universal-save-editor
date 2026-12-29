@@ -31,6 +31,7 @@ pub fn set_db(ctx: &egui::Context, db: Option<Arc<Db>>) {
 pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     let Some(l) = rm::locate(cx.root) else { return };
     let db: Option<Arc<Db>> = ui.data(|d| d.get_temp(egui::Id::new(DB)));
+    let db = db.or_else(|| rm::in_save(cx.root).map(Arc::new));
     let db = db.as_deref();
     let accent = Color32::from_rgb(120, 140, 220);
 

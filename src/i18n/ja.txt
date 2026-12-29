@@ -70251,3 +70251,42 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 
 {0}: bonuses
 = {0}: ボーナス
+
+ach.sav in the game's Local Store folder. The achievements you have, as ticks. Close the game first.
+= ゲームの Local Store フォルダーにある ach.sav。獲得した実績をチェックで表示します。先にゲームを終了してください。
+
+Bios
+= 人物紹介
+
+bios.sav in the game's Local Store folder. The bios you have, as ticks. Close the game first.
+= ゲームの Local Store フォルダーにある bios.sav。解放した人物紹介をチェックで表示します。先にゲームを終了してください。
+
+save<number>.pak.gz of the 2023 release. Health, ammo and everything carried. Close the game first.
+= 2023年版の save<number>.pak.gz。体力、弾薬、所持品すべて。先にゲームを終了してください。
+
+Save.ini of the first Risk of Rain. The records kept across runs. Close the game first.
+= 初代 Risk of Rain の Save.ini。プレイをまたいで残る記録です。先にゲームを終了してください。
+
+Longest run
+= 最長プレイ時間
+
+slot<n>.data of the older Steam version. Stars, upgrades and the stars on each level. Close the game first.
+= 旧 Steam 版の slot<n>.data。星、アップグレード、各ステージの星。先にゲームを終了してください。
+
+Stars spent
+= 使用した星
+
+Rain of fire
+= 炎の雨
+
+Game screen: the party's levels and stats, items and equipment, and the game's variables and switches
+= ゲーム画面：パーティーのレベルと能力値、アイテムと装備、ゲームの変数とスイッチ
+
+Game screen: health, ammo, weapons and everything carried
+= ゲーム画面：体力、弾薬、武器、所持品すべて
+
+Game screen: the records kept across runs
+= ゲーム画面：プレイをまたいで残る記録
+
+Game screen: the achievements and bios you have, as ticks
+= ゲーム画面：獲得した実績と人物紹介をチェックで表示
