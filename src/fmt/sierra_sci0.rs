@@ -11,6 +11,14 @@ pub const KIND: &str = "Sierra SCI save";
 const HEAD: usize = 14;
 /// Bytes at the start of memory that are not saved: addresses are this much higher.
 const BASE: usize = 0x1510;
+const GAME: Names = Names { base: BASE, player: "ego", game: "KQ4" };
+
+/// How the first two objects among the global variables are called, and where memory begins.
+pub(super) struct Names {
+    pub base: usize,
+    pub player: &'static str,
+    pub game: &'static str,
+}
 /// The first word of every object. The object's own address is that of the byte after its head.
 const OBJECT: u16 = 0x1234;
 const HEAD_OF_OBJECT: usize = 8;
@@ -90,9 +98,10 @@ fn pack(d: &[u8]) -> Vec<u8> {
 }
 
 /// The game's memory and where its packed bytes begin.
-fn memory(d: &[u8]) -> Option<(Vec<u8>, usize)> {
+pub(super) fn memory(d: &[u8]) -> Option<(Vec<u8>, usize)> {
     let head = d.get(..HEAD)?;
-    let version = head[4..13].strip_suffix(b"\n").unwrap_or(&head[4..13]);
+    // Shorter versions are filled up with spaces ("1.200    ").
+    let version = head[4..13].trim_ascii_end();
     if !version.iter().all(|c| c.is_ascii_digit() || *c == b'.') || !version.contains(&b'.') {
         return None;
     }
@@ -103,10 +112,10 @@ fn memory(d: &[u8]) -> Option<(Vec<u8>, usize)> {
 }
 
 pub fn looks(d: &[u8]) -> bool {
-    d.get(5) == Some(&b'.') && d.get(9) == Some(&b'.') && memory(d).is_some_and(|(m, _)| globals(&m).is_some())
+    d.get(5) == Some(&b'.') && d.get(9) == Some(&b'.') && memory(d).is_some_and(|(m, _)| globals(&m, &GAME).is_some())
 }
 
-fn put(outer: &[u8], inner: &[u8]) -> Vec<u8> {
+pub(super) fn put(outer: &[u8], inner: &[u8]) -> Vec<u8> {
     match memory(outer) {
         Some((_, at)) => [&outer[..at], &pack(inner)].concat(),
         None => outer.to_vec(),
@@ -114,31 +123,32 @@ fn put(outer: &[u8], inner: &[u8]) -> Vec<u8> {
 }
 
 /// Where the object at `address` is, if there is one.
-fn object(m: &[u8], address: usize) -> Option<usize> {
-    let at = address.checked_sub(BASE)?;
+fn object(m: &[u8], base: usize, address: usize) -> Option<usize> {
+    let at = address.checked_sub(base)?;
     (u16_at(m, at.checked_sub(HEAD_OF_OBJECT)?)? == OBJECT).then_some(at)
 }
 
-fn name(m: &[u8], object: usize) -> Option<&str> {
-    let from = size16_at(m, object + NAME)?.checked_sub(BASE)?;
+fn name(m: &[u8], base: usize, object: usize) -> Option<&str> {
+    let from = size16_at(m, object + NAME)?.checked_sub(base)?;
     let text = m.get(from..)?;
     let text = text[..text.len().min(40)].split(|&c| c == 0).next()?;
     std::str::from_utf8(text).ok().filter(|t| (2..40).contains(&t.len()) && t.bytes().all(|c| c == b' ' || c.is_ascii_graphic()))
 }
 
 /// Where the global variables are: a block of them begins with the player and the game.
-fn globals(m: &[u8]) -> Option<usize> {
+pub(super) fn globals(m: &[u8], n: &Names) -> Option<usize> {
+    let named = |at: usize| size16_at(m, at).and_then(|a| object(m, n.base, a)).and_then(|o| name(m, n.base, o));
     (0..m.len().saturating_sub(64)).find(|&at| {
         size16_at(m, at) == Some(GLOBALS)
-            && size16_at(m, at + 4).and_then(|a| object(m, a)).and_then(|o| name(m, o)) == Some("ego")
-            && size16_at(m, at + 6).and_then(|a| object(m, a)).and_then(|o| name(m, o)) == Some("KQ4")
+            && named(at + 4) == Some(n.player)
+            && named(at + 6) == Some(n.game)
     })
     .map(|at| at + 4)
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let (m, _) = memory(d).ok_or("not a King's Quest IV save")?;
-    let vars = globals(&m).ok_or("not a King's Quest IV save")?;
+    let vars = globals(&m, &GAME).ok_or("not a King's Quest IV save")?;
     let var = |n: usize| u16_at(&m, vars + 2 * n).unwrap_or(0);
     let mut b = Builder::new(&m);
     b.inside(d, put);
@@ -152,7 +162,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         if !u16_at(&m, item + VIEW).is_some_and(|v| ITEM_VIEWS.contains(&v)) {
             continue;
         }
-        let (Some(name), Some(owner)) = (name(&m, item), u16_at(&m, item + OWNER)) else { continue };
+        let (Some(name), Some(owner)) = (name(&m, BASE, item), u16_at(&m, item + OWNER)) else { continue };
         let owner = u64::from(owner);
         let away = if owner == player { NOWHERE } else { owner };
         let both = Choices::new(&[("Yes".to_string(), player), ("No".to_string(), away)]);
@@ -166,24 +176,28 @@ pub(crate) mod tests {
     use super::*;
 
     pub fn sample() -> Vec<u8> {
-        let mut m = vec![0u8; 0x400];
+        build(&GAME, 0x400, &[(ROOM, 45), (SCORE, 218), (MAX_SCORE, 230)])
+    }
+
+    pub(in crate::fmt) fn build(n: &Names, size: usize, vars: &[(usize, usize)]) -> Vec<u8> {
+        let mut m = vec![0u8; size];
         let put16 = |m: &mut Vec<u8>, at: usize, v: usize| m[at..at + 2].copy_from_slice(&(v as u16).to_le_bytes());
-        let things = [("ego", 0, 0), ("KQ4", 0, 0), ("Gold Ball", 15, 400), ("Lute", 0x1510 + 0x48, 414)];
+        let things = [(n.player, 0, 0), (n.game, 0, 0), ("Gold Ball", 15, 400), ("Lute", 0x1510 + 0x48, 414)];
         for (i, (name, owner, view)) in things.into_iter().enumerate() {
             let (at, text) = (0x40 + 0x40 * i, 0x200 + 0x20 * i);
             put16(&mut m, at, OBJECT.into());
-            put16(&mut m, at + HEAD_OF_OBJECT + NAME, BASE + text);
+            put16(&mut m, at + HEAD_OF_OBJECT + NAME, n.base + text);
             put16(&mut m, at + HEAD_OF_OBJECT + OWNER, owner);
             put16(&mut m, at + HEAD_OF_OBJECT + VIEW, view);
             m[text..text + name.len()].copy_from_slice(name.as_bytes());
         }
-        for (i, v) in [GLOBALS, 60, BASE + 0x48, BASE + 0x88].into_iter().enumerate() {
+        for (i, v) in [GLOBALS, 60, n.base + 0x48, n.base + 0x88].into_iter().enumerate() {
             put16(&mut m, 0x300 + 2 * i, v);
         }
-        for (var, v) in [(ROOM, 45), (SCORE, 218), (MAX_SCORE, 230)] {
+        for &(var, v) in vars {
             put16(&mut m, 0x304 + 2 * var, v);
         }
-        let mut d = [&[0x4E, 0, 0, 4][..], b"1.006.004\n"].concat();
+        let mut d = [&[0x4E, 0][..], &(size as u16).to_le_bytes(), b"1.006.004\n"].concat();
         d.extend(pack(&[7; 0x4E]));
         d.extend(pack(&m));
         d
