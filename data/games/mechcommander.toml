@@ -1,0 +1,66 @@
+name = "MechCommander"
+tab = "Company"
+accent = [90, 120, 80]
+kind = "MechCommander save"
+markers = ["/Company/Resource points", "/Pilots"]
+subtitle = "Close the game first. Armor goes up to what each 'Mech or vehicle was built with."
+tiles = [
+    ["Resource points", "/Company/Resource points"],
+]
+
+[[sections]]
+title = "Company"
+rows = [
+    ["Mission", "/Company/Mission"],
+    ["Resource points", "/Company/Resource points"],
+]
+
+[[tables]]
+title = "Pilots"
+path = "/Pilots"
+name = []
+cols = [
+    ["Piloting", "/Piloting"],
+    ["Gunnery", "/Gunnery"],
+    ["Sensors", "/Sensors"],
+    ["Jumping", "/Jumping"],
+    ["Wounds", "/Wounds"],
+]
+
+[[tables]]
+title = "Armor of the 'Mechs"
+path = "/Mechs"
+name = []
+cols = [
+    ["Head", "/Head"],
+    ["Center torso", "/Center torso"],
+    ["Left torso", "/Left torso"],
+    ["Right torso", "/Right torso"],
+    ["Left arm", "/Left arm"],
+    ["Right arm", "/Right arm"],
+    ["Left leg", "/Left leg"],
+    ["Right leg", "/Right leg"],
+    ["Rear center torso", "/Rear center torso"],
+    ["Rear left torso", "/Rear left torso"],
+    ["Rear right torso", "/Rear right torso"],
+]
+
+[[tables]]
+title = "Armor of the vehicles"
+path = "/Vehicles"
+name = []
+cols = [
+    ["Front", "/Front"],
+    ["Left side", "/Left"],
+    ["Right side", "/Right"],
+    ["Rear", "/Rear"],
+    ["Turret", "/Turret"],
+]
+
+[[tables]]
+title = "Components"
+path = "/Components"
+name = []
+cols = [
+    ["Owned", "/Owned"],
+]

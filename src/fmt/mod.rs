@@ -461,6 +461,7 @@ pub mod odin;
 pub mod mhw;
 pub mod sdtd;
 pub mod pbz;
+pub mod vangers;
 pub mod veilguard;
 pub mod tunic;
 pub mod tunic_names;
@@ -676,6 +677,7 @@ pub mod lunar_sss;
 pub mod bof3;
 pub mod okami;
 pub mod brc;
+pub mod grinch2;
 pub mod grindea;
 pub mod grindstone;
 mod arcania;
@@ -883,6 +885,7 @@ pub mod aoe2;
 pub mod aom;
 pub mod cossacks;
 pub mod cossacks_profile;
+pub mod grom;
 pub mod ground_control;
 pub mod ground_zeroes;
 pub mod red_alert3;
@@ -1419,6 +1422,9 @@ const PLAIN_PC: &[Format] = &[
     (pal3::looks, pal3::parse),
     (dungeon_defenders::looks, dungeon_defenders::parse),
     (heroes7::looks, heroes7::parse),
+    (grinch2::looks, grinch2::parse),
+    (grom::looks, grom::parse),
+    (vangers::looks, vangers::parse),
 ];
 
 /// Strategy games, space sims and role-playing games of the nineties and after.

@@ -2,21 +2,9 @@
 
 ## Unreleased
 
-- New game: Diner Dash (open shifts and stars of every restaurant).
-- New game: Railroad Tycoon II (the cash of every railroad company, in all editions).
-- New game: Crashday (cash and respect points).
-- New game: KKnD: Krush Kill 'n' Destroy (the oil credits of both sides).
-- New game: Treasure Planet: Battle at Procyon (the campaign's victory points).
-- New game: Rescue Team 4 (score, and the stars, best score and best time of every level).
-- New game: Salvation Prophecy (money, rank, skill points and health).
-- New game: Cooking Academy 2: World Cuisine (score, and the score and grade of every recipe).
-- New game: ArcaniA: Gothic 4 (experience and the size of every stack you carry; Fall of Setarrif saves open too).
-- New game: Caveblazers (Switch) (progress, and the arena's tokens, level and packs).
-- New game: Grindstone (Switch) (gems, gold and crafting materials).
+- Heroes of Might and Magic II: saves of the original game and its expansion open too (.GM1, .GMC, .GX1, .GXC).
 - Kingdom Hearts III: decrypted PlayStation 4 saves from before version 1.09 open too, with munny, level, experience, HP and MP.
 - Terraria: characters saved by version 1.3.0 open on the game screen too.
-- New game: War for the Overworld (mana, sins and creatures).
-- Heroes of Might and Magic II: saves of the original game and its expansion open too (.GM1, .GMC, .GX1, .GXC).
 - New game: Painkiller (2025) (gold and Ancient Souls).
 - New game: Saints Row: Gat Out of Hell (cash).
 - New game: Sandustry (gold, fluxite, artifacts, energy, tickets and creatures).
@@ -31,6 +19,32 @@
 - New game: Danganronpa V3: Killing Harmony (Monocoins, casino coins and level).
 - New game: Danganronpa: Trigger Happy Havoc (the Monocoins of each slot).
 - New game: Dragon Ball Z: Budokai Tenkaichi 3 (PlayStation 2) (zeni, characters and stages).
+- New game: War for the Overworld (mana, sins and creatures).
+- New game: Grindstone (Switch) (gems, gold and crafting materials).
+- New game: ArcaniA: Gothic 4 (experience and the size of every stack you carry; Fall of Setarrif saves open too).
+- New game: Caveblazers (Switch) (progress, and the arena's tokens, level and packs).
+- New game: Rescue Team 4 (score, and the stars, best score and best time of every level).
+- New game: Salvation Prophecy (money, rank, skill points and health).
+- New game: Cooking Academy 2: World Cuisine (score, and the score and grade of every recipe).
+- New game: Crashday (cash and respect points).
+- New game: KKnD: Krush Kill 'n' Destroy (the oil credits of both sides).
+- New game: Treasure Planet: Battle at Procyon (the campaign's victory points).
+- New game: Railroad Tycoon II (the cash of every railroad company, in all editions).
+- New game: Diner Dash (open shifts and stars of every restaurant).
+- New game: Vangers (beebs, luck and dominance).
+- New game: The Grinch 2: Saving Christmas (coins given to Cindy, and stars).
+- New game: Grom (health, weapon skills and items).
+- New game: Unpacking (stickers).
+- New game: Metal Gear Solid 3: Snake Eater in the Master Collection (ammunition and statistics).
+- New game: S.T.A.L.K.E.R.: Lost Alpha (money, supplies, ammo, and the condition of weapons and suits).
+- New game: Blake Stone: Aliens of Gold (lives, health, ammo and weapons).
+- New game: Castles II: Siege and Conquest (food, timber, iron, gold, relations and difficulty).
+- New game: MechCommander (resource points, pilot skills, and the armor of 'Mechs and vehicles).
+- New game: Raptor: Call of the Shadows (money, mega bombs, shields and ship energy).
+- New game: Sid Meier's Civilization (1991) (gold, government, advances, and the food, shields and buildings of your cities).
+- New game: Star Control II (the fuel and crew of your flagship).
+- New game: Shining Force Neo (PlayStation 2) (coins and energy).
+- Shin Megami Tensei: Lucifer's Call also opens saves of the Japanese Nocturne Maniax.
 - New game: Digital Devil Saga for the PlayStation 2 (Macca, the party's HP, MP and stats, items, and ammo).
 - New game: Digital Devil Saga 2 for the PlayStation 2 (Macca, the party's HP, MP and stats, items, and ammo).
 - New game: Devil Summoner: Raidou Kuzunoha vs. the Soulless Army for the PlayStation 2 (Raidou's HP and MAG, and the HP and MP of his demons).
@@ -122,6 +136,7 @@
 - New game: 1080° Snowboarding (N64, emulator saves) (match race progress, courses, tricks, and the best times, scores and contest results).
 - New game: Blast Corps (N64, emulator saves) (money, the medal of every level, vehicles and rescued scientists).
 - New game: Ogre Battle 64 (N64, emulator saves) (Goth, spare equipment, and every character's level, experience, HP, stats, alignment and element).
+- New game: DreadOut 2 (the ghosts you have met, the chapter and the key items you hold).
 - New game: Devil Kings for the PlayStation 2 (levels, experience and weapons of the characters, items and unlocks; Sengoku Basara saves too).
 - New game: Genji: Dawn of the Samurai for the PlayStation 2 (money, essence, experience and item counts).
 - New game: Global Defence Force for the PlayStation 2 (armor, cleared missions and weapons; Chikyuu Boueigun 2 saves too).

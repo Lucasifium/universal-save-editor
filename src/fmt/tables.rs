@@ -245,6 +245,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/scott_pilgrim.txt"),
     include_str!("tables/secret_of_evermore.txt"),
     include_str!("tables/secret_of_the_stars.txt"),
+    include_str!("tables/shining_force_neo.txt"),
     include_str!("tables/seventh_cross.txt"),
     include_str!("tables/shadow_hearts.txt"),
     include_str!("tables/shantae_seven_sirens.txt"),
