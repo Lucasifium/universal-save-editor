@@ -279,9 +279,9 @@ impl App {
             let described = formats::describe(&doc.layers, &doc.content);
             // A game screen was found for a generic format (JSON, XML...): name the game on the chip.
             // Formats shared by several games name the one in this save (Half-Life: Source,
-            // Black Mesa, Metro, the older LEGO games).
+            // Black Mesa, Metro, the older LEGO games, Like a Dragon).
             let in_save = match &doc.content {
-                Content::Tree(t) => ["/Save/Game", "/Game"].iter().find_map(|p| t.view.pointer(p).and_then(|v| v.as_str()).filter(|g| !g.is_empty()).map(str::to_string)),
+                Content::Tree(t) => ["/Save/Game", "/Game", "/base/m_title"].iter().find_map(|p| t.view.pointer(p).and_then(|v| v.as_str()).filter(|g| !g.is_empty()).map(str::to_string)),
                 _ => None,
             };
             // No game screen: the catalog game whose save folder and file name this is.

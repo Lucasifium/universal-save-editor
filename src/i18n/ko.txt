@@ -6146,9 +6146,6 @@ user_firearms.dat, beside user_progression.dat in %LOCALAPPDATA%\\Saber\\WWZ\\cl
 A Quicksave or Autosave file: your needs, skills, bag, village storage, villagers, recipes and the world rules. Money is the Coin item in the bag. Health, stamina, food and water are kept as fractions, where 1 is 100%. Close the game first.
 = Quicksave 또는 Autosave 파일: 욕구, 기술, 가방, 마을 창고, 주민, 제작법, 세계 규칙. 돈은 가방 속 Coin 아이템입니다. 체력, 스태미나, 음식, 물은 비율로 저장되며 1이 100%입니다. 먼저 게임을 종료하세요.
 
-A save from %LOCALAPPDATA%\\Medieval_Dynasty\\Saved\\SaveGames, from version 2 of the game on. Every player's needs, skills and bag, the village storage, your villagers and the world rules. Coins are in the bag. Close the game first.
-= 게임 버전 2부터의 %LOCALAPPDATA%\Medieval_Dynasty\Saved\SaveGames 세이브. 각 플레이어의 욕구, 기술, 가방과 마을 창고, 주민, 세계 규칙. 동전은 가방에 있습니다. 먼저 게임을 종료하세요.
-
 Add missions and grades
 = 임무와 등급 추가
 
@@ -6226,9 +6223,6 @@ Game screen: credits, experience and tournament fame from career.cres, and the p
 
 Game screen: health, stamina, food and water, reputation, tax, the technology points, the skill levels, the bag and the village storage by name (money is the Coin item), your villagers, recipes and the world rules
 = 게임 화면: 체력, 지구력, 음식과 물, 평판, 세금, 기술 포인트, 스킬 레벨, 이름으로 보는 가방과 마을 창고(돈은 Coin 아이템), 주민, 제작법, 세계 규칙
-
-Game screen: the best rating, best time and times completed of every mission (LevelStats.sav), and the missions and grades that open rewards (MetaGameProfile.sav). The roster opens for Tree editing
-= 게임 화면: 각 임무의 최고 점수, 최고 기록, 완료 횟수(LevelStats.sav)와 보상을 여는 임무와 등급(MetaGameProfile.sav). 대원 명단은 트리에서 편집합니다
 
 Game screen: the player's and the station's money, popularity, fuel, the station's levels, stock and decorations
 = 게임 화면: 플레이어와 주유소의 돈, 인기도, 연료, 주유소 레벨, 재고, 장식
@@ -8713,9 +8707,6 @@ survival_1 (2, 3) from Documents\\Klei\\DoNotStarve\\save. Health, hunger, sanit
 
 Health, hunger, sanity and temperature, the inventory, worn backpack and every chest (add, swap or remove items, repair gear, freshen food, full stacks of crafting materials), the recipes learned, the season and the day count
 = 체력, 허기, 정신력, 체온, 인벤토리와 착용한 배낭, 모든 상자(아이템 추가·교체·제거, 장비 수리, 음식 신선도 회복, 재료 묶음 최대치), 배운 제작법, 계절, 일수
-
-A player's own file: health, hunger, sanity, temperature and wetness, the inventory and worn backpack (add, swap or remove items, repair gear, freshen food, full stacks of crafting materials) and the recipes learned. The world file: days passed and the days into and left in the season
-= 플레이어 파일: 체력, 허기, 정신력, 체온과 젖음, 인벤토리와 착용한 배낭(아이템 추가·교체·제거, 장비 수리, 음식 신선도 회복, 재료 묶음 최대치), 배운 제작법. 월드 파일: 지난 일수, 계절의 경과 일수와 남은 일수
 
 # src/game_ui/raft.rs
 
@@ -38922,9 +38913,6 @@ Game screen: Frank's level, PP, maximum health and skills (with buttons to learn
 Game screen: Frank's level, PP, money and the attack, speed, health, item-slot and throwing upgrades (with a button to max them), with the load screen's copy kept in step; all the file's CRC-32s are rewritten
 = 게임 화면: Frank의 레벨, PP, 돈, 공격, 속도, 체력, 아이템 슬롯, 투척 강화(최대로 올리는 버튼 포함). 불러오기 화면의 사본도 함께 맞추며 파일의 CRC-32는 모두 다시 기록됩니다
 
-Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Base staff member (rank, skill, section, morale, proficiency, stat bonus; buttons to promote everyone to S++ and max morale), resource stockpiles with a Max crafting materials button, a button to open every Mother Base section, and the Mother Base and lifetime-statistics counters; every other variable in the save is in the Tree under the game's own variable names. The save's encryption and checksum are redone on write. Ground Zeroes saves (mgsv_gz_save_data_gl_en0/1 in Steam\userdata\<account>\311340\remote) are decrypted for the hex view, with the checksum redone on write
-= 게임 화면: GMP(및 FOB 지갑), 영웅 포인트와 악마 포인트, 모든 Mother Base 대원(계급, 스킬, 부서, 사기, 숙련도, 능력치 보너스, 전원 S++ 승급 및 사기 최대 버튼 포함), 제작 재료 최대로 버튼이 있는 자원 비축량, 모든 Mother Base 부서를 여는 버튼, Mother Base와 누적 통계 카운터. 세이브의 나머지 모든 변수는 게임 자체의 변수 이름으로 트리에 있습니다. 세이브의 암호화와 체크섬은 기록할 때 다시 처리됩니다. Ground Zeroes 세이브(Steam\userdata\<account>\311340\remote의 mgsv_gz_save_data_gl_en0/1)는 16진수 보기용으로 복호화되며 기록할 때 체크섬을 다시 계산합니다
-
 Game screen: Gil and play time; each character's level (shown from the experience), experience, HP, MP, enemies defeated and bonus stats; each Vision's awakening and mastery points; item quantities with a Max consumables button (99 each, key items left alone); the artifacts you hold, switched on or off. Decrypted and encrypted again with the checksum rewritten.
 = 게임 화면: Gil과 플레이 시간, 각 캐릭터의 레벨(경험치로부터 표시), 경험치, HP, MP, 처치한 적, 보너스 능력치, 각 Vision의 각성 및 숙련 포인트, 아이템 수량(소모품 최대로 버튼 포함, 각 99개, 핵심 아이템은 건드리지 않음), 보유한 아티팩트의 켜기/끄기. 복호화하고 다시 암호화하며 체크섬을 다시 기록합니다
 
@@ -40716,9 +40704,6 @@ GAMEDATA slot files from Documents\\KoeiTecmo\\A18\\SAVEDATA (the original 2017 
 GAMEDATA00 to GAMEDATA30 from Documents\\KoeiTecmo\\A17\\SAVEDATA (the original 2017 release). Cole and Tess exchange tickets; item qualities and recipes are left alone.
 = Documents\KoeiTecmo\A17\SAVEDATA의 GAMEDATA00~GAMEDATA30입니다 (2017년 원본 출시판). Cole과 Tess가 티켓을 교환하며, 아이템 품질과 레시피는 그대로 둡니다.
 
-Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Base staff member (rank, skill, section, morale, proficiency, stat bonus; buttons to promote everyone to S++ and max morale), resource stockpiles with a Max crafting materials button, a button to open every Mother Base section, and the Mother Base and lifetime-statistics counters; every other variable in the save is in the Tree under the game's own variable names. The save's encryption and checksum are redone on write. Ground Zeroes saves (mgsv_gz_save_data_gl_en0/1 in Steam\\userdata\\<account>\\311340\\remote) are decrypted for the hex view, with the checksum redone on write
-= 게임 화면: GMP(와 FOB 지갑), 영웅 포인트와 악마 포인트, 모든 Mother Base 직원(등급, 스킬, 부문, 사기, 숙련도, 능력치 보너스; 모두를 S++로 승급하고 사기를 최대로 올리는 버튼), 제작 재료 최대로 버튼이 있는 자원 비축량, 모든 Mother Base 부문을 여는 버튼, Mother Base와 통산 통계 카운터를 편집합니다. 세이브의 나머지 모든 변수는 게임 자체의 변수 이름으로 트리에 있습니다. 세이브의 암호화와 체크섬은 기록할 때 다시 처리됩니다. Ground Zeroes 세이브(Steam\userdata\<계정>\311340\remote의 mgsv_gz_save_data_gl_en0/1)는 헥스 보기용으로 복호화되며 체크섬은 기록할 때 다시 처리됩니다
-
 Only what you already have is listed, up to 99 of each.
 = 이미 가진 것만 표시하며 각각 최대 99개입니다.
 
@@ -41055,9 +41040,6 @@ Muerta
 
 Nublar
 = Nublar
-
-Opens as a career file: the save's zip is opened whole and its career, island and play time are shown; where the save has a career money table it is edited the same way as in the first game
-= 커리어 파일로 열립니다. 세이브의 zip이 통째로 열리고 커리어, 섬, 플레이 시간이 표시됩니다. 세이브에 커리어 돈 테이블이 있으면 첫 번째 게임과 같은 방식으로 편집됩니다
 
 Pena
 = Pena
@@ -41423,9 +41405,6 @@ sav.dat from AppData\\LocalLow\\Acid Wizard Studio\\Darkwood\\prof1 (one prof fo
 Workbench level
 = 작업대 레벨
 
-<name>.save from Documents\\Barotrauma\\Saves\\Multiplayer. The campaign's money, levels passed, reputation with each faction, and your hired crew's experience, salary, talent points and skills. The file holds the submarine as well; it is kept as it is. Your own character is in the <name>_CharacterData.xml beside it. Close the game first.
-= Documents\Barotrauma\Saves\Multiplayer의 <name>.save. 캠페인의 자금, 통과한 레벨, 각 세력과의 평판, 그리고 고용한 승무원의 경험치, 급여, 재능 포인트, 스킬. 이 파일에는 잠수함도 들어 있으며 그대로 유지됩니다. 본인 캐릭터는 같은 위치의 <name>_CharacterData.xml에 있습니다. 먼저 게임을 종료하십시오.
-
 Levels passed
 = 통과한 레벨
 
@@ -41453,14 +41432,8 @@ Helm
 sav.dat (one prof folder per profile; the _bak copies are backups)
 = sav.dat (프로필당 prof 폴더 하나, _bak 사본은 백업)
 
-<name>.save (<name>_CharacterData.xml beside it holds your own character)
-= <name>.save (같은 위치의 <name>_CharacterData.xml에 본인 캐릭터가 있음)
-
 Game screen: level, experience, health, stamina and lives, karma, the day and workbench level, and every item in the backpack and hotbar by name and amount. Plain JSON, read and written in place
 = 게임 화면: 레벨, 경험치, 체력, 스태미나, 생명, 카르마, 날짜와 작업대 레벨, 그리고 배낭과 핫바의 모든 아이템을 이름과 수량별로 편집합니다. 일반 JSON이며 제자리에서 읽고 씁니다
-
-Game screen: the campaign's money, levels passed, reputation with each faction, and the hired crew's experience, talent points, salary and skills. The .save file (a gzip bundle of the submarine and the game session) is opened and packed again with the submarine kept as it was
-= 게임 화면: 캠페인의 자금, 통과한 레벨, 각 세력과의 평판, 그리고 고용한 승무원의 경험치, 재능 포인트, 급여, 스킬. .save 파일(잠수함과 게임 세션을 담은 gzip 묶음)을 열었다가 다시 패킹하며, 잠수함은 그대로 유지됩니다
 
 Boredom
 = 지루함
@@ -43830,9 +43803,6 @@ Days into the season
 
 Days left in the season
 = 계절 남은 일수
-
-The newest numbered file in Documents\\Klei\\DoNotStarveTogether\\<id>\\Cluster_N\\Master\\save\\session\\<session id>. The days passed and the days into and left in the season of the world. The caves follow the day and the season of the Master world, so edit the Master file. A player's own file (health, inventory) opens on its own screen, and the .meta file beside the save keeps the old day for the server list until the game saves again. Stop the server (or the game) first.
-= Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> 안의 가장 최신 번호 파일. 월드의 지난 일수와 계절의 경과 일수 및 남은 일수. 동굴은 Master 월드의 날짜와 계절을 따르므로 Master 파일을 편집하세요. 플레이어 자신의 파일(체력, 인벤토리)은 별도 화면에서 열리며, 세이브 옆의 .meta 파일은 게임이 다시 저장할 때까지 서버 목록용으로 이전 날짜를 유지합니다. 먼저 서버(또는 게임)를 멈추세요.
 
 # Resident Evil 2 (2019)
 Counterattacks
@@ -62526,7 +62496,7 @@ Air jump
 = 공중 점프
 
 Bond
-= 결합
+= 유대
 
 Campus
 = 캠퍼스
@@ -70387,3 +70357,198 @@ Game screen: levels completed, last level and plush toys
 
 Game screen: cookies, fish and the cats' health
 = 게임 화면: 쿠키, 물고기, 고양이의 체력
+
+<name>.save from Documents\Barotrauma\Saves\Multiplayer. The campaign's money, levels passed, reputation with each faction, and your hired crew's experience, salary, talent points and skills. The file holds the submarine as well; it is kept as it is. The players of a multiplayer campaign are in the <name>_CharacterData.xml beside it, which has its own screen. Close the game first.
+= Documents\Barotrauma\Saves\Multiplayer의 <name>.save. 캠페인의 자금, 통과한 레벨, 각 세력과의 평판, 그리고 고용한 승무원의 경험치, 급여, 재능 포인트, 스킬. 이 파일에는 잠수함도 들어 있으며 그대로 유지됩니다. 멀티플레이 캠페인의 플레이어는 같은 위치의 <name>_CharacterData.xml에 있으며 별도 화면으로 열립니다. 먼저 게임을 종료하십시오.
+
+<name>.save, <name>_CharacterData.xml (the players of a multiplayer campaign)
+= <name>.save, <name>_CharacterData.xml(멀티플레이 캠페인의 플레이어)
+
+<name>_CharacterData.xml from Documents\Barotrauma\Saves\Multiplayer, beside the campaign's .save file. Every player's money, experience, talent points and skills, and what they carry. A skill goes up to 100, quality from 0 to 3. Close the game first.
+= Documents\Barotrauma\Saves\Multiplayer의 <name>_CharacterData.xml(캠페인의 .save 파일 옆). 각 플레이어의 돈, 경험치, 재능 포인트, 스킬과 소지품. 스킬은 100까지, 품질은 0에서 3까지입니다. 먼저 게임을 종료하십시오.
+
+A player's own file: health, hunger, sanity, temperature and wetness, the inventory and worn backpack (add, swap or remove items, repair gear, freshen food, full stacks of crafting materials) and the recipes learned. The world file: the season, the days passed and left in it, and every chest
+= 플레이어 파일: 체력, 허기, 정신력, 체온과 젖음, 인벤토리와 착용한 배낭(아이템 추가·교체·제거, 장비 수리, 음식 신선도 회복, 재료 묶음 최대치), 배운 제작법. 월드 파일: 계절, 그 경과 일수와 남은 일수, 모든 상자
+
+A save from %LOCALAPPDATA%\Medieval_Dynasty\Saved\SaveGames, from version 2 of the game on. Every player's needs, skills and bag, the village storage, your villagers, the season, the technology points and the world rules. Coins are in the bag. Close the game first.
+= 게임 버전 2부터의 %LOCALAPPDATA%\Medieval_Dynasty\Saved\SaveGames 세이브. 각 플레이어의 욕구, 기술, 가방과 마을 창고, 주민, 계절, 기술 포인트, 세계 규칙. 동전은 가방에 있습니다. 먼저 게임을 종료하세요.
+
+A season you pick starts on its first day.
+= 선택한 계절은 첫날부터 시작합니다.
+
+Adachi
+= Adachi
+
+Adventure items
+= 모험의 아이템
+
+Adventure places and bosses
+= 모험의 장소와 보스
+
+Archetype levels
+= 아키타입 레벨
+
+Best time (ms)
+= 최고 기록 (ms)
+
+Boosts left
+= 남은 부스트
+
+Campaign items
+= 캠페인의 아이템
+
+Campaign places and bosses
+= 캠페인의 장소와 보스
+
+Can Quest, stage {0}
+= 캔 퀘스트, 스테이지 {0}
+
+Careers and sandboxes from %USERPROFILE%\Saved Games\Frontier Developments\Jurassic World Evolution 2. The money of every park you have opened and how much of each species' genome is known: 100 lets you make the species as if every fossil had been found. Close the game first.
+= %USERPROFILE%\Saved Games\Frontier Developments\Jurassic World Evolution 2의 커리어와 샌드박스. 개장한 각 공원의 돈과 각 종의 게놈이 얼마나 알려졌는지 보여 줍니다. 100이면 모든 화석을 찾은 것처럼 그 종을 만들 수 있습니다. 먼저 게임을 종료하십시오.
+
+Chitose
+= Chitose
+
+CommanderSlot000.sav from %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames. The officers of your station: their trait, missions, years of service and stress. Stress runs from 0 to 1 and is only in the file for officers who have some. Close the game first.
+= %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames의 CommanderSlot000.sav. 경찰서 대원들의 특성, 임무 수, 근속 연수, 스트레스. 스트레스는 0에서 1까지이며, 스트레스가 있는 대원만 파일에 들어 있습니다. 먼저 게임을 종료하십시오.
+
+Crazy Delivery, course {0}
+= 크레이지 딜리버리, 코스 {0}
+
+Fills Ichiban's bond with every party member as far as it goes now. The drink links and party talks stay to be seen.
+= Ichiban과 모든 동료의 유대를 지금 올릴 수 있는 만큼 올립니다. 드링크 링크와 파티 대화는 그대로 볼 수 있습니다.
+
+Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Base staff member (rank, skill, section, morale, proficiency, stat bonus; buttons to promote everyone to S++ and max morale), resource stockpiles with a Max crafting materials button, a button to open every Mother Base section, and the Mother Base and lifetime-statistics counters; every other variable in the save is in the Tree under the game's own variable names. The save's encryption and checksum are redone on write
+= 게임 화면: GMP(및 FOB 지갑), 영웅 포인트와 악마 포인트, 모든 Mother Base 대원(계급, 스킬, 부서, 사기, 숙련도, 능력치 보너스, 전원 S++ 승급 및 사기 최대 버튼 포함), 제작 재료 최대로 버튼이 있는 자원 비축량, 모든 Mother Base 부서를 여는 버튼, Mother Base와 누적 통계 카운터. 세이브의 나머지 모든 변수는 게임 자체의 변수 이름으로 트리에 있습니다. 세이브의 암호화와 체크섬은 기록할 때 다시 처리됩니다
+
+Game screen: Ichiban's and Kiryu's money, everyone's level, bond and job levels, your Sujimon and the best scores of the minigames. The save is decrypted, with its checksum kept right
+= 게임 화면: Ichiban과 Kiryu의 돈, 모두의 레벨·유대·직업 레벨, 스지몬, 미니게임 최고 점수. 세이브를 복호화하며 체크섬도 올바르게 유지합니다
+
+Game screen: every character's traits and trait points, archetype levels, materials, consumables, and the levels of weapons, mutators and relic fragments. World files: the difficulty of the campaign and the adventure, and what each area rolled
+= 게임 화면: 각 캐릭터의 특성과 특성 포인트, 아키타입 레벨, 재료, 소모품, 무기·뮤테이터·유물 조각의 레벨. 월드 파일: 캠페인과 모험의 난이도, 각 지역에서 정해진 내용
+
+Game screen: money, the upgrades of the Goromaru and the best scores of the minigames. The save is decrypted, with its checksum kept right
+= 게임 화면: 돈, 고로마루의 강화, 미니게임 최고 점수. 세이브를 복호화하며 체크섬도 올바르게 유지합니다
+
+Game screen: the best rating, best time and times completed of every mission (LevelStats.sav), and the missions and grades that open rewards (MetaGameProfile.sav). Commander mode (CommanderSlot000.sav): every officer's trait, missions, years of service and stress
+= 게임 화면: 각 임무의 최고 점수, 최고 기록, 완료 횟수(LevelStats.sav)와 보상을 여는 임무와 등급(MetaGameProfile.sav). 지휘관 모드(CommanderSlot000.sav): 각 대원의 특성, 임무 수, 근속 연수, 스트레스
+
+Game screen: the best score and best time of every mission, on normal and on hard. The save's encryption and checksum are redone on write
+= 게임 화면: 각 임무의 최고 점수와 최고 기록(보통과 어려움). 세이브의 암호화와 체크섬은 기록할 때 다시 처리됩니다
+
+Game screen: the campaign's money, levels passed, reputation with each faction, and the hired crew's experience, talent points, salary and skills. The players of a multiplayer campaign: money, experience, talent points, skills and what they carry. The .save file (a gzip bundle of the submarine and the game session) is opened and packed again with the submarine kept as it was
+= 게임 화면: 캠페인의 자금, 통과한 레벨, 각 세력과의 평판, 그리고 고용한 승무원의 경험치, 재능 포인트, 급여, 스킬. 멀티플레이 캠페인의 플레이어: 돈, 경험치, 재능 포인트, 스킬, 소지품. .save 파일(잠수함과 게임 세션을 담은 gzip 묶음)을 열었다가 다시 패킹하며, 잠수함은 그대로 유지됩니다
+
+Game screen: the money of every park you have opened and how much of each species' genome is known; rating, guests, appeal and profit are shown. The file's checksum is written again
+= 게임 화면: 개장한 각 공원의 돈과 각 종의 게놈이 알려진 정도. 평가, 방문객, 매력, 수익은 표시만 됩니다. 파일의 체크섬은 다시 기록됩니다
+
+Genomes (%)
+= 게놈 (%)
+
+Golf, bingo
+= 골프, 빙고
+
+Golf, closest to the pin (easy)
+= 골프, 홀에 가장 가까이(쉬움)
+
+Golf, closest to the pin (hard)
+= 골프, 홀에 가장 가까이(어려움)
+
+Golf, closest to the pin (normal)
+= 골프, 홀에 가장 가까이(보통)
+
+Goromaru
+= 고로마루
+
+Guests
+= 방문객
+
+Ichiban
+= Ichiban
+
+Ichiban's money (¥)
+= Ichiban의 돈 (¥)
+
+Job is the level of the job a character joined with, Hero for Ichiban.
+= ‘직업’은 캐릭터가 합류할 때의 직업 레벨입니다. Ichiban은 용사입니다.
+
+Joongi Han
+= Joongi Han
+
+MGSV_GZ_Save_Data_GL_EN0 and MGSV_GZ_Save_Data_GL_EN1 from Steam\userdata\<your id>\311340\remote. The best score and best time of every mission you have cleared, on normal and on hard. A time is in milliseconds: 90000 is a minute and a half. Close the game first.
+= Steam\userdata\<your id>\311340\remote의 MGSV_GZ_Save_Data_GL_EN0과 MGSV_GZ_Save_Data_GL_EN1. 완료한 각 임무의 최고 점수와 최고 기록(보통과 어려움). 시간은 밀리초 단위로, 90000이 1분 30초입니다. 먼저 게임을 종료하십시오.
+
+Mad Batting, course {0}
+= 매드 배팅, 코스 {0}
+
+Max every bond
+= 모든 유대 최대로
+
+Mutators
+= 뮤테이터
+
+Nanba
+= Nanba
+
+Parks
+= 공원
+
+Profit
+= 수익
+
+Raise every Sujimon to level 50
+= 모든 스지몬을 레벨 50으로
+
+Raise to 50
+= 50으로 올리기
+
+Rating (%)
+= 평가 (%)
+
+Relic fragments
+= 유물 조각
+
+Reward share (%)
+= 보상 몫 (%)
+
+Saeko
+= Saeko
+
+Season and technology
+= 계절과 기술
+
+Seonhee
+= Seonhee
+
+Sets the level of every Sujimon you have caught to 50, with the experience that goes with it.
+= 잡은 모든 스지몬을 레벨 50으로 만들고 경험치도 그에 맞춥니다.
+
+Sicko Snap, course {0}
+= 시코 스냅, 코스 {0}
+
+Sujimon
+= 스지몬
+
+The newest numbered file in Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id>. The season of the world, the days passed and left in it, and what every chest holds. The caves follow the day and the season of the Master world, so edit the Master file. A player's own file (health, inventory) opens on its own screen, and the .meta file beside the save keeps the old day for the server list until the game saves again. Stop the server (or the game) first.
+= Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> 안의 가장 최신 번호 파일. 월드의 계절, 그 경과 일수와 남은 일수, 모든 상자의 내용물. 동굴은 Master 월드의 날짜와 계절을 따르므로 Master 파일을 편집하세요. 플레이어 자신의 파일(체력, 인벤토리)은 별도 화면에서 열리며, 세이브 옆의 .meta 파일은 게임이 다시 저장할 때까지 서버 목록용으로 이전 날짜를 유지합니다. 먼저 서버(또는 게임)를 멈추세요.
+
+The traits of a character take {0} points at most. Lower another one first.
+= 한 캐릭터의 특성에는 최대 {0}포인트까지 쓸 수 있습니다. 먼저 다른 특성을 낮추십시오.
+
+Tomizawa
+= Tomizawa
+
+Trait unlocked
+= 특성 해제됨
+
+Years in SWAT
+= SWAT 근속 연수
+
+Zhao
+= Zhao
+
+profile.sav from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, in the folder named after your account. With more than one character, each entry starts with the character's number. Close the game first.
+= %LOCALAPPDATA%\Remnant2\Saved\SaveGames에서 계정 이름 폴더에 있는 profile.sav. 캐릭터가 여럿이면 각 항목이 캐릭터 번호로 시작합니다. 먼저 게임을 종료하십시오.
+
+save_0.sav, save_1.sav and so on from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, in the folder named after your account: one file for each character. Shows the places, bosses and items that the campaign and the adventure rolled, and the area each is in. A new difficulty counts for the world as it is, without a new roll. Close the game first.
+= %LOCALAPPDATA%\Remnant2\Saved\SaveGames에서 계정 이름 폴더에 있는 save_0.sav, save_1.sav 등으로, 캐릭터마다 파일이 하나입니다. 캠페인과 모험에서 정해진 장소, 보스, 아이템과 각각이 있는 지역을 보여 줍니다. 난이도를 바꾸면 다시 추첨하지 않고 지금 세계에 그대로 적용됩니다. 먼저 게임을 종료하십시오.
