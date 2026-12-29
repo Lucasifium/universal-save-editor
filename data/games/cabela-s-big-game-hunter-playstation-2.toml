@@ -1,0 +1,27 @@
+name = "Cabela's Big Game Hunter (PlayStation 2)"
+tab = "Hunting"
+accent = [90, 110, 50]
+kind = "Cabela's Big Game Hunter save"
+markers = ["/General/Money"]
+subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change money, hunting areas, and options."
+
+[[sections]]
+title = "General"
+rows = [
+    ["Money", "/General/Money"],
+]
+
+[[tables]]
+title = "Hunting areas"
+path = "/Hunting areas"
+name = []
+cols = [["Unlocked", ""]]
+
+[[sections]]
+title = "Options"
+rows = [
+    ["Trophy beacon", "/Options/Trophy beacon"],
+    ["Auto claim", "/Options/Auto claim"],
+    ["Bullet camera", "/Options/Bullet camera"],
+    ["Vibration", "/Options/Vibration"],
+]

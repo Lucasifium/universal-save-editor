@@ -1,0 +1,16 @@
+name = "Herdy Gerdy"
+tab = "Levels"
+accent = [90, 150, 200]
+kind = "Herdy Gerdy save"
+markers = []
+subtitle = '''Close the emulator first.'''
+
+[[tables]]
+title = "Abilities"
+path = "/Abilities"
+cols = [["Owned", ""]]
+
+[[tables]]
+title = "Levels"
+path = "/Levels"
+cols = [["Unlocked", ""]]

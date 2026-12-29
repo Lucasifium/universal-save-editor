@@ -1,0 +1,26 @@
+!kind|Vandal Hearts II save
+!size|4000
+!is|0|5343130282758281828e82848281828c826782858281829282948293
+!le|4d9|u8|1|1|20
+@on|0=No|1=Yes
+Party>Gold|280|u32|0..999999999
+Members>Joshua (child)|4d9|u8|@on
+Members>Clive (child)|4da|u8|@on
+Members>Yuri (child)|4db|u8|@on
+Members>Joshua|4dc|u8|@on
+Members>Pike|4dd|u8|@on
+Members>Vlad|4de|u8|@on
+Members>Lira|4df|u8|@on
+Members>Pratau|4e0|u8|@on
+Members>Gilti|4e1|u8|@on
+Members>Maria|4e2|u8|@on
+Members>Agress|4e3|u8|@on
+Members>Hammet|4e4|u8|@on
+Members>Nicola (young)|4e5|u8|@on
+Members>Nicola|4e6|u8|@on
+Members>Clive|4e7|u8|@on
+Members>Rosaly|4e8|u8|@on
+Members>Yuri|4e9|u8|@on
+Members>Semm|4ea|u8|@on
+Members>Hamm|4eb|u8|@on
+Members>Yapete|4ec|u8|@on

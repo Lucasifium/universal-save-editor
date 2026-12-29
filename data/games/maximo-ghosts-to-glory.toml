@@ -1,0 +1,29 @@
+name = "Maximo: Ghosts to Glory"
+tab = "Maximo"
+accent = [200, 160, 50]
+kind = "Maximo: Ghosts to Glory save"
+markers = []
+subtitle = '''Close the emulator first.'''
+
+[[sections]]
+title = "Maximo"
+rows = [
+    ["Lives", "/Maximo/Lives"],
+    ["Health", "/Maximo/Health"],
+    ["Koins", "/Maximo/Koins"],
+    ["Spirits", "/Maximo/Spirits"],
+    ["Red keys", "/Maximo/Red keys"],
+    ["Death coins", "/Maximo/Death coins"],
+    ["Gold key", "/Maximo/Gold key"],
+]
+
+[[sections]]
+title = "Equipment"
+rows = [
+    ["Armor", "/Maximo/Armor"],
+    ["Boxers", "/Maximo/Boxers"],
+    ["Shield", "/Maximo/Shield"],
+    ["Shield energy", "/Maximo/Shield energy"],
+    ["Sword power", "/Maximo/Sword power"],
+    ["Sword energy", "/Maximo/Sword energy"],
+]

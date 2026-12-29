@@ -1,0 +1,37 @@
+!kind|Shox save
+!size|a18
+!is|0|0bb0e755180a0000
+General>Money|8f0|u32|0..99999999
+@trophies|0=None|1=Bronze|2=Silver|3=Gold
+Stages>Compact|8bb|u8|0..6
+Stages>Sports|8bc|u8|0..6
+Stages>Turbo|8bd|u8|0..6
+Stages>Power|8be|u8|0..6
+Trophies>Compact|a00|u8|@trophies
+Trophies>Sports|a01|u8|@trophies
+Trophies>Turbo|a02|u8|@trophies
+Trophies>Power|a03|u8|@trophies
+Cars>Power 1|8bf|u8?2|
+Cars>Power 2|8c0|u8?2|
+Cars>Power 3|8c1|u8?2|
+Cars>Power 4|8c2|u8?2|
+Cars>Power 5|8c3|u8?2|
+Cars>Power 6|8c4|u8?2|
+Cars>Turbo 1|8cb|u8?2|
+Cars>Turbo 2|8cc|u8?2|
+Cars>Turbo 3|8cd|u8?2|
+Cars>Turbo 4|8ce|u8?2|
+Cars>Turbo 5|8cf|u8?2|
+Cars>Turbo 6|8d0|u8?2|
+Cars>Sports 1|8d7|u8?2|
+Cars>Sports 2|8d8|u8?2|
+Cars>Sports 3|8d9|u8?2|
+Cars>Sports 4|8da|u8?2|
+Cars>Sports 5|8db|u8?2|
+Cars>Sports 6|8dc|u8?2|
+Cars>Compact 1|8e3|u8?2|
+Cars>Compact 2|8e4|u8?2|
+Cars>Compact 3|8e5|u8?2|
+Cars>Compact 4|8e6|u8?2|
+Cars>Compact 5|8e7|u8?2|
+Cars>Compact 6|8e8|u8?2|

@@ -1,0 +1,110 @@
+!kind|Activision Anthology save
+!size|728
+!is|0|000000000100000000000000
+!is|468|0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+!le|9c|u32|100|4|3
+!le|f4|u32|1|10|11
+!le|1b4|u32|1|10|44
+!le|c|u32|1|4|15
+Modes>Cube|c|u32?1|
+Modes>Ricochet|10|u32?1|
+Modes>Whirl|14|u32?1|
+Modes>Bungee|18|u32?1|
+Modes>Tilt-O-Vision|1c|u32?1|
+Modes>Motion Blur|20|u32?1|
+Modes>Breathing|24|u32?1|
+Modes>Warped|28|u32?1|
+Modes>Distortion|2c|u32?1|
+Modes>Starfield|30|u32?1|
+Modes>Hyperspace|34|u32?1|
+Modes>V-Hold|38|u32?1|
+Modes>Multi-Screen|3c|u32?1|
+Modes>Disco|40|u32?1|
+Modes>Cloud-Cover|44|u32?1|
+Commercials>Atlantis|f4|u32?1|
+Commercials>Barnstorming|104|u32?1|
+Commercials>Beamrider|114|u32?1|
+Commercials>Boxing|134|u32?1|
+Commercials>Bridge|144|u32?1|
+Commercials>Checkers|154|u32?1|
+Commercials>Chopper Command|164|u32?1|
+Commercials>Commando|174|u32?1|
+Commercials>Cosmic Commuter|184|u32?1|
+Commercials>Crackpots|194|u32?1|
+Commercials>Demon Attack|1b4|u32?1|
+Commercials>Dolphin|1c4|u32?1|
+Commercials>Dragster|1e4|u32?1|
+Commercials>Enduro|1f4|u32?1|
+Commercials>Fishing Derby|214|u32?1|
+Commercials>Freeway|224|u32?1|
+Commercials>Frostbite|244|u32?1|
+Commercials>Grand Prix|264|u32?1|
+Commercials>H.E.R.O.|274|u32?1|
+Commercials>Ice Hockey|284|u32?1|
+Commercials>Kabobber|294|u32?1|
+Commercials>Kaboom!|2a4|u32?1|
+Commercials>Keystone Kapers|2b4|u32?1|
+Commercials>Laser Blast|2c4|u32?1|
+Commercials>Megamania|2d4|u32?1|
+Commercials>Moonsweeper|2e4|u32?1|
+Commercials>Oink!|2f4|u32?1|
+Commercials>Baseball|304|u32?1|
+Commercials>Pitfall!|314|u32?1|
+Commercials>Pitfall II|324|u32?1|
+Commercials>Plaque Attack|334|u32?1|
+Commercials>Pressure Cooker|344|u32?1|
+Commercials>Private Eye|354|u32?1|
+Commercials>Title Match Wrestling|364|u32?1|
+Commercials>River Raid|384|u32?1|
+Commercials>River Raid II|394|u32?1|
+Commercials>Robot Tank|3a4|u32?1|
+Commercials>Seaquest|3b4|u32?1|
+Commercials>Skiing|3d4|u32?1|
+Commercials>Sky Jinks|3e4|u32?1|
+Commercials>Space Shuttle|3f4|u32?1|
+Commercials>Spider Fighter|404|u32?1|
+Commercials>Stampede|424|u32?1|
+Commercials>Starmaster|434|u32?1|
+Commercials>Tennis|444|u32?1|
+Commercials>Thwocker|454|u32?1|
+Commercials>Tomcat|464|u32?1|
+Patches>Barnstorming|100|u8?4|
+Patches>Beamrider|110|u8?1|
+Patches>Chopper Command|160|u8?2|
+Patches>Crackpots|190|u8?27|
+Patches>Decathlon 1|1a4|u8?5|
+Patches>Decathlon 2|1a5|u8?6|
+Patches>Decathlon 3|1a6|u8?7|
+Patches>Dolphin 1|1c0|u8?8|
+Patches>Dolphin 2|1c1|u8?20|
+Patches>Dragster|1e0|u8?21|
+Patches>Enduro|1f0|u8?22|
+Patches>Freeway|220|u8?24|
+Patches>Frostbite|240|u8?23|
+Patches>Grand Prix|260|u8?25|
+Patches>H.E.R.O.|270|u8?9|
+Patches>Ice Hockey|280|u8?3|
+Patches>Kaboom!|2a0|u8?10|
+Patches>Keystone Kapers|2b0|u8?26|
+Patches>Laser Blast|2c0|u8?11|
+Patches>Megamania|2d0|u8?18|
+Patches>Oink!|2f0|u8?12|
+Patches>Pitfall!|310|u8?32|
+Patches>Plaque Attack|330|u8?28|
+Patches>Pressure Cooker|340|u8?33|
+Patches>Private Eye|350|u8?13|
+Patches>River Raid|380|u8?34|
+Patches>Robot Tank|3a0|u8?19|
+Patches>Seaquest|3b0|u8?35|
+Patches>Skiing|3d0|u8?31|
+Patches>Sky Jinks|3e0|u8?30|
+Patches>Space Shuttle 1|3f0|u8?15|
+Patches>Space Shuttle 2|3f1|u8?29|
+Patches>Spider Fighter|400|u8?16|
+Patches>Stampede|420|u8?14|
+Patches>Starmaster 1|430|u8?37|
+Patches>Starmaster 2|431|u8?38|
+Patches>Starmaster 3|432|u8?39|
+Patches>Starmaster 4|433|u8?40|
+Patches>Tennis|440|u8?17|
+Patches>Tomcat|460|u8?36|

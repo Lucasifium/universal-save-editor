@@ -1,0 +1,32 @@
+!kind|Shaun Palmer's Pro Snowboarder save
+!size|1668
+!has|ACT
+!le|788|u16|511|4|8
+!le|7c8|u32|10|4|5
+!le|6a0|u32|1|4|10
+Cheats>Kid Mode|6a0|u32?1|
+Cheats>Always Special|6a4|u32?1|
+Cheats>Perfect Balance|6a8|u32?1|
+Cheats>Super Spin|6ac|u32?1|
+Cheats>Half Gravity|6b0|u32?1|
+Cheats>Quickie Tricks|6b4|u32?1|
+Cheats>Double Speed|6b8|u32?1|
+Cheats>Big Head|6bc|u32?1|
+Cheats>Metallic Boarder|6c0|u32?1|
+Cheats>Flipside|6c4|u32?1|
+Movies>Movies|768|u16*7fff|
+%Riders|788|74|Shaun Palmer=0|Tommy Czeschin=1|Jimmy Halopoff=2|Shaun White=3|Leslee Olson=4|Drew Neilson=5|Ross Powers=6|Tara Dakides=7|Ingemar Backman=8|Markus Hurme=9|Cory Nastazio=10
+Ollie|40|u32|0..10
+Spin|44|u32|0..10
+Speed|48|u32|0..10
+Land|4c|u32|0..10
+Balance|50|u32|0..10
+Norden|0|u16*1ff|
+Aspen|4|u16*1ff|
+Kirkwood|8|u16*1ff|
+South Lake Tahoe|c|u16*1ff|
+Snowbird|10|u16*1ff|
+Tahoe City|14|u16*1ff|
+Mt. Hood|18|u16*1ff|
+Anaheim|1c|u16*1ff|
+%

@@ -1,0 +1,81 @@
+name = "Zelda II: The Adventure of Link (NES, emulator saves)"
+tab = "Link"
+accent = [60, 130, 60]
+kind = "Zelda II save"
+markers = ["/Info/Slots in use"]
+subtitle = "An NES save from an emulator or a cartridge. You can change levels, containers, spells, items, and sword techniques."
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Attack level", "/Slot 1/Link/Attack level"],
+    ["Magic level", "/Slot 1/Link/Magic level"],
+    ["Life level", "/Slot 1/Link/Life level"],
+    ["Heart containers", "/Slot 1/Link/Heart containers"],
+    ["Magic containers", "/Slot 1/Link/Magic containers"],
+    ["Crystals left to place", "/Slot 1/Link/Crystals left to place"],
+    ["Upward thrust", "/Slot 1/Link/Upward thrust"],
+    ["Downward thrust", "/Slot 1/Link/Downward thrust"],
+]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Attack level", "/Slot 2/Link/Attack level"],
+    ["Magic level", "/Slot 2/Link/Magic level"],
+    ["Life level", "/Slot 2/Link/Life level"],
+    ["Heart containers", "/Slot 2/Link/Heart containers"],
+    ["Magic containers", "/Slot 2/Link/Magic containers"],
+    ["Crystals left to place", "/Slot 2/Link/Crystals left to place"],
+    ["Upward thrust", "/Slot 2/Link/Upward thrust"],
+    ["Downward thrust", "/Slot 2/Link/Downward thrust"],
+]
+
+[[sections]]
+title = "Slot 3"
+rows = [
+    ["Attack level", "/Slot 3/Link/Attack level"],
+    ["Magic level", "/Slot 3/Link/Magic level"],
+    ["Life level", "/Slot 3/Link/Life level"],
+    ["Heart containers", "/Slot 3/Link/Heart containers"],
+    ["Magic containers", "/Slot 3/Link/Magic containers"],
+    ["Crystals left to place", "/Slot 3/Link/Crystals left to place"],
+    ["Upward thrust", "/Slot 3/Link/Upward thrust"],
+    ["Downward thrust", "/Slot 3/Link/Downward thrust"],
+]
+
+[[tables]]
+title = "Slot 1: spells"
+path = "/Slot 1/Spells"
+name = []
+cols = [["Learned", ""]]
+
+[[tables]]
+title = "Slot 1: items"
+path = "/Slot 1/Items"
+name = []
+cols = [["Owned", ""]]
+
+[[tables]]
+title = "Slot 2: spells"
+path = "/Slot 2/Spells"
+name = []
+cols = [["Learned", ""]]
+
+[[tables]]
+title = "Slot 2: items"
+path = "/Slot 2/Items"
+name = []
+cols = [["Owned", ""]]
+
+[[tables]]
+title = "Slot 3: spells"
+path = "/Slot 3/Spells"
+name = []
+cols = [["Learned", ""]]
+
+[[tables]]
+title = "Slot 3: items"
+path = "/Slot 3/Items"
+name = []
+cols = [["Owned", ""]]

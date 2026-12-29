@@ -1,0 +1,27 @@
+name = "Mario Party 4"
+tab = "Statistics"
+accent = [210, 50, 50]
+kind = "Mario Party 4 save"
+markers = []
+subtitle = '''Close the emulator first.'''
+
+[[sections]]
+title = "Statistics"
+rows = [
+    ["Total stars", "/Statistics/Total stars"],
+]
+
+[[tables]]
+title = "Boards"
+path = "/Boards"
+cols = [["Times played", "/Times played"], ["Most stars", "/Most stars"], ["Most coins", "/Most coins"]]
+
+[[tables]]
+title = "Wins"
+path = "/Wins"
+cols = [["Wins", ""]]
+
+[[tables]]
+title = "Presents"
+path = "/Presents"
+cols = [["Unlocked", ""]]

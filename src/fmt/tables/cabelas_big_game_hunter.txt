@@ -1,0 +1,18 @@
+!kind|Cabela's Big Game Hunter save
+!size|f60
+!size|e88
+!text|0|BGH save 2.3
+!ccitt|14|-4|-4
+General>Money|9c|u32|0..99999999
+Hunting areas>Alaska|afc|u8?1|
+Hunting areas>Alberta|afd|u8?1|
+Hunting areas>Arizona|afe|u8?1|
+Hunting areas>British Columbia|aff|u8?1|
+Hunting areas>Montana|b00|u8?1|
+Hunting areas>Northwest|b01|u8?1|
+Hunting areas>Quebec|b02|u8?1|
+Hunting areas>Texas|b03|u8?1|
+Options>Trophy beacon|2c4|u32?1|
+Options>Auto claim|2c8|u32?1|
+Options>Bullet camera|2cc|u32?1|
+Options>Vibration|2d0|u32?1|

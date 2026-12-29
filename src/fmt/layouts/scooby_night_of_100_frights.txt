@@ -1,0 +1,26 @@
+Supplies>Scooby Snacks|4|u32:1:31|0..99999
+Supplies>Bubble gum|14|u32:1:31|0..75
+Supplies>Bubble gum limit|1c|u32:1:31|-
+Supplies>Soap|18|u32:1:31|0..65
+Supplies>Soap limit|20|u32:1:31|-
+Monster tokens>Token 1|10|w1
+Monster tokens>Token 2|10|w2
+Monster tokens>Token 3|10|w3
+Monster tokens>Token 4|10|w4
+Monster tokens>Token 5|10|w5
+Monster tokens>Token 6|10|w6
+Monster tokens>Token 7|10|w7
+Monster tokens>Token 8|10|w8
+Monster tokens>Token 9|10|w9
+Monster tokens>Token 10|10|w10
+Monster tokens>Token 11|10|w11
+Monster tokens>Token 12|10|w12
+Monster tokens>Token 13|10|w13
+Monster tokens>Token 14|10|w14
+Monster tokens>Token 15|10|w15
+Monster tokens>Token 16|10|w16
+Monster tokens>Token 17|10|w17
+Monster tokens>Token 18|10|w18
+Monster tokens>Token 19|10|w19
+Monster tokens>Token 20|10|w20
+Monster tokens>Token 21|10|w21

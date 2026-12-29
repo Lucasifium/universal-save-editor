@@ -1,0 +1,70 @@
+!kind|Rumble Racing save
+!size|2544
+!text|180|Rumble1
+!placesum|u16|u8|0|2540|2540
+!sum|u16|u8|0|2540|2542
+@on|0=No|1=Yes
+Cars>The Banger|1a|u8|@on
+Cars>Silver Streak|1d|u8|@on
+Cars>Widow Maker|20|u8|@on
+Cars>Serpent|23|u8|@on
+Cars>Mantee|26|u8|@on
+Cars>Muscle Car|29|u8|@on
+Cars>Tiberius|2c|u8|@on
+Cars>Maniac|2f|u8|@on
+Cars>Van Go|32|u8|@on
+Cars>Ho-en-ator|35|u8|@on
+Cars>Purple Haze|38|u8|@on
+Cars>Dragon|3b|u8|@on
+Cars>Mandrake|3e|u8|@on
+Cars>Maelstrom|41|u8|@on
+Cars>Cataclysm|44|u8|@on
+Cars>Escargot|47|u8|@on
+Cars>El Diablo|4a|u8|@on
+Cars>Road Kill|4d|u8|@on
+Cars>Jolly Roger|50|u8|@on
+Cars>Malice|53|u8|@on
+Cars>Direwolf|56|u8|@on
+Cars>Blue Devil|59|u8|@on
+Cars>Cobalt|5c|u8|@on
+Cars>Revolution|5f|u8|@on
+Cars>High Roller|62|u8|@on
+Cars>Stinger|65|u8|@on
+Cars>Buck Shot|68|u8|@on
+Cars>Sporticus|6b|u8|@on
+Cars>Gamecus|6e|u8|@on
+Cars>Van Itty|71|u8|@on
+Cars>Redneck Rocket|74|u8|@on
+Cars>Thor|77|u8|@on
+Cars>Road Trip|7a|u8|@on
+Cars>Interceptor|7d|u8|@on
+Cars>XXS-Tomcat|80|u8|@on
+Cars>Vortex|83|u8|@on
+Tracks>Flip Out|86|u8|@on
+Tracks>The Gauntlet|87|u8|@on
+Tracks>Passing Through|88|u8|@on
+Tracks>Falls Down|89|u8|@on
+Tracks>Touch and Go|8a|u8|@on
+Tracks>Car Go|8b|u8|@on
+Tracks>Sun Burn|8c|u8|@on
+Tracks>Surf and Turf|8d|u8|@on
+Tracks>So Refined|8e|u8|@on
+Tracks>Coal Cuts|8f|u8|@on
+Tracks>True Grits|90|u8|@on
+Tracks>Over Easy|91|u8|@on
+Tracks>Circus Minimus|92|u8|@on
+Tracks>Outer Limits|93|u8|@on
+Tracks>Wild Kingdom|94|u8|@on
+Cups>Rookie Cup 1|96|u16|@on
+Cups>Rookie Cup 2|a4|u16|@on
+Cups>EA Rookie Cup|b2|u16|@on
+Cups>Pro Cup 1|c0|u16|@on
+Cups>Pro Cup 2|ce|u16|@on
+Cups>Pro Cup 3|dc|u16|@on
+Cups>EA Pro Cup|ea|u16|@on
+Cups>Elite Cup 1|f8|u16|@on
+Cups>Elite Cup 2|106|u16|@on
+Cups>Elite Cup 3|114|u16|@on
+Cups>Elite Cup 4|122|u16|@on
+Cups>EA Elite Cup|130|u16|@on
+Cups>EA Stunt Cup|13e|u16|@on
