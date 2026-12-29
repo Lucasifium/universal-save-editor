@@ -72881,6 +72881,54 @@ Game screen: the gold, evilness and mana in store
 Game screen: how hungry the cubs are, and the results shown at the end
 = Spielansicht: wie hungrig die Welpen sind und die Ergebnisse am Ende
 
+Chapters started
+= Begonnene Kapitel
+
+Chapters finished
+= Beendete Kapitel
+
+Teleporters
+= Teleporter
+
+Assignments
+= Aufträge
+
+Cycles
+= Zyklen
+
+Symbols
+= Symbole
+
+Reactors
+= Reaktoren
+
+Best cycles
+= Beste Zyklen
+
+Best symbols
+= Beste Symbole
+
+Best reactors
+= Beste Reaktoren
+
+SG_GameState_<n>.sav from HellPie\Saved\SaveGames in the game's folder. The horns, levels, challenges and teleporters you have. You can add missing ones, not take any away. Close the game first.
+= SG_GameState_<n>.sav aus HellPie\Saved\SaveGames im Ordner des Spiels. Die Hörner, Level, Herausforderungen und Teleporter, die du hast. Fehlende lassen sich hinzufügen, aber keine wegnehmen. Schließe zuerst das Spiel.
+
+SaveGame.sav. The chapters you have started and finished, and the baby's skins. You can add missing ones, not take any away. Close the game first.
+= SaveGame.sav. Die begonnenen und beendeten Kapitel und die Skins des Babys. Fehlende lassen sich hinzufügen, aber keine wegnehmen. Schließe zuerst das Spiel.
+
+000.user from %LOCALAPPDATA%\Zachtronics Industries\SpaceChem\save. Whether each assignment is passed, and its cycles, symbols and reactors. Close the game first.
+= 000.user aus %LOCALAPPDATA%\Zachtronics Industries\SpaceChem\save. Ob jeder Auftrag bestanden ist, und seine Zyklen, Symbole und Reaktoren. Schließe zuerst das Spiel.
+
+Game screen: horns, levels, challenges and teleporters to unlock
+= Spielansicht: Hörner, Level, Herausforderungen und Teleporter zum Freischalten
+
+Game screen: chapters started and finished, and skins to unlock
+= Spielansicht: begonnene und beendete Kapitel sowie Skins zum Freischalten
+
+Game screen: every assignment, with its cycles, symbols and reactors
+= Spielansicht: jeder Auftrag mit seinen Zyklen, Symbolen und Reaktoren
+
 Game screen: the gold on each tile of your dungeon
 = Spielansicht: das Gold auf jedem Feld deines Dungeons
 

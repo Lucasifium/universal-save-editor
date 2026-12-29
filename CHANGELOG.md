@@ -10,6 +10,9 @@
 - New game: Ultimate Chicken Horse (characters, levels and statistics).
 - New game: CONSCRIPT (health, cigarettes, scrap, ink and the bag).
 - New game: Dungeons 2 (the gold on each tile of the dungeon).
+- New game: Hell Pie (horns, levels, challenges and teleporters to unlock).
+- New game: The Baby in Yellow (chapters and skins to unlock).
+- New game: SpaceChem (every assignment and its results).
 - New game: Xenonauts 2 (funds, operation points, regions and every soldier's stats).
 - New game: Blood West (health, stamina and the stacks in the bag).
 - New game: Prodeus (health, armor, ore and the moves from the shop).

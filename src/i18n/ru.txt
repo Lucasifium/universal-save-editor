@@ -72877,6 +72877,54 @@ Game screen: the gold, evilness and mana in store
 Game screen: how hungry the cubs are, and the results shown at the end
 = Экран игры: голод лисят и итоги в конце
 
+Chapters started
+= Начатые главы
+
+Chapters finished
+= Пройденные главы
+
+Teleporters
+= Телепорты
+
+Assignments
+= Задания
+
+Cycles
+= Циклы
+
+Symbols
+= Символы
+
+Reactors
+= Реакторы
+
+Best cycles
+= Рекорд по циклам
+
+Best symbols
+= Рекорд по символам
+
+Best reactors
+= Рекорд по реакторам
+
+SG_GameState_<n>.sav from HellPie\Saved\SaveGames in the game's folder. The horns, levels, challenges and teleporters you have. You can add missing ones, not take any away. Close the game first.
+= SG_GameState_<n>.sav из HellPie\Saved\SaveGames в папке игры. Рога, уровни, испытания и телепорты, которые у вас есть. Недостающие можно добавить, но убрать ничего нельзя. Сначала закройте игру.
+
+SaveGame.sav. The chapters you have started and finished, and the baby's skins. You can add missing ones, not take any away. Close the game first.
+= SaveGame.sav. Начатые и пройденные главы и облики малыша. Недостающие можно добавить, но убрать ничего нельзя. Сначала закройте игру.
+
+000.user from %LOCALAPPDATA%\Zachtronics Industries\SpaceChem\save. Whether each assignment is passed, and its cycles, symbols and reactors. Close the game first.
+= 000.user из %LOCALAPPDATA%\Zachtronics Industries\SpaceChem\save. Пройдено ли каждое задание, его циклы, символы и реакторы. Сначала закройте игру.
+
+Game screen: horns, levels, challenges and teleporters to unlock
+= Экран игры: рога, уровни, испытания и телепорты для разблокировки
+
+Game screen: chapters started and finished, and skins to unlock
+= Экран игры: начатые и пройденные главы и облики для разблокировки
+
+Game screen: every assignment, with its cycles, symbols and reactors
+= Экран игры: каждое задание с его циклами, символами и реакторами
+
 Game screen: the gold on each tile of your dungeon
 = Экран игры: золото на каждой клетке вашего подземелья
 

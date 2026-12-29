@@ -72879,6 +72879,54 @@ Game screen: the gold, evilness and mana in store
 Game screen: how hungry the cubs are, and the results shown at the end
 = Pantalla del juego: el hambre de los cachorros y los resultados del final
 
+Chapters started
+= Capítulos empezados
+
+Chapters finished
+= Capítulos terminados
+
+Teleporters
+= Teletransportadores
+
+Assignments
+= Encargos
+
+Cycles
+= Ciclos
+
+Symbols
+= Símbolos
+
+Reactors
+= Reactores
+
+Best cycles
+= Mejor marca de ciclos
+
+Best symbols
+= Mejor marca de símbolos
+
+Best reactors
+= Mejor marca de reactores
+
+SG_GameState_<n>.sav from HellPie\Saved\SaveGames in the game's folder. The horns, levels, challenges and teleporters you have. You can add missing ones, not take any away. Close the game first.
+= SG_GameState_<n>.sav de HellPie\Saved\SaveGames, en la carpeta del juego. Los cuernos, niveles, desafíos y teletransportadores que tienes. Puedes añadir los que faltan, no quitar ninguno. Cierra primero el juego.
+
+SaveGame.sav. The chapters you have started and finished, and the baby's skins. You can add missing ones, not take any away. Close the game first.
+= SaveGame.sav. Los capítulos empezados y terminados, y los aspectos del bebé. Puedes añadir los que faltan, no quitar ninguno. Cierra primero el juego.
+
+000.user from %LOCALAPPDATA%\Zachtronics Industries\SpaceChem\save. Whether each assignment is passed, and its cycles, symbols and reactors. Close the game first.
+= 000.user de %LOCALAPPDATA%\Zachtronics Industries\SpaceChem\save. Si cada encargo está superado, y sus ciclos, símbolos y reactores. Cierra primero el juego.
+
+Game screen: horns, levels, challenges and teleporters to unlock
+= Pantalla del juego: cuernos, niveles, desafíos y teletransportadores por desbloquear
+
+Game screen: chapters started and finished, and skins to unlock
+= Pantalla del juego: capítulos empezados y terminados, y aspectos por desbloquear
+
+Game screen: every assignment, with its cycles, symbols and reactors
+= Pantalla del juego: cada encargo, con sus ciclos, símbolos y reactores
+
 Game screen: the gold on each tile of your dungeon
 = Pantalla del juego: el oro de cada casilla de tu mazmorra
 

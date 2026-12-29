@@ -72878,6 +72878,54 @@ Game screen: the gold, evilness and mana in store
 Game screen: how hungry the cubs are, and the results shown at the end
 = Oyun ekranı: yavruların açlığı ve sondaki sonuçlar
 
+Chapters started
+= Başlanan bölümler
+
+Chapters finished
+= Bitirilen bölümler
+
+Teleporters
+= Işınlayıcılar
+
+Assignments
+= Ödevler
+
+Cycles
+= Döngüler
+
+Symbols
+= Semboller
+
+Reactors
+= Reaktörler
+
+Best cycles
+= En iyi döngü
+
+Best symbols
+= En iyi sembol
+
+Best reactors
+= En iyi reaktör
+
+SG_GameState_<n>.sav from HellPie\Saved\SaveGames in the game's folder. The horns, levels, challenges and teleporters you have. You can add missing ones, not take any away. Close the game first.
+= Oyun klasöründeki HellPie\Saved\SaveGames içinden SG_GameState_<n>.sav. Sahip olduğunuz boynuzlar, bölümler, meydan okumalar ve ışınlayıcılar. Eksik olanları ekleyebilirsiniz, hiçbirini kaldıramazsınız. Önce oyunu kapatın.
+
+SaveGame.sav. The chapters you have started and finished, and the baby's skins. You can add missing ones, not take any away. Close the game first.
+= SaveGame.sav. Başladığınız ve bitirdiğiniz bölümler ile bebeğin görünümleri. Eksik olanları ekleyebilirsiniz, hiçbirini kaldıramazsınız. Önce oyunu kapatın.
+
+000.user from %LOCALAPPDATA%\Zachtronics Industries\SpaceChem\save. Whether each assignment is passed, and its cycles, symbols and reactors. Close the game first.
+= %LOCALAPPDATA%\Zachtronics Industries\SpaceChem\save klasöründeki 000.user. Her ödevin geçilip geçilmediği, döngüleri, sembolleri ve reaktörleri. Önce oyunu kapatın.
+
+Game screen: horns, levels, challenges and teleporters to unlock
+= Oyun ekranı: açılacak boynuzlar, bölümler, meydan okumalar ve ışınlayıcılar
+
+Game screen: chapters started and finished, and skins to unlock
+= Oyun ekranı: başlanan ve bitirilen bölümler ile açılacak görünümler
+
+Game screen: every assignment, with its cycles, symbols and reactors
+= Oyun ekranı: döngüleri, sembolleri ve reaktörleriyle her ödev
+
 Game screen: the gold on each tile of your dungeon
 = Oyun ekranı: zindanınızın her karesindeki altın
 

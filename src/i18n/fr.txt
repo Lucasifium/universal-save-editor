@@ -72878,6 +72878,54 @@ Game screen: the gold, evilness and mana in store
 Game screen: how hungry the cubs are, and the results shown at the end
 = Écran de jeu : la faim des petits et les résultats de la fin
 
+Chapters started
+= Chapitres commencés
+
+Chapters finished
+= Chapitres terminés
+
+Teleporters
+= Téléporteurs
+
+Assignments
+= Missions confiées
+
+Cycles
+= Cycles
+
+Symbols
+= Symboles
+
+Reactors
+= Réacteurs
+
+Best cycles
+= Meilleur nombre de cycles
+
+Best symbols
+= Meilleur nombre de symboles
+
+Best reactors
+= Meilleur nombre de réacteurs
+
+SG_GameState_<n>.sav from HellPie\Saved\SaveGames in the game's folder. The horns, levels, challenges and teleporters you have. You can add missing ones, not take any away. Close the game first.
+= SG_GameState_<n>.sav de HellPie\Saved\SaveGames dans le dossier du jeu. Les cornes, niveaux, défis et téléporteurs que vous avez. Vous pouvez ajouter ceux qui manquent, pas en retirer. Fermez d'abord le jeu.
+
+SaveGame.sav. The chapters you have started and finished, and the baby's skins. You can add missing ones, not take any away. Close the game first.
+= SaveGame.sav. Les chapitres commencés et terminés, et les apparences du bébé. Vous pouvez ajouter ceux qui manquent, pas en retirer. Fermez d'abord le jeu.
+
+000.user from %LOCALAPPDATA%\Zachtronics Industries\SpaceChem\save. Whether each assignment is passed, and its cycles, symbols and reactors. Close the game first.
+= 000.user de %LOCALAPPDATA%\Zachtronics Industries\SpaceChem\save. La réussite de chaque mission confiée, avec ses cycles, symboles et réacteurs. Fermez d'abord le jeu.
+
+Game screen: horns, levels, challenges and teleporters to unlock
+= Écran de jeu : cornes, niveaux, défis et téléporteurs à débloquer
+
+Game screen: chapters started and finished, and skins to unlock
+= Écran de jeu : chapitres commencés et terminés, et apparences à débloquer
+
+Game screen: every assignment, with its cycles, symbols and reactors
+= Écran de jeu : chaque mission confiée, avec ses cycles, symboles et réacteurs
+
 Game screen: the gold on each tile of your dungeon
 = Écran de jeu : l'or sur chaque case de votre donjon
 

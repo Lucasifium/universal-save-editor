@@ -72879,6 +72879,54 @@ Game screen: the gold, evilness and mana in store
 Game screen: how hungry the cubs are, and the results shown at the end
 = ゲーム画面：子ギツネの空腹度と最後の結果
 
+Chapters started
+= 始めたチャプター
+
+Chapters finished
+= 終えたチャプター
+
+Teleporters
+= テレポーター
+
+Assignments
+= 課題
+
+Cycles
+= サイクル
+
+Symbols
+= シンボル
+
+Reactors
+= リアクター
+
+Best cycles
+= 最少サイクル
+
+Best symbols
+= 最少シンボル
+
+Best reactors
+= 最少リアクター
+
+SG_GameState_<n>.sav from HellPie\Saved\SaveGames in the game's folder. The horns, levels, challenges and teleporters you have. You can add missing ones, not take any away. Close the game first.
+= ゲームのフォルダーの HellPie\Saved\SaveGames にある SG_GameState_<n>.sav。持っている角、レベル、チャレンジ、テレポーター。足りないものは追加できますが、取り除くことはできません。先にゲームを終了してください。
+
+SaveGame.sav. The chapters you have started and finished, and the baby's skins. You can add missing ones, not take any away. Close the game first.
+= SaveGame.sav。始めたチャプターと終えたチャプター、赤ちゃんのスキン。足りないものは追加できますが、取り除くことはできません。先にゲームを終了してください。
+
+000.user from %LOCALAPPDATA%\Zachtronics Industries\SpaceChem\save. Whether each assignment is passed, and its cycles, symbols and reactors. Close the game first.
+= %LOCALAPPDATA%\Zachtronics Industries\SpaceChem\save の 000.user。各課題の合否と、サイクル、シンボル、リアクターの数。先にゲームを終了してください。
+
+Game screen: horns, levels, challenges and teleporters to unlock
+= ゲーム画面：解除できる角、レベル、チャレンジ、テレポーター
+
+Game screen: chapters started and finished, and skins to unlock
+= ゲーム画面：始めたチャプターと終えたチャプター、解除できるスキン
+
+Game screen: every assignment, with its cycles, symbols and reactors
+= ゲーム画面：すべての課題とそのサイクル、シンボル、リアクター
+
 Game screen: the gold on each tile of your dungeon
 = ゲーム画面：ダンジョンの各マスにあるゴールド
 

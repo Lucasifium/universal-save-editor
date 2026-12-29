@@ -72881,6 +72881,54 @@ Game screen: the gold, evilness and mana in store
 Game screen: how hungry the cubs are, and the results shown at the end
 = Ekran gry: głód młodych i wyniki na końcu
 
+Chapters started
+= Rozpoczęte rozdziały
+
+Chapters finished
+= Ukończone rozdziały
+
+Teleporters
+= Teleportery
+
+Assignments
+= Zlecenia
+
+Cycles
+= Cykle
+
+Symbols
+= Symbole
+
+Reactors
+= Reaktory
+
+Best cycles
+= Najlepszy wynik cykli
+
+Best symbols
+= Najlepszy wynik symboli
+
+Best reactors
+= Najlepszy wynik reaktorów
+
+SG_GameState_<n>.sav from HellPie\Saved\SaveGames in the game's folder. The horns, levels, challenges and teleporters you have. You can add missing ones, not take any away. Close the game first.
+= SG_GameState_<n>.sav z HellPie\Saved\SaveGames w folderze gry. Rogi, poziomy, wyzwania i teleportery, które masz. Brakujące można dodać, ale żadnych nie można odebrać. Najpierw zamknij grę.
+
+SaveGame.sav. The chapters you have started and finished, and the baby's skins. You can add missing ones, not take any away. Close the game first.
+= SaveGame.sav. Rozpoczęte i ukończone rozdziały oraz skórki dziecka. Brakujące można dodać, ale żadnych nie można odebrać. Najpierw zamknij grę.
+
+000.user from %LOCALAPPDATA%\Zachtronics Industries\SpaceChem\save. Whether each assignment is passed, and its cycles, symbols and reactors. Close the game first.
+= 000.user z %LOCALAPPDATA%\Zachtronics Industries\SpaceChem\save. Czy każde zlecenie jest zaliczone oraz jego cykle, symbole i reaktory. Najpierw zamknij grę.
+
+Game screen: horns, levels, challenges and teleporters to unlock
+= Ekran gry: rogi, poziomy, wyzwania i teleportery do odblokowania
+
+Game screen: chapters started and finished, and skins to unlock
+= Ekran gry: rozpoczęte i ukończone rozdziały oraz skórki do odblokowania
+
+Game screen: every assignment, with its cycles, symbols and reactors
+= Ekran gry: każde zlecenie z jego cyklami, symbolami i reaktorami
+
 Game screen: the gold on each tile of your dungeon
 = Ekran gry: złoto na każdym polu twojego lochu
 

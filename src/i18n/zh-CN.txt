@@ -72874,6 +72874,54 @@ Game screen: the gold, evilness and mana in store
 Game screen: how hungry the cubs are, and the results shown at the end
 = 游戏画面：幼崽的饥饿度和结尾的结果
 
+Chapters started
+= 已开始的章节
+
+Chapters finished
+= 已完成的章节
+
+Teleporters
+= 传送点
+
+Assignments
+= 课题
+
+Cycles
+= 循环数
+
+Symbols
+= 符号数
+
+Reactors
+= 反应器数
+
+Best cycles
+= 最佳循环数
+
+Best symbols
+= 最佳符号数
+
+Best reactors
+= 最佳反应器数
+
+SG_GameState_<n>.sav from HellPie\Saved\SaveGames in the game's folder. The horns, levels, challenges and teleporters you have. You can add missing ones, not take any away. Close the game first.
+= 游戏文件夹中 HellPie\Saved\SaveGames 里的 SG_GameState_<n>.sav。你拥有的角、关卡、挑战和传送点。可以添加缺少的，但不能移除。请先关闭游戏。
+
+SaveGame.sav. The chapters you have started and finished, and the baby's skins. You can add missing ones, not take any away. Close the game first.
+= SaveGame.sav。已开始和已完成的章节，以及宝宝的皮肤。可以添加缺少的，但不能移除。请先关闭游戏。
+
+000.user from %LOCALAPPDATA%\Zachtronics Industries\SpaceChem\save. Whether each assignment is passed, and its cycles, symbols and reactors. Close the game first.
+= %LOCALAPPDATA%\Zachtronics Industries\SpaceChem\save 中的 000.user。每个课题是否通过，以及它的循环数、符号数和反应器数。请先关闭游戏。
+
+Game screen: horns, levels, challenges and teleporters to unlock
+= 游戏画面：可解锁的角、关卡、挑战和传送点
+
+Game screen: chapters started and finished, and skins to unlock
+= 游戏画面：已开始和已完成的章节，以及可解锁的皮肤
+
+Game screen: every assignment, with its cycles, symbols and reactors
+= 游戏画面：每个课题及其循环数、符号数和反应器数
+
 Game screen: the gold on each tile of your dungeon
 = 游戏画面：地下城每个格子上的金币
 

@@ -72880,6 +72880,54 @@ Game screen: the gold, evilness and mana in store
 Game screen: how hungry the cubs are, and the results shown at the end
 = Tela do jogo: a fome dos filhotes e os resultados do fim
 
+Chapters started
+= Capítulos iniciados
+
+Chapters finished
+= Capítulos concluídos
+
+Teleporters
+= Teletransportadores
+
+Assignments
+= Tarefas
+
+Cycles
+= Ciclos
+
+Symbols
+= Símbolos
+
+Reactors
+= Reatores
+
+Best cycles
+= Recorde de ciclos
+
+Best symbols
+= Recorde de símbolos
+
+Best reactors
+= Recorde de reatores
+
+SG_GameState_<n>.sav from HellPie\Saved\SaveGames in the game's folder. The horns, levels, challenges and teleporters you have. You can add missing ones, not take any away. Close the game first.
+= SG_GameState_<n>.sav de HellPie\Saved\SaveGames na pasta do jogo. Os chifres, níveis, desafios e teletransportadores que você tem. Dá para adicionar os que faltam, mas não tirar nenhum. Feche o jogo primeiro.
+
+SaveGame.sav. The chapters you have started and finished, and the baby's skins. You can add missing ones, not take any away. Close the game first.
+= SaveGame.sav. Os capítulos iniciados e concluídos e os visuais do bebê. Dá para adicionar os que faltam, mas não tirar nenhum. Feche o jogo primeiro.
+
+000.user from %LOCALAPPDATA%\Zachtronics Industries\SpaceChem\save. Whether each assignment is passed, and its cycles, symbols and reactors. Close the game first.
+= 000.user de %LOCALAPPDATA%\Zachtronics Industries\SpaceChem\save. Se cada tarefa foi aprovada, e seus ciclos, símbolos e reatores. Feche o jogo primeiro.
+
+Game screen: horns, levels, challenges and teleporters to unlock
+= Tela do jogo: chifres, níveis, desafios e teletransportadores para desbloquear
+
+Game screen: chapters started and finished, and skins to unlock
+= Tela do jogo: capítulos iniciados e concluídos, e visuais para desbloquear
+
+Game screen: every assignment, with its cycles, symbols and reactors
+= Tela do jogo: cada tarefa, com seus ciclos, símbolos e reatores
+
 Game screen: the gold on each tile of your dungeon
 = Tela do jogo: o ouro em cada bloco da sua masmorra
 

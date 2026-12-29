@@ -3676,3 +3676,91 @@ pub const KILL_IT_WITH_FIRE_BATTERIES: &[(&str, &str)] = &[
     ("Apocalypse_01_Battery_8", "Apocalypse 1: battery 8"),
     ("Apocalypse_01_Battery_9", "Apocalypse 1: battery 9"),
 ];
+
+// Hell Pie and The Baby in Yellow: the names come from the ids in the save.
+pub const HELL_PIE_HORNS: &[(&str, &str)] = &[
+    ("EHornsType::DefaultHorns", "Default"),
+    ("EHornsType::SprintHorns", "Sprint"),
+    ("EHornsType::RamHorns", "Ram"),
+    ("EHornsType::LightHorns", "Light"),
+    ("EHornsType::ArmHorns", "Arm"),
+    ("EHornsType::GlideHorns", "Glide"),
+];
+
+pub const HELL_PIE_LEVELS: &[(&str, &str)] = &[
+    ("EHubLevel::Hell", "Hell"),
+    ("EHubLevel::Office", "Office"),
+    ("EHubLevel::BeachIsland", "Beach island"),
+    ("EHubLevel::Restaurant", "Restaurant"),
+    ("EHubLevel::Jungle", "Jungle"),
+    ("EHubLevel::Monastery", "Monastery"),
+];
+
+pub const HELL_PIE_CHALLENGES: &[(&str, &str)] = &[
+    ("00_Challenge", "Challenge 1"),
+    ("01_Challenge", "Challenge 2"),
+    ("02_Challenge", "Challenge 3"),
+    ("03_Challenge", "Challenge 4"),
+    ("04_Challenge", "Challenge 5"),
+    ("05_Challenge", "Challenge 6"),
+    ("06_Challenge", "Challenge 7"),
+];
+
+pub const HELL_PIE_TELEPORTERS: &[(&str, &str)] = &[
+    ("Office_0", "Office 1"),
+    ("Office_1", "Office 2"),
+    ("Office_2", "Office 3"),
+    ("Office_3", "Office 4"),
+    ("BeachIsland_0", "Beach island 1"),
+    ("BeachIsland_1", "Beach island 2"),
+    ("BeachIsland_2", "Beach island 3"),
+    ("BeachIsland_3", "Beach island 4"),
+    ("BeachIsland_4", "Beach island 5"),
+    ("BeachIsland_5", "Beach island 6"),
+    ("BeachIsland_6", "Beach island 7"),
+    ("BeachIsland_7", "Beach island 8"),
+    ("Restaurant_0", "Restaurant 1"),
+    ("Restaurant_1", "Restaurant 2"),
+    ("Restaurant_2", "Restaurant 3"),
+    ("Restaurant_3", "Restaurant 4"),
+    ("Restaurant_4", "Restaurant 5"),
+    ("Restaurant_5", "Restaurant 6"),
+    ("Restaurant_6", "Restaurant 7"),
+    ("Restaurant_7", "Restaurant 8"),
+    ("Jungle_0", "Jungle 1"),
+    ("Jungle_1", "Jungle 2"),
+    ("Jungle_3", "Jungle 4"),
+    ("Jungle_4", "Jungle 5"),
+    ("Jungle_5", "Jungle 6"),
+    ("Jungle_6", "Jungle 7"),
+    ("Monastery_0", "Monastery 1"),
+    ("Monastery_1", "Monastery 2"),
+    ("Monastery_2", "Monastery 3"),
+    ("Monastery_3", "Monastery 4"),
+    ("Monastery_4", "Monastery 5"),
+    ("Monastery_5", "Monastery 6"),
+];
+
+pub const BABY_IN_YELLOW_CHAPTERS: &[(&str, &str)] = &[
+    ("Christmas", "Christmas"),
+    ("House_Tutorial", "House: tutorial"),
+    ("House_Night1", "House: night 1"),
+    ("House_Night2", "House: night 2"),
+    ("House_Night3", "House: night 3"),
+    ("House_Escape", "House: escape"),
+    ("Escape_Floor1", "Escape: floor 1"),
+    ("Escape_Floor2", "Escape: floor 2"),
+    ("House_Lab", "House: lab"),
+    ("Lab_Basement", "Lab: basement"),
+    ("Lab_Experiments", "Lab: experiments"),
+    ("Lab_Confrontation", "Lab: confrontation"),
+    ("Daycare_Chapter1", "Daycare: chapter 1"),
+    ("Daycare_Chapter2", "Daycare: chapter 2"),
+    ("Daycare_Chapter3", "Daycare: chapter 3"),
+    ("Daycare_Epilogue", "Daycare: epilogue"),
+];
+
+pub const BABY_IN_YELLOW_SKINS: &[(&str, &str)] = &[
+    ("/Game/Data/BabySkins/DefaultBabySkin:DefaultBabySkin", "Default"),
+    ("/Game/Data/BabySkins/TuxedoBaseSkin:TuxedoBaseSkin", "Tuxedo"),
+];
