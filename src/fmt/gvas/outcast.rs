@@ -227,7 +227,7 @@ fn bag(records: Option<&Value>, name: &str) -> i64 {
     200 + 100 * limits.and_then(|l| l.get(name)).and_then(Value::as_i64).unwrap_or(0).clamp(0, 2)
 }
 
-/// A module is upgraded a whole step at a time.
+/// A module is upgraded a whole step at a time, and a record keeps its class.
 #[derive(Debug)]
 struct Steps;
 
@@ -236,6 +236,9 @@ impl Rules for Steps {
         vec![]
     }
     fn check(&self, ptr: &str, v: &Value, _: &Value) -> Result<(), String> {
+        if ptr.starts_with("/ObjectsRecord/") && ptr.ends_with("/Class") {
+            return Err("can't be changed".into());
+        }
         match ptr.starts_with("/Modules/") && v.as_f64().is_some_and(|n| n.fract() != 0.0) {
             true => Err("must be a whole number".into()),
             false => Ok(()),
