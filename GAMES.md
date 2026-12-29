@@ -153,7 +153,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>B</strong> (108)</summary>
+<summary><strong>B</strong> (109)</summary>
 
 | Game | Screen |
 |---|---|
@@ -173,6 +173,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Barotrauma | *Campaign*: money, levels passed and reputation with each faction. *Crew*: each hired crew member's experience, extra talent points, salary and skills. Works on the campaign's `.save`, multiplayer or single player. *Players* (`<name>_CharacterData.xml` of a multiplayer campaign): money, experience, talent points and skills, and the condition and quality of what they carry. |
 | Barrow Hill: The Dark Path | *Inventory*: which items you carry, and every variable of the story under its name in the game, from `save<NNN>.tdps`. |
 | Bastion | *The Kid*: fragments, and the upgrade items you hold for each weapon next to the upgrades it has, and the level of each building |
+| Baten Kaitos I & II HD Remaster | *Party*: money and the level, HP and stats of all six characters of the first game. |
 | Batman: Arkham Asylum | *Batman*: health and experience, with the level and the experience for the next one |
 | Batman: Arkham City | *Progress*: difficulty, experience, player level and the upgrades bought for Batman and Catwoman. A brand-new game has no experience to edit yet. |
 | Batman: Arkham Knight | *Riddler*: tick a Riddler Trophy, riddle, breakable object or bomb rioter as done in every area you have been to, and the hours played, from `BAK1Save<slot>x<number>.sgd`. What is already done stays done. |
@@ -413,7 +414,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>D</strong> (161)</summary>
+<summary><strong>D</strong> (162)</summary>
 
 | Game | Screen |
 |---|---|
@@ -561,6 +562,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Dune (1992) | *Arrakis*: spice, the skills, motivation and equipment of each Fremen troop, and the equipment, water and spice of every place. |
 | Dune II: The Building of a Dynasty | *Player*: the credits of your house. They stay even when the silos are full |
 | Dungeon Defenders | *Heroes*: each hero's level, experience and the points in their own and their towers' stats. `DunDefHeroes.dun` |
+| Dungeon Keeper | *Dungeon*: gold, and the rooms, spells, traps and doors you can use in the level, also in Deeper Dungeons. |
 | Dungeon Lords | *Hero*: gold, experience, advancement points, attributes, protections and all 43 skills. |
 | Dungeon Rats | *Fighters*: health, skill points, stats and skills of yourself, your companions and the other living fighters. |
 | Dungeon Siege | *Party*: gold, and each hero's Melee, Ranged, Nature magic, Combat magic, Strength, Dexterity and Intelligence up to 150, with experience and the character level kept in step. `*.dssave`, `*.dsasave` and `*.dsqsave` |
@@ -1209,14 +1211,36 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>N</strong> (57)</summary>
+<summary><strong>N</strong> (79)</summary>
 
 | Game | Screen |
 |---|---|
 | N.E.R.O.: Nothing Ever Remains Obscure | *Chapters*: the current chapter and how many chapters are open. |
+| Nancy Drew: Alibi in Ashes | *Puzzles*: which puzzles are solved, from `<name>.HiAshSave`. |
+| Nancy Drew: Danger on Deception Island | *Puzzles*: which puzzles are solved, with the play time shown, from `<name>.SAV`. |
+| Nancy Drew: Ghost Dogs of Moon Lake | *Puzzles*: which puzzles are solved, with the play time shown, from `NANDOG0.SAV` and up. |
+| Nancy Drew: Ghost of Thornton Hall | *Tasks*: what your phone can do and the list of tasks, from `<name>.HiGthSave`. |
+| Nancy Drew: Labyrinth of Lies | *Tasks*: what your phone can do and the list of tasks, from `<name>.HiLieSave`. |
 | Nancy Drew: Message in a Haunted Mansion | *Puzzles*: which puzzles are solved, with the play time shown, from `NANSTD0.SAV` and up. |
+| Nancy Drew: Ransom of the Seven Ships | *Puzzles*: which puzzles are solved, from `<name>.HiRanSave`. |
+| Nancy Drew: Sea of Darkness | *Money*: your money, what your phone can do and the list of tasks, from `<name>.HiSeaSave`. |
+| Nancy Drew: Secret of the Scarlet Hand | *Puzzles*: which puzzles are solved, with the play time shown, from `NANSSH0.SAV` and up. |
+| Nancy Drew: Secrets Can Kill Remastered | *Puzzles*: your money and which puzzles are solved, from `<name>.HiSckSave`. |
+| Nancy Drew: Shadow at the Water's Edge | *Puzzles*: which puzzles are solved, from `<name>.HiSawSave`. |
 | Nancy Drew: Stay Tuned for Danger | *Puzzles*: which puzzles are solved, with the play time shown, from `NANSTD0.SAV` and up. |
+| Nancy Drew: The Captive Curse | *Puzzles*: your money and which puzzles are solved, from `<name>.HiCapSave`. |
+| Nancy Drew: The Curse of Blackmoor Manor | *Puzzles*: which puzzles are solved, from `<name>.SAV`. |
+| Nancy Drew: The Deadly Device | *Puzzles*: which puzzles are solved and the list of tasks, from `<name>.HiDedSave`. |
+| Nancy Drew: The Final Scene | *Puzzles*: which puzzles are solved, with the play time shown, from `NANSTD0.SAV` and up. |
+| Nancy Drew: The Haunted Carousel | *Puzzles*: which puzzles are solved, with the play time shown, from `<name>.SAV`. |
+| Nancy Drew: The Haunting of Castle Malloy | *Puzzles*: which puzzles are solved, from `<name>.HiHauSave`. |
+| Nancy Drew: The Secret of Shadow Ranch | *Puzzles*: which puzzles are solved, with the play time shown, from `<name>.SAV`. |
+| Nancy Drew: The Shattered Medallion | *Tasks*: what your phone can do and the list of tasks, from `<name>.HiMedSave`. |
+| Nancy Drew: The Silent Spy | *Money*: your money, what your phone can do and the list of tasks, from `<name>.HiSpySave`. |
+| Nancy Drew: Tomb of the Lost Queen | *Puzzles*: which puzzles are solved and the list of tasks, from `<name>.HiTmbSave`. |
+| Nancy Drew: Trail of the Twister | *Puzzles*: your money and which puzzles are solved, from `<name>.HiTotSave`. |
 | Nancy Drew: Treasure in the Royal Tower | *Puzzles*: which puzzles are solved, with the play time shown, from `NANSTD0.SAV` and up. |
+| Nancy Drew: Warnings at Waverly Academy | *Puzzles*: which puzzles are solved, from `<name>.HiWacSave`. |
 | Naninovel games | *Story*: the story's numbers, flags and text variables with a filter, and what the game's own parts keep. *Shared file (`GlobalSave`)*: unlocked pictures and endings one by one or all at once. |
 | Napoleon: Total War | *Nation*: every nation's treasury, the men and experience of your units, and your research points. |
 | Narita Boy | *Abilities*: health, every ability and the keys you carry in all three slots. |
@@ -1319,7 +1343,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>P</strong> (80)</summary>
+<summary><strong>P</strong> (81)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1391,6 +1415,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Prison Architect | *Prison*: the bank balance, play time, the main prison settings and the progress of every bureaucracy research item, with a **Finish all research** button. |
 | Prison Escape Simulator: Dig Out | *Player*: toilet paper and premium coins. |
 | Prison Simulator | *Guard*: money, the prison's funds, skill points and what you carry |
+| Pro Evolution Soccer 6 | *Players*: every player's abilities, age, height, condition and weak foot, from the option file `KONAMI-WIN32PES6OPT`. |
 | Pro Fishing Simulator | *Career*: name, money and stars. |
 | Probably Stolen: Cyberpunk Pawnshop Simulator | *Shop*: money and favor. |
 | Prodeus | *Player*: health, armor, ore, the double jump, the dash and the bandolier. |
@@ -2966,7 +2991,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>3DS</strong> (27)</summary>
+<summary><strong>3DS</strong> (30)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2988,6 +3013,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Metal Gear Solid: Snake Eater 3D | *Snake*: weapons, ammunition, items and medical supplies. |
 | Metroid: Samus Returns | *Samus* and *Abilities* (`common.bmssv`): energy, Aeion, missiles, Super Missiles and Power Bombs with their maximums, beams, suits and Aeion abilities. |
 | Paper Mario: Sticker Star | *Album*: coins, HP, album pages, play time, and every sticker in the album. |
+| Shin Megami Tensei IV | *Party*: Macca, App Points, and Flynn's and each demon's HP, MP, stats and skills. |
 | Super Kirby Clash | *Resources*: apple gems and the red, blue, yellow and rare shards, from a decrypted 3DS `savedata.dat`. |
 | Sushi Striker: The Way of Sushido | *Items* (`backup_slot1.dat`): charms, canned food and renewal beans. |
 | Team Kirby Clash Deluxe | *Resources*: apple gems, the four kinds of shards and the profile's counters, from a decrypted 3DS `savedata.dat`. |
@@ -2996,6 +3022,8 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | The Legend of Zelda: Ocarina of Time 3D | *Link*: hearts, rupees, magic, equipment, ammo and its limits, songs, medallions, and the map, compass and keys of every dungeon. |
 | The Legend of Zelda: Tri Force Heroes | *Link* (`SaveData.bin`): Rupees and every material, with a button that sets all materials to 99. |
 | Theatrhythm Final Fantasy: Curtain Call | Both slots: Rhythmia, each of the 65 characters (unlocked, level, resets and bonus stats), items, shards, ability scrolls, Quest Medley items, and how many of every CollectaCard you hold. |
+| Yo-kai Watch | *Yo-kai*: money, the level of each Yo-kai, and how many of each item and piece of equipment you have. |
+| Yo-kai Watch 2 | *Yo-kai*: money, the level of each Yo-kai, and how many of each item and piece of equipment you have. Saves of version 1.0. |
 | Yoshi's Woolly World | *Levels* (`savedata.dat`): beads, and the stamp patches, flowers and wool of every level. |
 
 </details>

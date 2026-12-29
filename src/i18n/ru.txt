@@ -80719,6 +80719,159 @@ systemData (title id 01007AD00013E000)
 wiiking2.sav (title id 01002DA013484000)
 = wiiking2.sav (title id 01002DA013484000)
 
+Tasks
+= Задания
+
+The saves in the game's own folder in Documents. Which puzzles are solved, with the play time shown. Close the game first.
+= Сохранения из папки игры в «Документах». Решённые головоломки и время игры для справки. Сначала закройте игру.
+
+The saves in the game's own folder in Documents. Which puzzles are solved. Close the game first.
+= Сохранения из папки игры в «Документах». Решённые головоломки. Сначала закройте игру.
+
+Game screen: which puzzles are solved
+= Экран игры: решённые головоломки
+
+The saves in the game's own folder in Documents. Your money and which puzzles are solved. Close the game first.
+= Сохранения из папки игры в «Документах». Ваши деньги и решённые головоломки. Сначала закройте игру.
+
+Game screen: your money and which puzzles are solved
+= Экран игры: ваши деньги и решённые головоломки
+
+The saves in the game's own folder in Documents. Which puzzles are solved and the list of tasks. Close the game first.
+= Сохранения из папки игры в «Документах». Решённые головоломки и список заданий. Сначала закройте игру.
+
+Game screen: which puzzles are solved and the list of tasks
+= Экран игры: решённые головоломки и список заданий
+
+The saves in the game's own folder in Documents. What your phone can do and the list of tasks. Close the game first.
+= Сохранения из папки игры в «Документах». Возможности телефона и список заданий. Сначала закройте игру.
+
+Game screen: what your phone can do and the list of tasks
+= Экран игры: возможности телефона и список заданий
+
+The saves in the game's own folder in Documents. Your money, what your phone can do and the list of tasks. Close the game first.
+= Сохранения из папки игры в «Документах». Ваши деньги, возможности телефона и список заданий. Сначала закройте игру.
+
+Game screen: your money, what your phone can do and the list of tasks
+= Экран игры: ваши деньги, возможности телефона и список заданий
+
+%USERPROFILE%\Documents\Ransom of the Seven Ships
+= %USERPROFILE%\Documents\Ransom of the Seven Ships
+
+%USERPROFILE%\Documents\Secret of the Scarlet Hand
+= %USERPROFILE%\Documents\Secret of the Scarlet Hand
+
+%USERPROFILE%\Documents\Shadow at the Water's Edge
+= %USERPROFILE%\Documents\Shadow at the Water's Edge
+
+%USERPROFILE%\Documents\Tomb of the Lost Queen
+= %USERPROFILE%\Documents\Tomb of the Lost Queen
+
+%USERPROFILE%\Documents\Trail of the Twister
+= %USERPROFILE%\Documents\Trail of the Twister
+
+Weak foot accuracy
+= Точность слабой ноги
+
+Weak foot frequency
+= Частота игры слабой ногой
+
+Dribble accuracy
+= Точность дриблинга
+
+Dribble speed
+= Скорость дриблинга
+
+Short pass accuracy
+= Точность короткого паса
+
+Short pass speed
+= Скорость короткого паса
+
+Long pass accuracy
+= Точность длинного паса
+
+Long pass speed
+= Скорость длинного паса
+
+Shot accuracy
+= Точность удара
+
+Shot power
+= Сила удара
+
+Shot technique
+= Техника удара
+
+Free kick accuracy
+= Точность штрафных
+
+Swerve
+= Подкрутка
+
+Heading
+= Игра головой
+
+Goalkeeping
+= Игра в воротах
+
+Defense and mentality
+= Оборона и менталитет
+
+KONAMI-WIN32PES6OPT in Documents\KONAMI\Pro Evolution Soccer 6\save\folder1. Every player's abilities, age and height. Close the game first.
+= KONAMI-WIN32PES6OPT в Documents\KONAMI\Pro Evolution Soccer 6\save\folder1. Способности, возраст и рост каждого игрока. Сначала закройте игру.
+
+Game screen: every player's abilities, age and height
+= Экран игры: способности, возраст и рост каждого игрока
+
+Hero's skills
+= Навыки героя
+
+Demons
+= Демоны
+
+Demons' skills
+= Навыки демонов
+
+App Points
+= Очки приложений
+
+sdds4game1.sav and sdds4game2.sav from a decrypted 3DS save. Macca, App Points, and Flynn's and each demon's HP, MP, stats and skills. Close the emulator first.
+= sdds4game1.sav и sdds4game2.sav из расшифрованного сохранения 3DS. Макка, очки приложений, а также HP, MP, характеристики и навыки Флинна и каждого демона. Сначала закройте эмулятор.
+
+Game screen: Macca, App Points, and Flynn's and each demon's HP, MP, stats and skills
+= Экран игры: макка, очки приложений, а также HP, MP, характеристики и навыки Флинна и каждого демона
+
+Yo-kai
+= Ёкаи
+
+game1.yw to game3.yw from a decrypted 3DS save. Money, the level of each Yo-kai, and how many of each item and piece of equipment you have. Close the emulator first.
+= Файлы от game1.yw до game3.yw из расшифрованного сохранения 3DS. Деньги, уровень каждого ёкая, количество предметов и снаряжения. Сначала закройте эмулятор.
+
+game1.yw to game3.yw from a decrypted 3DS save of version 1.0. Money, the level of each Yo-kai, and how many of each item and piece of equipment you have. Close the emulator first.
+= Файлы от game1.yw до game3.yw из расшифрованного сохранения 3DS версии 1.0. Деньги, уровень каждого ёкая, количество предметов и снаряжения. Сначала закройте эмулятор.
+
+Game screen: money, the level of each Yo-kai, and items and equipment
+= Экран игры: деньги, уровень каждого ёкая, предметы и снаряжение
+
+Rooms
+= Комнаты
+
+Gold in treasure rooms
+= Золото в сокровищницах
+
+A .SAV file from the game's SAVE folder, or from Deeper Dungeons. Your gold, and the rooms, spells, traps and doors you can use in this level. Close the game first.
+= Файл .SAV из папки SAVE игры или из Deeper Dungeons. Ваше золото, а также комнаты, заклинания, ловушки и двери, доступные на этом уровне. Сначала закройте игру.
+
+Game screen: gold, and the rooms, spells, traps and doors you can use
+= Экран игры: золото, а также доступные комнаты, заклинания, ловушки и двери
+
+Game screen: money and the level, HP and stats of all six characters of the first game
+= Экран игры: деньги, а также уровень, ОЗ и характеристики всех шести персонажей первой игры
+
+data1, data2 and so on in Batenkaitos1\Batenkaitos_Data\sd\py. You can change money and the level, HP and stats of all six characters of the first game.
+= data1, data2 и так далее в Batenkaitos1\Batenkaitos_Data\sd\py. Можно изменить: деньги, а также уровень, ОЗ и характеристики всех шести персонажей первой игры.
+
 A PlayStation 2 save, on a memory card or exported as a single file. You can change money, essence, experience, and the quantity in each item slot.
 = Сохранение PlayStation 2 на карте памяти или в отдельном файле. Можно изменить: деньги, эссенция, опыт, количество в каждой ячейке предметов.
 
