@@ -13716,8 +13716,8 @@ Close the game first. Salt and gold are what you carry.
 datN.slv in the game's savedata folder (one file per character). Salt and gold are what the character carries. Devotion runs from 0 to 7, and -1 means you left that creed.
 = ゲームの savedata フォルダー内の datN.slv（キャラクターごとに 1 ファイル）。塩とゴールドはキャラクターの所持分です。信仰度は 0～7 で、-1 はその信条を捨てたことを表します。
 
-<name>.sav (Shadow of Chernobyl, Clear Sky) or <name>.scop (Call of Pripyat) from the game's savedgames folder. Money, rank and reputation, how many supplies and ammo boxes you carry, and how worn your weapons and suits are. Close the game first.
-= ゲームの savedgames フォルダーの <name>.sav（Shadow of Chernobyl、Clear Sky）または <name>.scop（Call of Pripyat）。所持金・ランク・評判、物資と弾薬箱の数、武器とスーツの傷み具合。先にゲームを終了してください。
+<name>.sav (Shadow of Chernobyl, Lost Alpha, Clear Sky) or <name>.scop (Call of Pripyat) from the game's savedgames folder. Money, rank and reputation, how many supplies and ammo boxes you carry, and how worn your weapons and suits are. Close the game first.
+= ゲームの savedgames フォルダーの <name>.sav（Shadow of Chernobyl、Lost Alpha、Clear Sky）または <name>.scop（Call of Pripyat）。所持金・ランク・評判、物資と弾薬箱の数、武器とスーツの傷み具合。先にゲームを終了してください。
 
 Close the game first. New supplies and ammo boxes go into the backpack, and what you wear or have in a slot stays.
 = 先にゲームを終了してください。追加した物資と弾薬箱はバックパックに入り、装備中やスロット内の物はそのままです。
@@ -78792,9 +78792,6 @@ Awesomeness level
 Background
 = 背景
 
-Boxers
-= ボクサー
-
 Bronze cups
 = ブロンズカップ
 
@@ -78803,9 +78800,6 @@ CampaignSave0 (or a DLC campaign save) from the game's save folder. Whether each
 
 CampaignSave0 (title id 01009B900401E000)
 = CampaignSave0（タイトルID 01009B900401E000）
-
-Championship
-= チャンピオンシップ
 
 Diamond cups
 = ダイヤモンドカップ
@@ -80951,6 +80945,138 @@ systemData (title id 01007AD00013E000)
 wiiking2.sav (title id 01002DA013484000)
 = wiiking2.sav (title id 01002DA013484000)
 
+Vanger
+= ヴァンガー
+
+saveNN.dat in the game's savegame folder. Close the game first.
+= ゲームのsavegameフォルダーにあるsaveNN.dat。先にゲームを終了してください。
+
+Beebs
+= ビーブ
+
+Dominance
+= 支配力
+
+Vangers destroyed
+= 倒したヴァンガー
+
+The SaveData file in the game's save folder. Close the game first.
+= ゲームのセーブフォルダーにあるSaveDataファイル。先にゲームを終了してください。
+
+Coins given to Cindy
+= シンディにあげたコイン
+
+saveN.bin or autosave.bin in the game's saves folder. Close the game first.
+= ゲームのsavesフォルダーにあるsaveN.binまたはautosave.bin。先にゲームを終了してください。
+
+Mauser pistol
+= モーゼル拳銃
+
+MP40
+= MP40
+
+Blunderbuss
+= ラッパ銃
+
+Small grenade
+= 小型手榴弾
+
+Panzerfaust
+= パンツァーファウスト
+
+Mine detector
+= 地雷探知機
+
+Dorje
+= ドルジェ
+
+main.sav in AppData\LocalLow\Witch Beam\Unpacking. Close the game first.
+= AppData\LocalLow\Witch Beam\Unpackingにあるmain.sav。先にゲームを終了してください。
+
+The file starting with _ in one of the STE folders the game keeps, a folder for each save. Close the game first.
+= ゲームのSTEフォルダー(セーブごとに1つ)にある、_で始まるファイル。先にゲームを終了してください。
+
+Game screen: health, weapon skills and items of every hero in the party
+= ゲーム画面：パーティーの各ヒーローの体力、武器スキル、アイテム
+
+Game screen: coins given to Cindy in every slot, and the stars of every level
+= ゲーム画面：各スロットでシンディにあげたコインと、各レベルの星
+
+Game screen: the stickers you have earned
+= ゲーム画面：獲得したステッカー
+
+Game screen: beebs, luck and dominance
+= ゲーム画面：ビーブ、運、支配力
+
+Sticker 1
+= ステッカー1
+
+Sticker 2
+= ステッカー2
+
+Sticker 3
+= ステッカー3
+
+Sticker 4
+= ステッカー4
+
+Sticker 5
+= ステッカー5
+
+Sticker 6
+= ステッカー6
+
+Sticker 7
+= ステッカー7
+
+Sticker 8
+= ステッカー8
+
+Sticker 9
+= ステッカー9
+
+Sticker 10
+= ステッカー10
+
+Sticker 11
+= ステッカー11
+
+Sticker 12
+= ステッカー12
+
+Sticker 13
+= ステッカー13
+
+Sticker 14
+= ステッカー14
+
+Sticker 15
+= ステッカー15
+
+Sticker 16
+= ステッカー16
+
+Sticker 17
+= ステッカー17
+
+Sticker 18
+= ステッカー18
+
+Sticker 19
+= ステッカー19
+
+Sticker 20
+= ステッカー20
+
+Sticker 21
+= ステッカー21
+
+Sticker 22
+= ステッカー22
+
+Sticker 23
+= ステッカー23
+
 Game screen: food, wood, stone and gold of every player, in Age of Empires and The Rise of Rome
 = ゲーム画面：全プレイヤーの食料・木・石・金（Age of Empires と The Rise of Rome）
 
@@ -81531,9 +81657,6 @@ Magic keys
 
 Talons
 = タロン
-
-Jewels
-= ジュエル
 
 Raises every alchemy ingredient to 99, the most the game lets you carry.
 = すべての錬金術の材料を、ゲームで持てる上限の99にします。

@@ -1,0 +1,25 @@
+name = "The Grinch 2: Saving Christmas"
+tab = "Progress"
+accent = [80, 160, 70]
+kind = "The Grinch 2 save"
+markers = []
+subtitle = '''The SaveData file in the game's save folder. Close the game first.'''
+
+[[tables]]
+title = "Slots"
+path = "/Slots"
+cols = [
+    ["Coins given to Cindy", "/Coins given to Cindy"],
+    ["Coins collected", "/Coins collected"],
+]
+
+[[tables]]
+title = "Levels"
+path = "/Levels"
+cols = [
+    ["Star 1", "/Star 1"],
+    ["Star 2", "/Star 2"],
+    ["Star 3", "/Star 3"],
+    ["Star 4", "/Star 4"],
+    ["Star 5", "/Star 5"],
+]

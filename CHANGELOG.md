@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+- New game: Vangers (beebs, luck and dominance).
+- New game: The Grinch 2: Saving Christmas (coins given to Cindy, and stars).
+- New game: Grom (health, weapon skills and items).
+- New game: Unpacking (stickers).
+- New game: Metal Gear Solid 3: Snake Eater in the Master Collection (ammunition and statistics).
+- New game: S.T.A.L.K.E.R.: Lost Alpha (money, supplies, ammo, and the condition of weapons and suits).
 - New game: Blake Stone: Aliens of Gold (lives, health, ammo and weapons).
 - New game: Castles II: Siege and Conquest (food, timber, iron, gold, relations and difficulty).
 - New game: MechCommander (resource points, pilot skills, and the armor of 'Mechs and vehicles).

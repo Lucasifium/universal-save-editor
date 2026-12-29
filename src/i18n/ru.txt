@@ -13716,8 +13716,8 @@ Close the game first. Salt and gold are what you carry.
 datN.slv in the game's savedata folder (one file per character). Salt and gold are what the character carries. Devotion runs from 0 to 7, and -1 means you left that creed.
 = datN.slv в папке savedata игры (по одному файлу на персонажа). Соль и золото — то, что персонаж носит с собой. Преданность бывает от 0 до 7, а -1 означает, что вы покинули эту веру.
 
-<name>.sav (Shadow of Chernobyl, Clear Sky) or <name>.scop (Call of Pripyat) from the game's savedgames folder. Money, rank and reputation, how many supplies and ammo boxes you carry, and how worn your weapons and suits are. Close the game first.
-= <name>.sav (Shadow of Chernobyl, Clear Sky) или <name>.scop (Call of Pripyat) из папки savedgames игры. Деньги, ранг и репутация, количество припасов и коробок с патронами и износ оружия и костюмов. Сначала закройте игру.
+<name>.sav (Shadow of Chernobyl, Lost Alpha, Clear Sky) or <name>.scop (Call of Pripyat) from the game's savedgames folder. Money, rank and reputation, how many supplies and ammo boxes you carry, and how worn your weapons and suits are. Close the game first.
+= <name>.sav (Shadow of Chernobyl, Lost Alpha, Clear Sky) или <name>.scop (Call of Pripyat) из папки savedgames игры. Деньги, ранг и репутация, количество припасов и коробок с патронами и износ оружия и костюмов. Сначала закройте игру.
 
 Close the game first. New supplies and ammo boxes go into the backpack, and what you wear or have in a slot stays.
 = Сначала закройте игру. Новые припасы и коробки с патронами попадают в рюкзак, а то, что надето или лежит в слоте, остаётся.
@@ -78787,9 +78787,6 @@ Awesomeness level
 Background
 = Фон
 
-Boxers
-= Боксёры
-
 Bronze cups
 = Бронзовые кубки
 
@@ -78798,9 +78795,6 @@ CampaignSave0 (or a DLC campaign save) from the game's save folder. Whether each
 
 CampaignSave0 (title id 01009B900401E000)
 = CampaignSave0 (ID игры 01009B900401E000)
-
-Championship
-= Чемпионат
 
 Diamond cups
 = Алмазные кубки
@@ -80946,6 +80940,138 @@ systemData (title id 01007AD00013E000)
 wiiking2.sav (title id 01002DA013484000)
 = wiiking2.sav (title id 01002DA013484000)
 
+Vanger
+= Вангер
+
+saveNN.dat in the game's savegame folder. Close the game first.
+= saveNN.dat в папке savegame игры. Сначала закройте игру.
+
+Beebs
+= Бибы
+
+Dominance
+= Доминантность
+
+Vangers destroyed
+= Уничтожено вангеров
+
+The SaveData file in the game's save folder. Close the game first.
+= Файл SaveData в папке сохранений игры. Сначала закройте игру.
+
+Coins given to Cindy
+= Монет отдано Синди
+
+saveN.bin or autosave.bin in the game's saves folder. Close the game first.
+= saveN.bin или autosave.bin в папке saves игры. Сначала закройте игру.
+
+Mauser pistol
+= Пистолет Маузер
+
+MP40
+= MP40
+
+Blunderbuss
+= Мушкетон
+
+Small grenade
+= Малая граната
+
+Panzerfaust
+= Панцерфауст
+
+Mine detector
+= Миноискатель
+
+Dorje
+= Дордже
+
+main.sav in AppData\LocalLow\Witch Beam\Unpacking. Close the game first.
+= main.sav в AppData\LocalLow\Witch Beam\Unpacking. Сначала закройте игру.
+
+The file starting with _ in one of the STE folders the game keeps, a folder for each save. Close the game first.
+= Файл, имя которого начинается с _, в одной из папок STE игры: у каждого сохранения своя папка. Сначала закройте игру.
+
+Game screen: health, weapon skills and items of every hero in the party
+= Экран игры: здоровье, навыки оружия и предметы каждого героя отряда
+
+Game screen: coins given to Cindy in every slot, and the stars of every level
+= Экран игры: монеты, отданные Синди, в каждом слоте и звёзды каждого уровня
+
+Game screen: the stickers you have earned
+= Экран игры: полученные наклейки
+
+Game screen: beebs, luck and dominance
+= Экран игры: бибы, удача и доминантность
+
+Sticker 1
+= Наклейка 1
+
+Sticker 2
+= Наклейка 2
+
+Sticker 3
+= Наклейка 3
+
+Sticker 4
+= Наклейка 4
+
+Sticker 5
+= Наклейка 5
+
+Sticker 6
+= Наклейка 6
+
+Sticker 7
+= Наклейка 7
+
+Sticker 8
+= Наклейка 8
+
+Sticker 9
+= Наклейка 9
+
+Sticker 10
+= Наклейка 10
+
+Sticker 11
+= Наклейка 11
+
+Sticker 12
+= Наклейка 12
+
+Sticker 13
+= Наклейка 13
+
+Sticker 14
+= Наклейка 14
+
+Sticker 15
+= Наклейка 15
+
+Sticker 16
+= Наклейка 16
+
+Sticker 17
+= Наклейка 17
+
+Sticker 18
+= Наклейка 18
+
+Sticker 19
+= Наклейка 19
+
+Sticker 20
+= Наклейка 20
+
+Sticker 21
+= Наклейка 21
+
+Sticker 22
+= Наклейка 22
+
+Sticker 23
+= Наклейка 23
+
 Game screen: food, wood, stone and gold of every player, in Age of Empires and The Rise of Rome
 = Экран игры: пища, дерево, камень и золото каждого игрока в Age of Empires и The Rise of Rome
 
@@ -81526,9 +81652,6 @@ Magic keys
 
 Talons
 = Когти
-
-Jewels
-= Драгоценности
 
 Raises every alchemy ingredient to 99, the most the game lets you carry.
 = Доводит каждый алхимический ингредиент до 99, больше игра носить не даёт.

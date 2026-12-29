@@ -13716,8 +13716,8 @@ Close the game first. Salt and gold are what you carry.
 datN.slv in the game's savedata folder (one file per character). Salt and gold are what the character carries. Devotion runs from 0 to 7, and -1 means you left that creed.
 = datN.slv nella cartella savedata del gioco (un file per personaggio). Sale e oro sono ciò che il personaggio porta con sé. La devozione va da 0 a 7, e -1 significa che hai abbandonato quel credo.
 
-<name>.sav (Shadow of Chernobyl, Clear Sky) or <name>.scop (Call of Pripyat) from the game's savedgames folder. Money, rank and reputation, how many supplies and ammo boxes you carry, and how worn your weapons and suits are. Close the game first.
-= <name>.sav (Shadow of Chernobyl, Clear Sky) o <name>.scop (Call of Pripyat) dalla cartella savedgames del gioco. Soldi, grado e reputazione, quante provviste e scatole di munizioni porti e quanto sono usurate armi e tute. Chiudi prima il gioco.
+<name>.sav (Shadow of Chernobyl, Lost Alpha, Clear Sky) or <name>.scop (Call of Pripyat) from the game's savedgames folder. Money, rank and reputation, how many supplies and ammo boxes you carry, and how worn your weapons and suits are. Close the game first.
+= <name>.sav (Shadow of Chernobyl, Lost Alpha, Clear Sky) o <name>.scop (Call of Pripyat) dalla cartella savedgames del gioco. Soldi, grado e reputazione, quante provviste e scatole di munizioni porti e quanto sono usurate armi e tute. Chiudi prima il gioco.
 
 Close the game first. New supplies and ammo boxes go into the backpack, and what you wear or have in a slot stays.
 = Chiudi prima il gioco. Le nuove provviste e scatole di munizioni vanno nello zaino, e ciò che indossi o hai in uno slot resta al suo posto.
@@ -78793,9 +78793,6 @@ Awesomeness level
 Background
 = Sfondo
 
-Boxers
-= Pugili
-
 Bronze cups
 = Coppe di bronzo
 
@@ -78804,9 +78801,6 @@ CampaignSave0 (or a DLC campaign save) from the game's save folder. Whether each
 
 CampaignSave0 (title id 01009B900401E000)
 = CampaignSave0 (ID titolo 01009B900401E000)
-
-Championship
-= Campionato
 
 Diamond cups
 = Coppe di diamante
@@ -80952,6 +80946,138 @@ systemData (title id 01007AD00013E000)
 wiiking2.sav (title id 01002DA013484000)
 = wiiking2.sav (title id 01002DA013484000)
 
+Vanger
+= Vanger
+
+saveNN.dat in the game's savegame folder. Close the game first.
+= saveNN.dat nella cartella savegame del gioco. Chiudi prima il gioco.
+
+Beebs
+= Beebs
+
+Dominance
+= Dominio
+
+Vangers destroyed
+= Vanger distrutti
+
+The SaveData file in the game's save folder. Close the game first.
+= Il file SaveData nella cartella dei salvataggi del gioco. Chiudi prima il gioco.
+
+Coins given to Cindy
+= Monete date a Cindy
+
+saveN.bin or autosave.bin in the game's saves folder. Close the game first.
+= saveN.bin o autosave.bin nella cartella saves del gioco. Chiudi prima il gioco.
+
+Mauser pistol
+= Pistola Mauser
+
+MP40
+= MP40
+
+Blunderbuss
+= Trombone
+
+Small grenade
+= Granata piccola
+
+Panzerfaust
+= Panzerfaust
+
+Mine detector
+= Metal detector per mine
+
+Dorje
+= Dorje
+
+main.sav in AppData\LocalLow\Witch Beam\Unpacking. Close the game first.
+= main.sav in AppData\LocalLow\Witch Beam\Unpacking. Chiudi prima il gioco.
+
+The file starting with _ in one of the STE folders the game keeps, a folder for each save. Close the game first.
+= Il file che inizia con _ in una delle cartelle STE del gioco, una per salvataggio. Chiudi prima il gioco.
+
+Game screen: health, weapon skills and items of every hero in the party
+= Schermata di gioco: salute, abilità con le armi e oggetti di ogni eroe del gruppo
+
+Game screen: coins given to Cindy in every slot, and the stars of every level
+= Schermata di gioco: monete date a Cindy in ogni slot e stelle di ogni livello
+
+Game screen: the stickers you have earned
+= Schermata di gioco: gli adesivi ottenuti
+
+Game screen: beebs, luck and dominance
+= Schermata di gioco: beebs, fortuna e dominio
+
+Sticker 1
+= Adesivo 1
+
+Sticker 2
+= Adesivo 2
+
+Sticker 3
+= Adesivo 3
+
+Sticker 4
+= Adesivo 4
+
+Sticker 5
+= Adesivo 5
+
+Sticker 6
+= Adesivo 6
+
+Sticker 7
+= Adesivo 7
+
+Sticker 8
+= Adesivo 8
+
+Sticker 9
+= Adesivo 9
+
+Sticker 10
+= Adesivo 10
+
+Sticker 11
+= Adesivo 11
+
+Sticker 12
+= Adesivo 12
+
+Sticker 13
+= Adesivo 13
+
+Sticker 14
+= Adesivo 14
+
+Sticker 15
+= Adesivo 15
+
+Sticker 16
+= Adesivo 16
+
+Sticker 17
+= Adesivo 17
+
+Sticker 18
+= Adesivo 18
+
+Sticker 19
+= Adesivo 19
+
+Sticker 20
+= Adesivo 20
+
+Sticker 21
+= Adesivo 21
+
+Sticker 22
+= Adesivo 22
+
+Sticker 23
+= Adesivo 23
+
 Game screen: food, wood, stone and gold of every player, in Age of Empires and The Rise of Rome
 = Schermata di gioco: cibo, legno, pietra e oro di ogni giocatore, in Age of Empires e The Rise of Rome
 
@@ -81532,9 +81658,6 @@ Magic keys
 
 Talons
 = Artigli
-
-Jewels
-= Gioielli
 
 Raises every alchemy ingredient to 99, the most the game lets you carry.
 = Porta ogni ingrediente alchemico a 99, il massimo che il gioco permette di portare.
