@@ -869,6 +869,11 @@ pub mod paris_1313;
 pub mod phantasmagoria;
 pub mod phantasmagoria2;
 pub mod sierra_agi;
+mod city_interactive;
+mod dcl;
+mod lithtech;
+mod sierra_sci1;
+mod telltale;
 pub mod sierra_sci0;
 pub mod yuppie;
 pub mod re6;
@@ -1264,6 +1269,10 @@ const ADVENTURES: &[Format] = &[
     (phantasmagoria2::looks, phantasmagoria2::parse),
     (sierra_agi::looks, sierra_agi::parse),
     (sierra_sci0::looks, sierra_sci0::parse),
+    (city_interactive::looks, city_interactive::parse),
+    (lithtech::looks, lithtech::parse),
+    (sierra_sci1::looks, sierra_sci1::parse),
+    (telltale::looks, telltale::parse),
     (iceman::looks, iceman::parse),
     (qfg1::looks, qfg1::parse),
 ];

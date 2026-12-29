@@ -76986,3 +76986,177 @@ Game screen: the money and loan of every company
 
 Game screen: the resources of every player, and the experience, skills and armies of every hero
 = ゲーム画面: 各プレイヤーの資源、各ヒーローの経験値、スキル、軍隊
+
+Game screen: health and energy
+= ゲーム画面: 体力、エネルギー
+
+Health and ammo of a saved game. The save numbers its kinds of ammo and does not name them. Close the game first.
+= セーブデータの体力と弾薬。セーブデータでは弾薬の種類は番号だけで、名前はありません。先にゲームを終了してください。
+
+Health, armor and ammo of a saved game. The save numbers its kinds of ammo and does not name them. Close the game first.
+= セーブデータの体力、アーマー、弾薬。セーブデータでは弾薬の種類は番号だけで、名前はありません。先にゲームを終了してください。
+
+Health and ammo of a saved game. Close the game first.
+= セーブデータの体力と弾薬。先にゲームを終了してください。
+
+Health, armor and ammo of a saved game. Close the game first.
+= セーブデータの体力、アーマー、弾薬。先にゲームを終了してください。
+
+Health and energy of a saved game. Close the game first.
+= セーブデータの体力とエネルギー。先にゲームを終了してください。
+
+Ammo type 1
+= 弾薬タイプ1
+
+Ammo type 7
+= 弾薬タイプ7
+
+Ammo type 8
+= 弾薬タイプ8
+
+Ammo type 9
+= 弾薬タイプ9
+
+Ammo type 10
+= 弾薬タイプ10
+
+Ammo type 11
+= 弾薬タイプ11
+
+Ammo type 12
+= 弾薬タイプ12
+
+Ammo type 13
+= 弾薬タイプ13
+
+Ammo type 14
+= 弾薬タイプ14
+
+Ammo type 15
+= 弾薬タイプ15
+
+Ammo type 16
+= 弾薬タイプ16
+
+Ammo type 17
+= 弾薬タイプ17
+
+Ammo type 18
+= 弾薬タイプ18
+
+Ammo type 19
+= 弾薬タイプ19
+
+Ammo type 20
+= 弾薬タイプ20
+
+Laser cannon
+= レーザーキャノン
+
+Bullgut
+= ブルガット
+
+Juggernaut
+= ジャガーノート
+
+Shredder
+= シュレッダー
+
+Energy grenades
+= エネルギーグレネード
+
+Kato grenades
+= カトーグレネード
+
+MAC-10
+= MAC-10
+
+TOW launcher
+= TOWランチャー
+
+HK MP5SD with silencer
+= HK MP5SD（サイレンサー付き）
+
+Karabiner 98k with scope
+= Karabiner 98k（スコープ付き）
+
+M4 with scope
+= M4（スコープ付き）
+
+Shotgun shells (8-round gun)
+= ショットガンの弾（8発の銃）
+
+Shotgun shells (10-round gun)
+= ショットガンの弾（10発の銃）
+
+Shotgun shells (20-round gun)
+= ショットガンの弾（20発の銃）
+
+KQ6SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= ゲーム本体のフォルダーにある KQ6SG.000 以降。スコアと所持アイテム。先にゲームを終了してください。
+
+LB2SG.000 and up in the game's folder. Items carried. Close the game first.
+= ゲーム本体のフォルダーにある LB2SG.000 以降。所持アイテム。先にゲームを終了してください。
+
+LSL5SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= ゲーム本体のフォルダーにある LSL5SG.000 以降。スコアと所持アイテム。先にゲームを終了してください。
+
+LSL6SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= ゲーム本体のフォルダーにある LSL6SG.000 以降。スコアと所持アイテム。先にゲームを終了してください。
+
+SQ4SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= ゲーム本体のフォルダーにある SQ4SG.000 以降。スコアと所持アイテム。先にゲームを終了してください。
+
+SQ5SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= ゲーム本体のフォルダーにある SQ5SG.000 以降。スコアと所持アイテム。先にゲームを終了してください。
+
+_saveslot<n>_autosave.bundle from Documents\\Telltale Games\\<the game>. What happened in each episode, yes or no. Close the game first.
+= Documents\Telltale Games\<ゲーム名> にある _saveslot<n>_autosave.bundle。各エピソードで起きたこと（はい・いいえ）。先にゲームを終了してください。
+
+_saveslot<n>_autosave.bundle from Documents\\Telltale Games\\<the game>. What happened in each episode, yes or no, and the items carried. Close the game first.
+= Documents\Telltale Games\<ゲーム名> にある _saveslot<n>_autosave.bundle。各エピソードで起きたこと（はい・いいえ）と所持アイテム。先にゲームを終了してください。
+
+_saveslot<n>_autosave.bundle from Documents\\Telltale Games\\<the game>. Fiona's money, the items she carries, and what happened in each episode. Close the game first.
+= Documents\Telltale Games\<ゲーム名> にある _saveslot<n>_autosave.bundle。フィオナの所持金と所持アイテム、各エピソードで起きたこと。先にゲームを終了してください。
+
+Game screen: what happened in each episode
+= ゲーム画面：各エピソードで起きたこと
+
+Game screen: what happened in each episode, and the items carried
+= ゲーム画面：各エピソードで起きたことと所持アイテム
+
+Game screen: Fiona's money and items, and what happened in each episode
+= ゲーム画面：フィオナの所持金とアイテム、各エピソードで起きたこと
+
+Game screen: timber, clay, metal and knowledge points of every player
+= ゲーム画面：各プレイヤーの木材、粘土、金属、知識ポイント
+
+<name>.txt from AppData\\LocalLow\\Wield Interactive\\The Fertile Crescent\\Saves. Timber, clay, metal and knowledge points of every player. Close the game first.
+= AppData\LocalLow\Wield Interactive\The Fertile Crescent\Saves にある <name>.txt。各プレイヤーの木材、粘土、金属、知識ポイント。先にゲームを終了してください。
+
+Episode 4
+= エピソード4
+
+Episode 5
+= エピソード5
+
+Episode 7
+= エピソード7
+
+Season One
+= シーズン1
+
+400 Days
+= 400 Days
+
+Happened
+= 起きた
+
+Timber
+= 木材
+
+Knowledge points
+= 知識ポイント
+
+Fiona
+= フィオナ
