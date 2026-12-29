@@ -2339,6 +2339,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Cave Story 3D | *Player*: health, max health and Whimsical Stars, and each weapon's type, level, energy and ammo. Equipment and items are listed. |
 | 99Vidas | *Progress*: XP, every character's unlock and attack upgrades, the unlocked stages, and the lives and continues of the run in progress. |
 | 30-in-1 Game Collection: Vol. 2 | *Minigames*: the stars and the favorite mark of every minigame. |
+| Aeon Flux | *Slots*: each slot's health and which data capsules you have collected. |
 | Gravity Rush | *Kat* (`data0000.bin`): Precious Gems and the volumes. |
 
 </details>

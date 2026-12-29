@@ -2,6 +2,7 @@
 
 pub mod abe;
 pub mod adventure_creator;
+pub mod aeon_flux;
 pub mod agents_of_mayhem;
 pub mod arena;
 pub mod alpha_prime;
@@ -2783,6 +2784,9 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
         return Some(t);
     }
     if let Some(t) = battle_chasers::parse(d) {
+        return Some(t);
+    }
+    if let Some(t) = aeon_flux::parse(d) {
         return Some(t);
     }
     if let Some(t) = thirty_in_one::parse(d) {

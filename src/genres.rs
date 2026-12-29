@@ -126,6 +126,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Cave Story 3D (3DS, decrypted saves)", "action"),
     ("99Vidas (Switch)", "action"),
     ("30-in-1 Game Collection: Vol. 2 (Switch)", "action"),
+    ("Aeon Flux (PlayStation 2)", "action"),
     ("Gravity Rush (PS Vita)", "action"),
     ("Hoa", "action"),
     ("King's Quest III: To Heir Is Human", "action"),

@@ -77017,3 +77017,9 @@ Game screen: the money and loan of every company
 
 Game screen: the resources of every player, and the experience, skills and armies of every hero
 = 게임 화면: 모든 플레이어의 자원과 모든 영웅의 경험치, 기술, 군대
+
+The capsules have the names that the save gives them.
+= 캡슐은 세이브에 적힌 이름으로 표시됩니다.
+
+Game screen: each slot's health and which data capsules you have collected
+= 게임 화면: 각 슬롯의 체력과 모은 데이터 캡슐

@@ -77048,3 +77048,9 @@ Game screen: the money and loan of every company
 
 Game screen: the resources of every player, and the experience, skills and armies of every hero
 = 遊戲畫面：每位玩家的資源，以及每位英雄的經驗、技能和軍隊
+
+The capsules have the names that the save gives them.
+= 膠囊以存檔中的名稱顯示。
+
+Game screen: each slot's health and which data capsules you have collected
+= 遊戲畫面：每個存檔位的生命值和已收集的資料膠囊

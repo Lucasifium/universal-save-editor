@@ -77052,3 +77052,9 @@ Game screen: the money and loan of every company
 
 Game screen: the resources of every player, and the experience, skills and armies of every hero
 = ゲーム画面: 各プレイヤーの資源、各ヒーローの経験値、スキル、軍隊
+
+The capsules have the names that the save gives them.
+= カプセルはセーブに書かれている名前で表示されます。
+
+Game screen: each slot's health and which data capsules you have collected
+= ゲーム画面：各スロットの体力と、集めたデータカプセル

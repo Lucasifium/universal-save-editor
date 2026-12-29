@@ -57,6 +57,7 @@
 - Resident Evil Code: Veronica X: the Dreamcast version's saves open too.
 - New screen: 99Vidas for the Switch (XP, characters and their upgrades, stages, lives and continues).
 - New screen: 30-in-1 Game Collection: Vol. 2 for the Switch (stars and favorites).
+- New screen: Aeon Flux for the PlayStation 2 (health and data capsules).
 - New screen: Mortal Kombat: Deadly Alliance for the PlayStation 2 (koins, Konquest missions done, wins and losses).
 - New screen: Tactics Ogre for the PlayStation (money, every unit's level and stats).
 - New screen: Super Mario Advance 4: Super Mario Bros. 3 for the Game Boy Advance (lives, coins and items).

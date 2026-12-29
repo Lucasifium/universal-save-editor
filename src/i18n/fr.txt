@@ -77048,3 +77048,9 @@ Game screen: the money and loan of every company
 
 Game screen: the resources of every player, and the experience, skills and armies of every hero
 = Écran de jeu : les ressources de chaque joueur, ainsi que l'expérience, les compétences et les armées de chaque héros
+
+The capsules have the names that the save gives them.
+= Les capsules portent les noms que la sauvegarde leur donne.
+
+Game screen: each slot's health and which data capsules you have collected
+= Écran de jeu : la santé de chaque emplacement et les capsules de données récupérées
