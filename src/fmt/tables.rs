@@ -12,7 +12,7 @@
 //! - `!part|4`: another set of slots in the same save, laid out by the lines below it; the first is
 //!   shown as slot 4 (decimal).
 //! - `!used|808|ac`: a slot is empty when the u32 at 0x808, 0xac further on for each next slot
-//!   and counted from the start of the file, is 0.
+//!   and counted from the start of the file, is 0. A last `|u16` or `|u8` reads less.
 //! - `!copy|2000|400`: a second copy of the save's (or slot's) first 0x400 bytes, 0x2000 bytes on.
 //!   A copy that was the same before an edit is the same after it.
 //! - `!mask|5a`: every byte is kept combined (XOR) with 0x5a. Checks and checksums go by the bytes
@@ -46,6 +46,7 @@ use crate::tree::TreeDoc;
 const TEXTS: &[&str] = &[
     include_str!("tables/armored_core_project_phantasma.txt"),
     include_str!("tables/battlestar_galactica.txt"),
+    include_str!("tables/beat_down.txt"),
     include_str!("tables/champions_of_norrath.txt"),
     include_str!("tables/dark_cloud_2.txt"),
     include_str!("tables/dead_to_rights_gc.txt"),
@@ -65,6 +66,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/gitaroo_man.txt"),
     include_str!("tables/grandia_3.txt"),
     include_str!("tables/gta_2_dreamcast.txt"),
+    include_str!("tables/gungrave.txt"),
     include_str!("tables/harvest_moon_fomt.txt"),
     include_str!("tables/hoyle_casino.txt"),
     include_str!("tables/hyrule_warriors.txt"),
@@ -104,8 +106,8 @@ struct Table {
     slots: Option<(usize, usize, Vec<usize>)>,
     /// The number the first slot is shown with.
     number: usize,
-    /// Where each slot's own word about being in use is, and how far apart they are.
-    used: Option<(usize, usize)>,
+    /// Where each slot's own word about being in use is, how far apart they are, and its size.
+    used: Option<(usize, usize, usize)>,
     mask: u8,
     /// How far on the second copy is, and its length.
     copy: Option<(usize, usize)>,
@@ -213,7 +215,7 @@ impl Table {
                     let first = f.get(3).map_or(Some(vec![0]), |x| x.split(',').map(|x| hex(Some(x))).collect())?;
                     t.slots = Some((h(1)?, n(2)?, first));
                 }
-                "used" => t.used = Some((h(1)?, h(2)?)),
+                "used" => t.used = Some((h(1)?, h(2)?, size(3).unwrap_or(4))),
                 "mask" => t.mask = h(1)? as u8,
                 "copy" => t.copy = Some((h(1)?, h(2)?)),
                 "text" => t.checks.push(Check::Is(h(1)?, f.get(2)?.as_bytes().to_vec())),
@@ -261,7 +263,7 @@ impl Table {
             None => vec![],
             Some((stride, count, first)) => {
                 let found = |at: &usize| -> Vec<(usize, usize)> {
-                    let used = |i: usize| self.used.is_none_or(|(at, apart)| number(d, at + i * apart, 4, false).is_some_and(|x| x != 0));
+                    let used = |i: usize| self.used.is_none_or(|(at, apart, size)| number(d, at + i * apart, size, false).is_some_and(|x| x != 0));
                     let all = (0..*count).filter(|i| used(*i)).map(|i| (self.number + i, at + i * stride));
                     all.filter(|(_, at)| d.get(*at..at + stride).is_some_and(|s| self.whole(s))).collect()
                 };
@@ -426,7 +428,7 @@ mod tests {
         let mut d = vec![0; parts[0].sizes[0]];
         for t in parts {
             let (len, count, first) = t.slots.clone().unwrap_or((d.len(), 1, vec![0]));
-            if let Some((at, apart)) = t.used {
+            if let Some((at, apart, _)) = t.used {
                 (0..count).for_each(|i| d[at + i * apart] = 1);
             }
             for s in d[first[0]..].chunks_mut(len).take(count) {

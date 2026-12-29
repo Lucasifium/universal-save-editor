@@ -2263,7 +2263,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>PlayStation 2</strong> (107)</summary>
+<summary><strong>PlayStation 2</strong> (110)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2271,6 +2271,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | .hack//G.U. (PlayStation 2) | *Party*: level, experience, GP, HP, SP, attack, defense and elements for Haseo and everyone who joins the party. Works with Rebirth, Reminisce and Redemption, where each `data` file is one slot. |
 | Ace Combat Zero | *Pilot*: money, aircraft and special weapons. |
 | Battlestar Galactica | *Extras*: extras, cheats, and unlockables. |
+| Beat Down: Fists of Vengeance | *Fighter*: money, level and experience, items. |
 | Black | *Missions*: unlocked missions, kills and headshots. |
 | Burnout 3: Takedown | *Driver*: points, medals and races with each car. |
 | Burnout Dominator | *Driver*: points and medals. |
@@ -2313,6 +2314,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Grand Theft Auto: Vice City Stories (PlayStation 2) | *Player*: money, the clock, and the statistics (progress, stunt jumps, days, times arrested and died, kills). |
 | Grandia II (PlayStation 2) | *Party*: gold and coins, each party member's level, experience, HP, MP, SP, attributes, equipment and conditions, and the stock of every item, weapon, armor, accessory, mana egg and valuable. Each slot is one file of the save folder. USA, Europe and Japan. |
 | Grandia III | *Party*: money, every character's level, experience and stats, items, equipment, magic, mana eggs, skills, skill books. |
+| Gungrave | *Extras*: options and extras. |
 | Jak 3 | *Jak* (`bank0.bin` and up in the save folder): Precursor Orbs, Skull Gems, Dark Eco and Light Eco. |
 | Jak and Daxter: The Precursor Legacy | *Jak* (`bank0.bin` and up in the save folder): Precursor Orbs. |
 | Jak II | *Jak* (`bank0.bin` and up in the save folder): Precursor Orbs, Skull Gems, Dark Eco and the ammo of all four guns. |
@@ -2359,6 +2361,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | The Simpsons: Road Rage | *Records*: the money earned so far, which unlocks drivers and places, and the ten best scores. |
 | TimeSplitters 2 | *Medals*: every profile's medals in the arcade league and the challenges. |
 | TimeSplitters: Future Perfect | *Medals*: every profile's medals in the challenges and the arcade league. |
+| Tomb Raider: The Angel of Darkness | *Lara*: money. |
 | Tony Hawk's Pro Skater 3 | *Skaters*: the nine stats and stat points of every skater, hidden ones included. |
 | Tony Hawk's Pro Skater 4 | *Skaters*: the money of the career, and every skater's stats and points to spend, hidden skaters included. |
 | Tony Hawk's Underground | *Skaters*: the ten stats of every skater, hidden and made ones included. |

@@ -1,0 +1,189 @@
+name = "Beat Down: Fists of Vengeance (PlayStation 2)"
+tab = "Fighter"
+accent = [170, 60, 40]
+kind = "Beat Down save"
+markers = ["/Info/Slots in use"]
+subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change money, level and experience, items."
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Money", "/Slot 1/Fighter/Money"],
+    ["Level", "/Slot 1/Fighter/Level"],
+    ["Experience", "/Slot 1/Fighter/Experience"],
+]
+
+[[tables]]
+title = "Slot 1: items"
+path = "/Slot 1/Items"
+name = []
+cols = [["Quantity", ""]]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Money", "/Slot 2/Fighter/Money"],
+    ["Level", "/Slot 2/Fighter/Level"],
+    ["Experience", "/Slot 2/Fighter/Experience"],
+]
+
+[[tables]]
+title = "Slot 2: items"
+path = "/Slot 2/Items"
+name = []
+cols = [["Quantity", ""]]
+
+[[sections]]
+title = "Slot 3"
+rows = [
+    ["Money", "/Slot 3/Fighter/Money"],
+    ["Level", "/Slot 3/Fighter/Level"],
+    ["Experience", "/Slot 3/Fighter/Experience"],
+]
+
+[[tables]]
+title = "Slot 3: items"
+path = "/Slot 3/Items"
+name = []
+cols = [["Quantity", ""]]
+
+[[sections]]
+title = "Slot 4"
+rows = [
+    ["Money", "/Slot 4/Fighter/Money"],
+    ["Level", "/Slot 4/Fighter/Level"],
+    ["Experience", "/Slot 4/Fighter/Experience"],
+]
+
+[[tables]]
+title = "Slot 4: items"
+path = "/Slot 4/Items"
+name = []
+cols = [["Quantity", ""]]
+
+[[sections]]
+title = "Slot 5"
+rows = [
+    ["Money", "/Slot 5/Fighter/Money"],
+    ["Level", "/Slot 5/Fighter/Level"],
+    ["Experience", "/Slot 5/Fighter/Experience"],
+]
+
+[[tables]]
+title = "Slot 5: items"
+path = "/Slot 5/Items"
+name = []
+cols = [["Quantity", ""]]
+
+[[sections]]
+title = "Slot 6"
+rows = [
+    ["Money", "/Slot 6/Fighter/Money"],
+    ["Level", "/Slot 6/Fighter/Level"],
+    ["Experience", "/Slot 6/Fighter/Experience"],
+]
+
+[[tables]]
+title = "Slot 6: items"
+path = "/Slot 6/Items"
+name = []
+cols = [["Quantity", ""]]
+    ["Money", "/Fighter/Money"],
+    ["Level", "/Fighter/Level"],
+[[sections]]
+title = "Fighter"
+rows = [
+    ["Money", "/Fighter/Money"],
+    ["Level", "/Fighter/Level"],
+    ["Experience", "/Fighter/Experience"],
+]
+
+[[sections]]
+title = "Items"
+rows = [
+    ["Drink R", "/Items/Drink R"],
+    ["Heal", "/Items/Heal"],
+    ["Cash", "/Items/Cash"],
+    ["Brass Knuckles", "/Items/Brass Knuckles"],
+    ["F Knife", "/Items/F Knife"],
+    ["S Knife", "/Items/S Knife"],
+    ["B Knife", "/Items/B Knife"],
+    ["Glass Shard", "/Items/Glass Shard"],
+    ["Blackjack", "/Items/Blackjack"],
+    ["Nail Bat", "/Items/Nail Bat"],
+    ["Wrench", "/Items/Wrench"],
+    ["Pan", "/Items/Pan"],
+    ["Bat", "/Items/Bat"],
+    ["Pool Cue", "/Items/Pool Cue"],
+    ["Golf Club", "/Items/Golf Club"],
+    ["Hockey Stick", "/Items/Hockey Stick"],
+    ["Broom", "/Items/Broom"],
+    ["Pipe", "/Items/Pipe"],
+    ["Board", "/Items/Board"],
+    ["Crowbar", "/Items/Crowbar"],
+    ["Steel Beam", "/Items/Steel Beam"],
+    ["Log", "/Items/Log"],
+    ["Crate", "/Items/Crate"],
+    ["Concrete", "/Items/Concrete"],
+    ["Drum", "/Items/Drum"],
+    ["Stun Rod", "/Items/Stun Rod"],
+    ["Claw", "/Items/Claw"],
+    ["Katana", "/Items/Katana"],
+    ["Nightstick", "/Items/Nightstick"],
+    ["9mm", "/Items/9mm"],
+    ["Revolver", "/Items/Revolver"],
+    ["Magnum", "/Items/Magnum"],
+    ["Spy Gun", "/Items/Spy Gun"],
+    ["Bottle", "/Items/Bottle"],
+    ["Blue Gun", "/Items/Blue Gun"],
+    ["Scalpel", "/Items/Scalpel"],
+    ["Metal Fist", "/Items/Metal Fist"],
+    ["Shotgun", "/Items/Shotgun"],
+    ["Lock Picks", "/Items/Lock Picks"],
+    ["Memento Ring", "/Items/Memento Ring"],
+    ["Photo of Man", "/Items/Photo of Man"],
+    ["Drugs", "/Items/Drugs"],
+    ["Butter", "/Items/Butter"],
+    ["Machine Gun Parts", "/Items/Machine Gun Parts"],
+    ["Crown Tablet", "/Items/Crown Tablet"],
+    ["Radio", "/Items/Radio"],
+    ["Fan", "/Items/Fan"],
+    ["Udon Flour", "/Items/Udon Flour"],
+    ["Disk", "/Items/Disk"],
+    ["Junk No. 1", "/Items/Junk No. 1"],
+    ["Junk No. 2", "/Items/Junk No. 2"],
+    ["Junk No. 3", "/Items/Junk No. 3"],
+    ["Junk No. 4", "/Items/Junk No. 4"],
+    ["Junk No. 5", "/Items/Junk No. 5"],
+    ["Junk No. 6", "/Items/Junk No. 6"],
+    ["Junk No. 7", "/Items/Junk No. 7"],
+    ["Gun Object", "/Items/Gun Object"],
+    ["Envelope", "/Items/Envelope"],
+    ["Pig Ring", "/Items/Pig Ring"],
+    ["Pig Ring 2", "/Items/Pig Ring 2"],
+    ["Credit Card", "/Items/Credit Card"],
+    ["Nice Perfume", "/Items/Nice Perfume"],
+    ["Warehouse Key", "/Items/Warehouse Key"],
+    ["Drugs 2", "/Items/Drugs 2"],
+    ["Protein (S)", "/Items/Protein (S)"],
+    ["Protein (L)", "/Items/Protein (L)"],
+    ["Medicine (S)", "/Items/Medicine (S)"],
+    ["Medicine (M)", "/Items/Medicine (M)"],
+    ["Medicine (L)", "/Items/Medicine (L)"],
+    ["Drink B", "/Items/Drink B"],
+    ["Drink G", "/Items/Drink G"],
+    ["Turkey", "/Items/Turkey"],
+    ["R Drug", "/Items/R Drug"],
+    ["Discount Med", "/Items/Discount Med"],
+    ["Pheromones", "/Items/Pheromones"],
+    ["Small Bomb", "/Items/Small Bomb"],
+    ["TNT", "/Items/TNT"],
+    ["C Room Key", "/Items/C Room Key"],
+    ["Service Key", "/Items/Service Key"],
+    ["Heatdown", "/Items/Heatdown"],
+    ["Boilermaker", "/Items/Boilermaker"],
+    ["Backfire", "/Items/Backfire"],
+    ["Draft Beer", "/Items/Draft Beer"],
+    ["Odd Drink", "/Items/Odd Drink"],
+    ["B. List", "/Items/B. List"],
+]
