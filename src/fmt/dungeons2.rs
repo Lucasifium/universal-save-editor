@@ -32,11 +32,16 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         match name.trim() {
             "Key" => tile = Some(value.replace(' ', ", ")),
             "Value" => {
-                let (Some(tile), Some(v)) = (tile.take(), read(value.as_bytes(), Kind::Number(0, 0))) else { return Err("gold on no tile".into()) };
-                let n = v.as_i64().unwrap_or(0);
+                // A tile being dug or paid from holds a part of a coin.
+                let whole = read(value.as_bytes(), Kind::Number(0, 0));
+                let part = whole.is_none();
+                let v = whole.or_else(|| read(value.as_bytes(), Kind::Real(0.0, 0.0)));
+                let (Some(tile), Some(v)) = (tile.take(), v) else { return Err("gold on no tile".into()) };
+                let n = v.as_f64().unwrap_or(0.0).ceil() as i64;
                 let most = if n <= TILE { TILE } else { THRONE.max(n) };
+                let kind = if part { Kind::Real(0.0, most as f64) } else { Kind::Number(0, most) };
                 let value = start + name.len() + 3..start + line.len();
-                spans.push((child(&child("", GOLD), &tile), Span { at: vec![value], lengths: vec![], kind: Kind::Number(0, most) }));
+                spans.push((child(&child("", GOLD), &tile), Span { at: vec![value], lengths: vec![], kind }));
                 gold.insert(tile, v);
             }
             _ => {}
@@ -65,6 +70,8 @@ mod tests {
 
     #[test]
     fn gold_changes_on_its_tile() {
+        let part = parse(SAVE.replace("= 320\n", "= 86.25\n").as_bytes()).unwrap();
+        assert_eq!(part.view[GOLD], json!({"146, 150": 30, "42, 43": 86.25}));
         let mut t = parse(SAVE.as_bytes()).unwrap();
         assert_eq!(t.view[GOLD], json!({"146, 150": 30, "42, 43": 320}));
         assert!(t.set("/Gold by tile/146, 150", 101.into()).is_err());
