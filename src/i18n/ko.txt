@@ -82257,3 +82257,63 @@ Game screen: score, who has each item, and the events that gave points
 
 save<NNN>.dsv from the game's own save folder. Items, and the state of the story under the names the game uses. Close the game first.
 = 게임 저장 폴더의 save<NNN>.dsv. 아이템과, 게임이 쓰는 이름으로 된 이야기 상태. 먼저 게임을 종료하세요.
+
+.300 rifle rounds
+= .300 소총탄
+
+A .dsc file from the game's Save folder. The ammo you carry. Close the game first.
+= 게임의 Save 폴더에 있는 .dsc 파일. 가지고 있는 탄약. 먼저 게임을 종료하세요.
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change Macca, the party's HP, MP and stats, items, and ammo.
+= PlayStation 2 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: 마카, 파티의 HP·MP·능력치, 아이템, 탄약.
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change Raidou's HP and MAG, and the HP and MP of his demons.
+= PlayStation 2 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: 라이도의 HP와 MAG, 악마의 HP와 MP.
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change weapons and accessories.
+= PlayStation 2 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: 무기, 장신구.
+
+A picture (.jpg) from saveGame\\profile.<name> in the game's folder, with the save inside. Health and ammo. Close the game first.
+= 게임 폴더의 saveGame\\profile.<name>에 있는 그림(.jpg)으로, 안에 세이브가 들어 있습니다. 체력과 탄약. 먼저 게임을 종료하세요.
+
+AK ammo
+= AK 탄약
+
+Game screen: Macca, the party's HP, MP and stats, items, and ammo
+= 게임 화면: 마카, 파티의 HP·MP·능력치, 아이템, 탄약
+
+Game screen: Raidou's HP and MAG, and the HP and MP of his demons
+= 게임 화면: 라이도의 HP와 MAG, 악마의 HP와 MP
+
+Game screen: weapons and accessories
+= 게임 화면: 무기, 장신구
+
+Large health kits
+= 대형 구급상자
+
+Laser cartridges
+= 레이저 카트리지
+
+Max MAG
+= 최대 MAG
+
+Medium health kits
+= 중형 구급상자
+
+Raidou
+= 라이도
+
+Rat drones
+= 쥐 드론
+
+Small health kits
+= 소형 구급상자
+
+Thunder ammo
+= Thunder 탄약
+
+save_<date>.save from TYPHOON\\USERS\\<name>\\SAVES in the game's folder. The ammo you carry. Close the game first.
+= 게임 폴더의 TYPHOON\\USERS\\<name>\\SAVES에 있는 save_<date>.save. 가지고 있는 탄약. 먼저 게임을 종료하세요.
+
+Demon {0}
+= 악마 {0}

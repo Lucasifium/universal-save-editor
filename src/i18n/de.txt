@@ -82291,3 +82291,63 @@ Game screen: score, who has each item, and the events that gave points
 
 save<NNN>.dsv from the game's own save folder. Items, and the state of the story under the names the game uses. Close the game first.
 = save<NNN>.dsv aus dem Speicherordner des Spiels. Gegenstände und der Stand der Geschichte unter den Namen, die das Spiel benutzt. Schließe zuerst das Spiel.
+
+.300 rifle rounds
+= .300-Gewehrpatronen
+
+A .dsc file from the game's Save folder. The ammo you carry. Close the game first.
+= Eine .dsc-Datei aus dem Ordner Save des Spiels. Die Munition, die du trägst. Schließe zuerst das Spiel.
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change Macca, the party's HP, MP and stats, items, and ammo.
+= Ein PlayStation-2-Spielstand, auf einer Speicherkarte oder als einzelne Datei exportiert. Änderbar sind: Macca, HP, MP und Werte der Gruppe, Gegenstände, Munition.
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change Raidou's HP and MAG, and the HP and MP of his demons.
+= Ein PlayStation-2-Spielstand, auf einer Speicherkarte oder als einzelne Datei exportiert. Änderbar sind: HP und MAG von Raidou, HP und MP seiner Dämonen.
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change weapons and accessories.
+= Ein PlayStation-2-Spielstand, auf einer Speicherkarte oder als einzelne Datei exportiert. Änderbar sind: Waffen, Accessoires.
+
+A picture (.jpg) from saveGame\\profile.<name> in the game's folder, with the save inside. Health and ammo. Close the game first.
+= Ein Bild (.jpg) aus saveGame\\profile.<name> im Spielordner, in dem der Spielstand steckt. Gesundheit und Munition. Schließe zuerst das Spiel.
+
+AK ammo
+= AK-Munition
+
+Game screen: Macca, the party's HP, MP and stats, items, and ammo
+= Spielansicht: Macca, HP, MP und Werte der Gruppe, Gegenstände, Munition
+
+Game screen: Raidou's HP and MAG, and the HP and MP of his demons
+= Spielansicht: HP und MAG von Raidou, HP und MP seiner Dämonen
+
+Game screen: weapons and accessories
+= Spielansicht: Waffen, Accessoires
+
+Large health kits
+= Große Medikits
+
+Laser cartridges
+= Laserpatronen
+
+Max MAG
+= Max. MAG
+
+Medium health kits
+= Mittlere Medikits
+
+Raidou
+= Raidou
+
+Rat drones
+= Rattendrohnen
+
+Small health kits
+= Kleine Medikits
+
+Thunder ammo
+= Thunder-Munition
+
+save_<date>.save from TYPHOON\\USERS\\<name>\\SAVES in the game's folder. The ammo you carry. Close the game first.
+= save_<date>.save aus TYPHOON\\USERS\\<name>\\SAVES im Spielordner. Die Munition, die du trägst. Schließe zuerst das Spiel.
+
+Demon {0}
+= Dämon {0}

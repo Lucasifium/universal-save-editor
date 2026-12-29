@@ -1,0 +1,33 @@
+name = "Digital Devil Saga 2 (PlayStation 2)"
+tab = "Party"
+accent = [160, 110, 60]
+kind = "Digital Devil Saga 2 save"
+markers = ["/Party/Macca", "/Items/Ration"]
+subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change Macca, the party's HP, MP and stats, items, and ammo."
+tiles = [
+    ["Macca", "/Party/Macca"],
+]
+
+[[sections]]
+title = "Party"
+rows = [
+    ["Macca", "/Party/Macca"],
+]
+
+[[tables]]
+title = "Party members"
+path = "/Party members"
+name = []
+cols = [["Level", "/Level"], ["HP", "/HP"], ["Max HP", "/Max HP"], ["MP", "/MP"], ["Max MP", "/Max MP"], ["Strength", "/Strength"], ["Vitality", "/Vitality"], ["Magic", "/Magic"], ["Agility", "/Agility"], ["Luck", "/Luck"]]
+
+[[tables]]
+title = "Items"
+path = "/Items"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Ammo"
+path = "/Ammo"
+name = []
+cols = [["Quantity", ""]]

@@ -272,7 +272,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>C</strong> (136)</summary>
+<summary><strong>C</strong> (138)</summary>
 
 | Game | Screen |
 |---|---|
@@ -355,6 +355,8 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Codename: Panzers, Phase Two | *Player*: prestige. *Units*: the experience of every unit you take from mission to mission |
 | Coffin Dodgers | *Garage*: coins, experience, and the level of each kart upgrade. |
 | Cold Case Files | *Story*: the state of the story under the names the game itself uses |
+| Collapse | *Rodan*: health and the ammo of the AK and the pistol, from the pictures in `saveGame`, which hold the save. |
+| Collapse: The Rage | *Rodan*: health and the ammo of the AK and the pistol, from the pictures in `saveGame`, which hold the save. |
 | Colony Ship | *Character*: level and experience. |
 | Command & Conquer: Generals | *Mission*: the general's experience and the difficulty. |
 | Command & Conquer: Generals Zero Hour | *Players*: money and general's points of every player. |
@@ -416,7 +418,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>D</strong> (162)</summary>
+<summary><strong>D</strong> (163)</summary>
 
 | Game | Screen |
 |---|---|
@@ -494,6 +496,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Detroit: Become Human | *Story*: how the characters get along, public opinion and what has happened so far, from a checkpoint; bonus points, the Extras menu and the magazines you have read, from `Options.qdsav` |
 | Deus Ex (2000) | JC Denton: credits, skill points, bioelectric energy, health per body part, ammo, medkits and other item counts, and skill and augmentation levels. Values the game left out can't be set. |
 | Deus Ex: Mankind Divided | *Adam*: credits, Praxis kits, crafting parts and each ammo stack, with total experience and progress to the next Praxis kit shown. Close the game and turn Steam Cloud off for it first, or Steam may bring the old save back. |
+| Devastation | *Ammo*: the ammo you carry, up to the most of each kind. |
 | Devil May Cry 3 | *Orbs*: red orbs, health, magic, the items carried and the level and experience of every style, for each save slot. Opens `dmc3.sav` of the HD Collection and `save0.sav` of the 2006 release. |
 | Devil May Cry 5 | *Orbs*: red and gold orbs of `data000.bin`. The game has online features, so edit offline. |
 | Devil May Cry HD Collection (Devil May Cry 1) | *Slots*: red and yellow orbs, purchased blue orbs and play time of each used slot of the Devil May Cry 1 save `dmc1.sav`. Devil May Cry 3 has a screen of its own; Devil May Cry 2 saves open as hex. |
@@ -586,7 +589,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>E</strong> (49)</summary>
+<summary><strong>E</strong> (50)</summary>
 
 | Game | Screen |
 |---|---|
@@ -597,6 +600,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | ECHO: Secrets of the Lost Cavern | *Story*: number of moves, and the state of puzzles and items under the names the game uses, from `Save.<NNN>`. |
 | Effie | *Galand*: level, experience and the shield, dash and charged attacks. |
 | Egypt II: The Heliopolis Prophecy | *Inventory*: which items you carry, from `<number>.sav`. |
+| El Matador | *Ammo*: the ammo of every weapon, with the rounds loaded in each. |
 | Elden Ring | Name, class and level, currency, attribute bars (level follows), HP / FP / Stamina meters, and runes to the next level. Inventory grids, with a search box across every list, for items, key items, storage, weapons (level and affinity), armor and talismans. You can add, swap and remove goods, weapons, armor, talismans and Ashes of War, and each quantity stops at the most the game lets you carry or store. A *Max upgrade materials* button sets every Smithing Stone, Somber Smithing Stone and Glovewort to 999, and a **Max crafting materials** button fills the cookbook materials you carry or store (meat, bones, flowers, mushrooms, butterflies, stones…) to 999 and leaves key items alone. You can also change the character name and the Scadutree and Revered Spirit Ash blessing levels, and the New Game+ cycle is shown. You can tick Sites of Grace, bosses, cookbooks, whetblades, map fragments, summoning pools and colosseums (base game and Shadow of the Erdtree), tick gestures as unlocked, and pick the memorised spell for each memory slot from the spells the character carries. Tick the bell bearings handed to the Twin Maiden Husks, DLC included. An *Equipment* panel changes what is worn: the six hand slots, arrows and bolts, armor and talismans, from what the character carries. Fit an Ash of War you own on any weapon that takes it. A *Flasks and Great Rune* panel sets how the flask charges are shared, the flask level, the two Crystal Tears in the Wondrous Physick, the equipped Great Rune and the number of Talisman Pouches. Summoning pools are named by area because the game gives them no names. Pre-order and unused gestures are left alone. |
 | Elden Ring Nightreign | *Characters*: Murks and Sigs of every character in `NR0000.sl2`. A *Relics* panel lists each character's relics with their effects and curses, and changes them only to combinations the game itself makes: every effect rolls in its slot's pool, deep effects keep their curse, and clashing effects are refused. A random relic can also take another colour of the same relic. A *Relic vessels* panel puts relics in and takes them out of each hero's vessels, only into slots they fit. Edited saves can get an account banned online (Easy Anti-Cheat), so edit only for offline play. |
 | Element Space | *Factions*: bureaucracy, autocracy, independence and humanism. |
@@ -2340,7 +2344,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>PlayStation 2</strong> (187)</summary>
+<summary><strong>PlayStation 2</strong> (191)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2377,7 +2381,10 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Devil Kings | *Characters*: the level, experience and weapons of every character, item levels, and the generals, lands, gallery characters, music and movies you have unlocked. Sengoku Basara saves open too. |
 | Devil May Cry (PlayStation 2) | *Dante*: clear and save counts, character, difficulty, mission, maximum health, red, yellow and blue orbs, the Alastor and Ifrit skills, every mission rank, the secret missions, statistics and combo rankings. Each `SaveData-NN` file is one slot. USA, Europe, Japan and Korea. |
 | Devil May Cry 3 (PlayStation 2) | *Orbs*: red orbs, health, magic, the items carried and the level and experience of every style, for each save slot. The first release and the Special Edition both open. |
+| Devil Summoner: Raidou Kuzunoha vs. the Soulless Army | *Raidou*: Raidou's HP and MAG, and the HP and MP of his demons. |
 | Digimon Rumble Arena 2 | *Unlocks*: characters and arenas. |
+| Digital Devil Saga | *Party*: Macca, the party's HP, MP and stats, items, and ammo. |
+| Digital Devil Saga 2 | *Party*: Macca, the party's HP, MP and stats, items, and ammo. |
 | Dragon Ball Z: Budokai Tenkaichi 2 (PlayStation 2) | *General*: zeni, every unlockable character and form, and the count of every Z-item and Dragon Ball. USA, Europe, Japanese Sparking! NEO and Korean. |
 | Dragon Quest VIII (PlayStation 2) | *Party*: gold coins, bank vault, casino tokens, mini medals, every warp place, each party member's level, experience, HP, MP, stats and skill attributes, the bag and the battle records. USA, Europe and Japan. |
 | Driver: Parallel Lines | *TK* (`ProfileData` in the save folder): cash. |
@@ -2471,6 +2478,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Rogue Galaxy | *Party*: zehn, hunter points, and the level, HP, AP and stats of all eight party members. |
 | Rumble Racing | *Unlocks*: unlocked cars, tracks and cups. |
 | Rygar: The Legendary Adventure | *Status*: life and stats, tablets and scrolls. |
+| Samurai Western | *Collection*: weapons and accessories. |
 | Scooby-Doo! Night of 100 Frights | *Supplies*: Scooby Snacks, bubble gum, soap and monster tokens. |
 | Sega Superstars Tennis | *High scores*: the scores in all ten high score tables. |
 | Shadow Hearts | *Items*: cash, items and the souls Yuri can fuse with. |

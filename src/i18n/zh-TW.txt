@@ -82288,3 +82288,63 @@ Game screen: score, who has each item, and the events that gave points
 
 save<NNN>.dsv from the game's own save folder. Items, and the state of the story under the names the game uses. Close the game first.
 = 遊戲存檔資料夾中的 save<NNN>.dsv。物品，以及以遊戲內部名稱列出的劇情狀態。請先關閉遊戲。
+
+.300 rifle rounds
+= .300步槍彈
+
+A .dsc file from the game's Save folder. The ammo you carry. Close the game first.
+= 來自遊戲 Save 資料夾的 .dsc 檔案。你攜帶的彈藥。請先關閉遊戲。
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change Macca, the party's HP, MP and stats, items, and ammo.
+= PlayStation 2 存檔，可以在記憶卡中，也可以是單獨匯出的檔案。可以修改：魔貨、隊伍的HP、MP和屬性、物品、彈藥。
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change Raidou's HP and MAG, and the HP and MP of his demons.
+= PlayStation 2 存檔，可以在記憶卡中，也可以是單獨匯出的檔案。可以修改：雷道的HP和MAG、仲魔的HP和MP。
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change weapons and accessories.
+= PlayStation 2 存檔，可以在記憶卡中，也可以是單獨匯出的檔案。可以修改：武器、飾品。
+
+A picture (.jpg) from saveGame\\profile.<name> in the game's folder, with the save inside. Health and ammo. Close the game first.
+= 遊戲資料夾內 saveGame\\profile.<name> 中的圖片（.jpg），存檔就在其中。生命值和彈藥。請先關閉遊戲。
+
+AK ammo
+= AK彈藥
+
+Game screen: Macca, the party's HP, MP and stats, items, and ammo
+= 遊戲畫面：魔貨、隊伍的HP、MP和屬性、物品、彈藥
+
+Game screen: Raidou's HP and MAG, and the HP and MP of his demons
+= 遊戲畫面：雷道的HP和MAG、仲魔的HP和MP
+
+Game screen: weapons and accessories
+= 遊戲畫面：武器、飾品
+
+Large health kits
+= 大型急救包
+
+Laser cartridges
+= 雷射彈匣
+
+Max MAG
+= 最大MAG
+
+Medium health kits
+= 中型急救包
+
+Raidou
+= 雷道
+
+Rat drones
+= 老鼠無人機
+
+Small health kits
+= 小型急救包
+
+Thunder ammo
+= Thunder彈藥
+
+save_<date>.save from TYPHOON\\USERS\\<name>\\SAVES in the game's folder. The ammo you carry. Close the game first.
+= 遊戲資料夾內 TYPHOON\\USERS\\<name>\\SAVES 中的 save_<date>.save。你攜帶的彈藥。請先關閉遊戲。
+
+Demon {0}
+= 仲魔 {0}

@@ -82292,3 +82292,63 @@ Game screen: score, who has each item, and the events that gave points
 
 save<NNN>.dsv from the game's own save folder. Items, and the state of the story under the names the game uses. Close the game first.
 = ゲームのセーブフォルダーにある save<NNN>.dsv。アイテムと、ゲーム内部の名前で並ぶ物語の状態。先にゲームを閉じてください。
+
+.300 rifle rounds
+= .300ライフル弾
+
+A .dsc file from the game's Save folder. The ammo you carry. Close the game first.
+= ゲームのSaveフォルダーにある.dscファイル。所持している弾薬。先にゲームを閉じてください。
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change Macca, the party's HP, MP and stats, items, and ammo.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：マッカ、仲間のHP・MP・能力値、アイテム、弾薬。
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change Raidou's HP and MAG, and the HP and MP of his demons.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：ライドウのHPとMAG、仲魔のHPとMP。
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change weapons and accessories.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：武器、アクセサリー。
+
+A picture (.jpg) from saveGame\\profile.<name> in the game's folder, with the save inside. Health and ammo. Close the game first.
+= ゲームのフォルダー内のsaveGame\\profile.<name>にある画像（.jpg）。中にセーブデータが入っています。体力、弾薬。先にゲームを閉じてください。
+
+AK ammo
+= AKの弾薬
+
+Game screen: Macca, the party's HP, MP and stats, items, and ammo
+= ゲーム画面：マッカ、仲間のHP・MP・能力値、アイテム、弾薬
+
+Game screen: Raidou's HP and MAG, and the HP and MP of his demons
+= ゲーム画面：ライドウのHPとMAG、仲魔のHPとMP
+
+Game screen: weapons and accessories
+= ゲーム画面：武器、アクセサリー
+
+Large health kits
+= 大型回復キット
+
+Laser cartridges
+= レーザーカートリッジ
+
+Max MAG
+= 最大MAG
+
+Medium health kits
+= 中型回復キット
+
+Raidou
+= ライドウ
+
+Rat drones
+= ネズミ型ドローン
+
+Small health kits
+= 小型回復キット
+
+Thunder ammo
+= Thunderの弾薬
+
+save_<date>.save from TYPHOON\\USERS\\<name>\\SAVES in the game's folder. The ammo you carry. Close the game first.
+= ゲームのフォルダー内のTYPHOON\\USERS\\<name>\\SAVESにあるsave_<date>.save。所持している弾薬。先にゲームを閉じてください。
+
+Demon {0}
+= 仲魔{0}
