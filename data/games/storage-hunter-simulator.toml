@@ -1,0 +1,13 @@
+name = "Storage Hunter Simulator"
+tab = "Profile"
+accent = [190, 120, 50]
+kind = "Unreal Engine save (SHSaveGame)"
+markers = ["/SavedPlayers/0/Credits"]
+subtitle = "The Slot_AutoSave.sav file from the SaveGames folder. The credits of each player. Close the game first."
+
+[[tables]]
+title = "Player"
+path = "/SavedPlayers"
+cols = [
+    ["Credits", "/Credits"],
+]

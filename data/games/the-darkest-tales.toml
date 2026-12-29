@@ -1,0 +1,53 @@
+name = "The Darkest Tales"
+tab = "Hero"
+accent = [128, 82, 160]
+kind = "XML"
+markers = ["/GameState/SkillTree/iLightSkillTree", "/GameState/Vars/currentExp"]
+subtitle = '''GAMESTATE save files. Level, experience, skill points, the skill trees, and which weapons and skins are unlocked. Close the game first.'''
+tiles = [
+    ["Level", "/GameState/Vars/currentLevel"],
+    ["Skill points", "/GameState/Vars/availableSkillPts"],
+]
+
+[[sections]]
+title = "Hero"
+rows = [
+    ["Level", "/GameState/Vars/currentLevel"],
+    ["Experience", "/GameState/Vars/currentExp"],
+    ["Skill points", "/GameState/Vars/availableSkillPts"],
+]
+
+[[sections]]
+title = "Skill trees"
+rows = [
+    ["Light attacks", "/GameState/SkillTree/iLightSkillTree"],
+    ["Heavy attacks", "/GameState/SkillTree/iHeavySkillTree"],
+    ["Ranged attacks", "/GameState/SkillTree/iRangedSkillTree"],
+    ["Health", "/GameState/SkillTree/iHealthSkillTree"],
+    ["Magic", "/GameState/SkillTree/iMagicSkillTree"],
+]
+
+[[tables]]
+title = "Standard weapons"
+path = "/GameState/Weapons/StandardWeaponsList/WeaponData"
+name = ["/@ID"]
+cols = [["Unlocked", "/@Unlocked"]]
+
+[[tables]]
+title = "Heavy weapons"
+path = "/GameState/Weapons/HeavyWeaponsList/WeaponData"
+name = ["/@ID"]
+cols = [["Unlocked", "/@Unlocked"]]
+
+[[tables]]
+title = "Ranged weapons"
+path = "/GameState/Weapons/RangedWeaponsList/WeaponData"
+name = ["/@ID"]
+cols = [["Unlocked", "/@Unlocked"]]
+
+[[tables]]
+title = "Skins"
+path = "/GameState/Skins/SkinsList/SkinData"
+name = ["/@ID"]
+cols = [["Unlocked", "/@Unlocked"]]
+

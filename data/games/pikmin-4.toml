@@ -1,0 +1,27 @@
+name = "Pikmin 4 (Switch)"
+tab = "Pack"
+accent = [90, 170, 70]
+kind = "Unreal Engine save (CarrotSaveGame_Story)"
+markers = ["/Bag", "/PiecesNum/1", "/StorySummary"]
+subtitle = "single.sav from a slot's folder. Raw material, Pup Drive and everything in the pack. Close the emulator first."
+tiles = [
+    ["Raw material", "/PiecesNum/1"],
+    ["Pup Drive", "/StorySummary/PlayerGameInfo/GCPermanentGrowUp/GrowSphereNum"],
+]
+
+[[lists]]
+title = "Pack"
+path = "/Bag"
+shape = "map"
+names = [
+    ["EItemTypeIDEditor::Bomb", "Bomb Rock"],
+    ["EItemTypeIDEditor::DogFood", "Scrummy Bone"],
+    ["EItemTypeIDEditor::Gekikara", "Ultra-Spicy Spray"],
+    ["EItemTypeIDEditor::HomingBomb", "Trackonator"],
+    ["EItemTypeIDEditor::IceBomb", "Ice Blast"],
+    ["EItemTypeIDEditor::PhotonBall", "Glow Seed"],
+    ["EItemTypeIDEditor::RecoveryKit", "Emergency Kit"],
+    ["EItemTypeIDEditor::SensorBomb", "Mine"],
+    ["EItemTypeIDEditor::ThunderAll", "Lightning Shock"],
+    ["EItemTypeIDEditor::YuudouEsa", "Pikpik Carrot"],
+]

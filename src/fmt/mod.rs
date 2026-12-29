@@ -473,6 +473,9 @@ pub mod strider;
 pub mod turok;
 pub mod ue3_json;
 pub mod classics;
+pub mod consoles;
+mod consoles_b;
+pub mod overcooked2;
 pub mod dot_heroes;
 pub mod mystery_dungeon;
 pub mod theatrhythm;
@@ -728,6 +731,7 @@ pub mod wukong;
 pub mod zero_company;
 pub mod uprops;
 pub mod samson;
+pub mod samus_returns;
 pub mod rama;
 pub mod the_ascent;
 pub mod mafia_toc;
@@ -776,6 +780,9 @@ pub mod cloudpunk;
 pub mod tc_savepoint;
 pub mod chernobylite;
 pub mod depth_hunter2;
+pub mod gravity_rush;
+pub mod metroid_prime;
+pub mod underground;
 pub mod super_luckys_tale;
 pub mod named_values;
 pub mod nine_years_of_shadows;
@@ -1925,6 +1932,9 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if let Some(t) = samus_returns::parse(d) {
+        return Some(t);
+    }
     if smo::looks(d) {
         if let Ok(t) = smo::parse(d) {
             return Some(t);
@@ -2091,7 +2101,7 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     if let Some(t) = mystery_dungeon::parse(d).or_else(|| dot_heroes::parse(d)).or_else(|| theatrhythm::parse(d)) {
         return Some(t);
     }
-    if let Some(t) = classics::parse(d) {
+    if let Some(t) = classics::parse(d).or_else(|| consoles::parse(d)) {
         return Some(t);
     }
     if castlevania::looks(d) {
@@ -2540,6 +2550,21 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if depth_hunter2::looks(d) {
         if let Ok(t) = depth_hunter2::parse(d) {
+            return Some(t);
+        }
+    }
+    if gravity_rush::looks(d) {
+        if let Ok(t) = gravity_rush::parse(d) {
+            return Some(t);
+        }
+    }
+    if metroid_prime::looks(d) {
+        if let Ok(t) = metroid_prime::parse(d) {
+            return Some(t);
+        }
+    }
+    if underground::looks(d) {
+        if let Ok(t) = underground::parse(d) {
             return Some(t);
         }
     }

@@ -1,0 +1,14 @@
+name = "Dungeons of Hinterberg"
+tab = "Inventory"
+accent = [70, 140, 110]
+markers = ["/Value/data/hinterbucks", "/Value/data/itemDatabase"]
+subtitle = "The Inventory.hb file from the save folder. Your Hinterbucks. Close the game first."
+tiles = [
+    ["Money", "/Value/data/hinterbucks"],
+]
+
+[[sections]]
+title = "Currencies"
+rows = [
+    ["Money", "/Value/data/hinterbucks"],
+]

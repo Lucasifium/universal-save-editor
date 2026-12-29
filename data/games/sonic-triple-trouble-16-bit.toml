@@ -1,0 +1,13 @@
+name = "Sonic Triple Trouble 16-Bit"
+tab = "Player"
+accent = [40, 100, 200]
+markers = ["/slot/0/Sav_Lives", "/slot/0/Sav_Score", "/stageUnlocked"]
+subtitle = "The save.sav file of the game. Lives and score of each save slot. Close the game first."
+
+[[tables]]
+title = "Player"
+path = "/slot"
+cols = [
+    ["Lives", "/Sav_Lives"],
+    ["Score", "/Sav_Score"],
+]

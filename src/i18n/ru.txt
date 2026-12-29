@@ -72837,3 +72837,861 @@ Game screen: money, and the items and clothing you own, by their number
 
 Game screen: spirit shards, skill points, corrupted blood, and the gold, health and energy of the current run
 = Экран игры: осколки духа, очки навыков, осквернённая кровь, а также золото, здоровье и энергия текущего забега
+Game screen: soul fragments and difficulty points
+= Экран игры: осколки душ и очки сложности
+
+The Profile1.sav file from the SaveGames folder. Soul fragments and difficulty points. Close the game first.
+= Файл Profile1.sav из папки SaveGames. Осколки душ и очки сложности. Сначала закройте игру.
+
+Game screen: gold and experience
+= Экран игры: золото и опыт
+
+The 0.sav file from the SaveGames folder. Gold and experience. Close the game first.
+= Файл 0.sav из папки SaveGames. Золото и опыт. Сначала закройте игру.
+
+Game screen: every currency you own
+= Экран игры: все имеющиеся валюты
+
+The SaveGame.sav file from the SaveGames folder. Every currency you own. Close the game first.
+= Файл SaveGame.sav из папки SaveGames. Все имеющиеся валюты. Сначала закройте игру.
+
+Game screen: money and crystals
+= Экран игры: деньги и кристаллы
+
+The GL-0.sav file from the SaveGames folder. Money and crystals. Close the game first.
+= Файл GL-0.sav из папки SaveGames. Деньги и кристаллы. Сначала закройте игру.
+
+Game screen: gold coins, crystals and hero levels
+= Экран игры: золотые монеты, кристаллы и уровни героев
+
+The BTDataSaveGame.sav file from the SaveGames folder. Gold coins, crystals and hero levels. Close the game first.
+= Файл BTDataSaveGame.sav из папки SaveGames. Золотые монеты, кристаллы и уровни героев. Сначала закройте игру.
+
+Game screen: credits for the armory
+= Экран игры: кредиты для арсенала
+
+The Profile_v0_5_Release.sav file from the SaveGames folder. Credits for the armory. Close the game first.
+= Файл Profile_v0_5_Release.sav из папки SaveGames. Кредиты для арсенала. Сначала закройте игру.
+
+Game screen: gold and crystals
+= Экран игры: золото и кристаллы
+
+The data.game file from the save folder. Gold and crystals. Close the game first.
+= Файл data.game из папки сохранений. Золото и кристаллы. Сначала закройте игру.
+
+Game screen: the money of your casino
+= Экран игры: деньги вашего казино
+
+The L_Design_NewMainWorld.sav file from the SaveGames folder. The money of your casino. Close the game first.
+= Файл L_Design_NewMainWorld.sav из папки SaveGames. Деньги вашего казино. Сначала закройте игру.
+
+Game screen: the credits of each player
+= Экран игры: кредиты каждого игрока
+
+The Slot_AutoSave.sav file from the SaveGames folder. The credits of each player. Close the game first.
+= Файл Slot_AutoSave.sav из папки SaveGames. Кредиты каждого игрока. Сначала закройте игру.
+
+Game screen: your player level and its points
+= Экран игры: уровень игрока и его очки
+
+The GAME.sav file from the SaveGames folder. Your player level and its points. Close the game first.
+= Файл GAME.sav из папки SaveGames. Уровень игрока и его очки. Сначала закройте игру.
+
+Game screen: the money of your store
+= Экран игры: деньги магазина
+
+The save_1.dat file from the save folder. The money of your store. Close the game first.
+= Файл save_1.dat из папки сохранений. Деньги магазина. Сначала закройте игру.
+
+Game screen: skill points of the first save slot
+= Экран игры: очки навыков из первого слота
+
+The SaveData.sav file from the SaveGames folder. Skill points of the first save slot. Close the game first.
+= Файл SaveData.sav из папки SaveGames. Очки навыков из первого слота. Сначала закройте игру.
+
+Game screen: the currency you spend between runs
+= Экран игры: валюта, которую тратят между забегами
+
+The SAVE_….sav file from the SaveGames folder. The currency you spend between runs. Close the game first.
+= Файл SAVE_….sav из папки SaveGames. Валюта, которую тратят между забегами. Сначала закройте игру.
+
+Game screen: coins, snacks, grenades, health and ammo
+= Экран игры: монеты, закуски, гранаты, здоровье и патроны
+
+The Slot1.Bundle.save file from the save folder. Coins, snacks, grenades, health and ammo. Close the game first.
+= Файл Slot1.Bundle.save из папки сохранений. Монеты, закуски, гранаты, здоровье и патроны. Сначала закройте игру.
+
+Game screen: health, armor, upgrade materials and ammo
+= Экран игры: здоровье, броня, материалы для улучшений и патроны
+
+The <name>.sav file from the save folder. Health, armor, upgrade materials and ammo. Close the game first.
+= Файл <name>.sav из папки сохранений. Здоровье, броня, материалы для улучшений и патроны. Сначала закройте игру.
+
+Game screen: your Hinterbucks
+= Экран игры: ваши Hinterbucks
+
+The Inventory.hb file from the save folder. Your Hinterbucks. Close the game first.
+= Файл Inventory.hb из папки сохранений. Ваши Hinterbucks. Сначала закройте игру.
+
+Game screen: lives and score of each save slot
+= Экран игры: жизни и счёт в каждом слоте
+
+The save.sav file of the game. Lives and score of each save slot. Close the game first.
+= Файл save.sav из игры. Жизни и счёт в каждом слоте. Сначала закройте игру.
+
+Game screen: health, shields, healing items and score
+= Экран игры: здоровье, щиты, лечебные предметы и счёт
+
+The Save.dat file of the game. Health, shields, healing items and score. Close the game first.
+= Файл Save.dat из игры. Здоровье, щиты, лечебные предметы и счёт. Сначала закройте игру.
+
+Game screen: your T-Coins
+= Экран игры: ваши T-Coin
+
+The SaveData.txt file of the game. Your T-Coins. Close the game first.
+= Файл SaveData.txt из игры. Ваши T-Coin. Сначала закройте игру.
+
+The save.ini file of the game. Your money. Close the game first.
+= Файл save.ini из игры. Ваши деньги. Сначала закройте игру.
+
+Game screen: your Kimetsu Points
+= Экран игры: ваши очки Кимэцу
+
+The DefaultData file from the SaveGames folder. Your Kimetsu Points. Close the game first.
+= Файл DefaultData из папки SaveGames. Ваши очки Кимэцу. Сначала закройте игру.
+
+Game screen: amber and leaflets
+= Экран игры: янтарь и листочки
+
+The switchini.txt file of the game. Amber and leaflets. Close the game first.
+= Файл switchini.txt из игры. Янтарь и листочки. Сначала закройте игру.
+
+Soul fragments
+= Осколки душ
+
+Difficulty points
+= Очки сложности
+
+Snacks
+= Закуски
+
+Ammo in magazine
+= Патроны в магазине
+
+Nanite cores
+= Ядра нанитов
+
+Rare earth
+= Редкоземельные металлы
+
+Accelerant
+= Ускоритель
+
+Unrefined explosive
+= Неочищенная взрывчатка
+
+Phoenix drivers
+= Драйверы «Феникс»
+
+Kimetsu Points
+= Очки Кимэцу
+
+Amber
+= Янтарь
+
+Leaflets
+= Листочки
+
+switchini.txt (title id 0100B4D012490000)
+= switchini.txt (ID игры 0100B4D012490000)
+
+Defense bonus
+= Бонус защиты
+
+HP bonus
+= Бонус ОЗ
+
+Magic attack bonus
+= Бонус магической атаки
+
+Magic defense bonus
+= Бонус магической защиты
+
+Bunnies
+= Кролики
+
+Critical rate
+= Шанс крит. удара
+
+Guard rate
+= Шанс блока
+
+Dark Eco
+= Dark Eco
+
+Light Eco
+= Light Eco
+
+Eco
+= Eco
+
+Precursor Orbs
+= Precursor Orbs
+
+Skull Gems
+= Skull Gems
+
+Scatter Gun
+= Scatter Gun
+
+Vulcan Fury
+= Vulcan Fury
+
+Peace Maker
+= Peace Maker
+
+Power Orbs
+= Power Orbs
+
+Fire Rod
+= Огненный жезл
+
+Ice Rod
+= Ледяной жезл
+
+Tornado Rod
+= Жезл торнадо
+
+Flying
+= Полёт
+
+Reason
+= Чёрная магия
+
+Green Stars
+= Зелёные звёзды
+
+Stamp
+= Штамп
+
+Special Cup
+= Особый кубок
+
+Health (4 per heart)
+= Здоровье (4 на сердце)
+
+Mario and Luigi
+= Марио и Луиджи
+
+Monster Guts
+= Потроха монстра
+
+Monster Horns
+= Рога монстра
+
+Monster Tails
+= Хвосты монстра
+
+Most flower points
+= Макс. очки цветов
+
+Party Points
+= Очки вечеринки
+
+Trophies and reports
+= Трофеи и отчёты
+
+Sets every material to 999, the most the game holds. Food, trophies and reports stay as they are.
+= Ставит каждому материалу 999, это предел игры. Еда, трофеи и отчёты остаются как есть.
+
+This is an encrypted Overcooked! 2 save. Open it from its own folder (Overcooked2\\<Steam ID>) or enter your Steam ID (17 digits) in Tools › Decrypt with password.
+= Это зашифрованное сохранение Overcooked! 2. Откройте его из его папки (Overcooked2\\<Steam ID>) или введите свой Steam ID (17 цифр) в меню Инструменты › Расшифровать паролем.
+
+bank0.bin inside the save folder
+= bank0.bin в папке сохранения
+
+Game screen: Precursor Orbs
+= Экран игры: Precursor Orbs
+
+Game screen: Precursor Orbs, Skull Gems, Dark Eco and Light Eco
+= Экран игры: Precursor Orbs, Skull Gems, Dark Eco и Light Eco
+
+Game screen: Precursor Orbs, Skull Gems, Dark Eco and the ammo of all four guns
+= Экран игры: Precursor Orbs, Skull Gems, Dark Eco и боеприпасы всех четырёх пушек
+
+Game screen: coins and Power Orbs, also of Donkey Kong Adventure
+= Экран игры: монеты и Power Orbs, в том числе в Donkey Kong Adventure
+
+Game screen: coins and Star Bits
+= Экран игры: монеты и звёздные осколки
+
+Game screen: coins, Frog Coins, flower points, and every party member's level, experience, HP, stats and stat bonuses
+= Экран игры: монеты, лягушачьи монеты, очки цветов, а также уровень, опыт, ОЗ, характеристики и бонусы каждого члена отряда
+
+Game screen: coins, each brother's HP, BP, stats, bonus points and experience, items, pants, badges, accessories and beans
+= Экран игры: монеты, ОЗ, ОБ, характеристики, бонусные очки и опыт каждого из братьев, предметы, штаны, значки, аксессуары и бобы
+
+Game screen: gold, every unit's level, HP, stats, motivation and skill levels, and the convoy with uses left; each stat stops at that character's own limit
+= Экран игры: золото, уровень, ОЗ, характеристики, мотивация и уровни навыков каждого бойца, а также обоз с оставшимися применениями; каждая характеристика ограничена пределом персонажа
+
+Game screen: gold, renown, everyone's level and stat bonuses, and the items you carry
+= Экран игры: золото, известность, уровень и бонусы характеристик каждого и предметы при себе
+
+Game screen: health, keys, matches, Firecrackers, equipment, eggs and bunnies of every save slot, and the figurines
+= Экран игры: здоровье, ключи, спички, петарды, снаряжение, яйца и кролики каждого слота, а также фигурки
+
+Game screen: rupees and health
+= Экран игры: рупии и здоровье
+
+Game screen: rupees, every character's level, food, materials and trophies by name, with Max crafting materials (999 each)
+= Экран игры: рупии, уровень каждого персонажа, еда, материалы и трофеи по названиям, а также максимум материалов (по 999)
+
+Game screen: rupees, heart containers, monster parts, items and their upgrades, and bottles
+= Экран игры: рупии, вместилища сердец, части монстров, предметы и их улучшения, бутылки
+
+Game screen: the Green Stars and stamp of every level, and lives and coins in Wii U saves
+= Экран игры: зелёные звёзды и штамп каждого уровня, а в сохранениях Wii U ещё жизни и монеты
+
+Game screen: the Party Points you spend in the shop
+= Экран игры: очки вечеринки, которые тратятся в магазине
+
+Game screen: the characters and costumes you own, and the Special Cup
+= Экран игры: доступные персонажи и костюмы и Особый кубок
+
+A SMR_Save file from the game's save folder. Coins, Frog Coins, flower points and the party. Close the emulator first.
+= Файл SMR_Save из папки сохранений игры. Монеты, лягушачьи монеты, очки цветов и отряд. Сначала закройте эмулятор.
+
+AnimalWell.sav from AppData\LocalLow\Billy Basso\Animal Well. Every slot in use has its own column. Close the game first.
+= AnimalWell.sav из AppData\LocalLow\Billy Basso\Animal Well. У каждого занятого слота свой столбец. Сначала закройте игру.
+
+CoopSlot_SaveFile_0.save from AppData\LocalLow\Team17\Overcooked2\<Steam ID>. The score, stars and state of every level. The DLC files hold the expansions. Close the game first.
+= CoopSlot_SaveFile_0.save из AppData\LocalLow\Team17\Overcooked2\<Steam ID>. Счёт, звёзды и состояние каждого уровня. В файлах DLC хранятся дополнения. Сначала закройте игру.
+
+GameData.bin from the Wii U or Switch version. Green Stars and stamps of every level. Close the emulator first.
+= GameData.bin из версии для Wii U или Switch. Зелёные звёзды и штампы каждого уровня. Сначала закройте эмулятор.
+
+ML1_001.sav to ML1_003.sav, one for each slot. Coins, the brothers, items, gear and beans. Close the emulator first.
+= От ML1_001.sav до ML1_003.sav, по одному на слот. Монеты, братья, предметы, снаряжение и бобы. Сначала закройте эмулятор.
+
+One save slot (Save_0.bin to Save_2.bin). Rupees, hearts, monster parts, items and bottles. Close the emulator first.
+= Один слот (от Save_0.bin до Save_2.bin). Рупии, сердца, части монстров, предметы и бутылки. Сначала закройте эмулятор.
+
+One save slot (bank0.bin and up) of the save folder. Close the emulator first.
+= Один слот (bank0.bin и далее) из папки сохранения. Сначала закройте эмулятор.
+
+RKB1_Slot.SAVE to RKB3_Slot.SAVE, and the _DK_ files for Donkey Kong Adventure. Coins and Power Orbs. Close the emulator first.
+= От RKB1_Slot.SAVE до RKB3_Slot.SAVE и файлы _DK_ для Donkey Kong Adventure. Монеты и Power Orbs. Сначала закройте эмулятор.
+
+SHK_SaveFile0_Slot0_Slot.SAVE and the other slots. Coins and Star Bits. Close the emulator first.
+= SHK_SaveFile0_Slot0_Slot.SAVE и остальные слоты. Монеты и звёздные осколки. Сначала закройте эмулятор.
+
+UCSAVEFILE.DAT and the numbered files beside it. Gold, renown, everyone's level and stat bonuses, and the items you carry. Close the emulator first.
+= UCSAVEFILE.DAT и пронумерованные файлы рядом. Золото, известность, уровень и бонусы характеристик каждого и предметы при себе. Сначала закройте эмулятор.
+
+account.sav from the game's save data. The characters and costumes you own, and the Special Cup. Close the emulator first.
+= account.sav из данных сохранения игры. Доступные персонажи и костюмы и Особый кубок. Сначала закройте эмулятор.
+
+buffer_save.dat from the game's save folder. The Party Points you spend in the shop. Close the emulator first.
+= buffer_save.dat из папки сохранений игры. Очки вечеринки, которые тратятся в магазине. Сначала закройте эмулятор.
+
+main.bin of one save slot (slot00, file00). Rupees and health. Close the emulator first.
+= main.bin одного слота (slot00, file00). Рупии и здоровье. Сначала закройте эмулятор.
+
+slot00 to slot24. Gold, every unit's level, stats and skill levels, and the convoy. Each stat stops at that character's own limit. Close the emulator first.
+= От slot00 до slot24. Золото, уровень, характеристики и уровни навыков каждого бойца и обоз. Каждая характеристика ограничена пределом персонажа. Сначала закройте эмулятор.
+
+svdt from the game's save folder. Rupees, every character's level, food, materials and trophies. Close the emulator first.
+= svdt из папки сохранений игры. Рупии, уровень каждого персонажа, еда, материалы и трофеи. Сначала закройте эмулятор.
+
+Game screen: raw material, Pup Drive and every item in the pack
+= Экран игры: сырьё, очки рвения и все предметы в рюкзаке
+
+single.sav from a slot's folder. Raw material, Pup Drive and everything in the pack. Close the emulator first.
+= single.sav из папки сохранения. Сырьё, очки рвения и всё содержимое рюкзака. Сначала закройте эмулятор.
+
+Raw material
+= Сырьё
+
+Pup Drive
+= Очки рвения
+
+Aeion
+= Эйон
+
+Maximum Aeion
+= Максимум эйона
+
+Super Missiles
+= Супер-ракеты
+
+Maximum Super Missiles
+= Максимум супер-ракет
+
+Super Sea Snails
+= Супермоллюски
+
+Octo Valley
+= Долина осьминогов
+
+Power Eggs
+= Энергоикра
+
+Hero Shot
+= Геройский пулемёт
+
+Ink tank
+= Бак с краской
+
+Splat Bomb
+= Брызгобомба
+
+Burst Bomb
+= Разрывная бомба
+
+Ability 3
+= Эффект 3
+
+Home loan
+= Долг за дом
+
+Town hall donations
+= Пожертвования в ратуше
+
+Nook Points
+= Очки Нука
+
+Neighbors
+= Соседи
+
+Adventure log
+= Журнал приключений
+
+Quick save
+= Быстрое сохранение
+
+Game screen: energy, missiles, Super Missiles, Power Bombs and every ability of all three slots
+= Экран игры: энергия, ракеты, супер-ракеты, силовые бомбы и все способности во всех трёх ячейках
+
+Game screen: energy, missiles, Power Bombs, security level and every ability of all three slots
+= Экран игры: энергия, ракеты, силовые бомбы, уровень доступа и все способности во всех трёх ячейках
+
+Game screen: energy, Aeion, missiles, Power Bombs and every ability
+= Экран игры: энергия, эйон, ракеты, силовые бомбы и все способности
+
+Game screen: Rupees and all 67 materials
+= Экран игры: рупии и все 67 материалов
+
+Game screen: money, level, rank, Octo Valley upgrades and gear abilities
+= Экран игры: деньги, уровень, ранг, улучшения Долины осьминогов и эффекты снаряжения
+
+Game screen: bells, Nook Points, pockets, the home loan and friendships
+= Экран игры: колокольчики, очки Нука, карманы, долг за дом и дружба
+
+Game screen: gold, mini medals, skill points and the whole bag
+= Экран игры: золото, мини-медали, очки навыков и вся сумка
+
+The cartridge save of the American or European game. Bells, Nook Points and pockets of every resident, the home loan and how much each neighbor likes you. Close the emulator first.
+= Сохранение американского или европейского картриджа. Колокольчики, очки Нука и карманы каждого жителя, долг за дом и отношение каждого соседа. Сначала закройте эмулятор.
+
+The cartridge save of the DS game. Gold, mini medals, everyone's skill points to spend and what is in the bag. Close the emulator first.
+= Сохранение картриджа DS. Золото, мини-медали, свободные очки навыков каждого и содержимое сумки. Сначала закройте эмулятор.
+
+The cartridge save of the American or European game, from an emulator or a cartridge reader. Every slot in use has its own column. Close the emulator first.
+= Сохранение американского или европейского картриджа из эмулятора или считывателя. У каждой занятой ячейки свой столбец. Сначала закройте эмулятор.
+
+common.bmssv in a profile folder. Energy, Aeion, missiles, Power Bombs, suits, beams and abilities. Close the emulator first.
+= common.bmssv в папке profile. Энергия, эйон, ракеты, силовые бомбы, костюмы, лучи и способности. Сначала закройте эмулятор.
+
+The cartridge save of the Game Boy Advance game, from an emulator or a cartridge reader. Every slot in use has its own column. Close the emulator first.
+= Сохранение картриджа Game Boy Advance из эмулятора или считывателя. У каждой занятой ячейки свой столбец. Сначала закройте эмулятор.
+
+save.dat from the game's save folder. Money, level, rank, Octo Valley upgrades and the abilities of your gear. Close the emulator first.
+= save.dat из папки сохранений игры. Деньги, уровень, ранг, улучшения Долины осьминогов и эффекты снаряжения. Сначала закройте эмулятор.
+
+SaveData.bin. Rupees and every material for new outfits. Close the emulator first.
+= SaveData.bin. Рупии и все материалы для новых нарядов. Сначала закройте эмулятор.
+
+Sets every material to 99, the most the game holds.
+= Устанавливает каждый материал на 99, больше игра не хранит.
+
+single.sav (title id 0100B7C00933A000)
+= single.sav (ID игры 0100B7C00933A000)
+
+common.bmssv in a profile folder
+= common.bmssv в папке профиля
+
+mlc01\\usr\\save of Cemu, or a save dump of the console
+= mlc01\usr\save в Cemu или дамп сохранения с консоли
+
+game.sav in the game's save folder. Unlocked levels, checkpoints and death counts. Close the game first.
+= game.sav в папке сохранений игры. Открытые уровни, контрольные точки и число смертей. Сначала закройте игру.
+
+Unlocked checkpoint
+= Открытая контрольная точка
+
+This level
+= Этот уровень
+
+AutoSave.sav and QuickSave.sav. Health, armor, demon energy and ammo. Close the game first.
+= AutoSave.sav и QuickSave.sav. Здоровье, броня, демоническая энергия и патроны. Сначала закройте игру.
+
+Max armor
+= Макс. броня
+
+Demon energy
+= Демоническая энергия
+
+save.sg in the game's Engine folder. The chapters you have reached. Close the game first.
+= save.sg в папке Engine игры. Достигнутые главы. Сначала закройте игру.
+
+Chapter progress
+= Прогресс по главам
+
+The .sav files in %LOCALAPPDATA%\ColonyShipGame\Saved\SaveGames. Your character's level and experience. Close the game first.
+= Файлы .sav в %LOCALAPPDATA%\ColonyShipGame\Saved\SaveGames. Уровень и опыт вашего персонажа. Сначала закройте игру.
+
+KQ3SG.1 to KQ3SG.12 in the game's folder. Score and everything Gwydion carries. Close the game first.
+= Файлы с KQ3SG.1 по KQ3SG.12 в папке игры. Счёт и всё, что несёт Гвидион. Сначала закройте игру.
+
+BCSG.1 to BCSG.12 in the game's folder. Score and everything Taran carries. Close the game first.
+= Файлы с BCSG.1 по BCSG.12 в папке игры. Счёт и всё, что несёт Таран. Сначала закройте игру.
+
+The data file of your player profile in the game's folder. Campaign progress and difficulty. Close the game first.
+= Файл data профиля игрока в папке игры. Прогресс кампании и сложность. Сначала закройте игру.
+
+Campaign.ini in the game's System folder. The missions your career has opened. Close the game first.
+= Campaign.ini в папке System игры. Открытые в карьере задания. Сначала закройте игру.
+
+Unlocked missions
+= Открытые задания
+
+PP_<n>.sav in Documents\My Games\TrainSimWorld3\Saved\SaveGames. Driver, route and train experience. Close the game first.
+= PP_<n>.sav в Documents\My Games\TrainSimWorld3\Saved\SaveGames. Опыт машиниста, маршрутов и поездов. Сначала закройте игру.
+
+Routes
+= Маршруты
+
+Trains
+= Поезда
+
+system_data.blk in Documents\My Games\Towers. Gold, crystals and skill levels of the current game. Close the game first.
+= system_data.blk в Documents\My Games\Towers. Золото, кристаллы и уровни навыков текущей игры. Сначала закройте игру.
+
+Game screen: unlocked levels, checkpoints and deaths
+= Экран игры: открытые уровни, контрольные точки и смерти
+
+Game screen: health, armor, demon energy and ammo
+= Экран игры: здоровье, броня, демоническая энергия и патроны
+
+Game screen: chapter progress
+= Экран игры: прогресс по главам
+
+Game screen: your character's level and experience
+= Экран игры: уровень и опыт вашего персонажа
+
+Game screen: score and everything Gwydion carries
+= Экран игры: счёт и всё, что несёт Гвидион
+
+Game screen: score and everything Taran carries
+= Экран игры: счёт и всё, что несёт Таран
+
+Game screen: campaign progress and difficulty
+= Экран игры: прогресс кампании и сложность
+
+Game screen: unlocked career missions
+= Экран игры: открытые задания карьеры
+
+Game screen: driver level and experience, and the experience of every route and train
+= Экран игры: уровень и опыт машиниста, опыт каждого маршрута и поезда
+
+Game screen: money, crystals and skill levels
+= Экран игры: деньги, кристаллы и уровни навыков
+
+data (in your profile folder)
+= data (в папке профиля)
+
+SaveFile.es3. The credits held in each of the game's stored saves. Close the game first.
+= SaveFile.es3. Кредиты в каждом сохранении игры. Сначала закройте игру.
+
+Save 8
+= Сохранение 8
+
+Save 9
+= Сохранение 9
+
+Save 10
+= Сохранение 10
+
+Chapter 6
+= Глава 6
+
+Chapter 7
+= Глава 7
+
+Chapter 8
+= Глава 8
+
+Chapter 9
+= Глава 9
+
+Chapter 10
+= Глава 10
+
+Chapter 11
+= Глава 11
+
+savedata_01.dat and the other save slots. Food, water, oxygen and each family member's health and stats. Close the game first.
+= savedata_01.dat и другие слоты. Еда, вода, кислород, здоровье и характеристики каждого члена семьи. Сначала закройте игру.
+
+Desperate meat
+= Мясо на крайний случай
+
+Spider-Man
+= Человек-паук
+
+The game0.ini style save files of the 2004 PC game. Health, hero points for each chapter and collection points. Close the game first.
+= Сохранения вида game0.ini из игры для ПК 2004 года. Здоровье, очки героя в каждой главе и очки коллекции. Сначала закройте игру.
+
+Collection points
+= Очки коллекции
+
+GAMESTATE save files. Level, experience, skill points, the skill trees, and which weapons and skins are unlocked. Close the game first.
+= Файлы сохранений GAMESTATE. Уровень, опыт, очки навыков, деревья навыков, открытое оружие и облики. Сначала закройте игру.
+
+Light attacks
+= Лёгкие атаки
+
+Heavy attacks
+= Тяжёлые атаки
+
+Standard weapons
+= Обычное оружие
+
+Skins
+= Облики
+
+Game screen: the credits in each stored save
+= Экран игры: кредиты в каждом сохранении
+
+Game screen: food, water, oxygen and each family member's health and stats
+= Экран игры: еда, вода, кислород, здоровье и характеристики каждого члена семьи
+
+Game screen: health, collection points and the hero points of each chapter
+= Экран игры: здоровье, очки коллекции и очки героя в каждой главе
+
+Game screen: level, experience, skill points, skill trees, weapons and skins
+= Экран игры: уровень, опыт, очки и деревья навыков, оружие и облики
+
+The PlayStation 2 save.
+= Сохранение для PlayStation 2.
+
+rksys.dat, as an emulator keeps it.
+= rksys.dat в том виде, в каком его хранит эмулятор.
+
+The .sav file of an emulator or flash cart.
+= Файл .sav эмулятора или флеш-картриджа.
+
+Also sold as Ratchet & Clank 2: Locked and Loaded.
+= Продавалась и под названием Ratchet & Clank 2: Locked and Loaded.
+
+Also sold as Ratchet & Clank 3.
+= Продавалась и под названием Ratchet & Clank 3.
+
+Also sold as Ratchet: Gladiator.
+= Продавалась и под названием Ratchet: Gladiator.
+
+Platinum Bolts
+= Платиновые болты
+
+Titanium Bolts
+= Титановые болты
+
+Dread Points
+= Очки Dread
+
+Alpha Mods
+= Альфа-моды
+
+Omega Mods
+= Омега-моды
+
+The PlayStation 2 save. A gun's amount is what it is loaded with.
+= Сохранение для PlayStation 2. Количество у оружия означает заряженные патроны.
+
+Chris
+= Крис
+
+Steve
+= Стив
+
+Wesker
+= Вескер
+
+Smash Points
+= Очки разрушения
+
+The PlayStation 2 save. Medals unlock characters and modes.
+= Сохранение для PlayStation 2. Медали открывают персонажей и режимы.
+
+Arcade league
+= Аркадная лига
+
+The PlayStation 2 save. Hidden skaters and the ones you made are listed too.
+= Сохранение для PlayStation 2. В списке есть и скрытые, и созданные вами скейтеры.
+
+Flip speed
+= Скорость флипов
+
+Manual balance
+= Баланс в мэнуале
+
+<game id> save folder
+= Папка сохранения <game id>
+
+RMCE\data\rksys.dat (RMCP or RMCJ for the other regions)
+= RMCE\data\rksys.dat (RMCP или RMCJ для других регионов)
+
+Game screen: coins and Power Crystals
+= Экран игры: монеты и кристаллы силы
+
+Game screen: for each license the VR and BR ratings, races and battles won and lost, distance, coins, the cups with their ranks, and the characters and vehicles that are unlocked. Opens the emulator's rksys.dat
+= Экран игры: для каждой лицензии рейтинги VR и BR, выигранные и проигранные гонки и битвы, дистанция, монеты, кубки с рангами, открытые персонажи и транспорт. Открывает rksys.dat эмулятора
+
+Game screen: for each of the three slots lives, coins, score and the Star Coins left to spend
+= Экран игры: для каждого из трёх слотов жизни, монеты, очки и неистраченные звёздные монеты
+
+Game screen: bolts, raritanium, health experience, weapons with their experience, gadgets, ship upgrades, skill points and Platinum Bolts
+= Экран игры: болты, раританиум, опыт здоровья, оружие с опытом, гаджеты, улучшения корабля, очки навыков и платиновые болты
+
+Game screen: bolts, experience, weapons with their experience, gadgets, skill points and Titanium Bolts
+= Экран игры: болты, опыт, оружие с опытом, гаджеты, очки навыков и титановые болты
+
+Game screen: bolts, Dread Points, medals, weapon levels, Alpha and Omega Mods and skill points
+= Экран игры: болты, очки Dread, медали, уровни оружия, альфа- и омега-моды и очки навыков
+
+Game screen: the health of Claire, Chris, Steve and Wesker, what each of them carries and what is in the item box
+= Экран игры: здоровье Клэр, Криса, Стива и Вескера, их снаряжение и содержимое ящика
+
+Game screen: the smash points left to spend on moves
+= Экран игры: очки разрушения, которые можно потратить на приёмы
+
+Game screen: the money earned so far, which unlocks drivers and places, and the ten best scores
+= Экран игры: заработанные деньги, которые открывают водителей и места, и десять лучших результатов
+
+Game screen: every profile's medals in the arcade league and the challenges, which unlock characters and modes
+= Экран игры: медали каждого профиля в аркадной лиге и испытаниях, открывающие персонажей и режимы
+
+Game screen: the ten stats of every skater, hidden and made ones included
+= Экран игры: десять характеристик каждого скейтера, включая скрытых и созданных
+
+Extra Game
+= Дополнительная игра
+
+Extra Game switches
+= Переключатели дополнительной игры
+
+Mirror Shards
+= Осколки зеркала
+
+Spray paint
+= Краска-спрей
+
+Big chests
+= Большие сундуки
+
+Bug Frags
+= Фрагменты багов
+
+The .gci file of a memory card.
+= Файл .gci карты памяти.
+
+rp_savedata.dat. Slots 4 to 6 belong to New Super Luigi U.
+= rp_savedata.dat. Слоты с 4 по 6 относятся к New Super Luigi U.
+
+wiimj2d.sav, as an emulator keeps it.
+= wiimj2d.sav в том виде, в каком его хранит эмулятор.
+
+Normal exits
+= Обычные выходы
+
+Secret exits
+= Секретные выходы
+
+The Cemu emulator's folder
+= Папка эмулятора Cemu
+
+SMNE\data\wiimj2d.sav (SMNP or SMNJ for the other regions)
+= SMNE\data\wiimj2d.sav (SMNP или SMNJ для других регионов)
+
+Game screen: vitality, the mirror shards, spray paint, music and big chests of each slot
+= Экран игры: живучесть, осколки зеркала, краска-спрей, музыка и большие сундуки каждого слота
+
+Game screen: completion, and the stages and switches of the main game and the Extra Game in each slot
+= Экран игры: прохождение, уровни и переключатели основной и дополнительной игры в каждом слоте
+
+Game screen: Zenny and Bug Frags, in Team ProtoMan and Team Colonel
+= Экран игры: зенни и фрагменты багов, в Team ProtoMan и Team Colonel
+
+Game screen: Zenny and Bug Frags, in Cybeast Gregar and Cybeast Falzar
+= Экран игры: зенни и фрагменты багов, в Cybeast Gregar и Cybeast Falzar
+
+Game screen: health, missiles, power bombs and energy tanks, the beams, visors, suits and other equipment, the twelve artifacts and hard mode of each slot
+= Экран игры: энергия, ракеты, мощные бомбы и энергобаки, лучи, визоры, костюмы и прочее снаряжение, двенадцать артефактов и сложный режим каждого слота
+
+Game screen: lives, the stored items and the Star Coins of each slot, those of New Super Luigi U included
+= Экран игры: жизни, предметы в запасе и звёздные монеты каждого слота, включая слоты New Super Luigi U
+
+Game screen: score, and the lives, coins and power-up of each player, with the Star Coins and exits of all 77 levels
+= Экран игры: очки, жизни, монеты и усиление каждого игрока, звёздные монеты и выходы всех 77 уровней
+
+The memory card file of an emulator, or one save taken from it.
+= Файл карты памяти эмулятора или одно сохранение из него.
+
+Super Powers
+= Суперспособности
+
+data0000.bin and the files beside it, taken off the console unlocked.
+= data0000.bin и файлы рядом с ним, снятые с консоли без шифрования.
+
+Precious Gems
+= Драгоценные камни
+
+Dragons freed
+= Освобождённые драконы
+
+Dragon eggs
+= Яйца драконов
+
+Game screen: lives, the super powers and the crystals of each slot
+= Экран игры: жизни, суперспособности и кристаллы каждого слота
+
+Game screen: the gems, freed dragons and dragon eggs of every level
+= Экран игры: камни, освобождённые драконы и яйца драконов каждого уровня
+
+Game screen: Precious Gems and the volumes
+= Экран игры: драгоценные камни и громкость
+
+The Vita3K emulator's folder, or the save taken off the console unlocked with VitaShell
+= Папка эмулятора Vita3K или сохранение, снятое с консоли без шифрования через VitaShell
+
+Hang time
+= Время в воздухе
+
+The PlayStation 2 save with the options and the pros. Hidden skaters are listed too.
+= Сохранение PlayStation 2 с настройками и профессионалами. Скрытые скейтеры тоже есть в списке.
+
+Game screen: the nine stats and stat points of every skater, hidden ones included
+= Экран игры: девять характеристик и очки каждого скейтера, включая скрытых
+
+Left to spend
+= Осталось потратить
+
+Game screen: the level of all nine characters, their experience and what they have left to spend
+= Экран игры: уровень всех девяти персонажей, их опыт и сколько его осталось потратить
+
+Game screen: the Force points earned so far
+= Экран игры: заработанные очки Силы
+
+Game screen: the rank and how much of the game is finished
+= Экран игры: ранг и насколько пройдена игра
+

@@ -1,0 +1,17 @@
+name = "Astro Looter: Survivor"
+tab = "Profile"
+accent = [70, 120, 210]
+kind = "Unreal Engine save (Sav_GameData_C)"
+markers = ["/Sav_Gold", "/Sav_Exp"]
+subtitle = "The 0.sav file from the SaveGames folder. Gold and experience. Close the game first."
+tiles = [
+    ["Gold", "/Sav_Gold"],
+    ["Experience", "/Sav_Exp"],
+]
+
+[[sections]]
+title = "Currencies"
+rows = [
+    ["Gold", "/Sav_Gold"],
+    ["Experience", "/Sav_Exp"],
+]

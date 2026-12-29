@@ -72835,3 +72835,861 @@ Game screen: money, and the items and clothing you own, by their number
 
 Game screen: spirit shards, skill points, corrupted blood, and the gold, health and energy of the current run
 = 遊戲畫面：靈魂碎片、技能點、腐化之血，以及目前這一局的金幣、生命值和能量
+Game screen: soul fragments and difficulty points
+= 遊戲畫面：靈魂碎片和難度點數
+
+The Profile1.sav file from the SaveGames folder. Soul fragments and difficulty points. Close the game first.
+= SaveGames 資料夾中的 Profile1.sav 檔案。靈魂碎片和難度點數。請先關閉遊戲。
+
+Game screen: gold and experience
+= 遊戲畫面：金幣和經驗值
+
+The 0.sav file from the SaveGames folder. Gold and experience. Close the game first.
+= SaveGames 資料夾中的 0.sav 檔案。金幣和經驗值。請先關閉遊戲。
+
+Game screen: every currency you own
+= 遊戲畫面：你擁有的所有貨幣
+
+The SaveGame.sav file from the SaveGames folder. Every currency you own. Close the game first.
+= SaveGames 資料夾中的 SaveGame.sav 檔案。你擁有的所有貨幣。請先關閉遊戲。
+
+Game screen: money and crystals
+= 遊戲畫面：金錢和水晶
+
+The GL-0.sav file from the SaveGames folder. Money and crystals. Close the game first.
+= SaveGames 資料夾中的 GL-0.sav 檔案。金錢和水晶。請先關閉遊戲。
+
+Game screen: gold coins, crystals and hero levels
+= 遊戲畫面：金幣、水晶和英雄等級
+
+The BTDataSaveGame.sav file from the SaveGames folder. Gold coins, crystals and hero levels. Close the game first.
+= SaveGames 資料夾中的 BTDataSaveGame.sav 檔案。金幣、水晶和英雄等級。請先關閉遊戲。
+
+Game screen: credits for the armory
+= 遊戲畫面：軍械庫點數
+
+The Profile_v0_5_Release.sav file from the SaveGames folder. Credits for the armory. Close the game first.
+= SaveGames 資料夾中的 Profile_v0_5_Release.sav 檔案。軍械庫點數。請先關閉遊戲。
+
+Game screen: gold and crystals
+= 遊戲畫面：金幣和水晶
+
+The data.game file from the save folder. Gold and crystals. Close the game first.
+= 存檔資料夾中的 data.game 檔案。金幣和水晶。請先關閉遊戲。
+
+Game screen: the money of your casino
+= 遊戲畫面：賭場的資金
+
+The L_Design_NewMainWorld.sav file from the SaveGames folder. The money of your casino. Close the game first.
+= SaveGames 資料夾中的 L_Design_NewMainWorld.sav 檔案。賭場的資金。請先關閉遊戲。
+
+Game screen: the credits of each player
+= 遊戲畫面：每位玩家的點數
+
+The Slot_AutoSave.sav file from the SaveGames folder. The credits of each player. Close the game first.
+= SaveGames 資料夾中的 Slot_AutoSave.sav 檔案。每位玩家的點數。請先關閉遊戲。
+
+Game screen: your player level and its points
+= 遊戲畫面：玩家等級及其點數
+
+The GAME.sav file from the SaveGames folder. Your player level and its points. Close the game first.
+= SaveGames 資料夾中的 GAME.sav 檔案。玩家等級及其點數。請先關閉遊戲。
+
+Game screen: the money of your store
+= 遊戲畫面：商店的資金
+
+The save_1.dat file from the save folder. The money of your store. Close the game first.
+= 存檔資料夾中的 save_1.dat 檔案。商店的資金。請先關閉遊戲。
+
+Game screen: skill points of the first save slot
+= 遊戲畫面：第一個存檔欄位的技能點
+
+The SaveData.sav file from the SaveGames folder. Skill points of the first save slot. Close the game first.
+= SaveGames 資料夾中的 SaveData.sav 檔案。第一個存檔欄位的技能點。請先關閉遊戲。
+
+Game screen: the currency you spend between runs
+= 遊戲畫面：兩局之間花費的貨幣
+
+The SAVE_….sav file from the SaveGames folder. The currency you spend between runs. Close the game first.
+= SaveGames 資料夾中的 SAVE_….sav 檔案。兩局之間花費的貨幣。請先關閉遊戲。
+
+Game screen: coins, snacks, grenades, health and ammo
+= 遊戲畫面：硬幣、零食、手榴彈、生命值和彈藥
+
+The Slot1.Bundle.save file from the save folder. Coins, snacks, grenades, health and ammo. Close the game first.
+= 存檔資料夾中的 Slot1.Bundle.save 檔案。硬幣、零食、手榴彈、生命值和彈藥。請先關閉遊戲。
+
+Game screen: health, armor, upgrade materials and ammo
+= 遊戲畫面：生命值、護甲、升級材料和彈藥
+
+The <name>.sav file from the save folder. Health, armor, upgrade materials and ammo. Close the game first.
+= 存檔資料夾中的 <name>.sav 檔案。生命值、護甲、升級材料和彈藥。請先關閉遊戲。
+
+Game screen: your Hinterbucks
+= 遊戲畫面：你的 Hinterbucks
+
+The Inventory.hb file from the save folder. Your Hinterbucks. Close the game first.
+= 存檔資料夾中的 Inventory.hb 檔案。你的 Hinterbucks。請先關閉遊戲。
+
+Game screen: lives and score of each save slot
+= 遊戲畫面：每個存檔欄位的生命數和分數
+
+The save.sav file of the game. Lives and score of each save slot. Close the game first.
+= 遊戲的 save.sav 檔案。每個存檔欄位的生命數和分數。請先關閉遊戲。
+
+Game screen: health, shields, healing items and score
+= 遊戲畫面：生命值、護盾、治療道具和分數
+
+The Save.dat file of the game. Health, shields, healing items and score. Close the game first.
+= 遊戲的 Save.dat 檔案。生命值、護盾、治療道具和分數。請先關閉遊戲。
+
+Game screen: your T-Coins
+= 遊戲畫面：你的 T-Coin
+
+The SaveData.txt file of the game. Your T-Coins. Close the game first.
+= 遊戲的 SaveData.txt 檔案。你的 T-Coin。請先關閉遊戲。
+
+The save.ini file of the game. Your money. Close the game first.
+= 遊戲的 save.ini 檔案。你的金錢。請先關閉遊戲。
+
+Game screen: your Kimetsu Points
+= 遊戲畫面：你的鬼滅點數
+
+The DefaultData file from the SaveGames folder. Your Kimetsu Points. Close the game first.
+= SaveGames 資料夾中的 DefaultData 檔案。你的鬼滅點數。請先關閉遊戲。
+
+Game screen: amber and leaflets
+= 遊戲畫面：琥珀和葉片
+
+The switchini.txt file of the game. Amber and leaflets. Close the game first.
+= 遊戲的 switchini.txt 檔案。琥珀和葉片。請先關閉遊戲。
+
+Soul fragments
+= 靈魂碎片
+
+Difficulty points
+= 難度點數
+
+Snacks
+= 零食
+
+Ammo in magazine
+= 彈匣內彈藥
+
+Nanite cores
+= 奈米核心
+
+Rare earth
+= 稀土
+
+Accelerant
+= 助燃劑
+
+Unrefined explosive
+= 未精煉炸藥
+
+Phoenix drivers
+= 鳳凰驅動器
+
+Kimetsu Points
+= 鬼滅點數
+
+Amber
+= 琥珀
+
+Leaflets
+= 葉片
+
+switchini.txt (title id 0100B4D012490000)
+= switchini.txt（遊戲 ID 0100B4D012490000）
+
+Defense bonus
+= 防禦加成
+
+HP bonus
+= 生命加成
+
+Magic attack bonus
+= 魔法攻擊加成
+
+Magic defense bonus
+= 魔法防禦加成
+
+Bunnies
+= 兔子
+
+Critical rate
+= 爆擊率
+
+Guard rate
+= 格擋率
+
+Dark Eco
+= Dark Eco
+
+Light Eco
+= Light Eco
+
+Eco
+= Eco
+
+Precursor Orbs
+= Precursor Orbs
+
+Skull Gems
+= Skull Gems
+
+Scatter Gun
+= Scatter Gun
+
+Vulcan Fury
+= Vulcan Fury
+
+Peace Maker
+= Peace Maker
+
+Power Orbs
+= Power Orbs
+
+Fire Rod
+= 火焰魔杖
+
+Ice Rod
+= 冰凍魔杖
+
+Tornado Rod
+= 龍捲風魔杖
+
+Flying
+= 飛行
+
+Reason
+= 理學
+
+Green Stars
+= 綠星
+
+Stamp
+= 印章
+
+Special Cup
+= 特別盃
+
+Health (4 per heart)
+= 生命值（每顆心為4）
+
+Mario and Luigi
+= 瑪利歐和路易吉
+
+Monster Guts
+= 魔物的內臟
+
+Monster Horns
+= 魔物的角
+
+Monster Tails
+= 魔物的尾巴
+
+Most flower points
+= 花朵點數上限
+
+Party Points
+= 派對點數
+
+Trophies and reports
+= 獎盃與報告
+
+Sets every material to 999, the most the game holds. Food, trophies and reports stay as they are.
+= 將所有材料設為遊戲上限999。食物、獎盃和報告保持不變。
+
+This is an encrypted Overcooked! 2 save. Open it from its own folder (Overcooked2\\<Steam ID>) or enter your Steam ID (17 digits) in Tools › Decrypt with password.
+= 這是加密的《Overcooked! 2》存檔。請從它自己的資料夾（Overcooked2\\<Steam ID>）開啟，或在「工具 › 用密碼解密」中輸入你的Steam ID（17位）。
+
+bank0.bin inside the save folder
+= 存檔資料夾中的 bank0.bin
+
+Game screen: Precursor Orbs
+= 遊戲介面：Precursor Orbs
+
+Game screen: Precursor Orbs, Skull Gems, Dark Eco and Light Eco
+= 遊戲介面：Precursor Orbs、Skull Gems、Dark Eco 和 Light Eco
+
+Game screen: Precursor Orbs, Skull Gems, Dark Eco and the ammo of all four guns
+= 遊戲介面：Precursor Orbs、Skull Gems、Dark Eco 和四種槍的彈藥
+
+Game screen: coins and Power Orbs, also of Donkey Kong Adventure
+= 遊戲介面：金幣和 Power Orbs，也包括 Donkey Kong Adventure
+
+Game screen: coins and Star Bits
+= 遊戲介面：金幣和星星碎片
+
+Game screen: coins, Frog Coins, flower points, and every party member's level, experience, HP, stats and stat bonuses
+= 遊戲介面：金幣、青蛙硬幣、花朵點數，以及每名隊員的等級、經驗、生命值、屬性和屬性加成
+
+Game screen: coins, each brother's HP, BP, stats, bonus points and experience, items, pants, badges, accessories and beans
+= 遊戲介面：金幣、每位兄弟的HP、BP、屬性、獎勵點數和經驗、道具、褲子、徽章、飾品和豆子
+
+Game screen: gold, every unit's level, HP, stats, motivation and skill levels, and the convoy with uses left; each stat stops at that character's own limit
+= 遊戲介面：金錢、每個單位的等級、HP、屬性、幹勁和技能等級，以及運輸隊與剩餘使用次數；每項屬性不超過該角色自身的上限
+
+Game screen: gold, renown, everyone's level and stat bonuses, and the items you carry
+= 遊戲介面：金幣、名聲、所有人的等級和屬性加成，以及攜帶的物品
+
+Game screen: health, keys, matches, Firecrackers, equipment, eggs and bunnies of every save slot, and the figurines
+= 遊戲介面：每個存檔欄位的生命值、鑰匙、火柴、鞭炮、裝備、蛋和兔子，以及小雕像
+
+Game screen: rupees and health
+= 遊戲介面：盧比和生命值
+
+Game screen: rupees, every character's level, food, materials and trophies by name, with Max crafting materials (999 each)
+= 遊戲介面：盧比、每個角色的等級、按名稱列出的食物、材料和獎盃，並可將材料加滿（各999）
+
+Game screen: rupees, heart containers, monster parts, items and their upgrades, and bottles
+= 遊戲介面：盧比、心之容器、魔物素材、道具及其強化，以及瓶子
+
+Game screen: the Green Stars and stamp of every level, and lives and coins in Wii U saves
+= 遊戲介面：每個關卡的綠星和印章，Wii U 存檔還有生命數和金幣
+
+Game screen: the Party Points you spend in the shop
+= 遊戲介面：在商店中使用的派對點數
+
+Game screen: the characters and costumes you own, and the Special Cup
+= 遊戲介面：你擁有的角色和服裝，以及特別盃
+
+A SMR_Save file from the game's save folder. Coins, Frog Coins, flower points and the party. Close the emulator first.
+= 遊戲存檔資料夾中的 SMR_Save 檔案。金幣、青蛙硬幣、花朵點數和隊伍。請先關閉模擬器。
+
+AnimalWell.sav from AppData\LocalLow\Billy Basso\Animal Well. Every slot in use has its own column. Close the game first.
+= AppData\LocalLow\Billy Basso\Animal Well 中的 AnimalWell.sav。每個使用中的欄位各占一欄。請先關閉遊戲。
+
+CoopSlot_SaveFile_0.save from AppData\LocalLow\Team17\Overcooked2\<Steam ID>. The score, stars and state of every level. The DLC files hold the expansions. Close the game first.
+= AppData\LocalLow\Team17\Overcooked2\<Steam ID> 中的 CoopSlot_SaveFile_0.save。每個關卡的得分、星星和狀態。DLC 檔案保存的是擴充內容。請先關閉遊戲。
+
+GameData.bin from the Wii U or Switch version. Green Stars and stamps of every level. Close the emulator first.
+= Wii U 版或 Switch 版的 GameData.bin。每個關卡的綠星和印章。請先關閉模擬器。
+
+ML1_001.sav to ML1_003.sav, one for each slot. Coins, the brothers, items, gear and beans. Close the emulator first.
+= ML1_001.sav 到 ML1_003.sav，每個欄位一個。金幣、兄弟二人、道具、裝備和豆子。請先關閉模擬器。
+
+One save slot (Save_0.bin to Save_2.bin). Rupees, hearts, monster parts, items and bottles. Close the emulator first.
+= 一個存檔欄位（Save_0.bin 到 Save_2.bin）。盧比、心、魔物素材、道具和瓶子。請先關閉模擬器。
+
+One save slot (bank0.bin and up) of the save folder. Close the emulator first.
+= 存檔資料夾中的一個欄位（bank0.bin 起）。請先關閉模擬器。
+
+RKB1_Slot.SAVE to RKB3_Slot.SAVE, and the _DK_ files for Donkey Kong Adventure. Coins and Power Orbs. Close the emulator first.
+= RKB1_Slot.SAVE 到 RKB3_Slot.SAVE，Donkey Kong Adventure 用的是 _DK_ 檔案。金幣和 Power Orbs。請先關閉模擬器。
+
+SHK_SaveFile0_Slot0_Slot.SAVE and the other slots. Coins and Star Bits. Close the emulator first.
+= SHK_SaveFile0_Slot0_Slot.SAVE 和其他欄位。金幣和星星碎片。請先關閉模擬器。
+
+UCSAVEFILE.DAT and the numbered files beside it. Gold, renown, everyone's level and stat bonuses, and the items you carry. Close the emulator first.
+= UCSAVEFILE.DAT 及其旁邊帶編號的檔案。金幣、名聲、所有人的等級和屬性加成，以及攜帶的物品。請先關閉模擬器。
+
+account.sav from the game's save data. The characters and costumes you own, and the Special Cup. Close the emulator first.
+= 遊戲存檔資料中的 account.sav。你擁有的角色和服裝，以及特別盃。請先關閉模擬器。
+
+buffer_save.dat from the game's save folder. The Party Points you spend in the shop. Close the emulator first.
+= 遊戲存檔資料夾中的 buffer_save.dat。在商店中使用的派對點數。請先關閉模擬器。
+
+main.bin of one save slot (slot00, file00). Rupees and health. Close the emulator first.
+= 一個存檔欄位的 main.bin（slot00、file00）。盧比和生命值。請先關閉模擬器。
+
+slot00 to slot24. Gold, every unit's level, stats and skill levels, and the convoy. Each stat stops at that character's own limit. Close the emulator first.
+= slot00 到 slot24。金錢、每個單位的等級、屬性和技能等級，以及運輸隊。每項屬性不超過該角色自身的上限。請先關閉模擬器。
+
+svdt from the game's save folder. Rupees, every character's level, food, materials and trophies. Close the emulator first.
+= 遊戲存檔資料夾中的 svdt。盧比、每個角色的等級、食物、材料和獎盃。請先關閉模擬器。
+
+Game screen: raw material, Pup Drive and every item in the pack
+= 遊戲介面：材料、幹勁點數和背包裡的所有物品
+
+single.sav from a slot's folder. Raw material, Pup Drive and everything in the pack. Close the emulator first.
+= 存檔資料夾裡的 single.sav。材料、幹勁點數和背包裡的所有物品。請先關閉模擬器。
+
+Raw material
+= 材料
+
+Pup Drive
+= 幹勁點數
+
+Aeion
+= 艾恩
+
+Maximum Aeion
+= 艾恩上限
+
+Super Missiles
+= 超級飛彈
+
+Maximum Super Missiles
+= 超級飛彈上限
+
+Super Sea Snails
+= 超級海螺
+
+Octo Valley
+= 章魚谷
+
+Power Eggs
+= 鮭魚卵
+
+Hero Shot
+= 英雄射擊槍
+
+Ink tank
+= 墨汁罐
+
+Splat Bomb
+= 斯普拉炸彈
+
+Burst Bomb
+= 快速炸彈
+
+Ability 3
+= 裝備能力3
+
+Home loan
+= 房貸
+
+Town hall donations
+= 村公所捐款
+
+Nook Points
+= 狸克點數
+
+Neighbors
+= 鄰居
+
+Adventure log
+= 冒險之書
+
+Quick save
+= 中斷存檔
+
+Game screen: energy, missiles, Super Missiles, Power Bombs and every ability of all three slots
+= 遊戲介面：三個存檔位的能量、飛彈、超級飛彈、能量炸彈和所有能力
+
+Game screen: energy, missiles, Power Bombs, security level and every ability of all three slots
+= 遊戲介面：三個存檔位的能量、飛彈、能量炸彈、安全等級和所有能力
+
+Game screen: energy, Aeion, missiles, Power Bombs and every ability
+= 遊戲介面：能量、艾恩、飛彈、能量炸彈和所有能力
+
+Game screen: Rupees and all 67 materials
+= 遊戲介面：盧比和全部67種材料
+
+Game screen: money, level, rank, Octo Valley upgrades and gear abilities
+= 遊戲介面：金錢、等級、技術等級、章魚谷強化和裝備能力
+
+Game screen: bells, Nook Points, pockets, the home loan and friendships
+= 遊戲介面：鈴錢、狸克點數、口袋、房貸和友好度
+
+Game screen: gold, mini medals, skill points and the whole bag
+= 遊戲介面：金幣、小獎牌、技能點和整個袋子
+
+The cartridge save of the American or European game. Bells, Nook Points and pockets of every resident, the home loan and how much each neighbor likes you. Close the emulator first.
+= 美版或歐版卡帶的存檔。每位居民的鈴錢、狸克點數和口袋，房貸，以及每位鄰居對你的好感。請先關閉模擬器。
+
+The cartridge save of the DS game. Gold, mini medals, everyone's skill points to spend and what is in the bag. Close the emulator first.
+= DS卡帶的存檔。金幣、小獎牌、每個人可用的技能點和袋子裡的東西。請先關閉模擬器。
+
+The cartridge save of the American or European game, from an emulator or a cartridge reader. Every slot in use has its own column. Close the emulator first.
+= 美版或歐版卡帶的存檔，來自模擬器或卡帶讀取器。每個已用存檔位各占一欄。請先關閉模擬器。
+
+common.bmssv in a profile folder. Energy, Aeion, missiles, Power Bombs, suits, beams and abilities. Close the emulator first.
+= profile資料夾裡的common.bmssv。能量、艾恩、飛彈、能量炸彈、戰衣、光束和能力。請先關閉模擬器。
+
+The cartridge save of the Game Boy Advance game, from an emulator or a cartridge reader. Every slot in use has its own column. Close the emulator first.
+= Game Boy Advance卡帶的存檔，來自模擬器或卡帶讀取器。每個已用存檔位各占一欄。請先關閉模擬器。
+
+save.dat from the game's save folder. Money, level, rank, Octo Valley upgrades and the abilities of your gear. Close the emulator first.
+= 遊戲存檔資料夾裡的save.dat。金錢、等級、技術等級、章魚谷強化和裝備的能力。請先關閉模擬器。
+
+SaveData.bin. Rupees and every material for new outfits. Close the emulator first.
+= SaveData.bin。盧比和製作新服裝的所有材料。請先關閉模擬器。
+
+Sets every material to 99, the most the game holds.
+= 將每種材料設為遊戲上限99。
+
+single.sav (title id 0100B7C00933A000)
+= single.sav（遊戲 ID 0100B7C00933A000）
+
+common.bmssv in a profile folder
+= 設定檔資料夾中的 common.bmssv
+
+mlc01\\usr\\save of Cemu, or a save dump of the console
+= Cemu 的 mlc01\usr\save，或從主機匯出的存檔
+
+game.sav in the game's save folder. Unlocked levels, checkpoints and death counts. Close the game first.
+= 遊戲存檔資料夾中的 game.sav。已解鎖的關卡、檢查點和死亡次數。請先關閉遊戲。
+
+Unlocked checkpoint
+= 已解鎖的檢查點
+
+This level
+= 本關
+
+AutoSave.sav and QuickSave.sav. Health, armor, demon energy and ammo. Close the game first.
+= AutoSave.sav 和 QuickSave.sav。生命值、護甲、惡魔能量和彈藥。請先關閉遊戲。
+
+Max armor
+= 最大護甲
+
+Demon energy
+= 惡魔能量
+
+save.sg in the game's Engine folder. The chapters you have reached. Close the game first.
+= 遊戲 Engine 資料夾中的 save.sg。已到達的章節。請先關閉遊戲。
+
+Chapter progress
+= 章節進度
+
+The .sav files in %LOCALAPPDATA%\ColonyShipGame\Saved\SaveGames. Your character's level and experience. Close the game first.
+= %LOCALAPPDATA%\ColonyShipGame\Saved\SaveGames 中的 .sav 檔案。角色的等級和經驗。請先關閉遊戲。
+
+KQ3SG.1 to KQ3SG.12 in the game's folder. Score and everything Gwydion carries. Close the game first.
+= 遊戲資料夾中的 KQ3SG.1 到 KQ3SG.12。分數和 Gwydion 攜帶的所有物品。請先關閉遊戲。
+
+BCSG.1 to BCSG.12 in the game's folder. Score and everything Taran carries. Close the game first.
+= 遊戲資料夾中的 BCSG.1 到 BCSG.12。分數和 Taran 攜帶的所有物品。請先關閉遊戲。
+
+The data file of your player profile in the game's folder. Campaign progress and difficulty. Close the game first.
+= 遊戲資料夾中玩家檔案的 data 檔案。戰役進度和難度。請先關閉遊戲。
+
+Campaign.ini in the game's System folder. The missions your career has opened. Close the game first.
+= 遊戲 System 資料夾中的 Campaign.ini。生涯中已開放的任務。請先關閉遊戲。
+
+Unlocked missions
+= 已解鎖任務
+
+PP_<n>.sav in Documents\My Games\TrainSimWorld3\Saved\SaveGames. Driver, route and train experience. Close the game first.
+= Documents\My Games\TrainSimWorld3\Saved\SaveGames 中的 PP_<n>.sav。司機、路線和列車經驗。請先關閉遊戲。
+
+Routes
+= 路線
+
+Trains
+= 列車
+
+system_data.blk in Documents\My Games\Towers. Gold, crystals and skill levels of the current game. Close the game first.
+= Documents\My Games\Towers 中的 system_data.blk。目前遊戲的金幣、水晶和技能等級。請先關閉遊戲。
+
+Game screen: unlocked levels, checkpoints and deaths
+= 遊戲畫面：已解鎖關卡、檢查點和死亡次數
+
+Game screen: health, armor, demon energy and ammo
+= 遊戲畫面：生命值、護甲、惡魔能量和彈藥
+
+Game screen: chapter progress
+= 遊戲畫面：章節進度
+
+Game screen: your character's level and experience
+= 遊戲畫面：角色的等級和經驗
+
+Game screen: score and everything Gwydion carries
+= 遊戲畫面：分數和 Gwydion 攜帶的所有物品
+
+Game screen: score and everything Taran carries
+= 遊戲畫面：分數和 Taran 攜帶的所有物品
+
+Game screen: campaign progress and difficulty
+= 遊戲畫面：戰役進度和難度
+
+Game screen: unlocked career missions
+= 遊戲畫面：已解鎖的生涯任務
+
+Game screen: driver level and experience, and the experience of every route and train
+= 遊戲畫面：司機等級和經驗，以及每條路線和每輛列車的經驗
+
+Game screen: money, crystals and skill levels
+= 遊戲畫面：金錢、水晶和技能等級
+
+data (in your profile folder)
+= data（位於玩家檔案資料夾）
+
+SaveFile.es3. The credits held in each of the game's stored saves. Close the game first.
+= SaveFile.es3。遊戲中每個存檔的點數。請先關閉遊戲。
+
+Save 8
+= 存檔 8
+
+Save 9
+= 存檔 9
+
+Save 10
+= 存檔 10
+
+Chapter 6
+= 第 6 章
+
+Chapter 7
+= 第 7 章
+
+Chapter 8
+= 第 8 章
+
+Chapter 9
+= 第 9 章
+
+Chapter 10
+= 第 10 章
+
+Chapter 11
+= 第 11 章
+
+savedata_01.dat and the other save slots. Food, water, oxygen and each family member's health and stats. Close the game first.
+= savedata_01.dat 和其他存檔位。食物、水、氧氣，以及每位家庭成員的生命值和屬性。請先關閉遊戲。
+
+Desperate meat
+= 應急肉
+
+Spider-Man
+= 蜘蛛人
+
+The game0.ini style save files of the 2004 PC game. Health, hero points for each chapter and collection points. Close the game first.
+= 2004 年 PC 版遊戲的 game0.ini 類存檔。生命值、各章節的英雄點數和收集點數。請先關閉遊戲。
+
+Collection points
+= 收集點數
+
+GAMESTATE save files. Level, experience, skill points, the skill trees, and which weapons and skins are unlocked. Close the game first.
+= GAMESTATE 存檔檔案。等級、經驗、技能點、技能樹，以及已解鎖的武器和外觀。請先關閉遊戲。
+
+Light attacks
+= 輕攻擊
+
+Heavy attacks
+= 重攻擊
+
+Standard weapons
+= 普通武器
+
+Skins
+= 外觀
+
+Game screen: the credits in each stored save
+= 遊戲畫面：每個存檔的點數
+
+Game screen: food, water, oxygen and each family member's health and stats
+= 遊戲畫面：食物、水、氧氣，以及每位家庭成員的生命值和屬性
+
+Game screen: health, collection points and the hero points of each chapter
+= 遊戲畫面：生命值、收集點數和各章節的英雄點數
+
+Game screen: level, experience, skill points, skill trees, weapons and skins
+= 遊戲畫面：等級、經驗、技能點、技能樹、武器和外觀
+
+The PlayStation 2 save.
+= PlayStation 2 存檔。
+
+rksys.dat, as an emulator keeps it.
+= 模擬器保存的 rksys.dat。
+
+The .sav file of an emulator or flash cart.
+= 模擬器或燒錄卡的 .sav 檔案。
+
+Also sold as Ratchet & Clank 2: Locked and Loaded.
+= 也以 Ratchet & Clank 2: Locked and Loaded 之名發售。
+
+Also sold as Ratchet & Clank 3.
+= 也以 Ratchet & Clank 3 之名發售。
+
+Also sold as Ratchet: Gladiator.
+= 也以 Ratchet: Gladiator 之名發售。
+
+Platinum Bolts
+= 白金螺栓
+
+Titanium Bolts
+= 鈦金螺栓
+
+Dread Points
+= Dread 點數
+
+Alpha Mods
+= Alpha 模組
+
+Omega Mods
+= Omega 模組
+
+The PlayStation 2 save. A gun's amount is what it is loaded with.
+= PlayStation 2 存檔。槍械的數量是已裝填的彈藥數。
+
+Chris
+= 克里斯
+
+Steve
+= 史蒂夫
+
+Wesker
+= 威斯克
+
+Smash Points
+= 破壞點數
+
+The PlayStation 2 save. Medals unlock characters and modes.
+= PlayStation 2 存檔。獎牌可解鎖角色和模式。
+
+Arcade league
+= 街機聯賽
+
+The PlayStation 2 save. Hidden skaters and the ones you made are listed too.
+= PlayStation 2 存檔。隱藏滑手和你建立的滑手也會列出。
+
+Flip speed
+= 翻板速度
+
+Manual balance
+= 翹板平衡
+
+<game id> save folder
+= <game id> 存檔資料夾
+
+RMCE\data\rksys.dat (RMCP or RMCJ for the other regions)
+= RMCE\data\rksys.dat（其他地區為 RMCP 或 RMCJ）
+
+Game screen: coins and Power Crystals
+= 遊戲畫面：金幣和能量水晶
+
+Game screen: for each license the VR and BR ratings, races and battles won and lost, distance, coins, the cups with their ranks, and the characters and vehicles that are unlocked. Opens the emulator's rksys.dat
+= 遊戲畫面：每個駕照的 VR 和 BR 評分、競速與對戰勝負、行駛距離、金幣、獎盃及其評級，以及已解鎖的角色和車輛。可開啟模擬器的 rksys.dat
+
+Game screen: for each of the three slots lives, coins, score and the Star Coins left to spend
+= 遊戲畫面：三個存檔位各自的生命、金幣、分數和可用的星星金幣
+
+Game screen: bolts, raritanium, health experience, weapons with their experience, gadgets, ship upgrades, skill points and Platinum Bolts
+= 遊戲畫面：螺栓、稀有金屬、生命經驗、武器及其經驗、道具、飛船升級、技能點和白金螺栓
+
+Game screen: bolts, experience, weapons with their experience, gadgets, skill points and Titanium Bolts
+= 遊戲畫面：螺栓、經驗、武器及其經驗、道具、技能點和鈦金螺栓
+
+Game screen: bolts, Dread Points, medals, weapon levels, Alpha and Omega Mods and skill points
+= 遊戲畫面：螺栓、Dread 點數、獎牌、武器等級、Alpha 和 Omega 模組以及技能點
+
+Game screen: the health of Claire, Chris, Steve and Wesker, what each of them carries and what is in the item box
+= 遊戲畫面：克蕾兒、克里斯、史蒂夫和威斯克的生命值、各自攜帶的物品以及道具箱中的物品
+
+Game screen: the smash points left to spend on moves
+= 遊戲畫面：可用於購買招式的破壞點數
+
+Game screen: the money earned so far, which unlocks drivers and places, and the ten best scores
+= 遊戲畫面：用於解鎖司機和地點的累計收入，以及十個最高分
+
+Game screen: every profile's medals in the arcade league and the challenges, which unlock characters and modes
+= 遊戲畫面：每個檔案在街機聯賽和挑戰中的獎牌，可解鎖角色和模式
+
+Game screen: the ten stats of every skater, hidden and made ones included
+= 遊戲畫面：每位滑手的十項屬性，包括隱藏和自建滑手
+
+Extra Game
+= 附加遊戲
+
+Extra Game switches
+= 附加遊戲的開關
+
+Mirror Shards
+= 鏡子碎片
+
+Spray paint
+= 噴漆
+
+Big chests
+= 大寶箱
+
+Bug Frags
+= 漏洞碎片
+
+The .gci file of a memory card.
+= 記憶卡的 .gci 檔案。
+
+rp_savedata.dat. Slots 4 to 6 belong to New Super Luigi U.
+= rp_savedata.dat。存檔位 4 至 6 屬於 New Super Luigi U。
+
+wiimj2d.sav, as an emulator keeps it.
+= 模擬器保存的 wiimj2d.sav。
+
+Normal exits
+= 普通終點
+
+Secret exits
+= 隱藏終點
+
+The Cemu emulator's folder
+= Cemu 模擬器的資料夾
+
+SMNE\data\wiimj2d.sav (SMNP or SMNJ for the other regions)
+= SMNE\data\wiimj2d.sav（其他地區為 SMNP 或 SMNJ）
+
+Game screen: vitality, the mirror shards, spray paint, music and big chests of each slot
+= 遊戲畫面：每個存檔位的體力、鏡子碎片、噴漆、音樂和大寶箱
+
+Game screen: completion, and the stages and switches of the main game and the Extra Game in each slot
+= 遊戲畫面：每個存檔位的完成度，以及本篇和附加遊戲的關卡與開關
+
+Game screen: Zenny and Bug Frags, in Team ProtoMan and Team Colonel
+= 遊戲畫面：Team ProtoMan 與 Team Colonel 的 Zenny 和漏洞碎片
+
+Game screen: Zenny and Bug Frags, in Cybeast Gregar and Cybeast Falzar
+= 遊戲畫面：Cybeast Gregar 與 Cybeast Falzar 的 Zenny 和漏洞碎片
+
+Game screen: health, missiles, power bombs and energy tanks, the beams, visors, suits and other equipment, the twelve artifacts and hard mode of each slot
+= 遊戲畫面：每個存檔位的能量、飛彈、強力炸彈和能量罐，光束、面罩、裝甲等裝備，十二件神器以及困難模式
+
+Game screen: lives, the stored items and the Star Coins of each slot, those of New Super Luigi U included
+= 遊戲畫面：每個存檔位的生命、儲存道具和星星金幣，包括 New Super Luigi U 的存檔位
+
+Game screen: score, and the lives, coins and power-up of each player, with the Star Coins and exits of all 77 levels
+= 遊戲畫面：分數，每位玩家的生命、金幣和強化道具，以及全部 77 個關卡的星星金幣和終點
+
+The memory card file of an emulator, or one save taken from it.
+= 模擬器的記憶卡檔案，或從中取出的單一存檔。
+
+Super Powers
+= 超級能力
+
+data0000.bin and the files beside it, taken off the console unlocked.
+= data0000.bin 及同一資料夾中的檔案，需從主機解密後取出。
+
+Precious Gems
+= 珍貴寶石
+
+Dragons freed
+= 解救的龍
+
+Dragon eggs
+= 龍蛋
+
+Game screen: lives, the super powers and the crystals of each slot
+= 遊戲畫面：每個存檔位的生命、超級能力和水晶
+
+Game screen: the gems, freed dragons and dragon eggs of every level
+= 遊戲畫面：每個關卡的寶石、解救的龍和龍蛋
+
+Game screen: Precious Gems and the volumes
+= 遊戲畫面：珍貴寶石和音量
+
+The Vita3K emulator's folder, or the save taken off the console unlocked with VitaShell
+= Vita3K 模擬器的資料夾，或用 VitaShell 從主機解密取出的存檔
+
+Hang time
+= 滯空時間
+
+The PlayStation 2 save with the options and the pros. Hidden skaters are listed too.
+= 包含選項和職業選手的 PlayStation 2 存檔。隱藏滑手也在清單中。
+
+Game screen: the nine stats and stat points of every skater, hidden ones included
+= 遊戲畫面：每位滑手（包括隱藏滑手）的九項屬性和屬性點
+
+Left to spend
+= 剩餘可用
+
+Game screen: the level of all nine characters, their experience and what they have left to spend
+= 遊戲畫面： 九名角色的等級、經驗值和剩餘可用的經驗值
+
+Game screen: the Force points earned so far
+= 遊戲畫面： 目前獲得的原力點數
+
+Game screen: the rank and how much of the game is finished
+= 遊戲畫面： 等級和遊戲完成度
+
