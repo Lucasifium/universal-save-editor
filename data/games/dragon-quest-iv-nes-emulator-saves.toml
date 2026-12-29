@@ -1,0 +1,56 @@
+name = "Dragon Quest IV (NES, emulator saves)"
+tab = "Party"
+accent = [60, 90, 180]
+kind = "Dragon Quest IV (NES) save"
+markers = ["/Info/Slots in use"]
+subtitle = "An NES save from an emulator or a cartridge. You can change the money and each character's level, experience and HP."
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Gold", "/Slot 1/General/Gold"],
+    ["Chapter", "/Slot 1/General/Chapter"],
+]
+
+[[tables]]
+title = "Slot 1: characters"
+path = "/Slot 1/Characters"
+name = []
+cols = [
+    ["HP", "/HP"],
+    ["Max HP", "/Max HP"],
+    ["MP", "/MP"],
+    ["Max MP", "/Max MP"],
+    ["Level", "/Level"],
+    ["Experience", "/Experience"],
+    ["Strength", "/Strength"],
+    ["Agility", "/Agility"],
+    ["Vitality", "/Vitality"],
+    ["Intelligence", "/Intelligence"],
+    ["Luck", "/Luck"],
+]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Gold", "/Slot 2/General/Gold"],
+    ["Chapter", "/Slot 2/General/Chapter"],
+]
+
+[[tables]]
+title = "Slot 2: characters"
+path = "/Slot 2/Characters"
+name = []
+cols = [
+    ["HP", "/HP"],
+    ["Max HP", "/Max HP"],
+    ["MP", "/MP"],
+    ["Max MP", "/Max MP"],
+    ["Level", "/Level"],
+    ["Experience", "/Experience"],
+    ["Strength", "/Strength"],
+    ["Agility", "/Agility"],
+    ["Vitality", "/Vitality"],
+    ["Intelligence", "/Intelligence"],
+    ["Luck", "/Luck"],
+]

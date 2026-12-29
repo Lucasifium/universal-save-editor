@@ -47447,8 +47447,8 @@ Saves from patch 2.0 and older keep the level, street cred and attributes in a w
 Game screen: money and driver name of a career profile file (the PC game); the file's three checksums are made again on save, and the career stage is shown
 = ゲーム画面: キャリアプロファイルファイル(PC版)の所持金とドライバー名。ファイルの3つのチェックサムは保存時に再計算され、キャリアの段階が表示されます
 
-A career profile of the PC game (54,966 bytes, no extension); the file's three checksums are made again on save. The career stage is shown only (0 is the intro, 1 to 5 the career, 6 after it).
-= PC版のキャリアプロファイル(54,966バイト、拡張子なし)。ファイルの3つのチェックサムは保存時に再計算されます。キャリアの段階は表示のみです(0はイントロ、1～5はキャリア、6はその後)。
+A career profile of the PC game (54,966 bytes, no extension) or a GameCube save (.gci); the file's three checksums are made again on save. The career stage is shown only (0 is the intro, 1 to 5 the career, 6 after it).
+= PC版のキャリアプロファイル(54,966バイト、拡張子なし)またはGameCubeのセーブ(.gci)。ファイルの3つのチェックサムは保存時に再計算されます。キャリアの段階は表示のみです(0はイントロ、1～5はキャリア、6はその後)。
 
 Driver name
 = ドライバー名
@@ -80859,6 +80859,108 @@ Sticker 22
 Sticker 23
 = ステッカー23
 
+A Game Boy save from an emulator or a cartridge. You can change the money and each character's HP and stats.
+= ゲームボーイのセーブデータ（エミュレーター、またはカートリッジから取り出したもの）。変更できる項目：お金、各キャラクターのHPと能力値。
+
+A Game Boy save from an emulator or a cartridge. You can change the money and each character's level, HP and MP.
+= ゲームボーイのセーブデータ（エミュレーター、またはカートリッジから取り出したもの）。変更できる項目：お金、各キャラクターのレベル、HP、MP。
+
+An NES save from an emulator or a cartridge. You can change the money and each character's level, experience and HP.
+= ファミコンのセーブデータ（エミュレーター、またはカートリッジから取り出したもの）。変更できる項目：お金、各キャラクターのレベル、経験値、HP。
+
+A saved game (.pir) from the game's save disk. You can change the gold.
+= ゲームのセーブディスクにあるセーブデータ（.pir）。ゴールドを変更できます。
+
+A saved game (CIVIL0.SVE) from the game's save disk. You can change your gold, government and advances, your rivals' gold, and the size, food, shields and buildings of your cities.
+= ゲームのセーブディスクにあるセーブデータ（CIVIL0.SVE）。変更できる項目：自国のゴールド、政治体制、技術、ライバルのゴールド、都市の規模、食料、シールド、建物。
+
+A saved game (save01.mm3) from the game's save disk. You can change the party's gold, gems and food, and each character's level, experience, points and attributes.
+= ゲームのセーブディスクにあるセーブデータ（save01.mm3）。変更できる項目：パーティのゴールド、宝石、食料と、各キャラクターのレベル、経験値、ポイント、能力値。
+
+One character to a file. Copy it off the game's save disk or drawer, and put it back afterwards. You can change the experience, Hit Points, abilities and money.
+= 1ファイルにつき1キャラクター。ゲームのセーブディスクまたはフォルダーからコピーし、編集後に元の場所へ戻してください。変更できる項目：経験値、ヒットポイント、能力値、所持金。
+
+The game's save disk or drawer: an Amiga emulator keeps a save disk as an .adf image, and a game installed on a hard disk keeps its saves in its own drawer
+= ゲームのセーブディスクまたはフォルダー：Amigaエミュレーターではセーブディスクは.adfイメージです。ハードディスクにインストールしたゲームは自分のフォルダーにセーブします
+
+Game screen: experience, Hit Points, abilities and money of a character
+= ゲーム画面：1人のキャラクターの経験値、ヒットポイント、能力値、所持金
+
+Game screen: GP, and each character's HP and stats
+= ゲーム画面：GP、各キャラクターのHPと能力値
+
+Game screen: GP, and each character's level, HP, MP and stats
+= ゲーム画面：GP、各キャラクターのレベル、HP、MP、能力値
+
+Game screen: gold, and each character's level, experience, HP and MP
+= ゲーム画面：ゴールド、各キャラクターのレベル、経験値、HP、MP
+
+Game screen: gold, gems and food, and each character's level, experience, points and attributes
+= ゲーム画面：ゴールド、宝石、食料、各キャラクターのレベル、経験値、ポイント、能力値
+
+Game screen: gold, government, advances, the rivals' gold, and the size, food, shields and buildings of your cities
+= ゲーム画面：ゴールド、政治体制、技術、ライバルのゴールド、都市の規模、食料、シールド、建物
+
+Game screen: money, and each party member's level, HP and MP
+= ゲーム画面：お金、各パーティメンバーのレベル、HP、MP
+
+Game screen: money, the bank, and each character's level, experience, HP, PP and stats
+= ゲーム画面：お金、預金、各キャラクターのレベル、経験値、HP、PP、能力値
+
+Abilities now
+= 現在の能力値
+
+Advances
+= 技術
+
+Cleric
+= クレリック
+
+Fight
+= ファイト
+
+Government
+= 政治体制
+
+Magic-User
+= マジックユーザー
+
+Mfg. Plant
+= 製造プラント
+
+Palace
+= 宮殿
+
+Paladin
+= パラディン
+
+Research so far
+= これまでの研究
+
+Strength %
+= 筋力 %
+
+A GameCube save (.gci). You can change the terabytes that pay for upgrades. The game keeps them in two counts.
+= GameCubeのセーブ(.gci)です。強化に使うテラバイトを変更できます。ゲームは2つの数で記録しています。
+
+An SNES save from an emulator or a cartridge. You can change the gold and how many of each item you carry.
+= エミュレーターまたはカートリッジのSNESのセーブです。ゴールドと、持っているアイテムの個数を変更できます。
+
+An SNES save from an emulator or a cartridge. You can change the money and each character's experience, HP, AP and stats.
+= エミュレーターまたはカートリッジのSNESのセーブです。お金と、各キャラクターの経験値、HP、AP、能力値を変更できます。
+
+Game screen: money, and each character's experience, HP, AP and stats
+= ゲーム画面: お金と、各キャラクターの経験値、HP、AP、能力値
+
+Game screen: terabytes
+= ゲーム画面: テラバイト
+
+Terabytes, first count
+= テラバイト(1つ目)
+
+Terabytes, second count
+= テラバイト(2つ目)
+
 Tasks
 = タスク
 
@@ -81171,9 +81273,6 @@ Thrust
 Club
 = こん棒
 
-Fight
-= 戦う
-
 Shoot
 = 射撃
 
@@ -81188,6 +81287,12 @@ Anti-magic
 
 Anti-fire
 = 炎防御
+
+Game screen: each character's HP and BP
+= ゲーム画面：各キャラクターのHPとBP
+
+An NES save from an emulator or a cartridge. You can change each character's HP and BP.
+= ファミコンのセーブデータ（エミュレーター、またはカートリッジから取り出したもの）。変更できる項目：各キャラクターのHPとBP。
 
 Game screen: gold and every character's level, HP and AP
 = ゲーム画面: ゴールド、全キャラクターのレベル、HP、AP
@@ -81308,6 +81413,18 @@ Jewels
 
 Raises every alchemy ingredient to 99, the most the game lets you carry.
 = すべての錬金術の材料を、ゲームで持てる上限の99にします。
+
+Game screen: gold, HP and MP
+= ゲーム画面：ゴールド、HP、MP
+
+A Game Boy save from an emulator or a cartridge. You can change the gold, HP and MP.
+= ゲームボーイのセーブデータ（エミュレーター、またはカートリッジから取り出したもの）。変更できる項目：ゴールド、HP、MP。
+
+Game screen: gold, items, and each character's HP, MP and stats
+= ゲーム画面：ゴールド、アイテム、各キャラクターのHP、MP、能力値
+
+A Game Boy save of the Japanese version (Selection II) from an emulator or a cartridge. You can change the gold, the items, and each character's HP, MP and stats.
+= 日本版（Selection II）のゲームボーイのセーブデータ（エミュレーター、またはカートリッジから取り出したもの）。変更できる項目：ゴールド、アイテム、各キャラクターのHP、MP、能力値。
 
 Save 1: materials
 = セーブ 1: 素材
@@ -81548,9 +81665,6 @@ Outing Tickets
 
 Miis
 = Mii
-
-Cleric
-= 僧侶
 
 Pop Star
 = アイドル

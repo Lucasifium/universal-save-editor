@@ -1,0 +1,46 @@
+name = "Might and Magic III: Isles of Terra (Amiga)"
+tab = "Party"
+accent = [170, 110, 50]
+kind = "Might and Magic III (Amiga) save"
+markers = []
+subtitle = "A saved game (save01.mm3) from the game's save disk. You can change the party's gold, gems and food, and each character's level, experience, points and attributes."
+
+[[sections]]
+title = "Party"
+rows = [
+    ["Year", "/Party/Year"],
+    ["Day", "/Party/Day"],
+    ["Gold", "/Party/Gold"],
+    ["Gems", "/Party/Gems"],
+    ["Gold in the bank", "/Party/Gold in the bank"],
+    ["Gems in the bank", "/Party/Gems in the bank"],
+    ["Food", "/Party/Food"],
+]
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+name = []
+cols = [
+    ["Sex", "/Sex"],
+    ["Race", "/Race"],
+    ["Class", "/Class"],
+    ["Level", "/Level"],
+    ["Experience", "/Experience"],
+    ["Hit points", "/Hit points"],
+    ["Spell points", "/Spell points"],
+]
+
+[[tables]]
+title = "Attributes"
+path = "/Attributes"
+name = []
+cols = [
+    ["Might", "/Might"],
+    ["Intellect", "/Intellect"],
+    ["Personality", "/Personality"],
+    ["Endurance", "/Endurance"],
+    ["Speed", "/Speed"],
+    ["Accuracy", "/Accuracy"],
+    ["Luck", "/Luck"],
+]
