@@ -81658,3 +81658,42 @@ Slot 20: items
 
 Game screen: money, souls, items, ammunition and gifts in every slot
 = 游戏界面：每个存档位的金钱、灵魂、物品、弹药和礼物
+
+Matchsticks
+= 火柴
+
+Gold hearts
+= 金心
+
+Bubbles popped
+= 戳破的泡泡
+
+Firecrackers collected
+= 收集的爆竹
+
+Comic {0}
+= 漫画 {0}
+
+Movie {0}
+= 影片 {0}
+
+Photo {0}
+= 照片 {0}
+
+A saved game from the game's save folder. Money, items, and the experience, health and stats of your heroes. Close the game first.
+= 来自游戏存档文件夹的存档。金钱、物品，以及英雄的经验、生命值和属性。请先关闭游戏。
+
+Prince
+= 王子
+
+Champion {0}
+= 勇士 {0}
+
+Troop {0}
+= 部队 {0}
+
+Horse {0}
+= 马 {0}
+
+Officer {0}
+= 武将 {0}

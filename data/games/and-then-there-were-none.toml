@@ -4,9 +4,6 @@ accent = [110, 80, 60]
 kind = "And Then There Were None save"
 markers = ["/Entries"]
 subtitle = '''The state of the story under the names the game itself uses. Close the game first.'''
-tiles = [
-    ["Entries", "/Entries"],
-]
 
 [[tables]]
 title = "Story"

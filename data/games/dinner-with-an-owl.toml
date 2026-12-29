@@ -16,7 +16,7 @@ rows = [
     ["Restarts", "/Story/Restarts"],
 ]
 
-[[lists]]
+[[tables]]
 title = "Events"
 path = "/Events"
-shape = "map"
+cols = [["Happened", ""]]

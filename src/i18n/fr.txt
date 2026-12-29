@@ -81659,3 +81659,42 @@ Slot 20: items
 
 Game screen: money, souls, items, ammunition and gifts in every slot
 = Écran de jeu : argent, âmes, objets, munitions et cadeaux de chaque emplacement
+
+Matchsticks
+= Allumettes
+
+Gold hearts
+= Cœurs en or
+
+Bubbles popped
+= Bulles éclatées
+
+Firecrackers collected
+= Pétards ramassés
+
+Comic {0}
+= BD {0}
+
+Movie {0}
+= Vidéo {0}
+
+Photo {0}
+= Photo {0}
+
+A saved game from the game's save folder. Money, items, and the experience, health and stats of your heroes. Close the game first.
+= Une partie sauvegardée du dossier de sauvegarde du jeu. L'argent, les objets, ainsi que l'expérience, la santé et les caractéristiques de vos héros. Fermez d'abord le jeu.
+
+Prince
+= Prince
+
+Champion {0}
+= Champion {0}
+
+Troop {0}
+= Troupe {0}
+
+Horse {0}
+= Cheval {0}
+
+Officer {0}
+= Officier {0}

@@ -760,6 +760,11 @@ fn name_path(root: &Value, table: &str, key: &str, name: &str) -> String {
 }
 
 fn table_row_name(t: &Table, name: String) -> String {
+    // A whole number some engines store as a decimal: id 31.0 is id 31.
+    let name = match name.strip_suffix(".0").filter(|n| n.parse::<i64>().is_ok()) {
+        Some(n) => n.to_string(),
+        None => name,
+    };
     // An Unreal class path is found by its last part too.
     let short = short_item_name(&name);
     let class = name.rsplit('/').next().and_then(|last| last.split('.').next()).unwrap_or(&name);
@@ -2435,6 +2440,7 @@ pub(crate) mod tests {
             assert_eq!(table_row_name(t, "0 21".into()), "MQ 11");
             assert_eq!(table_row_name(t, "0 1".into()), "Matilda");
             assert_eq!(table_row_name(t, "999 -1".into()), "Item 999");
+            assert_eq!(table_row_name(t, "999.0".into()), "Item 999");
             assert_eq!(table_row_name(t, "0 998".into()), "Item 998");
         }
         let re3 = all().iter().find(|s| s.name == "Resident Evil 3 (2020)").unwrap();
