@@ -4,10 +4,7 @@ accent = [90, 110, 70]
 kind = "Ghost Recon campaign"
 markers = ["/Campaign/Soldiers"]
 subtitle = '''A campaign file from the game folder. The skills of every soldier. Close the game first.'''
-
-[[sections]]
-title = "Campaign"
-rows = [
+tiles = [
     ["Missions begun", "/Campaign/Missions begun"],
     ["Soldiers", "/Campaign/Soldiers"],
 ]

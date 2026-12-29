@@ -3,7 +3,7 @@ tab = "Career"
 accent = [70, 120, 180]
 kind = "World Racing 2 career"
 markers = ["/Player/Score"]
-subtitle = '''The career file from the game folder. Score, cars, tracks, championships and missions. Close the game first.'''
+subtitle = '''The career file from the game folder. Score, cars, tracks and missions. Close the game first.'''
 
 [[sections]]
 title = "Player"
