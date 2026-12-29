@@ -1,7 +1,7 @@
 !kind|Viewtiful Joe 2 save
 !size|1e800
 !slots|f400|1|400
-!copy|f400|f400
+!copy|f400|f000
 !xor|u32|u32|0|f400|8|20041005
 Joe>V-Boomerangs|34|u16|0..99
 Joe>Bombs|36|u16|0..99

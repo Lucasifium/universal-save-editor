@@ -74,7 +74,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
         let earned = i64::from(be32_or_0(&p, EARNED));
         b.info(&["Profile", "Money earned"], earned);
         b.ranged(&["Profile", "Money spent"], SPENT, Kind::U32, 0, earned);
-        if be32_or_0(&p, DIFFICULTY) == CRUSHING {
+        if be32_or_0(&p, DIFFICULTY) & CRUSHING == CRUSHING {
             b.info(&["Profile", "Crushing difficulty"], true);
         } else {
             b.choose(&["Profile", "Crushing difficulty"], String::new());
@@ -92,7 +92,8 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
 
 fn apply(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
     if chosen.iter().any(|c| c.1 == "true") {
-        d[DIFFICULTY..DIFFICULTY + 4].copy_from_slice(&CRUSHING.to_be_bytes());
+        let all = be32_or_0(d, DIFFICULTY) | CRUSHING;
+        d[DIFFICULTY..DIFFICULTY + 4].copy_from_slice(&all.to_be_bytes());
     }
     Ok(())
 }

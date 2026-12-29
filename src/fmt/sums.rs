@@ -91,18 +91,12 @@ pub(crate) fn crc32_raw(mut c: u32, d: &[u8]) -> u32 {
     c
 }
 
-/// CRC-16 with the polynomial 0x1021, most significant bit first, going on from `c`.
-pub(crate) fn crc16(c: u16, d: &[u8]) -> u16 {
-    d.iter().fold(c, |c, &b| (0..8).fold(c ^ u16::from(b) << 8, |c, _| if c & 0x8000 != 0 { c << 1 ^ 0x1021 } else { c << 1 }))
-}
-
 #[cfg(test)]
 mod tests {
     #[test]
     fn sums_give_their_check_values() {
         let d = b"123456789";
         assert_eq!((super::crc32(d), super::crc32c(d)), (0xCBF4_3926, 0xE306_9283));
-        assert_eq!((super::crc16(!0, d), !super::crc16(!0, d)), (0x29B1, 0xD64E));
         assert_eq!((super::crc32_bzip2(d), super::crc32_msb(!0, d)), (0xFC89_1918, 0x0376_E6E7));
         assert_eq!((super::adler32(d), super::crc16_ccitt(0xFFFF, d), super::crc16_arc(0, d)), (0x091E_01DE, 0x29B1, 0xBB3D));
     }

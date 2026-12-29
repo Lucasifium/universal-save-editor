@@ -111,7 +111,9 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
                     Some(_) => continue,
                     None => ("Items", have + ROOM - used),
                 };
-                b.count(&[&slot, part, item, &number], have as i64, 0, most as i64, format!("{at}:{id}"));
+                // What is worn stays.
+                let worn = (0..4).filter(|i| bag.get(usize::from(be16_or_0(p, WORN + 2 * i))).is_some_and(|x| u64::from(*x) == *id)).count();
+                b.count(&[&slot, part, item, &number], have as i64, worn as i64, most as i64, format!("{at}:{id}"));
             }
         }
     }
@@ -189,7 +191,7 @@ mod tests {
         assert_eq!(doc.view["Characters"]["Slot 1, 1. Player"]["Gil"], 768);
         assert!(doc.view["Characters"].get("Slot 3, 4").is_some() && doc.view.get("Slot 2").is_none());
         // A Yuke can't use what is made for Selkies.
-        assert!(doc.view.pointer("/Slot 1/Designs/Zeal Kit/1").is_none() && doc.view.pointer("/Slot 1/Designs/Zeal Kit/4").is_some());
+        assert!(doc.view.pointer("/Slot 1/Designs/Iron Belt/1").is_none() && doc.view.pointer("/Slot 1/Designs/Iron Belt/4").is_some());
         doc.set("/Characters/Slot 1, 1. Player/Gil", 5000.into()).unwrap();
         doc.set("/Slot 1/Artifacts/Sun Pendant/1", true.into()).unwrap();
         doc.set("/Slot 1/Items/Mythril/1", 58.into()).unwrap();

@@ -99,7 +99,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
         let (start, slot) = (i * PLACE, format!("Slot {}", slot + 1));
         b.ranged(&["Status", "Gil", &slot], start + GIL, Kind::U32, 0, 99_999_999);
         b.ranged(&["Status", "Clan points", &slot], start + POINTS, Kind::U16, 0, 9999);
-        for (i, talent) in ["Negotiation", "Aptitude", "Teamwork", "Adaptability"].iter().enumerate() {
+        for (i, talent) in [tx("Negotiation"), tx("Aptitude"), tx("Teamwork"), tx("Adaptability")].iter().enumerate() {
             b.ranged(&["Status", talent, &slot], start + TALENTS + i, Kind::U8, 0, 99);
         }
         for u in 0..24 {

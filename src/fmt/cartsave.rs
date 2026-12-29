@@ -56,7 +56,8 @@ fn sharkport_sum(d: &[u8], signed: bool) -> u32 {
 }
 
 fn crc16(d: &[u8]) -> u32 {
-    u32::from(super::sums::crc16(u16::MAX, d))
+    let c = d.iter().fold(0xFFFFu16, |c, &b| (0..8).fold(c ^ u16::from(b) << 8, |c, _| if c & 0x8000 != 0 { c << 1 ^ 0x1021 } else { c << 1 }));
+    u32::from(c)
 }
 
 fn sharkport(d: &[u8]) -> Option<Kind> {

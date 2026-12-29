@@ -40,7 +40,7 @@ use std::collections::HashMap;
 
 use super::fields::{Builder, Checksum};
 use super::layouts::{hex, value, Lists};
-use super::sums::{adler32, crc16, crc32};
+use super::sums::{adler32, crc16_ccitt, crc32};
 use crate::tree::TreeDoc;
 
 const TEXTS: &[&str] = &[
@@ -148,7 +148,7 @@ impl Sum {
                 }
                 return Some(b);
             }
-            How::Crc16 => u32::from(!crc16(u16::MAX, part)),
+            How::Crc16 => u32::from(!crc16_ccitt(u16::MAX, part)),
             How::Adler => adler32(part),
             How::Crc32 { with } => crc32(part) ^ with,
             How::Add { unit, negative, plus } => {
