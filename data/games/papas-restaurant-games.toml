@@ -1,0 +1,20 @@
+name = "Papa's restaurant games"
+tab = "Restaurant"
+accent = [200, 70, 60]
+kind = "AMF3 object"
+markers = ["/gameSKU", "/tips", "/rank"]
+subtitle = '''<name>_rank<N>.papa, the save file the game exports. Tips, tickets, rank and day in Papa's Bakeria, Cupcakeria, Donuteria, Hot Doggeria, Pancakeria, Taco Mia! and Wingeria.'''
+tiles = [
+    ["Tips", "/tips"],
+    ["Rank", "/rank"],
+]
+
+[[sections]]
+title = "Restaurant"
+rows = [
+    ["Tips", "/tips"],
+    ["Tickets", "/tickets"],
+    ["Points", "/score"],
+    ["Rank", "/rank"],
+    ["Day", "/day"],
+]

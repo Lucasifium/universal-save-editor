@@ -1,0 +1,16 @@
+name = "East Side Story: A Carol Reed Mystery"
+tab = "Inventory"
+accent = [90, 140, 120]
+kind = "Wintermute Engine save"
+markers = ["/Story/oil_blue_latch_down/Value"]
+subtitle = "save<NNN>.dsv from the game's own save folder. Items, and the state of the story under the names the game uses. Close the game first."
+
+[[tables]]
+title = "Items"
+path = "/Inventory"
+cols = [["Where it is", "/Where"]]
+
+[[tables]]
+title = "Story"
+path = "/Story"
+cols = [["Value", "/Value"]]

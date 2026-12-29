@@ -1,7 +1,8 @@
 //! Adobe AIR saves that are one bare AMF3 object (Guild of Dungeoneering's `slot1.sav`).
 //!
 //! A value is a type byte and its bytes: nothing, false, true, a whole number of 29 bits in one
-//! to four bytes, a big-endian double, a text, a date, a list (its named values first), an
+//! to four bytes, a big-endian double, a text, a date, a list (its named values first, shown with
+//! its numbered ones as one object), an
 //! object or a vector (Botanicula's `slotN.bin` keeps its levels in one). Texts, object layouts and objects can point back at an earlier one by its number.
 //! Nothing holds a length around another value, so an edited number is written over the old one
 //! in as many bytes as it needs. Flash's own `.sol` files are read in `sol.rs`.
@@ -119,11 +120,15 @@ impl Reader<'_> {
                 let Some(n) = self.inline()? else { return Some(Value::Null) };
                 let mut o = Map::new();
                 self.named(path, &mut o)?;
-                if !o.is_empty() && n > 1 {
-                    return None;
+                if o.is_empty() {
+                    let list = (0..n >> 1).map(|i| self.value(&format!("{path}/{i}"))).collect::<Option<Vec<_>>>()?;
+                    return Some(list.into());
                 }
-                let list = (0..n >> 1).map(|i| self.value(&format!("{path}/{i}"))).collect::<Option<Vec<_>>>()?;
-                return Some(if o.is_empty() { list.into() } else { o.into() });
+                // A list with named values too: its numbered values join the names.
+                for i in 0..n >> 1 {
+                    self.member(path, i.to_string(), &mut o)?;
+                }
+                return Some(o.into());
             }
             10 => {
                 let Some(n) = self.inline()? else { return Some(Value::Null) };
@@ -279,6 +284,18 @@ mod tests {
         t.set("/done", json!(false)).unwrap();
         assert!(t.set("/done", json!(3)).is_err() && t.set("/runs", json!(true)).is_err() && t.set("/runs", json!(1e11)).is_err());
         assert_eq!(parse(&t.to_bytes().unwrap()).unwrap().view["done"], json!(false));
+    }
+
+    #[test]
+    fn lists_with_names_are_read() {
+        let d = [&[10, 11, 1][..], &text("flags"), &[9, 5], &text("16"), &[4, 1], &[1, 4, 7, 4, 8], &text("seen"), &[3], &[1]].concat();
+        let mut t = parse(&d).unwrap();
+        assert_eq!(t.view["flags"], json!({"16": 1, "0": 7, "1": 8}));
+        t.set("/flags/1", json!(300)).unwrap();
+        t.set("/flags/16", json!(2)).unwrap();
+        assert_eq!(parse(&t.to_bytes().unwrap()).unwrap().view["flags"], json!({"16": 2, "0": 7, "1": 300}));
+        let clash = [&[10, 11, 1][..], &text("flags"), &[9, 3], &text("0"), &[4, 1], &[1, 4, 7], &text("seen"), &[3], &[1]].concat();
+        assert!(parse(&clash).is_none());
     }
 
     #[test]

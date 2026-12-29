@@ -1,0 +1,41 @@
+name = "Mouse: P.I. For Hire"
+tab = "Jack Pepper"
+accent = [120, 120, 120]
+kind = "Mouse: P.I. For Hire save"
+markers = ["/Player/inventory/ownedCash", "/Player/health"]
+subtitle = '''save0.rsf to save9.rsf and the checkpoint files. Health, armor, cash, weapon upgrades and ammo. Weapons are listed by the game's own numbers. Restarting a level goes back to what you had when it began. Close the game first.'''
+tiles = [
+    ["Cash", "/Player/inventory/ownedCash"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Health", "/Player/health"],
+    ["Armor", "/Player/armor"],
+    ["Cash", "/Player/inventory/ownedCash"],
+    ["Prize tokens", "/Player/inventory/ownedPrizeTokens"],
+    ["Upgrade schematics", "/Player/inventory/ownedUpgradeSchematics"],
+]
+
+[[tables]]
+title = "Ammo"
+path = "/Player/inventory/ownedAmmo"
+name = ["/weaponId"]
+cols = [["Loaded", "/currentAmount"], ["In reserve", "/amount"]]
+names = [["#", "Weapon {0}"]]
+
+[[tables]]
+title = "Weapon upgrades"
+path = "/Player/inventory/ownedWeaponUpgrades"
+name = ["/weaponId"]
+cols = [["Level", "/level"]]
+names = [["#", "Weapon {0}"]]
+
+[[lists]]
+title = "Items"
+path = "/Player/inventory/ownedItems"
+shape = "array"
+id_key = "identifier"
+qty_keys = ["count"]
+names = []

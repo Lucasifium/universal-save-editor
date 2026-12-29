@@ -58350,9 +58350,6 @@ A saveg file from the savegame folder. Shields, energy, weapons and ammo. Close 
 
 # Duke Nukem 3D
 
-A GAME file of the Atomic Edition. Health, armor, ammo, weapons and items. Close the game first.
-= Atomic Edition 的 GAME 檔案。生命值、護甲、彈藥、武器和物品。請先關閉遊戲。
-
 # Redneck Rampage
 
 A GAME file from the game folder. Health, ammo, weapons and items. Close the game first.
@@ -80723,6 +80720,38 @@ systemData (title id 01007AD00013E000)
 wiiking2.sav (title id 01002DA013484000)
 = wiiking2.sav（title id 01002DA013484000）
 
+Game screen: food, wood, stone and gold of every player, in Age of Empires and The Rise of Rome
+= 遊戲畫面：Age of Empires 和 The Rise of Rome 中每個玩家的食物、木材、石頭和黃金
+
+<save name>.gam, .gmx from <install folder>\savegame. Food, wood, stone and gold of every player, in Age of Empires and The Rise of Rome. Close the game first.
+= <遊戲安裝資料夾>\savegame 中的 <save name>.gam, .gmx。Age of Empires 和 The Rise of Rome 中每個玩家的食物、木材、石頭和黃金。請先關閉遊戲。
+
+Game screen: food, wood, gold and favor of every player, in Age of Mythology and The Titans
+= 遊戲畫面：Age of Mythology 和 The Titans 中每個玩家的食物、木材、黃金和恩寵
+
+<save name>.sav, .svx from <install folder>\savegame. Food, wood, gold and favor of every player, in Age of Mythology and The Titans. Favor stops at the player's own limit. Close the game first.
+= <遊戲安裝資料夾>\savegame 中的 <save name>.sav, .svx。Age of Mythology 和 The Titans 中每個玩家的食物、木材、黃金和恩寵。恩寵最多到該玩家自己的上限。請先關閉遊戲。
+
+Tips
+= 小費
+
+Game screen: tips, tickets, points, rank and day
+= 遊戲畫面：小費、門票、點數、等級和天數
+
+<name>_rank<N>.papa, the save file the game exports. Tips, tickets, rank and day in Papa's Bakeria, Cupcakeria, Donuteria, Hot Doggeria, Pancakeria, Taco Mia! and Wingeria.
+= <name>_rank<N>.papa，遊戲匯出的存檔。Papa's Bakeria、Cupcakeria、Donuteria、Hot Doggeria、Pancakeria、Taco Mia! 和 Wingeria 的小費、門票、等級和天數。
+
+Game screen: money, score, rank and day
+= 遊戲畫面：金錢、得分、等級和天數
+
+Jacksmith Save Data <N>.papa, the save file the game exports. Money, score, rank and day.
+= Jacksmith Save Data <N>.papa，遊戲匯出的存檔。金錢、得分、等級和天數。
+
+Game screen: the dollars of each slot
+= 遊戲畫面：每個存檔位的美元
+
+slot-<N>\slot.json from %USERPROFILE%\AppData\LocalLow\DragDropGames\MoonSweepers\MoonSessions. The slot's dollars. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\DragDropGames\MoonSweepers\MoonSessions 中的 slot-<N>\slot.json。該存檔位的美元。請先關閉遊戲。
 A Game Boy save from an emulator or a cartridge. You can change the money and each character's HP and stats.
 = Game Boy 存檔，來自模擬器或卡帶。可以修改：金錢，以及每位角色的 HP 和屬性。
 
@@ -81863,9 +81892,6 @@ Talents bought
 Darkness guns
 = 黑暗之槍
 
-Game screen: essence to spend. Talents and ammo are shown
-= 遊戲畫面：可用精華。天賦和彈藥僅供檢視
-
 # src/fmt/pc/blood_knights.rs
 
 autosave0.sav and its neighbours from Documents\\BloodKnights\\save. Your gold. Close the game first.
@@ -81966,7 +81992,6 @@ High scores 10
 Game screen: the scores in all ten high score tables
 = 遊戲畫面：全部十個最高分榜的分數
 
-
 Matchsticks
 = 火柴
 
@@ -82005,6 +82030,132 @@ Horse {0}
 
 Officer {0}
 = 武將 {0}
+
+Game screen: essence to spend and relics. Talents and ammo are shown
+= 遊戲畫面：可用精華和遺物。天賦和彈藥僅供檢視
+
+campaign.mlk. The money of every save slot. Close the game first.
+= campaign.mlk。每個存檔位的金錢。請先關閉遊戲。
+
+The files named with 32 letters and digits. Experience and the count of every item, listed by the game's own item numbers. Close the game first.
+= 檔名由 32 個字母和數字組成的檔案。經驗值，以及依遊戲自身編號列出的每種物品的數量。請先關閉遊戲。
+
+save0.rsf to save9.rsf and the checkpoint files. Health, armor, cash, weapon upgrades and ammo. Weapons are listed by the game's own numbers. Restarting a level goes back to what you had when it began. Close the game first.
+= save0.rsf 至 save9.rsf 以及檢查點檔案。生命值、護甲、現金、武器升級和彈藥。武器依遊戲自身的編號列出。重新開始關卡會恢復到關卡開始時的狀態。請先關閉遊戲。
+
+FMF2_Save.sav in the folder of a save slot. Ammo, the flashlight, and the abilities and perks of the Dark Tome that are unlocked. Close the game first.
+= 存檔位資料夾中的 FMF2_Save.sav。彈藥、手電筒，以及 Dark Tome 中已解鎖的能力和特長。請先關閉遊戲。
+
+gamedata.save in the folder of a saved game (Doom 3, Resurrection of Evil or The Lost Mission). Armor, ammo and weapons. Close the game first.
+= 存檔資料夾中的 gamedata.save（Doom 3、Resurrection of Evil 或 The Lost Mission）。護甲、彈藥和武器。請先關閉遊戲。
+
+A .sav file of the 1999 game, its Gold Edition or Classic 2000. Health, armor, weapons with their ammo, and the saves you have left in the level. Close the game first.
+= 1999 年原版、Gold Edition 或 Classic 2000 的 .sav 檔案。生命值、護甲、武器及其彈藥，以及本關剩餘的存檔次數。請先關閉遊戲。
+
+Prize tokens
+= 獎品代幣
+
+Upgrade schematics
+= 升級圖紙
+
+In reserve
+= 備用
+
+Dark Tome tokens
+= Dark Tome 代幣
+
+Weapon tokens
+= 武器代幣
+
+Dark Tome abilities
+= Dark Tome 能力
+
+Dark Tome perks
+= Dark Tome 特長
+
+Field charge
+= 力場電量
+
+Predator
+= 鐵血戰士
+
+Alien
+= 異形
+
+Smartgun
+= 智慧機槍
+
+Energy pistol
+= 能量手槍
+
+Speargun
+= 魚叉槍
+
+Shoulder cannon
+= 肩砲
+
+Disc
+= 飛盤
+
+Medicomp
+= 醫療包 Medicomp
+
+Double-barreled shotgun
+= 雙管霰彈槍
+
+Chaingun
+= 鏈式機槍
+
+Exotic ammo
+= 異種彈藥
+
+Game screen: health, armor, weapons with their ammo, and the saves left in the level
+= 遊戲畫面：生命值、護甲、武器及其彈藥，以及本關剩餘的存檔次數
+
+Game screen: the money of every save slot
+= 遊戲畫面：每個存檔位的金錢
+
+Game screen: ammo, the flashlight, and the abilities and perks of the Dark Tome
+= 遊戲畫面：彈藥、手電筒，以及 Dark Tome 的能力和特長
+
+Game screen: experience and the count of every item
+= 遊戲畫面：經驗值和每種物品的數量
+
+Game screen: health, armor, cash, weapon upgrades and ammo
+= 遊戲畫面：生命值、護甲、現金、武器升級和彈藥
+
+the game's own save folder
+= 遊戲自身的存檔資料夾
+
+files named with 32 letters and digits
+= 檔名由 32 個字母和數字組成的檔案
+
+BFG 9000
+= BFG 9000
+
+Savegame1.save to Savegame9.save. The difficulty. Story flags, characters, rooms and objects are in the Tree under the game's own names. Close the game first.
+= Savegame1.save 至 Savegame9.save。難度。劇情標記、角色、房間和物件以遊戲自身的名稱列在樹中。請先關閉遊戲。
+
+Difficulty (0 Hard, 1 Casual)
+= 難度（0 困難，1 休閒）
+
+Game screen: the difficulty. Every story flag, character, room and object opens by name in the Tree
+= 遊戲畫面：難度。所有劇情標記、角色、房間和物件都依名稱顯示在樹中
+
+<name>.gk3 from the game folder. The score, who has each item, and the events that have given their points. Close the game first.
+= 遊戲資料夾中的 <name>.gk3。分數、每件物品在誰手裡，以及已經給過分的事件。請先關閉遊戲。
+
+Who has it
+= 持有者
+
+Not found
+= 未找到
+
+Game screen: score, who has each item, and the events that gave points
+= 遊戲畫面：分數、每件物品在誰手裡、給過分的事件
+
+save<NNN>.dsv from the game's own save folder. Items, and the state of the story under the names the game uses. Close the game first.
+= 遊戲存檔資料夾中的 save<NNN>.dsv。物品，以及以遊戲內部名稱列出的劇情狀態。請先關閉遊戲。
 
 Clarity
 = 清明

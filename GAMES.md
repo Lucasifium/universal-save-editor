@@ -26,7 +26,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>A</strong> (115)</summary>
+<summary><strong>A</strong> (121)</summary>
 
 | Game | Screen |
 |---|---|
@@ -50,9 +50,11 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Afterimage | *Renee*: coins, health, mana, attack, defense, potions, ingredients, food and trade goods. |
 | Agarest: Generations of War | *Party*: gold, TP, EP, and each character's level, experience, HP and stats. |
 | Agatha Christie - Hercule Poirot: The First Cases | *Clues*: clues found and used, mind maps, deductions, places inspected, conversations and achievements, under the names the game uses, from `GameData_v3.bin`. |
+| Age of Empires | *Players*: food, wood, stone and gold of every player, in Age of Empires and The Rise of Rome, from `<save name>.gam`, `.gmx`. |
 | Age of Empires II: Definitive Edition | *Players*: food, wood, stone and gold of every player, from `<save name>.aoe2spgame`. |
 | Age of Empires II: The Age of Kings | *Players*: food, wood, stone and gold of every player, in The Age of Kings and The Conquerors, from `<save name>.gam`, `.gax`. |
 | Age of Empires III | *Home city*: each home city's name, explorer, level, experience and shipment points. |
+| Age of Mythology | *Players*: food, wood, gold and favor of every player, in Age of Mythology and The Titans, from `<save name>.sav`, `.svx`. Favor stops at the player's own limit. |
 | Age of Pirates 2: City of Abandoned Ships | *Captain*: money, level, reputation, health, skills, attributes, the ship, its crew and cargo. |
 | Age of Pirates: Caribbean Tales | *Captain*: money, level, skill points, all eleven skills, the ship and its cargo. |
 | Agents of Mayhem | *Agency*: cash, intel, dark matter shards and cores. *Tech*: common and rare tech |
@@ -66,6 +68,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Alien Hallway 2 | *Profile*: your money, from `save.ini`. |
 | Alien Market Simulator | *Shop*: money, day, level and experience. |
 | Alien Shooter 2: Conscription and Vengeance | *Soldier*: money, experience, skill points and every skill, saved at the start of each mission. |
+| Aliens versus Predator | *Player*: health, armor, field charge, weapons with their rounds, magazines and grenades, and the saves left in the level, in the 1999 game, its Gold Edition and Classic 2000 |
 | Aliens versus Predator 2 | *Player*: health and armor. *Ammo*: every kind the save lists. |
 | Aliens versus Predator 2: Primal Hunt | *Player*: health and armor. *Ammo*: every kind the save lists. |
 | Aliens: Dark Descent | *Base*: materials, xeno samples, engineers, physicians, tools, medikits, sentry guns, and each marine's experience and lost health, from the save of the Otago or a mission. |
@@ -75,6 +78,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Alpha Prime | *Player*: health, oxygen, bullet time and spare ammo, from the save at the start of a level |
 | Alpha Protocol | *Agent*: money, level, experience, skill points, skill ranks, ammunition and gadget counts from a checkpoint `.sav`. |
 | Alwa's Awakening | *Zoe*: health, keys, orbs and magic. |
+| Amber's Blood: A Carol Reed Mystery | *Inventory*: which items you carry, and the state of the story under the names the game uses, from `save<NNN>.dsv`. |
 | America's 10 Most Wanted | *Agent*: score |
 | American Conquest | *Campaigns*: which campaign missions are open, from `<player>.txt`. |
 | American Conquest: Fight Back | *Campaigns*: which campaign missions are open, from `<player>.txt`. |
@@ -110,7 +114,9 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | ARK: Survival Evolved | *Survivors*: open a world (`TheIsland.ark` and the other maps) to set every survivor's stat levels, add materials and ammo by name, change the stacks you carry or keep in storage, and set tamed creatures' wild and tamed levels and imprint. **Max crafting materials** fills the stacks of plain materials. Open `LocalPlayer.arkprofile` to set stat levels and engram points and learn engrams, one by one or all at once. |
 | Armed Forces Corp. | *Player*: health. *Ammo*: every kind the save lists. |
 | ARMORED CORE VI FIRES OF RUBICON | *Pilot*: COAM, loghunt points and the best rank of each replay mission, with how often each ending was reached shown |
+| Army of Ruin | *Campaign*: the money of every save slot, with its missions, deaths and defeated bosses shown |
 | Army Ranger: Mogadishu | *Player*: health. *Ammo*: every kind the save lists. |
+| Art of Murder: FBI Confidential | *Inventory*: which items you carry, and the state of the story under the names the game uses, from `save<NNN>.dsv`. |
 | Arx Fatalis | *Hero*: experience, gold, life, mana, food, attribute and skill points. *Attributes* and *Skills* up to what the game can give you, the *Runes* you know, and the count and condition of what you wear and carry. Reads the saves of the original game and of Arx Libertatis |
 | Ash of Gods: Redemption | *Journey*: gold, strix and team morale of both caravans, and each companion's loyalty and injuries. |
 | Assassin's Creed Brotherhood | *Ezio*: florins, smoke bombs, throwing knives, poison and bullets. Close the game and turn cloud saves off in Ubisoft Connect first. |
@@ -149,7 +155,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>B</strong> (107)</summary>
+<summary><strong>B</strong> (109)</summary>
 
 | Game | Screen |
 |---|---|
@@ -211,6 +217,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Biped | *Coins*: the coins you can spend on outfits. |
 | Bitburner | *Player*: money, BitNode, karma, HP, the experience of each skill, the home computer's RAM and cores, stock market access, and the reputation and favor of each faction. Opens an exported save. |
 | Black Book | *Vasilisa*: money, experience, sins and the day of both autosaves, and how many of each item you carry. |
+| Black Circle: A Carol Reed Mystery | *Inventory*: which items you carry, and the state of the story under the names the game uses, from `save<NNN>.dsv`. |
 | Black Mesa | *Player*: health and armour, spare ammo by type (9mm, .357, buckshot, uranium, hornets and the rest), and each carried weapon's magazine, with the weapon in hand marked. |
 | Black Myth: Wukong | *Destined One*: Will, Sparks, level, experience and play time from `ArchiveSaveFile.<n>.sav`. Item counts by name (pills, herbs, materials, soaks, formulas), and a Max crafting materials button for the herbs and materials capped at 999. Spirits, curios, gourds and vessels you don't have yet can be ticked to add them. Ones you own can't be removed. |
 | Black Skylands | *Player*: money, health, supplies and spare ammo. |
@@ -233,6 +240,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Bloodstained: Ritual of the Night | *Miriam*: coins, experience, health, magic and extra bullets. *Shards*: the rank and grade of each. *Inventory*: how many of everything is in the bag, and weapons, armor, accessories, food, materials and shards to add. |
 | Bloons TD 5 | *Profile*: monkey money, tokens, rank, tower experience, special agents, specialty buildings, the monkey lab, and the medals and highest round of each map. |
 | Blue Fire | *Umbra*: ore, health, stamina, spirit slots and carried items. *Add items*: weapons, tunics, spirits and emotes. |
+| Blue Madonna: A Carol Reed Mystery | *Inventory*: which items you carry, and the state of the story under the names the game uses, from `save<NNN>.dsv`. |
 | Bomb Rush Cyberfunk | Reputation in each area, unlocked characters and locked abilities |
 | Bombshell | *Shelly*: money, upgrade points, pipe bombs, health packs and the other items she carries |
 | BONELAB | *Unlocks*: avatars, guns, melee weapons, gadgets, characters and props to unlock by name, the ammunition from each level, the weapons in your holsters, levels completed, the level you continue from, and your avatar and height. |
@@ -408,7 +416,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>D</strong> (161)</summary>
+<summary><strong>D</strong> (162)</summary>
 
 | Game | Screen |
 |---|---|
@@ -521,6 +529,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Don't Starve | *Survivor*: health, hunger, sanity, temperature, time alive, the inventory, worn backpack and every chest (add, swap or remove items, repair gear, freshen food), Max crafting materials, the recipes learned, the season and the day count, from `survival_N`. `profile` opens as JSON. |
 | Don't Starve Together | *World*: the season, the days passed and left in it, and what every chest holds, from the world's session file (`Cluster_N\Master\save\session\<id>\0000000NNN`; the Caves follow the Master world). *Survivor* (a player's own file, `…\session\<id>\<player id>\0000000NNN`): health, hunger, sanity, temperature, wetness, the inventory and worn backpack (add, swap or remove items, repair gear, freshen food), Max crafting materials and the recipes learned. |
 | Doom 3 | *Marine*: armor, ammo and weapons. Resurrection of Evil saves open too |
+| Doom 3: BFG Edition | *Marine*: armor, ammo and weapons in Doom 3, Resurrection of Evil and The Lost Mission, with the map shown |
 | Doom II | *Marine*: health, armor, ammo, weapons and keys, with the map, kills and secrets shown. Works for .dsg saves from the original Doom games |
 | Door Kickers | *Squad*: the squad's experience, each trooper's experience, kills, injuries and mission results, plus the doctrine points and the stars used. |
 | Door Kickers 2 | *Troopers*: the experience and missions won of every trooper, from `roster.xml`. |
@@ -548,7 +557,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Drug Dealer Simulator | *Dealer*: bank account, cryptocurrency, stacks of cash, debt to Eddie, level, experience, skill points, reputation, exposure and all eight skills. |
 | DuckTales: Remastered | *Scrooge*: money to spend in the gallery, with what was earned and spent, levels completed and time played shown |
 | Duke Nukem (1991) | *Duke*: health, firepower, boots, grappling hook and robot hand |
-| Duke Nukem 3D | *Duke*: health, armor, ammo, weapons and items in saves of the Atomic Edition, with the episode and level shown |
+| Duke Nukem 3D | *Duke*: health, armor, ammo, weapons and items in saves of version 1.3 and the Atomic Edition, with the episode and level shown. Duke Caribbean: Life's a Beach and Duke It Out in D.C. saves open too |
 | Duke Nukem Forever | *Player*: ego. *Ammo*: every kind of ammo, pipe bombs, trip mines, steroids, beer and the Holoduke |
 | Duke of Alpha Centauri | *Ship*: experience, hull, shield and weapon damage. |
 | Dumpster Gang | *Stash*: the garbage money, from `GarbageCurrency_i.sav`. |
@@ -577,12 +586,13 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>E</strong> (48)</summary>
+<summary><strong>E</strong> (49)</summary>
 
 | Game | Screen |
 |---|---|
 | Earth Defense Force 5 | *Armor*: the four armor totals (Ranger, Wing Diver, Air Raider, Fencer) of `MAIN.GST`. |
 | Earthlock | *Party*: money and the level of everyone in the party. |
+| East Side Story: A Carol Reed Mystery | *Inventory*: which items you carry, and the state of the story under the names the game uses, from `save<NNN>.dsv`. |
 | Eastshade | *Painter*: glowstones, inspiration, materials and teas. |
 | ECHO: Secrets of the Lost Cavern | *Story*: number of moves, and the state of puzzles and items under the names the game uses, from `Save.<NNN>`. |
 | Effie | *Galand*: level, experience and the shield, dash and charged attacks. |
@@ -633,7 +643,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>F</strong> (76)</summary>
+<summary><strong>F</strong> (77)</summary>
 
 | Game | Screen |
 |---|---|
@@ -703,6 +713,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Forager | *Forager*: coins, the bank, health, energy, skill points and how many of each item you carry, from `Data.cin`. |
 | Foreclosed | *Evan*: upgrade points, level and progress to the next level. |
 | Forgive Me Father | *Player*: skill points and resets, health, armor and six kinds of ammunition up to what you can carry |
+| Forgive Me Father 2 | *Priest*: ammo up to what you can carry, the flashlight, and which abilities and perks of the Dark Tome are unlocked |
 | Fort Solis | *Collectibles*: the emails, logs, posters and other collectibles in the extras menu, from `PlayerProfile.sav`. |
 | Fort Zombie | *Fort*: the stats and health of every survivor, the food, fuel, medicine and ammo in the base, and its generators. |
 | Freedom Force | *Heroes*: each hero's experience, character points and power levels. |
@@ -717,10 +728,11 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>G</strong> (73)</summary>
+<summary><strong>G</strong> (74)</summary>
 
 | Game | Screen |
 |---|---|
+| Gabriel Knight 3: Blood of the Sacred, Blood of the Damned | *Inventory*: score, who has each item, Gabriel or Grace, and which events have given their points, from `<name>.gk3`. |
 | Gabriel Knight: Sins of the Fathers | *Inventory*: score, and which items Gabriel carries, from `GKSG.<number>`. |
 | Galaxy on Fire 2 | *Pilot*: credits, with your level, kills, missions and time played shown |
 | Game Dev Tycoon | *Saved companies*: every saved company's cash, fans, research points, staff limit and level, from the game's Local Storage database. A single slot kept as a file of its own, such as the Steam Cloud copy, opens on a company screen too. |
@@ -919,10 +931,11 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>J</strong> (21)</summary>
+<summary><strong>J</strong> (22)</summary>
 
 | Game | Screen |
 |---|---|
+| Jacksmith | *Shop*: money, score, rank and day, from the `.papa` save file the game exports. |
 | Jade Empire: Special Edition | *Attributes*: Body, Mind, Spirit, the conversation skills and alignment, with silver, level, experience and unspent points on top. *Health, chi and focus*. *Character*: name and appearance. *Companions*: each follower's level. Fighting styles, gems and carried items are shown by name. |
 | Jagged Alliance | *Mercenaries*: money, and the health, attributes, skills, level and wage of every mercenary, plus the people in the sector you are in. |
 | Jagged Alliance 2 | *Team*: money, with the day, the time and the number of mercenaries shown. Wildfire and Unfinished Business saves open too |
@@ -1068,7 +1081,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>M</strong> (122)</summary>
+<summary><strong>M</strong> (125)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1114,6 +1127,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Medal of Honor: Pacific Assault | *Player*: American and Japanese ammo, from `<level>.sav`. |
 | Medal of Honor: Warfighter | *Campaign*: kills, headshots and the door breaching tools, from `PROF_SAVE_body`. |
 | Medieval Dynasty | *Settler*: health, stamina, food and water, reputation, tax, the four technology point pools, the six skills with their unspent points, and the bag and village storage by item name. Money is the Coin item. *Villagers*: affection, mood and skills. Recipes can be unlocked all at once, and the world rules (days per season, unlimited needs and more) changed. Saves of the co-op versions have a screen of their own, with every player's needs, skills and bag, the storage, the villagers, the season, the technology points and the rules. |
+| Mega Man X DiVE Offline | *Player*: experience and the count of every item, by the game's own item numbers |
 | Mega Man X8 | *Slots*: the metals of each save slot, with its play time and date |
 | Megabonk | *Progress*: silver, gold, shop upgrades, every character's XP and runs, and a tick for each character, weapon, tome, item and skin you can unlock. *Statistics*: the totals in `stats.json`. |
 | Megadimension Neptunia VII | *Party*: credits, and each character's level, experience, HP and SP. |
@@ -1166,6 +1180,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Monster Sanctuary | *Keeper*: gold, every item you carry by name, food, potions, materials, catalysts and eggs you can add, and the level, experience and skill points of every monster in the party, in storage and on the farm, by name. |
 | Monster Train | *Covenant*: Covenant levels, clan levels, and the clans, cards and artifacts you have, from `metagameSave.json`. *Run*: gold, the Pyre's health, pact shards, and every card in the deck to swap, copy, remove or strengthen, from `save-singlePlayer.json`. |
 | Monster Train 2 | *Covenant*: Covenant levels, story progress, clan levels, and the clans, Pyre Hearts, souls, cards and artifacts you have, from `metagameSave.json`. *Run*: gold, the Pyre's health, the dragon's hoard, and every card in the deck to swap, copy, remove or strengthen, from `save-singlePlayer.json`. |
+| Moon Sweepers | *Slot*: the dollars of each slot, from `slot.json`. |
 | Moonlighter | *Will*: gold, days passed and the banker's invested money, and the backpack and equipped items by name with count and enchantment level. A **Max crafting materials** button fills the materials in the backpack to 5 or 10, as in the game. The `gameslot` file opens as JSON. |
 | Morbid: The Seven Acolytes | *Striver*: experience, level, skill points, sanity, health and sanity potions, gas tanks, and the level of all 13 blessings. |
 | Moria | *Character*: gold, experience, hit points, mana and the six attributes, from the DOS version. |
@@ -1179,6 +1194,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Mount & Blade | *Character*: gold, experience, unspent attribute, skill and weapon points, the four attributes, the weapon proficiencies and the 24 skills of your character, and the same for the companions in your party. *Troops* and *Prisoners*: the count and wounded of each stack |
 | Mount & Blade: Warband | *Character*: gold, experience, unspent attribute, skill and weapon points, the four attributes, the seven weapon proficiencies and the 24 skills of your character, and the same for the heroes in your party (companions named for the Native module). *Troops* and *Prisoners*: the count and wounded of each stack in your party. *Inventory*: how many of each item you carry, by name for the Native module (new items are plain and go into free slots you can see). From `sg0<n>.sav`. |
 | Mount & Blade: With Fire & Sword | *Character*: gold, experience, unspent attribute, skill and weapon points, the four attributes, the six weapon proficiencies and the 24 skills of your character, and the same for the heroes in your party. *Troops* and *Prisoners*: the count and wounded of each stack in your party. *Inventory*: how many of each item you carry, by name (new items are plain and go into free slots you can see). From `sg0<n>.sav`. |
+| Mouse: P.I. For Hire | *Jack Pepper*: health, armor, cash, prize tokens, schematics, weapon upgrades, ammo and items |
 | Mr. Prepper | *Bunker*: the day, the workbench level, and the count of every item in the backpack and the boxes by name, money included. |
 | Murder by Numbers | *Case*: the score of the case. |
 | Murder on the Orient Express | *Story*: the state of the story under the names the game itself uses |
@@ -1330,7 +1346,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>P</strong> (81)</summary>
+<summary><strong>P</strong> (82)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1339,6 +1355,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Painkiller: Overdose | *Belial*: gold for the tarot cards, with weapons and cards shown |
 | Palworld | *World*: each player's level, experience and stat points, and each Pal's level, experience, rank, talents (IVs), souls and up to four passive skills picked by name from a list you can filter (`Level.sav`). Gold, materials, food, ammo and other stacks in every inventory and storage of the world, by name and up to the game's stack size, with a Max crafting materials button. A value the save leaves out because it is at its default, such as a Pal at level 1 or a stat at 0, is added when you change it, and a new level moves the experience to match. A character's moves, equipment and health are kept as they are and left out of the full list of values. A world too big for the free memory on your computer says so and changes nothing. *Player* (`Players\*.sav`): technology points, ancient technology points, Lifmunk effigies and the record counters. |
 | Panzer General (1994) | *Units*: the strength of every unit on both sides |
+| Papa's restaurant games | *Restaurant*: tips, tickets, points, rank and day in Papa's Bakeria, Cupcakeria, Donuteria, Hot Doggeria, Pancakeria, Taco Mia! and Wingeria, from the `.papa` save file the game exports. |
 | Paper Sorcerer | *Party*: money and the level and class level of each active character. |
 | Pariah | *Player*: health, weapon energy cores, ammo and the last unlocked chapter, from `SP_LEVEL` and `SP_GAME_PROFILE`. |
 | Paris 1313: The Mystery of Notre-Dame Cathedral | *Saves*: the chapter each saved game starts from, from `svg`. |
@@ -1437,7 +1454,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>R</strong> (96)</summary>
+<summary><strong>R</strong> (97)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1465,7 +1482,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Red Wings: American Aces | *Progress*: stars for the skill tree, skills, planes, and the stars and scores of every solo mission. |
 | Redeemer | *Upgrades*: tablets, manuscripts and the level of every weapon and style. |
 | Redfall | *Character*: experience, support, medkits, lockpicks and rewire kits, and the level and rarity of every weapon, remnant and relic. |
-| Redneck Rampage | *Leonard*: health, ammo, weapons and items, with the episode and level shown |
+| Redneck Rampage | *Leonard*: health, ammo, weapons and items, with the episode and level shown. Redneck Rampage Rides Again saves open too |
 | Reigns | *Reign*: the four powers of your kingdom and the year. |
 | Rekindled: Cozy Tavern Life | *Tavern*: gold, hearts and the shop level. |
 | Remember Me | *Nilin*: PMP and health, with the episode and what you have found shown. |
@@ -1489,6 +1506,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Retail Hell | *Shop*: money, bread, sausages, coffee and window damage of every day. |
 | Return to Castle Wolfenstein | *B.J. Blazkowicz*: health, armor, ammo and weapons, with the map and time played shown |
 | Return to Krondor | *Party*: each party member's level, experience, advancement points, health and spell points, and the items they carry. |
+| Return to Monkey Island | *Story*: the difficulty, with the part of the story and the time played shown. Every story flag, character, room and object opens by name in the *Tree* |
 | Return to Mysterious Island | *Story*: health, bonus points, and the state of puzzles and items under the names the game uses |
 | Returnal | *Cycle*: ether and weapon trait levels from `SaveProfile.sav`, and the obolites, keys, proficiency and weapon level of a suspended cycle from `SaveProfile.susres.sav`. |
 | Revenge of the Savage Planet | *Stash*: the stash resources (cash, carbon, silicon, aluminium), the bag's items and the completion percentage, from `PlayerSave_N.sav`. |
@@ -1541,7 +1559,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>S</strong> (223)</summary>
+<summary><strong>S</strong> (222)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1604,7 +1622,6 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Sid Meier's Civilization VII | *Civilizations*: every civilization's gold and influence, with its leader and who plays it. The turn, age, speed, map size and difficulty are shown. |
 | Sid Meier's Colonization | *Nation*: gold, tax rate, crosses and difficulty, the size of the king's army, boycotts, and the goods and buildings of every colony |
 | Sid Meier's Pirates! | *Captain*: gold, months at sea and difficulty, your rank with each nation, specialists, hull and sail damage, ship upgrades, and the cities with their nation, soldiers and wealth |
-| Sid Meier's Pirates! | *Pirate*: gold. |
 | SIGNALIS | *Elster*: health. *Supplies*: healing items and ammunition in the bag and in storage, and the rounds in every weapon. |
 | Silent Hill 2 (2024) | *Inventory*: health, health drinks, syringes, ammunition and what is loaded in each gun |
 | Silent Hill 4: The Room | *Saves*: Henry's and Eileen's health in every slot, and the ammo and supplies in the chest |
@@ -1825,7 +1842,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | The Callisto Protocol | *Inventory*: Callisto Credits and the ammunition in every inventory slot, up to a full stack. |
 | The Dark Occult | *House*: talismans, voodoo dolls, crow eyes and the flashlight battery. |
 | The Darkest Tales | *Hero*: level, experience, skill points, the five skill trees, and which weapons and skins are unlocked. |
-| The Darkness II | *Jackie*: the essence you can spend on talents. Bought talents and ammo are shown. |
+| The Darkness II | *Jackie*: the essence you can spend on talents and the relics you have found. Bought talents and ammo are shown. |
 | The Disappearing of Gensokyo | *Progress*: points, each character's level and experience, and Kogasa's upgrades. |
 | The Dungeon of Naheulbeuk: The Amulet of Chaos | *Party*: gold, the experience, stat points, skill points, health and astral energy of every hero, and the amounts in the backpack. |
 | The Elder Scrolls Adventures: Redguard | *Cyrus*: gold, potions and other supplies, and which items Cyrus carries. |
@@ -3105,7 +3122,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>Amiga</strong> (10)</summary>
+<summary><strong>Amiga</strong> (11)</summary>
 
 | Game | Screen |
 |---|---|
@@ -3118,6 +3135,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Pools of Darkness | *Character*: experience, Hit Points, abilities and money of a character. |
 | Secret of the Silver Blades | *Character*: experience, Hit Points, abilities and money of a character. |
 | Sid Meier's Civilization | *Civilization*: gold, government, advances, the rivals' gold, and the size, food, shields and buildings of your cities. |
+| Sid Meier's Pirates! (Amiga) | *Pirate*: gold. |
 | The Dark Queen of Krynn | *Character*: experience, Hit Points, abilities and money of a character. |
 
 </details>
