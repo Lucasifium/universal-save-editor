@@ -10850,7 +10850,7 @@ Gunslinger
 = Gunslinger
 
 Healer
-= Healer
+= Curandeiro
 
 Healing charge
 = Carga de cura
@@ -82007,3 +82007,18 @@ Horse {0}
 
 Officer {0}
 = Oficial {0}
+
+Clarity
+= Clareza
+
+Curing
+= Cura
+
+Restore
+= Restauração
+
+Missile launcher
+= Lança-mísseis
+
+Race track {0}
+= Pista {0}

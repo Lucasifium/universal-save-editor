@@ -10850,7 +10850,7 @@ Gunslinger
 = Gunslinger
 
 Healer
-= Healer
+= Целитель
 
 Healing charge
 = Заряд лечения
@@ -18434,7 +18434,7 @@ Encyclopedia
 = Энциклопедия
 
 Endurance
-= Выносливость
+= Стойкость
 
 Enemies
 = Враги
@@ -82004,3 +82004,18 @@ Horse {0}
 
 Officer {0}
 = Офицер {0}
+
+Clarity
+= Ясность
+
+Curing
+= Излечение
+
+Restore
+= Восстановление
+
+Missile launcher
+= Ракетная установка
+
+Race track {0}
+= Трасса {0}

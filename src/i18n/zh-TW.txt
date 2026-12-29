@@ -10850,7 +10850,7 @@ Gunslinger
 = Gunslinger
 
 Healer
-= Healer
+= 治療者
 
 Healing charge
 = 治療充能
@@ -18402,7 +18402,7 @@ Encyclopedia
 = 百科全書
 
 Endurance
-= 耐力
+= 體魄
 
 Enemies
 = 敵人
@@ -82005,3 +82005,18 @@ Horse {0}
 
 Officer {0}
 = 武將 {0}
+
+Clarity
+= 清明
+
+Curing
+= 治癒
+
+Restore
+= 恢復
+
+Missile launcher
+= 飛彈發射器
+
+Race track {0}
+= 賽道 {0}

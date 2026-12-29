@@ -10850,7 +10850,7 @@ Gunslinger
 = Gunslinger
 
 Healer
-= Healer
+= Uzdrowiciel
 
 Healing charge
 = Ładunek leczenia
@@ -18434,7 +18434,7 @@ Encyclopedia
 = Encyklopedia
 
 Endurance
-= Wytrzymałość
+= Kondycja
 
 Enemies
 = Wrogowie
@@ -82008,3 +82008,18 @@ Horse {0}
 
 Officer {0}
 = Oficer {0}
+
+Clarity
+= Jasność
+
+Curing
+= Leczenie
+
+Restore
+= Odnowienie
+
+Missile launcher
+= Wyrzutnia rakiet
+
+Race track {0}
+= Tor {0}

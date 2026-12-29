@@ -10850,7 +10850,7 @@ Gunslinger
 = Gunslinger
 
 Healer
-= Healer
+= 治療師
 
 Healing charge
 = 回復チャージ
@@ -82009,3 +82009,18 @@ Horse {0}
 
 Officer {0}
 = 武将{0}
+
+Clarity
+= 明晰
+
+Curing
+= 治癒
+
+Restore
+= 回復
+
+Missile launcher
+= ミサイルランチャー
+
+Race track {0}
+= コース{0}
