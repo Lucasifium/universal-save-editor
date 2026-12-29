@@ -1,0 +1,34 @@
+name = "Metal Gear Solid 2 (PlayStation 2)"
+tab = "Gear"
+accent = [90, 130, 110]
+kind = "Metal Gear Solid 2 (PlayStation 2) save"
+markers = []
+subtitle = '''Close the emulator first.'''
+
+[[lists]]
+title = "Snake"
+path = "/Snake"
+shape = "map"
+
+[[lists]]
+title = "Raiden"
+path = "/Raiden"
+shape = "map"
+
+[[sections]]
+title = "Statistics"
+rows = [
+    ["Continues", "/Statistics/Continues"],
+    ["Saves", "/Statistics/Saves"],
+    ["Shots fired", "/Statistics/Shots fired"],
+    ["Alerts", "/Statistics/Alerts"],
+    ["Kills", "/Statistics/Kills"],
+    ["Damage taken", "/Statistics/Damage taken"],
+    ["Play time", "/Statistics/Play time"],
+]
+
+[[tables]]
+title = "Equipment"
+path = "/Equipment"
+name = []
+cols = [["Snake", "/Snake"], ["Raiden", "/Raiden"]]

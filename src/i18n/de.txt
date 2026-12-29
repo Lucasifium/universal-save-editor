@@ -79213,3 +79213,435 @@ A GameCube save (.gci). You can change coins and lives.
 
 Game screen: coins and lives
 = Spielansicht: Münzen und Leben
+
+1-Ups
+= 1-Ups
+
+A Dreamcast save (.vms or .dci). You can change chapters unlocked.
+= Ein Dreamcast-Spielstand (.vms oder .dci). Änderbar sind: freigeschaltete Kapitel.
+
+A Game Boy Color save from an emulator or a cartridge. You can change gold and items.
+= Ein Game-Boy-Color-Spielstand aus einem Emulator oder von einem Modul. Änderbar sind: Gold und Gegenstände.
+
+A Game Boy Color save from an emulator or a cartridge. You can change gold, Martian Ammo and Life Atoms.
+= Ein Game-Boy-Color-Spielstand aus einem Emulator oder von einem Modul. Änderbar sind: Gold, Marsmunition und Lebensatome.
+
+A Game Boy Color save from an emulator or a cartridge. You can change health, weapons with their energy, and Sub Tanks.
+= Ein Game-Boy-Color-Spielstand aus einem Emulator oder von einem Modul. Änderbar sind: Gesundheit, Waffen mit ihrer Energie, Sub-Tanks.
+
+A Game Boy Color save from an emulator or a cartridge. You can change the energy of every weapon.
+= Ein Game-Boy-Color-Spielstand aus einem Emulator oder von einem Modul. Änderbar sind: die Energie jeder Waffe.
+
+A Game Boy save from an emulator or a cartridge. You can change energy, missiles, the beam and every item.
+= Ein Game-Boy-Spielstand aus einem Emulator oder von einem Modul. Änderbar sind: Energie, Raketen, der Strahl und alle Gegenstände.
+
+A Nintendo 64 save from an emulator or a cartridge. You can change the crystal shards of every stage.
+= Ein Nintendo-64-Spielstand aus einem Emulator oder von einem Modul. Änderbar sind: die Kristallsplitter jedes Levels.
+
+A PlayStation save (memory card, .mcs, .psx or .psv). You can change health, glyph power, abilities and glyphs.
+= Ein PlayStation-Spielstand (Memory Card, .mcs, .psx oder .psv). Änderbar sind: Gesundheit, Glyphenkraft, Fähigkeiten und Glyphen.
+
+A PlayStation save (memory card, .mcs, .psx or .psv). You can change max health and weapon energy of X and Zero, and tanks.
+= Ein PlayStation-Spielstand (Memory Card, .mcs, .psx oder .psv). Änderbar sind: maximale Gesundheit und Waffenenergie von X und Zero, Tanks.
+
+A PlayStation save (memory card, .mcs, .psx or .psv). You can change max health, weapon energy and Nightmare Souls of X and Zero.
+= Ein PlayStation-Spielstand (Memory Card, .mcs, .psx oder .psv). Änderbar sind: maximale Gesundheit, Waffenenergie und Nightmare Souls von X und Zero.
+
+A PlayStation save (memory card, .mcs, .psx or .psv). You can change the character, max health, armor and tanks.
+= Ein PlayStation-Spielstand (Memory Card, .mcs, .psx oder .psv). Änderbar sind: Figur, maximale Gesundheit, Rüstung und Tanks.
+
+A Switch save from an emulator or a dump (GAMEDATA.bin). You can change Bolts, 1-Ups, tanks and support items.
+= Ein Switch-Spielstand aus einem Emulator oder einem Dump (GAMEDATA.bin). Änderbar sind: Schrauben, 1-Ups, Tanks und Hilfsgegenstände.
+
+A Switch save from an emulator or a dump (data.bin). You can change the Energy Crystals in every save of Mega Man Zero, Zero 3 and Zero 4.
+= Ein Switch-Spielstand aus einem Emulator oder einem Dump (data.bin). Änderbar sind: die Energiekristalle in jedem Spielstand von Mega Man Zero, Zero 3 und Zero 4.
+
+A Switch save from an emulator or a dump (file). You can change reward points, costumes, colors and character treats.
+= Ein Switch-Spielstand aus einem Emulator oder einem Dump (file). Änderbar sind: Belohnungspunkte, Kostüme, Farben und Figuren-Süßigkeiten.
+
+A Switch save from an emulator or a dump (profile1.txt). You can change treasure, upgrades, mission grades, Boos, ghosts and gems.
+= Ein Switch-Spielstand aus einem Emulator oder einem Dump (profile1.txt). Änderbar sind: Schätze, Verbesserungen, Missionswertungen, Buu Huus, Geister und Edelsteine.
+
+A decrypted 3DS save (ML_001.sav or ML_002.sav). You can change coins, and the HP, BP and experience of Mario, Luigi and Paper Mario.
+= Ein entschlüsselter 3DS-Spielstand (ML_001.sav oder ML_002.sav). Änderbar sind: Münzen, HP, BP und Erfahrung von Mario, Luigi und Paper Mario.
+
+A decrypted 3DS save (profile1.sav). You can change treasure, upgrades, mission grades, Boos, ghosts and gems.
+= Ein entschlüsselter 3DS-Spielstand (profile1.sav). Änderbar sind: Schätze, Verbesserungen, Missionswertungen, Buu Huus, Geister und Edelsteine.
+
+A decrypted 3DS save (savedata.dat). You can change the amiibo statues.
+= Ein entschlüsselter 3DS-Spielstand (savedata.dat). Änderbar sind: die amiibo-Statuen.
+
+Beat Call
+= Beat Call
+
+Best
+= Bestwert
+
+Bomb Bee
+= Bomb Bee
+
+Bros.
+= Bros.
+
+Character Treats
+= Figuren-Süßigkeiten
+
+Completion (percent)
+= Fortschritt (Prozent)
+
+Constrict
+= Einschnüren
+
+Dark-Light level
+= Stufe des Düsterlichts
+
+Eddie Call
+= Eddie Call
+
+Endless Hunter
+= Endlos: Jagd
+
+Endless Polterpup
+= Endlos: Polterwelpe
+
+Endless Rush
+= Endlos: Eile
+
+Endless Surprise
+= Endlos: Überraschung
+
+Energy Tanks
+= Energietanks
+
+Energy tanks
+= Energietanks
+
+Fire Reaver
+= Feuer-Reaver
+
+Fire Wave
+= Fire Wave
+
+Force Projectile
+= Kraftgeschoss
+
+Game screen: Bolts, 1-Ups, tanks and support items
+= Spielansicht: Schrauben, 1-Ups, Tanks und Hilfsgegenstände
+
+Game screen: chapters unlocked
+= Spielansicht: freigeschaltete Kapitel
+
+Game screen: coins, and the HP, BP and experience of Mario, Luigi and Paper Mario
+= Spielansicht: Münzen, HP, BP und Erfahrung von Mario, Luigi und Paper Mario
+
+Game screen: energy, missiles, the beam and every item
+= Spielansicht: Energie, Raketen, der Strahl und alle Gegenstände
+
+Game screen: gold and items
+= Spielansicht: Gold und Gegenstände
+
+Game screen: gold, Martian Ammo and Life Atoms
+= Spielansicht: Gold, Marsmunition und Lebensatome
+
+Game screen: health, glyph power, abilities and glyphs
+= Spielansicht: Gesundheit, Glyphenkraft, Fähigkeiten und Glyphen
+
+Game screen: health, weapons with their energy, and Sub Tanks
+= Spielansicht: Gesundheit, Waffen mit ihrer Energie, Sub-Tanks
+
+Game screen: max health and weapon energy of X and Zero, and tanks
+= Spielansicht: maximale Gesundheit und Waffenenergie von X und Zero, Tanks
+
+Game screen: max health, weapon energy and Nightmare Souls of X and Zero
+= Spielansicht: maximale Gesundheit, Waffenenergie und Nightmare Souls von X und Zero
+
+Game screen: reward points, costumes, colors and character treats
+= Spielansicht: Belohnungspunkte, Kostüme, Farben und Figuren-Süßigkeiten
+
+Game screen: the Energy Crystals in every save of Mega Man Zero, Zero 3 and Zero 4
+= Spielansicht: die Energiekristalle in jedem Spielstand von Mega Man Zero, Zero 3 und Zero 4
+
+Game screen: the amiibo statues
+= Spielansicht: die amiibo-Statuen
+
+Game screen: the character, max health, armor and tanks
+= Spielansicht: Figur, maximale Gesundheit, Rüstung und Tanks
+
+Game screen: the crystal shards of every stage
+= Spielansicht: die Kristallsplitter jedes Levels
+
+Game screen: the energy of every weapon
+= Spielansicht: die Energie jeder Waffe
+
+Game screen: treasure, upgrades, mission grades, Boos, ghosts and gems
+= Spielansicht: Schätze, Verbesserungen, Missionswertungen, Buu Huus, Geister und Edelsteine
+
+Ghosts
+= Geister
+
+Glyph power
+= Glyphenkraft
+
+Glyphs
+= Glyphen
+
+Health pieces
+= Gesundheitsteile
+
+High Jump Boots
+= Hochsprungstiefel
+
+In the vault
+= Im Tresor
+
+Item counts
+= Anzahl der Gegenstände
+
+Marine Tornado
+= Marine Tornado
+
+Max glyph power
+= Maximale Glyphenkraft
+
+Max health (X)
+= Maximale Gesundheit (X)
+
+Max health (Zero)
+= Maximale Gesundheit (Zero)
+
+Max missiles
+= Maximale Raketen
+
+Max weapon energy (X)
+= Maximale Waffenenergie (X)
+
+Max weapon energy (Zero)
+= Maximale Waffenenergie (Zero)
+
+Mega Man Zero
+= Mega Man Zero
+
+Mega Man Zero 3
+= Mega Man Zero 3
+
+Mega Man Zero 4
+= Mega Man Zero 4
+
+Metroids left
+= Verbleibende Metroids
+
+Mystery Tanks
+= Mystery-Tanks
+
+Nightmare Souls (X)
+= Nightmare Souls (X)
+
+Nightmare Souls (Zero)
+= Nightmare Souls (Zero)
+
+Pass Through Barriers
+= Barrieren durchdringen
+
+Pierce Protector
+= Pierce Protector
+
+Poltergust level
+= Stufe des Schreckwegs
+
+Ray Claw
+= Ray Claw
+
+Raziel
+= Raziel
+
+ScareScraper
+= Wirrwarrturm
+
+Screw Attack
+= Screw Attack
+
+Shard 1
+= Splitter 1
+
+Shard 2
+= Splitter 2
+
+Shard 3
+= Splitter 3
+
+Slot 1: crystal shards
+= Speicherplatz 1: Kristallsplitter
+
+Slot 1: energy
+= Speicherplatz 1: Energie
+
+Slot 1: sub tanks
+= Speicherplatz 1: Sub-Tanks
+
+Slot 2: crystal shards
+= Speicherplatz 2: Kristallsplitter
+
+Slot 2: energy
+= Speicherplatz 2: Energie
+
+Slot 2: sub tanks
+= Speicherplatz 2: Sub-Tanks
+
+Slot 3: crystal shards
+= Speicherplatz 3: Kristallsplitter
+
+Slot 3: energy
+= Speicherplatz 3: Energie
+
+Slot 3: sub tanks
+= Speicherplatz 3: Sub-Tanks
+
+Slot 4: energy
+= Speicherplatz 4: Energie
+
+Slot 4: sub tanks
+= Speicherplatz 4: Sub-Tanks
+
+Sonic Slicer
+= Sonic Slicer
+
+Soul Reaver
+= Soul Reaver
+
+Space Jump
+= Space Jump
+
+Spider Ball
+= Spinnenkugel
+
+Spring Ball
+= Sprungkugel
+
+Statue 1
+= Statue 1
+
+Statue 2
+= Statue 2
+
+Statue 3
+= Statue 3
+
+Statue 4
+= Statue 4
+
+Statue 5
+= Statue 5
+
+Strike Chain
+= Strike Chain
+
+Sunlight
+= Sonnenlicht
+
+Super Guard
+= Super Guard
+
+Super Poltergust
+= Super-Schreckweg
+
+Surprise mode
+= Überraschungsmodus
+
+Tornado Fang
+= Tornado Fang
+
+Tower ghosts
+= Turmgeister
+
+Tri-Thunder
+= Tri-Thunder
+
+Varia Suit
+= Varia-Anzug
+
+Wall Crawling
+= Wandklettern
+
+Weapon Tanks
+= Waffentanks
+
+Zero
+= Zero
+
+Zero energy
+= Energie von Zero
+
+amiibo statues
+= amiibo-Statuen
+
+Snake
+= Snake
+
+Raiden
+= Raiden
+
+Alerts
+= Alarme
+
+Serious injuries
+= Schwere Verletzungen
+
+Meals eaten
+= Gegessene Mahlzeiten
+
+Life medicine used
+= Benutzte Lebensmedizin
+
+Bonus songs
+= Bonuslieder
+
+Catch Cards
+= Fangkarten
+
+Album
+= Kartenalbum
+
+Treasure maps
+= Schatzkarten
+
+Arcade tokens
+= Spielhallenmarken
+
+Longest jump combo
+= Längste Sprungkombo
+
+Longest stylish combo
+= Längste Stilkombo
+
+Race certificates
+= Rennzertifikate
+
+inventory.rage in the folder of a save. Close the game first.
+= inventory.rage im Ordner eines Spielstands. Schließe zuerst das Spiel.
+
+savegame_00<number>.dat. Close the game first.
+= savegame_00<number>.dat. Schließe zuerst das Spiel.
+
+Game screen: the bonus songs you own, with the cash of every band shown
+= Spielansicht: die Bonuslieder, die du besitzt; das Bargeld jeder Band wird angezeigt
+
+Game screen: ammunition, items and equipment of Snake and Raiden, up to what each can carry, and the statistics
+= Spielansicht: Munition, Gegenstände und Ausrüstung von Snake und Raiden, bis zu dem, was jeder tragen kann, und die Statistiken
+
+Game screen: ammunition for every weapon you own, up to what Snake can carry, and the statistics
+= Spielansicht: Munition für jede Waffe, die du besitzt, bis zu dem, was Snake tragen kann, und die Statistiken
+
+Game screen: level, attack, HP, score and coins, arcade tokens, carried and stored items, Catch Cards, recipes and treasure maps
+= Spielansicht: Level, Angriff, KP, Punkte und Münzen, Spielhallenmarken, getragene und eingelagerte Gegenstände, Fangkarten, Rezepte und Schatzkarten
+
+R8PE\\data\\wiimario00 to wiimario03 (R8PP and R8PJ for the European and Japanese disc)
+= R8PE\\data\\wiimario00 bis wiimario03 (R8PP und R8PJ bei der europäischen und japanischen Disc)
+
+Game screen: dollars and the ammunition for every weapon, with ingredients and race certificates shown
+= Spielansicht: Dollar und die Munition für jede Waffe; Zutaten und Rennzertifikate werden angezeigt
+
+inventory.rage in the folder of a save (GAMES-AUTOSAVE, GAMES-RAGE_<number>)
+= inventory.rage im Ordner eines Spielstands (GAMES-AUTOSAVE, GAMES-RAGE_<number>)
+
+Game screen: the artifacts you have found, with money and upgrade levels shown
+= Spielansicht: die gefundenen Artefakte; Geld und Upgrade-Stufen werden angezeigt
