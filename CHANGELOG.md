@@ -52,6 +52,10 @@
 - New game: Time Stalkers for the Dreamcast (gold).
 - New game: Viewtiful Joe 2 for the PlayStation 2 (health and VFX gauge, V-Boomerangs and bombs).
 - New game: Champions of Norrath for the PlayStation 2 (gold, attribute points, strength, intelligence, dexterity and stamina, health and mana).
+- New game: Beat Down: Fists of Vengeance for the PlayStation 2 (money, level and experience, items).
+- New game: Gungrave for the PlayStation 2 (options and extras).
+- New game: Tomb Raider: The Angel of Darkness for the PlayStation 2 (money).
+- New game: Half-Life for the PlayStation 2 (health and armor, flashlight, ammo).
 - New screen: Star Fox 64 for the Nintendo 64 (planets, medals and sound options).
 - New screen: Disney Epic Mickey for the Wii (e-tickets, health, paint, thinner and sketches).
 - New console game: Hyrule Warriors (rupees, characters, materials and adventure map items).

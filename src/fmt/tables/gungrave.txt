@@ -1,0 +1,20 @@
+!kind|Gungrave save
+!size|105
+!is|6|0000010000000000
+!is|24|200040008000080010000400
+!le|e|u8|1|1|4
+!le|12|u8|1
+!le|13|u8|2
+!negsum|u8|u8|0|104|104
+@on|0=No|1=Yes
+@slow|0=No|1=Yes|2=Automatic
+Options>Endless Demolition Shots|e|u8|@on
+Options>Rapid fire|10|u8|@on
+Options>Low camera|11|u8|@on
+Options>Blood|12|u8|@on
+Options>Slow motion|13|u8|@slow
+Extras>Slow motion option|14|u16|@on
+Extras>Movies|16|u16|@on
+Extras>Characters|18|u16|0..8
+Extras>Demolition Shot option|1a|u16|@on
+Extras>Stage select|1c|u16|@on
