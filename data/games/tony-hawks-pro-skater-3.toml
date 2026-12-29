@@ -1,0 +1,16 @@
+name = "Tony Hawk's Pro Skater 3"
+tab = "Skaters"
+accent = [60, 110, 200]
+kind = "Tony Hawk's Pro Skater 3 save"
+markers = []
+subtitle = "The PlayStation 2 save with the options and the pros. Hidden skaters are listed too."
+
+[[tables]]
+title = "Stats"
+path = "/Skaters"
+cols = [["Air", "/Air"], ["Hang time", "/Hang time"], ["Ollie", "/Ollie"], ["Speed", "/Speed"], ["Spin", "/Spin"], ["Switch", "/Switch"], ["Points to spend", "/Points to spend"]]
+
+[[tables]]
+title = "Balance"
+path = "/Skaters"
+cols = [["Rail balance", "/Rail balance"], ["Lip balance", "/Lip balance"], ["Manual balance", "/Manual balance"]]
