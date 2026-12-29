@@ -77490,6 +77490,234 @@ Game screen: Ryo and medals
 Game screen: JC Denton's credits, skill points and bioelectric energy
 = ゲーム画面：JC Dentonのクレジット、スキルポイント、生体電気エネルギー
 
+Boulders cleared
+= 取り除いた岩
+
+Factor Points
+= ファクターポイント
+
+Has a bomb
+= 爆弾を持っている
+
+Item number
+= アイテム番号
+
+Little sisters
+= 妹たち
+
+Madness (100 = 1%)
+= 狂気（100＝1％）
+
+Paragon level
+= パラゴンレベル
+
+Red Balloons
+= 赤いバルーン
+
+World 1 east
+= ワールド1 東
+
+World 1 south
+= ワールド1 南
+
+account.dat from a save copied off the console. Normal, Hardcore and seasonal heroes share their currencies in groups of their own. Close the emulator first.
+= 本体からコピーしたセーブの account.dat。通常、ハードコア、シーズンのヒーローは、それぞれのグループで通貨を共有します。先にエミュレーターを終了してください。
+
+Group 1
+= グループ1
+
+Group 2
+= グループ2
+
+Group 3
+= グループ3
+
+Group 4
+= グループ4
+
+Key 1
+= キー1
+
+Key 2
+= キー2
+
+Key 3
+= キー3
+
+0000.bin and the other numbered saves
+= 0000.bin と、ほかの番号付きセーブ
+
+1-10
+= 1-10
+
+1-2
+= 1-2
+
+1-3
+= 1-3
+
+1-4
+= 1-4
+
+1-5
+= 1-5
+
+1-6
+= 1-6
+
+1-7
+= 1-7
+
+1-8
+= 1-8
+
+1-9
+= 1-9
+
+2-1
+= 2-1
+
+2-2
+= 2-2
+
+2-3
+= 2-3
+
+2-4
+= 2-4
+
+2-5
+= 2-5
+
+2-6
+= 2-6
+
+2-7
+= 2-7
+
+2-8
+= 2-8
+
+3-1
+= 3-1
+
+3-2
+= 3-2
+
+3-3
+= 3-3
+
+3-4
+= 3-4
+
+3-5
+= 3-5
+
+3-6
+= 3-6
+
+3-7
+= 3-7
+
+3-8
+= 3-8
+
+4-1
+= 4-1
+
+4-2
+= 4-2
+
+4-3
+= 4-3
+
+4-4
+= 4-4
+
+4-5
+= 4-5
+
+4-6
+= 4-6
+
+4-7
+= 4-7
+
+4-8
+= 4-8
+
+A decrypted PS4 save, or shadPS4\\user\\savedata\\1\\<CUSA id>
+= 復号済みのPS4セーブ、または shadPS4\\user\\savedata\\1\\<CUSA ID>
+
+Charlotta
+= Charlotta
+
+Faria
+= Faria
+
+Game screen: bananas, Banana Coins and red balloons
+= ゲーム画面：バナナ、バナナコイン、赤いバルーン
+
+Game screen: cash and nitro of each player, the experience of every car, the cars you own and the keys found on each track
+= ゲーム画面：各プレイヤーの所持金とニトロ、全車の経験値、所有している車、各コースで見つけたキー
+
+Game screen: coins, and how many of each thing the backpack and storage hold
+= ゲーム画面：コインと、バックパックと倉庫にある各アイテムの個数
+
+Game screen: each character's level, experience, current HP and SP, the eight stats and mana
+= ゲーム画面：各キャラクターのレベル、経験値、現在のHPとSP、8つの能力値、マナ
+
+Game screen: essence, the level, experience and stats of all four fighters, materials and food
+= ゲーム画面：エッセンス、4人の戦士のレベル・経験値・能力値、素材、料理
+
+Game screen: gilt, health and wrath potions, and the points in every skill Death has learned, for every slot
+= ゲーム画面：金、体力と怒りのポーション、デスが覚えた各スキルのポイント（全スロット）
+
+Game screen: gold, Blood Shards, crafting materials and Greater Rift Keystones, apart for normal, Hardcore and seasonal heroes
+= ゲーム画面：ゴールド、ブラッド・シャード、クラフト素材、グレーターリフトの鍵（通常、ハードコア、シーズンのヒーロー別）
+
+Game screen: gold, madness, every character's experience and Factor Points, the bonds, and the growth, fullness and madness of the little sisters
+= ゲーム画面：ゴールド、狂気、各キャラクターの経験値とファクターポイント、絆、妹たちの成長・満腹度・狂気
+
+Game screen: gold, the bank, casino tokens, mini medals, and the level, experience and stats of all six characters
+= ゲーム画面：ゴールド、銀行、カジノコイン、小さなメダル、6人全員のレベル・経験値・能力値
+
+Game screen: money, stamina, the date, the things in the bag, and the affection and stress of your animals
+= ゲーム画面：所持金、スタミナ、日付、バッグの中身、動物の愛情度とストレス
+
+Game screen: the builder's HP, attack and defence, and how many of each thing the bag and the chest hold
+= ゲーム画面：ビルダーのHP・攻撃力・守備力と、ふくろと収納箱にある各アイテムの個数
+
+Game screen: the open levels, the level you are on, the boulders cleared and the play time of every slot
+= ゲーム画面：全スロットの開放済みレベル、現在のレベル、取り除いた岩、プレイ時間
+
+Game screen: yen, party memory, the ABI, CAM and personality of the party's Digimon, and the items you own
+= ゲーム画面：円、パーティメモリ、手持ちデジモンのABI・CAM・性格、所持アイテム
+
+Karikaro
+= Karikaro
+
+Laponette
+= Laponette
+
+Minessa
+= Minessa
+
+Slot 1: Skills
+= スロット 1: スキル
+
+Slot 2: Skills
+= スロット 2: スキル
+
+Slot 3: Skills
+= スロット 3: スキル
+
+Slot 4: Skills
+= スロット 4: スキル
+
+save.001 and up
+= save.001 以降
+
 A PlayStation 2 roster, franchise or own team.
 = PlayStation 2 のロスター、フランチャイズ、または自作チームです。
 

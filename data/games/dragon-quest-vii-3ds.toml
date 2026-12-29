@@ -1,0 +1,28 @@
+name = "Dragon Quest VII (3DS)"
+tab = "Characters"
+accent = [200, 150, 60]
+kind = "Dragon Quest VII (3DS) save"
+markers = ["/Money/Gold coins"]
+subtitle = '''Close the emulator first.'''
+
+[[sections]]
+title = "Money"
+rows = [
+    ["Gold coins", "/Money/Gold coins"],
+    ["Gold in the bank", "/Money/Gold in the bank"],
+    ["Casino tokens", "/Money/Casino tokens"],
+    ["Mini medals", "/Money/Mini medals"],
+    ["Mini medals handed in", "/Money/Mini medals handed in"],
+]
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+cols = [["Level", "/Level"], ["Experience", "/Experience"], ["HP", "/HP"], ["Max HP", "/Max HP"], ["MP", "/MP"], ["Max MP", "/Max MP"], ["Strength", "/Strength"], ["Resilience", "/Resilience"], ["Agility", "/Agility"], ["Wisdom", "/Wisdom"], ["Style", "/Style"]]
+
+[[sections]]
+title = "Records"
+rows = [
+    ["Battles", "/Records/Battles"],
+    ["Battles won", "/Records/Battles won"],
+]
