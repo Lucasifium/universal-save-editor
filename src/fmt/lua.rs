@@ -995,16 +995,16 @@ mod tests {
 
     #[test]
     fn a_list_that_grows_keeps_packed_functions() {
-        let t = "return {items={{data={act=loadstring(\"x\")},prefab=\"axe\"},{prefab=\"log\"}},prefab=\"wilson\"}";
+        let t = "return {pilots={{data={act=loadstring(\"x\")},prefab=\"axe\"},{prefab=\"log\"}},stat_tracker={}}";
         let mut doc = parse(t).unwrap();
-        let mut items = doc.view["items"].clone();
+        let mut items = doc.view["pilots"].clone();
         items["3"] = serde_json::json!({ "prefab": "rope" });
-        doc.set("/items", items).unwrap();
+        doc.set("/pilots", items).unwrap();
         let out = String::from_utf8(doc.to_bytes().unwrap()).unwrap();
         assert!(out.contains("{data={act=loadstring(\"x\")},prefab=\"axe\"}, {prefab=\"log\"}, {[\"prefab\"]=\"rope\",}"), "{out}");
-        let axe = doc.view["items"]["1"].clone();
-        doc.set("/items", serde_json::json!({ "1": axe })).unwrap();
-        assert!(String::from_utf8(doc.to_bytes().unwrap()).unwrap().contains("items={{data={act=loadstring(\"x\")},prefab=\"axe\"}, }"));
+        let axe = doc.view["pilots"]["1"].clone();
+        doc.set("/pilots", serde_json::json!({ "1": axe })).unwrap();
+        assert!(String::from_utf8(doc.to_bytes().unwrap()).unwrap().contains("pilots={{data={act=loadstring(\"x\")},prefab=\"axe\"}, }"));
     }
 
     #[test]
