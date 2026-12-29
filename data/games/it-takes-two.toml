@@ -1,0 +1,68 @@
+name = "It Takes Two"
+tab = "Progress"
+accent = [230, 120, 60]
+markers = ["/EULA_Accepted", "/FurthestUnlockedChapter", "/MinigameCounter.Baseball_CodyHighScore"]
+subtitle = '''SaveData.Nuts from %LOCALAPPDATA%\ItTakesTwo. Minigame high scores and wins. The chapter you have reached stays in the Tree. Close the game first.'''
+
+[[sections]]
+title = "Baseball"
+rows = [
+    ["Cody's best score", "/MinigameCounter.Baseball_CodyHighScore"],
+    ["May's best score", "/MinigameCounter.Baseball_MayHighScore"],
+    ["Cody wins", "/MinigameCounter.Baseball_CodyWinsData"],
+    ["May wins", "/MinigameCounter.Baseball_MayWinsData"],
+]
+
+[[sections]]
+title = "Tug of War"
+rows = [
+    ["Cody's best score", "/MinigameCounter.Tug of War_CodyHighScore"],
+    ["May's best score", "/MinigameCounter.Tug of War_MayHighScore"],
+    ["Cody wins", "/MinigameCounter.Tug of War_CodyWinsData"],
+    ["May wins", "/MinigameCounter.Tug of War_MayWinsData"],
+]
+
+[[sections]]
+title = "Plunger"
+rows = [
+    ["Cody's best score", "/MinigameCounter.Plunger_CodyHighScore"],
+    ["May's best score", "/MinigameCounter.Plunger_MayHighScore"],
+    ["Cody wins", "/MinigameCounter.Plunger_CodyWinsData"],
+    ["May wins", "/MinigameCounter.Plunger_MayWinsData"],
+]
+
+[[sections]]
+title = "Whack-A-Cody"
+rows = [
+    ["Cody's best score", "/MinigameCounter.Whack-A-Cody_CodyHighScore"],
+    ["May's best score", "/MinigameCounter.Whack-A-Cody_MayHighScore"],
+    ["Cody wins", "/MinigameCounter.Whack-A-Cody_CodyWinsData"],
+    ["May wins", "/MinigameCounter.Whack-A-Cody_MayWinsData"],
+]
+
+[[sections]]
+title = "Tank Brothers"
+rows = [
+    ["Cody's best score", "/MinigameCounter.Tank Brothers_CodyHighScore"],
+    ["May's best score", "/MinigameCounter.Tank Brothers_MayHighScore"],
+    ["Cody wins", "/MinigameCounter.Tank Brothers_CodyWinsData"],
+    ["May wins", "/MinigameCounter.Tank Brothers_MayWinsData"],
+]
+
+[[sections]]
+title = "Birdstar"
+rows = [
+    ["Cody's best score", "/MinigameCounter.Birdstar_CodyHighScore"],
+    ["May's best score", "/MinigameCounter.Birdstar_MayHighScore"],
+    ["Cody wins", "/MinigameCounter.Birdstar_CodyWinsData"],
+    ["May wins", "/MinigameCounter.Birdstar_MayWinsData"],
+]
+
+[[sections]]
+title = "Bomb Run"
+rows = [
+    ["Cody's best score", "/MinigameCounter.Bomb Run_CodyHighScore"],
+    ["May's best score", "/MinigameCounter.Bomb Run_MayHighScore"],
+    ["Cody wins", "/MinigameCounter.Bomb Run_CodyWinsData"],
+    ["May wins", "/MinigameCounter.Bomb Run_MayWinsData"],
+]

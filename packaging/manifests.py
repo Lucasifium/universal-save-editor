@@ -15,8 +15,8 @@ import datetime, json, os, re, sys, urllib.request
 REPO = "https://github.com/Lucasifium/universal-save-editor"
 SITE = "https://universalsaveeditor.com/"
 ID = "Lucasifium.UniversalSaveEditor"
-SHORT = "Free, offline save editor and save manager for PC games, with backups and restore."
-LONG = ("Universal Save Editor opens and edits save files from hundreds of PC games, with a dedicated "
+SHORT = "Free, offline save editor and save manager for PC and console games, with backups and restore."
+LONG = ("Universal Save Editor opens and edits save files from more than 1,500 PC games and 200 console games, with a dedicated "
         "screen for the most popular ones and a values/hex editor for the rest. It keeps a backup "
         "before every save and works fully offline.")
 TAGS = ["save-editor", "savegame", "games", "hex-editor", "backup", "offline"]

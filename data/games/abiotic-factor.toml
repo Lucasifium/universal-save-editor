@@ -1,0 +1,43 @@
+name = "Abiotic Factor"
+tab = "Scientist"
+accent = [90, 170, 90]
+kind = "Unreal Engine save (Abiotic_CharacterSave_C)"
+markers = ["/CharacterSaveData/CurrentMoney", "/CharacterSaveData/SurvivalStats/Continence"]
+subtitle = '''Player_<Steam id>.sav from the PlayerData folder of a world in %LOCALAPPDATA%\AbioticFactor\Saved\SaveGames. Money, needs, health, skills and item stacks. Close the game first.'''
+tiles = [
+    ["Money", "/CharacterSaveData/CurrentMoney"],
+]
+
+[[sections]]
+title = "Needs"
+rows = [
+    ["Hunger", "/CharacterSaveData/SurvivalStats/Hunger"],
+    ["Thirst", "/CharacterSaveData/SurvivalStats/Thirst"],
+    ["Sanity", "/CharacterSaveData/SurvivalStats/Sanity"],
+    ["Fatigue", "/CharacterSaveData/SurvivalStats/Fatigue"],
+    ["Continence", "/CharacterSaveData/SurvivalStats/Continence"],
+    ["Radiation", "/CharacterSaveData/SurvivalStats/Radiation"],
+]
+
+[[sections]]
+title = "Health"
+rows = [
+    ["Head", "/CharacterSaveData/CharacterHealth/Head"],
+    ["Torso", "/CharacterSaveData/CharacterHealth/Torso"],
+    ["Left arm", "/CharacterSaveData/CharacterHealth/LeftArm"],
+    ["Right arm", "/CharacterSaveData/CharacterHealth/RightArm"],
+    ["Left leg", "/CharacterSaveData/CharacterHealth/LeftLeg"],
+    ["Right leg", "/CharacterSaveData/CharacterHealth/RightLeg"],
+]
+
+[[tables]]
+title = "Skills"
+path = "/CharacterSaveData/Skills"
+name = ["/Skill/RowName"]
+cols = [["Experience", "/CurrentXP"]]
+
+[[tables]]
+title = "Inventory"
+path = "/CharacterSaveData/Inventory"
+name = ["/ItemDataTable/RowName"]
+cols = [["Count", "/ChangeableData/CurrentStack"]]

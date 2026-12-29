@@ -1,0 +1,44 @@
+name = "Crab Champions"
+tab = "Crab"
+accent = [240, 110, 60]
+kind = "Unreal Engine save (CrabSG)"
+markers = ["/Keys", "/AccountLevel", "/RankedWeapons"]
+subtitle = '''SaveSlot.sav from %LOCALAPPDATA%\CrabChampions\Saved\SaveGames. Keys, account level and the wins and attempts of each difficulty. Close the game first.'''
+tiles = [
+    ["Keys", "/Keys"],
+]
+
+[[sections]]
+title = "Account"
+rows = [
+    ["Keys", "/Keys"],
+    ["Account level", "/AccountLevel"],
+    ["Experience to next level", "/XPToNextLevelUp"],
+]
+
+[[sections]]
+title = "Silver"
+rows = [
+    ["Attempts", "/SilverAttempts"],
+    ["Wins", "/SilverWins"],
+    ["Win streak", "/SilverWinStreak"],
+    ["Highest island", "/SilverHighestIslandReached"],
+]
+
+[[sections]]
+title = "Diamond"
+rows = [
+    ["Attempts", "/DiamondAttempts"],
+    ["Wins", "/DiamondWins"],
+    ["Win streak", "/DiamondWinStreak"],
+    ["Highest island", "/DiamondHighestIslandReached"],
+]
+
+[[sections]]
+title = "Prismatic"
+rows = [
+    ["Attempts", "/PrismaticAttempts"],
+    ["Wins", "/PrismaticWins"],
+    ["Win streak", "/PrismaticWinStreak"],
+    ["Highest island", "/PrismaticHighestIslandReached"],
+]
