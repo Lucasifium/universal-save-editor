@@ -16,6 +16,20 @@
 - New game: WWF No Mercy for the Nintendo 64 (the names of created wrestlers on a Controller Pak).
 - New game: Yu-Gi-Oh! Forbidden Memories for the PlayStation (starchips, the deck, the cards in the chest, and Free Duel records).
 - New game: Super Mario 64 DS for the Nintendo DS (characters, the stars and coin record of every course, and cannons).
+- New game: Vangers (beebs, luck and dominance).
+- New game: The Grinch 2: Saving Christmas (coins given to Cindy, and stars).
+- New game: Grom (health, weapon skills and items).
+- New game: Unpacking (stickers).
+- New game: Metal Gear Solid 3: Snake Eater in the Master Collection (ammunition and statistics).
+- New game: S.T.A.L.K.E.R.: Lost Alpha (money, supplies, ammo, and the condition of weapons and suits).
+- New game: Blake Stone: Aliens of Gold (lives, health, ammo and weapons).
+- New game: Castles II: Siege and Conquest (food, timber, iron, gold, relations and difficulty).
+- New game: MechCommander (resource points, pilot skills, and the armor of 'Mechs and vehicles).
+- New game: Raptor: Call of the Shadows (money, mega bombs, shields and ship energy).
+- New game: Sid Meier's Civilization (1991) (gold, government, advances, and the food, shields and buildings of your cities).
+- New game: Star Control II (the fuel and crew of your flagship).
+- New game: Shining Force Neo (PlayStation 2) (coins and energy).
+- Shin Megami Tensei: Lucifer's Call also opens saves of the Japanese Nocturne Maniax.
 - New game: Digital Devil Saga for the PlayStation 2 (Macca, the party's HP, MP and stats, items, and ammo).
 - New game: Digital Devil Saga 2 for the PlayStation 2 (Macca, the party's HP, MP and stats, items, and ammo).
 - New game: Devil Summoner: Raidou Kuzunoha vs. the Soulless Army for the PlayStation 2 (Raidou's HP and MAG, and the HP and MP of his demons).
@@ -107,6 +121,7 @@
 - New game: 1080° Snowboarding (N64, emulator saves) (match race progress, courses, tricks, and the best times, scores and contest results).
 - New game: Blast Corps (N64, emulator saves) (money, the medal of every level, vehicles and rescued scientists).
 - New game: Ogre Battle 64 (N64, emulator saves) (Goth, spare equipment, and every character's level, experience, HP, stats, alignment and element).
+- New game: DreadOut 2 (the ghosts you have met, the chapter and the key items you hold).
 - New game: Devil Kings for the PlayStation 2 (levels, experience and weapons of the characters, items and unlocks; Sengoku Basara saves too).
 - New game: Genji: Dawn of the Samurai for the PlayStation 2 (money, essence, experience and item counts).
 - New game: Global Defence Force for the PlayStation 2 (armor, cleared missions and weapons; Chikyuu Boueigun 2 saves too).
@@ -488,6 +503,19 @@
 - New game: Dungeons 2 (the gold on each tile of the dungeon).
 - New game: Aragami (the results of every level, skills, scrolls and statistics).
 - New console game: FAST Racing NEO on Wii U (vehicles, leagues and the jukebox).
+- New console game: Omikron: The Nomad Soul on the Dreamcast (seteks, magic rings and attributes of every save).
+- New console game: Ready 2 Rumble Boxing on the Dreamcast (every boxer's strength, stamina, dexterity and experience).
+- New console game: One Piece: Pirate Warriors 4 on the Switch (Beli and coins).
+- New console game: Ni no Kuni: Wrath of the White Witch on the Switch (level, HP, MP and stats of the party).
+- New console game: Overcooked: Special Edition on the Switch (levels, best scores and stars).
+- New console game: Pokémon Quest on the Switch (Pokémon levels).
+- New console game: PictoQuest on the Switch (solved puzzles).
+- New console game: Rayman Legends: Definitive Edition on the Switch and Rayman Legends on the PS Vita (levels and Teensies).
+- New console game: Ratchet & Clank Collection on the PS Vita (bolts, weapons, gadgets, gold bolts; Going Commando and Up Your Arsenal saves open on their screens).
+- New console game: Pokémon Stadium and Pokémon Stadium 2 on the N64 (the Pokémon in the boxes: level, moves, EVs, IVs, friendship).
+- New console game: Rayman 2 Forever on the Game Boy Color (lives and level of each slot).
+- New console game: Pokémon Shuffle on the 3DS (coins, jewels, hearts, items, enhancements).
+- New console game: Picross 3D: Round 2 on the 3DS (puzzle states, points, errors and times).
 - New game: Hell Pie (horns, levels, challenges and teleporters to unlock).
 - New game: The Baby in Yellow (chapters and skins to unlock).
 - New game: SpaceChem (every assignment and its results).

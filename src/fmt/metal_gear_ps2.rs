@@ -1,5 +1,5 @@
 //! Metal Gear Solid 2: Sons of Liberty and Substance, and Metal Gear Solid 3: Snake Eater and
-//! Subsistence, on the PlayStation 2.
+//! Subsistence, on the PlayStation 2, and the PC release of the third game in the Master Collection.
 //!
 //! Both files are mixed byte by byte with a text key and the byte before. In the second game the
 //! values below that are hidden once more, under a stream that starts at a number in the file, and
@@ -19,6 +19,9 @@ use crate::tree::TreeDoc;
 
 pub const KIND_2: &str = "Metal Gear Solid 2 (PlayStation 2) save";
 pub const KIND_3: &str = "Metal Gear Solid 3 (PlayStation 2) save";
+pub const KIND_3_PC: &str = "Metal Gear Solid 3 (Master Collection) save";
+/// How long a save of the third game is in the Master Collection.
+const PC: usize = 19_068;
 const KEY_2: &[u8] = b"2MetalOfSolidSonsLibertyGear";
 const KEY_3: &[u8] = b"3MetalSolidSnakeEaterGear";
 
@@ -169,7 +172,7 @@ const STAGE: usize = 0x14;
 const STAGE_REST: usize = 0x20;
 
 fn third(d: &[u8]) -> Option<Vec<u8>> {
-    if !matches!(d.len(), 18_756 | 18_812) {
+    if !matches!(d.len(), 18_756 | 18_812 | PC) {
         return None;
     }
     let v = unmix(d, KEY_3);
@@ -203,6 +206,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut b = Builder::new(&values);
     b.inside(d, put_third);
     snake_eater(&mut b, &values);
+    if d.len() == PC {
+        return Ok(b.finish(KIND_3_PC, Checksum::None).with_note(crate::i18n::tx("Close the game first.")));
+    }
     Ok(b.finish(KIND_3, Checksum::None).with_note(crate::i18n::tx("Close the emulator first.")))
 }
 
@@ -264,9 +270,13 @@ fn most_3(v: &[u8], i: usize) -> u16 {
     le16(v, 0x15C + 2 * i) & 0xFFF
 }
 
+/// Subsistence has the bag after a second set of values.
+fn bag(len: usize) -> usize {
+    if len == 18_812 { 0x3E6 } else { 0x56 }
+}
+
 fn snake_eater(b: &mut Builder, v: &[u8]) {
-    // The longer file has the bag after a second set of values.
-    let bag = if v.len() == 18_756 { 0x56 } else { 0x3E6 };
+    let bag = bag(v.len());
     for (i, name) in WEAPONS_3.iter().enumerate().filter(|(_, n)| !n.is_empty()) {
         carried(b, v, &["Weapons", name], bag + 2 * i, most_3(v, i));
     }
@@ -306,7 +316,7 @@ mod tests {
         v[STAGE..STAGE + 7].copy_from_slice(b"r_sna01");
         for i in 0..WEAPONS_3.len() {
             put16(&mut v, 0x15C + 2 * i, 0x4000 + 60);
-            put16(&mut v, if len == 18_756 { 0x56 } else { 0x3E6 } + 2 * i, 7);
+            put16(&mut v, bag(len) + 2 * i, 7);
         }
         put16(&mut v, 0x38, 5);
         mix(&v, KEY_3)
@@ -323,6 +333,7 @@ mod tests {
             (sons(29_098), [("/Raiden/Ration", 3), ("/Statistics/Alerts", 3)]),
             (snake(18_756), [("/Weapons/Mk22", 41), ("/Statistics/Alerts", 0)]),
             (snake(18_812), [("/Weapons/Mousetrap", 16), ("/Statistics/Alerts", 1)]),
+            (snake(PC), [("/Weapons/Mk22", 60), ("/Statistics/Alerts", 0)]),
         ] {
             let mut doc = parse(&d).unwrap();
             assert_eq!(doc.to_bytes().unwrap(), d);

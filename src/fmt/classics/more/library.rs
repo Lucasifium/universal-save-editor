@@ -70,17 +70,20 @@ const RKSYS_SUM: usize = 0x2_7FFC;
 
 /// What sets one Ratchet & Clank save apart: how much there is of the game and of each planet,
 /// and a part only it has. A planet's part starts with its size and check, like the game's.
+/// On the PS Vita the planets take more room, checks can be left at 0, and the file is filled up
+/// behind the last planet or cut off inside it.
 struct Ratchet {
     planet: usize,
+    vita: usize,
     planets: usize,
     own: u32,
 }
 
 fn ratchet(key: &str) -> Option<Ratchet> {
     Some(match key {
-        "rc2" => Ratchet { planet: 0xCD0, planets: 28, own: 42 },
-        "rc3" => Ratchet { planet: 0xCC0, planets: 37, own: 7002 },
-        "rc4" => Ratchet { planet: 0x31C, planets: 0, own: 7008 },
+        "rc2" => Ratchet { planet: 0xCD0, vita: 0x84D0, planets: 28, own: 42 },
+        "rc3" => Ratchet { planet: 0xCC0, vita: 0x84C0, planets: 37, own: 7002 },
+        "rc4" => Ratchet { planet: 0x31C, vita: 0, planets: 0, own: 7008 },
         _ => return None,
     })
 }
@@ -106,7 +109,8 @@ fn ratchet_sections(d: &[u8]) -> Vec<std::ops::Range<usize>> {
         let size = le32_or_0(d, at) as usize;
         let room = if out.is_empty() { game } else { planet };
         if size == 0 || size.saturating_add(8) != room || room > d.len() - at {
-            return vec![];
+            // What fills up a file of the PS Vita, or its cut off last planet.
+            return if planet > 0x8000 && out.len() > 20 { out } else { vec![] };
         }
         out.push(at + 8..at + 8 + size);
         at += room;
@@ -129,14 +133,19 @@ fn ratchet_part(d: &[u8], section: &std::ops::Range<usize>, id: u32) -> Option<u
 
 fn is_ratchet(key: &str, d: &[u8]) -> bool {
     let Some(kind) = ratchet(key) else { return false };
-    if !(0x8000..0x4_0000).contains(&d.len()) || le32_or_0(d, 4) as usize != kind.planet || !has(d, 0x10, &[0, 0, 0, 0, 4, 0, 0, 0]) {
+    let vita = kind.vita > 0 && le32_or_0(d, 4) as usize == kind.vita;
+    let (sizes, planets) = if vita { (0xE_0000..0x20_0001, kind.planets - 1) } else { (0x8000..0x4_0000, kind.planets) };
+    if !sizes.contains(&d.len()) || (!vita && le32_or_0(d, 4) as usize != kind.planet) || !has(d, 0x10, &[0, 0, 0, 0, 4, 0, 0, 0]) {
         return false;
     }
     let sections = ratchet_sections(d);
-    let good = |s: &std::ops::Range<usize>| le32_or_0(d, s.start - 4) == ratchet_sum(&d[s.clone()]);
+    let good = |s: &std::ops::Range<usize>| {
+        let sum = le32_or_0(d, s.start - 4);
+        sum == ratchet_sum(&d[s.clone()]) || (vita && sum == 0)
+    };
     // A slot nobody plays in has no planet yet.
     let Some(game) = sections.first() else { return false };
-    sections.len() > kind.planets && le32_or_0(d, 0x18) != u32::MAX && good(game) && ratchet_part(d, game, 39).is_some() && ratchet_part(d, game, kind.own).is_some()
+    sections.len() > planets && le32_or_0(d, 0x18) != u32::MAX && good(game) && ratchet_part(d, game, 39).is_some() && ratchet_part(d, game, kind.own).is_some()
 }
 
 /// The part of a Ratchet & Clank save a group of rows counts from.
@@ -153,6 +162,14 @@ fn ratchet_base(group: &str, d: &[u8]) -> Option<usize> {
         _ => 7008,
     };
     ratchet_part(d, sections.get(usize::from(bolts))?, id)
+}
+
+/// Where a row of the table is in this save: the table goes by the room a planet takes on the PlayStation 2.
+pub fn planet_offset(key: &str, at: usize, d: &[u8]) -> usize {
+    match ratchet(key) {
+        Some(r) if r.vita > 0 && le32_or_0(d, 4) as usize == r.vita => at / r.planet * r.vita + at % r.planet,
+        _ => at,
+    }
 }
 
 /// How Deadlocked fills each weapon that is handed out.
@@ -296,6 +313,10 @@ pub fn change(d: &mut [u8], kind: &str, at: usize, value: &str) -> Option<Result
 
 fn ratchet_seal(d: &mut [u8]) {
     for s in ratchet_sections(d) {
+        if le32_or_0(d, 4) > 0x8000 && le32_or_0(d, s.start - 4) == 0 {
+            // The PS Vita leaves these out.
+            continue;
+        }
         let sum = ratchet_sum(&d[s.clone()]);
         put(d, s.start - 4, &sum.to_le_bytes());
     }
@@ -416,6 +437,12 @@ pub fn sample(key: &str) -> Vec<u8> {
 
 #[cfg(test)]
 fn ratchet_sample(key: &str) -> Vec<u8> {
+    let planet = ratchet(key).unwrap().planet;
+    ratchet_sample_of(key, planet)
+}
+
+#[cfg(test)]
+fn ratchet_sample_of(key: &str, planet: usize) -> Vec<u8> {
     let kind = ratchet(key).unwrap();
     let part = |id: u32, data: &[u8]| [&id.to_le_bytes(), &(data.len() as u32).to_le_bytes(), data].concat();
     let section = |parts: &[u8], room: usize| {
@@ -432,10 +459,10 @@ fn ratchet_sample(key: &str) -> Vec<u8> {
         "rc3" => [part(11, &[1; 156]), part(40, &[0; 624]), part(kind.own, &[0; 32])].concat(),
         _ => part(kind.own, &[0; 4784]),
     });
-    let mut d = [(room as u32).to_le_bytes(), (kind.planet as u32).to_le_bytes()].concat();
+    let mut d = [(room as u32).to_le_bytes(), (planet as u32).to_le_bytes()].concat();
     d.extend(section(&game, room));
     for _ in 0..kind.planets.max(1) {
-        d.extend(section(&part(3003, &[1, 0, 0, 0, 0, 0, 0, 0]), kind.planet));
+        d.extend(section(&part(3003, &[1, 0, 0, 0, 0, 0, 0, 0]), planet));
     }
     d
 }
@@ -455,6 +482,25 @@ mod tests {
         assert_eq!(doc.view.pointer("/Weapon levels/Magma Cannon/Value"), Some(&0.into()));
         doc.set("/Weapon levels/Magma Cannon/Value", 10.into()).unwrap();
         assert_eq!(doc.to_bytes().unwrap()[at..at + 4], [9, 0, 25, 0]);
+    }
+
+    #[test]
+    fn ratchet_and_clank_saves_of_the_vita_open() {
+        for (key, bolt) in [("rc2", "/Platinum Bolts/Maktar Nebula/Value"), ("rc3", "/Titanium Bolts/Tyhrranosis, 2/Value")] {
+            let mut d = ratchet_sample_of(key, ratchet(key).unwrap().vita);
+            let whole = d.len();
+            // Cut off in the last planet, as the second game's, or filled up.
+            if key == "rc2" { d.truncate(whole - 0x7000) } else { d.extend(vec![0xF; 0x5000]) }
+            let mut doc = parse(&d).unwrap();
+            assert_eq!(doc.to_bytes().unwrap(), d, "{key}");
+            assert_eq!(doc.view.pointer(bolt), Some(&false.into()), "{key}");
+            doc.set(bolt, true.into()).unwrap();
+            let new = doc.to_bytes().unwrap();
+            let changed: Vec<usize> = (0..d.len()).filter(|i| d[*i] != new[*i]).collect();
+            let (planet, at) = if key == "rc2" { (2, 1) } else { (9, 2) };
+            assert_eq!(changed, [ratchet_part(&d, &ratchet_sections(&d)[planet + 1], 3003).unwrap() + at], "{key}");
+            crate::edit_fuzz::edits_hold(key, &d, 5);
+        }
     }
 
     #[test]

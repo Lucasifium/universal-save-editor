@@ -10850,7 +10850,7 @@ Gunslinger
 = Gunslinger
 
 Healer
-= Healer
+= 治疗者
 
 Healing charge
 = 治疗充能
@@ -13716,8 +13716,8 @@ Close the game first. Salt and gold are what you carry.
 datN.slv in the game's savedata folder (one file per character). Salt and gold are what the character carries. Devotion runs from 0 to 7, and -1 means you left that creed.
 = 游戏 savedata 文件夹中的 datN.slv（每个角色一个文件）。盐和金币为角色随身携带的数量。虔诚度为 0 到 7，-1 表示你已背离该信条。
 
-<name>.sav (Shadow of Chernobyl, Clear Sky) or <name>.scop (Call of Pripyat) from the game's savedgames folder. Money, rank and reputation, how many supplies and ammo boxes you carry, and how worn your weapons and suits are. Close the game first.
-= 游戏 savedgames 文件夹中的 <name>.sav（Shadow of Chernobyl、Clear Sky）或 <name>.scop（Call of Pripyat）。金钱、等级和声望，携带的补给品和弹药盒数量，以及武器和防护服的磨损程度。请先关闭游戏。
+<name>.sav (Shadow of Chernobyl, Lost Alpha, Clear Sky) or <name>.scop (Call of Pripyat) from the game's savedgames folder. Money, rank and reputation, how many supplies and ammo boxes you carry, and how worn your weapons and suits are. Close the game first.
+= 游戏 savedgames 文件夹中的 <name>.sav（Shadow of Chernobyl、Lost Alpha、Clear Sky）或 <name>.scop（Call of Pripyat）。金钱、等级和声望，携带的补给品和弹药盒数量，以及武器和防护服的磨损程度。请先关闭游戏。
 
 Close the game first. New supplies and ammo boxes go into the backpack, and what you wear or have in a slot stays.
 = 请先关闭游戏。新增的补给品和弹药盒会放进背包，穿戴中或装在栏位里的物品保持不变。
@@ -18402,7 +18402,7 @@ Encyclopedia
 = 百科全书
 
 Endurance
-= 耐力
+= 体魄
 
 Enemies
 = 敌人
@@ -35480,8 +35480,8 @@ Story progress
 A PlayStation 2 save: the game's save file of the save folder (.psu, .psv or a memory card), Budokai Tenkaichi 2 or Sparking! NEO. Your zeni, every character and form you can unlock, and the count of every Z-item and Dragon Ball.
 = PlayStation 2存档：存档文件夹中的游戏存档文件（.psu、.psv或记忆卡），适用于龙珠Z Budokai Tenkaichi 2或Sparking! NEO。可编辑泽尼、所有可解锁的角色和形态，以及每个Z物品和龙珠的数量。
 
-A PlayStation 2 save: the game's save file of the save folder (.psu, .psv or a memory card), USA or Europe release. Macca and the playthrough cycle, the protagonist's and each demon's level, experience, HP, MP, stats and skills, the stock of every item and gem, and the special items.
-= PlayStation 2存档：存档文件夹中的游戏存档文件（.psu、.psv或记忆卡），适用于美版和欧版。可编辑玛卡和周目数、主角和每只恶魔的等级、经验、HP、MP、属性和技能、每个道具和宝石的数量，以及特殊物品。
+A PlayStation 2 save: the game's save file of the save folder (.psu, .psv or a memory card), USA, Europe or Japanese Maniax release. Macca and the playthrough cycle, the protagonist's and each demon's level, experience, HP, MP, stats and skills, the stock of every item and gem, and the special items.
+= PlayStation 2存档：存档文件夹中的游戏存档文件（.psu、.psv或记忆卡），适用于美版、欧版和日版Maniax。可编辑玛卡和周目数、主角和每只恶魔的等级、经验、HP、MP、属性和技能、每个道具和宝石的数量，以及特殊物品。
 
 A PlayStation 2 save: the game's save file of the save folder (.psu, .psv or a memory card), with up to 16 slots. Each slot's clear count, the Bouncer Points of Sion, Volt and Kou, their stat levels and skills, the unlocked stages, characters and costumes, and the survival mode records.
 = PlayStation 2存档：存档文件夹中的游戏存档文件（.psu、.psv或记忆卡），最多16个存档位。每个存档位的通关次数、Sion、Volt和Kou的保镖点数、属性等级和技能、已解锁的关卡、角色和服装，以及生存模式的记录。
@@ -35594,8 +35594,8 @@ Close the emulator first. The game keeps no checksum. A skill is learned by each
 Close the emulator first. The save file holds 16 slots; only the used ones are listed. The game ranks each fighter from the Bouncer Points spent on stats and skills, so the rank and the points spent are written again when you change a stat or a skill; each changed slot's checksum is written again too.
 = 请先关闭模拟器。存档文件包含16个存档位，只列出已使用的。游戏根据花在属性和技能上的保镖点数给每位角色评级，因此修改属性或技能时，评级和已花费点数会重新写入；每个被修改存档位的校验和也会重新写入。
 
-Close the emulator first. This reads the USA and European saves; the game keeps no checksum. A demon's own identity, its resistances and the magatama are not edited here; item stocks are capped at 99.
-= 请先关闭模拟器。支持美版和欧版存档，游戏没有校验和。恶魔本身的种类、抗性和勾玉在此不可编辑；道具库存上限为99。
+Close the emulator first. This reads the USA and European saves and the Japanese Maniax edition; the game keeps no checksum. A demon's own identity, its resistances and the magatama are not edited here; item stocks are capped at 99.
+= 请先关闭模拟器。支持美版、欧版和日版Maniax存档，游戏没有校验和。恶魔本身的种类、抗性和勾玉在此不可编辑；道具库存上限为99。
 
 Collection menu
 = 收藏菜单
@@ -38934,8 +38934,8 @@ Game screen: Kiryu's money, the hostess club's money and his experience. The sav
 Game screen: Lunar coins, coins collected and play time of a profile XML. Unlocks and logbook lists are in the Tree
 = 游戏界面：个人资料 XML 中的 Lunar coins、已收集的硬币和游戏时间。解锁项和日志列表在树状视图中
 
-Game screen: Macca and the playthrough cycle, the protagonist's and each demon's level, experience, HP, MP, stats and skills, the stock of every item and gem, and the special items. USA and Europe saves
-= 游戏界面：Macca 和周目数，主角及每只恶魔的等级、经验、HP、MP、属性和技能，每种物品和宝石的库存，以及特殊物品。适用于美版和欧版存档
+Game screen: Macca and the playthrough cycle, the protagonist's and each demon's level, experience, HP, MP, stats and skills, the stock of every item and gem, and the special items. USA, Europe and Japanese Maniax saves
+= 游戏界面：Macca 和周目数，主角及每只恶魔的等级、经验、HP、MP、属性和技能，每种物品和宝石的库存，以及特殊物品。适用于美版、欧版和日版Maniax存档
 
 Game screen: Raw Whalebone, runes, and bolts, bullets, grenades, spring razors and stun mines (each up to what the player can carry), plus the map and how many bonecharm traits are learned, for Dishonored 2. checkpoint.dat is unpacked and packed again with its check value on save; game.details opens as values (chapter, chaos level…)
 = 游戏界面（Dishonored 2）：Raw Whalebone、符文，以及弩箭、子弹、手雷、弹簧剃刀和眩晕地雷（均可补至玩家的携带上限），另有地图和已学会的骨符特性数量。checkpoint.dat 会解包，并在保存时连同校验值重新打包；game.details 以数值形式打开（章节、混乱等级…）
@@ -78769,6 +78769,227 @@ Gold rings
 13
 = 13
 
+A .vms or .dci file from a Dreamcast memory card. Seteks, magic rings and character attributes of every save on it.
+= Dreamcast 记忆卡上的 .vms 或 .dci 文件。其中每个存档的塞特克、魔法戒指与角色属性。
+
+A .vms or .dci file of a championship save from a Dreamcast memory card. Strength, stamina, dexterity and experience of every boxer (1,000 at most), with the prize money shown.
+= Dreamcast 记忆卡上锦标赛存档的 .vms 或 .dci 文件。每名拳击手的力量、耐力、敏捷与经验（最多 1,000），并显示奖金。
+
+A decrypted SAVEDATA from Checkpoint or JKSM. Each puzzle's state with its points, errors and time, and the difficulty, background and music of every save slot.
+= 用 Checkpoint 或 JKSM 解密的 SAVEDATA。每个谜题的状态及其点数、失误与时间，以及每个存档槽的难度、背景和音乐。
+
+A decrypted savedata.bin from Checkpoint or JKSM. Coins, jewels, hearts, items and enhancements.
+= 用 Checkpoint 或 JKSM 解密的 savedata.bin。金币、宝石、爱心、道具与强化。
+
+Awesomeness level
+= 厉害等级
+
+Background
+= 背景
+
+Bronze cups
+= 铜杯
+
+CampaignSave0 (or a DLC campaign save) from the game's save folder. Whether each level is done and its stars, with the best score shown. Close the emulator first.
+= 游戏存档文件夹中的 CampaignSave0（或 DLC 战役存档）。每个关卡是否完成及其星星，并显示最高分。请先关闭模拟器。
+
+CampaignSave0 (title id 01009B900401E000)
+= CampaignSave0（游戏 ID 01009B900401E000）
+
+Diamond cups
+= 钻石杯
+
+EV Attack
+= 努力值 攻击
+
+EV Defense
+= 努力值 防御
+
+EV HP
+= 努力值 HP
+
+EV Special
+= 努力值 特殊
+
+EV Speed
+= 努力值 速度
+
+Errors
+= 失误
+
+Escalation Battle level
+= 升级关卡等级
+
+Game screen: Beli and the quantity of every coin you own
+= 游戏界面：贝利与拥有的每种硬币数量
+
+Game screen: bolts, weapons with their ammo, gadgets and gold bolts of Ratchet & Clank. Going Commando and Up Your Arsenal saves open on their own screens
+= 游戏界面：《瑞奇与叮当》的螺栓、武器与弹药、道具和金螺栓。Going Commando 与 Up Your Arsenal 的存档在各自的界面打开
+
+Game screen: coins, jewels, hearts, items and enhancements
+= 游戏界面：金币、宝石、爱心、道具与强化
+
+Game screen: each Pokémon's level, with PM Tickets, battery charges and ingredients shown. Decrypted and encrypted again on save
+= 游戏界面：每只宝可梦的等级，并显示PM券、电池电量和食材。保存时解密并重新加密
+
+Game screen: each character's level, HP, MP and six stats, with the play time and place shown
+= 游戏界面：每个角色的等级、HP、MP和六项能力，并显示游戏时间与地点
+
+Game screen: lives and the level reached in each save slot, with lums and cages shown
+= 游戏界面：每个存档槽的生命数与到达的关卡，并显示光精灵与笼子
+
+Game screen: seteks, magic rings and character attributes of every save on the card
+= 游戏界面：记忆卡上每个存档的塞特克、魔法戒指与角色属性
+
+Game screen: strength, stamina, dexterity and experience of every boxer, with the prize money shown
+= 游戏界面：每名拳击手的力量、耐力、敏捷与经验，并显示奖金
+
+Game screen: the Pokémon in the game's boxes, with level, moves, EVs, IVs and friendship
+= 游戏界面：游戏盒子中的宝可梦，含等级、招式、努力值、个体值与亲密度
+
+Game screen: the state, points, errors and time of every puzzle, and each slot's difficulty, background and music
+= 游戏界面：每个谜题的状态、点数、失误与时间，以及每个槽位的难度、背景和音乐
+
+Game screen: whether each level is done and its stars, with the best score shown
+= 游戏界面：每个关卡是否完成及其星星，并显示最高分
+
+Game screen: which levels are done and which Teensies are freed, with lums and cups shown
+= 游戏界面：哪些关卡已完成、哪些Teensy已救出，并显示光精灵与奖杯
+
+Game screen: which puzzles are solved, with gold, extra hearts and mistakes shown
+= 游戏界面：哪些谜题已解开，并显示金币、额外爱心与错误次数
+
+Gold Bolts
+= 金螺栓
+
+IV Attack
+= 个体值 攻击
+
+IV Defense
+= 个体值 防御
+
+IV Special
+= 个体值 特殊
+
+IV Speed
+= 个体值 速度
+
+Jewels
+= 宝石
+
+Lums
+= 光精灵
+
+Mistakes
+= 错误次数
+
+Nanotech
+= 纳米科技
+
+PM Tickets
+= PM券
+
+RC1_SAVEDATA_1.bin and the like, taken off the console with VitaShell or from Vita3K. Bolts, weapons with their ammo, gadgets and gold bolts. Going Commando and Up Your Arsenal saves of the collection open on their own screens.
+= 用 VitaShell 从主机取出或来自 Vita3K 的 RC1_SAVEDATA_1.bin 等文件。螺栓、武器与弹药、道具和金螺栓。合集中 Going Commando 与 Up Your Arsenal 的存档在各自的界面打开。
+
+RC1_SAVEDATA_1.bin and up
+= RC1_SAVEDATA_1.bin 及之后
+
+RaymanSave_0.bin, taken off the console with VitaShell or from Vita3K. Which levels are done and which Teensies are freed in each, with the lums and cups shown. Close the emulator first.
+= 用 VitaShell 从主机取出或来自 Vita3K 的 RaymanSave_0.bin。哪些关卡已完成、每关救出了哪些Teensy，并显示光精灵与奖杯。请先关闭模拟器。
+
+Room for Pokémon
+= 宝可梦空位
+
+Room for Power Stones
+= 能量石空位
+
+Slot 1: puzzles
+= 槽位1：谜题
+
+Slot 1: skill puzzles
+= 槽位1：技巧谜题
+
+Slot 2: puzzles
+= 槽位2：谜题
+
+Slot 2: skill puzzles
+= 槽位2：技巧谜题
+
+Slot 3: puzzles
+= 槽位3：谜题
+
+Slot 3: skill puzzles
+= 槽位3：技巧谜题
+
+SlotData0 (title id 010089C00DA6A000)
+= SlotData0（游戏 ID 010089C00DA6A000）
+
+SlotData0 from the game's save folder. Beli and every coin you already own. Close the emulator first.
+= 游戏存档文件夹中的 SlotData0。贝利与已拥有的每种硬币。请先关闭模拟器。
+
+Teensies freed
+= 救出的Teensy
+
+Teensy 1
+= Teensy 1
+
+Teensy 10
+= Teensy 10
+
+Teensy 2
+= Teensy 2
+
+Teensy 3
+= Teensy 3
+
+Teensy 4
+= Teensy 4
+
+Teensy 5
+= Teensy 5
+
+Teensy 6
+= Teensy 6
+
+Teensy 7
+= Teensy 7
+
+Teensy 8
+= Teensy 8
+
+Teensy 9
+= Teensy 9
+
+The .fla or .srm file of the game from the emulator's save folder. The Pokémon kept in the game's boxes: level, moves, EVs, IVs and friendship. Close the emulator first.
+= 模拟器存档文件夹中该游戏的 .fla 或 .srm 文件。游戏盒子中的宝可梦：等级、招式、努力值、个体值与亲密度。请先关闭模拟器。
+
+The .sav or .srm file of the game from the emulator's save folder. Lives and the level reached in each save slot, with the lums and cages found. Close the emulator first.
+= 模拟器存档文件夹中该游戏的 .sav 或 .srm 文件。每个存档槽的生命数与到达的关卡，以及找到的光精灵与笼子。请先关闭模拟器。
+
+The user file from the game's save folder. Each Pokémon's level (100 at most), with PM Tickets, battery charges and ingredients shown. Decrypted and encrypted again on save. Close the emulator first.
+= 游戏存档文件夹中的 user 文件。每只宝可梦的等级（最多 100），并显示PM券、电池电量和食材。保存时解密并重新加密。请先关闭模拟器。
+
+ninokuni.sav or ninokuni01.sav from the game's save folder. Each character's level, HP, MP and six stats. Close the emulator first.
+= 游戏存档文件夹中的 ninokuni.sav 或 ninokuni01.sav。每个角色的等级、HP、MP和六项能力。请先关闭模拟器。
+
+ninokuni.sav, ninokuni01.sav, … (title id 0100E5600D446000)
+= ninokuni.sav, ninokuni01.sav, …（游戏 ID 0100E5600D446000）
+
+saveData (title id 010043B00E1CE000)
+= saveData（游戏 ID 010043B00E1CE000）
+
+saveData from the game's save folder. Which puzzles are solved, with your gold, extra hearts and mistakes shown. Close the emulator first.
+= 游戏存档文件夹中的 saveData。哪些谜题已解开，并显示金币、额外爱心与错误次数。请先关闭模拟器。
+
+slot-000.sav (title id 01005FF002E2A000)
+= slot-000.sav（游戏 ID 01005FF002E2A000）
+
+slot-000.sav from the game's save folder. Which levels are done and which Teensies are freed in each, with the lums and cups shown. Close the emulator first.
+= 游戏存档文件夹中的 slot-000.sav。哪些关卡已完成、每关救出了哪些Teensy，并显示光精灵与奖杯。请先关闭模拟器。
+
+user (title id 01005D100807A000)
+= user（游戏 ID 01005D100807A000）
 Game screen: credits and sorties
 = 游戏界面：资金和出击次数
 
@@ -80719,6 +80940,138 @@ systemData (title id 01007AD00013E000)
 wiiking2.sav (title id 01002DA013484000)
 = wiiking2.sav（title id 01002DA013484000）
 
+Vanger
+= Vanger
+
+saveNN.dat in the game's savegame folder. Close the game first.
+= 游戏 savegame 文件夹中的 saveNN.dat。请先关闭游戏。
+
+Beebs
+= Beebs
+
+Dominance
+= 支配力
+
+Vangers destroyed
+= 击毁的 Vanger
+
+The SaveData file in the game's save folder. Close the game first.
+= 游戏存档文件夹中的 SaveData 文件。请先关闭游戏。
+
+Coins given to Cindy
+= 送给辛迪的硬币
+
+saveN.bin or autosave.bin in the game's saves folder. Close the game first.
+= 游戏 saves 文件夹中的 saveN.bin 或 autosave.bin。请先关闭游戏。
+
+Mauser pistol
+= 毛瑟手枪
+
+MP40
+= MP40
+
+Blunderbuss
+= 喇叭枪
+
+Small grenade
+= 小型手榴弹
+
+Panzerfaust
+= 铁拳
+
+Mine detector
+= 探雷器
+
+Dorje
+= 金刚杵
+
+main.sav in AppData\LocalLow\Witch Beam\Unpacking. Close the game first.
+= AppData\LocalLow\Witch Beam\Unpacking 中的 main.sav。请先关闭游戏。
+
+The file starting with _ in one of the STE folders the game keeps, a folder for each save. Close the game first.
+= 游戏 STE 文件夹(每个存档一个)中以 _ 开头的文件。请先关闭游戏。
+
+Game screen: health, weapon skills and items of every hero in the party
+= 游戏界面：队伍中每位英雄的生命值、武器技能和物品
+
+Game screen: coins given to Cindy in every slot, and the stars of every level
+= 游戏界面：每个栏位送给辛迪的硬币，以及每一关的星星
+
+Game screen: the stickers you have earned
+= 游戏界面：已获得的贴纸
+
+Game screen: beebs, luck and dominance
+= 游戏界面：beebs、幸运和支配力
+
+Sticker 1
+= 贴纸 1
+
+Sticker 2
+= 贴纸 2
+
+Sticker 3
+= 贴纸 3
+
+Sticker 4
+= 贴纸 4
+
+Sticker 5
+= 贴纸 5
+
+Sticker 6
+= 贴纸 6
+
+Sticker 7
+= 贴纸 7
+
+Sticker 8
+= 贴纸 8
+
+Sticker 9
+= 贴纸 9
+
+Sticker 10
+= 贴纸 10
+
+Sticker 11
+= 贴纸 11
+
+Sticker 12
+= 贴纸 12
+
+Sticker 13
+= 贴纸 13
+
+Sticker 14
+= 贴纸 14
+
+Sticker 15
+= 贴纸 15
+
+Sticker 16
+= 贴纸 16
+
+Sticker 17
+= 贴纸 17
+
+Sticker 18
+= 贴纸 18
+
+Sticker 19
+= 贴纸 19
+
+Sticker 20
+= 贴纸 20
+
+Sticker 21
+= 贴纸 21
+
+Sticker 22
+= 贴纸 22
+
+Sticker 23
+= 贴纸 23
+
 Game screen: food, wood, stone and gold of every player, in Age of Empires and The Rise of Rome
 = 游戏界面：Age of Empires 和 The Rise of Rome 中每个玩家的食物、木材、石头和黄金
 
@@ -81300,11 +81653,125 @@ Magic keys
 Talons
 = 爪币
 
-Jewels
-= 珠宝
-
 Raises every alchemy ingredient to 99, the most the game lets you carry.
 = 将每种炼金材料提升到 99，即游戏允许携带的上限。
+
+Call sign
+= 呼号
+
+Waves flown
+= 已飞波次
+
+Flagship
+= 旗舰
+
+Close the game first. Fuel and crew go up to what the ship has room for.
+= 请先关闭游戏。燃料和船员的上限取决于飞船的容量。
+
+Ship name
+= 飞船名称
+
+Crew pods
+= 船员舱
+
+Fuel tanks
+= 燃料箱
+
+High-efficiency fuel systems
+= 高效燃料系统
+
+Your house
+= 你的家族
+
+Plots
+= 阴谋
+
+In the church
+= 属于教会
+
+Infantry
+= 步兵
+
+Knights
+= 骑士
+
+Ballistae
+= 弩炮
+
+Catapults
+= 投石机
+
+Siege towers
+= 攻城塔
+
+Territories
+= 领地
+
+Castle built (%)
+= 城堡完成度 (%)
+
+Close the game first. Armor goes up to what each 'Mech or vehicle was built with.
+= 请先关闭游戏。装甲最高为各机甲或车辆出厂时的数值。
+
+Resource points
+= 资源点数
+
+Armor of the 'Mechs
+= 机甲装甲
+
+Center torso
+= 中央躯干
+
+Left torso
+= 左侧躯干
+
+Right torso
+= 右侧躯干
+
+Rear center torso
+= 中央躯干背部
+
+Rear left torso
+= 左侧躯干背部
+
+Rear right torso
+= 右侧躯干背部
+
+Armor of the vehicles
+= 车辆装甲
+
+Front
+= 正面
+
+Left side
+= 左侧
+
+Right side
+= 右侧
+
+Rear
+= 背面
+
+The memory card file of an emulator, or one save taken from it. You can change coins and energy.
+= 模拟器的记忆卡文件，或从中取出的单个存档。可以修改金币和能量。
+
+Game screen: lives, health, ammo and weapons
+= 游戏界面：生命数、生命值、弹药和武器
+
+Game screen: food, timber, iron and gold, the difficulty, and your relations with the other houses
+= 游戏界面：食物、木材、铁和黄金、难度，以及与其他家族的关系
+
+Game screen: resource points, the skills of your pilots, and the armor of every 'Mech and vehicle
+= 游戏界面：资源点数、驾驶员技能，以及每台机甲和车辆的装甲
+
+Game screen: money, mega bombs, shields and ship energy
+= 游戏界面：金钱、超级炸弹、护盾和飞船能量
+
+Game screen: the fuel and crew of your flagship
+= 游戏界面：旗舰的燃料和船员
+
+Game screen: coins and energy
+= 游戏界面：金币和能量
 
 Game screen: gold, HP and MP
 = 游戏画面：金币、HP 和 MP
@@ -82215,6 +82682,68 @@ save_<date>.save from TYPHOON\\USERS\\<name>\\SAVES in the game's folder. The am
 
 Demon {0}
 = 仲魔 {0}
+Game screen: the ghosts you have met and the key items you hold
+= 游戏界面：遇到过的幽灵和持有的关键物品
+
+save_slot_NN.do from the Cloud folder inside the game's folder. The ghosts you have met and the key items you hold. Close the game first.
+= 游戏文件夹中 Cloud 文件夹里的 save_slot_NN.do。遇到过的幽灵和持有的关键物品。请先关闭游戏。
+
+Pocong
+= Pocong
+
+Karasukan
+= Karasukan
+
+Dark Shade
+= Dark Shade
+
+Gore Surgeon
+= Gore Surgeon
+
+Kuntilanak
+= Kuntilanak
+
+Macan
+= Macan
+
+Tuyul
+= Tuyul
+
+Dark Linda
+= Dark Linda
+
+Buto Ijo
+= Buto Ijo
+
+Palasik
+= Palasik
+
+Pocong Pacul
+= Pocong Pacul
+
+Genderuwo
+= Genderuwo
+
+Blorong
+= Blorong
+
+Clarity
+= 清明
+
+Curing
+= 治愈
+
+Restore
+= 恢复
+
+Missile launcher
+= 导弹发射器
+
+Race track {0}
+= 赛道 {0}
+
+Storage chest
+= 储物箱
 
 Gold triangles
 = 金三角

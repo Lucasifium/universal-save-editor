@@ -1,0 +1,31 @@
+name = "Ratchet & Clank Collection (PS Vita)"
+tab = "Ratchet & Clank"
+accent = [210, 120, 40]
+kind = "Ratchet & Clank (PS Vita) save"
+markers = ["/Status/Bolts"]
+subtitle = "RC1_SAVEDATA_1.bin and the like, taken off the console with VitaShell or from Vita3K. Bolts, weapons with their ammo, gadgets and gold bolts. Going Commando and Up Your Arsenal saves of the collection open on their own screens."
+tiles = [
+    ["Bolts", "/Status/Bolts"],
+]
+
+[[sections]]
+title = "Status"
+rows = [
+    ["Bolts", "/Status/Bolts"],
+    ["Nanotech", "/Status/Nanotech"],
+]
+
+[[tables]]
+title = "Weapons"
+path = "/Weapons"
+cols = [["Owned", "/Owned"], ["Ammo", "/Ammo"], ["Gold", "/Gold"]]
+
+[[tables]]
+title = "Gadgets"
+path = "/Gadgets"
+cols = [["Owned", "/Owned"]]
+
+[[tables]]
+title = "Gold Bolts"
+path = "/Gold Bolts"
+cols = [["Found", "/Found"]]

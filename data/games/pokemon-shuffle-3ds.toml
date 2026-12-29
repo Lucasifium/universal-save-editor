@@ -1,0 +1,30 @@
+name = "Pokémon Shuffle (3DS, decrypted saves)"
+tab = "Stages"
+accent = [80, 150, 220]
+kind = "Pokémon Shuffle save"
+markers = ["/Status/Coins"]
+subtitle = "A decrypted savedata.bin from Checkpoint or JKSM. Coins, jewels, hearts, items and enhancements."
+tiles = [
+    ["Coins", "/Status/Coins"],
+    ["Jewels", "/Status/Jewels"],
+    ["Hearts", "/Status/Hearts"],
+]
+
+[[sections]]
+title = "Status"
+rows = [
+    ["Coins", "/Status/Coins"],
+    ["Jewels", "/Status/Jewels"],
+    ["Hearts", "/Status/Hearts"],
+    ["Escalation Battle level", "/Status/Escalation Battle level"],
+]
+
+[[lists]]
+title = "Items"
+path = "/Items"
+shape = "map"
+
+[[lists]]
+title = "Enhancements"
+path = "/Enhancements"
+shape = "map"

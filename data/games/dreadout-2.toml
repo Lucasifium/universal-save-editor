@@ -1,0 +1,34 @@
+name = "DreadOut 2"
+tab = "Ghosts"
+accent = [150, 40, 40]
+kind = "DreadOut 2 save"
+markers = ["/Story/Chapter"]
+subtitle = '''save_slot_NN.do from the Cloud folder inside the game's folder. The ghosts you have met and the key items you hold. Close the game first.'''
+tiles = []
+
+[[sections]]
+title = "Story"
+rows = [["Chapter", "/Story/Chapter"]]
+
+[[sections]]
+title = "Ghosts"
+rows = [
+    ["Pocong", "/Ghosts/Pocong"],
+    ["Karasukan", "/Ghosts/Karasukan"],
+    ["Dark Shade", "/Ghosts/Dark Shade"],
+    ["Gore Surgeon", "/Ghosts/Gore Surgeon"],
+    ["Kuntilanak", "/Ghosts/Kuntilanak"],
+    ["Macan", "/Ghosts/Macan"],
+    ["Tuyul", "/Ghosts/Tuyul"],
+    ["Dark Linda", "/Ghosts/Dark Linda"],
+    ["Buto Ijo", "/Ghosts/Buto Ijo"],
+    ["Palasik", "/Ghosts/Palasik"],
+    ["Pocong Pacul", "/Ghosts/Pocong Pacul"],
+    ["Genderuwo", "/Ghosts/Genderuwo"],
+    ["Blorong", "/Ghosts/Blorong"],
+]
+
+[[lists]]
+title = "Key items"
+path = "/Key items"
+shape = "map"

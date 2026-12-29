@@ -1,0 +1,33 @@
+name = "Raptor: Call of the Shadows"
+tab = "Pilot"
+accent = [170, 60, 50]
+kind = "Raptor: Call of the Shadows save"
+markers = ["/Pilot/Money", "/Pilot/Call sign"]
+subtitle = "Close the game first."
+tiles = [
+    ["Money", "/Pilot/Money"],
+]
+
+[[sections]]
+title = "Pilot"
+rows = [
+    ["Name", "/Pilot/Name"],
+    ["Call sign", "/Pilot/Call sign"],
+    ["Money", "/Pilot/Money"],
+]
+
+[[tables]]
+title = "Gear"
+path = "/Gear"
+name = []
+cols = [
+    ["Amount", "/Amount"],
+]
+
+[[tables]]
+title = "Waves flown"
+path = "/Waves flown"
+name = []
+cols = [
+    ["Waves", ""],
+]

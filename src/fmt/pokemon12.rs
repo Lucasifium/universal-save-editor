@@ -20,9 +20,9 @@ const TERM: u8 = 0x50;
 
 // ------------------------------------------------------------------ game data
 
-struct Tables {
+pub(super) struct Tables {
     /// Gen I: internal species index -> name, Pokédex number.
-    g1_names: Vec<String>,
+    pub(super) g1_names: Vec<String>,
     g1_dex: Vec<usize>,
     /// Gen I base data by Pokédex number: hp, atk, def, spe, spc, type1, type2, catch rate, growth.
     g1_base: Vec<Option<[u16; 9]>>,
@@ -31,8 +31,8 @@ struct Tables {
     g2_base: Vec<Option<[u16; 10]>>,
     g2_items: Vec<String>,
     /// Gen II species names by Pokédex number (shared with Gen III's first 251).
-    g2_names: Vec<String>,
-    moves: Vec<String>,
+    pub(super) g2_names: Vec<String>,
+    pub(super) moves: Vec<String>,
     types: Vec<String>,
     g1_species_list: Arc<Vec<String>>,
     g2_species_list: Arc<Vec<String>>,
@@ -42,7 +42,7 @@ struct Tables {
     g2_move_list: Arc<Vec<String>>,
 }
 
-fn tables() -> &'static Tables {
+pub(super) fn tables() -> &'static Tables {
     static T: OnceLock<Tables> = OnceLock::new();
     T.get_or_init(|| {
         let src = crate::packed_text!("fmt/data/gen12.txt");
@@ -195,7 +195,7 @@ fn ligatures(g2: bool) -> &'static [(u8, &'static str)] {
     }
 }
 
-fn decode_text(b: &[u8], g2: bool) -> Option<String> {
+pub(super) fn decode_text(b: &[u8], g2: bool) -> Option<String> {
     let cs = charset(g2);
     let mut s = String::new();
     for &c in b {
