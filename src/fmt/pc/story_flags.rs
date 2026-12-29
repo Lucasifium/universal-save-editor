@@ -1,5 +1,4 @@
-//! Adventure games that keep the story as a plain list of named flags: AGON (The Lost Sword of
-//! Toledo, behind a picture), The Mystery of the Mummy and The Moment of Silence (records of
+//! Adventure games that keep the story as a plain list of named flags: AGON (behind a picture), The Mystery of the Mummy and The Moment of Silence (records of
 //! fixed size, the value as text). The names are the games' own.
 
 use super::super::bytes::f32_at;
@@ -9,12 +8,20 @@ use crate::tree::TreeDoc;
 use std::sync::Arc;
 
 const AGON: &str = "AGON save";
+const CODEX: &str = "AGON: The Mysterious Codex save";
 const MUMMY: &str = "The Mystery of the Mummy save";
 const SILENCE: &str = "The Moment of Silence save";
 const MOST: i64 = 99;
 
-/// The first flag of AGON, and how many there are at most.
-const AGON_FIRST: &[u8] = b"\x0b\0map_church\0";
+/// The first flag of each AGON game. The Mysterious Codex has a list of its own in every episode.
+const AGON_FIRST: [(&[u8], &str); 5] = [
+    (b"\x0b\0map_church\0", AGON),
+    (b"\x0c\0read_smythe\0", CODEX),
+    (b"\x05\0kapu\0", CODEX),
+    (b"\x0c\0level_began\0", CODEX),
+    (b"\x0c\0look_oldman\0", CODEX),
+];
+/// The most flags a list may have.
 const MANY: u32 = 2000;
 
 const SILENCE_START: &[u8] = b"MOS\0The Moment of Silence Savegame\0";
@@ -26,9 +33,15 @@ fn word(name: &str) -> bool {
     !name.is_empty() && name.bytes().all(|c| c.is_ascii_graphic())
 }
 
-fn agon(d: &[u8]) -> Option<Vec<(&str, usize)>> {
+type Flags<'a> = Vec<(&'a str, usize)>;
+
+fn agon(d: &[u8]) -> Option<(&'static str, Flags<'_>)> {
     d.starts_with(b"SAV1").then_some(())?;
-    let mut w = Walk { d, at: memchr::memmem::find(d, AGON_FIRST)?.checked_sub(4)? };
+    AGON_FIRST.iter().find_map(|(first, kind)| Some((*kind, agon_list(d, memchr::memmem::find(d, first)?.checked_sub(4)?)?)))
+}
+
+fn agon_list(d: &[u8], at: usize) -> Option<Flags<'_>> {
+    let mut w = Walk { d, at };
     let count = w.u32().filter(|n| *n <= MANY)?;
     let mut out = vec![];
     for _ in 0..count {
@@ -40,7 +53,7 @@ fn agon(d: &[u8]) -> Option<Vec<(&str, usize)>> {
     Some(out)
 }
 
-fn mummy(d: &[u8]) -> Option<Vec<(&str, usize)>> {
+fn mummy(d: &[u8]) -> Option<Flags<'_>> {
     let mut w = Walk::new(d);
     (w.take(4)? == b"SH02").then_some(())?;
     w.take(8)?;
@@ -65,7 +78,7 @@ fn field(d: &[u8], at: usize) -> Option<&str> {
 }
 
 /// The flags that are true or false.
-fn silence(d: &[u8]) -> Option<Vec<(&str, usize)>> {
+fn silence(d: &[u8]) -> Option<Flags<'_>> {
     d.starts_with(SILENCE_START).then_some(())?;
     let mut out = vec![];
     for at in (SILENCE_FIRST..).step_by(SILENCE_STEP) {
@@ -79,7 +92,7 @@ fn silence(d: &[u8]) -> Option<Vec<(&str, usize)>> {
 }
 
 pub fn looks(d: &[u8]) -> bool {
-    agon(d).or_else(|| mummy(d)).or_else(|| silence(d)).is_some()
+    agon(d).is_some() || mummy(d).is_some() || silence(d).is_some()
 }
 
 fn post(d: &mut Vec<u8>, changes: &[(Arc<str>, String)]) -> Result<(), String> {
@@ -102,7 +115,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         return Ok(b.finish_with(SILENCE, Checksum::None, Some(post)));
     }
     let (kind, number, all) = match agon(d) {
-        Some(all) => (AGON, Kind::I32, all),
+        Some((kind, all)) => (kind, Kind::I32, all),
         None => (MUMMY, Kind::F32Int, mummy(d).ok_or(ODD)?),
     };
     b.info(&["Entries"], all.len());
@@ -123,14 +136,17 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 mod tests {
     use super::*;
 
-    fn samples() -> [(&'static str, Vec<u8>); 3] {
-        let mut a = b"SAV1\x09\0level_03\0picture".to_vec();
-        a.extend(3u32.to_le_bytes());
-        for (name, v) in [("map_church", 0i32), ("mb_level", 3), ("barrel", -2)] {
-            a.extend((name.len() as u16 + 1).to_le_bytes());
-            a.extend([name.as_bytes(), b"\0", &v.to_le_bytes()].concat());
-        }
-        a.extend([0, 0, 0, 0, 0xFE, 0xFF]);
+    fn samples() -> [(&'static str, Vec<u8>); 4] {
+        let agon = |first: &str| {
+            let mut a = b"SAV1\x09\0level_03\0picture".to_vec();
+            a.extend(3u32.to_le_bytes());
+            for (name, v) in [(first, 0i32), ("mb_level", 3), ("barrel", -2)] {
+                a.extend((name.len() as u16 + 1).to_le_bytes());
+                a.extend([name.as_bytes(), b"\0", &v.to_le_bytes()].concat());
+            }
+            a.extend([0, 0, 0, 0, 0xFE, 0xFF]);
+            a
+        };
         let text = |s: &str| [&(s.len() as u32).to_le_bytes()[..], s.as_bytes()].concat();
         let mut m = [&b"SH02\0-C\0\0\0\xc0\x3f"[..], &text("User0"), &text("Slot0"), &[7; 24], &[2, 0, 0, 0]].concat();
         for (name, v) in [("LOADMODE", 0f32), ("SAFE_STATUS", 1.0)] {
@@ -144,12 +160,12 @@ mod tests {
             s[at..at + name.len()].copy_from_slice(name.as_bytes());
             s[at + NAME..at + NAME + v.len()].copy_from_slice(v.as_bytes());
         }
-        [(AGON, a), (MUMMY, m), (SILENCE, s)]
+        [(AGON, agon("map_church")), (CODEX, agon("kapu")), (MUMMY, m), (SILENCE, s)]
     }
 
     #[test]
     fn the_story_changes() {
-        let edits = [("mb_level", serde_json::json!(2)), ("SAFE_STATUS", 0.into()), ("bIstNacht", true.into())];
+        let edits = [("mb_level", serde_json::json!(2)), ("kapu", 1.into()), ("SAFE_STATUS", 0.into()), ("bIstNacht", true.into())];
         for ((kind, d), (name, to)) in samples().into_iter().zip(edits) {
             assert!(looks(&d), "{kind}");
             let mut doc = parse(&d).unwrap();

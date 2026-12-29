@@ -27,6 +27,7 @@ mod story_flags;
 mod sudden_strike_4;
 mod thea;
 mod virtual_city;
+mod virus_the_game;
 mod walking_dead_si;
 mod wild_eight;
 mod world_racing;
@@ -57,6 +58,7 @@ pub const READERS: &[Format] = &[
     (sudden_strike_4::looks, sudden_strike_4::parse),
     (thea::looks, thea::parse),
     (virtual_city::looks, virtual_city::parse),
+    (virus_the_game::looks, virus_the_game::parse),
     (walking_dead_si::looks, walking_dead_si::parse),
     (wild_eight::looks, wild_eight::parse),
     (world_racing::looks, world_racing::parse),

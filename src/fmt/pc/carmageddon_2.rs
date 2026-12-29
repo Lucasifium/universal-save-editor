@@ -52,7 +52,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let car = text(&r[CAR..CAR + 0x20]).unwrap_or_default();
         b.info(&["Saves", &save, "Driver"], text(&r[DRIVER..CAR]).unwrap_or_default());
         b.info(&["Saves", &save, "Car"], car.split('.').next().unwrap_or_default().to_uppercase());
-        b.info(&["Saves", &save, "Race group"], le32(r, GROUP) + 1);
+        b.info(&["Saves", &save, "Race group"], u64::from(le32(r, GROUP)) + 1);
         b.ranged(&["Saves", &save, "Credits"], at + CREDITS, Kind::U32, 0, MOST_CREDITS.max(le32(r, CREDITS).into()));
         for (k, name) in ["Armor", "Power", "Offensive"].into_iter().enumerate() {
             let fitted = le32(r, UPGRADES + 4 * k);

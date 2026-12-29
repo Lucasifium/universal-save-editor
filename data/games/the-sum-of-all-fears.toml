@@ -1,0 +1,24 @@
+name = "The Sum of All Fears"
+tab = "Soldiers"
+accent = [100, 100, 110]
+kind = "The Sum of All Fears campaign"
+markers = ["/Campaign/Soldiers"]
+subtitle = '''A campaign file from the game folder. The skills of every soldier. Close the game first.'''
+
+[[sections]]
+title = "Campaign"
+rows = [
+    ["Missions begun", "/Campaign/Missions begun"],
+    ["Soldiers", "/Campaign/Soldiers"],
+]
+
+[[tables]]
+title = "Soldiers"
+path = "/Soldiers"
+cols = [
+    ["Weapon", "/Weapon"],
+    ["Stealth", "/Stealth"],
+    ["Stamina", "/Stamina"],
+    ["Leadership", "/Leadership"],
+    ["Combat points", "/Combat points"],
+]

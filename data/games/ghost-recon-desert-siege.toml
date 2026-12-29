@@ -1,0 +1,24 @@
+name = "Ghost Recon: Desert Siege"
+tab = "Soldiers"
+accent = [170, 140, 80]
+kind = "Desert Siege campaign"
+markers = ["/Campaign/Soldiers"]
+subtitle = '''A campaign file from the game folder. The skills of every soldier. Close the game first.'''
+
+[[sections]]
+title = "Campaign"
+rows = [
+    ["Missions begun", "/Campaign/Missions begun"],
+    ["Soldiers", "/Campaign/Soldiers"],
+]
+
+[[tables]]
+title = "Soldiers"
+path = "/Soldiers"
+cols = [
+    ["Weapon", "/Weapon"],
+    ["Stealth", "/Stealth"],
+    ["Stamina", "/Stamina"],
+    ["Leadership", "/Leadership"],
+    ["Combat points", "/Combat points"],
+]

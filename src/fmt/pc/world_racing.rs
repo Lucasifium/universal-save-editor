@@ -18,9 +18,12 @@ const UNLOCKS: [(&str, &str, &str); 4] =
 struct Column<'a> {
     table: &'a str,
     name: &'a str,
-    /// Where the value of each cell stands, without the first.
-    cells: Vec<usize>,
+    /// The kind of each cell and where its value stands, without the first.
+    cells: Vec<(u8, usize)>,
 }
+
+const NUMBER: u8 = 1;
+const TEXT: u8 = 16;
 
 fn text<'a>(w: &mut Walk<'a>) -> Option<&'a [u8]> {
     let n = w.u32()? as usize;
@@ -56,12 +59,12 @@ fn open(d: &[u8]) -> Option<Vec<Column<'_>>> {
                 for row in 0..rows {
                     let kind = w.u8()?;
                     if row > 0 {
-                        cells.push(w.at);
+                        cells.push((kind, w.at));
                     }
                     match kind {
                         0 => {}
-                        1 | 2 => drop(w.take(4)?),
-                        16 => drop(text(&mut w)?),
+                        NUMBER | 2 => drop(w.take(4)?),
+                        TEXT => drop(text(&mut w)?),
                         _ => return None,
                     }
                 }
@@ -74,9 +77,10 @@ fn open(d: &[u8]) -> Option<Vec<Column<'_>>> {
 }
 
 /// The player's score, and the scores it is made of.
-fn scores<'a>(all: &'a [Column]) -> Option<(usize, &'a [usize])> {
+fn scores(all: &[Column]) -> Option<(usize, Vec<usize>)> {
     let find = |table, name| all.iter().find(|c| c.table == table && c.name == name).map(|c| &c.cells[..]);
-    Some((*find("GameplayDrivers", "Score")?.first()?, find("PlayerCharacter", "CharacterScores")?))
+    let &(NUMBER, total) = find("GameplayDrivers", "Score")?.first()? else { return None };
+    Some((total, find("PlayerCharacter", "CharacterScores")?.iter().filter(|c| c.0 == NUMBER).map(|c| c.1).collect()))
 }
 
 pub fn looks(d: &[u8]) -> bool {
@@ -84,9 +88,10 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 /// Puts what the score gained or lost into the largest of the scores behind it.
-fn settle(d: &mut Vec<u8>) {
+fn settle(d: &mut Vec<u8>, before: &[u8]) {
     let Some((main, at)) = open(d).and_then(|all| {
         let (total, parts) = scores(&all)?;
+        (i32_at(d, total) != i32_at(before, total)).then_some(())?;
         let value = |at: &usize| i64::from(i32_at(d, *at).unwrap_or_default());
         let main = *parts.iter().max_by_key(|at| value(at))?;
         let rest: i64 = parts.iter().filter(|at| **at != main).map(value).sum();
@@ -102,20 +107,20 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let (score, _) = scores(&all).ok_or(ODD)?;
     let mut b = Builder::new(d);
     b.ranged(&["Player", tx("Score")], score, Kind::I32, 0, MOST_SCORE);
-    if let Some(at) = all.iter().find(|c| c.table == "GameplayDrivers" && c.name == "Name").and_then(|c| c.cells.first()) {
+    if let Some((TEXT, at)) = all.iter().find(|c| c.table == "GameplayDrivers" && c.name == "Name").and_then(|c| c.cells.first()) {
         let mut w = Walk { d, at: *at };
         b.info(&["Player", "Name"], text(&mut w).map(|t| String::from_utf8_lossy(t).into_owned()).unwrap_or_default());
     }
     for (table, list, one) in UNLOCKS {
         let Some(flags) = all.iter().find(|c| c.table == table && c.name == "FlagRelease") else { continue };
-        for (i, at) in flags.cells.iter().enumerate() {
-            if matches!(i32_at(d, *at), Some(0 | 1)) {
+        for (i, (kind, at)) in flags.cells.iter().enumerate() {
+            if *kind == NUMBER && matches!(i32_at(d, *at), Some(0 | 1)) {
                 b.tick(&[list, &format!("{one} {}", i + 1), tx("Unlocked")], *at, Kind::U32, 0);
             }
         }
     }
     let first = all.iter().any(|c| c.table == "ChampShipsDB");
-    Ok(b.finish(if first { FIRST } else { SECOND }, Checksum::Custom(settle)))
+    Ok(b.finish(if first { FIRST } else { SECOND }, Checksum::Against(settle)))
 }
 
 #[cfg(test)]
@@ -139,7 +144,7 @@ mod tests {
         let named = |s: &str| [&[16][..], &text(s)].concat();
         d.extend(table("GameplayDrivers", &[column("Name", &[named("Player"), named("Steve")]), column("Score", &[num(700), num(50)])]));
         d.extend(table("PlayerCharacter", &[column("CharacterScores", &[num(300), num(500), num(-100)])]));
-        d.extend(table("CarsDB", &[column("FlagRelease", &[num(1), num(0)]), column("kmDistance", &[[&[2][..], &1f32.to_le_bytes()].concat()])]));
+        d.extend(table("CarsDB", &[column("FlagRelease", &[num(1), num(0), vec![0], num(1)]), column("kmDistance", &[[&[2][..], &1f32.to_le_bytes()].concat()])]));
         if first {
             d.extend(table("ChampShipsDB", &[column("FlagRelease", &[num(0)])]));
         }
@@ -154,6 +159,7 @@ mod tests {
             let mut doc = parse(&d).unwrap();
             assert_eq!((doc.kind_name.as_str(), doc.to_bytes().unwrap()), (if first { FIRST } else { SECOND }, d.clone()));
             assert_eq!(doc.view["Player"], serde_json::json!({ "Score": 700, "Name": "Player" }));
+            assert!(doc.view.pointer("/Cars/Car 3").is_none() && doc.view.pointer("/Cars/Car 4").is_some());
             doc.set("/Player/Score", 5_000.into()).unwrap();
             doc.set("/Cars/Car 2/Unlocked", true.into()).unwrap();
             let out = doc.to_bytes().unwrap();

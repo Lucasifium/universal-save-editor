@@ -1,0 +1,24 @@
+name = "Tom Clancy's Rainbow Six 3: Raven Shield"
+tab = "Operatives"
+accent = [90, 100, 120]
+kind = "Raven Shield campaign"
+markers = ["/Campaign/Mission"]
+subtitle = '''A .cmp file from the Campaigns folder. The skills of every operative. Close the game first.'''
+tiles = [
+    ["Name", "/Campaign/Name"],
+    ["Mission", "/Campaign/Mission"],
+]
+
+[[tables]]
+title = "Operatives"
+path = "/Operatives"
+cols = [
+    ["Assault", "/Assault"],
+    ["Demolitions", "/Demolitions"],
+    ["Electronics", "/Electronics"],
+    ["Sniper", "/Sniper"],
+    ["Stealth", "/Stealth"],
+    ["Self Control", "/Self Control"],
+    ["Leadership", "/Leadership"],
+    ["Observation", "/Observation"],
+]

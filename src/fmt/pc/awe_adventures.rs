@@ -10,11 +10,12 @@ use crate::tree::TreeDoc;
 const TAGS: &[u8] = b"SGAT";
 const NAME: usize = 64;
 const MOST: u16 = 99;
+const STEP: usize = 0x1C;
 
 struct Game {
     kind: &'static str,
     start: &'static [u8],
-    /// Where the story stands, the same in every save of a game.
+    /// Where the story stands, or one `STEP` before or after it.
     tags: usize,
     /// Two bytes for a letter instead of one.
     wide: bool,
@@ -37,11 +38,12 @@ fn name(d: &[u8], wide: bool) -> Option<String> {
 
 /// The game, and the name and place of every number.
 fn open(d: &[u8]) -> Option<(&'static Game, Vec<(String, usize)>)> {
-    let game = GAMES.iter().find(|g| d.starts_with(g.start) && d.get(g.tags..g.tags + 4) == Some(TAGS))?;
-    let count = usize::from(u16_at(d, game.tags + 4)?);
+    let tags = |g: &Game| [g.tags, g.tags - STEP, g.tags + STEP].into_iter().find(|at| d.get(*at..at + 4) == Some(TAGS));
+    let (game, tags) = GAMES.iter().filter(|g| d.starts_with(g.start)).find_map(|g| Some((g, tags(g)?)))?;
+    let count = usize::from(u16_at(d, tags + 4)?);
     let long = if game.wide { 2 * NAME } else { NAME };
     let all = (0..count).map(|i| {
-        let at = game.tags + 6 + i * (long + 2);
+        let at = tags + 6 + i * (long + 2);
         d.get(at..at + long + 2)?;
         Some((name(&d[at..at + long], game.wide)?, at + long))
     });

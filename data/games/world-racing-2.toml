@@ -1,0 +1,33 @@
+name = "World Racing 2"
+tab = "Career"
+accent = [70, 120, 180]
+kind = "World Racing 2 career"
+markers = ["/Player/Score"]
+subtitle = '''The career file from the game folder. Score, cars, tracks, championships and missions. Close the game first.'''
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Name", "/Player/Name"],
+    ["Score", "/Player/Score"],
+]
+
+[[tables]]
+title = "Cars"
+path = "/Cars"
+cols = [["Unlocked", "/Unlocked"]]
+
+[[tables]]
+title = "Tracks"
+path = "/Tracks"
+cols = [["Unlocked", "/Unlocked"]]
+
+[[tables]]
+title = "Championships"
+path = "/Championships"
+cols = [["Unlocked", "/Unlocked"]]
+
+[[tables]]
+title = "Missions"
+path = "/Missions"
+cols = [["Unlocked", "/Unlocked"]]
