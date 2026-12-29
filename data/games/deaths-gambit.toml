@@ -1,0 +1,31 @@
+name = "Death's Gambit"
+tab = "Sorun"
+accent = [120, 40, 60]
+kind = "Death's Gambit save"
+markers = []
+subtitle = '''player.sav, inventory.sav. Attributes, shards and talent points. Close the game first.'''
+tiles = []
+
+[[sections]]
+title = "Sorun"
+rows = [
+    ["Level", "/Sorun/Level"],
+    ["Shards", "/Sorun/Shards"],
+    ["Talent points", "/Sorun/Talent points"],
+    ["Talent points spent", "/Sorun/Talent points spent"],
+    ["Phoenix Plumes", "/Sorun/Phoenix Plumes"],
+    ["Deaths", "/Sorun/Deaths"],
+    ["Bosses killed", "/Sorun/Bosses killed"],
+    ["Heroic bosses killed", "/Sorun/Heroic bosses killed"],
+]
+
+[[sections]]
+title = "Attributes"
+rows = [
+    ["Vitality", "/Attributes/Vitality"],
+    ["Endurance", "/Attributes/Endurance"],
+    ["Strength", "/Attributes/Strength"],
+    ["Finesse", "/Attributes/Finesse"],
+    ["Intelligence", "/Attributes/Intelligence"],
+    ["Haste", "/Attributes/Haste"],
+]

@@ -62,7 +62,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [Persona 5 Strikers Scramble Save Editor (Persona 5 Strikers item names and positions, Persona ids)](https://github.com/Amuyea-gbatemp/Persona-5-Strikers-Scramble-Save-Editor) | Amuyea | GPL-3.0 |
 | [Megami Tensei Fusion Tool (how each Persona 4 Golden Persona starts out; Persona 5 Strikers Persona and skill names)](https://github.com/aqiu384/megaten-fusion-tool) | aqiu384 | Unlicense |
 | [P4G Save Tool (Persona 4 Golden field positions, item, skill and Persona names)](https://github.com/fendevel/P4G-Save-Tool) | Jack P. Fenech | MIT |
-| [save-editors by BtEtta (Final Fantasy XIII party record and item list positions, item and component names; ported)](https://github.com/BtEtta/save-editors) | BtEtta | GPL-3.0 |
+| [save-editors by BtEtta (Final Fantasy XIII party record and item list positions, item and component names; Shenmue I and II offsets, move and capsule toy names; ported)](https://github.com/BtEtta/save-editors) | BtEtta | GPL-3.0 |
 | [ff13-crystarium-save-editor (Final Fantasy XIII equipment table, ability lists, and weapon, accessory and ability names; ported)](https://github.com/Cyane1990/ff13-crystarium-save-editor) | Cyane1990 | GPL-3.0 |
 | [FFModdingWPF (Final Fantasy XIII item and ability tables)](https://github.com/Bartz24/FFModdingWPF) | Bartz24 | MIT |
 | [ffxii-save-editor (Final Fantasy XII The Zodiac Age save layout, encryption and names)](https://github.com/mercurialuke/ffxii-save-editor) | mercurialuke | MIT |
@@ -536,6 +536,15 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [dmc3-save-converter (where the PC versions of Devil May Cry 3 keep what the PlayStation 2 save holds)](https://github.com/xaM9I4uk/dmc3-save-converter) | xaM9I4uk | MIT |
 | [GDSaveEditor (how many icons of each kind Geometry Dash has)](https://github.com/hunggisagoner/GDSaveEditor) | Hung | MIT |
 | [xoreos (Neverwinter Nights 2 skill numbers; facts only, no code)](https://github.com/xoreos/xoreos) | xoreos team | GPL-3.0 |
+| [DuneEdit (Dune save packing, troop and place layout, ported)](https://github.com/boazy/DuneEdit) | Boaz Yaniv | BSD-2-Clause |
+| [fe2 (Frontier: Elite II save packing and layout, ported)](https://github.com/gbin/fe2) | gbin | GPL-3.0 |
+| [OpenTyrian (Tyrian save cipher, check bytes and layout)](https://github.com/opentyrian/opentyrian) | OpenTyrian Development Team | GPL-2.0-or-later |
+| [charlie-murder-save-editor (Charlie Murder save layout and item names)](https://github.com/barbxsa/charlie-murder-save-editor) | Gabriel Barbosa | MIT |
+| [save-decrypters (where the checksums of a Strider save are)](https://github.com/bucanero/save-decrypters) | Bucanero and hzh | GPL-3.0 |
+| [jsArkania (Realms of Arkania save layout, archetype and skill order)](https://github.com/bitumin/jsarkania-source) | Mitxel Moriana | GPL-3.0 |
+| [pal-save-editor (Sword and Fairy save layout and item names)](https://github.com/chehsunliu/pal-save-editor) | CH Liu | MIT |
+| [TS++ (where a side of Tiberian Sun keeps its credits)](https://github.com/Vinifera-Developers/TSpp) | Vinifera contributors | GPL-3.0-or-later |
+| [Serpent's Eyes (Serpent's Gaze save layout and names)](https://github.com/nooikko/serpents-eyes) | Quinn Penney | MIT |
 
 Copyright notices of the projects above whose code or tables were used:
 
@@ -612,6 +621,10 @@ Copyright notices of the projects above whose code or tables were used:
 - Archipelago-TCS (LEGO Star Wars: The Complete Saga chapter, character and extra numbers and names): Copyright (c) 2025 Thomas Barlow. Licensed under MIT.
 - XV2-Tools (Dragon Ball Xenoverse 2 inventory and skill layout): Copyright (c) 2024 LazyBone152. Licensed under MIT.
 - tokyo-xtreme-racer-save-editor (Tokyo Xtreme Racer car, engine and part tables and file layout): Copyright (c) 2026 JuliusNarvasa. Licensed under MIT.
+- DuneEdit (Dune save packing, troop and place layout): Copyright (c) 2012, Boaz Yaniv. Licensed under BSD-2-Clause.
+- charlie-murder-save-editor (Charlie Murder save layout and item names): Copyright (c) 2026 Gabriel Barbosa. Licensed under MIT.
+- pal-save-editor (Sword and Fairy save layout and item names): Copyright (c) 2024 CH Liu. Licensed under MIT.
+- Serpent's Eyes (Serpent's Gaze save layout and names): Copyright (c) 2026 Quinn Penney. Licensed under MIT.
 - H3SaveEditor (Heroes of Might and Magic III town records, artifact and spell ids): Copyright (c) 2026 supercloud. Licensed under MIT.
 - nfsmw-studio (Need for Speed: Most Wanted car list, upgrade limits, reward markers and header checksums): Copyright (c) 2026 xDomoKun. Licensed under GPL-3.0.
 - X4SaveEditor (X4: Foundations faction, crew and inventory elements and limits): Copyright (c) 2026 X4SaveEditor contributors. Licensed under MIT.

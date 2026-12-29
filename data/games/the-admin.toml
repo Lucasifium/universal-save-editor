@@ -1,0 +1,18 @@
+name = "The Admin"
+tab = "Admin"
+accent = [90, 160, 140]
+kind = "The Admin save"
+markers = ["/Admin/Skill points"]
+subtitle = '''PlayerSave.sav from %LOCALAPPDATA%\TheAdmin\Saved\SaveGames. Skill points and experience. Close the game first.'''
+tiles = [
+    ["Skill points", "/Admin/Skill points"],
+    ["Level", "/Admin/Level"],
+]
+
+[[sections]]
+title = "Admin"
+rows = [
+    ["Skill points", "/Admin/Skill points"],
+    ["Experience", "/Admin/Experience"],
+    ["Level", "/Admin/Level"],
+]

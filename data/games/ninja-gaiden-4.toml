@@ -1,0 +1,24 @@
+name = "Ninja Gaiden 4"
+tab = "Ninja"
+accent = [190, 30, 50]
+kind = "Ninja Gaiden 4 save"
+markers = ["/Player/NinjaCoin"]
+subtitle = '''SlotData_<slot>.dat from %LOCALAPPDATA%\NINJAGAIDEN4. NinjaCoin, weapon EXP and items. Close the game first.'''
+tiles = [
+    ["NinjaCoin", "/Player/NinjaCoin"],
+    ["Weapon EXP", "/Player/Weapon EXP"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["NinjaCoin", "/Player/NinjaCoin"],
+    ["Weapon EXP", "/Player/Weapon EXP"],
+]
+
+[[tables]]
+title = "Items"
+path = "/Items"
+cols = [
+    ["Count", "/Count"],
+]
