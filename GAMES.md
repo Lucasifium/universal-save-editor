@@ -2915,7 +2915,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>Game Boy</strong> (20)</summary>
+<summary><strong>Game Boy</strong> (21)</summary>
 
 | Game | Screen |
 |---|---|
@@ -3084,7 +3084,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>Dreamcast</strong> (24)</summary>
+<summary><strong>Dreamcast</strong> (26)</summary>
 
 | Game | Screen |
 |---|---|
