@@ -82748,6 +82748,35 @@ Race track {0}
 
 Storage chest
 = Skrzynia
+Game screen: the puzzles you have solved in each game
+= Ekran gry: łamigłówki rozwiązane w każdej grze
+
+The SaveData file in the game's save folder. The puzzles you have solved in each game. Close the game first.
+= Plik SaveData z folderu zapisów gry. Łamigłówki rozwiązane w każdej grze. Najpierw zamknij grę.
+
+Level progression
+= Postęp poziomów
+
+Candy Lasso
+= Cukierkowe lasso
+
+Snowboard
+= Snowboard
+
+Heart 1
+= Serce 1
+
+Heart 2
+= Serce 2
+
+Snow Balls
+= Śnieżki
+
+Sled
+= Sanki
+
+Mirror
+= Lustro
 
 # src/fmt/pc/first_light.rs
 data.save in Steam\\userdata\\<account>\\3768760\\remote\\KntSlotSaveFile-0 and its neighbours, one folder per save slot. Your instinct, the supplies your gadgets use up and the difficulty at the last checkpoint. The index.save beside it stays as it is. Close the game and turn Steam Cloud off for it first.

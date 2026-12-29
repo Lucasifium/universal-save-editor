@@ -82744,6 +82744,35 @@ Race track {0}
 
 Storage chest
 = 储物箱
+Game screen: the puzzles you have solved in each game
+= 游戏界面：每局游戏中已解开的拼图
+
+The SaveData file in the game's save folder. The puzzles you have solved in each game. Close the game first.
+= 游戏存档文件夹中的 SaveData 文件。每局游戏中已解开的拼图。请先关闭游戏。
+
+Level progression
+= 关卡进度
+
+Candy Lasso
+= 糖果套索
+
+Snowboard
+= 滑雪板
+
+Heart 1
+= 心 1
+
+Heart 2
+= 心 2
+
+Snow Balls
+= 雪球
+
+Sled
+= 雪橇
+
+Mirror
+= 镜子
 
 # src/fmt/pc/first_light.rs
 data.save in Steam\\userdata\\<account>\\3768760\\remote\\KntSlotSaveFile-0 and its neighbours, one folder per save slot. Your instinct, the supplies your gadgets use up and the difficulty at the last checkpoint. The index.save beside it stays as it is. Close the game and turn Steam Cloud off for it first.

@@ -159,6 +159,263 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     Ok(b.finish(KIND, Checksum::None))
 }
 
+/// The Grinch: Christmas Adventures keeps the same box, with the text named "Session.txt" and
+/// written without quotes: `Name { value value }`.
+pub mod christmas_adventures {
+    use super::{length, put_length, PAGE};
+    use crate::fmt::fields::{Builder, Checksum};
+    use crate::tree::TreeDoc;
+    use std::ops::Range;
+    use std::sync::Arc;
+
+    pub const KIND: &str = "The Grinch: Christmas Adventures save";
+    const HEAD: &[u8] = b"\x01\0\0\0\x01\0\0\0\x0bSession.txt";
+    const BAD: &str = "not a save of The Grinch: Christmas Adventures";
+    /// The puzzles in the order a finished save lists them, each named for what it gives.
+    const PUZZLES: [&str; 12] = ["DoubleJump", "CandyLasso", "Snowboard", "Heart1", "Boots", "Hat", "Jetpack", "Jacket", "SnowBalls", "Heart2", "Sled", "Mirror"];
+    const DEEPEST: usize = 16;
+
+    pub(super) fn text(d: &[u8]) -> Option<&str> {
+        let mut at = HEAD.len();
+        if !d.starts_with(HEAD) {
+            return None;
+        }
+        let n = length(d, &mut at)?;
+        let (text, rest) = d.get(at..)?.split_at_checked(n)?;
+        let text = std::str::from_utf8(text).ok()?;
+        (text.starts_with("Session") && rest.iter().all(|b| *b == 0)).then_some(text)
+    }
+
+    /// One pair of brackets: the names above it, what is between them and the words directly inside.
+    struct Node<'a> {
+        names: Vec<&'a str>,
+        inner: Range<usize>,
+        words: Vec<Range<usize>>,
+    }
+
+    fn nodes(text: &str) -> Option<Vec<Node<'_>>> {
+        let (mut done, mut open): (Vec<Node>, Vec<Node>) = (vec![], vec![]);
+        let mut names: Vec<&str> = vec![];
+        let mut word: Option<Range<usize>> = None;
+        let b = text.as_bytes();
+        let mut i = 0;
+        while i < b.len() {
+            match b[i] {
+                b'{' => {
+                    if open.len() == DEEPEST {
+                        return None;
+                    }
+                    let name = match word.take() {
+                        Some(r) => {
+                            // The name was taken as a word of the brackets around it.
+                            if let Some(up) = open.last_mut() {
+                                up.words.pop();
+                            }
+                            &text[r]
+                        }
+                        None => "",
+                    };
+                    names.push(name);
+                    open.push(Node { names: names.clone(), inner: i + 1..i + 1, words: vec![] });
+                    i += 1;
+                }
+                b'}' => {
+                    let mut n = open.pop()?;
+                    names.pop();
+                    n.inner.end = i;
+                    done.push(n);
+                    word = None;
+                    i += 1;
+                }
+                c if c.is_ascii_whitespace() => i += 1,
+                _ => {
+                    let end = b[i..].iter().position(|c| c.is_ascii_whitespace() || *c == b'{' || *c == b'}').map_or(b.len(), |n| i + n);
+                    word = Some(i..end);
+                    if let Some(up) = open.last_mut() {
+                        up.words.push(i..end);
+                    }
+                    i = end;
+                }
+            }
+        }
+        open.is_empty().then_some(done)
+    }
+
+    /// One game of the save (the main one and the mirrored one): how far it has got and the
+    /// puzzles solved.
+    struct Game<'a> {
+        name: &'a str,
+        reached: Option<&'a str>,
+        current: Option<&'a str>,
+        puzzles: Range<usize>,
+        done: Vec<&'a str>,
+    }
+
+    fn games(text: &str) -> Option<Vec<Game<'_>>> {
+        let nodes = nodes(text)?;
+        let names: Vec<&str> = nodes.iter().filter_map(|n| match n.names[..] {
+            ["Session", "Games", game] => Some(game),
+            _ => None,
+        }).collect();
+        if names.len() > 16 {
+            return None;
+        }
+        let mut out = vec![];
+        for game in names {
+            let find = |name: &str| nodes.iter().find(|n| n.names[..] == ["Session", "Games", game, name]);
+            let one = |name: &str| find(name).and_then(|n| match &n.words[..] {
+                [w] => Some(&text[w.clone()]),
+                _ => None,
+            });
+            let puzzles = find("DonePuzzles").filter(|p| !nodes.iter().any(|n| n.names.len() > 4 && n.names[..4] == p.names[..]))?;
+            out.push(Game { name: game, reached: one("LevelProgression"), current: one("LevelCurrent"), puzzles: puzzles.inner.clone(), done: puzzles.words.iter().map(|r| &text[r.clone()]).collect() });
+        }
+        // Two games of one name couldn't be told apart.
+        let unique = out.iter().enumerate().all(|(i, g)| out[..i].iter().all(|h| title(h.name) != title(g.name)));
+        (!out.is_empty() && unique).then_some(out)
+    }
+
+    /// "DoubleJump" as "Double Jump", "Heart1" as "Heart 1".
+    fn spaced(id: &str) -> String {
+        let mut out = String::new();
+        for (i, c) in id.chars().enumerate() {
+            if i > 0 && (c.is_ascii_uppercase() || (c.is_ascii_digit() && !out.ends_with(|p: char| p.is_ascii_digit()))) {
+                out.push(' ');
+            }
+            out.push(c);
+        }
+        out
+    }
+
+    /// "default" as "Default".
+    fn title(name: &str) -> String {
+        let mut c = name.chars();
+        c.next().map_or(String::new(), |f| f.to_uppercase().chain(c).collect())
+    }
+
+    pub fn looks(d: &[u8]) -> bool {
+        text(d).and_then(games).is_some()
+    }
+
+    fn post(d: &mut Vec<u8>, changes: &[(Arc<str>, String)]) -> Result<(), String> {
+        let old = text(d).ok_or(BAD)?;
+        let games = games(old).ok_or(BAD)?;
+        let mut done: Vec<Vec<&str>> = games.iter().map(|g| g.done.clone()).collect();
+        let mut touched = vec![false; games.len()];
+        for (tag, now) in changes {
+            let (game, id) = tag.strip_prefix("puzzle:").and_then(|t| t.rsplit_once(':')).ok_or(BAD)?;
+            let g = games.iter().position(|g| g.name == game).ok_or(BAD)?;
+            let id = PUZZLES.iter().find(|p| **p == id).ok_or(BAD)?;
+            touched[g] = true;
+            done[g].retain(|d| d != id);
+            if now == "true" {
+                done[g].push(id);
+            }
+        }
+        let mut new = old.to_string();
+        // From the end, so the earlier ranges still hold.
+        for ((g, done), _) in games.iter().zip(done.iter_mut()).zip(&touched).rev().filter(|(_, t)| **t) {
+            done.sort_by_key(|d| PUZZLES.iter().position(|p| p == d));
+            if *done != g.done {
+                new.replace_range(g.puzzles.clone(), &if done.is_empty() { " ".into() } else { format!(" {} ", done.join(" ")) });
+            }
+        }
+        let mut out = HEAD.to_vec();
+        put_length(&mut out, new.len());
+        out.extend(new.bytes());
+        let size = if out.len() <= d.len() { d.len() } else { out.len().next_multiple_of(PAGE) };
+        out.resize(size, 0);
+        *d = out;
+        Ok(())
+    }
+
+    pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
+        let games = text(d).and_then(games).ok_or(BAD)?;
+        let mut b = Builder::new(d);
+        for g in &games {
+            let name = title(g.name);
+            if let Some(v) = g.reached {
+                b.info(&["Progress", &name, "Level progression"], v);
+            }
+            if let Some(v) = g.current {
+                b.info(&["Progress", &name, "Current level"], v);
+            }
+            // A list with a name not known here stays as it is.
+            let known = g.done.iter().all(|d| PUZZLES.contains(d));
+            for id in PUZZLES {
+                let now = g.done.contains(&id);
+                if known {
+                    b.choose_at(&["Puzzles solved", &name, &spaced(id)], now, format!("puzzle:{}:{id}", g.name));
+                } else {
+                    b.info(&["Puzzles solved", &name, &spaced(id)], now);
+                }
+            }
+        }
+        Ok(b.finish_with(KIND, Checksum::None, Some(post)))
+    }
+
+    #[cfg(test)]
+    mod tests {
+        use super::*;
+
+        fn game(name: &str, done: &str) -> String {
+            format!("\t\t{name}\r\n\t\t{{\r\n\t\t\tLevelProgression {{ 3 }}\r\n\t\t\tLevelCurrent {{ 2 }}\r\n\t\t\tIsMirroMode {{ False }}\r\n\t\t\tDonePuzzles {{ {done} }}\r\n\t\t\tLevels\r\n\t\t\t{{\r\n\t\t\t\t0 {{ }}\r\n\t\t\t\t1\r\n\t\t\t\t{{\r\n\t\t\t\t\tPresent {{ 1101 }}\r\n\t\t\t\t\tPuzzle {{ 1 2 4 3 }}\r\n\t\t\t\t}}\r\n\t\t\t}}\r\n\t\t}}\r\n")
+        }
+
+        fn sample(done: &str) -> Vec<u8> {
+            let games = [game("default", done), game("mirror", "Hat Boots")].concat();
+            let text = format!("Session\r\n{{\r\n\tVersion {{ 2 }}\r\n\tGames\r\n\t{{\r\n{games}\t}}\r\n}}\r\n");
+            let mut d = HEAD.to_vec();
+            put_length(&mut d, text.len());
+            d.extend(text.bytes());
+            d.resize(PAGE, 0);
+            d
+        }
+
+        #[test]
+        fn puzzles_change_in_each_game() {
+            let d = sample("DoubleJump Snowboard");
+            assert!(looks(&d) && !super::super::looks(&d));
+            let mut doc = parse(&d).unwrap();
+            assert_eq!(doc.to_bytes().unwrap(), d);
+            assert_eq!(doc.view["Progress"]["Default"]["Level progression"], "3");
+            assert_eq!(doc.view["Puzzles solved"]["Default"]["Heart 1"], false);
+            assert_eq!(doc.view["Puzzles solved"]["Default"]["Snowboard"], true);
+            assert_eq!(doc.view["Puzzles solved"]["Mirror"]["Hat"], true);
+            doc.set("/Puzzles solved/Default/Candy Lasso", true.into()).unwrap();
+            doc.set("/Puzzles solved/Default/Double Jump", false.into()).unwrap();
+            doc.set("/Puzzles solved/Mirror/Sled", true.into()).unwrap();
+            let out = doc.to_bytes().unwrap();
+            assert_eq!(out.len(), PAGE);
+            let t = text(&out).unwrap();
+            assert!(t.contains("DonePuzzles { CandyLasso Snowboard }") && t.contains("DonePuzzles { Boots Hat Sled }") && t.contains("Present { 1101 }"));
+            let mut other = parse(&d).unwrap();
+            other.set("/Puzzles solved/Default/Hat", true.into()).unwrap();
+            assert!(text(&other.to_bytes().unwrap()).unwrap().contains("DonePuzzles { Hat Boots }"));
+            let mut back = parse(&out).unwrap();
+            back.set("/Puzzles solved/Default/Candy Lasso", false.into()).unwrap();
+            back.set("/Puzzles solved/Default/Snowboard", false.into()).unwrap();
+            assert!(text(&back.to_bytes().unwrap()).unwrap().contains("DonePuzzles { }"));
+        }
+
+        #[test]
+        fn a_cut_or_broken_save_never_panics() {
+            let d = sample("Hat");
+            for n in (0..d.len()).step_by(3) {
+                let _ = parse(&d[..n]);
+                let mut x = d.clone();
+                x[n] ^= 0x7B;
+                let _ = parse(&x);
+            }
+        }
+
+        #[test]
+        fn runs_of_edits_hold() {
+            crate::edit_fuzz::edits_hold("SaveData", &sample("Boots Jacket"), 30);
+        }
+    }
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;

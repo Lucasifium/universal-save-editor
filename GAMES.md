@@ -1804,7 +1804,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>T</strong> (227)</summary>
+<summary><strong>T</strong> (228)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1876,6 +1876,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | The Godfather: The Game | *Your mobster*: money, with the year and what was earned and spent shown |
 | The Greatest Penguin Heist of All Time | *Heist*: money, and the items and clothing owned, by their number. |
 | The Grinch 2: Saving Christmas | *Progress*: the coins given to Cindy in every slot, and the stars of every level. |
+| The Grinch: Christmas Adventures | *Progress*: tick the puzzles you have solved in each game, and see how far each has got. |
 | The Henry Stickmin Collection | *Achievements* and *Bios*: the ones you have, as ticks, from `ach.sav` and `bios.sav`. |
 | The Hong Kong Massacre | *Progress*: points, unlocked levels and the upgrades of all four weapons. |
 | The House Always Wins | *Casino*: the money of your casino, from `L_Design_NewMainWorld.sav`. |

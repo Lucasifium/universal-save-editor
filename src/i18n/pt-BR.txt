@@ -82747,6 +82747,35 @@ Race track {0}
 
 Storage chest
 = Baú
+Game screen: the puzzles you have solved in each game
+= Tela do jogo: os quebra-cabeças que você resolveu em cada jogo
+
+The SaveData file in the game's save folder. The puzzles you have solved in each game. Close the game first.
+= O arquivo SaveData na pasta de saves do jogo. Os quebra-cabeças que você resolveu em cada jogo. Feche o jogo primeiro.
+
+Level progression
+= Progresso de fases
+
+Candy Lasso
+= Laço de doce
+
+Snowboard
+= Snowboard
+
+Heart 1
+= Coração 1
+
+Heart 2
+= Coração 2
+
+Snow Balls
+= Bolas de neve
+
+Sled
+= Trenó
+
+Mirror
+= Espelho
 
 # src/fmt/pc/first_light.rs
 data.save in Steam\\userdata\\<account>\\3768760\\remote\\KntSlotSaveFile-0 and its neighbours, one folder per save slot. Your instinct, the supplies your gadgets use up and the difficulty at the last checkpoint. The index.save beside it stays as it is. Close the game and turn Steam Cloud off for it first.

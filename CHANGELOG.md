@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- New game: The Grinch: Christmas Adventures (the puzzles you have solved in the main and the mirrored game).
 - New game: 007 First Light (instinct, gadget supplies and difficulty at the last checkpoint).
 - New game: Vangers (beebs, luck and dominance).
 - New game: The Grinch 2: Saving Christmas (coins given to Cindy, and stars).
