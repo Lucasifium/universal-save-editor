@@ -7,7 +7,7 @@ use super::borderlands::pb::varint;
 use super::fields::{Builder, Checksum, Kind};
 use crate::i18n::tx;
 use crate::tree::{unique_key, TreeDoc};
-use std::collections::HashMap;
+use std::collections::{HashMap, HashSet};
 use std::ops::Range;
 
 pub const KIND: &str = "Blood West save";
@@ -166,7 +166,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
     let mut names = serde_json::Map::new();
-    for thing in &all.bag {
+    let mut seen = HashSet::new();
+    for thing in all.bag.iter().filter(|t| seen.insert(**t)) {
         let Some((code, numbers)) = all.things.get(thing) else { continue };
         let value = |name: &str| numbers.iter().filter_map(|n| all.values.get(n)).find(|v| v.name == name).and_then(|v| v.at);
         let (Some(now), Some(most)) = (value("ItemStacked"), value("ItemMaxStack")) else { continue };

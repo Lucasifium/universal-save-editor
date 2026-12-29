@@ -154,10 +154,10 @@ pub fn open(d: &[u8]) -> Option<(Frame, Vec<u8>)> {
     }
     match d {
         [b'{', b'"', b'b', b'o', b'n', b'u', b's', b'_', ..] => json_leftover(d),
-        [b'{', b'"', b'v', b'e', b'r', b's', b'i', b'o', b'n', b'"', b':', ..] => {
-            let (front, world, rest) = super::xenonauts2::open(d)?;
-            Some((Frame::Xenonauts2(Arc::new((front, rest))), world))
-        }
+        [b'{', b'"', b'v', b'e', b'r', b's', b'i', b'o', b'n', b'"', b':', ..] => match super::xenonauts2::open(d) {
+            Some((front, world, rest)) => Some((Frame::Xenonauts2(Arc::new((front, rest))), world)),
+            None => json_lines(d).or_else(|| bare_keys(d)),
+        },
         [b'{', b'"', b'_', b'f', b'i', b'l', b'e', b's', ..] => file_list(d),
         [b'1', b'0', b't', b'c', ..] => ten_tons(d),
         [b'2', b'F', b'0', b'1', .., 0] => gamemaker_text(d).map(|x| (Frame::GameMakerText, x)),

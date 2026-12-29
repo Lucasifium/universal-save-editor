@@ -1,7 +1,7 @@
 //! Endling: Extinction is Forever (`ProgressionData.sav`): an Unreal save whose only value is
 //! one text with the JSON of the whole game.
 
-use super::text_values::{between, TextValues};
+use super::text_values::TextValues;
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
 use memchr::memmem::find;
@@ -46,8 +46,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut t = TextValues::new(raw);
     t.inside(d, put);
     let value = |name: &str| {
-        let part = between(raw, 0, &format!("\"{name}\": "), b',')?;
-        Some(part.start..part.start + raw[part.clone()].iter().position(|b| matches!(b, b'}' | b']')).unwrap_or(part.len()))
+        let from = find(raw, format!("\"{name}\": ").as_bytes())? + name.len() + 4;
+        Some(from..from + raw[from..].iter().position(|b| matches!(b, b',' | b'}' | b']'))?)
     };
     t.whole(&[tx("Day")], value("CurrentDay"), 0, -1);
     t.whole(&[tx("Hunger of the cubs")], value("CubsHunger"), 0, 100);

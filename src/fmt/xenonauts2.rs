@@ -6,7 +6,7 @@
 
 use super::bytes::u32_at;
 use crate::i18n::tx;
-use crate::tree::{child, Backend, TreeDoc};
+use crate::tree::{child, unique_key, Backend, TreeDoc};
 use base64::{engine::general_purpose::STANDARD, Engine};
 use memchr::memmem::{find, rfind};
 use serde_json::{Map, Value};
@@ -214,6 +214,28 @@ impl Table {
     }
 }
 
+/// A second copy of an entry. The first one of its type says the type's name and number, and all
+/// later ones only the number, so the copy does as well. `None` for a thing with a number of its
+/// own, which can't be there twice.
+fn copy(entry: &[u8]) -> Option<Vec<u8>> {
+    let (mut out, mut p) = (vec![], 0);
+    while p < entry.len() {
+        let t = token(entry, p)?;
+        let class = t.name.end;
+        match t.kind {
+            1 | 2 => return None,
+            3 | 4 if entry[class] == 47 => {
+                out.extend(&entry[p..class]);
+                out.push(48);
+                out.extend(&entry[class + 1..class + 5]);
+            }
+            _ => out.extend(&entry[p..t.end]),
+        }
+        p = t.end;
+    }
+    Some(out)
+}
+
 /// Where a number of an entry like `_min`, `_val`, `_max` is.
 fn number_at(d: &[u8], entry: &Range<usize>, name: &str) -> Option<Range<usize>> {
     let mut p = token(d, entry.start).filter(|t| matches!(t.kind, 1..=4))?.end;
@@ -319,7 +341,7 @@ impl Backend for World {
                 } else {
                     owners[at].retain(|n| *n != who);
                     owners.push(vec![who]);
-                    values.push(entry);
+                    values.push(copy(&entry).ok_or("this value can't be split from the others that share it")?);
                 }
             }
             let mut list = vec![];
@@ -429,7 +451,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut soldiers = Map::new();
     for who in owners(RANK) {
         let Some(name) = word(NAME, who) else { continue };
-        let name = (1..).map(|n| if n == 1 { name.clone() } else { format!("{name} ({n})") }).find(|n| !soldiers.contains_key(n)).unwrap_or_default();
+        let name = unique_key(&soldiers, &name);
         let mut one = Map::new();
         if let Some(rank) = word(RANK, who) {
             one.insert(tx("Rank").into(), rank.into());
@@ -479,6 +501,11 @@ mod tests {
         [vec![4, 46], one("_min", least), one("_val", v), one("_max", most), vec![5]].concat()
     }
 
+    /// The first of its type in the file, with the type's name.
+    fn first(r: &[u8]) -> Vec<u8> {
+        [&[4, 47, 9, 0, 0, 0][..], &word("Range"), &r[2..]].concat()
+    }
+
     fn table(name: &str, owners: &[Vec<i64>], values: Vec<Vec<u8>>) -> Vec<u8> {
         [
             vec![4, 46, 1],
@@ -506,7 +533,7 @@ mod tests {
             table(RELATIONS, &[vec![5]], vec![range(0.0, 55.0, f32::MAX)]),
             table(NAME, &[vec![5], vec![7], vec![9]], ["Europe", "Eva Durand", "Caleb Price"].map(|s| [vec![40], word(s)].concat()).to_vec()),
             table(RANK, &[vec![7], vec![9]], ["captain", "major"].map(|s| [vec![40], word(s)].concat()).to_vec()),
-            table(TIME, &[vec![7, 9]], vec![range(0.0, 72.0, 72.0)]),
+            table(TIME, &[vec![7, 9]], vec![first(&range(0.0, 72.0, 72.0))]),
             table(FULL_HP, &[vec![7], vec![9]], vec![range(0.0, 60.0, 60.0), range(0.0, 75.0, 75.0)]),
             table(HP, &[vec![7], vec![9]], vec![range(0.0, 45.0, 45.0), range(0.0, 75.0, 75.0)]),
             same(STATS[2].1, 68.0),
@@ -548,6 +575,9 @@ mod tests {
         // Wounds stay: 15 points short before, 15 points short after.
         assert_eq!((value(HP, 7, "_val"), value(HP, 7, "_max"), value(HP, 9, "_val")), (75.0, 75.0, 75.0));
         assert_eq!((value(TIME, 7, "_max"), value(TIME, 9, "_max")), (80.0, 72.0));
+        // The type is named once, and the split value only gives its number.
+        let types = |d: &[u8]| memchr::memmem::find_iter(d, &word("Range")).count();
+        assert_eq!((types(&out), &out[all[TIME].values[1].start..][..6]), (1, &[4, 48, 9, 0, 0, 0][..]));
         assert_eq!(all[STATS[3].1].owners, [vec![9], vec![7]]);
     }
 
