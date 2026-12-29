@@ -1,0 +1,30 @@
+!kind|LEGO Star Wars II (GameCube) save
+!size|2040
+!big
+!text|0|GL7
+!sum|u32|u32|6bc|aa8|aa8
+Studs|a40|u32|0..999999
+%Episode IV|838|c|Chapter 1=0|Chapter 2=1|Chapter 3=2|Chapter 4=3|Chapter 5=4|Chapter 6=5
+Story Unlocked|0|b0|
+Free Play Unlocked|1|b0|
+Story Complete|2|b0|
+Free Play Complete|3|b0|
+Gold Brick|4|b0|
+Minikits|5|u8|0..10
+Red Brick|6|b0|
+%Episode V|838|c|Chapter 1=9|Chapter 2=10|Chapter 3=11|Chapter 4=12|Chapter 5=13|Chapter 6=14
+Story Unlocked|0|b0|
+Free Play Unlocked|1|b0|
+Story Complete|2|b0|
+Free Play Complete|3|b0|
+Gold Brick|4|b0|
+Minikits|5|u8|0..10
+Red Brick|6|b0|
+%Episode VI|838|c|Chapter 1=18|Chapter 2=19|Chapter 3=20|Chapter 4=21|Chapter 5=22|Chapter 6=23
+Story Unlocked|0|b0|
+Free Play Unlocked|1|b0|
+Story Complete|2|b0|
+Free Play Complete|3|b0|
+Gold Brick|4|b0|
+Minikits|5|u8|0..10
+Red Brick|6|b0|

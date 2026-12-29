@@ -1,0 +1,21 @@
+name = "Baten Kaitos Origins (GameCube)"
+tab = "Party"
+accent = [180, 120, 60]
+kind = "Baten Kaitos Origins save"
+markers = ["/Party/TP", "/Characters/Sagi"]
+subtitle = "A GameCube save (.gci). You can change the party's TP and the experience of every character."
+tiles = [
+    ["TP", "/Party/TP"],
+]
+
+[[sections]]
+title = "General"
+rows = [
+    ["TP", "/Party/TP"],
+]
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+name = []
+cols = [["Experience", "/Experience"]]

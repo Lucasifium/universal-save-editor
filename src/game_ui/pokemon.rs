@@ -12,6 +12,14 @@ const ACCENT: Color32 = Color32::from_rgb(220, 70, 70);
 const NONE: &str = "(none)";
 
 pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
+    if cx.get("/Trainer").is_none() {
+        // Pokémon Box: nothing but boxes.
+        let boxes = keys(cx, "/PC boxes");
+        let n: usize = boxes.iter().map(|b| keys(cx, &join("/PC boxes", b)).iter().filter(|k| k.starts_with("Slot")).count()).sum();
+        let kind = cx.tree.map(|t| t.kind_name.clone()).unwrap_or_default();
+        hero(ui, ACCENT, &kind, "", |ui| fact(ui, "Pokémon", &n.to_string(), ACCENT));
+        return pc_boxes(ui, cx);
+    }
     let name = cx.text("/Trainer/Name").unwrap_or_else(|| "Trainer".into());
     let mut sub = vec![];
     if let Some(id) = cx.int("/Trainer/Trainer ID") {
@@ -71,6 +79,19 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
         });
     });
 
+    pc_boxes(ui, cx);
+
+    let pockets = keys(cx, "/Bag");
+    if !pockets.is_empty() {
+        panel(ui, "Bag", |ui| {
+            let t = tabs(ui, "pk_bag_tab", &pockets);
+            bag_pocket(ui, cx, &join("/Bag", &pockets[t]), t);
+        });
+    }
+    pokedex(ui, cx);
+}
+
+fn pc_boxes(ui: &mut Ui, cx: &mut GameCtx) {
     let boxes = keys(cx, "/PC boxes");
     if !boxes.is_empty() {
         panel(ui, "PC boxes", |ui| {
@@ -100,7 +121,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
                 .collect();
             let id = format!("pk_box_sel_{t}");
             let sel = selection(ui, &id);
-            if let Some(i) = cell_grid(ui, &cells, 6, sel, ACCENT) {
+            if let Some(i) = cell_grid(ui, &cells, if slots.len() > 30 { 12 } else { 6 }, sel, ACCENT) {
                 select(ui, &id, if sel == Some(i) { None } else { Some(i) });
             }
             match selection(ui, &id).filter(|&i| i < slots.len()) {
@@ -111,15 +132,6 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
             }
         });
     }
-
-    let pockets = keys(cx, "/Bag");
-    if !pockets.is_empty() {
-        panel(ui, "Bag", |ui| {
-            let t = tabs(ui, "pk_bag_tab", &pockets);
-            bag_pocket(ui, cx, &join("/Bag", &pockets[t]), t);
-        });
-    }
-    pokedex(ui, cx);
 }
 
 /// Buttons that change the whole party at once.

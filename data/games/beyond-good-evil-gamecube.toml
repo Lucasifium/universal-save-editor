@@ -1,0 +1,24 @@
+name = "Beyond Good & Evil (GameCube)"
+tab = "Units"
+accent = [70, 150, 90]
+kind = "Beyond Good & Evil (GameCube) save"
+markers = ["/Info/Slots in use"]
+subtitle = "A GameCube save (.gci). You can change units."
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Units", "/Slot 1/Units"],
+]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Units", "/Slot 2/Units"],
+]
+
+[[sections]]
+title = "Slot 3"
+rows = [
+    ["Units", "/Slot 3/Units"],
+]
