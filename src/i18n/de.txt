@@ -76909,4 +76909,4 @@ An emulator's 8 KiB .sav save. The first file: hearts, magic, rupees, bombs and 
 = Ein 8-KiB-.sav-Spielstand eines Emulators. Die erste Datei: Herzen, Magie, Rubine, Bomben und Pfeile, Schwert, Schild, Tunika und die Gegenstände.
 
 Game screen: hearts, magic, rupees, bombs, arrows and items of the first file
-= Spielbildschirm: Herzen, Magie, Rubine, Bomben, Pfeile und Gegenstände der ersten Datei
+= Spielansicht: Herzen, Magie, Rubine, Bomben, Pfeile und Gegenstände der ersten Datei
