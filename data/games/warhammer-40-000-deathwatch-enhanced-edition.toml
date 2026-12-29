@@ -1,0 +1,25 @@
+name = "Warhammer 40,000: Deathwatch - Enhanced Edition"
+tab = "Kill team"
+accent = [70, 80, 100]
+kind = "Warhammer 40,000: Deathwatch campaign"
+markers = ["/Kill team/Requisition"]
+subtitle = '''dw_metagame.save from %LOCALAPPDATA%\DeathwatchGame\Saved\SaveGames. Requisition, unopened packs, and the level and experience of each marine. Close the game first.'''
+tiles = [
+    ["Requisition", "/Kill team/Requisition"],
+    ["Marines", "/Kill team/Marines"],
+]
+
+[[sections]]
+title = "Kill team"
+rows = [
+    ["Requisition", "/Kill team/Requisition"],
+    ["Unopened packs", "/Kill team/Unopened packs"],
+]
+
+[[tables]]
+title = "Marines"
+path = "/Marines"
+cols = [
+    ["Level", "/Level"],
+    ["Experience", "/Experience"],
+]
