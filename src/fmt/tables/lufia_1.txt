@@ -1,0 +1,20 @@
+!kind|Lufia & The Fortress of Doom save
+!size|2000
+!slots|800|3
+!text|0|File0
+!sum|u16|u16|8|800|6|6502
+@items|1=Knife|2=Club|3=Mace|4=Dagger|5=Long Knife|6=Short Sword|7=Rod|8=Gladius|9=Glass Robe|10=Bronze Sword|11=Staff|12=Scimitar|13=Rapier|14=Long Sword|15=Long Staff|16=Axe|17=Spear|18=Morning Star|19=Catwhip|20=Battle Axe|21=Hammer Rod|22=Trident|23=Silver Rod|24=Silver Sword|25=Buster Sword|26=Zircon Rod|27=Great Axe|28=Grand Blade|29=Zircon Axe|30=Zircon Sword|31=Broad Sword|32=Broad Rod|33=Luck Blade|34=Gloom Pick|35=Dual Blade|36=Dress|37=Cloth|38=Cloth Armor|39=Robe|40=Tan Armor|41=Tan Robe|42=Light Armor|43=Light Robe|44=Chain Mail|45=Chain Cloth|46=Plate Cloth|47=Bronze Armor|48=Quilted Silk|49=Half Mail|50=Bronze Robe|51=Silver Armor|52=Silver Robe|53=Plate Mail|54=Zircon Robe|55=Zircon Armor|56=Clear Silk|57=Bracelet|58=Tan Shield|59=Wood Shield|60=Buckler|61=Wood Wrist|62=Kite Shield|63=Round Shield|64=Round Wrist|65=Bronze Shield|66=Tower Shield|67=Large Shield|68=Silver Wrist|69=Silver Plate|70=Zircon Wrist|71=Zircon Plate|72=Cloth Helm|73=Tan Helm|74=Hair Band|75=Wood Helm|76=Glass Cap|77=Bronze Helm|78=Red Beret|79=Iron Helm|80=Plate Cap|81=Plate Helm|82=Glass Beret|83=Silver Helm|84=Sakret|85=Zircon Beret|86=Zircon Helm|87=Sandal|88=Cloth Shoes|89=Tan Shoes|90=Spike Shoes|91=Heeled Shoes|92=Wind Shoes|93=Wind Heels|94=Knife Shoes|95=Needle Heels|96=Sonic Shoes|97=Sonic Heels|98=Sword Shoes|99=Cat Heels|100=Mach Shoes|101=Mach Heels|102=Power Ring|103=HiPower Ring|104=Daze Ring|105=Hi Daze Ring|106=Mind Ring|107=Sonic Ring|108=Mach Ring|109=Undead Ring|110=Ghost Ring|111=Dragon Ring|112=Sea Ring|113=Fly Ring|114=Water Ring|115=Fire Ring|116=Ice Ring|117=Electro Ring|118=Flash Ring|119=Flame Ring|121=Blast Ring|122=Frost Ring|123=Might Armor|124=Might Shield|125=Might Helmet|126=Gloom Ring|127=Gloom Voice|129=Bronze Breast|130=Carbo Sword|131=Carbo Plate|132=Carbo Shield|133=Carbo Helm|134=Carbo Cap|135=Gloom Guard|136=Diamond Ring|137=Engage Ring|138=Monster Ring|139=Blue Ring|140=Yellow Ring|141=Red Ring|142=Purple Ring|143=Green Ring|144=White Ring|145=Black Ring|146=Heavy Ring|147=Wave Ring|148=Potion|149=Hi Potion|150=Ex Potion|151=Hi Magic|152=Ex Magic|153=Antidote|154=Sweet Water|155=Foul Water|156=Awaken|157=Stone Cure|158=Mystery Pin|159=Shriek|160=Swing Wing|161=Magic Guard|162=Power Gourd|163=Mind Gourd|164=Power Potion|165=Spell Potion|166=Speed Potion|167=Mind Potion|168=Great Potion|169=Float|170=Smoke Ball|171=Arrow|172=Mid Arrow|173=Big Arrow|174=Arrows|175=Hi Arrows|176=Ex Arrows|177=Dragon Arrows|178=Sleep Arrow|179=Puzzle Arrow|180=Stun Arrow|181=Gloom Arrow|182=Bomb|183=Hi Bomb|184=Ex Bomb|185=Miracle|186=Revive|187=Pear Cider|188=Sour Cider|189=Lime Cider|190=Plum Cider|191=Apple Cider|193=Brooch|194=Earring|195=Necklace|196=Stuffed Bear|197=Stuffed Dog|198=Stuffed Pig|199=Emerald|200=Opal|201=Goblet|202=Ear Tip|203=Empty Bottle|204=Gown|205=Ribbon|206=Fry Pan|207=Small Knife|208=Pot|209=Chop Block|210=Apron|211=Dragon Egg|212=Crown|213=Secret Map|214=Miracle Gem|215=Silver Wick|216=Royal Statue|217=Silver Tarot|218=Golden Pawn|219=Crown Jewels|220=Wind Flute|221=Escape|222=Magic Jar|223=Dragon Tooth|224=Grilled Newt|225=Poison Pin|226=Might Sword|227=Straw Doll|228=Long Nail|230=Alumina|231=Power Oil|232=Elven Bow|233=Artea's Bow|234=Might Bow|240=Sheran Key|241=Letter|242=Dais Key|243=Shrine Key|244=Pirate Key|245=Light Key|246=Oil Key|247=Green Jade|248=Red Sapphire|249=Blue Jade|250=Purple Newt|251=Glasdar Key|252=Magic Flavor|253=Fairy Kiss
+General>Gold|132|u24|0..9999999
+Party>Hero>Level|1b6|u8|-
+Party>Hero>HP|1c6|u16|-
+Party>Hero>MP|1ce|u16|-
+Party>Lufia>Level|1b7|u8|-
+Party>Lufia>HP|1c8|u16|-
+Party>Lufia>MP|1d0|u16|-
+Party>Aguro>Level|1b8|u8|-
+Party>Aguro>HP|1ca|u16|-
+Party>Aguro>MP|1d2|u16|-
+Party>Jerin>Level|1b9|u8|-
+Party>Jerin>HP|1cc|u16|-
+Party>Jerin>MP|1d4|u16|-
+&Items|13e|2|60|items|0|u8|1|u8|1..99

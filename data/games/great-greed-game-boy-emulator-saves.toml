@@ -1,0 +1,45 @@
+name = "Great Greed (Game Boy, emulator saves)"
+tab = "Party"
+accent = [200, 120, 60]
+kind = "Great Greed save"
+markers = ["/Info/Slots in use"]
+subtitle = "A Game Boy save from an emulator or a cartridge. You can change the gold, HP and MP."
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Gold", "/Slot 1/General/Gold"],
+    ["HP", "/Slot 1/General/HP"],
+    ["Max HP", "/Slot 1/General/Max HP"],
+    ["MP", "/Slot 1/General/MP"],
+    ["Max MP", "/Slot 1/General/Max MP"],
+    ["Strength", "/Slot 1/General/Strength"],
+    ["Defense", "/Slot 1/General/Defense"],
+    ["Speed", "/Slot 1/General/Speed"],
+]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Gold", "/Slot 2/General/Gold"],
+    ["HP", "/Slot 2/General/HP"],
+    ["Max HP", "/Slot 2/General/Max HP"],
+    ["MP", "/Slot 2/General/MP"],
+    ["Max MP", "/Slot 2/General/Max MP"],
+    ["Strength", "/Slot 2/General/Strength"],
+    ["Defense", "/Slot 2/General/Defense"],
+    ["Speed", "/Slot 2/General/Speed"],
+]
+
+[[sections]]
+title = "Slot 3"
+rows = [
+    ["Gold", "/Slot 3/General/Gold"],
+    ["HP", "/Slot 3/General/HP"],
+    ["Max HP", "/Slot 3/General/Max HP"],
+    ["MP", "/Slot 3/General/MP"],
+    ["Max MP", "/Slot 3/General/Max MP"],
+    ["Strength", "/Slot 3/General/Strength"],
+    ["Defense", "/Slot 3/General/Defense"],
+    ["Speed", "/Slot 3/General/Speed"],
+]

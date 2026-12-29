@@ -20,6 +20,7 @@ rows = [
 title = "Comics"
 path = "/Comics"
 name = []
+names = [["#", "Comic {0}"]]
 cols = [["Unlocked", ""]]
 
 [[tables]]
@@ -32,6 +33,7 @@ cols = [["Unlocked", ""]]
 title = "Movies"
 path = "/Movies"
 name = []
+names = [["#", "Movie {0}"]]
 cols = [["Unlocked", ""]]
 
 [[tables]]
@@ -44,16 +46,19 @@ cols = [["Unlocked", ""]]
 title = "Secret photos"
 path = "/Secret photos"
 name = []
+names = [["#", "Photo {0}"]]
 cols = [["Unlocked", ""]]
 
 [[tables]]
 title = "Enemy photos"
 path = "/Enemy photos"
 name = []
+names = [["#", "Photo {0}"]]
 cols = [["Unlocked", ""]]
 
 [[tables]]
 title = "Stage photos"
 path = "/Stage photos"
 name = []
+names = [["#", "Photo {0}"]]
 cols = [["Unlocked", ""]]

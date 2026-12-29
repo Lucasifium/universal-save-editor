@@ -359,6 +359,13 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [bfbb (what the player block of a Battle for Bikini Bottom save holds, level names and sock counts)](https://github.com/bfbbdecomp/bfbb) | bfbbdecomp | CC0-1.0 |
 | [TJ-Ritzs-GT3-Save-Editor (Gran Turismo 3: A-Spec save layout, car codes and names)](https://github.com/TJRitz/TJ-Ritzs-GT3-Save-Editor) | TJ Ritz | Zlib |
 | [fireemblem8u (Fire Emblem: The Sacred Stones order of fields, item, class and chapter numbers)](https://github.com/FireEmblemUniverse/fireemblem8u) | FireEmblemUniverse | facts only (offsets and numbers), credited |
+| [fireemblem6j (Fire Emblem: The Binding Blade order of fields, item, class and chapter numbers)](https://github.com/FireEmblemUniverse/fireemblem6j) | FireEmblemUniverse | facts only (offsets and numbers), credited |
+| [CivOne (Sid Meier's Civilization save layout)](https://github.com/SWY1985/CivOne) | SWY1985 | CC0 1.0 |
+| [Super Famicom Development Wiki (Lufia & The Fortress of Doom save layout, checksum and item numbers)](https://wiki.superfamicom.org/lufia-and-the-fortress-of-doom) | Vegetaman | facts only (offsets and numbers), credited |
+| [Dolphin (addresses in its list of Action Replay codes)](https://github.com/dolphin-emu/dolphin) | Dolphin Emulator Project | facts only (offsets), credited |
+| [Almar's Guides (addresses in its Breath of Fire II and Lagrange Point Action Replay codes)](https://almarsguides.com/) | Almar | facts only (offsets), credited |
+| [coab (Curse of the Azure Bonds order of the fields of a character)](https://github.com/simeonpilgrim/coab) | Simeon Pilgrim | facts only (offsets), credited |
+| [libretro-database (cheat addresses of NES and Game Boy role-playing games)](https://github.com/libretro/libretro-database) | libretro | MIT |
 | [PSX-Star-Ocean-2nd-Story-Save-Format (Star Ocean: The Second Story order of fields)](https://github.com/JNiezgoski/PSX-Star-Ocean-2nd-Story-Save-Format) | JNiezgoski | facts only (offsets and numbers), credited |
 | [XBDE Save Editor (Xenoblade Chronicles: Definitive Edition layout, limits, ids and names)](https://github.com/jinghaihan/xbde-save-editor) | Jing Haihan | MIT |
 | [XC2SaveNETThingy (Xenoblade Chronicles 2 save layout: gold, drivers, item box)](https://github.com/damysteryman/XC2SaveNETThingy) | damysteryman | facts only (offsets), credited |
@@ -580,7 +587,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [umoria (meaning of the values in a Moria save)](https://github.com/dungeons-of-moria/umoria) | Robert A. Koeneke, James E. Wilson and contributors | GPL-3.0-or-later |
 | [ModdingWiki (save layouts of Bio Menace and Kiloblaster, read for facts)](https://moddingwiki.shikadi.net) | ModdingWiki contributors | facts only |
 | [ScummVM Blade Runner engine (Blade Runner save layout)](https://github.com/scummvm/scummvm) | ScummVM team | GPL-3.0 |
-| [ScummVM Wintermute, SAGA, Sky and SCI engines (order of the saved values, script variables and objects of Barrow Hill: The Dark Path, I Have No Mouth, and I Must Scream, Inherit the Earth, Beneath a Steel Sky and Gabriel Knight 1 and 2)](https://github.com/scummvm/scummvm) | ScummVM team | GPL-3.0 |
+| [ScummVM Wintermute, SAGA, Sky and SCI engines (order of the saved values, script variables and objects of Barrow Hill: The Dark Path, Art of Murder: FBI Confidential and the Carol Reed games, I Have No Mouth, and I Must Scream, Inherit the Earth, Beneath a Steel Sky and Gabriel Knight 1 and 2)](https://github.com/scummvm/scummvm) | ScummVM team | GPL-3.0 |
 | [ScummVM adventure engines (save layouts and item names of King's Quest, The Legend of Kyrandia, Myst, Myst III, Buried in Time, Lure of the Temptress, Nancy Drew, Lost Eden and Phantasmagoria: A Puzzle of Flesh)](https://github.com/scummvm/scummvm) | ScummVM team | GPL-3.0 |
 | [sci-scripts (Phantasmagoria save layout and order of the items, read for facts)](https://github.com/sluicebox/sci-scripts) | sluicebox | no licence, facts only |
 | [Medieval-Dynasty-Save-Editor (Medieval Dynasty item names and save layout)](https://github.com/sopleb/Medieval-Dynasty-Save-Editor) | sopleb | MIT |
