@@ -74182,6 +74182,216 @@ Supply 10
 %APPDATA%\\Sword of the Stars - The Pit
 = %APPDATA%\Sword of the Stars - The Pit
 
+Corvus
+= Corvus
+
+Kain
+= Kain
+
+Gauntlets of the Necromancer
+= Gauntlets of the Necromancer
+
+Ethereal Crossbow
+= Ethereal Crossbow
+
+Dragon Claw
+= Dragon Claw
+
+Phoenix Rod
+= Phoenix Rod
+
+Firemace
+= Firemace
+
+Ring of Invincibility
+= Ring of Invincibility
+
+Shadowsphere
+= Shadowsphere
+
+Quartz Flask
+= Quartz Flask
+
+Mystic Urn
+= Mystic Urn
+
+Time Bomb of the Ancients
+= Time Bomb of the Ancients
+
+Wings of Wrath
+= Wings of Wrath
+
+Chaos Device
+= Chaos Device
+
+Silver Shield
+= Silver Shield
+
+Enchanted Shield
+= Enchanted Shield
+
+Game screen: health, armor, ammo, weapons and artifacts
+= Экран игры: здоровье, броня, боеприпасы, оружие и артефакты
+
+A .dsg file from the game folder. Health, armor, ammo, weapons and artifacts. Close the game first.
+= Файл .dsg из папки игры. Здоровье, броня, боеприпасы, оружие и артефакты. Сначала закройте игру.
+
+Game screen: skills of every operative
+= Экран игры: навыки каждого оперативника
+
+Operatives
+= Оперативники
+
+A .cmp file from the Campaigns folder. The skills of every operative. Close the game first.
+= Файл .cmp из папки Campaigns. Навыки каждого оперативника. Сначала закройте игру.
+
+Demolitions
+= Подрывное дело
+
+Self Control
+= Самоконтроль
+
+Observation
+= Наблюдательность
+
+Game screen: health and weapon
+= Экран игры: здоровье и оружие
+
+game.bo2 from the folder of a save. Health and the weapon in hand. Close the game first.
+= game.bo2 из папки сохранения. Здоровье и оружие в руках. Сначала закройте игру.
+
+Game screen: credits and upgrades of every saved game
+= Экран игры: кредиты и улучшения каждого сохранения
+
+The saved games file from the game folder. Credits and the upgrades of every saved game. Close the game first.
+= Файл сохранений из папки игры. Кредиты и улучшения каждого сохранения. Сначала закройте игру.
+
+Race group
+= Группа гонок
+
+Game completed
+= Игра пройдена
+
+Game screen: colors found and chapters finished
+= Экран игры: найденные цвета и пройденные главы
+
+saveData.txt. The colors found and the chapters finished. Close the game first.
+= saveData.txt. Найденные цвета и пройденные главы. Сначала закройте игру.
+
+Step
+= Шаг
+
+Chapters finished
+= Пройдено глав
+
+Colors
+= Цвета
+
+Colors, The Jack Chapter
+= Цвета, The Jack Chapter
+
+Game screen: points and unlocked levels
+= Экран игры: очки и открытые уровни
+
+The points of every level and which levels are open. Close the game first.
+= Очки каждого уровня и какие уровни открыты. Сначала закройте игру.
+
+Game screen: score, cars, tracks and missions
+= Экран игры: счёт, машины, трассы и миссии
+
+The career file from the game folder. Score, cars, tracks and missions. Close the game first.
+= Файл карьеры из папки игры. Счёт, машины, трассы и миссии. Сначала закройте игру.
+
+Championships
+= Чемпионаты
+
+Game screen: skills of every soldier
+= Экран игры: навыки каждого солдата
+
+A campaign file from the game folder. The skills of every soldier. Close the game first.
+= Файл кампании из папки игры. Навыки каждого солдата. Сначала закройте игру.
+
+Missions begun
+= Начато миссий
+
+Combat points
+= Боевые очки
+
+Game screen: state of the story
+= Экран игры: состояние сюжета
+
+The state of the story under the names the game itself uses. Close the game first.
+= Состояние сюжета под именами, которые использует сама игра. Сначала закройте игру.
+
+Entries
+= Записи
+
+Jep's health
+= Здоровье Джепа
+
+Game screen: money, state of puzzles and items
+= Экран игры: деньги, состояние головоломок и предметов
+
+Days counted
+= Сосчитано дней
+
+Game screen: episodes finished
+= Экран игры: пройденные эпизоды
+
+How many episodes you have finished, and the subtitles. Close the game first.
+= Сколько эпизодов пройдено, и субтитры. Сначала закройте игру.
+
+Episodes finished
+= Пройдено эпизодов
+
+Subtitles
+= Субтитры
+
+Game screen: level you play
+= Экран игры: текущий уровень
+
+A game<number>.sav file from the game folder. The level you play. Close the game first.
+= Файл game<номер>.sav из папки игры. Текущий уровень. Сначала закройте игру.
+
+Wand crystals
+= Кристаллы жезла
+
+Ethereal arrows
+= Эфирные стрелы
+
+Claw orbs
+= Сферы когтя
+
+Hellstaff runes
+= Руны адского посоха
+
+Flame orbs
+= Сферы пламени
+
+Mace spheres
+= Шары булавы
+
+Long sword
+= Длинный меч
+
+Long sword 2
+= Длинный меч 2
+
+Scepter
+= Скипетр
+
+Heavy sword
+= Тяжёлый меч
+
+Hand axe
+= Топорик
+
+Heavy axe
+= Тяжёлый топор
+
+game.bo2 in the folder of each save
+= game.bo2 в папке каждого сохранения
+
 Keen
 = Keen
 
