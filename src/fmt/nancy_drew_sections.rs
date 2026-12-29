@@ -9,7 +9,7 @@
 //! - TASKMANAGER: a Lua table with the player's checklist.
 
 use super::bytes::{put32, size_at, u32_at};
-use super::fields::{Builder, Checksum, Choices, Kind};
+use super::fields::{unique, Builder, Checksum, Choices, Kind};
 use super::nancy_drew::KIND;
 use crate::tree::TreeDoc;
 use std::ops::Range;
@@ -340,9 +340,10 @@ fn read(d: &[u8]) -> Option<TreeDoc> {
         }
     }
     if let Some(list) = parts.find("TASKMANAGER").and_then(|p| tasks(d, p)) {
+        let mut seen = vec![];
         for (id, done) in list {
             let number = id.trim_start_matches(|c: char| !c.is_ascii_digit());
-            b.pick_from(&["Tasks", &format!("Task {number}"), "Done"], done, Kind::U8, &both);
+            b.pick_from(&["Tasks", &unique(&mut seen, &format!("Task {number}")), "Done"], done, Kind::U8, &both);
         }
     }
     Some(b.finish_with(KIND, Checksum::None, listed.then_some(write_flags)))
@@ -354,8 +355,9 @@ fn write_flags(out: &mut Vec<u8>, changed: &[(Arc<str>, String)]) -> Result<(), 
         let parts = Parts::read(out).ok_or("the save's parts do not add up")?;
         let part = parts.find("ENGINEFLAGS").ok_or("the save has no list of events")?;
         let names = parts.names(&part, 0).ok_or("the save's list of events does not add up")?;
-        let place = names.partition_point(|(n, _)| *n < &**flag);
-        let found = names.get(place).is_some_and(|(n, _)| *n == &**flag);
+        let there = names.iter().position(|(n, _)| *n == &**flag);
+        let place = there.unwrap_or_else(|| names.partition_point(|(n, _)| *n < &**flag));
+        let found = there.is_some();
         let at = names.get(place).map_or(part.end, |(n, end)| end - n.len() - 4);
         let (count, len) = (names.len(), part.len());
         let more = flag.len() + 4;

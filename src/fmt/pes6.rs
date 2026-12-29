@@ -8,10 +8,9 @@
 //! then the abilities from byte 48 on, seven bits each.
 
 use super::bytes::{le32, put32};
-use super::fields::{Builder, Checksum, Kind};
+use super::fields::{unique, Builder, Checksum, Kind};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
-use std::collections::HashMap;
 
 pub const KIND: &str = "Pro Evolution Soccer 6 option file";
 const SIZE: usize = 1_191_936;
@@ -140,12 +139,10 @@ fn name(d: &[u8]) -> Option<String> {
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let plain = open(d)?;
     let mut b = Builder::new(&plain);
-    let mut seen: HashMap<String, usize> = HashMap::new();
+    let mut seen = vec![];
     for at in (1..LAST).map(|n| PLAYERS + n * PLAYER) {
         let Some(name) = name(&plain[at..]) else { continue };
-        let nth = seen.entry(name.clone()).or_default();
-        *nth += 1;
-        let row = if *nth == 1 { name } else { format!("{name} ({nth})") };
+        let row = unique(&mut seen, &name);
         b.bits(&["Players", &row, "Age"], at + 112, Kind::U16, 9, 5, 15, 15, 46);
         b.bits(&["Players", &row, "Height (cm)"], at + 88, Kind::U8, 0, 6, 148, 148, 211);
         for (byte, label) in ABILITIES {

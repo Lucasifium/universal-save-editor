@@ -99,7 +99,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     b.info(&["Game", "Title"], if d.len() == SIZE { "Dungeon Keeper" } else { "Deeper Dungeons" });
     let gold = u32_at(d, start + 0xAF9).unwrap_or(0);
     let stored = i64::from(gold) - i64::from(u32_at(d, start + 0xAFD).unwrap_or(0));
-    b.ranged(&["Game", "Gold"], start + 0xAF9, Kind::I32, stored, GOLD_MAX);
+    b.ranged(&["Game", "Gold"], start + 0xAF9, Kind::I32, stored, GOLD_MAX.max(gold.into()));
     b.mirror_less(&["Game", "Gold"], start + 0xAFD, stored);
     b.info(&["Game", "Gold in treasure rooms"], stored);
     for (list, at, names) in LISTS {

@@ -57,7 +57,7 @@ fn fighter(b: &mut Builder, path: &[&str], f: &Fighter) {
     b.ranged(&at("MP"), f.now + 2, Kind::U16, 0, most_mp);
     b.ranged(&at("Max MP"), f.base + 12, Kind::U16, 1, 9999);
     for (i, name) in STATS.into_iter().enumerate() {
-        b.ranged(&at(name), f.base + 2 * i, Kind::U16, 1.max(1 - more[i]), 999.min(999 - more[i]));
+        b.ranged(&at(name), f.base + 2 * i, Kind::U16, 1.max(1 - more[i]).min(word(f.base + 2 * i)), 999.min(999 - more[i]));
         b.mirror_less(&at(name), f.stats + 2 * i, -more[i]);
     }
     for i in 0..8 {

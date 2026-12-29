@@ -173,7 +173,8 @@ fn read(d: &[u8], outer: &[u8]) -> Option<TreeDoc> {
         let mut seen = vec![];
         for at in part(d, bag.clone(), kind)?.step_by(len) {
             let Some(name) = u32_at(d, at + 4).and_then(|id| names.get(&id)) else { continue };
-            let least = if kind == 5 { u32_at(d, at + 12)?.max(1) } else { u32_at(d, at + 8)?.min(1) };
+            let count = u32_at(d, at + 8)?;
+            let least = if kind == 5 { u32_at(d, at + 12)?.max(1) } else { 1 }.min(count).min(99);
             b.ranged(&[list, &unique(&mut seen, name), "Count"], at + 8, Kind::U32, least.into(), 99);
         }
     }
