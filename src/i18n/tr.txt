@@ -39906,8 +39906,8 @@ Common places emulators and games keep save files:
 Common places games keep save files on this PC:
 = Oyunların bu bilgisayarda kayıt dosyalarını sıkça tuttuğu yerler:
 
-{0} games, {1} of them with a screen of their own: Elden Ring, Baldur's Gate, Mass Effect, Final Fantasy, Stardew Valley, Terraria, Cyberpunk 2077 and many more · Pokémon Gen I–III (emulator saves) · {2}
-= {0} oyun, bunların {1} tanesinin kendi ekranı var: Elden Ring, Baldur's Gate, Mass Effect, Final Fantasy, Stardew Valley, Terraria, Cyberpunk 2077 ve çok daha fazlası · Pokémon Gen I–III (emülatör kayıtları) · {2}
+Supports {0}+ PC games and {1}+ console games, {2} of them with a screen of their own: Elden Ring, Baldur's Gate, Mass Effect, Final Fantasy, Stardew Valley, Terraria, Cyberpunk 2077 and many more · Pokémon Gen I–III (emulator saves) · {3}
+= {0}+ PC oyununu ve {1}+ konsol oyununu destekler, {2} tanesinin kendi ekranı var: Elden Ring, Baldur's Gate, Mass Effect, Final Fantasy, Stardew Valley, Terraria, Cyberpunk 2077 ve çok daha fazlası · Pokémon Gen I–III (emülatör kayıtları) · {3}
 
 the full list is on the website
 = tam liste web sitesinde
@@ -70304,6 +70304,609 @@ Game screen: health, medipacks, flares and shotgun shells
 the game's save folder
 = oyunun kayıt klasörü
 
+Sprint stamina
+= Koşu dayanıklılığı
+
+Breath-holding stamina
+= Nefes tutma dayanıklılığı
+
+Primary weapon durability
+= Ana silahın dayanıklılığı
+
+Contact grenades
+= Temaslı el bombaları
+
+Handguns
+= Tabancalar
+
+Last zone open
+= Açık olan son bölge
+
+Last scene open
+= Açık olan son sahne
+
+Drones destroyed
+= Yok edilen dronlar
+
+Anar-Chi
+= Anar-Chi
+
+Luminaries
+= Işıklar
+
+Held
+= Eldeki
+
+Smash dash
+= Kırma atılışı
+
+Ghost dash
+= Hayalet atılışı
+
+Spice (tens of kg)
+= Baharat (10 kg'lık birim)
+
+Spice skill
+= Baharat becerisi
+
+Military skill
+= Askerî beceri
+
+Ecology skill
+= Ekoloji becerisi
+
+People (tens)
+= Kişi (onluk)
+
+Troop equipment
+= Birlik donanımı
+
+Harvesters
+= Hasat makineleri
+
+Ornithopters
+= Ornitopterler
+
+Krys knives
+= Krys bıçakları
+
+Laser guns
+= Lazer silahları
+
+Weirding modules
+= Weirding modülleri
+
+Atomics
+= Atom silahları
+
+Bulbs
+= Soğanlar
+
+Spice field
+= Baharat sahası
+
+Spice density
+= Baharat yoğunluğu
+
+A save of the Amiga or Atari ST version, or of GLFrontier. Close the game first.
+= Amiga veya Atari ST sürümünün ya da GLFrontier'in bir kaydı. Önce oyunu kapat.
+
+Federal points
+= Federasyon puanı
+
+Imperial points
+= İmparatorluk puanı
+
+Registration
+= Tescil numarası
+
+Drive
+= Motor
+
+Free cargo space
+= Boş kargo alanı
+
+Laser Cooling Booster
+= Lazer soğutucu
+
+Auto Refueller
+= Otomatik yakıt ikmali
+
+Military Cameras
+= Askerî kameralar
+
+ECM System
+= ECM sistemi
+
+Fuel Scoop
+= Yakıt toplayıcı
+
+Autopilot
+= Otopilot
+
+Radar Mapper
+= Radar haritalayıcı
+
+Naval ECM System
+= Donanma ECM sistemi
+
+Hyperspace Cloud Analyser
+= Hiperuzay bulutu çözümleyici
+
+Fighter Launch Device
+= Avcı fırlatma düzeneği
+
+Energy Bomb
+= Enerji bombası
+
+Escape Capsule
+= Kaçış kapsülü
+
+Energy Booster Unit
+= Enerji güçlendirici
+
+Cargo Scoop Conversion
+= Kargo toplayıcı dönüşümü
+
+Atmospheric Shielding
+= Atmosfer kalkanı
+
+Animal empathy
+= Hayvan empatisi
+
+Bluff
+= Blöf
+
+Disable device
+= Düzenek bozma
+
+Knowledge (arcana)
+= Bilgi (gizem)
+
+Move silently
+= Sessiz yürüme
+
+Open lock
+= Kilit açma
+
+Use magic device
+= Büyülü eşya kullanma
+
+Wilderness lore
+= Yaban bilgisi
+
+Cogs collected
+= Toplanan dişliler
+
+Blocks collected
+= Toplanan bloklar
+
+Blocks built
+= Yapılan bloklar
+
+Blue crates smashed
+= Kırılan mavi kasalar
+
+Cogs
+= Dişliler
+
+Time trial unlocked
+= Zamana karşı mod açık
+
+Pickups
+= Alınan nesneler
+
+Extra sectors
+= Ek sektörler
+
+Neighborhood skill points
+= Mahalle beceri puanı
+
+Rewire kits
+= Kablo kitleri
+
+Remnants and relics
+= Kalıntılar ve yadigârlar
+
+Hand moves
+= El teknikleri
+
+Leg moves
+= Ayak teknikleri
+
+Throws
+= Fırlatma teknikleri
+
+Capsule toys
+= Kapsül oyuncakları
+
+Tour of duty score
+= Görev turu puanı
+
+Corellian Cross
+= Corellian Cross
+
+Mantooine Medallion
+= Mantooine Medallion
+
+Star of Alderaan
+= Star of Alderaan
+
+Pilot Proving Ground
+= Pilot deneme alanı
+
+Tours of duty
+= Görev turları
+
+Historical missions
+= Tarihî görevler
+
+Tour missions
+= Tur görevleri
+
+Hiryu
+= Hiryu
+
+Close the browser first.
+= Önce tarayıcıyı kapatın.
+
+The save you export in the options, as a text file. Close the game first.
+= Seçeneklerden dışa aktarılan kayıt, metin dosyası olarak. Önce oyunu kapat.
+
+Infinity gems
+= Sonsuzluk taşları
+
+Active infinity tokens
+= Etkin sonsuzluk jetonları
+
+Inactive infinity tokens
+= Etkin olmayan sonsuzluk jetonları
+
+Highest cleared level
+= Geçilen en yüksek bölüm
+
+Valor points
+= Cesaret puanı
+
+Stars found
+= Bulunan yıldızlar
+
+Story objects found
+= Bulunan hikâye nesneleri
+
+Jump force
+= Zıplama gücü
+
+Turok
+= Turok
+
+Life force
+= Yaşam gücü
+
+Tek arrows
+= Tek okları
+
+Explosive shells
+= Patlayıcı fişekler
+
+Tek bow
+= Tek yayı
+
+Front weapon power
+= Ön silahın gücü
+
+Rear weapon power
+= Arka silahın gücü
+
+Game screen: health, ammo, grenades, skills and unlocked weapons
+= Oyun ekranı: can, cephane, el bombaları, beceriler ve açılan silahlar
+
+Game screen: the scene you go on from and the chapters that are open
+= Oyun ekranı: devam edilen sahne ve açık bölümler
+
+Game screen: credits, weapon upgrades, mission stars and scores
+= Oyun ekranı: kredi, silah yükseltmeleri, görev yıldızları ve puanları
+
+Game screen: cash, followers, skill points and stats of each fighter, and the bag
+= Oyun ekranı: her dövüşçünün parası, takipçileri, beceri puanı ve özellikleri ile çanta
+
+Game screen: luminaries and Dawn's abilities
+= Oyun ekranı: ışıklar ve Dawn'ın yetenekleri
+
+Game screen: spice, Fremen troops and the equipment in every place
+= Oyun ekranı: baharat, Fremen birlikleri ve her yerdeki donanım
+
+Game screen: money, kills, the ship, its fuel and equipment
+= Oyun ekranı: para, düşürülen gemiler, gemi, yakıtı ve donanımı
+
+The savs folder of GLFrontier
+= GLFrontier'in savs klasörü
+
+Game screen: party gold, reputation, and each character's experience, hit points, abilities and skills
+= Oyun ekranı: grubun altını ve itibarı ile her karakterin deneyimi, canı, nitelikleri ve becerileri
+
+Game screen: cogs, deaths and time trials of each level
+= Oyun ekranı: her bölümün dişlileri, ölümleri ve zamana karşı süreleri
+
+Game screen: lives and score
+= Oyun ekranı: can hakkı ve puan
+
+Game screen: the extra sectors that are open, with best times
+= Oyun ekranı: açık ek sektörler ve en iyi süreler
+
+Game screen: experience, support, medkits, lockpicks, rewire kits, weapons and gear
+= Oyun ekranı: deneyim, destek, sağlık kitleri, maymuncuklar, kablo kitleri, silahlar ve donanım
+
+Game screen: money, tokens, moves and capsule toys
+= Oyun ekranı: para, jetonlar, teknikler ve kapsül oyuncakları
+
+Game screen: rank, medals, training levels and scores, and tour of duty missions
+= Oyun ekranı: rütbe, madalyalar, eğitim seviyeleri ve puanları ile tur görevleri
+
+Game screen: health, difficulty and Hiryu's moves
+= Oyun ekranı: can, zorluk ve Hiryu'nun hareketleri
+
+Game screen: unlocked fighters
+= Oyun ekranı: açılan dövüşçüler
+
+Game screen: gold, tokens, gems, heroes, guardians and spells
+= Oyun ekranı: altın, jetonlar, taşlar, kahramanlar, muhafızlar ve büyüler
+
+The save the game exports in its options
+= Oyunun seçeneklerden dışa aktardığı kayıt
+
+Game screen: stars and jump height
+= Oyun ekranı: yıldızlar ve zıplama yüksekliği
+
+Game screen: lives, life force, ammunition and weapons
+= Oyun ekranı: can hakkı, yaşam gücü, cephane ve silahlar
+
+Game screen: cash, weapon power and difficulty of every save
+= Oyun ekranı: her kaydın parası, silah gücü ve zorluğu
+
+Game screen: gold and lumber
+= Oyun ekranı: altın ve kereste
+
+Club and mace
+= Sopa ve gürz
+
+Shield battle
+= Kalkanla dövüş
+
+Attack magic
+= Saldırı büyüsü
+
+Defense magic
+= Savunma büyüsü
+
+Charm magic
+= Tılsım büyüsü
+
+Money (hellers)
+= Para (heller)
+
+Max life points
+= Azami yaşam puanı
+
+Astral points
+= Astral puan
+
+Max astral points
+= Azami astral puan
+
+Negative attributes
+= Olumsuz özellikler
+
+Superstition
+= Batıl inanç
+
+Acrophobia
+= Yükseklik korkusu
+
+Claustrophobia
+= Kapalı alan korkusu
+
+Avarice
+= Açgözlülük
+
+Necrophobia
+= Ölü korkusu
+
+Curiosity
+= Merak
+
+Violent temper
+= Öfke
+
+Cutting weapons
+= Kesici silahlar
+
+Pointed weapons
+= Delici silahlar
+
+Pole arms
+= Sırıklı silahlar
+
+Thrown weapons
+= Fırlatma silahları
+
+Physical control
+= Beden kontrolü
+
+Self control
+= Öz denetim
+
+Hiding
+= Saklanma
+
+Carousing
+= İçki içme
+
+Converting
+= Dine döndürme
+
+Seduction
+= Baştan çıkarma
+
+Lying
+= Yalan söyleme
+
+Appraising
+= Değer biçme
+
+Binding
+= Bağlama
+
+Orientation
+= Yön bulma
+
+Herb lore
+= Bitki bilgisi
+
+Ancient tongues
+= Eski diller
+
+Geography
+= Coğrafya
+
+History
+= Tarih
+
+Rituals
+= Ayinler
+
+Read and write
+= Okuma yazma
+
+Tongues
+= Diller
+
+Craft
+= Zanaat
+
+Train animals
+= Hayvan eğitme
+
+Cheating
+= Hile yapma
+
+Treat disease
+= Hastalık tedavisi
+
+Locks
+= Kilitler
+
+Danger sense
+= Tehlike hissi
+
+Game screen: each character's money, life points, attributes and skills
+= Oyun ekranı: her karakterin parası, yaşam puanı, özellikleri ve becerileri
+
+Game screen: gold, fame, attributes, skills and unspent points
+= Oyun ekranı: altın, ün, özellikler, beceriler ve harcanmamış puanlar
+
+Game screen: money, the characters and the bag
+= Oyun ekranı: para, karakterler ve çanta
+
+Game screen: Drake's attributes, hit points and skills
+= Oyun ekranı: Drake'in özellikleri, can puanı ve becerileri
+
+Weapon use
+= Silah kullanımı
+
+Detect magic
+= Büyü sezme
+
+Trigger
+= Tetikleme
+
+Dazzle
+= Göz kamaştırma
+
+Zap
+= Zap
+
+Calm
+= Sakinleştirme
+
+Flame dart
+= Alev oku
+
+Fetch
+= Getirme
+
+Food rations
+= Yiyecek tayını
+
+Magic mushrooms
+= Büyülü mantarlar
+
+Mana potions
+= Mana iksirleri
+
+Vigor potions
+= Dinçlik iksirleri
+
+Times
+= Kaç kez
+
+Blessings
+= Kutsamalar
+
+Callings
+= Çağrılar
+
+Boss kills while blessed
+= Kutsamayla yenilen bölüm sonu canavarları
+
+Game screen: the hero's attributes, skills, spells, money and items
+= Oyun ekranı: kahramanın özellikleri, becerileri, büyüleri, parası ve eşyaları
+
+Game screen: runs, aspects, weapons, seeds, blessings, relics and boss kills
+= Oyun ekranı: turlar, görünümler, silahlar, tohumlar, kutsamalar, yadigârlar ve yenilen bölüm sonu canavarları
+
+Robe
+= Cübbe
+
+Scarf length
+= Atkı uzunluğu
+
+Journeys
+= Yolculuklar
+
+Symbol
+= Sembol
+
+Journeys completed
+= Tamamlanan yolculuklar
+
+Symbols found
+= Bulunan semboller
+
+Symbol 1
+= Sembol 1
+
+Symbol 2
+= Sembol 2
+
+Symbol 3
+= Sembol 3
+
+Symbol 4
+= Sembol 4
+
+Game screen: robe, scarf length, symbols found and journeys completed
+= Oyun ekranı: cübbe, atkı uzunluğu, bulunan semboller ve tamamlanan yolculuklar
+
+Close the game first. The values before this adventure come back when you leave it unfinished.
+= Önce oyunu kapat. Macerayı bitirmeden bırakırsan bu maceradan önceki değerler geri gelir.
+
+Before this adventure
+= Bu maceradan önce
+
+Game screen: coins, stars, score and the size of the bag
+= Oyun ekranı: paralar, yıldızlar, skor ve çantanın boyutu
+
 Opens with every value of the progress file by name: stars, scores and challenges of each level, unlocked parts and sandboxes
 = İlerleme dosyasındaki her değeri adıyla açar: her bölümün yıldızları, puanları ve görevleri, açılan parçalar ve serbest modlar
 
@@ -70955,8 +71558,8 @@ Careers and sandboxes from %USERPROFILE%\Saved Games\Frontier Developments\Juras
 Chitose
 = Chitose
 
-CommanderSlot000.sav from %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames. The officers of your station: their trait, missions, years of service and stress. Stress runs from 0 to 1 and is only in the file for officers who have some. Close the game first.
-= %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames içindeki CommanderSlot000.sav. Karakolunuzdaki memurlar: özellik, görevler, hizmet yılı ve stres. Stres 0 ile 1 arasındadır ve dosyada yalnızca stresi olan memurlarda bulunur. Önce oyunu kapatın.
+CommanderSlot000.sav from %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames. The officers of your station: their trait, missions, years of service and stress. Stress runs from 0 to 1 and is only in the file for officers who have some. A file with the game's checksum in it opens for viewing only. Close the game first.
+= %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames içindeki CommanderSlot000.sav. Karakolunuzdaki memurlar: özellik, görevler, hizmet yılı ve stres. Stres 0 ile 1 arasındadır ve dosyada yalnızca stresi olan memurlarda bulunur. Oyunun sağlama toplamını içeren dosya yalnızca görüntülenebilir. Önce oyunu kapatın.
 
 Crazy Delivery, course {0}
 = Crazy Delivery, parkur {0}
@@ -70976,8 +71579,8 @@ Game screen: every character's traits and trait points, archetype levels, materi
 Game screen: money, the upgrades of the Goromaru and the best scores of the minigames. The save is decrypted, with its checksum kept right
 = Oyun ekranı: para, Goromaru'nun yükseltmeleri ve mini oyunların en iyi puanları. Kaydın şifresi çözülür, sağlama toplamı doğru kalır
 
-Game screen: the best rating, best time and times completed of every mission (LevelStats.sav), and the missions and grades that open rewards (MetaGameProfile.sav). Commander mode (CommanderSlot000.sav): every officer's trait, missions, years of service and stress
-= Oyun ekranı: her görevin en iyi puanı, en iyi süresi ve tamamlanma sayısı (LevelStats.sav) ile ödülleri açan görevler ve notlar (MetaGameProfile.sav). Komutan modu (CommanderSlot000.sav): her memurun özelliği, görevleri, hizmet yılı ve stresi
+Game screen: the best rating, best time and times completed of every mission (LevelStats.sav), and the missions and grades that open rewards (MetaGameProfile.sav). Commander mode (CommanderSlot000.sav): every officer's trait, missions, years of service and stress (a file with the game's checksum in it can only be viewed)
+= Oyun ekranı: her görevin en iyi puanı, en iyi süresi ve tamamlanma sayısı (LevelStats.sav) ile ödülleri açan görevler ve notlar (MetaGameProfile.sav). Komutan modu (CommanderSlot000.sav): her memurun özelliği, görevleri, hizmet yılı ve stresi (oyunun sağlama toplamını içeren dosya yalnızca görüntülenebilir)
 
 Game screen: the best score and best time of every mission, on normal and on hard. The save's encryption and checksum are redone on write
 = Oyun ekranı: her görevin normal ve zor seviyedeki en iyi puanı ve en iyi süresi. Kaydın şifrelemesi ve sağlama toplamı yazarken yeniden yapılır
@@ -71098,3 +71701,6 @@ profile.sav from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, in the folder named af
 
 save_0.sav, save_1.sav and so on from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, in the folder named after your account: one file for each character. Shows the places, bosses and items that the campaign and the adventure rolled, and the area each is in. A new difficulty counts for the world as it is, without a new roll. Close the game first.
 = %LOCALAPPDATA%\Remnant2\Saved\SaveGames içinde, hesabınızın adını taşıyan klasördeki save_0.sav, save_1.sav ve devamı: her karakter için bir dosya. Kampanyada ve macerada çıkan yerleri, patronları ve eşyaları ve her birinin bulunduğu bölgeyi gösterir. Yeni zorluk, dünya yeniden kurulmadan olduğu haliyle geçerli olur. Önce oyunu kapatın.
+
+This commander file has a checksum from the game that the editor can't work out again, so it opens for viewing only.
+= Bu komutan dosyasında oyunun, düzenleyicinin yeniden hesaplayamadığı bir sağlama toplamı var; bu yüzden yalnızca görüntülenebilir.

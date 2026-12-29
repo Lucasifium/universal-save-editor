@@ -1,5 +1,5 @@
-//! Command & Conquer saves: the first game, Red Alert, Red Alert 2, Yuri's Revenge and Generals
-//! Zero Hour. All keep the game's own objects, so the money sits at a fixed place in each
+//! Command & Conquer saves: the first game, Tiberian Sun, Red Alert, Red Alert 2, Yuri's Revenge
+//! and Generals Zero Hour. All keep the game's own objects, so the money sits at a fixed place in each
 //! side's record. Layouts follow the source code that Electronic Arts published under the
 //! GPL-3.0 (Tiberian Dawn, Red Alert, Generals Zero Hour); Red Alert 2 and Yuri's Revenge from
 //! saves.
@@ -367,32 +367,71 @@ impl Backend for Yuri {
     }
 }
 
-/// Where a side keeps its name, whether it is the player's, and its credits: Red Alert 2 1.006
-/// and Yuri's Revenge 1.001.
-const SIDE_LAYOUTS: [(&str, usize, usize, usize); 2] = [(RED_ALERT_2, 89_828, 0x138, 0x250), (YURI, 90_104, 0x1F0, 0x310)];
+pub const TIBERIAN_SUN: &str = "Tiberian Sun save";
+/// The class id in front of every kind of side in Tiberian Sun.
+const SUN_TYPE: [u8; 16] = [0x28, 0x39, 0xD4, 0x1D, 0x6B, 0x04, 0xD2, 0x11, 0xAC, 0xA4, 0x00, 0x60, 0x08, 0x05, 0x5B, 0xB5];
 
-/// Red Alert 2 and Yuri's Revenge: a compound file whose CONTENTS stream is packed with LZO.
+/// Where a side keeps its number, its name, whether it is the player's, and its credits.
+#[derive(Clone, Copy)]
+struct SideLayout {
+    kind: &'static str,
+    number: usize,
+    name: SideName,
+    yours: usize,
+    credits: usize,
+}
+
+#[derive(Clone, Copy)]
+enum SideName {
+    Own(usize),
+    /// In the record of its kind, found by the address both keep: here in the side, and the name
+    /// in the other record, which starts with that address.
+    Kind(usize, usize),
+}
+
+/// Red Alert 2 1.006, Yuri's Revenge 1.001 and Tiberian Sun 2.03. The last follows TS++
+/// (GPL-3.0; see THIRD_PARTY_NOTICES.md).
+const SIDE_LAYOUTS: [SideLayout; 3] = [
+    SideLayout { kind: RED_ALERT_2, number: 0x34, name: SideName::Own(89_828), yours: 0x138, credits: 0x250 },
+    SideLayout { kind: YURI, number: 0x34, name: SideName::Own(90_104), yours: 0x1F0, credits: 0x310 },
+    SideLayout { kind: TIBERIAN_SUN, number: 0x24, name: SideName::Kind(0x28, 0x18), yours: 0xC8, credits: 0x1A8 },
+];
+
+/// The place of a side's name.
+fn side_name(inner: &[u8], side: usize, name: SideName) -> Option<usize> {
+    match name {
+        SideName::Own(at) => Some(side + at),
+        SideName::Kind(address, at) => {
+            let mark = [&SUN_TYPE[..], inner.get(side + address..side + address + 4)?].concat();
+            memchr::memmem::find(inner, &mark).map(|n| n + SUN_TYPE.len() + at)
+        }
+    }
+}
+
+/// Red Alert 2, Yuri's Revenge and Tiberian Sun: a compound file whose CONTENTS stream is packed
+/// with LZO.
 fn yuri(d: &[u8]) -> Option<TreeDoc> {
     let all = streams(d)?;
     let inner = yuri_unpack(&yuri_packed(d, all.get("CONTENTS")?))?;
     SIDE_LAYOUTS.into_iter().find_map(|l| sides(d, &inner, l))
 }
 
-fn sides(d: &[u8], inner: &[u8], (kind, name_at, yours_at, credits_at): (&str, usize, usize, usize)) -> Option<TreeDoc> {
+fn sides(d: &[u8], inner: &[u8], l: SideLayout) -> Option<TreeDoc> {
     let mut at = vec![];
     let mut editable = HashMap::new();
     let mut yours = None;
     let mut others = Map::new();
     let mut names = HashSet::new();
     for (i, side) in memchr::memmem::find_iter(inner, &YURI_SIDE).map(|n| n + 16).enumerate() {
-        let name = inner.get(side + name_at..side + name_at + 21)?;
+        let name_at = side_name(inner, side, l.name)?;
+        let name = inner.get(name_at..name_at + 21)?;
         let name = std::str::from_utf8(&name[..memchr::memchr(0, name)?]).ok().filter(|n| !n.is_empty() && n.chars().all(|c| !c.is_control()))?;
-        if u32_at(inner, side + 0x34)? as usize != i || inner[side + yours_at] > 1 || i > 255 {
+        if u32_at(inner, side + l.number)? as usize != i || *inner.get(side + l.yours)? > 1 || i > 255 {
             return None;
         }
-        let credits = i64::from(u32_at(inner, side + credits_at)? as i32);
+        let credits = i64::from(u32_at(inner, side + l.credits)? as i32);
         let row = Map::from_iter([("Name".to_string(), name.into()), ("Credits".to_string(), credits.into())]);
-        let path = if inner[side + yours_at] == 1 {
+        let path = if inner[side + l.yours] == 1 {
             if yours.replace(row).is_some() {
                 return None;
             }
@@ -409,11 +448,11 @@ fn sides(d: &[u8], inner: &[u8], (kind, name_at, yours_at, credits_at): (&str, u
             continue;
         };
         editable.insert(path, at.len());
-        at.push(side + credits_at);
+        at.push(side + l.credits);
     }
     let view = Map::from_iter([("Your side".to_string(), Value::Object(yours?)), ("Other sides".to_string(), Value::Object(others))]);
     let backend = Yuri { file: Arc::new(d.to_vec()), at };
-    Some(TreeDoc::new(Value::Object(view), editable, kind, Box::new(backend)).with_note(crate::i18n::tx(NOTE)))
+    Some(TreeDoc::new(Value::Object(view), editable, l.kind, Box::new(backend)).with_note(crate::i18n::tx(NOTE)))
 }
 
 pub const GENERALS: &str = "Generals Zero Hour save";
@@ -572,15 +611,21 @@ mod tests {
         assert!(parse(&bad).is_none());
     }
 
-    fn yuri_save((_, name_at, yours_at, credits_at): (&str, usize, usize, usize)) -> Vec<u8> {
+    fn yuri_save(l: SideLayout) -> Vec<u8> {
         let mut inner = vec![0u8; 4 * YURI_BLOCK];
         for (i, (name, you, credits)) in [("Americans", 1, 10_000), ("Alliance", 0, 0)].into_iter().enumerate() {
             let at = 1000 + i * 91_000;
             inner[at..at + 16].copy_from_slice(&YURI_SIDE);
-            put(&mut inner, at + 16 + 0x34, i as i32);
-            inner[at + 16 + yours_at] = you;
-            put(&mut inner, at + 16 + credits_at, credits);
-            inner[at + 16 + name_at..][..name.len()].copy_from_slice(name.as_bytes());
+            put(&mut inner, at + 16 + l.number, i as i32);
+            inner[at + 16 + l.yours] = you;
+            put(&mut inner, at + 16 + l.credits, credits);
+            if let SideName::Kind(address, _) = l.name {
+                put(&mut inner, at + 16 + address, 0x451_0000 + i as i32);
+                inner[100 + 300 * i..116 + 300 * i].copy_from_slice(&SUN_TYPE);
+                put(&mut inner, 116 + 300 * i, 0x451_0000 + i as i32);
+            }
+            let name_at = side_name(&inner, at + 16, l.name).unwrap();
+            inner[name_at..][..name.len()].copy_from_slice(name.as_bytes());
         }
         let mut stream = vec![];
         for part in inner.chunks(YURI_BLOCK) {
@@ -617,11 +662,11 @@ mod tests {
     }
 
     #[test]
-    fn red_alert_2_and_yuris_revenge() {
+    fn red_alert_2_yuris_revenge_and_tiberian_sun() {
         for layout in SIDE_LAYOUTS {
             let d = yuri_save(layout);
             let mut doc = parse(&d).unwrap();
-            assert_eq!(doc.kind_name, layout.0);
+            assert_eq!(doc.kind_name, layout.kind);
             assert_eq!(doc.view, json!({"Your side": {"Name": "Americans", "Credits": 10_000}, "Other sides": {}}));
             assert_eq!(doc.to_bytes().unwrap(), d);
             doc.set("/Your side/Credits", json!(77_777)).unwrap();

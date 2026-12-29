@@ -1,0 +1,46 @@
+name = "Frontier: Elite II"
+tab = "Commander"
+accent = [90, 140, 220]
+kind = "Frontier: Elite II save"
+markers = ["/Commander/Money", "/Ship/Drive"]
+subtitle = '''A save of the Amiga or Atari ST version, or of GLFrontier. Close the game first.'''
+tiles = [["Money", "/Commander/Money"], ["Kills", "/Commander/Kills"]]
+
+[[sections]]
+title = "Commander"
+rows = [
+    ["Money", "/Commander/Money"],
+    ["Kills", "/Commander/Kills"],
+    ["Federal points", "/Commander/Federal points"],
+    ["Imperial points", "/Commander/Imperial points"],
+]
+
+[[sections]]
+title = "Ship"
+rows = [
+    ["Registration", "/Ship/Registration"],
+    ["Drive", "/Ship/Drive"],
+    ["Fuel", "/Ship/Fuel"],
+    ["Free cargo space", "/Ship/Free cargo space"],
+]
+
+[[sections]]
+title = "Equipment"
+rows = [
+    ["Laser Cooling Booster", "/Equipment/Laser Cooling Booster"],
+    ["Auto Refueller", "/Equipment/Auto Refueller"],
+    ["Military Cameras", "/Equipment/Military Cameras"],
+    ["Scanner", "/Equipment/Scanner"],
+    ["ECM System", "/Equipment/ECM System"],
+    ["Fuel Scoop", "/Equipment/Fuel Scoop"],
+    ["Autopilot", "/Equipment/Autopilot"],
+    ["Radar Mapper", "/Equipment/Radar Mapper"],
+    ["Naval ECM System", "/Equipment/Naval ECM System"],
+    ["Hyperspace Cloud Analyser", "/Equipment/Hyperspace Cloud Analyser"],
+    ["Fighter Launch Device", "/Equipment/Fighter Launch Device"],
+    ["Energy Bomb", "/Equipment/Energy Bomb"],
+    ["Escape Capsule", "/Equipment/Escape Capsule"],
+    ["Energy Booster Unit", "/Equipment/Energy Booster Unit"],
+    ["Cargo Scoop Conversion", "/Equipment/Cargo Scoop Conversion"],
+    ["Atmospheric Shielding", "/Equipment/Atmospheric Shielding"],
+]

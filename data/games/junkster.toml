@@ -1,0 +1,21 @@
+name = "Junkster"
+tab = "Levels"
+accent = [80, 170, 160]
+kind = "Unreal Engine save (JunksterGlobalSave)"
+markers = ["/StatGlobalSave/LevelSummaryData"]
+subtitle = '''Close the game first.'''
+
+[[sections]]
+title = "Progress"
+rows = [
+    ["Cogs collected", "/StatGlobalSave/TotalCogsCollected_Save"],
+    ["Enemies defeated", "/StatGlobalSave/EnemiesDefeated_Save"],
+    ["Blocks collected", "/StatGlobalSave/BlocksCollected_Save"],
+    ["Blocks built", "/StatGlobalSave/JunkBlocksBuilt_Save"],
+    ["Blue crates smashed", "/StatGlobalSave/BlueCratesSmashed_Save"],
+]
+
+[[tables]]
+title = "Levels"
+path = "/StatGlobalSave/LevelSummaryData"
+cols = [["Cogs", "/CogsCollected"], ["Deaths", "/TimesDied"], ["Time trial unlocked", "/TimeTrialUnlocked"], ["Best time", "/TimeTrialBestTime"]]

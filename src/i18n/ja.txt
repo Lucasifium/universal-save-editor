@@ -39912,8 +39912,8 @@ Common places emulators and games keep save files:
 Common places games keep save files on this PC:
 = この PC でゲームがセーブデータを置く主な場所：
 
-{0} games, {1} of them with a screen of their own: Elden Ring, Baldur's Gate, Mass Effect, Final Fantasy, Stardew Valley, Terraria, Cyberpunk 2077 and many more · Pokémon Gen I–III (emulator saves) · {2}
-= {0} 本のゲーム（うち {1} 本は専用画面あり）：Elden Ring、Baldur's Gate、Mass Effect、Final Fantasy、Stardew Valley、Terraria、Cyberpunk 2077 など · ポケモン第1～3世代（エミュレーターのセーブ） · {2}
+Supports {0}+ PC games and {1}+ console games, {2} of them with a screen of their own: Elden Ring, Baldur's Gate, Mass Effect, Final Fantasy, Stardew Valley, Terraria, Cyberpunk 2077 and many more · Pokémon Gen I–III (emulator saves) · {3}
+= PCゲーム{0}本以上と家庭用ゲーム{1}本以上に対応（うち {2} 本は専用画面あり）：Elden Ring、Baldur's Gate、Mass Effect、Final Fantasy、Stardew Valley、Terraria、Cyberpunk 2077 など · ポケモン第1～3世代（エミュレーターのセーブ） · {3}
 
 the full list is on the website
 = 全一覧はウェブサイトにあります
@@ -70305,6 +70305,609 @@ Game screen: health, medipacks, flares and shotgun shells
 the game's save folder
 = ゲームのセーブフォルダー
 
+Sprint stamina
+= ダッシュのスタミナ
+
+Breath-holding stamina
+= 息止めのスタミナ
+
+Primary weapon durability
+= メイン武器の耐久度
+
+Contact grenades
+= 着発手榴弾
+
+Handguns
+= ハンドガン類
+
+Last zone open
+= 開放済みの最後のゾーン
+
+Last scene open
+= 開放済みの最後のシーン
+
+Drones destroyed
+= 破壊したドローン
+
+Anar-Chi
+= Anar-Chi
+
+Luminaries
+= ルミナリー
+
+Held
+= 所持数
+
+Smash dash
+= スマッシュダッシュ
+
+Ghost dash
+= ゴーストダッシュ
+
+Spice (tens of kg)
+= スパイス（10 kg単位）
+
+Spice skill
+= スパイス採掘の腕
+
+Military skill
+= 軍事の腕
+
+Ecology skill
+= 生態学の腕
+
+People (tens)
+= 人数（10人単位）
+
+Troop equipment
+= 部隊の装備
+
+Harvesters
+= ハーベスター
+
+Ornithopters
+= オーニソプター
+
+Krys knives
+= クリスナイフ
+
+Laser guns
+= レーザー銃
+
+Weirding modules
+= ウィアディング・モジュール
+
+Atomics
+= 核兵器
+
+Bulbs
+= 球根
+
+Spice field
+= スパイス畑
+
+Spice density
+= スパイスの濃度
+
+A save of the Amiga or Atari ST version, or of GLFrontier. Close the game first.
+= Amiga版、Atari ST版、GLFrontierのセーブです。先にゲームを終了してください。
+
+Federal points
+= 連邦ポイント
+
+Imperial points
+= 帝国ポイント
+
+Registration
+= 登録番号
+
+Drive
+= ドライブ
+
+Free cargo space
+= 空き貨物スペース
+
+Laser Cooling Booster
+= レーザー冷却ブースター
+
+Auto Refueller
+= 自動給油装置
+
+Military Cameras
+= 軍用カメラ
+
+ECM System
+= ECMシステム
+
+Fuel Scoop
+= 燃料スクープ
+
+Autopilot
+= オートパイロット
+
+Radar Mapper
+= レーダーマッパー
+
+Naval ECM System
+= 海軍ECMシステム
+
+Hyperspace Cloud Analyser
+= ハイパースペース雲分析器
+
+Fighter Launch Device
+= 戦闘機発進装置
+
+Energy Bomb
+= エネルギー爆弾
+
+Escape Capsule
+= 脱出カプセル
+
+Energy Booster Unit
+= エネルギーブースター
+
+Cargo Scoop Conversion
+= 貨物スクープ改造
+
+Atmospheric Shielding
+= 大気圏シールド
+
+Animal empathy
+= 動物共感
+
+Bluff
+= はったり
+
+Disable device
+= 装置無力化
+
+Knowledge (arcana)
+= 知識（神秘学）
+
+Move silently
+= 忍び足
+
+Open lock
+= 開錠
+
+Use magic device
+= 魔法装置使用
+
+Wilderness lore
+= 野外知識
+
+Cogs collected
+= 集めた歯車
+
+Blocks collected
+= 集めたブロック
+
+Blocks built
+= 作ったブロック
+
+Blue crates smashed
+= 壊した青い箱
+
+Cogs
+= 歯車
+
+Time trial unlocked
+= タイムトライアル開放
+
+Pickups
+= 拾った回数
+
+Extra sectors
+= 追加セクター
+
+Neighborhood skill points
+= 地区のスキルポイント
+
+Rewire kits
+= 配線キット
+
+Remnants and relics
+= レムナントとレリック
+
+Hand moves
+= 手技
+
+Leg moves
+= 足技
+
+Throws
+= 投げ技
+
+Capsule toys
+= ガチャガチャ
+
+Tour of duty score
+= 任務期間のスコア
+
+Corellian Cross
+= Corellian Cross
+
+Mantooine Medallion
+= Mantooine Medallion
+
+Star of Alderaan
+= Star of Alderaan
+
+Pilot Proving Ground
+= パイロット訓練場
+
+Tours of duty
+= 任務期間
+
+Historical missions
+= 歴史ミッション
+
+Tour missions
+= 任務期間のミッション
+
+Hiryu
+= Hiryu
+
+Close the browser first.
+= 先にブラウザを閉じてください。
+
+The save you export in the options, as a text file. Close the game first.
+= オプションから書き出したセーブのテキストファイルです。先にゲームを終了してください。
+
+Infinity gems
+= インフィニティジェム
+
+Active infinity tokens
+= 有効なインフィニティトークン
+
+Inactive infinity tokens
+= 無効なインフィニティトークン
+
+Highest cleared level
+= クリア済みの最高レベル
+
+Valor points
+= 勇気ポイント
+
+Stars found
+= 見つけた星
+
+Story objects found
+= 見つけた物語の品
+
+Jump force
+= ジャンプ力
+
+Turok
+= Turok
+
+Life force
+= ライフフォース
+
+Tek arrows
+= テックアロー
+
+Explosive shells
+= 炸裂弾
+
+Tek bow
+= テックボウ
+
+Front weapon power
+= 前部武器の威力
+
+Rear weapon power
+= 後部武器の威力
+
+Game screen: health, ammo, grenades, skills and unlocked weapons
+= ゲーム画面: 体力、弾薬、手榴弾、スキル、解除した武器
+
+Game screen: the scene you go on from and the chapters that are open
+= ゲーム画面: 再開するシーンと開放済みの章
+
+Game screen: credits, weapon upgrades, mission stars and scores
+= ゲーム画面: クレジット、武器の強化、ミッションの星とスコア
+
+Game screen: cash, followers, skill points and stats of each fighter, and the bag
+= ゲーム画面: 各ファイターの所持金、フォロワー、スキルポイント、能力値とバッグ
+
+Game screen: luminaries and Dawn's abilities
+= ゲーム画面: ルミナリーとドーンの能力
+
+Game screen: spice, Fremen troops and the equipment in every place
+= ゲーム画面: スパイス、フレーメン部隊、各地の装備
+
+Game screen: money, kills, the ship, its fuel and equipment
+= ゲーム画面: 所持金、撃墜数、船とその燃料、装備
+
+The savs folder of GLFrontier
+= GLFrontierのsavsフォルダー
+
+Game screen: party gold, reputation, and each character's experience, hit points, abilities and skills
+= ゲーム画面: パーティーの所持金と評判、各キャラクターの経験値、ヒットポイント、能力値、技能
+
+Game screen: cogs, deaths and time trials of each level
+= ゲーム画面: 各レベルの歯車、死亡回数、タイムトライアル
+
+Game screen: lives and score
+= ゲーム画面: 残機とスコア
+
+Game screen: the extra sectors that are open, with best times
+= ゲーム画面: 開放済みの追加セクターとベストタイム
+
+Game screen: experience, support, medkits, lockpicks, rewire kits, weapons and gear
+= ゲーム画面: 経験値、サポート、医療キット、ロックピック、配線キット、武器、装備
+
+Game screen: money, tokens, moves and capsule toys
+= ゲーム画面: 所持金、トークン、技、ガチャガチャ
+
+Game screen: rank, medals, training levels and scores, and tour of duty missions
+= ゲーム画面: 階級、勲章、訓練のレベルとスコア、任務期間のミッション
+
+Game screen: health, difficulty and Hiryu's moves
+= ゲーム画面: 体力、難易度、飛竜の技
+
+Game screen: unlocked fighters
+= ゲーム画面: 解除したファイター
+
+Game screen: gold, tokens, gems, heroes, guardians and spells
+= ゲーム画面: ゴールド、トークン、ジェム、ヒーロー、ガーディアン、呪文
+
+The save the game exports in its options
+= ゲームのオプションから書き出したセーブ
+
+Game screen: stars and jump height
+= ゲーム画面: 星とジャンプの高さ
+
+Game screen: lives, life force, ammunition and weapons
+= ゲーム画面: 残機、ライフフォース、弾薬、武器
+
+Game screen: cash, weapon power and difficulty of every save
+= ゲーム画面: 各セーブの所持金、武器の威力、難易度
+
+Game screen: gold and lumber
+= ゲーム画面: 金と木材
+
+Club and mace
+= 棍棒とメイス
+
+Shield battle
+= 盾の戦い
+
+Attack magic
+= 攻撃魔法
+
+Defense magic
+= 防御魔法
+
+Charm magic
+= 魅惑魔法
+
+Money (hellers)
+= 所持金（ヘラー）
+
+Max life points
+= 最大ライフポイント
+
+Astral points
+= アストラルポイント
+
+Max astral points
+= 最大アストラルポイント
+
+Negative attributes
+= 悪い性質
+
+Superstition
+= 迷信
+
+Acrophobia
+= 高所恐怖症
+
+Claustrophobia
+= 閉所恐怖症
+
+Avarice
+= 強欲
+
+Necrophobia
+= 死者恐怖症
+
+Curiosity
+= 好奇心
+
+Violent temper
+= 短気
+
+Cutting weapons
+= 斬撃武器
+
+Pointed weapons
+= 刺突武器
+
+Pole arms
+= 長柄武器
+
+Thrown weapons
+= 投擲武器
+
+Physical control
+= 身体制御
+
+Self control
+= 自制心
+
+Hiding
+= 隠れる
+
+Carousing
+= 酒豪
+
+Converting
+= 改宗
+
+Seduction
+= 誘惑
+
+Lying
+= 嘘
+
+Appraising
+= 鑑定
+
+Binding
+= 縛り
+
+Orientation
+= 方向感
+
+Herb lore
+= 薬草の知識
+
+Ancient tongues
+= 古代語
+
+Geography
+= 地理
+
+History
+= 歴史
+
+Rituals
+= 儀式
+
+Read and write
+= 読み書き
+
+Tongues
+= 言語
+
+Craft
+= 職人技
+
+Train animals
+= 動物の調教
+
+Cheating
+= いかさま
+
+Treat disease
+= 病気の治療
+
+Locks
+= 錠前
+
+Danger sense
+= 危険察知
+
+Game screen: each character's money, life points, attributes and skills
+= ゲーム画面: 各キャラクターの所持金、ライフポイント、能力値、スキル
+
+Game screen: gold, fame, attributes, skills and unspent points
+= ゲーム画面: ゴールド、名声、能力値、スキル、未使用ポイント
+
+Game screen: money, the characters and the bag
+= ゲーム画面: 所持金、キャラクター、バッグ
+
+Game screen: Drake's attributes, hit points and skills
+= ゲーム画面: ドレイクの能力値、ヒットポイント、スキル
+
+Weapon use
+= 武器の扱い
+
+Detect magic
+= 魔法感知
+
+Trigger
+= トリガー
+
+Dazzle
+= 目くらまし
+
+Zap
+= Zap
+
+Calm
+= 沈静
+
+Flame dart
+= 炎の矢
+
+Fetch
+= 引き寄せ
+
+Food rations
+= 食料
+
+Magic mushrooms
+= 魔法のキノコ
+
+Mana potions
+= マナの薬
+
+Vigor potions
+= 活力の薬
+
+Times
+= 回数
+
+Blessings
+= 祝福
+
+Callings
+= 天命
+
+Boss kills while blessed
+= 祝福中に倒したボス
+
+Game screen: the hero's attributes, skills, spells, money and items
+= ゲーム画面: 主人公の能力値、スキル、呪文、所持金、アイテム
+
+Game screen: runs, aspects, weapons, seeds, blessings, relics and boss kills
+= ゲーム画面: ラン、アスペクト、武器、種、祝福、レリック、倒したボス
+
+Robe
+= ローブ
+
+Scarf length
+= スカーフの長さ
+
+Journeys
+= 旅の回数
+
+Symbol
+= シンボル
+
+Journeys completed
+= 完了した旅
+
+Symbols found
+= 見つけたシンボル
+
+Symbol 1
+= シンボル1
+
+Symbol 2
+= シンボル2
+
+Symbol 3
+= シンボル3
+
+Symbol 4
+= シンボル4
+
+Game screen: robe, scarf length, symbols found and journeys completed
+= ゲーム画面: ローブ、スカーフの長さ、見つけたシンボル、完了した旅
+
+Close the game first. The values before this adventure come back when you leave it unfinished.
+= 先にゲームを終了してください。冒険を途中でやめると、この冒険の前の値に戻ります。
+
+Before this adventure
+= この冒険の前
+
+Game screen: coins, stars, score and the size of the bag
+= ゲーム画面: コイン、スター、スコア、バッグの大きさ
+
 Opens with every value of the progress file by name: stars, scores and challenges of each level, unlocked parts and sandboxes
 = 進行ファイルの全項目を名前付きで表示：各レベルの星、スコア、チャレンジ、解放済みのパーツとサンドボックス
 
@@ -70956,8 +71559,8 @@ Careers and sandboxes from %USERPROFILE%\Saved Games\Frontier Developments\Juras
 Chitose
 = 千歳
 
-CommanderSlot000.sav from %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames. The officers of your station: their trait, missions, years of service and stress. Stress runs from 0 to 1 and is only in the file for officers who have some. Close the game first.
-= %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames の CommanderSlot000.sav。署の隊員の特性、任務数、勤続年数、ストレス。ストレスは 0 から 1 で、たまっている隊員の分だけがファイルにあります。先にゲームを閉じてください。
+CommanderSlot000.sav from %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames. The officers of your station: their trait, missions, years of service and stress. Stress runs from 0 to 1 and is only in the file for officers who have some. A file with the game's checksum in it opens for viewing only. Close the game first.
+= %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames の CommanderSlot000.sav。署の隊員の特性、任務数、勤続年数、ストレス。ストレスは 0 から 1 で、たまっている隊員の分だけがファイルにあります。ゲームのチェックサムが入ったファイルは表示のみです。先にゲームを閉じてください。
 
 Crazy Delivery, course {0}
 = クレイジーデリバリー、コース {0}
@@ -70977,8 +71580,8 @@ Game screen: every character's traits and trait points, archetype levels, materi
 Game screen: money, the upgrades of the Goromaru and the best scores of the minigames. The save is decrypted, with its checksum kept right
 = ゲーム画面: 所持金、ゴロー丸の強化、ミニゲームのベストスコア。セーブは復号して開き、チェックサムも正しく保たれます
 
-Game screen: the best rating, best time and times completed of every mission (LevelStats.sav), and the missions and grades that open rewards (MetaGameProfile.sav). Commander mode (CommanderSlot000.sav): every officer's trait, missions, years of service and stress
-= ゲーム画面: 各ミッションの最高評価、最短時間、クリア回数 (LevelStats.sav) と、報酬を開放するミッションと評価 (MetaGameProfile.sav)。指揮官モード (CommanderSlot000.sav): 各隊員の特性、任務数、勤続年数、ストレス
+Game screen: the best rating, best time and times completed of every mission (LevelStats.sav), and the missions and grades that open rewards (MetaGameProfile.sav). Commander mode (CommanderSlot000.sav): every officer's trait, missions, years of service and stress (a file with the game's checksum in it can only be viewed)
+= ゲーム画面: 各ミッションの最高評価、最短時間、クリア回数 (LevelStats.sav) と、報酬を開放するミッションと評価 (MetaGameProfile.sav)。指揮官モード (CommanderSlot000.sav): 各隊員の特性、任務数、勤続年数、ストレス（ゲームのチェックサムが入ったファイルは表示のみ）
 
 Game screen: the best score and best time of every mission, on normal and on hard. The save's encryption and checksum are redone on write
 = ゲーム画面: 各ミッションのベストスコアとベストタイム（ノーマルとハード）。セーブの暗号化とチェックサムは書き込み時にやり直されます
@@ -71099,3 +71702,6 @@ profile.sav from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, in the folder named af
 
 save_0.sav, save_1.sav and so on from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, in the folder named after your account: one file for each character. Shows the places, bosses and items that the campaign and the adventure rolled, and the area each is in. A new difficulty counts for the world as it is, without a new roll. Close the game first.
 = %LOCALAPPDATA%\Remnant2\Saved\SaveGames のアカウント名のフォルダーにある save_0.sav、save_1.sav など。キャラクターごとに 1 ファイルです。キャンペーンとアドベンチャーで抽選された場所、ボス、アイテムと、それぞれのエリアを表示します。難易度を変えると、抽選し直さずに今の世界にそのまま適用されます。先にゲームを閉じてください。
+
+This commander file has a checksum from the game that the editor can't work out again, so it opens for viewing only.
+= この指揮官ファイルにはエディターで計算し直せないゲームのチェックサムが入っているため、表示のみできます。
