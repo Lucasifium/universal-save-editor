@@ -629,6 +629,8 @@ pub mod mgs1;
 pub mod re4;
 pub mod thps;
 pub mod silent_hill_f;
+pub mod signalis;
+pub mod tabs;
 pub mod silenthill;
 pub mod tekken;
 pub mod dmcps2;
@@ -1091,6 +1093,7 @@ pub mod terraria_world;
 pub mod tomlf;
 pub mod undertale;
 pub mod vampire;
+pub mod vampire_crawlers;
 pub mod valheim;
 pub mod wasteland3;
 pub mod wasteland3_add;
@@ -3654,7 +3657,7 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
         }
         if let Ok(t) = nrbf::parse(d) {
             // GRIME keeps what the player has in one text.
-            return Some(monster_sanctuary::offer(deaths_door::offer(t)).open_texts([("/playerDataJson".to_string(), None)]));
+            return Some(monster_sanctuary::offer(deaths_door::offer(tabs::offer(t))).open_texts([("/playerDataJson".to_string(), None)]));
         }
     }
     if let Ok(t) = nbt::parse(d) {
@@ -3711,12 +3714,17 @@ pub fn parse_binary_late(d: &[u8]) -> Option<TreeDoc> {
 
 /// Is this a JSON save that one of the readers below names and checks?
 pub fn is_json_game(text: &str) -> bool {
-    suikoden::looks(text)
+    suikoden::looks(text) || vampire_crawlers::looks(text) || signalis::looks(text)
 }
 
 /// A JSON save with a reader of its own. Any other JSON is shown as it is.
 pub fn parse_json_game(text: &str) -> Option<TreeDoc> {
-    suikoden::looks(text).then(|| suikoden::parse(text)).flatten()
+    match text {
+        t if suikoden::looks(t) => suikoden::parse(t),
+        t if vampire_crawlers::looks(t) => vampire_crawlers::parse(t),
+        t if signalis::looks(t) => signalis::parse(t),
+        _ => None,
+    }
 }
 
 /// Text formats. Ambiguous ones (YAML, TOML) are only trusted by file extension.

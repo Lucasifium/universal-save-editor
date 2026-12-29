@@ -1943,6 +1943,23 @@ fn show_spec(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
     if s.name == "Timespinner" {
         super::dashboards::grouped(ui, cx, tr("Add items"), "/Add items", tr("Tick something and save; Lunais has it from then on. Only what you don't have yet is listed, and a spell or ring needs its orb first. Items and gear start with one. Keycards and story items are left out."));
     }
+    if s.name == "Bloodstained: Ritual of the Night" {
+        super::dashboards::grouped(ui, cx, tr("Inventory"), "/InventoryData", tr("How many of each thing Miriam has. Worn gear can't go below one. Books and key items can only be looked at."));
+        super::dashboards::grouped(ui, cx, tr("Add items"), "/Add items", tr("Set a count and save; the thing joins the bag. Only what you don't have yet is listed. Key items and books are left out."));
+    }
+    if s.name == "Vampire Crawlers" {
+        super::dashboards::grouped(ui, cx, tr("Upgrades"), "/Upgrades", tr("Each one stops at its highest level in the game."));
+        super::panel(ui, tr("Characters"), |ui| super::ff12::ticks(ui, cx, "/Crawlers", tr("Unlock all characters")));
+    }
+    if s.name == "SIGNALIS" {
+        super::dashboards::grouped(ui, cx, tr("Supplies"), "/Supplies", tr("For a weapon, the number is the rounds loaded in it. Only things that are already in the bag can be changed there; the storage takes any of them."));
+    }
+    if s.name == "Stray" {
+        super::dashboards::grouped(ui, cx, tr("Collection"), "/Collection", tr("Tick a badge or memory and save; it counts as found from then on. Memories can be ticked once you have found your first one. The five that belong to the story are left out."));
+    }
+    if s.name == "Totally Accurate Battle Simulator" {
+        super::dashboards::grouped(ui, cx, tr("Units"), "/Units", tr("Tick a unit and save; it is unlocked from then on. Unlocked units stay ticked."));
+    }
     if s.name == "Lies of P" {
         super::dashboards::grouped(ui, cx, tr("Add items"), "/Add items", tr("Tick an item or set a count and save; it joins your bag. Only items you don't have yet are listed. Weapons, keys and story items are left out."));
     }

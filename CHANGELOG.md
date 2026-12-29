@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+- Bloodstained: Ritual of the Night: a new screen for coins, health and magic, the rank and grade of every shard, and the bag, with weapons, armor, food and materials to add.
+- New game: Over the Hill (the distance of each vehicle, and the areas).
+- New game: SIGNALIS (health, healing items, ammunition and the rounds in each weapon, read from the picture the save is kept in).
+- New game: Stray (badges and memories to tick).
+- New game: Totally Accurate Battle Simulator (secret and legacy units to unlock).
+- New game: Ultimate Chicken Horse (characters, levels and statistics).
+- New game: Vampire Crawlers (coins, power-ups, characters and the gem slots of each card).
 - New game: Antioma (health and coins).
 - New game: Bus World (driver level and experience).
 - New game: Cralon (gold, health, courage, level and experience).

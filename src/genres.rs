@@ -2,6 +2,12 @@
 
 /// (game name as in `games::GAMES`, genre key from `site::GENRES`).
 pub const GAME_GENRES: &[(&str, &str)] = &[
+    ("SIGNALIS", "survival"),
+    ("Stray", "action"),
+    ("Over the Hill", "simulation"),
+    ("Totally Accurate Battle Simulator", "strategy"),
+    ("Ultimate Chicken Horse", "action"),
+    ("Vampire Crawlers", "roguelike"),
     ("10 Million Pixels", "action"),
     ("A Juggler's Tale", "action"),
     ("BIOS", "shooter"),

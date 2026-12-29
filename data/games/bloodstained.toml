@@ -1,0 +1,32 @@
+name = "Bloodstained: Ritual of the Night"
+tab = "Bloodstained"
+accent = [150, 40, 80]
+kind = "Unreal Engine save (PBSaveGameData)"
+markers = ["/Info/TotalCoins", "/InventoryData"]
+subtitle = '''Story_Slot files from %LOCALAPPDATA%\BloodstainedRotN\Saved\SaveGames. Money, health and magic, shards, and everything in the bag. Close the game first.'''
+tiles = [
+    ["Level", "/Info/Level"],
+    ["Coins", "/Info/TotalCoins"],
+    ["Experience", "/StatusData/TotalExperience"],
+]
+
+[[sections]]
+title = "Character"
+rows = [
+    ["Coins", "/Info/TotalCoins"],
+    ["Experience", "/StatusData/TotalExperience"],
+    ["HP", "/StatusData/HitPoint"],
+    ["MP", "/StatusData/MagicPoint"],
+    ["Extra max HP", "/StatusData/AdditionalMaxHP"],
+    ["Extra max MP", "/StatusData/AdditionalMaxMP"],
+    ["Extra max bullets", "/StatusData/AdditionalMaxBullet"],
+]
+
+[[tables]]
+title = "Shards"
+path = "/ShardPossession"
+name = []
+cols = [
+    ["Rank", "/Rank"],
+    ["Grade", "/Grade"],
+]

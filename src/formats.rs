@@ -110,6 +110,10 @@ pub enum Layer {
     OldenEra { around: fmt::olden_era::Around },
     /// 9 Kings: JSON whose values are JSON again, kept in strings.
     NineKings,
+    /// Vampire Crawlers: the data of a file with a checksum over it.
+    VampireCrawlers(Arc<fmt::vampire_crawlers::Around>),
+    /// SIGNALIS: a text kept in the colours of a picture.
+    Signalis(Arc<fmt::signalis::Label>),
     /// Content Warning: named JSON parts joined by `|` under a version line.
     ContentWarning,
     /// Plain names and values in a small layout of their own (see `fmt::forms`).
@@ -345,7 +349,7 @@ pub enum Layer {
     /// JSON with bare `Infinity` / `NaN` numbers (Unity and .NET writers).
     NonFinite,
     /// Bloodstained: Ritual of the Night: GVAS XORed with a counter key stream.
-    Bloodstained { tail: Arc<Vec<u8>> },
+    Bloodstained(Arc<fmt::bloodstained::Around>),
     /// World War Z profile files: zlib with the first four bytes XORed (key from the file name).
     Wwz { seed: u8 },
     /// PAYDAY 2 profile: XOR key stream, MD5 blocks and a typed dictionary (the decoded file is kept to rebuild the save).
@@ -551,6 +555,8 @@ impl Layer {
             Layer::Utf8Bom => "UTF-8 BOM".into(),
             Layer::LenJson => "Length-prefixed JSON".into(),
             Layer::OldenEra { .. } => "Heroes of Might and Magic: Olden Era save".into(),
+            Layer::VampireCrawlers(_) => "Vampire Crawlers checksum".into(),
+            Layer::Signalis(_) => "SIGNALIS cargo label".into(),
             Layer::NineKings => "JSON kept inside JSON (9 Kings)".into(),
             Layer::Form(form) => form.name.into(),
             Layer::ContentWarning => "Named JSON parts (Content Warning)".into(),
@@ -677,7 +683,7 @@ impl Layer {
             Layer::PotionCraft => "Potion Craft save encryption".into(),
             Layer::Wreckfest => "Wreckfest block compression".into(),
             Layer::NonFinite => "JSON with Infinity / NaN numbers".into(),
-            Layer::Bloodstained { .. } => "Bloodstained save obfuscation".into(),
+            Layer::Bloodstained(_) => "Bloodstained save obfuscation".into(),
             Layer::Wwz { .. } => "World War Z save encryption".into(),
             Layer::Payday2 { .. } => "PAYDAY 2 save encryption and blocks".into(),
             Layer::HyperLightDrifter { .. } => "Hyper Light Drifter header and base64".into(),
@@ -1520,6 +1526,8 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::Utf8Bom => [BOM, &data].concat(),
         Layer::LenJson => fmt::lenjson::pack(&data),
         Layer::OldenEra { around } => fmt::olden_era::pack(around, &data),
+        Layer::VampireCrawlers(around) => fmt::vampire_crawlers::pack(&data, around)?,
+        Layer::Signalis(label) => fmt::signalis::pack(&data, label)?,
         Layer::NineKings => fmt::nine_kings::pack(&data)?,
         Layer::Form(form) => fmt::forms::pack(form, &data)?,
         Layer::ContentWarning => fmt::content_warning::pack(&data)?,
@@ -1819,7 +1827,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::PotionCraft => fmt::potion::pack(&data)?,
         Layer::Wreckfest => fmt::wreckfest::pack(&data)?,
         Layer::NonFinite => fmt::nonfinite::pack(&data)?,
-        Layer::Bloodstained { tail } => fmt::bloodstained::pack(&data, tail),
+        Layer::Bloodstained(around) => fmt::bloodstained::pack(&data, around),
         Layer::Wwz { seed } => fmt::wwz::pack(*seed, &data)?,
         Layer::Payday2 { plain } => fmt::payday2::pack(plain, &data)?,
         Layer::HyperLightDrifter { head, json } => fmt::hld::pack(head, json, &data),
@@ -2420,6 +2428,12 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     }
     if let Some((around, json)) = fmt::olden_era::open(data) {
         return Some((Layer::OldenEra { around }, json));
+    }
+    if let Some((around, json)) = fmt::vampire_crawlers::open(data) {
+        return Some((Layer::VampireCrawlers(Arc::new(around)), json));
+    }
+    if let Some((label, json)) = fmt::signalis::open(data) {
+        return Some((Layer::Signalis(Arc::new(label)), json));
     }
     if let Some(json) = fmt::nine_kings::open(data) {
         return Some((Layer::NineKings, json));
@@ -3118,8 +3132,8 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     if let Some((plain, json)) = fmt::payday2::open(data) {
         return Some((Layer::Payday2 { plain: Arc::new(plain) }, json));
     }
-    if let Some((plain, tail)) = fmt::bloodstained::open(data) {
-        return Some((Layer::Bloodstained { tail: Arc::new(tail) }, plain));
+    if let Some((plain, around)) = fmt::bloodstained::open(data) {
+        return Some((Layer::Bloodstained(Arc::new(around)), plain));
     }
     if let Some((json, layout)) = fmt::splitfiction::open(data) {
         return Some((Layer::SplitFiction(Arc::new(layout)), json));
