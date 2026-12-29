@@ -1,0 +1,5 @@
+!kind|AirForce Delta save
+!size|c00
+!text|10|AIRFORCE DELTA
+!signed|u32|u8|680|b34|b34
+Pilot>Money|90c|u32|0..99999999

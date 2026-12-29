@@ -76868,6 +76868,72 @@ Game screen: money and items
 Game screen: toilet paper and premium coins
 = 게임 화면: 화장지와 프리미엄 코인
 
+A save from an emulator or a dump of your own console.
+= 에뮬레이터의 세이브 또는 자신의 본체에서 추출한 세이브입니다.
+
+Extra stage 1 unlocked
+= 엑스트라 스테이지 1 해금
+
+Extra stage 2 unlocked
+= 엑스트라 스테이지 2 해금
+
+99Vidas mode unlocked
+= 99Vidas 모드 해금
+
+Punch combo
+= 펀치 콤보
+
+Kick combo
+= 킥 콤보
+
+Punch blitz
+= 펀치 블리츠
+
+Kick blitz
+= 킥 블리츠
+
+A Dreamcast memory card save (.vms or .dci). You can change the money.
+= 드림캐스트 메모리 카드 세이브(.vms 또는 .dci)입니다. 돈을 바꿀 수 있습니다.
+
+A save taken off the console unlocked. Items are shown by their number, and only those you own are listed.
+= 본체에서 암호화를 풀고 꺼낸 세이브입니다. 아이템은 번호로 표시되며, 가지고 있는 것만 나옵니다.
+
+A save taken off the console unlocked. The level follows the experience and is only shown.
+= 본체에서 암호화를 풀고 꺼낸 세이브입니다. 레벨은 경험치에 따라 정해지므로 표시만 됩니다.
+
+A save taken off the console unlocked. You can change the Cole.
+= 본체에서 암호화를 풀고 꺼낸 세이브입니다. 콜을 바꿀 수 있습니다.
+
+A decrypted profile1.dat. Weapons fill the slots from Weapon 1 with no gaps.
+= 복호화된 profile1.dat입니다. 무기는 무기 1부터 빈칸 없이 채워집니다.
+
+A Dreamcast memory card save (.vms or .dci). An item set to 0 leaves the bag, and any other item can be added.
+= 드림캐스트 메모리 카드 세이브(.vms 또는 .dci)입니다. 0으로 바꾼 아이템은 가방에서 사라지고, 다른 아이템을 추가할 수 있습니다.
+
+Game screen: the stars and the favorite mark of every minigame
+= 게임 화면: 모든 미니게임의 별과 즐겨찾기 표시
+
+Game screen: XP, every character's unlock and attack upgrades, the unlocked stages, and the lives and continues of the run in progress
+= 게임 화면: XP, 모든 캐릭터의 해금과 공격 강화, 해금한 스테이지, 진행 중인 플레이의 목숨과 컨티뉴
+
+Game screen: funds and the quantity of every item you own
+= 게임 화면: 자금과 가지고 있는 모든 아이템의 수량
+
+Game screen: Cole, and each character's experience, stats and friendship
+= 게임 화면: 콜, 그리고 각 캐릭터의 경험치와 능력치, 우호도
+
+Game screen: Cole
+= 게임 화면: 콜
+
+Game screen: Cole, and each character's experience and stats
+= 게임 화면: 콜, 그리고 각 캐릭터의 경험치와 능력치
+
+Game screen: health, max health and Whimsical Stars, and each weapon's type, level, energy and ammo
+= 게임 화면: 체력, 최대 체력, Whimsical Star, 그리고 각 무기의 종류와 레벨, 에너지, 탄약
+
+Game screen: gold, every character's level, stats, magic and equipment, items, crew, the ship's cannons and accessories, and super moves
+= 게임 화면: 골드, 모든 캐릭터의 레벨과 능력치, 마법, 장비, 아이템, 선원, 배의 대포와 액세서리, 필살기
+
 Medals, sound and ranking. Close the emulator first.
 = 메달, 사운드, 순위. 먼저 에뮬레이터를 종료하십시오.
 
@@ -77263,6 +77329,12 @@ Game screen: the money and loan of every company
 
 Game screen: the resources of every player, and the experience, skills and armies of every hero
 = 게임 화면: 모든 플레이어의 자원과 모든 영웅의 경험치, 기술, 군대
+
+The capsules have the names that the save gives them.
+= 캡슐은 세이브에 적힌 이름으로 표시됩니다.
+
+Game screen: each slot's health and which data capsules you have collected
+= 게임 화면: 각 슬롯의 체력과 모은 데이터 캡슐
 
 Game screen: health and energy
 = 게임 화면: 체력, 에너지

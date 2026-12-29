@@ -6,7 +6,8 @@
 //! decrypted body opens with the completion figures as text, and the same figures follow as
 //! numbers at body offset 0x604, which is how the layouts are recognised. The first game's body
 //! is the PS Vita layout behind a 0x61C-byte header (money and item quantity rows as published
-//! in the public Vita patch lists); the second game's gift table and its offset match the
+//! in the public Vita patch lists), and the Vita's own `app0000.dat` (768,000 bytes) is that layout
+//! with no cipher and no checksum; the second game's gift table and its offset match the
 //! public PS4 patch list shifted by 0x114740. The second game's regiment funds (0x114D74, with
 //! the total acquired beside it) and Wings of Freedom (0x247A4C) were matched to values read in
 //! the game from a save of its own, and so was the crafting material table (0x146E98, 999
@@ -18,12 +19,16 @@ use crate::tree::TreeDoc;
 
 pub const KIND1: &str = "Attack on Titan save";
 pub const KIND2: &str = "Attack on Titan 2 save";
+pub const KIND_VITA: &str = "Attack on Titan (PS Vita) save";
 const SIZE1: usize = 0x000B_BE20;
+const SIZE_VITA: usize = 768_000;
 const SIZE2: usize = 0x0038_461C;
 const P: usize = 4;
 
 const MONEY1: usize = P + 0x650;
 const ITEMS1: usize = P + 0x362BC;
+/// How much further on the first game's PC body keeps the same things.
+const VITA_SHIFT: usize = P + 0x61C;
 const ITEM_ROWS1: usize = 81;
 const ITEM_STRIDE1: usize = 0x30;
 const FUNDS2: usize = P + 0x114D74;
@@ -383,21 +388,37 @@ fn gear(b: &mut Builder, p: &[u8]) {
     }
 }
 
+/// The Vita file, by two sizes it keeps near its start and by the item rows: none holds more than
+/// 999, and one never set up holds nothing.
+fn looks_vita(d: &[u8]) -> bool {
+    d.len() == SIZE_VITA && le32(d, 0) == 0 && le32(d, 8) == 387_056 && le32(d, 0x18) == 148_416
+        && (0..ITEM_ROWS1).map(|i| ITEMS1 - VITA_SHIFT + i * ITEM_STRIDE1).all(|at| matches!(d[at + 4], 0 | 4 | 9) && le32(d, at) <= 999)
+}
+
+fn first_game(b: &mut Builder, p: &[u8], shift: usize) {
+    b.ranged(&["Resources", "Funds"], MONEY1 - shift, Kind::U32, 0, 99_999_999);
+    for i in 0..ITEM_ROWS1 {
+        let at = ITEMS1 - shift + i * ITEM_STRIDE1;
+        if le32(p, at) != 0 && le32(p, at) <= 999 {
+            b.ranged(&["Items", &format!("Item {:02}", i + 1)], at, Kind::U16, 0, 999);
+        }
+    }
+}
+
 pub fn looks(d: &[u8]) -> bool {
-    unpack(d).is_some()
+    looks_vita(d) || unpack(d).is_some()
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
+    if looks_vita(d) {
+        let mut b = Builder::new(d);
+        first_game(&mut b, d, VITA_SHIFT);
+        return Ok(b.finish(KIND_VITA, Checksum::None).with_note(crate::i18n::tx("A save taken off the console unlocked. Items are shown by their number, and only those you own are listed.")));
+    }
     let (p, first) = unpack(d).ok_or("not an Attack on Titan save")?;
     let mut b = Builder::new(&p);
     if first {
-        b.ranged(&["Resources", "Funds"], MONEY1, Kind::U32, 0, 99_999_999);
-        for i in 0..ITEM_ROWS1 {
-            let at = ITEMS1 + i * ITEM_STRIDE1;
-            if le32(&p, at) != 0 && le32(&p, at) <= 999 {
-                b.ranged(&["Items", &format!("Item {:02}", i + 1)], at, Kind::U16, 0, 999);
-            }
-        }
+        first_game(&mut b, &p, 0);
         Ok(b.finish(KIND1, Checksum::Repack(pack)).with_note(crate::i18n::tx("Close the game first. The stream cipher and the word checksum are written again. Items are shown by their number in the save, not by name; only items you own are listed.")))
     } else {
         // Current funds sit beside the total acquired; both stay within the game's cap. Funds edited
@@ -796,6 +817,23 @@ mod tests {
         let (after, _) = unpack(&out).unwrap();
         let changed: Vec<usize> = (P..before.len()).filter(|&i| before[i] != after[i]).collect();
         assert!(!changed.is_empty() && changed.iter().all(|i| (FUNDS2..FUNDS2 + 4).contains(i)), "{changed:?}");
+    }
+
+    #[test]
+    fn vita_round_trip() {
+        let mut d = vec![0u8; SIZE_VITA];
+        for (at, n) in [(8, 387_056u32), (0x18, 148_416), (0x34, 51_880), (0x35CA0, 4)] {
+            d[at..at + 4].copy_from_slice(&n.to_le_bytes());
+        }
+        d[0x35CA4] = 9;
+        let mut doc = parse(&d).unwrap();
+        assert_eq!((doc.kind_name.as_str(), &doc.view["Items"]), (KIND_VITA, &serde_json::json!({"Item 01": 4})));
+        assert_eq!(doc.to_bytes().unwrap(), d);
+        doc.set("/Resources/Funds", 99_999_999.into()).unwrap();
+        doc.set("/Items/Item 01", 999.into()).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert_eq!((le32(&out, 0x34), le32(&out, 0x35CA0)), (99_999_999, 999));
+        assert!(looks(&out) && !looks(&vec![0; SIZE_VITA]));
     }
 
     #[test]

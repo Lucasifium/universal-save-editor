@@ -2,6 +2,7 @@
 
 pub mod abe;
 pub mod adventure_creator;
+pub mod aeon_flux;
 pub mod agents_of_mayhem;
 pub mod arena;
 pub mod alpha_prime;
@@ -951,6 +952,10 @@ pub mod falcom_cs;
 mod falcom_cs_items;
 pub mod sw4ii;
 pub mod aot;
+pub mod atelier_arland;
+pub mod battle_chasers;
+pub mod ninety_nine_vidas;
+pub mod thirty_in_one;
 pub mod aot3;
 mod aot3_tables;
 pub mod dw7xl;
@@ -2823,6 +2828,18 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
         return Some(t);
     }
     if let Some(t) = mirror_of_fate::parse(d) {
+        return Some(t);
+    }
+    if let Some(t) = atelier_arland::parse(d) {
+        return Some(t);
+    }
+    if let Some(t) = battle_chasers::parse(d) {
+        return Some(t);
+    }
+    if let Some(t) = aeon_flux::parse(d) {
+        return Some(t);
+    }
+    if let Some(t) = thirty_in_one::parse(d) {
         return Some(t);
     }
     if let Some(t) = lords_of_shadow2::parse(d) {
