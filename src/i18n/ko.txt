@@ -10850,7 +10850,7 @@ Gunslinger
 = Gunslinger
 
 Healer
-= Healer
+= 치유사
 
 Healing charge
 = 치유 충전
@@ -82696,3 +82696,21 @@ Genderuwo
 
 Blorong
 = Blorong
+
+Clarity
+= 명료
+
+Curing
+= 치유
+
+Restore
+= 회복
+
+Missile launcher
+= 미사일 발사기
+
+Race track {0}
+= 코스 {0}
+
+Storage chest
+= 보관함

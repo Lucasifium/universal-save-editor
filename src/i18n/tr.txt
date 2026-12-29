@@ -10850,7 +10850,7 @@ Gunslinger
 = Gunslinger
 
 Healer
-= Healer
+= Şifacı
 
 Healing charge
 = İyileştirme yükü
@@ -18434,7 +18434,7 @@ Encyclopedia
 = Ansiklopedi
 
 Endurance
-= Dayanıklılık
+= Direnç
 
 Enemies
 = Düşmanlar
@@ -82727,3 +82727,21 @@ Genderuwo
 
 Blorong
 = Blorong
+
+Clarity
+= Berraklık
+
+Curing
+= Şifa
+
+Restore
+= Yenileme
+
+Missile launcher
+= Füze rampası
+
+Race track {0}
+= Pist {0}
+
+Storage chest
+= Sandık

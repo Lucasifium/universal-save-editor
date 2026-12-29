@@ -10850,7 +10850,7 @@ Gunslinger
 = Gunslinger
 
 Healer
-= Healer
+= 治疗者
 
 Healing charge
 = 治疗充能
@@ -18402,7 +18402,7 @@ Encyclopedia
 = 百科全书
 
 Endurance
-= 耐力
+= 体魄
 
 Enemies
 = 敌人
@@ -82726,3 +82726,21 @@ Genderuwo
 
 Blorong
 = Blorong
+
+Clarity
+= 清明
+
+Curing
+= 治愈
+
+Restore
+= 恢复
+
+Missile launcher
+= 导弹发射器
+
+Race track {0}
+= 赛道 {0}
+
+Storage chest
+= 储物箱

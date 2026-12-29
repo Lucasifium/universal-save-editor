@@ -10850,7 +10850,7 @@ Gunslinger
 = Gunslinger
 
 Healer
-= Healer
+= Heiler
 
 Healing charge
 = Heilladung
@@ -18434,7 +18434,7 @@ Encyclopedia
 = Enzyklopädie
 
 Endurance
-= Ausdauer
+= Zähigkeit
 
 Enemies
 = Gegner
@@ -82730,3 +82730,21 @@ Genderuwo
 
 Blorong
 = Blorong
+
+Clarity
+= Klarheit
+
+Curing
+= Genesung
+
+Restore
+= Wiederherstellung
+
+Missile launcher
+= Raketenwerfer
+
+Race track {0}
+= Strecke {0}
+
+Storage chest
+= Truhe

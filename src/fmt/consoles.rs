@@ -18,7 +18,7 @@ pub const WELL: &str = "Animal Well save";
 
 /// Row and column names from the layout files that screens show in the chosen language.
 #[allow(dead_code)]
-const LAYOUT_NAMES: [&str; 9] = [tx("Matchsticks"), tx("Gold hearts"), tx("Bubbles popped"), tx("Firecrackers collected"), tx("Prince"), tx("Champion {0}"), tx("Troop {0}"), tx("Horse {0}"), tx("Officer {0}")];
+const LAYOUT_NAMES: [&str; 13] = [tx("Matchsticks"), tx("Gold hearts"), tx("Bubbles popped"), tx("Firecrackers collected"), tx("Prince"), tx("Champion {0}"), tx("Troop {0}"), tx("Horse {0}"), tx("Officer {0}"), tx("Clarity"), tx("Curing"), tx("Restore"), tx("Missile launcher")];
 pub const SUPERSTAR: &str = "Superstar Saga (3DS) save";
 pub const WORLD_3D: &str = "Super Mario 3D World save";
 pub const KART: &str = "Mario Kart World save";
