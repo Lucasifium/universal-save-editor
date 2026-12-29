@@ -160,8 +160,9 @@ struct P<'a> {
     nested: bool,
 }
 
-/// The save classes that keep whole objects as byte arrays: Alaskan Road Truckers and Dispatch.
-const NESTED: &[&str] = &["ATSSaveGame", "AdHocSaveGameV2"];
+/// The save classes that keep whole objects as byte arrays: Alaskan Road Truckers, Dispatch and
+/// Ready or Not.
+const NESTED: &[&str] = &["ATSSaveGame", "AdHocSaveGameV2", "CommanderProfile"];
 
 #[derive(Clone, Copy, PartialEq, Eq, Debug)]
 enum Stop {
@@ -1482,6 +1483,9 @@ fn new_field(f: usize, early: bool, v: &Value) -> Result<Vec<u8>, String> {
 }
 
 impl Backend for GvasBackend {
+    fn read_only_reason(&self, view: &Value, _ptr: &str) -> Option<String> {
+        commander_checksum(view).then(|| crate::i18n::tr(COMMANDER_LOCKED).to_string())
+    }
     fn write(&self, _view: &Value, changes: &[(usize, Value)]) -> Result<Vec<u8>, String> {
         let mut p = Patches::default();
         let mut size_delta: HashMap<usize, i64> = HashMap::new();
@@ -1764,10 +1768,27 @@ fn document(mut p: P, props: Map<String, Value>, name: String, raw: Arc<Vec<u8>>
         view.as_object_mut()?.insert(add::VIEW.into(), shown);
         Some(Arc::new(a))
     });
+    let locked = commander_checksum(&view);
+    if locked {
+        p.editable.clear();
+    }
     let editable: crate::pointers::PtrMap = p.editable.into_iter().collect();
     let enums = Arc::new(enums.into_iter().map(|(k, v)| (k, Arc::new(v))).collect());
     let backend = GvasBackend { raw, leaves: p.leaves, passive_lists: p.passive_lists, enums, adder, name_adder };
-    TreeDoc::new(view, editable, name, Box::new(backend))
+    let mut doc = TreeDoc::new(view, editable, name, Box::new(backend));
+    if locked {
+        doc.note = Some(COMMANDER_LOCKED.into());
+    }
+    doc
+}
+
+const COMMANDER_LOCKED: &str = crate::i18n::tx("This commander file has a checksum from the game that the editor can't work out again, so it opens for viewing only.");
+
+/// Ready or Not writes `GameChecksum` into some commander files and leaves it out of others.
+/// Its value differs from file to file, and no common sum over any part of the file gives it,
+/// so a file that has one isn't changed.
+fn commander_checksum(view: &Value) -> bool {
+    view.get("GameChecksum").is_some() && view.get("Campaign").is_some()
 }
 
 /// Milestone's racing games (Ride, MotoGP, Supercross) write `mgvs` where other games have `GVAS`.

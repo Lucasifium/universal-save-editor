@@ -342,7 +342,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [Minecraft-Dungeons-Apworld (Minecraft Dungeons item kinds and enchantment names)](https://github.com/BarbeucTheCat/Minecraft-Dungeons-Apworld) | BarbeucTheCat | MIT |
 | [mcd2-save-editor (Minecraft Dungeons II item, effect and enchantment ids, names and strengths, talisman levels, caps and save layout)](https://github.com/IshiakiZ/mcd2-save-editor) | Ishiaki | MIT |
 | [stoneshard-save-editor (Stoneshard save layout, MD5 salt and character fields; facts only)](https://github.com/denbkh/stoneshard-save-editor) | denbkh | Apache-2.0 |
-| [lib.remnant2.saves (Remnant 2 save header, chunks and CRC-32; facts, no code)](https://github.com/AndrewSav/lib.remnant2.saves) | Andrew Savinykh | MIT |
+| [lib.remnant2.saves (Remnant 2 save header, chunks, CRC-32 and save layout; facts, no code)](https://github.com/AndrewSav/lib.remnant2.saves) | Andrew Savinykh | MIT |
 | [Graveyard-Keeper-Savefile-Editor (Graveyard Keeper `.dat` layout, value types and the list of field-name hashes, ported)](https://github.com/NetroScript/Graveyard-Keeper-Savefile-Editor) | NetroScript | MIT |
 | [nfsmw-save-editor (Need for Speed: Most Wanted profile offsets and MD5 range; facts, no code)](https://github.com/x07x08/nfsmw-save-editor) | x07x08 | Unlicense |
 | [NFSU2-Savegame-Editor (Need for Speed: Underground 2 `20CM` container, checksums, money, career stage and name offsets; facts, no code)](https://github.com/hackch/NFSU2-Savegame-Editor) | Christopher Hack | MIT |
@@ -412,6 +412,9 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [LethalCompanySaveEditor (Lethal Company save password and value names)](https://github.com/BEMZ01/LethalCompanySaveEditor) | BEMZ01 | MIT; facts only, no code copied, credited |
 | [Save-Editor-Nine-Sols-Edition (Nine Sols save container: raw deflate over MessagePack)](https://github.com/NoelleStern/Save-Editor-Nine-Sols-Edition) | Noelle Stern | MIT; format facts only, no code copied |
 | [R.E.P.O-Save-Editor (R.E.P.O. save password and layout)](https://github.com/N0edL/R.E.P.O-Save-Editor) | N0edL | MIT; facts only, no code copied, credited |
+| [HeavenlyBodiesSaveDeencryptor (Heavenly Bodies save password)](https://github.com/mi5hmash/HeavenlyBodiesSaveDeencryptor) | mi5hmash | MIT; facts only, no code copied, credited |
+| [badpiggies-editor (Bad Piggies save passwords and salt)](https://github.com/LambdaEd1th/badpiggies-editor) | LambdaEd1th | AGPL-3.0; facts only, no code copied, credited |
+| [engge (Thimbleweed Park save key, footer and dictionary layout)](https://github.com/scemino/engge) | scemino | MIT; facts only, no code copied, credited |
 | [PhasmoEditor (Phasmophobia save password and value names)](https://github.com/stth12/PhasmoEditor) | stth12 | facts only (password and value names), credited |
 | [Yurei (Phasmophobia save values: prestige and its badge)](https://github.com/AbstractUmbra/Yurei) | AbstractUmbra | facts only (value names), credited |
 | [jomini (Paradox binary save layout: lexeme ids, number encodings, the `SAV` header and Europa Universalis V's string table)](https://github.com/rakaly/jomini) | Nick Babcock | MIT |

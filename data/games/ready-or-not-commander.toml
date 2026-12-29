@@ -1,0 +1,31 @@
+name = "Ready or Not commander mode"
+tab = "Officers"
+accent = [90, 120, 150]
+kind = "Unreal Engine save (CommanderProfile)"
+markers = ["/RosterSaveData/Characters"]
+subtitle = '''CommanderSlot000.sav from %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames. The officers of your station: their trait, missions, years of service and stress. Stress runs from 0 to 1 and is only in the file for officers who have some. A file with the game's checksum in it opens for viewing only. Close the game first.'''
+
+[[tables]]
+title = "Officers"
+path = "/RosterSaveData/Characters"
+name = ["/ObjectBytes/FirstName", "/ObjectBytes/LastName"]
+cols = [
+    ["Trait", "/ObjectBytes/Trait"],
+    ["Trait unlocked", "/ObjectBytes/bTraitUnlocked"],
+    ["Missions", "/ObjectBytes/MissionsPlayed"],
+    ["Years in SWAT", "/ObjectBytes/YearsInSWAT"],
+    ["Stress", "/ObjectBytes/StressLevel"],
+]
+
+[[picks]]
+at = ["/RosterSaveData/Characters/*/ObjectBytes/Trait"]
+names = [
+    ["/Game/Blueprints/Commander/Traits/RT_Breacher.RT_Breacher", "Breacher"],
+    ["/Game/Blueprints/Commander/Traits/RT_Intimidator.RT_Intimidator", "Intimidator"],
+    ["/Game/Blueprints/Commander/Traits/RT_Kicker.RT_Kicker", "Kicker"],
+    ["/Game/Blueprints/Commander/Traits/RT_MoralOfficer.RT_MoralOfficer", "Morale Officer"],
+    ["/Game/Blueprints/Commander/Traits/RT_Negotiator.RT_Negotiator", "Negotiator"],
+    ["/Game/Blueprints/Commander/Traits/RT_Paramedic.RT_Paramedic", "Paramedic"],
+    ["/Game/Blueprints/Commander/Traits/RT_SBAGS.RT_SBAGS", "SBAGS"],
+    ["/Game/Blueprints/Commander/Traits/RT_Veteran.RT_Veteran", "Veteran"],
+]
