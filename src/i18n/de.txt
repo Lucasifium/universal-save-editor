@@ -77057,3 +77057,177 @@ The capsules have the names that the save gives them.
 
 Game screen: each slot's health and which data capsules you have collected
 = Spielansicht: die Gesundheit jedes Platzes und die gesammelten Datenkapseln
+
+Game screen: health and energy
+= Spielansicht: Gesundheit und Energie
+
+Health and ammo of a saved game. The save numbers its kinds of ammo and does not name them. Close the game first.
+= Gesundheit und Munition eines Spielstands. Der Spielstand nummeriert die Munitionsarten nur und nennt keine Namen. Schließe zuerst das Spiel.
+
+Health, armor and ammo of a saved game. The save numbers its kinds of ammo and does not name them. Close the game first.
+= Gesundheit, Rüstung und Munition eines Spielstands. Der Spielstand nummeriert die Munitionsarten nur und nennt keine Namen. Schließe zuerst das Spiel.
+
+Health and ammo of a saved game. Close the game first.
+= Gesundheit und Munition eines Spielstands. Schließe zuerst das Spiel.
+
+Health, armor and ammo of a saved game. Close the game first.
+= Gesundheit, Rüstung und Munition eines Spielstands. Schließe zuerst das Spiel.
+
+Health and energy of a saved game. Close the game first.
+= Gesundheit und Energie eines Spielstands. Schließe zuerst das Spiel.
+
+Ammo type 1
+= Munitionsart 1
+
+Ammo type 7
+= Munitionsart 7
+
+Ammo type 8
+= Munitionsart 8
+
+Ammo type 9
+= Munitionsart 9
+
+Ammo type 10
+= Munitionsart 10
+
+Ammo type 11
+= Munitionsart 11
+
+Ammo type 12
+= Munitionsart 12
+
+Ammo type 13
+= Munitionsart 13
+
+Ammo type 14
+= Munitionsart 14
+
+Ammo type 15
+= Munitionsart 15
+
+Ammo type 16
+= Munitionsart 16
+
+Ammo type 17
+= Munitionsart 17
+
+Ammo type 18
+= Munitionsart 18
+
+Ammo type 19
+= Munitionsart 19
+
+Ammo type 20
+= Munitionsart 20
+
+Laser cannon
+= Laserkanone
+
+Bullgut
+= Bullgut
+
+Juggernaut
+= Juggernaut
+
+Shredder
+= Shredder
+
+Energy grenades
+= Energiegranaten
+
+Kato grenades
+= Kato-Granaten
+
+MAC-10
+= MAC-10
+
+TOW launcher
+= TOW-Werfer
+
+HK MP5SD with silencer
+= HK MP5SD mit Schalldämpfer
+
+Karabiner 98k with scope
+= Karabiner 98k mit Zielfernrohr
+
+M4 with scope
+= M4 mit Zielfernrohr
+
+Shotgun shells (8-round gun)
+= Schrotpatronen (8-schüssige Waffe)
+
+Shotgun shells (10-round gun)
+= Schrotpatronen (10-schüssige Waffe)
+
+Shotgun shells (20-round gun)
+= Schrotpatronen (20-schüssige Waffe)
+
+KQ6SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= KQ6SG.000 und höher im Spielordner. Punktzahl und getragene Gegenstände. Schließe zuerst das Spiel.
+
+LB2SG.000 and up in the game's folder. Items carried. Close the game first.
+= LB2SG.000 und höher im Spielordner. Getragene Gegenstände. Schließe zuerst das Spiel.
+
+LSL5SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= LSL5SG.000 und höher im Spielordner. Punktzahl und getragene Gegenstände. Schließe zuerst das Spiel.
+
+LSL6SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= LSL6SG.000 und höher im Spielordner. Punktzahl und getragene Gegenstände. Schließe zuerst das Spiel.
+
+SQ4SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= SQ4SG.000 und höher im Spielordner. Punktzahl und getragene Gegenstände. Schließe zuerst das Spiel.
+
+SQ5SG.000 and up in the game's folder. Score and items carried. Close the game first.
+= SQ5SG.000 und höher im Spielordner. Punktzahl und getragene Gegenstände. Schließe zuerst das Spiel.
+
+_saveslot<n>_autosave.bundle from Documents\\Telltale Games\\<the game>. What happened in each episode, yes or no. Close the game first.
+= _saveslot<n>_autosave.bundle aus Documents\Telltale Games\<das Spiel>. Was in jeder Episode geschehen ist, ja oder nein. Schließe zuerst das Spiel.
+
+_saveslot<n>_autosave.bundle from Documents\\Telltale Games\\<the game>. What happened in each episode, yes or no, and the items carried. Close the game first.
+= _saveslot<n>_autosave.bundle aus Documents\Telltale Games\<das Spiel>. Was in jeder Episode geschehen ist, ja oder nein, und die getragenen Gegenstände. Schließe zuerst das Spiel.
+
+_saveslot<n>_autosave.bundle from Documents\\Telltale Games\\<the game>. Fiona's money, the items she carries, and what happened in each episode. Close the game first.
+= _saveslot<n>_autosave.bundle aus Documents\Telltale Games\<das Spiel>. Fionas Geld, ihre Gegenstände und was in jeder Episode geschehen ist. Schließe zuerst das Spiel.
+
+Game screen: what happened in each episode
+= Spielansicht: was in jeder Episode geschehen ist
+
+Game screen: what happened in each episode, and the items carried
+= Spielansicht: was in jeder Episode geschehen ist, und die getragenen Gegenstände
+
+Game screen: Fiona's money and items, and what happened in each episode
+= Spielansicht: Fionas Geld und Gegenstände und was in jeder Episode geschehen ist
+
+Game screen: timber, clay, metal and knowledge points of every player
+= Spielansicht: Holz, Ton, Metall und Wissenspunkte jedes Spielers
+
+<name>.txt from AppData\\LocalLow\\Wield Interactive\\The Fertile Crescent\\Saves. Timber, clay, metal and knowledge points of every player. Close the game first.
+= <name>.txt aus AppData\LocalLow\Wield Interactive\The Fertile Crescent\Saves. Holz, Ton, Metall und Wissenspunkte jedes Spielers. Schließe zuerst das Spiel.
+
+Episode 4
+= Episode 4
+
+Episode 5
+= Episode 5
+
+Episode 7
+= Episode 7
+
+Season One
+= Staffel 1
+
+400 Days
+= 400 Days
+
+Happened
+= Geschehen
+
+Timber
+= Holz
+
+Knowledge points
+= Wissenspunkte
+
+Fiona
+= Fiona
