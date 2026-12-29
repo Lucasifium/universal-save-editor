@@ -1,0 +1,83 @@
+name = "Grand Theft Auto 2 (Dreamcast)"
+tab = "Player"
+accent = [200, 60, 50]
+kind = "Grand Theft Auto 2 (Dreamcast) save"
+markers = []
+subtitle = "A .vms or .dci file from a Dreamcast memory card. Cash, lives, health and ammo of each saved game. Close the emulator first."
+tiles = []
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Cash", "/Slot 1/Player/Cash"],
+    ["Lives", "/Slot 1/Player/Lives"],
+    ["Health", "/Slot 1/Player/Health"],
+    ["Pistol", "/Slot 1/Ammo/Pistol"],
+    ["Machine gun", "/Slot 1/Ammo/Machine gun"],
+    ["Rocket launcher", "/Slot 1/Ammo/Rocket launcher"],
+    ["Electro gun", "/Slot 1/Ammo/Electro gun"],
+    ["Molotov cocktails", "/Slot 1/Ammo/Molotov cocktails"],
+    ["Grenades", "/Slot 1/Ammo/Grenades"],
+    ["Shotgun", "/Slot 1/Ammo/Shotgun"],
+    ["Electro baton", "/Slot 1/Ammo/Electro baton"],
+    ["Flamethrower", "/Slot 1/Ammo/Flamethrower"],
+    ["Silenced machine gun", "/Slot 1/Ammo/Silenced machine gun"],
+    ["Dual pistols", "/Slot 1/Ammo/Dual pistols"],
+]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Cash", "/Slot 2/Player/Cash"],
+    ["Lives", "/Slot 2/Player/Lives"],
+    ["Health", "/Slot 2/Player/Health"],
+    ["Pistol", "/Slot 2/Ammo/Pistol"],
+    ["Machine gun", "/Slot 2/Ammo/Machine gun"],
+    ["Rocket launcher", "/Slot 2/Ammo/Rocket launcher"],
+    ["Electro gun", "/Slot 2/Ammo/Electro gun"],
+    ["Molotov cocktails", "/Slot 2/Ammo/Molotov cocktails"],
+    ["Grenades", "/Slot 2/Ammo/Grenades"],
+    ["Shotgun", "/Slot 2/Ammo/Shotgun"],
+    ["Electro baton", "/Slot 2/Ammo/Electro baton"],
+    ["Flamethrower", "/Slot 2/Ammo/Flamethrower"],
+    ["Silenced machine gun", "/Slot 2/Ammo/Silenced machine gun"],
+    ["Dual pistols", "/Slot 2/Ammo/Dual pistols"],
+]
+
+[[sections]]
+title = "Slot 3"
+rows = [
+    ["Cash", "/Slot 3/Player/Cash"],
+    ["Lives", "/Slot 3/Player/Lives"],
+    ["Health", "/Slot 3/Player/Health"],
+    ["Pistol", "/Slot 3/Ammo/Pistol"],
+    ["Machine gun", "/Slot 3/Ammo/Machine gun"],
+    ["Rocket launcher", "/Slot 3/Ammo/Rocket launcher"],
+    ["Electro gun", "/Slot 3/Ammo/Electro gun"],
+    ["Molotov cocktails", "/Slot 3/Ammo/Molotov cocktails"],
+    ["Grenades", "/Slot 3/Ammo/Grenades"],
+    ["Shotgun", "/Slot 3/Ammo/Shotgun"],
+    ["Electro baton", "/Slot 3/Ammo/Electro baton"],
+    ["Flamethrower", "/Slot 3/Ammo/Flamethrower"],
+    ["Silenced machine gun", "/Slot 3/Ammo/Silenced machine gun"],
+    ["Dual pistols", "/Slot 3/Ammo/Dual pistols"],
+]
+
+[[sections]]
+title = "Slot 4"
+rows = [
+    ["Cash", "/Slot 4/Player/Cash"],
+    ["Lives", "/Slot 4/Player/Lives"],
+    ["Health", "/Slot 4/Player/Health"],
+    ["Pistol", "/Slot 4/Ammo/Pistol"],
+    ["Machine gun", "/Slot 4/Ammo/Machine gun"],
+    ["Rocket launcher", "/Slot 4/Ammo/Rocket launcher"],
+    ["Electro gun", "/Slot 4/Ammo/Electro gun"],
+    ["Molotov cocktails", "/Slot 4/Ammo/Molotov cocktails"],
+    ["Grenades", "/Slot 4/Ammo/Grenades"],
+    ["Shotgun", "/Slot 4/Ammo/Shotgun"],
+    ["Electro baton", "/Slot 4/Ammo/Electro baton"],
+    ["Flamethrower", "/Slot 4/Ammo/Flamethrower"],
+    ["Silenced machine gun", "/Slot 4/Ammo/Silenced machine gun"],
+    ["Dual pistols", "/Slot 4/Ammo/Dual pistols"],
+]

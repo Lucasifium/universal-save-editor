@@ -2315,6 +2315,21 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 
 | Game | Screen |
 |---|---|
+| Hyrule Warriors | *Warriors* (`APP.BIN`): rupees, each character's level and experience, the item cards of the adventure maps, and every material. A **Max crafting materials** button sets them to 999. |
+| Hyrule Warriors: Definitive Edition | *Warriors* (`zmha.bin`): rupees, each character's level and experience, and every material. A **Max crafting materials** button sets them to 999. |
+| Hyrule Warriors Legends | *Warriors* (`zmha.bin`, version 1.6): rupees, each character's level and experience, and every material. A **Max crafting materials** button sets them to 999. |
+| Final Fantasy Explorers | *Explorer* (`game0` and up): gil, crystal points, items, atmaliths and every material. A **Max crafting materials** button sets them to 99. |
+| Grand Theft Auto 2 | *Player* (`.vms`, `.dci`): cash, lives, health and the ammo of every weapon, for each saved game. |
+| Hoyle Casino | *Casino* (`.vms`, `.dci`): the player's bankroll. |
+| inFAMOUS | *Cole* (`STATE`): the experience points to spend on powers. |
+| Gravity Rush 2 | *Kat* (`data0001.bin` and up): precious gems, the open mining sites and the volumes. |
+| FAST RMX | *Racing* (`save.bin`): how many vehicles are unlocked, the cups of the three leagues and online points. |
+| Garfield Kart: Furious Racing | *Tracks* (`progession`): the puzzle pieces found on every track, with the coins shown. |
+| Fight of Gods | *Skins* (`DictStr`): the four skins of every fighter. |
+| Just Shapes & Beats | *Progress* (`SaveData`): story mode and the Lost Chapter completed, and party mode unlocked, with the Beat Points shown. |
+| Kantai Collection Kai | *Fleet* (`data0000.bin` and up): fuel, ammunition, steel, bauxite and the four kinds of tools, with furniture coins and strategy points shown. |
+| Kingdom Hearts HD 1.5+2.5 ReMIX | *Sora*: the same screens as Kingdom Hearts and Kingdom Hearts II on the PlayStation 2, for each save slot in `SAVE0.DAT`. |
+| Hotline Miami 2: Wrong Number | *Scenes* (`vfs.bin`): which scenes are unlocked, on hard as well, and the high score of each. |
 | Gravity Rush | *Kat* (`data0000.bin`): Precious Gems and the volumes. |
 
 </details>
