@@ -8,6 +8,7 @@
 //!   16-byte GUIDs, then records: `12F9` holds the soul's name and the u64 id of the entity that
 //!   plays it (the player's soul is `Dude`, with an entity; a second `Dude` without one is a copy
 //!   the game keeps), `1301` → `0000` holds the inventory: a 16-byte GUID, a name, then records.
+//!   Later patches (1.5.1 for one) keep it in `1301` → `0007` instead, which has the records alone.
 //!   Records `0001` are items: the item's own 16-byte GUID, a u32, the item kind's 16-byte GUID
 //!   (Windows byte order), then records; `0000` in them is the u32 count.
 //!
@@ -156,8 +157,11 @@ struct Inventory {
 
 fn inventory(d: &[u8], soul: (usize, usize)) -> Option<Inventory> {
     let (s, e) = only(d, soul.0, soul.1, 0x1301)?;
-    let (_, a, b) = records(d, s, e)?.into_iter().find(|r| r.0 == 0)?;
-    let (_, at) = text(d, a + 16, b)?;
+    let parts = records(d, s, e)?;
+    let (at, b) = match parts.iter().find(|r| r.0 == 0) {
+        Some(&(_, a, b)) => (text(d, a + 16, b)?.1, b),
+        None => parts.iter().find(|r| r.0 == 7).map(|r| (r.1, r.2))?,
+    };
     let mut inv = Inventory { items: 0, groschen: vec![], others: vec![] };
     for (id, x, y) in records(d, at, b)? {
         if id != 1 {
@@ -250,12 +254,16 @@ mod tests {
         rec(1, &v)
     }
 
-    fn soul(name: &str, entity: u64, items: &[Vec<u8>]) -> Vec<u8> {
+    /// As the first patches (the inventory's id and name first) or later ones write it.
+    fn soul_of(name: &str, entity: u64, items: &[Vec<u8>], later: bool) -> Vec<u8> {
         let mut who = format!("{name}\0").into_bytes();
         who.extend(entity.to_le_bytes());
         who.extend([0; 4]);
-        let mut inv = vec![0x22; 16];
-        inv.extend(format!("{name}\0").as_bytes());
+        let mut inv = vec![];
+        if !later {
+            inv.extend([0x22; 16]);
+            inv.extend(format!("{name}\0").as_bytes());
+        }
         inv.extend(rec(0, &[0x33; 26]));
         for i in items {
             inv.extend_from_slice(i);
@@ -263,8 +271,24 @@ mod tests {
         let mut v = vec![0x44; 32];
         v.extend(rec(0x12F9, &who));
         v.extend(rec(0x12FB, &[0; 12]));
-        v.extend(rec(0x1301, &rec(0, &inv)));
+        v.extend(rec(0x1301, &if later { [rec(7, &inv), rec(6, &rec(0, &[1]))].concat() } else { rec(0, &inv) }));
         rec(0x115E, &v)
+    }
+
+    fn soul(name: &str, entity: u64, items: &[Vec<u8>]) -> Vec<u8> {
+        soul_of(name, entity, items, false)
+    }
+
+    #[test]
+    fn later_patches_read_the_same() {
+        let items = [item(&[7; 16], 1), item(&MONEY, 214_493), item(&MONEY, 499)];
+        let old = parse(&save(&[soul("Dude", 0, &[]), soul("Dude", 1, &items)])).unwrap();
+        let d = save(&[soul_of("Dude", 0, &[], true), soul_of("Dude", 1, &items, true)]);
+        let mut t = parse(&d).unwrap();
+        assert_eq!(t.view, old.view);
+        assert_eq!(t.to_bytes().unwrap(), d);
+        t.set("/Henry/Groschen", serde_json::json!(5)).unwrap();
+        assert_eq!(parse(&t.to_bytes().unwrap()).unwrap().view, t.view);
     }
 
     fn save(souls: &[Vec<u8>]) -> Vec<u8> {

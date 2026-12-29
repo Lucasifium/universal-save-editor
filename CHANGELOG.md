@@ -7,6 +7,17 @@
 - New Switch games: Fire Emblem: Three Houses, Hyrule Warriors: Age of Calamity, The Legend of Zelda: Echoes of Wisdom, Super Mario RPG, Super Mario 3D World (Wii U saves too), Super Mario Party, Mario + Rabbids Kingdom Battle and Sparks of Hope, Unicorn Overlord, and Mario Kart World on the Switch 2.
 - New 3DS games: A Link Between Worlds and Mario & Luigi: Superstar Saga + Bowser's Minions.
 - New PlayStation 2 games: Jak and Daxter: The Precursor Legacy, Jak II and Jak 3.
+- Grand Theft Auto V: story saves made after the August 2024 update, and those of the Enhanced version, open.
+- The Witcher 3: saves of a new character, with no skill point spent yet, open.
+- Kingdom Come: Deliverance II: saves from recent patches show Henry's money and items.
+- Cyberpunk 2077: saves from before patch 1.6 open, and those from PlayStation 4.
+- Batman: Arkham Knight: saves from the game's first versions open.
+- Assassin's Creed IV Black Flag, Rogue, Unity, Syndicate and Liberation HD: saves without the Ubisoft Connect wrapper open. Such saves of the original Assassin's Creed III open on the Remastered screen.
+- Terraria: characters and worlds from 1.3.5 open, tModLoader's included, with the items, walls and stack sizes of that version.
+- Saints Row IV: saves of the original 2013 release open.
+- Pillars of Eternity II: Deadfire: saves from early patches open.
+- FTL: Faster Than Light: runs saved by the older format open.
+- Borderlands Game of the Year Enhanced: saves open, from PC and PlayStation 4. Borderlands 2: saves from PlayStation Vita open.
 - New game: Revenge of the Savage Planet (stash, bag and cash). Its saves opened on the screen of Journey to the Savage Planet before.
 - Saves of some games opened on another game's screen: Middle-earth: Shadow of Mordor on Sekiro's, Dragon Ball Z: Budokai Tenkaichi 3 on Budokai Tenkaichi 2's, Call of Duty: Black Ops Cold War on FTL's, and long lists in JSON files on Touhou Luna Nights'. They no longer do.
 - DOOM: saves of versions 1.1 and 1.2 open with their screen.

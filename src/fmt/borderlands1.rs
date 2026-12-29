@@ -6,7 +6,8 @@
 //! Gear is a list of items (nine part names) and one of weapons (fourteen), each followed by a
 //! count, its quality and level (two bytes each) and the slot it is equipped in. Saves with the
 //! add-ons keep both lists in a second place, the backpack section of the add-on block. The
-//! stored level is two above the one the game shows.
+//! stored level is two above the one the game shows. The Game of the Year Enhanced version
+//! (PC and PlayStation 4) adds two marks after the slot, for junk and for locked gear.
 //!
 //! Layout follows Gibbed.Borderlands (Rick, zlib licence).
 
@@ -52,8 +53,13 @@ struct Gear {
     at: usize,
 }
 
+/// The number after `PLYR` in the original game and in the Enhanced one.
+const ORIGINAL: u32 = 35;
+const ENHANCED: u32 = 39;
+
 /// A counted list of gear with `parts` names each; returns it and the end.
 fn gear_list(d: &[u8], at: usize, parts: usize) -> Option<(Vec<Gear>, usize)> {
+    let numbers = if u32_at(d, 11) == Some(ENHANCED) { 20 } else { 12 };
     let n = u32_at(d, at)? as usize;
     let mut p = at + 4;
     if n > 10_000 {
@@ -67,9 +73,9 @@ fn gear_list(d: &[u8], at: usize, parts: usize) -> Option<(Vec<Gear>, usize)> {
             names.push(s);
             p = q;
         }
-        d.get(p..p + 12)?;
+        d.get(p..p + numbers)?;
         out.push(Gear { parts: names, at: p });
-        p += 12;
+        p += numbers;
     }
     Some((out, p))
 }
@@ -127,8 +133,8 @@ fn add_gear(b: &mut Builder, gear: &[Gear]) {
         let weapon = g.parts.len() == 14;
         let (prefix, name, maker) = if weapon { (12, 13, 1) } else { (7, 8, 6) };
         let kind = if weapon { last(2) } else { last(1) };
-        let kind = kind.trim_start_matches("WeaponType_").trim_start_matches("Item_");
-        let part = |i: usize| g.parts.get(i).filter(|s| !s.is_empty() && *s != "None").map(|s| title(s)).unwrap_or_default();
+        let kind = kind.trim_start_matches("BSG_").trim_start_matches("WeaponType_").trim_start_matches("Item_");
+        let part = |i: usize| g.parts.get(i).filter(|s| !s.is_empty() && *s != "None").map(|s| title(s)).filter(|t| t != "PrefixOverride" && t != "blank").unwrap_or_default();
         let mut label = [part(prefix), part(name)].into_iter().filter(|s| !s.is_empty()).collect::<Vec<_>>().join(" ");
         if label.is_empty() {
             label = spaced(kind);
@@ -152,7 +158,7 @@ fn add_gear(b: &mut Builder, gear: &[Gear]) {
 const TOP_LEVEL: i64 = 69;
 
 pub fn looks(d: &[u8]) -> bool {
-    d.len() > 64 && &d[..3] == b"WSG" && u32_at(d, 3) == Some(2) && &d[7..11] == b"PLYR" && u32_at(d, 11) == Some(35)
+    d.len() > 64 && &d[..3] == b"WSG" && u32_at(d, 3) == Some(2) && &d[7..11] == b"PLYR" && matches!(u32_at(d, 11), Some(ORIGINAL | ENHANCED))
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
@@ -246,12 +252,12 @@ mod tests {
         out.push(0);
     }
 
-    #[test]
-    fn level_money_and_ammo_edit_in_place() {
+    /// A made-up save, and where the pack of its add-on block starts.
+    fn sample(version: u32) -> (Vec<u8>, usize) {
         let mut d = b"WSG".to_vec();
         d.extend_from_slice(&2u32.to_le_bytes());
         d.extend_from_slice(b"PLYR");
-        d.extend_from_slice(&35u32.to_le_bytes());
+        d.extend_from_slice(&version.to_le_bytes());
         s(&mut d, "gd_siren.Character");
         for v in [20u32, 5000, 3, 0, 1234, 1] {
             d.extend_from_slice(&v.to_le_bytes());
@@ -276,6 +282,9 @@ mod tests {
             d.extend_from_slice(&5u16.to_le_bytes());
             d.extend_from_slice(&level.to_le_bytes());
             d.extend_from_slice(&1u32.to_le_bytes());
+            if version == ENHANCED {
+                d.extend_from_slice(&[0, 0, 0, 0, 1, 0, 0, 0]);
+            }
         };
         d.extend_from_slice(&1u32.to_le_bytes());
         gear(&mut d, &["g", "gd_shields.A_Item.Item_Shield", "b", "l", "r", "m", "gd_manufacturers.Manufacturers.Tediore", "gd_shields.Prefix.Prefix_Max2_Hardened", "gd_shields.Title.Title_Shield"], 20);
@@ -300,6 +309,31 @@ mod tests {
         d.extend_from_slice(&(block.len() as u32).to_le_bytes());
         let pack_at = d.len() + 9 + 8;
         d.extend_from_slice(&block);
+        (d, pack_at)
+    }
+
+    /// The Enhanced version's two extra numbers are stepped over.
+    #[test]
+    fn enhanced_saves_read_the_same() {
+        let (d, _) = sample(ENHANCED);
+        let mut t = parse(&d).unwrap();
+        assert_eq!(t.view, parse(&sample(ORIGINAL).0).unwrap().view);
+        t.set("/Gear/Stinger/Item level", 69.into()).unwrap();
+        let out = t.to_bytes().unwrap();
+        assert_eq!(parse(&out).unwrap().view, t.view);
+        assert!(parse(&sample(36).0).is_err());
+    }
+
+    /// Runs of edits, those that add or remove something included, save and read back.
+    #[test]
+    fn runs_of_edits_hold() {
+        crate::edit_fuzz::edits_hold("sample", &sample(ORIGINAL).0, 30);
+        crate::edit_fuzz::edits_hold("enhanced", &sample(ENHANCED).0, 30);
+    }
+
+    #[test]
+    fn level_money_and_ammo_edit_in_place() {
+        let (d, pack_at) = sample(ORIGINAL);
         // A backpack that doesn't end where its section does is left out.
         let mut odd = d.clone();
         odd[pack_at + 1..pack_at + 5].copy_from_slice(&7u32.to_le_bytes());

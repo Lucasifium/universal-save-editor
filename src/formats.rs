@@ -481,7 +481,7 @@ pub enum Layer {
     /// CD Projekt RED's chunked saves (Cyberpunk 2077 `sav.dat`, The Witcher 3 `.sav`): a
     /// header with an `FZLC` table of LZ4 chunks, then a footer.
     /// `tagged`: each chunk starts "4ZLX" and its unpacked size (Cyberpunk).
-    Cdpr { prefix: Arc<Vec<u8>>, fzlc: usize, sizes: Vec<u32>, footer: Arc<Vec<u8>>, tagged: bool },
+    Cdpr { prefix: Arc<Vec<u8>>, fzlc: usize, sizes: Vec<u32>, footer: Arc<Vec<u8>>, tagged: bool, stored: bool },
     /// XCOM: Enemy Unknown / Within and XCOM 2 (incl. War of the Chosen): a header, then
     /// Unreal chunks of LZO1X data. `crc_at`: where the header keeps the CRC of the
     /// compressed data; the header has its own CRC too (both CRC-32/BZIP2).
@@ -506,7 +506,7 @@ pub enum Layer {
     PdxSav { original: Arc<Vec<u8>>, zip_at: usize },
     /// Pathfinder (Owlcat) `.zks`: header, player and party JSON shown as one document.
     Owlcat { archive: Arc<Vec<u8>> },
-    /// Borderlands 2 / The Pre-Sequel `.sav`: SHA-1, size, one LZO1X block around the
+    /// Borderlands 2 / The Pre-Sequel `.sav`: SHA-1, size, one LZO1X (zlib on Vita) block around the
     /// "WSG" character data. Unchanged data is written back as the original file.
     Borderlands { original: Arc<Vec<u8>>, plain: Arc<Vec<u8>> },
     /// Grim Dawn character: rolling-XOR encryption with checksummed blocks; `plan` says how
@@ -1884,7 +1884,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::Ps1Card { image, offset, blocks } => {
             fmt::memcard::ps1_write(image, *offset, &fmt::memcard::Ps1Save { name: String::new(), blocks: blocks.clone() }, &data)?
         }
-        Layer::Cdpr { prefix, fzlc, sizes, footer, tagged } => {
+        Layer::Cdpr { prefix, fzlc, sizes, footer, tagged, stored } => {
             let mut out = prefix.as_ref().clone();
             let mut sizes = sizes.clone();
             if data.len() != sizes.iter().map(|&n| n as usize).sum::<usize>() {
@@ -1893,7 +1893,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
                 // A lone chunk is that last one, so the size the game uses stands in for it.
                 let full = if sizes.len() == 1 { sizes[0].max(0x10_0000) } else { sizes[0] } as usize;
                 let room = (prefix.len() - fzlc - 12) / 12;
-                if *tagged || full == 0 || data.is_empty() || data.len().div_ceil(full) > room {
+                if *tagged || *stored || full == 0 || data.is_empty() || data.len().div_ceil(full) > room {
                     return Err("this save's data can't change size".into());
                 }
                 sizes = data.chunks(full).map(|c| c.len() as u32).collect();
@@ -1910,6 +1910,9 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
                 })
                 .collect();
             let chunks = crate::par::map(&parts, |&(from, n)| {
+                if *stored {
+                    return data[from..from + n as usize].to_vec();
+                }
                 let mut chunk = if *tagged { [&b"4ZLX"[..], &n.to_le_bytes()].concat() } else { vec![] };
                 chunk.extend(lz4_flex::block::compress(&data[from..from + n as usize]));
                 chunk
@@ -1942,7 +1945,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
             if data == **plain {
                 original.to_vec()
             } else {
-                fmt::borderlands::pack(&data)?
+                fmt::borderlands::pack_like(original, &data)?
             }
         }
         Layer::GrimDawn { seed, plan } => fmt::grimdawn::encrypt(*seed, plan, &data)?,
@@ -3403,7 +3406,8 @@ pub fn cdpr_plain(data: &[u8]) -> Option<(usize, Vec<u8>, Vec<u8>)> {
 }
 
 /// Cyberpunk 2077 / The Witcher 3: `FZLC`, chunk count, where the first chunk starts, then
-/// (compressed size, unpacked size, end) per chunk (the last one's end is left 0).
+/// (compressed size, unpacked size, end) per chunk (the last one's end is left 0). Cyberpunk on
+/// PlayStation 4 stores its chunks without packing them, both sizes the same.
 fn peel_cdpr(data: &[u8], ctx: &mut Ctx) -> Option<(Layer, Vec<u8>)> {
     let fzlc = crate::fmt::find_bytes(&data[..data.len().min(64)], b"FZLC")?;
     let u = |o: usize| data.get(o..o + 4).map(|b| u32::from_le_bytes(b.try_into().unwrap()) as usize);
@@ -3425,13 +3429,18 @@ fn peel_cdpr(data: &[u8], ctx: &mut Ctx) -> Option<(Layer, Vec<u8>)> {
             return None;
         }
     }
+    let tagged = data[start..].starts_with(b"4ZLX");
+    let stored = !tagged && data.starts_with(b"VASC") && parts.iter().all(|(body, un)| body.len() == *un);
     let mut plain = Vec::new();
-    for c in crate::par::map(&parts, |&(body, un)| fmt::lz4_block(body, un)) {
-        plain.extend(c?);
+    if stored {
+        plain.extend_from_slice(&data[start..at]);
+    } else {
+        for c in crate::par::map(&parts, |&(body, un)| fmt::lz4_block(body, un)) {
+            plain.extend(c?);
+        }
     }
     ctx.hint = Some(tx("The game data is unpacked here so Value search can find a number you know (money, a stat); it's packed again when you save. Check the save in the game afterwards \u{2014} the previous version is kept as a backup.").into());
-    let tagged = data[start..].starts_with(b"4ZLX");
-    Some((Layer::Cdpr { prefix: Arc::new(data[..start].to_vec()), fzlc, sizes, footer: Arc::new(data[at..].to_vec()), tagged }, plain))
+    Some((Layer::Cdpr { prefix: Arc::new(data[..start].to_vec()), fzlc, sizes, footer: Arc::new(data[at..].to_vec()), tagged, stored }, plain))
 }
 
 /// Civilization V: the header's readable entries (civilization, difficulty, eras, speed,
