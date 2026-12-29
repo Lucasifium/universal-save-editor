@@ -76899,6 +76899,15 @@ Game screen: money and items
 Game screen: toilet paper and premium coins
 = Écran de jeu : papier toilette et pièces premium
 
+Close the emulator first. Health is in eighths of a heart, so 24 is three hearts. Only the first file is shown. The save is kept twice in the file; both copies and the file's check are written.
+= Fermez d'abord l'émulateur. La santé se compte en huitièmes de cœur, donc 24 font trois cœurs. Seul le premier fichier est affiché. La sauvegarde figure deux fois dans le fichier ; les deux copies et la somme de contrôle du fichier sont écrites.
+
+An emulator's 8 KiB .sav save. The first file: hearts, magic, rupees, bombs and arrows, the sword, shield, tunic and the items.
+= Une sauvegarde .sav de 8 Kio d'un émulateur. Le premier fichier : cœurs, magie, rubis, bombes et flèches, l'épée, le bouclier, la tunique et les objets.
+
+Game screen: hearts, magic, rupees, bombs, arrows and items of the first file
+= Écran de jeu : cœurs, magie, rubis, bombes, flèches et objets du premier fichier
+
 Ankhs
 = Ankhs
 
