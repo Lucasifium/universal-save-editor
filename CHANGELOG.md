@@ -2,6 +2,24 @@
 
 ## Unreleased
 
+- New game: Mega Man 11 for the Switch (Bolts, 1-Ups, tanks and support items).
+- New game: Kirby's Dream Buffet for the Switch (reward points, costumes, colors and character treats).
+- New game: Luigi's Mansion 2 HD for the Switch (treasure, upgrades, mission grades, Boos, ghosts and gems).
+- New game: Luigi's Mansion: Dark Moon (Luigi's Mansion 2) for the 3DS (treasure, upgrades, mission grades, Boos, ghosts and gems).
+- New game: Mega Man Zero/ZX Legacy Collection for the Switch (the Energy Crystals in every save of Mega Man Zero, Zero 3 and Zero 4).
+- New game: Looney Tunes Collector: Martian Revenge! for the Game Boy Color (gold, Martian Ammo and Life Atoms).
+- New game: Looney Tunes Collector: Martian Alert! for the Game Boy Color (gold and items).
+- New game: Kirby's Blowout Blast for the 3DS (the amiibo statues).
+- New game: Mario & Luigi: Paper Jam for the 3DS (coins, and the HP, BP and experience of Mario, Luigi and Paper Mario).
+- New game: Legacy of Kain: Soul Reaver for the PlayStation (health, glyph power, abilities and glyphs).
+- New game: Metropolis Street Racer for the Dreamcast (chapters unlocked).
+- New game: Mega Man X6 for the PlayStation (max health, weapon energy and Nightmare Souls of X and Zero).
+- New game: Mega Man X5 for the PlayStation (max health and weapon energy of X and Zero, and tanks).
+- New game: Mega Man X4 for the PlayStation (the character, max health, armor and tanks).
+- New game: Mega Man Xtreme 2 for the Game Boy Color (the energy of every weapon).
+- New game: Mega Man Xtreme for the Game Boy Color (health, weapons with their energy, and Sub Tanks).
+- New game: Kirby 64: The Crystal Shards for the Nintendo 64 (the crystal shards of every stage).
+- New game: Metroid II: Return of Samus for the Game Boy (energy, missiles, the beam and every item).
 - New game: Ape Escape 2 (PlayStation 2) (lives, cookies, coins, and the comics, tracks, movies, pictures and photos that are unlocked).
 - New game: Armored Core (PlayStation) (credits).
 - New game: Armored Core 2 (PlayStation 2) (credits, arena rank, and sorties and arena victories).

@@ -1,0 +1,13 @@
+!kind|Kirby 64 save
+!big
+!size|118
+!size|200
+!size|800
+!slots|58|3|10
+!le|0|u32|15
+!sum|u32|u32|0|54|54|97538642
+Completion (percent)|10|u8|-
+%Crystal Shards|3c|1|Pop Star, stage 1=0|Pop Star, stage 2=1|Pop Star, stage 3=2|Rock Star, stage 1=4|Rock Star, stage 2=5|Rock Star, stage 3=6|Rock Star, stage 4=7|Aqua Star, stage 1=8|Aqua Star, stage 2=9|Aqua Star, stage 3=10|Aqua Star, stage 4=11|Neo Star, stage 1=12|Neo Star, stage 2=13|Neo Star, stage 3=14|Neo Star, stage 4=15|Shiver Star, stage 1=16|Shiver Star, stage 2=17|Shiver Star, stage 3=18|Shiver Star, stage 4=19|Ripple Star, stage 1=20|Ripple Star, stage 2=21|Ripple Star, stage 3=22
+Shard 1|0|b0|
+Shard 2|0|b1|
+Shard 3|0|b2|
