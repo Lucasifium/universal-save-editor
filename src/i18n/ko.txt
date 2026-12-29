@@ -70220,6 +70220,165 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 {0}: bonuses
 = {0}: 보너스
 
+Save1.sav to Save3.sav and AutoSave.sav from the game's SaveGames folder. Gold, health, courage, level and experience. Close the game first.
+= 게임의 SaveGames 폴더에 있는 Save1.sav~Save3.sav 및 AutoSave.sav. 골드, 체력, 용기, 레벨, 경험치. 먼저 게임을 종료하세요.
+
+Max courage
+= 최대 용기
+
+Auto04.sav and the other slots from the DXMTS\Saved\SaveGames folder. Money, points and item counts. Close the game first.
+= DXMTS\Saved\SaveGames 폴더에 있는 Auto04.sav 및 다른 슬롯. 돈, 포인트, 아이템 수량. 먼저 게임을 종료하세요.
+
+Element release points
+= 원소 해방 포인트
+
+Mercenary rank points
+= 용병 랭크 포인트
+
+Healing items
+= 회복 아이템
+
+Camp items
+= 캠프 아이템
+
+NorGame.sav from the game's SaveGames folder. Currency and slime tokens. Close the game first.
+= 게임의 SaveGames 폴더에 있는 NorGame.sav. 재화와 슬라임 토큰. 먼저 게임을 종료하세요.
+
+Currency earned
+= 획득한 재화
+
+Currency spent
+= 사용한 재화
+
+Slime tokens
+= 슬라임 토큰
+
+savefileA, savefileB and savefileC from the game's Saves folder. Items carried and run statistics. Close the game first.
+= 게임의 Saves 폴더에 있는 savefileA, savefileB, savefileC. 소지품과 플레이 통계. 먼저 게임을 종료하세요.
+
+The .json.gz files in the ktsav folders of the game's saves folder. Health and ammunition. Close the game first.
+= 게임의 saves 폴더 안 ktsav 폴더에 있는 .json.gz 파일. 체력과 탄약. 먼저 게임을 종료하세요.
+
+Ammo type 2
+= 탄약 종류 2
+
+Ammo type 3
+= 탄약 종류 3
+
+Ammo type 4
+= 탄약 종류 4
+
+Ammo type 5
+= 탄약 종류 5
+
+Ammo type 6
+= 탄약 종류 6
+
+The .tres save named after your character. Skill ranks. Close the game first.
+= 캐릭터 이름으로 된 .tres 저장 파일. 기술 등급. 먼저 게임을 종료하세요.
+
+Db.xml from the Daedalic Entertainment GmbH\Skyhill\Savegames folder. Health, food, level and skill points. Close the game first.
+= Daedalic Entertainment GmbH\Skyhill\Savegames 폴더에 있는 Db.xml. 체력, 음식, 레벨, 기술 포인트. 먼저 게임을 종료하세요.
+
+Max food
+= 최대 음식
+
+savegame1.save and the other slots from the game's save folder. Money and the levels of the active party. Close the game first.
+= 게임의 저장 폴더에 있는 savegame1.save 및 다른 슬롯. 돈과 현재 파티의 레벨. 먼저 게임을 종료하세요.
+
+Active party
+= 현재 파티
+
+Class level
+= 직업 레벨
+
+Slot1_m0.sav and its neighbours from the slot folders in the game's SaveGames folder. Gold. Close the game first.
+= 게임의 SaveGames 폴더 안 슬롯 폴더에 있는 Slot1_m0.sav 및 관련 파일. 골드. 먼저 게임을 종료하세요.
+
+release_state.txt and the other state files from the game's dialogic saves folder. Health and coins. Close the game first.
+= 게임의 dialogic saves 폴더에 있는 release_state.txt 및 다른 슬롯. 체력과 코인. 먼저 게임을 종료하세요.
+
+Coins (chapter 2)
+= 코인 (2장)
+
+progressdata.json from the game's save folder. Levels finished, stars and plush toys. Close the game first.
+= 게임의 저장 폴더에 있는 progressdata.json. 완료한 레벨, 별, 봉제 인형. 먼저 게임을 종료하세요.
+
+Plush toys
+= 봉제 인형
+
+Slot1.es3 from the game's save folder. Money. Close the game first.
+= 게임의 저장 폴더에 있는 Slot1.es3. 돈. 먼저 게임을 종료하세요.
+
+yg0.save and the other slots from the game's save folder. Cookies, fish and the cats' health. Close the game first.
+= 게임의 저장 폴더에 있는 yg0.save 및 다른 슬롯. 쿠키, 물고기, 고양이의 체력. 먼저 게임을 종료하세요.
+
+Health (cat 1)
+= 체력 (고양이 1)
+
+Health (cat 2)
+= 체력 (고양이 2)
+
+saveData.sav from the game's save folder. Driver level and experience. Close the game first.
+= 게임의 저장 폴더에 있는 saveData.sav. 운전사 레벨과 경험치. 먼저 게임을 종료하세요.
+
+roster.xml from the game's save folder. The experience of every trooper. Close the game first.
+= 게임의 저장 폴더에 있는 roster.xml. 모든 대원의 경험치. 먼저 게임을 종료하세요.
+
+SG_SaveSlotData_Slot1.sav and the other slots from the game's SaveGames folder. Each level's progress and deaths. Close the game first.
+= 게임의 SaveGames 폴더에 있는 SG_SaveSlotData_Slot1.sav 및 다른 슬롯. 각 레벨의 진행 상황과 사망 횟수. 먼저 게임을 종료하세요.
+
+Bandage
+= 붕대
+
+Game screen: health and coins
+= 게임 화면: 체력과 코인
+
+Game screen: driver level and experience
+= 게임 화면: 운전사 레벨과 경험치
+
+Game screen: gold, health, courage, level and experience
+= 게임 화면: 골드, 체력, 용기, 레벨, 경험치
+
+Game screen: money, element release points, mercenary rank points and item counts
+= 게임 화면: 돈, 원소 해방 포인트, 용병 랭크 포인트, 아이템 수량
+
+Game screen: gold
+= 게임 화면: 골드
+
+Game screen: the experience and missions won of every trooper
+= 게임 화면: 모든 대원의 경험치와 성공한 임무 수
+
+Game screen: health and ammunition
+= 게임 화면: 체력과 탄약
+
+Game screen: currency earned and spent, and slime tokens
+= 게임 화면: 획득하고 사용한 재화와 슬라임 토큰
+
+Game screen: money and the levels of the active party
+= 게임 화면: 돈과 현재 파티의 레벨
+
+Game screen: money
+= 게임 화면: 돈
+
+Game screen: health, food, level, experience and skill points
+= 게임 화면: 체력, 음식, 레벨, 경험치, 기술 포인트
+
+Game screen: each level's completion, bandage and deaths
+= 게임 화면: 각 레벨의 완료 여부, 붕대, 사망 횟수
+
+Game screen: skill ranks
+= 게임 화면: 기술 등급
+
+Game screen: the items you carry, loaded ammo and run statistics
+= 게임 화면: 소지품, 장전된 탄약, 플레이 통계
+
+Game screen: levels completed, last level and plush toys
+= 게임 화면: 완료한 레벨, 마지막 레벨, 봉제 인형
+
+Game screen: cookies, fish and the cats' health
+= 게임 화면: 쿠키, 물고기, 고양이의 체력
+
 crocsworld (title id 010025200FC54000). How many levels are finished in each half, which opens the ones after them. Close the game first.
 = crocsworld (타이틀 ID 010025200FC54000). 각 절반에서 클리어한 레벨 수이며, 이에 따라 다음 레벨이 열립니다. 먼저 게임을 종료하세요.
 

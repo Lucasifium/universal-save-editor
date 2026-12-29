@@ -1,6 +1,7 @@
 //! The first releases of Trails in the Sky (`SVDATnnn.SAV`, 212,160 bytes), Trails in the Sky
 //! SC (177,184 bytes) and Trails in the Sky the 3rd (184,176 bytes, also `Auto<n>.sav`): plain
-//! files of a fixed layout without a checksum. Offsets follow the GameSaveEditor by Andrew
+//! files of a fixed layout without a checksum. The Chinese releases end 16,384 bytes sooner.
+//! Offsets follow the GameSaveEditor by Andrew
 //! Cornforth and contributors (GPL-3.0).
 
 use super::bytes::{le16, le32};
@@ -21,10 +22,19 @@ const SEPITH_CAP: i64 = 9_999;
 /// No character of a save goes beyond this level.
 const LEVEL_MOST: u16 = 200;
 
+/// How much shorter the files of the Chinese releases are.
+const SHORTER: usize = 0x4000;
+
+impl Game {
+    fn sized(&self, len: usize) -> bool {
+        len == self.size || len == self.size - SHORTER
+    }
+}
+
 struct Game {
     kind: &'static str,
     size: usize,
-    /// In the 3rd another bag follows, with the items put aside while the party is split.
+    /// In SC and the 3rd another bag follows, with the items put aside while the party is split.
     bag: Range<usize>,
     items: &'static [(u16, u8, &'static str)],
     mira: usize,
@@ -51,7 +61,7 @@ const GAMES: [Game; 3] = [
     Game {
         kind: KIND_SC,
         size: 177_184,
-        bag: 0x2_2ECC..0x2_4AEC,
+        bag: 0x2_2ECC..0x2_3ECC,
         items: SC,
         mira: 0x2_534C,
         sepith: 0x2_5354,
@@ -82,7 +92,7 @@ const GAMES: [Game; 3] = [
 
 fn game(d: &[u8]) -> Option<&'static Game> {
     GAMES.iter().find(|g| {
-        d.len() == g.size
+        g.sized(d.len())
             && le32(d, g.mira) <= 99_999_999
             && (0..g.names.len()).all(|i| le16(d, g.characters + i * g.stride) <= LEVEL_MOST)
             && (0..g.names.len()).any(|i| le16(d, g.characters + i * g.stride) > 0)
@@ -101,7 +111,7 @@ fn experience(level: u32) -> u32 {
 
 /// Items carry their number as a tag, levels "level" and the character's place.
 fn put(d: &mut Vec<u8>, chosen: &[(Arc<str>, String)]) -> Result<(), String> {
-    let g = GAMES.iter().find(|g| g.size == d.len()).ok_or("This value is out of range")?;
+    let g = GAMES.iter().find(|g| g.sized(d.len())).ok_or("This value is out of range")?;
     let mut items = vec![];
     for c in chosen {
         let Some(who) = c.0.strip_prefix("level") else {
@@ -182,6 +192,16 @@ mod tests {
             assert_eq!((le16(&out, g.characters), le32(&out, g.mira)), (49, 5_000_000));
             assert_eq!(le32(&out, g.characters + 20), if g.kind == KIND_SKY { 0 } else { 24_010 });
             assert_eq!(*parse(&out).unwrap().view, *t.view);
+        }
+    }
+
+    #[test]
+    fn shorter_releases_open() {
+        for g in &GAMES {
+            let d = made(g);
+            let short = &d[..g.size - SHORTER];
+            assert!(looks(short));
+            assert_eq!(parse(short).unwrap().to_bytes().unwrap(), short);
         }
     }
 

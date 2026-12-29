@@ -1,4 +1,4 @@
-//! Borderlands 3 characters (`<n>.sav`, PC).
+//! Borderlands 3 characters (`<n>.sav`, PC and PlayStation 4).
 //!
 //! An Unreal "GVAS" header (versions, build, custom format GUIDs, the save type
 //! `OakSaveGame`), the payload's length, then the payload: a protobuf message
@@ -10,6 +10,8 @@
 //! Tiny Tina's Wonderlands uses the same encryption and protobuf, under the save type
 //! `BPSaveGame_Default_C` (build id `DAFFODIL-…`); it has its own experience curve, a
 //! level cap of 40, gold and moon orbs, and spell ammo.
+//!
+//! The PlayStation 4 saves differ only in the two key pairs, taken from save-decrypters (GPL-3.0).
 //!
 //! Keys, header layout, currency hashes, the experience table, SDU limits and item flags
 //! from apocalyptech's bl3-cli-saveedit (zlib); field numbers from the published
@@ -145,6 +147,7 @@ struct Layout {
     wl: bool,
     /// A profile (`profile.sav`) rather than a character.
     profile: bool,
+    ps4: bool,
 }
 
 fn layout(d: &[u8]) -> Option<Layout> {
@@ -180,7 +183,7 @@ fn layout(d: &[u8]) -> Option<Layout> {
         return None;
     }
     let len = u32_at(at)? as usize;
-    (at + 4 + len == d.len()).then_some(Layout { len_at: at, wl, profile })
+    (at + 4 + len == d.len()).then_some(Layout { len_at: at, wl, profile, ps4: build.contains("PS4") })
 }
 
 pub fn looks(d: &[u8]) -> bool {
@@ -195,36 +198,57 @@ const PROFILE_XOR: [u8; 32] = [
     0xE8, 0xDC, 0x3A, 0x66, 0xF7, 0xEF, 0x85, 0xE0, 0xBD, 0x4A, 0xA9, 0x73, 0x57, 0x99, 0x30, 0x8C, 0x94, 0x63, 0x59, 0xA8, 0xC9, 0xAE, 0xD9, 0x58, 0x7D, 0x51, 0xB0, 0x1E, 0xBE, 0xD0, 0x77, 0x43,
 ];
 
-fn keys(profile: bool) -> (&'static [u8; 32], &'static [u8; 32]) {
-    if profile {
-        (&PROFILE_PREFIX, &PROFILE_XOR)
-    } else {
-        (&PREFIX, &XOR)
+const PS4_PREFIX: [u8; 32] = [
+    0xD1, 0x7B, 0xBF, 0x75, 0x4C, 0xC1, 0x80, 0x30, 0x37, 0x92, 0xBD, 0xD0, 0x18, 0x3E, 0x4A, 0x5F, 0x43, 0xA2, 0x46, 0xA0, 0xED, 0xDB, 0x2D, 0x9F, 0x56, 0x5F, 0x8B, 0x3D, 0x6E, 0x73, 0xE6, 0xB8,
+];
+const PS4_XOR: [u8; 32] = [
+    0xFB, 0xFD, 0xFD, 0x51, 0x3A, 0x5C, 0xDB, 0x20, 0xBB, 0x5E, 0xC7, 0xAF, 0x66, 0x6F, 0xB6, 0x9A, 0x9A, 0x52, 0x67, 0x0F, 0x19, 0x5D, 0xD3, 0x84, 0x15, 0x19, 0xC9, 0x4A, 0x79, 0x67, 0xDA, 0x6D,
+];
+const PS4_PROFILE_PREFIX: [u8; 32] = [
+    0xAD, 0x1E, 0x60, 0x4E, 0x42, 0x9E, 0xA9, 0x33, 0xB2, 0xF5, 0x01, 0xE1, 0x02, 0x4D, 0x08, 0x75, 0xB1, 0xAD, 0x1A, 0x3D, 0xA1, 0x03, 0x6B, 0x1A, 0x17, 0xE6, 0xEC, 0x0F, 0x60, 0x8D, 0xB4, 0xF9,
+];
+const PS4_PROFILE_XOR: [u8; 32] = [
+    0xBA, 0x0E, 0x86, 0x1D, 0x58, 0xE1, 0x92, 0x21, 0x30, 0xD6, 0xCB, 0xF0, 0xD0, 0x82, 0xD5, 0x58, 0x36, 0x12, 0xE1, 0xF6, 0x39, 0x44, 0x88, 0xEA, 0x4E, 0xFB, 0x04, 0x74, 0x07, 0x95, 0x3A, 0xA2,
+];
+
+fn keys(profile: bool, ps4: bool) -> (&'static [u8; 32], &'static [u8; 32]) {
+    match (profile, ps4) {
+        (false, false) => (&PREFIX, &XOR),
+        (true, false) => (&PROFILE_PREFIX, &PROFILE_XOR),
+        (false, true) => (&PS4_PREFIX, &PS4_XOR),
+        (true, true) => (&PS4_PROFILE_PREFIX, &PS4_PROFILE_XOR),
     }
 }
 
-fn decrypt_with(p: &mut [u8], profile: bool) {
-    let (prefix, xor) = keys(profile);
+/// Whether the save's build is a PlayStation 4 one.
+fn ps4_build(d: &[u8]) -> bool {
+    layout(d).is_some_and(|l| l.ps4)
+}
+
+fn decrypt_with(p: &mut [u8], profile: bool, ps4: bool) {
+    let (prefix, xor) = keys(profile, ps4);
     for i in (0..p.len()).rev() {
         let k = if i < 32 { prefix[i] } else { p[i - 32] };
         p[i] ^= k ^ xor[i % 32];
     }
 }
 
-fn encrypt_with(p: &mut [u8], profile: bool) {
-    let (prefix, xor) = keys(profile);
+fn encrypt_with(p: &mut [u8], profile: bool, ps4: bool) {
+    let (prefix, xor) = keys(profile, ps4);
     for i in 0..p.len() {
         let k = if i < 32 { prefix[i] } else { p[i - 32] };
         p[i] ^= k ^ xor[i % 32];
     }
 }
 
+#[cfg(test)]
 fn decrypt(p: &mut [u8]) {
-    decrypt_with(p, false)
+    decrypt_with(p, false, false)
 }
 
+#[cfg(test)]
 fn encrypt(p: &mut [u8]) {
-    encrypt_with(p, false)
+    encrypt_with(p, false, false)
 }
 
 /// Gear edits on the list kept in field `num`: new serials by index, removals, and entries
@@ -517,7 +541,7 @@ impl Backend for Bl3Backend {
         }
         all.append(patches);
         let mut payload = all.apply(proto)?;
-        encrypt(&mut payload);
+        encrypt_with(&mut payload, false, ps4_build(&self.file));
         let mut out = self.file[..self.len_at].to_vec();
         out.extend((payload.len() as u32).to_le_bytes());
         out.extend(payload);
@@ -577,7 +601,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     let wl = lay.wl;
     let mut proto = d[lay.len_at + 4..].to_vec();
-    decrypt(&mut proto);
+    decrypt_with(&mut proto, false, lay.ps4);
     let top = pb::fields(&proto).ok_or("the character data couldn't be read (is this a console save?)")?;
     let class_path = pb::first(&top, 4).and_then(|f| f.bytes()).and_then(|b| pb::first(&pb::fields(b)?, 1)?.text()).ok_or("no character class")?;
 
@@ -989,7 +1013,7 @@ impl Backend for ProfileBackend {
         }
         all.append(patches);
         let mut payload = all.apply(proto)?;
-        encrypt_with(&mut payload, true);
+        encrypt_with(&mut payload, true, ps4_build(&self.file));
         let mut out = self.file[..self.len_at].to_vec();
         out.extend((payload.len() as u32).to_le_bytes());
         out.extend(payload);
@@ -1046,7 +1070,7 @@ impl Backend for ProfileBackend {
 fn parse_profile(d: &[u8], lay: &Layout) -> Result<TreeDoc, String> {
     let wl = lay.wl;
     let mut proto = d[lay.len_at + 4..].to_vec();
-    decrypt_with(&mut proto, true);
+    decrypt_with(&mut proto, true, lay.ps4);
     let top = pb::fields(&proto).ok_or("the profile couldn't be read (is this a console profile?)")?;
     let mut view = Map::new();
     let mut editable = HashMap::new();
@@ -1274,7 +1298,7 @@ pub(crate) mod tests {
         d.extend((kind.len() as i32).to_le_bytes());
         d.extend(kind);
         d.extend((p.len() as u32).to_le_bytes());
-        encrypt_with(&mut p, profile);
+        encrypt_with(&mut p, profile, build.windows(3).any(|w| w == b"PS4"));
         d.extend(p);
         d
     }
@@ -1664,7 +1688,7 @@ pub(crate) mod tests {
         let plain = |x: &[u8]| {
             let l = layout(x).unwrap();
             let mut p = x[l.len_at + 4..].to_vec();
-            decrypt_with(&mut p, true);
+            decrypt_with(&mut p, true, false);
             p
         };
         let (p0, p1) = (plain(raw), plain(&out));
@@ -1801,4 +1825,18 @@ pub(crate) mod tests {
     fn runs_of_edits_hold() {
         crate::edit_fuzz::edits_hold("sample", &sample(), 30);
     }
+
+    #[test]
+    fn playstation_saves_use_their_own_keys() {
+        let mut p = pb::bytes_field(4, &pb::bytes_field(1, b"/Game/PlayerCharacters/Gunner/PlayerClassId_Gunner.PlayerClassId_Gunner"));
+        p.extend(pb::int_field(2, 30));
+        let d = wrap(b"OAK-PADPS4\0", b"OakSaveGame\0", p, false);
+        assert!(looks(&d));
+        let mut doc = parse(&d).unwrap();
+        assert_eq!(doc.to_bytes().unwrap(), d);
+        doc.set("/Character/Level", 20.into()).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert_eq!(parse(&out).unwrap().view["Character"]["Level"], 20);
+    }
+
 }

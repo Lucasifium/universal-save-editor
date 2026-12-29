@@ -70251,6 +70251,165 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 {0}: bonuses
 = {0} : bonus
 
+Save1.sav to Save3.sav and AutoSave.sav from the game's SaveGames folder. Gold, health, courage, level and experience. Close the game first.
+= Save1.sav à Save3.sav et AutoSave.sav dans le dossier SaveGames du jeu. Or, santé, courage, niveau et expérience. Fermez d'abord le jeu.
+
+Max courage
+= Courage maximal
+
+Auto04.sav and the other slots from the DXMTS\Saved\SaveGames folder. Money, points and item counts. Close the game first.
+= Auto04.sav et les autres emplacements dans le dossier DXMTS\Saved\SaveGames. Argent, points et quantités d'objets. Fermez d'abord le jeu.
+
+Element release points
+= Points de libération élémentaire
+
+Mercenary rank points
+= Points de rang de mercenaire
+
+Healing items
+= Objets de soin
+
+Camp items
+= Objets de campement
+
+NorGame.sav from the game's SaveGames folder. Currency and slime tokens. Close the game first.
+= NorGame.sav dans le dossier SaveGames du jeu. Monnaie et jetons de slime. Fermez d'abord le jeu.
+
+Currency earned
+= Monnaie gagnée
+
+Currency spent
+= Monnaie dépensée
+
+Slime tokens
+= Jetons de slime
+
+savefileA, savefileB and savefileC from the game's Saves folder. Items carried and run statistics. Close the game first.
+= savefileA, savefileB et savefileC dans le dossier Saves du jeu. Objets transportés et statistiques de la partie. Fermez d'abord le jeu.
+
+The .json.gz files in the ktsav folders of the game's saves folder. Health and ammunition. Close the game first.
+= Les fichiers .json.gz des dossiers ktsav, dans le dossier saves du jeu. Santé et munitions. Fermez d'abord le jeu.
+
+Ammo type 2
+= Munitions type 2
+
+Ammo type 3
+= Munitions type 3
+
+Ammo type 4
+= Munitions type 4
+
+Ammo type 5
+= Munitions type 5
+
+Ammo type 6
+= Munitions type 6
+
+The .tres save named after your character. Skill ranks. Close the game first.
+= La sauvegarde .tres au nom de votre personnage. Rangs des compétences. Fermez d'abord le jeu.
+
+Db.xml from the Daedalic Entertainment GmbH\Skyhill\Savegames folder. Health, food, level and skill points. Close the game first.
+= Db.xml dans le dossier Daedalic Entertainment GmbH\Skyhill\Savegames. Santé, nourriture, niveau et points de compétence. Fermez d'abord le jeu.
+
+Max food
+= Nourriture maximale
+
+savegame1.save and the other slots from the game's save folder. Money and the levels of the active party. Close the game first.
+= savegame1.save et les autres emplacements dans le dossier de sauvegarde du jeu. Argent et niveaux de l'équipe active. Fermez d'abord le jeu.
+
+Active party
+= Équipe active
+
+Class level
+= Niveau de classe
+
+Slot1_m0.sav and its neighbours from the slot folders in the game's SaveGames folder. Gold. Close the game first.
+= Slot1_m0.sav et les fichiers voisins, dans les dossiers d'emplacement du dossier SaveGames du jeu. Or. Fermez d'abord le jeu.
+
+release_state.txt and the other state files from the game's dialogic saves folder. Health and coins. Close the game first.
+= release_state.txt et les autres emplacements dans le dossier dialogic saves du jeu. Santé et pièces. Fermez d'abord le jeu.
+
+Coins (chapter 2)
+= Pièces (chapitre 2)
+
+progressdata.json from the game's save folder. Levels finished, stars and plush toys. Close the game first.
+= progressdata.json dans le dossier de sauvegarde du jeu. Niveaux terminés, étoiles et peluches. Fermez d'abord le jeu.
+
+Plush toys
+= Peluches
+
+Slot1.es3 from the game's save folder. Money. Close the game first.
+= Slot1.es3 dans le dossier de sauvegarde du jeu. Argent. Fermez d'abord le jeu.
+
+yg0.save and the other slots from the game's save folder. Cookies, fish and the cats' health. Close the game first.
+= yg0.save et les autres emplacements dans le dossier de sauvegarde du jeu. Biscuits, poissons et santé des chats. Fermez d'abord le jeu.
+
+Health (cat 1)
+= Santé (chat 1)
+
+Health (cat 2)
+= Santé (chat 2)
+
+saveData.sav from the game's save folder. Driver level and experience. Close the game first.
+= saveData.sav dans le dossier de sauvegarde du jeu. Niveau et expérience du conducteur. Fermez d'abord le jeu.
+
+roster.xml from the game's save folder. The experience of every trooper. Close the game first.
+= roster.xml dans le dossier de sauvegarde du jeu. L'expérience de chaque soldat. Fermez d'abord le jeu.
+
+SG_SaveSlotData_Slot1.sav and the other slots from the game's SaveGames folder. Each level's progress and deaths. Close the game first.
+= SG_SaveSlotData_Slot1.sav et les autres emplacements dans le dossier SaveGames du jeu. Progression et morts de chaque niveau. Fermez d'abord le jeu.
+
+Bandage
+= Pansement
+
+Game screen: health and coins
+= Écran de jeu : santé et pièces
+
+Game screen: driver level and experience
+= Écran de jeu : niveau et expérience du conducteur
+
+Game screen: gold, health, courage, level and experience
+= Écran de jeu : or, santé, courage, niveau et expérience
+
+Game screen: money, element release points, mercenary rank points and item counts
+= Écran de jeu : argent, points de libération élémentaire, points de rang de mercenaire et quantités d'objets
+
+Game screen: gold
+= Écran de jeu : or
+
+Game screen: the experience and missions won of every trooper
+= Écran de jeu : l'expérience et les missions gagnées de chaque soldat
+
+Game screen: health and ammunition
+= Écran de jeu : santé et munitions
+
+Game screen: currency earned and spent, and slime tokens
+= Écran de jeu : monnaie gagnée et dépensée et jetons de slime
+
+Game screen: money and the levels of the active party
+= Écran de jeu : argent et niveaux de l'équipe active
+
+Game screen: money
+= Écran de jeu : argent
+
+Game screen: health, food, level, experience and skill points
+= Écran de jeu : santé, nourriture, niveau, expérience et points de compétence
+
+Game screen: each level's completion, bandage and deaths
+= Écran de jeu : la réussite, le pansement et les morts de chaque niveau
+
+Game screen: skill ranks
+= Écran de jeu : rangs des compétences
+
+Game screen: the items you carry, loaded ammo and run statistics
+= Écran de jeu : les objets transportés, les munitions chargées et les statistiques
+
+Game screen: levels completed, last level and plush toys
+= Écran de jeu : niveaux terminés, dernier niveau et peluches
+
+Game screen: cookies, fish and the cats' health
+= Écran de jeu : biscuits, poissons et santé des chats
+
 crocsworld (title id 010025200FC54000). How many levels are finished in each half, which opens the ones after them. Close the game first.
 = crocsworld (title id 010025200FC54000). Le nombre de niveaux terminés dans chaque moitié, ce qui ouvre les suivants. Fermez d'abord le jeu.
 
