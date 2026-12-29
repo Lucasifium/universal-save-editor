@@ -147,6 +147,31 @@
 - Tale of Immortal: a new screen for spirit stones and your cultivator's health, energy, mood and attributes.
 - New game: Revenge of the Savage Planet (stash, bag and cash). Its saves opened on the screen of Journey to the Savage Planet before.
 - New game: Metal Gear Solid V: Ground Zeroes (best scores and times of the missions).
+- New game: Sword of the Stars: The Pit (attributes, skills, health, psi points, food and points to spend).
+- New game: Bookworm Adventures (health, unlocked extras and play statistics).
+- New game: Marathon Trilogy (Aleph One) (health, oxygen, weapons and ammunition).
+- New game: Sacred (health, attributes and skills).
+- New game: Shadows of the Damned: Hella Remastered (health, white and red gems and ammunition).
+- New game: Star Wars: Empire at War (the money of every faction).
+- New game: Command & Conquer: Generals (the general's experience and the difficulty).
+- New game: Shrek the Third (dinars, parchment, chalices, costumes and unlocked extras).
+- New game: 3-D Ultra Pinball: Creep Night (score and continues).
+- New game: Prince of Persia 2: The Shadow and the Flame (the minutes left in every save).
+- New game: Grand Theft Auto (the scores and open episodes of every player).
+- New game: An Elder Scrolls Legend: Battlespire (attributes).
+- New game: Z: The Game Remastered (open levels and won levels).
+- New game: KaM Remake (the open missions of both campaigns).
+- New game: Marine Sharpshooter 3 (the last open mission).
+- New game: Ballance (open levels).
+- New game: Neighbours From Hell (the state and rating of every episode).
+- New game: Sonic 3 A.I.R. (lives, continues and emeralds).
+- New game: Sonic Robo Blast 2 (lives, score and continues).
+- New game: Tiny Tactics (the points, lives and challenges of every level).
+- New game: Night Swarm (currencies and rune levels).
+- New game: Legendary Hoplite (coins, ichor, battle spirits, points to spend and attributes).
+- New game: Albert Odyssey: Legend of Eldean (Saturn) (the HP, MP and experience of the party).
+- New game: Metal Gear Solid: Snake Eater 3D (Nintendo 3DS) (weapons, ammunition, items and medical supplies).
+- Stronghold Crusader: a screen for `crusader.cfg` with the missions won in both trails.
 - Remnant 2 has its own screens: traits, materials, consumables and gear levels of every character, and what your campaign and adventure rolled.
 - Jurassic World Evolution 2: the money of every park and the genomes can be edited.
 - Like a Dragon: Infinite Wealth and Pirate Yakuza in Hawaii have their own screen: money, party levels and bonds, Sujimon, the ship and the minigame records.

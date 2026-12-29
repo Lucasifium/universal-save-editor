@@ -1,0 +1,19 @@
+name = "Sonic Robo Blast 2"
+tab = "Save"
+accent = [60, 130, 230]
+kind = "Sonic Robo Blast 2 save"
+markers = ["/Lives", "/Continues"]
+subtitle = '''srb2sav<n>.ssg from %USERPROFILE%\SRB2. Lives, score and continues. Close the game first.'''
+tiles = [
+    ["Lives", "/Lives"],
+    ["Score", "/Score"],
+]
+
+[[sections]]
+title = "Save"
+rows = [
+    ["Character", "/Character"],
+    ["Lives", "/Lives"],
+    ["Score", "/Score"],
+    ["Continues", "/Continues"],
+]
