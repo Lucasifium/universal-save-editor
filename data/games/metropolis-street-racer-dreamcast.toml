@@ -1,0 +1,13 @@
+name = "Metropolis Street Racer (Dreamcast)"
+tab = "Career"
+accent = [200, 70, 40]
+kind = "Metropolis Street Racer save"
+markers = ["/Kudos", "/Chapters unlocked"]
+subtitle = "A Dreamcast save (.vms or .dci). You can change chapters unlocked."
+
+[[sections]]
+title = "Career"
+rows = [
+    ["Kudos", "/Kudos"],
+    ["Chapters unlocked", "/Chapters unlocked"],
+]

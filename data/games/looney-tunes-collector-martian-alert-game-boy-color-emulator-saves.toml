@@ -1,0 +1,18 @@
+name = "Looney Tunes Collector: Martian Alert! (Game Boy Color, emulator saves)"
+tab = "Items"
+accent = [200, 90, 50]
+kind = "Looney Tunes Collector: Martian Alert! save"
+markers = ["/Gold"]
+subtitle = "A Game Boy Color save from an emulator or a cartridge. You can change gold and items."
+
+[[sections]]
+title = "Items"
+rows = [
+    ["Gold", "/Gold"],
+]
+
+[[tables]]
+title = "Item counts"
+path = "/Items"
+name = []
+cols = [["Quantity", ""]]

@@ -1,0 +1,7 @@
+!kind|Looney Tunes Collector: Martian Revenge! save
+!size|2000
+!text|1|MARC
+!is|8f|ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+@items|1=Life Atoms|30=Martian Ammo
+Gold|8c|u16|0..999
+&Items|6e|2|15|items|0|u8|1|u8|1..99

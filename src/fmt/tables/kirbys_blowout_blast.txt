@@ -1,0 +1,10 @@
+!kind|Kirby's Blowout Blast save
+!size|6c8
+!is|a4|030000000300000003000000
+!is|140|030000000300000003000000
+!is|3b0|030000000300000003000000
+amiibo statues>Statue 1|7|b0|
+amiibo statues>Statue 2|9|b0|
+amiibo statues>Statue 3|b|b0|
+amiibo statues>Statue 4|d|b0|
+amiibo statues>Statue 5|f|b0|
