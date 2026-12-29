@@ -2,6 +2,22 @@
 
 /// (game name as in `games::GAMES`, genre key from `site::GENRES`).
 pub const GAME_GENRES: &[(&str, &str)] = &[
+    ("Antioma", "adventure"),
+    ("Bus World", "simulation"),
+    ("Cralon", "rpg"),
+    ("Daemon X Machina: Titanic Scion", "action"),
+    ("Davyria: Heroes of Eternity (Ungraved)", "rpg"),
+    ("Door Kickers 2", "strategy"),
+    ("Killing Time: Resurrected", "shooter"),
+    ("Nickelodeon Kart Racers 3: Slime Speedway", "action"),
+    ("Paper Sorcerer", "rpg"),
+    ("Rudolph The Red Nosed Reindeer", "action"),
+    ("Skyhill", "roguelike"),
+    ("Super Meat Boy 3D", "action"),
+    ("The Adventures of Sir Kicksalot", "rpg"),
+    ("Tormented Souls", "adventure"),
+    ("Unbox the Room", "simulation"),
+    ("Yarn Guardians", "action"),
     ("18 Wheels of Steel: Convoy", "simulation"),
     ("18 Wheels of Steel: Haulin' and American Long Haul", "simulation"),
     ("Act of War: Direct Action", "strategy"),

@@ -13,6 +13,22 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 
 | Game | Screen |
 |---|---|
+| Yarn Guardians | *Team*: cookies, fish and the health of the cats. |
+| Unbox the Room | *Progress*: levels completed, last level and plush toys. |
+| Tormented Souls | *Caroline*: item counts, loaded ammo, saves made and enemies killed. |
+| The Adventures of Sir Kicksalot | *Skills*: every skill's rank. |
+| Super Meat Boy 3D | *Levels*: each level's light and dark completion, bandage and deaths. |
+| Skyhill | *Survivor*: health, food, level, experience, skill points and the three stats, from `Db.xml`. |
+| Rudolph The Red Nosed Reindeer | *Money*: your money. |
+| Paper Sorcerer | *Party*: money and the level and class level of each active character. |
+| Nickelodeon Kart Racers 3: Slime Speedway | *Racer*: currency earned and spent, and slime tokens. |
+| Killing Time: Resurrected | *Player*: health and the ammunition of each type. |
+| Door Kickers 2 | *Troopers*: the experience and missions won of every trooper, from `roster.xml`. |
+| Davyria: Heroes of Eternity (Ungraved) | *Gold*: your gold. |
+| Daemon X Machina: Titanic Scion | *Mercenary*: money, element release points, mercenary rank points and the counts of materials, attachments, healing, camp and trap items. |
+| Cralon | *Character*: gold, health, courage, level and experience. |
+| Bus World | *Driver*: driver level and experience, from `saveData.sav`. |
+| Antioma | *Progress*: health and coins. |
 | 18 Wheels of Steel: Convoy | *Driver*: money, points and totals. |
 | 18 Wheels of Steel: Haulin' and American Long Haul | *Driver*: money, police attention and deliveries until the next hire. |
 | 20 Minutes Till Dawn | *Progress*: souls and the darkness level unlocked. |
