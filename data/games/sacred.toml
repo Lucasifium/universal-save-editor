@@ -1,0 +1,43 @@
+name = "Sacred"
+tab = "Hero"
+accent = [170, 120, 60]
+kind = "Sacred hero"
+markers = ["/Attributes/Physical regeneration"]
+subtitle = '''hero<number>.pax from <install folder>\save. Health, attributes and skills. Close the game first.'''
+tiles = [
+    ["Level", "/Level"],
+    ["Health", "/Health"],
+]
+
+[[sections]]
+title = "Hero"
+rows = [
+    ["Name", "/Name"],
+    ["Level", "/Level"],
+    ["Experience", "/Experience"],
+    ["Health", "/Health"],
+]
+
+[[sections]]
+title = "Attributes"
+rows = [
+    ["Strength", "/Attributes/Strength"],
+    ["Endurance", "/Attributes/Endurance"],
+    ["Dexterity", "/Attributes/Dexterity"],
+    ["Physical regeneration", "/Attributes/Physical regeneration"],
+    ["Mental regeneration", "/Attributes/Mental regeneration"],
+    ["Charisma", "/Attributes/Charisma"],
+]
+
+[[sections]]
+title = "Skills"
+rows = [
+    ["Skill 1", "/Skills/Skill 1"],
+    ["Skill 2", "/Skills/Skill 2"],
+    ["Skill 3", "/Skills/Skill 3"],
+    ["Skill 4", "/Skills/Skill 4"],
+    ["Skill 5", "/Skills/Skill 5"],
+    ["Skill 6", "/Skills/Skill 6"],
+    ["Skill 7", "/Skills/Skill 7"],
+    ["Skill 8", "/Skills/Skill 8"],
+]
