@@ -1,0 +1,25 @@
+name = "Ys: Memories of Celceta"
+tab = "Party"
+accent = [60, 140, 110]
+kind = "Ys: Memories of Celceta save"
+markers = ["/Party/Gold"]
+subtitle = '''A saved game from the game's save folder. Money and the party's levels, experience and health. Close the game first.'''
+tiles = [
+    ["Gold", "/Party/Gold"],
+    ["Level", "/Members/Adol/Level"],
+]
+
+[[lists]]
+title = "Party"
+path = "/Party"
+shape = "map"
+
+[[tables]]
+title = "Members"
+path = "/Members"
+cols = [
+    ["Level", "/Level"],
+    ["Experience", "/Experience"],
+    ["HP", "/HP"],
+    ["Max HP", "/Max HP"],
+]

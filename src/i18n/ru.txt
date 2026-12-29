@@ -70390,6 +70390,267 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 {0}: bonuses
 = {0}: бонусы
 
+Talent stars
+= Звёзды таланта
+
+Hitpoints
+= Очки здоровья
+
+Ranged skill
+= Дальний бой
+
+Melee skill
+= Ближний бой
+
+Melee defense
+= Защита в ближнем бою
+
+Ranged defense
+= Защита от дальнего боя
+
+Medical supplies
+= Медикаменты
+
+Qi
+= Ци
+
+Inner force
+= Внутренняя сила
+
+Castles
+= Замки
+
+Attack bonus
+= Бонус атаки
+
+Growth points
+= Очки роста
+
+Generals
+= Полководцы
+
+A saved game from the game's save folder. Money and the party's levels, experience and health. Close the game first.
+= Сохранение из папки сохранений игры. Деньги, а также уровни, опыт и здоровье отряда. Сначала закройте игру.
+
+save.dat from the Savedata folder. Officers, weapons and horses. Close the game first.
+= Файл save.dat из папки Savedata. Офицеры, оружие и лошади. Сначала закройте игру.
+
+save.dat from the Savedata folder. Growth points, officers and weapons. Close the game first.
+= Файл save.dat из папки Savedata. Очки роста, офицеры и оружие. Сначала закройте игру.
+
+dmc2.sav from the game's save folder. The red orbs of every saved game. Close the game first.
+= Файл dmc2.sav из папки сохранений игры. Красные сферы каждого сохранения. Сначала закройте игру.
+
+A .TR5 save. Your money and savings, and the garrison of every castle. Close the game first.
+= Сохранение .TR5. Ваши деньги и сбережения, а также гарнизон каждого замка. Сначала закройте игру.
+
+A saved game from the game's save folder. The health, magic, strength and intelligence of every general. Close the game first.
+= Сохранение из папки сохранений игры. Здоровье, магия, сила и интеллект каждого полководца. Сначала закройте игру.
+
+A saved game from the game's save folder. The heroes' levels, experience and health, and what is in the bag. Close the game first.
+= Сохранение из папки сохранений игры. Уровни, опыт и здоровье героев, а также содержимое сумки. Сначала закройте игру.
+
+A .sav from Documents\Battle Brothers\savegames. The company's crowns and supplies, and every mercenary. Close the game first.
+= Файл .sav из Documents\Battle Brothers\savegames. Кроны и припасы отряда и каждый наёмник. Сначала закройте игру.
+
+The file dummy_backend. Money and the experience of every character. Close the game first.
+= Файл dummy_backend. Деньги и опыт каждого персонажа. Сначала закройте игру.
+
+Tower stats
+= Параметры башен
+
+Ability 1
+= Способность 1
+
+Ability 2
+= Способность 2
+
+Casting rate
+= Скорость чтения заклинаний
+
+Hero health
+= Здоровье героя
+
+Hero speed
+= Скорость героя
+
+Hero damage
+= Урон героя
+
+Tower health
+= Здоровье башен
+
+Tower attack rate
+= Скорость атаки башен
+
+Tower damage
+= Урон башен
+
+Tower range
+= Дальность башен
+
+Curing poison
+= Лечение ядов
+
+Hidden weapons
+= Скрытое оружие
+
+Rare weapons
+= Редкое оружие
+
+Max inner force
+= Макс. внутренняя сила
+
+Max qi
+= Макс. ци
+
+Politics
+= Политика
+
+Battle
+= Битва
+
+Unused points
+= Неиспользованные очки
+
+Unused job points
+= Неиспользованные очки профессии
+
+Spare rounds
+= Запасные патроны
+
+Second position
+= Вторая позиция
+
+Height (inches)
+= Рост (дюймы)
+
+Weight (pounds)
+= Вес (фунты)
+
+Inside shot
+= Бросок из-под кольца
+
+Close shot
+= Бросок вблизи
+
+Medium shot
+= Бросок со средней дистанции
+
+Three-point shot
+= Трёхочковый бросок
+
+Free throw
+= Штрафной бросок
+
+Layup
+= Лэй-ап
+
+Dunk
+= Данк
+
+Standing dunk
+= Данк с места
+
+Shot in traffic
+= Бросок в толпе
+
+Shot off the dribble
+= Бросок с ведения
+
+Post fadeaway
+= Бросок с отклонением из поста
+
+Post hook
+= Крюк из поста
+
+Ball handling
+= Дриблинг
+
+Off-hand dribble
+= Ведение слабой рукой
+
+Ball security
+= Сохранение мяча
+
+Passing
+= Передачи
+
+Low post offense
+= Нападение в посту
+
+Low post defense
+= Защита в посту
+
+On-ball defense
+= Защита против мяча
+
+Defensive awareness
+= Чтение игры в защите
+
+Offensive awareness
+= Чтение игры в нападении
+
+Defensive rebound
+= Подбор в защите
+
+Offensive rebound
+= Подбор в нападении
+
+Consistency
+= Стабильность
+
+Emotion
+= Эмоции
+
+Hustle
+= Самоотдача
+
+Vertical jump
+= Прыжок
+
+Signature skill 1
+= Фирменный навык 1
+
+Signature skill 2
+= Фирменный навык 2
+
+Signature skill 3
+= Фирменный навык 3
+
+Signature skill 4
+= Фирменный навык 4
+
+Signature skill 5
+= Фирменный навык 5
+
+This file of the save holds no money, people or items. Open UnfixedData_Game, UnfixedData_TeamOur or UnfixedData_WarehouseTool.
+= В этом файле сохранения нет денег, персонажей и предметов. Откройте UnfixedData_Game, UnfixedData_TeamOur или UnfixedData_WarehouseTool.
+
+A roster, association or My Player save from the Saves folder. Every player's height, weight and ratings. Close the game first.
+= Сохранение состава, ассоциации или My Player из папки Saves. Рост, вес и рейтинги всех игроков. Сначала закройте игру.
+
+A checkpoint file from the folder with your profile name, such as CP01_BoF. The rounds for each weapon you carry. Close the game first.
+= Файл контрольной точки из папки с именем вашего профиля, например CP01_BoF. Патроны к каждому оружию, что у вас с собой. Сначала закройте игру.
+
+One file of a save folder. UnfixedData_Game has the money, UnfixedData_TeamOur the characters and UnfixedData_WarehouseTool the items. Close the game first.
+= Один файл из папки сохранения. В UnfixedData_Game хранятся деньги, в UnfixedData_TeamOur персонажи, в UnfixedData_WarehouseTool предметы. Сначала закройте игру.
+
+MakeData.s12 from the EDIT folder. The officers you made. Close the game first.
+= MakeData.s12 из папки EDIT. Созданные вами офицеры. Сначала закройте игру.
+
+savegame<NN>.dsg from the Savegames folder. Gold, experience, unspent points and attributes (no attributes in a save made in dragon form). Close the game first.
+= savegame<NN>.dsg из папки Savegames. Золото, опыт, неизрасходованные очки и характеристики (в сохранении, сделанном в облике дракона, характеристик нет). Сначала закройте игру.
+
+R1.grp, R2.grp or R3.grp from the save folder of version 2.20. Silver, the bag and the party. Close the game first.
+= R1.grp, R2.grp или R3.grp из папки save версии 2.20. Серебро, сумка и отряд. Сначала закройте игру.
+
+DunDefHeroes.dun, with the heroes you play offline. Levels, experience and points. Close the game first.
+= DunDefHeroes.dun с героями для игры офлайн. Уровни, опыт и очки. Сначала закройте игру.
+
+A saved game from the Savegames folder. Your gold and resources, heroes and armies. Close the game first.
+= Сохранение из папки Savegames. Золото и ресурсы, герои и армии. Сначала закройте игру.
+
 Sprint stamina
 = Выносливость при беге
 
@@ -71788,6 +72049,93 @@ profile.sav from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, in the folder named af
 save_0.sav, save_1.sav and so on from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, in the folder named after your account: one file for each character. Shows the places, bosses and items that the campaign and the adventure rolled, and the area each is in. A new difficulty counts for the world as it is, without a new roll. Close the game first.
 = save_0.sav, save_1.sav и так далее из %LOCALAPPDATA%\Remnant2\Saved\SaveGames, в папке с именем вашей учётной записи: по файлу на персонажа. Показывает места, боссов и предметы, выпавшие в кампании и приключении, и область, где они находятся. Новая сложность действует для мира как он есть, без нового броска. Сначала закройте игру.
 
+Game screen: crowns and supplies, and every mercenary's level, experience, attributes and talent stars
+= Экран игры: кроны и припасы, а также уровень, опыт, характеристики и звёзды таланта каждого наёмника
+
+Game screen: money, experience, life and mana
+= Экран игры: деньги, опыт, здоровье и мана
+
+Game screen: the rounds loaded and spare for each weapon you carry at a checkpoint
+= Экран игры: заряженные и запасные патроны каждого оружия на контрольной точке
+
+Game screen: the red orbs of every saved game, with play time and date
+= Экран игры: красные сферы каждого сохранения, время игры и дата
+
+Game screen: each hero's level, experience, and hero and tower stat points
+= Экран игры: уровень, опыт, очки героя и башен каждого героя
+
+Game screen: every officer's level, experience and kills, the weapons with their attack bonus and element, and the horses
+= Экран игры: уровень, опыт и убийства каждого офицера, оружие с бонусом атаки и стихией, а также лошади
+
+Game screen: money, items, and the experience, HP, MP and attributes of every hero
+= Экран игры: деньги, предметы, а также опыт, HP, MP и характеристики каждого героя
+
+Game screen: money, items, and the level, experience, HP and MP of every hero
+= Экран игры: деньги, предметы, а также уровень, опыт, HP и MP каждого героя
+
+Game screen: silver, the bag, and the party's levels, experience, attributes and martial skills
+= Экран игры: серебро, сумка, а также уровни, опыт, характеристики и боевые искусства отряда
+
+Game screen: the HP, MP, strength and intelligence of all 429 generals
+= Экран игры: HP, MP, сила и интеллект всех 429 полководцев
+
+Game screen: money and the experience of every character
+= Экран игры: деньги и опыт каждого персонажа
+
+Game screen: gold and resources, and each of your heroes' experience, skill points, attributes, mana and army
+= Экран игры: золото и ресурсы, а также опыт, очки навыков, характеристики, мана и армия каждого из ваших героев
+
+Game screen: every player's height, weight and ratings
+= Экран игры: рост, вес и рейтинги каждого игрока
+
+Game screen: every player's height, weight, ratings, position, number and signature skills
+= Экран игры: рост, вес, рейтинги, позиция, номер и фирменные навыки каждого игрока
+
+Game screen: the leadership, war, intelligence and politics of the officers you made
+= Экран игры: лидерство, война, интеллект и политика созданных вами офицеров
+
+Game screen: money, items, and the level, experience, HP, qi, MP and attributes of the five heroes
+= Экран игры: деньги, предметы, а также уровень, опыт, HP, ци, MP и характеристики пяти героев
+
+Game screen: money, and the level, experience, HP, MP, rage and attributes of the four heroes
+= Экран игры: деньги, а также уровень, опыт, HP, MP, ярость и характеристики четырёх героев
+
+Game screen: items, and the level, experience, HP, MP and qi of the five heroes
+= Экран игры: предметы, а также уровень, опыт, HP, MP и ци пяти героев
+
+Game screen: your money and savings, and the soldiers, food, money and equipment of 180 castles
+= Экран игры: ваши деньги и сбережения, а также солдаты, провизия, деньги и снаряжение 180 замков
+
+Game screen: growth points, every officer's level, experience and stats, and the attack bonus of every weapon
+= Экран игры: очки роста, уровень, опыт и характеристики каждого офицера, а также бонус атаки каждого оружия
+
+Game screen: money, items and gems, and each character's level, experience, job level and attributes
+= Экран игры: деньги, предметы и самоцветы, а также уровень, опыт, уровень профессии и характеристики каждого персонажа
+
+Game screen: money, and the level, experience, HP, MP and SP of the three characters
+= Экран игры: деньги, а также уровень, опыт, HP, MP и SP трёх персонажей
+
+Game screen: money, and the level, HP and MP of every character
+= Экран игры: деньги, а также уровень, HP и MP каждого персонажа
+
+Game screen: gold, and the level, experience and HP of Adol and everyone who joins him
+= Экран игры: золото, а также уровень, опыт и HP Адола и всех его спутников
+
+savedata.dat, in a folder for each slot
+= savedata.dat, в отдельной папке для каждого слота
+
+the checkpoint files, such as CP01_BoF
+= файлы контрольных точек, например CP01_BoF
+
+the game's save folder, in the folder with your profile name
+= папка сохранений игры, в папке с именем вашего профиля
+
+the numbered saves in the save folder
+= пронумерованные сохранения в папке save
+
+your .sav files
+= ваши файлы .sav
+
 This commander file has a checksum from the game that the editor can't work out again, so it opens for viewing only.
 = В этом файле командира есть контрольная сумма игры, которую редактор не может пересчитать, поэтому его можно только просматривать.
 
@@ -72274,6 +72622,174 @@ Ima
 Gold nuggets collected
 = Собрано самородков
 
+Game screen: soul fragments and difficulty points
+= Экран игры: осколки душ и очки сложности
+
+The Profile1.sav file from the SaveGames folder. Soul fragments and difficulty points. Close the game first.
+= Файл Profile1.sav из папки SaveGames. Осколки душ и очки сложности. Сначала закройте игру.
+
+Game screen: gold and experience
+= Экран игры: золото и опыт
+
+The 0.sav file from the SaveGames folder. Gold and experience. Close the game first.
+= Файл 0.sav из папки SaveGames. Золото и опыт. Сначала закройте игру.
+
+Game screen: every currency you own
+= Экран игры: все имеющиеся валюты
+
+The SaveGame.sav file from the SaveGames folder. Every currency you own. Close the game first.
+= Файл SaveGame.sav из папки SaveGames. Все имеющиеся валюты. Сначала закройте игру.
+
+Game screen: money and crystals
+= Экран игры: деньги и кристаллы
+
+The GL-0.sav file from the SaveGames folder. Money and crystals. Close the game first.
+= Файл GL-0.sav из папки SaveGames. Деньги и кристаллы. Сначала закройте игру.
+
+Game screen: gold coins, crystals and hero levels
+= Экран игры: золотые монеты, кристаллы и уровни героев
+
+The BTDataSaveGame.sav file from the SaveGames folder. Gold coins, crystals and hero levels. Close the game first.
+= Файл BTDataSaveGame.sav из папки SaveGames. Золотые монеты, кристаллы и уровни героев. Сначала закройте игру.
+
+Game screen: credits for the armory
+= Экран игры: кредиты для арсенала
+
+The Profile_v0_5_Release.sav file from the SaveGames folder. Credits for the armory. Close the game first.
+= Файл Profile_v0_5_Release.sav из папки SaveGames. Кредиты для арсенала. Сначала закройте игру.
+
+Game screen: gold and crystals
+= Экран игры: золото и кристаллы
+
+The data.game file from the save folder. Gold and crystals. Close the game first.
+= Файл data.game из папки сохранений. Золото и кристаллы. Сначала закройте игру.
+
+Game screen: the money of your casino
+= Экран игры: деньги вашего казино
+
+The L_Design_NewMainWorld.sav file from the SaveGames folder. The money of your casino. Close the game first.
+= Файл L_Design_NewMainWorld.sav из папки SaveGames. Деньги вашего казино. Сначала закройте игру.
+
+Game screen: the credits of each player
+= Экран игры: кредиты каждого игрока
+
+The Slot_AutoSave.sav file from the SaveGames folder. The credits of each player. Close the game first.
+= Файл Slot_AutoSave.sav из папки SaveGames. Кредиты каждого игрока. Сначала закройте игру.
+
+Game screen: your player level and its points
+= Экран игры: уровень игрока и его очки
+
+The GAME.sav file from the SaveGames folder. Your player level and its points. Close the game first.
+= Файл GAME.sav из папки SaveGames. Уровень игрока и его очки. Сначала закройте игру.
+
+Game screen: the money of your store
+= Экран игры: деньги магазина
+
+The save_1.dat file from the save folder. The money of your store. Close the game first.
+= Файл save_1.dat из папки сохранений. Деньги магазина. Сначала закройте игру.
+
+Game screen: skill points of the first save slot
+= Экран игры: очки навыков из первого слота
+
+The SaveData.sav file from the SaveGames folder. Skill points of the first save slot. Close the game first.
+= Файл SaveData.sav из папки SaveGames. Очки навыков из первого слота. Сначала закройте игру.
+
+Game screen: the currency you spend between runs
+= Экран игры: валюта, которую тратят между забегами
+
+The SAVE_….sav file from the SaveGames folder. The currency you spend between runs. Close the game first.
+= Файл SAVE_….sav из папки SaveGames. Валюта, которую тратят между забегами. Сначала закройте игру.
+
+Game screen: coins, snacks, grenades, health and ammo
+= Экран игры: монеты, закуски, гранаты, здоровье и патроны
+
+The Slot1.Bundle.save file from the save folder. Coins, snacks, grenades, health and ammo. Close the game first.
+= Файл Slot1.Bundle.save из папки сохранений. Монеты, закуски, гранаты, здоровье и патроны. Сначала закройте игру.
+
+Game screen: health, armor, upgrade materials and ammo
+= Экран игры: здоровье, броня, материалы для улучшений и патроны
+
+The <name>.sav file from the save folder. Health, armor, upgrade materials and ammo. Close the game first.
+= Файл <name>.sav из папки сохранений. Здоровье, броня, материалы для улучшений и патроны. Сначала закройте игру.
+
+Game screen: your Hinterbucks
+= Экран игры: ваши Hinterbucks
+
+The Inventory.hb file from the save folder. Your Hinterbucks. Close the game first.
+= Файл Inventory.hb из папки сохранений. Ваши Hinterbucks. Сначала закройте игру.
+
+Game screen: lives and score of each save slot
+= Экран игры: жизни и счёт в каждом слоте
+
+The save.sav file of the game. Lives and score of each save slot. Close the game first.
+= Файл save.sav из игры. Жизни и счёт в каждом слоте. Сначала закройте игру.
+
+Game screen: health, shields, healing items and score
+= Экран игры: здоровье, щиты, лечебные предметы и счёт
+
+The Save.dat file of the game. Health, shields, healing items and score. Close the game first.
+= Файл Save.dat из игры. Здоровье, щиты, лечебные предметы и счёт. Сначала закройте игру.
+
+Game screen: your T-Coins
+= Экран игры: ваши T-Coin
+
+The SaveData.txt file of the game. Your T-Coins. Close the game first.
+= Файл SaveData.txt из игры. Ваши T-Coin. Сначала закройте игру.
+
+The save.ini file of the game. Your money. Close the game first.
+= Файл save.ini из игры. Ваши деньги. Сначала закройте игру.
+
+Game screen: your Kimetsu Points
+= Экран игры: ваши очки Кимэцу
+
+The DefaultData file from the SaveGames folder. Your Kimetsu Points. Close the game first.
+= Файл DefaultData из папки SaveGames. Ваши очки Кимэцу. Сначала закройте игру.
+
+Game screen: amber and leaflets
+= Экран игры: янтарь и листочки
+
+The switchini.txt file of the game. Amber and leaflets. Close the game first.
+= Файл switchini.txt из игры. Янтарь и листочки. Сначала закройте игру.
+
+Soul fragments
+= Осколки душ
+
+Difficulty points
+= Очки сложности
+
+Snacks
+= Закуски
+
+Ammo in magazine
+= Патроны в магазине
+
+Nanite cores
+= Ядра нанитов
+
+Rare earth
+= Редкоземельные металлы
+
+Accelerant
+= Ускоритель
+
+Unrefined explosive
+= Неочищенная взрывчатка
+
+Phoenix drivers
+= Драйверы «Феникс»
+
+Kimetsu Points
+= Очки Кимэцу
+
+Amber
+= Янтарь
+
+Leaflets
+= Листочки
+
+switchini.txt (title id 0100B4D012490000)
+= switchini.txt (ID игры 0100B4D012490000)
+
 *.sav from %APPDATA%\Sword of the Stars - The Pit. Attributes, skills, health, psi points, food and points to spend. Close the game first.
 = *.sav из %APPDATA%\Sword of the Stars - The Pit. Атрибуты, навыки, здоровье, очки пси, еда и нераспределённые очки. Сначала закройте игру.
 
@@ -72660,9 +73176,6 @@ Game screen: the HP, MP and experience of the party
 
 Weapons and ammunition
 = Оружие и боеприпасы
-
-Medical supplies
-= Медикаменты
 
 The decrypted save from Checkpoint, JKSM or GodMode9, or Citra's sdmc folder. Weapons, ammunition, items and medical supplies. -1 means you don't have it. Close the game first.
 = Расшифрованное сохранение из Checkpoint, JKSM или GodMode9, либо папка sdmc Citra. Оружие, боеприпасы, предметы и медикаменты. -1 означает, что этого у вас нет. Сначала закройте игру.

@@ -1,0 +1,44 @@
+name = "Sword and Fairy 3"
+tab = "Party"
+accent = [60, 120, 190]
+kind = "Sword and Fairy 3 save"
+markers = ["/Heroes", "/Items"]
+subtitle = '''A saved game from the game's save folder. Money and the party's levels, experience and health. Close the game first.'''
+tiles = [
+    ["Money", "/Game/Money"],
+    ["Play time", "/Game/Play time"],
+]
+
+[[lists]]
+title = "Game"
+path = "/Game"
+shape = "map"
+
+[[lists]]
+title = "Items"
+path = "/Items"
+shape = "map"
+
+[[tables]]
+title = "Heroes"
+path = "/Heroes"
+cols = [
+    ["Level", "/Level"],
+    ["Experience", "/Experience"],
+    ["HP", "/HP"],
+    ["Max HP", "/Max HP"],
+    ["Qi", "/Qi"],
+    ["Max qi", "/Max qi"],
+    ["MP", "/MP"],
+    ["Max MP", "/Max MP"],
+]
+
+[[tables]]
+title = "Attributes"
+path = "/Heroes"
+cols = [
+    ["Attack", "/Attack"],
+    ["Defense", "/Defense"],
+    ["Speed", "/Speed"],
+    ["Luck", "/Luck"],
+]

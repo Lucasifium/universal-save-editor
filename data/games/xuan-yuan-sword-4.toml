@@ -1,0 +1,29 @@
+name = "Xuan-Yuan Sword 4"
+tab = "Party"
+accent = [150, 110, 60]
+kind = "Xuan-Yuan Sword 4 save"
+markers = ["/Characters/Character 1"]
+subtitle = '''A saved game from the game's save folder. Money and the party's levels, experience and health. Close the game first.'''
+tiles = [
+    ["Money", "/Game/Money"],
+    ["Play time", "/Game/Play time"],
+]
+
+[[lists]]
+title = "Game"
+path = "/Game"
+shape = "map"
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+cols = [
+    ["Level", "/Level"],
+    ["Experience", "/Experience"],
+    ["HP", "/HP"],
+    ["Max HP", "/Max HP"],
+    ["MP", "/MP"],
+    ["Max MP", "/Max MP"],
+    ["SP", "/SP"],
+    ["Max SP", "/Max SP"],
+]
