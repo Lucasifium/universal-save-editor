@@ -1,0 +1,24 @@
+name = "House of Legacy"
+tab = "Family"
+accent = [140, 60, 60]
+markers = ["/CGNum/value/0", "/Prop_have/value", "/FamilyData"]
+subtitle = '''GameData.es3 from the game's save folder. Close the game first.'''
+tiles = [
+    ["Money", "/CGNum/value/0"],
+    ["Yuanbao", "/CGNum/value/1"],
+]
+
+[[sections]]
+title = "Family"
+rows = [
+    ["Money", "/CGNum/value/0"],
+    ["Yuanbao", "/CGNum/value/1"],
+]
+
+[[tables]]
+title = "Stores"
+path = "/Prop_have/value"
+name = ["/0"]
+only = ["2", "3", "4"]
+names = [["2", "Food"], ["3", "Vegetables"], ["4", "Meat"]]
+cols = [["Count", "/1"]]
