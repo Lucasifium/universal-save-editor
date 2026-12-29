@@ -1,0 +1,61 @@
+name = "Super Paper Mario"
+tab = "Party"
+accent = [90, 170, 210]
+kind = "Super Paper Mario save"
+markers = []
+subtitle = '''wiimario00 to wiimario03. Close the emulator first.'''
+tiles = [
+    ["Level", "/Party/Level"],
+    ["Coins", "/Party/Coins"],
+]
+
+[[sections]]
+title = "Party"
+rows = [
+    ["Level", "/Party/Level"],
+    ["Attack", "/Party/Attack"],
+    ["HP", "/Party/HP"],
+    ["Max HP", "/Party/Max HP"],
+    ["Score", "/Party/Score"],
+    ["Coins", "/Party/Coins"],
+    ["Coins collected", "/Party/Coins collected"],
+]
+
+[[sections]]
+title = "Records"
+rows = [
+    ["Arcade tokens", "/Records/Arcade tokens"],
+    ["Enemies defeated", "/Records/Enemies defeated"],
+    ["Longest jump combo", "/Records/Longest jump combo"],
+    ["Longest stylish combo", "/Records/Longest stylish combo"],
+]
+
+[[lists]]
+title = "Items"
+path = "/Items"
+shape = "map"
+
+[[lists]]
+title = "Stored items"
+path = "/Stored items"
+shape = "map"
+
+[[lists]]
+title = "Catch Cards"
+path = "/Catch Cards"
+shape = "map"
+
+[[lists]]
+title = "Card album"
+path = "/Card album"
+shape = "map"
+
+[[lists]]
+title = "Recipes"
+path = "/Recipes"
+shape = "map"
+
+[[lists]]
+title = "Treasure maps"
+path = "/Treasure maps"
+shape = "map"

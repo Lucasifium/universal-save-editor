@@ -46,11 +46,13 @@ mod operation_matriarchy;
 mod outlast;
 mod panzer_general;
 mod privateer;
+mod rage;
 mod raven_shield;
 mod river_city_ransom;
 mod sanguo_lizhi_zhuan_2;
 mod serpent_isle;
 mod skulls_of_the_shogun;
+mod steamworld_dig2;
 mod story_flags;
 mod sudden_strike_4;
 mod thea;
@@ -108,11 +110,13 @@ pub const READERS: &[Format] = &[
     (outlast::looks, outlast::parse),
     (panzer_general::looks, panzer_general::parse),
     (privateer::looks, privateer::parse),
+    (rage::looks, rage::parse),
     (raven_shield::looks, raven_shield::parse),
     (river_city_ransom::looks, river_city_ransom::parse),
     (sanguo_lizhi_zhuan_2::looks, sanguo_lizhi_zhuan_2::parse),
     (serpent_isle::looks, serpent_isle::parse),
     (skulls_of_the_shogun::looks, skulls_of_the_shogun::parse),
+    (steamworld_dig2::looks, steamworld_dig2::parse),
     (story_flags::looks, story_flags::parse),
     (sudden_strike_4::looks, sudden_strike_4::parse),
     (thea::looks, thea::parse),
