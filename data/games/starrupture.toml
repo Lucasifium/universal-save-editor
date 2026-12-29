@@ -1,0 +1,20 @@
+name = "StarRupture"
+tab = "Company"
+accent = [210, 90, 50]
+markers = ["/itemData/CrCorporationsOwner/dataPoints", "/itemData/CrCorporationsOwner/corporations"]
+subtitle = '''0.sav from the save folder of StarRupture. Data points and the level and reputation of each corporation. Close the game first.'''
+tiles = [
+    ["Data points", "/itemData/CrCorporationsOwner/dataPoints"],
+]
+
+[[sections]]
+title = "Company"
+rows = [
+    ["Data points", "/itemData/CrCorporationsOwner/dataPoints"],
+]
+
+[[tables]]
+title = "Corporations"
+path = "/itemData/CrCorporationsOwner/corporations"
+name = ["/name"]
+cols = [["Level", "/level"], ["Reputation", "/reputation"]]
