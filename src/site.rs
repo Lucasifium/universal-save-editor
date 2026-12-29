@@ -2596,6 +2596,7 @@ fn games_list_has_every_screen() {
                 "The Sims 2 / The Sims 2 Legacy Collection" => "the sims 2",
                 "S.T.A.L.K.E.R.: Call of Pripyat" => "call of pripyat",
                 "S.T.A.L.K.E.R.: Clear Sky" => "clear sky",
+                "S.T.A.L.K.E.R.: Lost Alpha" => "lost alpha",
                 n if n.starts_with("Farming Simulator ") => "farming simulator 15 17 19 22 and 25",
                 _ => &short,
             };
