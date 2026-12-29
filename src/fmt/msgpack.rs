@@ -195,9 +195,17 @@ impl B {
     }
 }
 
+/// Reads one MessagePack value. Saves nest a few levels deep, and a file that only looks like
+/// MessagePack must not nest far enough to use up the stack.
+pub(crate) fn read(rd: &mut &[u8]) -> Result<M, rmpv::decode::Error> {
+    rmpv::decode::read_value_with_max_depth(rd, MAX_DEPTH)
+}
+
+const MAX_DEPTH: usize = 128;
+
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut rd = d;
-    let tree = rmpv::decode::read_value(&mut rd).map_err(|e| e.to_string())?;
+    let tree = read(&mut rd).map_err(|e| e.to_string())?;
     let end = d.len() - rd.len();
     let filled = rd.is_empty() || (rd.len() >= FILL && rd.iter().all(|&b| b == 0));
     let strict = filled && matches!(&tree, M::Map(m) if m.len() >= 2 && m.iter().all(|(k, _)| k.is_str()));
@@ -216,6 +224,15 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn a_value_nested_too_deep_is_refused_without_using_up_the_stack() {
+        // Maps of two text keys, each holding the next: what a packed save can look like by chance.
+        let mut raw = [0x82, 0xa1, b'a', 0x01, 0xa1, b'b'].repeat(5000);
+        raw.push(0xc0);
+        assert!(parse(&raw).is_err());
+        crate::formats::decode_with(&raw, &crate::formats::Options::for_path(std::path::Path::new("save.dsv")));
+    }
 
     #[test]
     fn a_filled_up_file_keeps_its_size_and_its_number_forms() {
