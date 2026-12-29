@@ -1,0 +1,48 @@
+name = "Backrooms Break"
+tab = "Player"
+accent = [210, 190, 70]
+kind = "Unreal Engine save (BP_SaveGame_C)"
+markers = ["/GasHealth", "/ContactGrenadeCount"]
+subtitle = '''Close the game first.'''
+tiles = [["Health", "/HealthPoint"]]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Health", "/HealthPoint"],
+    ["Sprint stamina", "/SprintStamina"],
+    ["Breath-holding stamina", "/BreathHoldingStamina"],
+    ["Experience", "/GasExperience"],
+]
+
+[[sections]]
+title = "Ammo"
+rows = [
+    ["Primary weapon", "/PrimaryWeaponAmmoInMagazine"],
+    ["Primary weapon durability", "/PrimaryWeaponDurability"],
+    ["Pistol", "/PistolAmmo"],
+    ["Shotgun", "/ShotgunAmmo"],
+    ["Contact grenades", "/ContactGrenadeCount"],
+    ["Smoke grenades", "/SmokeGrenadeCount"],
+    ["Flash grenades", "/FlashGrenadeCount"],
+]
+
+[[sections]]
+title = "Skills"
+rows = [
+    ["Endurance", "/EnduranceLevel"],
+    ["Health", "/HealthSkills"],
+    ["Handguns", "/HandgunsWorkLevel"],
+    ["Shotguns", "/ShotgunsWorkLevel"],
+    ["Assault rifles", "/AssaultRiffleWorkLevel"],
+    ["Sniper rifles", "/SniperRifflesWorkLevel"],
+]
+
+[[sections]]
+title = "Unlocked weapons"
+rows = [
+    ["Handgun", "/UnlockedHandgun"],
+    ["Shotgun", "/UnlockedShotgun"],
+    ["Rifle", "/UnlockedRifle"],
+    ["Sniper rifle", "/UnlockedSniper"],
+]

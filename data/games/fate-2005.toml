@@ -1,0 +1,58 @@
+name = "FATE"
+tab = "Hero"
+accent = [190, 130, 60]
+kind = "FATE save"
+markers = ["/Hero/Gold"]
+subtitle = '''Close the game first.'''
+tiles = [["Gold", "/Hero/Gold"], ["Level", "/Hero/Level"]]
+
+[[sections]]
+title = "Hero"
+rows = [
+    ["Level", "/Hero/Level"],
+    ["Experience", "/Hero/Experience"],
+    ["Gold", "/Hero/Gold"],
+    ["Fame", "/Hero/Fame"],
+    ["Health", "/Hero/Health"],
+    ["Max health", "/Hero/Max health"],
+    ["Stamina", "/Hero/Stamina"],
+    ["Max stamina", "/Hero/Max stamina"],
+    ["Mana", "/Hero/Mana"],
+    ["Max mana", "/Hero/Max mana"],
+]
+
+[[sections]]
+title = "Points"
+rows = [
+    ["Attribute points", "/Points/Attribute points"],
+    ["Skill points", "/Points/Skill points"],
+]
+
+[[sections]]
+title = "Attributes"
+rows = [
+    ["Strength", "/Attributes/Strength"],
+    ["Dexterity", "/Attributes/Dexterity"],
+    ["Vitality", "/Attributes/Vitality"],
+    ["Magic", "/Attributes/Magic"],
+]
+
+[[sections]]
+title = "Skills"
+rows = [
+    ["Sword", "/Skills/Sword"],
+    ["Club and mace", "/Skills/Club and mace"],
+    ["Hammer", "/Skills/Hammer"],
+    ["Axe", "/Skills/Axe"],
+    ["Spear", "/Skills/Spear"],
+    ["Staff", "/Skills/Staff"],
+    ["Polearm", "/Skills/Polearm"],
+    ["Bow", "/Skills/Bow"],
+    ["Critical strike", "/Skills/Critical strike"],
+    ["Spellcasting", "/Skills/Spellcasting"],
+    ["Dual wielding", "/Skills/Dual wielding"],
+    ["Shield battle", "/Skills/Shield battle"],
+    ["Attack magic", "/Skills/Attack magic"],
+    ["Defense magic", "/Skills/Defense magic"],
+    ["Charm magic", "/Skills/Charm magic"],
+]

@@ -25,6 +25,7 @@
 - Red Dead Redemption 2: PlayStation 4 saves open and edit.
 - Resident Evil 0 and Resident Evil HD Remaster: Switch saves open and edit.
 - Resident Evil 5 and 6: PlayStation 4 saves open and edit.
+- New games: 10 Million Pixels, A Juggler's Tale, BIOS, Bright Memory, Cloud Cutter, DC's Justice League: Cosmic Chaos, Deer Hunter: Reloaded, Doors: Paradox, Frontline Zed, Gemini: Heroes Reborn, Hoa, Lego Builder's Journey, Metal Garden, REZ PLZ, Serial Cleaner, Slotbound and The Long Return.
 - Grand Theft Auto V: story saves made after the August 2024 update, and those of the Enhanced version, open.
 - The Witcher 3: saves of a new character, with no skill point spent yet, open.
 - Kingdom Come: Deliverance II: saves from recent patches show Henry's money and items.
@@ -70,6 +71,7 @@
 - Mount & Blade: With Fire & Sword: saves with companions in the party open.
 - Pokémon Diamond, Pearl, Platinum, HeartGold and SoulSilver: a save file that was written only once opens.
 - Hyperdimension Neptunia Re;Birth2: credits go up to 99,999,999.
+- New games: Star Wars: X-Wing, Monster Bash, Warcraft: Orcs & Humans, Frontier: Elite II, Tyrian, Dune (1992), Shenmue I, Shenmue II, Charlie Murder, Turok: Dinosaur Hunter, Strider (2014), Contrast, Q.U.B.E: Director's Cut, Tap Tap Infinity, Backrooms Break, Junkster, Redfall, Chaos Domain, The First Tree, Black The Fall, Super Smash Flash, Icewind Dale II, Realms of Arkania: Blade of Destiny, Realms of Arkania: Star Trail, Realms of Arkania: Shadows over Riva, FATE, Chinese Paladin: Sword and Fairy (new edition), Stonekeep, Serpent's Gaze, Quest for Glory I: So You Want to Be a Hero, Command & Conquer: Tiberian Sun, Journey, Wonderland Adventures.
 - New games: Thimbleweed Park (every saved value by name), Heavenly Bodies (missions, challenges, collectables and statistics) and Bad Piggies (stars, scores, parts and sandboxes).
 - Dynasty Warriors 7: saves of the 2012 Japanese PC release open with the same screen.
 - Abiotic Factor: saves open again, including ones whose world data carries its own version and size.

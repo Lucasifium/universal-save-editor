@@ -1,0 +1,56 @@
+name = "Realms of Arkania: Star Trail"
+tab = "Party"
+accent = [90, 140, 90]
+kind = "Realms of Arkania: Star Trail save"
+markers = ["/Characters"]
+subtitle = '''Close the game first.'''
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+cols = [["Level", "/Level"], ["Experience", "/Experience"], ["Money (hellers)", "/Money (hellers)"], ["Life points", "/Life points"], ["Max life points", "/Max life points"], ["Astral points", "/Astral points"], ["Max astral points", "/Max astral points"]]
+
+[[tables]]
+title = "Attributes"
+path = "/Characters"
+cols = [["Courage", "/Attributes/Courage"], ["Wisdom", "/Attributes/Wisdom"], ["Charisma", "/Attributes/Charisma"], ["Dexterity", "/Attributes/Dexterity"], ["Agility", "/Attributes/Agility"], ["Intuition", "/Attributes/Intuition"], ["Strength", "/Attributes/Strength"]]
+
+[[tables]]
+title = "Negative attributes"
+path = "/Characters"
+cols = [["Superstition", "/Negative attributes/Superstition"], ["Acrophobia", "/Negative attributes/Acrophobia"], ["Claustrophobia", "/Negative attributes/Claustrophobia"], ["Avarice", "/Negative attributes/Avarice"], ["Necrophobia", "/Negative attributes/Necrophobia"], ["Curiosity", "/Negative attributes/Curiosity"], ["Violent temper", "/Negative attributes/Violent temper"]]
+
+[[tables]]
+title = "Combat"
+path = "/Characters"
+cols = [["Unarmed", "/Combat/Unarmed"], ["Cutting weapons", "/Combat/Cutting weapons"], ["Pointed weapons", "/Combat/Pointed weapons"], ["Swords", "/Combat/Swords"], ["Axes", "/Combat/Axes"], ["Pole arms", "/Combat/Pole arms"], ["Two-handed weapons", "/Combat/Two-handed weapons"], ["Missile weapons", "/Combat/Missile weapons"], ["Thrown weapons", "/Combat/Thrown weapons"]]
+
+[[tables]]
+title = "Body"
+path = "/Characters"
+cols = [["Acrobatics", "/Body/Acrobatics"], ["Climbing", "/Body/Climbing"], ["Physical control", "/Body/Physical control"], ["Riding", "/Body/Riding"], ["Stealth", "/Body/Stealth"], ["Swimming", "/Body/Swimming"], ["Self control", "/Body/Self control"], ["Dancing", "/Body/Dancing"], ["Hiding", "/Body/Hiding"], ["Carousing", "/Body/Carousing"]]
+
+[[tables]]
+title = "Social"
+path = "/Characters"
+cols = [["Converting", "/Social/Converting"], ["Seduction", "/Social/Seduction"], ["Haggling", "/Social/Haggling"], ["Streetwise", "/Social/Streetwise"], ["Lying", "/Social/Lying"], ["Human nature", "/Social/Human nature"], ["Appraising", "/Social/Appraising"]]
+
+[[tables]]
+title = "Nature"
+path = "/Characters"
+cols = [["Tracking", "/Nature/Tracking"], ["Binding", "/Nature/Binding"], ["Orientation", "/Nature/Orientation"], ["Herb lore", "/Nature/Herb lore"], ["Animal lore", "/Nature/Animal lore"], ["Survival", "/Nature/Survival"]]
+
+[[tables]]
+title = "Lore"
+path = "/Characters"
+cols = [["Alchemy", "/Lore/Alchemy"], ["Ancient tongues", "/Lore/Ancient tongues"], ["Geography", "/Lore/Geography"], ["History", "/Lore/History"], ["Rituals", "/Lore/Rituals"], ["Tactics", "/Lore/Tactics"], ["Read and write", "/Lore/Read and write"], ["Arcane lore", "/Lore/Arcane lore"], ["Tongues", "/Lore/Tongues"]]
+
+[[tables]]
+title = "Craft"
+path = "/Characters"
+cols = [["Train animals", "/Craft/Train animals"], ["Driving", "/Craft/Driving"], ["Cheating", "/Craft/Cheating"], ["Treat poison", "/Craft/Treat poison"], ["Treat disease", "/Craft/Treat disease"], ["Treat wounds", "/Craft/Treat wounds"], ["Instruments", "/Craft/Instruments"], ["Locks", "/Craft/Locks"], ["Pick pocket", "/Craft/Pick pocket"]]
+
+[[tables]]
+title = "Senses"
+path = "/Characters"
+cols = [["Danger sense", "/Senses/Danger sense"], ["Perception", "/Senses/Perception"]]

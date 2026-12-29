@@ -1,0 +1,14 @@
+name = "The First Tree"
+tab = "Fox"
+accent = [220, 120, 60]
+kind = "Easy Save 2 file"
+markers = ["/StarCollectibles", "/StoryObjectsAchievement"]
+subtitle = '''Close the game first.'''
+
+[[sections]]
+title = "Fox"
+rows = [
+    ["Stars found", "/StarCollectibles"],
+    ["Story objects found", "/StoryObjectsAchievement"],
+    ["Jump force", "/JumpForce"],
+]

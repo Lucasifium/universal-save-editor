@@ -1,0 +1,67 @@
+name = "Quest for Glory I: So You Want to Be a Hero"
+tab = "Hero"
+accent = [80, 140, 70]
+kind = "Quest for Glory I save"
+markers = ["/Hero/Magic points"]
+subtitle = '''Close the game first.'''
+tiles = [["Class", "/Hero/Class"], ["Day", "/Hero/Day"], ["Score", "/Hero/Score"]]
+
+[[sections]]
+title = "Hero"
+rows = [
+    ["Score", "/Hero/Score"],
+    ["Experience", "/Hero/Experience"],
+    ["Health", "/Hero/Health"],
+    ["Stamina", "/Hero/Stamina"],
+    ["Magic points", "/Hero/Magic points"],
+]
+
+[[sections]]
+title = "Attributes"
+rows = [
+    ["Strength", "/Attributes/Strength"],
+    ["Intelligence", "/Attributes/Intelligence"],
+    ["Agility", "/Attributes/Agility"],
+    ["Vitality", "/Attributes/Vitality"],
+    ["Luck", "/Attributes/Luck"],
+]
+
+[[sections]]
+title = "Skills"
+rows = [
+    ["Weapon use", "/Skills/Weapon use"],
+    ["Parry", "/Skills/Parry"],
+    ["Dodge", "/Skills/Dodge"],
+    ["Stealth", "/Skills/Stealth"],
+    ["Pick locks", "/Skills/Pick locks"],
+    ["Throwing", "/Skills/Throwing"],
+    ["Climbing", "/Skills/Climbing"],
+    ["Magic", "/Skills/Magic"],
+]
+
+[[sections]]
+title = "Spells"
+rows = [
+    ["Open", "/Spells/Open"],
+    ["Detect magic", "/Spells/Detect magic"],
+    ["Trigger", "/Spells/Trigger"],
+    ["Dazzle", "/Spells/Dazzle"],
+    ["Zap", "/Spells/Zap"],
+    ["Calm", "/Spells/Calm"],
+    ["Flame dart", "/Spells/Flame dart"],
+    ["Fetch", "/Spells/Fetch"],
+]
+
+[[sections]]
+title = "Items"
+rows = [
+    ["Silver", "/Items/Silver"],
+    ["Gold", "/Items/Gold"],
+    ["Food rations", "/Items/Food rations"],
+    ["Daggers", "/Items/Daggers"],
+    ["Flowers", "/Items/Flowers"],
+    ["Magic mushrooms", "/Items/Magic mushrooms"],
+    ["Healing potions", "/Items/Healing potions"],
+    ["Mana potions", "/Items/Mana potions"],
+    ["Vigor potions", "/Items/Vigor potions"],
+]

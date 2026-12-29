@@ -1,0 +1,15 @@
+name = "Hoa"
+tab = "Progress"
+accent = [100, 180, 110]
+kind = ".NET BinaryFormatter (PlayerProgressData)"
+markers = ["/butterflyCollected", "/isAwakeBoss", "/isFirstConnectBoss"]
+subtitle = "PlayerProgress_BossId<N>.dat. Close the game first."
+tiles = [
+    ["Butterflies", "/butterflyCollected"],
+]
+
+[[sections]]
+title = "Progress"
+rows = [
+    ["Butterflies", "/butterflyCollected"],
+]

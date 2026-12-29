@@ -1,0 +1,19 @@
+name = "Gemini: Heroes Reborn"
+tab = "Player"
+accent = [70, 150, 170]
+kind = "Unreal Engine save (TravelerSaveGame)"
+markers = ["/CurrentAct", "/CurrentChapter", "/PlayerHealth"]
+subtitle = "Traveler.sav. Close the game first."
+tiles = [
+    ["Health", "/PlayerHealth"],
+    ["Act", "/CurrentAct"],
+    ["Chapter", "/CurrentChapter"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Health", "/PlayerHealth"],
+    ["Act", "/CurrentAct"],
+    ["Chapter", "/CurrentChapter"],
+]
