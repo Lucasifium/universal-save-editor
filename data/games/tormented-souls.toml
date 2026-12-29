@@ -1,0 +1,18 @@
+name = "Tormented Souls"
+tab = "Caroline"
+accent = [140, 70, 70]
+markers = ["/grabbedItemsDict", "/saveLocationName", "/medicalKitsFounded"]
+subtitle = "savefileA, savefileB and savefileC from the game's Saves folder. Items carried and run statistics. Close the game first."
+
+[[sections]]
+title = "Statistics"
+rows = [
+    ["Saves made", "/saveTimes"],
+    ["Enemies killed", "/enemiesKilled"],
+]
+
+[[tables]]
+title = "Items"
+path = "/grabbedItemsDict"
+name = ["/CollectableId"]
+cols = [["Count", "/ItemAmmount"], ["Loaded ammo", "/WeaponAmmoRounds"]]

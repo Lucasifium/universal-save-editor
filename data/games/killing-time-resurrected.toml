@@ -1,0 +1,25 @@
+name = "Killing Time: Resurrected"
+tab = "Player"
+accent = [170, 120, 60]
+markers = ["/player/maxammo", "/player/bodyparts", "/thinkers"]
+subtitle = "The .json.gz files in the ktsav folders of the game's saves folder. Health and ammunition. Close the game first."
+tiles = [
+    ["Health", "/player/health"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Health", "/player/health"],
+    ["Max health", "/player/maxhealth"],
+]
+
+[[sections]]
+title = "Ammunition"
+rows = [
+    ["Ammo type 2", "/player/ammo/1"],
+    ["Ammo type 3", "/player/ammo/2"],
+    ["Ammo type 4", "/player/ammo/3"],
+    ["Ammo type 5", "/player/ammo/4"],
+    ["Ammo type 6", "/player/ammo/5"],
+]

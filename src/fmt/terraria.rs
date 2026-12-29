@@ -238,6 +238,7 @@ impl Builder {
         let at = r.take(4)?;
         let id = i32::from_le_bytes(r.d[at..at + 4].try_into().unwrap());
         // Sanity checks: a misread layout shows up as nonsense ids/stacks right away.
+        // (1.3.5 files are read exactly to their end instead, so any stack a cheat made is fine.)
         if !(0..20_000).contains(&id) {
             return Err("unexpected player layout".into());
         }
@@ -245,7 +246,7 @@ impl Builder {
         if stack {
             let s = r.take(4)?;
             let n = i32::from_le_bytes(r.d[s..s + 4].try_into().unwrap());
-            if !(0..=1_000_000).contains(&n) {
+            if n < 0 || (n > 1_000_000 && !is_1_3(self.version)) {
                 return Err("unexpected player layout".into());
             }
             self.add(&mut m, &ptr, "Stack", Value::from(n), Field::Stack { at: s, max: stack_cap(self.version, n.into()) });
@@ -687,7 +688,7 @@ mod tests {
         d.extend([0; 4 + 21 + 30 * 5]);
         d.extend([22i32.to_le_bytes(), 7i32.to_le_bytes()].concat());
         d.extend([0; 2 + 57 * 10 + 10 * 5]);
-        d.extend([22i32.to_le_bytes(), 9808i32.to_le_bytes()].concat());
+        d.extend([22i32.to_le_bytes(), i32::MAX.to_le_bytes()].concat());
         d.extend([0; 1 + 119 * 9 + 22 * 8]);
         d.extend((-1i32).to_le_bytes()); // no spawn points
         d.extend([0; 14]);
@@ -703,7 +704,7 @@ mod tests {
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
         assert_eq!(doc.view["Character"]["Angler quests completed"], 12);
-        assert_eq!((&doc.view["Inventory"]["Slot 1"]["Item"], &doc.view["Piggy bank"]["Slot 1"]["Stack"]), (&"Iron Bar".into(), &9808.into()));
+        assert_eq!((&doc.view["Inventory"]["Slot 1"]["Item"], &doc.view["Piggy bank"]["Slot 1"]["Stack"]), (&"Iron Bar".into(), &i32::MAX.into()));
         assert!(doc.view.get("Void Vault").is_none() && doc.view["Character"].get("Golf score").is_none());
         // Only what that version of the game knows can be put in.
         let item = "/Inventory/Slot 1/Item";
