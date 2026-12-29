@@ -22,6 +22,7 @@
 - New game: WWF No Mercy for the Nintendo 64 (the names of created wrestlers on a Controller Pak).
 - New game: Yu-Gi-Oh! Forbidden Memories for the PlayStation (starchips, the deck, the cards in the chest, and Free Duel records).
 - New game: Super Mario 64 DS for the Nintendo DS (characters, the stars and coin record of every course, and cannons).
+- New game: The Grinch: Christmas Adventures (the puzzles you have solved in the main and the mirrored game).
 - New game: Vangers (beebs, luck and dominance).
 - New game: The Grinch 2: Saving Christmas (coins given to Cindy, and stars).
 - New game: Grom (health, weapon skills and items).

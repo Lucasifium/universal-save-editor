@@ -1,0 +1,33 @@
+name = "The Grinch: Christmas Adventures"
+tab = "Progress"
+accent = [80, 160, 70]
+kind = "The Grinch: Christmas Adventures save"
+markers = []
+subtitle = '''The SaveData file in the game's save folder. The puzzles you have solved in each game. Close the game first.'''
+tiles = []
+
+[[tables]]
+title = "Progress"
+path = "/Progress"
+cols = [
+    ["Level progression", "/Level progression"],
+    ["Current level", "/Current level"],
+]
+
+[[tables]]
+title = "Puzzles solved"
+path = "/Puzzles solved"
+cols = [
+    ["Double Jump", "/Double Jump"],
+    ["Candy Lasso", "/Candy Lasso"],
+    ["Snowboard", "/Snowboard"],
+    ["Heart 1", "/Heart 1"],
+    ["Boots", "/Boots"],
+    ["Hat", "/Hat"],
+    ["Jetpack", "/Jetpack"],
+    ["Jacket", "/Jacket"],
+    ["Snow Balls", "/Snow Balls"],
+    ["Heart 2", "/Heart 2"],
+    ["Sled", "/Sled"],
+    ["Mirror", "/Mirror"],
+]

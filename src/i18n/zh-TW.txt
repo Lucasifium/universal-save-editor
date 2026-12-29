@@ -82970,3 +82970,33 @@ Slot 3: eggs
 
 All eggs
 = 全部龍蛋
+
+Game screen: the puzzles you have solved in each game
+= 遊戲畫面：每局遊戲中已解開的拼圖
+
+The SaveData file in the game's save folder. The puzzles you have solved in each game. Close the game first.
+= 遊戲存檔資料夾中的 SaveData 檔案。每局遊戲中已解開的拼圖。請先關閉遊戲。
+
+Level progression
+= 關卡進度
+
+Candy Lasso
+= 糖果套索
+
+Snowboard
+= 滑雪板
+
+Heart 1
+= 心 1
+
+Heart 2
+= 心 2
+
+Snow Balls
+= 雪球
+
+Sled
+= 雪橇
+
+Mirror
+= 鏡子
