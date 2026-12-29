@@ -70390,6 +70390,96 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 {0}: bonuses
 = {0}: bônus
 
+GarbageCurrency_i.sav from the game's saves folder. The garbage money you have. Close the game first.
+= GarbageCurrency_i.sav da pasta saves do jogo. O dinheiro de lixo que você tem. Feche o jogo primeiro.
+
+save.json from the game's save folder. Each hero's level, experience, gold, skill points and dungeon points. Close the game first.
+= save.json da pasta de jogos salvos. Nível, experiência, ouro, pontos de habilidade e pontos de masmorra de cada herói. Feche o jogo primeiro.
+
+Dungeon points
+= Pontos de masmorra
+
+Courier
+= Entregadora
+
+RELEASE10_mainsavedata.json from the game's save folder. Money, energy, the day, the cow's happiness and the items you carry. Close the game first.
+= RELEASE10_mainsavedata.json da pasta de jogos salvos. Dinheiro, energia, o dia, a felicidade da vaca e os itens que você carrega. Feche o jogo primeiro.
+
+Cow happiness
+= Felicidade da vaca
+
+Cow happiness level
+= Nível de felicidade da vaca
+
+shop-1.json and up from the game's StoreCareers folder. Cash (kept in cents), the shop's score and the day. Close the game first.
+= shop-1.json e seguintes da pasta StoreCareers do jogo. O dinheiro (salvo em centavos), a pontuação da loja e o dia. Feche o jogo primeiro.
+
+Cash (cents)
+= Dinheiro (centavos)
+
+World0.sav from the game's SaveGames folder. Level, experience, health, ink points, everything you carry and the weapon levels. Close the game first.
+= World0.sav da pasta SaveGames do jogo. Nível, experiência, vida, pontos de tinta, tudo o que você carrega e os níveis das armas. Feche o jogo primeiro.
+
+Ink points
+= Pontos de tinta
+
+Slot0.sav from the game's SaveGames folder. Gold, hearts and the shop level. Close the game first.
+= Slot0.sav da pasta SaveGames do jogo. Ouro, corações e o nível do estabelecimento. Feche o jogo primeiro.
+
+Shop level
+= Nível do estabelecimento
+
+The player file from the game. Money, experience and level of the first four classes. Close the game first.
+= O arquivo de jogador do jogo. Dinheiro, experiência e nível das quatro primeiras classes. Feche o jogo primeiro.
+
+Class 1
+= Classe 1
+
+Class 2
+= Classe 2
+
+Class 3
+= Classe 3
+
+Class 4
+= Classe 4
+
+SMB1.sav, SMBLL.sav, SMBS.sav or SMBANN.sav from the saves folder. The world and level you continue from, lives, coins and score. Close the game first.
+= SMB1.sav, SMBLL.sav, SMBS.sav ou SMBANN.sav da pasta saves. O mundo e a fase de onde você continua, vidas, moedas e pontuação. Feche o jogo primeiro.
+
+Savegame00.sav and up from %LOCALAPPDATA%\\TombRaiderDOX\\Saved\\SaveGames. Health, medipacks, flares and shotgun shells. Close the game first.
+= Savegame00.sav e seguintes de %LOCALAPPDATA%\\TombRaiderDOX\\Saved\\SaveGames. Vida, kits médicos, sinalizadores e cartuchos de escopeta. Feche o jogo primeiro.
+
+Game screen: garbage money
+= Tela do jogo: dinheiro de lixo
+
+Game screen: each hero's level, experience, gold, skill points and dungeon points
+= Tela do jogo: nível, experiência, ouro, pontos de habilidade e de masmorra de cada herói
+
+Game screen: money, energy, the day, the cow's happiness and the items you carry
+= Tela do jogo: dinheiro, energia, dia, felicidade da vaca e itens que você carrega
+
+Game screen: the shop's cash, score and day
+= Tela do jogo: dinheiro, pontuação e dia da loja
+
+Game screen: level, experience, health, ink points, items and weapon levels
+= Tela do jogo: nível, experiência, vida, pontos de tinta, itens e níveis das armas
+
+Game screen: gold, hearts and the shop level
+= Tela do jogo: ouro, corações e nível do estabelecimento
+
+Game screen: money, experience and level of the first four classes
+= Tela do jogo: dinheiro, experiência e nível das quatro primeiras classes
+
+Game screen: the world and level you continue from, lives, coins and score
+= Tela do jogo: mundo e fase de onde você continua, vidas, moedas e pontuação
+
+Game screen: health, medipacks, flares and shotgun shells
+= Tela do jogo: vida, kits médicos, sinalizadores e cartuchos
+
+the game's save folder
+= a pasta de jogos salvos
+
 AC60000.sl2 from %APPDATA%\\ArmoredCore6\\<SteamID>. COAM, loghunt points and the best rank of each replay mission. Close the game first and let Steam Cloud finish.
 = AC60000.sl2 de %APPDATA%\ArmoredCore6\<SteamID>. COAM, pontos de caça a registros e a melhor classificação de cada missão repetível. Feche o jogo antes e deixe a Steam Cloud terminar.
 
@@ -70668,9 +70758,6 @@ Game screen: health, oxygen, hunger, thirst, battery and temperature
 
 Game screen: coins and your high score
 = Tela do jogo: moedas e seu recorde
-
-the game's save folder
-= a pasta de saves do jogo
 
 Game screen: Kimetsu Points and item counts, from the PlayStation and Switch versions
 = Tela do jogo: pontos Kimetsu e quantidades de itens, das versões de PlayStation e Switch

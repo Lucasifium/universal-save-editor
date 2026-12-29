@@ -70387,6 +70387,93 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 {0}: bonuses
 = {0}：加成
 
+GarbageCurrency_i.sav from the game's saves folder. The garbage money you have. Close the game first.
+= 游戏 saves 文件夹中的 GarbageCurrency_i.sav。你拥有的垃圾货币。请先关闭游戏。
+
+save.json from the game's save folder. Each hero's level, experience, gold, skill points and dungeon points. Close the game first.
+= 游戏存档文件夹中的 save.json。每个英雄的等级、经验、金币、技能点和地下城点数。请先关闭游戏。
+
+Dungeon points
+= 地下城点数
+
+Courier
+= 送货员
+
+RELEASE10_mainsavedata.json from the game's save folder. Money, energy, the day, the cow's happiness and the items you carry. Close the game first.
+= 游戏存档文件夹中的 RELEASE10_mainsavedata.json。金钱、体力、天数、奶牛的心情和携带的物品。请先关闭游戏。
+
+Cow happiness
+= 奶牛心情
+
+Cow happiness level
+= 奶牛心情等级
+
+shop-1.json and up from the game's StoreCareers folder. Cash (kept in cents), the shop's score and the day. Close the game first.
+= 游戏 StoreCareers 文件夹中的 shop-1.json 等。现金（以美分保存）、店铺分数和天数。请先关闭游戏。
+
+Cash (cents)
+= 现金（美分）
+
+World0.sav from the game's SaveGames folder. Level, experience, health, ink points, everything you carry and the weapon levels. Close the game first.
+= 游戏 SaveGames 文件夹中的 World0.sav。等级、经验、生命值、墨水点数、携带的所有物品和武器等级。请先关闭游戏。
+
+Ink points
+= 墨水点数
+
+Slot0.sav from the game's SaveGames folder. Gold, hearts and the shop level. Close the game first.
+= 游戏 SaveGames 文件夹中的 Slot0.sav。金币、爱心和店铺等级。请先关闭游戏。
+
+Shop level
+= 店铺等级
+
+The player file from the game. Money, experience and level of the first four classes. Close the game first.
+= 游戏的玩家文件。前四个职业的金钱、经验和等级。请先关闭游戏。
+
+Class 1
+= 职业 1
+
+Class 2
+= 职业 2
+
+Class 3
+= 职业 3
+
+Class 4
+= 职业 4
+
+SMB1.sav, SMBLL.sav, SMBS.sav or SMBANN.sav from the saves folder. The world and level you continue from, lives, coins and score. Close the game first.
+= saves 文件夹中的 SMB1.sav、SMBLL.sav、SMBS.sav 或 SMBANN.sav。继续游戏的世界和关卡、生命数、金币和分数。请先关闭游戏。
+
+Savegame00.sav and up from %LOCALAPPDATA%\\TombRaiderDOX\\Saved\\SaveGames. Health, medipacks, flares and shotgun shells. Close the game first.
+= %LOCALAPPDATA%\\TombRaiderDOX\\Saved\\SaveGames 中的 Savegame00.sav 等。生命值、医疗包、照明棒和霰弹。请先关闭游戏。
+
+Game screen: garbage money
+= 游戏界面：垃圾货币
+
+Game screen: each hero's level, experience, gold, skill points and dungeon points
+= 游戏界面：每个英雄的等级、经验、金币、技能点和地下城点数
+
+Game screen: money, energy, the day, the cow's happiness and the items you carry
+= 游戏界面：金钱、体力、天数、奶牛心情和携带的物品
+
+Game screen: the shop's cash, score and day
+= 游戏界面：店铺的现金、分数和天数
+
+Game screen: level, experience, health, ink points, items and weapon levels
+= 游戏界面：等级、经验、生命值、墨水点数、物品和武器等级
+
+Game screen: gold, hearts and the shop level
+= 游戏界面：金币、爱心和店铺等级
+
+Game screen: money, experience and level of the first four classes
+= 游戏界面：前四个职业的金钱、经验和等级
+
+Game screen: the world and level you continue from, lives, coins and score
+= 游戏界面：继续游戏的世界和关卡、生命数、金币和分数
+
+Game screen: health, medipacks, flares and shotgun shells
+= 游戏界面：生命值、医疗包、照明棒和霰弹
+
 AC60000.sl2 from %APPDATA%\\ArmoredCore6\\<SteamID>. COAM, loghunt points and the best rank of each replay mission. Close the game first and let Steam Cloud finish.
 = %APPDATA%\ArmoredCore6\<SteamID> 中的 AC60000.sl2。COAM、猎取日志点数和每个可重玩任务的最佳评级。请先关闭游戏并等待 Steam 云同步完成。
 

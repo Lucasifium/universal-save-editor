@@ -1,0 +1,21 @@
+name = "Tomb Raider: The Dagger of Xian"
+tab = "Lara"
+accent = [190, 120, 70]
+kind = "Unreal Engine save (SaveGameGreatWall_C)"
+markers = ["/LaraStructure/Flares_20_B779EA0B4F9D619B03941A91EA0983DA", "/Level"]
+subtitle = 'Savegame00.sav and up from %LOCALAPPDATA%\TombRaiderDOX\Saved\SaveGames. Health, medipacks, flares and shotgun shells. Close the game first.'
+
+[[sections]]
+title = "Lara"
+rows = [
+    ["Health", "/LaraStructure/HealthValue_73_3AD9311043961560A098EA9919652AC3"],
+    ["Small medipacks", "/LaraStructure/SmallMedikit_18_6516156843EFBA8CB05BF6B95F28FD72"],
+    ["Large medipacks", "/LaraStructure/LargeMedikit_16_60F0BE6E4599C37505F64F9B859D3B04"],
+    ["Flares", "/LaraStructure/Flares_20_B779EA0B4F9D619B03941A91EA0983DA"],
+]
+
+[[sections]]
+title = "Ammunition"
+rows = [
+    ["Shotgun shells", "/LaraStructure/ShotgunAmmo_60_DE4BD16D4316C423B40110A1194F332F"],
+]

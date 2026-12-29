@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+- Dumpster Gang: new game screen for the garbage money, from `GarbageCurrency_i.sav`.
+- Dungeonbound: new game screen for each hero's level, experience, gold, skill points and dungeon points.
+- Milki Delivery: new game screen for money, energy, the day, the cow's happiness and the items you carry.
+- PC Store Together: new game screen for the shop's cash, score and day.
+- Queen's Domain: new game screen for level, experience, health, ink points, items and weapon levels.
+- Rekindled: Cozy Tavern Life: new game screen for gold, hearts and the shop level.
+- Strike Force Heroes 2: new game screen for money, experience and level of the first four classes.
+- Super Mario Bros. Remastered: new game screen for the world and level you continue from, lives, coins and score.
+- Tomb Raider: The Dagger of Xian: new game screen for health, medipacks, flares and shotgun shells.
 - Bloodstained: Ritual of the Night: a new screen for coins, health and magic, the rank and grade of every shard, and the bag, with weapons, armor, food and materials to add.
 - New game: Over the Hill (the distance of each vehicle, and the areas).
 - New game: SIGNALIS (health, healing items, ammunition and the rounds in each weapon, read from the picture the save is kept in).
