@@ -70359,9 +70359,6 @@ save.sav. Close the game first.
 saveFileOneRef.dat. Close the game first.
 = saveFileOneRef.dat。請先關閉遊戲。
 
-middle.dat. Close the game first.
-= middle.dat。請先關閉遊戲。
-
 data.sav. Close the game first.
 = data.sav。請先關閉遊戲。
 
@@ -70409,9 +70406,6 @@ Game screen: the current level and the levels shown
 
 Game screen: ammo, medkits, grenades, weapons and chapters
 = 遊戲畫面：彈藥、醫療包、手榴彈、武器和章節
-
-Game screen: score, and each level's stars, best score and best time
-= 遊戲畫面：分數，以及每關的星數、最高分和最佳時間
 
 Game screen: finished levels, secrets and deaths
 = 遊戲畫面：完成關卡數、秘密和死亡次數

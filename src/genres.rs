@@ -86,7 +86,6 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Red Faction", "shooter"),
     ("Requiem: Avenging Angel", "shooter"),
     ("Nostradamus: The Last Prophecy", "action"),
-    ("Rescue Team 4", "strategy"),
     ("REZ PLZ", "action"),
     ("Serial Cleaner", "action"),
     ("Shift 87", "action"),

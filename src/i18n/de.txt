@@ -70365,9 +70365,6 @@ save.sav. Close the game first.
 saveFileOneRef.dat. Close the game first.
 = saveFileOneRef.dat. Schließe zuerst das Spiel.
 
-middle.dat. Close the game first.
-= middle.dat. Schließe zuerst das Spiel.
-
 data.sav. Close the game first.
 = data.sav. Schließe zuerst das Spiel.
 
@@ -70415,9 +70412,6 @@ Game screen: the current level and the levels shown
 
 Game screen: ammo, medkits, grenades, weapons and chapters
 = Spielansicht: Munition, Medikits, Granaten, Waffen und Kapitel
-
-Game screen: score, and each level's stars, best score and best time
-= Spielansicht: Punktzahl sowie Sterne, Bestwertung und Bestzeit jedes Levels
 
 Game screen: finished levels, secrets and deaths
 = Spielansicht: abgeschlossene Level, Geheimnisse und Tode

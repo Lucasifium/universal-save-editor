@@ -70361,9 +70361,6 @@ save.sav. Close the game first.
 saveFileOneRef.dat. Close the game first.
 = saveFileOneRef.dat. Сначала закройте игру.
 
-middle.dat. Close the game first.
-= middle.dat. Сначала закройте игру.
-
 data.sav. Close the game first.
 = data.sav. Сначала закройте игру.
 
@@ -70411,9 +70408,6 @@ Game screen: the current level and the levels shown
 
 Game screen: ammo, medkits, grenades, weapons and chapters
 = Экран игры: боеприпасы, аптечки, гранаты, оружие и главы
-
-Game screen: score, and each level's stars, best score and best time
-= Экран игры: счёт, а также звёзды, рекорд и лучшее время каждого уровня
 
 Game screen: finished levels, secrets and deaths
 = Экран игры: пройденные уровни, секреты и смерти

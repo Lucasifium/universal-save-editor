@@ -70362,9 +70362,6 @@ save.sav. Close the game first.
 saveFileOneRef.dat. Close the game first.
 = saveFileOneRef.dat. Önce oyunu kapatın.
 
-middle.dat. Close the game first.
-= middle.dat. Önce oyunu kapatın.
-
 data.sav. Close the game first.
 = data.sav. Önce oyunu kapatın.
 
@@ -70412,9 +70409,6 @@ Game screen: the current level and the levels shown
 
 Game screen: ammo, medkits, grenades, weapons and chapters
 = Oyun ekranı: cephane, sağlık kitleri, el bombaları, silahlar ve bölümler
-
-Game screen: score, and each level's stars, best score and best time
-= Oyun ekranı: puan ve her seviyenin yıldızları, en iyi puanı ve en iyi süresi
 
 Game screen: finished levels, secrets and deaths
 = Oyun ekranı: bitirilen seviyeler, sırlar ve ölümler

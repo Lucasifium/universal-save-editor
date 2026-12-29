@@ -70363,9 +70363,6 @@ save.sav. Close the game first.
 saveFileOneRef.dat. Close the game first.
 = saveFileOneRef.dat。先にゲームを閉じてください。
 
-middle.dat. Close the game first.
-= middle.dat。先にゲームを閉じてください。
-
 data.sav. Close the game first.
 = data.sav。先にゲームを閉じてください。
 
@@ -70413,9 +70410,6 @@ Game screen: the current level and the levels shown
 
 Game screen: ammo, medkits, grenades, weapons and chapters
 = ゲーム画面：弾薬、回復キット、グレネード、武器、章
-
-Game screen: score, and each level's stars, best score and best time
-= ゲーム画面：スコアと、各レベルの星、最高スコア、ベストタイム
 
 Game screen: finished levels, secrets and deaths
 = ゲーム画面：クリア数、隠し要素、死亡回数

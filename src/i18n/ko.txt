@@ -70331,9 +70331,6 @@ save.sav. Close the game first.
 saveFileOneRef.dat. Close the game first.
 = saveFileOneRef.dat. 먼저 게임을 종료하세요.
 
-middle.dat. Close the game first.
-= middle.dat. 먼저 게임을 종료하세요.
-
 data.sav. Close the game first.
 = data.sav. 먼저 게임을 종료하세요.
 
@@ -70381,9 +70378,6 @@ Game screen: the current level and the levels shown
 
 Game screen: ammo, medkits, grenades, weapons and chapters
 = 게임 화면: 탄약, 구급상자, 수류탄, 무기, 챕터
-
-Game screen: score, and each level's stars, best score and best time
-= 게임 화면: 점수와 각 레벨의 별, 최고 점수, 최고 기록
 
 Game screen: finished levels, secrets and deaths
 = 게임 화면: 완료한 레벨, 비밀, 사망 횟수
