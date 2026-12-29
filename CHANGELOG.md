@@ -23,6 +23,28 @@
 - New game: Ultima VII Part Two: Serpent Isle (the attributes of the Avatar and companions).
 - New game: CyberMage: Darklight Awakening (ammunition, medicine and armor plates).
 - New game: Panzer General (1994) (the strength of every unit).
+- New game: Dynasty Warriors 3: Xtreme Legends for the PlayStation 2 (items).
+- New game: Dynasty Warriors 4: Xtreme Legends for the PlayStation 2 (every officer's stats and points, weapon experience, items, gold, bodyguard points).
+- New game: Dynasty Warriors 5: Empires for the PlayStation 2 (items and stats of the officers you created).
+- New game: Dynasty Warriors 5: Xtreme Legends for the PlayStation 2 (every officer's stats and points, items).
+- New game: Way of the Samurai 2 for the PlayStation 2 (money, samurai points, weapon stats and items).
+- New game: Rygar: The Legendary Adventure for the PlayStation 2 (life and stats, tablets and scrolls).
+- New game: MediEvil for the PlayStation (gold, health, weapons and shields).
+- New game: Sly Cooper and the Thievius Raccoonus for the PlayStation 2 (lives, coins, levels, clue bottles, vaults and time trials).
+- New game: Sly 2: Band of Thieves for the PlayStation 2 (coins, health and gadget power).
+- New game: Sly 3: Honor Among Thieves for the PlayStation 2 (coins and challenges).
+- New game: Wild Arms Alter Code: F for the PlayStation 2 (gella, every character's level, experience, HP and MP, items).
+- New game: Medal of Honor: Underground for the PlayStation (levels and mission ratings).
+- New game: Armored Core: Project Phantasma for the PlayStation (credits).
+- New game: Battlestar Galactica for the PlayStation 2 (extras, cheats and unlockables).
+- New game: Grandia III for the PlayStation 2 (money, every character's level, experience and stats, items, equipment, magic, mana eggs, skills, skill books).
+- New game: Zone of the Enders for the PlayStation 2 (ammo of every sub-weapon and enemies defeated).
+- New game: Final Fantasy Tactics A2: Grimoire of the Rift for the Nintendo DS (gil, clan points, the clan's talents, every unit's level and stats, equipment).
+- New game: Final Fantasy Crystal Chronicles for the GameCube (gil, artifacts, materials, food and designs).
+- New game: Uncharted 2: Among Thieves for the PlayStation 3 (money left to spend, the Crushing difficulty, ammo and grenades).
+- New game: Time Stalkers for the Dreamcast (gold).
+- New game: Viewtiful Joe 2 for the PlayStation 2 (health and VFX gauge, V-Boomerangs and bombs).
+- New game: Champions of Norrath for the PlayStation 2 (gold, attribute points, strength, intelligence, dexterity and stamina, health and mana).
 - Hexen: saves of the first release open too.
 - The Legend of Kyrandia: Book One: the DOS game's own saves open too, with the inventory to edit.
 - Jagged Alliance 2: Unfinished Business saves open too.

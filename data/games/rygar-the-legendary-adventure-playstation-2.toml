@@ -1,0 +1,30 @@
+name = "Rygar: The Legendary Adventure (PlayStation 2)"
+tab = "Status"
+accent = [160, 110, 50]
+kind = "Rygar: The Legendary Adventure save"
+markers = ["/Status/Icol", "/Tablets and scrolls"]
+subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change life and stats, tablets and scrolls."
+tiles = [
+    ["Points", "/Status/Points"],
+    ["Life", "/Status/Life"],
+]
+
+[[sections]]
+title = "Status"
+rows = [
+    ["Points", "/Status/Points"],
+    ["Life", "/Status/Life"],
+    ["Max life", "/Status/Max life"],
+    ["Icol", "/Status/Icol"],
+    ["Max icol", "/Status/Max icol"],
+    ["Attack", "/Status/Attack"],
+    ["Defense", "/Status/Defense"],
+    ["Slide", "/Status/Slide"],
+    ["Charging dash", "/Status/Charging dash"],
+]
+
+[[tables]]
+title = "Tablets and scrolls"
+path = "/Tablets and scrolls"
+name = []
+cols = [["Owned", ""]]

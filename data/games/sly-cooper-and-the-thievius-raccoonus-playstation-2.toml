@@ -1,0 +1,66 @@
+name = "Sly Cooper and the Thievius Raccoonus (PlayStation 2)"
+tab = "Levels"
+accent = [50, 90, 150]
+kind = "Sly Cooper and the Thievius Raccoonus save"
+markers = ["/Sly/Lucky horseshoe", "/Clue bottles"]
+subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change lives, coins, levels, clue bottles, vaults and time trials."
+tiles = [
+    ["Lives", "/Sly/Lives"],
+    ["Coins", "/Sly/Coins"],
+]
+
+[[sections]]
+title = "General"
+rows = [
+    ["Lives", "/Sly/Lives"],
+    ["Coins", "/Sly/Coins"],
+    ["Lucky horseshoe", "/Sly/Lucky horseshoe"],
+]
+
+[[tables]]
+title = "Vaults opened"
+path = "/Vaults opened"
+name = []
+cols = [["Count", ""]]
+
+[[tables]]
+title = "Time trials beaten"
+path = "/Time trials beaten"
+name = []
+cols = [["Count", ""]]
+
+[[tables]]
+title = "Clue bottles"
+path = "/Clue bottles"
+name = []
+cols = [["Count", ""]]
+
+[[tables]]
+title = "Tide of Terror"
+path = "/Tide of Terror"
+name = []
+cols = [["Unlocked", "/Unlocked"], ["Finished", "/Finished"]]
+
+[[tables]]
+title = "Sunset Snake Eyes"
+path = "/Sunset Snake Eyes"
+name = []
+cols = [["Unlocked", "/Unlocked"], ["Finished", "/Finished"]]
+
+[[tables]]
+title = "Vicious Voodoo"
+path = "/Vicious Voodoo"
+name = []
+cols = [["Unlocked", "/Unlocked"], ["Finished", "/Finished"]]
+
+[[tables]]
+title = "Fire in the Sky"
+path = "/Fire in the Sky"
+name = []
+cols = [["Unlocked", "/Unlocked"], ["Finished", "/Finished"]]
+
+[[tables]]
+title = "The Cold Heart of Hate"
+path = "/The Cold Heart of Hate"
+name = []
+cols = [["Unlocked", "/Unlocked"]]

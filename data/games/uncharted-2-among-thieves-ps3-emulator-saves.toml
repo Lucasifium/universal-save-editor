@@ -1,0 +1,23 @@
+name = "Uncharted 2: Among Thieves (PS3, emulator saves)"
+tab = "Profile"
+accent = [170, 130, 80]
+kind = "Uncharted 2 save"
+markers = []
+subtitle = "USR-DATA from the save folder, as RPCS3 keeps it. You can change money left to spend, the Crushing difficulty, ammo, and grenades."
+
+[[sections]]
+title = "Profile"
+rows = [
+    ["Money earned", "/Profile/Money earned"],
+    ["Money spent", "/Profile/Money spent"],
+    ["Crushing difficulty", "/Profile/Crushing difficulty"],
+]
+
+[[sections]]
+title = "Weapons"
+rows = [
+    ["In hand", "/Weapons/In hand"],
+    ["Ammo of the weapon on the left", "/Weapons/Ammo of the weapon on the left"],
+    ["Ammo of the weapon on the right", "/Weapons/Ammo of the weapon on the right"],
+    ["Grenades", "/Weapons/Grenades"],
+]

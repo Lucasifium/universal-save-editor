@@ -1,0 +1,25 @@
+name = "Zone of the Enders (PlayStation 2)"
+tab = "Jehuty"
+accent = [70, 150, 170]
+kind = "Zone of the Enders save"
+markers = ["/Jehuty/Enemies defeated", "/Ammo/Javelin"]
+subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change ammo of every sub-weapon and enemies defeated."
+tiles = [
+    ["Current sub-weapon", "/Jehuty/Current sub-weapon"],
+    ["Enemies defeated", "/Jehuty/Enemies defeated"],
+]
+
+[[sections]]
+title = "Jehuty"
+rows = [
+    ["Current sub-weapon", "/Jehuty/Current sub-weapon"],
+    ["Enemies defeated", "/Jehuty/Enemies defeated"],
+    ["Times saved", "/Jehuty/Times saved"],
+    ["Continues", "/Jehuty/Continues"],
+]
+
+[[tables]]
+title = "Ammo"
+path = "/Ammo"
+name = []
+cols = [["Ammo", ""]]

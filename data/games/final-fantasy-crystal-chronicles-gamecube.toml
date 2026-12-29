@@ -1,0 +1,84 @@
+name = "Final Fantasy Crystal Chronicles (GameCube)"
+tab = "Characters"
+accent = [110, 150, 200]
+kind = "Final Fantasy Crystal Chronicles save"
+markers = []
+subtitle = "A GameCube save (.gci). You can change gil, artifacts, materials, food, and designs."
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+name = []
+cols = [["Gil", "/Gil"], ["Items held", "/Items held"]]
+
+[[tables]]
+title = "Slot 1: artifacts"
+path = "/Slot 1/Artifacts"
+name = []
+cols = [["1", "/1"], ["2", "/2"], ["3", "/3"], ["4", "/4"], ["5", "/5"], ["6", "/6"], ["7", "/7"], ["8", "/8"]]
+
+[[tables]]
+title = "Slot 1: items"
+path = "/Slot 1/Items"
+name = []
+cols = [["1", "/1"], ["2", "/2"], ["3", "/3"], ["4", "/4"], ["5", "/5"], ["6", "/6"], ["7", "/7"], ["8", "/8"]]
+
+[[tables]]
+title = "Slot 1: designs"
+path = "/Slot 1/Designs"
+name = []
+cols = [["1", "/1"], ["2", "/2"], ["3", "/3"], ["4", "/4"], ["5", "/5"], ["6", "/6"], ["7", "/7"], ["8", "/8"]]
+
+[[tables]]
+title = "Slot 2: artifacts"
+path = "/Slot 2/Artifacts"
+name = []
+cols = [["1", "/1"], ["2", "/2"], ["3", "/3"], ["4", "/4"], ["5", "/5"], ["6", "/6"], ["7", "/7"], ["8", "/8"]]
+
+[[tables]]
+title = "Slot 2: items"
+path = "/Slot 2/Items"
+name = []
+cols = [["1", "/1"], ["2", "/2"], ["3", "/3"], ["4", "/4"], ["5", "/5"], ["6", "/6"], ["7", "/7"], ["8", "/8"]]
+
+[[tables]]
+title = "Slot 2: designs"
+path = "/Slot 2/Designs"
+name = []
+cols = [["1", "/1"], ["2", "/2"], ["3", "/3"], ["4", "/4"], ["5", "/5"], ["6", "/6"], ["7", "/7"], ["8", "/8"]]
+
+[[tables]]
+title = "Slot 3: artifacts"
+path = "/Slot 3/Artifacts"
+name = []
+cols = [["1", "/1"], ["2", "/2"], ["3", "/3"], ["4", "/4"], ["5", "/5"], ["6", "/6"], ["7", "/7"], ["8", "/8"]]
+
+[[tables]]
+title = "Slot 3: items"
+path = "/Slot 3/Items"
+name = []
+cols = [["1", "/1"], ["2", "/2"], ["3", "/3"], ["4", "/4"], ["5", "/5"], ["6", "/6"], ["7", "/7"], ["8", "/8"]]
+
+[[tables]]
+title = "Slot 3: designs"
+path = "/Slot 3/Designs"
+name = []
+cols = [["1", "/1"], ["2", "/2"], ["3", "/3"], ["4", "/4"], ["5", "/5"], ["6", "/6"], ["7", "/7"], ["8", "/8"]]
+
+[[tables]]
+title = "Slot 4: artifacts"
+path = "/Slot 4/Artifacts"
+name = []
+cols = [["1", "/1"], ["2", "/2"], ["3", "/3"], ["4", "/4"], ["5", "/5"], ["6", "/6"], ["7", "/7"], ["8", "/8"]]
+
+[[tables]]
+title = "Slot 4: items"
+path = "/Slot 4/Items"
+name = []
+cols = [["1", "/1"], ["2", "/2"], ["3", "/3"], ["4", "/4"], ["5", "/5"], ["6", "/6"], ["7", "/7"], ["8", "/8"]]
+
+[[tables]]
+title = "Slot 4: designs"
+path = "/Slot 4/Designs"
+name = []
+cols = [["1", "/1"], ["2", "/2"], ["3", "/3"], ["4", "/4"], ["5", "/5"], ["6", "/6"], ["7", "/7"], ["8", "/8"]]

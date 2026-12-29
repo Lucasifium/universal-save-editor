@@ -94,6 +94,7 @@ pub mod deep_sky;
 pub mod earthlock;
 pub mod silenthill4;
 pub mod sin;
+pub mod uncharted2;
 pub mod vampire_names;
 pub mod spire_ids;
 pub mod bethesda;
@@ -753,7 +754,9 @@ pub mod zero_company;
 pub mod uprops;
 pub mod samson;
 pub mod samus_returns;
+pub mod ffcc;
 pub mod ffta;
+pub mod ffta2;
 pub mod mkds;
 pub mod rama;
 pub mod the_ascent;
@@ -2031,7 +2034,7 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
-    if let Some(t) = ffta::parse(d).or_else(|| mkds::parse(d)) {
+    if let Some(t) = ffta::parse(d).or_else(|| mkds::parse(d)).or_else(|| ffcc::parse(d)).or_else(|| ffta2::parse(d)).or_else(|| uncharted2::parse(d)) {
         return Some(t);
     }
     if let Some(t) = samus_returns::parse(d) {

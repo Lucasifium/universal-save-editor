@@ -1,0 +1,14 @@
+!kind|Viewtiful Joe 2 save
+!size|1e800
+!slots|f400|1|400
+!copy|f400|f400
+!xor|u32|u32|0|f400|8|20041005
+Joe>V-Boomerangs|34|u16|0..99
+Joe>Bombs|36|u16|0..99
+Joe>Take 2|38|u16|0..99
+Joe>Health|20|u16|0..15
+Joe>Max health|22|u16|1..15
+Joe>VFX gauge|1c|u16|0..1500
+Joe>Max VFX gauge|1e|u16|1..1500
+Joe>Lives|2a|u8|-
+Joe>V-Points|30|u32|-

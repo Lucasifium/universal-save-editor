@@ -1,0 +1,18 @@
+!kind|Champions of Norrath save
+!size|b29c8
+!slots|5db0|1|7144
+!used|0|5db0
+!le|0|u32|25443
+!le|20|u32|65535|4|4
+Champion>Level|0|u8|-
+Champion>EXP|4|u32|-
+Champion>Gold|90|u32|0..99999999
+Champion>Attribute points|94|u32|0..99
+Champion>Strength|20|u32|1..999
+Champion>Intelligence|24|u32|1..999
+Champion>Dexterity|28|u32|1..999
+Champion>Stamina|2c|u32|1..999
+Champion>Health|54|f32|0..9999
+Champion>Max health|58|f32|0..9999
+Champion>Mana|6c|f32|0..9999
+Champion>Max mana|70|f32|0..9999

@@ -1,0 +1,47 @@
+!kind|Sly 3: Honor Among Thieves save
+!size|6808
+!is|6800|0455000025712d00
+@done|0=No|1=Yes
+Coins>Coins|ac|u32|0..99999999
+Challenges>Canal Chase, Expert Course|5200|u32|@done
+Challenges>Air Time|51f0|u32|@done
+Challenges>Tower Scramble|5268|u32|@done
+Challenges>Coin Chase|5260|u32|@done
+Challenges>Speed Bombing|5230|u32|@done
+Challenges>Octavio Canal Challenge|5240|u32|@done
+Challenges>Octavio's Last Stand|5238|u32|@done
+Challenges>Venice Treasure Hunt|5248|u32|@done
+Challenges>Rock Run|52f8|u32|@done
+Challenges>Cave Sprint|5298|u32|@done
+Challenges>Cave Mayhem|52a0|u32|@done
+Challenges>Scaling The Drill|52c0|u32|@done
+Challenges>Guard Swappin'|5308|u32|@done
+Challenges>Quick Claw|52b0|u32|@done
+Challenges>Pressure Brawl|5280|u32|@done
+Challenges>Croc And Coins|52d0|u32|@done
+Challenges>Carmelita Climb|52e0|u32|@done
+Challenges>Outback Treasure Hunt|52e8|u32|@done
+Challenges>Castle Quick Climb|5380|u32|@done
+Challenges>Muggshot Goon Attack|5338|u32|@done
+Challenges>Security Breach|5348|u32|@done
+Challenges>Defend The Hangar|5340|u32|@done
+Challenges>Precision Air Duel|5390|u32|@done
+Challenges>Wolf Rampage|53a8|u32|@done
+Challenges>One Woman Army|5370|u32|@done
+Challenges>Going Out On A Wing|5358|u32|@done
+Challenges>Holland Treasure Hunt|5360|u32|@done
+Challenges>Big Air In China|53d0|u32|@done
+Challenges>Sharpshooter|5408|u32|@done
+Challenges>Treetop Tangle|53f8|u32|@done
+Challenges>Tsao Showdown|53f0|u32|@done
+Challenges>China Treasure Hunt|53c8|u32|@done
+Challenges>Patch Grab|5480|u32|@done
+Challenges>Stealth Challenge|5488|u32|@done
+Challenges>Boat Bash|5460|u32|@done
+Challenges>Last Ship Sailing|5430|u32|@done
+Challenges>Pirate Treasure Hunt|5470|u32|@done
+Challenges>Beauty Versus The Beast|54e0|u32|@done
+Challenges>Road Rage|54c8|u32|@done
+Challenges>Dr. M Dogfight|54a8|u32|@done
+Challenges>Ultimate Gauntlet|54f0|u32|@done
+Challenges>Battle Against Time|54b8|u32|@done
