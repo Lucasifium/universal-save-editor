@@ -2273,7 +2273,8 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>PlayStation 2</strong> (154)</summary>
+<summary><strong>PlayStation 2</strong> (158)</summary>
+<summary><strong>PlayStation 2</strong> (158)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2285,6 +2286,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Armored Core 2 | *Raven*: credits, arena rank, and sorties and arena victories. |
 | Armored Core 2: Another Age | *Raven*: credits and sorties. |
 | Battlestar Galactica | *Extras*: extras, cheats, and unlockables. |
+| Beat Down: Fists of Vengeance | *Fighter*: money, level and experience, items. |
 | Black | *Missions*: unlocked missions, kills and headshots. |
 | Breath of Fire: Dragon Quarter | *Party*: zenny, party experience, the D-Counter, and the level and stats of every character. |
 | Bujingai: The Forsaken City | *Lau Wong*: the level of Lau Wong's swords, health, spells and defense. |
@@ -2338,6 +2340,8 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Guitar Hero II | *Career*: the band's cash and the best score of every song on each difficulty. |
 | Herdy Gerdy | *Levels*: abilities and unlocked levels. |
 | Hot Shots Golf 3 | *Clubhouse*: characters, caddies, courses, clubs, balls and shop items. |
+| Gungrave | *Extras*: options and extras. |
+| Half-Life | *Player*: health and armor, flashlight, ammo. |
 | Jak 3 | *Jak* (`bank0.bin` and up in the save folder): Precursor Orbs, Skull Gems, Dark Eco and Light Eco. |
 | Jak and Daxter: The Precursor Legacy | *Jak* (`bank0.bin` and up in the save folder): Precursor Orbs. |
 | Jak II | *Jak* (`bank0.bin` and up in the save folder): Precursor Orbs, Skull Gems, Dark Eco and the ammo of all four guns. |
@@ -2414,6 +2418,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | TimeSplitters 2 | *Medals*: every profile's medals in the arcade league and the challenges. |
 | TimeSplitters: Future Perfect | *Medals*: every profile's medals in the challenges and the arcade league. |
 | Tokyo Xtreme Racer: Zero | *Garage*: money and days. |
+| Tomb Raider: The Angel of Darkness | *Lara*: money. |
 | Tony Hawk's Pro Skater 3 | *Skaters*: the nine stats and stat points of every skater, hidden ones included. |
 | Tony Hawk's Pro Skater 4 | *Skaters*: the money of the career, and every skater's stats and points to spend, hidden skaters included. |
 | Tony Hawk's Underground | *Skaters*: the ten stats of every skater, hidden and made ones included. |

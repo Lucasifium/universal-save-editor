@@ -1,0 +1,30 @@
+name = "Gungrave (PlayStation 2)"
+tab = "Extras"
+accent = [120, 30, 40]
+kind = "Gungrave save"
+markers = ["/Options/Endless Demolition Shots", "/Extras/Stage select"]
+subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change options and extras."
+tiles = [
+    ["Endless Demolition Shots", "/Options/Endless Demolition Shots"],
+    ["Rapid fire", "/Options/Rapid fire"],
+]
+
+[[sections]]
+title = "Options"
+rows = [
+    ["Endless Demolition Shots", "/Options/Endless Demolition Shots"],
+    ["Rapid fire", "/Options/Rapid fire"],
+    ["Low camera", "/Options/Low camera"],
+    ["Blood", "/Options/Blood"],
+    ["Slow motion", "/Options/Slow motion"],
+]
+
+[[sections]]
+title = "Extras"
+rows = [
+    ["Slow motion option", "/Extras/Slow motion option"],
+    ["Movies", "/Extras/Movies"],
+    ["Characters", "/Extras/Characters"],
+    ["Demolition Shot option", "/Extras/Demolition Shot option"],
+    ["Stage select", "/Extras/Stage select"],
+]

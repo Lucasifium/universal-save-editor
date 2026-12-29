@@ -46,6 +46,10 @@
 - New screen: Rhythm Tengoku for the Game Boy Advance (medals and high scores of every game, perfects, reading material and drum kits).
 - New screen: Mario Party 4 for the GameCube (total stars, board records, wins of every character and presents).
 - New screen: Mario Party 5 for the GameCube (total stars, Super Duel points and the board records of every character in all three files).
+- New game: Beat Down: Fists of Vengeance for the PlayStation 2 (money, level and experience, items).
+- New game: Gungrave for the PlayStation 2 (options and extras).
+- New game: Tomb Raider: The Angel of Darkness for the PlayStation 2 (money).
+- New game: Half-Life for the PlayStation 2 (health and armor, flashlight, ammo).
 - New screen: Star Fox 64 for the Nintendo 64 (planets, medals and sound options).
 - New screen: Disney Epic Mickey for the Wii (e-tickets, health, paint, thinner and sketches).
 - New console game: Hyrule Warriors (rupees, characters, materials and adventure map items).
