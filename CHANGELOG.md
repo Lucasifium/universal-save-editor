@@ -2,6 +2,22 @@
 
 ## Unreleased
 
+- New game: The Polar Express (GameCube) (coins and lives).
+- New game: Beyond Good & Evil (GameCube) (units).
+- New game: The Incredibles: Rise of the Underminer (GameCube) (the experience, super moves and upgrades of both heroes).
+- New game: The SpongeBob SquarePants Movie (GameCube) (Manliness points and SpongeBob's and Patrick's upgrades).
+- Resident Evil 2, Resident Evil 3: Nemesis, The Simpsons: Hit & Run and SpongeBob SquarePants: Battle for Bikini Bottom also open GameCube saves (.gci).
+- New game: P.N.03 (GameCube) (points, continues, and suits).
+- New game: Naruto: Clash of Ninja 2 (GameCube) (money).
+- New game: Lost Kingdoms II (GameCube) (the skill in each element and how many of each card you own).
+- New game: Lost Kingdoms (GameCube) (how many of each card you own).
+- New game: LEGO Star Wars II: The Original Trilogy (GameCube) (studs, finished chapters, minikits, gold bricks, and red bricks).
+- New game: LEGO Star Wars: The Video Game (GameCube) (studs and the minikits of every chapter).
+- New game: James Bond 007: From Russia with Love (GameCube) (skill points).
+- New game: FIFA Street (GameCube) (SB Points and reputation).
+- New game: Chibi-Robo! (GameCube) (money, Happy Points, and battery).
+- New game: Baten Kaitos Origins (GameCube) (the party's TP and the experience of every character).
+- New game: Baten Kaitos: Eternal Wings and the Lost Ocean (GameCube) (money and the level, HP and stats of all six characters).
 - New game: Ape Escape 2 (PlayStation 2) (lives, cookies, coins, and the comics, tracks, movies, pictures and photos that are unlocked).
 - New game: Armored Core (PlayStation) (credits).
 - New game: Armored Core 2 (PlayStation 2) (credits, arena rank, and sorties and arena victories).

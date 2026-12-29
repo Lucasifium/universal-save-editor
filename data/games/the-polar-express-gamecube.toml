@@ -1,0 +1,41 @@
+name = "The Polar Express (GameCube)"
+tab = "Coins"
+accent = [60, 110, 180]
+kind = "The Polar Express save"
+markers = ["/Slot 1/Coins", "/Slot 2/Coins", "/Slot 3/Coins", "/Slot 4/Coins", "/Slot 5/Coins"]
+subtitle = "A GameCube save (.gci). You can change coins and lives."
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Coins", "/Slot 1/Coins"],
+    ["Lives", "/Slot 1/Lives"],
+]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Coins", "/Slot 2/Coins"],
+    ["Lives", "/Slot 2/Lives"],
+]
+
+[[sections]]
+title = "Slot 3"
+rows = [
+    ["Coins", "/Slot 3/Coins"],
+    ["Lives", "/Slot 3/Lives"],
+]
+
+[[sections]]
+title = "Slot 4"
+rows = [
+    ["Coins", "/Slot 4/Coins"],
+    ["Lives", "/Slot 4/Lives"],
+]
+
+[[sections]]
+title = "Slot 5"
+rows = [
+    ["Coins", "/Slot 5/Coins"],
+    ["Lives", "/Slot 5/Lives"],
+]

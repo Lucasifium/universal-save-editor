@@ -1,0 +1,78 @@
+name = "LEGO Star Wars: The Video Game (GameCube)"
+tab = "Minikits"
+accent = [200, 60, 50]
+kind = "LEGO Star Wars: The Video Game (GameCube) save"
+markers = ["/Info/Slots in use"]
+subtitle = "A GameCube save (.gci). You can change studs and the minikits of every chapter."
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Studs", "/Slot 1/Studs"],
+]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Studs", "/Slot 2/Studs"],
+]
+
+[[sections]]
+title = "Slot 3"
+rows = [
+    ["Studs", "/Slot 3/Studs"],
+]
+
+[[tables]]
+title = "Slot 1: Episode I"
+path = "/Slot 1/Minikits/Episode I"
+name = []
+cols = [["Minikits", ""]]
+
+[[tables]]
+title = "Slot 1: Episode II"
+path = "/Slot 1/Minikits/Episode II"
+name = []
+cols = [["Minikits", ""]]
+
+[[tables]]
+title = "Slot 1: Episode III"
+path = "/Slot 1/Minikits/Episode III"
+name = []
+cols = [["Minikits", ""]]
+
+[[tables]]
+title = "Slot 2: Episode I"
+path = "/Slot 2/Minikits/Episode I"
+name = []
+cols = [["Minikits", ""]]
+
+[[tables]]
+title = "Slot 2: Episode II"
+path = "/Slot 2/Minikits/Episode II"
+name = []
+cols = [["Minikits", ""]]
+
+[[tables]]
+title = "Slot 2: Episode III"
+path = "/Slot 2/Minikits/Episode III"
+name = []
+cols = [["Minikits", ""]]
+
+[[tables]]
+title = "Slot 3: Episode I"
+path = "/Slot 3/Minikits/Episode I"
+name = []
+cols = [["Minikits", ""]]
+
+[[tables]]
+title = "Slot 3: Episode II"
+path = "/Slot 3/Minikits/Episode II"
+name = []
+cols = [["Minikits", ""]]
+
+[[tables]]
+title = "Slot 3: Episode III"
+path = "/Slot 3/Minikits/Episode III"
+name = []
+cols = [["Minikits", ""]]

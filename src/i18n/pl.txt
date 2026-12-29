@@ -63962,11 +63962,11 @@ An emulator's Controller Pak file (.mpk) of the Nintendo 64 game. Current level,
 A GameCube .gci or PlayStation 2 save. Current mission, the high score and medal of every mission, and the gold and platinum rewards of each save slot.
 = Zapis z GameCube'a (.gci) lub PlayStation 2. Obecna misja, najlepszy wynik i medal każdej misji oraz złote i platynowe nagrody każdego slotu.
 
-A PlayStation save (memory card, .mcs, .psx or .psv) of either disc. Health, the inventory and all 64 item box slots with item and quantity.
-= Zapis z PlayStation (karta pamięci, .mcs, .psx lub .psv) z dowolnej z dwóch płyt. Zdrowie, ekwipunek i wszystkie 64 miejsca skrzyni z przedmiotem i liczbą.
+A PlayStation save (memory card, .mcs, .psx or .psv) of either disc, or a GameCube save (.gci). Health, the inventory and all 64 item box slots with item and quantity.
+= Zapis z PlayStation (karta pamięci, .mcs, .psx lub .psv) z dowolnej z dwóch płyt, albo zapis z GameCube (.gci). Zdrowie, ekwipunek i wszystkie 64 miejsca skrzyni z przedmiotem i liczbą.
 
-A PlayStation save (memory card, .mcs, .psx or .psv). Health, and the inventory and 64 item box slots of Jill and Carlos with item and quantity.
-= Zapis z PlayStation (karta pamięci, .mcs, .psx lub .psv). Zdrowie oraz ekwipunek i 64 miejsca skrzyni Jill i Carlosa z przedmiotem i liczbą.
+A PlayStation save (memory card, .mcs, .psx or .psv), or a GameCube save (.gci). Health, and the inventory and 64 item box slots of Jill and Carlos with item and quantity.
+= Zapis z PlayStation (karta pamięci, .mcs, .psx lub .psv), albo zapis z GameCube (.gci). Zdrowie oraz ekwipunek i 64 miejsca skrzyni Jill i Carlosa z przedmiotem i liczbą.
 
 Close the emulator first. A quantity of 255 never runs out.
 = Najpierw zamknij emulator. Liczba 255 nigdy się nie wyczerpuje.
@@ -79027,3 +79027,189 @@ Demolition Shot option
 
 Stage select
 = Wybór etapu
+
+A GameCube save (.gci). You can change money and the level, HP and stats of all six characters.
+= Zapis z GameCube (.gci). Można zmienić: pieniądze, poziom, HP i statystyki wszystkich sześciu postaci.
+
+Game screen: money and the level, HP and stats of all six characters
+= Ekran gry: pieniądze, poziom, HP i statystyki wszystkich sześciu postaci
+
+Deck class
+= Klasa talii
+
+A GameCube save (.gci). You can change the party's TP and the experience of every character.
+= Zapis z GameCube (.gci). Można zmienić: TP drużyny, doświadczenie każdej postaci.
+
+Game screen: the party's TP and the experience of every character
+= Ekran gry: TP drużyny, doświadczenie każdej postaci
+
+A GameCube save (.gci). You can change money, Happy Points, and battery.
+= Zapis z GameCube (.gci). Można zmienić: pieniądze, Happy Points, bateria.
+
+Game screen: money, Happy Points, and battery
+= Ekran gry: pieniądze, Happy Points, bateria
+
+Happy Points
+= Happy Points
+
+Max battery
+= Maks. bateria
+
+A GameCube save (.gci). You can change SB Points and reputation.
+= Zapis z GameCube (.gci). Można zmienić: SB Points, reputacja.
+
+Game screen: SB Points and reputation
+= Ekran gry: SB Points, reputacja
+
+SB Points
+= SB Points
+
+A GameCube save (.gci). You can change skill points.
+= Zapis z GameCube (.gci). Można zmienić: punkty umiejętności.
+
+A GameCube save (.gci). You can change studs and the minikits of every chapter.
+= Zapis z GameCube (.gci). Można zmienić: studs, minizestawy każdego rozdziału.
+
+Game screen: studs and the minikits of every chapter
+= Ekran gry: studs, minizestawy każdego rozdziału
+
+Slot 1: Episode I
+= Slot 1: Epizod I
+
+Slot 1: Episode II
+= Slot 1: Epizod II
+
+Slot 1: Episode III
+= Slot 1: Epizod III
+
+Slot 2: Episode I
+= Slot 2: Epizod I
+
+Slot 2: Episode II
+= Slot 2: Epizod II
+
+Slot 2: Episode III
+= Slot 2: Epizod III
+
+Slot 3: Episode I
+= Slot 3: Epizod I
+
+Slot 3: Episode II
+= Slot 3: Epizod II
+
+Slot 3: Episode III
+= Slot 3: Epizod III
+
+A GameCube save (.gci). You can change studs, finished chapters, minikits, gold bricks, and red bricks.
+= Zapis z GameCube (.gci). Można zmienić: studs, ukończone rozdziały, minizestawy, złote klocki, czerwone klocki.
+
+Game screen: studs, finished chapters, minikits, gold bricks, and red bricks
+= Ekran gry: studs, ukończone rozdziały, minizestawy, złote klocki, czerwone klocki
+
+Episode IV
+= Epizod IV
+
+Story unlocked
+= Fabuła odblokowana
+
+Story done
+= Fabuła ukończona
+
+Free play unlocked
+= Wolna gra odblokowana
+
+Free play done
+= Wolna gra ukończona
+
+Gold brick
+= Złoty klocek
+
+Episode V
+= Epizod V
+
+Episode VI
+= Epizod VI
+
+A GameCube save (.gci). You can change how many of each card you own.
+= Zapis z GameCube (.gci). Można zmienić: liczba każdej z kart.
+
+Game screen: how many of each card you own
+= Ekran gry: liczba każdej z kart
+
+A GameCube save (.gci). You can change the skill in each element and how many of each card you own.
+= Zapis z GameCube (.gci). Można zmienić: umiejętność w każdym żywiole, liczba każdej z kart.
+
+Game screen: the skill in each element and how many of each card you own
+= Ekran gry: umiejętność w każdym żywiole, liczba każdej z kart
+
+A GameCube save (.gci). You can change money.
+= Zapis z GameCube (.gci). Można zmienić: pieniądze.
+
+A GameCube save (.gci). You can change points, continues, and suits.
+= Zapis z GameCube (.gci). Można zmienić: punkty, kontynuacje, skafandry.
+
+Game screen: points, continues, and suits
+= Ekran gry: punkty, kontynuacje, skafandry
+
+Slot 1: suits
+= Slot 1: skafandry
+
+Slot 2: suits
+= Slot 2: skafandry
+
+Slot 3: suits
+= Slot 3: skafandry
+
+Slot 4: suits
+= Slot 4: skafandry
+
+Slot 5: suits
+= Slot 5: skafandry
+
+A GameCube save (.gci). You can change Manliness points and SpongeBob's and Patrick's upgrades.
+= Zapis z GameCube (.gci). Można zmienić: punkty męskości, ulepszenia SpongeBoba i Patryka.
+
+Game screen: Manliness points and SpongeBob's and Patrick's upgrades
+= Ekran gry: punkty męskości, ulepszenia SpongeBoba i Patryka
+
+Manliness points
+= Punkty męskości
+
+SpongeBob
+= SpongeBob
+
+Upgrade 1
+= Ulepszenie 1
+
+Upgrade 2
+= Ulepszenie 2
+
+Upgrade 3
+= Ulepszenie 3
+
+Upgrade 4
+= Ulepszenie 4
+
+Patrick
+= Patryk
+
+A GameCube save (.gci). You can change the experience, super moves and upgrades of both heroes.
+= Zapis z GameCube (.gci). Można zmienić: doświadczenie, superataki i ulepszenia obu bohaterów.
+
+Game screen: the experience, super moves and upgrades of both heroes
+= Ekran gry: doświadczenie, superataki i ulepszenia obu bohaterów
+
+Upgrade 5
+= Ulepszenie 5
+
+shared_card_1.mcd, <save>.mcs (one save per card slot), <game>.gci
+= shared_card_1.mcd, <save>.mcs (jeden zapis na slot karty), <game>.gci
+
+A GameCube save (.gci). You can change units.
+= Zapis z GameCube (.gci). Można zmienić: jednostki.
+
+A GameCube save (.gci). You can change coins and lives.
+= Zapis z GameCube (.gci). Można zmienić: monety i życia.
+
+Game screen: coins and lives
+= Ekran gry: monety i życia

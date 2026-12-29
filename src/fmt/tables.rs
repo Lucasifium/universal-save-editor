@@ -33,7 +33,10 @@
 //! - `!adler|10|11b8|0`: zlib's Adler-32, a u32.
 //! - `!crc32|20|d6b0|c`, `!md5|20|d6b0|10`: the same for these two, `!crc32n` with every bit turned
 //!   over (`!crc32|20|d6b0|c|1234` combined with 0x1234) and `!md5r` with its 16 bytes in reverse. Checksums are written in the order given.
-//!   `!crc32m` takes the highest bit first and starts from 0. `!sha1|38|1ce4|24` is a SHA-1.
+//!   `!crc32m` takes the highest bit first and starts from 0.
+//!   `!crc32z|40|2340|2088` starts from 0 too, ends with every bit turned over and counts its own
+//!   place as zero. `!sha1|38|1ce4|24` is a SHA-1.
+//! - `!mc02|20b4|67c9|20a4`: the sum in EA's MC02 files, a u32.
 //! - `!whole`: the checks and checksums below this line are of the whole file, not of each slot.
 //!   The checksums are written after those of the slots.
 //!
@@ -51,7 +54,7 @@ use std::collections::HashMap;
 use super::ciphers::Cipher;
 use super::fields::{Builder, Checksum};
 use super::layouts::{hex, value, Lists};
-use super::sums::{adler32, crc16_ccitt, crc32, crc32_msb};
+use super::sums::{adler32, crc16_ccitt, crc32, crc32_msb, crc32_raw};
 use crate::tree::TreeDoc;
 
 const TEXTS: &[&str] = &[
@@ -61,6 +64,8 @@ const TEXTS: &[&str] = &[
     include_str!("tables/armored_core_2_another_age.txt"),
     include_str!("tables/armored_core_master_of_arena.txt"),
     include_str!("tables/armored_core_project_phantasma.txt"),
+    include_str!("tables/baten_kaitos.txt"),
+    include_str!("tables/baten_kaitos_origins.txt"),
     include_str!("tables/battlestar_galactica.txt"),
     include_str!("tables/beat_down.txt"),
     include_str!("tables/blue_stinger.txt"),
@@ -68,6 +73,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/breath_of_fire_dragon_quarter.txt"),
     include_str!("tables/bujingai.txt"),
     include_str!("tables/champions_of_norrath.txt"),
+    include_str!("tables/chibi_robo.txt"),
     include_str!("tables/cool_boarders_2001.txt"),
     include_str!("tables/dark_cloud_2.txt"),
     include_str!("tables/days_358.txt"),
@@ -84,9 +90,11 @@ const TEXTS: &[&str] = &[
     include_str!("tables/dynasty_warriors_5_xl.txt"),
     include_str!("tables/dynasty_warriors_5_xl_japan.txt"),
     include_str!("tables/fatal_frame_2.txt"),
+    include_str!("tables/fifa_street.txt"),
     include_str!("tables/final_fantasy_1_and_2.txt"),
     include_str!("tables/final_fantasy_4_advance.txt"),
     include_str!("tables/final_fantasy_explorers.txt"),
+    include_str!("tables/from_russia_with_love.txt"),
     include_str!("tables/front_mission_4.txt"),
     include_str!("tables/gitaroo_man.txt"),
     include_str!("tables/grandia_3.txt"),
@@ -102,6 +110,11 @@ const TEXTS: &[&str] = &[
     include_str!("tables/kurukuru_kururin_a.txt"),
     include_str!("tables/kurukuru_kururin_b.txt"),
     include_str!("tables/legaia_2.txt"),
+    include_str!("tables/lego_star_wars_2_gc.txt"),
+    include_str!("tables/lego_star_wars_gc.txt"),
+    include_str!("tables/lost_kingdoms.txt"),
+    include_str!("tables/lost_kingdoms_2.txt"),
+    include_str!("tables/lost_kingdoms_2_japan.txt"),
     include_str!("tables/medal_of_honor_frontline.txt"),
     include_str!("tables/medal_of_honor_underground.txt"),
     include_str!("tables/medievil.txt"),
@@ -113,12 +126,15 @@ const TEXTS: &[&str] = &[
     include_str!("tables/mega_man_zx.txt"),
     include_str!("tables/monster_hunter_ps2.txt"),
     include_str!("tables/motogp_3.txt"),
+    include_str!("tables/naruto_clash_of_ninja_2.txt"),
     include_str!("tables/naruto_un2.txt"),
     include_str!("tables/nba_street_vol_2.txt"),
     include_str!("tables/onimusha_2.txt"),
     include_str!("tables/onimusha_warlords.txt"),
     include_str!("tables/pac_man_world_2.txt"),
     include_str!("tables/partners_in_time.txt"),
+    include_str!("tables/pn03.txt"),
+    include_str!("tables/polar_express.txt"),
     include_str!("tables/pride_fc.txt"),
     include_str!("tables/re_coded.txt"),
     include_str!("tables/rygar.txt"),
@@ -197,6 +213,9 @@ enum How {
     Sha1,
     Crc16,
     Adler,
+    Mc02,
+    /// Started from 0 and turned over, with the checksum's own place as zero.
+    Crc32Zero,
     Md5 { reversed: bool },
 }
 
@@ -233,6 +252,14 @@ impl Sum {
             }
             How::Crc16 => u32::from(!crc16_ccitt(u16::MAX, part)),
             How::Adler => adler32(part),
+            How::Crc32Zero => {
+                let mut part = part.to_vec();
+                if let Some(own) = self.at.checked_sub(self.from).and_then(|at| part.get_mut(at..at + 4)) {
+                    own.fill(0);
+                }
+                !crc32_raw(0, &part)
+            }
+            How::Mc02 => super::deadspace2::mc02_sum(part),
             How::Crc32 { with, high_first } => with ^ if high_first { crc32_msb(0, part) } else { crc32(part) },
             How::Add { unit, negative, signed, plus } => {
                 // The checksum's own place counts as zero.
@@ -329,6 +356,8 @@ impl Table {
                         "ip" => Sum { how: How::Ip, size: 2, from: h(1)?, to: h(2)?, at: h(3)? },
                         "crc16" => Sum { how: How::Crc16, size: 2, from: h(1)?, to: h(2)?, at: h(3)? },
                         "adler" => Sum { how: How::Adler, size: 4, from: h(1)?, to: h(2)?, at: h(3)? },
+                        "mc02" => Sum { how: How::Mc02, size: 4, from: h(1)?, to: h(2)?, at: h(3)? },
+                        "crc32z" => Sum { how: How::Crc32Zero, size: 4, from: h(1)?, to: h(2)?, at: h(3)? },
                         "crc32" | "crc32n" | "crc32m" => {
                             let with = if name == "crc32n" { u32::MAX } else { h(4).unwrap_or(0) as u32 };
                             Sum { how: How::Crc32 { with, high_first: name == "crc32m" }, size: 4, from: h(1)?, to: h(2)?, at: h(3)? }
@@ -616,6 +645,7 @@ mod tests {
             let mut d = blank(t);
             let (stride, _, first) = t[0].slots.clone().unwrap();
             d[first[0] + stride..first[0] + 2 * stride].fill(0xFF);
+            t[0].file_sums.iter().for_each(|x| x.write(&mut d, t[0].big, &t[0].skip));
             let doc = open(&d).unwrap();
             assert!(doc.view.pointer("/Slot 1").is_some() && doc.view.pointer("/Slot 2").is_none(), "{}", t[0].kind);
             let mut new = d.clone();

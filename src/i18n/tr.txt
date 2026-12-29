@@ -63962,11 +63962,11 @@ An emulator's Controller Pak file (.mpk) of the Nintendo 64 game. Current level,
 A GameCube .gci or PlayStation 2 save. Current mission, the high score and medal of every mission, and the gold and platinum rewards of each save slot.
 = GameCube (.gci) veya PlayStation 2 kaydı. Her kayıt yuvasının geçerli görevi, her görevin en yüksek puanı ve madalyası, altın ve platin ödülleri.
 
-A PlayStation save (memory card, .mcs, .psx or .psv) of either disc. Health, the inventory and all 64 item box slots with item and quantity.
-= İki diskten herhangi birinin PlayStation kaydı (hafıza kartı, .mcs, .psx veya .psv). Sağlık, envanter ve eşya sandığının 64 yuvası, eşya ve miktarıyla.
+A PlayStation save (memory card, .mcs, .psx or .psv) of either disc, or a GameCube save (.gci). Health, the inventory and all 64 item box slots with item and quantity.
+= İki diskten herhangi birinin PlayStation kaydı (hafıza kartı, .mcs, .psx veya .psv) veya bir GameCube kaydı (.gci). Sağlık, envanter ve eşya sandığının 64 yuvası, eşya ve miktarıyla.
 
-A PlayStation save (memory card, .mcs, .psx or .psv). Health, and the inventory and 64 item box slots of Jill and Carlos with item and quantity.
-= PlayStation kaydı (hafıza kartı, .mcs, .psx veya .psv). Sağlık ile Jill ve Carlos'un envanteri ve 64 sandık yuvası, eşya ve miktarıyla.
+A PlayStation save (memory card, .mcs, .psx or .psv), or a GameCube save (.gci). Health, and the inventory and 64 item box slots of Jill and Carlos with item and quantity.
+= PlayStation kaydı (hafıza kartı, .mcs, .psx veya .psv) veya bir GameCube kaydı (.gci). Sağlık ile Jill ve Carlos'un envanteri ve 64 sandık yuvası, eşya ve miktarıyla.
 
 Close the emulator first. A quantity of 255 never runs out.
 = Önce emülatörü kapatın. 255 miktarı hiç tükenmez.
@@ -79024,3 +79024,189 @@ Demolition Shot option
 
 Stage select
 = Bölüm seçimi
+
+A GameCube save (.gci). You can change money and the level, HP and stats of all six characters.
+= Bir GameCube kaydı (.gci). Değiştirilebilenler: para, altı karakterin seviyesi, HP değeri ve özellikleri.
+
+Game screen: money and the level, HP and stats of all six characters
+= Oyun ekranı: para, altı karakterin seviyesi, HP değeri ve özellikleri
+
+Deck class
+= Deste sınıfı
+
+A GameCube save (.gci). You can change the party's TP and the experience of every character.
+= Bir GameCube kaydı (.gci). Değiştirilebilenler: takımın TP değeri, her karakterin deneyimi.
+
+Game screen: the party's TP and the experience of every character
+= Oyun ekranı: takımın TP değeri, her karakterin deneyimi
+
+A GameCube save (.gci). You can change money, Happy Points, and battery.
+= Bir GameCube kaydı (.gci). Değiştirilebilenler: para, Happy Points, pil.
+
+Game screen: money, Happy Points, and battery
+= Oyun ekranı: para, Happy Points, pil
+
+Happy Points
+= Happy Points
+
+Max battery
+= Azami pil
+
+A GameCube save (.gci). You can change SB Points and reputation.
+= Bir GameCube kaydı (.gci). Değiştirilebilenler: SB Points, itibar.
+
+Game screen: SB Points and reputation
+= Oyun ekranı: SB Points, itibar
+
+SB Points
+= SB Points
+
+A GameCube save (.gci). You can change skill points.
+= Bir GameCube kaydı (.gci). Değiştirilebilenler: yetenek puanları.
+
+A GameCube save (.gci). You can change studs and the minikits of every chapter.
+= Bir GameCube kaydı (.gci). Değiştirilebilenler: studs, her bölümün mini kitleri.
+
+Game screen: studs and the minikits of every chapter
+= Oyun ekranı: studs, her bölümün mini kitleri
+
+Slot 1: Episode I
+= Slot 1: Bölüm I
+
+Slot 1: Episode II
+= Slot 1: Bölüm II
+
+Slot 1: Episode III
+= Slot 1: Bölüm III
+
+Slot 2: Episode I
+= Slot 2: Bölüm I
+
+Slot 2: Episode II
+= Slot 2: Bölüm II
+
+Slot 2: Episode III
+= Slot 2: Bölüm III
+
+Slot 3: Episode I
+= Slot 3: Bölüm I
+
+Slot 3: Episode II
+= Slot 3: Bölüm II
+
+Slot 3: Episode III
+= Slot 3: Bölüm III
+
+A GameCube save (.gci). You can change studs, finished chapters, minikits, gold bricks, and red bricks.
+= Bir GameCube kaydı (.gci). Değiştirilebilenler: studs, bitirilen bölümler, mini kitler, altın tuğlalar, kırmızı tuğlalar.
+
+Game screen: studs, finished chapters, minikits, gold bricks, and red bricks
+= Oyun ekranı: studs, bitirilen bölümler, mini kitler, altın tuğlalar, kırmızı tuğlalar
+
+Episode IV
+= Bölüm IV
+
+Story unlocked
+= Hikâye açık
+
+Story done
+= Hikâye bitti
+
+Free play unlocked
+= Serbest oyun açık
+
+Free play done
+= Serbest oyun bitti
+
+Gold brick
+= Altın tuğla
+
+Episode V
+= Bölüm V
+
+Episode VI
+= Bölüm VI
+
+A GameCube save (.gci). You can change how many of each card you own.
+= Bir GameCube kaydı (.gci). Değiştirilebilenler: her karttan kaç adet olduğu.
+
+Game screen: how many of each card you own
+= Oyun ekranı: her karttan kaç adet olduğu
+
+A GameCube save (.gci). You can change the skill in each element and how many of each card you own.
+= Bir GameCube kaydı (.gci). Değiştirilebilenler: her elementin yeteneği, her karttan kaç adet olduğu.
+
+Game screen: the skill in each element and how many of each card you own
+= Oyun ekranı: her elementin yeteneği, her karttan kaç adet olduğu
+
+A GameCube save (.gci). You can change money.
+= Bir GameCube kaydı (.gci). Değiştirilebilenler: para.
+
+A GameCube save (.gci). You can change points, continues, and suits.
+= Bir GameCube kaydı (.gci). Değiştirilebilenler: puan, devam hakları, giysiler.
+
+Game screen: points, continues, and suits
+= Oyun ekranı: puan, devam hakları, giysiler
+
+Slot 1: suits
+= Slot 1: giysiler
+
+Slot 2: suits
+= Slot 2: giysiler
+
+Slot 3: suits
+= Slot 3: giysiler
+
+Slot 4: suits
+= Slot 4: giysiler
+
+Slot 5: suits
+= Slot 5: giysiler
+
+A GameCube save (.gci). You can change Manliness points and SpongeBob's and Patrick's upgrades.
+= Bir GameCube kaydı (.gci). Değiştirilebilenler: erkeklik puanları, SüngerBob ve Patrick'in geliştirmeleri.
+
+Game screen: Manliness points and SpongeBob's and Patrick's upgrades
+= Oyun ekranı: erkeklik puanları, SüngerBob ve Patrick'in geliştirmeleri
+
+Manliness points
+= Erkeklik puanları
+
+SpongeBob
+= SüngerBob
+
+Upgrade 1
+= Geliştirme 1
+
+Upgrade 2
+= Geliştirme 2
+
+Upgrade 3
+= Geliştirme 3
+
+Upgrade 4
+= Geliştirme 4
+
+Patrick
+= Patrick
+
+A GameCube save (.gci). You can change the experience, super moves and upgrades of both heroes.
+= Bir GameCube kaydı (.gci). Değiştirilebilenler: iki kahramanın deneyimi, süper hareketleri ve geliştirmeleri.
+
+Game screen: the experience, super moves and upgrades of both heroes
+= Oyun ekranı: iki kahramanın deneyimi, süper hareketleri ve geliştirmeleri
+
+Upgrade 5
+= Geliştirme 5
+
+shared_card_1.mcd, <save>.mcs (one save per card slot), <game>.gci
+= shared_card_1.mcd, <save>.mcs (kart yuvası başına bir kayıt), <game>.gci
+
+A GameCube save (.gci). You can change units.
+= Bir GameCube kaydı (.gci). Değiştirilebilenler: birimler.
+
+A GameCube save (.gci). You can change coins and lives.
+= Bir GameCube kaydı (.gci). Değiştirilebilenler: jetonlar ve canlar.
+
+Game screen: coins and lives
+= Oyun ekranı: jetonlar ve canlar

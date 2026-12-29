@@ -63961,11 +63961,11 @@ An emulator's Controller Pak file (.mpk) of the Nintendo 64 game. Current level,
 A GameCube .gci or PlayStation 2 save. Current mission, the high score and medal of every mission, and the gold and platinum rewards of each save slot.
 = GameCube(.gci)或 PlayStation 2 存档。包括每个存档位的当前任务、各任务的最高分和奖牌,以及黄金和白金奖励。
 
-A PlayStation save (memory card, .mcs, .psx or .psv) of either disc. Health, the inventory and all 64 item box slots with item and quantity.
-= 任一光盘的 PlayStation 存档(记忆卡、.mcs、.psx 或 .psv)。包括生命值、物品栏,以及道具箱全部 64 格的物品和数量。
+A PlayStation save (memory card, .mcs, .psx or .psv) of either disc, or a GameCube save (.gci). Health, the inventory and all 64 item box slots with item and quantity.
+= 任一光盘的 PlayStation 存档(记忆卡、.mcs、.psx 或 .psv)或 GameCube 存档(.gci)。包括生命值、物品栏,以及道具箱全部 64 格的物品和数量。
 
-A PlayStation save (memory card, .mcs, .psx or .psv). Health, and the inventory and 64 item box slots of Jill and Carlos with item and quantity.
-= PlayStation 存档(记忆卡、.mcs、.psx 或 .psv)。包括生命值,以及吉尔和卡洛斯各自的物品栏和 64 格道具箱的物品和数量。
+A PlayStation save (memory card, .mcs, .psx or .psv), or a GameCube save (.gci). Health, and the inventory and 64 item box slots of Jill and Carlos with item and quantity.
+= PlayStation 存档(记忆卡、.mcs、.psx 或 .psv)或 GameCube 存档(.gci)。包括生命值,以及吉尔和卡洛斯各自的物品栏和 64 格道具箱的物品和数量。
 
 Close the emulator first. A quantity of 255 never runs out.
 = 请先关闭模拟器。数量为 255 时永远不会用完。
@@ -79023,3 +79023,189 @@ Demolition Shot option
 
 Stage select
 = 关卡选择
+
+A GameCube save (.gci). You can change money and the level, HP and stats of all six characters.
+= GameCube 存档（.gci）。可以修改：金钱、六名角色的等级、生命和属性。
+
+Game screen: money and the level, HP and stats of all six characters
+= 游戏界面：金钱、六名角色的等级、生命和属性
+
+Deck class
+= 卡组等级
+
+A GameCube save (.gci). You can change the party's TP and the experience of every character.
+= GameCube 存档（.gci）。可以修改：队伍的 TP、每名角色的经验值。
+
+Game screen: the party's TP and the experience of every character
+= 游戏界面：队伍的 TP、每名角色的经验值
+
+A GameCube save (.gci). You can change money, Happy Points, and battery.
+= GameCube 存档（.gci）。可以修改：金钱、Happy Points、电量。
+
+Game screen: money, Happy Points, and battery
+= 游戏界面：金钱、Happy Points、电量
+
+Happy Points
+= Happy Points
+
+Max battery
+= 最大电量
+
+A GameCube save (.gci). You can change SB Points and reputation.
+= GameCube 存档（.gci）。可以修改：SB Points、声望。
+
+Game screen: SB Points and reputation
+= 游戏界面：SB Points、声望
+
+SB Points
+= SB Points
+
+A GameCube save (.gci). You can change skill points.
+= GameCube 存档（.gci）。可以修改：技能点。
+
+A GameCube save (.gci). You can change studs and the minikits of every chapter.
+= GameCube 存档（.gci）。可以修改：Studs、每章的迷你套件。
+
+Game screen: studs and the minikits of every chapter
+= 游戏界面：Studs、每章的迷你套件
+
+Slot 1: Episode I
+= 槽位1：第I部
+
+Slot 1: Episode II
+= 槽位1：第II部
+
+Slot 1: Episode III
+= 槽位1：第III部
+
+Slot 2: Episode I
+= 槽位2：第I部
+
+Slot 2: Episode II
+= 槽位2：第II部
+
+Slot 2: Episode III
+= 槽位2：第III部
+
+Slot 3: Episode I
+= 槽位3：第I部
+
+Slot 3: Episode II
+= 槽位3：第II部
+
+Slot 3: Episode III
+= 槽位3：第III部
+
+A GameCube save (.gci). You can change studs, finished chapters, minikits, gold bricks, and red bricks.
+= GameCube 存档（.gci）。可以修改：Studs、已完成的章节、迷你套件、金砖、红砖。
+
+Game screen: studs, finished chapters, minikits, gold bricks, and red bricks
+= 游戏界面：Studs、已完成的章节、迷你套件、金砖、红砖
+
+Episode IV
+= 第IV部
+
+Story unlocked
+= 剧情已解锁
+
+Story done
+= 剧情已完成
+
+Free play unlocked
+= 自由模式已解锁
+
+Free play done
+= 自由模式已完成
+
+Gold brick
+= 金砖
+
+Episode V
+= 第V部
+
+Episode VI
+= 第VI部
+
+A GameCube save (.gci). You can change how many of each card you own.
+= GameCube 存档（.gci）。可以修改：每张卡牌的数量。
+
+Game screen: how many of each card you own
+= 游戏界面：每张卡牌的数量
+
+A GameCube save (.gci). You can change the skill in each element and how many of each card you own.
+= GameCube 存档（.gci）。可以修改：各元素的技能、每张卡牌的数量。
+
+Game screen: the skill in each element and how many of each card you own
+= 游戏界面：各元素的技能、每张卡牌的数量
+
+A GameCube save (.gci). You can change money.
+= GameCube 存档（.gci）。可以修改：金钱。
+
+A GameCube save (.gci). You can change points, continues, and suits.
+= GameCube 存档（.gci）。可以修改：点数、继续次数、防护服。
+
+Game screen: points, continues, and suits
+= 游戏界面：点数、继续次数、防护服
+
+Slot 1: suits
+= 槽位1：防护服
+
+Slot 2: suits
+= 槽位2：防护服
+
+Slot 3: suits
+= 槽位3：防护服
+
+Slot 4: suits
+= 槽位4：防护服
+
+Slot 5: suits
+= 槽位5：防护服
+
+A GameCube save (.gci). You can change Manliness points and SpongeBob's and Patrick's upgrades.
+= GameCube 存档（.gci）。可以修改：男子气概点数、海绵宝宝和派大星的升级。
+
+Game screen: Manliness points and SpongeBob's and Patrick's upgrades
+= 游戏界面：男子气概点数、海绵宝宝和派大星的升级
+
+Manliness points
+= 男子气概点数
+
+SpongeBob
+= 海绵宝宝
+
+Upgrade 1
+= 升级 1
+
+Upgrade 2
+= 升级 2
+
+Upgrade 3
+= 升级 3
+
+Upgrade 4
+= 升级 4
+
+Patrick
+= 派大星
+
+A GameCube save (.gci). You can change the experience, super moves and upgrades of both heroes.
+= GameCube 存档（.gci）。可以修改：两位英雄的经验值、超级招式和升级。
+
+Game screen: the experience, super moves and upgrades of both heroes
+= 游戏界面：两位英雄的经验值、超级招式和升级
+
+Upgrade 5
+= 升级 5
+
+shared_card_1.mcd, <save>.mcs (one save per card slot), <game>.gci
+= shared_card_1.mcd、<save>.mcs（每个存储卡槽一个存档）、<game>.gci
+
+A GameCube save (.gci). You can change units.
+= GameCube 存档（.gci）。可以修改：货币。
+
+A GameCube save (.gci). You can change coins and lives.
+= GameCube 存档（.gci）。可以修改：硬币和生命数。
+
+Game screen: coins and lives
+= 游戏界面：硬币和生命数
