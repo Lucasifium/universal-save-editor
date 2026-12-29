@@ -75097,6 +75097,60 @@ Game screen: your cash
 Game screen: your hero's stats, health and gold
 = Tela do jogo: os atributos, a vida e o ouro do seu herói
 
+1.save (one file per slot) from Ubisoft Game Launcher\\savegames\\<account>\\4. Florins, and the smoke bombs, throwing knives, poison and bullets Ezio carries. Close the game first.
+= 1.save (um arquivo por espaço) de Ubisoft Game Launcher\\savegames\\<account>\\4. Florins e as bombas de fumaça, facas de arremesso, veneno e balas que Ezio carrega. Feche o jogo primeiro.
+
+<letters and numbers>.dat (one file per save) from %USERPROFILE%\\AppData\\LocalLow\\Baked Games\\Prison Simulator\\Data. Money, skill points and what you carry. Close the game first.
+= <letras e números>.dat (um arquivo por save) de %USERPROFILE%\\AppData\\LocalLow\\Baked Games\\Prison Simulator\\Data. Dinheiro, pontos de habilidade e o que você carrega. Feche o jogo primeiro.
+
+<name>.lea from the League folder. The points of each driver. Close the game first.
+= <name>.lea da pasta League. Os pontos de cada piloto. Feche o jogo primeiro.
+
+A .JSG file from the game's own folder. The energy left, up to 1,000,000. Close the game first.
+= Um arquivo .JSG da pasta do jogo. A energia restante, até 1.000.000. Feche o jogo primeiro.
+
+A .LBA file from the SAVE folder (the game is also called Relentless: Twinsen's Adventure). Kashes, health, magic points and clovers. Close the game first.
+= Um arquivo .LBA da pasta SAVE (o jogo também se chama Relentless: Twinsen's Adventure). Kashes, vida, pontos de magia e trevos. Feche o jogo primeiro.
+
+Game screen: Ezio's florins, smoke bombs, throwing knives, poison and bullets
+= Tela do jogo: florins, bombas de fumaça, facas de arremesso, veneno e balas de Ezio
+
+Game screen: energy
+= Tela do jogo: energia
+
+Game screen: kashes, health, magic points and clovers
+= Tela do jogo: kashes, vida, pontos de magia e trevos
+
+Game screen: money, the prison's funds, skill points and what you carry
+= Tela do jogo: dinheiro, verba da prisão, pontos de habilidade e o que você carrega
+
+Game screen: score
+= Tela do jogo: pontuação
+
+Game screen: the money of each saved game
+= Tela do jogo: o dinheiro de cada jogo salvo
+
+Game screen: the points of each driver in a league
+= Tela do jogo: os pontos de cada piloto de uma liga
+
+Guard
+= Guarda
+
+Prison funds
+= Verba da prisão
+
+SAVEGAME.DBS from the game folder, or a .SGM file of Wizardry Gold. Gold, experience, attributes and spell points. Close the game first.
+= SAVEGAME.DBS da pasta do jogo, ou um arquivo .SGM do Wizardry Gold. Ouro, experiência, atributos e pontos de magia. Feche o jogo primeiro.
+
+Save<number>.aww from the game's own folder. The score. Close the game first.
+= Save<number>.aww da pasta do jogo. A pontuação. Feche o jogo primeiro.
+
+SavefileSet_0.dat from the save_steam folder. The money of each saved game. Close the game first.
+= SavefileSet_0.dat da pasta save_steam. O dinheiro de cada jogo salvo. Feche o jogo primeiro.
+
+Score when the level began
+= Pontuação no início da fase
+
 crocsworld (title id 010025200FC54000). How many levels are finished in each half, which opens the ones after them. Close the game first.
 = crocsworld (title id 010025200FC54000). Quantas fases foram concluídas em cada metade, o que abre as seguintes. Feche o jogo primeiro.
 
