@@ -81124,3 +81124,15 @@ Jewels
 
 Raises every alchemy ingredient to 99, the most the game lets you carry.
 = Her simya malzemesini oyunun taşımanıza izin verdiği en yüksek sayı olan 99'a çıkarır.
+
+Game screen: gold, HP and MP
+= Oyun ekranı: altın, HP ve MP
+
+A Game Boy save from an emulator or a cartridge. You can change the gold, HP and MP.
+= Bir emülatörden ya da kartuştan alınmış Game Boy kaydı. Değiştirilebilenler: altın, HP ve MP.
+
+Game screen: gold, items, and each character's HP, MP and stats
+= Oyun ekranı: altın, eşyalar ve her karakterin HP, MP ve özellikleri
+
+A Game Boy save of the Japanese version (Selection II) from an emulator or a cartridge. You can change the gold, the items, and each character's HP, MP and stats.
+= Bir emülatörden ya da kartuştan alınmış, Japonca sürüme (Selection II) ait Game Boy kaydı. Değiştirilebilenler: altın, eşyalar ve her karakterin HP, MP ve özellikleri.

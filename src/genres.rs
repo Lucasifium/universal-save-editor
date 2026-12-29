@@ -2,6 +2,8 @@
 
 /// (game name as in `games::GAMES`, genre key from `site::GENRES`).
 pub const GAME_GENRES: &[(&str, &str)] = &[
+    ("The Sword of Hope II (Game Boy, emulator saves)", "rpg"),
+    ("Great Greed (Game Boy, emulator saves)", "rpg"),
     ("Lagrange Point (NES, emulator saves)", "rpg"),
     ("Donkey Konga 3 (GameCube)", "action"),
     ("Donkey Konga 2 (GameCube)", "action"),

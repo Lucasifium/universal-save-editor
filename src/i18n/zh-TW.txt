@@ -81124,3 +81124,15 @@ Jewels
 
 Raises every alchemy ingredient to 99, the most the game lets you carry.
 = 將每種鍊金材料提升到 99，即遊戲允許攜帶的上限。
+
+Game screen: gold, HP and MP
+= 遊戲畫面：金幣、HP 和 MP
+
+A Game Boy save from an emulator or a cartridge. You can change the gold, HP and MP.
+= Game Boy 存檔，來自模擬器或卡帶。可以修改：金幣、HP 和 MP。
+
+Game screen: gold, items, and each character's HP, MP and stats
+= 遊戲畫面：金幣、物品，以及每位角色的 HP、MP 和屬性
+
+A Game Boy save of the Japanese version (Selection II) from an emulator or a cartridge. You can change the gold, the items, and each character's HP, MP and stats.
+= 日版（Selection II）的 Game Boy 存檔，來自模擬器或卡帶。可以修改：金幣、物品，以及每位角色的 HP、MP 和屬性。

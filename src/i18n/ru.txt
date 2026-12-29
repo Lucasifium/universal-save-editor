@@ -81123,3 +81123,15 @@ Jewels
 
 Raises every alchemy ingredient to 99, the most the game lets you carry.
 = Доводит каждый алхимический ингредиент до 99, больше игра носить не даёт.
+
+Game screen: gold, HP and MP
+= Экран игры: золото, HP и MP
+
+A Game Boy save from an emulator or a cartridge. You can change the gold, HP and MP.
+= Сохранение Game Boy из эмулятора или с картриджа. Можно изменить: золото, HP и MP.
+
+Game screen: gold, items, and each character's HP, MP and stats
+= Экран игры: золото, предметы, а также HP, MP и характеристики каждого персонажа
+
+A Game Boy save of the Japanese version (Selection II) from an emulator or a cartridge. You can change the gold, the items, and each character's HP, MP and stats.
+= Сохранение Game Boy японской версии (Selection II) из эмулятора или с картриджа. Можно изменить: золото, предметы, а также HP, MP и характеристики каждого персонажа.

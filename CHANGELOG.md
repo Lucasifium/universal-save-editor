@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- New game: The Sword of Hope II for the Game Boy (gold, items, and each character's HP, MP and stats).
+- New game: Great Greed for the Game Boy (gold, HP and MP).
 - New game: Lagrange Point for the NES (each character's HP and BP).
 - New game: Donkey Konga 3 for the GameCube (coins).
 - New game: Donkey Konga 2 for the GameCube (coins).

@@ -2832,6 +2832,8 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 
 | Game | Screen |
 |---|---|
+| The Sword of Hope II | *Party*: gold, items, and each character's HP, MP and stats. |
+| Great Greed | *Party*: gold, HP and MP. |
 | Megami Tensei Gaiden: Last Bible II | *Party*: money, and each party member's level, HP and MP. |
 | Megami Tensei Gaiden: Last Bible | *Party*: money, and each party member's level, HP and MP. |
 | Final Fantasy Legend III | *Party*: GP, and each character's level, HP, MP and stats. |

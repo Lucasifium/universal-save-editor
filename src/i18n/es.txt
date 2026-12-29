@@ -81001,7 +81001,7 @@ Anti-fire
 = Antifuego
 
 Game screen: each character's HP and BP
-= Pantalla de juego: PV y BP de cada personaje
+= Pantalla del juego: PV y BP de cada personaje
 
 An NES save from an emulator or a cartridge. You can change each character's HP and BP.
 = Una partida de NES de un emulador o de un cartucho. Se puede cambiar: los PV y los BP de cada personaje.
@@ -81125,3 +81125,15 @@ Jewels
 
 Raises every alchemy ingredient to 99, the most the game lets you carry.
 = Sube cada ingrediente de alquimia a 99, el máximo que permite llevar el juego.
+
+Game screen: gold, HP and MP
+= Pantalla del juego: oro, PV y PM
+
+A Game Boy save from an emulator or a cartridge. You can change the gold, HP and MP.
+= Una partida de Game Boy de un emulador o de un cartucho. Se puede cambiar: el oro, los PV y los PM.
+
+Game screen: gold, items, and each character's HP, MP and stats
+= Pantalla del juego: oro, objetos y los PV, PM y atributos de cada personaje
+
+A Game Boy save of the Japanese version (Selection II) from an emulator or a cartridge. You can change the gold, the items, and each character's HP, MP and stats.
+= Una partida de Game Boy de la versión japonesa (Selection II), de un emulador o de un cartucho. Se puede cambiar: el oro, los objetos y los PV, PM y atributos de cada personaje.

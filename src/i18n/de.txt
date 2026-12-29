@@ -81127,3 +81127,15 @@ Jewels
 
 Raises every alchemy ingredient to 99, the most the game lets you carry.
 = Setzt jede Alchemiezutat auf 99, mehr lässt das Spiel nicht zu.
+
+Game screen: gold, HP and MP
+= Spielansicht: Gold, TP und MP
+
+A Game Boy save from an emulator or a cartridge. You can change the gold, HP and MP.
+= Ein Game-Boy-Spielstand aus einem Emulator oder von einem Modul. Änderbar sind: Gold, TP und MP.
+
+Game screen: gold, items, and each character's HP, MP and stats
+= Spielansicht: Gold, Gegenstände sowie TP, MP und Werte jeder Figur
+
+A Game Boy save of the Japanese version (Selection II) from an emulator or a cartridge. You can change the gold, the items, and each character's HP, MP and stats.
+= Ein Game-Boy-Spielstand der japanischen Fassung (Selection II) aus einem Emulator oder von einem Modul. Änderbar sind: Gold, Gegenstände sowie TP, MP und Werte jeder Figur.
