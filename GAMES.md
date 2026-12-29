@@ -839,7 +839,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>I</strong> (28)</summary>
+<summary><strong>I</strong> (29)</summary>
 
 | Game | Screen |
 |---|---|
@@ -854,6 +854,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Imperator: Rome | *Country*: gold, manpower, political influence, stability, tyranny and more, the four technology levels, and the ruler's attributes, popularity and health. Ironman saves can be edited and stay ironman. |
 | Imperialism II | *Nation*: money, all 23 goods in the warehouse, and the money of the other great powers |
 | In Sound Mind | *Desmond*: health, the pills taken, and ammo for every weapon. |
+| In Stars and Time | *Party*: gold, each character's level, experience and stats, items, weapons and armor, and the variables and switches of the story. Weapons and armor show by name. |
 | INDIKA | *Points*: points and level at each chapter you can load. |
 | INDUSTRIA | *Character*: health, stamina, health vials, ammunition and the rounds in each weapon. |
 | Infernax | *Slots*: money, experience, power, life and magic levels, lives, keys, morality, days passed and casual mode for each save slot. |
@@ -1324,7 +1325,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>Q</strong> (9)</summary>
+<summary><strong>Q</strong> (10)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1332,6 +1333,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Quake | *Player*: health, armor, ammo and weapons |
 | Quake 4 | *Marine*: armor, ammo and weapons |
 | Quake II | *Player*: armor, ammo up to what you can carry, and weapons |
+| Quake II (2023) | *Marine*: health, maximum health, and every ammo, weapon and item carried, from `save<n>.pak.gz`. |
 | Quake II: Ground Zero | *Player*: armor, ammo up to what you can carry, and weapons |
 | Quake II: The Reckoning | *Player*: armor, ammo up to what you can carry, and weapons |
 | Quarantine Zone: The Last Check | *Checkpoint*: money, syringes, military and science points, and the food, fuel, medicine and ammunition of the base. |
@@ -1341,7 +1343,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>R</strong> (92)</summary>
+<summary><strong>R</strong> (93)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1408,6 +1410,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Risen 2: Dark Waters | *Hero*: gold, glory, and the talents Blades, Firearms, Toughness, Cunning and Voodoo |
 | Risen 3: Titan Lords | *Hero*: gold, glory, soul and seven attributes. |
 | Risk of Rain 2 | *Survivor*: Lunar coins, coins collected and play time of a profile `.xml`. Unlocks, discovered items and the logbook are in the Tree. |
+| Risk of Rain | *Records*: highest level, longest run, kills, bosses, items, gold, chests and points, from `Save.ini`. |
 | Risk of Rain Returns | *Survivor*: totals and records across your runs, from `save.json`. |
 | River City Girls | *Fighters*: money, level, total experience and added stat points of Misako, Kyoko, Kunio and Riki, and bucks spent, enemies and bosses beaten and New Game+ for each save slot. |
 | River City Girls 2 | *Fighters*: money and experience of all six fighters for each save slot, difficulty and New Game+. |
@@ -1656,7 +1659,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>T</strong> (209)</summary>
+<summary><strong>T</strong> (210)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1719,6 +1722,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | The First Berserker: Khazan | *Khazan*: gold, Lacrima, skill points and attributes. |
 | The First Tree | *Fox*: stars and story objects found, and the fox's jump force. |
 | The Forest | *Survivor*: health, stamina, energy, fullness, thirst, sanity, strength, flashlight battery and chainsaw fuel, and every item the player carries with its amount and the limit the game stores for it. **Add items** puts in more than 80 tools, weapons, foods and materials by name; story items are left out. A **Max crafting materials** button raises rocks, sticks, skulls, rope, bones, skins, rabbit fur and circuit boards to those limits. Works on single-player and multiplayer saves. |
+| The Henry Stickmin Collection | *Achievements* and *Bios*: the ones you have, as ticks, from `ach.sav` and `bios.sav`. |
 | The Godfather: The Game | *Your mobster*: money, with the year and what was earned and spent shown |
 | The Greatest Penguin Heist of All Time | *Heist*: money, and the items and clothing owned, by their number. |
 | The Hong Kong Massacre | *Progress*: points, unlocked levels and the upgrades of all four weapons. |

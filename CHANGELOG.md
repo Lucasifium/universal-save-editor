@@ -33,6 +33,8 @@
 - New screen: Tales of Destiny for the PlayStation (money, every character's level and stats).
 - New screen: Alundra for the PlayStation (money, life and magic, gear).
 - New screen: Suikoden II for the PlayStation (money, every character's level and stats, spells, weapon levels).
+- New game screens: Quake II (2023), The Henry Stickmin Collection (achievements and bios), Risk of Rain and Kingdom Rush's slot.data saves.
+- In Stars and Time is in the game list, and its weapons and armor show by name even without the game's folder.
 - Dumpster Gang: new game screen for the garbage money, from `GarbageCurrency_i.sav`.
 - Dungeonbound: new game screen for each hero's level, experience, gold, skill points and dungeon points.
 - Milki Delivery: new game screen for money, energy, the day, the cow's happiness and the items you carry.

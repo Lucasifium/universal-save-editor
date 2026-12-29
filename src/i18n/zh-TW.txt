@@ -76033,6 +76033,45 @@ Game screen: lifetime totals
 stats.dat (title id 010010200D09A000)
 = stats.dat (title id 010010200D09A000)
 
+ach.sav in the game's Local Store folder. The achievements you have, as ticks. Close the game first.
+= 遊戲 Local Store 資料夾中的 ach.sav。以勾選框顯示你已獲得的成就。請先關閉遊戲。
+
+Bios
+= 人物簡介
+
+bios.sav in the game's Local Store folder. The bios you have, as ticks. Close the game first.
+= 遊戲 Local Store 資料夾中的 bios.sav。以勾選框顯示你已解鎖的人物簡介。請先關閉遊戲。
+
+save<number>.pak.gz of the 2023 release. Health, ammo and everything carried. Close the game first.
+= 2023 年版的 save<number>.pak.gz。生命值、彈藥和攜帶的所有物品。請先關閉遊戲。
+
+Save.ini of the first Risk of Rain. The records kept across runs. Close the game first.
+= 初代 Risk of Rain 的 Save.ini。跨局保留的紀錄。請先關閉遊戲。
+
+Longest run
+= 最長一局
+
+slot<n>.data of the older Steam version. Stars, upgrades and the stars on each level. Close the game first.
+= 舊版 Steam 版本的 slot<n>.data。星星、升級和每個關卡的星星。請先關閉遊戲。
+
+Stars spent
+= 已花費的星星
+
+Rain of fire
+= 火雨
+
+Game screen: the party's levels and stats, items and equipment, and the game's variables and switches
+= 遊戲畫面：隊伍的等級和屬性、物品和裝備，以及遊戲的變數和開關
+
+Game screen: health, ammo, weapons and everything carried
+= 遊戲畫面：生命值、彈藥、武器和攜帶的所有物品
+
+Game screen: the records kept across runs
+= 遊戲畫面：跨局保留的紀錄
+
+Game screen: the achievements and bios you have, as ticks
+= 遊戲畫面：以勾選框顯示你的成就和人物簡介
+
 Gilded falcons
 = 鍍金獵鷹
 

@@ -76038,6 +76038,45 @@ Game screen: lifetime totals
 stats.dat (title id 010010200D09A000)
 = stats.dat (title id 010010200D09A000)
 
+ach.sav in the game's Local Store folder. The achievements you have, as ticks. Close the game first.
+= ach.sav nella cartella Local Store del gioco. Gli obiettivi che hai, come caselle. Chiudi prima il gioco.
+
+Bios
+= Biografie
+
+bios.sav in the game's Local Store folder. The bios you have, as ticks. Close the game first.
+= bios.sav nella cartella Local Store del gioco. Le biografie che hai, come caselle. Chiudi prima il gioco.
+
+save<number>.pak.gz of the 2023 release. Health, ammo and everything carried. Close the game first.
+= save<number>.pak.gz dell'edizione 2023. Salute, munizioni e tutto ciò che porti. Chiudi prima il gioco.
+
+Save.ini of the first Risk of Rain. The records kept across runs. Close the game first.
+= Save.ini del primo Risk of Rain. I record conservati tra le partite. Chiudi prima il gioco.
+
+Longest run
+= Partita più lunga
+
+slot<n>.data of the older Steam version. Stars, upgrades and the stars on each level. Close the game first.
+= slot<n>.data della vecchia versione Steam. Stelle, potenziamenti e le stelle di ogni livello. Chiudi prima il gioco.
+
+Stars spent
+= Stelle spese
+
+Rain of fire
+= Pioggia di fuoco
+
+Game screen: the party's levels and stats, items and equipment, and the game's variables and switches
+= Schermata di gioco: livelli e statistiche del gruppo, oggetti ed equipaggiamento, variabili e interruttori del gioco
+
+Game screen: health, ammo, weapons and everything carried
+= Schermata di gioco: salute, munizioni, armi e tutto ciò che porti
+
+Game screen: the records kept across runs
+= Schermata di gioco: i record conservati tra le partite
+
+Game screen: the achievements and bios you have, as ticks
+= Schermata di gioco: obiettivi e biografie che hai, come caselle
+
 Gilded falcons
 = Falchi dorati
 

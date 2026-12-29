@@ -1024,6 +1024,8 @@ pub mod true_crime;
 pub mod qfg1;
 pub mod quake;
 pub mod quake2;
+pub mod quake_pak;
+pub mod stickmin;
 pub mod raven;
 pub mod rtcw;
 pub mod sof2;

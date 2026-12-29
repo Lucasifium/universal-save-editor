@@ -76002,6 +76002,45 @@ Game screen: lifetime totals
 stats.dat (title id 010010200D09A000)
 = stats.dat (title id 010010200D09A000)
 
+ach.sav in the game's Local Store folder. The achievements you have, as ticks. Close the game first.
+= 게임의 Local Store 폴더에 있는 ach.sav. 획득한 업적을 체크로 보여 줍니다. 먼저 게임을 종료하세요.
+
+Bios
+= 인물 소개
+
+bios.sav in the game's Local Store folder. The bios you have, as ticks. Close the game first.
+= 게임의 Local Store 폴더에 있는 bios.sav. 해금한 인물 소개를 체크로 보여 줍니다. 먼저 게임을 종료하세요.
+
+save<number>.pak.gz of the 2023 release. Health, ammo and everything carried. Close the game first.
+= 2023년판의 save<number>.pak.gz. 체력, 탄약, 소지품 전부. 먼저 게임을 종료하세요.
+
+Save.ini of the first Risk of Rain. The records kept across runs. Close the game first.
+= 첫 번째 Risk of Rain의 Save.ini. 여러 판에 걸쳐 남는 기록입니다. 먼저 게임을 종료하세요.
+
+Longest run
+= 가장 긴 플레이
+
+slot<n>.data of the older Steam version. Stars, upgrades and the stars on each level. Close the game first.
+= 이전 Steam 버전의 slot<n>.data. 별, 업그레이드, 각 레벨의 별. 먼저 게임을 종료하세요.
+
+Stars spent
+= 사용한 별
+
+Rain of fire
+= 불의 비
+
+Game screen: the party's levels and stats, items and equipment, and the game's variables and switches
+= 게임 화면: 파티의 레벨과 능력치, 아이템과 장비, 게임의 변수와 스위치
+
+Game screen: health, ammo, weapons and everything carried
+= 게임 화면: 체력, 탄약, 무기, 소지품 전부
+
+Game screen: the records kept across runs
+= 게임 화면: 여러 판에 걸쳐 남는 기록
+
+Game screen: the achievements and bios you have, as ticks
+= 게임 화면: 획득한 업적과 인물 소개를 체크로 표시
+
 Gilded falcons
 = 금빛 매
 

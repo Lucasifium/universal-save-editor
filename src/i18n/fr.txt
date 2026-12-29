@@ -76033,6 +76033,45 @@ Game screen: lifetime totals
 stats.dat (title id 010010200D09A000)
 = stats.dat (title id 010010200D09A000)
 
+ach.sav in the game's Local Store folder. The achievements you have, as ticks. Close the game first.
+= ach.sav dans le dossier Local Store du jeu. Vos succès, sous forme de cases à cocher. Fermez d'abord le jeu.
+
+Bios
+= Biographies
+
+bios.sav in the game's Local Store folder. The bios you have, as ticks. Close the game first.
+= bios.sav dans le dossier Local Store du jeu. Vos biographies, sous forme de cases à cocher. Fermez d'abord le jeu.
+
+save<number>.pak.gz of the 2023 release. Health, ammo and everything carried. Close the game first.
+= save<number>.pak.gz de l'édition 2023. Santé, munitions et tout ce que vous portez. Fermez d'abord le jeu.
+
+Save.ini of the first Risk of Rain. The records kept across runs. Close the game first.
+= Save.ini du premier Risk of Rain. Les records conservés d'une partie à l'autre. Fermez d'abord le jeu.
+
+Longest run
+= Partie la plus longue
+
+slot<n>.data of the older Steam version. Stars, upgrades and the stars on each level. Close the game first.
+= slot<n>.data de l'ancienne version Steam. Étoiles, améliorations et étoiles de chaque niveau. Fermez d'abord le jeu.
+
+Stars spent
+= Étoiles dépensées
+
+Rain of fire
+= Pluie de feu
+
+Game screen: the party's levels and stats, items and equipment, and the game's variables and switches
+= Écran de jeu : niveaux et caractéristiques du groupe, objets et équipement, variables et interrupteurs du jeu
+
+Game screen: health, ammo, weapons and everything carried
+= Écran de jeu : santé, munitions, armes et tout ce que vous portez
+
+Game screen: the records kept across runs
+= Écran de jeu : les records conservés d'une partie à l'autre
+
+Game screen: the achievements and bios you have, as ticks
+= Écran de jeu : vos succès et biographies, sous forme de cases à cocher
+
 Gilded falcons
 = Faucons dorés
 

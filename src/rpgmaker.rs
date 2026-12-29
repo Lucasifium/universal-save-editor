@@ -433,6 +433,25 @@ pub struct Db {
     pub is_lcf: bool,
 }
 
+/// Names a save carries itself: some games (In Stars and Time) keep their weapon and armor tables
+/// in it, so those read by name without the game's folder.
+pub fn in_save(root: &Value) -> Option<Db> {
+    let table = |key: &str| -> Table {
+        let list = root.get(key).map(|v| v.get("@a").unwrap_or(v));
+        list.and_then(Value::as_array)
+            .into_iter()
+            .flatten()
+            .filter_map(|e| {
+                let name = e.get("name")?.as_str()?.to_string();
+                let entry = Entry { name, kind: e.get("etypeId").and_then(Value::as_i64).unwrap_or(0), ..Entry::default() };
+                Some((e.get("id")?.as_i64()?, entry))
+            })
+            .collect()
+    };
+    let (weapons, armors) = (table("weapons"), table("armors"));
+    (!weapons.is_empty() || !armors.is_empty()).then(|| Db { weapons, armors, ..Db::default() })
+}
+
 impl Db {
     /// The name of a carried or worn thing.
     pub fn name(&self, kind: Kind, id: i64) -> Option<&str> {
