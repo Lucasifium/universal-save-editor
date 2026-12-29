@@ -1,0 +1,78 @@
+name = "Sonic Frontiers"
+tab = "Sonic"
+accent = [40, 110, 210]
+kind = "Sonic Frontiers save"
+markers = []
+subtitle = '''gamedata.sav from %APPDATA%\SEGA\SonicFrontiers\steam\<Steam id>. Rings, levels, skill points, seeds, coins and skills, also for Amy, Knuckles and Tails in the Final Horizon story. A save from the Switch opens too. Close the game first.'''
+tiles = []
+
+[[sections]]
+title = "Sonic"
+rows = [
+    ["Ring count", "/Sonic/Ring count"],
+    ["Ring level", "/Sonic/Ring level"],
+    ["Speed level", "/Sonic/Speed level"],
+    ["Attack level", "/Sonic/Attack level"],
+    ["Defense level", "/Sonic/Defense level"],
+    ["Skill points", "/Sonic/Skill points"],
+    ["Red Seeds of Power", "/Sonic/Red Seeds of Power"],
+    ["Blue Seeds of Defense", "/Sonic/Blue Seeds of Defense"],
+    ["Purple Coins", "/Sonic/Purple Coins"],
+    ["Treasure Tokens", "/Sonic/Treasure Tokens"],
+    ["Gold Cards", "/Sonic/Gold Cards"],
+]
+
+[[sections]]
+title = "Skills"
+rows = [
+    ["Cyloop", "/Skills/Cyloop"],
+    ["Quick Cyloop", "/Skills/Quick Cyloop"],
+    ["Recovery Smash", "/Skills/Recovery Smash"],
+    ["Air Trick", "/Skills/Air Trick"],
+    ["Sonic Boom", "/Skills/Sonic Boom"],
+    ["Loop Kick", "/Skills/Loop Kick"],
+    ["Spin Slash", "/Skills/Spin Slash"],
+    ["Stomp Attack", "/Skills/Stomp Attack"],
+    ["Homing Shot", "/Skills/Homing Shot"],
+    ["Cross Slash", "/Skills/Cross Slash"],
+    ["Auto Combo", "/Skills/Auto Combo"],
+]
+
+[[sections]]
+title = "Amy"
+rows = [
+    ["Ring count", "/Friends/Amy/Ring count"],
+    ["Ring level", "/Friends/Amy/Ring level"],
+    ["Speed level", "/Friends/Amy/Speed level"],
+    ["Attack level", "/Friends/Amy/Attack level"],
+    ["Defense level", "/Friends/Amy/Defense level"],
+    ["Skill points", "/Friends/Amy/Skill points"],
+    ["Red Seeds of Power", "/Friends/Amy/Red Seeds of Power"],
+    ["Blue Seeds of Defense", "/Friends/Amy/Blue Seeds of Defense"],
+]
+
+[[sections]]
+title = "Knuckles"
+rows = [
+    ["Ring count", "/Friends/Knuckles/Ring count"],
+    ["Ring level", "/Friends/Knuckles/Ring level"],
+    ["Speed level", "/Friends/Knuckles/Speed level"],
+    ["Attack level", "/Friends/Knuckles/Attack level"],
+    ["Defense level", "/Friends/Knuckles/Defense level"],
+    ["Skill points", "/Friends/Knuckles/Skill points"],
+    ["Red Seeds of Power", "/Friends/Knuckles/Red Seeds of Power"],
+    ["Blue Seeds of Defense", "/Friends/Knuckles/Blue Seeds of Defense"],
+]
+
+[[sections]]
+title = "Tails"
+rows = [
+    ["Ring count", "/Friends/Tails/Ring count"],
+    ["Ring level", "/Friends/Tails/Ring level"],
+    ["Speed level", "/Friends/Tails/Speed level"],
+    ["Attack level", "/Friends/Tails/Attack level"],
+    ["Defense level", "/Friends/Tails/Defense level"],
+    ["Skill points", "/Friends/Tails/Skill points"],
+    ["Red Seeds of Power", "/Friends/Tails/Red Seeds of Power"],
+    ["Blue Seeds of Defense", "/Friends/Tails/Blue Seeds of Defense"],
+]

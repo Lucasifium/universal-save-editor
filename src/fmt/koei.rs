@@ -32,6 +32,9 @@ pub struct Wrap {
 }
 
 const DW8_SIZE: usize = 0xb7f49;
+/// The plain data of a DW8XL save, and what the Vita keeps it in: a byte more, nothing scrambled.
+const DW8_PLAIN: usize = DW8_SIZE - 5;
+const DW8_VITA: usize = DW8_PLAIN + 1;
 const PW3_SIZE: usize = 0x135d04;
 const PW4_SIZE: usize = 0x27161C;
 pub(super) const P5S_SIZE: usize = 0x55DEA0;
@@ -233,7 +236,7 @@ pub fn pack(w: &Wrap, plain: &[u8]) -> Result<Vec<u8>, String> {
 
 pub fn looks(d: &[u8]) -> bool {
     (d.len() == PW3_SIZE - 4 && d.starts_with(b"ONE PIECE: PIRATE WARRIORS 3\0"))
-        || (d.len() == DW8_SIZE - 5 && (d.starts_with(&[0xf0, 0x02, 0x10, 0x13, 0x09]) || d.starts_with(&[0xf0, 0x27, 0x02, 0x19, 0x09])))
+        || ([DW8_PLAIN, DW8_VITA].contains(&d.len()) && (d.starts_with(&[0xf0, 0x02, 0x10, 0x13, 0x09]) || d.starts_with(&[0xf0, 0x27, 0x02, 0x19, 0x09])))
         || (d.len() == PW4_SIZE - 4 && pw4_block_ok(d, PW4_PROFILE) && pw4_block_ok(d, PW4_COINS))
         || (d.len() == P5S_SIZE && d.starts_with(&[0x00, 0x20, 0x01, 0x20]) && d[d.len() - 4] == byte_sum(&d[..d.len() - 4]))
 }
@@ -266,7 +269,7 @@ const DW8_NAMES: [&str; 42] = [
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut b = Builder::new(d);
-    if d.len() == DW8_SIZE - 5 {
+    if [DW8_PLAIN, DW8_VITA].contains(&d.len()) {
         b.ranged(&["Resources", "Gold"], 0x105, Kind::U32, 0, 9_999_999);
         b.ranged(&["Resources", "Gems"], 0x1d43, Kind::U16, 0, 9_999);
         b.ranged(&["Resources", "Facility materials"], 0x1f6d1, Kind::U16, 0, 9_999);
@@ -317,6 +320,17 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn a_vita_save_of_dw8_is_not_scrambled() {
+        let mut d = vec![0u8; DW8_VITA];
+        d[..5].copy_from_slice(&[0xf0, 0x02, 0x10, 0x13, 0x09]);
+        assert!(looks(&d) && unpack(&d).is_none());
+        let mut t = parse(&d).unwrap();
+        t.set("/Resources/Gold", Value::from(500)).unwrap();
+        let out = t.to_bytes().unwrap();
+        assert_eq!((out.len(), &out[0x105..0x109]), (DW8_VITA, &500u32.to_le_bytes()[..]));
+    }
 
     #[test]
     fn pw3_round_trip() {

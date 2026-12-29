@@ -1,0 +1,14 @@
+name = "Speed Devils (Dreamcast)"
+tab = "Driver"
+accent = [200, 50, 40]
+kind = "Speed Devils (Dreamcast) save"
+markers = []
+subtitle = '''A .vms or .dci file from a Dreamcast memory card. Your driver's money. Close the emulator first.'''
+tiles = []
+
+[[sections]]
+title = "Driver"
+rows = [
+    ["Name", "/Driver/Name"],
+    ["Money", "/Driver/Money"],
+]

@@ -15,8 +15,10 @@
 //!   and counted from the start of the file, is 0. A last `|u16` or `|u8` reads less.
 //! - `!copy|2000|400`: a second copy of the save's (or slot's) first 0x400 bytes, 0x2000 bytes on.
 //!   A copy that was the same before an edit is the same after it.
+//! - `!game`: played without an emulator, so the note says to close the game.
 //! - `!mask|5a`: every byte is kept combined (XOR) with 0x5a. Checks and checksums go by the bytes
 //!   in the file, values by what they stand for.
+//! - `!minus|bf`: the same for a save whose bytes are kept as 0xbf minus what they stand for.
 //! - `!cipher|tekken`: the save is scrambled the way `ciphers` describes, with its own checksum.
 //!   Everything below it, checks included, is about the plain save. It goes with none of the
 //!   mask, slot, copy and sum lines.
@@ -188,9 +190,14 @@ const TEXTS: &[&str] = &[
     include_str!("tables/polar_express.txt"),
     include_str!("tables/pride_fc.txt"),
     include_str!("tables/re_coded.txt"),
+    include_str!("tables/rhapsody_of_zephyr.txt"),
+    include_str!("tables/robot_wars.txt"),
     include_str!("tables/rumble_racing.txt"),
     include_str!("tables/rygar.txt"),
+    include_str!("tables/scott_pilgrim.txt"),
+    include_str!("tables/seventh_cross.txt"),
     include_str!("tables/shadow_hearts.txt"),
+    include_str!("tables/shantae_seven_sirens.txt"),
     include_str!("tables/shaun_palmer.txt"),
     include_str!("tables/shox.txt"),
     include_str!("tables/shrek_2.txt"),
@@ -202,6 +209,8 @@ const TEXTS: &[&str] = &[
     include_str!("tables/sly_cooper_2_vita.txt"),
     include_str!("tables/sly_cooper_3.txt"),
     include_str!("tables/sonic_2006.txt"),
+    include_str!("tables/sonic_frontiers.txt"),
+    include_str!("tables/speed_devils.txt"),
     include_str!("tables/speed_kings.txt"),
     include_str!("tables/spyhunter.txt"),
     include_str!("tables/spyro_heros_tail.txt"),
@@ -210,6 +219,8 @@ const TEXTS: &[&str] = &[
     include_str!("tables/suikoden_3.txt"),
     include_str!("tables/suikoden_5.txt"),
     include_str!("tables/suikoden_tactics.txt"),
+    include_str!("tables/super_robot_wars_alpha.txt"),
+    include_str!("tables/sw_racer_dreamcast.txt"),
     include_str!("tables/summoner_2.txt"),
     include_str!("tables/sunny_garcia_surfing.txt"),
     include_str!("tables/super_bomberman_r.txt"),
@@ -259,7 +270,7 @@ struct Table {
     number: usize,
     /// Where each slot's own word about being in use is, how far apart they are, and its size.
     used: Option<(usize, usize, usize)>,
-    mask: u8,
+    mask: Mask,
     cipher: Option<Cipher>,
     /// How far on the second copy is, and its length.
     copy: Option<(usize, usize)>,
@@ -270,6 +281,15 @@ struct Table {
     file_sums: Vec<Sum>,
     /// Bytes no added up checksum counts.
     skip: std::ops::Range<usize>,
+}
+
+/// How the bytes of a file are kept.
+#[derive(Clone, Copy, PartialEq)]
+enum Mask {
+    None,
+    Xor(u8),
+    /// This number minus the byte.
+    Minus(u8),
 }
 
 #[derive(Clone)]
@@ -415,7 +435,7 @@ impl Table {
 
     fn part(text: &'static str, number: usize, main: Option<&Table>) -> Option<Table> {
         // What the first part says about the whole save goes for the others too.
-        let (kind, sizes, big, mask, cipher) = main.map_or(("", vec![], false, 0, None), |m| (m.kind, m.sizes.clone(), m.big, m.mask, m.cipher));
+        let (kind, sizes, big, mask, cipher) = main.map_or(("", vec![], false, Mask::None, None), |m| (m.kind, m.sizes.clone(), m.big, m.mask, m.cipher));
         let (file_checks, file_sums) = main.map_or((vec![], vec![]), |m| (m.file_checks.clone(), m.file_sums.clone()));
         let text = if main.is_some() { text.split_once('\n')?.1 } else { text };
         let mut t = Table { kind, text, sizes, big, slots: None, number, used: None, mask, cipher, copy: None, checks: vec![], sums: vec![], skip: 0..0, file_checks, file_sums };
@@ -438,7 +458,8 @@ impl Table {
                     t.slots = Some((h(1)?, n(2)?, first));
                 }
                 "used" => t.used = Some((h(1)?, h(2)?, size(3).unwrap_or(4))),
-                "mask" => t.mask = h(1)? as u8,
+                "mask" => t.mask = Mask::Xor(h(1)? as u8),
+                "minus" => t.mask = Mask::Minus(h(1)? as u8),
                 "cipher" => t.cipher = Some(Cipher::named(f.get(1)?)?),
                 "has" => checks.push(Check::Has(f.get(1)?)),
                 "any" => checks.push(Check::Any(h(1)?, h(2)?)),
@@ -451,6 +472,7 @@ impl Table {
                 }
                 "le" => checks.push(Check::Le { at: h(1)?, size: size(2)?, max: n(3)? as u64, stride: h(4).unwrap_or(1), count: n(5).unwrap_or(1) }),
                 "not" => checks.push(Check::Not(h(1)?, size(2)?)),
+                "game" => {}
                 "skip" => t.skip = h(1)?..h(1)? + h(2)?,
                 "whole" => whole = true,
                 name => {
@@ -481,7 +503,7 @@ impl Table {
                 }
             }
         }
-        let alone = t.slots.is_none() && t.copy.is_none() && t.sums.is_empty() && t.mask == 0;
+        let alone = t.slots.is_none() && t.copy.is_none() && t.sums.is_empty() && t.mask == Mask::None;
         (!t.kind.is_empty() && !t.sizes.is_empty() && (t.cipher.is_none() || alone)).then_some(t)
     }
 
@@ -662,8 +684,14 @@ pub fn open(d: &[u8]) -> Option<TreeDoc> {
 }
 
 /// What the bytes of a file stand for, or the other way around.
-fn unmask(d: &[u8], mask: u8) -> Vec<u8> {
-    d.iter().map(|x| x ^ mask).collect()
+fn unmask(d: &[u8], mask: Mask) -> Vec<u8> {
+    d.iter()
+        .map(|x| match mask {
+            Mask::None => *x,
+            Mask::Xor(by) => x ^ by,
+            Mask::Minus(from) => from.wrapping_sub(*x),
+        })
+        .collect()
 }
 
 /// The table a file is read by and the parts of it in use.
@@ -673,9 +701,9 @@ fn find(d: &[u8]) -> Option<Found> {
 
 fn parse(d: &[u8], parts: &Found) -> Result<TreeDoc, String> {
     let main = parts[0].0;
-    let plain = if main.mask == 0 { main.plain(d).ok_or("bad checksum")? } else { unmask(d, main.mask).into() };
+    let plain = if main.mask == Mask::None { main.plain(d).ok_or("bad checksum")? } else { unmask(d, main.mask).into() };
     let mut b = Builder::new(&plain);
-    if main.mask != 0 {
+    if main.mask != Mask::None {
         b.inside(d, |file, plain| match find(file) {
             Some(parts) => {
                 let mut out = unmask(plain, parts[0].0.mask);
@@ -702,7 +730,7 @@ fn parse(d: &[u8], parts: &Found) -> Result<TreeDoc, String> {
         }
     }
     // A masked or scrambled file gets its checksums once it is that again.
-    Ok(b.finish(main.kind, if main.mask == 0 && main.cipher.is_none() { Checksum::Against(fix) } else { Checksum::None }).with_note(crate::i18n::tx("Close the emulator first.")))
+    Ok(b.finish(main.kind, if main.mask == Mask::None && main.cipher.is_none() { Checksum::Against(fix) } else { Checksum::None }).with_note(if main.text.lines().any(|l| l == "!game") { crate::i18n::tx("Close the game first.") } else { crate::i18n::tx("Close the emulator first.") }))
 }
 
 /// New checksums for the slots that had a good one before.
