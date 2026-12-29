@@ -22,7 +22,7 @@ pub struct Layout {
 }
 
 /// The chunk at `i` (its magic): its unpacked bytes, block size and where it ends.
-fn chunk(d: &[u8], i: usize) -> Option<(Vec<u8>, usize, usize)> {
+pub(super) fn chunk(d: &[u8], i: usize) -> Option<(Vec<u8>, usize, usize)> {
     if d.get(i..i + 4)? != MAGIC {
         return None;
     }
@@ -37,7 +37,10 @@ fn chunk(d: &[u8], i: usize) -> Option<(Vec<u8>, usize, usize)> {
     for k in 0..n {
         let (c, r) = (size_at(d, i + 16 + 8 * k)?, size_at(d, i + 20 + 8 * k)?);
         let before = out.len();
-        flate2::read::ZlibDecoder::new(d.get(q..q + c)?).read_to_end(&mut out).ok()?;
+        if r > raw - before {
+            return None;
+        }
+        flate2::read::ZlibDecoder::new(d.get(q..q.checked_add(c)?)?).take(r as u64 + 1).read_to_end(&mut out).ok()?;
         if out.len() - before != r {
             return None;
         }
@@ -75,7 +78,7 @@ pub fn unpack(d: &[u8]) -> Option<(Layout, Vec<u8>)> {
     Some((Layout { head, sections, tail: d[p..].to_vec() }, view))
 }
 
-fn pack_chunk(data: &[u8], bs: usize, out: &mut Vec<u8>) {
+pub(super) fn pack_chunk(data: &[u8], bs: usize, out: &mut Vec<u8>) {
     let mut blocks: Vec<Vec<u8>> = data
         .chunks(bs)
         .map(|b| {

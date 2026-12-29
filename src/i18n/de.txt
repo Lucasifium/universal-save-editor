@@ -70217,6 +70217,267 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 {0}: bonuses
 = {0}: Boni
 
+Talent stars
+= Talentsterne
+
+Hitpoints
+= Trefferpunkte
+
+Ranged skill
+= Fernkampf
+
+Melee skill
+= Nahkampf
+
+Melee defense
+= Nahkampfverteidigung
+
+Ranged defense
+= Fernkampfverteidigung
+
+Medical supplies
+= Medizinische Vorräte
+
+Qi
+= Qi
+
+Inner force
+= Innere Kraft
+
+Castles
+= Burgen
+
+Attack bonus
+= Angriffsbonus
+
+Growth points
+= Wachstumspunkte
+
+Generals
+= Generäle
+
+A saved game from the game's save folder. Money and the party's levels, experience and health. Close the game first.
+= Ein Spielstand aus dem Speicherordner des Spiels. Geld sowie Stufen, Erfahrung und Gesundheit der Gruppe. Schließe zuerst das Spiel.
+
+save.dat from the Savedata folder. Officers, weapons and horses. Close the game first.
+= save.dat aus dem Ordner Savedata. Offiziere, Waffen und Pferde. Schließe zuerst das Spiel.
+
+save.dat from the Savedata folder. Growth points, officers and weapons. Close the game first.
+= save.dat aus dem Ordner Savedata. Wachstumspunkte, Offiziere und Waffen. Schließe zuerst das Spiel.
+
+dmc2.sav from the game's save folder. The red orbs of every saved game. Close the game first.
+= dmc2.sav aus dem Speicherordner des Spiels. Die roten Orbs jedes Spielstands. Schließe zuerst das Spiel.
+
+A .TR5 save. Your money and savings, and the garrison of every castle. Close the game first.
+= Ein .TR5-Spielstand. Dein Geld und Erspartes sowie die Besatzung jeder Burg. Schließe zuerst das Spiel.
+
+A saved game from the game's save folder. The health, magic, strength and intelligence of every general. Close the game first.
+= Ein Spielstand aus dem Speicherordner des Spiels. Gesundheit, Magie, Stärke und Intelligenz jedes Generals. Schließe zuerst das Spiel.
+
+A saved game from the game's save folder. The heroes' levels, experience and health, and what is in the bag. Close the game first.
+= Ein Spielstand aus dem Speicherordner des Spiels. Stufen, Erfahrung und Gesundheit der Helden und der Inhalt der Tasche. Schließe zuerst das Spiel.
+
+A .sav from Documents\Battle Brothers\savegames. The company's crowns and supplies, and every mercenary. Close the game first.
+= Eine .sav aus Documents\Battle Brothers\savegames. Kronen und Vorräte der Kompanie und jeder Söldner. Schließe zuerst das Spiel.
+
+The file dummy_backend. Money and the experience of every character. Close the game first.
+= Die Datei dummy_backend. Geld und die Erfahrung jeder Figur. Schließe zuerst das Spiel.
+
+Tower stats
+= Turmwerte
+
+Ability 1
+= Fähigkeit 1
+
+Ability 2
+= Fähigkeit 2
+
+Casting rate
+= Zaubertempo
+
+Hero health
+= Heldengesundheit
+
+Hero speed
+= Heldentempo
+
+Hero damage
+= Heldenschaden
+
+Tower health
+= Turmgesundheit
+
+Tower attack rate
+= Turmangriffstempo
+
+Tower damage
+= Turmschaden
+
+Tower range
+= Turmreichweite
+
+Curing poison
+= Entgiften
+
+Hidden weapons
+= Verborgene Waffen
+
+Rare weapons
+= Seltene Waffen
+
+Max inner force
+= Max. innere Kraft
+
+Max qi
+= Max. Qi
+
+Politics
+= Politik
+
+Battle
+= Schlacht
+
+Unused points
+= Freie Punkte
+
+Unused job points
+= Freie Berufspunkte
+
+Spare rounds
+= Reservemunition
+
+Second position
+= Zweite Position
+
+Height (inches)
+= Größe (Zoll)
+
+Weight (pounds)
+= Gewicht (Pfund)
+
+Inside shot
+= Wurf unter dem Korb
+
+Close shot
+= Nahwurf
+
+Medium shot
+= Mitteldistanzwurf
+
+Three-point shot
+= Dreier
+
+Free throw
+= Freiwurf
+
+Layup
+= Korbleger
+
+Dunk
+= Dunk
+
+Standing dunk
+= Dunk aus dem Stand
+
+Shot in traffic
+= Wurf im Gedränge
+
+Shot off the dribble
+= Wurf aus dem Dribbling
+
+Post fadeaway
+= Fadeaway im Post
+
+Post hook
+= Hakenwurf im Post
+
+Ball handling
+= Ballführung
+
+Off-hand dribble
+= Dribbling mit schwacher Hand
+
+Ball security
+= Ballsicherung
+
+Passing
+= Passen
+
+Low post offense
+= Angriff im Low Post
+
+Low post defense
+= Abwehr im Low Post
+
+On-ball defense
+= Abwehr am Ball
+
+Defensive awareness
+= Übersicht in der Abwehr
+
+Offensive awareness
+= Übersicht im Angriff
+
+Defensive rebound
+= Defensivrebound
+
+Offensive rebound
+= Offensivrebound
+
+Consistency
+= Beständigkeit
+
+Emotion
+= Emotion
+
+Hustle
+= Einsatz
+
+Vertical jump
+= Sprungkraft
+
+Signature skill 1
+= Spezialfähigkeit 1
+
+Signature skill 2
+= Spezialfähigkeit 2
+
+Signature skill 3
+= Spezialfähigkeit 3
+
+Signature skill 4
+= Spezialfähigkeit 4
+
+Signature skill 5
+= Spezialfähigkeit 5
+
+This file of the save holds no money, people or items. Open UnfixedData_Game, UnfixedData_TeamOur or UnfixedData_WarehouseTool.
+= Diese Datei des Spielstands enthält weder Geld noch Figuren noch Gegenstände. Öffne UnfixedData_Game, UnfixedData_TeamOur oder UnfixedData_WarehouseTool.
+
+A roster, association or My Player save from the Saves folder. Every player's height, weight and ratings. Close the game first.
+= Ein Kader-, Association- oder My-Player-Spielstand aus dem Ordner Saves. Größe, Gewicht und Werte aller Spieler. Schließe zuerst das Spiel.
+
+A checkpoint file from the folder with your profile name, such as CP01_BoF. The rounds for each weapon you carry. Close the game first.
+= Eine Kontrollpunktdatei aus dem Ordner mit deinem Profilnamen, etwa CP01_BoF. Die Munition jeder Waffe, die du trägst. Schließe zuerst das Spiel.
+
+One file of a save folder. UnfixedData_Game has the money, UnfixedData_TeamOur the characters and UnfixedData_WarehouseTool the items. Close the game first.
+= Eine Datei aus einem Spielstandordner. UnfixedData_Game enthält das Geld, UnfixedData_TeamOur die Figuren und UnfixedData_WarehouseTool die Gegenstände. Schließe zuerst das Spiel.
+
+MakeData.s12 from the EDIT folder. The officers you made. Close the game first.
+= MakeData.s12 aus dem Ordner EDIT. Die Offiziere, die du erstellt hast. Schließe zuerst das Spiel.
+
+savegame<NN>.dsg from the Savegames folder. Gold, experience, unspent points and attributes (no attributes in a save made in dragon form). Close the game first.
+= savegame<NN>.dsg aus dem Ordner Savegames. Gold, Erfahrung, nicht verteilte Punkte und Attribute (in einem in Drachengestalt erstellten Spielstand keine Attribute). Schließe zuerst das Spiel.
+
+R1.grp, R2.grp or R3.grp from the save folder of version 2.20. Silver, the bag and the party. Close the game first.
+= R1.grp, R2.grp oder R3.grp aus dem Ordner save der Version 2.20. Silber, die Tasche und die Gruppe. Schließe zuerst das Spiel.
+
+DunDefHeroes.dun, with the heroes you play offline. Levels, experience and points. Close the game first.
+= DunDefHeroes.dun mit den Helden, die du offline spielst. Stufen, Erfahrung und Punkte. Schließe zuerst das Spiel.
+
+A saved game from the Savegames folder. Your gold and resources, heroes and armies. Close the game first.
+= Ein Spielstand aus dem Ordner Savegames. Dein Gold und deine Ressourcen, Helden und Armeen. Schließe zuerst das Spiel.
+
 Sprint stamina
 = Sprint-Ausdauer
 
@@ -71614,6 +71875,93 @@ profile.sav from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, in the folder named af
 
 save_0.sav, save_1.sav and so on from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, in the folder named after your account: one file for each character. Shows the places, bosses and items that the campaign and the adventure rolled, and the area each is in. A new difficulty counts for the world as it is, without a new roll. Close the game first.
 = save_0.sav, save_1.sav und so weiter aus %LOCALAPPDATA%\Remnant2\Saved\SaveGames, im Ordner mit dem Namen deines Kontos: eine Datei pro Spielfigur. Zeigt die Orte, Bosse und Gegenstände, die Kampagne und Abenteuer ausgewürfelt haben, und das Gebiet, in dem sie liegen. Eine neue Schwierigkeit gilt für die Welt, wie sie ist, ohne neuen Wurf. Schließe zuerst das Spiel.
+
+Game screen: crowns and supplies, and every mercenary's level, experience, attributes and talent stars
+= Spielansicht: Kronen und Vorräte sowie Stufe, Erfahrung, Attribute und Talentsterne jedes Söldners
+
+Game screen: money, experience, life and mana
+= Spielansicht: Geld, Erfahrung, Leben und Mana
+
+Game screen: the rounds loaded and spare for each weapon you carry at a checkpoint
+= Spielansicht: geladene und übrige Munition jeder Waffe, die du an einem Kontrollpunkt trägst
+
+Game screen: the red orbs of every saved game, with play time and date
+= Spielansicht: die roten Kugeln jedes Spielstands, mit Spielzeit und Datum
+
+Game screen: each hero's level, experience, and hero and tower stat points
+= Spielansicht: Stufe, Erfahrung sowie Helden- und Turmpunkte jedes Helden
+
+Game screen: every officer's level, experience and kills, the weapons with their attack bonus and element, and the horses
+= Spielansicht: Stufe, Erfahrung und Kills jedes Offiziers, die Waffen mit Angriffsbonus und Element sowie die Pferde
+
+Game screen: money, items, and the experience, HP, MP and attributes of every hero
+= Spielansicht: Geld, Gegenstände sowie Erfahrung, HP, MP und Attribute jedes Helden
+
+Game screen: money, items, and the level, experience, HP and MP of every hero
+= Spielansicht: Geld, Gegenstände sowie Stufe, Erfahrung, HP und MP jedes Helden
+
+Game screen: silver, the bag, and the party's levels, experience, attributes and martial skills
+= Spielansicht: Silber, die Tasche sowie Stufen, Erfahrung, Attribute und Kampfkünste der Gruppe
+
+Game screen: the HP, MP, strength and intelligence of all 429 generals
+= Spielansicht: HP, MP, Stärke und Intelligenz aller 429 Generäle
+
+Game screen: money and the experience of every character
+= Spielansicht: Geld und die Erfahrung jeder Figur
+
+Game screen: gold and resources, and each of your heroes' experience, skill points, attributes, mana and army
+= Spielansicht: Gold und Ressourcen sowie Erfahrung, Fertigkeitspunkte, Attribute, Mana und Armee jedes deiner Helden
+
+Game screen: every player's height, weight and ratings
+= Spielansicht: Größe, Gewicht und Werte jedes Spielers
+
+Game screen: every player's height, weight, ratings, position, number and signature skills
+= Spielansicht: Größe, Gewicht, Werte, Position, Nummer und Spezialfähigkeiten jedes Spielers
+
+Game screen: the leadership, war, intelligence and politics of the officers you made
+= Spielansicht: Führung, Kampf, Intelligenz und Politik der Offiziere, die du erstellt hast
+
+Game screen: money, items, and the level, experience, HP, qi, MP and attributes of the five heroes
+= Spielansicht: Geld, Gegenstände sowie Stufe, Erfahrung, HP, Qi, MP und Attribute der fünf Helden
+
+Game screen: money, and the level, experience, HP, MP, rage and attributes of the four heroes
+= Spielansicht: Geld sowie Stufe, Erfahrung, HP, MP, Wut und Attribute der vier Helden
+
+Game screen: items, and the level, experience, HP, MP and qi of the five heroes
+= Spielansicht: Gegenstände sowie Stufe, Erfahrung, HP, MP und Qi der fünf Helden
+
+Game screen: your money and savings, and the soldiers, food, money and equipment of 180 castles
+= Spielansicht: dein Geld und Erspartes sowie Soldaten, Nahrung, Geld und Ausrüstung von 180 Burgen
+
+Game screen: growth points, every officer's level, experience and stats, and the attack bonus of every weapon
+= Spielansicht: Wachstumspunkte, Stufe, Erfahrung und Werte jedes Offiziers sowie der Angriffsbonus jeder Waffe
+
+Game screen: money, items and gems, and each character's level, experience, job level and attributes
+= Spielansicht: Geld, Gegenstände und Edelsteine sowie Stufe, Erfahrung, Berufsstufe und Attribute jeder Figur
+
+Game screen: money, and the level, experience, HP, MP and SP of the three characters
+= Spielansicht: Geld sowie Stufe, Erfahrung, HP, MP und SP der drei Figuren
+
+Game screen: money, and the level, HP and MP of every character
+= Spielansicht: Geld sowie Stufe, HP und MP jeder Figur
+
+Game screen: gold, and the level, experience and HP of Adol and everyone who joins him
+= Spielansicht: Gold sowie Stufe, Erfahrung und HP von Adol und allen, die ihn begleiten
+
+savedata.dat, in a folder for each slot
+= savedata.dat, in einem Ordner je Speicherplatz
+
+the checkpoint files, such as CP01_BoF
+= die Kontrollpunktdateien, etwa CP01_BoF
+
+the game's save folder, in the folder with your profile name
+= der Speicherordner des Spiels, im Ordner mit deinem Profilnamen
+
+the numbered saves in the save folder
+= die nummerierten Spielstände im Ordner save
+
+your .sav files
+= deine .sav-Dateien
 
 This commander file has a checksum from the game that the editor can't work out again, so it opens for viewing only.
 = Diese Kommandantendatei enthält eine Prüfsumme des Spiels, die der Editor nicht neu berechnen kann. Sie lässt sich daher nur ansehen.

@@ -70215,6 +70215,267 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 {0}: bonuses
 = {0}: ボーナス
 
+Talent stars
+= 才能の星
+
+Hitpoints
+= ヒットポイント
+
+Ranged skill
+= 遠距離攻撃スキル
+
+Melee skill
+= 近接攻撃スキル
+
+Melee defense
+= 近接防御
+
+Ranged defense
+= 遠距離防御
+
+Medical supplies
+= 医薬品
+
+Qi
+= 気
+
+Inner force
+= 内功
+
+Castles
+= 城
+
+Attack bonus
+= 攻撃力ボーナス
+
+Growth points
+= 成長ポイント
+
+Generals
+= 武将
+
+A saved game from the game's save folder. Money and the party's levels, experience and health. Close the game first.
+= ゲームのセーブフォルダーにあるセーブデータ。所持金と、パーティーのレベル、経験値、体力。先にゲームを終了してください。
+
+save.dat from the Savedata folder. Officers, weapons and horses. Close the game first.
+= Savedata フォルダーの save.dat。武将、武器、馬。先にゲームを終了してください。
+
+save.dat from the Savedata folder. Growth points, officers and weapons. Close the game first.
+= Savedata フォルダーの save.dat。成長ポイント、武将、武器。先にゲームを終了してください。
+
+dmc2.sav from the game's save folder. The red orbs of every saved game. Close the game first.
+= ゲームのセーブフォルダーにある dmc2.sav。各セーブデータのレッドオーブ。先にゲームを終了してください。
+
+A .TR5 save. Your money and savings, and the garrison of every castle. Close the game first.
+= .TR5 のセーブデータ。所持金と貯金、各城の兵力。先にゲームを終了してください。
+
+A saved game from the game's save folder. The health, magic, strength and intelligence of every general. Close the game first.
+= ゲームのセーブフォルダーにあるセーブデータ。各武将の体力、技力、武力、知力。先にゲームを終了してください。
+
+A saved game from the game's save folder. The heroes' levels, experience and health, and what is in the bag. Close the game first.
+= ゲームのセーブフォルダーにあるセーブデータ。仲間のレベル、経験値、体力と、持ち物の数。先にゲームを終了してください。
+
+A .sav from Documents\Battle Brothers\savegames. The company's crowns and supplies, and every mercenary. Close the game first.
+= Documents\Battle Brothers\savegames の .sav。傭兵団のクラウンと物資、傭兵一人ひとり。先にゲームを終了してください。
+
+The file dummy_backend. Money and the experience of every character. Close the game first.
+= dummy_backend ファイル。所持金と各キャラクターの経験値。先にゲームを終了してください。
+
+Tower stats
+= タワーの能力
+
+Ability 1
+= アビリティ1
+
+Ability 2
+= アビリティ2
+
+Casting rate
+= 詠唱速度
+
+Hero health
+= ヒーローの体力
+
+Hero speed
+= ヒーローの速度
+
+Hero damage
+= ヒーローのダメージ
+
+Tower health
+= タワーの体力
+
+Tower attack rate
+= タワーの攻撃速度
+
+Tower damage
+= タワーのダメージ
+
+Tower range
+= タワーの範囲
+
+Curing poison
+= 解毒
+
+Hidden weapons
+= 暗器
+
+Rare weapons
+= 特殊兵器
+
+Max inner force
+= 最大内力
+
+Max qi
+= 最大気
+
+Politics
+= 政治
+
+Battle
+= 戦闘
+
+Unused points
+= 未使用ポイント
+
+Unused job points
+= 未使用の職業ポイント
+
+Spare rounds
+= 予備弾数
+
+Second position
+= 第2ポジション
+
+Height (inches)
+= 身長（インチ）
+
+Weight (pounds)
+= 体重（ポンド）
+
+Inside shot
+= ゴール下シュート
+
+Close shot
+= 近距離シュート
+
+Medium shot
+= ミドルシュート
+
+Three-point shot
+= 3ポイントシュート
+
+Free throw
+= フリースロー
+
+Layup
+= レイアップ
+
+Dunk
+= ダンク
+
+Standing dunk
+= スタンディングダンク
+
+Shot in traffic
+= 混戦でのシュート
+
+Shot off the dribble
+= ドリブルからのシュート
+
+Post fadeaway
+= ポストフェイドアウェイ
+
+Post hook
+= ポストフック
+
+Ball handling
+= ボールハンドリング
+
+Off-hand dribble
+= 逆手ドリブル
+
+Ball security
+= ボール保持
+
+Passing
+= パス
+
+Low post offense
+= ローポストオフェンス
+
+Low post defense
+= ローポストディフェンス
+
+On-ball defense
+= オンボールディフェンス
+
+Defensive awareness
+= ディフェンス意識
+
+Offensive awareness
+= オフェンス意識
+
+Defensive rebound
+= ディフェンスリバウンド
+
+Offensive rebound
+= オフェンスリバウンド
+
+Consistency
+= 安定感
+
+Emotion
+= 感情
+
+Hustle
+= ハッスル
+
+Vertical jump
+= 垂直跳び
+
+Signature skill 1
+= シグネチャースキル1
+
+Signature skill 2
+= シグネチャースキル2
+
+Signature skill 3
+= シグネチャースキル3
+
+Signature skill 4
+= シグネチャースキル4
+
+Signature skill 5
+= シグネチャースキル5
+
+This file of the save holds no money, people or items. Open UnfixedData_Game, UnfixedData_TeamOur or UnfixedData_WarehouseTool.
+= このファイルにはお金、キャラクター、アイテムが入っていません。UnfixedData_Game、UnfixedData_TeamOur、UnfixedData_WarehouseTool のいずれかを開いてください。
+
+A roster, association or My Player save from the Saves folder. Every player's height, weight and ratings. Close the game first.
+= Saves フォルダーのロースター、アソシエーション、または My Player のセーブ。全選手の身長、体重、能力値。先にゲームを終了してください。
+
+A checkpoint file from the folder with your profile name, such as CP01_BoF. The rounds for each weapon you carry. Close the game first.
+= プロフィール名のフォルダーにあるチェックポイントのファイル（CP01_BoF など）。持っている武器ごとの弾数。先にゲームを終了してください。
+
+One file of a save folder. UnfixedData_Game has the money, UnfixedData_TeamOur the characters and UnfixedData_WarehouseTool the items. Close the game first.
+= セーブフォルダー内のファイルの1つ。UnfixedData_Game にお金、UnfixedData_TeamOur にキャラクター、UnfixedData_WarehouseTool にアイテムが入っています。先にゲームを終了してください。
+
+MakeData.s12 from the EDIT folder. The officers you made. Close the game first.
+= EDIT フォルダーの MakeData.s12。作成した武将。先にゲームを終了してください。
+
+savegame<NN>.dsg from the Savegames folder. Gold, experience, unspent points and attributes (no attributes in a save made in dragon form). Close the game first.
+= Savegames フォルダーの savegame<NN>.dsg。ゴールド、経験値、未使用のポイント、能力値（ドラゴン形態で作ったセーブには能力値がありません）。先にゲームを終了してください。
+
+R1.grp, R2.grp or R3.grp from the save folder of version 2.20. Silver, the bag and the party. Close the game first.
+= バージョン 2.20 の save フォルダーにある R1.grp、R2.grp、R3.grp。銀、持ち物、パーティー。先にゲームを終了してください。
+
+DunDefHeroes.dun, with the heroes you play offline. Levels, experience and points. Close the game first.
+= オフラインで使うヒーローが入った DunDefHeroes.dun。レベル、経験値、ポイント。先にゲームを終了してください。
+
+A saved game from the Savegames folder. Your gold and resources, heroes and armies. Close the game first.
+= Savegames フォルダーのセーブデータ。ゴールドと資源、英雄、軍隊。先にゲームを終了してください。
+
 Sprint stamina
 = ダッシュのスタミナ
 
@@ -71612,6 +71873,93 @@ profile.sav from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, in the folder named af
 
 save_0.sav, save_1.sav and so on from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, in the folder named after your account: one file for each character. Shows the places, bosses and items that the campaign and the adventure rolled, and the area each is in. A new difficulty counts for the world as it is, without a new roll. Close the game first.
 = %LOCALAPPDATA%\Remnant2\Saved\SaveGames のアカウント名のフォルダーにある save_0.sav、save_1.sav など。キャラクターごとに 1 ファイルです。キャンペーンとアドベンチャーで抽選された場所、ボス、アイテムと、それぞれのエリアを表示します。難易度を変えると、抽選し直さずに今の世界にそのまま適用されます。先にゲームを閉じてください。
+
+Game screen: crowns and supplies, and every mercenary's level, experience, attributes and talent stars
+= ゲーム画面：クラウンと物資、傭兵全員のレベル、経験値、能力値、才能の星
+
+Game screen: money, experience, life and mana
+= ゲーム画面：お金、経験値、ライフ、マナ
+
+Game screen: the rounds loaded and spare for each weapon you carry at a checkpoint
+= ゲーム画面：チェックポイントで持っている各武器の装填弾と予備弾
+
+Game screen: the red orbs of every saved game, with play time and date
+= ゲーム画面：各セーブのレッドオーブ、プレイ時間と日付
+
+Game screen: each hero's level, experience, and hero and tower stat points
+= ゲーム画面：各ヒーローのレベル、経験値、ヒーローとタワーのポイント
+
+Game screen: every officer's level, experience and kills, the weapons with their attack bonus and element, and the horses
+= ゲーム画面：全武将のレベル、経験値、撃破数、武器の攻撃ボーナスと属性、馬
+
+Game screen: money, items, and the experience, HP, MP and attributes of every hero
+= ゲーム画面：お金、アイテム、全キャラクターの経験値、HP、MP、能力値
+
+Game screen: money, items, and the level, experience, HP and MP of every hero
+= ゲーム画面：お金、アイテム、全キャラクターのレベル、経験値、HP、MP
+
+Game screen: silver, the bag, and the party's levels, experience, attributes and martial skills
+= ゲーム画面：銀、バッグ、パーティのレベル、経験値、能力値、武術
+
+Game screen: the HP, MP, strength and intelligence of all 429 generals
+= ゲーム画面：武将429人全員のHP、MP、武力、知力
+
+Game screen: money and the experience of every character
+= ゲーム画面：お金と全キャラクターの経験値
+
+Game screen: gold and resources, and each of your heroes' experience, skill points, attributes, mana and army
+= ゲーム画面：ゴールドと資源、自分の英雄それぞれの経験値、スキルポイント、能力値、マナ、軍隊
+
+Game screen: every player's height, weight and ratings
+= ゲーム画面：全選手の身長、体重、能力値
+
+Game screen: every player's height, weight, ratings, position, number and signature skills
+= ゲーム画面：全選手の身長、体重、能力値、ポジション、背番号、シグネチャースキル
+
+Game screen: the leadership, war, intelligence and politics of the officers you made
+= ゲーム画面：作成した武将の統率、武力、知力、政治
+
+Game screen: money, items, and the level, experience, HP, qi, MP and attributes of the five heroes
+= ゲーム画面：お金、アイテム、5人の主人公のレベル、経験値、HP、気、MP、能力値
+
+Game screen: money, and the level, experience, HP, MP, rage and attributes of the four heroes
+= ゲーム画面：お金、4人の主人公のレベル、経験値、HP、MP、怒り、能力値
+
+Game screen: items, and the level, experience, HP, MP and qi of the five heroes
+= ゲーム画面：アイテム、5人の主人公のレベル、経験値、HP、MP、気
+
+Game screen: your money and savings, and the soldiers, food, money and equipment of 180 castles
+= ゲーム画面：所持金と貯金、180の城の兵士、兵糧、資金、装備
+
+Game screen: growth points, every officer's level, experience and stats, and the attack bonus of every weapon
+= ゲーム画面：成長ポイント、全武将のレベル、経験値、能力値、全武器の攻撃ボーナス
+
+Game screen: money, items and gems, and each character's level, experience, job level and attributes
+= ゲーム画面：お金、アイテム、宝石、各キャラクターのレベル、経験値、職業レベル、能力値
+
+Game screen: money, and the level, experience, HP, MP and SP of the three characters
+= ゲーム画面：お金、3人のキャラクターのレベル、経験値、HP、MP、SP
+
+Game screen: money, and the level, HP and MP of every character
+= ゲーム画面：お金、全キャラクターのレベル、HP、MP
+
+Game screen: gold, and the level, experience and HP of Adol and everyone who joins him
+= ゲーム画面：ゴールド、アドルと仲間全員のレベル、経験値、HP
+
+savedata.dat, in a folder for each slot
+= savedata.dat（スロットごとのフォルダー内）
+
+the checkpoint files, such as CP01_BoF
+= チェックポイントのファイル（CP01_BoF など）
+
+the game's save folder, in the folder with your profile name
+= ゲームのセーブフォルダー内の、プロフィール名のフォルダー
+
+the numbered saves in the save folder
+= save フォルダー内の番号付きセーブ
+
+your .sav files
+= 自分の .sav ファイル
 
 This commander file has a checksum from the game that the editor can't work out again, so it opens for viewing only.
 = この指揮官ファイルにはエディターで計算し直せないゲームのチェックサムが入っているため、表示のみできます。
