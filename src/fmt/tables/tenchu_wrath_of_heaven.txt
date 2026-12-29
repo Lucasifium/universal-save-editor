@@ -1,0 +1,107 @@
+!kind|Tenchu Wrath of Heaven save
+!size|380
+!is|0|0a000000
+!is|8|0001020304050607ffffffffffffffff
+!xor|u16|u16|0|380|37e|a032
+@items|1=Kumihimo|2=Tetsubishi|3=Healing Potion|4=Poison Antidote|5=Shuriken|6=Throwing Needle|7=Blow Gun|8=Caltrops|9=Grenade|10=Mine|11=Smoke Bomb|12=Poison Rice|13=Colored Rice|14=Strength Potion|15=Fire Spell|17=Invisibility Spell|18=Exploding Arrow|20=Chameleon Spell|21=Ninja Armor|22=Ninja Rebirth|23=Super Shuriken|24=Cog Bone|25=Magazine|26=Bamboo Gun|27=Super Needle|29=Disguise|30=Sticky Bomb|41=Tiger Trap|42=Fireworks|43=Binding Spell|44=Decoy Whistle|45=Stone of Power
+@done|0=Not completed|5=Completed
+@yes|0=No|1=Yes
+&Rikimaru's items|42|2|33|items|0|u8|1|u8|1..99
+&Ayame's items|84|2|33|items|0|u8|1|u8|1..99
+&Tesshu's items|c8|2|32|items|0|u8|1|u8|1..99
+Rikimaru's abilities>Shoulder Thrust|118|u8|@yes
+Rikimaru's abilities>Ninjutsu Block|128|u8|@yes
+Rikimaru's abilities>Ninja Vision|138|u8|@yes
+Rikimaru's abilities>Grappling Hook Combo|148|u8|@yes
+Rikimaru's abilities>Cling to Ceiling|158|u8|@yes
+Rikimaru's abilities>Feign Death|168|u8|@yes
+Rikimaru's abilities>Wall Kick|178|u8|@yes
+Rikimaru's abilities>Ninja Mind Control|188|u8|@yes
+Rikimaru's abilities>Wrath of Heaven|198|u8|@yes
+Ayame's abilities>Somersault Kick|1c8|u8|@yes
+Ayame's abilities>Ninjutsu Block|1d8|u8|@yes
+Ayame's abilities>Ninja Vision|1e8|u8|@yes
+Ayame's abilities>Grappling Hook Combo|1f8|u8|@yes
+Ayame's abilities>Cling to Ceiling|208|u8|@yes
+Ayame's abilities>Feign Death|218|u8|@yes
+Ayame's abilities>Wall Kick|228|u8|@yes
+Ayame's abilities>Ninja Mind Control|238|u8|@yes
+Ayame's abilities>Wrath of Heaven|248|u8|@yes
+Rikimaru's missions>Mission 1, layout 1|10d|u8|@done
+Rikimaru's missions>Mission 1, layout 2|10e|u8|@done
+Rikimaru's missions>Mission 1, layout 3|10f|u8|@done
+Rikimaru's missions>Mission 2, layout 1|11d|u8|@done
+Rikimaru's missions>Mission 2, layout 2|11e|u8|@done
+Rikimaru's missions>Mission 2, layout 3|11f|u8|@done
+Rikimaru's missions>Mission 3, layout 1|12d|u8|@done
+Rikimaru's missions>Mission 3, layout 2|12e|u8|@done
+Rikimaru's missions>Mission 3, layout 3|12f|u8|@done
+Rikimaru's missions>Mission 4, layout 1|13d|u8|@done
+Rikimaru's missions>Mission 4, layout 2|13e|u8|@done
+Rikimaru's missions>Mission 4, layout 3|13f|u8|@done
+Rikimaru's missions>Mission 5, layout 1|14d|u8|@done
+Rikimaru's missions>Mission 5, layout 2|14e|u8|@done
+Rikimaru's missions>Mission 5, layout 3|14f|u8|@done
+Rikimaru's missions>Mission 6, layout 1|15d|u8|@done
+Rikimaru's missions>Mission 6, layout 2|15e|u8|@done
+Rikimaru's missions>Mission 6, layout 3|15f|u8|@done
+Rikimaru's missions>Mission 7, layout 1|16d|u8|@done
+Rikimaru's missions>Mission 7, layout 2|16e|u8|@done
+Rikimaru's missions>Mission 7, layout 3|16f|u8|@done
+Rikimaru's missions>Mission 8, layout 1|17d|u8|@done
+Rikimaru's missions>Mission 8, layout 2|17e|u8|@done
+Rikimaru's missions>Mission 8, layout 3|17f|u8|@done
+Rikimaru's missions>Mission 9, layout 1|18d|u8|@done
+Rikimaru's missions>Mission 9, layout 2|18e|u8|@done
+Rikimaru's missions>Mission 9, layout 3|18f|u8|@done
+Rikimaru's missions>Mission 10, layout 1|19d|u8|@done
+Rikimaru's missions>Mission 10, layout 2|19e|u8|@done
+Rikimaru's missions>Mission 10, layout 3|19f|u8|@done
+Ayame's missions>Mission 1, layout 1|1bd|u8|@done
+Ayame's missions>Mission 1, layout 2|1be|u8|@done
+Ayame's missions>Mission 1, layout 3|1bf|u8|@done
+Ayame's missions>Mission 2, layout 1|1cd|u8|@done
+Ayame's missions>Mission 2, layout 2|1ce|u8|@done
+Ayame's missions>Mission 2, layout 3|1cf|u8|@done
+Ayame's missions>Mission 3, layout 1|1dd|u8|@done
+Ayame's missions>Mission 3, layout 2|1de|u8|@done
+Ayame's missions>Mission 3, layout 3|1df|u8|@done
+Ayame's missions>Mission 4, layout 1|1ed|u8|@done
+Ayame's missions>Mission 4, layout 2|1ee|u8|@done
+Ayame's missions>Mission 4, layout 3|1ef|u8|@done
+Ayame's missions>Mission 5, layout 1|1fd|u8|@done
+Ayame's missions>Mission 5, layout 2|1fe|u8|@done
+Ayame's missions>Mission 5, layout 3|1ff|u8|@done
+Ayame's missions>Mission 6, layout 1|20d|u8|@done
+Ayame's missions>Mission 6, layout 2|20e|u8|@done
+Ayame's missions>Mission 6, layout 3|20f|u8|@done
+Ayame's missions>Mission 7, layout 1|21d|u8|@done
+Ayame's missions>Mission 7, layout 2|21e|u8|@done
+Ayame's missions>Mission 7, layout 3|21f|u8|@done
+Ayame's missions>Mission 8, layout 1|22d|u8|@done
+Ayame's missions>Mission 8, layout 2|22e|u8|@done
+Ayame's missions>Mission 8, layout 3|22f|u8|@done
+Ayame's missions>Mission 9, layout 1|23d|u8|@done
+Ayame's missions>Mission 9, layout 2|23e|u8|@done
+Ayame's missions>Mission 9, layout 3|23f|u8|@done
+Ayame's missions>Mission 10, layout 1|24d|u8|@done
+Ayame's missions>Mission 10, layout 2|24e|u8|@done
+Ayame's missions>Mission 10, layout 3|24f|u8|@done
+Tesshu's missions>Mission 1, layout 1|26d|u8|@done
+Tesshu's missions>Mission 1, layout 2|26e|u8|@done
+Tesshu's missions>Mission 1, layout 3|26f|u8|@done
+Tesshu's missions>Mission 2, layout 1|27d|u8|@done
+Tesshu's missions>Mission 2, layout 2|27e|u8|@done
+Tesshu's missions>Mission 2, layout 3|27f|u8|@done
+Tesshu's missions>Mission 3, layout 1|28d|u8|@done
+Tesshu's missions>Mission 3, layout 2|28e|u8|@done
+Tesshu's missions>Mission 3, layout 3|28f|u8|@done
+Tesshu's missions>Mission 4, layout 1|29d|u8|@done
+Tesshu's missions>Mission 4, layout 2|29e|u8|@done
+Tesshu's missions>Mission 4, layout 3|29f|u8|@done
+Tesshu's missions>Mission 5, layout 1|2ad|u8|@done
+Tesshu's missions>Mission 5, layout 2|2ae|u8|@done
+Tesshu's missions>Mission 5, layout 3|2af|u8|@done
+Tesshu's missions>Mission 6, layout 1|2bd|u8|@done
+Tesshu's missions>Mission 6, layout 2|2be|u8|@done
+Tesshu's missions>Mission 6, layout 3|2bf|u8|@done

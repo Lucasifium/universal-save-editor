@@ -1,0 +1,26 @@
+name = "Pikmin (GameCube saves)"
+tab = "Pikmin"
+accent = [90, 150, 70]
+kind = "Pikmin save"
+markers = []
+subtitle = "A .gci file of a GameCube memory card, from an emulator or a memory card manager. The day and the Pikmin in the Onions of every slot in use. Close the emulator first."
+
+[[tables]]
+title = "Status"
+path = "/Status"
+name = []
+cols = [
+    ["Slot 1", "/Slot 1"],
+    ["Slot 2", "/Slot 2"],
+    ["Slot 3", "/Slot 3"],
+]
+
+[[tables]]
+title = "Pikmin"
+path = "/Pikmin"
+name = []
+cols = [
+    ["Slot 1", "/Slot 1"],
+    ["Slot 2", "/Slot 2"],
+    ["Slot 3", "/Slot 3"],
+]

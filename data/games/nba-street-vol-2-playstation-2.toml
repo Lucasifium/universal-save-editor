@@ -1,0 +1,15 @@
+name = "NBA Street Vol. 2 (PlayStation 2)"
+tab = "Street"
+accent = [190, 90, 40]
+kind = "NBA Street Vol. 2 save"
+markers = ["/General/Reward points"]
+subtitle = "The memory card file of an emulator, or one save taken from it."
+tiles = [
+    ["Reward points", "/General/Reward points"],
+]
+
+[[sections]]
+title = "General"
+rows = [
+    ["Reward points", "/General/Reward points"],
+]

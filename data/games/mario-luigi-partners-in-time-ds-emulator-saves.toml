@@ -1,0 +1,92 @@
+name = "Mario & Luigi: Partners in Time (DS, emulator saves)"
+tab = "Status"
+accent = [200, 70, 90]
+kind = "Mario & Luigi: Partners in Time save"
+markers = ["/Info/Slots in use"]
+subtitle = "A Nintendo DS save from an emulator or a cartridge."
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Coins", "/Slot 1/General/Coins"],
+]
+
+[[sections]]
+title = "Slot 1: Bros. Items"
+rows = [
+    ["Green Shell", "/Slot 1/Bros. Items/Green Shell"],
+    ["Red Shell", "/Slot 1/Bros. Items/Red Shell"],
+    ["Bro. Flower", "/Slot 1/Bros. Items/Bro. Flower"],
+    ["Ice Flower", "/Slot 1/Bros. Items/Ice Flower"],
+    ["Cannonballer", "/Slot 1/Bros. Items/Cannonballer"],
+    ["Trampoline", "/Slot 1/Bros. Items/Trampoline"],
+    ["Copy Flower", "/Slot 1/Bros. Items/Copy Flower"],
+    ["Mix Flower", "/Slot 1/Bros. Items/Mix Flower"],
+]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Coins", "/Slot 2/General/Coins"],
+]
+
+[[sections]]
+title = "Slot 2: Bros. Items"
+rows = [
+    ["Green Shell", "/Slot 2/Bros. Items/Green Shell"],
+    ["Red Shell", "/Slot 2/Bros. Items/Red Shell"],
+    ["Bro. Flower", "/Slot 2/Bros. Items/Bro. Flower"],
+    ["Ice Flower", "/Slot 2/Bros. Items/Ice Flower"],
+    ["Cannonballer", "/Slot 2/Bros. Items/Cannonballer"],
+    ["Trampoline", "/Slot 2/Bros. Items/Trampoline"],
+    ["Copy Flower", "/Slot 2/Bros. Items/Copy Flower"],
+    ["Mix Flower", "/Slot 2/Bros. Items/Mix Flower"],
+]
+
+[[tables]]
+title = "Slot 1: characters"
+path = "/Slot 1/Characters"
+name = []
+cols = [["Level", "/Level"], ["Experience", "/Experience"], ["HP", "/HP"], ["Max HP", "/Max HP"], ["POW", "/POW"], ["DEF", "/DEF"], ["SPEED", "/SPEED"], ["STACHE", "/STACHE"]]
+
+[[tables]]
+title = "Slot 1: items"
+path = "/Slot 1/Items"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 1: Clothing"
+path = "/Slot 1/Clothing"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 1: Badges"
+path = "/Slot 1/Badges"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 2: characters"
+path = "/Slot 2/Characters"
+name = []
+cols = [["Level", "/Level"], ["Experience", "/Experience"], ["HP", "/HP"], ["Max HP", "/Max HP"], ["POW", "/POW"], ["DEF", "/DEF"], ["SPEED", "/SPEED"], ["STACHE", "/STACHE"]]
+
+[[tables]]
+title = "Slot 2: items"
+path = "/Slot 2/Items"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 2: Clothing"
+path = "/Slot 2/Clothing"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 2: Badges"
+path = "/Slot 2/Badges"
+name = []
+cols = [["Quantity", ""]]

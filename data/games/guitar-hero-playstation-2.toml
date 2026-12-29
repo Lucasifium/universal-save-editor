@@ -1,0 +1,33 @@
+name = "Guitar Hero (PlayStation 2)"
+tab = "Career"
+accent = [200, 60, 50]
+kind = "Guitar Hero save"
+markers = ["/Cash/Expert", "/Best scores"]
+subtitle = "The memory card file of an emulator, or one save taken from it."
+
+[[sections]]
+title = "General"
+rows = [
+    ["Band", "/General/Band"],
+]
+
+[[sections]]
+title = "Cash"
+rows = [
+    ["Easy", "/Cash/Easy"],
+    ["Medium", "/Cash/Medium"],
+    ["Hard", "/Cash/Hard"],
+    ["Expert", "/Cash/Expert"],
+]
+
+[[tables]]
+title = "Best scores"
+path = "/Best scores"
+name = []
+cols = [["Easy", "/Easy"], ["Medium", "/Medium"], ["Hard", "/Hard"], ["Expert", "/Expert"]]
+
+[[tables]]
+title = "Stars"
+path = "/Stars"
+name = []
+cols = [["Easy", "/Easy"], ["Medium", "/Medium"], ["Hard", "/Hard"], ["Expert", "/Expert"]]

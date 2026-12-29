@@ -1,0 +1,38 @@
+!kind|Kurukuru Kururin save
+!size|10000
+!size|8000
+!slots|1f4|4|20c
+!not|2|u8
+!le|d|u8|3
+!le|18|u8|14
+!le|19|u8|6
+!whole
+!text|0|KURURIN 1.01
+!is|10|00
+!sum|u16|u8|18|226c|12
+!sum|u16|u8|226c|44c0|14
+@rank|0=None|1=Teacher|2=Professor|3=Master
+@difficulty|0=Normal|1=Easy
+@no|0=No|1=Yes
+@part|0=Straight|1=Wavy|2=Bicolor|3=Striped|4=Thorns|5=Hearts|6=Flowers 1|7=Chains|8=Balls|9=Stars 1|10=Stars 2|11=Snake|12=Swords|13=Arrow|14=Flowers 2
+@paint|0=Light blue and yellow|1=Yellow and purple|2=Red and light blue|3=Blue and yellow|4=Green and blue|5=Blinking red|6=Blinking rainbow
+General>Rank|d|u8|@rank
+General>Adventure difficulty|10|u8:4:1|@difficulty
+General>The Last Land unlocked|10|u8:1:1|@no
+General>Challenge level 11 unlocked|10|u8:2:1|@no
+General>Helirin shape|18|u8|@part
+General>Helirin paint|19|u8|@paint
+!part|5
+!slots|1f4|1|18
+!not|2|u8
+@rank|0=None|1=Teacher|2=Professor|3=Master
+@difficulty|0=Normal|1=Easy
+@no|0=No|1=Yes
+@part|0=Straight|1=Wavy|2=Bicolor|3=Striped|4=Thorns|5=Hearts|6=Flowers 1|7=Chains|8=Balls|9=Stars 1|10=Stars 2|11=Snake|12=Swords|13=Arrow|14=Flowers 2
+@paint|0=Light blue and yellow|1=Yellow and purple|2=Red and light blue|3=Blue and yellow|4=Green and blue|5=Blinking red|6=Blinking rainbow
+General>Rank|d|u8|@rank
+General>Adventure difficulty|10|u8:4:1|@difficulty
+General>The Last Land unlocked|10|u8:1:1|@no
+General>Challenge level 11 unlocked|10|u8:2:1|@no
+General>Helirin shape|18|u8|@part
+General>Helirin paint|19|u8|@paint

@@ -1,0 +1,9 @@
+!kind|Kingdom Hearts 358/2 Days save
+!size|40000
+!size|10000
+!text|0|KH358DAYKH358DAY
+!sha1|38|1ce4|24
+General>Munny|40|u32|0..999999
+General>Heart points|44|u32|0..999999
+General>Crown symbols|19a0|u16|0..999
+General>Nobody symbols|19a2|u16|0..999

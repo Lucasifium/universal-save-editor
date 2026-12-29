@@ -1,0 +1,88 @@
+!kind|Vexx save
+!size|800
+!is|0|00080000
+!is|10|50924400
+!sum|u32|u16|8|800|4|4152af9d
+@yes|0=No|1=Yes
+General>Hearts|20|u32|0..81|4c
+Hearts>Timberdale, heart 1|4a0|u32|@yes
+Hearts>Timberdale, heart 2|4a4|u32|@yes
+Hearts>Timberdale, heart 3|4a8|u32|@yes
+Hearts>Timberdale, heart 4|4ac|u32|@yes
+Hearts>Timberdale, heart 5|4b0|u32|@yes
+Hearts>Timberdale, heart 6|4b4|u32|@yes
+Hearts>Timberdale, heart 7|4b8|u32|@yes
+Hearts>Timberdale, heart 8|4bc|u32|@yes
+Hearts>Timberdale, heart 9|4c0|u32|@yes
+Hearts>Timberdale, heart 10|4c4|u32|@yes
+Hearts>Dragonreach, heart 1|4c8|u32|@yes
+Hearts>Dragonreach, heart 2|4cc|u32|@yes
+Hearts>Dragonreach, heart 3|4d0|u32|@yes
+Hearts>Dragonreach, heart 4|4d4|u32|@yes
+Hearts>Dragonreach, heart 5|4d8|u32|@yes
+Hearts>Dragonreach, heart 6|4dc|u32|@yes
+Hearts>Dragonreach, heart 7|4e0|u32|@yes
+Hearts>Dragonreach, heart 8|4e4|u32|@yes
+Hearts>Dragonreach, heart 9|4e8|u32|@yes
+Hearts>The Neverglades, heart 1|4ec|u32|@yes
+Hearts>The Neverglades, heart 2|4f0|u32|@yes
+Hearts>The Neverglades, heart 3|4f4|u32|@yes
+Hearts>The Neverglades, heart 4|4f8|u32|@yes
+Hearts>The Neverglades, heart 5|4fc|u32|@yes
+Hearts>The Neverglades, heart 6|500|u32|@yes
+Hearts>The Neverglades, heart 7|504|u32|@yes
+Hearts>The Neverglades, heart 8|508|u32|@yes
+Hearts>The Neverglades, heart 9|50c|u32|@yes
+Hearts>Tempest Peak Manor, heart 1|510|u32|@yes
+Hearts>Tempest Peak Manor, heart 2|514|u32|@yes
+Hearts>Tempest Peak Manor, heart 3|518|u32|@yes
+Hearts>Tempest Peak Manor, heart 4|51c|u32|@yes
+Hearts>Tempest Peak Manor, heart 5|520|u32|@yes
+Hearts>Tempest Peak Manor, heart 6|524|u32|@yes
+Hearts>Tempest Peak Manor, heart 7|528|u32|@yes
+Hearts>Tempest Peak Manor, heart 8|52c|u32|@yes
+Hearts>Tempest Peak Manor, heart 9|530|u32|@yes
+Hearts>The Below, heart 1|534|u32|@yes
+Hearts>The Below, heart 2|538|u32|@yes
+Hearts>The Below, heart 3|53c|u32|@yes
+Hearts>The Below, heart 4|540|u32|@yes
+Hearts>The Below, heart 5|544|u32|@yes
+Hearts>The Below, heart 6|548|u32|@yes
+Hearts>The Below, heart 7|54c|u32|@yes
+Hearts>The Below, heart 8|550|u32|@yes
+Hearts>The Below, heart 9|554|u32|@yes
+Hearts>The Below, heart 10|558|u32|@yes
+Hearts>Daggercrag, heart 1|55c|u32|@yes
+Hearts>Daggercrag, heart 2|560|u32|@yes
+Hearts>Daggercrag, heart 3|564|u32|@yes
+Hearts>Daggercrag, heart 4|568|u32|@yes
+Hearts>Daggercrag, heart 5|56c|u32|@yes
+Hearts>Daggercrag, heart 6|570|u32|@yes
+Hearts>Daggercrag, heart 7|574|u32|@yes
+Hearts>Daggercrag, heart 8|578|u32|@yes
+Hearts>Daggercrag, heart 9|57c|u32|@yes
+Hearts>Summit of the Sages, heart 1|580|u32|@yes
+Hearts>Summit of the Sages, heart 2|584|u32|@yes
+Hearts>Summit of the Sages, heart 3|588|u32|@yes
+Hearts>Summit of the Sages, heart 4|58c|u32|@yes
+Hearts>Summit of the Sages, heart 5|590|u32|@yes
+Hearts>Summit of the Sages, heart 6|594|u32|@yes
+Hearts>Summit of the Sages, heart 7|598|u32|@yes
+Hearts>Summit of the Sages, heart 8|59c|u32|@yes
+Hearts>Frostblight Mill, heart 1|5a0|u32|@yes
+Hearts>Frostblight Mill, heart 2|5a4|u32|@yes
+Hearts>Frostblight Mill, heart 3|5a8|u32|@yes
+Hearts>Frostblight Mill, heart 4|5ac|u32|@yes
+Hearts>Frostblight Mill, heart 5|5b0|u32|@yes
+Hearts>Frostblight Mill, heart 6|5b4|u32|@yes
+Hearts>Frostblight Mill, heart 7|5b8|u32|@yes
+Hearts>Frostblight Mill, heart 8|5bc|u32|@yes
+Hearts>Frostblight Mill, heart 9|5c0|u32|@yes
+Hearts>Citadel of Shadows, heart 1|5c4|u32|@yes
+Hearts>Citadel of Shadows, heart 2|5c8|u32|@yes
+Hearts>Citadel of Shadows, heart 3|5cc|u32|@yes
+Hearts>Citadel of Shadows, heart 4|5d0|u32|@yes
+Hearts>Citadel of Shadows, heart 5|5d4|u32|@yes
+Hearts>Citadel of Shadows, heart 6|5d8|u32|@yes
+Hearts>Citadel of Shadows, heart 7|5dc|u32|@yes
+Hearts>Citadel of Shadows, heart 8|5e0|u32|@yes

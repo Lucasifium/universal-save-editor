@@ -30312,7 +30312,7 @@ Complimentary ID obtained
 = 已获得优惠会员证
 
 Controls
-= Controls
+= 操作方式
 
 Crab
 = Crab
@@ -78259,6 +78259,732 @@ Gold rings
 13
 = 13
 
+Game screen: credits and sorties
+= 游戏界面：资金和出击次数
+
+System info
+= 系统信息
+
+Sorties
+= 出击次数
+
+Successful sorties
+= 成功出击次数
+
+Game screen: credits, arena rank, and sorties and arena victories
+= 游戏界面：资金、竞技场排名、出击次数和竞技场胜场
+
+Overweight cores allowed
+= 允许超重机体
+
+Arena rank
+= 竞技场排名
+
+Arena challenges
+= 竞技场挑战次数
+
+Arena victories
+= 竞技场胜场
+
+Game screen: zenny, party experience, the D-Counter, and the level and stats of every character
+= 游戏界面：金币、队伍经验、D计数器以及每名角色的等级和属性
+
+D-Counter (hundredths of a percent)
+= D计数器（单位为0.01%）
+
+Game screen: the level of Lau Wong's swords, health, spells and defense
+= 游戏界面：刘王的剑、生命、法术和防御等级
+
+Lau Wong
+= 刘王
+
+Ryuugatou level
+= 龙牙刀等级
+
+Tenreiken level
+= 天灵剑等级
+
+Defense level
+= 防御等级
+
+Game screen: the speed, jumping, strength and stamina of every rider
+= 游戏界面：每名滑手的速度、跳跃、力量和耐力
+
+Quick race
+= 快速比赛
+
+Game screen: the lives of each slot
+= 游戏界面：每个存档位的命数
+
+Game screen: the notebooks, old books, photos and maps found
+= 游戏界面：已找到的笔记、古书、照片和地图
+
+Notebooks
+= 笔记
+
+Old books
+= 古书
+
+Game screen: the Phantomile stones and dolls of every vision
+= 游戏界面：每个幻境的梦之碎片和人偶
+
+Slot 1: Phantomile stones
+= 存档位 1: 梦之碎片
+
+Slot 1: Momett dolls
+= 存档位 1: 莫梅特人偶
+
+Slot 2: Phantomile stones
+= 存档位 2: 梦之碎片
+
+Slot 2: Momett dolls
+= 存档位 2: 莫梅特人偶
+
+Slot 3: Phantomile stones
+= 存档位 3: 梦之碎片
+
+Slot 3: Momett dolls
+= 存档位 3: 莫梅特人偶
+
+Slot 4: Phantomile stones
+= 存档位 4: 梦之碎片
+
+Slot 4: Momett dolls
+= 存档位 4: 莫梅特人偶
+
+Slot 5: Phantomile stones
+= 存档位 5: 梦之碎片
+
+Slot 5: Momett dolls
+= 存档位 5: 莫梅特人偶
+
+Slot 6: Phantomile stones
+= 存档位 6: 梦之碎片
+
+Slot 6: Momett dolls
+= 存档位 6: 莫梅特人偶
+
+Slot 7: Phantomile stones
+= 存档位 7: 梦之碎片
+
+Slot 7: Momett dolls
+= 存档位 7: 莫梅特人偶
+
+Slot 8: Phantomile stones
+= 存档位 8: 梦之碎片
+
+Slot 8: Momett dolls
+= 存档位 8: 莫梅特人偶
+
+Slot 9: Phantomile stones
+= 存档位 9: 梦之碎片
+
+Slot 9: Momett dolls
+= 存档位 9: 莫梅特人偶
+
+Slot 10: Phantomile stones
+= 存档位 10: 梦之碎片
+
+Slot 10: Momett dolls
+= 存档位 10: 莫梅特人偶
+
+Slot 11: Phantomile stones
+= 存档位 11: 梦之碎片
+
+Slot 11: Momett dolls
+= 存档位 11: 莫梅特人偶
+
+Slot 12: Phantomile stones
+= 存档位 12: 梦之碎片
+
+Slot 12: Momett dolls
+= 存档位 12: 莫梅特人偶
+
+Slot 13: Phantomile stones
+= 存档位 13: 梦之碎片
+
+Slot 13: Momett dolls
+= 存档位 13: 莫梅特人偶
+
+Slot 14: Phantomile stones
+= 存档位 14: 梦之碎片
+
+Slot 14: Momett dolls
+= 存档位 14: 莫梅特人偶
+
+Slot 15: Phantomile stones
+= 存档位 15: 梦之碎片
+
+Slot 15: Momett dolls
+= 存档位 15: 莫梅特人偶
+
+Slot 16: Phantomile stones
+= 存档位 16: 梦之碎片
+
+Slot 16: Momett dolls
+= 存档位 16: 莫梅特人偶
+
+Game screen: gold, items, and the level and experience of every character
+= 游戏界面：金币、物品以及每名角色的等级和经验
+
+Game screen: metals, retry chips, and the chips of X, Zero and Axl
+= 游戏界面：金属、重试芯片以及X、ZERO和AXL的芯片
+
+Metals earned in total
+= 累计获得的金属
+
+Retry chips
+= 重试芯片
+
+Slot 1: Axl's chips
+= 存档位 1: AXL的芯片
+
+Slot 1: X's chips
+= 存档位 1: X的芯片
+
+Slot 1: Zero's chips
+= 存档位 1: ZERO的芯片
+
+Slot 2: Axl's chips
+= 存档位 2: AXL的芯片
+
+Slot 2: X's chips
+= 存档位 2: X的芯片
+
+Slot 2: Zero's chips
+= 存档位 2: ZERO的芯片
+
+Slot 3: Axl's chips
+= 存档位 3: AXL的芯片
+
+Slot 3: X's chips
+= 存档位 3: X的芯片
+
+Slot 3: Zero's chips
+= 存档位 3: ZERO的芯片
+
+Slot 4: Axl's chips
+= 存档位 4: AXL的芯片
+
+Slot 4: X's chips
+= 存档位 4: X的芯片
+
+Slot 4: Zero's chips
+= 存档位 4: ZERO的芯片
+
+Slot 5: Axl's chips
+= 存档位 5: AXL的芯片
+
+Slot 5: X's chips
+= 存档位 5: X的芯片
+
+Slot 5: Zero's chips
+= 存档位 5: ZERO的芯片
+
+Game screen: reward points
+= 游戏界面：奖励点数
+
+Reward points
+= 奖励点数
+
+Game screen: enhancement points and items
+= 游戏界面：强化点数和物品
+
+Enhancement points
+= 强化点数
+
+Souls collected in total
+= 累计收集的魂
+
+Slot 5: items
+= 存档位 5: 物品
+
+Slot 6: items
+= 存档位 6: 物品
+
+Slot 7: items
+= 存档位 7: 物品
+
+Slot 8: items
+= 存档位 8: 物品
+
+Game screen: the six skills of a created fighter
+= 游戏界面：自创选手的六项技能
+
+Stand punch
+= 站立拳击
+
+Stand kick
+= 站立踢击
+
+Mount pounding
+= 骑乘砸拳
+
+Takedown
+= 摔倒
+
+Submission
+= 降服技
+
+Game screen: the herbs, loaded rounds and ammunition of Bruce and Fong Ling
+= 游戏界面：布鲁斯和冯灵的草药、已装弹数和弹药
+
+Slot 1: Bruce McGivern
+= 存档位 1: 布鲁斯·麦基文
+
+Slot 1: Fong Ling
+= 存档位 1: 冯灵
+
+Slot 2: Bruce McGivern
+= 存档位 2: 布鲁斯·麦基文
+
+Slot 2: Fong Ling
+= 存档位 2: 冯灵
+
+Slot 3: Bruce McGivern
+= 存档位 3: 布鲁斯·麦基文
+
+Slot 3: Fong Ling
+= 存档位 3: 冯灵
+
+Slot 4: Bruce McGivern
+= 存档位 4: 布鲁斯·麦基文
+
+Slot 4: Fong Ling
+= 存档位 4: 冯灵
+
+Slot 5: Bruce McGivern
+= 存档位 5: 布鲁斯·麦基文
+
+Slot 5: Fong Ling
+= 存档位 5: 冯灵
+
+Slot 6: Bruce McGivern
+= 存档位 6: 布鲁斯·麦基文
+
+Slot 6: Fong Ling
+= 存档位 6: 冯灵
+
+Slot 7: Bruce McGivern
+= 存档位 7: 布鲁斯·麦基文
+
+Slot 7: Fong Ling
+= 存档位 7: 冯灵
+
+Game screen: cash, items and the souls Yuri can fuse with
+= 游戏界面：金钱、物品以及乌鲁可以融合的灵魂
+
+Game screen: gems, health, lock picks, light and dark gems, dragon eggs and ammo
+= 游戏界面：宝石、生命、开锁器、光明与黑暗宝石、龙蛋和弹药
+
+Gems collected in total
+= 累计收集的宝石
+
+Lock picks
+= 开锁器
+
+Light gems
+= 光明宝石
+
+Dark gems
+= 黑暗宝石
+
+Ice missiles
+= 冰霜导弹
+
+Aqua bombs
+= 水弹
+
+Ball lightning
+= 球状闪电
+
+Game screen: the items, abilities and missions of Rikimaru, Ayame and Tesshu
+= 游戏界面：力丸、彩女和铁舟的物品、能力和任务
+
+Rikimaru's items
+= 力丸的物品
+
+Ayame's items
+= 彩女的物品
+
+Tesshu's items
+= 铁舟的物品
+
+Rikimaru's abilities
+= 力丸的能力
+
+Ayame's abilities
+= 彩女的能力
+
+Rikimaru's missions
+= 力丸的任务
+
+Ayame's missions
+= 彩女的任务
+
+Tesshu's missions
+= 铁舟的任务
+
+Game screen: money and days
+= 游戏界面：金钱和天数
+
+Game screen: the hearts found in every world
+= 游戏界面：每个世界中找到的心
+
+Game screen: money, items, and the experience of every character
+= 游戏界面：金钱、物品以及每名角色的经验
+
+Game screen: the rank, difficulty, extra levels, and the shape and paint of the Helirin
+= 游戏界面：段位、难度、额外关卡以及直升棒的外形和涂装
+
+A Game Boy Advance save from an emulator or a cartridge.
+= 来自模拟器或卡带的 Game Boy Advance 存档。
+
+Adventure difficulty
+= 冒险难度
+
+The Last Land unlocked
+= 已解锁 The Last Land
+
+Challenge level 11 unlocked
+= 已解锁挑战第11级
+
+Helirin shape
+= 直升棒外形
+
+Helirin paint
+= 直升棒涂装
+
+Game screen: coins, items, gear, and the level, experience and stats of Mario, Luigi and Bowser
+= 游戏界面：金币、物品、装备以及马力欧、路易吉和酷霸王的等级、经验和属性
+
+A Nintendo DS save from an emulator or a cartridge.
+= 来自模拟器或卡带的任天堂 DS 存档。
+
+POW
+= POW
+
+STACHE
+= STACHE
+
+Slot 1: gear
+= 存档位 1: 装备
+
+Slot 2: gear
+= 存档位 2: 装备
+
+Game screen: tokens and lives
+= 游戏界面：代币和命数
+
+Game screen: the health, armor, weapons and ammunition kept for every level
+= 游戏界面：每个关卡保存的生命、护甲、武器和弹药
+
+Health and armor
+= 生命和护甲
+
+Level 21
+= 关卡 21
+
+Level 22
+= 关卡 22
+
+Level 23
+= 关卡 23
+
+Game screen: lives, cookies, coins, and the comics, tracks, movies, pictures and photos that are unlocked
+= 游戏界面：生命、饼干、金币，以及已解锁的漫画、曲目、影片、图片和照片
+
+Comics
+= 漫画
+
+Soundtracks
+= 原声音乐
+
+Secret photos
+= 秘密照片
+
+Enemy photos
+= 敌人照片
+
+Stage photos
+= 关卡照片
+
+Game screen: every player's ratings, jersey number, height and weight in a roster file
+= 游戏界面：名单文件中每名球员的能力值、球衣号码、身高和体重
+
+A roster file from an emulator's memory card. The save keeps ratings as 0 to 63.
+= 模拟器记忆卡中的名单文件。存档中的能力值为 0 到 63。
+
+Game screen: the team's development points and each player's ratings, jersey number, height and weight
+= 游戏界面：球队的发展点数，以及每名球员的能力值、球衣号码、身高和体重
+
+The memory card file of an emulator, or one save taken from it. GameCube saves (.gci) open too.
+= 模拟器的记忆卡文件，或从中取出的单个存档。GameCube 存档（.gci）也能打开。
+
+Coverage
+= 盯防
+
+Game screen: health, healing items, ammunition and the numbers behind the results, for every slot
+= 游戏界面：每个存档位的生命、治疗物品、弹药和结算数据
+
+Beef jerky
+= 牛肉干
+
+Handgun bullets
+= 手枪子弹
+
+Submachine gun bullets
+= 冲锋枪子弹
+
+Stun gun batteries
+= 电击枪电池
+
+Health and weapons
+= 生命和武器
+
+Handgun bullets loaded
+= 已装填的手枪子弹
+
+Shotgun shells loaded
+= 已装填的霰弹
+
+Submachine gun bullets loaded
+= 已装填的冲锋枪子弹
+
+Stun gun battery loaded
+= 已装入的电击枪电池
+
+Times continued
+= 续关次数
+
+Enemies defeated by shooting
+= 射击击败的敌人
+
+Enemies defeated by fighting
+= 近战击败的敌人
+
+Total damage
+= 总伤害
+
+Game screen: each agent's objective points
+= 游戏界面：每名特工的目标点数
+
+Objective points
+= 目标点数
+
+Game screen: each agent's best times, co-operative missions, challenges, weapons found and firing range medals, and the records of Combat Simulator players
+= 游戏界面：每名特工的最佳时间、合作任务、挑战、找到的武器和靶场奖牌，以及战斗模拟器玩家的记录
+
+The cartridge save (.eep) of an emulator, or its Controller Pak file (.mpk or .n64).
+= 模拟器的卡带存档（.eep），或其控制器记忆卡文件（.mpk 或 .n64）。
+
+Sound volume
+= 音效音量
+
+Slot 1: best times in seconds
+= 存档位 1: 最佳时间（秒）
+
+Special Agent
+= 特别特工
+
+Perfect Agent
+= 完美特工
+
+Slot 1: co-operative missions finished
+= 存档位 1: 已完成的合作任务
+
+Slot 1: challenges
+= 存档位 1: 挑战
+
+1 player
+= 1 人
+
+2 players
+= 2 人
+
+3 players
+= 3 人
+
+4 players
+= 4 人
+
+Slot 2: best times in seconds
+= 存档位 2: 最佳时间（秒）
+
+Slot 2: co-operative missions finished
+= 存档位 2: 已完成的合作任务
+
+Slot 2: challenges
+= 存档位 2: 挑战
+
+Slot 3: best times in seconds
+= 存档位 3: 最佳时间（秒）
+
+Slot 3: co-operative missions finished
+= 存档位 3: 已完成的合作任务
+
+Slot 3: challenges
+= 存档位 3: 挑战
+
+Slot 4: best times in seconds
+= 存档位 4: 最佳时间（秒）
+
+Slot 4: co-operative missions finished
+= 存档位 4: 已完成的合作任务
+
+Slot 4: challenges
+= 存档位 4: 挑战
+
+Slot 4: weapons
+= 存档位 4: 武器
+
+Combat Simulator players
+= 战斗模拟器玩家
+
+Games won
+= 获胜场数
+
+Games lost
+= 失败场数
+
+Ammo used
+= 消耗的弹药
+
+Accuracy medals
+= 精准奖牌
+
+Headshot medals
+= 爆头奖牌
+
+KillMaster medals
+= 击杀大师奖牌
+
+Survivor medals
+= 幸存者奖牌
+
+Game screen: the band's cash and the best score of every song on each difficulty
+= 游戏界面：乐队的现金，以及每首歌在各难度的最高分
+
+Band
+= 乐队
+
+Game screen: the cash of each difficulty, and the best score and stars of every song
+= 游戏界面：各难度的现金，以及每首歌的最高分和星数
+
+<ROM name>.eep or .mpk
+= <ROM 名称>.eep 或 .mpk
+
+Game screen: the shop points
+= 游戏界面：商店点数
+
+Shop points
+= 商店点数
+
+Game screen: the bolts to spend in the lab, for each of the three slots
+= 游戏界面：三个存档位各自可在实验室使用的螺栓
+
+Game screen: the day and how many leaf, bud and flower Pikmin of each color are in the Onions, for every slot in use
+= 游戏界面：每个已用存档位的天数，以及洋葱中各颜色的叶、花苞和花皮克敏数量
+
+A .gci file of a GameCube memory card, from an emulator or a memory card manager. The day and the Pikmin in the Onions of every slot in use. Close the emulator first.
+= GameCube 记忆卡的 .gci 文件，来自模拟器或记忆卡管理工具。可编辑每个已用存档位的天数和洋葱中的皮克敏。请先关闭模拟器。
+
+Game screen: munny, heart points and the crown and Nobody symbols
+= 游戏界面：金钱、心之点数，以及王冠和无名的徽记
+
+Crown symbols
+= 王冠徽记
+
+Nobody symbols
+= 无名徽记
+
+Game screen: munny and Bug:Removers
+= 游戏界面：金钱和 Bug:Remover
+
+Bug:Remover (red blocks)
+= Bug:Remover（红色方块）
+
+Bug:Remover (yellow blocks)
+= Bug:Remover（黄色方块）
+
+Game screen: coins, stats, items, Bros. Items, clothing and badges, for each slot
+= 游戏界面：每个存档位的金币、属性、道具、兄弟道具、服装和徽章
+
+Slot 1: Bros. Items
+= 存档位 1: 兄弟道具
+
+Green Shell
+= 绿龟壳
+
+Red Shell
+= 红龟壳
+
+Bro. Flower
+= 兄弟花
+
+Ice Flower
+= 冰花
+
+Cannonballer
+= 大炮
+
+Copy Flower
+= 复制花
+
+Mix Flower
+= 混合花
+
+Slot 2: Bros. Items
+= 存档位 2: 兄弟道具
+
+Slot 1: Clothing
+= 存档位 1: 服装
+
+Slot 1: Badges
+= 存档位 1: 徽章
+
+Slot 2: Clothing
+= 存档位 2: 服装
+
+Slot 2: Badges
+= 存档位 2: 徽章
+
+Game screen: lives and E-Crystals, for each slot
+= 游戏界面：每个存档位的残机数和能量水晶
+
+Game screen: captures, Poké Assists, conversations, high scores and the other records
+= 游戏界面：捕获、宝可援助、对话、最高分等各项记录
+
+Game screen: the money to spend in World Circuit
+= 游戏界面：世界巡回赛中可花费的金钱
+
+A Dreamcast memory card file (.vms or .dci), from an emulator or a memory card manager.
+= Dreamcast 记忆卡文件（.vms 或 .dci），来自模拟器或记忆卡管理工具。
+
+World Circuit money
+= 世界巡回赛金钱
+
+Forms
+= 形态
+
+First robot
+= 初始机器人
+
+Game screen: the energy of the four demon forms
+= 游戏界面：四种恶魔形态的能量
+
+Game screen: every upgrade of the pilot and the three robots, and the controls, in all six slots
+= 游戏界面：全部六个存档位中驾驶员和三台机器人的所有强化，以及操作方式
+
+SAVEGAME from the folder of the PlayStation 3 save. Your money. Close the emulator first.
+= PlayStation 3 存档文件夹中的 SAVEGAME。可编辑金钱。请先关闭模拟器。
+
+The save folder on a PlayStation 2 card. Upgrades of the pilot and the three robots in every slot, and the controls. Close the emulator first.
+= PlayStation 2 记忆卡上的存档文件夹。可编辑每个存档位中驾驶员和三台机器人的强化，以及操作方式。请先关闭模拟器。
+
+The save folder on a PlayStation 2 card. The energy of Jen's four demon forms. Close the emulator first.
+= PlayStation 2 记忆卡上的存档文件夹。可编辑 Jen 四种恶魔形态的能量。请先关闭模拟器。
+
 Game screen: money, level and experience, items
 = 游戏界面：金钱、等级和经验、物品
 
@@ -78279,12 +79005,6 @@ Game screen: health and armor, flashlight, ammo
 
 A PlayStation 2 save, on a memory card or exported as a single file. You can change health and armor, flashlight, ammo.
 = PlayStation 2 存档，可以在记忆卡中，也可以是单独导出的文件。可以修改：生命值和护甲、手电筒、弹药。
-
-Slot 5: items
-= 存档5：物品
-
-Slot 6: items
-= 存档6：物品
 
 Endless Demolition Shots
 = 无限毁灭射击

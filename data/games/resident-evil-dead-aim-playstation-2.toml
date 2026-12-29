@@ -1,0 +1,90 @@
+name = "Resident Evil: Dead Aim (PlayStation 2)"
+tab = "Survivors"
+accent = [130, 40, 40]
+kind = "Resident Evil Dead Aim save"
+markers = ["/Info/Slots in use"]
+subtitle = "The memory card file of an emulator, or one save taken from it."
+
+[[tables]]
+title = "Slot 1: Bruce McGivern"
+path = "/Slot 1/Bruce McGivern"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 1: Fong Ling"
+path = "/Slot 1/Fong Ling"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 2: Bruce McGivern"
+path = "/Slot 2/Bruce McGivern"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 2: Fong Ling"
+path = "/Slot 2/Fong Ling"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 3: Bruce McGivern"
+path = "/Slot 3/Bruce McGivern"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 3: Fong Ling"
+path = "/Slot 3/Fong Ling"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 4: Bruce McGivern"
+path = "/Slot 4/Bruce McGivern"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 4: Fong Ling"
+path = "/Slot 4/Fong Ling"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 5: Bruce McGivern"
+path = "/Slot 5/Bruce McGivern"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 5: Fong Ling"
+path = "/Slot 5/Fong Ling"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 6: Bruce McGivern"
+path = "/Slot 6/Bruce McGivern"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 6: Fong Ling"
+path = "/Slot 6/Fong Ling"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 7: Bruce McGivern"
+path = "/Slot 7/Bruce McGivern"
+name = []
+cols = [["Quantity", ""]]
+
+[[tables]]
+title = "Slot 7: Fong Ling"
+path = "/Slot 7/Fong Ling"
+name = []
+cols = [["Quantity", ""]]

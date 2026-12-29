@@ -1,0 +1,160 @@
+name = "NCAA Football 2003 (PlayStation 2)"
+tab = "Roster"
+accent = [60, 90, 150]
+kind = "NCAA Football 2003 roster"
+markers = ["/Info/Players", "/Quarterbacks"]
+subtitle = "A roster file from an emulator's memory card. The save keeps ratings as 0 to 63."
+tiles = [
+    ["Players", "/Info/Players"],
+]
+
+[[tables]]
+title = "Quarterbacks"
+path = "/Quarterbacks"
+name = []
+cols = [
+    ["Throw power", "/Throw power"],
+    ["Throw accuracy", "/Throw accuracy"],
+    ["Speed", "/Speed"],
+    ["Acceleration", "/Acceleration"],
+    ["Agility", "/Agility"],
+    ["Strength", "/Strength"],
+    ["Carrying", "/Carrying"],
+    ["Break tackle", "/Break tackle"],
+    ["Awareness", "/Awareness"],
+    ["Stamina", "/Stamina"],
+    ["Injury", "/Injury"],
+    ["Jersey number", "/Jersey number"],
+    ["Height (inches)", "/Height (inches)"],
+    ["Weight (lb)", "/Weight (lb)"],
+]
+
+[[tables]]
+title = "Running backs"
+path = "/Running backs"
+name = []
+cols = [
+    ["Speed", "/Speed"],
+    ["Acceleration", "/Acceleration"],
+    ["Agility", "/Agility"],
+    ["Strength", "/Strength"],
+    ["Carrying", "/Carrying"],
+    ["Break tackle", "/Break tackle"],
+    ["Catching", "/Catching"],
+    ["Run block", "/Run block"],
+    ["Awareness", "/Awareness"],
+    ["Stamina", "/Stamina"],
+    ["Injury", "/Injury"],
+    ["Jersey number", "/Jersey number"],
+    ["Height (inches)", "/Height (inches)"],
+    ["Weight (lb)", "/Weight (lb)"],
+]
+
+[[tables]]
+title = "Receivers"
+path = "/Receivers"
+name = []
+cols = [
+    ["Speed", "/Speed"],
+    ["Acceleration", "/Acceleration"],
+    ["Agility", "/Agility"],
+    ["Catching", "/Catching"],
+    ["Jumping", "/Jumping"],
+    ["Break tackle", "/Break tackle"],
+    ["Run block", "/Run block"],
+    ["Awareness", "/Awareness"],
+    ["Stamina", "/Stamina"],
+    ["Injury", "/Injury"],
+    ["Jersey number", "/Jersey number"],
+    ["Height (inches)", "/Height (inches)"],
+    ["Weight (lb)", "/Weight (lb)"],
+]
+
+[[tables]]
+title = "Offensive line"
+path = "/Offensive line"
+name = []
+cols = [
+    ["Strength", "/Strength"],
+    ["Run block", "/Run block"],
+    ["Pass block", "/Pass block"],
+    ["Speed", "/Speed"],
+    ["Agility", "/Agility"],
+    ["Awareness", "/Awareness"],
+    ["Stamina", "/Stamina"],
+    ["Injury", "/Injury"],
+    ["Jersey number", "/Jersey number"],
+    ["Height (inches)", "/Height (inches)"],
+    ["Weight (lb)", "/Weight (lb)"],
+]
+
+[[tables]]
+title = "Defensive line"
+path = "/Defensive line"
+name = []
+cols = [
+    ["Speed", "/Speed"],
+    ["Acceleration", "/Acceleration"],
+    ["Agility", "/Agility"],
+    ["Strength", "/Strength"],
+    ["Tackle", "/Tackle"],
+    ["Awareness", "/Awareness"],
+    ["Stamina", "/Stamina"],
+    ["Injury", "/Injury"],
+    ["Jersey number", "/Jersey number"],
+    ["Height (inches)", "/Height (inches)"],
+    ["Weight (lb)", "/Weight (lb)"],
+]
+
+[[tables]]
+title = "Linebackers"
+path = "/Linebackers"
+name = []
+cols = [
+    ["Speed", "/Speed"],
+    ["Acceleration", "/Acceleration"],
+    ["Agility", "/Agility"],
+    ["Strength", "/Strength"],
+    ["Tackle", "/Tackle"],
+    ["Catching", "/Catching"],
+    ["Awareness", "/Awareness"],
+    ["Stamina", "/Stamina"],
+    ["Injury", "/Injury"],
+    ["Jersey number", "/Jersey number"],
+    ["Height (inches)", "/Height (inches)"],
+    ["Weight (lb)", "/Weight (lb)"],
+]
+
+[[tables]]
+title = "Defensive backs"
+path = "/Defensive backs"
+name = []
+cols = [
+    ["Speed", "/Speed"],
+    ["Acceleration", "/Acceleration"],
+    ["Agility", "/Agility"],
+    ["Catching", "/Catching"],
+    ["Jumping", "/Jumping"],
+    ["Tackle", "/Tackle"],
+    ["Awareness", "/Awareness"],
+    ["Stamina", "/Stamina"],
+    ["Injury", "/Injury"],
+    ["Jersey number", "/Jersey number"],
+    ["Height (inches)", "/Height (inches)"],
+    ["Weight (lb)", "/Weight (lb)"],
+]
+
+[[tables]]
+title = "Kickers and punters"
+path = "/Kickers and punters"
+name = []
+cols = [
+    ["Kick power", "/Kick power"],
+    ["Kick accuracy", "/Kick accuracy"],
+    ["Awareness", "/Awareness"],
+    ["Stamina", "/Stamina"],
+    ["Injury", "/Injury"],
+    ["Jersey number", "/Jersey number"],
+    ["Height (inches)", "/Height (inches)"],
+    ["Weight (lb)", "/Weight (lb)"],
+]

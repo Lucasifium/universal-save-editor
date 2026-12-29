@@ -1,0 +1,151 @@
+!kind|Klonoa 2 save
+!size|1ca0
+!slots|1c0|4|30
+!is|0|01
+!whole
+!sum|u32|u8|4|1ca0|0
+Phantomile stones>Sea of Tears|31|u8|0..255
+Phantomile stones>La-Lakoosha|32|u8|0..255
+Phantomile stones>Joilant Fun Park|33|u8|0..255
+Phantomile stones>Jungle Slider|34|u8|0..255
+Phantomile stones>Underground Factory|35|u8|0..255
+Phantomile stones>Volk City|36|u8|0..255
+Phantomile stones>Volkan Inferno|37|u8|0..255
+Phantomile stones>Ishras Ark|38|u8|0..255
+Phantomile stones>Mts. of Mira-Mira|39|u8|0..255
+Phantomile stones>Maze of Memories|3a|u8|0..255
+Phantomile stones>Noxious La-Lakoosha|3b|u8|0..255
+Phantomile stones>Dark Sea of Tears|3c|u8|0..255
+Phantomile stones>Empty Sea of Tears|3d|u8|0..255
+Phantomile stones>Ark Revisited|3e|u8|0..255
+Phantomile stones>Kingdom of Sorrow|3f|u8|0..255
+Phantomile stones>The Forgotten Path|40|u8|0..255
+Phantomile stones>Chamber of Fun|41|u8|0..255
+Phantomile stones>Chamber of Horrors|42|u8|0..255
+Momett dolls>Vision 1|43|u8|0..6
+Momett dolls>Vision 2|44|u8|0..6
+Momett dolls>Vision 3|45|u8|0..6
+Momett dolls>Vision 4|46|u8|0..6
+Momett dolls>Vision 5|47|u8|0..6
+Momett dolls>Vision 6|48|u8|0..6
+Momett dolls>Vision 7|49|u8|0..6
+Momett dolls>Vision 8|4a|u8|0..6
+Momett dolls>Vision 9|4b|u8|0..6
+Momett dolls>Vision 10|4c|u8|0..6
+Momett dolls>Vision 11|4d|u8|0..6
+Momett dolls>Vision 12|4e|u8|0..6
+Momett dolls>Vision 13|4f|u8|0..6
+Momett dolls>Vision 14|50|u8|0..6
+Momett dolls>Vision 15|51|u8|0..6
+Momett dolls>Vision 16|52|u8|0..6
+!part|5
+!slots|1c0|4|750
+!is|0|01
+Phantomile stones>Sea of Tears|31|u8|0..255
+Phantomile stones>La-Lakoosha|32|u8|0..255
+Phantomile stones>Joilant Fun Park|33|u8|0..255
+Phantomile stones>Jungle Slider|34|u8|0..255
+Phantomile stones>Underground Factory|35|u8|0..255
+Phantomile stones>Volk City|36|u8|0..255
+Phantomile stones>Volkan Inferno|37|u8|0..255
+Phantomile stones>Ishras Ark|38|u8|0..255
+Phantomile stones>Mts. of Mira-Mira|39|u8|0..255
+Phantomile stones>Maze of Memories|3a|u8|0..255
+Phantomile stones>Noxious La-Lakoosha|3b|u8|0..255
+Phantomile stones>Dark Sea of Tears|3c|u8|0..255
+Phantomile stones>Empty Sea of Tears|3d|u8|0..255
+Phantomile stones>Ark Revisited|3e|u8|0..255
+Phantomile stones>Kingdom of Sorrow|3f|u8|0..255
+Phantomile stones>The Forgotten Path|40|u8|0..255
+Phantomile stones>Chamber of Fun|41|u8|0..255
+Phantomile stones>Chamber of Horrors|42|u8|0..255
+Momett dolls>Vision 1|43|u8|0..6
+Momett dolls>Vision 2|44|u8|0..6
+Momett dolls>Vision 3|45|u8|0..6
+Momett dolls>Vision 4|46|u8|0..6
+Momett dolls>Vision 5|47|u8|0..6
+Momett dolls>Vision 6|48|u8|0..6
+Momett dolls>Vision 7|49|u8|0..6
+Momett dolls>Vision 8|4a|u8|0..6
+Momett dolls>Vision 9|4b|u8|0..6
+Momett dolls>Vision 10|4c|u8|0..6
+Momett dolls>Vision 11|4d|u8|0..6
+Momett dolls>Vision 12|4e|u8|0..6
+Momett dolls>Vision 13|4f|u8|0..6
+Momett dolls>Vision 14|50|u8|0..6
+Momett dolls>Vision 15|51|u8|0..6
+Momett dolls>Vision 16|52|u8|0..6
+!part|9
+!slots|1c0|4|e70
+!is|0|01
+Phantomile stones>Sea of Tears|31|u8|0..255
+Phantomile stones>La-Lakoosha|32|u8|0..255
+Phantomile stones>Joilant Fun Park|33|u8|0..255
+Phantomile stones>Jungle Slider|34|u8|0..255
+Phantomile stones>Underground Factory|35|u8|0..255
+Phantomile stones>Volk City|36|u8|0..255
+Phantomile stones>Volkan Inferno|37|u8|0..255
+Phantomile stones>Ishras Ark|38|u8|0..255
+Phantomile stones>Mts. of Mira-Mira|39|u8|0..255
+Phantomile stones>Maze of Memories|3a|u8|0..255
+Phantomile stones>Noxious La-Lakoosha|3b|u8|0..255
+Phantomile stones>Dark Sea of Tears|3c|u8|0..255
+Phantomile stones>Empty Sea of Tears|3d|u8|0..255
+Phantomile stones>Ark Revisited|3e|u8|0..255
+Phantomile stones>Kingdom of Sorrow|3f|u8|0..255
+Phantomile stones>The Forgotten Path|40|u8|0..255
+Phantomile stones>Chamber of Fun|41|u8|0..255
+Phantomile stones>Chamber of Horrors|42|u8|0..255
+Momett dolls>Vision 1|43|u8|0..6
+Momett dolls>Vision 2|44|u8|0..6
+Momett dolls>Vision 3|45|u8|0..6
+Momett dolls>Vision 4|46|u8|0..6
+Momett dolls>Vision 5|47|u8|0..6
+Momett dolls>Vision 6|48|u8|0..6
+Momett dolls>Vision 7|49|u8|0..6
+Momett dolls>Vision 8|4a|u8|0..6
+Momett dolls>Vision 9|4b|u8|0..6
+Momett dolls>Vision 10|4c|u8|0..6
+Momett dolls>Vision 11|4d|u8|0..6
+Momett dolls>Vision 12|4e|u8|0..6
+Momett dolls>Vision 13|4f|u8|0..6
+Momett dolls>Vision 14|50|u8|0..6
+Momett dolls>Vision 15|51|u8|0..6
+Momett dolls>Vision 16|52|u8|0..6
+!part|13
+!slots|1c0|4|1590
+!is|0|01
+Phantomile stones>Sea of Tears|31|u8|0..255
+Phantomile stones>La-Lakoosha|32|u8|0..255
+Phantomile stones>Joilant Fun Park|33|u8|0..255
+Phantomile stones>Jungle Slider|34|u8|0..255
+Phantomile stones>Underground Factory|35|u8|0..255
+Phantomile stones>Volk City|36|u8|0..255
+Phantomile stones>Volkan Inferno|37|u8|0..255
+Phantomile stones>Ishras Ark|38|u8|0..255
+Phantomile stones>Mts. of Mira-Mira|39|u8|0..255
+Phantomile stones>Maze of Memories|3a|u8|0..255
+Phantomile stones>Noxious La-Lakoosha|3b|u8|0..255
+Phantomile stones>Dark Sea of Tears|3c|u8|0..255
+Phantomile stones>Empty Sea of Tears|3d|u8|0..255
+Phantomile stones>Ark Revisited|3e|u8|0..255
+Phantomile stones>Kingdom of Sorrow|3f|u8|0..255
+Phantomile stones>The Forgotten Path|40|u8|0..255
+Phantomile stones>Chamber of Fun|41|u8|0..255
+Phantomile stones>Chamber of Horrors|42|u8|0..255
+Momett dolls>Vision 1|43|u8|0..6
+Momett dolls>Vision 2|44|u8|0..6
+Momett dolls>Vision 3|45|u8|0..6
+Momett dolls>Vision 4|46|u8|0..6
+Momett dolls>Vision 5|47|u8|0..6
+Momett dolls>Vision 6|48|u8|0..6
+Momett dolls>Vision 7|49|u8|0..6
+Momett dolls>Vision 8|4a|u8|0..6
+Momett dolls>Vision 9|4b|u8|0..6
+Momett dolls>Vision 10|4c|u8|0..6
+Momett dolls>Vision 11|4d|u8|0..6
+Momett dolls>Vision 12|4e|u8|0..6
+Momett dolls>Vision 13|4f|u8|0..6
+Momett dolls>Vision 14|50|u8|0..6
+Momett dolls>Vision 15|51|u8|0..6
+Momett dolls>Vision 16|52|u8|0..6

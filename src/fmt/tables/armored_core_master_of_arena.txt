@@ -1,0 +1,7 @@
+!kind|Armored Core: Master of Arena save
+!size|2000
+!is|10|82608262826c8260
+!is|0|53431101
+!negsum|u32|u8|1b0|df0|180|1cde
+!le|1c8|u32|99999999
+General>Credits|1c8|u32|0..99999999|1ac

@@ -78260,6 +78260,732 @@ Gold rings
 13
 = 13
 
+Game screen: credits and sorties
+= Oyun ekranı: kredi ve görevler
+
+System info
+= Sistem bilgisi
+
+Sorties
+= Görevler
+
+Successful sorties
+= Başarılı görevler
+
+Game screen: credits, arena rank, and sorties and arena victories
+= Oyun ekranı: kredi, arena sıralaması, görevler ve arena galibiyetleri
+
+Overweight cores allowed
+= Aşırı ağır çekirdeklere izin var
+
+Arena rank
+= Arena sıralaması
+
+Arena challenges
+= Arena maçları
+
+Arena victories
+= Arena galibiyetleri
+
+Game screen: zenny, party experience, the D-Counter, and the level and stats of every character
+= Oyun ekranı: zenny, grup deneyimi, D sayacı ve her karakterin seviyesi ile değerleri
+
+D-Counter (hundredths of a percent)
+= D sayacı (yüzdenin yüzde biri)
+
+Game screen: the level of Lau Wong's swords, health, spells and defense
+= Oyun ekranı: Lau Wong'un kılıç, can, büyü ve savunma seviyeleri
+
+Lau Wong
+= Lau Wong
+
+Ryuugatou level
+= Ryuugatou seviyesi
+
+Tenreiken level
+= Tenreiken seviyesi
+
+Defense level
+= Savunma seviyesi
+
+Game screen: the speed, jumping, strength and stamina of every rider
+= Oyun ekranı: her sporcunun hızı, zıplaması, gücü ve dayanıklılığı
+
+Quick race
+= Hızlı yarış
+
+Game screen: the lives of each slot
+= Oyun ekranı: her slottaki canlar
+
+Game screen: the notebooks, old books, photos and maps found
+= Oyun ekranı: bulunan defterler, eski kitaplar, fotoğraflar ve haritalar
+
+Notebooks
+= Defterler
+
+Old books
+= Eski kitaplar
+
+Game screen: the Phantomile stones and dolls of every vision
+= Oyun ekranı: her vizyondaki Phantomile taşları ve bebekler
+
+Slot 1: Phantomile stones
+= Slot 1: Phantomile taşları
+
+Slot 1: Momett dolls
+= Slot 1: Momett bebekleri
+
+Slot 2: Phantomile stones
+= Slot 2: Phantomile taşları
+
+Slot 2: Momett dolls
+= Slot 2: Momett bebekleri
+
+Slot 3: Phantomile stones
+= Slot 3: Phantomile taşları
+
+Slot 3: Momett dolls
+= Slot 3: Momett bebekleri
+
+Slot 4: Phantomile stones
+= Slot 4: Phantomile taşları
+
+Slot 4: Momett dolls
+= Slot 4: Momett bebekleri
+
+Slot 5: Phantomile stones
+= Slot 5: Phantomile taşları
+
+Slot 5: Momett dolls
+= Slot 5: Momett bebekleri
+
+Slot 6: Phantomile stones
+= Slot 6: Phantomile taşları
+
+Slot 6: Momett dolls
+= Slot 6: Momett bebekleri
+
+Slot 7: Phantomile stones
+= Slot 7: Phantomile taşları
+
+Slot 7: Momett dolls
+= Slot 7: Momett bebekleri
+
+Slot 8: Phantomile stones
+= Slot 8: Phantomile taşları
+
+Slot 8: Momett dolls
+= Slot 8: Momett bebekleri
+
+Slot 9: Phantomile stones
+= Slot 9: Phantomile taşları
+
+Slot 9: Momett dolls
+= Slot 9: Momett bebekleri
+
+Slot 10: Phantomile stones
+= Slot 10: Phantomile taşları
+
+Slot 10: Momett dolls
+= Slot 10: Momett bebekleri
+
+Slot 11: Phantomile stones
+= Slot 11: Phantomile taşları
+
+Slot 11: Momett dolls
+= Slot 11: Momett bebekleri
+
+Slot 12: Phantomile stones
+= Slot 12: Phantomile taşları
+
+Slot 12: Momett dolls
+= Slot 12: Momett bebekleri
+
+Slot 13: Phantomile stones
+= Slot 13: Phantomile taşları
+
+Slot 13: Momett dolls
+= Slot 13: Momett bebekleri
+
+Slot 14: Phantomile stones
+= Slot 14: Phantomile taşları
+
+Slot 14: Momett dolls
+= Slot 14: Momett bebekleri
+
+Slot 15: Phantomile stones
+= Slot 15: Phantomile taşları
+
+Slot 15: Momett dolls
+= Slot 15: Momett bebekleri
+
+Slot 16: Phantomile stones
+= Slot 16: Phantomile taşları
+
+Slot 16: Momett dolls
+= Slot 16: Momett bebekleri
+
+Game screen: gold, items, and the level and experience of every character
+= Oyun ekranı: altın, eşyalar ve her karakterin seviyesi ile deneyimi
+
+Game screen: metals, retry chips, and the chips of X, Zero and Axl
+= Oyun ekranı: metaller, tekrar deneme çipleri ve X, Zero ile Axl'ın çipleri
+
+Metals earned in total
+= Toplam kazanılan metal
+
+Retry chips
+= Tekrar deneme çipleri
+
+Slot 1: Axl's chips
+= Slot 1: Axl'ın çipleri
+
+Slot 1: X's chips
+= Slot 1: X'in çipleri
+
+Slot 1: Zero's chips
+= Slot 1: Zero'nun çipleri
+
+Slot 2: Axl's chips
+= Slot 2: Axl'ın çipleri
+
+Slot 2: X's chips
+= Slot 2: X'in çipleri
+
+Slot 2: Zero's chips
+= Slot 2: Zero'nun çipleri
+
+Slot 3: Axl's chips
+= Slot 3: Axl'ın çipleri
+
+Slot 3: X's chips
+= Slot 3: X'in çipleri
+
+Slot 3: Zero's chips
+= Slot 3: Zero'nun çipleri
+
+Slot 4: Axl's chips
+= Slot 4: Axl'ın çipleri
+
+Slot 4: X's chips
+= Slot 4: X'in çipleri
+
+Slot 4: Zero's chips
+= Slot 4: Zero'nun çipleri
+
+Slot 5: Axl's chips
+= Slot 5: Axl'ın çipleri
+
+Slot 5: X's chips
+= Slot 5: X'in çipleri
+
+Slot 5: Zero's chips
+= Slot 5: Zero'nun çipleri
+
+Game screen: reward points
+= Oyun ekranı: ödül puanları
+
+Reward points
+= Ödül puanları
+
+Game screen: enhancement points and items
+= Oyun ekranı: geliştirme puanları ve eşyalar
+
+Enhancement points
+= Geliştirme puanları
+
+Souls collected in total
+= Toplam toplanan ruh
+
+Slot 5: items
+= Slot 5: eşyalar
+
+Slot 6: items
+= Slot 6: eşyalar
+
+Slot 7: items
+= Slot 7: eşyalar
+
+Slot 8: items
+= Slot 8: eşyalar
+
+Game screen: the six skills of a created fighter
+= Oyun ekranı: oluşturulan dövüşçünün altı becerisi
+
+Stand punch
+= Ayakta yumruk
+
+Stand kick
+= Ayakta tekme
+
+Mount pounding
+= Üstten yumruklama
+
+Takedown
+= Yere indirme
+
+Submission
+= Pes ettirme
+
+Game screen: the herbs, loaded rounds and ammunition of Bruce and Fong Ling
+= Oyun ekranı: Bruce ve Fong Ling'in bitkileri, dolu mermileri ve cephanesi
+
+Slot 1: Bruce McGivern
+= Slot 1: Bruce McGivern
+
+Slot 1: Fong Ling
+= Slot 1: Fong Ling
+
+Slot 2: Bruce McGivern
+= Slot 2: Bruce McGivern
+
+Slot 2: Fong Ling
+= Slot 2: Fong Ling
+
+Slot 3: Bruce McGivern
+= Slot 3: Bruce McGivern
+
+Slot 3: Fong Ling
+= Slot 3: Fong Ling
+
+Slot 4: Bruce McGivern
+= Slot 4: Bruce McGivern
+
+Slot 4: Fong Ling
+= Slot 4: Fong Ling
+
+Slot 5: Bruce McGivern
+= Slot 5: Bruce McGivern
+
+Slot 5: Fong Ling
+= Slot 5: Fong Ling
+
+Slot 6: Bruce McGivern
+= Slot 6: Bruce McGivern
+
+Slot 6: Fong Ling
+= Slot 6: Fong Ling
+
+Slot 7: Bruce McGivern
+= Slot 7: Bruce McGivern
+
+Slot 7: Fong Ling
+= Slot 7: Fong Ling
+
+Game screen: cash, items and the souls Yuri can fuse with
+= Oyun ekranı: para, eşyalar ve Yuri'nin birleşebildiği ruhlar
+
+Game screen: gems, health, lock picks, light and dark gems, dragon eggs and ammo
+= Oyun ekranı: mücevherler, can, maymuncuklar, ışık ve karanlık mücevherleri, ejderha yumurtaları ve cephane
+
+Gems collected in total
+= Toplam toplanan mücevher
+
+Lock picks
+= Maymuncuklar
+
+Light gems
+= Işık mücevherleri
+
+Dark gems
+= Karanlık mücevherleri
+
+Ice missiles
+= Buz füzeleri
+
+Aqua bombs
+= Su bombaları
+
+Ball lightning
+= Yıldırım topları
+
+Game screen: the items, abilities and missions of Rikimaru, Ayame and Tesshu
+= Oyun ekranı: Rikimaru, Ayame ve Tesshu'nun eşyaları, yetenekleri ve görevleri
+
+Rikimaru's items
+= Rikimaru'nun eşyaları
+
+Ayame's items
+= Ayame'nin eşyaları
+
+Tesshu's items
+= Tesshu'nun eşyaları
+
+Rikimaru's abilities
+= Rikimaru'nun yetenekleri
+
+Ayame's abilities
+= Ayame'nin yetenekleri
+
+Rikimaru's missions
+= Rikimaru'nun görevleri
+
+Ayame's missions
+= Ayame'nin görevleri
+
+Tesshu's missions
+= Tesshu'nun görevleri
+
+Game screen: money and days
+= Oyun ekranı: para ve günler
+
+Game screen: the hearts found in every world
+= Oyun ekranı: her dünyada bulunan kalpler
+
+Game screen: money, items, and the experience of every character
+= Oyun ekranı: para, eşyalar ve her karakterin deneyimi
+
+Game screen: the rank, difficulty, extra levels, and the shape and paint of the Helirin
+= Oyun ekranı: rütbe, zorluk, ek bölümler ve Helirin'in şekli ile boyası
+
+A Game Boy Advance save from an emulator or a cartridge.
+= Bir emülatörden veya kartuştan alınan Game Boy Advance kaydı.
+
+Adventure difficulty
+= Macera zorluğu
+
+The Last Land unlocked
+= The Last Land açık
+
+Challenge level 11 unlocked
+= 11. meydan okuma seviyesi açık
+
+Helirin shape
+= Helirin'in şekli
+
+Helirin paint
+= Helirin'in boyası
+
+Game screen: coins, items, gear, and the level, experience and stats of Mario, Luigi and Bowser
+= Oyun ekranı: paralar, eşyalar, ekipman ve Mario, Luigi ile Bowser'ın seviyesi, deneyimi ve değerleri
+
+A Nintendo DS save from an emulator or a cartridge.
+= Bir emülatörden veya kartuştan alınan Nintendo DS kaydı.
+
+POW
+= POW
+
+STACHE
+= STACHE
+
+Slot 1: gear
+= Slot 1: ekipman
+
+Slot 2: gear
+= Slot 2: ekipman
+
+Game screen: tokens and lives
+= Oyun ekranı: jetonlar ve canlar
+
+Game screen: the health, armor, weapons and ammunition kept for every level
+= Oyun ekranı: her bölüm için saklanan can, zırh, silahlar ve cephane
+
+Health and armor
+= Can ve zırh
+
+Level 21
+= Seviye 21
+
+Level 22
+= Seviye 22
+
+Level 23
+= Seviye 23
+
+Game screen: lives, cookies, coins, and the comics, tracks, movies, pictures and photos that are unlocked
+= Oyun ekranı: canlar, kurabiyeler, madeni paralar ve açılan çizgi romanlar, parçalar, filmler, resimler ve fotoğraflar
+
+Comics
+= Çizgi romanlar
+
+Soundtracks
+= Film müzikleri
+
+Secret photos
+= Gizli fotoğraflar
+
+Enemy photos
+= Düşman fotoğrafları
+
+Stage photos
+= Bölüm fotoğrafları
+
+Game screen: every player's ratings, jersey number, height and weight in a roster file
+= Oyun ekranı: kadro dosyasındaki her oyuncunun değerleri, forma numarası, boyu ve kilosu
+
+A roster file from an emulator's memory card. The save keeps ratings as 0 to 63.
+= Bir emülatörün hafıza kartından kadro dosyası. Kayıt, değerleri 0 ile 63 arasında tutar.
+
+Game screen: the team's development points and each player's ratings, jersey number, height and weight
+= Oyun ekranı: takımın gelişim puanları ve her oyuncunun değerleri, forma numarası, boyu ve kilosu
+
+The memory card file of an emulator, or one save taken from it. GameCube saves (.gci) open too.
+= Bir emülatörün hafıza kartı dosyası ya da ondan alınmış tek bir kayıt. GameCube kayıtları (.gci) da açılır.
+
+Coverage
+= Savunma takibi
+
+Game screen: health, healing items, ammunition and the numbers behind the results, for every slot
+= Oyun ekranı: her yuva için can, iyileştirme eşyaları, cephane ve sonuç ekranındaki sayılar
+
+Beef jerky
+= Kurutulmuş et
+
+Handgun bullets
+= Tabanca mermileri
+
+Submachine gun bullets
+= Hafif makineli tüfek mermileri
+
+Stun gun batteries
+= Şok tabancası pilleri
+
+Health and weapons
+= Can ve silahlar
+
+Handgun bullets loaded
+= Tabancadaki mermiler
+
+Shotgun shells loaded
+= Pompalıdaki fişekler
+
+Submachine gun bullets loaded
+= Hafif makineli tüfekteki mermiler
+
+Stun gun battery loaded
+= Şok tabancasındaki pil
+
+Times continued
+= Devam etme sayısı
+
+Enemies defeated by shooting
+= Ateş ederek yenilen düşmanlar
+
+Enemies defeated by fighting
+= Yakın dövüşte yenilen düşmanlar
+
+Total damage
+= Toplam hasar
+
+Game screen: each agent's objective points
+= Oyun ekranı: her ajanın görev puanları
+
+Objective points
+= Görev puanları
+
+Game screen: each agent's best times, co-operative missions, challenges, weapons found and firing range medals, and the records of Combat Simulator players
+= Oyun ekranı: her ajanın en iyi süreleri, ortak görevleri, meydan okumaları, bulduğu silahlar ve atış poligonu madalyaları ile Combat Simulator oyuncularının rekorları
+
+The cartridge save (.eep) of an emulator, or its Controller Pak file (.mpk or .n64).
+= Bir emülatörün kartuş kaydı (.eep) ya da Controller Pak dosyası (.mpk veya .n64).
+
+Sound volume
+= Efekt sesi
+
+Slot 1: best times in seconds
+= Slot 1: saniye olarak en iyi süreler
+
+Special Agent
+= Özel ajan
+
+Perfect Agent
+= Mükemmel ajan
+
+Slot 1: co-operative missions finished
+= Slot 1: biten ortak görevler
+
+Slot 1: challenges
+= Slot 1: meydan okumalar
+
+1 player
+= 1 oyuncu
+
+2 players
+= 2 oyuncu
+
+3 players
+= 3 oyuncu
+
+4 players
+= 4 oyuncu
+
+Slot 2: best times in seconds
+= Slot 2: saniye olarak en iyi süreler
+
+Slot 2: co-operative missions finished
+= Slot 2: biten ortak görevler
+
+Slot 2: challenges
+= Slot 2: meydan okumalar
+
+Slot 3: best times in seconds
+= Slot 3: saniye olarak en iyi süreler
+
+Slot 3: co-operative missions finished
+= Slot 3: biten ortak görevler
+
+Slot 3: challenges
+= Slot 3: meydan okumalar
+
+Slot 4: best times in seconds
+= Slot 4: saniye olarak en iyi süreler
+
+Slot 4: co-operative missions finished
+= Slot 4: biten ortak görevler
+
+Slot 4: challenges
+= Slot 4: meydan okumalar
+
+Slot 4: weapons
+= Slot 4: silahlar
+
+Combat Simulator players
+= Combat Simulator oyuncuları
+
+Games won
+= Kazanılan oyunlar
+
+Games lost
+= Kaybedilen oyunlar
+
+Ammo used
+= Kullanılan cephane
+
+Accuracy medals
+= İsabet madalyaları
+
+Headshot medals
+= Kafadan vuruş madalyaları
+
+KillMaster medals
+= KillMaster madalyaları
+
+Survivor medals
+= Hayatta kalan madalyaları
+
+Game screen: the band's cash and the best score of every song on each difficulty
+= Oyun ekranı: grubun parası ve her şarkının her zorluktaki en iyi puanı
+
+Band
+= Grup
+
+Game screen: the cash of each difficulty, and the best score and stars of every song
+= Oyun ekranı: her zorluğun parası ve her şarkının en iyi puanı ile yıldızları
+
+<ROM name>.eep or .mpk
+= <ROM adı>.eep veya .mpk
+
+Game screen: the shop points
+= Oyun ekranı: mağaza puanları
+
+Shop points
+= Mağaza puanları
+
+Game screen: the bolts to spend in the lab, for each of the three slots
+= Oyun ekranı: üç yuvanın her biri için laboratuvarda harcanacak cıvatalar
+
+Game screen: the day and how many leaf, bud and flower Pikmin of each color are in the Onions, for every slot in use
+= Oyun ekranı: kullanılan her yuva için gün ve Soğanlardaki her renkten yapraklı, tomurcuklu ve çiçekli Pikmin sayısı
+
+A .gci file of a GameCube memory card, from an emulator or a memory card manager. The day and the Pikmin in the Onions of every slot in use. Close the emulator first.
+= Bir emülatörden veya hafıza kartı yöneticisinden GameCube hafıza kartının .gci dosyası. Kullanılan her yuvadaki gün ve Soğanlardaki Pikminler. Önce emülatörü kapatın.
+
+Game screen: munny, heart points and the crown and Nobody symbols
+= Oyun ekranı: munny, kalp puanları ile taç ve Hiçkimse simgeleri
+
+Crown symbols
+= Taç simgeleri
+
+Nobody symbols
+= Hiçkimse simgeleri
+
+Game screen: munny and Bug:Removers
+= Oyun ekranı: munny ve Bug:Remover
+
+Bug:Remover (red blocks)
+= Bug:Remover (kırmızı bloklar)
+
+Bug:Remover (yellow blocks)
+= Bug:Remover (sarı bloklar)
+
+Game screen: coins, stats, items, Bros. Items, clothing and badges, for each slot
+= Oyun ekranı: her yuva için paralar, özellikler, eşyalar, Bros. eşyaları, giysiler ve rozetler
+
+Slot 1: Bros. Items
+= Slot 1: Bros. eşyaları
+
+Green Shell
+= Yeşil kabuk
+
+Red Shell
+= Kırmızı kabuk
+
+Bro. Flower
+= Bros. çiçeği
+
+Ice Flower
+= Buz çiçeği
+
+Cannonballer
+= Top
+
+Copy Flower
+= Kopya çiçeği
+
+Mix Flower
+= Karışım çiçeği
+
+Slot 2: Bros. Items
+= Slot 2: Bros. eşyaları
+
+Slot 1: Clothing
+= Slot 1: Giysiler
+
+Slot 1: Badges
+= Slot 1: Rozetler
+
+Slot 2: Clothing
+= Slot 2: Giysiler
+
+Slot 2: Badges
+= Slot 2: Rozetler
+
+Game screen: lives and E-Crystals, for each slot
+= Oyun ekranı: her yuva için canlar ve E-Crystal'lar
+
+Game screen: captures, Poké Assists, conversations, high scores and the other records
+= Oyun ekranı: yakalamalar, Poké Assist'ler, konuşmalar, en yüksek puanlar ve diğer rekorlar
+
+Game screen: the money to spend in World Circuit
+= Oyun ekranı: World Circuit'te harcanacak para
+
+A Dreamcast memory card file (.vms or .dci), from an emulator or a memory card manager.
+= Bir emülatörden veya hafıza kartı yöneticisinden Dreamcast hafıza kartı dosyası (.vms veya .dci).
+
+World Circuit money
+= World Circuit parası
+
+Forms
+= Formlar
+
+First robot
+= İlk robot
+
+Game screen: the energy of the four demon forms
+= Oyun ekranı: dört iblis formunun enerjisi
+
+Game screen: every upgrade of the pilot and the three robots, and the controls, in all six slots
+= Oyun ekranı: altı yuvanın hepsinde pilotun ve üç robotun tüm geliştirmeleri ile kontroller
+
+SAVEGAME from the folder of the PlayStation 3 save. Your money. Close the emulator first.
+= PlayStation 3 kayıt klasöründeki SAVEGAME. Paranız. Önce emülatörü kapatın.
+
+The save folder on a PlayStation 2 card. Upgrades of the pilot and the three robots in every slot, and the controls. Close the emulator first.
+= PlayStation 2 kartındaki kayıt klasörü. Her yuvada pilotun ve üç robotun geliştirmeleri ile kontroller. Önce emülatörü kapatın.
+
+The save folder on a PlayStation 2 card. The energy of Jen's four demon forms. Close the emulator first.
+= PlayStation 2 kartındaki kayıt klasörü. Jen'in dört iblis formunun enerjisi. Önce emülatörü kapatın.
+
 Game screen: money, level and experience, items
 = Oyun ekranı: para, seviye ve deneyim, eşyalar
 
@@ -78280,12 +79006,6 @@ Game screen: health and armor, flashlight, ammo
 
 A PlayStation 2 save, on a memory card or exported as a single file. You can change health and armor, flashlight, ammo.
 = Bir PlayStation 2 kaydı, hafıza kartında ya da tek dosya olarak dışa aktarılmış. Değiştirilebilenler: sağlık ve zırh, el feneri, cephane.
-
-Slot 5: items
-= Yuva 5: eşyalar
-
-Slot 6: items
-= Yuva 6: eşyalar
 
 Endless Demolition Shots
 = Sınırsız Demolition Shot
