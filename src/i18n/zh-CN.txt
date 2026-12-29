@@ -80722,6 +80722,38 @@ systemData (title id 01007AD00013E000)
 wiiking2.sav (title id 01002DA013484000)
 = wiiking2.sav（title id 01002DA013484000）
 
+Game screen: food, wood, stone and gold of every player, in Age of Empires and The Rise of Rome
+= 游戏界面：Age of Empires 和 The Rise of Rome 中每个玩家的食物、木材、石头和黄金
+
+<save name>.gam, .gmx from <install folder>\savegame. Food, wood, stone and gold of every player, in Age of Empires and The Rise of Rome. Close the game first.
+= <游戏安装文件夹>\savegame 中的 <save name>.gam, .gmx。Age of Empires 和 The Rise of Rome 中每个玩家的食物、木材、石头和黄金。请先关闭游戏。
+
+Game screen: food, wood, gold and favor of every player, in Age of Mythology and The Titans
+= 游戏界面：Age of Mythology 和 The Titans 中每个玩家的食物、木材、黄金和恩宠
+
+<save name>.sav, .svx from <install folder>\savegame. Food, wood, gold and favor of every player, in Age of Mythology and The Titans. Favor stops at the player's own limit. Close the game first.
+= <游戏安装文件夹>\savegame 中的 <save name>.sav, .svx。Age of Mythology 和 The Titans 中每个玩家的食物、木材、黄金和恩宠。恩宠最多到该玩家自己的上限。请先关闭游戏。
+
+Tips
+= 小费
+
+Game screen: tips, tickets, points, rank and day
+= 游戏界面：小费、门票、点数、等级和天数
+
+<name>_rank<N>.papa, the save file the game exports. Tips, tickets, rank and day in Papa's Bakeria, Cupcakeria, Donuteria, Hot Doggeria, Pancakeria, Taco Mia! and Wingeria.
+= <name>_rank<N>.papa，游戏导出的存档文件。Papa's Bakeria、Cupcakeria、Donuteria、Hot Doggeria、Pancakeria、Taco Mia! 和 Wingeria 的小费、门票、等级和天数。
+
+Game screen: money, score, rank and day
+= 游戏界面：金钱、得分、等级和天数
+
+Jacksmith Save Data <N>.papa, the save file the game exports. Money, score, rank and day.
+= Jacksmith Save Data <N>.papa，游戏导出的存档文件。金钱、得分、等级和天数。
+
+Game screen: the dollars of each slot
+= 游戏界面：每个存档位的美元
+
+slot-<N>\slot.json from %USERPROFILE%\AppData\LocalLow\DragDropGames\MoonSweepers\MoonSessions. The slot's dollars. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\DragDropGames\MoonSweepers\MoonSessions 中的 slot-<N>\slot.json。该存档位的美元。请先关闭游戏。
 A Game Boy save from an emulator or a cartridge. You can change the money and each character's HP and stats.
 = Game Boy 存档，来自模拟器或卡带。可以修改：金钱，以及每位角色的 HP 和属性。
 
@@ -81964,6 +81996,46 @@ High scores 10
 
 Game screen: the scores in all ten high score tables
 = 游戏界面：全部十个最高分榜的分数
+
+
+Matchsticks
+= 火柴
+
+Gold hearts
+= 金心
+
+Bubbles popped
+= 戳破的泡泡
+
+Firecrackers collected
+= 收集的爆竹
+
+Comic {0}
+= 漫画 {0}
+
+Movie {0}
+= 影片 {0}
+
+Photo {0}
+= 照片 {0}
+
+A saved game from the game's save folder. Money, items, and the experience, health and stats of your heroes. Close the game first.
+= 来自游戏存档文件夹的存档。金钱、物品，以及英雄的经验、生命值和属性。请先关闭游戏。
+
+Prince
+= 王子
+
+Champion {0}
+= 勇士 {0}
+
+Troop {0}
+= 部队 {0}
+
+Horse {0}
+= 马 {0}
+
+Officer {0}
+= 武将 {0}
 
 .300 rifle rounds
 = .300步枪弹

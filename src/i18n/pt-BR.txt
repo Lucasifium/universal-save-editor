@@ -80725,6 +80725,38 @@ systemData (title id 01007AD00013E000)
 wiiking2.sav (title id 01002DA013484000)
 = wiiking2.sav (title id 01002DA013484000)
 
+Game screen: food, wood, stone and gold of every player, in Age of Empires and The Rise of Rome
+= Tela do jogo: comida, madeira, pedra e ouro de cada jogador, em Age of Empires e The Rise of Rome
+
+<save name>.gam, .gmx from <install folder>\savegame. Food, wood, stone and gold of every player, in Age of Empires and The Rise of Rome. Close the game first.
+= <save name>.gam, .gmx de <pasta do jogo>\savegame. Comida, madeira, pedra e ouro de cada jogador, em Age of Empires e The Rise of Rome. Feche o jogo primeiro.
+
+Game screen: food, wood, gold and favor of every player, in Age of Mythology and The Titans
+= Tela do jogo: comida, madeira, ouro e favor de cada jogador, em Age of Mythology e The Titans
+
+<save name>.sav, .svx from <install folder>\savegame. Food, wood, gold and favor of every player, in Age of Mythology and The Titans. Favor stops at the player's own limit. Close the game first.
+= <save name>.sav, .svx de <pasta do jogo>\savegame. Comida, madeira, ouro e favor de cada jogador, em Age of Mythology e The Titans. O favor vai até o limite de cada jogador. Feche o jogo primeiro.
+
+Tips
+= Gorjetas
+
+Game screen: tips, tickets, points, rank and day
+= Tela do jogo: gorjetas, tíquetes, pontos, rank e dia
+
+<name>_rank<N>.papa, the save file the game exports. Tips, tickets, rank and day in Papa's Bakeria, Cupcakeria, Donuteria, Hot Doggeria, Pancakeria, Taco Mia! and Wingeria.
+= <name>_rank<N>.papa, o arquivo de salvamento que o jogo exporta. Gorjetas, tíquetes, rank e dia em Papa's Bakeria, Cupcakeria, Donuteria, Hot Doggeria, Pancakeria, Taco Mia! e Wingeria.
+
+Game screen: money, score, rank and day
+= Tela do jogo: dinheiro, pontuação, rank e dia
+
+Jacksmith Save Data <N>.papa, the save file the game exports. Money, score, rank and day.
+= Jacksmith Save Data <N>.papa, o arquivo de salvamento que o jogo exporta. Dinheiro, pontuação, rank e dia.
+
+Game screen: the dollars of each slot
+= Tela do jogo: os dólares de cada slot
+
+slot-<N>\slot.json from %USERPROFILE%\AppData\LocalLow\DragDropGames\MoonSweepers\MoonSessions. The slot's dollars. Close the game first.
+= slot-<N>\slot.json de %USERPROFILE%\AppData\LocalLow\DragDropGames\MoonSweepers\MoonSessions. Os dólares do slot. Feche o jogo primeiro.
 A Game Boy save from an emulator or a cartridge. You can change the money and each character's HP and stats.
 = Um save de Game Boy de um emulador ou cartucho. Dá para alterar: o dinheiro e o HP e os atributos de cada personagem.
 
@@ -81967,6 +81999,46 @@ High scores 10
 
 Game screen: the scores in all ten high score tables
 = Tela do jogo: as pontuações das dez tabelas de recordes
+
+
+Matchsticks
+= Fósforos
+
+Gold hearts
+= Corações de ouro
+
+Bubbles popped
+= Bolhas estouradas
+
+Firecrackers collected
+= Bombinhas coletadas
+
+Comic {0}
+= Quadrinho {0}
+
+Movie {0}
+= Vídeo {0}
+
+Photo {0}
+= Foto {0}
+
+A saved game from the game's save folder. Money, items, and the experience, health and stats of your heroes. Close the game first.
+= Um jogo salvo da pasta de salvamentos do jogo. O dinheiro, os itens e a experiência, a vida e os atributos dos seus heróis. Feche o jogo primeiro.
+
+Prince
+= Príncipe
+
+Champion {0}
+= Campeão {0}
+
+Troop {0}
+= Tropa {0}
+
+Horse {0}
+= Cavalo {0}
+
+Officer {0}
+= Oficial {0}
 
 .300 rifle rounds
 = Balas de rifle .300

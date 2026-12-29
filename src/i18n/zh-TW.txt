@@ -80723,6 +80723,38 @@ systemData (title id 01007AD00013E000)
 wiiking2.sav (title id 01002DA013484000)
 = wiiking2.sav（title id 01002DA013484000）
 
+Game screen: food, wood, stone and gold of every player, in Age of Empires and The Rise of Rome
+= 遊戲畫面：Age of Empires 和 The Rise of Rome 中每個玩家的食物、木材、石頭和黃金
+
+<save name>.gam, .gmx from <install folder>\savegame. Food, wood, stone and gold of every player, in Age of Empires and The Rise of Rome. Close the game first.
+= <遊戲安裝資料夾>\savegame 中的 <save name>.gam, .gmx。Age of Empires 和 The Rise of Rome 中每個玩家的食物、木材、石頭和黃金。請先關閉遊戲。
+
+Game screen: food, wood, gold and favor of every player, in Age of Mythology and The Titans
+= 遊戲畫面：Age of Mythology 和 The Titans 中每個玩家的食物、木材、黃金和恩寵
+
+<save name>.sav, .svx from <install folder>\savegame. Food, wood, gold and favor of every player, in Age of Mythology and The Titans. Favor stops at the player's own limit. Close the game first.
+= <遊戲安裝資料夾>\savegame 中的 <save name>.sav, .svx。Age of Mythology 和 The Titans 中每個玩家的食物、木材、黃金和恩寵。恩寵最多到該玩家自己的上限。請先關閉遊戲。
+
+Tips
+= 小費
+
+Game screen: tips, tickets, points, rank and day
+= 遊戲畫面：小費、門票、點數、等級和天數
+
+<name>_rank<N>.papa, the save file the game exports. Tips, tickets, rank and day in Papa's Bakeria, Cupcakeria, Donuteria, Hot Doggeria, Pancakeria, Taco Mia! and Wingeria.
+= <name>_rank<N>.papa，遊戲匯出的存檔。Papa's Bakeria、Cupcakeria、Donuteria、Hot Doggeria、Pancakeria、Taco Mia! 和 Wingeria 的小費、門票、等級和天數。
+
+Game screen: money, score, rank and day
+= 遊戲畫面：金錢、得分、等級和天數
+
+Jacksmith Save Data <N>.papa, the save file the game exports. Money, score, rank and day.
+= Jacksmith Save Data <N>.papa，遊戲匯出的存檔。金錢、得分、等級和天數。
+
+Game screen: the dollars of each slot
+= 遊戲畫面：每個存檔位的美元
+
+slot-<N>\slot.json from %USERPROFILE%\AppData\LocalLow\DragDropGames\MoonSweepers\MoonSessions. The slot's dollars. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\DragDropGames\MoonSweepers\MoonSessions 中的 slot-<N>\slot.json。該存檔位的美元。請先關閉遊戲。
 A Game Boy save from an emulator or a cartridge. You can change the money and each character's HP and stats.
 = Game Boy 存檔，來自模擬器或卡帶。可以修改：金錢，以及每位角色的 HP 和屬性。
 
@@ -81965,6 +81997,46 @@ High scores 10
 
 Game screen: the scores in all ten high score tables
 = 遊戲畫面：全部十個最高分榜的分數
+
+
+Matchsticks
+= 火柴
+
+Gold hearts
+= 金心
+
+Bubbles popped
+= 戳破的泡泡
+
+Firecrackers collected
+= 收集的爆竹
+
+Comic {0}
+= 漫畫 {0}
+
+Movie {0}
+= 影片 {0}
+
+Photo {0}
+= 照片 {0}
+
+A saved game from the game's save folder. Money, items, and the experience, health and stats of your heroes. Close the game first.
+= 來自遊戲存檔資料夾的存檔。金錢、物品，以及英雄的經驗、生命值和能力值。請先關閉遊戲。
+
+Prince
+= 王子
+
+Champion {0}
+= 勇士 {0}
+
+Troop {0}
+= 部隊 {0}
+
+Horse {0}
+= 馬 {0}
+
+Officer {0}
+= 武將 {0}
 
 .300 rifle rounds
 = .300步槍彈
