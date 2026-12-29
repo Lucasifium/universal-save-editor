@@ -17,18 +17,46 @@
 - New screen: SWAT 4 (unlocked career missions).
 - New screen: Claire de Lune (chapter progress).
 - New game: Antioma (health and coins).
+- New game: Burnout Revenge for the PlayStation 2 (rank and completion).
 - New game: Bus World (driver level and experience).
 - New game: Cralon (gold, health, courage, level and experience).
+- New game: Crash Bandicoot: Warped for the PlayStation (lives, super powers and crystals).
+- New game: Crash Tag Team Racing for the PlayStation 2 (coins and Power Crystals).
 - New game: Daemon X Machina: Titanic Scion (money, element release points, mercenary rank points and the counts of materials, attachments, healing, camp and trap items).
 - New game: Davyria: Heroes of Eternity (Ungraved) (your gold).
 - New game: Door Kickers 2 (the experience and missions won of every trooper).
+- New game: Gravity Rush for the PS Vita (Precious Gems and the volumes).
 - New game: Killing Time: Resurrected (health and the ammunition of each type).
+- New game: Kirby & The Amazing Mirror for the GBA (vitality, mirror shards, spray paint, music and big chests).
+- New game: Kirby: Nightmare in Dream Land for the GBA (completion, stages and switches).
+- New game: Mario Kart Wii (the ratings, records, cups, characters and vehicles of each license).
+- New game: Mega Man Battle Network 5 for the GBA (Zenny and Bug Frags).
+- New game: Mega Man Battle Network 6 for the GBA (Zenny and Bug Frags).
+- New game: Metroid Prime for the GameCube saves (health, ammunition, energy tanks, equipment and artifacts).
+- New game: New Super Mario Bros. for the Nintendo DS (lives, coins, score and Star Coins).
+- New game: New Super Mario Bros. U Deluxe for the Switch (lives, stored items and Star Coins).
+- New game: New Super Mario Bros. U for the Wii U (lives, stored items and Star Coins).
+- New game: New Super Mario Bros. Wii for the Wii (score, lives, coins, power-ups, Star Coins and exits).
 - New game: Nickelodeon Kart Racers 3: Slime Speedway (currency earned and spent, and slime tokens).
 - New game: Paper Sorcerer (money and the level and class level of each active character).
+- New game: Ratchet & Clank: Going Commando for the PlayStation 2 (bolts, raritanium, weapons, gadgets, ship upgrades, skill points and Platinum Bolts).
+- New game: Ratchet & Clank: Up Your Arsenal for the PlayStation 2 (bolts, weapons, gadgets, skill points and Titanium Bolts).
+- New game: Ratchet: Deadlocked for the PlayStation 2 (bolts, Dread Points, medals, weapon levels, mods and skill points).
+- New game: Resident Evil Code: Veronica X for the PlayStation 2 (health, inventories and the item box).
 - New game: Rudolph The Red Nosed Reindeer (your money).
 - New game: Skyhill (health, food, level, experience, skill points and the three stats).
+- New game: Spyro the Dragon for the PlayStation (gems, dragons and eggs of every level).
+- New game: Star Wars: The Force Unleashed for the PlayStation 2 (Force points).
 - New game: Super Meat Boy 3D (each level's light and dark completion, bandage and deaths).
 - New game: The Adventures of Sir Kicksalot (every skill's rank).
+- New game: The Incredible Hulk: Ultimate Destruction for the PlayStation 2 (smash points).
+- New game: The Lord of the Rings: The Return of the King for the PlayStation 2 (levels and experience of all nine characters).
+- New game: The Simpsons: Road Rage for the PlayStation 2 (money and the ten best scores).
+- New game: TimeSplitters 2 for the PlayStation 2 (the medals of every profile).
+- New game: TimeSplitters: Future Perfect for the PlayStation 2 (the medals of every profile).
+- New game: Tony Hawk's Pro Skater 3 for the PlayStation 2 (stats and stat points of every skater).
+- New game: Tony Hawk's Underground 2 for the PlayStation 2 (the stats of every skater).
+- New game: Tony Hawk's Underground for the PlayStation 2 (the stats of every skater).
 - New game: Tormented Souls (item counts, loaded ammo, saves made and enemies killed).
 - New game: Unbox the Room (levels completed, last level and plush toys).
 - New game: Yarn Guardians (cookies, fish and the health of the cats).

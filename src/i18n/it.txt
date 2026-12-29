@@ -73488,3 +73488,217 @@ Game screen: health, collection points and the hero points of each chapter
 
 Game screen: level, experience, skill points, skill trees, weapons and skins
 = Schermata di gioco: livello, esperienza, punti abilità, alberi delle abilità, armi e costumi
+
+The PlayStation 2 save.
+= Il salvataggio per PlayStation 2.
+
+rksys.dat, as an emulator keeps it.
+= rksys.dat, come lo conserva un emulatore.
+
+The .sav file of an emulator or flash cart.
+= Il file .sav di un emulatore o di una flash card.
+
+Also sold as Ratchet & Clank 2: Locked and Loaded.
+= Venduto anche come Ratchet & Clank 2: Locked and Loaded.
+
+Also sold as Ratchet & Clank 3.
+= Venduto anche come Ratchet & Clank 3.
+
+Also sold as Ratchet: Gladiator.
+= Venduto anche come Ratchet: Gladiator.
+
+Platinum Bolts
+= Bulloni di platino
+
+Titanium Bolts
+= Bulloni di titanio
+
+Dread Points
+= Punti Dread
+
+Alpha Mods
+= Mod Alpha
+
+Omega Mods
+= Mod Omega
+
+The PlayStation 2 save. A gun's amount is what it is loaded with.
+= Il salvataggio per PlayStation 2. La quantità di un'arma indica i colpi caricati.
+
+Chris
+= Chris
+
+Steve
+= Steve
+
+Wesker
+= Wesker
+
+Smash Points
+= Punti Smash
+
+The PlayStation 2 save. Medals unlock characters and modes.
+= Il salvataggio per PlayStation 2. Le medaglie sbloccano personaggi e modalità.
+
+Arcade league
+= Lega arcade
+
+The PlayStation 2 save. Hidden skaters and the ones you made are listed too.
+= Il salvataggio per PlayStation 2. L'elenco comprende anche gli skater nascosti e quelli creati da te.
+
+Flip speed
+= Velocità dei flip
+
+Manual balance
+= Equilibrio nei manual
+
+<game id> save folder
+= Cartella di salvataggio <game id>
+
+RMCE\data\rksys.dat (RMCP or RMCJ for the other regions)
+= RMCE\data\rksys.dat (RMCP o RMCJ per le altre regioni)
+
+Game screen: coins and Power Crystals
+= Schermata di gioco: monete e Cristalli del potere
+
+Game screen: for each license the VR and BR ratings, races and battles won and lost, distance, coins, the cups with their ranks, and the characters and vehicles that are unlocked. Opens the emulator's rksys.dat
+= Schermata di gioco: per ogni patente i punteggi VR e BR, le gare e le battaglie vinte e perse, la distanza, le monete, i trofei con il loro grado e i personaggi e i veicoli sbloccati. Apre il file rksys.dat dell'emulatore
+
+Game screen: for each of the three slots lives, coins, score and the Star Coins left to spend
+= Schermata di gioco: per ognuno dei tre slot vite, monete, punteggio e Monete Stella da spendere
+
+Game screen: bolts, raritanium, health experience, weapons with their experience, gadgets, ship upgrades, skill points and Platinum Bolts
+= Schermata di gioco: bulloni, raritanio, esperienza della salute, armi con la loro esperienza, gadget, potenziamenti della nave, punti abilità e bulloni di platino
+
+Game screen: bolts, experience, weapons with their experience, gadgets, skill points and Titanium Bolts
+= Schermata di gioco: bulloni, esperienza, armi con la loro esperienza, gadget, punti abilità e bulloni di titanio
+
+Game screen: bolts, Dread Points, medals, weapon levels, Alpha and Omega Mods and skill points
+= Schermata di gioco: bulloni, punti Dread, medaglie, livelli delle armi, mod Alpha e Omega e punti abilità
+
+Game screen: the health of Claire, Chris, Steve and Wesker, what each of them carries and what is in the item box
+= Schermata di gioco: la salute di Claire, Chris, Steve e Wesker, ciò che ognuno porta con sé e il contenuto della cassa
+
+Game screen: the smash points left to spend on moves
+= Schermata di gioco: i punti Smash ancora da spendere in mosse
+
+Game screen: the money earned so far, which unlocks drivers and places, and the ten best scores
+= Schermata di gioco: i soldi guadagnati finora, che sbloccano piloti e luoghi, e i dieci punteggi migliori
+
+Game screen: every profile's medals in the arcade league and the challenges, which unlock characters and modes
+= Schermata di gioco: le medaglie di ogni profilo nella lega arcade e nelle sfide, che sbloccano personaggi e modalità
+
+Game screen: the ten stats of every skater, hidden and made ones included
+= Schermata di gioco: le dieci statistiche di ogni skater, compresi quelli nascosti e creati
+
+Extra Game
+= Partita extra
+
+Extra Game switches
+= Interruttori della partita extra
+
+Mirror Shards
+= Frammenti di specchio
+
+Spray paint
+= Vernice spray
+
+Big chests
+= Forzieri grandi
+
+Bug Frags
+= Frammenti bug
+
+The .gci file of a memory card.
+= Il file .gci di una memory card.
+
+rp_savedata.dat. Slots 4 to 6 belong to New Super Luigi U.
+= rp_savedata.dat. Gli slot da 4 a 6 sono di New Super Luigi U.
+
+wiimj2d.sav, as an emulator keeps it.
+= wiimj2d.sav, come lo conserva un emulatore.
+
+Normal exits
+= Uscite normali
+
+Secret exits
+= Uscite segrete
+
+The Cemu emulator's folder
+= La cartella dell'emulatore Cemu
+
+SMNE\data\wiimj2d.sav (SMNP or SMNJ for the other regions)
+= SMNE\data\wiimj2d.sav (SMNP o SMNJ per le altre regioni)
+
+Game screen: vitality, the mirror shards, spray paint, music and big chests of each slot
+= Schermata di gioco: vitalità, frammenti di specchio, vernice spray, musica e forzieri grandi di ogni slot
+
+Game screen: completion, and the stages and switches of the main game and the Extra Game in each slot
+= Schermata di gioco: completamento, livelli e interruttori della partita normale e di quella extra in ogni slot
+
+Game screen: Zenny and Bug Frags, in Team ProtoMan and Team Colonel
+= Schermata di gioco: zenny e frammenti bug, in Team ProtoMan e Team Colonel
+
+Game screen: Zenny and Bug Frags, in Cybeast Gregar and Cybeast Falzar
+= Schermata di gioco: zenny e frammenti bug, in Cybeast Gregar e Cybeast Falzar
+
+Game screen: health, missiles, power bombs and energy tanks, the beams, visors, suits and other equipment, the twelve artifacts and hard mode of each slot
+= Schermata di gioco: energia, missili, superbombe e serbatoi, i raggi, i visori, le tute e il resto dell'equipaggiamento, i dodici manufatti e la modalità difficile di ogni slot
+
+Game screen: lives, the stored items and the Star Coins of each slot, those of New Super Luigi U included
+= Schermata di gioco: vite, oggetti di riserva e Monete Stella di ogni slot, compresi quelli di New Super Luigi U
+
+Game screen: score, and the lives, coins and power-up of each player, with the Star Coins and exits of all 77 levels
+= Schermata di gioco: punteggio, vite, monete e potenziamento di ogni giocatore, con le Monete Stella e le uscite di tutti i 77 livelli
+
+The memory card file of an emulator, or one save taken from it.
+= Il file della memory card di un emulatore, o un singolo salvataggio estratto da esso.
+
+Super Powers
+= Superpoteri
+
+data0000.bin and the files beside it, taken off the console unlocked.
+= data0000.bin e i file accanto, copiati dalla console senza cifratura.
+
+Precious Gems
+= Gemme preziose
+
+Dragons freed
+= Draghi liberati
+
+Dragon eggs
+= Uova di drago
+
+Game screen: lives, the super powers and the crystals of each slot
+= Schermata di gioco: vite, superpoteri e cristalli di ogni slot
+
+Game screen: the gems, freed dragons and dragon eggs of every level
+= Schermata di gioco: gemme, draghi liberati e uova di drago di ogni livello
+
+Game screen: Precious Gems and the volumes
+= Schermata di gioco: gemme preziose e volumi
+
+The Vita3K emulator's folder, or the save taken off the console unlocked with VitaShell
+= La cartella dell'emulatore Vita3K, o il salvataggio copiato dalla console senza cifratura con VitaShell
+
+Hang time
+= Tempo in aria
+
+The PlayStation 2 save with the options and the pros. Hidden skaters are listed too.
+= Il salvataggio per PlayStation 2 con le opzioni e i professionisti. Nell'elenco ci sono anche gli skater nascosti.
+
+Game screen: the nine stats and stat points of every skater, hidden ones included
+= Schermata di gioco: le nove statistiche e i punti di ogni skater, compresi quelli nascosti
+
+Left to spend
+= Da spendere
+
+Game screen: the level of all nine characters, their experience and what they have left to spend
+= Schermata di gioco: il livello dei nove personaggi, la loro esperienza e quella ancora da spendere
+
+Game screen: the Force points earned so far
+= Schermata di gioco: i punti Forza guadagnati finora
+
+Game screen: the rank and how much of the game is finished
+= Schermata di gioco: il rango e quanto del gioco è completato
+

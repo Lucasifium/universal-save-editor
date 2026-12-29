@@ -73480,3 +73480,217 @@ Game screen: health, collection points and the hero points of each chapter
 
 Game screen: level, experience, skill points, skill trees, weapons and skins
 = 遊戲畫面：等級、經驗、技能點、技能樹、武器和外觀
+
+The PlayStation 2 save.
+= PlayStation 2 存檔。
+
+rksys.dat, as an emulator keeps it.
+= 模擬器保存的 rksys.dat。
+
+The .sav file of an emulator or flash cart.
+= 模擬器或燒錄卡的 .sav 檔案。
+
+Also sold as Ratchet & Clank 2: Locked and Loaded.
+= 也以 Ratchet & Clank 2: Locked and Loaded 之名發售。
+
+Also sold as Ratchet & Clank 3.
+= 也以 Ratchet & Clank 3 之名發售。
+
+Also sold as Ratchet: Gladiator.
+= 也以 Ratchet: Gladiator 之名發售。
+
+Platinum Bolts
+= 白金螺栓
+
+Titanium Bolts
+= 鈦金螺栓
+
+Dread Points
+= Dread 點數
+
+Alpha Mods
+= Alpha 模組
+
+Omega Mods
+= Omega 模組
+
+The PlayStation 2 save. A gun's amount is what it is loaded with.
+= PlayStation 2 存檔。槍械的數量是已裝填的彈藥數。
+
+Chris
+= 克里斯
+
+Steve
+= 史蒂夫
+
+Wesker
+= 威斯克
+
+Smash Points
+= 破壞點數
+
+The PlayStation 2 save. Medals unlock characters and modes.
+= PlayStation 2 存檔。獎牌可解鎖角色和模式。
+
+Arcade league
+= 街機聯賽
+
+The PlayStation 2 save. Hidden skaters and the ones you made are listed too.
+= PlayStation 2 存檔。隱藏滑手和你建立的滑手也會列出。
+
+Flip speed
+= 翻板速度
+
+Manual balance
+= 翹板平衡
+
+<game id> save folder
+= <game id> 存檔資料夾
+
+RMCE\data\rksys.dat (RMCP or RMCJ for the other regions)
+= RMCE\data\rksys.dat（其他地區為 RMCP 或 RMCJ）
+
+Game screen: coins and Power Crystals
+= 遊戲畫面：金幣和能量水晶
+
+Game screen: for each license the VR and BR ratings, races and battles won and lost, distance, coins, the cups with their ranks, and the characters and vehicles that are unlocked. Opens the emulator's rksys.dat
+= 遊戲畫面：每個駕照的 VR 和 BR 評分、競速與對戰勝負、行駛距離、金幣、獎盃及其評級，以及已解鎖的角色和車輛。可開啟模擬器的 rksys.dat
+
+Game screen: for each of the three slots lives, coins, score and the Star Coins left to spend
+= 遊戲畫面：三個存檔位各自的生命、金幣、分數和可用的星星金幣
+
+Game screen: bolts, raritanium, health experience, weapons with their experience, gadgets, ship upgrades, skill points and Platinum Bolts
+= 遊戲畫面：螺栓、稀有金屬、生命經驗、武器及其經驗、道具、飛船升級、技能點和白金螺栓
+
+Game screen: bolts, experience, weapons with their experience, gadgets, skill points and Titanium Bolts
+= 遊戲畫面：螺栓、經驗、武器及其經驗、道具、技能點和鈦金螺栓
+
+Game screen: bolts, Dread Points, medals, weapon levels, Alpha and Omega Mods and skill points
+= 遊戲畫面：螺栓、Dread 點數、獎牌、武器等級、Alpha 和 Omega 模組以及技能點
+
+Game screen: the health of Claire, Chris, Steve and Wesker, what each of them carries and what is in the item box
+= 遊戲畫面：克蕾兒、克里斯、史蒂夫和威斯克的生命值、各自攜帶的物品以及道具箱中的物品
+
+Game screen: the smash points left to spend on moves
+= 遊戲畫面：可用於購買招式的破壞點數
+
+Game screen: the money earned so far, which unlocks drivers and places, and the ten best scores
+= 遊戲畫面：用於解鎖司機和地點的累計收入，以及十個最高分
+
+Game screen: every profile's medals in the arcade league and the challenges, which unlock characters and modes
+= 遊戲畫面：每個檔案在街機聯賽和挑戰中的獎牌，可解鎖角色和模式
+
+Game screen: the ten stats of every skater, hidden and made ones included
+= 遊戲畫面：每位滑手的十項屬性，包括隱藏和自建滑手
+
+Extra Game
+= 附加遊戲
+
+Extra Game switches
+= 附加遊戲的開關
+
+Mirror Shards
+= 鏡子碎片
+
+Spray paint
+= 噴漆
+
+Big chests
+= 大寶箱
+
+Bug Frags
+= 漏洞碎片
+
+The .gci file of a memory card.
+= 記憶卡的 .gci 檔案。
+
+rp_savedata.dat. Slots 4 to 6 belong to New Super Luigi U.
+= rp_savedata.dat。存檔位 4 至 6 屬於 New Super Luigi U。
+
+wiimj2d.sav, as an emulator keeps it.
+= 模擬器保存的 wiimj2d.sav。
+
+Normal exits
+= 普通終點
+
+Secret exits
+= 隱藏終點
+
+The Cemu emulator's folder
+= Cemu 模擬器的資料夾
+
+SMNE\data\wiimj2d.sav (SMNP or SMNJ for the other regions)
+= SMNE\data\wiimj2d.sav（其他地區為 SMNP 或 SMNJ）
+
+Game screen: vitality, the mirror shards, spray paint, music and big chests of each slot
+= 遊戲畫面：每個存檔位的體力、鏡子碎片、噴漆、音樂和大寶箱
+
+Game screen: completion, and the stages and switches of the main game and the Extra Game in each slot
+= 遊戲畫面：每個存檔位的完成度，以及本篇和附加遊戲的關卡與開關
+
+Game screen: Zenny and Bug Frags, in Team ProtoMan and Team Colonel
+= 遊戲畫面：Team ProtoMan 與 Team Colonel 的 Zenny 和漏洞碎片
+
+Game screen: Zenny and Bug Frags, in Cybeast Gregar and Cybeast Falzar
+= 遊戲畫面：Cybeast Gregar 與 Cybeast Falzar 的 Zenny 和漏洞碎片
+
+Game screen: health, missiles, power bombs and energy tanks, the beams, visors, suits and other equipment, the twelve artifacts and hard mode of each slot
+= 遊戲畫面：每個存檔位的能量、飛彈、強力炸彈和能量罐，光束、面罩、裝甲等裝備，十二件神器以及困難模式
+
+Game screen: lives, the stored items and the Star Coins of each slot, those of New Super Luigi U included
+= 遊戲畫面：每個存檔位的生命、儲存道具和星星金幣，包括 New Super Luigi U 的存檔位
+
+Game screen: score, and the lives, coins and power-up of each player, with the Star Coins and exits of all 77 levels
+= 遊戲畫面：分數，每位玩家的生命、金幣和強化道具，以及全部 77 個關卡的星星金幣和終點
+
+The memory card file of an emulator, or one save taken from it.
+= 模擬器的記憶卡檔案，或從中取出的單一存檔。
+
+Super Powers
+= 超級能力
+
+data0000.bin and the files beside it, taken off the console unlocked.
+= data0000.bin 及同一資料夾中的檔案，需從主機解密後取出。
+
+Precious Gems
+= 珍貴寶石
+
+Dragons freed
+= 解救的龍
+
+Dragon eggs
+= 龍蛋
+
+Game screen: lives, the super powers and the crystals of each slot
+= 遊戲畫面：每個存檔位的生命、超級能力和水晶
+
+Game screen: the gems, freed dragons and dragon eggs of every level
+= 遊戲畫面：每個關卡的寶石、解救的龍和龍蛋
+
+Game screen: Precious Gems and the volumes
+= 遊戲畫面：珍貴寶石和音量
+
+The Vita3K emulator's folder, or the save taken off the console unlocked with VitaShell
+= Vita3K 模擬器的資料夾，或用 VitaShell 從主機解密取出的存檔
+
+Hang time
+= 滯空時間
+
+The PlayStation 2 save with the options and the pros. Hidden skaters are listed too.
+= 包含選項和職業選手的 PlayStation 2 存檔。隱藏滑手也在清單中。
+
+Game screen: the nine stats and stat points of every skater, hidden ones included
+= 遊戲畫面：每位滑手（包括隱藏滑手）的九項屬性和屬性點
+
+Left to spend
+= 剩餘可用
+
+Game screen: the level of all nine characters, their experience and what they have left to spend
+= 遊戲畫面： 九名角色的等級、經驗值和剩餘可用的經驗值
+
+Game screen: the Force points earned so far
+= 遊戲畫面： 目前獲得的原力點數
+
+Game screen: the rank and how much of the game is finished
+= 遊戲畫面： 等級和遊戲完成度
+
