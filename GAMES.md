@@ -2282,8 +2282,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>PlayStation 2</strong> (167)</summary>
-<summary><strong>PlayStation 2</strong> (175)</summary>
+<summary><strong>PlayStation 2</strong> (180)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2802,8 +2801,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>GBA</strong> (39)</summary>
-<summary><strong>GBA</strong> (41)</summary>
+<summary><strong>GBA</strong> (42)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2853,8 +2851,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>Nintendo DS</strong> (24)</summary>
-<summary><strong>Nintendo DS</strong> (27)</summary>
+<summary><strong>Nintendo DS</strong> (28)</summary>
 
 | Game | Screen |
 |---|---|
