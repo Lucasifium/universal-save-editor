@@ -72969,9 +72969,6 @@ Synthesis points
 Game screen: lives and E-Crystals
 = ゲーム画面：残機、Eクリスタル
 
-A Game Boy Advance save from an emulator or a cartridge. You can change lives and E-Crystals.
-= ゲームボーイアドバンスのセーブデータ（エミュレーター、またはカートリッジから取り出したもの）。変更できる項目：残機、Eクリスタル。
-
 E-Crystals
 = Eクリスタル
 
