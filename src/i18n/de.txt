@@ -70217,6 +70217,15 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 {0}: bonuses
 = {0}: Boni
 
+Opens with every value of the progress file by name: stars, scores and challenges of each level, unlocked parts and sandboxes
+= Öffnet jeden Wert der Fortschrittsdatei mit Namen: Sterne, Punkte und Herausforderungen jedes Levels, freigeschaltete Teile und Sandkästen
+
+Opens with every value the game keeps, by name: story flags, each character, the rooms and objects. Numbers can be changed
+= Öffnet jeden Wert, den das Spiel speichert, mit Namen: Story-Flags, jede Figur, die Räume und Objekte. Zahlen lassen sich ändern
+
+Opens with the finished missions, challenges and collectables, the play time and the game's statistics
+= Öffnet die abgeschlossenen Missionen, Herausforderungen und Sammelobjekte, die Spielzeit und die Statistiken des Spiels
+
 0.sav from the save folder of StarRupture. Data points and the level and reputation of each corporation. Close the game first.
 = 0.sav aus dem Speicherordner von StarRupture. Datenpunkte sowie Stufe und Ansehen jedes Konzerns. Schließe zuerst das Spiel.
 
@@ -70859,8 +70868,8 @@ Careers and sandboxes from %USERPROFILE%\Saved Games\Frontier Developments\Juras
 Chitose
 = Chitose
 
-CommanderSlot000.sav from %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames. The officers of your station: their trait, missions, years of service and stress. Stress runs from 0 to 1 and is only in the file for officers who have some. Close the game first.
-= CommanderSlot000.sav aus %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames. Die Beamten deiner Wache: Eigenschaft, Missionen, Dienstjahre und Stress. Stress geht von 0 bis 1 und steht nur bei Beamten in der Datei, die welchen haben. Schließe zuerst das Spiel.
+CommanderSlot000.sav from %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames. The officers of your station: their trait, missions, years of service and stress. Stress runs from 0 to 1 and is only in the file for officers who have some. A file with the game's checksum in it opens for viewing only. Close the game first.
+= CommanderSlot000.sav aus %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames. Die Beamten deiner Wache: Eigenschaft, Missionen, Dienstjahre und Stress. Stress geht von 0 bis 1 und steht nur bei Beamten in der Datei, die welchen haben. Eine Datei mit der Prüfsumme des Spiels lässt sich nur ansehen. Schließe zuerst das Spiel.
 
 Crazy Delivery, course {0}
 = Crazy Delivery, Strecke {0}
@@ -70880,8 +70889,8 @@ Game screen: every character's traits and trait points, archetype levels, materi
 Game screen: money, the upgrades of the Goromaru and the best scores of the minigames. The save is decrypted, with its checksum kept right
 = Spielansicht: Geld, die Ausbauten der Goromaru und die Bestwerte der Minispiele. Der Spielstand wird entschlüsselt, seine Prüfsumme bleibt richtig
 
-Game screen: the best rating, best time and times completed of every mission (LevelStats.sav), and the missions and grades that open rewards (MetaGameProfile.sav). Commander mode (CommanderSlot000.sav): every officer's trait, missions, years of service and stress
-= Spielansicht: beste Wertung, Bestzeit und Abschlüsse jeder Mission (LevelStats.sav) sowie die Missionen und Bewertungen, die Belohnungen freischalten (MetaGameProfile.sav). Kommandantenmodus (CommanderSlot000.sav): Eigenschaft, Missionen, Dienstjahre und Stress jedes Beamten
+Game screen: the best rating, best time and times completed of every mission (LevelStats.sav), and the missions and grades that open rewards (MetaGameProfile.sav). Commander mode (CommanderSlot000.sav): every officer's trait, missions, years of service and stress (a file with the game's checksum in it can only be viewed)
+= Spielansicht: beste Wertung, Bestzeit und Abschlüsse jeder Mission (LevelStats.sav) sowie die Missionen und Bewertungen, die Belohnungen freischalten (MetaGameProfile.sav). Kommandantenmodus (CommanderSlot000.sav): Eigenschaft, Missionen, Dienstjahre und Stress jedes Beamten (eine Datei mit der Prüfsumme des Spiels lässt sich nur ansehen)
 
 Game screen: the best score and best time of every mission, on normal and on hard. The save's encryption and checksum are redone on write
 = Spielansicht: Bestwert und Bestzeit jeder Mission, auf Normal und auf Schwer. Verschlüsselung und Prüfsumme des Spielstands werden beim Schreiben neu erzeugt
@@ -71002,3 +71011,6 @@ profile.sav from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, in the folder named af
 
 save_0.sav, save_1.sav and so on from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, in the folder named after your account: one file for each character. Shows the places, bosses and items that the campaign and the adventure rolled, and the area each is in. A new difficulty counts for the world as it is, without a new roll. Close the game first.
 = save_0.sav, save_1.sav und so weiter aus %LOCALAPPDATA%\Remnant2\Saved\SaveGames, im Ordner mit dem Namen deines Kontos: eine Datei pro Spielfigur. Zeigt die Orte, Bosse und Gegenstände, die Kampagne und Abenteuer ausgewürfelt haben, und das Gebiet, in dem sie liegen. Eine neue Schwierigkeit gilt für die Welt, wie sie ist, ohne neuen Wurf. Schließe zuerst das Spiel.
+
+This commander file has a checksum from the game that the editor can't work out again, so it opens for viewing only.
+= Diese Kommandantendatei enthält eine Prüfsumme des Spiels, die der Editor nicht neu berechnen kann. Sie lässt sich daher nur ansehen.

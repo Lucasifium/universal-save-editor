@@ -13,8 +13,9 @@ use md5::{Digest, Md5};
 pub const ES3_DEFAULT_PASSWORD: &str = "password";
 
 /// Passwords of games known to use Easy Save 3 encryption with their own password, as
-/// published by those games' open-source save editors (Phasmophobia, Lethal Company, R.E.P.O., The Spell Brigade).
-pub const ES3_GAME_PASSWORDS: &[&str] = &["t36gref9u84y7f43g", "lcslime14a5", "Why would you want to cheat?... :o It's no fun. :') :'D", "vhp*UCETJFwjE*8B!EPE"];
+/// published by those games' open-source save editors (Phasmophobia, Lethal Company, R.E.P.O., The Spell Brigade,
+/// Heavenly Bodies).
+pub const ES3_GAME_PASSWORDS: &[&str] = &["t36gref9u84y7f43g", "lcslime14a5", "Why would you want to cheat?... :o It's no fun. :') :'D", "vhp*UCETJFwjE*8B!EPE", "ooh-heaven-is-a-place-on-earth"];
 
 fn es3_key(password: &str, iv: &[u8]) -> [u8; 16] {
     let mut key = [0u8; 16];
@@ -318,6 +319,45 @@ pub fn fallout_shelter_encrypt(plain: &[u8]) -> Vec<u8> {
     use base64::Engine;
     let body = cbc::Encryptor::<aes::Aes256>::new(&FS_KEY.into(), FS_IV.into()).encrypt_padded_vec_mut::<Pkcs7>(plain);
     base64::engine::general_purpose::STANDARD.encode(body).into_bytes()
+}
+
+/// Bad Piggies `Progress.dat` and `Achievements.xml`: the SHA-1 of the rest, then AES-256-CBC (PKCS7)
+/// XML. Key and IV are 48 bytes of PBKDF2-HMAC-SHA1 (1,000 rounds, a fixed salt) of a password per
+/// file, as published by the open-source badpiggies-editor.
+const BP_SALT: [u8; 13] = [82, 166, 66, 87, 146, 51, 179, 108, 242, 110, 98, 237, 124];
+const BP_PASSWORDS: [&str; 2] = ["56SA%FG42Dv5#4aG67f2", "fHHg5#%3RRfnJi78&%lP?65"];
+
+fn bad_piggies_key(which: u8) -> Option<([u8; 32], [u8; 16])> {
+    let pw = BP_PASSWORDS.get(usize::from(which))?;
+    let mut d = [0u8; 48];
+    pbkdf2::pbkdf2_hmac::<sha1::Sha1>(pw.as_bytes(), &BP_SALT, 1000, &mut d);
+    let (mut k, mut iv) = ([0u8; 32], [0u8; 16]);
+    k.copy_from_slice(&d[..32]);
+    iv.copy_from_slice(&d[32..]);
+    Some((k, iv))
+}
+
+/// The plain XML and which password opened it.
+pub fn bad_piggies_decrypt(data: &[u8]) -> Option<(u8, Vec<u8>)> {
+    use sha1::Digest as _;
+    if data.len() < 36 || (data.len() - 20) % 16 != 0 || sha1::Sha1::digest(&data[20..]).as_slice() != &data[..20] {
+        return None;
+    }
+    (0..BP_PASSWORDS.len() as u8).find_map(|which| {
+        let (k, iv) = bad_piggies_key(which)?;
+        let plain = cbc::Decryptor::<aes::Aes256>::new(&k.into(), &iv.into()).decrypt_padded_vec_mut::<Pkcs7>(&data[20..]).ok()?;
+        let text = plain.strip_prefix(b"\xEF\xBB\xBF").unwrap_or(&plain);
+        text.starts_with(b"<?xml").then_some((which, plain))
+    })
+}
+
+pub fn bad_piggies_encrypt(which: u8, plain: &[u8]) -> Result<Vec<u8>, String> {
+    use sha1::Digest as _;
+    let (k, iv) = bad_piggies_key(which).ok_or("unknown Bad Piggies file")?;
+    let body = cbc::Encryptor::<aes::Aes256>::new(&k.into(), &iv.into()).encrypt_padded_vec_mut::<Pkcs7>(plain);
+    let mut out = sha1::Sha1::digest(&body).to_vec();
+    out.extend_from_slice(&body);
+    Ok(out)
 }
 
 /// Axiom Verge (Steam) `Save<n>.sav` and settings: AES-128-CBC (PKCS7) XML with one fixed key and
