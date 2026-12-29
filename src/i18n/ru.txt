@@ -81745,9 +81745,6 @@ Talents bought
 Darkness guns
 = Оружие Тьмы
 
-Game screen: essence to spend and relics. Talents and ammo are shown
-= Экран игры: доступная эссенция и реликвии. Таланты и патроны показаны
-
 # src/fmt/pc/blood_knights.rs
 
 autosave0.sav and its neighbours from Documents\\BloodKnights\\save. Your gold. Close the game first.
@@ -81808,6 +81805,48 @@ Slot 20: items
 
 Game screen: money, souls, items, ammunition and gifts in every slot
 = Экран игры: деньги, души, предметы, боеприпасы и подарки в каждом слоте
+
+Ring name
+= Имя на ринге
+
+Game screen: every wrestler's name and ring name, for each of the four outfits
+= Экран игры: имя и имя на ринге каждого рестлера для каждого из четырёх нарядов
+
+High scores 1
+= Рекорды 1
+
+High scores 2
+= Рекорды 2
+
+High scores 3
+= Рекорды 3
+
+High scores 4
+= Рекорды 4
+
+High scores 5
+= Рекорды 5
+
+High scores 6
+= Рекорды 6
+
+High scores 7
+= Рекорды 7
+
+High scores 8
+= Рекорды 8
+
+High scores 9
+= Рекорды 9
+
+High scores 10
+= Рекорды 10
+
+Game screen: the scores in all ten high score tables
+= Экран игры: очки во всех десяти таблицах рекордов
+
+Game screen: essence to spend and relics. Talents and ammo are shown
+= Экран игры: доступная эссенция и реликвии. Таланты и патроны показаны
 
 campaign.mlk. The money of every save slot. Close the game first.
 = campaign.mlk. Деньги каждой ячейки сохранения. Сначала закройте игру.

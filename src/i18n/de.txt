@@ -81749,9 +81749,6 @@ Talents bought
 Darkness guns
 = Darkness-Waffen
 
-Game screen: essence to spend and relics. Talents and ammo are shown
-= Spielansicht: verfügbare Essenz und Relikte. Talente und Munition werden angezeigt
-
 # src/fmt/pc/blood_knights.rs
 
 autosave0.sav and its neighbours from Documents\\BloodKnights\\save. Your gold. Close the game first.
@@ -81812,6 +81809,48 @@ Slot 20: items
 
 Game screen: money, souls, items, ammunition and gifts in every slot
 = Spielansicht: Geld, Seelen, Gegenstände, Munition und Geschenke in jedem Speicherplatz
+
+Ring name
+= Ringname
+
+Game screen: every wrestler's name and ring name, for each of the four outfits
+= Spielansicht: Name und Ringname jedes Wrestlers für jedes der vier Outfits
+
+High scores 1
+= Highscores 1
+
+High scores 2
+= Highscores 2
+
+High scores 3
+= Highscores 3
+
+High scores 4
+= Highscores 4
+
+High scores 5
+= Highscores 5
+
+High scores 6
+= Highscores 6
+
+High scores 7
+= Highscores 7
+
+High scores 8
+= Highscores 8
+
+High scores 9
+= Highscores 9
+
+High scores 10
+= Highscores 10
+
+Game screen: the scores in all ten high score tables
+= Spielansicht: die Punktzahlen in allen zehn Highscore-Tabellen
+
+Game screen: essence to spend and relics. Talents and ammo are shown
+= Spielansicht: verfügbare Essenz und Relikte. Talente und Munition werden angezeigt
 
 campaign.mlk. The money of every save slot. Close the game first.
 = campaign.mlk. Das Geld jedes Speicherplatzes. Schließe zuerst das Spiel.

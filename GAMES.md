@@ -2332,7 +2332,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>PlayStation 2</strong> (188)</summary>
+<summary><strong>PlayStation 2</strong> (189)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2466,6 +2466,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Rumble Racing | *Unlocks*: unlocked cars, tracks and cups. |
 | Rygar: The Legendary Adventure | *Status*: life and stats, tablets and scrolls. |
 | Scooby-Doo! Night of 100 Frights | *Supplies*: Scooby Snacks, bubble gum, soap and monster tokens. |
+| Sega Superstars Tennis | *High scores*: the scores in all ten high score tables. |
 | Shadow Hearts | *Items*: cash, items and the souls Yuri can fuse with. |
 | Shaun Palmer's Pro Snowboarder | *Riders*: rider stats, levels, cheats, and movies. |
 | Shin Megami Tensei: Lucifer's Call (PlayStation 2) | *Party*: Macca and the playthrough cycle, the protagonist's and each demon's level, experience, HP, MP, stats and skills, the stock of every item and gem, and the special items. USA and Europe. |
@@ -2626,7 +2627,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>N64</strong> (30)</summary>
+<summary><strong>N64</strong> (32)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2659,6 +2660,8 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Super Smash Bros. | *Fighters* (N64 emulator `.sra` or `.srm` saves): unlocked fighters and stage, every fighter's 1P records and 2P records, and the options. |
 | The Legend of Zelda: Majora's Mask | *Majora* (N64 `.fla` or `.srm` and GameCube `.gci` saves): per slot rupees and wallet, health, heart pieces, magic, double defense, the sword, shield, quiver and bomb bag with all ammunition, every item, mask, song and boss remains, each temple's stray fairies, keys, map, compass and boss key, and the owl statues. The Bombers' Notebook and other events are in the Tree. |
 | The Legend of Zelda: Ocarina of Time | *Link* (N64 `.sra` or `.srm` and GameCube `.gci` saves): per file health, magic, rupees, equipment, every item with ammunition and upgrades, songs, medallions, stones and each dungeon's map, compass and boss key. All other flags are in the Tree. |
+| WCW/nWo Revenge | *Wrestlers*: every wrestler's name and ring name, for each of the four outfits. |
+| WWF WrestleMania 2000 | *Wrestlers*: every wrestler's name and ring name, for each of the four outfits. |
 | Yoshi's Story | Black and White Yoshi, every course of Trial mode, and the best scores of the story and each course. |
 
 </details>

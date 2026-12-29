@@ -1,0 +1,97 @@
+name = "Sega Superstars Tennis (PlayStation 2)"
+tab = "High scores"
+accent = [40, 110, 200]
+kind = "Sega Superstars Tennis save"
+markers = ["/High scores 1"]
+subtitle = "The memory card file of an emulator, or one save taken from it."
+
+[[tables]]
+title = "High scores 1"
+path = "/High scores 1"
+name = []
+cols = [
+    ["Name", "/Name"],
+    ["Score", "/Score"],
+]
+
+[[tables]]
+title = "High scores 2"
+path = "/High scores 2"
+name = []
+cols = [
+    ["Name", "/Name"],
+    ["Partner", "/Partner"],
+    ["Score", "/Score"],
+]
+
+[[tables]]
+title = "High scores 3"
+path = "/High scores 3"
+name = []
+cols = [
+    ["Name", "/Name"],
+    ["Score", "/Score"],
+]
+
+[[tables]]
+title = "High scores 4"
+path = "/High scores 4"
+name = []
+cols = [
+    ["Name", "/Name"],
+    ["Score", "/Score"],
+]
+
+[[tables]]
+title = "High scores 5"
+path = "/High scores 5"
+name = []
+cols = [
+    ["Name", "/Name"],
+    ["Score", "/Score"],
+]
+
+[[tables]]
+title = "High scores 6"
+path = "/High scores 6"
+name = []
+cols = [
+    ["Name", "/Name"],
+    ["Score", "/Score"],
+]
+
+[[tables]]
+title = "High scores 7"
+path = "/High scores 7"
+name = []
+cols = [
+    ["Name", "/Name"],
+    ["Score", "/Score"],
+]
+
+[[tables]]
+title = "High scores 8"
+path = "/High scores 8"
+name = []
+cols = [
+    ["Name", "/Name"],
+    ["Score", "/Score"],
+]
+
+[[tables]]
+title = "High scores 9"
+path = "/High scores 9"
+name = []
+cols = [
+    ["Name", "/Name"],
+    ["Score", "/Score"],
+]
+
+[[tables]]
+title = "High scores 10"
+path = "/High scores 10"
+name = []
+cols = [
+    ["Name", "/Name"],
+    ["Score", "/Score"],
+]

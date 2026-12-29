@@ -81750,9 +81750,6 @@ Talents bought
 Darkness guns
 = ダークネスガン
 
-Game screen: essence to spend and relics. Talents and ammo are shown
-= ゲーム画面: 使えるエッセンスとレリック。タレントと弾薬は表示のみ
-
 # src/fmt/pc/blood_knights.rs
 
 autosave0.sav and its neighbours from Documents\\BloodKnights\\save. Your gold. Close the game first.
@@ -81813,6 +81810,48 @@ Slot 20: items
 
 Game screen: money, souls, items, ammunition and gifts in every slot
 = ゲーム画面: 全スロットのお金、ソウル、アイテム、弾薬、ギフト
+
+Ring name
+= リングネーム
+
+Game screen: every wrestler's name and ring name, for each of the four outfits
+= ゲーム画面:4種類の衣装ごとの、全レスラーの名前とリングネーム
+
+High scores 1
+= ハイスコア 1
+
+High scores 2
+= ハイスコア 2
+
+High scores 3
+= ハイスコア 3
+
+High scores 4
+= ハイスコア 4
+
+High scores 5
+= ハイスコア 5
+
+High scores 6
+= ハイスコア 6
+
+High scores 7
+= ハイスコア 7
+
+High scores 8
+= ハイスコア 8
+
+High scores 9
+= ハイスコア 9
+
+High scores 10
+= ハイスコア 10
+
+Game screen: the scores in all ten high score tables
+= ゲーム画面:全10種類のハイスコア表のスコア
+
+Game screen: essence to spend and relics. Talents and ammo are shown
+= ゲーム画面: 使えるエッセンスとレリック。タレントと弾薬は表示のみ
 
 campaign.mlk. The money of every save slot. Close the game first.
 = campaign.mlk。すべてのセーブスロットの所持金。先にゲームを閉じてください。
