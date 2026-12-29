@@ -10850,7 +10850,7 @@ Gunslinger
 = Gunslinger
 
 Healer
-= Healer
+= 治療師
 
 Healing charge
 = 回復チャージ
@@ -82732,6 +82732,23 @@ Genderuwo
 Blorong
 = Blorong
 
+Clarity
+= 明晰
+
+Curing
+= 治癒
+
+Restore
+= 回復
+
+Missile launcher
+= ミサイルランチャー
+
+Race track {0}
+= コース{0}
+
+Storage chest
+= 収納箱
 Game screen: the puzzles you have solved in each game
 = ゲーム画面: 各ゲームで解いたパズル
 

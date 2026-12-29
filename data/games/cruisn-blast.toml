@@ -35,5 +35,5 @@ title = "Tracks"
 path = "/tracks"
 cols = [["Key 1", "/trackSecretsFound/0"], ["Key 2", "/trackSecretsFound/1"], ["Key 3", "/trackSecretsFound/2"]]
 names = [
-    ["#", "Track {0}"],
+    ["#", "Race track {0}"],
 ]

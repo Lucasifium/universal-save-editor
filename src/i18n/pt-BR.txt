@@ -10850,7 +10850,7 @@ Gunslinger
 = Gunslinger
 
 Healer
-= Healer
+= Curandeiro
 
 Healing charge
 = Carga de cura
@@ -82730,6 +82730,23 @@ Genderuwo
 Blorong
 = Blorong
 
+Clarity
+= Clareza
+
+Curing
+= Cura
+
+Restore
+= Restauração
+
+Missile launcher
+= Lança-mísseis
+
+Race track {0}
+= Pista {0}
+
+Storage chest
+= Baú
 Game screen: the puzzles you have solved in each game
 = Tela do jogo: os quebra-cabeças que você resolveu em cada jogo
 

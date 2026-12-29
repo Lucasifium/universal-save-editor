@@ -10850,7 +10850,7 @@ Gunslinger
 = Gunslinger
 
 Healer
-= Healer
+= Целитель
 
 Healing charge
 = Заряд лечения
@@ -18434,7 +18434,7 @@ Encyclopedia
 = Энциклопедия
 
 Endurance
-= Выносливость
+= Стойкость
 
 Enemies
 = Враги
@@ -82727,6 +82727,23 @@ Genderuwo
 Blorong
 = Blorong
 
+Clarity
+= Ясность
+
+Curing
+= Излечение
+
+Restore
+= Восстановление
+
+Missile launcher
+= Ракетная установка
+
+Race track {0}
+= Трасса {0}
+
+Storage chest
+= Сундук
 Game screen: the puzzles you have solved in each game
 = Экран игры: головоломки, решённые в каждой игре
 
