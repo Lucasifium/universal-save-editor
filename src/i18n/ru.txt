@@ -70450,3 +70450,42 @@ slot00 to slot24. Gold, every unit's level, stats and skill levels, and the conv
 
 svdt from the game's save folder. Rupees, every character's level, food, materials and trophies. Close the emulator first.
 = svdt из папки сохранений игры. Рупии, уровень каждого персонажа, еда, материалы и трофеи. Сначала закройте эмулятор.
+
+Game screen: raw material, Pup Drive and every item in the pack
+= Экран игры: сырьё, очки рвения и все предметы в рюкзаке
+
+single.sav from a slot's folder. Raw material, Pup Drive and everything in the pack. Close the emulator first.
+= single.sav из папки сохранения. Сырьё, очки рвения и всё содержимое рюкзака. Сначала закройте эмулятор.
+
+Raw material
+= Сырьё
+
+Pup Drive
+= Очки рвения
+
+Bomb Rock
+= Камень-бомба
+
+Scrummy Bone
+= Вкусная косточка
+
+Ultra-Spicy Spray
+= Сверхострый спрей
+
+Trackonator
+= Бомба-преследователь
+
+Ice Blast
+= Ледяная бомба
+
+Glow Seed
+= Светящееся семя
+
+Emergency Kit
+= Аварийный набор
+
+Lightning Shock
+= Парализующая молния
+
+Pikpik Carrot
+= Морковка Пикпик

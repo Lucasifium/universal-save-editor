@@ -71,6 +71,9 @@ pub struct SatInfo {
     /// 0 (48-byte chunk headers) or 0x22222222 (49 bytes, with the compression code).
     pub version: u32,
     pub max: u32,
+    /// What an earlier, longer save left behind the last chunk (Pikmin 4 writes over its file
+    /// without cutting it off). Kept as it is.
+    pub rest: Vec<u8>,
 }
 
 /// The most a save may unpack to.
@@ -99,7 +102,9 @@ pub fn sat_open(d: &[u8]) -> Option<(SatInfo, Vec<u8>)> {
     let (cl_at, ul_at) = if version == 0 { (32, 24) } else { (33, 25) };
     let mut pos = first;
     let mut body = Vec::new();
-    while pos < d.len() {
+    // An Unreal file with its length in front says where the chunks end.
+    let done = |body: &[u8]| version == 0 && first == 0 && body.get(4..8) == Some(b"GVAS") && u32_at(body, 0).is_some_and(|n| n as usize == body.len() - 4);
+    while pos < d.len() && !done(&body) {
         if d.get(pos..pos + 4)? != SAT_TAG {
             return None;
         }
@@ -118,7 +123,7 @@ pub fn sat_open(d: &[u8]) -> Option<(SatInfo, Vec<u8>)> {
     }
     // Remnant 2: CRC-32, unpacked size and save version in front of the chunks.
     let r2 = first == 12 && version == 0x2222_2222 && u32_at(d, 4).is_some_and(|n| n as usize == body.len() + 8);
-    Some((SatInfo { header: d[..first].to_vec(), r2, version, max }, body))
+    Some((SatInfo { header: d[..first].to_vec(), r2, version, max, rest: d[pos.min(d.len())..].to_vec() }, body))
 }
 
 /// CRC-32 (IEEE) of Remnant 2's unpacked file after its first four bytes.
@@ -152,6 +157,7 @@ pub fn sat_pack(info: &SatInfo, body: &[u8]) -> Result<Vec<u8>, String> {
         out.extend_from_slice(&h);
         out.extend_from_slice(&comp);
     }
+    out.extend_from_slice(&info.rest);
     Ok(out)
 }
 
@@ -171,7 +177,7 @@ mod tests {
     #[test]
     fn satisfactory_round_trip() {
         let body: Vec<u8> = (0..300_000u32).map(|i| (i % 253) as u8).collect();
-        let info = SatInfo { header: vec![7; 40], r2: false, version: 0x2222_2222, max: 131072 };
+        let info = SatInfo { header: vec![7; 40], r2: false, version: 0x2222_2222, max: 131072, rest: vec![] };
         let f = sat_pack(&info, &body).unwrap();
         let (i2, b2) = sat_open(&f).unwrap();
         assert_eq!(i2, info);
@@ -182,6 +188,19 @@ mod tests {
     }
 
     #[test]
+    fn leftovers_behind_a_shorter_save_are_kept() {
+        let mut body = (300_004u32 - 4).to_le_bytes().to_vec();
+        body.extend(b"GVAS");
+        body.extend((8..300_004u32).map(|i| (i % 253) as u8));
+        let info = SatInfo { header: vec![], r2: false, version: 0, max: 0x20000, rest: SAT_TAG.repeat(20) };
+        let f = sat_pack(&info, &body).unwrap();
+        assert_eq!(sat_open(&f), Some((info, body.clone())));
+        // Without the length nothing says where the save ends.
+        body[0] ^= 1;
+        assert_eq!(sat_open(&sat_pack(&SatInfo { header: vec![], r2: false, version: 0, max: 0x20000, rest: vec![9; 80] }, &body).unwrap()), None);
+    }
+
+    #[test]
     fn remnant2_header_and_crc() {
         let mut body: Vec<u8> = (0..70_000u32).map(|i| (i % 249) as u8).collect();
         let n = body.len() as u32 + 4;
@@ -189,7 +208,7 @@ mod tests {
         let mut header = vec![0u8; 12];
         header[4..8].copy_from_slice(&(body.len() as u32 + 8).to_le_bytes());
         header[8..12].copy_from_slice(&9u32.to_le_bytes());
-        let info = SatInfo { header, r2: true, version: 0x2222_2222, max: 0x20000 };
+        let info = SatInfo { header, r2: true, version: 0x2222_2222, max: 0x20000, rest: vec![] };
         let f = sat_pack(&info, &body).unwrap();
         let (i2, b2) = sat_open(&f).unwrap();
         assert!(i2.r2);

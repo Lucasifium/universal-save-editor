@@ -1932,7 +1932,16 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>Switch</strong> (56)</summary>
+<summary><strong>Wii U</strong> (1)</summary>
+
+| Game | Screen |
+|---|---|
+| Super Mario 3D World | *Levels* (`GameData.bin`): the Green Stars and stamp of every level. Wii U saves open too, with lives and coins. |
+
+</details>
+
+<details>
+<summary><strong>Switch</strong> (57)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1968,6 +1977,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | No More Heroes 3 | *Travis* (`JCTSaveSlot`): money, WESN, skill levels, sushi and story unlocks. |
 | One Step From Eden | *Heroes* (`SaveData`): unlock level, hell passes and the heroes and kits you can pick. |
 | Part Time UFO | *Jobski* (`RootData.json`): coins, plane tickets and unlocked costumes. |
+| Pikmin 4 | *Pack* (`single.sav`): raw material, Pup Drive and every item in the pack. |
 | Poi: Explorer Edition | *Explorer* (`poi_save`): coins, tools and totals of all three save slots. |
 | Razed | *Runner* (`PlayerGameState_`): abilities, totals and finished levels. |
 | Samurai Jack: Battle Through Time | *Jack* (`SaveData`): money, skill points, health and energy of the first save slot. |

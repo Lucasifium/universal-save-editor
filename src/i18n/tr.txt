@@ -70451,3 +70451,42 @@ slot00 to slot24. Gold, every unit's level, stats and skill levels, and the conv
 
 svdt from the game's save folder. Rupees, every character's level, food, materials and trophies. Close the emulator first.
 = Oyunun kayıt klasöründeki svdt. Rupiler, her karakterin seviyesi, yiyecekler, malzemeler ve kupalar. Önce emülatörü kapatın.
+
+Game screen: raw material, Pup Drive and every item in the pack
+= Oyun ekranı: ham madde, azim puanı ve çantadaki tüm eşyalar
+
+single.sav from a slot's folder. Raw material, Pup Drive and everything in the pack. Close the emulator first.
+= Bir kayıt klasöründeki single.sav. Ham madde, azim puanı ve çantadaki her şey. Önce emülatörü kapatın.
+
+Raw material
+= Ham madde
+
+Pup Drive
+= Azim puanı
+
+Bomb Rock
+= Bomba kaya
+
+Scrummy Bone
+= Leziz kemik
+
+Ultra-Spicy Spray
+= Ultra acı sprey
+
+Trackonator
+= Takip bombası
+
+Ice Blast
+= Buz bombası
+
+Glow Seed
+= Işıldayan tohum
+
+Emergency Kit
+= Acil durum kiti
+
+Lightning Shock
+= Şok yıldırımı
+
+Pikpik Carrot
+= Pikpik havucu

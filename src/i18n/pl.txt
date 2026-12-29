@@ -70454,3 +70454,42 @@ slot00 to slot24. Gold, every unit's level, stats and skill levels, and the conv
 
 svdt from the game's save folder. Rupees, every character's level, food, materials and trophies. Close the emulator first.
 = svdt z folderu zapisów gry. Rupie, poziom każdej postaci, jedzenie, materiały i trofea. Najpierw zamknij emulator.
+
+Game screen: raw material, Pup Drive and every item in the pack
+= Ekran gry: surowiec, punkty zapału i wszystkie przedmioty z plecaka
+
+single.sav from a slot's folder. Raw material, Pup Drive and everything in the pack. Close the emulator first.
+= single.sav z folderu zapisu. Surowiec, punkty zapału i cała zawartość plecaka. Najpierw zamknij emulator.
+
+Raw material
+= Surowiec
+
+Pup Drive
+= Punkty zapału
+
+Bomb Rock
+= Kamienna bomba
+
+Scrummy Bone
+= Pyszna kość
+
+Ultra-Spicy Spray
+= Ultrapikantny spray
+
+Trackonator
+= Bomba tropiąca
+
+Ice Blast
+= Lodowa bomba
+
+Glow Seed
+= Świecące nasiono
+
+Emergency Kit
+= Zestaw ratunkowy
+
+Lightning Shock
+= Porażający piorun
+
+Pikpik Carrot
+= Marchewka Pikpik

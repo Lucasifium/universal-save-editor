@@ -70420,3 +70420,42 @@ slot00 to slot24. Gold, every unit's level, stats and skill levels, and the conv
 
 svdt from the game's save folder. Rupees, every character's level, food, materials and trophies. Close the emulator first.
 = 게임 세이브 폴더의 svdt입니다. 루피, 각 캐릭터의 레벨, 음식, 재료, 트로피를 편집합니다. 먼저 에뮬레이터를 종료하십시오.
+
+Game screen: raw material, Pup Drive and every item in the pack
+= 게임 화면: 자재, 의욕, 배낭의 모든 아이템
+
+single.sav from a slot's folder. Raw material, Pup Drive and everything in the pack. Close the emulator first.
+= 저장 슬롯 폴더의 single.sav. 자재, 의욕, 배낭에 든 모든 것. 먼저 에뮬레이터를 종료하십시오.
+
+Raw material
+= 자재
+
+Pup Drive
+= 의욕
+
+Bomb Rock
+= 폭탄바위
+
+Scrummy Bone
+= 별미 뼈다귀
+
+Ultra-Spicy Spray
+= 불맛 분무기
+
+Trackonator
+= 추적 폭탄
+
+Ice Blast
+= 얼음 폭탄
+
+Glow Seed
+= 반짝 씨앗
+
+Emergency Kit
+= 비상용 키트
+
+Lightning Shock
+= 마비 번개
+
+Pikpik Carrot
+= 피크피크당근

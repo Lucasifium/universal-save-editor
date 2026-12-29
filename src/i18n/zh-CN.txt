@@ -70447,3 +70447,42 @@ slot00 to slot24. Gold, every unit's level, stats and skill levels, and the conv
 
 svdt from the game's save folder. Rupees, every character's level, food, materials and trophies. Close the emulator first.
 = 游戏存档文件夹中的 svdt。卢比、每个角色的等级、食物、材料和奖杯。请先关闭模拟器。
+
+Game screen: raw material, Pup Drive and every item in the pack
+= 游戏界面：材料、干劲点数和背包里的所有物品
+
+single.sav from a slot's folder. Raw material, Pup Drive and everything in the pack. Close the emulator first.
+= 存档文件夹里的 single.sav。材料、干劲点数和背包里的所有物品。请先关闭模拟器。
+
+Raw material
+= 材料
+
+Pup Drive
+= 干劲点数
+
+Bomb Rock
+= 炸弹岩
+
+Scrummy Bone
+= 上瘾骨头
+
+Ultra-Spicy Spray
+= 激辣喷雾
+
+Trackonator
+= 追踪炸弹
+
+Ice Blast
+= 冰炸弹
+
+Glow Seed
+= 发光种子
+
+Emergency Kit
+= 急救箱
+
+Lightning Shock
+= 麻痹雷电
+
+Pikpik Carrot
+= 皮克皮克胡萝卜

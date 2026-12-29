@@ -70452,3 +70452,42 @@ slot00 to slot24. Gold, every unit's level, stats and skill levels, and the conv
 
 svdt from the game's save folder. Rupees, every character's level, food, materials and trophies. Close the emulator first.
 = ゲームのセーブフォルダーにあるsvdtです。ルピー、各キャラクターのレベル、食べ物、素材、トロフィーを編集できます。先にエミュレーターを閉じてください。
+
+Game screen: raw material, Pup Drive and every item in the pack
+= ゲーム画面：シザイ、ヤルキ、持ち物のすべてのアイテム
+
+single.sav from a slot's folder. Raw material, Pup Drive and everything in the pack. Close the emulator first.
+= セーブスロットのフォルダーにある single.sav。シザイ、ヤルキ、持ち物のすべて。先にエミュレーターを閉じてください。
+
+Raw material
+= シザイ
+
+Pup Drive
+= ヤルキ
+
+Bomb Rock
+= バクダン岩
+
+Scrummy Bone
+= やみつきボーン
+
+Ultra-Spicy Spray
+= ゲキカラスプレー
+
+Trackonator
+= オッカケバクダン
+
+Ice Blast
+= アイスバクダン
+
+Glow Seed
+= ヒカリのタネ
+
+Emergency Kit
+= 緊急時キット
+
+Lightning Shock
+= しびれサンダー
+
+Pikpik Carrot
+= ピクピクニンジン

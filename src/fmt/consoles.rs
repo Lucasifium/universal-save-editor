@@ -165,7 +165,9 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     b.big_endian = game.key == "sm3" && big(d);
     rows(&mut b, d, game.key, &slots);
     (game.more)(&mut b, d);
-    Some(b.finish_with(game.kind, game.seal.clone(), Some(post)).with_note(tx("Close the emulator first.")))
+    let doc = b.finish_with(game.kind, game.seal.clone(), Some(post));
+    // Animal Well is the one PC game here.
+    Some(if game.key == "aw" { doc } else { doc.with_note(tx("Close the emulator first.")) })
 }
 
 fn post(d: &mut Vec<u8>, changes: &[(Arc<str>, String)]) -> Result<(), String> {
@@ -418,7 +420,7 @@ fn seal_bank(d: &mut Vec<u8>) {
     d.copy_within(..0x400, at);
 }
 
-/// The parts of a bank: what each is, where its value is and where its list is.
+/// The parts of a bank: what each is, where its value is and how many numbers its list holds.
 fn parts(d: &[u8]) -> HashMap<u16, (usize, usize)> {
     let mut out = HashMap::new();
     let mut at = 0x450;
@@ -428,7 +430,7 @@ fn parts(d: &[u8]) -> HashMap<u16, (usize, usize)> {
         if long > d.len() {
             break;
         }
-        out.entry(le16_or_0(d, at + 14)).or_insert((at, at + 16));
+        out.entry(le16_or_0(d, at + 14)).or_insert((at, if size == 4 { count } else { 0 }));
         at += 16 + long.next_multiple_of(16);
     }
     out
@@ -438,8 +440,12 @@ fn daxter(b: &mut Builder, d: &[u8]) {
     let Some(game) = bank(d) else { return };
     let parts = parts(d);
     let mut amount = |path: &[&str], id: u16, place: usize, hi: i64, copies: &[usize]| {
-        let Some(&(value, list)) = parts.get(&id) else { return };
-        let at = if place == 0 { value } else { list + (place - 1) * 4 };
+        let Some(&(part, count)) = parts.get(&id) else { return };
+        if place > count {
+            return;
+        }
+        // Place 0 is the part's own number; its list follows the 16-byte header.
+        let at = if place == 0 { part } else { part + 12 + place * 4 };
         let now = super::fields::read(d, at, Kind::F32Int, false).and_then(|v| v.as_f64()).unwrap_or(0.0);
         b.ranged(path, at, Kind::F32Int, 0, hi.max(now as i64));
         for &c in copies {

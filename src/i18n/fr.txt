@@ -70451,3 +70451,42 @@ slot00 to slot24. Gold, every unit's level, stats and skill levels, and the conv
 
 svdt from the game's save folder. Rupees, every character's level, food, materials and trophies. Close the emulator first.
 = svdt du dossier de sauvegarde du jeu. Rubis, le niveau de chaque personnage, nourriture, matériaux et trophées. Fermez d'abord l'émulateur.
+
+Game screen: raw material, Pup Drive and every item in the pack
+= Écran de jeu : matériau brut, points de motivation et tous les objets du sac
+
+single.sav from a slot's folder. Raw material, Pup Drive and everything in the pack. Close the emulator first.
+= single.sav du dossier d'une partie. Matériau brut, points de motivation et tout le contenu du sac. Fermez d'abord l'émulateur.
+
+Raw material
+= Matériau brut
+
+Pup Drive
+= Points de motivation
+
+Bomb Rock
+= Bombe-roc
+
+Scrummy Bone
+= Os exquis
+
+Ultra-Spicy Spray
+= Spray super piquant
+
+Trackonator
+= Bombe autoguidée
+
+Ice Blast
+= Bombe-glace
+
+Glow Seed
+= Graine luisante
+
+Emergency Kit
+= Kit d'urgence
+
+Lightning Shock
+= Coup de foudre
+
+Pikpik Carrot
+= Carotte Pikpik

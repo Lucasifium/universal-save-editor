@@ -1780,6 +1780,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Jak 3 (PlayStation 2)", "action"),
     ("Animal Well", "action"),
     ("Overcooked! 2", "action"),
+    ("Pikmin 4 (Switch)", "strategy"),
 ];
 
 #[cfg(test)]
