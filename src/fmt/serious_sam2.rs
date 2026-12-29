@@ -16,7 +16,9 @@ const BLOCK: usize = 0x2000;
 const START: &[u8] = b"CTSEMETA\xCD\xAB\x34\x12";
 const GAME: &[u8] = b"$Version: Serious Sam 2;";
 
-/// The most the public saves hold.
+/// Far more players than the game has: a damaged file can claim any number.
+const PLAYERS_MOST: usize = 16;
+/// The most health and armor on the normal and harder difficulties.
 const MOST: i64 = 200;
 
 /// The data without its checksums, when every one of them is right.
@@ -251,7 +253,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             let Some(chapter) = status.get(member) else { continue };
             // A chapter that wasn't reached yet has no players.
             let players = chapter.get("scs_ahpsPlayerData").map_or(&[][..], Item::list);
-            let players: Vec<&Item> = players.iter().filter_map(|p| objects.get(&i32_at(d, p.at()?)?)).collect();
+            let players: Vec<&Item> = players.iter().take(PLAYERS_MOST).filter_map(|p| objects.get(&i32_at(d, p.at()?)?)).collect();
             if players.is_empty() {
                 continue;
             }
@@ -266,11 +268,6 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
                 for (label, member, most) in [("Health", "ps_slHealth", MOST), ("Armor", "ps_slArmor", MOST), ("Lives", "ps_ctLives", most)] {
                     if let Some(at) = player.get(member).and_then(Item::at) {
                         b.ranged(&[name, &who, label], at, Kind::I32, 0, most);
-                    }
-                }
-                for (n, ammo) in player.get("ps_aslAmmoQuantity").map_or(&[][..], Item::list).iter().enumerate() {
-                    if let Some(at) = ammo.at() {
-                        b.ranged(&[name, &who, "Ammo", &format!("Ammo {}", n + 1)], at, Kind::I32, 0, most);
                     }
                 }
             }
@@ -328,7 +325,7 @@ mod tests {
         let plain = open(&d).unwrap();
         assert_eq!(pack(&plain), d);
         let mut doc = parse(&plain).unwrap();
-        assert_eq!(doc.view, json!({"Current chapter": {"Score": 3400, "Kills": 12, "Player 1": {"Health": 90, "Armor": 10, "Lives": 4, "Ammo": {"Ammo 1": 30, "Ammo 2": 5}}}}));
+        assert_eq!(doc.view, json!({"Current chapter": {"Score": 3400, "Kills": 12, "Player 1": {"Health": 90, "Armor": 10, "Lives": 4}}}));
         assert!(doc.set("/Current chapter/Player 1/Health", Value::from(201)).is_err());
         doc.set("/Current chapter/Player 1/Lives", Value::from(20)).unwrap();
         let out = pack(&doc.to_bytes().unwrap());

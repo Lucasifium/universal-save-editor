@@ -2784,6 +2784,18 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Danganronpa V3: Killing Harmony", "action"),
     ("Danganronpa: Trigger Happy Havoc", "action"),
     ("Dragon Ball Z: Budokai Tenkaichi 3 (PlayStation 2)", "action"),
+    ("War for the Overworld", "strategy"),
+    ("Grindstone (Switch)", "strategy"),
+    ("ArcaniA: Gothic 4", "rpg"),
+    ("Caveblazers (Switch)", "roguelike"),
+    ("Rescue Team 4", "strategy"),
+    ("Salvation Prophecy", "action"),
+    ("Cooking Academy 2: World Cuisine", "simulation"),
+    ("Crashday", "action"),
+    ("KKnD: Krush Kill 'n' Destroy", "strategy"),
+    ("Treasure Planet: Battle at Procyon", "strategy"),
+    ("Railroad Tycoon II", "strategy"),
+    ("Diner Dash", "simulation"),
 ];
 
 #[cfg(test)]

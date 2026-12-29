@@ -737,6 +737,9 @@ impl P<'_> {
                 return Err("expected a quoted key".into());
             }
             keys.push(self.string()?);
+            if keys.len() > 200 {
+                return Err("tables nested too deeply".into());
+            }
             if !self.eat(b']') {
                 return Err("expected ]".into());
             }

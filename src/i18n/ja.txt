@@ -60599,8 +60599,8 @@ Game screen: gold, experience, attributes, life and mana, spell levels, and the 
 A .sav, .savc, .savh or .savm file made by fheroes2, in %APPDATA%\\fheroes2\\files\\save. Every player's resources, heroes with their skills, armies and artifacts, and the troops in castles. Close the game first.
 = %APPDATA%\fheroes2\files\saveにある、fheroes2の.sav、.savc、.savh、.savmファイル。各プレイヤーの資源、英雄のスキル・軍隊・アーティファクト、城の部隊。先にゲームを終了してください。
 
-Game screen: every player's gold and resources, and every hero's experience, attributes, spell points, skill levels, army and artifacts, plus castle garrisons and creatures for hire. For saves made with fheroes2
-= ゲーム画面：各プレイヤーのゴールドと資源、各英雄の経験値、能力値、スペルポイント、スキルレベル、軍隊、アーティファクト、城の守備隊と雇用できるクリーチャー。fheroes2のセーブ用
+Game screen: every player's gold and resources, and every hero's experience, attributes, spell points, skill levels, army and artifacts, plus castle garrisons and creatures for hire. For saves of the original game and of fheroes2
+= ゲーム画面：各プレイヤーのゴールドと資源、各英雄の経験値、能力値、スペルポイント、スキルレベル、軍隊、アーティファクト、城の守備隊と雇用できるクリーチャー。オリジナル版とfheroes2のセーブ用
 
 A .sav file from the Save folder of Pharaoh or Pharaoh + Cleopatra. The treasury, your family's savings, taxes, wages, ratings, how the gods feel, and the goods in granaries and storage yards. Close the game first.
 = PharaohまたはPharaoh + CleopatraのSaveフォルダーにある.savファイル。国庫、一族の蓄え、税金、賃金、評価、神々の機嫌、穀物庫と倉庫の品物。先にゲームを終了してください。
@@ -82523,11 +82523,11 @@ Game screen: gold, amber and experience
 GameData000 from an emulator or a dump of your own console. Gold, amber and the party's experience.
 = エミュレーター、または自分の本体から取り出した GameData000。ゴールド、琥珀、パーティの経験値。
 
-Game screen: health, armor, lives, ammo and score
-= ゲーム画面: 体力、アーマー、残機、弾薬、スコア
+Game screen: health, armor, lives and score
+= ゲーム画面: 体力、アーマー、残機、スコア
 
-Profile.dat from Content\\SeriousSam2\\PlayerProfiles in the game's folder. What you carry when you continue the campaign: health, armor, lives and ammo. Close the game first.
-= ゲームフォルダーの Content\\SeriousSam2\\PlayerProfiles にある Profile.dat。キャンペーンを再開したときの体力、アーマー、残機、弾薬。先にゲームを閉じてください。
+Profile.dat from Content\\SeriousSam2\\PlayerProfiles in the game's folder. What you carry when you continue the campaign: health, armor and lives. Close the game first.
+= ゲームフォルダーの Content\\SeriousSam2\\PlayerProfiles にある Profile.dat。キャンペーンを再開したときの体力、アーマー、残機。先にゲームを閉じてください。
 
 Game screen: the seven skills
 = ゲーム画面: 7つのスキル
@@ -82630,3 +82630,159 @@ Stages 1 to 32
 
 Stages 33 to 35
 = ステージ 33～35
+
+A save from the original game or its expansion (.GM1, .GMC, .GX1 or .GXC), in the GAMES folder of the game. Every player's resources, heroes with their skills, armies and artifacts, and the troops in castles. Close the game first.
+= ゲームのGAMESフォルダーにある、オリジナル版のセーブ（.GM1、.GMC、.GX1、.GXC）。各プレイヤーの資源、英雄のスキル・軍隊・アーティファクト、城の部隊。先にゲームを終了してください。
+
+Game screen: mana and sins of every underlord, and the level and happiness of their creatures
+= ゲーム画面：各アンダーロードのマナと罪、クリーチャーのレベルと幸福度
+
+A saved level. The mana and sins of every underlord, and the level and happiness of the creatures they command.
+= セーブしたレベル。各アンダーロードのマナと罪、従えているクリーチャーのレベルと幸福度。
+
+Underlords
+= アンダーロード
+
+Sins to spend
+= 使える罪
+
+Sins earned
+= 得た罪
+
+Aether points
+= エーテルポイント
+
+Game screen: gems, gold and crafting materials
+= ゲーム画面: ジェム、ゴールド、クラフト素材
+
+grindstone.save from an emulator or a dump of your own console. Your gems, gold and crafting materials.
+= エミュレーターまたは自分の本体から取り出した grindstone.save。ジェム、ゴールド、クラフト素材。
+
+Bat wings
+= コウモリの翼
+
+Bone dust
+= 骨の粉
+
+Ectoplasm
+= エクトプラズム
+
+Magma
+= マグマ
+
+Bad seeds
+= 悪い種
+
+Royal crowns
+= 王冠
+
+Game screen: experience and the size of every stack you carry
+= ゲーム画面: 経験値と所持しているすべてのスタックの数
+
+A .sav file of ArcaniA: Gothic 4 or Fall of Setarrif. The experience toward the next level and every stack you carry. The save lists items by number: match one by how many you have in the game.
+= ArcaniA: Gothic 4 または Fall of Setarrif の .sav ファイル。次のレベルまでの経験値と、所持しているすべてのスタック。セーブではアイテムが番号で並んでいるので、ゲーム内の所持数で見分けてください。
+
+Experience since the last level
+= 前のレベルからの経験値
+
+Experience the next level takes
+= 次のレベルに必要な経験値
+
+Game screen: progress, and the arena's tokens, level and packs
+= ゲーム画面: 進行度と、アリーナのトークン、レベル、パック
+
+savegame.sav from an emulator or a dump of your own console. Your progress, and the arena's tokens, level and packs.
+= エミュレーターまたは自分の本体から取り出した savegame.sav。進行度と、アリーナのトークン、レベル、パック。
+
+Arena tokens
+= アリーナトークン
+
+Arena progress
+= アリーナの進行度
+
+Game screen: score, and the stars, best score and best time of every level
+= ゲーム画面: スコアと、各レベルの星、ベストスコア、ベストタイム
+
+middle.dat from %APPDATA%\\AlawarEntertainment\\rionix\\RescueTeam4\\profile\\plr000. Your score, and the stars, best score and best time of every level. Three stars are the most a level gives. Close the game first.
+= %APPDATA%\\AlawarEntertainment\\rionix\\RescueTeam4\\profile\\plr000 の middle.dat。スコアと、各レベルの星、ベストスコア、ベストタイム。星は1レベルにつき最大3つです。先にゲームを終了してください。
+
+Game screen: money, rank, skill points and health
+= ゲーム画面: 所持金、ランク、スキルポイント、体力
+
+An .xml save from Documents\\Salvation Prophecy\\Saved Games. Your money, rank, skill points and health. Close the game first.
+= Documents\\Salvation Prophecy\\Saved Games の .xml セーブ。所持金、ランク、スキルポイント、体力。先にゲームを終了してください。
+
+Ships destroyed
+= 撃破した船
+
+Game screen: score, and the score and grade of every recipe
+= ゲーム画面: スコアと、各レシピのスコアと評価
+
+profiles.xml from C:\\ProgramData\\Fugazo\\Cooking Academy 2. The first profile: its score, and the score and grade of every recipe. Close the game first.
+= C:\\ProgramData\\Fugazo\\Cooking Academy 2 の profiles.xml。最初のプロフィールのスコアと、各レシピのスコアと評価。先にゲームを終了してください。
+
+America
+= アメリカ
+
+China
+= 中国
+
+France
+= フランス
+
+India
+= インド
+
+Italy
+= イタリア
+
+Mexico
+= メキシコ
+
+Thailand
+= タイ
+
+Game screen: cash and respect points
+= ゲーム画面: 所持金とリスペクトポイント
+
+A .sav profile from the savegame folder in the game's folder. The cash and respect points of your career. Close the game first.
+= ゲームフォルダーの savegame にある .sav プロフィール。キャリアの所持金とリスペクトポイント。先にゲームを終了してください。
+
+Game screen: the oil credits of both sides
+= ゲーム画面: 両陣営のオイルクレジット
+
+GAME0.SAV to GAME9.SAV from the SURVIVER or EVOLVED folder in KKNDLEVS, in the game's folder. The oil credits of both sides. Close the game first.
+= ゲームフォルダーの KKNDLEVS にある SURVIVER または EVOLVED フォルダーの GAME0.SAV から GAME9.SAV。両陣営のオイルクレジット。先にゲームを終了してください。
+
+Survivors' oil credits
+= Survivors のオイルクレジット
+
+Evolved oil credits
+= Evolved のオイルクレジット
+
+Game screen: the campaign's victory points
+= ゲーム画面: キャンペーンの勝利ポイント
+
+A .twt save from SavedGames in the game's folder. The campaign's victory points, which pay for your fleet. Close the game first.
+= ゲームフォルダーの SavedGames にある .twt セーブ。艦隊の費用になるキャンペーンの勝利ポイント。先にゲームを終了してください。
+
+Victory points
+= 勝利ポイント
+
+Game screen: the cash of every railroad company
+= ゲーム画面: 各鉄道会社の資金
+
+A saved game (.GAM, or .GM2 in the Second Century, Gold and Platinum editions). The cash of every railroad company. Close the game first.
+= セーブデータ (.GAM、Second Century、Gold、Platinum 版では .GM2)。各鉄道会社の資金。先にゲームを終了してください。
+
+Company cash
+= 会社の資金
+
+Game screen: open shifts and stars of every restaurant
+= ゲーム画面: 各レストランの解放済みシフトと星
+
+lunchprefs.txt from %APPDATA%\\Macromedia\\Director MX 2004\\diner dash_r1a\\Prefs. Which shifts of every restaurant are open and which have their star, for every profile. Close the game first.
+= %APPDATA%\\Macromedia\\Director MX 2004\\diner dash_r1a\\Prefs の lunchprefs.txt。プロフィールごとに、各レストランの解放済みシフトと星の有無。先にゲームを終了してください。
+
+Shifts
+= シフト

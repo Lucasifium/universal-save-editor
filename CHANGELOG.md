@@ -2,6 +2,21 @@
 
 ## Unreleased
 
+- New game: Diner Dash (open shifts and stars of every restaurant).
+- New game: Railroad Tycoon II (the cash of every railroad company, in all editions).
+- New game: Crashday (cash and respect points).
+- New game: KKnD: Krush Kill 'n' Destroy (the oil credits of both sides).
+- New game: Treasure Planet: Battle at Procyon (the campaign's victory points).
+- New game: Rescue Team 4 (score, and the stars, best score and best time of every level).
+- New game: Salvation Prophecy (money, rank, skill points and health).
+- New game: Cooking Academy 2: World Cuisine (score, and the score and grade of every recipe).
+- New game: ArcaniA: Gothic 4 (experience and the size of every stack you carry; Fall of Setarrif saves open too).
+- New game: Caveblazers (Switch) (progress, and the arena's tokens, level and packs).
+- New game: Grindstone (Switch) (gems, gold and crafting materials).
+- Kingdom Hearts III: decrypted PlayStation 4 saves from before version 1.09 open too, with munny, level, experience, HP and MP.
+- Terraria: characters saved by version 1.3.0 open on the game screen too.
+- New game: War for the Overworld (mana, sins and creatures).
+- Heroes of Might and Magic II: saves of the original game and its expansion open too (.GM1, .GMC, .GX1, .GXC).
 - New game: Painkiller (2025) (gold and Ancient Souls).
 - New game: Saints Row: Gat Out of Hell (cash).
 - New game: Sandustry (gold, fluxite, artifacts, energy, tickets and creatures).
@@ -9,7 +24,7 @@
 - New game: Golden Trails: The New Western Rush (score, stars and hints).
 - New game: Code Vein (Haze, level and items).
 - New game: Infinity Strash: Dragon Quest The Adventure of Dai (Switch) (gold, amber and experience).
-- New game: Serious Sam 2 (health, armor, lives, ammo and score).
+- New game: Serious Sam 2 (health, armor, lives and score).
 - New game: Call of Cthulhu (2018) (the seven skills).
 - New game: REPLACED (healing charges, overdrive, cats and arcade records).
 - New game: One Piece: Burning Blood (Beli).

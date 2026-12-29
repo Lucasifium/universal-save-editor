@@ -11,7 +11,7 @@
 !le|16ac|u32|9
 !le|3028|u32|9999999
 !any|c10|c28
-!any|160c|162c
+!any|160c|1629
 !u16bytes|8|4000|0
 Zeni|3028|u32|0..9999999
 Unlocked>Characters 1 to 32|c10|u32*ffffffff|

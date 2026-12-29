@@ -3,7 +3,7 @@ tab = "Campaign"
 accent = [190, 90, 40]
 kind = "Serious Sam 2 profile"
 markers = ["/Current chapter/Player 1/Health"]
-subtitle = '''Profile.dat from Content\SeriousSam2\PlayerProfiles in the game's folder. What you carry when you continue the campaign: health, armor, lives and ammo. Close the game first.'''
+subtitle = '''Profile.dat from Content\SeriousSam2\PlayerProfiles in the game's folder. What you carry when you continue the campaign: health, armor and lives. Close the game first.'''
 tiles = [
     ["Lives", "/Current chapter/Player 1/Lives"],
     ["Health", "/Current chapter/Player 1/Health"],
@@ -21,8 +21,3 @@ rows = [
     ["Kills", "/Current chapter/Kills"],
     ["Secrets", "/Current chapter/Secrets"],
 ]
-
-[[lists]]
-title = "Ammo"
-path = "/Current chapter/Player 1/Ammo"
-shape = "map"

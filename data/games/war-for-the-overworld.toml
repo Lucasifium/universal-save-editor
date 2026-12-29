@@ -1,0 +1,24 @@
+name = "War for the Overworld"
+tab = "Underlords"
+accent = [150, 40, 40]
+kind = "War for the Overworld save"
+markers = ["/Underlords"]
+subtitle = "A saved level. The mana and sins of every underlord, and the level and happiness of the creatures they command."
+
+[[tables]]
+title = "Underlords"
+path = "/Underlords"
+cols = [
+    ["Mana", "/Mana"],
+    ["Sins to spend", "/Sins to spend"],
+    ["Sins earned", "/Sins earned"],
+    ["Aether points", "/Aether points"],
+]
+
+[[tables]]
+title = "Creatures"
+path = "/Creatures"
+cols = [
+    ["Level", "/Level"],
+    ["Happiness", "/Happiness"],
+]

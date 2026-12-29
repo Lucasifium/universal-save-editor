@@ -20,6 +20,9 @@
 //! - Two Point Hospital and Campus: see `two_point`.
 //! - Fight'N Rage: gzip with old bytes left after its end.
 //! - Disney Infinity, Mercenaries 2, Neverend, Deep Sky Derelicts, The Force Unleashed II: see the modules named after them.
+//! - Rescue Team 4: a CRC-32 (highest bit first, from 0) of the rest, a zlib stream of JSON and a
+//!   zero byte.
+//! - Grindstone, Caveblazers: see the modules named after them.
 //! - Punch Club 2: XOR with a key text over a tree of values (see `gk`).
 //! - Switch versions of several Unity games: one text as .NET writes it (its length first), with
 //!   zeros up to a fixed file size.
@@ -35,13 +38,14 @@
 //!   size in front and zeros up to a fixed file size.
 //! - Minecraft Dungeons on Switch: JSON with the end of a longer, older save left after it.
 
-use super::bytes::size_at;
+use super::bytes::{size_at, u32_at};
+use super::sums::crc32_msb;
 use super::wasteland3::{lzf_compress, lzf_inflate};
 use flate2::read::ZlibDecoder;
 use md5::{Digest, Md5};
 use std::io::Read;
 use std::sync::Arc;
-use super::zlib::{gzip, zlib};
+use super::zlib::{gzip, unzlib_up_to, zlib};
 
 const MAX_SIZE: usize = 1 << 28;
 const PC2_KEY: &[u8] = b"pc2_xor_encrypt_key";
@@ -119,6 +123,9 @@ pub enum Frame {
     Sandustry(Arc<Vec<u8>>),
     /// The whole file.
     CodeVein(Arc<Vec<u8>>),
+    Grindstone(Arc<Vec<u8>>),
+    Caveblazers(Arc<Vec<u8>>),
+    RescueTeam(Arc<Vec<u8>>),
     SeriousSam2,
 }
 
@@ -162,6 +169,9 @@ impl Frame {
             Frame::InfraSpace(_) => "InfraSpace header",
             Frame::Xenonauts2(_) => "World packed inside JSON (gzip)",
             Frame::SeriousSam2 => "Serious Sam 2 profile (CRC-32)",
+            Frame::RescueTeam(_) => "Rescue Team save (zlib, CRC-32 written again)",
+            Frame::Caveblazers(_) => "Caveblazers save (Base64)",
+            Frame::Grindstone(_) => "Grindstone save (XOR, LZ4, checksum written again)",
             Frame::CodeVein(_) => "Code Vein save (XOR)",
             Frame::Sandustry(_) => "Sandustry save (gzip)",
         }
@@ -174,7 +184,7 @@ pub fn open(d: &[u8]) -> Option<(Frame, Vec<u8>)> {
     }
     match d {
         [4, b'0'..=b'9', b'.', ..] => {
-            let (Frame::PaddedText(size), text) = padded_text(&d[5..])? else { return None };
+            let (Frame::PaddedText(size), text) = padded_text(d.get(5..)?)? else { return None };
             Some((Frame::VersionedText(Arc::new(d[..5].to_vec()), size + 5), text))
         }
         [_, _, _, _, b'{', b'"', b'm', b'P', b'l', b'a', b'y', b'e', b'r', b'"', ..] => {
@@ -183,6 +193,14 @@ pub fn open(d: &[u8]) -> Option<(Frame, Vec<u8>)> {
         }
         [0, _, _, 0, 0, 0, _, 0, _, b'C', b'G', b'_', ..] => setting_json(d),
         [b'{', b'"', b'b', b'o', b'n', b'u', b's', b'_', ..] => json_leftover(d),
+        [_, _, _, _, 0x78, 0xDA, ..] if u32_at(d, 0)? == crc32_msb(0, &d[4..]) => {
+            let mut json = unzlib_up_to(&d[4..], 1 << 24)?;
+            (json.pop()? == 0 && json.starts_with(b"{\n")).then_some((Frame::RescueTeam(Arc::new(d.to_vec())), json))
+        }
+        [b'0', b'O', b'T', b'I', b'w', b'M', ..] => super::caveblazers::open(d).map(|x| (Frame::Caveblazers(Arc::new(d.to_vec())), x)),
+        [2, 0, 0, 0, 0, _, _, _, _, _, _, _, _, ..] | [b'{', b'\n', b' ', b' ', b'"', b'F', b'i', b'l', b'e', b's', b'"', ..] => {
+            super::grindstone::open(d).map(|x| (Frame::Grindstone(Arc::new(d.to_vec())), x))
+        }
         [4, 0, 0, 0, 0, 0x20, 0, 0, ..] => super::serious_sam2::open(d).map(|x| (Frame::SeriousSam2, x)),
         [b'G', b'V', b'A', b'S', ..] => super::code_vein::open(d).map(|x| (Frame::CodeVein(Arc::new(d.to_vec())), x)),
         [b'{', b'"', b'i', b'd', b'"', ..] => match super::sandustry::open(d) {
@@ -292,6 +310,16 @@ pub fn pack(f: &Frame, d: &[u8]) -> Result<Vec<u8>, String> {
         }
         Frame::Xenonauts2(parts) => Ok(super::xenonauts2::pack(parts, d)),
         Frame::SeriousSam2 => Ok(super::serious_sam2::pack(d)),
+        Frame::RescueTeam(old) => {
+            // A save that was not changed stays as the game packed it.
+            if unzlib_up_to(&old[4..], 1 << 24).is_some_and(|x| x.split_last() == Some((&0, d))) {
+                return Ok(old.to_vec());
+            }
+            let packed = zlib(&[d, &[0]].concat(), 9);
+            Ok([&crc32_msb(0, &packed).to_le_bytes(), &packed[..]].concat())
+        }
+        Frame::Caveblazers(old) => super::caveblazers::pack(old, d),
+        Frame::Grindstone(old) => super::grindstone::pack(old, d),
         Frame::CodeVein(old) => super::code_vein::pack(old, d),
         Frame::Sandustry(old) => super::sandustry::pack(old, d),
         Frame::InfraSpace(head) => Ok([&head[..], d].concat()),
@@ -1194,6 +1222,21 @@ nt":1}"#;
         for end in 0..d.len() {
             assert!(super::open(&d[..end]).is_none());
         }
+    }
+
+    #[test]
+    fn rescue_team_gets_its_sum_again() {
+        let json = b"{\n   \"score\" : 1358150\n}\n";
+        let packed = zlib(&[&json[..], &[0]].concat(), 9);
+        let d = [&crc32_msb(0, &packed).to_le_bytes(), &packed[..]].concat();
+        let (frame, text) = open(&d).unwrap();
+        assert_eq!(text, json);
+        assert_eq!(pack(&frame, &text).unwrap(), d);
+        let more = b"{\n   \"score\" : 99\n}\n";
+        assert_eq!(open(&pack(&frame, more).unwrap()).unwrap().1, more);
+        let mut bad = d;
+        bad[0] ^= 1;
+        assert!(open(&bad).is_none());
     }
 
     #[test]

@@ -535,6 +535,7 @@ pub mod oblivion;
 pub mod oblivion_remastered;
 pub mod diablo;
 pub mod heroes2;
+mod heroes2_original;
 pub mod heroes3;
 pub mod pharaoh;
 pub mod zelda_nes;
@@ -676,6 +677,14 @@ pub mod bof3;
 pub mod okami;
 pub mod brc;
 pub mod grindea;
+pub mod grindstone;
+mod arcania;
+mod caveblazers;
+mod crashday;
+mod diner_dash;
+mod kknd;
+mod railroad_tycoon2;
+mod treasure_planet;
 pub mod legend_of_legaia;
 pub mod legend_of_dragoon;
 pub mod gow_ps2;
@@ -1239,6 +1248,7 @@ pub mod supertux;
 pub mod dungeon_keeper;
 pub mod dungeons2;
 pub mod valheim;
+mod war_for_the_overworld;
 pub mod wasteland3;
 pub mod wasteland3_add;
 pub mod xml;
@@ -1412,7 +1422,7 @@ const PLAIN_PC: &[Format] = &[
 ];
 
 /// Strategy games, space sims and role-playing games of the nineties and after.
-const CLASSICS: [Format; 34] = [
+const CLASSICS: [Format; 42] = [
     (albion::looks, albion::parse),
     (anno1602::looks, anno1602::parse),
     (arena::looks, arena::parse),
@@ -1427,6 +1437,14 @@ const CLASSICS: [Format; 34] = [
     (evil_genius::looks, evil_genius::parse),
     (eye_of_the_beholder::looks, eye_of_the_beholder::parse),
     (heroes2::looks, heroes2::parse),
+    (heroes2_original::looks, heroes2_original::parse),
+    (arcania::looks, arcania::parse),
+    (crashday::looks, crashday::parse),
+    (diner_dash::looks, diner_dash::parse),
+    (kknd::looks, kknd::parse),
+    (railroad_tycoon2::looks, railroad_tycoon2::parse),
+    (treasure_planet::looks, treasure_planet::parse),
+    (war_for_the_overworld::looks, war_for_the_overworld::parse),
     (imperialism2::looks, imperialism2::parse),
     (master_of_magic::looks, master_of_magic::parse),
     (master_of_orion::looks, master_of_orion::parse),

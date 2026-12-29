@@ -1,0 +1,18 @@
+name = "Rescue Team 4"
+tab = "Levels"
+accent = [226, 120, 44]
+markers = ["/achieves", "/levels/000", "/max_level", "/show_train"]
+subtitle = '''middle.dat from %APPDATA%\AlawarEntertainment\rionix\RescueTeam4\profile\plr000. Your score, and the stars, best score and best time of every level. Three stars are the most a level gives. Close the game first.'''
+tiles = [
+    ["Score", "/score"],
+]
+
+[[tables]]
+title = "Levels"
+path = "/levels"
+cols = [
+    ["Stars", "/stars"],
+    ["Best score", "/best_score"],
+    ["Best time (seconds)", "/best_time"],
+    ["Times finished", "/passes"],
+]

@@ -110,6 +110,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Aquaria | *Naija*: maximum health and how many of each cooking ingredient you carry |
 | Aragami | *Shadow*: the result of every level on each difficulty, the skills, the scrolls and the statistics. |
 | Aragami 2 | *Shadow*: money and experience of each save slot. |
+| ArcaniA: Gothic 4 | *Hero*: the experience toward the next level and the size of every stack you carry, listed by item number. Saves of Fall of Setarrif open too. |
 | Arcanum: Of Steamworks and Magick Obscura | *Character*: gold, experience, unspent points, fate points, alignment and the eight attributes. *Skills*: points and training in all 16 skills. *Magick*: every college and technological discipline |
 | ARK: Survival Evolved | *Survivors*: open a world (`TheIsland.ark` and the other maps) to set every survivor's stat levels, add materials and ammo by name, change the stacks you carry or keep in storage, and set tamed creatures' wild and tamed levels and imprint. **Max crafting materials** fills the stacks of plain materials. Open `LocalPlayer.arkprofile` to set stat levels and engram points and learn engrams, one by one or all at once. |
 | Armed Forces Corp. | *Player*: health. *Ammo*: every kind the save lists. |
@@ -318,6 +319,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Cat Goes Fishing | *Angler*: money, level, experience, and the chosen rod and gear. |
 | Cat Quest II | *Heroes*: level, experience, gold, and the levels of the equipment and spells the cat and the dog have on, from `save_file1.dat`. |
 | Cave Story+ | *Quote*: every save slot's difficulty (Normal, Easy or Hard), health, max health and Whimsical Stars, and each weapon's type, level, energy and ammo (the Spur's level and energy are only shown). Equipment, items and the stage are listed. The freeware Cave Story's `Profile.dat` opens too. |
+| Caveblazers (Switch) | *Progress*: your progress, and the arena's tokens, level, progress and card packs, from `savegame.sav`. |
 | Celeste | *Save*: strawberries, deaths, jumps and the other totals, chapters unlocked, the assist options, and for every chapter the cassette and the A, B and C sides' completion, full clear and heart. Open `0.celeste`. |
 | CelSector | *Ammo*: ammo reserves. |
 | Chaos Domain | *Profile*: credits, the upgrade level of each weapon, and the stars and score of every mission. |
@@ -383,6 +385,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Contrast | *Dawn*: luminaries, smash dash and ghost dash. |
 | CONTROL Resonant | *Inventory*: source, upgrade and talent points, crafting materials, rare materials and charm parts, from the `persi-global` file of a slot. |
 | Cookie Clicker | *Bakery*: cookies in the bank and baked, counters, ascensions and the number of every building. Paste in the text from Options > Export save. |
+| Cooking Academy 2: World Cuisine | The first profile's score, and the score and grade of every recipe, country by country. |
 | Coral Island | *Farm*: coins, merits, stamina, health, masteries, friendships and the items in the backpack. |
 | Core Keeper | *Character*: click a slot to add, swap or remove an item by name, in the backpack and in all three equipment sets. Skill levels, talents, Ancient Coins and the character type. Repair everything and Max crafting materials buttons. |
 | Corpse of Discovery | *Explorer*: suit, boosts and the world you are on, from `CorpseOfDiscovery_DataSaveData.dbz`. |
@@ -394,6 +397,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Cralon | *Character*: gold, health, courage, level and experience. |
 | Crash Bandicoot 4: It's About Time | *Crash*: lives, Wumpa Fruit and the skins. *Levels*: every gem, the colored gems, tapes and relics of the levels you have played, with the gem totals kept right. |
 | Crash Bandicoot N. Sane Trilogy | *Player*: lives in all three games. For Crash 3 also *Super powers* and *Levels*: every gem, and a better relic where you have one. The totals and the completion follow |
+| Crashday | *Career*: cash and respect points. |
 | Creepy Nights at Freddy's 2 | *Nights*: the night you are on, custom night levels, unlocks and finished challenges. |
 | Creepy Tale | *Levels*: which of the eight levels are unlocked, from `playerData.deq`. |
 | Crime Boss: Rockay City | *Empire*: cash, soldiers, police investigation and heat, and the level, injuries, cut, jobs per day and upkeep of every heister. |
@@ -512,6 +516,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Die Hard: Nakatomi Plaza | *Player*: health. *Ammo*: every kind the save lists. |
 | Digimon Story Cyber Sleuth: Complete Edition | *Sleuth*: yen, party memory, the ABI, CAM and personality of the party's Digimon, and the supplies, equipment and farm goods, for Cyber Sleuth and Hacker's Memory. PC and Switch saves. |
 | Digimon Story: Time Stranger | *Agent*: yen, Anomaly Points, how many of each item you have, and the talent, bond and personality of every Digimon in the party and the box. The save is decrypted and encrypted again for you. |
+| Diner Dash | *Shifts*: which shifts of every restaurant are open and which have their star, for every profile. |
 | Dinner With an Owl | *Story*: day, restarts and the events of the day, from `save.<number>`. |
 | Dino Crisis 2 | *Regina and Dylan*: health, extinction points, ammo and items, with the play time shown |
 | Disciples III: Renaissance | *Army*: gold, stone and mana, and your units' HP and attributes, skill points, runes and other items. |
@@ -808,6 +813,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Grim Dawn | *Character*: difficulty and highest difficulty unlocked, money, level, experience, unspent attribute, skill and devotion points, attributes, skill ranks and item stack sizes. *Factions*: each faction's reputation (-20,000 to 25,000) and whether it is unlocked. |
 | GRIME | *Vessel*: Mass, Ardor, hunt points and Breath. |
 | Grind Survivors | *Profile*: every currency you own, from `SaveGame.sav`. |
+| Grindstone (Switch) | *Resources*: gems, gold, wood, ore and the other crafting materials, from `grindstone.save`. |
 | GRIS | *Mementos*: the mementos found, and whether the story is finished |
 | Ground Control | *Squads*: the experience of every squad, from `<mission>.sav`. |
 | Ground Control: Dark Conspiracy | *Squads*: the experience of every squad, from `<mission>.sav`. |
@@ -859,7 +865,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Heroes of Annihilated Empires | *Hero*: the hero's gold, level, experience, health, mana and speed for each campaign mission, from `SinglePlayerData.xml`. |
 | Heroes of Jin Yong: Jinshu Hongyan Lu | *Party*: silver, what is in the bag, and the party's levels, experience, HP, inner force, attack, defense and martial skills, in version 2.20 of the mod. `R1.grp` |
 | Heroes of Might and Magic | *Players*: all seven resources of the four players, experience and the four skills of every hero, and the size of each hero's troops. |
-| Heroes of Might and Magic II | *Kingdoms* (fheroes2 saves): every player's resources, every hero's experience, attributes, spell points, skill levels, army and artifacts, castle garrisons and creatures for hire |
+| Heroes of Might and Magic II | *Kingdoms* (saves of the original game and of fheroes2): every player's resources, every hero's experience, attributes, spell points, skill levels, army and artifacts, castle garrisons and creatures for hire |
 | Heroes of Might and Magic III | *Heroes*: every player's gold and resources, and every hero's level, experience, attack, defense, spell power, knowledge, spell points, movement, army, war machines, skills, spells and backpack, and the garrisons of the towns, from a `.GM1`, `.CGM` or `.GM2` save. Works with Shadow of Death, Armageddon's Blade and Horn of the Abyss 1.8+. |
 | Heroes of Might and Magic: Olden Era | *Kingdom*: every side's gold, wood, ore, gemstones, crystals, mercury and alchemical dust, and the movement, mana, experience and army of side 1's heroes, from a `.saveskirmish` file. |
 | Heroes of the Three Kingdoms 3 | *Generals*: the HP, MP, strength and intelligence of all 429 generals. |
@@ -1010,6 +1016,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Kingdoms of Amalur: Reckoning | *Hero*: backpack slots, with name, level, place and quest shown. *Skills*: all nine, from 0 to 10. *Gear*: level, durability and highest durability, and whether it counts as stolen. *Potions* and *Supplies* up to 10 a stack, *Reagents*, *Shards* and *Components* up to 99, with a Max crafting materials button for reagents. From `<number>saveN.sav`. |
 | Kingpin: Life of Crime | *Player*: cash, ammo, armor and weapons |
 | Kings of Lorn: The Fall of Ebris | *Warrior*: lives, health, energy, arrows and bolts. |
+| KKnD: Krush Kill 'n' Destroy | *Mission*: the oil credits of both sides. |
 | Knights of Braveland | *Camp*: fame, crystals, the weapon, armor, gadget and hat level of every hero, and the level of every starting bonus. |
 | Knights of the Temple: Infernal Crusade | *Paul*: health, mana, the weapon of each kind, arrows, armour, divine powers, combos and special attacks. |
 | Kona II: Brume | *Inventory*: health, flashlight charge, medkits, batteries, matches, ammunition, herbs and building materials. |
@@ -1477,6 +1484,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Rad Rodgers | *Rad*: ammo, extra lives, gems, totals, and the gems and secrets found in every level. |
 | Raft | *World*: the day, time played, time of day, weather and radio tower flag of a world `.rgd`, the game mode (Normal, Easy, Peaceful, Hardcore), and the stacks in every storage box with a Max crafting materials button. Free slots of the storage boxes can be filled with items by name, and the recipes of the research table can be learned one at a time or all at once. A second *Player* screen opens `RGD_Users.rgd` (in the `Player` folder): health, hunger and thirst, and the hotbar and inventory by item name in every world. Its **Max crafting materials** button fills the plain materials you carry (planks, palm leaves, scrap, plastic, rope, stone and the like) to the stack size of 20, and leaves tools, food and blueprints alone. |
 | RAGE | *Supplies*: dollars and the ammunition for every weapon; ingredients and race certificates are shown. |
+| Railroad Tycoon II | *Companies*: the cash of every railroad company, from `.GAM` and `.GM2` saves of all editions. |
 | Rain World | *Campaigns*: each slugcat's cycle, food, karma, passages, echoes and reputation with every creature in every region, and the unlocked arenas, creatures and safari regions, from `sav`. The 2018 plain-text `sav.txt` isn't read. |
 | Rally Mechanic Simulator | *Workshop*: money, level, experience and fame. |
 | Rambo: The Video Game | *Rambo*: skill points, rank and experience. |
@@ -1506,6 +1514,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | REPLACED | *Progress*: healing charges, overdrive, and the cats and arcade records of the stations, from a `Scene_*.save` file. |
 | Requiem: Avenging Angel | *Angel*: health, essence and ammunition, from `RWOTF<NNN>.sav`. |
 | Rescue 2013: Everyday Heroes | *Crew*: funds, and the fitness, skill, missions and morale of every crew member. |
+| Rescue Team 4 | Your score, and *Levels*: the stars, best score, best time and times finished of every level. |
 | Resident Evil 0 HD Remaster | *Survival*: for every save in the file, the difficulty, the unlocked rewards, and the items and ammo Rebecca and Billy carry. PC and Switch. |
 | Resident Evil 2 (2019) | *Records*: times saved, play time, rank and rank points, enemies killed, shots fired and hit, item box opened, healing and special weapons used, times hurt, counterattacks and steps. The counts in both inventory lists and the item box, with item and weapon names (an id without a known name shows as "Item <id>"). From `data000.bin` and `dataNNNslot.bin`. |
 | Resident Evil 3 (2020) | *Records*: times saved, play time, rank and rank points, enemies killed, Nemesis downs, emergency dodges, deaths, shots fired and hit, item box opened, healing and special weapons used, times hurt, counterattacks and steps. The counts in both inventory lists and the item box, with item and weapon names, and herbs, ammo, gunpowder and weapon parts to add to the box. From `data000.bin` and `dataNNNSlot.bin`. |
@@ -1589,6 +1598,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Saints Row: The Third (and Remastered) | *Boss*: cash and the crib stash (the game keeps them in cents), respect level and respect, stunt jumps, barnstorms and difficulty, from `sr3save_NN.sr3s_pc`. Switch saves (`.sr3s_nx64`) open too. |
 | Saloon Simulator | *Saloon*: money, ice, the bottles behind the bar, spices, the size of the storage room, and everything bought for the saloon. |
 | Salt and Sanctuary | *Character*: level, salt, gold, kills, deaths, sanctuary rests, corruption, the playthrough number, your creed, and your standing and devotion with each creed, from `datN.slv`. Items and the skill tree can't be changed. |
+| Salvation Prophecy | *Character*: money, rank, rank points, skill points, health and ships destroyed. |
 | Samson: A Tyndalston Story | *Samson*: money, debt, unspent skill points, painkillers, health and adrenaline, from `SaveGame.sav`. The debt can't be cleared completely, because paying it off is part of the story. |
 | Samurai Warriors 2 | *Army*: money and the stored stats of each unlocked officer of the original PC release. The stat limits are estimates. |
 | Samurai Warriors 4-II | *Army*: Gold, the five strategy tomes and every officer's Health, Attack, Defense, Riding and Speed bonuses. |
@@ -1607,7 +1617,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Secrets of Grindea | Money, level, skill points and item counts |
 | Sekiro | Sen, Attack Power, carried Spirit Emblems, skill points to spend, skill experience (points earned and total experience shown), Vitality and Posture. Items, key items and storage as grids with an item picker and quantity. A *Max upgrade materials* button sets the nine prosthetic materials to the 99 you can hold. Skills, prosthetic tools and the New Game+ cycle. |
 | Serial Cleaner | *Progress*: finished day and night levels, and each level's unlock, finish and cleaned blood. |
-| Serious Sam 2 | *Campaign*: health, armor, lives, ammo and score of the current chapter, from `Profile.dat`. |
+| Serious Sam 2 | *Campaign*: health, armor, lives and score of the current chapter, from `Profile.dat`. |
 | Serious Sam: The First Encounter | *Player*: health, armor, ammo up to what you can carry, and weapons. For the classic edition |
 | Serious Sam: The Second Encounter | *Player*: health, armor, ammo up to what you can carry, and weapons. For the classic edition |
 | Serpent's Gaze | *Progress*: runs started and won, and how often each aspect, weapon, seed, blessing, calling, relic and curse was found, and each boss defeated. |
@@ -2014,6 +2024,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | TransOcean: The Shipping Company | *Company*: the company's money and reputation, and every ship's fuel and condition. |
 | Transport Tycoon | *Companies*: money and loan of every company, from saves of the first DOS version. The checksum is made again. |
 | Travellers Rest | *Tavern*: money (in copper), your name and the tavern's, reputation, skill points, the calendar, the crafting room, tavern floor and cellar upgrades, and the inventory and action bar by item id with their stack sizes. |
+| Treasure Planet: Battle at Procyon | *Campaign*: your victory points. |
 | Trepang2 | *Loadout*: armor, ammo, grenades and dual wielding. |
 | Trials of Mana | *Party*: Lucre, the count of each item carried (by the game's item codes), and each party member's level and total experience. |
 | Triangle Strategy | *Party*: money, the three convictions, the level and experience of your army, and every battle item, upgrade material, medal and accessory by name, with a Max crafting materials button. |
@@ -2116,6 +2127,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Wall World | *Robospider*: dust and keys. |
 | Wandering Sword | *Jianghu*: money, with the map, mount, play time and difficulty shown. |
 | Wanted: Dead | *Skills*: skill points of the first save slot, from `SaveData.sav`. |
+| War for the Overworld | *Underlords*: mana and sins to spend of every underlord, and the level and happiness of every creature |
 | Warcraft II: Battle.net Edition | *Players*: gold, lumber and oil of every player. |
 | Warcraft II: Beyond the Dark Portal | *Your side*: gold, lumber and oil in the original DOS version |
 | Warcraft II: Tides of Darkness | *Your side*: gold, lumber and oil in the original DOS version |

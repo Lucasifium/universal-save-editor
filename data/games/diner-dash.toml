@@ -1,0 +1,14 @@
+name = "Diner Dash"
+tab = "Shifts"
+accent = [230, 100, 120]
+kind = "Diner Dash profiles"
+markers = ["/Shifts"]
+subtitle = '''lunchprefs.txt from %APPDATA%\Macromedia\Director MX 2004\diner dash_r1a\Prefs. Which shifts of every restaurant are open and which have their star, for every profile. Close the game first.'''
+
+[[tables]]
+title = "Shifts"
+path = "/Shifts"
+cols = [
+    ["Unlocked", "/Unlocked"],
+    ["Star", "/Starred"],
+]

@@ -60559,8 +60559,8 @@ Game screen: gold, experience, attributes, life and mana, spell levels, and the 
 A .sav, .savc, .savh or .savm file made by fheroes2, in %APPDATA%\\fheroes2\\files\\save. Every player's resources, heroes with their skills, armies and artifacts, and the troops in castles. Close the game first.
 = Файл .sav, .savc, .savh или .savm, созданный fheroes2, в %APPDATA%\fheroes2\files\save. Ресурсы каждого игрока, герои с навыками, армиями и артефактами и войска в замках. Сначала закройте игру.
 
-Game screen: every player's gold and resources, and every hero's experience, attributes, spell points, skill levels, army and artifacts, plus castle garrisons and creatures for hire. For saves made with fheroes2
-= Экран игры: золото и ресурсы каждого игрока, опыт, характеристики, очки магии, уровни навыков, армия и артефакты каждого героя, а также гарнизоны замков и существа для найма. Для сохранений fheroes2
+Game screen: every player's gold and resources, and every hero's experience, attributes, spell points, skill levels, army and artifacts, plus castle garrisons and creatures for hire. For saves of the original game and of fheroes2
+= Экран игры: золото и ресурсы каждого игрока, опыт, характеристики, очки магии, уровни навыков, армия и артефакты каждого героя, а также гарнизоны замков и существа для найма. Для сохранений оригинальной игры и fheroes2
 
 A .sav file from the Save folder of Pharaoh or Pharaoh + Cleopatra. The treasury, your family's savings, taxes, wages, ratings, how the gods feel, and the goods in granaries and storage yards. Close the game first.
 = Файл .sav из папки Save игры Pharaoh или Pharaoh + Cleopatra. Казна, сбережения семьи, налоги, жалованье, рейтинги, настроение богов и товары в зернохранилищах и на складах. Сначала закройте игру.
@@ -82518,11 +82518,11 @@ Game screen: gold, amber and experience
 GameData000 from an emulator or a dump of your own console. Gold, amber and the party's experience.
 = GameData000 из эмулятора или дамп вашей консоли. Золото, янтарь и опыт группы.
 
-Game screen: health, armor, lives, ammo and score
-= Экран игры: здоровье, броня, жизни, боеприпасы и очки
+Game screen: health, armor, lives and score
+= Экран игры: здоровье, броня, жизни и очки
 
-Profile.dat from Content\\SeriousSam2\\PlayerProfiles in the game's folder. What you carry when you continue the campaign: health, armor, lives and ammo. Close the game first.
-= Profile.dat из Content\\SeriousSam2\\PlayerProfiles в папке игры. С чем вы продолжаете кампанию: здоровье, броня, жизни и боеприпасы. Сначала закройте игру.
+Profile.dat from Content\\SeriousSam2\\PlayerProfiles in the game's folder. What you carry when you continue the campaign: health, armor and lives. Close the game first.
+= Profile.dat из Content\\SeriousSam2\\PlayerProfiles в папке игры. С чем вы продолжаете кампанию: здоровье, броня и жизни. Сначала закройте игру.
 
 Game screen: the seven skills
 = Экран игры: семь навыков
@@ -82625,3 +82625,159 @@ Stages 1 to 32
 
 Stages 33 to 35
 = Арены с 33 по 35
+
+A save from the original game or its expansion (.GM1, .GMC, .GX1 or .GXC), in the GAMES folder of the game. Every player's resources, heroes with their skills, armies and artifacts, and the troops in castles. Close the game first.
+= Сохранение оригинальной игры (.GM1, .GMC, .GX1 или .GXC) в папке GAMES игры. Ресурсы каждого игрока, герои с навыками, армиями и артефактами и войска в замках. Сначала закройте игру.
+
+Game screen: mana and sins of every underlord, and the level and happiness of their creatures
+= Экран игры: мана и грехи каждого владыки подземелья, уровень и счастье их существ
+
+A saved level. The mana and sins of every underlord, and the level and happiness of the creatures they command.
+= Сохранённый уровень. Мана и грехи каждого владыки подземелья, уровень и счастье подвластных им существ.
+
+Underlords
+= Владыки подземелья
+
+Sins to spend
+= Неистраченные грехи
+
+Sins earned
+= Полученные грехи
+
+Aether points
+= Очки эфира
+
+Game screen: gems, gold and crafting materials
+= Экран игры: самоцветы, золото и материалы для создания
+
+grindstone.save from an emulator or a dump of your own console. Your gems, gold and crafting materials.
+= grindstone.save из эмулятора или с вашей консоли. Ваши самоцветы, золото и материалы для создания.
+
+Bat wings
+= Крылья летучей мыши
+
+Bone dust
+= Костная пыль
+
+Ectoplasm
+= Эктоплазма
+
+Magma
+= Магма
+
+Bad seeds
+= Дурные семена
+
+Royal crowns
+= Королевские короны
+
+Game screen: experience and the size of every stack you carry
+= Экран игры: опыт и размер каждой стопки в сумке
+
+A .sav file of ArcaniA: Gothic 4 or Fall of Setarrif. The experience toward the next level and every stack you carry. The save lists items by number: match one by how many you have in the game.
+= Файл .sav из ArcaniA: Gothic 4 или Fall of Setarrif. Опыт до следующего уровня и каждая стопка в сумке. В сохранении предметы указаны по номерам: узнать их можно по количеству в игре.
+
+Experience since the last level
+= Опыт с последнего уровня
+
+Experience the next level takes
+= Опыт для следующего уровня
+
+Game screen: progress, and the arena's tokens, level and packs
+= Экран игры: прогресс, а также жетоны, уровень и наборы арены
+
+savegame.sav from an emulator or a dump of your own console. Your progress, and the arena's tokens, level and packs.
+= savegame.sav из эмулятора или с вашей консоли. Ваш прогресс, а также жетоны, уровень и наборы арены.
+
+Arena tokens
+= Жетоны арены
+
+Arena progress
+= Прогресс арены
+
+Game screen: score, and the stars, best score and best time of every level
+= Экран игры: счёт, а также звёзды, лучший счёт и лучшее время каждого уровня
+
+middle.dat from %APPDATA%\\AlawarEntertainment\\rionix\\RescueTeam4\\profile\\plr000. Your score, and the stars, best score and best time of every level. Three stars are the most a level gives. Close the game first.
+= middle.dat из %APPDATA%\\AlawarEntertainment\\rionix\\RescueTeam4\\profile\\plr000. Ваш счёт, а также звёзды, лучший счёт и лучшее время каждого уровня. За уровень дают не больше трёх звёзд. Сначала закройте игру.
+
+Game screen: money, rank, skill points and health
+= Экран игры: деньги, ранг, очки навыков и здоровье
+
+An .xml save from Documents\\Salvation Prophecy\\Saved Games. Your money, rank, skill points and health. Close the game first.
+= Сохранение .xml из Documents\\Salvation Prophecy\\Saved Games. Ваши деньги, ранг, очки навыков и здоровье. Сначала закройте игру.
+
+Ships destroyed
+= Уничтожено кораблей
+
+Game screen: score, and the score and grade of every recipe
+= Экран игры: счёт, а также счёт и оценка каждого рецепта
+
+profiles.xml from C:\\ProgramData\\Fugazo\\Cooking Academy 2. The first profile: its score, and the score and grade of every recipe. Close the game first.
+= profiles.xml из C:\\ProgramData\\Fugazo\\Cooking Academy 2. Первый профиль: его счёт, а также счёт и оценка каждого рецепта. Сначала закройте игру.
+
+America
+= Америка
+
+China
+= Китай
+
+France
+= Франция
+
+India
+= Индия
+
+Italy
+= Италия
+
+Mexico
+= Мексика
+
+Thailand
+= Таиланд
+
+Game screen: cash and respect points
+= Экран игры: деньги и очки уважения
+
+A .sav profile from the savegame folder in the game's folder. The cash and respect points of your career. Close the game first.
+= Профиль .sav из папки savegame в папке игры. Деньги и очки уважения вашей карьеры. Сначала закройте игру.
+
+Game screen: the oil credits of both sides
+= Экран игры: нефтяные кредиты обеих сторон
+
+GAME0.SAV to GAME9.SAV from the SURVIVER or EVOLVED folder in KKNDLEVS, in the game's folder. The oil credits of both sides. Close the game first.
+= Файлы от GAME0.SAV до GAME9.SAV из папки SURVIVER или EVOLVED в KKNDLEVS, в папке игры. Нефтяные кредиты обеих сторон. Сначала закройте игру.
+
+Survivors' oil credits
+= Нефтяные кредиты Survivors
+
+Evolved oil credits
+= Нефтяные кредиты Evolved
+
+Game screen: the campaign's victory points
+= Экран игры: победные очки кампании
+
+A .twt save from SavedGames in the game's folder. The campaign's victory points, which pay for your fleet. Close the game first.
+= Сохранение .twt из SavedGames в папке игры. Победные очки кампании, которыми оплачивается флот. Сначала закройте игру.
+
+Victory points
+= Победные очки
+
+Game screen: the cash of every railroad company
+= Экран игры: деньги каждой железнодорожной компании
+
+A saved game (.GAM, or .GM2 in the Second Century, Gold and Platinum editions). The cash of every railroad company. Close the game first.
+= Сохранение (.GAM или .GM2 в изданиях Second Century, Gold и Platinum). Деньги каждой железнодорожной компании. Сначала закройте игру.
+
+Company cash
+= Деньги компаний
+
+Game screen: open shifts and stars of every restaurant
+= Экран игры: открытые смены и звёзды каждого ресторана
+
+lunchprefs.txt from %APPDATA%\\Macromedia\\Director MX 2004\\diner dash_r1a\\Prefs. Which shifts of every restaurant are open and which have their star, for every profile. Close the game first.
+= lunchprefs.txt из %APPDATA%\\Macromedia\\Director MX 2004\\diner dash_r1a\\Prefs. Какие смены каждого ресторана открыты и какие получили звезду, для каждого профиля. Сначала закройте игру.
+
+Shifts
+= Смены
