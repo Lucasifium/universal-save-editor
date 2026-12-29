@@ -70586,33 +70586,6 @@ Raw material
 Pup Drive
 = 의욕
 
-Bomb Rock
-= 폭탄바위
-
-Scrummy Bone
-= 별미 뼈다귀
-
-Ultra-Spicy Spray
-= 불맛 분무기
-
-Trackonator
-= 추적 폭탄
-
-Ice Blast
-= 얼음 폭탄
-
-Glow Seed
-= 반짝 씨앗
-
-Emergency Kit
-= 비상용 키트
-
-Lightning Shock
-= 마비 번개
-
-Pikpik Carrot
-= 피크피크당근
-
 Aeion
 = 에이온
 
@@ -70655,9 +70628,6 @@ Ability 2
 Ability 3
 = 기어 파워 3
 
-Inkling
-= 잉클링
-
 Home loan
 = 집 대출금
 
@@ -70675,9 +70645,6 @@ Adventure log
 
 Quick save
 = 중단 저장
-
-Link
-= 링크
 
 Game screen: energy, missiles, Super Missiles, Power Bombs and every ability of all three slots
 = 게임 화면: 슬롯 3개의 에너지, 미사일, 슈퍼 미사일, 파워 봄과 모든 능력
@@ -70723,3 +70690,12 @@ SaveData.bin. Rupees and every material for new outfits. Close the emulator firs
 
 Sets every material to 99, the most the game holds.
 = 모든 재료를 게임의 최대치인 99로 맞춥니다.
+
+single.sav (title id 0100B7C00933A000)
+= single.sav (타이틀 ID 0100B7C00933A000)
+
+common.bmssv in a profile folder
+= 프로필 폴더의 common.bmssv
+
+mlc01\\usr\\save of Cemu, or a save dump of the console
+= Cemu의 mlc01\usr\save 또는 콘솔에서 추출한 세이브

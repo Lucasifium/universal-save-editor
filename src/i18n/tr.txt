@@ -70617,33 +70617,6 @@ Raw material
 Pup Drive
 = Azim puanı
 
-Bomb Rock
-= Bomba kaya
-
-Scrummy Bone
-= Leziz kemik
-
-Ultra-Spicy Spray
-= Ultra acı sprey
-
-Trackonator
-= Takip bombası
-
-Ice Blast
-= Buz bombası
-
-Glow Seed
-= Işıldayan tohum
-
-Emergency Kit
-= Acil durum kiti
-
-Lightning Shock
-= Şok yıldırımı
-
-Pikpik Carrot
-= Pikpik havucu
-
 Aeion
 = Aeion
 
@@ -70686,9 +70659,6 @@ Ability 2
 Ability 3
 = Yetenek 3
 
-Inkling
-= Inkling
-
 Home loan
 = Ev kredisi
 
@@ -70706,9 +70676,6 @@ Adventure log
 
 Quick save
 = Hızlı kayıt
-
-Link
-= Link
 
 Game screen: energy, missiles, Super Missiles, Power Bombs and every ability of all three slots
 = Oyun ekranı: üç yuvanın tümünde enerji, füzeler, süper füzeler, güç bombaları ve bütün yetenekler
@@ -70754,3 +70721,12 @@ SaveData.bin. Rupees and every material for new outfits. Close the emulator firs
 
 Sets every material to 99, the most the game holds.
 = Her malzemeyi oyunun izin verdiği en yüksek değer olan 99 yapar.
+
+single.sav (title id 0100B7C00933A000)
+= single.sav (başlık kimliği 0100B7C00933A000)
+
+common.bmssv in a profile folder
+= profil klasöründeki common.bmssv
+
+mlc01\\usr\\save of Cemu, or a save dump of the console
+= Cemu'nun mlc01\usr\save klasörü veya konsoldan alınmış bir kayıt dökümü

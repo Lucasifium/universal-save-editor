@@ -81,16 +81,14 @@ fn items(d: &[u8]) -> Option<Items> {
             if kind == b'f' {
                 values.push((key, at));
             }
-            at += match kind {
+            let size = match kind {
                 b'b' => 1,
                 b'i' | b'f' | b'u' => 4,
                 b's' => memchr::memchr(0, d.get(at..)?)? + 1,
-                b'c' => 4 + u32_at(d, at)? as usize,
+                b'c' => (u32_at(d, at)? as usize).checked_add(4)?,
                 _ => return None,
             };
-        }
-        if at > d.len() {
-            return None;
+            at = at.checked_add(size).filter(|&end| end <= d.len())?;
         }
         if name == ITEMS {
             found = Some(Items { count, end: at, values });

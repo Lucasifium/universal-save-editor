@@ -70618,33 +70618,6 @@ Raw material
 Pup Drive
 = Ganas de aprender
 
-Bomb Rock
-= Roca bomba
-
-Scrummy Bone
-= Hueso suculento
-
-Ultra-Spicy Spray
-= Esencia superpicante
-
-Trackonator
-= Rastreabomba
-
-Ice Blast
-= Bomba gélida
-
-Glow Seed
-= Semilla luminosa
-
-Emergency Kit
-= Botiquín
-
-Lightning Shock
-= Rayo paralizador
-
-Pikpik Carrot
-= Zanahoria Pikpik
-
 Aeion
 = Aeion
 
@@ -70687,9 +70660,6 @@ Ability 2
 Ability 3
 = Potenciador 3
 
-Inkling
-= Inkling
-
 Home loan
 = Hipoteca
 
@@ -70707,9 +70677,6 @@ Adventure log
 
 Quick save
 = Guardado rápido
-
-Link
-= Link
 
 Game screen: energy, missiles, Super Missiles, Power Bombs and every ability of all three slots
 = Pantalla del juego: energía, misiles, supermisiles, bombas de energía y todas las habilidades de las tres partidas
@@ -70755,3 +70722,12 @@ SaveData.bin. Rupees and every material for new outfits. Close the emulator firs
 
 Sets every material to 99, the most the game holds.
 = Pone cada material en 99, el máximo que admite el juego.
+
+single.sav (title id 0100B7C00933A000)
+= single.sav (ID de título 0100B7C00933A000)
+
+common.bmssv in a profile folder
+= common.bmssv en una carpeta de perfil
+
+mlc01\\usr\\save of Cemu, or a save dump of the console
+= mlc01\usr\save de Cemu, o un volcado de la partida de la consola

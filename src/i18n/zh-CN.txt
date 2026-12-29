@@ -70613,33 +70613,6 @@ Raw material
 Pup Drive
 = 干劲点数
 
-Bomb Rock
-= 炸弹岩
-
-Scrummy Bone
-= 上瘾骨头
-
-Ultra-Spicy Spray
-= 激辣喷雾
-
-Trackonator
-= 追踪炸弹
-
-Ice Blast
-= 冰炸弹
-
-Glow Seed
-= 发光种子
-
-Emergency Kit
-= 急救箱
-
-Lightning Shock
-= 麻痹雷电
-
-Pikpik Carrot
-= 皮克皮克胡萝卜
-
 Aeion
 = 艾恩
 
@@ -70682,9 +70655,6 @@ Ability 2
 Ability 3
 = 装备能力3
 
-Inkling
-= 鱿鱼族
-
 Home loan
 = 房贷
 
@@ -70702,9 +70672,6 @@ Adventure log
 
 Quick save
 = 中断存档
-
-Link
-= 林克
 
 Game screen: energy, missiles, Super Missiles, Power Bombs and every ability of all three slots
 = 游戏界面：三个存档位的能量、导弹、超级导弹、能量炸弹和所有能力
@@ -70750,3 +70717,12 @@ SaveData.bin. Rupees and every material for new outfits. Close the emulator firs
 
 Sets every material to 99, the most the game holds.
 = 将每种材料设为游戏上限99。
+
+single.sav (title id 0100B7C00933A000)
+= single.sav（游戏 ID 0100B7C00933A000）
+
+common.bmssv in a profile folder
+= 配置文件夹中的 common.bmssv
+
+mlc01\\usr\\save of Cemu, or a save dump of the console
+= Cemu 的 mlc01\usr\save，或从主机导出的存档

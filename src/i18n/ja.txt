@@ -70618,33 +70618,6 @@ Raw material
 Pup Drive
 = ヤルキ
 
-Bomb Rock
-= バクダン岩
-
-Scrummy Bone
-= やみつきボーン
-
-Ultra-Spicy Spray
-= ゲキカラスプレー
-
-Trackonator
-= オッカケバクダン
-
-Ice Blast
-= アイスバクダン
-
-Glow Seed
-= ヒカリのタネ
-
-Emergency Kit
-= 緊急時キット
-
-Lightning Shock
-= しびれサンダー
-
-Pikpik Carrot
-= ピクピクニンジン
-
 Aeion
 = エイオン
 
@@ -70687,9 +70660,6 @@ Ability 2
 Ability 3
 = ギアパワー3
 
-Inkling
-= インクリング
-
 Home loan
 = 家のローン
 
@@ -70707,9 +70677,6 @@ Adventure log
 
 Quick save
 = 中断の書
-
-Link
-= リンク
 
 Game screen: energy, missiles, Super Missiles, Power Bombs and every ability of all three slots
 = ゲーム画面：3つのスロットのエネルギー、ミサイル、スーパーミサイル、パワーボムとすべての能力
@@ -70755,3 +70722,12 @@ SaveData.bin. Rupees and every material for new outfits. Close the emulator firs
 
 Sets every material to 99, the most the game holds.
 = すべての素材をゲームの上限の99にします。
+
+single.sav (title id 0100B7C00933A000)
+= single.sav（タイトルID 0100B7C00933A000）
+
+common.bmssv in a profile folder
+= プロフィールフォルダー内のcommon.bmssv
+
+mlc01\\usr\\save of Cemu, or a save dump of the console
+= Cemuのmlc01\usr\save、または本体から吸い出したセーブデータ

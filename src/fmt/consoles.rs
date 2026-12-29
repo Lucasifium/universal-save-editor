@@ -569,7 +569,7 @@ mod tests {
             for (ptr, _) in doc.editable.iter() {
                 let value = match doc.view.pointer(&ptr).unwrap() {
                     Value::Bool(b) => Value::Bool(!b),
-                    Value::String(_) => doc.choices(&ptr).unwrap()[1].clone().into(),
+                    Value::String(now) => doc.choices(&ptr).unwrap().iter().find(|c| *c != now).unwrap().clone().into(),
                     v => (if v.as_f64() == Some(1.0) { 2 } else { 1 }).into(),
                 };
                 if new.set(&ptr, value).is_err() {
