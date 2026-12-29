@@ -72915,3 +72915,703 @@ Leaflets
 
 switchini.txt (title id 0100B4D012490000)
 = switchini.txt (타이틀 ID 0100B4D012490000)
+
+Attack bonus
+= 공격 보너스
+
+Defense bonus
+= 방어 보너스
+
+HP bonus
+= HP 보너스
+
+Magic attack bonus
+= 마법 공격 보너스
+
+Magic defense bonus
+= 마법 방어 보너스
+
+Bunnies
+= 토끼
+
+Critical rate
+= 치명타율
+
+Guard rate
+= 가드율
+
+Dark Eco
+= Dark Eco
+
+Light Eco
+= Light Eco
+
+Eco
+= Eco
+
+Precursor Orbs
+= Precursor Orbs
+
+Skull Gems
+= Skull Gems
+
+Scatter Gun
+= Scatter Gun
+
+Vulcan Fury
+= Vulcan Fury
+
+Peace Maker
+= Peace Maker
+
+Power Orbs
+= Power Orbs
+
+Fire Rod
+= 파이어 로드
+
+Ice Rod
+= 아이스 로드
+
+Tornado Rod
+= 토네이도 로드
+
+Flying
+= 비행
+
+Reason
+= 이학
+
+Green Stars
+= 그린스타
+
+Stamp
+= 스탬프
+
+Special Cup
+= 스페셜컵
+
+Health (4 per heart)
+= 체력(하트당 4)
+
+Mario and Luigi
+= 마리오와 루이지
+
+Monster Guts
+= 마물의 간
+
+Monster Horns
+= 마물의 뿔
+
+Monster Tails
+= 마물의 꼬리
+
+Most flower points
+= 최대 플라워 포인트
+
+Party Points
+= 파티 포인트
+
+Trophies and reports
+= 트로피와 보고서
+
+Sets every material to 999, the most the game holds. Food, trophies and reports stay as they are.
+= 모든 재료를 게임의 최대치인 999로 맞춥니다. 음식, 트로피, 보고서는 그대로 둡니다.
+
+This is an encrypted Overcooked! 2 save. Open it from its own folder (Overcooked2\\<Steam ID>) or enter your Steam ID (17 digits) in Tools › Decrypt with password.
+= 암호화된 Overcooked! 2 세이브입니다. 원래 폴더(Overcooked2\\<Steam ID>)에서 열거나 도구 › 암호로 복호화에 Steam ID(17자리)를 입력하십시오.
+
+bank0.bin inside the save folder
+= 세이브 폴더 안의 bank0.bin
+
+Game screen: Precursor Orbs
+= 게임 화면: Precursor Orbs
+
+Game screen: Precursor Orbs, Skull Gems, Dark Eco and Light Eco
+= 게임 화면: Precursor Orbs, Skull Gems, Dark Eco, Light Eco
+
+Game screen: Precursor Orbs, Skull Gems, Dark Eco and the ammo of all four guns
+= 게임 화면: Precursor Orbs, Skull Gems, Dark Eco, 네 가지 총의 탄약
+
+Game screen: coins and Power Orbs, also of Donkey Kong Adventure
+= 게임 화면: 코인과 Power Orbs, Donkey Kong Adventure 포함
+
+Game screen: coins and Star Bits
+= 게임 화면: 코인과 스타 조각
+
+Game screen: coins, Frog Coins, flower points, and every party member's level, experience, HP, stats and stat bonuses
+= 게임 화면: 코인, 개구리 코인, 플라워 포인트, 모든 동료의 레벨, 경험치, HP, 능력치, 능력치 보너스
+
+Game screen: coins, each brother's HP, BP, stats, bonus points and experience, items, pants, badges, accessories and beans
+= 게임 화면: 코인, 형제 각각의 HP, BP, 능력치, 보너스 포인트, 경험치, 아이템, 바지, 배지, 액세서리, 콩
+
+Game screen: gold, every unit's level, HP, stats, motivation and skill levels, and the convoy with uses left; each stat stops at that character's own limit
+= 게임 화면: 소지금, 각 유닛의 레벨, HP, 능력치, 의욕, 기능 레벨, 수송대와 남은 사용 횟수. 능력치는 각 캐릭터의 한계까지만 오름
+
+Game screen: gold, renown, everyone's level and stat bonuses, and the items you carry
+= 게임 화면: 골드, 명성, 모두의 레벨과 능력치 보너스, 가지고 있는 아이템
+
+Game screen: health, keys, matches, Firecrackers, equipment, eggs and bunnies of every save slot, and the figurines
+= 게임 화면: 각 슬롯의 체력, 열쇠, 성냥, 폭죽, 장비, 알, 토끼, 그리고 피규어
+
+Game screen: rupees and health
+= 게임 화면: 루피와 체력
+
+Game screen: rupees, every character's level, food, materials and trophies by name, with Max crafting materials (999 each)
+= 게임 화면: 루피, 각 캐릭터의 레벨, 이름으로 표시되는 음식, 재료, 트로피, 재료 최대로 채우기(각 999개)
+
+Game screen: rupees, heart containers, monster parts, items and their upgrades, and bottles
+= 게임 화면: 루피, 하트 그릇, 마물 소재, 아이템과 그 강화, 병
+
+Game screen: the Green Stars and stamp of every level, and lives and coins in Wii U saves
+= 게임 화면: 각 코스의 그린스타와 스탬프, Wii U 세이브에서는 목숨과 코인도
+
+Game screen: the Party Points you spend in the shop
+= 게임 화면: 상점에서 쓰는 파티 포인트
+
+Game screen: the characters and costumes you own, and the Special Cup
+= 게임 화면: 보유한 캐릭터와 의상, 스페셜컵
+
+A SMR_Save file from the game's save folder. Coins, Frog Coins, flower points and the party. Close the emulator first.
+= 게임 세이브 폴더의 SMR_Save 파일입니다. 코인, 개구리 코인, 플라워 포인트, 동료를 편집합니다. 먼저 에뮬레이터를 종료하십시오.
+
+AnimalWell.sav from AppData\LocalLow\Billy Basso\Animal Well. Every slot in use has its own column. Close the game first.
+= AppData\LocalLow\Billy Basso\Animal Well의 AnimalWell.sav입니다. 사용 중인 슬롯마다 열이 있습니다. 먼저 게임을 종료하세요.
+
+CoopSlot_SaveFile_0.save from AppData\LocalLow\Team17\Overcooked2\<Steam ID>. The score, stars and state of every level. The DLC files hold the expansions. Close the game first.
+= AppData\LocalLow\Team17\Overcooked2\<Steam ID>의 CoopSlot_SaveFile_0.save입니다. 각 레벨의 점수, 별, 상태를 편집합니다. DLC 파일에는 확장팩이 들어 있습니다. 먼저 게임을 종료하세요.
+
+GameData.bin from the Wii U or Switch version. Green Stars and stamps of every level. Close the emulator first.
+= Wii U 또는 Switch 버전의 GameData.bin입니다. 각 코스의 그린스타와 스탬프를 편집합니다. 먼저 에뮬레이터를 종료하십시오.
+
+ML1_001.sav to ML1_003.sav, one for each slot. Coins, the brothers, items, gear and beans. Close the emulator first.
+= ML1_001.sav부터 ML1_003.sav까지 슬롯마다 하나씩입니다. 코인, 형제, 아이템, 장비, 콩을 편집합니다. 먼저 에뮬레이터를 종료하십시오.
+
+One save slot (Save_0.bin to Save_2.bin). Rupees, hearts, monster parts, items and bottles. Close the emulator first.
+= 세이브 슬롯 하나입니다(Save_0.bin부터 Save_2.bin). 루피, 하트, 마물 소재, 아이템, 병을 편집합니다. 먼저 에뮬레이터를 종료하십시오.
+
+One save slot (bank0.bin and up) of the save folder. Close the emulator first.
+= 세이브 폴더의 슬롯 하나입니다(bank0.bin부터). 먼저 에뮬레이터를 종료하십시오.
+
+RKB1_Slot.SAVE to RKB3_Slot.SAVE, and the _DK_ files for Donkey Kong Adventure. Coins and Power Orbs. Close the emulator first.
+= RKB1_Slot.SAVE부터 RKB3_Slot.SAVE까지, Donkey Kong Adventure는 _DK_ 파일입니다. 코인과 Power Orbs를 편집합니다. 먼저 에뮬레이터를 종료하십시오.
+
+SHK_SaveFile0_Slot0_Slot.SAVE and the other slots. Coins and Star Bits. Close the emulator first.
+= SHK_SaveFile0_Slot0_Slot.SAVE와 다른 슬롯입니다. 코인과 스타 조각을 편집합니다. 먼저 에뮬레이터를 종료하십시오.
+
+UCSAVEFILE.DAT and the numbered files beside it. Gold, renown, everyone's level and stat bonuses, and the items you carry. Close the emulator first.
+= UCSAVEFILE.DAT와 그 옆의 번호가 붙은 파일입니다. 골드, 명성, 모두의 레벨과 능력치 보너스, 가지고 있는 아이템을 편집합니다. 먼저 에뮬레이터를 종료하십시오.
+
+account.sav from the game's save data. The characters and costumes you own, and the Special Cup. Close the emulator first.
+= 게임 세이브 데이터의 account.sav입니다. 보유한 캐릭터와 의상, 스페셜컵을 편집합니다. 먼저 에뮬레이터를 종료하십시오.
+
+buffer_save.dat from the game's save folder. The Party Points you spend in the shop. Close the emulator first.
+= 게임 세이브 폴더의 buffer_save.dat입니다. 상점에서 쓰는 파티 포인트를 편집합니다. 먼저 에뮬레이터를 종료하십시오.
+
+main.bin of one save slot (slot00, file00). Rupees and health. Close the emulator first.
+= 세이브 슬롯 하나의 main.bin입니다(slot00, file00). 루피와 체력을 편집합니다. 먼저 에뮬레이터를 종료하십시오.
+
+slot00 to slot24. Gold, every unit's level, stats and skill levels, and the convoy. Each stat stops at that character's own limit. Close the emulator first.
+= slot00부터 slot24까지입니다. 소지금, 각 유닛의 레벨, 능력치, 기능 레벨, 수송대를 편집합니다. 능력치는 각 캐릭터의 한계까지만 오릅니다. 먼저 에뮬레이터를 종료하십시오.
+
+svdt from the game's save folder. Rupees, every character's level, food, materials and trophies. Close the emulator first.
+= 게임 세이브 폴더의 svdt입니다. 루피, 각 캐릭터의 레벨, 음식, 재료, 트로피를 편집합니다. 먼저 에뮬레이터를 종료하십시오.
+
+Game screen: raw material, Pup Drive and every item in the pack
+= 게임 화면: 자재, 의욕, 배낭의 모든 아이템
+
+single.sav from a slot's folder. Raw material, Pup Drive and everything in the pack. Close the emulator first.
+= 저장 슬롯 폴더의 single.sav. 자재, 의욕, 배낭에 든 모든 것. 먼저 에뮬레이터를 종료하십시오.
+
+Raw material
+= 자재
+
+Pup Drive
+= 의욕
+
+Aeion
+= 에이온
+
+Maximum Aeion
+= 최대 에이온
+
+Super Missiles
+= 슈퍼 미사일
+
+Maximum Super Missiles
+= 최대 슈퍼 미사일
+
+Super Sea Snails
+= 슈퍼 소라
+
+Octo Valley
+= 문어단지 밸리
+
+Power Eggs
+= 연어알
+
+Hero Shot
+= 히어로 슈터
+
+Ink tank
+= 잉크 탱크
+
+Splat Bomb
+= 스플래시 봄
+
+Burst Bomb
+= 퀵 봄
+
+Ability 1
+= 기어 파워 1
+
+Ability 2
+= 기어 파워 2
+
+Ability 3
+= 기어 파워 3
+
+Home loan
+= 집 대출금
+
+Town hall donations
+= 마을 사무소 기부금
+
+Nook Points
+= 너굴 포인트
+
+Neighbors
+= 이웃
+
+Adventure log
+= 모험의 서
+
+Quick save
+= 중단 저장
+
+Game screen: energy, missiles, Super Missiles, Power Bombs and every ability of all three slots
+= 게임 화면: 슬롯 3개의 에너지, 미사일, 슈퍼 미사일, 파워 봄과 모든 능력
+
+Game screen: energy, missiles, Power Bombs, security level and every ability of all three slots
+= 게임 화면: 슬롯 3개의 에너지, 미사일, 파워 봄, 보안 레벨과 모든 능력
+
+Game screen: energy, Aeion, missiles, Power Bombs and every ability
+= 게임 화면: 에너지, 에이온, 미사일, 파워 봄과 모든 능력
+
+Game screen: Rupees and all 67 materials
+= 게임 화면: 루피와 재료 67종 전부
+
+Game screen: money, level, rank, Octo Valley upgrades and gear abilities
+= 게임 화면: 돈, 레벨, 랭크, 문어단지 밸리 강화와 기어 파워
+
+Game screen: bells, Nook Points, pockets, the home loan and friendships
+= 게임 화면: 벨, 너굴 포인트, 주머니, 집 대출금과 친밀도
+
+Game screen: gold, mini medals, skill points and the whole bag
+= 게임 화면: 골드, 작은 메달, 스킬 포인트와 가방 전체
+
+The cartridge save of the American or European game. Bells, Nook Points and pockets of every resident, the home loan and how much each neighbor likes you. Close the emulator first.
+= 북미판 또는 유럽판 카트리지 저장. 주민마다 벨, 너굴 포인트, 주머니, 그리고 집 대출금과 이웃과의 친밀도. 먼저 에뮬레이터를 종료하십시오.
+
+The cartridge save of the DS game. Gold, mini medals, everyone's skill points to spend and what is in the bag. Close the emulator first.
+= DS 카트리지 저장. 골드, 작은 메달, 모두의 남은 스킬 포인트와 가방 속 물건. 먼저 에뮬레이터를 종료하십시오.
+
+The cartridge save of the American or European game, from an emulator or a cartridge reader. Every slot in use has its own column. Close the emulator first.
+= 북미판 또는 유럽판 카트리지 저장으로, 에뮬레이터나 카트리지 리더에서 얻은 것. 사용 중인 슬롯마다 열이 있습니다. 먼저 에뮬레이터를 종료하십시오.
+
+common.bmssv in a profile folder. Energy, Aeion, missiles, Power Bombs, suits, beams and abilities. Close the emulator first.
+= profile 폴더의 common.bmssv. 에너지, 에이온, 미사일, 파워 봄, 슈트, 빔과 능력. 먼저 에뮬레이터를 종료하십시오.
+
+The cartridge save of the Game Boy Advance game, from an emulator or a cartridge reader. Every slot in use has its own column. Close the emulator first.
+= 게임보이 어드밴스 카트리지 저장으로, 에뮬레이터나 카트리지 리더에서 얻은 것. 사용 중인 슬롯마다 열이 있습니다. 먼저 에뮬레이터를 종료하십시오.
+
+save.dat from the game's save folder. Money, level, rank, Octo Valley upgrades and the abilities of your gear. Close the emulator first.
+= 게임 저장 폴더의 save.dat. 돈, 레벨, 랭크, 문어단지 밸리 강화와 기어 파워. 먼저 에뮬레이터를 종료하십시오.
+
+SaveData.bin. Rupees and every material for new outfits. Close the emulator first.
+= SaveData.bin. 루피와 새 옷에 쓰는 모든 재료. 먼저 에뮬레이터를 종료하십시오.
+
+Sets every material to 99, the most the game holds.
+= 모든 재료를 게임의 최대치인 99로 맞춥니다.
+
+single.sav (title id 0100B7C00933A000)
+= single.sav (타이틀 ID 0100B7C00933A000)
+
+common.bmssv in a profile folder
+= 프로필 폴더의 common.bmssv
+
+mlc01\\usr\\save of Cemu, or a save dump of the console
+= Cemu의 mlc01\usr\save 또는 콘솔에서 추출한 세이브
+
+game.sav in the game's save folder. Unlocked levels, checkpoints and death counts. Close the game first.
+= 게임 저장 폴더의 game.sav. 해금한 레벨, 체크포인트, 사망 횟수. 먼저 게임을 종료하세요.
+
+Unlocked checkpoint
+= 해금한 체크포인트
+
+This level
+= 이 레벨
+
+AutoSave.sav and QuickSave.sav. Health, armor, demon energy and ammo. Close the game first.
+= AutoSave.sav와 QuickSave.sav. 체력, 방어구, 악마 에너지, 탄약. 먼저 게임을 종료하세요.
+
+Max armor
+= 최대 방어구
+
+Demon energy
+= 악마 에너지
+
+save.sg in the game's Engine folder. The chapters you have reached. Close the game first.
+= 게임의 Engine 폴더에 있는 save.sg. 도달한 챕터. 먼저 게임을 종료하세요.
+
+Chapter progress
+= 챕터 진행도
+
+The .sav files in %LOCALAPPDATA%\ColonyShipGame\Saved\SaveGames. Your character's level and experience. Close the game first.
+= %LOCALAPPDATA%\ColonyShipGame\Saved\SaveGames의 .sav 파일. 캐릭터의 레벨과 경험치. 먼저 게임을 종료하세요.
+
+KQ3SG.1 to KQ3SG.12 in the game's folder. Score and everything Gwydion carries. Close the game first.
+= 게임 폴더의 KQ3SG.1부터 KQ3SG.12까지. 점수와 귀디온의 모든 소지품. 먼저 게임을 종료하세요.
+
+BCSG.1 to BCSG.12 in the game's folder. Score and everything Taran carries. Close the game first.
+= 게임 폴더의 BCSG.1부터 BCSG.12까지. 점수와 타란의 모든 소지품. 먼저 게임을 종료하세요.
+
+The data file of your player profile in the game's folder. Campaign progress and difficulty. Close the game first.
+= 게임 폴더에 있는 플레이어 프로필의 data 파일. 캠페인 진행도와 난이도. 먼저 게임을 종료하세요.
+
+Campaign.ini in the game's System folder. The missions your career has opened. Close the game first.
+= 게임의 System 폴더에 있는 Campaign.ini. 커리어에서 열린 임무. 먼저 게임을 종료하세요.
+
+Unlocked missions
+= 해금한 임무
+
+PP_<n>.sav in Documents\My Games\TrainSimWorld3\Saved\SaveGames. Driver, route and train experience. Close the game first.
+= Documents\My Games\TrainSimWorld3\Saved\SaveGames의 PP_<n>.sav. 기관사, 노선, 열차 경험치. 먼저 게임을 종료하세요.
+
+Routes
+= 노선
+
+Trains
+= 열차
+
+system_data.blk in Documents\My Games\Towers. Gold, crystals and skill levels of the current game. Close the game first.
+= Documents\My Games\Towers의 system_data.blk. 현재 게임의 골드, 크리스털, 기술 레벨. 먼저 게임을 종료하세요.
+
+Game screen: unlocked levels, checkpoints and deaths
+= 게임 화면: 해금한 레벨, 체크포인트, 사망 횟수
+
+Game screen: health, armor, demon energy and ammo
+= 게임 화면: 체력, 방어구, 악마 에너지, 탄약
+
+Game screen: chapter progress
+= 게임 화면: 챕터 진행도
+
+Game screen: your character's level and experience
+= 게임 화면: 캐릭터의 레벨과 경험치
+
+Game screen: score and everything Gwydion carries
+= 게임 화면: 점수와 귀디온의 모든 소지품
+
+Game screen: score and everything Taran carries
+= 게임 화면: 점수와 타란의 모든 소지품
+
+Game screen: campaign progress and difficulty
+= 게임 화면: 캠페인 진행도와 난이도
+
+Game screen: unlocked career missions
+= 게임 화면: 해금한 커리어 임무
+
+Game screen: driver level and experience, and the experience of every route and train
+= 게임 화면: 기관사 레벨과 경험치, 모든 노선과 열차의 경험치
+
+Game screen: money, crystals and skill levels
+= 게임 화면: 돈, 크리스털, 기술 레벨
+
+data (in your profile folder)
+= data (프로필 폴더 안)
+
+SaveFile.es3. The credits held in each of the game's stored saves. Close the game first.
+= SaveFile.es3. 게임에 저장된 각 세이브의 크레딧입니다. 먼저 게임을 종료하세요.
+
+Save 8
+= 저장 8
+
+Save 9
+= 저장 9
+
+Save 10
+= 저장 10
+
+Chapter 6
+= 챕터 6
+
+Chapter 7
+= 챕터 7
+
+Chapter 8
+= 챕터 8
+
+Chapter 9
+= 챕터 9
+
+Chapter 10
+= 챕터 10
+
+Chapter 11
+= 챕터 11
+
+savedata_01.dat and the other save slots. Food, water, oxygen and each family member's health and stats. Close the game first.
+= savedata_01.dat와 다른 저장 슬롯. 식량, 물, 산소, 가족 구성원의 체력과 능력치입니다. 먼저 게임을 종료하세요.
+
+Desperate meat
+= 비상용 고기
+
+Spider-Man
+= 스파이더맨
+
+The game0.ini style save files of the 2004 PC game. Health, hero points for each chapter and collection points. Close the game first.
+= 2004년 PC 게임의 game0.ini 형식 저장 파일. 체력, 챕터별 히어로 포인트, 수집 포인트입니다. 먼저 게임을 종료하세요.
+
+Collection points
+= 수집 포인트
+
+GAMESTATE save files. Level, experience, skill points, the skill trees, and which weapons and skins are unlocked. Close the game first.
+= GAMESTATE 저장 파일. 레벨, 경험치, 스킬 포인트, 스킬 트리, 잠금 해제된 무기와 스킨입니다. 먼저 게임을 종료하세요.
+
+Light attacks
+= 약공격
+
+Heavy attacks
+= 강공격
+
+Standard weapons
+= 일반 무기
+
+Skins
+= 스킨
+
+Game screen: the credits in each stored save
+= 게임 화면: 각 세이브의 크레딧
+
+Game screen: food, water, oxygen and each family member's health and stats
+= 게임 화면: 식량, 물, 산소, 가족 구성원의 체력과 능력치
+
+Game screen: health, collection points and the hero points of each chapter
+= 게임 화면: 체력, 수집 포인트, 챕터별 히어로 포인트
+
+Game screen: level, experience, skill points, skill trees, weapons and skins
+= 게임 화면: 레벨, 경험치, 스킬 포인트, 스킬 트리, 무기와 스킨
+
+The PlayStation 2 save.
+= PlayStation 2 세이브입니다.
+
+rksys.dat, as an emulator keeps it.
+= 에뮬레이터가 보관하는 rksys.dat입니다.
+
+The .sav file of an emulator or flash cart.
+= 에뮬레이터나 플래시 카트의 .sav 파일입니다.
+
+Also sold as Ratchet & Clank 2: Locked and Loaded.
+= Ratchet & Clank 2: Locked and Loaded(이)라는 이름으로도 판매되었습니다.
+
+Also sold as Ratchet & Clank 3.
+= Ratchet & Clank 3(이)라는 이름으로도 판매되었습니다.
+
+Also sold as Ratchet: Gladiator.
+= Ratchet: Gladiator(이)라는 이름으로도 판매되었습니다.
+
+Platinum Bolts
+= 플래티넘 볼트
+
+Titanium Bolts
+= 티타늄 볼트
+
+Dread Points
+= 드레드 포인트
+
+Alpha Mods
+= 알파 모드
+
+Omega Mods
+= 오메가 모드
+
+The PlayStation 2 save. A gun's amount is what it is loaded with.
+= PlayStation 2 세이브입니다. 총의 수량은 장전된 탄약 수입니다.
+
+Chris
+= 크리스
+
+Steve
+= 스티브
+
+Wesker
+= 웨스커
+
+Smash Points
+= 스매시 포인트
+
+The PlayStation 2 save. Medals unlock characters and modes.
+= PlayStation 2 세이브입니다. 메달로 캐릭터와 모드가 해금됩니다.
+
+Arcade league
+= 아케이드 리그
+
+The PlayStation 2 save. Hidden skaters and the ones you made are listed too.
+= PlayStation 2 세이브입니다. 숨겨진 스케이터와 직접 만든 스케이터도 표시됩니다.
+
+Flip speed
+= 플립 속도
+
+Manual balance
+= 매뉴얼 균형
+
+<game id> save folder
+= <game id> 세이브 폴더
+
+RMCE\data\rksys.dat (RMCP or RMCJ for the other regions)
+= RMCE\data\rksys.dat (다른 지역은 RMCP 또는 RMCJ)
+
+Game screen: coins and Power Crystals
+= 게임 화면: 코인과 파워 크리스털
+
+Game screen: for each license the VR and BR ratings, races and battles won and lost, distance, coins, the cups with their ranks, and the characters and vehicles that are unlocked. Opens the emulator's rksys.dat
+= 게임 화면: 라이선스별 VR과 BR 점수, 레이스와 배틀의 승패, 주행 거리, 코인, 컵과 랭크, 해금한 캐릭터와 탈것. 에뮬레이터의 rksys.dat을 엽니다
+
+Game screen: for each of the three slots lives, coins, score and the Star Coins left to spend
+= 게임 화면: 세 슬롯의 목숨, 코인, 점수, 쓸 수 있는 스타 코인
+
+Game screen: bolts, raritanium, health experience, weapons with their experience, gadgets, ship upgrades, skill points and Platinum Bolts
+= 게임 화면: 볼트, 라리타늄, 체력 경험치, 무기와 경험치, 가젯, 우주선 업그레이드, 스킬 포인트, 플래티넘 볼트
+
+Game screen: bolts, experience, weapons with their experience, gadgets, skill points and Titanium Bolts
+= 게임 화면: 볼트, 경험치, 무기와 경험치, 가젯, 스킬 포인트, 티타늄 볼트
+
+Game screen: bolts, Dread Points, medals, weapon levels, Alpha and Omega Mods and skill points
+= 게임 화면: 볼트, 드레드 포인트, 메달, 무기 레벨, 알파와 오메가 모드, 스킬 포인트
+
+Game screen: the health of Claire, Chris, Steve and Wesker, what each of them carries and what is in the item box
+= 게임 화면: 클레어, 크리스, 스티브, 웨스커의 체력과 소지품, 아이템 박스의 내용물
+
+Game screen: the smash points left to spend on moves
+= 게임 화면: 기술에 쓸 수 있는 스매시 포인트
+
+Game screen: the money earned so far, which unlocks drivers and places, and the ten best scores
+= 게임 화면: 운전자와 장소를 여는 누적 수입과 최고 점수 10개
+
+Game screen: every profile's medals in the arcade league and the challenges, which unlock characters and modes
+= 게임 화면: 프로필별 아케이드 리그와 챌린지 메달. 캐릭터와 모드가 해금됩니다
+
+Game screen: the ten stats of every skater, hidden and made ones included
+= 게임 화면: 숨겨진 스케이터와 직접 만든 스케이터를 포함한 모든 스케이터의 능력치 10종
+
+Extra Game
+= 엑스트라 게임
+
+Extra Game switches
+= 엑스트라 게임 스위치
+
+Mirror Shards
+= 거울 조각
+
+Spray paint
+= 스프레이
+
+Big chests
+= 큰 보물 상자
+
+Bug Frags
+= 버그 조각
+
+The .gci file of a memory card.
+= 메모리 카드의 .gci 파일입니다.
+
+rp_savedata.dat. Slots 4 to 6 belong to New Super Luigi U.
+= rp_savedata.dat입니다. 슬롯 4~6은 New Super Luigi U의 것입니다.
+
+wiimj2d.sav, as an emulator keeps it.
+= 에뮬레이터가 보관하는 wiimj2d.sav입니다.
+
+Normal exits
+= 일반 골
+
+Secret exits
+= 비밀 골
+
+The Cemu emulator's folder
+= Cemu 에뮬레이터 폴더
+
+SMNE\data\wiimj2d.sav (SMNP or SMNJ for the other regions)
+= SMNE\data\wiimj2d.sav (다른 지역은 SMNP 또는 SMNJ)
+
+Game screen: vitality, the mirror shards, spray paint, music and big chests of each slot
+= 게임 화면: 슬롯별 체력, 거울 조각, 스프레이, 음악, 큰 보물 상자
+
+Game screen: completion, and the stages and switches of the main game and the Extra Game in each slot
+= 게임 화면: 슬롯별 달성률과 본편과 엑스트라 게임의 스테이지와 스위치
+
+Game screen: Zenny and Bug Frags, in Team ProtoMan and Team Colonel
+= 게임 화면: 제니와 버그 조각 (팀 오브 블루스, 팀 오브 커널)
+
+Game screen: Zenny and Bug Frags, in Cybeast Gregar and Cybeast Falzar
+= 게임 화면: 제니와 버그 조각 (전뇌수 그레이가, 전뇌수 팔저)
+
+Game screen: health, missiles, power bombs and energy tanks, the beams, visors, suits and other equipment, the twelve artifacts and hard mode of each slot
+= 게임 화면: 슬롯별 에너지, 미사일, 파워 폭탄, 에너지 탱크, 빔, 바이저, 슈트 등의 장비, 유물 12개, 하드 모드
+
+Game screen: lives, the stored items and the Star Coins of each slot, those of New Super Luigi U included
+= 게임 화면: 슬롯별 목숨, 보관 아이템, 스타 코인 (New Super Luigi U 포함)
+
+Game screen: score, and the lives, coins and power-up of each player, with the Star Coins and exits of all 77 levels
+= 게임 화면: 점수, 각 플레이어의 목숨, 코인, 파워업, 77개 코스의 스타 코인과 골
+
+The memory card file of an emulator, or one save taken from it.
+= 에뮬레이터의 메모리 카드 파일 또는 거기서 꺼낸 세이브 하나입니다.
+
+Super Powers
+= 슈퍼 파워
+
+data0000.bin and the files beside it, taken off the console unlocked.
+= data0000.bin과 옆에 있는 파일들입니다. 본체에서 암호화를 풀고 꺼낸 것이어야 합니다.
+
+Precious Gems
+= 프레셔스 젬
+
+Dragons freed
+= 구한 드래곤
+
+Dragon eggs
+= 드래곤 알
+
+Game screen: lives, the super powers and the crystals of each slot
+= 게임 화면: 슬롯별 목숨, 슈퍼 파워, 크리스털
+
+Game screen: the gems, freed dragons and dragon eggs of every level
+= 게임 화면: 스테이지별 보석, 구한 드래곤, 드래곤 알
+
+Game screen: Precious Gems and the volumes
+= 게임 화면: 프레셔스 젬과 음량
+
+The Vita3K emulator's folder, or the save taken off the console unlocked with VitaShell
+= Vita3K 에뮬레이터 폴더 또는 VitaShell로 암호화를 풀고 본체에서 꺼낸 세이브
+
+Hang time
+= 체공 시간
+
+The PlayStation 2 save with the options and the pros. Hidden skaters are listed too.
+= 옵션과 프로 선수가 담긴 PlayStation 2 세이브입니다. 숨겨진 스케이터도 목록에 나옵니다.
+
+Game screen: the nine stats and stat points of every skater, hidden ones included
+= 게임 화면: 숨겨진 캐릭터를 포함한 모든 스케이터의 능력치 9개와 능력치 포인트
+
+Left to spend
+= 남은 양
+
+Game screen: the level of all nine characters, their experience and what they have left to spend
+= 게임 화면: 캐릭터 아홉 명의 레벨, 경험치와 아직 쓰지 않은 경험치
+
+Game screen: the Force points earned so far
+= 게임 화면: 지금까지 얻은 포스 포인트
+
+Game screen: the rank and how much of the game is finished
+= 게임 화면: 랭크와 게임 진행률
+

@@ -1,0 +1,224 @@
+name = "Mario & Luigi: Superstar Saga + Bowser's Minions"
+tab = "Brothers"
+accent = [200, 70, 60]
+kind = "Superstar Saga (3DS) save"
+markers = []
+subtitle = "ML1_001.sav to ML1_003.sav, one for each slot. Coins, the brothers, items, gear and beans. Close the emulator first."
+tiles = [
+    ["Coins", "/Status/Coins"],
+]
+
+[[tables]]
+title = "Mario and Luigi"
+path = "/Brothers"
+name = []
+cols = [
+    ["HP", "/HP"],
+    ["BP", "/BP"],
+    ["Experience", "/Experience"],
+]
+
+[[tables]]
+title = "Bonus points"
+path = "/Bonus points"
+name = []
+cols = [
+    ["HP", "/HP"],
+    ["BP", "/BP"],
+    ["Power", "/Power"],
+    ["Defense", "/Defense"],
+    ["Speed", "/Speed"],
+    ["Stache", "/Stache"],
+]
+
+[[lists]]
+title = "Items"
+path = "/Items"
+shape = "map"
+names = [
+    ["Mushroom", "Mushroom"],
+    ["Super Mushroom", "Super Mushroom"],
+    ["Ultra Mushroom", "Ultra Mushroom"],
+    ["Max Mushroom", "Max Mushroom"],
+    ["Nut", "Nut"],
+    ["Super Nut", "Super Nut"],
+    ["Ultra Nut", "Ultra Nut"],
+    ["Max Nut", "Max Nut"],
+    ["Syrup", "Syrup"],
+    ["Super Syrup", "Super Syrup"],
+    ["Ultra Syrup", "Ultra Syrup"],
+    ["Max Syrup", "Max Syrup"],
+    ["1-up", "1-up"],
+    ["1-up Super", "1-up Super"],
+    ["Golden Mushroom", "Golden Mushroom"],
+    ["Refreshing Herb", "Refreshing Herb"],
+    ["Boo Biscuit", "Boo Biscuit"],
+    ["Red Pepper", "Red Pepper"],
+    ["Green Pepper", "Green Pepper"],
+    ["Woohoo Blend", "Woohoo Blend"],
+    ["Hoohoo Blend", "Hoohoo Blend"],
+    ["Chuckle Blend", "Chuckle Blend"],
+    ["Teehee Blend", "Teehee Blend"],
+    ["Hoolumbian", "Hoolumbian"],
+    ["Chuckoccino", "Chuckoccino"],
+    ["Teeheespresso", "Teeheespresso"],
+]
+
+[[lists]]
+title = "Pants"
+path = "/Pants"
+shape = "map"
+names = [
+    ["Work Pants", "Work Pants"],
+    ["Work Jeans", "Work Jeans"],
+    ["Bean Pants", "Bean Pants"],
+    ["Bean Trouser", "Bean Trouser"],
+    ["Blue Jeans", "Blue Jeans"],
+    ["Parasol Pants", "Parasol Pants"],
+    ["Hard Pants", "Hard Pants"],
+    ["Heart Pants", "Heart Pants"],
+    ["Plaid Trouser", "Plaid Trouser"],
+    ["#1 Trouser", "#1 Trouser"],
+    ["Safety Slack", "Safety Slack"],
+    ["Shroom Pants", "Shroom Pants"],
+    ["Shroom Bell", "Shroom Bell"],
+    ["Shroom Slack", "Shroom Slack"],
+    ["Peachy Jeans", "Peachy Jeans"],
+    ["Mushwin Pants", "Mushwin Pants"],
+    ["Mushluck Pants", "Mushluck Pants"],
+    ["Scandal Jeans", "Scandal Jeans"],
+    ["Street Jeans", "Street Jeans"],
+    ["Tropic Slack", "Tropic Slack"],
+    ["Hermetic Pants", "Hermetic Pants"],
+    ["Beanstar Pants", "Beanstar Pants"],
+    ["Peasley Slack", "Peasley Slack"],
+    ["Queen B. Jeans", "Queen B. Jeans"],
+    ["B. Brand Jeans", "B. Brand Jeans"],
+    ["Heart Slack", "Heart Slack"],
+    ["Casual Slack", "Casual Slack"],
+    ["Bubbles's Gear", "Bubbles's Gear"],
+    ["Smart Pants", "Smart Pants"],
+    ["School Slack", "School Slack"],
+    ["Oho Jee Wear", "Oho Jee Wear"],
+    ["Oho Gear", "Oho Gear"],
+    ["Casual Coral", "Casual Coral"],
+    ["Piranha Suit", "Piranha Suit"],
+    ["Anuboo Jeans", "Anuboo Jeans"],
+    ["Ancient Pants", "Ancient Pants"],
+    ["Harhall's Pants", "Harhall's Pants"],
+    ["Wool Trouser", "Wool Trouser"],
+    ["Random Slack", "Random Slack"],
+    ["Iron Pants", "Iron Pants"],
+    ["Cosmic Pants", "Cosmic Pants"],
+    ["Hoohooros Slack", "Hoohooros Slack"],
+    ["Muddy Jeans", "Muddy Jeans"],
+    ["Flower Pants", "Flower Pants"],
+    ["Bat Wear", "Bat Wear"],
+    ["Stealth Suit", "Stealth Suit"],
+    ["Stone Slacks", "Stone Slacks"],
+    ["Defense Pants", "Defense Pants"],
+    ["Wellness Wear", "Wellness Wear"],
+    ["Guard Slacks", "Guard Slacks"],
+    ["Revenge Jeans", "Revenge Jeans"],
+    ["Daredevil Pants", "Daredevil Pants"],
+    ["Rescue Suit", "Rescue Suit"],
+    ["Space Suit", "Space Suit"],
+]
+
+[[lists]]
+title = "Badges"
+path = "/Badges"
+shape = "map"
+names = [
+    ["Bean Badge", "Bean Badge"],
+    ["Castle Badge", "Castle Badge"],
+    ["Pea Badge", "Pea Badge"],
+    ["Bean B. Badge", "Bean B. Badge"],
+    ["Counter Badge", "Counter Badge"],
+    ["Charity Badge", "Charity Badge"],
+    ["Bros. Badge", "Bros. Badge"],
+    ["Miracle Badge", "Miracle Badge"],
+    ["Ohoracle Badge", "Ohoracle Badge"],
+    ["Mush Badge", "Mush Badge"],
+    ["Mari-Lui Badge", "Mari-Lui Badge"],
+    ["Muscle Badge", "Muscle Badge"],
+    ["Spiny Badge AA", "Spiny Badge AA"],
+    ["Mush Badge A", "Mush Badge A"],
+    ["Grab Badge", "Grab Badge"],
+    ["Mush Badge AA", "Mush Badge AA"],
+    ["Power Badge", "Power Badge"],
+    ["Wonder Badge", "Wonder Badge"],
+    ["Beauty Badge", "Beauty Badge"],
+    ["Salvage Badge", "Salvage Badge"],
+    ["Oh-Pah Badge", "Oh-Pah Badge"],
+    ["Brilliant Badge", "Brilliant Badge"],
+    ["Sarge Badge", "Sarge Badge"],
+    ["General Badge", "General Badge"],
+    ["Tank Badge", "Tank Badge"],
+    ["School Emblem", "School Emblem"],
+    ["Steady Badge", "Steady Badge"],
+    ["Oho Jee Symbol", "Oho Jee Symbol"],
+    ["Spiny Badge A", "Spiny Badge A"],
+    ["Piranha Swing", "Piranha Swing"],
+    ["Bros. Rock", "Bros. Rock"],
+    ["Lucky Ribbon", "Lucky Ribbon"],
+    ["Soulful Bros.", "Soulful Bros."],
+    ["High-End Badge", "High-End Badge"],
+    ["Hand Aura", "Hand Aura"],
+    ["Sledge Heart", "Sledge Heart"],
+    ["Lucky Bros.", "Lucky Bros."],
+    ["Bowser Fist", "Bowser Fist"],
+    ["Bowser Fang", "Bowser Fang"],
+    ["Spike Badge", "Spike Badge"],
+    ["Chuckola Badge", "Chuckola Badge"],
+    ["Bwaha Badge", "Bwaha Badge"],
+    ["Queen's Token", "Queen's Token"],
+    ["Get the Jump Badge", "Get the Jump Badge"],
+    ["Popple Badge A", "Popple Badge A"],
+    ["Rookie Emblem A", "Rookie Emblem A"],
+    ["Bubbles Badge", "Bubbles Badge"],
+    ["Rookie Emblem AA", "Rookie Emblem AA"],
+    ["Sea Legs Badge", "Sea Legs Badge"],
+    ["Pokey Flower", "Pokey Flower"],
+    ["Elite Chuck Guy Badge", "Elite Chuck Guy Badge"],
+    ["Beast Badge", "Beast Badge"],
+    ["Burn Badge", "Burn Badge"],
+    ["Popple Badge AA", "Popple Badge AA"],
+    ["Gravity Jump Badge", "Gravity Jump Badge"],
+    ["Lightning Badge", "Lightning Badge"],
+    ["Bean Master Badge", "Bean Master Badge"],
+    ["Bullet Bill Badge", "Bullet Bill Badge"],
+    ["Burning Love", "Burning Love"],
+]
+
+[[lists]]
+title = "Accessories"
+path = "/Accessories"
+shape = "map"
+names = [
+    ["Greed Wallet", "Greed Wallet"],
+    ["Bonus Ring", "Bonus Ring"],
+    ["Excite Sprint", "Excite Sprint"],
+    ["Great Force", "Great Force"],
+    ["Secret Spec", "Secret Spec"],
+    ["Cobalt Necktie", "Cobalt Necktie"],
+    ["Game Boy Horror SP", "Game Boy Horror SP"],
+    ["Jumping Boot", "Jumping Boot"],
+    ["Quick Collector", "Quick Collector"],
+    ["Critical Bat", "Critical Bat"],
+    ["Super Switch", "Super Switch"],
+    ["Risky Excellence", "Risky Excellence"],
+    ["Gravity Shield", "Gravity Shield"],
+    ["Master Glove", "Master Glove"],
+]
+
+[[lists]]
+title = "Beans"
+path = "/Beans"
+shape = "map"
+names = [
+    ["Woo Bean", "Woo Bean"],
+    ["Hoo Bean", "Hoo Bean"],
+    ["Chuckle Bean", "Chuckle Bean"],
+    ["Hee Bean", "Hee Bean"],
+]

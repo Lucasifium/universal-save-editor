@@ -1,0 +1,26 @@
+name = "Metroid: Zero Mission (GBA, emulator saves)"
+tab = "Samus"
+accent = [200, 110, 50]
+kind = "Metroid: Zero Mission save"
+markers = []
+subtitle = "The cartridge save of the Game Boy Advance game, from an emulator or a cartridge reader. Every slot in use has its own column. Close the emulator first."
+
+[[tables]]
+title = "Samus"
+path = "/Samus"
+name = []
+cols = [
+    ["Slot 1", "/Slot 1"],
+    ["Slot 2", "/Slot 2"],
+    ["Slot 3", "/Slot 3"],
+]
+
+[[tables]]
+title = "Abilities"
+path = "/Abilities"
+name = []
+cols = [
+    ["Slot 1", "/Slot 1"],
+    ["Slot 2", "/Slot 2"],
+    ["Slot 3", "/Slot 3"],
+]
