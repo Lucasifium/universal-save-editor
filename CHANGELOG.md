@@ -43,6 +43,8 @@
 - Resident Evil 0 and Resident Evil HD Remaster: Switch saves open and edit.
 - Resident Evil 5 and 6: PlayStation 4 saves open and edit.
 - New games: 10 Million Pixels, A Juggler's Tale, BIOS, Bright Memory, Cloud Cutter, DC's Justice League: Cosmic Chaos, Deer Hunter: Reloaded, Doors: Paradox, Frontline Zed, Gemini: Heroes Reborn, Hoa, Lego Builder's Journey, Metal Garden, REZ PLZ, Serial Cleaner, Slotbound and The Long Return.
+- New game screens for Antonball Deluxe, Astrea, Clickpocalypse II, Dressmaker, Dustland Delivery, EverSiege, Godzilla: Destroy All Monsters Melee Remastered, Hoop Land, Ikenfell, Invokyr, Pokémon Gamma Emerald, Sonic Project '06, theHunter: Primal, Tidy Up Together and Tunnet, and Bounty of One's gold nuggets.
+- SpongeBob: Battle for Bikini Bottom Rehydrated: a save with no socks yet opens on the game's screen.
 - Grand Theft Auto V: story saves made after the August 2024 update, and those of the Enhanced version, open.
 - The Witcher 3: saves of a new character, with no skill point spent yet, open.
 - Kingdom Come: Deliverance II: saves from recent patches show Henry's money and items.
@@ -54,6 +56,22 @@
 - Pillars of Eternity II: Deadfire: saves from early patches open.
 - FTL: Faster Than Light: runs saved by the older format open.
 - Borderlands Game of the Year Enhanced: saves open, from PC and PlayStation 4. Borderlands 2: saves from PlayStation Vita open.
+- New game: Desperados III (ammunition each hero carries).
+- New game: Valor Mortis (experience points, consumables and upgrade materials).
+- New game: Titanfall 2 (unlocked campaign missions and difficulty).
+- New game: Blasphemous 2 (Tears of Atonement and Marks of Martyrdom).
+- New game: The Callisto Protocol (credits and ammunition).
+- New game: The Riftbreaker (building materials and ammunition).
+- New game: Soulmask (technology points and unspent attribute points).
+- New game: Pathologic 2 (body condition, reputation, money and carried items).
+- New game: Tropico 6 (treasury, Swiss bank account, raid and research points).
+- New game: Nioh: Complete Edition (gold, amrita, item counts and gear levels).
+- New game: Absolum (Crystals, Primordial Seeds, Imbued Fruits and Radiance level).
+- New game: CONTROL Resonant (Source, upgrade points and materials).
+- New game: Test Drive Unlimited 2 (money, casino coupons, level points and car upgrades).
+- New game: Tactics Ogre: Reborn (Goth, union level, unit levels and loyalty, faction regard and item counts).
+- New game: Everwind (character level, item counts and gear levels).
+- New game: Need for Speed: Carbon (career cash).
 - Abiotic Factor: a new screen for money, hunger, thirst and the other needs, health, the experience of each skill and item stacks.
 - House Flipper 2: a new screen for money and statistics.
 - It Takes Two: a new screen for the best scores and wins of the minigames.
@@ -73,6 +91,7 @@
 - CloverPit: a new screen for clover tickets, spins, interest rate and run counts.
 - Kingdom Rush 6: Genesis TD: a new screen for gems, difficulty, items, the stars on each level and each hero's experience.
 - Risk of Rain Returns: a new screen for totals and records across your runs.
+- New games: Death's Gambit, GRIS, Hunting Unlimited 2011, Jaws Unleashed, Mad Riders, Magicka, Mega Man X8, Ninja Gaiden 4, One Piece: Unlimited World Red, River City Ransom: Underground, Sanguo Lizhi Zhuan 2, Sudden Strike 4, The Admin, The Walking Dead: Survival Instinct, The Wild Eight, Thea: The Awakening, Virtual City, Warhammer 40,000: Deathwatch and Xin Shenqi Chuanshuo 3.
 - New game: Revenge of the Savage Planet (stash, bag and cash). Its saves opened on the screen of Journey to the Savage Planet before.
 - New game: Metal Gear Solid V: Ground Zeroes (best scores and times of the missions).
 - Remnant 2 has its own screens: traits, materials, consumables and gear levels of every character, and what your campaign and adventure rolled.
@@ -87,6 +106,8 @@
 - Mount & Blade: With Fire & Sword: saves with companions in the party open.
 - Pokémon Diamond, Pearl, Platinum, HeartGold and SoulSilver: a save file that was written only once opens.
 - Hyperdimension Neptunia Re;Birth2: credits go up to 99,999,999.
+- New games: Ys: Memories of Celceta, Dynasty Warriors 6, Warriors Orochi Z, Devil May Cry 2 in the HD Collection, Battle Brothers, Krater, Taikou Risshiden V, Heroes of the Three Kingdoms 3, Sword and Fairy 4, Sword and Fairy 5 Prequel, Xuan-Yuan Sword V and The Clouds Faraway, Fantasy Sango 5, GuJian, Blade & Sword 1 and 2. Money, levels, health and more, listed for each game in GAMES.md.
+- New games: Might & Magic Heroes VII, Dungeon Defenders, the rosters of NBA 2K9, 2K10, 2K12 and 2K13, Divinity II: Ego Draconis, Brothers in Arms: Hell's Highway, Romance of the Three Kingdoms XII, Sword and Fairy 3, Xuan-Yuan Sword 4, Wind Fantasy 3, and Heroes of Jin Yong with the Jinshu Hongyan Lu mod.
 - New games: Star Wars: X-Wing, Monster Bash, Warcraft: Orcs & Humans, Frontier: Elite II, Tyrian, Dune (1992), Shenmue I, Shenmue II, Charlie Murder, Turok: Dinosaur Hunter, Strider (2014), Contrast, Q.U.B.E: Director's Cut, Tap Tap Infinity, Backrooms Break, Junkster, Redfall, Chaos Domain, The First Tree, Black The Fall, Super Smash Flash, Icewind Dale II, Realms of Arkania: Blade of Destiny, Realms of Arkania: Star Trail, Realms of Arkania: Shadows over Riva, FATE, Chinese Paladin: Sword and Fairy (new edition), Stonekeep, Serpent's Gaze, Quest for Glory I: So You Want to Be a Hero, Command & Conquer: Tiberian Sun, Journey, Wonderland Adventures.
 - New games: Thimbleweed Park (every saved value by name), Heavenly Bodies (missions, challenges, collectables and statistics) and Bad Piggies (stars, scores, parts and sandboxes).
 - Dynasty Warriors 7: saves of the 2012 Japanese PC release open with the same screen.
@@ -107,6 +128,28 @@
 - Torchlight: saves with named town portals or shrines open.
 - Trails in the Sky, SC and the 3rd: saves from the Chinese releases open, as do early SC saves.
 - Xenonauts: Community Edition saves open.
+- New game: Abyssus (soul fragments and difficulty points).
+- New game: Astro Looter: Survivor (gold and experience).
+- New game: Grind Survivors (every currency you own).
+- New game: Greedland (money and crystals).
+- New game: R.I.P. - Reincarnation Insurance Program (gold coins, crystals and hero levels).
+- New game: Let Them Come Onslaught (credits for the armory).
+- New game: Slyders (gold and crystals).
+- New game: The House Always Wins (the money of your casino).
+- New game: Storage Hunter Simulator (the credits of each player).
+- New game: Tetris Effect (your player level and its points).
+- New game: Wild West Supermarket Simulator (the money of your store).
+- New game: Wanted: Dead (skill points of the first save slot).
+- New game: Hordes of Hunger (the currency you spend between runs).
+- New game: Twisted Tower (coins, snacks, grenades, health and ammo).
+- New game: Phantom Fury (health, armor, upgrade materials and ammo).
+- New game: Dungeons of Hinterberg (your Hinterbucks).
+- New game: Sonic Triple Trouble 16-Bit (lives and score of each save slot).
+- New game: Albacete Warrior (health, shields, healing items and score).
+- New game: Toy Shire (your T-Coins).
+- New game: Alien Hallway 2 (your money).
+- New game: Demon Slayer: The Hinokami Chronicles 2 (your Kimetsu Points).
+- New game: Garden Story (Switch) (amber and leaflets).
 
 ## 1.1.1
 
