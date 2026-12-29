@@ -79064,27 +79064,6 @@ Languages
 Stage records
 = 關卡記錄
 
-English
-= 英語
-
-French
-= 法語
-
-Italian
-= 義大利語
-
-German
-= 德語
-
-Spanish
-= 西班牙語
-
-Polish
-= 波蘭語
-
-Russian
-= 俄語
-
 Ring count
 = 金環數量
 
@@ -79129,9 +79108,6 @@ Stephen Stills
 
 Ramona
 = Ramona
-
-Shantae
-= Shantae
 
 Cyloop
 = Cyloop

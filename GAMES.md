@@ -566,7 +566,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Dynasty Warriors 4 Hyper | *Officers*: the difficulty, each officer's playable flag, life, Musou, attack, defense, experience and weapon experience, and the level of every item (or whether you own it). |
 | Dynasty Warriors 6 | *Officers*: which of the 41 officers can be played, their level, experience and kills, every weapon with its attack bonus and element, and the horses. `save.dat` |
 | Dynasty Warriors 7: Xtreme Legends Definitive Edition | *Army*: gold and each officer's health, attack, defense, power, speed and skill points. |
-| Dynasty Warriors 8: Xtreme Legends Complete Edition | *Resources*: gold, gems, facility and weapon materials. *Officers*: each of the 82 officers' attack, defence and health, and the four weapon-compatibility star ratings. |
+| Dynasty Warriors 8: Xtreme Legends Complete Edition | *Resources*: gold, gems, facility and weapon materials. *Officers*: each of the 82 officers' attack, defence and health, and the four weapon-compatibility star ratings. PS Vita saves open too. |
 | DYSMANTLE | *Survivor*: level, experience, skills to pick, hit points, and how much of every material is in storage, by name. |
 | Dyson Sphere Program | *Factory*: soil pile, and the amount of every stack in your inventory and in every depot, up to a full stack. Add any item to a free inventory slot by name, and fill your ores, ingots and components with **Max crafting materials**. Opens `.dsv` saves from version 0.9.27 on. |
 
@@ -1520,10 +1520,10 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Sable | *Belongings*: Cuts, and everything you carry with how many. |
 | Sacred | *Hero*: health, attributes and skills. |
 | Sacred 2: Fallen Angel | *Hero*: gold, the attribute and skill points left to spend, all six attributes and every skill up to the hero's level |
-| Saints Row (2022) | *Player*: cash, experience, perks and weapon skins, from a `.sf_pc` file. |
+| Saints Row (2022) | *Player*: cash, experience, perks and weapon skins, from a `.sf_pc` file. Decrypted PS4 saves open too. |
 | Saints Row 2 | *Boss*: cash, from a `.bbsave` file. |
 | Saints Row IV | *President*: cash (the game keeps it in cents), data clusters, respect level and respect, from `sr4save_N.sr4s_pc`. |
-| Saints Row: The Third (and Remastered) | *Boss*: cash and the crib stash (the game keeps them in cents), respect level and respect, stunt jumps, barnstorms and difficulty, from `sr3save_NN.sr3s_pc`. |
+| Saints Row: The Third (and Remastered) | *Boss*: cash and the crib stash (the game keeps them in cents), respect level and respect, stunt jumps, barnstorms and difficulty, from `sr3save_NN.sr3s_pc`. Switch saves (`.sr3s_nx64`) open too. |
 | Saloon Simulator | *Saloon*: money, ice, the bottles behind the bar, spices, the size of the storage room, and everything bought for the saloon. |
 | Salt and Sanctuary | *Character*: level, salt, gold, kills, deaths, sanctuary rests, corruption, the playthrough number, your creed, and your standing and devotion with each creed, from `datN.slv`. Items and the skill tree can't be changed. |
 | Samson: A Tyndalston Story | *Samson*: money, debt, unspent skill points, painkillers, health and adrenaline, from `SaveGame.sav`. The debt can't be cleared completely, because paying it off is part of the story. |

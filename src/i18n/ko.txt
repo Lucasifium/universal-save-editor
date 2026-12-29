@@ -79033,27 +79033,6 @@ Languages
 Stage records
 = 스테이지 기록
 
-English
-= 영어
-
-French
-= 프랑스어
-
-Italian
-= 이탈리아어
-
-German
-= 독일어
-
-Spanish
-= 스페인어
-
-Polish
-= 폴란드어
-
-Russian
-= 러시아어
-
 Ring count
 = 링 개수
 
@@ -79098,9 +79077,6 @@ Stephen Stills
 
 Ramona
 = 라모나
-
-Shantae
-= 샨테
 
 Cyloop
 = Cyloop

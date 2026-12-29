@@ -106,6 +106,9 @@
 - New game: Wild Arms 5 (PlayStation 2) (money, items, and the experience of every character).
 - New game: Wind Fantasy 2 aLIVE (money, items, health and magic).
 - Dynasty Warriors 8: Xtreme Legends: saves of another PC release open too.
+- Dynasty Warriors 8: Xtreme Legends: decrypted PS Vita saves open too.
+- Saints Row: The Third: Switch saves open too.
+- Saints Row (2022): decrypted PS4 saves open too.
 - New game: The Legend of Zelda: A Link to the Past & Four Swords for Game Boy Advance (hearts, magic, rupees, bombs, arrows and items).
 - New game: Tales from the Borderlands (Fiona's money and items, and what happened in each episode).
 - New game: The Wolf Among Us (what happened in each episode).

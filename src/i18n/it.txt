@@ -79069,27 +79069,6 @@ Languages
 Stage records
 = Record dei livelli
 
-English
-= Inglese
-
-French
-= Francese
-
-Italian
-= Italiano
-
-German
-= Tedesco
-
-Spanish
-= Spagnolo
-
-Polish
-= Polacco
-
-Russian
-= Russo
-
 Ring count
 = Numero di anelli
 
@@ -79134,9 +79113,6 @@ Stephen Stills
 
 Ramona
 = Ramona
-
-Shantae
-= Shantae
 
 Cyloop
 = Cyloop
