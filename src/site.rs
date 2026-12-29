@@ -2465,7 +2465,8 @@ fn pages_state_the_current_game_count() {
         for (i, _) in html.match_indices('+') {
             let start = b[..i].iter().rposition(|c| !c.is_ascii_digit()).map_or(0, |k| k + 1);
             let n: usize = html[start..i].parse().unwrap_or(0);
-            if n >= 300 {
+            // The console count has reached the size of a game count too.
+            if n >= 300 && n != console {
                 assert_eq!(n, pc, "{path}: states an old game count near {:?}", &html[start.saturating_sub(40)..i + 1]);
             }
         }
