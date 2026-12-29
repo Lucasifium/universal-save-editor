@@ -17,7 +17,8 @@
 //!   in a 32-bit number) and `u8:4:2` (two
 //!   bits from bit 4). A `+1` after the type is added to the stored number. `u16/6` is a count
 //!   kept as so many parts to one and shown in whole ones (six pellets to a shell). `i32/10` is an
-//!   amount kept in tenths. `f32` is a number with a fraction. `u16&2` is written two bytes further on as well. `t14` is a text of 14 bytes, shown only. Limits are `0..99`, `@name` for a list, or
+//!   amount kept in tenths. `c8`, `c16` and `c24` are decimal digits, two in a byte, and `u16r` has
+//!   its bytes the other way around from the rest of the save. `f32` is a number with a fraction. `u16&2` is written two bytes further on as well. `t14` is a text of 14 bytes, shown only. Limits are `0..99`, `@name` for a list, or
 //!   `-` for a value that is only shown.
 
 use std::borrow::Cow;
@@ -222,12 +223,19 @@ pub(super) fn value(b: &mut Builder, slot: Option<&str>, path: &str, at: usize, 
         b.field(&p, at, Kind::TenthsI32);
         return Ok(());
     }
+    if let Some(ty) = ty.strip_suffix('r') {
+        b.big_endian = !b.big_endian;
+        let done = value(b, slot, path, at, ty, limits, lists);
+        b.big_endian = !b.big_endian;
+        return done;
+    }
     let (ty, copy) = ty.split_once('&').map_or((ty, None), |(t, c)| (t, hex(Some(c))));
     let (ty, add) = ty.split_once('+').map_or((ty, 0), |(t, a)| (t, a.parse().unwrap_or(0)));
     let mut it = ty.split(':');
     let kind = match it.next() {
         Some("u8") => Kind::U8,
         Some("u16") => Kind::U16,
+        Some("u24") => Kind::U24,
         Some("u32") => Kind::U32,
         Some("u64") => Kind::U64,
         Some("i16") => Kind::I16,
@@ -236,6 +244,7 @@ pub(super) fn value(b: &mut Builder, slot: Option<&str>, path: &str, at: usize, 
         // Decimal digits, two to a byte.
         Some("c8") => Kind::Bcd8,
         Some("c16") => Kind::Bcd16,
+        Some("c24") => Kind::Bcd24,
         _ => return Err(bad()),
     };
     if limits == "-" {

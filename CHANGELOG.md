@@ -62,11 +62,19 @@
 - New game: Armored Core 2 (PlayStation 2) (credits, arena rank, and sorties and arena victories).
 - New game: Armored Core 2: Another Age (PlayStation 2) (credits and sorties).
 - New game: Armored Core: Master of Arena (PlayStation) (credits).
+- New game: Azure Dreams (PlayStation) (money).
+- New game: Blue Dragon: Awakened Shadow (DS) (gold).
+- New game: Breath of Fire (SNES) (gold and every character's level, HP and AP).
 - New game: Breath of Fire: Dragon Quarter (PlayStation 2) (zenny, party experience, the D-Counter, and the level and stats of every character).
 - New game: Bujingai: The Forsaken City (PlayStation 2) (the level of Lau Wong's swords, health, spells and defense).
 - New game: Cool Boarders 2001 (PlayStation 2) (the speed, jumping, strength and stamina of every rider).
 - New game: Crash Bandicoot 2: Cortex Strikes Back (PlayStation) (the lives of each slot).
 - New game: Dance Dance Revolution SuperNOVA (PlayStation 2) (the shop points).
+- New game: Doraemon: The Revenge of Giga Zombie (NES) (gold and every character's level and HP).
+- New game: Dragon Quest IV: Chapters of the Chosen (DS) (every character's level, HP and MP).
+- New game: Dragon Warrior (NES) (gold, experience, HP, MP, herbs, keys, items and equipment).
+- New game: Dragon Warrior II (NES) (every character's level, HP, MP, stats and items).
+- New game: EarthBound (SNES) (money, the bank and every character's level, HP, PP and stats).
 - New game: Fatal Frame II: Crimson Butterfly (PlayStation 2) (the notebooks, old books, photos and maps found).
 - New game: Guitar Hero (PlayStation 2) (the cash of each difficulty, and the best score and stars of every song).
 - New game: Guitar Hero II (PlayStation 2) (the band's cash and the best score of every song on each difficulty).
@@ -74,11 +82,18 @@
 - New game: Kingdom Hearts Re:coded (DS, emulator saves) (munny and Bug:Removers).
 - New game: Klonoa 2: Lunatea's Veil (PlayStation 2) (the Phantomile stones and dolls of every vision).
 - New game: Kurukuru Kururin (GBA, emulator saves) (the rank, difficulty, extra levels, and the shape and paint of the Helirin).
+- New game: Lagoon (SNES) (gold, level, experience, HP, MP, strength and defense).
 - New game: Lara Croft and the Guardian of Light (levels, weapons, artifacts and relics).
 - New game: Dynasty Warriors 3: Xtreme Legends for the PlayStation 2 (items).
 - New game: Dynasty Warriors 4: Xtreme Legends for the PlayStation 2 (every officer's stats and points, weapon experience, items, gold, bodyguard points).
 - New game: Dynasty Warriors 5: Empires for the PlayStation 2 (items and stats of the officers you created).
 - New game: Dynasty Warriors 5: Xtreme Legends for the PlayStation 2 (every officer's stats and points, items).
+- New game: Lost in Blue (DS) (both survivors' health, stamina, water and food).
+- New game: Resident Evil Survivor (PlayStation) (the weapons and ammunition carried).
+- New game: Secret of Evermore (SNES) (all four currencies, every character's level, experience and HP, items, weapons, alchemy, charms, and a Max crafting materials button for the ingredients).
+- New game: Secret of the Stars (SNES) (gold and every character's level, HP and MP).
+- New game: Soul Blazer (SNES) (gems and HP).
+- New game: Terranigma (SNES) (gems, level, HP, strength, defense and luck).
 - New game: Way of the Samurai 2 for the PlayStation 2 (money, samurai points, weapon stats and items).
 - New game: Rygar: The Legendary Adventure for the PlayStation 2 (life and stats, tablets and scrolls).
 - New game: MediEvil for the PlayStation (gold, health, weapons and shields).

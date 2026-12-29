@@ -1,0 +1,78 @@
+name = "Dragon Warrior II (NES, emulator saves)"
+tab = "Party"
+accent = [60, 110, 170]
+kind = "Dragon Warrior II save"
+markers = ["/Info/Slots in use"]
+subtitle = "A NES save from an emulator or a cartridge."
+
+[[tables]]
+title = "Slot 1: characters"
+path = "/Slot 1/Characters"
+name = []
+cols = [["Level", "/Level"], ["HP", "/HP"], ["Max HP", "/Max HP"], ["MP", "/MP"], ["Max MP", "/Max MP"], ["Strength", "/Strength"], ["Agility", "/Agility"], ["Attack", "/Attack"], ["Defense", "/Defense"]]
+
+[[tables]]
+title = "Slot 1: hero items"
+path = "/Slot 1/Hero items"
+name = []
+cols = [["Item", ""]]
+
+[[tables]]
+title = "Slot 1: prince items"
+path = "/Slot 1/Prince items"
+name = []
+cols = [["Item", ""]]
+
+[[tables]]
+title = "Slot 1: princess items"
+path = "/Slot 1/Princess items"
+name = []
+cols = [["Item", ""]]
+
+[[tables]]
+title = "Slot 2: characters"
+path = "/Slot 2/Characters"
+name = []
+cols = [["Level", "/Level"], ["HP", "/HP"], ["Max HP", "/Max HP"], ["MP", "/MP"], ["Max MP", "/Max MP"], ["Strength", "/Strength"], ["Agility", "/Agility"], ["Attack", "/Attack"], ["Defense", "/Defense"]]
+
+[[tables]]
+title = "Slot 2: hero items"
+path = "/Slot 2/Hero items"
+name = []
+cols = [["Item", ""]]
+
+[[tables]]
+title = "Slot 2: prince items"
+path = "/Slot 2/Prince items"
+name = []
+cols = [["Item", ""]]
+
+[[tables]]
+title = "Slot 2: princess items"
+path = "/Slot 2/Princess items"
+name = []
+cols = [["Item", ""]]
+
+[[tables]]
+title = "Slot 3: characters"
+path = "/Slot 3/Characters"
+name = []
+cols = [["Level", "/Level"], ["HP", "/HP"], ["Max HP", "/Max HP"], ["MP", "/MP"], ["Max MP", "/Max MP"], ["Strength", "/Strength"], ["Agility", "/Agility"], ["Attack", "/Attack"], ["Defense", "/Defense"]]
+
+[[tables]]
+title = "Slot 3: hero items"
+path = "/Slot 3/Hero items"
+name = []
+cols = [["Item", ""]]
+
+[[tables]]
+title = "Slot 3: prince items"
+path = "/Slot 3/Prince items"
+name = []
+cols = [["Item", ""]]
+
+[[tables]]
+title = "Slot 3: princess items"
+path = "/Slot 3/Princess items"
+name = []
+cols = [["Item", ""]]

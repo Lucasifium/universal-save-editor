@@ -81126,3 +81126,123 @@ Anti-magic
 
 Anti-fire
 = Antifeu
+
+Game screen: gold and every character's level, HP and AP
+= Écran de jeu : or et niveau, HP et AP de chaque personnage
+
+Game screen: gold and every character's level and HP
+= Écran de jeu : or et niveau et HP de chaque personnage
+
+Game screen: every character's level, HP and MP
+= Écran de jeu : niveau, HP et MP de chaque personnage
+
+Game screen: gold and every character's level, HP and MP
+= Écran de jeu : or et niveau, HP et MP de chaque personnage
+
+Game screen: gold, experience, HP, MP, herbs, keys, items and equipment
+= Écran de jeu : or, expérience, HP, MP, herbes, clés, objets et équipement
+
+Game screen: every character's level, HP, MP, stats and items
+= Écran de jeu : niveau, HP, MP, attributs et objets de chaque personnage
+
+Game screen: money, the bank and every character's level, HP, PP and stats
+= Écran de jeu : argent, le compte en banque et niveau, HP, PP et attributs de chaque personnage
+
+Game screen: gold, level, experience, HP, MP, strength and defense
+= Écran de jeu : or, niveau, expérience, HP, MP, force et défense
+
+Game screen: both survivors' health, stamina, water and food
+= Écran de jeu : santé, endurance, eau et nourriture des deux survivants
+
+Game screen: all four currencies, every character's level, experience and HP, items, weapons, alchemy, charms, and a Max crafting materials button for the ingredients
+= Écran de jeu : les quatre monnaies, niveau, expérience et HP de chaque personnage, objets, armes, alchimie, charmes et un bouton qui met tous les ingrédients au maximum
+
+Game screen: gems and HP
+= Écran de jeu : gemmes et HP
+
+Game screen: gems, level, HP, strength, defense and luck
+= Écran de jeu : gemmes, niveau, HP, force, défense et chance
+
+Game screen: the weapons and ammunition carried
+= Écran de jeu : les armes et munitions transportées
+
+A Super Nintendo save from an emulator or a cartridge.
+= Une sauvegarde Super Nintendo venant d'un émulateur ou d'une cartouche.
+
+A NES save from an emulator or a cartridge.
+= Une sauvegarde NES venant d'un émulateur ou d'une cartouche.
+
+Slot 1: ingredients
+= Emplacement 1 : ingrédients
+
+Slot 1: alchemy
+= Emplacement 1 : alchimie
+
+Slot 1: charms
+= Emplacement 1 : charmes
+
+Slot 1: hero items
+= Emplacement 1 : objets du héros
+
+Slot 1: prince items
+= Emplacement 1 : objets du prince
+
+Slot 1: princess items
+= Emplacement 1 : objets de la princesse
+
+Slot 2: ingredients
+= Emplacement 2 : ingrédients
+
+Slot 2: alchemy
+= Emplacement 2 : alchimie
+
+Slot 2: charms
+= Emplacement 2 : charmes
+
+Slot 2: hero items
+= Emplacement 2 : objets du héros
+
+Slot 2: prince items
+= Emplacement 2 : objets du prince
+
+Slot 2: princess items
+= Emplacement 2 : objets de la princesse
+
+Slot 3: ingredients
+= Emplacement 3 : ingrédients
+
+Slot 3: alchemy
+= Emplacement 3 : alchimie
+
+Slot 3: charms
+= Emplacement 3 : charmes
+
+Slot 3: hero items
+= Emplacement 3 : objets du héros
+
+Slot 3: prince items
+= Emplacement 3 : objets du prince
+
+Slot 3: princess items
+= Emplacement 3 : objets de la princesse
+
+Slot 4: ingredients
+= Emplacement 4 : ingrédients
+
+Slot 4: alchemy
+= Emplacement 4 : alchimie
+
+Slot 4: charms
+= Emplacement 4 : charmes
+
+Magic keys
+= Clés magiques
+
+Talons
+= Griffes
+
+Jewels
+= Joyaux
+
+Raises every alchemy ingredient to 99, the most the game lets you carry.
+= Porte chaque ingrédient d'alchimie à 99, le maximum que le jeu permet de transporter.
