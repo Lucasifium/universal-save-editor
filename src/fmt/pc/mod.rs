@@ -3,6 +3,7 @@
 
 use super::Format;
 
+mod assassins_creed_2;
 mod auryn_quest;
 mod awe_adventures;
 mod behind_the_frame;
@@ -11,9 +12,8 @@ mod carmageddon_2;
 mod deaths_gambit;
 mod deathwatch;
 mod doom_legacy;
-mod ghost_recon;
-mod assassins_creed_2;
 mod flatout;
+mod ghost_recon;
 mod gris;
 mod hunting_unlimited;
 mod jaws_unleashed;
@@ -36,6 +36,7 @@ mod virtual_city;
 mod virus_the_game;
 mod walking_dead_si;
 mod wild_eight;
+mod wizardry7;
 mod world_racing;
 mod xin_shenqi_3;
 
@@ -49,7 +50,6 @@ pub const READERS: &[Format] = &[
     (deathwatch::looks, deathwatch::parse),
     (doom_legacy::looks, doom_legacy::parse),
     (ghost_recon::looks, ghost_recon::parse),
-mod wizardry7;
     (assassins_creed_2::looks, assassins_creed_2::parse),
     (flatout::looks, flatout::parse),
     (gris::looks, gris::parse),
