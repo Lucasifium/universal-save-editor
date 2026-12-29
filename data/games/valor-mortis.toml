@@ -5,7 +5,6 @@ kind = "Unreal Engine save (MTSaveGame)"
 markers = ["/PlayerData/AttributeData/ExpPoints", "/InventoryData/InventoryItems"]
 subtitle = '''Autosave<number>.sav from %LOCALAPPDATA%\ValorMortis\Saved\SaveGames. Your experience points, and the count of consumables and upgrade materials you carry or keep in the stash. Close the game first.'''
 tiles = [
-    ["Level", "/PlayerData/AttributeData/PlayerCharacterLevel"],
     ["Experience points", "/PlayerData/AttributeData/ExpPoints"],
 ]
 

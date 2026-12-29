@@ -14,8 +14,8 @@ pub const KIND: &str = "Tropico 6 save";
 const MOST_DATA: usize = 512 << 20;
 /// The type of a value, its name in the save, the struct it is in, and the highest number offered.
 const VALUES: [(&str, &str, Option<&str>, i64); 4] = [
-    ("Treasury", "money", Some("T6Money"), 99_999_999),
-    ("Swiss bank account", "SwissMoney", Some("T6SwissMoney"), 99_999_999),
+    ("Treasury", "money", Some("T6Money"), 9_999_999),
+    ("Swiss bank account", "SwissMoney", Some("T6SwissMoney"), 9_999_999),
     ("Raid points", "RaidPoints", None, 999_999),
     ("Research points", "ResearchPoints", None, 999_999),
 ];
