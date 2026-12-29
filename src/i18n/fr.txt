@@ -77486,6 +77486,282 @@ Game screen: Ryo and medals
 Game screen: JC Denton's credits, skill points and bioelectric energy
 = Écran de jeu : crédits, points de compétence et énergie bioélectrique de JC Denton
 
+Boulders cleared
+= Rochers dégagés
+
+Factor Points
+= Points de facteur
+
+Has a bomb
+= A une bombe
+
+Item number
+= Numéro d'objet
+
+Little sisters
+= Petites sœurs
+
+Madness (100 = 1%)
+= Folie (100 = 1 %)
+
+Paragon level
+= Niveau Parangon
+
+Red Balloons
+= Ballons rouges
+
+World 1 east
+= Monde 1 est
+
+World 1 south
+= Monde 1 sud
+
+account.dat from a save copied off the console. Normal, Hardcore and seasonal heroes share their currencies in groups of their own. Close the emulator first.
+= account.dat d'une sauvegarde copiée depuis la console. Les héros normaux, extrêmes et de saison partagent chacun leurs monnaies dans leur propre groupe. Fermez d'abord l'émulateur.
+
+Group 1
+= Groupe 1
+
+Group 2
+= Groupe 2
+
+Group 3
+= Groupe 3
+
+Group 4
+= Groupe 4
+
+Key 1
+= Clé 1
+
+Key 2
+= Clé 2
+
+Key 3
+= Clé 3
+
+0000.bin and the other numbered saves
+= 0000.bin et les autres sauvegardes numérotées
+
+1-10
+= 1-10
+
+1-2
+= 1-2
+
+1-3
+= 1-3
+
+1-4
+= 1-4
+
+1-5
+= 1-5
+
+1-6
+= 1-6
+
+1-7
+= 1-7
+
+1-8
+= 1-8
+
+1-9
+= 1-9
+
+2-1
+= 2-1
+
+2-2
+= 2-2
+
+2-3
+= 2-3
+
+2-4
+= 2-4
+
+2-5
+= 2-5
+
+2-6
+= 2-6
+
+2-7
+= 2-7
+
+2-8
+= 2-8
+
+3-1
+= 3-1
+
+3-2
+= 3-2
+
+3-3
+= 3-3
+
+3-4
+= 3-4
+
+3-5
+= 3-5
+
+3-6
+= 3-6
+
+3-7
+= 3-7
+
+3-8
+= 3-8
+
+4-1
+= 4-1
+
+4-2
+= 4-2
+
+4-3
+= 4-3
+
+4-4
+= 4-4
+
+4-5
+= 4-5
+
+4-6
+= 4-6
+
+4-7
+= 4-7
+
+4-8
+= 4-8
+
+A decrypted PS4 save, or shadPS4\\user\\savedata\\1\\<CUSA id>
+= Une sauvegarde PS4 déchiffrée, ou shadPS4\\user\\savedata\\1\\<ID CUSA>
+
+Charlotta
+= Charlotta
+
+Faria
+= Faria
+
+Game screen: bananas, Banana Coins and red balloons
+= Écran de jeu : bananes, pièces banane et ballons rouges
+
+Game screen: cash and nitro of each player, the experience of every car, the cars you own and the keys found on each track
+= Écran de jeu : argent et nitro de chaque joueur, expérience de chaque voiture, voitures possédées et clés trouvées sur chaque circuit
+
+Game screen: coins, and how many of each thing the backpack and storage hold
+= Écran de jeu : pièces et quantité de chaque objet dans le sac à dos et la réserve
+
+Game screen: each character's level, experience, current HP and SP, the eight stats and mana
+= Écran de jeu : niveau, expérience, PV et PS actuels, les huit statistiques et le mana de chaque personnage
+
+Game screen: essence, the level, experience and stats of all four fighters, materials and food
+= Écran de jeu : essence, niveau, expérience et statistiques des quatre combattantes, matériaux et nourriture
+
+Game screen: gilt, health and wrath potions, and the points in every skill Death has learned, for every slot
+= Écran de jeu : or, potions de santé et de colère, et points de chaque compétence apprise par Mort, pour chaque emplacement
+
+Game screen: gold, Blood Shards, crafting materials and Greater Rift Keystones, apart for normal, Hardcore and seasonal heroes
+= Écran de jeu : or, fragments de sang, matériaux d'artisanat et clés de faille supérieure, séparés pour les héros normaux, extrêmes et de saison
+
+Game screen: gold, madness, every character's experience and Factor Points, the bonds, and the growth, fullness and madness of the little sisters
+= Écran de jeu : or, folie, expérience et points de facteur de chaque personnage, liens, ainsi que croissance, satiété et folie des petites sœurs
+
+Game screen: gold, the bank, casino tokens, mini medals, and the level, experience and stats of all six characters
+= Écran de jeu : or, banque, jetons de casino, mini-médailles, et niveau, expérience et statistiques des six personnages
+
+Game screen: money, stamina, the date, the things in the bag, and the affection and stress of your animals
+= Écran de jeu : argent, endurance, date, contenu du sac, et affection et stress de vos animaux
+
+Game screen: the builder's HP, attack and defence, and how many of each thing the bag and the chest hold
+= Écran de jeu : PV, attaque et défense du bâtisseur, et quantité de chaque objet dans le sac et le coffre
+
+Game screen: the open levels, the level you are on, the boulders cleared and the play time of every slot
+= Écran de jeu : niveaux ouverts, niveau actuel, rochers dégagés et temps de jeu de chaque emplacement
+
+Game screen: yen, party memory, the ABI, CAM and personality of the party's Digimon, and the items you own
+= Écran de jeu : yens, mémoire d'équipe, ABI, CAM et personnalité des Digimon de l'équipe, et objets possédés
+
+Karikaro
+= Karikaro
+
+Laponette
+= Laponette
+
+Minessa
+= Minessa
+
+Slot 1: Skills
+= Emplacement 1 : Compétences
+
+Slot 2: Skills
+= Emplacement 2 : Compétences
+
+Slot 3: Skills
+= Emplacement 3 : Compétences
+
+Slot 4: Skills
+= Emplacement 4 : Compétences
+
+save.001 and up
+= save.001 et suivants
+
+A PlayStation 2 roster, franchise or own team.
+= Un effectif, une franchise ou une équipe créée sur PlayStation 2.
+
+A PlayStation 2 roster or dynasty. The save keeps ratings from 0 to 31.
+= Un effectif ou une dynastie sur PlayStation 2. La sauvegarde garde des notes de 0 à 31.
+
+Throw accuracy
+= Précision de passe
+
+Years pro
+= Années pro
+
+Jersey number
+= Numéro de maillot
+
+Kick return
+= Retour de coup de pied
+
+Kickers and punters
+= Botteurs et punters
+
+The PlayStation 2 save of a career. Hidden skaters are listed too.
+= La sauvegarde PlayStation 2 d'une carrière. Les skateurs cachés y figurent aussi.
+
+Strike
+= Frappe
+
+Game screen: lives, Wumpa fruit, and the crystals, gems and relics of every level
+= Écran de jeu : vies, fruits wumpa, et les cristaux, gemmes et reliques de chaque niveau
+
+Game screen: the career's cash
+= Écran de jeu : l'argent de la carrière
+
+Game screen: every player's ratings, age, years pro, jersey number, height and weight in a roster, franchise or own team
+= Écran de jeu : notes, âge, années pro, numéro de maillot, taille et poids de chaque joueur d'un effectif, d'une franchise ou d'une équipe créée
+
+Game screen: every player's ratings, year, jersey number, height and weight in a roster or dynasty
+= Écran de jeu : notes, année d'études, numéro de maillot, taille et poids de chaque joueur d'un effectif ou d'une dynastie
+
+Game screen: the money of the career, and every skater's stats and points to spend, hidden skaters included
+= Écran de jeu : l'argent de la carrière, et les stats et points à dépenser de chaque skateur, même caché
+
+Game screen: the level, stats, skill points and stat points of all 18 heroes
+= Écran de jeu : le niveau, les stats, les points de compétence et les points de stats des 18 héros
+
+Weight (lb)
+= Poids (lb)
+
 Game screen: items
 = Écran de jeu : objets
 

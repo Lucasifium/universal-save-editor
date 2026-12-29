@@ -77486,6 +77486,282 @@ Game screen: Ryo and medals
 Game screen: JC Denton's credits, skill points and bioelectric energy
 = Oyun ekranı: JC Denton'ın kredileri, yetenek puanları ve biyoelektrik enerjisi
 
+Boulders cleared
+= Kaldırılan kayalar
+
+Factor Points
+= Faktör puanı
+
+Has a bomb
+= Bombası var
+
+Item number
+= Eşya numarası
+
+Little sisters
+= Küçük kız kardeşler
+
+Madness (100 = 1%)
+= Delilik (100 = %1)
+
+Paragon level
+= Paragon seviyesi
+
+Red Balloons
+= Kırmızı balonlar
+
+World 1 east
+= Dünya 1 doğu
+
+World 1 south
+= Dünya 1 güney
+
+account.dat from a save copied off the console. Normal, Hardcore and seasonal heroes share their currencies in groups of their own. Close the emulator first.
+= Konsoldan kopyalanan kayıttaki account.dat. Normal, Hardcore ve sezon kahramanları para birimlerini kendi gruplarında paylaşır. Önce emülatörü kapatın.
+
+Group 1
+= 1. Grup
+
+Group 2
+= 2. Grup
+
+Group 3
+= 3. Grup
+
+Group 4
+= 4. Grup
+
+Key 1
+= 1. Anahtar
+
+Key 2
+= 2. Anahtar
+
+Key 3
+= 3. Anahtar
+
+0000.bin and the other numbered saves
+= 0000.bin ve diğer numaralı kayıtlar
+
+1-10
+= 1-10
+
+1-2
+= 1-2
+
+1-3
+= 1-3
+
+1-4
+= 1-4
+
+1-5
+= 1-5
+
+1-6
+= 1-6
+
+1-7
+= 1-7
+
+1-8
+= 1-8
+
+1-9
+= 1-9
+
+2-1
+= 2-1
+
+2-2
+= 2-2
+
+2-3
+= 2-3
+
+2-4
+= 2-4
+
+2-5
+= 2-5
+
+2-6
+= 2-6
+
+2-7
+= 2-7
+
+2-8
+= 2-8
+
+3-1
+= 3-1
+
+3-2
+= 3-2
+
+3-3
+= 3-3
+
+3-4
+= 3-4
+
+3-5
+= 3-5
+
+3-6
+= 3-6
+
+3-7
+= 3-7
+
+3-8
+= 3-8
+
+4-1
+= 4-1
+
+4-2
+= 4-2
+
+4-3
+= 4-3
+
+4-4
+= 4-4
+
+4-5
+= 4-5
+
+4-6
+= 4-6
+
+4-7
+= 4-7
+
+4-8
+= 4-8
+
+A decrypted PS4 save, or shadPS4\\user\\savedata\\1\\<CUSA id>
+= Şifresi çözülmüş bir PS4 kaydı ya da shadPS4\\user\\savedata\\1\\<CUSA kimliği>
+
+Charlotta
+= Charlotta
+
+Faria
+= Faria
+
+Game screen: bananas, Banana Coins and red balloons
+= Oyun ekranı: muzlar, muz paraları ve kırmızı balonlar
+
+Game screen: cash and nitro of each player, the experience of every car, the cars you own and the keys found on each track
+= Oyun ekranı: her oyuncunun parası ve nitrosu, her arabanın deneyimi, sahip olduğunuz arabalar ve her pistte bulunan anahtarlar
+
+Game screen: coins, and how many of each thing the backpack and storage hold
+= Oyun ekranı: paralar ve sırt çantası ile depodaki her şeyin adedi
+
+Game screen: each character's level, experience, current HP and SP, the eight stats and mana
+= Oyun ekranı: her karakterin seviyesi, deneyimi, mevcut HP ve SP değeri, sekiz özelliği ve manası
+
+Game screen: essence, the level, experience and stats of all four fighters, materials and food
+= Oyun ekranı: öz, dört savaşçının seviyesi, deneyimi ve özellikleri, malzemeler ve yiyecekler
+
+Game screen: gilt, health and wrath potions, and the points in every skill Death has learned, for every slot
+= Oyun ekranı: altın, sağlık ve gazap iksirleri ve Ölüm’ün öğrendiği her yeteneğin puanı, her yuva için
+
+Game screen: gold, Blood Shards, crafting materials and Greater Rift Keystones, apart for normal, Hardcore and seasonal heroes
+= Oyun ekranı: altın, kan parçaları, üretim malzemeleri ve büyük yarık anahtarları; normal, Hardcore ve sezon kahramanları için ayrı ayrı
+
+Game screen: gold, madness, every character's experience and Factor Points, the bonds, and the growth, fullness and madness of the little sisters
+= Oyun ekranı: altın, delilik, her karakterin deneyimi ve faktör puanı, bağlar ve küçük kız kardeşlerin büyümesi, tokluğu ve deliliği
+
+Game screen: gold, the bank, casino tokens, mini medals, and the level, experience and stats of all six characters
+= Oyun ekranı: altın, banka, kumarhane jetonları, mini madalyalar ve altı karakterin seviyesi, deneyimi ve özellikleri
+
+Game screen: money, stamina, the date, the things in the bag, and the affection and stress of your animals
+= Oyun ekranı: para, dayanıklılık, tarih, çantadaki eşyalar ve hayvanlarınızın sevgisi ile stresi
+
+Game screen: the builder's HP, attack and defence, and how many of each thing the bag and the chest hold
+= Oyun ekranı: inşaatçının HP, saldırı ve savunma değeri ile çanta ve sandıktaki her şeyin adedi
+
+Game screen: the open levels, the level you are on, the boulders cleared and the play time of every slot
+= Oyun ekranı: açık bölümler, bulunduğunuz bölüm, kaldırılan kayalar ve her yuvanın oyun süresi
+
+Game screen: yen, party memory, the ABI, CAM and personality of the party's Digimon, and the items you own
+= Oyun ekranı: yen, ekip belleği, ekipteki Digimonların ABI, CAM ve kişiliği ile sahip olduğunuz eşyalar
+
+Karikaro
+= Karikaro
+
+Laponette
+= Laponette
+
+Minessa
+= Minessa
+
+Slot 1: Skills
+= Slot 1: Yetenekler
+
+Slot 2: Skills
+= Slot 2: Yetenekler
+
+Slot 3: Skills
+= Slot 3: Yetenekler
+
+Slot 4: Skills
+= Slot 4: Yetenekler
+
+save.001 and up
+= save.001 ve sonrakiler
+
+A PlayStation 2 roster, franchise or own team.
+= Bir PlayStation 2 kadrosu, franchise'ı ya da kendi takımın.
+
+A PlayStation 2 roster or dynasty. The save keeps ratings from 0 to 31.
+= Bir PlayStation 2 kadrosu ya da hanedanlığı. Kayıt, değerlendirmeleri 0 ile 31 arasında tutar.
+
+Throw accuracy
+= Pas isabeti
+
+Years pro
+= Profesyonel yıl
+
+Jersey number
+= Forma numarası
+
+Kick return
+= Vuruş dönüşü
+
+Kickers and punters
+= Kicker ve punter oyuncuları
+
+The PlayStation 2 save of a career. Hidden skaters are listed too.
+= Bir kariyerin PlayStation 2 kaydı. Gizli kaykaycılar da listelenir.
+
+Strike
+= Vuruş
+
+Game screen: lives, Wumpa fruit, and the crystals, gems and relics of every level
+= Oyun ekranı: canlar, wumpa meyvesi ve her bölümün kristalleri, mücevherleri ve kalıntıları
+
+Game screen: the career's cash
+= Oyun ekranı: kariyerdeki para
+
+Game screen: every player's ratings, age, years pro, jersey number, height and weight in a roster, franchise or own team
+= Oyun ekranı: bir kadrodaki, franchise'daki ya da kendi takımındaki her oyuncunun değerlendirmeleri, yaşı, profesyonel yılı, forma numarası, boyu ve kilosu
+
+Game screen: every player's ratings, year, jersey number, height and weight in a roster or dynasty
+= Oyun ekranı: bir kadrodaki ya da hanedanlıktaki her oyuncunun değerlendirmeleri, sınıfı, forma numarası, boyu ve kilosu
+
+Game screen: the money of the career, and every skater's stats and points to spend, hidden skaters included
+= Oyun ekranı: kariyerdeki para ve gizliler dahil her kaykaycının özellikleri ile harcanacak puanları
+
+Game screen: the level, stats, skill points and stat points of all 18 heroes
+= Oyun ekranı: 18 kahramanın hepsinin seviyesi, özellikleri, beceri puanları ve özellik puanları
+
+Weight (lb)
+= Ağırlık (lb)
+
 Game screen: items
 = Oyun ekranı: eşyalar
 

@@ -1,7 +1,7 @@
-//! Tony Hawk's Underground 1 and 2 (PlayStation 2): two trees of named values, a short one for the
+//! Tony Hawk's Pro Skater 4 and Underground 1 and 2 (PlayStation 2): two trees of named values, a short one for the
 //! list of saves and the save itself. A name is a CRC-32 without the last step, or its number in a
 //! table of common names. The skaters' stats sit there as single bytes, so they are changed in place.
-//! Pro Skater 3 keeps one tree of the same kind behind the save's title, and no checks.
+//! Pro Skater 4 has the money of the career in both trees. Pro Skater 3 keeps one tree of the same kind behind the save's title, and no checks.
 
 use super::bytes::{le32_or_0, put32};
 use super::fields::{unique, Builder, Checksum, Kind};
@@ -13,6 +13,9 @@ use std::collections::HashMap;
 const TREES: usize = 0x14;
 /// The part of a skater that holds the name and the stats.
 const INFO: u32 = 0x3476_CEA8;
+/// The money of a career, in the list of saves too. Zero takes no room, so it can't be changed.
+const CASH: u32 = 0xF946_1A46;
+const WORDS: [u8; 2] = [15, 17];
 /// Deeper than any save goes.
 const DEEPEST: usize = 40;
 
@@ -49,6 +52,7 @@ fn game(d: &[u8]) -> Option<Game> {
     let flip = |number| (number, "Flip speed", 11);
     let start = TREES + le32_or_0(d, 8) as usize;
     match d.get(16..20)? {
+        [0x18, 0, 0, 0] => Some(Game { kind: "Tony Hawk's Pro Skater 4 save", name: 40, air: 52, other: (51, "Points to spend", 81), start, most: 10 }),
         [0x1F, 0, 0, 0] => Some(Game { kind: "Tony Hawk's Underground save", name: 40, air: 52, other: flip(222), start, most: 11 }),
         [0x25, 0, 0, 0] => Some(Game { kind: "Tony Hawk's Underground 2 save", name: 39, air: 51, other: flip(221), start, most: 11 }),
         _ => None,
@@ -129,7 +133,7 @@ impl Reader<'_> {
             }
             let name = self.number(if tag & 0x80 != 0 { 1 } else if tag & 0x40 != 0 { 2 } else { 4 })?;
             let kind = tag as u8 & 0x3F;
-            if name == INFO || kind == 3 || BYTES.contains(&kind) {
+            if name == INFO || name == CASH || kind == 3 || BYTES.contains(&kind) {
                 self.items.push(Item { kind, at: self.at, name, owner });
             }
             self.value(kind, name, depth)?;
@@ -145,7 +149,28 @@ fn sums(d: &[u8]) -> Option<[u32; 2]> {
     Some([!super::crc32(&all), !super::crc32(first)])
 }
 
+fn tree(d: &[u8], at: usize) -> Option<Reader<'_>> {
+    let mut r = Reader { d, at, items: vec![], infos: vec![], structs: 0 };
+    r.structure(0, 0)?;
+    Some(r)
+}
+
+/// Where the money is and how many bytes it has.
+fn cash(r: &Reader) -> Option<(usize, usize)> {
+    r.items.iter().filter(|i| i.name == CASH).find_map(|i| Some((i.at, if WORDS.contains(&i.kind) { 2 } else if i.kind == 1 { 4 } else { return None })))
+}
+
 fn seal(d: &mut Vec<u8>) {
+    let start = TREES + le32_or_0(d, 8) as usize;
+    let places = [tree(d, start), tree(d, TREES)].map(|r| r.and_then(|r| cash(&r)));
+    if let [Some((from, n)), Some((to, m))] = places {
+        if n == m && to < start {
+            d.copy_within(from..from + n, to);
+        }
+    }
+    if let Some([_, first]) = sums(d) {
+        put32(d, 4, first);
+    }
     if let Some([all, _]) = sums(d) {
         put32(d, 0, all);
     }
@@ -159,9 +184,14 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let third = pro_skater(d);
     let checked = third.is_none();
     let game = third.or_else(|| game(d)).ok_or("not one of these games")?;
-    let mut r = Reader { d, at: game.start, items: vec![], infos: vec![], structs: 0 };
-    r.structure(0, 0).ok_or("a value of this save can't be read")?;
+    let r = tree(d, game.start).ok_or("a value of this save can't be read")?;
+    // The Pro Skater games have points to spend, the Underground ones don't.
+    let pros = game.other.1 == "Points to spend";
     let mut b = Builder::new(d);
+    if let (true, Some((at, n))) = (checked, cash(&r)) {
+        let (kind, most) = if n == 2 { (Kind::U16, 65_535) } else { (Kind::I32, 9_999_999) };
+        b.ranged(&["Career", "Cash"], at, kind, 0, most);
+    }
     let mut parts = HashMap::<usize, Vec<&Item>>::new();
     for item in &r.items {
         parts.entry(item.owner).or_default().push(item);
@@ -182,10 +212,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             }
         };
         for (i, stat) in (0..).zip(STATS) {
-            number(if !checked && stat == "Run" { "Hang time" } else { stat }, game.air + i, 1, game.most);
+            number(if pros && stat == "Run" { "Hang time" } else { stat }, game.air + i, 1, game.most);
         }
         let (at, stat, most) = game.other;
-        number(stat, at, u8::from(checked), most);
+        number(stat, at, u8::from(!pros), most);
     }
     if b.is_empty() {
         return Err("no skaters in this save".into());
@@ -237,6 +267,39 @@ mod tests {
             assert_eq!(parse(&new).unwrap().view, doc.view);
             assert_eq!(d.iter().zip(&new).skip(4).filter(|(a, b)| a != b).count(), 1);
         }
+    }
+
+    fn fourth() -> Vec<u8> {
+        let mut d = vec![0; TREES];
+        d[16] = 0x18;
+        d.extend([&[17][..], &CASH.to_le_bytes(), &7950u16.to_le_bytes(), &[0]].concat());
+        let first = (d.len() - TREES) as u32;
+        d.extend([&[STRUCT, 1, 2, 3, 4, 17][..], &CASH.to_le_bytes(), &7950u16.to_le_bytes(), &[0]].concat());
+        d.extend([&[STRUCT, 1, 2, 3, 4, STRUCT][..], &INFO.to_le_bytes(), &[0x83, 40], b"Player\0"].concat());
+        for i in 0..10 {
+            d.extend([0x80 | BYTES[1], 51 + i, i % 9]);
+        }
+        d.extend([0, 0, 0]);
+        d.resize(0x400, b'i');
+        put32(&mut d, 8, first);
+        put32(&mut d, 12, 0x400);
+        seal(&mut d);
+        d
+    }
+
+    #[test]
+    fn pro_skater_4_keeps_the_cash_twice() {
+        let d = fourth();
+        assert!(looks(&d));
+        let mut doc = parse(&d).unwrap();
+        assert_eq!(doc.to_bytes().unwrap(), d);
+        assert_eq!(doc.view.pointer("/Skaters/Player/Points to spend"), Some(&0.into()));
+        assert_eq!(doc.view.pointer("/Skaters/Player/Hang time"), Some(&2.into()));
+        doc.set("/Career/Cash", 60_000.into()).unwrap();
+        let new = doc.to_bytes().unwrap();
+        assert!(looks(&new));
+        assert_eq!(new[TREES + 5..TREES + 7], 60_000u16.to_le_bytes());
+        assert_eq!(parse(&new).unwrap().view, doc.view);
     }
 
     #[test]
@@ -296,6 +359,7 @@ mod tests {
     #[test]
     fn runs_of_edits_hold() {
         crate::edit_fuzz::edits_hold("thps3", &third(), 30);
+        crate::edit_fuzz::edits_hold("thps4", &fourth(), 30);
         crate::edit_fuzz::edits_hold("thug", &sample(false), 30);
         crate::edit_fuzz::edits_hold("thug2", &sample(true), 30);
     }
