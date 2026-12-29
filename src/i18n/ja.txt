@@ -76986,3 +76986,246 @@ Game screen: the money and loan of every company
 
 Game screen: the resources of every player, and the experience, skills and armies of every hero
 = ゲーム画面: 各プレイヤーの資源、各ヒーローの経験値、スキル、軍隊
+
+Dennis
+= デニス
+
+Game screen: health, ammunition, weapon parts, items and documents
+= ゲーム画面：体力、弾薬、武器パーツ、アイテム、文書
+
+Dog tags
+= ドッグタグ
+
+Dennis' memos
+= デニスのメモ
+
+Operation manuals
+= 操作マニュアル
+
+Staff logs
+= 職員の記録
+
+Classified files
+= 機密ファイル
+
+Top secret files
+= 最高機密ファイル
+
+Ranch
+= 牧場
+
+Game screen: gold, fame, items and the monsters raised to each rank
+= ゲーム画面：ゴールド、名声、アイテム、ランクごとの育成数
+
+Monsters raised
+= 育てたモンスター
+
+Game screen: completed chapters and missions and unlocked weapons
+= ゲーム画面：クリアした章とミッション、解放した武器
+
+Game screen: unlocked cars, tracks and cups
+= ゲーム画面：解放した車、コース、カップ
+
+Game screen: unlocked levels, upgrades and snapshots
+= ゲーム画面：解放したレベル、アップグレード、スナップショット
+
+Shrek's Swamp
+= シュレックの沼
+
+Spooky Forest
+= 不気味な森
+
+Far Far Away
+= 遠い遠い国
+
+Ogre Killer
+= オーガキラー
+
+Walking the Path
+= 道を行く
+
+Jack and Jill's Farm
+= ジャックとジルの農場
+
+Fairy Godmother's
+= フェアリー・ゴッドマザーの家
+
+Prison Break
+= 脱獄
+
+The Mines
+= 鉱山
+
+Final Fight
+= 最終決戦
+
+Game screen: characters, caddies, courses, clubs, balls and shop items
+= ゲーム画面：キャラクター、キャディ、コース、クラブ、ボール、ショップの品
+
+Pinch Hit Coupons
+= 代打ちクーポン
+
+0 to 3 (0 is locked)
+= 0～3（0は未解放）
+
+Caddies
+= キャディ
+
+Game screen: abilities and unlocked levels
+= ゲーム画面：アビリティと解放したレベル
+
+Maximo
+= マキシモ
+
+Game screen: lives, koins, spirits, keys, armor, shield and sword
+= ゲーム画面：残機、コイン、魂、鍵、鎧、盾、剣
+
+Red keys
+= 赤い鍵
+
+Death coins
+= デスコイン
+
+Boxers
+= トランクス
+
+Shield energy
+= 盾のエネルギー
+
+Sword power
+= 剣の力
+
+Sword energy
+= 剣のエネルギー
+
+Game screen: lives, health, ammunition and the gallery
+= ゲーム画面：残機、体力、弾薬、ギャラリー
+
+Game screen: unlocked levels, movies and mobile suits
+= ゲーム画面：解放したレベル、ムービー、モビルスーツ
+
+Mobile suits
+= モビルスーツ
+
+Presents
+= プレゼント
+
+Game screen: presents found
+= ゲーム画面：見つけたプレゼント
+
+Game screen: health, gold, weapons, ammunition and shields
+= ゲーム画面：体力、ゴールド、武器、弾薬、盾
+
+Antidote
+= 解毒薬
+
+Quantity (-1 is none)
+= 数量（-1はなし）
+
+Game screen: machines, classes, cleared circuits and options
+= ゲーム画面：マシン、クラス、クリアしたコース、オプション
+
+Extra machines
+= 追加マシン
+
+Jet Vermilion
+= ジェットバーミリオン
+
+Queen class
+= クイーンクラス
+
+Championship
+= チャンピオンシップ
+
+Spare machines
+= 予備マシン
+
+Controller
+= コントローラー
+
+Cleared circuits
+= クリアしたコース
+
+Pawn
+= ポーン
+
+Bishop
+= ビショップ
+
+Queen
+= クイーン
+
+Game screen: gold and three characters
+= ゲーム画面：ゴールドと3人のキャラクター
+
+Ammunition and shields
+= 弾薬と盾
+
+Game screen: high scores and MINIMARIO cards
+= ゲーム画面：ハイスコアとミニマリオカード
+
+MINIMARIO cards
+= ミニマリオカード
+
+Game screen: the monsters' levels and experience and the items they carry
+= ゲーム画面：モンスターのレベル、経験値、持ち物
+
+Game screen: gil, gems and each hero's HP, experience, AP and stats
+= ゲーム画面：ギル、宝石、各キャラクターのHP、経験値、AP、能力値
+
+Multiplayer points
+= マルチプレイのポイント
+
+AP (100 each)
+= AP（1つにつき100）
+
+Max AP (100 each)
+= 最大AP（1つにつき100）
+
+Game screen: gold and who is in the party
+= ゲーム画面：お金と仲間
+
+Game screen: the earnings and bank account of the four custom boxers
+= ゲーム画面：作成した4人のボクサーの獲得賞金と預金
+
+Earnings
+= 獲得賞金
+
+Game screen: Scooby Snacks, bubble gum, soap and monster tokens
+= ゲーム画面：スクービースナック、風船ガム、せっけん、モンスターのトークン
+
+Scooby Snacks
+= スクービースナック
+
+Bubble gum
+= 風船ガム
+
+Bubble gum limit
+= 風船ガムの上限
+
+Soap
+= せっけん
+
+Soap limit
+= せっけんの上限
+
+Monster tokens
+= モンスターのトークン
+
+Game screen: every warrior's Pokémon: species, link experience and IVs
+= ゲーム画面：武将ごとのポケモン：種類、リンク経験値、個体値
+
+Link experience
+= リンク経験値
+
+HP IV
+= HPの個体値
+
+Attack IV
+= こうげきの個体値
+
+Defense IV
+= ぼうぎょの個体値
+
+Speed IV
+= すばやさの個体値

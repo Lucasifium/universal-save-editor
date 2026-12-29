@@ -4,6 +4,27 @@
 
 - Quake II RTX saves open in the Quake II screen.
 - Eye of the Beholder saves open after the party has been put in another order.
+- New screen: Pokémon Conquest for the Nintendo DS (every warrior's Pokémon: species, link experience and IVs).
+- New screen: Mario vs. Donkey Kong 2: March of the Minis for the Nintendo DS (high scores and MINIMARIO cards).
+- New screen: LostMagic for the Nintendo DS (the monsters' levels and experience and the items they carry).
+- New screen: Final Fantasy: The 4 Heroes of Light for the Nintendo DS (gil, gems and each hero's HP, experience, AP and stats).
+- New screen: Vandal Hearts II for the PlayStation (gold and who is in the party).
+- New screen: Mike Tyson Heavyweight Boxing for the PlayStation 2 (the earnings and bank account of the four custom boxers).
+- New screen: Scooby-Doo! Night of 100 Frights for the PlayStation 2 (Scooby Snacks, bubble gum, soap and monster tokens).
+- New screen: Extermination for the PlayStation 2 (health, ammunition, weapon parts, items and documents).
+- New screen: Monster Rancher 4 for the PlayStation 2 (gold, fame, items and the monsters raised to each rank).
+- New screen: Ninja Assault for the PlayStation 2 (completed chapters and missions and unlocked weapons).
+- New screen: Rumble Racing for the PlayStation 2 (unlocked cars, tracks and cups).
+- New screen: Shrek 2 for the PlayStation 2 (unlocked levels, upgrades and snapshots).
+- New screen: Hot Shots Golf 3 for the PlayStation 2 (characters, caddies, courses, clubs, balls and shop items).
+- New screen: Herdy Gerdy for the PlayStation 2 (abilities and unlocked levels).
+- New screen: Maximo: Ghosts to Glory for the PlayStation 2 (lives, koins, spirits, keys, armor, shield and sword).
+- New screen: Futurama for the PlayStation 2 (lives, health, ammunition and the gallery).
+- New screen: Mobile Suit Gundam: Journey to Jaburo for the PlayStation 2 (unlocked levels, movies and mobile suits).
+- New screen: Katamari Damacy for the PlayStation 2 (presents found).
+- New screen: MediEvil II for the PlayStation (health, gold, weapons, ammunition and shields).
+- New screen: F-Zero: Maximum Velocity for the Game Boy Advance (machines, classes, cleared circuits and options).
+- New screen: JoJo's Bizarre Adventure: All Star Battle for the PlayStation 3 (gold and three characters).
 - New screen: Bio Menace (lives, gems and score).
 - New screen: Curse of the Catacombs (health, bolts, nukes, potions and keys).
 - New screen: Kiloblaster (score).

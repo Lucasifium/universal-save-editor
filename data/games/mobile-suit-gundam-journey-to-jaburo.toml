@@ -1,0 +1,22 @@
+name = "Mobile Suit Gundam: Journey to Jaburo"
+tab = "Unlocks"
+accent = [60, 100, 190]
+kind = "Mobile Suit Gundam: Journey to Jaburo save"
+markers = []
+subtitle = '''Close the emulator first.'''
+
+[[sections]]
+title = "Progress"
+rows = [
+    ["Levels unlocked", "/Progress/Levels unlocked"],
+]
+
+[[tables]]
+title = "Mobile suits"
+path = "/Mobile suits"
+cols = [["Unlocked", ""]]
+
+[[tables]]
+title = "Movies"
+path = "/Movies"
+cols = [["Unlocked", ""]]

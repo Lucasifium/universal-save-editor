@@ -1,0 +1,21 @@
+name = "Scooby-Doo! Night of 100 Frights"
+tab = "Supplies"
+accent = [140, 110, 190]
+kind = "Scooby-Doo! Night of 100 Frights save"
+markers = []
+subtitle = '''Close the emulator first.'''
+
+[[sections]]
+title = "Supplies"
+rows = [
+    ["Scooby Snacks", "/Supplies/Scooby Snacks"],
+    ["Bubble gum", "/Supplies/Bubble gum"],
+    ["Bubble gum limit", "/Supplies/Bubble gum limit"],
+    ["Soap", "/Supplies/Soap"],
+    ["Soap limit", "/Supplies/Soap limit"],
+]
+
+[[tables]]
+title = "Monster tokens"
+path = "/Monster tokens"
+cols = [["Found", ""]]

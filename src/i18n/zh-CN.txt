@@ -76981,3 +76981,246 @@ Game screen: the money and loan of every company
 
 Game screen: the resources of every player, and the experience, skills and armies of every hero
 = 游戏界面：每位玩家的资源，以及每位英雄的经验、技能和军队
+
+Dennis
+= 丹尼斯
+
+Game screen: health, ammunition, weapon parts, items and documents
+= 游戏界面：生命值、弹药、武器部件、物品和文件
+
+Dog tags
+= 身份牌
+
+Dennis' memos
+= 丹尼斯的备忘录
+
+Operation manuals
+= 操作手册
+
+Staff logs
+= 员工日志
+
+Classified files
+= 机密文件
+
+Top secret files
+= 绝密文件
+
+Ranch
+= 牧场
+
+Game screen: gold, fame, items and the monsters raised to each rank
+= 游戏界面：金币、名声、物品和各等级培育的怪兽
+
+Monsters raised
+= 培育的怪兽
+
+Game screen: completed chapters and missions and unlocked weapons
+= 游戏界面：已完成的章节和任务以及已解锁的武器
+
+Game screen: unlocked cars, tracks and cups
+= 游戏界面：已解锁的赛车、赛道和杯赛
+
+Game screen: unlocked levels, upgrades and snapshots
+= 游戏界面：已解锁的关卡、升级和快照
+
+Shrek's Swamp
+= 史莱克的沼泽
+
+Spooky Forest
+= 幽灵森林
+
+Far Far Away
+= 遥远国度
+
+Ogre Killer
+= 食人魔杀手
+
+Walking the Path
+= 踏上小路
+
+Jack and Jill's Farm
+= 杰克和吉尔的农场
+
+Fairy Godmother's
+= 仙女教母的住处
+
+Prison Break
+= 越狱
+
+The Mines
+= 矿井
+
+Final Fight
+= 最终决战
+
+Game screen: characters, caddies, courses, clubs, balls and shop items
+= 游戏界面：角色、球童、球场、球杆、球和商店物品
+
+Pinch Hit Coupons
+= 代打券
+
+0 to 3 (0 is locked)
+= 0 到 3（0 为未解锁）
+
+Caddies
+= 球童
+
+Game screen: abilities and unlocked levels
+= 游戏界面：能力和已解锁的关卡
+
+Maximo
+= 马克西莫
+
+Game screen: lives, koins, spirits, keys, armor, shield and sword
+= 游戏界面：生命数、金币、灵魂、钥匙、盔甲、盾牌和剑
+
+Red keys
+= 红钥匙
+
+Death coins
+= 死神币
+
+Boxers
+= 四角短裤
+
+Shield energy
+= 盾牌能量
+
+Sword power
+= 剑之力
+
+Sword energy
+= 剑能量
+
+Game screen: lives, health, ammunition and the gallery
+= 游戏界面：生命数、生命值、弹药和画廊
+
+Game screen: unlocked levels, movies and mobile suits
+= 游戏界面：已解锁的关卡、影片和机动战士
+
+Mobile suits
+= 机动战士
+
+Presents
+= 礼物
+
+Game screen: presents found
+= 游戏界面：已找到的礼物
+
+Game screen: health, gold, weapons, ammunition and shields
+= 游戏界面：生命值、金币、武器、弹药和盾牌
+
+Antidote
+= 解毒剂
+
+Quantity (-1 is none)
+= 数量（-1 为没有）
+
+Game screen: machines, classes, cleared circuits and options
+= 游戏界面：赛车、级别、已完成的赛道和选项
+
+Extra machines
+= 额外赛车
+
+Jet Vermilion
+= Jet Vermilion
+
+Queen class
+= 皇后级
+
+Championship
+= 锦标赛
+
+Spare machines
+= 备用赛车
+
+Controller
+= 控制器
+
+Cleared circuits
+= 已完成的赛道
+
+Pawn
+= 兵级
+
+Bishop
+= 主教级
+
+Queen
+= 皇后级
+
+Game screen: gold and three characters
+= 游戏界面：金币和三名角色
+
+Ammunition and shields
+= 弹药和盾牌
+
+Game screen: high scores and MINIMARIO cards
+= 游戏界面：最高分和 MINIMARIO 卡片
+
+MINIMARIO cards
+= MINIMARIO 卡片
+
+Game screen: the monsters' levels and experience and the items they carry
+= 游戏界面：怪物的等级、经验和携带的道具
+
+Game screen: gil, gems and each hero's HP, experience, AP and stats
+= 游戏界面：金币、宝石以及每位主角的生命值、经验、AP 和属性
+
+Multiplayer points
+= 多人模式点数
+
+AP (100 each)
+= AP（每点 100）
+
+Max AP (100 each)
+= 最大 AP（每点 100）
+
+Game screen: gold and who is in the party
+= 游戏界面：金币和队伍成员
+
+Game screen: the earnings and bank account of the four custom boxers
+= 游戏界面：四名自建拳手的收入和银行存款
+
+Earnings
+= 收入
+
+Game screen: Scooby Snacks, bubble gum, soap and monster tokens
+= 游戏界面：史酷比饼干、泡泡糖、肥皂和怪物代币
+
+Scooby Snacks
+= 史酷比饼干
+
+Bubble gum
+= 泡泡糖
+
+Bubble gum limit
+= 泡泡糖上限
+
+Soap
+= 肥皂
+
+Soap limit
+= 肥皂上限
+
+Monster tokens
+= 怪物代币
+
+Game screen: every warrior's Pokémon: species, link experience and IVs
+= 游戏界面：每位武将的宝可梦：种类、连接经验和个体值
+
+Link experience
+= 连接经验
+
+HP IV
+= HP 个体值
+
+Attack IV
+= 攻击个体值
+
+Defense IV
+= 防御个体值
+
+Speed IV
+= 速度个体值

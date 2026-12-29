@@ -1,0 +1,28 @@
+!kind|Herdy Gerdy save
+!size|2010
+!is|0|5a5a5400
+!sum|u32|i8|c|1fac|8
+@on|0=No|1=Yes
+Abilities>Super jump|340|u32|@on
+Abilities>Feather|344|u32|@on
+Abilities>Swimming|348|u32|@on
+Levels>Gerdy's Hut|358|u32|@on
+Levels>Meadow Village|35c|u32|@on
+Levels>Valley Floor|360|u32|@on
+Levels>Mountain Pass|364|u32|@on
+Levels>Moonlit Peaks|368|u32|@on
+Levels>Gold Mine Gorge|36c|u32|@on
+Levels>Belder's Spring|370|u32|@on
+Levels>Midmear|374|u32|@on
+Levels>Ancient Temple|378|u32|@on
+Levels>Pirate Cove|37c|u32|@on
+Levels>Skrag's Nest|380|u32|@on
+Levels>Elven Wood|384|u32|@on
+Levels>Forest Glade|388|u32|@on
+Levels>The Great Forest|38c|u32|@on
+Levels>The Lost Bear|390|u32|@on
+Levels>Crystal Lake|394|u32|@on
+Levels>Foxtown Bridge|398|u32|@on
+Levels>Tournament Island|3a4|u32|@on
+Levels>Beaver Creek|3a8|u32|@on
+Levels>Foxtown|3ac|u32|@on

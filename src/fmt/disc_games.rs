@@ -509,12 +509,12 @@ fn kombat_used(s: &[u8]) -> bool {
 const SPONGE_MENU: usize = 0x5C;
 const SPONGE_PLAYER: usize = 328;
 
-fn sponge_sum(d: &[u8]) -> u32 {
+pub(super) fn sponge_sum(d: &[u8]) -> u32 {
     crc32_msb(!0, &d[16..])
 }
 
 /// Where the player's block starts.
-fn sponge_player(d: &[u8]) -> Option<usize> {
+pub(super) fn sponge_player(d: &[u8]) -> Option<usize> {
     let mut at = 16;
     while let Some(h) = d.get(at..at + 12) {
         let len = le32(h, 4) as usize;
@@ -530,7 +530,13 @@ fn sponge_player(d: &[u8]) -> Option<usize> {
 }
 
 fn sponge_open(d: &[u8]) -> Option<Open<'_>> {
-    let ok = d.starts_with(b"TADG\x01\0\0\0") && d.get(16..20) == Some(b"RDEL") && le32(d, 8) as usize == d.len() && le32(d, 12) == sponge_sum(d);
+    tadg_open(d, 0x6E)
+}
+
+/// A save of the engine this game shares with Scooby-Doo! Night of 100 Frights, told apart by the
+/// number at 24.
+pub(super) fn tadg_open(d: &[u8], game: u32) -> Option<Open<'_>> {
+    let ok = d.starts_with(b"TADG\x01\0\0\0") && d.get(16..20) == Some(b"RDEL") && le32(d, 8) as usize == d.len() && le32(d, 24) == game && le32(d, 12) == sponge_sum(d);
     let at = sponge_player(d).filter(|_| ok)?;
     plain(d, at as isize, false)
 }

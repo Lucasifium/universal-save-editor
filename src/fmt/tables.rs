@@ -21,10 +21,14 @@
 //! - `!le|1008|u32|99|8|40`: 40 (decimal) numbers, 8 bytes apart, that must be at most 99 (decimal).
 //! - `!sum|u32|u8|10|4b10|c`: the sum of all bytes from 0x10 to 0x4b10, kept as a u32 at 0xc. `!negsum`
 //!   makes the total zero instead, `!xor` combines without adding, and a last `|1234` is added
-//!   (or combined) at the end.
+//!   (or combined) at the end. Bytes can be `i8` as well, for bytes above 0x7f that count as negative.
+//! - `!placesum|u16|u8|0|2540|2540`: the sum of all numbers, each times its place (the first counts 0 times).
+//! - `!crc16|0|ffe|ffe|ffff`: the CRC-16 of ARC archives that starts at 0xffff, as a u16.
 //! - `!ip|0|13fe|13fe`: the checksum of internet packets, a u16 of the u16s before it.
 //! - `!crc32|20|d6b0|c`, `!md5|20|d6b0|10`: the same for these two, `!crc32n` with every bit turned
 //!   over (`!crc32|20|d6b0|c|1234` combined with 0x1234) and `!md5r` with its 16 bytes in reverse. Checksums are written in the order given.
+//! - `!crc32?|…`: with a `?` after its name, a checksum that some saves go without. It is made again only
+//!   where it was right.
 //!
 //! The values follow as in `layouts`: `@list|0=Off|1=On` and `Group>Name|offset|type|limits`, where
 //! a fifth part names further offsets that hold a copy. `%Characters|3b58|188|Ann=0|Bob=4` starts a
@@ -38,7 +42,7 @@ use std::collections::HashMap;
 
 use super::fields::{Builder, Checksum};
 use super::layouts::{hex, value, Lists};
-use super::sums::crc32;
+use super::sums::{crc16_arc, crc32};
 use crate::tree::TreeDoc;
 
 const TEXTS: &[&str] = &[
@@ -48,21 +52,36 @@ const TEXTS: &[&str] = &[
     include_str!("tables/def_jam_vendetta.txt"),
     include_str!("tables/dragon_quest_5.txt"),
     include_str!("tables/duelists_of_the_roses.txt"),
+    include_str!("tables/extermination.txt"),
     include_str!("tables/final_fantasy_1_and_2.txt"),
     include_str!("tables/final_fantasy_4_advance.txt"),
+    include_str!("tables/four_heroes_of_light.txt"),
     include_str!("tables/front_mission_4.txt"),
+    include_str!("tables/futurama_extras.txt"),
     include_str!("tables/gitaroo_man.txt"),
     include_str!("tables/harvest_moon_fomt.txt"),
+    include_str!("tables/herdy_gerdy.txt"),
+    include_str!("tables/hot_shots_golf_3.txt"),
+    include_str!("tables/jojo_all_star_battle.txt"),
+    include_str!("tables/journey_to_jaburo.txt"),
+    include_str!("tables/katamari_damacy.txt"),
+    include_str!("tables/maximo.txt"),
     include_str!("tables/medal_of_honor_frontline.txt"),
+    include_str!("tables/medievil_2.txt"),
     include_str!("tables/mega_man_battle_network.txt"),
     include_str!("tables/mega_man_x_command_mission_gc.txt"),
     include_str!("tables/mega_man_x_command_mission_ps2.txt"),
     include_str!("tables/mega_man_zx.txt"),
+    include_str!("tables/mike_tyson_boxing.txt"),
+    include_str!("tables/monster_rancher_4.txt"),
     include_str!("tables/onimusha_2.txt"),
+    include_str!("tables/rumble_racing.txt"),
+    include_str!("tables/shrek_2.txt"),
     include_str!("tables/suikoden_3.txt"),
     include_str!("tables/suikoden_5.txt"),
     include_str!("tables/suikoden_tactics.txt"),
     include_str!("tables/tales_of_the_abyss.txt"),
+    include_str!("tables/vandal_hearts_2.txt"),
 ];
 
 struct Table {
@@ -90,7 +109,11 @@ enum Check {
 
 enum How {
     Add { unit: usize, negative: bool, plus: u32 },
+    /// Bytes from 0x80 up are negative numbers.
+    AddSigned { plus: u32 },
+    Places { unit: usize },
     Xor { unit: usize, plus: u32 },
+    Crc16 { start: u16 },
     /// The u16s added up with every carry added back in, and each bit turned over.
     Ip,
     Crc32 { with: u32 },
@@ -99,6 +122,8 @@ enum How {
 
 struct Sum {
     how: How,
+    /// Some saves have no such checksum.
+    optional: bool,
     from: usize,
     to: usize,
     at: usize,
@@ -130,6 +155,12 @@ impl Sum {
                 let sum = (self.from..self.to).step_by(unit).filter(|i| !own.contains(i)).filter_map(|i| number(d, i, unit, big)).fold(plus, |a, x| a.wrapping_add(x as u32));
                 if negative { sum.wrapping_neg() } else { sum }
             }
+            How::AddSigned { plus } => {
+                let own = self.at..self.at + self.size;
+                (self.from..self.to).filter(|i| !own.contains(i)).fold(plus, |a, i| a.wrapping_add(d[i] as i8 as u32))
+            }
+            How::Places { unit } => part.chunks_exact(unit).enumerate().filter_map(|(i, b)| Some((i as u32).wrapping_mul(number(b, 0, unit, big)? as u32))).fold(0, u32::wrapping_add),
+            How::Crc16 { start } => crc16_arc(start, part).into(),
             How::Ip => {
                 let sum = (self.from..self.to).step_by(2).filter_map(|i| number(d, i, 2, big)).sum::<u64>();
                 // Adding the carries back is the rest of a division by 65,535, with 0 only for no bytes set.
@@ -171,7 +202,8 @@ impl Table {
             let h = |i: usize| hex(f.get(i).copied());
             let n = |i: usize| f.get(i).and_then(|x| x.parse::<usize>().ok());
             let size = |i: usize| f.get(i).and_then(|t| width(t));
-            match f[0] {
+            let (name, optional) = f[0].strip_suffix('?').map_or((f[0], false), |n| (n, true));
+            match name {
                 "kind" => t.kind = f.get(1)?,
                 "size" => t.sizes.push(h(1)?),
                 "big" => t.big = true,
@@ -189,14 +221,20 @@ impl Table {
                     t.checks.push(Check::Is(h(1)?, bytes));
                 }
                 "le" => t.checks.push(Check::Le { at: h(1)?, size: size(2)?, max: n(3)? as u64, stride: h(4).unwrap_or(1), count: n(5).unwrap_or(1) }),
+                "sum" if f.get(2) == Some(&"i8") => {
+                    let how = How::AddSigned { plus: h(6).unwrap_or(0) as u32 };
+                    t.sums.push(Sum { optional, how, size: size(1)?, from: h(3)?, to: h(4)?, at: h(5)? });
+                }
+                "placesum" => t.sums.push(Sum { optional, how: How::Places { unit: size(2)? }, size: size(1)?, from: h(3)?, to: h(4)?, at: h(5)? }),
+                "crc16" => t.sums.push(Sum { optional, how: How::Crc16 { start: h(4).unwrap_or(0) as u16 }, size: 2, from: h(1)?, to: h(2)?, at: h(3)? }),
                 "sum" | "negsum" | "xor" => {
                     let (unit, plus) = (size(2)?, h(6).unwrap_or(0) as u32);
-                    let how = if f[0] == "xor" { How::Xor { unit, plus } } else { How::Add { unit, plus, negative: f[0] == "negsum" } };
-                    t.sums.push(Sum { how, size: size(1)?, from: h(3)?, to: h(4)?, at: h(5)? });
+                    let how = if name == "xor" { How::Xor { unit, plus } } else { How::Add { unit, plus, negative: name == "negsum" } };
+                    t.sums.push(Sum { optional, how, size: size(1)?, from: h(3)?, to: h(4)?, at: h(5)? });
                 }
-                "ip" => t.sums.push(Sum { how: How::Ip, size: 2, from: h(1)?, to: h(2)?, at: h(3)? }),
-                "crc32" | "crc32n" => t.sums.push(Sum { how: How::Crc32 { with: if f[0] == "crc32n" { u32::MAX } else { h(4).unwrap_or(0) as u32 } }, size: 4, from: h(1)?, to: h(2)?, at: h(3)? }),
-                "md5" | "md5r" => t.sums.push(Sum { how: How::Md5 { reversed: f[0] == "md5r" }, size: 16, from: h(1)?, to: h(2)?, at: h(3)? }),
+                "ip" => t.sums.push(Sum { optional, how: How::Ip, size: 2, from: h(1)?, to: h(2)?, at: h(3)? }),
+                "crc32" | "crc32n" => t.sums.push(Sum { optional, how: How::Crc32 { with: if name == "crc32n" { u32::MAX } else { h(4).unwrap_or(0) as u32 } }, size: 4, from: h(1)?, to: h(2)?, at: h(3)? }),
+                "md5" | "md5r" => t.sums.push(Sum { optional, how: How::Md5 { reversed: name == "md5r" }, size: 16, from: h(1)?, to: h(2)?, at: h(3)? }),
                 _ => return None,
             }
         }
@@ -212,7 +250,7 @@ impl Table {
     }
 
     fn whole(&self, s: &[u8]) -> bool {
-        self.known(s) && self.sums.iter().all(|x| x.bytes(s, self.big).is_some_and(|b| s.get(x.at..x.at + b.len()) == Some(&b[..])))
+        self.known(s) && self.sums.iter().all(|x| x.optional || x.bytes(s, self.big).is_some_and(|b| s.get(x.at..x.at + b.len()) == Some(&b[..])))
     }
 
     /// Where the slots in use start, with their number.
@@ -368,6 +406,9 @@ fn fix(d: &mut Vec<u8>, before: &[u8]) {
         for (_, at) in starts {
             let s = &mut d[at..at + len];
             for x in &t.sums {
+                if x.optional && before.get(at..at + len).is_some_and(|s| x.bytes(s, t.big).as_deref() != s.get(x.at..x.at + x.size)) {
+                    continue;
+                }
                 if let Some(b) = x.bytes(s, t.big) {
                     s[x.at..x.at + b.len()].copy_from_slice(&b);
                 }
