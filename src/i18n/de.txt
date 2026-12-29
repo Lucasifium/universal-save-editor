@@ -82769,3 +82769,33 @@ kind
 
 rounds
 = Schuss
+
+Game screen: the puzzles you have solved in each game
+= Spielansicht: die gelösten Rätsel in jedem Spiel
+
+The SaveData file in the game's save folder. The puzzles you have solved in each game. Close the game first.
+= Die Datei SaveData im Speicherordner des Spiels. Die gelösten Rätsel in jedem Spiel. Schließe zuerst das Spiel.
+
+Level progression
+= Levelfortschritt
+
+Candy Lasso
+= Zuckerlasso
+
+Snowboard
+= Snowboard
+
+Heart 1
+= Herz 1
+
+Heart 2
+= Herz 2
+
+Snow Balls
+= Schneebälle
+
+Sled
+= Schlitten
+
+Mirror
+= Spiegel

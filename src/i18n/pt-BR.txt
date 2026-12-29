@@ -82768,3 +82768,33 @@ kind
 
 rounds
 = balas
+
+Game screen: the puzzles you have solved in each game
+= Tela do jogo: os quebra-cabeças que você resolveu em cada jogo
+
+The SaveData file in the game's save folder. The puzzles you have solved in each game. Close the game first.
+= O arquivo SaveData na pasta de saves do jogo. Os quebra-cabeças que você resolveu em cada jogo. Feche o jogo primeiro.
+
+Level progression
+= Progresso de fases
+
+Candy Lasso
+= Laço de doce
+
+Snowboard
+= Snowboard
+
+Heart 1
+= Coração 1
+
+Heart 2
+= Coração 2
+
+Snow Balls
+= Bolas de neve
+
+Sled
+= Trenó
+
+Mirror
+= Espelho

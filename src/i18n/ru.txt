@@ -82765,3 +82765,33 @@ kind
 
 rounds
 = патроны
+
+Game screen: the puzzles you have solved in each game
+= Экран игры: головоломки, решённые в каждой игре
+
+The SaveData file in the game's save folder. The puzzles you have solved in each game. Close the game first.
+= Файл SaveData из папки сохранений игры. Головоломки, решённые в каждой игре. Сначала закройте игру.
+
+Level progression
+= Прогресс уровней
+
+Candy Lasso
+= Карамельное лассо
+
+Snowboard
+= Сноуборд
+
+Heart 1
+= Сердце 1
+
+Heart 2
+= Сердце 2
+
+Snow Balls
+= Снежки
+
+Sled
+= Санки
+
+Mirror
+= Зеркало
