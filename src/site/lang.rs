@@ -202,7 +202,7 @@ fn chrome(l: &SiteLang, depth: usize) -> Chrome {
             t("Source code on GitHub"),
             t("Code signing policy"),
         ),
-        og_alt: tlf(l, "Universal Save Editor: free, offline save editor for {0}+ games", &[&many().to_string(), &GAMES.len().to_string()]),
+        og_alt: tlf(l, "Universal Save Editor: free, offline save editor for {0}+ PC games and {1}+ console games", &[&pc().to_string(), &console().to_string()]),
         dl_windows: t("Download for Windows"),
         dl_version: t("Version {0}:"),
         dl_for: for_label,
@@ -217,8 +217,12 @@ fn platforms(l: &SiteLang) -> String {
     format!("Windows · Linux · macOS · Android · {}", tl(l, "Browser"))
 }
 
-fn many() -> usize {
-    GAMES.len() / 10 * 10
+fn pc() -> usize {
+    crate::games::shown_counts().0
+}
+
+fn console() -> usize {
+    crate::games::shown_counts().1
 }
 
 /// What goes between two sentences: nothing in Japanese and Chinese, a space elsewhere.
@@ -256,7 +260,7 @@ fn game_cards(l: &SiteLang, skip: &[String], games: &[&GameInfo], from_game_page
 
 /// The home page in a language.
 fn home_body(l: &SiteLang, skip: &[String]) -> String {
-    let (many, n) = (many().to_string(), GAMES.len().to_string());
+    let (pc, console) = (pc().to_string(), console().to_string());
     let full = GAMES.iter().filter(|g| has_screen(g)).count().to_string();
     let t = |s: &str| tl(l, s);
     let tf = |s: &str, a: &[&str]| tlf(l, s, a);
@@ -303,7 +307,7 @@ fn home_body(l: &SiteLang, skip: &[String]) -> String {
 <p><a href="../#games">{all_games}</a></p>
 <p>{unlisted}</p>
 "#,
-        h1 = tf("Free offline save editor for {0}+ games", &[&many, &n]),
+        h1 = tf("Free offline save editor for {0}+ PC games and {1}+ console games", &[&pc, &console]),
         lead = format!("{}{}{}", t(HOME_LEAD), gap(l), t(FREE_LINE)),
         free = t("Free"),
         offline = t("Offline"),
@@ -318,7 +322,7 @@ fn home_body(l: &SiteLang, skip: &[String]) -> String {
         online_h = t("Save editor online"),
         online = tf(BROWSER_TEXT, &[app]),
         what_h = t("What is a save editor?"),
-        what_p = tf("A save editor opens the file a game writes when you save and lets you change what is stored in it: money, experience, items, stats, unlocks. Games keep their saves in many formats, often compressed, encrypted or guarded by a checksum, so each one needs its own handling. Universal Save Editor does that for {0}+ games in one program and writes the file back the way the game expects it.", &[&many, &n]),
+        what_p = tf("A save editor opens the file a game writes when you save and lets you change what is stored in it: money, experience, items, stats, unlocks. Games keep their saves in many formats, often compressed, encrypted or guarded by a checksum, so each one needs its own handling. Universal Save Editor does that for {0}+ PC games and {1}+ console games in one program and writes the file back the way the game expects it.", &[&pc, &console]),
         how_h = t("How to edit a save file"),
         how1 = tf("<a href=\"{0}\">Download the editor</a>, or open <a href=\"{1}\">the browser version</a>.", &[DOWNLOAD, app]),
         how2 = t("In the downloaded app, choose <em>Find my game's saves</em> and pick your game. In the browser, open the save file yourself."),
@@ -333,7 +337,7 @@ fn home_body(l: &SiteLang, skip: &[String]) -> String {
         games_h = t("Popular games"),
         games_p = tf("{0} games open on a screen made for them; the rest can be edited value by value. These are some of the most popular. The game pages are in English, apart from the ones that are translated.", &[&full]),
         cards = game_cards(l, skip, &top, false),
-        all_games = tf("See all {0} supported games (English)", &[&crate::games::count_label()]),
+        all_games = tf("See all {0}+ PC games and {1}+ console games (English)", &[&pc, &console]),
         unlisted = tf("No game on the list? The editor can still open saves of games that aren't listed: try it, or <a href=\"{0}\">ask for the game</a>.", &[&format!("{REPO}/issues")]),
     )
 }
@@ -346,7 +350,7 @@ fn game_body(l: &SiteLang, skip: &[String], g: &GameInfo, rows: &[(String, Strin
     let n = esc(&name);
     let what = description(g, rows);
     let s = slug(&name);
-    let total = crate::games::count_label();
+    let (pc, console) = (pc().to_string(), console().to_string());
     let (folder, files) = (esc(g.folder), esc(g.files));
     let qa: Vec<(String, String)> = game_questions(g).iter().map(|(q, a)| (tf(q, &[&n]), tf(a, &[&n]))).collect();
     let faq = if qa.is_empty() { String::new() } else { format!("<h2>{}</h2>\n{}", tf("Questions about {0} saves", &[&n]), qa_html(&qa)) };
@@ -417,7 +421,7 @@ fn game_body(l: &SiteLang, skip: &[String], g: &GameInfo, rows: &[(String, Strin
         more_h = t("More save editors"),
         more = game_cards(l, skip, &more, true),
         english_page = t("This page in English"),
-        all_games = tf("See all {0} supported games (English)", &[&total]),
+        all_games = tf("See all {0}+ PC games and {1}+ console games (English)", &[&pc, &console]),
     )
 }
 
@@ -439,7 +443,7 @@ fn faq_page(l: &SiteLang) -> (String, String) {
         browser = t("Use it in your browser"),
         qa = qa_html(&qa),
         home = t("Universal Save Editor"),
-        all_games = tlf(l, "See all {0} supported games (English)", &[&crate::games::count_label()]),
+        all_games = tlf(l, "See all {0}+ PC games and {1}+ console games (English)", &[&pc().to_string(), &console().to_string()]),
     );
     let desc = t(FAQ_DESC);
     let mut sch: serde_json::Value = serde_json::from_str(&website_schema(&schema("Universal Save Editor (FAQ)", &desc, &url), Some(("FAQ", &url)))).unwrap();
@@ -454,8 +458,8 @@ pub(super) fn pages(skip: &[String], rows: &[(String, String)]) -> Vec<(String, 
     for l in LANGS {
         if !skip.contains(&queue_name(l, None)) {
             let path = format!("{}/", l.dir);
-            let desc = tlf(l, "Free offline save editor for PC and console games: change money, items and stats in the saves of {0}+ games. Nothing is uploaded, and every save is backed up first.", &[&many().to_string(), &GAMES.len().to_string()]);
-            let title = tlf(l, "Free offline save editor for {0}+ games | Universal Save Editor", &[&many().to_string(), &GAMES.len().to_string()]);
+            let desc = tlf(l, "Free offline save editor: change money, items and stats in the saves of {0}+ PC games and {1}+ console games. Nothing is uploaded, and every save is backed up first.", &[&pc().to_string(), &console().to_string()]);
+            let title = tlf(l, "Free offline save editor for {0}+ PC games and {1}+ console games | Universal Save Editor", &[&pc().to_string(), &console().to_string()]);
             let body = home_body(l, skip);
             let alts = alternates(skip, None);
             let sch = website_schema(&schema("Universal Save Editor", &desc, &format!("{SITE}/{path}")), None);

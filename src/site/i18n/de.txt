@@ -1,10 +1,10 @@
 # Texts of the translated website pages (src/site/lang.rs). English line, "= " translation, blank line.
 
-Free offline save editor for PC and console games: change money, items and stats in the saves of {0}+ games. Nothing is uploaded, and every save is backed up first.
-= Kostenloser Offline-Spielstand-Editor für PC- und Konsolenspiele: Geld, Gegenstände und Werte in den Spielständen von {0}+ Spielen ändern. Nichts wird hochgeladen, und jeder Spielstand wird zuerst gesichert.
+Free offline save editor: change money, items and stats in the saves of {0}+ PC games and {1}+ console games. Nothing is uploaded, and every save is backed up first.
+= Kostenloser Offline-Spielstand-Editor: Geld, Gegenstände und Werte in den Spielständen von {0}+ PC-Spielen und {1}+ Konsolenspielen ändern. Nichts wird hochgeladen, und jeder Spielstand wird zuerst gesichert.
 
-Free offline save editor for {0}+ games | Universal Save Editor
-= Kostenloser Offline-Spielstand-Editor für {0}+ Spiele | Universal Save Editor
+Free offline save editor for {0}+ PC games and {1}+ console games | Universal Save Editor
+= Kostenloser Offline-Spielstand-Editor für {0}+ PC-Spiele und {1}+ Konsolenspiele | Universal Save Editor
 
 The {0} screen in Universal Save Editor, with a save open
 = Die Oberfläche von {0} in Universal Save Editor mit einem geöffneten Spielstand
@@ -24,8 +24,8 @@ Can I use edited saves online?
 Does it cost anything?
 = Kostet es etwas?
 
-Free offline save editor for {0}+ games
-= Kostenloser Offline-Spielstand-Editor für {0}+ Spiele
+Free offline save editor for {0}+ PC games and {1}+ console games
+= Kostenloser Offline-Spielstand-Editor für {0}+ PC-Spiele und {1}+ Konsolenspiele
 
 Offline
 = Offline
@@ -54,8 +54,8 @@ How the save manager works
 What is a save editor?
 = Was ist ein Spielstand-Editor?
 
-A save editor opens the file a game writes when you save and lets you change what is stored in it: money, experience, items, stats, unlocks. Games keep their saves in many formats, often compressed, encrypted or guarded by a checksum, so each one needs its own handling. Universal Save Editor does that for {0}+ games in one program and writes the file back the way the game expects it.
-= Ein Spielstand-Editor öffnet die Datei, die ein Spiel beim Speichern schreibt, und lässt dich ändern, was darin steht: Geld, Erfahrung, Gegenstände, Werte, Freischaltungen. Spiele speichern in vielen Formaten, oft komprimiert, verschlüsselt oder durch eine Prüfsumme geschützt, daher braucht jedes seine eigene Behandlung. Universal Save Editor übernimmt das für {0}+ Spiele in einem Programm und schreibt die Datei so zurück, wie das Spiel sie erwartet.
+A save editor opens the file a game writes when you save and lets you change what is stored in it: money, experience, items, stats, unlocks. Games keep their saves in many formats, often compressed, encrypted or guarded by a checksum, so each one needs its own handling. Universal Save Editor does that for {0}+ PC games and {1}+ console games in one program and writes the file back the way the game expects it.
+= Ein Spielstand-Editor öffnet die Datei, die ein Spiel beim Speichern schreibt, und lässt dich ändern, was darin steht: Geld, Erfahrung, Gegenstände, Werte, Freischaltungen. Spiele speichern in vielen Formaten, oft komprimiert, verschlüsselt oder durch eine Prüfsumme geschützt, daher braucht jedes seine eigene Behandlung. Universal Save Editor übernimmt das für {0}+ PC-Spiele und {1}+ Konsolenspiele in einem Programm und schreibt die Datei so zurück, wie das Spiel sie erwartet.
 
 How to edit a save file
 = So bearbeitest du einen Spielstand
@@ -81,8 +81,8 @@ Popular games
 Game screen
 = Spieloberfläche
 
-See all {0} supported games (English)
-= Alle {0} unterstützten Spiele ansehen (Englisch)
+See all {0}+ PC games and {1}+ console games (English)
+= Alle {0}+ PC-Spiele und {1}+ Konsolenspiele ansehen (Englisch)
 
 No game on the list? The editor can still open saves of games that aren't listed: try it, or <a href="{0}">ask for the game</a>.
 = Dein Spiel fehlt in der Liste? Der Editor kann auch Spielstände nicht aufgeführter Spiele öffnen: probiere es aus, oder <a href="{0}">wünsche dir das Spiel</a>.
@@ -135,8 +135,8 @@ Source code on GitHub
 Code signing policy
 = Richtlinie zur Code-Signierung
 
-Universal Save Editor: free, offline save editor for {0}+ games
-= Universal Save Editor: kostenloser Offline-Spielstand-Editor für {0}+ Spiele
+Universal Save Editor: free, offline save editor for {0}+ PC games and {1}+ console games
+= Universal Save Editor: kostenloser Offline-Spielstand-Editor für {0}+ PC-Spiele und {1}+ Konsolenspiele
 
 Download for Windows
 = Für Windows herunterladen

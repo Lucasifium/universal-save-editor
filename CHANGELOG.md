@@ -60,7 +60,7 @@
 - Remnant 2 has its own screens: traits, materials, consumables and gear levels of every character, and what your campaign and adventure rolled.
 - Jurassic World Evolution 2: the money of every park and the genomes can be edited.
 - Like a Dragon: Infinite Wealth and Pirate Yakuza in Hawaii have their own screen: money, party levels and bonds, Sujimon, the ship and the minigame records.
-- Ready or Not: a screen for the officers of commander mode.
+- Ready or Not: a screen for the officers of commander mode. A file with the game's checksum in it can only be viewed.
 - Barotrauma: a screen for the players of a multiplayer campaign and what they carry.
 - Don't Starve Together: the world file opens with its season and every chest.
 - Medieval Dynasty (co-op versions): season, year and technology points.
@@ -69,6 +69,8 @@
 - Mount & Blade: With Fire & Sword: saves with companions in the party open.
 - Pokémon Diamond, Pearl, Platinum, HeartGold and SoulSilver: a save file that was written only once opens.
 - Hyperdimension Neptunia Re;Birth2: credits go up to 99,999,999.
+- New games: Thimbleweed Park (every saved value by name), Heavenly Bodies (missions, challenges, collectables and statistics) and Bad Piggies (stars, scores, parts and sandboxes).
+- Dynasty Warriors 7: saves of the 2012 Japanese PC release open with the same screen.
 - Abiotic Factor: saves open again, including ones whose world data carries its own version and size.
 - Aliens: Fireteam Elite: saves from the latest version open.
 - Dark Souls: Prepare to Die Edition: more saves open, including maxed characters and names with a trailing tab.

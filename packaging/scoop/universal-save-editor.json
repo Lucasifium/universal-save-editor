@@ -1,6 +1,6 @@
 {
     "version": "1.1.1",
-    "description": "Free, offline save editor and save manager for PC games, with backups and restore.",
+    "description": "Free, offline save editor and save manager for PC and console games, with backups and restore.",
     "homepage": "https://universalsaveeditor.com/",
     "license": "GPL-3.0-or-later",
     "architecture": {
