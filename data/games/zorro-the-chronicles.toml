@@ -1,0 +1,15 @@
+name = "Zorro The Chronicles"
+tab = "Zorro"
+accent = [120, 30, 40]
+kind = "Zorro The Chronicles points"
+markers = ["/Save slot/Zorro Points"]
+subtitle = '''Slot<number>ZpSave.dat from %USERPROFILE%\AppData\LocalLow\BKOM Studios\Zorro The Chronicles. Zorro Points. Close the game first.'''
+tiles = [
+    ["Zorro Points", "/Save slot/Zorro Points"],
+]
+
+[[sections]]
+title = "Save slot"
+rows = [
+    ["Zorro Points", "/Save slot/Zorro Points"],
+]
