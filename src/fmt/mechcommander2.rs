@@ -13,7 +13,7 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 /// The section that starts at `from`, up to the next one.
-fn section(d: &[u8], from: usize) -> Range<usize> {
+pub(super) fn section(d: &[u8], from: usize) -> Range<usize> {
     let end = memmem::find(&d[from + 1..], b"\n[").map_or(d.len(), |i| from + 1 + i + 1);
     from..end
 }

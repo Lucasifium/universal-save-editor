@@ -323,7 +323,7 @@ pub const SMT3: Spec = Spec {
     accent: (60, 120, 200),
     kind: Some(crate::fmt::smt3::KIND),
     markers: &["/General/Macca"],
-    subtitle: tx("A PlayStation 2 save: the game's save file of the save folder (.psu, .psv or a memory card), USA or Europe release. Macca and the playthrough cycle, the protagonist's and each demon's level, experience, HP, MP, stats and skills, the stock of every item and gem, and the special items."),
+    subtitle: tx("A PlayStation 2 save: the game's save file of the save folder (.psu, .psv or a memory card), USA, Europe or Japanese Maniax release. Macca and the playthrough cycle, the protagonist's and each demon's level, experience, HP, MP, stats and skills, the stock of every item and gem, and the special items."),
     tiles: &[("Macca", "/General/Macca")],
     sections: &[
         Section { title: "General", rows: &[

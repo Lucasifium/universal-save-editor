@@ -1,0 +1,76 @@
+name = "Sid Meier's Civilization (1991)"
+tab = "Civilization"
+accent = [180, 140, 60]
+kind = "Civilization save"
+markers = []
+subtitle = "Close the game first."
+
+[[sections]]
+title = "Game"
+rows = [
+    ["Leader", "/Game/Leader"],
+    ["Civilization", "/Game/Civilization"],
+    ["Turn", "/Game/Turn"],
+    ["Year", "/Game/Year"],
+    ["Difficulty", "/Game/Difficulty"],
+    ["Gold", "/Game/Gold"],
+    ["Research so far", "/Game/Research so far"],
+    ["Government", "/Game/Government"],
+    ["Taxes", "/Game/Taxes"],
+    ["Science", "/Game/Science"],
+]
+
+[[tables]]
+title = "Advances"
+path = "/Advances"
+name = []
+cols = [
+    ["Known", "/Known"],
+]
+
+[[tables]]
+title = "Rivals"
+path = "/Rivals"
+name = []
+cols = [
+    ["Gold", "/Gold"],
+    ["Government", "/Government"],
+]
+
+[[tables]]
+title = "Cities"
+path = "/Cities"
+name = []
+cols = [
+    ["Size", "/Size"],
+    ["Food", "/Food"],
+    ["Shields", "/Shields"],
+]
+
+[[tables]]
+title = "Buildings"
+path = "/Buildings"
+name = []
+cols = [
+    ["Palace", "/Palace"],
+    ["Barracks", "/Barracks"],
+    ["Granary", "/Granary"],
+    ["Temple", "/Temple"],
+    ["Marketplace", "/Marketplace"],
+    ["Library", "/Library"],
+    ["Courthouse", "/Courthouse"],
+    ["City Walls", "/City Walls"],
+    ["Aqueduct", "/Aqueduct"],
+    ["Bank", "/Bank"],
+    ["Cathedral", "/Cathedral"],
+    ["University", "/University"],
+    ["Mass Transit", "/Mass Transit"],
+    ["Colosseum", "/Colosseum"],
+    ["Factory", "/Factory"],
+    ["Mfg. Plant", "/Mfg. Plant"],
+    ["SDI Defense", "/SDI Defense"],
+    ["Recycling Center", "/Recycling Center"],
+    ["Power Plant", "/Power Plant"],
+    ["Hydro Plant", "/Hydro Plant"],
+    ["Nuclear Plant", "/Nuclear Plant"],
+]

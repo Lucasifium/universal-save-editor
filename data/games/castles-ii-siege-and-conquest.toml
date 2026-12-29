@@ -1,0 +1,60 @@
+name = "Castles II: Siege and Conquest"
+tab = "Game"
+accent = [120, 110, 80]
+kind = "Castles II save"
+markers = ["/Game/Your house", "/Stores/Food"]
+subtitle = "Close the game first."
+tiles = [
+    ["Gold", "/Stores/Gold"],
+    ["Food", "/Stores/Food"],
+]
+
+[[sections]]
+title = "Game"
+rows = [
+    ["Your house", "/Game/Your house"],
+    ["Date", "/Game/Date"],
+    ["Difficulty", "/Game/Difficulty"],
+    ["Plots", "/Game/Plots"],
+    ["Battles", "/Game/Battles"],
+    ["Happiness", "/Game/Happiness"],
+    ["In the church", "/Game/In the church"],
+]
+
+[[sections]]
+title = "Stores"
+rows = [
+    ["Food", "/Stores/Food"],
+    ["Timber", "/Stores/Timber"],
+    ["Iron", "/Stores/Iron"],
+    ["Gold", "/Stores/Gold"],
+]
+
+[[sections]]
+title = "Army"
+rows = [
+    ["Infantry", "/Army/Infantry"],
+    ["Archers", "/Army/Archers"],
+    ["Knights", "/Army/Knights"],
+    ["Ballistae", "/Army/Ballistae"],
+    ["Catapults", "/Army/Catapults"],
+    ["Siege towers", "/Army/Siege towers"],
+]
+
+[[tables]]
+title = "Houses"
+path = "/Houses"
+name = []
+cols = [
+    ["Relations", "/Relations"],
+]
+
+[[tables]]
+title = "Territories"
+path = "/Territories"
+name = []
+cols = [
+    ["Owner", "/Owner"],
+    ["Resource", "/Resource"],
+    ["Castle built (%)", "/Castle built (%)"],
+]

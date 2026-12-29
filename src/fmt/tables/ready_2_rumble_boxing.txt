@@ -1,0 +1,11 @@
+!kind|Ready 2 Rumble Boxing save
+!size|c00
+!text|280|R2R
+!le|2b4|u32|16|5c|17
+Championship>Money|2b0|u32|-
+%Boxers|2d4|5c|Boris Knokimov=0|Butcher Brown=1|Afro Thunder=2|Salua=3|Raging Rivera=4|Tank Thrasher=5|Selene Strike=6|Jet Iron Chin=7|Rocket Samchay=8|Furious Faz=9|Lulu Valentine=10|Big Willy Johnson=11|J.R. Flurry=12|Kemo Claw=13|Bruce Blace=14|Nat Daddy=15|Damien Black=16
+Strength|0|f32|0..1000
+Stamina|4|f32|0..1000
+Dexterity|8|f32|0..1000
+Experience|c|f32|0..1000
+%

@@ -3,8 +3,12 @@
 //! comes a table of 866-byte character records from 0x17E2F (name, level, HP, MP and six stats
 //! as little-endian 16-bit numbers). The record fields are those of the open-source Switch save
 //! editor by turtle-insect (GPL-3.0); the PC file has its own stride and start.
+//!
+//! The Switch save (`ninokuni.sav`) is `ATEM`, the title and the text of the load screen, each
+//! behind its length, and then the save itself as one zlib stream.
 
 use super::fields::{Builder, Checksum, Kind};
+use super::zlib::{unzlib_up_to, zlib};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Ni no Kuni save";
@@ -14,8 +18,63 @@ const FIRST: usize = 97_839;
 const STRIDE: usize = 866;
 const COUNT: usize = 10;
 
-fn name_at(d: &[u8], i: usize) -> Option<String> {
-    let at = FIRST + i * STRIDE;
+pub const KIND_NX: &str = "Ni no Kuni (Switch) save";
+const NX_FIRST: usize = 0x17D35;
+const NX_STRIDE: usize = 850;
+/// Oliver, Drippy, Esther, Rashaad, Swaine, Marcassin (twice), Gascon and Pea.
+const NX_COUNT: usize = 9;
+const NX_MOST: usize = 0x10_0000;
+
+/// A length in front of a text: seven bits in each byte, the lowest first.
+fn length(d: &[u8], at: &mut usize) -> Option<usize> {
+    let mut n = 0;
+    for shift in [0, 7] {
+        let b = *d.get(*at)?;
+        *at += 1;
+        n |= usize::from(b & 0x7F) << shift;
+        if b < 0x80 {
+            return Some(n);
+        }
+    }
+    None
+}
+
+/// The text of a Switch save's load screen, and where its zlib stream starts.
+fn nx_head(d: &[u8]) -> Option<(&str, usize)> {
+    let mut at = 4;
+    d.starts_with(b"ATEM").then_some(())?;
+    at += length(d, &mut at)?;
+    let size = length(d, &mut at)?;
+    let text = std::str::from_utf8(d.get(at..at + size)?).ok()?;
+    (d.get(at + size) == Some(&0x78)).then_some((text, at + size))
+}
+
+fn nx_open(d: &[u8]) -> Option<Vec<u8>> {
+    let inner = unzlib_up_to(&d[nx_head(d)?.1..], NX_MOST)?;
+    name_at(&inner, NX_FIRST).is_some().then_some(inner)
+}
+
+fn nx_put(outer: &[u8], inner: &[u8]) -> Vec<u8> {
+    match (nx_head(outer), nx_open(outer)) {
+        (Some((_, at)), Some(was)) if was != inner => [&outer[..at], &zlib(inner, 6), &outer[stream_end(outer, at)..]].concat(),
+        _ => outer.to_vec(),
+    }
+}
+
+/// Where the zlib stream that starts at `at` ends; anything after it is kept as it is.
+fn stream_end(d: &[u8], at: usize) -> usize {
+    use std::io::Read;
+    let mut z = flate2::read::ZlibDecoder::new(&d[at..]);
+    let _ = std::io::copy(&mut z.by_ref().take(NX_MOST as u64 + 1), &mut std::io::sink());
+    (at + z.total_in() as usize).min(d.len())
+}
+
+/// Whether this is a Switch save, which is unpacked and packed again here.
+pub fn packed(d: &[u8]) -> bool {
+    nx_head(d).is_some() && nx_open(d).is_some()
+}
+
+fn name_at(d: &[u8], at: usize) -> Option<String> {
     let raw = d.get(at..at + 18)?;
     let end = raw.iter().position(|c| *c == 0)?;
     if end == 0 || !raw[..end].iter().all(|c| c.is_ascii_alphabetic() || *c == b' ' || *c == b'\'' || *c == b'-') || raw[end..].iter().any(|c| *c != 0) {
@@ -25,29 +84,23 @@ fn name_at(d: &[u8], i: usize) -> Option<String> {
 }
 
 pub fn looks(d: &[u8]) -> bool {
-    d.len() == LEN && d.starts_with(b"PLANET\0\0") && name_at(d, 0).is_some()
+    d.len() == LEN && d.starts_with(b"PLANET\0\0") && name_at(d, FIRST).is_some() || packed(d)
 }
 
-pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    if !looks(d) {
-        return Err("not a Ni no Kuni save".into());
-    }
-    let mut b = Builder::new(d);
-    if let Some(head) = d.get(0x20..0x20 + 0x666) {
-        let text: Vec<&[u8]> = head.split(|c| *c == 0).collect();
-        // Title, summary, then the multi-line description with the play time.
-        if let Some(t) = text.get(2).and_then(|t| std::str::from_utf8(t).ok()) {
-            if let Some(line) = t.lines().find(|l| l.starts_with("Play Time:")) {
-                b.info(&["Save", "Play time"], line.trim_start_matches("Play Time:").trim());
-            }
-            if let Some(line) = t.lines().find(|l| l.starts_with("Location:")) {
-                b.info(&["Save", "Location"], line.trim_start_matches("Location:").trim());
-            }
+/// Two lines of the load screen's text.
+fn facts(b: &mut Builder, text: &str) {
+    for name in ["Play time", "Location"] {
+        let line = text.lines().find_map(|l| l.split_once(':').filter(|l| l.0.eq_ignore_ascii_case(name)));
+        if let Some((_, value)) = line {
+            b.info(&["Save", name], value.trim());
         }
     }
-    for i in 0..COUNT {
-        let Some(name) = name_at(d, i) else { continue };
-        let at = FIRST + i * STRIDE;
+}
+
+fn characters(b: &mut Builder, first: usize, stride: usize, count: usize) {
+    for i in 0..count {
+        let Some(name) = name_at(b.d, first + i * stride) else { continue };
+        let at = first + i * stride;
         let slot = format!("Slot {} - {}", i + 1, name);
         let p = |f: &str| -> Vec<String> { vec!["Characters".to_string(), slot.clone(), f.to_string()] };
         let put = |b: &mut Builder, f: &str, off: usize, kind: Kind, lo: i64, hi: i64| {
@@ -55,18 +108,40 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             let path: Vec<&str> = path.iter().map(|s| s.as_str()).collect();
             b.ranged(&path, at + off, kind, lo, hi);
         };
-        put(&mut b, "Level", 36, Kind::U8, 1, 99);
-        put(&mut b, "HP", 38, Kind::U16, 0, 9999);
-        put(&mut b, "Max HP", 40, Kind::U16, 1, 9999);
-        put(&mut b, "MP", 42, Kind::U16, 0, 9999);
-        put(&mut b, "Max MP", 44, Kind::U16, 1, 9999);
-        put(&mut b, "Physical attack", 46, Kind::U16, 1, 9999);
-        put(&mut b, "Physical defense", 48, Kind::U16, 1, 9999);
-        put(&mut b, "Trick", 50, Kind::U16, 1, 9999);
-        put(&mut b, "Toughness", 52, Kind::U16, 1, 9999);
-        put(&mut b, "Speed", 54, Kind::U16, 1, 9999);
-        put(&mut b, "Skill", 56, Kind::U16, 1, 9999);
+        put(b, "Level", 36, Kind::U8, 1, 99);
+        put(b, "HP", 38, Kind::U16, 0, 9999);
+        put(b, "Max HP", 40, Kind::U16, 1, 9999);
+        put(b, "MP", 42, Kind::U16, 0, 9999);
+        put(b, "Max MP", 44, Kind::U16, 1, 9999);
+        put(b, "Physical attack", 46, Kind::U16, 1, 9999);
+        put(b, "Physical defense", 48, Kind::U16, 1, 9999);
+        put(b, "Trick", 50, Kind::U16, 1, 9999);
+        put(b, "Toughness", 52, Kind::U16, 1, 9999);
+        put(b, "Speed", 54, Kind::U16, 1, 9999);
+        put(b, "Skill", 56, Kind::U16, 1, 9999);
     }
+}
+
+pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
+    if !looks(d) {
+        return Err("not a Ni no Kuni save".into());
+    }
+    if let (Some((text, _)), Some(inner)) = (nx_head(d), nx_open(d)) {
+        let mut b = Builder::new(&inner);
+        b.inside(d, nx_put);
+        facts(&mut b, text);
+        characters(&mut b, NX_FIRST, NX_STRIDE, NX_COUNT);
+        return Ok(b.finish(KIND_NX, Checksum::None).with_note(crate::i18n::tx("Close the emulator first.")));
+    }
+    let mut b = Builder::new(d);
+    if let Some(head) = d.get(0x20..0x20 + 0x666) {
+        let text: Vec<&[u8]> = head.split(|c| *c == 0).collect();
+        // Title, summary, then the multi-line description with the play time.
+        if let Some(t) = text.get(2).and_then(|t| std::str::from_utf8(t).ok()) {
+            facts(&mut b, t);
+        }
+    }
+    characters(&mut b, FIRST, STRIDE, COUNT);
     Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the game first. Turn Steam Cloud sync off for the game, or the cloud copy may replace an edited save.")))
 }
 
@@ -112,6 +187,34 @@ mod tests {
     fn other_files_are_not_taken() {
         assert!(!looks(&vec![0u8; LEN]));
         assert!(!looks(&made()[..1000]));
+    }
+
+    #[test]
+    fn a_switch_save_is_unpacked_and_packed_again() {
+        let mut inner = vec![0u8; NX_FIRST + NX_STRIDE * NX_COUNT + 100];
+        inner[NX_FIRST..][..6].copy_from_slice(b"Player");
+        inner[NX_FIRST + 36] = 5;
+        let text = format!("Location: Town\nPlay Time: 1:02\n{}", "x".repeat(150));
+        let mut d = b"ATEM\x05Title".to_vec();
+        d.extend([text.len() as u8 & 0x7F | 0x80, (text.len() >> 7) as u8]);
+        d.extend(text.as_bytes());
+        let head = d.len();
+        // Packed at another level than an edited save is.
+        d.extend(zlib(&inner, 9));
+        d.extend(b"tail");
+        let mut doc = parse(&d).unwrap();
+        assert_eq!(doc.to_bytes().unwrap(), d);
+        assert_eq!(doc.view["Save"], serde_json::json!({"Location": "Town", "Play time": "1:02"}));
+        doc.set("/Characters/Slot 1 - Player/Level", 50.into()).unwrap();
+        let new = doc.to_bytes().unwrap();
+        assert_eq!(new[..head], d[..head]);
+        inner[NX_FIRST + 36] = 50;
+        assert_eq!(nx_open(&new).unwrap(), inner);
+        assert!(new.ends_with(b"tail"));
+        crate::edit_fuzz::edits_hold("ninokuni.sav", &d, 20);
+        for n in 0..head + 20 {
+            assert!(!looks(&d[..n]));
+        }
     }
 
     /// Runs of edits, those that add or remove something included, save and read back.

@@ -1,0 +1,30 @@
+name = "Pokémon Quest (Switch)"
+tab = "Expedition"
+accent = [230, 160, 40]
+kind = "Pokémon Quest save"
+markers = ["/Player/PM Tickets"]
+subtitle = "The user file from the game's save folder. Each Pokémon's level (100 at most), with PM Tickets, battery charges and ingredients shown. Decrypted and encrypted again on save. Close the emulator first."
+tiles = [
+    ["PM Tickets", "/Player/PM Tickets"],
+    ["Battery", "/Player/Battery"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Name", "/Player/Name"],
+    ["PM Tickets", "/Player/PM Tickets"],
+    ["Battery", "/Player/Battery"],
+    ["Room for Pokémon", "/Player/Room for Pokémon"],
+    ["Room for Power Stones", "/Player/Room for Power Stones"],
+]
+
+[[lists]]
+title = "Ingredients"
+path = "/Ingredients"
+shape = "map"
+
+[[tables]]
+title = "Pokémon"
+path = "/Pokémon"
+cols = [["Name", "/Name"], ["Level", "/Level"], ["HP", "/HP"], ["Attack", "/Attack"]]
