@@ -99,6 +99,8 @@ const SEKIRO_SLOT: usize = 0x10_0000;
 const SEKIRO_NG_BEFORE_HP: usize = 0x538;
 /// Dark Souls Remastered, decrypted (a length, the data, padding).
 const DS1_SLOT: usize = 0x6_0010;
+/// The slot sizes of Prepare to Die files; the first releases wrote longer slots.
+const PTDE_SLOTS: [usize; 3] = [DS1_SLOT - 12, DS1_SLOT + 4, DS1_SLOT + 364];
 
 const ER_SCADUTREE_MAX: i128 = 20;
 const ER_REVERED_MAX: i128 = 10;
@@ -150,7 +152,9 @@ const DS2_ATTRS: [(&str, usize); 9] = [
 fn name_at(d: &[u8], o: usize) -> Option<String> {
     let units: Vec<u16> = d.get(o..o + 32)?.chunks_exact(2).map(|c| u16::from_le_bytes([c[0], c[1]])).take_while(|&u| u != 0).collect();
     let s = String::from_utf16(&units).ok()?;
-    (!s.trim().is_empty() && s.chars().all(|c| !c.is_control())).then(|| s.trim_end().to_string())
+    // Some saves carry a tab or line break typed after the name.
+    let s = s.trim_end();
+    (!s.is_empty() && s.chars().all(|c| !c.is_control())).then(|| s.to_string())
 }
 
 /// Candidate offsets for a block of `n` u32 attributes: every byte where they're all 1..=99.
@@ -205,26 +209,30 @@ fn ds1_class(d: &[u8]) -> Option<usize> {
     let attrs: Vec<u32> = DS1_ATTRS.iter().map(|(_, o)| d[*o] as u32).collect();
     (class < 10
         && attrs.iter().all(|a| (1..=99).contains(a))
-        && le16_or_0(d, 0xE0) as u32 + DS1_LEVEL_MINUS[class] == attrs.iter().sum::<u32>()
+        // Trainers that max every attribute leave the old level behind.
+        && (le16_or_0(d, 0xE0) as u32 + DS1_LEVEL_MINUS[class] == attrs.iter().sum::<u32>() || attrs.iter().all(|&a| a == 99))
         && name_at(d, 0xF8).is_some())
     .then_some(class)
 }
 
 /// Dark Souls: Prepare to Die Edition keeps the same character layout as the Remastered one,
 /// 8 bytes earlier and 12 bytes shorter in all: the slot is shown padded to the Remastered size.
-pub fn ptde_pad(d: &[u8]) -> Option<Vec<u8>> {
-    if d.len() != DS1_SLOT - 12 {
+pub fn ptde_pad(d: &[u8]) -> Option<(Vec<u8>, Vec<u8>)> {
+    if !PTDE_SLOTS.contains(&d.len()) {
         return None;
     }
     // The first 8 bytes are not in the file; they mark the slot, whose item list starts earlier.
+    // A longer slot's last bytes are set aside and put back as they were.
+    let (body, tail) = d.split_at(DS1_SLOT - 12);
     let mut p = b"PTDE\0\0\0\0".to_vec();
-    p.extend_from_slice(d);
+    p.extend_from_slice(body);
     p.extend_from_slice(&[0; 4]);
-    ds1_class(&p).map(|_| p)
+    ds1_class(&p).map(|_| (p, tail.to_vec()))
 }
 
-pub fn ptde_unpad(d: &[u8]) -> Result<Vec<u8>, String> {
-    d.get(8..d.len().checked_sub(4).ok_or("slot too short")?).map(<[u8]>::to_vec).ok_or_else(|| "slot too short".into())
+pub fn ptde_unpad(d: &[u8], tail: &[u8]) -> Result<Vec<u8>, String> {
+    let body = d.get(8..d.len().checked_sub(4).ok_or("slot too short")?).ok_or("slot too short")?;
+    Ok([body, tail].concat())
 }
 
 /// Sekiro: offset of current HP (HP, max HP and base max HP, then posture the same way).
@@ -267,7 +275,7 @@ pub fn summary(d: &[u8]) -> Option<(Option<String>, Option<u32>)> {
         DS3_SLOT => find_ds3(d).map(|b| (name_at(d, b + 0x44), Some(le32_or_0(d, b + 0x2C)))),
         SEKIRO_SLOT => find_sekiro(d).map(|_| (None, None)),
         DS1_SLOT => ds1_class(d).map(|_| (name_at(d, 0xF8), Some(le16_or_0(d, 0xE0) as u32))),
-        n if n == DS1_SLOT - 12 => ptde_pad(d).map(|p| (name_at(&p, 0xF8), Some(le16_or_0(&p, 0xE0) as u32))),
+        n if PTDE_SLOTS.contains(&n) => ptde_pad(d).map(|(p, _)| (name_at(&p, 0xF8), Some(le16_or_0(&p, 0xE0) as u32))),
         _ => is_ds2(d).then(|| (name_at(d, 0x3C4), Some(le32_or_0(d, 0x3C)))),
     }
 }
@@ -1692,6 +1700,14 @@ mod tests {
         assert_eq!(le32_or_0(&out, 0x360 - 0x88 + 64 * 28 + 4), 201_015);
         assert_eq!([le32_or_0(&out, 0x354 - 0x88), le32_or_0(&out, 0xE360 - 0x88)], [2, 1904]);
         assert_eq!(out[0x169], d[0x169], "Remastered only");
+
+        // The file's slot is the marked one without its first 8 and last 4 bytes. The first
+        // releases add more at the end, which stays as it was.
+        for more in [0, 16, 376] {
+            let file = [&d[8..d.len() - 4], &vec![7; more]].concat();
+            let (padded, tail) = ptde_pad(&file).unwrap();
+            assert_eq!(ptde_unpad(&padded, &tail).unwrap(), file);
+        }
     }
 
     #[test]
