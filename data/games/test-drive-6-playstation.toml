@@ -1,0 +1,30 @@
+name = "Test Drive 6 (PlayStation)"
+tab = "Career"
+accent = [60, 90, 140]
+kind = "Test Drive 6 save"
+markers = ["/General/Money"]
+subtitle = "A PlayStation save, on a memory card or exported as a single file. You can change money, tournaments, and challenges."
+
+[[sections]]
+title = "General"
+rows = [
+    ["Money", "/General/Money"],
+]
+
+[[tables]]
+title = "Tournaments"
+path = "/Tournaments"
+name = []
+cols = [["Result", ""]]
+
+[[tables]]
+title = "Stop the racers"
+path = "/Stop the racers"
+name = []
+cols = [["Progress", ""]]
+
+[[tables]]
+title = "Stop the bomber"
+path = "/Stop the bomber"
+name = []
+cols = [["Completed", ""]]

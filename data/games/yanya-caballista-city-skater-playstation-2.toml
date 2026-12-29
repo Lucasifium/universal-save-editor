@@ -1,0 +1,30 @@
+name = "Yanya Caballista: City Skater (PlayStation 2)"
+tab = "Challenges"
+accent = [60, 130, 90]
+kind = "Yanya Caballista: City Skater save"
+markers = ["/Basic Controls"]
+subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change challenges."
+
+[[tables]]
+title = "Basic Controls"
+path = "/Basic Controls"
+name = []
+cols = [["Completed", ""]]
+
+[[tables]]
+title = "Trick"
+path = "/Trick"
+name = []
+cols = [["Completed", ""]]
+
+[[tables]]
+title = "Combos"
+path = "/Combos"
+name = []
+cols = [["Completed", ""]]
+
+[[tables]]
+title = "Gawoo Attack"
+path = "/Gawoo Attack"
+name = []
+cols = [["Completed", ""]]

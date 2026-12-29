@@ -1,0 +1,85 @@
+!kind|Mad Maestro! save
+!size|644
+!not|0|u32
+!le|0|u8|60|1|4
+!le|4|u32|100|4|46
+!le|c4|u32|1|4|10
+!le|ec|u32|99|4|34
+Free play>Hungarian Dance No. 6 in D Major|38|u32?1|
+Free play>Hungarian Dance No. 5 in G Major|3c|u32?1|
+Free play>Slavic Dance No. 7|40|u32?1|
+Free play>Thunder And Lightning|44|u32?1|
+Free play>Finale from Carnival of the Animals|48|u32?1|
+Free play>The Marriage of Figaro|4c|u32?1|
+Free play>Scene from Swan Lake|50|u32?1|
+Free play>Toreador Song from Carmen|54|u32?1|
+Free play>Ride of the Valkyries|58|u32?1|
+Free play>Night On Bare Mountain|5c|u32?1|
+Free play>Marche Militaire|60|u32?1|
+Free play>Entrance of the Gladiators|64|u32?1|
+Free play>March from the Nutcracker|68|u32?1|
+Free play>Trepak from the Nutcracker|6c|u32?1|
+Free play>40th Symphony K550-1st Movement|70|u32?1|
+Free play>Orpheus in the Underworld Overture|74|u32?1|
+Free play>Baba Yaga's Hut from Pictures at an Exhibition|78|u32?1|
+Free play>9th Symphony-4th Movement|7c|u32?1|
+Free play>Dance of the Four Swans from Swan Lake|80|u32?1|
+Free play>Morning from the Pier Gynt Suite|84|u32?1|
+Free play>William Tell Overture|88|u32?1|
+Free play>Rakoczi March|8c|u32?1|
+Free play>5th Symphony-1st Movement|90|u32?1|
+Free play>Radetsky March|94|u32?1|
+Free play>Csikós Post|98|u32?1|
+Free play>Toy Symphony|9c|u32?1|
+Free play>Eine Kleine Nacht Musik|a0|u32?1|
+Free play>Dance of the Reed Flutes from the Nutcracker|a4|u32?1|
+Free play>Algerian Suite from French Military March Music|a8|u32?1|
+Free play>Flight of the Bumblebee|ac|u32?1|
+Free play>Ballet of the Unhatched Chicks from Pictures at an Exhibition|b0|u32?1|
+Free play>Divertimento No. 1 in E Flat Major K113|b4|u32?1|
+Free play>Farandole from L'Arlesienne Suite No. 2|b8|u32?1|
+Free play>Hall of the Mountain King from the Pier Gynt Suite|bc|u32?1|
+Bonus games>Love Bucket Relay|c4|u32?1|
+Bonus games>Lunar Magic|c8|u32?1|
+Bonus games>Dress Up!|cc|u32?1|
+Bonus games>Concert with the Little Birds|d0|u32?1|
+Bonus games>Launch of the Fireworks|d4|u32?1|
+Bonus games>Lionel's Flaming Hoops|d8|u32?1|
+Bonus games>Quack Quack Racing|dc|u32?1|
+Bonus games>The Feast|e0|u32?1|
+Bonus games>Alien Abduction|e4|u32?1|
+Bonus games>The Mysterious Dungeon|e8|u32?1|
+Music room>Hungarian Dance No. 6 in D Major|ec|u32?1|
+Music room>Hungarian Dance No. 5 in G Major|f0|u32?1|
+Music room>Slavic Dance No. 7|f4|u32?1|
+Music room>Thunder And Lightning|f8|u32?1|
+Music room>Finale from Carnival of the Animals|fc|u32?1|
+Music room>The Marriage of Figaro|100|u32?1|
+Music room>Scene from Swan Lake|104|u32?1|
+Music room>Toreador Song from Carmen|108|u32?1|
+Music room>Ride of the Valkyries|10c|u32?1|
+Music room>Night On Bare Mountain|110|u32?1|
+Music room>Marche Militaire|114|u32?1|
+Music room>Entrance of the Gladiators|118|u32?1|
+Music room>March from the Nutcracker|11c|u32?1|
+Music room>Trepak from the Nutcracker|120|u32?1|
+Music room>40th Symphony K550-1st Movement|124|u32?1|
+Music room>Orpheus in the Underworld Overture|128|u32?1|
+Music room>Baba Yaga's Hut from Pictures at an Exhibition|12c|u32?1|
+Music room>9th Symphony-4th Movement|130|u32?1|
+Music room>Dance of the Four Swans from Swan Lake|134|u32?1|
+Music room>Morning from the Pier Gynt Suite|138|u32?1|
+Music room>William Tell Overture|13c|u32?1|
+Music room>Rakoczi March|140|u32?1|
+Music room>5th Symphony-1st Movement|144|u32?1|
+Music room>Radetsky March|148|u32?1|
+Music room>Csikós Post|14c|u32?1|
+Music room>Toy Symphony|150|u32?1|
+Music room>Eine Kleine Nacht Musik|154|u32?1|
+Music room>Dance of the Reed Flutes from the Nutcracker|158|u32?1|
+Music room>Algerian Suite from French Military March Music|15c|u32?1|
+Music room>Flight of the Bumblebee|160|u32?1|
+Music room>Ballet of the Unhatched Chicks from Pictures at an Exhibition|164|u32?1|
+Music room>Divertimento No. 1 in E Flat Major K113|168|u32?1|
+Music room>Farandole from L'Arlesienne Suite No. 2|16c|u32?1|
+Music room>Hall of the Mountain King from the Pier Gynt Suite|170|u32?1|

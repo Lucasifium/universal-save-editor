@@ -238,6 +238,23 @@
 - New screen: Tekken 4 for the PlayStation 2 (unlocked characters and the theater).
 - New screen: MotoGP 3 for the PlayStation 2 (the 100 challenges).
 - New screen: Mortal Kombat: Deadly Alliance for the PlayStation 2 (koins, Konquest missions done, wins and losses).
+- New screen: Alter Echo for the PlayStation 2 (plasm and abilities).
+- New screen: Activision Anthology for the PlayStation 2 (game modes, commercials, and patches).
+- New screen: Shaun Palmer's Pro Snowboarder for the PlayStation 2 (rider stats, levels, cheats, and movies).
+- New screen: Speed Kings for the PlayStation 2 (respect challenges).
+- New screen: Shox for the PlayStation 2 (money, cars, stages, and trophies).
+- New screen: Cabela's Big Game Hunter for the PlayStation 2 (money, hunting areas, and options).
+- New screen: Star Wars: Bounty Hunter for the PlayStation 2 (bounties, levels, and secrets).
+- New screen: The Legend of Alon D'ar for the PlayStation 2 (gold, power points, and hero stats).
+- New screen: Sunny Garcia Surfing for the PlayStation 2 (surfers, beaches, boards, and outfits).
+- New screen: State of Emergency for the PlayStation 2 (characters, Revolution levels, and Kaos stages).
+- New screen: Heroes of Might and Magic: Quest for the DragonBone Staff for the PlayStation 2 (gold, leadership, army, and spells).
+- New screen: Stuntman for the PlayStation 2 (scenes and toys).
+- New screen: Mad Maestro! for the PlayStation 2 (free play songs, bonus games, and music room).
+- New screen: Yanya Caballista: City Skater for the PlayStation 2 (challenges).
+- New screen: Zelda II: The Adventure of Link for the NES (levels, containers, spells, items, and sword techniques).
+- New screen: Professor Layton and the Unwound Future for the Nintendo DS (picarats and hint coins).
+- New screen: Test Drive 6 for the PlayStation (money, tournaments, and challenges).
 - New screen: Tactics Ogre for the PlayStation (money, every unit's level and stats).
 - New screen: Super Mario Advance 4: Super Mario Bros. 3 for the Game Boy Advance (lives, coins and items).
 - New screen: SpongeBob SquarePants: Battle for Bikini Bottom for the PlayStation 2 (shiny objects, golden spatulas, socks and maximum health).

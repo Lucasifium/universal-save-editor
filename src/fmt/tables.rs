@@ -23,7 +23,7 @@
 //! - `!any|4|80`: something from 4 to 0x80 isn't zero.
 //! - `!text|0|AC04` and `!is|0|00ff0100`: what must be at an offset.
 //! - `!le|1008|u32|99|8|40`: 40 (decimal) numbers, 8 bytes apart, that must be at most 99 (decimal).
-//! - `!not|62a|u16`: a number that can't be 0.
+//! - `!not|62a|u16`: a number that can't be 0. `!has|ACT`: a text that must be somewhere in the save.
 //! - `!sum|u32|u8|10|4b10|c`: the sum of all bytes from 0x10 to 0x4b10, kept as a u32 at 0xc. `!negsum`
 //!   makes the total zero instead, `!xor` combines without adding, and a last `|1234` is added
 //!   (or combined) at the end. `!signed` adds the bytes as numbers from -128 to 127.
@@ -36,6 +36,8 @@
 //! - `!crc32|20|d6b0|c`, `!md5|20|d6b0|10`: the same for these two, `!crc32n` with every bit turned
 //!   over (`!crc32|20|d6b0|c|1234` combined with 0x1234) and `!md5r` with its 16 bytes in reverse. Checksums are written in the order given.
 //!   `!crc32m` takes the highest bit first and starts from 0. `!sha1|38|1ce4|24` is a SHA-1.
+//!   `!ccitt` is `!crc16` without the turning over. These two and the CRC-32s can count the end and
+//!   the checksum's place from the end of the save: `-4`, or `-0` for the end itself.
 //! - `!whole`: the checks and checksums below this line are of the whole file, not of each slot.
 //!   The checksums are written after those of the slots.
 //!
@@ -43,6 +45,9 @@
 //! a fifth part names further offsets that hold a copy. `%Characters|3b58|188|Ann=0|Bob=4` starts a
 //! block that is read once for each name, at 0x3b58 + 0x188 × its number (decimal); `%` ends it.
 //! After the 0x188, `?4` leaves out the ones whose 16 bits at 4 are zero.
+//! Two more types: `u8?2` is a yes or no where anything but 0 is a yes and 2 is what a yes writes,
+//! `?4|u32|4` right after leaves out the ones where the number at 4 is 0 or more than 4.
+//! and `u32*1ff` is a set of flags that can be emptied or filled as one.
 //! `&Items|abe0|8|500|items|0|u16|2|u16|1..99` is a bag of up to 500 (decimal) entries, 8 bytes
 //! apart: the id at 0 is named by the list `items` and the count at 2 can be 1 to 99. An entry
 //! with no name in the list or no count is left out. With `#` for a list, items are named after
@@ -52,13 +57,16 @@ use std::borrow::Cow;
 use std::collections::HashMap;
 
 use super::ciphers::Cipher;
-use super::fields::{Builder, Checksum};
+use super::fields::{Builder, Checksum, Kind};
 use super::layouts::{hex, value, Lists};
 use super::sums::{adler32, crc16_arc, crc16_ccitt, crc32, crc32_msb};
 use crate::tree::TreeDoc;
 
 const TEXTS: &[&str] = &[
+    include_str!("tables/activision_anthology.txt"),
     include_str!("tables/airforce_delta.txt"),
+    include_str!("tables/alon_dar.txt"),
+    include_str!("tables/alter_echo.txt"),
     include_str!("tables/armored_core.txt"),
     include_str!("tables/armored_core_2.txt"),
     include_str!("tables/armored_core_2_another_age.txt"),
@@ -67,9 +75,11 @@ const TEXTS: &[&str] = &[
     include_str!("tables/battlestar_galactica.txt"),
     include_str!("tables/beat_down.txt"),
     include_str!("tables/blue_stinger.txt"),
+    include_str!("tables/bounty_hunter.txt"),
     include_str!("tables/bowsers_inside_story.txt"),
     include_str!("tables/breath_of_fire_dragon_quarter.txt"),
     include_str!("tables/bujingai.txt"),
+    include_str!("tables/cabelas_big_game_hunter.txt"),
     include_str!("tables/champions_of_norrath.txt"),
     include_str!("tables/cool_boarders_2001.txt"),
     include_str!("tables/dark_cloud_2.txt"),
@@ -81,6 +91,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/def_jam_vendetta.txt"),
     include_str!("tables/dragon_ball_heroes.txt"),
     include_str!("tables/dragon_quest_5.txt"),
+    include_str!("tables/dragonbone_staff.txt"),
     include_str!("tables/duelists_of_the_roses.txt"),
     include_str!("tables/dynasty_warriors_3_xl.txt"),
     include_str!("tables/dynasty_warriors_4_xl.txt"),
@@ -108,12 +119,14 @@ const TEXTS: &[&str] = &[
     include_str!("tables/klonoa_2.txt"),
     include_str!("tables/kurukuru_kururin_a.txt"),
     include_str!("tables/kurukuru_kururin_b.txt"),
+    include_str!("tables/layton_unwound_future.txt"),
     include_str!("tables/legaia_2.txt"),
     include_str!("tables/looney_tunes_collector_alert.txt"),
     include_str!("tables/looney_tunes_collector_revenge.txt"),
     include_str!("tables/lost_child.txt"),
     include_str!("tables/luigis_mansion_2.txt"),
     include_str!("tables/luigis_mansion_2_hd.txt"),
+    include_str!("tables/mad_maestro.txt"),
     include_str!("tables/majoras_mask_3d.txt"),
     include_str!("tables/mario_and_luigi_paper_jam.txt"),
     include_str!("tables/medal_of_honor_frontline.txt"),
@@ -145,6 +158,8 @@ const TEXTS: &[&str] = &[
     include_str!("tables/re_coded.txt"),
     include_str!("tables/rygar.txt"),
     include_str!("tables/shadow_hearts.txt"),
+    include_str!("tables/shaun_palmer.txt"),
+    include_str!("tables/shox.txt"),
     include_str!("tables/skyward_sword_hd.txt"),
     include_str!("tables/skyward_sword_wii.txt"),
     include_str!("tables/sly_cooper_1.txt"),
@@ -153,12 +168,16 @@ const TEXTS: &[&str] = &[
     include_str!("tables/sly_cooper_2_vita.txt"),
     include_str!("tables/sly_cooper_3.txt"),
     include_str!("tables/sonic_2006.txt"),
+    include_str!("tables/speed_kings.txt"),
     include_str!("tables/spyhunter.txt"),
     include_str!("tables/spyro_heros_tail.txt"),
+    include_str!("tables/state_of_emergency.txt"),
+    include_str!("tables/stuntman.txt"),
     include_str!("tables/suikoden_3.txt"),
     include_str!("tables/suikoden_5.txt"),
     include_str!("tables/summoner_2.txt"),
     include_str!("tables/suikoden_tactics.txt"),
+    include_str!("tables/sunny_garcia_surfing.txt"),
     include_str!("tables/super_bomberman_r.txt"),
     include_str!("tables/sushi_striker_3ds.txt"),
     include_str!("tables/sushi_striker_switch.txt"),
@@ -167,6 +186,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/tales_of_the_abyss.txt"),
     include_str!("tables/tekken_4.txt"),
     include_str!("tables/tenchu_wrath_of_heaven.txt"),
+    include_str!("tables/test_drive_6.txt"),
     include_str!("tables/time_stalkers.txt"),
     include_str!("tables/tobu_tobu_girl.txt"),
     include_str!("tables/tokyo_bus_guide.txt"),
@@ -183,6 +203,8 @@ const TEXTS: &[&str] = &[
     include_str!("tables/way_of_the_samurai_2.txt"),
     include_str!("tables/wild_arms_5.txt"),
     include_str!("tables/wild_arms_alter_code_f.txt"),
+    include_str!("tables/yanya_caballista.txt"),
+    include_str!("tables/zelda_ii.txt"),
     include_str!("tables/zone_of_the_enders.txt"),
     include_str!("tables/zx_advent.txt"),
 ];
@@ -221,6 +243,7 @@ enum Check {
     /// Where the number is and its size.
     Not(usize, usize),
     Any(usize, usize),
+    Has(&'static str),
     Le { at: usize, size: usize, max: u64, stride: usize, count: usize },
 }
 
@@ -235,6 +258,8 @@ enum How {
     Crc16,
     Crc16Low { start: u16 },
     Adler,
+    /// Like `Crc16`, with the bits left as they are.
+    Ccitt,
     Md5 { reversed: bool },
 }
 
@@ -270,11 +295,12 @@ impl Sum {
                 return Some(Sha1::digest(part).to_vec());
             }
             How::Crc16 => u32::from(!crc16_ccitt(u16::MAX, part)),
-            // The checksum's own place counts as zero.
-            How::Crc16Low { start } => {
                 let mut part = part.to_vec();
                 part.get_mut(self.at.checked_sub(self.from)?..)?.get_mut(..2)?.fill(0);
                 u32::from(crc16_arc(start, &part))
+            // The checksum's own place counts as zero.
+            How::Ccitt => crc16_ccitt(u16::MAX, part).into(),
+            How::Crc16Low { start } => {
             }
             How::Adler => adler32(part),
             How::Crc32 { with, high_first } => with ^ if high_first { crc32_msb(0, part) } else { crc32(part) },
@@ -304,13 +330,21 @@ impl Sum {
         Some(b)
     }
 
+    /// The same checksum with the places counted from the end worked out.
+    fn placed(&self, len: usize) -> Sum {
+        let place = |x: usize| if x > usize::MAX / 2 { len.saturating_sub(usize::MAX - x) } else { x };
+        Sum { to: place(self.to), at: place(self.at), ..self.clone() }
+    }
+
     fn holds(&self, d: &[u8], big: bool, skip: &std::ops::Range<usize>) -> bool {
-        self.bytes(d, big, skip).is_some_and(|b| d.get(self.at..self.at + b.len()) == Some(&b[..]))
+        let sum = self.placed(d.len());
+        sum.bytes(d, big, skip).is_some_and(|b| d.get(sum.at..sum.at + b.len()) == Some(&b[..]))
     }
 
     fn write(&self, d: &mut [u8], big: bool, skip: &std::ops::Range<usize>) {
-        if let Some(b) = self.bytes(d, big, skip) {
-            d[self.at..self.at + b.len()].copy_from_slice(&b);
+        let sum = self.placed(d.len());
+        if let Some(b) = sum.bytes(d, big, skip) {
+            d[sum.at..sum.at + b.len()].copy_from_slice(&b);
         }
     }
 }
@@ -335,6 +369,8 @@ impl Table {
         let mut t = Table { kind, text, sizes, big, slots: None, number, used: None, mask, cipher, copy: None, checks: vec![], sums: vec![], skip: 0..0, file_checks, file_sums };
         let mut whole = false;
         for line in text.lines().filter_map(|l| l.strip_prefix('!')) {
+            // A place, which `-4` counts from the end.
+            let end = |x: Option<&&str>| x.and_then(|x| x.strip_prefix('-').map_or_else(|| hex(Some(x)), |n| Some(usize::MAX - hex(Some(n))?)));
             let f: Vec<&'static str> = line.split('|').collect();
             let h = |i: usize| hex(f.get(i).copied());
             let n = |i: usize| f.get(i).and_then(|x| x.parse::<usize>().ok());
@@ -351,6 +387,7 @@ impl Table {
                 "used" => t.used = Some((h(1)?, h(2)?, size(3).unwrap_or(4))),
                 "mask" => t.mask = h(1)? as u8,
                 "cipher" => t.cipher = Some(Cipher::named(f.get(1)?)?),
+                "has" => checks.push(Check::Has(f.get(1)?)),
                 "any" => checks.push(Check::Any(h(1)?, h(2)?)),
                 "copy" => t.copy = Some((h(1)?, h(2)?)),
                 "text" => checks.push(Check::Is(h(1)?, f.get(2)?.as_bytes().to_vec())),
@@ -372,11 +409,12 @@ impl Table {
                         }
                         "ip" => Sum { how: How::Ip, size: 2, from: h(1)?, to: h(2)?, at: h(3)? },
                         "crc16" => Sum { how: How::Crc16, size: 2, from: h(1)?, to: h(2)?, at: h(3)? },
+                        "ccitt" => Sum { how: How::Ccitt, size: 2, from: h(1)?, to: end(f.get(2))?, at: end(f.get(3))? },
                         "crc16r" => Sum { how: How::Crc16Low { start: h(1)? as u16 }, size: 2, from: h(2)?, to: h(3)?, at: h(4)? },
                         "adler" => Sum { how: How::Adler, size: 4, from: h(1)?, to: h(2)?, at: h(3)? },
                         "crc32" | "crc32n" | "crc32m" => {
                             let with = if name == "crc32n" { u32::MAX } else { h(4).unwrap_or(0) as u32 };
-                            Sum { how: How::Crc32 { with, high_first: name == "crc32m" }, size: 4, from: h(1)?, to: h(2)?, at: h(3)? }
+                            Sum { how: How::Crc32 { with, high_first: name == "crc32m" }, size: 4, from: h(1)?, to: end(f.get(2))?, at: end(f.get(3))? }
                         }
                         "md5" | "md5r" => Sum { how: How::Md5 { reversed: name == "md5r" }, size: 16, from: h(1)?, to: h(2)?, at: h(3)? },
                         "sha1" => Sum { how: How::Sha1, size: 20, from: h(1)?, to: h(2)?, at: h(3)? },
@@ -395,6 +433,7 @@ impl Table {
         checks.iter().all(|c| match c {
             Check::Is(at, b) => s.get(*at..at + b.len()) == Some(b),
             Check::Not(at, size) => number(s, *at, *size, self.big).is_some_and(|x| x != 0),
+            Check::Has(t) => s.windows(t.len()).any(|w| w == t.as_bytes()),
             Check::Any(from, to) => s.get(*from..*to).is_some_and(|b| b.iter().any(|x| *x != 0)),
             Check::Le { at, size, max, stride, count } => (0..*count).all(|i| number(s, at + i * stride, *size, self.big).is_some_and(|x| x <= *max)),
         })
@@ -434,6 +473,7 @@ impl Table {
     fn values(&self, b: &mut Builder, slot: Option<&str>, start: usize) -> Result<(), String> {
         let mut lists: Lists = HashMap::new();
         let mut block: Vec<(String, usize)> = vec![];
+        let mut none = false;
         for line in self.text.lines().filter(|l| !l.is_empty() && !l.starts_with('!')) {
             let bad = || format!("bad line: {line}");
             if let Some(l) = line.strip_prefix('@') {
@@ -447,7 +487,17 @@ impl Table {
                 self.bag(b, slot, start, l, &lists).ok_or_else(bad)?;
                 continue;
             }
+            if let Some(l) = line.strip_prefix('?') {
+                let f: Vec<&str> = l.split('|').collect();
+                let [at, ty, max] = f[..] else { return Err(bad()) };
+                let (Some(at), Some(size), Ok(max)) = (hex(Some(at)), width(ty), max.parse::<u64>()) else { return Err(bad()) };
+                block.retain(|(_, base)| number(b.d, start + base + at, size, self.big).is_some_and(|n| (1..=max).contains(&n)));
+                // None left: the lines of the block are for nobody.
+                none = block.is_empty();
+                continue;
+            }
             if let Some(name) = line.strip_prefix('%') {
+                none = false;
                 let name = name.split('|').next().unwrap_or("");
                 f.next();
                 let (Some(at), Some(stride)) = (hex(f.next()), hex(f.next())) else {
@@ -464,8 +514,12 @@ impl Table {
             let limits = f.next().unwrap_or("");
             let copies = f.next().map(|c| c.split(',').map(|x| hex(Some(x))).collect::<Option<Vec<_>>>().ok_or_else(bad)).transpose()?.unwrap_or_default();
             let one = [(String::new(), 0)];
-            for (who, base) in if block.is_empty() { &one[..] } else { &block[..] } {
+            for (who, base) in if none { &[] } else if block.is_empty() { &one[..] } else { &block[..] } {
                 let path = format!("{who}{path}");
+                if ty.contains(['?', '*']) {
+                    flags(b, slot, &path, start + base + at, ty, self.big).ok_or_else(bad)?;
+                    continue;
+                }
                 value(b, slot, &path, start + base + at, ty, limits, &lists)?;
                 for c in &copies {
                     let p: Vec<&str> = slot.into_iter().chain(path.split('>')).collect();
@@ -498,6 +552,31 @@ impl Table {
         }
         Some(())
     }
+}
+
+/// A number that is a yes when it isn't 0 (`u8?2`), or a set of flags that go on and off together
+/// (`u32*1ff`). What the save has stays as it is until another choice is made.
+fn flags(b: &mut Builder, slot: Option<&str>, path: &str, at: usize, ty: &str, big: bool) -> Option<()> {
+    let kind = |t: &str| Some(match width(t)? {
+        1 => Kind::U8,
+        2 => Kind::U16,
+        _ => Kind::U32,
+    });
+    let p: Vec<&str> = slot.into_iter().chain(path.split('>')).collect();
+    let (ty, full, set) = match ty.split_once('?') {
+        Some((t, n)) => (t, n.parse().ok()?, false),
+        None => ty.split_once('*').and_then(|(t, n)| Some((t, hex(Some(n))? as u64, true)))?,
+    };
+    let now = number(b.d, at, width(ty)?, big)?;
+    let list: Vec<(&str, u64)> = match (set, now) {
+        (false, 0) => vec![("No", 0), ("Yes", full)],
+        (false, _) => vec![("No", 0), ("Yes", now)],
+        (true, 0) => vec![("None", 0), ("All", full)],
+        (true, _) if now & full == full => vec![("None", 0), ("All", now)],
+        (true, _) => vec![("None", 0), (crate::i18n::tx("Some"), now), ("All", full)],
+    };
+    b.pick(&p, at, kind(ty)?, &list.iter().map(|(n, v)| (n.to_string(), *v)).collect::<Vec<_>>());
+    Some(())
 }
 
 /// How many bytes a plain number type takes.
@@ -599,6 +678,10 @@ mod tests {
                 Check::Is(at, b) => d[*at..at + b.len()].copy_from_slice(b),
                 Check::Not(at, _) => d[*at] = 1,
                 Check::Any(_, to) => d[*to - 1] = 1,
+                Check::Has(t) => {
+                    let at = d.len() - t.len();
+                    d[at..].copy_from_slice(t.as_bytes());
+                }
                 Check::Le { .. } => {}
             }
         }

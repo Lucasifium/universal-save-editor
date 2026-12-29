@@ -1,0 +1,30 @@
+name = "Shox (PlayStation 2)"
+tab = "Garage"
+accent = [150, 60, 90]
+kind = "Shox save"
+markers = ["/General/Money"]
+subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change money, cars, stages, and trophies."
+
+[[sections]]
+title = "General"
+rows = [
+    ["Money", "/General/Money"],
+]
+
+[[tables]]
+title = "Stages"
+path = "/Stages"
+name = []
+cols = [["Unlocked", ""]]
+
+[[tables]]
+title = "Trophies"
+path = "/Trophies"
+name = []
+cols = [["Trophy", ""]]
+
+[[tables]]
+title = "Cars"
+path = "/Cars"
+name = []
+cols = [["Owned", ""]]

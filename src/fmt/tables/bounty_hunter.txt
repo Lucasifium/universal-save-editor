@@ -1,0 +1,23 @@
+!kind|Star Wars: Bounty Hunter save
+!size|f80
+!slots|1f0|8
+!used|0|1f0
+!is|cd|050a0a0f0505050a050f0f0f0f0a0a
+Info>Name|0|t16|-
+Progress>Levels|2c|u32*7fffe|
+Progress>Secrets|30|u32*ffffffff|
+Bounties>Pit Fight Arena|e0|u8|0..5
+Bounties>Merchant Row|e1|u8|0..10
+Bounties>Docking Bays|e2|u8|0..10
+Bounties>Entertainment District|e3|u8|0..15
+Bounties>Industrial District|e4|u8|0..5
+Bounties>Upper City|e5|u8|0..5
+Bounties>The Breakin|e6|u8|0..5
+Bounties>The Break Out|e7|u8|0..10
+Bounties>The Escape|e8|u8|0..5
+Bounties>Jungle Trek|e9|u8|0..15
+Bounties>Sebolto's Compound|ea|u8|0..15
+Bounties>The Death Stick Factory|eb|u8|0..15
+Bounties>Longo Two-Guns|ec|u8|0..15
+Bounties>Tusken Canyon|ed|u8|0..10
+Bounties>Gardulla's Palace|ee|u8|0..10
