@@ -1,9 +1,9 @@
 //! Hotline Miami 2 saves (`savedata.vfs`): small files one after the other, each as a name with
 //! its length and the data with its length, then the bytes `EF BE AD DE`. Most of them are text
 //! with one value per line: 27 lines for the scenes, a 1 for each one that is open, and one
-//! high score each.
+//! high score each. The Vita's `vfs.bin` has zeros behind that up to 8 MiB.
 
-use super::spans::{finish, read, u32_at, Kind, Span};
+use super::spans::{finish, finish_padded, read, u32_at, Kind, Span};
 use crate::tree::TreeDoc;
 use serde_json::{json, Value};
 use std::ops::Range;
@@ -73,6 +73,11 @@ fn files(d: &[u8]) -> Option<Vec<File<'_>>> {
     Some(out)
 }
 
+/// The save without the zeros a Vita file has behind it.
+fn used(d: &[u8]) -> &[u8] {
+    &d[..d.iter().rposition(|b| *b != 0).map_or(0, |n| n + 1)]
+}
+
 /// Every line of a file, which ends with a line break.
 fn lines(d: &[u8], f: &File) -> Vec<Range<usize>> {
     let mut at = f.data.start;
@@ -85,10 +90,12 @@ fn lines(d: &[u8], f: &File) -> Vec<Range<usize>> {
 }
 
 pub fn looks(d: &[u8]) -> bool {
+    let d = used(d);
     d.ends_with(&END) && files(d).is_some_and(|f| f.iter().any(|f| f.name == b"hardlevels.dat"))
 }
 
-pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
+pub fn parse(file: &[u8]) -> Result<TreeDoc, String> {
+    let d = used(file);
     let files = files(d).ok_or("not a Hotline Miami 2 save")?;
     let mut rows: Vec<Value> = SCENES.iter().map(|s| json!({ "Scene": s })).collect();
     let mut spans = vec![];
@@ -107,7 +114,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if spans.is_empty() {
         return Err("no scenes in this save".into());
     }
-    Ok(finish(d, json!({ "Scenes": rows }), spans, KIND))
+    let done = if d.len() == file.len() { finish } else { finish_padded };
+    Ok(done(file, json!({ "Scenes": rows }), spans, KIND))
 }
 
 #[cfg(test)]
@@ -150,6 +158,19 @@ mod tests {
         again.set("/Scenes/26/High score", 7200.into()).unwrap();
         again.set("/Scenes/26/Unlocked on hard", false.into()).unwrap();
         assert_eq!(again.to_bytes().unwrap(), d);
+    }
+
+    #[test]
+    fn a_vita_file_keeps_its_size() {
+        let mut d = made();
+        d.resize(4096, 0);
+        assert!(looks(&d));
+        let mut doc = parse(&d).unwrap();
+        doc.set("/Scenes/0/High score", 1_234_567.into()).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert_eq!(out.len(), 4096);
+        assert_eq!(parse(&out).unwrap().view, doc.view);
+        crate::edit_fuzz::edits_hold("vfs.bin", &d, 30);
     }
 
     #[test]

@@ -1,0 +1,23 @@
+name = "Gravity Rush 2 (PS4, decrypted saves)"
+tab = "Kat"
+accent = [200, 60, 70]
+kind = "Gravity Rush 2 save"
+markers = []
+subtitle = "data0001.bin and the files beside it, from a decrypted save. Precious gems, open mining sites and the volumes."
+tiles = [
+    ["Precious Gems", "/Status/Precious Gems"],
+]
+
+[[sections]]
+title = "Status"
+rows = [
+    ["Precious Gems", "/Status/Precious Gems"],
+    ["Music volume", "/Status/Music volume"],
+    ["Sound effects volume", "/Status/Sound effects volume"],
+]
+
+[[tables]]
+title = "Mining sites"
+path = "/Mining sites"
+name = []
+cols = [["Open", "/Open"]]

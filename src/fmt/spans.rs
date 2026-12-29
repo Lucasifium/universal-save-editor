@@ -50,6 +50,8 @@ pub struct Span {
 struct Spans {
     data: Arc<Vec<u8>>,
     spans: Vec<Span>,
+    /// The file has zeros behind the save and keeps its size.
+    padded: bool,
 }
 
 impl Backend for Spans {
@@ -84,6 +86,12 @@ impl Backend for Spans {
                 let len = u32::try_from(i64::from(old) + grown).map_err(|e| e.to_string())?;
                 out[*at..*at + 4].copy_from_slice(&len.to_le_bytes());
             }
+        }
+        if self.padded {
+            if out.iter().skip(self.data.len()).any(|b| *b != 0) {
+                return Err("the save has no room left for this".into());
+            }
+            out.resize(self.data.len(), 0);
         }
         Ok(out)
     }
@@ -160,7 +168,16 @@ pub fn read(text: &[u8], kind: Kind) -> Option<Value> {
 }
 
 pub fn finish(d: &[u8], view: Value, spans: Vec<(String, Span)>, kind: &'static str) -> TreeDoc {
+    document(d, view, spans, kind, false)
+}
+
+/// For a file of a fixed size with zeros behind the save.
+pub fn finish_padded(d: &[u8], view: Value, spans: Vec<(String, Span)>, kind: &'static str) -> TreeDoc {
+    document(d, view, spans, kind, true)
+}
+
+fn document(d: &[u8], view: Value, spans: Vec<(String, Span)>, kind: &'static str, padded: bool) -> TreeDoc {
     let editable: HashMap<String, usize> = spans.iter().enumerate().map(|(i, (p, _))| (p.clone(), i)).collect();
-    let backend = Spans { data: Arc::new(d.to_vec()), spans: spans.into_iter().map(|s| s.1).collect() };
+    let backend = Spans { data: Arc::new(d.to_vec()), spans: spans.into_iter().map(|s| s.1).collect(), padded };
     TreeDoc::new(view, editable, kind, Box::new(backend)).with_note(crate::i18n::tx("Close the game first."))
 }
