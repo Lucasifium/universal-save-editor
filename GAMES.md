@@ -1543,7 +1543,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>S</strong> (223)</summary>
+<summary><strong>S</strong> (222)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1606,7 +1606,6 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Sid Meier's Civilization VII | *Civilizations*: every civilization's gold and influence, with its leader and who plays it. The turn, age, speed, map size and difficulty are shown. |
 | Sid Meier's Colonization | *Nation*: gold, tax rate, crosses and difficulty, the size of the king's army, boycotts, and the goods and buildings of every colony |
 | Sid Meier's Pirates! | *Captain*: gold, months at sea and difficulty, your rank with each nation, specialists, hull and sail damage, ship upgrades, and the cities with their nation, soldiers and wealth |
-| Sid Meier's Pirates! | *Pirate*: gold. |
 | SIGNALIS | *Elster*: health. *Supplies*: healing items and ammunition in the bag and in storage, and the rounds in every weapon. |
 | Silent Hill 2 (2024) | *Inventory*: health, health drinks, syringes, ammunition and what is loaded in each gun |
 | Silent Hill 4: The Room | *Saves*: Henry's and Eileen's health in every slot, and the ammo and supplies in the chest |
@@ -3110,7 +3109,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>Amiga</strong> (10)</summary>
+<summary><strong>Amiga</strong> (11)</summary>
 
 | Game | Screen |
 |---|---|
@@ -3123,6 +3122,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Pools of Darkness | *Character*: experience, Hit Points, abilities and money of a character. |
 | Secret of the Silver Blades | *Character*: experience, Hit Points, abilities and money of a character. |
 | Sid Meier's Civilization | *Civilization*: gold, government, advances, the rivals' gold, and the size, food, shields and buildings of your cities. |
+| Sid Meier's Pirates! (Amiga) | *Pirate*: gold. |
 | The Dark Queen of Krynn | *Character*: experience, Hit Points, abilities and money of a character. |
 
 </details>
