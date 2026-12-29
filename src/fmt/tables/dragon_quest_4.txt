@@ -1,0 +1,12 @@
+!kind|Dragon Quest IV save
+!size|80000
+!slots|3c00|3|400
+!text|0|arte
+!is|4|5cfff70b
+!sum|u32|u8|0|3300|8
+%Characters|df0|c8|Hero=0|Ragnar=2|Alena=3|Kiryl=4|Borya=5|Torneko=6|Meena=7|Maya=8|Psaro=9
+?4|u16|65535
+Level|15|u8|1..99
+HP|4|u16|1..999|8
+MP|6|u16|0..999|a
+Experience|0|u32|-

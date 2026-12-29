@@ -1,0 +1,62 @@
+name = "Dungeon Master (Amiga)"
+tab = "Champions"
+accent = [120, 80, 50]
+kind = "Dungeon Master save"
+markers = []
+subtitle = "A saved game of the Amiga or Atari ST version. You can change the health, food, statistics, and skills of your champions."
+tiles = [
+]
+
+[[tables]]
+title = "Champions"
+path = "/Champions"
+name = []
+cols = [["Name", "/Name"], ["Health", "/Health"], ["Max health", "/Max health"], ["Stamina", "/Stamina"], ["Max stamina", "/Max stamina"], ["Mana", "/Mana"], ["Max mana", "/Max mana"], ["Food", "/Food"], ["Water", "/Water"]]
+
+[[tables]]
+title = "Champion 1: statistics"
+path = "/Champion 1/Statistics"
+name = []
+cols = [["Now", "/Now"], ["Maximum", "/Maximum"]]
+
+[[tables]]
+title = "Champion 1: skills"
+path = "/Champion 1/Experience"
+name = []
+cols = [["Experience", ""]]
+
+[[tables]]
+title = "Champion 2: statistics"
+path = "/Champion 2/Statistics"
+name = []
+cols = [["Now", "/Now"], ["Maximum", "/Maximum"]]
+
+[[tables]]
+title = "Champion 2: skills"
+path = "/Champion 2/Experience"
+name = []
+cols = [["Experience", ""]]
+
+[[tables]]
+title = "Champion 3: statistics"
+path = "/Champion 3/Statistics"
+name = []
+cols = [["Now", "/Now"], ["Maximum", "/Maximum"]]
+
+[[tables]]
+title = "Champion 3: skills"
+path = "/Champion 3/Experience"
+name = []
+cols = [["Experience", ""]]
+
+[[tables]]
+title = "Champion 4: statistics"
+path = "/Champion 4/Statistics"
+name = []
+cols = [["Now", "/Now"], ["Maximum", "/Maximum"]]
+
+[[tables]]
+title = "Champion 4: skills"
+path = "/Champion 4/Experience"
+name = []
+cols = [["Experience", ""]]

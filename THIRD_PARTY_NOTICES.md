@@ -551,6 +551,9 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [Penumbra: Overture source (limits of health and battery, read for facts)](https://github.com/FrictionalGames/PenumbraOverture) | Frictional Games | GPL-3.0 |
 | [GenomeSDK-R (Risen skill order and stack kinds, read for facts)](https://github.com/AdanosGotoman/GenomeSDK-R) | AdanosGotoman | no licence, facts only |
 | [ScummVM (save layouts and item names of Might and Magic: World of Xeen, Might and Magic I, Ultima IV, Ultima VIII, Eye of the Beholder I and II, and Lands of Lore)](https://github.com/scummvm/scummvm) | ScummVM team | GPL-3.0 |
+| [ScummVM dm engine (names and limits of the champions in Dungeon Master)](https://github.com/scummvm/scummvm) | ScummVM team | GPL-3.0 |
+| [Dungeon Master Encyclopaedia (Dungeon Master saved game layout, keys and checksums; facts only, no code)](http://dmweb.free.fr/community/documentation/file-formats/saved-game-files/) | Christophe Fontanel | facts only (file layouts, ids and names), credited |
+| [CheatDevicePS2 cheat database (places and limits of values in Devil Kings and Genji: Dawn of the Samurai, item and character names of Devil Kings)](https://github.com/root670/CheatDevicePS2) | root670 and contributors | GPL-3.0 |
 | [CnC_Renegade (Command & Conquer: Renegade save layout, read for facts)](https://github.com/electronicarts/CnC_Renegade) | Electronic Arts | GPL-3.0 |
 | [Rise of the Triad source, as kept by rottexpr (save layout)](https://github.com/LTCHIPS/rottexpr) | Apogee Software | GPL-2.0-or-later |
 | [Catacomb 3-D source (Curse of the Catacombs save layout)](https://github.com/FlatRockSoft/Catacomb3D) | Flat Rock Software | GPL-2.0-or-later |

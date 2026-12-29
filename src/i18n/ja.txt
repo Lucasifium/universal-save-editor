@@ -80727,6 +80727,303 @@ systemData (title id 01007AD00013E000)
 wiiking2.sav (title id 01002DA013484000)
 = wiiking2.sav (title id 01002DA013484000)
 
+A PlayStation 2 save, on a memory card or exported as a single file. You can change money, essence, experience, and the quantity in each item slot.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：お金、アマハガネのエッセンス、経験値、各アイテム枠の個数。
+
+Game screen: money, essence, experience, and the quantity in each item slot
+= ゲーム画面：お金、アマハガネのエッセンス、経験値、各アイテム枠の個数
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change armor, cleared missions, and weapons.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：アーマー、クリアしたミッション、武器。
+
+Game screen: armor, cleared missions, and weapons in each slot
+= ゲーム画面：各スロットのアーマー、クリアしたミッション、武器
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change the level, experience, and weapons of every character, item levels, and what is unlocked.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：各キャラクターのレベル、経験値、武器、アイテムのレベル、解放済みの要素。
+
+Game screen: the level, experience and weapons of every character, item levels, and what is unlocked
+= ゲーム画面：各キャラクターのレベル、経験値、武器、アイテムのレベル、解放済みの要素
+
+Essence of Amahagane
+= アマハガネのエッセンス
+
+Yoshitsune's experience
+= 義経の経験値
+
+Benkei's experience
+= 弁慶の経験値
+
+Infantry armor
+= 陸戦兵のアーマー
+
+Pale Wing armor
+= ペイルウイングのアーマー
+
+Hardest
+= ハーデスト
+
+Slot 1: infantry missions
+= スロット 1: 陸戦兵のミッション
+
+Slot 1: Pale Wing missions
+= スロット 1: ペイルウイングのミッション
+
+Slot 2: infantry missions
+= スロット 2: 陸戦兵のミッション
+
+Slot 2: Pale Wing missions
+= スロット 2: ペイルウイングのミッション
+
+Slot 3: infantry missions
+= スロット 3: 陸戦兵のミッション
+
+Slot 3: Pale Wing missions
+= スロット 3: ペイルウイングのミッション
+
+Slot 4: infantry missions
+= スロット 4: 陸戦兵のミッション
+
+Slot 4: Pale Wing missions
+= スロット 4: ペイルウイングのミッション
+
+Slot 5: infantry missions
+= スロット 5: 陸戦兵のミッション
+
+Slot 5: Pale Wing missions
+= スロット 5: ペイルウイングのミッション
+
+Slot 5: weapons
+= スロット 5: 武器
+
+Slot 6: infantry missions
+= スロット 6: 陸戦兵のミッション
+
+Slot 6: Pale Wing missions
+= スロット 6: ペイルウイングのミッション
+
+Slot 6: weapons
+= スロット 6: 武器
+
+Slot 7: infantry missions
+= スロット 7: 陸戦兵のミッション
+
+Slot 7: Pale Wing missions
+= スロット 7: ペイルウイングのミッション
+
+Slot 7: weapons
+= スロット 7: 武器
+
+Slot 8: infantry missions
+= スロット 8: 陸戦兵のミッション
+
+Slot 8: Pale Wing missions
+= スロット 8: ペイルウイングのミッション
+
+Slot 8: weapons
+= スロット 8: 武器
+
+Lands
+= 領地
+
+Character gallery
+= キャラクターギャラリー
+
+Last music tracks
+= 最後の楽曲
+
+Weapon 5
+= 武器5
+
+Weapon 6
+= 武器6
+
+Champions
+= チャンピオン
+
+Champion 1: statistics
+= チャンピオン 1: 能力値
+
+Champion 1: skills
+= チャンピオン 1: スキル
+
+Champion 2: statistics
+= チャンピオン 2: 能力値
+
+Champion 2: skills
+= チャンピオン 2: スキル
+
+Champion 3: statistics
+= チャンピオン 3: 能力値
+
+Champion 3: skills
+= チャンピオン 3: スキル
+
+Champion 4: statistics
+= チャンピオン 4: 能力値
+
+Champion 4: skills
+= チャンピオン 4: スキル
+
+A saved game of the Amiga or Atari ST version. You can change the health, food, statistics, and skills of your champions.
+= AmigaまたはAtari ST版のセーブデータ。変更できる項目：チャンピオンの体力、食料、能力値、スキル。
+
+Game screen: health, food, statistics, and skills of the champions, from the Amiga and Atari ST versions
+= ゲーム画面：チャンピオンの体力、食料、能力値、スキル（Amiga版とAtari ST版）
+
+The save disk of the emulator, or the file copied off it
+= エミュレーターのセーブディスク、またはそこから取り出したファイル
+
+Priest
+= 僧侶
+
+Swing
+= スイング
+
+Thrust
+= 突き
+
+Club
+= こん棒
+
+Fight
+= 戦う
+
+Shoot
+= 射撃
+
+Identify
+= 鑑定
+
+Defend
+= 防御
+
+Anti-magic
+= 魔法防御
+
+Anti-fire
+= 炎防御
+
+Game screen: gold and every character's level, HP and AP
+= ゲーム画面: ゴールド、全キャラクターのレベル、HP、AP
+
+Game screen: gold and every character's level and HP
+= ゲーム画面: ゴールド、全キャラクターのレベル、HP
+
+Game screen: every character's level, HP and MP
+= ゲーム画面: 全キャラクターのレベル、HP、MP
+
+Game screen: gold and every character's level, HP and MP
+= ゲーム画面: ゴールド、全キャラクターのレベル、HP、MP
+
+Game screen: gold, experience, HP, MP, herbs, keys, items and equipment
+= ゲーム画面: ゴールド、経験値、HP、MP、やくそう、鍵、アイテム、装備
+
+Game screen: every character's level, HP, MP, stats and items
+= ゲーム画面: 全キャラクターのレベル、HP、MP、能力値、アイテム
+
+Game screen: money, the bank and every character's level, HP, PP and stats
+= ゲーム画面: お金、預金、全キャラクターのレベル、HP、PP、能力値
+
+Game screen: gold, level, experience, HP, MP, strength and defense
+= ゲーム画面: ゴールド、レベル、経験値、HP、MP、ちから、防御
+
+Game screen: both survivors' health, stamina, water and food
+= ゲーム画面: 2人の生存者の体力、スタミナ、水分、満腹度
+
+Game screen: all four currencies, every character's level, experience and HP, items, weapons, alchemy, charms, and a Max crafting materials button for the ingredients
+= ゲーム画面: 4種類の通貨、全キャラクターのレベル、経験値、HP、アイテム、武器、錬金術、お守り、すべての材料を最大にするボタン
+
+Game screen: gems and HP
+= ゲーム画面: ジェム、HP
+
+Game screen: gems, level, HP, strength, defense and luck
+= ゲーム画面: ジェム、レベル、HP、ちから、防御、運
+
+Game screen: the weapons and ammunition carried
+= ゲーム画面: 所持している武器と弾薬
+
+A Super Nintendo save from an emulator or a cartridge.
+= エミュレーターまたはカートリッジのスーパーファミコンのセーブデータ。
+
+A NES save from an emulator or a cartridge.
+= エミュレーターまたはカートリッジのファミコンのセーブデータ。
+
+Slot 1: ingredients
+= スロット 1: 材料
+
+Slot 1: alchemy
+= スロット 1: 錬金術
+
+Slot 1: charms
+= スロット 1: お守り
+
+Slot 1: hero items
+= スロット 1: 勇者のアイテム
+
+Slot 1: prince items
+= スロット 1: 王子のアイテム
+
+Slot 1: princess items
+= スロット 1: 王女のアイテム
+
+Slot 2: ingredients
+= スロット 2: 材料
+
+Slot 2: alchemy
+= スロット 2: 錬金術
+
+Slot 2: charms
+= スロット 2: お守り
+
+Slot 2: hero items
+= スロット 2: 勇者のアイテム
+
+Slot 2: prince items
+= スロット 2: 王子のアイテム
+
+Slot 2: princess items
+= スロット 2: 王女のアイテム
+
+Slot 3: ingredients
+= スロット 3: 材料
+
+Slot 3: alchemy
+= スロット 3: 錬金術
+
+Slot 3: charms
+= スロット 3: お守り
+
+Slot 3: hero items
+= スロット 3: 勇者のアイテム
+
+Slot 3: prince items
+= スロット 3: 王子のアイテム
+
+Slot 3: princess items
+= スロット 3: 王女のアイテム
+
+Slot 4: ingredients
+= スロット 4: 材料
+
+Slot 4: alchemy
+= スロット 4: 錬金術
+
+Slot 4: charms
+= スロット 4: お守り
+
+Magic keys
+= まほうのカギ
+
+Talons
+= タロン
+
+Jewels
+= ジュエル
+
+Raises every alchemy ingredient to 99, the most the game lets you carry.
+= すべての錬金術の材料を、ゲームで持てる上限の99にします。
+
 .300 rifle rounds
 = .300ライフル弾
 

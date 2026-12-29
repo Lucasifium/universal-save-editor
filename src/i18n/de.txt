@@ -80726,6 +80726,303 @@ systemData (title id 01007AD00013E000)
 wiiking2.sav (title id 01002DA013484000)
 = wiiking2.sav (Title-ID 01002DA013484000)
 
+A PlayStation 2 save, on a memory card or exported as a single file. You can change money, essence, experience, and the quantity in each item slot.
+= Ein PlayStation-2-Spielstand, auf einer Speicherkarte oder als einzelne Datei exportiert. Änderbar sind: Geld, Essenz, Erfahrung, Anzahl in jedem Gegenstandsplatz.
+
+Game screen: money, essence, experience, and the quantity in each item slot
+= Spielansicht: Geld, Essenz, Erfahrung, Anzahl in jedem Gegenstandsplatz
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change armor, cleared missions, and weapons.
+= Ein PlayStation-2-Spielstand, auf einer Speicherkarte oder als einzelne Datei exportiert. Änderbar sind: Rüstung, abgeschlossene Missionen, Waffen.
+
+Game screen: armor, cleared missions, and weapons in each slot
+= Spielansicht: Rüstung, abgeschlossene Missionen und Waffen in jedem Speicherplatz
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change the level, experience, and weapons of every character, item levels, and what is unlocked.
+= Ein PlayStation-2-Spielstand, auf einer Speicherkarte oder als einzelne Datei exportiert. Änderbar sind: Stufe, Erfahrung und Waffen aller Charaktere, Gegenstandsstufen, Freischaltungen.
+
+Game screen: the level, experience and weapons of every character, item levels, and what is unlocked
+= Spielansicht: Stufe, Erfahrung und Waffen aller Charaktere, Gegenstandsstufen, Freischaltungen
+
+Essence of Amahagane
+= Amahagane-Essenz
+
+Yoshitsune's experience
+= Erfahrung von Yoshitsune
+
+Benkei's experience
+= Erfahrung von Benkei
+
+Infantry armor
+= Rüstung der Infanterie
+
+Pale Wing armor
+= Rüstung von Pale Wing
+
+Hardest
+= Am schwersten
+
+Slot 1: infantry missions
+= Speicherplatz 1: Infanterie-Missionen
+
+Slot 1: Pale Wing missions
+= Speicherplatz 1: Pale-Wing-Missionen
+
+Slot 2: infantry missions
+= Speicherplatz 2: Infanterie-Missionen
+
+Slot 2: Pale Wing missions
+= Speicherplatz 2: Pale-Wing-Missionen
+
+Slot 3: infantry missions
+= Speicherplatz 3: Infanterie-Missionen
+
+Slot 3: Pale Wing missions
+= Speicherplatz 3: Pale-Wing-Missionen
+
+Slot 4: infantry missions
+= Speicherplatz 4: Infanterie-Missionen
+
+Slot 4: Pale Wing missions
+= Speicherplatz 4: Pale-Wing-Missionen
+
+Slot 5: infantry missions
+= Speicherplatz 5: Infanterie-Missionen
+
+Slot 5: Pale Wing missions
+= Speicherplatz 5: Pale-Wing-Missionen
+
+Slot 5: weapons
+= Speicherplatz 5: Waffen
+
+Slot 6: infantry missions
+= Speicherplatz 6: Infanterie-Missionen
+
+Slot 6: Pale Wing missions
+= Speicherplatz 6: Pale-Wing-Missionen
+
+Slot 6: weapons
+= Speicherplatz 6: Waffen
+
+Slot 7: infantry missions
+= Speicherplatz 7: Infanterie-Missionen
+
+Slot 7: Pale Wing missions
+= Speicherplatz 7: Pale-Wing-Missionen
+
+Slot 7: weapons
+= Speicherplatz 7: Waffen
+
+Slot 8: infantry missions
+= Speicherplatz 8: Infanterie-Missionen
+
+Slot 8: Pale Wing missions
+= Speicherplatz 8: Pale-Wing-Missionen
+
+Slot 8: weapons
+= Speicherplatz 8: Waffen
+
+Lands
+= Länder
+
+Character gallery
+= Charaktergalerie
+
+Last music tracks
+= Letzte Musikstücke
+
+Weapon 5
+= Waffe 5
+
+Weapon 6
+= Waffe 6
+
+Champions
+= Champions
+
+Champion 1: statistics
+= Champion 1: Attribute
+
+Champion 1: skills
+= Champion 1: Fertigkeiten
+
+Champion 2: statistics
+= Champion 2: Attribute
+
+Champion 2: skills
+= Champion 2: Fertigkeiten
+
+Champion 3: statistics
+= Champion 3: Attribute
+
+Champion 3: skills
+= Champion 3: Fertigkeiten
+
+Champion 4: statistics
+= Champion 4: Attribute
+
+Champion 4: skills
+= Champion 4: Fertigkeiten
+
+A saved game of the Amiga or Atari ST version. You can change the health, food, statistics, and skills of your champions.
+= Ein Spielstand der Amiga- oder Atari-ST-Version. Änderbar sind: Gesundheit, Nahrung, Attribute und Fertigkeiten der Champions.
+
+Game screen: health, food, statistics, and skills of the champions, from the Amiga and Atari ST versions
+= Spielansicht: Gesundheit, Nahrung, Attribute und Fertigkeiten der Champions, für die Amiga- und Atari-ST-Version
+
+The save disk of the emulator, or the file copied off it
+= Die Speicherdiskette des Emulators oder die davon kopierte Datei
+
+Priest
+= Priester
+
+Swing
+= Schwingen
+
+Thrust
+= Stechen
+
+Club
+= Keule
+
+Fight
+= Kämpfen
+
+Shoot
+= Schießen
+
+Identify
+= Identifizieren
+
+Defend
+= Verteidigen
+
+Anti-magic
+= Magieschutz
+
+Anti-fire
+= Feuerschutz
+
+Game screen: gold and every character's level, HP and AP
+= Spielansicht: Gold und Stufe, HP und AP jeder Figur
+
+Game screen: gold and every character's level and HP
+= Spielansicht: Gold und Stufe und HP jeder Figur
+
+Game screen: every character's level, HP and MP
+= Spielansicht: Stufe, HP und MP jeder Figur
+
+Game screen: gold and every character's level, HP and MP
+= Spielansicht: Gold und Stufe, HP und MP jeder Figur
+
+Game screen: gold, experience, HP, MP, herbs, keys, items and equipment
+= Spielansicht: Gold, Erfahrung, HP, MP, Kräuter, Schlüssel, Gegenstände und Ausrüstung
+
+Game screen: every character's level, HP, MP, stats and items
+= Spielansicht: Stufe, HP, MP, Werte und Gegenstände jeder Figur
+
+Game screen: money, the bank and every character's level, HP, PP and stats
+= Spielansicht: Geld, das Bankguthaben und Stufe, HP, PP und Werte jeder Figur
+
+Game screen: gold, level, experience, HP, MP, strength and defense
+= Spielansicht: Gold, Stufe, Erfahrung, HP, MP, Stärke und Verteidigung
+
+Game screen: both survivors' health, stamina, water and food
+= Spielansicht: Gesundheit, Ausdauer, Wasser und Nahrung beider Überlebender
+
+Game screen: all four currencies, every character's level, experience and HP, items, weapons, alchemy, charms, and a Max crafting materials button for the ingredients
+= Spielansicht: alle vier Währungen, Stufe, Erfahrung und HP jeder Figur, Gegenstände, Waffen, Alchemie, Amulette und eine Schaltfläche, die alle Zutaten auf das Maximum setzt
+
+Game screen: gems and HP
+= Spielansicht: Edelsteine und HP
+
+Game screen: gems, level, HP, strength, defense and luck
+= Spielansicht: Edelsteine, Stufe, HP, Stärke, Verteidigung und Glück
+
+Game screen: the weapons and ammunition carried
+= Spielansicht: Waffen und Munition im Besitz
+
+A Super Nintendo save from an emulator or a cartridge.
+= Ein Super-Nintendo-Spielstand aus einem Emulator oder von einem Modul.
+
+A NES save from an emulator or a cartridge.
+= Ein NES-Spielstand aus einem Emulator oder von einem Modul.
+
+Slot 1: ingredients
+= Speicherplatz 1: Zutaten
+
+Slot 1: alchemy
+= Speicherplatz 1: Alchemie
+
+Slot 1: charms
+= Speicherplatz 1: Amulette
+
+Slot 1: hero items
+= Speicherplatz 1: Gegenstände des Helden
+
+Slot 1: prince items
+= Speicherplatz 1: Gegenstände des Prinzen
+
+Slot 1: princess items
+= Speicherplatz 1: Gegenstände der Prinzessin
+
+Slot 2: ingredients
+= Speicherplatz 2: Zutaten
+
+Slot 2: alchemy
+= Speicherplatz 2: Alchemie
+
+Slot 2: charms
+= Speicherplatz 2: Amulette
+
+Slot 2: hero items
+= Speicherplatz 2: Gegenstände des Helden
+
+Slot 2: prince items
+= Speicherplatz 2: Gegenstände des Prinzen
+
+Slot 2: princess items
+= Speicherplatz 2: Gegenstände der Prinzessin
+
+Slot 3: ingredients
+= Speicherplatz 3: Zutaten
+
+Slot 3: alchemy
+= Speicherplatz 3: Alchemie
+
+Slot 3: charms
+= Speicherplatz 3: Amulette
+
+Slot 3: hero items
+= Speicherplatz 3: Gegenstände des Helden
+
+Slot 3: prince items
+= Speicherplatz 3: Gegenstände des Prinzen
+
+Slot 3: princess items
+= Speicherplatz 3: Gegenstände der Prinzessin
+
+Slot 4: ingredients
+= Speicherplatz 4: Zutaten
+
+Slot 4: alchemy
+= Speicherplatz 4: Alchemie
+
+Slot 4: charms
+= Speicherplatz 4: Amulette
+
+Magic keys
+= Magische Schlüssel
+
+Talons
+= Krallen
+
+Jewels
+= Juwelen
+
+Raises every alchemy ingredient to 99, the most the game lets you carry.
+= Setzt jede Alchemiezutat auf 99, mehr lässt das Spiel nicht zu.
+
 .300 rifle rounds
 = .300-Gewehrpatronen
 
