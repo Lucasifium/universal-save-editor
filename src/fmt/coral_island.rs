@@ -62,7 +62,7 @@ mod tests {
 
     fn save(inner: &[u8]) -> Vec<u8> {
         let body = [&(inner.len() as u32).to_le_bytes(), inner].concat();
-        let packed = sat_pack(&SatInfo { header: vec![], r2: false, version: 0, max: 1 << 17 }, &body).unwrap();
+        let packed = sat_pack(&SatInfo { header: vec![], r2: false, version: 0, max: 1 << 17, rest: vec![] }, &body).unwrap();
         let n = packed.len() as u32;
         let head = [b"GVAS".to_vec(), vec![1; 30], NAME.to_vec(), s("ArrayProperty"), (n + 4).to_le_bytes().to_vec(), vec![0; 4], s("ByteProperty"), vec![0]].concat();
         [head, n.to_le_bytes().to_vec(), packed, s("None"), vec![0; 4]].concat()
