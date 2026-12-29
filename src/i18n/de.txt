@@ -76902,6 +76902,66 @@ Game screen: money and items
 Game screen: toilet paper and premium coins
 = Spielansicht: Toilettenpapier und Premiummünzen
 
+Game screen: the player's name, the campaign difficulty, and the best score and number of plays of every mission
+= Spielansicht: der Name des Spielers, der Schwierigkeitsgrad der Kampagne sowie Bestwertung und Anzahl der Versuche jeder Mission
+
+Game screen: money, the driver's name, and the scores of every event
+= Spielansicht: Geld, der Name des Fahrers und die Punktzahlen jedes Events
+
+Game screen: gold, and the experience, health and attributes of the hero and every companion
+= Spielansicht: Gold sowie Erfahrung, Gesundheit und Attribute des Helden und aller Begleiter
+
+Game screen: money, items, and every character's health and magic
+= Spielansicht: Geld, Gegenstände sowie Gesundheit und Magie jedes Charakters
+
+The player file in Documents\\Battlestations-Pacific\\save. IJN missions are the Japanese campaign, USN missions the American one. Close the game first.
+= Die Datei player in Documents\\Battlestations-Pacific\\save. IJN-Missionen gehören zur japanischen Kampagne, USN-Missionen zur amerikanischen. Schließe zuerst das Spiel.
+
+0000000N.prfl in Documents\\My Games\\Clutch\\profiles. Close the game first.
+= 0000000N.prfl in Documents\\My Games\\Clutch\\profiles. Schließe zuerst das Spiel.
+
+slot0_<number> in Steam\\userdata\\<account>\\325600\\remote. Close the game first.
+= slot0_<number> in Steam\\userdata\\<account>\\325600\\remote. Schließe zuerst das Spiel.
+
+saveNN.pak in the game's save folder. The money and items of the party you are playing, and everyone's health and magic. Close the game first.
+= saveNN.pak im Speicherordner des Spiels. Geld und Gegenstände der Gruppe, mit der du spielst, und Gesundheit und Magie aller Charaktere. Schließe zuerst das Spiel.
+
+Judgment
+= Urteilskraft
+
+Other parties
+= Andere Gruppen
+
+party {0}
+= Gruppe {0}
+
+Facility materials
+= Anlagenmaterial
+
+Weapon materials
+= Waffenmaterial
+
+Weapon compatibility
+= Waffenkompatibilität
+
+Dive
+= Sturzflug
+
+Shadow Sprint
+= Schattensprint
+
+save.dat in Documents\\TecmoKoei\\Dynasty Warriors 8\\Savedata. Close the game first.
+= save.dat in Documents\\TecmoKoei\\Dynasty Warriors 8\\Savedata. Schließe zuerst das Spiel.
+
+Close the emulator first. Health is in eighths of a heart, so 24 is three hearts. Only the first file is shown. The save is kept twice in the file; both copies and the file's check are written.
+= Schließe zuerst den Emulator. Die Gesundheit zählt in Achteln eines Herzens, 24 sind also drei Herzen. Nur die erste Datei wird angezeigt. Der Spielstand steht zweimal in der Datei; beide Kopien und die Prüfsumme der Datei werden geschrieben.
+
+An emulator's 8 KiB .sav save. The first file: hearts, magic, rupees, bombs and arrows, the sword, shield, tunic and the items.
+= Ein 8-KiB-.sav-Spielstand eines Emulators. Die erste Datei: Herzen, Magie, Rubine, Bomben und Pfeile, Schwert, Schild, Tunika und die Gegenstände.
+
+Game screen: hearts, magic, rupees, bombs, arrows and items of the first file
+= Spielansicht: Herzen, Magie, Rubine, Bomben, Pfeile und Gegenstände der ersten Datei
+
 Ankhs
 = Ankhs
 
@@ -77159,6 +77219,20 @@ Knowledge points
 
 Fiona
 = Fiona
+
+# src/fmt/pc/naruto_storm.rs
+
+storm3.s or storm3trilogy.S from Steam\userdata\<account>\234670\remote. Your Ryo. Close the game first.
+= storm3.s oder storm3trilogy.S aus Steam\userdata\<account>\234670\remote. Deine Ryo. Schließe zuerst das Spiel.
+
+stormr.s from Steam\userdata\<account>\272510\remote. Your Ryo and medals. Close the game first.
+= stormr.s aus Steam\userdata\<account>\272510\remote. Deine Ryo und Medaillen. Schließe zuerst das Spiel.
+
+Game screen: Ryo
+= Spielansicht: Ryo
+
+Game screen: Ryo and medals
+= Spielansicht: Ryo und Medaillen
 
 Game screen: items
 = Spielansicht: Gegenstände

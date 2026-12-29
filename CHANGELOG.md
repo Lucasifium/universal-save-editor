@@ -2,19 +2,10 @@
 
 ## Unreleased
 
-- New game: Tales from the Borderlands (Fiona's money and items, and what happened in each episode).
-- New game: The Wolf Among Us (what happened in each episode).
-- New game: Batman: The Telltale Series (what happened in each episode).
-- New game: Minecraft: Story Mode (what happened in each episode).
-- New game: Minecraft: Story Mode - Season Two (what happened in each episode).
-- New game: The Walking Dead: Season Two (what happened in each episode, and the items carried).
-- New game: TFC: The Fertile Crescent (timber, clay, metal and knowledge points of every player).
-- New game: King's Quest VI: Heir Today, Gone Tomorrow (score and items carried).
-- New game: Laura Bow in The Dagger of Amon Ra (items carried).
-- New game: Leisure Suit Larry 5: Passionate Patti Does a Little Undercover Work (score and items carried).
-- New game: Leisure Suit Larry 6: Shape Up or Slip Out! (score and items carried).
-- New game: Space Quest IV: Roger Wilco and the Time Rippers (score and items carried).
-- New game: Space Quest V: The Next Mutation (score and items carried).
+- New game: Battlestations: Pacific (difficulty, and the best score of every mission).
+- New game: Clutch (money).
+- New game: Sword Coast Legends (gold, and the experience, health and attributes of the hero and companions).
+- New game: Wind Fantasy 2 aLIVE (money, items, health and magic).
 - New game: Dynasty Warriors 3: Xtreme Legends for the PlayStation 2 (items).
 - New game: Dynasty Warriors 4: Xtreme Legends for the PlayStation 2 (every officer's stats and points, weapon experience, items, gold, bodyguard points).
 - New game: Dynasty Warriors 5: Empires for the PlayStation 2 (items and stats of the officers you created).
@@ -37,6 +28,21 @@
 - New game: Time Stalkers for the Dreamcast (gold).
 - New game: Viewtiful Joe 2 for the PlayStation 2 (health and VFX gauge, V-Boomerangs and bombs).
 - New game: Champions of Norrath for the PlayStation 2 (gold, attribute points, strength, intelligence, dexterity and stamina, health and mana).
+- Dynasty Warriors 8: Xtreme Legends: saves of another PC release open too.
+- New game: The Legend of Zelda: A Link to the Past & Four Swords for Game Boy Advance (hearts, magic, rupees, bombs, arrows and items).
+- New game: Tales from the Borderlands (Fiona's money and items, and what happened in each episode).
+- New game: The Wolf Among Us (what happened in each episode).
+- New game: Batman: The Telltale Series (what happened in each episode).
+- New game: Minecraft: Story Mode (what happened in each episode).
+- New game: Minecraft: Story Mode - Season Two (what happened in each episode).
+- New game: The Walking Dead: Season Two (what happened in each episode, and the items carried).
+- New game: TFC: The Fertile Crescent (timber, clay, metal and knowledge points of every player).
+- New game: King's Quest VI: Heir Today, Gone Tomorrow (score and items carried).
+- New game: Laura Bow in The Dagger of Amon Ra (items carried).
+- New game: Leisure Suit Larry 5: Passionate Patti Does a Little Undercover Work (score and items carried).
+- New game: Leisure Suit Larry 6: Shape Up or Slip Out! (score and items carried).
+- New game: Space Quest IV: Roger Wilco and the Time Rippers (score and items carried).
+- New game: Space Quest V: The Next Mutation (score and items carried).
 - Gabriel Knight: Sins of the Fathers: saves of the first 1993 release open too.
 - New game: Aliens versus Predator 2 (health, armor and ammo).
 - New game: Aliens versus Predator 2: Primal Hunt (health, armor and ammo).
@@ -80,6 +86,8 @@
 - New screen: Lands of Lore: The Throne of Chaos (hit points, magic, skill levels and experience of the party).
 - New screen: Eye of the Beholder II: The Legend of Darkmoon (hit points, food, level, experience, attributes and alignment of every character).
 - New screen: Moria (gold, experience, hit points, mana and attributes).
+- New game: Naruto Shippuden: Ultimate Ninja Storm 3 Full Burst (Ryo).
+- New game: Naruto Shippuden: Ultimate Ninja Storm Revolution (Ryo and medals).
 - New game: Aporia: Beyond the Valley (the energy of the vial).
 - New game: Codename: Iceman (score and carried items).
 - New game: Commander Keen: Invasion of the Vorticons (lives, ammo, score, ship parts and finished levels).
