@@ -1,10 +1,10 @@
 # Texts of the translated website pages (src/site/lang.rs). English line, "= " translation, blank line.
 
-Free offline save editor for PC and console games: change money, items and stats in the saves of {0}+ games. Nothing is uploaded, and every save is backed up first.
-= Éditeur de sauvegardes gratuit et hors ligne pour les jeux PC et console : modifiez l'argent, les objets et les statistiques de {0}+ jeux. Rien n'est envoyé en ligne et chaque sauvegarde est copiée avant d'être modifiée.
+Free offline save editor: change money, items and stats in the saves of {0}+ PC games and {1}+ console games. Nothing is uploaded, and every save is backed up first.
+= Éditeur de sauvegardes gratuit et hors ligne : modifiez l'argent, les objets et les statistiques dans les sauvegardes de {0}+ jeux PC et {1}+ jeux console. Rien n'est envoyé en ligne et chaque sauvegarde est copiée avant d'être modifiée.
 
-Free offline save editor for {0}+ games | Universal Save Editor
-= Éditeur de sauvegardes gratuit et hors ligne pour {0}+ jeux | Universal Save Editor
+Free offline save editor for {0}+ PC games and {1}+ console games | Universal Save Editor
+= Éditeur de sauvegardes gratuit et hors ligne pour {0}+ jeux PC et {1}+ jeux console | Universal Save Editor
 
 The {0} screen in Universal Save Editor, with a save open
 = L'écran de {0} dans Universal Save Editor, avec une sauvegarde ouverte
@@ -24,8 +24,8 @@ Can I use edited saves online?
 Does it cost anything?
 = Est-ce payant ?
 
-Free offline save editor for {0}+ games
-= Éditeur de sauvegardes gratuit et hors ligne pour {0}+ jeux
+Free offline save editor for {0}+ PC games and {1}+ console games
+= Éditeur de sauvegardes gratuit et hors ligne pour {0}+ jeux PC et {1}+ jeux console
 
 Offline
 = Hors ligne
@@ -54,8 +54,8 @@ How the save manager works
 What is a save editor?
 = Qu'est-ce qu'un éditeur de sauvegardes ?
 
-A save editor opens the file a game writes when you save and lets you change what is stored in it: money, experience, items, stats, unlocks. Games keep their saves in many formats, often compressed, encrypted or guarded by a checksum, so each one needs its own handling. Universal Save Editor does that for {0}+ games in one program and writes the file back the way the game expects it.
-= Un éditeur de sauvegardes ouvre le fichier qu'un jeu écrit quand vous enregistrez et vous permet de modifier son contenu : argent, expérience, objets, statistiques, déblocages. Les jeux utilisent de nombreux formats, souvent compressés, chiffrés ou protégés par une somme de contrôle, et chacun demande donc un traitement particulier. Universal Save Editor s'en charge pour {0}+ jeux dans un seul programme et réécrit le fichier comme le jeu l'attend.
+A save editor opens the file a game writes when you save and lets you change what is stored in it: money, experience, items, stats, unlocks. Games keep their saves in many formats, often compressed, encrypted or guarded by a checksum, so each one needs its own handling. Universal Save Editor does that for {0}+ PC games and {1}+ console games in one program and writes the file back the way the game expects it.
+= Un éditeur de sauvegardes ouvre le fichier qu'un jeu écrit quand vous enregistrez et vous permet de modifier son contenu : argent, expérience, objets, statistiques, déblocages. Les jeux utilisent de nombreux formats, souvent compressés, chiffrés ou protégés par une somme de contrôle, et chacun demande donc un traitement particulier. Universal Save Editor s'en charge pour {0}+ jeux PC et {1}+ jeux console dans un seul programme et réécrit le fichier comme le jeu l'attend.
 
 How to edit a save file
 = Comment modifier un fichier de sauvegarde
@@ -81,8 +81,8 @@ Popular games
 Game screen
 = Écran de jeu
 
-See all {0} supported games (English)
-= Voir les {0} jeux pris en charge (en anglais)
+See all {0}+ PC games and {1}+ console games (English)
+= Voir les {0}+ jeux PC et {1}+ jeux console (en anglais)
 
 No game on the list? The editor can still open saves of games that aren't listed: try it, or <a href="{0}">ask for the game</a>.
 = Votre jeu n'est pas dans la liste ? L'éditeur peut aussi ouvrir des sauvegardes de jeux non listés : essayez, ou <a href="{0}">demandez le jeu</a>.
@@ -135,8 +135,8 @@ Source code on GitHub
 Code signing policy
 = Politique de signature du code
 
-Universal Save Editor: free, offline save editor for {0}+ games
-= Universal Save Editor : éditeur de sauvegardes gratuit et hors ligne pour {0}+ jeux
+Universal Save Editor: free, offline save editor for {0}+ PC games and {1}+ console games
+= Universal Save Editor : éditeur de sauvegardes gratuit et hors ligne pour {0}+ jeux PC et {1}+ jeux console
 
 Download for Windows
 = Télécharger pour Windows

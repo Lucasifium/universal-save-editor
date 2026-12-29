@@ -39912,8 +39912,8 @@ Common places emulators and games keep save files:
 Common places games keep save files on this PC:
 = この PC でゲームがセーブデータを置く主な場所：
 
-{0} games, {1} of them with a screen of their own: Elden Ring, Baldur's Gate, Mass Effect, Final Fantasy, Stardew Valley, Terraria, Cyberpunk 2077 and many more · Pokémon Gen I–III (emulator saves) · {2}
-= {0} 本のゲーム（うち {1} 本は専用画面あり）：Elden Ring、Baldur's Gate、Mass Effect、Final Fantasy、Stardew Valley、Terraria、Cyberpunk 2077 など · ポケモン第1～3世代（エミュレーターのセーブ） · {2}
+Supports {0}+ PC games and {1}+ console games, {2} of them with a screen of their own: Elden Ring, Baldur's Gate, Mass Effect, Final Fantasy, Stardew Valley, Terraria, Cyberpunk 2077 and many more · Pokémon Gen I–III (emulator saves) · {3}
+= PCゲーム{0}本以上と家庭用ゲーム{1}本以上に対応（うち {2} 本は専用画面あり）：Elden Ring、Baldur's Gate、Mass Effect、Final Fantasy、Stardew Valley、Terraria、Cyberpunk 2077 など · ポケモン第1～3世代（エミュレーターのセーブ） · {3}
 
 the full list is on the website
 = 全一覧はウェブサイトにあります
@@ -70866,8 +70866,8 @@ Careers and sandboxes from %USERPROFILE%\Saved Games\Frontier Developments\Juras
 Chitose
 = 千歳
 
-CommanderSlot000.sav from %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames. The officers of your station: their trait, missions, years of service and stress. Stress runs from 0 to 1 and is only in the file for officers who have some. Close the game first.
-= %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames の CommanderSlot000.sav。署の隊員の特性、任務数、勤続年数、ストレス。ストレスは 0 から 1 で、たまっている隊員の分だけがファイルにあります。先にゲームを閉じてください。
+CommanderSlot000.sav from %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames. The officers of your station: their trait, missions, years of service and stress. Stress runs from 0 to 1 and is only in the file for officers who have some. A file with the game's checksum in it opens for viewing only. Close the game first.
+= %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames の CommanderSlot000.sav。署の隊員の特性、任務数、勤続年数、ストレス。ストレスは 0 から 1 で、たまっている隊員の分だけがファイルにあります。ゲームのチェックサムが入ったファイルは表示のみです。先にゲームを閉じてください。
 
 Crazy Delivery, course {0}
 = クレイジーデリバリー、コース {0}
@@ -70887,8 +70887,8 @@ Game screen: every character's traits and trait points, archetype levels, materi
 Game screen: money, the upgrades of the Goromaru and the best scores of the minigames. The save is decrypted, with its checksum kept right
 = ゲーム画面: 所持金、ゴロー丸の強化、ミニゲームのベストスコア。セーブは復号して開き、チェックサムも正しく保たれます
 
-Game screen: the best rating, best time and times completed of every mission (LevelStats.sav), and the missions and grades that open rewards (MetaGameProfile.sav). Commander mode (CommanderSlot000.sav): every officer's trait, missions, years of service and stress
-= ゲーム画面: 各ミッションの最高評価、最短時間、クリア回数 (LevelStats.sav) と、報酬を開放するミッションと評価 (MetaGameProfile.sav)。指揮官モード (CommanderSlot000.sav): 各隊員の特性、任務数、勤続年数、ストレス
+Game screen: the best rating, best time and times completed of every mission (LevelStats.sav), and the missions and grades that open rewards (MetaGameProfile.sav). Commander mode (CommanderSlot000.sav): every officer's trait, missions, years of service and stress (a file with the game's checksum in it can only be viewed)
+= ゲーム画面: 各ミッションの最高評価、最短時間、クリア回数 (LevelStats.sav) と、報酬を開放するミッションと評価 (MetaGameProfile.sav)。指揮官モード (CommanderSlot000.sav): 各隊員の特性、任務数、勤続年数、ストレス（ゲームのチェックサムが入ったファイルは表示のみ）
 
 Game screen: the best score and best time of every mission, on normal and on hard. The save's encryption and checksum are redone on write
 = ゲーム画面: 各ミッションのベストスコアとベストタイム（ノーマルとハード）。セーブの暗号化とチェックサムは書き込み時にやり直されます
@@ -71009,6 +71009,9 @@ profile.sav from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, in the folder named af
 
 save_0.sav, save_1.sav and so on from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, in the folder named after your account: one file for each character. Shows the places, bosses and items that the campaign and the adventure rolled, and the area each is in. A new difficulty counts for the world as it is, without a new roll. Close the game first.
 = %LOCALAPPDATA%\Remnant2\Saved\SaveGames のアカウント名のフォルダーにある save_0.sav、save_1.sav など。キャラクターごとに 1 ファイルです。キャンペーンとアドベンチャーで抽選された場所、ボス、アイテムと、それぞれのエリアを表示します。難易度を変えると、抽選し直さずに今の世界にそのまま適用されます。先にゲームを閉じてください。
+
+This commander file has a checksum from the game that the editor can't work out again, so it opens for viewing only.
+= この指揮官ファイルにはエディターで計算し直せないゲームのチェックサムが入っているため、表示のみできます。
 
 Attack bonus
 = 攻撃ボーナス

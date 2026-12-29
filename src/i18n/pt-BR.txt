@@ -39915,8 +39915,8 @@ Common places emulators and games keep save files:
 Common places games keep save files on this PC:
 = Lugares comuns onde os jogos guardam saves neste PC:
 
-{0} games, {1} of them with a screen of their own: Elden Ring, Baldur's Gate, Mass Effect, Final Fantasy, Stardew Valley, Terraria, Cyberpunk 2077 and many more · Pokémon Gen I–III (emulator saves) · {2}
-= {0} jogos, {1} deles com tela própria: Elden Ring, Baldur's Gate, Mass Effect, Final Fantasy, Stardew Valley, Terraria, Cyberpunk 2077 e muitos outros · Pokémon Ger. I–III (saves de emulador) · {2}
+Supports {0}+ PC games and {1}+ console games, {2} of them with a screen of their own: Elden Ring, Baldur's Gate, Mass Effect, Final Fantasy, Stardew Valley, Terraria, Cyberpunk 2077 and many more · Pokémon Gen I–III (emulator saves) · {3}
+= Compatível com {0}+ jogos de PC e {1}+ jogos de console, {2} deles com tela própria: Elden Ring, Baldur's Gate, Mass Effect, Final Fantasy, Stardew Valley, Terraria, Cyberpunk 2077 e muitos outros · Pokémon Ger. I–III (saves de emulador) · {3}
 
 the full list is on the website
 = a lista completa está no site
@@ -70867,8 +70867,8 @@ Careers and sandboxes from %USERPROFILE%\Saved Games\Frontier Developments\Juras
 Chitose
 = Chitose
 
-CommanderSlot000.sav from %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames. The officers of your station: their trait, missions, years of service and stress. Stress runs from 0 to 1 and is only in the file for officers who have some. Close the game first.
-= CommanderSlot000.sav de %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames. Os agentes da sua delegacia: traço, missões, anos de serviço e estresse. O estresse vai de 0 a 1 e só está no arquivo para os agentes que têm algum. Feche o jogo primeiro.
+CommanderSlot000.sav from %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames. The officers of your station: their trait, missions, years of service and stress. Stress runs from 0 to 1 and is only in the file for officers who have some. A file with the game's checksum in it opens for viewing only. Close the game first.
+= CommanderSlot000.sav de %LOCALAPPDATA%\ReadyOrNot\Saved\SaveGames. Os agentes da sua delegacia: traço, missões, anos de serviço e estresse. O estresse vai de 0 a 1 e só está no arquivo para os agentes que têm algum. Um arquivo com o checksum do jogo só pode ser visualizado. Feche o jogo primeiro.
 
 Crazy Delivery, course {0}
 = Crazy Delivery, percurso {0}
@@ -70888,8 +70888,8 @@ Game screen: every character's traits and trait points, archetype levels, materi
 Game screen: money, the upgrades of the Goromaru and the best scores of the minigames. The save is decrypted, with its checksum kept right
 = Tela do jogo: dinheiro, as melhorias do Goromaru e as melhores pontuações dos minijogos. O save é descriptografado e o checksum continua certo
 
-Game screen: the best rating, best time and times completed of every mission (LevelStats.sav), and the missions and grades that open rewards (MetaGameProfile.sav). Commander mode (CommanderSlot000.sav): every officer's trait, missions, years of service and stress
-= Tela do jogo: a melhor pontuação, o melhor tempo e as vezes concluídas de cada missão (LevelStats.sav), e as missões e notas que liberam recompensas (MetaGameProfile.sav). Modo comandante (CommanderSlot000.sav): o traço, as missões, os anos de serviço e o estresse de cada agente
+Game screen: the best rating, best time and times completed of every mission (LevelStats.sav), and the missions and grades that open rewards (MetaGameProfile.sav). Commander mode (CommanderSlot000.sav): every officer's trait, missions, years of service and stress (a file with the game's checksum in it can only be viewed)
+= Tela do jogo: a melhor pontuação, o melhor tempo e as vezes concluídas de cada missão (LevelStats.sav), e as missões e notas que liberam recompensas (MetaGameProfile.sav). Modo comandante (CommanderSlot000.sav): o traço, as missões, os anos de serviço e o estresse de cada agente (um arquivo com o checksum do jogo só pode ser visualizado)
 
 Game screen: the best score and best time of every mission, on normal and on hard. The save's encryption and checksum are redone on write
 = Tela do jogo: a melhor pontuação e o melhor tempo de cada missão, no normal e no difícil. A criptografia e o checksum do save são refeitos ao gravar
@@ -71010,6 +71010,9 @@ profile.sav from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, in the folder named af
 
 save_0.sav, save_1.sav and so on from %LOCALAPPDATA%\Remnant2\Saved\SaveGames, in the folder named after your account: one file for each character. Shows the places, bosses and items that the campaign and the adventure rolled, and the area each is in. A new difficulty counts for the world as it is, without a new roll. Close the game first.
 = save_0.sav, save_1.sav e assim por diante de %LOCALAPPDATA%\Remnant2\Saved\SaveGames, na pasta com o nome da sua conta: um arquivo por personagem. Mostra os lugares, chefes e itens que saíram na campanha e na aventura, e a área de cada um. Uma nova dificuldade vale para o mundo como ele está, sem novo sorteio. Feche o jogo primeiro.
+
+This commander file has a checksum from the game that the editor can't work out again, so it opens for viewing only.
+= Este arquivo de comandante tem um checksum do jogo que o editor não consegue recalcular, então só pode ser visualizado.
 
 Attack bonus
 = Bônus de ataque
