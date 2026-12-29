@@ -559,7 +559,12 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [Catacomb 3-D source (Curse of the Catacombs save layout)](https://github.com/FlatRockSoft/Catacomb3D) | Flat Rock Software | GPL-2.0-or-later |
 | [Abuse source (save layout and weapon order)](https://github.com/Xenoveritas/abuse) | Crack dot Com, Anthony Cruise and contributors | public domain, later changes GPL-2.0-or-later |
 | [umoria (meaning of the values in a Moria save)](https://github.com/dungeons-of-moria/umoria) | Robert A. Koeneke, James E. Wilson and contributors | GPL-3.0-or-later |
-| [ModdingWiki (save layouts of Bio Menace and Kiloblaster, read for facts)](https://moddingwiki.shikadi.net) | ModdingWiki contributors | facts only |
+| [ModdingWiki (save layouts of Bio Menace, Kiloblaster and Castles II, read for facts)](https://moddingwiki.shikadi.net) | ModdingWiki contributors | facts only |
+| [Blake Stone: Aliens of Gold source (save layout, limits and LZHUF packing)](https://github.com/johndrinkwater/blake-stone) | JAM Productions, Apogee Software | GPL-2.0-or-later |
+| [CivOne (save layout, building order and gold limit of Civilization)](https://github.com/SWY1985/CivOne) | SWY and contributors | CC0-1.0 |
+| [The Ur-Quan Masters MegaMod (module numbers and hold sizes of Star Control II, read for facts)](https://github.com/JHGuitarFreak/UQM-MegaMod) | the Ur-Quan Masters contributors | GPL-2.0 |
+| [Raptor: Call of the Shadows source (meaning of the values in a pilot file, read for facts)](https://github.com/skynettx/dosraptor) | Scott Host, Mking Software and contributors | GPL-2.0 |
+| [mc2 (how MechCommander packet files are built, read for facts)](https://github.com/alariq/mc2) | alariq and contributors, Microsoft | GPL-3.0 |
 | [ScummVM Blade Runner engine (Blade Runner save layout)](https://github.com/scummvm/scummvm) | ScummVM team | GPL-3.0 |
 | [ScummVM Wintermute, SAGA, Sky and SCI engines (order of the saved values, script variables and objects of Barrow Hill: The Dark Path, I Have No Mouth, and I Must Scream, Inherit the Earth, Beneath a Steel Sky and Gabriel Knight 1 and 2)](https://github.com/scummvm/scummvm) | ScummVM team | GPL-3.0 |
 | [ScummVM adventure engines (save layouts and item names of King's Quest, The Legend of Kyrandia, Myst, Myst III, Buried in Time, Lure of the Temptress, Nancy Drew, Lost Eden and Phantasmagoria: A Puzzle of Flesh)](https://github.com/scummvm/scummvm) | ScummVM team | GPL-3.0 |

@@ -1,0 +1,23 @@
+name = "Star Control II"
+tab = "Flagship"
+accent = [90, 70, 170]
+kind = "Star Control II save"
+markers = ["/Flagship/Fuel", "/Flagship/Crew"]
+subtitle = "Close the game first. Fuel and crew go up to what the ship has room for."
+tiles = [
+    ["Fuel", "/Flagship/Fuel"],
+    ["Crew", "/Flagship/Crew"],
+]
+
+[[sections]]
+title = "Flagship"
+rows = [
+    ["Ship name", "/Flagship/Ship name"],
+    ["Captain", "/Flagship/Captain"],
+    ["Date", "/Flagship/Date"],
+    ["Fuel", "/Flagship/Fuel"],
+    ["Crew", "/Flagship/Crew"],
+    ["Crew pods", "/Flagship/Crew pods"],
+    ["Fuel tanks", "/Flagship/Fuel tanks"],
+    ["High-efficiency fuel systems", "/Flagship/High-efficiency fuel systems"],
+]

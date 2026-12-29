@@ -35480,8 +35480,8 @@ Story progress
 A PlayStation 2 save: the game's save file of the save folder (.psu, .psv or a memory card), Budokai Tenkaichi 2 or Sparking! NEO. Your zeni, every character and form you can unlock, and the count of every Z-item and Dragon Ball.
 = PlayStation 2存档：存档文件夹中的游戏存档文件（.psu、.psv或记忆卡），适用于龙珠Z Budokai Tenkaichi 2或Sparking! NEO。可编辑泽尼、所有可解锁的角色和形态，以及每个Z物品和龙珠的数量。
 
-A PlayStation 2 save: the game's save file of the save folder (.psu, .psv or a memory card), USA or Europe release. Macca and the playthrough cycle, the protagonist's and each demon's level, experience, HP, MP, stats and skills, the stock of every item and gem, and the special items.
-= PlayStation 2存档：存档文件夹中的游戏存档文件（.psu、.psv或记忆卡），适用于美版和欧版。可编辑玛卡和周目数、主角和每只恶魔的等级、经验、HP、MP、属性和技能、每个道具和宝石的数量，以及特殊物品。
+A PlayStation 2 save: the game's save file of the save folder (.psu, .psv or a memory card), USA, Europe or Japanese Maniax release. Macca and the playthrough cycle, the protagonist's and each demon's level, experience, HP, MP, stats and skills, the stock of every item and gem, and the special items.
+= PlayStation 2存档：存档文件夹中的游戏存档文件（.psu、.psv或记忆卡），适用于美版、欧版和日版Maniax。可编辑玛卡和周目数、主角和每只恶魔的等级、经验、HP、MP、属性和技能、每个道具和宝石的数量，以及特殊物品。
 
 A PlayStation 2 save: the game's save file of the save folder (.psu, .psv or a memory card), with up to 16 slots. Each slot's clear count, the Bouncer Points of Sion, Volt and Kou, their stat levels and skills, the unlocked stages, characters and costumes, and the survival mode records.
 = PlayStation 2存档：存档文件夹中的游戏存档文件（.psu、.psv或记忆卡），最多16个存档位。每个存档位的通关次数、Sion、Volt和Kou的保镖点数、属性等级和技能、已解锁的关卡、角色和服装，以及生存模式的记录。
@@ -35594,8 +35594,8 @@ Close the emulator first. The game keeps no checksum. A skill is learned by each
 Close the emulator first. The save file holds 16 slots; only the used ones are listed. The game ranks each fighter from the Bouncer Points spent on stats and skills, so the rank and the points spent are written again when you change a stat or a skill; each changed slot's checksum is written again too.
 = 请先关闭模拟器。存档文件包含16个存档位，只列出已使用的。游戏根据花在属性和技能上的保镖点数给每位角色评级，因此修改属性或技能时，评级和已花费点数会重新写入；每个被修改存档位的校验和也会重新写入。
 
-Close the emulator first. This reads the USA and European saves; the game keeps no checksum. A demon's own identity, its resistances and the magatama are not edited here; item stocks are capped at 99.
-= 请先关闭模拟器。支持美版和欧版存档，游戏没有校验和。恶魔本身的种类、抗性和勾玉在此不可编辑；道具库存上限为99。
+Close the emulator first. This reads the USA and European saves and the Japanese Maniax edition; the game keeps no checksum. A demon's own identity, its resistances and the magatama are not edited here; item stocks are capped at 99.
+= 请先关闭模拟器。支持美版、欧版和日版Maniax存档，游戏没有校验和。恶魔本身的种类、抗性和勾玉在此不可编辑；道具库存上限为99。
 
 Collection menu
 = 收藏菜单
@@ -38934,8 +38934,8 @@ Game screen: Kiryu's money, the hostess club's money and his experience. The sav
 Game screen: Lunar coins, coins collected and play time of a profile XML. Unlocks and logbook lists are in the Tree
 = 游戏界面：个人资料 XML 中的 Lunar coins、已收集的硬币和游戏时间。解锁项和日志列表在树状视图中
 
-Game screen: Macca and the playthrough cycle, the protagonist's and each demon's level, experience, HP, MP, stats and skills, the stock of every item and gem, and the special items. USA and Europe saves
-= 游戏界面：Macca 和周目数，主角及每只恶魔的等级、经验、HP、MP、属性和技能，每种物品和宝石的库存，以及特殊物品。适用于美版和欧版存档
+Game screen: Macca and the playthrough cycle, the protagonist's and each demon's level, experience, HP, MP, stats and skills, the stock of every item and gem, and the special items. USA, Europe and Japanese Maniax saves
+= 游戏界面：Macca 和周目数，主角及每只恶魔的等级、经验、HP、MP、属性和技能，每种物品和宝石的库存，以及特殊物品。适用于美版、欧版和日版Maniax存档
 
 Game screen: Raw Whalebone, runes, and bolts, bullets, grenades, spring razors and stun mines (each up to what the player can carry), plus the map and how many bonecharm traits are learned, for Dishonored 2. checkpoint.dat is unpacked and packed again with its check value on save; game.details opens as values (chapter, chaos level…)
 = 游戏界面（Dishonored 2）：Raw Whalebone、符文，以及弩箭、子弹、手雷、弹簧剃刀和眩晕地雷（均可补至玩家的携带上限），另有地图和已学会的骨符特性数量。checkpoint.dat 会解包，并在保存时连同校验值重新打包；game.details 以数值形式打开（章节、混乱等级…）
@@ -81018,3 +81018,153 @@ Jewels
 
 Raises every alchemy ingredient to 99, the most the game lets you carry.
 = 将每种炼金材料提升到 99，即游戏允许携带的上限。
+
+Palace
+= 宫殿
+
+City walls
+= 城墙
+
+More buildings
+= 更多建筑
+
+Mass transit
+= 公共交通
+
+Manufacturing plant
+= 制造厂
+
+SDI defense
+= SDI防御
+
+Recycling center
+= 回收中心
+
+Power plant
+= 发电厂
+
+Hydro plant
+= 水电站
+
+Nuclear plant
+= 核电站
+
+Call sign
+= 呼号
+
+Waves flown
+= 已飞波次
+
+Flagship
+= 旗舰
+
+Close the game first. Fuel and crew go up to what the ship has room for.
+= 请先关闭游戏。燃料和船员的上限取决于飞船的容量。
+
+Ship name
+= 飞船名称
+
+Crew pods
+= 船员舱
+
+Fuel tanks
+= 燃料箱
+
+High-efficiency fuel systems
+= 高效燃料系统
+
+Your house
+= 你的家族
+
+Plots
+= 阴谋
+
+In the church
+= 属于教会
+
+Infantry
+= 步兵
+
+Knights
+= 骑士
+
+Ballistae
+= 弩炮
+
+Catapults
+= 投石机
+
+Siege towers
+= 攻城塔
+
+Territories
+= 领地
+
+Castle built (%)
+= 城堡完成度 (%)
+
+Close the game first. Armor goes up to what each 'Mech or vehicle was built with.
+= 请先关闭游戏。装甲最高为各机甲或车辆出厂时的数值。
+
+Resource points
+= 资源点数
+
+Armor of the 'Mechs
+= 机甲装甲
+
+Center torso
+= 中央躯干
+
+Left torso
+= 左侧躯干
+
+Right torso
+= 右侧躯干
+
+Rear center torso
+= 中央躯干背部
+
+Rear left torso
+= 左侧躯干背部
+
+Rear right torso
+= 右侧躯干背部
+
+Armor of the vehicles
+= 车辆装甲
+
+Front
+= 正面
+
+Left side
+= 左侧
+
+Right side
+= 右侧
+
+Rear
+= 背面
+
+The memory card file of an emulator, or one save taken from it. You can change coins and energy.
+= 模拟器的记忆卡文件，或从中取出的单个存档。可以修改金币和能量。
+
+Game screen: lives, health, ammo and weapons
+= 游戏界面：生命数、生命值、弹药和武器
+
+Game screen: food, timber, iron and gold, the difficulty, and your relations with the other houses
+= 游戏界面：食物、木材、铁和黄金、难度，以及与其他家族的关系
+
+Game screen: resource points, the skills of your pilots, and the armor of every 'Mech and vehicle
+= 游戏界面：资源点数、驾驶员技能，以及每台机甲和车辆的装甲
+
+Game screen: money, mega bombs, shields and ship energy
+= 游戏界面：金钱、超级炸弹、护盾和飞船能量
+
+Game screen: your gold and that of your rivals, the difficulty, and the buildings of your cities
+= 游戏界面：你和对手的黄金、难度，以及你的城市建筑
+
+Game screen: the fuel and crew of your flagship
+= 游戏界面：旗舰的燃料和船员
+
+Game screen: coins and energy
+= 游戏界面：金币和能量

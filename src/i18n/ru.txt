@@ -35474,8 +35474,8 @@ Story progress
 A PlayStation 2 save: the game's save file of the save folder (.psu, .psv or a memory card), Budokai Tenkaichi 2 or Sparking! NEO. Your zeni, every character and form you can unlock, and the count of every Z-item and Dragon Ball.
 = Сохранение PlayStation 2: файл сохранения игры в папке сохранения (.psu, .psv или карта памяти), Budokai Tenkaichi 2 или Sparking! NEO. Ваши зени, все персонажи и формы, которые можно открыть, и количество каждого Z-предмета и Dragon Ball.
 
-A PlayStation 2 save: the game's save file of the save folder (.psu, .psv or a memory card), USA or Europe release. Macca and the playthrough cycle, the protagonist's and each demon's level, experience, HP, MP, stats and skills, the stock of every item and gem, and the special items.
-= Сохранение PlayStation 2: файл сохранения игры в папке сохранения (.psu, .psv или карта памяти), версия для США или Европы. Macca и цикл прохождения, уровень, опыт, HP, MP, характеристики и навыки героя и каждого демона, запас каждого предмета и самоцвета, а также особые предметы.
+A PlayStation 2 save: the game's save file of the save folder (.psu, .psv or a memory card), USA, Europe or Japanese Maniax release. Macca and the playthrough cycle, the protagonist's and each demon's level, experience, HP, MP, stats and skills, the stock of every item and gem, and the special items.
+= Сохранение PlayStation 2: файл сохранения игры в папке сохранения (.psu, .psv или карта памяти), версия для США, Европы или японское издание Maniax. Macca и цикл прохождения, уровень, опыт, HP, MP, характеристики и навыки героя и каждого демона, запас каждого предмета и самоцвета, а также особые предметы.
 
 A PlayStation 2 save: the game's save file of the save folder (.psu, .psv or a memory card), with up to 16 slots. Each slot's clear count, the Bouncer Points of Sion, Volt and Kou, their stat levels and skills, the unlocked stages, characters and costumes, and the survival mode records.
 = Сохранение PlayStation 2: файл сохранения игры в папке сохранения (.psu, .psv или карта памяти), до 16 слотов. Количество прохождений каждого слота, Bouncer Points у Sion, Volt и Kou, уровни их характеристик и навыки, открытые уровни, персонажи и костюмы, а также рекорды режима выживания.
@@ -35588,8 +35588,8 @@ Close the emulator first. The game keeps no checksum. A skill is learned by each
 Close the emulator first. The save file holds 16 slots; only the used ones are listed. The game ranks each fighter from the Bouncer Points spent on stats and skills, so the rank and the points spent are written again when you change a stat or a skill; each changed slot's checksum is written again too.
 = Сначала закройте эмулятор. Файл сохранения содержит 16 слотов; в списке показаны только используемые. Игра определяет ранг каждого бойца по Bouncer Points, потраченным на характеристики и навыки, поэтому ранг и потраченные очки записываются заново при изменении характеристики или навыка; контрольная сумма каждого изменённого слота тоже записывается заново.
 
-Close the emulator first. This reads the USA and European saves; the game keeps no checksum. A demon's own identity, its resistances and the magatama are not edited here; item stocks are capped at 99.
-= Сначала закройте эмулятор. Поддерживаются сохранения для США и Европы; игра не использует контрольную сумму. Собственная сущность демона, его сопротивления и magatama здесь не редактируются; запасы предметов ограничены 99.
+Close the emulator first. This reads the USA and European saves and the Japanese Maniax edition; the game keeps no checksum. A demon's own identity, its resistances and the magatama are not edited here; item stocks are capped at 99.
+= Сначала закройте эмулятор. Поддерживаются сохранения для США, Европы и японского издания Maniax; игра не использует контрольную сумму. Собственная сущность демона, его сопротивления и magatama здесь не редактируются; запасы предметов ограничены 99.
 
 Collection menu
 = Меню коллекции
@@ -38925,8 +38925,8 @@ Game screen: Kiryu's money, the hostess club's money and his experience. The sav
 Game screen: Lunar coins, coins collected and play time of a profile XML. Unlocks and logbook lists are in the Tree
 = Экран игры: лунные монеты, собранные монеты и время игры из XML профиля. Открытия и списки журнала находятся в дереве
 
-Game screen: Macca and the playthrough cycle, the protagonist's and each demon's level, experience, HP, MP, stats and skills, the stock of every item and gem, and the special items. USA and Europe saves
-= Экран игры: Macca и цикл прохождения, уровень, опыт, HP, MP, характеристики и навыки протагониста и каждого демона, запас каждого предмета и самоцвета, а также особые предметы. Сохранения для США и Европы
+Game screen: Macca and the playthrough cycle, the protagonist's and each demon's level, experience, HP, MP, stats and skills, the stock of every item and gem, and the special items. USA, Europe and Japanese Maniax saves
+= Экран игры: Macca и цикл прохождения, уровень, опыт, HP, MP, характеристики и навыки протагониста и каждого демона, запас каждого предмета и самоцвета, а также особые предметы. Сохранения для США, Европы и японского издания Maniax
 
 Game screen: Raw Whalebone, runes, and bolts, bullets, grenades, spring razors and stun mines (each up to what the player can carry), plus the map and how many bonecharm traits are learned, for Dishonored 2. checkpoint.dat is unpacked and packed again with its check value on save; game.details opens as values (chapter, chaos level…)
 = Экран игры: Raw Whalebone, руны, а также болты, пули, гранаты, пружинные бритвы и оглушающие мины (каждого до того, сколько может нести игрок), плюс карта и число изученных черт костяных талисманов для Dishonored 2. checkpoint.dat распаковывается и снова упаковывается с контрольным значением при сохранении; game.details открывается как значения (глава, уровень хаоса…)
@@ -81018,3 +81018,153 @@ Jewels
 
 Raises every alchemy ingredient to 99, the most the game lets you carry.
 = Доводит каждый алхимический ингредиент до 99, больше игра носить не даёт.
+
+Palace
+= Дворец
+
+City walls
+= Городские стены
+
+More buildings
+= Другие здания
+
+Mass transit
+= Общественный транспорт
+
+Manufacturing plant
+= Производственный завод
+
+SDI defense
+= Оборона СОИ
+
+Recycling center
+= Центр переработки
+
+Power plant
+= Электростанция
+
+Hydro plant
+= Гидроэлектростанция
+
+Nuclear plant
+= Атомная станция
+
+Call sign
+= Позывной
+
+Waves flown
+= Пройдено волн
+
+Flagship
+= Флагман
+
+Close the game first. Fuel and crew go up to what the ship has room for.
+= Сначала закройте игру. Топлива и экипажа может быть не больше, чем вмещает корабль.
+
+Ship name
+= Название корабля
+
+Crew pods
+= Модули экипажа
+
+Fuel tanks
+= Топливные баки
+
+High-efficiency fuel systems
+= Высокоэффективные топливные системы
+
+Your house
+= Ваш дом
+
+Plots
+= Интриги
+
+In the church
+= В лоне церкви
+
+Infantry
+= Пехота
+
+Knights
+= Рыцари
+
+Ballistae
+= Баллисты
+
+Catapults
+= Катапульты
+
+Siege towers
+= Осадные башни
+
+Territories
+= Территории
+
+Castle built (%)
+= Замок построен (%)
+
+Close the game first. Armor goes up to what each 'Mech or vehicle was built with.
+= Сначала закройте игру. Броню можно поднять до значения, с которым построен мех или машина.
+
+Resource points
+= Очки ресурсов
+
+Armor of the 'Mechs
+= Броня мехов
+
+Center torso
+= Центр корпуса
+
+Left torso
+= Левая часть корпуса
+
+Right torso
+= Правая часть корпуса
+
+Rear center torso
+= Центр корпуса сзади
+
+Rear left torso
+= Левая часть корпуса сзади
+
+Rear right torso
+= Правая часть корпуса сзади
+
+Armor of the vehicles
+= Броня машин
+
+Front
+= Перёд
+
+Left side
+= Левый борт
+
+Right side
+= Правый борт
+
+Rear
+= Зад
+
+The memory card file of an emulator, or one save taken from it. You can change coins and energy.
+= Файл карты памяти эмулятора или одно сохранение с неё. Можно изменить монеты и энергию.
+
+Game screen: lives, health, ammo and weapons
+= Экран игры: жизни, здоровье, патроны и оружие
+
+Game screen: food, timber, iron and gold, the difficulty, and your relations with the other houses
+= Экран игры: еда, лес, железо и золото, сложность и отношения с другими домами
+
+Game screen: resource points, the skills of your pilots, and the armor of every 'Mech and vehicle
+= Экран игры: очки ресурсов, навыки пилотов и броня каждого меха и машины
+
+Game screen: money, mega bombs, shields and ship energy
+= Экран игры: деньги, мегабомбы, щиты и энергия корабля
+
+Game screen: your gold and that of your rivals, the difficulty, and the buildings of your cities
+= Экран игры: ваше золото и золото соперников, сложность и здания ваших городов
+
+Game screen: the fuel and crew of your flagship
+= Экран игры: топливо и экипаж вашего флагмана
+
+Game screen: coins and energy
+= Экран игры: монеты и энергия

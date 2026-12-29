@@ -2646,6 +2646,13 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Wolfschanze 2", "shooter"),
     ("World War II Sniper: Call to Victory", "shooter"),
     ("Xin Jianxia Chuanqi", "rpg"),
+    ("Blake Stone: Aliens of Gold", "shooter"),
+    ("Castles II: Siege and Conquest", "strategy"),
+    ("MechCommander", "strategy"),
+    ("Raptor: Call of the Shadows", "action"),
+    ("Sid Meier's Civilization (1991)", "strategy"),
+    ("Star Control II", "action"),
+    ("Shining Force Neo (PlayStation 2)", "rpg"),
 ];
 
 #[cfg(test)]

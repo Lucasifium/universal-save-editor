@@ -1,7 +1,8 @@
 //! Shin Megami Tensei: Lucifer's Call / Nocturne (PlayStation 2, USA and Europe): the save file
 //! of the save folder (107,792 bytes, starting with "VER"). Offsets and names follow the
 //! MIT-licensed save editor in RyudoSynbios/game-tools-collection (see THIRD_PARTY_NOTICES.md).
-//! The save has no checksum. The Japanese and Korean layouts are not read.
+//! The save has no checksum. In the Japanese Nocturne Maniax (98,496 bytes) the name takes four
+//! bytes less, so all that follows it stands four bytes earlier.
 
 use super::fields::{Builder, Checksum, Kind};
 use super::retro::flag;
@@ -11,9 +12,10 @@ use std::collections::HashMap;
 pub const KIND: &str = "Shin Megami Tensei: Lucifer's Call (PlayStation 2) save";
 
 const LEN: usize = 107_792;
+const MANIAX_LEN: usize = 98_496;
 
 pub fn looks(d: &[u8]) -> bool {
-    d.len() == LEN && d.starts_with(b"VER\x05")
+    (d.len() == LEN || d.len() == MANIAX_LEN) && d.starts_with(b"VER\x05")
 }
 
 struct Data {
@@ -57,10 +59,11 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     let data = data();
     let mut b = Builder::new(d);
-    b.ranged(&["General", "Macca"], 0xa48, Kind::U32, 0, 9_999_999);
+    let less = if d.len() == LEN { 0 } else { 4 };
+    b.ranged(&["General", "Macca"], 0xa48 - less, Kind::U32, 0, 9_999_999);
     b.bits(&["General", "Cycle"], 0xc, Kind::U16, 0, 16, 1, 1, 99);
     for i in 0..13usize {
-        let base = if i == 0 { 0xa54 } else { 0xa54 + (i + 3) * 0xec };
+        let base = 0xa54 - less + if i == 0 { 0 } else { (i + 3) * 0xec };
         let demon = u16::from_le_bytes([d[base + 4], d[base + 5]]);
         let max_hp = u16::from_le_bytes([d[base + 8], d[base + 9]]);
         if i > 0 && demon == 0 && max_hp == 0 {
@@ -87,17 +90,30 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for (idx, n, group) in &data.items {
         let seen = taken.entry(group).or_default();
         let label = if seen.insert(n.clone()) { n.clone() } else { format!("{n} ({idx})") };
-        b.ranged(&["Items", group, &label], 0x1928 + idx, Kind::U8, 0, 99);
+        b.ranged(&["Items", group, &label], 0x1928 - less + idx, Kind::U8, 0, 99);
     }
     for (idx, n) in &data.special {
-        flag(&mut b, &["Special items", n], 0x8ba + idx / 8, (idx % 8) as u32);
+        flag(&mut b, &["Special items", n], 0x8ba - less + idx / 8, (idx % 8) as u32);
     }
-    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the emulator first. This reads the USA and European saves; the game keeps no checksum. A demon's own identity, its resistances and the magatama are not edited here; item stocks are capped at 99.")))
+    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the emulator first. This reads the USA and European saves and the Japanese Maniax edition; the game keeps no checksum. A demon's own identity, its resistances and the magatama are not edited here; item stocks are capped at 99.")))
 }
 
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn the_japanese_save_stands_four_bytes_earlier() {
+        let mut d = vec![0u8; MANIAX_LEN];
+        d[..4].copy_from_slice(b"VER\x05");
+        (d[0xa50 + 8], d[0xa50 + 0x14]) = (30, 1);
+        let mut doc = parse(&d).unwrap();
+        doc.set("/General/Macca", 1234.into()).unwrap();
+        doc.set("/Items/Recovery items/Medicine", 9.into()).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert_eq!((out[0xa44], out[0xa45], out[0x1924 + 2]), (0xD2, 0x04, 9));
+        assert_eq!(parse(&out).unwrap().view["Party"]["Protagonist"]["Max HP"], 30);
+    }
 
     #[test]
     fn edits_party_and_items() {

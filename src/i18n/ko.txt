@@ -35474,8 +35474,8 @@ Story progress
 A PlayStation 2 save: the game's save file of the save folder (.psu, .psv or a memory card), Budokai Tenkaichi 2 or Sparking! NEO. Your zeni, every character and form you can unlock, and the count of every Z-item and Dragon Ball.
 = PlayStation 2 세이브: 세이브 폴더에 있는 게임의 세이브 파일(.psu, .psv 또는 메모리 카드)이며, Budokai Tenkaichi 2 또는 Sparking! NEO용입니다. 제니, 해금할 수 있는 모든 캐릭터와 폼, 모든 Z 아이템과 Dragon Ball의 개수를 다룹니다.
 
-A PlayStation 2 save: the game's save file of the save folder (.psu, .psv or a memory card), USA or Europe release. Macca and the playthrough cycle, the protagonist's and each demon's level, experience, HP, MP, stats and skills, the stock of every item and gem, and the special items.
-= PlayStation 2 세이브: 세이브 폴더에 있는 게임의 세이브 파일(.psu, .psv 또는 메모리 카드)이며, 미국판 또는 유럽판입니다. Macca와 플레이 회차, 주인공과 각 악마의 레벨, 경험치, HP, MP, 능력치, 스킬, 모든 아이템과 보석의 보유 수, 특별 아이템을 다룹니다.
+A PlayStation 2 save: the game's save file of the save folder (.psu, .psv or a memory card), USA, Europe or Japanese Maniax release. Macca and the playthrough cycle, the protagonist's and each demon's level, experience, HP, MP, stats and skills, the stock of every item and gem, and the special items.
+= PlayStation 2 세이브: 세이브 폴더에 있는 게임의 세이브 파일(.psu, .psv 또는 메모리 카드)이며, 미국판, 유럽판 또는 일본 매니악스판입니다. Macca와 플레이 회차, 주인공과 각 악마의 레벨, 경험치, HP, MP, 능력치, 스킬, 모든 아이템과 보석의 보유 수, 특별 아이템을 다룹니다.
 
 A PlayStation 2 save: the game's save file of the save folder (.psu, .psv or a memory card), with up to 16 slots. Each slot's clear count, the Bouncer Points of Sion, Volt and Kou, their stat levels and skills, the unlocked stages, characters and costumes, and the survival mode records.
 = PlayStation 2 세이브: 세이브 폴더에 있는 게임의 세이브 파일(.psu, .psv 또는 메모리 카드)이며, 최대 16개의 슬롯이 있습니다. 각 슬롯의 클리어 횟수, Sion, Volt, Kou의 Bouncer Points, 능력치 레벨과 스킬, 해금된 스테이지, 캐릭터, 의상, 서바이벌 모드 기록을 다룹니다.
@@ -35588,8 +35588,8 @@ Close the emulator first. The game keeps no checksum. A skill is learned by each
 Close the emulator first. The save file holds 16 slots; only the used ones are listed. The game ranks each fighter from the Bouncer Points spent on stats and skills, so the rank and the points spent are written again when you change a stat or a skill; each changed slot's checksum is written again too.
 = 먼저 에뮬레이터를 종료하십시오. 세이브 파일에는 16개의 슬롯이 있으며 사용 중인 슬롯만 표시됩니다. 게임은 능력치와 스킬에 사용한 Bouncer Points로 각 파이터의 랭크를 정하므로, 능력치나 스킬을 변경하면 랭크와 사용한 포인트가 다시 기록됩니다. 변경된 각 슬롯의 체크섬도 다시 기록됩니다.
 
-Close the emulator first. This reads the USA and European saves; the game keeps no checksum. A demon's own identity, its resistances and the magatama are not edited here; item stocks are capped at 99.
-= 먼저 에뮬레이터를 종료하십시오. 미국판과 유럽판 세이브를 읽습니다. 이 게임에는 체크섬이 없습니다. 악마 고유의 정체성, 내성, magatama는 여기에서 편집하지 않습니다. 아이템 보유 수는 최대 99개입니다.
+Close the emulator first. This reads the USA and European saves and the Japanese Maniax edition; the game keeps no checksum. A demon's own identity, its resistances and the magatama are not edited here; item stocks are capped at 99.
+= 먼저 에뮬레이터를 종료하십시오. 미국판, 유럽판, 일본 매니악스판 세이브를 읽습니다. 이 게임에는 체크섬이 없습니다. 악마 고유의 정체성, 내성, magatama는 여기에서 편집하지 않습니다. 아이템 보유 수는 최대 99개입니다.
 
 Collection menu
 = 수집 메뉴
@@ -38925,8 +38925,8 @@ Game screen: Kiryu's money, the hostess club's money and his experience. The sav
 Game screen: Lunar coins, coins collected and play time of a profile XML. Unlocks and logbook lists are in the Tree
 = 게임 화면: 프로필 XML의 달 코인, 수집한 코인, 플레이 시간. 해금 항목과 기록 목록은 트리에 있습니다
 
-Game screen: Macca and the playthrough cycle, the protagonist's and each demon's level, experience, HP, MP, stats and skills, the stock of every item and gem, and the special items. USA and Europe saves
-= 게임 화면: Macca와 회차, 주인공과 각 악마의 레벨, 경험치, HP, MP, 능력치, 스킬, 모든 아이템과 보석의 재고, 특수 아이템. 미국 및 유럽 세이브입니다
+Game screen: Macca and the playthrough cycle, the protagonist's and each demon's level, experience, HP, MP, stats and skills, the stock of every item and gem, and the special items. USA, Europe and Japanese Maniax saves
+= 게임 화면: Macca와 회차, 주인공과 각 악마의 레벨, 경험치, HP, MP, 능력치, 스킬, 모든 아이템과 보석의 재고, 특수 아이템. 미국, 유럽 및 일본 매니악스판 세이브입니다
 
 Game screen: Raw Whalebone, runes, and bolts, bullets, grenades, spring razors and stun mines (each up to what the player can carry), plus the map and how many bonecharm traits are learned, for Dishonored 2. checkpoint.dat is unpacked and packed again with its check value on save; game.details opens as values (chapter, chaos level…)
 = 게임 화면: Raw Whalebone, 룬, 그리고 볼트, 총알, 수류탄, 스프링 면도날, 기절 지뢰(각각 플레이어가 소지할 수 있는 한도까지), 그리고 Dishonored 2의 지도와 습득한 뼈 부적 특성 수. checkpoint.dat은 압축 해제 후 저장할 때 확인 값과 함께 다시 압축되며, game.details는 값으로 열립니다(챕터, 혼돈 수준…)
@@ -80988,3 +80988,153 @@ Jewels
 
 Raises every alchemy ingredient to 99, the most the game lets you carry.
 = 모든 연금술 재료를 게임에서 가질 수 있는 최대치인 99로 올립니다.
+
+Palace
+= 궁전
+
+City walls
+= 성벽
+
+More buildings
+= 기타 건물
+
+Mass transit
+= 대중교통
+
+Manufacturing plant
+= 제조 공장
+
+SDI defense
+= SDI 방어
+
+Recycling center
+= 재활용 센터
+
+Power plant
+= 발전소
+
+Hydro plant
+= 수력 발전소
+
+Nuclear plant
+= 원자력 발전소
+
+Call sign
+= 호출 부호
+
+Waves flown
+= 출격한 웨이브
+
+Flagship
+= 기함
+
+Close the game first. Fuel and crew go up to what the ship has room for.
+= 먼저 게임을 종료하십시오. 연료와 승무원은 함선에 실을 수 있는 만큼까지 늘릴 수 있습니다.
+
+Ship name
+= 함선 이름
+
+Crew pods
+= 승무원 모듈
+
+Fuel tanks
+= 연료 탱크
+
+High-efficiency fuel systems
+= 고효율 연료 시스템
+
+Your house
+= 내 가문
+
+Plots
+= 음모
+
+In the church
+= 교회 소속
+
+Infantry
+= 보병
+
+Knights
+= 기사
+
+Ballistae
+= 발리스타
+
+Catapults
+= 투석기
+
+Siege towers
+= 공성탑
+
+Territories
+= 영토
+
+Castle built (%)
+= 성 완성도 (%)
+
+Close the game first. Armor goes up to what each 'Mech or vehicle was built with.
+= 먼저 게임을 종료하십시오. 장갑은 각 멕이나 차량이 만들어졌을 때의 값까지 올릴 수 있습니다.
+
+Resource points
+= 자원 포인트
+
+Armor of the 'Mechs
+= 멕 장갑
+
+Center torso
+= 중앙 몸통
+
+Left torso
+= 왼쪽 몸통
+
+Right torso
+= 오른쪽 몸통
+
+Rear center torso
+= 중앙 몸통 후면
+
+Rear left torso
+= 왼쪽 몸통 후면
+
+Rear right torso
+= 오른쪽 몸통 후면
+
+Armor of the vehicles
+= 차량 장갑
+
+Front
+= 앞면
+
+Left side
+= 왼쪽 면
+
+Right side
+= 오른쪽 면
+
+Rear
+= 뒷면
+
+The memory card file of an emulator, or one save taken from it. You can change coins and energy.
+= 에뮬레이터의 메모리 카드 파일 또는 거기서 꺼낸 세이브 하나입니다. 코인과 에너지를 변경할 수 있습니다.
+
+Game screen: lives, health, ammo and weapons
+= 게임 화면: 목숨, 체력, 탄약, 무기
+
+Game screen: food, timber, iron and gold, the difficulty, and your relations with the other houses
+= 게임 화면: 식량, 목재, 철, 금, 난이도, 다른 가문과의 관계
+
+Game screen: resource points, the skills of your pilots, and the armor of every 'Mech and vehicle
+= 게임 화면: 자원 포인트, 파일럿 기술, 모든 멕과 차량의 장갑
+
+Game screen: money, mega bombs, shields and ship energy
+= 게임 화면: 돈, 메가 폭탄, 실드, 기체 에너지
+
+Game screen: your gold and that of your rivals, the difficulty, and the buildings of your cities
+= 게임 화면: 나와 경쟁자의 금, 난이도, 도시의 건물
+
+Game screen: the fuel and crew of your flagship
+= 게임 화면: 기함의 연료와 승무원
+
+Game screen: coins and energy
+= 게임 화면: 코인과 에너지

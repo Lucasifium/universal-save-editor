@@ -149,7 +149,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>B</strong> (105)</summary>
+<summary><strong>B</strong> (106)</summary>
 
 | Game | Screen |
 |---|---|
@@ -219,6 +219,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Blade & Sword | *Hero*: money, experience up to the next level, life and mana. `<name>.000` |
 | Blade & Sword 2 | *Hero*: money, experience up to the next level, life and mana. `<name>.000` |
 | Blade Runner | *McCoy*: chinyen, difficulty and the special ammunition for your gun |
+| Blake Stone: Aliens of Gold | *Player*: lives, health, ammo and weapons, from `SAVEGAM<n>.BS6`. The floor, score and difficulty are shown. |
 | Blasphemous | *Penitent One*: Tears of Atonement, health and fervour, bile flasks, every permanent stat upgrade, completion and play time. Rosary beads, prayers, relics and sword hearts can be ticked on or off by name (worn ones stay). Bones and quest items are listed by name. |
 | Blasphemous 2 | *Penitent One*: Tears of Atonement and Marks of Martyrdom, with health, fervour and bile flasks shown. |
 | Bleed | *Wryn*: money, health and energy bars, and the turbo charger. |
@@ -262,7 +263,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>C</strong> (136)</summary>
+<summary><strong>C</strong> (137)</summary>
 
 | Game | Screen |
 |---|---|
@@ -298,6 +299,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Cash Cleaner Simulator | *Business*: crypto, reputation level and reputation points. |
 | Castle Flipper | Money, stone, wood, skill points and the current mission. |
 | Castle on the Coast | *Giraffe*: flower points and the spiky, moon and orb star keys. |
+| Castles II: Siege and Conquest | *Game*: food, timber, iron and gold, difficulty, plots and battles, standing with the church, and relations with the other houses. The army and every territory are shown. Floppy and CD versions. |
 | Castlevania Advance Collection | Circle of the Moon, Harmony of Dissonance and Aria of Sorrow in one file, with every slot you have used in each region. Level, stats, gold and equipment, the inventory by name, DSS cards, souls, spell books, relics, abilities, warp rooms and the unlocked modes. |
 | Castlevania Dominus Collection | Dawn of Sorrow, Portrait of Ruin and Order of Ecclesia in one file, with every slot you have used in each region. Level, gold and equipment, the inventory by name, souls, skills and skill points, glyphs, relics, abilities, warp rooms and the unlocked modes. |
 | Castlevania: Belmont's Curse | *Hunter*: level, experience, health and mana fragments and the attack and defence upgrades, from `BuildSave_0.sav`. |
@@ -1064,7 +1066,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>M</strong> (123)</summary>
+<summary><strong>M</strong> (124)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1103,6 +1105,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Max Payne 2: The Fall of Max Payne | *Weapons*: weapons carried, ammo for each, grenades, Molotov cocktails, painkillers |
 | Mayhem Brawler | *Progress*: arcade mode, Christina and the highest difficulty of each finished level, from `userState.hcsf`. |
 | MDK | *Player*: health and the next level, from `*.SAV`. |
+| MechCommander | *Company*: resource points, each pilot's skills and wounds, and the armor of every 'Mech and vehicle. The stock of components is shown. |
 | MechCommander 2 | *Company*: C-Bills, and each pilot's rank, gunnery, piloting and kills. |
 | MechWarrior 5: Mercenaries | *Company*: C-Bills, with reputation and missions shown. *Pilot experience*: up to 20,000 in Ballistics, Energy, Missiles, Evasion, Shielding and Heat management. *Pilot skill limits*: from 1 to 10. *Weapons* and *Equipment*: the count of each in cold storage. *Faction standing*: from -200 to 300. From `<long code>.sav`. |
 | Medal of Honor: Airborne | *Player*: ammunition and grenades, from `MOHASAVEDGAME`. |
@@ -1409,7 +1412,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>R</strong> (96)</summary>
+<summary><strong>R</strong> (97)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1422,6 +1425,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Rally Mechanic Simulator | *Workshop*: money, level, experience and fame. |
 | Rambo: The Video Game | *Rambo*: skill points, rank and experience. |
 | Ranch Simulator | *Ranch*: money, bullets and tools, with a count of your animals. |
+| Raptor: Call of the Shadows | *Pilot*: money, and how many mega bombs, phase shields and points of ship energy you have. |
 | Ratchet & Clank: Rift Apart | *Extras*: difficulty, challenge mode, the bolt multiplier and the extras such as infinite ammo and gold weapons. |
 | Ravenloft: Strahd's Possession | *Party*: hit points, attributes, and the level and experience in each class of every character. |
 | Ravenous Devils | *Shop*: money, the day, and how much of every ingredient is left. |
@@ -1513,7 +1517,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>S</strong> (222)</summary>
+<summary><strong>S</strong> (224)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1573,6 +1577,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Shred a Billion | *Progress*: money, gold bars, level, experience and skill points. |
 | Shrek 2: The Game | *Shrek*: coins, and the level shown |
 | Shrek the Third | *Shrek*: dinars, parchment, chalices, costumes and unlocked extras. |
+| Sid Meier's Civilization (1991) | *Game*: your gold and that of your rivals, the difficulty, and the buildings of every city, from the DOS version. |
 | Sid Meier's Civilization VII | *Civilizations*: every civilization's gold and influence, with its leader and who plays it. The turn, age, speed, map size and difficulty are shown. |
 | Sid Meier's Colonization | *Nation*: gold, tax rate, crosses and difficulty, the size of the king's army, boycotts, and the goods and buildings of every colony |
 | Sid Meier's Pirates! | *Captain*: gold, months at sea and difficulty, your rank with each nation, specialists, hull and sail damage, ship upgrades, and the cities with their nation, soldiers and wealth |
@@ -1648,6 +1653,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Sports Car GT | *Career*: credits and race results. |
 | Spyro Reignited Trilogy | *Lives*: the lives of all three save slots in each of the three games. |
 | Stacklands | *Run*: the current run's moon, quests completed, new cards found, moon length, peaceful mode and the run counters, from `save_0.sav`. The cards on the board, found cards and achievements stay in the Tree. |
+| Star Control II | *Flagship*: fuel and crew, up to what the ship has room for, from the DOS version. |
 | Star Defender III | *Players*: lives, score, episode, level and difficulty of each player. |
 | Star Trek: Deep Space Nine: The Fallen | *Player*: health, ammo, grenades, mines and hyposprays for Sisko, Kira and Worf |
 | Star Trek: Elite Force II | *Player*: health and the ammo of every weapon |
@@ -2287,7 +2293,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>PlayStation 2</strong> (184)</summary>
+<summary><strong>PlayStation 2</strong> (185)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2419,7 +2425,8 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Scooby-Doo! Night of 100 Frights | *Supplies*: Scooby Snacks, bubble gum, soap and monster tokens. |
 | Shadow Hearts | *Items*: cash, items and the souls Yuri can fuse with. |
 | Shaun Palmer's Pro Snowboarder | *Riders*: rider stats, levels, cheats, and movies. |
-| Shin Megami Tensei: Lucifer's Call (PlayStation 2) | *Party*: Macca and the playthrough cycle, the protagonist's and each demon's level, experience, HP, MP, stats and skills, the stock of every item and gem, and the special items. USA and Europe. |
+| Shin Megami Tensei: Lucifer's Call (PlayStation 2) | *Party*: Macca and the playthrough cycle, the protagonist's and each demon's level, experience, HP, MP, stats and skills, the stock of every item and gem, and the special items. USA, Europe and the Japanese Maniax edition. |
+| Shining Force Neo (PlayStation 2) | *Coins*: coins and energy. Level and experience are shown. USA and Japan. |
 | Shox | *Garage*: money, cars, stages, and trophies. |
 | Shrek 2 | *Progress*: unlocked levels, upgrades and snapshots. |
 | Silent Hill 2 (PlayStation 2) | *Items*: healing items and ammo. |

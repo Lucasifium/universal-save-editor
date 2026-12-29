@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+- New game: Blake Stone: Aliens of Gold (lives, health, ammo and weapons).
+- New game: Castles II: Siege and Conquest (food, timber, iron, gold, relations and difficulty).
+- New game: MechCommander (resource points, pilot skills, and the armor of 'Mechs and vehicles).
+- New game: Raptor: Call of the Shadows (money, mega bombs, shields and ship energy).
+- New game: Sid Meier's Civilization (1991) (gold, difficulty and the buildings of your cities).
+- New game: Star Control II (the fuel and crew of your flagship).
+- New game: Shining Force Neo (PlayStation 2) (coins and energy).
+- Shin Megami Tensei: Lucifer's Call also opens saves of the Japanese Nocturne Maniax.
 - New game: Devil Kings for the PlayStation 2 (levels, experience and weapons of the characters, items and unlocks; Sengoku Basara saves too).
 - New game: Genji: Dawn of the Samurai for the PlayStation 2 (money, essence, experience and item counts).
 - New game: Global Defence Force for the PlayStation 2 (armor, cleared missions and weapons; Chikyuu Boueigun 2 saves too).

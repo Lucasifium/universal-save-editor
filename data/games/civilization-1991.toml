@@ -1,0 +1,75 @@
+name = "Sid Meier's Civilization (1991)"
+tab = "Game"
+accent = [150, 120, 60]
+kind = "Civilization save"
+markers = ["/Game/Gold", "/Game/Civilization"]
+subtitle = "Close the game first."
+tiles = [
+    ["Gold", "/Game/Gold"],
+    ["Year", "/Game/Year"],
+]
+
+[[sections]]
+title = "Game"
+rows = [
+    ["Leader", "/Game/Leader"],
+    ["Civilization", "/Game/Civilization"],
+    ["Year", "/Game/Year"],
+    ["Turn", "/Game/Turn"],
+    ["Difficulty", "/Game/Difficulty"],
+    ["Gold", "/Game/Gold"],
+]
+
+[[tables]]
+title = "Rivals"
+path = "/Rivals"
+name = []
+cols = [
+    ["Leader", "/Leader"],
+    ["Gold", "/Gold"],
+]
+
+[[tables]]
+title = "Cities"
+path = "/Cities"
+name = []
+cols = [
+    ["Size", "/Size"],
+    ["Food", "/Food"],
+    ["Shields", "/Shields"],
+    ["Palace", "/Palace"],
+]
+
+[[tables]]
+title = "Buildings"
+path = "/Cities"
+name = []
+cols = [
+    ["Barracks", "/Barracks"],
+    ["Granary", "/Granary"],
+    ["Temple", "/Temple"],
+    ["Marketplace", "/Marketplace"],
+    ["Library", "/Library"],
+    ["Courthouse", "/Courthouse"],
+    ["City walls", "/City walls"],
+    ["Aqueduct", "/Aqueduct"],
+    ["Bank", "/Bank"],
+    ["Cathedral", "/Cathedral"],
+]
+
+[[tables]]
+title = "More buildings"
+path = "/Cities"
+name = []
+cols = [
+    ["University", "/University"],
+    ["Mass transit", "/Mass transit"],
+    ["Colosseum", "/Colosseum"],
+    ["Factory", "/Factory"],
+    ["Manufacturing plant", "/Manufacturing plant"],
+    ["SDI defense", "/SDI defense"],
+    ["Recycling center", "/Recycling center"],
+    ["Power plant", "/Power plant"],
+    ["Hydro plant", "/Hydro plant"],
+    ["Nuclear plant", "/Nuclear plant"],
+]
