@@ -1395,7 +1395,7 @@ pub(super) const SR4: Spec = Spec {
     accent: (120, 70, 200),
     kind: Some(crate::fmt::sr4::KIND),
     markers: &["/Player/Cash (in cents)"],
-    subtitle: "sr4save_N.sr4s_pc. Cash is kept in cents.",
+    subtitle: "sr4save_N.sr4s_pc / sr3save_NN.sr3s_pc. Cash is kept in cents.",
     tiles: &[("Cash (in cents)", "/Player/Cash (in cents)"), ("Data clusters", "/Player/Data clusters"), ("Respect level", "/Player/Respect level")],
     sections: &[Section {
         title: "Player",

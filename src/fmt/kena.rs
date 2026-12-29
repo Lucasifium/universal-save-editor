@@ -1,4 +1,4 @@
-//! Kena: Bridge of Spirits `SaveSlot<n>.sav`: 13, the time, the name of the place, then the world
+//! Kena: Bridge of Spirits `SaveSlot<n>.sav`: 13 (1 in the first release), the time, the name of the place, then the world
 //! packed as one LZ4 block (its size unpacked and packed in front) and three lists of Unreal
 //! properties, each with its size in front. The world is left as it is; what Kena has is in the
 //! second list, which is not packed. There is no checksum.
@@ -43,10 +43,13 @@ const BOUGHT: &[(&str, &str)] = &[
 
 /// The name of the place and where the first list begins, after its size.
 fn first(d: &[u8]) -> Option<usize> {
-    if u32_at(d, 0)? != 13 {
-        return None;
-    }
-    let packed = text(d, 12)?.1 + 13;
+    // The first release leaves out eight bytes after the name of the place.
+    let skip = match u32_at(d, 0)? {
+        13 => 13,
+        1 => 5,
+        _ => return None,
+    };
+    let packed = text(d, 12)?.1 + skip;
     let at = packed.checked_add(4)?.checked_add(u32_at(d, packed)? as usize)?.checked_add(4)?;
     d.get(at..)?.starts_with(LISTED).then_some(at)
 }
@@ -222,6 +225,16 @@ mod tests {
         let new = t.to_bytes().unwrap();
         assert_eq!(new.iter().zip(&d).filter(|(a, b)| a != b).count(), 5);
         assert_eq!(parse(&new).unwrap().view["Kena"]["Crystals"], 99_999);
+    }
+
+    #[test]
+    fn the_first_release_opens() {
+        let d = save();
+        // The place's name ends at byte 27; the first release has one byte where later ones have nine.
+        let old = [&1u32.to_le_bytes()[..], &d[4..27], &[0], &d[36..]].concat();
+        let t = parse(&old).unwrap();
+        assert_eq!(t.view["Kena"]["Rot"], 85);
+        assert_eq!(t.to_bytes().unwrap(), old);
     }
 
     #[test]

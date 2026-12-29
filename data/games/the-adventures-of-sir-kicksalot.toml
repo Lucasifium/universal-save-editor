@@ -1,0 +1,11 @@
+name = "The Adventures of Sir Kicksalot"
+tab = "Skills"
+accent = [120, 140, 200]
+kind = "Godot resource (.tres)"
+markers = ["/character_name", "/skills/high_kick"]
+subtitle = "The .tres save named after your character. Skill ranks. Close the game first."
+
+[[lists]]
+title = "Skills"
+path = "/skills"
+shape = "map"

@@ -213,7 +213,7 @@ pub enum Layer {
     /// `version: 0` line, after which the JSON is XORed with the game's key). The header is kept.
     Header { head: Arc<Vec<u8>>, key: &'static str, label: &'static str },
     /// Dark Souls: Prepare to Die Edition character slot, shown in the Remastered layout.
-    Ptde,
+    Ptde { tail: Arc<Vec<u8>> },
     /// Clicker Heroes (Steam): a fixed text key, then the JSON raw-deflated and written as base64.
     /// The save's text is zlib when true (current versions), bare deflate when false.
     ClickerHeroes(bool),
@@ -242,7 +242,7 @@ pub enum Layer {
     Pbz(Arc<fmt::pbz::Layout>),
     /// Red Dead Redemption (PC, PS4, Switch): AES records with a CRC-32.
     Rdr1,
-    /// Red Dead Redemption 2 (PC): AES `RSAV` data with a checksum per frame.
+    /// Red Dead Redemption 2 (PC and PS4): AES `RSAV` data with a checksum per frame.
     Rdr2,
     /// Grand Theft Auto V story save (AES, checksum).
     Gta5,
@@ -358,8 +358,8 @@ pub enum Layer {
     CrossCode { original: Arc<Vec<u8>> },
     /// Mad Max: XOR key, integrity value kept by carrying its difference; the decoded file is kept to rebuild the save.
     MadMax { plain: Arc<Vec<u8>> },
-    /// Every byte one less than the real one (Aliens: Fireteam Elite).
-    Shifted,
+    /// Every byte one less than the real one, or XOR 0x42 (Aliens: Fireteam Elite).
+    Shifted { xor: bool },
     /// Cookie Clicker save text (base64): the decoded text and how it was wrapped are kept to patch values back.
     CookieClicker { wrap: fmt::cookieclicker::Wrap, plain: Arc<Vec<u8>> },
     /// Hotline Miami: the file bundle holding `saves.dat`; the original is kept for every other byte.
@@ -468,6 +468,8 @@ pub enum Layer {
     SaturnImage { kind: fmt::saturn::Image, image: Arc<Vec<u8>>, save: fmt::saturn::Save },
     /// FANTASIAN Neo Dimension `root.json`: one encrypted record of it.
     Fantasian { original: Arc<Vec<u8>>, record: fmt::fantasian::Record },
+    /// What a console puts around a save the editor knows from the PC (see `fmt::console_wrap`).
+    Console(fmt::console_wrap::Wrap),
     /// Kingdom Hearts III (PC): AES under the owner's account id, a CRC and an MD5.
     Kh3 { account: String },
     /// DeSmuME `.dsv`: the footer after the raw DS save, kept as it is.
@@ -481,7 +483,7 @@ pub enum Layer {
     /// CD Projekt RED's chunked saves (Cyberpunk 2077 `sav.dat`, The Witcher 3 `.sav`): a
     /// header with an `FZLC` table of LZ4 chunks, then a footer.
     /// `tagged`: each chunk starts "4ZLX" and its unpacked size (Cyberpunk).
-    Cdpr { prefix: Arc<Vec<u8>>, fzlc: usize, sizes: Vec<u32>, footer: Arc<Vec<u8>>, tagged: bool },
+    Cdpr { prefix: Arc<Vec<u8>>, fzlc: usize, sizes: Vec<u32>, footer: Arc<Vec<u8>>, tagged: bool, stored: bool },
     /// XCOM: Enemy Unknown / Within and XCOM 2 (incl. War of the Chosen): a header, then
     /// Unreal chunks of LZO1X data. `crc_at`: where the header keeps the CRC of the
     /// compressed data; the header has its own CRC too (both CRC-32/BZIP2).
@@ -506,7 +508,7 @@ pub enum Layer {
     PdxSav { original: Arc<Vec<u8>>, zip_at: usize },
     /// Pathfinder (Owlcat) `.zks`: header, player and party JSON shown as one document.
     Owlcat { archive: Arc<Vec<u8>> },
-    /// Borderlands 2 / The Pre-Sequel `.sav`: SHA-1, size, one LZO1X block around the
+    /// Borderlands 2 / The Pre-Sequel `.sav`: SHA-1, size, one LZO1X (zlib on Vita) block around the
     /// "WSG" character data. Unchanged data is written back as the original file.
     Borderlands { original: Arc<Vec<u8>>, plain: Arc<Vec<u8>> },
     /// Grim Dawn character: rolling-XOR encryption with checksummed blocks; `plan` says how
@@ -572,7 +574,7 @@ impl Layer {
             Layer::Evas => "EVAS envelope (CRC-32 written again)".into(),
             Layer::Ddda => "Dragon's Dogma: Dark Arisen packing (header and checksum written again)".into(),
             Layer::Header { label, .. } => (*label).into(),
-            Layer::Ptde => "Dark Souls: Prepare to Die Edition slot".into(),
+            Layer::Ptde { .. } => "Dark Souls: Prepare to Die Edition slot".into(),
             Layer::ClickerHeroes(_) => "Clicker Heroes save (base64, deflate)".into(),
             Layer::SizedZlib => "zlib with a size header".into(),
             Layer::SaveZlib => "SAVE header with zlib".into(),
@@ -680,7 +682,7 @@ impl Layer {
             Layer::GeometryDash { .. } => "Geometry Dash save (XOR, base64, gzip)".into(),
             Layer::CrossCode { .. } => "CrossCode save encryption".into(),
             Layer::MadMax { .. } => "Mad Max save encryption".into(),
-            Layer::Shifted => "Every byte one less (Aliens: Fireteam Elite)".into(),
+            Layer::Shifted { .. } => "Scrambled text (Aliens: Fireteam Elite)".into(),
             Layer::CookieClicker { .. } => "Cookie Clicker save text (base64)".into(),
             Layer::HotlineMiami { .. } => "Hotline Miami save bundle".into(),
             Layer::LooseJson => "JSON with bare values (Inscryption)".into(),
@@ -733,6 +735,7 @@ impl Layer {
             Layer::Saturn { kind, name, .. } => format!("{} ({name})", kind.label()),
             Layer::SaturnImage { kind, save, .. } => format!("{} ({})", kind.label(), save.name),
             Layer::Fantasian { record, .. } => format!("FANTASIAN Neo Dimension save ({})", record.name),
+            Layer::Console(w) => w.name(),
             Layer::Kh3 { .. } => "Kingdom Hearts III save encryption".into(),
             Layer::Dsv { .. } => "DeSmuME save (.dsv footer)".into(),
             Layer::Duc { .. } => "Action Replay save (.duc header)".into(),
@@ -1618,7 +1621,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
             js_escape(&s).into_bytes()
         }
         Layer::Xor(k) => data.iter().map(|b| b ^ k).collect(),
-        Layer::Ptde => fmt::fromsoft::ptde_unpad(&data)?,
+        Layer::Ptde { tail } => fmt::fromsoft::ptde_unpad(&data, tail)?,
         Layer::ClickerHeroes(zlib) => {
             let zipped = if *zlib {
                 compress(ZlibEncoder::new(Vec::new(), Compression::default()), &data)?.finish().map_err(io)?
@@ -1800,7 +1803,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::GeometryDash { original } => fmt::geometrydash::pack(&data, original)?,
         Layer::CrossCode { original } => fmt::crosscode::pack(&data, original)?,
         Layer::MadMax { plain } => fmt::madmax::pack(plain, &data)?,
-        Layer::Shifted => fmt::shifted::pack(&data),
+        Layer::Shifted { xor } => fmt::shifted::pack(&data, *xor),
         Layer::CookieClicker { wrap, plain } => fmt::cookieclicker::pack(wrap, plain, &data),
         Layer::HotlineMiami { original } => fmt::hotlinemiami::pack(original, &data)?,
         Layer::LooseJson => fmt::looseson::pack(&data),
@@ -1871,6 +1874,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         }
         Layer::Dsv { footer } => [&data[..], footer].concat(),
         Layer::Duc { header } => [header, &data[..]].concat(),
+        Layer::Console(w) => w.close(&data)?,
         Layer::Kh3 { account } => fmt::kh3::close(account, &data)?,
         Layer::Fantasian { original, record } => fmt::fantasian::close(original, record, &data)?,
         Layer::Saturn { kind, original, .. } => fmt::saturn::save(*kind, original, &data)?,
@@ -1884,7 +1888,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::Ps1Card { image, offset, blocks } => {
             fmt::memcard::ps1_write(image, *offset, &fmt::memcard::Ps1Save { name: String::new(), blocks: blocks.clone() }, &data)?
         }
-        Layer::Cdpr { prefix, fzlc, sizes, footer, tagged } => {
+        Layer::Cdpr { prefix, fzlc, sizes, footer, tagged, stored } => {
             let mut out = prefix.as_ref().clone();
             let mut sizes = sizes.clone();
             if data.len() != sizes.iter().map(|&n| n as usize).sum::<usize>() {
@@ -1893,7 +1897,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
                 // A lone chunk is that last one, so the size the game uses stands in for it.
                 let full = if sizes.len() == 1 { sizes[0].max(0x10_0000) } else { sizes[0] } as usize;
                 let room = (prefix.len() - fzlc - 12) / 12;
-                if *tagged || full == 0 || data.is_empty() || data.len().div_ceil(full) > room {
+                if *tagged || *stored || full == 0 || data.is_empty() || data.len().div_ceil(full) > room {
                     return Err("this save's data can't change size".into());
                 }
                 sizes = data.chunks(full).map(|c| c.len() as u32).collect();
@@ -1910,6 +1914,9 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
                 })
                 .collect();
             let chunks = crate::par::map(&parts, |&(from, n)| {
+                if *stored {
+                    return data[from..from + n as usize].to_vec();
+                }
                 let mut chunk = if *tagged { [&b"4ZLX"[..], &n.to_le_bytes()].concat() } else { vec![] };
                 chunk.extend(lz4_flex::block::compress(&data[from..from + n as usize]));
                 chunk
@@ -1942,7 +1949,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
             if data == **plain {
                 original.to_vec()
             } else {
-                fmt::borderlands::pack(&data)?
+                fmt::borderlands::pack_like(original, &data)?
             }
         }
         Layer::GrimDawn { seed, plan } => fmt::grimdawn::encrypt(*seed, plan, &data)?,
@@ -2117,6 +2124,12 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     if fmt::dark_envoy::looks(data) {
         return None;
     }
+    if let Some(o) = fmt::console_wrap::open(data, ctx.opts.zip_entry.as_deref()) {
+        if !o.entries.is_empty() {
+            ctx.zip_entries = o.entries;
+        }
+        return Some((Layer::Console(o.wrap), o.inner));
+    }
     if let Some((s, p)) = fmt::cotl::unseal(data) {
         return Some((Layer::CotlSeal(s), p));
     }
@@ -2216,8 +2229,8 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
             return Some((Layer::Prey(p), inner));
         }
     }
-    if let Some(padded) = fmt::fromsoft::ptde_pad(data) {
-        return Some((Layer::Ptde, padded));
+    if let Some((padded, tail)) = fmt::fromsoft::ptde_pad(data) {
+        return Some((Layer::Ptde { tail: Arc::new(tail) }, padded));
     }
     for (zlib, key) in [(false, CLICKER_KEYS[0]), (true, CLICKER_KEYS[1])] {
         let zipped = data.strip_prefix(key.as_bytes()).and_then(|body| STANDARD.decode(body.trim_ascii()).ok());
@@ -3064,8 +3077,8 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     if let Some((wrap, plain, json)) = fmt::cookieclicker::open(data) {
         return Some((Layer::CookieClicker { wrap, plain: Arc::new(plain) }, json));
     }
-    if let Some(plain) = fmt::shifted::open(data) {
-        return Some((Layer::Shifted, plain));
+    if let Some((plain, xor)) = fmt::shifted::open(data) {
+        return Some((Layer::Shifted { xor }, plain));
     }
     if let Some(plain) = fmt::looseson::open(data, || json.is_json()) {
         return Some((Layer::LooseJson, plain));
@@ -3402,7 +3415,8 @@ pub fn cdpr_plain(data: &[u8]) -> Option<(usize, Vec<u8>, Vec<u8>)> {
 }
 
 /// Cyberpunk 2077 / The Witcher 3: `FZLC`, chunk count, where the first chunk starts, then
-/// (compressed size, unpacked size, end) per chunk (the last one's end is left 0).
+/// (compressed size, unpacked size, end) per chunk (the last one's end is left 0). Cyberpunk on
+/// PlayStation 4 stores its chunks without packing them, both sizes the same.
 fn peel_cdpr(data: &[u8], ctx: &mut Ctx) -> Option<(Layer, Vec<u8>)> {
     let fzlc = crate::fmt::find_bytes(&data[..data.len().min(64)], b"FZLC")?;
     let u = |o: usize| data.get(o..o + 4).map(|b| u32::from_le_bytes(b.try_into().unwrap()) as usize);
@@ -3424,13 +3438,18 @@ fn peel_cdpr(data: &[u8], ctx: &mut Ctx) -> Option<(Layer, Vec<u8>)> {
             return None;
         }
     }
+    let tagged = data[start..].starts_with(b"4ZLX");
+    let stored = !tagged && data.starts_with(b"VASC") && parts.iter().all(|(body, un)| body.len() == *un);
     let mut plain = Vec::new();
-    for c in crate::par::map(&parts, |&(body, un)| fmt::lz4_block(body, un)) {
-        plain.extend(c?);
+    if stored {
+        plain.extend_from_slice(&data[start..at]);
+    } else {
+        for c in crate::par::map(&parts, |&(body, un)| fmt::lz4_block(body, un)) {
+            plain.extend(c?);
+        }
     }
     ctx.hint = Some(tx("The game data is unpacked here so Value search can find a number you know (money, a stat); it's packed again when you save. Check the save in the game afterwards \u{2014} the previous version is kept as a backup.").into());
-    let tagged = data[start..].starts_with(b"4ZLX");
-    Some((Layer::Cdpr { prefix: Arc::new(data[..start].to_vec()), fzlc, sizes, footer: Arc::new(data[at..].to_vec()), tagged }, plain))
+    Some((Layer::Cdpr { prefix: Arc::new(data[..start].to_vec()), fzlc, sizes, footer: Arc::new(data[at..].to_vec()), tagged, stored }, plain))
 }
 
 /// Civilization V: the header's readable entries (civilization, difficulty, eras, speed,
