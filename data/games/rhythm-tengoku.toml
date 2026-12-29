@@ -25,11 +25,7 @@ title = "Drum kits"
 path = "/Drum kits"
 cols = [["Unlocked", ""]]
 
-[[sections]]
+[[tables]]
 title = "Endless games"
-rows = [
-    ["Mr. Upbeat", "/Endless games/Mr. Upbeat"],
-    ["Mannequin Factory", "/Endless games/Mannequin Factory"],
-    ["Sick Beats SP", "/Endless games/Sick Beats SP"],
-    ["Quiz Show EX", "/Endless games/Quiz Show EX"],
-]
+path = "/Endless games"
+cols = [["High score", ""]]

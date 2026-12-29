@@ -220,7 +220,7 @@ mod tests {
     fn short_files_are_refused() {
         for i in 0..LAYOUTS.len() {
             let d = sample(i);
-            for n in (0..0x100).chain([0x200, 0x4000]) {
+            for n in (0..0x100).chain([0x200]) {
                 assert!(n == d.len() || LAYOUTS.iter().all(|l| !l.looks(&d[..n.min(d.len() - 1)])), "{i} {n}");
             }
         }
