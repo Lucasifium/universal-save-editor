@@ -75771,6 +75771,273 @@ Game screen: which of the eight levels are unlocked
 Game screen: levels open and finished
 = Schermata di gioco: livelli aperti e completati
 
+crocsworld (title id 010025200FC54000). How many levels are finished in each half, which opens the ones after them. Close the game first.
+= crocsworld (title id 010025200FC54000). Quanti livelli sono completati in ogni metà, cosa che apre quelli successivi. Chiudi prima il gioco.
+
+Levels finished, first set
+= Livelli completati, prima parte
+
+Levels finished, second set
+= Livelli completati, seconda parte
+
+savedata.sav (title id 0100161011458000). Dragon coins, keys, ropes and potions. Close the game first.
+= savedata.sav (title id 0100161011458000). Monete del drago, chiavi, corde e pozioni. Chiudi prima il gioco.
+
+Dragon coins
+= Monete del drago
+
+Silver keys
+= Chiavi d’argento
+
+Master keys
+= Chiavi universali
+
+Rare keys
+= Chiavi rare
+
+Magic ropes
+= Corde magiche
+
+GNFSaveData (title id 010098000D646000). Online ratings and each adventure world’s cleared stages. Close the game first.
+= GNFSaveData (title id 010098000D646000). Punteggi online e livelli superati di ogni mondo avventura. Chiudi prima il gioco.
+
+Solo rating
+= Punteggio singolo
+
+Pair rating
+= Punteggio in coppia
+
+Adventure worlds
+= Mondi avventura
+
+Stages cleared
+= Livelli superati
+
+stats.dat (title id 010010200D09A000). Lifetime totals, which count toward the unlocks. Close the game first.
+= stats.dat (title id 010010200D09A000). Totali complessivi, che contano per gli sblocchi. Chiudi prima il gioco.
+
+Heads knocked off
+= Teste staccate
+
+Projectiles deflected
+= Proiettili deviati
+
+Projectiles dodged
+= Proiettili schivati
+
+save<N>.ini (title id 010068700C70A000). Health and spirit. Close the game first.
+= save<N>.ini (title id 010068700C70A000). Salute e spirito. Chiudi prima il gioco.
+
+SAVEDATA_CLIMAX_FIGHTERS (title id 0100BDC00A664000). Each rider’s growth points and levels. Close the game first.
+= SAVEDATA_CLIMAX_FIGHTERS (title id 0100BDC00A664000). Punti crescita e livelli di ogni Rider. Chiudi prima il gioco.
+
+Defence level
+= Livello difesa
+
+Rider {0}
+= Rider {0}
+
+__PlayerPrefsPayload.json from the Save folder (title id 01003B4014204000). The matter you have to spend. Close the game first.
+= __PlayerPrefsPayload.json dalla cartella Save (title id 01003B4014204000). La materia da spendere. Chiudi prima il gioco.
+
+Matter
+= Materia
+
+global.save (title id 0100ED100BA3A000). Coins collected and the race totals that unlock parts. Close the game first.
+= global.save (title id 0100ED100BA3A000). Monete raccolte e totali di gara che sbloccano le parti. Chiudi prima il gioco.
+
+Courses built
+= Percorsi creati
+
+Boost mushrooms used
+= Funghi turbo usati
+
+Red shell hits
+= Colpi con guscio rosso
+
+PlayerSettingsSave (title id 0100EBE00D5B0000). Score and the stars of every championship race. Close the game first.
+= PlayerSettingsSave (title id 0100EBE00D5B0000). Punteggio e stelle di ogni gara di campionato. Chiudi prima il gioco.
+
+Race 1 stars
+= Stelle gara 1
+
+Race 2 stars
+= Stelle gara 2
+
+Race 3 stars
+= Stelle gara 3
+
+MorphiesLaw (title id 01005DA003E6E000). Coins, experience and player level. Close the game first.
+= MorphiesLaw (title id 01005DA003E6E000). Monete, esperienza e livello del giocatore. Chiudi prima il gioco.
+
+lockdown.pro from the game's data\save folder. The missions you have finished, on normal and challenge. Close the game first.
+= lockdown.pro dalla cartella data\save del gioco. Le missioni completate, in normale e in sfida. Chiudi prima il gioco.
+
+Normal finished
+= Completata in normale
+
+Challenge finished
+= Sfida completata
+
+profile.db from the game folder. Lives, score and progress of each player. Close the game first.
+= profile.db dalla cartella del gioco. Vite, punteggio e progressi di ogni giocatore. Chiudi prima il gioco.
+
+slot_<N>.sunblaze from %USERPROFILE%\AppData\LocalLow\Games From Earth\Sunblaze. Which chapters are open, deaths and finishes. Close the game first.
+= slot_<N>.sunblaze da %USERPROFILE%\AppData\LocalLow\Games From Earth\Sunblaze. Capitoli aperti, morti e completamenti. Chiudi prima il gioco.
+
+Cats petted
+= Gatti accarezzati
+
+<Steam id>.sav from %LOCALAPPDATA%\SuperMagbot\Saved\SaveGames. Finished levels, bonus collectibles, best times and which worlds are open. Close the game first.
+= <Steam id>.sav da %LOCALAPPDATA%\SuperMagbot\Saved\SaveGames. Livelli completati, collezionabili bonus, tempi migliori e mondi aperti. Chiudi prima il gioco.
+
+B-side open
+= Lato B aperto
+
+Bonus found
+= Bonus trovato
+
+Best time (1/100 s)
+= Tempo migliore (1/100 s)
+
+TPIRSave.xml from %APPDATA%\LUDIA\TPIR. The first contestant's winnings and records. Close the game first.
+= TPIRSave.xml da %APPDATA%\LUDIA\TPIR. Vincite e record del primo concorrente. Chiudi prima il gioco.
+
+Lifetime winnings
+= Vincite totali
+
+Best show
+= Miglior puntata
+
+Best season
+= Miglior stagione
+
+Shows played
+= Puntate giocate
+
+Seasons played
+= Stagioni giocate
+
+SaveSlot<N>.savegame from %USERPROFILE%\AppData\LocalLow\Tiny Roar\XEL. Circuit boards, ammo and crafting materials you already carry. Close the game first.
+= SaveSlot<N>.savegame da %USERPROFILE%\AppData\LocalLow\Tiny Roar\XEL. Schede elettroniche, munizioni e materiali che hai già con te. Chiudi prima il gioco.
+
+Circuit boards
+= Schede elettroniche
+
+Money and ammo
+= Soldi e munizioni
+
+Flamethrower ammo
+= Munizioni lanciafiamme
+
+Snare ammo
+= Munizioni trappola
+
+Rare herbs
+= Erbe rare
+
+Mushrooms
+= Funghi
+
+Fine meat
+= Carne pregiata
+
+Cables
+= Cavi
+
+Golden cables
+= Cavi dorati
+
+Clutter
+= Cianfrusaglie
+
+Broken cores
+= Nuclei rotti
+
+Claws
+= Artigli
+
+Black powder
+= Polvere nera
+
+Microchips
+= Microchip
+
+Game screen: circuit boards, ammo and crafting materials
+= Schermata di gioco: schede elettroniche, munizioni e materiali
+
+Game screen: open chapters, deaths and finishes
+= Schermata di gioco: capitoli aperti, morti e completamenti
+
+Game screen: finished levels, bonus collectibles, best times and open worlds
+= Schermata di gioco: livelli completati, collezionabili bonus, tempi migliori e mondi aperti
+
+Game screen: finished missions and completion
+= Schermata di gioco: missioni completate e completamento
+
+Game screen: the first contestant's winnings and records
+= Schermata di gioco: vincite e record del primo concorrente
+
+Game screen: lives, score and progress of each player
+= Schermata di gioco: vite, punteggio e progressi di ogni giocatore
+
+Game screen: coins, experience and player level
+= Schermata di gioco: monete, esperienza e livello del giocatore
+
+MorphiesLaw (title id 01005DA003E6E000)
+= MorphiesLaw (title id 01005DA003E6E000)
+
+global.save (title id 0100ED100BA3A000)
+= global.save (title id 0100ED100BA3A000)
+
+Game screen: matter
+= Schermata di gioco: materia
+
+Save\__PlayerPrefsPayload.json (title id 01003B4014204000)
+= Save\__PlayerPrefsPayload.json (title id 01003B4014204000)
+
+Game screen: score and championship stars
+= Schermata di gioco: punteggio e stelle del campionato
+
+PlayerSettingsSave (title id 0100EBE00D5B0000)
+= PlayerSettingsSave (title id 0100EBE00D5B0000)
+
+Game screen: finished levels
+= Schermata di gioco: livelli completati
+
+crocsworld (title id 010025200FC54000)
+= crocsworld (title id 010025200FC54000)
+
+Game screen: experience, rank and each rider's growth
+= Schermata di gioco: esperienza, grado e crescita di ogni Rider
+
+SAVEDATA_CLIMAX_FIGHTERS (title id 0100BDC00A664000)
+= SAVEDATA_CLIMAX_FIGHTERS (title id 0100BDC00A664000)
+
+Game screen: online ratings and adventure progress
+= Schermata di gioco: punteggi online e progressi avventura
+
+GNFSaveData (title id 010098000D646000)
+= GNFSaveData (title id 010098000D646000)
+
+Game screen: dragon coins, keys, ropes and potions
+= Schermata di gioco: monete del drago, chiavi, corde e pozioni
+
+savedata.sav (title id 0100161011458000)
+= savedata.sav (title id 0100161011458000)
+
+Game screen: health and spirit
+= Schermata di gioco: salute e spirito
+
+save<N>.ini (title id 010068700C70A000)
+= save<N>.ini (title id 010068700C70A000)
+
+Game screen: lifetime totals
+= Schermata di gioco: totali complessivi
+
+stats.dat (title id 010010200D09A000)
+= stats.dat (title id 010010200D09A000)
+
 ach.sav in the game's Local Store folder. The achievements you have, as ticks. Close the game first.
 = ach.sav nella cartella Local Store del gioco. Gli obiettivi che hai, come caselle. Chiudi prima il gioco.
 

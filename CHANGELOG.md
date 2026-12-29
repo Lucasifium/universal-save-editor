@@ -332,6 +332,22 @@
 - New game: Alien Hallway 2 (your money).
 - New game: Demon Slayer: The Hinokami Chronicles 2 (your Kimetsu Points).
 - New game: Garden Story (Switch) (amber and leaflets).
+- New game: XEL (circuit boards, ammo and crafting materials).
+- New game: Sunblaze (open chapters, deaths and finishes).
+- New game: Super Magbot (finished levels, bonus collectibles, best times and open worlds).
+- New game: Tom Clancy's Rainbow Six: Lockdown (finished missions and completion).
+- New game: The Price Is Right (the first contestant's winnings and records).
+- New game: Star Defender III (lives, score and progress of each player).
+- New game: Morphies Law (Switch) (coins, experience and player level).
+- New game: Mario Kart Live: Home Circuit (Switch) (coins and race totals).
+- New game: Lifeslide (Switch) (matter).
+- New game: Meow Motors (Switch) (score and championship stars).
+- New game: Croc's World 3 (Switch) (finished levels).
+- New game: Kamen Rider Climax Scramble (Switch) (experience, rank and each rider's growth).
+- New game: Goonya Fighter (Switch) (online ratings and adventure progress).
+- New game: Demon's Tier+ (Switch) (dragon coins, keys, ropes and potions).
+- New game: ITTA (Switch) (health and spirit).
+- New game: Iron Snout (Switch) (lifetime totals).
 
 ## 1.1.1
 

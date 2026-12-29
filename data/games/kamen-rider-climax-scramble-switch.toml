@@ -1,0 +1,29 @@
+name = "Kamen Rider Climax Scramble (Switch)"
+tab = "Riders"
+accent = [200, 40, 60]
+kind = "XML"
+markers = ["/NchSaveDataStruct/m_Chara/m_Datas/CharaData", "/NchSaveDataStruct/mRankmatchExperience"]
+subtitle = '''SAVEDATA_CLIMAX_FIGHTERS (title id 0100BDC00A664000). Each rider’s growth points and levels. Close the game first.'''
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Experience", "/NchSaveDataStruct/mExperience"],
+    ["Rank", "/NchSaveDataStruct/mRank"],
+]
+
+[[tables]]
+title = "Riders"
+path = "/NchSaveDataStruct/m_Chara/m_Datas/CharaData"
+name = []
+cols = [
+    ["Unlocked", "/IsUnLocked"],
+    ["Growth points", "/NurturePoint"],
+    ["Life level", "/LifeLevel"],
+    ["Power level", "/PowLevel"],
+    ["Defence level", "/DefLevel"],
+    ["Speed level", "/SpdLevel"],
+]
+names = [
+    ["#", "Rider {0}"],
+]
