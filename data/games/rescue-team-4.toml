@@ -1,0 +1,26 @@
+name = "Rescue Team 4"
+tab = "Progress"
+accent = [210, 90, 60]
+markers = ["/levels", "/max_level", "/cur_level", "/achieves"]
+subtitle = "middle.dat. Close the game first."
+tiles = [
+    ["Score", "/score"],
+]
+
+[[sections]]
+title = "Progress"
+rows = [
+    ["Score", "/score"],
+    ["Highest level", "/max_level"],
+    ["Current level", "/cur_level"],
+]
+
+[[tables]]
+title = "Levels"
+path = "/levels"
+name = []
+cols = [
+    ["Stars", "/stars"],
+    ["Best score", "/best_score"],
+    ["Best time", "/best_time"],
+]
