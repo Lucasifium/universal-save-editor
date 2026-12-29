@@ -1,0 +1,28 @@
+name = "Marvel's Spider-Man Remastered"
+tab = "Progress"
+accent = [214, 48, 49]
+kind = "Marvel's Spider-Man Remastered save"
+markers = ["/Progress/Experience", "/Progress/Skill points"]
+subtitle = "Save files from Documents\\Marvel's Spider-Man Remastered. Experience, skill points and tokens. Close the game first."
+tiles = [
+    ["Experience", "/Progress/Experience"],
+    ["Skill points", "/Progress/Skill points"],
+]
+
+[[sections]]
+title = "Progress"
+rows = [
+    ["Experience", "/Progress/Experience"],
+    ["Skill points", "/Progress/Skill points"],
+]
+
+[[sections]]
+title = "Tokens"
+rows = [
+    ["Crime tokens", "/Item amounts/Crime tokens"],
+    ["Challenge tokens", "/Item amounts/Challenge tokens"],
+    ["Base tokens", "/Item amounts/Base tokens"],
+    ["Backpack tokens", "/Item amounts/Backpack tokens"],
+    ["Landmark tokens", "/Item amounts/Landmark tokens"],
+    ["Research tokens", "/Item amounts/Research tokens"],
+]
