@@ -39924,8 +39924,8 @@ Common places emulators and games keep save files:
 Common places games keep save files on this PC:
 = この PC でゲームがセーブデータを置く主な場所：
 
-{0} games, {1} of them with a screen of their own: Elden Ring, Baldur's Gate, Mass Effect, Final Fantasy, Stardew Valley, Terraria, Cyberpunk 2077 and many more · Pokémon Gen I–III (emulator saves) · {2}
-= {0} 本のゲーム（うち {1} 本は専用画面あり）：Elden Ring、Baldur's Gate、Mass Effect、Final Fantasy、Stardew Valley、Terraria、Cyberpunk 2077 など · ポケモン第1～3世代（エミュレーターのセーブ） · {2}
+Supports {0}+ PC games and {1}+ console games, {2} of them with a screen of their own: Elden Ring, Baldur's Gate, Mass Effect, Final Fantasy, Stardew Valley, Terraria, Cyberpunk 2077 and many more · Pokémon Gen I–III (emulator saves) · {3}
+= PCゲーム{0}本以上と家庭用ゲーム{1}本以上に対応（うち {2} 本は専用画面あり）：Elden Ring、Baldur's Gate、Mass Effect、Final Fantasy、Stardew Valley、Terraria、Cyberpunk 2077 など · ポケモン第1～3世代（エミュレーターのセーブ） · {3}
 
 the full list is on the website
 = 全一覧はウェブサイトにあります

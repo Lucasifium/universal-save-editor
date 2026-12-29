@@ -39918,8 +39918,8 @@ Common places emulators and games keep save files:
 Common places games keep save files on this PC:
 = 這臺電腦上游戲常用的存檔位置：
 
-{0} games, {1} of them with a screen of their own: Elden Ring, Baldur's Gate, Mass Effect, Final Fantasy, Stardew Valley, Terraria, Cyberpunk 2077 and many more · Pokémon Gen I–III (emulator saves) · {2}
-= {0} 款遊戲，其中 {1} 款有專屬介面：Elden Ring、Baldur's Gate、Mass Effect、Final Fantasy、Stardew Valley、Terraria、Cyberpunk 2077 等等 · 寶可夢第一至三世代（模擬器存檔） · {2}
+Supports {0}+ PC games and {1}+ console games, {2} of them with a screen of their own: Elden Ring, Baldur's Gate, Mass Effect, Final Fantasy, Stardew Valley, Terraria, Cyberpunk 2077 and many more · Pokémon Gen I–III (emulator saves) · {3}
+= 支援 {0}+ 款 PC 遊戲和 {1}+ 款主機遊戲，其中 {2} 款有專屬畫面：Elden Ring、Baldur's Gate、Mass Effect、Final Fantasy、Stardew Valley、Terraria、Cyberpunk 2077 等等 · 寶可夢第一至三世代（模擬器存檔） · {3}
 
 the full list is on the website
 = 完整清單見網站

@@ -39927,8 +39927,8 @@ Common places emulators and games keep save files:
 Common places games keep save files on this PC:
 = Lugares habituales donde los juegos guardan partidas en este PC:
 
-{0} games, {1} of them with a screen of their own: Elden Ring, Baldur's Gate, Mass Effect, Final Fantasy, Stardew Valley, Terraria, Cyberpunk 2077 and many more · Pokémon Gen I–III (emulator saves) · {2}
-= {0} juegos, {1} de ellos con pantalla propia: Elden Ring, Baldur's Gate, Mass Effect, Final Fantasy, Stardew Valley, Terraria, Cyberpunk 2077 y muchos más · Pokémon Gen. I–III (partidas de emulador) · {2}
+Supports {0}+ PC games and {1}+ console games, {2} of them with a screen of their own: Elden Ring, Baldur's Gate, Mass Effect, Final Fantasy, Stardew Valley, Terraria, Cyberpunk 2077 and many more · Pokémon Gen I–III (emulator saves) · {3}
+= Compatible con {0}+ juegos de PC y {1}+ juegos de consola, {2} de ellos con pantalla propia: Elden Ring, Baldur's Gate, Mass Effect, Final Fantasy, Stardew Valley, Terraria, Cyberpunk 2077 y muchos más · Pokémon Gen. I–III (partidas de emulador) · {3}
 
 the full list is on the website
 = la lista completa está en el sitio web

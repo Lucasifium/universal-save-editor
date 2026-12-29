@@ -3148,7 +3148,17 @@ mod console_tests {
     }
 }
 
-/// The game count as shown to people: rounded down to ten with a plus ("680+").
+/// The PC and console game counts as shown to people, each rounded down to ten.
+pub fn shown_counts() -> (usize, usize) {
+    static COUNTS: std::sync::OnceLock<(usize, usize)> = std::sync::OnceLock::new();
+    *COUNTS.get_or_init(|| {
+        let console = GAMES.iter().filter(|g| !consoles_of(g.name).is_empty()).count();
+        ((GAMES.len() - console) / 10 * 10, console / 10 * 10)
+    })
+}
+
+/// "1500+ PC games and 200+ console games".
 pub fn count_label() -> String {
-    format!("{}+", GAMES.len() / 10 * 10)
+    let (pc, console) = shown_counts();
+    format!("{pc}+ PC games and {console}+ console games")
 }
