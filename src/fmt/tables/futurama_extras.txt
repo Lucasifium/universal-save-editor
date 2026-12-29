@@ -1,0 +1,26 @@
+!kind|Futurama save
+!size|1000
+!is|0|c0000000
+!le|4|u32|1|8|24
+!crc16arc|0|ffe|ffe|ffff
+@on|0=No|1=Yes
+Gallery>Glagnar's Human Rinds|4|u32|@on
+Gallery>Tri-Curious|c|u32|@on
+Gallery>Zap Brannigan, Join the Army|1c|u32|@on
+Gallery>Got Protoplasm|24|u32|@on
+Gallery>Maxx Hypnosis Hour|2c|u32|@on
+Gallery>Lightspeed Briefs|34|u32|@on
+Gallery>Extreme Walrus Juice|3c|u32|@on
+Gallery>Dolphin, the Intelligent Meat|44|u32|@on
+Gallery>Robo Fresh|4c|u32|@on
+Gallery>Thompson's Teeth|54|u32|@on
+Gallery>Bachelor Chow|5c|u32|@on
+Gallery>Malfunctioning Eddie's|64|u32|@on
+Gallery>Mom's Old Fashioned Robot Oil|6c|u32|@on
+Gallery>U-Yank|74|u32|@on
+Gallery>Ice Cold Slurmee|7c|u32|@on
+Gallery>Brown Out|84|u32|@on
+Gallery>Thunder Cougar Falcon Bird|9c|u32|@on
+Gallery>Morbo on Management|a4|u32|@on
+Gallery>Fishy Joe's|ac|u32|@on
+Gallery>Kibbles 'n' Snouts|b4|u32|@on

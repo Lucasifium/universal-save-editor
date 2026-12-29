@@ -1,0 +1,96 @@
+name = "MediEvil II"
+tab = "Dan"
+accent = [120, 90, 160]
+kind = "MediEvil II save"
+markers = []
+subtitle = '''Close the emulator first.'''
+
+[[sections]]
+title = "Slot 1: Dan"
+rows = [
+    ["Health", "/Slot 1/Dan/Health"],
+    ["Gold", "/Slot 1/Dan/Gold"],
+    ["Antidote", "/Slot 1/Dan/Antidote"],
+]
+
+[[tables]]
+title = "Slot 1: Weapons"
+path = "/Slot 1/Weapons"
+cols = [["Owned", ""]]
+
+[[tables]]
+title = "Slot 1: Ammunition and shields"
+path = "/Slot 1/Ammunition and shields"
+cols = [["Quantity (-1 is none)", ""]]
+
+[[sections]]
+title = "Slot 2: Dan"
+rows = [
+    ["Health", "/Slot 2/Dan/Health"],
+    ["Gold", "/Slot 2/Dan/Gold"],
+    ["Antidote", "/Slot 2/Dan/Antidote"],
+]
+
+[[tables]]
+title = "Slot 2: Weapons"
+path = "/Slot 2/Weapons"
+cols = [["Owned", ""]]
+
+[[tables]]
+title = "Slot 2: Ammunition and shields"
+path = "/Slot 2/Ammunition and shields"
+cols = [["Quantity (-1 is none)", ""]]
+
+[[sections]]
+title = "Slot 3: Dan"
+rows = [
+    ["Health", "/Slot 3/Dan/Health"],
+    ["Gold", "/Slot 3/Dan/Gold"],
+    ["Antidote", "/Slot 3/Dan/Antidote"],
+]
+
+[[tables]]
+title = "Slot 3: Weapons"
+path = "/Slot 3/Weapons"
+cols = [["Owned", ""]]
+
+[[tables]]
+title = "Slot 3: Ammunition and shields"
+path = "/Slot 3/Ammunition and shields"
+cols = [["Quantity (-1 is none)", ""]]
+
+[[sections]]
+title = "Slot 4: Dan"
+rows = [
+    ["Health", "/Slot 4/Dan/Health"],
+    ["Gold", "/Slot 4/Dan/Gold"],
+    ["Antidote", "/Slot 4/Dan/Antidote"],
+]
+
+[[tables]]
+title = "Slot 4: Weapons"
+path = "/Slot 4/Weapons"
+cols = [["Owned", ""]]
+
+[[tables]]
+title = "Slot 4: Ammunition and shields"
+path = "/Slot 4/Ammunition and shields"
+cols = [["Quantity (-1 is none)", ""]]
+
+[[sections]]
+title = "Slot 5: Dan"
+rows = [
+    ["Health", "/Slot 5/Dan/Health"],
+    ["Gold", "/Slot 5/Dan/Gold"],
+    ["Antidote", "/Slot 5/Dan/Antidote"],
+]
+
+[[tables]]
+title = "Slot 5: Weapons"
+path = "/Slot 5/Weapons"
+cols = [["Owned", ""]]
+
+[[tables]]
+title = "Slot 5: Ammunition and shields"
+path = "/Slot 5/Ammunition and shields"
+cols = [["Quantity (-1 is none)", ""]]

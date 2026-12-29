@@ -1,0 +1,25 @@
+!kind|Maximo: Ghosts to Glory save
+!size|89f4
+!is|0|160101326400000000000000
+!le|28|u32|4
+!le|30|u32|4
+!le|5c|u32|4
+!le|64|u32|4
+@sword|0=None|1=Flame Tongue|2=Frostbiter|3=Pure Blade|4=Armageddon
+@armor|1=Boxers|2=Normal armor|3=Gold armor
+@shield|2=Normal shield|3=Silver shield|4=Gold shield
+@boxers|1=White M|2=Blue Pow|3=Heart|4=Cow
+@on|0=No|1=Yes
+Maximo>Health|2c|u32|0..16
+Maximo>Lives|34|u32|0..999
+Maximo>Armor|30|u32|@armor
+Maximo>Boxers|64|u32|@boxers
+Maximo>Shield|5c|u32|@shield
+Maximo>Shield energy|4c|u32|0..20
+Maximo>Sword power|28|u32|@sword
+Maximo>Sword energy|50|u32|0..20
+Maximo>Koins|38|u32|0..9999
+Maximo>Spirits|3c|u32|0..999
+Maximo>Red keys|40|u32|0..99
+Maximo>Death coins|44|u32|0..99
+Maximo>Gold key|58|u32|@on

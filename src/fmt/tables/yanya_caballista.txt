@@ -1,0 +1,49 @@
+!kind|Yanya Caballista: City Skater save
+!size|6aab0
+!is|0|64640000
+!text|6aaa4|SK8
+!le|6aa78|u8|1|1|44
+Basic Controls>Challenge 1|6aa78|u8?1|
+Basic Controls>Challenge 2|6aa79|u8?1|
+Basic Controls>Challenge 3|6aa7a|u8?1|
+Basic Controls>Challenge 4|6aa7b|u8?1|
+Basic Controls>Challenge 5|6aa7c|u8?1|
+Basic Controls>Challenge 6|6aa7d|u8?1|
+Basic Controls>Challenge 7|6aa7e|u8?1|
+Basic Controls>Challenge 8|6aa7f|u8?1|
+Basic Controls>Challenge 9|6aa80|u8?1|
+Basic Controls>Challenge 10|6aa81|u8?1|
+Basic Controls>Final exam 1|6aa82|u8?1|
+Trick>Challenge 1|6aa83|u8?1|
+Trick>Challenge 2|6aa84|u8?1|
+Trick>Challenge 3|6aa85|u8?1|
+Trick>Challenge 4|6aa86|u8?1|
+Trick>Challenge 5|6aa87|u8?1|
+Trick>Challenge 6|6aa88|u8?1|
+Trick>Challenge 7|6aa89|u8?1|
+Trick>Challenge 8|6aa8a|u8?1|
+Trick>Challenge 9|6aa8b|u8?1|
+Trick>Challenge 10|6aa8c|u8?1|
+Trick>Final exam 2|6aa8d|u8?1|
+Combos>Challenge 1|6aa8e|u8?1|
+Combos>Challenge 2|6aa8f|u8?1|
+Combos>Challenge 3|6aa90|u8?1|
+Combos>Challenge 4|6aa91|u8?1|
+Combos>Challenge 5|6aa92|u8?1|
+Combos>Challenge 6|6aa93|u8?1|
+Combos>Challenge 7|6aa94|u8?1|
+Combos>Challenge 8|6aa95|u8?1|
+Combos>Challenge 9|6aa96|u8?1|
+Combos>Challenge 10|6aa97|u8?1|
+Combos>Final exam 3|6aa98|u8?1|
+Gawoo Attack>Challenge 1|6aa99|u8?1|
+Gawoo Attack>Challenge 2|6aa9a|u8?1|
+Gawoo Attack>Challenge 3|6aa9b|u8?1|
+Gawoo Attack>Challenge 4|6aa9c|u8?1|
+Gawoo Attack>Challenge 5|6aa9d|u8?1|
+Gawoo Attack>Challenge 6|6aa9e|u8?1|
+Gawoo Attack>Challenge 7|6aa9f|u8?1|
+Gawoo Attack>Challenge 8|6aaa0|u8?1|
+Gawoo Attack>Challenge 9|6aaa1|u8?1|
+Gawoo Attack>Challenge 10|6aaa2|u8?1|
+Gawoo Attack>Final exam 4|6aaa3|u8?1|

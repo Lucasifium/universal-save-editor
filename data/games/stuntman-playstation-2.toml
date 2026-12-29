@@ -1,0 +1,18 @@
+name = "Stuntman (PlayStation 2)"
+tab = "Scenes"
+accent = [150, 100, 40]
+kind = "Stuntman save"
+markers = ["/Scenes"]
+subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change scenes and toys."
+
+[[tables]]
+title = "Scenes"
+path = "/Scenes"
+name = []
+cols = [["Percent complete", ""]]
+
+[[tables]]
+title = "Toys"
+path = "/Toys"
+name = []
+cols = [["Unlocked", ""]]

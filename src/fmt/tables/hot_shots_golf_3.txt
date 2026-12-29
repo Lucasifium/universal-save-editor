@@ -1,0 +1,108 @@
+!kind|Hot Shots Golf 3 save
+!size|239a8
+!is|184|0ad7f341
+!is|1c4|0ad7f341
+!is|14e|01
+!le|3c|u8|3|1|31
+!sum|u32|u32|0|239a4|239a4
+Shop>Pinch Hit Coupons|99|u8|0..99
+Characters>Tiffany|3c|u8|0..3
+Characters>Jonnie|3d|u8|0..3
+Characters>Pete|3e|u8|0..3
+Characters>Stacey|3f|u8|0..3
+Characters>Spike|40|u8|0..3
+Characters>Lin|41|u8|0..3
+Characters>Mitch|42|u8|0..3
+Characters>Estelle|43|u8|0..3
+Characters>Toni|44|u8|0..3
+Characters>John|45|u8|0..3
+Characters>Kamala|46|u8|0..3
+Characters>Zeus|47|u8|0..3
+Characters>Blue|48|u8|0..3
+Characters>T-Bone|49|u8|0..3
+Characters>Louise|4a|u8|0..3
+Caddies>Jessie|4c|u8|0..3
+Caddies>Hubert|4d|u8|0..3
+Caddies>Bertha|4e|u8|0..3
+Caddies>Mel|4f|u8|0..3
+Caddies>Sophie|50|u8|0..3
+Caddies>Cougar|51|u8|0..3
+Caddies>Frank|52|u8|0..3
+Courses>Mt. Sakura C.C.|53|u8|0..3
+Courses>Aloha Beach Resort|54|u8|0..3
+Courses>Western Valley C.C.|55|u8|0..3
+Courses>Bagpipe Classic|56|u8|0..3
+Courses>United Forest G.C.|57|u8|0..3
+Shop items>Wallpaper Set 1|59|u8|0..3
+Shop items>Wallpaper Set 2|5a|u8|0..3
+Shop items>Head Speed Radar|5b|u8|0..3
+Shop items>Caddy Mel|5c|u8|0..3
+Shop items>Caddy Sophie|5d|u8|0..3
+Shop items>Caddy Cougar|5e|u8|0..3
+Shop items>Caddy Frank|5f|u8|0..3
+Shop items>New Outfit #3|60|u8|0..3
+Shop items>New Outfit #4|61|u8|0..3
+Shop items>Caddy Outfit|62|u8|0..3
+Shop items>Hot Shots Golf CD|63|u8|0..3
+Shop items>Diary|64|u8|0..3
+Shop items>Weather Switcher|65|u8|0..3
+Shop items>Super Distraction|66|u8|0..3
+Shop items>Back Tee Play Rights|67|u8|0..3
+Shop items>Video Upgrade|68|u8|0..3
+Shop items>Capsule 01|6a|u8|0..3
+Shop items>Capsule 02|6b|u8|0..3
+Shop items>Capsule 03|6c|u8|0..3
+Shop items>Capsule 04|6d|u8|0..3
+Shop items>Capsule 05|6e|u8|0..3
+Shop items>Capsule 06|6f|u8|0..3
+Shop items>Capsule 07|70|u8|0..3
+Shop items>Capsule 08|71|u8|0..3
+Shop items>Capsule 09|72|u8|0..3
+Shop items>Capsule 10|73|u8|0..3
+Shop items>Capsule 11|74|u8|0..3
+Shop items>Capsule 12|75|u8|0..3
+Shop items>Capsule 13|76|u8|0..3
+Shop items>Capsule 14|77|u8|0..3
+Shop items>Secret Tiffany Outfit|78|u8|0..3
+Shop items>Secret Jonnie Outfit|79|u8|0..3
+Shop items>Secret Pete Outfit|7a|u8|0..3
+Shop items>Secret Stacey Outfit|7b|u8|0..3
+Shop items>Secret Spike Outfit|7c|u8|0..3
+Shop items>Secret Lin Outfit|7d|u8|0..3
+Shop items>Secret Mitch Outfit|7e|u8|0..3
+Shop items>Secret Estelle Outfit|7f|u8|0..3
+Shop items>Secret Toni Outfit|80|u8|0..3
+Shop items>Secret John Outfit|81|u8|0..3
+Shop items>Secret Kamala Outfit|82|u8|0..3
+Shop items>Secret Zeus Outfit|83|u8|0..3
+Shop items>Secret Blue Outfit|84|u8|0..3
+Shop items>Secret T-Bone Outfit|85|u8|0..3
+Shop items>Secret Louise Outfit|86|u8|0..3
+Shop items>Hot Tip 1|87|u8|0..3
+Shop items>Hot Tip 2|88|u8|0..3
+Shop items>Hot Tip 3|89|u8|0..3
+Shop items>Hot Tip 4|8a|u8|0..3
+Shop items>Hot Tip 5|8b|u8|0..3
+Shop items>Character Wallpaper 1|8c|u8|0..3
+Shop items>Character Wallpaper 2|8d|u8|0..3
+Shop items>Character Wallpaper 3|8e|u8|0..3
+Shop items>Camera Upgrade A|8f|u8|0..3
+Shop items>Camera Upgrade B|90|u8|0..3
+Shop items>Camera Upgrade C|91|u8|0..3
+Shop items>Camera Upgrade D|92|u8|0..3
+Shop items>Movie Theater|93|u8|0..3
+Shop items>New Winning Animation|94|u8|0..3
+Clubs>Beginner|9a|u8|0..3
+Clubs>Standard|9b|u8|0..3
+Clubs>Big Air|9c|u8|0..3
+Clubs>Pinhole|9d|u8|0..3
+Clubs>Turbo Spin|9e|u8|0..3
+Clubs>Infinity|9f|u8|0..3
+Balls>Standard|a0|u8|0..3
+Balls>Big Air|a1|u8|0..3
+Balls>Pinhole|a2|u8|0..3
+Balls>Turbo Spin|a3|u8|0..3
+Balls>Straight|a4|u8|0..3
+Balls>Beginner|a5|u8|0..3
+Balls>Side Spin|a6|u8|0..3
+Balls>Infinity|a7|u8|0..3

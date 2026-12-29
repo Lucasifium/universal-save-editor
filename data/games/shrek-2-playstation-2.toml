@@ -1,0 +1,67 @@
+name = "Shrek 2 (PlayStation 2)"
+tab = "Progress"
+accent = [110, 160, 50]
+kind = "Shrek 2 (PlayStation 2) save"
+markers = []
+subtitle = '''Close the emulator first.'''
+
+[[sections]]
+title = "Progress"
+rows = [
+    ["Levels unlocked", "/Progress/Levels unlocked"],
+]
+
+[[tables]]
+title = "Upgrades"
+path = "/Upgrades"
+cols = [["Owned", ""]]
+
+[[tables]]
+title = "Shrek's Swamp"
+path = "/Shrek's Swamp"
+cols = [["Unlocked", ""]]
+
+[[tables]]
+title = "Spooky Forest"
+path = "/Spooky Forest"
+cols = [["Unlocked", ""]]
+
+[[tables]]
+title = "Far Far Away"
+path = "/Far Far Away"
+cols = [["Unlocked", ""]]
+
+[[tables]]
+title = "Ogre Killer"
+path = "/Ogre Killer"
+cols = [["Unlocked", ""]]
+
+[[tables]]
+title = "Walking the Path"
+path = "/Walking the Path"
+cols = [["Unlocked", ""]]
+
+[[tables]]
+title = "Jack and Jill's Farm"
+path = "/Jack and Jill's Farm"
+cols = [["Unlocked", ""]]
+
+[[tables]]
+title = "Fairy Godmother's"
+path = "/Fairy Godmother's"
+cols = [["Unlocked", ""]]
+
+[[tables]]
+title = "Prison Break"
+path = "/Prison Break"
+cols = [["Unlocked", ""]]
+
+[[tables]]
+title = "The Mines"
+path = "/The Mines"
+cols = [["Unlocked", ""]]
+
+[[tables]]
+title = "Final Fight"
+path = "/Final Fight"
+cols = [["Unlocked", ""]]

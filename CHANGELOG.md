@@ -83,6 +83,10 @@
 - New game: Time Stalkers for the Dreamcast (gold).
 - New game: Viewtiful Joe 2 for the PlayStation 2 (health and VFX gauge, V-Boomerangs and bombs).
 - New game: Champions of Norrath for the PlayStation 2 (gold, attribute points, strength, intelligence, dexterity and stamina, health and mana).
+- New screen: Pokémon Pinball: Ruby & Sapphire for the Game Boy Advance (the Pokédex and the high scores of both tables).
+- New screen: Rhythm Tengoku for the Game Boy Advance (medals and high scores of every game, perfects, reading material and drum kits).
+- New screen: Mario Party 4 for the GameCube (total stars, board records, wins of every character and presents).
+- New screen: Mario Party 5 for the GameCube (total stars, Super Duel points and the board records of every character in all three files).
 - New game: Beat Down: Fists of Vengeance for the PlayStation 2 (money, level and experience, items).
 - New game: Gungrave for the PlayStation 2 (options and extras).
 - New game: Tomb Raider: The Angel of Darkness for the PlayStation 2 (money).
@@ -180,6 +184,27 @@
 - New game: World War II Sniper: Call to Victory (health and ammo).
 - Quake II RTX saves open in the Quake II screen.
 - Eye of the Beholder saves open after the party has been put in another order.
+- New screen: Pokémon Conquest for the Nintendo DS (every warrior's Pokémon: species, link experience and IVs).
+- New screen: Mario vs. Donkey Kong 2: March of the Minis for the Nintendo DS (high scores and MINIMARIO cards).
+- New screen: LostMagic for the Nintendo DS (the monsters' levels and experience and the items they carry).
+- New screen: Final Fantasy: The 4 Heroes of Light for the Nintendo DS (gil, gems and each hero's HP, experience, AP and stats).
+- New screen: Vandal Hearts II for the PlayStation (gold and who is in the party).
+- New screen: Mike Tyson Heavyweight Boxing for the PlayStation 2 (the earnings and bank account of the four custom boxers).
+- New screen: Scooby-Doo! Night of 100 Frights for the PlayStation 2 (Scooby Snacks, bubble gum, soap and monster tokens).
+- New screen: Extermination for the PlayStation 2 (health, ammunition, weapon parts, items and documents).
+- New screen: Monster Rancher 4 for the PlayStation 2 (gold, fame, items and the monsters raised to each rank).
+- New screen: Ninja Assault for the PlayStation 2 (completed chapters and missions and unlocked weapons).
+- New screen: Rumble Racing for the PlayStation 2 (unlocked cars, tracks and cups).
+- New screen: Shrek 2 for the PlayStation 2 (unlocked levels, upgrades and snapshots).
+- New screen: Hot Shots Golf 3 for the PlayStation 2 (characters, caddies, courses, clubs, balls and shop items).
+- New screen: Herdy Gerdy for the PlayStation 2 (abilities and unlocked levels).
+- New screen: Maximo: Ghosts to Glory for the PlayStation 2 (lives, koins, spirits, keys, armor, shield and sword).
+- New screen: Futurama for the PlayStation 2 (lives, health, ammunition and the gallery).
+- New screen: Mobile Suit Gundam: Journey to Jaburo for the PlayStation 2 (unlocked levels, movies and mobile suits).
+- New screen: Katamari Damacy for the PlayStation 2 (presents found).
+- New screen: MediEvil II for the PlayStation (health, gold, weapons, ammunition and shields).
+- New screen: F-Zero: Maximum Velocity for the Game Boy Advance (machines, classes, cleared circuits and options).
+- New screen: JoJo's Bizarre Adventure: All Star Battle for the PlayStation 3 (gold and three characters).
 - New screen: Bio Menace (lives, gems and score).
 - New screen: Curse of the Catacombs (health, bolts, nukes, potions and keys).
 - New screen: Kiloblaster (score).
@@ -256,6 +281,23 @@
 - New screen: Tekken 4 for the PlayStation 2 (unlocked characters and the theater).
 - New screen: MotoGP 3 for the PlayStation 2 (the 100 challenges).
 - New screen: Mortal Kombat: Deadly Alliance for the PlayStation 2 (koins, Konquest missions done, wins and losses).
+- New screen: Alter Echo for the PlayStation 2 (plasm and abilities).
+- New screen: Activision Anthology for the PlayStation 2 (game modes, commercials, and patches).
+- New screen: Shaun Palmer's Pro Snowboarder for the PlayStation 2 (rider stats, levels, cheats, and movies).
+- New screen: Speed Kings for the PlayStation 2 (respect challenges).
+- New screen: Shox for the PlayStation 2 (money, cars, stages, and trophies).
+- New screen: Cabela's Big Game Hunter for the PlayStation 2 (money, hunting areas, and options).
+- New screen: Star Wars: Bounty Hunter for the PlayStation 2 (bounties, levels, and secrets).
+- New screen: The Legend of Alon D'ar for the PlayStation 2 (gold, power points, and hero stats).
+- New screen: Sunny Garcia Surfing for the PlayStation 2 (surfers, beaches, boards, and outfits).
+- New screen: State of Emergency for the PlayStation 2 (characters, Revolution levels, and Kaos stages).
+- New screen: Heroes of Might and Magic: Quest for the DragonBone Staff for the PlayStation 2 (gold, leadership, army, and spells).
+- New screen: Stuntman for the PlayStation 2 (scenes and toys).
+- New screen: Mad Maestro! for the PlayStation 2 (free play songs, bonus games, and music room).
+- New screen: Yanya Caballista: City Skater for the PlayStation 2 (challenges).
+- New screen: Zelda II: The Adventure of Link for the NES (levels, containers, spells, items, and sword techniques).
+- New screen: Professor Layton and the Unwound Future for the Nintendo DS (picarats and hint coins).
+- New screen: Test Drive 6 for the PlayStation (money, tournaments, and challenges).
 - New screen: Tactics Ogre for the PlayStation (money, every unit's level and stats).
 - New screen: Super Mario Advance 4: Super Mario Bros. 3 for the Game Boy Advance (lives, coins and items).
 - New screen: SpongeBob SquarePants: Battle for Bikini Bottom for the PlayStation 2 (shiny objects, golden spatulas, socks and maximum health).
