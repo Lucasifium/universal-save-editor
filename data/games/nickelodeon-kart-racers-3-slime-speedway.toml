@@ -1,0 +1,13 @@
+name = "Nickelodeon Kart Racers 3: Slime Speedway"
+tab = "Racer"
+accent = [90, 190, 70]
+markers = ["/**/Records/Misc/TotalSlimeTokens"]
+subtitle = "NorGame.sav from the game's SaveGames folder. Currency and slime tokens. Close the game first."
+
+[[sections]]
+title = "Wallet"
+rows = [
+    ["Currency earned", "/**/PlayerData/State/Currency/Earned"],
+    ["Currency spent", "/**/PlayerData/State/Currency/Spent"],
+    ["Slime tokens", "/**/Records/Misc/TotalSlimeTokens"],
+]

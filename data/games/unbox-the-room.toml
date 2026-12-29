@@ -1,0 +1,13 @@
+name = "Unbox the Room"
+tab = "Progress"
+accent = [220, 140, 90]
+markers = ["/plushCounter", "/levelStars", "/completedLevels"]
+subtitle = "progressdata.json from the game's save folder. Levels finished, stars and plush toys. Close the game first."
+
+[[sections]]
+title = "Progress"
+rows = [
+    ["Levels completed", "/completedLevels"],
+    ["Last level", "/lastLevel"],
+    ["Plush toys", "/plushCounter"],
+]

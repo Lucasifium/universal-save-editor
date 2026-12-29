@@ -70005,7 +70005,6 @@ Zanthia
 Game screen: bonus points, state of puzzles and items
 = Экран игры: бонусные очки, состояние головоломок и предметов
 
-
 Game screen: journal finds and murals by chapter
 = Экран игры: находки и фрески по главам
 
@@ -70387,3 +70386,168 @@ Game screen: money, and the party's HP and MP
 
 tks<slot>.sav. Money, and the party's HP and MP. Close the game first.
 = tks<slot>.sav. Деньги, HP и MP отряда. Сначала закройте игру.
+
+Save1.sav to Save3.sav and AutoSave.sav from the game's SaveGames folder. Gold, health, courage, level and experience. Close the game first.
+= Save1.sav – Save3.sav и AutoSave.sav из папки SaveGames игры. Золото, здоровье, храбрость, уровень и опыт. Сначала закройте игру.
+
+Max courage
+= Макс. храбрость
+
+Auto04.sav and the other slots from the DXMTS\Saved\SaveGames folder. Money, points and item counts. Close the game first.
+= Auto04.sav и другие слоты из папки DXMTS\Saved\SaveGames. Деньги, очки и количество предметов. Сначала закройте игру.
+
+Element release points
+= Очки высвобождения стихий
+
+Mercenary rank points
+= Очки ранга наёмника
+
+Healing items
+= Лечебные предметы
+
+Camp items
+= Лагерные предметы
+
+NorGame.sav from the game's SaveGames folder. Currency and slime tokens. Close the game first.
+= NorGame.sav из папки SaveGames игры. Валюта и жетоны слизи. Сначала закройте игру.
+
+Currency earned
+= Заработанная валюта
+
+Currency spent
+= Потраченная валюта
+
+Slime tokens
+= Жетоны слизи
+
+savefileA, savefileB and savefileC from the game's Saves folder. Items carried and run statistics. Close the game first.
+= savefileA, savefileB и savefileC из папки Saves игры. Переносимые предметы и статистика прохождения. Сначала закройте игру.
+
+The .json.gz files in the ktsav folders of the game's saves folder. Health and ammunition. Close the game first.
+= Файлы .json.gz из папок ktsav внутри папки saves игры. Здоровье и боеприпасы. Сначала закройте игру.
+
+Ammo type 2
+= Боеприпасы, тип 2
+
+Ammo type 3
+= Боеприпасы, тип 3
+
+Ammo type 4
+= Боеприпасы, тип 4
+
+Ammo type 5
+= Боеприпасы, тип 5
+
+Ammo type 6
+= Боеприпасы, тип 6
+
+The .tres save named after your character. Skill ranks. Close the game first.
+= Сохранение .tres с именем вашего персонажа. Ранги навыков. Сначала закройте игру.
+
+Db.xml from the Daedalic Entertainment GmbH\Skyhill\Savegames folder. Health, food, level and skill points. Close the game first.
+= Db.xml из папки Daedalic Entertainment GmbH\Skyhill\Savegames. Здоровье, еда, уровень и очки навыков. Сначала закройте игру.
+
+Max food
+= Макс. запас еды
+
+savegame1.save and the other slots from the game's save folder. Money and the levels of the active party. Close the game first.
+= savegame1.save и другие слоты из папки сохранений игры. Деньги и уровни активного отряда. Сначала закройте игру.
+
+Active party
+= Активный отряд
+
+Class level
+= Уровень класса
+
+Slot1_m0.sav and its neighbours from the slot folders in the game's SaveGames folder. Gold. Close the game first.
+= Slot1_m0.sav и соседние файлы из папок слотов в папке SaveGames игры. Золото. Сначала закройте игру.
+
+release_state.txt and the other state files from the game's dialogic saves folder. Health and coins. Close the game first.
+= release_state.txt и другие слоты из папки dialogic saves игры. Здоровье и монеты. Сначала закройте игру.
+
+Coins (chapter 2)
+= Монеты (глава 2)
+
+progressdata.json from the game's save folder. Levels finished, stars and plush toys. Close the game first.
+= progressdata.json из папки сохранений игры. Пройденные уровни, звёзды и плюшевые игрушки. Сначала закройте игру.
+
+Plush toys
+= Плюшевые игрушки
+
+Slot1.es3 from the game's save folder. Money. Close the game first.
+= Slot1.es3 из папки сохранений игры. Деньги. Сначала закройте игру.
+
+yg0.save and the other slots from the game's save folder. Cookies, fish and the cats' health. Close the game first.
+= yg0.save и другие слоты из папки сохранений игры. Печенье, рыба и здоровье котов. Сначала закройте игру.
+
+Health (cat 1)
+= Здоровье (кот 1)
+
+Health (cat 2)
+= Здоровье (кот 2)
+
+saveData.sav from the game's save folder. Driver level and experience. Close the game first.
+= saveData.sav из папки сохранений игры. Уровень и опыт водителя. Сначала закройте игру.
+
+roster.xml from the game's save folder. The experience of every trooper. Close the game first.
+= roster.xml из папки сохранений игры. Опыт каждого бойца. Сначала закройте игру.
+
+SG_SaveSlotData_Slot1.sav and the other slots from the game's SaveGames folder. Each level's progress and deaths. Close the game first.
+= SG_SaveSlotData_Slot1.sav и другие слоты из папки SaveGames игры. Прогресс и смерти на каждом уровне. Сначала закройте игру.
+
+Bandage
+= Бинт
+
+Game screen: health and coins
+= Экран игры: здоровье и монеты
+
+Game screen: driver level and experience
+= Экран игры: уровень и опыт водителя
+
+Game screen: gold, health, courage, level and experience
+= Экран игры: золото, здоровье, храбрость, уровень и опыт
+
+Game screen: money, element release points, mercenary rank points and item counts
+= Экран игры: деньги, очки высвобождения стихий, очки ранга наёмника и количество предметов
+
+Game screen: the experience and missions won of every trooper
+= Экран игры: опыт и выигранные миссии каждого бойца
+
+Game screen: health and ammunition
+= Экран игры: здоровье и боеприпасы
+
+Game screen: currency earned and spent, and slime tokens
+= Экран игры: заработанная и потраченная валюта и жетоны слизи
+
+Game screen: money and the levels of the active party
+= Экран игры: деньги и уровни активного отряда
+
+Game screen: health, food, level, experience and skill points
+= Экран игры: здоровье, еда, уровень, опыт и очки навыков
+
+Game screen: each level's completion, bandage and deaths
+= Экран игры: прохождение, бинт и смерти на каждом уровне
+
+Game screen: skill ranks
+= Экран игры: ранги навыков
+
+Game screen: the items you carry, loaded ammo and run statistics
+= Экран игры: переносимые предметы, заряженные патроны и статистика
+
+Game screen: levels completed, last level and plush toys
+= Экран игры: пройденные уровни, последний уровень и плюшевые игрушки
+
+Game screen: cookies, fish and the cats' health
+= Экран игры: печенье, рыба и здоровье котов
+
+Gris
+= Gris
+
+NinjaCoin
+= NinjaCoin
+
+Sorun
+= Sorun
+
+Admin
+= Администратор

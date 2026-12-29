@@ -70006,7 +70006,6 @@ Zanthia
 Game screen: bonus points, state of puzzles and items
 = Oyun ekranı: bonus puanları, bulmacaların ve eşyaların durumu
 
-
 Game screen: journal finds and murals by chapter
 = Oyun ekranı: bölümlere göre günlük bulguları ve duvar resimleri
 
@@ -70388,3 +70387,168 @@ Game screen: money, and the party's HP and MP
 
 tks<slot>.sav. Money, and the party's HP and MP. Close the game first.
 = tks<slot>.sav. Para, ekibin HP ve MP değerleri. Önce oyunu kapat.
+
+Save1.sav to Save3.sav and AutoSave.sav from the game's SaveGames folder. Gold, health, courage, level and experience. Close the game first.
+= oyunun SaveGames klasöründeki Save1.sav - Save3.sav ve AutoSave.sav. Altın, can, cesaret, seviye ve deneyim. Önce oyunu kapatın.
+
+Max courage
+= Azami cesaret
+
+Auto04.sav and the other slots from the DXMTS\Saved\SaveGames folder. Money, points and item counts. Close the game first.
+= DXMTS\Saved\SaveGames klasöründeki Auto04.sav ve diğer yuvalar. Para, puanlar ve eşya sayıları. Önce oyunu kapatın.
+
+Element release points
+= Element salım puanları
+
+Mercenary rank points
+= Paralı asker rütbe puanı
+
+Healing items
+= İyileştirme eşyaları
+
+Camp items
+= Kamp eşyaları
+
+NorGame.sav from the game's SaveGames folder. Currency and slime tokens. Close the game first.
+= oyunun SaveGames klasöründeki NorGame.sav. Para birimi ve balçık jetonları. Önce oyunu kapatın.
+
+Currency earned
+= Kazanılan para
+
+Currency spent
+= Harcanan para
+
+Slime tokens
+= Balçık jetonları
+
+savefileA, savefileB and savefileC from the game's Saves folder. Items carried and run statistics. Close the game first.
+= oyunun Saves klasöründeki savefileA, savefileB ve savefileC. Taşınan eşyalar ve oyun istatistikleri. Önce oyunu kapatın.
+
+The .json.gz files in the ktsav folders of the game's saves folder. Health and ammunition. Close the game first.
+= Oyunun saves klasöründeki ktsav klasörlerinde bulunan .json.gz dosyaları. Can ve cephane. Önce oyunu kapatın.
+
+Ammo type 2
+= Cephane türü 2
+
+Ammo type 3
+= Cephane türü 3
+
+Ammo type 4
+= Cephane türü 4
+
+Ammo type 5
+= Cephane türü 5
+
+Ammo type 6
+= Cephane türü 6
+
+The .tres save named after your character. Skill ranks. Close the game first.
+= Karakterinizin adını taşıyan .tres kaydı. Yetenek dereceleri. Önce oyunu kapatın.
+
+Db.xml from the Daedalic Entertainment GmbH\Skyhill\Savegames folder. Health, food, level and skill points. Close the game first.
+= Daedalic Entertainment GmbH\Skyhill\Savegames klasöründeki Db.xml. Can, yiyecek, seviye ve yetenek puanları. Önce oyunu kapatın.
+
+Max food
+= Azami yiyecek
+
+savegame1.save and the other slots from the game's save folder. Money and the levels of the active party. Close the game first.
+= oyunun kayıt klasöründeki savegame1.save ve diğer yuvalar. Para ve aktif ekibin seviyeleri. Önce oyunu kapatın.
+
+Active party
+= Aktif ekip
+
+Class level
+= Sınıf seviyesi
+
+Slot1_m0.sav and its neighbours from the slot folders in the game's SaveGames folder. Gold. Close the game first.
+= Oyunun SaveGames klasöründeki yuva klasörlerinde bulunan Slot1_m0.sav ve yanındaki dosyalar. Altın. Önce oyunu kapatın.
+
+release_state.txt and the other state files from the game's dialogic saves folder. Health and coins. Close the game first.
+= oyunun dialogic saves klasöründeki release_state.txt ve diğer yuvalar. Can ve sikkeler. Önce oyunu kapatın.
+
+Coins (chapter 2)
+= Sikke (2. bölüm)
+
+progressdata.json from the game's save folder. Levels finished, stars and plush toys. Close the game first.
+= oyunun kayıt klasöründeki progressdata.json. Bitirilen bölümler, yıldızlar ve peluş oyuncaklar. Önce oyunu kapatın.
+
+Plush toys
+= Peluş oyuncaklar
+
+Slot1.es3 from the game's save folder. Money. Close the game first.
+= oyunun kayıt klasöründeki Slot1.es3. Para. Önce oyunu kapatın.
+
+yg0.save and the other slots from the game's save folder. Cookies, fish and the cats' health. Close the game first.
+= oyunun kayıt klasöründeki yg0.save ve diğer yuvalar. Kurabiyeler, balıklar ve kedilerin canı. Önce oyunu kapatın.
+
+Health (cat 1)
+= Can (kedi 1)
+
+Health (cat 2)
+= Can (kedi 2)
+
+saveData.sav from the game's save folder. Driver level and experience. Close the game first.
+= oyunun kayıt klasöründeki saveData.sav. Sürücü seviyesi ve deneyimi. Önce oyunu kapatın.
+
+roster.xml from the game's save folder. The experience of every trooper. Close the game first.
+= oyunun kayıt klasöründeki roster.xml. Her askerin deneyimi. Önce oyunu kapatın.
+
+SG_SaveSlotData_Slot1.sav and the other slots from the game's SaveGames folder. Each level's progress and deaths. Close the game first.
+= oyunun SaveGames klasöründeki SG_SaveSlotData_Slot1.sav ve diğer yuvalar. Her bölümün ilerlemesi ve ölüm sayısı. Önce oyunu kapatın.
+
+Bandage
+= Bandaj
+
+Game screen: health and coins
+= Oyun ekranı: can ve sikkeler
+
+Game screen: driver level and experience
+= Oyun ekranı: sürücü seviyesi ve deneyimi
+
+Game screen: gold, health, courage, level and experience
+= Oyun ekranı: altın, can, cesaret, seviye ve deneyim
+
+Game screen: money, element release points, mercenary rank points and item counts
+= Oyun ekranı: para, element salım puanları, paralı asker rütbe puanı ve eşya sayıları
+
+Game screen: the experience and missions won of every trooper
+= Oyun ekranı: her askerin deneyimi ve kazandığı görevler
+
+Game screen: health and ammunition
+= Oyun ekranı: can ve cephane
+
+Game screen: currency earned and spent, and slime tokens
+= Oyun ekranı: kazanılan ve harcanan para ile balçık jetonları
+
+Game screen: money and the levels of the active party
+= Oyun ekranı: para ve aktif ekibin seviyeleri
+
+Game screen: health, food, level, experience and skill points
+= Oyun ekranı: can, yiyecek, seviye, deneyim ve yetenek puanları
+
+Game screen: each level's completion, bandage and deaths
+= Oyun ekranı: her bölümün tamamlanma durumu, bandajı ve ölüm sayısı
+
+Game screen: skill ranks
+= Oyun ekranı: yetenek dereceleri
+
+Game screen: the items you carry, loaded ammo and run statistics
+= Oyun ekranı: taşınan eşyalar, dolu cephane ve oyun istatistikleri
+
+Game screen: levels completed, last level and plush toys
+= Oyun ekranı: bitirilen bölümler, son bölüm ve peluş oyuncaklar
+
+Game screen: cookies, fish and the cats' health
+= Oyun ekranı: kurabiyeler, balıklar ve kedilerin canı
+
+Gris
+= Gris
+
+NinjaCoin
+= NinjaCoin
+
+Sorun
+= Sorun
+
+Admin
+= Yönetici

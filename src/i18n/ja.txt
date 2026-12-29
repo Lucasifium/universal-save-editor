@@ -70007,7 +70007,6 @@ Zanthia
 Game screen: bonus points, state of puzzles and items
 = ゲーム画面：ボーナスポイント、謎解きとアイテムの状態
 
-
 Game screen: journal finds and murals by chapter
 = ゲーム画面: 章ごとの日誌の発見物と壁画
 
@@ -70389,3 +70388,168 @@ Game screen: money, and the party's HP and MP
 
 tks<slot>.sav. Money, and the party's HP and MP. Close the game first.
 = tks<slot>.sav。所持金、パーティのHPとMP。先にゲームを終了してください。
+
+Save1.sav to Save3.sav and AutoSave.sav from the game's SaveGames folder. Gold, health, courage, level and experience. Close the game first.
+= ゲームの SaveGames フォルダー内 Save1.sav～Save3.sav と AutoSave.sav。ゴールド、体力、勇気、レベル、経験値。先にゲームを終了してください。
+
+Max courage
+= 最大勇気
+
+Auto04.sav and the other slots from the DXMTS\Saved\SaveGames folder. Money, points and item counts. Close the game first.
+= DXMTS\Saved\SaveGames フォルダー内 Auto04.sav とほかのスロット。所持金、ポイント、アイテム数。先にゲームを終了してください。
+
+Element release points
+= エレメント解放ポイント
+
+Mercenary rank points
+= 傭兵ランクポイント
+
+Healing items
+= 回復アイテム
+
+Camp items
+= キャンプアイテム
+
+NorGame.sav from the game's SaveGames folder. Currency and slime tokens. Close the game first.
+= ゲームの SaveGames フォルダー内 NorGame.sav。通貨とスライムトークン。先にゲームを終了してください。
+
+Currency earned
+= 獲得した通貨
+
+Currency spent
+= 使った通貨
+
+Slime tokens
+= スライムトークン
+
+savefileA, savefileB and savefileC from the game's Saves folder. Items carried and run statistics. Close the game first.
+= ゲームの Saves フォルダー内 savefileA、savefileB、savefileC。所持アイテムとプレイ統計。先にゲームを終了してください。
+
+The .json.gz files in the ktsav folders of the game's saves folder. Health and ammunition. Close the game first.
+= ゲームの saves フォルダー内の ktsav フォルダーにある .json.gz ファイル。体力と弾薬。先にゲームを終了してください。
+
+Ammo type 2
+= 弾薬タイプ2
+
+Ammo type 3
+= 弾薬タイプ3
+
+Ammo type 4
+= 弾薬タイプ4
+
+Ammo type 5
+= 弾薬タイプ5
+
+Ammo type 6
+= 弾薬タイプ6
+
+The .tres save named after your character. Skill ranks. Close the game first.
+= キャラクター名の付いた .tres セーブ。スキルランク。先にゲームを終了してください。
+
+Db.xml from the Daedalic Entertainment GmbH\Skyhill\Savegames folder. Health, food, level and skill points. Close the game first.
+= Daedalic Entertainment GmbH\Skyhill\Savegames フォルダー内 Db.xml。体力、食料、レベル、スキルポイント。先にゲームを終了してください。
+
+Max food
+= 最大食料
+
+savegame1.save and the other slots from the game's save folder. Money and the levels of the active party. Close the game first.
+= ゲームのセーブフォルダー内 savegame1.save とほかのスロット。所持金とアクティブパーティーのレベル。先にゲームを終了してください。
+
+Active party
+= アクティブパーティー
+
+Class level
+= クラスレベル
+
+Slot1_m0.sav and its neighbours from the slot folders in the game's SaveGames folder. Gold. Close the game first.
+= ゲームの SaveGames フォルダー内の各スロットフォルダーにある Slot1_m0.sav と関連ファイル。ゴールド。先にゲームを終了してください。
+
+release_state.txt and the other state files from the game's dialogic saves folder. Health and coins. Close the game first.
+= ゲームの dialogic saves フォルダー内 release_state.txt とほかのスロット。体力とコイン。先にゲームを終了してください。
+
+Coins (chapter 2)
+= コイン（第2章）
+
+progressdata.json from the game's save folder. Levels finished, stars and plush toys. Close the game first.
+= ゲームのセーブフォルダー内 progressdata.json。クリアしたレベル、星、ぬいぐるみ。先にゲームを終了してください。
+
+Plush toys
+= ぬいぐるみ
+
+Slot1.es3 from the game's save folder. Money. Close the game first.
+= ゲームのセーブフォルダー内 Slot1.es3。所持金。先にゲームを終了してください。
+
+yg0.save and the other slots from the game's save folder. Cookies, fish and the cats' health. Close the game first.
+= ゲームのセーブフォルダー内 yg0.save とほかのスロット。クッキー、魚、ネコの体力。先にゲームを終了してください。
+
+Health (cat 1)
+= 体力（ネコ1）
+
+Health (cat 2)
+= 体力（ネコ2）
+
+saveData.sav from the game's save folder. Driver level and experience. Close the game first.
+= ゲームのセーブフォルダー内 saveData.sav。運転手のレベルと経験値。先にゲームを終了してください。
+
+roster.xml from the game's save folder. The experience of every trooper. Close the game first.
+= ゲームのセーブフォルダー内 roster.xml。各隊員の経験値。先にゲームを終了してください。
+
+SG_SaveSlotData_Slot1.sav and the other slots from the game's SaveGames folder. Each level's progress and deaths. Close the game first.
+= ゲームの SaveGames フォルダー内 SG_SaveSlotData_Slot1.sav とほかのスロット。各レベルの進行状況と死亡回数。先にゲームを終了してください。
+
+Bandage
+= 包帯
+
+Game screen: health and coins
+= ゲーム画面：体力とコイン
+
+Game screen: driver level and experience
+= ゲーム画面：運転手のレベルと経験値
+
+Game screen: gold, health, courage, level and experience
+= ゲーム画面：ゴールド、体力、勇気、レベル、経験値
+
+Game screen: money, element release points, mercenary rank points and item counts
+= ゲーム画面：所持金、エレメント解放ポイント、傭兵ランクポイント、アイテム数
+
+Game screen: the experience and missions won of every trooper
+= ゲーム画面：各隊員の経験値と成功ミッション数
+
+Game screen: health and ammunition
+= ゲーム画面：体力と弾薬
+
+Game screen: currency earned and spent, and slime tokens
+= ゲーム画面：獲得した通貨と使った通貨、スライムトークン
+
+Game screen: money and the levels of the active party
+= ゲーム画面：所持金とアクティブパーティーのレベル
+
+Game screen: health, food, level, experience and skill points
+= ゲーム画面：体力、食料、レベル、経験値、スキルポイント
+
+Game screen: each level's completion, bandage and deaths
+= ゲーム画面：各レベルのクリア状況、包帯、死亡回数
+
+Game screen: skill ranks
+= ゲーム画面：スキルランク
+
+Game screen: the items you carry, loaded ammo and run statistics
+= ゲーム画面：所持アイテム、装填弾数、プレイ統計
+
+Game screen: levels completed, last level and plush toys
+= ゲーム画面：クリアしたレベル、最後のレベル、ぬいぐるみ
+
+Game screen: cookies, fish and the cats' health
+= ゲーム画面：クッキー、魚、ネコの体力
+
+Gris
+= Gris
+
+NinjaCoin
+= NinjaCoin
+
+Sorun
+= Sorun
+
+Admin
+= 管理者
