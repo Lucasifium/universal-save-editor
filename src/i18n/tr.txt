@@ -72791,6 +72791,492 @@ Leaflets
 switchini.txt (title id 0100B4D012490000)
 = switchini.txt (başlık kimliği 0100B4D012490000)
 
+Attack bonus
+= Saldırı bonusu
+
+Defense bonus
+= Savunma bonusu
+
+HP bonus
+= Can bonusu
+
+Magic attack bonus
+= Büyü saldırısı bonusu
+
+Magic defense bonus
+= Büyü savunması bonusu
+
+Bunnies
+= Tavşanlar
+
+Critical rate
+= Kritik oranı
+
+Guard rate
+= Blok oranı
+
+Dark Eco
+= Dark Eco
+
+Light Eco
+= Light Eco
+
+Eco
+= Eco
+
+Precursor Orbs
+= Precursor Orbs
+
+Skull Gems
+= Skull Gems
+
+Scatter Gun
+= Scatter Gun
+
+Vulcan Fury
+= Vulcan Fury
+
+Peace Maker
+= Peace Maker
+
+Power Orbs
+= Power Orbs
+
+Fire Rod
+= Ateş asası
+
+Ice Rod
+= Buz asası
+
+Tornado Rod
+= Hortum asası
+
+Flying
+= Uçuş
+
+Reason
+= Kara büyü
+
+Green Stars
+= Yeşil Yıldızlar
+
+Stamp
+= Damga
+
+Special Cup
+= Special Cup
+
+Health (4 per heart)
+= Can (kalp başına 4)
+
+Mario and Luigi
+= Mario ve Luigi
+
+Monster Guts
+= Canavar iç organları
+
+Monster Horns
+= Canavar boynuzları
+
+Monster Tails
+= Canavar kuyrukları
+
+Most flower points
+= En fazla çiçek puanı
+
+Party Points
+= Parti puanları
+
+Trophies and reports
+= Kupalar ve raporlar
+
+Sets every material to 999, the most the game holds. Food, trophies and reports stay as they are.
+= Her malzemeyi oyunun tutabildiği en yüksek sayı olan 999 yapar. Yiyecekler, kupalar ve raporlar olduğu gibi kalır.
+
+This is an encrypted Overcooked! 2 save. Open it from its own folder (Overcooked2\\<Steam ID>) or enter your Steam ID (17 digits) in Tools › Decrypt with password.
+= Bu, şifrelenmiş bir Overcooked! 2 kaydı. Kendi klasöründen (Overcooked2\\<Steam ID>) açın veya Araçlar › Parolayla şifre çöz bölümüne Steam ID'nizi (17 hane) girin.
+
+bank0.bin inside the save folder
+= kayıt klasöründeki bank0.bin
+
+Game screen: Precursor Orbs
+= Oyun ekranı: Precursor Orbs
+
+Game screen: Precursor Orbs, Skull Gems, Dark Eco and Light Eco
+= Oyun ekranı: Precursor Orbs, Skull Gems, Dark Eco ve Light Eco
+
+Game screen: Precursor Orbs, Skull Gems, Dark Eco and the ammo of all four guns
+= Oyun ekranı: Precursor Orbs, Skull Gems, Dark Eco ve dört silahın cephanesi
+
+Game screen: coins and Power Orbs, also of Donkey Kong Adventure
+= Oyun ekranı: jetonlar ve Power Orbs, Donkey Kong Adventure dahil
+
+Game screen: coins and Star Bits
+= Oyun ekranı: jetonlar ve yıldız parçaları
+
+Game screen: coins, Frog Coins, flower points, and every party member's level, experience, HP, stats and stat bonuses
+= Oyun ekranı: jetonlar, kurbağa jetonları, çiçek puanları ve her grup üyesinin seviyesi, deneyimi, canı, nitelikleri ve bonusları
+
+Game screen: coins, each brother's HP, BP, stats, bonus points and experience, items, pants, badges, accessories and beans
+= Oyun ekranı: jetonlar, her kardeşin canı, BP'si, nitelikleri, bonus puanları ve deneyimi, eşyalar, pantolonlar, rozetler, aksesuarlar ve fasulyeler
+
+Game screen: gold, every unit's level, HP, stats, motivation and skill levels, and the convoy with uses left; each stat stops at that character's own limit
+= Oyun ekranı: altın, her birimin seviyesi, canı, nitelikleri, motivasyonu ve yetenek seviyeleri ile kalan kullanımlarıyla konvoy; her nitelik karakterin kendi sınırında durur
+
+Game screen: gold, renown, everyone's level and stat bonuses, and the items you carry
+= Oyun ekranı: altın, ün, herkesin seviyesi ve nitelik bonusları ile taşıdığınız eşyalar
+
+Game screen: health, keys, matches, Firecrackers, equipment, eggs and bunnies of every save slot, and the figurines
+= Oyun ekranı: her kayıt yuvasının canı, anahtarları, kibritleri, maytapları, teçhizatı, yumurtaları ve tavşanları ile biblolar
+
+Game screen: rupees and health
+= Oyun ekranı: rupiler ve can
+
+Game screen: rupees, every character's level, food, materials and trophies by name, with Max crafting materials (999 each)
+= Oyun ekranı: rupiler, her karakterin seviyesi, adlarıyla yiyecekler, malzemeler ve kupalar, ayrıca malzemeleri en fazlaya çıkarma (her biri 999)
+
+Game screen: rupees, heart containers, monster parts, items and their upgrades, and bottles
+= Oyun ekranı: rupiler, kalp kapları, canavar parçaları, eşyalar ve geliştirmeleri ile şişeler
+
+Game screen: the Green Stars and stamp of every level, and lives and coins in Wii U saves
+= Oyun ekranı: her bölümün Yeşil Yıldızları ve damgası, Wii U kayıtlarında ayrıca canlar ve jetonlar
+
+Game screen: the Party Points you spend in the shop
+= Oyun ekranı: mağazada harcanan parti puanları
+
+Game screen: the characters and costumes you own, and the Special Cup
+= Oyun ekranı: sahip olduğunuz karakterler ve kostümler ile Special Cup
+
+A SMR_Save file from the game's save folder. Coins, Frog Coins, flower points and the party. Close the emulator first.
+= Oyunun kayıt klasöründeki bir SMR_Save dosyası. Jetonlar, kurbağa jetonları, çiçek puanları ve grup. Önce emülatörü kapatın.
+
+AnimalWell.sav from AppData\LocalLow\Billy Basso\Animal Well. Every slot in use has its own column. Close the game first.
+= AppData\LocalLow\Billy Basso\Animal Well içindeki AnimalWell.sav. Kullanılan her yuvanın kendi sütunu vardır. Önce oyunu kapatın.
+
+CoopSlot_SaveFile_0.save from AppData\LocalLow\Team17\Overcooked2\<Steam ID>. The score, stars and state of every level. The DLC files hold the expansions. Close the game first.
+= AppData\LocalLow\Team17\Overcooked2\<Steam ID> içindeki CoopSlot_SaveFile_0.save. Her bölümün puanı, yıldızları ve durumu. DLC dosyaları ek paketleri tutar. Önce oyunu kapatın.
+
+GameData.bin from the Wii U or Switch version. Green Stars and stamps of every level. Close the emulator first.
+= Wii U veya Switch sürümündeki GameData.bin. Her bölümün Yeşil Yıldızları ve damgaları. Önce emülatörü kapatın.
+
+ML1_001.sav to ML1_003.sav, one for each slot. Coins, the brothers, items, gear and beans. Close the emulator first.
+= ML1_001.sav ile ML1_003.sav arası, her yuva için bir dosya. Jetonlar, kardeşler, eşyalar, teçhizat ve fasulyeler. Önce emülatörü kapatın.
+
+One save slot (Save_0.bin to Save_2.bin). Rupees, hearts, monster parts, items and bottles. Close the emulator first.
+= Bir kayıt yuvası (Save_0.bin ile Save_2.bin arası). Rupiler, kalpler, canavar parçaları, eşyalar ve şişeler. Önce emülatörü kapatın.
+
+One save slot (bank0.bin and up) of the save folder. Close the emulator first.
+= Kayıt klasöründeki bir yuva (bank0.bin ve sonrası). Önce emülatörü kapatın.
+
+RKB1_Slot.SAVE to RKB3_Slot.SAVE, and the _DK_ files for Donkey Kong Adventure. Coins and Power Orbs. Close the emulator first.
+= RKB1_Slot.SAVE ile RKB3_Slot.SAVE arası ve Donkey Kong Adventure için _DK_ dosyaları. Jetonlar ve Power Orbs. Önce emülatörü kapatın.
+
+SHK_SaveFile0_Slot0_Slot.SAVE and the other slots. Coins and Star Bits. Close the emulator first.
+= SHK_SaveFile0_Slot0_Slot.SAVE ve diğer yuvalar. Jetonlar ve yıldız parçaları. Önce emülatörü kapatın.
+
+UCSAVEFILE.DAT and the numbered files beside it. Gold, renown, everyone's level and stat bonuses, and the items you carry. Close the emulator first.
+= UCSAVEFILE.DAT ve yanındaki numaralı dosyalar. Altın, ün, herkesin seviyesi ve nitelik bonusları ile taşıdığınız eşyalar. Önce emülatörü kapatın.
+
+account.sav from the game's save data. The characters and costumes you own, and the Special Cup. Close the emulator first.
+= Oyunun kayıt verisindeki account.sav. Sahip olduğunuz karakterler ve kostümler ile Special Cup. Önce emülatörü kapatın.
+
+buffer_save.dat from the game's save folder. The Party Points you spend in the shop. Close the emulator first.
+= Oyunun kayıt klasöründeki buffer_save.dat. Mağazada harcanan parti puanları. Önce emülatörü kapatın.
+
+main.bin of one save slot (slot00, file00). Rupees and health. Close the emulator first.
+= Bir kayıt yuvasının main.bin dosyası (slot00, file00). Rupiler ve can. Önce emülatörü kapatın.
+
+slot00 to slot24. Gold, every unit's level, stats and skill levels, and the convoy. Each stat stops at that character's own limit. Close the emulator first.
+= slot00 ile slot24 arası. Altın, her birimin seviyesi, nitelikleri ve yetenek seviyeleri ile konvoy. Her nitelik karakterin kendi sınırında durur. Önce emülatörü kapatın.
+
+svdt from the game's save folder. Rupees, every character's level, food, materials and trophies. Close the emulator first.
+= Oyunun kayıt klasöründeki svdt. Rupiler, her karakterin seviyesi, yiyecekler, malzemeler ve kupalar. Önce emülatörü kapatın.
+
+Game screen: raw material, Pup Drive and every item in the pack
+= Oyun ekranı: ham madde, azim puanı ve çantadaki tüm eşyalar
+
+single.sav from a slot's folder. Raw material, Pup Drive and everything in the pack. Close the emulator first.
+= Bir kayıt klasöründeki single.sav. Ham madde, azim puanı ve çantadaki her şey. Önce emülatörü kapatın.
+
+Raw material
+= Ham madde
+
+Pup Drive
+= Azim puanı
+
+Aeion
+= Aeion
+
+Maximum Aeion
+= En yüksek Aeion
+
+Super Missiles
+= Süper füzeler
+
+Maximum Super Missiles
+= En çok süper füze
+
+Super Sea Snails
+= Süper deniz salyangozları
+
+Octo Valley
+= Octo Valley
+
+Power Eggs
+= Güç yumurtaları
+
+Hero Shot
+= Hero Shot
+
+Ink tank
+= Mürekkep deposu
+
+Splat Bomb
+= Splat Bomb
+
+Burst Bomb
+= Burst Bomb
+
+Ability 1
+= Yetenek 1
+
+Ability 2
+= Yetenek 2
+
+Ability 3
+= Yetenek 3
+
+Home loan
+= Ev kredisi
+
+Town hall donations
+= Belediyeye bağışlar
+
+Nook Points
+= Nook puanları
+
+Neighbors
+= Komşular
+
+Adventure log
+= Macera günlüğü
+
+Quick save
+= Hızlı kayıt
+
+Game screen: energy, missiles, Super Missiles, Power Bombs and every ability of all three slots
+= Oyun ekranı: üç yuvanın tümünde enerji, füzeler, süper füzeler, güç bombaları ve bütün yetenekler
+
+Game screen: energy, missiles, Power Bombs, security level and every ability of all three slots
+= Oyun ekranı: üç yuvanın tümünde enerji, füzeler, güç bombaları, güvenlik seviyesi ve bütün yetenekler
+
+Game screen: energy, Aeion, missiles, Power Bombs and every ability
+= Oyun ekranı: enerji, Aeion, füzeler, güç bombaları ve bütün yetenekler
+
+Game screen: Rupees and all 67 materials
+= Oyun ekranı: rupiler ve 67 malzemenin tümü
+
+Game screen: money, level, rank, Octo Valley upgrades and gear abilities
+= Oyun ekranı: para, seviye, derece, Octo Valley yükseltmeleri ve donanım yetenekleri
+
+Game screen: bells, Nook Points, pockets, the home loan and friendships
+= Oyun ekranı: çanlar, Nook puanları, cepler, ev kredisi ve dostluklar
+
+Game screen: gold, mini medals, skill points and the whole bag
+= Oyun ekranı: altın, mini madalyalar, beceri puanları ve bütün çanta
+
+The cartridge save of the American or European game. Bells, Nook Points and pockets of every resident, the home loan and how much each neighbor likes you. Close the emulator first.
+= Amerikan ya da Avrupa kartuşunun kaydı. Her sakinin çanları, Nook puanları ve cepleri, ev kredisi ve her komşunun seni ne kadar sevdiği. Önce emülatörü kapatın.
+
+The cartridge save of the DS game. Gold, mini medals, everyone's skill points to spend and what is in the bag. Close the emulator first.
+= DS kartuşunun kaydı. Altın, mini madalyalar, herkesin harcanacak beceri puanları ve çantadakiler. Önce emülatörü kapatın.
+
+The cartridge save of the American or European game, from an emulator or a cartridge reader. Every slot in use has its own column. Close the emulator first.
+= Amerikan ya da Avrupa kartuşunun, emülatörden ya da kartuş okuyucudan alınan kaydı. Kullanılan her yuvanın kendi sütunu var. Önce emülatörü kapatın.
+
+common.bmssv in a profile folder. Energy, Aeion, missiles, Power Bombs, suits, beams and abilities. Close the emulator first.
+= Bir profile klasöründeki common.bmssv. Enerji, Aeion, füzeler, güç bombaları, giysiler, ışınlar ve yetenekler. Önce emülatörü kapatın.
+
+The cartridge save of the Game Boy Advance game, from an emulator or a cartridge reader. Every slot in use has its own column. Close the emulator first.
+= Game Boy Advance kartuşunun, emülatörden ya da kartuş okuyucudan alınan kaydı. Kullanılan her yuvanın kendi sütunu var. Önce emülatörü kapatın.
+
+save.dat from the game's save folder. Money, level, rank, Octo Valley upgrades and the abilities of your gear. Close the emulator first.
+= Oyunun kayıt klasöründeki save.dat. Para, seviye, derece, Octo Valley yükseltmeleri ve donanımının yetenekleri. Önce emülatörü kapatın.
+
+SaveData.bin. Rupees and every material for new outfits. Close the emulator first.
+= SaveData.bin. Rupiler ve yeni kıyafetler için bütün malzemeler. Önce emülatörü kapatın.
+
+Sets every material to 99, the most the game holds.
+= Her malzemeyi oyunun izin verdiği en yüksek değer olan 99 yapar.
+
+single.sav (title id 0100B7C00933A000)
+= single.sav (başlık kimliği 0100B7C00933A000)
+
+common.bmssv in a profile folder
+= profil klasöründeki common.bmssv
+
+mlc01\\usr\\save of Cemu, or a save dump of the console
+= Cemu'nun mlc01\usr\save klasörü veya konsoldan alınmış bir kayıt dökümü
+
+game.sav in the game's save folder. Unlocked levels, checkpoints and death counts. Close the game first.
+= Oyunun kayıt klasöründeki game.sav. Açılan bölümler, kontrol noktaları ve ölüm sayıları. Önce oyunu kapatın.
+
+Unlocked checkpoint
+= Açılan kontrol noktası
+
+This level
+= Bu bölüm
+
+AutoSave.sav and QuickSave.sav. Health, armor, demon energy and ammo. Close the game first.
+= AutoSave.sav ve QuickSave.sav. Can, zırh, iblis enerjisi ve cephane. Önce oyunu kapatın.
+
+Max armor
+= Azami zırh
+
+Demon energy
+= İblis enerjisi
+
+save.sg in the game's Engine folder. The chapters you have reached. Close the game first.
+= Oyunun Engine klasöründeki save.sg. Ulaştığınız bölümler. Önce oyunu kapatın.
+
+Chapter progress
+= Bölüm ilerlemesi
+
+The .sav files in %LOCALAPPDATA%\ColonyShipGame\Saved\SaveGames. Your character's level and experience. Close the game first.
+= %LOCALAPPDATA%\ColonyShipGame\Saved\SaveGames içindeki .sav dosyaları. Karakterinizin seviyesi ve tecrübesi. Önce oyunu kapatın.
+
+KQ3SG.1 to KQ3SG.12 in the game's folder. Score and everything Gwydion carries. Close the game first.
+= Oyun klasöründeki KQ3SG.1 ile KQ3SG.12 arası. Puan ve Gwydion adlı kahramanın taşıdığı her şey. Önce oyunu kapatın.
+
+BCSG.1 to BCSG.12 in the game's folder. Score and everything Taran carries. Close the game first.
+= Oyun klasöründeki BCSG.1 ile BCSG.12 arası. Puan ve Taran adlı kahramanın taşıdığı her şey. Önce oyunu kapatın.
+
+The data file of your player profile in the game's folder. Campaign progress and difficulty. Close the game first.
+= Oyun klasöründeki oyuncu profilinizin data dosyası. Sefer ilerlemesi ve zorluk. Önce oyunu kapatın.
+
+Campaign.ini in the game's System folder. The missions your career has opened. Close the game first.
+= Oyunun System klasöründeki Campaign.ini. Kariyerinizde açılan görevler. Önce oyunu kapatın.
+
+Unlocked missions
+= Açılan görevler
+
+PP_<n>.sav in Documents\My Games\TrainSimWorld3\Saved\SaveGames. Driver, route and train experience. Close the game first.
+= Documents\My Games\TrainSimWorld3\Saved\SaveGames içindeki PP_<n>.sav. Makinist, hat ve tren tecrübesi. Önce oyunu kapatın.
+
+Routes
+= Hatlar
+
+Trains
+= Trenler
+
+system_data.blk in Documents\My Games\Towers. Gold, crystals and skill levels of the current game. Close the game first.
+= Documents\My Games\Towers içindeki system_data.blk. Geçerli oyunun altını, kristalleri ve yetenek seviyeleri. Önce oyunu kapatın.
+
+Game screen: unlocked levels, checkpoints and deaths
+= Oyun ekranı: açılan bölümler, kontrol noktaları ve ölümler
+
+Game screen: health, armor, demon energy and ammo
+= Oyun ekranı: can, zırh, iblis enerjisi ve cephane
+
+Game screen: chapter progress
+= Oyun ekranı: bölüm ilerlemesi
+
+Game screen: your character's level and experience
+= Oyun ekranı: karakterinizin seviyesi ve tecrübesi
+
+Game screen: score and everything Gwydion carries
+= Oyun ekranı: puan ve Gwydion adlı kahramanın taşıdığı her şey
+
+Game screen: score and everything Taran carries
+= Oyun ekranı: puan ve Taran adlı kahramanın taşıdığı her şey
+
+Game screen: campaign progress and difficulty
+= Oyun ekranı: sefer ilerlemesi ve zorluk
+
+Game screen: unlocked career missions
+= Oyun ekranı: açılan kariyer görevleri
+
+Game screen: driver level and experience, and the experience of every route and train
+= Oyun ekranı: makinist seviyesi ve tecrübesi ile her hat ve trenin tecrübesi
+
+Game screen: money, crystals and skill levels
+= Oyun ekranı: para, kristaller ve yetenek seviyeleri
+
+data (in your profile folder)
+= data (profil klasörünüzde)
+
+SaveFile.es3. The credits held in each of the game's stored saves. Close the game first.
+= SaveFile.es3. Oyunun her kaydındaki krediler. Önce oyunu kapatın.
+
+Save 8
+= Kayıt 8
+
+Save 9
+= Kayıt 9
+
+Save 10
+= Kayıt 10
+
+Chapter 6
+= Bölüm 6
+
+Chapter 7
+= Bölüm 7
+
+Chapter 8
+= Bölüm 8
+
+Chapter 9
+= Bölüm 9
+
+Chapter 10
+= Bölüm 10
+
+Chapter 11
+= Bölüm 11
+
+savedata_01.dat and the other save slots. Food, water, oxygen and each family member's health and stats. Close the game first.
+= savedata_01.dat ve diğer kayıt yuvaları. Yiyecek, su, oksijen ve her aile üyesinin sağlığı ile nitelikleri. Önce oyunu kapatın.
+
+Desperate meat
+= Çaresizlik eti
+
+Spider-Man
+= Spider-Man
+
+The game0.ini style save files of the 2004 PC game. Health, hero points for each chapter and collection points. Close the game first.
+= 2004 PC oyununun game0.ini türü kayıtları. Sağlık, her bölümün kahraman puanları ve koleksiyon puanları. Önce oyunu kapatın.
+
+Collection points
+= Koleksiyon puanı
+
+GAMESTATE save files. Level, experience, skill points, the skill trees, and which weapons and skins are unlocked. Close the game first.
+= GAMESTATE kayıt dosyaları. Seviye, deneyim, beceri puanları, beceri ağaçları ve açılmış silahlarla görünümler. Önce oyunu kapatın.
+
+Light attacks
+= Hafif saldırılar
+
+Heavy attacks
+= Ağır saldırılar
+
+Standard weapons
+= Standart silahlar
+
+Skins
+= Görünümler
+
+Game screen: the credits in each stored save
+= Oyun ekranı: her kayıttaki krediler
+
+Game screen: food, water, oxygen and each family member's health and stats
+= Oyun ekranı: yiyecek, su, oksijen ve her aile üyesinin sağlığı ile nitelikleri
+
+Game screen: health, collection points and the hero points of each chapter
+= Oyun ekranı: sağlık, koleksiyon puanı ve her bölümün kahraman puanları
+
+Game screen: level, experience, skill points, skill trees, weapons and skins
+= Oyun ekranı: seviye, deneyim, beceri puanları, beceri ağaçları, silahlar ve görünümler
+
 Spirit stones
 = Ruh taşları
 

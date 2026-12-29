@@ -1,0 +1,28 @@
+name = "Mario Kart World (Switch 2)"
+tab = "Racers"
+accent = [60, 120, 210]
+kind = "Mario Kart World save"
+markers = []
+subtitle = "account.sav from the game's save data. The characters and costumes you own, and the Special Cup. Close the emulator first."
+
+[[sections]]
+title = "Cups"
+rows = [
+    ["Special Cup", "/Status/Special Cup shown"],
+]
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+name = []
+cols = [
+    ["Owned", "/Owned"],
+]
+
+[[tables]]
+title = "Costumes"
+path = "/Costumes"
+name = []
+cols = [
+    ["Owned", "/Owned"],
+]

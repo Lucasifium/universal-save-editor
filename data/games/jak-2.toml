@@ -1,0 +1,25 @@
+name = "Jak II (PlayStation 2)"
+tab = "Jak"
+accent = [110, 90, 170]
+kind = "Jak II save"
+markers = []
+subtitle = "One save slot (bank0.bin and up) of the save folder. Close the emulator first."
+tiles = [
+    ["Precursor Orbs", "/Status/Precursor Orbs"],
+    ["Skull Gems", "/Status/Skull Gems"],
+]
+
+[[sections]]
+title = "Eco"
+rows = [
+    ["Dark Eco", "/Status/Dark Eco"],
+]
+
+[[sections]]
+title = "Ammo"
+rows = [
+    ["Blaster", "/Ammo/Blaster"],
+    ["Scatter Gun", "/Ammo/Scatter Gun"],
+    ["Vulcan Fury", "/Ammo/Vulcan Fury"],
+    ["Peace Maker", "/Ammo/Peace Maker"],
+]
