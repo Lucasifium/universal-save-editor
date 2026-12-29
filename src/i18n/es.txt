@@ -80876,3 +80876,300 @@ Game screen: money and the level, HP and stats of all six characters of the firs
 
 data1, data2 and so on in Batenkaitos1\Batenkaitos_Data\sd\py. You can change money and the level, HP and stats of all six characters of the first game.
 = data1, data2, etc. en Batenkaitos1\Batenkaitos_Data\sd\py. Puedes cambiar: dinero y nivel, PV y atributos de los seis personajes del primer juego.
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change money, essence, experience, and the quantity in each item slot.
+= Una partida de PlayStation 2, en una tarjeta de memoria o exportada como un solo archivo. Se puede cambiar: dinero, esencia, experiencia, cantidad en cada casilla de objetos.
+
+Game screen: money, essence, experience, and the quantity in each item slot
+= Pantalla del juego: dinero, esencia, experiencia, cantidad en cada casilla de objetos
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change armor, cleared missions, and weapons.
+= Una partida de PlayStation 2, en una tarjeta de memoria o exportada como un solo archivo. Se puede cambiar: armadura, misiones completadas, armas.
+
+Game screen: armor, cleared missions, and weapons in each slot
+= Pantalla del juego: armadura, misiones completadas y armas de cada ranura
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change the level, experience, and weapons of every character, item levels, and what is unlocked.
+= Una partida de PlayStation 2, en una tarjeta de memoria o exportada como un solo archivo. Se puede cambiar: nivel, experiencia y armas de cada personaje, niveles de los objetos, contenido desbloqueado.
+
+Game screen: the level, experience and weapons of every character, item levels, and what is unlocked
+= Pantalla del juego: nivel, experiencia y armas de cada personaje, niveles de los objetos, contenido desbloqueado
+
+Essence of Amahagane
+= Esencia de Amahagane
+
+Yoshitsune's experience
+= Experiencia de Yoshitsune
+
+Benkei's experience
+= Experiencia de Benkei
+
+Infantry armor
+= Armadura de la infantería
+
+Pale Wing armor
+= Armadura de Pale Wing
+
+Hardest
+= Muy difícil
+
+Slot 1: infantry missions
+= Ranura 1: misiones de infantería
+
+Slot 1: Pale Wing missions
+= Ranura 1: misiones de Pale Wing
+
+Slot 2: infantry missions
+= Ranura 2: misiones de infantería
+
+Slot 2: Pale Wing missions
+= Ranura 2: misiones de Pale Wing
+
+Slot 3: infantry missions
+= Ranura 3: misiones de infantería
+
+Slot 3: Pale Wing missions
+= Ranura 3: misiones de Pale Wing
+
+Slot 4: infantry missions
+= Ranura 4: misiones de infantería
+
+Slot 4: Pale Wing missions
+= Ranura 4: misiones de Pale Wing
+
+Slot 5: infantry missions
+= Ranura 5: misiones de infantería
+
+Slot 5: Pale Wing missions
+= Ranura 5: misiones de Pale Wing
+
+Slot 5: weapons
+= Ranura 5: armas
+
+Slot 6: infantry missions
+= Ranura 6: misiones de infantería
+
+Slot 6: Pale Wing missions
+= Ranura 6: misiones de Pale Wing
+
+Slot 6: weapons
+= Ranura 6: armas
+
+Slot 7: infantry missions
+= Ranura 7: misiones de infantería
+
+Slot 7: Pale Wing missions
+= Ranura 7: misiones de Pale Wing
+
+Slot 7: weapons
+= Ranura 7: armas
+
+Slot 8: infantry missions
+= Ranura 8: misiones de infantería
+
+Slot 8: Pale Wing missions
+= Ranura 8: misiones de Pale Wing
+
+Slot 8: weapons
+= Ranura 8: armas
+
+Lands
+= Territorios
+
+Character gallery
+= Galería de personajes
+
+Last music tracks
+= Últimas pistas de música
+
+Weapon 5
+= Arma 5
+
+Weapon 6
+= Arma 6
+
+Champions
+= Campeones
+
+Champion 1: statistics
+= Campeón 1: atributos
+
+Champion 1: skills
+= Campeón 1: habilidades
+
+Champion 2: statistics
+= Campeón 2: atributos
+
+Champion 2: skills
+= Campeón 2: habilidades
+
+Champion 3: statistics
+= Campeón 3: atributos
+
+Champion 3: skills
+= Campeón 3: habilidades
+
+Champion 4: statistics
+= Campeón 4: atributos
+
+Champion 4: skills
+= Campeón 4: habilidades
+
+A saved game of the Amiga or Atari ST version. You can change the health, food, statistics, and skills of your champions.
+= Una partida de la versión de Amiga o Atari ST. Se puede cambiar: salud, comida, atributos y habilidades de los campeones.
+
+Game screen: health, food, statistics, and skills of the champions, from the Amiga and Atari ST versions
+= Pantalla del juego: salud, comida, atributos y habilidades de los campeones, en las versiones de Amiga y Atari ST
+
+The save disk of the emulator, or the file copied off it
+= El disco de guardado del emulador o el archivo copiado de él
+
+Priest
+= Sacerdote
+
+Swing
+= Blandir
+
+Thrust
+= Estocada
+
+Club
+= Garrote
+
+Fight
+= Luchar
+
+Shoot
+= Disparar
+
+Identify
+= Identificar
+
+Defend
+= Defender
+
+Anti-magic
+= Antimagia
+
+Anti-fire
+= Antifuego
+
+Game screen: gold and every character's level, HP and AP
+= Pantalla del juego: oro y nivel, HP y AP de cada personaje
+
+Game screen: gold and every character's level and HP
+= Pantalla del juego: oro y nivel y HP de cada personaje
+
+Game screen: every character's level, HP and MP
+= Pantalla del juego: nivel, HP y MP de cada personaje
+
+Game screen: gold and every character's level, HP and MP
+= Pantalla del juego: oro y nivel, HP y MP de cada personaje
+
+Game screen: gold, experience, HP, MP, herbs, keys, items and equipment
+= Pantalla del juego: oro, experiencia, HP, MP, hierbas, llaves, objetos y equipo
+
+Game screen: every character's level, HP, MP, stats and items
+= Pantalla del juego: nivel, HP, MP, atributos y objetos de cada personaje
+
+Game screen: money, the bank and every character's level, HP, PP and stats
+= Pantalla del juego: dinero, el dinero del banco y nivel, HP, PP y atributos de cada personaje
+
+Game screen: gold, level, experience, HP, MP, strength and defense
+= Pantalla del juego: oro, nivel, experiencia, HP, MP, fuerza y defensa
+
+Game screen: both survivors' health, stamina, water and food
+= Pantalla del juego: salud, resistencia, agua y comida de ambos supervivientes
+
+Game screen: all four currencies, every character's level, experience and HP, items, weapons, alchemy, charms, and a Max crafting materials button for the ingredients
+= Pantalla del juego: las cuatro monedas, nivel, experiencia y HP de cada personaje, objetos, armas, alquimia, amuletos y un botón para llevar todos los ingredientes al máximo
+
+Game screen: gems and HP
+= Pantalla del juego: gemas y HP
+
+Game screen: gems, level, HP, strength, defense and luck
+= Pantalla del juego: gemas, nivel, HP, fuerza, defensa y suerte
+
+Game screen: the weapons and ammunition carried
+= Pantalla del juego: las armas y la munición que llevas
+
+A Super Nintendo save from an emulator or a cartridge.
+= Una partida de Super Nintendo de un emulador o un cartucho.
+
+A NES save from an emulator or a cartridge.
+= Una partida de NES de un emulador o un cartucho.
+
+Slot 1: ingredients
+= Ranura 1: ingredientes
+
+Slot 1: alchemy
+= Ranura 1: alquimia
+
+Slot 1: charms
+= Ranura 1: amuletos
+
+Slot 1: hero items
+= Ranura 1: objetos del héroe
+
+Slot 1: prince items
+= Ranura 1: objetos del príncipe
+
+Slot 1: princess items
+= Ranura 1: objetos de la princesa
+
+Slot 2: ingredients
+= Ranura 2: ingredientes
+
+Slot 2: alchemy
+= Ranura 2: alquimia
+
+Slot 2: charms
+= Ranura 2: amuletos
+
+Slot 2: hero items
+= Ranura 2: objetos del héroe
+
+Slot 2: prince items
+= Ranura 2: objetos del príncipe
+
+Slot 2: princess items
+= Ranura 2: objetos de la princesa
+
+Slot 3: ingredients
+= Ranura 3: ingredientes
+
+Slot 3: alchemy
+= Ranura 3: alquimia
+
+Slot 3: charms
+= Ranura 3: amuletos
+
+Slot 3: hero items
+= Ranura 3: objetos del héroe
+
+Slot 3: prince items
+= Ranura 3: objetos del príncipe
+
+Slot 3: princess items
+= Ranura 3: objetos de la princesa
+
+Slot 4: ingredients
+= Ranura 4: ingredientes
+
+Slot 4: alchemy
+= Ranura 4: alquimia
+
+Slot 4: charms
+= Ranura 4: amuletos
+
+Magic keys
+= Llaves mágicas
+
+Talons
+= Garras
+
+Jewels
+= Joyas
+
+Raises every alchemy ingredient to 99, the most the game lets you carry.
+= Sube cada ingrediente de alquimia a 99, el máximo que permite llevar el juego.

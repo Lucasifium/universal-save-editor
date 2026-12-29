@@ -1,0 +1,5 @@
+!kind|Azure Dreams save
+!size|6000
+!is|4|8260829a82958292
+!xor|u32|u32|208|6000|204
+General>Money|2d5c|u32|0..100663295|224

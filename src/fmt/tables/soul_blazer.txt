@@ -1,0 +1,12 @@
+!kind|Soul Blazer save
+!size|2000
+!slots|400|4
+!copy|1000|3fe
+!any|0|3fa
+!not|32c|u16
+!le|32c|u16|100
+!sum|u16|u16|0|3fa|3fa|3652
+!xor|u16|u16|0|3fa|3fc|3652
+General>Gems|308|c24|0..999999
+General>HP|32a|u16|0..100
+General>Max HP|32c|u16|1..100

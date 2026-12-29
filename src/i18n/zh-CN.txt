@@ -80874,3 +80874,300 @@ Game screen: money and the level, HP and stats of all six characters of the firs
 
 data1, data2 and so on in Batenkaitos1\Batenkaitos_Data\sd\py. You can change money and the level, HP and stats of all six characters of the first game.
 = Batenkaitos1\Batenkaitos_Data\sd\py 中的 data1、data2 等。可修改：初代游戏的金钱，以及全部六名角色的等级、HP和属性。
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change money, essence, experience, and the quantity in each item slot.
+= PlayStation 2 存档，可以在记忆卡中，也可以是单独导出的文件。可以修改：金钱、精华、经验、每个物品栏位的数量。
+
+Game screen: money, essence, experience, and the quantity in each item slot
+= 游戏界面：金钱、精华、经验、每个物品栏位的数量
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change armor, cleared missions, and weapons.
+= PlayStation 2 存档，可以在记忆卡中，也可以是单独导出的文件。可以修改：装甲、已完成的任务、武器。
+
+Game screen: armor, cleared missions, and weapons in each slot
+= 游戏界面：每个存档位的装甲、已完成的任务和武器
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change the level, experience, and weapons of every character, item levels, and what is unlocked.
+= PlayStation 2 存档，可以在记忆卡中，也可以是单独导出的文件。可以修改：每个角色的等级、经验值和武器、物品等级、已解锁内容。
+
+Game screen: the level, experience and weapons of every character, item levels, and what is unlocked
+= 游戏界面：每个角色的等级、经验值和武器、物品等级、已解锁内容
+
+Essence of Amahagane
+= 天钢精华
+
+Yoshitsune's experience
+= 义经的经验值
+
+Benkei's experience
+= 弁庆的经验值
+
+Infantry armor
+= 步兵的装甲
+
+Pale Wing armor
+= Pale Wing 的装甲
+
+Hardest
+= 最难
+
+Slot 1: infantry missions
+= 存档位 1: 步兵任务
+
+Slot 1: Pale Wing missions
+= 存档位 1: Pale Wing 任务
+
+Slot 2: infantry missions
+= 存档位 2: 步兵任务
+
+Slot 2: Pale Wing missions
+= 存档位 2: Pale Wing 任务
+
+Slot 3: infantry missions
+= 存档位 3: 步兵任务
+
+Slot 3: Pale Wing missions
+= 存档位 3: Pale Wing 任务
+
+Slot 4: infantry missions
+= 存档位 4: 步兵任务
+
+Slot 4: Pale Wing missions
+= 存档位 4: Pale Wing 任务
+
+Slot 5: infantry missions
+= 存档位 5: 步兵任务
+
+Slot 5: Pale Wing missions
+= 存档位 5: Pale Wing 任务
+
+Slot 5: weapons
+= 存档位 5: 武器
+
+Slot 6: infantry missions
+= 存档位 6: 步兵任务
+
+Slot 6: Pale Wing missions
+= 存档位 6: Pale Wing 任务
+
+Slot 6: weapons
+= 存档位 6: 武器
+
+Slot 7: infantry missions
+= 存档位 7: 步兵任务
+
+Slot 7: Pale Wing missions
+= 存档位 7: Pale Wing 任务
+
+Slot 7: weapons
+= 存档位 7: 武器
+
+Slot 8: infantry missions
+= 存档位 8: 步兵任务
+
+Slot 8: Pale Wing missions
+= 存档位 8: Pale Wing 任务
+
+Slot 8: weapons
+= 存档位 8: 武器
+
+Lands
+= 领地
+
+Character gallery
+= 角色图鉴
+
+Last music tracks
+= 最后几首音乐
+
+Weapon 5
+= 武器 5
+
+Weapon 6
+= 武器 6
+
+Champions
+= 勇士
+
+Champion 1: statistics
+= 勇士 1: 属性
+
+Champion 1: skills
+= 勇士 1: 技能
+
+Champion 2: statistics
+= 勇士 2: 属性
+
+Champion 2: skills
+= 勇士 2: 技能
+
+Champion 3: statistics
+= 勇士 3: 属性
+
+Champion 3: skills
+= 勇士 3: 技能
+
+Champion 4: statistics
+= 勇士 4: 属性
+
+Champion 4: skills
+= 勇士 4: 技能
+
+A saved game of the Amiga or Atari ST version. You can change the health, food, statistics, and skills of your champions.
+= Amiga 或 Atari ST 版的存档。可以修改：勇士的生命、食物、属性和技能。
+
+Game screen: health, food, statistics, and skills of the champions, from the Amiga and Atari ST versions
+= 游戏界面：勇士的生命、食物、属性和技能，适用于 Amiga 和 Atari ST 版
+
+The save disk of the emulator, or the file copied off it
+= 模拟器的存档磁盘，或从中复制出的文件
+
+Priest
+= 牧师
+
+Swing
+= 挥砍
+
+Thrust
+= 突刺
+
+Club
+= 棍棒
+
+Fight
+= 搏斗
+
+Shoot
+= 射击
+
+Identify
+= 鉴定
+
+Defend
+= 防御
+
+Anti-magic
+= 抗魔法
+
+Anti-fire
+= 抗火
+
+Game screen: gold and every character's level, HP and AP
+= 游戏界面：金币和每个角色的等级、HP和AP
+
+Game screen: gold and every character's level and HP
+= 游戏界面：金币和每个角色的等级和HP
+
+Game screen: every character's level, HP and MP
+= 游戏界面：每个角色的等级、HP和MP
+
+Game screen: gold and every character's level, HP and MP
+= 游戏界面：金币和每个角色的等级、HP和MP
+
+Game screen: gold, experience, HP, MP, herbs, keys, items and equipment
+= 游戏界面：金币、经验值、HP、MP、药草、钥匙、物品和装备
+
+Game screen: every character's level, HP, MP, stats and items
+= 游戏界面：每个角色的等级、HP、MP、属性和物品
+
+Game screen: money, the bank and every character's level, HP, PP and stats
+= 游戏界面：金钱、银行存款和每个角色的等级、HP、PP和属性
+
+Game screen: gold, level, experience, HP, MP, strength and defense
+= 游戏界面：金币、等级、经验值、HP、MP、力量和防御
+
+Game screen: both survivors' health, stamina, water and food
+= 游戏界面：两名幸存者的生命、耐力、水分和食物
+
+Game screen: all four currencies, every character's level, experience and HP, items, weapons, alchemy, charms, and a Max crafting materials button for the ingredients
+= 游戏界面：全部四种货币、每个角色的等级、经验值和HP、物品、武器、炼金术、护符和将所有材料设为上限的按钮
+
+Game screen: gems and HP
+= 游戏界面：宝石和HP
+
+Game screen: gems, level, HP, strength, defense and luck
+= 游戏界面：宝石、等级、HP、力量、防御和运气
+
+Game screen: the weapons and ammunition carried
+= 游戏界面：携带的武器和弹药
+
+A Super Nintendo save from an emulator or a cartridge.
+= 来自模拟器或卡带的超级任天堂存档。
+
+A NES save from an emulator or a cartridge.
+= 来自模拟器或卡带的 NES 存档。
+
+Slot 1: ingredients
+= 存档位 1: 材料
+
+Slot 1: alchemy
+= 存档位 1: 炼金术
+
+Slot 1: charms
+= 存档位 1: 护符
+
+Slot 1: hero items
+= 存档位 1: 勇者的物品
+
+Slot 1: prince items
+= 存档位 1: 王子的物品
+
+Slot 1: princess items
+= 存档位 1: 公主的物品
+
+Slot 2: ingredients
+= 存档位 2: 材料
+
+Slot 2: alchemy
+= 存档位 2: 炼金术
+
+Slot 2: charms
+= 存档位 2: 护符
+
+Slot 2: hero items
+= 存档位 2: 勇者的物品
+
+Slot 2: prince items
+= 存档位 2: 王子的物品
+
+Slot 2: princess items
+= 存档位 2: 公主的物品
+
+Slot 3: ingredients
+= 存档位 3: 材料
+
+Slot 3: alchemy
+= 存档位 3: 炼金术
+
+Slot 3: charms
+= 存档位 3: 护符
+
+Slot 3: hero items
+= 存档位 3: 勇者的物品
+
+Slot 3: prince items
+= 存档位 3: 王子的物品
+
+Slot 3: princess items
+= 存档位 3: 公主的物品
+
+Slot 4: ingredients
+= 存档位 4: 材料
+
+Slot 4: alchemy
+= 存档位 4: 炼金术
+
+Slot 4: charms
+= 存档位 4: 护符
+
+Magic keys
+= 魔法钥匙
+
+Talons
+= 爪币
+
+Jewels
+= 珠宝
+
+Raises every alchemy ingredient to 99, the most the game lets you carry.
+= 将每种炼金材料提升到 99，即游戏允许携带的上限。

@@ -80874,3 +80874,300 @@ Game screen: money and the level, HP and stats of all six characters of the firs
 
 data1, data2 and so on in Batenkaitos1\Batenkaitos_Data\sd\py. You can change money and the level, HP and stats of all six characters of the first game.
 = data1, data2 и так далее в Batenkaitos1\Batenkaitos_Data\sd\py. Можно изменить: деньги, а также уровень, ОЗ и характеристики всех шести персонажей первой игры.
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change money, essence, experience, and the quantity in each item slot.
+= Сохранение PlayStation 2 на карте памяти или в отдельном файле. Можно изменить: деньги, эссенция, опыт, количество в каждой ячейке предметов.
+
+Game screen: money, essence, experience, and the quantity in each item slot
+= Экран игры: деньги, эссенция, опыт, количество в каждой ячейке предметов
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change armor, cleared missions, and weapons.
+= Сохранение PlayStation 2 на карте памяти или в отдельном файле. Можно изменить: броня, пройденные миссии, оружие.
+
+Game screen: armor, cleared missions, and weapons in each slot
+= Экран игры: броня, пройденные миссии и оружие в каждом слоте
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change the level, experience, and weapons of every character, item levels, and what is unlocked.
+= Сохранение PlayStation 2 на карте памяти или в отдельном файле. Можно изменить: уровень, опыт и оружие каждого персонажа, уровни предметов, открытое содержимое.
+
+Game screen: the level, experience and weapons of every character, item levels, and what is unlocked
+= Экран игры: уровень, опыт и оружие каждого персонажа, уровни предметов, открытое содержимое
+
+Essence of Amahagane
+= Эссенция амахаганэ
+
+Yoshitsune's experience
+= Опыт Ёсицунэ
+
+Benkei's experience
+= Опыт Бэнкэя
+
+Infantry armor
+= Броня пехоты
+
+Pale Wing armor
+= Броня Pale Wing
+
+Hardest
+= Самая тяжёлая
+
+Slot 1: infantry missions
+= Слот 1: миссии пехоты
+
+Slot 1: Pale Wing missions
+= Слот 1: миссии Pale Wing
+
+Slot 2: infantry missions
+= Слот 2: миссии пехоты
+
+Slot 2: Pale Wing missions
+= Слот 2: миссии Pale Wing
+
+Slot 3: infantry missions
+= Слот 3: миссии пехоты
+
+Slot 3: Pale Wing missions
+= Слот 3: миссии Pale Wing
+
+Slot 4: infantry missions
+= Слот 4: миссии пехоты
+
+Slot 4: Pale Wing missions
+= Слот 4: миссии Pale Wing
+
+Slot 5: infantry missions
+= Слот 5: миссии пехоты
+
+Slot 5: Pale Wing missions
+= Слот 5: миссии Pale Wing
+
+Slot 5: weapons
+= Слот 5: оружие
+
+Slot 6: infantry missions
+= Слот 6: миссии пехоты
+
+Slot 6: Pale Wing missions
+= Слот 6: миссии Pale Wing
+
+Slot 6: weapons
+= Слот 6: оружие
+
+Slot 7: infantry missions
+= Слот 7: миссии пехоты
+
+Slot 7: Pale Wing missions
+= Слот 7: миссии Pale Wing
+
+Slot 7: weapons
+= Слот 7: оружие
+
+Slot 8: infantry missions
+= Слот 8: миссии пехоты
+
+Slot 8: Pale Wing missions
+= Слот 8: миссии Pale Wing
+
+Slot 8: weapons
+= Слот 8: оружие
+
+Lands
+= Земли
+
+Character gallery
+= Галерея персонажей
+
+Last music tracks
+= Последние мелодии
+
+Weapon 5
+= Оружие 5
+
+Weapon 6
+= Оружие 6
+
+Champions
+= Чемпионы
+
+Champion 1: statistics
+= Чемпион 1: характеристики
+
+Champion 1: skills
+= Чемпион 1: навыки
+
+Champion 2: statistics
+= Чемпион 2: характеристики
+
+Champion 2: skills
+= Чемпион 2: навыки
+
+Champion 3: statistics
+= Чемпион 3: характеристики
+
+Champion 3: skills
+= Чемпион 3: навыки
+
+Champion 4: statistics
+= Чемпион 4: характеристики
+
+Champion 4: skills
+= Чемпион 4: навыки
+
+A saved game of the Amiga or Atari ST version. You can change the health, food, statistics, and skills of your champions.
+= Сохранение версии для Amiga или Atari ST. Можно изменить: здоровье, еду, характеристики и навыки чемпионов.
+
+Game screen: health, food, statistics, and skills of the champions, from the Amiga and Atari ST versions
+= Экран игры: здоровье, еда, характеристики и навыки чемпионов, версии для Amiga и Atari ST
+
+The save disk of the emulator, or the file copied off it
+= Диск сохранений эмулятора или скопированный с него файл
+
+Priest
+= Жрец
+
+Swing
+= Взмах
+
+Thrust
+= Выпад
+
+Club
+= Дубина
+
+Fight
+= Бой
+
+Shoot
+= Стрельба
+
+Identify
+= Опознание
+
+Defend
+= Защита
+
+Anti-magic
+= Защита от магии
+
+Anti-fire
+= Защита от огня
+
+Game screen: gold and every character's level, HP and AP
+= Экран игры: золото и уровень, HP и AP каждого персонажа
+
+Game screen: gold and every character's level and HP
+= Экран игры: золото и уровень и HP каждого персонажа
+
+Game screen: every character's level, HP and MP
+= Экран игры: уровень, HP и MP каждого персонажа
+
+Game screen: gold and every character's level, HP and MP
+= Экран игры: золото и уровень, HP и MP каждого персонажа
+
+Game screen: gold, experience, HP, MP, herbs, keys, items and equipment
+= Экран игры: золото, опыт, HP, MP, травы, ключи, предметы и снаряжение
+
+Game screen: every character's level, HP, MP, stats and items
+= Экран игры: уровень, HP, MP, характеристики и предметы каждого персонажа
+
+Game screen: money, the bank and every character's level, HP, PP and stats
+= Экран игры: деньги, счёт в банке и уровень, HP, PP и характеристики каждого персонажа
+
+Game screen: gold, level, experience, HP, MP, strength and defense
+= Экран игры: золото, уровень, опыт, HP, MP, сила и защита
+
+Game screen: both survivors' health, stamina, water and food
+= Экран игры: здоровье, выносливость, вода и еда обоих выживших
+
+Game screen: all four currencies, every character's level, experience and HP, items, weapons, alchemy, charms, and a Max crafting materials button for the ingredients
+= Экран игры: все четыре валюты, уровень, опыт и HP каждого персонажа, предметы, оружие, алхимия, амулеты и кнопка, которая доводит все ингредиенты до максимума
+
+Game screen: gems and HP
+= Экран игры: самоцветы и HP
+
+Game screen: gems, level, HP, strength, defense and luck
+= Экран игры: самоцветы, уровень, HP, сила, защита и удача
+
+Game screen: the weapons and ammunition carried
+= Экран игры: имеющиеся оружие и патроны
+
+A Super Nintendo save from an emulator or a cartridge.
+= Сохранение Super Nintendo из эмулятора или с картриджа.
+
+A NES save from an emulator or a cartridge.
+= Сохранение NES из эмулятора или с картриджа.
+
+Slot 1: ingredients
+= Слот 1: ингредиенты
+
+Slot 1: alchemy
+= Слот 1: алхимия
+
+Slot 1: charms
+= Слот 1: амулеты
+
+Slot 1: hero items
+= Слот 1: предметы героя
+
+Slot 1: prince items
+= Слот 1: предметы принца
+
+Slot 1: princess items
+= Слот 1: предметы принцессы
+
+Slot 2: ingredients
+= Слот 2: ингредиенты
+
+Slot 2: alchemy
+= Слот 2: алхимия
+
+Slot 2: charms
+= Слот 2: амулеты
+
+Slot 2: hero items
+= Слот 2: предметы героя
+
+Slot 2: prince items
+= Слот 2: предметы принца
+
+Slot 2: princess items
+= Слот 2: предметы принцессы
+
+Slot 3: ingredients
+= Слот 3: ингредиенты
+
+Slot 3: alchemy
+= Слот 3: алхимия
+
+Slot 3: charms
+= Слот 3: амулеты
+
+Slot 3: hero items
+= Слот 3: предметы героя
+
+Slot 3: prince items
+= Слот 3: предметы принца
+
+Slot 3: princess items
+= Слот 3: предметы принцессы
+
+Slot 4: ingredients
+= Слот 4: ингредиенты
+
+Slot 4: alchemy
+= Слот 4: алхимия
+
+Slot 4: charms
+= Слот 4: амулеты
+
+Magic keys
+= Волшебные ключи
+
+Talons
+= Когти
+
+Jewels
+= Драгоценности
+
+Raises every alchemy ingredient to 99, the most the game lets you carry.
+= Доводит каждый алхимический ингредиент до 99, больше игра носить не даёт.
