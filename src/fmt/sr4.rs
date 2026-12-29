@@ -4,6 +4,10 @@
 //! Section 0x0C starts with the player record: cash in cents, data clusters, total respect,
 //! respect inside the current level and the level, in that order (the same order Saints Row:
 //! The Third uses).
+//!
+//! The 2013 version of the game writes `sr3save_NN.sr3s_pc` instead: like Saints Row: The Third,
+//! a memory image with its CRC-32 at the start, which covers a buffer whose last bytes (zeros)
+//! aren't written to the file.
 
 use super::bytes::u32_at;
 use super::fields::{Builder, Checksum, Kind};
@@ -12,6 +16,21 @@ use crate::tree::TreeDoc;
 pub const KIND: &str = "Saints Row IV save";
 const MAGIC: u32 = 0x050C_0914;
 const PLAYER: u32 = 0x0C;
+/// The memory image: its size in the file and in the game, the version at 8, and where the cash
+/// and the respect are in it.
+const IMAGE: usize = 0x238C0;
+const IMAGE_BUFFER: usize = 0x23A00;
+const IMAGE_VERSION: u32 = 0xAA;
+const IMAGE_CASH: usize = 0xD570;
+const IMAGE_RESPECT: usize = 0xCE6C;
+
+fn is_image(d: &[u8]) -> bool {
+    d.len() == IMAGE && u32_at(d, 4) == Some(0) && u32_at(d, 8) == Some(IMAGE_VERSION)
+}
+
+fn image_crc(d: &[u8]) -> u32 {
+    super::crc32_raw(super::crc32_raw(0, &d[4..]), &[0; IMAGE_BUFFER - IMAGE])
+}
 
 fn crc(d: &[u8]) -> u32 {
     super::crc32_raw(0, &d[12..])
@@ -45,26 +64,38 @@ fn player(d: &[u8]) -> Option<usize> {
 }
 
 pub fn looks(d: &[u8]) -> bool {
+    if is_image(d) {
+        return u32_at(d, 0) == Some(image_crc(d));
+    }
     // The section walk (which starts with the magic number) before the checksum of the whole file.
     d.len() > 64 && player(d).is_some() && u32_at(d, 8) == Some(crc(d))
 }
 
 fn fix(d: &mut Vec<u8>) {
+    if is_image(d) {
+        let c = image_crc(d);
+        d[..4].copy_from_slice(&c.to_le_bytes());
+        return;
+    }
     let c = crc(d);
     d[8..12].copy_from_slice(&c.to_le_bytes());
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let Some(p) = player(d).filter(|_| looks(d)) else {
+    if !looks(d) {
         return Err("not a Saints Row IV save".into());
+    }
+    let (cash, respect) = match player(d) {
+        Some(p) => (p + 4, p + 12),
+        None => (IMAGE_CASH, IMAGE_RESPECT),
     };
     let mut b = Builder::new(d);
     // Cash is kept in hundredths of a dollar, as in Saints Row: The Third.
-    b.ranged(&["Player", "Cash (in cents)"], p + 4, Kind::U32, 0, 2_000_000_000);
-    b.ranged(&["Player", "Data clusters"], p + 8, Kind::U32, 0, 999_999);
-    b.ranged(&["Player", "Respect level"], p + 20, Kind::U32, 0, 49);
-    b.ranged(&["Player", "Respect in this level"], p + 16, Kind::U32, 0, 99_999_999);
-    b.ranged(&["Player", "Total respect"], p + 12, Kind::U32, 0, 99_999_999);
+    b.ranged(&["Player", "Cash (in cents)"], cash, Kind::U32, 0, 2_000_000_000);
+    b.ranged(&["Player", "Data clusters"], cash + 4, Kind::U32, 0, 999_999);
+    b.ranged(&["Player", "Respect level"], respect + 8, Kind::U32, 0, 49);
+    b.ranged(&["Player", "Respect in this level"], respect + 4, Kind::U32, 0, 99_999_999);
+    b.ranged(&["Player", "Total respect"], respect, Kind::U32, 0, 99_999_999);
     Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the game first. Cash is in cents (500000 is $5,000). The level is stored counting from 0, so 49 is the top level. Changing the level alone doesn't change the respect the game thinks you have earned, so set total respect with it.")))
 }
 
@@ -101,6 +132,35 @@ mod tests {
         assert!(looks(&out));
     }
 
+    /// A made-up save of the 2013 version.
+    fn image() -> Vec<u8> {
+        let mut d = vec![0u8; IMAGE];
+        d[8..12].copy_from_slice(&IMAGE_VERSION.to_le_bytes());
+        for (at, v) in [(IMAGE_CASH, 110_422_521), (IMAGE_CASH + 4, 190), (IMAGE_RESPECT, 281_750u32), (IMAGE_RESPECT + 8, 49)] {
+            d[at..at + 4].copy_from_slice(&v.to_le_bytes());
+        }
+        fix(&mut d);
+        d
+    }
+
+    #[test]
+    fn saves_of_the_2013_version_open() {
+        let d = image();
+        let mut doc = parse(&d).unwrap();
+        let player = serde_json::json!({"Cash (in cents)": 110_422_521, "Data clusters": 190, "Respect level": 49, "Respect in this level": 0, "Total respect": 281_750});
+        assert_eq!(doc.view["Player"], player);
+        assert_eq!(doc.to_bytes().unwrap(), d);
+        doc.set("/Player/Data clusters", Value::from(500)).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert!(looks(&out));
+        let moved: Vec<usize> = (4..d.len()).filter(|&i| d[i] != out[i]).collect();
+        assert_eq!(moved, [IMAGE_CASH + 4, IMAGE_CASH + 5]);
+        assert!(!looks(&[&d[..], &[0]].concat()));
+        let mut other = d.clone();
+        other[8] = 0x5E;
+        assert!(!looks(&other));
+    }
+
     #[test]
     #[ignore]
     fn real_saves() {
@@ -117,5 +177,6 @@ mod tests {
     #[test]
     fn runs_of_edits_hold() {
         crate::edit_fuzz::edits_hold("sample", &sample(), 30);
+        crate::edit_fuzz::edits_hold("2013 version", &image(), 30);
     }
 }

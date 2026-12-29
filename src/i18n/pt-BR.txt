@@ -24220,8 +24220,8 @@ savegameN.sav in the Steam remote folder. The save has no checksum; close the ga
 sr3save_NN.sr3s_pc. Cash is kept in cents.
 = sr3save_NN.sr3s_pc. O dinheiro é guardado em centavos.
 
-sr4save_N.sr4s_pc. Cash is kept in cents.
-= sr4save_N.sr4s_pc. O dinheiro é guardado em centavos.
+sr4save_N.sr4s_pc / sr3save_NN.sr3s_pc. Cash is kept in cents.
+= sr4save_N.sr4s_pc / sr3save_NN.sr3s_pc. O dinheiro é guardado em centavos.
 
 thp_player_profile_adf in your Saves folder (each slot folder keeps its own copy). Close the game first; skill points already spent are stored per skill tree and are not shown.
 = thp_player_profile_adf na sua pasta Saves (cada pasta de slot guarda sua própria cópia). Feche o jogo primeiro; os pontos de habilidade já gastos são guardados por árvore de habilidades e não são exibidos.
@@ -38751,8 +38751,8 @@ the file is being saved
 <slot>.dat (and .hh)
 = <slot>.dat (e .hh)
 
-<world>.wld (Terraria 1.4 or later)
-= <world>.wld (Terraria 1.4 ou posterior)
+<world>.wld (Terraria 1.3.5 or later)
+= <world>.wld (Terraria 1.3.5 ou posterior)
 
 <world>_0x….nhd (one per saved town)
 = <world>_0x….nhd (um por cidade salva)
