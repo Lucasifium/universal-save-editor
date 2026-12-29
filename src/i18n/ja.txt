@@ -74482,3 +74482,213 @@ Supply 10
 
 %APPDATA%\\Sword of the Stars - The Pit
 = %APPDATA%\Sword of the Stars - The Pit
+
+Corvus
+= Corvus
+
+Kain
+= Kain
+
+Gauntlets of the Necromancer
+= Gauntlets of the Necromancer
+
+Ethereal Crossbow
+= Ethereal Crossbow
+
+Dragon Claw
+= Dragon Claw
+
+Phoenix Rod
+= Phoenix Rod
+
+Firemace
+= Firemace
+
+Ring of Invincibility
+= Ring of Invincibility
+
+Shadowsphere
+= Shadowsphere
+
+Quartz Flask
+= Quartz Flask
+
+Mystic Urn
+= Mystic Urn
+
+Time Bomb of the Ancients
+= Time Bomb of the Ancients
+
+Wings of Wrath
+= Wings of Wrath
+
+Chaos Device
+= Chaos Device
+
+Silver Shield
+= Silver Shield
+
+Enchanted Shield
+= Enchanted Shield
+
+Game screen: health, armor, ammo, weapons and artifacts
+= ゲーム画面: 体力、アーマー、弾薬、武器、アーティファクト
+
+A .dsg file from the game folder. Health, armor, ammo, weapons and artifacts. Close the game first.
+= ゲームフォルダーの .dsg ファイル。体力、アーマー、弾薬、武器、アーティファクト。先にゲームを閉じてください。
+
+Game screen: skills of every operative
+= ゲーム画面: 全隊員のスキル
+
+Operatives
+= 隊員
+
+A .cmp file from the Campaigns folder. The skills of every operative. Close the game first.
+= Campaigns フォルダーの .cmp ファイル。全隊員のスキル。先にゲームを閉じてください。
+
+Demolitions
+= 爆破
+
+Self Control
+= 自制心
+
+Observation
+= 観察
+
+Game screen: health and weapon
+= ゲーム画面: 体力と武器
+
+game.bo2 from the folder of a save. Health and the weapon in hand. Close the game first.
+= セーブのフォルダーにある game.bo2。体力と手に持っている武器。先にゲームを閉じてください。
+
+Game screen: credits and upgrades of every saved game
+= ゲーム画面: 各セーブのクレジットとアップグレード
+
+The saved games file from the game folder. Credits and the upgrades of every saved game. Close the game first.
+= ゲームフォルダーのセーブファイル。各セーブのクレジットとアップグレード。先にゲームを閉じてください。
+
+Race group
+= レースグループ
+
+Game completed
+= ゲームクリア
+
+Game screen: colors found and chapters finished
+= ゲーム画面: 見つけた色とクリアした章
+
+saveData.txt. The colors found and the chapters finished. Close the game first.
+= saveData.txt。見つけた色とクリアした章。先にゲームを閉じてください。
+
+Step
+= ステップ
+
+Chapters finished
+= クリアした章
+
+Colors
+= 色
+
+Colors, The Jack Chapter
+= 色（The Jack Chapter）
+
+Game screen: points and unlocked levels
+= ゲーム画面: ポイントと解放済みのレベル
+
+The points of every level and which levels are open. Close the game first.
+= 各レベルのポイントと、どのレベルが開いているか。先にゲームを閉じてください。
+
+Game screen: score, cars, tracks and missions
+= ゲーム画面: スコア、車、コース、ミッション
+
+The career file from the game folder. Score, cars, tracks and missions. Close the game first.
+= ゲームフォルダーのキャリアファイル。スコア、車、コース、ミッション。先にゲームを閉じてください。
+
+Championships
+= 選手権
+
+Game screen: skills of every soldier
+= ゲーム画面: 全兵士のスキル
+
+A campaign file from the game folder. The skills of every soldier. Close the game first.
+= ゲームフォルダーのキャンペーンファイル。全兵士のスキル。先にゲームを閉じてください。
+
+Missions begun
+= 開始したミッション
+
+Combat points
+= 戦闘ポイント
+
+Game screen: state of the story
+= ゲーム画面: ストーリーの状態
+
+The state of the story under the names the game itself uses. Close the game first.
+= ゲーム内部の名前で並ぶストーリーの状態。先にゲームを閉じてください。
+
+Entries
+= 項目
+
+Jep's health
+= ジェップの体力
+
+Game screen: money, state of puzzles and items
+= ゲーム画面: お金、謎解きとアイテムの状態
+
+Days counted
+= 数えた日数
+
+Game screen: episodes finished
+= ゲーム画面: クリアしたエピソード
+
+How many episodes you have finished, and the subtitles. Close the game first.
+= クリアしたエピソードの数と字幕。先にゲームを閉じてください。
+
+Episodes finished
+= クリアしたエピソード
+
+Subtitles
+= 字幕
+
+Game screen: level you play
+= ゲーム画面: プレイ中のレベル
+
+A game<number>.sav file from the game folder. The level you play. Close the game first.
+= ゲームフォルダーの game<番号>.sav ファイル。プレイ中のレベル。先にゲームを閉じてください。
+
+Wand crystals
+= ワンドクリスタル
+
+Ethereal arrows
+= エーテルの矢
+
+Claw orbs
+= クローオーブ
+
+Hellstaff runes
+= ヘルスタッフのルーン
+
+Flame orbs
+= フレイムオーブ
+
+Mace spheres
+= メイスの球
+
+Long sword
+= ロングソード
+
+Long sword 2
+= ロングソード 2
+
+Scepter
+= 笏
+
+Heavy sword
+= ヘビーソード
+
+Hand axe
+= 手斧
+
+Heavy axe
+= 重い斧
+
+game.bo2 in the folder of each save
+= 各セーブのフォルダー内の game.bo2

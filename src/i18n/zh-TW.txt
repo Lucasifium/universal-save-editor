@@ -74478,3 +74478,213 @@ Supply 10
 
 %APPDATA%\\Sword of the Stars - The Pit
 = %APPDATA%\Sword of the Stars - The Pit
+
+Corvus
+= Corvus
+
+Kain
+= Kain
+
+Gauntlets of the Necromancer
+= Gauntlets of the Necromancer
+
+Ethereal Crossbow
+= Ethereal Crossbow
+
+Dragon Claw
+= Dragon Claw
+
+Phoenix Rod
+= Phoenix Rod
+
+Firemace
+= Firemace
+
+Ring of Invincibility
+= Ring of Invincibility
+
+Shadowsphere
+= Shadowsphere
+
+Quartz Flask
+= Quartz Flask
+
+Mystic Urn
+= Mystic Urn
+
+Time Bomb of the Ancients
+= Time Bomb of the Ancients
+
+Wings of Wrath
+= Wings of Wrath
+
+Chaos Device
+= Chaos Device
+
+Silver Shield
+= Silver Shield
+
+Enchanted Shield
+= Enchanted Shield
+
+Game screen: health, armor, ammo, weapons and artifacts
+= 遊戲畫面：生命值、護甲、彈藥、武器和神器
+
+A .dsg file from the game folder. Health, armor, ammo, weapons and artifacts. Close the game first.
+= 遊戲資料夾中的 .dsg 檔案。生命值、護甲、彈藥、武器和神器。請先關閉遊戲。
+
+Game screen: skills of every operative
+= 遊戲畫面：每名隊員的技能
+
+Operatives
+= 隊員
+
+A .cmp file from the Campaigns folder. The skills of every operative. Close the game first.
+= Campaigns 資料夾中的 .cmp 檔案。每名隊員的技能。請先關閉遊戲。
+
+Demolitions
+= 爆破
+
+Self Control
+= 自制
+
+Observation
+= 觀察
+
+Game screen: health and weapon
+= 遊戲畫面：生命值和武器
+
+game.bo2 from the folder of a save. Health and the weapon in hand. Close the game first.
+= 存檔資料夾中的 game.bo2。生命值和手中的武器。請先關閉遊戲。
+
+Game screen: credits and upgrades of every saved game
+= 遊戲畫面：每個存檔的點數和升級
+
+The saved games file from the game folder. Credits and the upgrades of every saved game. Close the game first.
+= 遊戲資料夾中的存檔檔案。每個存檔的點數和升級。請先關閉遊戲。
+
+Race group
+= 比賽組
+
+Game completed
+= 已通關
+
+Game screen: colors found and chapters finished
+= 遊戲畫面：找到的顏色和完成的章節
+
+saveData.txt. The colors found and the chapters finished. Close the game first.
+= saveData.txt。找到的顏色和完成的章節。請先關閉遊戲。
+
+Step
+= 步驟
+
+Chapters finished
+= 完成的章節
+
+Colors
+= 顏色
+
+Colors, The Jack Chapter
+= 顏色（The Jack Chapter）
+
+Game screen: points and unlocked levels
+= 遊戲畫面：分數和已解鎖的關卡
+
+The points of every level and which levels are open. Close the game first.
+= 每個關卡的分數以及哪些關卡已開放。請先關閉遊戲。
+
+Game screen: score, cars, tracks and missions
+= 遊戲畫面：得分、汽車、賽道和任務
+
+The career file from the game folder. Score, cars, tracks and missions. Close the game first.
+= 遊戲資料夾中的生涯檔案。得分、汽車、賽道和任務。請先關閉遊戲。
+
+Championships
+= 錦標賽
+
+Game screen: skills of every soldier
+= 遊戲畫面：每名士兵的技能
+
+A campaign file from the game folder. The skills of every soldier. Close the game first.
+= 遊戲資料夾中的戰役檔案。每名士兵的技能。請先關閉遊戲。
+
+Missions begun
+= 已開始的任務
+
+Combat points
+= 戰鬥點數
+
+Game screen: state of the story
+= 遊戲畫面：劇情的狀態
+
+The state of the story under the names the game itself uses. Close the game first.
+= 以遊戲自身使用的名稱列出的劇情狀態。請先關閉遊戲。
+
+Entries
+= 條目
+
+Jep's health
+= Jep 的生命值
+
+Game screen: money, state of puzzles and items
+= 遊戲畫面：金錢、謎題和物品的狀態
+
+Days counted
+= 已計天數
+
+Game screen: episodes finished
+= 遊戲畫面：完成的章節
+
+How many episodes you have finished, and the subtitles. Close the game first.
+= 你完成了多少章節，以及字幕。請先關閉遊戲。
+
+Episodes finished
+= 完成的章節
+
+Subtitles
+= 字幕
+
+Game screen: level you play
+= 遊戲畫面：目前關卡
+
+A game<number>.sav file from the game folder. The level you play. Close the game first.
+= 遊戲資料夾中的 game<編號>.sav 檔案。目前關卡。請先關閉遊戲。
+
+Wand crystals
+= 魔杖水晶
+
+Ethereal arrows
+= 靈能箭
+
+Claw orbs
+= 龍爪法球
+
+Hellstaff runes
+= 地獄法杖符文
+
+Flame orbs
+= 火焰法球
+
+Mace spheres
+= 釘錘球
+
+Long sword
+= 長劍
+
+Long sword 2
+= 長劍 2
+
+Scepter
+= 權杖
+
+Heavy sword
+= 重劍
+
+Hand axe
+= 手斧
+
+Heavy axe
+= 重斧
+
+game.bo2 in the folder of each save
+= 每個存檔資料夾中的 game.bo2
