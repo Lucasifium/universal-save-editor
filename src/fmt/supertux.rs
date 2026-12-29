@@ -11,7 +11,9 @@ use std::ops::Range;
 pub const KIND: &str = "SuperTux save";
 const HEAD: &str = "(supertux-savegame";
 const LEVELS: &str = tx("Levels");
-const BONUS: &[&str] = &["none", "growup", "iceflower", "fireflower"];
+const BONUS: &[&str] = &["none", "growup", "iceflower", "fireflower", "airflower", "earthflower"];
+/// Newer versions call the egg by its name.
+const EGG: &[&str] = &["none", "egg", "iceflower", "fireflower", "airflower", "earthflower"];
 /// Key, label and most: the hundredth coin becomes a life in the old versions, and the newer
 /// ones stop at 9,999 coins.
 const VALUES: [(&str, &str, i64); 4] = [("lives", tx("Lives"), 999), ("score", tx("Score"), 99_999_999), ("distros", tx("Coins"), 99), ("coins", tx("Coins"), 9_999)];
@@ -94,7 +96,7 @@ impl<'a> Reader<'a> {
         for n in nodes {
             let Some((key, [Node::Word(at), ..])) = self.named(n) else { continue };
             if key == "bonus" {
-                self.put(to, "Tux", tx("Bonus"), at.clone(), Kind::Word(BONUS));
+                self.put(to, "Tux", tx("Bonus"), at.clone(), Kind::Word(if self.d[at.clone()] == *b"egg" { EGG } else { BONUS }));
             } else if let Some((_, label, most)) = VALUES.iter().find(|v| v.0 == key) {
                 self.put(to, "Tux", label, at.clone(), Kind::Number(0, *most));
             }
