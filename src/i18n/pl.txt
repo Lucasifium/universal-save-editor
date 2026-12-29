@@ -73463,11 +73463,11 @@ Potions and grenades
 PlayerSaveSlot files from %LOCALAPPDATA%\CrashBandicoot4\Saved\SaveGames. Lives and Wumpa Fruit, the skins, and the gems and relics of every level played. Close the game first.
 = Pliki PlayerSaveSlot z %LOCALAPPDATA%\CrashBandicoot4\Saved\SaveGames. Życia i owoce Wumpa, skórki oraz klejnoty i relikty każdego rozegranego poziomu. Najpierw zamknij grę.
 
-game.sav from steamapps\common\Troubleshooter\Release\bin\saves. The company's money, statements, crafting materials and combat supplies. Close the game first.
-= game.sav z steamapps\common\Troubleshooter\Release\bin\saves. Pieniądze, oświadczenia, materiały rzemieślnicze i zapasy bojowe firmy. Najpierw zamknij grę.
+game.sav from steamapps\common\Troubleshooter\Release\bin\saves. The company's money. Statements, crafting materials and combat supplies are shown. Close the game first.
+= game.sav z steamapps\common\Troubleshooter\Release\bin\saves. Pieniądze firmy. Oświadczenia, materiały rzemieślnicze i zapasy bojowe są tylko do wglądu. Najpierw zamknij grę.
 
-Game screen: money, statements, crafting materials, potions and grenades
-= Ekran gry: pieniądze, oświadczenia, materiały rzemieślnicze, mikstury i granaty
+Game screen: money, with statements, crafting materials, potions and grenades to look at
+= Ekran gry: pieniądze oraz oświadczenia, materiały rzemieślnicze, mikstury i granaty tylko do wglądu
 
 40% of the Wumpa Fruit
 = 40% owoców Wumpa
@@ -73478,8 +73478,8 @@ Game screen: money, statements, crafting materials, potions and grenades
 80% of the Wumpa Fruit
 = 80% owoców Wumpa
 
-SaveGame files from Documents\My Games\Bates\Saved\SaveGames. The traits of each character, and their relationships to look at. The save numbers the characters and traits instead of naming them. Close the game first.
-= Pliki SaveGame z Documents\My Games\Bates\Saved\SaveGames. Cechy każdej postaci oraz ich relacje, tylko do wglądu. Zapis numeruje postacie i cechy, zamiast je nazywać. Najpierw zamknij grę.
+SaveGame files from Documents\My Games\Bates\Saved\SaveGames. Clues and collectibles you have found. The traits and relationships of each character are shown. The save numbers the characters and traits instead of naming them. Close the game first.
+= Pliki SaveGame z Documents\My Games\Bates\Saved\SaveGames. Znalezione wskazówki i przedmioty kolekcjonerskie. Cechy i relacje każdej postaci są tylko do wglądu. Zapis numeruje postacie i cechy, zamiast je nazywać. Najpierw zamknij grę.
 
 The .sav files in %LOCALAPPDATA%\O2\Saved\SaveGames. Green and red helidium, the level of weapon modules, skills and health. The other things you carry are shown. Close the game first.
 = Pliki .sav z %LOCALAPPDATA%\O2\Saved\SaveGames. Zielone i czerwone helidium, poziom modułów broni, umiejętności i zdrowie. Reszta niesionych rzeczy jest tylko pokazana. Najpierw zamknij grę.
@@ -73490,8 +73490,8 @@ Game screen: lives, Wumpa Fruit, the skins, and the gems, relics and tapes of ev
 Game screen: green and red helidium, weapon module upgrades, skills and health
 = Ekran gry: zielone i czerwone helidium, ulepszenia modułów broni, umiejętności i zdrowie
 
-Game screen: the traits of each character, and their relationships to look at
-= Ekran gry: cechy każdej postaci oraz ich relacje, tylko do wglądu
+Game screen: clues and collectibles, with the traits and relationships of each character to look at
+= Ekran gry: wskazówki i przedmioty kolekcjonerskie oraz cechy i relacje każdej postaci tylko do wglądu
 
 Character 7
 = Postać 7

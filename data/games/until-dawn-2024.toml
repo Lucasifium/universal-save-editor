@@ -1,9 +1,88 @@
 name = "Until Dawn (2024)"
-tab = "Characters"
+tab = "Clues"
 accent = [70, 110, 150]
 kind = "Unreal Engine save (BatesSaveGame)"
 markers = ["/GameSaveData/CharacterRelationshipData/Traits"]
-subtitle = '''SaveGame files from Documents\My Games\Bates\Saved\SaveGames. The traits of each character, and their relationships to look at. The save numbers the characters and traits instead of naming them. Close the game first.'''
+subtitle = '''SaveGame files from Documents\My Games\Bates\Saved\SaveGames. Clues and collectibles you have found. The traits and relationships of each character are shown. The save numbers the characters and traits instead of naming them. Close the game first.'''
+
+[[tables]]
+title = "Clues"
+path = "/GlobalStateSaveData/StateBools"
+name = ["/Name"]
+cols = [["Found", "/bValue"]]
+only = ["CallforwardAdminNotesFound", "CallforwardAxeHolderFound", "CallforwardBatteriesAndTimersFound", "CallforwardBeachPhotoFound", "CallforwardBethsHeadFound", "CallforwardBethsHeadstoneFound", "CallforwardBethsPosterFound", "CallforwardBrokenCameraFound", "CallforwardBusinessCardFound", "CallforwardChainsAndKnivesFound", "CallforwardCigarBoxFound", "CallforwardCigarClueFound", "CallforwardCigarStub1Found", "CallforwardCigarStub2Found", "CallforwardClippingsWallFound", "CallforwardClockingInMachineFound", "CallforwardDayTallyFound", "CallforwardDeadPigFound", "CallforwardDeathCertificateFound", "CallforwardFilmCompatibilityTestFound", "CallforwardFilmTrophyFound", "CallforwardHannahAndBethPortraitFound", "CallforwardHannahsBowFound", "CallforwardHannahsDiaryFound", "CallforwardHannahsGlassesCaseFound", "CallforwardHannahsLocketFound", "CallforwardHannahsPosterFound", "CallforwardLadyPostcardsFound", "CallforwardLightbulbCatalogueFound", "CallforwardMedicalNotesFound", "CallforwardMinerPhotoFound", "CallforwardMinerTelegramFound", "CallforwardMinersFamilyPhotoFound", "CallforwardMysticalSymbolFound", "CallforwardNameTagFound", "CallforwardNativeAmericanBookFound", "CallforwardNativeAmericanLetterFound", "CallforwardOldMaskFound", "CallforwardPhotosOfFriendsFound", "CallforwardPigHeadFound", "CallforwardPigHeadNoteFound", "CallforwardPortraitPhotoFound", "CallforwardPromNightPhotoFound", "CallforwardSamDummyFound", "CallforwardScarecrowPostcardFound", "CallforwardTattooAppointmentFound", "CallforwardTattooDrawingFound", "CallforwardTattooPhotoFound", "CallforwardTennisPhotoFound", "CallforwardVideoRecorderFound", "CallforwardWendigoSkullFound"]
+names = [
+    ["CallforwardAdminNotesFound", "Admin notes"],
+    ["CallforwardAxeHolderFound", "Axe holder"],
+    ["CallforwardBatteriesAndTimersFound", "Batteries and timers"],
+    ["CallforwardBeachPhotoFound", "Beach photo"],
+    ["CallforwardBethsHeadFound", "Beth's head"],
+    ["CallforwardBethsHeadstoneFound", "Beth's headstone"],
+    ["CallforwardBethsPosterFound", "Beth's poster"],
+    ["CallforwardBrokenCameraFound", "Broken camera"],
+    ["CallforwardBusinessCardFound", "Business card"],
+    ["CallforwardChainsAndKnivesFound", "Chains and knives"],
+    ["CallforwardCigarBoxFound", "Cigar box"],
+    ["CallforwardCigarClueFound", "Cigar clue"],
+    ["CallforwardCigarStub1Found", "Cigar stub 1"],
+    ["CallforwardCigarStub2Found", "Cigar stub 2"],
+    ["CallforwardClippingsWallFound", "Clippings wall"],
+    ["CallforwardClockingInMachineFound", "Clocking in machine"],
+    ["CallforwardDayTallyFound", "Day tally"],
+    ["CallforwardDeadPigFound", "Dead pig"],
+    ["CallforwardDeathCertificateFound", "Death certificate"],
+    ["CallforwardFilmCompatibilityTestFound", "Film compatibility test"],
+    ["CallforwardFilmTrophyFound", "Film trophy"],
+    ["CallforwardHannahAndBethPortraitFound", "Hannah and Beth portrait"],
+    ["CallforwardHannahsBowFound", "Hannah's bow"],
+    ["CallforwardHannahsDiaryFound", "Hannah's diary"],
+    ["CallforwardHannahsGlassesCaseFound", "Hannah's glasses case"],
+    ["CallforwardHannahsLocketFound", "Hannah's locket"],
+    ["CallforwardHannahsPosterFound", "Hannah's poster"],
+    ["CallforwardLadyPostcardsFound", "Lady postcards"],
+    ["CallforwardLightbulbCatalogueFound", "Lightbulb catalogue"],
+    ["CallforwardMedicalNotesFound", "Medical notes"],
+    ["CallforwardMinerPhotoFound", "Miner photo"],
+    ["CallforwardMinerTelegramFound", "Miner telegram"],
+    ["CallforwardMinersFamilyPhotoFound", "Miner's family photo"],
+    ["CallforwardMysticalSymbolFound", "Mystical symbol"],
+    ["CallforwardNameTagFound", "Name tag"],
+    ["CallforwardNativeAmericanBookFound", "Native American book"],
+    ["CallforwardNativeAmericanLetterFound", "Native American letter"],
+    ["CallforwardOldMaskFound", "Old mask"],
+    ["CallforwardPhotosOfFriendsFound", "Photos of friends"],
+    ["CallforwardPigHeadFound", "Pig head"],
+    ["CallforwardPigHeadNoteFound", "Pig head note"],
+    ["CallforwardPortraitPhotoFound", "Portrait photo"],
+    ["CallforwardPromNightPhotoFound", "Prom night photo"],
+    ["CallforwardSamDummyFound", "Sam dummy"],
+    ["CallforwardScarecrowPostcardFound", "Scarecrow postcard"],
+    ["CallforwardTattooAppointmentFound", "Tattoo appointment"],
+    ["CallforwardTattooDrawingFound", "Tattoo drawing"],
+    ["CallforwardTattooPhotoFound", "Tattoo photo"],
+    ["CallforwardTennisPhotoFound", "Tennis photo"],
+    ["CallforwardVideoRecorderFound", "Video recorder"],
+    ["CallforwardWendigoSkullFound", "Wendigo skull"],
+]
+
+[[tables]]
+title = "Collectibles"
+path = "/GlobalStateSaveData/StateTrophyBools"
+name = ["/Name"]
+cols = [["Found", "/bValue"]]
+only = ["AccidentReportFound", "ChessPickUpFound", "DeathWhistleFound", "DigitalCameraFound", "DoctorsPocketwatchFound", "HannahsDollFound", "JoshBaseballFound", "LaptopFound", "SamSketchbookFound", "SnowGlobeFound"]
+names = [
+    ["AccidentReportFound", "Accident report"],
+    ["ChessPickUpFound", "Chess piece"],
+    ["DeathWhistleFound", "Death whistle"],
+    ["DigitalCameraFound", "Digital camera"],
+    ["DoctorsPocketwatchFound", "Doctor's pocketwatch"],
+    ["HannahsDollFound", "Hannah's doll"],
+    ["JoshBaseballFound", "Josh's baseball"],
+    ["LaptopFound", "Laptop"],
+    ["SamSketchbookFound", "Sam's sketchbook"],
+    ["SnowGlobeFound", "Snow globe"],
+]
 
 [[tables]]
 title = "Traits"

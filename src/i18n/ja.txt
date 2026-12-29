@@ -73464,11 +73464,11 @@ Potions and grenades
 PlayerSaveSlot files from %LOCALAPPDATA%\CrashBandicoot4\Saved\SaveGames. Lives and Wumpa Fruit, the skins, and the gems and relics of every level played. Close the game first.
 = %LOCALAPPDATA%\CrashBandicoot4\Saved\SaveGames の PlayerSaveSlot ファイル。残機とウンパフルーツ、スキン、プレイした各レベルのダイヤとレリック。先にゲームを終了してください。
 
-game.sav from steamapps\common\Troubleshooter\Release\bin\saves. The company's money, statements, crafting materials and combat supplies. Close the game first.
-= steamapps\common\Troubleshooter\Release\bin\saves の game.sav。会社の所持金、記録文書、クラフト素材、戦闘用の消耗品。先にゲームを終了してください。
+game.sav from steamapps\common\Troubleshooter\Release\bin\saves. The company's money. Statements, crafting materials and combat supplies are shown. Close the game first.
+= steamapps\common\Troubleshooter\Release\bin\saves の game.sav。会社の所持金。記録文書、クラフト素材、戦闘用の消耗品は表示のみです。先にゲームを終了してください。
 
-Game screen: money, statements, crafting materials, potions and grenades
-= ゲーム画面：所持金、記録文書、クラフト素材、ポーション、グレネード
+Game screen: money, with statements, crafting materials, potions and grenades to look at
+= ゲーム画面：所持金と、表示のみの記録文書、クラフト素材、ポーション、グレネード
 
 40% of the Wumpa Fruit
 = ウンパフルーツ 40%
@@ -73479,8 +73479,8 @@ Game screen: money, statements, crafting materials, potions and grenades
 80% of the Wumpa Fruit
 = ウンパフルーツ 80%
 
-SaveGame files from Documents\My Games\Bates\Saved\SaveGames. The traits of each character, and their relationships to look at. The save numbers the characters and traits instead of naming them. Close the game first.
-= Documents\My Games\Bates\Saved\SaveGames の SaveGame ファイル。各キャラクターの性格と、表示のみの関係。セーブデータではキャラクターと性格が名前ではなく番号で保存されています。先にゲームを終了してください。
+SaveGame files from Documents\My Games\Bates\Saved\SaveGames. Clues and collectibles you have found. The traits and relationships of each character are shown. The save numbers the characters and traits instead of naming them. Close the game first.
+= Documents\My Games\Bates\Saved\SaveGames の SaveGame ファイル。見つけた手がかりと収集品。各キャラクターの性格と関係は表示のみです。セーブデータではキャラクターと性格が名前ではなく番号で保存されています。先にゲームを終了してください。
 
 The .sav files in %LOCALAPPDATA%\O2\Saved\SaveGames. Green and red helidium, the level of weapon modules, skills and health. The other things you carry are shown. Close the game first.
 = %LOCALAPPDATA%\O2\Saved\SaveGames の .sav ファイル。緑と赤のヘリジウム、武器モジュールのレベル、スキル、体力。そのほかの持ち物は表示のみです。先にゲームを終了してください。
@@ -73491,8 +73491,8 @@ Game screen: lives, Wumpa Fruit, the skins, and the gems, relics and tapes of ev
 Game screen: green and red helidium, weapon module upgrades, skills and health
 = ゲーム画面：緑と赤のヘリジウム、武器モジュールの強化、スキル、体力
 
-Game screen: the traits of each character, and their relationships to look at
-= ゲーム画面：各キャラクターの性格と、表示のみの関係
+Game screen: clues and collectibles, with the traits and relationships of each character to look at
+= ゲーム画面：手がかりと収集品、表示のみの各キャラクターの性格と関係
 
 Character 7
 = キャラクター 7
