@@ -1,0 +1,18 @@
+name = "Soulmask"
+tab = "Players"
+accent = [120, 170, 110]
+kind = "Soulmask world"
+markers = ["/Players"]
+subtitle = '''world.db from %LOCALAPPDATA%\WS\<Steam id>\2646460\AutoGames\<world>. Each player's technology points and the unspent attribute points of the body they use, with both levels shown. Close the game first.'''
+
+[[tables]]
+title = "Players"
+path = "/Players"
+name = []
+cols = [["Level", "/Level"], ["Technology points earned", "/Technology points earned"], ["Technology points spent", "/Technology points spent"]]
+
+[[tables]]
+title = "Bodies"
+path = "/Bodies"
+name = []
+cols = [["Level", "/Level"], ["Unspent attribute points", "/Unspent attribute points"]]
