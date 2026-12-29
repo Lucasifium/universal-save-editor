@@ -1,0 +1,23 @@
+name = "ENDER MAGNOLIA: Bloom in the Mist"
+tab = "Lilac"
+accent = [130, 90, 170]
+kind = "Unreal Engine save (SaveGameZion)"
+markers = ["/Player/Stats/Level", "/Player/Inventory/CurrencyInventory"]
+subtitle = '''GameSlot_0.sav from %LOCALAPPDATA%\EnderMagnolia\Saved\SaveGames. Level and currencies. Close the game first.'''
+tiles = [
+    ["Level", "/Player/Stats/Level"],
+]
+
+[[sections]]
+title = "Character"
+rows = [
+    ["Level", "/Player/Stats/Level"],
+]
+
+[[sections]]
+title = "Currencies"
+rows = [
+    ["Money", "/Player/Inventory/CurrencyInventory/Items/Default"],
+    ["Rare currency", "/Player/Inventory/CurrencyInventory/Items/rare"],
+    ["Upgrade points", "/Player/Inventory/CurrencyInventory/Items/grade"],
+]

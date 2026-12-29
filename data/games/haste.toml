@@ -1,0 +1,15 @@
+name = "HASTE: Broken Worlds"
+tab = "Runner"
+accent = [240, 200, 60]
+markers = ["/RunData/PlayerData/encounterLevelSparks", "/RunData/PlayerData/energyBars"]
+subtitle = '''save.haste from the save folder of HASTE. The health, energy and resource of the run in progress. Close the game first.'''
+
+[[sections]]
+title = "Run"
+rows = [
+    ["Lives", "/RunData/PlayerData/lives"],
+    ["Health", "/RunData/PlayerData/currentHealth"],
+    ["Energy", "/RunData/PlayerData/energy"],
+    ["Energy bars", "/RunData/PlayerData/energyBars"],
+    ["Resource", "/RunData/PlayerData/resource"],
+]
