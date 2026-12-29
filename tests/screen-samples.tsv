@@ -401,6 +401,7 @@ Minecraft Dungeons II	sample	public save from a public backup repository
 MISERY	sample	public world save from a save-sharing site
 Mon Bazou	sample	public saves from savegame.pro (pc-mon-bazou-savegame)
 Mon Bazou: vehicles	sample	braaaap.txt of the same saves
+Monster Hunter (PlayStation 2)	sample	public saves from the GameFAQs archive on the Internet Archive
 Monster Hunter Generations Ultimate	sample	public save from a player's repository
 Monster Hunter: World	sample	public save-sharing site save from before Iceborne (saves since Iceborne are not supported)
 Monster Train	sample	public metagameSave.json from a GitHub repository
@@ -610,6 +611,7 @@ Teardown	sample	public 100% save from a save-sharing site
 Tekken	sample	public fixture from the game-tools-collection repository
 Tekken 2	sample	public fixture from the game-tools-collection repository
 Tekken 3	sample	public fixture from the game-tools-collection repository
+Tekken 4 (PlayStation 2)	sample	public saves from the GameFAQs archive on the Internet Archive
 Tekken 5	sample	public saves from the GameFAQs archive on the Internet Archive
 Terra Invicta	sample	public practice/speedrun save pack
 Terraria	sample	public player file (file version 319, Terraria 1.4.5) from an open-source repository; 1.3 player files from a public tModLoader character repository
@@ -1123,6 +1125,7 @@ Age of Pirates: Caribbean Tales	sample	public PC save from savegame.pro
 Age of Pirates 2: City of Abandoned Ships	sample	public PC save from savegame.pro
 Sea Dogs: To Each His Own	sample	public PC save from savegame.pro
 Swashbucklers: Blue vs. Grey	sample	public PC save from savegame.pro
+MotoGP 3 (PlayStation 2)	sample	public saves from the GameFAQs archive on the Internet Archive
 Motor Rock	sample	public PC save from savegame.pro
 UFO: Aftermath	sample	public PC save from savegame.pro
 UFO: Aftershock	sample	public PC save from savegame.pro
@@ -1813,6 +1816,7 @@ Wo Long: Fallen Dynasty	sample	public save
 Spaceflight Simulator	sample	public save
 SUPERHOT	sample	public save
 Okami HD	sample	public saves
+Ys Seven	sample	a public PC save from a save-sharing site
 Ys: Memories of Celceta	sample	public PC saves from a save-sharing site
 Dynasty Warriors 6	sample	public PC saves from a save-sharing site
 Warriors Orochi Z	sample	public PC saves from a save-sharing site
@@ -1977,6 +1981,7 @@ Hoop Land	sample	public save from a save-sharing site
 Ikenfell	sample	public save from a save-sharing site
 Invokyr	sample	public save from a save-sharing site
 Pokémon Gamma Emerald	sample	public save from a save-sharing site
+Sonic the Hedgehog (2006) (Xbox 360)	sample	a public save from a modding site
 Sonic the Hedgehog: Project '06	sample	public save from a save-sharing site
 theHunter: Primal	sample	public save from a save-sharing site
 Tidy Up Together	sample	public save from a save-sharing site
@@ -2249,6 +2254,19 @@ Probably Stolen: Cyberpunk Pawnshop Simulator	sample	public PC save, used for lo
 Lost Bitcoin	sample	public PC save, used for local checks
 Can 'Em All	sample	public PC save, used for local checks
 Prison Escape Simulator: Dig Out	sample	public PC save, used for local checks
+Skies of Arcadia	sample	public saves from the Apollo save collection
+Blue Stinger (Dreamcast)	sample	public saves from the Apollo save collection
+AirForce Delta (Dreamcast)	sample	public saves from the Apollo save collection
+Atelier Totori (PS Vita, PlayStation 4)	sample	public saves from the Apollo save collection
+Atelier Meruru (PS Vita, PlayStation 4)	sample	public saves from the Apollo save collection
+Atelier Rorona (PS Vita, PlayStation 4)	sample	public saves from the Apollo save collection
+Atelier Ayesha Plus (PS Vita)	sample	public saves from the Apollo save collection
+Atelier Escha & Logy Plus (PS Vita)	sample	public saves from the Apollo save collection
+A.O.T.: Wings of Freedom (PS Vita)	sample	public saves from the Apollo save collection
+Battle Chasers: Nightwar (Switch)	sample	public save from the NX_Saves collection
+Cave Story 3D (3DS, decrypted saves)	sample	public saves from a 3DS save collection
+99Vidas (Switch)	sample	public save from the NX_Saves collection
+30-in-1 Game Collection: Vol. 2 (Switch)	sample	public save from the NX_Saves collection
 Lara Croft and the Guardian of Light	sample	public PC saves, one from the end of every level
 Star Fox 64	sample	public save from the GameFAQs archive on the Internet Archive
 Disney Epic Mickey	sample	public saves of three slots from marcrobledo.com
@@ -2284,6 +2302,7 @@ Abuse	sample	public saves from a save sharing site
 Lands of Lore: The Throne of Chaos	sample	public saves from a save sharing site
 Eye of the Beholder II: The Legend of Darkmoon	sample	public saves from a save sharing site
 Moria	sample	public saves from a save sharing site
+Aeon Flux (PlayStation 2)	sample	public saves from the Apollo save collection
 Aliens versus Predator 2	sample	public saves from a save-sharing site
 Aliens versus Predator 2: Primal Hunt	sample	public saves from a save-sharing site
 Armed Forces Corp.	sample	public saves from a save-sharing site
@@ -2337,6 +2356,35 @@ Digimon Story: Cyber Sleuth (PS Vita)	sample	public save from the Apollo Save To
 Cozy Grove (Switch)	sample	public save from a save-sharing site
 Cruis'n Blast (Switch)	sample	public save from a save-sharing site
 Doraemon Story of Seasons (PS4)	sample	public save from the Apollo Save Tool database
+Tony Hawk's Pro Skater 4	sample	public saves from the GameFAQs archive on the Internet Archive
+X-Men Legends II: Rise of Apocalypse	sample	public saves from the GameFAQs archive on the Internet Archive
+Crash Bandicoot: The Wrath of Cortex	sample	public saves from the GameFAQs archive on the Internet Archive
+Def Jam: Fight for NY	sample	public saves from the GameFAQs archive on the Internet Archive
+Fight Night Round 3	sample	public saves from the GameFAQs archive on the Internet Archive
+Madden NFL 2005 to 09	sample	public saves from the GameFAQs archive on the Internet Archive
+NCAA Football 06 and 07	sample	public saves from the GameFAQs archive on the Internet Archive
+Dynasty Warriors 3: Xtreme Legends (PlayStation 2)	sample	public saves from the GameFAQs archive on the Internet Archive
+Dynasty Warriors 4: Xtreme Legends (PlayStation 2)	sample	public saves from the GameFAQs archive on the Internet Archive
+Dynasty Warriors 5: Empires (PlayStation 2)	sample	public saves from the GameFAQs archive on the Internet Archive
+Dynasty Warriors 5: Xtreme Legends (PlayStation 2)	sample	public saves from the GameFAQs archive on the Internet Archive
+Way of the Samurai 2 (PlayStation 2)	sample	public saves from the GameFAQs archive on the Internet Archive
+Rygar: The Legendary Adventure (PlayStation 2)	sample	public saves from the GameFAQs archive on the Internet Archive
+MediEvil (PlayStation)	sample	public saves from the GameFAQs archive on the Internet Archive
+Sly Cooper and the Thievius Raccoonus (PlayStation 2)	sample	public saves from the GameFAQs archive on the Internet Archive
+Sly 2: Band of Thieves (PlayStation 2)	sample	public saves from the GameFAQs archive on the Internet Archive
+Sly 3: Honor Among Thieves (PlayStation 2)	sample	public saves from the GameFAQs archive on the Internet Archive
+Wild Arms Alter Code: F (PlayStation 2)	sample	public saves from the GameFAQs archive on the Internet Archive
+Medal of Honor: Underground (PlayStation)	sample	public saves from the GameFAQs archive on the Internet Archive
+Armored Core: Project Phantasma (PlayStation)	sample	public saves from the GameFAQs archive on the Internet Archive
+Battlestar Galactica (PlayStation 2)	sample	public saves from the GameFAQs archive on the Internet Archive
+Grandia III (PlayStation 2)	sample	public saves from the GameFAQs archive on the Internet Archive
+Zone of the Enders (PlayStation 2)	sample	public saves from the GameFAQs archive on the Internet Archive
+Final Fantasy Tactics A2: Grimoire of the Rift (DS, emulator saves)	sample	public saves from the GameFAQs archive on the Internet Archive
+Final Fantasy Crystal Chronicles (GameCube)	sample	public saves from the GameFAQs archive on the Internet Archive
+Uncharted 2: Among Thieves (PS3, emulator saves)	sample	public saves from the GameFAQs archive on the Internet Archive
+Time Stalkers (Dreamcast)	sample	public saves from the GameFAQs archive on the Internet Archive
+Viewtiful Joe 2 (PlayStation 2)	sample	public saves from the GameFAQs archive on the Internet Archive
+Champions of Norrath (PlayStation 2)	sample	public saves from the GameFAQs archive on the Internet Archive
 Pikmin (GameCube saves)	sample	public saves from the GameFAQs archive on the Internet Archive
 Shadow Hearts (PlayStation 2)	sample	public saves from the GameFAQs archive on the Internet Archive
 Legaia 2: Duel Saga (PlayStation 2)	sample	public saves from the GameFAQs archive on the Internet Archive

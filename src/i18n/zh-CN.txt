@@ -76898,6 +76898,72 @@ Game screen: money and items
 Game screen: toilet paper and premium coins
 = 游戏界面：卫生纸和高级货币
 
+A save from an emulator or a dump of your own console.
+= 来自模拟器或从自己的主机导出的存档。
+
+Extra stage 1 unlocked
+= 额外关卡 1 已解锁
+
+Extra stage 2 unlocked
+= 额外关卡 2 已解锁
+
+99Vidas mode unlocked
+= 99Vidas 模式已解锁
+
+Punch combo
+= 拳击连招
+
+Kick combo
+= 踢击连招
+
+Punch blitz
+= 拳击突袭
+
+Kick blitz
+= 踢击突袭
+
+A Dreamcast memory card save (.vms or .dci). You can change the money.
+= Dreamcast 记忆卡存档（.vms 或 .dci）。可以更改金钱。
+
+A save taken off the console unlocked. Items are shown by their number, and only those you own are listed.
+= 从主机解密取出的存档。物品按编号显示，只列出已拥有的物品。
+
+A save taken off the console unlocked. The level follows the experience and is only shown.
+= 从主机解密取出的存档。等级由经验值决定，仅供显示。
+
+A save taken off the console unlocked. You can change the Cole.
+= 从主机解密取出的存档。可以更改柯尔。
+
+A decrypted profile1.dat. Weapons fill the slots from Weapon 1 with no gaps.
+= 已解密的 profile1.dat。武器从武器 1 开始依次填满栏位，中间不留空。
+
+A Dreamcast memory card save (.vms or .dci). An item set to 0 leaves the bag, and any other item can be added.
+= Dreamcast 记忆卡存档（.vms 或 .dci）。数量设为 0 的物品会从背包移除，也可以添加其他任何物品。
+
+Game screen: the stars and the favorite mark of every minigame
+= 游戏界面：每个小游戏的星星和收藏标记
+
+Game screen: XP, every character's unlock and attack upgrades, the unlocked stages, and the lives and continues of the run in progress
+= 游戏界面：经验值、每个角色的解锁和攻击升级、已解锁的关卡，以及当前流程的命数和续关次数
+
+Game screen: funds and the quantity of every item you own
+= 游戏界面：资金和每种已拥有物品的数量
+
+Game screen: Cole, and each character's experience, stats and friendship
+= 游戏界面：柯尔，以及每个角色的经验值、属性和友好度
+
+Game screen: Cole
+= 游戏界面：柯尔
+
+Game screen: Cole, and each character's experience and stats
+= 游戏界面：柯尔，以及每个角色的经验值和属性
+
+Game screen: health, max health and Whimsical Stars, and each weapon's type, level, energy and ammo
+= 游戏界面：生命值、最大生命值和 Whimsical Star，以及每件武器的种类、等级、能量和弹药
+
+Game screen: gold, every character's level, stats, magic and equipment, items, crew, the ship's cannons and accessories, and super moves
+= 游戏界面：金币，每名角色的等级、属性、魔法和装备，物品、船员、飞船的火炮和配件，以及必杀技
+
 Medals, sound and ranking. Close the emulator first.
 = 奖牌、声音和排名。请先关闭模拟器。
 
@@ -77293,6 +77359,12 @@ Game screen: the money and loan of every company
 
 Game screen: the resources of every player, and the experience, skills and armies of every hero
 = 游戏界面：每位玩家的资源，以及每位英雄的经验、技能和军队
+
+The capsules have the names that the save gives them.
+= 胶囊以存档中的名称显示。
+
+Game screen: each slot's health and which data capsules you have collected
+= 游戏界面：每个存档位的生命值和已收集的数据胶囊
 
 Game screen: health and energy
 = 游戏界面：生命值和能量
@@ -77712,6 +77784,480 @@ Slot 4: Skills
 
 save.001 and up
 = save.001 及之后的文件
+
+A PlayStation 2 roster, franchise or own team.
+= PlayStation 2 的阵容、特许经营或自建球队存档。
+
+A PlayStation 2 roster or dynasty. The save keeps ratings from 0 to 31.
+= PlayStation 2 的阵容或王朝存档。存档中的能力值为 0 到 31。
+
+Throw accuracy
+= 传球准度
+
+Years pro
+= 职业年数
+
+Jersey number
+= 球衣号码
+
+Kick return
+= 回攻
+
+Kickers and punters
+= 开球手与弃踢手
+
+The PlayStation 2 save of a career. Hidden skaters are listed too.
+= PlayStation 2 的生涯存档。隐藏滑手也会列出。
+
+Strike
+= 打击
+
+Game screen: lives, Wumpa fruit, and the crystals, gems and relics of every level
+= 游戏界面： 生命、文帕果，以及每个关卡的水晶、宝石和圣物
+
+Game screen: the career's cash
+= 游戏界面： 生涯的资金
+
+Game screen: every player's ratings, age, years pro, jersey number, height and weight in a roster, franchise or own team
+= 游戏界面： 阵容、特许经营或自建球队中每名球员的能力值、年龄、职业年数、球衣号码、身高和体重
+
+Game screen: every player's ratings, year, jersey number, height and weight in a roster or dynasty
+= 游戏界面： 阵容或王朝中每名球员的能力值、年级、球衣号码、身高和体重
+
+Game screen: the money of the career, and every skater's stats and points to spend, hidden skaters included
+= 游戏界面： 生涯的资金，以及包括隐藏滑手在内每名滑手的能力值和可用点数
+
+Game screen: the level, stats, skill points and stat points of all 18 heroes
+= 游戏界面： 全部 18 名英雄的等级、属性、技能点和属性点
+
+Weight (lb)
+= 体重(磅)
+
+Game screen: items
+= 游戏界面：物品
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change items.
+= PlayStation 2 存档，可以在记忆卡中，也可以是单独导出的文件。可以修改：物品。
+
+Game screen: every officer's stats and points, weapon experience, items, gold, bodyguard points
+= 游戏界面：每名武将的能力和点数、武器经验、物品、金币、护卫点数
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change every officer's stats and points, weapon experience, items, gold, bodyguard points.
+= PlayStation 2 存档，可以在记忆卡中，也可以是单独导出的文件。可以修改：每名武将的能力和点数、武器经验、物品、金币、护卫点数。
+
+Game screen: items and stats of the officers you created
+= 游戏界面：物品、自创武将的能力
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change items and stats of the officers you created.
+= PlayStation 2 存档，可以在记忆卡中，也可以是单独导出的文件。可以修改：物品、自创武将的能力。
+
+Game screen: every officer's stats and points, items
+= 游戏界面：每名武将的能力和点数、物品
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change every officer's stats and points, items.
+= PlayStation 2 存档，可以在记忆卡中，也可以是单独导出的文件。可以修改：每名武将的能力和点数、物品。
+
+Game screen: money, samurai points, weapon stats, and items
+= 游戏界面：金钱、侍点数、武器属性、物品
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change money, samurai points, weapon stats, and items.
+= PlayStation 2 存档，可以在记忆卡中，也可以是单独导出的文件。可以修改：金钱、侍点数、武器属性、物品。
+
+Game screen: life and stats, tablets and scrolls
+= 游戏界面：生命和能力、石板和卷轴
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change life and stats, tablets and scrolls.
+= PlayStation 2 存档，可以在记忆卡中，也可以是单独导出的文件。可以修改：生命和能力、石板和卷轴。
+
+Game screen: gold, health, weapons and shields
+= 游戏界面：金币、生命、武器和盾牌
+
+A PlayStation save, on a memory card or exported as a single file. You can change gold, health, weapons and shields.
+= PlayStation 存档，可以在记忆卡中，也可以是单独导出的文件。可以修改：金币、生命、武器和盾牌。
+
+Game screen: lives, coins, levels, clue bottles, vaults and time trials
+= 游戏界面：生命数、金币、关卡、线索瓶、保险库和计时挑战
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change lives, coins, levels, clue bottles, vaults and time trials.
+= PlayStation 2 存档，可以在记忆卡中，也可以是单独导出的文件。可以修改：生命数、金币、关卡、线索瓶、保险库和计时挑战。
+
+Game screen: coins, health and gadget power
+= 游戏界面：金币、生命和道具能量
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change coins, health and gadget power.
+= PlayStation 2 存档，可以在记忆卡中，也可以是单独导出的文件。可以修改：金币、生命和道具能量。
+
+Game screen: coins and challenges
+= 游戏界面：金币、挑战
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change coins and challenges.
+= PlayStation 2 存档，可以在记忆卡中，也可以是单独导出的文件。可以修改：金币、挑战。
+
+Game screen: gella, every character's level, experience, HP and MP, items
+= 游戏界面：盖拉、每名角色的等级、经验、HP 和 MP、物品
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change gella, every character's level, experience, HP and MP, items.
+= PlayStation 2 存档，可以在记忆卡中，也可以是单独导出的文件。可以修改：盖拉、每名角色的等级、经验、HP 和 MP、物品。
+
+Game screen: levels and mission ratings
+= 游戏界面：关卡、任务评价
+
+A PlayStation save, on a memory card or exported as a single file. You can change levels and mission ratings.
+= PlayStation 存档，可以在记忆卡中，也可以是单独导出的文件。可以修改：关卡、任务评价。
+
+A PlayStation save, on a memory card or exported as a single file. You can change credits.
+= PlayStation 存档，可以在记忆卡中，也可以是单独导出的文件。可以修改：信用点。
+
+Game screen: extras, cheats, and unlockables
+= 游戏界面：附加内容、作弊项、可解锁内容
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change extras, cheats, and unlockables.
+= PlayStation 2 存档，可以在记忆卡中，也可以是单独导出的文件。可以修改：附加内容、作弊项、可解锁内容。
+
+Game screen: money, every character's level, experience and stats, items, equipment, magic, mana eggs, skills, skill books
+= 游戏界面：金钱、每个角色的等级、经验和能力、物品、装备、魔法、魔力蛋、技能、技能书
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change money, every character's level, experience and stats, items, equipment, magic, mana eggs, skills, skill books.
+= PlayStation 2 存档，可以在记忆卡中，也可以是单独导出的文件。可以修改：金钱、每个角色的等级、经验和能力、物品、装备、魔法、魔力蛋、技能、技能书。
+
+Game screen: ammo of every sub-weapon and enemies defeated
+= 游戏界面：所有副武器的弹药、击败的敌人
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change ammo of every sub-weapon and enemies defeated.
+= PlayStation 2 存档，可以在记忆卡中，也可以是单独导出的文件。可以修改：所有副武器的弹药、击败的敌人。
+
+Game screen: gil, clan points, the clan's talents, every unit's level and stats, equipment
+= 游戏界面：吉尔、冒险团点数、冒险团的才能、每个单位的等级和能力、装备
+
+The cartridge save, from an emulator. You can change gil, clan points, the clan's talents, every unit's level and stats, equipment.
+= 模拟器中的卡带存档。可以修改：吉尔、冒险团点数、冒险团的才能、每个单位的等级和能力、装备。
+
+Game screen: gil, artifacts, materials, food, and designs
+= 游戏界面：吉尔、神器、材料、食物、设计图
+
+A GameCube save (.gci). You can change gil, artifacts, materials, food, and designs.
+= GameCube存档（.gci）。可以修改：吉尔、神器、材料、食物、设计图。
+
+Game screen: money left to spend, the Crushing difficulty, ammo, and grenades
+= 游戏界面：可用金钱、最高难度、弹药、手榴弹
+
+USR-DATA from the save folder, as RPCS3 keeps it. You can change money left to spend, the Crushing difficulty, ammo, and grenades.
+= RPCS3存档文件夹中的USR-DATA。可以修改：可用金钱、最高难度、弹药、手榴弹。
+
+A Dreamcast save (.vms or .dci). You can change gold.
+= Dreamcast存档（.vms或.dci）。可以修改：金币。
+
+Game screen: health and VFX gauge, V-Boomerangs and bombs
+= 游戏界面：体力和VFX槽、V回旋镖和炸弹
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change health and VFX gauge, V-Boomerangs and bombs.
+= PlayStation 2 存档，可以在记忆卡中，也可以是单独导出的文件。可以修改：体力和VFX槽、V回旋镖和炸弹。
+
+Game screen: gold, attribute points, strength, intelligence, dexterity and stamina, health and mana
+= 游戏界面：金币、属性点、力量、智力、敏捷和耐力、生命和法力
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change gold, attribute points, strength, intelligence, dexterity and stamina, health and mana.
+= PlayStation 2 存档，可以在记忆卡中，也可以是单独导出的文件。可以修改：金币、属性点、力量、智力、敏捷和耐力、生命和法力。
+
+Bodyguards
+= 护卫
+
+Created officers
+= 自创武将
+
+Icol
+= 伊科尔
+
+Max icol
+= 最大伊科尔
+
+Slide
+= 滑铲
+
+Charging dash
+= 冲锋
+
+Tablets and scrolls
+= 石板和卷轴
+
+Health in life bottles
+= 生命瓶中的生命
+
+Room in life bottles
+= 生命瓶容量
+
+Weapons and shields
+= 武器和盾牌
+
+Lucky horseshoe
+= 幸运马蹄铁
+
+Time trials beaten
+= 完成的计时挑战
+
+Clue bottles
+= 线索瓶
+
+Tide of Terror
+= Tide of Terror
+
+Sunset Snake Eyes
+= Sunset Snake Eyes
+
+Vicious Voodoo
+= Vicious Voodoo
+
+Fire in the Sky
+= Fire in the Sky
+
+The Cold Heart of Hate
+= The Cold Heart of Hate
+
+Gadget power
+= 道具能量
+
+Films
+= 影片
+
+Models
+= 模型
+
+Renders
+= 渲染图
+
+Concept art
+= 概念图
+
+Series links
+= 剧集关联
+
+Outtakes
+= 花絮
+
+Invincibility
+= 无敌
+
+Full missiles
+= 导弹全满
+
+Wingman options
+= 僚机选项
+
+Unlockables
+= 可解锁内容
+
+Mana eggs
+= 魔力蛋
+
+Skill books
+= 技能书
+
+INI
+= INI
+
+Special EXP
+= 必杀技经验
+
+Magic EXP
+= 魔法经验
+
+Skill EXP
+= 技能经验
+
+Special, magic and skill levels
+= 必杀技、魔法和技能等级
+
+Jehuty
+= 杰夫提
+
+Current sub-weapon
+= 当前副武器
+
+Teamwork
+= 团队合作
+
+Slot 1: artifacts
+= 存档1：神器
+
+Slot 1: designs
+= 存档1：设计图
+
+Slot 2: artifacts
+= 存档2：神器
+
+Slot 2: designs
+= 存档2：设计图
+
+Slot 3: artifacts
+= 存档3：神器
+
+Slot 3: designs
+= 存档3：设计图
+
+Slot 4: artifacts
+= 存档4：神器
+
+Slot 4: designs
+= 存档4：设计图
+
+Crushing difficulty
+= 最高难度
+
+In hand
+= 手持
+
+Ammo of the weapon on the left
+= 左侧武器的弹药
+
+Ammo of the weapon on the right
+= 右侧武器的弹药
+
+Joe
+= Joe
+
+V-Boomerangs
+= V回旋镖
+
+Take 2
+= Take 2
+
+VFX gauge
+= VFX槽
+
+Max VFX gauge
+= 最大VFX槽
+
+Pouch
+= 道具袋
+
+Nationality
+= 国籍
+
+Last Story
+= 最终故事
+
+Sonic's story
+= 索尼克篇
+
+Shadow's story
+= 夏特篇
+
+Silver's story
+= 希尔弗篇
+
+Battle mode
+= 对战模式
+
+Audio room
+= 音乐室
+
+Sonic's upgrades
+= 索尼克的强化
+
+Shadow's upgrades
+= 夏特的强化
+
+Silver's upgrades
+= 希尔弗的强化
+
+Light Dash
+= 光速冲刺
+
+Sliding
+= 滑铲
+
+Bound Jump
+= 弹跳
+
+Homing Smash
+= 追踪重击
+
+White Gem
+= 白色宝石
+
+Sky Gem
+= 天空宝石
+
+Rainbow Gem
+= 彩虹宝石
+
+Chaos Boost level 1
+= 混沌强化等级 1
+
+Chaos Boost level 2
+= 混沌强化等级 2
+
+Chaos Boost level 3
+= 混沌强化等级 3
+
+Hold Smash
+= 蓄力重击
+
+Catch All
+= 全部抓取
+
+Psychoshock
+= 念力冲击
+
+Speed Up
+= 加速
+
+Unlocked (15)
+= 已解锁（15）
+
+Unlocked (255)
+= 已解锁（255）
+
+Combot
+= Combot
+
+Game screen: zenny, the pouch and the item box
+= 游戏界面：金币、道具袋和物品箱
+
+Game screen: the 100 challenges
+= 游戏界面：100 个挑战
+
+Game screen: the lives and rings of each story, every upgrade, and the stories and extras unlocked
+= 游戏界面：每个故事的生命数和金环、全部强化，以及已解锁的故事和额外内容
+
+Game screen: the unlocked characters and the theater
+= 游戏界面：已解锁的角色和剧场
+
+Game screen: gold, SP, the stats of Adol and everyone who joins him, and the level of every skill they know
+= 游戏界面：金币、SP、阿德尔和所有同伴的属性，以及每个已学技能的等级
+
+%APPDATA%\MarathonRecomp\save, where Marathon Recompiled keeps it; a save taken off the console opens too
+= %APPDATA%\MarathonRecomp\save（Marathon Recompiled 的存档位置；从主机取出的存档也能打开）
+
+Member 2
+= 成员 2
+
+Member 3
+= 成员 3
+
+Member 4
+= 成员 4
+
+Member 5
+= 成员 5
+
+Member 6
+= 成员 6
+
+Member 7
+= 成员 7
+
+Gold rings
+= 金环
+
+11
+= 11
+
+12
+= 12
+
+13
+= 13
 
 Game screen: credits and sorties
 = 游戏界面：资金和出击次数
@@ -78154,9 +78700,6 @@ Comics
 Soundtracks
 = 原声音乐
 
-Concept art
-= 概念图
-
 Secret photos
 = 秘密照片
 
@@ -78171,18 +78714,6 @@ Game screen: every player's ratings, jersey number, height and weight in a roste
 
 A roster file from an emulator's memory card. The save keeps ratings as 0 to 63.
 = 模拟器记忆卡中的名单文件。存档中的能力值为 0 到 63。
-
-Throw accuracy
-= 传球准度
-
-Jersey number
-= 球衣号码
-
-Weight (lb)
-= 体重（磅）
-
-Kickers and punters
-= 踢球手和弃踢手
 
 Game screen: the team's development points and each player's ratings, jersey number, height and weight
 = 游戏界面：球队的发展点数，以及每名球员的能力值、球衣号码、身高和体重

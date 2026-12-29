@@ -16,10 +16,10 @@ const GOLD: usize = 0x1064;
 /// Adol and the six who join him.
 const MEMBERS: usize = 7;
 
-/// The sum of the words before the sums, and that of the words turned over.
-fn sums(d: &[u8]) -> [u8; 8] {
+/// The sum of the words, and that of the words turned over.
+pub(super) fn word_sums(d: &[u8]) -> [u8; 8] {
     let (mut plain, mut turned) = (0u32, 0u32);
-    for word in d[..SUMS].chunks_exact(4) {
+    for word in d.chunks_exact(4) {
         let v = u32::from_le_bytes([word[0], word[1], word[2], word[3]]);
         plain = plain.wrapping_add(v);
         turned = turned.wrapping_add(!v);
@@ -32,13 +32,13 @@ fn sums(d: &[u8]) -> [u8; 8] {
 
 fn fix(d: &mut Vec<u8>) {
     if d.len() == SIZE {
-        let s = sums(d);
+        let s = word_sums(&d[..SUMS]);
         d[SUMS..].copy_from_slice(&s);
     }
 }
 
 pub fn looks(d: &[u8]) -> bool {
-    d.len() == SIZE && d[..4] == MARK && (1..=60).contains(&d[PARTY]) && d[PARTY + 1..PARTY + 4] == [0; 3] && d[SUMS..] == sums(d)
+    d.len() == SIZE && d[..4] == MARK && (1..=60).contains(&d[PARTY]) && d[PARTY + 1..PARTY + 4] == [0; 3] && d[SUMS..] == word_sums(&d[..SUMS])
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {

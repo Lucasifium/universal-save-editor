@@ -85,7 +85,7 @@ pub fn slots(key: &str, d: &[u8]) -> Vec<(String, usize)> {
         "rotk" if is_return(d) => vec![("Value".to_string(), 0)],
         "tfu" if d.len() == UNLEASHED_SIZE && UNLEASHED_PARTS.iter().enumerate().all(|(i, part)| le32_or_0(d, i * 4) == crc32(&d[part.clone()])) => vec![("Value".to_string(), 0)],
         "revenge" if d.len() == REVENGE_SIZE && d.starts_with(b"20CM") && REVENGE_PARTS.iter().all(|(at, part)| le32_or_0(d, *at) == mc02_sum(&d[part.clone()])) => vec![("Value".to_string(), 0)],
-        _ => vec![],
+        _ => super::brawls::slots(key, d),
     }
 }
 
@@ -131,13 +131,16 @@ pub fn seal_of(key: &str) -> Option<Checksum> {
             }
         }),
         "rotk" => Checksum::None,
-        _ => return None,
+        _ => return super::brawls::seal_of(key),
     })
 }
 
 /// A small save of a game with one slot in use, for the tests of the parent modules.
 #[cfg(test)]
 pub fn sample(key: &str) -> Vec<u8> {
+    if super::brawls::seal_of(key).is_some() {
+        return super::brawls::sample(key);
+    }
     match key {
         "rotk" => {
             let mut d = vec![0; RETURN_SIZE];

@@ -76903,6 +76903,72 @@ Game screen: money and items
 Game screen: toilet paper and premium coins
 = ゲーム画面：トイレットペーパーとプレミアムコイン
 
+A save from an emulator or a dump of your own console.
+= エミュレーターのセーブ、または自分の本体から取り出したセーブです。
+
+Extra stage 1 unlocked
+= エクストラステージ1解放済み
+
+Extra stage 2 unlocked
+= エクストラステージ2解放済み
+
+99Vidas mode unlocked
+= 99Vidasモード解放済み
+
+Punch combo
+= パンチコンボ
+
+Kick combo
+= キックコンボ
+
+Punch blitz
+= パンチブリッツ
+
+Kick blitz
+= キックブリッツ
+
+A Dreamcast memory card save (.vms or .dci). You can change the money.
+= ドリームキャストのメモリーカードのセーブ（.vms または .dci）です。所持金を変更できます。
+
+A save taken off the console unlocked. Items are shown by their number, and only those you own are listed.
+= 本体から復号して取り出したセーブです。アイテムは番号で表示され、持っているものだけが並びます。
+
+A save taken off the console unlocked. The level follows the experience and is only shown.
+= 本体から復号して取り出したセーブです。レベルは経験値で決まるため、表示のみです。
+
+A save taken off the console unlocked. You can change the Cole.
+= 本体から復号して取り出したセーブです。コールを変更できます。
+
+A decrypted profile1.dat. Weapons fill the slots from Weapon 1 with no gaps.
+= 復号済みの profile1.dat です。武器は武器1から順に、間を空けずに入ります。
+
+A Dreamcast memory card save (.vms or .dci). An item set to 0 leaves the bag, and any other item can be added.
+= ドリームキャストのメモリーカードのセーブ（.vms または .dci）です。0にしたアイテムは持ち物から消え、ほかのアイテムを追加できます。
+
+Game screen: the stars and the favorite mark of every minigame
+= ゲーム画面：各ミニゲームの星とお気に入り
+
+Game screen: XP, every character's unlock and attack upgrades, the unlocked stages, and the lives and continues of the run in progress
+= ゲーム画面：XP、各キャラクターの解放と攻撃強化、解放済みステージ、進行中のプレイの残機とコンティニュー
+
+Game screen: funds and the quantity of every item you own
+= ゲーム画面：資金と、持っている各アイテムの数
+
+Game screen: Cole, and each character's experience, stats and friendship
+= ゲーム画面：コールと、各キャラクターの経験値・能力値・友好度
+
+Game screen: Cole
+= ゲーム画面：コール
+
+Game screen: Cole, and each character's experience and stats
+= ゲーム画面：コールと、各キャラクターの経験値・能力値
+
+Game screen: health, max health and Whimsical Stars, and each weapon's type, level, energy and ammo
+= ゲーム画面：体力、最大体力、Whimsical Star と、各武器の種類・レベル・エネルギー・弾数
+
+Game screen: gold, every character's level, stats, magic and equipment, items, crew, the ship's cannons and accessories, and super moves
+= ゲーム画面：ゴールド、各キャラクターのレベル・能力値・魔法・装備、アイテム、乗組員、船の砲とアクセサリー、必殺技
+
 Medals, sound and ranking. Close the emulator first.
 = メダル、サウンド、ランキング。先にエミュレーターを閉じてください。
 
@@ -77298,6 +77364,12 @@ Game screen: the money and loan of every company
 
 Game screen: the resources of every player, and the experience, skills and armies of every hero
 = ゲーム画面: 各プレイヤーの資源、各ヒーローの経験値、スキル、軍隊
+
+The capsules have the names that the save gives them.
+= カプセルはセーブに書かれている名前で表示されます。
+
+Game screen: each slot's health and which data capsules you have collected
+= ゲーム画面：各スロットの体力と、集めたデータカプセル
 
 Game screen: health and energy
 = ゲーム画面: 体力、エネルギー
@@ -77717,6 +77789,480 @@ Slot 4: Skills
 
 save.001 and up
 = save.001 以降
+
+A PlayStation 2 roster, franchise or own team.
+= PlayStation 2 のロスター、フランチャイズ、または自作チームです。
+
+A PlayStation 2 roster or dynasty. The save keeps ratings from 0 to 31.
+= PlayStation 2 のロスターまたはダイナスティです。セーブの能力値は 0～31 です。
+
+Throw accuracy
+= パス精度
+
+Years pro
+= プロ年数
+
+Jersey number
+= 背番号
+
+Kick return
+= キックリターン
+
+Kickers and punters
+= キッカーとパンター
+
+The PlayStation 2 save of a career. Hidden skaters are listed too.
+= PlayStation 2 のキャリアのセーブです。隠しスケーターも表示されます。
+
+Strike
+= ストライク
+
+Game screen: lives, Wumpa fruit, and the crystals, gems and relics of every level
+= ゲーム画面： ライフ、リンゴ、各ステージのパワーストーン・ダイヤ・タイムトライアルの記録
+
+Game screen: the career's cash
+= ゲーム画面： キャリアの所持金
+
+Game screen: every player's ratings, age, years pro, jersey number, height and weight in a roster, franchise or own team
+= ゲーム画面： ロスター、フランチャイズ、自作チームの全選手の能力値、年齢、プロ年数、背番号、身長、体重
+
+Game screen: every player's ratings, year, jersey number, height and weight in a roster or dynasty
+= ゲーム画面： ロスターまたはダイナスティの全選手の能力値、学年、背番号、身長、体重
+
+Game screen: the money of the career, and every skater's stats and points to spend, hidden skaters included
+= ゲーム画面： キャリアの所持金と、隠しスケーターを含む全スケーターの能力値と未使用ポイント
+
+Game screen: the level, stats, skill points and stat points of all 18 heroes
+= ゲーム画面： 18人のヒーロー全員のレベル、能力値、スキルポイント、ステータスポイント
+
+Weight (lb)
+= 体重(lb)
+
+Game screen: items
+= ゲーム画面：アイテム
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change items.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：アイテム。
+
+Game screen: every officer's stats and points, weapon experience, items, gold, bodyguard points
+= ゲーム画面：全武将の能力とポイント、武器の経験値、アイテム、ゴールド、護衛兵のポイント
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change every officer's stats and points, weapon experience, items, gold, bodyguard points.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：全武将の能力とポイント、武器の経験値、アイテム、ゴールド、護衛兵のポイント。
+
+Game screen: items and stats of the officers you created
+= ゲーム画面：アイテム、エディット武将の能力
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change items and stats of the officers you created.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：アイテム、エディット武将の能力。
+
+Game screen: every officer's stats and points, items
+= ゲーム画面：全武将の能力とポイント、アイテム
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change every officer's stats and points, items.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：全武将の能力とポイント、アイテム。
+
+Game screen: money, samurai points, weapon stats, and items
+= ゲーム画面：お金、侍点、武器の性能、アイテム
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change money, samurai points, weapon stats, and items.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：お金、侍点、武器の性能、アイテム。
+
+Game screen: life and stats, tablets and scrolls
+= ゲーム画面：ライフと能力、石板と巻物
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change life and stats, tablets and scrolls.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：ライフと能力、石板と巻物。
+
+Game screen: gold, health, weapons and shields
+= ゲーム画面：ゴールド、体力、武器と盾
+
+A PlayStation save, on a memory card or exported as a single file. You can change gold, health, weapons and shields.
+= PlayStationのセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：ゴールド、体力、武器と盾。
+
+Game screen: lives, coins, levels, clue bottles, vaults and time trials
+= ゲーム画面：残機、コイン、ステージ、ヒントのビン、金庫とタイムトライアル
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change lives, coins, levels, clue bottles, vaults and time trials.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：残機、コイン、ステージ、ヒントのビン、金庫とタイムトライアル。
+
+Game screen: coins, health and gadget power
+= ゲーム画面：コイン、体力とガジェットのパワー
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change coins, health and gadget power.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：コイン、体力とガジェットのパワー。
+
+Game screen: coins and challenges
+= ゲーム画面：コイン、チャレンジ
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change coins and challenges.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：コイン、チャレンジ。
+
+Game screen: gella, every character's level, experience, HP and MP, items
+= ゲーム画面：ギャラ、全キャラクターのレベル、経験値、HP、MP、アイテム
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change gella, every character's level, experience, HP and MP, items.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：ギャラ、全キャラクターのレベル、経験値、HP、MP、アイテム。
+
+Game screen: levels and mission ratings
+= ゲーム画面：ステージ、ミッション評価
+
+A PlayStation save, on a memory card or exported as a single file. You can change levels and mission ratings.
+= PlayStationのセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：ステージ、ミッション評価。
+
+A PlayStation save, on a memory card or exported as a single file. You can change credits.
+= PlayStationのセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：クレジット。
+
+Game screen: extras, cheats, and unlockables
+= ゲーム画面：おまけ、チート、解除できる要素
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change extras, cheats, and unlockables.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：おまけ、チート、解除できる要素。
+
+Game screen: money, every character's level, experience and stats, items, equipment, magic, mana eggs, skills, skill books
+= ゲーム画面：お金、全キャラクターのレベル、経験値、能力、アイテム、装備、魔法、マナエッグ、スキル、スキルブック
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change money, every character's level, experience and stats, items, equipment, magic, mana eggs, skills, skill books.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：お金、全キャラクターのレベル、経験値、能力、アイテム、装備、魔法、マナエッグ、スキル、スキルブック。
+
+Game screen: ammo of every sub-weapon and enemies defeated
+= ゲーム画面：全サブウェポンの弾数、倒した敵の数
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change ammo of every sub-weapon and enemies defeated.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：全サブウェポンの弾数、倒した敵の数。
+
+Game screen: gil, clan points, the clan's talents, every unit's level and stats, equipment
+= ゲーム画面：ギル、クランポイント、クランの才能、全ユニットのレベルと能力、装備
+
+The cartridge save, from an emulator. You can change gil, clan points, the clan's talents, every unit's level and stats, equipment.
+= エミュレーターのカートリッジのセーブデータ。変更できる項目：ギル、クランポイント、クランの才能、全ユニットのレベルと能力、装備。
+
+Game screen: gil, artifacts, materials, food, and designs
+= ゲーム画面：ギル、アーティファクト、素材、食べ物、レシピ
+
+A GameCube save (.gci). You can change gil, artifacts, materials, food, and designs.
+= GameCubeのセーブデータ（.gci）。変更できる項目：ギル、アーティファクト、素材、食べ物、レシピ。
+
+Game screen: money left to spend, the Crushing difficulty, ammo, and grenades
+= ゲーム画面：使えるお金、難易度「プロフェッショナル」、弾薬、グレネード
+
+USR-DATA from the save folder, as RPCS3 keeps it. You can change money left to spend, the Crushing difficulty, ammo, and grenades.
+= RPCS3のセーブフォルダーにあるUSR-DATA。変更できる項目：使えるお金、難易度「プロフェッショナル」、弾薬、グレネード。
+
+A Dreamcast save (.vms or .dci). You can change gold.
+= ドリームキャストのセーブデータ（.vmsまたは.dci）。変更できる項目：ゴールド。
+
+Game screen: health and VFX gauge, V-Boomerangs and bombs
+= ゲーム画面：体力とVFXゲージ、Vブーメランとボム
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change health and VFX gauge, V-Boomerangs and bombs.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：体力とVFXゲージ、Vブーメランとボム。
+
+Game screen: gold, attribute points, strength, intelligence, dexterity and stamina, health and mana
+= ゲーム画面：ゴールド、能力ポイント、筋力・知力・器用さ・スタミナ、体力とマナ
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change gold, attribute points, strength, intelligence, dexterity and stamina, health and mana.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：ゴールド、能力ポイント、筋力・知力・器用さ・スタミナ、体力とマナ。
+
+Bodyguards
+= 護衛兵
+
+Created officers
+= エディット武将
+
+Icol
+= イコル
+
+Max icol
+= 最大イコル
+
+Slide
+= スライディング
+
+Charging dash
+= 突進
+
+Tablets and scrolls
+= 石板と巻物
+
+Health in life bottles
+= ライフボトルの体力
+
+Room in life bottles
+= ライフボトルの容量
+
+Weapons and shields
+= 武器と盾
+
+Lucky horseshoe
+= 幸運の馬てい
+
+Time trials beaten
+= クリアしたタイムトライアル
+
+Clue bottles
+= ヒントのビン
+
+Tide of Terror
+= Tide of Terror
+
+Sunset Snake Eyes
+= Sunset Snake Eyes
+
+Vicious Voodoo
+= Vicious Voodoo
+
+Fire in the Sky
+= Fire in the Sky
+
+The Cold Heart of Hate
+= The Cold Heart of Hate
+
+Gadget power
+= ガジェットのパワー
+
+Films
+= ムービー
+
+Models
+= モデル
+
+Renders
+= レンダー画像
+
+Concept art
+= コンセプトアート
+
+Series links
+= シリーズとのつながり
+
+Outtakes
+= NG集
+
+Invincibility
+= 無敵
+
+Full missiles
+= ミサイル満タン
+
+Wingman options
+= 僚機オプション
+
+Unlockables
+= 解除できる要素
+
+Mana eggs
+= マナエッグ
+
+Skill books
+= スキルブック
+
+INI
+= INI
+
+Special EXP
+= 必殺技の経験値
+
+Magic EXP
+= 魔法の経験値
+
+Skill EXP
+= スキルの経験値
+
+Special, magic and skill levels
+= 必殺技、魔法、スキルのレベル
+
+Jehuty
+= ジェフティ
+
+Current sub-weapon
+= 装備中のサブウェポン
+
+Teamwork
+= チームワーク
+
+Slot 1: artifacts
+= スロット1：アーティファクト
+
+Slot 1: designs
+= スロット1：レシピ
+
+Slot 2: artifacts
+= スロット2：アーティファクト
+
+Slot 2: designs
+= スロット2：レシピ
+
+Slot 3: artifacts
+= スロット3：アーティファクト
+
+Slot 3: designs
+= スロット3：レシピ
+
+Slot 4: artifacts
+= スロット4：アーティファクト
+
+Slot 4: designs
+= スロット4：レシピ
+
+Crushing difficulty
+= 難易度「プロフェッショナル」
+
+In hand
+= 所持中
+
+Ammo of the weapon on the left
+= 左の武器の弾薬
+
+Ammo of the weapon on the right
+= 右の武器の弾薬
+
+Joe
+= Joe
+
+V-Boomerangs
+= Vブーメラン
+
+Take 2
+= Take 2
+
+VFX gauge
+= VFXゲージ
+
+Max VFX gauge
+= 最大VFXゲージ
+
+Pouch
+= アイテムポーチ
+
+Nationality
+= 国籍
+
+Last Story
+= ラストストーリー
+
+Sonic's story
+= ソニック編
+
+Shadow's story
+= シャドウ編
+
+Silver's story
+= シルバー編
+
+Battle mode
+= バトルモード
+
+Audio room
+= オーディオルーム
+
+Sonic's upgrades
+= ソニックの強化
+
+Shadow's upgrades
+= シャドウの強化
+
+Silver's upgrades
+= シルバーの強化
+
+Light Dash
+= ライトダッシュ
+
+Sliding
+= スライディング
+
+Bound Jump
+= バウンドジャンプ
+
+Homing Smash
+= ホーミングスマッシュ
+
+White Gem
+= ホワイトジェム
+
+Sky Gem
+= スカイジェム
+
+Rainbow Gem
+= レインボージェム
+
+Chaos Boost level 1
+= カオスブースト レベル1
+
+Chaos Boost level 2
+= カオスブースト レベル2
+
+Chaos Boost level 3
+= カオスブースト レベル3
+
+Hold Smash
+= ホールドスマッシュ
+
+Catch All
+= キャッチオール
+
+Psychoshock
+= サイコショック
+
+Speed Up
+= スピードアップ
+
+Unlocked (15)
+= 解放済み（15）
+
+Unlocked (255)
+= 解放済み（255）
+
+Combot
+= コンボット
+
+Game screen: zenny, the pouch and the item box
+= ゲーム画面：ゼニー、アイテムポーチ、アイテムボックス
+
+Game screen: the 100 challenges
+= ゲーム画面：100個のチャレンジ
+
+Game screen: the lives and rings of each story, every upgrade, and the stories and extras unlocked
+= ゲーム画面：各ストーリーの残機とリング、すべての強化、解放したストーリーとおまけ
+
+Game screen: the unlocked characters and the theater
+= ゲーム画面：解放したキャラクターとシアター
+
+Game screen: gold, SP, the stats of Adol and everyone who joins him, and the level of every skill they know
+= ゲーム画面：ゴールド、SP、アドルと仲間全員の能力値、習得済みスキルのレベル
+
+%APPDATA%\MarathonRecomp\save, where Marathon Recompiled keeps it; a save taken off the console opens too
+= %APPDATA%\MarathonRecomp\save（Marathon Recompiledの保存先。本体から取り出したセーブも開けます）
+
+Member 2
+= メンバー2
+
+Member 3
+= メンバー3
+
+Member 4
+= メンバー4
+
+Member 5
+= メンバー5
+
+Member 6
+= メンバー6
+
+Member 7
+= メンバー7
+
+Gold rings
+= リング
+
+11
+= 11
+
+12
+= 12
+
+13
+= 13
 
 Game screen: credits and sorties
 = ゲーム画面：クレジット、出撃数
@@ -78159,9 +78705,6 @@ Comics
 Soundtracks
 = サウンドトラック
 
-Concept art
-= コンセプトアート
-
 Secret photos
 = シークレットフォト
 
@@ -78176,18 +78719,6 @@ Game screen: every player's ratings, jersey number, height and weight in a roste
 
 A roster file from an emulator's memory card. The save keeps ratings as 0 to 63.
 = エミュレーターのメモリーカードにあるロースターファイル。能力値は 0～63 で保存されます。
-
-Throw accuracy
-= スロー精度
-
-Jersey number
-= 背番号
-
-Weight (lb)
-= 体重 (lb)
-
-Kickers and punters
-= キッカーとパンター
 
 Game screen: the team's development points and each player's ratings, jersey number, height and weight
 = ゲーム画面：チームの育成ポイントと、各選手の能力値、背番号、身長、体重

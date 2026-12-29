@@ -1,0 +1,5 @@
+!kind|Time Stalkers save
+!size|2000
+!text|0|TIME STALKERS
+!is|6fc|358c
+Party>Gold|6fe|u32|0..99999999
