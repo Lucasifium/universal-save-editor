@@ -4,6 +4,49 @@
 
 - New game screens: Quake II (2023), The Henry Stickmin Collection (achievements and bios), Risk of Rain and Kingdom Rush's slot.data saves.
 - In Stars and Time is in the game list, and its weapons and armor show by name even without the game's folder.
+- Adam's Venture: Origins: a screen for the levels you can play.
+- Bubble Bobble 4 Friends: a screen for skill levels and the progress of each area.
+- James Cameron's Avatar: The Game: a screen for points earned and conquest points.
+- Operation Matriarchy: a screen for health and ammunition.
+- Penariums: a screen for coins and challenges.
+- Skulls of the Shogun: a screen for experience, levels and gold skulls.
+- The King of Fighters XIII: a screen for hidden characters, best scores and records.
+- Thea 2: The Shattering: a screen for the gods and trait cards open for a new game.
+- UK Truck Simulator: a screen for money, reputation, trucks, garages and cities.
+- Zorro The Chronicles: a screen for Zorro Points.
+- New game: AGON: The Lost Sword of Toledo (the state of the story).
+- New game: AGON: The Mysterious Codex (the state of the story).
+- New game: And Then There Were None (the state of the story).
+- New game: Auryn Quest (points and unlocked levels).
+- New game: Behind the Frame: The Finest Scenery (colors found and chapters finished).
+- New game: Blood Omen 2 (health and the weapon in hand).
+- New game: Carmageddon II: Carpocalypse Now (credits and upgrades of every saved game).
+- New game: Cold Case Files (the state of the story).
+- New game: Destination: Treasure Island (puzzles and items).
+- New game: Evil Under the Sun (the state of the story).
+- New game: Ghost Recon: Desert Siege (the skills of every soldier).
+- New game: Ghost Recon: Island Thunder (the skills of every soldier).
+- New game: Heretic (health, armor, ammo, weapons and artifacts).
+- New game: Mercedes-Benz World Racing (score, cars, tracks and missions).
+- New game: Murder on the Orient Express (the state of the story).
+- New game: Quake II: Ground Zero (armor, ammo and weapons).
+- New game: Quake II: The Reckoning (armor, ammo and weapons).
+- New game: Return to Mysterious Island (health, bonus points, puzzles and items).
+- New game: Sherlock Holmes: The Mystery of the Mummy (the state of the story).
+- New game: Stories Untold (episodes finished).
+- New game: The Moment of Silence (the state of the story).
+- New game: The Secrets of Da Vinci: The Forbidden Manuscript (bonus points, puzzles and items).
+- New game: The SpongeBob SquarePants Movie (the state of the story).
+- New game: The Sum of All Fears (the skills of every soldier).
+- New game: Tom Clancy's Ghost Recon (the skills of every soldier).
+- New game: Tom Clancy's Rainbow Six 3: Raven Shield (the skills of every operative, also in Athena Sword).
+- New game: Tomb Raider: Unfinished Business (medipacks, weapons and ammo).
+- New game: Virus: The Game (the level you play).
+- New game: Voyage: Inspired by Jules Verne (money, puzzles and items).
+- New game: Warcraft II: Beyond the Dark Portal (gold, lumber and oil).
+- New game: World Racing 2 (score, cars, tracks and missions).
+- New game: Zaero (armor, ammo and weapons).
+- Doom II: saves of The Ultimate Doom, Final Doom and the Master Levels made with Doom Legacy open and edit.
 - New game: Secrets of Grindea (money, level, skill points and item counts).
 - New game: MiChangSheng (spirit stones, experience, HP, aptitude and lifespan).
 - New game: Bomb Rush Cyberfunk (reputation in each area, unlocked characters and locked abilities).
@@ -105,6 +148,10 @@
 - New Switch games: Fire Emblem: Three Houses, Hyrule Warriors: Age of Calamity, The Legend of Zelda: Echoes of Wisdom, Super Mario RPG, Super Mario 3D World (Wii U saves too), Super Mario Party, Mario + Rabbids Kingdom Battle and Sparks of Hope, Pikmin 4, Unicorn Overlord, and Mario Kart World on the Switch 2.
 - New 3DS games: A Link Between Worlds, Tri Force Heroes, Metroid: Samus Returns and Mario & Luigi: Superstar Saga + Bowser's Minions.
 - New Game Boy Advance and DS games: Metroid Fusion, Metroid: Zero Mission, Animal Crossing: Wild World and Dragon Quest IX.
+- New Switch and Wii U games: Bayonetta 2, Captain Toad: Treasure Tracker (also 3DS), Pikmin 3, Yoshi's Crafted World and Yoshi's Woolly World (also 3DS).
+- New GameCube and PlayStation 2 games: Pikmin 2, Star Fox Adventures, Viewtiful Joe, God Hand, Namco x Capcom and Driver: Parallel Lines.
+- New Dreamcast games: Gauntlet Legends and Power Stone 2.
+- New games for older Nintendo consoles: Super Mario World, Mischief Makers, Final Fantasy Tactics Advance, Mega Man Zero 1 to 4 and Mario Kart DS.
 - New Wii U game: Splatoon.
 - New PlayStation 2 games: Jak and Daxter: The Precursor Legacy, Jak II and Jak 3.
 - Grand Theft Auto V: story saves made after the August 2024 update, and those of the Enhanced version, open.
@@ -194,6 +241,18 @@
 - Mount & Blade: With Fire & Sword: saves with companions in the party open.
 - Pokémon Diamond, Pearl, Platinum, HeartGold and SoulSilver: a save file that was written only once opens.
 - Hyperdimension Neptunia Re;Birth2: credits go up to 99,999,999.
+- New game: ARMORED CORE VI FIRES OF RUBICON (COAM, loghunt points and mission ranks).
+- New game: Batman: Arkham Origins (experience, level and difficulty).
+- New game: Detroit: Become Human (relationships, story events, bonus points and the Extras menu).
+- New game: Marvel's Spider-Man 2 (skill points and tech parts).
+- New game: Marvel's Spider-Man Remastered (experience, skill points and tokens).
+- New game: Marvel's Spider-Man: Miles Morales (experience, skill points, activity tokens and tech parts).
+- New game: Melvor Idle 2 (currencies, skill experience and the bank).
+- New game: Middle-earth: Shadow of Mordor (level, experience, ability points and Mirian).
+- New game: RuneScape: Dragonwilds (chests and the custom difficulty settings).
+- New game: Scrap Mechanic (the items you carry and keep in chests).
+- New game: Silent Hill 2 (2024) (health, healing items and ammo).
+- New game: SurrounDead (level, skill points, passive skills and needs).
 - New games: Ys: Memories of Celceta, Dynasty Warriors 6, Warriors Orochi Z, Devil May Cry 2 in the HD Collection, Battle Brothers, Krater, Taikou Risshiden V, Heroes of the Three Kingdoms 3, Sword and Fairy 4, Sword and Fairy 5 Prequel, Xuan-Yuan Sword V and The Clouds Faraway, Fantasy Sango 5, GuJian, Blade & Sword 1 and 2. Money, levels, health and more, listed for each game in GAMES.md.
 - New games: Might & Magic Heroes VII, Dungeon Defenders, the rosters of NBA 2K9, 2K10, 2K12 and 2K13, Divinity II: Ego Draconis, Brothers in Arms: Hell's Highway, Romance of the Three Kingdoms XII, Sword and Fairy 3, Xuan-Yuan Sword 4, Wind Fantasy 3, and Heroes of Jin Yong with the Jinshu Hongyan Lu mod.
 - New games: Star Wars: X-Wing, Monster Bash, Warcraft: Orcs & Humans, Frontier: Elite II, Tyrian, Dune (1992), Shenmue I, Shenmue II, Charlie Murder, Turok: Dinosaur Hunter, Strider (2014), Contrast, Q.U.B.E: Director's Cut, Tap Tap Infinity, Backrooms Break, Junkster, Redfall, Chaos Domain, The First Tree, Black The Fall, Super Smash Flash, Icewind Dale II, Realms of Arkania: Blade of Destiny, Realms of Arkania: Star Trail, Realms of Arkania: Shadows over Riva, FATE, Chinese Paladin: Sword and Fairy (new edition), Stonekeep, Serpent's Gaze, Quest for Glory I: So You Want to Be a Hero, Command & Conquer: Tiberian Sun, Journey, Wonderland Adventures.

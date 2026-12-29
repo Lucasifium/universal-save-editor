@@ -1,0 +1,93 @@
+name = "Captain Toad: Treasure Tracker (Switch, 3DS, Wii U)"
+tab = "Courses"
+accent = [210, 60, 50]
+kind = "Captain Toad: Treasure Tracker save"
+markers = []
+subtitle = "GameData.bin from the game's save folder. Lives, unlocked episodes, and the Super Gems, challenge and Pixel Toad of every course. Close the emulator first."
+tiles = [
+    ["Lives", "/Status/Lives"],
+]
+
+[[sections]]
+title = "Unlocked episodes"
+rows = [
+    ["Episode 2", "/Unlocked episodes/Episode 2"],
+    ["Episode 3", "/Unlocked episodes/Episode 3"],
+    ["Bonus episode", "/Unlocked episodes/Bonus episode"],
+]
+
+[[tables]]
+title = "Episode 1"
+path = "/Episode 1"
+name = []
+cols = [
+    ["Cleared", "/Cleared"],
+    ["Super Gem 1", "/Super Gem 1"],
+    ["Super Gem 2", "/Super Gem 2"],
+    ["Super Gem 3", "/Super Gem 3"],
+    ["Challenge", "/Challenge"],
+    ["Pixel Toad", "/Pixel Toad"],
+]
+
+[[tables]]
+title = "Episode 2"
+path = "/Episode 2"
+name = []
+cols = [
+    ["Cleared", "/Cleared"],
+    ["Super Gem 1", "/Super Gem 1"],
+    ["Super Gem 2", "/Super Gem 2"],
+    ["Super Gem 3", "/Super Gem 3"],
+    ["Challenge", "/Challenge"],
+    ["Pixel Toad", "/Pixel Toad"],
+]
+
+[[tables]]
+title = "Episode 3"
+path = "/Episode 3"
+name = []
+cols = [
+    ["Cleared", "/Cleared"],
+    ["Super Gem 1", "/Super Gem 1"],
+    ["Super Gem 2", "/Super Gem 2"],
+    ["Super Gem 3", "/Super Gem 3"],
+    ["Challenge", "/Challenge"],
+    ["Pixel Toad", "/Pixel Toad"],
+]
+
+[[tables]]
+title = "Bonus episode"
+path = "/Bonus episode"
+name = []
+cols = [
+    ["Cleared", "/Cleared"],
+    ["Super Gem 1", "/Super Gem 1"],
+    ["Super Gem 2", "/Super Gem 2"],
+    ["Super Gem 3", "/Super Gem 3"],
+    ["Challenge", "/Challenge"],
+    ["Pixel Toad", "/Pixel Toad"],
+]
+
+[[tables]]
+title = "Special episode"
+path = "/Special episode"
+name = []
+cols = [
+    ["Cleared", "/Cleared"],
+    ["Super Gem 1", "/Super Gem 1"],
+    ["Super Gem 2", "/Super Gem 2"],
+    ["Super Gem 3", "/Super Gem 3"],
+    ["Challenge", "/Challenge"],
+    ["Pixel Toad", "/Pixel Toad"],
+]
+
+[[tables]]
+title = "VR"
+path = "/VR"
+name = []
+cols = [
+    ["Cleared", "/Cleared"],
+    ["Super Gem 1", "/Super Gem 1"],
+    ["Super Gem 2", "/Super Gem 2"],
+    ["Super Gem 3", "/Super Gem 3"],
+]

@@ -70387,6 +70387,213 @@ The game works Max HP and Max MP out again at each level up, from the level, Vit
 {0}: bonuses
 = {0}: бонусы
 
+AC60000.sl2 from %APPDATA%\\ArmoredCore6\\<SteamID>. COAM, loghunt points and the best rank of each replay mission. Close the game first and let Steam Cloud finish.
+= AC60000.sl2 из %APPDATA%\ArmoredCore6\<SteamID>. COAM, очки охоты за логами и лучший ранг каждой повторяемой миссии. Сначала закройте игру и дождитесь окончания синхронизации Steam Cloud.
+
+SpSave_v2_<n>.sgd from Steam\\userdata\\<id>\\209000\\remote. Experience, level and difficulty. Close the game first and let Steam Cloud finish.
+= SpSave_v2_<n>.sgd из Steam\userdata\<id>\209000\remote. Опыт, уровень и сложность. Сначала закройте игру и дождитесь окончания синхронизации Steam Cloud.
+
+Saves from Saved Games\\Quantic Dream\\Detroit Become Human. A checkpoint has how the characters get along, from -100 to 100, and what has happened so far. Options.qdsav has the Extras menu and the magazines you have read. Close the game first.
+= Сохранения из Saved Games\Quantic Dream\Detroit Become Human. В контрольной точке записаны отношения персонажей, от -100 до 100, и то, что уже произошло. В Options.qdsav — меню дополнений и прочитанные журналы. Сначала закройте игру.
+
+Save files from Documents\\Marvel's Spider-Man 2. Skill points and tech parts. Close the game first.
+= Сохранения из Documents\Marvel's Spider-Man 2. Очки навыков и технодетали. Сначала закройте игру.
+
+Save files from Documents\\Marvel's Spider-Man Miles Morales. Experience, skill points, activity tokens and tech parts. Close the game first.
+= Сохранения из Documents\Marvel's Spider-Man Miles Morales. Опыт, очки навыков, жетоны активностей и технодетали. Сначала закройте игру.
+
+Save files from Documents\\Marvel's Spider-Man Remastered. Experience, skill points and tokens. Close the game first.
+= Сохранения из Documents\Marvel's Spider-Man Remastered. Опыт, очки навыков и жетоны. Сначала закройте игру.
+
+save_<id>.sav from %APPDATA%\\Games By Malcs\\Melvor Idle 2. Gold and other currencies, skill experience and the items in your bank. The total level follows. Close the game first.
+= save_<id>.sav из %APPDATA%\Games By Malcs\Melvor Idle 2. Золото и другие валюты, опыт навыков и предметы в банке. Общий уровень меняется вместе с ними. Сначала закройте игру.
+
+gamedata.sav from Steam\\userdata\\<id>\\241930\\remote. Level, experience, ability points and Mirian for both games in the file. Close the game first and let Steam Cloud finish.
+= gamedata.sav из Steam\userdata\<id>\241930\remote. Уровень, опыт, очки способностей и мириан обеих игр в файле. Сначала закройте игру и дождитесь окончания синхронизации Steam Cloud.
+
+World saves from %LOCALAPPDATA%\\RSDragonwilds\\Saved\\SaveGames. What lies in chests and the custom difficulty settings. Close the game first.
+= Сохранения миров из %LOCALAPPDATA%\RSDragonwilds\Saved\SaveGames. Содержимое сундуков и настройки своей сложности. Сначала закройте игру.
+
+World files (.db) from %APPDATA%\\Axolot Games\\Scrap Mechanic\\User\\User_<id>\\Save. How many of each item you carry and keep in chests. Tools are left alone. Close the game first.
+= Файлы миров (.db) из %APPDATA%\Axolot Games\Scrap Mechanic\User\User_<id>\Save. Сколько каждого предмета у вас с собой и в сундуках. Инструменты не меняются. Сначала закройте игру.
+
+SaveGameData files from %LOCALAPPDATA%\\SilentHill2\\Saved\\SaveGames. Health, drinks, syringes and ammunition. You can change an amount once you have picked up at least one. Close the game first.
+= Файлы SaveGameData из %LOCALAPPDATA%\SilentHill2\Saved\SaveGames. Здоровье, напитки, шприцы и патроны. Количество можно изменить, если вы уже подобрали хотя бы одну штуку. Сначала закройте игру.
+
+Player.sav from %LOCALAPPDATA%\\SurrounDead\\Saved\\SaveGames\\<slot>. Level, skill points, passive skills and needs. Close the game first.
+= Player.sav из %LOCALAPPDATA%\SurrounDead\Saved\SaveGames\<slot>. Уровень, очки навыков, пассивные навыки и потребности. Сначала закройте игру.
+
+COAM
+= COAM
+
+Loghunt points
+= Очки охоты за логами
+
+Connor and Hank
+= Коннор и Хэнк
+
+Kara and Alice
+= Кэра и Алиса
+
+Connor: software instability
+= Коннор: нестабильность программы
+
+Connor and Amanda
+= Коннор и Аманда
+
+Kara and Luther
+= Кэра и Лютер
+
+Markus and North
+= Маркус и Норт
+
+Markus and Josh
+= Маркус и Джош
+
+Markus and Simon
+= Маркус и Саймон
+
+Markus: standing in Jericho
+= Маркус: репутация в Иерихоне
+
+Public opinion
+= Общественное мнение
+
+Bonus points spent
+= Потрачено бонусных очков
+
+Picture {0}
+= Картинка {0}
+
+Artwork
+= Иллюстрации
+
+Artwork {0}
+= Иллюстрация {0}
+
+Making of
+= О создании игры
+
+Video {0}
+= Видео {0}
+
+Soundtrack
+= Саундтрек
+
+Track {0}
+= Композиция {0}
+
+Read
+= Прочитано
+
+Magazine {0}
+= Журнал {0}
+
+Tech parts
+= Технодетали
+
+Activity tokens
+= Жетоны активностей
+
+Crime tokens
+= Жетоны преступлений
+
+Base tokens
+= Жетоны баз
+
+Backpack tokens
+= Жетоны рюкзаков
+
+Landmark tokens
+= Жетоны достопримечательностей
+
+Research tokens
+= Жетоны исследований
+
+Mirian
+= Мириан
+
+Game 1
+= Игра 1
+
+Game 2
+= Игра 2
+
+No building stability
+= Без устойчивости построек
+
+All building pieces unlocked
+= Все строительные детали открыты
+
+All crafting recipes unlocked
+= Все рецепты создания открыты
+
+Building cost (times)
+= Стоимость строительства (множитель)
+
+Crafting cost (times)
+= Стоимость создания (множитель)
+
+Processing speed (times)
+= Скорость обработки (множитель)
+
+Peaceful enemies
+= Мирные враги
+
+Containers
+= Контейнеры
+
+James
+= Джеймс
+
+Heavy bleeding
+= Сильное кровотечение
+
+Broken bone
+= Перелом
+
+Passive skill levels
+= Уровни пассивных навыков
+
+Passive skill experience
+= Опыт пассивных навыков
+
+Game screen: COAM, loghunt points and the best rank of each replay mission
+= Экран игры: COAM, очки охоты за логами и лучший ранг каждой повторяемой миссии
+
+Game screen: experience, level and difficulty
+= Экран игры: опыт, уровень и сложность
+
+Game screen: how the characters get along, what has happened in the story, the bonus points, everything in the Extras menu and the magazines you have read
+= Экран игры: отношения персонажей, события сюжета, бонусные очки, всё меню дополнений и прочитанные журналы
+
+Game screen: skill points and tech parts
+= Экран игры: очки навыков и технодетали
+
+Game screen: experience, skill points and tokens
+= Экран игры: опыт, очки навыков и жетоны
+
+Game screen: experience, skill points, activity tokens and tech parts
+= Экран игры: опыт, очки навыков, жетоны активностей и технодетали
+
+Game screen: gold and the other currencies, skill experience and the items in the bank
+= Экран игры: золото и другие валюты, опыт навыков и предметы в банке
+
+Game screen: level, experience, ability points and Mirian
+= Экран игры: уровень, опыт, очки способностей и мириан
+
+Game screen: what lies in the chests, and the custom difficulty settings
+= Экран игры: содержимое сундуков и настройки своей сложности
+
+Game screen: how many of each item you carry and keep in chests
+= Экран игры: сколько каждого предмета у вас с собой и в сундуках
+
+Game screen: health, health drinks, syringes, ammunition and what is loaded
+= Экран игры: здоровье, напитки, шприцы, патроны и заряженное оружие
+
+Game screen: level, skill points, passive skills, health and needs
+= Экран игры: уровень, очки навыков, пассивные навыки, здоровье и потребности
+
 SaveGame files from %LOCALAPPDATA%\Breathedge\Saved\SaveGames. Close the game first.
 = SaveGame из %LOCALAPPDATA%\Breathedge\Saved\SaveGames. Сначала закройте игру.
 
@@ -73831,14 +74038,8 @@ Squad 2
 Squad 3
 = Отряд 3
 
-Spirit stones
-= Духовные камни
-
 Max mood
 = Макс. настроение
-
-Comprehension
-= Понимание
 
 The .cache files of a save, in %USERPROFILE%\AppData\LocalLow\guigugame\guigubahuang\Steam\CacheData. Open them one at a time: the screen shows on the one that holds the characters. Your cultivator is the first of them. Close the game first.
 = Файлы .cache сохранения лежат в %USERPROFILE%\AppData\LocalLow\guigugame\guigubahuang\Steam\CacheData. Открывайте их по одному: экран появится на том, где хранятся персонажи. Ваш культиватор — первый из них. Сначала закройте игру.
@@ -74181,6 +74382,717 @@ Supply 10
 
 %APPDATA%\\Sword of the Stars - The Pit
 = %APPDATA%\Sword of the Stars - The Pit
+
+Corvus
+= Corvus
+
+Kain
+= Kain
+
+Gauntlets of the Necromancer
+= Gauntlets of the Necromancer
+
+Ethereal Crossbow
+= Ethereal Crossbow
+
+Dragon Claw
+= Dragon Claw
+
+Phoenix Rod
+= Phoenix Rod
+
+Firemace
+= Firemace
+
+Ring of Invincibility
+= Ring of Invincibility
+
+Shadowsphere
+= Shadowsphere
+
+Quartz Flask
+= Quartz Flask
+
+Mystic Urn
+= Mystic Urn
+
+Time Bomb of the Ancients
+= Time Bomb of the Ancients
+
+Wings of Wrath
+= Wings of Wrath
+
+Chaos Device
+= Chaos Device
+
+Silver Shield
+= Silver Shield
+
+Enchanted Shield
+= Enchanted Shield
+
+Game screen: health, armor, ammo, weapons and artifacts
+= Экран игры: здоровье, броня, боеприпасы, оружие и артефакты
+
+A .dsg file from the game folder. Health, armor, ammo, weapons and artifacts. Close the game first.
+= Файл .dsg из папки игры. Здоровье, броня, боеприпасы, оружие и артефакты. Сначала закройте игру.
+
+Game screen: skills of every operative
+= Экран игры: навыки каждого оперативника
+
+Operatives
+= Оперативники
+
+A .cmp file from the Campaigns folder. The skills of every operative. Close the game first.
+= Файл .cmp из папки Campaigns. Навыки каждого оперативника. Сначала закройте игру.
+
+Demolitions
+= Подрывное дело
+
+Self Control
+= Самоконтроль
+
+Observation
+= Наблюдательность
+
+Game screen: health and weapon
+= Экран игры: здоровье и оружие
+
+game.bo2 from the folder of a save. Health and the weapon in hand. Close the game first.
+= game.bo2 из папки сохранения. Здоровье и оружие в руках. Сначала закройте игру.
+
+Game screen: credits and upgrades of every saved game
+= Экран игры: кредиты и улучшения каждого сохранения
+
+The saved games file from the game folder. Credits and the upgrades of every saved game. Close the game first.
+= Файл сохранений из папки игры. Кредиты и улучшения каждого сохранения. Сначала закройте игру.
+
+Race group
+= Группа гонок
+
+Game completed
+= Игра пройдена
+
+Game screen: colors found and chapters finished
+= Экран игры: найденные цвета и пройденные главы
+
+saveData.txt. The colors found and the chapters finished. Close the game first.
+= saveData.txt. Найденные цвета и пройденные главы. Сначала закройте игру.
+
+Step
+= Шаг
+
+Chapters finished
+= Пройдено глав
+
+Colors
+= Цвета
+
+Colors, The Jack Chapter
+= Цвета, The Jack Chapter
+
+Game screen: points and unlocked levels
+= Экран игры: очки и открытые уровни
+
+The points of every level and which levels are open. Close the game first.
+= Очки каждого уровня и какие уровни открыты. Сначала закройте игру.
+
+Game screen: score, cars, tracks and missions
+= Экран игры: счёт, машины, трассы и миссии
+
+The career file from the game folder. Score, cars, tracks and missions. Close the game first.
+= Файл карьеры из папки игры. Счёт, машины, трассы и миссии. Сначала закройте игру.
+
+Championships
+= Чемпионаты
+
+Game screen: skills of every soldier
+= Экран игры: навыки каждого солдата
+
+A campaign file from the game folder. The skills of every soldier. Close the game first.
+= Файл кампании из папки игры. Навыки каждого солдата. Сначала закройте игру.
+
+Missions begun
+= Начато миссий
+
+Combat points
+= Боевые очки
+
+Game screen: state of the story
+= Экран игры: состояние сюжета
+
+The state of the story under the names the game itself uses. Close the game first.
+= Состояние сюжета под именами, которые использует сама игра. Сначала закройте игру.
+
+Entries
+= Записи
+
+Jep's health
+= Здоровье Джепа
+
+Game screen: money, state of puzzles and items
+= Экран игры: деньги, состояние головоломок и предметов
+
+Days counted
+= Сосчитано дней
+
+Game screen: episodes finished
+= Экран игры: пройденные эпизоды
+
+How many episodes you have finished, and the subtitles. Close the game first.
+= Сколько эпизодов пройдено, и субтитры. Сначала закройте игру.
+
+Episodes finished
+= Пройдено эпизодов
+
+Subtitles
+= Субтитры
+
+Game screen: level you play
+= Экран игры: текущий уровень
+
+A game<number>.sav file from the game folder. The level you play. Close the game first.
+= Файл game<номер>.sav из папки игры. Текущий уровень. Сначала закройте игру.
+
+Wand crystals
+= Кристаллы жезла
+
+Ethereal arrows
+= Эфирные стрелы
+
+Claw orbs
+= Сферы когтя
+
+Hellstaff runes
+= Руны адского посоха
+
+Flame orbs
+= Сферы пламени
+
+Mace spheres
+= Шары булавы
+
+Long sword
+= Длинный меч
+
+Long sword 2
+= Длинный меч 2
+
+Scepter
+= Скипетр
+
+Heavy sword
+= Тяжёлый меч
+
+Hand axe
+= Топорик
+
+Heavy axe
+= Тяжёлый топор
+
+game.bo2 in the folder of each save
+= game.bo2 в папке каждого сохранения
+
+Game screen: the levels you can play
+= Экран игры: уровни, в которые можно играть
+
+AVAutoSave from Steam\userdata\<account>\400360\remote. The levels you can play. Close the game first.
+= AVAutoSave из Steam\userdata\<account>\400360\remote. Уровни, в которые можно играть. Сначала закройте игру.
+
+Game screen: skill levels, and the stars, high score and progress of each area
+= Экран игры: уровни навыков, а также звёзды, рекорд и прогресс каждой области
+
+BBSaveData from %USERPROFILE%\AppData\LocalLow\co_jp_taito\BUBBLE_BOBBLE_4_FRIENDS\BBSave. Skill levels, and the stars, high score and progress of each area. Skills and stars go up to 3. Close the game first.
+= BBSaveData из %USERPROFILE%\AppData\LocalLow\co_jp_taito\BUBBLE_BOBBLE_4_FRIENDS\BBSave. Уровни навыков, а также звёзды, рекорд и прогресс каждой области. Навыки и звёзды — не больше 3. Сначала закройте игру.
+
+Game screen: points earned and the points of both sides in the conquest game
+= Экран игры: заработанные очки и очки обеих сторон в игре на завоевание
+
+<date and time>.sav from Documents\My Games\Avatar\Saved Games. Points earned and the points of both sides in the conquest game. Close the game first.
+= <date and time>.sav из Documents\My Games\Avatar\Saved Games. Заработанные очки и очки обеих сторон в игре на завоевание. Сначала закройте игру.
+
+Game screen: health and the ammunition of each weapon
+= Экран игры: здоровье и патроны каждого оружия
+
+save<NN>.sav, autosave<NN>.sav, quicksave<NN>.sav from <install folder>\Saves. Health and the ammunition of each weapon. Close the game first.
+= save<NN>.sav, autosave<NN>.sav, quicksave<NN>.sav из <install folder>\Saves. Здоровье и патроны каждого оружия. Сначала закройте игру.
+
+Game screen: coins and finished challenges
+= Экран игры: монеты и пройденные испытания
+
+save.sav from Steam\userdata\<account>\307590\remote. Coins and finished challenges. Close the game first.
+= save.sav из Steam\userdata\<account>\307590\remote. Монеты и пройденные испытания. Сначала закройте игру.
+
+Game screen: experience, and the unlocked levels and gold skulls of the campaign
+= Экран игры: опыт, а также открытые уровни и золотые черепа кампании
+
+campaign.opt from %USERPROFILE%\Saved Games\SkullsOfTheShogun. Experience, and the unlocked levels and gold skulls of the campaign. Close the game first.
+= campaign.opt из %USERPROFILE%\Saved Games\SkullsOfTheShogun. Опыт, а также открытые уровни и золотые черепа кампании. Сначала закройте игру.
+
+Game screen: hidden characters, best scores, and the hit and cancel records
+= Экран игры: скрытые персонажи, лучшие результаты и рекорды ударов и отмен
+
+PROGRESS.BIN from Steam\userdata\<account>\222940\remote\KOFXIII. Hidden characters, best scores, and the hit and cancel records. Close the game first.
+= PROGRESS.BIN из Steam\userdata\<account>\222940\remote\KOFXIII. Скрытые персонажи, лучшие результаты и рекорды ударов и отмен. Сначала закройте игру.
+
+Game screen: the gods and trait cards you can pick for a new game
+= Экран игры: боги и карты черт, доступные для новой игры
+
+PlayerProfile.ppsav from <install folder>\Thea2_Data\Profiles\<number>. The gods and trait cards you can pick for a new game. Close the game first.
+= PlayerProfile.ppsav из <install folder>\Thea2_Data\Profiles\<number>. Боги и карты черт, доступные для новой игры. Сначала закройте игру.
+
+Game screen: Zorro Points
+= Экран игры: очки Зорро
+
+Slot<number>ZpSave.dat from %USERPROFILE%\AppData\LocalLow\BKOM Studios\Zorro The Chronicles. Zorro Points. Close the game first.
+= Slot<number>ZpSave.dat из %USERPROFILE%\AppData\LocalLow\BKOM Studios\Zorro The Chronicles. Очки Зорро. Сначала закройте игру.
+
+Hidden characters
+= Скрытые персонажи
+
+Straight wins
+= Победы без проигранных раундов
+
+Special move hits
+= Попадания спецприёмами
+
+Desperation move hits
+= Попадания отчаянными приёмами
+
+Desperation move finishes
+= Победы отчаянным приёмом
+
+EX special move hits
+= Попадания спецприёмами EX
+
+EX desperation move hits
+= Попадания отчаянными приёмами EX
+
+NEOMAX hits
+= Попадания NEOMAX
+
+NEOMAX finishes
+= Победы NEOMAX
+
+Drive cancels
+= Отмены Drive Cancel
+
+Super cancels
+= Отмены Super Cancel
+
+HD cancels
+= Отмены HD Cancel
+
+MAX cancels
+= Отмены MAX Cancel
+
+Target actions done
+= Выполненные целевые действия
+
+Trait cards
+= Карты черт
+
+New points
+= Новые очки
+
+Gold skull 1
+= Золотой череп 1
+
+Gold skull 2
+= Золотой череп 2
+
+Gold skull 3
+= Золотой череп 3
+
+Challenge mode unlocked
+= Режим испытания открыт
+
+Zorro Points
+= Очки Зорро
+
+No. {0}
+= № {0}
+
+Side {0}
+= Сторона {0}
+
+Weapon {0}
+= Оружие {0}
+
+Area {0}
+= Область {0}
+
+Challenge 1
+= Испытание 1
+
+Challenge 2
+= Испытание 2
+
+Challenge 3
+= Испытание 3
+
+Challenge 4
+= Испытание 4
+
+Challenge 5
+= Испытание 5
+
+Challenge 6
+= Испытание 6
+
+Challenge 7
+= Испытание 7
+
+Challenge 8
+= Испытание 8
+
+Challenge 9
+= Испытание 9
+
+Challenge 10
+= Испытание 10
+
+Challenge 11
+= Испытание 11
+
+Challenge 12
+= Испытание 12
+
+Challenge 13
+= Испытание 13
+
+Challenge 14
+= Испытание 14
+
+Challenge 15
+= Испытание 15
+
+Challenge 16
+= Испытание 16
+
+Challenge 17
+= Испытание 17
+
+Challenge 18
+= Испытание 18
+
+Challenge 19
+= Испытание 19
+
+Challenge 20
+= Испытание 20
+
+Challenge 21
+= Испытание 21
+
+Challenge 22
+= Испытание 22
+
+Challenge 23
+= Испытание 23
+
+Challenge 24
+= Испытание 24
+
+Challenge 25
+= Испытание 25
+
+Challenge 26
+= Испытание 26
+
+Challenge 27
+= Испытание 27
+
+Challenge 28
+= Испытание 28
+
+Challenge 29
+= Испытание 29
+
+Challenge 30
+= Испытание 30
+
+save0000.sav from the game's save folder. Halos, lollipops and what is equipped. Close the emulator first.
+= save0000.sav из папки сохранений игры. Нимбы, леденцы и надетое снаряжение. Сначала закройте эмулятор.
+
+GameData.bin from the game's save folder. Lives, unlocked episodes, and the Super Gems, challenge and Pixel Toad of every course. Close the emulator first.
+= GameData.bin из папки сохранений игры. Жизни, открытые эпизоды, а также суперкристаллы, испытание и пиксельный Тоад каждого уровня. Сначала закройте эмулятор.
+
+ProfileData from the save folder on a PlayStation 2 card. Your cash. Close the emulator first.
+= ProfileData из папки сохранения на карте PlayStation 2. Ваши деньги. Сначала закройте эмулятор.
+
+The cartridge save of the American or European game, from an emulator or a cartridge reader. Gil, every clan member's level, stats and abilities, and every item. Close the emulator first.
+= Сохранение картриджа американской или европейской версии, из эмулятора или устройства чтения картриджей. Гилы, уровень, характеристики и умения каждого члена клана, а также все предметы. Сначала закройте эмулятор.
+
+One save slot of the save folder on a PlayStation 2 card. Gold, casino chips and health. Close the emulator first.
+= Один слот из папки сохранения на карте PlayStation 2. Золото, фишки казино и здоровье. Сначала закройте эмулятор.
+
+One save slot of the save folder on a PlayStation 2 card. Your money. Close the emulator first.
+= Один слот из папки сохранения на карте PlayStation 2. Ваши деньги. Сначала закройте эмулятор.
+
+The cartridge save of the DS game. The drivers, karts and cups you have unlocked, every cup's trophy and rank, and the rank of every mission. Close the emulator first.
+= Сохранение картриджа игры для DS. Открытые гонщики, карты и кубки, трофей и ранг каждого кубка, а также ранг каждой миссии. Сначала закройте эмулятор.
+
+A .gci file of a GameCube memory card, from an emulator or a memory card manager. Pokos, sprays, the Pikmin in the Onions and the ship, and equipment of every slot in use. Close the emulator first.
+= Файл .gci с карты памяти GameCube, из эмулятора или программы для карт памяти. Поко, спреи, пикмины в луковицах и на корабле, а также снаряжение каждого занятого слота. Сначала закройте эмулятор.
+
+A day's save from the game's save folder. How much juice is left and how many Pikmin of each color are in the Onion. Close the emulator first.
+= Сохранение одного дня из папки сохранений игры. Сколько осталось сока и сколько пикминов каждого цвета в луковице. Сначала закройте эмулятор.
+
+A .gci file of a GameCube memory card, from an emulator or a memory card manager. Fox's scarabs, health, magic and BafomDads, and Tricky's energy, of every slot in use. Close the emulator first.
+= Файл .gci с карты памяти GameCube, из эмулятора или программы для карт памяти. Скарабеи, здоровье, магия и BafomDad Фокса, а также энергия Трики в каждом занятом слоте. Сначала закройте эмулятор.
+
+The cartridge save of the Super Nintendo game, from an emulator or a cartridge reader. The exits found and switch palaces of every slot in use. Close the emulator first.
+= Сохранение картриджа игры для Super Nintendo, из эмулятора или устройства чтения картриджей. Найденные выходы и дворцы переключателей каждого занятого слота. Сначала закройте эмулятор.
+
+A .gci file of a GameCube memory card, or the save folder on a PlayStation 2 card. Viewtiful Points, life and VFX Power of every slot in use. Close the emulator first.
+= Файл .gci с карты памяти GameCube или папка сохранения на карте PlayStation 2. Очки Viewtiful, жизнь и сила VFX каждого занятого слота. Сначала закройте эмулятор.
+
+Slot00 (one file for each slot) from the game's save folder. Your coins. Close the emulator first.
+= Slot00 (по одному файлу на слот) из папки сохранений игры. Ваши монеты. Сначала закройте эмулятор.
+
+Unlocked episodes
+= Открытые эпизоды
+
+Episode 1
+= Эпизод 1
+
+Episode 2
+= Эпизод 2
+
+Episode 3
+= Эпизод 3
+
+Bonus episode
+= Бонусный эпизод
+
+Special episode
+= Особый эпизод
+
+Helmets
+= Шлемы
+
+Karts
+= Карты
+
+Grand Prix
+= Гран-при
+
+Switch Palaces
+= Дворцы переключателей
+
+savedata.dat from the game's save folder. Beads, and the stamp patches, flowers and wool of every level. Close the emulator first.
+= savedata.dat из папки сохранений игры. Бусины, а также нашивки-штампы, цветы и пряжа каждого уровня. Сначала закройте эмулятор.
+
+A .vms or .dci file of a Dreamcast memory card. Your hero's stats, health and gold. Close the emulator first.
+= Файл .vms или .dci с карты памяти Dreamcast. Характеристики, здоровье и золото вашего героя. Сначала закройте эмулятор.
+
+A .vms or .dci file of a Dreamcast memory card. The money for the Item Shop. Close the emulator first.
+= Файл .vms или .dci с карты памяти Dreamcast. Деньги для магазина предметов. Сначала закройте эмулятор.
+
+The cartridge save of the Nintendo 64 game, from an emulator or a cartridge reader. Red Gems. Close the emulator first.
+= Сохранение картриджа игры для Nintendo 64, из эмулятора или устройства чтения картриджей. Красные кристаллы. Сначала закройте эмулятор.
+
+VR
+= VR
+
+Midas's Testament
+= Midas's Testament
+
+<save>.vms or .dci
+= <сохранение>.vms или .dci
+
+BASLUS-21503GODHD000 and up inside the save folder
+= BASLUS-21503GODHD000 и далее в папке сохранения
+
+BISLPS-25505S00 and up inside the save folder
+= BISLPS-25505S00 и далее в папке сохранения
+
+ProfileData inside the save folder
+= ProfileData в папке сохранения
+
+save0000.sav and up
+= save0000.sav и далее
+
+single0.sav and up
+= single0.sav и далее
+
+All abilities
+= Все умения
+
+All flowers and wool
+= Все цветы и пряжа
+
+All stamp patches
+= Все нашивки-штампы
+
+Beads
+= Бусины
+
+Bloody Rose Lollipop
+= Леденец «Кровавая роза»
+
+Mega Bloody Rose Lollipop
+= Мега-леденец «Кровавая роза»
+
+Green Herb Lollipop
+= Леденец «Зелёная трава»
+
+Mega Green Herb Lollipop
+= Мега-леденец «Зелёная трава»
+
+Purple Magic Lollipop
+= Леденец «Пурпурная магия»
+
+Mega Purple Magic Lollipop
+= Мега-леденец «Пурпурная магия»
+
+Yellow Moon Lollipop
+= Леденец «Жёлтая луна»
+
+Mega Yellow Moon Lollipop
+= Мега-леденец «Жёлтая луна»
+
+Red Hot Shot
+= Red Hot Shot
+
+Blue, bud
+= Синий, бутон
+
+Blue, flower
+= Синий, цветок
+
+Blue, leaf
+= Синий, лист
+
+Red, bud
+= Красный, бутон
+
+Red, flower
+= Красный, цветок
+
+Red, leaf
+= Красный, лист
+
+Rock, bud
+= Каменный, бутон
+
+Rock, flower
+= Каменный, цветок
+
+Rock, leaf
+= Каменный, лист
+
+Winged, bud
+= Крылатый, бутон
+
+Winged, flower
+= Крылатый, цветок
+
+Winged, leaf
+= Крылатый, лист
+
+Yellow, bud
+= Жёлтый, бутон
+
+Yellow, flower
+= Жёлтый, цветок
+
+Yellow, leaf
+= Жёлтый, лист
+
+Pikmin
+= Пикмины
+
+Pixel Toad
+= Пиксельный Тоад
+
+Super Gem 1
+= Суперкристалл 1
+
+Super Gem 2
+= Суперкристалл 2
+
+Super Gem 3
+= Суперкристалл 3
+
+Casino chips
+= Фишки казино
+
+Costume
+= Костюм
+
+Energy Crystals
+= Энергокристаллы
+
+Red Gems
+= Красные кристаллы
+
+VFX Power
+= Сила VFX
+
+Viewtiful Points
+= Очки Viewtiful
+
+Weapon Attack
+= Атака оружия
+
+Weapon Defense
+= Защита оружия
+
+The cartridge save of the Game Boy Advance game, from an emulator or a cartridge reader. The Energy Crystals of every slot in use. Close the emulator first.
+= Сохранение картриджа игры для Game Boy Advance, из эмулятора или устройства чтения картриджей. Энергокристаллы каждого занятого слота. Сначала закройте эмулятор.
+
+The emulator's memory card folder: Flycast keeps its cards in its data folder, and the cards' own managers save one file for each game
+= Папка карт памяти эмулятора: Flycast хранит карты в своей папке данных, а программы для карт памяти сохраняют по одному файлу на игру
+
+Game screen: Energy Crystals of every slot
+= Экран игры: энергокристаллы каждого слота
+
+Game screen: Red Gems
+= Экран игры: красные кристаллы
+
+Game screen: beads, stamp patches, flowers and wool
+= Экран игры: бусины, нашивки-штампы, цветы и пряжа
+
+Game screen: exits found and switch palaces of all three slots
+= Экран игры: найденные выходы и дворцы переключателей всех трёх слотов
+
+Game screen: for every slot in use the Pokos, sprays, how many Pikmin of each color you have, and equipment
+= Экран игры: для каждого занятого слота поко, спреи, число пикминов каждого цвета и снаряжение
+
+Game screen: for every slot in use the Viewtiful Points, life and VFX Power
+= Экран игры: для каждого занятого слота очки Viewtiful, жизнь и сила VFX
+
+Game screen: for every slot in use the scarabs, heart containers, health, magic, BafomDads and Tricky's energy
+= Экран игры: для каждого занятого слота скарабеи, вместилища сердец, здоровье, магия, BafomDad и энергия Трики
+
+Game screen: gil, every clan member's level, stats and abilities, and every item
+= Экран игры: гилы, уровень, характеристики и умения каждого члена клана, а также все предметы
+
+Game screen: gold, casino chips and health
+= Экран игры: золото, фишки казино и здоровье
+
+Game screen: halos, lollipops, weapons, accessories and costume
+= Экран игры: нимбы, леденцы, оружие, аксессуары и костюм
+
+Game screen: how many Pikmin of each color you have, and juice
+= Экран игры: сколько у вас пикминов каждого цвета и сок
+
+Game screen: lives, episodes, and the Super Gems and challenge of every course
+= Экран игры: жизни, эпизоды, суперкристаллы и испытание каждого уровня
+
+Game screen: money for the Item Shop
+= Экран игры: деньги для магазина предметов
+
+Game screen: unlocked drivers, karts and cups, trophies, ranks and missions
+= Экран игры: открытые гонщики, карты и кубки, трофеи, ранги и миссии
+
+Game screen: your cash
+= Экран игры: ваши деньги
+
+Game screen: your hero's stats, health and gold
+= Экран игры: характеристики, здоровье и золото вашего героя
 
 ach.sav in the game's Local Store folder. The achievements you have, as ticks. Close the game first.
 = ach.sav в папке Local Store игры. Полученные достижения в виде галочек. Сначала закройте игру.

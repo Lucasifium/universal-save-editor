@@ -1,4 +1,4 @@
-//! Games that encrypt a JSON save with a fixed key built into the game.
+//! Games that wrap a JSON save in a way of their own, most with a fixed key.
 //!
 //! - Megabonk (`progression.json`, `stats.json`): base64 of AES-256-CBC (the base64 is its own
 //!   layer). Key and IV as published by Megabonk-Save-Decryptor (GuardianN06), up to version
@@ -12,6 +12,12 @@
 //! - Dave the Diver (`GameSave_NN_GD.sav`): each character of the JSON text XORed with the
 //!   repeating key `GameData`, then written as UTF-8 (so a name with non-ASCII letters keeps the
 //!   key in step with characters, not bytes). Worked out from public saves.
+//! - Penariums (`save.sav`): the MD5 of the JSON text in hex, then the text, all of it XORed with
+//!   a repeating key of 30 bytes. Worked out from a public save.
+//! - Bubble Bobble 4 Friends (`BBSaveData`): the number 8, then each byte of the JSON text XORed
+//!   with a repeating key of 12 bytes and written as three digits. Worked out from a public save.
+//! - Adam's Venture: Origins (`AVAutoSave`): not encrypted, but the JSON text is UTF-16 with zeros
+//!   after it up to a fixed size.
 //!
 //! A cipher is only used when it gives back JSON, so other files are never taken for these.
 
@@ -26,6 +32,9 @@ pub enum Wrap {
     /// The salt in front of the data.
     Suikoden(Vec<u8>),
     DaveTheDiver,
+    Penariums,
+    BubbleBobble,
+    AdamsVenture,
 }
 
 impl Wrap {
@@ -35,6 +44,9 @@ impl Wrap {
             Wrap::Eiyuden => "Eiyuden Chronicle save encryption (Triple-DES)",
             Wrap::Suikoden(_) => "Suikoden I & II HD save encryption (AES)",
             Wrap::DaveTheDiver => "Dave the Diver save encryption (XOR)",
+            Wrap::Penariums => "Penariums save encryption (XOR)",
+            Wrap::BubbleBobble => "Bubble Bobble 4 Friends save encryption (XOR)",
+            Wrap::AdamsVenture => "Adam's Venture save block (UTF-16)",
         }
     }
     pub fn game(&self) -> &'static str {
@@ -43,6 +55,9 @@ impl Wrap {
             Wrap::Eiyuden => "Eiyuden Chronicle: Hundred Heroes",
             Wrap::Suikoden(_) => "Suikoden I & II HD Remaster",
             Wrap::DaveTheDiver => "Dave the Diver",
+            Wrap::Penariums => "Penariums",
+            Wrap::BubbleBobble => "Bubble Bobble 4 Friends",
+            Wrap::AdamsVenture => "Adam's Venture: Origins",
         }
     }
 }
@@ -129,7 +144,56 @@ fn dave_xor(text: &str) -> String {
     text.chars().enumerate().map(|(i, c)| char::from_u32(c as u32 ^ DAVE_KEY[i % 8] as u32).unwrap_or(c)).collect()
 }
 
+const PENARIUMS_KEY: &[u8; 30] = b";niD,cNh[]s48yh<>FUC5ziY$1~N+W";
+const BUBBLE_KEY: &[u8; 12] = b"CmPTkM3F9tiF";
+const BUBBLE_HEAD: [u8; 4] = [8, 0, 0, 0];
+const ADAM_SIZE: usize = 65_536;
+
+fn xor(d: &[u8], key: &[u8]) -> Vec<u8> {
+    d.iter().zip(key.iter().cycle()).map(|(b, k)| b ^ k).collect()
+}
+
+fn md5_hex(d: &[u8]) -> String {
+    md5::Md5::digest(d).iter().map(|b| format!("{b:02x}")).collect()
+}
+
+fn open_penariums(d: &[u8]) -> Option<Vec<u8>> {
+    if d.get(32)? ^ PENARIUMS_KEY[2] != b'{' {
+        return None;
+    }
+    let mut plain = xor(d, PENARIUMS_KEY);
+    let text = plain.split_off(32);
+    (md5_hex(&text).as_bytes() == plain && looks_json(&text)).then_some(text)
+}
+
+fn open_bubble(d: &[u8]) -> Option<Vec<u8>> {
+    let digits = d.strip_prefix(&BUBBLE_HEAD)?;
+    if digits.is_empty() || digits.len() % 3 != 0 || !digits.iter().all(u8::is_ascii_digit) {
+        return None;
+    }
+    let bytes: Option<Vec<u8>> = digits.chunks(3).map(|c| std::str::from_utf8(c).ok()?.parse().ok()).collect();
+    Some(xor(&bytes?, BUBBLE_KEY)).filter(|p| looks_json(p))
+}
+
+fn open_adam(d: &[u8]) -> Option<Vec<u8>> {
+    if d.len() != ADAM_SIZE || !d.starts_with(b"{\0\"\0") {
+        return None;
+    }
+    let units: Vec<u16> = d.chunks(2).map(|c| u16::from_le_bytes([c[0], c[1]])).collect();
+    let end = units.iter().position(|u| *u == 0)?;
+    if units[end..].iter().any(|u| *u != 0) {
+        return None;
+    }
+    let text = String::from_utf16(&units[..end]).ok()?.into_bytes();
+    serde_json::from_slice::<serde_json::Value>(&text).is_ok().then_some(text)
+}
+
 pub fn open(d: &[u8]) -> Option<(Wrap, Vec<u8>)> {
+    for (w, plain) in [(Wrap::Penariums, open_penariums(d)), (Wrap::BubbleBobble, open_bubble(d)), (Wrap::AdamsVenture, open_adam(d))] {
+        if let Some(plain) = plain {
+            return Some((w, plain));
+        }
+    }
     if d.len() > 2 && d[0] ^ DAVE_KEY[0] == b'{' && d[1] ^ DAVE_KEY[1] == b'"' {
         let text = std::str::from_utf8(d).ok()?;
         let plain = dave_xor(text).into_bytes();
@@ -176,6 +240,16 @@ pub fn open(d: &[u8]) -> Option<(Wrap, Vec<u8>)> {
 pub fn close(w: &Wrap, plain: &[u8]) -> Vec<u8> {
     match w {
         Wrap::DaveTheDiver => dave_xor(&String::from_utf8_lossy(plain)).into_bytes(),
+        Wrap::Penariums => xor(&[md5_hex(plain).as_bytes(), plain].concat(), PENARIUMS_KEY),
+        Wrap::BubbleBobble => {
+            let digits: String = xor(plain, BUBBLE_KEY).iter().map(|b| format!("{b:03}")).collect();
+            [&BUBBLE_HEAD[..], digits.as_bytes()].concat()
+        }
+        Wrap::AdamsVenture => {
+            let mut out: Vec<u8> = String::from_utf8_lossy(plain).encode_utf16().flat_map(u16::to_le_bytes).collect();
+            out.resize(out.len().max(ADAM_SIZE), 0);
+            out
+        }
         Wrap::Megabonk => aes256_enc(&MEGABONK_KEY, &MEGABONK_IV, plain),
         Wrap::Eiyuden => cbc::Encryptor::<des::TdesEde3>::new(&EIYUDEN_KEY.into(), &EIYUDEN_IV.into()).encrypt_padded_vec_mut::<Pkcs7>(plain),
         Wrap::Suikoden(salt) => {
@@ -194,7 +268,7 @@ mod tests {
     #[test]
     fn round_trips() {
         let json = br#"{"gold": 123, "name": "x"}"#;
-        for w in [Wrap::Megabonk, Wrap::Eiyuden, Wrap::Suikoden(vec![7; 16]), Wrap::DaveTheDiver] {
+        for w in [Wrap::Megabonk, Wrap::Eiyuden, Wrap::Suikoden(vec![7; 16]), Wrap::DaveTheDiver, Wrap::Penariums, Wrap::BubbleBobble, Wrap::AdamsVenture] {
             let enc = close(&w, json);
             let (w2, plain) = open(&enc).unwrap();
             assert_eq!(w2, w);
