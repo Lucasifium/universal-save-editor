@@ -73753,11 +73753,11 @@ Potions and grenades
 PlayerSaveSlot files from %LOCALAPPDATA%\CrashBandicoot4\Saved\SaveGames. Lives and Wumpa Fruit, the skins, and the gems and relics of every level played. Close the game first.
 = %LOCALAPPDATA%\CrashBandicoot4\Saved\SaveGames 中的 PlayerSaveSlot 檔案。生命和維姆巴果、造型，以及每個玩過的關卡的寶石和聖物。請先關閉遊戲。
 
-game.sav from steamapps\common\Troubleshooter\Release\bin\saves. The company's money, statements, crafting materials and combat supplies. Close the game first.
-= steamapps\common\Troubleshooter\Release\bin\saves 中的 game.sav。公司的資金、證詞、製作材料和戰鬥補給。請先關閉遊戲。
+game.sav from steamapps\common\Troubleshooter\Release\bin\saves. The company's money. Statements, crafting materials and combat supplies are shown. Close the game first.
+= steamapps\common\Troubleshooter\Release\bin\saves 中的 game.sav。公司的資金。證詞、製作材料和戰鬥補給僅供查看。請先關閉遊戲。
 
-Game screen: money, statements, crafting materials, potions and grenades
-= 遊戲畫面：資金、證詞、製作材料、藥水和手榴彈
+Game screen: money, with statements, crafting materials, potions and grenades to look at
+= 遊戲畫面：資金，以及僅供查看的證詞、製作材料、藥水和手榴彈
 
 40% of the Wumpa Fruit
 = 40% 的維姆巴果
@@ -73768,8 +73768,8 @@ Game screen: money, statements, crafting materials, potions and grenades
 80% of the Wumpa Fruit
 = 80% 的維姆巴果
 
-SaveGame files from Documents\My Games\Bates\Saved\SaveGames. The traits of each character, and their relationships to look at. The save numbers the characters and traits instead of naming them. Close the game first.
-= Documents\My Games\Bates\Saved\SaveGames 中的 SaveGame 檔案。每個角色的性格特徵，以及僅供查看的關係。存檔用編號而不是名字來記錄角色和特徵。請先關閉遊戲。
+SaveGame files from Documents\My Games\Bates\Saved\SaveGames. Clues and collectibles you have found. The traits and relationships of each character are shown. The save numbers the characters and traits instead of naming them. Close the game first.
+= Documents\My Games\Bates\Saved\SaveGames 中的 SaveGame 檔案。已找到的線索和收藏品。每個角色的性格特徵和關係僅供查看。存檔用編號而不是名字來記錄角色和特徵。請先關閉遊戲。
 
 The .sav files in %LOCALAPPDATA%\O2\Saved\SaveGames. Green and red helidium, the level of weapon modules, skills and health. The other things you carry are shown. Close the game first.
 = %LOCALAPPDATA%\O2\Saved\SaveGames 中的 .sav 檔案。綠色和紅色氦礦、武器模組等級、技能和生命值。攜帶的其他物品僅供查看。請先關閉遊戲。
@@ -73780,8 +73780,8 @@ Game screen: lives, Wumpa Fruit, the skins, and the gems, relics and tapes of ev
 Game screen: green and red helidium, weapon module upgrades, skills and health
 = 遊戲畫面：綠色和紅色氦礦、武器模組升級、技能和生命值
 
-Game screen: the traits of each character, and their relationships to look at
-= 遊戲畫面：每個角色的性格特徵，以及僅供查看的關係
+Game screen: clues and collectibles, with the traits and relationships of each character to look at
+= 遊戲畫面：線索和收藏品，以及僅供查看的角色性格特徵和關係
 
 Character 7
 = 角色 7
@@ -75732,9 +75732,6 @@ VR
 Midas's Testament
 = Midas's Testament
 
-<save>.vms or .dci
-= <存檔>.vms 或 .dci
-
 BASLUS-21503GODHD000 and up inside the save folder
 = 存檔資料夾中的 BASLUS-21503GODHD000 及之後的檔案
 
@@ -76598,9 +76595,6 @@ Mixes
 
 Two-player games
 = 雙人遊戲
-
-Minigames
-= 小遊戲
 
 Microgames
 = 微遊戲
