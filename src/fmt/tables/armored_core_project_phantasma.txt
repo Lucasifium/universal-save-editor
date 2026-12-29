@@ -1,0 +1,6 @@
+!kind|Armored Core: Project Phantasma save
+!size|2000
+!text|0|SC
+!is|268|0f000000
+!sum|u32|u8|230|f08|200
+Pilot>Credits|240|u32|0..99999999|22c

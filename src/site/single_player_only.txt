@@ -41,6 +41,7 @@ Antimatter Dimensions
 ANTONBLAST
 Aquaria
 Arcanum: Of Steamworks and Magick Obscura
+Armored Core: Project Phantasma (PlayStation)
 Arx Fatalis
 Ash of Gods: Redemption
 Asterigos: Curse of the Stars
@@ -74,6 +75,7 @@ Batman: Arkham City
 Batman: Arkham Origins
 Battle Mages
 Battle Princess Madelyn
+Battlestar Galactica (PlayStation 2)
 Bayonetta
 Behind the Frame: The Finest Scenery
 Bayonetta 2 (Switch, Wii U)
@@ -144,6 +146,7 @@ Castlevania: Symphony of the Night (PlayStation)
 Cat Goes Fishing
 Cave Story+
 Celeste
+Champions of Norrath (PlayStation 2)
 Chaos Domain
 Chef: A Restaurant Tycoon Game
 Chernobylite
@@ -272,8 +275,12 @@ DuckTales: Remastered
 Duke of Alpha Centauri
 Dune (1992)
 Dynasty Warriors 3: Complete Edition Remastered
+Dynasty Warriors 3: Xtreme Legends (PlayStation 2)
 Dynasty Warriors 4 (PlayStation 2)
 Dynasty Warriors 4 Hyper
+Dynasty Warriors 4: Xtreme Legends (PlayStation 2)
+Dynasty Warriors 5: Empires (PlayStation 2)
+Dynasty Warriors 5: Xtreme Legends (PlayStation 2)
 Earthlock
 Duke Nukem Forever
 Dune II: The Building of a Dynasty
@@ -324,6 +331,7 @@ FEZ
 Filthy Lucre
 Final Fantasy (NES, emulator saves)
 Final Fantasy (PlayStation)
+Final Fantasy Crystal Chronicles (GameCube)
 Final Fantasy I & II: Dawn of Souls (GBA, emulator saves)
 Final Fantasy II (PlayStation)
 Final Fantasy IV Advance (GBA, emulator saves)
@@ -332,6 +340,7 @@ Final Fantasy IX (PlayStation)
 Final Fantasy Pixel Remaster (I-VI)
 Final Fantasy Resonance
 Final Fantasy Tactics (PlayStation)
+Final Fantasy Tactics A2: Grimoire of the Rift (DS, emulator saves)
 Final Fantasy Tactics Advance (GBA, emulator saves)
 Final Fantasy V (PlayStation)
 Final Fantasy VI (PlayStation)
@@ -412,6 +421,7 @@ Grand Theft Auto: Vice City - The Definitive Edition
 Grandia (PlayStation)
 Grandia HD Remaster
 Grandia II (PlayStation 2)
+Grandia III (PlayStation 2)
 Graveyard Keeper
 Gravity Circuit
 GreedFall
@@ -601,6 +611,8 @@ MechCommander 2
 MechWarrior 5: Mercenaries
 Medal of Honor Frontline (GameCube)
 Medal of Honor: Allied Assault
+Medal of Honor: Underground (PlayStation)
+MediEvil (PlayStation)
 Mega Man Battle Network (GBA, emulator saves)
 Mega Man Battle Network 2 (GBA, emulator saves)
 Mega Man Battle Network 3 (GBA, emulator saves)
@@ -813,6 +825,7 @@ RPG Maker XP games
 Ruined King: A League of Legends Story
 Rune Classic
 Rune Factory 4 Special
+Rygar: The Legendary Adventure (PlayStation 2)
 République
 S.T.A.L.K.E.R.: Call of Pripyat
 S.T.A.L.K.E.R.: Clear Sky
@@ -867,6 +880,9 @@ Slay the Spire
 Sleeping Dogs: Definitive Edition
 Slime Rancher
 Slime Rancher 2
+Sly 2: Band of Thieves (PlayStation 2)
+Sly 3: Honor Among Thieves (PlayStation 2)
+Sly Cooper and the Thievius Raccoonus (PlayStation 2)
 Solasta: Crown of the Magister
 Solatorobo: Red the Hunter (Nintendo DS, emulator saves)
 Soleil (Genesis, emulator saves)
@@ -1047,6 +1063,7 @@ This Is the Police
 This Is the Police 2
 Thymesia
 Timberborn
+Time Stalkers (Dreamcast)
 Tomb Raider (1996)
 Tomb Raider I-III Remastered
 Tomb Raider II
@@ -1091,6 +1108,7 @@ Ultima VIII: Pagan
 Ultimate Custom Night
 UFO: Extraterrestrials
 ULTRAKILL
+Uncharted 2: Among Thieves (PS3, emulator saves)
 Underrail
 Undertale
 Undertale Yellow
@@ -1102,6 +1120,7 @@ Vampire: The Masquerade - Bloodlines
 Vampire: The Masquerade - Bloodlines 2
 Vampire: The Masquerade - Redemption
 Vampyr
+Viewtiful Joe 2 (PlayStation 2)
 Virus: The Game
 Viewtiful Joe (GameCube and PlayStation 2)
 Void Bastards
@@ -1119,6 +1138,7 @@ WarioWare, Inc.: Mega Microgame$! (GBA, emulator saves)
 Warriors All-Stars
 Warriors Orochi
 Wasteland 2
+Way of the Samurai 2 (PlayStation 2)
 Way of the Samurai 4
 Weird West
 West of Loathing
@@ -1126,6 +1146,7 @@ while True: learn()
 Wild Arms (PlayStation)
 Wild Arms 2 (PlayStation)
 Wild Arms 4 (PlayStation 2)
+Wild Arms Alter Code: F (PlayStation 2)
 Wildcat Gun Machine
 Windbound
 Wizard of Legend
@@ -1260,3 +1281,4 @@ Cozy Grove (Switch)
 Cruis'n Blast (Switch)
 Doraemon Story of Seasons (PS4, decrypted saves)
 Crash Bandicoot: The Wrath of Cortex (PlayStation 2)
+Zone of the Enders (PlayStation 2)

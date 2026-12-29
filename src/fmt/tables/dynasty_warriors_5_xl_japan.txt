@@ -1,0 +1,21 @@
+!kind|Dynasty Warriors 5: Xtreme Legends save
+!size|86f0
+!is|20|00002000000000000000400000000800
+!sum|u32|u8|4|86f0|0
+%Officers|ee|58|Zhao Yun=0|Guan Yu=1|Zhang Fei=2|Xiahou Dun=3|Dian Wei=4|Xu Zhu=5|Zhou Yu=6|Lu Xun=7|Taishi Ci=8|Diao Chan=9|Zhuge Liang=10|Cao Cao=11|Lu Bu=12|Sun Shang Xiang=13|Liu Bei=14|Sun Jian=15|Sun Quan=16|Dong Zhuo=17|Yuan Shao=18|Ma Chao=19|Huang Zhong=20|Xiahou Yuan=21|Zhang Liao=22|Sima Yi=23|Lu Meng=24|Gan Ning=25|Jiang Wei=26|Zhang Jiao=27|Xu Huang=28|Zhang He=29|Zhen Ji=30|Huang Gai=31|Sun Ce=32|Wei Yan=33|Pang Tong=34|Meng Huo=35|Zhu Rong=36|Da Qiao=37|Xiao Qiao=38|Cao Ren=39|Zhou Tai=40|Yue Ying=41|Cao Pi=42|Pang De=43|Ling Tong=44|Guan Ping=45|Xing Cai=46|Zuo Ci=47
+Life|0|u16|1..400
+Musou|2|u16|0..200
+Attack|4|u8|0..200
+Defense|5|u8|0..200
+Points|6|u16|0..60000
+%
+Items>Peacock Amulet|1534|u8+1|1..20
+Items>Dragon Amulet|1535|u8+1|1..20
+Items>Tiger Amulet|1536|u8+1|1..20
+Items>Tortoise Amulet|1537|u8+1|1..20
+Items>Speed Scroll|1538|u8+1|1..20
+Items>Huang's Bow|1539|u8+1|1..20
+Items>Horned Helm|153a|u8+1|1..20
+Items>Seven Star Sash|153b|u8+1|1..20
+Items>Ginseng|153c|u8+1|1..20
+Items>Herbal Remedy|153d|u8+1|1..20

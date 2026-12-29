@@ -466,6 +466,8 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [mf and mzm (Metroid Fusion and Metroid: Zero Mission save layout and checksum)](https://github.com/metroidret/mzm) | YohannDR and contributors | MIT |
 | [mercury-engine-data-structures (Metroid: Samus Returns value names)](https://github.com/randovania/mercury-engine-data-structures) | Henrique Gemignani Passos Lima and contributors | MIT |
 | [ffta-tool (Final Fantasy Tactics Advance save layout, checksum and names)](https://github.com/izaac/ffta-tool) | Izaac Zavaleta | MIT |
+| [ffta2-tool (Final Fantasy Tactics A2 save layout, encryption, checksum and names)](https://github.com/izaac/ffta2-tool) | Izaac Zavaleta | MIT |
+| [ffcc-gci (Final Fantasy Crystal Chronicles save layout, encryption, checksum and names)](https://github.com/ailequal/ffcc-gci) | Elia Pari | MIT |
 | [mkds-re (Mario Kart DS save layout and checksum)](https://github.com/XorTroll/mkds-re) | XorTroll | MIT |
 | [ds-y-checkpoint (the checksums of Nintendo's DS save library)](https://github.com/YujiSeto/ds-y-checkpoint) | YujiSeto | MIT |
 | [Bayonetta-2-Advanced-Save-Editor (Bayonetta 2 save layout and names)](https://github.com/Lakifume/Bayonetta-2-Advanced-Save-Editor) | Lakifume | MIT |
@@ -732,6 +734,8 @@ Copyright notices of the projects above whose code or tables were used:
 - mf and mzm (Metroid Fusion and Metroid: Zero Mission save layout and checksum): Copyright 2025 YohannDR. Licensed under MIT.
 - mercury-engine-data-structures (Metroid: Samus Returns value names): Copyright (c) 2021 Henrique Gemignani Passos Lima. Licensed under MIT.
 - ffta-tool (Final Fantasy Tactics Advance save layout, checksum and names): Copyright (c) 2026 Izaac Zavaleta. Licensed under MIT.
+- ffta2-tool (Final Fantasy Tactics A2 save layout, encryption, checksum and names): Copyright (c) 2026 Izaac Zavaleta. Licensed under MIT.
+- ffcc-gci (Final Fantasy Crystal Chronicles save layout, encryption, checksum and names): Copyright (c) 2026 Elia Pari. Licensed under MIT.
 - mkds-re (Mario Kart DS save layout and checksum): Copyright (c) 2023 XorTroll. Licensed under MIT.
 - ds-y-checkpoint (the checksums of Nintendo's DS save library): Copyright (c) 2026 YujiSeto. Licensed under MIT.
 - Bayonetta-2-Advanced-Save-Editor (Bayonetta 2 save layout and names): Copyright (c) 2024 Lakifume. Licensed under MIT.

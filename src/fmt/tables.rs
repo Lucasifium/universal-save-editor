@@ -27,6 +27,8 @@
 //!   makes the total zero instead, `!xor` combines without adding, and a last `|1234` is added
 //!   (or combined) at the end.
 //! - `!ip|0|13fe|13fe`: the checksum of internet packets, a u16 of the u16s before it.
+//! - `!crc16|2|9400|0`: a CRC-16 (0x1021, all bits set at the start and turned over at the end), a u16.
+//! - `!adler|10|11b8|0`: zlib's Adler-32, a u32.
 //! - `!crc32|20|d6b0|c`, `!md5|20|d6b0|10`: the same for these two, `!crc32n` with every bit turned
 //!   over (`!crc32|20|d6b0|c|1234` combined with 0x1234) and `!md5r` with its 16 bytes in reverse. Checksums are written in the order given.
 //!
@@ -44,21 +46,30 @@ use std::collections::HashMap;
 use super::ciphers::Cipher;
 use super::fields::{Builder, Checksum};
 use super::layouts::{hex, value, Lists};
-use super::sums::crc32;
+use super::sums::{adler32, crc16_ccitt, crc32};
 use crate::tree::TreeDoc;
 
 const TEXTS: &[&str] = &[
+    include_str!("tables/armored_core_project_phantasma.txt"),
+    include_str!("tables/battlestar_galactica.txt"),
+    include_str!("tables/champions_of_norrath.txt"),
     include_str!("tables/dark_cloud_2.txt"),
     include_str!("tables/dead_to_rights_gc.txt"),
     include_str!("tables/dead_to_rights_ps2.txt"),
     include_str!("tables/def_jam_vendetta.txt"),
     include_str!("tables/dragon_quest_5.txt"),
     include_str!("tables/duelists_of_the_roses.txt"),
+    include_str!("tables/dynasty_warriors_3_xl.txt"),
+    include_str!("tables/dynasty_warriors_4_xl.txt"),
+    include_str!("tables/dynasty_warriors_5_empires.txt"),
+    include_str!("tables/dynasty_warriors_5_xl.txt"),
+    include_str!("tables/dynasty_warriors_5_xl_japan.txt"),
     include_str!("tables/final_fantasy_1_and_2.txt"),
     include_str!("tables/final_fantasy_4_advance.txt"),
     include_str!("tables/final_fantasy_explorers.txt"),
     include_str!("tables/front_mission_4.txt"),
     include_str!("tables/gitaroo_man.txt"),
+    include_str!("tables/grandia_3.txt"),
     include_str!("tables/gta_2_dreamcast.txt"),
     include_str!("tables/harvest_moon_fomt.txt"),
     include_str!("tables/hoyle_casino.txt"),
@@ -67,6 +78,8 @@ const TEXTS: &[&str] = &[
     include_str!("tables/hyrule_warriors_legends.txt"),
     include_str!("tables/infamous.txt"),
     include_str!("tables/medal_of_honor_frontline.txt"),
+    include_str!("tables/medal_of_honor_underground.txt"),
+    include_str!("tables/medievil.txt"),
     include_str!("tables/mega_man_battle_network.txt"),
     include_str!("tables/mega_man_x_command_mission_gc.txt"),
     include_str!("tables/mega_man_x_command_mission_ps2.txt"),
@@ -74,11 +87,21 @@ const TEXTS: &[&str] = &[
     include_str!("tables/monster_hunter_ps2.txt"),
     include_str!("tables/motogp_3.txt"),
     include_str!("tables/onimusha_2.txt"),
+    include_str!("tables/rygar.txt"),
+    include_str!("tables/sly_cooper_1.txt"),
+    include_str!("tables/sly_cooper_2.txt"),
+    include_str!("tables/sly_cooper_2_vita.txt"),
+    include_str!("tables/sly_cooper_3.txt"),
     include_str!("tables/sonic_2006.txt"),
     include_str!("tables/suikoden_3.txt"),
     include_str!("tables/suikoden_5.txt"),
     include_str!("tables/suikoden_tactics.txt"),
     include_str!("tables/tales_of_the_abyss.txt"),
+    include_str!("tables/time_stalkers.txt"),
+    include_str!("tables/viewtiful_joe_2_ps2.txt"),
+    include_str!("tables/way_of_the_samurai_2.txt"),
+    include_str!("tables/wild_arms_alter_code_f.txt"),
+    include_str!("tables/zone_of_the_enders.txt"),
     include_str!("tables/tekken_4.txt"),
 ];
 
@@ -116,6 +139,8 @@ enum How {
     Xor { unit: usize, plus: u32 },
     /// The u16s added up with every carry added back in, and each bit turned over.
     Ip,
+    Crc16,
+    Adler,
     Crc32 { with: u32 },
     Md5 { reversed: bool },
 }
@@ -146,6 +171,8 @@ impl Sum {
                 }
                 return Some(b);
             }
+            How::Crc16 => u32::from(!crc16_ccitt(u16::MAX, part)),
+            How::Adler => adler32(part),
             How::Crc32 { with } => crc32(part) ^ with,
             How::Add { unit, negative, plus } => {
                 // The checksum's own place counts as zero.
@@ -220,6 +247,8 @@ impl Table {
                     t.sums.push(Sum { how, size: size(1)?, from: h(3)?, to: h(4)?, at: h(5)? });
                 }
                 "ip" => t.sums.push(Sum { how: How::Ip, size: 2, from: h(1)?, to: h(2)?, at: h(3)? }),
+                "crc16" => t.sums.push(Sum { how: How::Crc16, size: 2, from: h(1)?, to: h(2)?, at: h(3)? }),
+                "adler" => t.sums.push(Sum { how: How::Adler, size: 4, from: h(1)?, to: h(2)?, at: h(3)? }),
                 "crc32" | "crc32n" => t.sums.push(Sum { how: How::Crc32 { with: if f[0] == "crc32n" { u32::MAX } else { h(4).unwrap_or(0) as u32 } }, size: 4, from: h(1)?, to: h(2)?, at: h(3)? }),
                 "md5" | "md5r" => t.sums.push(Sum { how: How::Md5 { reversed: f[0] == "md5r" }, size: 16, from: h(1)?, to: h(2)?, at: h(3)? }),
                 _ => return None,

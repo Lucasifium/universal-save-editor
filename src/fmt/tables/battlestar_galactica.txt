@@ -1,0 +1,80 @@
+!kind|Battlestar Galactica save
+!size|2104
+!crc32n|8|2104|4
+@on|0=No|1=Yes
+Extras>Films|2d|u8|0..15
+Extras>Models|2e4|u8|0..20
+Extras>Renders|2e5|u8|0..26
+Extras>Concept art|2e6|u8|0..29
+Extras>Series links|2e7|u8|0..10
+Extras>Outtakes|2e8|u8|0..3
+Extras>Characters|2e9|u8|0..16
+Cheats>Invincibility|32f|u8|@on
+Cheats>Full missiles|330|u8|@on
+Cheats>Wingman options|332|u8|@on
+Unlockables>Unlockable 1|2ea|u8|@on
+Unlockables>Unlockable 2|2eb|u8|@on
+Unlockables>Unlockable 3|2ec|u8|@on
+Unlockables>Unlockable 4|2ed|u8|@on
+Unlockables>Unlockable 5|2ee|u8|@on
+Unlockables>Unlockable 6|2ef|u8|@on
+Unlockables>Unlockable 7|2f0|u8|@on
+Unlockables>Unlockable 8|2f1|u8|@on
+Unlockables>Unlockable 9|2f2|u8|@on
+Unlockables>Unlockable 10|2f3|u8|@on
+Unlockables>Unlockable 11|2f4|u8|@on
+Unlockables>Unlockable 12|2f5|u8|@on
+Unlockables>Unlockable 13|2f6|u8|@on
+Unlockables>Unlockable 14|2f7|u8|@on
+Unlockables>Unlockable 15|2f8|u8|@on
+Unlockables>Unlockable 16|2f9|u8|@on
+Unlockables>Unlockable 17|2fa|u8|@on
+Unlockables>Unlockable 18|2fb|u8|@on
+Unlockables>Unlockable 19|2fc|u8|@on
+Unlockables>Unlockable 20|2fd|u8|@on
+Unlockables>Unlockable 21|2fe|u8|@on
+Unlockables>Unlockable 22|2ff|u8|@on
+Unlockables>Unlockable 23|300|u8|@on
+Unlockables>Unlockable 24|301|u8|@on
+Unlockables>Unlockable 25|302|u8|@on
+Unlockables>Unlockable 26|303|u8|@on
+Unlockables>Unlockable 27|304|u8|@on
+Unlockables>Unlockable 28|305|u8|@on
+Unlockables>Unlockable 29|306|u8|@on
+Unlockables>Unlockable 30|307|u8|@on
+Unlockables>Unlockable 31|308|u8|@on
+Unlockables>Unlockable 32|309|u8|@on
+Unlockables>Unlockable 33|30a|u8|@on
+Unlockables>Unlockable 34|30b|u8|@on
+Unlockables>Unlockable 35|30c|u8|@on
+Unlockables>Unlockable 36|30d|u8|@on
+Unlockables>Unlockable 37|30e|u8|@on
+Unlockables>Unlockable 38|30f|u8|@on
+Unlockables>Unlockable 39|310|u8|@on
+Unlockables>Unlockable 40|311|u8|@on
+Unlockables>Unlockable 41|312|u8|@on
+Unlockables>Unlockable 42|313|u8|@on
+Unlockables>Unlockable 43|314|u8|@on
+Unlockables>Unlockable 44|315|u8|@on
+Unlockables>Unlockable 45|316|u8|@on
+Unlockables>Unlockable 46|317|u8|@on
+Unlockables>Unlockable 47|318|u8|@on
+Unlockables>Unlockable 48|319|u8|@on
+Unlockables>Unlockable 49|31a|u8|@on
+Unlockables>Unlockable 50|31b|u8|@on
+Unlockables>Unlockable 51|31c|u8|@on
+Unlockables>Unlockable 52|31d|u8|@on
+Unlockables>Unlockable 53|31e|u8|@on
+Unlockables>Unlockable 54|31f|u8|@on
+Unlockables>Unlockable 55|320|u8|@on
+Unlockables>Unlockable 56|321|u8|@on
+Unlockables>Unlockable 57|322|u8|@on
+Unlockables>Unlockable 58|323|u8|@on
+Unlockables>Unlockable 59|324|u8|@on
+Unlockables>Unlockable 60|325|u8|@on
+Unlockables>Unlockable 61|326|u8|@on
+Unlockables>Unlockable 62|327|u8|@on
+Unlockables>Unlockable 63|328|u8|@on
+Unlockables>Unlockable 64|329|u8|@on
+Unlockables>Unlockable 65|32a|u8|@on
+Unlockables>Unlockable 66|32b|u8|@on

@@ -1,0 +1,27 @@
+name = "Wild Arms Alter Code: F (PlayStation 2)"
+tab = "Party"
+accent = [150, 100, 60]
+kind = "Wild Arms Alter Code: F save"
+markers = ["/Party/Gella", "/Characters/Rudy"]
+subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change gella, every character's level, experience, HP and MP, items."
+tiles = [
+    ["Gella", "/Party/Gella"],
+]
+
+[[sections]]
+title = "Party"
+rows = [
+    ["Gella", "/Party/Gella"],
+]
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+name = []
+cols = [["Level", "/Level"], ["EXP", "/EXP"], ["HP", "/HP"], ["Max HP", "/Max HP"], ["MP", "/MP"], ["Max MP", "/Max MP"], ["Attack", "/Attack"], ["Defense", "/Defense"], ["Magic", "/Magic"]]
+
+[[tables]]
+title = "Items"
+path = "/Items"
+name = []
+cols = [["Quantity", ""]]

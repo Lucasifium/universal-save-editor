@@ -1,0 +1,48 @@
+name = "Final Fantasy Tactics A2: Grimoire of the Rift (DS, emulator saves)"
+tab = "Clan"
+accent = [90, 130, 190]
+kind = "Final Fantasy Tactics A2 save"
+markers = []
+subtitle = "The cartridge save, from an emulator. You can change gil, clan points, the clan's talents, every unit's level and stats, equipment."
+
+[[tables]]
+title = "Status"
+path = "/Status"
+name = []
+cols = [["Slot 1", "/Slot 1"], ["Slot 2", "/Slot 2"]]
+
+[[tables]]
+title = "Clan"
+path = "/Clan"
+name = []
+cols = [["Level", "/Level"], ["EXP", "/EXP"], ["HP", "/HP"], ["MP", "/MP"], ["Attack", "/Attack"], ["Defense", "/Defense"], ["Magick", "/Magick"], ["Resistance", "/Resistance"]]
+
+[[tables]]
+title = "Weapons"
+path = "/Weapons"
+name = []
+cols = [["Slot 1", "/Slot 1"], ["Slot 2", "/Slot 2"]]
+
+[[tables]]
+title = "Shields"
+path = "/Shields"
+name = []
+cols = [["Slot 1", "/Slot 1"], ["Slot 2", "/Slot 2"]]
+
+[[tables]]
+title = "Helmets"
+path = "/Helmets"
+name = []
+cols = [["Slot 1", "/Slot 1"], ["Slot 2", "/Slot 2"]]
+
+[[tables]]
+title = "Armor"
+path = "/Armor"
+name = []
+cols = [["Slot 1", "/Slot 1"], ["Slot 2", "/Slot 2"]]
+
+[[tables]]
+title = "Accessories"
+path = "/Accessories"
+name = []
+cols = [["Slot 1", "/Slot 1"], ["Slot 2", "/Slot 2"]]

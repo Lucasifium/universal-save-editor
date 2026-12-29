@@ -1,0 +1,43 @@
+!kind|Dynasty Warriors 3: Xtreme Legends save
+!size|15400
+!is|0|64000000
+!sum|u32|u8|c|14514|4
+Items>Wing Boots|1e7c|u8|0..99
+Items>Dragon Amulet|1e7e|u8|0..99
+Items>Peacock Urn|1e80|u8|0..99
+Items>Tiger Amulet|1e82|u8|0..99
+Items>Tortoise Amulet|1e84|u8|0..99
+Items>Huang's Bow|1e86|u8|0..99
+Items>Shell Armor|1e88|u8|0..99
+Items>Horned Helm|1e8a|u8|0..99
+Items>Cavalry Armor|1e8c|u8|0..99
+Items>Seven Star Orb|1e8e|u8|0..99
+Items>Wind Scroll|1e90|u8|0..99
+Items>Elixir|1e92|u8|0..99
+Items>Red Hare Saddle|1e94|u8|0..99
+Items>Hex Mark Saddle|1e96|u8|0..99
+Items>Imperial Saddle|1e98|u8|0..99
+Items>The Art of War|1e9a|u8|0..99
+Items>Bodyguard Manual|1e9c|u8|0..99
+Items>The Way of Musou|1e9e|u8|0..99
+Items>Survival Guide|1ea0|u8|0..99
+Items>Defender|1ea2|u8|0..99
+Items>Fire Arrows|1ea4|u8|0..99
+Items>Buckler|1ea6|u8|0..99
+Items>Power Scroll|1ea8|u8|0..99
+Items>Gold Harness|1eaa|u8|0..99
+Items>Mountain Quiver|1eac|u8|0..99
+Items>Mountain Pouch|1eae|u8|0..99
+Items>Bronze Flask|1eb0|u8|0..99
+Items>Divine Helm|1eb2|u8|0..99
+Items>Scroll of Accuracy|1eb4|u8|0..99
+Items>Imperial Harness|1eb6|u8|0..99
+Items>Seven Stars Blades|1eb8|u8|0..99
+Items>Lightning Bow|1eba|u8|0..99
+Items>Seal of Darkness|1ebc|u8|0..99
+Items>Beast Harness|1ebe|u8|0..99
+Items>Marching Drum|1ec0|u8|0..99
+Items>Divine Gauntlet|1ec2|u8|0..99
+Items>Master's Cloak|1ec4|u8|0..99
+Items>Legendary Scroll|1ec6|u8|0..99
+Items>Musou Armor|1ec8|u8|0..99

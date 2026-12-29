@@ -1,0 +1,36 @@
+name = "Battlestar Galactica (PlayStation 2)"
+tab = "Extras"
+accent = [70, 90, 120]
+kind = "Battlestar Galactica save"
+markers = ["/Extras/Series links", "/Unlockables/Unlockable 1"]
+subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change extras, cheats, and unlockables."
+tiles = [
+    ["Films", "/Extras/Films"],
+    ["Models", "/Extras/Models"],
+]
+
+[[sections]]
+title = "Extras"
+rows = [
+    ["Films", "/Extras/Films"],
+    ["Models", "/Extras/Models"],
+    ["Renders", "/Extras/Renders"],
+    ["Concept art", "/Extras/Concept art"],
+    ["Series links", "/Extras/Series links"],
+    ["Outtakes", "/Extras/Outtakes"],
+    ["Characters", "/Extras/Characters"],
+]
+
+[[sections]]
+title = "Cheats"
+rows = [
+    ["Invincibility", "/Cheats/Invincibility"],
+    ["Full missiles", "/Cheats/Full missiles"],
+    ["Wingman options", "/Cheats/Wingman options"],
+]
+
+[[tables]]
+title = "Unlockables"
+path = "/Unlockables"
+name = []
+cols = [["Unlocked", ""]]

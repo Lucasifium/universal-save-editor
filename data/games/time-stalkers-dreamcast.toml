@@ -1,0 +1,15 @@
+name = "Time Stalkers (Dreamcast)"
+tab = "Party"
+accent = [120, 100, 160]
+kind = "Time Stalkers save"
+markers = ["/Party/Gold"]
+subtitle = "A Dreamcast save (.vms or .dci). You can change gold."
+tiles = [
+    ["Gold", "/Party/Gold"],
+]
+
+[[sections]]
+title = "Party"
+rows = [
+    ["Gold", "/Party/Gold"],
+]
