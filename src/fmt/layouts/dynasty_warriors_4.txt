@@ -1,5 +1,5 @@
 %Officers|d1|18|Zhao Yun,Guan Yu,Zhang Fei,Xiahou Dun,Dian Wei,Xu Zhu,Zhou Yu,Lu Xun,Taishi Ci,Diao Chan,Zhuge Liang,Cao Cao,Lu Bu,Sun Shang Xiang,Liu Bei,Sun Jian,Sun Quan,Dong Zhuo,Yuan Shao,Ma Chao,Huang Zhong,Xiahou Yuan,Zhang Liao,Sim Yi,Lu Meng,Gan Ning,Jiang Wei,Zhang Jiao,Xu Huang,Zhang He,Zhen Ji-Wei,Huang Gai,Sun Ce,Wei Yan,Pang Tong,Meng Huo,Zhu Rong,Da Qiao,Xiao Qiao,Cao Ren,Zhou Tai,Yue Ying
-Life|0|u8|0..255
+Life|0|u8|1..255
 Musou|1|u8|0..255
 Attack|2|u8|0..255
 Defense|3|u8|0..255

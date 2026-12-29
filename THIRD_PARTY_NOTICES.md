@@ -321,6 +321,13 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [Ys8SaveEditor (Ys VIII item ids, names and kinds, used for `src/fmt/ys8_items.rs`)](https://github.com/hsuanpai/Ys8SaveEditor) | hsuanpai | facts only (ids and names), credited |
 | [Yggdrasil modding resource (Dragon Quest XI S item ids and names, used for `src/fmt/dq11_items.rs`)](https://sites.google.com/view/dqxi-commands) | Yggdrasil contributors | facts only (ids and names), credited |
 | [Yakuza-Like-A-Dragon-Save-Editor (Yakuza: Like a Dragon item numbers and names, party order)](https://github.com/zXIJz999/Yakuza-Like-A-Dragon-Save-Editor) | zXIJz999 | facts only (ids and names), credited |
+| [Xenosaga-2-Editor (Xenosaga Episode II item, ether and skill names, save layout)](https://github.com/TheSparda/Xenosaga-2-Editor) | Sparda (TheSparda) | MIT |
+| [burnout3-save-editor (Burnout 3: Takedown event and car names, save layout)](https://github.com/MagnusHydra/burnout3-save-editor) | MagnusHydra | MIT |
+| [okami-apclient (Okami item names and save layout)](https://github.com/Axertin/okami-apclient) | Axertin | MIT |
+| [game-tools-collection (WarioWare, Inc. save layout and names)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
+| [TJ-Ritzs-GT3-Save-Editor (Gran Turismo 3: A-Spec save layout, car codes and names)](https://github.com/TJRitz/TJ-Ritzs-GT3-Save-Editor) | TJ Ritz | Zlib |
+| [fireemblem8u (Fire Emblem: The Sacred Stones order of fields, item, class and chapter numbers)](https://github.com/FireEmblemUniverse/fireemblem8u) | FireEmblemUniverse | facts only (offsets and numbers), credited |
+| [PSX-Star-Ocean-2nd-Story-Save-Format (Star Ocean: The Second Story order of fields)](https://github.com/JNiezgoski/PSX-Star-Ocean-2nd-Story-Save-Format) | JNiezgoski | facts only (offsets and numbers), credited |
 | [XBDE Save Editor (Xenoblade Chronicles: Definitive Edition layout, limits, ids and names)](https://github.com/jinghaihan/xbde-save-editor) | Jing Haihan | MIT |
 | [XC2SaveNETThingy (Xenoblade Chronicles 2 save layout: gold, drivers, item box)](https://github.com/damysteryman/XC2SaveNETThingy) | damysteryman | facts only (offsets), credited |
 | [Xenoblade Data (Xenoblade Chronicles 2 item names, limits and idea levels)](https://xenobladedata.github.io/) | xenobladedata contributors | facts only (names and numbers), credited |
@@ -641,6 +648,11 @@ Copyright notices of the projects above whose code or tables were used:
 - Dark Cloud Enhanced (Dark Cloud item and weapon numbers and where things are kept): Copyright (c) 2023, Gundorada Workshop. Licensed under BSD-2-Clause.
 - MDSaveEditor (Metroid Dread save layout and ability names): Copyright (c) 2021, Zach "KhaosVoid" Tommey. Licensed under BSD-3-Clause.
 - Kirby Forgotten Land Save Editor (Kirby and the Forgotten Land value names): Copyright (c) Yeet2121. Free for any use.
+- Xenosaga-2-Editor (Xenosaga Episode II item, ether and skill names, save layout): Copyright (c) 2026 Sparda (TheSparda). Licensed under MIT.
+- burnout3-save-editor (Burnout 3: Takedown event and car names, save layout): Copyright (c) 2026 MagnusHydra. Licensed under MIT.
+- okami-apclient (Okami item names and save layout): Copyright (c) 2025 okami-apclient contributors. Licensed under MIT.
+- game-tools-collection (WarioWare, Inc. save layout and names): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
+- TJ-Ritzs-GT3-Save-Editor (Gran Turismo 3: A-Spec save layout, car codes and names): Copyright (c) 2026 TJ Ritz. Licensed under Zlib. Altered: rewritten in Rust; only the names and codes of the cars are used.
 - game-tools-collection (Fire Emblem: The Blazing Blade save layout and names): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
 - game-tools-collection (Fire Emblem: Path of Radiance save layout and names): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
 - game-tools-collection (Final Fantasy VII and Final Fantasy IX PlayStation save layouts): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.

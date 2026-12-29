@@ -2,22 +2,26 @@
 
 ## Unreleased
 
+- New screen: Fire Emblem: The Sacred Stones for the Game Boy Advance (money, every unit's level and stats, weapon ranks, equipment, the convoy).
+- New screen: Gran Turismo 3: A-Spec for the PlayStation 2 (credits, the medal of every license test and the cars in the garage).
+- New screen: WarioWare, Inc.: Mega Microgame$! for the Game Boy Advance (unlocked stages, microgames and minigames, high scores).
+- New screen: Star Ocean: The Second Story for the PlayStation (money, every character's level and stats, skills).
 - New screen: Digimon Rumble Arena 2 for the PlayStation 2 (characters and arenas).
 - New screen: Onimusha: Dawn of Dreams for the PlayStation 2 (money, weapons and items).
 - New screen: Ace Combat Zero for the PlayStation 2 (money, aircraft and special weapons).
 - New screen: Dynasty Warriors 4 for the PlayStation 2 (every officer's stats and weapon experience).
-- New screen: Okami (PlayStation 2) for the PlayStation 2 (money, health and items).
-- New screen: Xenosaga Episode III for the PlayStation 2 (money and every character's level and stats).
-- New screen: Xenosaga Episode II for the PlayStation 2 (money, every character's level and stats, skills and items).
-- New screen: Xenosaga Episode I for the PlayStation 2 (money, every character's level and stats, gear and items).
-- New screen: Wild Arms 4 for the PlayStation 2 (money, every character's level and stats, gear and items).
-- New screen: Tales of Legendia for the PlayStation 2 (money and every character's level and stats).
+- New screen: Okami for the PlayStation 2 (money, health and items).
+- New screen: Xenosaga Episode III for the PlayStation 2 (money, every character's level and stats).
+- New screen: Xenosaga Episode II for the PlayStation 2 (money, every character's level and stats, skills, items).
+- New screen: Xenosaga Episode I for the PlayStation 2 (money, every character's level and stats, gear, items).
+- New screen: Wild Arms 4 for the PlayStation 2 (money, every character's level and stats, gear, items).
+- New screen: Tales of Legendia for the PlayStation 2 (money, every character's level and stats).
 - New screen: Burnout Dominator for the PlayStation 2 (points and medals).
 - New screen: Burnout 3: Takedown for the PlayStation 2 (points, medals and races with each car).
-- New screen: Black for the PlayStation 2 (unlocked missions and kills and headshots).
-- New screen: Tales of Destiny for the PlayStation (money and every character's level and stats).
-- New screen: Alundra for the PlayStation (money, life and magic and gear).
-- New screen: Suikoden II for the PlayStation (money, every character's level and stats, spells and weapon levels).
+- New screen: Black for the PlayStation 2 (unlocked missions, kills and headshots).
+- New screen: Tales of Destiny for the PlayStation (money, every character's level and stats).
+- New screen: Alundra for the PlayStation (money, life and magic, gear).
+- New screen: Suikoden II for the PlayStation (money, every character's level and stats, spells, weapon levels).
 - New game: Between the Stars (credits).
 - New game: Sheltered (supplies and family stats).
 - New game: Spider-Man 2 (2004) (health and hero points).

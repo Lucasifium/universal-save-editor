@@ -73279,45 +73279,6 @@ Game screen: health, collection points and the hero points of each chapter
 Game screen: level, experience, skill points, skill trees, weapons and skins
 = Tela do jogo: nível, experiência, pontos e árvores de habilidades, armas e visuais
 
-Game screen: money, every character's level and stats, spells and weapon levels
-= Tela do jogo: dinheiro, nível e atributos de cada personagem, magias e níveis das armas
-
-Game screen: money, life and magic and gear
-= Tela do jogo: dinheiro, vida e magia e equipamento
-
-Game screen: money and every character's level and stats
-= Tela do jogo: dinheiro e nível e atributos de cada personagem
-
-Game screen: unlocked missions and kills and headshots
-= Tela do jogo: missões desbloqueadas e abates e tiros na cabeça
-
-Game screen: points, medals and races with each car
-= Tela do jogo: pontos, medalhas e corridas com cada carro
-
-Game screen: points and medals
-= Tela do jogo: pontos e medalhas
-
-Game screen: money, every character's level and stats, gear and items
-= Tela do jogo: dinheiro, nível e atributos de cada personagem, equipamento e itens
-
-Game screen: money, every character's level and stats, skills and items
-= Tela do jogo: dinheiro, nível e atributos de cada personagem, habilidades e itens
-
-Game screen: money, health and items
-= Tela do jogo: dinheiro, vida e itens
-
-Game screen: every officer's stats and weapon experience
-= Tela do jogo: atributos de cada oficial e experiência das armas
-
-Game screen: money, aircraft and special weapons
-= Tela do jogo: dinheiro, aeronaves e armas especiais
-
-Game screen: money, weapons and items
-= Tela do jogo: dinheiro, armas e itens
-
-Game screen: characters and arenas
-= Tela do jogo: personagens e arenas
-
 Gilded falcons
 = Falcões dourados
 
@@ -73411,9 +73372,6 @@ MOMO
 Jr.
 = Jr.
 
-Amaterasu
-= Amaterasu
-
 Break limit
 = Limite de Break
 
@@ -73437,3 +73395,96 @@ Level 3 max
 
 Level 4 max
 = Nível 4 máx.
+
+Fol
+= Fol
+
+I-B
+= I-B
+
+I-A
+= I-A
+
+R
+= R
+
+Mixes
+= Misturas
+
+Two-player games
+= Jogos para dois
+
+Minigames
+= Minijogos
+
+Microgames
+= Microjogos
+
+Prize money won
+= Prêmios ganhos
+
+Bonus cars
+= Carros de bônus
+
+Test {0}
+= Teste {0}
+
+Score 1
+= Pontuação 1
+
+Score 2
+= Pontuação 2
+
+Score 3
+= Pontuação 3
+
+Game screen: money, every character's level and stats, spells, weapon levels
+= Tela do jogo: dinheiro, nível e atributos de cada personagem, magias, níveis das armas
+
+Game screen: money, life and magic, gear
+= Tela do jogo: dinheiro, vida e magia, equipamento
+
+Game screen: money, every character's level and stats
+= Tela do jogo: dinheiro, nível e atributos de cada personagem
+
+Game screen: unlocked missions, kills and headshots
+= Tela do jogo: missões desbloqueadas, abates e tiros na cabeça
+
+Game screen: points, medals and races with each car
+= Tela do jogo: pontos, medalhas e corridas com cada carro
+
+Game screen: points and medals
+= Tela do jogo: pontos e medalhas
+
+Game screen: money, every character's level and stats, gear, items
+= Tela do jogo: dinheiro, nível e atributos de cada personagem, equipamento, itens
+
+Game screen: money, every character's level and stats, skills, items
+= Tela do jogo: dinheiro, nível e atributos de cada personagem, habilidades, itens
+
+Game screen: money, health and items
+= Tela do jogo: dinheiro, vida e itens
+
+Game screen: every officer's stats and weapon experience
+= Tela do jogo: atributos de cada oficial e experiência das armas
+
+Game screen: money, aircraft and special weapons
+= Tela do jogo: dinheiro, aeronaves e armas especiais
+
+Game screen: money, weapons and items
+= Tela do jogo: dinheiro, armas e itens
+
+Game screen: characters and arenas
+= Tela do jogo: personagens e arenas
+
+Game screen: money, every character's level and stats, skills
+= Tela do jogo: dinheiro, nível e atributos de cada personagem, habilidades
+
+Game screen: unlocked stages, microgames and minigames, high scores
+= Tela do jogo: fases desbloqueadas, microjogos e minijogos, recordes
+
+Game screen: credits, the medal of every license test and the cars in the garage
+= Tela do jogo: créditos, a medalha de cada teste de licença e os carros na garagem
+
+Game screen: money, every unit's level and stats, weapon ranks, equipment, the convoy
+= Tela do jogo: dinheiro, nível e atributos de cada unidade, níveis de arma, equipamento, o comboio

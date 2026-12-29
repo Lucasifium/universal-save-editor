@@ -114,7 +114,12 @@ impl Layout {
                         None => value(&mut b, slot.as_deref(), path, spot(base, from + at)?, ty, limits, &lists)?,
                         Some(r) => {
                             for (name, record) in r.records(d, spot(base, from)?) {
-                                value(&mut b, slot.as_deref(), &format!("{name}>{path}"), record + at, ty, limits, &lists)?;
+                                let path = format!("{name}>{path}");
+                                value(&mut b, slot.as_deref(), &path, record + at, ty, limits, &lists)?;
+                                // A longer or shorter bag shows more or fewer empty places.
+                                if r.places > 0 && r.used == Some(at) {
+                                    b.moves(&slot.iter().flat_map(|s| s.split('>')).chain(path.split('>')).collect::<Vec<_>>());
+                                }
                             }
                         }
                     }

@@ -1,4 +1,4 @@
-//! PlayStation and PlayStation 2 games whose saves are plain tables of values, read with the text
+//! PlayStation, PlayStation 2 and handheld games whose saves are plain tables of values, read with the text
 //! files of `layouts`. What each game's file looks like and how its checksum is made:
 //!
 //! - Suikoden II: two blocks, no checksum.
@@ -8,7 +8,7 @@
 //! - Burnout 3: Takedown: the sum of the words in the last word. The order of the values follows
 //!   burnout3-save-editor (MIT; see THIRD_PARTY_NOTICES.md).
 //! - Burnout Dominator: two MSB-first CRC-32s, of the profile and of the rest.
-//! - Tales of Legendia: blocks of 0x400 bytes that end with an MSB-first CRC-32.
+//! - Tales of Legendia: four blocks of 0x400 bytes that end with an MSB-first CRC-32, and an empty one.
 //! - Wild Arms 4: a CRC-16 in the first two bytes.
 //! - Xenosaga I, II and III: the sum of every byte times its place, plus a constant. The names in
 //!   the second follow Xenosaga-2-Editor (MIT; see THIRD_PARTY_NOTICES.md).
@@ -18,6 +18,12 @@
 //! - Ace Combat Zero: the sum of the bytes, each with some bits turned, in the last word.
 //! - Onimusha: Dawn of Dreams: a header, ten slots and the settings, each with the sum of its bytes.
 //! - Digimon Rumble Arena 2: an MD5 of the rest in the last 16 bytes.
+//! - Star Ocean: The Second Story: the values from 0x382 with runs of zeros packed, their packed
+//!   length at 0x380 and their end at 0x21A. The word at 0x214 is the sum of the bytes before that
+//!   end, the word at 0x210 the sum of the bytes from 0x200 to 0x280; both leave themselves and the
+//!   two bytes at 0x218 out.
+//! - WarioWare, Inc. (Game Boy Advance): the sum of the words up to 0x404 at 8. Names and places
+//!   follow RyudoSynbios/game-tools-collection (MIT; see THIRD_PARTY_NOTICES.md).
 
 use md5::{Digest, Md5};
 
@@ -25,7 +31,7 @@ use super::bytes::{le16, le32, le64, put16, put32};
 use super::fields::Checksum;
 use super::layouts::{always, plain, Layout, Open};
 use super::ps1;
-use super::sums::{crc32_bzip2, crc32_msb};
+use super::sums::{crc32_bzip2};
 
 pub const SUIKODEN_2: &str = "Suikoden II save";
 pub const ALUNDRA: &str = "Alundra save";
@@ -43,6 +49,8 @@ pub const DYNASTY_WARRIORS_4: &str = "Dynasty Warriors 4 save";
 pub const ACE_COMBAT_ZERO: &str = "Ace Combat Zero save";
 pub const ONIMUSHA_DOD: &str = "Onimusha: Dawn of Dreams save";
 pub const DIGIMON_RUMBLE_ARENA_2: &str = "Digimon Rumble Arena 2 save";
+pub const STAR_OCEAN_2: &str = "Star Ocean: The Second Story save";
+pub const WARIOWARE: &str = "WarioWare, Inc. save";
 
 macro_rules! layout {
     ($kind:ident, $file:literal, $open:expr, $used:expr, $sum:expr) => {
@@ -67,6 +75,8 @@ pub const LAYOUTS: &[Layout] = &[
     layout!(ACE_COMBAT_ZERO, "ace_combat_zero", ace_open, always, Checksum::Custom(ace_fix)),
     layout!(ONIMUSHA_DOD, "onimusha_dod", onimusha_open, |s| s[ONIMUSHA_BAG..ONIMUSHA_MONEY].iter().any(|b| *b != 0), Checksum::Custom(onimusha_fix)),
     layout!(DIGIMON_RUMBLE_ARENA_2, "digimon_rumble_arena_2", digimon_open, always, Checksum::Custom(digimon_fix)),
+    Layout { kind: STAR_OCEAN_2, text: include_str!("layouts/star_ocean_2.txt"), open: ocean_open, put: Some(ocean_put), used: always, checksum: Checksum::None, note: "" },
+    layout!(WARIOWARE, "warioware", wario_open, always, Checksum::Custom(wario_fix)),
 ];
 
 fn bytes_sum(d: &[u8]) -> u32 {
@@ -158,14 +168,16 @@ fn dominator_fix(d: &mut Vec<u8>) {
 }
 
 const LEGENDIA_BLOCK: usize = 0x400;
+/// The fifth block holds nothing, and its checksum never changes.
+const LEGENDIA_BLOCKS: usize = 4;
 
 fn legendia_open(d: &[u8]) -> Option<Open<'_>> {
-    let ok = d.len() == 5 * LEGENDIA_BLOCK && d.chunks(LEGENDIA_BLOCK).all(|b| le32(b, LEGENDIA_BLOCK - 4) == crc32_bzip2(&b[..LEGENDIA_BLOCK - 4])) && d[0xEC] > 0;
+    let ok = d.len() == 5 * LEGENDIA_BLOCK && d.chunks(LEGENDIA_BLOCK).take(LEGENDIA_BLOCKS).all(|b| le32(b, LEGENDIA_BLOCK - 4) == crc32_bzip2(&b[..LEGENDIA_BLOCK - 4])) && d[0xEC] > 0;
     ok.then(|| plain(d, 0, false))?
 }
 
 fn legendia_fix(d: &mut Vec<u8>) {
-    for b in d.chunks_mut(LEGENDIA_BLOCK) {
+    for b in d.chunks_mut(LEGENDIA_BLOCK).take(LEGENDIA_BLOCKS) {
         let sum = crc32_bzip2(&b[..LEGENDIA_BLOCK - 4]);
         put32(b, LEGENDIA_BLOCK - 4, sum);
     }
@@ -294,6 +306,92 @@ fn digimon_fix(d: &mut Vec<u8>) {
     d[DIGIMON_SUM..].copy_from_slice(&sum);
 }
 
+const OCEAN_SUMS: usize = 0x210;
+const OCEAN_END: usize = 0x21A;
+const OCEAN_DATA: usize = 0x382;
+const OCEAN_LEN: usize = 0x1B88;
+
+/// Two zeros and a number stand for that many zeros more than two.
+fn ocean_unpack(d: &[u8]) -> Option<Vec<u8>> {
+    let mut out = Vec::with_capacity(OCEAN_LEN);
+    let mut i = 0;
+    while i < d.len() && out.len() <= OCEAN_LEN {
+        if d[i] == 0 && d.get(i + 1) == Some(&0) {
+            out.resize(out.len() + 2 + usize::from(*d.get(i + 2)?), 0);
+            i += 3;
+        } else {
+            out.push(d[i]);
+            i += 1;
+        }
+    }
+    (out.len() == OCEAN_LEN).then_some(out)
+}
+
+fn ocean_pack(d: &[u8]) -> Vec<u8> {
+    let mut out = vec![];
+    let mut i = 0;
+    while i < d.len() {
+        let zeros = d[i..].iter().take(256).take_while(|b| **b == 0).count();
+        match zeros {
+            0 => out.push(d[i]),
+            1 => out.push(0),
+            n => out.extend([0, 0, (n - 2) as u8]),
+        }
+        i += zeros.max(1);
+    }
+    out
+}
+
+fn ocean_sums(d: &[u8], end: usize) -> [u32; 2] {
+    let marker = bytes_sum(&d[OCEAN_SUMS + 8..OCEAN_END]);
+    let all = bytes_sum(&d[..end]) - bytes_sum(&d[OCEAN_SUMS..OCEAN_SUMS + 8]) - marker;
+    let head = bytes_sum(&d[0x200..OCEAN_SUMS]) + bytes_sum(&all.to_le_bytes()) + bytes_sum(&d[OCEAN_SUMS + 8..0x280]) - marker;
+    [head, all]
+}
+
+fn ocean_open(d: &[u8]) -> Option<Open<'_>> {
+    if !ps1::is_save(d, 1) || !d[0x200..].starts_with(b"STAR OCEAN") {
+        return None;
+    }
+    let end = usize::from(le16(d, OCEAN_END));
+    if !(OCEAN_DATA..=d.len()).contains(&end) || usize::from(le16(d, OCEAN_DATA - 2)) != end - OCEAN_DATA || ocean_sums(d, end) != [le32(d, OCEAN_SUMS), le32(d, OCEAN_SUMS + 4)] {
+        return None;
+    }
+    Some(Open { data: ocean_unpack(&d[OCEAN_DATA..end])?.into(), base: 0, big_endian: false, without: &[] })
+}
+
+fn ocean_put(outer: &[u8], inner: &[u8]) -> Vec<u8> {
+    let mut out = outer.to_vec();
+    let packed = ocean_pack(inner);
+    let end = OCEAN_DATA + packed.len();
+    if end <= out.len() {
+        out[OCEAN_DATA..end].copy_from_slice(&packed);
+        put16(&mut out, OCEAN_DATA - 2, packed.len() as u16);
+        put16(&mut out, OCEAN_END, end as u16);
+        let sums = ocean_sums(&out, end);
+        put32(&mut out, OCEAN_SUMS, sums[0]);
+        put32(&mut out, OCEAN_SUMS + 4, sums[1]);
+    }
+    out
+}
+
+const WARIO_LEN: usize = 0x404;
+const WARIO_SUM: usize = 8;
+
+fn wario_sum(d: &[u8]) -> u32 {
+    words_sum(&d[..WARIO_LEN]).wrapping_sub(le32(d, WARIO_SUM))
+}
+
+fn wario_open(d: &[u8]) -> Option<Open<'_>> {
+    let ok = matches!(d.len(), 0x8000 | 0x10000) && d.starts_with(b"MIW") && le32(d, 4) == WARIO_LEN as u32 && le32(d, WARIO_SUM) == wario_sum(d);
+    ok.then(|| plain(d, 0, false))?
+}
+
+fn wario_fix(d: &mut Vec<u8>) {
+    let sum = wario_sum(d);
+    put32(d, WARIO_SUM, sum);
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -370,6 +468,22 @@ mod tests {
                 d[ONIMUSHA_HEAD + ONIMUSHA_BAG] = 3;
             }
             DIGIMON_RUMBLE_ARENA_2 => d = vec![0; DIGIMON_SUM + 16],
+            STAR_OCEAN_2 => {
+                d = ps1_block(1, "STAR OCEAN");
+                d[0x200..0x20A].copy_from_slice(b"STAR OCEAN");
+                d[0x218..0x21A].copy_from_slice(b"UU");
+                let mut x = vec![0; OCEAN_LEN];
+                for i in 0..2 {
+                    x[0x1A0 + 0x60 * i] = 1;
+                    x[0x4C4 + 0xD0 * i] = b'A' + i as u8;
+                }
+                d = ocean_put(&d, &x);
+            }
+            WARIOWARE => {
+                d = vec![0; 0x10000];
+                d[..3].copy_from_slice(b"MIW");
+                put16(&mut d, 4, WARIO_LEN as u16);
+            }
             other => panic!("no test save for {other}"),
         }
         let l = LAYOUTS.iter().find(|l| l.kind == kind).unwrap();
@@ -396,7 +510,10 @@ mod tests {
             DYNASTY_WARRIORS_4 => ("/Officers/Zhao Yun/Points", 65_000.into()),
             ACE_COMBAT_ZERO => ("/Pilot/Credits", 9_999_999.into()),
             ONIMUSHA_DOD => ("/Slot 1/Party/Money", 1_000_000.into()),
-            _ => ("/Unlocks/Omnimon", "Yes".into()),
+            DIGIMON_RUMBLE_ARENA_2 => ("/Unlocks/Omnimon", "Yes".into()),
+            STAR_OCEAN_2 => ("/Party/2/Max HP", 4_321.into()),
+            WARIOWARE => ("/Minigames/Sheriff/High score", 1_234.into()),
+            other => panic!("no edit for {other}"),
         }
     }
 

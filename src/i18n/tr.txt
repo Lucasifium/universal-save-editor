@@ -73277,45 +73277,6 @@ Game screen: health, collection points and the hero points of each chapter
 Game screen: level, experience, skill points, skill trees, weapons and skins
 = Oyun ekranı: seviye, deneyim, beceri puanları, beceri ağaçları, silahlar ve görünümler
 
-Game screen: money, every character's level and stats, spells and weapon levels
-= Oyun ekranı: para, her karakterin seviyesi ve özellikleri, büyüler ve silah seviyeleri
-
-Game screen: money, life and magic and gear
-= Oyun ekranı: para, can ve büyü ve ekipman
-
-Game screen: money and every character's level and stats
-= Oyun ekranı: para ve her karakterin seviyesi ve özellikleri
-
-Game screen: unlocked missions and kills and headshots
-= Oyun ekranı: açılmış görevler ve öldürmeler ve kafa vuruşları
-
-Game screen: points, medals and races with each car
-= Oyun ekranı: puanlar, madalyalar ve her arabayla yapılan yarışlar
-
-Game screen: points and medals
-= Oyun ekranı: puanlar ve madalyalar
-
-Game screen: money, every character's level and stats, gear and items
-= Oyun ekranı: para, her karakterin seviyesi ve özellikleri, ekipman ve eşyalar
-
-Game screen: money, every character's level and stats, skills and items
-= Oyun ekranı: para, her karakterin seviyesi ve özellikleri, yetenekler ve eşyalar
-
-Game screen: money, health and items
-= Oyun ekranı: para, sağlık ve eşyalar
-
-Game screen: every officer's stats and weapon experience
-= Oyun ekranı: her subayın özellikleri ve silah deneyimi
-
-Game screen: money, aircraft and special weapons
-= Oyun ekranı: para, uçaklar ve özel silahlar
-
-Game screen: money, weapons and items
-= Oyun ekranı: para, silahlar ve eşyalar
-
-Game screen: characters and arenas
-= Oyun ekranı: karakterler ve arenalar
-
 Gilded falcons
 = Yaldızlı şahinler
 
@@ -73409,9 +73370,6 @@ MOMO
 Jr.
 = Jr.
 
-Amaterasu
-= Amaterasu
-
 Break limit
 = Break sınırı
 
@@ -73435,3 +73393,96 @@ Level 3 max
 
 Level 4 max
 = Seviye 4 maks.
+
+Fol
+= Fol
+
+I-B
+= I-B
+
+I-A
+= I-A
+
+R
+= R
+
+Mixes
+= Karışımlar
+
+Two-player games
+= İki kişilik oyunlar
+
+Minigames
+= Mini oyunlar
+
+Microgames
+= Mikro oyunlar
+
+Prize money won
+= Kazanılan para ödülü
+
+Bonus cars
+= Bonus arabalar
+
+Test {0}
+= Test {0}
+
+Score 1
+= Skor 1
+
+Score 2
+= Skor 2
+
+Score 3
+= Skor 3
+
+Game screen: money, every character's level and stats, spells, weapon levels
+= Oyun ekranı: para, her karakterin seviyesi ve özellikleri, büyüler, silah seviyeleri
+
+Game screen: money, life and magic, gear
+= Oyun ekranı: para, can ve büyü, ekipman
+
+Game screen: money, every character's level and stats
+= Oyun ekranı: para, her karakterin seviyesi ve özellikleri
+
+Game screen: unlocked missions, kills and headshots
+= Oyun ekranı: açılmış görevler, öldürmeler ve kafa vuruşları
+
+Game screen: points, medals and races with each car
+= Oyun ekranı: puanlar, madalyalar ve her arabayla yapılan yarışlar
+
+Game screen: points and medals
+= Oyun ekranı: puanlar ve madalyalar
+
+Game screen: money, every character's level and stats, gear, items
+= Oyun ekranı: para, her karakterin seviyesi ve özellikleri, ekipman, eşyalar
+
+Game screen: money, every character's level and stats, skills, items
+= Oyun ekranı: para, her karakterin seviyesi ve özellikleri, yetenekler, eşyalar
+
+Game screen: money, health and items
+= Oyun ekranı: para, sağlık ve eşyalar
+
+Game screen: every officer's stats and weapon experience
+= Oyun ekranı: her subayın özellikleri ve silah deneyimi
+
+Game screen: money, aircraft and special weapons
+= Oyun ekranı: para, uçaklar ve özel silahlar
+
+Game screen: money, weapons and items
+= Oyun ekranı: para, silahlar ve eşyalar
+
+Game screen: characters and arenas
+= Oyun ekranı: karakterler ve arenalar
+
+Game screen: money, every character's level and stats, skills
+= Oyun ekranı: para, her karakterin seviyesi ve özellikleri, yetenekler
+
+Game screen: unlocked stages, microgames and minigames, high scores
+= Oyun ekranı: açılmış bölümler, mikro oyunlar ve mini oyunlar, en yüksek skorlar
+
+Game screen: credits, the medal of every license test and the cars in the garage
+= Oyun ekranı: krediler, her lisans testinin madalyası ve garajdaki arabalar
+
+Game screen: money, every unit's level and stats, weapon ranks, equipment, the convoy
+= Oyun ekranı: para, her birimin seviyesi ve özellikleri, silah rütbeleri, ekipman, konvoy

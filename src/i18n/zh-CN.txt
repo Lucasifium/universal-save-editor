@@ -73273,45 +73273,6 @@ Game screen: health, collection points and the hero points of each chapter
 Game screen: level, experience, skill points, skill trees, weapons and skins
 = 游戏界面：等级、经验、技能点、技能树、武器和外观
 
-Game screen: money, every character's level and stats, spells and weapon levels
-= 游戏界面：金钱、每个角色的等级和属性、法术和武器等级
-
-Game screen: money, life and magic and gear
-= 游戏界面：金钱、生命和魔力和装备
-
-Game screen: money and every character's level and stats
-= 游戏界面：金钱和每个角色的等级和属性
-
-Game screen: unlocked missions and kills and headshots
-= 游戏界面：已解锁的任务和击杀数和爆头数
-
-Game screen: points, medals and races with each car
-= 游戏界面：点数、奖牌和每辆车的比赛次数
-
-Game screen: points and medals
-= 游戏界面：点数和奖牌
-
-Game screen: money, every character's level and stats, gear and items
-= 游戏界面：金钱、每个角色的等级和属性、装备和物品
-
-Game screen: money, every character's level and stats, skills and items
-= 游戏界面：金钱、每个角色的等级和属性、技能和物品
-
-Game screen: money, health and items
-= 游戏界面：金钱、生命值和物品
-
-Game screen: every officer's stats and weapon experience
-= 游戏界面：每名武将的属性和武器经验
-
-Game screen: money, aircraft and special weapons
-= 游戏界面：金钱、飞机和特殊武器
-
-Game screen: money, weapons and items
-= 游戏界面：金钱、武器和物品
-
-Game screen: characters and arenas
-= 游戏界面：角色和竞技场
-
 Gilded falcons
 = 镀金猎鹰
 
@@ -73405,9 +73366,6 @@ MOMO
 Jr.
 = Jr.
 
-Amaterasu
-= Amaterasu
-
 Break limit
 = Break 上限
 
@@ -73431,3 +73389,96 @@ Level 3 max
 
 Level 4 max
 = 4 级上限
+
+Fol
+= Fol
+
+I-B
+= I-B
+
+I-A
+= I-A
+
+R
+= R
+
+Mixes
+= 混合关卡
+
+Two-player games
+= 双人游戏
+
+Minigames
+= 小游戏
+
+Microgames
+= 微游戏
+
+Prize money won
+= 获得的奖金
+
+Bonus cars
+= 奖励车辆
+
+Test {0}
+= 测试 {0}
+
+Score 1
+= 得分 1
+
+Score 2
+= 得分 2
+
+Score 3
+= 得分 3
+
+Game screen: money, every character's level and stats, spells, weapon levels
+= 游戏界面：金钱、每个角色的等级和属性、法术、武器等级
+
+Game screen: money, life and magic, gear
+= 游戏界面：金钱、生命和魔力、装备
+
+Game screen: money, every character's level and stats
+= 游戏界面：金钱、每个角色的等级和属性
+
+Game screen: unlocked missions, kills and headshots
+= 游戏界面：已解锁的任务、击杀数和爆头数
+
+Game screen: points, medals and races with each car
+= 游戏界面：点数、奖牌和每辆车的比赛次数
+
+Game screen: points and medals
+= 游戏界面：点数和奖牌
+
+Game screen: money, every character's level and stats, gear, items
+= 游戏界面：金钱、每个角色的等级和属性、装备、物品
+
+Game screen: money, every character's level and stats, skills, items
+= 游戏界面：金钱、每个角色的等级和属性、技能、物品
+
+Game screen: money, health and items
+= 游戏界面：金钱、生命值和物品
+
+Game screen: every officer's stats and weapon experience
+= 游戏界面：每名武将的属性和武器经验
+
+Game screen: money, aircraft and special weapons
+= 游戏界面：金钱、飞机和特殊武器
+
+Game screen: money, weapons and items
+= 游戏界面：金钱、武器和物品
+
+Game screen: characters and arenas
+= 游戏界面：角色和竞技场
+
+Game screen: money, every character's level and stats, skills
+= 游戏界面：金钱、每个角色的等级和属性、技能
+
+Game screen: unlocked stages, microgames and minigames, high scores
+= 游戏界面：已解锁的关卡、微游戏和小游戏、最高分
+
+Game screen: credits, the medal of every license test and the cars in the garage
+= 游戏界面：金钱、每项驾照测试的奖牌和车库里的汽车
+
+Game screen: money, every unit's level and stats, weapon ranks, equipment, the convoy
+= 游戏界面：金钱、每个单位的等级和属性、武器熟练度、装备、运输队

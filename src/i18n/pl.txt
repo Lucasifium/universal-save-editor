@@ -73280,45 +73280,6 @@ Game screen: health, collection points and the hero points of each chapter
 Game screen: level, experience, skill points, skill trees, weapons and skins
 = Ekran gry: poziom, doświadczenie, punkty i drzewka umiejętności, broń i skórki
 
-Game screen: money, every character's level and stats, spells and weapon levels
-= Ekran gry: pieniądze, poziom i statystyki każdej postaci, zaklęcia i poziomy broni
-
-Game screen: money, life and magic and gear
-= Ekran gry: pieniądze, życie i magia i ekwipunek
-
-Game screen: money and every character's level and stats
-= Ekran gry: pieniądze i poziom i statystyki każdej postaci
-
-Game screen: unlocked missions and kills and headshots
-= Ekran gry: odblokowane misje i zabici wrogowie i strzały w głowę
-
-Game screen: points, medals and races with each car
-= Ekran gry: punkty, medale i wyścigi każdym autem
-
-Game screen: points and medals
-= Ekran gry: punkty i medale
-
-Game screen: money, every character's level and stats, gear and items
-= Ekran gry: pieniądze, poziom i statystyki każdej postaci, ekwipunek i przedmioty
-
-Game screen: money, every character's level and stats, skills and items
-= Ekran gry: pieniądze, poziom i statystyki każdej postaci, umiejętności i przedmioty
-
-Game screen: money, health and items
-= Ekran gry: pieniądze, zdrowie i przedmioty
-
-Game screen: every officer's stats and weapon experience
-= Ekran gry: statystyki każdego oficera i doświadczenie broni
-
-Game screen: money, aircraft and special weapons
-= Ekran gry: pieniądze, samoloty i broń specjalna
-
-Game screen: money, weapons and items
-= Ekran gry: pieniądze, broń i przedmioty
-
-Game screen: characters and arenas
-= Ekran gry: postacie i areny
-
 Gilded falcons
 = Złote sokoły
 
@@ -73412,9 +73373,6 @@ MOMO
 Jr.
 = Jr.
 
-Amaterasu
-= Amaterasu
-
 Break limit
 = Limit przełamania
 
@@ -73438,3 +73396,96 @@ Level 3 max
 
 Level 4 max
 = Maks. poziom 4
+
+Fol
+= Fol
+
+I-B
+= I-B
+
+I-A
+= I-A
+
+R
+= R
+
+Mixes
+= Miksy
+
+Two-player games
+= Gry dla dwóch osób
+
+Minigames
+= Minigry
+
+Microgames
+= Mikrogry
+
+Prize money won
+= Wygrane nagrody pieniężne
+
+Bonus cars
+= Samochody bonusowe
+
+Test {0}
+= Test {0}
+
+Score 1
+= Wynik 1
+
+Score 2
+= Wynik 2
+
+Score 3
+= Wynik 3
+
+Game screen: money, every character's level and stats, spells, weapon levels
+= Ekran gry: pieniądze, poziom i statystyki każdej postaci, zaklęcia, poziomy broni
+
+Game screen: money, life and magic, gear
+= Ekran gry: pieniądze, życie i magia, ekwipunek
+
+Game screen: money, every character's level and stats
+= Ekran gry: pieniądze, poziom i statystyki każdej postaci
+
+Game screen: unlocked missions, kills and headshots
+= Ekran gry: odblokowane misje, zabici wrogowie i strzały w głowę
+
+Game screen: points, medals and races with each car
+= Ekran gry: punkty, medale i wyścigi każdym autem
+
+Game screen: points and medals
+= Ekran gry: punkty i medale
+
+Game screen: money, every character's level and stats, gear, items
+= Ekran gry: pieniądze, poziom i statystyki każdej postaci, ekwipunek, przedmioty
+
+Game screen: money, every character's level and stats, skills, items
+= Ekran gry: pieniądze, poziom i statystyki każdej postaci, umiejętności, przedmioty
+
+Game screen: money, health and items
+= Ekran gry: pieniądze, zdrowie i przedmioty
+
+Game screen: every officer's stats and weapon experience
+= Ekran gry: statystyki każdego oficera i doświadczenie broni
+
+Game screen: money, aircraft and special weapons
+= Ekran gry: pieniądze, samoloty i broń specjalna
+
+Game screen: money, weapons and items
+= Ekran gry: pieniądze, broń i przedmioty
+
+Game screen: characters and arenas
+= Ekran gry: postacie i areny
+
+Game screen: money, every character's level and stats, skills
+= Ekran gry: pieniądze, poziom i statystyki każdej postaci, umiejętności
+
+Game screen: unlocked stages, microgames and minigames, high scores
+= Ekran gry: odblokowane etapy, mikrogry i minigry, rekordy
+
+Game screen: credits, the medal of every license test and the cars in the garage
+= Ekran gry: kredyty, medal za każdy test licencyjny i samochody w garażu
+
+Game screen: money, every unit's level and stats, weapon ranks, equipment, the convoy
+= Ekran gry: pieniądze, poziom i statystyki każdej jednostki, rangi broni, ekwipunek, konwój

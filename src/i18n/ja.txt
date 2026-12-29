@@ -73278,45 +73278,6 @@ Game screen: health, collection points and the hero points of each chapter
 Game screen: level, experience, skill points, skill trees, weapons and skins
 = ゲーム画面：レベル、経験値、スキルポイント、スキルツリー、武器、スキン
 
-Game screen: money, every character's level and stats, spells and weapon levels
-= ゲーム画面：お金、全キャラクターのレベルと能力値、呪文、武器レベル
-
-Game screen: money, life and magic and gear
-= ゲーム画面：お金、ライフと魔力、装備
-
-Game screen: money and every character's level and stats
-= ゲーム画面：お金、全キャラクターのレベルと能力値
-
-Game screen: unlocked missions and kills and headshots
-= ゲーム画面：解放済みのミッション、キル数とヘッドショット数
-
-Game screen: points, medals and races with each car
-= ゲーム画面：ポイント、メダル、車ごとのレース数
-
-Game screen: points and medals
-= ゲーム画面：ポイント、メダル
-
-Game screen: money, every character's level and stats, gear and items
-= ゲーム画面：お金、全キャラクターのレベルと能力値、装備、アイテム
-
-Game screen: money, every character's level and stats, skills and items
-= ゲーム画面：お金、全キャラクターのレベルと能力値、スキル、アイテム
-
-Game screen: money, health and items
-= ゲーム画面：お金、体力、アイテム
-
-Game screen: every officer's stats and weapon experience
-= ゲーム画面：全武将の能力値、武器の経験値
-
-Game screen: money, aircraft and special weapons
-= ゲーム画面：お金、機体、特殊兵装
-
-Game screen: money, weapons and items
-= ゲーム画面：お金、武器、アイテム
-
-Game screen: characters and arenas
-= ゲーム画面：キャラクターとアリーナ
-
 Gilded falcons
 = 金のハヤブサ
 
@@ -73410,9 +73371,6 @@ MOMO
 Jr.
 = Jr.
 
-Amaterasu
-= Amaterasu
-
 Break limit
 = ブレイク限界
 
@@ -73436,3 +73394,96 @@ Level 3 max
 
 Level 4 max
 = レベル4最大
+
+Fol
+= Fol
+
+I-B
+= I-B
+
+I-A
+= I-A
+
+R
+= R
+
+Mixes
+= ミックス
+
+Two-player games
+= 2人用ゲーム
+
+Minigames
+= ミニゲーム
+
+Microgames
+= プチゲーム
+
+Prize money won
+= 獲得賞金
+
+Bonus cars
+= プレゼントカー
+
+Test {0}
+= 試験{0}
+
+Score 1
+= スコア1
+
+Score 2
+= スコア2
+
+Score 3
+= スコア3
+
+Game screen: money, every character's level and stats, spells, weapon levels
+= ゲーム画面：お金、全キャラクターのレベルと能力値、呪文、武器レベル
+
+Game screen: money, life and magic, gear
+= ゲーム画面：お金、ライフと魔力、装備
+
+Game screen: money, every character's level and stats
+= ゲーム画面：お金、全キャラクターのレベルと能力値
+
+Game screen: unlocked missions, kills and headshots
+= ゲーム画面：解放済みのミッション、キル数とヘッドショット数
+
+Game screen: points, medals and races with each car
+= ゲーム画面：ポイント、メダル、車ごとのレース数
+
+Game screen: points and medals
+= ゲーム画面：ポイント、メダル
+
+Game screen: money, every character's level and stats, gear, items
+= ゲーム画面：お金、全キャラクターのレベルと能力値、装備、アイテム
+
+Game screen: money, every character's level and stats, skills, items
+= ゲーム画面：お金、全キャラクターのレベルと能力値、スキル、アイテム
+
+Game screen: money, health and items
+= ゲーム画面：お金、体力、アイテム
+
+Game screen: every officer's stats and weapon experience
+= ゲーム画面：全武将の能力値、武器の経験値
+
+Game screen: money, aircraft and special weapons
+= ゲーム画面：お金、機体、特殊兵装
+
+Game screen: money, weapons and items
+= ゲーム画面：お金、武器、アイテム
+
+Game screen: characters and arenas
+= ゲーム画面：キャラクターとアリーナ
+
+Game screen: money, every character's level and stats, skills
+= ゲーム画面：お金、全キャラクターのレベルと能力値、スキル
+
+Game screen: unlocked stages, microgames and minigames, high scores
+= ゲーム画面：解放済みのステージ、プチゲームとミニゲーム、ハイスコア
+
+Game screen: credits, the medal of every license test and the cars in the garage
+= ゲーム画面：クレジット、全ライセンス試験のメダル、ガレージの車
+
+Game screen: money, every unit's level and stats, weapon ranks, equipment, the convoy
+= ゲーム画面：お金、全ユニットのレベルと能力値、武器レベル、装備、輸送隊

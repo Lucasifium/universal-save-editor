@@ -73276,45 +73276,6 @@ Game screen: health, collection points and the hero points of each chapter
 Game screen: level, experience, skill points, skill trees, weapons and skins
 = Экран игры: уровень, опыт, очки и деревья навыков, оружие и облики
 
-Game screen: money, every character's level and stats, spells and weapon levels
-= Экран игры: деньги, уровень и характеристики каждого персонажа, заклинания и уровни оружия
-
-Game screen: money, life and magic and gear
-= Экран игры: деньги, жизнь и магия и снаряжение
-
-Game screen: money and every character's level and stats
-= Экран игры: деньги и уровень и характеристики каждого персонажа
-
-Game screen: unlocked missions and kills and headshots
-= Экран игры: открытые миссии и убийства и выстрелы в голову
-
-Game screen: points, medals and races with each car
-= Экран игры: очки, медали и гонки на каждой машине
-
-Game screen: points and medals
-= Экран игры: очки и медали
-
-Game screen: money, every character's level and stats, gear and items
-= Экран игры: деньги, уровень и характеристики каждого персонажа, снаряжение и предметы
-
-Game screen: money, every character's level and stats, skills and items
-= Экран игры: деньги, уровень и характеристики каждого персонажа, навыки и предметы
-
-Game screen: money, health and items
-= Экран игры: деньги, здоровье и предметы
-
-Game screen: every officer's stats and weapon experience
-= Экран игры: характеристики каждого офицера и опыт оружия
-
-Game screen: money, aircraft and special weapons
-= Экран игры: деньги, самолёты и спецоружие
-
-Game screen: money, weapons and items
-= Экран игры: деньги, оружие и предметы
-
-Game screen: characters and arenas
-= Экран игры: персонажи и арены
-
 Gilded falcons
 = Золочёные соколы
 
@@ -73408,9 +73369,6 @@ MOMO
 Jr.
 = Jr.
 
-Amaterasu
-= Amaterasu
-
 Break limit
 = Предел Break
 
@@ -73434,3 +73392,96 @@ Level 3 max
 
 Level 4 max
 = Макс. уровень 4
+
+Fol
+= Fol
+
+I-B
+= I-B
+
+I-A
+= I-A
+
+R
+= R
+
+Mixes
+= Миксы
+
+Two-player games
+= Игры на двоих
+
+Minigames
+= Мини-игры
+
+Microgames
+= Микроигры
+
+Prize money won
+= Выигранные призовые
+
+Bonus cars
+= Бонусные машины
+
+Test {0}
+= Тест {0}
+
+Score 1
+= Счёт 1
+
+Score 2
+= Счёт 2
+
+Score 3
+= Счёт 3
+
+Game screen: money, every character's level and stats, spells, weapon levels
+= Экран игры: деньги, уровень и характеристики каждого персонажа, заклинания, уровни оружия
+
+Game screen: money, life and magic, gear
+= Экран игры: деньги, жизнь и магия, снаряжение
+
+Game screen: money, every character's level and stats
+= Экран игры: деньги, уровень и характеристики каждого персонажа
+
+Game screen: unlocked missions, kills and headshots
+= Экран игры: открытые миссии, убийства и выстрелы в голову
+
+Game screen: points, medals and races with each car
+= Экран игры: очки, медали и гонки на каждой машине
+
+Game screen: points and medals
+= Экран игры: очки и медали
+
+Game screen: money, every character's level and stats, gear, items
+= Экран игры: деньги, уровень и характеристики каждого персонажа, снаряжение, предметы
+
+Game screen: money, every character's level and stats, skills, items
+= Экран игры: деньги, уровень и характеристики каждого персонажа, навыки, предметы
+
+Game screen: money, health and items
+= Экран игры: деньги, здоровье и предметы
+
+Game screen: every officer's stats and weapon experience
+= Экран игры: характеристики каждого офицера и опыт оружия
+
+Game screen: money, aircraft and special weapons
+= Экран игры: деньги, самолёты и спецоружие
+
+Game screen: money, weapons and items
+= Экран игры: деньги, оружие и предметы
+
+Game screen: characters and arenas
+= Экран игры: персонажи и арены
+
+Game screen: money, every character's level and stats, skills
+= Экран игры: деньги, уровень и характеристики каждого персонажа, навыки
+
+Game screen: unlocked stages, microgames and minigames, high scores
+= Экран игры: открытые уровни, микроигры и мини-игры, рекорды
+
+Game screen: credits, the medal of every license test and the cars in the garage
+= Экран игры: кредиты, медаль за каждый лицензионный тест и машины в гараже
+
+Game screen: money, every unit's level and stats, weapon ranks, equipment, the convoy
+= Экран игры: деньги, уровень и характеристики каждого юнита, ранги оружия, снаряжение, обоз

@@ -454,6 +454,7 @@ pub mod kingdom_rush_names;
 pub mod xenonauts;
 pub mod khcom;
 pub mod fe7;
+pub mod gt3;
 pub mod fe9;
 pub mod advancewars;
 pub mod cartsave;
@@ -1442,6 +1443,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if let Some(l) = layouts::LAYOUTS.iter().chain(classic_pc::LAYOUTS).chain(disc_games::LAYOUTS).find(|l| l.looks(d)) {
         if let Ok(t) = l.parse(d) {
+            return Some(t);
+        }
+    }
+    if gt3::looks(d) {
+        if let Ok(t) = gt3::parse(d) {
             return Some(t);
         }
     }
