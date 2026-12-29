@@ -50,6 +50,10 @@ mod mega_man_x8;
 mod moria;
 mod most_wanted_ten;
 mod naruto_storm;
+mod blood_knights;
+mod darkness2;
+mod pvz_replanted;
+mod the_surge;
 mod nascar_heat3;
 mod ninja_gaiden_4;
 mod one_piece_uwr;
@@ -116,6 +120,10 @@ pub const READERS: &[Format] = &[
     (journeyman_project::looks, journeyman_project::parse),
     (king_of_fighters_13::looks, king_of_fighters_13::parse),
     (lands_of_lore::looks, lands_of_lore::parse),
+    (blood_knights::looks, blood_knights::parse),
+    (darkness2::looks, darkness2::parse),
+    (pvz_replanted::looks, pvz_replanted::parse),
+    (the_surge::looks, the_surge::parse),
     (naruto_storm::looks, naruto_storm::parse),
     (little_big_adventure::looks, little_big_adventure::parse),
     (mad_riders::looks, mad_riders::parse),
