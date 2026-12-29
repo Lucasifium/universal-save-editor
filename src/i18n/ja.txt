@@ -76954,6 +76954,15 @@ Shadow Sprint
 save.dat in Documents\\TecmoKoei\\Dynasty Warriors 8\\Savedata. Close the game first.
 = Documents\\TecmoKoei\\Dynasty Warriors 8\\Savedataにあるsave.dat。先にゲームを閉じてください。
 
+Close the emulator first. Health is in eighths of a heart, so 24 is three hearts. Only the first file is shown. The save is kept twice in the file; both copies and the file's check are written.
+= 先にエミュレーターを閉じてください。体力はハート1/8単位なので、24でハート3つです。表示されるのは最初のファイルだけです。セーブはファイル内に2つあり、両方のコピーとファイルのチェックサムが書き込まれます。
+
+An emulator's 8 KiB .sav save. The first file: hearts, magic, rupees, bombs and arrows, the sword, shield, tunic and the items.
+= エミュレーターの8 KiBの.savセーブ。最初のファイル：ハート、魔力、ルピー、バクダンと矢、剣、盾、服、アイテム。
+
+Game screen: hearts, magic, rupees, bombs, arrows and items of the first file
+= ゲーム画面：最初のファイルのハート、魔力、ルピー、バクダン、矢、アイテム
+
 Ankhs
 = アンク
 
@@ -77211,3 +77220,17 @@ Knowledge points
 
 Fiona
 = フィオナ
+
+# src/fmt/pc/naruto_storm.rs
+
+storm3.s or storm3trilogy.S from Steam\userdata\<account>\234670\remote. Your Ryo. Close the game first.
+= Steam\userdata\<account>\234670\remote の storm3.s または storm3trilogy.S。所持金（両）。先にゲームを終了してください。
+
+stormr.s from Steam\userdata\<account>\272510\remote. Your Ryo and medals. Close the game first.
+= Steam\userdata\<account>\272510\remote の stormr.s。所持金（両）とメダル。先にゲームを終了してください。
+
+Game screen: Ryo
+= ゲーム画面: 両
+
+Game screen: Ryo and medals
+= ゲーム画面: 両とメダル
