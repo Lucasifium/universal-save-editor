@@ -71783,6 +71783,156 @@ Game screen: Originite and runs played
 Game screen: crystals and deaths, in total and by zone
 = Oyun ekranı: kristaller ve ölümler, toplam ve bölgeye göre
 
+Game screen: the experience of each god
+= Oyun ekranı: her tanrının deneyimi
+
+profile from <install folder>\\Thea_Data\\Saves\\<number>. The experience of each god. Close the game first.
+= <install folder>\Thea_Data\Saves\<number> içindeki profile. Her tanrının deneyimi. Önce oyunu kapat.
+
+Game screen: skill levels and how many of each item the backpack holds
+= Oyun ekranı: yetenek seviyeleri ve sırt çantasındaki her eşyanın sayısı
+
+Player.byte from Documents\\TheWildEight. Skill levels and how many of each item the backpack holds. Close the game first.
+= Documents\TheWildEight içindeki Player.byte. Yetenek seviyeleri ve sırt çantasındaki her eşyanın sayısı. Önce oyunu kapat.
+
+Game screen: which Magicks each player has learned
+= Oyun ekranı: her oyuncunun öğrendiği büyüler
+
+campaign.sav from <install folder>\\SaveData. Which Magicks each player has learned. Close the game first.
+= <install folder>\SaveData içindeki campaign.sav. Her oyuncunun öğrendiği büyüler. Önce oyunu kapat.
+
+PROFILE<number>.sav. Points. Close the game first.
+= PROFILE<number>.sav. Puanlar. Önce oyunu kapat.
+
+A .sdb file. Points. Close the game first.
+= Bir .sdb dosyası. Puanlar. Önce oyunu kapat.
+
+Game screen: experience
+= Oyun ekranı: deneyim
+
+pc.pro from MadRiders\\out\\profiles. Experience. Close the game first.
+= MadRiders\out\profiles içindeki pc.pro. Deneyim. Önce oyunu kapat.
+
+Game screen: berries
+= Oyun ekranı: belli
+
+user<slot>_save_data.bin from %LOCALAPPDATA%\\BANDAI NAMCO Entertainment\\OP Unlimited World Red\\<account>. Berries. Close the game first.
+= %LOCALAPPDATA%\BANDAI NAMCO Entertainment\OP Unlimited World Red\<account> içindeki user<slot>_save_data.bin. Belli. Önce oyunu kapat.
+
+Game screen: the mementos found, and whether the story is finished
+= Oyun ekranı: bulunan hatıralar ve hikâyenin bitip bitmediği
+
+Persistent.gs from AppData\\LocalLow\\nomada studio\\GRIS\\<account>. The mementos found, and whether the story is finished. Close the game first.
+= AppData\LocalLow\nomada studio\GRIS\<account> içindeki Persistent.gs. Bulunan hatıralar ve hikâyenin bitip bitmediği. Önce oyunu kapat.
+
+Game screen: attributes, shards and talent points
+= Oyun ekranı: nitelikler, parçalar ve yetenek puanları
+
+player.sav, inventory.sav. Attributes, shards and talent points. Close the game first.
+= player.sav, inventory.sav. Nitelikler, parçalar ve yetenek puanları. Önce oyunu kapat.
+
+Game screen: requisition, unopened packs, and the level and experience of each marine
+= Oyun ekranı: ikmal puanı, açılmamış paketler ve her askerin seviyesi ile deneyimi
+
+dw_metagame.save from %LOCALAPPDATA%\\DeathwatchGame\\Saved\\SaveGames. Requisition, unopened packs, and the level and experience of each marine. Close the game first.
+= %LOCALAPPDATA%\DeathwatchGame\Saved\SaveGames içindeki dw_metagame.save. Ikmal puanı, açılmamış paketler ve her askerin seviyesi ile deneyimi. Önce oyunu kapat.
+
+Game screen: skill points and experience
+= Oyun ekranı: yetenek puanları ve deneyim
+
+PlayerSave.sav from %LOCALAPPDATA%\\TheAdmin\\Saved\\SaveGames. Skill points and experience. Close the game first.
+= %LOCALAPPDATA%\TheAdmin\Saved\SaveGames içindeki PlayerSave.sav. Yetenek puanları ve deneyim. Önce oyunu kapat.
+
+Game screen: the money of each city
+= Oyun ekranı: her şehrin parası
+
+ProfileInfo_0.nut from %APPDATA%\\Virtual City. The money of each city. Close the game first.
+= %APPDATA%\Virtual City içindeki ProfileInfo_0.nut. Her şehrin parası. Önce oyunu kapat.
+
+Gods
+= Tanrılar
+
+Kill team
+= Avcı timi
+
+Straw Hats
+= Hasır Şapkalılar
+
+Requisition
+= İkmal puanı
+
+Unopened packs
+= Açılmamış paketler
+
+Heroic bosses killed
+= Öldürülen kahraman boss sayısı
+
+Phoenix Plumes
+= Anka tüyleri
+
+Talent points spent
+= Harcanan yetenek puanı
+
+Income
+= Gelir
+
+Mementos
+= Hatıralar
+
+Game screen: the stars of each mission
+= Oyun ekranı: her görevin yıldızları
+
+profile.savegame from AppData\\LocalLow\\Kite Games\\Sudden Strike 4\\Profile. The stars of each mission. Close the game first.
+= AppData\LocalLow\Kite Games\Sudden Strike 4\Profile içindeki profile.savegame. Her görevin yıldızları. Önce oyunu kapat.
+
+Game screen: money, and the experience of each character
+= Oyun ekranı: para ve her karakterin deneyimi
+
+savegame<slot>.sav from <install folder>\\Saves. Money, and the experience of each character. Close the game first.
+= <install folder>\Saves içindeki savegame<slot>.sav. Para ve her karakterin deneyimi. Önce oyunu kapat.
+
+Game screen: how many of each item and how much ammunition is carried
+= Oyun ekranı: taşınan her eşyanın sayısı ve cephane
+
+CAREER from <install folder>\\SavedData. How many of each item and how much ammunition is carried. Close the game first.
+= <install folder>\SavedData içindeki CAREER. Taşınan her eşyanın sayısı ve cephane. Önce oyunu kapat.
+
+Game screen: NinjaCoin, weapon EXP and items
+= Oyun ekranı: NinjaCoin, silah deneyimi ve eşyalar
+
+SlotData_<slot>.dat from %LOCALAPPDATA%\\NINJAGAIDEN4. NinjaCoin, weapon EXP and items. Close the game first.
+= %LOCALAPPDATA%\NINJAGAIDEN4 içindeki SlotData_<slot>.dat. NinjaCoin, silah deneyimi ve eşyalar. Önce oyunu kapat.
+
+Game screen: money, experience and items
+= Oyun ekranı: para, deneyim ve eşyalar
+
+fs<slot>.sav. Money, experience and items. Close the game first.
+= fs<slot>.sav. Para, deneyim ve eşyalar. Önce oyunu kapat.
+
+Game screen: the metals of each save slot
+= Oyun ekranı: her kayıt yuvasının metalleri
+
+gamedata.wss. The metals of each save slot. Close the game first.
+= gamedata.wss. Her kayıt yuvasının metalleri. Önce oyunu kapat.
+
+Game screen: money, and the party's HP and MP
+= Oyun ekranı: para, ekibin HP ve MP değerleri
+
+tks<slot>.sav. Money, and the party's HP and MP. Close the game first.
+= tks<slot>.sav. Para, ekibin HP ve MP değerleri. Önce oyunu kapat.
+
+Gris
+= Gris
+
+NinjaCoin
+= NinjaCoin
+
+Sorun
+= Sorun
+
+Admin
+= Yönetici
+
 The PlayStation 2 save.
 = PlayStation 2 kaydı.
 

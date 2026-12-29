@@ -803,6 +803,7 @@ pub mod world_in_conflict;
 pub mod red_faction;
 pub mod mdk;
 pub mod pariah;
+mod pc;
 pub mod moh_airborne;
 pub mod sof;
 pub mod daikatana;
@@ -2294,7 +2295,7 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             }
         }
     }
-    for (looks, parse) in CLASSICS.into_iter().chain(ADVENTURES.iter().copied()) {
+    for (looks, parse) in CLASSICS.into_iter().chain(ADVENTURES.iter().copied()).chain(pc::READERS.iter().copied()) {
         if looks(d) {
             if let Ok(t) = parse(d) {
                 return Some(t);

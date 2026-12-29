@@ -71779,6 +71779,156 @@ Game screen: Originite and runs played
 Game screen: crystals and deaths, in total and by zone
 = 游戏界面：水晶和死亡次数（总计与分区）
 
+Game screen: the experience of each god
+= 游戏界面：每位神祇的经验值
+
+profile from <install folder>\\Thea_Data\\Saves\\<number>. The experience of each god. Close the game first.
+= <install folder>\Thea_Data\Saves\<number> 中的 profile。每位神祇的经验值。请先关闭游戏。
+
+Game screen: skill levels and how many of each item the backpack holds
+= 游戏界面：技能等级和背包中每种物品的数量
+
+Player.byte from Documents\\TheWildEight. Skill levels and how many of each item the backpack holds. Close the game first.
+= Documents\TheWildEight 中的 Player.byte。技能等级和背包中每种物品的数量。请先关闭游戏。
+
+Game screen: which Magicks each player has learned
+= 游戏界面：每位玩家学会的魔法
+
+campaign.sav from <install folder>\\SaveData. Which Magicks each player has learned. Close the game first.
+= <install folder>\SaveData 中的 campaign.sav。每位玩家学会的魔法。请先关闭游戏。
+
+PROFILE<number>.sav. Points. Close the game first.
+= PROFILE<number>.sav。点数。请先关闭游戏。
+
+A .sdb file. Points. Close the game first.
+= .sdb 文件。点数。请先关闭游戏。
+
+Game screen: experience
+= 游戏界面：经验值
+
+pc.pro from MadRiders\\out\\profiles. Experience. Close the game first.
+= MadRiders\out\profiles 中的 pc.pro。经验值。请先关闭游戏。
+
+Game screen: berries
+= 游戏界面：贝里
+
+user<slot>_save_data.bin from %LOCALAPPDATA%\\BANDAI NAMCO Entertainment\\OP Unlimited World Red\\<account>. Berries. Close the game first.
+= %LOCALAPPDATA%\BANDAI NAMCO Entertainment\OP Unlimited World Red\<account> 中的 user<slot>_save_data.bin。贝里。请先关闭游戏。
+
+Game screen: the mementos found, and whether the story is finished
+= 游戏界面：找到的纪念物，以及故事是否完成
+
+Persistent.gs from AppData\\LocalLow\\nomada studio\\GRIS\\<account>. The mementos found, and whether the story is finished. Close the game first.
+= AppData\LocalLow\nomada studio\GRIS\<account> 中的 Persistent.gs。找到的纪念物，以及故事是否完成。请先关闭游戏。
+
+Game screen: attributes, shards and talent points
+= 游戏界面：属性、碎片和天赋点
+
+player.sav, inventory.sav. Attributes, shards and talent points. Close the game first.
+= player.sav, inventory.sav。属性、碎片和天赋点。请先关闭游戏。
+
+Game screen: requisition, unopened packs, and the level and experience of each marine
+= 游戏界面：征用点、未开启的卡包，以及每名战士的等级和经验值
+
+dw_metagame.save from %LOCALAPPDATA%\\DeathwatchGame\\Saved\\SaveGames. Requisition, unopened packs, and the level and experience of each marine. Close the game first.
+= %LOCALAPPDATA%\DeathwatchGame\Saved\SaveGames 中的 dw_metagame.save。征用点、未开启的卡包，以及每名战士的等级和经验值。请先关闭游戏。
+
+Game screen: skill points and experience
+= 游戏界面：技能点和经验值
+
+PlayerSave.sav from %LOCALAPPDATA%\\TheAdmin\\Saved\\SaveGames. Skill points and experience. Close the game first.
+= %LOCALAPPDATA%\TheAdmin\Saved\SaveGames 中的 PlayerSave.sav。技能点和经验值。请先关闭游戏。
+
+Game screen: the money of each city
+= 游戏界面：每座城市的资金
+
+ProfileInfo_0.nut from %APPDATA%\\Virtual City. The money of each city. Close the game first.
+= %APPDATA%\Virtual City 中的 ProfileInfo_0.nut。每座城市的资金。请先关闭游戏。
+
+Gods
+= 神祇
+
+Kill team
+= 杀戮小队
+
+Straw Hats
+= 草帽一伙
+
+Requisition
+= 征用点
+
+Unopened packs
+= 未开启的卡包
+
+Heroic bosses killed
+= 击败的英雄级首领
+
+Phoenix Plumes
+= 凤凰羽毛
+
+Talent points spent
+= 已用天赋点
+
+Income
+= 收入
+
+Mementos
+= 纪念物
+
+Game screen: the stars of each mission
+= 游戏界面：每个任务的星级
+
+profile.savegame from AppData\\LocalLow\\Kite Games\\Sudden Strike 4\\Profile. The stars of each mission. Close the game first.
+= AppData\LocalLow\Kite Games\Sudden Strike 4\Profile 中的 profile.savegame。每个任务的星级。请先关闭游戏。
+
+Game screen: money, and the experience of each character
+= 游戏界面：金钱和每个角色的经验值
+
+savegame<slot>.sav from <install folder>\\Saves. Money, and the experience of each character. Close the game first.
+= <install folder>\Saves 中的 savegame<slot>.sav。金钱和每个角色的经验值。请先关闭游戏。
+
+Game screen: how many of each item and how much ammunition is carried
+= 游戏界面：携带的每种物品数量和弹药
+
+CAREER from <install folder>\\SavedData. How many of each item and how much ammunition is carried. Close the game first.
+= <install folder>\SavedData 中的 CAREER。携带的每种物品数量和弹药。请先关闭游戏。
+
+Game screen: NinjaCoin, weapon EXP and items
+= 游戏界面：忍者币、武器经验值和道具
+
+SlotData_<slot>.dat from %LOCALAPPDATA%\\NINJAGAIDEN4. NinjaCoin, weapon EXP and items. Close the game first.
+= %LOCALAPPDATA%\NINJAGAIDEN4 中的 SlotData_<slot>.dat。忍者币、武器经验值和道具。请先关闭游戏。
+
+Game screen: money, experience and items
+= 游戏界面：金钱、经验值和物品
+
+fs<slot>.sav. Money, experience and items. Close the game first.
+= fs<slot>.sav。金钱、经验值和物品。请先关闭游戏。
+
+Game screen: the metals of each save slot
+= 游戏界面：每个存档位的金属
+
+gamedata.wss. The metals of each save slot. Close the game first.
+= gamedata.wss。每个存档位的金属。请先关闭游戏。
+
+Game screen: money, and the party's HP and MP
+= 游戏界面：金钱、队伍的 HP 和 MP
+
+tks<slot>.sav. Money, and the party's HP and MP. Close the game first.
+= tks<slot>.sav。金钱、队伍的 HP 和 MP。请先关闭游戏。
+
+Gris
+= Gris
+
+NinjaCoin
+= NinjaCoin
+
+Sorun
+= Sorun
+
+Admin
+= 管理员
+
 The PlayStation 2 save.
 = PlayStation 2 存档。
 
