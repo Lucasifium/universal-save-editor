@@ -222,8 +222,7 @@ impl Table {
         // What the first part says about the whole save goes for the others too.
         let (kind, sizes, big, mask, cipher) = main.map_or(("", vec![], false, 0, None), |m| (m.kind, m.sizes.clone(), m.big, m.mask, m.cipher));
         let text = if main.is_some() { text.split_once('\n')?.1 } else { text };
-        let mut t = Table { kind, text, sizes, big, slots: None, number, used: None, mask, copy: None, checks: vec![], sums: vec![], skip: 0..0 };
-        let mut t = Table { kind, text, sizes, big, slots: None, number, used: None, mask, cipher, copy: None, checks: vec![], sums: vec![] };
+        let mut t = Table { kind, text, sizes, big, slots: None, number, used: None, mask, cipher, copy: None, checks: vec![], sums: vec![], skip: 0..0 };
         for line in text.lines().filter_map(|l| l.strip_prefix('!')) {
             let f: Vec<&'static str> = line.split('|').collect();
             let h = |i: usize| hex(f.get(i).copied());
