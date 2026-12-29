@@ -81,7 +81,7 @@ fn new_head(head: &[u8], game: u8, file: u8, body: &[u8]) -> Result<Vec<u8>, Str
         _ => return Ok(head.to_vec()),
     };
     let now = if campus {
-        let v = rmpv::decode::read_value(&mut &*body).map_err(|e| e.to_string())?;
+        let v = super::msgpack::read(&mut &*body).map_err(|e| e.to_string())?;
         entry(&v, name).and_then(M::as_i64)
     } else if file == b'l' {
         level_balance(body)
@@ -89,7 +89,7 @@ fn new_head(head: &[u8], game: u8, file: u8, body: &[u8]) -> Result<Vec<u8>, Str
         number_after(body, name)
     };
     let now = now.ok_or("the save's money can't be read")?;
-    let mut v = rmpv::decode::read_value(&mut &*head).map_err(|e| e.to_string())?;
+    let mut v = super::msgpack::read(&mut &*head).map_err(|e| e.to_string())?;
     let slot = match &mut v {
         M::Array(a) if !campus => a.get_mut(place),
         v => head_entry(v, name),
