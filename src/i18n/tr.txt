@@ -73277,6 +73277,219 @@ Game screen: health, collection points and the hero points of each chapter
 Game screen: level, experience, skill points, skill trees, weapons and skins
 = Oyun ekranı: seviye, deneyim, beceri puanları, beceri ağaçları, silahlar ve görünümler
 
+The PlayStation 2 save.
+= PlayStation 2 kaydı.
+
+rksys.dat, as an emulator keeps it.
+= Bir emülatörün sakladığı hâliyle rksys.dat.
+
+The .sav file of an emulator or flash cart.
+= Bir emülatörün veya flash kartın .sav dosyası.
+
+Also sold as Ratchet & Clank 2: Locked and Loaded.
+= Ratchet & Clank 2: Locked and Loaded adıyla da satıldı.
+
+Also sold as Ratchet & Clank 3.
+= Ratchet & Clank 3 adıyla da satıldı.
+
+Also sold as Ratchet: Gladiator.
+= Ratchet: Gladiator adıyla da satıldı.
+
+Platinum Bolts
+= Platin Cıvatalar
+
+Titanium Bolts
+= Titanyum Cıvatalar
+
+Dread Points
+= Dread Puanı
+
+Alpha Mods
+= Alfa Modları
+
+Omega Mods
+= Omega Modları
+
+The PlayStation 2 save. A gun's amount is what it is loaded with.
+= PlayStation 2 kaydı. Bir silahın miktarı, içindeki mermi sayısıdır.
+
+Chris
+= Chris
+
+Steve
+= Steve
+
+Wesker
+= Wesker
+
+Smash Points
+= Smash Puanı
+
+The PlayStation 2 save. Medals unlock characters and modes.
+= PlayStation 2 kaydı. Madalyalar karakterleri ve modları açar.
+
+Arcade league
+= Arcade ligi
+
+The PlayStation 2 save. Hidden skaters and the ones you made are listed too.
+= PlayStation 2 kaydı. Gizli kaykaycılar ve kendi yaptıklarınız da listelenir.
+
+Flip speed
+= Flip hızı
+
+Manual balance
+= Manual dengesi
+
+<game id> save folder
+= <game id> kayıt klasörü
+
+RMCE\data\rksys.dat (RMCP or RMCJ for the other regions)
+= RMCE\data\rksys.dat (diğer bölgeler için RMCP veya RMCJ)
+
+Game screen: coins and Power Crystals
+= Oyun ekranı: paralar ve Güç Kristalleri
+
+Game screen: for each license the VR and BR ratings, races and battles won and lost, distance, coins, the cups with their ranks, and the characters and vehicles that are unlocked. Opens the emulator's rksys.dat
+= Oyun ekranı: her ehliyet için VR ve BR puanları, kazanılan ve kaybedilen yarış ve savaşlar, mesafe, paralar, dereceleriyle kupalar ve açılan karakterler ile araçlar. Emülatörün rksys.dat dosyasını açar
+
+Game screen: for each of the three slots lives, coins, score and the Star Coins left to spend
+= Oyun ekranı: üç yuvanın her biri için canlar, paralar, skor ve harcanacak Yıldız Paralar
+
+Game screen: bolts, raritanium, health experience, weapons with their experience, gadgets, ship upgrades, skill points and Platinum Bolts
+= Oyun ekranı: cıvatalar, raritanyum, sağlık deneyimi, deneyimleriyle silahlar, aletler, gemi yükseltmeleri, beceri puanları ve platin cıvatalar
+
+Game screen: bolts, experience, weapons with their experience, gadgets, skill points and Titanium Bolts
+= Oyun ekranı: cıvatalar, deneyim, deneyimleriyle silahlar, aletler, beceri puanları ve titanyum cıvatalar
+
+Game screen: bolts, Dread Points, medals, weapon levels, Alpha and Omega Mods and skill points
+= Oyun ekranı: cıvatalar, Dread puanı, madalyalar, silah seviyeleri, Alfa ve Omega modları ve beceri puanları
+
+Game screen: the health of Claire, Chris, Steve and Wesker, what each of them carries and what is in the item box
+= Oyun ekranı: Claire, Chris, Steve ve Wesker'ın sağlığı, taşıdıkları ve eşya kutusundakiler
+
+Game screen: the smash points left to spend on moves
+= Oyun ekranı: hareketlere harcanabilecek smash puanı
+
+Game screen: the money earned so far, which unlocks drivers and places, and the ten best scores
+= Oyun ekranı: sürücüleri ve yerleri açan şimdiye kadarki kazanç ve en iyi on skor
+
+Game screen: every profile's medals in the arcade league and the challenges, which unlock characters and modes
+= Oyun ekranı: karakterleri ve modları açan, her profilin arcade ligi ve meydan okuma madalyaları
+
+Game screen: the ten stats of every skater, hidden and made ones included
+= Oyun ekranı: gizli ve yapılmış olanlar dahil her kaykaycının on özelliği
+
+Extra Game
+= Ek oyun
+
+Extra Game switches
+= Ek oyun düğmeleri
+
+Mirror Shards
+= Ayna parçaları
+
+Spray paint
+= Sprey boya
+
+Big chests
+= Büyük sandıklar
+
+Bug Frags
+= Bug parçaları
+
+The .gci file of a memory card.
+= Bir hafıza kartının .gci dosyası.
+
+rp_savedata.dat. Slots 4 to 6 belong to New Super Luigi U.
+= rp_savedata.dat. 4 ile 6 arasındaki yuvalar New Super Luigi U'ya aittir.
+
+wiimj2d.sav, as an emulator keeps it.
+= Bir emülatörün sakladığı hâliyle wiimj2d.sav.
+
+Normal exits
+= Normal çıkışlar
+
+Secret exits
+= Gizli çıkışlar
+
+The Cemu emulator's folder
+= Cemu emülatörünün klasörü
+
+SMNE\data\wiimj2d.sav (SMNP or SMNJ for the other regions)
+= SMNE\data\wiimj2d.sav (diğer bölgeler için SMNP veya SMNJ)
+
+Game screen: vitality, the mirror shards, spray paint, music and big chests of each slot
+= Oyun ekranı: her yuvanın canlılığı, ayna parçaları, sprey boyaları, müzikleri ve büyük sandıkları
+
+Game screen: completion, and the stages and switches of the main game and the Extra Game in each slot
+= Oyun ekranı: her yuvada tamamlanma oranı ile ana oyunun ve ek oyunun bölümleri ve düğmeleri
+
+Game screen: Zenny and Bug Frags, in Team ProtoMan and Team Colonel
+= Oyun ekranı: Team ProtoMan ve Team Colonel sürümlerinde zenny ve bug parçaları
+
+Game screen: Zenny and Bug Frags, in Cybeast Gregar and Cybeast Falzar
+= Oyun ekranı: Cybeast Gregar ve Cybeast Falzar sürümlerinde zenny ve bug parçaları
+
+Game screen: health, missiles, power bombs and energy tanks, the beams, visors, suits and other equipment, the twelve artifacts and hard mode of each slot
+= Oyun ekranı: her yuvanın enerjisi, füzeleri, güç bombaları ve enerji tankları, ışınları, vizörleri, zırhları ve diğer ekipmanı, on iki eseri ve zor modu
+
+Game screen: lives, the stored items and the Star Coins of each slot, those of New Super Luigi U included
+= Oyun ekranı: New Super Luigi U dahil her yuvanın canları, saklanan eşyaları ve Yıldız Paraları
+
+Game screen: score, and the lives, coins and power-up of each player, with the Star Coins and exits of all 77 levels
+= Oyun ekranı: skor, her oyuncunun canları, paraları ve güçlendirmesi, 77 bölümün tamamının Yıldız Paraları ve çıkışları
+
+The memory card file of an emulator, or one save taken from it.
+= Bir emülatörün hafıza kartı dosyası veya ondan alınmış tek bir kayıt.
+
+Super Powers
+= Süper Güçler
+
+data0000.bin and the files beside it, taken off the console unlocked.
+= data0000.bin ve yanındaki dosyalar, konsoldan şifresi çözülmüş olarak alınmış hâlleriyle.
+
+Precious Gems
+= Değerli Taşlar
+
+Dragons freed
+= Kurtarılan ejderhalar
+
+Dragon eggs
+= Ejderha yumurtaları
+
+Game screen: lives, the super powers and the crystals of each slot
+= Oyun ekranı: her yuvanın canları, süper güçleri ve kristalleri
+
+Game screen: the gems, freed dragons and dragon eggs of every level
+= Oyun ekranı: her bölümün taşları, kurtarılan ejderhaları ve ejderha yumurtaları
+
+Game screen: Precious Gems and the volumes
+= Oyun ekranı: değerli taşlar ve ses düzeyleri
+
+The Vita3K emulator's folder, or the save taken off the console unlocked with VitaShell
+= Vita3K emülatörünün klasörü veya VitaShell ile konsoldan şifresi çözülerek alınan kayıt
+
+Hang time
+= Havada kalma
+
+The PlayStation 2 save with the options and the pros. Hidden skaters are listed too.
+= Seçenekleri ve profesyonelleri içeren PlayStation 2 kaydı. Gizli kaykaycılar da listededir.
+
+Game screen: the nine stats and stat points of every skater, hidden ones included
+= Oyun ekranı: gizli olanlar dahil her kaykaycının dokuz özelliği ve özellik puanları
+
+Left to spend
+= Harcanabilir
+
+Game screen: the level of all nine characters, their experience and what they have left to spend
+= Oyun ekranı: dokuz karakterin seviyesi, deneyimleri ve harcanabilecek kısmı
+
+Game screen: the Force points earned so far
+= Oyun ekranı: şimdiye kadar kazanılan Güç Puanları
+
+Game screen: the rank and how much of the game is finished
+= Oyun ekranı: rütbe ve oyunun ne kadarının tamamlandığı
+
 crocsworld (title id 010025200FC54000). How many levels are finished in each half, which opens the ones after them. Close the game first.
 = crocsworld (başlık kimliği 010025200FC54000). Her yarıda kaç bölümün bitirildiği; sonrakileri bu açar. Önce oyunu kapatın.
 

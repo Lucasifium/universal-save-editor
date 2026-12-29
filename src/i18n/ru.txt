@@ -73276,6 +73276,219 @@ Game screen: health, collection points and the hero points of each chapter
 Game screen: level, experience, skill points, skill trees, weapons and skins
 = Экран игры: уровень, опыт, очки и деревья навыков, оружие и облики
 
+The PlayStation 2 save.
+= Сохранение для PlayStation 2.
+
+rksys.dat, as an emulator keeps it.
+= rksys.dat в том виде, в каком его хранит эмулятор.
+
+The .sav file of an emulator or flash cart.
+= Файл .sav эмулятора или флеш-картриджа.
+
+Also sold as Ratchet & Clank 2: Locked and Loaded.
+= Продавалась и под названием Ratchet & Clank 2: Locked and Loaded.
+
+Also sold as Ratchet & Clank 3.
+= Продавалась и под названием Ratchet & Clank 3.
+
+Also sold as Ratchet: Gladiator.
+= Продавалась и под названием Ratchet: Gladiator.
+
+Platinum Bolts
+= Платиновые болты
+
+Titanium Bolts
+= Титановые болты
+
+Dread Points
+= Очки Dread
+
+Alpha Mods
+= Альфа-моды
+
+Omega Mods
+= Омега-моды
+
+The PlayStation 2 save. A gun's amount is what it is loaded with.
+= Сохранение для PlayStation 2. Количество у оружия означает заряженные патроны.
+
+Chris
+= Крис
+
+Steve
+= Стив
+
+Wesker
+= Вескер
+
+Smash Points
+= Очки разрушения
+
+The PlayStation 2 save. Medals unlock characters and modes.
+= Сохранение для PlayStation 2. Медали открывают персонажей и режимы.
+
+Arcade league
+= Аркадная лига
+
+The PlayStation 2 save. Hidden skaters and the ones you made are listed too.
+= Сохранение для PlayStation 2. В списке есть и скрытые, и созданные вами скейтеры.
+
+Flip speed
+= Скорость флипов
+
+Manual balance
+= Баланс в мэнуале
+
+<game id> save folder
+= Папка сохранения <game id>
+
+RMCE\data\rksys.dat (RMCP or RMCJ for the other regions)
+= RMCE\data\rksys.dat (RMCP или RMCJ для других регионов)
+
+Game screen: coins and Power Crystals
+= Экран игры: монеты и кристаллы силы
+
+Game screen: for each license the VR and BR ratings, races and battles won and lost, distance, coins, the cups with their ranks, and the characters and vehicles that are unlocked. Opens the emulator's rksys.dat
+= Экран игры: для каждой лицензии рейтинги VR и BR, выигранные и проигранные гонки и битвы, дистанция, монеты, кубки с рангами, открытые персонажи и транспорт. Открывает rksys.dat эмулятора
+
+Game screen: for each of the three slots lives, coins, score and the Star Coins left to spend
+= Экран игры: для каждого из трёх слотов жизни, монеты, очки и неистраченные звёздные монеты
+
+Game screen: bolts, raritanium, health experience, weapons with their experience, gadgets, ship upgrades, skill points and Platinum Bolts
+= Экран игры: болты, раританиум, опыт здоровья, оружие с опытом, гаджеты, улучшения корабля, очки навыков и платиновые болты
+
+Game screen: bolts, experience, weapons with their experience, gadgets, skill points and Titanium Bolts
+= Экран игры: болты, опыт, оружие с опытом, гаджеты, очки навыков и титановые болты
+
+Game screen: bolts, Dread Points, medals, weapon levels, Alpha and Omega Mods and skill points
+= Экран игры: болты, очки Dread, медали, уровни оружия, альфа- и омега-моды и очки навыков
+
+Game screen: the health of Claire, Chris, Steve and Wesker, what each of them carries and what is in the item box
+= Экран игры: здоровье Клэр, Криса, Стива и Вескера, их снаряжение и содержимое ящика
+
+Game screen: the smash points left to spend on moves
+= Экран игры: очки разрушения, которые можно потратить на приёмы
+
+Game screen: the money earned so far, which unlocks drivers and places, and the ten best scores
+= Экран игры: заработанные деньги, которые открывают водителей и места, и десять лучших результатов
+
+Game screen: every profile's medals in the arcade league and the challenges, which unlock characters and modes
+= Экран игры: медали каждого профиля в аркадной лиге и испытаниях, открывающие персонажей и режимы
+
+Game screen: the ten stats of every skater, hidden and made ones included
+= Экран игры: десять характеристик каждого скейтера, включая скрытых и созданных
+
+Extra Game
+= Дополнительная игра
+
+Extra Game switches
+= Переключатели дополнительной игры
+
+Mirror Shards
+= Осколки зеркала
+
+Spray paint
+= Краска-спрей
+
+Big chests
+= Большие сундуки
+
+Bug Frags
+= Фрагменты багов
+
+The .gci file of a memory card.
+= Файл .gci карты памяти.
+
+rp_savedata.dat. Slots 4 to 6 belong to New Super Luigi U.
+= rp_savedata.dat. Слоты с 4 по 6 относятся к New Super Luigi U.
+
+wiimj2d.sav, as an emulator keeps it.
+= wiimj2d.sav в том виде, в каком его хранит эмулятор.
+
+Normal exits
+= Обычные выходы
+
+Secret exits
+= Секретные выходы
+
+The Cemu emulator's folder
+= Папка эмулятора Cemu
+
+SMNE\data\wiimj2d.sav (SMNP or SMNJ for the other regions)
+= SMNE\data\wiimj2d.sav (SMNP или SMNJ для других регионов)
+
+Game screen: vitality, the mirror shards, spray paint, music and big chests of each slot
+= Экран игры: живучесть, осколки зеркала, краска-спрей, музыка и большие сундуки каждого слота
+
+Game screen: completion, and the stages and switches of the main game and the Extra Game in each slot
+= Экран игры: прохождение, уровни и переключатели основной и дополнительной игры в каждом слоте
+
+Game screen: Zenny and Bug Frags, in Team ProtoMan and Team Colonel
+= Экран игры: зенни и фрагменты багов, в Team ProtoMan и Team Colonel
+
+Game screen: Zenny and Bug Frags, in Cybeast Gregar and Cybeast Falzar
+= Экран игры: зенни и фрагменты багов, в Cybeast Gregar и Cybeast Falzar
+
+Game screen: health, missiles, power bombs and energy tanks, the beams, visors, suits and other equipment, the twelve artifacts and hard mode of each slot
+= Экран игры: энергия, ракеты, мощные бомбы и энергобаки, лучи, визоры, костюмы и прочее снаряжение, двенадцать артефактов и сложный режим каждого слота
+
+Game screen: lives, the stored items and the Star Coins of each slot, those of New Super Luigi U included
+= Экран игры: жизни, предметы в запасе и звёздные монеты каждого слота, включая слоты New Super Luigi U
+
+Game screen: score, and the lives, coins and power-up of each player, with the Star Coins and exits of all 77 levels
+= Экран игры: очки, жизни, монеты и усиление каждого игрока, звёздные монеты и выходы всех 77 уровней
+
+The memory card file of an emulator, or one save taken from it.
+= Файл карты памяти эмулятора или одно сохранение из него.
+
+Super Powers
+= Суперспособности
+
+data0000.bin and the files beside it, taken off the console unlocked.
+= data0000.bin и файлы рядом с ним, снятые с консоли без шифрования.
+
+Precious Gems
+= Драгоценные камни
+
+Dragons freed
+= Освобождённые драконы
+
+Dragon eggs
+= Яйца драконов
+
+Game screen: lives, the super powers and the crystals of each slot
+= Экран игры: жизни, суперспособности и кристаллы каждого слота
+
+Game screen: the gems, freed dragons and dragon eggs of every level
+= Экран игры: камни, освобождённые драконы и яйца драконов каждого уровня
+
+Game screen: Precious Gems and the volumes
+= Экран игры: драгоценные камни и громкость
+
+The Vita3K emulator's folder, or the save taken off the console unlocked with VitaShell
+= Папка эмулятора Vita3K или сохранение, снятое с консоли без шифрования через VitaShell
+
+Hang time
+= Время в воздухе
+
+The PlayStation 2 save with the options and the pros. Hidden skaters are listed too.
+= Сохранение PlayStation 2 с настройками и профессионалами. Скрытые скейтеры тоже есть в списке.
+
+Game screen: the nine stats and stat points of every skater, hidden ones included
+= Экран игры: девять характеристик и очки каждого скейтера, включая скрытых
+
+Left to spend
+= Осталось потратить
+
+Game screen: the level of all nine characters, their experience and what they have left to spend
+= Экран игры: уровень всех девяти персонажей, их опыт и сколько его осталось потратить
+
+Game screen: the Force points earned so far
+= Экран игры: заработанные очки Силы
+
+Game screen: the rank and how much of the game is finished
+= Экран игры: ранг и насколько пройдена игра
+
 crocsworld (title id 010025200FC54000). How many levels are finished in each half, which opens the ones after them. Close the game first.
 = crocsworld (title id 010025200FC54000). Сколько уровней пройдено в каждой половине; от этого открываются следующие. Сначала закройте игру.
 

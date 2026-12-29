@@ -1,0 +1,31 @@
+name = "Kirby: Nightmare in Dream Land"
+tab = "Kirby"
+accent = [120, 90, 190]
+kind = "Kirby: Nightmare in Dream Land save"
+markers = []
+subtitle = "The .sav file of an emulator or flash cart."
+
+[[tables]]
+title = "Status"
+path = "/Status"
+cols = [["Slot 1", "/Slot 1"], ["Slot 2", "/Slot 2"], ["Slot 3", "/Slot 3"]]
+
+[[tables]]
+title = "Stages"
+path = "/Stages"
+cols = [["Slot 1", "/Slot 1"], ["Slot 2", "/Slot 2"], ["Slot 3", "/Slot 3"]]
+
+[[tables]]
+title = "Switches"
+path = "/Switches"
+cols = [["Slot 1", "/Slot 1"], ["Slot 2", "/Slot 2"], ["Slot 3", "/Slot 3"]]
+
+[[tables]]
+title = "Extra Game"
+path = "/Extra Game"
+cols = [["Slot 1", "/Slot 1"], ["Slot 2", "/Slot 2"], ["Slot 3", "/Slot 3"]]
+
+[[tables]]
+title = "Extra Game switches"
+path = "/Extra Game switches"
+cols = [["Slot 1", "/Slot 1"], ["Slot 2", "/Slot 2"], ["Slot 3", "/Slot 3"]]
