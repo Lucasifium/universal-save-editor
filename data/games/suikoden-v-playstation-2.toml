@@ -1,0 +1,34 @@
+name = "Suikoden V (PlayStation 2)"
+tab = "Party"
+accent = [60, 110, 180]
+kind = "Suikoden V save"
+markers = ["/Party/Potch", "/Skill ranks"]
+subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change potch, party SP, level and experience of every character, HP, and skill ranks."
+tiles = [
+    ["Potch", "/Party/Potch"],
+]
+
+[[sections]]
+title = "General"
+rows = [
+    ["Potch", "/Party/Potch"],
+    ["Party SP", "/Party/Party SP"],
+]
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+name = []
+cols = [["Level", "/Level"], ["Experience", "/Experience"], ["HP", "/HP"], ["Max HP", "/Max HP"]]
+
+[[tables]]
+title = "Magic"
+path = "/Magic"
+name = []
+cols = [["MP 1", "/MP 1"], ["MP 2", "/MP 2"], ["MP 3", "/MP 3"], ["MP 4", "/MP 4"], ["Max MP 1", "/Max MP 1"], ["Max MP 2", "/Max MP 2"], ["Max MP 3", "/Max MP 3"], ["Max MP 4", "/Max MP 4"]]
+
+[[tables]]
+title = "Skill ranks"
+path = "/Skill ranks"
+name = []
+cols = [["Stamina", "/Stamina"], ["Attack", "/Attack"], ["Defense", "/Defense"], ["Technique", "/Technique"], ["Vitality", "/Vitality"], ["Agility", "/Agility"], ["Magic", "/Magic"], ["Magic defense", "/Magic defense"]]

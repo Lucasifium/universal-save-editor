@@ -1,0 +1,40 @@
+!kind|Suikoden V save
+!size|12128
+!is|368|00
+!is|4c8|01
+!is|628|02
+!is|788|03
+!is|8e8|04
+!is|a48|05
+!is|4828|32
+!is|8ce8|64
+!is|ba48|85
+@rank|0=None|1=E|2=D|3=C|4=B|5=A|6=S|7=SS
+Party>Potch|bc74|u32|0..99999999
+Party>Party SP|bc78|u32|0..999999
+%Characters|368|160|Hero=0|Raja=1|Lucretia=2|Zerase=3|Craig=4|Galleon=5|Boz=6|Nakula=7|Lyon=8|Talgeyl=9|Eresh=10|Dinn=11|Kyle=12|Zegai=13|Isato=14|Belcoot=16|Norma=17|Ax=18|Cathari=19|Georg=20|Ernst=21|Killey=22|Shula=23|Shoon=24|Bernadette=25|Volga=26|Lance=27|Wasil=28|Flail=29|Orok=30|Yoran=31|Wilhelm=33|Mueller=34|Toma=35|Cius=36|Raven=37|Shinro=38|Jeanem=39|Norden=40|Isabel=41|Mathias=42|Rahalm=43|Roog=44|Gunde=45|Bastan=46|Lorelai=47|Goesch=48|Fuwalafuwalu=49|Richard=50|Wabon=51|Luserina=52|Rania=53|Mohsen=54|Silva=55|Murad=56|Gavaya=57|Hazuki=58|Moroon=59|Levi=60|Shigure=61|Sagiri=62|Marina=63|Babbage=64|Haleth=65|Nifsara=66|Yahr=67|Nelis=68|Muroon=69|Alhazred=70|Miakis=72|Sharmista=73|Sorensen=75|Cornelio=76|Viki=77|Josephine=79|Lu=80|Maroon=81|Taylor=82|Oboro=83|Lelei=84|Genoh=85|Meroon=86|Dongo=87|Logg=89|Lun=90|Shun Min=91|Retso=92|Egbert=93|Chuck=94|Byakuren=95|Kisara=96|Nikea=97|Linfa=98|Faylon=99|Faylen=100|Subala=101|Urda=102|Miroon=103|Chisato=104|Takamu=105|Roy=106|Sairoh=107|Euramm=108|Arshtat=109|Ferid=110|Lymsleia=111|Sialeeds=112|Zahhak=113|Alenia=114|Marscal=115|Gizel=116|Dolph=117|Bahram=118|Dilber=119|Salum=120|Childerich=122|Skald=123|Maha=125|Jidanmb=126|Leknaat=127|Raulbel=128|ReMiFa=129|MiFaSo=130|FaSoLa=131|SoLaTi=132|LaTiDo=133
+Level|1|u8|1..99
+Experience|e|u16|0..999
+HP|2|u16|0..999
+Max HP|4|u16|1..999
+%
+%Magic|368|160|Hero=0|Raja=1|Lucretia=2|Zerase=3|Craig=4|Galleon=5|Boz=6|Nakula=7|Lyon=8|Talgeyl=9|Eresh=10|Dinn=11|Kyle=12|Zegai=13|Isato=14|Belcoot=16|Norma=17|Ax=18|Cathari=19|Georg=20|Ernst=21|Killey=22|Shula=23|Shoon=24|Bernadette=25|Volga=26|Lance=27|Wasil=28|Flail=29|Orok=30|Yoran=31|Wilhelm=33|Mueller=34|Toma=35|Cius=36|Raven=37|Shinro=38|Jeanem=39|Norden=40|Isabel=41|Mathias=42|Rahalm=43|Roog=44|Gunde=45|Bastan=46|Lorelai=47|Goesch=48|Fuwalafuwalu=49|Richard=50|Wabon=51|Luserina=52|Rania=53|Mohsen=54|Silva=55|Murad=56|Gavaya=57|Hazuki=58|Moroon=59|Levi=60|Shigure=61|Sagiri=62|Marina=63|Babbage=64|Haleth=65|Nifsara=66|Yahr=67|Nelis=68|Muroon=69|Alhazred=70|Miakis=72|Sharmista=73|Sorensen=75|Cornelio=76|Viki=77|Josephine=79|Lu=80|Maroon=81|Taylor=82|Oboro=83|Lelei=84|Genoh=85|Meroon=86|Dongo=87|Logg=89|Lun=90|Shun Min=91|Retso=92|Egbert=93|Chuck=94|Byakuren=95|Kisara=96|Nikea=97|Linfa=98|Faylon=99|Faylen=100|Subala=101|Urda=102|Miroon=103|Chisato=104|Takamu=105|Roy=106|Sairoh=107|Euramm=108|Arshtat=109|Ferid=110|Lymsleia=111|Sialeeds=112|Zahhak=113|Alenia=114|Marscal=115|Gizel=116|Dolph=117|Bahram=118|Dilber=119|Salum=120|Childerich=122|Skald=123|Maha=125|Jidanmb=126|Leknaat=127|Raulbel=128|ReMiFa=129|MiFaSo=130|FaSoLa=131|SoLaTi=132|LaTiDo=133
+MP 1|6|u8|0..9
+MP 2|7|u8|0..9
+MP 3|8|u8|0..9
+MP 4|9|u8|0..9
+Max MP 1|a|u8|0..9
+Max MP 2|b|u8|0..9
+Max MP 3|c|u8|0..9
+Max MP 4|d|u8|0..9
+%
+%Skill ranks|368|160|Hero=0|Raja=1|Lucretia=2|Zerase=3|Craig=4|Galleon=5|Boz=6|Nakula=7|Lyon=8|Talgeyl=9|Eresh=10|Dinn=11|Kyle=12|Zegai=13|Isato=14|Belcoot=16|Norma=17|Ax=18|Cathari=19|Georg=20|Ernst=21|Killey=22|Shula=23|Shoon=24|Bernadette=25|Volga=26|Lance=27|Wasil=28|Flail=29|Orok=30|Yoran=31|Wilhelm=33|Mueller=34|Toma=35|Cius=36|Raven=37|Shinro=38|Jeanem=39|Norden=40|Isabel=41|Mathias=42|Rahalm=43|Roog=44|Gunde=45|Bastan=46|Lorelai=47|Goesch=48|Fuwalafuwalu=49|Richard=50|Wabon=51|Luserina=52|Rania=53|Mohsen=54|Silva=55|Murad=56|Gavaya=57|Hazuki=58|Moroon=59|Levi=60|Shigure=61|Sagiri=62|Marina=63|Babbage=64|Haleth=65|Nifsara=66|Yahr=67|Nelis=68|Muroon=69|Alhazred=70|Miakis=72|Sharmista=73|Sorensen=75|Cornelio=76|Viki=77|Josephine=79|Lu=80|Maroon=81|Taylor=82|Oboro=83|Lelei=84|Genoh=85|Meroon=86|Dongo=87|Logg=89|Lun=90|Shun Min=91|Retso=92|Egbert=93|Chuck=94|Byakuren=95|Kisara=96|Nikea=97|Linfa=98|Faylon=99|Faylen=100|Subala=101|Urda=102|Miroon=103|Chisato=104|Takamu=105|Roy=106|Sairoh=107|Euramm=108|Arshtat=109|Ferid=110|Lymsleia=111|Sialeeds=112|Zahhak=113|Alenia=114|Marscal=115|Gizel=116|Dolph=117|Bahram=118|Dilber=119|Salum=120|Childerich=122|Skald=123|Maha=125|Jidanmb=126|Leknaat=127|Raulbel=128|ReMiFa=129|MiFaSo=130|FaSoLa=131|SoLaTi=132|LaTiDo=133
+Stamina|59|u8|@rank
+Attack|5a|u8|@rank
+Defense|5b|u8|@rank
+Technique|5c|u8|@rank
+Vitality|5d|u8|@rank
+Agility|5e|u8|@rank
+Magic|5f|u8|@rank
+Magic defense|60|u8|@rank
+%

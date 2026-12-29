@@ -1,0 +1,12 @@
+!kind|Harvest Moon: Friends of Mineral Town save
+!size|10000
+!size|8000
+!slots|4000|2
+!is|0|47424196718fea95
+!is|28|f4340000
+!sum|u32|u8|2c|3520|3520
+!copy|8000|3524
+@bag|2=2|4=4|8=8
+Gold|1ad4|u32|0..99999999
+Lumber|50|u16:0:10|0..999
+Rucksack slots|1c64|u8|@bag

@@ -1,0 +1,61 @@
+!kind|Def Jam Vendetta save
+!size|20c
+!is|0|01000000
+!le|108|u8|1|1|176
+!sum|u32|u32|0|208|208
+General>Money|30|u32|0..999999999
+Fighters>Cruz|108|b0|
+Fighters>Steel|109|b0|
+Fighters>Drake|10a|b0|
+Fighters>Dang|10b|b0|
+Fighters>Arii|10c|b0|
+Fighters>Masa|10d|b0|
+Fighters>Peewee|10e|b0|
+Fighters>Peewee (2)|10f|b0|
+Fighters>Ruffneck|110|b0|
+Fighters>Ruffneck (2)|111|b0|
+Fighters>Chukklez|112|b0|
+Fighters>Iceberg|113|b0|
+Fighters>Nyne|114|b0|
+Fighters>Sketch|115|b0|
+Fighters>Sketch (2)|116|b0|
+Fighters>Moses|117|b0|
+Fighters>Pockets|118|b0|
+Fighters>Snowman|119|b0|
+Fighters>House|11a|b0|
+Fighters>Headache|11b|b0|
+Fighters>Zaheer|11c|b0|
+Fighters>Razor|11d|b0|
+Fighters>Razor (2)|11e|b0|
+Fighters>D-Mob|11f|b0|
+Fighters>D-Mob (2)|120|b0|
+Fighters>Method Man|121|b0|
+Fighters>Redman|122|b0|
+Fighters>N.O.R.E.|123|b0|
+Fighters>Ludacris|124|b0|
+Fighters>DMX|126|b0|
+Fighters>Keith Murray|127|b0|
+Fighters>WC|128|b0|
+Fighters>Capone|129|b0|
+Fighters>Ghostface Killah|12a|b0|
+Fighters>Scarface|12b|b0|
+Fighters>FMF|12c|b0|
+Fighters>Joe Budden|12d|b0|
+Fighters>Manny|12e|b0|
+Fighters>Manny (2)|12f|b0|
+Fighters>Omar|130|b0|
+Fighters>Deebo|131|b0|
+Fighters>Deja|133|b0|
+Fighters>T'ai|134|b0|
+Fighters>Opal|135|b0|
+Fighters>Penny|136|b0|
+Fighters>Carla|137|b0|
+Stages>The Warehouse|139|b0|
+Stages>Grimeyville|13a|b0|
+Stages>Club Luda|13d|b0|
+Stages>The Dragon House|13e|b0|
+Stages>The Junkyard|13f|b0|
+Stages>The Face Club After Hours|140|b0|
+Stages>Def Jam|141|b0|
+Stages>Def Jam Vendetta|142|b0|
+Stages>The Bounty Club|143|b0|
