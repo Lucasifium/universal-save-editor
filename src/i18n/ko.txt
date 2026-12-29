@@ -73045,6 +73045,368 @@ Ima
 Gold nuggets collected
 = 모은 금덩이
 
+Story_Slot files from %LOCALAPPDATA%\BloodstainedRotN\Saved\SaveGames. Money, health and magic, shards, and everything in the bag. Close the game first.
+= %LOCALAPPDATA%\BloodstainedRotN\Saved\SaveGames의 Story_Slot 파일. 돈, 체력과 마력, 샤드, 그리고 가방 속의 모든 것. 먼저 게임을 종료하세요.
+
+Extra max HP
+= 추가 최대 HP
+
+Extra max MP
+= 추가 최대 MP
+
+Extra max bullets
+= 추가 최대 탄약
+
+SaveProfile0.save from %USERPROFILE%\AppData\LocalLow\Nosebleed Interactive\Vampire Crawlers\Save. Coins, power-ups, characters and the gem slots of every card. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Nosebleed Interactive\Vampire Crawlers\Save의 SaveProfile0.save. 코인, 파워업, 캐릭터, 모든 카드의 보석 슬롯. 먼저 게임을 종료하세요.
+
+cargo0.png and cargo1.png from SIGNALIS_Data\save\<profile> in the game folder. Health, supplies and ammunition, and the rounds in each weapon. The game keeps the save in the colors of the picture. Close the game first.
+= 게임 폴더의 SIGNALIS_Data\save\<profile>에 있는 cargo0.png와 cargo1.png. 체력, 보급품과 탄약, 각 무기에 장전된 탄약. 이 게임은 세이브를 그림의 색 속에 저장합니다. 먼저 게임을 종료하세요.
+
+Data.sav from the slot folders in %LOCALAPPDATA%\Hk_project\Saved\SaveGames. The cat's badges and B-12's memories. Close the game first.
+= %LOCALAPPDATA%\Hk_project\Saved\SaveGames의 슬롯 폴더에 있는 Data.sav. 고양이의 배지와 B-12의 기억. 먼저 게임을 종료하세요.
+
+tabssave.tabsprogress from %USERPROFILE%\AppData\LocalLow\Landfall Games\Totally Accurate Battle Simulator\Saved. The secret and legacy units you have unlocked. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Landfall Games\Totally Accurate Battle Simulator\Saved의 tabssave.tabsprogress. 잠금 해제한 비밀 유닛과 레거시 유닛. 먼저 게임을 종료하세요.
+
+saveData.uch from %USERPROFILE%\AppData\LocalLow\Clever Endeavour Games\Ultimate Chicken Horse. The unlocked characters and levels, by their number, and your statistics. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Clever Endeavour Games\Ultimate Chicken Horse의 saveData.uch. 번호순으로 정리된 잠금 해제한 캐릭터와 레벨, 그리고 통계. 먼저 게임을 종료하세요.
+
+Online games
+= 온라인 게임
+
+Player1.json from Documents\My Games\over the hill\Saves. How far each vehicle has driven, and the areas, by their number. Close the game first.
+= Documents\My Games\over the hill\Saves의 Player1.json. 각 차량의 주행 거리와 번호순 지역. 먼저 게임을 종료하세요.
+
+Meters driven
+= 주행 거리(m)
+
+Vehicle {0}
+= 차량 {0}
+
+Area {0}
+= 지역 {0}
+
+How many of each thing Miriam has. Worn gear can't go below one. Books and key items can only be looked at.
+= 미리엄이 가진 각 아이템의 개수. 착용 중인 장비는 하나보다 적어질 수 없습니다. 책과 핵심 아이템은 볼 수만 있습니다.
+
+Set a count and save; the thing joins the bag. Only what you don't have yet is listed. Key items and books are left out.
+= 개수를 정하고 저장하면 가방에 들어갑니다. 아직 없는 것만 표시됩니다. 핵심 아이템과 책은 제외했습니다.
+
+Each one stops at its highest level in the game.
+= 각각 게임 내 최고 레벨까지만 오릅니다.
+
+Unlock all characters
+= 모든 캐릭터 잠금 해제
+
+For a weapon, the number is the rounds loaded in it. Only things that are already in the bag can be changed there; the storage takes any of them.
+= 무기의 숫자는 장전된 탄약 수입니다. 가방에서는 이미 들어 있는 것만 바꿀 수 있고, 보관함에는 무엇이든 넣을 수 있습니다.
+
+Tick a badge or memory and save; it counts as found from then on. Memories can be ticked once you have found your first one. The five that belong to the story are left out.
+= 배지나 기억에 체크하고 저장하면 그때부터 찾은 것으로 처리됩니다. 기억은 첫 번째를 찾은 뒤부터 체크할 수 있습니다. 스토리에 속한 다섯 개는 제외했습니다.
+
+Tick a unit and save; it is unlocked from then on. Unlocked units stay ticked.
+= 유닛에 체크하고 저장하면 그때부터 잠금 해제됩니다. 잠금 해제된 유닛은 체크된 채로 남습니다.
+
+Scarves
+= 스카프
+
+Secret units
+= 비밀 유닛
+
+Legacy units
+= 레거시 유닛
+
+Carried weapons
+= 소지한 무기
+
+Gem slots
+= 보석 슬롯
+
+Other values
+= 기타 값
+
+Game screen: coins, experience, health, magic and bullets, the rank and grade of every shard, how many of each item is in the bag, and weapons, armor, food and materials to add
+= 게임 화면: 코인, 경험치, 체력, 마력과 탄약, 모든 샤드의 랭크와 등급, 가방 속 각 아이템의 개수, 추가할 수 있는 무기, 방어구, 음식, 재료
+
+Game screen: how far each vehicle has driven, and the areas with their time of day
+= 게임 화면: 각 차량의 주행 거리와 지역별 시각
+
+Game screen: health, the supplies and ammunition in the bag and in storage, and the rounds in each weapon. The save is read from the colors of the picture it is kept in
+= 게임 화면: 체력, 가방과 보관함의 보급품과 탄약, 각 무기에 장전된 탄약. 세이브는 그것이 담긴 그림의 색에서 읽습니다
+
+Game screen: the badges and memories you have found, with the ones still missing to tick
+= 게임 화면: 찾은 배지와 기억, 아직 없는 것은 체크할 수 있음
+
+Game screen: every secret and legacy unit, with the locked ones to tick
+= 게임 화면: 모든 비밀 유닛과 레거시 유닛, 잠긴 것은 체크할 수 있음
+
+Game screen: the characters and levels you have unlocked, by their number, and your statistics
+= 게임 화면: 번호순으로 정리된 잠금 해제한 캐릭터와 레벨, 그리고 통계
+
+Game screen: coins, the level of every power-up, characters to unlock and the gem slots of every card. The checksum is updated when you save
+= 게임 화면: 코인, 모든 파워업의 레벨, 잠금 해제할 캐릭터, 모든 카드의 보석 슬롯. 체크섬은 저장할 때 갱신됩니다
+
+savefile<n>.bin. Health, cigarettes, scrap and ink, and how many of each thing is in the bag, by its number. Close the game first.
+= savefile<n>.bin. 체력, 담배, 고철, 잉크와 가방에 든 각 물건의 개수(번호로 표시). 먼저 게임을 종료하세요.
+
+Shell shock
+= 전투 신경증
+
+Unlimited saves
+= 무제한 저장
+
+Results
+= 결과
+
+A .d2z file from %APPDATA%\Kalypso Media\Dungeons 2\savegames. The gold on each tile of your dungeon, by its place on the map: a treasury tile holds 100, one in the throne room 500. Close the game first.
+= %APPDATA%\Kalypso Media\Dungeons 2\savegames의 .d2z 파일. 던전의 각 칸에 있는 금화를 지도 위치별로 보여 줍니다. 보물고 한 칸에는 100, 왕좌의 방 한 칸에는 500까지 들어갑니다. 먼저 게임을 종료하세요.
+
+Gold by tile
+= 칸별 금화
+
+A .sav file from %USERPROFILE%\AppData\LocalLow\Dionic Software\InfraSpace\saves. The colony's resources, the research and the rules of the world. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Dionic Software\InfraSpace\saves의 .sav 파일. 식민지의 자원, 연구, 세계 규칙. 먼저 게임을 종료하세요.
+
+Concrete
+= 콘크리트
+
+Adamantine
+= 아다만틴
+
+No building costs
+= 건설 비용 없음
+
+All research unlocked
+= 모든 연구 해금
+
+All upgrades unlocked
+= 모든 업그레이드 해금
+
+All needs satisfied
+= 모든 욕구 충족
+
+Traffic is only visual
+= 교통은 보이기만 함
+
+Trucks make round trips
+= 트럭이 왕복 운행
+
+DefaultSlot_KIWF_01.sav from %LOCALAPPDATA%\Kani\Saved\SaveGames. The equipment, upgrades and batteries found; missing ones can be added. Close the game first.
+= %LOCALAPPDATA%\Kani\Saved\SaveGames의 DefaultSlot_KIWF_01.sav. 찾은 장비, 업그레이드, 배터리이며 빠진 것은 추가할 수 있습니다. 먼저 게임을 종료하세요.
+
+Most kills
+= 최다 처치
+
+slot1.stsg to slot5.stsg from the save folder, or the world files of a profile in the newer versions. Lives, coins and the bonus Tux wears, and the levels solved. Close the game first.
+= 저장 폴더의 slot1.stsg부터 slot5.stsg까지, 또는 새 버전에서는 프로필의 월드 파일. 목숨, 동전, 턱스의 보너스, 완료한 레벨. 먼저 게임을 종료하세요.
+
+Tux
+= 턱스
+
+PHSaveMain.sav. Money, and the items and clothing you own, by their number. Close the game first.
+= PHSaveMain.sav. 돈과 가진 아이템 및 옷(번호로 표시). 먼저 게임을 종료하세요.
+
+run.sav from userdata\saves in the game folder. Spirit shards, skill points and the gold, health and energy of the current run. Close the game first.
+= 게임 폴더의 userdata\saves에 있는 run.sav. 영혼 조각, 기술 점수, 현재 도전의 금화, 체력, 기력. 먼저 게임을 종료하세요.
+
+Spirit shards
+= 영혼 조각
+
+Corrupted blood
+= 타락한 피
+
+Spirit shards of this run
+= 이번 도전의 영혼 조각
+
+Items owned
+= 가진 아이템
+
+Items in the shop
+= 상점 아이템
+
+Clothing owned
+= 가진 옷
+
+Tick something and save; it counts as found from then on. Only what you haven't found yet is listed. Batteries pay for upgrades.
+= 항목을 선택하고 저장하면 그때부터 찾은 것으로 처리됩니다. 아직 찾지 못한 것만 표시됩니다. 배터리로 업그레이드 값을 냅니다.
+
+Tick an item or piece of clothing and save; it is yours from then on. The save only knows them by number.
+= 아이템이나 옷을 선택하고 저장하면 그때부터 내 것이 됩니다. 저장 파일에는 번호만 있습니다.
+
+Levels solved
+= 완료한 레벨
+
+Mark all levels as solved
+= 모든 레벨을 완료로 표시
+
+Game screen: health, cigarettes, scrap, ink, medical supplies and how many of each thing is in the bag
+= 게임 화면: 체력, 담배, 고철, 잉크, 의료품과 가방에 든 각 물건의 개수
+
+Operation points
+= 작전 포인트
+
+Bandolier
+= 탄띠
+
+Evilness
+= 사악함
+
+Hunger of the cubs
+= 새끼들의 배고픔
+
+Scents followed
+= 따라간 냄새
+
+Skills learned by the cubs
+= 새끼들이 배운 기술
+
+Shelters reached
+= 도착한 은신처
+
+Fights
+= 싸움
+
+Traps set off
+= 작동시킨 덫
+
+A user_*.json file from Documents\My Games\Xenonauts 2\Saves. The funds, the operation points, what each region thinks of you and the six stats of every soldier. Close the game first.
+= Documents\My Games\Xenonauts 2\Saves의 user_*.json 파일입니다. 자금, 작전 포인트, 각 지역의 평가, 모든 병사의 여섯 가지 능력치가 있습니다. 먼저 게임을 종료하세요.
+
+A .blood_west_save file from %USERPROFILE%\AppData\LocalLow\Hyperstrange\Blood West. Health, stamina, and how many rounds, potions and bandages are in each stack of the bag, up to a full one. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Hyperstrange\Blood West의 .blood_west_save 파일입니다. 체력, 스태미나, 가방 속 묶음마다 든 탄약, 물약, 붕대의 수(가득 찬 묶음까지)가 있습니다. 먼저 게임을 종료하세요.
+
+SaveGame_<n>.save from %USERPROFILE%\AppData\LocalLow\BoundingBoxSoftware\Prodeus\SaveGames. Health, armor, the ore to spend in the shop, and the moves it sells. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\BoundingBoxSoftware\Prodeus\SaveGames의 SaveGame_<n>.save입니다. 체력, 방어구, 상점에서 쓸 광석, 상점에서 파는 동작이 있습니다. 먼저 게임을 종료하세요.
+
+A .d4 file. The gold, evilness and mana in store, up to what there is room for. Close the game first.
+= .d4 파일입니다. 저장된 금화, 사악함, 마나(보관할 수 있는 만큼)가 있습니다. 먼저 게임을 종료하세요.
+
+ProgressionData.sav from %LOCALAPPDATA%\Endling\Saved\SaveGames. How hungry the cubs are, and the results shown at the end. Close the game first.
+= %LOCALAPPDATA%\Endling\Saved\SaveGames의 ProgressionData.sav입니다. 새끼들이 얼마나 배고픈지, 마지막에 표시되는 결과가 있습니다. 먼저 게임을 종료하세요.
+
+Game screen: the funds, operation points, regions and each soldier's six stats
+= 게임 화면: 자금, 작전 포인트, 지역, 병사마다 여섯 가지 능력치
+
+Game screen: health, stamina and the stacks in the bag
+= 게임 화면: 체력, 스태미나, 가방 속 묶음
+
+Game screen: health, armor, ore and the moves from the shop
+= 게임 화면: 체력, 방어구, 광석, 상점의 동작
+
+Game screen: the gold, evilness and mana in store
+= 게임 화면: 저장된 금화, 사악함, 마나
+
+Game screen: how hungry the cubs are, and the results shown at the end
+= 게임 화면: 새끼들의 배고픔과 마지막 결과
+
+Chapters started
+= 시작한 챕터
+
+Chapters finished
+= 끝낸 챕터
+
+Teleporters
+= 순간이동 장치
+
+Assignments
+= 과제
+
+Cycles
+= 사이클
+
+Symbols
+= 기호
+
+Reactors
+= 반응기
+
+Best cycles
+= 최고 사이클 기록
+
+Best symbols
+= 최고 기호 기록
+
+Best reactors
+= 최고 반응기 기록
+
+SG_GameState_<n>.sav from HellPie\Saved\SaveGames in the game's folder. The horns, levels, challenges and teleporters you have. You can add missing ones, not take any away. Close the game first.
+= 게임 폴더의 HellPie\Saved\SaveGames에 있는 SG_GameState_<n>.sav입니다. 가지고 있는 뿔, 레벨, 도전, 순간이동 장치가 있습니다. 없는 것을 추가할 수는 있지만 뺄 수는 없습니다. 먼저 게임을 종료하세요.
+
+SaveGame.sav. The chapters you have started and finished, and the baby's skins. You can add missing ones, not take any away. Close the game first.
+= SaveGame.sav입니다. 시작한 챕터와 끝낸 챕터, 아기의 스킨이 있습니다. 없는 것을 추가할 수는 있지만 뺄 수는 없습니다. 먼저 게임을 종료하세요.
+
+000.user from %LOCALAPPDATA%\Zachtronics Industries\SpaceChem\save. Whether each assignment is passed, and its cycles, symbols and reactors. Close the game first.
+= %LOCALAPPDATA%\Zachtronics Industries\SpaceChem\save의 000.user입니다. 과제마다 통과했는지와 사이클, 기호, 반응기 수가 있습니다. 먼저 게임을 종료하세요.
+
+Game screen: horns, levels, challenges and teleporters to unlock
+= 게임 화면: 잠금 해제할 뿔, 레벨, 도전, 순간이동 장치
+
+Game screen: chapters started and finished, and skins to unlock
+= 게임 화면: 시작한 챕터와 끝낸 챕터, 잠금 해제할 스킨
+
+Game screen: every assignment, with its cycles, symbols and reactors
+= 게임 화면: 모든 과제와 그 사이클, 기호, 반응기
+
+Vehicles unlocked
+= 해제한 차량
+
+Leagues unlocked
+= 해제한 리그
+
+Jukebox
+= 주크박스
+
+Online points
+= 온라인 점수
+
+Shadows created
+= 만든 그림자
+
+Shadow leaps
+= 그림자 도약
+
+Scrolls found
+= 찾은 두루마리
+
+Easy levels
+= 쉬움 레벨
+
+Normal levels
+= 보통 레벨
+
+Hard levels
+= 어려움 레벨
+
+saveData.dat. The result of every level on each difficulty, the skills learned, the scrolls and the statistics. Close the game first.
+= saveData.dat입니다. 난이도별 레벨 결과, 배운 기술, 두루마리, 통계가 있습니다. 먼저 게임을 종료하세요.
+
+save<n>.bin from Cemu or a save dump of the console. How many vehicles and leagues are open, the jukebox and the online points. Close the game first.
+= Cemu나 콘솔 세이브 덤프의 save<n>.bin입니다. 해제한 차량과 리그의 수, 주크박스, 온라인 점수가 있습니다. 먼저 게임을 종료하세요.
+
+Game screen: the results of every level, skills, scrolls and statistics
+= 게임 화면: 레벨별 결과, 기술, 두루마리, 통계
+
+Game screen: vehicles, leagues, the jukebox and online points
+= 게임 화면: 차량, 리그, 주크박스, 온라인 점수
+
+Game screen: the gold on each tile of your dungeon
+= 게임 화면: 던전의 각 칸에 있는 금화
+
+Game screen: concrete, steel, cars and adamantine, the points of every research, and the rules of the world
+= 게임 화면: 콘크리트, 강철, 자동차, 아다만틴, 각 연구의 점수, 세계 규칙
+
+Game screen: the equipment, upgrades and batteries you have found, with the missing ones to add, and your best challenge results
+= 게임 화면: 찾은 장비, 업그레이드, 배터리와 추가할 수 있는 빠진 것들, 도전 과제 최고 기록
+
+Game screen: lives, coins, score, the bonus Tux wears and the levels solved
+= 게임 화면: 목숨, 동전, 점수, 턱스의 보너스, 완료한 레벨
+
+Game screen: money, and the items and clothing you own, by their number
+= 게임 화면: 돈과 가진 아이템 및 옷(번호로 표시)
+
+Game screen: spirit shards, skill points, corrupted blood, and the gold, health and energy of the current run
+= 게임 화면: 영혼 조각, 기술 점수, 타락한 피, 현재 도전의 금화, 체력, 기력
 Game screen: soul fragments and difficulty points
 = 게임 화면: 영혼 파편과 난이도 포인트
 
@@ -74488,12 +74850,6 @@ Silver Shield
 Enchanted Shield
 = Enchanted Shield
 
-Game screen: health, armor, ammo, weapons and artifacts
-= 게임 화면: 체력, 방어구, 탄약, 무기, 유물
-
-A .dsg file from the game folder. Health, armor, ammo, weapons and artifacts. Close the game first.
-= 게임 폴더의 .dsg 파일. 체력, 방어구, 탄약, 무기, 유물. 먼저 게임을 종료하세요.
-
 Game screen: skills of every operative
 = 게임 화면: 모든 대원의 스킬
 
@@ -74538,9 +74894,6 @@ saveData.txt. The colors found and the chapters finished. Close the game first.
 
 Step
 = 단계
-
-Chapters finished
-= 완료한 챕터
 
 Colors
 = 색
@@ -74775,9 +75128,6 @@ Side {0}
 
 Weapon {0}
 = 무기 {0}
-
-Area {0}
-= 구역 {0}
 
 Challenge 1
 = 도전 1
@@ -75204,3 +75554,183 @@ SavefileSet_0.dat from the save_steam folder. The money of each saved game. Clos
 
 Score when the level began
 = 레벨 시작 시 점수
+
+Airlines
+= 항공사
+
+Game<number>.dat from the savegame folder. The money of all four airlines. Close the game first.
+= savegame 폴더의 Game<number>.dat. 네 항공사 모두의 돈. 먼저 게임을 종료하세요.
+
+SAVEGAME from the folder of the PlayStation 3 save. The ammo of each weapon. Close the game first.
+= PlayStation 3 세이브 폴더의 SAVEGAME. 각 무기의 탄약. 먼저 게임을 종료하세요.
+
+Investigators
+= 조사관
+
+lastTurn.data and levelStart.data. The health of each investigator. Close the game first.
+= lastTurn.data와 levelStart.data. 각 조사관의 체력. 먼저 게임을 종료하세요.
+
+CWMD.sav. The ammo of the weapons carried. Close the game first.
+= CWMD.sav. 가지고 있는 무기의 탄약. 먼저 게임을 종료하세요.
+
+Profile_<name>_PlayerState.dpt and Profile_<name>_GroupState.dat. Health and the ammo of each weapon. Change both files the same way. Close the game first.
+= Profile_<name>_PlayerState.dpt와 Profile_<name>_GroupState.dat. 체력과 각 무기의 탄약. 두 파일을 똑같이 바꾸세요. 먼저 게임을 종료하세요.
+
+save.<number> from the saves folder. The day, the restarts and what has happened today. Close the game first.
+= saves 폴더의 save.<number>. 날짜, 다시 시작한 횟수, 오늘 있었던 일. 먼저 게임을 종료하세요.
+
+A .sav or .dsv file of the Nintendo DS game. Gold, the bank, and the experience, HP and MP of each character in every slot. Close the emulator first.
+= 닌텐도 DS 게임의 .sav 또는 .dsv 파일. 각 슬롯의 골드, 은행, 각 캐릭터의 경험치, HP, MP. 먼저 에뮬레이터를 종료하십시오.
+
+Gold coins in the bank
+= 은행에 맡긴 금화
+
+player_a.dat from GTADATA. The best score of each player in every chapter. A chapter with -1 is still closed. Close the game first.
+= GTADATA의 player_a.dat. 각 플레이어의 장별 최고 점수. -1인 장은 아직 닫혀 있습니다. 먼저 게임을 종료하세요.
+
+HTICSAV<number>.HSG / doomsav<number>.dsg. Health, armor, ammo, weapons, keys and the artifacts carried. Close the game first.
+= HTICSAV<number>.HSG / doomsav<number>.dsg. 체력, 방어구, 탄약, 무기, 열쇠와 가지고 있는 아티팩트. 먼저 게임을 종료하세요.
+
+CAM_, CAR_ and LOW_ saves from PlayersProfiles, also those of Sabre Squadron. The seven skills of each soldier, from 0 to 100, in the order the save keeps them. Close the game first.
+= PlayersProfiles의 CAM_, CAR_, LOW_ 세이브. Sabre Squadron의 세이브도 됩니다. 각 병사의 일곱 스킬(0~100)을 세이브에 저장된 순서대로 보여 줍니다. 먼저 게임을 종료하세요.
+
+userState.hcsf. Arcade mode, Christina and the highest difficulty of each finished level. Close the game first.
+= userState.hcsf. 아케이드 모드, 크리스티나, 완료한 각 레벨의 최고 난이도. 먼저 게임을 종료하세요.
+
+savedata0_y0.dat holds the career: money, fans, cars and team. savedata0_ag.dat holds the wins and races. Close the game first.
+= savedata0_y0.dat에는 커리어(돈, 팬, 차, 팀)가, savedata0_ag.dat에는 승리와 레이스 수가 있습니다. 먼저 게임을 종료하세요.
+
+Money earned in all
+= 지금까지 번 돈
+
+Built for
+= 용도
+
+Aerodynamics
+= 공기역학
+
+OL_<date>.sav. The batteries for the camera and how full the one in it is. Close the game first.
+= OL_<date>.sav. 카메라 배터리 수와 끼워진 배터리의 잔량. 먼저 게임을 종료하세요.
+
+Battery charge (%)
+= 배터리 잔량(%)
+
+Last checkpoint
+= 마지막 체크포인트
+
+Save - <date>.bytes. The drachmas in the treasury. Close the game first.
+= Save - <date>.bytes. 금고에 있는 드라크마. 먼저 게임을 종료하세요.
+
+Drachmas
+= 드라크마
+
+vip<number>.sav. The score. Close the game first.
+= vip<number>.sav. 점수. 먼저 게임을 종료하세요.
+
+Computer
+= 컴퓨터
+
+First meeting held
+= 첫 만남을 가짐
+
+Worked today
+= 오늘 일함
+
+Weapon ordered
+= 무기 주문함
+
+Knife received
+= 칼을 받음
+
+Owl dead
+= 올빼미 사망
+
+No armor
+= 방어구 없음
+
+Elven Wand
+= 엘프 지팡이
+
+Yellow key
+= 노란 열쇠
+
+Green key
+= 초록 열쇠
+
+Blue key
+= 파란 열쇠
+
+Arcade mode
+= 아케이드 모드
+
+Christina
+= 크리스티나
+
+Game screen: money of all four airlines
+= 게임 화면: 네 항공사 모두의 돈
+
+Game screen: ammo of every weapon carried
+= 게임 화면: 가지고 있는 모든 무기의 탄약
+
+Game screen: health of each investigator
+= 게임 화면: 각 조사관의 체력
+
+Game screen: ammo of the weapons carried
+= 게임 화면: 가지고 있는 무기의 탄약
+
+Game screen: health and the ammo of each weapon
+= 게임 화면: 체력과 각 무기의 탄약
+
+Game screen: day, restarts and the events of the day
+= 게임 화면: 날짜, 다시 시작한 횟수, 그날의 일
+
+Game screen: gold, bank, and the experience, HP and MP of each character in every slot
+= 게임 화면: 각 슬롯의 골드, 은행, 각 캐릭터의 경험치, HP, MP
+
+Game screen: best score of each player in every chapter
+= 게임 화면: 각 플레이어의 장별 최고 점수
+
+Game screen: health, armor, ammo, weapons, keys and artifacts
+= 게임 화면: 체력, 방어구, 탄약, 무기, 열쇠와 아티팩트
+
+Game screen: skills of each soldier, also in Sabre Squadron
+= 게임 화면: 각 병사의 스킬, Sabre Squadron도 포함
+
+Game screen: arcade mode, Christina and the highest difficulty of each finished level
+= 게임 화면: 아케이드 모드, 크리스티나, 완료한 각 레벨의 최고 난이도
+
+Game screen: career money, fans, cars and team, and the wins and races
+= 게임 화면: 커리어의 돈, 팬, 차, 팀과 승리 및 레이스 수
+
+Game screen: camera batteries and how full the one in it is
+= 게임 화면: 카메라 배터리 수와 끼워진 배터리의 잔량
+
+Game screen: drachmas in the treasury
+= 게임 화면: 금고에 있는 드라크마
+
+save_<number>.sav. Money, and unlimited money on or off. Close the game first.
+= save_<number>.sav. 돈, 그리고 무제한 돈 켜기/끄기. 먼저 게임을 종료하세요.
+
+playerData.deq. Which of the eight levels are unlocked. Close the game first.
+= playerData.deq. 여덟 레벨 중 잠금 해제된 레벨. 먼저 게임을 종료하세요.
+
+savegame<number>.dat. Which levels are open and finished. Close the game first.
+= savegame<number>.dat. 열린 레벨과 완료한 레벨. 먼저 게임을 종료하세요.
+
+Last open level
+= 마지막으로 열린 레벨
+
+Next level open
+= 다음 레벨 열림
+
+All cats found
+= 모든 고양이 발견
+
+All collectibles found
+= 모든 수집품 발견
+
+Game screen: which of the eight levels are unlocked
+= 게임 화면: 여덟 레벨 중 잠금 해제된 레벨
+
+Game screen: levels open and finished
+= 게임 화면: 열린 레벨과 완료한 레벨

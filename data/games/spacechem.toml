@@ -1,0 +1,20 @@
+name = "SpaceChem"
+tab = "Assignments"
+accent = [90, 150, 90]
+kind = "SQLite database"
+markers = ["/Level/0/best_reactors", "/Level/0/best_symbols"]
+subtitle = '''000.user from %LOCALAPPDATA%\Zachtronics Industries\SpaceChem\save. Whether each assignment is passed, and its cycles, symbols and reactors. Close the game first.'''
+
+[[tables]]
+title = "Assignments"
+path = "/Level"
+name = ["/id"]
+cols = [
+    ["Passed", "/passed"],
+    ["Cycles", "/cycles"],
+    ["Symbols", "/symbols"],
+    ["Reactors", "/reactors"],
+    ["Best cycles", "/best_cycles"],
+    ["Best symbols", "/best_symbols"],
+    ["Best reactors", "/best_reactors"],
+]

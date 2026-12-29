@@ -73075,6 +73075,368 @@ Ima
 Gold nuggets collected
 = 已收集金块
 
+Story_Slot files from %LOCALAPPDATA%\BloodstainedRotN\Saved\SaveGames. Money, health and magic, shards, and everything in the bag. Close the game first.
+= %LOCALAPPDATA%\BloodstainedRotN\Saved\SaveGames 中的 Story_Slot 文件。金钱、生命与魔力、碎片，以及背包里的一切。请先关闭游戏。
+
+Extra max HP
+= 额外最大生命值
+
+Extra max MP
+= 额外最大魔力值
+
+Extra max bullets
+= 额外最大子弹数
+
+SaveProfile0.save from %USERPROFILE%\AppData\LocalLow\Nosebleed Interactive\Vampire Crawlers\Save. Coins, power-ups, characters and the gem slots of every card. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Nosebleed Interactive\Vampire Crawlers\Save 中的 SaveProfile0.save。金币、强化道具、角色，以及每张卡牌的宝石槽。请先关闭游戏。
+
+cargo0.png and cargo1.png from SIGNALIS_Data\save\<profile> in the game folder. Health, supplies and ammunition, and the rounds in each weapon. The game keeps the save in the colors of the picture. Close the game first.
+= 游戏文件夹中 SIGNALIS_Data\save\<profile> 里的 cargo0.png 和 cargo1.png。生命值、补给和弹药，以及每把武器里的子弹。游戏把存档保存在图片的颜色里。请先关闭游戏。
+
+Data.sav from the slot folders in %LOCALAPPDATA%\Hk_project\Saved\SaveGames. The cat's badges and B-12's memories. Close the game first.
+= %LOCALAPPDATA%\Hk_project\Saved\SaveGames 中各存档位文件夹里的 Data.sav。猫的徽章和 B-12 的记忆。请先关闭游戏。
+
+tabssave.tabsprogress from %USERPROFILE%\AppData\LocalLow\Landfall Games\Totally Accurate Battle Simulator\Saved. The secret and legacy units you have unlocked. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Landfall Games\Totally Accurate Battle Simulator\Saved 中的 tabssave.tabsprogress。你已解锁的秘密单位和经典单位。请先关闭游戏。
+
+saveData.uch from %USERPROFILE%\AppData\LocalLow\Clever Endeavour Games\Ultimate Chicken Horse. The unlocked characters and levels, by their number, and your statistics. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Clever Endeavour Games\Ultimate Chicken Horse 中的 saveData.uch。按编号列出的已解锁角色和关卡，以及你的统计数据。请先关闭游戏。
+
+Online games
+= 在线局数
+
+Player1.json from Documents\My Games\over the hill\Saves. How far each vehicle has driven, and the areas, by their number. Close the game first.
+= Documents\My Games\over the hill\Saves 中的 Player1.json。每辆车行驶的距离，以及按编号列出的区域。请先关闭游戏。
+
+Meters driven
+= 行驶米数
+
+Vehicle {0}
+= 车辆 {0}
+
+Area {0}
+= 区域 {0}
+
+How many of each thing Miriam has. Worn gear can't go below one. Books and key items can only be looked at.
+= 米莉亚姆持有的每种物品的数量。已穿戴的装备不能少于一件。书籍和关键物品只能查看。
+
+Set a count and save; the thing joins the bag. Only what you don't have yet is listed. Key items and books are left out.
+= 设定数量并保存，物品就会进入背包。只列出你还没有的物品。关键物品和书籍未包含在内。
+
+Each one stops at its highest level in the game.
+= 每项都以游戏中的最高等级为上限。
+
+Unlock all characters
+= 解锁所有角色
+
+For a weapon, the number is the rounds loaded in it. Only things that are already in the bag can be changed there; the storage takes any of them.
+= 对于武器，数字是已装填的子弹数。背包里只能更改已有的物品；储物箱可以放入任意一种。
+
+Tick a badge or memory and save; it counts as found from then on. Memories can be ticked once you have found your first one. The five that belong to the story are left out.
+= 勾选徽章或记忆并保存，之后就算作已找到。找到第一段记忆后才能勾选记忆。属于剧情的五段未包含在内。
+
+Tick a unit and save; it is unlocked from then on. Unlocked units stay ticked.
+= 勾选单位并保存，之后它就会解锁。已解锁的单位会保持勾选。
+
+Scarves
+= 围巾
+
+Secret units
+= 秘密单位
+
+Legacy units
+= 经典单位
+
+Carried weapons
+= 携带的武器
+
+Gem slots
+= 宝石槽
+
+Other values
+= 其他数值
+
+Game screen: coins, experience, health, magic and bullets, the rank and grade of every shard, how many of each item is in the bag, and weapons, armor, food and materials to add
+= 游戏界面：金币、经验、生命、魔力和子弹，每个碎片的等级和品级，背包中每种物品的数量，以及可添加的武器、护甲、食物和材料
+
+Game screen: how far each vehicle has driven, and the areas with their time of day
+= 游戏界面：每辆车行驶的距离，以及各区域的时间
+
+Game screen: health, the supplies and ammunition in the bag and in storage, and the rounds in each weapon. The save is read from the colors of the picture it is kept in
+= 游戏界面：生命值、背包和储物箱中的补给与弹药，以及每把武器里的子弹。存档从保存它的图片的颜色中读取
+
+Game screen: the badges and memories you have found, with the ones still missing to tick
+= 游戏界面：你找到的徽章和记忆，尚缺的可以勾选
+
+Game screen: every secret and legacy unit, with the locked ones to tick
+= 游戏界面：所有秘密单位和经典单位，未解锁的可以勾选
+
+Game screen: the characters and levels you have unlocked, by their number, and your statistics
+= 游戏界面：按编号列出的已解锁角色和关卡，以及你的统计数据
+
+Game screen: coins, the level of every power-up, characters to unlock and the gem slots of every card. The checksum is updated when you save
+= 游戏界面：金币、每个强化道具的等级、可解锁的角色，以及每张卡牌的宝石槽。保存时会更新校验和
+
+savefile<n>.bin. Health, cigarettes, scrap and ink, and how many of each thing is in the bag, by its number. Close the game first.
+= savefile<n>.bin。生命值、香烟、废料和墨水，以及背包中每件物品的数量（按编号）。请先关闭游戏。
+
+Shell shock
+= 炮弹休克
+
+Unlimited saves
+= 无限存档
+
+Results
+= 结果
+
+A .d2z file from %APPDATA%\Kalypso Media\Dungeons 2\savegames. The gold on each tile of your dungeon, by its place on the map: a treasury tile holds 100, one in the throne room 500. Close the game first.
+= %APPDATA%\Kalypso Media\Dungeons 2\savegames 中的 .d2z 文件。地下城每个格子上的金币，按地图位置列出：金库每格可放 100，王座厅每格可放 500。请先关闭游戏。
+
+Gold by tile
+= 各格金币
+
+A .sav file from %USERPROFILE%\AppData\LocalLow\Dionic Software\InfraSpace\saves. The colony's resources, the research and the rules of the world. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Dionic Software\InfraSpace\saves 中的 .sav 文件。殖民地的资源、研究和世界规则。请先关闭游戏。
+
+Concrete
+= 混凝土
+
+Adamantine
+= 精金
+
+No building costs
+= 建造免费
+
+All research unlocked
+= 解锁全部研究
+
+All upgrades unlocked
+= 解锁全部升级
+
+All needs satisfied
+= 满足全部需求
+
+Traffic is only visual
+= 交通仅作展示
+
+Trucks make round trips
+= 卡车往返行驶
+
+DefaultSlot_KIWF_01.sav from %LOCALAPPDATA%\Kani\Saved\SaveGames. The equipment, upgrades and batteries found; missing ones can be added. Close the game first.
+= %LOCALAPPDATA%\Kani\Saved\SaveGames 中的 DefaultSlot_KIWF_01.sav。已找到的装备、升级和电池，缺少的可以添加。请先关闭游戏。
+
+Most kills
+= 最多击杀
+
+slot1.stsg to slot5.stsg from the save folder, or the world files of a profile in the newer versions. Lives, coins and the bonus Tux wears, and the levels solved. Close the game first.
+= 存档文件夹中的 slot1.stsg 到 slot5.stsg，或新版本中个人档案的世界文件。生命数、金币、Tux 的增益和已通过的关卡。请先关闭游戏。
+
+Tux
+= Tux
+
+PHSaveMain.sav. Money, and the items and clothing you own, by their number. Close the game first.
+= PHSaveMain.sav。金钱，以及你拥有的物品和服装（按编号）。请先关闭游戏。
+
+run.sav from userdata\saves in the game folder. Spirit shards, skill points and the gold, health and energy of the current run. Close the game first.
+= 游戏文件夹中 userdata\saves 里的 run.sav。灵魂碎片、技能点，以及当前一局的金币、生命值和能量。请先关闭游戏。
+
+Spirit shards
+= 灵魂碎片
+
+Corrupted blood
+= 腐化之血
+
+Spirit shards of this run
+= 本局的灵魂碎片
+
+Items owned
+= 拥有的物品
+
+Items in the shop
+= 商店里的物品
+
+Clothing owned
+= 拥有的服装
+
+Tick something and save; it counts as found from then on. Only what you haven't found yet is listed. Batteries pay for upgrades.
+= 勾选后保存，之后就算已找到。这里只列出你还没找到的。电池用来支付升级。
+
+Tick an item or piece of clothing and save; it is yours from then on. The save only knows them by number.
+= 勾选物品或服装后保存，之后就归你所有。存档里只有它们的编号。
+
+Levels solved
+= 已通过的关卡
+
+Mark all levels as solved
+= 将所有关卡标记为已通过
+
+Game screen: health, cigarettes, scrap, ink, medical supplies and how many of each thing is in the bag
+= 游戏画面：生命值、香烟、废料、墨水、医疗用品，以及背包中每件物品的数量
+
+Operation points
+= 行动点数
+
+Bandolier
+= 弹药带
+
+Evilness
+= 邪恶值
+
+Hunger of the cubs
+= 幼崽的饥饿度
+
+Scents followed
+= 追踪的气味
+
+Skills learned by the cubs
+= 幼崽学会的技能
+
+Shelters reached
+= 到达的巢穴
+
+Fights
+= 战斗
+
+Traps set off
+= 触发的陷阱
+
+A user_*.json file from Documents\My Games\Xenonauts 2\Saves. The funds, the operation points, what each region thinks of you and the six stats of every soldier. Close the game first.
+= Documents\My Games\Xenonauts 2\Saves 中的 user_*.json 文件。资金、行动点数、各地区对你的看法，以及每名士兵的六项属性。请先关闭游戏。
+
+A .blood_west_save file from %USERPROFILE%\AppData\LocalLow\Hyperstrange\Blood West. Health, stamina, and how many rounds, potions and bandages are in each stack of the bag, up to a full one. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Hyperstrange\Blood West 中的 .blood_west_save 文件。生命、耐力，以及背包里每一堆弹药、药水和绷带的数量，最多到堆满为止。请先关闭游戏。
+
+SaveGame_<n>.save from %USERPROFILE%\AppData\LocalLow\BoundingBoxSoftware\Prodeus\SaveGames. Health, armor, the ore to spend in the shop, and the moves it sells. Close the game first.
+= %USERPROFILE%\AppData\LocalLow\BoundingBoxSoftware\Prodeus\SaveGames 中的 SaveGame_<n>.save。生命、护甲、可在商店花费的矿石，以及商店出售的动作。请先关闭游戏。
+
+A .d4 file. The gold, evilness and mana in store, up to what there is room for. Close the game first.
+= .d4 文件。库存的金币、邪恶值和法力，最多到容量上限。请先关闭游戏。
+
+ProgressionData.sav from %LOCALAPPDATA%\Endling\Saved\SaveGames. How hungry the cubs are, and the results shown at the end. Close the game first.
+= %LOCALAPPDATA%\Endling\Saved\SaveGames 中的 ProgressionData.sav。幼崽的饥饿度，以及结尾显示的结果。请先关闭游戏。
+
+Game screen: the funds, operation points, regions and each soldier's six stats
+= 游戏画面：资金、行动点数、地区和每名士兵的六项属性
+
+Game screen: health, stamina and the stacks in the bag
+= 游戏画面：生命、耐力和背包里的每一堆物品
+
+Game screen: health, armor, ore and the moves from the shop
+= 游戏画面：生命、护甲、矿石和商店里的动作
+
+Game screen: the gold, evilness and mana in store
+= 游戏画面：库存的金币、邪恶值和法力
+
+Game screen: how hungry the cubs are, and the results shown at the end
+= 游戏画面：幼崽的饥饿度和结尾的结果
+
+Chapters started
+= 已开始的章节
+
+Chapters finished
+= 已完成的章节
+
+Teleporters
+= 传送点
+
+Assignments
+= 课题
+
+Cycles
+= 循环数
+
+Symbols
+= 符号数
+
+Reactors
+= 反应器数
+
+Best cycles
+= 最佳循环数
+
+Best symbols
+= 最佳符号数
+
+Best reactors
+= 最佳反应器数
+
+SG_GameState_<n>.sav from HellPie\Saved\SaveGames in the game's folder. The horns, levels, challenges and teleporters you have. You can add missing ones, not take any away. Close the game first.
+= 游戏文件夹中 HellPie\Saved\SaveGames 里的 SG_GameState_<n>.sav。你拥有的角、关卡、挑战和传送点。可以添加缺少的，但不能移除。请先关闭游戏。
+
+SaveGame.sav. The chapters you have started and finished, and the baby's skins. You can add missing ones, not take any away. Close the game first.
+= SaveGame.sav。已开始和已完成的章节，以及宝宝的皮肤。可以添加缺少的，但不能移除。请先关闭游戏。
+
+000.user from %LOCALAPPDATA%\Zachtronics Industries\SpaceChem\save. Whether each assignment is passed, and its cycles, symbols and reactors. Close the game first.
+= %LOCALAPPDATA%\Zachtronics Industries\SpaceChem\save 中的 000.user。每个课题是否通过，以及它的循环数、符号数和反应器数。请先关闭游戏。
+
+Game screen: horns, levels, challenges and teleporters to unlock
+= 游戏画面：可解锁的角、关卡、挑战和传送点
+
+Game screen: chapters started and finished, and skins to unlock
+= 游戏画面：已开始和已完成的章节，以及可解锁的皮肤
+
+Game screen: every assignment, with its cycles, symbols and reactors
+= 游戏画面：每个课题及其循环数、符号数和反应器数
+
+Vehicles unlocked
+= 已解锁的赛车
+
+Leagues unlocked
+= 已解锁的联赛
+
+Jukebox
+= 点唱机
+
+Online points
+= 在线积分
+
+Shadows created
+= 制造的影子
+
+Shadow leaps
+= 影跃次数
+
+Scrolls found
+= 找到的卷轴
+
+Easy levels
+= 简单关卡
+
+Normal levels
+= 普通关卡
+
+Hard levels
+= 困难关卡
+
+saveData.dat. The result of every level on each difficulty, the skills learned, the scrolls and the statistics. Close the game first.
+= saveData.dat。每个关卡在各难度下的结果、学会的技能、卷轴和统计。请先关闭游戏。
+
+save<n>.bin from Cemu or a save dump of the console. How many vehicles and leagues are open, the jukebox and the online points. Close the game first.
+= 来自 Cemu 或主机存档备份的 save<n>.bin。已开放的赛车和联赛数量、点唱机和在线积分。请先关闭游戏。
+
+Game screen: the results of every level, skills, scrolls and statistics
+= 游戏画面：每个关卡的结果、技能、卷轴和统计
+
+Game screen: vehicles, leagues, the jukebox and online points
+= 游戏画面：赛车、联赛、点唱机和在线积分
+
+Game screen: the gold on each tile of your dungeon
+= 游戏画面：地下城每个格子上的金币
+
+Game screen: concrete, steel, cars and adamantine, the points of every research, and the rules of the world
+= 游戏画面：混凝土、钢铁、汽车和精金，每项研究的点数，以及世界规则
+
+Game screen: the equipment, upgrades and batteries you have found, with the missing ones to add, and your best challenge results
+= 游戏画面：已找到的装备、升级和电池，缺少的可以添加，以及挑战的最好成绩
+
+Game screen: lives, coins, score, the bonus Tux wears and the levels solved
+= 游戏画面：生命数、金币、分数、Tux 的增益和已通过的关卡
+
+Game screen: money, and the items and clothing you own, by their number
+= 游戏画面：金钱，以及你拥有的物品和服装（按编号）
+
+Game screen: spirit shards, skill points, corrupted blood, and the gold, health and energy of the current run
+= 游戏画面：灵魂碎片、技能点、腐化之血，以及当前一局的金币、生命值和能量
 Game screen: soul fragments and difficulty points
 = 游戏界面：灵魂碎片和难度点数
 
@@ -74518,12 +74880,6 @@ Silver Shield
 Enchanted Shield
 = Enchanted Shield
 
-Game screen: health, armor, ammo, weapons and artifacts
-= 游戏界面：生命值、护甲、弹药、武器和神器
-
-A .dsg file from the game folder. Health, armor, ammo, weapons and artifacts. Close the game first.
-= 游戏文件夹中的 .dsg 文件。生命值、护甲、弹药、武器和神器。请先关闭游戏。
-
 Game screen: skills of every operative
 = 游戏界面：每名队员的技能
 
@@ -74568,9 +74924,6 @@ saveData.txt. The colors found and the chapters finished. Close the game first.
 
 Step
 = 步骤
-
-Chapters finished
-= 完成的章节
 
 Colors
 = 颜色
@@ -74805,9 +75158,6 @@ Side {0}
 
 Weapon {0}
 = 武器 {0}
-
-Area {0}
-= 区域 {0}
 
 Challenge 1
 = 挑战 1
@@ -75234,3 +75584,183 @@ SavefileSet_0.dat from the save_steam folder. The money of each saved game. Clos
 
 Score when the level began
 = 关卡开始时的得分
+
+Airlines
+= 航空公司
+
+Game<number>.dat from the savegame folder. The money of all four airlines. Close the game first.
+= savegame 文件夹中的 Game<number>.dat。四家航空公司的资金。请先关闭游戏。
+
+SAVEGAME from the folder of the PlayStation 3 save. The ammo of each weapon. Close the game first.
+= PlayStation 3 存档文件夹中的 SAVEGAME。每件武器的弹药。请先关闭游戏。
+
+Investigators
+= 调查员
+
+lastTurn.data and levelStart.data. The health of each investigator. Close the game first.
+= lastTurn.data 和 levelStart.data。每位调查员的生命值。请先关闭游戏。
+
+CWMD.sav. The ammo of the weapons carried. Close the game first.
+= CWMD.sav。所带武器的弹药。请先关闭游戏。
+
+Profile_<name>_PlayerState.dpt and Profile_<name>_GroupState.dat. Health and the ammo of each weapon. Change both files the same way. Close the game first.
+= Profile_<name>_PlayerState.dpt 和 Profile_<name>_GroupState.dat。生命值和每件武器的弹药。请对两个文件做同样的修改。请先关闭游戏。
+
+save.<number> from the saves folder. The day, the restarts and what has happened today. Close the game first.
+= saves 文件夹中的 save.<number>。天数、重新开始次数和今天发生的事。请先关闭游戏。
+
+A .sav or .dsv file of the Nintendo DS game. Gold, the bank, and the experience, HP and MP of each character in every slot. Close the emulator first.
+= Nintendo DS 游戏的 .sav 或 .dsv 文件。每个存档位的金币、银行，以及每个角色的经验值、HP 和 MP。请先关闭模拟器。
+
+Gold coins in the bank
+= 银行里的金币
+
+player_a.dat from GTADATA. The best score of each player in every chapter. A chapter with -1 is still closed. Close the game first.
+= GTADATA 中的 player_a.dat。每位玩家在每一章的最高分。-1 表示该章尚未开放。请先关闭游戏。
+
+HTICSAV<number>.HSG / doomsav<number>.dsg. Health, armor, ammo, weapons, keys and the artifacts carried. Close the game first.
+= HTICSAV<number>.HSG / doomsav<number>.dsg。生命值、护甲、弹药、武器、钥匙和携带的神器。请先关闭游戏。
+
+CAM_, CAR_ and LOW_ saves from PlayersProfiles, also those of Sabre Squadron. The seven skills of each soldier, from 0 to 100, in the order the save keeps them. Close the game first.
+= PlayersProfiles 中的 CAM_、CAR_ 和 LOW_ 存档，也包括 Sabre Squadron 的存档。每名士兵的七项技能（0 到 100），按存档中的顺序排列。请先关闭游戏。
+
+userState.hcsf. Arcade mode, Christina and the highest difficulty of each finished level. Close the game first.
+= userState.hcsf。街机模式、克里斯蒂娜以及每个已完成关卡的最高难度。请先关闭游戏。
+
+savedata0_y0.dat holds the career: money, fans, cars and team. savedata0_ag.dat holds the wins and races. Close the game first.
+= savedata0_y0.dat 保存生涯：金钱、车迷、赛车和车队。savedata0_ag.dat 保存胜场和比赛数。请先关闭游戏。
+
+Money earned in all
+= 累计赚到的金钱
+
+Built for
+= 适用赛道
+
+Aerodynamics
+= 空气动力
+
+OL_<date>.sav. The batteries for the camera and how full the one in it is. Close the game first.
+= OL_<date>.sav。摄像机的电池数量和当前电池的电量。请先关闭游戏。
+
+Battery charge (%)
+= 电池电量（%）
+
+Last checkpoint
+= 最后的检查点
+
+Save - <date>.bytes. The drachmas in the treasury. Close the game first.
+= Save - <date>.bytes。国库中的德拉克马。请先关闭游戏。
+
+Drachmas
+= 德拉克马
+
+vip<number>.sav. The score. Close the game first.
+= vip<number>.sav。分数。请先关闭游戏。
+
+Computer
+= 电脑
+
+First meeting held
+= 已初次见面
+
+Worked today
+= 今天已工作
+
+Weapon ordered
+= 已订购武器
+
+Knife received
+= 已收到刀
+
+Owl dead
+= 猫头鹰已死
+
+No armor
+= 无护甲
+
+Elven Wand
+= 精灵魔杖
+
+Yellow key
+= 黄钥匙
+
+Green key
+= 绿钥匙
+
+Blue key
+= 蓝钥匙
+
+Arcade mode
+= 街机模式
+
+Christina
+= 克里斯蒂娜
+
+Game screen: money of all four airlines
+= 游戏界面：四家航空公司的资金
+
+Game screen: ammo of every weapon carried
+= 游戏界面：所带每件武器的弹药
+
+Game screen: health of each investigator
+= 游戏界面：每位调查员的生命值
+
+Game screen: ammo of the weapons carried
+= 游戏界面：所带武器的弹药
+
+Game screen: health and the ammo of each weapon
+= 游戏界面：生命值和每件武器的弹药
+
+Game screen: day, restarts and the events of the day
+= 游戏界面：天数、重新开始次数和当天的事件
+
+Game screen: gold, bank, and the experience, HP and MP of each character in every slot
+= 游戏界面：每个存档位的金币、银行，以及每个角色的经验值、HP 和 MP
+
+Game screen: best score of each player in every chapter
+= 游戏界面：每位玩家在每一章的最高分
+
+Game screen: health, armor, ammo, weapons, keys and artifacts
+= 游戏界面：生命值、护甲、弹药、武器、钥匙和神器
+
+Game screen: skills of each soldier, also in Sabre Squadron
+= 游戏界面：每名士兵的技能，也支持 Sabre Squadron
+
+Game screen: arcade mode, Christina and the highest difficulty of each finished level
+= 游戏界面：街机模式、克里斯蒂娜以及每个已完成关卡的最高难度
+
+Game screen: career money, fans, cars and team, and the wins and races
+= 游戏界面：生涯的金钱、车迷、赛车和车队，以及胜场和比赛数
+
+Game screen: camera batteries and how full the one in it is
+= 游戏界面：摄像机的电池数量和当前电池的电量
+
+Game screen: drachmas in the treasury
+= 游戏界面：国库中的德拉克马
+
+save_<number>.sav. Money, and unlimited money on or off. Close the game first.
+= save_<number>.sav。金钱，以及无限金钱的开关。请先关闭游戏。
+
+playerData.deq. Which of the eight levels are unlocked. Close the game first.
+= playerData.deq。八个关卡中哪些已解锁。请先关闭游戏。
+
+savegame<number>.dat. Which levels are open and finished. Close the game first.
+= savegame<number>.dat。哪些关卡已开放和已完成。请先关闭游戏。
+
+Last open level
+= 最后开放的关卡
+
+Next level open
+= 下一关已开放
+
+All cats found
+= 已找到所有猫
+
+All collectibles found
+= 已找到所有收集品
+
+Game screen: which of the eight levels are unlocked
+= 游戏界面：八个关卡中哪些已解锁
+
+Game screen: levels open and finished
+= 游戏界面：已开放和已完成的关卡

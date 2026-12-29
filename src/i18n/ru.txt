@@ -73075,6 +73075,368 @@ Ima
 Gold nuggets collected
 = Собрано самородков
 
+Story_Slot files from %LOCALAPPDATA%\BloodstainedRotN\Saved\SaveGames. Money, health and magic, shards, and everything in the bag. Close the game first.
+= Файлы Story_Slot из %LOCALAPPDATA%\BloodstainedRotN\Saved\SaveGames. Деньги, здоровье и магия, осколки и всё, что лежит в сумке. Сначала закройте игру.
+
+Extra max HP
+= Доп. макс. ОЗ
+
+Extra max MP
+= Доп. макс. ОМ
+
+Extra max bullets
+= Доп. макс. пуль
+
+SaveProfile0.save from %USERPROFILE%\AppData\LocalLow\Nosebleed Interactive\Vampire Crawlers\Save. Coins, power-ups, characters and the gem slots of every card. Close the game first.
+= SaveProfile0.save из %USERPROFILE%\AppData\LocalLow\Nosebleed Interactive\Vampire Crawlers\Save. Монеты, усиления, персонажи и гнёзда для камней каждой карты. Сначала закройте игру.
+
+cargo0.png and cargo1.png from SIGNALIS_Data\save\<profile> in the game folder. Health, supplies and ammunition, and the rounds in each weapon. The game keeps the save in the colors of the picture. Close the game first.
+= cargo0.png и cargo1.png из SIGNALIS_Data\save\<profile> в папке игры. Здоровье, припасы и боеприпасы, а также патроны в каждом оружии. Игра хранит сохранение в цветах картинки. Сначала закройте игру.
+
+Data.sav from the slot folders in %LOCALAPPDATA%\Hk_project\Saved\SaveGames. The cat's badges and B-12's memories. Close the game first.
+= Data.sav из папок слотов в %LOCALAPPDATA%\Hk_project\Saved\SaveGames. Значки кота и воспоминания B-12. Сначала закройте игру.
+
+tabssave.tabsprogress from %USERPROFILE%\AppData\LocalLow\Landfall Games\Totally Accurate Battle Simulator\Saved. The secret and legacy units you have unlocked. Close the game first.
+= tabssave.tabsprogress из %USERPROFILE%\AppData\LocalLow\Landfall Games\Totally Accurate Battle Simulator\Saved. Открытые секретные и классические юниты. Сначала закройте игру.
+
+saveData.uch from %USERPROFILE%\AppData\LocalLow\Clever Endeavour Games\Ultimate Chicken Horse. The unlocked characters and levels, by their number, and your statistics. Close the game first.
+= saveData.uch из %USERPROFILE%\AppData\LocalLow\Clever Endeavour Games\Ultimate Chicken Horse. Открытые персонажи и уровни по номерам и ваша статистика. Сначала закройте игру.
+
+Online games
+= Игры по сети
+
+Player1.json from Documents\My Games\over the hill\Saves. How far each vehicle has driven, and the areas, by their number. Close the game first.
+= Player1.json из Documents\My Games\over the hill\Saves. Сколько проехала каждая машина, и области по номерам. Сначала закройте игру.
+
+Meters driven
+= Пройдено метров
+
+Vehicle {0}
+= Машина {0}
+
+Area {0}
+= Область {0}
+
+How many of each thing Miriam has. Worn gear can't go below one. Books and key items can only be looked at.
+= Сколько каждого предмета у Мириам. Надетого снаряжения не может быть меньше одного. Книги и ключевые предметы можно только смотреть.
+
+Set a count and save; the thing joins the bag. Only what you don't have yet is listed. Key items and books are left out.
+= Задайте количество и сохраните: предмет попадёт в сумку. В списке только то, чего у вас ещё нет. Ключевые предметы и книги не включены.
+
+Each one stops at its highest level in the game.
+= Каждое останавливается на своём высшем уровне в игре.
+
+Unlock all characters
+= Открыть всех персонажей
+
+For a weapon, the number is the rounds loaded in it. Only things that are already in the bag can be changed there; the storage takes any of them.
+= Для оружия число означает заряженные патроны. В сумке можно изменить только то, что там уже есть; хранилище принимает всё.
+
+Tick a badge or memory and save; it counts as found from then on. Memories can be ticked once you have found your first one. The five that belong to the story are left out.
+= Отметьте значок или воспоминание и сохраните: с этого момента оно считается найденным. Воспоминания можно отмечать, когда найдено первое. Пять сюжетных не включены.
+
+Tick a unit and save; it is unlocked from then on. Unlocked units stay ticked.
+= Отметьте юнита и сохраните: с этого момента он открыт. Открытые юниты остаются отмеченными.
+
+Scarves
+= Шарфы
+
+Secret units
+= Секретные юниты
+
+Legacy units
+= Классические юниты
+
+Carried weapons
+= Оружие при себе
+
+Gem slots
+= Гнёзда для камней
+
+Other values
+= Другие значения
+
+Game screen: coins, experience, health, magic and bullets, the rank and grade of every shard, how many of each item is in the bag, and weapons, armor, food and materials to add
+= Экран игры: монеты, опыт, здоровье, магия и пули, ранг и степень каждого осколка, количество каждого предмета в сумке, а также оружие, броня, еда и материалы, которые можно добавить
+
+Game screen: how far each vehicle has driven, and the areas with their time of day
+= Экран игры: сколько проехала каждая машина, и области с их временем суток
+
+Game screen: health, the supplies and ammunition in the bag and in storage, and the rounds in each weapon. The save is read from the colors of the picture it is kept in
+= Экран игры: здоровье, припасы и боеприпасы в сумке и хранилище, а также патроны в каждом оружии. Сохранение читается из цветов картинки, в которой оно лежит
+
+Game screen: the badges and memories you have found, with the ones still missing to tick
+= Экран игры: найденные значки и воспоминания, недостающие можно отметить
+
+Game screen: every secret and legacy unit, with the locked ones to tick
+= Экран игры: все секретные и классические юниты, закрытые можно отметить
+
+Game screen: the characters and levels you have unlocked, by their number, and your statistics
+= Экран игры: открытые персонажи и уровни по номерам и ваша статистика
+
+Game screen: coins, the level of every power-up, characters to unlock and the gem slots of every card. The checksum is updated when you save
+= Экран игры: монеты, уровень каждого усиления, персонажи, которых можно открыть, и гнёзда для камней каждой карты. Контрольная сумма обновляется при сохранении
+
+savefile<n>.bin. Health, cigarettes, scrap and ink, and how many of each thing is in the bag, by its number. Close the game first.
+= savefile<n>.bin. Здоровье, сигареты, металлолом и чернила, а также количество каждой вещи в сумке по её номеру. Сначала закройте игру.
+
+Shell shock
+= Контузия
+
+Unlimited saves
+= Неограниченные сохранения
+
+Results
+= Результаты
+
+A .d2z file from %APPDATA%\Kalypso Media\Dungeons 2\savegames. The gold on each tile of your dungeon, by its place on the map: a treasury tile holds 100, one in the throne room 500. Close the game first.
+= Файл .d2z из %APPDATA%\Kalypso Media\Dungeons 2\savegames. Золото на каждой клетке вашего подземелья по её месту на карте: клетка сокровищницы вмещает 100, клетка тронного зала — 500. Сначала закройте игру.
+
+Gold by tile
+= Золото по клеткам
+
+A .sav file from %USERPROFILE%\AppData\LocalLow\Dionic Software\InfraSpace\saves. The colony's resources, the research and the rules of the world. Close the game first.
+= Файл .sav из %USERPROFILE%\AppData\LocalLow\Dionic Software\InfraSpace\saves. Ресурсы колонии, исследования и правила мира. Сначала закройте игру.
+
+Concrete
+= Бетон
+
+Adamantine
+= Адамантин
+
+No building costs
+= Строительство без затрат
+
+All research unlocked
+= Все исследования открыты
+
+All upgrades unlocked
+= Все улучшения открыты
+
+All needs satisfied
+= Все потребности удовлетворены
+
+Traffic is only visual
+= Движение только для вида
+
+Trucks make round trips
+= Грузовики ездят туда и обратно
+
+DefaultSlot_KIWF_01.sav from %LOCALAPPDATA%\Kani\Saved\SaveGames. The equipment, upgrades and batteries found; missing ones can be added. Close the game first.
+= DefaultSlot_KIWF_01.sav из %LOCALAPPDATA%\Kani\Saved\SaveGames. Найденное снаряжение, улучшения и батарейки; недостающие можно добавить. Сначала закройте игру.
+
+Most kills
+= Больше всего убийств
+
+slot1.stsg to slot5.stsg from the save folder, or the world files of a profile in the newer versions. Lives, coins and the bonus Tux wears, and the levels solved. Close the game first.
+= Файлы от slot1.stsg до slot5.stsg из папки сохранений или файлы миров профиля в новых версиях. Жизни, монеты, бонус Тукса и пройденные уровни. Сначала закройте игру.
+
+Tux
+= Тукс
+
+PHSaveMain.sav. Money, and the items and clothing you own, by their number. Close the game first.
+= PHSaveMain.sav. Деньги, а также ваши предметы и одежда по номерам. Сначала закройте игру.
+
+run.sav from userdata\saves in the game folder. Spirit shards, skill points and the gold, health and energy of the current run. Close the game first.
+= run.sav из userdata\saves в папке игры. Осколки духа, очки навыков, а также золото, здоровье и энергия текущего забега. Сначала закройте игру.
+
+Spirit shards
+= Осколки духа
+
+Corrupted blood
+= Осквернённая кровь
+
+Spirit shards of this run
+= Осколки духа за этот забег
+
+Items owned
+= Ваши предметы
+
+Items in the shop
+= Предметы в магазине
+
+Clothing owned
+= Ваша одежда
+
+Tick something and save; it counts as found from then on. Only what you haven't found yet is listed. Batteries pay for upgrades.
+= Отметьте что-нибудь и сохраните: с этого момента оно считается найденным. В списке только то, чего вы ещё не нашли. Батарейками оплачивают улучшения.
+
+Tick an item or piece of clothing and save; it is yours from then on. The save only knows them by number.
+= Отметьте предмет или одежду и сохраните: с этого момента вещь ваша. В сохранении у них есть только номера.
+
+Levels solved
+= Пройденные уровни
+
+Mark all levels as solved
+= Отметить все уровни пройденными
+
+Game screen: health, cigarettes, scrap, ink, medical supplies and how many of each thing is in the bag
+= Экран игры: здоровье, сигареты, металлолом, чернила, медикаменты и количество каждой вещи в сумке
+
+Operation points
+= Очки операций
+
+Bandolier
+= Патронташ
+
+Evilness
+= Злоба
+
+Hunger of the cubs
+= Голод лисят
+
+Scents followed
+= Пройденные следы
+
+Skills learned by the cubs
+= Навыки, выученные лисятами
+
+Shelters reached
+= Найденные убежища
+
+Fights
+= Схватки
+
+Traps set off
+= Сработавшие ловушки
+
+A user_*.json file from Documents\My Games\Xenonauts 2\Saves. The funds, the operation points, what each region thinks of you and the six stats of every soldier. Close the game first.
+= Файл user_*.json из Documents\My Games\Xenonauts 2\Saves. Средства, очки операций, отношение каждого региона и шесть характеристик каждого солдата. Сначала закройте игру.
+
+A .blood_west_save file from %USERPROFILE%\AppData\LocalLow\Hyperstrange\Blood West. Health, stamina, and how many rounds, potions and bandages are in each stack of the bag, up to a full one. Close the game first.
+= Файл .blood_west_save из %USERPROFILE%\AppData\LocalLow\Hyperstrange\Blood West. Здоровье, выносливость и количество патронов, зелий и бинтов в каждой стопке в сумке, вплоть до полной. Сначала закройте игру.
+
+SaveGame_<n>.save from %USERPROFILE%\AppData\LocalLow\BoundingBoxSoftware\Prodeus\SaveGames. Health, armor, the ore to spend in the shop, and the moves it sells. Close the game first.
+= SaveGame_<n>.save из %USERPROFILE%\AppData\LocalLow\BoundingBoxSoftware\Prodeus\SaveGames. Здоровье, броня, руда для магазина и приёмы, которые он продаёт. Сначала закройте игру.
+
+A .d4 file. The gold, evilness and mana in store, up to what there is room for. Close the game first.
+= Файл .d4. Золото, злоба и мана на складе, сколько хватает места. Сначала закройте игру.
+
+ProgressionData.sav from %LOCALAPPDATA%\Endling\Saved\SaveGames. How hungry the cubs are, and the results shown at the end. Close the game first.
+= ProgressionData.sav из %LOCALAPPDATA%\Endling\Saved\SaveGames. Насколько голодны лисята и итоги, которые показывают в конце. Сначала закройте игру.
+
+Game screen: the funds, operation points, regions and each soldier's six stats
+= Экран игры: средства, очки операций, регионы и шесть характеристик каждого солдата
+
+Game screen: health, stamina and the stacks in the bag
+= Экран игры: здоровье, выносливость и стопки в сумке
+
+Game screen: health, armor, ore and the moves from the shop
+= Экран игры: здоровье, броня, руда и приёмы из магазина
+
+Game screen: the gold, evilness and mana in store
+= Экран игры: золото, злоба и мана на складе
+
+Game screen: how hungry the cubs are, and the results shown at the end
+= Экран игры: голод лисят и итоги в конце
+
+Chapters started
+= Начатые главы
+
+Chapters finished
+= Пройденные главы
+
+Teleporters
+= Телепорты
+
+Assignments
+= Задания
+
+Cycles
+= Циклы
+
+Symbols
+= Символы
+
+Reactors
+= Реакторы
+
+Best cycles
+= Рекорд по циклам
+
+Best symbols
+= Рекорд по символам
+
+Best reactors
+= Рекорд по реакторам
+
+SG_GameState_<n>.sav from HellPie\Saved\SaveGames in the game's folder. The horns, levels, challenges and teleporters you have. You can add missing ones, not take any away. Close the game first.
+= SG_GameState_<n>.sav из HellPie\Saved\SaveGames в папке игры. Рога, уровни, испытания и телепорты, которые у вас есть. Недостающие можно добавить, но убрать ничего нельзя. Сначала закройте игру.
+
+SaveGame.sav. The chapters you have started and finished, and the baby's skins. You can add missing ones, not take any away. Close the game first.
+= SaveGame.sav. Начатые и пройденные главы и облики малыша. Недостающие можно добавить, но убрать ничего нельзя. Сначала закройте игру.
+
+000.user from %LOCALAPPDATA%\Zachtronics Industries\SpaceChem\save. Whether each assignment is passed, and its cycles, symbols and reactors. Close the game first.
+= 000.user из %LOCALAPPDATA%\Zachtronics Industries\SpaceChem\save. Пройдено ли каждое задание, его циклы, символы и реакторы. Сначала закройте игру.
+
+Game screen: horns, levels, challenges and teleporters to unlock
+= Экран игры: рога, уровни, испытания и телепорты для разблокировки
+
+Game screen: chapters started and finished, and skins to unlock
+= Экран игры: начатые и пройденные главы и облики для разблокировки
+
+Game screen: every assignment, with its cycles, symbols and reactors
+= Экран игры: каждое задание с его циклами, символами и реакторами
+
+Vehicles unlocked
+= Открытые машины
+
+Leagues unlocked
+= Открытые лиги
+
+Jukebox
+= Музыкальный автомат
+
+Online points
+= Сетевые очки
+
+Shadows created
+= Созданные тени
+
+Shadow leaps
+= Прыжки в тень
+
+Scrolls found
+= Найденные свитки
+
+Easy levels
+= Лёгкие уровни
+
+Normal levels
+= Обычные уровни
+
+Hard levels
+= Трудные уровни
+
+saveData.dat. The result of every level on each difficulty, the skills learned, the scrolls and the statistics. Close the game first.
+= saveData.dat. Результат каждого уровня на каждой сложности, изученные навыки, свитки и статистика. Сначала закройте игру.
+
+save<n>.bin from Cemu or a save dump of the console. How many vehicles and leagues are open, the jukebox and the online points. Close the game first.
+= save<n>.bin из Cemu или копии сохранений консоли. Сколько машин и лиг открыто, музыкальный автомат и сетевые очки. Сначала закройте игру.
+
+Game screen: the results of every level, skills, scrolls and statistics
+= Экран игры: результаты каждого уровня, навыки, свитки и статистика
+
+Game screen: vehicles, leagues, the jukebox and online points
+= Экран игры: машины, лиги, музыкальный автомат и сетевые очки
+
+Game screen: the gold on each tile of your dungeon
+= Экран игры: золото на каждой клетке вашего подземелья
+
+Game screen: concrete, steel, cars and adamantine, the points of every research, and the rules of the world
+= Экран игры: бетон, сталь, машины и адамантин, очки каждого исследования и правила мира
+
+Game screen: the equipment, upgrades and batteries you have found, with the missing ones to add, and your best challenge results
+= Экран игры: найденное снаряжение, улучшения и батарейки, недостающие можно добавить, и лучшие результаты испытаний
+
+Game screen: lives, coins, score, the bonus Tux wears and the levels solved
+= Экран игры: жизни, монеты, счёт, бонус Тукса и пройденные уровни
+
+Game screen: money, and the items and clothing you own, by their number
+= Экран игры: деньги, а также ваши предметы и одежда по номерам
+
+Game screen: spirit shards, skill points, corrupted blood, and the gold, health and energy of the current run
+= Экран игры: осколки духа, очки навыков, осквернённая кровь, а также золото, здоровье и энергия текущего забега
 Game screen: soul fragments and difficulty points
 = Экран игры: осколки душ и очки сложности
 
@@ -74518,12 +74880,6 @@ Silver Shield
 Enchanted Shield
 = Enchanted Shield
 
-Game screen: health, armor, ammo, weapons and artifacts
-= Экран игры: здоровье, броня, боеприпасы, оружие и артефакты
-
-A .dsg file from the game folder. Health, armor, ammo, weapons and artifacts. Close the game first.
-= Файл .dsg из папки игры. Здоровье, броня, боеприпасы, оружие и артефакты. Сначала закройте игру.
-
 Game screen: skills of every operative
 = Экран игры: навыки каждого оперативника
 
@@ -74568,9 +74924,6 @@ saveData.txt. The colors found and the chapters finished. Close the game first.
 
 Step
 = Шаг
-
-Chapters finished
-= Пройдено глав
 
 Colors
 = Цвета
@@ -74805,9 +75158,6 @@ Side {0}
 
 Weapon {0}
 = Оружие {0}
-
-Area {0}
-= Область {0}
 
 Challenge 1
 = Испытание 1
@@ -75234,3 +75584,183 @@ SavefileSet_0.dat from the save_steam folder. The money of each saved game. Clos
 
 Score when the level began
 = Счёт в начале уровня
+
+Airlines
+= Авиакомпании
+
+Game<number>.dat from the savegame folder. The money of all four airlines. Close the game first.
+= Game<number>.dat из папки savegame. Деньги всех четырёх авиакомпаний. Сначала закройте игру.
+
+SAVEGAME from the folder of the PlayStation 3 save. The ammo of each weapon. Close the game first.
+= SAVEGAME из папки сохранения PlayStation 3. Боеприпасы каждого оружия. Сначала закройте игру.
+
+Investigators
+= Сыщики
+
+lastTurn.data and levelStart.data. The health of each investigator. Close the game first.
+= lastTurn.data и levelStart.data. Здоровье каждого сыщика. Сначала закройте игру.
+
+CWMD.sav. The ammo of the weapons carried. Close the game first.
+= CWMD.sav. Боеприпасы носимого оружия. Сначала закройте игру.
+
+Profile_<name>_PlayerState.dpt and Profile_<name>_GroupState.dat. Health and the ammo of each weapon. Change both files the same way. Close the game first.
+= Profile_<name>_PlayerState.dpt и Profile_<name>_GroupState.dat. Здоровье и боеприпасы каждого оружия. Меняйте оба файла одинаково. Сначала закройте игру.
+
+save.<number> from the saves folder. The day, the restarts and what has happened today. Close the game first.
+= save.<number> из папки saves. День, перезапуски и события этого дня. Сначала закройте игру.
+
+A .sav or .dsv file of the Nintendo DS game. Gold, the bank, and the experience, HP and MP of each character in every slot. Close the emulator first.
+= Файл .sav или .dsv игры для Nintendo DS. Золото, банк, а также опыт, HP и MP каждого персонажа в каждом слоте. Сначала закройте эмулятор.
+
+Gold coins in the bank
+= Золотые монеты в банке
+
+player_a.dat from GTADATA. The best score of each player in every chapter. A chapter with -1 is still closed. Close the game first.
+= player_a.dat из GTADATA. Лучший счёт каждого игрока в каждой главе. Глава со значением -1 ещё закрыта. Сначала закройте игру.
+
+HTICSAV<number>.HSG / doomsav<number>.dsg. Health, armor, ammo, weapons, keys and the artifacts carried. Close the game first.
+= HTICSAV<number>.HSG / doomsav<number>.dsg. Здоровье, броня, боеприпасы, оружие, ключи и носимые артефакты. Сначала закройте игру.
+
+CAM_, CAR_ and LOW_ saves from PlayersProfiles, also those of Sabre Squadron. The seven skills of each soldier, from 0 to 100, in the order the save keeps them. Close the game first.
+= Сохранения CAM_, CAR_ и LOW_ из PlayersProfiles, в том числе из Sabre Squadron. Семь навыков каждого солдата, от 0 до 100, в том порядке, в каком их хранит сохранение. Сначала закройте игру.
+
+userState.hcsf. Arcade mode, Christina and the highest difficulty of each finished level. Close the game first.
+= userState.hcsf. Аркадный режим, Кристина и наивысшая сложность каждого пройденного уровня. Сначала закройте игру.
+
+savedata0_y0.dat holds the career: money, fans, cars and team. savedata0_ag.dat holds the wins and races. Close the game first.
+= В savedata0_y0.dat хранится карьера: деньги, фанаты, машины и команда. В savedata0_ag.dat хранятся победы и гонки. Сначала закройте игру.
+
+Money earned in all
+= Всего заработано денег
+
+Built for
+= Для трасс
+
+Aerodynamics
+= Аэродинамика
+
+OL_<date>.sav. The batteries for the camera and how full the one in it is. Close the game first.
+= OL_<date>.sav. Батареи для камеры и заряд вставленной. Сначала закройте игру.
+
+Battery charge (%)
+= Заряд батареи (%)
+
+Last checkpoint
+= Последняя контрольная точка
+
+Save - <date>.bytes. The drachmas in the treasury. Close the game first.
+= Save - <date>.bytes. Драхмы в казне. Сначала закройте игру.
+
+Drachmas
+= Драхмы
+
+vip<number>.sav. The score. Close the game first.
+= vip<number>.sav. Счёт. Сначала закройте игру.
+
+Computer
+= Компьютер
+
+First meeting held
+= Первая встреча состоялась
+
+Worked today
+= Сегодня работал
+
+Weapon ordered
+= Оружие заказано
+
+Knife received
+= Нож получен
+
+Owl dead
+= Сова мертва
+
+No armor
+= Без брони
+
+Elven Wand
+= Эльфийский жезл
+
+Yellow key
+= Жёлтый ключ
+
+Green key
+= Зелёный ключ
+
+Blue key
+= Синий ключ
+
+Arcade mode
+= Аркадный режим
+
+Christina
+= Кристина
+
+Game screen: money of all four airlines
+= Экран игры: деньги всех четырёх авиакомпаний
+
+Game screen: ammo of every weapon carried
+= Экран игры: боеприпасы каждого носимого оружия
+
+Game screen: health of each investigator
+= Экран игры: здоровье каждого сыщика
+
+Game screen: ammo of the weapons carried
+= Экран игры: боеприпасы носимого оружия
+
+Game screen: health and the ammo of each weapon
+= Экран игры: здоровье и боеприпасы каждого оружия
+
+Game screen: day, restarts and the events of the day
+= Экран игры: день, перезапуски и события дня
+
+Game screen: gold, bank, and the experience, HP and MP of each character in every slot
+= Экран игры: золото, банк, а также опыт, HP и MP каждого персонажа в каждом слоте
+
+Game screen: best score of each player in every chapter
+= Экран игры: лучший счёт каждого игрока в каждой главе
+
+Game screen: health, armor, ammo, weapons, keys and artifacts
+= Экран игры: здоровье, броня, боеприпасы, оружие, ключи и артефакты
+
+Game screen: skills of each soldier, also in Sabre Squadron
+= Экран игры: навыки каждого солдата, также в Sabre Squadron
+
+Game screen: arcade mode, Christina and the highest difficulty of each finished level
+= Экран игры: аркадный режим, Кристина и наивысшая сложность каждого пройденного уровня
+
+Game screen: career money, fans, cars and team, and the wins and races
+= Экран игры: деньги, фанаты, машины и команда карьеры, а также победы и гонки
+
+Game screen: camera batteries and how full the one in it is
+= Экран игры: батареи для камеры и заряд вставленной
+
+Game screen: drachmas in the treasury
+= Экран игры: драхмы в казне
+
+save_<number>.sav. Money, and unlimited money on or off. Close the game first.
+= save_<number>.sav. Деньги, а также бесконечные деньги (вкл. или выкл.). Сначала закройте игру.
+
+playerData.deq. Which of the eight levels are unlocked. Close the game first.
+= playerData.deq. Какие из восьми уровней открыты. Сначала закройте игру.
+
+savegame<number>.dat. Which levels are open and finished. Close the game first.
+= savegame<number>.dat. Какие уровни открыты и пройдены. Сначала закройте игру.
+
+Last open level
+= Последний открытый уровень
+
+Next level open
+= Следующий уровень открыт
+
+All cats found
+= Все кошки найдены
+
+All collectibles found
+= Все коллекционные предметы найдены
+
+Game screen: which of the eight levels are unlocked
+= Экран игры: какие из восьми уровней открыты
+
+Game screen: levels open and finished
+= Экран игры: открытые и пройденные уровни
