@@ -1,0 +1,30 @@
+name = "Shaun Palmer's Pro Snowboarder (PlayStation 2)"
+tab = "Riders"
+accent = [60, 110, 170]
+kind = "Shaun Palmer's Pro Snowboarder save"
+markers = ["/Movies/Movies"]
+subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change rider stats, levels, cheats, and movies."
+
+[[sections]]
+title = "Movies"
+rows = [
+    ["Movies", "/Movies/Movies"],
+]
+
+[[tables]]
+title = "Rider stats"
+path = "/Riders"
+name = []
+cols = [["Ollie", "/Ollie"], ["Spin", "/Spin"], ["Speed", "/Speed"], ["Land", "/Land"], ["Balance", "/Balance"]]
+
+[[tables]]
+title = "Levels completed"
+path = "/Riders"
+name = []
+cols = [["Norden", "/Norden"], ["Aspen", "/Aspen"], ["Kirkwood", "/Kirkwood"], ["South Lake Tahoe", "/South Lake Tahoe"], ["Snowbird", "/Snowbird"], ["Tahoe City", "/Tahoe City"], ["Mt. Hood", "/Mt. Hood"], ["Anaheim", "/Anaheim"]]
+
+[[tables]]
+title = "Cheats"
+path = "/Cheats"
+name = []
+cols = [["Unlocked", ""]]

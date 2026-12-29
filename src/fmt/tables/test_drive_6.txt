@@ -1,0 +1,25 @@
+!kind|Test Drive 6 save
+!size|2000
+!text|0|SC
+!is|4|827382648272827381408263827182688275826481408255
+!sum|u32|u8|204|2000|200
+General>Money|374|u32|0..999999999
+@place|0=1st|65535=Not finished
+Tournaments>Class 1, tour 1|43c|u16|@place
+Tournaments>Class 1, tour 2|48c|u16|@place
+Tournaments>Class 2, tour 1|5d4|u16|@place
+Tournaments>Class 2, tour 2|624|u16|@place
+Tournaments>Class 3, tour 1|76c|u16|@place
+Tournaments>Class 3, tour 2|7bc|u16|@place
+Tournaments>Class 4, tour 1|904|u16|@place
+Tournaments>Class 4, tour 2|954|u16|@place
+Stop the racers>Paris|a89|u8|0..5
+Stop the racers>New York|a8a|u8|0..5
+Stop the racers>Rome|a8b|u8|0..5
+Stop the racers>Hong Kong|a8c|u8|0..5
+Stop the racers>London|a8d|u8|0..5
+Stop the bomber>Paris|a95|u8?1|
+Stop the bomber>New York|a96|u8?1|
+Stop the bomber>Rome|a97|u8?1|
+Stop the bomber>Hong Kong|a98|u8?1|
+Stop the bomber>London|a99|u8?1|

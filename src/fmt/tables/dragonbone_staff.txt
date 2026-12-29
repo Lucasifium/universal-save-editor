@@ -1,0 +1,29 @@
+!kind|Heroes of Might and Magic: Quest for the DragonBone Staff save
+!size|d548
+!is|6e0|20283038404040403838404040465050
+!le|37|u8|99|1|14
+!le|9372|u16|999
+!le|9544|u32|99999999
+Hero>Name|0|t10|-
+Hero>Gold|9544|u32|0..99999999
+Hero>Leadership|9372|u16|0..999
+Hero>Commission|9374|u16|0..32767
+Army>Troop 1|9378|u16|0..999
+Army>Troop 2|937a|u16|0..999
+Army>Troop 3|937c|u16|0..999
+Army>Troop 4|937e|u16|0..999
+Army>Troop 5|9380|u16|0..999
+Spells>Clone|37|u8|0..99
+Spells>Teleport|38|u8|0..99
+Spells>Fireball|39|u8|0..99
+Spells>Lightning|3a|u8|0..99
+Spells>Freeze|3b|u8|0..99
+Spells>Resurrect|3c|u8|0..99
+Spells>Turn Undead|3d|u8|0..99
+Spells>Bridge|3e|u8|0..99
+Spells>Time Stop|3f|u8|0..99
+Spells>Find Villain|40|u8|0..99
+Spells>Castle Gate|41|u8|0..99
+Spells>Town Gate|42|u8|0..99
+Spells>Instant Army|43|u8|0..99
+Spells>Raise Control|44|u8|0..99

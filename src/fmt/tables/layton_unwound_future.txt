@@ -1,0 +1,10 @@
+!kind|Professor Layton and the Unwound Future save
+!size|8000
+!head|4|4c4159544f4e4a494b414e52594f4b4f
+!crc32|404|5800|400
+General>Name|410|t10|-
+General>Picarats|700|u16|0..9999
+General>Puzzles found|702|u8|-
+General>Puzzles solved|703|u8|-
+General>Hint coins|706|u16|0..300
+General>Hint coins found|704|u16|-

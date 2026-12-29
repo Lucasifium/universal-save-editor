@@ -1,0 +1,32 @@
+!kind|Zelda II save
+!size|2000
+!head|1400|a500
+!head|1498|5a00
+!slots|32|3|1402
+!not|26|f4f4f4f4f4f4f4f4
+!le|0|u8|8|1|3
+!le|c|u8|8|1|2
+Link>Attack level|0|u8|1..8
+Link>Magic level|1|u8|1..8
+Link>Life level|2|u8|1..8
+Link>Heart containers|d|u8|1..8
+Link>Magic containers|c|u8|1..8
+Link>Crystals left to place|1d|u8|0..6
+Link>Downward thrust|1f|b4|
+Link>Upward thrust|1f|b2|
+Spells>Shield|4|u8?1|
+Spells>Jump|5|u8?1|
+Spells>Life|6|u8?1|
+Spells>Fairy|7|u8?1|
+Spells>Fire|8|u8?1|
+Spells>Reflect|9|u8?1|
+Spells>Spell|a|u8?1|
+Spells>Thunder|b|u8?1|
+Items>Candle|e|u8?1|
+Items>Glove|f|u8?1|
+Items>Raft|10|u8?1|
+Items>Boots|11|u8?1|
+Items>Flute|12|u8?1|
+Items>Cross|13|u8?1|
+Items>Hammer|14|u8?1|
+Items>Magic Key|15|u8?1|
