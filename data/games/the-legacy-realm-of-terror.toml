@@ -1,0 +1,25 @@
+name = "The Legacy: Realm of Terror"
+tab = "Character"
+accent = [110, 80, 130]
+kind = "The Legacy: Realm of Terror save"
+markers = ["/Character"]
+subtitle = '''Close the game first.'''
+
+[[sections]]
+title = "Character"
+rows = [
+    ["Dexterity", "/Character/Dexterity"],
+    ["Knowledge", "/Character/Knowledge"],
+    ["Stamina", "/Character/Stamina"],
+    ["Strength", "/Character/Strength"],
+    ["Willpower", "/Character/Willpower"],
+]
+
+[[sections]]
+title = "Health"
+rows = [
+    ["Max health", "/Health/Max health"],
+    ["Health", "/Health/Health"],
+    ["Max magic", "/Health/Max magic"],
+    ["Magic", "/Health/Magic"],
+]

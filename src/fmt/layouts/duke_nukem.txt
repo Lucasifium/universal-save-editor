@@ -1,0 +1,7 @@
+@yn|0=No|1=Yes
+Duke>Health|10|u16|1..9
+Duke>Firepower|a|u16|1..4
+Duke>Level|8|u16+1|-
+Items>Boots|c|u16|@yn
+Items>Grappling hook|e|u16|@yn
+Items>Robot hand|12|u16|@yn

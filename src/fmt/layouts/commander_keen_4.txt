@@ -1,0 +1,25 @@
+@yn|0=No|1=Yes
+@diff|1=Easy|2=Normal|3=Hard
+Keen>Lives|7a|u16|0..99
+Keen>Ammo|68|u16|0..99
+Keen>Score|60|u32|0..99999999
+Keen>Difficulty|7c|u16|@diff
+Items>Wet suit|6c|u16|@yn
+Finished levels>Level 1|30|u16|0..1
+Finished levels>Level 2|32|u16|0..1
+Finished levels>Level 3|34|u16|0..1
+Finished levels>Level 4|36|u16|0..1
+Finished levels>Level 5|38|u16|0..1
+Finished levels>Level 6|3a|u16|0..1
+Finished levels>Level 7|3c|u16|0..1
+Finished levels>Level 8|3e|u16|0..1
+Finished levels>Level 9|40|u16|0..1
+Finished levels>Level 10|42|u16|0..1
+Finished levels>Level 11|44|u16|0..1
+Finished levels>Level 12|46|u16|0..1
+Finished levels>Level 13|48|u16|0..1
+Finished levels>Level 14|4a|u16|0..1
+Finished levels>Level 15|4c|u16|0..1
+Finished levels>Level 16|4e|u16|0..1
+Finished levels>Level 17|50|u16|0..1
+Finished levels>Level 18|52|u16|0..1

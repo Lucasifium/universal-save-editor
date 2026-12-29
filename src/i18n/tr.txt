@@ -76450,6 +76450,111 @@ Chakra
 Max chakra
 = Maks. çakra
 
+Keen
+= Keen
+
+Wet suit
+= Dalgıç giysisi
+
+Ship parts
+= Gemi parçaları
+
+Vacuum cleaner
+= Elektrikli süpürge
+
+Joystick
+= Joystick
+
+Pogo stick
+= Zıplama çubuğu
+
+Vulcan rounds
+= Vulcan mermisi
+
+Missiles and bombs
+= Füzeler ve bombalar
+
+Robot hand
+= Robot el
+
+Axis units
+= Mihver birlikleri
+
+Allied units
+= Müttefik birlikleri
+
+Skipper
+= Kaptan
+
+Torpedoes
+= Torpidolar
+
+Forward torpedoes
+= Baş torpidoları
+
+Aft torpedoes
+= Kıç torpidoları
+
+Loaded forward tubes
+= Dolu baş kovanları
+
+Loaded aft tubes
+= Dolu kıç kovanları
+
+Mystic
+= Mistik
+
+Max vitality
+= Maks. canlılık
+
+Game screen: lives, ammo, score, ship parts and finished levels
+= Oyun ekranı: canlar, cephane, puan, gemi parçaları ve bitirilen bölümler
+
+Game screen: lives, ammo, score, wet suit and finished levels
+= Oyun ekranı: canlar, cephane, puan, dalgıç giysisi ve bitirilen bölümler
+
+Game screen: attributes, skills, vitality, mana and skill points
+= Oyun ekranı: özellikler, beceriler, canlılık, mana ve beceri puanları
+
+Game screen: health, firepower and items
+= Oyun ekranı: sağlık, ateş gücü ve eşyalar
+
+Game screen: a pilot's money
+= Oyun ekranı: bir pilotun parası
+
+Game screen: rank and medals
+= Oyun ekranı: rütbe ve madalyalar
+
+Game screen: attributes, gold, potions, arrows and magic cubes
+= Oyun ekranı: özellikler, altın, iksirler, oklar ve sihirli küpler
+
+Game screen: torpedoes and loaded tubes
+= Oyun ekranı: torpidolar ve dolu kovanlar
+
+Game screen: attributes, health and magic
+= Oyun ekranı: özellikler, sağlık ve büyü
+
+Game screen: health, armor, weapons, ammunition, scrolls and potions
+= Oyun ekranı: sağlık, zırh, silahlar, cephane, parşömenler ve iksirler
+
+Game screen: energy, shields, lives, weapons and missiles
+= Oyun ekranı: enerji, kalkanlar, canlar, silahlar ve füzeler
+
+Game screen: credits and reputation
+= Oyun ekranı: kredi ve itibar
+
+Game screen: the attributes of the Avatar and companions
+= Oyun ekranı: Avatar'ın ve yoldaşlarının özellikleri
+
+Game screen: ammunition, medicine and armor plates
+= Oyun ekranı: cephane, ilaç ve zırh plakaları
+
+Game screen: the strength of every unit
+= Oyun ekranı: her birliğin gücü
+
+Game screen: the energy of the vial
+= Oyun ekranı: şişenin enerjisi
+
 Green loot
 = Yeşil ganimet
 

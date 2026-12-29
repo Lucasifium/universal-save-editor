@@ -17,6 +17,7 @@ mod city_car_driving2;
 mod conspiracy_wmd;
 mod constantine;
 mod cthulhu_wasted_land;
+mod cybermage;
 mod deaths_gambit;
 mod deathwatch;
 mod dinner_with_an_owl;
@@ -29,8 +30,8 @@ mod heretic;
 mod hidden_dangerous2;
 mod hunting_unlimited;
 mod jaws_unleashed;
-mod king_of_fighters_13;
 mod journeyman_project;
+mod king_of_fighters_13;
 mod little_big_adventure;
 mod mad_riders;
 mod mad_trax;
@@ -43,9 +44,12 @@ mod ninja_gaiden_4;
 mod one_piece_uwr;
 mod operation_matriarchy;
 mod outlast;
+mod panzer_general;
+mod privateer;
 mod raven_shield;
 mod river_city_ransom;
 mod sanguo_lizhi_zhuan_2;
+mod serpent_isle;
 mod skulls_of_the_shogun;
 mod story_flags;
 mod sudden_strike_4;
@@ -64,6 +68,7 @@ mod zorro;
 
 pub const READERS: &[Format] = &[
     (airline_tycoon::looks, airline_tycoon::parse),
+    (assassins_creed_2::looks, assassins_creed_2::parse),
     (auryn_quest::looks, auryn_quest::parse),
     (avatar::looks, avatar::parse),
     (awe_adventures::looks, awe_adventures::parse),
@@ -74,21 +79,21 @@ pub const READERS: &[Format] = &[
     (conspiracy_wmd::looks, conspiracy_wmd::parse),
     (constantine::looks, constantine::parse),
     (cthulhu_wasted_land::looks, cthulhu_wasted_land::parse),
+    (cybermage::looks, cybermage::parse),
     (deaths_gambit::looks, deaths_gambit::parse),
     (deathwatch::looks, deathwatch::parse),
     (dinner_with_an_owl::looks, dinner_with_an_owl::parse),
     (doom_legacy::looks, doom_legacy::parse),
-    (ghost_recon::looks, ghost_recon::parse),
-    (assassins_creed_2::looks, assassins_creed_2::parse),
     (flatout::looks, flatout::parse),
+    (ghost_recon::looks, ghost_recon::parse),
     (gris::looks, gris::parse),
     (gta_london::looks, gta_london::parse),
     (heretic::looks, heretic::parse),
     (hidden_dangerous2::looks, hidden_dangerous2::parse),
     (hunting_unlimited::looks, hunting_unlimited::parse),
     (jaws_unleashed::looks, jaws_unleashed::parse),
-    (king_of_fighters_13::looks, king_of_fighters_13::parse),
     (journeyman_project::looks, journeyman_project::parse),
+    (king_of_fighters_13::looks, king_of_fighters_13::parse),
     (little_big_adventure::looks, little_big_adventure::parse),
     (mad_riders::looks, mad_riders::parse),
     (mad_trax::looks, mad_trax::parse),
@@ -101,9 +106,12 @@ pub const READERS: &[Format] = &[
     (one_piece_uwr::looks, one_piece_uwr::parse),
     (operation_matriarchy::looks, operation_matriarchy::parse),
     (outlast::looks, outlast::parse),
+    (panzer_general::looks, panzer_general::parse),
+    (privateer::looks, privateer::parse),
     (raven_shield::looks, raven_shield::parse),
     (river_city_ransom::looks, river_city_ransom::parse),
     (sanguo_lizhi_zhuan_2::looks, sanguo_lizhi_zhuan_2::parse),
+    (serpent_isle::looks, serpent_isle::parse),
     (skulls_of_the_shogun::looks, skulls_of_the_shogun::parse),
     (story_flags::looks, story_flags::parse),
     (sudden_strike_4::looks, sudden_strike_4::parse),
@@ -115,8 +123,8 @@ pub const READERS: &[Format] = &[
     (virus_the_game::looks, virus_the_game::parse),
     (walking_dead_si::looks, walking_dead_si::parse),
     (wild_eight::looks, wild_eight::parse),
-    (world_racing::looks, world_racing::parse),
     (wizardry7::looks, wizardry7::parse),
+    (world_racing::looks, world_racing::parse),
     (xin_shenqi_3::looks, xin_shenqi_3::parse),
     (zorro::looks, zorro::parse),
 ];

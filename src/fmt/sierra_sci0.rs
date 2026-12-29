@@ -8,7 +8,9 @@ use super::fields::{Builder, Checksum, Choices, Kind};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Sierra SCI save";
-const HEAD: usize = 14;
+/// The version, in at most nine letters, ends with a new line.
+const VERSION: usize = 4;
+const VERSION_MOST: usize = 9;
 /// Bytes at the start of memory that are not saved: addresses are this much higher.
 const BASE: usize = 0x1510;
 const GAME: Names = Names { base: BASE, player: "ego", game: "KQ4" };
@@ -20,8 +22,8 @@ pub(super) struct Names {
     pub game: &'static str,
 }
 /// The first word of every object. The object's own address is that of the byte after its head.
-const OBJECT: u16 = 0x1234;
-const HEAD_OF_OBJECT: usize = 8;
+pub(super) const OBJECT: u16 = 0x1234;
+pub(super) const HEAD_OF_OBJECT: usize = 8;
 const NAME: usize = 6;
 const OWNER: usize = 12;
 const VIEW: usize = 14;
@@ -99,13 +101,13 @@ fn pack(d: &[u8]) -> Vec<u8> {
 
 /// The game's memory and where its packed bytes begin.
 pub(super) fn memory(d: &[u8]) -> Option<(Vec<u8>, usize)> {
-    let head = d.get(..HEAD)?;
-    // Shorter versions are filled up with spaces ("1.200    ").
-    let version = head[4..13].trim_ascii_end();
+    let end = d.get(VERSION..=VERSION + VERSION_MOST)?.iter().position(|c| *c == b'\n')?;
+    // Some games fill shorter versions up with spaces ("1.200    ").
+    let version = d[VERSION..VERSION + end].trim_ascii_end();
     if !version.iter().all(|c| c.is_ascii_digit() || *c == b'.') || !version.contains(&b'.') {
         return None;
     }
-    let (_, at) = unpack(d, HEAD, 0x1000)?;
+    let (_, at) = unpack(d, VERSION + end + 1, 0x1000)?;
     let size = usize::from(u16_at(d, 2)?);
     let (out, end) = unpack(d, at, size)?;
     (out.len() == size && end == d.len()).then_some((out, at))
@@ -128,7 +130,7 @@ fn object(m: &[u8], base: usize, address: usize) -> Option<usize> {
     (u16_at(m, at.checked_sub(HEAD_OF_OBJECT)?)? == OBJECT).then_some(at)
 }
 
-fn name(m: &[u8], base: usize, object: usize) -> Option<&str> {
+pub(super) fn name(m: &[u8], base: usize, object: usize) -> Option<&str> {
     let from = size16_at(m, object + NAME)?.checked_sub(base)?;
     let text = m.get(from..)?;
     let text = text[..text.len().min(40)].split(|&c| c == 0).next()?;
@@ -147,8 +149,13 @@ pub(super) fn globals(m: &[u8], n: &Names) -> Option<usize> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (m, _) = memory(d).ok_or("not a King's Quest IV save")?;
-    let vars = globals(&m, &GAME).ok_or("not a King's Quest IV save")?;
+    story(d, &GAME, KIND, |m, item| u16_at(m, item + VIEW).is_some_and(|v| ITEM_VIEWS.contains(&v)))
+}
+
+/// The score, the room and the things to carry: the objects that `is_item` picks out.
+pub(super) fn story(d: &[u8], game: &Names, kind: &str, is_item: impl Fn(&[u8], usize) -> bool) -> Result<TreeDoc, String> {
+    let (m, _) = memory(d).ok_or("not a save of this game")?;
+    let vars = globals(&m, game).ok_or("not a save of this game")?;
     let var = |n: usize| u16_at(&m, vars + 2 * n).unwrap_or(0);
     let mut b = Builder::new(&m);
     b.inside(d, put);
@@ -159,16 +166,16 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let player = u64::from(var(0));
     for at in memchr::memmem::find_iter(&m, &OBJECT.to_le_bytes()) {
         let item = at + HEAD_OF_OBJECT;
-        if !u16_at(&m, item + VIEW).is_some_and(|v| ITEM_VIEWS.contains(&v)) {
+        if !is_item(&m, item) {
             continue;
         }
-        let (Some(name), Some(owner)) = (name(&m, BASE, item), u16_at(&m, item + OWNER)) else { continue };
+        let (Some(name), Some(owner)) = (name(&m, game.base, item), u16_at(&m, item + OWNER)) else { continue };
         let owner = u64::from(owner);
         let away = if owner == player { NOWHERE } else { owner };
         let both = Choices::new(&[("Yes".to_string(), player), ("No".to_string(), away)]);
         b.pick_from(&["Items", name, "Carried"], item + OWNER, Kind::U16, &both);
     }
-    Ok(b.finish(KIND, Checksum::None))
+    Ok(b.finish(kind, Checksum::None))
 }
 
 #[cfg(test)]

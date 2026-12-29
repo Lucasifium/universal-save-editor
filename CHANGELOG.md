@@ -2,6 +2,30 @@
 
 ## Unreleased
 
+- New game: Aporia: Beyond the Valley (the energy of the vial).
+- New game: Codename: Iceman (score and carried items).
+- New game: Commander Keen: Invasion of the Vorticons (lives, ammo, score, ship parts and finished levels).
+- New game: Commander Keen 4: Secret of the Oracle (lives, ammo, score, wet suit and finished levels).
+- New game: Ultima Underworld: The Stygian Abyss (attributes, skills, vitality, mana and skill points).
+- New game: Duke Nukem (1991) (health, firepower and items).
+- New game: Street Rod 2: The Next Generation (cash).
+- New game: Subwar 2050 (a pilot's money).
+- New game: Star Wars: Rogue Squadron 3D (rank and medals).
+- New game: SimFarm (money).
+- New game: TechnoMage: Return of Eternity (attributes, gold, potions, arrows and magic cubes).
+- New game: BloodNet (money).
+- New game: Silent Service II (torpedoes and loaded tubes).
+- New game: The Legacy: Realm of Terror (attributes, health and magic).
+- New game: Witchhaven (health, armor, weapons, ammunition, scrolls and potions).
+- New game: Descent (energy, shields, lives, weapons and missiles).
+- New game: Descent II (energy, shields, lives, weapons and missiles).
+- New game: Wing Commander: Privateer (credits and reputation).
+- New game: Ultima VII Part Two: Serpent Isle (the attributes of the Avatar and companions).
+- New game: CyberMage: Darklight Awakening (ammunition, medicine and armor plates).
+- New game: Panzer General (1994) (the strength of every unit).
+- Hexen: saves of the first release open too.
+- The Legend of Kyrandia: Book One: the DOS game's own saves open too, with the inventory to edit.
+- Jagged Alliance 2: Unfinished Business saves open too.
 - New screen: Mortal Kombat: Deadly Alliance for the PlayStation 2 (koins, Konquest missions done, wins and losses).
 - New screen: Tactics Ogre for the PlayStation (money, every unit's level and stats).
 - New screen: Super Mario Advance 4: Super Mario Bros. 3 for the Game Boy Advance (lives, coins and items).

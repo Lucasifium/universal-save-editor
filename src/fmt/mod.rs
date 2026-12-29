@@ -23,6 +23,7 @@ pub mod carnivores2;
 pub mod command_conquer;
 pub mod crash_nsane;
 pub mod deadpool;
+pub mod dos_games;
 pub mod ducktales;
 pub mod duke_forever;
 pub mod dune2;
@@ -34,6 +35,7 @@ pub mod ghost_master;
 pub mod gta2;
 pub mod call_of_duty;
 pub mod halo1;
+pub mod iceman;
 pub mod lost_crown;
 pub mod kaze;
 pub mod lost_planet3;
@@ -1251,6 +1253,7 @@ const ADVENTURES: &[Format] = &[
     (phantasmagoria2::looks, phantasmagoria2::parse),
     (sierra_agi::looks, sierra_agi::parse),
     (sierra_sci0::looks, sierra_sci0::parse),
+    (iceman::looks, iceman::parse),
     (qfg1::looks, qfg1::parse),
 ];
 
@@ -1500,7 +1503,7 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
-    if let Some(l) = layouts::LAYOUTS.iter().chain(classic_pc::LAYOUTS).chain(disc_games::LAYOUTS).find(|l| l.looks(d)) {
+    if let Some(l) = layouts::LAYOUTS.iter().chain(classic_pc::LAYOUTS).chain(dos_games::LAYOUTS).chain(disc_games::LAYOUTS).find(|l| l.looks(d)) {
         if let Ok(t) = l.parse(d) {
             return Some(t);
         }

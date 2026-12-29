@@ -1,0 +1,29 @@
+name = "Silent Service II"
+tab = "Boat"
+accent = [70, 120, 140]
+kind = "Silent Service II save"
+markers = ["/Boat"]
+subtitle = '''Close the game first.'''
+
+[[sections]]
+title = "Boat"
+rows = [
+    ["Skipper", "/Boat/Skipper"],
+]
+
+[[sections]]
+title = "Torpedoes"
+rows = [
+    ["Forward torpedoes", "/Torpedoes/Forward torpedoes"],
+    ["Aft torpedoes", "/Torpedoes/Aft torpedoes"],
+]
+
+[[lists]]
+title = "Loaded forward tubes"
+path = "/Loaded forward tubes"
+shape = "map"
+
+[[lists]]
+title = "Loaded aft tubes"
+path = "/Loaded aft tubes"
+shape = "map"

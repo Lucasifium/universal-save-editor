@@ -76449,6 +76449,111 @@ Chakra
 Max chakra
 = 最大查克拉
 
+Keen
+= Keen
+
+Wet suit
+= 潜水服
+
+Ship parts
+= 飞船零件
+
+Vacuum cleaner
+= 吸尘器
+
+Joystick
+= 摇杆
+
+Pogo stick
+= 弹跳杆
+
+Vulcan rounds
+= 火神炮弹药
+
+Missiles and bombs
+= 导弹和炸弹
+
+Robot hand
+= 机械手
+
+Axis units
+= 轴心国部队
+
+Allied units
+= 盟军部队
+
+Skipper
+= 艇长
+
+Torpedoes
+= 鱼雷
+
+Forward torpedoes
+= 艇首鱼雷
+
+Aft torpedoes
+= 艇尾鱼雷
+
+Loaded forward tubes
+= 已装填的艇首发射管
+
+Loaded aft tubes
+= 已装填的艇尾发射管
+
+Mystic
+= 神秘
+
+Max vitality
+= 最大体力
+
+Game screen: lives, ammo, score, ship parts and finished levels
+= 游戏界面：生命数、弹药、分数、飞船零件和已完成的关卡
+
+Game screen: lives, ammo, score, wet suit and finished levels
+= 游戏界面：生命数、弹药、分数、潜水服和已完成的关卡
+
+Game screen: attributes, skills, vitality, mana and skill points
+= 游戏界面：属性、技能、体力、法力和技能点
+
+Game screen: health, firepower and items
+= 游戏界面：生命值、火力和物品
+
+Game screen: a pilot's money
+= 游戏界面：飞行员的金钱
+
+Game screen: rank and medals
+= 游戏界面：军衔和奖章
+
+Game screen: attributes, gold, potions, arrows and magic cubes
+= 游戏界面：属性、金币、药水、箭和魔法方块
+
+Game screen: torpedoes and loaded tubes
+= 游戏界面：鱼雷和已装填的发射管
+
+Game screen: attributes, health and magic
+= 游戏界面：属性、生命值和魔力
+
+Game screen: health, armor, weapons, ammunition, scrolls and potions
+= 游戏界面：生命值、护甲、武器、弹药、卷轴和药水
+
+Game screen: energy, shields, lives, weapons and missiles
+= 游戏界面：能量、护盾、生命数、武器和导弹
+
+Game screen: credits and reputation
+= 游戏界面：点数和声望
+
+Game screen: the attributes of the Avatar and companions
+= 游戏界面：圣者和同伴的属性
+
+Game screen: ammunition, medicine and armor plates
+= 游戏界面：弹药、药品和护甲板
+
+Game screen: the strength of every unit
+= 游戏界面：每支部队的兵力
+
+Game screen: the energy of the vial
+= 游戏界面：小瓶的能量
+
 Green loot
 = 绿色战利品
 

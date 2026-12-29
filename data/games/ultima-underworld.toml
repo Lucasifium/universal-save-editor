@@ -1,0 +1,31 @@
+name = "Ultima Underworld: The Stygian Abyss"
+tab = "Avatar"
+accent = [150, 60, 50]
+kind = "Ultima Underworld save"
+markers = ["/Avatar"]
+subtitle = '''Close the game first.'''
+
+[[sections]]
+title = "Avatar"
+rows = [
+    ["Strength", "/Avatar/Strength"],
+    ["Dexterity", "/Avatar/Dexterity"],
+    ["Intelligence", "/Avatar/Intelligence"],
+    ["Level", "/Avatar/Level"],
+    ["Experience", "/Avatar/Experience"],
+    ["Skill points", "/Avatar/Skill points"],
+]
+
+[[sections]]
+title = "Health"
+rows = [
+    ["Vitality", "/Health/Vitality"],
+    ["Max vitality", "/Health/Max vitality"],
+    ["Mana", "/Health/Mana"],
+    ["Max mana", "/Health/Max mana"],
+]
+
+[[lists]]
+title = "Skills"
+path = "/Skills"
+shape = "map"

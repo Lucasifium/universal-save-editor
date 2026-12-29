@@ -76453,6 +76453,111 @@ Chakra
 Max chakra
 = Max. Chakra
 
+Keen
+= Keen
+
+Wet suit
+= Taucheranzug
+
+Ship parts
+= Schiffsteile
+
+Vacuum cleaner
+= Staubsauger
+
+Joystick
+= Joystick
+
+Pogo stick
+= Springstock
+
+Vulcan rounds
+= Vulcan-Munition
+
+Missiles and bombs
+= Raketen und Bomben
+
+Robot hand
+= Roboterhand
+
+Axis units
+= Einheiten der Achsenmächte
+
+Allied units
+= Einheiten der Alliierten
+
+Skipper
+= Kommandant
+
+Torpedoes
+= Torpedos
+
+Forward torpedoes
+= Torpedos vorn
+
+Aft torpedoes
+= Torpedos achtern
+
+Loaded forward tubes
+= Geladene Bugrohre
+
+Loaded aft tubes
+= Geladene Heckrohre
+
+Mystic
+= Mystik
+
+Max vitality
+= Max. Vitalität
+
+Game screen: lives, ammo, score, ship parts and finished levels
+= Spielansicht: Leben, Munition, Punkte, Schiffsteile und geschaffte Level
+
+Game screen: lives, ammo, score, wet suit and finished levels
+= Spielansicht: Leben, Munition, Punkte, Taucheranzug und geschaffte Level
+
+Game screen: attributes, skills, vitality, mana and skill points
+= Spielansicht: Attribute, Fertigkeiten, Vitalität, Mana und Fertigkeitspunkte
+
+Game screen: health, firepower and items
+= Spielansicht: Gesundheit, Feuerkraft und Gegenstände
+
+Game screen: a pilot's money
+= Spielansicht: das Geld eines Piloten
+
+Game screen: rank and medals
+= Spielansicht: Rang und Medaillen
+
+Game screen: attributes, gold, potions, arrows and magic cubes
+= Spielansicht: Attribute, Gold, Tränke, Pfeile und Zauberwürfel
+
+Game screen: torpedoes and loaded tubes
+= Spielansicht: Torpedos und geladene Rohre
+
+Game screen: attributes, health and magic
+= Spielansicht: Attribute, Gesundheit und Magie
+
+Game screen: health, armor, weapons, ammunition, scrolls and potions
+= Spielansicht: Gesundheit, Rüstung, Waffen, Munition, Schriftrollen und Tränke
+
+Game screen: energy, shields, lives, weapons and missiles
+= Spielansicht: Energie, Schilde, Leben, Waffen und Raketen
+
+Game screen: credits and reputation
+= Spielansicht: Credits und Ruf
+
+Game screen: the attributes of the Avatar and companions
+= Spielansicht: die Attribute des Avatars und der Gefährten
+
+Game screen: ammunition, medicine and armor plates
+= Spielansicht: Munition, Medizin und Panzerplatten
+
+Game screen: the strength of every unit
+= Spielansicht: die Stärke jeder Einheit
+
+Game screen: the energy of the vial
+= Spielansicht: die Energie der Phiole
+
 Green loot
 = Grüne Beute
 
