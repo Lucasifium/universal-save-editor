@@ -25,7 +25,8 @@
 //! - `!le|1008|u32|99|8|40`: 40 (decimal) numbers, 8 bytes apart, that must be at most 99 (decimal).
 //! - `!sum|u32|u8|10|4b10|c`: the sum of all bytes from 0x10 to 0x4b10, kept as a u32 at 0xc. `!negsum`
 //!   makes the total zero instead, `!xor` combines without adding, and a last `|1234` is added
-//!   (or combined) at the end.
+//!   (or combined) at the end. `!signed` adds the bytes as numbers from -128 to 127.
+//! - `!skip|284|4`: bytes that the sums above leave out.
 //! - `!ip|0|13fe|13fe`: the checksum of internet packets, a u16 of the u16s before it.
 //! - `!crc16|2|9400|0`: a CRC-16 (0x1021, all bits set at the start and turned over at the end), a u16.
 //! - `!adler|10|11b8|0`: zlib's Adler-32, a u32.
@@ -50,6 +51,8 @@ use super::sums::{adler32, crc16_ccitt, crc32};
 use crate::tree::TreeDoc;
 
 const TEXTS: &[&str] = &[
+    include_str!("tables/airforce_delta.txt"),
+    include_str!("tables/blue_stinger.txt"),
     include_str!("tables/armored_core_project_phantasma.txt"),
     include_str!("tables/battlestar_galactica.txt"),
     include_str!("tables/beat_down.txt"),
@@ -128,6 +131,8 @@ struct Table {
     copy: Option<(usize, usize)>,
     checks: Vec<Check>,
     sums: Vec<Sum>,
+    /// Bytes no added up checksum counts.
+    skip: std::ops::Range<usize>,
 }
 
 enum Check {
@@ -137,7 +142,7 @@ enum Check {
 }
 
 enum How {
-    Add { unit: usize, negative: bool, plus: u32 },
+    Add { unit: usize, negative: bool, signed: bool, plus: u32 },
     Xor { unit: usize, plus: u32 },
     /// The u16s added up with every carry added back in, and each bit turned over.
     Ip,
@@ -162,7 +167,7 @@ fn number(d: &[u8], at: usize, size: usize, big: bool) -> Option<u64> {
 }
 
 impl Sum {
-    fn bytes(&self, d: &[u8], big: bool) -> Option<Vec<u8>> {
+    fn bytes(&self, d: &[u8], big: bool, skip: &std::ops::Range<usize>) -> Option<Vec<u8>> {
         let part = d.get(self.from..self.to)?;
         let n = match self.how {
             How::Md5 { reversed } => {
@@ -176,10 +181,12 @@ impl Sum {
             How::Crc16 => u32::from(!crc16_ccitt(u16::MAX, part)),
             How::Adler => adler32(part),
             How::Crc32 { with } => crc32(part) ^ with,
-            How::Add { unit, negative, plus } => {
+            How::Add { unit, negative, signed, plus } => {
                 // The checksum's own place counts as zero.
                 let own = self.at..self.at + self.size;
-                let sum = (self.from..self.to).step_by(unit).filter(|i| !own.contains(i)).filter_map(|i| number(d, i, unit, big)).fold(plus, |a, x| a.wrapping_add(x as u32));
+                let worth = |x: u64| if signed { x as u8 as i8 as u32 } else { x as u32 };
+                let counted = (self.from..self.to).step_by(unit).filter(|i| !own.contains(i) && !skip.contains(i));
+                let sum = counted.filter_map(|i| number(d, i, unit, big)).fold(plus, |a, x| a.wrapping_add(worth(x)));
                 if negative { sum.wrapping_neg() } else { sum }
             }
             How::Ip => {
@@ -217,7 +224,7 @@ impl Table {
         // What the first part says about the whole save goes for the others too.
         let (kind, sizes, big, mask, cipher) = main.map_or(("", vec![], false, 0, None), |m| (m.kind, m.sizes.clone(), m.big, m.mask, m.cipher));
         let text = if main.is_some() { text.split_once('\n')?.1 } else { text };
-        let mut t = Table { kind, text, sizes, big, slots: None, number, used: None, mask, cipher, copy: None, checks: vec![], sums: vec![] };
+        let mut t = Table { kind, text, sizes, big, slots: None, number, used: None, mask, cipher, copy: None, checks: vec![], sums: vec![], skip: 0..0 };
         for line in text.lines().filter_map(|l| l.strip_prefix('!')) {
             let f: Vec<&'static str> = line.split('|').collect();
             let h = |i: usize| hex(f.get(i).copied());
@@ -243,9 +250,10 @@ impl Table {
                     t.checks.push(Check::Is(h(1)?, bytes));
                 }
                 "le" => t.checks.push(Check::Le { at: h(1)?, size: size(2)?, max: n(3)? as u64, stride: h(4).unwrap_or(1), count: n(5).unwrap_or(1) }),
-                "sum" | "negsum" | "xor" => {
+                "skip" => t.skip = h(1)?..h(1)? + h(2)?,
+                "sum" | "negsum" | "xor" | "signed" => {
                     let (unit, plus) = (size(2)?, h(6).unwrap_or(0) as u32);
-                    let how = if f[0] == "xor" { How::Xor { unit, plus } } else { How::Add { unit, plus, negative: f[0] == "negsum" } };
+                    let how = if f[0] == "xor" { How::Xor { unit, plus } } else { How::Add { unit, plus, negative: f[0] == "negsum", signed: f[0] == "signed" } };
                     t.sums.push(Sum { how, size: size(1)?, from: h(3)?, to: h(4)?, at: h(5)? });
                 }
                 "ip" => t.sums.push(Sum { how: How::Ip, size: 2, from: h(1)?, to: h(2)?, at: h(3)? }),
@@ -270,7 +278,7 @@ impl Table {
     }
 
     fn whole(&self, s: &[u8]) -> bool {
-        self.known(s) && self.sums.iter().all(|x| x.bytes(s, self.big).is_some_and(|b| s.get(x.at..x.at + b.len()) == Some(&b[..])))
+        self.known(s) && self.sums.iter().all(|x| x.bytes(s, self.big, &self.skip).is_some_and(|b| s.get(x.at..x.at + b.len()) == Some(&b[..])))
     }
 
     /// The save as the values are read from it, unless a scrambled one's own checksum is wrong.
@@ -445,7 +453,7 @@ fn fix(d: &mut Vec<u8>, before: &[u8]) {
         for (_, at) in starts {
             let s = &mut d[at..at + len];
             for x in &t.sums {
-                if let Some(b) = x.bytes(s, t.big) {
+                if let Some(b) = x.bytes(s, t.big, &t.skip) {
                     s[x.at..x.at + b.len()].copy_from_slice(&b);
                 }
             }
@@ -479,7 +487,7 @@ mod tests {
                     }
                 }
                 for x in &t.sums {
-                    let b = x.bytes(s, t.big).unwrap();
+                    let b = x.bytes(s, t.big, &t.skip).unwrap();
                     s[x.at..x.at + b.len()].copy_from_slice(&b);
                 }
             }

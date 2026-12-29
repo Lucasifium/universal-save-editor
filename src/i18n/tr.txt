@@ -76899,6 +76899,72 @@ Game screen: money and items
 Game screen: toilet paper and premium coins
 = Oyun ekranı: tuvalet kağıdı ve premium para
 
+A save from an emulator or a dump of your own console.
+= Bir emülatörden ya da kendi konsolundan alınmış bir kayıt.
+
+Extra stage 1 unlocked
+= Ek bölüm 1 açık
+
+Extra stage 2 unlocked
+= Ek bölüm 2 açık
+
+99Vidas mode unlocked
+= 99Vidas modu açık
+
+Punch combo
+= Yumruk kombosu
+
+Kick combo
+= Tekme kombosu
+
+Punch blitz
+= Yumruk yağmuru
+
+Kick blitz
+= Tekme yağmuru
+
+A Dreamcast memory card save (.vms or .dci). You can change the money.
+= Bir Dreamcast hafıza kartı kaydı (.vms veya .dci). Parayı değiştirebilirsin.
+
+A save taken off the console unlocked. Items are shown by their number, and only those you own are listed.
+= Konsoldan şifresiz alınmış bir kayıt. Eşyalar numaralarıyla gösterilir ve yalnızca sahip oldukların listelenir.
+
+A save taken off the console unlocked. The level follows the experience and is only shown.
+= Konsoldan şifresiz alınmış bir kayıt. Seviye deneyime bağlıdır ve yalnızca gösterilir.
+
+A save taken off the console unlocked. You can change the Cole.
+= Konsoldan şifresiz alınmış bir kayıt. Cole miktarını değiştirebilirsin.
+
+A decrypted profile1.dat. Weapons fill the slots from Weapon 1 with no gaps.
+= Şifresi çözülmüş bir profile1.dat. Silahlar yuvaları Silah 1'den başlayarak boşluksuz doldurur.
+
+A Dreamcast memory card save (.vms or .dci). An item set to 0 leaves the bag, and any other item can be added.
+= Bir Dreamcast hafıza kartı kaydı (.vms veya .dci). 0 yapılan eşya çantadan çıkar, başka herhangi bir eşya eklenebilir.
+
+Game screen: the stars and the favorite mark of every minigame
+= Oyun ekranı: her mini oyunun yıldızları ve favori işareti
+
+Game screen: XP, every character's unlock and attack upgrades, the unlocked stages, and the lives and continues of the run in progress
+= Oyun ekranı: XP, her karakterin kilidi ve saldırı geliştirmeleri, açılan bölümler ve süren oyunun canları ile devam hakları
+
+Game screen: funds and the quantity of every item you own
+= Oyun ekranı: para ve sahip olduğun her eşyanın miktarı
+
+Game screen: Cole, and each character's experience, stats and friendship
+= Oyun ekranı: Cole ve her karakterin deneyimi, özellikleri ve dostluğu
+
+Game screen: Cole
+= Oyun ekranı: Cole
+
+Game screen: Cole, and each character's experience and stats
+= Oyun ekranı: Cole ve her karakterin deneyimi ile özellikleri
+
+Game screen: health, max health and Whimsical Stars, and each weapon's type, level, energy and ammo
+= Oyun ekranı: can, en yüksek can ve Whimsical Stars ile her silahın türü, seviyesi, enerjisi ve cephanesi
+
+Game screen: gold, every character's level, stats, magic and equipment, items, crew, the ship's cannons and accessories, and super moves
+= Oyun ekranı: altın, her karakterin seviyesi, özellikleri, büyüleri ve ekipmanı, eşyalar, mürettebat, geminin topları ve aksesuarları ile süper hareketler
+
 Medals, sound and ranking. Close the emulator first.
 = Madalyalar, ses ve sıralama. Önce emülatörü kapatın.
 
@@ -77294,6 +77360,12 @@ Game screen: the money and loan of every company
 
 Game screen: the resources of every player, and the experience, skills and armies of every hero
 = Oyun ekranı: her oyuncunun kaynakları ve her kahramanın deneyimi, becerileri ve orduları
+
+The capsules have the names that the save gives them.
+= Kapsüller, kaydın onlara verdiği adlarla gösterilir.
+
+Game screen: each slot's health and which data capsules you have collected
+= Oyun ekranı: her yuvanın canı ve topladığın veri kapsülleri
 
 Game screen: health and energy
 = Oyun ekranı: sağlık ve enerji
@@ -78202,6 +78274,12 @@ A PlayStation 2 save, on a memory card or exported as a single file. You can cha
 
 A PlayStation 2 save, on a memory card or exported as a single file. You can change money.
 = Bir PlayStation 2 kaydı, hafıza kartında ya da tek dosya olarak dışa aktarılmış. Değiştirilebilenler: para.
+
+Game screen: health and armor, flashlight, ammo
+= Oyun ekranı: sağlık ve zırh, el feneri, cephane
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change health and armor, flashlight, ammo.
+= Bir PlayStation 2 kaydı, hafıza kartında ya da tek dosya olarak dışa aktarılmış. Değiştirilebilenler: sağlık ve zırh, el feneri, cephane.
 
 Slot 5: items
 = Yuva 5: eşyalar

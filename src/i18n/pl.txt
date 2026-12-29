@@ -76902,6 +76902,72 @@ Game screen: money and items
 Game screen: toilet paper and premium coins
 = Ekran gry: papier toaletowy i monety premium
 
+A save from an emulator or a dump of your own console.
+= Zapis z emulatora lub zgrany z własnej konsoli.
+
+Extra stage 1 unlocked
+= Dodatkowy etap 1 odblokowany
+
+Extra stage 2 unlocked
+= Dodatkowy etap 2 odblokowany
+
+99Vidas mode unlocked
+= Tryb 99Vidas odblokowany
+
+Punch combo
+= Kombinacja ciosów
+
+Kick combo
+= Kombinacja kopnięć
+
+Punch blitz
+= Seria ciosów
+
+Kick blitz
+= Seria kopnięć
+
+A Dreamcast memory card save (.vms or .dci). You can change the money.
+= Zapis z karty pamięci Dreamcasta (.vms lub .dci). Możesz zmienić ilość pieniędzy.
+
+A save taken off the console unlocked. Items are shown by their number, and only those you own are listed.
+= Zapis zgrany z konsoli bez szyfrowania. Przedmioty są pokazane pod swoimi numerami i widać tylko te, które masz.
+
+A save taken off the console unlocked. The level follows the experience and is only shown.
+= Zapis zgrany z konsoli bez szyfrowania. Poziom wynika z doświadczenia i jest tylko pokazywany.
+
+A save taken off the console unlocked. You can change the Cole.
+= Zapis zgrany z konsoli bez szyfrowania. Możesz zmienić liczbę Cole.
+
+A decrypted profile1.dat. Weapons fill the slots from Weapon 1 with no gaps.
+= Odszyfrowany plik profile1.dat. Broń zajmuje miejsca od broni 1, bez przerw.
+
+A Dreamcast memory card save (.vms or .dci). An item set to 0 leaves the bag, and any other item can be added.
+= Zapis z karty pamięci Dreamcasta (.vms lub .dci). Przedmiot ustawiony na 0 znika z torby, a każdy inny można dodać.
+
+Game screen: the stars and the favorite mark of every minigame
+= Ekran gry: gwiazdki i oznaczenie ulubionych każdej minigry
+
+Game screen: XP, every character's unlock and attack upgrades, the unlocked stages, and the lives and continues of the run in progress
+= Ekran gry: PD, odblokowanie i ulepszenia ataków każdej postaci, odblokowane etapy oraz życia i kontynuacje bieżącej gry
+
+Game screen: funds and the quantity of every item you own
+= Ekran gry: fundusze i liczba każdego posiadanego przedmiotu
+
+Game screen: Cole, and each character's experience, stats and friendship
+= Ekran gry: Cole oraz doświadczenie, statystyki i przyjaźń każdej postaci
+
+Game screen: Cole
+= Ekran gry: Cole
+
+Game screen: Cole, and each character's experience and stats
+= Ekran gry: Cole oraz doświadczenie i statystyki każdej postaci
+
+Game screen: health, max health and Whimsical Stars, and each weapon's type, level, energy and ammo
+= Ekran gry: zdrowie, maksymalne zdrowie i Whimsical Stars oraz typ, poziom, energia i amunicja każdej broni
+
+Game screen: gold, every character's level, stats, magic and equipment, items, crew, the ship's cannons and accessories, and super moves
+= Ekran gry: złoto, poziom, statystyki, magia i ekwipunek każdej postaci, przedmioty, załoga, działa i akcesoria statku oraz superciosy
+
 Medals, sound and ranking. Close the emulator first.
 = Medale, dźwięk i ranking. Najpierw zamknij emulator.
 
@@ -77297,6 +77363,12 @@ Game screen: the money and loan of every company
 
 Game screen: the resources of every player, and the experience, skills and armies of every hero
 = Ekran gry: zasoby każdego gracza oraz doświadczenie, umiejętności i armie każdego bohatera
+
+The capsules have the names that the save gives them.
+= Kapsuły mają nazwy, które nadaje im zapis.
+
+Game screen: each slot's health and which data capsules you have collected
+= Ekran gry: zdrowie w każdym slocie i zebrane kapsuły z danymi
 
 Game screen: health and energy
 = Ekran gry: zdrowie i energia
@@ -78205,6 +78277,12 @@ A PlayStation 2 save, on a memory card or exported as a single file. You can cha
 
 A PlayStation 2 save, on a memory card or exported as a single file. You can change money.
 = Zapis z PlayStation 2, na karcie pamięci lub wyeksportowany jako osobny plik. Można zmienić: pieniądze.
+
+Game screen: health and armor, flashlight, ammo
+= Ekran gry: zdrowie i pancerz, latarka, amunicja
+
+A PlayStation 2 save, on a memory card or exported as a single file. You can change health and armor, flashlight, ammo.
+= Zapis z PlayStation 2, na karcie pamięci lub wyeksportowany jako osobny plik. Można zmienić: zdrowie i pancerz, latarka, amunicja.
 
 Slot 5: items
 = Slot 5: przedmioty

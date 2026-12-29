@@ -1,0 +1,18 @@
+name = "Aeon Flux (PlayStation 2)"
+tab = "Slots"
+accent = [120, 90, 170]
+kind = "Aeon Flux save"
+markers = ["/Slots", "/Capsules"]
+subtitle = "The capsules have the names that the save gives them."
+
+[[tables]]
+title = "Slots"
+path = "/Slots"
+name = []
+cols = [["Level", "/Level"], ["Health", "/Health"]]
+
+[[tables]]
+title = "Capsules"
+path = "/Capsules"
+name = []
+cols = [["Slot 1", "/Slot 1"], ["Slot 2", "/Slot 2"], ["Slot 3", "/Slot 3"], ["Slot 4", "/Slot 4"]]
