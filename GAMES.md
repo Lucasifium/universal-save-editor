@@ -1932,10 +1932,11 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>Wii U</strong> (1)</summary>
+<summary><strong>Wii U</strong> (2)</summary>
 
 | Game | Screen |
 |---|---|
+| Splatoon | *Inkling* (`save.dat`): money, level, rank, Super Sea Snails, Octo Valley upgrades and the abilities of every piece of gear you own. |
 | Super Mario 3D World | *Levels* (`GameData.bin`): the Green Stars and stamp of every level. Wii U saves open too, with lives and coins. |
 
 </details>
@@ -2029,7 +2030,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>GBA</strong> (15)</summary>
+<summary><strong>GBA</strong> (17)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2042,6 +2043,8 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Golden Sun: The Lost Age | *Party*: every file in the flash with its coins, and each party member's level, experience, HP / PP, base stats and items. All 72 Djinn, each to give to a character (set or on standby) or take away. A **Max crafting materials** button raises the forging materials the party holds to 30. |
 | Kingdom Hearts: Chain of Memories | *Slots* (GBA emulator `.sav` saves): level, experience, HP, Sora's CP and Moogle Points and Riku's Attack and Dark Points of each used slot. |
 | Konami Krazy Racers | *Racer*: class, title, coins, cups, characters, courses, tests, items and the coins found on every course, for each used slot. |
+| Metroid Fusion | *Samus* and *Abilities* (`.sav`): energy, missiles and Power Bombs with their maximums, security level, beams, missiles and suits of every slot. Japanese saves are left out. |
+| Metroid: Zero Mission | *Samus* and *Abilities* (`.sav`): energy, missiles, Super Missiles and Power Bombs with their maximums, beams, suits and abilities of every slot. |
 | Pokémon Mystery Dungeon: Red Rescue Team and Blue Rescue Team | Money, rank points, the level, IQ, HP, stats, experience and moves of every Pokémon in your friend areas, the bag, and how many of each item the storage holds. |
 | Sonic Advance | How far each character has come, the Chaos Emeralds, versus wins and losses, and the rings for the Tiny Chao Garden. |
 | Sonic Advance 2 | Unlocked characters and modes, each character's Chaos Emeralds, versus records and the rings for the Tiny Chao Garden. |
@@ -2052,13 +2055,15 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>Nintendo DS</strong> (8)</summary>
+<summary><strong>Nintendo DS</strong> (10)</summary>
 
 | Game | Screen |
 |---|---|
+| Animal Crossing: Wild World | *Town* (`.sav`): the wallet, savings, Nook Points and pockets of every resident, the home loan, donations and how much each neighbor likes you. American and European saves. |
 | Castlevania: Dawn of Sorrow | *Slots* (`.sav`, DeSmuME `.dsv` or Action Replay `.duc`): difficulty, level, experience, gold, HP, MP, and the souls and gear of both equipment sets. *Souls* (up to 9 each), *Inventory* by name, abilities, warp rooms and the extra modes. |
 | Castlevania: Order of Ecclesia | *Slots* (`.sav`, DeSmuME `.dsv` or Action Replay `.duc`): level with its experience, gold, HP, MP, hearts, the glyphs of all four sets and what is worn. Every glyph and relic, the *Inventory* by name and the extra modes. |
 | Castlevania: Portrait of Ruin | *Slots* (`.sav`, DeSmuME `.dsv` or Action Replay `.duc`): level with its experience, gold, HP, MP and the gear of Jonathan and Charlotte. *Inventory* by name, every skill and relic, the points toward mastering a skill and the extra modes. |
+| Dragon Quest IX: Sentinels of the Starry Skies | *Party* (`.sav`): gold, the bank, mini medals, everyone's skill points to spend, and how many of each item, weapon and piece of armor the bag holds. |
 | Pokémon Mystery Dungeon: Explorers of Sky | Money, rank points, the level, IQ, HP, stats, experience and moves of every Pokémon that joined, the bag, and every item in the storage. |
 | Pokémon Mystery Dungeon: Explorers of Time and Darkness | Money, rank points, the level, IQ, HP, stats, experience and moves of every Pokémon that joined, the bag, and every item in the storage. |
 | Pokémon Mystery Dungeon: Red Rescue Team and Blue Rescue Team | Money, rank points, the level, IQ, HP, stats, experience and moves of every Pokémon in your friend areas, the bag, and how many of each item the storage holds. |
@@ -2068,7 +2073,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>3DS</strong> (9)</summary>
+<summary><strong>3DS</strong> (11)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2077,9 +2082,11 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Mario & Luigi: Dream Team | *Brothers*: coins, each brother's level, experience, HP, BP, Power, Defense, Speed and Stache, and the counts of recovery items, battle items and beans, from a decrypted 3DS save. |
 | Mario & Luigi: Superstar Saga + Bowser's Minions | *Brothers* (`ML1_001.sav` to `ML1_003.sav`): coins, each brother's HP, BP, stats, bonus points and experience, items, pants, badges, accessories and beans. |
 | Mario Kart 7 | *Player*: coins, StreetPass count, online wins and losses and VR points, from a decrypted 3DS `system<N>.dat`. |
+| Metroid: Samus Returns | *Samus* and *Abilities* (`common.bmssv`): energy, Aeion, missiles, Super Missiles and Power Bombs with their maximums, beams, suits and Aeion abilities. |
 | Super Kirby Clash | *Resources*: apple gems and the red, blue, yellow and rare shards, from a decrypted 3DS `savedata.dat`. |
 | Team Kirby Clash Deluxe | *Resources*: apple gems, the four kinds of shards and the profile's counters, from a decrypted 3DS `savedata.dat`. |
 | The Legend of Zelda: A Link Between Worlds | *Link* (`Save_0.bin` to `Save_2.bin`): rupees, heart containers, monster parts, items with their upgrades, and what each bottle holds. |
+| The Legend of Zelda: Tri Force Heroes | *Link* (`SaveData.bin`): Rupees and every material, with a button that sets all materials to 99. |
 | Theatrhythm Final Fantasy: Curtain Call | Both slots: Rhythmia, each of the 65 characters (unlocked, level, resets and bonus stats), items, shards, ability scrolls, Quest Medley items, and how many of every CollectaCard you hold. |
 
 </details>

@@ -5,7 +5,9 @@
 - New game: Overcooked! 2 (scores, stars and level states; the save is decrypted with your Steam ID).
 - New game: Animal Well (health, equipment, eggs, bunnies and figurines).
 - New Switch games: Fire Emblem: Three Houses, Hyrule Warriors: Age of Calamity, The Legend of Zelda: Echoes of Wisdom, Super Mario RPG, Super Mario 3D World (Wii U saves too), Super Mario Party, Mario + Rabbids Kingdom Battle and Sparks of Hope, Pikmin 4, Unicorn Overlord, and Mario Kart World on the Switch 2.
-- New 3DS games: A Link Between Worlds and Mario & Luigi: Superstar Saga + Bowser's Minions.
+- New 3DS games: A Link Between Worlds, Tri Force Heroes, Metroid: Samus Returns and Mario & Luigi: Superstar Saga + Bowser's Minions.
+- New Game Boy Advance and DS games: Metroid Fusion, Metroid: Zero Mission, Animal Crossing: Wild World and Dragon Quest IX.
+- New Wii U game: Splatoon.
 - New PlayStation 2 games: Jak and Daxter: The Precursor Legacy, Jak II and Jak 3.
 - Grand Theft Auto V: story saves made after the August 2024 update, and those of the Enhanced version, open.
 - The Witcher 3: saves of a new character, with no skill point spent yet, open.

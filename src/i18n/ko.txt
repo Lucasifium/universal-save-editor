@@ -70459,3 +70459,114 @@ Lightning Shock
 
 Pikpik Carrot
 = 피크피크당근
+
+Aeion
+= 에이온
+
+Maximum Aeion
+= 최대 에이온
+
+Super Missiles
+= 슈퍼 미사일
+
+Maximum Super Missiles
+= 최대 슈퍼 미사일
+
+Super Sea Snails
+= 슈퍼 소라
+
+Octo Valley
+= 문어단지 밸리
+
+Power Eggs
+= 연어알
+
+Hero Shot
+= 히어로 슈터
+
+Ink tank
+= 잉크 탱크
+
+Splat Bomb
+= 스플래시 봄
+
+Burst Bomb
+= 퀵 봄
+
+Ability 1
+= 기어 파워 1
+
+Ability 2
+= 기어 파워 2
+
+Ability 3
+= 기어 파워 3
+
+Inkling
+= 잉클링
+
+Home loan
+= 집 대출금
+
+Town hall donations
+= 마을 사무소 기부금
+
+Nook Points
+= 너굴 포인트
+
+Neighbors
+= 이웃
+
+Adventure log
+= 모험의 서
+
+Quick save
+= 중단 저장
+
+Link
+= 링크
+
+Game screen: energy, missiles, Super Missiles, Power Bombs and every ability of all three slots
+= 게임 화면: 슬롯 3개의 에너지, 미사일, 슈퍼 미사일, 파워 봄과 모든 능력
+
+Game screen: energy, missiles, Power Bombs, security level and every ability of all three slots
+= 게임 화면: 슬롯 3개의 에너지, 미사일, 파워 봄, 보안 레벨과 모든 능력
+
+Game screen: energy, Aeion, missiles, Power Bombs and every ability
+= 게임 화면: 에너지, 에이온, 미사일, 파워 봄과 모든 능력
+
+Game screen: Rupees and all 67 materials
+= 게임 화면: 루피와 재료 67종 전부
+
+Game screen: money, level, rank, Octo Valley upgrades and gear abilities
+= 게임 화면: 돈, 레벨, 랭크, 문어단지 밸리 강화와 기어 파워
+
+Game screen: bells, Nook Points, pockets, the home loan and friendships
+= 게임 화면: 벨, 너굴 포인트, 주머니, 집 대출금과 친밀도
+
+Game screen: gold, mini medals, skill points and the whole bag
+= 게임 화면: 골드, 작은 메달, 스킬 포인트와 가방 전체
+
+The cartridge save of the American or European game. Bells, Nook Points and pockets of every resident, the home loan and how much each neighbor likes you. Close the emulator first.
+= 북미판 또는 유럽판 카트리지 저장. 주민마다 벨, 너굴 포인트, 주머니, 그리고 집 대출금과 이웃과의 친밀도. 먼저 에뮬레이터를 종료하십시오.
+
+The cartridge save of the DS game. Gold, mini medals, everyone's skill points to spend and what is in the bag. Close the emulator first.
+= DS 카트리지 저장. 골드, 작은 메달, 모두의 남은 스킬 포인트와 가방 속 물건. 먼저 에뮬레이터를 종료하십시오.
+
+The cartridge save of the American or European game, from an emulator or a cartridge reader. Every slot in use has its own column. Close the emulator first.
+= 북미판 또는 유럽판 카트리지 저장으로, 에뮬레이터나 카트리지 리더에서 얻은 것. 사용 중인 슬롯마다 열이 있습니다. 먼저 에뮬레이터를 종료하십시오.
+
+common.bmssv in a profile folder. Energy, Aeion, missiles, Power Bombs, suits, beams and abilities. Close the emulator first.
+= profile 폴더의 common.bmssv. 에너지, 에이온, 미사일, 파워 봄, 슈트, 빔과 능력. 먼저 에뮬레이터를 종료하십시오.
+
+The cartridge save of the Game Boy Advance game, from an emulator or a cartridge reader. Every slot in use has its own column. Close the emulator first.
+= 게임보이 어드밴스 카트리지 저장으로, 에뮬레이터나 카트리지 리더에서 얻은 것. 사용 중인 슬롯마다 열이 있습니다. 먼저 에뮬레이터를 종료하십시오.
+
+save.dat from the game's save folder. Money, level, rank, Octo Valley upgrades and the abilities of your gear. Close the emulator first.
+= 게임 저장 폴더의 save.dat. 돈, 레벨, 랭크, 문어단지 밸리 강화와 기어 파워. 먼저 에뮬레이터를 종료하십시오.
+
+SaveData.bin. Rupees and every material for new outfits. Close the emulator first.
+= SaveData.bin. 루피와 새 옷에 쓰는 모든 재료. 먼저 에뮬레이터를 종료하십시오.
+
+Sets every material to 99, the most the game holds.
+= 모든 재료를 게임의 최대치인 99로 맞춥니다.

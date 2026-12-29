@@ -440,6 +440,12 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [mario-kart-world-save-editor (Mario Kart World character and costume ids and where they are kept)](https://github.com/Ca1nM/mario-kart-world-save-editor) | Ca1nM | MIT |
 | [OC2SaveDecryption (Overcooked! 2 save encryption, ported)](https://github.com/WTassoux/OC2SaveDecryption) | WTassoux | Apache-2.0 |
 | [jak-project (Jak and Daxter, Jak II and Jak 3 save layout and checksum)](https://github.com/open-goal/jak-project) | OpenGOAL contributors | ISC |
+| [mf and mzm (Metroid Fusion and Metroid: Zero Mission save layout and checksum)](https://github.com/metroidret/mzm) | YohannDR and contributors | MIT |
+| [mercury-engine-data-structures (Metroid: Samus Returns value names)](https://github.com/randovania/mercury-engine-data-structures) | Henrique Gemignani Passos Lima and contributors | MIT |
+| [leaflet-wild-world (Animal Crossing: Wild World save layout, checksums and names)](https://github.com/oddnebula/leaflet-wild-world) | oddnebula | MIT |
+| [Spoon-Save-Editor (Splatoon save layout and names)](https://github.com/tvyrval/Spoon-Save-Editor) | tvyrval | GPL-3.0 |
+| [ZTFH_SE (where Tri Force Heroes keeps its materials; facts only)](https://github.com/kwsch/ZTFH_SE) | Kaphotics | facts only |
+| [DQIX editor (Dragon Quest IX offsets and item numbers; facts only)](https://github.com/DQIX/editor) | DQIX editor contributors | facts only |
 | [EdiZon configs (where Super Mario Party keeps its Party Points; facts only)](https://github.com/WerWolv/EdiZon_CheatsConfigsAndScripts) | WerWolv and contributors | facts only |
 | [BravelyDefault2 (Bravely Default II save layout and property names)](https://github.com/turtle-insect/BravelyDefault2) | turtle-insect | GPL-3.0 |
 | [GameSaveEditor (Trails in the Sky, SC, the 3rd and Trails of Cold Steel save offsets and item names)](https://github.com/Stormwave/SaveEditor) | Andrew Cornforth, Stormwave and contributors | GPL-3.0 |
@@ -644,6 +650,10 @@ Copyright notices of the projects above whose code or tables were used:
 - mario-kart-world-save-editor (Mario Kart World character and costume ids): Copyright (c) 2026 Ca1nM. Licensed under MIT.
 - OC2SaveDecryption (Overcooked! 2 save encryption, ported): Copyright (c) WTassoux. Licensed under Apache-2.0.
 - jak-project (Jak and Daxter save layout and checksum): Copyright (c) 2020-2024 OpenGOAL Team. Licensed under ISC.
+- mf and mzm (Metroid Fusion and Metroid: Zero Mission save layout and checksum): Copyright 2025 YohannDR. Licensed under MIT.
+- mercury-engine-data-structures (Metroid: Samus Returns value names): Copyright (c) 2021 Henrique Gemignani Passos Lima. Licensed under MIT.
+- leaflet-wild-world (Animal Crossing: Wild World save layout, checksums and names): Copyright (c) 2026 oddnebula. Licensed under MIT.
+- Spoon-Save-Editor (Splatoon save layout and names): Copyright (c) tvyrval. Licensed under GPL-3.0.
 - MLDT_SE (Mario & Luigi: Dream Team save offsets and item names): Copyright (c) 2017 Cefo14. Licensed under MIT.
 - savegame-editors (Super Smash Bros. Ultimate, Mario Kart 7, Super Kirby Clash save offsets; Breath of the Wild and Tears of the Kingdom hashes, item ids and names): Copyright (c) 2017-2023 Marc Robledo. Licensed under MIT.
 - game-tools-collection (PlayStation save layouts, ids and names: Castlevania: Symphony of the Night, Final Fantasy VIII, Final Fantasy Tactics, Chrono Cross, Resident Evil, Crash Bandicoot, Crash Team Racing, Gran Turismo (including garage car and colour names), Kingdom Hearts, Kingdom Hearts II, .hack / Infection, Mutation, Outbreak and Quarantine, Devil May Cry, Dragon Quest VIII, Grandia II, The Bouncer, Dead or Alive 2, Dragon Ball Z: Budokai Tenkaichi 2, Shin Megami Tensei: Lucifer's Call, Grandia, Kagero: Deception II, Rayman, Silent Hill, Tekken, Tekken 2, Tekken 3, Tony Hawk's Skateboarding): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.

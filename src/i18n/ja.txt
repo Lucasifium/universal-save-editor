@@ -70491,3 +70491,114 @@ Lightning Shock
 
 Pikpik Carrot
 = ピクピクニンジン
+
+Aeion
+= エイオン
+
+Maximum Aeion
+= エイオンの上限
+
+Super Missiles
+= スーパーミサイル
+
+Maximum Super Missiles
+= スーパーミサイルの上限
+
+Super Sea Snails
+= スーパーサザエ
+
+Octo Valley
+= タコツボバレー
+
+Power Eggs
+= イクラ
+
+Hero Shot
+= ヒーローシューター
+
+Ink tank
+= インクタンク
+
+Splat Bomb
+= スプラッシュボム
+
+Burst Bomb
+= クイックボム
+
+Ability 1
+= ギアパワー1
+
+Ability 2
+= ギアパワー2
+
+Ability 3
+= ギアパワー3
+
+Inkling
+= インクリング
+
+Home loan
+= 家のローン
+
+Town hall donations
+= 役場への寄付
+
+Nook Points
+= たぬきポイント
+
+Neighbors
+= ご近所さん
+
+Adventure log
+= 冒険の書
+
+Quick save
+= 中断の書
+
+Link
+= リンク
+
+Game screen: energy, missiles, Super Missiles, Power Bombs and every ability of all three slots
+= ゲーム画面：3つのスロットのエネルギー、ミサイル、スーパーミサイル、パワーボムとすべての能力
+
+Game screen: energy, missiles, Power Bombs, security level and every ability of all three slots
+= ゲーム画面：3つのスロットのエネルギー、ミサイル、パワーボム、セキュリティレベルとすべての能力
+
+Game screen: energy, Aeion, missiles, Power Bombs and every ability
+= ゲーム画面：エネルギー、エイオン、ミサイル、パワーボムとすべての能力
+
+Game screen: Rupees and all 67 materials
+= ゲーム画面：ルピーと全67種の素材
+
+Game screen: money, level, rank, Octo Valley upgrades and gear abilities
+= ゲーム画面：おカネ、ランク、ウデマエ、タコツボバレーの強化とギアパワー
+
+Game screen: bells, Nook Points, pockets, the home loan and friendships
+= ゲーム画面：ベル、たぬきポイント、持ち物、家のローンと仲良し度
+
+Game screen: gold, mini medals, skill points and the whole bag
+= ゲーム画面：ゴールド、ちいさなメダル、スキルポイントとふくろの中身
+
+The cartridge save of the American or European game. Bells, Nook Points and pockets of every resident, the home loan and how much each neighbor likes you. Close the emulator first.
+= 米国版か欧州版のカートリッジのセーブ。住人ごとのベル、たぬきポイント、持ち物、家のローン、ご近所さんとの仲良し度。先にエミュレーターを閉じてください。
+
+The cartridge save of the DS game. Gold, mini medals, everyone's skill points to spend and what is in the bag. Close the emulator first.
+= DS版カートリッジのセーブ。ゴールド、ちいさなメダル、全員の残りスキルポイント、ふくろの中身。先にエミュレーターを閉じてください。
+
+The cartridge save of the American or European game, from an emulator or a cartridge reader. Every slot in use has its own column. Close the emulator first.
+= 米国版か欧州版のカートリッジのセーブ。エミュレーターか吸い出し機のもの。使用中のスロットごとに列があります。先にエミュレーターを閉じてください。
+
+common.bmssv in a profile folder. Energy, Aeion, missiles, Power Bombs, suits, beams and abilities. Close the emulator first.
+= profileフォルダーのcommon.bmssv。エネルギー、エイオン、ミサイル、パワーボム、スーツ、ビーム、能力。先にエミュレーターを閉じてください。
+
+The cartridge save of the Game Boy Advance game, from an emulator or a cartridge reader. Every slot in use has its own column. Close the emulator first.
+= ゲームボーイアドバンス版カートリッジのセーブ。エミュレーターか吸い出し機のもの。使用中のスロットごとに列があります。先にエミュレーターを閉じてください。
+
+save.dat from the game's save folder. Money, level, rank, Octo Valley upgrades and the abilities of your gear. Close the emulator first.
+= ゲームのセーブフォルダーのsave.dat。おカネ、ランク、ウデマエ、タコツボバレーの強化、ギアパワー。先にエミュレーターを閉じてください。
+
+SaveData.bin. Rupees and every material for new outfits. Close the emulator first.
+= SaveData.bin。ルピーと、新しい服に使うすべての素材。先にエミュレーターを閉じてください。
+
+Sets every material to 99, the most the game holds.
+= すべての素材をゲームの上限の99にします。

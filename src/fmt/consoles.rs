@@ -23,22 +23,22 @@ pub const PARTY: &str = "Super Mario Party save";
 pub const UNICORN: &str = "Unicorn Overlord save";
 pub const JAK: [&str; 3] = ["Jak and Daxter save", "Jak II save", "Jak 3 save"];
 
-struct Game {
-    key: &'static str,
-    kind: &'static str,
+pub(super) struct Game {
+    pub key: &'static str,
+    pub kind: &'static str,
     /// The save slots in use, with what to add to the table's offsets; a file that is one save has
     /// a single slot without a name.
-    slots: fn(&[u8]) -> Vec<(String, usize)>,
+    pub slots: fn(&[u8]) -> Vec<(String, usize)>,
     /// Values that aren't rows of the table.
-    more: fn(&mut Builder, &[u8]),
-    seal: Checksum,
+    pub more: fn(&mut Builder, &[u8]),
+    pub seal: Checksum,
 }
 
 fn games() -> &'static [Game] {
     static G: OnceLock<Vec<Game>> = OnceLock::new();
     G.get_or_init(|| {
         let game = |key, kind, slots, seal| Game { key, kind, slots, more: |_, _| {}, seal };
-        vec![
+        let mut all = vec![
             game("aoc", CALAMITY, |d| one(d.len() == 0x10_0000 && le32_or_0(d, 0) == 0x89 && le32_or_0(d, 0x2C3A4) <= 9_999_999), Checksum::Touched(found)),
             game("albw", BETWEEN, |d| one(d.len() == 0x1604 && d[0xD60] != 0 && BLOCKS.iter().all(|b| le32_or_0(d, b.1) == crc32(&d[b.0..b.1]))), Checksum::Custom(seal_blocks)),
             game("eow", ECHOES, |d| one(d.len() == 0x9D70 && d.starts_with(&[0x53, 0x34, 1, 0]) && has(d, 0x160, b"Pl") && le32_or_0(d, 0xC) == crc32(&d[0x10..])), Checksum::Custom(|d| {
@@ -62,15 +62,17 @@ fn games() -> &'static [Game] {
             Game { key: "jak1", kind: JAK[0], slots: |d| one(bank(d) == Some(0)), more: daxter, seal: Checksum::Custom(seal_bank) },
             Game { key: "jak2", kind: JAK[1], slots: |d| one(bank(d) == Some(1)), more: daxter, seal: Checksum::Custom(seal_bank) },
             Game { key: "jak3", kind: JAK[2], slots: |d| one(bank(d) == Some(2)), more: daxter, seal: Checksum::Custom(seal_bank) },
-        ]
+        ];
+        all.extend(super::consoles_b::games());
+        all
     })
 }
 
-fn one(yes: bool) -> Vec<(String, usize)> {
+pub(super) fn one(yes: bool) -> Vec<(String, usize)> {
     if yes { vec![(String::new(), 0)] } else { vec![] }
 }
 
-fn has(d: &[u8], at: usize, bytes: &[u8]) -> bool {
+pub(super) fn has(d: &[u8], at: usize, bytes: &[u8]) -> bool {
     d.get(at..at + bytes.len()) == Some(bytes)
 }
 
@@ -83,17 +85,17 @@ struct Row {
     list: Option<Choices>,
 }
 
-struct Tables {
+pub(super) struct Tables {
     rows: HashMap<&'static str, Vec<Row>>,
     /// The other lists, as they are written.
-    lists: HashMap<&'static str, Vec<&'static str>>,
+    pub lists: HashMap<&'static str, Vec<&'static str>>,
 }
 
-fn choices(list: &[&'static str]) -> Vec<(String, u64)> {
+pub(super) fn choices(list: &[&'static str]) -> Vec<(String, u64)> {
     list.iter().filter_map(|o| o.split_once(':')).filter_map(|(v, n)| Some((n.to_string(), v.parse().ok()?))).collect()
 }
 
-fn tables() -> &'static Tables {
+pub(super) fn tables() -> &'static Tables {
     static T: OnceLock<Tables> = OnceLock::new();
     T.get_or_init(|| {
         let text = crate::packed_text!("fmt/data/consoles.tsv");
@@ -117,7 +119,11 @@ fn rows(b: &mut Builder, d: &[u8], key: &str, slots: &[(String, usize)]) {
     for r in tables().rows.get(key).into_iter().flatten() {
         for (slot, base) in slots {
             let mut path = r.path.clone();
-            path.extend(Some(slot.as_str()).filter(|s| !s.is_empty()));
+            if key == "ww" {
+                path.insert(1, slot);
+            } else {
+                path.extend(Some(slot.as_str()).filter(|s| !s.is_empty()));
+            }
             let at = base + r.at;
             let Some(&byte) = d.get(at) else { continue };
             let kind = match r.kind {
@@ -162,7 +168,7 @@ fn rows(b: &mut Builder, d: &[u8], key: &str, slots: &[(String, usize)]) {
 pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     let (game, slots) = games().iter().map(|g| (g, (g.slots)(d))).find(|(_, s)| !s.is_empty())?;
     let mut b = Builder::new(d);
-    b.big_endian = game.key == "sm3" && big(d);
+    b.big_endian = game.key == "spl" || game.key == "sm3" && big(d);
     rows(&mut b, d, game.key, &slots);
     (game.more)(&mut b, d);
     let doc = b.finish_with(game.kind, game.seal.clone(), Some(post));
@@ -173,6 +179,10 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
 fn post(d: &mut Vec<u8>, changes: &[(Arc<str>, String)]) -> Result<(), String> {
     for (tag, value) in changes {
         let (kind, rest) = tag.split_once(':').unwrap_or((tag, ""));
+        if kind == "bag" {
+            super::consoles_b::put_in_bag(d, rest, value).ok_or("the bag has no room for this")?;
+            continue;
+        }
         let number: usize = rest.parse().map_err(|_| "this place is unknown")?;
         match kind {
             "q" => d[number] = value.parse::<u8>().ok().and_then(|n| n.checked_mul(4)).ok_or("this must be a whole number")?,
@@ -480,6 +490,9 @@ mod tests {
 
     /// A small save of a game, sealed.
     fn sample(key: &str) -> Vec<u8> {
+        if super::super::consoles_b::games().iter().any(|g| g.key == key) {
+            return super::super::consoles_b::sample(key);
+        }
         let mut d = match key {
             "aoc" => vec![0; 0x10_0000],
             "albw" => vec![0; 0x1604],

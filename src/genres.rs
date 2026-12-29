@@ -1768,11 +1768,11 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("The Legend of Zelda: A Link Between Worlds (3DS, decrypted saves)", "action"),
     ("Mario & Luigi: Superstar Saga + Bowser's Minions (3DS, decrypted saves)", "rpg"),
     ("Super Mario 3D World (Wii U, Switch)", "action"),
-    ("Super Mario Party (Switch)", "sports"),
+    ("Super Mario Party (Switch)", "action"),
     ("Super Mario RPG (Switch)", "rpg"),
     ("Mario + Rabbids Kingdom Battle (Switch)", "strategy"),
     ("Mario + Rabbids Sparks of Hope (Switch)", "strategy"),
-    ("Mario Kart World (Switch 2)", "racing"),
+    ("Mario Kart World (Switch 2)", "simulation"),
     ("Fire Emblem: Three Houses (Switch)", "strategy"),
     ("Unicorn Overlord (Switch)", "strategy"),
     ("Jak and Daxter: The Precursor Legacy (PlayStation 2)", "action"),
@@ -1781,6 +1781,13 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Animal Well", "action"),
     ("Overcooked! 2", "action"),
     ("Pikmin 4 (Switch)", "strategy"),
+    ("Metroid: Zero Mission (GBA, emulator saves)", "soulslike"),
+    ("Metroid Fusion (GBA, emulator saves)", "soulslike"),
+    ("Metroid: Samus Returns (3DS, decrypted saves)", "soulslike"),
+    ("The Legend of Zelda: Tri Force Heroes (3DS, decrypted saves)", "action"),
+    ("Splatoon (Wii U)", "shooter"),
+    ("Animal Crossing: Wild World (DS, emulator saves)", "simulation"),
+    ("Dragon Quest IX: Sentinels of the Starry Skies (DS, emulator saves)", "rpg"),
 ];
 
 #[cfg(test)]

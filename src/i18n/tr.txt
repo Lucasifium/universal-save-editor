@@ -70490,3 +70490,114 @@ Lightning Shock
 
 Pikpik Carrot
 = Pikpik havucu
+
+Aeion
+= Aeion
+
+Maximum Aeion
+= En yüksek Aeion
+
+Super Missiles
+= Süper füzeler
+
+Maximum Super Missiles
+= En çok süper füze
+
+Super Sea Snails
+= Süper deniz salyangozları
+
+Octo Valley
+= Octo Valley
+
+Power Eggs
+= Güç yumurtaları
+
+Hero Shot
+= Hero Shot
+
+Ink tank
+= Mürekkep deposu
+
+Splat Bomb
+= Splat Bomb
+
+Burst Bomb
+= Burst Bomb
+
+Ability 1
+= Yetenek 1
+
+Ability 2
+= Yetenek 2
+
+Ability 3
+= Yetenek 3
+
+Inkling
+= Inkling
+
+Home loan
+= Ev kredisi
+
+Town hall donations
+= Belediyeye bağışlar
+
+Nook Points
+= Nook puanları
+
+Neighbors
+= Komşular
+
+Adventure log
+= Macera günlüğü
+
+Quick save
+= Hızlı kayıt
+
+Link
+= Link
+
+Game screen: energy, missiles, Super Missiles, Power Bombs and every ability of all three slots
+= Oyun ekranı: üç yuvanın tümünde enerji, füzeler, süper füzeler, güç bombaları ve bütün yetenekler
+
+Game screen: energy, missiles, Power Bombs, security level and every ability of all three slots
+= Oyun ekranı: üç yuvanın tümünde enerji, füzeler, güç bombaları, güvenlik seviyesi ve bütün yetenekler
+
+Game screen: energy, Aeion, missiles, Power Bombs and every ability
+= Oyun ekranı: enerji, Aeion, füzeler, güç bombaları ve bütün yetenekler
+
+Game screen: Rupees and all 67 materials
+= Oyun ekranı: rupiler ve 67 malzemenin tümü
+
+Game screen: money, level, rank, Octo Valley upgrades and gear abilities
+= Oyun ekranı: para, seviye, derece, Octo Valley yükseltmeleri ve donanım yetenekleri
+
+Game screen: bells, Nook Points, pockets, the home loan and friendships
+= Oyun ekranı: çanlar, Nook puanları, cepler, ev kredisi ve dostluklar
+
+Game screen: gold, mini medals, skill points and the whole bag
+= Oyun ekranı: altın, mini madalyalar, beceri puanları ve bütün çanta
+
+The cartridge save of the American or European game. Bells, Nook Points and pockets of every resident, the home loan and how much each neighbor likes you. Close the emulator first.
+= Amerikan ya da Avrupa kartuşunun kaydı. Her sakinin çanları, Nook puanları ve cepleri, ev kredisi ve her komşunun seni ne kadar sevdiği. Önce emülatörü kapatın.
+
+The cartridge save of the DS game. Gold, mini medals, everyone's skill points to spend and what is in the bag. Close the emulator first.
+= DS kartuşunun kaydı. Altın, mini madalyalar, herkesin harcanacak beceri puanları ve çantadakiler. Önce emülatörü kapatın.
+
+The cartridge save of the American or European game, from an emulator or a cartridge reader. Every slot in use has its own column. Close the emulator first.
+= Amerikan ya da Avrupa kartuşunun, emülatörden ya da kartuş okuyucudan alınan kaydı. Kullanılan her yuvanın kendi sütunu var. Önce emülatörü kapatın.
+
+common.bmssv in a profile folder. Energy, Aeion, missiles, Power Bombs, suits, beams and abilities. Close the emulator first.
+= Bir profile klasöründeki common.bmssv. Enerji, Aeion, füzeler, güç bombaları, giysiler, ışınlar ve yetenekler. Önce emülatörü kapatın.
+
+The cartridge save of the Game Boy Advance game, from an emulator or a cartridge reader. Every slot in use has its own column. Close the emulator first.
+= Game Boy Advance kartuşunun, emülatörden ya da kartuş okuyucudan alınan kaydı. Kullanılan her yuvanın kendi sütunu var. Önce emülatörü kapatın.
+
+save.dat from the game's save folder. Money, level, rank, Octo Valley upgrades and the abilities of your gear. Close the emulator first.
+= Oyunun kayıt klasöründeki save.dat. Para, seviye, derece, Octo Valley yükseltmeleri ve donanımının yetenekleri. Önce emülatörü kapatın.
+
+SaveData.bin. Rupees and every material for new outfits. Close the emulator first.
+= SaveData.bin. Rupiler ve yeni kıyafetler için bütün malzemeler. Önce emülatörü kapatın.
+
+Sets every material to 99, the most the game holds.
+= Her malzemeyi oyunun izin verdiği en yüksek değer olan 99 yapar.

@@ -70490,3 +70490,114 @@ Lightning Shock
 
 Pikpik Carrot
 = Carotte Pikpik
+
+Aeion
+= Aeion
+
+Maximum Aeion
+= Aeion maximal
+
+Super Missiles
+= Super Missiles
+
+Maximum Super Missiles
+= Super Missiles maximum
+
+Super Sea Snails
+= Super coquillages
+
+Octo Valley
+= Octavallée
+
+Power Eggs
+= Œufs de saumon
+
+Hero Shot
+= Lanceur héros
+
+Ink tank
+= Réservoir d'encre
+
+Splat Bomb
+= Bombe splash
+
+Burst Bomb
+= Bombe ballon
+
+Ability 1
+= Bonus 1
+
+Ability 2
+= Bonus 2
+
+Ability 3
+= Bonus 3
+
+Inkling
+= Inkling
+
+Home loan
+= Crédit de la maison
+
+Town hall donations
+= Dons à la mairie
+
+Nook Points
+= Points Nook
+
+Neighbors
+= Voisins
+
+Adventure log
+= Journal de bord
+
+Quick save
+= Sauvegarde rapide
+
+Link
+= Link
+
+Game screen: energy, missiles, Super Missiles, Power Bombs and every ability of all three slots
+= Écran de jeu : énergie, missiles, Super Missiles, Bombes de puissance et toutes les capacités des trois parties
+
+Game screen: energy, missiles, Power Bombs, security level and every ability of all three slots
+= Écran de jeu : énergie, missiles, Bombes de puissance, niveau de sécurité et toutes les capacités des trois parties
+
+Game screen: energy, Aeion, missiles, Power Bombs and every ability
+= Écran de jeu : énergie, Aeion, missiles, Bombes de puissance et toutes les capacités
+
+Game screen: Rupees and all 67 materials
+= Écran de jeu : rubis et les 67 matériaux
+
+Game screen: money, level, rank, Octo Valley upgrades and gear abilities
+= Écran de jeu : argent, niveau, rang, améliorations d'Octavallée et bonus d'équipement
+
+Game screen: bells, Nook Points, pockets, the home loan and friendships
+= Écran de jeu : clochettes, points Nook, poches, crédit de la maison et amitiés
+
+Game screen: gold, mini medals, skill points and the whole bag
+= Écran de jeu : or, minimédailles, points de compétence et tout le sac
+
+The cartridge save of the American or European game. Bells, Nook Points and pockets of every resident, the home loan and how much each neighbor likes you. Close the emulator first.
+= La sauvegarde de la cartouche américaine ou européenne. Clochettes, points Nook et poches de chaque résident, crédit de la maison et affection de chaque voisin. Fermez d'abord l'émulateur.
+
+The cartridge save of the DS game. Gold, mini medals, everyone's skill points to spend and what is in the bag. Close the emulator first.
+= La sauvegarde de la cartouche DS. Or, minimédailles, points de compétence à dépenser de chacun et contenu du sac. Fermez d'abord l'émulateur.
+
+The cartridge save of the American or European game, from an emulator or a cartridge reader. Every slot in use has its own column. Close the emulator first.
+= La sauvegarde de la cartouche américaine ou européenne, d'un émulateur ou d'un lecteur de cartouches. Chaque emplacement utilisé a sa colonne. Fermez d'abord l'émulateur.
+
+common.bmssv in a profile folder. Energy, Aeion, missiles, Power Bombs, suits, beams and abilities. Close the emulator first.
+= common.bmssv dans un dossier profile. Énergie, Aeion, missiles, Bombes de puissance, combinaisons, rayons et capacités. Fermez d'abord l'émulateur.
+
+The cartridge save of the Game Boy Advance game, from an emulator or a cartridge reader. Every slot in use has its own column. Close the emulator first.
+= La sauvegarde de la cartouche Game Boy Advance, d'un émulateur ou d'un lecteur de cartouches. Chaque emplacement utilisé a sa colonne. Fermez d'abord l'émulateur.
+
+save.dat from the game's save folder. Money, level, rank, Octo Valley upgrades and the abilities of your gear. Close the emulator first.
+= save.dat du dossier de sauvegarde du jeu. Argent, niveau, rang, améliorations d'Octavallée et bonus de votre équipement. Fermez d'abord l'émulateur.
+
+SaveData.bin. Rupees and every material for new outfits. Close the emulator first.
+= SaveData.bin. Rubis et tous les matériaux pour de nouvelles tenues. Fermez d'abord l'émulateur.
+
+Sets every material to 99, the most the game holds.
+= Met chaque matériau à 99, le maximum du jeu.

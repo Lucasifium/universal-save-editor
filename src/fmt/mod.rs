@@ -452,6 +452,7 @@ pub mod cartsave;
 pub mod castlevania;
 pub mod classics;
 pub mod consoles;
+mod consoles_b;
 pub mod overcooked2;
 pub mod dot_heroes;
 pub mod mystery_dungeon;
@@ -706,6 +707,7 @@ pub mod wukong;
 pub mod zero_company;
 pub mod uprops;
 pub mod samson;
+pub mod samus_returns;
 pub mod rama;
 pub mod the_ascent;
 pub mod mafia_toc;
@@ -1827,6 +1829,9 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
         if let Ok(t) = mdread::parse(d) {
             return Some(t);
         }
+    }
+    if let Some(t) = samus_returns::parse(d) {
+        return Some(t);
     }
     if smo::looks(d) {
         if let Ok(t) = smo::parse(d) {

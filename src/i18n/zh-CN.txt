@@ -70486,3 +70486,114 @@ Lightning Shock
 
 Pikpik Carrot
 = 皮克皮克胡萝卜
+
+Aeion
+= 艾恩
+
+Maximum Aeion
+= 艾恩上限
+
+Super Missiles
+= 超级导弹
+
+Maximum Super Missiles
+= 超级导弹上限
+
+Super Sea Snails
+= 超级海螺
+
+Octo Valley
+= 章鱼谷
+
+Power Eggs
+= 鲑鱼卵
+
+Hero Shot
+= 英雄射击枪
+
+Ink tank
+= 墨汁罐
+
+Splat Bomb
+= 斯普拉炸弹
+
+Burst Bomb
+= 快速炸弹
+
+Ability 1
+= 装备能力1
+
+Ability 2
+= 装备能力2
+
+Ability 3
+= 装备能力3
+
+Inkling
+= 鱿鱼族
+
+Home loan
+= 房贷
+
+Town hall donations
+= 村公所捐款
+
+Nook Points
+= 狸克积分
+
+Neighbors
+= 邻居
+
+Adventure log
+= 冒险之书
+
+Quick save
+= 中断存档
+
+Link
+= 林克
+
+Game screen: energy, missiles, Super Missiles, Power Bombs and every ability of all three slots
+= 游戏界面：三个存档位的能量、导弹、超级导弹、能量炸弹和所有能力
+
+Game screen: energy, missiles, Power Bombs, security level and every ability of all three slots
+= 游戏界面：三个存档位的能量、导弹、能量炸弹、安全等级和所有能力
+
+Game screen: energy, Aeion, missiles, Power Bombs and every ability
+= 游戏界面：能量、艾恩、导弹、能量炸弹和所有能力
+
+Game screen: Rupees and all 67 materials
+= 游戏界面：卢比和全部67种材料
+
+Game screen: money, level, rank, Octo Valley upgrades and gear abilities
+= 游戏界面：金钱、等级、技术等级、章鱼谷强化和装备能力
+
+Game screen: bells, Nook Points, pockets, the home loan and friendships
+= 游戏界面：铃钱、狸克积分、口袋、房贷和友好度
+
+Game screen: gold, mini medals, skill points and the whole bag
+= 游戏界面：金币、小奖牌、技能点和整个袋子
+
+The cartridge save of the American or European game. Bells, Nook Points and pockets of every resident, the home loan and how much each neighbor likes you. Close the emulator first.
+= 美版或欧版卡带的存档。每位居民的铃钱、狸克积分和口袋，房贷，以及每位邻居对你的好感。请先关闭模拟器。
+
+The cartridge save of the DS game. Gold, mini medals, everyone's skill points to spend and what is in the bag. Close the emulator first.
+= DS卡带的存档。金币、小奖牌、每个人可用的技能点和袋子里的东西。请先关闭模拟器。
+
+The cartridge save of the American or European game, from an emulator or a cartridge reader. Every slot in use has its own column. Close the emulator first.
+= 美版或欧版卡带的存档，来自模拟器或卡带读取器。每个已用存档位各占一列。请先关闭模拟器。
+
+common.bmssv in a profile folder. Energy, Aeion, missiles, Power Bombs, suits, beams and abilities. Close the emulator first.
+= profile文件夹里的common.bmssv。能量、艾恩、导弹、能量炸弹、战衣、光束和能力。请先关闭模拟器。
+
+The cartridge save of the Game Boy Advance game, from an emulator or a cartridge reader. Every slot in use has its own column. Close the emulator first.
+= Game Boy Advance卡带的存档，来自模拟器或卡带读取器。每个已用存档位各占一列。请先关闭模拟器。
+
+save.dat from the game's save folder. Money, level, rank, Octo Valley upgrades and the abilities of your gear. Close the emulator first.
+= 游戏存档文件夹里的save.dat。金钱、等级、技术等级、章鱼谷强化和装备的能力。请先关闭模拟器。
+
+SaveData.bin. Rupees and every material for new outfits. Close the emulator first.
+= SaveData.bin。卢比和制作新服装的所有材料。请先关闭模拟器。
+
+Sets every material to 99, the most the game holds.
+= 将每种材料设为游戏上限99。
