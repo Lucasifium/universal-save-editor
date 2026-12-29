@@ -139,7 +139,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("X-Men Legends II: Rise of Apocalypse (PlayStation 2)", "action"),
     ("Xenonauts 2", "strategy"),
     ("Blood West", "shooter"),
-    ("Pro Evolution Soccer 6", "sports"),
+    ("Pro Evolution Soccer 6", "simulation"),
     ("Prodeus", "shooter"),
     ("Dungeons 4", "strategy"),
     ("Endling: Extinction is Forever", "action"),
