@@ -70424,6 +70424,15 @@ Game screen: health, health drinks, syringes, ammunition and what is loaded
 Game screen: level, skill points, passive skills, health and needs
 = Ekran gry: poziom, punkty umiejętności, umiejętności pasywne, zdrowie i potrzeby
 
+Opens with every value of the progress file by name: stars, scores and challenges of each level, unlocked parts and sandboxes
+= Otwiera każdą wartość pliku postępu z nazwą: gwiazdki, wyniki i wyzwania każdego poziomu, odblokowane części i piaskownice
+
+Opens with every value the game keeps, by name: story flags, each character, the rooms and objects. Numbers can be changed
+= Otwiera każdą wartość zapisywaną przez grę z nazwą: flagi fabuły, każdą postać, pomieszczenia i obiekty. Liczby można zmieniać
+
+Opens with the finished missions, challenges and collectables, the play time and the game's statistics
+= Otwiera ukończone misje, wyzwania i znajdźki, czas gry oraz statystyki gry
+
 0.sav from the save folder of StarRupture. Data points and the level and reputation of each corporation. Close the game first.
 = 0.sav z folderu zapisów gry StarRupture. Punkty danych oraz poziom i reputacja każdej korporacji. Najpierw zamknij grę.
 

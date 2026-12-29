@@ -81,6 +81,8 @@
 - New game: Scrap Mechanic (the items you carry and keep in chests).
 - New game: Silent Hill 2 (2024) (health, healing items and ammo).
 - New game: SurrounDead (level, skill points, passive skills and needs).
+- New games: Thimbleweed Park (every saved value by name), Heavenly Bodies (missions, challenges, collectables and statistics) and Bad Piggies (stars, scores, parts and sandboxes).
+- Dynasty Warriors 7: saves of the 2012 Japanese PC release open with the same screen.
 - Abiotic Factor: saves open again, including ones whose world data carries its own version and size.
 - Aliens: Fireteam Elite: saves from the latest version open.
 - Dark Souls: Prepare to Die Edition: more saves open, including maxed characters and names with a trailing tab.
