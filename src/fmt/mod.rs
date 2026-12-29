@@ -839,6 +839,10 @@ pub mod red_faction;
 pub mod mdk;
 pub mod pariah;
 mod army_of_two;
+mod army_of_two_40th;
+mod primal;
+mod robot_alchemic_drive;
+mod small_window;
 mod dragon_quest6;
 mod pc;
 pub mod moh_airborne;
@@ -1261,6 +1265,9 @@ const ADVENTURES: &[Format] = &[
 /// PC games whose saves are plain numbers at places of their own.
 const PLAIN_PC: &[Format] = &[
     (army_of_two::looks, army_of_two::parse),
+    (army_of_two_40th::looks, army_of_two_40th::parse),
+    (primal::looks, primal::parse),
+    (robot_alchemic_drive::looks, robot_alchemic_drive::parse),
     (dragon_quest6::looks, dragon_quest6::parse),
     (ys_celceta::looks, ys_celceta::parse),
     (dw6::looks, dw6::parse),

@@ -76908,3 +76908,24 @@ Game screen: money and items
 
 Game screen: toilet paper and premium coins
 = ゲーム画面：トイレットペーパーとプレミアムコイン
+
+Forms
+= フォーム
+
+First robot
+= 最初のロボット
+
+Game screen: the energy of the four demon forms
+= ゲーム画面：4つの魔性フォームのエネルギー
+
+Game screen: every upgrade of the pilot and the three robots, and the controls, in all six slots
+= ゲーム画面：6つのスロットすべてのパイロットとロボット3体の強化、操作方法
+
+SAVEGAME from the folder of the PlayStation 3 save. Your money. Close the emulator first.
+= PlayStation 3のセーブフォルダーにあるSAVEGAME。所持金を編集できます。先にエミュレーターを閉じてください。
+
+The save folder on a PlayStation 2 card. Upgrades of the pilot and the three robots in every slot, and the controls. Close the emulator first.
+= PlayStation 2のメモリーカードのセーブフォルダー。各スロットのパイロットとロボット3体の強化、操作方法を編集できます。先にエミュレーターを閉じてください。
+
+The save folder on a PlayStation 2 card. The energy of Jen's four demon forms. Close the emulator first.
+= PlayStation 2のメモリーカードのセーブフォルダー。ジェンの4つの魔性フォームのエネルギーを編集できます。先にエミュレーターを閉じてください。

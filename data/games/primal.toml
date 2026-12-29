@@ -1,0 +1,13 @@
+name = "Primal"
+tab = "Forms"
+accent = [130, 60, 60]
+kind = "Primal save"
+markers = ["/Forms/Ferai/Energy"]
+subtitle = "The save folder on a PlayStation 2 card. The energy of Jen's four demon forms. Close the emulator first."
+tiles = []
+
+[[tables]]
+title = "Forms"
+path = "/Forms"
+name = []
+cols = [["Energy", "/Energy"], ["Max energy", "/Max energy"], ["Unlocked", "/Unlocked"]]

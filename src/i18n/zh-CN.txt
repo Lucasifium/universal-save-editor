@@ -76903,3 +76903,24 @@ Game screen: money and items
 
 Game screen: toilet paper and premium coins
 = 游戏界面：卫生纸和高级货币
+
+Forms
+= 形态
+
+First robot
+= 初始机器人
+
+Game screen: the energy of the four demon forms
+= 游戏界面：四种恶魔形态的能量
+
+Game screen: every upgrade of the pilot and the three robots, and the controls, in all six slots
+= 游戏界面：全部六个存档位中驾驶员和三台机器人的所有强化，以及操作方式
+
+SAVEGAME from the folder of the PlayStation 3 save. Your money. Close the emulator first.
+= PlayStation 3 存档文件夹中的 SAVEGAME。可编辑金钱。请先关闭模拟器。
+
+The save folder on a PlayStation 2 card. Upgrades of the pilot and the three robots in every slot, and the controls. Close the emulator first.
+= PlayStation 2 记忆卡上的存档文件夹。可编辑每个存档位中驾驶员和三台机器人的强化，以及操作方式。请先关闭模拟器。
+
+The save folder on a PlayStation 2 card. The energy of Jen's four demon forms. Close the emulator first.
+= PlayStation 2 记忆卡上的存档文件夹。可编辑 Jen 四种恶魔形态的能量。请先关闭模拟器。

@@ -236,6 +236,9 @@
 - New game: The Lord of the Rings: The Return of the King for the PlayStation 2 (levels and experience of all nine characters).
 - New game: The Simpsons: Road Rage for the PlayStation 2 (money and the ten best scores).
 - New game: TimeSplitters 2 for the PlayStation 2 (the medals of every profile).
+- New game: Army of Two: The 40th Day for the PlayStation 3 (money).
+- New game: Primal for the PlayStation 2 (the energy of the four demon forms).
+- New game: Robot Alchemic Drive for the PlayStation 2 (every upgrade of the pilot and the robots).
 - New game: TimeSplitters: Future Perfect for the PlayStation 2 (the medals of every profile).
 - New game: Tony Hawk's Pro Skater 3 for the PlayStation 2 (stats and stat points of every skater).
 - New game: Tony Hawk's Underground 2 for the PlayStation 2 (the stats of every skater).
