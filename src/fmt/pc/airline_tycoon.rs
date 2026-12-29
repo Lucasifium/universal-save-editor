@@ -66,7 +66,7 @@ mod tests {
     use super::*;
 
     fn sample() -> Vec<u8> {
-        let mut d = vec![13, 0, 0, 0];
+        let mut d = vec![12, 0, 0, 0];
         d.extend(b"BLUE LAG\xFCN!\0");
         d.extend([1, 0, 0, 0, 101, 0, 0, 0, 11, 0, 0, 0]);
         d.extend(b"Free game:\0");
