@@ -82087,3 +82087,42 @@ High scores 10
 
 Game screen: the scores in all ten high score tables
 = Schermata di gioco: i punteggi di tutte e dieci le classifiche
+
+Matchsticks
+= Fiammiferi
+
+Gold hearts
+= Cuori d'oro
+
+Bubbles popped
+= Bolle scoppiate
+
+Firecrackers collected
+= Petardi raccolti
+
+Comic {0}
+= Fumetto {0}
+
+Movie {0}
+= Filmato {0}
+
+Photo {0}
+= Foto {0}
+
+A saved game from the game's save folder. Money, items, and the experience, health and stats of your heroes. Close the game first.
+= Una partita salvata dalla cartella dei salvataggi del gioco. Denaro, oggetti e l'esperienza, la salute e le statistiche dei tuoi eroi. Chiudi prima il gioco.
+
+Prince
+= Principe
+
+Champion {0}
+= Campione {0}
+
+Troop {0}
+= Truppa {0}
+
+Horse {0}
+= Cavallo {0}
+
+Officer {0}
+= Ufficiale {0}
