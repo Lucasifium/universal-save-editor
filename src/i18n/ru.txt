@@ -82097,3 +82097,42 @@ High scores 10
 Game screen: the scores in all ten high score tables
 = Экран игры: очки во всех десяти таблицах рекордов
 
+
+Matchsticks
+= Спички
+
+Gold hearts
+= Золотые сердца
+
+Bubbles popped
+= Лопнутые пузыри
+
+Firecrackers collected
+= Собранные петарды
+
+Comic {0}
+= Комикс {0}
+
+Movie {0}
+= Ролик {0}
+
+Photo {0}
+= Фото {0}
+
+A saved game from the game's save folder. Money, items, and the experience, health and stats of your heroes. Close the game first.
+= Сохранение из папки сохранений игры. Деньги, предметы, а также опыт, здоровье и характеристики героев. Сначала закройте игру.
+
+Prince
+= Принц
+
+Champion {0}
+= Чемпион {0}
+
+Troop {0}
+= Отряд {0}
+
+Horse {0}
+= Лошадь {0}
+
+Officer {0}
+= Офицер {0}

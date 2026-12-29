@@ -82098,3 +82098,42 @@ High scores 10
 Game screen: the scores in all ten high score tables
 = Oyun ekranı: on yüksek skor tablosunun tümündeki skorlar
 
+
+Matchsticks
+= Kibritler
+
+Gold hearts
+= Altın kalpler
+
+Bubbles popped
+= Patlatılan baloncuklar
+
+Firecrackers collected
+= Toplanan havai fişekler
+
+Comic {0}
+= Çizgi roman {0}
+
+Movie {0}
+= Video {0}
+
+Photo {0}
+= Fotoğraf {0}
+
+A saved game from the game's save folder. Money, items, and the experience, health and stats of your heroes. Close the game first.
+= Oyunun kayıt klasöründen bir kayıt. Para, eşyalar ve kahramanlarının deneyimi, sağlığı ve özellikleri. Önce oyunu kapat.
+
+Prince
+= Prens
+
+Champion {0}
+= Şampiyon {0}
+
+Troop {0}
+= Birlik {0}
+
+Horse {0}
+= At {0}
+
+Officer {0}
+= Subay {0}

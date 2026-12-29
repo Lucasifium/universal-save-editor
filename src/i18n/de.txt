@@ -82101,3 +82101,42 @@ High scores 10
 Game screen: the scores in all ten high score tables
 = Spielansicht: die Punktzahlen in allen zehn Highscore-Tabellen
 
+
+Matchsticks
+= Streichhölzer
+
+Gold hearts
+= Goldherzen
+
+Bubbles popped
+= Geplatzte Blasen
+
+Firecrackers collected
+= Gesammelte Knaller
+
+Comic {0}
+= Comic {0}
+
+Movie {0}
+= Film {0}
+
+Photo {0}
+= Foto {0}
+
+A saved game from the game's save folder. Money, items, and the experience, health and stats of your heroes. Close the game first.
+= Ein Spielstand aus dem Speicherordner des Spiels. Geld, Gegenstände sowie Erfahrung, Gesundheit und Werte deiner Helden. Schließe zuerst das Spiel.
+
+Prince
+= Prinz
+
+Champion {0}
+= Champion {0}
+
+Troop {0}
+= Trupp {0}
+
+Horse {0}
+= Pferd {0}
+
+Officer {0}
+= Offizier {0}
