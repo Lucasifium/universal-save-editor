@@ -139,7 +139,7 @@ fn outcast() -> Vec<u8> {
     let skills = [fs("/Game/U/CU_Parry.CU_Parry_C"), vec![0], fs("/Game/U/CU_Jetpack.CU_Jetpack_C"), vec![1]].concat();
     let health = [number("MaxLifeAmount", 130.0), number("LastLifeAmount", 90.0), end.clone(), fs("/Game/W/Gun.Gun_C")];
     let records = [bag.concat(), [map_of("UpgradesSave", "BoolProperty", &skills, 2), end.clone()].concat(), health.concat(), [&end[..], &[0; 4]].concat()];
-    let list: Vec<u8> = records.iter().flat_map(|r| [bytes("DataSerialize", r), fs("None")].concat()).collect();
+    let list: Vec<u8> = records.iter().flat_map(|r| [prop("Class", "StrProperty", &[], &fs("/Script/O2.MainCharacterSaveData")), bytes("DataSerialize", r), fs("None")].concat()).collect();
     let head = [&fs("ObjectsRecord")[..], &fs("StructProperty"), &(list.len() as i32).to_le_bytes(), &[0; 4], &fs("ObjectRecord"), &[0; 17]].concat();
     let body = [&(records.len() as i32).to_le_bytes()[..], &head, &list].concat();
     file("/Script/O2.SaveSlot", &[prop("ObjectsRecord", "ArrayProperty", &fs("StructProperty"), &body)])

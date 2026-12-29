@@ -15,6 +15,7 @@ const PACKAGE: &str = "/Script/O2.";
 pub const DATA: &str = "/DataSerialize";
 const RECORDS: &str = "ObjectsRecord";
 const ITEMS: &str = "Items";
+const PLAYER: &str = "/Script/O2.MainCharacterSaveData";
 
 /// What can be changed among the carried things: class, name, the most of it. Quest items, gear
 /// and upgrades are left out.
@@ -189,12 +190,14 @@ pub(super) fn lift(p: &mut P, props: &mut Map<String, Value>) {
             }
         }
         for (path, on) in data.get("UpgradesSave").and_then(Value::as_object).into_iter().flatten() {
-            if let Some((_, name)) = SKILLS.iter().find(|s| s.0 == short(path)) {
+            if let Some((_, name)) = SKILLS.iter().find(|s| s.0 == short(path) && !skills.contains_key(s.1)) {
                 to.insert(child(&child(&at, "UpgradesSave"), path), child("/Skills", name));
                 skills.insert(name.to_string(), on.clone());
             }
         }
-        if data.contains_key("MaxLifeAmount") {
+        // Cutter's own record, told by its class.
+        let cutter = r.get("Class").and_then(Value::as_str) == Some(PLAYER);
+        if cutter && data.contains_key("MaxLifeAmount") && health.is_empty() {
             for key in ["MaxLifeAmount", "LastLifeAmount"] {
                 if let Some(v) = data.get(key) {
                     to.insert(child(&at, key), child("/Health", key));
@@ -241,7 +244,7 @@ impl Rules for Steps {
 }
 
 pub(super) fn finish(doc: &mut TreeDoc) {
-    let Some(have) = doc.view.get("Supplies").and_then(Value::as_object).cloned() else { return };
+    let have = doc.view.get("Supplies").and_then(Value::as_object).cloned().unwrap_or_default();
     for (name, v) in &have {
         let Some(&(_, _, most)) = SUPPLIES.iter().find(|s| s.1 == name) else { continue };
         let most = if most == CARRIED { bag(doc.view.get(RECORDS), name) } else { most };

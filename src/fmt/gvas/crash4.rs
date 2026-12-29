@@ -117,11 +117,14 @@ pub(super) fn lift(p: &mut P, props: &mut Map<String, Value>) {
             "CollectedWumpa" => "Wumpa",
             _ => return level(owner, k, v),
         };
+        if player.contains_key(name) {
+            return None;
+        }
         player.insert(name.into(), v.clone());
         Some(child("/Player", name))
     });
     walk("Settings", &mut |_, k, v| {
-        let name = skin(k).filter(|_| matches!(v.as_str(), Some("Locked" | "UNLOCKED")))?;
+        let name = skin(k).filter(|name| matches!(v.as_str(), Some("Locked" | "UNLOCKED")) && !skins.contains_key(name))?;
         let to = child("/Skins", &name);
         skins.insert(name, v.clone());
         Some(to)
