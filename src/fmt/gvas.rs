@@ -191,7 +191,7 @@ fn packed_for(class: &str) -> Option<Packed> {
     }
     match class.rsplit('.').next()? {
         crash4::CLASS => Some(crash4::value),
-        untildawn::CLASS => Some(|p, end, ptr, sizes, _| (ptr == untildawn::DATA).then(|| untildawn::read(p, end, ptr, sizes))?),
+        untildawn::CLASS => Some(|p, end, ptr, sizes, _| (ptr == untildawn::DATA).then(|| untildawn::read(p, end, sizes))?),
         _ => None,
     }
 }
@@ -2178,9 +2178,6 @@ fn parse_body(d: &[u8], sections: bool, stamp: usize, magic: &[u8], tail_ok: boo
     }
     if short == crash4::CLASS {
         crash4::finish(&mut doc);
-    }
-    if short == untildawn::CLASS {
-        untildawn::finish(&mut doc);
     }
     if short == super::trials_of_mana::CLASS {
         doc.rule(Arc::new(super::trials_of_mana::Bag));

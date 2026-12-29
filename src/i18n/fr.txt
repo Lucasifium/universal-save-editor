@@ -73753,11 +73753,11 @@ Potions and grenades
 PlayerSaveSlot files from %LOCALAPPDATA%\CrashBandicoot4\Saved\SaveGames. Lives and Wumpa Fruit, the skins, and the gems and relics of every level played. Close the game first.
 = Fichiers PlayerSaveSlot de %LOCALAPPDATA%\CrashBandicoot4\Saved\SaveGames. Les vies et les fruits Wumpa, les tenues, et les gemmes et reliques de chaque niveau joué. Fermez d'abord le jeu.
 
-game.sav from steamapps\common\Troubleshooter\Release\bin\saves. The company's money, statements, crafting materials and combat supplies. Close the game first.
-= game.sav de steamapps\common\Troubleshooter\Release\bin\saves. L'argent, les déclarations, les matériaux d'artisanat et les fournitures de combat de la compagnie. Fermez d'abord le jeu.
+game.sav from steamapps\common\Troubleshooter\Release\bin\saves. The company's money. Statements, crafting materials and combat supplies are shown. Close the game first.
+= game.sav de steamapps\common\Troubleshooter\Release\bin\saves. L'argent de la compagnie. Les déclarations, les matériaux d'artisanat et les fournitures de combat sont affichés. Fermez d'abord le jeu.
 
-Game screen: money, statements, crafting materials, potions and grenades
-= Écran de jeu : l'argent, les déclarations, les matériaux d'artisanat, les potions et les grenades
+Game screen: money, with statements, crafting materials, potions and grenades to look at
+= Écran de jeu : l'argent, avec les déclarations, les matériaux d'artisanat, les potions et les grenades à consulter
 
 40% of the Wumpa Fruit
 = 40 % des fruits Wumpa
@@ -73768,8 +73768,8 @@ Game screen: money, statements, crafting materials, potions and grenades
 80% of the Wumpa Fruit
 = 80 % des fruits Wumpa
 
-SaveGame files from Documents\My Games\Bates\Saved\SaveGames. The traits of each character, and their relationships to look at. The save numbers the characters and traits instead of naming them. Close the game first.
-= Fichiers SaveGame de Documents\My Games\Bates\Saved\SaveGames. Les traits de chaque personnage, et leurs relations à consulter. La sauvegarde numérote les personnages et les traits au lieu de les nommer. Fermez d'abord le jeu.
+SaveGame files from Documents\My Games\Bates\Saved\SaveGames. Clues and collectibles you have found. The traits and relationships of each character are shown. The save numbers the characters and traits instead of naming them. Close the game first.
+= Fichiers SaveGame de Documents\My Games\Bates\Saved\SaveGames. Les indices et les objets de collection trouvés. Les traits et les relations de chaque personnage sont affichés. La sauvegarde numérote les personnages et les traits au lieu de les nommer. Fermez d'abord le jeu.
 
 The .sav files in %LOCALAPPDATA%\O2\Saved\SaveGames. Green and red helidium, the level of weapon modules, skills and health. The other things you carry are shown. Close the game first.
 = Les fichiers .sav de %LOCALAPPDATA%\O2\Saved\SaveGames. L'hélidium vert et rouge, le niveau des modules d'arme, les compétences et la santé. Le reste de ce que vous portez est affiché. Fermez d'abord le jeu.
@@ -73780,8 +73780,8 @@ Game screen: lives, Wumpa Fruit, the skins, and the gems, relics and tapes of ev
 Game screen: green and red helidium, weapon module upgrades, skills and health
 = Écran de jeu : l'hélidium vert et rouge, les améliorations des modules d'arme, les compétences et la santé
 
-Game screen: the traits of each character, and their relationships to look at
-= Écran de jeu : les traits de chaque personnage, et leurs relations à consulter
+Game screen: clues and collectibles, with the traits and relationships of each character to look at
+= Écran de jeu : les indices et les objets de collection, avec les traits et les relations de chaque personnage à consulter
 
 Character 7
 = Personnage 7
@@ -75732,9 +75732,6 @@ VR
 Midas's Testament
 = Midas's Testament
 
-<save>.vms or .dci
-= <sauvegarde>.vms ou .dci
-
 BASLUS-21503GODHD000 and up inside the save folder
 = BASLUS-21503GODHD000 et suivants dans le dossier de sauvegarde
 
@@ -76598,9 +76595,6 @@ Mixes
 
 Two-player games
 = Jeux à deux
-
-Minigames
-= Mini-jeux
 
 Microgames
 = Micro-jeux
