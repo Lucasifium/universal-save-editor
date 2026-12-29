@@ -15,6 +15,10 @@ pub(super) enum Cipher {
     /// MotoGP 3. A plain table of block sizes, then the blocks, each byte with seven times its
     /// place in the block added to it. No checksum: the table is always the same.
     MotoGp,
+    /// SaGa on the Game Boy, whose cartridge keeps four bits to a byte: each byte of the save is
+    /// there twice, the second time with its halves swapped. Plain, the 0x100 bytes come first and
+    /// what the unused halves hold after them. The word at 0xfe is the sum of the bytes before it.
+    Saga,
 }
 
 /// What 0x5963 looks like in the upper half of Monster Hunter's checksum.
@@ -29,6 +33,7 @@ impl Cipher {
             "monster hunter" => Some(Self::MonsterHunter),
             "tekken" => Some(Self::Tekken),
             "motogp" => Some(Self::MotoGp),
+            "saga" => Some(Self::Saga),
             _ => None,
         }
     }
@@ -51,6 +56,17 @@ impl Cipher {
                 (byte_sum(&p) == 0).then_some(p)
             }
             Self::MotoGp => gp_blocks(&mut p, false).then_some(p),
+            Self::Saga => {
+                if d.len() != 0x200 {
+                    return None;
+                }
+                for (i, w) in d.chunks_exact(2).enumerate() {
+                    let b = w[0] & 15 | w[1] << 4;
+                    p[i] = b;
+                    p[0x100 + i] = (w[0] ^ b) | (w[1] ^ b.rotate_left(4)) >> 4;
+                }
+                (le16(&p, 0xfe) == saga_sum(&p)).then_some(p)
+            }
         }
     }
 
@@ -72,10 +88,24 @@ impl Cipher {
             Self::MotoGp => {
                 gp_blocks(&mut d, true);
             }
+            Self::Saga if d.len() == 0x200 => {
+                let mut p = plain.to_vec();
+                let sum = saga_sum(&p);
+                p[0xfe..0x100].copy_from_slice(&sum.to_le_bytes());
+                for (i, w) in d.chunks_exact_mut(2).enumerate() {
+                    let (b, unused) = (p[i], p[0x100 + i]);
+                    w[0] = b ^ unused & 0xf0;
+                    w[1] = b.rotate_left(4) ^ unused << 4;
+                }
+            }
             _ => {}
         }
         d
     }
+}
+
+fn saga_sum(plain: &[u8]) -> u16 {
+    plain[..0xfe].iter().map(|b| u16::from(*b)).fold(0, u16::wrapping_add)
 }
 
 /// Puts Monster Hunter's run of numbers on, or takes it off.
@@ -125,6 +155,21 @@ fn gp_blocks(d: &mut [u8], add: bool) -> bool {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn saga_bytes_are_doubled() {
+        let mut plain: Vec<u8> = (0..0x100u32).map(|i| (i * 7) as u8).chain([0; 0x100]).collect();
+        plain[0xfe..0x100].copy_from_slice(&saga_sum(&plain).to_le_bytes());
+        let d = Cipher::Saga.close(&plain);
+        assert_eq!(d[2..4], [7, 0x70]);
+        assert_eq!(Cipher::Saga.open(&d).unwrap(), plain);
+        // Some emulators fill the unused halves with ones.
+        let filled: Vec<u8> = d.iter().map(|b| b | 0xf0).collect();
+        let p = Cipher::Saga.open(&filled).unwrap();
+        assert_eq!(p[..0x100], plain[..0x100]);
+        assert_eq!(Cipher::Saga.close(&p), filled);
+        assert_eq!(Cipher::Saga.open(&[7; 0x200]), None);
+    }
 
     #[test]
     fn what_was_scrambled_opens_again() {

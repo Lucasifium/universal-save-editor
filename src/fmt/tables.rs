@@ -38,7 +38,7 @@
 //! - `!crc32?|…`: with a `?` after its name, a checksum that some saves go without. It is made again only
 //!   where it was right.
 //!   `!crc32m` takes the highest bit first and starts from 0. `!sha1|38|1ce4|24` is a SHA-1.
-//!   `!ccitt` is `!crc16` without the turning over. These two and the CRC-32s can count the end and
+//!   `!ccitt` is `!crc16` without the turning over, and a last `|3a3a` starts it from there. These two and the CRC-32s can count the end and
 //!   the checksum's place from the end of the save: `-4`, or `-0` for the end itself.
 //! - `!whole`: the checks and checksums below this line are of the whole file, not of each slot.
 //!   The checksums are written after those of the slots.
@@ -90,6 +90,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/dead_to_rights_gc.txt"),
     include_str!("tables/dead_to_rights_ps2.txt"),
     include_str!("tables/def_jam_vendetta.txt"),
+    include_str!("tables/dragon_quest_4_nes.txt"),
     include_str!("tables/dragon_quest_5.txt"),
     include_str!("tables/dragonbone_staff.txt"),
     include_str!("tables/duelists_of_the_roses.txt"),
@@ -98,6 +99,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/dynasty_warriors_5_empires.txt"),
     include_str!("tables/dynasty_warriors_5_xl.txt"),
     include_str!("tables/dynasty_warriors_5_xl_japan.txt"),
+    include_str!("tables/earthbound_beginnings.txt"),
     include_str!("tables/extermination.txt"),
     include_str!("tables/fatal_frame_2.txt"),
     include_str!("tables/final_fantasy_1_and_2.txt"),
@@ -126,6 +128,8 @@ const TEXTS: &[&str] = &[
     include_str!("tables/klonoa_2.txt"),
     include_str!("tables/kurukuru_kururin_a.txt"),
     include_str!("tables/kurukuru_kururin_b.txt"),
+    include_str!("tables/last_bible.txt"),
+    include_str!("tables/last_bible_2.txt"),
     include_str!("tables/layton_unwound_future.txt"),
     include_str!("tables/legaia_2.txt"),
     include_str!("tables/looney_tunes_collector_alert.txt"),
@@ -167,6 +171,9 @@ const TEXTS: &[&str] = &[
     include_str!("tables/re_coded.txt"),
     include_str!("tables/rumble_racing.txt"),
     include_str!("tables/rygar.txt"),
+    include_str!("tables/saga_1.txt"),
+    include_str!("tables/saga_2.txt"),
+    include_str!("tables/saga_3.txt"),
     include_str!("tables/shadow_hearts.txt"),
     include_str!("tables/shaun_palmer.txt"),
     include_str!("tables/shox.txt"),
@@ -257,7 +264,7 @@ enum How {
     Crc16,
     Adler,
     /// Like `Crc16`, with the bits left as they are.
-    Ccitt,
+    Ccitt { start: u16 },
     Md5 { reversed: bool },
 }
 
@@ -295,7 +302,7 @@ impl Sum {
                 return Some(Sha1::digest(part).to_vec());
             }
             How::Crc16 => u32::from(!crc16_ccitt(u16::MAX, part)),
-            How::Ccitt => crc16_ccitt(u16::MAX, part).into(),
+            How::Ccitt { start } => crc16_ccitt(start, part).into(),
             How::Adler => adler32(part),
             How::Crc32 { with, high_first } => with ^ if high_first { crc32_msb(0, part) } else { crc32(part) },
             How::Add { unit, negative, signed, plus } => {
@@ -408,7 +415,7 @@ impl Table {
                         "crc16arc" => Sum { optional, how: How::Crc16Arc { start: h(4).unwrap_or(0) as u16 }, size: 2, from: h(1)?, to: h(2)?, at: h(3)? },
                         "ip" => Sum { optional, how: How::Ip, size: 2, from: h(1)?, to: h(2)?, at: h(3)? },
                         "crc16" => Sum { optional, how: How::Crc16, size: 2, from: h(1)?, to: h(2)?, at: h(3)? },
-                        "ccitt" => Sum { optional, how: How::Ccitt, size: 2, from: h(1)?, to: end(f.get(2))?, at: end(f.get(3))? },
+                        "ccitt" => Sum { optional, how: How::Ccitt { start: h(4).unwrap_or(0xffff) as u16 }, size: 2, from: h(1)?, to: end(f.get(2))?, at: end(f.get(3))? },
                         "adler" => Sum { optional, how: How::Adler, size: 4, from: h(1)?, to: h(2)?, at: h(3)? },
                         "crc32" | "crc32n" | "crc32m" => {
                             let with = if name == "crc32n" { u32::MAX } else { h(4).unwrap_or(0) as u32 };
@@ -555,6 +562,7 @@ fn flags(b: &mut Builder, slot: Option<&str>, path: &str, at: usize, ty: &str, b
     let kind = |t: &str| Some(match width(t)? {
         1 => Kind::U8,
         2 => Kind::U16,
+        3 => Kind::U24,
         _ => Kind::U32,
     });
     let p: Vec<&str> = slot.into_iter().chain(path.split('>')).collect();
@@ -579,6 +587,7 @@ fn width(ty: &str) -> Option<usize> {
     match ty {
         "u8" => Some(1),
         "u16" => Some(2),
+        "u24" => Some(3),
         "u32" => Some(4),
         _ => None,
     }

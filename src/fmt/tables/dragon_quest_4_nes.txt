@@ -1,0 +1,23 @@
+!kind|Dragon Quest IV save
+!size|2000
+!slots|2f0|2|2ef
+!le|7|u8|99|1e|8
+!not|7|u8
+!not|e|u16
+!ccitt|2|2f0|0|3a3a
+@chapters|0=Chapter 1|1=Chapter 2|2=Chapter 3|3=Chapter 4|4=Chapter 5
+General>Gold|158|u24|0..999999
+General>Chapter|15b|u8|@chapters
+%Characters|2|1e|Hero=0|Kiryl=1|Meena=2|Maya=3|Borya=4|Torneko=5|Ragnar=6|Alena=7
+HP|1|u16|0..999
+Max HP|c|u16|1..999
+MP|3|u16|0..999
+Max MP|e|u16|0..999
+Level|5|u8|1..99
+Experience|10|u24|0..9999999
+Strength|6|u8|0..255
+Agility|7|u8|0..255
+Vitality|8|u8|0..255
+Intelligence|9|u8|0..255
+Luck|a|u8|0..255
+%

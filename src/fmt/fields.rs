@@ -44,6 +44,8 @@ pub enum Kind {
     Bcd8,
     /// A two-byte little-endian binary-coded decimal (four digits).
     Bcd16,
+    /// The same in three bytes (six digits).
+    Bcd24,
     /// An unsigned 32-bit number kept in 1/256ths (Civilization VI gold), shown and edited
     /// whole; the fraction is dropped only when the value is changed.
     Fixed8U32,
@@ -88,7 +90,7 @@ impl Kind {
         match self {
             Kind::U8 | Kind::I8 | Kind::B8 | Kind::Bcd8 | Kind::PercentU8 | Kind::PercentOf256 => 1,
             Kind::I16 | Kind::U16 | Kind::Bcd16 | Kind::TenthsU16 | Kind::PartsU16(_) | Kind::WholesU16(_) => 2,
-            Kind::U24 => 3,
+            Kind::U24 | Kind::Bcd24 => 3,
             Kind::U64 | Kind::I64 | Kind::F64Int => 8,
             _ => 4,
         }
@@ -182,7 +184,7 @@ pub fn read(d: &[u8], at: usize, kind: Kind, be: bool) -> Option<Value> {
         Kind::I16 => Value::from(u(2) as u16 as i16),
         Kind::U16 => Value::from(u(2) as u16),
         Kind::U24 => Value::from(u(3) as u32),
-        Kind::Bcd8 | Kind::Bcd16 => Value::from(from_bcd(u(kind.size()))),
+        Kind::Bcd8 | Kind::Bcd16 | Kind::Bcd24 => Value::from(from_bcd(u(kind.size()))),
         Kind::I32 => Value::from(u(4) as u32 as i32),
         Kind::U32 => Value::from(u(4) as u32),
         Kind::U64 => Value::from(u(8)),
@@ -319,8 +321,8 @@ fn encode(l: &Leaf, v: &Value) -> Result<Vec<u8>, String> {
             let (lo, hi) = l.range.map_or((0, most), |(a, b)| (a.max(0), b.min(most)));
             int_in(v, lo.into(), hi.into(), "This value")? as u64 * u64::from(one)
         }
-        Kind::Bcd8 | Kind::Bcd16 => {
-            let top = if l.kind == Kind::Bcd8 { 99 } else { 9999 };
+        Kind::Bcd8 | Kind::Bcd16 | Kind::Bcd24 => {
+            let top = 10i64.pow(2 * l.kind.size() as u32) - 1;
             let (lo, hi) = l.range.map_or((0, top), |(a, b)| (a.max(0), b.min(top)));
             to_bcd(int_in(v, lo.into(), hi.into(), "This value")? as u64)
         }
