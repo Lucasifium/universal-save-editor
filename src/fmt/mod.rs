@@ -891,6 +891,7 @@ pub mod neighbours;
 pub mod podracer;
 pub mod sacred1;
 pub mod shadows_damned;
+mod small_dos;
 pub mod small_pc;
 pub mod sonic_fan;
 pub mod sots_pit;
@@ -1227,6 +1228,15 @@ fn car_dealer_texts(t: TreeDoc) -> TreeDoc {
     t.open_texts(named)
 }
 
+/// How many of an item Troubleshooter lets a company hold isn't known, so the counts are only shown.
+#[cfg(not(target_arch = "wasm32"))]
+fn troubleshooter_items(mut t: TreeDoc) -> TreeDoc {
+    if t.view.pointer("/company/0/Vill").is_some() && t.view.pointer("/masteryMaster/0/masterName").is_some() {
+        t.editable.retain(|at, _| !(at.starts_with("/item/") && at.ends_with("/itemCount")));
+    }
+    t
+}
+
 /// Tells whether a file is of one format, and reads it.
 type Format = (fn(&[u8]) -> bool, fn(&[u8]) -> Result<TreeDoc, String>);
 
@@ -1511,7 +1521,7 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
-    if let Some(l) = layouts::LAYOUTS.iter().chain(classic_pc::LAYOUTS).chain(dos_games::LAYOUTS).chain(disc_games::LAYOUTS).find(|l| l.looks(d)) {
+    if let Some(l) = layouts::LAYOUTS.iter().chain(classic_pc::LAYOUTS).chain(dos_games::LAYOUTS).chain(disc_games::LAYOUTS).chain(small_dos::LAYOUTS).find(|l| l.looks(d)) {
         if let Ok(t) = l.parse(d) {
             return Some(t);
         }
@@ -1957,7 +1967,7 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
                     return Some(t);
                 }
             }
-            return sqlite::parse(d).ok().map(car_dealer_texts);
+            return sqlite::parse(d).ok().map(car_dealer_texts).map(troubleshooter_items);
         }
         // The browser version has no SQLite: the file opens as hex.
         #[cfg(target_arch = "wasm32")]
