@@ -71022,8 +71022,11 @@ Max mood
 Comprehension
 = 悟性
 
-Cultivator
-= 修行者
-
 The .cache files of a save, in %USERPROFILE%\AppData\LocalLow\guigugame\guigubahuang\Steam\CacheData. Open them one at a time: the screen shows on the one that holds the characters. Your cultivator is the first of them. Close the game first.
 = セーブの .cache ファイルは %USERPROFILE%\AppData\LocalLow\guigugame\guigubahuang\Steam\CacheData にあります。1つずつ開いてください。キャラクターを含むファイルでこの画面が表示されます。あなたの修行者はその最初の1人です。先にゲームを閉じてください。
+
+<name>.cache (several per save; the one with the characters)
+= <名前>.cache (セーブごとに複数、キャラクターを含むもの)
+
+Game screen: spirit stones, health, energy and mood with their maximums, attack, defence, luck, comprehension, charm and reputation of your cultivator
+= ゲーム画面: 霊石、体力・エネルギー・機嫌とその最大値、攻撃、防御、幸運、悟性、魅力、名声 (あなたの修行者)

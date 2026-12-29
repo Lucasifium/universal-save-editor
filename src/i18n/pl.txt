@@ -71024,8 +71024,11 @@ Max mood
 Comprehension
 = Pojętność
 
-Cultivator
-= Kultywujący
-
 The .cache files of a save, in %USERPROFILE%\AppData\LocalLow\guigugame\guigubahuang\Steam\CacheData. Open them one at a time: the screen shows on the one that holds the characters. Your cultivator is the first of them. Close the game first.
 = Pliki .cache zapisu, w %USERPROFILE%\AppData\LocalLow\guigugame\guigubahuang\Steam\CacheData. Otwieraj je po jednym: ekran pojawi się przy tym, który zawiera postacie. Twój kultywujący jest pierwszy z nich. Najpierw zamknij grę.
+
+<name>.cache (several per save; the one with the characters)
+= <nazwa>.cache (kilka na zapis; ten z postaciami)
+
+Game screen: spirit stones, health, energy and mood with their maximums, attack, defence, luck, comprehension, charm and reputation of your cultivator
+= Ekran gry: duchowe kamienie, zdrowie, energia i nastrój z maksimami, atak, obrona, szczęście, pojętność, urok i reputacja twojego kultywującego

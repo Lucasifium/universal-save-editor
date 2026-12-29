@@ -71020,8 +71020,11 @@ Max mood
 Comprehension
 = Понимание
 
-Cultivator
-= Культиватор
-
 The .cache files of a save, in %USERPROFILE%\AppData\LocalLow\guigugame\guigubahuang\Steam\CacheData. Open them one at a time: the screen shows on the one that holds the characters. Your cultivator is the first of them. Close the game first.
 = Файлы .cache сохранения лежат в %USERPROFILE%\AppData\LocalLow\guigugame\guigubahuang\Steam\CacheData. Открывайте их по одному: экран появится на том, где хранятся персонажи. Ваш культиватор — первый из них. Сначала закройте игру.
+
+<name>.cache (several per save; the one with the characters)
+= <имя>.cache (несколько на сохранение; нужен тот, где персонажи)
+
+Game screen: spirit stones, health, energy and mood with their maximums, attack, defence, luck, comprehension, charm and reputation of your cultivator
+= Экран игры: духовные камни, здоровье, энергия и настроение с их максимумами, атака, защита, удача, понимание, обаяние и репутация вашего культиватора
