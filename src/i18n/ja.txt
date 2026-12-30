@@ -85033,6 +85033,138 @@ V1
 X
 = X
 
+Game screen: each character's HP and experience
+= ゲーム画面：各キャラクターのHPと経験値
+
+Game screen: money, and the level and stats of every character and demon
+= ゲーム画面：所持金と、すべてのキャラクターと悪魔のレベルと能力値
+
+Game screen: money and each character's HP, MP and stats
+= ゲーム画面：所持金と、各キャラクターのHP、MP、能力値
+
+Tamer points
+= テイマーポイント
+
+Game screen: money and each character's level, experience, HP, MP and stats
+= ゲーム画面：所持金と、各キャラクターのレベル、経験値、HP、MP、能力値
+
+Game screen: money and each character's experience and stats
+= ゲーム画面：所持金と、各キャラクターの経験値と能力値
+
+Devotion
+= 信仰
+
+Game screen: money and each character's level and stats
+= ゲーム画面：所持金と、各キャラクターのレベルと能力値
+
+Game screen: money and each character's HP, chakra and experience
+= ゲーム画面：所持金と、各キャラクターのHP、チャクラ、経験値
+
+Game screen: money and each character's level and experience
+= ゲーム画面：所持金と、各キャラクターのレベルと経験値
+
+Game screen: rings and materials
+= ゲーム画面：リングと素材
+
+Aqua
+= アクア
+
+Auction rating
+= オークション評価
+
+Slot 1: demons
+= スロット 1: 悪魔
+
+Slot 3: demons
+= スロット 3: 悪魔
+
+Slot 2: demons
+= スロット 2: 悪魔
+
+Game screen: zenny
+= ゲーム画面：ゼニー
+
+Game screen: zenny and sub cards
+= ゲーム画面：ゼニーとサブカード
+
+D.Enrgy
+= D.Enrgy
+
+SrchEye
+= SrchEye
+
+SmEnrgy
+= SmEnrgy
+
+Cloaker
+= Cloaker
+
+Unlocker
+= Unlocker
+
+LrgEnrgy
+= LrgEnrgy
+
+Sub Cards
+= サブカード
+
+Game screen: rupees
+= ゲーム画面：ルピー
+
+Game screen: duel points
+= ゲーム画面：デュエルポイント
+
+Game screen: gold, experience and stats of every saved game
+= ゲーム画面：各セーブの所持金、経験値、能力値
+
+Ys I
+= Ys I
+
+Ys II
+= Ys II
+
+Game screen: money and stars
+= ゲーム画面：所持金とスター
+
+Game screen: ore and each unit's experience
+= ゲーム画面：鉱石と各ユニットの経験値
+
+Slot 2: units
+= スロット 2: ユニット
+
+Slot 1: units
+= スロット 1: ユニット
+
+Game screen: money and recovery items
+= ゲーム画面：所持金と回復アイテム
+
+Magic Walnut
+= Magic Walnut
+
+Chocochomp
+= Chocochomp
+
+Stardust Herb
+= Stardust Herb
+
+Angel's Grail
+= Angel's Grail
+
+Gumdrop
+= Gumdrop
+
+Pep Root
+= Pep Root
+
+Game screen: money and friendship points
+= ゲーム画面：所持金と友情ポイント
+
+Game screen: money, and Cornet's level, experience, HP and SP
+= ゲーム画面：所持金、コルネットのレベル・経験値・HP・SP
+
+Friendship points
+= 友情ポイント
+
 Game screen: every character's level, experience, HP, MP and stats, items and artifacts
 = ゲーム画面：全キャラクターのレベル・経験値・HP・MP・能力値、アイテム、アーティファクト
 

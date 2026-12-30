@@ -1,0 +1,60 @@
+name = "Shin Megami Tensei: Devil Survivor 2 (DS, emulator saves)"
+tab = "Characters"
+accent = [130, 40, 130]
+kind = "Shin Megami Tensei: Devil Survivor 2 save"
+markers = ["/Info/Slots in use"]
+subtitle = "A Nintendo DS save from an emulator or a cartridge."
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Macca", "/Slot 1/General/Macca"],
+]
+
+[[tables]]
+title = "Slot 1: characters"
+path = "/Slot 1/Characters"
+name = []
+cols = [["Level", "/Level"], ["Experience", "/Experience"], ["HP", "/HP"], ["MP", "/MP"], ["Strength", "/Strength"], ["Magic", "/Magic"], ["Vitality", "/Vitality"], ["Agility", "/Agility"], ["Speed", "/Speed"], ["Move", "/Move"]]
+
+[[tables]]
+title = "Slot 1: demons"
+path = "/Slot 1/Demons"
+name = []
+cols = [["Level", "/Level"], ["HP", "/HP"], ["MP", "/MP"], ["Strength", "/Strength"], ["Magic", "/Magic"], ["Vitality", "/Vitality"], ["Agility", "/Agility"], ["Speed", "/Speed"], ["Move", "/Move"]]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Macca", "/Slot 2/General/Macca"],
+]
+
+[[tables]]
+title = "Slot 2: characters"
+path = "/Slot 2/Characters"
+name = []
+cols = [["Level", "/Level"], ["Experience", "/Experience"], ["HP", "/HP"], ["MP", "/MP"], ["Strength", "/Strength"], ["Magic", "/Magic"], ["Vitality", "/Vitality"], ["Agility", "/Agility"], ["Speed", "/Speed"], ["Move", "/Move"]]
+
+[[tables]]
+title = "Slot 2: demons"
+path = "/Slot 2/Demons"
+name = []
+cols = [["Level", "/Level"], ["HP", "/HP"], ["MP", "/MP"], ["Strength", "/Strength"], ["Magic", "/Magic"], ["Vitality", "/Vitality"], ["Agility", "/Agility"], ["Speed", "/Speed"], ["Move", "/Move"]]
+
+[[sections]]
+title = "Slot 3"
+rows = [
+    ["Macca", "/Slot 3/General/Macca"],
+]
+
+[[tables]]
+title = "Slot 3: characters"
+path = "/Slot 3/Characters"
+name = []
+cols = [["Level", "/Level"], ["Experience", "/Experience"], ["HP", "/HP"], ["MP", "/MP"], ["Strength", "/Strength"], ["Magic", "/Magic"], ["Vitality", "/Vitality"], ["Agility", "/Agility"], ["Speed", "/Speed"], ["Move", "/Move"]]
+
+[[tables]]
+title = "Slot 3: demons"
+path = "/Slot 3/Demons"
+name = []
+cols = [["Level", "/Level"], ["HP", "/HP"], ["MP", "/MP"], ["Strength", "/Strength"], ["Magic", "/Magic"], ["Vitality", "/Vitality"], ["Agility", "/Agility"], ["Speed", "/Speed"], ["Move", "/Move"]]

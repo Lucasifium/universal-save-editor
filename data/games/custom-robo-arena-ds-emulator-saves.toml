@@ -1,0 +1,13 @@
+name = "Custom Robo Arena (DS, emulator saves)"
+tab = "General"
+accent = [220, 90, 50]
+kind = "Custom Robo Arena save"
+markers = []
+subtitle = "A Nintendo DS save from an emulator or a cartridge."
+
+[[sections]]
+title = "General"
+rows = [
+    ["Money", "/General/Money"],
+    ["Stars", "/General/Stars"],
+]

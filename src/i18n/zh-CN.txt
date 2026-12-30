@@ -85028,6 +85028,138 @@ V1
 X
 = X
 
+Game screen: each character's HP and experience
+= 游戏界面：每个角色的 HP 和经验
+
+Game screen: money, and the level and stats of every character and demon
+= 游戏界面：金钱，以及所有角色和恶魔的等级与属性
+
+Game screen: money and each character's HP, MP and stats
+= 游戏界面：金钱，以及每个角色的 HP、MP 和属性
+
+Tamer points
+= 驯兽师点数
+
+Game screen: money and each character's level, experience, HP, MP and stats
+= 游戏界面：金钱，以及每个角色的等级、经验、HP、MP 和属性
+
+Game screen: money and each character's experience and stats
+= 游戏界面：金钱，以及每个角色的经验和属性
+
+Devotion
+= 信仰
+
+Game screen: money and each character's level and stats
+= 游戏界面：金钱，以及每个角色的等级和属性
+
+Game screen: money and each character's HP, chakra and experience
+= 游戏界面：金钱，以及每个角色的 HP、查克拉和经验
+
+Game screen: money and each character's level and experience
+= 游戏界面：金钱，以及每个角色的等级和经验
+
+Game screen: rings and materials
+= 游戏界面：金环和材料
+
+Aqua
+= 水蓝
+
+Auction rating
+= 拍卖评分
+
+Slot 1: demons
+= 存档位 1: 恶魔
+
+Slot 3: demons
+= 存档位 3: 恶魔
+
+Slot 2: demons
+= 存档位 2: 恶魔
+
+Game screen: zenny
+= 游戏界面：金币
+
+Game screen: zenny and sub cards
+= 游戏界面：金币和辅助卡片
+
+D.Enrgy
+= D.Enrgy
+
+SrchEye
+= SrchEye
+
+SmEnrgy
+= SmEnrgy
+
+Cloaker
+= Cloaker
+
+Unlocker
+= Unlocker
+
+LrgEnrgy
+= LrgEnrgy
+
+Sub Cards
+= 子卡片
+
+Game screen: rupees
+= 游戏界面：卢比
+
+Game screen: duel points
+= 游戏界面：决斗点数
+
+Game screen: gold, experience and stats of every saved game
+= 游戏界面：每个存档的金币、经验和属性
+
+Ys I
+= Ys I
+
+Ys II
+= Ys II
+
+Game screen: money and stars
+= 游戏界面：金钱和星星
+
+Game screen: ore and each unit's experience
+= 游戏界面：矿石以及每个单位的经验
+
+Slot 2: units
+= 存档位 2: 单位
+
+Slot 1: units
+= 存档位 1: 单位
+
+Game screen: money and recovery items
+= 游戏界面：金钱和恢复道具
+
+Magic Walnut
+= Magic Walnut
+
+Chocochomp
+= Chocochomp
+
+Stardust Herb
+= Stardust Herb
+
+Angel's Grail
+= Angel's Grail
+
+Gumdrop
+= Gumdrop
+
+Pep Root
+= Pep Root
+
+Game screen: money and friendship points
+= 游戏界面：金钱和友情点数
+
+Game screen: money, and Cornet's level, experience, HP and SP
+= 游戏界面：金钱，以及柯尔妮特的等级、经验、HP和SP
+
+Friendship points
+= 友情点数
+
 Game screen: every character's level, experience, HP, MP and stats, items and artifacts
 = 游戏界面：所有角色的等级、经验、HP、MP 和属性，物品和神器
 

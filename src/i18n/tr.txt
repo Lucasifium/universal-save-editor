@@ -85029,6 +85029,138 @@ V1
 X
 = X
 
+Game screen: each character's HP and experience
+= Oyun ekranı: her karakterin HP ve deneyimi
+
+Game screen: money, and the level and stats of every character and demon
+= Oyun ekranı: para ile tüm karakterlerin ve şeytanların seviyesi ve nitelikleri
+
+Game screen: money and each character's HP, MP and stats
+= Oyun ekranı: para ile her karakterin HP, MP ve nitelikleri
+
+Tamer points
+= Terbiyeci puanı
+
+Game screen: money and each character's level, experience, HP, MP and stats
+= Oyun ekranı: para ile her karakterin seviyesi, deneyimi, HP, MP ve nitelikleri
+
+Game screen: money and each character's experience and stats
+= Oyun ekranı: para ile her karakterin deneyimi ve nitelikleri
+
+Devotion
+= Bağlılık
+
+Game screen: money and each character's level and stats
+= Oyun ekranı: para ile her karakterin seviyesi ve nitelikleri
+
+Game screen: money and each character's HP, chakra and experience
+= Oyun ekranı: para ile her karakterin HP, çakra ve deneyimi
+
+Game screen: money and each character's level and experience
+= Oyun ekranı: para ile her karakterin seviyesi ve deneyimi
+
+Game screen: rings and materials
+= Oyun ekranı: halkalar ve malzemeler
+
+Aqua
+= Akuamarin
+
+Auction rating
+= Açık artırma puanı
+
+Slot 1: demons
+= Slot 1: i̇blisler
+
+Slot 3: demons
+= Slot 3: i̇blisler
+
+Slot 2: demons
+= Slot 2: i̇blisler
+
+Game screen: zenny
+= Oyun ekranı: zenny
+
+Game screen: zenny and sub cards
+= Oyun ekranı: zenny ve yardımcı kartlar
+
+D.Enrgy
+= D.Enrgy
+
+SrchEye
+= SrchEye
+
+SmEnrgy
+= SmEnrgy
+
+Cloaker
+= Cloaker
+
+Unlocker
+= Unlocker
+
+LrgEnrgy
+= LrgEnrgy
+
+Sub Cards
+= Alt kartlar
+
+Game screen: rupees
+= Oyun ekranı: rupiler
+
+Game screen: duel points
+= Oyun ekranı: düello puanları
+
+Game screen: gold, experience and stats of every saved game
+= Oyun ekranı: her kayıttaki altın, deneyim ve nitelikler
+
+Ys I
+= Ys I
+
+Ys II
+= Ys II
+
+Game screen: money and stars
+= Oyun ekranı: para ve yıldızlar
+
+Game screen: ore and each unit's experience
+= Oyun ekranı: cevher ve her birimin deneyimi
+
+Slot 2: units
+= Slot 2: birimler
+
+Slot 1: units
+= Slot 1: birimler
+
+Game screen: money and recovery items
+= Oyun ekranı: para ve iyileştirme eşyaları
+
+Magic Walnut
+= Magic Walnut
+
+Chocochomp
+= Chocochomp
+
+Stardust Herb
+= Stardust Herb
+
+Angel's Grail
+= Angel's Grail
+
+Gumdrop
+= Gumdrop
+
+Pep Root
+= Pep Root
+
+Game screen: money and friendship points
+= Oyun ekranı: para ve arkadaşlık puanları
+
+Game screen: money, and Cornet's level, experience, HP and SP
+= Oyun ekranı: para ve Cornet’in seviyesi, deneyimi, HP ve SP değerleri
+
+Friendship points
+= Arkadaşlık puanları
+
 Game screen: every character's level, experience, HP, MP and stats, items and artifacts
 = Oyun ekranı: her karakterin seviyesi, deneyimi, CP, MP ve özellikleri, eşyalar ve eserler
 

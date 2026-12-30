@@ -1,0 +1,32 @@
+name = "Legacy of Ys: Books I & II (DS, emulator saves)"
+tab = "Ys I"
+accent = [190, 60, 70]
+kind = "Legacy of Ys: Books I & II save"
+markers = []
+subtitle = "A Nintendo DS save from an emulator or a cartridge."
+
+[[tables]]
+title = "Ys I"
+path = "/Ys I"
+name = []
+cols = [
+    ["Gold", "/Gold"],
+    ["Experience", "/Experience"],
+    ["HP", "/HP"],
+    ["Max HP", "/Max HP"],
+    ["Attack", "/Attack"],
+    ["Defense", "/Defense"],
+]
+
+[[tables]]
+title = "Ys II"
+path = "/Ys II"
+name = []
+cols = [
+    ["Gold", "/Gold"],
+    ["Experience", "/Experience"],
+    ["HP", "/HP"],
+    ["Max HP", "/Max HP"],
+    ["MP", "/MP"],
+    ["Max MP", "/Max MP"],
+]

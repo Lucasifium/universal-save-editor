@@ -1,0 +1,19 @@
+!kind|Final Fantasy IV DS save
+!size|40000
+!slots|3dc0|3|0
+!is|0|63643130303000
+!sum|u32|u32|24|3db0|1c
+General>Gil|21e8|u32|0..9999999
+%Characters|a8|1c0|Cecil (Dark Knight)=0|Cecil (Paladin)=1|Kain=2|Rosa=3|Rydia (child)=4|Rydia=5|Tellah=6|Porom=7|Palom=8|Edward=9|Yang=10|Cid=11|Edge=12|Fusoya=13
+Level|4|u8|1..99
+Experience|0|u32|0..9999999
+HP|8|u16|0..9999
+Max HP|6|u16|1..9999|c
+MP|10|u16|0..999
+Max MP|1b8|u16|0..999|14
+Strength|1b2|u8|0..99
+Speed|1b3|u8|0..99
+Stamina|1b4|u8|0..99
+Intellect|1b5|u8|0..99
+Spirit|1b6|u8|0..99
+%

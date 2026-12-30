@@ -1,0 +1,30 @@
+name = "Hoshigami: Ruining Blue Earth Remix (DS, emulator saves)"
+tab = "Characters"
+accent = [60, 120, 190]
+kind = "Hoshigami: Ruining Blue Earth Remix save"
+markers = ["/Info/Slots in use"]
+subtitle = "A Nintendo DS save from an emulator or a cartridge."
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Money", "/Slot 1/General/Money"],
+]
+
+[[tables]]
+title = "Slot 1: characters"
+path = "/Slot 1/Characters"
+name = ["/Name"]
+cols = [["Level", "/Level"], ["Experience", "/Experience"], ["Devotion", "/Devotion"], ["HP", "/HP"], ["Strength", "/Strength"], ["Spirit", "/Spirit"], ["Constitution", "/Constitution"], ["Dexterity", "/Dexterity"], ["Agility", "/Agility"], ["Luck", "/Luck"]]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Money", "/Slot 2/General/Money"],
+]
+
+[[tables]]
+title = "Slot 2: characters"
+path = "/Slot 2/Characters"
+name = ["/Name"]
+cols = [["Level", "/Level"], ["Experience", "/Experience"], ["Devotion", "/Devotion"], ["HP", "/HP"], ["Strength", "/Strength"], ["Spirit", "/Spirit"], ["Constitution", "/Constitution"], ["Dexterity", "/Dexterity"], ["Agility", "/Agility"], ["Luck", "/Luck"]]

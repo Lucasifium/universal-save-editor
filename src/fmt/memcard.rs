@@ -404,8 +404,27 @@ pub fn dsv_split(d: &[u8]) -> Option<usize> {
     d[from..].windows(SNIP.len()).position(|w| w == SNIP).map(|p| from + p).filter(|&p| p > 0)
 }
 
+/// Where the raw Nintendo DS save starts in an Action Replay Max DS `.duc`. The first version of
+/// the format has 0xA4 bytes before it, the last four of them 0xC0 and the save's size.
+pub fn duc_split(d: &[u8]) -> Option<usize> {
+    if d.len() > 500 && d.starts_with(b"ARDS000000000001") {
+        return Some(500);
+    }
+    let size = u32::try_from(d.len().checked_sub(0xA4)?).ok().filter(|n| (0x200..0x0100_0000).contains(n))?;
+    (d.starts_with(&[0; 4]) && d[0xA0..0xA4] == (0xC000_0000 | size).to_le_bytes()).then_some(0xA4)
+}
+
 #[cfg(test)]
 mod dsv_tests {
+    #[test]
+    fn duc() {
+        let new = [&b"ARDS000000000001"[..], &[0; 600]].concat();
+        let mut old = vec![0; 0xA4 + 0x2000];
+        assert_eq!((super::duc_split(&new), super::duc_split(&old), super::duc_split(b"ARDS")), (Some(500), None, None));
+        old[0xA0..0xA4].copy_from_slice(&[0, 0x20, 0, 0xC0]);
+        assert_eq!((super::duc_split(&old), super::duc_split(&old[1..])), (Some(0xA4), None));
+    }
+
     #[test]
     fn split() {
         let mut d = vec![1u8; 512];

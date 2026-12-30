@@ -1,0 +1,27 @@
+name = "Inazuma Eleven (DS, emulator saves)"
+tab = "General"
+accent = [240, 150, 30]
+kind = "Inazuma Eleven save"
+markers = ["/Info/Slots in use"]
+subtitle = "A Nintendo DS save from an emulator or a cartridge."
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Money", "/Slot 1/General/Money"],
+    ["Friendship points", "/Slot 1/General/Friendship points"],
+]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Money", "/Slot 2/General/Money"],
+    ["Friendship points", "/Slot 2/General/Friendship points"],
+]
+
+[[sections]]
+title = "Slot 3"
+rows = [
+    ["Money", "/Slot 3/General/Money"],
+    ["Friendship points", "/Slot 3/General/Friendship points"],
+]

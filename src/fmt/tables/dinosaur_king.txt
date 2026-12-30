@@ -1,0 +1,7 @@
+!kind|Dinosaur King save
+!size|40000
+!text|0|KKING
+!is|c|bc570000
+!not|0a|u16
+!ip|0|57bc|a
+General>Gold|4eb8|u32|0..999999

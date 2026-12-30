@@ -738,6 +738,10 @@ pub mod totk;
 pub mod totk_armour;
 pub mod totk_names;
 pub mod lttp_gba;
+pub mod lz10;
+pub mod lz10_saves;
+pub mod legacy_of_ys;
+pub mod luminous_arc;
 pub mod minishcap;
 pub mod mldt;
 pub mod nintendo;
@@ -1661,7 +1665,7 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
-    if let Some(l) = layouts::LAYOUTS.iter().chain(classic_pc::LAYOUTS).chain(dos_games::LAYOUTS).chain(disc_games::LAYOUTS).chain(small_dos::LAYOUTS).chain(console_layouts::LAYOUTS).chain(console_saves::LAYOUTS).chain(nintendo_saves::LAYOUTS).chain(gdat::LAYOUTS).find(|l| l.looks(d)) {
+    if let Some(l) = layouts::LAYOUTS.iter().chain(classic_pc::LAYOUTS).chain(dos_games::LAYOUTS).chain(disc_games::LAYOUTS).chain(small_dos::LAYOUTS).chain(console_layouts::LAYOUTS).chain(console_saves::LAYOUTS).chain(nintendo_saves::LAYOUTS).chain(gdat::LAYOUTS).chain(lz10_saves::LAYOUTS).chain(luminous_arc::LAYOUTS).find(|l| l.looks(d)) {
         if let Ok(t) = l.parse(d) {
             return Some(t);
         }
@@ -2429,6 +2433,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if pirates_amiga::looks(d) {
         if let Ok(t) = pirates_amiga::parse(d) {
+            return Some(t);
+        }
+    }
+    if legacy_of_ys::looks(d) {
+        if let Ok(t) = legacy_of_ys::parse(d) {
             return Some(t);
         }
     }

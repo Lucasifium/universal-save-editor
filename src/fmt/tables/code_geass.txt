@@ -1,0 +1,10 @@
+!kind|Code Geass DS save
+!size|40000
+!slots|1000|2|0
+!text|4|BNGI-CODEGEASS-
+!crc32|0|fe8|fe8
+%Characters|260|50|1=0|Karen=1|3=2|Ohgi=3|Tamaki=4|Sugiyama=5|Inoue=6|Minami=7|Yoshida=8|10=9
+HP|22|u16|0..9999
+Max HP|20|u16|1..9999
+Experience|24|u32|0..99999999
+%

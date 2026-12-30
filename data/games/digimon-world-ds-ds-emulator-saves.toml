@@ -1,0 +1,19 @@
+name = "Digimon World DS (DS, emulator saves)"
+tab = "Characters"
+accent = [230, 130, 40]
+kind = "Digimon World DS save"
+markers = []
+subtitle = "A Nintendo DS save from an emulator or a cartridge."
+
+[[sections]]
+title = "General"
+rows = [
+    ["Bits", "/General/Bits"],
+    ["Food", "/General/Food"],
+]
+
+[[tables]]
+title = "Characters"
+path = "/Digimon"
+name = []
+cols = [["HP", "/HP"], ["Max HP", "/Max HP"], ["MP", "/MP"], ["Max MP", "/Max MP"], ["Attack", "/Attack"], ["Defense", "/Defense"], ["Spirit", "/Spirit"], ["Speed", "/Speed"], ["Aptitude", "/Aptitude"]]

@@ -193,7 +193,7 @@ const PS_RECORDS: [(usize, &str); 6] =
     [(0xEEC, "Frogs caught"), (0xEEE, "Successful steals"), (0xEF0, "Dragons defeated"), (0x1178, "Card games won"), (0x117A, "Card games lost"), (0x117C, "Card games drawn")];
 
 fn ps_sum(d: &[u8]) -> u16 {
-    d[..PS_SUM].iter().fold(0xFFFF, |c, b| (0..8).fold(c ^ u16::from(*b), |c, _| if c & 1 == 1 { c >> 1 ^ 0x8408 } else { c >> 1 }))
+    !super::sums::crc16_x25(&d[..PS_SUM])
 }
 
 fn ps_seal(d: &mut Vec<u8>) {

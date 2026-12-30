@@ -1,0 +1,23 @@
+name = "Mega Man Star Force 3 (DS, emulator saves)"
+tab = "General"
+accent = [60, 120, 220]
+kind = "Mega Man Star Force 3 save"
+markers = []
+subtitle = "A Nintendo DS save from an emulator or a cartridge."
+
+[[sections]]
+title = "General"
+rows = [
+    ["Zenny", "/General/Zenny"],
+]
+
+[[sections]]
+title = "Sub Cards"
+rows = [
+    ["SmEnrgy", "/Sub Cards/SmEnrgy"],
+    ["LrgEnrgy", "/Sub Cards/LrgEnrgy"],
+    ["D.Enrgy", "/Sub Cards/D.Enrgy"],
+    ["Unlocker", "/Sub Cards/Unlocker"],
+    ["Cloaker", "/Sub Cards/Cloaker"],
+    ["SrchEye", "/Sub Cards/SrchEye"],
+]

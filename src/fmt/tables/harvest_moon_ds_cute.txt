@@ -1,0 +1,12 @@
+!kind|Harvest Moon DS Cute save
+!size|40000
+!slots|8c00|2|200
+!not|4|u8
+!le|0|u32|999999999
+!whole
+!is|0|01000100
+!text|8|KB
+!crc16arc|200|8e00|4|2410
+!crc16arc|8e00|11a00|6|2410
+!crc16arc|0|8|a|2410
+General>Gold|0|u32|0..999999999

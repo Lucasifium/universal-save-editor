@@ -1,0 +1,7 @@
+General>Zenny|6d4|u32|0..999999
+Sub Cards>SmEnrgy|758|u8|0..99
+Sub Cards>LrgEnrgy|759|u8|0..99
+Sub Cards>D.Enrgy|75a|u8|0..99
+Sub Cards>Unlocker|75b|u8|0..99
+Sub Cards>Cloaker|75c|u8|0..99
+Sub Cards>SrchEye|75d|u8|0..99

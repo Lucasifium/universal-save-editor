@@ -85029,6 +85029,138 @@ V1
 X
 = X
 
+Game screen: each character's HP and experience
+= Écran de jeu : PV et expérience de chaque personnage
+
+Game screen: money, and the level and stats of every character and demon
+= Écran de jeu : argent, et niveau et statistiques de tous les personnages et démons
+
+Game screen: money and each character's HP, MP and stats
+= Écran de jeu : argent, et PV, PM et statistiques de chaque personnage
+
+Tamer points
+= Points de dresseur
+
+Game screen: money and each character's level, experience, HP, MP and stats
+= Écran de jeu : argent, et niveau, expérience, PV, PM et statistiques de chaque personnage
+
+Game screen: money and each character's experience and stats
+= Écran de jeu : argent, et expérience et statistiques de chaque personnage
+
+Devotion
+= Dévotion
+
+Game screen: money and each character's level and stats
+= Écran de jeu : argent, et niveau et statistiques de chaque personnage
+
+Game screen: money and each character's HP, chakra and experience
+= Écran de jeu : argent, et PV, chakra et expérience de chaque personnage
+
+Game screen: money and each character's level and experience
+= Écran de jeu : argent, et niveau et expérience de chaque personnage
+
+Game screen: rings and materials
+= Écran de jeu : anneaux et matériaux
+
+Aqua
+= Aqua
+
+Auction rating
+= Note aux enchères
+
+Slot 1: demons
+= Emplacement 1 : démons
+
+Slot 3: demons
+= Emplacement 3 : démons
+
+Slot 2: demons
+= Emplacement 2 : démons
+
+Game screen: zenny
+= Écran de jeu : zenny
+
+Game screen: zenny and sub cards
+= Écran de jeu : zenny et sous-cartes
+
+D.Enrgy
+= D.Enrgy
+
+SrchEye
+= SrchEye
+
+SmEnrgy
+= SmEnrgy
+
+Cloaker
+= Cloaker
+
+Unlocker
+= Unlocker
+
+LrgEnrgy
+= LrgEnrgy
+
+Sub Cards
+= Sous-cartes
+
+Game screen: rupees
+= Écran de jeu : rubis
+
+Game screen: duel points
+= Écran de jeu : points de duel
+
+Game screen: gold, experience and stats of every saved game
+= Écran de jeu : or, expérience et statistiques de chaque partie
+
+Ys I
+= Ys I
+
+Ys II
+= Ys II
+
+Game screen: money and stars
+= Écran de jeu : argent et étoiles
+
+Game screen: ore and each unit's experience
+= Écran de jeu : minerai, et expérience de chaque unité
+
+Slot 2: units
+= Emplacement 2 : unités
+
+Slot 1: units
+= Emplacement 1 : unités
+
+Game screen: money and recovery items
+= Écran de jeu : argent et objets de soin
+
+Magic Walnut
+= Magic Walnut
+
+Chocochomp
+= Chocochomp
+
+Stardust Herb
+= Stardust Herb
+
+Angel's Grail
+= Angel's Grail
+
+Gumdrop
+= Gumdrop
+
+Pep Root
+= Pep Root
+
+Game screen: money and friendship points
+= Écran de jeu : argent et points d'amitié
+
+Game screen: money, and Cornet's level, experience, HP and SP
+= Écran de jeu : argent, et niveau, expérience, PV et SP de Cornet
+
+Friendship points
+= Points d'amitié
+
 Game screen: every character's level, experience, HP, MP and stats, items and artifacts
 = Écran de jeu : niveau, expérience, PV, PM et caractéristiques de chaque personnage, objets et artefacts
 

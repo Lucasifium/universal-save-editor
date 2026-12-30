@@ -85032,6 +85032,138 @@ V1
 X
 = X
 
+Game screen: each character's HP and experience
+= Spielansicht: HP und Erfahrung jedes Charakters
+
+Game screen: money, and the level and stats of every character and demon
+= Spielansicht: Geld sowie Stufe und Werte aller Charaktere und Dämonen
+
+Game screen: money and each character's HP, MP and stats
+= Spielansicht: Geld sowie HP, MP und Werte jedes Charakters
+
+Tamer points
+= Tamer-Punkte
+
+Game screen: money and each character's level, experience, HP, MP and stats
+= Spielansicht: Geld sowie Stufe, Erfahrung, HP, MP und Werte jedes Charakters
+
+Game screen: money and each character's experience and stats
+= Spielansicht: Geld sowie Erfahrung und Werte jedes Charakters
+
+Devotion
+= Hingabe
+
+Game screen: money and each character's level and stats
+= Spielansicht: Geld sowie Stufe und Werte jedes Charakters
+
+Game screen: money and each character's HP, chakra and experience
+= Spielansicht: Geld sowie HP, Chakra und Erfahrung jedes Charakters
+
+Game screen: money and each character's level and experience
+= Spielansicht: Geld sowie Stufe und Erfahrung jedes Charakters
+
+Game screen: rings and materials
+= Spielansicht: Ringe und Materialien
+
+Aqua
+= Aqua
+
+Auction rating
+= Auktionsbewertung
+
+Slot 1: demons
+= Speicherplatz 1: Dämonen
+
+Slot 3: demons
+= Speicherplatz 3: Dämonen
+
+Slot 2: demons
+= Speicherplatz 2: Dämonen
+
+Game screen: zenny
+= Spielansicht: Zenny
+
+Game screen: zenny and sub cards
+= Spielansicht: Zenny und Sub-Karten
+
+D.Enrgy
+= D.Enrgy
+
+SrchEye
+= SrchEye
+
+SmEnrgy
+= SmEnrgy
+
+Cloaker
+= Cloaker
+
+Unlocker
+= Unlocker
+
+LrgEnrgy
+= LrgEnrgy
+
+Sub Cards
+= Sub-Karten
+
+Game screen: rupees
+= Spielansicht: Rubine
+
+Game screen: duel points
+= Spielansicht: Duellpunkte
+
+Game screen: gold, experience and stats of every saved game
+= Spielansicht: Gold, Erfahrung und Werte jedes Spielstands
+
+Ys I
+= Ys I
+
+Ys II
+= Ys II
+
+Game screen: money and stars
+= Spielansicht: Geld und Sterne
+
+Game screen: ore and each unit's experience
+= Spielansicht: Erz und die Erfahrung jeder Einheit
+
+Slot 2: units
+= Speicherplatz 2: Einheiten
+
+Slot 1: units
+= Speicherplatz 1: Einheiten
+
+Game screen: money and recovery items
+= Spielansicht: Geld und Heilgegenstände
+
+Magic Walnut
+= Magic Walnut
+
+Chocochomp
+= Chocochomp
+
+Stardust Herb
+= Stardust Herb
+
+Angel's Grail
+= Angel's Grail
+
+Gumdrop
+= Gumdrop
+
+Pep Root
+= Pep Root
+
+Game screen: money and friendship points
+= Spielansicht: Geld und Freundschaftspunkte
+
+Game screen: money, and Cornet's level, experience, HP and SP
+= Spielansicht: Geld sowie Stufe, Erfahrung, HP und SP von Cornet
+
+Friendship points
+= Freundschaftspunkte
+
 Game screen: every character's level, experience, HP, MP and stats, items and artifacts
 = Spielansicht: Stufe, Erfahrung, LP, MP und Werte aller Figuren, Gegenstände und Artefakte
 

@@ -85032,6 +85032,138 @@ V1
 X
 = X
 
+Game screen: each character's HP and experience
+= Ekran gry: HP i doświadczenie każdej postaci
+
+Game screen: money, and the level and stats of every character and demon
+= Ekran gry: pieniądze oraz poziom i statystyki wszystkich postaci i demonów
+
+Game screen: money and each character's HP, MP and stats
+= Ekran gry: pieniądze oraz HP, MP i statystyki każdej postaci
+
+Tamer points
+= Punkty tamera
+
+Game screen: money and each character's level, experience, HP, MP and stats
+= Ekran gry: pieniądze oraz poziom, doświadczenie, HP, MP i statystyki każdej postaci
+
+Game screen: money and each character's experience and stats
+= Ekran gry: pieniądze oraz doświadczenie i statystyki każdej postaci
+
+Devotion
+= Oddanie
+
+Game screen: money and each character's level and stats
+= Ekran gry: pieniądze oraz poziom i statystyki każdej postaci
+
+Game screen: money and each character's HP, chakra and experience
+= Ekran gry: pieniądze oraz HP, czakra i doświadczenie każdej postaci
+
+Game screen: money and each character's level and experience
+= Ekran gry: pieniądze oraz poziom i doświadczenie każdej postaci
+
+Game screen: rings and materials
+= Ekran gry: pierścienie i materiały
+
+Aqua
+= Akwamaryn
+
+Auction rating
+= Ocena na aukcjach
+
+Slot 1: demons
+= Slot 1: demony
+
+Slot 3: demons
+= Slot 3: demony
+
+Slot 2: demons
+= Slot 2: demony
+
+Game screen: zenny
+= Ekran gry: zenny
+
+Game screen: zenny and sub cards
+= Ekran gry: zenny i karty dodatkowe
+
+D.Enrgy
+= D.Enrgy
+
+SrchEye
+= SrchEye
+
+SmEnrgy
+= SmEnrgy
+
+Cloaker
+= Cloaker
+
+Unlocker
+= Unlocker
+
+LrgEnrgy
+= LrgEnrgy
+
+Sub Cards
+= Karty dodatkowe
+
+Game screen: rupees
+= Ekran gry: ruple
+
+Game screen: duel points
+= Ekran gry: punkty pojedynków
+
+Game screen: gold, experience and stats of every saved game
+= Ekran gry: złoto, doświadczenie i statystyki każdego zapisu
+
+Ys I
+= Ys I
+
+Ys II
+= Ys II
+
+Game screen: money and stars
+= Ekran gry: pieniądze i gwiazdy
+
+Game screen: ore and each unit's experience
+= Ekran gry: ruda i doświadczenie każdej jednostki
+
+Slot 2: units
+= Slot 2: jednostki
+
+Slot 1: units
+= Slot 1: jednostki
+
+Game screen: money and recovery items
+= Ekran gry: pieniądze i przedmioty lecznicze
+
+Magic Walnut
+= Magic Walnut
+
+Chocochomp
+= Chocochomp
+
+Stardust Herb
+= Stardust Herb
+
+Angel's Grail
+= Angel's Grail
+
+Gumdrop
+= Gumdrop
+
+Pep Root
+= Pep Root
+
+Game screen: money and friendship points
+= Ekran gry: pieniądze i punkty przyjaźni
+
+Game screen: money, and Cornet's level, experience, HP and SP
+= Ekran gry: pieniądze oraz poziom, doświadczenie, HP i SP Cornet
+
+Friendship points
+= Punkty przyjaźni
+
 Game screen: every character's level, experience, HP, MP and stats, items and artifacts
 = Ekran gry: poziom, doświadczenie, PŻ, PM i statystyki każdej postaci, przedmioty i artefakty
 

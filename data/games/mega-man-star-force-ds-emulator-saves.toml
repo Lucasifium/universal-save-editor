@@ -1,0 +1,12 @@
+name = "Mega Man Star Force (DS, emulator saves)"
+tab = "General"
+accent = [60, 120, 220]
+kind = "Mega Man Star Force save"
+markers = []
+subtitle = "A Nintendo DS save from an emulator or a cartridge."
+
+[[sections]]
+title = "General"
+rows = [
+    ["Zenny", "/General/Zenny"],
+]

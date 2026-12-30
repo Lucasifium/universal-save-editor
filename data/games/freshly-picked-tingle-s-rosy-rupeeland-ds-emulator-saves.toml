@@ -1,0 +1,24 @@
+name = "Freshly-Picked: Tingle's Rosy Rupeeland (DS, emulator saves)"
+tab = "General"
+accent = [60, 170, 90]
+kind = "Freshly-Picked: Tingle's Rosy Rupeeland save"
+markers = ["/Info/Slots in use"]
+subtitle = "A Nintendo DS save from an emulator or a cartridge."
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Rupees", "/Slot 1/General/Rupees"],
+]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Rupees", "/Slot 2/General/Rupees"],
+]
+
+[[sections]]
+title = "Slot 3"
+rows = [
+    ["Rupees", "/Slot 3/General/Rupees"],
+]

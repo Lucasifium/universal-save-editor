@@ -1,0 +1,42 @@
+name = "Final Fantasy IV (DS, emulator saves)"
+tab = "Characters"
+accent = [90, 110, 200]
+kind = "Final Fantasy IV DS save"
+markers = ["/Info/Slots in use"]
+subtitle = "A Nintendo DS save from an emulator or a cartridge."
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Gil", "/Slot 1/General/Gil"],
+]
+
+[[tables]]
+title = "Slot 1: characters"
+path = "/Slot 1/Characters"
+name = []
+cols = [["Level", "/Level"], ["Experience", "/Experience"], ["HP", "/HP"], ["Max HP", "/Max HP"], ["MP", "/MP"], ["Max MP", "/Max MP"], ["Strength", "/Strength"], ["Speed", "/Speed"], ["Stamina", "/Stamina"], ["Intellect", "/Intellect"], ["Spirit", "/Spirit"]]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Gil", "/Slot 2/General/Gil"],
+]
+
+[[tables]]
+title = "Slot 2: characters"
+path = "/Slot 2/Characters"
+name = []
+cols = [["Level", "/Level"], ["Experience", "/Experience"], ["HP", "/HP"], ["Max HP", "/Max HP"], ["MP", "/MP"], ["Max MP", "/Max MP"], ["Strength", "/Strength"], ["Speed", "/Speed"], ["Stamina", "/Stamina"], ["Intellect", "/Intellect"], ["Spirit", "/Spirit"]]
+
+[[sections]]
+title = "Slot 3"
+rows = [
+    ["Gil", "/Slot 3/General/Gil"],
+]
+
+[[tables]]
+title = "Slot 3: characters"
+path = "/Slot 3/Characters"
+name = []
+cols = [["Level", "/Level"], ["Experience", "/Experience"], ["HP", "/HP"], ["Max HP", "/Max HP"], ["MP", "/MP"], ["Max MP", "/Max MP"], ["Strength", "/Strength"], ["Speed", "/Speed"], ["Stamina", "/Stamina"], ["Intellect", "/Intellect"], ["Spirit", "/Spirit"]]
