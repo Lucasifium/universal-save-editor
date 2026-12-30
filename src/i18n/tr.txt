@@ -77993,12 +77993,6 @@ KQ6SG.000 and up in the game's folder. Score and items carried. Close the game f
 LB2SG.000 and up in the game's folder. Items carried. Close the game first.
 = Oyunun kendi klasöründeki LB2SG.000 ve sonrası. Taşınan eşyalar. Önce oyunu kapatın.
 
-LSL5SG.000 and up in the game's folder. Score and items carried. Close the game first.
-= Oyunun kendi klasöründeki LSL5SG.000 ve sonrası. Puan ve taşınan eşyalar. Önce oyunu kapatın.
-
-LSL6SG.000 and up in the game's folder. Score and items carried. Close the game first.
-= Oyunun kendi klasöründeki LSL6SG.000 ve sonrası. Puan ve taşınan eşyalar. Önce oyunu kapatın.
-
 SQ4SG.000 and up in the game's folder. Score and items carried. Close the game first.
 = Oyunun kendi klasöründeki SQ4SG.000 ve sonrası. Puan ve taşınan eşyalar. Önce oyunu kapatın.
 
@@ -83983,9 +83977,6 @@ Helirin
 
 Laura
 = Laura
-
-Larry
-= Larry
 
 Castle
 = Kale

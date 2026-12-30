@@ -77994,12 +77994,6 @@ KQ6SG.000 and up in the game's folder. Score and items carried. Close the game f
 LB2SG.000 and up in the game's folder. Items carried. Close the game first.
 = LB2SG.000 y siguientes en la carpeta del juego. Objetos que llevas. Cierra primero el juego.
 
-LSL5SG.000 and up in the game's folder. Score and items carried. Close the game first.
-= LSL5SG.000 y siguientes en la carpeta del juego. Puntuación y objetos que llevas. Cierra primero el juego.
-
-LSL6SG.000 and up in the game's folder. Score and items carried. Close the game first.
-= LSL6SG.000 y siguientes en la carpeta del juego. Puntuación y objetos que llevas. Cierra primero el juego.
-
 SQ4SG.000 and up in the game's folder. Score and items carried. Close the game first.
 = SQ4SG.000 y siguientes en la carpeta del juego. Puntuación y objetos que llevas. Cierra primero el juego.
 
@@ -83984,9 +83978,6 @@ Helirin
 
 Laura
 = Laura
-
-Larry
-= Larry
 
 Castle
 = Castillo

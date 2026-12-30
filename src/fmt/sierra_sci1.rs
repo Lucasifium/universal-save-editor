@@ -19,8 +19,6 @@ struct Game {
     /// The word of an item that says who has it, and the most points there are.
     owner: usize,
     points: Option<u16>,
-    /// How the people are written who can carry things, where it is not the player's object.
-    people: &'static [(&'static str, u16)],
     /// The object's name and the name shown.
     items: &'static [(&'static str, &'static str)],
 }
@@ -41,13 +39,11 @@ const ROOMS: u16 = 1000;
 const EARLY: usize = 51296;
 const LATE: usize = 54544;
 
-const GAMES: [Game; 6] = [
-    Game { kind: "Space Quest IV save", name: "sq4", tops: &[EARLY], owner: 29, points: Some(315), people: &[], items: &SQ4 },
-    Game { kind: "Leisure Suit Larry 5 save", name: "LSL5", tops: &[EARLY], owner: 30, points: Some(1000), people: &[("Larry", 23), ("Patti", 24)], items: &LSL5 },
-    Game { kind: "The Dagger of Amon Ra save", name: "LB2", tops: &[LATE], owner: 30, points: None, people: &[], items: &LB2 },
-    Game { kind: "King's Quest VI save", name: "Kq6", tops: &[LATE, 47458], owner: 30, points: Some(231), people: &[], items: &KQ6 },
-    Game { kind: "Space Quest V save", name: "SQ5", tops: &[LATE], owner: 30, points: Some(5000), people: &[], items: &SQ5 },
-    Game { kind: "Leisure Suit Larry 6 save", name: "LSL6", tops: &[LATE], owner: 12, points: Some(1000), people: &[], items: &LSL6 },
+const GAMES: [Game; 4] = [
+    Game { kind: "Space Quest IV save", name: "sq4", tops: &[EARLY], owner: 29, points: Some(315), items: &SQ4 },
+    Game { kind: "The Dagger of Amon Ra save", name: "LB2", tops: &[LATE], owner: 30, points: None, items: &LB2 },
+    Game { kind: "King's Quest VI save", name: "Kq6", tops: &[LATE, 47458], owner: 30, points: Some(231), items: &KQ6 },
+    Game { kind: "Space Quest V save", name: "SQ5", tops: &[LATE], owner: 30, points: Some(5000), items: &SQ5 },
 ];
 
 /// The game's memory, and where its packed bytes are.
@@ -108,7 +104,7 @@ fn find(m: &[u8]) -> Option<Found> {
         let name = |at: usize| {
             let from = size16_at(m, at + 2 * NAME)?.checked_sub(base)?;
             let text = m.get(from..)?;
-            // Two items of Larry 5 have the German name or a stray byte behind their own.
+            // Some items have a stray byte behind their name.
             let text = &text[..text.iter().take(40).position(|c| *c == b'#' || !(b' '..=b'~').contains(c)).unwrap_or(40).min(text.len())];
             (!text.is_empty()).then(|| String::from_utf8_lossy(text).into_owned())
         };
@@ -140,19 +136,17 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.info(&["Game", "Highest score"], most);
     }
     b.info(&["Game", "Room"], var(ROOM));
-    let player = [("Yes", var(0))];
-    let people = if game.people.is_empty() { &player[..] } else { game.people };
+    let player = var(0);
     for (object, label) in game.items {
         let Some(at) = objects.iter().find(|o| o.1 == *object).map(|o| o.0 + 2 * game.owner) else { continue };
         let Some(owner) = u16_at(&m, at) else { continue };
-        let held = people.iter().any(|p| p.1 == owner);
+        let held = owner == player;
         // Anything else is not an item, or a thing inside another.
         if !held && owner >= ROOMS && u64::from(owner) != GONE {
             continue;
         }
         let away = if held { GONE } else { owner.into() };
-        let mut choices: Vec<(String, u64)> = people.iter().map(|p| (p.0.to_string(), p.1.into())).collect();
-        choices.push((if game.people.is_empty() { "No" } else { "Nobody" }.to_string(), away));
+        let choices = [("Yes".to_string(), player.into()), ("No".to_string(), away)];
         b.pick_from(&["Items", label, "Carried"], at, Kind::U16, &Choices::new(&choices));
     }
     Ok(b.finish(game.kind, Checksum::None))
@@ -175,44 +169,6 @@ const SQ4: [(&str, &str); 16] = [
     ("laptop computer", "Laptop computer"),
     ("paper with gum", "Paper with gum"),
     ("bomb", "Bomb"),
-];
-
-/// The three videotapes stay out: they change their names with what is on them.
-const LSL5: [(&str, &str); 34] = [
-    ("Camcorder", "Camcorder"),
-    ("Battery Charger", "Battery charger"),
-    ("Michelle Milken's Resume", "Michelle Milken's Resume"),
-    ("Hard Disk Cafe Napkin", "Hard Disk Cafe Napkin"),
-    ("AeroDork Gold Card", "AeroDork Gold Card"),
-    ("Boarding Pass", "Boarding pass"),
-    ("AeroDork's In-Flight Magazine", "AeroDork's In-Flight Magazine"),
-    ("Some Change", "Some change"),
-    ("DayTrotter", "DayTrotter"),
-    ("Money", "Money"),
-    ("Credit Cards", "Credit cards"),
-    ("Membership Tape", "Membership tape"),
-    ("DataMan", "DataMan"),
-    ("Reverse Biaz DataPak", "Reverse Biaz DataPak"),
-    ("P. C. Hammer DataPak", "P. C. Hammer DataPak"),
-    ("Lana Luscious' Resume", "Lana Luscious' Resume"),
-    ("Tramp Casino Matchbook", "Tramp Casino Matchbook"),
-    ("Silver Dollar", "Silver dollar"),
-    ("Roller-skates", "Roller-skates"),
-    ("Champagne", "Champagne"),
-    ("Gold Record", "Gold record"),
-    ("Cassette Tape", "Cassette tape"),
-    ("Chi Chi Lambada's Resume", "Chi Chi Lambada's Resume"),
-    ("Doc Pulliam's Card", "Doc Pulliam's Card"),
-    ("Green Card", "Green card"),
-    ("Doily", "Doily"),
-    ("P. C. Hammer Fax", "P. C. Hammer Fax"),
-    ("Letter Opener", "Letter opener"),
-    ("Desk Key", "Desk key"),
-    ("Folder Of Evidence", "Folder of evidence"),
-    ("Photocopied Evidence", "Photocopied evidence"),
-    ("Reel To Reel Tape", "Reel to reel tape"),
-    ("Hooter Shooter", "Hooter shooter"),
-    ("Reverse Biaz Fax", "Reverse Biaz fax"),
 ];
 
 const LB2: [(&str, &str); 36] = [
@@ -335,51 +291,6 @@ const KQ6: [(&str, &str); 52] = [
     ("ink", "Ink"),
 ];
 
-const LSL6: [(&str, &str); 42] = [
-    ("badge", "Badge"),
-    ("batteries", "Batteries"),
-    ("beaver", "Beaver"),
-    ("beer", "Beer"),
-    ("belt", "Belt"),
-    ("brochure", "Brochure"),
-    ("collar", "Collar"),
-    ("condom", "Condom"),
-    ("cord", "Cord"),
-    ("champagne", "Champagne"),
-    ("diamond", "Diamond"),
-    ("bastardfile", "File"),
-    ("filter", "Filter"),
-    ("flashlight", "Flashlight"),
-    ("floss", "Dental floss"),
-    ("flowers", "Flowers"),
-    ("glasscase", "Glasses case"),
-    ("gown", "Gown"),
-    ("handcuffs", "Handcuffs"),
-    ("handcreme", "Hand cream"),
-    ("lamp", "Lamp"),
-    ("lard", "Lard"),
-    ("match", "Match"),
-    ("minwater", "Mineral water"),
-    ("orange", "Orange"),
-    ("pearl", "Pearl"),
-    ("polishcloth", "Polishing cloth"),
-    ("randomKey", "Other key"),
-    ("bracelet", "Bracelet"),
-    ("roomkey", "Room key"),
-    ("orchid", "Orchid"),
-    ("sculpture", "Sculpture"),
-    ("soap", "Soap"),
-    ("sunglasses", "Sunglasses"),
-    ("swimsuit", "Swimsuit"),
-    ("toiletcover", "Toilet seat cover"),
-    ("toiletpaper", "Toilet paper"),
-    ("towel", "Towel"),
-    ("towerkey", "Tower key"),
-    ("wrench", "Wrench"),
-    ("washcloth", "Washcloth"),
-    ("wordsOWisdom", "Words of wisdom"),
-];
-
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -393,7 +304,7 @@ mod tests {
         let bias = if top == EARLY { 10 } else { 0 };
         let names = ["ego", game.name, game.items[0].0, game.items[1].0];
         let address = |i: usize| base + 0x100 + 0x80 * i + bias;
-        let holder = game.people.first().map_or(address(0), |p| p.1.into());
+        let holder = address(0);
         for i in 0..names.len() {
             let at = 0x100 + 0x80 * i;
             word(at, OBJECT.into());
@@ -435,10 +346,9 @@ mod tests {
                 let mut doc = parse(&d).unwrap();
                 assert_eq!((&*doc.kind_name, &doc.to_bytes().unwrap()), (game.kind, &d));
                 let [mine, other] = [0, 1].map(|i| format!("/Items/{}/Carried", game.items[i].1));
-                let (yes, no) = game.people.first().map_or(("Yes", "No"), |p| (p.0, "Nobody"));
-                assert_eq!((doc.view.pointer(&mine).unwrap(), doc.view.pointer(&other).unwrap()), (&yes.into(), &no.into()));
-                doc.set(&other, yes.into()).unwrap();
-                doc.set(&mine, no.into()).unwrap();
+                assert_eq!((doc.view.pointer(&mine).unwrap(), doc.view.pointer(&other).unwrap()), (&"Yes".into(), &"No".into()));
+                doc.set(&other, "Yes".into()).unwrap();
+                doc.set(&mine, "No".into()).unwrap();
                 if let Some(most) = game.points {
                     assert_eq!(doc.view["Game"]["Score"], 140);
                     doc.set("/Game/Score", most.into()).unwrap();
@@ -454,13 +364,13 @@ mod tests {
 
     #[test]
     fn runs_of_edits_hold() {
-        crate::edit_fuzz::edits_hold("KQ6SG.000", &sample(&GAMES[3], LATE), 20);
+        crate::edit_fuzz::edits_hold("KQ6SG.000", &sample(&GAMES[2], LATE), 20);
         crate::edit_fuzz::edits_hold("SQ4SG.000", &sample(&GAMES[0], EARLY), 20);
     }
 
     #[test]
     fn cut_saves_are_refused() {
-        let d = sample(&GAMES[4], LATE);
+        let d = sample(&GAMES[3], LATE);
         assert!((0..d.len() - 20).step_by(37).all(|n| parse(&d[..n]).is_err()));
     }
 }

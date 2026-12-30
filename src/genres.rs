@@ -2799,8 +2799,6 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Island Notes", "survival"),
     ("King's Quest VI: Heir Today, Gone Tomorrow", "action"),
     ("Laura Bow in The Dagger of Amon Ra", "action"),
-    ("Leisure Suit Larry 5: Passionate Patti Does a Little Undercover Work", "action"),
-    ("Leisure Suit Larry 6: Shape Up or Slip Out!", "action"),
     ("Lost Bitcoin", "simulation"),
     ("Mages of Mystralia", "action"),
     ("Marine Sharpshooter II: Jungle Warfare", "shooter"),

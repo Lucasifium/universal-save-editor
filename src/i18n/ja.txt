@@ -77997,12 +77997,6 @@ KQ6SG.000 and up in the game's folder. Score and items carried. Close the game f
 LB2SG.000 and up in the game's folder. Items carried. Close the game first.
 = ゲーム本体のフォルダーにある LB2SG.000 以降。所持アイテム。先にゲームを終了してください。
 
-LSL5SG.000 and up in the game's folder. Score and items carried. Close the game first.
-= ゲーム本体のフォルダーにある LSL5SG.000 以降。スコアと所持アイテム。先にゲームを終了してください。
-
-LSL6SG.000 and up in the game's folder. Score and items carried. Close the game first.
-= ゲーム本体のフォルダーにある LSL6SG.000 以降。スコアと所持アイテム。先にゲームを終了してください。
-
 SQ4SG.000 and up in the game's folder. Score and items carried. Close the game first.
 = ゲーム本体のフォルダーにある SQ4SG.000 以降。スコアと所持アイテム。先にゲームを終了してください。
 
@@ -83987,9 +83981,6 @@ Helirin
 
 Laura
 = Laura
-
-Larry
-= Larry
 
 Castle
 = 城

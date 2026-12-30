@@ -77992,12 +77992,6 @@ KQ6SG.000 and up in the game's folder. Score and items carried. Close the game f
 LB2SG.000 and up in the game's folder. Items carried. Close the game first.
 = LB2SG.000 и далее в папке самой игры. Предметы при себе. Сначала закройте игру.
 
-LSL5SG.000 and up in the game's folder. Score and items carried. Close the game first.
-= LSL5SG.000 и далее в папке самой игры. Счёт и предметы при себе. Сначала закройте игру.
-
-LSL6SG.000 and up in the game's folder. Score and items carried. Close the game first.
-= LSL6SG.000 и далее в папке самой игры. Счёт и предметы при себе. Сначала закройте игру.
-
 SQ4SG.000 and up in the game's folder. Score and items carried. Close the game first.
 = SQ4SG.000 и далее в папке самой игры. Счёт и предметы при себе. Сначала закройте игру.
 
@@ -83982,9 +83976,6 @@ Helirin
 
 Laura
 = Laura
-
-Larry
-= Larry
 
 Castle
 = Замок

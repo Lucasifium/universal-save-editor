@@ -1066,8 +1066,6 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | LEGO The Hobbit | *Studs*: the stud wallet. The game keeps it in several places, and all of them are written. |
 | LEGO The Incredibles | *Studs*: the stud wallet. The game keeps it in several places, and all of them are written. |
 | LEGO The Lord of the Rings | *Studs*: the stud wallet. |
-| Leisure Suit Larry 5: Passionate Patti Does a Little Undercover Work | *Larry*: score and the items Larry and Patti carry, from `LSL5SG.000` and up. |
-| Leisure Suit Larry 6: Shape Up or Slip Out! | *Larry*: score and the items Larry carries, from `LSL6SG.000` and up. |
 | Let Them Come Onslaught | *Profile*: credits for the armory, from `Profile_v0_5_Release.sav`. |
 | Lethal Company | Credits, the profit quota and what is paid towards it, quotas passed, the deadline, the current moon (by name), ship items and suits owned (add or remove), every piece of scrap's sell value, ship upgrades in storage and statistics (`LCSaveFile1` to `3`), plus experience and rank (`LCGeneralSaveData`). |
 | Lies of P | *Pinocchio*: Ergo, level, humanity, the six stats, every item by name with its count, and the blade level of each weapon. Add amulets, defense parts, clothing, consumables and upgrade materials you don't have yet. |
@@ -1425,7 +1423,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Pokémon (Gen IV–IX: Diamond/Pearl/Platinum/HeartGold/SoulSilver, Black/White and Black 2/White 2, X/Y, Omega Ruby/Alpha Sapphire, Sun/Moon and Ultra Sun/Ultra Moon, Let's Go, Pikachu!/Eevee!, Sword/Shield, Brilliant Diamond/Shining Pearl, Legends: Arceus, Scarlet/Violet) | Trainer, money and the game's other currencies, badges and play time. Every Pokémon in the party and the PC boxes: species, form, nickname, level, gender, nature, shiny, ability, held item, Poké Ball, moves with PP and PP Ups, IVs and EVs, plus Hyper Training, Dynamax Level, Gigantamax or Tera Type where the game has them. Only the choices that game allows are listed, and the stats follow each change. *Bag*: change counts and add items by name, with a **Max crafting materials** button (999 each) in Legends: Arceus and Scarlet/Violet. *Pokédex*: mark Pokémon as seen or caught, one by one or all at once (not in Legends: Arceus). In Let's Go, change AVs too, and CP follows. *All badges*, *Heal the party* and *Max IVs (party)* buttons. |
 | Pokémon (Gen I–III) | Trainer card, money, coins and each Gym badge. Party cards and the PC boxes: species, level, nickname, moves with PP and PP Ups, HP, IVs and stat experience or EVs, plus shiny and held item from Gen II, and nature and ability in Gen III. Bag pockets, and the *Pokédex* with every Pokémon as seen or caught. |
 | Pokémon fan games (Pokémon Essentials) | *Trainer*: money, coins and badges. Every Pokémon in the party and the PC boxes: nickname, level or Exp. Points, happiness, IVs, EVs and the PP of its moves. In games that use the official Pokémon, its stats change with them. Games made with Essentials 19 or later also let you change the nature, shiny, held item and Poké Ball. How many of each item is in the bag; older games only store item numbers, so the names aren't shown. Open `Game.rxdata`, in `Saved Games\<game>` or `%APPDATA%\<game>`. |
-| Pokémon Gamma Emerald | *Trainer*: your money, from `Slot<n>.sav`. |
+| Pokémon Gamma Emerald | A fan-made Pokémon game. *Trainer*: your money, from `Slot<n>.sav`. |
 | Pokémon Infinite Fusion | *Trainer*: money, coins, Battle Points, badges and the difficulty (Easy, Normal, Hard). Every Pokémon in the party and the PC boxes can become another one, or any fusion by picking its head and body. Change its nickname, level or Exp. Points, nature, Ability, shiny, happiness, held item, Poké Ball, IVs and EVs, and pick its four moves with their PP. Its stats follow. *Bag*: set how many of each item you have (up to 999), add items and TMs by name, or take them out. Key items are only listed. *Max money* and *Max IVs (party)* buttons. The `File A.rxdata` saves are in `%APPDATA%\infinitefusion`. |
 | Police Force 2 | *Profile*: score, shift and approval for each of the four profiles. |
 | Police Simulator: Patrol Officers | *Career*: play time, the week, shifts, encounters, conduct points, handcuffs, taser cartridges and ammo, and each district's experience and duty stars, from `Career_0.sav`. |
@@ -1693,15 +1691,15 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Soldier of Fortune | *Player*: health, armor, ammunition and items, from `save<NN>.sof`. |
 | Soldier of Fortune II: Double Helix | *John Mullins*: health, armor, ammo and grenades, with the map and difficulty shown |
 | Solitairica | *Profile*: Wildstones, which buy new decks and upgrades. |
-| Sonic 3 A.I.R. | *Saves*: lives, continues and emeralds. |
+| Sonic 3 A.I.R. | A fan remaster of Sonic the Hedgehog 3 & Knuckles. *Saves*: lives, continues and emeralds. |
 | Sonic Adventure 2 | *Progress* (`SONIC2B__S01`): lives, rings, the three stories, upgrades, kart racing, and the rank, best score, time and rings of every mission. *Chao garden* (`SONIC2B__ALF`): races, and every Chao's type, garden, stats, looks, animal parts, medals and lessons. |
 | Sonic Adventure DX | *Save*: rings for the black market, every character's lives and whether their story is open, and the upgrades they found. GameCube saves (`.gci`) open too. |
 | Sonic Forces | *Stages*: the rank and score of every stage, SOS missions cleared, and the voice and text languages. |
 | Sonic Frontiers | *Sonic*: rings, ring, speed, attack and defense levels, skill points, seeds, Purple Coins, Treasure Tokens, Gold Cards and skills, and the same for Amy, Knuckles and Tails in the Final Horizon story. Switch saves open too. |
 | Sonic Mania | *Slots*: all eight Mania Mode and three Encore Mode slots (state, character, zone, lives, score, each Chaos Emerald, continues, next special stage), Debug Mode and the other Mania Mode options, and the 32 Blue Spheres medallions. |
-| Sonic Robo Blast 2 | *Save*: lives, score and continues. |
-| Sonic the Hedgehog: Project '06 | *Lives*: the lives of each story, from `GameData.bin` or a slot file. |
-| Sonic Triple Trouble 16-Bit | *Player*: lives and score of each save slot, from `save.sav`. |
+| Sonic Robo Blast 2 | A free fan game. *Save*: lives, score and continues. |
+| Sonic the Hedgehog: Project '06 | A fan remake of Sonic the Hedgehog (2006). *Lives*: the lives of each story, from `GameData.bin` or a slot file. |
+| Sonic Triple Trouble 16-Bit | A fan remake of the Game Gear game. *Player*: lives and score of each save slot, from `save.sav`. |
 | Sons of the Forest | *Companions* (`SaveData.json`): Kelvin's and Virginia's health, energy, hydration and affection, and a **Bring back** button if one of them died. *Game* (`GameStateSaveData.json`): the day and time, and whether a companion is dead. *Weather* (`WeatherSystemSaveData.json`): the season's starting day offset. *Player* (`PlayerStateSaveData.json`): health, stamina, hydration, rest, strength and its level. *Inventory* (`PlayerInventorySaveData.json`): the items carried, by name, and more than 80 others to add. Its **Max crafting materials** button fills logs, sticks, rocks, bones, cloth, circuit boards, wire, duct tape, rope, feathers, leaves, small rocks, tech mesh, Solafite ore and printer resin to the game's own carrying limit for each, and leaves weapons, ammo, food, blueprints and story items alone. |
 | Soulmask | *Players*: each player's technology points and the unspent attribute points of the body they use, from `world.db`. |
 | South of Midnight | *Hazel*: floofs and health filament to spend. |
@@ -1798,9 +1796,9 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Sunless Sea | *Captain*: Echoes, fuel, supplies, crew, hull, terror and the captain's five stats. |
 | Super Lucky's Tale | *Lucky*: coins, lives and points. |
 | Super Magbot | *Levels*: finished levels, bonus collectibles, locks and best times, and which worlds and B-sides are open. |
-| Super Mario Bros. Remastered | *Run*: the world and level you continue from, lives, coins and score. |
+| Super Mario Bros. Remastered | A fan remake. *Run*: the world and level you continue from, lives, coins and score. |
 | Super Meat Boy 3D | *Levels*: each level's light and dark completion, bandage and deaths. |
-| Super Smash Flash | *Fighters*: which fighters are unlocked, from the Flash save of the browser game. |
+| Super Smash Flash | A fan-made browser game. *Fighters*: which fighters are unlocked, from its Flash save. |
 | Super Stunt Spectacular | *Driver*: points to spend, career level and best scores. |
 | Superdimension Neptune VS Sega Hard Girls | *Party*: each character's level, experience, HP and SP. |
 | SUPERHOT | The finished story and unlock-everything switches |
@@ -2001,7 +1999,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Tomb Raider III | *Lara*: medipacks, flares, guns and their ammo. The Lost Artifact saves open too |
 | Tomb Raider IV-VI Remastered | All the saves of The Last Revelation and Chronicles in one file, one row each: medipacks, flares, New Game+ and every kind of ammo, and the guns in The Last Revelation. Play time, kills and secrets are shown. Saves of The Angel of Darkness in the same file are kept as they are |
 | Tomb Raider: Chronicles | *Lara*: medipacks, flares, guns, every type of ammo and secrets found |
-| Tomb Raider: The Dagger of Xian | *Lara*: health, medipacks, flares and shotgun shells. |
+| Tomb Raider: The Dagger of Xian | A fan remake of the Tomb Raider II demo. *Lara*: health, medipacks, flares and shotgun shells. |
 | Tomb Raider: The Last Revelation | *Lara*: medipacks, flares, guns, every type of ammo and secrets found |
 | Tomb Raider: Unfinished Business | *Lara*: medipacks, guns and their ammo |
 | Tony Hawk's American Wasteland | *Career*: cash, with the days passed shown |

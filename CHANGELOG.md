@@ -425,8 +425,6 @@
 - New game: TFC: The Fertile Crescent (timber, clay, metal and knowledge points of every player).
 - New game: King's Quest VI: Heir Today, Gone Tomorrow (score and items carried).
 - New game: Laura Bow in The Dagger of Amon Ra (items carried).
-- New game: Leisure Suit Larry 5: Passionate Patti Does a Little Undercover Work (score and items carried).
-- New game: Leisure Suit Larry 6: Shape Up or Slip Out! (score and items carried).
 - New game: Space Quest IV: Roger Wilco and the Time Rippers (score and items carried).
 - New game: Space Quest V: The Next Mutation (score and items carried).
 - Gabriel Knight: Sins of the Fathers: saves of the first 1993 release open too.

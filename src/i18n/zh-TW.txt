@@ -77993,12 +77993,6 @@ KQ6SG.000 and up in the game's folder. Score and items carried. Close the game f
 LB2SG.000 and up in the game's folder. Items carried. Close the game first.
 = 遊戲自身資料夾中的 LB2SG.000 及之後。攜帶的物品。請先關閉遊戲。
 
-LSL5SG.000 and up in the game's folder. Score and items carried. Close the game first.
-= 遊戲自身資料夾中的 LSL5SG.000 及之後。分數和攜帶的物品。請先關閉遊戲。
-
-LSL6SG.000 and up in the game's folder. Score and items carried. Close the game first.
-= 遊戲自身資料夾中的 LSL6SG.000 及之後。分數和攜帶的物品。請先關閉遊戲。
-
 SQ4SG.000 and up in the game's folder. Score and items carried. Close the game first.
 = 遊戲自身資料夾中的 SQ4SG.000 及之後。分數和攜帶的物品。請先關閉遊戲。
 
@@ -83983,9 +83977,6 @@ Helirin
 
 Laura
 = Laura
-
-Larry
-= Larry
 
 Castle
 = 城堡

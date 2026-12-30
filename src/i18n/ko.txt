@@ -77962,12 +77962,6 @@ KQ6SG.000 and up in the game's folder. Score and items carried. Close the game f
 LB2SG.000 and up in the game's folder. Items carried. Close the game first.
 = 게임 폴더에 있는 LB2SG.000 이후. 소지한 아이템. 먼저 게임을 종료하세요.
 
-LSL5SG.000 and up in the game's folder. Score and items carried. Close the game first.
-= 게임 폴더에 있는 LSL5SG.000 이후. 점수와 소지한 아이템. 먼저 게임을 종료하세요.
-
-LSL6SG.000 and up in the game's folder. Score and items carried. Close the game first.
-= 게임 폴더에 있는 LSL6SG.000 이후. 점수와 소지한 아이템. 먼저 게임을 종료하세요.
-
 SQ4SG.000 and up in the game's folder. Score and items carried. Close the game first.
 = 게임 폴더에 있는 SQ4SG.000 이후. 점수와 소지한 아이템. 먼저 게임을 종료하세요.
 
@@ -83952,9 +83946,6 @@ Helirin
 
 Laura
 = Laura
-
-Larry
-= Larry
 
 Castle
 = 성
