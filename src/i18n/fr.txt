@@ -83491,3 +83491,21 @@ Game screen: experience, health and energy, skill points and levels unlocked
 
 You can change the experience, health and energy, skill points and levels unlocked.
 = Modifiable : expérience, santé et énergie, points de compétence, niveaux débloqués.
+
+Game screen: credits, event medals, cars and upgrades and challenge scores
+= Écran de jeu : crédits, médailles des épreuves, voitures et améliorations, scores des défis
+
+You can change the credits, event medals, cars and upgrades and challenge scores.
+= Modifiable : crédits, médailles des épreuves, voitures et améliorations, scores des défis.
+
+Wheels and brakes
+= Roues et freins
+
+Cup
+= Coupe
+
+Time trial
+= Contre-la-montre
+
+Total challenge score
+= Score total des défis

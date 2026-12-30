@@ -146,7 +146,9 @@ fn fix_remaster(d: &mut Vec<u8>, touched: &[usize]) {
     for slot in 0..SLOTS {
         let at = HEAD + slot * SLOT;
         if touched.iter().any(|t| (at..at + SLOT).contains(t)) {
-            fix_world(&mut d[at + WORLD..at + SLOT]);
+            // The file ends a little before the last slot would.
+            let end = (at + SLOT).min(d.len());
+            fix_world(&mut d[at + WORLD..end]);
         }
     }
     put32(d, 4, 0);
@@ -319,14 +321,20 @@ mod tests {
         let mut d = vec![0; SIZE];
         d[3] = 1;
         d[8..31].copy_from_slice(b"Red Faction Guerrilla: ");
-        let at = HEAD + 2 * SLOT;
-        d[at] = 1;
         let world = a_world();
-        d[at + WORLD..at + WORLD + world.len()].copy_from_slice(&world);
+        for slot in [2, SLOTS - 1] {
+            let at = HEAD + slot * SLOT;
+            d[at] = 1;
+            d[at + WORLD..at + WORLD + world.len()].copy_from_slice(&world);
+        }
         fix_remaster(&mut d, &[]);
         assert!(looks(&d));
-        let doc = parse(&d).unwrap();
+        let mut doc = parse(&d).unwrap();
         assert_eq!(doc.view["Weapons"]["Save 3"]["Ammunition 2"], 120);
         assert_eq!(doc.to_bytes().unwrap(), d);
+        // The last slot reaches past the end of the file.
+        doc.set("/Weapons/Save 12/Ammunition 2", 7.into()).unwrap();
+        let again = parse(&doc.to_bytes().unwrap()).unwrap();
+        assert_eq!(again.view["Weapons"]["Save 12"]["Ammunition 2"], 7);
     }
 }

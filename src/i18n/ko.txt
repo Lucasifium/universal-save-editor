@@ -83460,3 +83460,21 @@ Game screen: experience, health and energy, skill points and levels unlocked
 
 You can change the experience, health and energy, skill points and levels unlocked.
 = 바꿀 수 있는 값: 경험치, 체력과 에너지, 스킬 포인트, 잠금 해제한 레벨.
+
+Game screen: credits, event medals, cars and upgrades and challenge scores
+= 게임 화면: 크레딧, 이벤트 메달, 차량과 업그레이드, 챌린지 점수
+
+You can change the credits, event medals, cars and upgrades and challenge scores.
+= 바꿀 수 있는 값: 크레딧, 이벤트 메달, 차량과 업그레이드, 챌린지 점수.
+
+Wheels and brakes
+= 휠과 브레이크
+
+Cup
+= 컵
+
+Time trial
+= 타임 트라이얼
+
+Total challenge score
+= 챌린지 총점

@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- New game: FlatOut 4: Total Insanity (credits, event medals, cars and upgrades and challenge scores).
 - New game: Trine (experience, health and energy, skill points and levels unlocked).
 - New game: BlazBlue: Centralfiction (money).
 - New game: Abyss Odyssey (money, experience and skill points).

@@ -83490,3 +83490,21 @@ Game screen: experience, health and energy, skill points and levels unlocked
 
 You can change the experience, health and energy, skill points and levels unlocked.
 = 可以修改：经验、生命和能量、技能点、已解锁关卡。
+
+Game screen: credits, event medals, cars and upgrades and challenge scores
+= 游戏界面：点数、赛事奖牌、车辆和升级、挑战分数
+
+You can change the credits, event medals, cars and upgrades and challenge scores.
+= 可以修改：点数、赛事奖牌、车辆和升级、挑战分数。
+
+Wheels and brakes
+= 车轮和刹车
+
+Cup
+= 杯赛
+
+Time trial
+= 计时赛
+
+Total challenge score
+= 挑战总分

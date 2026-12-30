@@ -83490,3 +83490,21 @@ Game screen: experience, health and energy, skill points and levels unlocked
 
 You can change the experience, health and energy, skill points and levels unlocked.
 = Можно изменить: опыт, здоровье и энергия, очки навыков, открытые уровни.
+
+Game screen: credits, event medals, cars and upgrades and challenge scores
+= Экран игры: кредиты, медали за события, машины и улучшения, очки за испытания
+
+You can change the credits, event medals, cars and upgrades and challenge scores.
+= Можно изменить: кредиты, медали за события, машины и улучшения, очки за испытания.
+
+Wheels and brakes
+= Колёса и тормоза
+
+Cup
+= Кубок
+
+Time trial
+= Гонка на время
+
+Total challenge score
+= Общий счёт испытаний

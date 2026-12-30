@@ -2,6 +2,7 @@
 
 /// (game name as in `games::GAMES`, genre key from `site::GENRES`).
 pub const GAME_GENRES: &[(&str, &str)] = &[
+    ("FlatOut 4: Total Insanity", "simulation"),
     ("Trine", "action"),
     ("BlazBlue: Centralfiction", "action"),
     ("Abyss Odyssey", "action"),

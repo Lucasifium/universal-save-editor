@@ -42,7 +42,8 @@ const VERSIONS: [Version; 2] = [
 fn list(d: &[u8], at: usize, size: usize) -> Option<(usize, usize, usize)> {
     let [many, first, addresses] = [0, 4, 8].map(|i| u32_at(d, at + i).map(|v| v as usize));
     let (many, first, addresses) = (many?, first?, addresses?);
-    let fits = many < 10_000 && first >= MOTH_LIST && first + many * size <= d.len() && addresses + many * 4 <= d.len();
+    let inside = |from: usize, size: usize| from.checked_add(many * size).is_some_and(|end| end <= d.len());
+    let fits = many < 10_000 && first >= MOTH_LIST && inside(first, size) && inside(addresses, 4);
     fits.then_some((many, first, addresses))
 }
 

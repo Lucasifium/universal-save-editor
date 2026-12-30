@@ -9,6 +9,8 @@ pub fn all() -> Vec<&'static str> {
     vec![
         tr("Slot {0}"),
         tr("Wizardry"),
+        tr("Cup"),
+        tr("Time trial"),
         tr("Long-edged"),
         tr("Projectile"),
         tr("File {0}"),
