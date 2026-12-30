@@ -5,6 +5,7 @@
 //!     cargo test --release --lib build_site -- --ignored
 
 mod guides;
+mod console;
 mod lang;
 
 use crate::games::{GameInfo, GAMES};
@@ -1805,16 +1806,19 @@ fn build_site() {
     let mut genre_items: std::collections::HashMap<&str, Vec<(String, String)>> = Default::default();
     genre_items.entry("rpg").or_default().push(("pokémon".into(), POKEMON_ITEM.replace(r#"<a href=""#, r#"<a href="../"#)));
     pages.push(("Pokémon", "pokemon-save-editor".to_string()));
+    let console_names = console::published();
+    let console_pages: Vec<&GameInfo> = games.iter().filter(|g| console_names.iter().any(|n| n == g.name)).copied().collect();
     for g in &games {
-        // Console and emulated games have no page of their own: they only appear in their console's section.
+        // Console and emulated games appear in their console's section, linked once they have a page.
         let consoles = crate::games::consoles_of(g.name);
         if !consoles.is_empty() {
             let what = description(g, &rows);
+            let page_dir = console_pages.iter().any(|p| p.name == g.name).then(|| console::page_slug(g));
             if let Some(gen) = genre_of(g.name) {
-                genre_items.entry(gen.0).or_default().push((g.name.to_lowercase(), list_card(g, what.as_deref(), None, None)));
+                genre_items.entry(gen.0).or_default().push((g.name.to_lowercase(), list_card(g, what.as_deref(), None, page_dir.as_deref()).replace(r#"<a href=""#, r#"<a href="../"#)));
             }
             for c in consoles {
-                let item = list_card(g, what.as_deref(), Some(c), None);
+                let item = list_card(g, what.as_deref(), Some(c), page_dir.as_deref());
                 let at = crate::games::CONSOLES.iter().position(|(n, _)| *n == c).unwrap_or(usize::MAX);
                 let (count, cards) = console_cards.entry(at).or_default();
                 *count += 1;
@@ -1952,6 +1956,10 @@ fn build_site() {
         }
         *count += 1;
         cards.push_str(&item);
+    }
+
+    for g in &console_pages {
+        urls.push(format!("{SITE}/{}", console::write_page(&out, g, &rows, &console_pages, &pages, &skip)));
     }
 
     if !pokemon_listed {
