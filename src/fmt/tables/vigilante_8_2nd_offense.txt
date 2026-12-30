@@ -1,0 +1,13 @@
+!kind|Vigilante 8: 2nd Offense save
+!size|2000
+!is|4|82758257817c8251828e82848140826e828682868285828e82938285
+!le|282|u8|100|a|18
+!le|283|u8|100|a|18
+!le|284|u8|100|a|18
+!le|285|u8|100|a|18
+%Drivers|27c|a|Sheila=0|John Torque=1|Flying All-Star Trio=2|Houston=3|Convoy=4|Dave's Cultsmen=5|Dallas 13=6|Nina Loco=7|Molo=8|Lord Clyde=9|Obake=10|Marathon=11|Astronaut Bob O.=12|Garbage Man=13|Agent R. Chase=14|Chassey Blue=15|Padre Destino=16|Dusty Earth=17
+Acceleration|6|u8|0..100
+Speed|7|u8|0..100
+Armor|8|u8|0..100
+Target avoidance|9|u8|0..100
+%

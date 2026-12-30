@@ -973,6 +973,20 @@
 - New game: Yoshi's Island: Super Mario Advance 3 (GBA, emulator saves) (your lives, and the score of every level and whether it is finished).
 - New game: Yoshi's Island DS (DS, emulator saves) (your lives, and the score of every level you have finished).
 - New game: Tobu Tobu Girl (Game Boy, emulator saves) (the best scores and times of every level and of the infinite mode).
+- New game: Arc the Lad for the PlayStation (every character's level, experience, HP, MP and stats, items and artifacts).
+- New game: Medal of Honor for the PlayStation (medals, secret codes and the shooting records).
+- New game: Covert Ops: Nuclear Dawn for the PlayStation (health, and the items carried and in the item box).
+- New game: Jade Cocoon for the PlayStation (money, empty cocoons, HP and stats, and every minion's HP and MP).
+- New game: Vigilante 8: 2nd Offense for the PlayStation (the acceleration, speed, armor and target avoidance of every driver's car).
+- New game: Omega Boost for the PlayStation (the zones and boost levels unlocked).
+- New game: C-12: Final Resistance for the PlayStation (health, shield and the ammo of every weapon).
+- New game: Bugs Bunny & Taz: Time Busters for the PlayStation (carrots, and the gears, Acme boxes, boss tokens and characters of every level).
+- New game: Ace Combat 2 for the PlayStation (money and the aircraft owned in every slot).
+- New game: King's Field for the PlayStation (HP, MP, weapons, armor, accessories and items).
+- New game: Suikoden for the PlayStation (potch, and every character's level, experience, HP, stats and weapon level).
+- New game: Breath of Fire IV for the PlayStation (Zenny, each character's level, experience, HP, AP and stats, and the items, weapons, armor and accessories in the bag).
+- New game: Dino Crisis 2 for the PlayStation (health, extinction points, ammo and items).
+- New game: Galerians for the PlayStation (HP, AP, power level and the drugs carried).
 - Jak and Daxter, Jak II, Jak 3 and Sly Cooper and the Thievius Raccoonus: PS Vita saves open too.
 - Trails from Zero: Switch saves open too.
 - Skies of Arcadia and Skies of Arcadia Legends: unused placeholder entries are no longer listed.

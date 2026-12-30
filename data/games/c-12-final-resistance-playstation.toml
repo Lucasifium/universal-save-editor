@@ -1,0 +1,23 @@
+name = "C-12: Final Resistance (PlayStation)"
+tab = "Player"
+accent = [80, 120, 140]
+kind = "C-12: Final Resistance save"
+markers = ["/Player/Health", "/Ammo/RV 40"]
+subtitle = "A PlayStation save, on a memory card or exported as a single file. You can change health, shield and the ammo of every weapon."
+tiles = [
+    ["Health", "/Player/Health"],
+    ["Shield", "/Player/Shield"],
+]
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Health", "/Player/Health"],
+    ["Shield", "/Player/Shield"],
+]
+
+[[tables]]
+title = "Ammo"
+path = "/Ammo"
+name = []
+cols = [["Amount", ""]]

@@ -1,0 +1,9 @@
+!kind|Covert Ops: Nuclear Dawn save
+!size|2000
+!is|4|826d82958283828c828582818292826382818297828e
+!sum|u8|u8|200|1fff|1fff
+!not|302|u16
+!le|302|u16|4096
+Player>Health|302|u16|1..4096
+&Items|35c|2|8|#|1|u8|0|u8|1..199
+&Item box|370|2|32|#|1|u8|0|u8|1..199
