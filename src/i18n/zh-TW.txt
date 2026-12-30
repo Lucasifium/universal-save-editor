@@ -22298,7 +22298,7 @@ Slime keys
 = 史萊姆鑰匙
 
 Slot 1
-= 槽位1
+= 存檔位 1
 
 Slot 1: Bubblegloop Swamp jiggies
 = 存檔位 1: Bubblegloop Swamp的Jiggy
@@ -22355,7 +22355,7 @@ Slot 1: weapons
 = 存檔位 1: 武器
 
 Slot 2
-= 槽位2
+= 存檔位 2
 
 Slot 2: Bubblegloop Swamp jiggies
 = 存檔位 2: Bubblegloop Swamp的Jiggy
@@ -22412,7 +22412,7 @@ Slot 2: weapons
 = 存檔位 2: 武器
 
 Slot 3
-= 槽位3
+= 存檔位 3
 
 Slot 3: Bubblegloop Swamp jiggies
 = 存檔位 3: Bubblegloop Swamp的Jiggy
@@ -22469,7 +22469,7 @@ Slot 3: weapons
 = 存檔位 3: 武器
 
 Slot 4
-= 槽位4
+= 存檔位 4
 
 Slot 4: cheats
 = 存檔位 4: 作弊
@@ -22481,16 +22481,16 @@ Slot 4: options
 = 存檔位 4: 選項
 
 Slot 5
-= 槽位5
+= 存檔位 5
 
 Slot 6
-= 槽位6
+= 存檔位 6
 
 Slot 7
-= 槽位7
+= 存檔位 7
 
 Slot 8
-= 槽位8
+= 存檔位 8
 
 Slot points
 = 槽位點數
@@ -82774,3 +82774,24 @@ Sled
 
 Mirror
 = 鏡子
+
+More karts, first set
+= 更多卡丁車，第一組
+
+More karts, second set
+= 更多卡丁車，第二組
+
+All 36 karts
+= 全部36輛卡丁車
+
+Wizard staff
+= 法杖
+
+Sense of balance
+= 平衡性
+
+Can be played
+= 可遊玩
+
+Won, perfect
+= 完美通關

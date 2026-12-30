@@ -11,7 +11,7 @@ Items>Exp. Points x1.5|d2|u16:7:7|0..99
 Items>Mega Start|d3|u16:7:7|0..99
 Items>Complexity -1|d4|u16:7:7|0..99
 Items>Disruption Delay|d5|u16:7:7|0..99
-Items>Attack Power ↑|d6|u16:7:7|0..99
+Items>Attack Power +|d6|u16:7:7|0..99
 Enhancements>Mega Speedup|2d4c|u8:1:7|0..99
 Enhancements>Raise Max Level|2d4d|u8:1:7|0..99
 Enhancements>Level Up|2d4e|u8:1:7|0..99

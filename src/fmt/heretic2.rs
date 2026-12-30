@@ -13,7 +13,7 @@ const SMALLEST: usize = 0x2b30;
 const ITEMS: usize = 0x22e0;
 
 const WEAPONS: [(&str, usize); 8] = [
-    (tx("Staff"), 3),
+    (tx("Wizard staff"), 3),
     (tx("Flying Fist"), 4),
     (tx("Hellstaff"), 5),
     (tx("Magic missiles"), 6),
@@ -91,7 +91,7 @@ mod tests {
         doc.set("/Mana and ammo/Hellstaff ammo", 200.into()).unwrap();
         assert!(doc.set("/Mana and ammo/Phoenix Bow arrows", 21.into()).is_err());
         doc.set("/Spells/Meteor Swarm/Owned", true.into()).unwrap();
-        doc.set("/Weapons/Staff/Owned", false.into()).unwrap();
+        doc.set("/Weapons/Wizard staff/Owned", false.into()).unwrap();
         let new = doc.to_bytes().unwrap();
         assert_eq!((new[0x2328], new[0x2348], new[0x2324], new[item(3)]), (100, 200, 1, 0));
         assert!(!looks(&d[1..]));

@@ -65,7 +65,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for (i, (name, staff, weapon, at)) in players(d).ok_or(ODD)?.into_iter().enumerate() {
         let who = format!("{} {}", tx("Player"), i + 1);
         b.info(&["Players", &who, tx("Name")], name);
-        b.info(&["Players", &who, tx("Staff")], spaced(staff.trim_start_matches("staff_")));
+        b.info(&["Players", &who, tx("Wizard staff")], spaced(staff.trim_start_matches("staff_")));
         b.info(&["Players", &who, tx("Weapon")], spaced(weapon.trim_start_matches("weapon_")));
         for (bit, magick) in (1..).zip(MAGICKS) {
             b.tick(&["Magicks", magick, &who], at, Kind::U32, bit);
