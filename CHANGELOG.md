@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Fixed: saves of other Ubisoft Connect games were listed as Avatar: Frontiers of Pandora. Far Cry 3, 5, 6, New Dawn and Primal, and Assassin's Creed Valhalla, Mirage and Shadows are listed by name now, and saves of any other Ubisoft game have an entry of their own.
+
 ## 1.2.0
 
 > Over a thousand more games

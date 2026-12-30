@@ -2971,7 +2971,7 @@ mod tests {
     use super::*;
 
     /// Engines, stores and memory cards, which hold games of every kind, and one quiz game.
-    const NO_GENRE: [&str; 16] = [
+    const NO_GENRE: [&str; 17] = [
         "Flash and AIR games (.sol saves)",
         "Naninovel games",
         "OpenFL and HaxeFlixel games (Haxe saves)",
@@ -2983,6 +2983,7 @@ mod tests {
         "RPG Maker XP games",
         "Twine games (SugarCube)",
         "TyranoScript and TyranoBuilder games",
+        "Ubisoft Connect saves (any other game)",
         "Unity games (PlayerPrefs)",
         "Xbox app / PC Game Pass saves (any game)",
         "PlayStation memory cards (emulators)",
