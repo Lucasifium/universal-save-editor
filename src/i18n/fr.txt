@@ -85796,3 +85796,15 @@ Game screen: every team's results
 
 You can change every team's results.
 = Modifiable : résultats de chaque équipe.
+
+Easy, special mode
+= Facile, mode spécial
+
+Normal, special mode
+= Normal, mode spécial
+
+Hard, special mode
+= Difficile, mode spécial
+
+Universe
+= Univers

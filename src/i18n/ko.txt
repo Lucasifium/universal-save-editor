@@ -85765,3 +85765,15 @@ Game screen: every team's results
 
 You can change every team's results.
 = 바꿀 수 있는 값: 각 팀의 전적.
+
+Easy, special mode
+= 쉬움(스페셜 모드)
+
+Normal, special mode
+= 보통(스페셜 모드)
+
+Hard, special mode
+= 어려움(스페셜 모드)
+
+Universe
+= 유니버스
