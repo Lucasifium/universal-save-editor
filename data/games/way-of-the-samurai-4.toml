@@ -16,8 +16,22 @@ rows = [
     ["Money box", "/Samurai/Money box"],
     ["Samurai points", "/Samurai/Samurai points"],
     ["Health", "/Samurai/Health"],
+    ["Max health", "/Samurai/Max health"],
     ["Vitality", "/Samurai/Vitality"],
+    ["Max vitality", "/Samurai/Max vitality"],
+    ["Soul", "/Samurai/Soul"],
+    ["Max soul", "/Samurai/Max soul"],
 ]
+
+[[lists]]
+title = "Ore"
+path = "/Ore"
+shape = "map"
+
+[lists.max]
+ids = ["Scrap Metal", "Ground Metal", "Dojima Steel"]
+cap = 999
+about = "Sets the Scrap Metal, Ground Metal and Dojima Steel you already have to 999. Hihiirokane is left alone."
 
 [[lists]]
 title = "Items carried"

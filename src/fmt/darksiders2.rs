@@ -19,6 +19,13 @@ const WORLD: &[u8] = b"\x08\0z0_world";
 const TO_WORLD: usize = 42;
 const PLACES: std::ops::Range<usize> = 0x40..0x400;
 
+/// The skill points left to spend, counted from the gilt.
+const TO_SKILL_POINTS: usize = 20;
+/// The published codes for the PlayStation 3 game set these.
+const MOST_SKILL_POINTS: i64 = 99;
+const MOST_STONES: i64 = 255;
+const STONES: [(&str, &[u8]); 3] = [("Stones of Power", b"_enchantment_stone_red"), ("Stones of Mystics", b"_enchantment_stone_blue"), ("Stones of Resistance", b"_enchantment_stone_gold")];
+
 const MOST_GILT: i64 = 9_999_999;
 /// The coins Death holds are the entries of this part of the inventory, one each; their number follows.
 const COINS: &[u8] = b"\x12\0BoatmanCoinSpecial\xE8\x03\0\0";
@@ -146,6 +153,13 @@ fn read(b: &mut Builder, slot: Option<&str>, d: &[u8], from: usize) -> Result<()
             b.ranged(&path(slot, "Hero", shown), from + at, Kind::I32, 0, MOST_POTIONS);
         }
     }
+    let points = purse + TO_SKILL_POINTS;
+    b.ranged(&path(slot, "Hero", "Skill points"), from + points, Kind::I32, 0, MOST_SKILL_POINTS.max(u32_at(d, points).map_or(0, i64::from)));
+    for (shown, id) in STONES {
+        if let Some(at) = only(d, id).map(|at| at + id.len() + TO_COUNT).filter(|at| u32_at(d, *at).is_some_and(|n| (1..=MOST_STONES).contains(&i64::from(n)))) {
+            b.ranged(&path(slot, "Hero", shown), from + at, Kind::I32, 1, MOST_STONES);
+        }
+    }
     b.info(&path(slot, "Hero", "Level"), level);
     if slot.is_none() {
         let played = u32_at(d, PLAYED).unwrap_or(0);
@@ -191,7 +205,7 @@ mod tests {
         }
         d.extend(400f32.to_le_bytes());
         d.extend(300f32.to_le_bytes());
-        d.extend([0; 16]);
+        d.extend([4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]);
         text(&mut d, "z0_world0");
         d[0x46 + 13 + TO_WORLD] = 8;
         for (_, id) in POTIONS {
@@ -199,6 +213,9 @@ mod tests {
             d.extend([0; TO_COUNT]);
             d.extend(3u32.to_le_bytes());
         }
+        d.extend(STONES[1].1);
+        d.extend([0; TO_COUNT]);
+        d.extend(6u32.to_le_bytes());
         d.extend(COINS);
         d.extend(7u32.to_le_bytes());
         d.extend(SKILLS);
@@ -214,7 +231,7 @@ mod tests {
     fn coins_potions_and_skills_read_and_write() {
         let d = sample();
         let mut doc = parse(&d).unwrap();
-        assert_eq!(doc.view["Hero"], json!({"Gilt": 1500, "Boatman coins": 7, "Health potions": 3, "Wrath potions": 3, "Level": 12, "Hours played": 2.0}));
+        assert_eq!(doc.view["Hero"], json!({"Gilt": 1500, "Boatman coins": 7, "Health potions": 3, "Wrath potions": 3, "Skill points": 4, "Stones of Mystics": 6, "Level": 12, "Hours played": 2.0}));
         assert_eq!(doc.view["Skills"], json!({"Teleport Slash": 2, "Ice Crows": 1}));
         assert_eq!(doc.to_bytes().unwrap(), d);
         doc.set("/Hero/Gilt", json!(50_000)).unwrap();

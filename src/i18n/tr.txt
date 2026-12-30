@@ -38876,9 +38876,6 @@ Game screen: Candles of Hope (profile), Relics, torch and inventory (run.json), 
 Game screen: Chris or Jill, health, poison, ink ribbons used, the eight inventory slots and all 48 item box slots with item and quantity (Director's Cut saves too)
 = Oyun ekranı: Chris veya Jill, sağlık, zehir, kullanılan mürekkep şeritleri, sekiz envanter slotu ve eşya ile miktarıyla tüm 48 eşya kutusu slotu (Director's Cut kayıtları da)
 
-Game screen: Chuck's level, PP, money and the attack, speed, health, item-slot and throwing upgrades (with a button to max them); the CRC-32 is rewritten
-= Oyun ekranı: Chuck'ın seviyesi, PP'si, parası ile saldırı, hız, sağlık, eşya slotu ve fırlatma yükseltmeleri (hepsini azamiye çıkarmak için bir düğmeyle); CRC-32 yeniden yazılır
-
 Game screen: Clams, each friend's level, experience, heart and juice in Headspace and Faraway Town, and the count of every snack, toy, weapon and charm by name
 = Oyun ekranı: Clams, Headspace ve Faraway Town'daki her arkadaşın seviyesi, deneyimi, kalbi ve suyu ile her atıştırmalığın, oyuncağın, silahın ve tılsımın adıyla sayısı
 
@@ -46989,9 +46986,6 @@ dataNNNN.sav from Documents\Neptunia ReBirth1, with the dataNNNN.savslot next to
 # Ni no Kuni: Wrath of the White Witch Remastered
 Close the game first. Turn Steam Cloud sync off for the game, or the cloud copy may replace an edited save.
 = Önce oyunu kapatın. Oyun için Steam Cloud eşitlemesini kapatın, yoksa bulut kopyası düzenlenmiş kaydın yerini alabilir.
-
-Game screen: each character's and familiar's level, HP, MP and six stats
-= Oyun ekranı: her karakterin ve yoldaşın seviyesi, HP'si, MP'si ve altı istatistiği
 
 savedata00 and its slots from Steam\\userdata\\<account>\\798460\\remote. Each character's and familiar's level, HP, MP and six stats. Turn Steam Cloud off for the game before editing, and close the game first.
 = Steam\userdata\<hesap>\798460\remote içindeki savedata00 ve diğer yuvalar. Her karakterin ve yoldaşın seviyesi, HP'si, MP'si ve altı istatistiği. Düzenlemeden önce oyun için Steam Cloud'u kapatın ve oyunu kapatın.
@@ -56058,9 +56052,6 @@ Game screen: Psitanium, upgrade points, PSI Cards and Cores, Supply Chest Keys, 
 Raz
 = Raz
 
-Game screen: how many of each consumable you carry, up to 10, with your level and place shown
-= Oyun ekranı: taşıdığın her sarf malzemesinin sayısı, en çok 10; seviyen ve yer gösterilir
-
 Save Slot and Checkpoint files from Documents\\My Games\\South Park - The Stick of Truth\\save. The backpack holds up to 10 of each consumable. Names come from the item pictures, so a few read differently in the game. Close the game first.
 = Documents\My Games\South Park - The Stick of Truth\save içindeki Save Slot ve Checkpoint dosyaları. Çantaya her sarf malzemesinden en çok 10 tane sığar. Adlar eşya resimlerinden gelir, bu yüzden bazıları oyunda farklıdır. Önce oyunu kapatın.
 
@@ -56342,9 +56333,6 @@ Warmastered Edition: one file holds every slot. Original game: dssave*.dsav, one
 
 Wrath powers
 = Öfke güçleri
-
-Game screen: gilt, health and wrath potions, and the points in every skill Death has learned. Boatman coins are shown
-= Oyun ekranı: altın, sağlık ve öfke iksirleri ile Ölüm'ün öğrendiği her yeteneğin puanları. Kayıkçı paraları gösterilir
 
 dssave*.dsav, one file for each slot, from the original game or the Deathinitive Edition. Skills you have learned can hold up to three points. Close the game first.
 = dssave*.dsav, her yuva için bir dosya, orijinal oyundan ya da Deathinitive Edition'dan. Öğrenilen yetenekler en fazla üç puan alır. Önce oyunu kapatın.
@@ -56723,9 +56711,6 @@ Game screen: money, and each character's HP and SP
 
 sudeki.fish from a SAVESLOT folder. Money, and each character's HP and SP. Close the game first.
 = SAVESLOT klasöründeki sudeki.fish. Para ve her karakterin HP ile SP değeri. Önce oyunu kapat.
-
-Game screen: Batman's health and experience
-= Oyun ekranı: Batman'in sağlığı ve deneyimi
 
 Save0.sgd to Save3.sgd. Health and experience; the next upgrade comes when experience reaches the next level. Close the game first and let Steam Cloud finish.
 = Save0.sgd - Save3.sgd. Sağlık ve deneyim; deneyim sonraki seviyeye ulaşınca yeni geliştirme gelir. Önce oyunu kapat ve Steam Cloud'un bitmesini bekle.
@@ -57920,9 +57905,6 @@ Game screen: level, experience, free points, money, attributes and schools, also
 
 S4-DATA_<NN> (one file per slot) from Documents\\My Games\\Ghostlight Ltd\\Way of the Samurai 4. Money, samurai points, health and vitality, items, and every weapon's attack, durability and quality. Close the game first.
 = Documents\My Games\Ghostlight Ltd\Way of the Samurai 4 içindeki S4-DATA_<NN> (her yuva için bir dosya). Para, samuray puanları, sağlık ve canlılık, eşyalar ve her silahın saldırısı, dayanıklılığı ve kalitesi. Önce oyunu kapat.
-
-Game screen: money, samurai points, health and vitality, items, and every weapon's attack, durability and quality
-= Oyun ekranı: para, samuray puanları, sağlık ve canlılık, eşyalar ve her silahın saldırısı, dayanıklılığı ve kalitesi
 
 Sets every plain material to 99, the most the game lets you carry. Scores and notes are left alone.
 = Her sıradan malzemeyi 99 yapar, oyunda taşınabilecek en fazla miktar budur. Partisyonlara ve notalara dokunulmaz.
@@ -70608,9 +70590,6 @@ Passive skill experience
 Game screen: COAM, loghunt points and the best rank of each replay mission
 = Oyun ekranı: COAM, kayıt avı puanları ve tekrar oynanabilen her görevin en iyi derecesi
 
-Game screen: experience, level and difficulty
-= Oyun ekranı: deneyim, seviye ve zorluk
-
 Game screen: how the characters get along, what has happened in the story, the bonus points, everything in the Extras menu and the magazines you have read
 = Oyun ekranı: karakterlerin arası, hikâyede olanlar, bonus puanları, Ekstralar menüsünün tamamı ve okunan dergiler
 
@@ -78201,9 +78180,6 @@ Game screen: each character's level, experience, current HP and SP, the eight st
 Game screen: essence, the level, experience and stats of all four fighters, materials and food
 = Oyun ekranı: öz, dört savaşçının seviyesi, deneyimi ve özellikleri, malzemeler ve yiyecekler
 
-Game screen: gilt, health and wrath potions, and the points in every skill Death has learned, for every slot
-= Oyun ekranı: altın, sağlık ve gazap iksirleri ve Ölüm’ün öğrendiği her yeteneğin puanı, her yuva için
-
 Game screen: gold, Blood Shards, crafting materials and Greater Rift Keystones, apart for normal, Hardcore and seasonal heroes
 = Oyun ekranı: altın, kan parçaları, üretim malzemeleri ve büyük yarık anahtarları; normal, Hardcore ve sezon kahramanları için ayrı ayrı
 
@@ -78785,9 +78761,6 @@ Game screen: coins, jewels, hearts, items and enhancements
 
 Game screen: each Pokémon's level, with PM Tickets, battery charges and ingredients shown. Decrypted and encrypted again on save
 = Oyun ekranı: her Pokémon'un seviyesi; PM biletleri, pil şarjları ve malzemeler gösterilir. Kaydederken çözülür ve yeniden şifrelenir
-
-Game screen: each character's level, HP, MP and six stats, with the play time and place shown
-= Oyun ekranı: her karakterin seviyesi, canı, MP'si ve altı niteliği; oynama süresi ve yer gösterilir
 
 Game screen: lives and the level reached in each save slot, with lums and cages shown
 = Oyun ekranı: her kayıt yuvasındaki canlar ve ulaşılan bölüm; lum'lar ve kafesler gösterilir
@@ -86013,3 +85986,60 @@ dbxv.sav from Steam\\userdata\\<account>\\323470\\remote. Your characters and th
 
 Game screen: each custom character's level, experience, attribute points and the six attributes, and the bond with each master
 = Oyun ekranı: her özel karakterin seviyesi, deneyimi, nitelik puanları ve altı niteliği, ve her ustayla bağ
+
+Get every combo card
+= Tüm kombo kartlarını al
+
+Character bios
+= Karakter biyografileri
+
+Character trophies
+= Karakter kupaları
+
+Max soul
+= Azami ruh
+
+Money (cents)
+= Para (sent)
+
+Canadian money (cents)
+= Kanada parası (sent)
+
+Stones of Power
+= Güç taşları
+
+Stones of Mystics
+= Gizem taşları
+
+Stones of Resistance
+= Direnç taşları
+
+Sets every entry in this list to 1, which means found.
+= Bu listedeki her girdiyi 1 yapar, yani bulundu.
+
+Sets the Scrap Metal, Ground Metal and Dojima Steel you already have to 999. Hihiirokane is left alone.
+= Zaten sahip olduğun Scrap Metal, Ground Metal ve Dojima Steel miktarını 999 yapar. Hihiirokane değişmez.
+
+Game screen: Batman's health and experience, character bios, character trophies
+= Oyun ekranı: Batman'in sağlığı ve deneyimi, karakter biyografileri, karakter kupaları
+
+Game screen: experience, upgrade points, level and difficulty
+= Oyun ekranı: deneyim, yükseltme puanları, seviye ve zorluk
+
+Game screen: gilt, skill points, health and wrath potions, and the points in every skill Death has learned. Boatman coins are shown
+= Oyun ekranı: altın, yetenek puanları, sağlık ve öfke iksirleri ile Ölüm'ün öğrendiği her yeteneğin puanları. Kayıkçı paraları gösterilir
+
+Game screen: gilt, skill points, health and wrath potions, and the points in every skill Death has learned, for every slot
+= Oyun ekranı: altın, yetenek puanları, sağlık ve gazap iksirleri ve Ölüm’ün öğrendiği her yeteneğin puanı, her yuva için
+
+Game screen: combo cards, Chuck's level, PP, money and the attack, speed, health, item-slot and throwing upgrades (with a button to max them); the CRC-32 is rewritten
+= Oyun ekranı: kombo kartları, Chuck'ın seviyesi, PP'si, parası ile saldırı, hız, sağlık, eşya slotu ve fırlatma yükseltmeleri (hepsini azamiye çıkarmak için bir düğmeyle); CRC-32 yeniden yazılır
+
+Game screen: money, perk points, how many of each consumable you carry, up to 10, with your level and place shown
+= Oyun ekranı: para, avantaj puanları, taşıdığın her sarf malzemesinin sayısı, en çok 10; seviyen ve yer gösterilir
+
+Game screen: money, ore, samurai points, health and vitality, items, and every weapon's attack, durability and quality
+= Oyun ekranı: para, cevher, samuray puanları, sağlık ve canlılık, eşyalar ve her silahın saldırısı, dayanıklılığı ve kalitesi
+
+Game screen: guilders, casino coins, each character's and familiar's level, HP, MP and six stats
+= Oyun ekranı: guilder, kumarhane jetonları, her karakterin ve yoldaşın seviyesi, HP'si, MP'si ve altı istatistiği

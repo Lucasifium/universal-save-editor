@@ -9,12 +9,21 @@ tiles = [
     ["Location", "/Save/Location"],
 ]
 
+[[sections]]
+title = "Money"
+rows = [["Guilders", "/Save/Guilders"], ["Casino coins", "/Save/Casino coins"]]
+
 [[tables]]
 title = "Characters"
 path = "/Characters"
-cols = [["Level", "/Level"], ["HP", "/HP"], ["Max HP", "/Max HP"], ["MP", "/MP"], ["Max MP", "/Max MP"]]
+cols = [["Level", "/Level"], ["Experience", "/Experience"], ["HP", "/HP"], ["Max HP", "/Max HP"], ["MP", "/MP"], ["Max MP", "/Max MP"]]
 
 [[tables]]
 title = "Stats"
 path = "/Characters"
-cols = [["Physical attack", "/Physical attack"], ["Physical defense", "/Physical defense"], ["Trick", "/Trick"], ["Toughness", "/Toughness"], ["Speed", "/Speed"], ["Skill", "/Skill"]]
+cols = [["Attack", "/Attack"], ["Defense", "/Defense"], ["Magic attack", "/Magic attack"], ["Magic defense", "/Magic defense"], ["Accuracy", "/Accuracy"], ["Evasion", "/Evasion"]]
+
+[[tables]]
+title = "Familiars"
+path = "/Familiars"
+cols = [["Level", "/Level"], ["Bond", "/Familiarity"], ["Experience", "/Experience"], ["Attack", "/Attack"], ["Defense", "/Defense"], ["Magic attack", "/Magic attack"], ["Magic defense", "/Magic defense"], ["Accuracy", "/Accuracy"], ["Evasion", "/Evasion"]]

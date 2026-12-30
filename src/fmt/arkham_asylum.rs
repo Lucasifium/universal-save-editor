@@ -1,7 +1,8 @@
 //! Batman: Arkham Asylum (PC) saves (`Save0.sgd`): two big-endian sizes, then two parts packed
 //! with LZO1X in runs of 128 KiB. The first part holds the challenge scores. The second is the story:
-//! the loaded maps, thousands of flags by name, then the player. Only the runs that change are packed
-//! again.
+//! the loaded maps, thousands of flags by name, then the player. It ends with a flag for each
+//! character's bio and trophy (placed by the PlayStation 3 codes in apollo-patches, GPL-3.0). Only the
+//! runs that change are packed again.
 
 use super::bytes::size_be_at;
 use super::fields::{Builder, Checksum, Kind};
@@ -15,6 +16,8 @@ const HEAD: usize = 24;
 /// Health, upgrades bought, seconds played, experience, the experience this level started at,
 /// the experience of the next one, and the level.
 const PLAYER: usize = 28;
+/// Each list: the name of its entries, how many there are, and how far its flags are from the end.
+const FOUND: [(&str, &str, usize, usize); 2] = [("Character bios", "Bio", 42, 0x108), ("Character trophies", "Trophy", 20, 0x5C)];
 
 /// One packed run of up to 128 KiB: its bytes in the file and its unpacked size.
 type Run = (std::ops::Range<usize>, usize);
@@ -93,12 +96,9 @@ fn put(outer: &[u8], inner: &[u8]) -> Vec<u8> {
 fn repack(outer: &[u8], inner: &[u8]) -> Option<Vec<u8>> {
     let (runs, end) = story(outer)?;
     let old = unpack(outer, &runs)?;
-    let at = player(&old)?;
-    let mut new = old.clone();
-    new[at..at + PLAYER].copy_from_slice(inner);
     let start = runs[0].0.start - HEAD;
     let mut out = outer[..start].to_vec();
-    for ((range, _), (a, b)) in runs.iter().zip(old.chunks(BLOCK).zip(new.chunks(BLOCK))) {
+    for ((range, _), (a, b)) in runs.iter().zip(old.chunks(BLOCK).zip(inner.chunks(BLOCK))) {
         if a == b {
             out.extend(&outer[range.start - HEAD..range.end]);
             continue;
@@ -120,17 +120,27 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let (runs, _) = story(d).ok_or(bad)?;
     let story = unpack(d, &runs).ok_or(bad)?;
     let at = player(&story).ok_or(bad)?;
-    let inner = &story[at..at + PLAYER];
-    let whole = |i: usize| f32::from_be_bytes(inner[i..i + 4].try_into().unwrap()) as i64;
-    let mut b = Builder::new(inner);
+    let me = &story[at..at + PLAYER];
+    let whole = |i: usize| f32::from_be_bytes(me[i..i + 4].try_into().unwrap()) as i64;
+    let mut b = Builder::new(&story);
     b.big_endian = true;
     b.inside(d, put);
-    b.ranged(&["Batman", "Health"], 0, Kind::U32, 1, 200);
+    b.ranged(&["Batman", "Health"], at, Kind::U32, 1, 200);
     // Never below what the level already took.
-    b.ranged(&["Batman", "Experience"], 12, Kind::F32Int, whole(16), 99_999);
+    b.ranged(&["Batman", "Experience"], at + 12, Kind::F32Int, whole(16), 99_999);
     b.info(&["Batman", "Experience for the next level"], whole(20));
     b.info(&["Batman", "Level"], whole(24));
     b.info(&["Batman", "Minutes played"], whole(8) / 60);
+    for (list, entry, many, from_end) in FOUND {
+        let Some(first) = story.len().checked_sub(from_end).filter(|&f| f >= at + PLAYER + 4) else { continue };
+        let flags = || (0..many).map(|i| first + 4 * i);
+        // How many flags there are stands in front of them.
+        if size_be_at(&story, first - 4) == Some(many) && flags().all(|f| size_be_at(&story, f).is_some_and(|n| n < 2)) {
+            for (i, f) in flags().enumerate() {
+                b.ranged(&[list, &format!("{entry} {}", i + 1)], f, Kind::U32, 0, 1);
+            }
+        }
+    }
     Ok(b.finish(KIND, Checksum::None))
 }
 
@@ -165,6 +175,11 @@ mod tests {
         s.extend([num(162), num(2)].concat());
         [3461.25f32, 4695.0, 4000.0, 6500.0, 2.0].iter().for_each(|v| s.extend(v.to_be_bytes()));
         s.extend([7; 900]);
+        for many in [42, 20] {
+            s.extend(num(many));
+            (0..many).for_each(|i| s.extend(num(u32::from(i % 3 == 0))));
+        }
+        s.extend([0; 12]);
         let (scores, story) = (pack(&[5; 1880]), pack(&s));
         [&num(scores.len() as u32)[..], &num(story.len() as u32), &scores, &story].concat()
     }
@@ -176,6 +191,9 @@ mod tests {
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
         assert_eq!(doc.view.pointer("/Batman/Level").unwrap(), 2);
+        assert_eq!(doc.view["Character bios"].as_object().unwrap().len(), 42);
+        assert_eq!((&doc.view["Character trophies"]["Trophy 1"], &doc.view["Character trophies"]["Trophy 20"]), (&1.into(), &0.into()));
+        doc.set("/Character trophies/Trophy 20", 1.into()).unwrap();
         doc.set("/Batman/Health", 200.into()).unwrap();
         doc.set("/Batman/Experience", 6400.into()).unwrap();
         let out = doc.to_bytes().unwrap();

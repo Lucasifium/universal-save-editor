@@ -1,5 +1,5 @@
 //! Way of the Samurai 4 (`S4-DATA_NN`). A plain file of one size with no checksum: money, the
-//! player, what is carried and stored, and one record per weapon with the name the game gives it.
+//! player (its meters as named by the PlayStation 3 codes in apollo-patches, GPL-3.0), what is carried and stored, and one record per weapon with the name the game gives it.
 
 use super::bytes::le16_or_0;
 use super::fields::{Builder, Checksum, Kind};
@@ -10,6 +10,12 @@ const NAME: (usize, usize) = (0xDC, 32);
 const WEAPON: usize = 0xA0;
 /// (group, first record, places)
 const WEAPONS: [(&str, usize, usize); 3] = [("Carried", 0xA4C2, 3), ("Bag", 0xA6AA, 10), ("Cabinet", 0xACEE, 200)];
+/// Ore for the blacksmith, one place for each kind.
+const ORE: [(&str, u16); 4] = [("Scrap Metal", 0x29), ("Ground Metal", 0x2A), ("Dojima Steel", 0x2B), ("Hihiirokane", 0x2C)];
+/// The most a published code sets a meter to.
+const MOST_METER: i64 = 9999;
+const ORE_AT: usize = 0x5B90;
+const MOST_ORE: i64 = 999;
 const ITEMS: [(&str, usize, usize); 2] = [("Carried", 0x5B40, 10), ("Cabinet", 0x58C0, 80)];
 
 #[rustfmt::skip]
@@ -40,7 +46,7 @@ pub fn looks(d: &[u8]) -> bool {
     d.len() == LEN
         && d[..4] == [1, 0, 0, 0]
         && text(d, NAME.0, NAME.1).is_some()
-        // The body and vitality meters and their tops, as decimals.
+        // The health and vitality meters and their tops, as decimals.
         && [0x35A4, 0x35A8, 0x35AC, 0x35B0].iter().all(|&at| f32::from_bits(u32::from_le_bytes([d[at], d[at + 1], d[at + 2], d[at + 3]])).is_finite())
         && ITEMS.iter().all(|&(_, at, n)| (0..n).all(|i| le16_or_0(d, at + 8 * i) == 0xFFFF || le16_or_0(d, at + 8 * i) < 0x400))
 }
@@ -56,8 +62,15 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     b.ranged(&["Samurai", "Money"], 8, Kind::U32, 0, 99_999);
     b.ranged(&["Samurai", "Money box"], 12, Kind::U32, 0, 999_999);
     b.ranged(&["Samurai", "Samurai points"], 0xB3C, Kind::U32, 0, 999_999);
-    b.ranged(&["Samurai", "Vitality"], 0x35A4, Kind::F32, 0, 99_999);
-    b.ranged(&["Samurai", "Health"], 0x35A8, Kind::F32, 0, 99_999);
+    for (i, name) in ["Health", "Max health", "Vitality", "Max vitality", "Soul", "Max soul"].into_iter().enumerate() {
+        b.ranged(&["Samurai", name], 0x35A4 + 4 * i, Kind::F32, 0, MOST_METER);
+    }
+    for (name, id) in ORE {
+        // The kinds stand in the order they were found.
+        if let Some(at) = (0..ORE.len()).map(|i| ORE_AT + 8 * i).find(|&at| le16_or_0(d, at) == id && le16_or_0(d, at + 2) > 0) {
+            b.ranged(&["Ore", name], at + 2, Kind::U16, 1, MOST_ORE);
+        }
+    }
     for (group, first, places) in ITEMS {
         for i in 0..places {
             let at = first + 8 * i;
@@ -107,6 +120,8 @@ mod tests {
         for (_, at, n) in ITEMS {
             d[at..at + 8 * n].fill(0xFF);
         }
+        d[0x35AC..0x35B0].copy_from_slice(&776.9f32.to_le_bytes());
+        d[0x5B90..0x5BB0].copy_from_slice(&[0x29, 0, 35, 0, 0, 0, 0, 0, 0x2B, 0, 10, 0, 0, 0, 0, 0, 0xFF, 0xFF, 0, 0, 0, 0, 0, 0, 0xFF, 0xFF, 0, 0, 0, 0, 0, 0]);
         d[0x5B40..0x5B44].copy_from_slice(&[2, 0, 5, 0]);
         write(&mut d, 0xACEE + WEAPON + 48, "Dragon Claw");
         d[0xACEE + WEAPON + 22] = 25;
@@ -115,6 +130,9 @@ mod tests {
         assert_eq!(doc.view.pointer("/Items/Carried/1. Rice Ball").unwrap(), 5);
         assert_eq!(doc.view.pointer("/Weapons/Cabinet/2. Dragon Claw/Attack").unwrap(), 25);
         doc.set("/Weapons/Cabinet/2. Dragon Claw/Attack", 300.into()).unwrap();
+        assert_eq!(doc.view["Ore"], serde_json::json!({"Scrap Metal": 35, "Dojima Steel": 10}));
+        assert_eq!(doc.view["Samurai"]["Vitality"], 776.9);
+        doc.set("/Ore/Dojima Steel", 999.into()).unwrap();
         doc.set("/Samurai/Money", 99_999.into()).unwrap();
         assert!(doc.set("/Samurai/Money", 100_000.into()).is_err());
         let out = doc.to_bytes().unwrap();

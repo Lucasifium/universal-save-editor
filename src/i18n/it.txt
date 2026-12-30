@@ -38876,9 +38876,6 @@ Game screen: Candles of Hope (profile), Relics, torch and inventory (run.json), 
 Game screen: Chris or Jill, health, poison, ink ribbons used, the eight inventory slots and all 48 item box slots with item and quantity (Director's Cut saves too)
 = Schermata di gioco: Chris o Jill, salute, veleno, nastri d'inchiostro usati, gli otto slot dell'inventario e tutti i 48 slot del baule con oggetto e quantità (anche i salvataggi Director's Cut)
 
-Game screen: Chuck's level, PP, money and the attack, speed, health, item-slot and throwing upgrades (with a button to max them); the CRC-32 is rewritten
-= Schermata di gioco: livello, PP, denaro di Chuck e i potenziamenti di attacco, velocità, salute, slot oggetto e lancio (con un pulsante per portarli al massimo); il CRC-32 viene riscritto
-
 Game screen: Clams, each friend's level, experience, heart and juice in Headspace and Faraway Town, and the count of every snack, toy, weapon and charm by name
 = Schermata di gioco: Clams, livello, esperienza, cuore e succo di ogni amico in Headspace e Faraway Town, e il conteggio di ogni snack, giocattolo, arma e amuleto per nome
 
@@ -46992,9 +46989,6 @@ dataNNNN.sav from Documents\Neptunia ReBirth1, with the dataNNNN.savslot next to
 # Ni no Kuni: Wrath of the White Witch Remastered
 Close the game first. Turn Steam Cloud sync off for the game, or the cloud copy may replace an edited save.
 = Chiudi prima il gioco. Disattiva la sincronizzazione di Steam Cloud per il gioco, altrimenti la copia nel cloud può sostituire un salvataggio modificato.
-
-Game screen: each character's and familiar's level, HP, MP and six stats
-= Schermata di gioco: livello, PV, PM e sei statistiche di ogni personaggio e famiglio
 
 savedata00 and its slots from Steam\\userdata\\<account>\\798460\\remote. Each character's and familiar's level, HP, MP and six stats. Turn Steam Cloud off for the game before editing, and close the game first.
 = savedata00 e i suoi slot da Steam\userdata\<account>\798460\remote. Livello, PV, PM e sei statistiche di ogni personaggio e famiglio. Disattiva Steam Cloud per il gioco prima di modificare e chiudi il gioco.
@@ -56054,9 +56048,6 @@ Game screen: Psitanium, upgrade points, PSI Cards and Cores, Supply Chest Keys, 
 Raz
 = Raz
 
-Game screen: how many of each consumable you carry, up to 10, with your level and place shown
-= Schermata di gioco: quanti consumabili di ogni tipo porti, fino a 10; livello e luogo sono mostrati
-
 Save Slot and Checkpoint files from Documents\\My Games\\South Park - The Stick of Truth\\save. The backpack holds up to 10 of each consumable. Names come from the item pictures, so a few read differently in the game. Close the game first.
 = File Save Slot e Checkpoint da Documents\My Games\South Park - The Stick of Truth\save. Lo zaino contiene fino a 10 consumabili di ogni tipo. I nomi vengono dalle immagini degli oggetti, quindi alcuni nel gioco sono diversi. Chiudi prima il gioco.
 
@@ -56338,9 +56329,6 @@ Warmastered Edition: one file holds every slot. Original game: dssave*.dsav, one
 
 Wrath powers
 = Poteri dell'ira
-
-Game screen: gilt, health and wrath potions, and the points in every skill Death has learned. Boatman coins are shown
-= Schermata di gioco: oro, pozioni di salute e ira, e punti di ogni abilità appresa da Morte. Le monete del traghettatore sono mostrate
 
 dssave*.dsav, one file for each slot, from the original game or the Deathinitive Edition. Skills you have learned can hold up to three points. Close the game first.
 = dssave*.dsav, un file per slot, dal gioco originale o dalla Deathinitive Edition. Le abilità apprese possono avere fino a tre punti. Chiudi prima il gioco.
@@ -56728,9 +56716,6 @@ Game screen: money, and each character's HP and SP
 
 sudeki.fish from a SAVESLOT folder. Money, and each character's HP and SP. Close the game first.
 = sudeki.fish da una cartella SAVESLOT. Denaro, PV e PS di ogni personaggio. Chiudi prima il gioco.
-
-Game screen: Batman's health and experience
-= Schermata di gioco: salute ed esperienza di Batman
 
 Save0.sgd to Save3.sgd. Health and experience; the next upgrade comes when experience reaches the next level. Close the game first and let Steam Cloud finish.
 = Da Save0.sgd a Save3.sgd. Salute ed esperienza; il potenziamento successivo arriva quando l'esperienza raggiunge il livello successivo. Chiudi prima il gioco e lascia finire Steam Cloud.
@@ -57925,9 +57910,6 @@ Game screen: level, experience, free points, money, attributes and schools, also
 
 S4-DATA_<NN> (one file per slot) from Documents\\My Games\\Ghostlight Ltd\\Way of the Samurai 4. Money, samurai points, health and vitality, items, and every weapon's attack, durability and quality. Close the game first.
 = S4-DATA_<NN> (un file per slot) da Documents\My Games\Ghostlight Ltd\Way of the Samurai 4. Denaro, punti samurai, salute e vitalità, oggetti, e attacco, durabilità e qualità di ogni arma. Chiudi prima il gioco.
-
-Game screen: money, samurai points, health and vitality, items, and every weapon's attack, durability and quality
-= Schermata di gioco: denaro, punti samurai, salute e vitalità, oggetti, e attacco, durabilità e qualità di ogni arma
 
 Sets every plain material to 99, the most the game lets you carry. Scores and notes are left alone.
 = Porta ogni materiale comune a 99, il massimo che il gioco lascia portare. Spartiti e note restano invariati.
@@ -70613,9 +70595,6 @@ Passive skill experience
 Game screen: COAM, loghunt points and the best rank of each replay mission
 = Schermata di gioco: COAM, punti caccia ai log e il grado migliore di ogni missione rigiocabile
 
-Game screen: experience, level and difficulty
-= Schermata di gioco: esperienza, livello e difficoltà
-
 Game screen: how the characters get along, what has happened in the story, the bonus points, everything in the Extras menu and the magazines you have read
 = Schermata di gioco: i rapporti tra i personaggi, gli eventi della storia, i punti bonus, tutto il menu Extra e le riviste lette
 
@@ -78206,9 +78185,6 @@ Game screen: each character's level, experience, current HP and SP, the eight st
 Game screen: essence, the level, experience and stats of all four fighters, materials and food
 = Schermata di gioco: essenza, livello, esperienza e statistiche delle quattro combattenti, materiali e cibo
 
-Game screen: gilt, health and wrath potions, and the points in every skill Death has learned, for every slot
-= Schermata di gioco: oro, pozioni di salute e d’ira e i punti di ogni abilità imparata da Morte, per ogni slot
-
 Game screen: gold, Blood Shards, crafting materials and Greater Rift Keystones, apart for normal, Hardcore and seasonal heroes
 = Schermata di gioco: oro, frammenti di sangue, materiali da creazione e chiavi dei varchi maggiori, separati per eroi normali, Hardcore e stagionali
 
@@ -78790,9 +78766,6 @@ Game screen: coins, jewels, hearts, items and enhancements
 
 Game screen: each Pokémon's level, with PM Tickets, battery charges and ingredients shown. Decrypted and encrypted again on save
 = Schermata di gioco: il livello di ogni Pokémon, con biglietti PM, cariche della batteria e ingredienti mostrati. Decifrato e cifrato di nuovo al salvataggio
-
-Game screen: each character's level, HP, MP and six stats, with the play time and place shown
-= Schermata di gioco: livello, PS, PM e sei statistiche di ogni personaggio, con tempo di gioco e luogo mostrati
 
 Game screen: lives and the level reached in each save slot, with lums and cages shown
 = Schermata di gioco: vite e livello raggiunto in ogni slot, con lum e gabbie mostrati
@@ -86018,3 +85991,60 @@ dbxv.sav from Steam\\userdata\\<account>\\323470\\remote. Your characters and th
 
 Game screen: each custom character's level, experience, attribute points and the six attributes, and the bond with each master
 = Schermata di gioco: livello, esperienza, punti attributo e i sei attributi di ogni personaggio personalizzato, e il legame con ogni maestro
+
+Get every combo card
+= Ottieni tutte le carte combo
+
+Character bios
+= Biografie dei personaggi
+
+Character trophies
+= Trofei dei personaggi
+
+Max soul
+= Anima massima
+
+Money (cents)
+= Denaro (centesimi)
+
+Canadian money (cents)
+= Denaro canadese (centesimi)
+
+Stones of Power
+= Pietre del potere
+
+Stones of Mystics
+= Pietre dei mistici
+
+Stones of Resistance
+= Pietre della resistenza
+
+Sets every entry in this list to 1, which means found.
+= Imposta a 1 ogni voce di questa lista, cioè trovata.
+
+Sets the Scrap Metal, Ground Metal and Dojima Steel you already have to 999. Hihiirokane is left alone.
+= Porta a 999 Scrap Metal, Ground Metal e Dojima Steel che hai già. Hihiirokane non cambia.
+
+Game screen: Batman's health and experience, character bios, character trophies
+= Schermata di gioco: salute ed esperienza di Batman, biografie dei personaggi, trofei dei personaggi
+
+Game screen: experience, upgrade points, level and difficulty
+= Schermata di gioco: esperienza, punti potenziamento, livello e difficoltà
+
+Game screen: gilt, skill points, health and wrath potions, and the points in every skill Death has learned. Boatman coins are shown
+= Schermata di gioco: oro, punti abilità, pozioni di salute e ira, e punti di ogni abilità appresa da Morte. Le monete del traghettatore sono mostrate
+
+Game screen: gilt, skill points, health and wrath potions, and the points in every skill Death has learned, for every slot
+= Schermata di gioco: oro, punti abilità, pozioni di salute e d’ira e i punti di ogni abilità imparata da Morte, per ogni slot
+
+Game screen: combo cards, Chuck's level, PP, money and the attack, speed, health, item-slot and throwing upgrades (with a button to max them); the CRC-32 is rewritten
+= Schermata di gioco: carte combo, livello, PP, denaro di Chuck e i potenziamenti di attacco, velocità, salute, slot oggetto e lancio (con un pulsante per portarli al massimo); il CRC-32 viene riscritto
+
+Game screen: money, perk points, how many of each consumable you carry, up to 10, with your level and place shown
+= Schermata di gioco: denaro, punti vantaggio, quanti consumabili di ogni tipo porti, fino a 10; livello e luogo sono mostrati
+
+Game screen: money, ore, samurai points, health and vitality, items, and every weapon's attack, durability and quality
+= Schermata di gioco: denaro, minerale, punti samurai, salute e vitalità, oggetti, e attacco, durabilità e qualità di ogni arma
+
+Game screen: guilders, casino coins, each character's and familiar's level, HP, MP and six stats
+= Schermata di gioco: fiorini, gettoni del casinò, livello, PV, PM e sei statistiche di ogni personaggio e famiglio

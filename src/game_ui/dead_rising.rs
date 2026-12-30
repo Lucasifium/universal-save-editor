@@ -3,7 +3,7 @@
 
 use crate::i18n::{tr, trf};
 use super::{hero, panel, GameCtx};
-use crate::fmt::dead_rising::{DR1_ALL_SKILLS, DR2_STAT_NAMES, KIND_OTR};
+use crate::fmt::dead_rising::{DR1_ALL_SKILLS, DR2_CARDS, DR2_STAT_NAMES, KIND_OTR};
 use eframe::egui::{Color32, Ui};
 use serde_json::Value;
 
@@ -63,6 +63,15 @@ pub fn dead_rising2(ui: &mut Ui, cx: &mut GameCtx) {
             for (k, _, hi) in DR2_STAT_NAMES {
                 if k != "PP" && k != "Money" {
                     cx.set(&p(k), Value::from(hi));
+                }
+            }
+        }
+        let cards: Vec<String> = (1..=DR2_CARDS).map(|i| p(&format!("Combo card flags/{i}"))).collect();
+        if cx.can_edit(&cards[0]) {
+            let missing: Vec<&String> = cards.iter().filter(|c| cx.int(c) == Some(0)).collect();
+            if ui.add_enabled(!missing.is_empty(), eframe::egui::Button::new(tr("Get every combo card"))).clicked() {
+                for c in missing {
+                    cx.set(c, Value::from(1));
                 }
             }
         }
