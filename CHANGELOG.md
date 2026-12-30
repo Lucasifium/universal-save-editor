@@ -50,6 +50,7 @@
 - CyberMage: Darklight Awakening: ammunition can be changed, up to the most the save itself allows.
 - Fixed: a Tomb Raider II save from the PlayStation didn't open any more after every level and weapon was switched off.
 - Fixed: the save folders of The Grinch 2: Saving Christmas and The Grinch: Christmas Adventures.
+- Fixed: the items in Laura Bow in The Dagger of Amon Ra were missing, so nothing in the save could be changed.
 
 ## 1.2.0
 

@@ -172,42 +172,42 @@ const SQ4: [(&str, &str); 16] = [
 ];
 
 const LB2: [(&str, &str); 36] = [
-    ("Coupon", "Coupon"),
-    ("Claim Ticket", "Claim ticket"),
-    ("Notebook", "Notebook"),
-    ("Sandwich", "Sandwich"),
-    ("Baseball", "Baseball"),
-    ("Desk Key", "Desk key"),
-    ("Press Pass", "Press pass"),
-    ("Pocket Watch", "Pocket watch"),
-    ("Skeleton Key", "Skeleton key"),
-    ("Meat", "Meat"),
-    ("Wire Cutters", "Wire cutters"),
-    ("Dagger of Ra", "Dagger of Ra"),
-    ("Work Boot", "Work boot"),
-    ("Smelling Salts", "Smelling salts"),
-    ("Snake Oil", "Snake oil"),
-    ("Lantern", "Lantern"),
-    ("Cheese", "Cheese"),
-    ("Garter", "Garter"),
-    ("Dinosaur Bone", "Dinosaur bone"),
-    ("Snake Lasso", "Snake lasso"),
-    ("Ankh Medallion", "Ankh Medallion"),
-    ("Pippin's Notepad", "Pippin's Notepad"),
-    ("Magnifying Glass", "Magnifying glass"),
-    ("Light Bulb", "Light bulb"),
-    ("Watney's File", "Watney's File"),
-    ("Animal Hairs", "Animal hairs"),
-    ("Bifocals", "Bifocals"),
-    ("Red Hair", "Red hair"),
-    ("Water Glass", "Water glass"),
-    ("Carbon Paper", "Carbon paper"),
-    ("Yvette's Shoe", "Yvette's Shoe"),
-    ("Grapes", "Grapes"),
-    ("Evening Gown", "Evening gown"),
-    ("Charcoal", "Charcoal"),
-    ("Wire", "Wire"),
-    ("Mummy", "Mummy"),
+    ("coupon", "Coupon"),
+    ("claimTicket", "Claim ticket"),
+    ("notebook", "Notebook"),
+    ("sandwich", "Sandwich"),
+    ("baseball", "Baseball"),
+    ("deskKey", "Desk key"),
+    ("pressPass", "Press pass"),
+    ("pocketWatch", "Pocket watch"),
+    ("skeletonKey", "Skeleton key"),
+    ("meat", "Meat"),
+    ("wireCutters", "Wire cutters"),
+    ("daggerOfRa", "Dagger of Ra"),
+    ("workBoot", "Work boot"),
+    ("smellingSalts", "Smelling salts"),
+    ("snakeOil", "Snake oil"),
+    ("lantern", "Lantern"),
+    ("cheese", "Cheese"),
+    ("garter", "Garter"),
+    ("dinoBone", "Dinosaur bone"),
+    ("snakeLasso", "Snake lasso"),
+    ("ankhMedallion", "Ankh Medallion"),
+    ("pippin'sPad", "Pippin's Notepad"),
+    ("magnifier", "Magnifying glass"),
+    ("lightBulb", "Light bulb"),
+    ("watney'sFile", "Watney's File"),
+    ("warthogHairs", "Animal hairs"),
+    ("bifocals", "Bifocals"),
+    ("redHair", "Red hair"),
+    ("waterGlass", "Water glass"),
+    ("carbonPaper", "Carbon paper"),
+    ("yvette'sShoe", "Yvette's Shoe"),
+    ("grapes", "Grapes"),
+    ("eveningGown", "Evening gown"),
+    ("charcoal", "Charcoal"),
+    ("wire", "Wire"),
+    ("mummy", "Mummy"),
 ];
 
 const SQ5: [(&str, &str); 23] = [
@@ -362,10 +362,17 @@ mod tests {
         }
     }
 
+    /// Saves call the items by the names in the game's scripts, never by the names shown.
+    #[test]
+    fn items_have_the_names_of_the_scripts() {
+        assert!(LB2.iter().all(|(object, _)| object.starts_with(|c: char| c.is_ascii_lowercase()) && !object.contains(' ')));
+    }
+
     #[test]
     fn runs_of_edits_hold() {
         crate::edit_fuzz::edits_hold("KQ6SG.000", &sample(&GAMES[2], LATE), 20);
         crate::edit_fuzz::edits_hold("SQ4SG.000", &sample(&GAMES[0], EARLY), 20);
+        crate::edit_fuzz::edits_hold("LB2SG.000", &sample(&GAMES[1], LATE), 20);
     }
 
     #[test]
