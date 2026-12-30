@@ -27,7 +27,7 @@ const SHOWN_PARTY: usize = 0x21E;
 const SHOWN_STRIDE: usize = 0x2E;
 const SHOWN: std::ops::Range<usize> = 0x200..0x2C4;
 const LAST: usize = 0x1FFF;
-const NAMES: [&str; 5] = ["Bartz", "Reina", "Galuf", "Faris", "Krile"];
+pub(super) const NAMES: [&str; 5] = ["Bartz", "Reina", "Galuf", "Faris", "Krile"];
 const JOBS: [&str; 22] = [
     "Knight", "Monk", "Thief", "Lancer", "Ninja", "Samurai", "Berserker", "Hunter", "Sorcerer", "White Mage", "Black Mage", "Time Mage", "Summoner", "Blue Mage", "Red Mage", "Trainer", "Chemist", "Geomancer",
     "Bard", "Dancer", "Mime", "Bare",
@@ -42,7 +42,7 @@ const ARMOR: [usize; 5] = [0xB9, 0xBB, 0xBF, 0xC8, 0xCF];
 const RELICS: [usize; 21] = [0xAF, 0xB0, 0xB1, 0xB2, 0xB3, 0xB4, 0xB5, 0xB6, 0xB7, 0xB8, 0xBA, 0xBC, 0xBD, 0xBE, 0xC0, 0xC1, 0xC2, 0xC5, 0xC9, 0xCA, 0xD0];
 /// By number; the empty ones are not used.
 #[rustfmt::skip]
-const ITEM_NAMES: [&str; 255] = [
+pub(super) const ITEM_NAMES: [&str; 255] = [
     "", "", "Knife", "Dirk", "Mythril Knife", "Ninja Knife", "Mage Slasher", "Hunting Knife", "Cluster", "Halcyon Blade",
     "Air Lancet", "Assassin", "Sasuke", "Broadsword", "Long Sword", "Mythril Sword", "Coral Sword", "Ancient Sword", "Regal Cutlass", "Half Moon",
     "Defender", "Excalibur", "Ragnarok", "Javelin", "Spear", "Mythril Pike", "Trident", "Wind Lance", "Partisan", "Short Spear",
@@ -86,7 +86,7 @@ pub fn looks_like(d: &[u8]) -> bool {
 }
 
 /// The items in `ids` with a name, and an empty place, which has the number `none`.
-fn choices(none: u64, ids: impl Iterator<Item = usize>) -> Choices {
+pub(super) fn choices(none: u64, ids: impl Iterator<Item = usize>) -> Choices {
     let mut v = vec![("(empty)".to_string(), none)];
     v.extend(ids.filter(|i| !ITEM_NAMES[*i].is_empty()).map(|i| (ITEM_NAMES[i].to_string(), i as u64)));
     Choices::new(&v)

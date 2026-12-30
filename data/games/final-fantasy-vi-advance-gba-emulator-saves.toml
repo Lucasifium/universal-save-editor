@@ -1,0 +1,43 @@
+name = "Final Fantasy VI Advance (GBA, emulator saves)"
+tab = "Party"
+accent = [70, 80, 170]
+kind = "Final Fantasy VI Advance save"
+markers = ["/Info/Slots in use"]
+subtitle = "A Game Boy Advance save from an emulator or a cartridge."
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Gil", "/Slot 1/Gil"],
+]
+
+[[tables]]
+title = "Slot 1: characters"
+path = "/Slot 1/Party"
+name = []
+cols = [["Level", "/Level"], ["Experience", "/Experience"], ["HP", "/HP"], ["Max HP", "/Max HP"], ["MP", "/MP"], ["Max MP", "/Max MP"]]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Gil", "/Slot 2/Gil"],
+]
+
+[[tables]]
+title = "Slot 2: characters"
+path = "/Slot 2/Party"
+name = []
+cols = [["Level", "/Level"], ["Experience", "/Experience"], ["HP", "/HP"], ["Max HP", "/Max HP"], ["MP", "/MP"], ["Max MP", "/Max MP"]]
+
+[[sections]]
+title = "Slot 3"
+rows = [
+    ["Gil", "/Slot 3/Gil"],
+]
+
+[[tables]]
+title = "Slot 3: characters"
+path = "/Slot 3/Party"
+name = []
+cols = [["Level", "/Level"], ["Experience", "/Experience"], ["HP", "/HP"], ["Max HP", "/Max HP"], ["MP", "/MP"], ["Max MP", "/Max MP"]]
+

@@ -1,0 +1,18 @@
+name = "Dynasty Warriors 5 (PlayStation 2)"
+tab = "Officers"
+accent = [150, 60, 40]
+kind = "Dynasty Warriors 5 save"
+markers = ["/Officers/Zhao Yun/Life", "/Items/Peacock Amulet"]
+subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change every officer's stats and points, items."
+
+[[tables]]
+title = "Items"
+path = "/Items"
+name = []
+cols = [["Level", ""]]
+
+[[tables]]
+title = "Officers"
+path = "/Officers"
+name = []
+cols = [["Life", "/Life"], ["Musou", "/Musou"], ["Attack", "/Attack"], ["Defense", "/Defense"], ["Points", "/Points"]]

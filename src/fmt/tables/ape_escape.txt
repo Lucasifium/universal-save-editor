@@ -1,0 +1,33 @@
+!kind|Ape Escape save
+!size|2000
+!slots|7a0|4|180
+!le|28|u8|2|1|31
+!is|14|03007f
+!whole
+!text|0|SC
+!is|4|8260829082858140826482938283828182908285
+@level|0=Not finished|2=100% complete
+Lives|2|u8|0..100
+Gold triangles|3|u8|0..99
+Levels>Fossil Field|29|u8|@level
+Levels>Primordial Ooze|2a|u8|@level
+Levels>Molten Lava|2b|u8|@level
+Levels>Thick Jungle|2c|u8|@level
+Levels>Dark Ruins|2d|u8|@level
+Levels>Cryptic Relics|2e|u8|@level
+Levels>Stadium Attack|2f|u8|@level
+Levels>Crabby Beach|30|u8|@level
+Levels>Coral Cave|31|u8|@level
+Levels>Dexter's Island|32|u8|@level
+Levels>Snowy Mammoth|33|u8|@level
+Levels>Frosty Retreat|34|u8|@level
+Levels>Hot Springs|35|u8|@level
+Levels>Gladiator Attack|36|u8|@level
+Levels>Sushi Temple|37|u8|@level
+Levels>Wabi Sabi Wall|38|u8|@level
+Levels>Crumbling Castle|39|u8|@level
+Levels>City Park|3c|u8|@level
+Levels>Spectar's Factory|3d|u8|@level
+Levels>TV Tower|3e|u8|@level
+Levels>Monkey Madness|40|u8|@level
+Levels>Peak Point Matrix|46|u8|@level

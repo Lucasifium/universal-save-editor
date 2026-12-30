@@ -1,0 +1,18 @@
+!kind|InuYasha: Secret of the Divine Jewel save
+!size|200
+!is|0|1202383846416e680401d20101000000a312
+!crc16arc|14|1e4|12|0
+Mon|58|u32|0..999999
+%Characters|68|1a|Janis (start)=1|Janis=2|InuYasha=3|Kagome=5|Miroku=6|Sango=7|Shippo=9
+?4|u16|9999
+Level|15|u8|-
+Experience|0|u16|0..65535
+HP|2|u16|0..9999
+Max HP|4|u16|1..9999
+EP|12|u8|0..10
+Max EP|13|u8|0..10
+Attack|16|u8|0..255
+Defense|17|u8|0..255
+Dexterity|18|u8|0..255
+Agility|19|u8|0..255
+%

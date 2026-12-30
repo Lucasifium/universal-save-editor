@@ -1,0 +1,16 @@
+!kind|Naruto: Path of the Ninja save
+!size|2000
+!text|0|NARUTORPG2_GAMEHEADER_000_READY
+!text|200|NARUTORPG2_BACKUPFILE_000_READY
+!sum|u32|u8|224|1000|220
+Ryo|688|u32|0..9999999|78
+%Characters|23c|5c|Naruto=0|Sasuke=1|Sakura=2|Member 4=4|Member 5=5|Member 6=6
+Level|0|u16|-
+Experience|10|u32|-
+Max HP|2|u16|1..999
+Max chakra|4|u16|1..999
+Stat 1|6|u16|-
+Stat 2|8|u16|-
+Stat 3|a|u16|-
+Stat 4|c|u16|-
+%

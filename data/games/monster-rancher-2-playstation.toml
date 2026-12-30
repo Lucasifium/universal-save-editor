@@ -1,0 +1,32 @@
+name = "Monster Rancher 2 (PlayStation)"
+tab = "Ranch"
+accent = [80, 150, 90]
+kind = "Monster Rancher 2 save"
+markers = ["/Money", "/Breeder/Wins"]
+subtitle = "A PlayStation save, on a memory card or as a single file."
+
+[[sections]]
+title = "Breeder"
+rows = [
+    ["Money", "/Money"],
+    ["Wins", "/Breeder/Wins"],
+    ["Losses", "/Breeder/Losses"],
+]
+
+[[tables]]
+title = "Ranch"
+path = "/Ranch"
+name = []
+cols = [["Type", "/Type"], ["Life", "/Life"], ["Power", "/Power"], ["Intelligence", "/Intelligence"], ["Skill", "/Skill"], ["Speed", "/Speed"], ["Defense", "/Defense"], ["Fame", "/Fame"], ["Wins", "/Wins"], ["Losses", "/Losses"]]
+
+[[tables]]
+title = "Freezer"
+path = "/Freezer"
+name = []
+cols = [["Type", "/Type"], ["Life", "/Life"], ["Power", "/Power"], ["Intelligence", "/Intelligence"], ["Skill", "/Skill"], ["Speed", "/Speed"], ["Defense", "/Defense"], ["Fame", "/Fame"], ["Wins", "/Wins"], ["Losses", "/Losses"]]
+
+[[tables]]
+title = "Items"
+path = "/Items"
+name = []
+cols = [["Item", "/Item"]]

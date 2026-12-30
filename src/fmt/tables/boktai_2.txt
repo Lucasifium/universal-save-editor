@@ -1,0 +1,14 @@
+!kind|Boktai 2 save
+!size|2000
+!size|10000
+!cipher|boktai
+!le|8b0|u16|99|2|4
+!not|8b0|u16
+Vitality|8b0|u16|1..99
+Spirit|8b2|u16|1..99
+Strength|8b4|u16|1..99
+Agility|8b6|u16|1..99
+Stat points|8da|u16|0..250
+Experience|8e8|u32|0..99999999
+Soll|12ac|u32|0..9999
+Soll in the bank|169c|u32|0..9999

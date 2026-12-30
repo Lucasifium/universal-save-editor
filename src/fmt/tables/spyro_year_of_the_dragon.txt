@@ -1,0 +1,118 @@
+!kind|Spyro: Year of the Dragon save
+!size|2000
+!slots|900|3|280,180
+!is|5a8|c800
+!is|5ac|f401
+!is|5b0|2c01
+!is|5b4|f401
+!sum|u32|u8|0|8fc|8fc
+!whole
+!text|0|SC
+Lives|6|u8|-
+Open levels>Sunrise Spring|8|u8?1
+Open levels>Sunny Villa|9|u8?1
+Open levels>Cloud Spires|a|u8?1
+Open levels>Molten Crater|b|u8?1
+Open levels>Seashell Shore|c|u8?1
+Open levels>Mushroom Speedway|d|u8?1
+Open levels>Sheila's Alp|e|u8?1
+Open levels>Buzz's Dungeon|f|u8?1
+Open levels>Crawdad Farm|10|u8?1
+Open levels>Midday Gardens|11|u8?1
+Open levels>Icy Peak|12|u8?1
+Open levels>Enchanted Towers|13|u8?1
+Open levels>Spooky Swamp|14|u8?1
+Open levels>Bamboo Terrace|15|u8?1
+Open levels>Country Speedway|16|u8?1
+Open levels>Sgt. Byrd's Base|17|u8?1
+Open levels>Spike's Arena|18|u8?1
+Open levels>Spider Town|19|u8?1
+Open levels>Evening Lake|1a|u8?1
+Open levels>Frozen Altars|1b|u8?1
+Open levels>Lost Fleet|1c|u8?1
+Open levels>Fireworks Factory|1d|u8?1
+Open levels>Charmed Ridge|1e|u8?1
+Open levels>Honey Speedway|1f|u8?1
+Open levels>Bentley's Outpost|20|u8?1
+Open levels>Scorch's Pit|21|u8?1
+Open levels>Starfish Reef|22|u8?1
+Open levels>Midnight Mountain|23|u8?1
+Open levels>Crystal Islands|24|u8?1
+Open levels>Desert Ruins|25|u8?1
+Open levels>Haunted Tomb|26|u8?1
+Open levels>Dino Mines|27|u8?1
+Open levels>Harbor Speedway|28|u8?1
+Open levels>Agent 9's Lab|29|u8?1
+Open levels>Sorceress's Lair|2a|u8?1
+Open levels>Bugbot Factory|2b|u8?1
+Open levels>Super Bonus Round|2c|u8?1
+Gems>Sunrise Spring|530|u16|0..400
+Gems>Sunny Villa|532|u16|0..400
+Gems>Cloud Spires|534|u16|0..400
+Gems>Molten Crater|536|u16|0..400
+Gems>Seashell Shore|538|u16|0..400
+Gems>Mushroom Speedway|53a|u16|0..400
+Gems>Sheila's Alp|53c|u16|0..400
+Gems>Crawdad Farm|540|u16|0..200
+Gems>Midday Gardens|542|u16|0..400
+Gems>Icy Peak|544|u16|0..500
+Gems>Enchanted Towers|546|u16|0..500
+Gems>Spooky Swamp|548|u16|0..500
+Gems>Bamboo Terrace|54a|u16|0..500
+Gems>Country Speedway|54c|u16|0..400
+Gems>Sgt. Byrd's Base|54e|u16|0..500
+Gems>Spider Town|552|u16|0..200
+Gems>Evening Lake|554|u16|0..400
+Gems>Frozen Altars|556|u16|0..600
+Gems>Lost Fleet|558|u16|0..600
+Gems>Fireworks Factory|55a|u16|0..600
+Gems>Charmed Ridge|55c|u16|0..600
+Gems>Honey Speedway|55e|u16|0..400
+Gems>Bentley's Outpost|560|u16|0..600
+Gems>Starfish Reef|564|u16|0..200
+Gems>Midnight Mountain|566|u16|0..400
+Gems>Crystal Islands|568|u16|0..700
+Gems>Desert Ruins|56a|u16|0..700
+Gems>Haunted Tomb|56c|u16|0..700
+Gems>Dino Mines|56e|u16|0..700
+Gems>Harbor Speedway|570|u16|0..400
+Gems>Agent 9's Lab|572|u16|0..700
+Gems>Bugbot Factory|576|u16|0..200
+Gems>Super Bonus Round|578|u16|0..5000
+Eggs>Sunrise Spring|580|u8*1f|
+Eggs>Sunny Villa|581|u8*3f|
+Eggs>Cloud Spires|582|u8*3f|
+Eggs>Molten Crater|583|u8*3f|
+Eggs>Seashell Shore|584|u8*3f|
+Eggs>Mushroom Speedway|585|u8*7|
+Eggs>Sheila's Alp|586|u8*7|
+Eggs>Buzz's Dungeon|587|u8*1|
+Eggs>Crawdad Farm|588|u8*1|
+Eggs>Midday Gardens|589|u8*1f|
+Eggs>Icy Peak|58a|u8*3f|
+Eggs>Enchanted Towers|58b|u8*3f|
+Eggs>Spooky Swamp|58c|u8*3f|
+Eggs>Bamboo Terrace|58d|u8*3f|
+Eggs>Country Speedway|58e|u8*7|
+Eggs>Sgt. Byrd's Base|58f|u8*7|
+Eggs>Spike's Arena|590|u8*1|
+Eggs>Spider Town|591|u8*1|
+Eggs>Evening Lake|592|u8*1f|
+Eggs>Frozen Altars|593|u8*3f|
+Eggs>Lost Fleet|594|u8*3f|
+Eggs>Fireworks Factory|595|u8*3f|
+Eggs>Charmed Ridge|596|u8*3f|
+Eggs>Honey Speedway|597|u8*7|
+Eggs>Bentley's Outpost|598|u8*7|
+Eggs>Scorch's Pit|599|u8*1|
+Eggs>Starfish Reef|59a|u8*1|
+Eggs>Midnight Mountain|59b|u8*3f|
+Eggs>Crystal Islands|59c|u8*3f|
+Eggs>Desert Ruins|59d|u8*3f|
+Eggs>Haunted Tomb|59e|u8*3f|
+Eggs>Dino Mines|59f|u8*3f|
+Eggs>Harbor Speedway|5a0|u8*7|
+Eggs>Agent 9's Lab|5a1|u8*7|
+Eggs>Sorceress's Lair|5a2|u8*1|
+Eggs>Bugbot Factory|5a3|u8*1|
+Eggs>Super Bonus Round|5a4|u8*1|

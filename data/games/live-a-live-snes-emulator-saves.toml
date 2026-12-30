@@ -1,0 +1,24 @@
+name = "Live A Live (SNES, emulator saves)"
+tab = "Heroes"
+accent = [120, 60, 130]
+kind = "Live A Live save"
+markers = ["/Info/Slots in use"]
+subtitle = "A Super Nintendo save from an emulator or a cartridge."
+
+[[tables]]
+title = "Slot 1"
+path = "/Slot 1/Characters"
+name = []
+cols = [["Level", "/Level"], ["HP", "/HP"], ["Max HP", "/Max HP"], ["PW", "/PW"], ["Max PW", "/Max PW"], ["SP", "/SP"], ["Max SP", "/Max SP"], ["CN", "/CN"], ["Max CN", "/Max CN"], ["IQ", "/IQ"], ["Max IQ", "/Max IQ"]]
+
+[[tables]]
+title = "Slot 2"
+path = "/Slot 2/Characters"
+name = []
+cols = [["Level", "/Level"], ["HP", "/HP"], ["Max HP", "/Max HP"], ["PW", "/PW"], ["Max PW", "/Max PW"], ["SP", "/SP"], ["Max SP", "/Max SP"], ["CN", "/CN"], ["Max CN", "/Max CN"], ["IQ", "/IQ"], ["Max IQ", "/Max IQ"]]
+
+[[tables]]
+title = "Slot 3"
+path = "/Slot 3/Characters"
+name = []
+cols = [["Level", "/Level"], ["HP", "/HP"], ["Max HP", "/Max HP"], ["PW", "/PW"], ["Max PW", "/Max PW"], ["SP", "/SP"], ["Max SP", "/Max SP"], ["CN", "/CN"], ["Max CN", "/Max CN"], ["IQ", "/IQ"], ["Max IQ", "/Max IQ"]]

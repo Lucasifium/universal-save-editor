@@ -1,0 +1,22 @@
+!kind|Final Fantasy VI Advance save
+!size|8000
+!size|10000
+!slots|a00|3
+!is|0|00
+!not|8|u8
+!not|9fe|u16
+!le|8|u8|99|1|1
+!le|9|u16|9999|1|1
+!le|d|u16|999|1|1
+!sum|u16|u8|0|9fe|9fe
+Gil|260|u24|0..9999999
+@who|0=Terra|1=Locke|2=Cyan|3=Shadow|4=Edgar|5=Sabin|6=Celes|7=Strago|8=Relm|9=Setzer|10=Mog|11=Gau|12=Gogo|13=Umaro
+%Party|0|25|@who:0:u8|Character 1=0|Character 2=1|Character 3=2|Character 4=3|Character 5=4|Character 6=5|Character 7=6|Character 8=7|Character 9=8|Character 10=9|Character 11=10|Character 12=11|Character 13=12|Character 14=13
+?8|u8|99
+Level|8|u8|1..99
+HP|9|u16|0..9999
+Max HP|b|u16:0:14|1..9999
+MP|d|u16|0..999
+Max MP|f|u16:0:14|0..999
+Experience|11|u24|0..15000000
+%

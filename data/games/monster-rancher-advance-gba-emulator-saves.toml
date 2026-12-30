@@ -1,0 +1,29 @@
+name = "Monster Rancher Advance (GBA, emulator saves)"
+tab = "Ranch"
+accent = [90, 140, 60]
+kind = "Monster Rancher Advance save"
+markers = ["/Gold", "/Monster/Power"]
+subtitle = "A Game Boy Advance save from an emulator or a cartridge."
+
+[[sections]]
+title = "Ranch"
+rows = [
+    ["Gold", "/Gold"],
+]
+
+[[sections]]
+title = "Monster"
+rows = [
+    ["Power", "/Monster/Power"],
+    ["Intelligence", "/Monster/Intelligence"],
+    ["Accuracy", "/Monster/Accuracy"],
+    ["Speed", "/Monster/Speed"],
+    ["Defense", "/Monster/Defense"],
+    ["Life", "/Monster/Life"],
+    ["Wins", "/Monster/Wins"],
+]
+
+[[lists]]
+title = "Items"
+path = "/Items"
+shape = "map"

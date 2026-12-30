@@ -1,0 +1,54 @@
+name = "Final Fantasy IV (SNES, emulator saves)"
+tab = "Party"
+accent = [70, 80, 170]
+kind = "Final Fantasy IV (SNES) save"
+markers = ["/Info/Slots in use"]
+subtitle = "Known as Final Fantasy II in North America."
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Gil", "/Slot 1/Gil"],
+]
+
+[[tables]]
+title = "Slot 1: characters"
+path = "/Slot 1/Characters"
+name = []
+cols = [["Level", "/Level"], ["Experience", "/Experience"], ["HP", "/HP"], ["Max HP", "/Max HP"], ["MP", "/MP"], ["Max MP", "/Max MP"], ["Strength", "/Strength"], ["Agility", "/Agility"], ["Vitality", "/Vitality"], ["Wisdom", "/Wisdom"], ["Will", "/Will"]]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Gil", "/Slot 2/Gil"],
+]
+
+[[tables]]
+title = "Slot 2: characters"
+path = "/Slot 2/Characters"
+name = []
+cols = [["Level", "/Level"], ["Experience", "/Experience"], ["HP", "/HP"], ["Max HP", "/Max HP"], ["MP", "/MP"], ["Max MP", "/Max MP"], ["Strength", "/Strength"], ["Agility", "/Agility"], ["Vitality", "/Vitality"], ["Wisdom", "/Wisdom"], ["Will", "/Will"]]
+
+[[sections]]
+title = "Slot 3"
+rows = [
+    ["Gil", "/Slot 3/Gil"],
+]
+
+[[tables]]
+title = "Slot 3: characters"
+path = "/Slot 3/Characters"
+name = []
+cols = [["Level", "/Level"], ["Experience", "/Experience"], ["HP", "/HP"], ["Max HP", "/Max HP"], ["MP", "/MP"], ["Max MP", "/Max MP"], ["Strength", "/Strength"], ["Agility", "/Agility"], ["Vitality", "/Vitality"], ["Wisdom", "/Wisdom"], ["Will", "/Will"]]
+
+[[sections]]
+title = "Slot 4"
+rows = [
+    ["Gil", "/Slot 4/Gil"],
+]
+
+[[tables]]
+title = "Slot 4: characters"
+path = "/Slot 4/Characters"
+name = []
+cols = [["Level", "/Level"], ["Experience", "/Experience"], ["HP", "/HP"], ["Max HP", "/Max HP"], ["MP", "/MP"], ["Max MP", "/Max MP"], ["Strength", "/Strength"], ["Agility", "/Agility"], ["Vitality", "/Vitality"], ["Wisdom", "/Wisdom"], ["Will", "/Will"]]

@@ -1,0 +1,16 @@
+!kind|Shaman King: Master of Spirits save
+!size|10000
+!is|0|1b000000
+!is|4e8|cc350003
+!negsum|u16|u16|0|59c|59c|1
+!copy|5a0|5a0|3
+Yen|544|u16|0..65535
+HP|4ec|u16|0..9999
+Max HP|4ee|u16|0..9999
+MP|4f2|u16|0..9999
+Max MP|4f4|u16|0..9999
+Attack|4f6|u16|0..255
+Defense|4f8|u16|0..255
+Leaves|58c|u8|0..99
+Stones|58d|u8|0..99
+Bones|58e|u8|0..99
