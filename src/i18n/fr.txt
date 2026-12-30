@@ -86128,6 +86128,87 @@ Slot 5: movies
 Slot 5: minigames
 = Emplacement 5 : Mini-jeux
 
+Reserves
+= Réserves
+
+Gold tokens
+= Jetons d'or
+
+Diamond tokens
+= Jetons de diamant
+
+Legendary tokens
+= Jetons légendaires
+
+Stored bait
+= Appâts entreposés
+
+Gear mastery
+= Maîtrise de l'équipement
+
+Perfect casts
+= Lancers parfaits
+
+Lines snapped
+= Lignes cassées
+
+Fish escaped
+= Poissons échappés
+
+Falls from a boat
+= Chutes du bateau
+
+Escaped
+= Échappés
+
+Heaviest (kg)
+= Le plus lourd (kg)
+
+Minnow
+= Vairon
+
+Dough
+= Pâte
+
+Hot dog
+= Hot-dog
+
+Leech
+= Sangsue
+
+Liver
+= Foie
+
+Marshmallow
+= Guimauve
+
+Redworm
+= Ver rouge
+
+Bloodworm
+= Ver de vase
+
+Pearl barley
+= Orge perlé
+
+Starter rod
+= Canne de départ
+
+Starter reel
+= Moulinet de départ
+
+Game screen: money, XP, reputation and trophy tokens of every reserve, bait, gear mastery and statistics
+= Écran de jeu : argent, XP, réputation et jetons de trophée de chaque réserve, appâts, maîtrise de l'équipement et statistiques
+
+player_save_data in Saved Games\Avalanche Studios\CotWTheAngler\Saves, in the folder with your Steam id. Your level follows from your XP. A reserve gets its reputation once you have been there.
+= player_save_data dans Saved Games\Avalanche Studios\CotWTheAngler\Saves, dans le dossier à votre identifiant Steam. Votre niveau dépend de votre XP. Une réserve a une réputation une fois que vous y êtes allé.
+
+Close the game first. If there are several copies of the save, change the newest one.
+= Fermez d'abord le jeu. S'il y a plusieurs copies de la sauvegarde, modifiez la plus récente.
+
+Caught in
+= Pêché à
+
 main.save. Cyphers, the open chapters, and what is done in every mission. Close the game first.
 = main.save. Chiffres, chapitres ouverts et ce qui est fait dans chaque mission. Fermez d'abord le jeu.
 
