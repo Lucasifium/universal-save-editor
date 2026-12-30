@@ -74,6 +74,7 @@ mod raptor;
 mod raven_shield;
 mod blur;
 mod flatout_4;
+mod worms_teams;
 mod hardwar;
 mod red_faction_guerrilla;
 mod the_summoning;
@@ -166,6 +167,7 @@ pub const READERS: &[Format] = &[
     (raven_shield::looks, raven_shield::parse),
     (blur::looks, blur::parse),
     (flatout_4::looks, flatout_4::parse),
+    (worms_teams::looks, worms_teams::parse),
     (hardwar::looks, hardwar::parse),
     (red_faction_guerrilla::looks, red_faction_guerrilla::parse),
     (the_summoning::looks, the_summoning::parse),

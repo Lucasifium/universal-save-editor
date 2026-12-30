@@ -83547,3 +83547,81 @@ Time trial
 
 Total challenge score
 = Score total des défis
+
+Game screen: unlocks and every team's results and special weapon
+= Écran de jeu : éléments débloqués, résultats et arme spéciale de chaque équipe
+
+You can change the unlocks, and every team's results and special weapon.
+= Modifiable : éléments débloqués, résultats et arme spéciale de chaque équipe.
+
+Games drawn
+= Parties nulles
+
+Computer level
+= Niveau de l'ordinateur
+
+Deathmatches won
+= Matchs à mort gagnés
+
+Deathmatches lost
+= Matchs à mort perdus
+
+Deathmatches drawn
+= Matchs à mort nuls
+
+Deathmatch kills
+= Victimes en match à mort
+
+Deathmatch deaths
+= Morts en match à mort
+
+Laser Sight
+= Visée laser
+
+Fast Walk
+= Marche rapide
+
+Invisibility
+= Invisibilité
+
+Low Gravity
+= Faible gravité
+
+Jet Pack
+= Jet-pack
+
+Grenade upgrade
+= Amélioration de la grenade
+
+Shotgun upgrade
+= Amélioration du fusil à pompe
+
+Cluster upgrade
+= Amélioration des bombes à fragmentation
+
+Longbow upgrade
+= Amélioration de l'arc
+
+Aqua Sheep
+= Mouton aquatique
+
+God Worms
+= Vers divins
+
+Sheep Heaven
+= Paradis des moutons
+
+Indestructible landscape and The Full Wormage
+= Décor indestructible et The Full Wormage
+
+Game screen: every team's results and special weapon
+= Écran de jeu : résultats et arme spéciale de chaque équipe
+
+You can change every team's results and special weapon.
+= Modifiable : résultats et arme spéciale de chaque équipe.
+
+Game screen: every team's results
+= Écran de jeu : résultats de chaque équipe
+
+You can change every team's results.
+= Modifiable : résultats de chaque équipe.

@@ -2,6 +2,9 @@
 
 /// (game name as in `games::GAMES`, genre key from `site::GENRES`).
 pub const GAME_GENRES: &[(&str, &str)] = &[
+    ("Worms 2", "strategy"),
+    ("Worms World Party", "strategy"),
+    ("Worms Armageddon", "strategy"),
     ("FlatOut 4: Total Insanity", "simulation"),
     ("Trine", "action"),
     ("BlazBlue: Centralfiction", "action"),

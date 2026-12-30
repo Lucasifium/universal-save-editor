@@ -643,6 +643,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [SMSurvivalCustom (Scrap Mechanic item ids and names)](https://github.com/Namelessys/SMSurvivalCustom) | Namelessys | MIT |
 | [nfsc-save-editor (Need for Speed: Carbon save layout)](https://github.com/Starladdey/nfsc-save-editor) | Starladdey | MIT |
 | [blursave-editor (Blur save layout and event list)](https://github.com/ZR1Legend/blursave-editor) | ZR1Legend | MIT |
+| [Syroot.Worms (Worms 2, Worms Armageddon and Worms World Party team file layouts)](https://gitlab.com/Syroot/Worms) | Syroot | MIT |
 | [dispersing (The Summoning save layout)](https://github.com/matthewturk/dispersing) | Matthew Turk | BSD-3-Clause |
 | [RFGM.Formats (Red Faction: Guerrilla save layout and check)](https://github.com/rfg-modding/RFGM.Formats) | Rfg Modding Team | MIT |
 | [RFGR.SaveEditor (Red Faction: Guerrilla weapon and sector names)](https://github.com/rfg-modding/RFGR.SaveEditor) | arrowsv | MIT |

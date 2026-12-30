@@ -83551,3 +83551,81 @@ Time trial
 
 Total challenge score
 = チャレンジの合計スコア
+
+Game screen: unlocks and every team's results and special weapon
+= ゲーム画面：解放要素、各チームの成績と特殊武器
+
+You can change the unlocks, and every team's results and special weapon.
+= 変更できる項目：解放要素、各チームの成績と特殊武器。
+
+Games drawn
+= 引き分け数
+
+Computer level
+= コンピューターのレベル
+
+Deathmatches won
+= デスマッチ勝利数
+
+Deathmatches lost
+= デスマッチ敗北数
+
+Deathmatches drawn
+= デスマッチ引き分け数
+
+Deathmatch kills
+= デスマッチのキル数
+
+Deathmatch deaths
+= デスマッチのデス数
+
+Laser Sight
+= レーザーサイト
+
+Fast Walk
+= 高速歩行
+
+Invisibility
+= 透明化
+
+Low Gravity
+= 低重力
+
+Jet Pack
+= ジェットパック
+
+Grenade upgrade
+= 手榴弾の強化
+
+Shotgun upgrade
+= ショットガンの強化
+
+Cluster upgrade
+= クラスター爆弾の強化
+
+Longbow upgrade
+= ロングボウの強化
+
+Aqua Sheep
+= アクアシープ
+
+God Worms
+= 無敵ワーム
+
+Sheep Heaven
+= シープヘブン
+
+Indestructible landscape and The Full Wormage
+= 壊れない地形と The Full Wormage
+
+Game screen: every team's results and special weapon
+= ゲーム画面：各チームの成績と特殊武器
+
+You can change every team's results and special weapon.
+= 変更できる項目：各チームの成績と特殊武器。
+
+Game screen: every team's results
+= ゲーム画面：各チームの成績
+
+You can change every team's results.
+= 変更できる項目：各チームの成績。

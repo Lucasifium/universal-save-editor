@@ -83516,3 +83516,81 @@ Time trial
 
 Total challenge score
 = 챌린지 총점
+
+Game screen: unlocks and every team's results and special weapon
+= 게임 화면: 잠금 해제 요소, 각 팀의 전적과 특수 무기
+
+You can change the unlocks, and every team's results and special weapon.
+= 바꿀 수 있는 값: 잠금 해제 요소, 각 팀의 전적과 특수 무기.
+
+Games drawn
+= 무승부
+
+Computer level
+= 컴퓨터 레벨
+
+Deathmatches won
+= 데스매치 승리
+
+Deathmatches lost
+= 데스매치 패배
+
+Deathmatches drawn
+= 데스매치 무승부
+
+Deathmatch kills
+= 데스매치 처치
+
+Deathmatch deaths
+= 데스매치 사망
+
+Laser Sight
+= 레이저 조준기
+
+Fast Walk
+= 빠른 걸음
+
+Invisibility
+= 투명화
+
+Low Gravity
+= 저중력
+
+Jet Pack
+= 제트팩
+
+Grenade upgrade
+= 수류탄 강화
+
+Shotgun upgrade
+= 산탄총 강화
+
+Cluster upgrade
+= 집속탄 강화
+
+Longbow upgrade
+= 장궁 강화
+
+Aqua Sheep
+= 아쿠아 양
+
+God Worms
+= 무적 웜즈
+
+Sheep Heaven
+= 양들의 천국
+
+Indestructible landscape and The Full Wormage
+= 파괴되지 않는 지형과 The Full Wormage
+
+Game screen: every team's results and special weapon
+= 게임 화면: 각 팀의 전적과 특수 무기
+
+You can change every team's results and special weapon.
+= 바꿀 수 있는 값: 각 팀의 전적과 특수 무기.
+
+Game screen: every team's results
+= 게임 화면: 각 팀의 전적
+
+You can change every team's results.
+= 바꿀 수 있는 값: 각 팀의 전적.

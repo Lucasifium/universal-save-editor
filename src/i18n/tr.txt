@@ -83547,3 +83547,81 @@ Time trial
 
 Total challenge score
 = Toplam meydan okuma puanı
+
+Game screen: unlocks and every team's results and special weapon
+= Oyun ekranı: kilit açmalar, her takımın sonuçları ve özel silahı
+
+You can change the unlocks, and every team's results and special weapon.
+= Değiştirilebilenler: kilit açmalar, her takımın sonuçları ve özel silahı.
+
+Games drawn
+= Berabere biten oyunlar
+
+Computer level
+= Bilgisayar seviyesi
+
+Deathmatches won
+= Kazanılan ölüm maçları
+
+Deathmatches lost
+= Kaybedilen ölüm maçları
+
+Deathmatches drawn
+= Berabere biten ölüm maçları
+
+Deathmatch kills
+= Ölüm maçı öldürmeleri
+
+Deathmatch deaths
+= Ölüm maçı ölümleri
+
+Laser Sight
+= Lazer nişangâh
+
+Fast Walk
+= Hızlı yürüyüş
+
+Invisibility
+= Görünmezlik
+
+Low Gravity
+= Düşük yer çekimi
+
+Jet Pack
+= Jet çantası
+
+Grenade upgrade
+= El bombası yükseltmesi
+
+Shotgun upgrade
+= Pompalı tüfek yükseltmesi
+
+Cluster upgrade
+= Misket bombası yükseltmesi
+
+Longbow upgrade
+= Uzun yay yükseltmesi
+
+Aqua Sheep
+= Su koyunu
+
+God Worms
+= Tanrı solucanlar
+
+Sheep Heaven
+= Koyun cenneti
+
+Indestructible landscape and The Full Wormage
+= Yıkılmaz arazi ve The Full Wormage
+
+Game screen: every team's results and special weapon
+= Oyun ekranı: her takımın sonuçları ve özel silahı
+
+You can change every team's results and special weapon.
+= Değiştirilebilenler: her takımın sonuçları ve özel silahı.
+
+Game screen: every team's results
+= Oyun ekranı: her takımın sonuçları
+
+You can change every team's results.
+= Değiştirilebilenler: her takımın sonuçları.

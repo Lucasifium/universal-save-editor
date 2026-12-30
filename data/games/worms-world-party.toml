@@ -1,0 +1,25 @@
+name = "Worms World Party"
+tab = "Teams"
+accent = [190, 70, 60]
+kind = "Worms World Party teams"
+markers = ["/Teams/01/Deathmatch kills"]
+subtitle = "You can change every team's results and special weapon."
+
+[[tables]]
+title = "Teams"
+path = "/Teams"
+name = []
+cols = [
+    ["Team", "/Team"],
+    ["Special weapon", "/Special weapon"],
+    ["Games won", "/Games won"],
+    ["Games lost", "/Games lost"],
+    ["Games drawn", "/Games drawn"],
+    ["Kills", "/Kills"],
+    ["Deaths", "/Deaths"],
+    ["Deathmatches won", "/Deathmatches won"],
+    ["Deathmatches lost", "/Deathmatches lost"],
+    ["Deathmatches drawn", "/Deathmatches drawn"],
+    ["Deathmatch kills", "/Deathmatch kills"],
+    ["Deathmatch deaths", "/Deathmatch deaths"],
+]

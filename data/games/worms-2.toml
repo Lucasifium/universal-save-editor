@@ -1,0 +1,21 @@
+name = "Worms 2"
+tab = "Teams"
+accent = [90, 130, 60]
+kind = "Worms 2 teams"
+markers = ["/Teams/01/Computer level"]
+subtitle = "You can change every team's results."
+
+[[tables]]
+title = "Teams"
+path = "/Teams"
+name = []
+cols = [
+    ["Team", "/Team"],
+    ["Games won", "/Games won"],
+    ["Games lost", "/Games lost"],
+    ["Games played", "/Games played"],
+    ["Kills", "/Kills"],
+    ["Deaths", "/Deaths"],
+    ["Points", "/Points"],
+    ["Computer level", "/Computer level"],
+]

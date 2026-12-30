@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- New game: Worms 2 (every team's results).
+- New game: Worms World Party (every team's results and special weapon).
+- New game: Worms Armageddon (unlocks and every team's results and special weapon).
 - New game: FlatOut 4: Total Insanity (credits, event medals, cars and upgrades and challenge scores).
 - New game: Trine (experience, health and energy, skill points and levels unlocked).
 - New game: BlazBlue: Centralfiction (money).
