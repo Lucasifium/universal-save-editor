@@ -163,7 +163,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     b.inside(d, put);
     let place = |l: &[(u64, usize)], name: &str| l.iter().find(|f| f.0 == key(name)).map(|f| f.1);
     if let Some(at) = found.game.money.and_then(|name| place(&found.ints, name)) {
-        b.ranged(&["Fiona", "Money"], at, Kind::I32, 0, i32::MAX.into());
+        // The highest in public saves.
+        b.ranged(&["Fiona", "Money"], at, Kind::I32, 0, 1260);
     }
     let mut listed = 0;
     let answers = Choices::new(&[("Yes".to_string(), b'1'.into()), ("No".to_string(), b'0'.into())]);
@@ -360,7 +361,7 @@ mod tests {
             doc.set(&at(1), "Yes".into()).unwrap();
             if game.money.is_some() {
                 assert_eq!(doc.view["Fiona"]["Money"], 1260);
-                doc.set("/Fiona/Money", 50_000.into()).unwrap();
+                doc.set("/Fiona/Money", 1_000.into()).unwrap();
             }
             let again = parse(&doc.to_bytes().unwrap()).unwrap();
             assert_eq!(again.view, doc.view);

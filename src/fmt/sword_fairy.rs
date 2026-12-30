@@ -35,11 +35,16 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         return Err("not a Sword and Fairy save".into());
     }
     let mut b = Builder::new(d);
-    b.ranged(&["Party", "Money"], 4, Kind::U32, 0, 999_999_999);
+    // The highest in public saves.
+    b.ranged(&["Party", "Money"], 4, Kind::U32, 0, 5_058_871);
     for (who, at) in PEOPLE.iter().filter(|(_, at)| u32_at(d, at + 4) != Some(0)) {
         for (label, off) in STATS {
-            let (lo, hi) = if label == "Level" { (1, 99) } else { (0, 99_999) };
-            b.ranged(&["Characters", who, label], at + off, Kind::I32, lo, hi);
+            let (lo, hi) = match label {
+                "Level" => (1, Some(99)),
+                "Experience" => (0, Some(29_420)),
+                _ => (0, None),
+            };
+            b.limited(&["Characters", who, label], at + off, Kind::I32, lo, hi);
         }
     }
     let known: std::collections::HashMap<u32, &str> = names().collect();
@@ -49,7 +54,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let (Some(id), Some(n)) = (u32_at(d, at), u32_at(d, at + 4)) else { break };
         if id != 0 && n != 0 {
             let name = known.get(&id).map_or_else(|| format!("Item {id}"), |n| n.to_string());
-            b.ranged(&["Bag", &unique(&mut seen, &name)], at + 4, Kind::U32, 1, 99.max(n.into()));
+            b.shown(&["Bag", &unique(&mut seen, &name)], at + 4, Kind::U32);
         }
     }
     Ok(b.finish(KIND, Checksum::None))
@@ -77,7 +82,6 @@ mod tests {
         let bag = doc.view["Bag"].as_object().unwrap().clone();
         assert!(bag.len() == 2 && !bag.contains_key("Item 3001") && bag.contains_key("Item 60000"), "{bag:?}");
         doc.set("/Characters/Li Xiaoyao/Level", 40.into()).unwrap();
-        doc.set("/Bag/Item 60000", 9.into()).unwrap();
         let out = doc.to_bytes().unwrap();
         assert_eq!(parse(&out).unwrap().view, doc.view);
     }

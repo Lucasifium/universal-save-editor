@@ -93,9 +93,9 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     b.inside(d, put);
     if let Some(at) = find("iCurrency", Type::Int) {
         b.info(&["File"], "Options");
-        b.ranged(&["Extras", "Bonus points"], at, Kind::I32, 0, 999_999);
+        b.ranged(&["Extras", "Bonus points"], at, Kind::I32, 0, 35_660);
         if let Some(at) = find("iCurrencyTotalSpent", Type::Int) {
-            b.ranged(&["Extras", "Bonus points spent"], at, Kind::I32, 0, 999_999);
+            b.ranged(&["Extras", "Bonus points spent"], at, Kind::I32, 0, 20_400);
         }
         for i in 1..=99 {
             if let Some(at) = find(&format!("bMAGAZINE_{i}"), Type::Bool) {

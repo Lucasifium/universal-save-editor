@@ -62,26 +62,26 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let Some(name) = name(&raw, at + 8, 10) else { continue };
         let name = unique(&mut names, &name);
         for (label, field, least, most) in [
-            ("Level", 15, 1, 99),
-            ("Experience", 16, 0, 60_000),
-            ("HP", 17, 1, 9999),
-            ("Max HP", 18, 1, 9999),
-            (tx("Inner force"), 41, 0, 9999),
-            (tx("Max inner force"), 42, 0, 9999),
-            ("Stamina", 21, 0, 100),
-            ("Attack", 43, 0, 999),
-            ("Speed", 44, 0, 999),
-            ("Defense", 45, 0, 999),
-            (tx("Medicine"), 46, 0, 999),
-            (tx("Poison"), 47, 0, 999),
-            (tx("Curing poison"), 48, 0, 999),
-            (tx("Fists"), 50, 0, 999),
-            (tx("Swords"), 51, 0, 999),
-            (tx("Blades"), 52, 0, 999),
-            (tx("Rare weapons"), 53, 0, 999),
-            (tx("Hidden weapons"), 54, 0, 999),
+            ("Level", 15, 1, Some(99)),
+            ("Experience", 16, 0, Some(60_000)),
+            ("HP", 17, 1, None),
+            ("Max HP", 18, 1, None),
+            (tx("Inner force"), 41, 0, None),
+            (tx("Max inner force"), 42, 0, None),
+            ("Stamina", 21, 0, Some(100)),
+            ("Attack", 43, 0, None),
+            ("Speed", 44, 0, None),
+            ("Defense", 45, 0, None),
+            (tx("Medicine"), 46, 0, None),
+            (tx("Poison"), 47, 0, None),
+            (tx("Curing poison"), 48, 0, None),
+            (tx("Fists"), 50, 0, None),
+            (tx("Swords"), 51, 0, None),
+            (tx("Blades"), 52, 0, None),
+            (tx("Rare weapons"), 53, 0, None),
+            (tx("Hidden weapons"), 54, 0, None),
         ] {
-            b.ranged(&["Party", &name, label], at + 2 * field, Kind::U16, least, most);
+            b.limited(&["Party", &name, label], at + 2 * field, Kind::U16, least, most);
         }
     }
     let mut names = vec![];
@@ -91,7 +91,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         if item == SILVER as usize {
             b.ranged(&["Bag", tx("Silver")], at + 2, Kind::U16, 1, 30_000);
         } else {
-            b.ranged(&["Items", &unique(&mut names, &name)], at + 2, Kind::U16, 1, 999);
+            b.shown(&["Items", &unique(&mut names, &name)], at + 2, Kind::U16);
         }
     }
     b.inside(d, coded);
@@ -136,7 +136,8 @@ mod tests {
         assert_eq!(doc.view["Items"].as_object().unwrap().len(), 1);
         let who = doc.view["Party"].as_object().unwrap().keys().last().unwrap().clone();
         doc.set("/Bag/Silver", json!(30000)).unwrap();
-        doc.set(&format!("/Party/{who}/Attack"), json!(999)).unwrap();
+        doc.set(&format!("/Party/{who}/Level"), json!(99)).unwrap();
+        assert!(!doc.editable.contains_key(&format!("/Party/{who}/Attack")));
         let out = doc.to_bytes().unwrap();
         assert!(out.iter().zip(&raw).filter(|(a, b)| a != b).count() <= 4);
         assert_eq!(crate::fmt::parse_binary(&out).unwrap().view, doc.view);

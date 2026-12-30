@@ -220,7 +220,8 @@ pub(super) fn value(b: &mut Builder, slot: Option<&str>, path: &str, at: usize, 
             }
             return Ok(());
         }
-        b.field(&p, at, Kind::TenthsI32);
+        let (lo, hi) = limits.split_once("..").and_then(|(lo, hi)| Some((lo.parse().ok()?, hi.parse().ok()?))).ok_or_else(bad)?;
+        b.ranged(&p, at, Kind::TenthsI32, lo, hi);
         return Ok(());
     }
     if let Some(ty) = ty.strip_suffix('r') {
@@ -357,7 +358,7 @@ fn tr2_open(d: &[u8]) -> Option<Open<'_>> {
     // All bytes from 0x200, the checksum's own included, add up to zero.
     let ok = d.len() == 0x2000 && d.starts_with(b"SC") && bytes_sum(&d[0x200..0x1ED0]) as u8 == 0;
     let title = super::ps1::title(d).to_uppercase();
-    (ok && d[0x640] <= 1 && d[0x240..0x243].iter().any(|&b| b != 0) && title.contains("TOMB RAIDER II") && !title.contains("III")).then(|| plain(d, 0, false))?
+    (ok && d[0x640] <= 1 && title.contains("TOMB RAIDER II") && !title.contains("III")).then(|| plain(d, 0, false))?
 }
 
 fn tr2_fix(d: &mut Vec<u8>) {
@@ -655,6 +656,16 @@ mod tests {
         doc.set("/Supplies/The Great Wall/Flare", 9.into()).unwrap();
         let out = doc.to_bytes().unwrap();
         assert_eq!((out[0x232], out[0x23D]), (60, 9));
+    }
+
+    #[test]
+    fn tomb_raider_2_opens_with_nothing_unlocked() {
+        let l = LAYOUTS.iter().find(|l| l.kind == TOMB_RAIDER_2).unwrap();
+        let mut doc = l.parse(&blank(l)).unwrap();
+        doc.set("/General/Unlocked Locations/The Great Wall", "No".into()).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert_eq!(out[0x240], 0);
+        assert!(l.parse(&out).is_ok());
     }
 
     #[test]

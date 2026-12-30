@@ -196,7 +196,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let pros = game.other.1 == "Points to spend";
     let mut b = Builder::new(d);
     if let (true, Some((at, n))) = (checked, cash(&r)) {
-        let (kind, most) = if n == 2 { (Kind::U16, 65_535) } else { (Kind::I32, 9_999_999) };
+        let (kind, most) = if n == 2 { (Kind::U16, 800) } else { (Kind::I32, 9_999_999) };
         b.ranged(&["Career", "Cash"], at, kind, 0, most);
     }
     let mut parts = HashMap::<usize, Vec<&Item>>::new();
@@ -311,10 +311,10 @@ mod tests {
         assert_eq!(doc.to_bytes().unwrap(), d);
         assert_eq!(doc.view.pointer("/Skaters/Tony Hawk/Points to spend"), Some(&0.into()));
         assert_eq!(doc.view.pointer("/Skaters/Tony Hawk/Hang time"), Some(&2.into()));
-        doc.set("/Career/Cash", 60_000.into()).unwrap();
+        doc.set("/Career/Cash", 800.into()).unwrap();
         let new = doc.to_bytes().unwrap();
         assert!(looks(&new));
-        assert_eq!(new[TREES + 5..TREES + 7], 60_000u16.to_le_bytes());
+        assert_eq!(new[TREES + 5..TREES + 7], 800u16.to_le_bytes());
         assert_eq!(parse(&new).unwrap().view, doc.view);
     }
 

@@ -192,7 +192,13 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     b.inside(d, pack);
     for (id, at) in &f.wallet {
         let path = ["Wallet", &own_name(id)];
-        b.ranged(&path, *at, Kind::I64, 0, 999_999_999_999);
+        // The most of each in public saves.
+        let most = match *id {
+            "MelvorBase:GoldPieces" => Some(250_000_000),
+            "MelvorBase:SlayerCoins" | "MelvorBase:PrayerPoints" => Some(500_000),
+            _ => None,
+        };
+        b.limited(&path, *at, Kind::I64, 0, most);
         match *id {
             "MelvorBase:GoldPieces" => b.mirror(&path, f.gold),
             "MelvorBase:SlayerCoins" => b.mirror(&path, f.slayer),
@@ -200,12 +206,12 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
         }
     }
     for (id, at) in &f.skills {
-        b.ranged(&["Skill experience", &own_name(id)], *at, Kind::F64Int, 0, 200_000_000);
+        b.ranged(&["Skill experience", &own_name(id)], *at, Kind::F64Int, 0, 13_034_428);
     }
     let mut names = vec![];
     for (id, at) in &f.items {
         let name = super::fields::unique(&mut names, &own_name(id));
-        b.ranged(&["Bank", &name], *at, Kind::I32, 1, 999_999_999);
+        b.shown(&["Bank", &name], *at, Kind::I32);
     }
     Some(b.finish(KIND, Checksum::Custom(total_level)))
 }
@@ -253,7 +259,7 @@ mod tests {
         assert_eq!(doc.view["Bank"], serde_json::json!({ "Normal Log": 250 }));
         assert_eq!(doc.to_bytes().unwrap(), d);
         doc.set("/Wallet/Gold Pieces", 9_000.into()).unwrap();
-        doc.set("/Skill experience/Fishing", 13_034_431.into()).unwrap();
+        doc.set("/Skill experience/Fishing", 13_034_428.into()).unwrap();
         let raw = unpack(&doc.to_bytes().unwrap()).unwrap();
         let f = read(&raw).unwrap();
         assert_eq!(raw[f.gold..f.gold + 8], 9_000i64.to_le_bytes());

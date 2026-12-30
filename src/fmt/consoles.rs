@@ -88,6 +88,8 @@ struct Row {
     kind: &'static str,
     lo: i64,
     hi: i64,
+    /// Only shown: nothing says how high the game lets it go.
+    shown: bool,
     list: Option<Choices>,
 }
 
@@ -113,7 +115,7 @@ pub(super) fn tables() -> &'static Tables {
             } else if let [game, path, at, kind, lo, hi, list] = p[..] {
                 let list = t.lists.get(list).map(|l| Choices::new(&choices(l)));
                 let number = |n: &str| n.parse().unwrap_or(0);
-                t.rows.entry(game).or_default().push(Row { path: path.split('|').collect(), at: usize::from_str_radix(at, 16).unwrap_or(0), kind, lo: number(lo), hi: number(hi), list });
+                t.rows.entry(game).or_default().push(Row { path: path.split('|').collect(), at: usize::from_str_radix(at, 16).unwrap_or(0), kind, lo: number(lo), hi: number(hi), shown: hi == "-", list });
             }
         }
         t
@@ -161,6 +163,7 @@ fn rows(b: &mut Builder, d: &[u8], key: &str, slots: &[(String, usize)]) {
                             b.pick_from(&path, at, kind, list);
                         }
                         Some(_) => b.info(&path, raw),
+                        None if r.shown => b.info(&path, raw),
                         None => {
                             b.ranged(&path, at, kind, r.lo.min(raw), r.hi.max(raw));
                         }
@@ -401,14 +404,14 @@ fn legion(b: &mut Builder, d: &[u8]) {
         }
         b.count(&["Characters", &name, "Level"], level, 1, 50, format!("lv:{}", at + 56));
         for (i, stat) in BONUS.iter().enumerate() {
-            b.ranged(&["Characters", &name, stat], at + 64 + i, Kind::U8, 0, 10.max(i64::from(d[at + 64 + i])));
+            b.shown(&["Characters", &name, stat], at + 64 + i, Kind::U8);
         }
     }
     let mut seen = vec![];
     for at in (0..3800).map(|i| 0xA0 + i * 20).take_while(|at| le32_or_0(d, at + 4) != 0) {
         let Some(name) = what.get(&le32_or_0(d, at)).filter(|_| d[at + 10] == 0) else { continue };
         let name = unique(&mut seen, name);
-        b.ranged(&["Items", &name], at + 8, Kind::U16, 1, 999.max(i64::from(le16_or_0(d, at + 8))));
+        b.shown(&["Items", &name], at + 8, Kind::U16);
     }
 }
 
@@ -478,7 +481,7 @@ fn daxter(b: &mut Builder, d: &[u8]) {
         return;
     }
     amount(&["Status", "Precursor Orbs"], 208, 0, if game == 1 { 286 } else { 600 }, &[0x14, 0x414]);
-    amount(&["Status", "Skull Gems"], 218, 0, 999, &[0x10, 0x410]);
+    amount(&["Status", "Skull Gems"], 218, 0, 528, &[0x10, 0x410]);
     amount(&["Status", "Dark Eco"], 211, 0, 100, &[]);
     if game == 2 {
         amount(&["Status", "Light Eco"], 223, 0, 100, &[]);

@@ -13,7 +13,8 @@ pub const KIND: &str = "Age of Mythology save";
 
 const MAGIC: &[u8] = b"l33t";
 const MOST_UNPACKED: usize = 400 << 20;
-const MOST: i64 = 999_999;
+/// The highest in public saves.
+const MOST: i64 = 100_149;
 const LONGEST_NAME: usize = 64;
 /// The game has at most 12 players besides the world's own.
 const MOST_PLAYERS: usize = 32;

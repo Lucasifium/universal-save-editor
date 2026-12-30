@@ -320,7 +320,7 @@ fn wool(b: &mut Builder, d: &[u8]) {
     let Some((beads, first)) = woolly(d) else { return };
     let big = b.big_endian;
     let number = |at| read(d, at, Kind::U32, big).and_then(|v| v.as_u64()).unwrap_or(0) as u32;
-    b.ranged(&["Status", "Beads"], beads, Kind::U32, 0, i64::from(number(beads)).max(999_999));
+    b.ranged(&["Status", "Beads"], beads, Kind::U32, 0, i64::from(number(beads)).max(752_969));
     for i in 0..LEVELS {
         let at = first + i * LEVEL;
         let level = format!("Level {}", i + 1);
@@ -372,7 +372,7 @@ fn hero(b: &mut Builder, d: &[u8]) {
     let float = |at| f32::from_bits(le32_or_0(d, at)) as i64;
     b.info(&["Status", "Hero"], *name);
     b.ranged(&["Status", "Health"], LEGEND + 0x24, Kind::F32, 1, 9_999);
-    b.ranged(&["Status", "Gold"], LEGEND + 0x38, Kind::U32, 0, i64::from(le32_or_0(d, LEGEND + 0x38)).max(99_999));
+    b.ranged(&["Status", "Gold"], LEGEND + 0x38, Kind::U32, 0, i64::from(le32_or_0(d, LEGEND + 0x38)).max(65_535));
     for (i, what) in ["Strength", "Speed", "Magic", "Armor"].into_iter().enumerate() {
         let at = LEGEND + 0x3C + 4 * i;
         b.ranged(&["Status", what], at, Kind::F32, 1, most[i].max(float(at)));

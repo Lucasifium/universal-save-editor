@@ -9,8 +9,9 @@ use crate::tree::TreeDoc;
 
 const KIND: &str = "River City Ransom: Underground save";
 const VERSION: u32 = 9;
-const MOST_MONEY: i64 = 999_999;
-const MOST_XP: i64 = 9_999_999;
+/// The highest of both in public saves.
+const MOST_MONEY: i64 = 14_274;
+const MOST_XP: i64 = 967_789;
 const MOST_PEOPLE: u32 = 200;
 
 struct Person<'a> {
@@ -111,12 +112,12 @@ mod tests {
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
         assert_eq!(doc.view["Characters"].as_object().unwrap().keys().collect::<Vec<_>>(), ["Rudy", "Glen", "Rudy (2)"]);
-        doc.set("/Player/Money", 500_000.into()).unwrap();
-        doc.set("/Characters/Glen/Experience", 1_000_000.into()).unwrap();
+        doc.set("/Player/Money", 14_000.into()).unwrap();
+        doc.set("/Characters/Glen/Experience", 900_000.into()).unwrap();
         let out = doc.to_bytes().unwrap();
         let all = people(&out).unwrap();
-        assert_eq!(all.iter().map(|p| p.money.1).collect::<Vec<_>>(), [500_000, 0, 500_000, 500_000]);
-        assert_eq!(all[2].xp.1, 1_000_000);
+        assert_eq!(all.iter().map(|p| p.money.1).collect::<Vec<_>>(), [14_000, 0, 14_000, 14_000]);
+        assert_eq!(all[2].xp.1, 900_000);
         assert!(!looks(&d[..60]));
     }
 

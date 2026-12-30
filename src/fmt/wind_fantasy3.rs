@@ -184,34 +184,36 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
                 }
             }
             if let Some((n, at)) = block.number("Money") {
-                s.add("Game", None, "Money", n, Some(Place { at, fresh: false, least: 0, most: 99_999_999 }));
+                // The highest in public saves.
+                s.add("Game", None, "Money", n, Some(Place { at, fresh: false, least: 0, most: 309_076 }));
             }
         } else if block.is(PERSON) && block.find("Exp").is_some() {
             // Enemies stand in the same list, without experience.
             let Some(name) = block.words("PersonName") else { continue };
             let row = super::fields::unique(&mut names, &name);
+            // Where nothing says how high the game goes, the value is only shown.
             for (label, name, least, most) in [
-                ("Level", "Level", 1, 99),
-                ("Experience", "Exp", 0, 499),
-                (tx("Unused points"), "NotUsePoint", 0, 999),
-                (tx("Job level"), "JobLevel", 1, 99),
-                (tx("Job experience"), "JobExp", 0, 499),
-                (tx("Unused job points"), "NotUseJobPoint", 0, 999),
-                ("HP", "HP", 1, 9999),
-                (tx("Max HP"), "MaxHP", 1, 9999),
-                ("SP", "SP", 0, 9999),
-                (tx("Max SP"), "MaxSP", 0, 9999),
-                (tx("Strength"), "Strength", 0, 999),
-                (tx("Vitality"), "Vitality", 0, 999),
-                (tx("Agility"), "Agile", 0, 999),
-                (tx("Dexterity"), "Dexterity", 0, 999),
-                (tx("Intelligence"), "Intelligence", 0, 999),
-                (tx("Wisdom"), "Wisdom", 0, 999),
-                (tx("Charm"), "Charm", 0, 999),
-                (tx("Luck"), "Luck", 0, 999),
+                ("Level", "Level", 1, Some(99)),
+                ("Experience", "Exp", 0, Some(499)),
+                (tx("Unused points"), "NotUsePoint", 0, None),
+                (tx("Job level"), "JobLevel", 1, None),
+                (tx("Job experience"), "JobExp", 0, Some(499)),
+                (tx("Unused job points"), "NotUseJobPoint", 0, None),
+                ("HP", "HP", 1, None),
+                (tx("Max HP"), "MaxHP", 1, None),
+                ("SP", "SP", 0, None),
+                (tx("Max SP"), "MaxSP", 0, None),
+                (tx("Strength"), "Strength", 0, None),
+                (tx("Vitality"), "Vitality", 0, None),
+                (tx("Agility"), "Agile", 0, None),
+                (tx("Dexterity"), "Dexterity", 0, None),
+                (tx("Intelligence"), "Intelligence", 0, None),
+                (tx("Wisdom"), "Wisdom", 0, None),
+                (tx("Charm"), "Charm", 0, None),
+                (tx("Luck"), "Luck", 0, None),
             ] {
                 if let Some((n, at)) = block.number(name) {
-                    s.add("Characters", Some(&row), label, n, Some(Place { at, fresh: false, least, most }));
+                    s.add("Characters", Some(&row), label, n, most.map(|most| Place { at, fresh: false, least, most }));
                 }
             }
         } else if block.is(GEM) || block.is(TOOL) {
@@ -280,10 +282,10 @@ mod tests {
     fn each_file_opens_and_changes() {
         assert_eq!(changed(&story(), "/Game/Money", json!(5)), json!({"Game": {"Chapter": "第六章  選擇", "Battle": "罪與罰的鎮魂歌", "Money": 5}}));
         assert_eq!(changed(&items(), "/Items/Item 4", json!(99)), json!({"Items": {"Item 1": 90, "Item 4": 99}, "Gems": {"Gem 4": 2}}));
-        let view = changed(&party(), "/Characters/西撒/HP", json!(9));
+        let view = changed(&party(), "/Characters/西撒/Experience", json!(9));
         assert_eq!(view["Characters"].as_object().unwrap().len(), 2);
         assert_eq!(view["Characters"]["西撒"]["Level"], 47);
-        assert_eq!(view["Characters"]["西撒"]["HP"], 9);
+        assert_eq!(view["Characters"]["西撒"]["Experience"], 9);
         assert_eq!(view["Characters"]["西撒"]["Job experience"], 409);
         assert_eq!(view["Characters"]["西撒 (2)"]["Level"], 9);
     }

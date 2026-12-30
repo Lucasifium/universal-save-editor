@@ -24,13 +24,14 @@ const ITEM_COUNT: usize = 410;
 /// Pointers held to a range: the values at them, the lowest and the highest.
 pub type Held = Vec<(Vec<String>, i64, i64)>;
 
-/// (name, place in the item list, most) of every item the PlayStation 2 table names.
-fn items() -> impl Iterator<Item = (&'static str, usize, i64)> {
+/// (name, place in the item list, most) of every item the PlayStation 2 table names. Without a most, the count is only
+/// shown.
+fn items() -> impl Iterator<Item = (&'static str, usize, Option<i64>)> {
     TABLE.lines().filter_map(|l| {
         let (path, rest) = l.split_once('|')?;
         let mut cols = rest.split('|');
         let at = usize::from_str_radix(cols.next()?, 16).ok()?.checked_sub(LIST)?;
-        let most = cols.nth(1)?.split_once("..")?.1.parse().ok()?;
+        let most = cols.nth(1)?.split_once("..").and_then(|m| m.1.parse().ok());
         let (_, name) = path.split_once('>')?;
         (at % ENTRY == 0).then_some((name, at / ENTRY, most))
     })
@@ -49,16 +50,19 @@ pub fn add_slots(view: &mut Value, editable: &mut HashMap<String, usize>) -> Hel
         }
         let from = format!("/{GAME}/{SLOTS}/{i}");
         let to = format!("/Slots/Slot {}", i + 1);
-        let mut copy = |name: &str, source: String, most: i64| -> Option<Value> {
+        let mut copy = |name: &str, source: String, most: Option<i64>| -> Option<Value> {
             let leaf = *editable.get(&format!("{from}{source}"))?;
-            let p = format!("{to}{name}");
-            editable.insert(p.clone(), leaf);
-            held.push((vec![p], 0, most));
+            if let Some(most) = most {
+                let p = format!("{to}{name}");
+                editable.insert(p.clone(), leaf);
+                held.push((vec![p], 0, most));
+            }
             save.pointer(&source).cloned()
         };
         let mut slot = Map::new();
-        slot.extend(copy("/Money", "/money".into(), 999_999).map(|v| ("Money".into(), v)));
-        slot.extend(copy("/Souls", format!("/{PLAYERS}/0/{SOULS}"), 99_999).map(|v| ("Souls".into(), v)));
+        // The most published codes give.
+        slot.extend(copy("/Money", "/money".into(), Some(99_999)).map(|v| ("Money".into(), v)));
+        slot.extend(copy("/Souls", format!("/{PLAYERS}/0/{SOULS}"), Some(99_328)).map(|v| ("Souls".into(), v)));
         let named: Map<String, Value> = items()
             .filter_map(|(name, n, most)| Some((name.to_string(), copy(&format!("/Items/{name}"), format!("/{ITEMS}/{n}/{COUNT}"), most)?)))
             .collect();
@@ -79,9 +83,9 @@ mod tests {
     #[test]
     fn items_keep_their_places() {
         let place = |n: &str| items().find(|i| i.0 == n).map(|i| (i.1, i.2));
-        assert_eq!(place("Herbs"), Some((1, 99)));
-        assert_eq!(place("Normal Bullet"), Some((312, 99)));
-        assert_eq!(place("Gold Chicken"), Some((389, 99)));
+        assert_eq!(place("Herbs"), Some((1, Some(99))));
+        assert_eq!(place("Normal Bullet"), Some((312, Some(99))));
+        assert_eq!(place("Gold Chicken"), Some((389, None)));
         assert!(items().all(|i| i.1 < ITEM_COUNT));
         assert!(!items().any(|i| i.0 == "Gold"));
     }

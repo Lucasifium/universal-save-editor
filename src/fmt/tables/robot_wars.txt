@@ -5,4 +5,4 @@
 !text|35|_
 !text|74|_
 !text|79|_
-Team>Cash|4|u32|0..99999999
+Team>Cash|4|u32|0..99990429

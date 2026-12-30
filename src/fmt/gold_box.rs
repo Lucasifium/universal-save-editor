@@ -232,10 +232,11 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let class = usize::from(d[at]);
         b.info(&["Character", "Class"], if g.kind == KRYNN && class == KNIGHT { "Knight" } else { CLASSES[class] });
     }
-    b.ranged(&["Character", "Age"], g.age, Kind::U16, 10, 999);
-    b.ranged(&["Character", "Experience"], g.exp, Kind::U32, 0, 99_999_999);
-    b.ranged(&["Character", "HP"], g.hp_now.0, wide(g.hp_now.1), 0, 255);
-    b.ranged(&["Character", "Max HP"], g.hp.0, wide(g.hp.1), 1, 255);
+    // Experience and money go up to the highest in public saves.
+    b.shown(&["Character", "Age"], g.age, Kind::U16);
+    b.ranged(&["Character", "Experience"], g.exp, Kind::U32, 0, 9_509_376);
+    b.shown(&["Character", "HP"], g.hp_now.0, wide(g.hp_now.1));
+    b.shown(&["Character", "Max HP"], g.hp.0, wide(g.hp.1));
     if let Some((at, names)) = g.levels {
         for (i, class) in names.iter().enumerate().filter(|(i, _)| d[at + i] > 0) {
             b.info(&["Levels", class], d[at + i]);
@@ -249,7 +250,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.ranged(&[group, "Strength %"], g.stat(6)[part], Kind::U8, 0, 100);
     }
     for (i, coin) in g.money.1.iter().enumerate() {
-        b.ranged(&["Money", coin], g.money.0 + 2 * i, Kind::U16, 0, i16::MAX.into());
+        b.ranged(&["Money", coin], g.money.0 + 2 * i, Kind::U16, 0, 4503);
     }
     Ok(b.finish(g.kind, Checksum::None).with_note(tx("Close the emulator first.")))
 }

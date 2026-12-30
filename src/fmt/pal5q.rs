@@ -47,16 +47,17 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for &at in &people {
         let id = le32_or_0(d, at - 4);
         let Some((_, name)) = HEROES.iter().find(|(n, _)| *n == id) else { continue };
-        b.ranged(&["Heroes", name, "Level"], at + 12, Kind::U32, 1, 99);
-        b.ranged(&["Heroes", name, "Experience"], at + 16, Kind::U32, 0, 99_999_999);
-        for (label, k, lo, hi) in [("HP", 20, 1, 99_999), (tx("Max HP"), 24, 1, 99_999), ("MP", 28, 0, 99_999), (tx("Max MP"), 32, 0, 99_999), (tx("Qi"), 36, 0, 100)] {
-            b.ranged(&["Heroes", name, label], at + k, Kind::U32, lo, hi);
+        for (label, k) in [("Level", 12), ("Experience", 16), (tx("Max HP"), 24), (tx("Max MP"), 32), (tx("Qi"), 36)] {
+            b.shown(&["Heroes", name, label], at + k, Kind::U32);
+        }
+        for (label, k, lo) in [("HP", 20, 1), ("MP", 28, 0)] {
+            b.ranged(&["Heroes", name, label], at + k, Kind::U32, lo, le32_or_0(d, at + k + 4).into());
         }
     }
     let at = people.last().map_or(0, |p| p + BAG);
     if let Some(n) = bag(d, at) {
         for i in 0..n {
-            b.ranged(&["Items", &format!("Item {}", le32_or_0(d, at + 4 + 8 * i))], at + 8 + 8 * i, Kind::U32, 1, 99);
+            b.shown(&["Items", &format!("Item {}", le32_or_0(d, at + 4 + 8 * i))], at + 8 + 8 * i, Kind::U32);
         }
     }
     Ok(b.finish(KIND, Checksum::None))
@@ -97,8 +98,9 @@ mod tests {
         assert_eq!(doc.view["Heroes"]["Jiang Cheng"], json!({"Level": 22, "Experience": 7777, "HP": 761, "Max HP": 800, "MP": 456, "Max MP": 460, "Qi": 7}));
         assert_eq!(doc.view["Items"], json!({"Item 1": 24, "Item 2": 86, "Item 5": 54}));
         assert_eq!(doc.to_bytes().unwrap(), raw);
-        doc.set("/Items/Item 5", json!(99)).unwrap();
-        assert_eq!(crate::fmt::parse_binary(&doc.to_bytes().unwrap()).unwrap().view["Items"]["Item 5"], json!(99));
+        doc.set("/Heroes/Jiang Cheng/HP", json!(800)).unwrap();
+        assert!(doc.set("/Heroes/Jiang Cheng/HP", json!(801)).is_err());
+        assert_eq!(crate::fmt::parse_binary(&doc.to_bytes().unwrap()).unwrap().view["Heroes"]["Jiang Cheng"]["HP"], json!(800));
     }
 
     #[test]

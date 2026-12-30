@@ -44,7 +44,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     b.big_endian = true;
     b.inside(d, put);
     b.named(&["Options", "Difficulty"], 8, Kind::U32, &["Easy", "Normal", "Hard"]);
-    b.ranged(&["Progress", "Experience"], x, Kind::U32, 0, 99_999_999);
+    // The highest in public saves.
+    b.ranged(&["Progress", "Experience"], x, Kind::U32, 0, 11_272_470);
     b.ranged(&["Progress", "Level"], x + 4, Kind::U32, 1, 40);
     Ok(b.finish(KIND, Checksum::None))
 }

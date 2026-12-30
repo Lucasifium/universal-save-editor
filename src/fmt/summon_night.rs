@@ -136,7 +136,7 @@ pub fn parse(file: &[u8]) -> Result<TreeDoc, String> {
             value("Money", 0xD28, Kind::U32, 9_999_999);
             value("HP", 0x824, Kind::U16, 9999);
             value("Max HP", 0x822, Kind::U16, 9999);
-            value("Fishing points", 0xD76, Kind::U16, 9999);
+            b.shown(&[&slot, "Fishing points"], at + 0xD76, Kind::U16);
             continue;
         }
         value("Money", 0x3E8, Kind::U32, 99_999_999);

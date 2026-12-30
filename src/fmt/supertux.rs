@@ -16,7 +16,7 @@ const BONUS: &[&str] = &["none", "growup", "iceflower", "fireflower", "airflower
 const EGG: &[&str] = &["none", "growup", "egg", "iceflower", "fireflower", "airflower", "earthflower"];
 /// Key, label and most: the hundredth coin becomes a life in the old versions, and the newer
 /// ones stop at 9,999 coins.
-const VALUES: [(&str, &str, i64); 4] = [("lives", tx("Lives"), 999), ("score", tx("Score"), 99_999_999), ("distros", tx("Coins"), 99), ("coins", tx("Coins"), 9_999)];
+const VALUES: [(&str, &str, i64); 4] = [("lives", tx("Lives"), 999), ("score", tx("Score"), 10_001_664), ("distros", tx("Coins"), 99), ("coins", tx("Coins"), 9_999)];
 
 pub fn looks(d: &[u8]) -> bool {
     d.trim_ascii_start().starts_with(HEAD.as_bytes())

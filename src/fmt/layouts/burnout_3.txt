@@ -1,9 +1,9 @@
 @medal|255=Not played|0=No medal|1=Bronze|2=Silver|3=Gold
 @yn|0=No|1=Yes
 Driver>Burnout points|e3b4|u32|0..99999999
-Driver>Crash damage|e3b8|u32|0..999999999
-Driver>Race events|e6b0|u32|0..99999
-Driver>Crash events|e6b4|u32|0..99999
+Driver>Crash damage|e3b8|u32|0..143867318
+Driver>Race events|e6b0|u32|0..375
+Driver>Crash events|e6b4|u32|0..292
 Driver>Playing time (seconds)|e378|f32|0..35999999
 World Tour>Silver Lake: Race|e6fa|u8|@medal
 World Tour>Downtown: Preview Lap 1|e6fb|u8|@medal
@@ -60,70 +60,70 @@ World Tour>Downtown: Air Rage|e795|u8|@medal
 World Tour>Downtown: Hit And Run|e796|u8|@medal
 World Tour>Waterfront: Look Then Leap|e797|u8|@medal
 World Tour>Waterfront: Tram-Pulled|e798|u8|@medal
-Races>Compact Type 1|e3bc|u32|0..99999
-Races>Compact Type 2|e3c0|u32|0..99999
-Races>Compact Type 3|e3c4|u32|0..99999
-Races>Compact Tuned|e3c8|u32|0..99999
-Races>Compact Modified|e3cc|u32|0..99999
-Races>Compact Custom|e3d0|u32|0..99999
-Races>Compact Assassin|e3d4|u32|0..99999
-Races>Compact Prototype|e3d8|u32|0..99999
-Races>Compact DX|e3dc|u32|0..99999
-Races>Compact Dominator|e3e0|u32|0..99999
-Races>Muscle Type 1|e3e4|u32|0..99999
-Races>Muscle Type 2|e3e8|u32|0..99999
-Races>Muscle Type 3|e3ec|u32|0..99999
-Races>Muscle Tuned|e3f0|u32|0..99999
-Races>Muscle Modified|e3f4|u32|0..99999
-Races>Muscle Custom|e3f8|u32|0..99999
-Races>Muscle Assassin|e3fc|u32|0..99999
-Races>Muscle Prototype|e400|u32|0..99999
-Races>Muscle DX|e404|u32|0..99999
-Races>Muscle Dominator|e408|u32|0..99999
-Races>Coupe Type 1|e40c|u32|0..99999
-Races>Coupe Type 2|e410|u32|0..99999
-Races>Coupe Type 3|e414|u32|0..99999
-Races>Coupe Tuned|e418|u32|0..99999
-Races>Coupe Modified|e41c|u32|0..99999
-Races>Coupe Custom|e420|u32|0..99999
-Races>Coupe Assassin|e424|u32|0..99999
-Races>Coupe Prototype|e428|u32|0..99999
-Races>Coupe DX|e42c|u32|0..99999
-Races>Coupe Dominator|e430|u32|0..99999
-Races>Sports Type 1|e434|u32|0..99999
-Races>Sports Type 2|e438|u32|0..99999
-Races>Sports Type 3|e43c|u32|0..99999
-Races>Sports Tuned|e440|u32|0..99999
-Races>Sports Modified|e444|u32|0..99999
-Races>Sports Custom|e448|u32|0..99999
-Races>Sports Assassin|e44c|u32|0..99999
-Races>Sports Prototype|e450|u32|0..99999
-Races>Sports DX|e454|u32|0..99999
-Races>Sports Dominator|e458|u32|0..99999
-Races>Super Type 1|e45c|u32|0..99999
-Races>Super Type 2|e460|u32|0..99999
-Races>Super Type 3|e464|u32|0..99999
-Races>Super Tuned|e468|u32|0..99999
-Races>Super Modified|e46c|u32|0..99999
-Races>Super Custom|e470|u32|0..99999
-Races>Super Assassin|e474|u32|0..99999
-Races>Super Prototype|e478|u32|0..99999
-Races>Super DX|e47c|u32|0..99999
-Races>Super Dominator|e480|u32|0..99999
-Races>Oval Racer Special|e484|u32|0..99999
-Races>Custom Coupe Ultimate|e488|u32|0..99999
-Races>Euro Circuit Racer|e48c|u32|0..99999
-Races>Classic Hotrod|e490|u32|0..99999
-Races>US Circuit Racer|e494|u32|0..99999
-Races>World Circuit Racer|e498|u32|0..99999
-Races>Heavy Pick Up|e49c|u32|0..99999
-Races>4WD Racer|e4a0|u32|0..99999
-Races>SUV Deluxe|e4a4|u32|0..99999
-Races>4WD Heavy Duty|e4a8|u32|0..99999
-Races>B Team Van|e4ac|u32|0..99999
-Races>Delivery Truck|e4b0|u32|0..99999
-Races>Tractor Cab|e4b4|u32|0..99999
-Races>Longnose Cab|e4b8|u32|0..99999
-Races>City Bus|e4bc|u32|0..99999
-Races>Trash Truck|e4c0|u32|0..99999
-Races>Fire Truck|e4c4|u32|0..99999
+Races>Compact Type 1|e3bc|u32|0..119
+Races>Compact Type 2|e3c0|u32|0..119
+Races>Compact Type 3|e3c4|u32|0..119
+Races>Compact Tuned|e3c8|u32|0..119
+Races>Compact Modified|e3cc|u32|0..119
+Races>Compact Custom|e3d0|u32|0..119
+Races>Compact Assassin|e3d4|u32|0..119
+Races>Compact Prototype|e3d8|u32|0..119
+Races>Compact DX|e3dc|u32|0..119
+Races>Compact Dominator|e3e0|u32|0..119
+Races>Muscle Type 1|e3e4|u32|0..119
+Races>Muscle Type 2|e3e8|u32|0..119
+Races>Muscle Type 3|e3ec|u32|0..119
+Races>Muscle Tuned|e3f0|u32|0..119
+Races>Muscle Modified|e3f4|u32|0..119
+Races>Muscle Custom|e3f8|u32|0..119
+Races>Muscle Assassin|e3fc|u32|0..119
+Races>Muscle Prototype|e400|u32|0..119
+Races>Muscle DX|e404|u32|0..119
+Races>Muscle Dominator|e408|u32|0..119
+Races>Coupe Type 1|e40c|u32|0..119
+Races>Coupe Type 2|e410|u32|0..119
+Races>Coupe Type 3|e414|u32|0..119
+Races>Coupe Tuned|e418|u32|0..119
+Races>Coupe Modified|e41c|u32|0..119
+Races>Coupe Custom|e420|u32|0..119
+Races>Coupe Assassin|e424|u32|0..119
+Races>Coupe Prototype|e428|u32|0..119
+Races>Coupe DX|e42c|u32|0..119
+Races>Coupe Dominator|e430|u32|0..119
+Races>Sports Type 1|e434|u32|0..119
+Races>Sports Type 2|e438|u32|0..119
+Races>Sports Type 3|e43c|u32|0..119
+Races>Sports Tuned|e440|u32|0..119
+Races>Sports Modified|e444|u32|0..119
+Races>Sports Custom|e448|u32|0..119
+Races>Sports Assassin|e44c|u32|0..119
+Races>Sports Prototype|e450|u32|0..119
+Races>Sports DX|e454|u32|0..119
+Races>Sports Dominator|e458|u32|0..119
+Races>Super Type 1|e45c|u32|0..119
+Races>Super Type 2|e460|u32|0..119
+Races>Super Type 3|e464|u32|0..119
+Races>Super Tuned|e468|u32|0..119
+Races>Super Modified|e46c|u32|0..119
+Races>Super Custom|e470|u32|0..119
+Races>Super Assassin|e474|u32|0..119
+Races>Super Prototype|e478|u32|0..119
+Races>Super DX|e47c|u32|0..119
+Races>Super Dominator|e480|u32|0..119
+Races>Oval Racer Special|e484|u32|0..119
+Races>Custom Coupe Ultimate|e488|u32|0..119
+Races>Euro Circuit Racer|e48c|u32|0..119
+Races>Classic Hotrod|e490|u32|0..119
+Races>US Circuit Racer|e494|u32|0..119
+Races>World Circuit Racer|e498|u32|0..119
+Races>Heavy Pick Up|e49c|u32|0..119
+Races>4WD Racer|e4a0|u32|0..119
+Races>SUV Deluxe|e4a4|u32|0..119
+Races>4WD Heavy Duty|e4a8|u32|0..119
+Races>B Team Van|e4ac|u32|0..119
+Races>Delivery Truck|e4b0|u32|0..119
+Races>Tractor Cab|e4b4|u32|0..119
+Races>Longnose Cab|e4b8|u32|0..119
+Races>City Bus|e4bc|u32|0..119
+Races>Trash Truck|e4c0|u32|0..119
+Races>Fire Truck|e4c4|u32|0..119

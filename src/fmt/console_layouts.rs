@@ -179,9 +179,9 @@ mod tests {
         match kind {
             DONKEY_KONG_LAND => vec![("/Slot 1/General/Current level", "2-3".into()), ("/Slot 1/Open levels/4-8", "Yes".into())],
             DKC_RETURNS_3D => vec![("/Items/Banana Coins", 999.into())],
-            DRAGON_QUEST_7 => vec![("/Characters/Ruff/Max HP", 500.into()), ("/Money/Gold coins", 1_234_567.into())],
+            DRAGON_QUEST_7 => vec![("/Money/Gold in the bank", 453_000.into()), ("/Money/Gold coins", 100_000.into())],
             DRAGON_QUEST_BUILDERS => vec![("/Bag/3/Count", 99.into()), ("/Builder/Max HP", 300.into())],
-            DRAGON_STAR_VARNIR => vec![("/Party/Gold", 900_000_000_000u64.into()), ("/Little sisters/Pio/Growth", 9_999.into())],
+            DRAGON_STAR_VARNIR => vec![("/Party/Gold", 65_967_057u64.into()), ("/Little sisters/Pio/Growth", 9_999.into())],
             DUCATI_WORLD => vec![("/Career/Credits", 5_000_000.into())],
             other => panic!("no edit for {other}"),
         }

@@ -70497,8 +70497,8 @@ World saves from %LOCALAPPDATA%\\RSDragonwilds\\Saved\\SaveGames. What lies in c
 World files (.db) from %APPDATA%\\Axolot Games\\Scrap Mechanic\\User\\User_<id>\\Save. How many of each item you carry and keep in chests. Tools are left alone. Close the game first.
 = Файлы миров (.db) из %APPDATA%\Axolot Games\Scrap Mechanic\User\User_<id>\Save. Сколько каждого предмета у вас с собой и в сундуках. Инструменты не меняются. Сначала закройте игру.
 
-SaveGameData files from %LOCALAPPDATA%\\SilentHill2\\Saved\\SaveGames. Health, drinks, syringes and ammunition. You can change an amount once you have picked up at least one. Close the game first.
-= Файлы SaveGameData из %LOCALAPPDATA%\SilentHill2\Saved\SaveGames. Здоровье, напитки, шприцы и патроны. Количество можно изменить, если вы уже подобрали хотя бы одну штуку. Сначала закройте игру.
+SaveGameData files from %LOCALAPPDATA%\\SilentHill2\\Saved\\SaveGames. Health, drinks, syringes and ammunition. Close the game first.
+= Файлы SaveGameData из %LOCALAPPDATA%\SilentHill2\Saved\SaveGames. Здоровье, напитки, шприцы и патроны. Сначала закройте игру.
 
 Player.sav from %LOCALAPPDATA%\\SurrounDead\\Saved\\SaveGames\\<slot>. Level, skill points, passive skills and needs. Close the game first.
 = Player.sav из %LOCALAPPDATA%\SurrounDead\Saved\SaveGames\<slot>. Уровень, очки навыков, пассивные навыки и потребности. Сначала закройте игру.
@@ -72954,8 +72954,8 @@ A PlayStation 2 save, on a memory card or exported as a single file. You can cha
 Game screen: gold, items, ammunition, and gifts
 = Экран игры: золото, предметы, боеприпасы, подарки
 
-A PlayStation 2 save, on a memory card or exported as a single file. You can change gold, items, ammunition, and gifts.
-= Сохранение PlayStation 2 на карте памяти или в отдельном файле. Можно изменить: золото, предметы, боеприпасы, подарки.
+A PlayStation 2 save, on a memory card or exported as a single file.
+= Сохранение PlayStation 2 на карте памяти или в отдельном файле.
 
 Game screen: funds and experience points of every pilot
 = Экран игры: средства, очки опыта каждого пилота
@@ -78369,14 +78369,8 @@ A PlayStation 2 save, on a memory card or exported as a single file. You can cha
 Game screen: money, samurai points, weapon stats, and items
 = Экран игры: деньги, очки самурая, характеристики оружия, предметы
 
-A PlayStation 2 save, on a memory card or exported as a single file. You can change money, samurai points, weapon stats, and items.
-= Сохранение PlayStation 2 на карте памяти или в отдельном файле. Можно изменить: деньги, очки самурая, характеристики оружия, предметы.
-
 Game screen: life and stats, tablets and scrolls
 = Экран игры: жизнь и характеристики, таблички и свитки
-
-A PlayStation 2 save, on a memory card or exported as a single file. You can change life and stats, tablets and scrolls.
-= Сохранение PlayStation 2 на карте памяти или в отдельном файле. Можно изменить: жизнь и характеристики, таблички и свитки.
 
 Game screen: gold, health, weapons and shields
 = Экран игры: золото, здоровье, оружие и щиты
@@ -79997,8 +79991,8 @@ Demolition Shot option
 Stage select
 = Выбор уровня
 
-A GameCube save (.gci). You can change money and the level, HP and stats of all six characters.
-= Сохранение GameCube (.gci). Можно изменить: деньги, уровень, HP и характеристики всех шести персонажей.
+A GameCube save (.gci).
+= Сохранение GameCube (.gci).
 
 Game screen: money and the level, HP and stats of all six characters
 = Экран игры: деньги, уровень, HP и характеристики всех шести персонажей
@@ -80011,9 +80005,6 @@ A GameCube save (.gci). You can change the party's TP and the experience of ever
 
 Game screen: the party's TP and the experience of every character
 = Экран игры: TP отряда, опыт каждого персонажа
-
-A GameCube save (.gci). You can change money, Happy Points, and battery.
-= Сохранение GameCube (.gci). Можно изменить: деньги, Happy Points, батарея.
 
 Game screen: money, Happy Points, and battery
 = Экран игры: деньги, Happy Points, батарея
@@ -80105,9 +80096,6 @@ A GameCube save (.gci). You can change how many of each card you own.
 Game screen: how many of each card you own
 = Экран игры: количество каждой карты
 
-A GameCube save (.gci). You can change the skill in each element and how many of each card you own.
-= Сохранение GameCube (.gci). Можно изменить: навык каждой стихии, количество каждой карты.
-
 Game screen: the skill in each element and how many of each card you own
 = Экран игры: навык каждой стихии, количество каждой карты
 
@@ -80162,9 +80150,6 @@ Upgrade 4
 Patrick
 = Патрик
 
-A GameCube save (.gci). You can change the experience, super moves and upgrades of both heroes.
-= Сохранение GameCube (.gci). Можно изменить: опыт, суперприёмы и улучшения обоих героев.
-
 Game screen: the experience, super moves and upgrades of both heroes
 = Экран игры: опыт, суперприёмы и улучшения обоих героев
 
@@ -80177,9 +80162,6 @@ shared_card_1.mcd, <save>.mcs (one save per card slot), <game>.gci
 A GameCube save (.gci). You can change units.
 = Сохранение GameCube (.gci). Можно изменить: единицы.
 
-A GameCube save (.gci). You can change coins and lives.
-= Сохранение GameCube (.gci). Можно изменить: монеты и жизни.
-
 Game screen: coins and lives
 = Экран игры: монеты и жизни
 
@@ -80189,11 +80171,8 @@ Game screen: coins and lives
 A Dreamcast save (.vms or .dci). You can change chapters unlocked.
 = Сохранение Dreamcast (.vms или .dci). Можно изменить: открытые главы.
 
-A Game Boy Color save from an emulator or a cartridge. You can change gold and items.
-= Сохранение Game Boy Color из эмулятора или с картриджа. Можно изменить: золото и предметы.
-
-A Game Boy Color save from an emulator or a cartridge. You can change gold, Martian Ammo and Life Atoms.
-= Сохранение Game Boy Color из эмулятора или с картриджа. Можно изменить: золото, марсианские патроны и атомы жизни.
+A Game Boy Color save from an emulator or a cartridge.
+= Сохранение Game Boy Color из эмулятора или с картриджа.
 
 A Game Boy Color save from an emulator or a cartridge. You can change health, weapons with their energy, and Sub Tanks.
 = Сохранение Game Boy Color из эмулятора или с картриджа. Можно изменить: здоровье, оружие с его энергией, запасные баки.
@@ -81109,20 +81088,23 @@ A Game Boy save from an emulator or a cartridge. You can change the money and ea
 A Game Boy save from an emulator or a cartridge. You can change the money and each character's level, HP and MP.
 = Сохранение Game Boy из эмулятора или с картриджа. Можно изменить: деньги, уровень, HP и MP каждого персонажа.
 
+A Game Boy save from an emulator or a cartridge.
+= Сохранение Game Boy из эмулятора или с картриджа.
+
 An NES save from an emulator or a cartridge. You can change the money and each character's level, experience and HP.
 = Сохранение NES из эмулятора или с картриджа. Можно изменить: деньги, уровень, опыт и HP каждого персонажа.
 
 A saved game (.pir) from the game's save disk. You can change the gold.
 = Сохранение (.pir) с дискеты сохранений игры. Можно изменить золото.
 
-A saved game (CIVIL0.SVE) from the game's save disk. You can change your gold, government and advances, your rivals' gold, and the size, food, shields and buildings of your cities.
-= Сохранение (CIVIL0.SVE) с дискеты сохранений игры. Можно изменить своё золото, форму правления и открытия, золото соперников, а также размер, пищу, щиты и постройки своих городов.
+A saved game (CIVIL0.SVE) from the game's save disk.
+= Сохранение (CIVIL0.SVE) с дискеты сохранений игры.
 
-A saved game (save01.mm3) from the game's save disk. You can change the party's gold, gems and food, and each character's level, experience, points and attributes.
-= Сохранение (save01.mm3) с дискеты сохранений игры. Можно изменить золото, самоцветы и еду отряда, а также уровень, опыт, очки и характеристики каждого персонажа.
+A saved game (save01.mm3) from the game's save disk.
+= Сохранение (save01.mm3) с дискеты сохранений игры.
 
-One character to a file. Copy it off the game's save disk or drawer, and put it back afterwards. You can change the experience, Hit Points, abilities and money.
-= Один персонаж в файле. Скопируйте его с дискеты или из папки сохранений игры, а потом верните на место. Можно изменить опыт, очки здоровья, характеристики и деньги.
+One character to a file. Copy it off the game's save disk or drawer, and put it back afterwards.
+= Один персонаж в файле. Скопируйте его с дискеты или из папки сохранений игры, а потом верните на место.
 
 The game's save disk or drawer: an Amiga emulator keeps a save disk as an .adf image, and a game installed on a hard disk keeps its saves in its own drawer
 = Дискета или папка сохранений игры: эмулятор Amiga хранит дискету сохранений как образ .adf, а игра, установленная на жёсткий диск, хранит сохранения в своей папке
@@ -81355,8 +81337,8 @@ Game screen: gold, and the rooms, spells, traps and doors you can use
 Game screen: money and the level, HP and stats of all six characters of the first game
 = Экран игры: деньги, а также уровень, ОЗ и характеристики всех шести персонажей первой игры
 
-data1, data2 and so on in Batenkaitos1\Batenkaitos_Data\sd\py. You can change money and the level, HP and stats of all six characters of the first game.
-= data1, data2 и так далее в Batenkaitos1\Batenkaitos_Data\sd\py. Можно изменить: деньги, а также уровень, ОЗ и характеристики всех шести персонажей первой игры.
+data1, data2 and so on in Batenkaitos1\Batenkaitos_Data\sd\py.
+= data1, data2 и так далее в Batenkaitos1\Batenkaitos_Data\sd\py.
 
 A PlayStation 2 save, on a memory card or exported as a single file. You can change money, essence, experience, and the quantity in each item slot.
 = Сохранение PlayStation 2 на карте памяти или в отдельном файле. Можно изменить: деньги, эссенция, опыт, количество в каждой ячейке предметов.
@@ -81781,8 +81763,8 @@ A Game Boy save from an emulator or a cartridge. You can change the gold, HP and
 Game screen: gold, items, and each character's HP, MP and stats
 = Экран игры: золото, предметы, а также HP, MP и характеристики каждого персонажа
 
-A Game Boy save of the Japanese version (Selection II) from an emulator or a cartridge. You can change the gold, the items, and each character's HP, MP and stats.
-= Сохранение Game Boy японской версии (Selection II) из эмулятора или с картриджа. Можно изменить: золото, предметы, а также HP, MP и характеристики каждого персонажа.
+A Game Boy save of the Japanese version (Selection II) from an emulator or a cartridge.
+= Сохранение Game Boy японской версии (Selection II) из эмулятора или с картриджа.
 
 Save 1: materials
 = Сохранение 1: материалы
@@ -85369,8 +85351,8 @@ A PlayStation save, on a memory card or exported as a single file. You can chang
 Game screen: HP, MP, weapons, armor, accessories and items
 = Экран игры: ОЗ, ОМ, оружие, броня, аксессуары и предметы
 
-A PlayStation save, on a memory card or exported as a single file. You can change HP, MP, weapons, armor, accessories and items.
-= Сохранение PlayStation на карте памяти или в отдельном файле. Можно изменить: ОЗ, ОМ, оружие, броня, аксессуары и предметы.
+A PlayStation save, on a memory card or exported as a single file.
+= Сохранение PlayStation на карте памяти или в отдельном файле.
 
 Game screen: potch, and every character's level, experience, HP, stats and weapon level
 = Экран игры: потчи, а также уровень, опыт, ОЗ, характеристики и уровень оружия каждого персонажа
@@ -85543,8 +85525,8 @@ Aptitudes
 Game screen: hero's level, attribute points, skill points and aura
 = Экран игры: уровень героя, очки характеристик, очки навыков, аура
 
-You can change the hero's level, attribute points, skill points and aura.
-= Можно изменить: уровень героя, очки характеристик, очки навыков, аура.
+You can change attribute points, skill points and aura.
+= Можно изменить: очки характеристик, очки навыков, аура.
 
 Game screen: Force spheres, concept art and cinematics
 = Экран игры: сферы Силы, концепт-арты, ролики
@@ -85798,8 +85780,8 @@ You can change the difficulty, play time and times saved.
 Game screen: the character's level, health and magic points, attributes and skill levels
 = Экран игры: уровень, здоровье и очки магии персонажа, характеристики, уровни навыков
 
-You can change the character's level, health and magic points, attributes and skill levels.
-= Можно изменить: уровень, здоровье и очки магии персонажа, характеристики, уровни навыков.
+You can change the character's experience.
+= Можно изменить: опыт.
 
 Max magic points
 = Макс. очки магии
@@ -85849,8 +85831,8 @@ P$
 Game screen: experience, health and energy, skill points and levels unlocked
 = Экран игры: опыт, здоровье и энергия, очки навыков, открытые уровни
 
-You can change the experience, health and energy, skill points and levels unlocked.
-= Можно изменить: опыт, здоровье и энергия, очки навыков, открытые уровни.
+You can change the experience and the levels unlocked.
+= Можно изменить: опыт, открытые уровни.
 
 Game screen: credits, event medals, cars and upgrades and challenge scores
 = Экран игры: кредиты, медали за события, машины и улучшения, очки за испытания

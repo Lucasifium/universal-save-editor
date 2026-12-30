@@ -9,7 +9,8 @@ use crate::tree::TreeDoc;
 
 const KIND: &str = "Theos: Cities of Myth save";
 const HEAD: &[u8] = b"\x07\x00\x00\x00\x06\x00\x00\x00HEADER";
-const MOST: i64 = 9_999_999;
+/// The highest in public saves.
+const MOST: i64 = 225_885;
 
 /// The treasury is the one group of six that starts with three numbers, then a yes or no and a
 /// fourth number. The money comes first.

@@ -43,6 +43,9 @@ fn weapons(d: &[u8]) -> Option<(String, Vec<Weapon>)> {
     Some((String::from_utf8_lossy(&d[from..from + digits]).into_owned(), out))
 }
 
+/// The most rounds seen with a weapon in public saves. Any other weapon only shows its rounds.
+const CARRIED: [(&str, i64); 7] = [("Famas", 237), ("P90", 456), ("SVD", 14), ("PKM", 500), ("M29", 106), ("Stinger", 2), ("Frag Grenade", 4)];
+
 pub fn looks(d: &[u8]) -> bool {
     d.len() == LEN && d.starts_with(&HEAD) && weapons(d).is_some()
 }
@@ -53,9 +56,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     b.big_endian = true;
     for (i, w) in all.into_iter().enumerate() {
         let row = (i + 1).to_string();
-        let most = if w.name.contains("Grenade") || w.name == "Stinger" { 99 } else { 999 };
+        let most = CARRIED.iter().find(|c| c.0 == w.name).map(|c| c.1.max(be32(d, w.ammo).into()));
         b.info(&["Weapons", &row, tx("Weapon")], w.name);
-        b.ranged(&["Weapons", &row, tx("Ammo")], w.ammo, Kind::U32, 0, most.max(be32(d, w.ammo).into()));
+        b.limited(&["Weapons", &row, tx("Ammo")], w.ammo, Kind::U32, 0, most);
     }
     b.info(&["Save", tx("Last checkpoint")], checkpoint);
     Ok(b.finish(KIND, Checksum::None))
@@ -90,10 +93,10 @@ mod tests {
         assert_eq!(doc.to_bytes().unwrap(), d);
         assert_eq!(doc.view["Weapons"]["8"], serde_json::json!({"Weapon": "Frag Grenade", "Ammo": 4}));
         assert_eq!(doc.view["Save"]["Last checkpoint"], "13");
-        doc.set("/Weapons/1/Ammo", 999.into()).unwrap();
-        assert!(doc.set("/Weapons/8/Ammo", 100.into()).is_err());
+        doc.set("/Weapons/1/Ammo", 100.into()).unwrap();
+        assert!(doc.set("/Weapons/8/Ammo", 5.into()).is_err());
         let out = doc.to_bytes().unwrap();
-        assert_eq!(parse(&out).unwrap().view["Weapons"]["1"]["Ammo"], 999);
+        assert_eq!(parse(&out).unwrap().view["Weapons"]["1"]["Ammo"], 100);
         assert!(!looks(&vec![0; LEN]) && !looks(&d[..LEN - 1]));
     }
 

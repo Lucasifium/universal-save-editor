@@ -3,7 +3,7 @@ tab = "Character"
 accent = [70, 110, 190]
 kind = "Curse of the Azure Bonds character"
 markers = []
-subtitle = "One character to a file. Copy it off the game's save disk or drawer, and put it back afterwards. You can change the experience, Hit Points, abilities and money."
+subtitle = "One character to a file. Copy it off the game's save disk or drawer, and put it back afterwards."
 
 [[sections]]
 title = "Character"

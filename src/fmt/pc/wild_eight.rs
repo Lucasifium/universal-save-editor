@@ -9,8 +9,6 @@ use crate::tree::TreeDoc;
 
 const KIND: &str = "The Wild Eight player";
 const SKILLS_AT: usize = 28;
-/// What a slot is known to hold.
-const STACK: i64 = 100;
 /// The highest level of the skills that have more than one.
 const LEVELS: [(&str, i64); 11] = [
     ("DamageModifier", 4),
@@ -52,15 +50,10 @@ fn read(d: &[u8]) -> Option<TreeDoc> {
         }
         let name = spaced(w.net_text()?);
         let at = w.at;
-        let now = i64::from(w.u32()?);
+        w.u32()?;
         w.take(4)?;
         let path = ["Backpack", &format!("{i}. {name}"), tx("Count")];
-        // Tools and clothes take a slot each.
-        if now > 1 {
-            b.ranged(&path, at, Kind::I32, 1, STACK.max(now));
-        } else {
-            b.info(&path, now);
-        }
+        b.shown(&path, at, Kind::I32);
     }
     Some(b.finish(KIND, Checksum::None))
 }
@@ -85,11 +78,10 @@ mod tests {
         assert_eq!(doc.to_bytes().unwrap(), d);
         assert_eq!(doc.view["Backpack"]["1. Stone"]["Count"], 80);
         assert_eq!(doc.view["Backpack"]["3. Ice Axe"]["Count"], 1);
-        doc.set("/Backpack/1. Stone/Count", 100.into()).unwrap();
         doc.set("/Skills/Backpack/Level", 5.into()).unwrap();
         assert!(doc.set("/Skills/Build/Level", 2.into()).is_err());
         let back = parse(&doc.to_bytes().unwrap()).unwrap();
-        assert_eq!((&back.view["Backpack"]["1. Stone"]["Count"], &back.view["Skills"]["Backpack"]["Level"]), (&100.into(), &5.into()));
+        assert_eq!((&back.view["Backpack"]["1. Stone"]["Count"], &back.view["Skills"]["Backpack"]["Level"]), (&80.into(), &5.into()));
     }
 
     #[test]

@@ -94,7 +94,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let class = class.rsplit('.').next().unwrap_or(class).to_ascii_lowercase();
         let Some((_, name, magazine)) = WEAPONS.iter().find(|w| class.starts_with(w.0)) else { continue };
         let name = unique(&mut names, name);
-        b.ranged(&["Weapons", &name, tx("Spare rounds")], at, Kind::U32, 0, 9999);
+        b.shown(&["Weapons", &name, tx("Spare rounds")], at, Kind::U32);
         b.ranged(&["Weapons", &name, tx("Rounds loaded")], at + 4, Kind::U32, 0, *magazine);
     }
     Ok(b.finish(KIND, Checksum::None))
@@ -142,7 +142,7 @@ mod tests {
         assert_eq!(doc.kind_name, KIND);
         assert_eq!(doc.view, json!({"Game": {"Checkpoint": "CP01_BoF.s1"}, "Weapons": {"M1 Carbine": {"Spare rounds": 224, "Rounds loaded": 15}, "M1911": {"Spare rounds": 147, "Rounds loaded": 7}}}));
         assert_eq!(doc.to_bytes().unwrap(), raw);
-        doc.set("/Weapons/M1911/Spare rounds", json!(999)).unwrap();
+        doc.set("/Weapons/M1911/Rounds loaded", json!(3)).unwrap();
         let again = crate::fmt::parse_binary(&doc.to_bytes().unwrap()).unwrap();
         assert_eq!(again.view, doc.view);
     }

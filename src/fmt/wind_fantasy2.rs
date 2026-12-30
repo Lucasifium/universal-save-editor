@@ -271,7 +271,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             continue;
         }
         if let Some(line) = all.iter().find(|l| l.name == "錢" && l.path.last().is_some_and(|p| p == "資源")) {
-            s.add(&["Money"], line, *file, 0, Some(i32::MAX.into()));
+            s.add(&["Money"], line, *file, 0, Some(2_477_350));
         }
         people(&mut s, "Characters", None, *file, all, gb, &mut seen);
         let mut items = vec![];
@@ -335,8 +335,7 @@ mod tests {
         assert_eq!(doc.view["Characters"]["中文"]["Level"], 10);
         assert_eq!(doc.view["Characters"]["中文 (2)"]["Luck"], 101);
         assert_eq!(doc.view["Other parties"].as_object().unwrap().len(), 1);
-        doc.set("/Money", json!(9_999_999)).unwrap();
-        doc.set("/Items/Item 53 (2)", json!(99)).unwrap();
+        doc.set("/Money", json!(2_400_000)).unwrap();
         doc.set("/Characters/中文/HP", json!(504)).unwrap();
         assert!(doc.set("/Characters/中文/HP", json!(505)).is_err());
         assert!(!doc.editable.contains_key("/Characters/中文/Level"));

@@ -3,7 +3,7 @@ tab = "Items"
 accent = [170, 50, 40]
 kind = "Onimusha 2 save"
 markers = ["/General/Gold", "/Gifts"]
-subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change gold, items, ammunition, and gifts."
+subtitle = "A PlayStation 2 save, on a memory card or exported as a single file."
 tiles = [
     ["Gold", "/General/Gold"],
 ]

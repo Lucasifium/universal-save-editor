@@ -2,7 +2,7 @@
 @diff|1=Easy|2=Normal|3=Hard
 Keen>Lives|7a|u16|0..99
 Keen>Ammo|68|u16|0..99
-Keen>Score|60|u32|0..99999999
+Keen>Score|60|u32|0..358200
 Keen>Difficulty|7c|u16|@diff
 Items>Wet suit|6c|u16|@yn
 Finished levels>Level 1|30|u16|0..1

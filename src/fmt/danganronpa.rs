@@ -11,7 +11,7 @@
 //!
 //! The places are the ones of dr1-save-bridge, dr1-vita-converter, DR1 Coin Editor and V3SaveManager.
 
-use super::bytes::{i32_at, put32, size_at, u16_at, u32_at};
+use super::bytes::{i32_at, put32, size_at, u32_at};
 use super::fields::{Builder, Checksum, Kind};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
@@ -156,6 +156,7 @@ pub fn parse_v3(d: &[u8]) -> Result<TreeDoc, String> {
 #[cfg(test)]
 mod tests {
     use super::*;
+    use crate::fmt::bytes::u16_at;
     use crate::fmt::parse_binary;
     use serde_json::{json, Value};
 

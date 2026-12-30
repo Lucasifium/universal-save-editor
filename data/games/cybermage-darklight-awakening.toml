@@ -9,3 +9,8 @@ subtitle = '''Close the game first.'''
 title = "Items"
 path = "/Items"
 shape = "map"
+
+[[lists]]
+title = "Ammunition"
+path = "/Ammunition"
+shape = "map"

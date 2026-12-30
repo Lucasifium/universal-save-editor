@@ -44,7 +44,8 @@ pub fn looks(d: &[u8]) -> bool {
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let gems = number(d, GEMS, CARRIED).filter(|_| looks(d)).ok_or("not a Gravity Rush save")?;
     let mut b = Builder::new(d);
-    b.ranged(&["Status", "Precious Gems", "Value"], gems, Kind::F32Int, 0, 999_999);
+    // The highest in public saves.
+    b.ranged(&["Status", "Precious Gems", "Value"], gems, Kind::F32Int, 0, 2581);
     for (name, key) in [("Music volume", hash("VolumeBGM")), ("Sound volume", hash("VolumeSE"))] {
         if let Some(at) = number(d, hash("Option"), key) {
             b.ranged(&["Status", name, "Value"], at, Kind::PercentF32, 0, 100);
@@ -85,7 +86,7 @@ mod tests {
         assert_eq!(doc.to_bytes().unwrap(), d);
         assert_eq!(doc.view["Status"]["Precious Gems"]["Value"], 250);
         assert_eq!(doc.view["Status"]["Music volume"]["Value"], 60.0);
-        doc.set("/Status/Precious Gems/Value", 9000.into()).unwrap();
+        doc.set("/Status/Precious Gems/Value", 2500.into()).unwrap();
         let new = doc.to_bytes().unwrap();
         assert_eq!(new.len(), d.len());
         assert_eq!(parse(&new).unwrap().view, doc.view);

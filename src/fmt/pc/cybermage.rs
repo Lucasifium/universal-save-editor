@@ -1,6 +1,7 @@
 //! CyberMage: Darklight Awakening (`SAVE00?.DAT`): seven numbers, then 23 places for carried
 //! things, 40 bytes each: the name in the language of the game, a number, a picture, the kind of
-//! ammunition, how much there is, and what sort of thing it is. The rest is the level.
+//! ammunition, how much there is, and what sort of thing it is. Behind them are the ammunition of
+//! each kind and the most the player can carry of it. The rest is the level.
 
 use super::super::bytes::{le16, le32};
 use super::super::fields::{Builder, Checksum, Kind};
@@ -15,9 +16,14 @@ const PLACES: usize = 23;
 const NAME: usize = 20;
 const COUNT: usize = 28;
 const SORT: usize = 32;
+/// The ammunition of the kinds from `FIRST_KIND` on, and the most of each.
+const AMMUNITION: usize = 0x698;
+const MOST: usize = 0x6B0;
+const KINDS: usize = 9;
+const FIRST_KIND: usize = 4;
+const WEAPON: u8 = 6;
 /// Weapons with their ammunition, medicine and armor plates are counted.
 const COUNTED: [u8; 3] = [6, 9, 11];
-const MOST: i64 = 999;
 
 /// The letters are those of DOS, with the umlauts of the German game where control codes were.
 fn name(d: &[u8]) -> Option<String> {
@@ -55,7 +61,14 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             continue;
         }
         let Some(name) = name(&item[..NAME]).filter(|n| !seen.contains(n)) else { continue };
-        b.ranged(&["Items", &name], at + COUNT, Kind::U32, 1, MOST);
+        b.shown(&["Items", &name], at + COUNT, Kind::U32);
+        let kind = (le32(item, NAME + 4) as usize).checked_sub(FIRST_KIND).filter(|k| item[SORT] == WEAPON && *k < KINDS);
+        if let Some(at) = kind.map(|k| AMMUNITION + 2 * k) {
+            let most = le16(d, at + MOST - AMMUNITION);
+            if (1..1000).contains(&most) && le16(d, at) <= most {
+                b.ranged(&["Ammunition", &name], at, Kind::U16, 0, most.into());
+            }
+        }
         seen.push(name);
     }
     if b.is_empty() {
@@ -80,6 +93,9 @@ mod tests {
             put32(&mut d, at + COUNT, count);
             d[at + SORT] = sort;
         }
+        put32(&mut d, ITEMS + 2 * ITEM + NAME + 4, 9);
+        put16(&mut d, AMMUNITION + 10, 38);
+        put16(&mut d, MOST + 10, 500);
         d
     }
 
@@ -89,9 +105,11 @@ mod tests {
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
         assert_eq!(doc.view["Items"], serde_json::json!({ "MEDIZIN": 3, "BLASTER": 250 }));
-        doc.set("/Items/BLASTER", 999.into()).unwrap();
+        assert_eq!(doc.view["Ammunition"], serde_json::json!({ "BLASTER": 38 }));
+        doc.set("/Ammunition/BLASTER", 500.into()).unwrap();
+        assert!(doc.set("/Ammunition/BLASTER", 501.into()).is_err());
         let out = doc.to_bytes().unwrap();
-        assert_eq!(le32(&out, ITEMS + 2 * ITEM + COUNT), 999);
+        assert_eq!(le16(&out, AMMUNITION + 10), 500);
         assert!(!looks(&d[..5000]) && !looks(&vec![0; 100_100]));
     }
 

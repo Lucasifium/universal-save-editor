@@ -92,10 +92,10 @@ pub fn parse(file: &[u8]) -> Result<TreeDoc, String> {
         for (name, brother) in BROTHERS {
             let at = at + brother;
             b.info(&[&slot, "Brothers", name, "Level"], d[at + LEVEL]);
-            b.ranged(&[&slot, "Brothers", name, "HP"], at, Kind::U16, 0, most(at, 999));
-            b.ranged(&[&slot, "Brothers", name, "BP"], at + 6, Kind::U16, 0, most(at + 6, 999));
+            b.shown(&[&slot, "Brothers", name, "HP"], at, Kind::U16);
+            b.shown(&[&slot, "Brothers", name, "BP"], at + 6, Kind::U16);
             for (stat, i) in STATS {
-                b.ranged(&[&slot, "Brothers", name, stat], at + i, Kind::U16, 1, most(at + i, 999));
+                b.shown(&[&slot, "Brothers", name, stat], at + i, Kind::U16);
             }
         }
     }
@@ -130,14 +130,13 @@ mod tests {
             let mut doc = parse(&file).unwrap();
             assert_eq!(doc.to_bytes().unwrap(), file);
             assert_eq!(doc.view.pointer("/Slot 1/Brothers/Luigi/Power").unwrap(), 46);
-            doc.set("/Slot 1/Brothers/Luigi/Power", 146.into()).unwrap();
             doc.set("/Slot 1/Coins", 9999.into()).unwrap();
             assert!(doc.set("/Slot 1/Coins", 10_000.into()).is_err());
             let new = doc.to_bytes().unwrap();
             assert_eq!(new.len(), file.len());
             let (new, _) = plain(&new).unwrap();
             assert_eq!(slots(&new).len(), 1);
-            assert_eq!((short(&new, FIRST + 0x6A + 12), short(&new, FIRST + 0x6A + 14)), (146, 147));
+            assert_eq!((short(&new, FIRST + 0x6A + 12), short(&new, FIRST + 0x6A + 14)), (46, 47));
         }
     }
 

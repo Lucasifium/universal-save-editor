@@ -12,7 +12,8 @@ const KEY: &[u8; 8] = b"dgrswfb!";
 const LEN: usize = 77_824;
 const ROW: usize = 24;
 const NAME: usize = 20;
-const MOST: i64 = 99_999_999;
+/// The highest in public saves.
+const MOST: i64 = 4_595_300;
 
 /// Totals, by the name the save uses.
 const TOTALS: [(&str, &str); 14] = [
@@ -99,7 +100,7 @@ mod tests {
         assert!(doc.set("/Best scores/2/Score", (MOST + 1).into()).is_err());
         let out = xor(&doc.to_bytes().unwrap());
         assert_eq!(le32(&out, find(&out, "UnlockChar").unwrap()), 3);
-        assert_eq!(le32(&out, find(&out, "ScoreRankScore_1").unwrap()), 99_999_999);
+        assert_eq!(le32(&out, find(&out, "ScoreRankScore_1").unwrap()), MOST as u32);
         assert!(!looks(&vec![0; LEN]));
     }
 

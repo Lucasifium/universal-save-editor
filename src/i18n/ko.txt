@@ -70467,8 +70467,8 @@ World saves from %LOCALAPPDATA%\\RSDragonwilds\\Saved\\SaveGames. What lies in c
 World files (.db) from %APPDATA%\\Axolot Games\\Scrap Mechanic\\User\\User_<id>\\Save. How many of each item you carry and keep in chests. Tools are left alone. Close the game first.
 = %APPDATA%\Axolot Games\Scrap Mechanic\User\User_<id>\Save의 월드 파일(.db). 들고 있거나 상자에 넣어 둔 아이템별 개수. 도구는 건드리지 않습니다. 먼저 게임을 종료하세요.
 
-SaveGameData files from %LOCALAPPDATA%\\SilentHill2\\Saved\\SaveGames. Health, drinks, syringes and ammunition. You can change an amount once you have picked up at least one. Close the game first.
-= %LOCALAPPDATA%\SilentHill2\Saved\SaveGames의 SaveGameData 파일. 체력, 드링크, 주사기, 탄약. 하나라도 주운 것만 개수를 바꿀 수 있습니다. 먼저 게임을 종료하세요.
+SaveGameData files from %LOCALAPPDATA%\\SilentHill2\\Saved\\SaveGames. Health, drinks, syringes and ammunition. Close the game first.
+= %LOCALAPPDATA%\SilentHill2\Saved\SaveGames의 SaveGameData 파일. 체력, 드링크, 주사기, 탄약. 먼저 게임을 종료하세요.
 
 Player.sav from %LOCALAPPDATA%\\SurrounDead\\Saved\\SaveGames\\<slot>. Level, skill points, passive skills and needs. Close the game first.
 = %LOCALAPPDATA%\SurrounDead\Saved\SaveGames\<slot>의 Player.sav. 레벨, 스킬 포인트, 패시브 스킬, 욕구. 먼저 게임을 종료하세요.
@@ -72924,8 +72924,8 @@ A PlayStation 2 save, on a memory card or exported as a single file. You can cha
 Game screen: gold, items, ammunition, and gifts
 = 게임 화면: 골드, 아이템, 탄약, 선물
 
-A PlayStation 2 save, on a memory card or exported as a single file. You can change gold, items, ammunition, and gifts.
-= PlayStation 2 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: 골드, 아이템, 탄약, 선물.
+A PlayStation 2 save, on a memory card or exported as a single file.
+= PlayStation 2 세이브(메모리 카드 또는 따로 내보낸 파일).
 
 Game screen: funds and experience points of every pilot
 = 게임 화면: 자금, 모든 파일럿의 경험치
@@ -78339,14 +78339,8 @@ A PlayStation 2 save, on a memory card or exported as a single file. You can cha
 Game screen: money, samurai points, weapon stats, and items
 = 게임 화면: 돈, 사무라이 포인트, 무기 능력치, 아이템
 
-A PlayStation 2 save, on a memory card or exported as a single file. You can change money, samurai points, weapon stats, and items.
-= PlayStation 2 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: 돈, 사무라이 포인트, 무기 능력치, 아이템.
-
 Game screen: life and stats, tablets and scrolls
 = 게임 화면: 생명력과 능력치, 석판과 두루마리
-
-A PlayStation 2 save, on a memory card or exported as a single file. You can change life and stats, tablets and scrolls.
-= PlayStation 2 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: 생명력과 능력치, 석판과 두루마리.
 
 Game screen: gold, health, weapons and shields
 = 게임 화면: 골드, 체력, 무기와 방패
@@ -79967,8 +79961,8 @@ Demolition Shot option
 Stage select
 = 스테이지 선택
 
-A GameCube save (.gci). You can change money and the level, HP and stats of all six characters.
-= 게임큐브 세이브(.gci). 바꿀 수 있는 값: 돈, 캐릭터 6명의 레벨, HP, 능력치.
+A GameCube save (.gci).
+= 게임큐브 세이브(.gci).
 
 Game screen: money and the level, HP and stats of all six characters
 = 게임 화면: 돈, 캐릭터 6명의 레벨, HP, 능력치
@@ -79981,9 +79975,6 @@ A GameCube save (.gci). You can change the party's TP and the experience of ever
 
 Game screen: the party's TP and the experience of every character
 = 게임 화면: 파티의 TP, 모든 캐릭터의 경험치
-
-A GameCube save (.gci). You can change money, Happy Points, and battery.
-= 게임큐브 세이브(.gci). 바꿀 수 있는 값: 돈, 해피 포인트, 배터리.
 
 Game screen: money, Happy Points, and battery
 = 게임 화면: 돈, 해피 포인트, 배터리
@@ -80075,9 +80066,6 @@ A GameCube save (.gci). You can change how many of each card you own.
 Game screen: how many of each card you own
 = 게임 화면: 카드별 보유 수
 
-A GameCube save (.gci). You can change the skill in each element and how many of each card you own.
-= 게임큐브 세이브(.gci). 바꿀 수 있는 값: 속성별 스킬, 카드별 보유 수.
-
 Game screen: the skill in each element and how many of each card you own
 = 게임 화면: 속성별 스킬, 카드별 보유 수
 
@@ -80132,9 +80120,6 @@ Upgrade 4
 Patrick
 = 뚱이
 
-A GameCube save (.gci). You can change the experience, super moves and upgrades of both heroes.
-= 게임큐브 세이브(.gci). 바꿀 수 있는 값: 두 영웅의 경험치, 슈퍼 기술, 업그레이드.
-
 Game screen: the experience, super moves and upgrades of both heroes
 = 게임 화면: 두 영웅의 경험치, 슈퍼 기술, 업그레이드
 
@@ -80147,9 +80132,6 @@ shared_card_1.mcd, <save>.mcs (one save per card slot), <game>.gci
 A GameCube save (.gci). You can change units.
 = 게임큐브 세이브(.gci). 바꿀 수 있는 값: 유닛.
 
-A GameCube save (.gci). You can change coins and lives.
-= 게임큐브 세이브(.gci). 바꿀 수 있는 값: 코인과 목숨.
-
 Game screen: coins and lives
 = 게임 화면: 코인과 목숨
 
@@ -80159,11 +80141,8 @@ Game screen: coins and lives
 A Dreamcast save (.vms or .dci). You can change chapters unlocked.
 = 드림캐스트 세이브(.vms 또는 .dci). 바꿀 수 있는 값: 해금된 챕터.
 
-A Game Boy Color save from an emulator or a cartridge. You can change gold and items.
-= 게임보이 컬러 세이브(에뮬레이터 또는 카트리지에서 꺼낸 파일). 바꿀 수 있는 값: 골드와 아이템.
-
-A Game Boy Color save from an emulator or a cartridge. You can change gold, Martian Ammo and Life Atoms.
-= 게임보이 컬러 세이브(에뮬레이터 또는 카트리지에서 꺼낸 파일). 바꿀 수 있는 값: 골드, 화성 탄약, 생명 원자.
+A Game Boy Color save from an emulator or a cartridge.
+= 게임보이 컬러 세이브(에뮬레이터 또는 카트리지에서 꺼낸 파일).
 
 A Game Boy Color save from an emulator or a cartridge. You can change health, weapons with their energy, and Sub Tanks.
 = 게임보이 컬러 세이브(에뮬레이터 또는 카트리지에서 꺼낸 파일). 바꿀 수 있는 값: 체력, 무기와 에너지, 서브 탱크.
@@ -81079,20 +81058,23 @@ A Game Boy save from an emulator or a cartridge. You can change the money and ea
 A Game Boy save from an emulator or a cartridge. You can change the money and each character's level, HP and MP.
 = 게임보이 세이브(에뮬레이터 또는 카트리지에서 꺼낸 파일). 바꿀 수 있는 값: 돈, 각 캐릭터의 레벨, HP, MP.
 
+A Game Boy save from an emulator or a cartridge.
+= 게임보이 세이브(에뮬레이터 또는 카트리지에서 꺼낸 파일).
+
 An NES save from an emulator or a cartridge. You can change the money and each character's level, experience and HP.
 = NES 세이브(에뮬레이터 또는 카트리지에서 꺼낸 파일). 바꿀 수 있는 값: 돈, 각 캐릭터의 레벨, 경험치, HP.
 
 A saved game (.pir) from the game's save disk. You can change the gold.
 = 게임의 세이브 디스크에 있는 세이브(.pir). 골드를 바꿀 수 있습니다.
 
-A saved game (CIVIL0.SVE) from the game's save disk. You can change your gold, government and advances, your rivals' gold, and the size, food, shields and buildings of your cities.
-= 게임의 세이브 디스크에 있는 세이브(CIVIL0.SVE). 바꿀 수 있는 값: 내 골드, 정부, 기술, 경쟁국의 골드, 도시의 크기, 식량, 방패, 건물.
+A saved game (CIVIL0.SVE) from the game's save disk.
+= 게임의 세이브 디스크에 있는 세이브(CIVIL0.SVE).
 
-A saved game (save01.mm3) from the game's save disk. You can change the party's gold, gems and food, and each character's level, experience, points and attributes.
-= 게임의 세이브 디스크에 있는 세이브(save01.mm3). 바꿀 수 있는 값: 파티의 골드, 보석, 식량과 각 캐릭터의 레벨, 경험치, 포인트, 능력치.
+A saved game (save01.mm3) from the game's save disk.
+= 게임의 세이브 디스크에 있는 세이브(save01.mm3).
 
-One character to a file. Copy it off the game's save disk or drawer, and put it back afterwards. You can change the experience, Hit Points, abilities and money.
-= 파일 하나에 캐릭터 하나. 게임의 세이브 디스크나 폴더에서 복사한 뒤 편집하고 다시 넣어 두세요. 바꿀 수 있는 값: 경험치, 히트 포인트, 능력치, 돈.
+One character to a file. Copy it off the game's save disk or drawer, and put it back afterwards.
+= 파일 하나에 캐릭터 하나. 게임의 세이브 디스크나 폴더에서 복사한 뒤 편집하고 다시 넣어 두세요.
 
 The game's save disk or drawer: an Amiga emulator keeps a save disk as an .adf image, and a game installed on a hard disk keeps its saves in its own drawer
 = 게임의 세이브 디스크 또는 폴더: Amiga 에뮬레이터는 세이브 디스크를 .adf 이미지로 보관하고, 하드 디스크에 설치한 게임은 자기 폴더에 세이브를 둡니다
@@ -81325,8 +81307,8 @@ Game screen: gold, and the rooms, spells, traps and doors you can use
 Game screen: money and the level, HP and stats of all six characters of the first game
 = 게임 화면: 첫 번째 게임의 돈과 여섯 캐릭터의 레벨, HP, 능력치
 
-data1, data2 and so on in Batenkaitos1\Batenkaitos_Data\sd\py. You can change money and the level, HP and stats of all six characters of the first game.
-= Batenkaitos1\Batenkaitos_Data\sd\py의 data1, data2 등. 바꿀 수 있는 것: 첫 번째 게임의 돈과 여섯 캐릭터의 레벨, HP, 능력치.
+data1, data2 and so on in Batenkaitos1\Batenkaitos_Data\sd\py.
+= Batenkaitos1\Batenkaitos_Data\sd\py의 data1, data2 등.
 
 A PlayStation 2 save, on a memory card or exported as a single file. You can change money, essence, experience, and the quantity in each item slot.
 = PlayStation 2 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: 돈, 정수, 경험치, 각 아이템 칸의 수량.
@@ -81751,8 +81733,8 @@ A Game Boy save from an emulator or a cartridge. You can change the gold, HP and
 Game screen: gold, items, and each character's HP, MP and stats
 = 게임 화면: 골드, 아이템, 각 캐릭터의 HP, MP와 능력치
 
-A Game Boy save of the Japanese version (Selection II) from an emulator or a cartridge. You can change the gold, the items, and each character's HP, MP and stats.
-= 일본판(Selection II) 게임보이 세이브(에뮬레이터 또는 카트리지에서 꺼낸 파일). 바꿀 수 있는 값: 골드, 아이템, 각 캐릭터의 HP, MP와 능력치.
+A Game Boy save of the Japanese version (Selection II) from an emulator or a cartridge.
+= 일본판(Selection II) 게임보이 세이브(에뮬레이터 또는 카트리지에서 꺼낸 파일).
 
 Save 1: materials
 = 저장 1: 재료
@@ -85339,8 +85321,8 @@ A PlayStation save, on a memory card or exported as a single file. You can chang
 Game screen: HP, MP, weapons, armor, accessories and items
 = 게임 화면: HP, MP, 무기, 방어구, 장신구와 아이템
 
-A PlayStation save, on a memory card or exported as a single file. You can change HP, MP, weapons, armor, accessories and items.
-= PlayStation 세이브(메모리 카드 또는 따로 내보낸 파일). 바꿀 수 있는 값: HP, MP, 무기, 방어구, 장신구와 아이템.
+A PlayStation save, on a memory card or exported as a single file.
+= PlayStation 세이브(메모리 카드 또는 따로 내보낸 파일).
 
 Game screen: potch, and every character's level, experience, HP, stats and weapon level
 = 게임 화면: 포치, 모든 캐릭터의 레벨, 경험치, HP, 능력치와 무기 레벨
@@ -85513,8 +85495,8 @@ Aptitudes
 Game screen: hero's level, attribute points, skill points and aura
 = 게임 화면: 주인공의 레벨, 능력치 포인트, 스킬 포인트, 아우라
 
-You can change the hero's level, attribute points, skill points and aura.
-= 바꿀 수 있는 값: 주인공의 레벨, 능력치 포인트, 스킬 포인트, 아우라.
+You can change attribute points, skill points and aura.
+= 바꿀 수 있는 값: 능력치 포인트, 스킬 포인트, 아우라.
 
 Game screen: Force spheres, concept art and cinematics
 = 게임 화면: 포스 구체, 콘셉트 아트, 시네마틱
@@ -85768,8 +85750,8 @@ You can change the difficulty, play time and times saved.
 Game screen: the character's level, health and magic points, attributes and skill levels
 = 게임 화면: 캐릭터의 레벨, 체력, 마법 점수, 능력치, 스킬 레벨
 
-You can change the character's level, health and magic points, attributes and skill levels.
-= 바꿀 수 있는 값: 캐릭터의 레벨, 체력, 마법 점수, 능력치, 스킬 레벨.
+You can change the character's experience.
+= 바꿀 수 있는 값: 경험치.
 
 Max magic points
 = 최대 마법 점수
@@ -85819,8 +85801,8 @@ P$
 Game screen: experience, health and energy, skill points and levels unlocked
 = 게임 화면: 경험치, 체력과 에너지, 스킬 포인트, 잠금 해제한 레벨
 
-You can change the experience, health and energy, skill points and levels unlocked.
-= 바꿀 수 있는 값: 경험치, 체력과 에너지, 스킬 포인트, 잠금 해제한 레벨.
+You can change the experience and the levels unlocked.
+= 바꿀 수 있는 값: 경험치, 잠금 해제한 레벨.
 
 Game screen: credits, event medals, cars and upgrades and challenge scores
 = 게임 화면: 크레딧, 이벤트 메달, 차량과 업그레이드, 챌린지 점수

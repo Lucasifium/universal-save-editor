@@ -24,21 +24,22 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         return Err("Not a Taikou Risshiden V save.".into());
     }
     let mut b = Builder::new(d);
-    b.ranged(&["Hero", "Money"], MONEY, Kind::U32, 0, 999_999);
-    b.ranged(&["Hero", "Savings"], MONEY + 4, Kind::U32, 0, 999_999);
+    // The highest in public saves.
+    b.ranged(&["Hero", "Money"], MONEY, Kind::U32, 0, 32_000);
+    b.shown(&["Hero", "Savings"], MONEY + 4, Kind::U32);
     for (i, name) in NAMES.split(',').enumerate() {
         let at = CASTLES + i * CASTLE;
         if [at + 4, at + 8].into_iter().any(|p| u32_at(d, p).is_none_or(|v| v > 999_999)) || d[at + 12] > 100 || d[at + 13] > 100 {
             continue;
         }
-        b.ranged(&["Castles", name, "Soldiers"], at + 2, Kind::U16, 0, 60_000);
-        b.ranged(&["Castles", name, "Food"], at + 4, Kind::U32, 0, 999_999);
-        b.ranged(&["Castles", name, "Money"], at + 8, Kind::U32, 0, 999_999);
+        b.shown(&["Castles", name, "Soldiers"], at + 2, Kind::U16);
+        b.shown(&["Castles", name, "Food"], at + 4, Kind::U32);
+        b.ranged(&["Castles", name, "Money"], at + 8, Kind::U32, 0, 32_000);
         b.ranged(&["Castles", name, "Morale"], at + 12, Kind::U8, 0, 100);
         b.ranged(&["Castles", name, "Training"], at + 13, Kind::U8, 0, 100);
-        b.ranged(&["Castles", name, "Guns"], at + 14, Kind::U16, 0, 60_000);
-        b.ranged(&["Castles", name, "Horses"], at + 16, Kind::U16, 0, 60_000);
-        b.ranged(&["Castles", name, tx("Cannons")], at + 18, Kind::U16, 0, 60_000);
+        b.shown(&["Castles", name, "Guns"], at + 14, Kind::U16);
+        b.shown(&["Castles", name, "Horses"], at + 16, Kind::U16);
+        b.shown(&["Castles", name, tx("Cannons")], at + 18, Kind::U16);
     }
     Ok(b.finish(KIND, Checksum::None))
 }

@@ -70498,8 +70498,8 @@ World saves from %LOCALAPPDATA%\\RSDragonwilds\\Saved\\SaveGames. What lies in c
 World files (.db) from %APPDATA%\\Axolot Games\\Scrap Mechanic\\User\\User_<id>\\Save. How many of each item you carry and keep in chests. Tools are left alone. Close the game first.
 = %APPDATA%\Axolot Games\Scrap Mechanic\User\User_<id>\Save içindeki dünya dosyaları (.db). Taşıdığın ve sandıklarda tuttuğun her eşyanın sayısı. Aletlere dokunulmaz. Önce oyunu kapat.
 
-SaveGameData files from %LOCALAPPDATA%\\SilentHill2\\Saved\\SaveGames. Health, drinks, syringes and ammunition. You can change an amount once you have picked up at least one. Close the game first.
-= %LOCALAPPDATA%\SilentHill2\Saved\SaveGames içindeki SaveGameData dosyaları. Sağlık, içecekler, şırıngalar ve mühimmat. Bir miktarı, en az bir tane topladıktan sonra değiştirebilirsin. Önce oyunu kapat.
+SaveGameData files from %LOCALAPPDATA%\\SilentHill2\\Saved\\SaveGames. Health, drinks, syringes and ammunition. Close the game first.
+= %LOCALAPPDATA%\SilentHill2\Saved\SaveGames içindeki SaveGameData dosyaları. Sağlık, içecekler, şırıngalar ve mühimmat. Önce oyunu kapat.
 
 Player.sav from %LOCALAPPDATA%\\SurrounDead\\Saved\\SaveGames\\<slot>. Level, skill points, passive skills and needs. Close the game first.
 = %LOCALAPPDATA%\SurrounDead\Saved\SaveGames\<slot> içindeki Player.sav. Seviye, beceri puanları, pasif beceriler ve ihtiyaçlar. Önce oyunu kapat.
@@ -72955,8 +72955,8 @@ A PlayStation 2 save, on a memory card or exported as a single file. You can cha
 Game screen: gold, items, ammunition, and gifts
 = Oyun ekranı: altın, eşyalar, cephane, hediyeler
 
-A PlayStation 2 save, on a memory card or exported as a single file. You can change gold, items, ammunition, and gifts.
-= Bir PlayStation 2 kaydı, hafıza kartında ya da tek dosya olarak dışa aktarılmış. Değiştirilebilenler: altın, eşyalar, cephane, hediyeler.
+A PlayStation 2 save, on a memory card or exported as a single file.
+= Bir PlayStation 2 kaydı, hafıza kartında ya da tek dosya olarak dışa aktarılmış.
 
 Game screen: funds and experience points of every pilot
 = Oyun ekranı: bütçe, her pilotun deneyim puanları
@@ -78370,14 +78370,8 @@ A PlayStation 2 save, on a memory card or exported as a single file. You can cha
 Game screen: money, samurai points, weapon stats, and items
 = Oyun ekranı: para, samuray puanları, silah nitelikleri, eşyalar
 
-A PlayStation 2 save, on a memory card or exported as a single file. You can change money, samurai points, weapon stats, and items.
-= Bir PlayStation 2 kaydı, hafıza kartında ya da tek dosya olarak dışa aktarılmış. Değiştirilebilenler: para, samuray puanları, silah nitelikleri, eşyalar.
-
 Game screen: life and stats, tablets and scrolls
 = Oyun ekranı: can ve nitelikler, tabletler ve parşömenler
-
-A PlayStation 2 save, on a memory card or exported as a single file. You can change life and stats, tablets and scrolls.
-= Bir PlayStation 2 kaydı, hafıza kartında ya da tek dosya olarak dışa aktarılmış. Değiştirilebilenler: can ve nitelikler, tabletler ve parşömenler.
 
 Game screen: gold, health, weapons and shields
 = Oyun ekranı: altın, sağlık, silahlar ve kalkanlar
@@ -79998,8 +79992,8 @@ Demolition Shot option
 Stage select
 = Bölüm seçimi
 
-A GameCube save (.gci). You can change money and the level, HP and stats of all six characters.
-= Bir GameCube kaydı (.gci). Değiştirilebilenler: para, altı karakterin seviyesi, HP değeri ve özellikleri.
+A GameCube save (.gci).
+= Bir GameCube kaydı (.gci).
 
 Game screen: money and the level, HP and stats of all six characters
 = Oyun ekranı: para, altı karakterin seviyesi, HP değeri ve özellikleri
@@ -80012,9 +80006,6 @@ A GameCube save (.gci). You can change the party's TP and the experience of ever
 
 Game screen: the party's TP and the experience of every character
 = Oyun ekranı: takımın TP değeri, her karakterin deneyimi
-
-A GameCube save (.gci). You can change money, Happy Points, and battery.
-= Bir GameCube kaydı (.gci). Değiştirilebilenler: para, Happy Points, pil.
 
 Game screen: money, Happy Points, and battery
 = Oyun ekranı: para, Happy Points, pil
@@ -80106,9 +80097,6 @@ A GameCube save (.gci). You can change how many of each card you own.
 Game screen: how many of each card you own
 = Oyun ekranı: her karttan kaç adet olduğu
 
-A GameCube save (.gci). You can change the skill in each element and how many of each card you own.
-= Bir GameCube kaydı (.gci). Değiştirilebilenler: her elementin yeteneği, her karttan kaç adet olduğu.
-
 Game screen: the skill in each element and how many of each card you own
 = Oyun ekranı: her elementin yeteneği, her karttan kaç adet olduğu
 
@@ -80163,9 +80151,6 @@ Upgrade 4
 Patrick
 = Patrick
 
-A GameCube save (.gci). You can change the experience, super moves and upgrades of both heroes.
-= Bir GameCube kaydı (.gci). Değiştirilebilenler: iki kahramanın deneyimi, süper hareketleri ve geliştirmeleri.
-
 Game screen: the experience, super moves and upgrades of both heroes
 = Oyun ekranı: iki kahramanın deneyimi, süper hareketleri ve geliştirmeleri
 
@@ -80178,9 +80163,6 @@ shared_card_1.mcd, <save>.mcs (one save per card slot), <game>.gci
 A GameCube save (.gci). You can change units.
 = Bir GameCube kaydı (.gci). Değiştirilebilenler: birimler.
 
-A GameCube save (.gci). You can change coins and lives.
-= Bir GameCube kaydı (.gci). Değiştirilebilenler: jetonlar ve canlar.
-
 Game screen: coins and lives
 = Oyun ekranı: jetonlar ve canlar
 
@@ -80190,11 +80172,8 @@ Game screen: coins and lives
 A Dreamcast save (.vms or .dci). You can change chapters unlocked.
 = Bir Dreamcast kaydı (.vms veya .dci). Değiştirilebilenler: açılmış bölümler.
 
-A Game Boy Color save from an emulator or a cartridge. You can change gold and items.
-= Bir emülatörden ya da kartuştan alınmış Game Boy Color kaydı. Değiştirilebilenler: altın ve eşyalar.
-
-A Game Boy Color save from an emulator or a cartridge. You can change gold, Martian Ammo and Life Atoms.
-= Bir emülatörden ya da kartuştan alınmış Game Boy Color kaydı. Değiştirilebilenler: altın, Mars cephanesi ve yaşam atomları.
+A Game Boy Color save from an emulator or a cartridge.
+= Bir emülatörden ya da kartuştan alınmış Game Boy Color kaydı.
 
 A Game Boy Color save from an emulator or a cartridge. You can change health, weapons with their energy, and Sub Tanks.
 = Bir emülatörden ya da kartuştan alınmış Game Boy Color kaydı. Değiştirilebilenler: sağlık, enerjileriyle silahlar, Sub Tank'ler.
@@ -81110,20 +81089,23 @@ A Game Boy save from an emulator or a cartridge. You can change the money and ea
 A Game Boy save from an emulator or a cartridge. You can change the money and each character's level, HP and MP.
 = Bir emülatörden ya da kartuştan alınmış Game Boy kaydı. Değiştirilebilenler: para ve her karakterin seviyesi, HP'si ve MP'si.
 
+A Game Boy save from an emulator or a cartridge.
+= Bir emülatörden ya da kartuştan alınmış Game Boy kaydı.
+
 An NES save from an emulator or a cartridge. You can change the money and each character's level, experience and HP.
 = Bir emülatörden ya da kartuştan alınmış NES kaydı. Değiştirilebilenler: para ve her karakterin seviyesi, deneyimi ve HP'si.
 
 A saved game (.pir) from the game's save disk. You can change the gold.
 = Oyunun kayıt disketindeki bir kayıt (.pir). Altın değiştirilebilir.
 
-A saved game (CIVIL0.SVE) from the game's save disk. You can change your gold, government and advances, your rivals' gold, and the size, food, shields and buildings of your cities.
-= Oyunun kayıt disketindeki bir kayıt (CIVIL0.SVE). Değiştirilebilenler: altının, yönetim biçimin ve gelişmelerin, rakiplerinin altını ve şehirlerinin büyüklüğü, yiyeceği, kalkanları ve binaları.
+A saved game (CIVIL0.SVE) from the game's save disk.
+= Oyunun kayıt disketindeki bir kayıt (CIVIL0.SVE).
 
-A saved game (save01.mm3) from the game's save disk. You can change the party's gold, gems and food, and each character's level, experience, points and attributes.
-= Oyunun kayıt disketindeki bir kayıt (save01.mm3). Değiştirilebilenler: grubun altını, mücevherleri ve yiyeceği ile her karakterin seviyesi, deneyimi, puanları ve nitelikleri.
+A saved game (save01.mm3) from the game's save disk.
+= Oyunun kayıt disketindeki bir kayıt (save01.mm3).
 
-One character to a file. Copy it off the game's save disk or drawer, and put it back afterwards. You can change the experience, Hit Points, abilities and money.
-= Her dosyada bir karakter. Dosyayı oyunun kayıt disketinden ya da klasöründen kopyala, sonra yerine geri koy. Değiştirilebilenler: deneyim, can puanları, yetenek değerleri ve para.
+One character to a file. Copy it off the game's save disk or drawer, and put it back afterwards.
+= Her dosyada bir karakter. Dosyayı oyunun kayıt disketinden ya da klasöründen kopyala, sonra yerine geri koy.
 
 The game's save disk or drawer: an Amiga emulator keeps a save disk as an .adf image, and a game installed on a hard disk keeps its saves in its own drawer
 = Oyunun kayıt disketi ya da klasörü: bir Amiga emülatörü kayıt disketini .adf imajı olarak tutar, sabit diske kurulan bir oyun ise kayıtlarını kendi klasöründe saklar
@@ -81356,8 +81338,8 @@ Game screen: gold, and the rooms, spells, traps and doors you can use
 Game screen: money and the level, HP and stats of all six characters of the first game
 = Oyun ekranı: ilk oyunun parası ile altı karakterinin seviyesi, canı ve özellikleri
 
-data1, data2 and so on in Batenkaitos1\Batenkaitos_Data\sd\py. You can change money and the level, HP and stats of all six characters of the first game.
-= Batenkaitos1\Batenkaitos_Data\sd\py içindeki data1, data2 vb. Değiştirebileceklerin: ilk oyunun parası ile altı karakterinin seviyesi, canı ve özellikleri.
+data1, data2 and so on in Batenkaitos1\Batenkaitos_Data\sd\py.
+= Batenkaitos1\Batenkaitos_Data\sd\py içindeki data1, data2 vb.
 
 A PlayStation 2 save, on a memory card or exported as a single file. You can change money, essence, experience, and the quantity in each item slot.
 = Bir PlayStation 2 kaydı, hafıza kartında ya da tek dosya olarak dışa aktarılmış. Değiştirilebilenler: para, öz, deneyim, her eşya yuvasındaki miktar.
@@ -81782,8 +81764,8 @@ A Game Boy save from an emulator or a cartridge. You can change the gold, HP and
 Game screen: gold, items, and each character's HP, MP and stats
 = Oyun ekranı: altın, eşyalar ve her karakterin HP, MP ve özellikleri
 
-A Game Boy save of the Japanese version (Selection II) from an emulator or a cartridge. You can change the gold, the items, and each character's HP, MP and stats.
-= Bir emülatörden ya da kartuştan alınmış, Japonca sürüme (Selection II) ait Game Boy kaydı. Değiştirilebilenler: altın, eşyalar ve her karakterin HP, MP ve özellikleri.
+A Game Boy save of the Japanese version (Selection II) from an emulator or a cartridge.
+= Bir emülatörden ya da kartuştan alınmış, Japonca sürüme (Selection II) ait Game Boy kaydı.
 
 Save 1: materials
 = Kayıt 1: malzemeler
@@ -85370,8 +85352,8 @@ A PlayStation save, on a memory card or exported as a single file. You can chang
 Game screen: HP, MP, weapons, armor, accessories and items
 = Oyun ekranı: CP, MP, silahlar, zırhlar, aksesuarlar ve eşyalar
 
-A PlayStation save, on a memory card or exported as a single file. You can change HP, MP, weapons, armor, accessories and items.
-= Bir PlayStation kaydı, hafıza kartında ya da tek dosya olarak dışa aktarılmış. Değiştirilebilenler: CP, MP, silahlar, zırhlar, aksesuarlar ve eşyalar.
+A PlayStation save, on a memory card or exported as a single file.
+= Bir PlayStation kaydı, hafıza kartında ya da tek dosya olarak dışa aktarılmış.
 
 Game screen: potch, and every character's level, experience, HP, stats and weapon level
 = Oyun ekranı: potch ve her karakterin seviyesi, deneyimi, CP, özellikleri ve silah seviyesi
@@ -85544,8 +85526,8 @@ Aptitudes
 Game screen: hero's level, attribute points, skill points and aura
 = Oyun ekranı: kahramanın seviyesi, özellik puanları, yetenek puanları, aura
 
-You can change the hero's level, attribute points, skill points and aura.
-= Değiştirilebilenler: kahramanın seviyesi, özellik puanları, yetenek puanları, aura.
+You can change attribute points, skill points and aura.
+= Değiştirilebilenler: özellik puanları, yetenek puanları, aura.
 
 Game screen: Force spheres, concept art and cinematics
 = Oyun ekranı: Güç küreleri, konsept çizimler, ara sahneler
@@ -85799,8 +85781,8 @@ You can change the difficulty, play time and times saved.
 Game screen: the character's level, health and magic points, attributes and skill levels
 = Oyun ekranı: karakterin seviyesi, sağlığı ve büyü puanları, nitelikler, yetenek seviyeleri
 
-You can change the character's level, health and magic points, attributes and skill levels.
-= Değiştirilebilenler: karakterin seviyesi, sağlığı ve büyü puanları, nitelikler, yetenek seviyeleri.
+You can change the character's experience.
+= Değiştirilebilenler: deneyim.
 
 Max magic points
 = Azami büyü puanı
@@ -85850,8 +85832,8 @@ P$
 Game screen: experience, health and energy, skill points and levels unlocked
 = Oyun ekranı: deneyim, sağlık ve enerji, yetenek puanları, açılan bölümler
 
-You can change the experience, health and energy, skill points and levels unlocked.
-= Değiştirilebilenler: deneyim, sağlık ve enerji, yetenek puanları, açılan bölümler.
+You can change the experience and the levels unlocked.
+= Değiştirilebilenler: deneyim, açılan bölümler.
 
 Game screen: credits, event medals, cars and upgrades and challenge scores
 = Oyun ekranı: krediler, etkinlik madalyaları, arabalar ve yükseltmeler, meydan okuma puanları

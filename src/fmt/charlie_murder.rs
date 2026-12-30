@@ -2,7 +2,7 @@
 //! (four bands of five), written one after the other without a checksum. Layout, relic and item
 //! names from charlie-murder-save-editor (MIT; see THIRD_PARTY_NOTICES.md).
 
-use super::bytes::{le32, u32_at};
+use super::bytes::u32_at;
 use super::fields::{unique, Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
@@ -154,22 +154,25 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut b = Builder::new(d);
     for (i, f) in all.iter().enumerate().filter(|(_, f)| f.played) {
         let who = if i < 5 { NAMES[i].to_string() } else { format!("{} (band {})", NAMES[i % 5], i / 5 + 1) };
-        for (name, at, kind) in [("Cash", f.cash, Kind::F32), ("Followers", f.followers, Kind::I32), ("Skill points", f.skill_points, Kind::I32), ("Level points", f.level_points, Kind::I32), ("Health", f.health, Kind::F32)] {
-            let most = match name {
-                "Skill points" | "Level points" => 999,
-                _ => 9_999_999,
-            };
-            b.ranged(&["Fighters", &who, name], at, kind, 0, most);
+        // The highest in public saves. Nothing says how much health there can be.
+        for (name, at, kind, most) in [
+            ("Cash", f.cash, Kind::F32, Some(1840)),
+            ("Followers", f.followers, Kind::I32, Some(48_210)),
+            ("Skill points", f.skill_points, Kind::I32, Some(1)),
+            ("Level points", f.level_points, Kind::I32, Some(4)),
+            ("Health", f.health, Kind::F32, None),
+        ] {
+            b.limited(&["Fighters", &who, name], at, kind, 0, most);
         }
         for (k, name) in STATS.iter().enumerate() {
-            b.ranged(&["Fighters", &who, name], f.stats + 4 * k, Kind::I32, 0, 9999);
+            b.shown(&["Fighters", &who, name], f.stats + 4 * k, Kind::I32);
         }
         let mut seen = vec![];
         for l in &f.loot {
             let name = unique(&mut seen, &l.name);
             match l.count {
                 Some(at) => {
-                    b.ranged(&["Bag", &format!("{who}: {name}"), "Quantity"], at, Kind::I32, 1, i64::from(le32(d, at)).clamp(99, 9999));
+                    b.shown(&["Bag", &format!("{who}: {name}"), "Quantity"], at, Kind::I32);
                 }
                 None => b.info(&["Bag", &format!("{who}: {name}"), "Quantity"], 1),
             }
@@ -217,9 +220,7 @@ mod tests {
         assert_eq!(doc.to_bytes().unwrap(), d);
         assert_eq!(doc.view["Fighters"].as_object().unwrap().len(), 1);
         assert_eq!(doc.view.pointer("/Bag/Charlie: Jeweled Cross/Quantity"), Some(&3.into()));
-        doc.set("/Fighters/Charlie/Cash", 5000.into()).unwrap();
-        doc.set("/Fighters/Charlie/Anar-Chi", 40.into()).unwrap();
-        doc.set("/Bag/Charlie: Jeweled Cross/Quantity", 5.into()).unwrap();
+        doc.set("/Fighters/Charlie/Cash", 1800.into()).unwrap();
         let out = doc.to_bytes().unwrap();
         assert_eq!(parse(&out).unwrap().view, doc.view);
     }

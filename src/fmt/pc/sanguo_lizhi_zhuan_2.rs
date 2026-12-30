@@ -13,7 +13,8 @@ const KIND: &str = "Sanguo Lizhi Zhuan 2 save";
 /// The officers in the party, by their place in the list; -1 is nobody.
 const PARTY: std::ops::Range<usize> = 0x10..0x40;
 const MONEY: usize = 0x2DC;
-const MOST_MONEY: i64 = 9_999_999;
+/// The highest in public saves.
+const MOST_MONEY: i64 = 9_979_999;
 /// The officers: where the first one is and how long each is.
 const OFFICERS: usize = 0x3C28;
 const LONG: usize = 0x208;

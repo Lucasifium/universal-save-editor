@@ -1,6 +1,6 @@
 Party>Gald|0|u32|0..99999999
 Party>Encounters|c|u32|0..99999999
-Party>Highest combo|10|u32|0..9999
+Party>Highest combo|10|u32|0..94
 %Characters|a4|54|Senel,Will,Chloe,Norma,Moses,Jay,Shirley,Grune
 Level|48|u16|1..99
 Experience|0|u32|0..99999999
@@ -9,13 +9,13 @@ Max HP|4|u16|1..9999
 TP|24|u16|0..999
 Max TP|6|u16|0..999
 Attack|8|u16|0..9999
-Defense|a|u16|0..9999
-Intelligence|c|u16|0..999
-Accuracy|e|u16|0..999
-Evasion|10|u16|0..999
-Luck|12|u16|0..100
+Defense|a|u16|-
+Intelligence|c|u16|-
+Accuracy|e|u16|-
+Evasion|10|u16|-
+Luck|12|u16|-
 Attack bonus|18|u16|0..9999
-Defense bonus|1a|u16|0..9999
-Intelligence bonus|1c|u16|0..999
-Accuracy bonus|1e|u16|0..999
-Evasion bonus|20|u16|0..999
+Defense bonus|1a|u16|-
+Intelligence bonus|1c|u16|-
+Accuracy bonus|1e|u16|-
+Evasion bonus|20|u16|-

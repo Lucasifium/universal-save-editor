@@ -99,23 +99,24 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     let now = copies.last()?;
     let others = &copies[..copies.len() - 1];
     let mut b = Builder::new(d);
-    let mut put = |path: &[&str], kind: Kind, lo: i64, hi: i64, place: &dyn Fn(&Copy) -> usize| {
-        b.ranged(path, place(now), kind, lo, hi)?;
-        for c in others {
+    let mut put = |path: &[&str], kind: Kind, hi: Option<i64>, place: &dyn Fn(&Copy) -> usize| {
+        b.limited(path, place(now), kind, 0, hi)?;
+        for c in others.iter().filter(|_| hi.is_some()) {
             b.mirror(path, place(c));
         }
         Some(())
     };
     for (i, name) in ["Might", "Finesse", "Brains", "Power"].iter().enumerate() {
-        put(&["Attributes", name], Kind::I32, 1, 150, &|c| c.attributes + i * 6)?;
+        put(&["Attributes", name], Kind::I32, None, &|c| c.attributes + i * 6)?;
     }
-    put(&["Character", "Attribute points"], Kind::I32, 0, 999, &|c| c.health + 12 + 18)?;
-    put(&["Character", "Skill points"], Kind::I32, 0, 999, &|c| c.health + 12 + 24)?;
-    put(&["Character", "Base health"], Kind::F32, 1, 9999, &|c| c.health)?;
-    put(&["Character", "Psi points"], Kind::F32, 0, 999, &|c| c.psi + 6)?;
-    put(&["Character", "Food"], Kind::F32, -1000, 1000, &|c| c.food)?;
+    // The highest in public saves.
+    put(&["Character", "Attribute points"], Kind::I32, Some(3), &|c| c.health + 12 + 18)?;
+    put(&["Character", "Skill points"], Kind::I32, None, &|c| c.health + 12 + 24)?;
+    put(&["Character", "Base health"], Kind::F32, None, &|c| c.health)?;
+    put(&["Character", "Psi points"], Kind::F32, None, &|c| c.psi + 6)?;
+    put(&["Character", "Food"], Kind::F32, Some(1000), &|c| c.food)?;
     for (i, (id, _)) in now.skills.iter().enumerate() {
-        put(&["Skills", &label(id)], Kind::I32, 0, 100, &|c| c.skills[i].1)?;
+        put(&["Skills", &label(id)], Kind::I32, Some(100), &|c| c.skills[i].1)?;
     }
     for (name, more) in [("Level", 12), ("Experience", 6)] {
         b.info(&["Character", name], read(d, now.health + 12 + more, Kind::I32, false)?);
@@ -188,11 +189,11 @@ mod tests {
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
         assert_eq!((&doc.view["Attributes"]["Power"], &doc.view["Character"]["Experience"], &doc.view["Skills"]["Assault weapon"]), (&json!(63), &json!(1000), &json!(5)));
-        doc.set("/Attributes/Might", json!(100)).unwrap();
+        assert!(!doc.editable.contains_key("/Attributes/Might"));
         doc.set("/Skills/Assault weapon", json!(90)).unwrap();
         assert!(doc.set("/Skills/Lockpick", json!(101)).is_err());
         let out = doc.to_bytes().unwrap();
-        assert_eq!(out.iter().zip(&d).filter(|(a, b)| a != b).count(), 4);
+        assert_eq!(out.iter().zip(&d).filter(|(a, b)| a != b).count(), 2);
     }
 
     #[test]

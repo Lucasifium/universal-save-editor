@@ -1,4 +1,4 @@
 !kind|NBA Street Vol. 2 save
 !size|a424
 !is|0|60000000
-General>Reward points|4|u32|0..99999999
+General>Reward points|4|u32|0..850

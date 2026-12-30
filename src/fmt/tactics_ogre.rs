@@ -162,7 +162,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let m = &main[..];
     let mut b = Builder::new(m);
     b.info(&["Order", "Name"], text(&m[NAME..NAME + 33]));
-    b.ranged(&["Order", "Goth"], GOTH, Kind::U32, 0, 99_999_999);
+    // The highest in public saves.
+    b.ranged(&["Order", "Goth"], GOTH, Kind::U32, 0, 376_680);
     // A save made in a battle keeps the battle behind the normal parts.
     let resting = main.len() == NORMAL;
     if resting {

@@ -153,8 +153,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         for (name, off) in [("Times saved", 0x14), ("Times continued", 0x16), ("Items picked up", 0x18), ("Enemies defeated by shooting", 0x1A), ("Enemies defeated by fighting", 0x1C)] {
             b.ranged(&["Record", &slot, name], at + HEAD + off, Kind::U16, 0, 9999);
         }
-        for (name, off) in [("Play time (seconds)", 0x24), ("Total damage", 0x30)] {
-            b.ranged(&["Record", &slot, name], at + HEAD + off, Kind::F32, 0, 1_000_000);
+        // The highest in public saves.
+        for (name, off, most) in [("Play time (seconds)", 0x24, 23_264), ("Total damage", 0x30, 2594)] {
+            b.ranged(&["Record", &slot, name], at + HEAD + off, Kind::F32, 0, most);
         }
     }
     Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the emulator first.")))

@@ -1528,7 +1528,7 @@ soa	Ship accessories	Indoor Plant	1f3c	28	inv	479	99
 soad	Status	Gold	35c	0	u32	0	99999999	
 soad	Characters	Level	1b	0	u8	1	99	
 soad	Characters	Experience	34	0	u32	0	99999999	
-soad	Characters	KOs	1c	0	u8	0	255	
+soad	Characters	KOs	1c	0	u8	0	27	
 soad	Characters	HP	28	0	u16	0	9999	
 soad	Characters	Max HP	2a	0	u16	1	9999	
 soad	Characters	MP	1d	0	u8	0	99	
@@ -1649,9 +1649,9 @@ soad	Crew	Delegate: Pinta	23f4	0	b4	0	0
 soad	Status	Cupil's form	33e	0	u8	0	255	soa.cupilTypes
 soad	Status	Chams given	340	0	u8	0	30	
 soad	Status	Abirik Chams given	33f	0	u8	0	3	
-soad	Status	Battles won	354	0	i16	0	30000	
-soad	Status	Times fled	356	0	i16	0	30000	
-soad	Status	Enemies defeated	360	0	i32	0	32767	
+soad	Status	Battles won	354	0	i16	0	1000	
+soad	Status	Times fled	356	0	i16	0	1000	
+soad	Status	Enemies defeated	360	0	i32	0	4011	
 soad	Status	Fish caught	3114	0	i32	0	99999999	
 soad	Status	Value of fish caught	3118	0	i32	0	99999999	
 soad	Weapons	Cutlass	364	50	invl	0	99	
@@ -8336,45 +8336,45 @@ rc2	Ship	Advanced Shielding System	1	0	b6	0	1
 rc3	Status	Bolts	0	0	u32	0	99999999	
 rc3	Status	Nanotech experience	34	0	u32	0	99999999	
 rc3	Weapons owned	Shock Blaster	27	0	bool	0	1	
-rc3	Weapon experience	Shock Blaster	9C	0	u32	0	9999999	
+rc3	Weapon experience	Shock Blaster	9C	0	u32	0	7921437	
 rc3	Weapons owned	N60 Storm	2F	0	bool	0	1	
-rc3	Weapon experience	N60 Storm	BC	0	u32	0	9999999	
+rc3	Weapon experience	N60 Storm	BC	0	u32	0	7921437	
 rc3	Weapons owned	Infector	37	0	bool	0	1	
-rc3	Weapon experience	Infector	DC	0	u32	0	9999999	
+rc3	Weapon experience	Infector	DC	0	u32	0	7921437	
 rc3	Weapons owned	Annihilator	3F	0	bool	0	1	
-rc3	Weapon experience	Annihilator	FC	0	u32	0	9999999	
+rc3	Weapon experience	Annihilator	FC	0	u32	0	7921437	
 rc3	Weapons owned	Spitting Hydra	47	0	bool	0	1	
-rc3	Weapon experience	Spitting Hydra	11C	0	u32	0	9999999	
+rc3	Weapon experience	Spitting Hydra	11C	0	u32	0	7921437	
 rc3	Weapons owned	Disc Blade Gun	4F	0	bool	0	1	
-rc3	Weapon experience	Disc Blade Gun	13C	0	u32	0	9999999	
+rc3	Weapon experience	Disc Blade Gun	13C	0	u32	0	7921437	
 rc3	Weapons owned	Agents of Doom	57	0	bool	0	1	
-rc3	Weapon experience	Agents of Doom	15C	0	u32	0	9999999	
+rc3	Weapon experience	Agents of Doom	15C	0	u32	0	7921437	
 rc3	Weapons owned	Rift Inducer	5F	0	bool	0	1	
-rc3	Weapon experience	Rift Inducer	17C	0	u32	0	9999999	
+rc3	Weapon experience	Rift Inducer	17C	0	u32	0	7921437	
 rc3	Weapons owned	Holoshield Glove	67	0	bool	0	1	
-rc3	Weapon experience	Holoshield Glove	19C	0	u32	0	9999999	
+rc3	Weapon experience	Holoshield Glove	19C	0	u32	0	7921437	
 rc3	Weapons owned	Flux Rifle	6F	0	bool	0	1	
-rc3	Weapon experience	Flux Rifle	1BC	0	u32	0	9999999	
+rc3	Weapon experience	Flux Rifle	1BC	0	u32	0	7921437	
 rc3	Weapons owned	Nitro Launcher	77	0	bool	0	1	
-rc3	Weapon experience	Nitro Launcher	1DC	0	u32	0	9999999	
+rc3	Weapon experience	Nitro Launcher	1DC	0	u32	0	7921437	
 rc3	Weapons owned	Plasma Whip	7F	0	bool	0	1	
-rc3	Weapon experience	Plasma Whip	1FC	0	u32	0	9999999	
+rc3	Weapon experience	Plasma Whip	1FC	0	u32	0	7921437	
 rc3	Weapons owned	Suck Cannon	87	0	bool	0	1	
-rc3	Weapon experience	Suck Cannon	21C	0	u32	0	9999999	
+rc3	Weapon experience	Suck Cannon	21C	0	u32	0	7921437	
 rc3	Weapons owned	Qwack-O-Ray	8F	0	bool	0	1	
-rc3	Weapon experience	Qwack-O-Ray	23C	0	u32	0	9999999	
+rc3	Weapon experience	Qwack-O-Ray	23C	0	u32	0	7921437	
 rc3	Weapons owned	RY3NO	97	0	bool	0	1	
-rc3	Weapon experience	RY3NO	25C	0	u32	0	9999999	
+rc3	Weapon experience	RY3NO	25C	0	u32	0	7921437	
 rc3	Weapons owned	Plasma Coil	10	0	bool	0	1	
-rc3	Weapon experience	Plasma Coil	40	0	u32	0	9999999	
+rc3	Weapon experience	Plasma Coil	40	0	u32	0	7921437	
 rc3	Weapons owned	Lava Gun	11	0	bool	0	1	
-rc3	Weapon experience	Lava Gun	44	0	u32	0	9999999	
+rc3	Weapon experience	Lava Gun	44	0	u32	0	7921437	
 rc3	Weapons owned	Bouncer	13	0	bool	0	1	
-rc3	Weapon experience	Bouncer	4C	0	u32	0	9999999	
+rc3	Weapon experience	Bouncer	4C	0	u32	0	7921437	
 rc3	Weapons owned	Miniturret Glove	15	0	bool	0	1	
-rc3	Weapon experience	Miniturret Glove	54	0	u32	0	9999999	
+rc3	Weapon experience	Miniturret Glove	54	0	u32	0	7921437	
 rc3	Weapons owned	Shield Charger	16	0	bool	0	1	
-rc3	Weapon experience	Shield Charger	58	0	u32	0	9999999	
+rc3	Weapon experience	Shield Charger	58	0	u32	0	7921437	
 rc3	Gadgets	Heli-Pack	2	0	bool	0	1	
 rc3	Gadgets	Thruster-Pack	3	0	bool	0	1	
 rc3	Gadgets	Bolt Grabber V2	5	0	bool	0	1	

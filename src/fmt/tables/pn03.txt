@@ -11,7 +11,7 @@
 !xor|u32|u32|8040|9040|268c
 !xor|u32|u32|9040|a040|2690
 Points|1c|u32|0..99999999
-Continues|d|u8|0..99
+Continues|d|u8|0..8
 Suits>Suit 1|8c|b0|
 Suits>Suit 2|9c|b0|
 Suits>Suit 3|ac|b0|

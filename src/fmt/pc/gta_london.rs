@@ -14,7 +14,8 @@ const PLAYER: usize = 63;
 const NAME: usize = 15;
 const CHAPTERS: [&str; 4] = ["Chapter 1", "Chapter 2", "Chapter 3", "Chapter 4"];
 const CHOSEN: usize = 0x2EE;
-const MOST: i64 = 99_999_999;
+/// The highest in public saves.
+const MOST: i64 = 911_134;
 
 fn name(d: &[u8], i: usize) -> Option<String> {
     let raw = &d[PLAYERS + PLAYER * i..][..NAME];

@@ -12,7 +12,8 @@ const SCORE: usize = 0x40;
 const WHOLE: usize = 0x6C;
 /// The scores to beat, eight bytes each: the points and the number of the row.
 const TABLE: usize = 0x70;
-const MOST: i64 = 999_999_999;
+/// The highest in public saves.
+const MOST: i64 = 9_131_600;
 
 pub fn looks(d: &[u8]) -> bool {
     d.len() == LEN

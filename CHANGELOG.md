@@ -3,6 +3,10 @@
 ## Unreleased
 
 - Fixed: saves of other Ubisoft Connect games were listed as Avatar: Frontiers of Pandora. Far Cry 3, 5, 6, New Dawn and Primal, and Assassin's Creed Valhalla, Mirage and Shadows are listed by name now, and saves of any other Ubisoft game have an entry of their own.
+- Limits checked on the screens added in 1.2.0. A value can go as high as the game, a published source or a real save shows; where nothing says how high it goes, it is shown and left alone.
+- CyberMage: Darklight Awakening: ammunition can be changed, up to the most the save itself allows.
+- Fixed: a Tomb Raider II save from the PlayStation didn't open any more after every level and weapon was switched off.
+- Fixed: the save folders of The Grinch 2: Saving Christmas and The Grinch: Christmas Adventures.
 
 ## 1.2.0
 

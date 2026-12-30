@@ -1,7 +1,7 @@
 @yn|0=No|1=Yes
 Keen>Lives|32|i16|1..99
 Keen>Ammo|34|u16|0..99
-Keen>Score|36|i32|0..999999
+Keen>Score|36|i32|0..232600
 Ship parts>Battery|0|u16|@yn
 Ship parts>Vacuum cleaner|2|u16|@yn
 Ship parts>Joystick|4|u16|@yn

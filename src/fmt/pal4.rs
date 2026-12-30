@@ -37,31 +37,31 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     let mut b = Builder::new(d);
     if let Some(at) = find_bytes(d, b"\x05\0\0\0money").map(|at| at + 9) {
-        b.ranged(&["Party", "Money"], at, Kind::I32, 0, 9_999_999);
+        b.ranged(&["Party", "Money"], at, Kind::I32, 0, 98_227);
     }
     let starts = heroes(d);
     for (i, name) in HEROES.iter().enumerate() {
         let end = starts.get(i + 1).copied().unwrap_or(d.len());
         let part = &d[..end];
         for (label, key, lo, hi) in [
-            ("Level", "CA_LEVEL", 1, 99),
-            ("Experience", "CA_EXPERIENCE", 0, 99_999_999),
-            (tx("Max HP"), "CA_MAX_HP", 1, 99_999),
-            (tx("Max MP"), "CA_MAX_MP", 0, 9999),
-            ("Attack", "CA_PHYSICAL", 0, 9999),
-            ("Defense", "CA_TOUGHNESS", 0, 9999),
-            ("Speed", "CA_SPEED", 0, 9999),
-            (tx("Spirit"), "CA_WILL", 0, 9999),
-            ("Luck", "CA_LUCKY", 0, 9999),
+            ("Level", "CA_LEVEL", 1, Some(99)),
+            ("Experience", "CA_EXPERIENCE", 0, Some(865_836)),
+            (tx("Max HP"), "CA_MAX_HP", 1, None),
+            (tx("Max MP"), "CA_MAX_MP", 0, None),
+            ("Attack", "CA_PHYSICAL", 0, None),
+            ("Defense", "CA_TOUGHNESS", 0, None),
+            ("Speed", "CA_SPEED", 0, None),
+            (tx("Spirit"), "CA_WILL", 0, None),
+            ("Luck", "CA_LUCKY", 0, None),
         ] {
             if let Some(at) = number(part, starts[i], key) {
-                b.ranged(&["Heroes", name, label], at, Kind::I32, lo, hi);
+                b.limited(&["Heroes", name, label], at, Kind::I32, lo, hi);
             }
         }
         let Some(now) = find_bytes(&part[starts[i]..], PLAYER).map(|p| starts[i] + p) else { continue };
-        for (label, key, lo, hi) in [("HP", "CA_HP", 0, 99_999), ("MP", "CA_MP", 0, 9999), (tx("Rage"), "CA_RAGE", 0, 100)] {
-            if let Some(at) = number(part, now, key).filter(|&at| i64::from(le32_or_0(d, at)) <= hi) {
-                b.ranged(&["Heroes", name, label], at, Kind::I32, lo, hi);
+        for (label, key, lo, hi) in [("HP", "CA_HP", 0, None), ("MP", "CA_MP", 0, None), (tx("Rage"), "CA_RAGE", 0, Some(100))] {
+            if let Some(at) = number(part, now, key).filter(|&at| hi.is_none_or(|hi| i64::from(le32_or_0(d, at)) <= hi)) {
+                b.limited(&["Heroes", name, label], at, Kind::I32, lo, hi);
             }
         }
     }
@@ -117,9 +117,9 @@ mod tests {
         assert_eq!(doc.view["Party"]["Money"], json!(6782));
         assert_eq!(doc.view["Heroes"]["Liu Mengli"], json!({"Level": 53, "Experience": 617_301, "Max HP": 5010, "Max MP": 244, "Attack": 602, "Defense": 446, "Speed": 450, "Spirit": 396, "Luck": 526, "HP": 4000, "MP": 200, "Rage": 100}));
         assert_eq!(doc.to_bytes().unwrap(), raw);
-        doc.set("/Heroes/Murong Ziying/HP", json!(5010)).unwrap();
+        doc.set("/Heroes/Murong Ziying/Rage", json!(7)).unwrap();
         let again = crate::fmt::parse_binary(&doc.to_bytes().unwrap()).unwrap();
-        assert_eq!((&again.view["Heroes"]["Murong Ziying"]["HP"], &again.view["Heroes"]["Yun Tianhe"]["HP"]), (&json!(5010), &json!(4000)));
+        assert_eq!((&again.view["Heroes"]["Murong Ziying"]["Rage"], &again.view["Heroes"]["Yun Tianhe"]["Rage"]), (&json!(7), &json!(100)));
     }
 
     #[test]

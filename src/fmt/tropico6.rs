@@ -12,12 +12,12 @@ use crate::tree::TreeDoc;
 pub const KIND: &str = "Tropico 6 save";
 
 const MOST_DATA: usize = 512 << 20;
-/// The type of a value, its name in the save, the struct it is in, and the highest number offered.
+/// The type of a value, its name in the save, the struct it is in, and the highest in public saves.
 const VALUES: [(&str, &str, Option<&str>, i64); 4] = [
-    ("Treasury", "money", Some("T6Money"), 9_999_999),
-    ("Swiss bank account", "SwissMoney", Some("T6SwissMoney"), 9_999_999),
-    ("Raid points", "RaidPoints", None, 999_999),
-    ("Research points", "ResearchPoints", None, 999_999),
+    ("Treasury", "money", Some("T6Money"), 26_998),
+    ("Swiss bank account", "SwissMoney", Some("T6SwissMoney"), 13_683),
+    ("Raid points", "RaidPoints", None, 28_284),
+    ("Research points", "ResearchPoints", None, 2121),
 ];
 const TAG: usize = 24;
 
@@ -158,7 +158,7 @@ mod tests {
         assert_eq!(doc.view["Island"]["Swiss bank account"], 13_683);
         assert!(doc.view["Island"].get("Research points").is_none());
         assert_eq!(doc.to_bytes().unwrap(), d);
-        doc.set("/Island/Treasury", 5_000_000.into()).unwrap();
+        doc.set("/Island/Treasury", 9_000.into()).unwrap();
         doc.set("/Island/Raid points", 900.into()).unwrap();
         let again = parse(&doc.to_bytes().unwrap()).unwrap();
         assert_eq!(again.view, doc.view);

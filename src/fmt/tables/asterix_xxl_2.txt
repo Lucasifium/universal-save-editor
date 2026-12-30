@@ -4,7 +4,7 @@
 !is|0|0c000000000000001111bbaa060000000b000000
 !text|14|oCX2Profile
 !find|1111bbaa0000000012000000
-General>Helmets|10|u32|0..4294967295
+General>Helmets|10|u32|0..987704
 Figurines>1|69|u8?1|
 Figurines>2|6a|u8?1|
 Figurines>3|6b|u8?1|

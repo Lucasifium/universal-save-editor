@@ -27,7 +27,6 @@ const REALMS: [&str; 6] = ["Fire", "Water", "Air", "Earth", "Mental", "Magic"];
 const ATTRIBUTES: usize = 0x170;
 const NAMES: [&str; 8] = ["Strength", "Intelligence", "Piety", "Vitality", "Dexterity", "Speed", "Personality", "Karma"];
 const MOST_ATTRIBUTE: u8 = 18;
-const MOST: i64 = 99_999_999;
 
 /// The name in a record in use: what can be typed, then zeros.
 fn name(r: &[u8]) -> Option<&str> {
@@ -67,8 +66,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let row = if seen.contains(&name) { format!("{name} {}", i + 1) } else { name.to_owned() };
         seen.push(name);
         b.info(&["Party", &row, tx("Level")], le16(r, LEVEL));
-        for (label, place) in [(tx("Experience"), EXPERIENCE), (tx("Gold"), GOLD), (tx("Monster kills"), KILLS)] {
-            b.ranged(&["Party", &row, label], at + place, Kind::U32, 0, MOST.max(le32(r, place).into()));
+        // The highest in public saves.
+        for (label, place, most) in [(tx("Experience"), EXPERIENCE, 13_414_176), (tx("Gold"), GOLD, 48_177), (tx("Monster kills"), KILLS, 1692)] {
+            b.ranged(&["Party", &row, label], at + place, Kind::U32, 0, i64::from(most).max(le32(r, place).into()));
         }
         for (label, place, low) in [(tx("Hit points"), HITS, 1), (tx("Stamina"), STAMINA, 0)] {
             b.ranged(&["Party", &row, label], at + place, Kind::U16, low, le16(r, place + 2).into());
@@ -110,12 +110,12 @@ mod tests {
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
         assert_eq!((doc.view["Party"].as_object().unwrap().len(), &doc.view["Party"]["HILDR"]["Level"]), (2, &8.into()));
-        doc.set("/Party/GHOST/Gold", 50_000.into()).unwrap();
+        doc.set("/Party/GHOST/Gold", 48_000.into()).unwrap();
         doc.set("/Attributes/HILDR/Personality", 18.into()).unwrap();
         doc.set("/Spell points/HILDR/Fire", 29.into()).unwrap();
         assert!(doc.set("/Party/HILDR/Hit points", 119.into()).is_err());
         let again = parse(&doc.to_bytes().unwrap()).unwrap();
-        assert_eq!((&again.view["Party"]["GHOST"]["Gold"], &again.view["Attributes"]["HILDR"]["Personality"]), (&50_000.into(), &18.into()));
+        assert_eq!((&again.view["Party"]["GHOST"]["Gold"], &again.view["Attributes"]["HILDR"]["Personality"]), (&48_000.into(), &18.into()));
         assert!(!looks(&d[..0x2000]));
     }
 

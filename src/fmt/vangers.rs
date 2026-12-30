@@ -26,7 +26,8 @@ const LISTS: usize = 266 * 4;
 /// The newest version of the values that has this layout.
 const VERSION: u32 = 14;
 /// The game's counter has room for six digits.
-const MOST_BEEBS: i64 = 999_999;
+/// The highest in public saves.
+const MOST_BEEBS: i64 = 746_454;
 
 /// Where the packed values start, and the day, hour, minute and second.
 fn header(d: &[u8]) -> Option<(usize, [u32; 4])> {

@@ -27,7 +27,7 @@ const GAMES: [Game; 8] = [
     Game { kind: "Nostradamus save", sign: "nTiroirBureauNostradamus", top: &[("Bonus points", "nBonus", 370)] },
     Game { kind: "Dracula 3 save", sign: "DocumentCounter", top: &[("Documents", "DocumentCounter", 0), ("DiceGamesWon", "JeuxBohemienne_nJeuDeDesPartiesGagnees", 99)] },
     Game { kind: "Return to Mysterious Island save", sign: "nVieMina", top: &[("Health", "nVieMina", 40), ("Jep's health", "nVieJep", 40), ("Bonus points", "nBonus", 0)] },
-    Game { kind: "Voyage save", sign: "bArgentLunaireDevoile", top: &[("Money", "nArgent", 999)] },
+    Game { kind: "Voyage save", sign: "bArgentLunaireDevoile", top: &[("Money", "nArgent", 906)] },
     Game { kind: "The Secrets of Da Vinci save", sign: "nPiecesDonneesASaturninC", top: &[("Bonus points", "nBonus", 0)] },
     Game { kind: "Destination: Treasure Island save", sign: "nJoursComptes", top: &[("Days counted", "nJoursComptes", 0)] },
 ];

@@ -1,15 +1,15 @@
-Drake>Strength|130|u16|1..99
-Drake>Agility|13c|u16|1..99
-Drake>Health|148|u16|1..99
-Drake>Hit points|154|u16|0..9999
-Drake>Max hit points|156|u16|1..9999
-Skills>Missile|158|u16|0..99
-Skills>Axe|15e|u16|0..99
-Skills>Brawling|164|u16|0..99
-Skills>Dagger|16a|u16|0..99
-Skills>Hammer|170|u16|0..99
-Skills>Polearm|176|u16|0..99
-Skills>Sword|17c|u16|0..99
-Skills>Shield|182|u16|0..99
-Skills>Stealth|188|u16|0..99
-Skills>Magic|18e|u16|0..99
+Drake>Strength|130|u16|1..10
+Drake>Agility|13c|u16|1..10
+Drake>Health|148|u16|1..10
+Drake>Hit points|154|u16|0..999
+Drake>Max hit points|156|u16|1..999
+Skills>Missile|158|u16|0..5
+Skills>Axe|15e|u16|0..5
+Skills>Brawling|164|u16|0..5
+Skills>Dagger|16a|u16|0..5
+Skills>Hammer|170|u16|0..5
+Skills>Polearm|176|u16|0..5
+Skills>Sword|17c|u16|0..5
+Skills>Shield|182|u16|0..5
+Skills>Stealth|188|u16|0..5
+Skills>Magic|18e|u16|0..5

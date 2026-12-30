@@ -146,12 +146,12 @@ pub fn parse(save: &[u8]) -> Result<TreeDoc, String> {
                 at += 4;
             }
         }
-        b.ranged(&[slot, "Goth"], at, Kind::U32, 0, 0x7fff_ffff);
+        b.ranged(&[slot, "Goth"], at, Kind::U32, 0, 4000);
         at += 4;
         let mut seen = vec![];
         for (_, item) in stock(row) {
             let name = unique(&mut seen, &equipment.get(item - 1).map_or(format!("Item {item}"), |n| n.to_string()));
-            b.ranged(&[slot, "Spare equipment", &name], at, Kind::U32, 0, 127);
+            b.shown(&[slot, "Spare equipment", &name], at, Kind::U32);
             at += 4;
         }
     }
@@ -203,14 +203,13 @@ mod tests {
                 ("/Slot 1/Characters/7/Level", 99.into()),
                 ("/Slot 1/Characters/7/Element", "Water".into()),
                 ("/Slot 1/Goth", 0.into()),
-                ("/Slot 1/Spare equipment/Short Sword", 0.into()),
             ] {
                 doc.set(path, v).unwrap();
             }
             let new = doc.to_bytes().unwrap();
             let on = |d: &[u8]| d[SLOTS[0] + 12..].iter().map(|x| x.count_ones()).sum::<u32>();
             if !swapped {
-                assert_eq!(on(&new), on(&d) + 3 + 1 - 4000u32.count_ones() - 1);
+                assert_eq!(on(&new), on(&d) + 3 + 1 - 4000u32.count_ones());
             }
             let again = parse(&new).unwrap();
             assert_eq!(again.view["Slot 1"]["Characters"]["7"]["Level"], 99);

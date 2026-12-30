@@ -9,7 +9,8 @@ use crate::tree::TreeDoc;
 const KIND: &str = "City Car Driving 2.0 save";
 const CLASS: &[u8] = b"/Game/CCD2/Gameplay/SaveGame/SG_SaveGame.SG_SaveGame_C\0";
 const ECONOMY: &[u8] = b"/Game/CCD2/Gameplay/EconomySystem/SG_Economy.SG_Economy_C\0";
-const MOST: i64 = 1_999_999_999;
+/// The highest in public saves.
+const MOST: i64 = 1_999_958_595;
 
 /// A property at `at`: its name, type, size and number in a list, then a flag and the value.
 /// Returns where the value stands and where the property ends.

@@ -70501,8 +70501,8 @@ World saves from %LOCALAPPDATA%\\RSDragonwilds\\Saved\\SaveGames. What lies in c
 World files (.db) from %APPDATA%\\Axolot Games\\Scrap Mechanic\\User\\User_<id>\\Save. How many of each item you carry and keep in chests. Tools are left alone. Close the game first.
 = Pliki światów (.db) z %APPDATA%\Axolot Games\Scrap Mechanic\User\User_<id>\Save. Ile sztuk każdego przedmiotu nosisz i trzymasz w skrzyniach. Narzędzia pozostają bez zmian. Najpierw zamknij grę.
 
-SaveGameData files from %LOCALAPPDATA%\\SilentHill2\\Saved\\SaveGames. Health, drinks, syringes and ammunition. You can change an amount once you have picked up at least one. Close the game first.
-= Pliki SaveGameData z %LOCALAPPDATA%\SilentHill2\Saved\SaveGames. Zdrowie, napoje, strzykawki i amunicja. Ilość można zmienić, gdy masz już co najmniej jedną sztukę. Najpierw zamknij grę.
+SaveGameData files from %LOCALAPPDATA%\\SilentHill2\\Saved\\SaveGames. Health, drinks, syringes and ammunition. Close the game first.
+= Pliki SaveGameData z %LOCALAPPDATA%\SilentHill2\Saved\SaveGames. Zdrowie, napoje, strzykawki i amunicja. Najpierw zamknij grę.
 
 Player.sav from %LOCALAPPDATA%\\SurrounDead\\Saved\\SaveGames\\<slot>. Level, skill points, passive skills and needs. Close the game first.
 = Player.sav z %LOCALAPPDATA%\SurrounDead\Saved\SaveGames\<slot>. Poziom, punkty umiejętności, umiejętności pasywne i potrzeby. Najpierw zamknij grę.
@@ -72958,8 +72958,8 @@ A PlayStation 2 save, on a memory card or exported as a single file. You can cha
 Game screen: gold, items, ammunition, and gifts
 = Ekran gry: złoto, przedmioty, amunicja, prezenty
 
-A PlayStation 2 save, on a memory card or exported as a single file. You can change gold, items, ammunition, and gifts.
-= Zapis z PlayStation 2, na karcie pamięci lub wyeksportowany jako osobny plik. Można zmienić: złoto, przedmioty, amunicja, prezenty.
+A PlayStation 2 save, on a memory card or exported as a single file.
+= Zapis z PlayStation 2, na karcie pamięci lub wyeksportowany jako osobny plik.
 
 Game screen: funds and experience points of every pilot
 = Ekran gry: fundusze, punkty doświadczenia każdego pilota
@@ -78373,14 +78373,8 @@ A PlayStation 2 save, on a memory card or exported as a single file. You can cha
 Game screen: money, samurai points, weapon stats, and items
 = Ekran gry: pieniądze, punkty samuraja, statystyki broni, przedmioty
 
-A PlayStation 2 save, on a memory card or exported as a single file. You can change money, samurai points, weapon stats, and items.
-= Zapis z PlayStation 2, na karcie pamięci lub wyeksportowany jako osobny plik. Można zmienić: pieniądze, punkty samuraja, statystyki broni, przedmioty.
-
 Game screen: life and stats, tablets and scrolls
 = Ekran gry: życie i statystyki, tabliczki i zwoje
-
-A PlayStation 2 save, on a memory card or exported as a single file. You can change life and stats, tablets and scrolls.
-= Zapis z PlayStation 2, na karcie pamięci lub wyeksportowany jako osobny plik. Można zmienić: życie i statystyki, tabliczki i zwoje.
 
 Game screen: gold, health, weapons and shields
 = Ekran gry: złoto, zdrowie, broń i tarcze
@@ -80001,8 +79995,8 @@ Demolition Shot option
 Stage select
 = Wybór etapu
 
-A GameCube save (.gci). You can change money and the level, HP and stats of all six characters.
-= Zapis z GameCube (.gci). Można zmienić: pieniądze, poziom, HP i statystyki wszystkich sześciu postaci.
+A GameCube save (.gci).
+= Zapis z GameCube (.gci).
 
 Game screen: money and the level, HP and stats of all six characters
 = Ekran gry: pieniądze, poziom, HP i statystyki wszystkich sześciu postaci
@@ -80015,9 +80009,6 @@ A GameCube save (.gci). You can change the party's TP and the experience of ever
 
 Game screen: the party's TP and the experience of every character
 = Ekran gry: TP drużyny, doświadczenie każdej postaci
-
-A GameCube save (.gci). You can change money, Happy Points, and battery.
-= Zapis z GameCube (.gci). Można zmienić: pieniądze, Happy Points, bateria.
 
 Game screen: money, Happy Points, and battery
 = Ekran gry: pieniądze, Happy Points, bateria
@@ -80109,9 +80100,6 @@ A GameCube save (.gci). You can change how many of each card you own.
 Game screen: how many of each card you own
 = Ekran gry: liczba każdej z kart
 
-A GameCube save (.gci). You can change the skill in each element and how many of each card you own.
-= Zapis z GameCube (.gci). Można zmienić: umiejętność w każdym żywiole, liczba każdej z kart.
-
 Game screen: the skill in each element and how many of each card you own
 = Ekran gry: umiejętność w każdym żywiole, liczba każdej z kart
 
@@ -80166,9 +80154,6 @@ Upgrade 4
 Patrick
 = Patryk
 
-A GameCube save (.gci). You can change the experience, super moves and upgrades of both heroes.
-= Zapis z GameCube (.gci). Można zmienić: doświadczenie, superataki i ulepszenia obu bohaterów.
-
 Game screen: the experience, super moves and upgrades of both heroes
 = Ekran gry: doświadczenie, superataki i ulepszenia obu bohaterów
 
@@ -80181,9 +80166,6 @@ shared_card_1.mcd, <save>.mcs (one save per card slot), <game>.gci
 A GameCube save (.gci). You can change units.
 = Zapis z GameCube (.gci). Można zmienić: jednostki.
 
-A GameCube save (.gci). You can change coins and lives.
-= Zapis z GameCube (.gci). Można zmienić: monety i życia.
-
 Game screen: coins and lives
 = Ekran gry: monety i życia
 
@@ -80193,11 +80175,8 @@ Game screen: coins and lives
 A Dreamcast save (.vms or .dci). You can change chapters unlocked.
 = Zapis z Dreamcasta (.vms lub .dci). Można zmienić: odblokowane rozdziały.
 
-A Game Boy Color save from an emulator or a cartridge. You can change gold and items.
-= Zapis z Game Boy Color, z emulatora lub kartridża. Można zmienić: złoto i przedmioty.
-
-A Game Boy Color save from an emulator or a cartridge. You can change gold, Martian Ammo and Life Atoms.
-= Zapis z Game Boy Color, z emulatora lub kartridża. Można zmienić: złoto, marsjańska amunicja i atomy życia.
+A Game Boy Color save from an emulator or a cartridge.
+= Zapis z Game Boy Color, z emulatora lub kartridża.
 
 A Game Boy Color save from an emulator or a cartridge. You can change health, weapons with their energy, and Sub Tanks.
 = Zapis z Game Boy Color, z emulatora lub kartridża. Można zmienić: zdrowie, bronie z ich energią, Sub Tanki.
@@ -81113,20 +81092,23 @@ A Game Boy save from an emulator or a cartridge. You can change the money and ea
 A Game Boy save from an emulator or a cartridge. You can change the money and each character's level, HP and MP.
 = Zapis z Game Boya, z emulatora lub kartridża. Można zmienić: pieniądze oraz poziom, PŻ i PM każdej postaci.
 
+A Game Boy save from an emulator or a cartridge.
+= Zapis z Game Boya, z emulatora lub kartridża.
+
 An NES save from an emulator or a cartridge. You can change the money and each character's level, experience and HP.
 = Zapis z NES-a, z emulatora lub kartridża. Można zmienić: pieniądze oraz poziom, doświadczenie i PŻ każdej postaci.
 
 A saved game (.pir) from the game's save disk. You can change the gold.
 = Zapis gry (.pir) z dyskietki z zapisami. Można zmienić złoto.
 
-A saved game (CIVIL0.SVE) from the game's save disk. You can change your gold, government and advances, your rivals' gold, and the size, food, shields and buildings of your cities.
-= Zapis gry (CIVIL0.SVE) z dyskietki z zapisami. Można zmienić swoje złoto, ustrój i odkrycia, złoto rywali oraz wielkość, żywność, tarcze i budynki swoich miast.
+A saved game (CIVIL0.SVE) from the game's save disk.
+= Zapis gry (CIVIL0.SVE) z dyskietki z zapisami.
 
-A saved game (save01.mm3) from the game's save disk. You can change the party's gold, gems and food, and each character's level, experience, points and attributes.
-= Zapis gry (save01.mm3) z dyskietki z zapisami. Można zmienić złoto, klejnoty i żywność drużyny oraz poziom, doświadczenie, punkty i atrybuty każdej postaci.
+A saved game (save01.mm3) from the game's save disk.
+= Zapis gry (save01.mm3) z dyskietki z zapisami.
 
-One character to a file. Copy it off the game's save disk or drawer, and put it back afterwards. You can change the experience, Hit Points, abilities and money.
-= Jedna postać w pliku. Skopiuj go z dyskietki lub folderu z zapisami gry, a potem odłóż z powrotem. Można zmienić doświadczenie, punkty życia, cechy i pieniądze.
+One character to a file. Copy it off the game's save disk or drawer, and put it back afterwards.
+= Jedna postać w pliku. Skopiuj go z dyskietki lub folderu z zapisami gry, a potem odłóż z powrotem.
 
 The game's save disk or drawer: an Amiga emulator keeps a save disk as an .adf image, and a game installed on a hard disk keeps its saves in its own drawer
 = Dyskietka lub folder z zapisami gry: emulator Amigi trzyma dyskietkę z zapisami jako obraz .adf, a gra zainstalowana na dysku twardym trzyma zapisy we własnym folderze
@@ -81314,8 +81296,8 @@ Game screen: gold, and the rooms, spells, traps and doors you can use
 Game screen: money and the level, HP and stats of all six characters of the first game
 = Ekran gry: pieniądze oraz poziom, PŻ i statystyki wszystkich sześciu postaci z pierwszej gry
 
-data1, data2 and so on in Batenkaitos1\Batenkaitos_Data\sd\py. You can change money and the level, HP and stats of all six characters of the first game.
-= data1, data2 itd. w Batenkaitos1\Batenkaitos_Data\sd\py. Możesz zmienić: pieniądze oraz poziom, PŻ i statystyki wszystkich sześciu postaci z pierwszej gry.
+data1, data2 and so on in Batenkaitos1\Batenkaitos_Data\sd\py.
+= data1, data2 itd. w Batenkaitos1\Batenkaitos_Data\sd\py.
 
 A PlayStation 2 save, on a memory card or exported as a single file. You can change money, essence, experience, and the quantity in each item slot.
 = Zapis z PlayStation 2, na karcie pamięci lub wyeksportowany jako osobny plik. Można zmienić: pieniądze, esencja, doświadczenie, liczba sztuk w każdym polu przedmiotów.
@@ -81785,8 +81767,8 @@ A Game Boy save from an emulator or a cartridge. You can change the gold, HP and
 Game screen: gold, items, and each character's HP, MP and stats
 = Ekran gry: złoto, przedmioty oraz PŻ, PM i statystyki każdej postaci
 
-A Game Boy save of the Japanese version (Selection II) from an emulator or a cartridge. You can change the gold, the items, and each character's HP, MP and stats.
-= Zapis z Game Boya z wersji japońskiej (Selection II), z emulatora lub kartridża. Można zmienić: złoto, przedmioty oraz PŻ, PM i statystyki każdej postaci.
+A Game Boy save of the Japanese version (Selection II) from an emulator or a cartridge.
+= Zapis z Game Boya z wersji japońskiej (Selection II), z emulatora lub kartridża.
 
 Save 1: materials
 = Zapis 1: materiały
@@ -85373,8 +85355,8 @@ A PlayStation save, on a memory card or exported as a single file. You can chang
 Game screen: HP, MP, weapons, armor, accessories and items
 = Ekran gry: PŻ, PM, broń, zbroje, akcesoria i przedmioty
 
-A PlayStation save, on a memory card or exported as a single file. You can change HP, MP, weapons, armor, accessories and items.
-= Zapis z PlayStation, na karcie pamięci lub wyeksportowany jako osobny plik. Można zmienić: PŻ, PM, broń, zbroje, akcesoria i przedmioty.
+A PlayStation save, on a memory card or exported as a single file.
+= Zapis z PlayStation, na karcie pamięci lub wyeksportowany jako osobny plik.
 
 Game screen: potch, and every character's level, experience, HP, stats and weapon level
 = Ekran gry: potch oraz poziom, doświadczenie, PŻ, statystyki i poziom broni każdej postaci
@@ -85547,8 +85529,8 @@ Aptitudes
 Game screen: hero's level, attribute points, skill points and aura
 = Ekran gry: poziom bohatera, punkty atrybutów, punkty umiejętności, aura
 
-You can change the hero's level, attribute points, skill points and aura.
-= Można zmienić: poziom bohatera, punkty atrybutów, punkty umiejętności, aura.
+You can change attribute points, skill points and aura.
+= Można zmienić: punkty atrybutów, punkty umiejętności, aura.
 
 Game screen: Force spheres, concept art and cinematics
 = Ekran gry: sfery Mocy, szkice koncepcyjne, przerywniki filmowe
@@ -85802,8 +85784,8 @@ You can change the difficulty, play time and times saved.
 Game screen: the character's level, health and magic points, attributes and skill levels
 = Ekran gry: poziom, zdrowie i punkty magii postaci, atrybuty, poziomy umiejętności
 
-You can change the character's level, health and magic points, attributes and skill levels.
-= Można zmienić: poziom, zdrowie i punkty magii postaci, atrybuty, poziomy umiejętności.
+You can change the character's experience.
+= Można zmienić: doświadczenie.
 
 Max magic points
 = Maks. punkty magii
@@ -85853,8 +85835,8 @@ P$
 Game screen: experience, health and energy, skill points and levels unlocked
 = Ekran gry: doświadczenie, zdrowie i energia, punkty umiejętności, odblokowane poziomy
 
-You can change the experience, health and energy, skill points and levels unlocked.
-= Można zmienić: doświadczenie, zdrowie i energia, punkty umiejętności, odblokowane poziomy.
+You can change the experience and the levels unlocked.
+= Można zmienić: doświadczenie, odblokowane poziomy.
 
 Game screen: credits, event medals, cars and upgrades and challenge scores
 = Ekran gry: kredyty, medale za wydarzenia, samochody i ulepszenia, wyniki wyzwań

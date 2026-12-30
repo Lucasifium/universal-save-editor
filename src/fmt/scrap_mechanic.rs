@@ -18,8 +18,21 @@ pub const KIND: &str = "Scrap Mechanic world";
 
 const START: usize = 11;
 const SLOT: usize = 22;
-/// The most a slot is given here. What the game stacks higher can keep its number.
-const MOST: u16 = 999;
+const NO_LIMIT: u16 = u16::MAX;
+
+/// The most of an item a slot takes in Survival, by the stack sizes scrapmechanic.online lists. Any other
+/// item only shows its count.
+fn stack(item: &str) -> Option<u16> {
+    Some(match item {
+        "Scrap Wood" => 512,
+        "Gasoline" => 50,
+        "Component Kit" | "Circuit Board" => 25,
+        "Banana" | "Blueberry" | "Broccoli" | "Carrot" | "Orange" | "Pineapple" | "Redbeet" | "Tomato" => 25,
+        _ if item.ends_with(" Seed") => 50,
+        _ if item.ends_with(" Block") || item.contains(" Block Level ") => 512,
+        _ => return None,
+    })
+}
 
 fn item_name(id: &str) -> Option<&'static str> {
     static NAMES: OnceLock<HashMap<&'static str, &'static str>> = OnceLock::new();
@@ -125,10 +138,15 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
 
     let (mut items, mut leaves, mut editable) = (vec![], vec![], HashMap::new());
     let mut place = |id: i64, what: String, data: &[u8]| {
+        let holds = size16_be_at(data, 9).and_then(|n| u16::try_from(n).ok()).unwrap_or(NO_LIMIT);
         for (item, count, at) in slots(id, data).unwrap_or_default() {
-            editable.insert(format!("/Items/{}/Count", items.len()), leaves.len());
-            leaves.push(Leaf { container: id, at, most: MOST.max(count) });
-            items.push(json!({"Container": what, "Item": item_name(&item).unwrap_or(&item), "Count": count}));
+            let item = item_name(&item).unwrap_or(&item);
+            // A container can take less of everything than the item allows.
+            if let Some(most) = stack(item).map(|m| m.min(holds)) {
+                editable.insert(format!("/Items/{}/Count", items.len()), leaves.len());
+                leaves.push(Leaf { container: id, at, most: most.max(count) });
+            }
+            items.push(json!({"Container": what, "Item": item, "Count": count}));
         }
     };
     let own: Vec<i64> = players.iter().flat_map(|p| [p.0, p.1]).collect();
@@ -153,6 +171,7 @@ mod tests {
     use super::*;
 
     const COTTON: [u8; 16] = [0xad, 0xe7, 0x1f, 0x1e, 0xc4, 0xb7, 0x03, 0xaa, 0x73, 0x44, 0x62, 0xd3, 0x0b, 0x44, 0x40, 0x34];
+    const CARROT: [u8; 16] = [0xda, 0xa0, 0xce, 0x9f, 0x60, 0x4f, 0x18, 0xb6, 0x8a, 0x4e, 0xca, 0xbf, 0x5a, 0xe7, 0xec, 0x47];
 
     fn container(id: u32, slots: &[([u8; 16], i32, u16)]) -> Vec<u8> {
         let mut d = vec![4, 0, 1];
@@ -185,7 +204,7 @@ mod tests {
         let block = lz4_flex::block::compress(&raw);
         let row = [&[0, 0, 0, 1, 0xff, 0xfe, 4, 3][..], &(block.len() as u32).to_be_bytes(), &block].concat();
         conn.execute("INSERT INTO GenericData VALUES (1, 4, 65534, 3, ?1)", [row]).unwrap();
-        let rows = [container(1, &[([0; 16], -1, 0), (COTTON, -1, 20)]), container(2, &[(COTTON, -1, 5), ([9; 16], 12, 1)]), container(3, &[([0; 16], -1, 0)])];
+        let rows = [container(1, &[([0; 16], -1, 0), (COTTON, -1, 20)]), container(2, &[(CARROT, -1, 5), ([9; 16], 12, 1)]), container(3, &[([0; 16], -1, 0)])];
         for (i, c) in rows.iter().enumerate() {
             conn.execute("INSERT INTO Container VALUES (?1, ?2)", rusqlite::params![i as i64 + 1, c]).unwrap();
         }
@@ -198,9 +217,10 @@ mod tests {
         let d = sample();
         let mut doc = parse(&d).expect("the world");
         assert_eq!(doc.to_bytes().unwrap(), d);
-        assert_eq!(doc.view["Items"], json!([{"Container": "Player 1", "Item": "Cotton", "Count": 5}, {"Container": "Container 1", "Item": "Cotton", "Count": 20}]));
-        doc.set("/Items/0/Count", 999.into()).unwrap();
-        assert!(doc.set("/Items/1/Count", 1000.into()).is_err() && doc.set("/Items/1/Count", 0.into()).is_err());
+        assert_eq!(doc.view["Items"], json!([{"Container": "Player 1", "Item": "Carrot", "Count": 5}, {"Container": "Container 1", "Item": "Cotton", "Count": 20}]));
+        doc.set("/Items/0/Count", 25.into()).unwrap();
+        assert!(doc.set("/Items/0/Count", 26.into()).is_err() && doc.set("/Items/0/Count", 0.into()).is_err());
+        assert!(!doc.editable.contains_key("/Items/1/Count"));
         assert_eq!(parse(&doc.to_bytes().unwrap()).unwrap().view, doc.view);
     }
 

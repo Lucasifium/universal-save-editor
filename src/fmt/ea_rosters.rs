@@ -271,7 +271,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         if second {
             let story = table(b"SDAT")?;
             if story.count > 0 {
-                story.number(&mut b, &["Team"], 0, ("Story development points", "DEVP", 0, 0, 999_999_999)).ok_or("no story points")?;
+                // The "Max DEV Points" of the published cheat codes.
+                story.number(&mut b, &["Team"], 0, ("Story development points", "DEVP", 0, 0, 99_999_999)).ok_or("no story points")?;
             }
         }
         let teams: &[(&str, &[u8; 4])] = if second { &[("Players", b"CRPY"), ("Story players", b"STPY")] } else { &[("Players", b"CRPY")] };

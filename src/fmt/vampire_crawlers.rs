@@ -221,7 +221,8 @@ const UNLOCKED: &str = "AchievementsUnlocked";
 const UPGRADES: &str = "Upgrades";
 const REST: &str = tx("Other values");
 const SLOTS: &str = tx("Gem slots");
-const COINS: i64 = 999_999_999;
+/// The most coins in public saves.
+const COINS: i64 = 488_094;
 
 pub fn looks(text: &str) -> bool {
     text.trim_start().starts_with('{') && text.contains("\"ProgressionSaveData\": {") && text.contains("\"PowerUpLevelsUnlocked\": [") && text.contains("\"CharactersPurchased\": [")

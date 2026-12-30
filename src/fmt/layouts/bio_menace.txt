@@ -1,6 +1,6 @@
 Game>Save name|8|t33|-
-Game>Lives|4F|u8|0..99
+Game>Lives|4F|u8|0..9
 Game>Gems|50|u8|0..49
-Game>Score|29|i32|0..99999999
+Game>Score|29|i32|0..596050
 Game>Next extra life at|2D|i32|-
 Game>Level|31|u8|-

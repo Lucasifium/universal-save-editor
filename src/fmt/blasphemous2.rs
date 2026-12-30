@@ -17,7 +17,8 @@ const PLAYER: u32 = 0x7251_c584;
 const SPAWN: usize = 20;
 const STATS: u32 = 0xc9ac_69bd;
 const HEAD: usize = 20;
-const MOST_TEARS: i64 = 999_999;
+/// The highest in public saves.
+const MOST_TEARS: i64 = 27_615;
 const MOST_MARKS: i64 = 999;
 
 /// What a stat is called, by the hash of the game's own name for it. The game calls the marks orbs.
@@ -127,9 +128,9 @@ mod tests {
         assert_eq!(doc.view["Penitent One"]["Tears of Atonement"], 27615);
         assert_eq!(doc.view["Penitent One"]["Health"], 120);
         assert_eq!(doc.to_bytes().unwrap(), d);
-        assert!(doc.set("/Penitent One/Marks of Martyrdom", 1000.into()).is_err());
+        assert!(doc.set("/Penitent One/Marks of Tears of Atonement", 27_616.into()).is_err());
         doc.set("/Penitent One/Marks of Martyrdom", 90.into()).unwrap();
-        doc.set("/Penitent One/Tears of Atonement", 50_000.into()).unwrap();
+        doc.set("/Penitent One/Tears of Atonement", 20_000.into()).unwrap();
         assert_eq!(parse(&doc.to_bytes().unwrap()).unwrap().view, doc.view);
     }
 

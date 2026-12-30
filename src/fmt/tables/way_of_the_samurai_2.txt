@@ -12,23 +12,23 @@ Attack|0|i32|-999..999999
 Defense|4|i32|-999..999999
 Kills|30|u32|0..999999
 %
-Items>Rice Ball|6cc8|u8|0..99
-Items>Dried Fish|6cc9|u8|0..99
-Items>Radish|6cca|u8|0..99
-Items>Bean Candy|6ccb|u8|0..99
-Items>Ginseng|6ccd|u8|0..99
-Items>Smelling Salts|6cce|u8|0..99
-Items>Medicine|6ccf|u8|0..99
-Items>Sake|6cd0|u8|0..99
-Items>Sword Powder|6cd1|u8|0..99
-Items>Charm|6cd2|u8|0..99
-Items>Scroll|6cd3|u8|0..99
-Items>Special Scroll|6cd4|u8|0..99
-Items>Secret Scroll|6cd5|u8|0..99
-Items>Buddhist Beads|6cd6|u8|0..99
-Items>Talisman|6cd7|u8|0..99
-Items>Magic Bead|6cd8|u8|0..99
-Items>Longevity Powder|6cd9|u8|0..99
-Items>Sword Oil|6cda|u8|0..99
-Items>Amagatsa Doll|6cdb|u8|0..99
-Items>Devil Mushroom|6cdc|u8|0..99
+Items>Rice Ball|6cc8|u8|-
+Items>Dried Fish|6cc9|u8|-
+Items>Radish|6cca|u8|-
+Items>Bean Candy|6ccb|u8|-
+Items>Ginseng|6ccd|u8|-
+Items>Smelling Salts|6cce|u8|-
+Items>Medicine|6ccf|u8|-
+Items>Sake|6cd0|u8|-
+Items>Sword Powder|6cd1|u8|-
+Items>Charm|6cd2|u8|-
+Items>Scroll|6cd3|u8|-
+Items>Special Scroll|6cd4|u8|-
+Items>Secret Scroll|6cd5|u8|-
+Items>Buddhist Beads|6cd6|u8|-
+Items>Talisman|6cd7|u8|-
+Items>Magic Bead|6cd8|u8|-
+Items>Longevity Powder|6cd9|u8|-
+Items>Sword Oil|6cda|u8|-
+Items>Amagatsa Doll|6cdb|u8|-
+Items>Devil Mushroom|6cdc|u8|-

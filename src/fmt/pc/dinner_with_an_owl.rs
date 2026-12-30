@@ -10,7 +10,8 @@ use std::sync::Arc;
 
 const KIND: &str = "Dinner With an Owl save";
 const HEAD: &[u8] = b"mann\r\nnone\r\n";
-const NUMBERS: [(&str, &str, i64); 2] = [("tag", "Day", 99), ("neustart", "Restarts", 99)];
+/// With the highest in public saves.
+const NUMBERS: [(&str, &str, i64); 2] = [("tag", "Day", 18), ("neustart", "Restarts", 6)];
 const EVENTS: [(&str, &str); 5] = [
     ("erste_begegnung", "First meeting held"),
     ("gearbeitet", "Worked today"),

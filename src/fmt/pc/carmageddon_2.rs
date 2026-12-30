@@ -22,7 +22,8 @@ const UPGRADES: usize = 0x310;
 const SLOTS: usize = 0x31C;
 /// The game never has more slots than this for one of the three.
 const MOST_SLOTS: u32 = 30;
-const MOST_CREDITS: i64 = 9_999_999;
+/// The highest in public saves.
+const MOST_CREDITS: i64 = 6_603_230;
 
 fn text(d: &[u8]) -> Option<&str> {
     let end = memchr::memchr(0, d)?;
@@ -88,7 +89,7 @@ mod tests {
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
         assert_eq!(doc.view["Saves"]["Save 1"]["Car"], "EAGLE3");
-        doc.set("/Saves/Save 2/Credits", 9_999_999.into()).unwrap();
+        doc.set("/Saves/Save 2/Credits", 6_603_230.into()).unwrap();
         doc.set("/Saves/Save 2/Armor", 7.into()).unwrap();
         assert!(doc.set("/Saves/Save 2/Offensive", 1.into()).is_err());
         doc.set("/Saves/Save 1/Game completed", true.into()).unwrap();

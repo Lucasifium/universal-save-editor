@@ -45,10 +45,11 @@ pub fn parse(file: &[u8]) -> Result<TreeDoc, String> {
     let d = unpack(file).ok_or(ODD)?;
     let mut b = Builder::new(&d);
     b.big_endian = true;
-    b.ranged(&["Player", "Money"], MONEY.0, Kind::U32, 0, i32::MAX.into());
+    // The limits are the highest values in public saves.
+    b.ranged(&["Player", "Money"], MONEY.0, Kind::U32, 0, 998_552_719);
     for (name, xp, points) in FIGHTERS {
-        b.ranged(&["Characters", name, "Experience"], xp.0, Kind::U32, 0, i32::MAX.into());
-        b.ranged(&["Characters", name, "Skill points"], points.0, Kind::U32, 0, i32::MAX.into());
+        b.ranged(&["Characters", name, "Experience"], xp.0, Kind::U32, 0, 255_999_744);
+        b.ranged(&["Characters", name, "Skill points"], points.0, Kind::U32, 0, 993);
     }
     b.inside(file, pack);
     Ok(b.finish(KIND, Checksum::None))

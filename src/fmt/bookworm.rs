@@ -38,7 +38,8 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     }
     for (label, name) in [("Enemies defeated", "TotalKills"), ("Times defeated", "TotalDeaths"), ("Words spelled", "TotalWordsSpelled"), ("Letters used", "TotalLettersSpelled")] {
         if let Some(at) = place(d, name, NUMBER) {
-            b.ranged(&["Totals", label], at, Kind::I32, 0, 999_999)?;
+            // The highest in public saves.
+            b.ranged(&["Totals", label], at, Kind::I32, 0, 2574)?;
         }
     }
     for (label, name) in [("Arena", "UnlockedArena"), ("Bestiary", "UnlockedBestiary"), ("Mini-games", "UnlockedMiniGames")] {

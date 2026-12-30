@@ -830,7 +830,7 @@ mod tests {
             TEKKEN_5 => ("/General/Fight money", 5_000_000.into()),
             MORTAL_KOMBAT_DA => ("/Slot 1/Koins/Jade/Held", 5_000.into()),
             SUPER_MARIO_ADVANCE_4 => ("/Slot 2/Items/Place 3/Item", "P-Wing".into()),
-            BATTLE_FOR_BIKINI_BOTTOM => ("/General/Shiny objects", 99_999.into()),
+            BATTLE_FOR_BIKINI_BOTTOM => ("/General/Shiny objects", 26_000.into()),
             SUPER_PAPER_MARIO => ("/Items/Place 2/Item", "Shroom Shake".into()),
             SILENT_HILL_2 => ("/Items/Health drinks", 12.into()),
             other => panic!("no edit for {other}"),

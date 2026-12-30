@@ -293,13 +293,13 @@ mod tests {
             UNDERWORLD => ("/Skills/Lore", 30.into()),
             DESCENT | DESCENT_2 => ("/Missiles and bombs/Mega", 5.into()),
             WITCHHAVEN => ("/Potions/Resist fire", 10.into()),
-            TECHNOMAGE => ("/Hero/Mystic", 40.into()),
+            TECHNOMAGE => ("/Hero/Gold", 40.into()),
             LEGACY => ("/Character/Willpower", 200.into()),
             SILENT_SERVICE_2 => ("/Loaded aft tubes/Tube 4", 1.into()),
-            STREET_ROD_2 => ("/Player/Cash", 999_999.into()),
+            STREET_ROD_2 => ("/Player/Cash", 12_000.into()),
             SIMFARM => ("/Farm/Money", 9_999_999.into()),
             BLOODNET => ("/Game/Money", 0xFF_FFFF.into()),
-            SUBWAR => ("/Pilot/Money", 9_999_999.into()),
+            SUBWAR => ("/Pilot/Money", 100_000.into()),
             _ => ("/Medals/Mission 19", "Gold".into()),
         }
     }

@@ -15,7 +15,8 @@ const PATH: &[u8] = b"/Game/UI/VirtualItems/";
 /// and the length of the path.
 const NUMBERS: usize = 17;
 const CREDITS: &str = "Credits";
-const MOST_CREDITS: i64 = 99_999_999;
+/// The highest in public saves.
+const MOST_CREDITS: i64 = 39_524;
 
 pub fn looks(d: &[u8]) -> bool {
     d.starts_with(b"GVAS") && super::find_bytes(&d[..d.len().min(8192)], CLASS).is_some()
@@ -105,7 +106,7 @@ mod tests {
         assert_eq!(doc.to_bytes().unwrap(), d);
         assert!(doc.set("/Stacks/Shotgun Ammo (2)", 13.into()).is_err());
         doc.set("/Stacks/Shotgun Ammo (2)", 12.into()).unwrap();
-        doc.set("/Wallet/Credits", 50_000.into()).unwrap();
+        doc.set("/Wallet/Credits", 39_000.into()).unwrap();
         assert_eq!(parse(&doc.to_bytes().unwrap()).unwrap().view, doc.view);
     }
 

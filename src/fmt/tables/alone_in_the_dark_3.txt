@@ -3,10 +3,10 @@
 !mask|35
 !game
 !is|0|0000001400000fb4000012b4000012d40000ad460000b0f4
-General>Health|ad64|u16|0..32767
-General>Health after coming back from the dead|ad7a|u16|0..32767
-General>.38 Special rounds|afce|u16|0..32767
-General>Winchester rounds|afc6|u16|0..32767
-General>Shotgun shells|b06a|u16|0..32767
-General>Gatling gun rounds|b0c0|u16|0..32767
-General>Colt rounds|b0ea|u16|0..32767
+General>Health|ad64|u16|0..30005
+General>Health after coming back from the dead|ad7a|u16|0..30005
+General>.38 Special rounds|afce|u16|0..30005
+General>Winchester rounds|afc6|u16|0..30005
+General>Shotgun shells|b06a|u16|0..30005
+General>Gatling gun rounds|b0c0|u16|0..30005
+General>Colt rounds|b0ea|u16|0..30005

@@ -17,7 +17,8 @@ const COMPANY: usize = 0x332;
 const PRESIDENT: usize = 10;
 const MONEY: usize = 16;
 const LOAN: usize = 20;
-const MOST_MONEY: i64 = 2_000_000_000;
+/// The highest in public saves.
+const MOST_MONEY: i64 = 505_629_982;
 const MOST_LOAN: i64 = 500_000;
 /// Added to the checksum by this version; the Deluxe one adds another number.
 const VERSION: u32 = 105_128;

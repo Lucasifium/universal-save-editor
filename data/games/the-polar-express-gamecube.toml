@@ -3,7 +3,7 @@ tab = "Coins"
 accent = [60, 110, 180]
 kind = "The Polar Express save"
 markers = ["/Info/Slots in use"]
-subtitle = "A GameCube save (.gci). You can change coins and lives."
+subtitle = "A GameCube save (.gci)."
 
 [[sections]]
 title = "Slot 1"

@@ -57,7 +57,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     b.inside(d, close);
     let seconds = le32_or_0(&raw, 0x10);
     b.info(&["Game", tx("Play time")], format!("{}:{:02}", seconds / 3600, seconds / 60 % 60));
-    b.ranged(&["Game", "Money"], layout.money, Kind::U32, 0, 9_999_999);
+    // The highest in public saves.
+    b.ranged(&["Game", "Money"], layout.money, Kind::U32, 0, 3830);
     for i in 0..(layout.end - layout.first) / layout.record {
         let at = layout.first + i * layout.record;
         if le32_or_0(&raw, at - 0x28) == 0 || !(1..=99).contains(&le32_or_0(&raw, at)) || le32_or_0(&raw, at + 8) == 0 {
@@ -65,11 +66,11 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
         let name = format!("Character {}", le32_or_0(&raw, at - 0x28));
         b.ranged(&["Characters", &name, "Level"], at, Kind::U32, 1, 99);
-        b.ranged(&["Characters", &name, "HP"], at + 4, Kind::U32, 1, 9999);
-        b.ranged(&["Characters", &name, tx("Max HP")], at + 8, Kind::U32, 1, 9999);
+        b.shown(&["Characters", &name, "HP"], at + 4, Kind::U32);
+        b.shown(&["Characters", &name, tx("Max HP")], at + 8, Kind::U32);
         if le32_or_0(&raw, at + 0x10) != 0 {
-            b.ranged(&["Characters", &name, "MP"], at + 0x10, Kind::U16, 0, 9999);
-            b.ranged(&["Characters", &name, tx("Max MP")], at + 0x12, Kind::U16, 1, 9999);
+            b.shown(&["Characters", &name, "MP"], at + 0x10, Kind::U16);
+            b.shown(&["Characters", &name, tx("Max MP")], at + 0x12, Kind::U16);
         }
     }
     Ok(b.finish(layout.kind, Checksum::None))

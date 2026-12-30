@@ -4,7 +4,7 @@
 !slots|180|3
 !is|17c|1be4
 !sum|u16|u8|0|17e|17e
-General>GP|a2|u24|0..999999
+General>GP|a2|u24|0..171999
 %Characters|0|20|Character 1=0|Character 2=1|Character 3=2|Character 4=3|Guest=4
 ?9|u16|9999
 HP|7|u16|0..999

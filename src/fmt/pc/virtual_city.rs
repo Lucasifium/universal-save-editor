@@ -8,7 +8,8 @@ use crate::i18n::tx;
 use crate::tree::TreeDoc;
 
 const KIND: &str = "Virtual City profiles";
-const MOST_MONEY: i64 = 99_999_999;
+/// The highest in public saves.
+const MOST_MONEY: i64 = 39_015_654;
 const STEP: usize = 8;
 
 #[derive(Clone, Copy)]

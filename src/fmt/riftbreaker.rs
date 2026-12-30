@@ -12,7 +12,8 @@ pub const KIND: &str = "The Riftbreaker save";
 const HEAD: &[u8] = b"CSS0001";
 const DOCUMENT: &[u8] = b"BINSERv";
 const MOST_DATA: u64 = 512 << 20;
-const MOST: i64 = 99_999;
+/// The most of a building material in public saves.
+const MOST: i64 = 8200;
 /// Bytes of a record before the name: the number of fields, then a hash and type 9 (a decimal
 /// number) with its value, a hash and type 14 (a record) with one field, a hash and type 11 (a
 /// text) with its length.
@@ -103,8 +104,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for (at, id) in stock(&inner) {
         let (group, name) = group(id);
         let now = f32::from_be_bytes(inner[at..at + 4].try_into().unwrap());
-        // Specimens count towards research, so they are only shown.
-        if matches!(group, "Materials" | "Ammunition") && (0.0..=MOST as f32).contains(&now) {
+        // Specimens count towards research, and nothing says how much ammunition there can be.
+        if group == "Materials" && (0.0..=MOST as f32).contains(&now) {
             b.ranged(&[group, &name], at, Kind::F32Int, 0, MOST);
         } else {
             b.info(&[group, &name], now as i64);
@@ -138,7 +139,7 @@ mod tests {
         assert_eq!(doc.view["Ammunition"]["Mech liquid"], 1500);
         assert_eq!(doc.view["Specimens"]["Kermon"], 1);
         assert_eq!(doc.to_bytes().unwrap(), d);
-        doc.set("/Materials/Carbonium", 90_000.into()).unwrap();
+        doc.set("/Materials/Carbonium", 8_000.into()).unwrap();
         assert_eq!(parse(&doc.to_bytes().unwrap()).unwrap().view, doc.view);
     }
 

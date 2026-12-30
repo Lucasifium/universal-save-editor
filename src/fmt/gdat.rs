@@ -110,7 +110,7 @@ mod tests {
         for (l, (id, start, edits)) in LAYOUTS.iter().zip([
             (b"GQP", 0x6040, [("/General/Shiny objects", 26_830), ("/General/Golden spatulas", 91)]),
             (b"GGV", 0x4040, [("/SpongeBob/Upgrade 4", 3), ("/General/Manliness points", 40_000)]),
-            (b"GIQ", 0x6040, [("/Hero 1/Experience", 27_500), ("/Hero 2/Super moves", 3)]),
+            (b"GIQ", 0x6040, [("/Hero 1/Experience", 27_500), ("/Hero 2/Experience", 3)]),
         ]) {
             let d = blank(id, start);
             assert!(l.looks(&d) && !l.looks(&d[1..]) && !l.looks(&vec![0; d.len()]), "{}", l.kind);

@@ -1,19 +1,19 @@
-Money>Gold coins|528|u32|0..9999999
-Money>Gold in the bank|52c|u32|0..9999999
-Money>Casino tokens|530|u32|0..9999999
-Money>Mini medals|538|u32|0..9999999
+Money>Gold coins|528|u32|0..115612
+Money>Gold in the bank|52c|u32|0..453000
+Money>Casino tokens|530|u32|-
+Money>Mini medals|538|u32|0..62
 Money>Mini medals handed in|534|u32|-
 Records>Battles|1844|u32|-
 Records>Battles won|1848|u32|-
 %Characters|c80|1ec|Hero,Maribel,Kiefer,Ruff,Mervyn,Aishe
 Level|2e|u16|1..99
-Experience|14|u32|0..16777215
-HP|1c|u16|0..999
-Max HP|1e|u16&2|1..999
-MP|22|u16|0..999
-Max MP|24|u16&2|0..999
-Strength|18|u16|1..999
-Resilience|1a|u16|0..999
-Agility|28|u16|0..999
-Wisdom|2a|u16|0..999
-Style|2c|u16|0..999
+Experience|14|u32|0..3764665
+HP|1c|u16|-
+Max HP|1e|u16&2|-
+MP|22|u16|-
+Max MP|24|u16&2|-
+Strength|18|u16|-
+Resilience|1a|u16|-
+Agility|28|u16|-
+Wisdom|2a|u16|-
+Style|2c|u16|-

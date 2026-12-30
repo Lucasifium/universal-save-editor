@@ -140,7 +140,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for (i, at) in (0..d.len()).step_by(TEAM_2).enumerate() {
         let row = format!("{:02}", i + 1);
         b.info(&["Teams", &row, "Team"], text(&d[at + 2..at + 68]));
-        for (what, place, most) in [("Games won", WON_2, most), ("Games lost", LOST_2, most), ("Kills", KILLS_2, most), ("Deaths", DEATHS_2, most), ("Points", POINTS_2, most), ("Computer level", LEVEL_2, 100)] {
+        // The highest in public saves.
+        let results = [("Games won", WON_2, 1), ("Games lost", LOST_2, 1), ("Kills", KILLS_2, 15), ("Deaths", DEATHS_2, 16), ("Points", POINTS_2, 69), ("Computer level", LEVEL_2, 100)];
+        for (what, place, most) in results {
             let low = if place == POINTS_2 { i32::MIN.into() } else { 0 };
             b.ranged(&["Teams", &row, what], at + place, Kind::I32, low, most);
         }
@@ -208,10 +210,10 @@ mod tests {
         assert!(looks(&d) && !looks(&d[1..]) && !looks(&vec![0; TEAM_2]));
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
-        doc.set("/Teams/01/Games won", 9.into()).unwrap();
+        doc.set("/Teams/01/Games won", 1.into()).unwrap();
         doc.set("/Teams/01/Deaths", 12.into()).unwrap();
         let out = doc.to_bytes().unwrap();
-        assert_eq!((le32_or_0(&out, PLAYED_2), le32_or_0(&out, DIFFERENCE_2) as i32), (10, -2));
+        assert_eq!((le32_or_0(&out, PLAYED_2), le32_or_0(&out, DIFFERENCE_2) as i32), (2, -2));
         crate::edit_fuzz::edits_hold(KIND_2, &d, 30);
     }
 }

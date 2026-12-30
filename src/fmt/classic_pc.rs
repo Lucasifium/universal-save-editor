@@ -278,7 +278,7 @@ mod tests {
     fn edit(kind: &str) -> (&'static str, serde_json::Value) {
         match kind {
             X_WING => ("/Pilot/Rank", "General".into()),
-            MONSTER_BASH => ("/Game/Lives", 9.into()),
+            MONSTER_BASH => ("/Game/Lives", 5.into()),
             WARCRAFT => ("/Resources/Gold", 50_000.into()),
             FRONTIER => ("/Commander/Money", 250_000.5.into()),
             STONEKEEP => ("/Drake/Strength", 9.into()),

@@ -3,7 +3,7 @@ tab = "Civilization"
 accent = [180, 140, 60]
 kind = "Sid Meier's Civilization save"
 markers = []
-subtitle = "A saved game (CIVIL0.SVE) from the game's save disk. You can change your gold, government and advances, your rivals' gold, and the size, food, shields and buildings of your cities."
+subtitle = "A saved game (CIVIL0.SVE) from the game's save disk."
 
 [[sections]]
 title = "Game"

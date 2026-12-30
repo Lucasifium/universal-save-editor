@@ -430,12 +430,12 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let funds: Vec<i64> = owners(CASH).into_iter().filter(|w| world.value(CASH, *w, "_min") == Some(0.0) && world.value(CASH, *w, "_max").is_some_and(|m| m > 1e9)).collect();
     if let ([who], Some(v)) = (&funds[..], funds.first().and_then(|w| world.value(CASH, *w, "_val"))) {
         view.insert(FUNDS.into(), shown(v));
-        leaves.push((child("", FUNDS), Leaf { who: *who, table: CASH, way: Way::Value, least: 0.0, most: v.max(16_000_000.0) }));
+        leaves.push((child("", FUNDS), Leaf { who: *who, table: CASH, way: Way::Value, least: 0.0, most: v.max(14_092_770.0) }));
     }
     if let [who] = owners(OPERATIONS)[..] {
         if let Some(v) = world.value(OPERATIONS, who, "_val") {
             view.insert(POINTS.into(), shown(v));
-            leaves.push((child("", POINTS), Leaf { who, table: OPERATIONS, way: Way::Value, least: 0.0, most: v.max(999.0) }));
+            leaves.push((child("", POINTS), Leaf { who, table: OPERATIONS, way: Way::Value, least: 0.0, most: v.max(118.0) }));
         }
     }
     let mut regions = Map::new();

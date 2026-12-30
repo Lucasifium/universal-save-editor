@@ -131,17 +131,18 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let p = walk(d).ok_or("not a Secrets of Grindea save")?;
     let mut b = Builder::new(d);
     b.info(&["General", "Name"], p.name.clone());
-    b.ranged(&["General", "Money"], p.money, Kind::I32, 0, 999_999_999);
-    b.ranged(&["General", "Level"], p.level, Kind::I16, 1, 999);
+    // The highest in public saves.
+    b.ranged(&["General", "Money"], p.money, Kind::I32, 0, 10_695_660);
+    b.shown(&["General", "Level"], p.level, Kind::I16);
     for (i, label) in ["Talent points", "Silver skill points", "Gold skill points"].iter().enumerate() {
-        b.ranged(&["General", label], p.talent + 2 * i, Kind::I16, 0, 999);
+        b.shown(&["General", label], p.talent + 2 * i, Kind::I16);
     }
     let mut seen = Vec::new();
     for at in p.items {
         let id = super::bytes::le32(d, at);
         let name = item_name(id).map_or_else(|| format!("Item {id}"), str::to_string);
         let name = unique(&mut seen, &name);
-        b.ranged(&["Items", &name, "Count"], at + 4, Kind::I32, 0, 9_999);
+        b.shown(&["Items", &name, "Count"], at + 4, Kind::I32);
     }
     Ok(b.finish(KIND, Checksum::None))
 }

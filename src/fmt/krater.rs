@@ -57,7 +57,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             [Token::Text(name), Token::Text("name")] => {
                 if let Some(at) = waiting.take() {
                     let name = unique(&mut seen, name.trim());
-                    b.ranged(&["Characters", &name, "Experience"], at, Kind::F32Int, 0, 999_999);
+                    b.ranged(&["Characters", &name, "Experience"], at, Kind::F32Int, 0, 850);
                     names.push((name, at));
                 }
             }

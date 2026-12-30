@@ -16,7 +16,8 @@ const STATES: &str = "/Script/WS.HPlayerState";
 const BODIES: &str = "/Game/Blueprints/Player/BP_PlayerBase.BP_PlayerBase_C";
 /// Players of a crowded server whose values are read, so its file stays quick to open.
 const MOST_PLAYERS: usize = 200;
-const MOST_POINTS: i64 = 99_999;
+/// The highest in public saves.
+const MOST_POINTS: i64 = 10_341;
 
 /// A player's rows, in the order they are read: their number, whether it is a body, and the plain
 /// data.

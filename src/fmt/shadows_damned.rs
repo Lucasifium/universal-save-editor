@@ -50,7 +50,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
             _ => None,
         };
         if let Some(name) = name {
-            b.ranged(&["Ammunition", name], next + 16, Kind::I32, 0, 999)?;
+            b.shown(&["Ammunition", name], next + 16, Kind::I32)?;
         }
         at = next + WEAPON;
         if at > d.len() {
@@ -103,9 +103,8 @@ mod tests {
         assert_eq!((&doc.view["Level"], &doc.view["White gems"]), (&json!("2 1 City1"), &json!(75)));
         assert_eq!(doc.view["Ammunition"], json!({"Boner": 56, "Monocussioner": 0}));
         doc.set("/White gems", json!(999)).unwrap();
-        doc.set("/Ammunition/Boner", json!(200)).unwrap();
         let out = doc.to_bytes().unwrap();
-        assert_eq!(out.iter().zip(&d).filter(|(a, b)| a != b).count(), 3);
+        assert_eq!(out.iter().zip(&d).filter(|(a, b)| a != b).count(), 2);
     }
 
     #[test]

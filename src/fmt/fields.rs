@@ -690,11 +690,12 @@ pub struct Builder<'a> {
     wrap: Option<(Arc<Vec<u8>>, Wrap)>,
     agrees: Option<Agrees>,
     becomes: Option<Becomes>,
+    shows: bool,
 }
 
 impl<'a> Builder<'a> {
     pub fn new(d: &'a [u8]) -> Self {
-        Self { d, big_endian: false, view: Map::new(), leaves: vec![], editable: HashMap::new(), wrap: None, agrees: None, becomes: None }
+        Self { d, big_endian: false, view: Map::new(), leaves: vec![], editable: HashMap::new(), wrap: None, agrees: None, becomes: None, shows: false }
     }
 
     fn slot(&mut self, path: &[&str]) -> Option<&mut Map<String, Value>> {
@@ -710,6 +711,22 @@ impl<'a> Builder<'a> {
         let last = path[path.len() - 1].to_string();
         if let Some(m) = self.slot(path) {
             m.insert(last, v.into());
+        }
+    }
+
+    /// The value at `at`, shown only: nothing says how high the game lets it go.
+    pub fn shown(&mut self, path: &[&str], at: usize, kind: Kind) -> Option<Value> {
+        let v = read(self.d, at, kind, self.big_endian)?;
+        self.info(path, v.clone());
+        self.shows = true;
+        Some(v)
+    }
+
+    /// Editable from `lo` up to the limit in `hi`, or shown only without one.
+    pub fn limited(&mut self, path: &[&str], at: usize, kind: Kind, lo: i64, hi: Option<i64>) -> Option<Value> {
+        match hi {
+            Some(hi) => self.ranged(path, at, kind, lo, hi),
+            None => self.shown(path, at, kind),
         }
     }
 
@@ -958,8 +975,9 @@ impl<'a> Builder<'a> {
         }
     }
 
+    /// Nothing was read, neither to change nor to show.
     pub fn is_empty(&self) -> bool {
-        self.leaves.is_empty()
+        self.leaves.is_empty() && !self.shows
     }
 
     /// The bytes given to `Builder::new` were taken out of `outer`; edits are put back with `put`.

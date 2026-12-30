@@ -6,7 +6,7 @@ Party>Max HP|1b20|u32|1..999
 Party>Score|1b28|u32|0..99999999
 Party>Coins|1b2c|u32|0..999
 Party>Coins collected|219c|u32|0..99999
-Records>Arcade tokens|2198|u32|0..9999
+Records>Arcade tokens|2198|u32|-
 Records>Enemies defeated|21a8|u32|-
 Records>Longest jump combo|21a0|u32|-
 Records>Longest stylish combo|21a4|u32|-

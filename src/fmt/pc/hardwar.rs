@@ -62,7 +62,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut b = Builder::new(d);
     let name = d[you + v.name..].iter().take(20).take_while(|c| c.is_ascii_graphic() || **c == b' ').map(|c| char::from(*c));
     b.info(&["Pilot", "Name"], name.collect::<String>());
-    b.ranged(&["Pilot", "Money"], you + v.cash, Kind::I32, 0, i32::MAX.into());
+    // The highest in public saves.
+    b.ranged(&["Pilot", "Money"], you + v.cash, Kind::I32, 0, 16_781_865);
     let (moths, first, addresses) = list(d, MOTH_LIST, v.moth).ok_or(ODD)?;
     let sits_in = u32_at(d, you + v.place);
     if let Some(i) = (0..moths).find(|i| u32_at(d, addresses + i * 4) == sits_in) {

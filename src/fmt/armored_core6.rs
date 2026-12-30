@@ -152,12 +152,12 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     b.inside(d, lock);
     let pilot: Vec<u16> = raw[info + PILOT..info + PILOT + 32].chunks_exact(2).map(|c| u16::from_le_bytes([c[0], c[1]])).take_while(|&c| c != 0).collect();
     b.info(&["Pilot", "Name"], String::from_utf16_lossy(&pilot));
-    b.ranged(&["Pilot", "COAM"], info + COAM, Kind::U32, 0, 999_999_999);
+    b.ranged(&["Pilot", "COAM"], info + COAM, Kind::U32, 0, 31_312_086);
     if let Some(p) = section(&raw, game.clone(), "ClearInfo").filter(|p| p.len() >= 4) {
         b.info(&["Pilot", "Endings reached"], u32_at(&raw, p.start)?);
     }
     if let Some(p) = section(&raw, game.clone(), "Contribution").filter(|p| p.len() >= 8) {
-        b.ranged(&["Pilot", "Loghunt points"], p.start + 4, Kind::U32, 0, 999_999);
+        b.ranged(&["Pilot", "Loghunt points"], p.start + 4, Kind::U32, 0, 10_400);
     }
     if let Some(p) = section(&raw, game, "MissionAchieve") {
         let ranks: Vec<(String, u64)> = RANKS.iter().map(|&(name, v)| (name.to_string(), v)).collect();
@@ -222,7 +222,7 @@ mod tests {
         assert_eq!(doc.to_bytes().unwrap(), d);
         assert_eq!((&doc.view["Pilot"]["Name"], &doc.view["Pilot"]["COAM"], &doc.view["Pilot"]["Loghunt points"]), (&"P1".into(), &250_000.into(), &300.into()));
         assert_eq!((&doc.view["Missions"]["Illegal Entry"]["Rank"], &doc.view["Missions"]["Attack the Dam Complex"]["Rank"]), (&"Not rated".into(), &"S".into()));
-        doc.set("/Pilot/COAM", 999_999_999.into()).unwrap();
+        doc.set("/Pilot/COAM", 31_312_086.into()).unwrap();
         doc.set("/Missions/Illegal Entry/Rank", "S".into()).unwrap();
         doc.set("/Missions/Attack the Dam Complex/Rank", "Not rated".into()).unwrap();
         assert_eq!(parse(&doc.to_bytes().unwrap()).unwrap().view, doc.view);

@@ -108,7 +108,8 @@ fn view(outer: &[u8], d: &[u8]) -> Option<TreeDoc> {
         let name = unique(&mut names, name);
         for (label, member, kind) in [("Mana", "mana", Kind::F64Int), ("Sins to spend", "UnspentSins", Kind::I32)] {
             if let Some(at) = find(&f, member, if kind == Kind::I32 { INT } else { DOUBLE }) {
-                b.ranged(&["Underlords", &name, label], at, kind, 0, i64::from(i32::MAX));
+                // The most sins in a public save.
+                b.limited(&["Underlords", &name, label], at, kind, 0, (kind == Kind::I32).then_some(3));
             }
         }
         for (label, member) in [("Sins earned", "Sins"), ("Aether points", "AetherPoints")] {
@@ -176,7 +177,7 @@ mod tests {
         assert_eq!(doc.view["Creatures"].as_object().unwrap().len(), 3);
         let changes = [
             ("/Underlords/Oberon/Mana", json!(1500)),
-            ("/Underlords/Empire/Sins to spend", json!(9)),
+            ("/Underlords/Empire/Sins to spend", json!(3)),
             ("/Creatures/Juggernaut, Empire/Happiness", json!(100)),
         ];
         for (path, value) in &changes {

@@ -3,7 +3,7 @@ tab = "Upgrades"
 accent = [190, 50, 40]
 kind = "The Incredibles: Rise of the Underminer save"
 markers = ["/Hero 1/Experience"]
-subtitle = "A GameCube save (.gci). You can change the experience, super moves and upgrades of both heroes."
+subtitle = "A GameCube save (.gci)."
 
 [[sections]]
 title = "Hero 1"

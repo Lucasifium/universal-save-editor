@@ -346,9 +346,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut b = Builder::new(&inner);
     let driver = t.part(root, &["Driver"]).ok_or(bad)?;
     let money = t.number(driver, &["Money"], U32).ok_or(bad)?;
-    within(&mut b, &["Driver", "Money"], money, Kind::U32, 999_999_999);
+    // The highest in public saves.
+    within(&mut b, &["Driver", "Money"], money, Kind::U32, 54_228_610);
     if let Some(at) = t.number(driver, &["NbCoupon"], U32) {
-        within(&mut b, &["Driver", "Casino coupons"], at, Kind::U32, 999_999);
+        b.shown(&["Driver", "Casino coupons"], at, Kind::U32);
     }
     if let Some(at) = t.number(driver, &["OdometerKms"], F32) {
         b.info(&["Driver", "Distance driven (km)"], f32::from_bits(le32(&inner, at)).max(0.0) as u32);
@@ -448,7 +449,7 @@ mod tests {
         assert_eq!(doc.to_bytes().unwrap(), d);
         assert!(doc.set("/Points/Competition", 10_001.into()).is_err());
         doc.set("/Points/Competition", 10_000.into()).unwrap();
-        doc.set("/Driver/Money", 999_999_999.into()).unwrap();
+        doc.set("/Driver/Money", 54_000_000.into()).unwrap();
         doc.set("/Cars/1/Braking", 4.into()).unwrap();
         let out = doc.to_bytes().unwrap();
         assert_eq!(out.len(), d.len());

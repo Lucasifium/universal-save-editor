@@ -17,103 +17,103 @@ Ammunition>Normal Bullet|19c0|u32|0..99
 Ammunition>Burst Bullet|19c8|u32|0..99
 Ammunition>Normal Arrow|19e0|u32|0..99
 Ammunition>Fire Arrow|19e8|u32|0..99
-Gifts>Potassium Nitrate|1050|u32|0..99
-Gifts>Incense|1058|u32|0..99
-Gifts>Stamina Drink|10a0|u32|0..99
-Gifts>Dumpling Cake|10b8|u32|0..99
-Gifts>Conch Shell|10c0|u32|0..99
-Gifts>Wonder Flower|10d8|u32|0..99
-Gifts>Black Beer|10f0|u32|0..99
-Gifts>Vodka|10f8|u32|0..99
-Gifts>Sake from Kaga|1100|u32|0..99
-Gifts>Wine|1108|u32|0..99
-Gifts>Oolong Tea|1110|u32|0..99
-Gifts>Tea|1118|u32|0..99
-Gifts>Sponge Cake|1120|u32|0..99
-Gifts>Pickled Plum|1128|u32|0..99
-Gifts>Bread|1130|u32|0..99
-Gifts>Melon|1138|u32|0..99
-Gifts>Music Box|1140|u32|0..99
-Gifts>Pipe|1148|u32|0..99
-Gifts>Glass|1150|u32|0..99
-Gifts>Globe|1158|u32|0..99
-Gifts>European Hat|1160|u32|0..99
-Gifts>Crown|1168|u32|0..99
-Gifts>Emblem|1170|u32|0..99
-Gifts>Kaleidoscope|1178|u32|0..99
-Gifts>Chinese Fiddle|1180|u32|0..99
-Gifts>Copper Coin|1188|u32|0..99
-Gifts>Ancient Coin|1190|u32|0..99
-Gifts>Silver Coin|1198|u32|0..99
-Gifts>Gold Coin|11a0|u32|0..99
-Gifts>Brown Egg|11a8|u32|0..99
-Gifts>Broken Bell|11b0|u32|0..99
-Gifts>Folding Fan|11b8|u32|0..99
-Gifts>Abacus|11c0|u32|0..99
-Gifts>Raw Fish|11c8|u32|0..99
-Gifts>Recorder|11d0|u32|0..99
-Gifts>The Analects|11d8|u32|0..99
-Gifts>History Books (All)|11e0|u32|0..99
-Gifts>Taliheiki|1238|u32|0..99
-Gifts>Fairy Tale Book|1240|u32|0..99
-Gifts>Strategy Book|1248|u32|0..99
-Gifts>Brown Chick|1250|u32|0..99
-Gifts>Tale of the Heike|1258|u32|0..99
-Gifts>Naughty Novel|1260|u32|0..99
-Gifts>Comb|1278|u32|0..99
-Gifts>Wind Bell|1288|u32|0..99
-Gifts>Pair Ring|1290|u32|0..99
-Gifts>Telescope|1298|u32|0..99
-Gifts>Tengu Mask|12a0|u32|0..99
-Gifts>Magnetic Compass|12a8|u32|0..99
-Gifts>Pocket Watch|12b0|u32|0..99
-Gifts>Dice|12b8|u32|0..99
-Gifts>Ancient Documents|12c0|u32|0..99
-Gifts>Plant Book|12c8|u32|0..99
-Gifts>Love Potion|12d0|u32|0..99
-Gifts>Cameo|12d8|u32|0..99
-Gifts>Hair Ornament|12e0|u32|0..99
-Gifts>Loaded Dice|12e8|u32|0..99
-Gifts>Gourd|12f0|u32|0..99
-Gifts>Mirror|1310|u32|0..99
-Gifts>Crystall Ball|1318|u32|0..99
-Gifts>Tube for Pigeon|1348|u32|0..99
-Gifts>Black Pill|1350|u32|0..99
-Gifts>Confetti|1358|u32|0..99
-Gifts>Salt|1360|u32|0..99
-Gifts>Grilled Fish|1368|u32|0..99
-Gifts>Water Melon|1370|u32|0..99
-Gifts>Pickled Vegetables|1378|u32|0..99
-Gifts>Wasabi|1380|u32|0..99
-Gifts>Unique Mushroom|1388|u32|0..99
-Gifts>Rouge|1390|u32|0..99
-Gifts>Fur Skin|1398|u32|0..99
-Gifts>Scarf|13a0|u32|0..99
-Gifts>Persian Carpet|13a8|u32|0..99
-Gifts>Taizo Mandala|13b0|u32|0..99
-Gifts>Playing Cards|13b8|u32|0..99
-Gifts>Textile Fabrics|13c0|u32|0..99
-Gifts>Cloth|13c8|u32|0..99
-Gifts>Hair Oil|13d8|u32|0..99
-Gifts>Brown Chicken|13e0|u32|0..99
-Gifts>Calligraphy Kit|13e8|u32|0..99
-Gifts>Bouquet|13f0|u32|0..99
-Gifts>Dead Flowers|13f8|u32|0..99
-Gifts>Rotten Fish|1400|u32|0..99
-Gifts>Chalk|1410|u32|0..99
-Gifts>Pick|1bb0|u32|0..99
-Gifts>Beetle|1bb8|u32|0..99
-Gifts>Gold Chick|1bc0|u32|0..99
-Gifts>Frog|1bc8|u32|0..99
-Gifts>Deer Horn|1bd0|u32|0..99
-Gifts>Fish Rice|1bd8|u32|0..99
-Gifts>Pandora's Box|1be0|u32|0..99
-Gifts>Fork|1be8|u32|0..99
-Gifts>Egg|1bf0|u32|0..99
-Gifts>Chick|1bf8|u32|0..99
-Gifts>Chicken|1c00|u32|0..99
-Gifts>Lemon|1c08|u32|0..99
-Gifts>Red Parrot|1c10|u32|0..99
-Gifts>Green Parrot|1c18|u32|0..99
-Gifts>Blue Parrot|1c20|u32|0..99
-Gifts>Gold Chicken|1c28|u32|0..99
+Gifts>Potassium Nitrate|1050|u32|-
+Gifts>Incense|1058|u32|-
+Gifts>Stamina Drink|10a0|u32|-
+Gifts>Dumpling Cake|10b8|u32|-
+Gifts>Conch Shell|10c0|u32|-
+Gifts>Wonder Flower|10d8|u32|-
+Gifts>Black Beer|10f0|u32|-
+Gifts>Vodka|10f8|u32|-
+Gifts>Sake from Kaga|1100|u32|-
+Gifts>Wine|1108|u32|-
+Gifts>Oolong Tea|1110|u32|-
+Gifts>Tea|1118|u32|-
+Gifts>Sponge Cake|1120|u32|-
+Gifts>Pickled Plum|1128|u32|-
+Gifts>Bread|1130|u32|-
+Gifts>Melon|1138|u32|-
+Gifts>Music Box|1140|u32|-
+Gifts>Pipe|1148|u32|-
+Gifts>Glass|1150|u32|-
+Gifts>Globe|1158|u32|-
+Gifts>European Hat|1160|u32|-
+Gifts>Crown|1168|u32|-
+Gifts>Emblem|1170|u32|-
+Gifts>Kaleidoscope|1178|u32|-
+Gifts>Chinese Fiddle|1180|u32|-
+Gifts>Copper Coin|1188|u32|-
+Gifts>Ancient Coin|1190|u32|-
+Gifts>Silver Coin|1198|u32|-
+Gifts>Gold Coin|11a0|u32|-
+Gifts>Brown Egg|11a8|u32|-
+Gifts>Broken Bell|11b0|u32|-
+Gifts>Folding Fan|11b8|u32|-
+Gifts>Abacus|11c0|u32|-
+Gifts>Raw Fish|11c8|u32|-
+Gifts>Recorder|11d0|u32|-
+Gifts>The Analects|11d8|u32|-
+Gifts>History Books (All)|11e0|u32|-
+Gifts>Taliheiki|1238|u32|-
+Gifts>Fairy Tale Book|1240|u32|-
+Gifts>Strategy Book|1248|u32|-
+Gifts>Brown Chick|1250|u32|-
+Gifts>Tale of the Heike|1258|u32|-
+Gifts>Naughty Novel|1260|u32|-
+Gifts>Comb|1278|u32|-
+Gifts>Wind Bell|1288|u32|-
+Gifts>Pair Ring|1290|u32|-
+Gifts>Telescope|1298|u32|-
+Gifts>Tengu Mask|12a0|u32|-
+Gifts>Magnetic Compass|12a8|u32|-
+Gifts>Pocket Watch|12b0|u32|-
+Gifts>Dice|12b8|u32|-
+Gifts>Ancient Documents|12c0|u32|-
+Gifts>Plant Book|12c8|u32|-
+Gifts>Love Potion|12d0|u32|-
+Gifts>Cameo|12d8|u32|-
+Gifts>Hair Ornament|12e0|u32|-
+Gifts>Loaded Dice|12e8|u32|-
+Gifts>Gourd|12f0|u32|-
+Gifts>Mirror|1310|u32|-
+Gifts>Crystall Ball|1318|u32|-
+Gifts>Tube for Pigeon|1348|u32|-
+Gifts>Black Pill|1350|u32|-
+Gifts>Confetti|1358|u32|-
+Gifts>Salt|1360|u32|-
+Gifts>Grilled Fish|1368|u32|-
+Gifts>Water Melon|1370|u32|-
+Gifts>Pickled Vegetables|1378|u32|-
+Gifts>Wasabi|1380|u32|-
+Gifts>Unique Mushroom|1388|u32|-
+Gifts>Rouge|1390|u32|-
+Gifts>Fur Skin|1398|u32|-
+Gifts>Scarf|13a0|u32|-
+Gifts>Persian Carpet|13a8|u32|-
+Gifts>Taizo Mandala|13b0|u32|-
+Gifts>Playing Cards|13b8|u32|-
+Gifts>Textile Fabrics|13c0|u32|-
+Gifts>Cloth|13c8|u32|-
+Gifts>Hair Oil|13d8|u32|-
+Gifts>Brown Chicken|13e0|u32|-
+Gifts>Calligraphy Kit|13e8|u32|-
+Gifts>Bouquet|13f0|u32|-
+Gifts>Dead Flowers|13f8|u32|-
+Gifts>Rotten Fish|1400|u32|-
+Gifts>Chalk|1410|u32|-
+Gifts>Pick|1bb0|u32|-
+Gifts>Beetle|1bb8|u32|-
+Gifts>Gold Chick|1bc0|u32|-
+Gifts>Frog|1bc8|u32|-
+Gifts>Deer Horn|1bd0|u32|-
+Gifts>Fish Rice|1bd8|u32|-
+Gifts>Pandora's Box|1be0|u32|-
+Gifts>Fork|1be8|u32|-
+Gifts>Egg|1bf0|u32|-
+Gifts>Chick|1bf8|u32|-
+Gifts>Chicken|1c00|u32|-
+Gifts>Lemon|1c08|u32|-
+Gifts>Red Parrot|1c10|u32|-
+Gifts>Green Parrot|1c18|u32|-
+Gifts>Blue Parrot|1c20|u32|-
+Gifts>Gold Chicken|1c28|u32|-

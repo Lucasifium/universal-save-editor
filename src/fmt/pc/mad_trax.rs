@@ -15,7 +15,8 @@ const RECORD: usize = 0x58;
 const TEXT: usize = 32;
 const NUMBER: usize = 0x40;
 const POINTS: usize = 0x44;
-const MOST_POINTS: i64 = 9_999;
+/// The highest in public saves.
+const MOST_POINTS: i64 = 219;
 
 fn text(d: &[u8], at: usize) -> Option<&str> {
     let t = &d[at..at + TEXT];
@@ -68,9 +69,9 @@ mod tests {
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
         assert_eq!((&doc.view["Drivers"]["1"]["Name"], &doc.view["Drivers"]["8"]["Points"]), (&"Driver".into(), &107.into()));
-        doc.set("/Drivers/8/Points", 900.into()).unwrap();
+        doc.set("/Drivers/8/Points", 200.into()).unwrap();
         assert!(doc.set("/Drivers/8/Points", (MOST_POINTS + 1).into()).is_err());
-        assert_eq!(le32(&doc.to_bytes().unwrap(), FIRST + 7 * RECORD + POINTS), 900);
+        assert_eq!(le32(&doc.to_bytes().unwrap(), FIRST + 7 * RECORD + POINTS), 200);
         assert!(!looks(&vec![0; LEN]));
     }
 

@@ -9,7 +9,6 @@ use crate::tree::TreeDoc;
 
 const TAGS: &[u8] = b"SGAT";
 const NAME: usize = 64;
-const MOST: u16 = 99;
 const STEP: usize = 0x1C;
 
 struct Game {
@@ -61,7 +60,14 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut seen = vec![];
     for (name, at) in all {
         let now = u16_at(d, at).ok_or(ODD)?;
-        b.ranged(&["Story", &unique(&mut seen, &name), "Value"], at, Kind::U16, 0, now.max(MOST).into());
+        let name = unique(&mut seen, &name);
+        let path = ["Story", name.as_str(), "Value"];
+        // Yes or no. What counts higher has no known limit and is shown only.
+        if now <= 1 {
+            b.ranged(&path, at, Kind::U16, 0, 1);
+        } else {
+            b.info(&path, now);
+        }
     }
     Ok(b.finish(game.kind, Checksum::None))
 }
@@ -98,7 +104,8 @@ mod tests {
             assert_eq!((doc.kind_name.as_str(), doc.to_bytes().unwrap()), (game.kind, d.clone()));
             assert_eq!(doc.view["Story"]["rainstart (2)"]["Value"], 7);
             doc.set("/Story/jetty_scuttle/Value", 0.into()).unwrap();
-            assert!(doc.set("/Story/rainstart/Value", 100.into()).is_err());
+            assert!(doc.set("/Story/rainstart/Value", 2.into()).is_err());
+            assert!(!doc.editable.contains_key("/Story/rainstart (2)/Value"));
             assert_eq!(parse(&doc.to_bytes().unwrap()).unwrap().view, doc.view);
             for n in 0..d.len() {
                 looks(&d[..n]);

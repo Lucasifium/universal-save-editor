@@ -15,8 +15,8 @@ const KIND_2: &str = "The Surge 2 save";
 const MARK: [u8; 4] = [0xFF, 0xB2, 0x5A, 0x53];
 const HEAD: usize = 100;
 const LEVEL: usize = 0x28;
-/// Scrap is kept as a 32-bit float, which holds every whole number up to here.
-const MOST_SCRAP: i64 = 1 << 24;
+/// The highest in public saves.
+const MOST_SCRAP: i64 = 1_246_621;
 
 /// The first game keeps the player at a fixed place.
 const CARRIED_1: usize = 0x4B4;

@@ -70502,8 +70502,8 @@ World saves from %LOCALAPPDATA%\\RSDragonwilds\\Saved\\SaveGames. What lies in c
 World files (.db) from %APPDATA%\\Axolot Games\\Scrap Mechanic\\User\\User_<id>\\Save. How many of each item you carry and keep in chests. Tools are left alone. Close the game first.
 = %APPDATA%\Axolot Games\Scrap Mechanic\User\User_<id>\Save のワールドファイル（.db）。持ち物とチェストにある各アイテムの数。ツールは変更しません。先にゲームを終了してください。
 
-SaveGameData files from %LOCALAPPDATA%\\SilentHill2\\Saved\\SaveGames. Health, drinks, syringes and ammunition. You can change an amount once you have picked up at least one. Close the game first.
-= %LOCALAPPDATA%\SilentHill2\Saved\SaveGames の SaveGameData ファイル。体力、ドリンク、注射器、弾薬。一度でも拾ったものだけ数を変えられます。先にゲームを終了してください。
+SaveGameData files from %LOCALAPPDATA%\\SilentHill2\\Saved\\SaveGames. Health, drinks, syringes and ammunition. Close the game first.
+= %LOCALAPPDATA%\SilentHill2\Saved\SaveGames の SaveGameData ファイル。体力、ドリンク、注射器、弾薬。先にゲームを終了してください。
 
 Player.sav from %LOCALAPPDATA%\\SurrounDead\\Saved\\SaveGames\\<slot>. Level, skill points, passive skills and needs. Close the game first.
 = %LOCALAPPDATA%\SurrounDead\Saved\SaveGames\<slot> の Player.sav。レベル、スキルポイント、パッシブスキル、空腹や渇きなどの状態。先にゲームを終了してください。
@@ -72959,8 +72959,8 @@ A PlayStation 2 save, on a memory card or exported as a single file. You can cha
 Game screen: gold, items, ammunition, and gifts
 = ゲーム画面：ゴールド、アイテム、弾薬と矢、贈り物
 
-A PlayStation 2 save, on a memory card or exported as a single file. You can change gold, items, ammunition, and gifts.
-= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：ゴールド、アイテム、弾薬と矢、贈り物。
+A PlayStation 2 save, on a memory card or exported as a single file.
+= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。
 
 Game screen: funds and experience points of every pilot
 = ゲーム画面：資金、全パイロットの経験値
@@ -78374,14 +78374,8 @@ A PlayStation 2 save, on a memory card or exported as a single file. You can cha
 Game screen: money, samurai points, weapon stats, and items
 = ゲーム画面：お金、侍点、武器の性能、アイテム
 
-A PlayStation 2 save, on a memory card or exported as a single file. You can change money, samurai points, weapon stats, and items.
-= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：お金、侍点、武器の性能、アイテム。
-
 Game screen: life and stats, tablets and scrolls
 = ゲーム画面：ライフと能力、石板と巻物
-
-A PlayStation 2 save, on a memory card or exported as a single file. You can change life and stats, tablets and scrolls.
-= PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：ライフと能力、石板と巻物。
 
 Game screen: gold, health, weapons and shields
 = ゲーム画面：ゴールド、体力、武器と盾
@@ -80002,8 +79996,8 @@ Demolition Shot option
 Stage select
 = ステージセレクト
 
-A GameCube save (.gci). You can change money and the level, HP and stats of all six characters.
-= ゲームキューブのセーブデータ（.gci）。変更できる項目：お金、6人のキャラクターのレベル、HP、能力値。
+A GameCube save (.gci).
+= ゲームキューブのセーブデータ（.gci）。
 
 Game screen: money and the level, HP and stats of all six characters
 = ゲーム画面：お金、6人のキャラクターのレベル、HP、能力値
@@ -80016,9 +80010,6 @@ A GameCube save (.gci). You can change the party's TP and the experience of ever
 
 Game screen: the party's TP and the experience of every character
 = ゲーム画面：パーティのTP、全キャラクターの経験値
-
-A GameCube save (.gci). You can change money, Happy Points, and battery.
-= ゲームキューブのセーブデータ（.gci）。変更できる項目：お金、ハッピーポイント、バッテリー。
 
 Game screen: money, Happy Points, and battery
 = ゲーム画面：お金、ハッピーポイント、バッテリー
@@ -80110,9 +80101,6 @@ A GameCube save (.gci). You can change how many of each card you own.
 Game screen: how many of each card you own
 = ゲーム画面：各カードの枚数
 
-A GameCube save (.gci). You can change the skill in each element and how many of each card you own.
-= ゲームキューブのセーブデータ（.gci）。変更できる項目：各属性のスキル、各カードの枚数。
-
 Game screen: the skill in each element and how many of each card you own
 = ゲーム画面：各属性のスキル、各カードの枚数
 
@@ -80167,9 +80155,6 @@ Upgrade 4
 Patrick
 = パトリック
 
-A GameCube save (.gci). You can change the experience, super moves and upgrades of both heroes.
-= ゲームキューブのセーブデータ（.gci）。変更できる項目：ヒーロー2人の経験値、必殺技、強化。
-
 Game screen: the experience, super moves and upgrades of both heroes
 = ゲーム画面：ヒーロー2人の経験値、必殺技、強化
 
@@ -80182,9 +80167,6 @@ shared_card_1.mcd, <save>.mcs (one save per card slot), <game>.gci
 A GameCube save (.gci). You can change units.
 = ゲームキューブのセーブデータ（.gci）。変更できる項目：ユニット。
 
-A GameCube save (.gci). You can change coins and lives.
-= ゲームキューブのセーブデータ（.gci）。変更できる項目：コインと残機。
-
 Game screen: coins and lives
 = ゲーム画面：コインと残機
 
@@ -80194,11 +80176,8 @@ Game screen: coins and lives
 A Dreamcast save (.vms or .dci). You can change chapters unlocked.
 = ドリームキャストのセーブデータ（.vmsまたは.dci）。変更できる項目：解放済みのチャプター。
 
-A Game Boy Color save from an emulator or a cartridge. You can change gold and items.
-= ゲームボーイカラーのセーブデータ（エミュレーター、またはカートリッジから取り出したもの）。変更できる項目：ゴールドとアイテム。
-
-A Game Boy Color save from an emulator or a cartridge. You can change gold, Martian Ammo and Life Atoms.
-= ゲームボーイカラーのセーブデータ（エミュレーター、またはカートリッジから取り出したもの）。変更できる項目：ゴールド、火星の弾、ライフアトム。
+A Game Boy Color save from an emulator or a cartridge.
+= ゲームボーイカラーのセーブデータ（エミュレーター、またはカートリッジから取り出したもの）。
 
 A Game Boy Color save from an emulator or a cartridge. You can change health, weapons with their energy, and Sub Tanks.
 = ゲームボーイカラーのセーブデータ（エミュレーター、またはカートリッジから取り出したもの）。変更できる項目：体力、武器とそのエネルギー、サブタンク。
@@ -81114,20 +81093,23 @@ A Game Boy save from an emulator or a cartridge. You can change the money and ea
 A Game Boy save from an emulator or a cartridge. You can change the money and each character's level, HP and MP.
 = ゲームボーイのセーブデータ（エミュレーター、またはカートリッジから取り出したもの）。変更できる項目：お金、各キャラクターのレベル、HP、MP。
 
+A Game Boy save from an emulator or a cartridge.
+= ゲームボーイのセーブデータ（エミュレーター、またはカートリッジから取り出したもの）。
+
 An NES save from an emulator or a cartridge. You can change the money and each character's level, experience and HP.
 = ファミコンのセーブデータ（エミュレーター、またはカートリッジから取り出したもの）。変更できる項目：お金、各キャラクターのレベル、経験値、HP。
 
 A saved game (.pir) from the game's save disk. You can change the gold.
 = ゲームのセーブディスクにあるセーブデータ（.pir）。ゴールドを変更できます。
 
-A saved game (CIVIL0.SVE) from the game's save disk. You can change your gold, government and advances, your rivals' gold, and the size, food, shields and buildings of your cities.
-= ゲームのセーブディスクにあるセーブデータ（CIVIL0.SVE）。変更できる項目：自国のゴールド、政治体制、技術、ライバルのゴールド、都市の規模、食料、シールド、建物。
+A saved game (CIVIL0.SVE) from the game's save disk.
+= ゲームのセーブディスクにあるセーブデータ（CIVIL0.SVE）。
 
-A saved game (save01.mm3) from the game's save disk. You can change the party's gold, gems and food, and each character's level, experience, points and attributes.
-= ゲームのセーブディスクにあるセーブデータ（save01.mm3）。変更できる項目：パーティのゴールド、宝石、食料と、各キャラクターのレベル、経験値、ポイント、能力値。
+A saved game (save01.mm3) from the game's save disk.
+= ゲームのセーブディスクにあるセーブデータ（save01.mm3）。
 
-One character to a file. Copy it off the game's save disk or drawer, and put it back afterwards. You can change the experience, Hit Points, abilities and money.
-= 1ファイルにつき1キャラクター。ゲームのセーブディスクまたはフォルダーからコピーし、編集後に元の場所へ戻してください。変更できる項目：経験値、ヒットポイント、能力値、所持金。
+One character to a file. Copy it off the game's save disk or drawer, and put it back afterwards.
+= 1ファイルにつき1キャラクター。ゲームのセーブディスクまたはフォルダーからコピーし、編集後に元の場所へ戻してください。
 
 The game's save disk or drawer: an Amiga emulator keeps a save disk as an .adf image, and a game installed on a hard disk keeps its saves in its own drawer
 = ゲームのセーブディスクまたはフォルダー：Amigaエミュレーターではセーブディスクは.adfイメージです。ハードディスクにインストールしたゲームは自分のフォルダーにセーブします
@@ -81360,8 +81342,8 @@ Game screen: gold, and the rooms, spells, traps and doors you can use
 Game screen: money and the level, HP and stats of all six characters of the first game
 = ゲーム画面：1作目の所持金と、6人全員のレベル、HP、能力値
 
-data1, data2 and so on in Batenkaitos1\Batenkaitos_Data\sd\py. You can change money and the level, HP and stats of all six characters of the first game.
-= Batenkaitos1\Batenkaitos_Data\sd\py の data1、data2 など。変更できるもの：1作目の所持金と、6人全員のレベル、HP、能力値。
+data1, data2 and so on in Batenkaitos1\Batenkaitos_Data\sd\py.
+= Batenkaitos1\Batenkaitos_Data\sd\py の data1、data2 など。
 
 A PlayStation 2 save, on a memory card or exported as a single file. You can change money, essence, experience, and the quantity in each item slot.
 = PlayStation 2のセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：お金、アマハガネのエッセンス、経験値、各アイテム枠の個数。
@@ -81786,8 +81768,8 @@ A Game Boy save from an emulator or a cartridge. You can change the gold, HP and
 Game screen: gold, items, and each character's HP, MP and stats
 = ゲーム画面：ゴールド、アイテム、各キャラクターのHP、MP、能力値
 
-A Game Boy save of the Japanese version (Selection II) from an emulator or a cartridge. You can change the gold, the items, and each character's HP, MP and stats.
-= 日本版（Selection II）のゲームボーイのセーブデータ（エミュレーター、またはカートリッジから取り出したもの）。変更できる項目：ゴールド、アイテム、各キャラクターのHP、MP、能力値。
+A Game Boy save of the Japanese version (Selection II) from an emulator or a cartridge.
+= 日本版（Selection II）のゲームボーイのセーブデータ（エミュレーター、またはカートリッジから取り出したもの）。
 
 Save 1: materials
 = セーブ 1: 素材
@@ -85374,8 +85356,8 @@ A PlayStation save, on a memory card or exported as a single file. You can chang
 Game screen: HP, MP, weapons, armor, accessories and items
 = ゲーム画面：HP、MP、武器、防具、アクセサリー、アイテム
 
-A PlayStation save, on a memory card or exported as a single file. You can change HP, MP, weapons, armor, accessories and items.
-= PlayStationのセーブデータ（メモリーカード、または単体で書き出したファイル）。変更できる項目：HP、MP、武器、防具、アクセサリー、アイテム。
+A PlayStation save, on a memory card or exported as a single file.
+= PlayStationのセーブデータ（メモリーカード、または単体で書き出したファイル）。
 
 Game screen: potch, and every character's level, experience, HP, stats and weapon level
 = ゲーム画面：ポッチ、全キャラクターのレベル・経験値・HP・能力値・武器レベル
@@ -85548,8 +85530,8 @@ Aptitudes
 Game screen: hero's level, attribute points, skill points and aura
 = ゲーム画面：主人公のレベル、能力値ポイント、スキルポイント、オーラ
 
-You can change the hero's level, attribute points, skill points and aura.
-= 変更できる項目：主人公のレベル、能力値ポイント、スキルポイント、オーラ。
+You can change attribute points, skill points and aura.
+= 変更できる項目：能力値ポイント、スキルポイント、オーラ。
 
 Game screen: Force spheres, concept art and cinematics
 = ゲーム画面：フォーススフィア、イラスト、ムービー
@@ -85803,8 +85785,8 @@ You can change the difficulty, play time and times saved.
 Game screen: the character's level, health and magic points, attributes and skill levels
 = ゲーム画面：キャラクターのレベル、体力、魔法ポイント、能力値、スキルレベル
 
-You can change the character's level, health and magic points, attributes and skill levels.
-= 変更できる項目：キャラクターのレベル、体力、魔法ポイント、能力値、スキルレベル。
+You can change the character's experience.
+= 変更できる項目：経験値。
 
 Max magic points
 = 最大魔法ポイント
@@ -85854,8 +85836,8 @@ P$
 Game screen: experience, health and energy, skill points and levels unlocked
 = ゲーム画面：経験値、体力とエネルギー、スキルポイント、解放したレベル
 
-You can change the experience, health and energy, skill points and levels unlocked.
-= 変更できる項目：経験値、体力とエネルギー、スキルポイント、解放したレベル。
+You can change the experience and the levels unlocked.
+= 変更できる項目：経験値、解放したレベル。
 
 Game screen: credits, event medals, cars and upgrades and challenge scores
 = ゲーム画面：クレジット、イベントのメダル、車とアップグレード、チャレンジのスコア

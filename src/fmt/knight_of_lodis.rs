@@ -89,7 +89,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     b.info(&["Info", "Slots in use"], used.len());
     for s in used {
         let slot = if s.slot == BATTLE { "Battle save".to_string() } else { format!("Slot {}", s.slot + 1) };
-        b.ranged(&[&slot, "Goth"], s.second + GOTH, Kind::U32, 0, 99_999_999);
+        b.ranged(&[&slot, "Goth"], s.second + GOTH, Kind::U32, 0, 4510);
         // The save made in battle keeps the units of the battle elsewhere.
         if s.slot == BATTLE {
             continue;

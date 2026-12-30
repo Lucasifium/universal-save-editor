@@ -151,7 +151,7 @@ pub fn parse(save: &[u8]) -> Result<TreeDoc, String> {
         }
         let from = i * NOTE;
         let slot = format!("Save {}", i + 1);
-        b.ranged(&[&slot, "General", "Gold"], from + GOLD / 8, Kind::U32, 0, i64::from(i32::MAX));
+        b.ranged(&[&slot, "General", "Gold"], from + GOLD / 8, Kind::U32, 0, 284_862);
         let mut seen = vec![0];
         for sheet in sheets() {
             let who = bits(note, sheet, 8);

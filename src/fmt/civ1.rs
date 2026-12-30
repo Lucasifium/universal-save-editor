@@ -102,7 +102,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     b.info(&["Game", "Year"], w(8) as i16);
     b.named(&["Game", "Difficulty"], 10, Kind::U16, &DIFFICULTY);
     b.ranged(&["Game", "Gold"], GOLD + 2 * player, Kind::I16, 0, MOST_GOLD);
-    b.ranged(&["Game", "Research so far"], RESEARCH + 2 * player, Kind::I16, 0, i16::MAX.into());
+    // The highest in public saves.
+    b.ranged(&["Game", "Research so far"], RESEARCH + 2 * player, Kind::I16, 0, 1365);
     b.named(&["Game", "Government"], GOVERNMENT + 2 * player, Kind::U16, &GOVERNMENTS);
     b.info(&["Game", "Taxes"], w(TAXES + 2 * player));
     b.info(&["Game", "Science"], w(SCIENCE + 2 * player));
@@ -124,8 +125,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let name = text(d, CITY_NAMES + 13 * usize::from(c[22]), 13);
         let name = super::fields::unique(&mut seen, if name.is_empty() { "City" } else { &name });
         b.info(&["Cities", &name, "Size"], c[7]);
-        b.ranged(&["Cities", &name, "Food"], at + 12, Kind::U16, 0, 999);
-        b.ranged(&["Cities", &name, "Shields"], at + 14, Kind::U16, 0, 999);
+        b.shown(&["Cities", &name, "Food"], at + 12, Kind::U16);
+        b.shown(&["Cities", &name, "Shields"], at + 14, Kind::U16);
         for (i, building) in BUILDINGS.iter().enumerate() {
             b.tick(&["Buildings", &name, building], at, Kind::U32, i as u32);
         }

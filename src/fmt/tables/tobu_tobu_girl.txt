@@ -1,53 +1,53 @@
 !kind|Tobu Tobu Girl save
 !size|2000
 !text|78|TOBUTOBU
-Level 1>Score 1|1|u8|0..255
-Level 1>Score 1: seconds|0|u8|0..255
-Level 1>Score 2|3|u8|0..255
-Level 1>Score 2: seconds|2|u8|0..255
-Level 1>Score 3|5|u8|0..255
-Level 1>Score 3: seconds|4|u8|0..255
-Level 1>Score 4|7|u8|0..255
-Level 1>Score 4: seconds|6|u8|0..255
-Level 1>Score 5|9|u8|0..255
-Level 1>Score 5: seconds|8|u8|0..255
-Level 2>Score 1|11|u8|0..255
-Level 2>Score 1: seconds|10|u8|0..255
-Level 2>Score 2|13|u8|0..255
-Level 2>Score 2: seconds|12|u8|0..255
-Level 2>Score 3|15|u8|0..255
-Level 2>Score 3: seconds|14|u8|0..255
-Level 2>Score 4|17|u8|0..255
-Level 2>Score 4: seconds|16|u8|0..255
-Level 2>Score 5|19|u8|0..255
-Level 2>Score 5: seconds|18|u8|0..255
-Level 3>Score 1|21|u8|0..255
-Level 3>Score 1: seconds|20|u8|0..255
-Level 3>Score 2|23|u8|0..255
-Level 3>Score 2: seconds|22|u8|0..255
-Level 3>Score 3|25|u8|0..255
-Level 3>Score 3: seconds|24|u8|0..255
-Level 3>Score 4|27|u8|0..255
-Level 3>Score 4: seconds|26|u8|0..255
-Level 3>Score 5|29|u8|0..255
-Level 3>Score 5: seconds|28|u8|0..255
-Level 4>Score 1|31|u8|0..255
-Level 4>Score 1: seconds|30|u8|0..255
-Level 4>Score 2|33|u8|0..255
-Level 4>Score 2: seconds|32|u8|0..255
-Level 4>Score 3|35|u8|0..255
-Level 4>Score 3: seconds|34|u8|0..255
-Level 4>Score 4|37|u8|0..255
-Level 4>Score 4: seconds|36|u8|0..255
-Level 4>Score 5|39|u8|0..255
-Level 4>Score 5: seconds|38|u8|0..255
-Infinite mode>Wave 1|40|u16|0..999
-Infinite mode>Wave 1: seconds|42|u16|0..9999
-Infinite mode>Wave 2|44|u16|0..999
-Infinite mode>Wave 2: seconds|46|u16|0..9999
-Infinite mode>Wave 3|48|u16|0..999
-Infinite mode>Wave 3: seconds|4a|u16|0..9999
-Infinite mode>Wave 4|4c|u16|0..999
-Infinite mode>Wave 4: seconds|4e|u16|0..9999
-Infinite mode>Wave 5|50|u16|0..999
-Infinite mode>Wave 5: seconds|52|u16|0..9999
+Level 1>Score 1|1|u8|0..100
+Level 1>Score 1: seconds|0|u8|0..55
+Level 1>Score 2|3|u8|0..100
+Level 1>Score 2: seconds|2|u8|0..55
+Level 1>Score 3|5|u8|0..100
+Level 1>Score 3: seconds|4|u8|0..55
+Level 1>Score 4|7|u8|0..100
+Level 1>Score 4: seconds|6|u8|0..55
+Level 1>Score 5|9|u8|0..100
+Level 1>Score 5: seconds|8|u8|0..55
+Level 2>Score 1|11|u8|0..100
+Level 2>Score 1: seconds|10|u8|0..55
+Level 2>Score 2|13|u8|0..100
+Level 2>Score 2: seconds|12|u8|0..55
+Level 2>Score 3|15|u8|0..100
+Level 2>Score 3: seconds|14|u8|0..55
+Level 2>Score 4|17|u8|0..100
+Level 2>Score 4: seconds|16|u8|0..55
+Level 2>Score 5|19|u8|0..100
+Level 2>Score 5: seconds|18|u8|0..55
+Level 3>Score 1|21|u8|0..100
+Level 3>Score 1: seconds|20|u8|0..55
+Level 3>Score 2|23|u8|0..100
+Level 3>Score 2: seconds|22|u8|0..55
+Level 3>Score 3|25|u8|0..100
+Level 3>Score 3: seconds|24|u8|0..55
+Level 3>Score 4|27|u8|0..100
+Level 3>Score 4: seconds|26|u8|0..55
+Level 3>Score 5|29|u8|0..100
+Level 3>Score 5: seconds|28|u8|0..55
+Level 4>Score 1|31|u8|0..100
+Level 4>Score 1: seconds|30|u8|0..55
+Level 4>Score 2|33|u8|0..100
+Level 4>Score 2: seconds|32|u8|0..55
+Level 4>Score 3|35|u8|0..100
+Level 4>Score 3: seconds|34|u8|0..55
+Level 4>Score 4|37|u8|0..100
+Level 4>Score 4: seconds|36|u8|0..55
+Level 4>Score 5|39|u8|0..100
+Level 4>Score 5: seconds|38|u8|0..55
+Infinite mode>Wave 1|40|u16|0..5
+Infinite mode>Wave 1: seconds|42|u16|0..64
+Infinite mode>Wave 2|44|u16|0..5
+Infinite mode>Wave 2: seconds|46|u16|0..64
+Infinite mode>Wave 3|48|u16|0..5
+Infinite mode>Wave 3: seconds|4a|u16|0..64
+Infinite mode>Wave 4|4c|u16|0..5
+Infinite mode>Wave 4: seconds|4e|u16|0..64
+Infinite mode>Wave 5|50|u16|0..5
+Infinite mode>Wave 5: seconds|52|u16|0..64

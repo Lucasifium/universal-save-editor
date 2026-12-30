@@ -4,7 +4,7 @@
 !is|20|4f4bffffffffffffffffffffffffffff
 !is|182|000020200014c9a8c90100005051
 !is|160|000000000b01090ea8
-Guilders|130|u16|0..60000
+Guilders|130|u16|0..58928
 Herbs|132|u8|0..24
 Items>Feathers|103|u8|-
 Items>Staves|107|u8|-

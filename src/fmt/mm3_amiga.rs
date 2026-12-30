@@ -21,7 +21,6 @@ const DAY: usize = 843;
 const YEAR: usize = 844;
 const FOOD: usize = 858;
 const MONEY: usize = 866;
-const MONEY_MOST: i64 = 99_999_999;
 
 fn file(d: &[u8], number: u16, len: usize) -> Option<usize> {
     let count = usize::from(be16(d, 0));
@@ -48,9 +47,12 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     b.big_endian = true;
     b.info(&["Party", "Year"], be16(d, party + YEAR));
     b.info(&["Party", "Day"], d[party + DAY]);
-    for (i, name) in ["Gold", "Gems", "Gold in the bank", "Gems in the bank"].into_iter().enumerate() {
+    // The highest in public saves.
+    let gold = 8_428_951;
+    let gems = 41_624;
+    for (i, (name, most)) in [("Gold", gold), ("Gems", gems), ("Gold in the bank", gold), ("Gems in the bank", gems)].into_iter().enumerate() {
         let at = party + MONEY + 4 * i;
-        b.ranged(&["Party", name], at, Kind::U32, 0, MONEY_MOST.max(be32(d, at).into()));
+        b.ranged(&["Party", name], at, Kind::U32, 0, i64::from(most).max(be32(d, at).into()));
     }
     b.field(&["Party", "Food"], party + FOOD, Kind::U16);
     let mut names: Vec<String> = Vec::new();
@@ -65,10 +67,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.named(&["Characters", who, "Race"], at + 17, Kind::U8, &RACES);
         b.named(&["Characters", who, "Class"], at + 19, Kind::U8, &CLASSES);
         b.ranged(&["Characters", who, "Level"], at + 35, Kind::U8, 1, 200.max(d[at + 35].into()));
-        b.ranged(&["Characters", who, "Experience"], at + 300, Kind::U32, 0, 4_000_000_000);
+        b.ranged(&["Characters", who, "Experience"], at + 300, Kind::U32, 0, 14_212_038);
         for (field, at) in [("Hit points", at + 294), ("Spell points", at + 296)] {
-            let now = i64::from(be16(d, at) as i16);
-            b.ranged(&["Characters", who, field], at, Kind::I16, now.min(0), now.max(9999));
+            b.shown(&["Characters", who, field], at, Kind::I16);
         }
         // Each is a value and then the part of it that wears off.
         for (i, stat) in STATS.iter().enumerate() {

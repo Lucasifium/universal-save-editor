@@ -282,8 +282,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 
 // ---- Jurassic World Evolution 2 ----
 
-/// The most a public save holds comes close to this.
-const MOST_CASH: i64 = 999_999_999;
+/// The highest in public saves.
+const MOST_CASH: i64 = 984_973_422;
 
 /// A value of `careerdb` and where it stands.
 enum Db {

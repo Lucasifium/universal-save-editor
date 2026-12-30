@@ -20,10 +20,10 @@ const LASTING: u64 = 51;
 const LEVEL: &str = "Radiance level";
 const PARTS: u64 = 65_536;
 const VALUES: [(&str, &str, i64); 4] = [
-    ("Crystals", "Perma.FixRaw.Crystal", 999_999),
-    ("Primordial Seeds", "Perma.FixRaw.PrimordialRoot", 999_999),
-    ("Imbued Fruits", "Perma.FixRaw.MetaFruit", 999_999),
-    (LEVEL, "Perma.Karma_Level", 999),
+    ("Crystals", "Perma.FixRaw.Crystal", 1858),
+    ("Primordial Seeds", "Perma.FixRaw.PrimordialRoot", 4),
+    ("Imbued Fruits", "Perma.FixRaw.MetaFruit", 8),
+    (LEVEL, "Perma.Karma_Level", 90),
 ];
 
 fn varint(d: &[u8], at: &mut usize) -> Option<u64> {
@@ -210,9 +210,9 @@ mod tests {
         assert_eq!(doc.view["Slots"]["1"][LEVEL], 7);
         assert_eq!(doc.to_bytes().unwrap(), d);
         assert!(doc.set("/Slots/1/Radiance level", 1000.into()).is_err());
-        doc.set("/Slots/1/Crystals", 999_999.into()).unwrap();
-        doc.set("/Slots/1/Radiance level", 999.into()).unwrap();
-        doc.set("/Slots/1/Primordial Seeds", 200.into()).unwrap();
+        doc.set("/Slots/1/Crystals", 1_858.into()).unwrap();
+        doc.set("/Slots/1/Radiance level", 90.into()).unwrap();
+        doc.set("/Slots/1/Primordial Seeds", 4.into()).unwrap();
         let out = doc.to_bytes().unwrap();
         let mut again = parse(&out).unwrap();
         assert_eq!(again.view, doc.view);

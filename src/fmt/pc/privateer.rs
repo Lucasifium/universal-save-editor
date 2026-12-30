@@ -10,7 +10,8 @@ use crate::i18n::tx;
 use crate::tree::TreeDoc;
 
 const KIND: &str = "Wing Commander: Privateer save";
-const MOST_CREDITS: i64 = 9_999_999;
+/// The highest in public saves.
+const MOST_CREDITS: i64 = 2_149_299;
 const REPUTATION: std::ops::RangeInclusive<i64> = -1000..=1000;
 /// The groups with a name; the seventh is a single ship and the eighth is not used.
 const GROUPS: [(usize, &str); 7] = [(0, "Merchants"), (1, "Bounty hunters"), (2, "Confederation"), (3, "Kilrathi"), (4, "Militia"), (5, "Pirates"), (8, "Retros")];

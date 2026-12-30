@@ -48,9 +48,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let next = i64::from(le32_or_0(d, at + 4));
     b.ranged(&["Hero", "Experience"], at, Kind::U32, 0, next);
     b.info(&["Hero", tx("Next level")], next);
-    b.ranged(&["Hero", "Money"], at + 0xC, Kind::U32, 0, 99_999_999);
-    b.ranged(&["Hero", "Life"], at + 0x10, Kind::U32, 1, 99_999);
-    b.ranged(&["Hero", "Mana"], at + 0x14, Kind::U32, 0, 99_999);
+    b.ranged(&["Hero", "Money"], at + 0xC, Kind::U32, 0, 13_207_089);
+    b.shown(&["Hero", "Life"], at + 0x10, Kind::U32);
+    b.shown(&["Hero", "Mana"], at + 0x14, Kind::U32);
     Ok(b.finish(kind, Checksum::None))
 }
 

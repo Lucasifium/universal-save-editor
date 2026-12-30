@@ -19,6 +19,13 @@ pub fn looks_rmx(d: &[u8]) -> bool {
     d.starts_with(RMX_HEAD)
 }
 
+/// The points are only shown: nothing says how high the game lets them go.
+fn online(t: &mut TextValues, raw: &[u8], at: Option<std::ops::Range<usize>>) {
+    if let Some(n) = at.and_then(|at| std::str::from_utf8(&raw[at]).ok()?.trim().parse::<i64>().ok()) {
+        t.show(&[tx("Online points")], n);
+    }
+}
+
 pub fn parse_rmx(d: &[u8]) -> Result<TreeDoc, String> {
     let raw = text(d);
     let mut t = TextValues::new(raw);
@@ -27,7 +34,7 @@ pub fn parse_rmx(d: &[u8]) -> Result<TreeDoc, String> {
         t.inside(d, put);
     }
     t.whole(&[tx("Vehicles unlocked")], between(raw, 0, "\n\"unlockedVehicles\":", b','), 1, RMX_VEHICLES);
-    t.whole(&[tx("Online points")], between(raw, 0, "\n\"onlinePoints\":", b'\n'), 0, 999_999);
+    online(&mut t, raw, between(raw, 0, "\n\"onlinePoints\":", b'\n'));
     let starts: Vec<usize> = memchr::memmem::find_iter(raw, b"\"cupSaveInfo\":").collect();
     for (i, league) in RMX_LEAGUES.into_iter().enumerate() {
         let Some(&from) = starts.get(i) else { break };
@@ -72,7 +79,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     t.whole(&[tx("Vehicles unlocked")], value("unlockedVehicles"), 1, VEHICLES);
     t.whole(&[tx("Leagues unlocked")], value("unlockedLeague"), 1, LEAGUES);
     t.tick(&[tx("Jukebox")], value("jukeboxUnlocked"));
-    t.whole(&[tx("Online points")], value("onlinePoints"), 0, 999_999);
+    online(&mut t, raw, value("onlinePoints"));
     Ok(t.finish(KIND).with_note(tx("Close the game first.")))
 }
 

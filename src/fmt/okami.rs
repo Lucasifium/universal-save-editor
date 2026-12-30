@@ -44,14 +44,15 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for (n, slot) in d.chunks_exact(SLOT).enumerate().filter(|(_, s)| used(s)) {
         let at = n * SLOT;
         let name = format!("Slot {}", n + 1);
-        b.ranged(&["General", &name, "Money"], at + MONEY, Kind::U32, 0, i64::from(le32(slot, MONEY)).max(9_999_999));
-        for (label, off) in [("Praise", PRAISE), ("Total praise", TOTAL_PRAISE)] {
-            b.ranged(&["General", &name, label], at + off, Kind::U16, 0, 30_000.max(i64::from(le16(slot, off))));
+        // The highest in public saves.
+        b.ranged(&["General", &name, "Money"], at + MONEY, Kind::U32, 0, i64::from(le32(slot, MONEY)).max(193_177));
+        for (label, off, most) in [("Praise", PRAISE, 1100), ("Total praise", TOTAL_PRAISE, 7120)] {
+            b.ranged(&["General", &name, label], at + off, Kind::U16, 0, most.max(i64::from(le16(slot, off))));
         }
         for (page, list) in [("Items", &ITEMS[..]), ("Treasures", &TREASURES[..])] {
             for &(item, off) in list {
                 let row = if many { format!("{item} ({name})") } else { item.to_string() };
-                b.ranged(&[page, &row, "Count"], at + off, Kind::U16, 0, 99.max(i64::from(le16(slot, off))));
+                b.shown(&[page, &row, "Count"], at + off, Kind::U16);
             }
         }
     }
@@ -83,10 +84,9 @@ mod tests {
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
         doc.set("/General/Slot 1/Money", 5000.into()).unwrap();
-        doc.set("/Items/Golden Peach/Count", 12.into()).unwrap();
         let out = doc.to_bytes().unwrap();
         assert!(looks_like(&out));
-        assert_eq!((le32(&out, MONEY), out[0x15e]), (5000, 12));
+        assert_eq!(le32(&out, MONEY), 5000);
         assert_eq!(out[SLOT..], d[SLOT..]);
         crate::edit_fuzz::edits_hold("OKAMI", &out, 8);
         d[MONEY] = 8;

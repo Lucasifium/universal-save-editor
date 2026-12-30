@@ -12,7 +12,8 @@ const LEN: usize = 9_924;
 const SCORE: usize = 8;
 /// The counts at the start of the level: the same three values as those from 4 on.
 const BEFORE: usize = 0x110;
-const MOST_SCORE: i64 = 99_999_999;
+/// The highest in public saves.
+const MOST_SCORE: i64 = 28_268_000;
 
 pub fn looks(d: &[u8]) -> bool {
     d.len() == LEN

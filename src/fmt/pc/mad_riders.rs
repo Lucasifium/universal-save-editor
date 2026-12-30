@@ -7,7 +7,8 @@ use crate::tree::TreeDoc;
 use std::ops::Range;
 
 const KIND: &str = "Mad Riders profile";
-const MOST_XP: i64 = 9_999_999;
+/// The highest in public saves.
+const MOST_XP: i64 = 130_737;
 /// What the names of the achievements start with.
 const DONE: &str = "Achievement_";
 
@@ -62,8 +63,8 @@ mod tests {
         let mut doc = parse(SAMPLE).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), SAMPLE);
         assert_eq!((&doc.view["Rider"]["Experience"], &doc.view["Rider"]["Achievements"]), (&130_737.into(), &1.into()));
-        doc.set("/Rider/Experience", 200_000.into()).unwrap();
-        assert_eq!(parse(&doc.to_bytes().unwrap()).unwrap().view["Rider"]["Experience"], 200_000);
+        doc.set("/Rider/Experience", 100_000.into()).unwrap();
+        assert_eq!(parse(&doc.to_bytes().unwrap()).unwrap().view["Rider"]["Experience"], 100_000);
         assert!(parse(&SAMPLE[..SAMPLE.len() - 1]).is_err());
     }
 

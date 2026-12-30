@@ -46,13 +46,13 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         return Err("Not a Ys Seven save.".into());
     }
     let mut b = Builder::new(d);
-    b.ranged(&["Party", "Gold"], GOLD, Kind::U32, 0, 99_999_999);
+    b.ranged(&["Party", "Gold"], GOLD, Kind::U32, 0, 171_924);
     b.ranged(&["Party", "SP"], SP, Kind::U32, 0, 10_000);
     for (m, name) in NAMES.into_iter().enumerate() {
         let at = PARTY + m * RECORD;
         b.info(&["Members", name, "Level"], le32(d, at));
         for (label, off) in [(tx("Strength"), 12), (tx("Defense"), 16), (tx("Dexterity"), 20), (tx("Agility"), 24)] {
-            b.ranged(&["Members", name, label], at + off, Kind::F32, 0, 999);
+            b.shown(&["Members", name, label], at + off, Kind::F32);
         }
         for n in 0..SKILL_COUNT {
             // A skill that hasn't been learned has no level to change.
@@ -98,7 +98,7 @@ mod tests {
         assert_eq!(doc.to_bytes().unwrap(), raw);
         // The first of every three isn't learned.
         assert_eq!(doc.view["Skills"]["Adol"].as_object().unwrap().len(), 8);
-        doc.set("/Party/Gold", json!(99_999_999)).unwrap();
+        doc.set("/Party/Gold", json!(171_000)).unwrap();
         doc.set("/Skills/Member 3/Skill 2", json!(10)).unwrap();
         assert!(doc.set("/Party/SP", json!(10_001)).is_err());
         assert!(!doc.editable.contains_key("/Members/Adol/Level"));

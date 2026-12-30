@@ -71,9 +71,11 @@ pub fn parse(file: &[u8]) -> Result<TreeDoc, String> {
     let mut b = Builder::new(&x);
     b.inside(file, put);
     b.ranged(&["Career", "Credits"], 16, Kind::I64, 0, MAX_CREDITS);
-    b.ranged(&["Career", "Prize money won"], 24, Kind::I64, 0, i64::from(i32::MAX));
-    for (name, at) in [("Days", 0), ("Races", 4), ("Wins", 12), ("Trophies", 176), ("Bonus cars", 188)] {
-        b.ranged(&["Career", name], at, Kind::I32, 0, i64::from(i32::MAX));
+    // The highest in public saves.
+    b.ranged(&["Career", "Prize money won"], 24, Kind::I64, 0, 68_519_400);
+    let counts = [("Days", 0, 1835), ("Races", 4, 10_005), ("Wins", 12, 10_005), ("Trophies", 176, 1512), ("Bonus cars", 188, 275)];
+    for (name, at, most) in counts {
+        b.ranged(&["Career", name], at, Kind::I32, 0, most);
     }
     let medals = [("None", u64::from(u32::MAX)), ("Bronze", 2), ("Silver", 1), ("Gold", 0)].map(|(n, v)| (n.to_string(), v));
     for test in 0..8 {

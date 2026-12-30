@@ -141,7 +141,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for (stage, at) in &p.stages {
         let Some((_, shown)) = STAGES.iter().find(|(k, _)| k == stage) else { continue };
         let name = unique(&mut seen, shown);
-        b.ranged(&["Reputation", &name, "Reputation"], *at, Kind::I32, 0, 9_999);
+        b.ranged(&["Reputation", &name, "Reputation"], *at, Kind::I32, 0, 368);
     }
     for (i, name) in LOCKS.iter().enumerate() {
         b.tick(&["Locks", name, "Locked"], p.locks + i, Kind::U8, 0);

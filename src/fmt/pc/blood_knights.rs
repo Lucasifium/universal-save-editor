@@ -18,8 +18,8 @@ const PACKED: usize = 0x40;
 const SIZE: usize = 0x44;
 /// The name of the gold, with eight zero bytes behind it.
 const GOLD_NAME: [u8; 12] = [0x37, 0, 0x1A, 0x1C, 0, 0, 0, 0, 0, 0, 0, 0];
-/// Gold is kept as a 32-bit float, which holds every whole number up to here.
-const MOST_GOLD: i64 = 1 << 24;
+/// Gold is kept as a 32-bit float. The highest in public saves.
+const MOST_GOLD: i64 = 55_242;
 
 /// No save unpacks to more than this.
 const BIGGEST: usize = 1 << 26;
@@ -103,13 +103,13 @@ mod tests {
         assert_eq!(doc.to_bytes().unwrap(), d);
         assert_eq!(doc.view["Player"]["Gold"], 43_564);
         assert_eq!(doc.view["Player"]["Level"], 11);
-        doc.set("/Player/Gold", 999_999.into()).unwrap();
+        doc.set("/Player/Gold", 50_000.into()).unwrap();
         assert!(doc.set("/Player/Gold", 20_000_000.into()).is_err());
         let out = doc.to_bytes().unwrap();
-        assert_eq!(le32_or_0(&out, GOLD), 999_999);
+        assert_eq!(le32_or_0(&out, GOLD), 50_000);
         let (was, now) = (unpack(&d).unwrap(), unpack(&out).unwrap());
         assert!(was.iter().zip(&now).filter(|(a, b)| a != b).count() <= 4);
-        assert_eq!(parse(&out).unwrap().view["Player"]["Gold"], 999_999);
+        assert_eq!(parse(&out).unwrap().view["Player"]["Gold"], 50_000);
     }
 
     #[test]

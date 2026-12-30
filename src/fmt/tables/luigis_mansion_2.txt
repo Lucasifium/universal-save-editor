@@ -5,7 +5,7 @@
 !crc32|4|1a|0|a829b1e0
 !crc32|1e|f37|1a|4271b17c
 @grades|0=Bronze|1=Silver|2=Gold
-General>Treasure|eb9|u32|0..999999|b
+General>Treasure|eb9|u32|0..190935|b
 General>Dark-Light level|ec5|u8|1..3
 General>Poltergust level|ec7|u8|1..3
 General>Super Poltergust|ec9|b0|

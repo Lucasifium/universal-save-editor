@@ -69,7 +69,8 @@ pub fn parse(save: &[u8]) -> Result<TreeDoc, String> {
             if table == PAIRS {
                 b.info(&[&group, &row, "Partner"], name(&d[at + 4 + NAME..at + entry]));
             }
-            b.field(&[&group, &row, "Score"], at, Kind::U32);
+            // The highest in public saves.
+            b.ranged(&[&group, &row, "Score"], at, Kind::U32, 0, 11_524_771);
         }
     }
     Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the emulator first.")))
@@ -103,11 +104,11 @@ mod tests {
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
         assert_eq!(doc.view["High scores 2"]["01"], serde_json::json!({ "Name": "Player", "Partner": "", "Score": 100_000 }));
-        doc.set("/High scores 10/01/Score", 0x0102_0304.into()).unwrap();
+        doc.set("/High scores 10/01/Score", 0x000A_0304.into()).unwrap();
         let new = doc.to_bytes().unwrap();
         assert!(looks(&new));
         let at = (tables().last().unwrap().0) * 4;
-        assert_eq!(new[at..at + 16], [1, 0, 0, 0, 2, 0, 0, 0, 3, 0, 0, 0, 4, 0, 0, 0]);
+        assert_eq!(new[at..at + 16], [0, 0, 0, 0, 10, 0, 0, 0, 3, 0, 0, 0, 4, 0, 0, 0]);
         assert_eq!((&new[4..at], &new[at + 16..]), (&d[4..at], &d[at + 16..]));
     }
 

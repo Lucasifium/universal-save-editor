@@ -18,7 +18,8 @@ const SIZE: usize = HEAD + SLOTS * (FACTS + SLOT);
 /// Where the metals are among the facts and, twice, in the slot.
 const FACT_METALS: usize = 0x1A;
 const METALS: [usize; 2] = [0x1C, 0x20];
-const MOST_METALS: i64 = 999_999;
+/// The highest in public saves.
+const MOST_METALS: i64 = 9_775_556;
 
 fn facts(slot: usize) -> usize {
     HEAD + slot * FACTS

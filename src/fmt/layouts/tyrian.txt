@@ -3,7 +3,7 @@
 Name|22|t14
 Level|19|t9
 Episode|33|u8|-
-Cash|10|u32|0..99999999
+Cash|10|u32|0..2820411
 Front weapon power|31|u8|1..11
 Rear weapon power|32|u8|1..11
 Difficulty|40|u8|@diff

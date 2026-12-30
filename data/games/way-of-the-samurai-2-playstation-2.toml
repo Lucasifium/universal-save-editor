@@ -3,7 +3,7 @@ tab = "Samurai"
 accent = [120, 70, 60]
 kind = "Way of the Samurai 2 save"
 markers = ["/Samurai/Money", "/Weapons"]
-subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. You can change money, samurai points, weapon stats, and items."
+subtitle = "A PlayStation 2 save, on a memory card or exported as a single file."
 tiles = [
     ["Samurai points", "/Samurai/Samurai points"],
     ["Money", "/Samurai/Money"],

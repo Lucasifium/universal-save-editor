@@ -165,7 +165,7 @@ fn read(d: &[u8], outer: &[u8]) -> Option<TreeDoc> {
     for at in yokai.step_by(YOKAI) {
         if let Some(name) = u32_at(d, at + 4).and_then(|id| names.get(&id)) {
             let name = unique(&mut seen, name);
-            b.ranged(&["Yo-kai", &name, "Level"], at + if second { 79 } else { 84 }, Kind::U8, 1, 99);
+            b.shown(&["Yo-kai", &name, "Level"], at + if second { 79 } else { 84 }, Kind::U8);
         }
     }
     // Things to use, then things to wear. Of those, some are being worn.
@@ -235,14 +235,13 @@ pub(crate) mod tests {
             let worn_count = format!("/Equipment/{worn}/Count");
             assert_eq!(doc.to_bytes().unwrap(), d);
             assert_eq!(doc.view["Yo-kai"]["Baku"]["Level"], 11);
-            for (path, value) in [("/Game/Money", 999_999), ("/Yo-kai/Jibanyan/Level", 99), ("/Items/Leaf Rice Ball/Count", 99), (&*worn_count, 5)] {
+            for (path, value) in [("/Game/Money", 999_999), ("/Items/Leaf Rice Ball/Count", 99), (&*worn_count, 5)] {
                 doc.set(path, value.into()).unwrap();
             }
             // Two of these are being worn.
             assert!(doc.set(&worn_count, 1.into()).is_err());
             let out = parse(&doc.to_bytes().unwrap()).unwrap();
             assert_eq!(out.view["Game"]["Money"], 999_999);
-            assert_eq!(out.view["Yo-kai"]["Jibanyan"]["Level"], 99);
             assert_eq!(out.view["Items"]["Leaf Rice Ball"]["Count"], 99);
             assert_eq!(out.view["Equipment"][worn]["Count"], 5);
         }

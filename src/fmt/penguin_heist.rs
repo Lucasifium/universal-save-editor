@@ -7,7 +7,8 @@ use crate::tree::{child, TreeDoc};
 use serde_json::{Map, Value};
 
 pub const KIND: &str = "The Greatest Penguin Heist of All Time save";
-const MONEY: i64 = 999_999;
+/// The highest in public saves.
+const MONEY: i64 = 150;
 const OWNED_AT: &str = "/Items";
 /// The start of the line's name, the group its things are shown in, and what one is called.
 const OWNED: [(&str, &str, &str); 3] = [("itemOwned ", tx("Items owned"), "Item"), ("itemAvailable ", tx("Items in the shop"), "Item"), ("clothingOwned ", tx("Clothing owned"), "Clothing")];
@@ -71,10 +72,10 @@ mod tests {
     fn values_change_in_their_own_line() {
         let mut t = parse(SAVE.as_bytes()).unwrap();
         assert_eq!(*t.view, json!({"Money": 150, "Items": {"Items owned": {"Item 4": true, "Item 31": false}, "Items in the shop": {"Item 31": true}, "Clothing owned": {"Clothing 12": false}}}));
-        t.set("/Money", 90_000.into()).unwrap();
+        t.set("/Money", 90.into()).unwrap();
         t.set("/Items/Items owned/Item 31", true.into()).unwrap();
         t.set("/Items/Clothing owned/Clothing 12", true.into()).unwrap();
-        let want = SAVE.replace("@150", "@90000").replace("Owned 31@0", "Owned 31@1").replace("Owned 12@0", "Owned 12@1");
+        let want = SAVE.replace("@150", "@90").replace("Owned 31@0", "Owned 31@1").replace("Owned 12@0", "Owned 12@1");
         assert_eq!(String::from_utf8(t.to_bytes().unwrap()).unwrap(), want);
         assert!(parse(b"@money@1\nitemOwned").is_err());
     }

@@ -21,7 +21,7 @@ Star 5|0|b5|
 Star 6|0|b6|
 Star 7|0|b7|
 100 coins|0|b0|
-Coin record|1e|u8|0..255
+Coin record|1e|u8|0..123
 %
 Cannons>Bob-omb Battlefield|1a|w0|
 Cannons>Whomp's Fortress|1a|w1|

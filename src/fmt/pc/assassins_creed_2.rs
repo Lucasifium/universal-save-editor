@@ -2,7 +2,7 @@
 //! then the same stream of properties as in the later games, neither scrambled nor packed.
 //! What Ezio carries is a list of items, each with its category and a count.
 
-use super::super::anvil::{leaves, CATEGORIES, K_CATEGORY, K_COUNT, K_LIST, K_OWNER, MONEY_MAX, TOOLS_MAX, T_ENUM, T_LIST, T_U32};
+use super::super::anvil::{leaves, CATEGORIES, K_CATEGORY, K_COUNT, K_LIST, K_OWNER, T_ENUM, T_LIST, T_U32};
 use super::super::bytes::le32;
 use super::super::fields::{Builder, Checksum, Kind};
 use super::ODD;
@@ -41,10 +41,15 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         .filter_map(|at| Some((le32(d, at + 4), *counts.iter().find(|c| **c > at && **c - at < 80 && **c + 4 <= d.len())?)))
         .collect();
     for (id, name, _) in CATEGORIES {
-        let (group, most) = if *name == MONEY { (MONEY, MONEY_MAX) } else { ("Tools and ammunition", TOOLS_MAX) };
+        let group = if *name == MONEY { MONEY } else { "Tools and ammunition" };
         let mut places = items.iter().filter(|i| i.0 == *id).map(|i| i.1);
         let Some(at) = places.next() else { continue };
-        b.ranged(&[group, name], at, Kind::U32, 0, most.max(le32(d, at).into()));
+        if group != MONEY {
+            b.shown(&[group, name], at, Kind::U32);
+            continue;
+        }
+        // The highest in public saves.
+        b.ranged(&[group, name], at, Kind::U32, 0, i64::from(le32(d, at)).max(435_468));
         places.for_each(|copy| b.mirror(&[group, name], copy));
     }
     // A file with the settings has the same start and no items.
@@ -96,12 +101,11 @@ mod tests {
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
         assert_eq!((&doc.view["Money"]["Money"], &doc.view["Tools and ammunition"]["Poison"]), (&36_096.into(), &15.into()));
-        doc.set("/Money/Money", 500_000.into()).unwrap();
-        doc.set("/Tools and ammunition/Poison", 20.into()).unwrap();
-        assert!(doc.set("/Tools and ammunition/Poison", (TOOLS_MAX + 1).into()).is_err());
+        doc.set("/Money/Money", 400_000.into()).unwrap();
+        assert!(!doc.editable.contains_key("/Tools and ammunition/Poison"));
         let out = doc.to_bytes().unwrap();
         let money: Vec<u32> = leaves(&out, K_COUNT, T_U32).into_iter().map(|at| le32(&out, at)).collect();
-        assert_eq!(money, [500_000, 3, 20, 7, 500_000, 3, 20]);
+        assert_eq!(money, [400_000, 3, 15, 7, 400_000, 3, 5]);
         assert!(parse(&d[..BODY + 9]).is_err());
     }
 

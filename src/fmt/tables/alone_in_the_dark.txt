@@ -2,7 +2,7 @@
 !size|6e5e
 !game
 !is|0|0000001400000fb400000fd400004d7e00004f1e
-General>Health|4daa|u16|0..32767
-General>Lamp oil|4d90|u16|0..32767
-General>Rifle ammunition|4d9a|u16|0..32767
-General>Pistol ammunition|4e38|u16|0..32767
+General>Health|4daa|u16|0..255
+General>Lamp oil|4d90|u16|0..255
+General>Rifle ammunition|4d9a|u16|0..255
+General>Pistol ammunition|4e38|u16|0..255

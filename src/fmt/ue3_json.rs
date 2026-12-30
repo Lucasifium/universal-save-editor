@@ -65,7 +65,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     };
     let value = |from: usize, name: &str| value_in(raw, from, name);
     if kind == CONTRAST {
-        t.whole(&["Luminaries", "Held"], value(0, "nLuminariesGrabbed"), 0, 99);
+        t.whole(&["Luminaries", "Held"], value(0, "nLuminariesGrabbed"), 0, 5);
         t.tick(&["Abilities", "Smash dash"], value(0, "bSmashDashAcquired"));
         t.tick(&["Abilities", "Ghost dash"], value(0, "bGhostDashAcquired"));
     } else {
@@ -107,10 +107,10 @@ mod tests {
         let mut doc = parse(&a).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), a);
         assert_eq!(doc.view, serde_json::json!({"Luminaries": {"Held": 1}, "Abilities": {"Smash dash": true, "Ghost dash": false}}));
-        doc.set("/Luminaries/Held", 25.into()).unwrap();
+        doc.set("/Luminaries/Held", 5.into()).unwrap();
         doc.set("/Abilities/Ghost dash", true.into()).unwrap();
         let out = doc.to_bytes().unwrap();
-        assert_eq!(out.len(), a.len() + 1);
+        assert_eq!(out.len(), a.len());
         assert_eq!(parse(&out).unwrap().view, doc.view);
 
         let mut doc = parse(&b).unwrap();

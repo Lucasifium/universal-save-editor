@@ -51,15 +51,16 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     };
     t.whole(&[tx("Day")], value("CurrentDay"), 0, -1);
     t.whole(&[tx("Hunger of the cubs")], value("CubsHunger"), 0, 100);
-    for (label, name) in [
-        (tx("Food eaten"), "ResultsSheets_FoodEaten"),
-        (tx("Scents followed"), "ResultsSheets_ScentsCompleted"),
-        (tx("Skills learned by the cubs"), "ResultsSheets_CubSkillsLearned"),
-        (tx("Shelters reached"), "ResultsSheets_SheltersReached"),
-        (tx("Fights"), "ResultsSheets_Fights"),
-        (tx("Traps set off"), "ResultsSheets_TrapsActivated"),
+    // The highest in public saves.
+    for (label, name, most) in [
+        (tx("Food eaten"), "ResultsSheets_FoodEaten", 58),
+        (tx("Scents followed"), "ResultsSheets_ScentsCompleted", 21),
+        (tx("Skills learned by the cubs"), "ResultsSheets_CubSkillsLearned", 4),
+        (tx("Shelters reached"), "ResultsSheets_SheltersReached", 4),
+        (tx("Fights"), "ResultsSheets_Fights", 3),
+        (tx("Traps set off"), "ResultsSheets_TrapsActivated", 1),
     ] {
-        t.whole(&["Results", label], value(name), 0, 9999);
+        t.whole(&["Results", label], value(name), 0, most);
     }
     Ok(t.finish(KIND).with_note(tx("Close the game first.")))
 }
@@ -84,10 +85,10 @@ mod tests {
         assert!(!t.editable.contains_key("/Day"));
         assert!(t.set("/Hunger of the cubs", 101.into()).is_err());
         t.set("/Hunger of the cubs", 100.into()).unwrap();
-        t.set("/Results/Fights", 12.into()).unwrap();
+        t.set("/Results/Fights", 2.into()).unwrap();
         let out = t.to_bytes().unwrap();
-        assert_eq!(out.len(), d.len() + 2);
-        assert_eq!(parse(&out).unwrap().view["Results"], json!({"Food eaten": 58, "Fights": 12}));
+        assert_eq!(out.len(), d.len() + 1);
+        assert_eq!(parse(&out).unwrap().view["Results"], json!({"Food eaten": 58, "Fights": 2}));
     }
 
     #[test]
