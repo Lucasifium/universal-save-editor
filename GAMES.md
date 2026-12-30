@@ -1609,7 +1609,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>S</strong> (233)</summary>
+<summary><strong>S</strong> (232)</summary>
 
 | Game | Screen |
 |---|---|
@@ -1769,7 +1769,6 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Star Wars: Republic Commando | *Boss*: health, ammo and detonators |
 | Star Wars: Rogue Squadron 3D | *Pilot*: rank, and the medal of every mission |
 | Star Wars: The Force Unleashed | *Force*: Force spheres, concept art and cinematics. |
-| Star Wars: The Force Unleashed | *Status*: the Force points earned so far. |
 | Star Wars: The Force Unleashed II | *Slots*: Force points and Force Fury of every slot, and the costumes and saber crystals of the slot being played. |
 | Star Wars: TIE Fighter | *Pilot*: rank, secret order, status, score and difficulty, progress in all 13 battles, combat simulator missions, and kills by craft |
 | Star Wars: X-Wing | *Pilot*: rank, status, medals, training levels, and the missions and scores of every tour of duty, from a `.PLT` pilot file. |
@@ -1850,7 +1849,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>T</strong> (237)</summary>
+<summary><strong>T</strong> (236)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2031,7 +2030,6 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Tomb Raider IV-VI Remastered | All the saves of The Last Revelation and Chronicles in one file, one row each: medipacks, flares, New Game+ and every kind of ammo, and the guns in The Last Revelation. Play time, kills and secrets are shown. Saves of The Angel of Darkness in the same file are kept as they are |
 | Tomb Raider: Chronicles | *Lara*: medipacks, flares, guns, every type of ammo and secrets found |
 | Tomb Raider: The Angel of Darkness | *Lara*: money, health items and ammunition. |
-| Tomb Raider: The Angel of Darkness | *Lara*: money. |
 | Tomb Raider: The Dagger of Xian | A fan remake of the Tomb Raider II demo. *Lara*: health, medipacks, flares and shotgun shells. |
 | Tomb Raider: The Last Revelation | *Lara*: medipacks, flares, guns, every type of ammo and secrets found |
 | Tomb Raider: Unfinished Business | *Lara*: medipacks, guns and their ammo |
@@ -2797,7 +2795,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | The Legend of Zelda: Majora's Mask | *Majora* (N64 `.fla` or `.srm` and GameCube `.gci` saves): per slot rupees and wallet, health, heart pieces, magic, double defense, the sword, shield, quiver and bomb bag with all ammunition, every item, mask, song and boss remains, each temple's stray fairies, keys, map, compass and boss key, and the owl statues. The Bombers' Notebook and other events are in the Tree. |
 | The Legend of Zelda: Ocarina of Time | *Link* (N64 `.sra` or `.srm` and GameCube `.gci` saves): per file health, magic, rupees, equipment, every item with ammunition and upgrades, songs, medallions, stones and each dungeon's map, compass and boss key. All other flags are in the Tree. |
 | Turok 3: Shadow of Oblivion | *Turok* (N64 emulator Controller Pak `.mpk`, `.srm` or `.n64` saves): health, life force, ammo and weapons. |
-| Turok: Dinosaur Hunter (N64) | *Turok* (N64 emulator Controller Pak `.mpk`, `.srm` or `.n64` saves): lives, life force, ammo and weapons. |
+| Turok: Dinosaur Hunter (N64, emulator saves) | *Turok* (N64 emulator Controller Pak `.mpk`, `.srm` or `.n64` saves): lives, life force, ammo and weapons. |
 | WCW/nWo Revenge | *Wrestlers*: every wrestler's name and ring name, for each of the four outfits. |
 | WWF No Mercy | *Wrestlers*: the names and ring names of the created wrestlers on a Controller Pak, for each of their four outfits. |
 | WWF WrestleMania 2000 | *Wrestlers*: every wrestler's name and ring name, for each of the four outfits. |
