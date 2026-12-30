@@ -41,6 +41,42 @@
 - New game: Mega Man X4 (character, max health, armor and tanks).
 - New game: The Saboteur (contraband).
 - New game: Star Ocean: The Last Hope - 4K & Full HD Remaster (money, difficulty, every character's level, experience, stats and skill levels).
+- New game: One Piece: Gigant Battle! (DS, emulator saves) (money).
+- New game: Rhapsody: A Musical Adventure (DS, emulator saves) (money, and Cornet's level, experience, HP and SP).
+- New game: Luminous Arc (DS, emulator saves) (money).
+- New game: Grand Theft Auto: Chinatown Wars (DS, emulator saves) (cash).
+- New game: Inazuma Eleven (DS, emulator saves) (money and friendship points).
+- New game: Children of Mana (DS, emulator saves) (money and recovery items).
+- New game: Drone Tactics (DS, emulator saves) (ore and each unit's experience).
+- New game: Rondo of Swords (DS, emulator saves) (gold).
+- New game: Custom Robo Arena (DS, emulator saves) (money and stars).
+- New game: Legacy of Ys: Books I & II (DS, emulator saves) (gold, experience and stats of every saved game).
+- New game: Yu-Gi-Oh! GX Spirit Caller (DS, emulator saves) (duel points).
+- New game: Yu-Gi-Oh! 5D's World Championship 2010 (DS, emulator saves) (duel points).
+- New game: Yu-Gi-Oh! 5D's World Championship 2009 (DS, emulator saves) (duel points).
+- New game: Yu-Gi-Oh! World Championship 2008 (DS, emulator saves) (duel points).
+- New game: Yu-Gi-Oh! World Championship 2007 (DS, emulator saves) (duel points).
+- New game: Suikoden Tierkreis (DS, emulator saves) (money).
+- New game: Freshly-Picked: Tingle's Rosy Rupeeland (DS, emulator saves) (rupees).
+- New game: Mega Man Star Force 3 (DS, emulator saves) (zenny and sub cards).
+- New game: Mega Man Star Force 2 (DS, emulator saves) (zenny).
+- New game: Mega Man Star Force (DS, emulator saves) (zenny).
+- New game: Shin Megami Tensei: Strange Journey (DS, emulator saves) (money).
+- New game: Sonic Rush Adventure (DS, emulator saves) (rings and materials).
+- New game: Sands of Destruction (DS, emulator saves) (money and each character's level and stats).
+- New game: Nostalgia (DS, emulator saves) (money and each character's level and experience).
+- New game: Naruto: Path of the Ninja 2 (DS, emulator saves) (money and each character's HP, chakra and experience).
+- New game: Lufia: Curse of the Sinistrals (DS, emulator saves) (money and each character's level and stats).
+- New game: Hoshigami: Ruining Blue Earth Remix (DS, emulator saves) (money and each character's experience and stats).
+- New game: Harvest Moon DS Cute (DS, emulator saves) (gold).
+- New game: Final Fantasy IV (DS, emulator saves) (money and each character's level, experience, HP, MP and stats).
+- New game: Dinosaur King (DS, emulator saves) (money).
+- New game: Digimon World DS (DS, emulator saves) (money and each character's HP, MP and stats).
+- New game: Digimon World Dawn and Dusk (DS, emulator saves) (money and each character's HP, MP and stats).
+- New game: Shin Megami Tensei: Devil Survivor 2 (DS, emulator saves) (money, and the level and stats of every character and demon).
+- New game: Shin Megami Tensei: Devil Survivor (DS, emulator saves) (money, and the level and stats of every character and demon).
+- New game: Code Geass: Hangyaku no Lelouch (DS, emulator saves) (each character's HP and experience).
+- New game: Bakugan Battle Brawlers (DS, emulator saves) (money).
 - New game: Mario Tennis: Power Tour for the Game Boy Advance (the experience of both characters, with their names and levels).
 - New game: Mario Golf: Advance Tour for the Game Boy Advance (the experience of both characters, with their names and levels).
 - New game: Mario & Luigi: Superstar Saga for the Game Boy Advance (coins, and the HP, BP and stats of both brothers in each save slot).

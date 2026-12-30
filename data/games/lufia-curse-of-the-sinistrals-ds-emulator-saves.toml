@@ -1,0 +1,30 @@
+name = "Lufia: Curse of the Sinistrals (DS, emulator saves)"
+tab = "Characters"
+accent = [60, 110, 190]
+kind = "Lufia: Curse of the Sinistrals save"
+markers = ["/Info/Slots in use"]
+subtitle = "A Nintendo DS save from an emulator or a cartridge."
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Gold", "/Slot 1/General/Gold"],
+]
+
+[[tables]]
+title = "Slot 1: characters"
+path = "/Slot 1/Characters"
+name = []
+cols = [["Level", "/Level"], ["Experience", "/Experience"], ["Strength", "/Strength"]]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Gold", "/Slot 2/General/Gold"],
+]
+
+[[tables]]
+title = "Slot 2: characters"
+path = "/Slot 2/Characters"
+name = []
+cols = [["Level", "/Level"], ["Experience", "/Experience"], ["Strength", "/Strength"]]

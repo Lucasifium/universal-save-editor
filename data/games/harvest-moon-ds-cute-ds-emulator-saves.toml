@@ -1,0 +1,18 @@
+name = "Harvest Moon DS Cute (DS, emulator saves)"
+tab = "General"
+accent = [110, 170, 70]
+kind = "Harvest Moon DS Cute save"
+markers = ["/Info/Slots in use"]
+subtitle = "A Nintendo DS save from an emulator or a cartridge."
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Gold", "/Slot 1/General/Gold"],
+]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Gold", "/Slot 2/General/Gold"],
+]

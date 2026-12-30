@@ -1,0 +1,11 @@
+!kind|Inazuma Eleven save
+!size|40000
+!size|10000
+!slots|5540|3|40
+!is|c|d84d0000
+!crc32|80|5540|4
+!crc32|4|80|0
+!whole
+!text|4|INAZUMA_ELEVEN
+General>Money|294|u32|0..999999|18,4dd0
+General>Friendship points|298|u32|0..999999

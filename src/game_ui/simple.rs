@@ -2923,6 +2923,7 @@ pub fn texts() -> Vec<&'static str> {
     let mut out = vec![];
     for s in all().iter() {
         let from = out.len();
+        out.push(s.tab);
         out.push(s.subtitle);
         out.extend(s.tiles.iter().map(|(c, _)| *c));
         for sec in s.sections {
@@ -2949,7 +2950,7 @@ pub fn texts() -> Vec<&'static str> {
             let whole = out.split_off(from);
             out.extend(whole.iter().flat_map(|t| t.split(": ")).filter(|t| !t.contains(" of ") || t.contains('.')));
         }
-        if s.name == "MediEvil II" || s.kind.is_some_and(|k| crate::fmt::layouts::LAYOUTS.iter().chain(crate::fmt::disc_games::LAYOUTS).chain(crate::fmt::console_layouts::LAYOUTS).chain(crate::fmt::console_saves::LAYOUTS).chain(crate::fmt::nintendo_saves::LAYOUTS).chain(crate::fmt::gdat::LAYOUTS).any(|l| l.kind == k)) {
+        if s.name == "MediEvil II" || s.kind.is_some_and(|k| crate::fmt::layouts::LAYOUTS.iter().chain(crate::fmt::disc_games::LAYOUTS).chain(crate::fmt::console_layouts::LAYOUTS).chain(crate::fmt::console_saves::LAYOUTS).chain(crate::fmt::nintendo_saves::LAYOUTS).chain(crate::fmt::gdat::LAYOUTS).chain(crate::fmt::lz10_saves::LAYOUTS).chain(crate::fmt::luminous_arc::LAYOUTS).any(|l| l.kind == k)) {
             let whole = out.split_off(from);
             out.extend(whole.iter().map(|t| if t.starts_with("Slot ") { t.split_once(": ").map_or(*t, |(_, rest)| rest) } else { t }));
         }
@@ -2957,6 +2958,15 @@ pub fn texts() -> Vec<&'static str> {
     out.extend(TABLE_MAX.iter().filter_map(|(_, _, l)| l.max.as_ref()).map(|m| m.about));
     out.retain(|t| !t.is_empty());
     out
+}
+
+/// See `game_ui::definition_words`.
+#[cfg_attr(not(test), allow(dead_code))]
+pub(super) fn definition_words(text: &str) -> (Vec<(String, Vec<String>)>, Vec<String>) {
+    let def = defs::Def::parse(text).unwrap();
+    let picks = def.picks.iter().map(|g| (g.at.first().cloned().unwrap_or_default(), g.names.iter().map(|n| n[1].clone()).collect())).collect();
+    let rows = def.tables.iter().flat_map(|t| t.names.iter().map(|n| n[1].clone())).collect();
+    (picks, rows)
 }
 
 /// The lowest whole number there is, which a game writes for a score that was never set.

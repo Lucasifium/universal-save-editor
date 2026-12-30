@@ -1,0 +1,30 @@
+name = "Drone Tactics (DS, emulator saves)"
+tab = "General"
+accent = [90, 150, 60]
+kind = "Drone Tactics save"
+markers = ["/Info/Slots in use"]
+subtitle = "A Nintendo DS save from an emulator or a cartridge."
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Ore", "/Slot 1/General/Ore"],
+]
+
+[[tables]]
+title = "Slot 1: units"
+path = "/Slot 1/Units"
+name = []
+cols = [["Experience", "/Experience"]]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Ore", "/Slot 2/General/Ore"],
+]
+
+[[tables]]
+title = "Slot 2: units"
+path = "/Slot 2/Units"
+name = []
+cols = [["Experience", "/Experience"]]

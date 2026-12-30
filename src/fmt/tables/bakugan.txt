@@ -1,0 +1,6 @@
+!kind|Bakugan Battle Brawlers DS save
+!size|40000
+!is|0|1910072021107219
+!x25|c|1000|8
+!copy|1000|1000
+General>Money|28|u32|0..9999990

@@ -1,0 +1,15 @@
+!kind|Children of Mana save
+!size|40000
+!size|10000
+!slots|4c4|3|b
+!is|2|1300
+!crc8|1|4c4|0
+!whole
+!is|0|90b98c95936090e04453
+General>Money|28|u32|0..999999
+Items>Gumdrop|20f|u8|0..8
+Items>Chocochomp|210|u8|0..8
+Items>Magic Walnut|211|u8|0..8
+Items>Pep Root|212|u8|0..8
+Items>Stardust Herb|213|u8|0..8
+Items>Angel's Grail|214|u8|0..8

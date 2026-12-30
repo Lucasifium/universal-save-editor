@@ -1,0 +1,7 @@
+!kind|One Piece: Gigant Battle! save
+!size|40000
+!size|10000
+!text|0|OPJS
+!copy|1000|1000
+!crc16arc|8|9a8|4
+General>Money|14|u32|0..999999

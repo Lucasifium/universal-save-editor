@@ -2093,7 +2093,7 @@ Assist shards
 = アシストシャード
 
 Attack power
-= Attack power
+= 攻撃力
 
 BTC
 = BTC
@@ -2426,7 +2426,7 @@ Max grenades
 = 最大グレネード数
 
 Max shield
-= Max shield
+= 最大シールド
 
 Mean McCluckin
 = ミーン・マクラッキン
@@ -2456,7 +2456,7 @@ MutantsSaveData1 from AppData\\LocalLow\\aheartfulofgames\\mutants_unleashed. Wi
 = AppData\LocalLow\aheartfulofgames\mutants_unleashed の MutantsSaveData1。知恵、トークン、コンバットシャード、日付、仲間それぞれのレベル。先にゲームを終了してください。
 
 New game plus
-= New game plus
+= 強くてニューゲーム
 
 Owls
 = フクロウ
@@ -83592,6 +83592,1579 @@ Can be played
 Won, perfect
 = クリア(パーフェクト)
 
+# data files: tabs, choices and rows
+Europa
+= Europa
+
+Trucker
+= トラック運転手
+
+Fugitive
+= 逃亡者
+
+Journey
+= 旅
+
+Ezio
+= Ezio
+
+Envoy
+= 使節
+
+Indra
+= Indra
+
+Trace
+= Trace
+
+Koh
+= Koh
+
+The Kid
+= The Kid
+
+Riddler
+= Riddler
+
+Madelyn
+= Madelyn
+
+Evan
+= Evan
+
+Rapture
+= Rapture
+
+Vasilisa
+= Vasilisa
+
+Bloodstained
+= Bloodstained
+
+Hoard
+= お宝
+
+Shelia
+= Shelia
+
+Team Snakemouth
+= Team Snakemouth
+
+Investigator
+= 調査員
+
+Journal
+= 日誌
+
+Giraffe
+= キリン
+
+Dracula
+= Dracula
+
+Chibi-Robo
+= Chibi-Robo
+
+Chocobo
+= Chocobo
+
+Revenant
+= レヴナント
+
+Rodan
+= Rodan
+
+Dawn
+= Dawn
+
+Crash
+= Crash
+
+Nights
+= 夜
+
+Lea
+= Lea
+
+Rally
+= ラリー
+
+Ring altar
+= 指輪の祭壇
+
+Slayer
+= スレイヤー
+
+Crow
+= Crow
+
+Diver
+= ダイバー
+
+Sleuth
+= 探偵
+
+Scribbler
+= Scribbler
+
+TK
+= TK
+
+Arrakis
+= Arrakis
+
+Galand
+= Galand
+
+Lilac
+= Lilac
+
+Jesse
+= Jesse
+
+Racer
+= レーサー
+
+Forager
+= 採集者
+
+Fort
+= 砦
+
+Exorcist
+= エクソシスト
+
+Goat
+= ヤギ
+
+Gene
+= Gene
+
+Sheriff
+= 保安官
+
+Office
+= オフィス
+
+Kat
+= Kat
+
+De Sardet
+= De Sardet
+
+Grave
+= Grave
+
+Starbase
+= 宇宙基地
+
+Major O'Neil
+= Major O'Neil
+
+Helldiver
+= Helldiver
+
+Kingdoms
+= 王国
+
+Clubhouse
+= クラブハウス
+
+Casino
+= カジノ
+
+Finds
+= 発見物
+
+Trooper
+= 兵士
+
+Itta
+= Itta
+
+Jak
+= Jak
+
+Kave
+= Kave
+
+Ariane
+= Ariane
+
+Islands
+= 島
+
+Retirement
+= 老後
+
+Riku / Sora
+= Riku / Sora
+
+Graham
+= Graham
+
+Gwydion
+= Gwydion
+
+Rosella
+= Rosella
+
+Alexander
+= Alexander
+
+Kirby
+= Kirby
+
+Klonoa
+= Klonoa
+
+Tabby
+= Tabby
+
+Helirin
+= Helirin
+
+Laura
+= Laura
+
+Larry
+= Larry
+
+Castle
+= 城
+
+Adam
+= Adam
+
+Babo
+= Babo
+
+Roster
+= ロースター
+
+Molty
+= Molty
+
+Racers
+= レーサー
+
+Brothers
+= ブラザーズ
+
+Abbey
+= 修道院
+
+Dean
+= Dean
+
+PMC
+= PMC
+
+Talion
+= Talion
+
+Semilla
+= Semilla
+
+Marina
+= Marina
+
+Bunker
+= バンカー
+
+Kaho
+= Kaho
+
+Striver
+= Striver
+
+Jack Pepper
+= Jack Pepper
+
+Woody
+= Woody
+
+Heaven
+= 天国
+
+Lucky
+= Lucky
+
+Travis
+= Travis
+
+Bunk Bed Junction
+= Bunk Bed Junction
+
+Amaterasu
+= Amaterasu
+
+Pirates
+= 海賊
+
+Samanosuke
+= Samanosuke
+
+Cutter
+= Cutter
+
+Over the Hill
+= Over the Hill
+
+Kitchens
+= キッチン
+
+Overlord
+= Overlord
+
+Pac-Man
+= Pac-Man
+
+Jobski
+= Jobski
+
+Haruspex
+= Haruspex
+
+Adrienne
+= Adrienne
+
+Postal Dude
+= Postal Dude
+
+Prey
+= Prey
+
+Sectors
+= セクター
+
+Rad
+= Rad
+
+Rambo
+= Rambo
+
+Ratchet & Clank
+= Ratchet & Clank
+
+Reign
+= Reign
+
+Ethan
+= Ethan
+
+Ward
+= Ward
+
+Manor
+= 屋敷
+
+Scrapnaut
+= Scrapnaut
+
+Shantae
+= Shantae
+
+Shelter
+= シェルター
+
+Anomalies
+= 異常
+
+Shrek
+= Shrek
+
+SIGNALIS
+= SIGNALIS
+
+Simon
+= Simon
+
+Skul
+= Skul
+
+Seth
+= Seth
+
+Inkling
+= Inkling
+
+Spyro
+= Spyro
+
+Lylat
+= Lylat
+
+Kyle
+= Kyle
+
+Mara
+= Mara
+
+Community
+= コミュニティ
+
+Bikers
+= ライダー
+
+Stray
+= Stray
+
+Styx
+= Styx
+
+Eshe
+= Eshe
+
+Plumber
+= 配管工
+
+Redgi
+= Redgi
+
+Zelda
+= Zelda
+
+Terabytes
+= テラバイト
+
+Tribes
+= 部族
+
+Taran
+= Taran
+
+Cyrus
+= Cyrus
+
+Heist
+= 強盗
+
+Majora
+= Majora
+
+Link
+= Link
+
+Clone
+= クローン
+
+Contestant
+= 挑戦者
+
+Springfield
+= Springfield
+
+Landlord
+= 大家
+
+Clementine
+= Clementine
+
+Bigby
+= Bigby
+
+Last day
+= 最終日
+
+Lunais
+= Lunais
+
+TABS
+= TABS
+
+Limits
+= リミッター
+
+Turnip Boy
+= Turnip Boy
+
+Chicken Horse
+= Chicken Horse
+
+Clover
+= Clover
+
+Metro
+= 地下鉄
+
+To-do list
+= やることリスト
+
+Crawlers
+= Crawlers
+
+Moonrider
+= Moonrider
+
+Prisoner
+= 囚人
+
+Train
+= 列車
+
+Robospider
+= Robospider
+
+Cadmus
+= Cadmus
+
+Coder
+= プログラマー
+
+Kara
+= Kara
+
+Burrow
+= 巣穴
+
+Command
+= 司令部
+
+Yoku
+= Yoku
+
+Story run
+= ストーリープレイ
+
+Zorro
+= Zorro
+
+SoulCalibur
+= SoulCalibur
+
+Goemon
+= Goemon
+
+Gecko
+= Gecko
+
+Leon
+= Leon
+
+Bracers
+= Bracers
+
+Paper Mario
+= Paper Mario
+
+Banjo-Tooie
+= Banjo-Tooie
+
+DK64
+= DK64
+
+Alucard
+= Alucard
+
+Squall
+= Squall
+
+Ramza
+= Ramza
+
+Bandicoot
+= Bandicoot
+
+Dante
+= Dante
+
+SaGa
+= SaGa
+
+Lunar
+= Lunar
+
+Mega Man
+= Mega Man
+
+Doctrine
+= ドクトリン
+
+Lord
+= 君主
+
+Cult
+= 教団
+
+Products
+= 製品
+
+Inkwell Isle
+= Inkwell Isle
+
+Dimensions
+= 次元
+
+Space program
+= 宇宙計画
+
+Booker
+= Booker
+
+Prison
+= 刑務所
+
+Pinocchio
+= Pinocchio
+
+Clicker
+= クリッカー
+
+Banjo
+= Banjo
+
+Nathan
+= Nathan
+
+Juste
+= Juste
+
+Soma
+= Soma
+
+Shanoa
+= Shanoa
+
+Finland
+= Finland
+
+Saga
+= サーガ
+
+Settler
+= 入植者
+
+Fallgrim
+= Fallgrim
+
+Harbinger
+= 先触れ
+
+Cal Kestis
+= Cal Kestis
+
+President
+= 大統領
+
+Marcus
+= Marcus
+
+Albion
+= Albion
+
+Jianghu
+= Jianghu
+
+Hugh & Diana
+= Hugh & Diana
+
+Wei
+= Wei
+
+Kongs
+= Kongs
+
+Report
+= レポート
+
+Bonecharms
+= 骨の護符
+
+Corvo
+= Corvo
+
+Aveline
+= Aveline
+
+Edward
+= Edward
+
+Shay
+= Shay
+
+Arno
+= Arno
+
+Frye twins
+= フライ姉弟
+
+Bayek
+= Bayek
+
+Misthios
+= Misthios
+
+Kart
+= カート
+
+Clash
+= Clash
+
+Cowpoke
+= カウボーイ
+
+Youtuber
+= ユーチューバー
+
+Icarus
+= Icarus
+
+Not played
+= 未プレイ
+
+Unavailable
+= 利用不可
+
+Breacher
+= ブリーチャー
+
+Intimidator
+= 威圧役
+
+Kicker
+= キッカー
+
+Morale Officer
+= 士気担当官
+
+Negotiator
+= 交渉人
+
+Paramedic
+= 救急隊員
+
+SBAGS
+= SBAGS
+
+Improved
+= 改良型
+
+High End
+= ハイエンド
+
+Unrivaled
+= 無双
+
+English
+= 英語
+
+French
+= フランス語
+
+Italian
+= イタリア語
+
+German
+= ドイツ語
+
+Spanish
+= スペイン語
+
+Polish
+= ポーランド語
+
+Russian
+= ロシア語
+
+Pacifist
+= 不殺
+
+Genocide
+= 虐殺
+
+Handgun rounds
+= 拳銃の弾
+
+Shotgun rounds
+= 散弾
+
+Grenade rounds
+= グレネード弾
+
+Magnum rounds
+= マグナム弾
+
+Assault rifle rounds
+= アサルトライフルの弾
+
+Automatic
+= 自動
+
+Teacher
+= 先生
+
+Professor
+= 教授
+
+Straight
+= まっすぐ
+
+Wavy
+= 波形
+
+Bicolor
+= 2色
+
+Striped
+= しま模様
+
+Thorns
+= トゲ
+
+Flowers 1
+= 花1
+
+Stars 1
+= 星1
+
+Stars 2
+= 星2
+
+Arrow
+= 矢印
+
+Flowers 2
+= 花2
+
+Light blue and yellow
+= 水色と黄色
+
+Yellow and purple
+= 黄色と紫
+
+Red and light blue
+= 赤と水色
+
+Blue and yellow
+= 青と黄色
+
+Green and blue
+= 緑と青
+
+Blinking red
+= 赤の点滅
+
+Blinking rainbow
+= 虹色の点滅
+
+Double
+= 2倍
+
+Normal armor
+= 通常の鎧
+
+Gold armor
+= 黄金の鎧
+
+Normal shield
+= 通常の盾
+
+Silver shield
+= 銀の盾
+
+Gold shield
+= 黄金の盾
+
+Solved (Read)
+= クリア（既読）
+
+Not available
+= 未入荷
+
+On sale
+= 販売中
+
+Not completed
+= 未クリア
+
+With laser sight
+= レーザーサイト付き
+
+Normal ammo
+= 通常弾
+
+No medal
+= メダルなし
+
+Type 1
+= タイプ1
+
+Type 2
+= タイプ2
+
+Type 3
+= タイプ3
+
+Type 4
+= タイプ4
+
+Type 5
+= タイプ5
+
+Type 6
+= タイプ6
+
+Unread
+= 未読
+
+Interplanetary
+= 惑星間
+
+Hyperdrive Class 1
+= ハイパードライブ クラス1
+
+Hyperdrive Class 2
+= ハイパードライブ クラス2
+
+Hyperdrive Class 3
+= ハイパードライブ クラス3
+
+Hyperdrive Class 4
+= ハイパードライブ クラス4
+
+Hyperdrive Class 5
+= ハイパードライブ クラス5
+
+Hyperdrive Class 6
+= ハイパードライブ クラス6
+
+Hyperdrive Class 7
+= ハイパードライブ クラス7
+
+Hyperdrive Class 8
+= ハイパードライブ クラス8
+
+Military Class 1
+= 軍用クラス1
+
+Military Class 2
+= 軍用クラス2
+
+Military Class 3
+= 軍用クラス3
+
+Military Class 4
+= 軍用クラス4
+
+Unseen
+= 未発見
+
+Shared
+= 共有
+
+Seen and shared
+= 発見・共有
+
+Hidden
+= 非表示
+
+Appearing
+= 出現中
+
+Trainee
+= 訓練生
+
+Cadet
+= 士官候補生
+
+Ensign
+= 少尉
+
+Flight Leader
+= 編隊長
+
+Squad Leader
+= 小隊長
+
+Gold Leader
+= ゴールドリーダー
+
+Line Admiral
+= 艦隊司令
+
+Fleet Admiral
+= 元帥
+
+Supreme Allied Commander
+= 連合軍最高司令官
+
+Game Cleared
+= ゲームクリア
+
+Insanity
+= 狂気
+
+Suicide
+= 自殺行為
+
+Maniacal
+= マニアック
+
+Zinglon
+= Zinglon
+
+Motorbike
+= バイク
+
+Quad
+= クアッド
+
+SxS
+= SxS
+
+Warrior 1
+= 戦士1
+
+Warrior 2
+= 戦士2
+
+Warrior 3
+= 戦士3
+
+Warrior 4
+= 戦士4
+
+Warrior 5
+= 戦士5
+
+Warrior 6
+= 戦士6
+
+Warrior 7
+= 戦士7
+
+Warrior 8
+= 戦士8
+
+Warrior 9
+= 戦士9
+
+Warrior 10
+= 戦士10
+
+Warrior 11
+= 戦士11
+
+Warrior 12
+= 戦士12
+
+Warrior 13
+= 戦士13
+
+Warrior 14
+= 戦士14
+
+Warrior 15
+= 戦士15
+
+Warrior 16
+= 戦士16
+
+Warrior 17
+= 戦士17
+
+Warrior 18
+= 戦士18
+
+Warrior 19
+= 戦士19
+
+Warrior 20
+= 戦士20
+
+Adventure chest
+= 冒険の宝箱
+
+Armor speed
+= 防具の速度
+
+Coins from chest
+= 宝箱のコイン
+
+Damage gadget
+= ガジェットのダメージ
+
+Damage weapon
+= 武器のダメージ
+
+Elixir dmg upgrade
+= エリクサーのダメージ強化
+
+Elixir from chest
+= 宝箱のエリクサー
+
+Elixir heal upgrade
+= エリクサーの回復強化
+
+Elixir talent bonus
+= エリクサー才能ボーナス
+
+Energy restore bonus
+= エネルギー回復ボーナス
+
+Food from chest
+= 宝箱の食料
+
+Health bonus
+= 体力ボーナス
+
+Health for move
+= 移動ごとの回復
+
+Mage cauldron
+= 魔術師の大釜
+
+Material conversion
+= 素材の変換
+
+Material for boss
+= ボス戦の素材
+
+Resurrection
+= 蘇生
+
+Shop extra lot
+= ショップの追加枠
+
+Shop sale
+= ショップのセール
+
+Smith set
+= 鍛冶屋セット
+
+Smith set upgrade
+= 鍛冶屋セット強化
+
+Start equip
+= 初期装備
+
+Start food bonus
+= 初期食料ボーナス
+
+Tools drop
+= 道具のドロップ
+
+Finisher damage 1
+= フィニッシャー威力 1
+
+Finisher damage 2
+= フィニッシャー威力 2
+
+Finisher damage 3
+= フィニッシャー威力 3
+
+Melee damage 1
+= 近接攻撃力 1
+
+Melee damage 2
+= 近接攻撃力 2
+
+Movement speed 1
+= 移動速度 1
+
+Movement speed 2
+= 移動速度 2
+
+Movement speed 3
+= 移動速度 3
+
+Parry damage 1
+= パリィ威力 1
+
+Parry damage 2
+= パリィ威力 2
+
+Parry damage 3
+= パリィ威力 3
+
+Parry radius 1
+= パリィ範囲 1
+
+Parry radius 2
+= パリィ範囲 2
+
+Parry radius 3
+= パリィ範囲 3
+
+Ranged damage 1
+= 遠距離攻撃力 1
+
+Ranged damage 2
+= 遠距離攻撃力 2
+
+Ranged damage 3
+= 遠距離攻撃力 3
+
+Special moves 1
+= 特殊技 1
+
+Special moves 2
+= 特殊技 2
+
+Transformation speed 1
+= 変身速度 1
+
+Transformation speed 2
+= 変身速度 2
+
+DJ Subatomic Supernova
+= DJ Subatomic Supernova
+
+Sayu
+= Sayu
+
+Yinu
+= Yinu
+
+Tatiana
+= Tatiana
+
+DK West
+= DK West
+
+World 1, level 1
+= ワールド1・レベル1
+
+World 1, level 1 (part 2)
+= ワールド1・レベル1（パート2）
+
+World 1, level 2
+= ワールド1・レベル2
+
+World 1, level 2 (part 2)
+= ワールド1・レベル2（パート2）
+
+World 1, level 3
+= ワールド1・レベル3
+
+World 1, level 3 (part 2)
+= ワールド1・レベル3（パート2）
+
+World 1, level 4
+= ワールド1・レベル4
+
+World 1, level 4 (part 2)
+= ワールド1・レベル4（パート2）
+
+World 1, level 5
+= ワールド1・レベル5
+
+World 1, level 5 (part 2)
+= ワールド1・レベル5（パート2）
+
+World 2, level 1
+= ワールド2・レベル1
+
+World 2, level 1 (part 2)
+= ワールド2・レベル1（パート2）
+
+World 2, level 2
+= ワールド2・レベル2
+
+World 2, level 2 (part 2)
+= ワールド2・レベル2（パート2）
+
+World 2, level 3
+= ワールド2・レベル3
+
+World 2, level 3 (part 2)
+= ワールド2・レベル3（パート2）
+
+World 2, level 4
+= ワールド2・レベル4
+
+World 2, level 4 (part 2)
+= ワールド2・レベル4（パート2）
+
+World 2, level 5
+= ワールド2・レベル5
+
+World 2, level 5 (part 2)
+= ワールド2・レベル5（パート2）
+
+World 3, level 1
+= ワールド3・レベル1
+
+World 3, level 1 (part 2)
+= ワールド3・レベル1（パート2）
+
+World 3, level 2
+= ワールド3・レベル2
+
+World 3, level 2 (part 2)
+= ワールド3・レベル2（パート2）
+
+World 3, level 3
+= ワールド3・レベル3
+
+World 3, level 3 (part 2)
+= ワールド3・レベル3（パート2）
+
+World 3, level 4
+= ワールド3・レベル4
+
+World 3, level 4 (part 2)
+= ワールド3・レベル4（パート2）
+
+World 3, level 5
+= ワールド3・レベル5
+
+World 3, level 5 (part 2)
+= ワールド3・レベル5（パート2）
+
+World 4, level 1
+= ワールド4・レベル1
+
+World 4, level 1 (part 2)
+= ワールド4・レベル1（パート2）
+
+World 4, level 2
+= ワールド4・レベル2
+
+World 4, level 2 (part 2)
+= ワールド4・レベル2（パート2）
+
+World 4, level 3
+= ワールド4・レベル3
+
+World 4, level 3 (part 2)
+= ワールド4・レベル3（パート2）
+
+World 4, level 4
+= ワールド4・レベル4
+
+World 4, level 4 (part 2)
+= ワールド4・レベル4（パート2）
+
+World 4, level 5
+= ワールド4・レベル5
+
+World 4, level 5 (part 2)
+= ワールド4・レベル5（パート2）
+
+Argentina
+= アルゼンチン
+
+Australia
+= オーストラリア
+
+Britain
+= イギリス
+
+Canada
+= カナダ
+
+Germany
+= ドイツ
+
+Hawaii
+= ハワイ
+
+Nigeria
+= ナイジェリア
+
+Russia
+= ロシア
+
+South Africa
+= 南アフリカ
+
+Charged plasma
+= チャージプラズマ
+
+Charged plasma upgrade
+= チャージプラズマ強化
+
+Charged missiles
+= チャージミサイル
+
+Charged missiles upgrade
+= チャージミサイル強化
+
+Charged bombs
+= チャージ爆弾
+
+Charged bombs upgrade
+= チャージ爆弾強化
+
+Charged laser
+= チャージレーザー
+
+Charged laser upgrade
+= チャージレーザー強化
+
+Air: basic
+= 対空: 基本
+
+Air: laser
+= 対空: レーザー
+
+Air: missile
+= 対空: ミサイル
+
+Ground: basic
+= 対地: 基本
+
+Ground: artillery
+= 対地: 砲撃
+
+Ground: flamer
+= 対地: 火炎放射
+
+Ground: flame artillery
+= 対地: 火炎砲
+
+Ground: laser
+= 対地: レーザー
+
+Ground: railgun
+= 対地: レールガン
+
+Ground: shockwave
+= 対地: 衝撃波
+
+P-3
+= P-3
+
+V1
+= V1
+
+X
+= X
+
+Game screen: each character's HP and experience
+= ゲーム画面：各キャラクターのHPと経験値
+
+Game screen: money, and the level and stats of every character and demon
+= ゲーム画面：所持金と、すべてのキャラクターと悪魔のレベルと能力値
+
+Game screen: money and each character's HP, MP and stats
+= ゲーム画面：所持金と、各キャラクターのHP、MP、能力値
+
+Tamer points
+= テイマーポイント
+
+Game screen: money and each character's level, experience, HP, MP and stats
+= ゲーム画面：所持金と、各キャラクターのレベル、経験値、HP、MP、能力値
+
+Game screen: money and each character's experience and stats
+= ゲーム画面：所持金と、各キャラクターの経験値と能力値
+
+Devotion
+= 信仰
+
+Game screen: money and each character's level and stats
+= ゲーム画面：所持金と、各キャラクターのレベルと能力値
+
+Game screen: money and each character's HP, chakra and experience
+= ゲーム画面：所持金と、各キャラクターのHP、チャクラ、経験値
+
+Game screen: money and each character's level and experience
+= ゲーム画面：所持金と、各キャラクターのレベルと経験値
+
+Game screen: rings and materials
+= ゲーム画面：リングと素材
+
+Aqua
+= アクア
+
+Auction rating
+= オークション評価
+
+Slot 1: demons
+= スロット 1: 悪魔
+
+Slot 3: demons
+= スロット 3: 悪魔
+
+Slot 2: demons
+= スロット 2: 悪魔
+
+Game screen: zenny
+= ゲーム画面：ゼニー
+
+Game screen: zenny and sub cards
+= ゲーム画面：ゼニーとサブカード
+
+D.Enrgy
+= D.Enrgy
+
+SrchEye
+= SrchEye
+
+SmEnrgy
+= SmEnrgy
+
+Cloaker
+= Cloaker
+
+Unlocker
+= Unlocker
+
+LrgEnrgy
+= LrgEnrgy
+
+Sub Cards
+= サブカード
+
+Game screen: rupees
+= ゲーム画面：ルピー
+
+Game screen: duel points
+= ゲーム画面：デュエルポイント
+
+Game screen: gold, experience and stats of every saved game
+= ゲーム画面：各セーブの所持金、経験値、能力値
+
+Ys I
+= Ys I
+
+Ys II
+= Ys II
+
+Game screen: money and stars
+= ゲーム画面：所持金とスター
+
+Game screen: ore and each unit's experience
+= ゲーム画面：鉱石と各ユニットの経験値
+
+Slot 2: units
+= スロット 2: ユニット
+
+Slot 1: units
+= スロット 1: ユニット
+
+Game screen: money and recovery items
+= ゲーム画面：所持金と回復アイテム
+
+Magic Walnut
+= Magic Walnut
+
+Chocochomp
+= Chocochomp
+
+Stardust Herb
+= Stardust Herb
+
+Angel's Grail
+= Angel's Grail
+
+Gumdrop
+= Gumdrop
+
+Pep Root
+= Pep Root
+
+Game screen: money and friendship points
+= ゲーム画面：所持金と友情ポイント
+
+Game screen: money, and Cornet's level, experience, HP and SP
+= ゲーム画面：所持金、コルネットのレベル・経験値・HP・SP
+
+Friendship points
+= 友情ポイント
+
 Game screen: every character's level, experience, HP, MP and stats, items and artifacts
 = ゲーム画面：全キャラクターのレベル・経験値・HP・MP・能力値、アイテム、アーティファクト
 
@@ -83744,6 +85317,15 @@ Right leg hits
 
 Right arm hits
 = 右腕への命中
+
+Hangar
+= 格納庫
+
+Not finished
+= 未クリア
+
+100% complete
+= 100%達成
 
 Event
 = イベント
@@ -83993,9 +85575,6 @@ Supply crates destroyed
 
 EDF control
 = EDFの支配度
-
-Sectors
-= セクター
 
 Ammunition 1
 = 弾薬 1

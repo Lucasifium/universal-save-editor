@@ -2093,7 +2093,7 @@ Assist shards
 = Destek parçaları
 
 Attack power
-= Attack power
+= Saldırı gücü
 
 BTC
 = BTC
@@ -2426,7 +2426,7 @@ Max grenades
 = Azami el bombası
 
 Max shield
-= Max shield
+= Maksimum kalkan
 
 Mean McCluckin
 = Mean McCluckin
@@ -2456,7 +2456,7 @@ MutantsSaveData1 from AppData\\LocalLow\\aheartfulofgames\\mutants_unleashed. Wi
 = AppData\LocalLow\aheartfulofgames\mutants_unleashed içindeki MutantsSaveData1. Bilgelik, jetonlar, savaş parçaları, gün ve her müttefikin seviyesi. Önce oyunu kapat.
 
 New game plus
-= New game plus
+= Yeni oyun+
 
 Owls
 = Baykuşlar
@@ -83588,6 +83588,1579 @@ Can be played
 Won, perfect
 = Kazanıldı, kusursuz
 
+# data files: tabs, choices and rows
+Europa
+= Europa
+
+Trucker
+= Tır şoförü
+
+Fugitive
+= Kaçak
+
+Journey
+= Yolculuk
+
+Ezio
+= Ezio
+
+Envoy
+= Elçi
+
+Indra
+= Indra
+
+Trace
+= Trace
+
+Koh
+= Koh
+
+The Kid
+= The Kid
+
+Riddler
+= Riddler
+
+Madelyn
+= Madelyn
+
+Evan
+= Evan
+
+Rapture
+= Rapture
+
+Vasilisa
+= Vasilisa
+
+Bloodstained
+= Bloodstained
+
+Hoard
+= Ganimet
+
+Shelia
+= Shelia
+
+Team Snakemouth
+= Team Snakemouth
+
+Investigator
+= Araştırmacı
+
+Journal
+= Günlük
+
+Giraffe
+= Zürafa
+
+Dracula
+= Dracula
+
+Chibi-Robo
+= Chibi-Robo
+
+Chocobo
+= Chocobo
+
+Revenant
+= Hortlak
+
+Rodan
+= Rodan
+
+Dawn
+= Dawn
+
+Crash
+= Crash
+
+Nights
+= Geceler
+
+Lea
+= Lea
+
+Rally
+= Ralli
+
+Ring altar
+= Yüzük sunağı
+
+Slayer
+= Avcı
+
+Crow
+= Crow
+
+Diver
+= Dalgıç
+
+Sleuth
+= Dedektif
+
+Scribbler
+= Scribbler
+
+TK
+= TK
+
+Arrakis
+= Arrakis
+
+Galand
+= Galand
+
+Lilac
+= Lilac
+
+Jesse
+= Jesse
+
+Racer
+= Yarışçı
+
+Forager
+= Toplayıcı
+
+Fort
+= Kale
+
+Exorcist
+= Şeytan kovucu
+
+Goat
+= Keçi
+
+Gene
+= Gene
+
+Sheriff
+= Şerif
+
+Office
+= Ofis
+
+Kat
+= Kat
+
+De Sardet
+= De Sardet
+
+Grave
+= Grave
+
+Starbase
+= Yıldız üssü
+
+Major O'Neil
+= Major O'Neil
+
+Helldiver
+= Helldiver
+
+Kingdoms
+= Krallıklar
+
+Clubhouse
+= Kulüp binası
+
+Casino
+= Kumarhane
+
+Finds
+= Buluntular
+
+Trooper
+= Asker
+
+Itta
+= Itta
+
+Jak
+= Jak
+
+Kave
+= Kave
+
+Ariane
+= Ariane
+
+Islands
+= Adalar
+
+Retirement
+= Emeklilik
+
+Riku / Sora
+= Riku / Sora
+
+Graham
+= Graham
+
+Gwydion
+= Gwydion
+
+Rosella
+= Rosella
+
+Alexander
+= Alexander
+
+Kirby
+= Kirby
+
+Klonoa
+= Klonoa
+
+Tabby
+= Tabby
+
+Helirin
+= Helirin
+
+Laura
+= Laura
+
+Larry
+= Larry
+
+Castle
+= Kale
+
+Adam
+= Adam
+
+Babo
+= Babo
+
+Roster
+= Kadro
+
+Molty
+= Molty
+
+Racers
+= Yarışçılar
+
+Brothers
+= Kardeşler
+
+Abbey
+= Manastır
+
+Dean
+= Dean
+
+PMC
+= PMC
+
+Talion
+= Talion
+
+Semilla
+= Semilla
+
+Marina
+= Marina
+
+Bunker
+= Sığınak
+
+Kaho
+= Kaho
+
+Striver
+= Striver
+
+Jack Pepper
+= Jack Pepper
+
+Woody
+= Woody
+
+Heaven
+= Cennet
+
+Lucky
+= Lucky
+
+Travis
+= Travis
+
+Bunk Bed Junction
+= Bunk Bed Junction
+
+Amaterasu
+= Amaterasu
+
+Pirates
+= Korsanlar
+
+Samanosuke
+= Samanosuke
+
+Cutter
+= Cutter
+
+Over the Hill
+= Over the Hill
+
+Kitchens
+= Mutfaklar
+
+Overlord
+= Overlord
+
+Pac-Man
+= Pac-Man
+
+Jobski
+= Jobski
+
+Haruspex
+= Haruspex
+
+Adrienne
+= Adrienne
+
+Postal Dude
+= Postal Dude
+
+Prey
+= Prey
+
+Sectors
+= Sektörler
+
+Rad
+= Rad
+
+Rambo
+= Rambo
+
+Ratchet & Clank
+= Ratchet & Clank
+
+Reign
+= Reign
+
+Ethan
+= Ethan
+
+Ward
+= Ward
+
+Manor
+= Malikâne
+
+Scrapnaut
+= Scrapnaut
+
+Shantae
+= Shantae
+
+Shelter
+= Barınak
+
+Anomalies
+= Anomaliler
+
+Shrek
+= Shrek
+
+SIGNALIS
+= SIGNALIS
+
+Simon
+= Simon
+
+Skul
+= Skul
+
+Seth
+= Seth
+
+Inkling
+= Inkling
+
+Spyro
+= Spyro
+
+Lylat
+= Lylat
+
+Kyle
+= Kyle
+
+Mara
+= Mara
+
+Community
+= Topluluk
+
+Bikers
+= Motorcular
+
+Stray
+= Stray
+
+Styx
+= Styx
+
+Eshe
+= Eshe
+
+Plumber
+= Tesisatçı
+
+Redgi
+= Redgi
+
+Zelda
+= Zelda
+
+Terabytes
+= Terabayt
+
+Tribes
+= Kabileler
+
+Taran
+= Taran
+
+Cyrus
+= Cyrus
+
+Heist
+= Soygun
+
+Majora
+= Majora
+
+Link
+= Link
+
+Clone
+= Klon
+
+Contestant
+= Yarışmacı
+
+Springfield
+= Springfield
+
+Landlord
+= Ev sahibi
+
+Clementine
+= Clementine
+
+Bigby
+= Bigby
+
+Last day
+= Son gün
+
+Lunais
+= Lunais
+
+TABS
+= TABS
+
+Limits
+= Sınırlayıcılar
+
+Turnip Boy
+= Turnip Boy
+
+Chicken Horse
+= Chicken Horse
+
+Clover
+= Clover
+
+Metro
+= Metro
+
+To-do list
+= Yapılacaklar listesi
+
+Crawlers
+= Crawlers
+
+Moonrider
+= Moonrider
+
+Prisoner
+= Mahkûm
+
+Train
+= Tren
+
+Robospider
+= Robospider
+
+Cadmus
+= Cadmus
+
+Coder
+= Programcı
+
+Kara
+= Kara
+
+Burrow
+= Yuva
+
+Command
+= Komuta
+
+Yoku
+= Yoku
+
+Story run
+= Hikâye turu
+
+Zorro
+= Zorro
+
+SoulCalibur
+= SoulCalibur
+
+Goemon
+= Goemon
+
+Gecko
+= Gecko
+
+Leon
+= Leon
+
+Bracers
+= Bracers
+
+Paper Mario
+= Paper Mario
+
+Banjo-Tooie
+= Banjo-Tooie
+
+DK64
+= DK64
+
+Alucard
+= Alucard
+
+Squall
+= Squall
+
+Ramza
+= Ramza
+
+Bandicoot
+= Bandicoot
+
+Dante
+= Dante
+
+SaGa
+= SaGa
+
+Lunar
+= Lunar
+
+Mega Man
+= Mega Man
+
+Doctrine
+= Doktrin
+
+Lord
+= Lord
+
+Cult
+= Tarikat
+
+Products
+= Ürünler
+
+Inkwell Isle
+= Inkwell Isle
+
+Dimensions
+= Boyutlar
+
+Space program
+= Uzay programı
+
+Booker
+= Booker
+
+Prison
+= Hapishane
+
+Pinocchio
+= Pinocchio
+
+Clicker
+= Tıklayıcı
+
+Banjo
+= Banjo
+
+Nathan
+= Nathan
+
+Juste
+= Juste
+
+Soma
+= Soma
+
+Shanoa
+= Shanoa
+
+Finland
+= Finland
+
+Saga
+= Destan
+
+Settler
+= Yerleşimci
+
+Fallgrim
+= Fallgrim
+
+Harbinger
+= Haberci
+
+Cal Kestis
+= Cal Kestis
+
+President
+= Başkan
+
+Marcus
+= Marcus
+
+Albion
+= Albion
+
+Jianghu
+= Jianghu
+
+Hugh & Diana
+= Hugh & Diana
+
+Wei
+= Wei
+
+Kongs
+= Kongs
+
+Report
+= Rapor
+
+Bonecharms
+= Kemik tılsımları
+
+Corvo
+= Corvo
+
+Aveline
+= Aveline
+
+Edward
+= Edward
+
+Shay
+= Shay
+
+Arno
+= Arno
+
+Frye twins
+= Frye ikizleri
+
+Bayek
+= Bayek
+
+Misthios
+= Misthios
+
+Kart
+= Kart
+
+Clash
+= Clash
+
+Cowpoke
+= Kovboy
+
+Youtuber
+= YouTuber
+
+Icarus
+= Icarus
+
+Not played
+= Oynanmadı
+
+Unavailable
+= Kullanılamaz
+
+Breacher
+= Kapı kırıcı
+
+Intimidator
+= Gözdağcı
+
+Kicker
+= Tekmeci
+
+Morale Officer
+= Moral subayı
+
+Negotiator
+= Arabulucu
+
+Paramedic
+= Sağlık görevlisi
+
+SBAGS
+= SBAGS
+
+Improved
+= Geliştirilmiş
+
+High End
+= Üst düzey
+
+Unrivaled
+= Eşsiz
+
+English
+= İngilizce
+
+French
+= Fransızca
+
+Italian
+= İtalyanca
+
+German
+= Almanca
+
+Spanish
+= İspanyolca
+
+Polish
+= Lehçe
+
+Russian
+= Rusça
+
+Pacifist
+= Barışçıl
+
+Genocide
+= Soykırım
+
+Handgun rounds
+= Tabanca mermisi
+
+Shotgun rounds
+= Pompalı fişeği
+
+Grenade rounds
+= Bombaatar mermisi
+
+Magnum rounds
+= Magnum mermisi
+
+Assault rifle rounds
+= Piyade tüfeği mermisi
+
+Automatic
+= Otomatik
+
+Teacher
+= Öğretmen
+
+Professor
+= Profesör
+
+Straight
+= Düz
+
+Wavy
+= Dalgalı
+
+Bicolor
+= İki renkli
+
+Striped
+= Çizgili
+
+Thorns
+= Dikenler
+
+Flowers 1
+= Çiçekler 1
+
+Stars 1
+= Yıldızlar 1
+
+Stars 2
+= Yıldızlar 2
+
+Arrow
+= Ok
+
+Flowers 2
+= Çiçekler 2
+
+Light blue and yellow
+= Açık mavi ve sarı
+
+Yellow and purple
+= Sarı ve mor
+
+Red and light blue
+= Kırmızı ve açık mavi
+
+Blue and yellow
+= Mavi ve sarı
+
+Green and blue
+= Yeşil ve mavi
+
+Blinking red
+= Yanıp sönen kırmızı
+
+Blinking rainbow
+= Yanıp sönen gökkuşağı
+
+Double
+= İki kat
+
+Normal armor
+= Normal zırh
+
+Gold armor
+= Altın zırh
+
+Normal shield
+= Normal kalkan
+
+Silver shield
+= Gümüş kalkan
+
+Gold shield
+= Altın kalkan
+
+Solved (Read)
+= Çözüldü (okundu)
+
+Not available
+= Satışta yok
+
+On sale
+= Satışta
+
+Not completed
+= Tamamlanmadı
+
+With laser sight
+= Lazer nişangâhlı
+
+Normal ammo
+= Normal mermi
+
+No medal
+= Madalya yok
+
+Type 1
+= Tip 1
+
+Type 2
+= Tip 2
+
+Type 3
+= Tip 3
+
+Type 4
+= Tip 4
+
+Type 5
+= Tip 5
+
+Type 6
+= Tip 6
+
+Unread
+= Okunmadı
+
+Interplanetary
+= Gezegenler arası
+
+Hyperdrive Class 1
+= Hiper sürüş sınıf 1
+
+Hyperdrive Class 2
+= Hiper sürüş sınıf 2
+
+Hyperdrive Class 3
+= Hiper sürüş sınıf 3
+
+Hyperdrive Class 4
+= Hiper sürüş sınıf 4
+
+Hyperdrive Class 5
+= Hiper sürüş sınıf 5
+
+Hyperdrive Class 6
+= Hiper sürüş sınıf 6
+
+Hyperdrive Class 7
+= Hiper sürüş sınıf 7
+
+Hyperdrive Class 8
+= Hiper sürüş sınıf 8
+
+Military Class 1
+= Askeri sınıf 1
+
+Military Class 2
+= Askeri sınıf 2
+
+Military Class 3
+= Askeri sınıf 3
+
+Military Class 4
+= Askeri sınıf 4
+
+Unseen
+= Görülmedi
+
+Shared
+= Paylaşıldı
+
+Seen and shared
+= Görüldü ve paylaşıldı
+
+Hidden
+= Gizli
+
+Appearing
+= Beliriyor
+
+Trainee
+= Stajyer
+
+Cadet
+= Askeri öğrenci
+
+Ensign
+= Asteğmen
+
+Flight Leader
+= Kol lideri
+
+Squad Leader
+= Filo lideri
+
+Gold Leader
+= Altın Lider
+
+Line Admiral
+= Hat amirali
+
+Fleet Admiral
+= Donanma amirali
+
+Supreme Allied Commander
+= Müttefik yüksek komutanı
+
+Game Cleared
+= Oyun tamamlandı
+
+Insanity
+= Delilik
+
+Suicide
+= İntihar
+
+Maniacal
+= Manyakça
+
+Zinglon
+= Zinglon
+
+Motorbike
+= Motosiklet
+
+Quad
+= ATV
+
+SxS
+= SxS
+
+Warrior 1
+= Savaşçı 1
+
+Warrior 2
+= Savaşçı 2
+
+Warrior 3
+= Savaşçı 3
+
+Warrior 4
+= Savaşçı 4
+
+Warrior 5
+= Savaşçı 5
+
+Warrior 6
+= Savaşçı 6
+
+Warrior 7
+= Savaşçı 7
+
+Warrior 8
+= Savaşçı 8
+
+Warrior 9
+= Savaşçı 9
+
+Warrior 10
+= Savaşçı 10
+
+Warrior 11
+= Savaşçı 11
+
+Warrior 12
+= Savaşçı 12
+
+Warrior 13
+= Savaşçı 13
+
+Warrior 14
+= Savaşçı 14
+
+Warrior 15
+= Savaşçı 15
+
+Warrior 16
+= Savaşçı 16
+
+Warrior 17
+= Savaşçı 17
+
+Warrior 18
+= Savaşçı 18
+
+Warrior 19
+= Savaşçı 19
+
+Warrior 20
+= Savaşçı 20
+
+Adventure chest
+= Macera sandığı
+
+Armor speed
+= Zırh hızı
+
+Coins from chest
+= Sandıktan sikke
+
+Damage gadget
+= Alet hasarı
+
+Damage weapon
+= Silah hasarı
+
+Elixir dmg upgrade
+= İksir hasarı yükseltmesi
+
+Elixir from chest
+= Sandıktan iksir
+
+Elixir heal upgrade
+= İksir iyileştirme yükseltmesi
+
+Elixir talent bonus
+= İksir yeteneği bonusu
+
+Energy restore bonus
+= Enerji yenileme bonusu
+
+Food from chest
+= Sandıktan yiyecek
+
+Health bonus
+= Sağlık bonusu
+
+Health for move
+= Hamle başına sağlık
+
+Mage cauldron
+= Büyücü kazanı
+
+Material conversion
+= Malzeme dönüştürme
+
+Material for boss
+= Patron için malzeme
+
+Resurrection
+= Diriliş
+
+Shop extra lot
+= Dükkânda ek ürün
+
+Shop sale
+= Dükkân indirimi
+
+Smith set
+= Demirci seti
+
+Smith set upgrade
+= Demirci seti yükseltmesi
+
+Start equip
+= Başlangıç ekipmanı
+
+Start food bonus
+= Başlangıç yiyecek bonusu
+
+Tools drop
+= Alet düşmesi
+
+Finisher damage 1
+= Bitirici hasarı 1
+
+Finisher damage 2
+= Bitirici hasarı 2
+
+Finisher damage 3
+= Bitirici hasarı 3
+
+Melee damage 1
+= Yakın dövüş hasarı 1
+
+Melee damage 2
+= Yakın dövüş hasarı 2
+
+Movement speed 1
+= Hareket hızı 1
+
+Movement speed 2
+= Hareket hızı 2
+
+Movement speed 3
+= Hareket hızı 3
+
+Parry damage 1
+= Savuşturma hasarı 1
+
+Parry damage 2
+= Savuşturma hasarı 2
+
+Parry damage 3
+= Savuşturma hasarı 3
+
+Parry radius 1
+= Savuşturma alanı 1
+
+Parry radius 2
+= Savuşturma alanı 2
+
+Parry radius 3
+= Savuşturma alanı 3
+
+Ranged damage 1
+= Menzilli hasar 1
+
+Ranged damage 2
+= Menzilli hasar 2
+
+Ranged damage 3
+= Menzilli hasar 3
+
+Special moves 1
+= Özel hareketler 1
+
+Special moves 2
+= Özel hareketler 2
+
+Transformation speed 1
+= Dönüşüm hızı 1
+
+Transformation speed 2
+= Dönüşüm hızı 2
+
+DJ Subatomic Supernova
+= DJ Subatomic Supernova
+
+Sayu
+= Sayu
+
+Yinu
+= Yinu
+
+Tatiana
+= Tatiana
+
+DK West
+= DK West
+
+World 1, level 1
+= Dünya 1, seviye 1
+
+World 1, level 1 (part 2)
+= Dünya 1, seviye 1 (2. bölüm)
+
+World 1, level 2
+= Dünya 1, seviye 2
+
+World 1, level 2 (part 2)
+= Dünya 1, seviye 2 (2. bölüm)
+
+World 1, level 3
+= Dünya 1, seviye 3
+
+World 1, level 3 (part 2)
+= Dünya 1, seviye 3 (2. bölüm)
+
+World 1, level 4
+= Dünya 1, seviye 4
+
+World 1, level 4 (part 2)
+= Dünya 1, seviye 4 (2. bölüm)
+
+World 1, level 5
+= Dünya 1, seviye 5
+
+World 1, level 5 (part 2)
+= Dünya 1, seviye 5 (2. bölüm)
+
+World 2, level 1
+= Dünya 2, seviye 1
+
+World 2, level 1 (part 2)
+= Dünya 2, seviye 1 (2. bölüm)
+
+World 2, level 2
+= Dünya 2, seviye 2
+
+World 2, level 2 (part 2)
+= Dünya 2, seviye 2 (2. bölüm)
+
+World 2, level 3
+= Dünya 2, seviye 3
+
+World 2, level 3 (part 2)
+= Dünya 2, seviye 3 (2. bölüm)
+
+World 2, level 4
+= Dünya 2, seviye 4
+
+World 2, level 4 (part 2)
+= Dünya 2, seviye 4 (2. bölüm)
+
+World 2, level 5
+= Dünya 2, seviye 5
+
+World 2, level 5 (part 2)
+= Dünya 2, seviye 5 (2. bölüm)
+
+World 3, level 1
+= Dünya 3, seviye 1
+
+World 3, level 1 (part 2)
+= Dünya 3, seviye 1 (2. bölüm)
+
+World 3, level 2
+= Dünya 3, seviye 2
+
+World 3, level 2 (part 2)
+= Dünya 3, seviye 2 (2. bölüm)
+
+World 3, level 3
+= Dünya 3, seviye 3
+
+World 3, level 3 (part 2)
+= Dünya 3, seviye 3 (2. bölüm)
+
+World 3, level 4
+= Dünya 3, seviye 4
+
+World 3, level 4 (part 2)
+= Dünya 3, seviye 4 (2. bölüm)
+
+World 3, level 5
+= Dünya 3, seviye 5
+
+World 3, level 5 (part 2)
+= Dünya 3, seviye 5 (2. bölüm)
+
+World 4, level 1
+= Dünya 4, seviye 1
+
+World 4, level 1 (part 2)
+= Dünya 4, seviye 1 (2. bölüm)
+
+World 4, level 2
+= Dünya 4, seviye 2
+
+World 4, level 2 (part 2)
+= Dünya 4, seviye 2 (2. bölüm)
+
+World 4, level 3
+= Dünya 4, seviye 3
+
+World 4, level 3 (part 2)
+= Dünya 4, seviye 3 (2. bölüm)
+
+World 4, level 4
+= Dünya 4, seviye 4
+
+World 4, level 4 (part 2)
+= Dünya 4, seviye 4 (2. bölüm)
+
+World 4, level 5
+= Dünya 4, seviye 5
+
+World 4, level 5 (part 2)
+= Dünya 4, seviye 5 (2. bölüm)
+
+Argentina
+= Arjantin
+
+Australia
+= Avustralya
+
+Britain
+= Britanya
+
+Canada
+= Kanada
+
+Germany
+= Almanya
+
+Hawaii
+= Hawaii
+
+Nigeria
+= Nijerya
+
+Russia
+= Rusya
+
+South Africa
+= Güney Afrika
+
+Charged plasma
+= Yüklü plazma
+
+Charged plasma upgrade
+= Yüklü plazma yükseltmesi
+
+Charged missiles
+= Yüklü füzeler
+
+Charged missiles upgrade
+= Yüklü füze yükseltmesi
+
+Charged bombs
+= Yüklü bombalar
+
+Charged bombs upgrade
+= Yüklü bomba yükseltmesi
+
+Charged laser
+= Yüklü lazer
+
+Charged laser upgrade
+= Yüklü lazer yükseltmesi
+
+Air: basic
+= Hava: temel
+
+Air: laser
+= Hava: lazer
+
+Air: missile
+= Hava: füze
+
+Ground: basic
+= Kara: temel
+
+Ground: artillery
+= Kara: topçu
+
+Ground: flamer
+= Kara: alev makinesi
+
+Ground: flame artillery
+= Kara: alevli topçu
+
+Ground: laser
+= Kara: lazer
+
+Ground: railgun
+= Kara: ray tabancası
+
+Ground: shockwave
+= Kara: şok dalgası
+
+P-3
+= P-3
+
+V1
+= V1
+
+X
+= X
+
+Game screen: each character's HP and experience
+= Oyun ekranı: her karakterin HP ve deneyimi
+
+Game screen: money, and the level and stats of every character and demon
+= Oyun ekranı: para ile tüm karakterlerin ve şeytanların seviyesi ve nitelikleri
+
+Game screen: money and each character's HP, MP and stats
+= Oyun ekranı: para ile her karakterin HP, MP ve nitelikleri
+
+Tamer points
+= Terbiyeci puanı
+
+Game screen: money and each character's level, experience, HP, MP and stats
+= Oyun ekranı: para ile her karakterin seviyesi, deneyimi, HP, MP ve nitelikleri
+
+Game screen: money and each character's experience and stats
+= Oyun ekranı: para ile her karakterin deneyimi ve nitelikleri
+
+Devotion
+= Bağlılık
+
+Game screen: money and each character's level and stats
+= Oyun ekranı: para ile her karakterin seviyesi ve nitelikleri
+
+Game screen: money and each character's HP, chakra and experience
+= Oyun ekranı: para ile her karakterin HP, çakra ve deneyimi
+
+Game screen: money and each character's level and experience
+= Oyun ekranı: para ile her karakterin seviyesi ve deneyimi
+
+Game screen: rings and materials
+= Oyun ekranı: halkalar ve malzemeler
+
+Aqua
+= Akuamarin
+
+Auction rating
+= Açık artırma puanı
+
+Slot 1: demons
+= Slot 1: i̇blisler
+
+Slot 3: demons
+= Slot 3: i̇blisler
+
+Slot 2: demons
+= Slot 2: i̇blisler
+
+Game screen: zenny
+= Oyun ekranı: zenny
+
+Game screen: zenny and sub cards
+= Oyun ekranı: zenny ve yardımcı kartlar
+
+D.Enrgy
+= D.Enrgy
+
+SrchEye
+= SrchEye
+
+SmEnrgy
+= SmEnrgy
+
+Cloaker
+= Cloaker
+
+Unlocker
+= Unlocker
+
+LrgEnrgy
+= LrgEnrgy
+
+Sub Cards
+= Alt kartlar
+
+Game screen: rupees
+= Oyun ekranı: rupiler
+
+Game screen: duel points
+= Oyun ekranı: düello puanları
+
+Game screen: gold, experience and stats of every saved game
+= Oyun ekranı: her kayıttaki altın, deneyim ve nitelikler
+
+Ys I
+= Ys I
+
+Ys II
+= Ys II
+
+Game screen: money and stars
+= Oyun ekranı: para ve yıldızlar
+
+Game screen: ore and each unit's experience
+= Oyun ekranı: cevher ve her birimin deneyimi
+
+Slot 2: units
+= Slot 2: birimler
+
+Slot 1: units
+= Slot 1: birimler
+
+Game screen: money and recovery items
+= Oyun ekranı: para ve iyileştirme eşyaları
+
+Magic Walnut
+= Magic Walnut
+
+Chocochomp
+= Chocochomp
+
+Stardust Herb
+= Stardust Herb
+
+Angel's Grail
+= Angel's Grail
+
+Gumdrop
+= Gumdrop
+
+Pep Root
+= Pep Root
+
+Game screen: money and friendship points
+= Oyun ekranı: para ve arkadaşlık puanları
+
+Game screen: money, and Cornet's level, experience, HP and SP
+= Oyun ekranı: para ve Cornet’in seviyesi, deneyimi, HP ve SP değerleri
+
+Friendship points
+= Arkadaşlık puanları
+
 Game screen: every character's level, experience, HP, MP and stats, items and artifacts
 = Oyun ekranı: her karakterin seviyesi, deneyimi, CP, MP ve özellikleri, eşyalar ve eserler
 
@@ -83740,6 +85313,15 @@ Right leg hits
 
 Right arm hits
 = Sağ kol isabetleri
+
+Hangar
+= Hangar
+
+Not finished
+= Bitmedi
+
+100% complete
+= %100 tamamlandı
 
 Event
 = Olay
@@ -83989,9 +85571,6 @@ Supply crates destroyed
 
 EDF control
 = EDF kontrolü
-
-Sectors
-= Bölgeler
 
 Ammunition 1
 = Cephane 1

@@ -1,0 +1,7 @@
+!kind|Grand Theft Auto: Chinatown Wars DS save
+!size|40000
+!size|10000
+!slots|2000|3|0
+!is|0|6fb531a7
+!sum|u32|u8|8|2000|4
+General>Cash|23c|u32|0..1000000000

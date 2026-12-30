@@ -1,0 +1,11 @@
+!kind|Rondo of Swords save
+!size|40000
+!size|10000
+!slots|1d75|3|100
+!le|0|u8|1|1|1
+!not|0|u8
+!crc32|0|1d71|1d71
+!whole
+!text|0|ropo
+!crc32|0|fc|fc
+General>Gold|77|u32|0..99999

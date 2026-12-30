@@ -1,0 +1,25 @@
+name = "Shin Megami Tensei: Devil Survivor (DS, emulator saves)"
+tab = "Characters"
+accent = [40, 110, 150]
+kind = "Shin Megami Tensei: Devil Survivor save"
+markers = []
+subtitle = "A Nintendo DS save from an emulator or a cartridge."
+
+[[sections]]
+title = "General"
+rows = [
+    ["Macca", "/General/Macca"],
+    ["Auction rating", "/General/Auction rating"],
+]
+
+[[tables]]
+title = "Characters"
+path = "/Characters"
+name = []
+cols = [["Level", "/Level"], ["Experience", "/Experience"], ["HP", "/HP"], ["MP", "/MP"], ["Strength", "/Strength"], ["Magic", "/Magic"], ["Vitality", "/Vitality"], ["Agility", "/Agility"], ["Speed", "/Speed"], ["Move", "/Move"]]
+
+[[tables]]
+title = "Demons"
+path = "/Demons"
+name = []
+cols = [["Level", "/Level"], ["HP", "/HP"], ["MP", "/MP"], ["Strength", "/Strength"], ["Magic", "/Magic"], ["Vitality", "/Vitality"], ["Agility", "/Agility"], ["Speed", "/Speed"], ["Move", "/Move"]]

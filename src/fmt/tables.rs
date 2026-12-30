@@ -18,6 +18,9 @@
 //! - `!copy|2000|400`: a second copy of the save's (or slot's) first 0x400 bytes, 0x2000 bytes on.
 //!   A copy that was the same before an edit is the same after it. `|9|100` after it says that there
 //!   are nine (decimal) such copies, each as far on again, and that they start 0x100 into the save.
+//! - `!newest|14|u32|2|2b40`: the save (or each slot) is kept two (decimal) times, 0x2b40 bytes apart, and
+//!   the games write them in turn. The one to go by is the good one with the highest number at 0x14, and only
+//!   that one is changed. Everything else counts from its start.
 //! - `!game`: played without an emulator, so the note says to close the game.
 //! - `!mask|5a`: every byte is kept combined (XOR) with 0x5a. Checks and checksums go by the bytes
 //!   in the file, values by what they stand for.
@@ -36,9 +39,10 @@
 //! - `!skip|284|4`: bytes that the sums above leave out.
 //! - `!placesum|u16|u8|0|2540|2540`: the sum of all numbers, each times its place (the first counts 0 times).
 //! - `!crc16arc|0|ffe|ffe|ffff`: the CRC-16 of ARC archives that starts at 0xffff, as a u16. Its own place counts as zero.
-//! - `!ip|0|13fe|13fe`: the checksum of internet packets, a u16 of the u16s before it.
+//! - `!ip|0|13fe|13fe`: the checksum of internet packets, a u16 of the u16s from 0 to 0x13fe. Its own place counts as zero.
 //!   `!ipraw|a|1000|8|494b` starts from 0x494b and leaves the bits of the result as they are.
 //! - `!crc16|2|9400|0`: a CRC-16 (0x1021, all bits set at the start and turned over at the end), a u16.
+//!   `!x25` is the same with the lowest bit first.
 //! - `!crc16r|1017|0|13618|1a88`: the CRC-16 that takes the lowest bit first (0xA001), started from
 //!   0x1017 and with its own two bytes counted as zero.
 //! - `!adler|10|11b8|0`: zlib's Adler-32, a u32.
@@ -46,6 +50,7 @@
 //!   over (`!crc32|20|d6b0|c|1234` combined with 0x1234) and `!md5r` with its 16 bytes in reverse. Checksums are written in the order given.
 //!   `!crc32z|40|2340|2088` starts from 0 too, ends with every bit turned over and counts its own
 //!   place as zero.
+//!   `!md5z` is an MD5 that also counts its own place as zero.
 //! - `!turnxor|a|4e|0|30f`: starts from 0x30f, and for each byte turns a u16 left by one bit and then
 //!   combines it (XOR) with the byte.
 //! - `!xorplace|0|1c4|10`: for each byte, combines a u32 (XOR) with it and then adds the byte's place.
@@ -61,7 +66,8 @@
 //! - `!crc32?|…`: with a `?` after its name, a checksum that some saves go without. It is made again only
 //!   where it was right.
 //!   `!crc16b` is a CRC-16 that goes from the last byte to the first, and `!evermore` the checksum of
-//!   Secret of Evermore. `!crc32m` takes the highest bit first and starts from 0. `!sha1|38|1ce4|24` is a SHA-1.
+//!   Secret of Evermore. `!crc32m` takes the highest bit first and starts from 0. `!sha1|38|1ce4|24` is a SHA-1
+//!   and `!crc8|1|4c4|0` a CRC-8 (0x07), one byte.
 //!   `!ccitt` is `!crc16` without the turning over, and a last `|3a3a` starts it from there. These two and the CRC-32s can count the end and
 //!   the checksum's place from the end of the save: `-4`, or `-0` for the end itself.
 //! - `!whole`: the checks and checksums below this line are of the whole file, not of each slot.
@@ -87,7 +93,7 @@ use super::bytes::le16_or_0;
 use super::ciphers::Cipher;
 use super::fields::{Builder, Checksum, Kind};
 use super::layouts::{hex, value, Lists};
-use super::sums::{adler32, crc16_arc, crc16_ccitt, crc32, crc32_msb, crc32_raw};
+use super::sums::{adler32, crc16_arc, crc16_ccitt, crc16_x25, crc32, crc32_msb, crc32_raw};
 use crate::tree::TreeDoc;
 
 const TEXTS: &[&str] = &[
@@ -108,6 +114,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/armored_core_project_phantasma.txt"),
     include_str!("tables/asterix_xxl_2.txt"),
     include_str!("tables/azure_dreams.txt"),
+    include_str!("tables/bakugan.txt"),
     include_str!("tables/baten_kaitos.txt"),
     include_str!("tables/baten_kaitos_hd.txt"),
     include_str!("tables/baten_kaitos_origins.txt"),
@@ -133,8 +140,11 @@ const TEXTS: &[&str] = &[
     include_str!("tables/caesar_2.txt"),
     include_str!("tables/champions_of_norrath.txt"),
     include_str!("tables/chibi_robo.txt"),
+    include_str!("tables/children_of_mana.txt"),
+    include_str!("tables/code_geass.txt"),
     include_str!("tables/cool_boarders_2001.txt"),
     include_str!("tables/covert_ops.txt"),
+    include_str!("tables/custom_robo_arena.txt"),
     include_str!("tables/dark_cloud_2.txt"),
     include_str!("tables/dave_mirra_bmx.txt"),
     include_str!("tables/days_358.txt"),
@@ -145,9 +155,14 @@ const TEXTS: &[&str] = &[
     include_str!("tables/def_jam_vendetta.txt"),
     include_str!("tables/desperados.txt"),
     include_str!("tables/devil_kings.txt"),
+    include_str!("tables/devil_survivor.txt"),
+    include_str!("tables/devil_survivor_2.txt"),
+    include_str!("tables/digimon_dawn_and_dusk.txt"),
+    include_str!("tables/digimon_ds.txt"),
     include_str!("tables/digital_devil_saga.txt"),
     include_str!("tables/digital_devil_saga_2.txt"),
     include_str!("tables/disgaea_5.txt"),
+    include_str!("tables/dinosaur_king.txt"),
     include_str!("tables/donkey_konga.txt"),
     include_str!("tables/donkey_konga_2.txt"),
     include_str!("tables/donkey_konga_3.txt"),
@@ -160,6 +175,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/dragon_warrior_2.txt"),
     include_str!("tables/dragonbone_staff.txt"),
     include_str!("tables/driv3r_pc.txt"),
+    include_str!("tables/drone_tactics.txt"),
     include_str!("tables/duelists_of_the_roses.txt"),
     include_str!("tables/dynasty_warriors_3_xl.txt"),
     include_str!("tables/dynasty_warriors_4_xl.txt"),
@@ -172,6 +188,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/extermination.txt"),
     include_str!("tables/fatal_frame_2.txt"),
     include_str!("tables/feda.txt"),
+    include_str!("tables/ff4_ds.txt"),
     include_str!("tables/fifa_street.txt"),
     include_str!("tables/final_fantasy_1_and_2.txt"),
     include_str!("tables/final_fantasy_4.txt"),
@@ -195,16 +212,20 @@ const TEXTS: &[&str] = &[
     include_str!("tables/grandia_3.txt"),
     include_str!("tables/great_greed.txt"),
     include_str!("tables/gta_2_dreamcast.txt"),
+    include_str!("tables/gta_chinatown_wars.txt"),
     include_str!("tables/gungrave.txt"),
+    include_str!("tables/harvest_moon_ds_cute.txt"),
     include_str!("tables/harvest_moon_fomt.txt"),
     include_str!("tables/harvest_moon_mfomt.txt"),
     include_str!("tables/herdy_gerdy.txt"),
+    include_str!("tables/hoshigami.txt"),
     include_str!("tables/hot_shots_golf_3.txt"),
     include_str!("tables/hoyle_casino.txt"),
     include_str!("tables/hyrule_warriors.txt"),
     include_str!("tables/hyrule_warriors_definitive.txt"),
     include_str!("tables/hyrule_warriors_legends.txt"),
     include_str!("tables/illusion_of_gaia.txt"),
+    include_str!("tables/inazuma_eleven.txt"),
     include_str!("tables/infamous.txt"),
     include_str!("tables/inuyasha_divine_jewel.txt"),
     include_str!("tables/jade_cocoon.txt"),
@@ -237,6 +258,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/lost_kingdoms_2.txt"),
     include_str!("tables/lost_kingdoms_2_japan.txt"),
     include_str!("tables/lufia_1.txt"),
+    include_str!("tables/lufia_curse.txt"),
     include_str!("tables/luigis_mansion_2.txt"),
     include_str!("tables/luigis_mansion_2_hd.txt"),
     include_str!("tables/lunar_dragon_song.txt"),
@@ -277,12 +299,15 @@ const TEXTS: &[&str] = &[
     include_str!("tables/motogp_3.txt"),
     include_str!("tables/naruto_clash_of_ninja_2.txt"),
     include_str!("tables/naruto_path_of_the_ninja.txt"),
+    include_str!("tables/naruto_path_of_the_ninja_2.txt"),
     include_str!("tables/naruto_un2.txt"),
     include_str!("tables/nba_street_vol_2.txt"),
     include_str!("tables/obscure.txt"),
+    include_str!("tables/nostalgia.txt"),
     include_str!("tables/omega_boost.txt"),
     include_str!("tables/ocarina_of_time_3d.txt"),
     include_str!("tables/one_piece_burning_blood.txt"),
+    include_str!("tables/one_piece_gigant_battle.txt"),
     include_str!("tables/onimusha_2.txt"),
     include_str!("tables/onimusha_blade_warriors.txt"),
     include_str!("tables/onimusha_warlords.txt"),
@@ -305,6 +330,8 @@ const TEXTS: &[&str] = &[
     include_str!("tables/robot_wars.txt"),
     include_str!("tables/rocket_slime.txt"),
     include_str!("tables/rogue_trooper.txt"),
+    include_str!("tables/rhapsody.txt"),
+    include_str!("tables/rondo_of_swords.txt"),
     include_str!("tables/rumble_racing.txt"),
     include_str!("tables/rygar.txt"),
     include_str!("tables/saboteur.txt"),
@@ -314,6 +341,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/samurai_western.txt"),
     include_str!("tables/samurai_western_europe.txt"),
     include_str!("tables/samurai_western_japan.txt"),
+    include_str!("tables/sands.txt"),
     include_str!("tables/scott_pilgrim.txt"),
     include_str!("tables/secret_of_evermore.txt"),
     include_str!("tables/secret_of_the_stars.txt"),
@@ -337,6 +365,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/sly_cooper_3.txt"),
     include_str!("tables/sonic_2006.txt"),
     include_str!("tables/sonic_frontiers.txt"),
+    include_str!("tables/sonic_rush_adventure.txt"),
     include_str!("tables/soul_blazer.txt"),
     include_str!("tables/speed_devils.txt"),
     include_str!("tables/speed_kings.txt"),
@@ -357,6 +386,7 @@ const TEXTS: &[&str] = &[
     include_str!("tables/startropics.txt"),
     include_str!("tables/state_of_emergency.txt"),
     include_str!("tables/sticker_star.txt"),
+    include_str!("tables/strange_journey.txt"),
     include_str!("tables/stuntman.txt"),
     include_str!("tables/suikoden.txt"),
     include_str!("tables/suikoden_3.txt"),
@@ -441,6 +471,7 @@ struct Table {
     mask: Mask,
     cipher: Option<Cipher>,
     copy: Option<Copies>,
+    newest: Option<Newest>,
     checks: Vec<Check>,
     sums: Vec<Sum>,
     /// The same for the whole file, for a save with slots.
@@ -479,9 +510,11 @@ enum How {
     /// The u16s and `start` added up with every carry added back in, and each bit turned over or not.
     Ip { start: u16, turned: bool },
     Crc32 { with: u32, high_first: bool },
+    Crc8,
     Sha1,
     Crc16,
     Crc16Low { start: u16 },
+    X25,
     Adler,
     /// From the last byte to the first, and starting from their number.
     Crc16Back,
@@ -493,7 +526,8 @@ enum How {
     Crc32Zero,
     /// Like `Crc16`, with the bits left as they are.
     Ccitt { start: u16 },
-    Md5 { reversed: bool },
+    /// Reversed, or with the checksum's own place as zero.
+    Md5 { reversed: bool, zero: bool },
     /// Turned left by one bit before each byte is combined with it.
     TurnXor { start: u16 },
     /// Combined with each byte before that byte's place is added.
@@ -510,6 +544,15 @@ struct Copies {
     len: usize,
     times: usize,
     from: usize,
+}
+
+/// A save kept in several places that the game writes in turn: a number at `at` grows with each.
+#[derive(Clone, Copy)]
+struct Newest {
+    at: usize,
+    size: usize,
+    times: usize,
+    step: usize,
 }
 
 impl Copies {
@@ -585,9 +628,13 @@ impl Sum {
     fn bytes(&self, d: &[u8], big: bool, skip: &std::ops::Range<usize>) -> Option<Vec<u8>> {
         let part = d.get(self.from..self.to)?;
         let n = match self.how {
-            How::Md5 { reversed } => {
+            How::Md5 { reversed, zero } => {
                 use md5::{Digest, Md5};
-                let mut b = Md5::digest(part).to_vec();
+                let mut part = Cow::Borrowed(part);
+                if zero {
+                    part.to_mut().get_mut(self.at.checked_sub(self.from)?..)?.get_mut(..self.size)?.fill(0);
+                }
+                let mut b = Md5::digest(&part).to_vec();
                 if reversed {
                     b.reverse();
                 }
@@ -597,12 +644,14 @@ impl Sum {
                 let sum = (self.from..self.to).step_by(2).filter_map(|i| number(d, i, 2, big)).sum::<u64>();
                 return Some([(sum >> 8) as u8, 0, 0, 0, sum as u8, 0, 0, 0].to_vec());
             }
+            How::Crc8 => part.iter().fold(0u8, |c, b| (0..8).fold(c ^ b, |c, _| c << 1 ^ if c & 0x80 == 0 { 0 } else { 7 })).into(),
             How::Sha1 => {
                 use sha1::{Digest, Sha1};
                 return Some(Sha1::digest(part).to_vec());
             }
             How::Crc16 => u32::from(!crc16_ccitt(u16::MAX, part)),
             How::Ccitt { start } => crc16_ccitt(start, part).into(),
+            How::X25 => crc16_x25(part).into(),
             // The checksum's own place counts as zero.
             How::Crc16Low { start } => {
                 let mut part = part.to_vec();
@@ -657,7 +706,7 @@ impl Sum {
                 u32::from(crc16_arc(start, &part))
             }
             How::Ip { start, turned } => {
-                let sum = u64::from(start) + (self.from..self.to).step_by(2).filter_map(|i| number(d, i, 2, big)).sum::<u64>();
+                let sum = u64::from(start) + (self.from..self.to).step_by(2).filter(|i| *i != self.at).filter_map(|i| number(d, i, 2, big)).sum::<u64>();
                 // Adding the carries back is the rest of a division by 65,535, with 0 only for no bytes set.
                 let sum = if sum == 0 { 0 } else { (sum - 1) % 0xFFFF + 1 } as u32;
                 if turned { !sum } else { sum }
@@ -712,6 +761,7 @@ impl Table {
         let (file_checks, file_sums) = main.map_or((vec![], vec![]), |m| (m.file_checks.clone(), m.file_sums.clone()));
         let text = if main.is_some() { text.split_once('\n')?.1 } else { text };
         let mut t = Table { kind, text, sizes, big, find: None, slots: None, number, used: None, mask, cipher, copy: None, checks: vec![], sums: vec![], skip: 0..0, file_checks, file_sums };
+        let mut t = Table { kind, text, sizes, big, slots: None, number, used: None, mask, cipher, copy: None, newest: None, checks: vec![], sums: vec![], skip: 0..0, file_checks, file_sums };
         let mut whole = false;
         for line in text.lines().filter_map(|l| l.strip_prefix('!')) {
             // A place, which `-4` counts from the end.
@@ -738,6 +788,7 @@ impl Table {
                 "has" => checks.push(Check::Has(f.get(1)?)),
                 "any" => checks.push(Check::Any(h(1)?, h(2)?)),
                 "copy" => t.copy = Some(Copies { on: h(1)?, len: h(2)?, times: n(3).unwrap_or(1), from: h(4).unwrap_or(0) }),
+                "newest" => t.newest = Some(Newest { at: h(1)?, size: size(2)?, times: n(3)?, step: h(4)? }),
                 "text" => checks.push(Check::Is(h(1)?, f.get(2)?.as_bytes().to_vec())),
                 "is" => checks.push(Check::Is(h(1)?, bytes(f.get(2)?)?)),
                 "le" => checks.push(Check::Le { at: h(1)?, size: size(2)?, max: n(3)? as u64, stride: h(4).unwrap_or(1), count: n(5).unwrap_or(1) }),
@@ -761,6 +812,7 @@ impl Table {
                         "ip" => Sum { optional, how: How::Ip { start: 0, turned: true }, size: 2, from: h(1)?, to: h(2)?, at: h(3)? },
                         "ipraw" => Sum { optional, how: How::Ip { start: h(4)? as u16, turned: false }, size: 2, from: h(1)?, to: h(2)?, at: h(3)? },
                         "crc16" => Sum { optional, how: How::Crc16, size: 2, from: h(1)?, to: h(2)?, at: h(3)? },
+                        "x25" => Sum { optional, how: How::X25, size: 2, from: h(1)?, to: h(2)?, at: h(3)? },
                         "ccitt" => Sum { optional, how: How::Ccitt { start: h(4).unwrap_or(0xffff) as u16 }, size: 2, from: h(1)?, to: end(f.get(2))?, at: end(f.get(3))? },
                         "crc16r" => Sum { optional, how: How::Crc16Low { start: h(1)? as u16 }, size: 2, from: h(2)?, to: h(3)?, at: h(4)? },
                         "adler" => Sum { optional, how: How::Adler, size: 4, from: h(1)?, to: h(2)?, at: h(3)? },
@@ -775,7 +827,8 @@ impl Table {
                             let with = if name == "crc32n" { u32::MAX } else { h(4).unwrap_or(0) as u32 };
                             Sum { optional, how: How::Crc32 { with, high_first: name == "crc32m" }, size: 4, from: h(1)?, to: end(f.get(2))?, at: end(f.get(3))? }
                         }
-                        "md5" | "md5r" => Sum { optional, how: How::Md5 { reversed: name == "md5r" }, size: 16, from: h(1)?, to: h(2)?, at: h(3)? },
+                        "md5" | "md5r" | "md5z" => Sum { optional, how: How::Md5 { reversed: name == "md5r", zero: name == "md5z" }, size: 16, from: h(1)?, to: h(2)?, at: h(3)? },
+                        "crc8" => Sum { optional, how: How::Crc8, size: 1, from: h(1)?, to: h(2)?, at: h(3)? },
                         "sha1" => Sum { optional, how: How::Sha1, size: 20, from: h(1)?, to: h(2)?, at: h(3)? },
                         _ => return None,
                     };
@@ -811,6 +864,17 @@ impl Table {
         }
     }
 
+    /// Where the save or slot of `len` bytes at `at` is read from, when its checks and checksums pass.
+    fn good(&self, d: &[u8], at: usize, len: usize) -> Option<usize> {
+        let Some(newest) = self.newest else {
+            return self.whole(d.get(at..at + len)?).then_some(at);
+        };
+        let places = (0..newest.times).rev().map(|i| at + i * newest.step);
+        let good = places.filter(|&at| d.get(at..d.len().min(at + len)).is_some_and(|s| self.whole(s)));
+        // The first of two with the same number.
+        good.max_by_key(|at| number(d, at + newest.at, newest.size, self.big))
+    }
+
     /// Where the slots in use start, with their number.
     fn starts(&self, d: &[u8]) -> Vec<(usize, usize)> {
         if !self.sizes.iter().any(|x| x.contains(&d.len())) || !self.known(&self.file_checks, d) || !self.file_sums.iter().all(|x| x.holds(d, self.big, &self.skip)) {
@@ -822,11 +886,12 @@ impl Table {
                 None => vec![(1, 0)],
             },
             None => vec![],
+            None => self.plain(d).and_then(|d| self.good(&d, 0, d.len())).map(|at| (1, at)).into_iter().collect(),
             Some((stride, count, first)) => {
                 let found = |at: &usize| -> Vec<(usize, usize)> {
                     let used = |i: usize| self.used.is_none_or(|(at, apart, size)| number(d, at + i * apart, size, false).is_some_and(|x| x != 0));
                     let all = (0..*count).filter(|i| used(*i)).map(|i| (self.number + i, at + i * stride));
-                    all.filter(|(_, at)| d.get(*at..at + stride).is_some_and(|s| self.whole(s))).collect()
+                    all.filter_map(|(i, at)| Some((i, self.good(d, at, *stride)?))).collect()
                 };
                 first.iter().map(found).find(|x| !x.is_empty()).unwrap_or_default()
             }
@@ -1062,9 +1127,10 @@ fn fix(d: &mut Vec<u8>, before: &[u8]) {
         }
         let len = t.slots.as_ref().map_or(d.len(), |s| s.0);
         for (_, at) in starts {
-            let s = &mut d[at..at + len];
+            let end = d.len().min(at + len);
+            let s = &mut d[at..end];
             for x in &t.sums {
-                if !x.optional || before.get(at..at + len).is_some_and(|s| x.holds(s, t.big, &t.skip)) {
+                if !x.optional || before.get(at..end).is_some_and(|s| x.holds(s, t.big, &t.skip)) {
                     x.write(s, t.big, &t.skip);
                 }
             }
@@ -1204,6 +1270,28 @@ mod tests {
             let mut new = d.clone();
             fix(&mut new, &d);
             assert_eq!(new, d);
+        }
+    }
+
+    /// Of the places a save is written to in turn, the last one written is shown and changed.
+    #[test]
+    fn the_newest_place_is_the_one_changed() {
+        for t in all() {
+            let Some(newest) = t[0].newest else { continue };
+            let (len, _, first) = t[0].slots.clone().unwrap_or((t[0].sizes[0], 1, vec![0]));
+            let mut d = blank(t);
+            let (at, to) = (first[0], first[0] + newest.step);
+            let end = (at + newest.step).min(d.len() - newest.step);
+            d.copy_within(at..end, to);
+            d[to + newest.at] = 9;
+            let end = d.len().min(to + len);
+            t[0].sums.iter().for_each(|x| x.write(&mut d[to..end], t[0].big, &t[0].skip));
+            let kind = t[0].kind;
+            assert_eq!(t[0].starts(&d)[0].1, to, "{kind}");
+            let mut new = d.clone();
+            new[to + newest.at] = 10;
+            fix(&mut new, &d);
+            assert_eq!((t[0].starts(&new)[0].1, &new[..to]), (to, &d[..to]), "{kind}");
         }
     }
 

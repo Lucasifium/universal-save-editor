@@ -1,0 +1,12 @@
+name = "Dinosaur King (DS, emulator saves)"
+tab = "General"
+accent = [220, 120, 40]
+kind = "Dinosaur King save"
+markers = []
+subtitle = "A Nintendo DS save from an emulator or a cartridge."
+
+[[sections]]
+title = "General"
+rows = [
+    ["Gold", "/General/Gold"],
+]
