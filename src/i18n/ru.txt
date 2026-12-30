@@ -2093,7 +2093,7 @@ Assist shards
 = Осколки поддержки
 
 Attack power
-= Attack power
+= Сила атаки
 
 BTC
 = BTC
@@ -2426,7 +2426,7 @@ Max grenades
 = Макс. гранат
 
 Max shield
-= Max shield
+= Максимум щита
 
 Mean McCluckin
 = Мин Маккласкин
@@ -2456,7 +2456,7 @@ MutantsSaveData1 from AppData\\LocalLow\\aheartfulofgames\\mutants_unleashed. Wi
 = MutantsSaveData1 из AppData\LocalLow\aheartfulofgames\mutants_unleashed. Мудрость, жетоны, боевые осколки, день и уровень каждого союзника. Сначала закройте игру.
 
 New game plus
-= New game plus
+= Новая игра+
 
 Owls
 = Совы
@@ -83587,6 +83587,1447 @@ Can be played
 Won, perfect
 = Пройден идеально
 
+# data files: tabs, choices and rows
+Europa
+= Europa
+
+Trucker
+= Дальнобойщик
+
+Fugitive
+= Беглец
+
+Journey
+= Путешествие
+
+Ezio
+= Ezio
+
+Envoy
+= Посланник
+
+Indra
+= Indra
+
+Trace
+= Trace
+
+Koh
+= Koh
+
+The Kid
+= The Kid
+
+Riddler
+= Riddler
+
+Madelyn
+= Madelyn
+
+Evan
+= Evan
+
+Rapture
+= Rapture
+
+Vasilisa
+= Vasilisa
+
+Bloodstained
+= Bloodstained
+
+Hoard
+= Сокровища
+
+Shelia
+= Shelia
+
+Team Snakemouth
+= Team Snakemouth
+
+Investigator
+= Следователь
+
+Journal
+= Дневник
+
+Giraffe
+= Жираф
+
+Dracula
+= Dracula
+
+Chibi-Robo
+= Chibi-Robo
+
+Chocobo
+= Chocobo
+
+Revenant
+= Возрождённый
+
+Rodan
+= Rodan
+
+Dawn
+= Dawn
+
+Crash
+= Crash
+
+Nights
+= Ночи
+
+Lea
+= Lea
+
+Rally
+= Ралли
+
+Ring altar
+= Алтарь колец
+
+Slayer
+= Истребитель
+
+Crow
+= Crow
+
+Diver
+= Ныряльщик
+
+Sleuth
+= Сыщик
+
+Scribbler
+= Scribbler
+
+TK
+= TK
+
+Arrakis
+= Arrakis
+
+Galand
+= Galand
+
+Lilac
+= Lilac
+
+Jesse
+= Jesse
+
+Racer
+= Гонщик
+
+Forager
+= Собиратель
+
+Fort
+= Форт
+
+Exorcist
+= Экзорцист
+
+Goat
+= Козёл
+
+Gene
+= Gene
+
+Sheriff
+= Шериф
+
+Office
+= Офис
+
+Kat
+= Kat
+
+De Sardet
+= De Sardet
+
+Grave
+= Grave
+
+Starbase
+= Звёздная база
+
+Major O'Neil
+= Major O'Neil
+
+Helldiver
+= Helldiver
+
+Kingdoms
+= Королевства
+
+Clubhouse
+= Клуб
+
+Casino
+= Казино
+
+Finds
+= Находки
+
+Trooper
+= Боец
+
+Itta
+= Itta
+
+Jak
+= Jak
+
+Kave
+= Kave
+
+Ariane
+= Ariane
+
+Islands
+= Острова
+
+Retirement
+= Пенсия
+
+Riku / Sora
+= Riku / Sora
+
+Graham
+= Graham
+
+Gwydion
+= Gwydion
+
+Rosella
+= Rosella
+
+Alexander
+= Alexander
+
+Kirby
+= Kirby
+
+Klonoa
+= Klonoa
+
+Tabby
+= Tabby
+
+Helirin
+= Helirin
+
+Laura
+= Laura
+
+Larry
+= Larry
+
+Castle
+= Замок
+
+Adam
+= Adam
+
+Babo
+= Babo
+
+Roster
+= Состав
+
+Molty
+= Molty
+
+Racers
+= Гонщики
+
+Brothers
+= Братья
+
+Abbey
+= Аббатство
+
+Dean
+= Dean
+
+PMC
+= PMC
+
+Talion
+= Talion
+
+Semilla
+= Semilla
+
+Marina
+= Marina
+
+Bunker
+= Бункер
+
+Kaho
+= Kaho
+
+Striver
+= Striver
+
+Jack Pepper
+= Jack Pepper
+
+Woody
+= Woody
+
+Heaven
+= Небеса
+
+Lucky
+= Lucky
+
+Travis
+= Travis
+
+Bunk Bed Junction
+= Bunk Bed Junction
+
+Amaterasu
+= Amaterasu
+
+Pirates
+= Пираты
+
+Samanosuke
+= Samanosuke
+
+Cutter
+= Cutter
+
+Over the Hill
+= Over the Hill
+
+Kitchens
+= Кухни
+
+Overlord
+= Overlord
+
+Pac-Man
+= Pac-Man
+
+Jobski
+= Jobski
+
+Haruspex
+= Haruspex
+
+Adrienne
+= Adrienne
+
+Postal Dude
+= Postal Dude
+
+Prey
+= Prey
+
+Sectors
+= Секторы
+
+Rad
+= Rad
+
+Rambo
+= Rambo
+
+Ratchet & Clank
+= Ratchet & Clank
+
+Reign
+= Reign
+
+Ethan
+= Ethan
+
+Ward
+= Ward
+
+Manor
+= Поместье
+
+Scrapnaut
+= Scrapnaut
+
+Shantae
+= Shantae
+
+Shelter
+= Убежище
+
+Anomalies
+= Аномалии
+
+Shrek
+= Shrek
+
+SIGNALIS
+= SIGNALIS
+
+Simon
+= Simon
+
+Skul
+= Skul
+
+Seth
+= Seth
+
+Inkling
+= Inkling
+
+Spyro
+= Spyro
+
+Lylat
+= Lylat
+
+Kyle
+= Kyle
+
+Mara
+= Mara
+
+Community
+= Община
+
+Bikers
+= Байкеры
+
+Stray
+= Stray
+
+Styx
+= Styx
+
+Eshe
+= Eshe
+
+Plumber
+= Водопроводчик
+
+Redgi
+= Redgi
+
+Zelda
+= Zelda
+
+Terabytes
+= Терабайты
+
+Tribes
+= Племена
+
+Taran
+= Taran
+
+Cyrus
+= Cyrus
+
+Heist
+= Ограбление
+
+Majora
+= Majora
+
+Link
+= Link
+
+Clone
+= Клон
+
+Contestant
+= Участник
+
+Springfield
+= Springfield
+
+Landlord
+= Домовладелец
+
+Clementine
+= Clementine
+
+Bigby
+= Bigby
+
+Last day
+= Последний день
+
+Lunais
+= Lunais
+
+TABS
+= TABS
+
+Limits
+= Ограничители
+
+Turnip Boy
+= Turnip Boy
+
+Chicken Horse
+= Chicken Horse
+
+Clover
+= Clover
+
+Metro
+= Метро
+
+To-do list
+= Список дел
+
+Crawlers
+= Crawlers
+
+Moonrider
+= Moonrider
+
+Prisoner
+= Заключённый
+
+Train
+= Поезд
+
+Robospider
+= Robospider
+
+Cadmus
+= Cadmus
+
+Coder
+= Программист
+
+Kara
+= Kara
+
+Burrow
+= Нора
+
+Command
+= Командование
+
+Yoku
+= Yoku
+
+Story run
+= Прохождение сюжета
+
+Zorro
+= Zorro
+
+SoulCalibur
+= SoulCalibur
+
+Goemon
+= Goemon
+
+Gecko
+= Gecko
+
+Leon
+= Leon
+
+Bracers
+= Bracers
+
+Paper Mario
+= Paper Mario
+
+Banjo-Tooie
+= Banjo-Tooie
+
+DK64
+= DK64
+
+Alucard
+= Alucard
+
+Squall
+= Squall
+
+Ramza
+= Ramza
+
+Bandicoot
+= Bandicoot
+
+Dante
+= Dante
+
+SaGa
+= SaGa
+
+Lunar
+= Lunar
+
+Mega Man
+= Mega Man
+
+Doctrine
+= Доктрина
+
+Lord
+= Лорд
+
+Cult
+= Культ
+
+Products
+= Товары
+
+Inkwell Isle
+= Inkwell Isle
+
+Dimensions
+= Измерения
+
+Space program
+= Космическая программа
+
+Booker
+= Booker
+
+Prison
+= Тюрьма
+
+Pinocchio
+= Pinocchio
+
+Clicker
+= Кликер
+
+Banjo
+= Banjo
+
+Nathan
+= Nathan
+
+Juste
+= Juste
+
+Soma
+= Soma
+
+Shanoa
+= Shanoa
+
+Finland
+= Finland
+
+Saga
+= Сага
+
+Settler
+= Поселенец
+
+Fallgrim
+= Fallgrim
+
+Harbinger
+= Предвестник
+
+Cal Kestis
+= Cal Kestis
+
+President
+= Президент
+
+Marcus
+= Marcus
+
+Albion
+= Albion
+
+Jianghu
+= Jianghu
+
+Hugh & Diana
+= Hugh & Diana
+
+Wei
+= Wei
+
+Kongs
+= Kongs
+
+Report
+= Отчёт
+
+Bonecharms
+= Костяные амулеты
+
+Corvo
+= Corvo
+
+Aveline
+= Aveline
+
+Edward
+= Edward
+
+Shay
+= Shay
+
+Arno
+= Arno
+
+Frye twins
+= Близнецы Фрай
+
+Bayek
+= Bayek
+
+Misthios
+= Misthios
+
+Kart
+= Карт
+
+Clash
+= Clash
+
+Cowpoke
+= Ковбой
+
+Youtuber
+= Ютубер
+
+Icarus
+= Icarus
+
+Not played
+= Не сыграно
+
+Unavailable
+= Недоступно
+
+Breacher
+= Штурмовик
+
+Intimidator
+= Устрашитель
+
+Kicker
+= Вышибала
+
+Morale Officer
+= Офицер по боевому духу
+
+Negotiator
+= Переговорщик
+
+Paramedic
+= Парамедик
+
+SBAGS
+= SBAGS
+
+Improved
+= Улучшенное
+
+High End
+= Высший класс
+
+Unrivaled
+= Непревзойдённое
+
+English
+= Английский
+
+French
+= Французский
+
+Italian
+= Итальянский
+
+German
+= Немецкий
+
+Spanish
+= Испанский
+
+Polish
+= Польский
+
+Russian
+= Русский
+
+Pacifist
+= Пацифист
+
+Genocide
+= Геноцид
+
+Handgun rounds
+= Патроны для пистолета
+
+Shotgun rounds
+= Патроны для дробовика
+
+Grenade rounds
+= Гранаты для гранатомёта
+
+Magnum rounds
+= Патроны «Магнум»
+
+Assault rifle rounds
+= Патроны для штурмовой винтовки
+
+Automatic
+= Автоматически
+
+Teacher
+= Учитель
+
+Professor
+= Профессор
+
+Straight
+= Прямой
+
+Wavy
+= Волнистый
+
+Bicolor
+= Двухцветный
+
+Striped
+= Полосатый
+
+Thorns
+= Шипы
+
+Flowers 1
+= Цветы 1
+
+Stars 1
+= Звёзды 1
+
+Stars 2
+= Звёзды 2
+
+Arrow
+= Стрела
+
+Flowers 2
+= Цветы 2
+
+Light blue and yellow
+= Голубой и жёлтый
+
+Yellow and purple
+= Жёлтый и фиолетовый
+
+Red and light blue
+= Красный и голубой
+
+Blue and yellow
+= Синий и жёлтый
+
+Green and blue
+= Зелёный и синий
+
+Blinking red
+= Мигающий красный
+
+Blinking rainbow
+= Мигающая радуга
+
+Double
+= Двойной
+
+Normal armor
+= Обычный доспех
+
+Gold armor
+= Золотой доспех
+
+Normal shield
+= Обычный щит
+
+Silver shield
+= Серебряный щит
+
+Gold shield
+= Золотой щит
+
+Solved (Read)
+= Решено (прочитано)
+
+Not available
+= Нет в продаже
+
+On sale
+= В продаже
+
+Not completed
+= Не пройдено
+
+With laser sight
+= С лазерным прицелом
+
+Normal ammo
+= Обычные патроны
+
+No medal
+= Без медали
+
+Type 1
+= Тип 1
+
+Type 2
+= Тип 2
+
+Type 3
+= Тип 3
+
+Type 4
+= Тип 4
+
+Type 5
+= Тип 5
+
+Type 6
+= Тип 6
+
+Unread
+= Не прочитано
+
+Interplanetary
+= Межпланетный
+
+Hyperdrive Class 1
+= Гипердвигатель класса 1
+
+Hyperdrive Class 2
+= Гипердвигатель класса 2
+
+Hyperdrive Class 3
+= Гипердвигатель класса 3
+
+Hyperdrive Class 4
+= Гипердвигатель класса 4
+
+Hyperdrive Class 5
+= Гипердвигатель класса 5
+
+Hyperdrive Class 6
+= Гипердвигатель класса 6
+
+Hyperdrive Class 7
+= Гипердвигатель класса 7
+
+Hyperdrive Class 8
+= Гипердвигатель класса 8
+
+Military Class 1
+= Военный класс 1
+
+Military Class 2
+= Военный класс 2
+
+Military Class 3
+= Военный класс 3
+
+Military Class 4
+= Военный класс 4
+
+Unseen
+= Не встречен
+
+Shared
+= Получен обменом
+
+Seen and shared
+= Встречен и получен обменом
+
+Hidden
+= Скрыто
+
+Appearing
+= Появляется
+
+Trainee
+= Стажёр
+
+Cadet
+= Кадет
+
+Ensign
+= Энсин
+
+Flight Leader
+= Командир звена
+
+Squad Leader
+= Командир эскадрильи
+
+Gold Leader
+= Ведущий «Золотых»
+
+Line Admiral
+= Линейный адмирал
+
+Fleet Admiral
+= Адмирал флота
+
+Supreme Allied Commander
+= Верховный главнокомандующий союзников
+
+Game Cleared
+= Игра пройдена
+
+Insanity
+= Безумие
+
+Suicide
+= Самоубийство
+
+Maniacal
+= Маньяк
+
+Zinglon
+= Zinglon
+
+Motorbike
+= Мотоцикл
+
+Quad
+= Квадроцикл
+
+SxS
+= SxS
+
+Warrior 1
+= Воин 1
+
+Warrior 2
+= Воин 2
+
+Warrior 3
+= Воин 3
+
+Warrior 4
+= Воин 4
+
+Warrior 5
+= Воин 5
+
+Warrior 6
+= Воин 6
+
+Warrior 7
+= Воин 7
+
+Warrior 8
+= Воин 8
+
+Warrior 9
+= Воин 9
+
+Warrior 10
+= Воин 10
+
+Warrior 11
+= Воин 11
+
+Warrior 12
+= Воин 12
+
+Warrior 13
+= Воин 13
+
+Warrior 14
+= Воин 14
+
+Warrior 15
+= Воин 15
+
+Warrior 16
+= Воин 16
+
+Warrior 17
+= Воин 17
+
+Warrior 18
+= Воин 18
+
+Warrior 19
+= Воин 19
+
+Warrior 20
+= Воин 20
+
+Adventure chest
+= Сундук приключения
+
+Armor speed
+= Скорость в броне
+
+Coins from chest
+= Монеты из сундуков
+
+Damage gadget
+= Урон устройств
+
+Damage weapon
+= Урон оружия
+
+Elixir dmg upgrade
+= Улучшение урона эликсира
+
+Elixir from chest
+= Эликсиры из сундуков
+
+Elixir heal upgrade
+= Улучшение лечения эликсиром
+
+Elixir talent bonus
+= Бонус таланта эликсира
+
+Energy restore bonus
+= Бонус восстановления энергии
+
+Food from chest
+= Еда из сундуков
+
+Health bonus
+= Бонус здоровья
+
+Health for move
+= Здоровье за ход
+
+Mage cauldron
+= Котёл мага
+
+Material conversion
+= Преобразование материалов
+
+Material for boss
+= Материалы за босса
+
+Resurrection
+= Воскрешение
+
+Shop extra lot
+= Дополнительный товар в лавке
+
+Shop sale
+= Скидка в лавке
+
+Smith set
+= Набор кузнеца
+
+Smith set upgrade
+= Улучшение набора кузнеца
+
+Start equip
+= Начальное снаряжение
+
+Start food bonus
+= Бонус еды в начале
+
+Tools drop
+= Выпадение инструментов
+
+Finisher damage 1
+= Урон добивания 1
+
+Finisher damage 2
+= Урон добивания 2
+
+Finisher damage 3
+= Урон добивания 3
+
+Melee damage 1
+= Урон в ближнем бою 1
+
+Melee damage 2
+= Урон в ближнем бою 2
+
+Movement speed 1
+= Скорость передвижения 1
+
+Movement speed 2
+= Скорость передвижения 2
+
+Movement speed 3
+= Скорость передвижения 3
+
+Parry damage 1
+= Урон парирования 1
+
+Parry damage 2
+= Урон парирования 2
+
+Parry damage 3
+= Урон парирования 3
+
+Parry radius 1
+= Радиус парирования 1
+
+Parry radius 2
+= Радиус парирования 2
+
+Parry radius 3
+= Радиус парирования 3
+
+Ranged damage 1
+= Урон в дальнем бою 1
+
+Ranged damage 2
+= Урон в дальнем бою 2
+
+Ranged damage 3
+= Урон в дальнем бою 3
+
+Special moves 1
+= Особые приёмы 1
+
+Special moves 2
+= Особые приёмы 2
+
+Transformation speed 1
+= Скорость превращения 1
+
+Transformation speed 2
+= Скорость превращения 2
+
+DJ Subatomic Supernova
+= DJ Subatomic Supernova
+
+Sayu
+= Sayu
+
+Yinu
+= Yinu
+
+Tatiana
+= Tatiana
+
+DK West
+= DK West
+
+World 1, level 1
+= Мир 1, уровень 1
+
+World 1, level 1 (part 2)
+= Мир 1, уровень 1 (часть 2)
+
+World 1, level 2
+= Мир 1, уровень 2
+
+World 1, level 2 (part 2)
+= Мир 1, уровень 2 (часть 2)
+
+World 1, level 3
+= Мир 1, уровень 3
+
+World 1, level 3 (part 2)
+= Мир 1, уровень 3 (часть 2)
+
+World 1, level 4
+= Мир 1, уровень 4
+
+World 1, level 4 (part 2)
+= Мир 1, уровень 4 (часть 2)
+
+World 1, level 5
+= Мир 1, уровень 5
+
+World 1, level 5 (part 2)
+= Мир 1, уровень 5 (часть 2)
+
+World 2, level 1
+= Мир 2, уровень 1
+
+World 2, level 1 (part 2)
+= Мир 2, уровень 1 (часть 2)
+
+World 2, level 2
+= Мир 2, уровень 2
+
+World 2, level 2 (part 2)
+= Мир 2, уровень 2 (часть 2)
+
+World 2, level 3
+= Мир 2, уровень 3
+
+World 2, level 3 (part 2)
+= Мир 2, уровень 3 (часть 2)
+
+World 2, level 4
+= Мир 2, уровень 4
+
+World 2, level 4 (part 2)
+= Мир 2, уровень 4 (часть 2)
+
+World 2, level 5
+= Мир 2, уровень 5
+
+World 2, level 5 (part 2)
+= Мир 2, уровень 5 (часть 2)
+
+World 3, level 1
+= Мир 3, уровень 1
+
+World 3, level 1 (part 2)
+= Мир 3, уровень 1 (часть 2)
+
+World 3, level 2
+= Мир 3, уровень 2
+
+World 3, level 2 (part 2)
+= Мир 3, уровень 2 (часть 2)
+
+World 3, level 3
+= Мир 3, уровень 3
+
+World 3, level 3 (part 2)
+= Мир 3, уровень 3 (часть 2)
+
+World 3, level 4
+= Мир 3, уровень 4
+
+World 3, level 4 (part 2)
+= Мир 3, уровень 4 (часть 2)
+
+World 3, level 5
+= Мир 3, уровень 5
+
+World 3, level 5 (part 2)
+= Мир 3, уровень 5 (часть 2)
+
+World 4, level 1
+= Мир 4, уровень 1
+
+World 4, level 1 (part 2)
+= Мир 4, уровень 1 (часть 2)
+
+World 4, level 2
+= Мир 4, уровень 2
+
+World 4, level 2 (part 2)
+= Мир 4, уровень 2 (часть 2)
+
+World 4, level 3
+= Мир 4, уровень 3
+
+World 4, level 3 (part 2)
+= Мир 4, уровень 3 (часть 2)
+
+World 4, level 4
+= Мир 4, уровень 4
+
+World 4, level 4 (part 2)
+= Мир 4, уровень 4 (часть 2)
+
+World 4, level 5
+= Мир 4, уровень 5
+
+World 4, level 5 (part 2)
+= Мир 4, уровень 5 (часть 2)
+
+Argentina
+= Аргентина
+
+Australia
+= Австралия
+
+Britain
+= Британия
+
+Canada
+= Канада
+
+Germany
+= Германия
+
+Hawaii
+= Гавайи
+
+Nigeria
+= Нигерия
+
+Russia
+= Россия
+
+South Africa
+= ЮАР
+
+Charged plasma
+= Заряженная плазма
+
+Charged plasma upgrade
+= Улучшение заряженной плазмы
+
+Charged missiles
+= Заряженные ракеты
+
+Charged missiles upgrade
+= Улучшение заряженных ракет
+
+Charged bombs
+= Заряженные бомбы
+
+Charged bombs upgrade
+= Улучшение заряженных бомб
+
+Charged laser
+= Заряженный лазер
+
+Charged laser upgrade
+= Улучшение заряженного лазера
+
+Air: basic
+= Воздух: базовая
+
+Air: laser
+= Воздух: лазерная
+
+Air: missile
+= Воздух: ракетная
+
+Ground: basic
+= Земля: базовая
+
+Ground: artillery
+= Земля: артиллерия
+
+Ground: flamer
+= Земля: огнемёт
+
+Ground: flame artillery
+= Земля: огненная артиллерия
+
+Ground: laser
+= Земля: лазерная
+
+Ground: railgun
+= Земля: рельсотрон
+
+Ground: shockwave
+= Земля: ударная волна
+
+P-3
+= P-3
+
+V1
+= V1
+
+X
+= X
+
 Game screen: each character's HP and experience
 = Экран игры: HP и опыт каждого персонажа
 
@@ -83871,3 +85312,12 @@ Right leg hits
 
 Right arm hits
 = Попадания в правую руку
+
+Hangar
+= Ангар
+
+Not finished
+= Не пройдено
+
+100% complete
+= Пройдено на 100%
