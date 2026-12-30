@@ -82988,3 +82988,141 @@ Pistol ammunition
 
 GRD
 = GRD
+
+Parker
+= Parker
+
+Badlands
+= Badlands
+
+Oasis
+= Oasis
+
+Free Fire Zone
+= Free Fire Zone
+
+Eos
+= Eos
+
+Mount Vogel
+= Mount Vogel
+
+Mariner Valley
+= Mariner Valley
+
+Game screen: salvage, ammunition, difficulty, EDF control of each sector and morale
+= ゲーム画面：スクラップ、弾薬、難易度、各セクターのEDF支配度、士気
+
+You can change the salvage, ammunition, difficulty, EDF control of each sector and morale.
+= 変更できる項目：スクラップ、弾薬、難易度、各セクターのEDF支配度、士気。
+
+Ore mined
+= 採掘した鉱石
+
+Supply crates destroyed
+= 破壊した補給物資
+
+EDF control
+= EDFの支配度
+
+Sectors
+= セクター
+
+Ammunition 1
+= 弾薬 1
+
+Ammunition 2
+= 弾薬 2
+
+Ammunition 3
+= 弾薬 3
+
+Game screen: money and skill points
+= ゲーム画面：お金、スキルポイント
+
+You can change the money and skill points.
+= 変更できる項目：お金、スキルポイント。
+
+Game screen: fans and career events
+= ゲーム画面：ファン数、キャリアのイベント
+
+You can change the fans and career events.
+= 変更できる項目：ファン数、キャリアのイベント。
+
+Fan run
+= ファンラン
+
+Fan level
+= ファンレベル
+
+Moth
+= モス
+
+Engine damage
+= エンジンの損傷
+
+Structure damage
+= 機体の損傷
+
+Computer damage
+= コンピューターの損傷
+
+Power damage
+= 動力の損傷
+
+Weapons damage
+= 武器の損傷
+
+Styles unlocked
+= 解除済みのスタイル
+
+Bikes unlocked
+= 解除済みのバイク
+
+Play time (milliseconds)
+= プレイ時間（ミリ秒）
+
+Game screen: money and your moth's shields and damage
+= ゲーム画面：お金、モスのシールドと損傷
+
+You can change the money and your moth's shields and damage.
+= 変更できる項目：お金、モスのシールドと損傷。
+
+Game screen: riders, levels, styles and bikes unlocked and best scores
+= ゲーム画面：解除済みのライダー、レベル、スタイル、バイク、ベストスコア
+
+You can change the riders, levels, styles and bikes unlocked and best scores.
+= 変更できる項目：解除済みのライダー、レベル、スタイル、バイク、ベストスコア。
+
+Game screen: difficulty, play time and times saved
+= ゲーム画面：難易度、プレイ時間、セーブ回数
+
+You can change the difficulty, play time and times saved.
+= 変更できる項目：難易度、プレイ時間、セーブ回数。
+
+Game screen: the character's level, health and magic points, attributes and skill levels
+= ゲーム画面：キャラクターのレベル、体力、魔法ポイント、能力値、スキルレベル
+
+You can change the the character's level, health and magic points, attributes and skill levels.
+= 変更できる項目：キャラクターのレベル、体力、魔法ポイント、能力値、スキルレベル。
+
+Max magic points
+= 最大魔法ポイント
+
+Full
+= 全快時
+
+Wizardry
+= 魔術
+
+Projectile
+= 飛び道具
+
+Long-edged
+= 長剣
+
+Game screen: money, health items and ammunition
+= ゲーム画面：お金、回復アイテム、弾薬
+
+You can change the money, health items and ammunition.
+= 変更できる項目：お金、回復アイテム、弾薬。

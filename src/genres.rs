@@ -2,6 +2,15 @@
 
 /// (game name as in `games::GAMES`, genre key from `site::GENRES`).
 pub const GAME_GENRES: &[(&str, &str)] = &[
+    ("Tomb Raider: The Angel of Darkness", "action"),
+    ("The Summoning", "rpg"),
+    ("Obscure", "action"),
+    ("Dave Mirra Freestyle BMX", "action"),
+    ("Hardwar", "simulation"),
+    ("Blur", "simulation"),
+    ("Bladestorm: Nightmare", "action"),
+    ("Red Faction: Guerrilla Re-Mars-tered", "shooter"),
+    ("Red Faction: Guerrilla", "shooter"),
     ("Rogue Trooper", "shooter"),
     ("Reunion", "strategy"),
     ("Alone in the Dark (1992)", "survival"),

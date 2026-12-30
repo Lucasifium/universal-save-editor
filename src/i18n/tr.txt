@@ -82984,3 +82984,141 @@ Pistol ammunition
 
 GRD
 = GRD
+
+Parker
+= Parker
+
+Badlands
+= Badlands
+
+Oasis
+= Oasis
+
+Free Fire Zone
+= Free Fire Zone
+
+Eos
+= Eos
+
+Mount Vogel
+= Mount Vogel
+
+Mariner Valley
+= Mariner Valley
+
+Game screen: salvage, ammunition, difficulty, EDF control of each sector and morale
+= Oyun ekranı: hurda, cephane, zorluk, her bölgedeki EDF kontrolü, moral
+
+You can change the salvage, ammunition, difficulty, EDF control of each sector and morale.
+= Değiştirilebilenler: hurda, cephane, zorluk, her bölgedeki EDF kontrolü, moral.
+
+Ore mined
+= Çıkarılan cevher
+
+Supply crates destroyed
+= Yok edilen ikmal sandıkları
+
+EDF control
+= EDF kontrolü
+
+Sectors
+= Bölgeler
+
+Ammunition 1
+= Cephane 1
+
+Ammunition 2
+= Cephane 2
+
+Ammunition 3
+= Cephane 3
+
+Game screen: money and skill points
+= Oyun ekranı: para, yetenek puanı
+
+You can change the money and skill points.
+= Değiştirilebilenler: para, yetenek puanı.
+
+Game screen: fans and career events
+= Oyun ekranı: hayranlar, kariyer etkinlikleri
+
+You can change the fans and career events.
+= Değiştirilebilenler: hayranlar, kariyer etkinlikleri.
+
+Fan run
+= Hayran koşusu
+
+Fan level
+= Hayran seviyesi
+
+Moth
+= Moth
+
+Engine damage
+= Motor hasarı
+
+Structure damage
+= Gövde hasarı
+
+Computer damage
+= Bilgisayar hasarı
+
+Power damage
+= Güç hasarı
+
+Weapons damage
+= Silah hasarı
+
+Styles unlocked
+= Açılan stiller
+
+Bikes unlocked
+= Açılan bisikletler
+
+Play time (milliseconds)
+= Oynama süresi (milisaniye)
+
+Game screen: money and your moth's shields and damage
+= Oyun ekranı: para, moth’unun kalkanları ve hasarı
+
+You can change the money and your moth's shields and damage.
+= Değiştirilebilenler: para, moth’unun kalkanları ve hasarı.
+
+Game screen: riders, levels, styles and bikes unlocked and best scores
+= Oyun ekranı: açılan sürücüler, bölümler, stiller ve bisikletler, en iyi skorlar
+
+You can change the riders, levels, styles and bikes unlocked and best scores.
+= Değiştirilebilenler: açılan sürücüler, bölümler, stiller ve bisikletler, en iyi skorlar.
+
+Game screen: difficulty, play time and times saved
+= Oyun ekranı: zorluk, oynama süresi, kayıt sayısı
+
+You can change the difficulty, play time and times saved.
+= Değiştirilebilenler: zorluk, oynama süresi, kayıt sayısı.
+
+Game screen: the character's level, health and magic points, attributes and skill levels
+= Oyun ekranı: karakterin seviyesi, sağlığı ve büyü puanları, nitelikler, yetenek seviyeleri
+
+You can change the the character's level, health and magic points, attributes and skill levels.
+= Değiştirilebilenler: karakterin seviyesi, sağlığı ve büyü puanları, nitelikler, yetenek seviyeleri.
+
+Max magic points
+= Azami büyü puanı
+
+Full
+= Tam
+
+Wizardry
+= Büyücülük
+
+Projectile
+= Atış silahları
+
+Long-edged
+= Uzun kılıçlar
+
+Game screen: money, health items and ammunition
+= Oyun ekranı: para, sağlık eşyaları, cephane
+
+You can change the money, health items and ammunition.
+= Değiştirilebilenler: para, sağlık eşyaları, cephane.

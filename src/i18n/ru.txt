@@ -82983,3 +82983,141 @@ Pistol ammunition
 
 GRD
 = GRD
+
+Parker
+= Parker
+
+Badlands
+= Badlands
+
+Oasis
+= Oasis
+
+Free Fire Zone
+= Free Fire Zone
+
+Eos
+= Eos
+
+Mount Vogel
+= Mount Vogel
+
+Mariner Valley
+= Mariner Valley
+
+Game screen: salvage, ammunition, difficulty, EDF control of each sector and morale
+= Экран игры: лом, боеприпасы, сложность, контроль EDF в каждом секторе, боевой дух
+
+You can change the salvage, ammunition, difficulty, EDF control of each sector and morale.
+= Можно изменить: лом, боеприпасы, сложность, контроль EDF в каждом секторе, боевой дух.
+
+Ore mined
+= Добыто руды
+
+Supply crates destroyed
+= Уничтожено ящиков с припасами
+
+EDF control
+= Контроль EDF
+
+Sectors
+= Секторы
+
+Ammunition 1
+= Боеприпасы 1
+
+Ammunition 2
+= Боеприпасы 2
+
+Ammunition 3
+= Боеприпасы 3
+
+Game screen: money and skill points
+= Экран игры: деньги, очки навыков
+
+You can change the money and skill points.
+= Можно изменить: деньги, очки навыков.
+
+Game screen: fans and career events
+= Экран игры: поклонники, события карьеры
+
+You can change the fans and career events.
+= Можно изменить: поклонники, события карьеры.
+
+Fan run
+= Фанатский заезд
+
+Fan level
+= Уровень поклонников
+
+Moth
+= Мотылёк
+
+Engine damage
+= Повреждение двигателя
+
+Structure damage
+= Повреждение корпуса
+
+Computer damage
+= Повреждение компьютера
+
+Power damage
+= Повреждение питания
+
+Weapons damage
+= Повреждение оружия
+
+Styles unlocked
+= Открытые стили
+
+Bikes unlocked
+= Открытые велосипеды
+
+Play time (milliseconds)
+= Время игры (миллисекунды)
+
+Game screen: money and your moth's shields and damage
+= Экран игры: деньги, щиты и повреждения вашего мотылька
+
+You can change the money and your moth's shields and damage.
+= Можно изменить: деньги, щиты и повреждения вашего мотылька.
+
+Game screen: riders, levels, styles and bikes unlocked and best scores
+= Экран игры: открытые райдеры, уровни, стили и велосипеды, лучшие результаты
+
+You can change the riders, levels, styles and bikes unlocked and best scores.
+= Можно изменить: открытые райдеры, уровни, стили и велосипеды, лучшие результаты.
+
+Game screen: difficulty, play time and times saved
+= Экран игры: сложность, время игры, число сохранений
+
+You can change the difficulty, play time and times saved.
+= Можно изменить: сложность, время игры, число сохранений.
+
+Game screen: the character's level, health and magic points, attributes and skill levels
+= Экран игры: уровень, здоровье и очки магии персонажа, характеристики, уровни навыков
+
+You can change the the character's level, health and magic points, attributes and skill levels.
+= Можно изменить: уровень, здоровье и очки магии персонажа, характеристики, уровни навыков.
+
+Max magic points
+= Макс. очки магии
+
+Full
+= Полное
+
+Wizardry
+= Волшебство
+
+Projectile
+= Метательное оружие
+
+Long-edged
+= Длинные клинки
+
+Game screen: money, health items and ammunition
+= Экран игры: деньги, лечебные предметы, боеприпасы
+
+You can change the money, health items and ammunition.
+= Можно изменить: деньги, лечебные предметы, боеприпасы.

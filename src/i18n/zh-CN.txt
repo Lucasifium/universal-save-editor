@@ -82983,3 +82983,141 @@ Pistol ammunition
 
 GRD
 = GRD
+
+Parker
+= Parker
+
+Badlands
+= Badlands
+
+Oasis
+= Oasis
+
+Free Fire Zone
+= Free Fire Zone
+
+Eos
+= Eos
+
+Mount Vogel
+= Mount Vogel
+
+Mariner Valley
+= Mariner Valley
+
+Game screen: salvage, ammunition, difficulty, EDF control of each sector and morale
+= 游戏界面：废料、弹药、难度、各区域的EDF控制度、士气
+
+You can change the salvage, ammunition, difficulty, EDF control of each sector and morale.
+= 可以修改：废料、弹药、难度、各区域的EDF控制度、士气。
+
+Ore mined
+= 已开采矿石
+
+Supply crates destroyed
+= 已摧毁的补给箱
+
+EDF control
+= EDF控制度
+
+Sectors
+= 区域
+
+Ammunition 1
+= 弹药 1
+
+Ammunition 2
+= 弹药 2
+
+Ammunition 3
+= 弹药 3
+
+Game screen: money and skill points
+= 游戏界面：金钱、技能点
+
+You can change the money and skill points.
+= 可以修改：金钱、技能点。
+
+Game screen: fans and career events
+= 游戏界面：粉丝、生涯赛事
+
+You can change the fans and career events.
+= 可以修改：粉丝、生涯赛事。
+
+Fan run
+= 粉丝挑战
+
+Fan level
+= 粉丝等级
+
+Moth
+= 飞蛾机
+
+Engine damage
+= 引擎损伤
+
+Structure damage
+= 结构损伤
+
+Computer damage
+= 计算机损伤
+
+Power damage
+= 动力损伤
+
+Weapons damage
+= 武器损伤
+
+Styles unlocked
+= 已解锁造型
+
+Bikes unlocked
+= 已解锁单车
+
+Play time (milliseconds)
+= 游戏时间（毫秒）
+
+Game screen: money and your moth's shields and damage
+= 游戏界面：金钱、飞蛾机的护盾和损伤
+
+You can change the money and your moth's shields and damage.
+= 可以修改：金钱、飞蛾机的护盾和损伤。
+
+Game screen: riders, levels, styles and bikes unlocked and best scores
+= 游戏界面：已解锁的车手、关卡、造型和单车、最高分
+
+You can change the riders, levels, styles and bikes unlocked and best scores.
+= 可以修改：已解锁的车手、关卡、造型和单车、最高分。
+
+Game screen: difficulty, play time and times saved
+= 游戏界面：难度、游戏时间、存档次数
+
+You can change the difficulty, play time and times saved.
+= 可以修改：难度、游戏时间、存档次数。
+
+Game screen: the character's level, health and magic points, attributes and skill levels
+= 游戏界面：角色的等级、生命和魔法点、属性、技能等级
+
+You can change the the character's level, health and magic points, attributes and skill levels.
+= 可以修改：角色的等级、生命和魔法点、属性、技能等级。
+
+Max magic points
+= 最大魔法点
+
+Full
+= 完整值
+
+Wizardry
+= 巫术
+
+Projectile
+= 投射武器
+
+Long-edged
+= 长刃
+
+Game screen: money, health items and ammunition
+= 游戏界面：金钱、治疗物品、弹药
+
+You can change the money, health items and ammunition.
+= 可以修改：金钱、治疗物品、弹药。

@@ -1,0 +1,27 @@
+name = "Blur"
+tab = "Player"
+accent = [230, 60, 130]
+kind = "Blur save"
+markers = ["/Player/Fans", "/Events"]
+subtitle = "You can change the fans and career events."
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Fans", "/Player/Fans"],
+    ["Fan level", "/Player/Fan level"],
+]
+
+[[tables]]
+title = "Events"
+path = "/Events"
+name = []
+cols = [
+    ["Group", "/Group"],
+    ["Event", "/Event"],
+    ["Status", "/Status"],
+    ["Fans", "/Fans"],
+    ["Place", "/Place"],
+    ["Difficulty", "/Difficulty"],
+    ["Fan run", "/Fan run"],
+]

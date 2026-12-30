@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+- New game: Tomb Raider: The Angel of Darkness (money, health items and ammunition).
+- New game: The Summoning (the character's level, health and magic points, attributes and skill levels).
+- New game: Obscure (difficulty, play time and times saved).
+- New game: Dave Mirra Freestyle BMX (riders, levels, styles and bikes unlocked and best scores).
+- New game: Hardwar (money and your moth's shields and damage).
+- New game: Blur (fans and career events).
+- New game: Bladestorm: Nightmare (money and skill points).
+- New game: Red Faction: Guerrilla (salvage, ammunition, difficulty, EDF control of each sector and morale).
+- New game: Red Faction: Guerrilla Re-Mars-tered (salvage, ammunition, difficulty, EDF control of each sector and morale).
 - New game: Rogue Trooper (health).
 - New game: Reunion (money).
 - New game: Alone in the Dark (1992) (health, lamp oil and ammunition).

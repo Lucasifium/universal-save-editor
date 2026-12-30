@@ -82953,3 +82953,141 @@ Pistol ammunition
 
 GRD
 = GRD
+
+Parker
+= Parker
+
+Badlands
+= Badlands
+
+Oasis
+= Oasis
+
+Free Fire Zone
+= Free Fire Zone
+
+Eos
+= Eos
+
+Mount Vogel
+= Mount Vogel
+
+Mariner Valley
+= Mariner Valley
+
+Game screen: salvage, ammunition, difficulty, EDF control of each sector and morale
+= 게임 화면: 고철, 탄약, 난이도, 각 구역의 EDF 장악력, 사기
+
+You can change the salvage, ammunition, difficulty, EDF control of each sector and morale.
+= 바꿀 수 있는 값: 고철, 탄약, 난이도, 각 구역의 EDF 장악력, 사기.
+
+Ore mined
+= 채굴한 광석
+
+Supply crates destroyed
+= 파괴한 보급 상자
+
+EDF control
+= EDF 장악력
+
+Sectors
+= 구역
+
+Ammunition 1
+= 탄약 1
+
+Ammunition 2
+= 탄약 2
+
+Ammunition 3
+= 탄약 3
+
+Game screen: money and skill points
+= 게임 화면: 돈, 스킬 포인트
+
+You can change the money and skill points.
+= 바꿀 수 있는 값: 돈, 스킬 포인트.
+
+Game screen: fans and career events
+= 게임 화면: 팬 수, 커리어 이벤트
+
+You can change the fans and career events.
+= 바꿀 수 있는 값: 팬 수, 커리어 이벤트.
+
+Fan run
+= 팬 런
+
+Fan level
+= 팬 레벨
+
+Moth
+= 모스
+
+Engine damage
+= 엔진 손상
+
+Structure damage
+= 구조 손상
+
+Computer damage
+= 컴퓨터 손상
+
+Power damage
+= 동력 손상
+
+Weapons damage
+= 무기 손상
+
+Styles unlocked
+= 잠금 해제한 스타일
+
+Bikes unlocked
+= 잠금 해제한 자전거
+
+Play time (milliseconds)
+= 플레이 시간(밀리초)
+
+Game screen: money and your moth's shields and damage
+= 게임 화면: 돈, 모스의 실드와 손상
+
+You can change the money and your moth's shields and damage.
+= 바꿀 수 있는 값: 돈, 모스의 실드와 손상.
+
+Game screen: riders, levels, styles and bikes unlocked and best scores
+= 게임 화면: 잠금 해제한 라이더, 레벨, 스타일, 자전거, 최고 점수
+
+You can change the riders, levels, styles and bikes unlocked and best scores.
+= 바꿀 수 있는 값: 잠금 해제한 라이더, 레벨, 스타일, 자전거, 최고 점수.
+
+Game screen: difficulty, play time and times saved
+= 게임 화면: 난이도, 플레이 시간, 저장 횟수
+
+You can change the difficulty, play time and times saved.
+= 바꿀 수 있는 값: 난이도, 플레이 시간, 저장 횟수.
+
+Game screen: the character's level, health and magic points, attributes and skill levels
+= 게임 화면: 캐릭터의 레벨, 체력, 마법 점수, 능력치, 스킬 레벨
+
+You can change the the character's level, health and magic points, attributes and skill levels.
+= 바꿀 수 있는 값: 캐릭터의 레벨, 체력, 마법 점수, 능력치, 스킬 레벨.
+
+Max magic points
+= 최대 마법 점수
+
+Full
+= 최대
+
+Wizardry
+= 마법
+
+Projectile
+= 투사 무기
+
+Long-edged
+= 긴 날
+
+Game screen: money, health items and ammunition
+= 게임 화면: 돈, 회복 아이템, 탄약
+
+You can change the money, health items and ammunition.
+= 바꿀 수 있는 값: 돈, 회복 아이템, 탄약.

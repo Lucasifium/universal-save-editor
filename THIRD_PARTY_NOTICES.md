@@ -638,6 +638,10 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [scrapmechanicSavEdit (Scrap Mechanic container layout)](https://github.com/adamvirtualspace-lab/scrapmechanicSavEdit) | adamvirtualspace-lab | MIT |
 | [SMSurvivalCustom (Scrap Mechanic item ids and names)](https://github.com/Namelessys/SMSurvivalCustom) | Namelessys | MIT |
 | [nfsc-save-editor (Need for Speed: Carbon save layout)](https://github.com/Starladdey/nfsc-save-editor) | Starladdey | MIT |
+| [blursave-editor (Blur save layout and event list)](https://github.com/ZR1Legend/blursave-editor) | ZR1Legend | MIT |
+| [dispersing (The Summoning save layout)](https://github.com/matthewturk/dispersing) | Matthew Turk | BSD-3-Clause |
+| [RFGM.Formats (Red Faction: Guerrilla save layout and check)](https://github.com/rfg-modding/RFGM.Formats) | Rfg Modding Team | MIT |
+| [RFGR.SaveEditor (Red Faction: Guerrilla weapon and sector names)](https://github.com/rfg-modding/RFGR.SaveEditor) | arrowsv | MIT |
 | [EverwindSaveEditor (Everwind save layout)](https://github.com/matziq/EverwindSaveEditor) | matziq | MIT |
 | [tor-reborn-save-editor (Tactics Ogre: Reborn save layout, and its class, item and equipment names, ported)](https://github.com/ztousignant88/tor-reborn-save-editor) | ztousignant88 | GPL-3.0 |
 | [Gibbed.Reborn (Tactics Ogre: Reborn class, item and equipment names)](https://github.com/gibbed/Gibbed.Reborn) | Rick (gibbed) | zlib |

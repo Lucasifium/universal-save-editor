@@ -82987,3 +82987,141 @@ Pistol ammunition
 
 GRD
 = GRD
+
+Parker
+= Parker
+
+Badlands
+= Badlands
+
+Oasis
+= Oasis
+
+Free Fire Zone
+= Free Fire Zone
+
+Eos
+= Eos
+
+Mount Vogel
+= Mount Vogel
+
+Mariner Valley
+= Mariner Valley
+
+Game screen: salvage, ammunition, difficulty, EDF control of each sector and morale
+= Spielansicht: Bergungsgut, Munition, Schwierigkeit, EDF-Kontrolle jedes Sektors, Moral
+
+You can change the salvage, ammunition, difficulty, EDF control of each sector and morale.
+= Änderbar sind: Bergungsgut, Munition, Schwierigkeit, EDF-Kontrolle jedes Sektors, Moral.
+
+Ore mined
+= Abgebautes Erz
+
+Supply crates destroyed
+= Zerstörte Vorratskisten
+
+EDF control
+= EDF-Kontrolle
+
+Sectors
+= Sektoren
+
+Ammunition 1
+= Munition 1
+
+Ammunition 2
+= Munition 2
+
+Ammunition 3
+= Munition 3
+
+Game screen: money and skill points
+= Spielansicht: Geld, Fertigkeitspunkte
+
+You can change the money and skill points.
+= Änderbar sind: Geld, Fertigkeitspunkte.
+
+Game screen: fans and career events
+= Spielansicht: Fans, Karriere-Ereignisse
+
+You can change the fans and career events.
+= Änderbar sind: Fans, Karriere-Ereignisse.
+
+Fan run
+= Fan-Lauf
+
+Fan level
+= Fan-Level
+
+Moth
+= Moth
+
+Engine damage
+= Triebwerksschaden
+
+Structure damage
+= Strukturschaden
+
+Computer damage
+= Computerschaden
+
+Power damage
+= Energieschaden
+
+Weapons damage
+= Waffenschaden
+
+Styles unlocked
+= Freigeschaltete Stile
+
+Bikes unlocked
+= Freigeschaltete Räder
+
+Play time (milliseconds)
+= Spielzeit (Millisekunden)
+
+Game screen: money and your moth's shields and damage
+= Spielansicht: Geld, Schilde und Schäden deiner Moth
+
+You can change the money and your moth's shields and damage.
+= Änderbar sind: Geld, Schilde und Schäden deiner Moth.
+
+Game screen: riders, levels, styles and bikes unlocked and best scores
+= Spielansicht: freigeschaltete Fahrer, Level, Stile und Räder, Bestwerte
+
+You can change the riders, levels, styles and bikes unlocked and best scores.
+= Änderbar sind: freigeschaltete Fahrer, Level, Stile und Räder, Bestwerte.
+
+Game screen: difficulty, play time and times saved
+= Spielansicht: Schwierigkeit, Spielzeit, Anzahl der Speicherungen
+
+You can change the difficulty, play time and times saved.
+= Änderbar sind: Schwierigkeit, Spielzeit, Anzahl der Speicherungen.
+
+Game screen: the character's level, health and magic points, attributes and skill levels
+= Spielansicht: Level, Gesundheit und Magiepunkte des Charakters, Attribute, Fertigkeitsstufen
+
+You can change the the character's level, health and magic points, attributes and skill levels.
+= Änderbar sind: Level, Gesundheit und Magiepunkte des Charakters, Attribute, Fertigkeitsstufen.
+
+Max magic points
+= Max. Magiepunkte
+
+Full
+= Voll
+
+Wizardry
+= Hexerei
+
+Projectile
+= Fernwaffen
+
+Long-edged
+= Lange Klingen
+
+Game screen: money, health items and ammunition
+= Spielansicht: Geld, Heilmittel, Munition
+
+You can change the money, health items and ammunition.
+= Änderbar sind: Geld, Heilmittel, Munition.

@@ -82987,3 +82987,141 @@ Pistol ammunition
 
 GRD
 = GRD
+
+Parker
+= Parker
+
+Badlands
+= Badlands
+
+Oasis
+= Oasis
+
+Free Fire Zone
+= Free Fire Zone
+
+Eos
+= Eos
+
+Mount Vogel
+= Mount Vogel
+
+Mariner Valley
+= Mariner Valley
+
+Game screen: salvage, ammunition, difficulty, EDF control of each sector and morale
+= Ekran gry: złom, amunicja, poziom trudności, kontrola EDF w każdym sektorze, morale
+
+You can change the salvage, ammunition, difficulty, EDF control of each sector and morale.
+= Można zmienić: złom, amunicja, poziom trudności, kontrola EDF w każdym sektorze, morale.
+
+Ore mined
+= Wydobyta ruda
+
+Supply crates destroyed
+= Zniszczone skrzynie z zaopatrzeniem
+
+EDF control
+= Kontrola EDF
+
+Sectors
+= Sektory
+
+Ammunition 1
+= Amunicja 1
+
+Ammunition 2
+= Amunicja 2
+
+Ammunition 3
+= Amunicja 3
+
+Game screen: money and skill points
+= Ekran gry: pieniądze, punkty umiejętności
+
+You can change the money and skill points.
+= Można zmienić: pieniądze, punkty umiejętności.
+
+Game screen: fans and career events
+= Ekran gry: fani, wydarzenia kariery
+
+You can change the fans and career events.
+= Można zmienić: fani, wydarzenia kariery.
+
+Fan run
+= Bieg fanów
+
+Fan level
+= Poziom fanów
+
+Moth
+= Ćma
+
+Engine damage
+= Uszkodzenie silnika
+
+Structure damage
+= Uszkodzenie konstrukcji
+
+Computer damage
+= Uszkodzenie komputera
+
+Power damage
+= Uszkodzenie zasilania
+
+Weapons damage
+= Uszkodzenie broni
+
+Styles unlocked
+= Odblokowane style
+
+Bikes unlocked
+= Odblokowane rowery
+
+Play time (milliseconds)
+= Czas gry (milisekundy)
+
+Game screen: money and your moth's shields and damage
+= Ekran gry: pieniądze, osłony i uszkodzenia twojej ćmy
+
+You can change the money and your moth's shields and damage.
+= Można zmienić: pieniądze, osłony i uszkodzenia twojej ćmy.
+
+Game screen: riders, levels, styles and bikes unlocked and best scores
+= Ekran gry: odblokowani zawodnicy, poziomy, style i rowery, najlepsze wyniki
+
+You can change the riders, levels, styles and bikes unlocked and best scores.
+= Można zmienić: odblokowani zawodnicy, poziomy, style i rowery, najlepsze wyniki.
+
+Game screen: difficulty, play time and times saved
+= Ekran gry: poziom trudności, czas gry, liczba zapisów
+
+You can change the difficulty, play time and times saved.
+= Można zmienić: poziom trudności, czas gry, liczba zapisów.
+
+Game screen: the character's level, health and magic points, attributes and skill levels
+= Ekran gry: poziom, zdrowie i punkty magii postaci, atrybuty, poziomy umiejętności
+
+You can change the the character's level, health and magic points, attributes and skill levels.
+= Można zmienić: poziom, zdrowie i punkty magii postaci, atrybuty, poziomy umiejętności.
+
+Max magic points
+= Maks. punkty magii
+
+Full
+= Pełne
+
+Wizardry
+= Czarnoksięstwo
+
+Projectile
+= Broń miotana
+
+Long-edged
+= Długie ostrza
+
+Game screen: money, health items and ammunition
+= Ekran gry: pieniądze, przedmioty leczące, amunicja
+
+You can change the money, health items and ammunition.
+= Można zmienić: pieniądze, przedmioty leczące, amunicja.

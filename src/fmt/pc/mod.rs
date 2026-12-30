@@ -68,6 +68,10 @@ mod privateer;
 mod rage;
 mod raptor;
 mod raven_shield;
+mod blur;
+mod hardwar;
+mod red_faction_guerrilla;
+mod the_summoning;
 mod rise_of_the_triad;
 mod river_city_ransom;
 mod sanguo_lizhi_zhuan_2;
@@ -152,6 +156,10 @@ pub const READERS: &[Format] = &[
     (privateer::looks, privateer::parse),
     (rage::looks, rage::parse),
     (raven_shield::looks, raven_shield::parse),
+    (blur::looks, blur::parse),
+    (hardwar::looks, hardwar::parse),
+    (red_faction_guerrilla::looks, red_faction_guerrilla::parse),
+    (the_summoning::looks, the_summoning::parse),
     (rise_of_the_triad::looks, rise_of_the_triad::parse),
     (river_city_ransom::looks, river_city_ransom::parse),
     (sanguo_lizhi_zhuan_2::looks, sanguo_lizhi_zhuan_2::parse),

@@ -1,16 +1,21 @@
 //! Tomb Raider: The Angel of Darkness (PlayStation 2): one save per file, packed as the Unix
 //! `compress` program does it (12 bits), with the packed length in the last four bytes.
+//! The PC game's `<slot>.TRAODSG` holds the same after a head of its own, and what was in memory after it.
 //!
 //! The file always has the same length, so what an older and longer save left behind the packed
 //! part stays there.
 
-use super::bytes::u32_at;
+use super::bytes::{u16_at, u32_at};
 use super::fields::{Builder, Checksum, Kind};
 use crate::i18n::tx;
 use crate::tree::TreeDoc;
 use std::collections::HashMap;
 
 pub const KIND: &str = "Tomb Raider: The Angel of Darkness save";
+const PC_KIND: &str = "Tomb Raider: The Angel of Darkness PC save";
+const PC_MARK: &[u8] = b"TOMB\x03\0\0\0";
+const PC_HEAD: usize = 0x124;
+const PC_SIZE: usize = 205_092;
 const FILE: usize = 0x8000;
 const START: [u8; 3] = [0x1F, 0x9D, 0x8C];
 const BITS: usize = 12;
@@ -144,19 +149,80 @@ fn packed(d: &[u8]) -> Option<&[u8]> {
     d[..FILE - 4].get(..u32_at(d, FILE - 4)? as usize)
 }
 
-fn put_back(outer: &[u8], inner: &[u8]) -> Vec<u8> {
+fn put_at(outer: &[u8], head: usize, inner: &[u8]) -> Vec<u8> {
     let new = pack(inner);
     // Nothing is saved when it doesn't fit.
     if new.len() > FILE - 4 {
         return vec![];
     }
     let mut out = outer.to_vec();
-    out[..new.len()].copy_from_slice(&new);
-    out[FILE - 4..].copy_from_slice(&(new.len() as u32).to_le_bytes());
+    out[head..head + new.len()].copy_from_slice(&new);
+    out[head + FILE - 4..head + FILE].copy_from_slice(&(new.len() as u32).to_le_bytes());
     out
 }
 
+fn put_back(outer: &[u8], inner: &[u8]) -> Vec<u8> {
+    put_at(outer, 0, inner)
+}
+
+fn put_back_pc(outer: &[u8], inner: &[u8]) -> Vec<u8> {
+    put_at(outer, PC_HEAD, inner)
+}
+
+/// The number, kind and quantity of each item, 10 bytes in all.
+const ITEM: usize = 10;
+/// What Kurtis carries always starts with these two: the Boran X and its ammunition.
+const KURTIS: [[u8; 6]; 2] = [[0x64, 2, 3, 0, 0, 0], [0x65, 2, 7, 0, 0, 0]];
+/// The most of one item that TRR SaveMaster allows.
+const MOST: i64 = 99_999;
+/// Medicine and ammunition. The rest are weapons and things for one place in the story.
+const NAMES: &[(u16, &str)] = &[
+    (0x91, "Poison Antidote"),
+    (0x92, "Health Pills"),
+    (0x94, "Chocolate Bar"),
+    (0x95, "Large Health Pack"),
+    (0x96, "Health Bandages"),
+    (0x206, "Small Medipack"),
+    (0x10D, "Scorpion X ammo"),
+    (0x10F, "Dart SS ammo"),
+    (0x11A, "Desert Ranger ammo"),
+    (0x11C, "MV9 ammo"),
+    (0x11E, "Rigg 09 ammo"),
+    (0x122, "Vector-R35 ammo"),
+    (0x127, "V-Packer ammo"),
+    (0x12A, "Viper SMG ammo"),
+    (0x12C, "Mag Vega ammo"),
+    (0x1A9, "K2 Impactor ammo"),
+    (0x265, "Boran X ammo"),
+];
+
+fn item(d: &[u8], at: usize) -> Option<(u16, i32)> {
+    let (id, kind, many) = (u16_at(d, at)?, u32_at(d, at + 2)? as i32, u32_at(d, at + 6)? as i32);
+    ((1..0x400).contains(&id) && (-1..16).contains(&kind) && many >= -1).then_some((id, many))
+}
+
+/// Where the items of Lara and Kurtis start, and how many there are. The lists follow the state of
+/// the level, whose length is not known, and each has its number of items before it.
+fn items(d: &[u8]) -> Option<[(usize, usize); 2]> {
+    let kurtis = d.windows(ITEM + 6).rposition(|w| w.starts_with(&KURTIS[0]) && w[ITEM..] == KURTIS[1])?;
+    let count = |at: usize| Some(usize::from(*d.get(at.checked_sub(1)?)?));
+    let many = count(kurtis)?;
+    if !(0..many).all(|i| item(d, kurtis + i * ITEM).is_some()) {
+        return None;
+    }
+    // An empty list and one that ends with a zero look alike, so the longest one counts.
+    let lara = (1..=255)
+        .map(|n| (n, (kurtis - 1).checked_sub(n * ITEM)))
+        .map_while(|(n, at)| Some((n, at.filter(|at| item(d, *at).is_some())?)))
+        .filter(|(n, at)| count(*at) == Some(*n))
+        .last();
+    Some([lara.map_or((kurtis - 1, 0), |(n, at)| (at, n)), (kurtis, many)])
+}
+
 pub fn parse(d: &[u8]) -> Option<TreeDoc> {
+    if d.len() == PC_SIZE && d.starts_with(PC_MARK) {
+        return parse_pc(d);
+    }
     let packed = packed(d)?;
     let plain = unpack(packed)?;
     // The values that never change at the start of a save, and the packing has to be the game's own.
@@ -171,6 +237,34 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
         b.info(&["Lara", "Money"], u32_at(&plain, MONEY)?);
     }
     Some(b.finish(KIND, Checksum::None).with_note(tx("Close the emulator first.")))
+}
+
+fn parse_pc(d: &[u8]) -> Option<TreeDoc> {
+    let packed = packed(&d[PC_HEAD..PC_HEAD + FILE])?;
+    let plain = unpack(packed)?;
+    if plain.get(5..9)? != [0, 100, 100, 100] || pack(&plain) != packed {
+        return None;
+    }
+    let mut b = Builder::new(&plain);
+    b.inside(d, put_back_pc);
+    if packed.len() + SPARE <= FILE - 4 {
+        b.ranged(&["Lara", "Money"], MONEY, Kind::I32, 0, 99_999_999);
+        let lists = items(&plain).unwrap_or_default();
+        let mut row = 0;
+        for (who, (at, many)) in ["Lara", "Kurtis"].into_iter().zip(lists) {
+            for at in (0..many).map(|i| at + i * ITEM) {
+                let Some((name, has)) = item(&plain, at).and_then(|(id, has)| Some((NAMES.iter().find(|n| n.0 == id)?.1, has))) else { continue };
+                row += 1;
+                let key = format!("{row:02}");
+                b.info(&["Items", &key, "Owner"], who);
+                b.info(&["Items", &key, "Item"], name);
+                b.ranged(&["Items", &key, "Quantity"], at + 6, Kind::I32, 0, MOST.max(has.into()));
+            }
+        }
+    } else {
+        b.info(&["Lara", "Money"], u32_at(&plain, MONEY)?);
+    }
+    Some(b.finish(PC_KIND, Checksum::None))
 }
 
 #[cfg(test)]
@@ -239,5 +333,25 @@ mod tests {
         zeros[..3].copy_from_slice(&START);
         assert!(parse(&zeros).is_none());
         crate::edit_fuzz::edits_hold(KIND, &good, 30);
+    }
+
+    #[test]
+    fn a_pc_save_lists_what_both_carry() {
+        let mut p = plain(20_000);
+        let entry = |id: u16, kind: i32, many: i32| [&id.to_le_bytes()[..], &kind.to_le_bytes(), &many.to_le_bytes()].concat();
+        p.extend([vec![3], entry(0x11B, 3, 1), entry(0x95, 4, 2), entry(0x167, -1, 1)].concat());
+        p.extend([vec![3], entry(0x264, 3, 1), entry(0x265, 7, 10), entry(0x3B, 2, 1)].concat());
+        p.extend([0; 14]);
+        let mut d = vec![0; PC_SIZE];
+        d[..8].copy_from_slice(PC_MARK);
+        d[PC_HEAD..PC_HEAD + FILE].copy_from_slice(&file(&p));
+        let mut doc = parse(&d).unwrap();
+        assert_eq!(doc.to_bytes().unwrap(), d);
+        assert_eq!(doc.view["Items"]["01"], serde_json::json!({"Owner": "Lara", "Item": "Large Health Pack", "Quantity": 2}));
+        doc.set("/Items/02/Quantity", 99.into()).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert_eq!(out.len(), PC_SIZE);
+        assert_eq!(parse(&out).unwrap().view["Items"]["02"]["Quantity"], 99);
+        crate::edit_fuzz::edits_hold(PC_KIND, &d, 30);
     }
 }

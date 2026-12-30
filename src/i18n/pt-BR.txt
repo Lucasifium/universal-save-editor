@@ -82986,3 +82986,141 @@ Pistol ammunition
 
 GRD
 = GRD
+
+Parker
+= Parker
+
+Badlands
+= Badlands
+
+Oasis
+= Oasis
+
+Free Fire Zone
+= Free Fire Zone
+
+Eos
+= Eos
+
+Mount Vogel
+= Mount Vogel
+
+Mariner Valley
+= Mariner Valley
+
+Game screen: salvage, ammunition, difficulty, EDF control of each sector and morale
+= Tela do jogo: sucata, munição, dificuldade, controle da EDF em cada setor, moral
+
+You can change the salvage, ammunition, difficulty, EDF control of each sector and morale.
+= Dá para alterar: sucata, munição, dificuldade, controle da EDF em cada setor, moral.
+
+Ore mined
+= Minério extraído
+
+Supply crates destroyed
+= Caixas de suprimentos destruídas
+
+EDF control
+= Controle da EDF
+
+Sectors
+= Setores
+
+Ammunition 1
+= Munição 1
+
+Ammunition 2
+= Munição 2
+
+Ammunition 3
+= Munição 3
+
+Game screen: money and skill points
+= Tela do jogo: dinheiro, pontos de habilidade
+
+You can change the money and skill points.
+= Dá para alterar: dinheiro, pontos de habilidade.
+
+Game screen: fans and career events
+= Tela do jogo: fãs, eventos da carreira
+
+You can change the fans and career events.
+= Dá para alterar: fãs, eventos da carreira.
+
+Fan run
+= Corrida dos fãs
+
+Fan level
+= Nível de fãs
+
+Moth
+= Moth
+
+Engine damage
+= Dano do motor
+
+Structure damage
+= Dano da estrutura
+
+Computer damage
+= Dano do computador
+
+Power damage
+= Dano da energia
+
+Weapons damage
+= Dano das armas
+
+Styles unlocked
+= Estilos desbloqueados
+
+Bikes unlocked
+= Bikes desbloqueadas
+
+Play time (milliseconds)
+= Tempo de jogo (milissegundos)
+
+Game screen: money and your moth's shields and damage
+= Tela do jogo: dinheiro, escudos e danos da sua moth
+
+You can change the money and your moth's shields and damage.
+= Dá para alterar: dinheiro, escudos e danos da sua moth.
+
+Game screen: riders, levels, styles and bikes unlocked and best scores
+= Tela do jogo: pilotos, fases, estilos e bikes desbloqueados, melhores pontuações
+
+You can change the riders, levels, styles and bikes unlocked and best scores.
+= Dá para alterar: pilotos, fases, estilos e bikes desbloqueados, melhores pontuações.
+
+Game screen: difficulty, play time and times saved
+= Tela do jogo: dificuldade, tempo de jogo, vezes salvas
+
+You can change the difficulty, play time and times saved.
+= Dá para alterar: dificuldade, tempo de jogo, vezes salvas.
+
+Game screen: the character's level, health and magic points, attributes and skill levels
+= Tela do jogo: nível, saúde e pontos de magia do personagem, atributos, níveis das habilidades
+
+You can change the the character's level, health and magic points, attributes and skill levels.
+= Dá para alterar: nível, saúde e pontos de magia do personagem, atributos, níveis das habilidades.
+
+Max magic points
+= Pontos de magia máx.
+
+Full
+= Cheio
+
+Wizardry
+= Feitiçaria
+
+Projectile
+= Projéteis
+
+Long-edged
+= Lâminas longas
+
+Game screen: money, health items and ammunition
+= Tela do jogo: dinheiro, itens de cura, munição
+
+You can change the money, health items and ammunition.
+= Dá para alterar: dinheiro, itens de cura, munição.

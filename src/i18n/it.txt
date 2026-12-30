@@ -82989,3 +82989,141 @@ Pistol ammunition
 
 GRD
 = GRD
+
+Parker
+= Parker
+
+Badlands
+= Badlands
+
+Oasis
+= Oasis
+
+Free Fire Zone
+= Free Fire Zone
+
+Eos
+= Eos
+
+Mount Vogel
+= Mount Vogel
+
+Mariner Valley
+= Mariner Valley
+
+Game screen: salvage, ammunition, difficulty, EDF control of each sector and morale
+= Schermata di gioco: rottami, munizioni, difficoltà, controllo dell’EDF in ogni settore, morale
+
+You can change the salvage, ammunition, difficulty, EDF control of each sector and morale.
+= Modificabili: rottami, munizioni, difficoltà, controllo dell’EDF in ogni settore, morale.
+
+Ore mined
+= Minerale estratto
+
+Supply crates destroyed
+= Casse di rifornimenti distrutte
+
+EDF control
+= Controllo dell’EDF
+
+Sectors
+= Settori
+
+Ammunition 1
+= Munizioni 1
+
+Ammunition 2
+= Munizioni 2
+
+Ammunition 3
+= Munizioni 3
+
+Game screen: money and skill points
+= Schermata di gioco: denaro, punti abilità
+
+You can change the money and skill points.
+= Modificabili: denaro, punti abilità.
+
+Game screen: fans and career events
+= Schermata di gioco: fan, eventi della carriera
+
+You can change the fans and career events.
+= Modificabili: fan, eventi della carriera.
+
+Fan run
+= Corsa dei fan
+
+Fan level
+= Livello fan
+
+Moth
+= Moth
+
+Engine damage
+= Danni al motore
+
+Structure damage
+= Danni alla struttura
+
+Computer damage
+= Danni al computer
+
+Power damage
+= Danni all’energia
+
+Weapons damage
+= Danni alle armi
+
+Styles unlocked
+= Stili sbloccati
+
+Bikes unlocked
+= Bici sbloccate
+
+Play time (milliseconds)
+= Tempo di gioco (millisecondi)
+
+Game screen: money and your moth's shields and damage
+= Schermata di gioco: denaro, scudi e danni della tua moth
+
+You can change the money and your moth's shields and damage.
+= Modificabili: denaro, scudi e danni della tua moth.
+
+Game screen: riders, levels, styles and bikes unlocked and best scores
+= Schermata di gioco: rider, livelli, stili e bici sbloccati, punteggi migliori
+
+You can change the riders, levels, styles and bikes unlocked and best scores.
+= Modificabili: rider, livelli, stili e bici sbloccati, punteggi migliori.
+
+Game screen: difficulty, play time and times saved
+= Schermata di gioco: difficoltà, tempo di gioco, numero di salvataggi
+
+You can change the difficulty, play time and times saved.
+= Modificabili: difficoltà, tempo di gioco, numero di salvataggi.
+
+Game screen: the character's level, health and magic points, attributes and skill levels
+= Schermata di gioco: livello, salute e punti magia del personaggio, attributi, livelli delle abilità
+
+You can change the the character's level, health and magic points, attributes and skill levels.
+= Modificabili: livello, salute e punti magia del personaggio, attributi, livelli delle abilità.
+
+Max magic points
+= Punti magia max
+
+Full
+= Pieno
+
+Wizardry
+= Magia
+
+Projectile
+= Proiettili
+
+Long-edged
+= Lame lunghe
+
+Game screen: money, health items and ammunition
+= Schermata di gioco: denaro, oggetti curativi, munizioni
+
+You can change the money, health items and ammunition.
+= Modificabili: denaro, oggetti curativi, munizioni.

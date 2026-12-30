@@ -1,0 +1,35 @@
+name = "Red Faction: Guerrilla"
+tab = "Player"
+accent = [190, 80, 40]
+kind = "Red Faction: Guerrilla save"
+markers = ["/Player/Salvage"]
+subtitle = "You can change the salvage, ammunition, difficulty, EDF control of each sector and morale."
+
+[[sections]]
+title = "Player"
+rows = [
+    ["Salvage", "/Player/Salvage"],
+    ["Difficulty", "/Player/Difficulty"],
+    ["Ore mined", "/Player/Ore mined"],
+    ["Supply crates destroyed", "/Player/Supply crates destroyed"],
+    ["Hour", "/Player/Hour"],
+    ["Minute", "/Player/Minute"],
+]
+
+[[tables]]
+title = "Weapons"
+path = "/Weapons"
+name = []
+cols = [
+    ["Weapon", "/Weapon"],
+    ["Ammunition", "/Ammunition"],
+]
+
+[[tables]]
+title = "Sectors"
+path = "/Districts"
+name = []
+cols = [
+    ["EDF control", "/Control"],
+    ["Morale", "/Morale"],
+]

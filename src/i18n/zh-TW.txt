@@ -82984,3 +82984,141 @@ Pistol ammunition
 
 GRD
 = GRD
+
+Parker
+= Parker
+
+Badlands
+= Badlands
+
+Oasis
+= Oasis
+
+Free Fire Zone
+= Free Fire Zone
+
+Eos
+= Eos
+
+Mount Vogel
+= Mount Vogel
+
+Mariner Valley
+= Mariner Valley
+
+Game screen: salvage, ammunition, difficulty, EDF control of each sector and morale
+= 遊戲畫面：廢料、彈藥、難度、各區域的EDF控制度、士氣
+
+You can change the salvage, ammunition, difficulty, EDF control of each sector and morale.
+= 可以修改：廢料、彈藥、難度、各區域的EDF控制度、士氣。
+
+Ore mined
+= 已開採礦石
+
+Supply crates destroyed
+= 已摧毀的補給箱
+
+EDF control
+= EDF控制度
+
+Sectors
+= 區域
+
+Ammunition 1
+= 彈藥 1
+
+Ammunition 2
+= 彈藥 2
+
+Ammunition 3
+= 彈藥 3
+
+Game screen: money and skill points
+= 遊戲畫面：金錢、技能點
+
+You can change the money and skill points.
+= 可以修改：金錢、技能點。
+
+Game screen: fans and career events
+= 遊戲畫面：粉絲、生涯賽事
+
+You can change the fans and career events.
+= 可以修改：粉絲、生涯賽事。
+
+Fan run
+= 粉絲挑戰
+
+Fan level
+= 粉絲等級
+
+Moth
+= 飛蛾機
+
+Engine damage
+= 引擎損傷
+
+Structure damage
+= 結構損傷
+
+Computer damage
+= 電腦損傷
+
+Power damage
+= 動力損傷
+
+Weapons damage
+= 武器損傷
+
+Styles unlocked
+= 已解鎖造型
+
+Bikes unlocked
+= 已解鎖單車
+
+Play time (milliseconds)
+= 遊戲時間（毫秒）
+
+Game screen: money and your moth's shields and damage
+= 遊戲畫面：金錢、飛蛾機的護盾和損傷
+
+You can change the money and your moth's shields and damage.
+= 可以修改：金錢、飛蛾機的護盾和損傷。
+
+Game screen: riders, levels, styles and bikes unlocked and best scores
+= 遊戲畫面：已解鎖的車手、關卡、造型和單車、最高分
+
+You can change the riders, levels, styles and bikes unlocked and best scores.
+= 可以修改：已解鎖的車手、關卡、造型和單車、最高分。
+
+Game screen: difficulty, play time and times saved
+= 遊戲畫面：難度、遊戲時間、存檔次數
+
+You can change the difficulty, play time and times saved.
+= 可以修改：難度、遊戲時間、存檔次數。
+
+Game screen: the character's level, health and magic points, attributes and skill levels
+= 遊戲畫面：角色的等級、生命和魔法點、屬性、技能等級
+
+You can change the the character's level, health and magic points, attributes and skill levels.
+= 可以修改：角色的等級、生命和魔法點、屬性、技能等級。
+
+Max magic points
+= 最大魔法點
+
+Full
+= 完整值
+
+Wizardry
+= 巫術
+
+Projectile
+= 投射武器
+
+Long-edged
+= 長刃
+
+Game screen: money, health items and ammunition
+= 遊戲畫面：金錢、治療物品、彈藥
+
+You can change the money, health items and ammunition.
+= 可以修改：金錢、治療物品、彈藥。
