@@ -1824,7 +1824,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>T</strong> (229)</summary>
+<summary><strong>T</strong> (230)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2049,6 +2049,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | TUNIC | *Fox*: money, flasks, berries, bombs, keys and offerings, weapons and tools, upgrade levels and hero relics, every card and the slots for them, golden trophies and the pages of the manual. |
 | Tunnet | *Network*: your credits. |
 | Turok: Dinosaur Hunter | *Turok*: lives, life force, all ammunition and the weapons you own, from saves of the 2015 remaster. |
+| Turok: Dinosaur Hunter | *Turok* (N64 emulator Controller Pak `.mpk`, `.srm` or `.n64` saves): lives, life force, ammo and weapons. |
 | Twine games (SugarCube) | *Story*: the numbers, flags, texts and lists of the moment you saved, with a filter. Opens saves exported to disk from the game's own menu. |
 | Twisted Tower | *Player*: coins, snacks, grenades, health and ammo, from `Slot1.Bundle.save`. |
 | Two Point Campus | *Campus*: money, loans, salaries, and the energy and happiness of everyone on campus. *Career* (`career.csav`): Kudosh. |
@@ -2717,7 +2718,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>N64</strong> (40)</summary>
+<summary><strong>N64</strong> (39)</summary>
 
 | Game | Screen |
 |---|---|
@@ -2756,7 +2757,6 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | The Legend of Zelda: Majora's Mask | *Majora* (N64 `.fla` or `.srm` and GameCube `.gci` saves): per slot rupees and wallet, health, heart pieces, magic, double defense, the sword, shield, quiver and bomb bag with all ammunition, every item, mask, song and boss remains, each temple's stray fairies, keys, map, compass and boss key, and the owl statues. The Bombers' Notebook and other events are in the Tree. |
 | The Legend of Zelda: Ocarina of Time | *Link* (N64 `.sra` or `.srm` and GameCube `.gci` saves): per file health, magic, rupees, equipment, every item with ammunition and upgrades, songs, medallions, stones and each dungeon's map, compass and boss key. All other flags are in the Tree. |
 | Turok 3: Shadow of Oblivion | *Turok* (N64 emulator Controller Pak `.mpk`, `.srm` or `.n64` saves): health, life force, ammo and weapons. |
-| Turok: Dinosaur Hunter | *Turok* (N64 emulator Controller Pak `.mpk`, `.srm` or `.n64` saves): lives, life force, ammo and weapons. |
 | WCW/nWo Revenge | *Wrestlers*: every wrestler's name and ring name, for each of the four outfits. |
 | WWF No Mercy | *Wrestlers*: the names and ring names of the created wrestlers on a Controller Pak, for each of their four outfits. |
 | WWF WrestleMania 2000 | *Wrestlers*: every wrestler's name and ring name, for each of the four outfits. |
