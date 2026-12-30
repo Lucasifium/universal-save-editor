@@ -1,0 +1,165 @@
+name = "Cooking Academy 2: World Cuisine"
+tab = "Recipes"
+accent = [214, 96, 60]
+kind = "XML"
+markers = ["/profiles/profile", "/**/state/@recipe-grade", "/**/state/@exam-grade"]
+subtitle = '''profiles.xml from C:\ProgramData\Fugazo\Cooking Academy 2. The first profile: its score, and the score and grade of every recipe. Close the game first.'''
+tiles = [
+    ["Score", "/**/state/@score"],
+]
+
+[[tables]]
+title = "America"
+path = "/**/state/category/=?@name=america/recipe"
+name = ["/@name"]
+cols = [
+    ["Score", "/@score"],
+    ["Grade", "/@grade"],
+]
+only = ["bananasfoster", "blt", "corn", "crabcakes", "creamdoughnut", "hotdog", "jambalaya", "teriyakiburger"]
+names = [
+    ["bananasfoster", "Bananas Foster"],
+    ["blt", "BLT"],
+    ["corn", "Corn"],
+    ["crabcakes", "Crab Cakes"],
+    ["creamdoughnut", "Cream Doughnut"],
+    ["hotdog", "Hot Dog"],
+    ["jambalaya", "Jambalaya"],
+    ["teriyakiburger", "Teriyaki Burger"],
+]
+
+[[tables]]
+title = "China"
+path = "/**/state/category/=?@name=china/recipe"
+name = ["/@name"]
+cols = [
+    ["Score", "/@score"],
+    ["Grade", "/@grade"],
+]
+only = ["bbqporkbuns", "crabrangoon", "eggtarts", "fortunecookies", "kungpaochicken", "lettucewraps", "sweetandsourchicken"]
+names = [
+    ["bbqporkbuns", "BBQ Pork Buns"],
+    ["crabrangoon", "Crab Rangoon"],
+    ["eggtarts", "Egg Tarts"],
+    ["fortunecookies", "Fortune Cookies"],
+    ["kungpaochicken", "Kung Pao Chicken"],
+    ["lettucewraps", "Lettuce Wraps"],
+    ["sweetandsourchicken", "Sweet and Sour Chicken"],
+]
+
+[[tables]]
+title = "France"
+path = "/**/state/category/=?@name=france/recipe"
+name = ["/@name"]
+cols = [
+    ["Score", "/@score"],
+    ["Grade", "/@grade"],
+]
+only = ["appletart", "coqauvin", "creampuffs", "croque", "eclair", "souffle", "tomatospinachcrepe"]
+names = [
+    ["appletart", "Apple Tart"],
+    ["coqauvin", "Coq au Vin"],
+    ["creampuffs", "Cream Puffs"],
+    ["croque", "Croque"],
+    ["eclair", "Eclair"],
+    ["souffle", "Souffle"],
+    ["tomatospinachcrepe", "Tomato Spinach Crepe"],
+]
+
+[[tables]]
+title = "India"
+path = "/**/state/category/=?@name=india/recipe"
+name = ["/@name"]
+cols = [
+    ["Score", "/@score"],
+    ["Grade", "/@grade"],
+]
+only = ["butterchicken", "chutney", "kheer", "naan", "poppadom", "saag", "samosas", "tandoori"]
+names = [
+    ["butterchicken", "Butter Chicken"],
+    ["chutney", "Chutney"],
+    ["kheer", "Kheer"],
+    ["naan", "Naan"],
+    ["poppadom", "Poppadom"],
+    ["saag", "Saag"],
+    ["samosas", "Samosas"],
+    ["tandoori", "Tandoori"],
+]
+
+[[tables]]
+title = "Italy"
+path = "/**/state/category/=?@name=italy/recipe"
+name = ["/@name"]
+cols = [
+    ["Score", "/@score"],
+    ["Grade", "/@grade"],
+]
+only = ["calzone", "cannelloni", "eggplantparmesan", "pestochicken", "risotto", "tiramisu", "tortellini"]
+names = [
+    ["calzone", "Calzone"],
+    ["cannelloni", "Cannelloni"],
+    ["eggplantparmesan", "Eggplant Parmesan"],
+    ["pestochicken", "Pesto Chicken"],
+    ["risotto", "Risotto"],
+    ["tiramisu", "Tiramisu"],
+    ["tortellini", "Tortellini"],
+]
+
+[[tables]]
+title = "Japan"
+path = "/**/state/category/=?@name=japan/recipe"
+name = ["/@name"]
+cols = [
+    ["Score", "/@score"],
+    ["Grade", "/@grade"],
+]
+only = ["californiaroll", "chickenkatsu", "mochi", "nigiri", "tamago", "tempura", "tonjiru"]
+names = [
+    ["californiaroll", "California Roll"],
+    ["chickenkatsu", "Chicken Katsu"],
+    ["mochi", "Mochi"],
+    ["nigiri", "Nigiri"],
+    ["tamago", "Tamago"],
+    ["tempura", "Tempura"],
+    ["tonjiru", "Tonjiru"],
+]
+
+[[tables]]
+title = "Mexico"
+path = "/**/state/category/=?@name=mexico/recipe"
+name = ["/@name"]
+cols = [
+    ["Score", "/@score"],
+    ["Grade", "/@grade"],
+]
+only = ["carneasada", "chickencaesar", "chimichanga", "churro", "deepfriedicecream", "flan", "poppers", "tamale"]
+names = [
+    ["carneasada", "Carne Asada"],
+    ["chickencaesar", "Chicken Caesar"],
+    ["chimichanga", "Chimichanga"],
+    ["churro", "Churro"],
+    ["deepfriedicecream", "Deep Fried Ice Cream"],
+    ["flan", "Flan"],
+    ["poppers", "Poppers"],
+    ["tamale", "Tamale"],
+]
+
+[[tables]]
+title = "Thailand"
+path = "/**/state/category/=?@name=thailand/recipe"
+name = ["/@name"]
+cols = [
+    ["Score", "/@score"],
+    ["Grade", "/@grade"],
+]
+only = ["avocado-eggrolls", "chickenpadthai", "chickensatay", "friedbanana", "friedrice", "greencurry", "mangostickyrice", "thaipizza"]
+names = [
+    ["avocado-eggrolls", "Avocado Egg Rolls"],
+    ["chickenpadthai", "Chicken Pad Thai"],
+    ["chickensatay", "Chicken Satay"],
+    ["friedbanana", "Fried Banana"],
+    ["friedrice", "Fried Rice"],
+    ["greencurry", "Green Curry"],
+    ["mangostickyrice", "Mango Sticky Rice"],
+    ["thaipizza", "Thai Pizza"],
+]

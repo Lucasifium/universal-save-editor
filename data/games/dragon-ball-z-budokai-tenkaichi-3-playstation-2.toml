@@ -1,0 +1,23 @@
+name = "Dragon Ball Z: Budokai Tenkaichi 3 (PlayStation 2)"
+tab = "Progress"
+accent = [230, 140, 30]
+kind = "Dragon Ball Z: Budokai Tenkaichi 3 (PlayStation 2) save"
+markers = ["/Zeni"]
+subtitle = "A PlayStation 2 save, on a memory card or exported as a single file. Zeni, and the characters and stages you can pick, counted in the order the save keeps them."
+
+[[sections]]
+title = "Progress"
+rows = [["Zeni", "/Zeni"]]
+
+[[sections]]
+title = "Unlocked"
+rows = [
+    ["Characters 1 to 32", "/Unlocked/Characters 1 to 32"],
+    ["Characters 33 to 64", "/Unlocked/Characters 33 to 64"],
+    ["Characters 65 to 96", "/Unlocked/Characters 65 to 96"],
+    ["Characters 97 to 128", "/Unlocked/Characters 97 to 128"],
+    ["Characters 129 to 160", "/Unlocked/Characters 129 to 160"],
+    ["Character 161", "/Unlocked/Character 161"],
+    ["Stages 1 to 32", "/Unlocked/Stages 1 to 32"],
+    ["Stages 33 to 35", "/Unlocked/Stages 33 to 35"],
+]

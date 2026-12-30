@@ -60611,8 +60611,8 @@ Game screen: gold, experience, attributes, life and mana, spell levels, and the 
 A .sav, .savc, .savh or .savm file made by fheroes2, in %APPDATA%\\fheroes2\\files\\save. Every player's resources, heroes with their skills, armies and artifacts, and the troops in castles. Close the game first.
 = Un archivo .sav, .savc, .savh o .savm creado por fheroes2, en %APPDATA%\fheroes2\files\save. Los recursos de cada jugador, los héroes con sus habilidades, ejércitos y artefactos, y las tropas de los castillos. Cierra primero el juego.
 
-Game screen: every player's gold and resources, and every hero's experience, attributes, spell points, skill levels, army and artifacts, plus castle garrisons and creatures for hire. For saves made with fheroes2
-= Pantalla del juego: el oro y los recursos de cada jugador, y la experiencia, los atributos, los puntos de magia, las habilidades, el ejército y los artefactos de cada héroe, además de las guarniciones de los castillos y las criaturas para reclutar. Para partidas de fheroes2
+Game screen: every player's gold and resources, and every hero's experience, attributes, spell points, skill levels, army and artifacts, plus castle garrisons and creatures for hire. For saves of the original game and of fheroes2
+= Pantalla del juego: el oro y los recursos de cada jugador, y la experiencia, los atributos, los puntos de magia, las habilidades, el ejército y los artefactos de cada héroe, además de las guarniciones de los castillos y las criaturas para reclutar. Para partidas del juego original y de fheroes2
 
 A .sav file from the Save folder of Pharaoh or Pharaoh + Cleopatra. The treasury, your family's savings, taxes, wages, ratings, how the gods feel, and the goods in granaries and storage yards. Close the game first.
 = Un archivo .sav de la carpeta Save de Pharaoh o Pharaoh + Cleopatra. El tesoro, los ahorros de tu familia, impuestos, salarios, valoraciones, el ánimo de los dioses y las mercancías de graneros y almacenes. Cierra primero el juego.
@@ -60740,8 +60740,8 @@ SaveSlot<number>.sav from %LOCALAPPDATA%\Kena\Saved\SaveGames. Crystals, Rot, he
 Game screen: crystals, Rot, health upgrades, abilities and hats
 = Pantalla del juego: cristales, Rot, mejoras de salud, habilidades y sombreros
 
-.sav, .savc (campaign), .savh (hot seat), .savm
-= .sav, .savc (campaña), .savh (turnos en el mismo equipo), .savm
+.sav, .savc (campaign), .savh (hot seat), .savm; <name>.GM1, .GMC (campaign), .GX1, .GXC
+= .sav, .savc (campaña), .savh (turnos en el mismo equipo), .savm; <name>.GM1, .GMC (campaña), .GX1, .GXC
 
 A .sav file from the Save folder of Emperor: Rise of the Middle Kingdom. Set how much money the treasury holds. Close the game first.
 = Un archivo .sav de la carpeta Save de Emperor: Rise of the Middle Kingdom. Elige cuánto dinero hay en el tesoro. Cierra primero el juego.
@@ -82797,3 +82797,339 @@ Sled
 
 Mirror
 = Espejo
+
+This save has a checksum from the game that the editor can't work out again, so it opens for viewing only.
+= Esta partida tiene una suma de comprobación del juego que el editor no puede volver a calcular, así que solo se puede ver.
+
+Close the game first. Cash is in cents (500000 is $5,000).
+= Cierra primero el juego. El efectivo está en centavos (500000 es $5.000).
+
+Game screen: gold and Ancient Souls
+= Pantalla del juego: oro y almas antiguas
+
+Ancient Souls
+= Almas antiguas
+
+PKSave_PlayerCore_N.sav. Your gold and Ancient Souls. The save's hash is written again. Close the game first.
+= PKSave_PlayerCore_N.sav. Tu oro y tus almas antiguas. El hash de la partida se vuelve a escribir. Cierra primero el juego.
+
+Game screen: cash (in cents)
+= Pantalla del juego: efectivo (en centavos)
+
+srgsave_NN.srgs_pc in the Steam remote folder. Your cash, kept in cents. Close the game first.
+= srgsave_NN.srgs_pc en la carpeta remote de Steam. Tu efectivo, guardado en centavos. Cierra primero el juego.
+
+Game screen: gold, fluxite, artifacts, energy, tickets and creatures
+= Pantalla del juego: oro, fluxita, artefactos, energía, boletos y criaturas
+
+A .save file from %APPDATA%\\sandustry\\saves. Gold, fluxite, artifacts, energy and creatures. The list of saves in the menu shows the new amounts too. Close the game first.
+= Un archivo .save de %APPDATA%\\sandustry\\saves. Oro, fluxita, artefactos, energía y criaturas. La lista de partidas del menú también muestra las nuevas cantidades. Cierra primero el juego.
+
+Fluxite
+= Fluxita
+
+Lumlings
+= Lumlings
+
+Shinelets
+= Shinelets
+
+Game screen: gold, experience, health and stamina
+= Pantalla del juego: oro, experiencia, salud y aguante
+
+globalgamestate.lua from Documents\\My Games\\Beltion\\Saves. Gold, experience, health and stamina. Close the game first.
+= globalgamestate.lua de Documentos\\My Games\\Beltion\\Saves. Oro, experiencia, salud y aguante. Cierra primero el juego.
+
+Unspent experience
+= Experiencia sin gastar
+
+Game screen: score, stars and hints
+= Pantalla del juego: puntuación, estrellas y pistas
+
+1.tbl, 2.tbl and so on, one file for each player. Score, stars and hints. Close the game first.
+= 1.tbl, 2.tbl, etc., un archivo por jugador. Puntuación, estrellas y pistas. Cierra primero el juego.
+
+Hints
+= Pistas
+
+Game screen: Haze, level and items
+= Pantalla del juego: Haze, nivel y objetos
+
+GameData_Slot0v011.sav from %LOCALAPPDATA%\\CodeVein\\Saved\\SaveGames. Haze, level and the materials, valuables and supplies you carry, under the game's own item codes. The menu shows the old level until you save in the game. Close the game first.
+= GameData_Slot0v011.sav de %LOCALAPPDATA%\\CodeVein\\Saved\\SaveGames. Haze, nivel y los materiales, objetos de valor y suministros que llevas, con los códigos de objeto del juego. El menú muestra el nivel anterior hasta que guardes en el juego. Cierra primero el juego.
+
+Haze
+= Haze
+
+Game screen: gold, amber and experience
+= Pantalla del juego: oro, ámbar y experiencia
+
+GameData000 from an emulator or a dump of your own console. Gold, amber and the party's experience.
+= GameData000 de un emulador o un volcado de tu propia consola. Oro, ámbar y la experiencia del grupo.
+
+Game screen: health, armor, lives and score
+= Pantalla del juego: salud, armadura, vidas y puntuación
+
+Profile.dat from Content\\SeriousSam2\\PlayerProfiles in the game's folder. What you carry when you continue the campaign: health, armor and lives. Close the game first.
+= Profile.dat de Content\\SeriousSam2\\PlayerProfiles en la carpeta del juego. Lo que llevas al continuar la campaña: salud, armadura y vidas. Cierra primero el juego.
+
+Game screen: the seven skills
+= Pantalla del juego: las siete habilidades
+
+SaveSlot_00.sav from %LOCALAPPDATA%\\CallOfCthulhu\\Saved\\SaveGames. Edward Pierce's seven skills, in percent. Close the game first.
+= SaveSlot_00.sav de %LOCALAPPDATA%\\CallOfCthulhu\\Saved\\SaveGames. Las siete habilidades de Edward Pierce, en porcentaje. Cierra primero el juego.
+
+Eloquence
+= Elocuencia
+
+Investigation
+= Investigación
+
+Spot Hidden
+= Descubrir
+
+Occultism
+= Ocultismo
+
+Game screen: healing charges, overdrive, cats and arcade records
+= Pantalla del juego: cargas de curación, sobrecarga, gatos y récords de las recreativas
+
+A Scene file from AppData\\LocalLow\\Sad Cat Studios\\REPLACED. Healing charges, overdrive, and the cats and arcade records of the stations. Close the game first.
+= Un archivo Scene de AppData\\LocalLow\\Sad Cat Studios\\REPLACED. Cargas de curación, sobrecarga y los gatos y récords de las recreativas de las estaciones. Cierra primero el juego.
+
+Overdrive
+= Sobrecarga
+
+Stations
+= Estaciones
+
+Cat found, station 1
+= Gato encontrado, estación 1
+
+Arcade record beaten, station 1
+= Récord de la recreativa superado, estación 1
+
+Cat found, station 2
+= Gato encontrado, estación 2
+
+Arcade record beaten, station 2
+= Récord de la recreativa superado, estación 2
+
+Cat found, station 3
+= Gato encontrado, estación 3
+
+Arcade record beaten, station 3
+= Récord de la recreativa superado, estación 3
+
+Game screen: Beli
+= Pantalla del juego: Berries
+
+SYSTEM-DATA from Steam\\userdata\\<your Steam ID>\\425220\\remote. Your Beli. Close the game first.
+= SYSTEM-DATA de Steam\\userdata\\<tu ID de Steam>\\425220\\remote. Tus Berries. Cierra primero el juego.
+
+Monocoins
+= Monocoins
+
+Game screen: the Monocoins of each slot
+= Pantalla del juego: los Monocoins de cada ranura
+
+Game screen: Monocoins, casino coins and level
+= Pantalla del juego: Monocoins, monedas del casino y nivel
+
+savedata.vfs from Documents\\My Games\\Danganronpa. The Monocoins of each slot, up to 999. The load menu shows the old number until you save in the game. Close the game first.
+= savedata.vfs de Documents\\My Games\\Danganronpa. Los Monocoins de cada ranura, hasta 999. El menú de carga muestra el número anterior hasta que guardes en el juego. Cierra primero el juego.
+
+A SAVE-DATA file from Steam\\userdata\\<your Steam ID>\\567640\\remote. Monocoins, casino coins and level. A new level brings the experience it starts with. Close the game first.
+= Un archivo SAVE-DATA de Steam\\userdata\\<tu ID de Steam>\\567640\\remote. Monocoins, monedas del casino y nivel. Un nivel nuevo trae la experiencia con la que empieza. Cierra primero el juego.
+
+Game screen: zeni, characters and stages
+= Pantalla del juego: zeni, personajes y escenarios
+
+A PlayStation 2 save, on a memory card or exported as a single file. Zeni, and the characters and stages you can pick, counted in the order the save keeps them.
+= Una partida de PlayStation 2, en una tarjeta de memoria o exportada como un solo archivo. Zeni, y los personajes y escenarios que puedes elegir, contados en el orden en que los guarda la partida.
+
+Character 161
+= Personaje 161
+
+Characters 1 to 32
+= Personajes 1 a 32
+
+Characters 33 to 64
+= Personajes 33 a 64
+
+Characters 65 to 96
+= Personajes 65 a 96
+
+Characters 97 to 128
+= Personajes 97 a 128
+
+Characters 129 to 160
+= Personajes 129 a 160
+
+Stages 1 to 32
+= Escenarios 1 a 32
+
+Stages 33 to 35
+= Escenarios 33 a 35
+
+Game screen: mana and sins of every underlord, and the level and happiness of their creatures
+= Pantalla del juego: el maná y los pecados de cada señor del inframundo, y el nivel y la felicidad de sus criaturas
+
+A saved level. The mana and sins of every underlord, and the level and happiness of the creatures they command.
+= Un nivel guardado. El maná y los pecados de cada señor del inframundo, y el nivel y la felicidad de las criaturas que comandan.
+
+Underlords
+= Señores del inframundo
+
+Sins to spend
+= Pecados por gastar
+
+Sins earned
+= Pecados obtenidos
+
+Aether points
+= Puntos de éter
+
+Game screen: gems, gold and crafting materials
+= Pantalla del juego: gemas, oro y materiales de fabricación
+
+grindstone.save from an emulator or a dump of your own console. Your gems, gold and crafting materials.
+= grindstone.save de un emulador o de tu propia consola. Tus gemas, oro y materiales de fabricación.
+
+Bat wings
+= Alas de murciélago
+
+Bone dust
+= Polvo de hueso
+
+Ectoplasm
+= Ectoplasma
+
+Magma
+= Magma
+
+Bad seeds
+= Malas semillas
+
+Royal crowns
+= Coronas reales
+
+Game screen: experience and the size of every stack you carry
+= Pantalla del juego: experiencia y el tamaño de cada montón que llevas
+
+A .sav file of ArcaniA: Gothic 4 or Fall of Setarrif. The experience toward the next level and every stack you carry. The save lists items by number: match one by how many you have in the game.
+= Un archivo .sav de ArcaniA: Gothic 4 o Fall of Setarrif. La experiencia hacia el siguiente nivel y cada montón que llevas. La partida enumera los objetos por número: identifícalos por la cantidad que tienes en el juego.
+
+Experience since the last level
+= Experiencia desde el último nivel
+
+Experience the next level takes
+= Experiencia que pide el siguiente nivel
+
+Game screen: progress, and the arena's tokens, level and packs
+= Pantalla del juego: progreso y las fichas, el nivel y los sobres de la arena
+
+savegame.sav from an emulator or a dump of your own console. Your progress, and the arena's tokens, level and packs.
+= savegame.sav de un emulador o de tu propia consola. Tu progreso y las fichas, el nivel y los sobres de la arena.
+
+Arena tokens
+= Fichas de la arena
+
+Arena progress
+= Progreso de la arena
+
+Game screen: score, and the stars, best score and best time of every level
+= Pantalla del juego: puntuación y las estrellas, la mejor puntuación y el mejor tiempo de cada nivel
+
+middle.dat from %APPDATA%\\AlawarEntertainment\\rionix\\RescueTeam4\\profile\\plr000. Your score, and the stars, best score and best time of every level. Three stars are the most a level gives. Close the game first.
+= middle.dat de %APPDATA%\\AlawarEntertainment\\rionix\\RescueTeam4\\profile\\plr000. Tu puntuación y las estrellas, la mejor puntuación y el mejor tiempo de cada nivel. Un nivel da tres estrellas como máximo. Cierra primero el juego.
+
+Game screen: money, rank, skill points and health
+= Pantalla del juego: dinero, rango, puntos de habilidad y salud
+
+An .xml save from Documents\\Salvation Prophecy\\Saved Games. Your money, rank, skill points and health. Close the game first.
+= Una partida .xml de Documentos\\Salvation Prophecy\\Saved Games. Tu dinero, rango, puntos de habilidad y salud. Cierra primero el juego.
+
+Ships destroyed
+= Naves destruidas
+
+Game screen: score, and the score and grade of every recipe
+= Pantalla del juego: puntuación, y la puntuación y la nota de cada receta
+
+profiles.xml from C:\\ProgramData\\Fugazo\\Cooking Academy 2. The first profile: its score, and the score and grade of every recipe. Close the game first.
+= profiles.xml de C:\\ProgramData\\Fugazo\\Cooking Academy 2. El primer perfil: su puntuación, y la puntuación y la nota de cada receta. Cierra primero el juego.
+
+America
+= América
+
+China
+= China
+
+France
+= Francia
+
+India
+= India
+
+Italy
+= Italia
+
+Mexico
+= México
+
+Thailand
+= Tailandia
+
+Game screen: cash and respect points
+= Pantalla del juego: dinero y puntos de respeto
+
+A .sav profile from the savegame folder in the game's folder. The cash and respect points of your career. Close the game first.
+= Un perfil .sav de la carpeta savegame en la carpeta del juego. El dinero y los puntos de respeto de tu carrera. Cierra primero el juego.
+
+Game screen: the oil credits of both sides
+= Pantalla del juego: los créditos de petróleo de ambos bandos
+
+GAME0.SAV to GAME9.SAV from the SURVIVER or EVOLVED folder in KKNDLEVS, in the game's folder. The oil credits of both sides. Close the game first.
+= GAME0.SAV a GAME9.SAV de la carpeta SURVIVER o EVOLVED de KKNDLEVS, en la carpeta del juego. Los créditos de petróleo de ambos bandos. Cierra primero el juego.
+
+Survivors' oil credits
+= Créditos de petróleo de los Survivors
+
+Evolved oil credits
+= Créditos de petróleo de los Evolved
+
+Game screen: the campaign's victory points
+= Pantalla del juego: los puntos de victoria de la campaña
+
+A .twt save from SavedGames in the game's folder. The campaign's victory points, which pay for your fleet. Close the game first.
+= Una partida .twt de SavedGames en la carpeta del juego. Los puntos de victoria de la campaña, con los que pagas tu flota. Cierra primero el juego.
+
+Victory points
+= Puntos de victoria
+
+Game screen: the cash of every railroad company
+= Pantalla del juego: el dinero de cada compañía ferroviaria
+
+A saved game (.GAM, or .GM2 in the Second Century, Gold and Platinum editions). The cash of every railroad company. Close the game first.
+= Una partida guardada (.GAM, o .GM2 en las ediciones Second Century, Gold y Platinum). El dinero de cada compañía ferroviaria. Cierra primero el juego.
+
+Company cash
+= Dinero de las compañías
+
+Game screen: open shifts and stars of every restaurant
+= Pantalla del juego: turnos abiertos y estrellas de cada restaurante
+
+lunchprefs.txt from %APPDATA%\\Macromedia\\Director MX 2004\\diner dash_r1a\\Prefs. Which shifts of every restaurant are open and which have their star, for every profile. Close the game first.
+= lunchprefs.txt de %APPDATA%\\Macromedia\\Director MX 2004\\diner dash_r1a\\Prefs. Qué turnos de cada restaurante están abiertos y cuáles tienen su estrella, en cada perfil. Cierra primero el juego.
+
+Shifts
+= Turnos
+
+A save from the original game or its expansion (.GM1, .GMC, .GX1 or .GXC), in the GAMES folder of the game. Every player's resources, heroes with their skills, armies and artifacts, and the troops in castles. Close the game first.
+= Una partida guardada del juego original (.GM1, .GMC, .GX1 o .GXC), en la carpeta GAMES del juego. Los recursos de cada jugador, los héroes con sus habilidades, ejércitos y artefactos, y las tropas de los castillos. Cierra primero el juego.
+
+%USERPROFILE%\\AppData\\LocalLow\\Brightrock Games\\War for the Overworld
+= %USERPROFILE%\\AppData\\LocalLow\\Brightrock Games\\War for the Overworld
+
+<level>_<date> (no extension; the .meta file beside it holds its name)
+= <nivel>_<fecha> (sin extensión; el archivo .meta que lo acompaña guarda su nombre)

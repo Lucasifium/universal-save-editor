@@ -2020,7 +2020,7 @@ fn show_spec(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
     if s.kind == Some(crate::fmt::khbbs::KIND) {
         super::xc3::birth_by_sleep(ui, cx);
     }
-    if [crate::fmt::kh3::KIND, crate::fmt::khbbs::KIND].map(Some).contains(&s.kind) {
+    if [crate::fmt::kh3::KIND, crate::fmt::khbbs::KIND].map(Some).contains(&s.kind) && cx.get("/Abilities").is_some() {
         super::panel(ui, tr("Abilities"), |ui| super::ff12::ticks(ui, cx, "/Abilities", tr("Learn all abilities")));
     }
     if s.kind == Some(crate::fmt::xc3::KIND) {

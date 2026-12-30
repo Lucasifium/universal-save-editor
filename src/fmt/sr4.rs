@@ -8,6 +8,8 @@
 //! The 2013 version of the game writes `sr3save_NN.sr3s_pc` instead: like Saints Row: The Third,
 //! a memory image with its CRC-32 at the start, which covers a buffer whose last bytes (zeros)
 //! aren't written to the file.
+//!
+//! Saints Row: Gat Out of Hell (`srgsave_NN.srgs_pc`) writes the same kind of image, all of it.
 
 use super::bytes::u32_at;
 use super::fields::{Builder, Checksum, Kind};
@@ -23,6 +25,30 @@ const IMAGE_BUFFER: usize = 0x23A00;
 const IMAGE_VERSION: u32 = 0xAA;
 const IMAGE_CASH: usize = 0xD570;
 const IMAGE_RESPECT: usize = 0xCE6C;
+
+pub const GAT_KIND: &str = "Saints Row: Gat Out of Hell save";
+const GAT: usize = 0x26000;
+const GAT_VERSION: u32 = 0xBC;
+const GAT_CASH: usize = 0xFF90;
+/// The most cash a public save holds.
+const GAT_MOST: i64 = 12_653_340;
+
+pub fn is_gat(d: &[u8]) -> bool {
+    d.len() == GAT && u32_at(d, 4) == Some(0) && u32_at(d, 8) == Some(GAT_VERSION) && u32_at(d, 0) == Some(super::crc32_raw(0, &d[4..]))
+}
+
+pub fn parse_gat(d: &[u8]) -> Result<TreeDoc, String> {
+    if !is_gat(d) {
+        return Err("not a Saints Row: Gat Out of Hell save".into());
+    }
+    let mut b = Builder::new(d);
+    b.ranged(&["Player", "Cash (in cents)"], GAT_CASH, Kind::U32, 0, GAT_MOST);
+    Ok(b.finish(GAT_KIND, Checksum::Custom(|d| {
+        let c = super::crc32_raw(0, &d[4..]);
+        d[..4].copy_from_slice(&c.to_le_bytes());
+    }))
+    .with_note(crate::i18n::tx("Close the game first. Cash is in cents (500000 is $5,000).")))
+}
 
 fn is_image(d: &[u8]) -> bool {
     d.len() == IMAGE && u32_at(d, 4) == Some(0) && u32_at(d, 8) == Some(IMAGE_VERSION)
@@ -130,6 +156,18 @@ mod tests {
         let p = player(&out).unwrap();
         assert_eq!(u32_at(&out, p + 4), Some(123_400_000));
         assert!(looks(&out));
+    }
+
+    #[test]
+    fn gat_out_of_hell_saves_open() {
+        let mut d = vec![0u8; GAT];
+        d[8..12].copy_from_slice(&GAT_VERSION.to_le_bytes());
+        d[GAT_CASH..GAT_CASH + 4].copy_from_slice(&5_163_379u32.to_le_bytes());
+        assert!(!is_gat(&d));
+        let crc = super::super::crc32_raw(0, &d[4..]);
+        d[..4].copy_from_slice(&crc.to_le_bytes());
+        assert_eq!(parse_gat(&d).unwrap().to_bytes().unwrap(), d);
+        crate::edit_fuzz::edits_hold("Gat Out of Hell", &d, 200);
     }
 
     /// A made-up save of the 2013 version.

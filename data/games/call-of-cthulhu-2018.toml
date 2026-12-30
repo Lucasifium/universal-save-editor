@@ -1,0 +1,18 @@
+name = "Call of Cthulhu (2018)"
+tab = "Investigator"
+accent = [70, 120, 90]
+kind = "Call of Cthulhu save (2018)"
+markers = ["/Skills/Investigation", "/Skills/Occultism"]
+subtitle = '''SaveSlot_00.sav from %LOCALAPPDATA%\CallOfCthulhu\Saved\SaveGames. Edward Pierce's seven skills, in percent. Close the game first.'''
+
+[[sections]]
+title = "Skills"
+rows = [
+    ["Eloquence", "/Skills/Eloquence"],
+    ["Strength", "/Skills/Strength"],
+    ["Spot Hidden", "/Skills/Spot Hidden"],
+    ["Investigation", "/Skills/Investigation"],
+    ["Psychology", "/Skills/Psychology"],
+    ["Medicine", "/Skills/Medicine"],
+    ["Occultism", "/Skills/Occultism"],
+]

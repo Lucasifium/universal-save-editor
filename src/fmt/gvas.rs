@@ -13,6 +13,7 @@
 mod bloodstained;
 mod crash4;
 mod outcast;
+mod painkiller;
 #[cfg(test)]
 mod packed_tests;
 mod stray;
@@ -176,7 +177,7 @@ struct P<'a> {
 
 /// The save classes that keep whole objects as byte arrays: Alaskan Road Truckers, Dispatch,
 /// Ready or Not and Bloodstained.
-const NESTED: &[&str] = &["ATSSaveGame", "AdHocSaveGameV2", "CommanderProfile", bloodstained::CLASS];
+const NESTED: &[&str] = &["ATSSaveGame", "AdHocSaveGameV2", "CommanderProfile", "StrashSaveGame", bloodstained::CLASS];
 /// Games where only this array is read that way. Stray keeps whole levels in the others, which are
 /// left alone.
 const NESTED_AT: &[(&str, &str)] = &[(stray::CLASS, stray::DATA)];
@@ -1025,6 +1026,11 @@ impl<'a> P<'a> {
             m.insert("Asset".into(), Value::String(asset));
             return Ok(Value::Object(m));
         }
+        if st == "GameplayTagContainer" {
+            // The names of its tags; shown, not editable.
+            let n = self.count()?;
+            return (0..n).map(|_| self.fstring().map(Value::String)).collect::<Result<_, _>>().map(Value::Array);
+        }
         if matches!(st, "SoftObjectPath" | "SoftClassPath") {
             // The asset's path (its package and its name apart from UE 5.1 on), then the object
             // inside it. Shown, not editable: the game loads whatever it names.
@@ -1330,6 +1336,8 @@ struct GvasBackend {
     /// Makes new inventory entries, in the games where that is known to work.
     adder: Option<Arc<add::Adder>>,
     name_adder: Option<Arc<add::NameAdder>>,
+    /// Where the game's own hash of the values is, in a save that has one the editor works out.
+    hash: Option<(usize, usize)>,
 }
 
 /// The bytes of a struct that isn't named: whole numbers or decimals when that is what they
@@ -1548,9 +1556,12 @@ fn new_field(f: usize, early: bool, v: &Value) -> Result<Vec<u8>, String> {
 
 impl Backend for GvasBackend {
     fn read_only_reason(&self, view: &Value, _ptr: &str) -> Option<String> {
+        if self.hash.is_none() && view.get("IntFacts").is_some() && view.pointer(painkiller::HASH).is_some() {
+            return Some(crate::i18n::tr(FACTS_LOCKED).to_string());
+        }
         commander_checksum(view).then(|| crate::i18n::tr(COMMANDER_LOCKED).to_string())
     }
-    fn write(&self, _view: &Value, changes: &[(usize, Value)]) -> Result<Vec<u8>, String> {
+    fn write(&self, view: &Value, changes: &[(usize, Value)]) -> Result<Vec<u8>, String> {
         let mut p = Patches::default();
         let mut size_delta: HashMap<usize, i64> = HashMap::new();
         let mut added = 0;
@@ -1605,6 +1616,10 @@ impl Backend for GvasBackend {
             let old = i32::from_le_bytes(self.raw[off..off + 4].try_into().unwrap()) as i64;
             let new = i32::try_from(old + delta).map_err(|_| "property too large")?;
             p.add(off, off + 4, new.to_le_bytes().to_vec());
+        }
+        if let (Some((start, end)), false) = (self.hash, changes.is_empty()) {
+            let hash = painkiller::hash(view).ok_or("the save's hash can't be worked out")?;
+            p.add(start, end, fstring_bytes(&hash));
         }
         let out = p.apply(&self.raw)?;
         // The Plucky Squire keeps what its header shows in the packed game state too.
@@ -1670,6 +1685,9 @@ impl Backend for GvasBackend {
 
     fn offered(&self) -> Vec<String> {
         vec![add::VIEW.to_string()]
+    }
+    fn sums_up(&self) -> bool {
+        self.hash.is_some()
     }
     fn agrees(&self, view: &Value, changes: &[(usize, Value)], other: &Value) -> Option<bool> {
         if let Some(a) = &self.name_adder {
@@ -1832,20 +1850,24 @@ fn document(mut p: P, props: Map<String, Value>, name: String, raw: Arc<Vec<u8>>
         view.as_object_mut()?.insert(add::VIEW.into(), shown);
         Some(Arc::new(a))
     });
-    let locked = commander_checksum(&view);
+    // A hash the editor works out is written again, never edited.
+    let hash = p.editable.iter().position(|e| painkiller::is(&name) && e.0 == painkiller::HASH).map(|at| p.editable.remove(at).1);
+    let hash = hash.filter(|_| painkiller::sound(&view)).map(|id| (p.leaves[id].start, p.leaves[id].end));
+    let locked = commander_checksum(&view) || painkiller::is(&name) && hash.is_none();
     if locked {
         p.editable.clear();
     }
     let editable: crate::pointers::PtrMap = p.editable.into_iter().collect();
     let enums = Arc::new(enums.into_iter().map(|(k, v)| (k, Arc::new(v))).collect());
-    let backend = GvasBackend { raw, leaves: p.leaves, passive_lists: p.passive_lists, enums, adder, name_adder };
+    let backend = GvasBackend { raw, leaves: p.leaves, passive_lists: p.passive_lists, enums, adder, name_adder, hash };
     let mut doc = TreeDoc::new(view, editable, name, Box::new(backend));
     if locked {
-        doc.note = Some(COMMANDER_LOCKED.into());
+        doc.note = Some(if painkiller::is(&doc.kind_name) { FACTS_LOCKED } else { COMMANDER_LOCKED }.into());
     }
     doc
 }
 
+const FACTS_LOCKED: &str = crate::i18n::tx("This save has a checksum from the game that the editor can't work out again, so it opens for viewing only.");
 const COMMANDER_LOCKED: &str = crate::i18n::tx("This commander file has a checksum from the game that the editor can't work out again, so it opens for viewing only.");
 
 /// Ready or Not writes `GameChecksum` into some commander files and leaves it out of others.

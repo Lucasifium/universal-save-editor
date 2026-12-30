@@ -1,0 +1,23 @@
+name = "Salvation Prophecy"
+tab = "Character"
+accent = [70, 140, 210]
+kind = "XML"
+markers = ["/savegame/next_MID", "/savegame/IntroSystem/player_mid", "/**/?rank_data/rank_data/rank_points"]
+subtitle = '''An .xml save from Documents\Salvation Prophecy\Saved Games. Your money, rank, skill points and health. Close the game first.'''
+tiles = [
+    ["Money", "/**/?rank_data/possession_data/cred"],
+    ["Rank", "/**/?rank_data/rank_data/rank"],
+    ["Skill points", "/**/?rank_data/skill_data/combat_skill_points"],
+]
+
+[[sections]]
+title = "Character"
+rows = [
+    ["Money", "/**/?rank_data/possession_data/cred"],
+    ["Rank", "/**/?rank_data/rank_data/rank"],
+    ["Rank points", "/**/?rank_data/rank_data/rank_points"],
+    ["Skill points", "/**/?rank_data/skill_data/combat_skill_points"],
+    ["Health", "/**/?rank_data/health_data/health"],
+    ["Maximum health", "/**/?rank_data/health_data/max_health"],
+    ["Ships destroyed", "/**/?rank_data/combat_data/ship_kills"],
+]
